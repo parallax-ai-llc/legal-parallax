@@ -4,7 +4,8 @@ name: "Stem Cell Research: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Healthcare Law", "Bioethics", "Research Regulation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Human_embryonic_stem_cell_colony_phase.jpg"
+imageCredit: "Id711 at English Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Human_embryonic_stem_cell_colony_phase.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stem_cell_laws"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Stem cell research regulation -- the legal framework governing scientific resear
 ### Legal Framework
 
 South Korea's stem cell research regulation is governed by the Bioethics and Safety Act (생명윤리 및 안전에 관한 법률), originally enacted in 2004 and comprehensively revised following the Hwang scandal in 2005, with further major revisions in 2008 and 2012.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Hwang_Woo-suk_%283%C3%974_cropped%29.jpg" alt="Hwang Woo-suk, whose fabricated stem cell research (2005) led Korea to tighten the Bioethics and Safety Act." loading="lazy" />
+<figcaption>Hwang Woo-suk, whose fabricated stem cell research (2005) led Korea to tighten the Bioethics and Safety Act.<span class="credit">MBC PD수첩, <a href="https://commons.wikimedia.org/wiki/File:Hwang_Woo-suk_(3%C3%974_cropped).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **Key Prohibitions:**
 - Reproductive human cloning (Article 11): Creation of a human individual through somatic cell nuclear transfer is prohibited.
@@ -67,6 +73,11 @@ Despite the restrictive regulatory environment, South Korea remains active in st
 
 The United States lacks a comprehensive federal statute governing stem cell research. Regulation occurs through a combination of executive policy, appropriations riders, federal agency guidelines, and state laws.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/62/President_Barack_Obama_signs_Executive_Order_on_Stem_Cell_Research.jpg" alt="President Obama signing Executive Order 13505 in 2009, lifting Bush-era limits on federal funding for stem cell research." loading="lazy" />
+<figcaption>President Obama signing Executive Order 13505 in 2009, lifting Bush-era limits on federal funding for stem cell research.<span class="credit">Chuck Kennedy, White House photographer, <a href="https://commons.wikimedia.org/wiki/File:President_Barack_Obama_signs_Executive_Order_on_Stem_Cell_Research.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Dickey-Wicker Amendment (1996):** Attached annually to the Department of Health and Human Services appropriations bill since 1996, this rider prohibits federal funding for "(1) the creation of a human embryo or embryos for research purposes; or (2) research in which a human embryo or embryos are destroyed, discarded, or knowingly subjected to risk of injury or death greater than that allowed for research on fetuses in utero." This provision does not ban embryonic stem cell research but prohibits the use of federal funds for the destruction of embryos.
 
 **Presidential Policy Shifts:**
@@ -98,6 +109,11 @@ The FDA regulates stem cell-based products as biological products under the Publ
 ### Legal Framework
 
 Germany maintains one of the most restrictive stem cell research regimes in the Western world, reflecting the country's particular sensitivity to bioethical issues rooted in historical experience with Nazi-era medical experimentation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Wedding_Nordufer_Robert_Koch_Institut.jpg/1280px-Wedding_Nordufer_Robert_Koch_Institut.jpg" alt="The Robert Koch Institute in Berlin, which licenses imports of embryonic stem cell lines under the Stem Cell Act (Stammzellgesetz)." loading="lazy" />
+<figcaption>The Robert Koch Institute in Berlin, which licenses imports of embryonic stem cell lines under the Stem Cell Act (Stammzellgesetz).<span class="credit">Fridolin freudenfett (Peter Kuley), <a href="https://commons.wikimedia.org/wiki/File:Wedding_Nordufer_Robert_Koch_Institut.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Embryonenschutzgesetz (ESchG, Embryo Protection Act, 1990):**
 
@@ -133,6 +149,11 @@ The development of induced pluripotent stem cells (iPSCs) by Shinya Yamanaka in 
 ### EU Charter of Fundamental Rights
 
 Article 3(2) of the EU Charter provides: "In the fields of medicine and biology, the following must be respected in particular: ... (d) the prohibition of the reproductive cloning of human beings." This provision establishes a minimum EU-wide prohibition on reproductive cloning but does not address therapeutic cloning or embryonic stem cell research.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="The Court of Justice of the European Union in Luxembourg. Brüstle v. Greenpeace (2011) excluded inventions requiring the destruction of human embryos from patentability." loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg. Brüstle v. Greenpeace (2011) excluded inventions requiring the destruction of human embryos from patentability.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Horizon Europe Research Funding
 

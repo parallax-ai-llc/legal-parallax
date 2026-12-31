@@ -4,7 +4,8 @@ name: "国际组织豁免：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "国际组织法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/United_Nations_Headquarters%2C_seen_from_an_NYC_Ferry_on_the_East_River.jpg/1280px-United_Nations_Headquarters%2C_seen_from_an_NYC_Ferry_on_the_East_River.jpg"
+imageCredit: "Jdforrester, <a href=\"https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters,_seen_from_an_NYC_Ferry_on_the_East_River.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Immunity_of_international_organizations"
 lastUpdated: "2026-03-16"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-16"
 
 绿色气候基金——根据《联合国气候变化框架公约》建立的主要多边气候融资机制——总部位于韩国仁川松岛国际都市。《大韩民国与绿色气候基金关于绿色气候基金总部的协定》(GCF总部协定，2013年)赋予GCF管辖和法律程序豁免（第4条）、办公场所、档案和通信不可侵犯（第5-7条）、包括税收豁免在内的财政特权（第8条），以及GCF官员的特权和豁免，包括以官方身份执行行为的法律程序豁免（第10条）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Songdo_International_Business_District_11.JPG/1280px-Songdo_International_Business_District_11.JPG" alt="仁川松岛国际商务区" loading="lazy" />
+<figcaption>依据2013年总部协定设有绿色气候基金（GCF）总部的仁川松岛国际商务区。<span class="credit">Piotrus, <a href="https://commons.wikimedia.org/wiki/File:Songdo_International_Business_District_11.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 GCF总部协定遵循国际组织总部协定的标准模式，但包含反映韩国法律要求的特定条款，包括当地雇员的聘用安排、社会保障以及与韩国出入境管理部门的工作人员和代表协调。
 
 ### 全球绿色增长研究所(GGGI)
@@ -69,6 +75,11 @@ IOIA目前适用于经行政命令指定的80多个国际组织，包括联合�
 ### Jam v. International Finance Corporation (2019)
 
 联邦最高法院在Jam v. International Finance Corporation, 586 U.S. 199 (2019)中的判决从根本上重塑了美国国际组织豁免法。该案源于印度渔民和农民对印度古吉拉特邦一座由IFC（世界银行集团机构）融资的燃煤电厂造成的环境和社会损害的索赔。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/International_Finance_Corporation_headquarters.jpg/1280px-International_Finance_Corporation_headquarters.jpg" alt="华盛顿特区的国际金融公司（IFC）总部" loading="lazy" />
+<figcaption>Jam诉IFC案（2019年）被告国际金融公司的总部；最高法院裁定国际组织仅享有限制性豁免。<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:International_Finance_Corporation_headquarters.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 核心问题是IOIA赋予的"与外国政府享有的相同的诉讼豁免"是否纳入了《外国主权豁免法》(FSIA, 28 U.S.C. Section 1602 et seq.)的限制性豁免制度，包括其商业活动例外（第1605(a)(2)条）、侵权例外（第1605(a)(5)条）和其他类别。在首席大法官罗伯茨撰写的7-1判决中，法院认定IOIA关于外国政府豁免的提及是指外国政府当前享有的豁免，而非1945年IOIA制定时享有的绝对豁免。由于外国政府豁免随1976年FSIA的通过从绝对豁免转为限制性豁免，国际组织现在享有同样的限制性豁免。
 
@@ -105,6 +116,11 @@ IOIA第288d条规定，指定国际组织的官员和雇员就其以官方身份
 
 欧洲专利局总部位于慕尼黑，在海牙、柏林和维也纳设有分支机构，一直是涉及组织豁免与雇员权利方面最具争议性诉讼的焦点。EPO的内部治理和人员管理做法引发了大量争议，包括对纪律程序、薪资调整和劳动关系政策的挑战。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/20230410_European_Patent_Office_Munich.jpg/1280px-20230410_European_Patent_Office_Munich.jpg" alt="慕尼黑的欧洲专利局" loading="lazy" />
+<figcaption>慕尼黑的欧洲专利局（EPO），其对德国劳动法院管辖的豁免多次在联邦宪法法院受到检验。<span class="credit">Flocci Nivis, <a href="https://commons.wikimedia.org/wiki/File:20230410_European_Patent_Office_Munich.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 EPO受《欧洲专利公约》(EPC)管辖，并根据其与德国的总部协定（1977年《特权与豁免议定书》）享有国内管辖豁免。国际劳工组织行政法庭(ILOAT)担任EPO的外部行政法庭处理工作人员争议。德国法院通常维持EPO的豁免，但联邦宪法法院表示，在不存在合理替代救济的情况下，豁免不能是绝对的。
 
 在2020年11月13日联邦宪法法院的里程碑式判决(2 BvR 1845/18和2 BvR 2100/18)中，法院在EPO工作人员劳动抗议的背景下处理了EPO的豁免问题。法院认定，当基本权利受到威胁时，国际法下国际组织的豁免不自动排除德国法院对因该组织在德国领土上的活动而产生的索赔行使管辖权。法院强调，《基本法》第19条第(4)款的有效法律保护权要求组织内部存在充分的替代争议解决机制。
@@ -112,6 +128,11 @@ EPO受《欧洲专利公约》(EPC)管辖，并根据其与德国的总部协定
 ### 欧洲央行
 
 欧洲央行总部位于法兰克福，根据《欧盟特权与豁免议定书》(条约第7号议定书)享有特权和豁免。作为欧盟机构，ECB的豁免受欧盟法律而非适用于其他国际组织的一般国际法框架管辖。欧盟法院对涉及ECB的争议拥有管辖权，包括工作人员争议（根据欧盟公务员法庭，现为普通法院管辖）和对ECB监管决定的挑战。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg/1280px-European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg" alt="法兰克福的欧洲中央银行" loading="lazy" />
+<figcaption>依据《欧盟特权与豁免议定书》享有特权与豁免的法兰克福欧洲中央银行。<span class="credit">Norbert Nagel, <a href="https://commons.wikimedia.org/wiki/File:European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 司法救济权要求
 
@@ -142,6 +163,11 @@ Waite and Kennedy审查——要求"合理替代法律保护手段"作为组织�
 ### Stichting Mothers of Srebrenica v. Netherlands (2013)
 
 在Stichting Mothers of Srebrenica v. Netherlands (Application No. 65542/12, Decision of June 11, 2013)中，法院审议了荷兰在斯雷布雷尼察大屠杀（1995年7月）受害者亲属提起的案件中承认联合国豁免是否违反第6条第(1)款。申请人辩称，联合国的绝对豁免加上其索赔缺乏任何有效替代救济，使豁免与其司法救济权不相容。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Srebrenica_Potocari_Memorial_2.JPG/500px-Srebrenica_Potocari_Memorial_2.JPG" alt="斯雷布雷尼察-波托查里纪念馆" loading="lazy" />
+<figcaption>斯雷布雷尼察-波托查里纪念馆；欧洲人权法院在Mothers of Srebrenica诉荷兰案（2013年）中维持了联合国就1995年屠杀案的诉讼豁免。<span class="credit">Dans-eng, <a href="https://commons.wikimedia.org/wiki/File:Srebrenica_Potocari_Memorial_2.JPG">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 法院宣布申请不可受理，认定承认联合国豁免服务于确保该组织正常运作的合法目标，且没有不成比例地限制申请人的司法救济权。法院强调了联合国作为最重要的全球性国际组织的特殊地位，并指出"即使在缺乏替代救济的情况下，赋予联合国豁免也服务于合法目标且不成比例"。该判决受到学者批评，他们认为它对联合国部队严重侵犯人权的受害者造成了法律保护缺口。
 

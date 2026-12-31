@@ -4,7 +4,8 @@ name: "冒涜・瀆聖法：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史"
 occupation: ["法制史", "比較法", "宗教法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Francisco_de_Goya_-_Escena_de_Inquisici%C3%B3n_-_Google_Art_Project.jpg/1280px-Francisco_de_Goya_-_Escena_de_Inquisici%C3%B3n_-_Google_Art_Project.jpg"
+imageCredit: "Francisco Goya, <a href=\"https://commons.wikimedia.org/wiki/File:Francisco_de_Goya_-_Escena_de_Inquisici%C3%B3n_-_Google_Art_Project.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Blasphemy_law"
 lastUpdated: "2026-03-16"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-16"
 **儀式的不浄と禁止された行為：** メソポタミアの文書は不適切な儀式的行為に関する広範な禁止を記録している：
 - シュルプ呪文集（紀元前1000年頃）は神の怒りを招きうる犯罪を目録化した。不浄な状態での神殿参入、禁忌の食物の摂取、無許可の儀式の執行、神の秘密の暴露を含む。
 - シュルプ文書はまた、神聖な秩序に対する犯罪として扱われる呪術と悪意ある魔術（kišpu）を非難した。ハンムラビ法典（第2条）は呪術の虚偽告発を扱った：「ある者が他の者に呪術の嫌疑をかけながらそれを証明できない場合、嫌疑をかけられた者は川（神明裁判）に行かなければならない；川が彼を打ち負かした場合、告発者はその家を取るものとする。」
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG/1280px-P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG" alt="ハンムラビ法典碑上部の浮彫。王が太陽神シャマシュから権威を授かる場面。" loading="lazy" />
+<figcaption>ハンムラビ法典碑上部の浮彫。王が太陽神シャマシュから権威を授かる場面。<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### エジプトの宗教犯罪
 
@@ -162,6 +168,11 @@ lastUpdated: "2026-03-16"
 
 - **Malleus Maleficarum（魔女への鉄槌、1487年）：** ドミニコ会の審問官クラーマーとシュプレンガーの論文は、魔女の発見、訴追、処罰のための体系的な指針を提供した。魔術は悪魔との契約によって加重された異端として扱われた。
 - **カロリーナ刑事法典（Constitutio Criminalis Carolina、1532年）：** 第109条は有害な呪術（Zauberei）に対する火刑を規定した。第44条は魔術捜査における拷問の使用を許可した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Malleus_maleficarum%2C_K%C3%B6ln_1520%2C_Titelseite.jpg" alt="悪名高い魔女狩りの手引書『魔女に与える鉄槌』ケルン版（1520年）の扉。" loading="lazy" />
+<figcaption>悪名高い魔女狩りの手引書『魔女に与える鉄槌』ケルン版（1520年）の扉。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Malleus_maleficarum,_K%C3%B6ln_1520,_Titelseite.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## コモン・ローの起源
 

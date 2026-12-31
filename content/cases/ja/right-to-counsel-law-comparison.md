@@ -4,7 +4,8 @@ name: "弁護人依頼権：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["刑事手続", "憲法", "人権法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Gideon_petition_for_certiorari.jpg/1280px-Gideon_petition_for_certiorari.jpg"
+imageCredit: "Clarence Earl Gideon, <a href=\"https://commons.wikimedia.org/wiki/File:Gideon_petition_for_certiorari.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_counsel"
 lastUpdated: "2026-03-11"
@@ -93,6 +94,11 @@ lastUpdated: "2026-03-11"
 
 連邦最高裁判所のGideonにおける全員一致の判決は、修正第6条の弁護人依頼権が修正第14条を通じて州に適用される基本的権利であることを確立した。フロリダ州で重罪の建造物侵入罪で起訴されたクラレンス・アール・ギデオンは、フロリダ州法が死刑事件にのみ無料の弁護人を提供していたため、国選弁護人を拒否された。ギデオンの連邦最高裁判所への手書きの上告は、アメリカの刑事司法史上最も重大な判決の一つにつながった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/Clarence_Earl_Gideon.jpg" alt="手書きの請願でギデオン対ウェインライト判決（1963年）をもたらしたクラレンス・アール・ギデオン。" loading="lazy" />
+<figcaption>手書きの請願でギデオン対ウェインライト判決（1963年）をもたらしたクラレンス・アール・ギデオン。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Clarence_Earl_Gideon.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 貧困者弁護制度
 
 米国は貧困な被告人に弁護人を提供するために3つの主要モデルを採用している：
@@ -130,6 +136,11 @@ Gideonの保障にもかかわらず、米国の貧困者弁護は体系的な�
 | 第148条 | 弁護人と被告人の間の無制限の通信 |
 | 第148a条 | テロ事件における通信の制限 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="カールスルーエのドイツ連邦通常裁判所（Bundesgerichtshof）。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所（Bundesgerichtshof）。<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 必要的弁護（Notwendige Verteidigung、第140条）
 
 ドイツ法は指定された状況において弁護人の選任を義務づけている：
@@ -166,6 +177,11 @@ Gideonの保障にもかかわらず、米国の貧困者弁護は体系的な�
 ### Salduz v. Turkey [GC]（申立番号36391/02、2008年）
 
 大法廷は、弁護士へのアクセスは最初の警察取調から提供されなければならないと判示した。ただし、この権利を制限する「やむを得ない理由」がある場合はこの限りでない。裁判所は、弁護士へのアクセス権が単なる抽象的な保障ではなく、実際的かつ実効的な要件であることを確立した。弁護士へのアクセスなしに得られた供述は有罪判決の根拠として使用してはならない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="サルドゥズ対トルコ事件を判断した欧州人権裁判所大法廷の法廷。" loading="lazy" />
+<figcaption>サルドゥズ対トルコ事件を判断した欧州人権裁判所大法廷の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### Ibrahim and Others v. United Kingdom [GC]（申立番号50541/08、2016年）
 

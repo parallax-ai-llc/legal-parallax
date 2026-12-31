@@ -4,7 +4,8 @@ name: "Right to Water: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Human Rights Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Communal_tap_for_drinking_water_%282941731238%29.jpg/1280px-Communal_tap_for_drinking_water_%282941731238%29.jpg"
+imageCredit: "SuSanA Secretariat, <a href=\"https://commons.wikimedia.org/wiki/File:Communal_tap_for_drinking_water_(2941731238).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Human_right_to_water_and_sanitation"
 lastUpdated: "2026-03-16"
@@ -81,6 +82,11 @@ The United States has no recognized constitutional right to water at either the 
 
 The Flint, Michigan, water crisis (2014-2019), in which the city's water source was switched to the Flint River without proper corrosion control treatment, resulting in lead contamination affecting over 100,000 residents, became a defining moment for water rights discourse in the United States.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Flint-water-treatment-plant-tower.jpg/1280px-Flint-water-treatment-plant-tower.jpg" alt="The water tower of the Flint water treatment plant." loading="lazy" />
+<figcaption>The water tower of the Flint water treatment plant.<span class="credit">U.S. Environmental Protection Agency, <a href="https://commons.wikimedia.org/wiki/File:Flint-water-treatment-plant-tower.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Concerned Pastors for Social Action v. Khouri, No. 16-10277 (E.D. Mich. 2016):** Plaintiffs alleged that Flint's contaminated water violated their due process and equal protection rights under the Fourteenth Amendment. While the court permitted some claims to proceed, it did not establish a freestanding constitutional right to clean water. The Sixth Circuit's subsequent rulings in related cases recognized qualified immunity for some government officials while allowing some claims to proceed.
 
 **Flint Water Cases (In re Flint Water Cases, No. 5:16-cv-10444, E.D. Mich.):** A consolidated class action resulting in a $626 million settlement (approved 2021), with 80% allocated to children affected by lead exposure. The settlement, while the largest in Michigan's history, was based on state tort claims rather than constitutional rights.
@@ -154,6 +160,11 @@ The CESCR interpreted Articles 11 and 12 of the ICESCR as implicitly guaranteein
 
 The recast Drinking Water Directive, adopted on December 16, 2020, is the first EU legislation to explicitly reference the human right to water.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Drinking_water.jpg" alt="Drinking water from the tap." loading="lazy" />
+<figcaption>Drinking water from the tap.<span class="credit">Alex Anlicker, <a href="https://commons.wikimedia.org/wiki/File:Drinking_water.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 - **Recital 2:** "The European Parliament called for the Commission and the Member States to recognise the right to water and sanitation as a human right."
 - **Article 16 (Access to Water Intended for Human Consumption):** Member states shall take necessary measures to improve or maintain access to water for all, in particular for vulnerable and marginalized groups. Member states shall identify and take measures to improve access for persons without access or with limited access, including vulnerable and marginalized groups.
 - **Article 16(2):** Member states shall ensure that the price of water services is affordable and does not prevent persons from having access to water.
@@ -164,6 +175,11 @@ The recast Drinking Water Directive, adopted on December 16, 2020, is the first 
 The ECHR does not contain a specific right to water, but the Court has addressed water access under several Convention provisions:
 
 **Article 3 (Prohibition of Inhuman Treatment):** In Hristovi v. Bulgaria (Application No. 42697/05, 2012), the Court found a violation of Article 3 where authorities cut off the water supply to Roma settlements, holding that deliberate deprivation of water access constitutes inhuman treatment.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 8 (Right to Respect for Private and Family Life):** In Dubetska and Others v. Ukraine (Application No. 30499/03, 2011), the Court found a violation of Article 8 where coal mining operations contaminated the applicants' water supply and the state failed to take adequate measures to protect the affected community. The Court held that severe environmental pollution may affect individuals' well-being and prevent them from enjoying their homes.
 

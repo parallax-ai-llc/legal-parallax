@@ -4,7 +4,8 @@ name: "아동 노동: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["노동법", "아동 권리", "국제 인권"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/ILO_Geneva_%28cropped_to_16by9%29.JPG/1280px-ILO_Geneva_%28cropped_to_16by9%29.JPG"
+imageCredit: "BiiJii, <a href=\"https://commons.wikimedia.org/wiki/File:ILO_Geneva_(cropped_to_16by9).JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_labour"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 아동 노동 규제는 근로기준법 제5장에 의해 규율되며, 미성년자에게 금지되는 유해 직종을 명시한 근로기준법 시행령이 이를 보충한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG/1280px-Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG" alt="정부세종청사의 고용노동부" loading="lazy" />
+<figcaption>고용노동부는 근로기준법상 최저 취업연령, 취직인허증, 연소자 근로시간 규정을 집행한다.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Employment_%26_Labor_(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 연령 요건 및 취업허가
 
@@ -62,6 +68,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 미국의 아동 노동은 1938년 공정근로기준법(FLSA)에 따라 규제되며, 주법이 추가적 보호를 제공한다. FLSA는 농업과 비농업 고용에 서로 다른 기준을 적용하여 농업 아동 노동자에 대한 보호에 상당한 격차를 만들고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_5.jpg/1280px-Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_5.jpg" alt="워싱턴 D.C.의 미국 노동부 본부 프랜시스 퍼킨스 빌딩" loading="lazy" />
+<figcaption>노동부 임금·근로시간국은 1938년 공정근로기준법(FLSA)의 아동노동 규정을 집행한다.<span class="credit">US Department of Labor, <a href="https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington,_D.C._-_5.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 비농업 고용
 
@@ -114,6 +125,11 @@ FLSA는 농업 고용에 대해 현저히 완화된 기준을 제공한다:
 
 독일의 청소년노동보호법(Jugendarbeitsschutzgesetz, JArbSchG)은 1976년 4월 12일에 제정되었으며, 청소년 근로자에 대한 포괄적 보호를 제공한다. JArbSchG는 아동(Kinder, 15세 미만 또는 의무교육 중인 자)과 청소년(Jugendliche, 의무교육을 마친 15세~17세)을 구분한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="연방의회가 있는 베를린 제국의회 의사당" loading="lazy" />
+<figcaption>청소년근로보호법(Jugendarbeitsschutzgesetz)은 1976년 연방의회에서 제정되어 오늘날까지 아동·청소년의 노동을 규율한다.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 아동(15세 미만)에 대한 금지 및 예외
 
 **일반적 금지(§ 5(1) JArbSchG):** 아동의 고용은 금지된다.
@@ -152,6 +168,11 @@ FLSA는 농업 고용에 대해 현저히 완화된 기준을 제공한다:
 ### EU 지침 94/33/EC
 
 1994년 6월 22일 채택된 직장에서의 청소년 보호에 관한 지침 94/33/EC는 EU 전역의 최소 기준을 설정한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="스트라스부르 유럽의회 반원형 회의장" loading="lazy" />
+<figcaption>연소근로자 보호에 관한 지침 94/33/EC는 모든 EU 회원국이 국내법으로 전환해야 하는 최저 기준을 정한다.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **최소 연령(제4조):** 회원국은 아동(15세 미만 또는 의무교육 연령)의 고용을 금지해야 한다. 경미한 근로는 13세부터 허용될 수 있다(엄격한 조건 하에 문화, 예술, 스포츠 또는 광고 활동은 12세부터).
 

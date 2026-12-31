@@ -4,7 +4,8 @@ name: "개인정보 보호 및 프라이버시법: 글로벌 사우스 법률 �
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "기술법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Aadhaar_enrollment_drive-10.jpg/1280px-Aadhaar_enrollment_drive-10.jpg"
+imageCredit: "Ravishyam Bangalore, <a href=\"https://commons.wikimedia.org/wiki/File:Aadhaar_enrollment_drive-10.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Information_privacy_law"
 lastUpdated: "2026-03-17"
@@ -82,6 +83,11 @@ DPDPA는 GDPR 및 이전 인도 제안과 비교하여 누락된 내용이 주�
 - **WhatsApp 개인정보 처리방침 이의(2021):** 델리 고등법원과 공정거래위원회(CCI) 모두 Meta와의 데이터 공유를 요구하는 WhatsApp의 2021년 개인정보 처리방침 업데이트를 면밀히 조사했다. CCI는 개인정보 처리방침과 관련된 반경쟁적 행위로 WhatsApp에 INR 213 crore의 과태료를 부과했다.
 - **Pegasus 스파이웨어 조사(2021-2022):** 대법원은 언론인, 정치인, 활동가에 대한 Pegasus 스파이웨어 사용 의혹을 조사하기 위해 기술위원회를 구성하여, 감시 권한과 Puttaswamy에서 확립된 프라이버시권 사이의 긴장을 부각시켰다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="푸타스와미 판결(2017)에서 프라이버시를 기본권으로 인정한 인도 대법원" loading="lazy" />
+<figcaption>푸타스와미 판결(2017)에서 프라이버시를 기본권으로 인정한 인도 대법원<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 아프리카(나이지리아와 남아프리카공화국)
 
 ### 남아프리카공화국
@@ -100,6 +106,11 @@ DPDPA는 GDPR 및 이전 인도 제안과 비교하여 누락된 내용이 주�
 - **법무부 및 헌정개발부 데이터 침해(2021):** 랜섬웨어 공격으로 Master's Office 시스템(유언장, 유산, 신탁)의 개인정보가 침해되었다. Information Regulator는 POPIA 집행 권한의 첫 주요 행사로서 집행 통지를 발행했다.
 - **TransUnion Africa 데이터 침해(2022):** Information Regulator는 N4ughtySec 그룹의 사이버 공격으로 5,400만 건의 기록이 영향을 받은 데이터 침해를 조사했다. Regulator는 모든 영향 받은 정보주체에게 통지하고 강화된 보안 조치를 시행하도록 집행 통지를 발행했다.
 - **Information Regulator v. Department of Home Affairs(2023):** Information Regulator는 Smart ID Card 시스템을 위한 생체정보 처리에서 POPIA 미준수에 대해 내무부에 집행 조치를 취했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="요하네스버그 컨스티튜션 힐의 남아프리카공화국 헌법재판소" loading="lazy" />
+<figcaption>요하네스버그 컨스티튜션 힐의 남아프리카공화국 헌법재판소<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 나이지리아
 

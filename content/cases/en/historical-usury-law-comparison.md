@@ -4,7 +4,8 @@ name: "Usury Law: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Financial Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg/1280px-Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg"
+imageCredit: "Quinten Metsys, <a href=\"https://commons.wikimedia.org/wiki/File:Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Usury"
 lastUpdated: "2026-03-16"
@@ -46,6 +47,11 @@ These differential rates -- higher for grain than silver -- reflect the seasonal
 
 **Neo-Babylonian period**: Interest practices continued to be regulated. The rates remained remarkably stable over centuries, with 20% for silver and 33 1/3% for grain persisting as customary maxima. Cornelia Wunsch's studies of neo-Babylonian business archives (particularly the Egibi banking house) document sophisticated credit instruments, compound interest calculations, and diversified lending practices.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Cuneiform_tablet-_loan_of_silver_MET_ME86_11_224.jpg" alt="A Babylonian cuneiform tablet recording a loan of silver (Metropolitan Museum of Art)." loading="lazy" />
+<figcaption>A Babylonian cuneiform tablet recording a loan of silver (Metropolitan Museum of Art).<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_loan_of_silver_MET_ME86_11_224.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### Biblical Prohibitions
 
 Ancient Israelite law prohibited interest between Israelites but permitted it in dealings with foreigners:
@@ -79,6 +85,11 @@ This differentiation by transaction type and borrower status anticipated modern 
 ### Philosophical Background
 
 Aristotle's critique of usury in the Politics (1258b) -- that money is by nature barren and cannot breed (tokos, the Greek word for interest, also means "offspring") -- profoundly influenced Western thought. For Aristotle, using money to generate more money (chrematistics) was unnatural, as money was invented merely as a medium of exchange. This philosophical argument, transmitted through Boethius and the medieval translations, became a cornerstone of the canonical prohibition. However, Aristotle's hostility to chrematistics did not directly translate into legal prohibition in ancient Greece or Rome, where interest was consistently permitted within regulated limits.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Aristotle_Altemps_Inv8575.jpg/1280px-Aristotle_Altemps_Inv8575.jpg" alt="Bust of Aristotle, who condemned interest as the unnatural breeding of money (Palazzo Altemps, Rome)." loading="lazy" />
+<figcaption>Bust of Aristotle, who condemned interest as the unnatural breeding of money (Palazzo Altemps, Rome).<span class="credit">After Lysippos, <a href="https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## East Asian Law
 
@@ -158,6 +169,11 @@ The canonical prohibition of usury evolved through several stages:
 
 **Thomistic analysis**: Thomas Aquinas provided the definitive philosophical framework in the Summa Theologiae (II-II, q. 78). Following Aristotle, Aquinas argued that money is a consumptible good (consumed in its use, like food or wine), and charging for its "use" in a loan (mutuum) is therefore charging for something that does not exist -- the separate use of a thing that has no use apart from its consumption. This was unjust: it was selling what does not belong to the seller.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Gratian.jpg" alt="Gratian, compiler of the Decretum (c. 1140), the foundation of classical canon law, in a 13th-century manuscript." loading="lazy" />
+<figcaption>Gratian, compiler of the Decretum (c. 1140), the foundation of classical canon law, in a 13th-century manuscript.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Gratian.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### The Framework of Exceptions
 
 Despite the absolute prohibition in theory, medieval jurists developed an elaborate framework of exceptions that permitted interest in practice:
@@ -201,6 +217,11 @@ The common law courts developed sophisticated doctrines for detecting and voidin
 ### Jeremy Bentham and Deregulation
 
 Jeremy Bentham's *Defence of Usury* (1787) provided the philosophical foundation for repeal. Bentham argued that the usury laws were paternalistic, inefficient, and counterproductive: they reduced the supply of credit, drove lending underground, and prevented legitimate commercial transactions. Adam Smith, who generally opposed monopolies and regulation, had maintained a qualified defense of usury laws (Wealth of Nations, Book II, Chapter IV), but Bentham's arguments prevailed. The Usury Laws Repeal Act 1854 (17 & 18 Vict., c. 90) abolished all remaining usury restrictions in England, completing the transition from prohibition to free-market lending that had begun three centuries earlier.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c8/Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg" alt="Jeremy Bentham, author of Defence of Usury (1787), by Henry William Pickersgill." loading="lazy" />
+<figcaption>Jeremy Bentham, author of Defence of Usury (1787), by Henry William Pickersgill.<span class="credit">Henry William Pickersgill, <a href="https://commons.wikimedia.org/wiki/File:Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## Historical Significance and Modern Legacy
 

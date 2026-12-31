@@ -4,7 +4,8 @@ name: "가격담합 및 카르텔 규제: 국가 간 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "경쟁법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg"
+imageCredit: "EmDee, <a href=\"https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Price_fixing"
 lastUpdated: "2026-03-16"
@@ -117,6 +118,11 @@ KFTC는 국제적 모범 사례에 따른 자진신고자 감면제도를 운영
 
 법무부 반독점국은 반독점법의 배타적 연방 형사 집행 기관이다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg" alt="워싱턴 D.C.의 미국 법무부 청사(로버트 F. 케네디 빌딩)." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 법무부 청사(로버트 F. 케네디 빌딩).<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **조사 도구:**
 - 대배심 소환장
 - FBI 수색 영장
@@ -158,6 +164,11 @@ KFTC는 국제적 모범 사례에 따른 자진신고자 감면제도를 운영
 ### 주요 사건
 
 **United States v. Socony-Vacuum Oil Co., 310 U.S. 150 (1940):** 대법원은 수평적 가격담합에 대한 당연위법 원칙을 확립하여, "주간 또는 외국 통상에서 상품의 가격을 인상, 인하, 고정, 연동 또는 안정시킬 목적과 효과로 형성된 결합은 당연위법이다"라고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **United States v. AU Optronics Corp., 785 F.3d 459 (9th Cir. 2015):** 제9순회 항소법원은 전 세계 LCD 패널 가격담합 공모에 참여한 AU Optronics에 대한 형사 유죄 판결과 5억 달러 벌금을 인정하였다.
 
@@ -241,6 +252,11 @@ KFTC는 국제적 모범 사례에 따른 자진신고자 감면제도를 운영
 (c) 시장 또는 공급원을 분할하는 것;
 (d) 동등한 거래에 대해 다른 거래 당사자에게 상이한 조건을 적용하여 경쟁상 불이익을 주는 것;
 (e) 그 성질이나 상관행에 의해 계약의 대상과 관련이 없는 보충적 의무의 수락을 계약 체결 조건으로 하는 것."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="룩셈부르크의 유럽연합 사법재판소." loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소.<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **목적에 의한 제한:** 사법재판소는 가격담합, 입찰 담합, 시장 분할, 생산량 제한이 시장 분석 없이도 유해한 것으로 추정되는 목적에 의한 제한을 구성한다고 일관되게 판시해왔다. Expedia Inc. v. Autorité de la concurrence, Case C-226/11 (2012)에서 사법재판소는 목적에 의해 경쟁을 제한하는 합의는 당사자의 시장 점유율에 관계없이 항상 제101조 제1항에 의해 규율될 수 있다고 확인하였다.
 

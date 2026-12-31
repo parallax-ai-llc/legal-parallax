@@ -4,7 +4,8 @@ name: "멸종위기종 보호: 관할권별 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["환경법", "생물다양성 보전", "야생생물 보호"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Northern_Spotted_Owl.USFWS.jpg/1280px-Northern_Spotted_Owl.USFWS.jpg"
+imageCredit: "Hollingsworth, John and Karen; photo by USFS Region 5 (Pacific Southwest), <a href=\"https://commons.wikimedia.org/wiki/File:Northern_Spotted_Owl.USFWS.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Endangered_species"
 lastUpdated: "2026-03-11"
@@ -70,6 +71,11 @@ lastUpdated: "2026-03-11"
 
 연방 기관은 자신이 허가, 자금 지원 또는 수행하는 모든 행위가 등재된 종의 "존속을 위험에 빠뜨리"거나 주요 서식지의 "파괴 또는 불리한 변경"을 초래하지 않도록 보장하기 위해 FWS/NMFS와 협의해야 한다. 협의 결과 생물학적 의견서(BiOp)가 작성되며, 여기에는 달리 적법한 활동에 부수하여 발생하는 제한적 포획을 허가하는 부수적 포획 진술서가 포함될 수 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Tellico_Dam.jpg/1280px-Tellico_Dam.jpg" alt="TVA 대 힐 사건(1978)으로 공사가 중단되었던 리틀테네시강의 텔리코 댐." loading="lazy" />
+<figcaption>TVA 대 힐 사건(1978)으로 공사가 중단되었던 리틀테네시강의 텔리코 댐.<span class="credit">Tennessee Valley Authority, <a href="https://commons.wikimedia.org/wiki/File:Tellico_Dam.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 제9조 -- 포획 금지
 
 ESA는 "포획(take)"을 "괴롭힘, 피해, 추적, 사냥, 사격, 상해, 살해, 포획, 채집 또는 이러한 행위를 시도하는 것"을 포함하도록 광범위하게 정의한다. FWS 규정은 "피해(harm)"를 야생생물을 살해하거나 부상시키는 상당한 서식지 변경을 포함하는 것으로 추가 정의한다(50 C.F.R. 17.3).
@@ -77,6 +83,11 @@ ESA는 "포획(take)"을 "괴롭힘, 피해, 추적, 사냥, 사격, 상해, 살
 ### 주요 판례
 
 **Tennessee Valley Authority v. Hill, 437 U.S. 153 (1978):** 연방대법원은 달팽이물고기(snail darter)를 보호하기 위해 거의 완공된 텔리코 댐의 건설을 중단시키면서, ESA의 문언이 "멸종위기종 보전을 위해 제정된 가장 포괄적인 입법"이며 법원은 종 보전에 대한 경제적 비용을 형량할 재량이 없다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8d/Percina_tanasi.jpg" alt="TVA 대 힐 사건의 중심이 된 멸종위기 어류 스네일 다터(Percina tanasi)." loading="lazy" />
+<figcaption>TVA 대 힐 사건의 중심이 된 멸종위기 어류 스네일 다터(Percina tanasi).<span class="credit">US Fish and Wildlife Service, <a href="https://commons.wikimedia.org/wiki/File:Percina_tanasi.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Babbitt v. Sweet Home Chapter of Communities for a Great Oregon, 515 U.S. 687 (1995):** 법원은 FWS의 "피해(harm)" 정의가 상당한 서식지 변경을 포함한다는 것을 유지하여, 포획 금지의 광범위한 범위를 확인하였다.
 
@@ -136,6 +147,11 @@ ESA는 "포획(take)"을 "괴롭힘, 피해, 추적, 사냥, 사격, 상해, 살
 ### CJEU 집행
 
 EU사법재판소는 자연 지침을 적극적으로 집행해 왔다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소." loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Commission v. Ireland (C-418/04, 2007):** 아일랜드가 충분한 특별보전지역 지정과 적절한 평가 요건의 이행에 체계적으로 실패하여 서식지지침을 위반한 것으로 판시되었다.
 

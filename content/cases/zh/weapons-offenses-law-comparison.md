@@ -4,7 +4,8 @@ name: "武器犯罪：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "枪支管制", "公共安全"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg"
+imageCredit: "颐园居, <a href=\"https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gun_control"
 lastUpdated: "2026-03-11"
@@ -69,6 +70,11 @@ lastUpdated: "2026-03-11"
 ### 重要案例和执法
 
 由于民用枪支的近乎完全禁止，韩国的武器案件相对罕见，通常涉及有组织犯罪、脱北者或军事人员。韩国国家警察厅维持严格监督，定期检查持证枪支持有人并维护全面登记。韩国的枪支凶杀率是世界上最低的之一，在5100多万人口中每年枪支死亡少于10起。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="首尔韩国大法院" loading="lazy" />
+<figcaption>韩国大法院，《枪炮、刀剑、火药类安全管理法》案件的终审法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 美国
 
@@ -172,6 +178,11 @@ WaffG根据所需监管程度将武器分类：
 
 **联邦行政法院，BVerwG 6 C 24/06：** 联邦行政法院讨论了《武器法》下可靠性要求的范围，确立武器主管机关在评估申请人是否对公共安全构成风险方面有广泛裁量权，疑问应不利于申请人解决。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Bundesverwaltungsgericht_%28Deutschland%29.JPG/1280px-Bundesverwaltungsgericht_%28Deutschland%29.JPG" alt="莱比锡德国联邦行政法院" loading="lazy" />
+<figcaption>莱比锡联邦行政法院(BVerwG)，界定了《武器法》下枪支许可的“可靠性”要件。<span class="credit">Manecke, <a href="https://commons.wikimedia.org/wiki/File:Bundesverwaltungsgericht_(Deutschland).JPG">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR与欧盟
 
 ### 欧盟武器指令框架
@@ -221,6 +232,11 @@ WaffG根据所需监管程度将武器分类：
 ### CJEU武器指令判例
 
 **Czech Republic v. European Parliament and Council of the European Union (Case C-482/17, 2019)：** 捷克共和国质疑指令2017/853的合法性，认为欧盟无权施加这些限制，这些措施不成比例。欧盟法院驳回了整个诉讼，将该指令支持为根据TFEU第114条的有效内部市场措施。法院认为欧盟立法者在追求打击非法武器贩运的目标方面有广泛的裁量权，对民用枪支的限制与改善公共安全的合法目标相称。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg" alt="卢森堡欧盟法院" loading="lazy" />
+<figcaption>驳回捷克诉请、维持2017年《枪支指令》修订的欧盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

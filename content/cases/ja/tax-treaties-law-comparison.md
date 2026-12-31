@@ -4,7 +4,8 @@ name: "租税条約：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "国際税法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Ch%C3%A2teau_de_la_Muette,_Paris_19_March_2019_001.jpg/1280px-Ch%C3%A2teau_de_la_Muette,_Paris_19_March_2019_001.jpg"
+imageCredit: "MySociety, <a href=\"https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_19_March_2019_001.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tax_treaty"
 lastUpdated: "2026-03-16"
@@ -109,6 +110,11 @@ IRC Section 871(h)および881(c)に基づき、米国は条約規定にかか�
 
 **Boulez v. Commissioner, 83 T.C. 584 (1984):** 租税裁判所は指揮者ピエール・ブーレーズへの支払いが米独租税条約上ロイヤルティに該当するか人的役務所得に該当するかを検討し、源泉徴収税率の決定における条約上の所得分類の重要性を示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Pierre_Boulez_1968.jpg/1280px-Pierre_Boulez_1968.jpg" alt="ピエール・ブーレーズ" loading="lazy" />
+<figcaption>指揮者ピエール・ブーレーズ。Boulez v. Commissioner(1984)では米国での録音報酬が条約上免税の使用料ではなく人的役務所得とされた。<span class="credit">Joost Evers (ANEFO), <a href="https://commons.wikimedia.org/wiki/File:Pierre_Boulez_1968.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></span></figcaption>
+</figure>
+
 **National Westminster Bank, PLC v. United States, 512 F.3d 1347 (Fed. Cir. 2008):** 連邦巡回裁判所は支店利益税に関する条約上の特典と国内規定との相互関係を扱い、無差別条項と国内の濫用防止規則との関係を明確化した。
 
 ## ドイツ
@@ -139,6 +145,11 @@ IRC Section 871(h)および881(c)に基づき、米国は条約規定にかか�
 **BFH判決 I R 75/09 (2013):** 裁判所は、外国企業がドイツ国内のサーバーインフラを使用した場合、企業がサーバーに対する実効的な支配を有していればPEを構成し得ると判示し、電子商取引に関するOECDコメンタリーのガイダンスを適用した。
 
 **BFH判決 I R 54/14 (2016):** 独立代理人の例外を扱い、ドイツにおいて契約の交渉および締結の広範な権限を有する代理人は、他の本人も代理していたにもかかわらず、従属代理人PEを構成すると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Bundesfinanzhof_M%C3%BCnchen_1.jpg/1280px-Bundesfinanzhof_M%C3%BCnchen_1.jpg" alt="ミュンヘンのドイツ連邦財政裁判所" loading="lazy" />
+<figcaption>ミュンヘンのドイツ連邦財政裁判所<span class="credit">Ricardalovesmonuments, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_M%C3%BCnchen_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 条約濫用防止
 
@@ -205,6 +216,11 @@ MLI（2017年6月7日署名開放；2018年7月1日発効）は、二国間再�
 ### ECHRと租税条約紛争
 
 **Stec v. United Kingdom (Application No. 65731/01, 2006):** 直接的な租税条約事案ではないが、大法廷による財政政策の評価の余地に関する議論は、条約上の特典紛争に適用されてきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="ストラスブールの欧州人権裁判所の建物" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の建物<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **National & Provincial Building Society v. United Kingdom (Application No. 21319/93, 1997):** 裁判所は意図しない税の抜け穴を塞ぐために制定された遡及的税法を支持し、国家は税制を設計する上で広い裁量を有すると確立した。これは条約の無効化の状況に関連している。
 

@@ -4,7 +4,8 @@ name: "報道の自由：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["憲法", "メディア法", "表現の自由"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Double_Octuple_Newspaper_Press.jpg/1280px-Double_Octuple_Newspaper_Press.jpg"
+imageCredit: "Sue Clark, <a href=\"https://commons.wikimedia.org/wiki/File:Double_Octuple_Newspaper_Press.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_the_press"
 lastUpdated: "2026-03-11"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-11"
 
 韓国の刑事名誉毀損制度は報道の自由に対する最も重大な法的脅威となっている。刑法（형법）第307条は公然と事実を摘示して名誉を毀損する行為を犯罪とし、真実の陳述に対して2年以下の懲役、虚偽の陳述に対して5年以下の懲役を科している。第309条は出版物による名誉毀損に対して加重刑罰を科しており、真実の陳述に対して3年以下の懲役、虚偽の陳述に対して7年以下の懲役としている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="ソウルにある韓国憲法裁判所の庁舎" loading="lazy" />
+<figcaption>ソウルにある韓国憲法裁判所の庁舎<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 大法院（대법원）は「公益」の抗弁を発展させ、陳述が公共の利益に関する事項に関わり、発言者が陳述を真実と信じる合理的根拠を有していた場合、名誉毀損は処罰されないとしている。しかし、立証責任は被告に課されており、ジャーナリストに対する非対称的な圧力を生じさせている。
 
 ### 近年の動向
@@ -56,6 +62,11 @@ lastUpdated: "2026-03-11"
 
 **Nebraska Press Association v. Stuart, 427 U.S. 539 (1976)：** 裁判所は刑事事件の報道を禁止する口頭弁論禁止命令を違憲と判断し、言論に対する事前抑制は「修正第1条の権利に対する最も深刻かつ最も許容し難い侵害」であり、違憲の推定を受けると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Affidavit_signed_by_Robert_Smith_in_the_Pentagon_Papers_Case.jpg/1280px-Affidavit_signed_by_Robert_Smith_in_the_Pentagon_Papers_Case.jpg" alt="ペンタゴン・ペーパーズ事件(ニューヨーク・タイムズ対合衆国、1971年)で提出された宣誓供述書" loading="lazy" />
+<figcaption>ペンタゴン・ペーパーズ事件(ニューヨーク・タイムズ対合衆国、1971年)で提出された宣誓供述書<span class="credit">RHDavis720, <a href="https://commons.wikimedia.org/wiki/File:Affidavit_signed_by_Robert_Smith_in_the_Pentagon_Papers_Case.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 取材源保護
 
 連邦最高裁判所はBranzburg v. Hayes, 408 U.S. 665 (1972)において、5対4で、記者には大陪審での証言を拒否する修正第1条上の特権はないと判示した。しかし、パウエル裁判官の同意意見は衡量テストを示唆し、下級裁判所がこれを採用してきた。2026年時点で、49州とコロンビア特別区がジャーナリストに対する様々な程度の取材源保護を提供するシールド法を制定しているが、連邦シールド法は存在しない。PRESS法が連邦議会に提出されたが成立には至っていない。
@@ -73,6 +84,11 @@ lastUpdated: "2026-03-11"
 ### シュピーゲル判決（BVerfGE 20, 162 (1966)）
 
 連邦憲法裁判所のシュピーゲル判決は、ドイツにおける報道の自由に関する基礎的判例である。1962年、デア・シュピーゲル誌の編集部が捜索を受け、編集長ルドルフ・アウグシュタインが逮捕された。これは、政府が国家機密を含むと主張したNATO防衛計画に関する記事の掲載がきっかけであった。裁判所は、自由な報道は民主国家において不可欠な機能を果たしており、報道の自由に対する制限は厳格に限定され、厳密に比例的でなければならないと判示した。本判決は、民主的統治の構造的要素としての報道の自由の制度的保障（institutionelle Garantie）を確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Spiegel_Building_Hamburg_1.jpg" alt="ハンブルクの旧シュピーゲル社屋。1962年のシュピーゲル事件は1966年の連邦憲法裁判所シュピーゲル判決につながった" loading="lazy" />
+<figcaption>ハンブルクの旧シュピーゲル社屋。1962年のシュピーゲル事件は1966年の連邦憲法裁判所シュピーゲル判決につながった<span class="credit">SKopp, <a href="https://commons.wikimedia.org/wiki/File:Spiegel_Building_Hamburg_1.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 取材源保護（Zeugnisverweigerungsrecht）
 
@@ -99,6 +115,11 @@ lastUpdated: "2026-03-11"
 **Magyar Helsinki Bizottság v. Hungary (Application No. 18030/11, 大法廷, 2016)：** 大法廷は、第10条に基づく国家保有情報へのアクセス権を認め、公的議論への貢献を目的としてNGOが要請した情報の提供を拒否することは第10条の権利への介入を構成し得ると判示した。
 
 **Sedletska v. Ukraine (Application No. 42634/18, 2021)：** 裁判所は、取材源を特定するためにジャーナリストの電話記録へのアクセスを検察官に認めたウクライナの裁判所の命令は第10条に違反すると認定し、取材源保護の本質的性質を再確認した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所(人権宮)" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所(人権宮)<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU メディア自由法
 

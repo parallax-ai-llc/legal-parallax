@@ -4,7 +4,8 @@ name: "조직범죄: 관할권별 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "조직범죄", "RICO"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/57/Mafioso_Joseph_Valachi_%28cropped%29.jpg"
+imageCredit: "Warren K. Leffler, <a href=\"https://commons.wikimedia.org/wiki/File:Mafioso_Joseph_Valachi_(cropped).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Organized_crime"
 lastUpdated: "2026-03-11"
@@ -65,6 +66,11 @@ lastUpdated: "2026-03-11"
 
 한국 법원은 역사적으로 조직범죄에 대해 엄격한 입장을 취하여 왔다. 대법원 사법연수원은 범죄단체가 제기하는 조직적 위협과 피고인의 개인적 책임을 모두 고려하는 비례적 양형의 필요성을 강조하였다. 헌법재판소는 비례의 원칙(비례의 원칙) 및 무죄추정의 원칙에 기초한 도전에 대해 폭력행위법의 강화된 형벌 규정을 합헌으로 판단하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울의 대법원 청사" loading="lazy" />
+<figcaption>서울 서초동의 대법원.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 법적 체계
@@ -87,6 +93,11 @@ RICO의 정의 구조는 그 운영의 기초이다:
 | RICO 위반(전제범죄가 무기징역인 경우) | § 1963(a) | 무기징역 |
 | 형사 몰수 | § 1963(a) | 모든 RICO 수익 및 이익의 의무적 몰수 |
 | RICO 위반 공모 | § 1962(d) | 실질적 RICO 범죄와 동일한 처벌 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b6/John_Gotti_FBI_booking_%28cropped%29_2.jpg" alt="FBI가 촬영한 존 고티의 수감 사진" loading="lazy" />
+<figcaption>1992년 RICO 위반으로 유죄 판결을 받고 종신형을 선고받은 감비노 패밀리 두목 존 고티.<span class="credit">FBI New York, <a href="https://commons.wikimedia.org/wiki/File:John_Gotti_FBI_booking_(cropped)_2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 민사 RICO(18 U.S.C. Section 1964)
 
@@ -148,6 +159,11 @@ RICO를 보완하여, 계속적 범죄 기업 법률은 마약 밀매 조직을 
 - **BGH, 2023년 6월 1일(3 StR 414/22):** 법원은 독일에서 터키로 총 3억 5,600만 유로 이상의 자산을 이전한 하왈라 은행 네트워크에 관여한 피고인의 유죄 판결을 확인하였다. 법원은 이 집단이 제129조 제2항의 범죄조직에 해당하며, 지속적으로 설계된 상위의 공동 이익을 가진 조직화된 집단의 요건을 충족한다고 확인하였다.
 - **BGH, 2023년 6월 28일(3 StR 4003/20):** 법원은 순전히 온라인 통신의 경우에도 제129조의 법적 요건이 충족될 수 있다고 판결하여, 물리적 만남이나 전통적 계층 구조 없이 운영되는 디지털 시대 범죄 네트워크에 대한 이 규정의 적용 가능성을 크게 확대하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="카를스루에의 연방대법원(BGH) 청사" loading="lazy" />
+<figcaption>카를스루에의 연방대법원(Bundesgerichtshof).<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 제129b조 -- 외국 범죄 및 테러 결사
 
 제129b조는 제129조 및 제129a조에 따른 형사 책임을 독일 외부에 근거지를 둔 조직에까지 확장한다. 제129b조에 따른 기소는 연방법무부의 허가를 요구하여 독일 형사 관할권을 외국 단체에 확장하기 전에 정치적-법적 검문 지점을 보장한다. 이 규정은 이슬람국가(IS)와 PKK 관련 사건을 포함한 외국 테러 조직 관련 기소에 광범위하게 사용되었다.
@@ -197,12 +213,22 @@ RICO를 보완하여, 계속적 범죄 기업 법률은 마약 밀매 조직을 
 - 사이버 공격, 사기 계획, 아동 성적 착취를 포함한 온라인 위협이 전례 없는 규모에 도달하였다.
 - 마약 밀매, 이주민 밀수, 화기 밀매, 폐기물 범죄에서의 물리적 위협이 지속된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg" alt="헤이그의 유로폴 본부" loading="lazy" />
+<figcaption>EU 중대·조직범죄 위협평가(EU-SOCTA)를 발간하는 헤이그의 유로폴 본부.<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_931.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 유로폴과 유로저스트
 
 EU의 조직범죄 대처를 위한 운영 체계는 두 핵심 기관에 의존한다:
 
 - **유로폴**(유럽연합 법집행협력기구): 정보 분석을 제공하고, 국경 간 작전을 조정하며, 유로폴 정보 시스템을 유지한다. 유로폴은 독자적인 체포 또는 수사 권한을 보유하지 않으나 공동수사팀(JIT)과 분석 지원을 통해 회원국 법 집행을 지원한다.
 - **유로저스트**(유럽연합 형사사법협력기구): 국경 간 조직범죄 사건에서 회원국 간의 사법 협력을 촉진하고, 사법공조 요청을 지원하며, 병행 기소를 조정한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Eurojust-building-2017.jpg" alt="헤이그의 유로저스트 청사" loading="lazy" />
+<figcaption>EU 회원국 간 국경을 넘는 기소를 조율하는 헤이그의 유로저스트 청사.<span class="credit">Eurojust, <a href="https://commons.wikimedia.org/wiki/File:Eurojust-building-2017.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### ECHR 판례
 
@@ -215,6 +241,11 @@ EU의 조직범죄 대처를 위한 운영 체계는 두 핵심 기관에 의존
 **제11조 -- 결사의 자유:** 제11조는 결사의 자유에 대한 권리를 보호하지만, 무질서 또는 범죄의 방지를 위해 "법률에 의해 규정되고 민주주의 사회에서 필요한" 제한을 허용한다. 재판소는 범죄조직을 구성하는 것으로 밝혀진 단체의 해산을 인정하였으나, 간섭이 비례적이고 사법적 심사에 종속될 것을 조건으로 하였다.
 
 **제1의정서 제1조 -- 재산의 보호:** 자산 추징 조치는 비례의 원칙을 준수해야 한다. 재판소는 조직범죄 사건에서의 추징 명령이 범죄 퇴치의 공익과 개인의 재산 평온 향유에 대한 권리 사이에 공정한 균형을 이루는지 검토하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

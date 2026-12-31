@@ -4,7 +4,8 @@ name: "价格固定与卡特尔监管：跨法域比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "竞争法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg"
+imageCredit: "EmDee, <a href=\"https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Price_fixing"
 lastUpdated: "2026-03-16"
@@ -117,6 +118,11 @@ KFTC运营以国际最佳实践为范本的宽大处理计划：
 
 司法部反垄断局是反垄断法的唯一联邦刑事执法机构：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg" alt="华盛顿特区的美国司法部大楼(罗伯特·F·肯尼迪大楼)。" loading="lazy" />
+<figcaption>华盛顿特区的美国司法部大楼(罗伯特·F·肯尼迪大楼)。<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **调查工具：**
 - 大陪审团传票
 - FBI搜查令
@@ -158,6 +164,11 @@ KFTC运营以国际最佳实践为范本的宽大处理计划：
 ### 重要案例
 
 **United States v. Socony-Vacuum Oil Co., 310 U.S. 150 (1940)：** 最高法院确立了横向价格固定的当然违法规则，认定"以提高、压低、固定、钉住或稳定州际或国际贸易中商品价格为目的和效果而形成的联合，当然违法。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="位于华盛顿特区的美国联邦最高法院大楼。" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦最高法院大楼。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **United States v. AU Optronics Corp., 785 F.3d 459 (9th Cir. 2015)：** 第九巡回上诉法院维持了对友达光电因参与全球液晶面板价格固定共谋的刑事定罪和5亿美元罚款。
 
@@ -241,6 +252,11 @@ KFTC运营以国际最佳实践为范本的宽大处理计划：
 (c) 分割市场或供应来源；
 (d) 对等价交易中的其他交易方适用不同条件，从而使其处于竞争劣势；
 (e) 以对方接受按其性质或商业惯例与合同标的无关的附加义务作为缔约条件。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="位于卢森堡的欧盟法院。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **目的限制：** 欧盟法院一贯认定，价格固定、操纵投标、市场分割和产量限制构成目的限制，无需进行市场分析即推定有害。在 Expedia Inc. v. Autorité de la concurrence, Case C-226/11 (2012) 案中，法院确认以限制竞争为目的的协议始终可被第101条第1款所涵盖，不论当事方的市场份额如何。
 

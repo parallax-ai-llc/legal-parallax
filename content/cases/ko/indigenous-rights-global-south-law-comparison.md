@@ -4,7 +4,8 @@ name: "원주민 권리: 글로벌 남반구 법률 비교"
 date: "2026-03-17"
 nationality: "글로벌 남반구"
 occupation: ["법률 분석", "비교법", "원주민"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Acampamento_Terra_Livre_2019.jpg/1280px-Acampamento_Terra_Livre_2019.jpg"
+imageCredit: "Mídia Índia, <a href=\"https://commons.wikimedia.org/wiki/File:Acampamento_Terra_Livre_2019.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Indigenous_rights"
 lastUpdated: "2026-03-17"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-17"
 ### 실질적 자치
 
 5개 자치구 -- 티베트(시짱), 신장 위구르, 내몽골(네이멍구), 광시 좡족, 닝샤 후이족 -- 는 명목상 상당한 자치권을 행사한다. 실제로 중국공산당은 여러 메커니즘을 통해 통제를 유지한다: 당 서기(티베트와 신장에서는 항상 한족)가 정부 주석보다 더 큰 권한을 행사하며, 티베트의 "애국 교육" 캠페인은 승려와 비구니에게 달라이 라마 비난을 요구하고, 신장의 "엄타"(严厉打击) 캠페인은 위구르 문화 및 종교 관행을 표적으로 삼는다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Potala_Palace_in_Lhasa%2C_Tibet.jpg/1280px-Potala_Palace_in_Lhasa%2C_Tibet.jpg" alt="라싸의 포탈라궁" loading="lazy" />
+<figcaption>중국의 5개 성급 민족자치구 중 하나인 시짱(티베트) 자치구의 주도 라싸의 포탈라궁.<span class="credit">Jan Kranendonk, <a href="https://commons.wikimedia.org/wiki/File:Potala_Palace_in_Lhasa,_Tibet.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 2010년과 2020년의 티베트 및 신장 관련 업무회의는 가속화된 경제발전과 강화된 정치적 통제를 결합한 정책을 공식화하였다. 내몽골에서는 2020년 이전에 몽골어로 수업하던 학교에 보통화 교육을 의무화하는 정책이 드문 공개 시위를 촉발하여 문화적 자치와 국가 언어 정책 간의 긴장을 부각시켰다.
 
@@ -103,6 +109,11 @@ PESA에도 불구하고 개발 사업으로 인한 부족 강제 이주는 대�
 
 1988년 브라질 헌법 제231조와 제232조는 글로벌 남반구 헌법 중 원주민 토지 권리에 대해 가장 강력한 명문 보호를 제공한다. 제231조는 원주민이 "전통적으로 점유하는 토지에 대한 원초적 권리를 인정하며, 연방이 이를 획정하고, 보호하며, 모든 재산에 대한 존중을 보장할 의무"가 있음을 규정한다. 제231조 제1항은 전통적으로 점유된 토지를 "그들이 영구적으로 거주하는 토지, 생산 활동에 사용되는 토지, 복지와 그들의 관습, 전통에 따른 신체적, 문화적 재생산에 필요한 환경 자원의 보전에 불가결한 토지"로 정의한다. 제231조 제2항은 이러한 토지가 "영구 점유를 위한 것이며 그 안에 존재하는 토양, 하천, 호수의 부에 대한 독점적 용익권을 가진다"고 규정한다. 제232조는 원주민 공동체에 자신의 권리를 방어하기 위한 소송 당사자 적격을 부여한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Supremo_Tribunal_Federal_%281%29.jpg/1280px-Supremo_Tribunal_Federal_%281%29.jpg" alt="브라질리아의 브라질 연방대법원" loading="lazy" />
+<figcaption>2023년 원주민 토지권에 관한 마르쿠 템포랄(marco temporal) 이론을 배척한 브라질 연방대법원.<span class="credit">Jorge Luiz Castro, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_(1).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 원주민보호재단(FUNAI, 이전 명칭 FUNAI - Fundacao Nacional do Indio)은 원주민 영토의 획정을 담당한다. 2024년 기준으로 736개 원주민 영토가 획정되었거나 진행 중이며, 브라질 영토의 약 13.8%(1억 1,700만 헥타르)를 차지하고, 주로 아마존에 위치한다.
 
 시간적 기준(marco temporal) 논제 -- 원주민이 1988년 10월 5일(헌법 공포일)에 물리적으로 점유하고 있었거나 적극적으로 분쟁 중이었던 토지에 대해서만 권리를 주장할 수 있다는 주장 -- 는 농업 이익 집단이 제기하고 테메르 행정부 하의 연방법무국(AGU)이 Parecer 001/2017에서 지지하였다. 연방대법원은 RE 1.017.365(Xokleng/Terra Indigena Ibirama-Laklano 사건, 2023년 9월) 판결에서 9대 2로 시간적 기준 논제를 기각하여, 헌법의 "원초적 권리"(direitos originarios) 인정에 시간적 제한이 없다고 판시하였다. 그러나 의회는 이후 시간적 기준의 요소를 복원하는 법률 제14,701/2023호를 제정하였으며, 룰라 대통령이 부분 거부권을 행사하였고, 잔존 조항의 위헌성은 즉시 연방대법원에 제소되었다.
@@ -124,6 +135,11 @@ PESA에도 불구하고 개발 사업으로 인한 부족 강제 이주는 대�
 ### 인도네시아의 아닷 권리
 
 인도네시아의 아닷(관습법) 공동체 인정은 헌법 제18B조(2)에 따라 운영된다: "국가는 인도네시아 공화국 단일국가의 원칙과 사회적 발전에 부합하며 법률로 규율되는 한, 전통 공동체와 그들의 전통적 관습 권리를 인정하고 존중한다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Tana_Toraja%2C_Kete_Kesu%2C_tongkonan_%286823113962%29.jpg/1280px-Tana_Toraja%2C_Kete_Kesu%2C_tongkonan_%286823113962%29.jpg" alt="타나 토라자 케테 케수의 통코난 가옥" loading="lazy" />
+<figcaption>인도네시아 관습법(adat) 공동체 중 하나가 사는 술라웨시 타나 토라자의 전통 가옥 통코난.<span class="credit">Arian Zwegers, <a href="https://commons.wikimedia.org/wiki/File:Tana_Toraja,_Kete_Kesu,_tongkonan_(6823113962).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 획기적인 헌법재판소 결정 제35/PUU-X/2012호(MK 35)는 산림법(1999년 제41호)에 따라 아닷 산림(hutan adat)을 국유림으로 분류한 것을 뒤집었다. 법원은 "아닷 산림은 국유림이 아니다"라고 판시하며 관습 산림이 국가가 아닌 아닷 공동체에 속한다고 하였다. 이 결정은 잠재적으로 수백만 헥타르에 영향을 미치지만 이행은 느렸다; 2026년 초 기준으로 환경산림부의 사회임업 프로그램을 통해 공식적으로 인정된 아닷 산림은 약 13만 헥타르에 불과하였다.
 

@@ -4,7 +4,8 @@ name: "Wrongful Death: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Civil Law", "Tort Law", "Personal Injury"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Korea_Seoul_20140507_12_%2813941922320%29.jpg/1280px-Korea_Seoul_20140507_12_%2813941922320%29.jpg"
+imageCredit: "Republic of Korea from Seoul, Republic of Korea, <a href=\"https://commons.wikimedia.org/wiki/File:Korea_Seoul_20140507_12_(13941922320).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wrongful_death_claim"
 lastUpdated: "2026-03-11"
@@ -69,6 +70,11 @@ SAPA was modeled on the United Kingdom's Corporate Manslaughter and Corporate Ho
 
 **Samsung Semiconductor Worker Death Cases (2007-ongoing):** Beginning in 2007, a series of leukemia and other cancer deaths among Samsung Electronics semiconductor factory workers prompted prolonged litigation. The families of deceased workers brought wrongful death claims arguing that exposure to toxic chemicals caused their illnesses. In 2018, Samsung formally apologized and agreed to compensate affected workers and families through a mediation agreement, with individual compensation amounts reaching up to KRW 150 million per case. The cases highlighted the challenges of proving causation in occupational disease wrongful death claims.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Memorial_for_the_victims_of_the_sinking_of_the_MV_Sewol_13.JPG/1280px-Memorial_for_the_victims_of_the_sinking_of_the_MV_Sewol_13.JPG" alt="Memorial wall for the Sewol ferry victims near Danwon High School" loading="lazy" />
+<figcaption>A memorial wall near Danwon High School in Ansan for the victims of the 2014 Sewol ferry sinking, which led to extensive state and corporate liability litigation.<span class="credit">Piotrus, <a href="https://commons.wikimedia.org/wiki/File:Memorial_for_the_victims_of_the_sinking_of_the_MV_Sewol_13.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Legal Framework
@@ -121,6 +127,11 @@ The burden of proof is preponderance of the evidence (more likely than not), sig
 
 **BMW of North America, Inc. v. Gore, 517 U.S. 559 (1996):** The Supreme Court established constitutional limits on punitive damages under the Due Process Clause, holding that grossly excessive punitive damages violate the Fourteenth Amendment. While not a wrongful death case per se, the decision directly impacts punitive damages awards in wrongful death cases nationwide.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="United States Supreme Court Building" loading="lazy" />
+<figcaption>The U.S. Supreme Court, which recognized a general maritime wrongful death action in Moragne v. States Marine Lines (1970).<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Statute of Limitations
 
 Statutes of limitations for wrongful death vary significantly by state, typically ranging from 1 to 6 years:
@@ -171,6 +182,16 @@ Wrongful death cases in Germany frequently involve parallel criminal proceedings
 
 **Loveparade Disaster Litigation (2010):** Following the crowd crush at the Love Parade music festival in Duisburg on July 24, 2010, which killed 21 people and injured over 500, bereaved families pursued wrongful death claims against the event organizer and the City of Duisburg. The criminal trial, which began in 2017, was discontinued in 2020 without a verdict due to the statute of limitations, leaving civil claims as the primary avenue of accountability. The case highlighted limitations in German law regarding corporate criminal liability for mass-casualty events.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Loveparade_Gedenkst%C3%A4tte_%2827602951724%29.jpg/1280px-Loveparade_Gedenkst%C3%A4tte_%2827602951724%29.jpg" alt="Loveparade memorial in Duisburg" loading="lazy" />
+<figcaption>The memorial in Duisburg for the 21 people killed in the 2010 Love Parade crowd crush.<span class="credit">RundschauDuisburg from Duisburg, Deutschland, <a href="https://commons.wikimedia.org/wiki/File:Loveparade_Gedenkst%C3%A4tte_(27602951724).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Gedenkst%C3%A4tte_in_Le_Vernet_f%C3%BCr_die_Absturz-Opfer_des_Germanwing-Fluges_4U_9525-9525_-_8322.jpg/1280px-Gedenkst%C3%A4tte_in_Le_Vernet_f%C3%BCr_die_Absturz-Opfer_des_Germanwing-Fluges_4U_9525-9525_-_8322.jpg" alt="Memorial in Le Vernet for the victims of Germanwings Flight 9525" loading="lazy" />
+<figcaption>The memorial in Le Vernet, France, for the 150 people killed in the 2015 Germanwings Flight 9525 crash, after which bereaved families filed wrongful death claims in German courts.<span class="credit">Elke Wetzig, <a href="https://commons.wikimedia.org/wiki/File:Gedenkst%C3%A4tte_in_Le_Vernet_f%C3%BCr_die_Absturz-Opfer_des_Germanwing-Fluges_4U_9525-9525_-_8322.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### European Convention on Human Rights -- Article 2
@@ -209,6 +230,11 @@ This test has been applied in cases involving failures by police, medical author
 **Gongadze v. Ukraine (2005):** Following the murder of journalist Georgiy Gongadze, the Court found that Ukraine violated Article 2 both substantively (by failing to protect the journalist's life despite knowledge of threats) and procedurally (by conducting an inadequate and deliberately obstructed investigation). The case underscored the investigative obligation in cases involving state agent complicity.
 
 **Oneryildiz v. Turkey (2004):** A methane explosion at a municipal rubbish tip killed 39 residents of a neighboring shantytown. The Grand Chamber held that the positive obligation to protect life extends to dangerous activities, whether public or private, and requires states to implement a legislative and administrative framework designed to provide effective deterrence against threats to the right to life.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights building in Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights, whose Article 2 case law from McCann to Öneryıldız defines the state’s duty to protect life.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU Product Liability Framework
 

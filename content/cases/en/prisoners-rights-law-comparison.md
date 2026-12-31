@@ -4,7 +4,8 @@ name: "Prisoners' Rights: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Procedure", "Human Rights Law", "Corrections Policy"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Eastern_state_penitentiary09.JPG/1280px-Eastern_state_penitentiary09.JPG"
+imageCredit: "Davidt8, <a href=\"https://commons.wikimedia.org/wiki/File:Eastern_state_penitentiary09.JPG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prisoners%27_rights"
 lastUpdated: "2026-03-11"
@@ -65,6 +66,11 @@ The NHRC (국가인권위원회) exercises oversight through:
 - Recommendations to the Ministry of Justice on systemic issues
 - Publication of reports on detention conditions
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/National_Human_Rights_Commission_of_Korea.jpg/1280px-National_Human_Rights_Commission_of_Korea.jpg" alt="The National Human Rights Commission of Korea, which inspects detention facilities." loading="lazy" />
+<figcaption>The National Human Rights Commission of Korea, which inspects detention facilities.<span class="credit">EllalineSeoul, <a href="https://commons.wikimedia.org/wiki/File:National_Human_Rights_Commission_of_Korea.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 Since 2007, the NHRC has investigated over 15,000 inmate complaints and issued numerous recommendations addressing overcrowding, healthcare quality, use of restraints, solitary confinement, and protection of vulnerable populations.
 
 ## United States
@@ -76,6 +82,11 @@ The United States has developed prisoners' rights primarily through constitution
 ### Eighth Amendment -- Conditions of Confinement
 
 **Estelle v. Gamble, 429 U.S. 97 (1976):** The Supreme Court held that deliberate indifference to a prisoner's serious medical needs constitutes cruel and unusual punishment, establishing the right to healthcare in prison.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The United States Supreme Court Building in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Farmer v. Brennan, 511 U.S. 825 (1994):** The Court held that prison officials violate the Eighth Amendment when they are deliberately indifferent to a substantial risk of serious harm to an inmate, including the risk of violence from other inmates.
 
@@ -114,6 +125,11 @@ Germany's prisoner rights framework is widely regarded as among the most protect
 ### Constitutional Foundation
 
 **BVerfGE 33, 1 (1972) -- Prisoner Rights Decision:** The Court established the foundational principle that inmates retain all fundamental rights except those necessarily restricted by the purpose of imprisonment. Restrictions must be imposed by statute (not merely administrative regulation) and must satisfy the proportionality principle.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="The Federal Constitutional Court of Germany (Bundesverfassungsgericht) in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Constitutional Court of Germany (Bundesverfassungsgericht) in Karlsruhe.<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **BVerfGE 40, 276 (1975) -- Statutory Reservation:** The Court held that restrictions on prisoners' fundamental rights require a formal statutory basis (Gesetzesvorbehalt), not merely internal prison regulations. This decision prompted the enactment of the Federal Prison Act (Strafvollzugsgesetz) in 1976.
 
@@ -155,6 +171,11 @@ Germany's incarceration rate (approximately 64 per 100,000 in 2024) is among the
 ### ECHR Article 3 -- Conditions of Detention
 
 The ECHR's Article 3 jurisprudence on prison conditions is among its most extensive:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Muršić v. Croatia [GC], Application No. 7334/13, Judgment of October 20, 2016:** The Grand Chamber established that a minimum personal space of 3 square meters of floor surface per detainee is a relevant standard for Article 3 assessment. Where personal space falls below 3 sq.m, a strong presumption of a violation arises, which can only be rebutted by demonstrating that the reduction was short, occasional, and minor, accompanied by sufficient freedom of movement outside the cell and adequate activities.
 

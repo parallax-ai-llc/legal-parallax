@@ -4,7 +4,8 @@ name: "代位权：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "保险法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Microcosm_of_London_Plate_022_-_Court_of_Chancery%2C_Lincoln%27s_Inn_Hall_edited.jpg"
+imageCredit: "Thomas Rowlandson (1756–1827) and Augustus Charles Pugin (1762–1832) (after) John…, <a href=\"https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_022_-_Court_of_Chancery,_Lincoln%27s_Inn_Hall_edited.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Subrogation"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 韩国的代位制度根植于《民法》（민법）和《商法》（상법），反映了大陆法传统，将代位视为在履行他人债务后通过法律操作产生的法定权利。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院。《商法》第682条规定的保险人代位由大法院判例具体化。" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院。《商法》第682条规定的保险人代位由大法院判例具体化。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **《民法》第481条——法定代位（변제자의 대위）：** "代债务人履行义务的人，在履行范围内代位债权人的权利。" 该规定确立了基本原则：任何人履行他人债务后通过法律操作取得债权人对债务人的权利。代位人代替原始债权人，不仅取得主债权，还取得包括担保权益（담보권）、优先权（우선권）和相关担保在内的从属权利。
 
@@ -60,6 +66,11 @@ lastUpdated: "2026-03-16"
 
 美国代位法通过衡平代位（由衡平法院创建）和约定代位（由合同创建）的双重框架运作，五十个州之间差异显著，联邦优先增加了进一步复杂性。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="华盛顿特区的美国联邦最高法院大楼。US Airways v. McCutchen案(2013年)优先执行ERISA计划中的代位条款而非衡平法抗辩。" loading="lazy" />
+<figcaption>华盛顿特区的美国联邦最高法院大楼。US Airways v. McCutchen案(2013年)优先执行ERISA计划中的代位条款而非衡平法抗辩。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **衡平代位：** 《重述（第三版）：返还和不当得利》（2011）第57节规定："如果索赔人对债务人对第三方所欠债务的支付具有解除或减少债务的效果，索赔人有权对债务人的财产享有留置权，其范围以同一财产上先前担保所述债务的留置权为限。" 衡平代位要求：（1）代位人支付了他人的债务；（2）代位人不是志愿者；（3）代位人对债务不负主要责任；（4）支付消除了债务；以及（5）正义要求该救济以防止不当得利。
 
 **"完全补偿"原则：** 许多州遵循普通法的"完全补偿"原则，规定保险人在被保险人对所有损失获得完全补偿之前不得行使代位权。该原则在某些州被编入法典（例如格鲁吉亚法典第33-24-56.1节），并在其他州被拒绝。该原则在保险追偿可能不足以涵盖被保险人全部损害的人身伤害诉讼中尤其重要。
@@ -87,6 +98,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 德国的代位制度根植于BGB的债法，并由VVG为保险特定代位补充，反映了在第三方履行后对债权人权利转让的系统性民法方法。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国联邦最高法院(BGH)。其保险审判庭适用《保险合同法》第86条规定的向保险人的法定债权移转(cessio legis)。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院(BGH)。其保险审判庭适用《保险合同法》第86条规定的向保险人的法定债权移转(cessio legis)。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **BGB第268条——第三方履行义务的权利（Ablösungsrecht）：** 在债务人财产上享有权利（如果债权人执行将丧失该权利）的第三方可以履行债权人的债权。在履行后，债权通过法律操作转移给第三方（gesetzlicher Forderungsübergang）。该规定保护次级留置权人和其他在债务人财产中具有利益的方。
 

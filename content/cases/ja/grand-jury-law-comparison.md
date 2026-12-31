@@ -4,7 +4,8 @@ name: "大陪審：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑事訴訟法", "憲法", "市民参加"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_%28page_1%29.jpg/1280px-Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_%28page_1%29.jpg"
+imageCredit: "National Archives and Records Administration. Office of the Federal Register, <a href=\"https://commons.wikimedia.org/wiki/File:Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_(page_1).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Grand_jury"
 lastUpdated: "2026-03-11"
@@ -62,6 +63,11 @@ lastUpdated: "2026-03-11"
 
 2018年に設置されたこの委員会は、重大な公益性を有する事件における検察の判断を外部の市民委員が審査するものであり、大陪審の民主的正当性機能に類似した形態の市民的監視を提供している。委員会は不起訴処分の再検討を勧告することができる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="2008年に導入された国民参与裁判制度を所管する韓国大法院。" loading="lazy" />
+<figcaption>2008年に導入された国民参与裁判制度を所管する韓国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### 法的枠組み
@@ -92,6 +98,11 @@ lastUpdated: "2026-03-11"
 | 証拠法則 | 適用されない |
 | 弁護人 | 大陪審室内への立入り不可 |
 | 秘密性 | 厳格（Fed. R. Crim. P. 6(e)） |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Daniel_Patrick_Moynihan_United_States_Courthouse_%2855314001073%29.jpg/1280px-Daniel_Patrick_Moynihan_United_States_Courthouse_%2855314001073%29.jpg" alt="ニューヨーク南部地区の連邦大陪審が開かれるマンハッタンのダニエル・パトリック・モイニハン連邦裁判所。" loading="lazy" />
+<figcaption>ニューヨーク南部地区の連邦大陪審が開かれるマンハッタンのダニエル・パトリック・モイニハン連邦裁判所。<span class="credit">ajay_suresh, <a href="https://commons.wikimedia.org/wiki/File:Daniel_Patrick_Moynihan_United_States_Courthouse_(55314001073).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 権限と機能
 
@@ -142,6 +153,11 @@ lastUpdated: "2026-03-11"
 
 大陪審員とは同等ではないが、Schöffen（参審員）はAmtsgericht（区裁判所）レベルおよびLandgericht（地方裁判所）レベルでの刑事事件の審判に参加している。Schöffenは地域住民名簿から選出された市民であり、職業裁判官とともに着席し、有罪・量刑の問題について完全な投票権を有する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Landgericht_Kassel.jpg/1280px-Landgericht_Kassel.jpg" alt="カッセル地方裁判所（Landgericht）。ドイツの刑事部は職業裁判官と参審員（Schöffen）で構成される。" loading="lazy" />
+<figcaption>カッセル地方裁判所（Landgericht）。ドイツの刑事部は職業裁判官と参審員（Schöffen）で構成される。<span class="credit">Gerd Fahrenhorst, <a href="https://commons.wikimedia.org/wiki/File:Landgericht_Kassel.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 | 特徴 | Schöffen制度 |
 |------|-------------|
 | 裁判所レベル | Amtsgericht（Schöffengericht）；Landgericht（Große Strafkammer） |
@@ -160,6 +176,11 @@ lastUpdated: "2026-03-11"
 ### ECHR――告発に関する情報に対する権利
 
 ECHR第6条(3)(a)は、刑事上の罪に問われた全ての者が「自己に対する告発の性質及び理由を、理解する言語で速やかに、かつ詳細に通知される」権利を有することを規定している。この規定は起訴過程を規律するが、特定のメカニズム（大陪審またはその他）を規定するものではない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Pelissier and Sassi v. France [GC], Application No. 25444/94, Judgment of March 25, 1999：** 大法廷は、告発の性質および理由の告知を受ける権利は、犯罪の法的性質決定を含む広い解釈を与えられなければならないとした。被告人が告知された内容と実質的に異なる罪状で有罪判決を受けた場合、第6条(3)(a)に違反する。
 

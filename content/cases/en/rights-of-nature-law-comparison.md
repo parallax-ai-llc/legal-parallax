@@ -4,7 +4,8 @@ name: "Rights of Nature: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Environmental Law", "Constitutional Law", "Legal Philosophy"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Whanganui_River.jpg"
+imageCredit: "James Shook, <a href=\"https://commons.wikimedia.org/wiki/File:Whanganui_River.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.5\">CC BY 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rights_of_nature"
 lastUpdated: "2026-03-11"
@@ -105,6 +106,11 @@ The Federal Constitutional Court's climate decision of March 24, 2021 (1 BvR 265
 - Required the legislature to define a pathway for greenhouse gas reductions beyond 2030
 - While not creating rights for nature itself, the decision imbues nature protection with constitutional urgency that approaches rights-like status in practical effect
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="The Federal Constitutional Court in Karlsruhe, which decided Neubauer in 2021." loading="lazy" />
+<figcaption>The Federal Constitutional Court in Karlsruhe, which decided Neubauer in 2021.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Animal Rights and Legal Personhood
 
 Germany's constitutional protection of animals and its robust Tierschutzgesetz (Animal Protection Act) represent the closest approach to non-human rights in German law. While animals are not legal persons, Section 90a BGB (Civil Code) provides that "animals are not things" (Tiere sind keine Sachen) and that they are protected by special statutes. This represents an intermediate status between object and subject of law.
@@ -120,6 +126,11 @@ German environmental law scholars have engaged critically with rights of nature 
 While the ECHR does not contain an explicit right to a healthy environment, the Court has developed environmental protection through Articles 2 and 8:
 
 **KlimaSeniorinnen v. Switzerland (Grand Chamber, 2024):** The Court found that Article 8 requires states to adopt adequate measures to combat climate change, establishing positive obligations for environmental protection. While not recognizing rights of nature, the decision significantly strengthens the legal framework for nature protection.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Duarte Agostinho and Others v. Portugal and Others (Grand Chamber, 2024):** Though declared inadmissible on procedural grounds, the case (brought by Portuguese youth against 32 European states) raised questions about intergenerational environmental justice that connect to rights of nature theory.
 
@@ -148,6 +159,11 @@ While not framed in rights-of-nature language, the Nature Restoration Regulation
 | Colombia | 2016 | Constitutional Court: Atrato River as subject of rights (T-622/2016) |
 | Panama | 2022 | Law 287: Rights of Nature (first Central American country) |
 | Spain | 2022 | Mar Menor lagoon recognized as legal person by national law |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Cartagena%2C_Mar_Menor%2C_i_Cap_de_Pals_%28foto_sat%C3%A8l%C2%B7lit%29.jpg/1280px-Cartagena%2C_Mar_Menor%2C_i_Cap_de_Pals_%28foto_sat%C3%A8l%C2%B7lit%29.jpg" alt="Satellite view of the Mar Menor lagoon, granted legal personhood by Spain in 2022." loading="lazy" />
+<figcaption>Satellite view of the Mar Menor lagoon, granted legal personhood by Spain in 2022.<span class="credit">NASA Johnson Space Center, <a href="https://commons.wikimedia.org/wiki/File:Cartagena,_Mar_Menor,_i_Cap_de_Pals_(foto_sat%C3%A8l%C2%B7lit).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### EU Academic and Policy Discourse
 

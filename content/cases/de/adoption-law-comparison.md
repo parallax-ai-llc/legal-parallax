@@ -4,7 +4,8 @@ name: "Adoption: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Familienrecht", "Kinderrechte", "Internationales Recht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg/1280px-Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg"
+imageCredit: "TgsVenom, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_the_United_States_(Washington_D.C.).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adoption"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Adoption -- der rechtliche Vorgang, durch den eine Person die elterlichen Rechte
 ### Rechtsrahmen
 
 Das südkoreanische Adoptionsrecht operiert unter zwei Regelungsregimen: die allgemeine Adoption (일반입양) nach den Artikeln 878-908 des Zivilgesetzbuchs (민법), die eher einer Vormundschaftsübertragung gleicht und die Bindungen zur biologischen Familie nicht vollständig trennt, und die Sonderadoption (입양특례법에 의한 입양) nach dem Special Adoption Act, die ein vollwertiges Eltern-Kind-Verhältnis gleichwertig zur biologischen Abstammung begründet.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="Das Gebäude der Nationalversammlung in Yeouido, Seoul." loading="lazy" />
+<figcaption>Das Gebäude der Nationalversammlung in Yeouido, Seoul.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Historischer Kontext: Internationale Adoption
 
@@ -117,6 +123,11 @@ Nach Obergefell v. Hodges, 576 U.S. 644 (2015), haben gleichgeschlechtlich verhe
 
 Das deutsche Adoptionsrecht wird durch die §§ 1741-1772 BGB, das Adoptionsvermittlungsgesetz (AdVermiG) und das Adoptionshilfegesetz von 2021 geregelt.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Bibliothek und Sitzungssaal des Bundesverfassungsgerichts in Karlsruhe." loading="lazy" />
+<figcaption>Bibliothek und Sitzungssaal des Bundesverfassungsgerichts in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Adoptionsarten
 
 **Volladoption Minderjähriger (Minderjährigenadoption, Volladoption):** Nach § 1755 BGB trennt die Volladoption alle rechtlichen Beziehungen zwischen dem Kind und der biologischen Familie. Das Kind wird rechtlich das Kind der Adoptiveltern mit allen damit verbundenen Rechten (Erbrecht, Unterhalt, Name). Dies ist die Standardform der Minderjährigenadoption.
@@ -167,6 +178,11 @@ Das am 29. Mai 1993 geschlossene Übereinkommen legt fest:
 - **Automatische Anerkennung:** Von der zuständigen Behörde des Adoptionsstaates bescheinigte Adoptionen werden in allen Vertragsstaaten kraft Gesetzes anerkannt (Artikel 23).
 
 Stand 2026 sind 104 Staaten Vertragsparteien des Übereinkommens.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Europäisches Übereinkommen über die Adoption von Kindern (Neufassung 2008)
 

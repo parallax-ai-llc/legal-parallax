@@ -4,7 +4,8 @@ name: "マヌ法典（マヌスムリティ）：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史的"
 occupation: ["法制史", "比較法", "古代法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/1407_CE%2C_Manava-nyaya-sastra-tika_Hindu_law_text_and_commentary%2C_palm_leaf_manuscript%2C_Sanskrit%2C_Bhujimol_script%2C_Malla_kingdom.jpg/1280px-1407_CE%2C_Manava-nyaya-sastra-tika_Hindu_law_text_and_commentary%2C_palm_leaf_manuscript%2C_Sanskrit%2C_Bhujimol_script%2C_Malla_kingdom.jpg"
+imageCredit: "Ramadatta, <a href=\"https://commons.wikimedia.org/wiki/File:1407_CE,_Manava-nyaya-sastra-tika_Hindu_law_text_and_commentary,_palm_leaf_manuscript,_Sanskrit,_Bhujimol_script,_Malla_kingdom.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Manusmriti"
 lastUpdated: "2026-03-16"
@@ -34,6 +35,11 @@ lastUpdated: "2026-03-16"
 
 マヌスムリティの宇宙論的枠組み――法規範を創造、宇宙的循環、そして魂の本質に関する叙述の中に埋め込む手法――は、法を宇宙論ではなく王権思想の中に位置づけたメソポタミアの法典とは区別される。ハンムラビの序文はアヌ、エンリル、マルドゥクの神々が彼を支配者に選び正義を施すものとしたと援用したが、法典そのものは実務的な法文書であり、神学的論考ではない。これに対しマヌスムリティは、宇宙の創造（第1章）に始まり魂の輪廻転生と解脱への道（第12章）で終わり、法規範を包括的な形而上学的ビジョンの中に位置づけている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Code_of_Hammurabi_%28Louvre_Sb_8%29-31434550325.jpg/1280px-Code_of_Hammurabi_%28Louvre_Sb_8%29-31434550325.jpg" alt="ルーヴル美術館のハンムラビ法典碑" loading="lazy" />
+<figcaption>マヌ法典と異なり、このバビロニアの石碑に刻まれたハンムラビ法典は、法を宇宙論ではなく王権のイデオロギーの中に位置づけている。<span class="credit">anonymous, <a href="https://commons.wikimedia.org/wiki/File:Code_of_Hammurabi_(Louvre_Sb_8)-31434550325.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 エジプトのマアト概念――ファラオが維持すべき義務を負う真理、正義、調和の宇宙的秩序――は、マヌスムリティのダルマに対するより近い並行を提供する。ダルマと同様に、マアトは宇宙的秩序と社会的秩序の双方、道徳的義務と法的義務の双方を包含していた。プタハホテプの教訓（紀元前約2400年）やアメンエムオペの教訓（紀元前約1100年）は、マヌスムリティが宇宙の構造から社会規範を導出したのと同様に、宇宙的原理に基礎を置く行動規範を明文化した。しかし、エジプトの知恵文学は、マヌスムリティのラージャダルマに関する章（第8〜9章）に見られるような――証拠、手続き、契約、財産、暴行、窃盗その他の標準的な法的主題を扱う――体系的な法典の構造を発展させなかった。
 
 ### 社会的階層化：ヴァルナとメソポタミアの階級
@@ -51,6 +57,11 @@ lastUpdated: "2026-03-16"
 ### 法学的方法論：学説彙纂と注釈
 
 マヌスムリティは、学説彙纂に保存されたローマ法学の伝統に並行する広範な注釈伝統を生み出した。最も重要な注釈書には、メーダーティティ（9世紀）、ゴーヴィンダラージャ（12〜13世紀）、クッルーカ・バッタ（15世紀、最も広く使用された注釈）、ラーガヴァーナンダ（17〜18世紀）がある。これらの注釈者たちは、ローマ法学者が十二表法と市民法を精緻化し、ボローニャの注釈学者と注解学者がCorpus Juris Civilisを解釈したのと同様に、マヌスムリティの規定を説明、調和、更新した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Corpus_iuris_civilis.jpg/1280px-Corpus_iuris_civilis.jpg" alt="1583年刊行の『ローマ法大全』" loading="lazy" />
+<figcaption>マヌ法典の注釈の伝統は、ユスティニアヌスの『学説彙纂』に保存されたローマ法学者の著作と並行しており、写真は1583年版『ローマ法大全』である。<span class="credit">Corpus iuris civilis, <a href="https://commons.wikimedia.org/wiki/File:Corpus_iuris_civilis.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 この並行は解釈方法論にも及ぶ。両伝統とも明白に矛盾するテキストを調和させるための技法を発展させた。ローマ法学者は区別（distinctio）、調和、および法源の階層を用いた。ダルマシャーストラの注釈者たちも同様の戦略を用い、マヌスムリティ2.14に明文化された原則――「シュルティ（啓示経典）とスムリティ（記憶された伝統）が矛盾する場合、シュルティが優先する」――に導かれた。ヒンドゥー哲学のミーマーンサー学派は、Ludo Rocherなどの学者によりローマ法の解釈規則（regulae iuris）に比較された、テキスト分析のルール（特にジャイミニのミーマーンサー・スートラ、紀元前約3〜1世紀に見られる）を発展させた。
 
@@ -116,6 +127,11 @@ lastUpdated: "2026-03-16"
 
 マヌスムリティの伝統とコモンローの間の最も直接的な相互作用は、イギリス植民地統治期のインド（1757〜1947年）に生じた。ウォーレン・ヘイスティングスの1772年の司法計画は、家族、相続、および宗教の事項においてヒンドゥー法がヒンドゥー教徒を、イスラーム法がムスリムを規律するという原則を確立し、一方で共通の刑事法（最終的には1860年のIndian Penal Codeとして法典化された）がすべての者に適用されるとした。この制度はイギリスの裁判官に「ヒンドゥー法」を確認し適用することを要求し、ダルマシャーストラ文献の翻訳と法典化につながった。これは、ヘイスティングスの委託によるサンスクリット語文献のペルシア語訳に基づくNathaniel Brassey Halhedの『A Code of Gentoo Laws』（1776年）に始まり、H.T. Colebrookeのミタークシャラーおよびダーヤバーガの翻訳（1810年）で頂点に達した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Portrait_of_Warren_Hastings%2C_Esq._MET_DP835548.jpg/1280px-Portrait_of_Warren_Hastings%2C_Esq._MET_DP835548.jpg" alt="ジョージ・スタッブスの原画によるウォーレン・ヘイスティングズの版画肖像" loading="lazy" />
+<figcaption>ウォーレン・ヘイスティングズの1772年司法計画はヒンドゥー教徒の身分事項にヒンドゥー法を適用するとし、植民地の裁判所でマヌ法典などの文献の地位を高めた。<span class="credit">George Stubbs, <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Warren_Hastings,_Esq._MET_DP835548.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 植民地との遭遇は、ダルマシャーストラを多元的な注釈に基づく伝統から固定的な先例に基づく制度へと変容させた――学者たちが「アングロ・ヒンドゥー法」と呼ぶ、イギリスの裁判所がコモンローの方法論を通じてダルマシャーストラ文献を適用することで生まれた混合的法学である。その結果は、伝統的なパンディットもイギリスの法律家も完全には認識し得なかったであろう混成的法学であった：注釈の伝統から切り離されたダルマシャーストラの規則が、拘束力ある先例というコモンローの判例法方法論を通じて適用されたのである。
 
 ### 自然法とダルマ
@@ -127,6 +143,11 @@ lastUpdated: "2026-03-16"
 ## 歴史的意義と現代の遺産
 
 マヌスムリティは法制史において独特かつ争われた地位を占めている。ダルマシャーストラの伝統の最も体系的な表現として、約二千年にわたりインド亜大陸の統治に影響を及ぼし、植民地との遭遇を通じてインド、ネパール、および東南アジアのヒンドゥー共同体の近代法制度を形成した。家族法、相続法、および社会的義務に関するその規定は、修正され法典化された形で引き続き数億の人々を規律する「ヒンドゥー人身法」の基礎を形成した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Dr._B._R._Ambedkar.jpg/1280px-Dr._B._R._Ambedkar.jpg" alt="マハーラーシュトラ州マハーバレーシュワルの B・R・アンベードカル胸像" loading="lazy" />
+<figcaption>インド憲法の主たる起草者 B・R・アンベードカルは、マヌ法典をカースト抑圧の思想的基盤とみなした。<span class="credit">Snehrashmi, <a href="https://commons.wikimedia.org/wiki/File:Dr._B._R._Ambedkar.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 同時に、マヌスムリティのヴァルナに基づく社会階層制――特にシュードラおよびヴァルナ制度外の者（アンティヤジャ／ダリット）に対する厳格な取扱い――は、批判の焦点となってきた。インド憲法の主要起草者であり自らダリットであったB.R.アンベードカルは、マヌスムリティをカースト抑圧の思想的基盤と見なし、その階層的ダルマを仏教の平等主義的ダンマと対比した。1950年のインド憲法（アンベードカルの指導の下で起草）は、平等規定（第14条〜第18条）、不可触制の禁止（第17条）、および指定カーストおよび指定部族のための留保制度を通じて、ヴァルナ制度を明示的に否定した。
 

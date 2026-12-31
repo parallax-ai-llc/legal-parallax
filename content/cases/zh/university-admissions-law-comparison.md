@@ -4,7 +4,8 @@ name: "大学招生：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["教育法", "反歧视法", "宪法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/SeoulNatlUnivMainGateAtNight.jpg"
+imageCredit: "Deuterium 001, <a href=\"https://commons.wikimedia.org/wiki/File:SeoulNatlUnivMainGateAtNight.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/University_and_college_admission"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-11"
 
 大学修学能力考试（대학수학능력시험，通常称为 Suneung）每年举行一次，通常在 11 月，约 50 万名学生参加。考试涵盖韩国语、数学、英语、韩国历史、探究科目（社会研究/科学）和第二外语。CSAT 因其周围非凡的社会动员而引人注目：警察为迟到的学生提供护送，飞机航班在英语听力部分被改道，股市在考试日延后开盘。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/A_scantron_pen_and_a_mechanical_pencil_for_The_South_Korea_College_Scholastic_Ability_Test%2C_2018.jpg/1280px-A_scantron_pen_and_a_mechanical_pencil_for_The_South_Korea_College_Scholastic_Ability_Test%2C_2018.jpg" alt="2018年韩国大学修学能力考试（修能）发给考生的答题卡专用笔和自动铅笔。" loading="lazy" />
+<figcaption>2018年韩国大学修学能力考试（修能）发给考生的答题卡专用笔和自动铅笔。<span class="credit">고려, <a href="https://commons.wikimedia.org/wiki/File:A_scantron_pen_and_a_mechanical_pencil_for_The_South_Korea_College_Scholastic_Ability_Test,_2018.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 曹国丑闻（2019）
 
 曹国（조국）丑闻代表了韩国大学招生公平性最重大的危机。曹国被总统文在寅提名为司法部长，因涉嫌操纵其女儿的学术资历以确保进入高丽大学医学院而受到调查。指控包括伪造的实习证明、在学术论文中不当的合著以及伪造的课外活动。该丑闻引发了大规模抗议，并促使早期录取流程进行根本性改革。
@@ -74,6 +80,11 @@ lastUpdated: "2026-03-11"
 
 **Regents of the University of California v. Bakke, 438 U.S. 265 (1978)：** Powell 大法官的控制性意见认为种族配额违反平等保护条款，但种族可以作为整体招生过程中的一个因素加以考虑。Powell 援引学术自由和多样性的教育益处作为令人信服的利益。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="位于华盛顿特区的美国最高法院大楼，Bakke案、Grutter案与SFFA案均在此作出判决。" loading="lazy" />
+<figcaption>位于华盛顿特区的美国最高法院大楼，Bakke案、Grutter案与SFFA案均在此作出判决。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Grutter v. Bollinger, 543 U.S. 306 (2003)：** 法院维持了密歇根大学法学院的整体种族意识招生项目，认为学生群体多样性的教育益处构成令人信服的国家利益。O'Connor 大法官的多数意见表达了 25 年后种族意识招生将不再必要的期望。
 
 **Gratz v. Bollinger, 539 U.S. 244 (2003)：** 法院推翻了密歇根大学本科招生积分制度，该制度自动为少数族裔授予 20 分，认为其不够狭义量身定制。
@@ -89,6 +100,11 @@ lastUpdated: "2026-03-11"
 - "个人经历" 论文允许申请人讨论种族如何影响其生活（SFFA 允许）
 - 与服务不足社区的社区组织建立合作伙伴关系
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Johnston_Gate_Harvard_Sep_2016.jpg/1280px-Johnston_Gate_Harvard_Sep_2016.jpg" alt="哈佛园的约翰斯顿门；哈佛大学的招生政策是SFFA诉哈佛案（2023年）的争议对象。" loading="lazy" />
+<figcaption>哈佛园的约翰斯顿门；哈佛大学的招生政策是SFFA诉哈佛案（2023年）的争议对象。<span class="credit">Asdfjrjjj, <a href="https://commons.wikimedia.org/wiki/File:Johnston_Gate_Harvard_Sep_2016.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 校友子女和捐赠者优待
 
 校友子女招生（对校友子女的优待）和捐赠者优待在 SFFA 后受到越来越多的审查。2023 年教育部对哈佛校友子女招生做法的调查突显了在结束种族意识招生的同时保留不成比例地有利于富裕白人申请人的优待之间的张力。几个州（科罗拉多、弗吉尼亚、马里兰）已颁布或考虑限制公立大学校友子女优待的立法。约翰霍普金斯大学和阿默斯特学院自愿取消校友子女优待，报告校友参与度没有显著下降。
@@ -102,6 +118,11 @@ lastUpdated: "2026-03-11"
 ### Numerus Clausus 判决
 
 **BVerfGE 33, 303 (1972) -- Numerus Clausus I：** 这一基础性判决认为，《基本法》第 12 条第 1 款保证了对现有大学名额的衍生准入权（derivatives Teilhaberecht）。在需求超过容量的情况下，招生限制必须有正当理由、相称且基于合理的选拔标准。法院要求容量必须充分利用，并且选拔标准必须在宪法上充分。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院，曾于1972年和2017年作出名额限制（Numerus Clausus）判决。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院，曾于1972年和2017年作出名额限制（Numerus Clausus）判决。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **BVerfGE 147, 253 (2017) -- Numerus Clausus II（医学院招生）：** 法院认为医学院招生制度部分违宪。关键裁定：
 - 仅依靠 Abitur 成绩为部分名额的配额（Abiturbestenquote）合宪，但前提是 Abitur 成绩在各州之间充分可比。
@@ -123,6 +144,11 @@ lastUpdated: "2026-03-11"
 ### 大学入学基金会
 
 大学入学基金会（Stiftung für Hochschulzulassung，前身为 ZVS）通过对话导向服务程序（DoSV）平台协调容量限制项目（目前为医学、牙科、兽医学和药学）的集中招生。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Geb%C3%A4ude_der_Stiftung_f%C3%BCr_Hochschulzulassung_in_Dortmund.jpg/1280px-Geb%C3%A4ude_der_Stiftung_f%C3%BCr_Hochschulzulassung_in_Dortmund.jpg" alt="位于多特蒙德的高校招生基金会（Stiftung für Hochschulzulassung）大楼。" loading="lazy" />
+<figcaption>位于多特蒙德的高校招生基金会（Stiftung für Hochschulzulassung）大楼。<span class="credit">Hochschulstart, <a href="https://commons.wikimedia.org/wiki/File:Geb%C3%A4ude_der_Stiftung_f%C3%BCr_Hochschulzulassung_in_Dortmund.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 医学学习测试（TMS）
 
@@ -149,6 +175,11 @@ lastUpdated: "2026-03-11"
 ### 博洛尼亚进程
 
 博洛尼亚进程通过其学位结构（学士/硕士）的协调和资格的承认对大学招生产生了重要影响。《里斯本承认公约》（1997）要求一个签约国的资格在另一个国家得到承认，除非"实质性不同"，这促进了跨境流动和入学。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Archiginnasio_di_Bologna.jpg/1280px-Archiginnasio_di_Bologna.jpg" alt="博洛尼亚大学的阿奇吉纳西奥宫；博洛尼亚进程即以该城命名。" loading="lazy" />
+<figcaption>博洛尼亚大学的阿奇吉纳西奥宫；博洛尼亚进程即以该城命名。<span class="credit">Anita.malina, <a href="https://commons.wikimedia.org/wiki/File:Archiginnasio_di_Bologna.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧盟反歧视框架
 

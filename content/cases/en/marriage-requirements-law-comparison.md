@@ -4,7 +4,8 @@ name: "Marriage Requirements: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Family Law", "Civil Registration", "Constitutional Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marriage"
 lastUpdated: "2026-03-11"
@@ -50,6 +51,11 @@ Marriage registration is submitted to the local district office (시/군/구청)
 
 **Abolition of Hoju System (2005):** In its decision of February 3, 2005 (2001헌가9-15), the Constitutional Court declared the Hoju system -- which designated the eldest male as family head -- unconstitutional for violating gender equality. This led to the Family Relationship Registration Act of 2007 (가족관계의 등록 등에 관한 법률), which replaced the patrilineal family registry with an individual-centered registration system.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="Constitutional Court of Korea, Seoul" loading="lazy" />
+<figcaption>Constitutional Court of Korea, Seoul<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **Same-Surname Marriage Ban (1997):** The Constitutional Court declared the prohibition on marriage between persons of the same surname and ancestral origin unconstitutional, finding it an unreasonable restriction on the right to marry that lacked rational justification in modern society.
 
 ### Same-Sex Marriage
@@ -67,6 +73,11 @@ Marriage law in the United States is primarily a matter of state law, resulting 
 **Loving v. Virginia, 388 U.S. 1 (1967):** The Supreme Court struck down Virginia's ban on interracial marriage, holding that the freedom to marry is a fundamental right protected by the Due Process and Equal Protection Clauses of the Fourteenth Amendment.
 
 **Obergefell v. Hodges, 576 U.S. 644 (2015):** The Court held that the Fourteenth Amendment requires all states to grant and recognize same-sex marriages, finding that the right to marry is a fundamental liberty that cannot be denied to same-sex couples.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Jim_Obergefell.jpg" alt="Jim Obergefell, lead plaintiff in Obergefell v. Hodges (2015)" loading="lazy" />
+<figcaption>Jim Obergefell, lead plaintiff in Obergefell v. Hodges (2015)<span class="credit">Elvert Barnes, <a href="https://commons.wikimedia.org/wiki/File:Jim_Obergefell.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **Respect for Marriage Act (2022):** Enacted on December 13, 2022, this federal statute requires the federal government to recognize any marriage that is valid in the state where it was performed, provides that states must give full faith and credit to out-of-state marriages regardless of sex, race, ethnicity, or national origin, and repealed the Defense of Marriage Act (DOMA) of 1996.
 
@@ -112,6 +123,11 @@ Marriage in Germany is governed by the Bürgerliches Gesetzbuch (BGB), specifica
 
 On June 30, 2017, the Bundestag passed the Gesetz zur Einführung des Rechts auf Eheschließung für Personen gleichen Geschlechts (Act to Introduce the Right to Marriage for Persons of the Same Sex), which entered into force on October 1, 2017. The law amended Section 1353 BGB to read: "Marriage is entered into for life by two persons of different or the same sex." Existing registered partnerships (Lebenspartnerschaften) under the Lebenspartnerschaftsgesetz of 2001 could be converted into marriages upon application.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Deutscher_Bundestag_Plenarsaal_Seitenansicht.jpg/1280px-Deutscher_Bundestag_Plenarsaal_Seitenansicht.jpg" alt="Plenary chamber of the Bundestag, which passed the same-sex marriage act on 30 June 2017" loading="lazy" />
+<figcaption>Plenary chamber of the Bundestag, which passed the same-sex marriage act on 30 June 2017<span class="credit">Times, <a href="https://commons.wikimedia.org/wiki/File:Deutscher_Bundestag_Plenarsaal_Seitenansicht.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Formal Requirements
 
 | Step | Requirement |
@@ -126,11 +142,21 @@ On June 30, 2017, the Bundestag passed the Gesetz zur Einführung des Rechts auf
 
 The Federal Constitutional Court has addressed marriage requirements in several significant decisions. In BVerfGE 105, 313 (2002), the Court upheld the Lebenspartnerschaftsgesetz, holding that extending partnership rights to same-sex couples did not violate the constitutional protection of marriage under Article 6(1) of the Basic Law. In its 2013 decision (1 BvR 1164/07), the Court held that excluding same-sex life partners from the income-splitting tax benefit (Ehegattensplitting) violated the equality principle of Article 3(1) GG.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Federal Constitutional Court (Bundesverfassungsgericht), Karlsruhe" loading="lazy" />
+<figcaption>Federal Constitutional Court (Bundesverfassungsgericht), Karlsruhe<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### Article 12 ECHR -- Right to Marry
 
 Article 12 of the European Convention on Human Rights provides: "Men and women of marriageable age have the right to marry and to found a family, according to the national laws governing the exercise of this right." The European Court of Human Rights has interpreted this provision to afford states a wide margin of appreciation regarding the conditions and restrictions on marriage.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights, Strasbourg" loading="lazy" />
+<figcaption>European Court of Human Rights, Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Schalk and Kopf v. Austria (Application No. 30141/04, Judgment of June 24, 2010):** The Court held that Article 12 does not impose an obligation on states to grant same-sex couples access to marriage. However, the Court acknowledged that it could no longer consider the right to marry as exclusively limited to marriage between persons of the opposite sex, noting evolving European and international consensus. The Court also found no violation of Article 14 taken in conjunction with Article 8.
 

@@ -4,7 +4,8 @@ name: "殺人：法域横断的比較"
 date: "2025-02-25"
 nationality: "グローバル"
 occupation: ["法的分析", "刑法", "比較法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Murder"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-11"
 
 **Glossip v. Oklahoma, 604 U.S. ___ (2025)：** 連邦最高裁判所はリチャード・グロシップの殺人有罪判決と死刑判決を覆した。検察が主要証人に対し精神科医の受診歴がないと虚偽の証言をさせ、双極性障害の診断とリチウム処方の証拠を隠蔽したことがデュー・プロセスに違反すると認定した。ソトマイヨール判事がロバーツ、ケーガン、カバノー、ジャクソンとともに多数意見を執筆し、隠蔽された精神医学的証拠は、グロシップを殺人教唆に結びつける唯一の証人の信用性を損なうため重要であると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="2025年にリチャード・グロシップの殺人有罪判決を破棄した米国連邦最高裁判所" loading="lazy" />
+<figcaption>2025年にリチャード・グロシップの殺人有罪判決を破棄した米国連邦最高裁判所<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Dempsey v. State（ジョージア州、2026年）：** ジョージア州最高裁判所は、状況証拠とデジタル証拠――特に被告人のInstagramアカウントを2名の死亡に先行する薬物取引に結びつけるもの――のみに基づく重罪殺人の有罪判決を支持した。目撃者による被告人の特定はなく、被告人を現場に結びつける物的証拠もなかった。
 
 ### 死刑
@@ -66,6 +72,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツ刑法は、殺人（Mord、StGB第211条）と故殺（Totschlag、StGB第212条）の間に独特の鋭い区別を設けている。コモン・ロー法制度とは異なり、この区別は予謀ではなく、特定の「殺人特性」の有無に基づいている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="カールスルーエの連邦通常裁判所(BGH)" loading="lazy" />
+<figcaption>カールスルーエの連邦通常裁判所(BGH)<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 **Mord（第211条）――必要的終身刑。** 殺害者が以下の動機で行為した場合に適用される：
 - 殺害欲、性的満足、貪欲、その他の卑劣な動機
@@ -96,6 +107,11 @@ EHCRは、国家による殺害の禁止を超える義務を締約国に課し�
 ### 主要判例
 
 **McCann v. United Kingdom (1995)：** 英国SAS兵士がジブラルタルで3名のIRAメンバーを射殺した。裁判所は、兵士が差し迫った脅威があるという正直な信念が合理的であったとしながらも、作戦全体の計画と管理が不均衡な武力を行使したとして、第2条違反を認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Osman v. United Kingdom (1998)：** ストーカーが度重なる殺害予告にもかかわらず警察が対処しなかった後、申立人の夫を殺害した。裁判所は、当局が生命に対する現実かつ差し迫った脅威を知っているか知るべきであった場合、国家は生命を保護するための予防的な実務措置を講じる積極的義務を負うと確立した。
 

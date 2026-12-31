@@ -4,7 +4,8 @@ name: "专家证人证词：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "证据法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Kjetil Ree, <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Expert_witness"
 lastUpdated: "2026-03-16"
@@ -36,6 +37,11 @@ lastUpdated: "2026-03-16"
 ### 法院指定鉴定人（감정인）
 
 **《民事诉讼法》第333至342条**确立了法院指定专家证据的框架：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院大楼。" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院大楼。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - **第333条（指定）：** 当需要专业知识来认定争议事实时，法院指定鉴定人。法院选定鉴定人，通常从法院维护的合格专业人员登记名册中选取。
 - **第334条（资格）：** 具有所需专业知识的任何人均可担任鉴定人。法院可从专业协会维护的官方名册中选取或指定特定个人。
@@ -146,6 +152,11 @@ Daubert框架产生了大量诉讼。法院定期在审判前举行Daubert听证
 
 **ZPO第402至414条**确立了该框架：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="德国联邦最高法院(BGH)所在地——卡尔斯鲁厄的大公世子宫。" loading="lazy" />
+<figcaption>德国联邦最高法院(BGH)所在地——卡尔斯鲁厄的大公世子宫。<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 - **第402条：** 关于证人的规定类推适用于鉴定人，但有所修改。
 - **第404条（选任）：** 法院选定鉴定人，通常从工商会（IHK）、专业协会和法院维护的官方名册（Sachverständigenlisten）中选取。当事人可以就特定鉴定人达成一致，法院不受约束但通常予以尊重。
 - **第404a条（指导鉴定人）：** 法院指导鉴定人的工作，明确须回答的问题和检查范围。法院可以发出补充指示并要求中间报告。
@@ -201,6 +212,11 @@ BGH已撤销多项因初审法院不当驳回追加专家证据的Beweisanträge
 
 ECHR通过第6条公正审判保障审理专家证据问题，侧重于质疑专家证据的权利以及武器平等和对抗式诉讼原则。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的主审判庭。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的主审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Mantovanelli v. France, Application No. 21497/93, Judgment of March 18, 1997：** 法院裁定，当法院指定鉴定人的报告可能对法院判决产生决定性影响时，当事人须有机会参与鉴定人的调查、对鉴定报告发表意见并有效质疑鉴定人的结论。未能提供这些机会违反第6条第1款。
 
 **Sara Lind Eggertsdottir v. Iceland, Application No. 31930/04, Judgment of July 5, 2007：** 法院认定，当法院指定的鉴定机构与申请人提起诉讼的对方存在机构关联时，违反了第6条第1款，因为这引起了对鉴定人独立性和公正性的质疑。
@@ -212,6 +228,11 @@ ECHR通过第6条公正审判保障审理专家证据问题，侧重于质疑专
 ### 欧盟统一专利法院
 
 《统一专利法院协议》（UPCA）及《统一专利法院诉讼规则》包含关于专家证据的具体规定：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Europe_Unified_Patent_Court_laea_location_map_%28configurable%29.svg/1280px-Europe_Unified_Patent_Court_laea_location_map_%28configurable%29.svg.png" alt="欧洲统一专利法院所在地及分庭分布图。" loading="lazy" />
+<figcaption>欧洲统一专利法院所在地及分庭分布图。<span class="credit">L.tak, <a href="https://commons.wikimedia.org/wiki/File:Europe_Unified_Patent_Court_laea_location_map_(configurable).svg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **Rule 185（法院鉴定人）：** 法院可以指定鉴定人就特定技术问题提供报告。当事人可对鉴定人的职权和资格发表意见。
 - **Rule 181-184（当事人专家）：** 当事人可以提交专家意见。法院可以命令当事人的专家出庭接受询问。

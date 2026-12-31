@@ -4,7 +4,8 @@ name: "Condominium/Apartment Ownership Law: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Real Estate Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Wide_view_of_Nowon-gu_Apartment_buildings.jpg/1280px-Wide_view_of_Nowon-gu_Apartment_buildings.jpg"
+imageCredit: "Ox1997cow, <a href=\"https://commons.wikimedia.org/wiki/File:Wide_view_of_Nowon-gu_Apartment_buildings.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Condominium"
 lastUpdated: "2026-03-16"
@@ -39,6 +40,11 @@ South Korea's condominium law reflects the country's massive urbanization and th
 ### Sectional Ownership (구분소유)
 
 Sectional ownership arises when a building is structurally divided into units capable of independent use. Each sectional owner (구분소유자) holds:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Daechi_Dongbo_Centreville_Apartment_Complex_2.jpg/1280px-Daechi_Dongbo_Centreville_Apartment_Complex_2.jpg" alt="Daechi Dongbo Centreville apartment complex in Seoul" loading="lazy" />
+<figcaption>In Korean apartment complexes each unit owner holds sectional ownership of the unit together with a co-ownership share in the common areas and the land use right.<span class="credit">kallerna, <a href="https://commons.wikimedia.org/wiki/File:Daechi_Dongbo_Centreville_Apartment_Complex_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Exclusive Ownership (전유부분):** The right to exclusively own and use their individual unit, defined by the structural boundaries of the unit (typically the inner surfaces of walls, floors, and ceilings).
 
@@ -105,6 +111,11 @@ Construction defect liability in condominiums is governed by a complex interacti
 ### Reserve Studies and Funding
 
 Following the Champlain Towers South collapse in Surfside, Florida (June 2021), which killed 98 people, many states have significantly strengthened reserve study and structural inspection requirements. Florida enacted SB 4-D (2022) requiring milestone structural inspections for buildings three stories or taller that are 30 years old (25 years within three miles of the coast) and prohibiting waiver of structural reserve funding. Similar legislation has been enacted or proposed in multiple states.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Champlain_Towers_South_%28Surfside%2C_Miami%2C_FL%29.jpg" alt="Champlain Towers South condominium in Surfside, Florida, in 2015" loading="lazy" />
+<figcaption>Champlain Towers South in 2015; its partial collapse in June 2021 led Florida and other states to mandate milestone structural inspections and reserve funding.<span class="credit">Mapillary user &quot; Microsoft &quot;, <a href="https://commons.wikimedia.org/wiki/File:Champlain_Towers_South_(Surfside,_Miami,_FL).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Germany
 

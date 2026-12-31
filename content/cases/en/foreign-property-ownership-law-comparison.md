@@ -4,7 +4,8 @@ name: "Foreign Property Ownership: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Property Law", "International Law", "Investment Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Seongsan%2C_Jeju_Island.jpg/1280px-Seongsan%2C_Jeju_Island.jpg"
+imageCredit: "Bernard Gagnon, <a href=\"https://commons.wikimedia.org/wiki/File:Seongsan,_Jeju_Island.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_ownership"
 lastUpdated: "2026-03-11"
@@ -90,6 +91,11 @@ The Committee on Foreign Investment in the United States (CFIUS), operating unde
 
 Florida Senate Bill 264, signed into law on May 8, 2023, represents a significant departure from the traditionally open U.S. approach. The law prohibits citizens of China, Russia, Iran, North Korea, Cuba, Venezuela, and Syria (and entities domiciled in or controlled by persons from those countries) from purchasing real property within 10 miles of military installations, critical infrastructure facilities, and other specified areas. Chinese citizens are additionally restricted from purchasing agricultural land anywhere in Florida and residential property in certain areas. The law has faced legal challenges on constitutional equal protection grounds, with ongoing federal litigation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Tallahassee_-_Florida_State_Capitol_-_20220627114720.jpg/1280px-Tallahassee_-_Florida_State_Capitol_-_20220627114720.jpg" alt="The Florida State Capitol in Tallahassee; Florida's SB 264 (2023) restricts land purchases by nationals of &quot;countries of concern&quot;" loading="lazy" />
+<figcaption>The Florida State Capitol in Tallahassee; Florida's SB 264 (2023) restricts land purchases by nationals of &quot;countries of concern&quot;<span class="credit">Riis2602, <a href="https://commons.wikimedia.org/wiki/File:Tallahassee_-_Florida_State_Capitol_-_20220627114720.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -117,6 +123,11 @@ The COVID-19 pandemic intensified debates about foreign investment in German res
 ### Free Movement of Capital (Article 63 TFEU)
 
 Article 63 TFEU is the foundational EU provision governing foreign property ownership: "Within the framework of the provisions set out in this Chapter, all restrictions on the movement of capital between Member States and between Member States and third countries shall be prohibited."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="The Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 The CJEU has consistently held that this provision encompasses the right to acquire real property in another member state:
 

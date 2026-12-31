@@ -4,7 +4,8 @@ name: "Impeachment: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Election Law", "Constitutional Law", "Criminal Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/The_Senate_as_a_Court_of_Impeachment_for_the_Trial_of_Andrew_Johnson.jpg/500px-The_Senate_as_a_Court_of_Impeachment_for_the_Trial_of_Andrew_Johnson.jpg"
+imageCredit: "Theodore Russel Davis, <a href=\"https://commons.wikimedia.org/wiki/File:The_Senate_as_a_Court_of_Impeachment_for_the_Trial_of_Andrew_Johnson.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Impeachment"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Impeachment -- the constitutional mechanism for removing a head of state or othe
 ### Legal Framework
 
 South Korea's impeachment mechanism is distinctive for vesting adjudicatory power in the Constitutional Court rather than the legislature itself.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="Constitutional Court of Korea building" loading="lazy" />
+<figcaption>The Constitutional Court of Korea in Seoul, which adjudicates impeachment cases passed by the National Assembly.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **Article 65 Constitution (Impeachment):**
 
@@ -78,9 +84,19 @@ South Korea's impeachment mechanism is distinctive for vesting adjudicatory powe
 - Park Geun-hye subsequently convicted of bribery, abuse of power, and coercion; sentenced to 20 years (later increased to 25 years on appeal; pardoned December 31, 2021)
 - Choi Soon-sil convicted and sentenced to 20 years (reduced to 18 on appeal)
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Korea_Candlelight_Protest_05.jpg/1280px-Korea_Candlelight_Protest_05.jpg" alt="Candlelight protest in Seoul, 2016" loading="lazy" />
+<figcaption>Candlelight protesters in Seoul calling for President Park Geun-hye's resignation in late 2016, before the National Assembly voted to impeach her.<span class="credit">Jirangmoon, <a href="https://commons.wikimedia.org/wiki/File:Korea_Candlelight_Protest_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Yoon Suk-yeol Impeachment (2024)
 
 President Yoon Suk-yeol was impeached by the National Assembly on December 14, 2024, following his brief declaration of martial law on December 3, 2024. The Constitutional Court proceedings were ongoing as of early 2026, with the President suspended from duties and the Prime Minister serving as acting President.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg" alt="National Assembly Building in Yeouido, Seoul" loading="lazy" />
+<figcaption>The National Assembly Building in Yeouido, where impeachment motions are introduced and voted on.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## United States
 
@@ -126,6 +142,11 @@ The U.S. Constitution establishes a two-stage impeachment process: House impeach
 - 7 Republican senators voted to convict
 - Significance: First president impeached twice; raised question of whether a former president can be tried (Senate determined yes, 56-44)
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Clinton_impeachment_trial_February_12%2C_1999_%2801%29.png/1280px-Clinton_impeachment_trial_February_12%2C_1999_%2801%29.png" alt="Senate impeachment trial of Bill Clinton, 1999" loading="lazy" />
+<figcaption>The Senate sitting as a court of impeachment in the trial of President Bill Clinton, February 1999.<span class="credit">C-SPAN, <a href="https://commons.wikimedia.org/wiki/File:Clinton_impeachment_trial_February_12,_1999_(01).png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### "High Crimes and Misdemeanors"
 
 The meaning of "high Crimes and Misdemeanors" remains debated:
@@ -142,6 +163,11 @@ The meaning of "high Crimes and Misdemeanors" remains debated:
 ### Legal Framework
 
 Germany's presidential impeachment mechanism (Präsidentenanklage) has never been used, reflecting the largely ceremonial role of the German presidency.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Berlin_Schloss_Bellevue_%28S07_1695%29.jpg/1280px-Berlin_Schloss_Bellevue_%28S07_1695%29.jpg" alt="Schloss Bellevue in Berlin" loading="lazy" />
+<figcaption>Schloss Bellevue in Berlin, the official residence of the German Federal President, the only official subject to the Präsidentenanklage under Article 61 GG.<span class="credit">Michael.F.H.Barth, <a href="https://commons.wikimedia.org/wiki/File:Berlin_Schloss_Bellevue_(S07_1695).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 61 Grundgesetz:**
 

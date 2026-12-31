@@ -4,7 +4,8 @@ name: "Good Samaritan Laws: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Tort Law", "Emergency Law", "Public Health"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Vincent_van_Gogh_-_The_Good_Samaritan%2C_1890_-_Google_Art_Project.jpg/1280px-Vincent_van_Gogh_-_The_Good_Samaritan%2C_1890_-_Google_Art_Project.jpg"
+imageCredit: "After Eugène Delacroix / Vincent van Gogh, <a href=\"https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Good_Samaritan,_1890_-_Google_Art_Project.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Good_Samaritan_law"
 lastUpdated: "2026-03-11"
@@ -125,11 +126,21 @@ Persons who are injured while providing emergency assistance are covered by the 
 
 Germany has one of the lowest bystander CPR rates in Western Europe (approximately 40% as of 2024, compared to over 70% in Scandinavian countries). This has prompted legislative and educational initiatives, including the "Prüfen - Rufen - Drücken" (Check - Call - Push) campaign and expansion of public access AED networks.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/AED_Wroclaw_main_station_2013_P01.JPG/1280px-AED_Wroclaw_main_station_2013_P01.JPG" alt="A public automated external defibrillator (AED) at a railway station." loading="lazy" />
+<figcaption>A public automated external defibrillator (AED) at a railway station.<span class="credit">Pnapora, <a href="https://commons.wikimedia.org/wiki/File:AED_Wroclaw_main_station_2013_P01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### European Court of Human Rights
 
 The ECHR has addressed rescue duties through the positive obligations framework.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Osman v. United Kingdom (Application No. 23452/94, Judgment of October 28, 1998):** The Court established that Article 2 creates a positive obligation on states to take preventive operational measures to protect life where authorities know or ought to know of a real and immediate risk to life.
 
@@ -154,6 +165,11 @@ Common law jurisdictions (Ireland, United Kingdom before Brexit) generally do no
 ### European Resuscitation Council
 
 The European Resuscitation Council (ERC) has published guidelines recommending that all EU member states adopt legislation providing: (1) legal immunity for lay rescuers performing CPR, (2) mandatory training in first aid and CPR in schools, and (3) public access to AEDs. The ERC's 2021 guidelines note that fear of legal consequences remains a significant barrier to bystander CPR in many European countries and that Good Samaritan legislation is associated with higher bystander intervention rates.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/CPR_training-04.jpg/1280px-CPR_training-04.jpg" alt="Cardiopulmonary resuscitation (CPR) training on a manikin." loading="lazy" />
+<figcaption>Cardiopulmonary resuscitation (CPR) training on a manikin.<span class="credit">Rama, <a href="https://commons.wikimedia.org/wiki/File:CPR_training-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en">CC BY-SA 2.0 fr</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

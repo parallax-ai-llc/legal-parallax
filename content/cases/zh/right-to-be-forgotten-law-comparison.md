@@ -4,7 +4,8 @@ name: "被遗忘权：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["科技法", "隐私法", "数字权利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Sign_in_front_of_the_CJEU_complex_March_2023.png"
+imageCredit: "Luxofluxo, <a href=\"https://commons.wikimedia.org/wiki/File:Sign_in_front_of_the_CJEU_complex_March_2023.png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_be_forgotten"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 - 个人的隐私利益超过公众持续获取信息的利益。
 - 信息造成的持续损害与其信息价值不成比例。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔的韩国大法院。" loading="lazy" />
+<figcaption>位于首尔的韩国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 法院采用了一项平衡测试，考量信息的性质、个人的公共角色、时间的推移和损害的严重程度。该框架与欧盟法院的Google Spain方法相似，但以韩国宪法和法定法律为基础。
 
 ### 个人信息保护委员会的执法
@@ -79,6 +85,11 @@ Naver（네이버），韩国占主导地位的搜索引擎，已建立了专门
 
 美国法院一贯拒绝确立被遗忘权的尝试。在Garcia v. Google（786 F.3d 733, 9th Cir. 2015, en banc）案中，第九巡回法院认定要求Google从YouTube删除视频的法院命令构成对言论的不可允许的事先限制。在Martin v. Hearst Corporation（2021, 2d Cir.）案中，法院驳回了一项基于诽谤的诉求，该诉求要求删除一篇关于后来被撤销的刑事指控的在线新闻文章，认定对公共记录的真实报道受到保护。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="位于华盛顿特区的美国联邦最高法院。" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 州级发展
 
 若干州通过综合隐私法颁布了有限版本的删除权，包括弗吉尼亚（VCDPA）、科罗拉多（CPA）、康涅狄格（CTDPA）等。这些法律提供了数据删除权，但范围比欧盟的擦除权更窄，且不包括去索引义务。
@@ -96,6 +107,11 @@ Naver（네이버），韩国占主导地位的搜索引擎，已建立了专门
 ### 联邦宪法法院判决
 
 **"被遗忘权一"（BVerfG，2019年11月6日裁定，1 BvR 16/13）：** 法院认定，当欧盟法律（GDPR）完全协调了该领域时，相关的基本权利标准是欧盟基本权利宪章，而非德国基本法。该案涉及请求去索引链接到1982年一起谋杀定罪的搜索结果，法院将该案发回，要求依据欧盟基本权利标准重新审查。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2019年作出“被遗忘权I、II”裁定的联邦宪法法院。" loading="lazy" />
+<figcaption>2019年作出“被遗忘权I、II”裁定的联邦宪法法院。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **"被遗忘权二"（BVerfG，2019年11月6日裁定，1 BvR 276/17）：** 当欧盟法律未完全协调时（此处涉及公共广播机构的在线新闻档案），适用德国基本法。法院认定，一般人格权要求媒体机构在经过相当长的时间后考虑来自其自身搜索功能的去索引请求，需平衡所报道事件的严重性、当事人的角色以及信息仍具相关性的程度。
 
@@ -144,6 +160,11 @@ GDPR将Google Spain案中确立的权利编入法典并加以扩展：
 ### 欧洲人权法院
 
 **Hurbain v. Belgium（申请号57292/16，大审判庭2023年7月4日判决）：** 大审判庭认定，比利时法院要求一家报纸对一篇关于致命交通事故的在线档案文章进行匿名化处理的命令不违反第10条（表达自由）。法院确立了在在线新闻档案语境下平衡隐私（第8条）和表达（第10条）的详细标准，包括所报道事件的性质和严重性、经过的时间、当事人在当代的知名度以及持续可访问性的影响。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **M.L. and W.W. v. Germany（申请号60798/10和65599/10，2018年6月28日判决）：** 法院认定，在德国法院拒绝命令媒体机构对有关申请人刑事定罪的在线档案文章进行匿名化处理的案件中，不违反第8条。法院承认在线新闻档案在保存历史记录和促进公共讨论方面具有重要功能。
 

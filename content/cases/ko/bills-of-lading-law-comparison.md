@@ -4,7 +4,8 @@ name: "선하증권: 다국적 비교"
 date: "2026-03-16"
 nationality: "국제"
 occupation: ["법적 분석", "비교법", "해상 및 운송법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/CARRIER_PIGEON_bill_of_lading%2C_%28clipper_ship%29_1853.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "Printers, <a href=\"https://commons.wikimedia.org/wiki/File:CARRIER_PIGEON_bill_of_lading,_(clipper_ship)_1853.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bill_of_lading"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 한국의 선하증권 체제는 2007년 한국 해상법을 현대화하고 Hague-Visby Rules에 부합시키기 위해 대폭 개정된 상법 제5편 해상(해상)에 법전화되어 있다. 한국은 Hague-Visby Rules(1968년 의정서)를 비준하여 이 협약이 국내 규정과 함께 직접 적용된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Busan_Container_Terminal_2006.jpg/1280px-Busan_Container_Terminal_2006.jpg" alt="부산항 컨테이너 터미널" loading="lazy" />
+<figcaption>한국 최대 항만인 부산항의 컨테이너 터미널. 해상물건운송과 선하증권은 상법이 규율한다.<span class="credit">Niels Johannes, <a href="https://commons.wikimedia.org/wiki/File:Busan_Container_Terminal_2006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **해상화물운송(제787조~제851조):** 상법은 운송인에게 감항능력주의의무(제794조)를 부과하여, 운송인이 항해 전 및 항해 개시 시에 선박의 감항능력을 확보하고, 선박에 적절한 선원을 배치하고 장비와 물자를 공급하며, 화물의 수령, 운송 및 보존에 적합하고 안전한 선창과 기타 부분을 갖추도록 상당한 주의를 기울일 것을 요구한다. 이 의무는 Hague-Visby Rules 제3조(1)를 반영한다.
 
@@ -96,6 +102,11 @@ lastUpdated: "2026-03-16"
 
 Pomerene Act (49 U.S.C. 제80101조~제80116조)는 선하증권의 권리증권 측면을 규율한다. 유통성 선하증권은 화물이 지명인의 지시인 앞으로 탁송된다고 기재하는 것이다(제80103조). 유통성 선하증권은 배서와 교부에 의해 유통되며, 양도인의 모든 권리를 소지인에게 이전한다(제80104조). 발행된 유통성 선하증권의 회수 없이 화물을 인도한 운송인은 선하증권이 정당하게 유통된 모든 자에 대하여 책임을 진다(제80110조).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Bill_of_lading%2C_steamer_Benton%2C_St._Louis%2C_July_28%2C_1890.jpg/1280px-Bill_of_lading%2C_steamer_Benton%2C_St._Louis%2C_July_28%2C_1890.jpg" alt="1890년 세인트루이스 증기선 벤턴호의 선하증권" loading="lazy" />
+<figcaption>1890년 세인트루이스에서 증기선 벤턴호에 대해 발행된 선하증권. 이러한 권리증권은 이후 1916년 포메린 선하증권법의 규율을 받게 되었다.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Bill_of_lading,_steamer_Benton,_St._Louis,_July_28,_1890.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 미국의 전자선하증권
 
 미국은 전자선하증권에 관한 구체적인 연방 법률을 제정하지 않았다. 그러나 49개 주에서 채택된 통일전자거래법(UETA)과 연방 E-SIGN Act (15 U.S.C. 제7001조~제7031조)가 전자기록 및 전자서명에 관한 일반적 체계를 제공한다. BOLERO, essDOCS 및 TradeLens(2022년 운영 중단)와 같은 업계 플랫폼이 계약적 규약과 등록 시스템을 통해 전자선하증권 사용을 촉진하였다.
@@ -105,6 +116,11 @@ Pomerene Act (49 U.S.C. 제80101조~제80116조)는 선하증권의 권리증권
 ### 법적 체계
 
 독일은 2013년 해상상법개혁법(Seehandelsrechtsreform)을 통해 해상상법을 근본적으로 개혁하여, 상법(HGB) 제4편의 노후한 규정을 HGB 제476조~제619조의 현대화된 규정으로 대체하였다. 이 개혁은 독일이 아직 비준하지 않은 Rotterdam Rules 체계를 참조하여, 독일이 비준한 Hague-Visby Rules보다 더 현대적인 국내 체제를 만들었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Container_Terminal_Burchardkai_-_Hamburg_%282007%29.jpg/1280px-Container_Terminal_Burchardkai_-_Hamburg_%282007%29.jpg" alt="함부르크항 부르하르트카이 컨테이너 터미널" loading="lazy" />
+<figcaption>함부르크의 부르하르트카이 컨테이너 터미널. 선하증권(Konnossement)을 포함한 독일 해상운송법은 상법전(HGB) 제5편에 규정되어 있다.<span class="credit">Leo Johannes, <a href="https://commons.wikimedia.org/wiki/File:Container_Terminal_Burchardkai_-_Hamburg_(2007).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **운송인 책임(HGB 제498조):** 운송인은 운송인의 책임 기간(수령부터 인도까지) 동안 발생한 화물의 멸실 또는 손상, 그리고 인도 지연에 대하여 책임을 진다. 운송인은 상당한 주의를 기울여도 회피할 수 없었고 그 결과를 방지할 수 없었던 사정에 의해 멸실, 손상 또는 지연이 발생한 경우에 면책된다(제498조(2)). 이 개혁은 이전에 독일법에서 이용 가능하였던 항해과실 면책을 폐지하였다.
 
@@ -141,6 +157,11 @@ HGB 제504조에 따라 운송인의 책임은 포장 또는 선적 단위당 66
 ### Rotterdam Rules (2008)
 
 국제해상화물운송계약에 관한 유엔 협약(Rotterdam Rules)은 2008년에 채택되었으며, 해상화물운송의 국제법을 현대화하고 통일하려는 가장 야심찬 시도를 대표한다. EU는 회원국들에게 이 협약의 서명 및 비준을 권장하였으며, 네덜란드, 스페인, 덴마크, 프랑스를 포함한 여러 EU 회원국이 서명하였으나 비준은 제한적이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Shipping_container_stacks_-_Port_of_Rotterdam_-_2014_-_4.jpg/1280px-Shipping_container_stacks_-_Port_of_Rotterdam_-_2014_-_4.jpg" alt="로테르담항에 쌓인 컨테이너" loading="lazy" />
+<figcaption>로테르담항의 컨테이너. 2008년 유엔 해상물건운송협약(로테르담 규칙)은 이 도시의 이름을 땄다.<span class="credit">AgainErick, <a href="https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2014_-_4.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **적용 범위(제1조~제7조):** Rotterdam Rules는 선적항 또는 양하항이 체약국에 소재하는 경우 일국에서 타국으로의 운송계약에 적용된다. 특이하게 이 협약은 단순히 항구 간 운송이 아닌 문전 간(door-to-door) 운송을 대상으로 하여, 현대적 컨테이너화 복합운송의 필요를 반영한다.
 

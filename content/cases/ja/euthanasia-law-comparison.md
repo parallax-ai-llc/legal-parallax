@@ -4,7 +4,8 @@ name: "安楽死と自殺幇助：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "医療倫理", "人権"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Severance_Hospital.jpg/1280px-Severance_Hospital.jpg"
+imageCredit: "Integral, <a href=\"https://commons.wikimedia.org/wiki/File:Severance_Hospital.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en\">CC BY-SA 2.0 kr</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Euthanasia"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ lastUpdated: "2026-03-11"
 **ボラメ病院事件（1997-2004年）：** 1997年、ソウルのボラメ病院の2名の医師が、病院の方針に反して、妻の要請により人工呼吸器装着中の58歳の脳損傷患者を退院させた。患者は退院直後に死亡した。1998年、両医師は殺人の幇助の罪で有罪判決を受け、執行猶予付きの懲役刑を宣告された。最高裁判所は2004年6月に有罪判決を支持した（最高裁判所2004Do611）。この事件は韓国における終末期の医療判断に萎縮効果をもたらし、医師は刑事訴追を恐れていかなる延命治療の中止にも消極的になった。
 
 **セブランス病院「金おばあさん」事件（2008-2009年）：** セブランス病院での肺生検後に持続的植物状態に陥った77歳の女性「金おばあさん」（김 할머니）について、家族が人工呼吸器の取り外しを求めた。2009年5月21日、大韓民国最高裁判所（最高裁判所2009Da17417）は、末期患者が延命治療の中止を望んだであろうと推定される意思に基づき、延命治療の中止が許容され得ると判示した。裁判所はその判断を憲法上の尊厳権および幸福追求権（憲法第10条および第37条）に根拠づけた。この判決は2018年のウェルダイイング法を生み出した立法過程を直接触発した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル・瑞草洞の韓国大法院庁舎。" loading="lazy" />
+<figcaption>ソウル・瑞草洞の韓国大法院庁舎。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 法案の提出
 
@@ -114,6 +120,11 @@ lastUpdated: "2026-03-11"
 
 **Cruzan v. Director, Missouri Department of Health, 497 U.S. 261 (1990)：** 最高裁判所は初めて、判断能力のある成人が延命治療を含む不要な医療を拒否する憲法上の保護された自由の利益を有することを認めた。ただし、裁判所はミズーリ州の患者の意思に関する明白かつ説得力のある証拠の要求を支持した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の米国連邦最高裁判所。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Gonzales v. Oregon, 546 U.S. 243 (2006)：** 最高裁判所は、米国司法長官が規制物質法を用いてオレゴン州法に基づく自殺幇助のための薬物処方を禁止することはできないと判示し、医療行為に対する州の権限を保全した。
 
 ## ドイツ
@@ -131,6 +142,11 @@ lastUpdated: "2026-03-11"
 ### 連邦憲法裁判所の画期的判決（2020年2月26日）
 
 2020年2月26日の判決（BVerfG, 2 BvR 2347/15）において、連邦憲法裁判所（Bundesverfassungsgericht）は全員一致でStGB第217条を違憲かつ無効と宣言した。裁判所は以下のように判示した：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="カールスルーエのドイツ連邦憲法裁判所。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - 基本法（Grundgesetz）第2条第1項と第1条第1項に基づく一般的人格権（allgemeines Persönlichkeitsrecht）は、**自己決定に基づく死の権利**（Recht auf selbstbestimmtes Sterben）を包含する。
 - この権利には、自ら命を絶つ自由および第三者の任意の支援を求める自由が含まれる。
@@ -171,6 +187,11 @@ lastUpdated: "2026-03-11"
 ### 画期的なECHR判例
 
 **Pretty v. United Kingdom（Application No. 2346/02、2002年）：** 運動ニューロン疾患を患うダイアン・プリティは、1961年英国自殺法第2条第1項に基づき夫が自殺幇助をしても訴追されないことの保証を求めた。裁判所は以下のように判示した：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の大法廷。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の大法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 - 第2条は死ぬ権利を付与しない：「生命権は…言語を歪曲することなしに、正反対の権利、すなわち死ぬ権利を付与するものとは解釈できない。」
 - 第8条には抵触するとされた。禁止は身体と人生に関する選択を行う能力に影響を与えたためである。しかし、干渉は脆弱な者の権利を保護するために必要であるとして第8条第2項に基づき正当化された。

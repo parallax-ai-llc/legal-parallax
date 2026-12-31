@@ -4,7 +4,8 @@ name: "情報公開の自由：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["メディア法", "行政法", "透明性法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/US_National_Archives_Building.jpg/1280px-US_National_Archives_Building.jpg"
+imageCredit: "David Samuel, <a href=\"https://commons.wikimedia.org/wiki/File:US_National_Archives_Building.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_information"
 lastUpdated: "2026-03-11"
@@ -98,6 +99,11 @@ lastUpdated: "2026-03-11"
 
 **Milner v. Department of the Navy, 562 U.S. 562 (2011)：** 裁判所は、免除規定2を内部の人事規則および慣行に関連する記録のみを対象とするよう限定し、公開が法律の潜脱リスクをもたらす場合に情報の非公開を認めていたより広範な「High 2」解釈を否定した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>ワシントンD.C.の合衆国最高裁判所庁舎<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 政府情報サービス局（OGIS）
 
 OGISは、国立公文書記録管理局内に2007年のOPEN Government Actにより設置され、連邦FOIAオンブズマンとして機能している。OGISは機関のコンプライアンスを審査し、請求者と機関間の紛争を調停し、政策改善を勧告している。ただし、OGISの判断は助言的であり拘束力はない。
@@ -163,9 +169,19 @@ Open Knowledge Foundation Germanyが運営するオンラインプラットフ�
 
 **Társaság a Szabadságjogokért v. Hungary（申立番号37374/05、2009年4月14日判決）：** 裁判所は、ハンガリーが憲法裁判所に提出された憲法訴願へのアクセスというNGOの請求を拒否したことが第10条に違反すると認定し、国が公共の利益に関する事項についての情報収集に障害を生じさせたと判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所(人権宮)" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所(人権宮)<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### EU規則1049/2001
 
 欧州議会、理事会、および委員会の文書への公衆アクセスに関する規則（EC）No 1049/2001は以下を規定している：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧州委員会本部のベルレモン・ビル(ブリュッセル)" loading="lazy" />
+<figcaption>欧州委員会本部のベルレモン・ビル(ブリュッセル)<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - すべてのEU市民または居住者がEU機関の文書にアクセスする権利を有する
 - 3つのカテゴリーの例外：公共の利益（公共の安全保障、防衛、国際関係、財政政策、裁判手続、調査）、プライバシーおよび商業的利益、ならびに意思決定過程の保護

@@ -4,7 +4,8 @@ name: "Beweisverwertungsverbot: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafverfahrensrecht", "Verfassungsrecht", "Beweisrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Exclusionary_rule"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ Das Beweisverwertungsverbot -- der Grundsatz, dass Beweise, die unter Verletzung
 ### Entwicklung durch den Obersten Gerichtshof
 
 **Entscheidung des Obersten Gerichtshofs 2007도3061 (2007):** Die wegweisende Entscheidung zum Anwendungsbereich von Artikel 308-2. Der Gerichtshof etablierte einen zweistufigen Rahmen:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Der Oberste Gerichtshof Koreas in Seocho-dong, Seoul." loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas in Seocho-dong, Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 1. **Primärausschluss:** Beweise, die unter direkter Verletzung des ordnungsgemäßen Verfahrens erlangt wurden, werden ausgeschlossen.
 2. **Folgebeweise (Fernwirkung):** Aus den primären rechtswidrig erlangten Beweisen abgeleitete Beweise sind ebenfalls ausschließbar, der Gerichtshof wendet jedoch eine Gesamtumstandsanalyse anstelle eines automatischen Ausschlusses an. Zu den Faktoren gehören der Grad des Verfassungsverstoßes, die Nähe zwischen dem Verstoß und dem Folgebeweis, das Vorhandensein zwischengeschalteter Umstände und die Bedeutung des Beweises für die Anklage.
@@ -76,6 +82,11 @@ Das US-amerikanische Beweisverwertungsverbot ist ein gerichtlich geschaffenes Re
 | Silverthorne Lumber Co. v. United States | 1920 | Folgebeweise ("fruit of the poisonous tree") ebenfalls ausgeschlossen |
 | Mapp v. Ohio | 1961 | Beweisverwertungsverbot durch Vierzehnten Zusatzartikel auf Bundesstaaten ausgedehnt |
 | Wong Sun v. United States | 1963 | Fernwirkungsdoktrin ausgearbeitet |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Dollree_Mapp_with_A._L._Kearns_1957.jpg/1280px-Dollree_Mapp_with_A._L._Kearns_1957.jpg" alt="Dollree Mapp mit ihrem Anwalt A. L. Kearns 1957, vor Mapp v. Ohio (1961)." loading="lazy" />
+<figcaption>Dollree Mapp mit ihrem Anwalt A. L. Kearns 1957, vor Mapp v. Ohio (1961).<span class="credit">Bob Williams, <a href="https://commons.wikimedia.org/wiki/File:Dollree_Mapp_with_A._L._Kearns_1957.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Ausnahmen vom Beweisverwertungsverbot
 
@@ -134,6 +145,11 @@ Für Fälle außerhalb absoluter Verbote wenden deutsche Gerichte einen Abwägun
 
 **BGH 5 StR 174/14 (2015):** Der Gerichtshof entschied, dass Beweise, die durch eine rechtswidrige Durchsuchung eines Fahrzeugs erlangt wurden, bei der die Polizei keinen hinreichenden Tatverdacht hatte und die Durchsuchung ohne Durchsuchungsbefehl durchführte, ausgeschlossen werden müssen. Der Gerichtshof wandte den Abwägungstest an und stellte fest, dass die Schwere der Verletzung des Artikels 13 GG (entsprechend dem Vierten Zusatzartikel) das Interesse der Staatsanwaltschaft an dem Beweis überwog.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="Das Erbgroßherzogliche Palais in Karlsruhe, Sitz des Bundesgerichtshofs." loading="lazy" />
+<figcaption>Das Erbgroßherzogliche Palais in Karlsruhe, Sitz des Bundesgerichtshofs.<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **BGH 1 StR 701/16 (2017):** Der Gerichtshof befasste sich mit der Fernwirkungsdoktrin im deutschen Recht. Zwar erkannte der Gerichtshof an, dass das deutsche Recht Folgebeweise nicht automatisch ausschließt, entschied jedoch, dass, wenn der primäre Verstoß schwerwiegend war (hier eine rechtswidrige Telekommunikationsüberwachung), Folgebeweise, die als direkte Folge erlangt wurden, ebenfalls ausgeschlossen werden müssen.
 
 ### Die Kernbereichsdoktrin
@@ -145,6 +161,11 @@ Die absoluteste Form des Ausschlusses im deutschen Recht gilt für Beweise, die 
 ### EMRK Artikel 6 -- Gesamtfairness
 
 Der Gerichtshof hat es konsequent abgelehnt, ein kategorisches Beweisverwertungsverbot anzunehmen, und prüft stattdessen, ob die Zulassung unrechtmäßig erlangter Beweise das Verfahren insgesamt unfair macht.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte." loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Schenk ./. Schweiz (Beschwerde Nr. 10862/84, 1988):** Der Gerichtshof entschied, dass Artikel 6 keine Regeln zur Zulässigkeit von Beweisen aufstellt, die in erster Linie eine Angelegenheit des nationalen Rechts sind. Die Aufgabe des Gerichtshofs besteht darin, festzustellen, ob das Verfahren insgesamt fair war, einschließlich der Art und Weise, in der die Beweise erlangt wurden.
 

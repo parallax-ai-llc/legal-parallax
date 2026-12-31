@@ -4,7 +4,8 @@ name: "Ausbürgerung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Migrationsrecht", "Verfassungsrecht", "Menschenrechte"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Meeting_Room_Faneuil_Hall_Naturalization_Ceremony_Oath.jpg/1280px-Meeting_Room_Faneuil_Hall_Naturalization_Ceremony_Oath.jpg"
+imageCredit: "EgorovaSvetlana, <a href=\"https://commons.wikimedia.org/wiki/File:Meeting_Room_Faneuil_Hall_Naturalization_Ceremony_Oath.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Denaturalization"
 lastUpdated: "2026-03-11"
@@ -61,6 +62,11 @@ Die National Human Rights Commission hat Bedenken hinsichtlich unzureichender ve
 
 Männliche koreanische Staatsangehörige, die eine ausländische Staatsangehörigkeit erwerben, um sich dem Wehrdienst zu entziehen, sehen sich besonderen Konsequenzen nach dem Military Service Act (병역법) gegenüber. Artikel 70 dieses Gesetzes verhängt Beschränkungen gegen ehemalige koreanische Staatsangehörige, die während der Wehrpflichtzeit auf die koreanische Staatsangehörigkeit verzichtet haben, einschließlich Beschränkungen der Einreise nach Korea und Beschränkungen der Beschäftigung im öffentlichen Dienst und des Eigentumserwerbs.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Military_Manpower_Administration%2C_Huam-dong%2C_Yongsan-gu%2C_Seoul%2C_1993.jpg/1280px-Military_Manpower_Administration%2C_Huam-dong%2C_Yongsan-gu%2C_Seoul%2C_1993.jpg" alt="Die Militärdienstbehörde in Seoul (1993), zuständig für die an das Staatsangehörigkeitsrecht gekoppelte Wehrpflicht" loading="lazy" />
+<figcaption>Die Militärdienstbehörde in Seoul (1993), zuständig für die an das Staatsangehörigkeitsrecht gekoppelte Wehrpflicht<span class="credit">Daehannews, <a href="https://commons.wikimedia.org/wiki/File:Military_Manpower_Administration,_Huam-dong,_Yongsan-gu,_Seoul,_1993.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Vereinigte Staaten
 
 ### Rechtsrahmen
@@ -91,11 +97,21 @@ Die Vereinigten Staaten verfügen über die umfangreichste Rechtsprechung zur Au
 
 **Fedorenko v. United States, 449 U.S. 490 (1981):** Ausbürgerung eines ehemaligen Konzentrationslagerwächters der Nazis, der seinen Kriegsdienst verschwiegen hatte. Der Gerichtshof entschied, dass die vorsätzliche Falschdarstellung wesentlicher Tatsachen während des Visumantragsverfahrens einen Ausbürgerungsgrund darstellt.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="Der U.S. Supreme Court, der in Afroyim v. Rusk (1967) entschied, dass der Kongress die Staatsbürgerschaft nicht ohne Zustimmung entziehen kann" loading="lazy" />
+<figcaption>Der U.S. Supreme Court, der in Afroyim v. Rusk (1967) entschied, dass der Kongress die Staatsbürgerschaft nicht ohne Zustimmung entziehen kann<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Bemerkenswerte Ausbürgerungsprogramme
 
 **Operation Janus (2016-heute):** Das DHS identifizierte etwa 315.000 Fälle, in denen Fingerabdruckdaten aus früheren Abschiebungsanordnungen in der für Einbürgerungs-Hintergrundprüfungen verwendeten digitalen Datenbank fehlten. Bis 2024 waren über 1.000 eingebürgerte Bürger zur potenziellen Ausbürgerung wegen ungeklärter früherer Identitäten oder verschwiegener Abschiebungsanordnungen identifiziert worden.
 
 **Ausbürgerungen von NS-Kriegsverbrechern:** Das Office of Special Investigations des DOJ (heute Human Rights and Special Prosecutions Section) führte etwa 130 Ausbürgerungsverfahren gegen mutmaßliche NS-Verfolger durch und erreichte zwischen 1979 und 2020 in über 100 Fällen die Ausbürgerung.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Trial_of_John_Demjanjuk_in_Jerusalem%2C_1986_Dan_Hadani_Archive.jpg/1280px-Trial_of_John_Demjanjuk_in_Jerusalem%2C_1986_Dan_Hadani_Archive.jpg" alt="John Demjanjuk 1986 vor Gericht in Jerusalem; die USA entzogen dem ehemaligen KZ-Wachmann zweimal die Staatsbürgerschaft" loading="lazy" />
+<figcaption>John Demjanjuk 1986 vor Gericht in Jerusalem; die USA entzogen dem ehemaligen KZ-Wachmann zweimal die Staatsbürgerschaft<span class="credit">Efi Sharir, <a href="https://commons.wikimedia.org/wiki/File:Trial_of_John_Demjanjuk_in_Jerusalem,_1986_Dan_Hadani_Archive.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Verfassungsrechtliche Grenzen
 
@@ -140,6 +156,11 @@ Diese Bestimmung gilt nur für Doppelstaater (wodurch das Verbot der Staatenlosi
 
 **BVerfG, Beschluss vom 14. November 2023 (2 BvL 7/19):** Das Gericht befasste sich mit der Verfassungsmäßigkeit von § 28 StAG (terrorismusbezogener Verlust der Staatsangehörigkeit) und stellte fest, dass dieser mit Artikel 16 Abs. 1 GG vereinbar ist, da er nur für Doppelstaater gilt und daher nicht zu Staatenlosigkeit führt.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG" alt="Das Bundesverfassungsgericht in Karlsruhe" loading="lazy" />
+<figcaption>Das Bundesverfassungsgericht in Karlsruhe<span class="credit">Guido Radig at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## EGMR / EU
 
 ### Rechtsprechung des EGMR
@@ -152,6 +173,11 @@ Diese Bestimmung gilt nur für Doppelstaater (wodurch das Verbot der Staatenlosi
 **Ramadan gegen Malta (Beschwerde Nr. 76136/12, 21. Juni 2016):** Der Gerichtshof stellte eine Verletzung von Artikel 8 fest, als die Staatsangehörigkeit entzogen wurde und der Beschwerdeführer dadurch staatenlos wurde. Das Urteil stellte fest, dass die Folge der Staatenlosigkeit eine verschärfte Prüfung der Verhältnismäßigkeit der Ausbürgerung erfordert.
 
 **Ghoumid und andere gegen Frankreich (Beschwerden Nrn. 52273/16, 52285/16, 52290/16, 52294/16 und 52302/16, 25. Juni 2020):** Der Gerichtshof stellte keine Verletzung von Artikel 8 bei der Ausbürgerung von fünf Personen fest, die wegen terrorismusbezogener Straftaten verurteilt worden waren, und betonte den weiten Beurteilungsspielraum in Fragen der nationalen Sicherheit, die Schwere der Straftaten und die Tatsache, dass die Beschwerdeführer ihre Herkunftsstaatsangehörigkeit beibehielten.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Der Menschenrechtspalast des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Der Menschenrechtspalast des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EuGH-Verhältnismäßigkeitsrahmen
 

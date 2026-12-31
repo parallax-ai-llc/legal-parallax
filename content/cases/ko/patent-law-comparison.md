@@ -4,7 +4,8 @@ name: "특허법: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["지식재산권", "기술법", "혁신 정책"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Drawing_of_the_Incandescent_Light_Bulb_by_Thomas_Edison%2C_01-27-1880_%28Page_1_of_2%29_%285286032634%29.jpg/1280px-Drawing_of_the_Incandescent_Light_Bulb_by_Thomas_Edison%2C_01-27-1880_%28Page_1_of_2%29_%285286032634%29.jpg"
+imageCredit: "The U.S. National Archives, <a href=\"https://commons.wikimedia.org/wiki/File:Drawing_of_the_Incandescent_Light_Bulb_by_Thomas_Edison,_01-27-1880_(Page_1_of_2)_(5286032634).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Patent"
 lastUpdated: "2026-03-11"
@@ -62,11 +63,21 @@ KIPO는 특허 출원에 대한 실체 심사를 수행하며, 심사 청구로�
 
 미국 특허 제도는 헌법 제1조 제8항 제8호("과학과 유용한 기술의 발전을 촉진하기 위하여")에 의해 수권되며, 세계에서 가장 광범위하고 소송이 빈번한 특허 체계 중 하나를 제공한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Usptojamesmadisonbuildingsouthside.jpg/1280px-Usptojamesmadisonbuildingsouthside.jpg" alt="미국 특허상표청(USPTO) 본부인 버지니아주 알렉산드리아의 제임스 매디슨 빌딩." loading="lazy" />
+<figcaption>미국 특허상표청(USPTO) 본부인 버지니아주 알렉산드리아의 제임스 매디슨 빌딩.<span class="credit">Coolcaesar, <a href="https://commons.wikimedia.org/wiki/File:Usptojamesmadisonbuildingsouthside.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **35 U.S.C. -- 특허법:** 특허법은 특허 가능성 요건, 심사 절차, 특허권, 집행 메커니즘을 확립한다. 미국발명법(AIA, Pub. L. 112-29, 2011년 9월 16일 서명)은 1952년 특허법 이후 가장 중요한 개혁으로, 선발명주의에서 선발명자출원주의로 전환하고, 당사자계 재심(IPR) 및 기타 행정적 유효성 이의를 도입하며, 저촉심사를 폐지했다.
 
 ### 특허적격 대상(Section 101)
 
 연방대법원의 Alice Corp. v. CLS Bank International, 573 U.S. 208 (2014) 판결은 Section 101에 따른 특허 적격성에 대한 2단계 기준을 확립했다: (1) 특허 청구항이 특허 부적격 개념(추상적 아이디어, 자연법칙, 자연현상)을 대상으로 하는지 판단; (2) 만약 그렇다면, 청구항 요소가 개별적으로 또는 순서 있는 조합으로서 청구항의 성격을 특허 적격 응용으로 변환하는지 판단. Alice 판결은 소프트웨어 및 영업방법 특허를 크게 제한했으며, 지속적인 불확실성과 상당한 소송을 야기하고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 당사자계 재심(IPR)
 
@@ -90,6 +101,11 @@ AIA는 특허심판항소위원회(PTAB)를 설립하여 당사자계 재심 절
 
 독일의 독특한 이원화 제도는 침해와 유효성 절차를 분리한다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/2012-07-18-Bundespatentgericht-24.jpg/1280px-2012-07-18-Bundespatentgericht-24.jpg" alt="특허 무효소송을 담당하는 뮌헨의 독일 연방특허법원." loading="lazy" />
+<figcaption>특허 무효소송을 담당하는 뮌헨의 독일 연방특허법원.<span class="credit">Tobias Klenze, <a href="https://commons.wikimedia.org/wiki/File:2012-07-18-Bundespatentgericht-24.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **침해법원(Verletzungsgerichte):** 민사법원 -- 주로 만하임, 뒤셀도르프, 뮌헨의 지방법원(Landgerichte) -- 이 특허 침해 청구를 심리한다. 이들 법원은 특허를 무효화할 수 없으나 병행 유효성 이의의 결과가 나올 때까지 침해 절차를 중지할 수 있다. 만하임과 뒤셀도르프 법원은 특별한 전문성을 발전시켜 유럽 특허 소송에서 불균형적으로 많은 비중을 차지한다.
 
 **연방특허법원(Bundespatentgericht):** 뮌헨에 소재한 연방특허법원은 특허 유효성 이의(무효소송, Nichtigkeitsklagen)에 대한 독점적 관할권을 갖는다. 기술적 자격을 갖춘 판사(과학 또는 공학 배경의 판사 포함)가 유효성 문제를 철저히 심리한다. 결정은 연방대법원(Bundesgerichtshof)에 항소할 수 있다.
@@ -111,6 +127,11 @@ AIA는 특허심판항소위원회(PTAB)를 설립하여 당사자계 재심 절
 ### 유럽특허협약(EPC)
 
 1973년 10월 5일 서명되고 2000년에 대폭 개정된(EPC 2000) 유럽특허협약은 유럽특허기구와 유럽특허청(EPO)을 설립했다. EPC는 EPO에 대한 단일 출원을 통해 중앙화된 특허 심사 및 등록을 규정하며, 등록 시 지정된 체약국에서 국내 특허의 묶음을 생성한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/20230410_European_Patent_Office_Munich.jpg/1280px-20230410_European_Patent_Office_Munich.jpg" alt="뮌헨의 유럽특허청(EPO) 본부." loading="lazy" />
+<figcaption>뮌헨의 유럽특허청(EPO) 본부.<span class="credit">Flocci Nivis, <a href="https://commons.wikimedia.org/wiki/File:20230410_European_Patent_Office_Munich.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **특허 가능성(제52-57조):** 제52조(1)은 유럽특허가 신규하고 진보성을 포함하며 산업상 이용 가능한 모든 기술 분야의 발명에 대해 부여된다고 규정한다. 제52조(2)-(3)은 해당 주제 사항 "그 자체"에 관한 한도에서 발견, 과학적 이론, 수학적 방법, 미적 창작물, 컴퓨터 프로그램, 정보의 표현을 특허 가능성에서 제외한다.
 

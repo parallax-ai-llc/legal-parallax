@@ -4,7 +4,8 @@ name: "Gefährliche Abfälle: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Umweltrecht", "Abfallwirtschaft", "Öffentliche Gesundheit"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Drums_with_toxic_waste_2776.jpg/1280px-Drums_with_toxic_waste_2776.jpg"
+imageCredit: "Mampato, <a href=\"https://commons.wikimedia.org/wiki/File:Drums_with_toxic_waste_2776.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hazardous_waste"
 lastUpdated: "2026-03-11"
@@ -66,6 +67,11 @@ RCRA Subtitle C etabliert den Rahmen für die Verwaltung gefährlicher Abfälle:
 
 **Manifestsystem:** Das e-Manifest-System der EPA (gestartet am 30. Juni 2018) erfordert die elektronische Verfolgung gefährlicher Abfalltransporte vom Erzeuger zur bezeichneten Behandlungs-, Lagerungs- oder Entsorgungsanlage (TSDF).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/ABOUT_3%2C000_DRUMS_CONTAINING_HAZARDOUS_INDUSTRIAL_WASTES_HAVE_BEEN_STORED_FOR_SIX_MONTHS_IN_THIS_SWAMPY_FIELD_NEAR..._-_NARA_-_552884.jpg/1280px-ABOUT_3%2C000_DRUMS_CONTAINING_HAZARDOUS_INDUSTRIAL_WASTES_HAVE_BEEN_STORED_FOR_SIX_MONTHS_IN_THIS_SWAMPY_FIELD_NEAR..._-_NARA_-_552884.jpg" alt="Rund 3.000 Fässer mit gefährlichen Industrieabfällen auf einem sumpfigen Feld, in den 1970er-Jahren für die EPA fotografiert, bevor die RCRA-Nachverfolgung griff." loading="lazy" />
+<figcaption>Rund 3.000 Fässer mit gefährlichen Industrieabfällen auf einem sumpfigen Feld, in den 1970er-Jahren für die EPA fotografiert, bevor die RCRA-Nachverfolgung griff.<span class="credit">John Messina, <a href="https://commons.wikimedia.org/wiki/File:ABOUT_3,000_DRUMS_CONTAINING_HAZARDOUS_INDUSTRIAL_WASTES_HAVE_BEEN_STORED_FOR_SIX_MONTHS_IN_THIS_SWAMPY_FIELD_NEAR..._-_NARA_-_552884.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### CERCLA/Superfund
 
 CERCLA begründet Haftung für die Sanierung kontaminierter Standorte:
@@ -79,11 +85,21 @@ CERCLA begründet Haftung für die Sanierung kontaminierter Standorte:
 
 Die Haftung ist strikt (kein Verschulden erforderlich), gesamtschuldnerisch (jede einzelne Partei kann für die gesamten Sanierungskosten haftbar gemacht werden) und rückwirkend (gilt für Entsorgungen, die vor Inkrafttreten des CERCLA erfolgten). Die National Priorities List (NPL) identifiziert die am stärksten kontaminierten Standorte, mit über 1.300 derzeit gelisteten Standorten.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Hazardous_waste_investigation_-_Seltsams_-_Foxborough_-_1986-06-13_-_003.jpg/1280px-Hazardous_waste_investigation_-_Seltsams_-_Foxborough_-_1986-06-13_-_003.jpg" alt="Fässer bei einer Untersuchung einer Altlast in Massachusetts 1986 – typische Sanierungsarbeit, die CERCLA finanziert." loading="lazy" />
+<figcaption>Fässer bei einer Untersuchung einer Altlast in Massachusetts 1986 – typische Sanierungsarbeit, die CERCLA finanziert.<span class="credit">Massachusetts Dept. of Environmental Protection, <a href="https://commons.wikimedia.org/wiki/File:Hazardous_waste_investigation_-_Seltsams_-_Foxborough_-_1986-06-13_-_003.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### Wegweisende Fälle
 
 **Burlington Northern & Santa Fe Railway Co. v. United States, 556 U.S. 599 (2009):** Der Supreme Court entschied, dass die CERCLA-Veranlasserhaftung den Nachweis der Absicht erfordert, gefährliche Stoffe zu entsorgen, und dass die gesamtschuldnerische Haftung nicht zwingend ist, wenn es eine vernünftige Grundlage für die Aufteilung des Schadens gibt.
 
 **United States v. Bestfoods, 524 U.S. 51 (1998):** Das Gericht klärte den Standard für die Haftung von Muttergesellschaften nach CERCLA und entschied, dass eine Muttergesellschaft nur dann direkt als "Betreiber" haftbar sein kann, wenn sie die verschmutzende Anlage tatsächlich betrieben hat.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Der US Supreme Court, der in United States v. Bestfoods (1998) die Haftung von Muttergesellschaften nach CERCLA bestimmte." loading="lazy" />
+<figcaption>Der US Supreme Court, der in United States v. Bestfoods (1998) die Haftung von Muttergesellschaften nach CERCLA bestimmte.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## Deutschland
 
@@ -128,6 +144,11 @@ Die AbfRRL etabliert den übergreifenden Rahmen für die Abfallwirtschaft in der
 - **Grundsätze der Autarkie und Nähe** (Artikel 16): Abfälle sollten in der nächstgelegenen geeigneten Anlage entsorgt werden
 - **Vermischungsverbot für gefährliche Abfälle** (Artikel 18): Verbot der Vermischung verschiedener Kategorien gefährlicher Abfälle oder der Vermischung gefährlicher mit nicht gefährlichen Abfällen
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Berlaymont.jpg" alt="Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission." loading="lazy" />
+<figcaption>Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission.<span class="credit">Stern, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Abfallverbringungsverordnung
 
 Die überarbeitete Abfallverbringungsverordnung (EU) 2024/1157, angenommen am 24. April 2024, verschärft die Kontrollen der grenzüberschreitenden Abfallverbringung erheblich:
@@ -148,6 +169,11 @@ Die ELD etabliert einen Rahmen für die Umwelthaftung basierend auf dem Verursac
 **Öneryıldız gegen Türkei (Beschwerde Nr. 48939/99, Große Kammer, 2004):** Nach einer Methanexplosion an einer unregulierten kommunalen Mülldeponie, bei der 39 Menschen getötet wurden, stellte die Große Kammer Verletzungen von Artikel 2 (Recht auf Leben) fest, die auf das Versäumnis des Staates zurückzuführen sind, die Entsorgung gefährlicher Abfälle zu regulieren und die Anwohner zu schützen.
 
 **Di Sarno und andere gegen Italien (Beschwerde Nr. 30765/08, 2012):** Das Gericht stellte eine Verletzung von Artikel 8 fest, die sich aus der Neapel-Abfallkrise ergab, wobei das anhaltende Versäumnis des Staates, eine angemessene Abfallwirtschaft zu gewährleisten, zur Anhäufung ungesammelter gefährlicher Abfälle in öffentlichen Bereichen führte.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

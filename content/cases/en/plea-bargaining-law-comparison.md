@@ -4,7 +4,8 @@ name: "Plea Bargaining: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Procedure", "Court Process", "Sentencing"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Statua_Iustitiae.jpg"
+imageCredit: "Deval Kulshrestha, <a href=\"https://commons.wikimedia.org/wiki/File:Statua_Iustitiae.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Plea_bargain"
 lastUpdated: "2026-03-11"
@@ -108,6 +109,11 @@ Plea bargaining directly affects sentencing outcomes. Under the Federal Sentenci
 
 **Brady v. United States, 397 U.S. 742 (1970):** The Supreme Court upheld the validity of a guilty plea entered to avoid the death penalty, establishing that a plea motivated by the desire to limit potential punishment is not unconstitutionally coercive, provided it is entered voluntarily and intelligently. The Court laid down the standard that a guilty plea must stand unless it was "induced by threats, misrepresentation, or by promises that are by their nature improper."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The United States Supreme Court Building in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Boykin v. Alabama, 395 U.S. 238 (1969):** The Court held that a guilty plea is constitutionally valid only if the record affirmatively demonstrates that the defendant entered the plea understandingly and voluntarily, with full awareness of the constitutional rights being waived.
 
 **Santobello v. New York, 404 U.S. 257 (1971):** The Court recognized plea bargaining as "an essential component of the administration of justice" and held that when a prosecutor makes a promise as part of a plea agreement, that promise must be fulfilled. The government's breach of a plea agreement requires either specific performance or withdrawal of the plea.
@@ -136,6 +142,11 @@ Section 257c establishes the following framework:
 ### Constitutional Court Judgment of 19 March 2013
 
 The Federal Constitutional Court (Bundesverfassungsgericht, BVerfG) issued its landmark judgment on plea bargaining on 19 March 2013 (2 BvR 2628/10, 2 BvR 683/11, 2 BvR 691/11). The Court found the provisions of Section 257c StPO "currently not yet unconstitutional" despite identifying a "serious implementation deficit" -- empirical studies showed widespread noncompliance with the statutory safeguards. Key holdings include:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="The Federal Constitutional Court in Karlsruhe, which upheld negotiated judgments under strict conditions on 19 March 2013." loading="lazy" />
+<figcaption>The Federal Constitutional Court in Karlsruhe, which upheld negotiated judgments under strict conditions on 19 March 2013.<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 - **Constitutionality upheld conditionally:** The statutory framework was deemed compatible with the Basic Law (Grundgesetz), specifically the principles of guilt (Schuldprinzip), the duty to ascertain substantive truth (Amtsermittlungsgrundsatz), and the right to a fair trial.
 - **Prohibition on informal agreements:** Agreements reached outside the statutory framework of Section 257c are impermissible. So-called "informal deals" (informelle Absprachen) violate constitutional requirements.
@@ -168,6 +179,11 @@ The ECHR has recognized that defendants may waive certain Article 6 guarantees t
 ### Landmark ECHR Case Law
 
 **Natsvlishvili and Togonidze v. Georgia (Application No. 9043/05, Judgment of 29 April 2014):** This is the first case in which the European Court of Human Rights analyzed a plea bargaining system in detail. The Court found no violation of Article 6(1), Article 6(2), or Article 2 of Protocol No. 7. Key findings:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - The applicant's acceptance of the plea bargain was "an undoubtedly conscious and voluntary decision" that did not result from duress or false promises.
 - The Court accepted that the scope of appellate review may legitimately be more limited for plea-bargained convictions than for convictions following an ordinary trial.

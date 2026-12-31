@@ -4,7 +4,8 @@ name: "Bribery and Corruption: Cross-Jurisdictional Comparison"
 date: "2025-02-14"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Anti-Corruption"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Korea_Candlelight_Protest_04.jpg/1280px-Korea_Candlelight_Protest_04.jpg"
+imageCredit: "Jirangmoon, <a href=\"https://commons.wikimedia.org/wiki/File:Korea_Candlelight_Protest_04.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bribery"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ Under the Kim Young-ran Act, the elements are broadened significantly:
 
 **Park Geun-hye Presidential Corruption Scandal (2016-2021):** President Park Geun-hye was impeached in December 2016 and removed from office in March 2017 following revelations that she and her confidante Choi Soon-sil had solicited and received approximately 77.4 billion won from major conglomerates, including Samsung, in exchange for political favors. Samsung heir Lee Jae-yong was convicted of paying bribes to organizations controlled by Choi in exchange for government support for a corporate merger. Park was convicted on charges including bribery, abuse of power, coercion, and leaking state secrets, and was initially sentenced to 24 years imprisonment, later adjusted to 20 years by the Supreme Court. She was pardoned in December 2021 by President Moon Jae-in.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="Constitutional Court of Korea building in Seoul" loading="lazy" />
+<figcaption>The Constitutional Court of Korea, which unanimously upheld the impeachment of President Park Geun-hye on 10 March 2017.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **Lee Myung-bak Corruption Case (2018-2022):** Former President Lee Myung-bak was arrested in March 2018 on charges of bribery, embezzlement, and tax evasion. He was convicted of accepting approximately 5.4 million dollars in bribes from Samsung, including an alleged exchange in which Lee granted a presidential pardon to Samsung chairman Lee Kun-hee (who had been convicted of embezzlement and tax evasion) in return for payments. Lee was also found to have disguised his ownership of the auto-parts company DAS under relatives' names, embezzling 24 billion won from the firm. He was initially sentenced to 15 years imprisonment, which the Supreme Court increased to 17 years on appeal in October 2020. He was pardoned by President Yoon Suk-yeol in December 2022.
 
 ## United States
@@ -65,6 +71,11 @@ The United States employs a multi-layered statutory approach to combating briber
 - **Foreign Corrupt Practices Act (FCPA, 15 U.S.C. sections 78dd-1 et seq.):** Enacted in 1977 following post-Watergate SEC investigations that revealed hundreds of millions of dollars in bribes paid by U.S. companies to foreign officials. The FCPA contains two main provisions: (1) anti-bribery provisions prohibiting payments to foreign officials for the purpose of obtaining or retaining business, and (2) accounting provisions requiring publicly traded companies to maintain accurate books and records and adequate internal accounting controls.
 - **Honest Services Fraud (18 U.S.C. section 1346):** Defines "scheme or artifice to defraud" under the mail and wire fraud statutes to include schemes to deprive another of the intangible right of honest services. Following the Supreme Court's decision in Skilling v. United States (2010), this statute has been limited to schemes involving bribes or kickbacks.
 - **Foreign Extortion Prevention Act (FEPA, 2023):** Criminalizes the demand-side of foreign bribery by making it a federal crime for foreign officials to demand or accept bribes from entities connected to the United States.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Robert_F._Kennedy_Department_of_Justice_Building%2C_Washington%2C_D.C.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building%2C_Washington%2C_D.C.jpg" alt="Robert F. Kennedy Department of Justice Building in Washington" loading="lazy" />
+<figcaption>The Department of Justice in Washington, which enforces the Foreign Corrupt Practices Act together with the SEC.<span class="credit">Pelajanela, <a href="https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building,_Washington,_D.C.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Elements of the Offense
 
@@ -98,6 +109,11 @@ For honest services fraud under section 1346:
 **Siemens AG FCPA Settlement (2008):** German industrial conglomerate Siemens AG paid a combined $1.6 billion in fines and disgorgement to U.S. and European authorities after admitting to a decades-long pattern of paying bribes totaling approximately $1.4 billion to government officials across the globe to secure public contracts. This remains one of the largest FCPA enforcement actions in history.
 
 **Odebrecht/Petrobras Scandal (2016):** Brazilian construction firm Odebrecht S.A. and petrochemical company Braskem S.A. pleaded guilty and agreed to pay a combined $3.5 billion in penalties to authorities in the United States, Brazil, and Switzerland in what the DOJ described as the largest foreign bribery case in history. The scheme involved paying approximately $788 million in bribes to government officials in 12 countries.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Petrobras_Headquarters%2C_Rio_de_Janeiro.jpg/1280px-Petrobras_Headquarters%2C_Rio_de_Janeiro.jpg" alt="Petrobras headquarters in Rio de Janeiro" loading="lazy" />
+<figcaption>Petrobras headquarters in Rio de Janeiro; the Odebrecht–Petrobras bribery scheme led to a record 3.5 billion dollar global FCPA settlement in 2016.<span class="credit">Edmund Nigel Gall, <a href="https://commons.wikimedia.org/wiki/File:Petrobras_Headquarters,_Rio_de_Janeiro.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **McDonnell v. United States (2016):** The Supreme Court unanimously narrowed the definition of "official act" for federal bribery purposes, overturning the conviction of former Virginia Governor Bob McDonnell. The Court held that setting up a meeting, calling another official, or hosting an event does not, standing alone, qualify as an "official act," requiring instead a formal exercise of governmental power on a specific question or matter.
 
@@ -136,7 +152,17 @@ German law does not recognize a facilitation payment exception. Payments of even
 
 **Siemens Corruption Scandal (2006-2008):** The Siemens bribery scandal remains the most significant German anti-corruption case. Investigations revealed that Siemens had maintained a systematic, multi-decade practice of bribing foreign officials to win contracts in telecommunications, power generation, transportation, and medical equipment. In Germany, Siemens paid approximately 395 million euros in fines and disgorgement imposed by the Munich public prosecutor. Multiple former executives were prosecuted, including former board member and later Siemens CEO Heinrich von Pierer, who settled with the company for 5 million euros.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Siemens_AG_-_Corporate_Headquarters%2C_Munich_01.jpg/1280px-Siemens_AG_-_Corporate_Headquarters%2C_Munich_01.jpg" alt="Siemens corporate headquarters in Munich" loading="lazy" />
+<figcaption>Siemens headquarters in Munich; the 2006–2008 bribery scandal cost the company about 395 million euros in German fines and disgorgement.<span class="credit">Álvaro de la Paz Franco, <a href="https://commons.wikimedia.org/wiki/File:Siemens_AG_-_Corporate_Headquarters,_Munich_01.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **Volkswagen Works Council Bribery Case (2008):** Former Volkswagen personnel director Peter Hartz was convicted of approving approximately 2.6 million euros in improper payments to the head of VW's works council, including funding trips with prostitutes and paying inflated salaries to the works council chief's Brazilian mistress who had been placed on the VW payroll. Hartz received a two-year suspended sentence and a fine of 576,000 euros.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Wolfsburg%2C_Volkswagenwerk_--_2009_--_0822.jpg/1280px-Wolfsburg%2C_Volkswagenwerk_--_2009_--_0822.jpg" alt="Volkswagen plant in Wolfsburg" loading="lazy" />
+<figcaption>The Volkswagen plant in Wolfsburg; the 2008 works council case concerned improper payments to employee representatives at the company.<span class="credit">Dietmar Rabich, <a href="https://commons.wikimedia.org/wiki/File:Wolfsburg,_Volkswagenwerk_--_2009_--_0822.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## European Framework
 

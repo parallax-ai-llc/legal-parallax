@@ -4,7 +4,8 @@ name: "电子游戏监管：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["娱乐法", "消费者保护", "数字监管"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/2020-03-08_08.21.39_PC_bang_in_South_Korea.jpg/1280px-2020-03-08_08.21.39_PC_bang_in_South_Korea.jpg"
+imageCredit: "MatthieuRicard, <a href=\"https://commons.wikimedia.org/wiki/File:2020-03-08_08.21.39_PC_bang_in_South_Korea.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Video_game_regulation"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国按收入是世界第四大电子游戏市场，每年产生约80亿美元，拥有深厚的游戏文化和广泛的监管基础设施。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/10/PC_bang_in_2001.jpg" alt="2001年韩国的网吧(PC房)" loading="lazy" />
+<figcaption>2001年的PC房。韩国网吧依《游戏产业振兴法》登记并受监管。<span class="credit">Alex C, <a href="https://commons.wikimedia.org/wiki/File:PC_bang_in_2001.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **《游戏产业振兴法》（게임산업진흥에 관한 법률）：** 该法规管辖韩国电子游戏产业的所有方面，包括：
 - GRAC的强制性发行前分级
@@ -66,6 +72,11 @@ lastUpdated: "2026-03-11"
 
 **Brown v. Entertainment Merchants Association (564 U.S. 786, 2011)：** 最高法院的里程碑判决确立电子游戏作为受第一修正案保护的言论，推翻了加州AB 1179（限制向未成年人销售暴力电子游戏）。Scalia大法官的多数意见认为，电子游戏通过熟悉的文学手段传达思想，有权获得与书籍、戏剧和电影相同的保护。这一判决有效地排除了对电子游戏销售的联邦或州基于内容的限制。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="黄昏时分的美国联邦最高法院大楼" loading="lazy" />
+<figcaption>美国联邦最高法院在Brown v. Entertainment Merchants Association(2011年)案中认定电子游戏属于受保护的言论。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **ESRB分级系统：** 娱乐软件分级委员会管理一个自愿分级系统：
 
 | 分级 | 描述 |
@@ -94,6 +105,11 @@ lastUpdated: "2026-03-11"
 
 **《青少年保护法》（JuSchG）和JMStV：** 德国2021年全面改革的青少年保护框架为电子游戏提供了主要的监管框架。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Gamescom_2009_-_Koelnmesse_S%C3%BCdeingang_%285473%29.jpg/1280px-Gamescom_2009_-_Koelnmesse_S%C3%BCdeingang_%285473%29.jpg" alt="2009年科隆游戏展期间的科隆展览中心南入口" loading="lazy" />
+<figcaption>德国最大的游戏展——科隆游戏展。德国游戏须依《青少年保护法》取得USK年龄分级。<span class="credit">Raimond Spekking, <a href="https://commons.wikimedia.org/wiki/File:Gamescom_2009_-_Koelnmesse_S%C3%BCdeingang_(5473).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **USK（Unterhaltungssoftware Selbstkontrolle）：** USK使用具有法律约束力的年龄分类（0、6、12、16、18）对电子游戏进行分级。自2003年JuSchG改革以来，禁止零售分销没有USK分级的游戏。USK评估的内容包括暴力、恐惧、性、歧视、语言和毒品引用。
 
 **2021年JuSchG改革——互动风险：** 改革除了传统的基于内容的风险外，还引入了"互动风险"（Interaktionsrisiken）评估：
@@ -118,6 +134,11 @@ BzKJ（Bundeszentrale für Kinder- und Jugendmedienschutz）可要求游戏提�
 - 内容审核和推荐算法的透明度
 - 系统性风险（包括对未成年人的风险）的风险评估和缓解
 - 用于报告非法内容的可信标记机制
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="位于布鲁塞尔的欧盟委员会总部贝尔莱蒙大楼" loading="lazy" />
+<figcaption>欧盟委员会所在地——布鲁塞尔贝尔莱蒙大楼。<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **PEGI（泛欧游戏信息）：** PEGI在38个欧洲国家提供自愿年龄分级。PEGI分级在大多数国家是建议性的，但在某些司法管辖区（英国、葡萄牙）已被赋予法律效力。PEGI还提供内容描述符，标明特定内容类型（暴力、不良语言、歧视、毒品、赌博、性、恐惧、游戏内购买）。
 

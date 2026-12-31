@@ -4,7 +4,8 @@ name: "表現の自由：グローバルサウス法比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "憲法上の権利"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Supreme_Court_of_India_front_view_05.jpg/1280px-Supreme_Court_of_India_front_view_05.jpg"
+imageCredit: "Pinakpani, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_front_view_05.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_speech_by_country"
 lastUpdated: "2026-03-17"
@@ -81,6 +82,11 @@ S.G. Vombatkere v. Union of India (2022)において、最高裁判所は第124A
 
 南アフリカ共和国憲法（1996年）第16条第1項は表現の自由の権利を保障しており、「報道およびその他のメディアの自由」、「情報または思想を受領しまたは伝達する自由」、「芸術的創造性の自由」、および「学問の自由および科学的研究の自由」を含んでいる。第16条第2項は明示的に例外を設けている：戦争のためのプロパガンダ、切迫した暴力の扇動、および「人種、民族、ジェンダーまたは宗教に基づく憎悪の唱道であって、危害を引き起こす扇動を構成するもの」である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="ヨハネスブルグ、コンスティテューション・ヒルの南アフリカ憲法裁判所" loading="lazy" />
+<figcaption>ヨハネスブルグ、コンスティテューション・ヒルの南アフリカ憲法裁判所<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 憲法裁判所のIslamic Unity Convention v. Independent Broadcasting Authority (2002 (4) SA 294 (CC))判決は、ヘイトスピーチ規制は正当な表現を萎縮させないよう狭く解釈されなければならないと確立した。Laugh It Off Promotions CC v. SAB International (2006 (1) SA 144 (CC))において、裁判所は商標保護が表現の自由の行使としてのパロディの権利を凌駕できないと判示した。
 
 画期的なQwelane v. South African Human Rights Commission (2021 (6) SA 579 (CC))は、平等促進・不公正差別防止法（PEPUDA、2000年、平等法）第10条に対処した。ジャーナリストのジョン・クウェレーンは2008年に同性愛嫌悪的なコラムを掲載していた。憲法裁判所は元の第10条が過度に広範であり違憲と認定したが、「傷つける明確な意図を示し、危害を扇動し、または憎悪を促進もしくは伝播すると合理的に解釈され得る」言論を禁止する読み込みを行った。裁判所は文脈、発言者と聴衆のアイデンティティ、表現の内容、およびその蓋然的影響を組み込んだ4段階テストを策定した。
@@ -102,6 +108,11 @@ S.G. Vombatkere v. Union of India (2022)において、最高裁判所は第124A
 ### ブラジルの憲法的枠組み
 
 ブラジル1988年憲法（Constituicao Federal, CF）は広範な言論保護を規定している。第5条第4号は「思想の自由な表現を保障し、匿名は禁止する」；第5条第9号は「知的、芸術的、科学的およびコミュニケーション活動の自由な表現を、検閲や許可に依らず」保障する；第5条第14号は「情報へのアクセス」を保障する。第220条は「思想の表現、創造、表現および情報は、いかなる形式、過程または媒体においても、いかなる制限も受けてはならない」と規定しているが、未成年者の保護（第220条第3項）および広告規制（第220条第4項）に関する憲法上の規定にのみ服する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Supremo_Tribunal_Federal_em_Bras%C3%ADlia.JPG/1280px-Supremo_Tribunal_Federal_em_Bras%C3%ADlia.JPG" alt="ブラジリアのブラジル連邦最高裁判所(STF)" loading="lazy" />
+<figcaption>ブラジリアのブラジル連邦最高裁判所(STF)<span class="credit">Joehawkins, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_em_Bras%C3%ADlia.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 連邦最高裁判所（STF）はADPF 130 (2009)において、軍政時代の法律である1967年報道法（Lei de Imprensa, 法律No. 5,250/1967）の全体を違憲と判断し、1988年憲法の表現の自由への取り組みと両立しないと判示した。ADI 4815 (2015)において、STFは伝記の出版に伝記の対象者の事前の承認は不要であると判示し、そのような要件は違憲な形態の事前検閲であると認定した。
 

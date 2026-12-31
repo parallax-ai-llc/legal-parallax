@@ -4,7 +4,8 @@ name: "혼전계약: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["가족법", "계약법", "재산법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Weddingring.JPG/1280px-Weddingring.JPG"
+imageCredit: "CLW at English Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Weddingring.JPG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prenuptial_agreement"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ lastUpdated: "2026-03-11"
 ### 사법적 취급
 
 혼전계약의 희소성으로 인해 한국의 관련 판례는 제한적이다. 대법원은 제839조의2에 따른 재산분할청구권이 혼인관계에서 발생하는 독립적 권리로서 사전 합의에 의해 포기될 수 없다는 광범위한 원칙을 다루었다(대법원 2000므837, 2002). 이는 자산 보호를 원하는 부유한 개인에 대한 혼전계약의 효용을 크게 제한한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원 청사." loading="lazy" />
+<figcaption>서울 서초동의 대법원 청사.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 미국
 
@@ -143,6 +149,11 @@ UPMAA는 UPAA를 개정하고 혼인 후 계약으로 적용 범위를 확장하
 ### 핵심영역(Kernbereich) 원칙
 
 연방대법원(BGH)은 BGH XII ZR 265/99 (2004년 3월 11일) 판결을 시작으로 일련의 결정을 통해 핵심영역 원칙을 발전시켰다. 이 원칙은 다음을 확립한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="2004년 부부재산계약에 관한 핵심영역(Kernbereich) 법리를 제시한 카를스루에의 연방대법원." loading="lazy" />
+<figcaption>2004년 부부재산계약에 관한 핵심영역(Kernbereich) 법리를 제시한 카를스루에의 연방대법원.<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 **3단계 보호 체계:**
 

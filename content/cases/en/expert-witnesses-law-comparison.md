@@ -4,7 +4,8 @@ name: "Expert Witness Testimony: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Evidence Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Kjetil Ree, <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Expert_witness"
 lastUpdated: "2026-03-16"
@@ -36,6 +37,11 @@ South Korea's expert evidence system reflects its civil law heritage, centering 
 ### Court-Appointed Experts (감정인)
 
 **Articles 333-342 of the Civil Procedure Act** establish the framework for court-appointed expert evidence:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho-dong, Seoul." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-dong, Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - **Article 333 (Appointment):** The court appoints experts when specialized knowledge is needed to determine facts in dispute. The court selects the expert, typically from a registry of qualified professionals maintained by the court.
 - **Article 334 (Qualifications):** Any person with the requisite specialized knowledge may serve as an expert. The court may select from official lists maintained by professional associations or designate specific individuals.
@@ -146,6 +152,11 @@ Germany's expert evidence system centers on court-appointed experts (Sachverstä
 
 **Sections 402-414 ZPO** establish the framework:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="The Erbgroßherzogliches Palais in Karlsruhe, seat of the Federal Court of Justice (BGH)." loading="lazy" />
+<figcaption>The Erbgroßherzogliches Palais in Karlsruhe, seat of the Federal Court of Justice (BGH).<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 - **Section 402:** The provisions governing witnesses apply to experts by analogy, with modifications.
 - **Section 404 (Selection):** The court selects the expert, typically from official lists (Sachverständigenlisten) maintained by chambers of industry and commerce (IHK), professional chambers, and courts. Parties may agree on a specific expert, which the court is not bound by but generally respects.
 - **Section 404a (Direction of Expert):** The court directs the expert's work, specifying the questions to be answered and the scope of the examination. The court may issue additional instructions and demand interim reports.
@@ -201,6 +212,11 @@ The BGH has reversed numerous convictions where trial courts improperly rejected
 
 The ECHR has addressed expert evidence through the fair trial guarantees of Article 6, focusing on the right to challenge expert evidence and the principles of equality of arms and adversarial proceedings.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="The main courtroom of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The main courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Mantovanelli v. France, Application No. 21497/93, Judgment of March 18, 1997:** The Court held that where a court-appointed expert's report is likely to have a preponderant influence on the court's decision, the parties must have the opportunity to participate in the expert's investigation, to comment on the expert's report, and to challenge the expert's conclusions effectively. The failure to provide these opportunities violates Article 6(1).
 
 **Sara Lind Eggertsdottir v. Iceland, Application No. 31930/04, Judgment of July 5, 2007:** The Court found a violation of Article 6(1) where a court-appointed expert body had institutional links to the party against whom the applicant was litigating, raising concerns about the expert's independence and impartiality.
@@ -212,6 +228,11 @@ The ECHR has addressed expert evidence through the fair trial guarantees of Arti
 ### EU Unified Patent Court
 
 The Agreement on a Unified Patent Court (UPCA) and the Rules of Procedure of the Unified Patent Court include specific provisions on expert evidence:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Europe_Unified_Patent_Court_laea_location_map_%28configurable%29.svg/1280px-Europe_Unified_Patent_Court_laea_location_map_%28configurable%29.svg.png" alt="Map of the seats and divisions of the Unified Patent Court in Europe." loading="lazy" />
+<figcaption>Map of the seats and divisions of the Unified Patent Court in Europe.<span class="credit">L.tak, <a href="https://commons.wikimedia.org/wiki/File:Europe_Unified_Patent_Court_laea_location_map_(configurable).svg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **Rule 185 (Court Expert):** The Court may appoint an expert to provide a report on specific technical issues. The parties may comment on the expert's mandate and qualifications.
 - **Rule 181-184 (Party Experts):** Parties may submit expert opinions. The court may order the party expert to appear for questioning.

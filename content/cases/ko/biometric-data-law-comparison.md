@@ -4,7 +4,8 @@ name: "생체인식 데이터 규제: 다국적 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["기술법", "프라이버시법", "개인정보보호"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Fingerprint_scanner_identification.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "Rachmaninoff, <a href=\"https://commons.wikimedia.org/wiki/File:Fingerprint_scanner_identification.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Biometrics"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 미국은 포괄적 연방법 없이 주 차원의 생체인식 프라이버시법에 의존하며, 관할권에 따라 극적으로 다른 의무의 패치워크를 형성하고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Illinois_State_Capitol_dome.jpg/1280px-Illinois_State_Capitol_dome.jpg" alt="스프링필드의 일리노이주 의사당 돔" loading="lazy" />
+<figcaption>일리노이주 의사당. 미국에서 유일하게 사인(私人) 소권을 인정하는 생체정보법인 2008년 생체정보보호법(BIPA)이 이곳에서 제정되었다.<span class="credit">Daniel Schwen, <a href="https://commons.wikimedia.org/wiki/File:Illinois_State_Capitol_dome.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **일리노이 생체정보 프라이버시법(BIPA, 740 ILCS 14, 2008):** BIPA는 세계적으로 가장 영향력 있는 생체인식 프라이버시 법률이다. 지문 기반 결제 회사인 Pay By Touch의 파산 이후 2008년에 제정되었으며, 생체인식 데이터가 규제되지 않는 시장에 진입하는 것을 방지하기 위해 설계되었다. 주요 규정은 다음과 같다:
 
@@ -125,6 +131,11 @@ AI 법(규정(EU) 2024/1689)은 추가 제한을 도입한다:
 
 **금지 관행(제5조):** 공개적으로 접근 가능한 장소에서의 법집행 목적 실시간 원격 생체인식 식별은 사법적 승인을 요하는 좁은 예외를 제외하고 금지된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Live_Facial_Recognition_van.jpg/1280px-Live_Facial_Recognition_van.jpg" alt="실시간 얼굴인식 카메라를 단 경찰 차량" loading="lazy" />
+<figcaption>실시간 얼굴인식 카메라를 장착한 경찰 차량. EU 인공지능법은 공개 장소에서 법 집행 목적의 실시간 원격 생체인식을 원칙적으로 금지한다.<span class="credit">Secretlondon, <a href="https://commons.wikimedia.org/wiki/File:Live_Facial_Recognition_van.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **고위험 분류:** 금지 대상에 해당하지 않는 생체인식 식별 시스템은 고위험(부록 III, 범주 1)으로 분류되어 적합성 평가, 위험 관리, 투명성 및 정확성 요건의 적용을 받는다.
 
 ### 법집행 지침(2016/680)
@@ -134,6 +145,11 @@ AI 법(규정(EU) 2024/1689)은 추가 제한을 도입한다:
 ### 유럽인권재판소
 
 **S. and Marper v. United Kingdom (Applications Nos. 30562/04 및 30566/04, 대재판부 2008년 12월 4일 판결):** 생체인식 데이터 보존에 관한 ECHR의 획기적 판결. 대재판부는 영국이 체포되었으나 유죄 판결을 받지 않은 자의 지문, 세포 시료 및 DNA 프로필을 보존한 것에 대해 만장일치로 제8조 위반을 인정하였다. 재판소는 유죄 판결을 받지 않은 자의 생체인식 데이터에 대한 포괄적이고 무차별적인 보존이 범죄 예방이라는 정당한 목적에도 불구하고 비례적이지 않다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="유럽인권재판소 대법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 대법정. 이 글에서 인용한 협약 판례가 이곳에서 선고되었다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Gaughran v. United Kingdom (Application No. 45245/15, 2020년 2월 13일 판결):** 재판소는 경찰이 모든 유죄 판결자의 생체인식 데이터(사진, 지문, DNA)를 검토 메커니즘 없이 무기한 보존한 것에 대해 제8조 위반을 인정하였다. 재판소는 유죄 판결을 받은 자도 자신의 생체인식 데이터에 대한 프라이버시 권리를 보유하며, 보존은 비례적이고 정기적 검토의 대상이 되어야 한다고 강조하였다.
 

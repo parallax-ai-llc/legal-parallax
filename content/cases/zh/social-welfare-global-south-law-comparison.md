@@ -4,7 +4,8 @@ name: "社会福利制度：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "社会福利法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/MGNREGA_Labour_at_work.jpg/1280px-MGNREGA_Labour_at_work.jpg"
+imageCredit: "Mulkh Singh, <a href=\"https://commons.wikimedia.org/wiki/File:MGNREGA_Labour_at_work.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Social_protection"
 lastUpdated: "2026-03-17"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-17"
 ### MGNREGA：工作权利
 
 圣雄甘地全国农村就业保障法（MGNREGA），于2005年8月25日颁布（最初为NREGA；2009年更名），是全球社会保护的立法里程碑。它为每个农村家庭确立了可依法执行的就业权利，保障每个财政年度至少100天的非技术性体力劳动，按法定最低工资标准支付。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/MGNREGA_workers_removing_mud_from_a_dry_pond.jpg/1280px-MGNREGA_workers_removing_mud_from_a_dry_pond.jpg" alt="依据《圣雄甘地国家农村就业保障法》(MGNREGA)清淤池塘的工人。" loading="lazy" />
+<figcaption>依据《圣雄甘地国家农村就业保障法》(MGNREGA)清淤池塘的工人。<span class="credit">Mulkh Singh, <a href="https://commons.wikimedia.org/wiki/File:MGNREGA_workers_removing_mud_from_a_dry_pond.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 关键法律条款包括：
 
@@ -149,6 +155,11 @@ NFSA（2013年）将现有的公共分配系统（PDS）从行政福利方案转
 ### 菲律宾：Pantawid Pamilyang Pilipino项目（4Ps）
 
 4Ps项目于2008年作为试点启动，通过共和国法令第11310号（Pantawid Pamilyang Pilipino项目法案，2019年4月17日签署）制度化，是菲律宾的旗舰社会保护干预措施。该法为通过Listahanan（全国家庭贫困瞄准系统）识别的贫困家庭的有条件现金转移提供了法律框架。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/cc/Dialogue_with_Pantawid_Pamilyang_Pilipino_Program_%284Ps%29_Beneficiaries.jpg" alt="与菲律宾有条件现金转移项目(4Ps)受益人的对话会。" loading="lazy" />
+<figcaption>与菲律宾有条件现金转移项目(4Ps)受益人的对话会。<span class="credit">Office of the Vice President of the Philippines, <a href="https://commons.wikimedia.org/wiki/File:Dialogue_with_Pantawid_Pamilyang_Pilipino_Program_(4Ps)_Beneficiaries.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 RA 11310的关键条款包括：
 

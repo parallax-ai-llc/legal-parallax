@@ -4,7 +4,8 @@ name: "임대차법: 교차 관할권 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["재산법", "주택법", "민법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/32/Jamsil_Apartment_Complex_Phase_5_%285460805782%29.jpg"
+imageCredit: "InSapphoWeTrust from Los Angeles, California, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Jamsil_Apartment_Complex_Phase_5_(5460805782).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Landlord%E2%80%93tenant_law"
 lastUpdated: "2026-03-11"
@@ -48,6 +49,11 @@ lastUpdated: "2026-03-11"
 
 전세 제도는 임차인이 월세 대신 임대인에게 대규모 일시불 보증금(통상 부동산 시장 가치의 50-80%)을 제공하는 한국 고유의 임대차 형태이다. 임대인은 보증금을 투자하여 수익을 얻고, 임대차 종료 시 보증금 전액을 반환한다. 이 제도는 전체 임대차에서 차지하는 비중이 감소하고 있으나, 특히 서울의 아파트에서 여전히 널리 사용된다. 전세 제도는 임대인의 지급불능 또는 보증금 반환 불능이라는 특수한 법적 위험을 수반하며, 이는 주택도시보증공사(주택도시보증공사, HUG)의 설립과 보증금 보증을 제공하는 주택임대차보증금보증법의 제정으로 이어졌다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg/1280px-Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg" alt="전세보증금이 매매가의 상당 부분에 이르는 서울 대치동의 아파트 단지" loading="lazy" />
+<figcaption>전세보증금이 매매가의 상당 부분에 이르는 서울 대치동의 아파트 단지.<span class="credit">kallerna, <a href="https://commons.wikimedia.org/wiki/File:Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 전세 사기 위기(2022-2023)
 
 2022-2023년 이른바 "갭투자"(갭투자) -- 매입 가격과 전세 보증금 간의 차액을 차입하여 임대 부동산을 매입하는 관행 -- 의 급증이 부동산 가격 하락과 맞물려 광범위한 임대인 채무 불이행으로 이어지면서 대규모 위기가 발생했다. 수천 명의 임차인이 전세 보증금을 회수하지 못하게 되어, 전세 사기에 대한 형사 처벌 강화, 보증금 보증 범위 확대, 전세 관련 범죄 전담 특별검찰단 설치를 포함한 긴급 입법적 대응이 촉구되었다.
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-11"
 
 연방 공정주거법(42 U.S.C. Sections 3601-3619)은 임대 주택을 포함한 주거에서 인종, 피부색, 출신국, 종교, 성별, 가족 상태, 장애를 이유로 한 차별을 금지한다. 많은 주와 지방자치단체는 성적 지향, 성별 정체성, 소득원, 이민 지위를 포함한 보호 범주를 추가한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/LBJ_signing_Civil_Rights_Act_of_1968_ppmsca.03196.jpg/1280px-LBJ_signing_Civil_Rights_Act_of_1968_ppmsca.03196.jpg" alt="제8편이 공정주택법인 1968년 민권법에 서명하는 린든 B. 존슨 대통령" loading="lazy" />
+<figcaption>제8편이 공정주택법인 1968년 민권법에 서명하는 린든 B. 존슨 대통령.<span class="credit">Warren K. Leffler, U.S. News &amp; World Report, <a href="https://commons.wikimedia.org/wiki/File:LBJ_signing_Civil_Rights_Act_of_1968_ppmsca.03196.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -108,11 +119,21 @@ lastUpdated: "2026-03-11"
 
 **신규 임대차:** 지정 지역에서 신규 임대차의 차임은 지역 기준 차임(ortsübliche Vergleichsmiete)의 10%를 초과할 수 없으며, 신축(2014년 10월 1일 이후 최초 사용), 포괄적 현대화, 이전 임차인의 차임이 이미 상한을 초과한 경우는 예외이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Front_of_the_Mietenwahnsinn_demonstration_in_Berlin_06-04-2019_17.jpg/1280px-Front_of_the_Mietenwahnsinn_demonstration_in_Berlin_06-04-2019_17.jpg" alt="2019년 4월 베를린의 임대료 상승 반대 &quot;미텐반진(Mietenwahnsinn)&quot; 시위" loading="lazy" />
+<figcaption>2019년 4월 베를린의 임대료 상승 반대 &quot;미텐반진(Mietenwahnsinn)&quot; 시위.<span class="credit">Leonhard Lenz, <a href="https://commons.wikimedia.org/wiki/File:Front_of_the_Mietenwahnsinn_demonstration_in_Berlin_06-04-2019_17.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **기존 임대차:** 기존 임대차 기간 중 차임 인상은 제558조 BGB에 의해 규율되며, 3년간 20%(긴박한 주택 시장에서는 15%)의 상한으로 지역 기준 차임 수준까지 인상을 허용한다.
 
 ### 베를린 Mietendeckel(2020-2021)
 
 베를린 주 의회는 2020년 2월 23일 주거법상 차임 제한법(Gesetz zur Mietenbegrenzung im Wohnungswesen, Mietendeckel, 차임 상한법)을 제정하여, 5년간 차임 동결과 정의된 한도를 초과하는 차임에 대한 의무적 차임 인하를 부과했다. 2021년 4월 15일, 연방헌법재판소는 Mietendeckel을 위헌으로 결정하여(2 BvF 1/20 및 2 BvL 5/20), 연방 정부가 BGB를 통해 차임법을 포괄적으로 규율했으므로, 기본법 제72조(1)항(경합적 입법 권한)에 따라 주 차원의 차임 규제가 배제된다고 판시했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2021년 4월 베를린 임대료 동결법을 무효로 선언한 카를스루에의 연방헌법재판소" loading="lazy" />
+<figcaption>2021년 4월 베를린 임대료 동결법을 무효로 선언한 카를스루에의 연방헌법재판소.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Mietspiegel(차임 지수)
 
@@ -123,6 +144,11 @@ lastUpdated: "2026-03-11"
 ### ECHR 제8조와 주거권
 
 유럽인권재판소는 ECHR 제8조(사생활·가정생활 및 주거에 대한 존중의 권리)에 따라 주거 관련 중요한 판례법을 발전시켜 왔다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **McCann v. United Kingdom (신청번호 19009/04, 2008):** 재판소는 주거를 잃을 위험에 처한 모든 자는 점유의 법적 근거에 관계없이, 독립 법원에 의한 퇴거의 비례성 판단을 받을 수 있어야 한다고 판시했다. 이 판결은 공식적 임대차 권리가 없는 점유자도 퇴거 전 비례성 심사를 받을 권리가 있음을 확립했다.
 

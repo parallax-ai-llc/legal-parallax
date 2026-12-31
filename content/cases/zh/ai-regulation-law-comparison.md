@@ -4,7 +4,8 @@ name: "人工智能监管：跨司法管辖区比较"
 date: "2025-02-25"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "比较法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg"
+imageCredit: "Diliff, <a href=\"https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Regulation_of_artificial_intelligence"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国《AI基本法》（인공지능 기본법，《人工智能发展基本法》）于2024年12月26日由国会通过，2025年1月21日公布。在一年过渡期后于2026年1月29日生效。该法代表了韩国努力将自己确立为亚洲首个拥有全面AI立法的国家。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="首尔汝矣岛的韩国国会议事堂。" loading="lazy" />
+<figcaption>首尔汝矣岛的韩国国会议事堂。<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 主要法定条款包括：
 
@@ -61,6 +67,11 @@ lastUpdated: "2026-03-11"
 
 截至2026年初，美国没有全面的联邦AI法规。监管格局由以下因素塑造：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="美国国会所在地——华盛顿特区的国会大厦。" loading="lazy" />
+<figcaption>美国国会所在地——华盛顿特区的国会大厦。<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 - **第14110号行政命令（2023年10月30日）：** 拜登总统的"安全、可靠和值得信赖的AI开发和使用"命令指示联邦机构制定AI安全标准，为强大AI模型的开发者建立报告要求，并委托NIST制定AI风险管理指南。然而，该命令的大部分内容被Trump总统的第14179号行政命令（2025年1月20日）撤销，后者强调消除AI创新障碍。
 - **NIST AI风险管理框架（AI RMF 1.0，2023年1月）：** 一个自愿性框架，围绕治理、映射、衡量和管理功能提供跨AI生命周期管理AI风险的指导。
 - **《FTC法》第5条（15 U.S.C. § 45）：** 联邦贸易委员会利用其对不公平或欺骗性贸易行为的权力追究AI相关执法，包括对虚假AI能力声明或以歧视方式使用AI的公司采取行动。
@@ -87,6 +98,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 作为欧盟成员国，德国直接适用Regulation (EU) 2024/1689（《AI法》）。德国的实施由其现有的强大监管基础设施和《基本法》（Grundgesetz）下的宪法框架塑造。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="德国联邦议院所在地——柏林国会大厦。" loading="lazy" />
+<figcaption>德国联邦议院所在地——柏林国会大厦。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 在德国适用的关键法律条款包括：
 
@@ -130,6 +146,11 @@ lastUpdated: "2026-03-11"
 - **Glukhin v. Russia（2023年，App. No. 11519/20）：** 法院认定俄罗斯当局使用面部识别技术识别和起诉抗议者违反了第8条，标志着欧洲人权法院首次直接涉及执法使用AI面部识别的裁决。
 
 《欧盟AI法》（Regulation 2024/1689）代表了这些人权原则的立法结晶，将公约层面的保护转化为具有执法机制的约束性监管要求。该法明确引用了《欧盟基本权利宪章》中载入的基本权利，该宪章镜像并扩展了欧洲人权公约的保护。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧盟委员会总部——布鲁塞尔贝尔莱蒙大楼。" loading="lazy" />
+<figcaption>欧盟委员会总部——布鲁塞尔贝尔莱蒙大楼。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 成员国义务
 

@@ -4,7 +4,8 @@ name: "律师职业特权：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "法律伦理"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg"
+imageCredit: "Wei-Te Wong, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legal_professional_privilege"
 lastUpdated: "2026-03-16"
@@ -58,6 +59,11 @@ lastUpdated: "2026-03-16"
 
 美国承认律师-委托人特权为最古老和最成熟的证据特权，有大量判例法和学术评论支持。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="在Upjohn Co. v. United States案(1981年)中将特权扩展至企业内部律师沟通的美国联邦最高法院。" loading="lazy" />
+<figcaption>在Upjohn Co. v. United States案(1981年)中将特权扩展至企业内部律师沟通的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Federal Rule of Evidence 501：** "普通法——经美国法院根据理性和经验解释——管辖特权主张，除非以下情况另有规定：美国宪法；联邦法规；或最高法院制定的规则。"该条款将联邦特权法交由司法发展而非成文化，但许多州已在其证据法规中将特权成文化。
 
 **Upjohn Co. v. United States, 449 U.S. 383 (1981)：** 最高法院否定了公司律师-委托人特权的限制性"控制团体"测试，裁定特权延伸至任何雇员向公司律师进行的通信，只要该通信是在公司上级指示下为获取法律建议目的而进行的。法院强调，特权服务于鼓励律师与委托人之间充分坦诚通信的更广泛公共利益。
@@ -100,6 +106,11 @@ lastUpdated: "2026-03-16"
 
 **联邦宪法法院2003年3月12日裁定（1 BvR 330/96，"Kanzleidurchsuchung"）：** 联邦宪法法院裁定，搜查律师事务所以获取针对律师委托人的证据构成对自由执业权（《基本法》第12条）和作为法治原则（《基本法》第20条）组成部分的获得法律帮助权的严重干预。此类搜查需要有具体且有充分根据的嫌疑，必须具有比例性，且必须在特别程序保障下进行。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院。<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **联邦宪法法院2007年2月13日裁定（1 BvR 421/05）：** 裁定监控律师与被羁押委托人之间的通信违反了公平审判权和获得有效法律帮助权。法院强调，律师-委托人通信的保密性不仅是一项个人权利，更是法治的结构性前提。
 
 ### Syndikusrechtsanwalt（公司内部律师）
@@ -120,6 +131,11 @@ lastUpdated: "2026-03-16"
 
 **Michaud v. France (Application No. 12323/11, 2012年12月6日判决)：** 欧洲人权法院审查了法国实施欧盟反洗钱指令与第8条尊重私生活权的兼容性。法院裁定，律师职业特权是第6条公平审判权和第8条尊重通信权的基本要素。法院认定不存在违反，因为法国制度要求可疑交易报告通过律师协会会长转达，提供了保留特权实质的"过滤"机制。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Campbell v. United Kingdom (Application No. 13590/88, 1992年3月25日判决)：** 一项里程碑式判决，裁定监控囚犯与其律师之间的通信违反了第8条。法院确立了与律师的保密通信受第8条保护，干预需要法律基础、合法目的和比例性。
 
 **Kopp v. Switzerland (Application No. 23224/94, 1998年3月25日判决)：** 法院认定瑞士当局在没有充分法律保障区分律师以律师身份进行的通信与其他通信的情况下截取律师与委托人之间的电话通信违反了第8条。
@@ -129,6 +145,11 @@ lastUpdated: "2026-03-16"
 ### 欧盟法院与欧盟法律
 
 **Akzo Nobel Chemicals Ltd v. Commission (Case C-550/07 P, 大审判庭, 2010年9月14日)：** 欧盟法院裁定，在欧盟竞争程序中的律师职业特权（LPP）仅延伸至与获得欧盟成员国律师协会准入的独立外部律师的通信。与公司内部律师的通信不享有特权，无论该公司内部律师是否获得律师协会准入。法院认为，公司内部律师因其与公司的雇佣关系而缺乏作为特权对话者所必需的独立性。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="在Akzo Nobel案(2010年)中否定企业内部律师特权的欧盟法院。" loading="lazy" />
+<figcaption>在Akzo Nobel案(2010年)中否定企业内部律师特权的欧盟法院。<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 这一判决在欧盟法律与大多数成员国及普通法司法管辖区的法律之间造成了重大分歧，在后者中公司内部律师特权在不同程度上获得承认。该判决受到公司法律顾问组织、律师协会和学界的广泛批评。
 

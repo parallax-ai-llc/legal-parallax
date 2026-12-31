@@ -4,7 +4,8 @@ name: "Verwaltungshaft: Rechtsvergleichende Analyse"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Migrationsrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg/1280px-Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg"
+imageCredit: "E bailey, <a href=\"https://commons.wikimedia.org/wiki/File:Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Administrative_detention"
 lastUpdated: "2026-03-16"
@@ -35,6 +36,11 @@ Verwaltungshaft -- der Freiheitsentzug durch Exekutiv- oder Verwaltungsbehörden
 Artikel 12 der Verfassung der Republik Korea garantiert die persönliche Freiheit und Sicherheit:
 
 **Artikel 12(1):** "Alle Bürger genießen die persönliche Freiheit. Niemand darf festgenommen, inhaftiert, durchsucht oder verhört werden, außer wie gesetzlich vorgesehen. Niemand darf bestraft, Präventivbeschränkungen unterworfen oder zu Zwangsarbeit verpflichtet werden, außer wie gesetzlich vorgesehen und durch rechtmäßige Verfahren."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="Das Verfassungsgericht der Republik Korea in Jongno-gu, Seoul." loading="lazy" />
+<figcaption>Das Verfassungsgericht der Republik Korea in Jongno-gu, Seoul.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **Artikel 12(3):** "Für Festnahme, Inhaftierung, Beschlagnahme oder Durchsuchung ist ein richterlicher Beschluss erforderlich, der in ordnungsgemäßen Verfahren auf Antrag eines Staatsanwalts erlassen wird." Dieses Richtervorbehalt wurde jedoch traditionell dahingehend ausgelegt, dass es für strafrechtliche Verfahren und nicht für die Einwanderungshaft gilt -- eine Unterscheidung, die das Verfassungsgericht in seiner wegweisenden Entscheidung von 2023 behandelte.
 
@@ -82,6 +88,11 @@ Südkoreas National Security Act (국가보안법) ermächtigte historisch zur P
 
 Das Fifth Amendment bestimmt, dass niemand "ohne ordnungsgemäßes Gesetzesverfahren seines Lebens, seiner Freiheit oder seines Eigentums beraubt werden" darf. Die Due-Process-Klausel gilt für alle "Personen" innerhalb der Vereinigten Staaten, einschließlich Nichtstaatsangehöriger. Der Umfang des Due-Process-Schutzes für Nichtstaatsangehörige -- insbesondere für Personen an der Grenze oder bei der Einreise -- ist jedoch Gegenstand einer laufenden verfassungsrechtlichen Debatte.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg/1280px-Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg" alt="Der Eingang zu Camp Delta auf dem US-Marinestützpunkt Guantánamo Bay, wo seit 2002 Gefangene ohne Prozess festgehalten werden." loading="lazy" />
+<figcaption>Der Eingang zu Camp Delta auf dem US-Marinestützpunkt Guantánamo Bay, wo seit 2002 Gefangene ohne Prozess festgehalten werden.<span class="credit">Kathleen T. Rhem, <a href="https://commons.wikimedia.org/wiki/File:Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Gesetzlicher Rahmen der Einwanderungshaft
 
 Der Immigration and Nationality Act (INA) begründet mehrere Haftkategorien mit unterschiedlichen Rechtsstandards:
@@ -127,6 +138,11 @@ Die Einwanderungshaft in den Vereinigten Staaten wird von Immigration and Custom
 Das Grundgesetz (GG) bietet robusten Schutz gegen willkürliche Haft:
 
 **Artikel 2(2):** "Jeder hat das Recht auf Leben und körperliche Unversehrtheit. Die Freiheit der Person ist unverletzlich."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Bibliothek und Sitzungssaal des Bundesverfassungsgerichts in Karlsruhe." loading="lazy" />
+<figcaption>Bibliothek und Sitzungssaal des Bundesverfassungsgerichts in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Artikel 104 (Freiheitsentzug):**
 - (1) "Die Freiheit der Person kann nur auf Grund eines förmlichen Gesetzes und nur unter Beachtung der darin vorgeschriebenen Formen beschränkt werden."
@@ -184,6 +200,11 @@ Artikel 5 der Europäischen Menschenrechtskonvention bildet den grundlegenden Ra
 **Artikel 5(1):** "Jede Person hat das Recht auf Freiheit und Sicherheit. Die Freiheit darf nur in den folgenden Fällen und nur auf die gesetzlich vorgeschriebene Weise entzogen werden:" Die abschließende Liste zulässiger Gründe umfasst:
 - (c) Rechtmäßige Festnahme oder Haft zur Vorführung vor die zuständige Gerichtsbehörde bei hinreichendem Verdacht einer Straftat oder zur Verhinderung einer Straftat oder Flucht nach Begehung.
 - (f) Rechtmäßige Festnahme oder Haft einer Person zur Verhinderung ihrer unbefugten Einreise in das Staatsgebiet oder einer Person, gegen die ein Ausweisungs- oder Auslieferungsverfahren im Gange ist.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Artikel 5(2):** Recht auf unverzügliche Mitteilung der Haftgründe.
 

@@ -4,7 +4,8 @@ name: "リモートワーク：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "労働法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/There_is_a_strong_feeling_that_most_of_us_will_be_working_from_home_in_20_years_to_help_save_the_planet.jpg/1280px-There_is_a_strong_feeling_that_most_of_us_will_be_working_from_home_in_20_years_to_help_save_the_planet.jpg"
+imageCredit: "European Investment Bank, <a href=\"https://commons.wikimedia.org/wiki/File:There_is_a_strong_feeling_that_most_of_us_will_be_working_from_home_in_20_years_to_help_save_the_planet.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en\">CC BY-SA 3.0 igo</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Telecommuting"
 lastUpdated: "2026-03-16"
@@ -73,6 +74,11 @@ lastUpdated: "2026-03-16"
 
 **公正労働基準法（FLSA, 29 U.S.C. Section 201 et seq.）：** FLSAの最低賃金、時間外労働、記録保管の要件は勤務場所にかかわらず適用される。労働省は、使用者が非免除のリモートワーカーに対し予定外の時間外労働を含むすべての実労働時間について報酬を支払い、正確な時間記録を維持しなければならないことを確認している。**ファクトシート#22**はFLSAに基づく在宅労働者を扱っている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/USMC-100324-M-6847A-001.jpg/1280px-USMC-100324-M-6847A-001.jpg" alt="米国連邦職員のテレワーク。" loading="lazy" />
+<figcaption>米国連邦職員のテレワーク。<span class="credit">U.S. Marine Corps, <a href="https://commons.wikimedia.org/wiki/File:USMC-100324-M-6847A-001.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **労働安全衛生法（OSHA, 29 U.S.C. Section 651 et seq.）：** OSHAの一般義務条項（第5条(a)(1)）は技術的には在宅オフィスに適用される。しかし、2000年2月の指令書においてOSHAは在宅オフィスの検査を行わず、使用者に在宅オフィスの条件について責任を負わせず、使用者に在宅オフィスの検査を要求しないことを明確にした。この立場はパンデミック中も再確認された。実際的な結果として、リモートワーカーに対する連邦の職場安全基準の執行は最小限である。
 
 **障害を持つアメリカ人法（ADA, 42 U.S.C. Section 12101 et seq.）：** リモートワークはADAに基づく合理的配慮に該当しうる。EEOCはテレワークが使用者が検討しなければならない合理的配慮の一形態であるとのガイダンスを発出しているが、自動的に要求されるものではない。パンデミック後、EEOC v. ISS Facility Services（2023年）および関連事件は、使用者が以前に認めたリモートワークの配慮をいつ撤回できるかを扱っている。
@@ -128,6 +134,11 @@ lastUpdated: "2026-03-16"
 
 2020年10月、連邦労働社会大臣フベルトゥス・ハイル（SPD）は、業務の性質が許す場合、被用者に年間少なくとも24日間リモートワークを行う法的権利を確立する**モバイルワーク法**（Mobile-Arbeit-Gesetz）を提案した。この提案はCDU/CSU連立パートナーにより阻止され、より限定的な事業所委員会の共同決定規定のみが2021年に制定された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="モバイルワーク権の法制化案が頓挫した連邦議会本会議場。" loading="lazy" />
+<figcaption>モバイルワーク権の法制化案が頓挫した連邦議会本会議場。<span class="credit">Photo: Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 2021年の連立協定（SPD-緑の党-FDP）は「モバイルワークの法的枠組みを創設する」との公約を含んでいたが、ショルツ政権の任期中に包括的な立法は制定されなかった。2026年初頭時点で、ドイツにはリモートワークを要求する法的権利がない。
 
 ### 労働時間（Arbeitszeitgesetz, ArbZG）
@@ -176,6 +187,11 @@ ECHRはリモートワークを直接的に扱っていないが、いくつか�
 - 労働者は不利な結果なしに労働時間外の業務関連の電子的通信を控える権利を有すべきである。
 - つながらない権利は基本的な社会的権利であるべきである。
 - 加盟国は効果的な執行メカニズムを確保すべきである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/European_Parliament_hemicycle.jpg/1280px-European_Parliament_hemicycle.jpg" alt="2021年にEUレベルのつながらない権利を求めた欧州議会。" loading="lazy" />
+<figcaption>2021年にEUレベルのつながらない権利を求めた欧州議会。<span class="credit">European Parliament, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_hemicycle.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 欧州委員会は拘束力のある指令をまだ提案していないが、いくつかの加盟国が国内法を制定している：
 

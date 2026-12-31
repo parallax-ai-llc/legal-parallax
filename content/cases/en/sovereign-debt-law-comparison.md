@@ -4,7 +4,8 @@ name: "Sovereign Debt: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Banking Law", "International Law", "Public Finance"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Q2ARALibertad.jpg"
+imageCredit: "Martín Otero, <a href=\"https://commons.wikimedia.org/wiki/File:Q2ARALibertad.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.5\">CC BY 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Government_debt"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Sovereign debt law -- the legal framework governing the issuance, management, re
 ### Legal Framework
 
 South Korea's sovereign debt framework was fundamentally restructured following the 1997 Asian Financial Crisis, which saw the country's sovereign creditworthiness collapse from investment grade to junk status within weeks.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/%EA%B8%88_%EB%AA%A8%EC%9C%BC%EA%B8%B0_%EC%9A%B4%EB%8F%99_1.jpg/1280px-%EA%B8%88_%EB%AA%A8%EC%9C%BC%EA%B8%B0_%EC%9A%B4%EB%8F%99_1.jpg" alt="The 1998 gold-collecting campaign, in which Koreans donated gold to help repay debt during the IMF crisis." loading="lazy" />
+<figcaption>The 1998 gold-collecting campaign, in which Koreans donated gold to help repay debt during the IMF crisis.<span class="credit">IM Film, <a href="https://commons.wikimedia.org/wiki/File:%EA%B8%88_%EB%AA%A8%EC%9C%BC%EA%B8%B0_%EC%9A%B4%EB%8F%99_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **National Finance Act (국가재정법, 2006):** The comprehensive fiscal management statute, replacing the earlier Budget and Accounts Act, establishes:
 
@@ -74,6 +80,11 @@ Korea's sovereign credit ratings have recovered fully from the 1997 crisis:
 
 The United States is unique among major democracies in employing a statutory debt ceiling that requires periodic Congressional action to raise or suspend.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Daniel_Patrick_Moynihan_United_States_Courthouse_%2855314001073%29.jpg/1280px-Daniel_Patrick_Moynihan_United_States_Courthouse_%2855314001073%29.jpg" alt="The Daniel Patrick Moynihan U.S. Courthouse in Manhattan, home of the Southern District of New York, where NML Capital litigated against Argentina." loading="lazy" />
+<figcaption>The Daniel Patrick Moynihan U.S. Courthouse in Manhattan, home of the Southern District of New York, where NML Capital litigated against Argentina.<span class="credit">83136374@N05, <a href="https://commons.wikimedia.org/wiki/File:Daniel_Patrick_Moynihan_United_States_Courthouse_(55314001073).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Constitutional Foundation:** Article I, Section 8, Clause 2 of the Constitution grants Congress the power "to borrow Money on the credit of the United States." The Fourteenth Amendment, Section 4, provides that "the validity of the public debt of the United States, authorized by law . . . shall not be questioned."
 
 **Second Liberty Bond Act of 1917 (31 U.S.C. § 3101):** Originally enacted to give the Treasury flexibility to finance World War I without seeking Congressional approval for each bond issuance, the Act established an aggregate limit on federal debt. The debt ceiling has been raised or suspended over 100 times since 1939.
@@ -110,6 +121,11 @@ Approximately $8.1 trillion of U.S. Treasury securities are held by foreign enti
 ### Legal Framework
 
 Germany's sovereign debt governance is characterized by its constitutionally enshrined debt brake (Schuldenbremse) and the EU's supranational fiscal rules.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Frankfurt_am_Main%2C_Seat_of_the_European_Central_Bank_%28Skytower_%28ECB%29%29.jpg/1280px-Frankfurt_am_Main%2C_Seat_of_the_European_Central_Bank_%28Skytower_%28ECB%29%29.jpg" alt="The European Central Bank in Frankfurt; the BVerfG scrutinised its OMT and PSPP bond-buying programmes." loading="lazy" />
+<figcaption>The European Central Bank in Frankfurt; the BVerfG scrutinised its OMT and PSPP bond-buying programmes.<span class="credit">Dr. Thomas Liptak, <a href="https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Seat_of_the_European_Central_Bank_(Skytower_(ECB)).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 115 Grundgesetz (Debt Brake):** Introduced by constitutional amendment in 2009 (effective for the federal government from 2016), the Schuldenbremse limits the federal government's structural deficit to 0.35 percent of GDP:
 
@@ -160,6 +176,11 @@ The EU's sovereign debt governance framework has evolved significantly since the
 - Automatic correction mechanism
 - Balanced budget rule to be enshrined in national law (preferably constitutional)
 - Ratified by 25 EU member states
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/04/2011_Greece_Uprising.jpg" alt="Protests in Athens in 2011 during the Greek debt crisis; austerity measures were later challenged before the ECtHR." loading="lazy" />
+<figcaption>Protests in Athens in 2011 during the Greek debt crisis; austerity measures were later challenged before the ECtHR.<span class="credit">Kotsolis at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:2011_Greece_Uprising.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Article 123 TFEU -- Prohibition on Monetary Financing:** Prohibits the ECB and national central banks from extending overdraft facilities or credit to EU institutions, national governments, or public bodies. This provision was tested by the ECB's asset purchase programs (SMP, OMT, PSPP, PEPP), with the CJEU upholding these programs as monetary policy measures rather than prohibited monetary financing.
 

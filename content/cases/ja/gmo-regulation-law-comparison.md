@@ -4,7 +4,8 @@ name: "GMO規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["農業法", "環境法", "食品安全"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Corn_field.jpg/1280px-Corn_field.jpg"
+imageCredit: "Hyena, <a href=\"https://commons.wikimedia.org/wiki/File:Corn_field.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Regulation_of_genetically_modified_organisms"
 lastUpdated: "2026-03-11"
@@ -78,6 +79,11 @@ lastUpdated: "2026-03-11"
 
 米国は世界最高のGM作物採用率を誇る：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Multicolor_soybeans_in_Hale_Township.jpg/1280px-Multicolor_soybeans_in_Hale_Township.jpg" alt="米国の畑の大豆。米国の大豆作付面積の大半は遺伝子組換え品種である。" loading="lazy" />
+<figcaption>米国の畑の大豆。米国の大豆作付面積の大半は遺伝子組換え品種である。<span class="credit">Nyttend, <a href="https://commons.wikimedia.org/wiki/File:Multicolor_soybeans_in_Hale_Township.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 | 作物 | GM採用率（2024年） |
 |------|-------------------|
 | 大豆 | 95% |
@@ -115,6 +121,11 @@ lastUpdated: "2026-03-11"
 
 CJEUのConfédération paysanne等事件判決（C-528/16、2018年7月25日）は、指向性変異導入技術（CRISPR-Cas9遺伝子編集を含む）によって得られた生物はDirective 2001/18/ECの意味における「遺伝子組み換え生物」を構成するため、完全なGMO認可、表示、トレーサビリティ要件の対象となるとした。この判決は、遺伝子編集が従来の変異導入（同指令から免除されている）として扱われるべきであるという主張を退けた。この決定は欧州の農業バイオテクノロジーに深刻な影響を及ぼし、遺伝子編集作物をトランスジェニックGMOと同様の長期かつ高コストの認可プロセスに実質的に服させることとなった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="2018年のConfédération paysanne判決でゲノム編集作物をGMO規制の下に置いた欧州連合司法裁判所。" loading="lazy" />
+<figcaption>2018年のConfédération paysanne判決でゲノム編集作物をGMO規制の下に置いた欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 世論
 
 ドイツのGMOに対する国民の反対は欧州で最も強いものに数えられる。Eurobarometerの調査では、ドイツの消費者の70%以上がGM食品に懸念を持っていることが一貫して示されている。ドイツの反GMO運動は、より広範な環境意識、有機農業の伝統、およびアグリビジネス企業への不信に根ざしている。
@@ -130,6 +141,11 @@ Regulation (EC) No 1829/2003に基づくEUのGMO認可プロセスには以下�
 4. 植物、動物、食品・飼料に関する常任委員会での投票（特定多数決）
 5. 特定多数決が得られない場合：上訴委員会への付託
 6. それでも特定多数決が得られない場合：委員会が認可を採択することができる
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="EFSAの評価を経てGMOを承認する欧州委員会の本部、ブリュッセルのベルレモン・ビル。" loading="lazy" />
+<figcaption>EFSAの評価を経てGMOを承認する欧州委員会の本部、ブリュッセルのベルレモン・ビル。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 実際には、加盟国はほとんどのGMO認可について賛成・反対いずれの特定多数決も形成できておらず、政治的膠着状態にもかかわらず、EFSAの肯定的な科学的意見に基づいて委員会が最終的に認可を付与している。この手続き上のダイナミクスは、GMO賛成派・反対派双方から持続的な批判を生んでいる。
 

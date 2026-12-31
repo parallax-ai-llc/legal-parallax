@@ -4,7 +4,8 @@ name: "프라이버시권: 관할권별 비교 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["헌법", "개인정보 보호", "인권"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/DigiGes_PRISM_Yes_we_scan_-_Demo_am_Checkpoint_Charlie_June_2013.jpg/1280px-DigiGes_PRISM_Yes_we_scan_-_Demo_am_Checkpoint_Charlie_June_2013.jpg"
+imageCredit: "Digitale Gesellschaft, <a href=\"https://commons.wikimedia.org/wiki/File:DigiGes_PRISM_Yes_we_scan_-_Demo_am_Checkpoint_Charlie_June_2013.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_privacy"
 lastUpdated: "2026-03-11"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-11"
 2011년 3월에 제정된 개인정보 보호법은 전 세계적으로 가장 포괄적인 개인정보 보호 법률 중 하나이다. 주요 조항은 다음과 같다:
 
 **적용 범위:** 개인정보 보호법은 공공 및 민간 부문 모든 개인정보처리자(개인정보처리자)에게 적용된다. 개인정보는 식별되거나 식별 가능한 살아있는 개인에 관한 정보로 광범위하게 정의된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Government_Complex_Seoul_Main_Building.jpg/1280px-Government_Complex_Seoul_Main_Building.jpg" alt="개인정보보호위원회가 자리한 정부서울청사." loading="lazy" />
+<figcaption>개인정보보호위원회가 자리한 정부서울청사.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Government_Complex_Seoul_Main_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **동의 체계:** 개인정보 보호법은 개인정보의 수집 및 이용에 대해 고지된 구체적 동의를 요구하며, 제3자에 대한 개인정보 제공, 국외 이전, 민감정보 처리에 대해서는 별도의 동의가 필요하다.
 
@@ -78,6 +84,11 @@ lastUpdated: "2026-03-11"
 
 해외정보감시법(FISA, 1978)은 해외정보감시법원(FISC)을 포함한 정보 감시 체계를 수립하였다. 2008년에 제정되고 2024년에 재승인된 FISA 제702조는 전자통신 서비스 제공자의 강제적 협력을 통해 해외 소재 비미국인으로부터 해외정보를 수집하는 것을 허용한다. 2013년 스노든 폭로는 NSA 감시 프로그램의 규모를 드러내어, 제215조에 따른 전화 메타데이터 대량 수집을 종료한 2015년 USA FREEDOM Act의 제정으로 이어졌다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Edward_Snowden_2013-10-9_%281%29_%28cropped%29.jpg" alt="2013년 NSA 대량 감시를 폭로한 에드워드 스노든." loading="lazy" />
+<figcaption>2013년 NSA 대량 감시를 폭로한 에드워드 스노든.<span class="credit">WikiLeaks, <a href="https://commons.wikimedia.org/wiki/File:Edward_Snowden_2013-10-9_(1)_(cropped).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -95,6 +106,11 @@ lastUpdated: "2026-03-11"
 연방헌법재판소는 정부 감시를 제한하는 획기적 판결들을 내렸다:
 
 **온라인 수색 판결(BVerfGE 120, 274 (2008)):** 법원은 정보기술 시스템의 비밀성 및 무결성 보장에 관한 새로운 기본권(Grundrecht auf Gewährleistung der Vertraulichkeit und Integrität informationstechnischer Systeme)을 인정하며, 정부의 컴퓨터 및 디지털 기기 접근에 엄격한 비례성을 요구하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="카를스루에의 연방헌법재판소." loading="lazy" />
+<figcaption>카를스루에의 연방헌법재판소.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **BND 감시 판결(1 BvR 2835/17, 2020):** 법원은 연방정보원(Bundesnachrichtendienst, BND)의 외국 간 통신 감시가 기본법상의 기본권을 준수해야 한다고 판시하여, 해외 소재 비독일인에게도 헌법적 보호를 확대하였다.
 
@@ -126,6 +142,11 @@ ECHR 제8조는 사생활 및 가정생활, 주거, 통신에 대한 존중권�
 ### Schrems 판결(CJEU)
 
 **Schrems I (C-362/14, 2015):** CJEU는 집행위원회가 미국이 개인정보에 대해 적절한 수준의 보호를 제공하는지 충분히 평가하지 않았다고 판시하며, EU-미국 세이프하버 체계를 무효화하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Max_Schrems_2016_b.jpg/1280px-Max_Schrems_2016_b.jpg" alt="슈렘스 I·II 판결을 이끌어 낸 막스 슈렘스." loading="lazy" />
+<figcaption>슈렘스 I·II 판결을 이끌어 낸 막스 슈렘스.<span class="credit">Manfred Werner - Tsui, <a href="https://commons.wikimedia.org/wiki/File:Max_Schrems_2016_b.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Schrems II (C-311/18, 2020):** CJEU는 EU-미국 프라이버시 실드를 무효화하고 표준계약조항에 대한 강화된 요건을 부과하였으며, 미국 감시법, 특히 FISA 제702조와 Executive Order 12333이 EU 시민에게 적절한 보호를 제공하지 않는다고 판시하였다.
 

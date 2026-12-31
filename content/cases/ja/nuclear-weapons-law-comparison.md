@@ -4,7 +4,8 @@ name: "核兵器政策：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["軍事法", "国際法", "軍縮法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Trinity_Detonation_T%26B.jpg/1280px-Trinity_Detonation_T%26B.jpg"
+imageCredit: "United States Department of Energy, <a href=\"https://commons.wikimedia.org/wiki/File:Trinity_Detonation_T%26B.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nuclear_weapons_and_the_United_States"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 - 核計画および戦略に関する情報共有の強化
 - 有事における米国の核作戦に対する韓国の通常兵力による支援
 - 米国の拡大抑止コミットメントの再確認
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/President_Joe_Biden_and_President_of_the_Republic_of_Korea_Yoon_Suk_Yeol_hold_a_joint_press_conference_on_Wednesday%2C_April_26%2C_2023_in_the_Rose_Garden_at_the_White_House.jpg/1280px-thumbnail.jpg" alt="2023年4月26日の共同記者会見でのジョー・バイデン大統領と尹錫悦大統領" loading="lazy" />
+<figcaption>2023年4月26日、ホワイトハウスのローズガーデンでの共同記者会見でワシントン宣言を発表したジョー・バイデン大統領と尹錫悦大統領。<span class="credit">The White House, <a href="https://commons.wikimedia.org/wiki/File:President_Joe_Biden_and_President_of_the_Republic_of_Korea_Yoon_Suk_Yeol_hold_a_joint_press_conference_on_Wednesday,_April_26,_2023_in_the_Rose_Garden_at_the_White_House.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 国内核議論
 
@@ -113,6 +119,11 @@ lastUpdated: "2026-03-11"
 
 **法的論争：** 批判者はNATO核共有がNPTの第I条および第II条に違反すると主張している。同条約は核兵器国から非核兵器国への核兵器の移転およびその逆を禁止している。NATOおよび参加国は、核共有がNPT交渉時に既存の慣行であったこと、および管理の移転は戦時にのみ生じ、その際NPTはもはや適用されないと主張している。この解釈は非同盟諸国および軍縮擁護者によって依然として争われている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/B%C3%BCchel_Fliegerhorst.jpg/1280px-B%C3%BCchel_Fliegerhorst.jpg" alt="ラインラント＝プファルツ州のビューヒェル空軍基地" loading="lazy" />
+<figcaption>NATOの核共有に基づき米国のB61爆弾が配備されているラインラント＝プファルツ州のビューヒェル空軍基地。<span class="credit">Stahlkocher, <a href="https://commons.wikimedia.org/wiki/File:B%C3%BCchel_Fliegerhorst.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 政策論争
 
 ロシアのウクライナ侵攻以降、ドイツの核政策論争は激化している：
@@ -134,11 +145,21 @@ lastUpdated: "2026-03-11"
 
 自衛の例外に関する分裂した判決（7対7、ベジャウイ裁判所長の決定投票）は、核兵器に関する最も重要かつ議論の多い国際司法判断であり続けている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Peace_Palace_The_Hague.jpg/1280px-Peace_Palace_The_Hague.jpg" alt="国際司法裁判所が置かれているハーグの平和宮" loading="lazy" />
+<figcaption>1996年に核兵器に関する勧告的意見を出した国際司法裁判所（ICJ）が置かれているハーグの平和宮。<span class="credit">Iamthestig, <a href="https://commons.wikimedia.org/wiki/File:Peace_Palace_The_Hague.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 核兵器禁止条約（TPNW）
 
 TPNWは2017年7月7日に採択され、2021年1月22日に発効した、核兵器を包括的に禁止する初の多国間条約である。第1条は締約国による核兵器の開発、実験、生産、製造、取得、保有、貯蔵、使用または使用の威嚇を禁止している。
 
 2026年時点で94カ国がTPNWを批准している。核兵器国、NATO加盟国（ドイツを含む）、および核の傘の下にある米国の同盟国（韓国および日本を含む）は条約に署名も批准もしていない。核武装国および核依存国の不参加はTPNWの実際の軍縮効果を制限しているが、支持者はTPNWが核兵器を漸進的に非正当化する規範的枠組みを確立すると主張している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/United_Nations_Headquarters%2C_seen_from_an_NYC_Ferry_on_the_East_River.jpg/1280px-United_Nations_Headquarters%2C_seen_from_an_NYC_Ferry_on_the_East_River.jpg" alt="ニューヨークの国連本部" loading="lazy" />
+<figcaption>2017年に核兵器禁止条約（TPNW）が採択されたニューヨークの国連本部。<span class="credit">Jdforrester, <a href="https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters,_seen_from_an_NYC_Ferry_on_the_East_River.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 非核兵器地帯
 
@@ -198,6 +219,11 @@ ECHRは核兵器を直接扱っていないが、裁判所は関連する問題�
 ### 軍縮対抑止
 
 核兵器法における根本的な緊張は、軍縮義務（NPT第VI条、ICJ勧告的意見）と核抑止への継続的依存との間にある。TPNWは包括的禁止を通じてこの緊張を解消する最も野心的な試みであるが、その有効性は核武装国およびその同盟国の不参加によって制限されている。極限的な自衛における核兵器使用の合法性について明確な判断を下せなかったICJの態度は、核武装国が自国の核戦力を正当化するために利用する法的曖昧さを提供し続けている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Genbaku_Dome04-r.JPG/1280px-Genbaku_Dome04-r.JPG" alt="広島平和記念碑（原爆ドーム）" loading="lazy" />
+<figcaption>1945年8月6日の原爆投下直後の姿で保存されている広島平和記念碑（原爆ドーム）。<span class="credit">Oilstreet, <a href="https://commons.wikimedia.org/wiki/File:Genbaku_Dome04-r.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.5">CC BY 2.5</a></span></figcaption>
+</figure>
 
 ## 年表
 

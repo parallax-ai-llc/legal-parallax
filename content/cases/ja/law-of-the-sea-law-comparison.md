@@ -4,7 +4,8 @@ name: "海洋法：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["国際法", "海事法", "環境法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/07/Hamburg.IntSeegerichtshof.Elbseite.wmt.jpg"
+imageCredit: "Wmeinhart, <a href=\"https://commons.wikimedia.org/wiki/File:Hamburg.IntSeegerichtshof.Elbseite.wmt.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/United_Nations_Convention_on_the_Law_of_the_Sea"
 lastUpdated: "2026-03-11"
@@ -65,6 +66,11 @@ lastUpdated: "2026-03-11"
 
 **外大陸棚土地法（OCSLA, 43 U.S.C. Section 1331 et seq.）：** 州の水域を超える水没地の連邦管轄権を確立し、外大陸棚における鉱物資源開発を規律する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Exxon_Valdez_Cleanup.jpg/1280px-Exxon_Valdez_Cleanup.jpg" alt="1990年油濁法制定の契機となった1989年エクソン・バルディーズ号原油流出の除去作業" loading="lazy" />
+<figcaption>1990年油濁法制定の契機となった1989年エクソン・バルディーズ号原油流出の除去作業。<span class="credit">PH2 POCHE, <a href="https://commons.wikimedia.org/wiki/File:Exxon_Valdez_Cleanup.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **マグナソン＝スティーブンス漁業保存管理法（16 U.S.C. Section 1801 et seq.）：** 米国EEZ内の漁業管理枠組みを確立し、地域漁業管理理事会を通じてNOAAが運営する。
 
 **1990年石油汚染法（OPA, 33 U.S.C. Section 2701 et seq.）：** エクソン・バルディーズ号原油流出事故を受けて制定され、石油汚染に関する責任、補償、および防止要件を定めている。
@@ -91,6 +97,11 @@ lastUpdated: "2026-03-11"
 ### 洋上再生可能エネルギー
 
 ドイツは洋上風力発電規制の世界的リーダーとなっており、海洋法に重要な影響を及ぼしている。海洋施設法（Seeanlagengesetz）および洋上風力エネルギー法（Windenergie-auf-See-Gesetz、WindSeeG、2017年）は、ドイツEEZにおける洋上風力発電所の建設および運営を規律している。ドイツの2023年洋上風力エネルギー戦略は、2030年までに30GW、2045年までに70GWの設備容量を目標としており、海域の広範な空間計画を要する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Nordsee_One_Offshore_Windpark.jpg/1280px-Nordsee_One_Offshore_Windpark.jpg" alt="ドイツ排他的経済水域にあるノルトゼー・ワン洋上風力発電所" loading="lazy" />
+<figcaption>ドイツ排他的経済水域にあるノルトゼー・ワン洋上風力発電所。<span class="credit">Capmat007, <a href="https://commons.wikimedia.org/wiki/File:Nordsee_One_Offshore_Windpark.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 環境保護
 
@@ -124,6 +135,11 @@ UNCLOS第XV部に基づき設立されドイツ・ハンブルクに本部を置
 ### フィリピン対中国（2016年）
 
 南シナ海仲裁における附属書VII仲裁裁判所の裁定（フィリピン対中国、PCA事件番号2013-19、2016年7月12日裁定）は、海洋法における最も重要な判断のひとつであった。裁判所は、九段線内の歴史的権利に関する中国の主張にはUNCLOS上の法的根拠がないこと、スプラトリー諸島の特定の地物は第121条第3項に基づくEEZまたは大陸棚の権原を有しないこと、および中国がフィリピンのEEZ内におけるフィリピンの主権的権利を侵害したことを認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Peace_Palace_The_Hague.jpg/1280px-Peace_Palace_The_Hague.jpg" alt="南シナ海仲裁を扱った常設仲裁裁判所が置かれるハーグの平和宮" loading="lazy" />
+<figcaption>南シナ海仲裁を扱った常設仲裁裁判所が置かれるハーグの平和宮。<span class="credit">Iamthestig, <a href="https://commons.wikimedia.org/wiki/File:Peace_Palace_The_Hague.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### EU海洋戦略枠組み指令
 

@@ -4,7 +4,8 @@ name: "민사 자산 몰수: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사소송법", "재산법", "헌법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg/1280px-2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg"
+imageCredit: "Gunnar Klack, <a href=\"https://commons.wikimedia.org/wiki/File:2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Civil_forfeiture_in_the_United_States"
 lastUpdated: "2026-03-11"
@@ -101,6 +102,11 @@ CAFRA(Pub. L. 106-185)는 여러 개혁을 시행하였다:
 
 **Timbs v. Indiana, 586 U.S. 149 (2019):** 연방대법원은 만장일치로 수정헌법 제8조의 과다벌금 조항이 수정헌법 제14조를 통해 주에 적용된다고 판시하여, 민사 몰수 절차에 적용된다고 하였다. 이 사건은 최대 벌금이 10,000달러인 마약 유죄판결 후 Tyson Timbs의 42,000달러 상당 랜드로버 차량의 압류에 관한 것이었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>연방대법원은 Timbs v. Indiana(2019)에서 수정헌법 제8조의 과도한 벌금 금지 조항이 민사몰수를 포함해 주에도 적용된다고 만장일치로 판시했다.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Austin v. United States, 509 U.S. 602 (1993):** 법원은 민사 대물 몰수가 과다벌금 조항의 목적상 "처벌"에 해당한다고 판시하여 비례성 심사를 적용하였다.
 
 **United States v. Bajakajian, 524 U.S. 321 (1998):** 법원은 몰수 금액이 야기된 해악과 아무런 관계가 없는 경우 몰수가 범죄의 중대성에 "현저히 비례하지 않는다"고 확립하였다.
@@ -117,6 +123,11 @@ CAFRA(Pub. L. 106-185)는 여러 개혁을 시행하였다:
 ### 법적 체계
 
 독일의 몰수 제도는 2017년 7월 1일 시행된 형사적 자산회수 개혁법(Gesetz zur Reform der strafrechtlichen Vermögensabschöpfung)을 통해 포괄적 개혁을 거쳤다. 이 개혁은 이전의 수익 몰수(Verfall)와 도구 몰수(Einziehung)의 구별을 양 범주를 모두 포괄하는 통합적 몰수(Einziehung) 체계로 재편하여 StGB 제73조부터 제76b조를 재구성하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="연방의회가 있는 베를린 제국의회 의사당" loading="lazy" />
+<figcaption>2017년 7월 1일 시행된 연방의회의 형사재산환수개혁법은 형법 제73조~제76b조를 재편하고 유죄판결 없는 몰수를 도입했다.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 범행수익 몰수(Einziehung von Taterträgen) -- StGB 제73조
 
@@ -142,6 +153,11 @@ StGB 제73b조는 수익을 무상으로 또는 법적 정당성 없이 취득�
 
 2014년 4월 3일의 유럽의회 및 이사회 지침 2014/42/EU(유럽연합 내 범죄 도구 및 수익의 동결 및 몰수에 관한 지침)는 최소 규칙을 확립한다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="스트라스부르 유럽의회 반원형 회의장" loading="lazy" />
+<figcaption>유럽의회와 이사회가 채택한 지침 2014/42/EU는 범죄수익의 동결 및 몰수에 관한 최소 규칙을 정한다.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **제4조 -- 몰수:** 회원국이 최종 유죄판결 후 도구 및 수익 또는 등가 재산의 몰수를 가능하게 하는 조치를 취하도록 요구한다.
 
 **제5조 -- 확대 몰수:** 회원국이 직접 또는 간접적으로 경제적 이익을 발생시킬 수 있는 형사 범죄로 유죄판결 받은 자에게 속한 재산이 범죄 행위에서 유래한 것이라고 법원이 확신하는 경우 해당 재산의 몰수를 가능하게 하도록 요구한다.
@@ -151,6 +167,11 @@ StGB 제73b조는 수익을 무상으로 또는 법적 정당성 없이 취득�
 ### ECHR -- 제1의정서 제1조
 
 ECHR은 재산 보호 보장에 따라 몰수를 다루었다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 청사" loading="lazy" />
+<figcaption>스트라스부르 재판소는 Raimondo v. Italy(1994)에서 범죄 유래가 의심되는 재산의 예방적 몰수가 재산권과 양립할 수 있다고 인정했다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Raimondo v. Italy, Application No. 12954/87, 1994년 2월 22일 판결:** 법원은 범죄적 기원으로 의심되는 자산의 몰수가 일반적 이익의 정당한 목적을 추구하며, 유죄판결 없이 예방적으로 적용되더라도 그 자체로 비례적이지 않은 것은 아니라고 인정하였다.
 

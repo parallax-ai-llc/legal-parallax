@@ -4,7 +4,8 @@ name: "ダークパターン規制：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "消費者保護"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Federal_Trade_Commission_Building.jpg/1280px-Federal_Trade_Commission_Building.jpg"
+imageCredit: "Carol M. Highsmith, <a href=\"https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dark_pattern"
 lastUpdated: "2026-03-16"
@@ -52,6 +53,11 @@ lastUpdated: "2026-03-16"
 - **KCC対Naver（2024年）：** KCCは、検索ポータルにおける操作的なクッキー同意バナー（明るい緑色の「すべて同意」ボタンと小さな灰色の「設定管理」テキストリンクという非対称なボタンデザインの使用、および非必須クッキーの事前選択）に対し、NaverにPIPA同意要件違反として是正命令を発出した。
 
 - **PIPC対Kakao行政処分（2023年）：** PIPCは、ターゲティング広告への同意を基幹メッセージサービス機能への同意と一括化したことがPIPA第15条に基づく「強制行為」ダークパターンに該当するとして、Kakaoに1億5,000万ウォンの制裁金を課した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="欺瞞的なサブスクリプション・解約設計を制裁してきた韓国公正取引委員会" loading="lazy" />
+<figcaption>欺瞞的なサブスクリプション・解約設計を制裁してきた韓国公正取引委員会<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 米国
 
@@ -119,6 +125,11 @@ lastUpdated: "2026-03-16"
 
 - **LDI NRW対各電子商取引事業者（2024年）：** ノルトライン＝ヴェストファーレン州データ保護・情報自由委員は、非対称デザイン、受諾を促す感情的文言、および意図的に紛らわしいトグル状態を含むダークパターンを使用した欺瞞的なクッキー同意インターフェースに対し、ドイツで事業を展開する15の主要電子商取引プラットフォームに行政命令を発出した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/141019_Kammergericht_Berlin.jpg/1280px-141019_Kammergericht_Berlin.jpg" alt="ドイツ消費者団体連盟（vzbv）が提起したGoogleの同意画面設計事件を判断したベルリン上級地方裁判所（Kammergericht）" loading="lazy" />
+<figcaption>ドイツ消費者団体連盟（vzbv）が提起したGoogleの同意画面設計事件を判断したベルリン上級地方裁判所（Kammergericht）<span class="credit">Ansgar Koreng, <a href="https://commons.wikimedia.org/wiki/File:141019_Kammergericht_Berlin.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ## ECHR／EUの枠組み
 
 ### 条約条項
@@ -142,6 +153,11 @@ EUは、複数の交差する法規範を通じて、世界で最も包括的な
 - **消費者権利指令（2011/83/EU、オムニバス指令2019/2161による改正後）：** 第6a条は「二重品質」の欺瞞および隠れた料金を禁止している。第22条は、主たる契約上の義務を超える追加支払いについて（デフォルトのオプトインではなく）明示的な同意を要求している。Directive (EU) 2019/2161（「オムニバス指令」）による改正は、越境侵害に対する罰則を年間売上高の最低4%に強化した。
 
 - **不公正商慣行指令（2005/29/EC、UCPD）：** 附属書Iは、あらゆる状況下で不公正とみなされる31の商慣行の「ブラックリスト」を含んでおり、そのうちいくつかはダークパターンに直接関連する：第7号（虚偽の期間限定オファー）、第20号（無料でない製品を「無料」と表示すること）、第26号（執拗かつ不要な勧誘）。欧州委員会の2021年UCPD解釈指針は、デジタルダークパターンに特に言及している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="ダークパターン禁止を盛り込んだデジタルサービス法を採択した、ストラスブールの欧州議会" loading="lazy" />
+<figcaption>ダークパターン禁止を盛り込んだデジタルサービス法を採択した、ストラスブールの欧州議会<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 主要判例法
 

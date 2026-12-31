@@ -4,7 +4,8 @@ name: "Digital Inheritance Law: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Estate Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg/1280px-Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg"
+imageCredit: "mikemacmarketing, <a href=\"https://commons.wikimedia.org/wiki/File:Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Digital_inheritance"
 lastUpdated: "2026-03-16"
@@ -91,6 +92,11 @@ While RUFADAA provides a uniform framework, significant state-level variations e
 
 - **Cardwell v. Borders (2024, Texas):** A Texas probate court applied RUFADAA to order a cryptocurrency exchange to provide full transaction history and access credentials to the estate administrator, establishing that RUFADAA's fiduciary access provisions apply to decentralized finance (DeFi) wallet interfaces as well as centralized exchanges.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Yahoo_Headquarters.jpg" alt="Yahoo's headquarters in Sunnyvale; in Ajemian v. Yahoo! (2016) Massachusetts' highest court held that federal law did not bar giving a deceased user's emails to his estate" loading="lazy" />
+<figcaption>Yahoo's headquarters in Sunnyvale; in Ajemian v. Yahoo! (2016) Massachusetts' highest court held that federal law did not bar giving a deceased user's emails to his estate<span class="credit">photographer Coolcaesar, <a href="https://commons.wikimedia.org/wiki/File:Yahoo_Headquarters.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -127,6 +133,11 @@ The German approach is distinguished by its robust application of universal succ
 
 - **OLG Frankfurt, Cryptocurrency Inheritance Dispute (2024):** The Oberlandesgericht Frankfurt addressed a dispute between co-heirs over a Bitcoin wallet where the deceased had not recorded the private key. The court held that the Bitcoin constituted estate property requiring equal division among heirs, and ordered a forensic digital investigation of the decedent's devices to locate the private key, allocating investigation costs to the estate.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Karlsruhe-Bundesgerichtshof-04-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-04-2018-gje.jpg" alt="The Federal Court of Justice, which ruled in 2018 that a Facebook account passes to the heirs like letters and diaries" loading="lazy" />
+<figcaption>The Federal Court of Justice, which ruled in 2018 that a Facebook account passes to the heirs like letters and diaries<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-04-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU Framework
 
 ### Convention Articles
@@ -156,6 +167,11 @@ The EU has not enacted specific digital inheritance legislation, but several ins
 - **Bărbulescu v. Romania (Grand Chamber, 2017, App. No. 61496/08):** While not a digital inheritance case, the Grand Chamber's analysis of privacy expectations in digital communications informs the balance between heir access and communication partner privacy in digital inheritance contexts.
 
 - **Delfi AS v. Estonia (Grand Chamber, 2015, App. No. 64569/09):** The Court's analysis of intermediary liability for user-generated content has implications for platforms' obligations to preserve or provide access to digital content of deceased users.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

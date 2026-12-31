@@ -4,7 +4,8 @@ name: "亵渎坟墓：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "文化遗产法", "丧葬法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/J%C3%BCdischer_Friedhof_Worms-4277.jpg/1280px-J%C3%BCdischer_Friedhof_Worms-4277.jpg"
+imageCredit: "Dietrich Krieger, <a href=\"https://commons.wikimedia.org/wiki/File:J%C3%BCdischer_Friedhof_Worms-4277.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Desecration"
 lastUpdated: "2026-03-11"
@@ -46,6 +47,11 @@ lastUpdated: "2026-03-11"
 ### 文化遗产保护
 
 《文化遗产保护法》（문화재보호법）为具有历史或考古意义的墓地提供额外保护。朝鲜王朝的王陵（조선왕릉）——其中多处被指定为联合国教科文组织世界遗产——享有最高级别的保护。该法禁止对指定文化遗产地进行未经授权的挖掘、改建或损毁，处最高七年监禁或七千万韩元以下罚金。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/UNESCO_World_Heritage%2C_Royal_Tombs_of_the_Joseon_Dynasty.jpg/1280px-UNESCO_World_Heritage%2C_Royal_Tombs_of_the_Joseon_Dynasty.jpg" alt="作为文化遗产受到保护的联合国教科文组织世界遗产——朝鲜王陵" loading="lazy" />
+<figcaption>作为文化遗产受到保护的联合国教科文组织世界遗产——朝鲜王陵<span class="credit">Jeon Han, <a href="https://commons.wikimedia.org/wiki/File:UNESCO_World_Heritage,_Royal_Tombs_of_the_Joseon_Dynasty.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 《丧葬及殡葬法》
 
@@ -118,6 +124,11 @@ NAGPRA于1990年11月16日颁布，是美国法律中最全面的墓地保护法
 
 犹太墓地亵渎在德国是一个反复出现的问题，具有重大法律和政治意义。德国犹太人中央委员会（Zentralrat der Juden in Deutschland）记录了持续发生的事件。在2021年盖伦基兴一起引人注目的案件中，用纳粹标志亵渎犹太墓地的行为人被同时依据第168条（坟墓亵渎）和第130条StGB（Volksverhetzung，煽动仇恨）定罪，合并判处三年以上监禁。起诉方强调坟墓亵渎与大屠杀记忆之间的内在联系，主张此类行为构成对民主价值的攻击。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Freudental_judenfriedhof_gesch%C3%A4ndet_1.jpg/1280px-Freudental_judenfriedhof_gesch%C3%A4ndet_1.jpg" alt="巴登-符腾堡州弗罗伊登塔尔犹太公墓中被推倒的墓碑" loading="lazy" />
+<figcaption>巴登-符腾堡州弗罗伊登塔尔犹太公墓中被推倒的墓碑<span class="credit">Zacharias L., <a href="https://commons.wikimedia.org/wiki/File:Freudental_judenfriedhof_gesch%C3%A4ndet_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 文物保护法（Denkmalschutzrecht）
 
 德国各联邦州维护单独的文物保护法（Denkmalschutzgesetze），为具有历史意义的墓地提供额外保护。这些法律要求对受保护地点的任何挖掘或修改须获得许可，并对违规行为施加行政处罚。保护范围延伸至中世纪教堂墓地、战争公墓（Kriegsgräber）和史前墓葬。
@@ -125,6 +136,11 @@ NAGPRA于1990年11月16日颁布，是美国法律中最全面的墓地保护法
 ### 战争坟墓（Kriegsgräbergesetz）
 
 1965年《战争和暴政受害者墓地保护法》（Gesetz über die Erhaltung der Gräber der Opfer von Krieg und Gewaltherrschaft, Gräbergesetz）为战争和暴政受害者的坟墓提供特殊保护。德国战争公墓管理委员会（Volksbund Deutsche Kriegsgräberfürsorge e.V.）在46个国家维护约832个战争公墓。亵渎战争坟墓既承担《刑法典》第168条下的刑事处罚，也承担《墓地法》下的行政后果。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Bitburg_%28Eifel%29%3B_Soldatenfriedhof_und_Kriegsgr%C3%A4berst%C3%A4tte_Kolmesh%C3%B6he_a.jpg/1280px-Bitburg_%28Eifel%29%3B_Soldatenfriedhof_und_Kriegsgr%C3%A4berst%C3%A4tte_Kolmesh%C3%B6he_a.jpg" alt="受德国《战争墓地法》保护的比特堡科尔梅斯赫厄战争公墓" loading="lazy" />
+<figcaption>受德国《战争墓地法》保护的比特堡科尔梅斯赫厄战争公墓<span class="credit">Colling-architektur, <a href="https://commons.wikimedia.org/wiki/File:Bitburg_(Eifel);_Soldatenfriedhof_und_Kriegsgr%C3%A4berst%C3%A4tte_Kolmesh%C3%B6he_a.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 欧洲人权法院与欧盟
 
@@ -137,6 +153,11 @@ NAGPRA于1990年11月16日颁布，是美国法律中最全面的墓地保护法
 **Elli Poluhas Dödsbo v. Sweden (Application No. 61564/00, 2006)：** 法院处理了国家拒绝允许遗孀掘出并迁移已故丈夫遗骸的请求。虽未认定违反，但法院确认与安葬和遗骸处理相关的事项属于第8条范围。
 
 **Sabanchiyeva and Others v. Russia (Application No. 38450/05, 2013)：** 法院认定俄罗斯当局拒绝将疑似武装分子遗体交还其家属安葬违反了第8条。法院强调安葬亲人的权利是尊重私人和家庭生活权的一个方面。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 《欧盟打击种族主义和仇外心理框架决定》2008/913/JHA
 

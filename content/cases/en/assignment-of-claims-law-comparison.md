@@ -4,7 +4,8 @@ name: "Assignment of Claims: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Obligations and Receivables Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Promissory_Note_1774.jpg"
+imageCredit: "Broderick, Thomas, <a href=\"https://commons.wikimedia.org/wiki/File:Promissory_Note_1774.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Assignment_(law)"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ Assignment of claims (also called cession or transfer of receivables) is the leg
 ### Legal Framework
 
 South Korea's assignment of claims regime is codified in the Korean Civil Code (민법), Chapter III, Section 1 on Assignment of Claims (채권양도, Articles 449-459). The framework balances the assignor's right to dispose of claims with the debtor's interest in knowing to whom performance is owed and third parties' interest in transparency.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho-gu, Seoul." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-gu, Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Assignability (Article 449(1)):** Claims are generally assignable (양도성). The assignor may transfer a claim to a third party (the assignee) by agreement between the assignor and assignee. No consent or participation of the debtor is required for the assignment to be effective between the parties.
 
@@ -135,6 +141,11 @@ Federal law restricts assignment of certain claims:
 
 Germany codifies the assignment of claims (Abtretung) in BGB §§ 398-413, providing a framework that is notably simple in its formal requirements but complex in its practical application, particularly in the context of financing transactions.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="The Federal Court of Justice (Bundesgerichtshof), Germany’s highest civil and criminal court, in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof), Germany’s highest civil and criminal court, in Karlsruhe.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BGB § 398 (Abtretung):** A claim (Forderung) may be transferred by the creditor (Zedent, assignor) to a third party (Zessionar, assignee) by agreement between the assignor and assignee. Upon agreement, the assignee steps into the position of the former creditor. The assignment takes effect immediately upon agreement; no delivery, registration, notification, or other formality is required.
 
 **BGB § 399 (Non-Assignable Claims):** A claim may not be assigned if performance to anyone other than the original creditor would change its content (e.g., claims for personal services), or if the assignment is excluded by agreement between the creditor and debtor (vertragliches Abtretungsverbot, anti-assignment clause). Anti-assignment clauses are generally effective in German law, creating a significant restriction on receivables financing.
@@ -179,6 +190,11 @@ In the assignor's insolvency, an assignment completed before insolvency is effec
 Article 14 of the Rome I Regulation governs the applicable law for voluntary assignments of claims:
 
 **Article 14(1):** The relationship between assignor and assignee in a voluntary assignment of a claim against another person (the debtor) is governed by the law that applies to the contract between the assignor and assignee. This covers the mutual obligations of the assignor and assignee, the conditions for the assignment's effectiveness between them, and whether the assignment is a sale or security assignment.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="The Court of Justice of the European Union in Luxembourg." loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 14(2):** The law governing the assigned claim determines its assignability, the relationship between the assignee and the debtor, the conditions under which the assignment can be invoked against the debtor, and whether the debtor's obligations have been discharged.
 

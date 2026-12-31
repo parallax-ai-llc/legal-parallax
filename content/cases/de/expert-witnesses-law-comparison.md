@@ -4,7 +4,8 @@ name: "Sachverständigenaussage: Rechtsvergleichende Gegenüberstellung"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Beweisrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Kjetil Ree, <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Expert_witness"
 lastUpdated: "2026-03-16"
@@ -36,6 +37,11 @@ Südkoreas Sachverständigenbeweissystem spiegelt sein Civil-Law-Erbe wider und 
 ### Gerichtlich bestellte Sachverständige (감정인)
 
 **Artikel 333-342 der Zivilprozessordnung** legen den Rahmen für gerichtlich bestellte Sachverständigenbeweise fest:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Der Oberste Gerichtshof Koreas in Seocho-dong, Seoul." loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas in Seocho-dong, Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - **Artikel 333 (Bestellung):** Das Gericht bestellt Sachverständige, wenn spezielles Wissen zur Feststellung strittiger Tatsachen erforderlich ist. Das Gericht wählt den Sachverständigen, typischerweise aus einem vom Gericht geführten Register qualifizierter Fachleute.
 - **Artikel 334 (Qualifikationen):** Jede Person mit dem erforderlichen Fachwissen kann als Sachverständiger tätig sein. Das Gericht kann aus amtlichen Listen von Berufsverbänden wählen oder bestimmte Personen benennen.
@@ -146,6 +152,11 @@ Deutschlands Sachverständigenbeweissystem konzentriert sich auf gerichtlich bes
 
 **§§ 402-414 ZPO** legen den Rahmen fest:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="Das Erbgroßherzogliche Palais in Karlsruhe, Sitz des Bundesgerichtshofs." loading="lazy" />
+<figcaption>Das Erbgroßherzogliche Palais in Karlsruhe, Sitz des Bundesgerichtshofs.<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 - **§ 402:** Die Vorschriften über Zeugen gelten für Sachverständige analog mit Modifikationen.
 - **§ 404 (Auswahl):** Das Gericht wählt den Sachverständigen, typischerweise aus amtlichen Sachverständigenlisten, die von Industrie- und Handelskammern (IHK), Berufskammern und Gerichten geführt werden. Parteien können sich auf einen bestimmten Sachverständigen einigen, an den das Gericht nicht gebunden ist, den es aber im Allgemeinen respektiert.
 - **§ 404a (Leitung des Sachverständigen):** Das Gericht leitet die Arbeit des Sachverständigen, spezifiziert die zu beantwortenden Fragen und den Umfang der Untersuchung. Das Gericht kann zusätzliche Anweisungen erteilen und Zwischenberichte verlangen.
@@ -201,6 +212,11 @@ Der BGH hat zahlreiche Verurteilungen aufgehoben, in denen Gerichte Beweisanträ
 
 Der EGMR hat Sachverständigenbeweise durch die Garantien des fairen Verfahrens nach Artikel 6 behandelt und sich auf das Recht konzentriert, Sachverständigenbeweise anzufechten, sowie auf die Grundsätze der Waffengleichheit und des kontradiktorischen Verfahrens.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Der große Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Der große Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Mantovanelli gegen Frankreich, Beschwerde-Nr. 21497/93, Urteil vom 18. März 1997:** Der Gerichtshof entschied, dass Parteien, wenn das Gutachten eines gerichtlich bestellten Sachverständigen wahrscheinlich einen überwiegenden Einfluss auf die Entscheidung des Gerichts haben wird, die Möglichkeit haben müssen, an der Untersuchung des Sachverständigen teilzunehmen, das Gutachten des Sachverständigen zu kommentieren und die Schlussfolgerungen des Sachverständigen wirksam anzufechten. Das Versäumnis, diese Möglichkeiten zu bieten, verstößt gegen Artikel 6 Absatz 1.
 
 **Sara Lind Eggertsdottir gegen Island, Beschwerde-Nr. 31930/04, Urteil vom 5. Juli 2007:** Der Gerichtshof stellte eine Verletzung von Artikel 6 Absatz 1 fest, wo ein gerichtlich bestelltes Sachverständigengremium institutionelle Verbindungen zu der Partei hatte, gegen die der Beschwerdeführer prozessierte, was Bedenken hinsichtlich der Unabhängigkeit und Unparteilichkeit des Sachverständigen aufwarf.
@@ -212,6 +228,11 @@ Der EGMR hat Sachverständigenbeweise durch die Garantien des fairen Verfahrens 
 ### EU-Einheitliches Patentgericht
 
 Das Übereinkommen über ein Einheitliches Patentgericht (UPCA) und die Verfahrensordnung des Einheitlichen Patentgerichts enthalten spezifische Bestimmungen zu Sachverständigenbeweisen:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Europe_Unified_Patent_Court_laea_location_map_%28configurable%29.svg/1280px-Europe_Unified_Patent_Court_laea_location_map_%28configurable%29.svg.png" alt="Karte der Sitze und Kammern des Einheitlichen Patentgerichts in Europa." loading="lazy" />
+<figcaption>Karte der Sitze und Kammern des Einheitlichen Patentgerichts in Europa.<span class="credit">L.tak, <a href="https://commons.wikimedia.org/wiki/File:Europe_Unified_Patent_Court_laea_location_map_(configurable).svg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **Regel 185 (Gerichtssachverständiger):** Das Gericht kann einen Sachverständigen zur Erstellung eines Berichts zu spezifischen technischen Fragen bestellen. Die Parteien können den Auftrag und die Qualifikationen des Sachverständigen kommentieren.
 - **Regeln 181-184 (Parteisachverständige):** Parteien können Sachverständigengutachten einreichen. Das Gericht kann anordnen, dass der Parteisachverständige zur Befragung erscheint.

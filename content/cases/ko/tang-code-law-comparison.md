@@ -4,7 +4,8 @@ name: "당률(唐律疏議): 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사"
 occupation: ["법제사", "비교법", "동아시아법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/TangTaizong.jpg/1280px-TangTaizong.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:TangTaizong.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tang_Code"
 lastUpdated: "2026-03-16"
@@ -52,6 +53,11 @@ lastUpdated: "2026-03-16"
 
 반면 함무라비의 형벌은 즉석적이었다: 사형(익사, 화형, 꿰뚫기 등 다양한 형태), 신체절단(손, 귀, 혀, 유방 절단), 태형, 벌금, 유배가 이들을 연결하는 통일된 등급 없이 부과되었다. 동해보복법 조항(제196조~제205조)은 동등한 신분의 사람 간 특정 폭행 범죄에만 적용되었다. 당률의 가장 경미한 형벌(가벼운 회초리 10대)에서 가장 중한 형벌(참수)까지의 체계적 등급화는 근본적으로 다른 접근 방식을 대표한다: 형벌을 모든 범죄 범주에 걸쳐 일관되게 적용되는 교정된 도구로 보는 것이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="루브르 박물관의 함무라비 법전 비석" loading="lazy" />
+<figcaption>함무라비 법전이 새겨진 비석(루브르 박물관). 그 형벌은 당률의 단계적 오형과 대비된다.<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## 로마법
 
 ### 형법: 비교적 공백
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-16"
 ### 당률의 "총칙"과 로마 법학
 
 당률의 명례(名例)편은 이후 모든 구체적 조항의 적용을 규율하는 추상적 규칙의 집합인 "총칙"(allgemeiner Teil)을 대표하며, 이는 독일 형법전(Strafgesetzbuch, 1871) 및 기타 근대 형법전의 총칙보다 천 년 이상 앞선다. 로마 법학은 비교 가능한 일반 원칙(고의, 과실, 불가항력; 미수; 공범; 정당방위)을 발전시켰으나, 이를 체계적인 서문으로 모으지 않고 학설휘찬 전체에 걸쳐 특정 범죄에 대한 주석에 분산시켰다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Mosaic_of_Justinian_I_-_San_Vitale_-_Ravenna_2016.jpg/1280px-Mosaic_of_Justinian_I_-_San_Vitale_-_Ravenna_2016.jpg" alt="라벤나 산 비탈레 성당의 유스티니아누스 1세 모자이크" loading="lazy" />
+<figcaption>라벤나 산 비탈레 성당의 유스티니아누스 1세 모자이크. 그의 로마법대전은 당률에 견줄 만한 유럽의 법전이다.<span class="credit">José Luiz, <a href="https://commons.wikimedia.org/wiki/File:Mosaic_of_Justinian_I_-_San_Vitale_-_Ravenna_2016.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 당률 제50조는 유추(比附)의 원칙을 수립하여 -- 법전에 구체적으로 규정되지 않은 상황에 유사한 조항으로부터 추론하여 적용할 수 있도록 허용하되, 상급 기관의 심사를 위한 의무적 회부를 동반하였다 -- 이는 특히 주목할 만하다. 로마법은 법학자의 해석과 법무관의 형평법 관할을 통해 유사한 원칙을 발전시켰으나, 당률의 유추적 추론을 사법 방법론으로서의 공식적 천명은, 사법 재량에 대한 내장된 견제와 함께, 법적 기술에 대한 독특한 기여를 대표한다.
 

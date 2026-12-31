@@ -4,7 +4,8 @@ name: "強盗：法域横断的比較"
 date: "2024-09-10"
 nationality: "グローバル"
 occupation: ["法的分析", "刑法", "比較法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robbery"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-11"
 ### 主要原則
 
 **反抗の抑圧（반항 억압）：** 韓国の裁判所は、強盗における暴行または脅迫が被害者の反抗を抑圧するに足りるものでなければならないとしている。大法院判決2004Do2389において、裁判所は暴行の程度は、加害者と被害者の体格差、時刻、場所を含む諸般の状況を考慮して客観的に判断されるべきであると明確にした。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの韓国大法院。" loading="lazy" />
+<figcaption>ソウルの韓国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **準強盗の法理（준강도）：** 第335条は、窃盗の完了後に盗んだ財産の保持、逮捕への抵抗、または証拠の隠滅のために暴行または脅迫を行った窃盗犯にも強盗の責任を拡大している。大法院は2003Do3906において、行使された暴行は基本強盗に必要とされるものと同等の閾値に達しなければならず、逃走のための単なる突き飛ばしでは不十分であるとした。
 
@@ -121,6 +127,11 @@ Hobbs Actは18 U.S.C. Section 1951に法典化されており、「いかなる�
 
 連邦通常裁判所（Bundesgerichtshof）はBGH 4 StR 558/11において、強盗中のガスピストルの使用は、武器が暴行の手段として使用された場合にのみ第250条第2項第1号に該当し、単に携帯していただけでは該当しないことを明確にした。BGH 3 StR 324/17において、裁判所は、危険な器具は被害者の身体的完全性に対する客観的な危険を生じさせる態様で用いられなければならないとした。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="カールスルーエのドイツ連邦通常裁判所（Bundesgerichtshof）。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所（Bundesgerichtshof）。<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 欧州の枠組み
 
 ### 強盗に関連するECHRの規定
@@ -139,6 +150,11 @@ Hobbs Actは18 U.S.C. Section 1951に法典化されており、「いかなる�
 ### 画期的判例
 
 **Delta v. France (1990)：** 申立人は、公判で尋問されなかった2人の証人の供述のみに基づいて強盗で有罪判決を受けた。裁判所は第6条第1項および第6条第3項(d)の違反を認定し、弁護側は有罪判決の基礎となる証言を行った証人に異議を申し立て、尋問する十分な機会を有しなければならないとした。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="ゲフゲン対ドイツ事件を判断した欧州人権裁判所大法廷の法廷。" loading="lazy" />
+<figcaption>ゲフゲン対ドイツ事件を判断した欧州人権裁判所大法廷の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Gafgen v. Germany (2010)：** 誘拐殺人事件の後、警察は被害者の所在を開示させるために被疑者に拷問を脅迫した。裁判所は、取調べ中の拷問の脅迫が第3条に違反したとしたが、汚染された証拠に依拠しない限り、独立した証拠に基づくその後の有罪判決は第6条に違反しないとした。
 

@@ -4,7 +4,8 @@ name: "Cyberkriegsführung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Militärrecht", "Cybersicherheitsrecht", "Humanitäres Völkerrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/CCDCOE_in_Tallinn_Estonia_-_NATO_Cooperative_Cyber_Defence_Centre_of_Excellence_%2853998864302%29.jpg/1280px-CCDCOE_in_Tallinn_Estonia_-_NATO_Cooperative_Cyber_Defence_Centre_of_Excellence_%2853998864302%29.jpg"
+imageCredit: "Tony Webster, <a href=\"https://commons.wikimedia.org/wiki/File:CCDCOE_in_Tallinn_Estonia_-_NATO_Cooperative_Cyber_Defence_Centre_of_Excellence_(53998864302).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cyberwarfare"
 lastUpdated: "2026-03-11"
@@ -111,6 +112,11 @@ Der deutsche Rahmen für Cyberkriegsführung operiert innerhalb der verfassungsr
 
 Das BSI, errichtet nach dem BSI-Gesetz, dient als nationale Cybersicherheitsbehörde für den Schutz ziviler kritischer Infrastrukturen. Das BSI betreibt das Computer Emergency Response Team für die Bundesverwaltung (CERT-Bund) und veröffentlicht den jährlichen Bericht "Die Lage der IT-Sicherheit in Deutschland", der die nationale Cyberbedrohungslage bewertet.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9d/Bonn_BSI.jpg" alt="Gebäude des Bundesamts für Sicherheit in der Informationstechnik in Bonn" loading="lazy" />
+<figcaption>Das BSI in Bonn ist die nationale Cybersicherheitsbehörde für zivile kritische Infrastrukturen und betreibt CERT-Bund.<span class="credit">Qualle, <a href="https://commons.wikimedia.org/wiki/File:Bonn_BSI.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Offensive Cyber-Fähigkeiten
 
 Die Entwicklung offensiver Cyberfähigkeiten in Deutschland war von rechtlicher Vorsicht und institutioneller Komplexität geprägt. Die 2017 gegründete Zentrale Stelle für Informationstechnik im Sicherheitsbereich (ZITiS) entwickelt Werkzeuge und Fähigkeiten für föderale Sicherheitsbehörden. Der Einsatz offensiver Cyber-Tools durch Geheimdienste (BND, BfV) zu nachrichtendienstlichen Zwecken im Vergleich zu ihrem Einsatz durch die Bundeswehr für militärische Operationen unterliegt jedoch unterschiedlichen rechtlichen Befugnissen und Aufsichtsmechanismen.
@@ -121,6 +127,11 @@ Deutschland war Ziel bedeutender staatlich unterstützter Cyberangriffe:
 - **Bundestags-Hack (2015):** Zurechnung zum russischen GRU (APT28/Fancy Bear); Kompromittierung des parlamentarischen IT-Netzwerks, einschließlich des E-Mail-Kontos von Bundeskanzlerin Merkel
 - **Auswärtiges-Amt-Vorfall (2017--2018):** Zurechnung zur russischen Gruppe Turla/Snake
 - **Krankenhausangriff Düsseldorf (2020):** Ransomware-Angriff auf das Universitätsklinikum Düsseldorf, der erste Cyberangriff, der vermutlich zum Tod einer Patientin beigetragen hat
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstagsgebäude in Berlin, Sitz des Bundestages" loading="lazy" />
+<figcaption>Beim Bundestags-Hack 2015, der der GRU-Einheit APT28 zugeschrieben wird, wurde das IT-Netz des Parlaments kompromittiert.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## EGMR & EU / International
 
@@ -155,6 +166,11 @@ Artikel 5 (kollektive Verteidigung) kann als Reaktion auf Cyberangriffe ausgelö
 ### EU NIS2-Richtlinie
 
 Die Richtlinie (EU) 2022/2555 (NIS2-Richtlinie), anwendbar ab dem 18. Oktober 2024, verschärft die Cybersicherheitsanforderungen in der EU erheblich, erweitert den Anwendungsbereich der erfassten Stellen, verhängt strengere Meldepflichten für Vorfälle (24-Stunden-Erstmeldung), verlangt Risikobewertungen der Lieferkette und sieht Verwaltungsgeldbußen bis zu 10 Millionen Euro oder 2 % des weltweiten Jahresumsatzes vor. Die Richtlinie erweitert das Mandat der ENISA (EU-Agentur für Cybersicherheit) und richtet das EU Cyber Crisis Liaison Organisation Network (CyCLONe) ein.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Berlaymont-Gebäude, Sitz der Europäischen Kommission in Brüssel" loading="lazy" />
+<figcaption>Die seit 18. Oktober 2024 anwendbare NIS2-Richtlinie erweitert die Cybersicherheitspflichten in der EU und führt eine Erstmeldung von Vorfällen binnen 24 Stunden ein.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Ransomware als Bedrohung der nationalen Sicherheit
 

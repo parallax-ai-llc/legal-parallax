@@ -4,7 +4,8 @@ name: "영아살해: 다관할권 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["형법", "살인죄법", "여성 권리"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Baby_hatch.jpg/1280px-Baby_hatch.jpg"
+imageCredit: "Tiia Monto, <a href=\"https://commons.wikimedia.org/wiki/File:Baby_hatch.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Infanticide"
 lastUpdated: "2026-03-11"
@@ -99,6 +100,11 @@ Andrea Yates 사건은 영아살해와 산후 정신질환에 관한 미국의 �
 
 모든 50개 주가 영아가 무사한 경우 형사 기소 없이 부모가 지정 장소(병원, 소방서, 경찰서)에서 합법적으로 신생아를 인도할 수 있는 "안전한 피난처" 또는 "영아 인도"법을 제정하였다. 이러한 법률은 유기에 대한 대안을 제공함으로써 영아살해를 예방하는 것을 목적으로 한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Safe_Surrender_Site_San_Francisco_Fire_Station14.jpg/1280px-Safe_Surrender_Site_San_Francisco_Fire_Station14.jpg" alt="샌프란시스코 소방서의 안전 인도 장소 표지" loading="lazy" />
+<figcaption>샌프란시스코 소방서의 &quot;안전 인도 장소&quot; 표지. 미국 50개 주 모두 지정 장소에 신생아를 인도하면 처벌하지 않는다.<span class="credit">Alexander Klink, <a href="https://commons.wikimedia.org/wiki/File:Safe_Surrender_Site_San_Francisco_Fire_Station14.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계 -- 역사 및 현행
@@ -138,6 +144,11 @@ Andrea Yates 사건은 영아살해와 산후 정신질환에 관한 미국의 �
 
 **베이비클라페(Babyklappe, 영아 보호함):** 2000년 함부르크에서 최초로 설치된 영아 보호함은 모친이 안전하고 따뜻하며 모니터링되는 용기에 신생아를 익명으로 인도할 수 있게 한다. 약 100개의 영아 보호함이 독일 전역에서 운영되고 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Route_to_baby_hatch.jpg/1280px-Route_to_baby_hatch.jpg" alt="아우크스부르크 병원의 베이비박스 안내 표지" loading="lazy" />
+<figcaption>아우크스부르크 병원의 베이비박스(Babyklappe) 안내 표지. 독일에서는 약 100곳의 베이비박스가 2014년 법에 따른 비밀출산 제도와 함께 운영되고 있다.<span class="credit">Tiia Monto, <a href="https://commons.wikimedia.org/wiki/File:Route_to_baby_hatch.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **비밀 출산(Vertrauliche Geburt):** 임산부 지원 확대 및 비밀 출산 규정에 관한 법률(Gesetz zum Ausbau der Hilfen fur Schwangere und zur Regelung der vertraulichen Geburt, 2014년)은 여성이 신원을 비밀로 유지하면서 의료 감독 하에 출산할 수 있도록 허용한다. 아동의 출생 경위를 알 권리는 16세에 열람 가능한 봉인 기록을 통해 보존된다.
 
 ## 유럽인권재판소 및 EU
@@ -149,6 +160,11 @@ Andrea Yates 사건은 영아살해와 산후 정신질환에 관한 미국의 �
 **Kontrova 대 슬로바키아(신청 번호 7510/04, 2007년 5월 31일 판결):** 영아살해가 아닌 가정폭력을 다루었지만, 법원은 국가 당국이 가족 구성원의 폭력 위험에 처한 아동을 보호하지 못한 것이 제2조를 위반한다고 확립하였다. 이 원칙은 당국이 영아살해 위험 요인을 인식한 상황에까지 확대된다.
 
 **제3조 -- 고문 및 비인도적 처우 금지:** 영아가 영아살해 시도에서 생존하여 지속적 부상을 입은 경우에 관련된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소" loading="lazy" />
+<figcaption>신생아를 포함한 생명에 대한 실효적인 형사법적 보호를 요구하는 제2조 판례를 형성한 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 유럽 비교법적 지형
 

@@ -4,7 +4,8 @@ name: "대학 거버넌스 구조: 다국가 비교"
 date: "2026-03-16"
 nationality: "세계"
 occupation: ["법적 분석", "비교법", "고등교육법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Seoul_National_University_Main_Gate_at_Night.jpg"
+imageCredit: "Lawlite, <a href=\"https://commons.wikimedia.org/wiki/File:Seoul_National_University_Main_Gate_at_Night.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/University_governance"
 lastUpdated: "2026-03-16"
@@ -112,6 +113,11 @@ lastUpdated: "2026-03-16"
 - 거버넌스 변경과 연계된 재정 조건
 - DEI 사무소 및 직원 폐지
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Johnston_Gate%2C_Harvard%2C_Cambridge_MA.jpg/1280px-Johnston_Gate%2C_Harvard%2C_Cambridge_MA.jpg" alt="하버드 대학의 존스턴 게이트. 2024년 총장이 거버넌스 논란 속에 사임했다." loading="lazy" />
+<figcaption>하버드 대학의 존스턴 게이트. 2024년 총장이 거버넌스 논란 속에 사임했다.<span class="credit">John Phelan, <a href="https://commons.wikimedia.org/wiki/File:Johnston_Gate,_Harvard,_Cambridge_MA.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **총장 권한과 교수 관계:** 주목할 만한 거버넌스 위기들이 이사회 권한, 총장 리더십, 교수 거버넌스 사이의 긴장을 부각시켰다:
 - **노스캐롤라이나 대학교(2021):** 이사회가 저널리스트 니콜 한나-존스의 정년보장을 처음에 거부하면서 학술 임용 결정에 대한 정치적 간섭을 둘러싼 전국적 논쟁이 발생했다.
 - **하버드 대학교(2024):** 클로딘 게이 총장이 반유대주의에 관한 의회 증언 이후 사임하면서 대학 지도부에 대한 외부 정치적 압력에 관한 의문이 제기되었다.
@@ -135,6 +141,11 @@ lastUpdated: "2026-03-16"
 - 기본법 제5조 제3항은 개인적 학문의 자유뿐만 아니라 그 행사를 위한 제도적 틀도 보장한다.
 - 연구와 교육에 직접 영향을 미치는 사안에서 "대학교원 집단"(Hochschullehrergruppe)은 관련 의사결정 기구에서 최소 절반의 의결권을 보유해야 한다.
 - 연구나 교육에 결정적 중요성을 가지는 사안(예: 교수 임용)에서는 교수가 과반수를 보유해야 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_1.jpg/1280px-Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_1.jpg" alt="카를스루에의 연방헌법재판소. 기본법 제5조 제3항에 따른 대학 거버넌스의 한계를 판례로 정해 왔다." loading="lazy" />
+<figcaption>카를스루에의 연방헌법재판소. 기본법 제5조 제3항에 따른 대학 거버넌스의 한계를 판례로 정해 왔다.<span class="credit">Killarnee, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **BVerfGE 136, 338 (2014):** 법원은 총장에게 교수 임용 결정에 대한 거부권을 부여한 브란덴부르크 고등교육법 조항을 위헌으로 판결하면서, 이것이 학술 사안에서의 충분한 교수 참여(hinreichende Teilhabe) 요건을 위반한다고 판시했다.
 
@@ -176,6 +187,11 @@ Allgemeiner Studierendenausschuss(AStA, 총학생위원회)는 대부분의 주�
 - "연구와 교육에서의 자유는 대학 생활의 근본 원칙이다."
 - "대학은 모든 정치적 권위와 경제적 권력으로부터 지적으로, 도덕적으로 독립해야 한다."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Magna_Charta_Universitatum.jpg/1280px-Magna_Charta_Universitatum.jpg" alt="1988년 볼로냐에서 대학 총장들이 서명한 대학 대헌장(Magna Charta Universitatum)." loading="lazy" />
+<figcaption>1988년 볼로냐에서 대학 총장들이 서명한 대학 대헌장(Magna Charta Universitatum).<span class="credit">Mattia Barci, <a href="https://commons.wikimedia.org/wiki/File:Magna_Charta_Universitatum.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 Magna Charta 2020(갱신판)은 자율성과 학문의 자유를 재확인하면서 지속가능성, 사회적 책임, 시민 참여에 대한 강조를 추가했다.
 
 ### 볼로냐 프로세스와 거버넌스
@@ -202,6 +218,11 @@ Magna Charta 2020(갱신판)은 자율성과 학문의 자유를 재확인하면
 - 헝가리는 외국 인가 대학이 본국에서 캠퍼스를 운영하고 헝가리와 본국 간 국제 협정을 체결할 것을 요구하는 조건을 부과했다.
 - 법원은 이러한 요건이 GATS 약속, Directive 2006/123/EC, EU 기본권헌장 제13조(학문의 자유), 제14조(교육권)를 위반한다고 판시했다.
 - 이 판결은 회원국이 기관 자율성과 학문의 자유를 훼손하는 불균형적 제한을 대학 운영에 부과할 수 없다고 확립했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/N%C3%A1dor_Street_9%2C_Central_European_University_Front.jpg" alt="부다페스트 나도르 거리의 중앙유럽대학(CEU) 건물. CEU를 겨냥한 헝가리의 2017년 고등교육법 개정은 Commission v. Hungary 판결로 EU법 위반이 인정되었다." loading="lazy" />
+<figcaption>부다페스트 나도르 거리의 중앙유럽대학(CEU) 건물. CEU를 겨냥한 헝가리의 2017년 고등교육법 개정은 Commission v. Hungary 판결로 EU법 위반이 인정되었다.<span class="credit">Ok2play, <a href="https://commons.wikimedia.org/wiki/File:N%C3%A1dor_Street_9,_Central_European_University_Front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### EU 법치 메커니즘과 대학 거버넌스
 

@@ -4,7 +4,8 @@ name: "少額訴訟裁判所：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["民事訴訟手続", "司法アクセス", "消費者保護"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg/1280px-Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg"
+imageCredit: "Joe Gratz, <a href=\"https://commons.wikimedia.org/wiki/File:Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Small_claims_court"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の少額訴訟手続は、1973年2月24日に制定され、管轄限度額の引き上げのため2017年に最終改正された少額事件審判法（소액사건심판법）により規律されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草洞の韓国大法院。3千万ウォン以下の事件は地方法院・市郡法院で「少額事件審判法」の簡易手続に従う。" loading="lazy" />
+<figcaption>ソウル瑞草洞の韓国大法院。3千万ウォン以下の事件は地方法院・市郡法院で「少額事件審判法」の簡易手続に従う。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **第2条（適用範囲／적용범위）：** 本法は、争訟金額が大法院規則で定める金額を超えない民事事件に適用される。大法院規則により設定された現行の限度額は3,000万ウォン（約22,500ドル）である。
 
@@ -107,6 +113,11 @@ lastUpdated: "2026-03-11"
 
 ドイツは独立した少額訴訟裁判所を維持しておらず、簡易手続規則の下で通常の区裁判所（Amtsgerichte）を通じて少額紛争を処理している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Amtsgericht_V%C3%B6lklingen_01.jpg/1280px-Amtsgericht_V%C3%B6lklingen_01.jpg" alt="フェルクリンゲン区裁判所(Amtsgericht)。600ユーロ以下の請求は民事訴訟法第495a条の簡易手続で処理できる。" loading="lazy" />
+<figcaption>フェルクリンゲン区裁判所(Amtsgericht)。600ユーロ以下の請求は民事訴訟法第495a条の簡易手続で処理できる。<span class="credit">Flocci Nivis, <a href="https://commons.wikimedia.org/wiki/File:Amtsgericht_V%C3%B6lklingen_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **GVG第23条（区裁判所の管轄権）：** 区裁判所は争訟金額が5,000ユーロを超えない民事紛争について管轄権を有する。事件は単独判事（Einzelrichter）により審理される。
 
 **ZPO第495a条（簡易手続／Vereinfachtes Verfahren）：** 争訟金額が600ユーロを超えない紛争について、裁判所は口頭弁論なしの書面手続を含め、適切と認めるあらゆる手続により紛争を判断することができる。裁判所は、当事者の申請がある場合には口頭弁論の期日を設定する裁量を保持する。この規定は少額紛争の解決を促進するために1991年に導入された。
@@ -141,6 +152,11 @@ lastUpdated: "2026-03-11"
 ### 欧州少額訴訟手続（ESCP）
 
 規則(EC) No. 861/2007（規則(EU) 2015/2421により改正）は、EU域内の越境少額訴訟のための統一手続を設立している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧州少額請求手続(規則861/2007)を提案した欧州委員会のベルレモン・ビル。" loading="lazy" />
+<figcaption>欧州少額請求手続(規則861/2007)を提案した欧州委員会のベルレモン・ビル。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **適用範囲（第2条）：** ESCPは、請求額が5,000ユーロ（2015年改正により2,000ユーロから引き上げ）を超えない越境的な民事および商事事件に適用される。ただし、歳入、関税、行政事項および一定の除外分野（自然人の身分、夫婦財産、倒産、社会保障、雇用、不動産賃貸）は除外される。
 

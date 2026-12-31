@@ -4,7 +4,8 @@ name: "식량권: 다국가 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법적 분석", "비교법", "인권법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Food_and_Agriculture_Organization_HQ_2008.jpg/1280px-Food_and_Agriculture_Organization_HQ_2008.jpg"
+imageCredit: "Scopritore, <a href=\"https://commons.wikimedia.org/wiki/File:Food_and_Agriculture_Organization_HQ_2008.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_food"
 lastUpdated: "2026-03-16"
@@ -62,6 +63,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 미국은 연방 차원에서 헌법적으로 인정되는 식량권이 없으며, 대신 광범위하지만 재량적인 식량 지원 프로그램 체계에 의존한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/First-Printing-US-Food-Stamps-1939.jpg/1280px-First-Printing-US-Food-Stamps-1939.jpg" alt="1939년 처음 인쇄된 미국 푸드스탬프." loading="lazy" />
+<figcaption>1939년 처음 인쇄된 미국 푸드스탬프.<span class="credit">Harris &amp; Ewing, <a href="https://commons.wikimedia.org/wiki/File:First-Printing-US-Food-Stamps-1939.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **헌법적 지위:** 미국 법원은 연방 헌법이 식량권을 보장하지 않는다고 일관되게 판시하여 왔다. Lindsey v. Normet, 405 U.S. 56 (1972)에서 연방대법원은 주거에 대한 헌법적 권리를 인정하지 않았으며, 이 논리는 하급심에서 식량권 청구를 기각하는 데 적용되어 왔다. Hannon v. Hartley, No. 19-cv-1127 (W.D. Pa. 2019)에서 법원은 수감자의 영양가 있는 식품에 대한 독립적 실체적 적법절차 권리 청구를 기각하였으나, 수정헌법 제8조의 잔혹하고 이례적인 형벌 금지는 수감자에 대한 적절한 식사 제공을 요구한다.
 
@@ -146,6 +152,11 @@ lastUpdated: "2026-03-16"
 ### EU 체계
 
 **EU기능조약(TFEU) 제39조:** 공동농업정책의 원래 목표에는 "농업 종사자에게 공정한 생활 수준을 보장"하고 "소비자에게 합리적인 가격으로 공급이 이루어지도록 보장"하는 것이 포함된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ec/Directorate-General_for_Agriculture_and_Rural_Development_in_Brussels.jpg" alt="브뤼셀의 유럽연합 집행위원회 농업농촌개발총국." loading="lazy" />
+<figcaption>브뤼셀의 유럽연합 집행위원회 농업농촌개발총국.<span class="credit">Hanna Penzer, <a href="https://commons.wikimedia.org/wiki/File:Directorate-General_for_Agriculture_and_Rural_Development_in_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **EU 최빈곤층 지원을 위한 유럽원조기금(FEAD, Regulation (EU) 2014/223):** 최빈곤층에게 식량 및 물질적 지원을 제공하는 회원국 프로그램을 지원한다. FEAD는 2021-2027 프로그래밍 기간에 Regulation (EU) 2021/1057에 따라 ESF+(유럽사회기금플러스)에 통합되었다.
 

@@ -4,7 +4,8 @@ name: "音乐许可：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["娱乐法", "知识产权", "著作权法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Berlin-_GEMA_17.8.2011.JPG/1280px-Berlin-_GEMA_17.8.2011.JPG"
+imageCredit: "Jivee Blau, <a href=\"https://commons.wikimedia.org/wiki/File:Berlin-_GEMA_17.8.2011.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Music_licensing"
 lastUpdated: "2026-03-11"
@@ -120,6 +121,11 @@ UrhG第32条赋予作者（包括词曲作者和作曲家）对其作品开发�
 
 **第17条（在线内容分享服务提供者）：** 确立存储并公开提供大量用户上传著作权作品的平台实施了向公众传播的行为，必须从权利人获得授权。该条款推翻了平台此前所依赖的托管安全港，专门为YouTube等平台上的音乐和其他著作权内容创设了新的许可义务。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="布鲁塞尔的欧盟委员会总部(贝尔莱蒙大楼)" loading="lazy" />
+<figcaption>布鲁塞尔的欧盟委员会总部(贝尔莱蒙大楼)<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **第18条（公平报酬）：** 作者和表演者有权从其作品的开发利用中获得适当和相称的报酬，成员国须确保合同机制实现这一目标。
 
 **第19条（透明度）：** 作者和表演者有权从其合同对方定期获得关于其作品开发利用及应付报酬的全面信息。
@@ -137,6 +143,11 @@ UrhG第32条赋予作者（包括词曲作者和作曲家）对其作品开发�
 ### 欧洲人权法院判例法
 
 **Ashby Donald and Others v. France (Application No. 36769/08, 2013)：** 法院承认著作权执法构成对第10条表达自由权的干预，需要进行比例原则评估。法院维持了法国法院对时装摄影师的著作权侵权认定，认为该干预是相称的。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Peter_Sunde_during_TPB_trial.jpg/1280px-Peter_Sunde_during_TPB_trial.jpg" alt="Neij and Sunde Kolmisoppi v. Sweden案申请人、海盗湾的彼得·孙德" loading="lazy" />
+<figcaption>Neij and Sunde Kolmisoppi v. Sweden案申请人、海盗湾的彼得·孙德<span class="credit">xm7, <a href="https://commons.wikimedia.org/wiki/File:Peter_Sunde_during_TPB_trial.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Neij and Sunde Kolmisoppi v. Sweden (Application No. 40397/12, 2013, 可受理性裁定)：** 法院宣布海盗湾创始人就其因协助著作权侵权而被刑事定罪提出的申诉不可受理，认定著作权保护服务于第10条第2款下保护他人权利的合法目的。
 

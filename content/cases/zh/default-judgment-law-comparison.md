@@ -4,7 +4,8 @@ name: "缺席判决：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "民事诉讼"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Legal_Gavel_%2827571702173%29.jpg/1280px-Legal_Gavel_%2827571702173%29.jpg"
+imageCredit: "Blogtrepreneur, <a href=\"https://commons.wikimedia.org/wiki/File:Legal_Gavel_(27571702173).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Default_judgment"
 lastUpdated: "2026-03-16"
@@ -56,6 +57,11 @@ lastUpdated: "2026-03-16"
 
 韩国大法院就缺席判决发展了重要判例法。在2008Da45828号判决（2009年）中，法院裁定在原告知悉被告实际地址的情况下，通过有瑕疵的公示送达后作出的缺席判决，可因侵害被告被听取意见的权利而通过再审予以撤销。在2015Da238185号判决（2016年）中，法院强调即使在缺席情形下，法院亦须独立审查原告主张的法律充分性，不得仅因被告未出庭即对法律上存在缺陷的主张径行裁判。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草区的韩国大法院" loading="lazy" />
+<figcaption>位于首尔瑞草区的韩国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 宪法保护
 
 韩国宪法法院裁定，宪法第27条第1款保障的受审判权包括充分通知和被听取意见的权利。在2010Hun-Ma610号裁定（2012年）中，法院审查了公示送达条款是否充分保护了被告的宪法权利，裁定该等条款合宪但须从严解释，仅在经真诚努力查找被告后作为最后手段适用。
@@ -77,6 +83,11 @@ lastUpdated: "2026-03-16"
 **Mullane v. Central Hanover Bank & Trust Co., 339 U.S. 306 (1950)：** 确立宪法通知标准的奠基性最高法院判决，要求正当程序所需的通知须"在所有情况下合理计算，足以使利害关系人知悉诉讼的未决状态并给予其陈述异议的机会。"该标准适用于所有缺席判决，要求在诉诸推定送达方式之前进行实际通知的努力。
 
 **Jones v. Flowers, 547 U.S. 220 (2006)：** 法院裁定，当政府知悉其通知尝试已失败（如挂号信被退回未领取）时，正当程序要求在采取影响财产所有人权利的行动之前，采取额外合理步骤尝试提供实际通知。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Interior_of_the_Supreme_Court_Building_during_a_session%2C_June_7%2C_1937.jpg/1280px-Interior_of_the_Supreme_Court_Building_during_a_session%2C_June_7%2C_1937.jpg" alt="1937年美国联邦最高法院开庭场景。Mullane案（1950年）等正当程序判例要求通知须“合理预计”能送达被告" loading="lazy" />
+<figcaption>1937年美国联邦最高法院开庭场景。Mullane案（1950年）等正当程序判例要求通知须“合理预计”能送达被告<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Interior_of_the_Supreme_Court_Building_during_a_session,_June_7,_1937.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 送达程序
 
@@ -111,6 +122,11 @@ lastUpdated: "2026-03-16"
 **对原告的缺席判决（ZPO第330条）：** 原告缺席时，被告可申请驳回原告的诉请。法院不就被告的任何反诉作出有利于被告的判决，而仅驳回原告的诉讼。
 
 **第二次缺席判决（ZPO第345条）：** 在第一次缺席判决经异议撤销后，当事人第二次缺席的，法院可作出不得再以异议方式挑战的第二次缺席判决，但可通过上诉（Berufung）挑战。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Amtsgericht_V%C3%B6lklingen_01.jpg/1280px-Amtsgericht_V%C3%B6lklingen_01.jpg" alt="德国的初级法院（Amtsgericht）。当事人缺席时可作出缺席判决（Versäumnisurteil）" loading="lazy" />
+<figcaption>德国的初级法院（Amtsgericht）。当事人缺席时可作出缺席判决（Versäumnisurteil）<span class="credit">Flocci Nivis, <a href="https://commons.wikimedia.org/wiki/File:Amtsgericht_V%C3%B6lklingen_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 送达要求（Zustellung，ZPO第166-213条）
 
@@ -151,6 +167,11 @@ lastUpdated: "2026-03-16"
 **Miragall Escolano and Others v. Spain（申诉编号38366/97, 2000）：** 法院裁定第6条第1款下的进入法庭的权利不是绝对的，但不得在其本质上受到损害。导致缺席判决的严格程序期限须服务于正当目的且符合比例原则。
 
 **Pérez de Rada Cavanilles v. Spain（申诉编号28090/95, 1998）：** 法院认定，申请人对缺席判决的上诉被以形式理由驳回而未审查实体内容，违反了第6条第1款，裁定对程序规则的过度形式化解释可能侵犯进入法庭的权利。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院人权大厦" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院人权大厦<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 被听取意见的权利
 

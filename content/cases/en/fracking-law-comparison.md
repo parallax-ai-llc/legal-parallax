@@ -4,7 +4,8 @@ name: "Hydraulic Fracturing: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Energy Law", "Environmental Law", "Natural Resources"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Marcellus_Shale_Gas_Drilling_Tower_1.jpg/1280px-Marcellus_Shale_Gas_Drilling_Tower_1.jpg"
+imageCredit: "Ruhrfisch, <a href=\"https://commons.wikimedia.org/wiki/File:Marcellus_Shale_Gas_Drilling_Tower_1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hydraulic_fracturing"
 lastUpdated: "2026-03-11"
@@ -45,6 +46,11 @@ The expansion of U.S. fracking has directly benefited South Korea by diversifyin
 ### Pohang Earthquake and Induced Seismicity
 
 While unrelated to hydraulic fracturing specifically, the 2017 Pohang earthquake (magnitude 5.4) -- South Korea's second-strongest recorded earthquake -- was caused by an enhanced geothermal system (EGS) project that used high-pressure fluid injection techniques similar to fracking. A government investigation confirmed the causal link in 2019, leading to the suspension of the Pohang EGS project and heightened public awareness of induced seismicity risks associated with subsurface fluid injection. The incident has created significant public skepticism toward any technology involving high-pressure subsurface fluid injection.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Pohang_Heunghae_building-4.jpg/1280px-Pohang_Heunghae_building-4.jpg" alt="A building in Heunghae, Pohang, damaged by the 2017 earthquake that a government panel linked to a nearby geothermal plant" loading="lazy" />
+<figcaption>A building in Heunghae, Pohang, damaged by the 2017 earthquake that a government panel linked to a nearby geothermal plant<span class="credit">Sim1992, <a href="https://commons.wikimedia.org/wiki/File:Pohang_Heunghae_building-4.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Legal Liability for Induced Seismicity
 
@@ -119,6 +125,11 @@ The 2022 energy crisis, triggered by the cutoff of Russian gas supplies, reignit
 
 In January 2014, the European Commission issued a non-binding Recommendation on minimum principles for the exploration and production of hydrocarbons (such as shale gas) using high-volume hydraulic fracturing. Key principles include:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission" loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 - Strategic environmental assessment before granting licenses for exploration or production
 - Environmental impact assessment for each project
 - Baseline monitoring of groundwater, air quality, seismicity, and biodiversity before operations begin
@@ -147,6 +158,11 @@ The Recommendation was issued after the European Parliament's 2012 resolution ca
 ### ECHR Environmental Rights and Fracking
 
 The ECHR has not decided a case directly addressing hydraulic fracturing, but its environmental rights jurisprudence provides an applicable framework.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Tatar v. Romania (Application No. 67021/01, 2009):** The Court found a violation of Article 8 where Romanian authorities failed to adequately assess and mitigate the environmental risks of a gold mining operation using sodium cyanide near the applicants' homes. The Court held that authorities have a duty to assess environmental risks before authorizing potentially hazardous activities and to provide the public with access to relevant environmental information.
 

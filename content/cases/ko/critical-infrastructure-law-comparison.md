@@ -4,7 +4,8 @@ name: "핵심 기반시설 보호: 국가 간 법률 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "사이버보안법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Colonial_Pipeline_Marker.jpg/1280px-Colonial_Pipeline_Marker.jpg"
+imageCredit: "Elliott R. Plack, <a href=\"https://commons.wikimedia.org/wiki/File:Colonial_Pipeline_Marker.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Critical_infrastructure_protection"
 lastUpdated: "2026-03-16"
@@ -130,6 +131,11 @@ EU의 통일된 NIS2 접근 방식과 달리, 미국은 핵심 기반시설 사�
 
 독일은 BSI법을 기반으로 점진적으로 강화된 유럽에서 가장 발전된 핵심 기반시설 보호 체제 중 하나를 보유하고 있다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Bonn%2C_Bundesamt_f%C3%BCr_Sicherheit_in_der_Informationstechnik.jpg/1280px-Bonn%2C_Bundesamt_f%C3%BCr_Sicherheit_in_der_Informationstechnik.jpg" alt="본 고데스베르거 알레의 연방정보보안청(BSI) 건물" loading="lazy" />
+<figcaption>본의 연방정보보안청(BSI)은 BSI법과 IT보안법 2.0에 따라 핵심기반시설(KRITIS) 운영자를 감독한다.<span class="credit">Wolkenkratzer, <a href="https://commons.wikimedia.org/wiki/File:Bonn,_Bundesamt_f%C3%BCr_Sicherheit_in_der_Informationstechnik.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BSI법(BSI-Gesetz, BSIG):** 연방정보보안청(Bundesamt für Sicherheit in der Informationstechnik -- BSI)을 중앙 사이버보안 기관으로 설립한다. IT 보안법 2.0(2021)으로 개정된 BSI법은 핵심 기반시설 운영자의 의무와 BSI의 감독 권한을 정의한다.
 
 **IT 보안법 1.0(IT-Sicherheitsgesetz, 2015):** 독일 최초의 포괄적 사이버보안 법률로, 핵심 기반시설 운영자(KRITIS-Betreiber)에게 IT 시스템 보안을 위한 적절한 조직적·기술적 조치를 이행하고 중요 IT 보안 사고를 BSI에 보고하도록 요구하였다.
@@ -195,6 +201,11 @@ IT 보안법 2.0은 BSI의 집행 수단을 크게 강화하였다:
 
 2022년 12월 14일 채택되어 2024년 10월 17일까지 국내법 전환이 요구되는 NIS2 지침은 EU 역사상 가장 야심찬 사이버보안 법률이다. 주요 조항은 다음과 같다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩" loading="lazy" />
+<figcaption>2022년 12월 14일 채택된 NIS2 지침은 회원국에 2024년 10월 17일까지 국내법으로 전환하도록 요구했다.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **확대된 범위:** NIS2는 원래의 NIS 지침에 비해 규제 대상 주체의 범위를 대폭 확대한다:
 
 - **필수 주체(부속서 I -- 11개 부문):** 에너지(전기, 석유, 가스, 수소, 지역난방); 교통(항공, 철도, 해상, 도로); 은행; 금융시장 인프라; 보건; 음용수; 하수; 디지털 인프라; ICT 서비스 관리(B2B); 공공행정; 우주.
@@ -241,6 +252,11 @@ NIS2와 함께 채택된 핵심주체 회복력(CER) 지침은 핵심 주체의 
 ### ECHR 차원
 
 ECHR이 사이버보안을 직접 규제하지는 않지만, 유럽인권재판소는 관련 의무를 인정하였다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>대재판부는 Bărbulescu v. Romania(2017) 판결에서 디지털 통신을 보호할 제8조상 국가의 적극적 의무를 다루었다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **제8조(사생활 존중권):** 국가는 개인정보를 처리하는 시스템에 대한 적절한 사이버보안을 보장하는 것을 포함하여, 개인의 개인정보와 디지털 통신을 간섭으로부터 보호할 적극적 의무가 있다. Bărbulescu v. Romania, App. No. 61496/08(2017)에서 대재판부는 전자 통신의 비밀 보호의 중요성을 강조하였다.
 

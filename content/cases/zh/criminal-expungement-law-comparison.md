@@ -4,7 +4,8 @@ name: "犯罪记录消除：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑事诉讼", "隐私法", "更生政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg"
+imageCredit: "Pauloleong2002, <a href=\"https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Expungement"
 lastUpdated: "2026-03-11"
@@ -72,6 +73,11 @@ lastUpdated: "2026-03-11"
 
 美国消除法律中最重要的发展是"清白"运动，该运动倡导为符合条件的个人自动清除记录：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Pennsylvania_State_Capitol_west_front_PA1.jpg/1280px-Pennsylvania_State_Capitol_west_front_PA1.jpg" alt="哈里斯堡宾夕法尼亚州议会大厦西立面" loading="lazy" />
+<figcaption>宾夕法尼亚州议会于2018年制定首部全面自动封存记录的法律Clean Slate Act，该法于2019年6月28日生效。<span class="credit">Acroterion, <a href="https://commons.wikimedia.org/wiki/File:Pennsylvania_State_Capitol_west_front_PA1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **宾夕法尼亚州《清白法案》（2018年）：** 首部全面的自动消除法律，于2019年6月28日生效，规定自动封存非定罪记录、10年无后续定罪的轻罪定罪以及符合条件的轻罪定罪。
 
 **犹他州《清白法案》（2019年）：** 2022年2月生效，规定在五至七年等待期后自动消除符合条件的轻罪和重罪定罪。
@@ -103,6 +109,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国的犯罪记录制度由《联邦中央犯罪登记法》（Bundeszentralregistergesetz——BZRG）规范，该法确立了由波恩的联邦司法厅（Bundesamt für Justiz）维护的联邦中央犯罪登记簿（Bundeszentralregister）。该制度基于犯罪定罪不应永久给个人留下污名、应在经过足够时间后从公共记录中删除的原则。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Bundesamt_f%C3%BCr_Justiz%2C_Adenauerallee_99_-_103%2C_001.jpg/1280px-Bundesamt_f%C3%BCr_Justiz%2C_Adenauerallee_99_-_103%2C_001.jpg" alt="波恩阿登纳大道上的联邦司法局大楼" loading="lazy" />
+<figcaption>位于波恩的联邦司法局（Bundesamt für Justiz）依据《联邦中央登记法》（BZRG）管理联邦中央犯罪记录登记册。<span class="credit">Wolkenkratzer, <a href="https://commons.wikimedia.org/wiki/File:Bundesamt_f%C3%BCr_Justiz,_Adenauerallee_99_-_103,_001.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 删除期限
 
@@ -143,6 +154,11 @@ BZRG第51条包含所有法律制度中最有力的更生条款之一：一旦�
 ### 《欧洲人权公约》第8条与犯罪记录
 
 欧洲人权法院已确立保留和披露犯罪记录数据涉及《公约》第8条规定的私生活受尊重权：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡法院在M.M. v. United Kingdom案（2012年）和Brunet v. France案（2014年）中认定，保存和披露犯罪记录信息违反了第8条。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **M.M.诉联合王国案，申请号24029/07，2012年11月13日判决：** 法院认定联合王国就业目的犯罪记录披露制度违反第8条。申请人曾因绑架儿童（在监护权争议中带走自己的孩子）受到警告，该警告随后在其社会护理就业所需的扩展犯罪记录检查中被披露。法院裁定该披露方案缺乏充分保障，范围不够限定，不符合第8条第2款"依照法律规定"的要求。
 

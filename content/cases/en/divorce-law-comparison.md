@@ -4,7 +4,8 @@ name: "Divorce: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Family Law", "Civil Law", "Personal Status"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Divorce"
 lastUpdated: "2026-03-11"
@@ -88,6 +89,11 @@ California became the first state to adopt pure no-fault divorce in 1970 under t
 | 1980 | Most states have adopted no-fault options |
 | 1985 | South Dakota becomes last state to adopt no-fault grounds |
 | 2010 | New York adopts no-fault divorce (last state to do so) |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Portrait_of_President_Reagan_1981.jpg/1280px-Official_Portrait_of_President_Reagan_1981.jpg" alt="Ronald Reagan, who as Governor of California signed the Family Law Act that made California the first no-fault divorce state" loading="lazy" />
+<figcaption>Ronald Reagan, who as Governor of California signed the Family Law Act that made California the first no-fault divorce state<span class="credit">Michael Evans, <a href="https://commons.wikimedia.org/wiki/File:Official_Portrait_of_President_Reagan_1981.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Fault Grounds
 
@@ -174,6 +180,11 @@ This Regulation governs jurisdiction, recognition, and enforcement of judgments 
 **Airey v. Ireland (Application No. 6289/73, October 9, 1979):** The Court found a violation of Article 6 where the applicant could not obtain access to judicial separation proceedings due to the absence of legal aid, establishing that states must provide effective access to family proceedings.
 
 **Babiarz v. Poland (Application No. 1955/10, January 10, 2017):** The Court found no violation of Article 8 or Article 12 in Poland's refusal to grant a divorce to the "solely guilty" spouse, holding that states enjoy a wide margin of appreciation in regulating divorce.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights, which held in Johnston v. Ireland (1986) that the Convention does not guarantee a right to divorce" loading="lazy" />
+<figcaption>The European Court of Human Rights, which held in Johnston v. Ireland (1986) that the Convention does not guarantee a right to divorce<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU Fundamental Rights
 

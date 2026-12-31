@@ -4,7 +4,8 @@ name: "自然权利：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "环境法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b2/RioAtrato_al_atardecer.jpg"
+imageCredit: "Alex guillermo duarte rojas, <a href=\"https://commons.wikimedia.org/wiki/File:RioAtrato_al_atardecer.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rights_of_nature"
 lastUpdated: "2026-03-17"
@@ -43,6 +44,11 @@ lastUpdated: "2026-03-17"
 - **第53条：** 长江干流及指定支流和湖泊实行十年禁渔，禁止一切天然渔业资源捕捞（"十年禁渔"，自2021年1月1日起实施）。
 - **第87至94条：** 法律责任条款，包括对非法排放处以最高500万元人民币罚款和严重违法行为的刑事移送。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/ThreeGorgesDam-China2009.jpg/1280px-ThreeGorgesDam-China2009.jpg" alt="长江三峡大坝。" loading="lazy" />
+<figcaption>长江三峡大坝。<span class="credit">Le Grand Portage; derivative work: Rehman, <a href="https://commons.wikimedia.org/wiki/File:ThreeGorgesDam-China2009.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 《黄河保护法》（黄河保护法）于2022年10月30日通过（2023年4月1日生效），以类似模式针对黄河流域，重点强调节水、泥沙管理和生态修复。
 
 ### 民法典与环境责任
@@ -76,6 +82,11 @@ lastUpdated: "2026-03-17"
 ### 恒河与亚穆纳河人格
 
 在**Mohd. Salim v. State of Uttarakhand（2017年，北阿坎德邦高等法院，Writ Petition (PIL) No. 126 of 2014）**中，北阿坎德邦高等法院双人法庭宣布恒河和亚穆纳河及其支流和相关自然要素为"具有法律人格地位的法律主体/生命实体，享有相应的一切权利、义务和责任"。法院指定NAMAMI Gange项目负责人、北阿坎德邦首席秘书和北阿坎德邦总检察长为河流的"代理监护人"（persons in loco parentis）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Varanasiganga.jpg" alt="瓦拉纳西的恒河。" loading="lazy" />
+<figcaption>瓦拉纳西的恒河。<span class="credit">Babasteve, <a href="https://commons.wikimedia.org/wiki/File:Varanasiganga.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 法院援引了新西兰2017年Te Awa Tupua（旺格努伊河和解）法案（赋予旺格努伊河法律人格）以及厄瓜多尔和哥伦比亚的判例。判决既基于恒河在印度教中的宗教意义，也基于保护环境的宪法义务。
 
@@ -164,6 +175,11 @@ NEMA未赋予自然法律人格，但其宽泛的起诉资格条款（第32条�
 
 哥伦比亚宪法法院在**Sentencia T-622/2016（阿特拉托河）**判决中宣布阿特拉托河及其流域为"享有保护、保存、维护和恢复权利的权利主体实体"（entidad sujeto de derechos a la proteccion, conservacion, mantenimiento y restauracion）。法院指定哥伦比亚政府和流域民族社区为共同监护人。该判决以宪法健康环境权（第79条）、民族社区的生物文化权利和以生态为中心的原则为依据。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Atrato_river_Medio_Atrato_region.jpg/1280px-Atrato_river_Medio_Atrato_region.jpg" alt="2016年被哥伦比亚宪法法院确认为权利主体的阿特拉托河。" loading="lazy" />
+<figcaption>2016年被哥伦比亚宪法法院确认为权利主体的阿特拉托河。<span class="credit">Luukslegers, <a href="https://commons.wikimedia.org/wiki/File:Atrato_river_Medio_Atrato_region.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 哥伦比亚后续的司法判决进一步扩展了自然权利的适用：
 
 - **STC4360-2018（哥伦比亚亚马逊，最高司法法院）：** 法院宣布哥伦比亚亚马逊为"权利主体实体"，并命令政府制定代际协定以将森林砍伐降至零，并制定应对气候变化的行动计划。
@@ -186,6 +202,11 @@ NEMA未赋予自然法律人格，但其宽泛的起诉资格条款（第32条�
 ### Oposa v. Factoran案
 
 菲律宾的基础性环境案例是**Oposa v. Factoran (G.R. No. 101083, 1993)**，最高法院在该案中承认未成年人有资格代表其一代人和未来世代提起诉讼，要求停止威胁剩余原始森林的伐木许可证。达维德法官的里程碑判决在菲律宾法律中确立了代际公平原则，认为平衡和健康的生态权附带有不损害环境的对应义务，且该权利属于所有未来世代。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/57/Hilario_Davide.jpg" alt="撰写奥波萨诉法克托兰案判决的希拉里奥·达维德大法官。" loading="lazy" />
+<figcaption>撰写奥波萨诉法克托兰案判决的希拉里奥·达维德大法官。<span class="credit">Supreme Court of the Philippines, <a href="https://commons.wikimedia.org/wiki/File:Hilario_Davide.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 印度尼西亚：环境法与习惯法森林
 

@@ -4,7 +4,8 @@ name: "기후변화 소송: 다국적 법률 비교"
 date: "2025-02-25"
 nationality: "국제"
 occupation: ["법률 분석", "형사법", "비교법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Den_Haag_-_Hoge_Raad_der_Nederlanden_%2824955700807%29.jpg/1280px-Den_Haag_-_Hoge_Raad_der_Nederlanden_%2824955700807%29.jpg"
+imageCredit: "Fred Romero from Paris, France, <a href=\"https://commons.wikimedia.org/wiki/File:Den_Haag_-_Hoge_Raad_der_Nederlanden_(24955700807).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Climate_change_litigation"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-11"
 - **Do-Hyun Kim et al. v. South Korea (헌법재판소, 2024년 8월 29일):** 많은 미성년자를 포함한 255명의 원고가 제기한 4건의 병합사건. 헌법재판소는 만장일치로 탄소중립기본법 제8조가 2031-2049년 기간에 대한 적절한 중간목표를 제시하지 못한 점에서 위헌이라고 판시하였다. 헌법재판소는 국회에 2026년 2월 28일까지 해당 조항을 개정하도록 명령하였다. 이 판결은 아시아 최초의 성공적인 헌법적 기후소송이었으며, 시민의 기본권 보호에 관한 국가의 의무에 기후위기 대응이 포함됨을 확립하였다.
 - **청소년 기후 헌법소원 (2020):** 11세에서 25세 사이의 19명의 청소년이 제기한 최초의 기후 헌법소원으로, 정부의 불충분한 기후 행동이 헌법적 권리를 침해한다고 주장하였다.
 - **한국 기후소송 연합 사건 (2020-2024):** 녹색연합 및 환경운동연합을 포함한 시민사회단체가 조율한 일련의 사건으로, 정부 기후정책의 다양한 측면에 이의를 제기하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="서울의 헌법재판소 청사" loading="lazy" />
+<figcaption>헌법재판소는 2024년 8월 29일 기후소송(Do-Hyun Kim et al. v. South Korea)에서 탄소중립기본법 제8조에 대해 전원일치로 헌법불합치 결정을 내렸다.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 미국
 
@@ -141,6 +147,11 @@ Neubauer 결정은 "시간적 자유보호"(intertemporale Freiheitssicherung) �
 - **Deutsche Umwelthilfe (DUH) v. Federal Government (2024):** 환경단체가 연방정부를 상대로 KSG의 건물 및 교통 분야별 배출 예산 미준수를 소송하였다. 베를린 행정법원은 2024년 11월 DUH 승소 판결을 내려 정부에 긴급 기후조치 이행을 명령하였으나, 정부가 항소하였다.
 - **Greenpeace Germany v. Volkswagen (2021-현재):** 그린피스가 폭스바겐을 상대로 브라운슈바이크 지방법원에 2030년까지 내연기관 차량의 제조 및 판매 중단을 요구하는 법원 명령을 구하는 소를 제기하였으며, 연방헌법재판소의 Neubauer 판결 논리와 불법행위법 원칙에 근거하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="카를스루에의 연방헌법재판소 청사" loading="lazy" />
+<figcaption>연방헌법재판소 제1재판부는 Neubauer et al. v. Germany(2021)에서 연방기후보호법 일부가 기본법에 합치하지 않는다고 판단했다.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU 체계
 
 ### 협약 조항
@@ -155,6 +166,11 @@ Neubauer 결정은 "시간적 자유보호"(intertemporale Freiheitssicherung) �
 - **Urgenda Foundation v. State of the Netherlands (대법원, 2019년 12월 20일, ECLI:NL:HR:2019:2007):** 네덜란드 국내 사건이지만, 대법원은 ECHR 제2조 및 제8조에 광범위하게 의존하여 네덜란드 정부에 1990년 대비 2020년까지 최소 25% 배출 감축을 명령하는 결정을 확인하였다. 이는 인권 의무에 기반하여 법원이 정부에 배출 감축을 명령한 세계 최초의 사건이었다.
 - **Duarte Agostinho et al. v. Portugal and 32 Other States (대심원, 2024년 4월 9일, App. No. 39371/20):** 6명의 포르투갈 청소년이 33개 유럽 국가의 부적절한 기후정책이 제2조, 제8조, 제14조에 따른 권리를 침해한다고 주장하였다. 대심원은 국내 구제수단 소진 실패를 이유로 부적법하다고 선언하여, 기후소송인이 유럽인권재판소에 호소하기 전에 먼저 국내 법원에서 청구를 추구하여야 함을 확립하였다.
 - **Carême v. France (대심원, 2024년 4월 9일, App. No. 7189/21):** 그랑드상트 전 시장이 프랑스의 기후정책에 이의를 제기하였다. 대심원은 신청인이 해당 지방자치단체에서 이주하였기 때문에 피해자 지위가 없다고 판시하여, 기후소송에서 요구되는 개인적 연관성을 명확히 하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 청사" loading="lazy" />
+<figcaption>스트라스부르의 대재판부는 2024년 4월 9일 Verein KlimaSeniorinnen Schweiz v. Switzerland에서 제8조 위반을 인정했다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **EU 입법 체계:**
 
@@ -187,6 +203,11 @@ Neubauer 결정은 "시간적 자유보호"(intertemporale Freiheitssicherung) �
 ### 기업에 대한 불법행위 책임
 
 기업 기후 불법행위 소송은 별개의 성장하는 전략을 나타낸다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Kraftwerk_Neurath_Bl%C3%B6cke_A-E.JPG/1280px-Kraftwerk_Neurath_Bl%C3%B6cke_A-E.JPG" alt="독일 노이라트의 RWE 갈탄 화력발전소 A~E호기" loading="lazy" />
+<figcaption>Lliuya v. RWE에서 페루 농민은 노이라트와 같은 발전소를 운영하는 RWE에 전 세계 배출량 중 그 비중에 비례한 책임을 묻고자 했다.<span class="credit">Stodtmeister, <a href="https://commons.wikimedia.org/wiki/File:Kraftwerk_Neurath_Bl%C3%B6cke_A-E.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 - **귀속 과학:** 기후 불법행위 청구의 과학적 기반은 탄소 귀속 연구, 특히 누적 세계 배출의 약 70%가 100개 화석연료 생산자에게 추적 가능하다는 Climate Accountability Institute의 "Carbon Majors" 데이터세트를 통해 상당히 강화되었다.
 - **인과관계 과제:** 주요 법적 장애물은 개별 배출원과 지역화된 기후 피해 사이의 구체적 인과관계를 확립하는 것이다. 독일의 Lliuya v. RWE 사건은 비례적 책임(RWE의 세계 배출 0.47% 기여)을 사용하여 "바다의 한 방울" 인과관계 항변을 극복하는 데 선구적이다.

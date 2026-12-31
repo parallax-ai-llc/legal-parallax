@@ -4,7 +4,8 @@ name: "游荡与流浪：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "公共秩序", "人权法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vagrancy"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ lastUpdated: "2026-03-11"
 
 **Papachristou v. City of Jacksonville, 405 U.S. 156 (1972)：** Douglas大法官撰写的全体一致意见推翻了杰克逊维尔市的流浪法令，该法令将"无赖和流浪者""惯常醉酒者""无合法目的从一处游荡到另一处的人"及其他模糊定义的类别定为犯罪。法院认定该法令因模糊而无效，因为它"未能给予普通智识的人关于其预期行为被禁止的公平通知"且"助长了任意和不规则的逮捕和定罪"。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Grants_Pass%2C_Its_the_Climate.jpg/1280px-Grants_Pass%2C_Its_the_Climate.jpg" alt="俄勒冈州格兰茨帕斯市;最高法院在格兰茨帕斯市诉约翰逊案(2024年)中维持了该市的禁止露宿条例" loading="lazy" />
+<figcaption>俄勒冈州格兰茨帕斯市;最高法院在格兰茨帕斯市诉约翰逊案(2024年)中维持了该市的禁止露宿条例。<span class="credit">Nicolas from Paris, France, <a href="https://commons.wikimedia.org/wiki/File:Grants_Pass,_Its_the_Climate.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **City of Chicago v. Morales, 527 U.S. 41 (1999)：** 法院推翻了芝加哥的《帮派聚集法令》，该法令禁止"犯罪街头帮派成员"在公共场所游荡。多数意见认定该法令因违宪模糊而无效，因为它在判定游荡何时发生方面提供了不充分的指引，且赋予警察过度的自由裁量权。
 
 **City of Grants Pass v. Johnson, 603 U.S. ___ (2024)：** 法院以6比3裁定，即使庇护所不足，对无家可归者执行公共露营法令也不构成第八修正案下的残忍和不寻常惩罚。这推翻了第九巡回上诉法院在Martin v. City of Boise, 920 F.3d 584 (9th Cir. 2019)中的判决，该判决认为当缺乏充足庇护所时，第八修正案禁止执行反露营法令。Grants Pass判决大幅扩大了地方政府将在公共场所露宿定为犯罪的权力。
@@ -85,6 +91,11 @@ lastUpdated: "2026-03-11"
 ### 无家可归与犯罪化
 
 通过游荡、露营和在公共场所睡觉的法令将无家可归犯罪化引发了重大争议：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Northeast_Portland_homeless_camp_tents.jpg/1280px-Northeast_Portland_homeless_camp_tents.jpg" alt="俄勒冈州波特兰的无家可归者帐篷营地" loading="lazy" />
+<figcaption>俄勒冈州波特兰的无家可归者帐篷营地。<span class="credit">Graywalls, <a href="https://commons.wikimedia.org/wiki/File:Northeast_Portland_homeless_camp_tents.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **全国无家可归者法律中心（2023年）：** 报告称各城市日益采用反露营、反露宿和反坐卧法令，执法对有色人种社区和精神疾病患者产生了不成比例的影响。
 
@@ -107,6 +118,11 @@ lastUpdated: "2026-03-11"
 ### 宪法框架
 
 **《基本法》第1条第1款——人的尊严：** "人的尊严不可侵犯。"结合《基本法》第20条第1款（社会国家原则），联邦宪法法院推导出享有有尊严的最低生存保障（menschenwürdiges Existenzminimum）的宪法权利。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="在2010年哈茨四号判决中确认有尊严的最低生活保障权的卡尔斯鲁厄联邦宪法法院" loading="lazy" />
+<figcaption>在2010年哈茨四号判决中确认有尊严的最低生活保障权的卡尔斯鲁厄联邦宪法法院。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **联邦宪法法院2010年2月9日判决（1 BvL 1/09——Hartz IV案）：** 法院认定立法机关在宪法上有义务确保符合人的尊严的最低生活标准。虽然该案涉及福利金而非直接涉及流浪问题，但它确立了国家承担防止赤贫的宪法义务的原则。
 
@@ -133,6 +149,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院
 
 **第5条第1款第(e)项——拘留流浪者：** 《欧洲人权公约》明确将"流浪者"列为可被合法拘留的类别之一。该条款反映了公约1950年起草时的背景，当时流浪法在整个欧洲普遍存在。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **De Wilde, Ooms and Versyp v. Belgium（申诉号2832/66、2835/66、2899/66，1971年6月18日判决）：** 法院审理了比利时法律下对流浪者的拘留。虽然认定未违反第5条第1款，但法院认定违反了第5条第4款（挑战拘留的权利），因为申诉人没有有效手段在法院面前挑战其拘留。该判决为流浪者的拘留确立了重要的程序保障。
 

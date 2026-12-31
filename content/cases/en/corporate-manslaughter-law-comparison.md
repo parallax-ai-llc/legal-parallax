@@ -4,7 +4,8 @@ name: "Corporate Manslaughter: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Corporate Law", "Workplace Safety"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Hwaseong_Battery_Factory_Fire_building_%2801%29.jpg/1280px-Hwaseong_Battery_Factory_Fire_building_%2801%29.jpg"
+imageCredit: "GTV경기도청방송국, <a href=\"https://commons.wikimedia.org/wiki/File:Hwaseong_Battery_Factory_Fire_building_(01).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporate_manslaughter"
 lastUpdated: "2026-03-11"
@@ -176,6 +177,11 @@ Germany's occupational safety regime operates primarily through the Arbeitsschut
 
 **Eschede Train Disaster (1998):** On June 3, 1998, an ICE high-speed train derailed near Eschede, killing 101 people in Germany's worst rail disaster. The accident was caused by a broken wheel tire. Three engineers from Deutsche Bahn were charged with negligent homicide (Section 222 StGB) and negligent bodily harm, but were acquitted in 2003 after the court found insufficient evidence of individual negligence. Deutsche Bahn as a corporation could not be criminally charged. The case underscored the limitations of Germany's individual-liability-only approach to industrial disasters.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Gedenkst%C3%A4tte_Eschede_B%C3%A4ume_ICE.jpg" alt="Memorial site for the Eschede ICE train disaster" loading="lazy" />
+<figcaption>The Eschede memorial recalls the 1998 ICE derailment that killed 101 people; because Deutsche Bahn could not be charged as a corporation, only individual engineers were tried and they were acquitted in 2003.<span class="credit">Axel Hindemith, <a href="https://commons.wikimedia.org/wiki/File:Gedenkst%C3%A4tte_Eschede_B%C3%A4ume_ICE.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **ThyssenKrupp Steel Factory Fire (2010):** An explosion and fire at a ThyssenKrupp steel mill in Turin, Italy (a German-headquartered company's Italian subsidiary), killed seven workers. While prosecuted under Italian law (which does recognize corporate criminal liability), the case prompted renewed debate within Germany about the adequacy of its administrative-fine-only approach to corporate misconduct causing death.
 
 **Loveparade Crowd Crush (2010):** Twenty-one people died in a crowd crush at the Loveparade music festival in Duisburg. Criminal proceedings against event organizers and city officials for negligent homicide under Section 222 StGB were initiated but ultimately terminated in 2020 due to statute of limitations expiration and insufficient evidence of individual culpability -- again highlighting the structural challenges of prosecuting organizational failures through individual criminal liability alone.
@@ -197,6 +203,11 @@ The Court has articulated three categories of positive obligation under Article 
 ### Landmark ECHR Cases
 
 **Oneryildiz v. Turkey (Grand Chamber, 2004):** This seminal case arose from a methane explosion at a municipal rubbish tip in Istanbul that killed 39 people living in an adjacent unauthorized settlement. The Grand Chamber held that Turkey had violated Article 2 in both its substantive and procedural dimensions. Substantively, the authorities had known of the risk of a methane explosion (a 1993 expert report had warned of the danger) but had failed to take practical measures to protect residents. Procedurally, the criminal proceedings against the responsible officials had resulted in inadequate penalties (a minimum fine, subsequently amnestied). The Court established that where dangerous industrial activities are at stake, Article 2 requires states to establish a framework of laws, administrative measures, and enforcement mechanisms that effectively protect the right to life. This was the first successful Article 2 claim in the context of industrial hazards.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>In Oneryildiz v. Turkey (2004) the Grand Chamber in Strasbourg found that Turkey violated Article 2 by failing to act on a known risk of a methane explosion at a rubbish tip.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Budayeva and Others v. Russia (2008):** The Court found violations of Article 2 after mudslides killed eight people in the town of Tyrnauz. The Russian authorities had been aware of the risk but had failed to maintain protective infrastructure or implement an evacuation plan. The case extended the Oneryildiz principles to natural hazards exacerbated by state inaction.
 
@@ -228,6 +239,11 @@ While not specifically targeting corporate manslaughter, Directive (EU) 2017/137
 ### EU Strategic Framework on Health and Safety at Work 2021-2027
 
 The European Commission's Strategic Framework on Health and Safety at Work 2021-2027 emphasizes a "Vision Zero" approach to work-related deaths, calling for improved enforcement of existing directives, updated occupational exposure limits, and enhanced preparedness for future health crises. While the framework does not introduce new criminal liability mechanisms, it signals the EU's continued prioritization of workplace safety as a policy objective.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Berlaymont building, headquarters of the European Commission in Brussels" loading="lazy" />
+<figcaption>The European Commission's Strategic Framework on Health and Safety at Work 2021-2027 pursues a Vision Zero approach to work-related deaths.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

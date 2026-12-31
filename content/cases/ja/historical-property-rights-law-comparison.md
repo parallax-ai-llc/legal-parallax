@@ -4,7 +4,8 @@ name: "財産権：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史"
 occupation: ["法制史", "比較法", "財産法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Babylonian_Kassite_Kudurru_Boundary_Stone_Louvre_Museum.jpg/1280px-Babylonian_Kassite_Kudurru_Boundary_Stone_Louvre_Museum.jpg"
+imageCredit: "Ywpark2003, <a href=\"https://commons.wikimedia.org/wiki/File:Babylonian_Kassite_Kudurru_Boundary_Stone_Louvre_Museum.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Property_law"
 lastUpdated: "2026-03-16"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-16"
 
 **王室のilkum土地**：ハンムラビ法典における重要な財産の類型は、兵士や官吏にilkum（奉公保有）として付与された土地であった（第26条～第41条）。この土地は妻や娘に売却または移転することができず、保有者が奉公義務を遂行しなかった場合は宮殿に返還された（第30条）。これは後の封建的授与に驚くべき類似性を持つ条件付き保有の初期の形態を創出した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="ハンムラビ法典碑（前1754年頃）、ルーヴル美術館。" loading="lazy" />
+<figcaption>ハンムラビ法典碑（前1754年頃）、ルーヴル美術館。<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### エジプトの財産法
 
 古代エジプトの財産法は、民衆文字のパピルスや神官文字の法的文書に記録されており、異なる経路をたどって発展した。ファラオは理論上エジプトのすべての土地を所有したが、実際には三つの土地保有の類型が存在した。王室の所領、神殿の土地、私的保有である。ウィルバー・パピルス（紀元前1143年頃、ラメセス5世）は中部エジプトの約60マイルにわたる土地保有の広範な証拠を提供し、制度的および私的保有の複雑なパターンを記録している。
@@ -62,6 +68,11 @@ lastUpdated: "2026-03-16"
 ローマ法の中心的な財産概念はdominium（時にdominium ex iure Quiritiumと呼ばれる）であり、Bartolus de Saxoferratoは後にこれをius de re corporali perfecte disponendi nisi lege prohibeatur――法が禁止しない限り有体物に対する完全処分権――と定義した。後の封建的概念とは異なり、ローマ法のdominiumは絶対的かつ統一的なものとして構想された。物に対するすべての権利を有するひとりの所有者が存在した。
 
 ガイウスの法学提要（161年頃）はres mancipi（イタリアの土地、奴隷、役畜、田舎の地役権）とres nec mancipi（その他すべてのもの）を区別する。この区別は必要な移転方法を決定した。res mancipiは五人の証人とlibripens（秤持ち）の前でのmancipatioという厳粛な儀式を必要としたが、res nec mancipiは単純なtraditio（引渡し）により移転できた。ローマ法の最初期に遡るこの区別は、6世紀にユスティニアヌスにより最終的に廃止された。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Meister_von_San_Vitale_in_Ravenna_003.jpg/1280px-Meister_von_San_Vitale_in_Ravenna_003.jpg" alt="ユスティニアヌス1世と廷臣たち。ラヴェンナのサン・ヴィターレ聖堂のモザイク（547年頃）。" loading="lazy" />
+<figcaption>ユスティニアヌス1世と廷臣たち。ラヴェンナのサン・ヴィターレ聖堂のモザイク（547年頃）。<span class="credit">Meister von San Vitale in Ravenna, <a href="https://commons.wikimedia.org/wiki/File:Meister_von_San_Vitale_in_Ravenna_003.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 取得方法
 
@@ -151,6 +162,11 @@ Gewereはローマのpossessioとは異なる仕方で機能した。それは�
 
 荘園内では、土地は領主の直営地（領主のために直接耕作される土地）と借地人の保有地に分かれていた。農奴（villeins）は荘園の慣習により土地を保有し、荘園裁判所の記録に記録され、領主の同意なく土地を譲渡することはできなかった。自由な借地人は騎士奉仕、軍役奉仕、自由保有、および自由施物（宗教施設に付与された保有）を含む様々な保有形態で保有した。これらの取り決めの複雑さはBractonの *De Legibus et Consuetudinibus Angliae*（1235年頃）およびザクセンシュピーゲルなどの論著に記録されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg" alt="ルーヴル城の下で種をまき馬鍬をかける農民。『ベリー公のいとも豪華なる時祷書』10月の頁（1412–1416年頃）。" loading="lazy" />
+<figcaption>ルーヴル城の下で種をまき馬鍬をかける農民。『ベリー公のいとも豪華なる時祷書』10月の頁（1412–1416年頃）。<span class="credit">Limbourg brothers / Barthélemy d'Eyck, <a href="https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### MortmainとChurch Property
 
 宗教施設による土地の蓄積――永久に財産を保有し封建的諸付随義務（relief、wardship、marriage）を支払わない――は持続的な懸念であった。イングランドのStatute of Mortmain（De Religiosis、1279年）は王室の許可なく宗教法人への土地の譲渡を禁止した。同様の制限がヨーロッパ各地に現れ、宗教施設の財産蓄積の欲求と封建制度の移転時・死亡時の付随義務への依存との間の緊張を反映していた。
@@ -169,6 +185,11 @@ Gewereはローマのpossessioとは異なる仕方で機能した。それは�
 - **農奴保有（villeinage）**：不自由保有で、農奴は荘園の慣習により領主の意思の下に保有
 
 Statute Quia Emptores（1290年）は再封建化（新たな中間保有の創設）を禁止し、すべての移転は代替によるものとすることを要求した。これは事実上封建的階層を凍結した。この制定法は今日もイングランドで効力を有し、土地所有権の簡素化に根本的に寄与した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Domesday-book-1804x972.jpg/1280px-Domesday-book-1804x972.jpg" alt="ウィリアム征服王が命じた土地調査台帳ドゥームズデイ・ブック（1086年）。" loading="lazy" />
+<figcaption>ウィリアム征服王が命じた土地調査台帳ドゥームズデイ・ブック（1086年）。<span class="credit">Andrews, William, <a href="https://commons.wikimedia.org/wiki/File:Domesday-book-1804x972.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 不動産権の法理
 

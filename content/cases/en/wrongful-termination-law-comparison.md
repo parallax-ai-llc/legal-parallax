@@ -4,7 +4,8 @@ name: "Wrongful Termination: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Labor Law", "Employment Law", "Civil Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Bundesarbeitsgericht_DSC_3338_b.jpg/1280px-Bundesarbeitsgericht_DSC_3338_b.jpg"
+imageCredit: "Alupus, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht_DSC_3338_b.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wrongful_dismissal"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Wrongful termination -- the unlawful dismissal of an employee in violation of st
 ### Legal Framework
 
 South Korea's dismissal protection system is anchored in Article 23(1) of the Labor Standards Act (근로기준법): "An employer shall not dismiss, lay off, suspend, or transfer a worker, reduce wages, or take other punitive measures against a worker without justifiable reason." This provision creates a just-cause regime that applies to all workplaces with five or more employees (extended from the previous threshold of ten employees by the 2007 amendment).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG/1280px-Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG" alt="Ministry of Employment and Labor building in South Korea" loading="lazy" />
+<figcaption>The Ministry of Employment and Labor, which administers the Labor Standards Act; Article 23(1) bars dismissal without justifiable reason.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Employment_&_Labor_(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Justifiable Reason Standard
 
@@ -103,6 +109,11 @@ The Worker Adjustment and Retraining Notification (WARN) Act of 1988, 29 U.S.C. 
 
 Montana is the sole U.S. state that has abolished the at-will doctrine by statute. The Montana Wrongful Discharge from Employment Act (1987) requires employers to show "good cause" for terminating employees who have completed a probationary period.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Montana_State_Capitol_Building.jpg/1280px-Montana_State_Capitol_Building.jpg" alt="Montana State Capitol in Helena" loading="lazy" />
+<figcaption>The Montana State Capitol. Montana’s Wrongful Discharge from Employment Act (1987) makes it the only U.S. state to have abolished at-will employment by statute.<span class="credit">Mattvw9287, <a href="https://commons.wikimedia.org/wiki/File:Montana_State_Capitol_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -160,9 +171,19 @@ The primary remedy under the KSchG is reinstatement: if a dismissal is found soc
 
 Article 30 of the EU Charter provides: "Every worker has the right to protection against unjustified dismissal, in accordance with Union law and national laws and practices." This provision, which became legally binding with the entry into force of the Lisbon Treaty in 2009, establishes unjustified dismissal protection as a fundamental right within the EU legal order.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union, which interprets Article 30 of the EU Charter on protection against unjustified dismissal.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### ILO Convention No. 158
 
 ILO Convention No. 158 on Termination of Employment (1982) establishes the international standard for dismissal protection. Article 4 provides that a worker shall not be dismissed unless there is a valid reason connected with the capacity or conduct of the worker or based on the operational requirements of the undertaking. The Convention has been ratified by 36 states. Notably, neither the United States nor South Korea has ratified it, though South Korea's domestic law substantially exceeds Convention standards. Germany ratified the Convention in 1985.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ILO_Geneva.JPG/1280px-ILO_Geneva.JPG" alt="International Labour Organization headquarters in Geneva" loading="lazy" />
+<figcaption>The International Labour Organization in Geneva, which adopted Convention No. 158 on Termination of Employment in 1982.<span class="credit">BiiJii, <a href="https://commons.wikimedia.org/wiki/File:ILO_Geneva.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### EU Collective Redundancies Directive 98/59/EC
 
@@ -175,6 +196,11 @@ This Directive establishes minimum requirements for mass dismissals, including p
 **Bărbulescu v. Romania (Application No. 61496/08, Grand Chamber Judgment of September 5, 2017):** The Grand Chamber held that Article 8 (private life) applies in the workplace context and that the dismissal of an employee for personal use of employer-provided communications must be assessed against the proportionality principle. States must strike a fair balance between the employer's right to monitor and the employee's right to privacy.
 
 **Redfearn v. United Kingdom (Application No. 47335/06, Judgment of November 6, 2012):** The Court found a violation of Article 11 (freedom of association) where UK law permitted dismissal of an employee for membership in a political party (BNP) without requiring an employment tribunal to examine whether the dismissal was proportionate.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights building in Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights, which found dismissal-related violations in Heinisch v. Germany and Bărbulescu v. Romania.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

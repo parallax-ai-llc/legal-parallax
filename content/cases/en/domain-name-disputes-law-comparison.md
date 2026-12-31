@@ -4,7 +4,8 @@ name: "Domain Name Disputes: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Technology Law", "Intellectual Property", "Internet Governance"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/WIPO_Headquarters_in_Autumn.jpg/1280px-WIPO_Headquarters_in_Autumn.jpg"
+imageCredit: "Emmanuel Berrod, <a href=\"https://commons.wikimedia.org/wiki/File:WIPO_Headquarters_in_Autumn.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Domain_name_dispute"
 lastUpdated: "2026-03-11"
@@ -111,9 +112,19 @@ Germany addresses domain name disputes through a combination of trademark law, u
 
 **ambiente.de (BGH, Judgment of May 19, 2005, I ZR 269/02):** The BGH addressed the conflict between a generic word as a domain name and a trademark for the same word, holding that generic domains do not inherently infringe trademarks where the domain is used for its generic meaning.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="The Federal Court of Justice, whose shell.de decision (2001) set the rules for domain conflicts over names" loading="lazy" />
+<figcaption>The Federal Court of Justice, whose shell.de decision (2001) set the rules for domain conflicts over names<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### DENIC and .de Domains
 
 DENIC eG, the registry for the .de country-code top-level domain, operates a dispute resolution process through its terms and conditions. Unlike ICANN's UDRP, DENIC's process is not a full administrative adjudication; rather, DENIC will suspend a domain name upon receipt of a court order. Disputes over .de domains are therefore primarily resolved through German courts.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Denic_Frankfurt.jpg/1280px-Denic_Frankfurt.jpg" alt="DENIC, the registry for .de domains, in Frankfurt am Main" loading="lazy" />
+<figcaption>DENIC, the registry for .de domains, in Frankfurt am Main<span class="credit">Joho345, <a href="https://commons.wikimedia.org/wiki/File:Denic_Frankfurt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## ECHR & EU
 
@@ -132,6 +143,11 @@ The UDRP, adopted by ICANN on August 26, 1999, and implemented on December 1, 19
 
 **Statistics:** As of 2025, over 65,000 UDRP cases have been filed with WIPO alone, involving over 120,000 domain names. Complainants prevail in approximately 85 percent of decided cases.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/ICANN_Headquarters.jpg/1280px-ICANN_Headquarters.jpg" alt="ICANN headquarters in Los Angeles; ICANN adopted the Uniform Domain-Name Dispute-Resolution Policy in 1999" loading="lazy" />
+<figcaption>ICANN headquarters in Los Angeles; ICANN adopted the Uniform Domain-Name Dispute-Resolution Policy in 1999<span class="credit">Coolcaesar, <a href="https://commons.wikimedia.org/wiki/File:ICANN_Headquarters.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### WIPO Second Internet Domain Name Process
 
 The Second WIPO Internet Domain Name Process (2001) examined domain name issues beyond trademarks, including personal names, geographical indications, international nonproprietary names (INNs) for pharmaceutical substances, and names of international organizations. While its recommendations have not been fully implemented by ICANN, they have influenced ccTLD dispute resolution policies and national legislation.
@@ -139,6 +155,11 @@ The Second WIPO Internet Domain Name Process (2001) examined domain name issues 
 ### EU Trademark Regulation and Domain Names
 
 The EU Trade Mark Regulation (Regulation (EU) 2017/1001) provides EU trademark holders with rights enforceable across all member states, including against domain name registrations. The .eu top-level domain, administered by EURID under Regulation (EU) 2019/517, has its own alternative dispute resolution procedure based on the UDRP model, administered by the Czech Arbitration Court.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg" alt="The Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### European Court of Human Rights
 

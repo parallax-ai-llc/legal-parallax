@@ -4,7 +4,8 @@ name: "Child Marriage: Cross-Jurisdictional Comparison"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Comparative Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Wedding_band.jpg/1280px-Wedding_band.jpg"
+imageCredit: "Pictureperfect photography, <a href=\"https://commons.wikimedia.org/wiki/File:Wedding_band.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_marriage"
 lastUpdated: "2026-03-11"
@@ -57,6 +58,11 @@ The 2007 amendment also eliminated the gender-based age differential, which had 
 - **Constitutional Court Decision 97Hun-Ka12 (1997):** The Constitutional Court upheld the prior gender-differentiated marriage age system (18/16), finding it did not violate the equality principle given then-prevailing social conditions. This decision was effectively superseded by the 2007 legislative amendment.
 - **Seoul Family Court, 2012Beu-XXXX (anonymized):** The court annulled a marriage where a 17-year-old was married using falsified age documents, reaffirming the non-negotiable nature of the age requirement and imposing penalties for document fraud.
 - **NHRCK Recommendation on Child Marriage Recognition (2019):** The National Human Rights Commission of Korea recommended that the government adopt a policy of non-recognition of foreign child marriages for immigration purposes, strengthening protections against cross-border child marriage.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="Constitutional Court of Korea building in Seoul" loading="lazy" />
+<figcaption>The Constitutional Court upheld the former 18/16 marriage-age distinction in 1997, a rule later equalized by the 2007 amendment of the Civil Act.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## United States
 
@@ -113,6 +119,11 @@ Between 2000 and 2018, an estimated 300,000 minors were legally married in the U
 
 Germany's child marriage law underwent a dramatic transformation beginning in 2017, driven by the arrival of significant numbers of refugees from countries where child marriage is prevalent:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstag building in Berlin, seat of the Bundestag" loading="lazy" />
+<figcaption>In 2017 the Bundestag raised the marriageable age to 18 without exception and made foreign marriages involving under-16s void under German law.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Civil Code (Bürgerliches Gesetzbuch, BGB):**
 
 - **§ 1303 -- Marriageable Age (Ehemündigkeit):** Since the 2017 amendment, marriage requires that both parties have reached the age of 18. The prior provision (§ 1303(2) old version) had allowed marriage at 16 with family court approval if the other party was of full age and the court found the minor sufficiently mature. This exception was abolished.
@@ -151,6 +162,11 @@ The 2017 Act was directly prompted by the European refugee crisis: German author
 - **BGH, XII ZB 292/16 (14 November 2018):** The Federal Court of Justice referred the question of the constitutionality of § 1303 BGB to the Federal Constitutional Court, noting concerns about the retroactive application of the 2017 Act to marriages validly concluded abroad.
 - **OLG Bamberg, 2 UF 58/17 (12 May 2016):** Prior to the 2017 Act, the Bamberg Higher Regional Court recognized a marriage between a Syrian man and his 14-year-old cousin, applying Syrian family law under German private international law. This decision provoked public outrage and was a direct catalyst for the 2017 legislation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Federal Constitutional Court building in Karlsruhe" loading="lazy" />
+<figcaption>In 1 BvL 7/18 (2023), the Federal Constitutional Court found the 2017 Act partially unconstitutional for lacking provisions on the consequences of voidness.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU Framework
 
 ### Convention Articles
@@ -164,6 +180,11 @@ The 2017 Act was directly prompted by the European refugee crisis: German author
 - **Z.H. and R.H. v. Switzerland (2015, App. No. 60119/12):** The applicants, an Afghan couple married in Iran when the wife was 14, challenged Switzerland's refusal to recognize their marriage. The Court held that neither Article 8 nor Article 12 imposed an obligation on states to recognize marriages contracted by 14-year-olds, emphasizing the "sensitive moral choices" involved and the importance of child protection. The Court gave states a wide margin of appreciation in setting minimum marriage ages.
 - **Muñoz Díaz v. Spain (2009, App. No. 49151/07):** While not directly about child marriage, the Court addressed the recognition of Roma customary marriages, holding that Spain violated Article 14 in conjunction with Article 1 of Protocol No. 1 by refusing to recognize a Roma marriage for social security purposes. The case illustrates the intersection of cultural practices and marriage recognition.
 - **Khan v. United Kingdom (2018, App. No. 47486/06, admissibility decision):** The Court considered the forced marriage of a young woman and the UK's obligations under Article 4 (prohibition of servitude) and Article 8 to protect victims of forced marriage.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights building in Strasbourg" loading="lazy" />
+<figcaption>In Z.H. and R.H. v. Switzerland (2015), the Strasbourg Court held that Articles 8 and 12 did not require recognition of a marriage contracted when the wife was 14.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Council of Europe Instruments:**
 

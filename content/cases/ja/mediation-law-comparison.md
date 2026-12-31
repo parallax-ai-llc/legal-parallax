@@ -4,7 +4,8 @@ name: "調停規制：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "紛争解決"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mediation"
 lastUpdated: "2026-03-16"
@@ -196,6 +197,11 @@ ODRは特にCOVID-19以降急速に拡大している。Tyler Technologies（mod
 - **第7条（秘密保持）：** 調停人および調停の管理に関与する者は、児童の最善の利益を保護するため、身体的もしくは精神的な完全性への危害を防止するため、または公共政策上の理由から開示が必要な場合を除き、調停から生じた情報に関して民商事手続において証言を強制されてはならない。
 - **第8条（時効期間）：** 加盟国は調停手続中に時効期間が満了しないことを確保しなければならない。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="ブリュッセルの欧州委員会本部(ベルレモン・ビル)" loading="lazy" />
+<figcaption>ブリュッセルの欧州委員会本部(ベルレモン・ビル)<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 義務的調停に関するCJEU判例法
 
 **Menini and Rampanelli v. Banco Popolare (C-75/16, 2017年)：** CJEUは、指令2013/11/EU（消費者ADR指令）第1条が、消費者紛争における訴訟提起の義務的前提条件として調停を課す国内法を排除しないと判示したが、以下の条件を要求した：
@@ -218,6 +224,11 @@ ODRは特にCOVID-19以降急速に拡大している。Tyler Technologies（mod
 ### ECHRと義務的調停
 
 **Momcilovic v. Croatia, Application No. 11839/15, 2015年10月29日決定：** 裁判所は、訴訟前の義務的調停はそれ自体ECHR第6条第1項に違反しないと判示したが、以下の条件を付した：（a）調停の要件が追求される正当な目的に対して比例的であること、（b）調停が不成立の場合に当事者が裁判所制度へのアクセスを保持すること、および（c）調停手続が不合理な遅延を生じさせないこと。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Siginur v. Iceland, Application No. 48283/17, 2020年5月7日判決：** 裁判所は、義務的調停を含むADRメカニズムは、不均衡な制限を課さず司法的判断を受ける権利の実質を維持する限り、裁判所へのアクセスの権利と両立すると改めて述べた。
 

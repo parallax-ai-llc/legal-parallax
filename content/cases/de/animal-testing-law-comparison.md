@@ -4,7 +4,8 @@ name: "Tierversuche: Rechtsvergleichende Analyse"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Strafrecht", "Rechtsvergleichung"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Lab_mice_436262.jpg/1280px-Lab_mice_436262.jpg"
+imageCredit: "Understanding Animal Research, <a href=\"https://commons.wikimedia.org/wiki/File:Lab_mice_436262.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Animal_testing"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ Südkoreas Ansatz spiegelt eine Spannung zwischen seinem bedeutenden biomedizini
 Die Vereinigten Staaten regulieren Tierversuche durch ein mehrschichtiges System aus Bundesstatuten, Verordnungen und institutionellen Richtlinien:
 
 **Animal Welfare Act (7 U.S.C. §§ 2131-2159, AWA, 1966, geändert 1970, 1976, 1985, 2002, 2008):**
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="Das Kapitol in Washington, D.C., Sitz des US-Kongresses." loading="lazy" />
+<figcaption>Das Kapitol in Washington, D.C., Sitz des US-Kongresses.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 Der AWA ist das primäre Bundesstatut zur Behandlung von Tieren in der Forschung. Wichtige Bestimmungen umfassen:
 
@@ -149,6 +155,11 @@ Der EMRK-Rahmen befasst sich mit Tierversuchen durch die Schnittstelle mehrerer 
 - **BUAV v. Vereinigtes Königreich (Kommission, 1997, Beschwerde Nr. 35889/97):** Die British Union for the Abolition of Vivisection focht die britische Lizenzierung von Tierversuchen an. Die Kommission erklärte den Antrag für unzulässig und stellte fest, dass der regulatorische Rahmen angemessene Verfahrensgarantien bot.
 
 **EU-Richtlinie 2010/63/EU über den Schutz von Tieren, die für wissenschaftliche Zwecke verwendet werden:**
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission." loading="lazy" />
+<figcaption>Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - **Artikel 1 Abs. 1 -- Zielsetzung:** Etabliert "die vollständige Ersetzung von Verfahren an lebenden Tieren für wissenschaftliche und Bildungszwecke, sobald dies wissenschaftlich möglich ist".
 - **Artikel 4 -- Grundsatz der Replacement, Reduction und Refinement (Drei R):** Mitgliedstaaten müssen sicherstellen, dass ein Tierverfahren nicht durchgeführt wird, wenn eine wissenschaftlich zufriedenstellende Nicht-Tier-Methode verfügbar ist.

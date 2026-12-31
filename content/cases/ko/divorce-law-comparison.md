@@ -4,7 +4,8 @@ name: "이혼: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["가족법", "민법", "인적 지위"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Divorce"
 lastUpdated: "2026-03-11"
@@ -88,6 +89,11 @@ lastUpdated: "2026-03-11"
 | 1980 | 대부분의 주가 무과실 옵션 채택 |
 | 1985 | 사우스다코타, 무과실 사유를 채택한 마지막 주 |
 | 2010 | 뉴욕, 무과실이혼을 채택한 마지막 주 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Portrait_of_President_Reagan_1981.jpg/1280px-Official_Portrait_of_President_Reagan_1981.jpg" alt="캘리포니아 주지사 시절 가족법(Family Law Act)에 서명해 캘리포니아를 최초의 무책주의 이혼 주로 만든 로널드 레이건" loading="lazy" />
+<figcaption>캘리포니아 주지사 시절 가족법(Family Law Act)에 서명해 캘리포니아를 최초의 무책주의 이혼 주로 만든 로널드 레이건<span class="credit">Michael Evans, <a href="https://commons.wikimedia.org/wiki/File:Official_Portrait_of_President_Reagan_1981.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 귀책 사유
 
@@ -174,6 +180,11 @@ Rome III 규정은 2012년 6월 21일 발효되어, 강화된 협력에 의한 �
 **Airey v. Ireland (Application No. 6289/73, 1979년 10월 9일):** 재판소는 신청인이 법률구조의 부재로 사법적 별거 절차에 접근하지 못한 사건에서 제6조 위반을 확인하며, 국가가 가사 소송에 대한 효과적 접근을 제공해야 한다고 판시하였다.
 
 **Babiarz v. Poland (Application No. 1955/10, 2017년 1월 10일):** 재판소는 폴란드가 "전적으로 유책인" 배우자에 대해 이혼을 거부한 것에 대해 제8조 또는 제12조 위반이 없다고 판단하며, 국가가 이혼을 규율함에 있어 넓은 재량의 여지를 향유한다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Johnston v. Ireland(1986)에서 협약이 이혼할 권리까지 보장하지는 않는다고 본 유럽인권재판소" loading="lazy" />
+<figcaption>Johnston v. Ireland(1986)에서 협약이 이혼할 권리까지 보장하지는 않는다고 본 유럽인권재판소<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU 기본권
 

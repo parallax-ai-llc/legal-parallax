@@ -4,7 +4,8 @@ name: "教育財政制度：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "教育財政法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/South_High_School%2C_Cleveland%2C_Ohio_-_DPLA_-_21127c66aef47327a5a0d971ba345ee9_%28page_1%29.jpg/1280px-South_High_School%2C_Cleveland%2C_Ohio_-_DPLA_-_21127c66aef47327a5a0d971ba345ee9_%28page_1%29.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:South_High_School,_Cleveland,_Ohio_-_DPLA_-_21127c66aef47327a5a0d971ba345ee9_(page_1).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Education_finance"
 lastUpdated: "2026-03-16"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-16"
 4. 「教育の自主性、専門性および政治的中立性、ならびに大学の自律性は保障される。」
 5. 「国は生涯教育を振興しなければならない。」
 6. 「学校教育および生涯教育を含む教育制度、教育行財政および教員の地位に関する基本的事項は法律で定める。」
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Seoul_Seobu_Office_of_Education.jpg/1280px-Seoul_Seobu_Office_of_Education.jpg" alt="ソウル特別市教育庁の西部教育支援庁。広域自治体の教育庁が地方教育財政交付金を学校に配分する。" loading="lazy" />
+<figcaption>ソウル特別市教育庁の西部教育支援庁。広域自治体の教育庁が地方教育財政交付金を学校に配分する。<span class="credit">95016maphack, <a href="https://commons.wikimedia.org/wiki/File:Seoul_Seobu_Office_of_Education.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### 公的資金の構造
 
@@ -73,6 +79,11 @@ lastUpdated: "2026-03-16"
 ### 憲法的枠組み
 
 米国は最も複雑で論争の多い教育資金の状況を呈しており、連邦憲法上の教育権の不在および州間の格差の大きさが特徴である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="ワシントンD.C.の米国連邦最高裁判所。San Antonio Independent School District v. Rodriguez(1973年)で、教育は連邦憲法上の基本的権利ではないと判断した。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。San Antonio Independent School District v. Rodriguez(1973年)で、教育は連邦憲法上の基本的権利ではないと判断した。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### San Antonio v. Rodriguezと連邦憲法
 
@@ -119,6 +130,11 @@ Marshall判事の反対意見は、教育を基本的権利と宣言すること
 ドイツの教育資金は連邦構造および州の文化的主権（Kulturhoheit）により形成されている：
 
 **基本法第7条(1)：** 「学校制度全体は国家の監督の下に置かれる。」この規定は教育に対する包括的な国家の責任を確立するが、資金メカニズムを特定していない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/2015-02-28_Bonn_Graurheindorfer_Str_157_Vorderansicht.JPG/1280px-2015-02-28_Bonn_Graurheindorfer_Str_157_Vorderansicht.JPG" alt="学校の財政と運営を担う州を調整する常設文部大臣会議(KMK)のボン事務所。" loading="lazy" />
+<figcaption>学校の財政と運営を担う州を調整する常設文部大臣会議(KMK)のボン事務所。<span class="credit">Sir James, <a href="https://commons.wikimedia.org/wiki/File:2015-02-28_Bonn_Graurheindorfer_Str_157_Vorderansicht.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **基本法第104c条（2017年改正）：** 「連邦は、財政力の弱い自治体における自治体の教育インフラへの州および自治体による重要な投資に対し、州に財政的支援を付与することができる。」この改正はBildungsoffensive（教育攻勢）の一環として採択され、連邦の教育資金における権限の大幅な拡大を代表しており、従来連邦の教育への関与を制限していた伝統的なKooperationsverbot（協力禁止）を克服した。
 
@@ -170,6 +186,11 @@ Marshall判事の反対意見は、教育を基本的権利と宣言すること
 ### 教育を受ける権利
 
 **ECHR第1議定書第2条：** 「何人も教育を受ける権利を否定されない。」この規定は、既存の教育施設へのアクセスを否定しない消極的義務を国家に課すが、教育の質およびアクセスに関する限定的な積極的義務をも課すものと解釈されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。第1議定書第2条は教育を受ける権利を保障する。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。第1議定書第2条は教育を受ける権利を保障する。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **ベルギー言語事件（申立番号1474/62、ECtHR 1968年）：** 教育を受ける権利に関する基本的判例であり、第1議定書第2条は国家に特定の種類の教育の設立または補助を求めるものではないが、既存の教育施設へのアクセスの権利を保障することを確立した。裁判所は、特定の言語での教育に対する資金提供義務は存在しないが、既存の教育施設への資金提供の方法は差別的であってはならないと判示した。
 

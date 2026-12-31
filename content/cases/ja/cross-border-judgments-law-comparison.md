@@ -4,7 +4,8 @@ name: "国境を越えた判決：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["国際法", "民事手続法", "抵触法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg"
+imageCredit: "FrDr, <a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Enforcement_of_foreign_judgments"
 lastUpdated: "2026-03-11"
@@ -49,6 +50,11 @@ lastUpdated: "2026-03-11"
 
 大法院の대법원 2015다207747判決（2017年6月29日）は相互保証の要件を明確にし、相互保証は外国法域における承認の一般的条件を参照して評価されるべきであり、同一の手続的仕組みを要求するものではないと判示した。裁判所は柔軟なアプローチを採用し、外国法域の要件が韓国の要件と比較して実質的により負担の重いものではないかどうかを検討した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの韓国大法院庁舎" loading="lazy" />
+<figcaption>大法院は2015ダ207747判決（2017年）で、民事訴訟法第217条の相互保証要件について柔軟な解釈をとった。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### アプローチの概要
 
 | 要件 | 韓国の適用 |
@@ -80,6 +86,11 @@ UFCMJRAは最終的、確定的、かつ執行可能な外国金銭判決の承�
 ### Hilton v. Guyot（1895年）
 
 連邦最高裁判所のHilton v. Guyot, 159 U.S. 113（1895年）判決は、相互保証要件を含む外国判決承認のコモンロー枠組みを確立した。しかし、UFMJRAおよびUFCMJRAを採用した州ではHiltonは大部分において先例としての意義を失い、相互保証要件が排除されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>合衆国最高裁判所はHilton v. Guyot（1895年）で、相互主義要件を含む外国判決承認のコモン・ロー上の枠組みを示した。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 米国判決の外国での承認
 
@@ -115,6 +126,11 @@ ZPO第328条(1)はEU域外の外国判決の承認について5つの要件を�
 
 ドイツの裁判所は一貫して、米国の懲罰的損害賠償判決は補償的損害賠償を超える限度でドイツの公序良俗（ordre public）に反すると判示してきた。連邦通常裁判所（BGH）は1992年6月4日の判決（IX ZR 149/91）においてこの原則を確立し、米国の損害賠償判決の懲罰的部分はZPO第328条(1)(4)に基づき承認できないと判示した。ただし、BGHはそのような判決の補償的部分は承認している。より最近の判決はこの立場にニュアンスを加えており、ドイツ法自体が特定の分野で懲罰的要素を取り入れていることを踏まえ、抑止的機能を果たす損害賠償の一部がドイツ法と両立し得ることを認めている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="カールスルーエの連邦通常裁判所（Bundesgerichtshof）" loading="lazy" />
+<figcaption>連邦通常裁判所（BGH）は1992年6月4日の判決（IX ZR 149/91）で、米国の損害賠償判決のうち懲罰的部分をドイツの公序に反するとして承認しなかった。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### ブリュッセルI改正規則（EU域内の判決）
 
 EU域内では、規則（EU）No 1215/2012（ブリュッセルI改正規則）が判決の承認と執行を根本的に変革した。2015年1月10日に施行された同規則は、他のEU加盟国の判決に対する執行宣言手続（exequatur）を廃止した。一加盟国で下されその国で執行可能な判決は、執行可能宣言を要することなく他の加盟国で執行可能となる（第39条）。承認拒否事由は限定されており、本案の審査を含んではならない（第45-46条）。
@@ -149,6 +165,11 @@ EU域内では、規則（EU）No 1215/2012（ブリュッセルI改正規則）
 ### ECHRの判例法
 
 ECHRはECHR第6条(1)に基づき国境を越えた判決の執行を扱ってきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの裁判所はHornsby v. Greece（1997年）で、第6条1項の裁判を受ける権利には判決の執行が含まれると判示した。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Hornsby対ギリシャ（申立番号18357/91、1997年3月19日判決）：** 裁判所は、第6条(1)に基づく裁判所へのアクセスの権利に判決の執行を受ける権利が含まれると判示した。最終的な国内判決の執行を怠る国は第6条に違反する。
 

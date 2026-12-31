@@ -4,7 +4,8 @@ name: "碳排放监管：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["环境法", "气候政策", "排放交易"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Kraftwerk_Neurath_-_Bestandskraftwerk_03.JPG/1280px-Kraftwerk_Neurath_-_Bestandskraftwerk_03.JPG"
+imageCredit: "Tetris L, <a href=\"https://commons.wikimedia.org/wiki/File:Kraftwerk_Neurath_-_Bestandskraftwerk_03.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carbon_emission_trading"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的碳排放监管通过两部主要法规运作：《碳中和与绿色增长框架法》（탄소중립·녹색성장 기본법，即"碳中和法"），于2021年9月颁布并于2022年3月生效，建立了整体气候政策框架和2050年净零排放目标；以及《温室气体排放权分配及交易法》（온실가스 배출권의 할당 및 거래에 관한 법률），自2015年起管理K-ETS。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/2025.11-555-411ap1_Korea_East-West_Power_Dangjin_Thermal_Power_Plant%40Dangjin%28South_Chungcheong_Prv%29%2CKR_tue11nov2025-1101h_UTC%2B9%28KST%29.jpg/1280px-2025.11-555-411ap1_Korea_East-West_Power_Dangjin_Thermal_Power_Plant%40Dangjin%28South_Chungcheong_Prv%29%2CKR_tue11nov2025-1101h_UTC%2B9%28KST%29.jpg" alt="韩国忠清南道唐津燃煤火力发电厂" loading="lazy" />
+<figcaption>唐津等大型燃煤电厂属于韩国碳排放交易体系（K-ETS）及《碳中和法》2050年净零目标所覆盖的主要设施。<span class="credit">Rik Schuiling / TropCrop-TCS, <a href="https://commons.wikimedia.org/wiki/File:2025.11-555-411ap1_Korea_East-West_Power_Dangjin_Thermal_Power_Plant%40Dangjin(South_Chungcheong_Prv),KR_tue11nov2025-1101h_UTC%2B9(KST).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### K-ETS结构
 
@@ -59,6 +65,11 @@ K-ETS一直面临持续性挑战，包括碳价格偏低（远低于EU ETS水平
 ### Massachusetts v. EPA, 549 U.S. 497 (2007)
 
 最高法院以5比4裁定，包括CO2在内的温室气体属于《清洁空气法》下的"空气污染物"，EPA有权——实际上也有义务——在认定其危害公众健康或福利时对其进行监管。EPA随后于2009年发布了危害认定，为温室气体监管奠定了法律基础。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="黄昏时分的美国最高法院大楼" loading="lazy" />
+<figcaption>美国最高法院在 Massachusetts v. EPA（2007年）案中认定温室气体属于空气污染物，又在 West Virginia v. EPA（2022年）案中限缩了环境保护署对电力行业的监管权。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### West Virginia v. EPA, 597 U.S. 697 (2022)
 
@@ -111,11 +122,21 @@ BEHG收入用于降低电价中的EEG附加费（自2022年7月1日起取消）�
 
 2021年3月24日联邦宪法法院的裁决确立了以下原则：《基本法》（Grundgesetz）第20a条——国家保护自然资源的义务——产生了"跨时代自由保障"（intertemporale Freiheitssicherung）。近期气候行动不足会因需要日后采取更严厉限制而侵犯后代的基本权利。该裁决已在国际上被援引为气候诉讼的里程碑。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="卡尔斯鲁厄的联邦宪法法院大楼" loading="lazy" />
+<figcaption>卡尔斯鲁厄的联邦宪法法院于2021年3月24日裁定，《气候保护法》未能充分保障后代人的自由。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院与欧盟
 
 ### 欧盟排放交易体系（EU ETS）
 
 依据第2003/87/EC号指令设立的EU ETS是世界上首个也是最大的国际排放交易体系：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Wind_turbines_and_lignite_power_plants_Germany_2019-09-10.jpg/1280px-Wind_turbines_and_lignite_power_plants_Germany_2019-09-10.jpg" alt="德国西部褐煤电厂前的风力发电机" loading="lazy" />
+<figcaption>根据第2003/87/EC号指令，莱茵兰地区的这些褐煤电厂每排放一吨二氧化碳都必须上缴相应的欧盟碳排放配额。<span class="credit">GeroO / erftstadtwiki.de, <a href="https://commons.wikimedia.org/wiki/File:Wind_turbines_and_lignite_power_plants_Germany_2019-09-10.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第四阶段（2021-2030年）：**在"Fit for 55"改革一揽子方案之后，EU ETS总量上限以每年4.3%的线性减排因子递减（从2.2%提高），目标是到2030年覆盖排放量比2005年减少62%。CBAM覆盖行业的免费分配正在逐步取消。
 
@@ -141,6 +162,11 @@ BEHG收入用于降低电价中的EEG附加费（自2022年7月1日起取消）�
 ### 欧洲人权法院气候诉讼
 
 **KlimaSeniorinnen v. Switzerland案（Application No. 53600/20, 大审判庭, 2024年）：**在2024年4月9日的里程碑式裁决中，欧洲人权法院大审判庭认定瑞士未能采取充分措施应对气候变化，违反了第8条（私人和家庭生活权）。法院确立了各国根据第8条承担积极义务，须采取和实施能够减缓气候变化现有的和潜在不可逆的未来影响的法规和措施。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡的大审判庭于2024年4月9日在 KlimaSeniorinnen v. Switzerland 案中认定，气候行动不足违反了第8条。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

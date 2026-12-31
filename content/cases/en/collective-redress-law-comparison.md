@@ -4,7 +4,8 @@ name: "Collective Redress and Group Litigation: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Civil Procedure"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/38/Volkswagen_-_Dieselgate_Doppelganger_image.jpg"
+imageCredit: "Filip Frid, <a href=\"https://commons.wikimedia.org/wiki/File:Volkswagen_-_Dieselgate_Doppelganger_image.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Collective_redress"
 lastUpdated: "2026-03-16"
@@ -87,6 +88,11 @@ CAFA expanded federal jurisdiction over class actions by establishing: minimal d
 
 **Wal-Mart Stores, Inc. v. Dukes, 564 U.S. 338 (2011):** The Court heightened the commonality standard, requiring that class claims "depend upon a common contention" capable of classwide resolution. The Court decertified a class of 1.5 million female Wal-Mart employees alleging sex discrimination, finding that discretionary employment decisions across thousands of stores did not present sufficient common questions.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="United States Supreme Court building at dusk" loading="lazy" />
+<figcaption>In Wal-Mart Stores, Inc. v. Dukes (2011) the U.S. Supreme Court tightened the Rule 23 commonality requirement and decertified a class of 1.5 million employees.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Epic Systems Corp. v. Lewis, 584 U.S. 497 (2018):** The Court held that arbitration agreements requiring individual proceedings are enforceable under the Federal Arbitration Act, even when they effectively prevent class action participation. This decision has substantially reduced class action availability in employment and consumer contexts.
 
 **TransUnion LLC v. Ramirez, 594 U.S. 413 (2021):** Only class members who suffered concrete harm have Article III standing. The Court reduced a certified class from 8,185 to 1,853 members, reinforcing the requirement for individualized injury analysis even within certified classes.
@@ -111,6 +117,11 @@ Germany has traditionally rejected American-style class actions, viewing them as
 
 The Kapitalanleger-Musterverfahrensgesetz (KapMuG), enacted in 2005, provides a model case procedure specifically for capital markets disputes. When at least ten individual plaintiffs file claims raising the same factual or legal issues, the court may select a model case (Musterverfahren) for initial determination of common questions.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Deutsche_Telekom_Zentrale_Bonn.jpg/1280px-Deutsche_Telekom_Zentrale_Bonn.jpg" alt="Entrance to the Deutsche Telekom headquarters in Bonn" loading="lazy" />
+<figcaption>The KapMuG model case procedure was created for the Deutsche Telekom investor litigation, in which some 17,000 claims were consolidated between 2005 and 2024.<span class="credit">Kalligraf, <a href="https://commons.wikimedia.org/wiki/File:Deutsche_Telekom_Zentrale_Bonn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Procedure:** A model claimant (Musterklager) is selected from among the plaintiffs. The model case decision on common questions binds all pending individual cases (Aussetzungsbeschlüsse). After the model case decision, individual cases resume for determination of individual issues (causation, damages).
 
 **Deutsche Telekom Model Case (2005-2024):** Approximately 17,000 individual investor claims were consolidated under KapMuG. After nearly two decades of litigation through multiple court levels, the case illustrated both the advantages (efficient resolution of common questions) and disadvantages (extreme duration) of the model case approach.
@@ -118,6 +129,11 @@ The Kapitalanleger-Musterverfahrensgesetz (KapMuG), enacted in 2005, provides a 
 ### Model Declaratory Action (Musterfeststellungsklage)
 
 **ZPO Sections 606-614:** Effective November 1, 2018, the Musterfeststellungsklage permits qualified consumer organizations (qualifizierte Einrichtungen listed in the UKlaG register) to seek a declaratory judgment on common factual and legal questions affecting at least 50 consumers who register in a publicly accessible claims register (Klageregister) maintained by the Bundesamt für Justiz (Federal Office of Justice).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Geb%C3%A4ude_Oberlandesgericht_Braunschweig.jpg/1280px-Geb%C3%A4ude_Oberlandesgericht_Braunschweig.jpg" alt="Higher Regional Court building in Braunschweig" loading="lazy" />
+<figcaption>The first Musterfeststellungsklage, brought by the vzbv against Volkswagen AG in 2018, was heard by the Oberlandesgericht Braunschweig and settled in 2020 for about EUR 830 million.<span class="credit">UB.Esser, <a href="https://commons.wikimedia.org/wiki/File:Geb%C3%A4ude_Oberlandesgericht_Braunschweig.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Key Features:**
 - **Organizational Standing:** Only qualified consumer organizations may bring the action; individual consumers register as affected parties.
@@ -145,6 +161,11 @@ Germany's loser-pays cost system (Kostentragungspflicht) and prohibition of cont
 ### EU Directive 2020/1828 on Representative Actions
 
 Adopted on November 25, 2020, with a transposition deadline of June 25, 2023 (applicable from June 25, 2023), the Directive represents the EU's most comprehensive effort to establish a minimum standard for collective redress across all member states.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Plenary chamber of the European Parliament in Strasbourg" loading="lazy" />
+<figcaption>The European Parliament and Council adopted the Representative Actions Directive on November 25, 2020, applicable from June 25, 2023.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Scope (Article 2):** The Directive covers representative actions for the protection of the collective interests of consumers in areas including consumer protection, data protection (GDPR), financial services, travel and tourism, energy, telecommunications, environment, health, and passenger rights. The scope is defined by reference to a list of EU instruments in Annex I, which may be updated by the Commission.
 

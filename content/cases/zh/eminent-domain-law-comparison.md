@@ -4,7 +4,8 @@ name: "征收权：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["物权法", "宪法", "行政法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eminent_domain"
 lastUpdated: "2026-03-11"
@@ -117,6 +118,11 @@ Kelo案引发了前所未有的立法回应：
 
 联邦宪法法院的标志性Nassauskiesung（砾石开采）判决确立了内容和限制界定（依第14条第1款至第2款不需要补偿）与征收（依第14条第3款需要补偿）之间的基本区分。法院认定，判断一项措施是否构成征收必须在立法层面作出，而非逐案判断——否定了此前的逐案方法（Einzelaktstheorie），转而采用类型化方法（Schwellentheorie）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 补偿标准
 
 基本法第14条第3款要求"适当补偿"（angemessene Entschädigung）而非"完全补偿"或"公正补偿"。联邦宪法法院认定，适当补偿必须反映征收中公共利益与所有者保留财产利益之间的公正权衡（gerechte Abwägung）。虽然补偿通常以市场价值为基础，但公正权衡原则允许根据具体情况在两个方向上偏离。
@@ -134,6 +140,11 @@ Kelo案引发了前所未有的立法回应：
 ### 欧洲人权公约《第一议定书》第1条
 
 《欧洲人权公约第一议定书》第1条为财产权保护提供了超国家框架：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权大楼。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 "每个自然人或法人有权和平享有其财产。除非为公共利益并依据法律规定和国际法一般原则所规定的条件，不得剥夺任何人的财产。但上述规定不得以任何方式损害国家根据其认为符合公共利益所必要的法律来执行控制财产使用或确保缴纳税款或其他捐税或罚款的权利。"
 

@@ -4,7 +4,8 @@ name: "体罚：跨法域比较"
 date: "2025-02-25"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "比较法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG"
+imageCredit: "Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporal_punishment"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-11"
 ### 重要案例
 
 **宪法法院关于学校体罚的裁定（2006年）：** 韩国宪法法院在一名教师打学生的背景下审查了学校体罚的合宪性。虽然法院承认存在滥用的可能性，但未宣布所有学校体罚违宪，而是强调需要明确的指导方针和比例原则。该裁定先于2011年的立法禁令。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="位于首尔的韩国宪法法院大楼" loading="lazy" />
+<figcaption>2006年，韩国宪法法院并未宣布学校体罚一概违宪，而是强调需要明确的界限。<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **首尔家庭法院对第915条的解释（2019年）：** 在2021年删除第915条之前，首尔家庭法院日益缩小了允许的"纪律措施"范围，认定任何旨在造成疼痛的身体接触超出了合法管教的界限。这一判例路线有助于推动立法废除。
 
@@ -97,6 +103,11 @@ lastUpdated: "2026-03-11"
 
 **Ingraham v. Wright, 430 U.S. 651 (1977)：** 詹姆斯·英格拉汉姆，一名14岁的佛罗里达州戴德县学生，遭受了如此严重的体罚以致需要就医并缺课数天。最高法院以5比4的裁定认为第八修正案不适用于学校体罚，该裁定仍是控制性的联邦先例，但受到美国儿科学会、美国医学会和众多国际人权机构的批评。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>美国最高法院在Ingraham v. Wright案（1977年）中以5比4裁定，第八修正案不适用于公立学校的体罚。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Jackson v. Bishop, 404 F.2d 571 (8th Cir. 1968)：** 第八巡回上诉法院在法官（后来的大法官）哈里·布莱克门撰写的意见中，认定监狱中的体罚违反了第八修正案。虽然该案适用于刑罚背景而非学校，但它确立了区分机构纪律和父母管教的重要先例。
 
 **Gonzalez v. Mailliard (N.D. Cal. 1971)：** 联邦地区法院以违宪的模糊性推翻了加利福尼亚州的体罚法律，尽管该案因程序原因被撤销，未构成约束性先例。
@@ -108,6 +119,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国通过《反抚养暴力法》（Gesetz zur Aechtung von Gewalt in der Erziehung）颁布了世界上最全面的体罚禁令之一，该法于2000年11月8日生效。关键条款为：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="联邦议院所在的柏林国会大厦" loading="lazy" />
+<figcaption>联邦议院通过的《禁止教养中暴力法》于2000年11月8日生效，在《民法典》第1631条第2款中确立了儿童获得无暴力教养的权利。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **《民法典》（BGB）第1631(2)条：**
 
@@ -168,6 +184,11 @@ lastUpdated: "2026-03-11"
 ### 重要判例
 
 **Tyrer v. United Kingdom (1978)，申请号5856/72：** 欧洲人权法院下体罚的基础性案例。15岁的安东尼·泰勒被曼岛少年法院判处三下桦木条鞭打。法院以6票对1票认定鞭打构成违反第3条的"有辱人格的惩罚"，即使是在私下由警官而非在公开场合执行的。法院著名宣言"公约是一份活的文书，必须根据当今条件加以解释"。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>欧洲人权法院在Tyrer v. United Kingdom案（1978年）中认定，对未成年人判处的桦条鞭刑构成违反公约第3条的有辱人格的刑罚。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Campbell and Cosans v. United Kingdom (1982)，申请号7511/76和7743/76：** 两位苏格兰母亲对公立学校中使用体罚（"tawse"——皮带）提出质疑。法院认定违反了第一议定书第2条，认为母亲们对体罚的哲学反对必须得到尊重。然而，由于两个孩子实际上均未被打过，法院未认定违反第3条。
 

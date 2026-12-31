@@ -4,7 +4,8 @@ name: "军民关系：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "安全法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Chinese_honor_guard_in_column_070322-F-0193C-014.JPEG/1280px-Chinese_honor_guard_in_column_070322-F-0193C-014.JPEG"
+imageCredit: "Staff Sgt. D. Myles Cullen (USAF), <a href=\"https://commons.wikimedia.org/wiki/File:Chinese_honor_guard_in_column_070322-F-0193C-014.JPEG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Civil%E2%80%93military_relations"
 lastUpdated: "2026-03-17"
@@ -107,6 +108,11 @@ PLA在国内安全中的角色相对于中国人民武装警察部队（PAP，�
 
 巴西的军政府（1964-1985年）的特征是制度化军事统治——决策由军队高层集体作出而非由单一强人作出，权力通过五位军事总统之间的受控继承传递。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Deposi%C3%A7%C3%A3o_do_Governo_Jo%C3%A3o_Goulart_%E2%80%93_Golpe_de_1964_10.tif/lossy-page1-1280px-Deposi%C3%A7%C3%A3o_do_Governo_Jo%C3%A3o_Goulart_%E2%80%93_Golpe_de_1964_10.tif.jpg" alt="1964年推翻若昂·古拉特总统的政变期间部署在街头的军队" loading="lazy" />
+<figcaption>1964年推翻若昂·古拉特总统的政变期间部署在街头的军队<span class="credit">Milton, <a href="https://commons.wikimedia.org/wiki/File:Deposi%C3%A7%C3%A3o_do_Governo_Jo%C3%A3o_Goulart_%E2%80%93_Golpe_de_1964_10.tif">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **第142条与"调节权力"之争：** 1988年宪法第142条规定："武装力量，由海军、陆军和空军组成，是永久和常规的国家机构，以等级和纪律为基础组织，在共和国总统的最高权威下，旨在保卫祖国、保障宪法权力机关（garantia dos poderes constitucionais），并在上述任一权力机关的主动发起下维护法律和秩序。""保障宪法权力机关"这一措辞被部分军方和保守派人士解读为宪法授权军队在宪法危机中进行干预——这是帝国时代"调节权力"（poder moderador）的现代版本。联邦最高法院在ADPF 519（2020年）中处理了这一解释，裁定第142条不授权"调节性"军事干预，武装力量服从文官宪法权威。
 
 **国家真相委员会（Comissao Nacional da Verdade，CNV，2012-2014年）：** 根据2011年第12.528号法律设立，CNV调查了1946-1988年期间的人权侵犯，重点关注军事独裁时期（1964-1985年）。CNV记录了434起杀害和失踪事件，确认了377名加害者，并建议废除1979年《特赦法》（Lei de Anistia，第6.683/1979号法律）。然而，联邦最高法院此前在ADPF 153（2010年）中已维持了《特赦法》的效力，该裁决与美洲人权法院在*Gomes Lund v. Brazil*（2010年）中的裁决相矛盾——后者认定巴西的《特赦法》违反了《美洲人权公约》。
@@ -148,6 +154,11 @@ PLA在国内安全中的角色相对于中国人民武装警察部队（PAP，�
 菲律宾军队自马科斯时代以来多次干预政治，但未通过成功的政变：
 
 **马科斯戒严（1972-1981/1986年）：** 马科斯总统于1972年9月21日通过第1081号公告宣布戒严，援引共产主义和穆斯林分裂主义威胁。最高法院在*Aquino v. Enrile*（G.R. No. L-35546，1972年）中最初拒绝审查戒严宣言。戒严于1981年名义上解除，但威权统治通过1973年宪法第六号修正案继续——该修正案授予总统立法权。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Spirit_of_EDSA_Monument%2C_Makati_City%2C_Jul_2024.jpg/1280px-The_Spirit_of_EDSA_Monument%2C_Makati_City%2C_Jul_2024.jpg" alt="纪念1986年人民力量革命的EDSA精神纪念碑" loading="lazy" />
+<figcaption>纪念1986年人民力量革命的EDSA精神纪念碑<span class="credit">Ralff Nestor Nacor, <a href="https://commons.wikimedia.org/wiki/File:The_Spirit_of_EDSA_Monument,_Makati_City,_Jul_2024.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **1986年后的未遂政变：** 军队至少对阿基诺和拉莫斯政府（1986-1998年）发动了九次未遂政变，最严重的是1989年12月由武装力量改革运动（RAM）派系发动的政变，需要美国空中支援才得以平息。2003年奥克伍德兵变（由海军上尉安东尼奥·特里利亚内斯领导）和2007年马尼拉半岛事件进一步展示了军队的政治倾向。
 

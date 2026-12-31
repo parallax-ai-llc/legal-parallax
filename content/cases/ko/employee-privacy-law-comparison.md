@@ -4,7 +4,8 @@ name: "근로자 프라이버시: 관할권별 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["노동법", "개인정보 보호", "프라이버시법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg"
+imageCredit: "Gzen92, <a href=\"https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Employee_monitoring"
 lastUpdated: "2026-03-11"
@@ -122,6 +123,11 @@ BetrVG 제87조 제1항 제6호는 사업장위원회에 근로자의 행동 또
 
 **비밀 영상 감시:** 연방노동법원은 근로자에 대한 비밀 영상 감시는 매우 엄격한 조건에서만 허용된다고 판시하였다: 형사 범죄에 대한 구체적 혐의, 덜 침해적인 조사 수단이 없을 것, 시간 및 공간적으로 제한된 감시, 혐의 범죄에 비례할 것(BAG 2 AZR 153/11, 2012). 비례성을 갖추지 못한 비밀 감시를 통해 획득한 증거는 해고 절차에서 허용되지 않는다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/26/Bundesarbeitsgericht.jpg" alt="에어푸르트의 독일 연방노동법원." loading="lazy" />
+<figcaption>에어푸르트의 독일 연방노동법원.<span class="credit">TomKidd, <a href="https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **업무 이메일의 개인적 사용:** 사용자가 업무 이메일의 개인적 사용을 허용하는 경우, 사용자는 전기통신법(Telekommunikationsgesetz)에 따른 통신 서비스 제공자로 취급되어 일반적으로 개인 이메일에 대한 접근이 금지된다. 따라서 다수의 사용자는 개인적 사용을 금지하거나 모니터링 조건을 명시하는 사업장합의를 통해 이를 규율한다.
 
 ### 근로자정보보호법(Beschaftigtendatenschutzgesetz) 제안
@@ -134,6 +140,11 @@ BetrVG 제87조 제1항 제6호는 사업장위원회에 근로자의 행동 또
 
 **제88조 -- 고용 맥락에서의 처리:** 회원국은 채용, 성과 모니터링, 직장에서의 건강 및 안전, 고용 종료 등을 포함하여 근로자의 개인정보 처리에 대해 더 구체적인 규칙을 제공할 수 있다. 이러한 규칙은 정보주체의 인간 존엄, 정당한 이익 및 기본권을 보호하기 위한 적절하고 구체적인 조치를 포함해야 한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩." loading="lazy" />
+<figcaption>브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **제9조 -- 특별 범주 데이터:** 생체 데이터, 건강 데이터 및 기타 특별 범주의 처리는 명시적 동의 또는 제9조 제2항의 제한적 예외(제9조 제2항 (b)에 따른 고용법상 의무 포함) 중 하나를 필요로 한다.
 
 **제22조 -- 자동화된 개인 의사결정:** 근로자는 법적 효과를 발생시키거나 이와 유사하게 중대한 영향을 미치는 자동화된 처리에만 기반한 결정의 대상이 되지 않을 권리를 가진다. 이 규정은 알고리즘 기반 성과 평가, 자동화된 일정 관리, AI 기반 채용/해고 결정에 적용된다.
@@ -141,6 +152,11 @@ BetrVG 제87조 제1항 제6호는 사업장위원회에 근로자의 행동 또
 ### ECHR 제8조 -- 직장 내 프라이버시
 
 **Barbulescu v. Romania (사건번호 61496/08, 대재판부 2017년 9월 5일 판결):** 대재판부는 근로자 통신에 대한 사용자 모니터링을 평가하기 위한 상세한 비례성 체계를 확립하였으며, 다음을 고려한다: 근로자에게 모니터링이 통지되었는지 여부, 모니터링의 범위와 프라이버시 침해 정도, 사용자에게 정당한 사유가 있었는지, 덜 침해적인 방법이 가능했는지, 근로자에 대한 결과, 적절한 절차적 보호장치가 존재했는지. 이러한 요소들을 고려하지 않은 것은 제8조 위반을 구성하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 대법정." loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 대법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Antovic and Mirkovic v. Montenegro (사건번호 70838/13, 2017년 11월 28일 판결):** 법원은 대학 강의실에 대한 영상 감시가 제8조에 따른 청구인의 사생활에 대한 간섭을 구성한다고 판시하였다. 이 판결은 "사생활"의 개념이 직업적 활동으로 확장되며, 직장에서의 근로자 감시가 제8조의 범위에 해당한다고 확립하였다.
 

@@ -4,7 +4,8 @@ name: "Schulpflicht: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Bildungsrecht", "Verfassungsrecht", "Kinderrechte"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Taylor_One-Room_Schoolhouse%2C_Kankakee%2C_IL.jpg/1280px-Taylor_One-Room_Schoolhouse%2C_Kankakee%2C_IL.jpg"
+imageCredit: "Nick Number, <a href=\"https://commons.wikimedia.org/wiki/File:Taylor_One-Room_Schoolhouse,_Kankakee,_IL.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Compulsory_education"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ Die Mittelschulbildung wurde 2004 landesweit zur Pflicht, nach schrittweiser Aus
 
 Das südkoreanische Schulpflichtsystem ist eine der dramatischsten Bildungserfolgsgeschichten der modernen Geschichte:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Seoul_Eunjin_elementary_school_2.jpg/1280px-Seoul_Eunjin_elementary_school_2.jpg" alt="Neubau der Eunjin-Grundschule in Seoul" loading="lazy" />
+<figcaption>In Südkorea ist der Grundschulbesuch seit der Verfassung von 1948 Pflicht; die Schulpflicht wurde später auf die Mittelschule ausgedehnt.<span class="credit">Wikiwater2020, <a href="https://commons.wikimedia.org/wiki/File:Seoul_Eunjin_elementary_school_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 | Jahr | Meilenstein |
 |------|-------------|
 | 1948 | Verfassung begründet Recht auf Bildung; 6-jährige Grundschulpflicht |
@@ -91,6 +97,11 @@ Die Vereinigten Staaten verfügen über kein bundesrechtliches Schulpflichtgeset
 ### Rechtsprechung des Supreme Court
 
 **Pierce v. Society of Sisters, 268 U.S. 510 (1925):** Der Supreme Court hob ein Gesetz aus Oregon auf, das alle Kinder zum Besuch öffentlicher Schulen verpflichtete, und stellte fest, dass Eltern unter dem Vierzehnten Verfassungszusatz ein Freiheitsrecht auf die Leitung der Erziehung ihrer Kinder haben. Die Entscheidung begründete, dass Staaten Bildung verlangen, aber nicht vorschreiben können, dass diese in öffentlichen Schulen stattfindet.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Gebäude des US Supreme Court in Washington, D.C." loading="lazy" />
+<figcaption>Mit Pierce v. Society of Sisters (1925) und Wisconsin v. Yoder (1972) zog der US Supreme Court den Schulpflichtgesetzen der Bundesstaaten verfassungsrechtliche Grenzen.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Wisconsin v. Yoder, 406 U.S. 205 (1972):** Das Gericht entschied, dass die Free Exercise Clause Wisconsin verpflichtete, amische Familien von der Schulpflicht über die achte Klasse hinaus (ungefähr ab dem 14. Lebensjahr) auszunehmen. Das Gericht befand, dass die zusätzlichen ein bis zwei Jahre formaler Schulbildung kein zwingendes staatliches Interesse begründen, das die jahrhundertealte religiöse Praxis der amischen Gemeinschaft überwiegen würde.
 
@@ -134,6 +145,11 @@ Deutschland hat unter den verglichenen Jurisdiktionen das strengste Schulbesuchs
 
 Deutschland ist eines der sehr wenigen europäischen Länder (neben Schweden), das Hausunterricht faktisch verbietet. Das Verbot wird mit mehreren Gründen gerechtfertigt:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Tharandt_Grundschule_22.jpg/1280px-Tharandt_Grundschule_22.jpg" alt="Grundschulgebäude in Tharandt, Sachsen" loading="lazy" />
+<figcaption>Das deutsche Recht verlangt den Besuch einer anerkannten Schule (Schulbesuchspflicht); Hausunterricht ist damit faktisch verboten.<span class="credit">J.-H. Janßen, <a href="https://commons.wikimedia.org/wiki/File:Tharandt_Grundschule_22.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 1. **Soziale Integration:** Der Staat hat ein legitimes Interesse daran sicherzustellen, dass Kinder lernen, mit Personen aus unterschiedlichen Hintergründen zu interagieren und soziale Kompetenz entwickeln
 2. **Demokratische Bürgerbildung:** Schulen erfüllen eine Funktion bei der Vorbereitung von Kindern auf die Teilnahme an der demokratischen Gesellschaft
 3. **Vermeidung von Parallelgesellschaften:** Die Anwesenheitspflicht verhindert die Bildung isolierter religiöser oder ideologischer Gemeinschaften, die den sozialen Zusammenhalt untergraben könnten
@@ -167,6 +183,11 @@ Die Familie Romeike, evangelikale Christen aus Baden-Württemberg, die ihre Kind
 ### EMRK -- Recht auf Bildung
 
 **Protokoll Nr. 1, Artikel 2:** "Das Recht auf Bildung darf niemandem verwehrt werden. Der Staat hat bei der Ausübung der von ihm auf dem Gebiete der Erziehung und des Unterrichts übernommenen Aufgaben das Recht der Eltern zu achten, die Erziehung und den Unterricht entsprechend ihren eigenen religiösen und weltanschaulichen Überzeugungen sicherzustellen."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Gebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>In Konrad v. Germany (2006) und Wunderlich v. Germany (2019) sah der Straßburger Gerichtshof die deutsche Schulbesuchspflicht als konventionskonform an.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Konrad gegen Deutschland (Beschwerde Nr. 35504/03, Unzulässigkeitsentscheidung vom 11. September 2006):** Das Gericht erklärte die Beschwerde deutscher Eltern, die ihre Kinder zu Hause unterrichten wollten, für unzulässig und stellte fest, dass Deutschlands Schulbesuchspflicht weder Art. 2 des Protokolls Nr. 1 noch Art. 8 EMRK verletzt. Das Gericht akzeptierte das Argument Deutschlands, dass die Schulbesuchspflicht dem legitimen Ziel der sozialen Integration und der Vermeidung von Parallelgesellschaften dient.
 

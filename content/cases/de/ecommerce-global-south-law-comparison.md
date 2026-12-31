@@ -4,7 +4,8 @@ name: "E-Commerce-Regulierung: Rechtsvergleich des Globalen Südens"
 date: "2026-03-17"
 nationality: "Globaler Süden"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Recht des digitalen Handels"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Alibaba_Center_in_Binjiang_Hangzhou2021.jpg/1280px-Alibaba_Center_in_Binjiang_Hangzhou2021.jpg"
+imageCredit: "Charlie fong, <a href=\"https://commons.wikimedia.org/wiki/File:Alibaba_Center_in_Binjiang_Hangzhou2021.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/E-commerce"
 lastUpdated: "2026-03-17"
@@ -68,6 +69,11 @@ Indiens E-Commerce-Regulierung ist bemerkenswert für ihre ausdrückliche Nutzun
 - **Amazon/Future Group Streit (2020-2022):** Amazons Investition in Future Coupons (Holdinggesellschaft von Future Retail) und das anschließende Schiedsverfahren am Singapore International Arbitration Centre (SIAC), um den Verkauf der Future Group an Reliance zu blockieren, mit komplexen Fragen zur FDI-Compliance und Plattform-Einzelhändler-Beziehungen. Der Supreme Court bestätigte in Amazon.com NV Investment Holdings LLC v. Future Retail Limited (2021) die Vollstreckbarkeit der Notfall-Schiedsanordnung des SIAC.
 - **CCI v. Google (Android) (2022):** Die CCI bestrafte Google mit 1.337,76 Crore INR für wettbewerbswidrige Praktiken im Zusammenhang mit Android OS, einschließlich der obligatorischen Vorinstallation von Google-Apps. Obwohl nicht ausschließlich ein E-Commerce-Fall, beeinflusst die Entscheidung die Dominanz des Google Play Store in der App-Verteilung und im In-App-Handel.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Flipkart_minutes%2C_Banashakari_3rd_stage%2C_Bengaluru_%282026%29.jpg/1280px-Flipkart_minutes%2C_Banashakari_3rd_stage%2C_Bengaluru_%282026%29.jpg" alt="Ein Quick-Commerce-Standort von Flipkart Minutes in Bengaluru, Indien." loading="lazy" />
+<figcaption>Ein Quick-Commerce-Standort von Flipkart Minutes in Bengaluru, Indien.<span class="credit">Gpkp, <a href="https://commons.wikimedia.org/wiki/File:Flipkart_minutes,_Banashakari_3rd_stage,_Bengaluru_(2026).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Afrika (Nigeria und Südafrika)
 
 ### Nigeria
@@ -79,6 +85,11 @@ Indiens E-Commerce-Regulierung ist bemerkenswert für ihre ausdrückliche Nutzun
 - **Nigeria Startup Act 2022:** Bietet einen Regulierungsrahmen für Technologie-Startups einschließlich E-Commerce-Unternehmen und etabliert das Startup Support and Engagement Portal, den Startup Investment Seed Fund und Bestimmungen für regulatorische Sandboxes.
 - **Significant Economic Presence (SEP) Order (2020, Finance Act 2019 §4):** Führt eine 6%-Steuer auf Einkommen ein, das von gebietsfremden Unternehmen mit "bedeutender wirtschaftlicher Präsenz" in Nigeria über digitale Plattformen erzielt wird, einschließlich Streaming, Downloads, Datensammlung und Vermittlung. Die SEP-Schwelle wird auf 25 Mio. NGN Jahresumsatz aus Nigeria festgelegt.
 - **E-Commerce-Markt:** Jumia Technologies (das erste afrikanische Tech-Unternehmen, das 2019 an der NYSE notiert wurde) und Konga sind die führenden Plattformen. Nigerias E-Commerce-Markt wurde 2024 auf etwa 8 Mrd. USD geschätzt, mit erheblichem Wachstum, das durch Logistikinfrastruktur, Einschränkungen des Zahlungssystems und Vertrauensdefizite eingeschränkt wird.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Jumia_Egypt_HQ.jpg/1280px-Jumia_Egypt_HQ.jpg" alt="Die ägyptische Zentrale der panafrikanischen E-Commerce-Plattform Jumia." loading="lazy" />
+<figcaption>Die ägyptische Zentrale der panafrikanischen E-Commerce-Plattform Jumia.<span class="credit">Mohamed Ouda, <a href="https://commons.wikimedia.org/wiki/File:Jumia_Egypt_HQ.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Südafrika
 
@@ -111,6 +122,11 @@ Die lateinamerikanische E-Commerce-Regulierung ist durch starke Verbraucherschut
 - **Brasilien -- STF WhatsApp-Sperrfälle (2015-2016):** Das Oberste Bundesgericht befasste sich mit mehreren Fällen gerichtlicher Anordnungen zur landesweiten Sperrung von WhatsApp (mit Auswirkungen auf 100+ Millionen Nutzer) und entschied, dass die Verhältnismäßigkeit die Befugnis einzelner Richter zur Verhängung von Internet-Blockaden beschränkt, mit Auswirkungen auf die Durchsetzung von E-Commerce-Plattformen.
 - **Mexiko -- PROFECO v. Uber (2023):** PROFECO untersuchte Ubers Preispraktiken und Stornierungsrichtlinien und verhängte Geldstrafen für Verstöße gegen Verbraucherschutzbestimmungen im LFPC im Zusammenhang mit transparenter Preisgestaltung und Beschwerdebearbeitung.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Mercadolibre_edificio_saavedra.jpg/1280px-Mercadolibre_edificio_saavedra.jpg" alt="Büros von Mercado Libre im Stadtteil Saavedra in Buenos Aires." loading="lazy" />
+<figcaption>Büros von Mercado Libre im Stadtteil Saavedra in Buenos Aires.<span class="credit">Fernando Martello, <a href="https://commons.wikimedia.org/wiki/File:Mercadolibre_edificio_saavedra.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Südostasien (Indonesien und Philippinen)
 
 ### Rechtlicher Rahmen
@@ -137,6 +153,11 @@ Die lateinamerikanische E-Commerce-Regulierung ist durch starke Verbraucherschut
 - **Shopee-Dominanz:** Shopee (Sea Group, Singapur) dominiert den E-Commerce sowohl in Indonesien als auch auf den Philippinen mit einem Marktanteil von etwa 40% in beiden Ländern. Die regulatorische Aufmerksamkeit konzentrierte sich auf Shopees Preispraktiken, Verkäuferzuschüsse und Datenhandhabung.
 - **Philippinen -- Digitalwirtschaft:** Der E-Commerce auf den Philippinen erreichte 2024 etwa 1,1 Billionen PHP (19 Mrd. USD), was etwa 8% des BIP entspricht. Es wird erwartet, dass der Internet Transactions Act die Formalisierung von Online-Händlern beschleunigt, von denen viele derzeit über soziale Medien (Facebook Marketplace, Instagram) ohne DTI-Registrierung tätig sind.
 - **Indonesien -- E-Commerce-Markt:** Indonesiens E-Commerce-GMV überstieg 2024 62 Mrd. USD, das größte in Südostasien. Die Tokopedia-TikTok Shop-Kombination, Shopee, Bukalapak und Blibli konkurrieren um Marktanteile, wobei sich die regulatorische Aufmerksamkeit auf den Verkäuferschutz, die Steuerkonformität und die Auswirkungen grenzüberschreitender Niedrigwertgüter auf inländische Hersteller konzentriert.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Shopee_Xpress_Delivery_04.jpg/1280px-Shopee_Xpress_Delivery_04.jpg" alt="Ein Lieferfahrzeug von Shopee Xpress in Südostasien." loading="lazy" />
+<figcaption>Ein Lieferfahrzeug von Shopee Xpress in Südostasien.<span class="credit">FBenjr123, <a href="https://commons.wikimedia.org/wiki/File:Shopee_Xpress_Delivery_04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

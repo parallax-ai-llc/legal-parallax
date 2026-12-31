@@ -4,7 +4,8 @@ name: "Entkriminalisierung von Drogen: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafrecht", "Gesundheitsrecht", "Drogenpolitik"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/EMCDDA_building_in_Lisbon_%281%29.JPG/1280px-EMCDDA_building_in_Lisbon_%281%29.JPG"
+imageCredit: "Carcharoth (Commons), <a href=\"https://commons.wikimedia.org/wiki/File:EMCDDA_building_in_Lisbon_(1).JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Decriminalization"
 lastUpdated: "2026-03-11"
@@ -72,6 +73,11 @@ Die Vereinigten Staaten weisen den intern widersprüchlichsten Drogenpolitikrahm
 
 Die rechtliche Landschaft für Schadensminderung hat sich erheblich erweitert. Bis 2025 haben 42 Bundesstaaten Naloxon-Zugangsgesetze erlassen, die Hindernisse für die Verteilung und Verabreichung des Opioid-Überdosierungs-Reversionsmedikaments beseitigen. Spritzentauschprogramme sind in 43 Bundesstaaten tätig. Überwachte Konsumstellen (SCS) bleiben rechtlich umstritten: New York City eröffnete im November 2021 die erste sanktionierte SCS in den Vereinigten Staaten (OnPoint NYC), die unter einer Vereinbarung über staatsanwaltliche Nichtdurchsetzung anstelle einer ausdrücklichen gesetzlichen Ermächtigung betrieben wird.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ec/Naloxone_kit.jpg" alt="Ein Naloxon-Notfallset zur Behandlung von Opioid-Überdosierungen" loading="lazy" />
+<figcaption>Ein Naloxon-Notfallset zur Behandlung von Opioid-Überdosierungen<span class="credit">MohammedLombardia, <a href="https://commons.wikimedia.org/wiki/File:Naloxone_kit.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Deutschland
 
 ### Rechtsrahmen
@@ -102,6 +108,11 @@ Die deutsche Drogenpolitik hat sich von einer streng prohibitiven Haltung nach d
 
 Deutschland betreibt etwa 30 Drogenkonsumräume in Städten wie Frankfurt, Hamburg, Berlin und Düsseldorf, die nach § 10a BtMG (durch Änderung im Jahr 2000 eingeführt) genehmigt sind. Diese Einrichtungen bieten überwachte Räume für Drogenkonsum, sterile Ausrüstung, Überdosispraevention und Verweise an Behandlungsdienste. Das Frankfurter Modell aus den frühen 1990er Jahren ist international als wegweisender Schadensminderungsansatz anerkannt.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/21/SCMR_Argos_Strasbourg_novembre_2016-4.jpg" alt="Ein Drogenkonsumraum in Straßburg" loading="lazy" />
+<figcaption>Ein Drogenkonsumraum in Straßburg<span class="credit">Photo Claude TRUONG-NGOC, <a href="https://commons.wikimedia.org/wiki/File:SCMR_Argos_Strasbourg_novembre_2016-4.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## EMRK & EU
 
 ### EU-Drogenpolitikrahmen
@@ -124,6 +135,11 @@ Das EMCDDA, eingerichtet durch die Verordnung (EWG) Nr. 302/93 und durch die Ver
 
 **Pham gegen Italien (Beschwerde Nr. 5765/04, Entscheidung vom 17. Juni 2007):** Der Gerichtshof bekräftigte, dass die Staaten nach der Konvention nicht verpflichtet sind, den Drogenbesitz zu entkriminalisieren, und dass die Wahl zwischen strafenden und therapeutischen Ansätzen zur Drogenpolitik in den Beurteilungsspielraum des Staates fällt.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### Portugiesisches Modell
 
 Obwohl es nicht zu den vier Hauptjurisdiktionen gehört, verdient Portugals Entkriminalisierungsrahmen (Gesetz 30/2000, in Kraft seit 1. Juli 2001) Erwähnung als das einflussreichste Modell in der europäischen Drogenpolitik. Portugal entkriminalisierte den persönlichen Besitz aller Drogen (definiert als Mengen, die einen 10-Tages-Vorrat nicht übersteigen) und ersetzte strafrechtliche Sanktionen durch Verwaltungsverfahren vor Kommissionen zur Abschreckung der Drogensucht (Comissões para a Dissuasão da Toxicodependência). Das Modell wurde mit einem Rückgang der drogenbedingten Todesfälle, HIV-Infektionen unter Drogenkonsumenten und Inhaftierungsraten in Verbindung gebracht und hat Reformdiskussionen in Deutschland und anderen EU-Mitgliedstaaten beeinflusst.
@@ -145,6 +161,11 @@ Deutschland und der EU-Rahmen führen bei der Institutionalisierung der Schadens
 ### Extraterritorialität
 
 Südkoreas extraterritoriale Drogenzuständigkeit (Artikel 4) ist unter den vier Jurisdiktionen einzigartig und spiegelt die Intensität der koreanischen Anti-Drogen-Haltung wider. Koreanische Staatsangehörige, die ins Ausland reisen, müssen bei ihrer Rückkehr mit Strafverfolgung rechnen, wenn festgestellt wird, dass sie Drogen konsumiert haben, eine Bestimmung, die durch Drogentests an Flughäfen aktiv durchgesetzt wird.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/2018_Signalisation_fronti%C3%A8re_cannabis_04.jpg/1280px-2018_Signalisation_fronti%C3%A8re_cannabis_04.jpg" alt="Ein Schild an der kanadisch-amerikanischen Grenze: Die Einfuhr von Cannabis bleibt trotz Legalisierung im Inland verboten" loading="lazy" />
+<figcaption>Ein Schild an der kanadisch-amerikanischen Grenze: Die Einfuhr von Cannabis bleibt trotz Legalisierung im Inland verboten<span class="credit">Pierre5018, <a href="https://commons.wikimedia.org/wiki/File:2018_Signalisation_fronti%C3%A8re_cannabis_04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Zeitleiste
 

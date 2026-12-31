@@ -4,7 +4,8 @@ name: "国家債務：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["銀行法", "国際法", "公共財政"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Q2ARALibertad.jpg"
+imageCredit: "Martín Otero, <a href=\"https://commons.wikimedia.org/wiki/File:Q2ARALibertad.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.5\">CC BY 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Government_debt"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の国家債務枠組みは、1997年のアジア通貨危機を受けて根本的に再編された。同危機では、韓国の主権信用力が数週間のうちに投資適格から投機的格付けに転落した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/%EA%B8%88_%EB%AA%A8%EC%9C%BC%EA%B8%B0_%EC%9A%B4%EB%8F%99_1.jpg/1280px-%EA%B8%88_%EB%AA%A8%EC%9C%BC%EA%B8%B0_%EC%9A%B4%EB%8F%99_1.jpg" alt="IMF通貨危機の際、国民が金を集めて対外債務返済を助けた1998年の金集め運動。" loading="lazy" />
+<figcaption>IMF通貨危機の際、国民が金を集めて対外債務返済を助けた1998年の金集め運動。<span class="credit">IM Film, <a href="https://commons.wikimedia.org/wiki/File:%EA%B8%88_%EB%AA%A8%EC%9C%BC%EA%B8%B0_%EC%9A%B4%EB%8F%99_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **国家財政法（국가재정법、2006年）：** 先行する予算及び会計に関する法律に替わる包括的な財政管理法であり、以下を定めている：
 
@@ -74,6 +80,11 @@ lastUpdated: "2026-03-11"
 
 米国は主要民主主義国の中で唯一、定期的な議会の行動を必要とする法定債務上限を採用している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Daniel_Patrick_Moynihan_United_States_Courthouse_%2855314001073%29.jpg/1280px-Daniel_Patrick_Moynihan_United_States_Courthouse_%2855314001073%29.jpg" alt="NMLキャピタルがアルゼンチンを相手に訴訟を行ったニューヨーク南部地区連邦地裁のダニエル・パトリック・モイニハン連邦裁判所。" loading="lazy" />
+<figcaption>NMLキャピタルがアルゼンチンを相手に訴訟を行ったニューヨーク南部地区連邦地裁のダニエル・パトリック・モイニハン連邦裁判所。<span class="credit">83136374@N05, <a href="https://commons.wikimedia.org/wiki/File:Daniel_Patrick_Moynihan_United_States_Courthouse_(55314001073).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **憲法上の根拠：** 憲法第1条第8節第2項は、議会に「合衆国の信用において金銭を借り入れる」権限を付与している。憲法修正第14条第4節は、「法律により認められた合衆国の公的債務の有効性は……疑問視されてはならない」と規定する。
 
 **第二自由公債法（1917年、31 U.S.C. § 3101）：** 第一次世界大戦の資金調達のため、各債券発行ごとに議会の承認を求めることなく財務省に柔軟性を与えるために制定されたこの法律は、連邦債務の総額上限を設定した。債務上限は1939年以降100回以上引き上げまたは停止されている。
@@ -110,6 +121,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツの国家債務ガバナンスは、憲法に明記された債務ブレーキ（Schuldenbremse）とEUの超国家的財政ルールを特徴としている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Frankfurt_am_Main%2C_Seat_of_the_European_Central_Bank_%28Skytower_%28ECB%29%29.jpg/1280px-Frankfurt_am_Main%2C_Seat_of_the_European_Central_Bank_%28Skytower_%28ECB%29%29.jpg" alt="フランクフルトの欧州中央銀行。連邦憲法裁判所はそのOMT・PSPP国債買入れプログラムを審査した。" loading="lazy" />
+<figcaption>フランクフルトの欧州中央銀行。連邦憲法裁判所はそのOMT・PSPP国債買入れプログラムを審査した。<span class="credit">Dr. Thomas Liptak, <a href="https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Seat_of_the_European_Central_Bank_(Skytower_(ECB)).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **基本法第115条（債務ブレーキ）：** 2009年の憲法改正により導入され（連邦政府に対しては2016年から発効）、Schuldenbremseは連邦政府の構造的赤字をGDPの0.35パーセントに制限している：
 
@@ -160,6 +176,11 @@ EUの国家債務ガバナンス枠組みは、マーストリヒト条約以降
 - 自動修正メカニズム
 - 均衡予算ルールを国内法（できれば憲法）に明記
 - 25のEU加盟国が批准
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/04/2011_Greece_Uprising.jpg" alt="ギリシャ債務危機中の2011年のアテネでの抗議。緊縮措置は後に欧州人権裁判所で争われた。" loading="lazy" />
+<figcaption>ギリシャ債務危機中の2011年のアテネでの抗議。緊縮措置は後に欧州人権裁判所で争われた。<span class="credit">Kotsolis at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:2011_Greece_Uprising.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **EU運営条約第123条――金融調達の禁止：** ECBおよび各国中央銀行がEU機関、各国政府、または公的機関に当座貸越または信用供与を行うことを禁止している。この規定はECBの資産購入プログラム（SMP、OMT、PSPP、PEPP）により試された が、CJEUはこれらのプログラムを禁止された金融調達ではなく金融政策措置として支持した。
 

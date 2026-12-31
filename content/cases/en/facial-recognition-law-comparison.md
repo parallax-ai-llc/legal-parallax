@@ -4,7 +4,8 @@ name: "Facial Recognition Technology: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Technology Law", "Privacy Law", "Biometric Regulation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg/1280px-Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg"
+imageCredit: "C.Suthorn, <a href=\"https://commons.wikimedia.org/wiki/File:Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Facial_recognition_system"
 lastUpdated: "2026-03-11"
@@ -48,6 +49,11 @@ The PIPC issued sector-specific guidelines on the use of facial recognition tech
 
 South Korea has deployed facial recognition in several pilot programs, including Incheon International Airport's biometric boarding system and Seoul Metro's experimental contactless payment system. These deployments operate under PIPA requirements and are subject to periodic PIPC review. The Smart City Act (스마트도시법) provides a supplementary framework for data governance in technology-enabled urban environments.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/20150209CCTV%EC%84%A4%EC%B9%98%EC%95%88%EB%82%B484.jpg/1280px-20150209CCTV%EC%84%A4%EC%B9%98%EC%95%88%EB%82%B484.jpg" alt="A CCTV notice sign in Korea; PIPA requires notice wherever cameras are installed" loading="lazy" />
+<figcaption>A CCTV notice sign in Korea; PIPA requires notice wherever cameras are installed<span class="credit">최광모, <a href="https://commons.wikimedia.org/wiki/File:20150209CCTV%EC%84%A4%EC%B9%98%EC%95%88%EB%82%B484.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Enforcement
 
 In 2024, the PIPC issued its first major enforcement action related to facial recognition, imposing a 1.2 billion KRW fine on a retail chain that deployed in-store facial recognition without adequate customer consent or notice. The Commission ordered deletion of all collected facial templates and publication of the violation.
@@ -74,6 +80,11 @@ The United States lacks a comprehensive federal law specifically governing facia
 ### Municipal and State Bans
 
 Multiple jurisdictions have enacted outright bans or moratoriums on facial recognition:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/San_Francisco_City_Hall%2C_nighttime%2C_September_2016.jpg/1280px-San_Francisco_City_Hall%2C_nighttime%2C_September_2016.jpg" alt="San Francisco City Hall; in 2019 San Francisco became one of the first U.S. cities to ban government use of facial recognition" loading="lazy" />
+<figcaption>San Francisco City Hall; in 2019 San Francisco became one of the first U.S. cities to ban government use of facial recognition<span class="credit">Dllu, <a href="https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall,_nighttime,_September_2016.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **San Francisco** (2019): First major city to ban government use of facial recognition (Stop Secret Surveillance Ordinance).
 - **Boston** (2020): Banned city government use of facial recognition.
@@ -103,6 +114,11 @@ The Hamburg Commissioner for Data Protection and Freedom of Information (Hamburg
 
 The deployment of facial recognition at Berlin Südkreuz railway station in a 2017-2018 pilot project by the German Federal Police (Bundespolizei) drew significant public scrutiny and legal debate. The pilot tested real-time identification of volunteers against a database, reporting a detection rate of approximately 80 percent with false positive rates that civil liberties organizations deemed unacceptably high. The Berlin Data Protection Commissioner (Berliner Beauftragte für Datenschutz und Informationsfreiheit) raised concerns about the legal basis for the pilot and its potential expansion.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Ueberwachungskamera.G01.Bahnhof.Berlin.Suedkreuz.jpg/1280px-Ueberwachungskamera.G01.Bahnhof.Berlin.Suedkreuz.jpg" alt="A surveillance camera at Berlin Südkreuz station, site of the federal police facial recognition pilot (2017–2018)" loading="lazy" />
+<figcaption>A surveillance camera at Berlin Südkreuz station, site of the federal police facial recognition pilot (2017–2018)<span class="credit">Membeth, <a href="https://commons.wikimedia.org/wiki/File:Ueberwachungskamera.G01.Bahnhof.Berlin.Suedkreuz.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### AI Act Implementation
 
 Following the adoption of the EU AI Act in 2024, Germany is implementing the Regulation's prohibition on real-time remote biometric identification in publicly accessible spaces, with the narrow law enforcement exceptions requiring prior judicial authorization for specific listed offenses.
@@ -112,6 +128,11 @@ Following the adoption of the EU AI Act in 2024, Germany is implementing the Reg
 ### EU Artificial Intelligence Act (Regulation (EU) 2024/1689)
 
 The AI Act, adopted on June 13, 2024, establishes the most comprehensive legal framework for facial recognition technology globally:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="The plenary chamber of the European Parliament in Strasbourg" loading="lazy" />
+<figcaption>The plenary chamber of the European Parliament in Strasbourg<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Prohibited Practices (Article 5):** The AI Act prohibits real-time remote biometric identification systems in publicly accessible spaces for law enforcement purposes, subject to three narrow exceptions: targeted search for specific victims of abduction, trafficking, or sexual exploitation; prevention of a specific, substantial, and imminent threat to life or a reasonably foreseeable terrorist attack; and identification of a person suspected of having committed a specific serious criminal offense listed in the Regulation. Each exception requires prior judicial authorization (or, in urgent cases, authorization within 24 hours).
 
@@ -132,6 +153,11 @@ Article 9 GDPR provides the foundational prohibition on processing biometric dat
 **Gaughran v. United Kingdom (Application No. 45245/15, Judgment of February 13, 2020):** The Court found a violation of Article 8 where police indefinitely retained photographs, fingerprints, and DNA profiles of persons convicted of any recordable offense, regardless of severity. The Court emphasized that biometric data retention must be proportionate and subject to meaningful safeguards, including possibilities for review and deletion.
 
 **Glukhin v. Russia (Application No. 11519/20, Judgment of July 4, 2023):** In a significant case concerning facial recognition surveillance, the Court found that Russia's use of facial recognition technology to identify and subsequently arrest a political protester violated Articles 8 and 10 of the Convention. The Court held that the absence of adequate legal safeguards governing the use of facial recognition technology, combined with the chilling effect on freedom of expression, rendered the surveillance disproportionate.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Council of Europe Initiatives
 

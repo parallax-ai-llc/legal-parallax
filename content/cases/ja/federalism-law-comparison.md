@@ -4,7 +4,8 @@ name: "連邦制対単一国家：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["憲法", "政府構造", "地方分権"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Exterior_of_the_Independence_Hall%2C_Aug_2019.jpg/1280px-Exterior_of_the_Independence_Hall%2C_Aug_2019.jpg"
+imageCredit: "Mys 721tx, <a href=\"https://commons.wikimedia.org/wiki/File:Exterior_of_the_Independence_Hall,_Aug_2019.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Federalism"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ lastUpdated: "2026-03-11"
 
 地方自治法（지방자치법）は2022年1月13日施行で全面改正された。主要な改革には、地方立法権限の範囲の拡大、地方議会の監視権限の強化、地方自治オンブズマン制度の導入が含まれた。地方自治分権及び地域均衡発展に関する特別法（지방자치분권 및 지역균형발전에 관한 특별법、2022年）は、中央政府機能の地方移譲と均衡ある地域発展の促進のための枠組みを確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Government_Complex_Sejong_20190611_Main_Entrance.jpg/1280px-Government_Complex_Sejong_20190611_Main_Entrance.jpg" alt="中央省庁をソウルの外へ移転するために建設された政府世宗庁舎" loading="lazy" />
+<figcaption>中央省庁をソウルの外へ移転するために建設された政府世宗庁舎<span class="credit">Youngjin, <a href="https://commons.wikimedia.org/wiki/File:Government_Complex_Sejong_20190611_Main_Entrance.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 これらの改革にもかかわらず、韓国の財政構造は高度に中央集権化されたままである。地方自治団体はその歳入の約60％を中央政府からの移転に依存しており、地方の課税権の範囲は限定されたままである。国税庁（국세청）は政府税収総額の約78％を徴収しており、地方税は約22％にすぎない。
 
 ## 米国
@@ -88,6 +94,11 @@ lastUpdated: "2026-03-11"
 | United States v. Morrison | 2000 | VAWAの民事救済は通商権限を超える | 制限の継続 |
 | Gonzales v. Raich | 2005 | 自家栽培マリファナの連邦規制は通商権限の下で有効 | 広い解釈の持続 |
 | NFIB v. Sebelius | 2012 | 個人義務は通商権限を超える（ただし課税として有効） | 通商権限への新たな制限 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>ワシントンD.C.の合衆国最高裁判所庁舎<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 協調的連邦制
 
@@ -125,6 +136,11 @@ lastUpdated: "2026-03-11"
 
 連邦参議院はラント政府の構成員で構成されており、各ラントは人口に基づき3～6票を有する。米国上院と異なり、連邦参議院の構成員は選挙されるのではなく、ラント政府の代表者として務める。各ラントはその票を一括して投じなければならない。連邦参議院の同意はラントの利益に影響を与える立法（同意法律）に必要であり、その他の立法に対しては異議を申し立てることができるが（異議法律）、かかる異議は連邦議会によって覆されうる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/20220811_Bundesrat_building_01.jpg/1280px-20220811_Bundesrat_building_01.jpg" alt="州が連邦立法に参加するベルリンの連邦参議院" loading="lazy" />
+<figcaption>州が連邦立法に参加するベルリンの連邦参議院<span class="credit">Flocci Nivis, <a href="https://commons.wikimedia.org/wiki/File:20220811_Bundesrat_building_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR・EU
 
 ### EU権限の原則
@@ -148,6 +164,11 @@ EU条約第5条はEU権限の行使を規律する三つの原則を確立して
 ### 欧州地方自治憲章
 
 欧州評議会の欧州地方自治憲章（CETS No. 122、1985年）は、欧州評議会の全46加盟国が批准しており、以下を含む地方自治の最低基準を確立している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="欧州評議会本部のパレ・ド・ルロップ(ストラスブール)" loading="lazy" />
+<figcaption>欧州評議会本部のパレ・ド・ルロップ(ストラスブール)<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 - 第2条：地方自治の原則は国内法令において、実行可能な場合には憲法において認められなければならない。
 - 第3条：地方自治とは、地方公共団体が法律の範囲内で、自らの責任において、住民の利益のために、公的事務の相当な部分を規律し管理する権利および能力をいう。

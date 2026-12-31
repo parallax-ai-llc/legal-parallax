@@ -4,7 +4,8 @@ name: "土地改革：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["农业法", "财产法", "土地利用"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/2011-08-18_06_Osterhausen_Bodenreformdenkmal_1945.jpg/1280px-2011-08-18_06_Osterhausen_Bodenreformdenkmal_1945.jpg"
+imageCredit: "Sipalius, <a href=\"https://commons.wikimedia.org/wiki/File:2011-08-18_06_Osterhausen_Bodenreformdenkmal_1945.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Land_reform"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的土地改革是全球历史上最成功的之一，在短短十年内从根本上改变了农业社会结构。1949年6月21日颁布的《农地改革修正法》（농지개혁법），从1950年3月开始实施，确立了只有实际耕种者才能拥有农地的原则。改革针对的是朝鲜王朝遗留的、在日本殖民时期（1910-1945年）加剧的高度集中的地主制度，当时约3%的地主控制了约64%的可耕地。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Rhee_Syng-man_1948.jpg" alt="1949年《农地改革法》颁布时的总统李承晚" loading="lazy" />
+<figcaption>1949年《农地改革法》颁布时的总统李承晚。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Rhee_Syng-man_1948.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 根据1949年法案，政府以相当于年均收获值150%的价格购买所有超过3町步（约3公顷）的农地持有量，以五年期政府债券支付，并以相同价格重新分配给佃农，以五年实物支付。约33万公顷被重新分配给约90万佃农家庭，到1956年佃农率从约49%降至不到7%。
 
@@ -60,6 +66,11 @@ lastUpdated: "2026-03-11"
 
 美国通过联邦土地分配计划、反歧视立法和农业支持机制的拼凑来处理土地改革，而非通过单一的综合改革法规。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/1280px-Abraham_Lincoln_O-77_matte_collodion_print.jpg" alt="1862年5月20日签署《宅地法》的亚伯拉罕·林肯" loading="lazy" />
+<figcaption>1862年5月20日签署《宅地法》的亚伯拉罕·林肯。<span class="credit">Alexander Gardner, <a href="https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **1862年《宅地法》（12 Stat. 392）：** 由亚伯拉罕·林肯总统于1862年5月20日签署，该法向任何户主或21岁以上的公民或拟入籍公民提供160英亩未拨付的公有土地，条件是连续居住和耕种五年。约有160万份宅地申请被提交，分配了约2.7亿英亩（美国陆地面积的10%），直到1976年废止（阿拉斯加1986年废止）。《宅地法》明确排除了原住民已占有的土地，促进了对原住民祖传领地的剥夺。
 
 **1866年《南方宅地法》：** 将宅地权利延伸至五个南方州的被解放奴隶，但其影响因歧视性执法和缺乏配套经济支持而严重受限。
@@ -86,6 +97,11 @@ lastUpdated: "2026-03-11"
 
 **Wickard v. Filburn, 317 U.S. 111 (1942)：** 最高法院依据商事条款维护了联邦对个人消费用小麦生产的规管，确立了联邦全面农业监管的宪法基础。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="位于华盛顿特区的美国联邦最高法院大楼" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦最高法院大楼。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Pigford v. Glickman (Civil Action No. 97-1978, D.D.C. 1999)：** 这一里程碑式的集体诉讼和解处理了美国农业部数十年来在农业贷款和福利项目中对黑人农民的种族歧视。和解提供了约10亿美元的救济。后续和解Pigford II（2010年）又提供了12.5亿美元。
 
 ## 德国
@@ -93,6 +109,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国的土地改革历史以分裂和统一为独特背景，涵盖了激进征收、集体化和复杂的统一后归还程序。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Wolfshagen_Bodenreform_Denkmal.jpg/1280px-Wolfshagen_Bodenreform_Denkmal.jpg" alt="勃兰登堡州沃尔夫斯哈根的1945年苏占区土地改革纪念碑" loading="lazy" />
+<figcaption>勃兰登堡州沃尔夫斯哈根的1945年苏占区土地改革纪念碑。<span class="credit">Doris Antony, Berlin, <a href="https://commons.wikimedia.org/wiki/File:Wolfshagen_Bodenreform_Denkmal.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **苏联占领区土地改革（1945-1948年）：** 二战后，苏联军事管理局209号命令（1945年9月）强制无偿征收所有超过100公顷的农业庄园、纳粹战犯和纳粹党积极成员拥有的所有土地，以及所有国有土地。约330万公顷被重新分配给约56万名"新农民"（Neubauern）、无地农业工人、难民和小农。
 
@@ -121,6 +142,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权公约——第一号议定书第1条
 
 《欧洲人权公约》通过第一号议定书第1条确立了和平享有财产的权利，同时允许各国"执行其认为必要的法律以根据一般利益控制财产的使用"。该条款产生了关于土地改革允许范围的广泛判例法。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Jahn and Others v. Germany（申请号 46720/99、72203/01 和 72552/01，大审判庭，2005年6月30日）：** 申请人是1945年苏联占领区土地改革中获得土地的人的继承人，后因1990年的莫德罗法（Gesetz uber die Rechte der Eigentumer von Grundstucken aus der Bodenreform）而丧失土地，该法要求如果原始受益人或其继承人不再从事农业，则将土地改革获得的土地返还给国家。大审判庭以11票对6票裁定未违反第一号议定书第1条，认为剥夺行为追求的是符合一般利益的正当目标——即纠正统一期间东德土地分配方法的后果——鉴于独特的历史背景，该措施是适当的。
 

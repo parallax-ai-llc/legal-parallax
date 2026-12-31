@@ -4,7 +4,8 @@ name: "Padrões de Qualidade do Ar: Uma Análise Jurídica Transjurisdicional"
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Direito Ambiental", "Saúde Pública", "Regulação Atmosférica"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Smog_nad_Los_Angeles.jpg/1280px-Smog_nad_Los_Angeles.jpg"
+imageCredit: "Mateusz Kudła, <a href=\"https://commons.wikimedia.org/wiki/File:Smog_nad_Los_Angeles.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Air_quality_law"
 lastUpdated: "2026-03-11"
@@ -66,6 +67,11 @@ O transporte transfronteiriço de poluentes da China contribui significativament
 
 O Clean Air Act, emendado de forma abrangente em 1970 e 1990, é uma das legislações ambientais mais bem-sucedidas da história, creditado com a prevenção de mais de 230.000 mortes prematuras anualmente, conforme estimativas da EPA para 2020.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/LOS_ANGELES_IN_HEAVY_SMOG_-_NARA_-_552394.jpg/1280px-LOS_ANGELES_IN_HEAVY_SMOG_-_NARA_-_552394.jpg" alt="Los Angeles sob forte smog, imagem do projeto Documerica dos anos 1970, quando o Clean Air Act tomava forma." loading="lazy" />
+<figcaption>Los Angeles sob forte smog, imagem do projeto Documerica dos anos 1970, quando o Clean Air Act tomava forma.<span class="credit">Gene Daniels (U.S. National Archives), <a href="https://commons.wikimedia.org/wiki/File:LOS_ANGELES_IN_HEAVY_SMOG_-_NARA_-_552394.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Padrões Nacionais de Qualidade do Ar Ambiente (NAAQS)
 
 A Section 109 exige que a EPA estabeleça NAAQS primários (protegendo a saúde pública com margem de segurança adequada) e NAAQS secundários (protegendo o bem-estar público incluindo visibilidade, culturas agrícolas e materiais) para poluentes critério:
@@ -101,6 +107,11 @@ A Section 112 regula 187 poluentes atmosféricos perigosos (HAPs) listados por m
 
 A regulação da qualidade do ar na Alemanha é regida principalmente pelo Bundes-Immissionsschutzgesetz (BImSchG), que se traduz como Lei Federal de Controle de Imissões. O BImSchG implementa tanto a Diretiva de Qualidade do Ar Ambiente da UE quanto a Diretiva de Emissões Industriais por meio de uma série de regulamentos (Verordnungen), sendo o mais importante a 39ª BImSchV (Verordnung über Luftqualitätsstandards und Emissionshöchstmengen) que estabelece padrões de qualidade do ar ambiente.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Bundesverwaltungsgericht_Leipzig_Eingang_2013.jpg/1280px-Bundesverwaltungsgericht_Leipzig_Eingang_2013.jpg" alt="O Tribunal Administrativo Federal alemão em Leipzig." loading="lazy" />
+<figcaption>O Tribunal Administrativo Federal alemão em Leipzig.<span class="credit">Tuxyso, <a href="https://commons.wikimedia.org/wiki/File:Bundesverwaltungsgericht_Leipzig_Eingang_2013.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Padrões de Qualidade do Ar Ambiente (39ª BImSchV)
 
 Os padrões atuais transpõem a Diretiva da UE 2008/50/CE:
@@ -132,6 +143,11 @@ O BImSchG exige licenças (Genehmigungen) para instalações listadas na 4ª BIm
 A diretiva original estabeleceu valores-limite para PM10, PM2,5, NO2, SO2, CO, chumbo, benzeno e ozônio. O não cumprimento dos valores-limite tem sido objeto de extenso contencioso no TJUE:
 
 **Commission v. Italy (C-644/18, 2020):** A Itália foi considerada em violação por ultrapassagem sistemática e persistente dos valores-limite diários de PM10.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Mobile_air_quality_monitoring_station_in_Z%C3%BCrich.jpg/1280px-Mobile_air_quality_monitoring_station_in_Z%C3%BCrich.jpg" alt="Uma estação móvel de monitoramento da qualidade do ar; as diretivas dependem de redes de pontos de amostragem fixos e móveis." loading="lazy" />
+<figcaption>Uma estação móvel de monitoramento da qualidade do ar; as diretivas dependem de redes de pontos de amostragem fixos e móveis.<span class="credit">Balise42, <a href="https://commons.wikimedia.org/wiki/File:Mobile_air_quality_monitoring_station_in_Z%C3%BCrich.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Commission v. Germany (C-635/18, 2021):** A Alemanha foi considerada em violação por ultrapassagem sistemática dos valores-limite anuais de NO2 em numerosas zonas de qualidade do ar.
 

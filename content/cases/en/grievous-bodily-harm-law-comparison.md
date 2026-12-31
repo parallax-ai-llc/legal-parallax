@@ -4,7 +4,8 @@ name: "Grievous Bodily Harm: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Violent Crime", "Personal Injury Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg/1280px-Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg"
+imageCredit: "Joe Gratz, <a href=\"https://commons.wikimedia.org/wiki/File:Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Grievous_bodily_harm"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Grievous bodily harm (GBH) -- the infliction of serious physical injury upon ano
 ### Legal Framework
 
 South Korea's Criminal Act establishes a graduated system of bodily harm offenses, distinguishing between ordinary injury (상해, Article 257), serious injury (중상해, Article 258), and injury resulting in death (상해치사, Article 259).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho, Seoul." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho, Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Article 258(1) (중상해):** "A person who inflicts serious physical injury upon the body of another shall be punished by imprisonment for not less than one year and not more than ten years."
 
@@ -137,6 +143,11 @@ Section 228 StGB provides that bodily harm committed with the consent of the inj
 
 **BGH 4 StR 441/13:** The court clarified the definition of "permanent significant disfigurement" under Section 226(1) No. 6, holding that the disfigurement must be objectively conspicuous and persistent -- temporary swelling or bruising does not qualify, but prominent scarring visible under normal conditions does.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="The Federal Court of Justice in Karlsruhe, whose case law defines the outcomes that make bodily harm &quot;grievous&quot; under Section 226 StGB." loading="lazy" />
+<figcaption>The Federal Court of Justice in Karlsruhe, whose case law defines the outcomes that make bodily harm &quot;grievous&quot; under Section 226 StGB.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BGH 1 StR 354/16:** The court addressed the distinction between dangerous bodily harm (Section 224) and grievous bodily harm (Section 226), holding that the use of a life-endangering method (Section 224(1) No. 5) does not automatically constitute grievous bodily harm; the outcome must independently satisfy one of Section 226's enumerated categories.
 
 ## ECHR & EU
@@ -144,6 +155,11 @@ Section 228 StGB provides that bodily harm committed with the consent of the inj
 ### European Court of Human Rights
 
 The ECHR has developed robust jurisprudence on state obligations regarding serious bodily harm, primarily through Articles 3 and 8:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="The courtroom of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Article 3 -- Prohibition of Inhuman or Degrading Treatment:**
 
@@ -163,6 +179,11 @@ The Directive establishes minimum standards for the rights, support, and protect
 ### Istanbul Convention
 
 The Istanbul Convention requires states parties to criminalize physical violence (Article 35) and to ensure that all forms of violence covered by the Convention, including serious bodily harm in the domestic context, are prosecutable ex officio.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="The Palais de l'Europe in Strasbourg, seat of the Council of Europe, which adopted the Istanbul Convention in 2011." loading="lazy" />
+<figcaption>The Palais de l'Europe in Strasbourg, seat of the Council of Europe, which adopted the Istanbul Convention in 2011.<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### EU Framework Decision 2008/841/JHA
 

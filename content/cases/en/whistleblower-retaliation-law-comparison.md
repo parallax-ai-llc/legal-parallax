@@ -4,7 +4,8 @@ name: "Whistleblower Retaliation: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Employment Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG"
+imageCredit: "AgnosticPreachersKid, <a href=\"https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Whistleblower_protection"
 lastUpdated: "2026-03-16"
@@ -94,6 +95,11 @@ Persons who retaliate against whistleblowers face criminal penalties:
 
 **Korean Air "Nut Rage" Fallout (2015):** Employees who reported safety and corporate governance violations at Korean Air following the high-profile "nut rage" incident received protection under the Public Interest Whistleblower Protection Act, establishing an important precedent for whistleblower protection in the aviation safety context.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/HL7487_Boeing_747_Korean_Air_%287364658600%29.jpg/1280px-HL7487_Boeing_747_Korean_Air_%287364658600%29.jpg" alt="Korean Air Boeing 747 airliner" loading="lazy" />
+<figcaption>A Korean Air Boeing 747. Employees who reported safety and governance violations after the 2014 “nut rage” incident were protected under the Public Interest Whistleblower Protection Act.<span class="credit">Aeroprints.com, <a href="https://commons.wikimedia.org/wiki/File:HL7487_Boeing_747_Korean_Air_(7364658600).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Fragmented Statutory Framework
@@ -143,6 +149,11 @@ The SEC whistleblower program, established in 2010 and administered by the SEC O
 **Lawson v. FMR LLC, 571 U.S. 429 (2014):** The Court held that SOX § 806 protects not only employees of publicly traded companies but also employees of their contractors and subcontractors, significantly expanding the statute's coverage.
 
 **Murray v. UBS Securities, LLC, 601 U.S. 23 (2024):** The Court clarified that SOX whistleblowers need not prove retaliatory intent, only that their protected activity was a contributing factor in the adverse employment action.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="United States Supreme Court Building" loading="lazy" />
+<figcaption>The U.S. Supreme Court, which decided Garcetti v. Ceballos, Lawson v. FMR and Murray v. UBS Securities.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Germany
 
@@ -252,6 +263,11 @@ The Whistleblower Directive, adopted on October 23, 2019, and requiring transpos
 
 **Reversed Burden of Proof (Article 21(5)):** "In proceedings before a court or other authority relating to a detriment suffered by the reporting person, and subject to that person establishing that he or she reported or made a public disclosure and suffered a detriment, it shall be presumed that the detriment was made in retaliation for the report or the public disclosure. In such cases it shall be for the person who has taken the detrimental measure to prove that that measure was based on duly justified grounds."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="European Parliament plenary chamber in Strasbourg" loading="lazy" />
+<figcaption>The European Parliament in Strasbourg, which adopted the Whistleblower Directive (EU) 2019/1937 together with the Council.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### ECHR Whistleblower Protection
 
 The European Court of Human Rights has developed significant jurisprudence on whistleblower protection through Article 10 (freedom of expression):
@@ -271,6 +287,11 @@ The Court found a violation of Article 10 where the applicant, a government offi
 **Halet v. Luxembourg, App. No. 21884/18 (2023):** The Grand Chamber found a violation of Article 10 in the dismissal of a PricewaterhouseCoopers employee who leaked documents revealing Luxembourg's tax ruling practices (the "LuxLeaks" affair). The Court refined its Guja test, holding that the public interest in the disclosed information must be weighed against the damage to the employer, and that in cases involving matters of significant public debate, the balance tips in favor of the whistleblower.
 
 **Medžlis Islamske Zajednice Brčko v. Bosnia and Herzegovina, App. No. 17224/11 (2017):** The Grand Chamber held that making statements to public authorities in the course of supervisory or regulatory proceedings falls within the scope of Article 10 protection, even if the statements prove factually incorrect, provided they were not made in bad faith.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>A courtroom of the European Court of Human Rights, which protects whistleblowers under the freedom of expression in Article 10.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### Transposition Challenges
 

@@ -4,7 +4,8 @@ name: "数据保护和隐私法：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "科技法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Aadhaar_enrollment_drive-10.jpg/1280px-Aadhaar_enrollment_drive-10.jpg"
+imageCredit: "Ravishyam Bangalore, <a href=\"https://commons.wikimedia.org/wiki/File:Aadhaar_enrollment_drive-10.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Information_privacy_law"
 lastUpdated: "2026-03-17"
@@ -82,6 +83,11 @@ DPDPA值得注意的是与GDPR和早期印度提案相比省略了什么：它�
 - **WhatsApp隐私政策挑战案（2021年）：** 德里高等法院和印度竞争委员会（CCI）都审查了WhatsApp 2021年要求与Meta共享数据的隐私政策更新。CCI因与隐私政策相关的反竞争行为对WhatsApp处以21.3亿卢比罚款。
 - **飞马间谍软件调查（2021-2022年）：** 最高法院组建了一个技术委员会来调查据称对记者、政治人物和活动人士使用飞马间谍软件的行为，凸显了监控权力与Puttaswamy案确立的隐私权之间的紧张关系。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="在普塔斯瓦米案（2017年）中确认隐私为基本权利的印度最高法院" loading="lazy" />
+<figcaption>在普塔斯瓦米案（2017年）中确认隐私为基本权利的印度最高法院<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 非洲（尼日利亚和南非）
 
 ### 南非
@@ -100,6 +106,11 @@ DPDPA值得注意的是与GDPR和早期印度提案相比省略了什么：它�
 - **司法和宪法发展部数据泄露案（2021年）：** 一次勒索软件攻击侵犯了遗产法院系统（遗嘱、遗产、信托）中的个人信息。信息监管机构发出了执法通知，这是首次重大行使POPIA执法权力。
 - **TransUnion Africa数据泄露案（2022年）：** 信息监管机构调查了N4ughtySec黑客组织网络攻击后影响5400万条记录的数据泄露。监管机构发出执法通知，要求TransUnion通知所有受影响的数据主体并实施增强的安全措施。
 - **信息监管机构诉内政部案（2023年）：** 信息监管机构就内政部在智能身份证系统中处理生物识别数据的POPIA不合规问题采取了执法行动。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="位于约翰内斯堡宪法山的南非宪法法院" loading="lazy" />
+<figcaption>位于约翰内斯堡宪法山的南非宪法法院<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 尼日利亚
 

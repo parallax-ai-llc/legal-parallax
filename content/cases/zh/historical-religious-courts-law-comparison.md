@@ -4,7 +4,8 @@ name: "宗教法院与管辖权：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "宗教法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Gratian.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Gratian.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Religious_court"
 lastUpdated: "2026-03-16"
@@ -101,6 +102,16 @@ lastUpdated: "2026-03-16"
 
 在英格兰，大主教Thomas Becket被害（1170年），源于亨利二世试图将犯罪教士置于世俗惩罚之下（Constitutions of Clarendon，1164年），戏剧性地展示了管辖权冲突。Constitutions of Clarendon第3条规定，被指控刑事犯罪的教士应在国王法院受审，由世俗法官定罪，然后移交教会进行惩罚——一种被Becket以使教士遭受双重危险为由拒绝的程序。在Becket殉难后形成的妥协在原则上保留了法院特权，同时允许世俗法院对犯罪教士行使越来越多的实际权威。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Martyrdom_of_Thomas_Becket_-_Psalter_%28c.1220%29%2C_f.32_-_BL_Harley_MS_5102_%28Cropped%29.jpg" alt="因抵制世俗法院管辖神职人员而遇害的托马斯·贝克特殉道（1170年），约1220年诗篇集插图。" loading="lazy" />
+<figcaption>因抵制世俗法院管辖神职人员而遇害的托马斯·贝克特殉道（1170年），约1220年诗篇集插图。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Martyrdom_of_Thomas_Becket_-_Psalter_(c.1220),_f.32_-_BL_Harley_MS_5102_(Cropped).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Canossa.jpg/1280px-Canossa.jpg" alt="1077年亨利四世皇帝向教宗格里高利七世屈服的卡诺莎城堡遗址。" loading="lazy" />
+<figcaption>1077年亨利四世皇帝向教宗格里高利七世屈服的卡诺莎城堡遗址。<span class="credit">Sebastian-Tinarelli, <a href="https://commons.wikimedia.org/wiki/File:Canossa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Praemunire法令
 
 英格兰议会对教宗管辖权主张的回应产生了Praemunire法令（1353年、1365年、1393年），禁止在属于国王法院管辖范围的事务上向教廷起诉。1393年的Praemunire法令（16 Ric. II c. 5）宣布，任何在属于国王管辖权的事务上向教廷起诉的人构成刑事犯罪，处罚包括没收土地和财产以及监禁。这些法令确立了管辖权界限的最终仲裁者是国王而非教宗的原则——亨利八世将在英格兰宗教改革中援引这一原则。
@@ -120,6 +131,11 @@ Caudrey's Case（1591年）确立了国王通过议会对教会管辖权拥有�
 教会法院在宗教改革后幸存下来，但管辖权缩减。根据《至尊法》设立的高等委员会法院行使扩大的教会管辖权，包括执行宗教统一，但其使用的依职权宣誓（要求被告在不知道指控内容的情况下宣誓回答问题）引发了激烈反对。长期议会于1641年废除了高等委员会法院，标志着教会管辖权的进一步退缩。
 
 到18世纪，英格兰教会法院的管辖权已缩减到其现代范围：婚姻、遗嘱检验（直到1857年《遗嘱检验法院法》将其转交世俗法院）、教会财产的某些方面以及教士纪律。Blackstone在《英格兰法律评注》（III.vii）中将教会法院描述为"有限的和特别管辖权的法院"，其权限受到普通法法院通过禁止令状的控制权威的约束。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Henry_VIII_of_England%2C_by_Hans_Holbein_the_Younger.jpg/1280px-Henry_VIII_of_England%2C_by_Hans_Holbein_the_Younger.jpg" alt="与罗马决裂、将教会法院置于王权至上之下的亨利八世，仿小汉斯·荷尔拜因。" loading="lazy" />
+<figcaption>与罗马决裂、将教会法院置于王权至上之下的亨利八世，仿小汉斯·荷尔拜因。<span class="credit">Hans Holbein the Younger, <a href="https://commons.wikimedia.org/wiki/File:Henry_VIII_of_England,_by_Hans_Holbein_the_Younger.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 历史意义与现代遗产
 

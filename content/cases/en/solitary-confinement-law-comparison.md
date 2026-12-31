@@ -4,7 +4,8 @@ name: "Solitary Confinement: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Procedure", "Human Rights Law", "Corrections Policy"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/ESP-cell.jpg/1280px-ESP-cell.jpg"
+imageCredit: "Thesab, <a href=\"https://commons.wikimedia.org/wiki/File:ESP-cell.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Solitary_confinement"
 lastUpdated: "2026-03-11"
@@ -75,6 +76,11 @@ Despite these recommendations, implementation has been uneven. The Ministry of J
 
 The United States holds more individuals in solitary confinement than any other democratic nation, with the practice deeply embedded in the corrections system despite mounting evidence of its psychological harm and growing domestic and international criticism.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Aerial_shot_of_Pelican_Bay_State_Prison%2C_taken_27-July-2009.jpg/1280px-Aerial_shot_of_Pelican_Bay_State_Prison%2C_taken_27-July-2009.jpg" alt="Pelican Bay State Prison in California; Ashker v. Governor of California (2015) ended indefinite solitary confinement in its Security Housing Unit." loading="lazy" />
+<figcaption>Pelican Bay State Prison in California; Ashker v. Governor of California (2015) ended indefinite solitary confinement in its Security Housing Unit.<span class="credit">Jelson25, <a href="https://commons.wikimedia.org/wiki/File:Aerial_shot_of_Pelican_Bay_State_Prison,_taken_27-July-2009.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### Scale
 
 Research by the Bureau of Justice Statistics and advocacy organizations provides estimates:
@@ -120,6 +126,11 @@ Growing consensus against juvenile solitary confinement has led to restrictions:
 ### Legal Framework
 
 Germany severely restricts solitary confinement, consistent with its constitutional commitment to human dignity and rehabilitation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Aerial_image_of_the_Stuttgart_prison_%28view_from_the_east%29.jpg/1280px-Aerial_image_of_the_Stuttgart_prison_%28view_from_the_east%29.jpg" alt="Stuttgart-Stammheim prison, where RAF members were held under strict isolation in the 1970s." loading="lazy" />
+<figcaption>Stuttgart-Stammheim prison, where RAF members were held under strict isolation in the 1970s.<span class="credit">Carsten Steger, <a href="https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Stuttgart_prison_(view_from_the_east).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Constitutional Foundation
 
@@ -167,6 +178,11 @@ German corrections increasingly use alternatives to isolation:
 ### ECHR Article 3 Jurisprudence
 
 **Ramirez Sanchez v. France [GC], Application No. 59450/00, Judgment of July 4, 2006:** The Grand Chamber assessed the prolonged solitary confinement (over eight years) of the "Carlos the Jackal" terrorist. While not finding a violation of Article 3 in the specific circumstances (given the applicant's access to television, newspapers, legal visits, and medical care), the Court established important principles: complete sensory and social isolation constitutes inhuman treatment; extended solitary confinement is undesirable; any form of solitary confinement that is not imposed in response to the prisoner's own conduct must be especially closely scrutinized.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Cellule_du_quartier_d%27isolement_de_la_prison_Jacques-Cartier%2C_%C3%A0_travers_le_judas%2C_Rennes%2C_France.jpg/1280px-Cellule_du_quartier_d%27isolement_de_la_prison_Jacques-Cartier%2C_%C3%A0_travers_le_judas%2C_Rennes%2C_France.jpg" alt="An isolation cell in a French prison; in Ramirez Sanchez v. France (2006) the ECtHR examined years of solitary confinement under Article 3." loading="lazy" />
+<figcaption>An isolation cell in a French prison; in Ramirez Sanchez v. France (2006) the ECtHR examined years of solitary confinement under Article 3.<span class="credit">Édouard Hue (User:EdouardHue), <a href="https://commons.wikimedia.org/wiki/File:Cellule_du_quartier_d%27isolement_de_la_prison_Jacques-Cartier,_%C3%A0_travers_le_judas,_Rennes,_France.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Ahmad v. Turkey, Application No. 9684/05, Judgment of December 16, 2014:** The Court found that solitary confinement for approximately five months in a small cell with inadequate ventilation, lighting, and hygiene, combined with restrictions on outdoor exercise and communication, violated Article 3.
 

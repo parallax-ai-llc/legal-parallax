@@ -4,7 +4,8 @@ name: "CCTV規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["プライバシー法", "公共安全", "テクノロジー法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/CCTV_dome_camera_subway_Rotterdam.jpg/1280px-CCTV_dome_camera_subway_Rotterdam.jpg"
+imageCredit: "Sanderflight, <a href=\"https://commons.wikimedia.org/wiki/File:CCTV_dome_camera_subway_Rotterdam.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Closed-circuit_television"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-11"
 ### 憲法裁判所
 
 **憲法裁判所決定2017Hun-Ma1356（2020年）：** 裁判所は公共の抗議集会区域における警察のCCTV監視に対する異議申立てを審理し、公共集会のCCTV監視はそれ自体として集会の自由（第21条）やプライバシー（第17条）を侵害するものではないが、合理的な疑いなしに特に抗議参加者を対象とした組織的監視は、憲法上の権利に対する萎縮効果を生じさせる可能性があり、比例性の評価が必要であると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="ソウルの憲法裁判所庁舎" loading="lazy" />
+<figcaption>憲法裁判所は2017憲マ1356決定（2020年）で、集会参加者を狙った組織的な CCTV 監視が集会の自由を萎縮させうると指摘した。<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 米国
 
@@ -115,6 +121,11 @@ BfDI及び州レベルのデータ保護当局（Landesdatenschutzbeauftragte）
 
 ドイツの警察は州警察法に基づきCCTVシステムを運用している。最も論争的な用途は自動顔認識であった：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg/1280px-Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg" alt="顔認識実証実験中のベルリン・ズュートクロイツ駅" loading="lazy" />
+<figcaption>ベルリン・ズュートクロイツ駅で連邦警察が実施した自動顔認識の実証実験（2017-2018年）は、この技術に固有の法的根拠が必要かというドイツの議論を加速させた。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BVerfG（2025年審理中）：** 連邦憲法裁判所は、いくつかのドイツの都市でのパイロットプログラムに対する異議申立てを受け、公共空間におけるリアルタイム顔認識の合憲性について判断する見込みである。ハンブルク行政裁判所は2019年、公共イベントでの警察による顔認識の使用には一般的な警察権限を超える具体的な法的根拠が必要であると判示した。
 
 ## ECHR / EU
@@ -132,6 +143,11 @@ GDPRは、個人データの処理（識別可能な画像）を構成する映�
 
 2024年6月13日に採択されたAI法は、公共空間における生体認証に重大な制限を導入している：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="ストラスブールの欧州議会議場" loading="lazy" />
+<figcaption>2024年に採択された AI 法は、公共の場におけるリアルタイムの遠隔生体識別を厳しく制限している。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **第5条第1項(d)〜(h)（禁止されるAIプラクティス）：** 本法は、法執行目的での公共アクセス可能な空間におけるリアルタイム遠隔生体認証システムの使用を、狭義に定義された状況を除いて禁止している：特定の犯罪被害者（行方不明の子どもを含む）の捜索；生命又は身体の安全に対する具体的、実質的かつ差し迫った脅威又は真正な、現在の若しくは予見可能なテロ攻撃の防止；及び特定の重大犯罪の被疑者の身元確認。許容される使用であっても、司法当局又は独立の行政当局による事前の許可が必要である。
 
 **第5条第2項：** 法執行のための事後的（遡及的）生体認証は高リスクAIシステムに分類され、AI法第III編に基づく広範な要件への準拠が必要である。
@@ -139,6 +155,11 @@ GDPRは、個人データの処理（識別可能な画像）を構成する映�
 ### ECHR第8条の判例法
 
 **Peck v. United Kingdom (Application No. 44647/98, January 28, 2003)：** 裁判所は、地方議会が公道での申立人の自殺未遂のCCTV映像をメディアに提供した事案において、第8条違反を認定した。裁判所は、公共の場所での撮影自体は第8条への干渉を構成しないが、映像の開示及び公表はそのような干渉を構成し、「民主的社会において必要」なものではなかったと判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの裁判所は Peck v. United Kingdom（2003年）で、CCTV 映像を報道機関に提供したことが第8条違反にあたると判断した。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Antović and Mirković v. Montenegro (Application No. 70838/13, November 28, 2017)：** 裁判所は、大学が教授の教育活動を監視するために講義室にCCTVを設置した事案において、第8条違反を認定した。裁判所は、この監視が申立人の私生活への干渉を構成すると判示した。「私生活」の概念は職業上の活動及び公共の場における他者との交流にも及ぶからである。
 

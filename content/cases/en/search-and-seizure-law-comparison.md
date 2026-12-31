@@ -4,7 +4,8 @@ name: "Search and Seizure: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Procedure", "Constitutional Law", "Privacy Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/National_Archives_of_the_United_States_-_Bill_of_Rights.jpg/1280px-National_Archives_of_the_United_States_-_Bill_of_Rights.jpg"
+imageCredit: "Runner1928, <a href=\"https://commons.wikimedia.org/wiki/File:National_Archives_of_the_United_States_-_Bill_of_Rights.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Search_and_seizure"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Search and seizure -- the power of the state to examine persons, property, and p
 ### Legal Framework
 
 **Constitution Article 12(3):** "Warrants issued by a judge through due procedures upon the request of a prosecutor shall be presented in case of arrest, detention, seizure or search."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Seoul_Central_District_Prosecutors%27_Office_2026.jpg/1280px-Seoul_Central_District_Prosecutors%27_Office_2026.jpg" alt="The Seoul Central District Prosecutors' Office; Korean searches and seizures require a warrant requested by a prosecutor." loading="lazy" />
+<figcaption>The Seoul Central District Prosecutors' Office; Korean searches and seizures require a warrant requested by a prosecutor.<span class="credit">Endearing9721, <a href="https://commons.wikimedia.org/wiki/File:Seoul_Central_District_Prosecutors%27_Office_2026.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 **Constitution Article 16:** "All citizens shall be free from intrusion into their place of residence. In case of search or seizure in a residence, a warrant issued by a judge upon request of a prosecutor shall be presented."
 
@@ -71,6 +77,11 @@ The Criminal Procedure Act was amended in 2011 (Article 106(3)) to specifically 
 ### Legal Framework
 
 **Fourth Amendment:** "The right of the people to be secure in their persons, houses, papers, and effects, against unreasonable searches and seizures, shall not be violated, and no Warrants shall issue, but upon probable cause, supported by Oath or affirmation, and particularly describing the place to be searched, and the persons or things to be seized."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="The U.S. Supreme Court building in Washington, D.C. Katz (1967), Riley (2014) and Carpenter (2018) extended Fourth Amendment protection to calls, phones and location data." loading="lazy" />
+<figcaption>The U.S. Supreme Court building in Washington, D.C. Katz (1967), Riley (2014) and Carpenter (2018) extended Fourth Amendment protection to calls, phones and location data.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Key Supreme Court Decisions
 
@@ -113,6 +124,11 @@ The exclusionary rule -- which prohibits the use of illegally obtained evidence 
 
 "(1) The home is inviolable. (2) Searches may be authorized only by a judge or, when time is of the essence, by other authorities designated by law, and may be carried out only in the manner therein prescribed."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg" alt="The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe. Its rulings on online searches and data retention set limits on digital surveillance." loading="lazy" />
+<figcaption>The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe. Its rulings on online searches and data retention set limits on digital surveillance.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### StPO Search and Seizure Provisions
 
 | Provision | Content |
@@ -152,6 +168,11 @@ The Court applies a three-part test to search and seizure under Article 8:
 ### Key ECHR Decisions
 
 **Funke v. France (Application No. 10828/84, 1993):** The Court found a violation of Article 8 where French customs officers conducted a search of the applicant's home without a judicial warrant, based solely on administrative authorization. The Court emphasized that searches of private premises require effective judicial oversight.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights. Big Brother Watch v. UK (2021) examined bulk interception under Article 8." loading="lazy" />
+<figcaption>Courtroom of the European Court of Human Rights. Big Brother Watch v. UK (2021) examined bulk interception under Article 8.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Iliya Stefanov v. Bulgaria (Application No. 65755/01, 2008):** The Court found a violation of Article 8 in a search of a lawyer's office that was not subject to adequate judicial supervision and procedural safeguards protecting legal professional privilege.
 

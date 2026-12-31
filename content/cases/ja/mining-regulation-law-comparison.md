@@ -4,7 +4,8 @@ name: "鉱業規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["環境法", "天然資源法", "産業規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Bingham_Canyon_April_2005.jpg/1280px-Bingham_Canyon_April_2005.jpg"
+imageCredit: "Tim Jarrett, <a href=\"https://commons.wikimedia.org/wiki/File:Bingham_Canyon_April_2005.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mining_law"
 lastUpdated: "2026-03-11"
@@ -120,6 +121,11 @@ lastUpdated: "2026-03-11"
 
 ドイツの褐炭（Braunkohle）採掘は、最も議論を呼ぶ環境問題の一つである。石炭発電終了法（Kohleverstromungsbeendungsgesetz、2020年）により法制化された石炭の段階的廃止（Kohleausstieg）は、当初2038年を石炭発電終了の期限と定めたが、2022年の連立合意によりノルトライン＝ヴェストファーレン州の段階的廃止は2030年に前倒しされた。それにもかかわらず、リュッツェラート村は2023年1月にGarzweiler II露天褐炭鉱の拡張を可能にするため取り壊され、大規模な抗議運動を引き起こした。連邦憲法裁判所は取り壊しを阻止する仮処分命令の発令を拒否した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Garzweiler_surface_mine%2C_October_2018%2C_-01.jpg/1280px-Garzweiler_surface_mine%2C_October_2018%2C_-01.jpg" alt="リュッツェラート村の撤去につながったガルツヴァイラー褐炭露天鉱" loading="lazy" />
+<figcaption>リュッツェラート村の撤去につながったガルツヴァイラー褐炭露天鉱<span class="credit">Martin Falbisoner, <a href="https://commons.wikimedia.org/wiki/File:Garzweiler_surface_mine,_October_2018,_-01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 鉱山安全
 
 BBergGは包括的な鉱山安全規定を含み、一般連邦鉱業規則（Allgemeine Bundesbergverordnung, ABBergV）および異なる採掘方法に対する個別の規則により補完されている。州の鉱業当局（Bergämter）が検査を実施し、安全要件を執行している。
@@ -136,6 +142,11 @@ BBergGは包括的な鉱山安全規定を含み、一般連邦鉱業規則（Al
 | 国内加工 | EU年間消費量の少なくとも40% |
 | 国内リサイクル | EU年間消費量の少なくとも25% |
 | 単一国依存 | 重要原材料の単一第三国からの調達は65%以下 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="ブリュッセルの欧州委員会本部(ベルレモン・ビル)" loading="lazy" />
+<figcaption>ブリュッセルの欧州委員会本部(ベルレモン・ビル)<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 戦略的事業には迅速な許可手続（採掘に24か月、加工に12か月）と合理化された環境評価が適用される。
 
@@ -154,6 +165,11 @@ BBergGは包括的な鉱山安全規定を含み、一般連邦鉱業規則（Al
 ### ECHRと鉱業
 
 **Tatar v. Romania (Application No. 67021/01, 2009)：** 金鉱からのバイア・マーレのシアン化物流出事故を受けて、裁判所は第8条違反を認定し、ルーマニアが鉱業操業に起因する環境汚染から住民を保護する義務を怠ったと判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Brincat and Others v. Malta (Application No. 60908/11, 2014)：** 造船所でのアスベスト暴露に関する事件であるが、既知の環境衛生上の危険から労働者を保護する国家の義務に関する裁判所の原則は、鉱業操業にも等しく適用される。
 

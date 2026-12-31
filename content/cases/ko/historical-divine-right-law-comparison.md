@@ -4,7 +4,8 @@ name: "신권과 신성 왕권: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사"
 occupation: ["법제사", "비교법", "헌법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Louis_XIV_of_France.jpg/1280px-Louis_XIV_of_France.jpg"
+imageCredit: "Hyacinthe Rigaud, <a href=\"https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Divine_right_of_kings"
 lastUpdated: "2026-03-16"
@@ -36,6 +37,11 @@ lastUpdated: "2026-03-16"
 
 수메르의 엔시(도시 총독, 문자 그대로 "쟁기의 주인")와 루갈("위대한 자", 왕) 사이의 구분은 중요한 헌법적 함의를 지녔다. 엔시는 수호신의 관리인으로서 단일 도시를 통치하며, 그 도시의 토지를 신을 위해 신탁적으로 보유했다. 루갈은 종종 여러 도시에 대해 더 넓은 주권적 권위를 행사했다. 라가시의 우루카기나 개혁(기원전 약 2350년)에 기록된 엔시에서 루갈 통치로의 전환은 우루카기나가 닝기르수로부터 직접 위임을 주장하며 "이전 시대의 법령을 회복"하도록 정당화한 왕권 법적 권위의 확장을 수반했다 -- 이는 법적 개혁을 위한 신적 인가의 초기 사례이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG/1280px-P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG" alt="함무라비 법전 비석 윗부분 부조. 왕이 태양신 샤마시에게서 권위를 받는 장면이다." loading="lazy" />
+<figcaption>함무라비 법전 비석 윗부분 부조. 왕이 태양신 샤마시에게서 권위를 받는 장면이다.<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 이집트 파라오의 신성
 
 이집트는 고대 세계에서 가장 절대적인 형태의 신적 왕권을 발전시켰다. 신의 관리인 역할을 한 메소포타미아 통치자와 달리, 파라오 자체가 신이었다 -- 호루스의 살아 있는 화신이자 라의 아들이며, 죽음 이후 오시리스와 동일시되었다. 이 신학은 은유가 아니라 이집트 법과 통치의 기본적인 헌법 원칙을 구성했다. 피라미드 텍스트(기원전 약 2400-2300년)는 이집트 종교 문헌의 가장 오래된 현존 문서로서, 왕의 신적 본질을 명시적인 법적 용어로 표현한다: 파라오는 "위대한 신"(ntr aa)으로서, 그의 말이 곧 법인 이유는 그것이 신성 자체의 발화이기 때문이다.
@@ -59,6 +65,11 @@ lastUpdated: "2026-03-16"
 황제 주권을 결정화한 법적 교리는 울피아누스가 언급한 왕법(lex regia)이었다(Digest 1.4.1): "군주가 결정한 것은 법의 효력을 갖는다, 왜냐하면 그의 대권에 관해 제정된 왕법에 의해 인민이 자신의 모든 대권과 권한을 그에게 이전하였기 때문이다"(Quod principi placuit legis habet vigorem, cum lege regia, quae de imperio eius lata est, populus ei et in eum omne suum imperium et potestatem concessit). 이 정식화는 황제 권위를 인민의 위임에 기초시키는 동시에 실질적으로 절대적으로 만들었다.
 
 콘스탄티누스 이후의 변화는 황제 권위와 기독교 신학을 융합시켰다. 카이사레아의 에우세비우스의 Vita Constantini(약 337년)는 기독교 황제를 지상에서 신의 대리인으로 제시하여, 신의 천상 왕국을 거울삼아 지상 제국을 통치하는 것으로 묘사했다. 유스티니아누스 1세(재위 527-565년)는 Corpus Juris Civilis에서 이 종합을 논리적 결론으로 이끌었다. 신법 6조(535년)는 사제직과 황제권을 "인간에 대한 신의 두 가지 가장 큰 선물"이라 선언했으며, 법학제요(I.2.6)는 인민이 왕법을 통해 모든 권위를 황제에게 이전했기 때문에 황제의 입법적 의지가 법의 효력을 가진다고 확인했다. 학설휘찬의 편찬은 이러한 교리를 보존하고 체계화하여, 중세 및 근세 주권 이론이 구축될 텍스트적 기반을 만들어냈다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Statue-Augustus.jpg/1280px-Statue-Augustus.jpg" alt="로마 초대 황제 아우구스투스의 프리마 포르타 조각상(바티칸 박물관)." loading="lazy" />
+<figcaption>로마 초대 황제 아우구스투스의 프리마 포르타 조각상(바티칸 박물관).<span class="credit">Till Niermann, <a href="https://commons.wikimedia.org/wiki/File:Statue-Augustus.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 동아시아법
 
@@ -106,6 +117,11 @@ lastUpdated: "2026-03-16"
 
 프랑스 이론가 Jacques-Bénigne Bossuet는 Politique tirée des propres paroles de l'Écriture Sainte(성서의 말씀에서 도출된 정치학, 1709년 사후 출판)에서 신권에 관한 가장 체계적인 서술을 표명했다. 보쉬에는 성서로부터 왕권이 신성하고(왕은 "신의 봉사자"), 부성적이고(아버지의 권위를 모델로), 절대적이며(어떤 세속적 법정에도 종속되지 않고), 이성에 종속된다(왕은 법과 정의에 따라 통치해야 한다)고 주장했다. 절대적 권위와 이성적 제약 사이의 명백한 모순은 자의적 정부(비합법적)와 절대적 정부(관할권에서 무제한이지만 이성과 신법에 의해 통치되는) 사이의 보쉬에의 구분으로 해결되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/James_I_of_England_by_Daniel_Mytens.jpg/1280px-James_I_of_England_by_Daniel_Mytens.jpg" alt="『자유 군주국의 참된 법』(1598)을 쓴 잉글랜드 왕 제임스 1세. 다니엘 마이텐스 작(1621)." loading="lazy" />
+<figcaption>『자유 군주국의 참된 법』(1598)을 쓴 잉글랜드 왕 제임스 1세. 다니엘 마이텐스 작(1621).<span class="credit">Daniël Mijtens, <a href="https://commons.wikimedia.org/wiki/File:James_I_of_England_by_Daniel_Mytens.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 보통법의 기원
 
 ### 앵글로색슨의 신성 왕권
@@ -123,6 +139,11 @@ lastUpdated: "2026-03-16"
 ### 헌법적 타협
 
 권리장전 1689와 왕위계승법 1701은 영국 신권 이론의 입헌 군주정으로의 전환을 완성했다. 왕위계승법은 의회 법률과 종교적 자격(가톨릭교도와 가톨릭교도와 결혼한 자의 배제)에 따라 계승을 규율함으로써, 왕관이 무제한의 신권이 아닌 법 아래에서 보유된다는 원칙을 확정적으로 확립했다. 윌리엄 블랙스톤은 영국법 주석서(Commentaries on the Laws of England, 1765-69)에서 결과적 헌법적 입장을 요약했다: "더욱이 왕은 잘못을 행할 수 없을 뿐만 아니라, 잘못을 생각할 수조차 없다; 그는 결코 부적절한 것을 의미할 수 없다; 그에게는 어리석음도 약점도 없다"(I.iii) -- 이 정식화는 왕의 완전성이라는 의제를 보존하면서도 실질적 권위를 의회에 대해 책임을 지는 장관들에게 위치시켰다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/English_Bill_of_Rights_of_1689.jpg" alt="왕의 과세권과 법률 정지권을 의회 동의 아래 둔 1689년 권리장전." loading="lazy" />
+<figcaption>왕의 과세권과 법률 정지권을 의회 동의 아래 둔 1689년 권리장전.<span class="credit">Parliament of the United Kingdom, <a href="https://commons.wikimedia.org/wiki/File:English_Bill_of_Rights_of_1689.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 역사적 의의와 현대적 유산
 

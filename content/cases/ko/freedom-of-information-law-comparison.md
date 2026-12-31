@@ -4,7 +4,8 @@ name: "정보자유: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["미디어법", "행정법", "투명성법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/US_National_Archives_Building.jpg/1280px-US_National_Archives_Building.jpg"
+imageCredit: "David Samuel, <a href=\"https://commons.wikimedia.org/wiki/File:US_National_Archives_Building.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_information"
 lastUpdated: "2026-03-11"
@@ -98,6 +99,11 @@ lastUpdated: "2026-03-11"
 
 **Milner v. Department of the Navy, 562 U.S. 562 (2011):** 대법원은 면제 사유 2를 내부 인사 규칙 및 관행에 관한 기록으로만 한정하여, 공개 시 법률 우회 위험이 있을 때 정보 비공개를 허용하던 보다 광범위한 "High 2" 해석을 거부하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 정부정보서비스실(OGIS)
 
 국립기록관리청 소속으로 2007년 OPEN Government Act에 의해 설립된 OGIS는 연방 FOIA 옴부즈만 역할을 수행한다. OGIS는 기관의 법 준수를 검토하고, 청구인과 기관 간 분쟁을 중재하며, 정책 개선을 권고한다. 그러나 OGIS의 결정은 자문적이며 구속력이 없다.
@@ -163,9 +169,19 @@ IFG의 수수료 체계는 접근에 대한 억제 수단으로 비판받아 왔
 
 **Társaság a Szabadságjogokért v. Hungary (Application No. 37374/05, 2009년 4월 14일 판결):** 재판소는 헝가리가 헌법재판소에 제출된 헌법소원에 대한 NGO의 접근 요청을 거부한 것이 제10조 위반이라고 판단하면서, 국가가 공익 사안에 관한 정보 수집에 장애를 만들었다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 청사" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 청사<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### EU Regulation 1049/2001
 
 유럽의회, 이사회 및 위원회 문서에 대한 공적 접근에 관한 Regulation (EC) No 1049/2001은 다음을 규정한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="유럽연합 집행위원회 본부인 브뤼셀 베를레몽 빌딩" loading="lazy" />
+<figcaption>유럽연합 집행위원회 본부인 브뤼셀 베를레몽 빌딩<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - 모든 EU 시민 또는 거주자는 EU 기관의 문서에 접근할 권리를 가진다
 - 세 가지 범주의 예외: 공익(공공안보, 국방, 국제관계, 재정정책, 법원 절차, 수사), 개인정보 보호 및 상업적 이익, 의사결정 과정 보호

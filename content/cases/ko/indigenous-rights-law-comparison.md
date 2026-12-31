@@ -4,7 +4,8 @@ name: "원주민 권리: 다관할권 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["헌법", "인권", "소수자 권리"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Delegates_from_34_tribes_in_front_of_Creek_Council_House%2C_Indian_Territory%2C_1880_-_NARA_-_519141.jpg/1280px-Delegates_from_34_tribes_in_front_of_Creek_Council_House%2C_Indian_Territory%2C_1880_-_NARA_-_519141.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Delegates_from_34_tribes_in_front_of_Creek_Council_House,_Indian_Territory,_1880_-_NARA_-_519141.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Indigenous_rights"
 lastUpdated: "2026-03-11"
@@ -79,6 +80,11 @@ lastUpdated: "2026-03-11"
 
 대법원은 5대 4로 의회가 오클라호마주 내 머스코기(크리크) 네이션의 보호구역을 폐지한 적이 없다고 판시하여, 오클라호마주 동부 상당 부분이 연방 형사법 적용상 "인디언 영토"로 남아 있음을 확인하였다. 이 판결은 형사 관할권, 부족 권한, 조약 기반 권리 인정에 중대한 영향을 미쳤다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Muscogee_%28Creek%29_Nation_Council_House.jpg/1280px-Muscogee_%28Creek%29_Nation_Council_House.jpg" alt="오클라호마주 오크멀기의 크리크 의회당" loading="lazy" />
+<figcaption>머스코기(크리크) 네이션의 옛 의사당인 오크멀기의 크리크 의회당. McGirt v. Oklahoma(2020)는 이 부족의 보호구역가 해체된 적이 없다고 판단했다.<span class="credit">Rdlogan05, <a href="https://commons.wikimedia.org/wiki/File:Muscogee_(Creek)_Nation_Council_House.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 식민지 역사와 배상
@@ -97,6 +103,11 @@ lastUpdated: "2026-03-11"
 
 독일 박물관들은 베닌 브론즈를 포함하여 식민지 시대에 수집된 상당한 규모의 유물 컬렉션을 보유하고 있다. 2022년 독일은 역사상 최대 규모의 식민지 시대 유물 반환 중 하나로 1,100점 이상의 베닌 브론즈의 소유권을 나이지리아에 이전하였다. 독일박물관협회의 식민지 맥락 소장품 취급 지침(2018년, 2021년 개정)은 식민지 시대 소장품의 식별, 연구, 잠재적 반환을 위한 체계를 제공한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Benin_Bronzes%2C_Horniman_Museum.jpg/1280px-Benin_Bronzes%2C_Horniman_Museum.jpg" alt="전시 중인 베닌 브론즈" loading="lazy" />
+<figcaption>런던에서 전시 중인 베닌 브론즈. 독일은 2022년 1,100점이 넘는 베닌 브론즈의 소유권을 나이지리아에 이전했다.<span class="credit">Mike Peel, <a href="https://commons.wikimedia.org/wiki/File:Benin_Bronzes,_Horniman_Museum.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 유럽인권재판소 및 EU / 국제
 
 ### 유엔 원주민권리선언(UNDRIP, 2007년)
@@ -109,6 +120,11 @@ lastUpdated: "2026-03-11"
 - 전통적 토지, 영토, 자원에 대한 권리(제25-27조)
 - 원주민에게 영향을 미치는 입법적 또는 행정적 조치의 채택 전 자유롭고 사전적이며 충분한 정보에 입각한 동의(FPIC)(제19조)
 - 몰수되거나 수용된 토지, 영토, 자원에 대한 구제 권리(제28조)
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/United_Nations_General_Assembly_Hall_%283%29.jpg/1280px-United_Nations_General_Assembly_Hall_%283%29.jpg" alt="유엔 총회 회의장" loading="lazy" />
+<figcaption>유엔 총회 회의장. 총회는 2007년 9월 13일 144개국의 찬성으로 원주민 권리 선언(UNDRIP)을 채택했다.<span class="credit">Basil D Soufi, <a href="https://commons.wikimedia.org/wiki/File:United_Nations_General_Assembly_Hall_(3).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### ILO 제169호 협약(1989년)
 
@@ -149,6 +165,11 @@ EU는 원주민 권리를 여러 정책 분야에 통합하였다:
 ### 진실과 화해
 
 모든 관할권은 각기 다른 방식으로 역사적 정의에 관여한다. 한국의 제주 4.3 진실위원회, 독일의 헤레로 및 나마 제노사이드 인정, 미국의 다양한 합의법과 진실 규명 활동은 원주민 또는 소외 공동체에 대한 역사적 잘못을 다루는 상이한 접근법을 반영한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Jeju_4.3_Peace_Park_-_Memorial_Hall.jpg/1280px-Jeju_4.3_Peace_Park_-_Memorial_Hall.jpg" alt="제주4·3평화공원 기념관" loading="lazy" />
+<figcaption>2000년 출범한 제주 4·3사건 진상규명위원회 이후 조성된 제주4·3평화공원.<span class="credit">GtDX8NNO3Efn2oF6q0s3, <a href="https://commons.wikimedia.org/wiki/File:Jeju_4.3_Peace_Park_-_Memorial_Hall.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 연표
 

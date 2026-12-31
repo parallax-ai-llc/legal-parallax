@@ -4,7 +4,8 @@ name: "有机认证：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["农业法", "消费者保护", "食品安全"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Organic-vegetable-cultivation.jpeg/1280px-Organic-vegetable-cultivation.jpeg"
+imageCredit: "Hajhouse, <a href=\"https://commons.wikimedia.org/wiki/File:Organic-vegetable-cultivation.jpeg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Organic_certification"
 lastUpdated: "2026-03-11"
@@ -70,6 +71,11 @@ lastUpdated: "2026-03-11"
 
 **认可认证代理：** NOP认可公共和私人实体作为认证代理。截至2025年，约有80个认证代理获得认可，包括Oregon Tilth、California Certified Organic Farmers（CCOF）和Quality Assurance International等国内组织，以及在120多个国家运营的国外认证代理。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/bc/National_Organic_Program.jpg" alt="USDA有机认证标志" loading="lazy" />
+<figcaption>由国家有机计划(NOP)管理的USDA有机认证标志。<span class="credit">U.S. Department of Agriculture, <a href="https://commons.wikimedia.org/wiki/File:National_Organic_Program.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 标识类别
 
 | 类别 | 有机成分含量 | 允许标识 |
@@ -79,6 +85,11 @@ lastUpdated: "2026-03-11"
 | "含有机[成分]制成" | 70-95%有机成分 | 可列出最多3种有机成分；不得使用USDA标志 |
 | 低于70%有机 | 低于70%有机成分 | 仅可在信息面板中列出有机成分 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Organic_Apples_Pateros_WA_cropped.jpg" alt="华盛顿州帕特罗斯的有机苹果" loading="lazy" />
+<figcaption>华盛顿州帕特罗斯种植的有机苹果。<span class="credit">Christopher Thomas, <a href="https://commons.wikimedia.org/wiki/File:Organic_Apples_Pateros_WA_cropped.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 《加强有机执法规则》（2024年）
 
 美国农业部于2023年1月19日发布了《加强有机执法》（SOE）最终规则，要求2024年3月19日前全面合规。该规则是NOP建立以来最重大的有机法规更新，解决了有机供应链中发现的欺诈漏洞：
@@ -87,6 +98,11 @@ lastUpdated: "2026-03-11"
 - **供应链可追溯性：** 供应链中所有经认证的经营者必须保存足以验证从农场到最终销售的有机完整性的记录。
 - **突击检查：** 认证代理每年必须对其至少5%的认证经营者进行突击检查。
 - **欺诈调查权限：** NOP对未经认证实体发布虚假有机声明进行调查和执法的权限得到加强。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/06/Organic_cattle_in_Ohio%2C_United_States.jpg" alt="俄亥俄州农场放牧的有机牛" loading="lazy" />
+<figcaption>俄亥俄州认证农场的有机牛。USDA有机认证既适用于农作物，也适用于牲畜。<span class="credit">U.S. Department of Agriculture, <a href="https://commons.wikimedia.org/wiki/File:Organic_cattle_in_Ohio,_United_States.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 处罚
 
@@ -135,6 +151,11 @@ OFPA授权对任何明知将不符合NOP标准的产品作为有机产品销售�
 ### 市场背景
 
 德国拥有欧洲最大的有机市场，2023年零售额超过150亿欧元。德国联邦政府的农业政策战略目标是到2030年有机农业面积达到30%，2024年约为农业用地的14%。该目标通过共同农业政策（CAP）战略计划得到支持，为有机转换和维护提供面积补贴。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Share_of_arable_land_which_is_organic%2C_2022.png/1280px-Share_of_arable_land_which_is_organic%2C_2022.png" alt="2022年有机耕地占比世界地图" loading="lazy" />
+<figcaption>2022年各国耕地中有机耕地所占比例(Our World in Data)。<span class="credit">Our World in Data, <a href="https://commons.wikimedia.org/wiki/File:Share_of_arable_land_which_is_organic,_2022.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 欧洲人权法院/欧盟
 

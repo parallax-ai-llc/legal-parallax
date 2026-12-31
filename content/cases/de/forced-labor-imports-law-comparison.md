@@ -4,7 +4,8 @@ name: "Einfuhrverbote für Zwangsarbeitserzeugnisse: Rechtsvergleich"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Handelsrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/U_S_Customs_%26_Border_Protection_Port_of_New_York_-_Newark_Resumes_Vessel_and_Cargo_Container_Inspection_Following_Hurricane_Sandy_%288167655254%29.jpg/1280px-U_S_Customs_%26_Border_Protection_Port_of_New_York_-_Newark_Resumes_Vessel_and_Cargo_Container_Inspection_Following_Hurricane_Sandy_%288167655254%29.jpg"
+imageCredit: "CBP Photography, <a href=\"https://commons.wikimedia.org/wiki/File:U_S_Customs_%26_Border_Protection_Port_of_New_York_-_Newark_Resumes_Vessel_and_Cargo_Container_Inspection_Following_Hurricane_Sandy_(8167655254).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Forced_labour"
 lastUpdated: "2026-03-16"
@@ -114,6 +115,11 @@ Die CBP setzt Section 307 durch zwei Hauptinstrumente durch:
 
 Der UFLPA, in Kraft seit 21. Juni 2022, stellt die weltweit aggressivste handelspolitische Maßnahme gegen Zwangsarbeit dar:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="Westfassade des Kapitols der Vereinigten Staaten, Sitz des Kongresses" loading="lazy" />
+<figcaption>Westfassade des Kapitols der Vereinigten Staaten, Sitz des Kongresses<span class="credit">Architect of the Capitol (derivative work: O.J.), <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Widerlegbare Vermutung:** Alle Waren, die ganz oder teilweise in der Uigurischen Autonomen Region Xinjiang (XUAR) Chinas oder von auf der UFLPA-Entitätenliste aufgeführten Stellen abgebaut, hergestellt oder produziert werden, gelten als Produkte von Zwangsarbeit und sind von der Einfuhr verboten.
 
 **UFLPA-Entitätenliste:** Geführt von der Forced Labor Enforcement Task Force (FLETF), vorsitzend durch das DHS und mit Beteiligung der Ministerien für Außenpolitik, Finanzen, Handel, Justiz, Arbeit sowie des Büros des US-Handelsbeauftragten. Ab 2024 umfasst die Entitätenliste:
@@ -195,6 +201,11 @@ Deutschland wird als größte Einfuhrwirtschaft der EU ein wichtiger Umsetzer de
 
 Die Verordnung über das Verbot von mit Zwangsarbeit hergestellten Produkten auf dem Unionsmarkt, angenommen am 19. November 2024, etabliert das erste eigenständige Instrument der EU zum Verbot von Zwangsarbeitserzeugnissen auf dem Binnenmarkt. Die Verordnung ergänzt bestehende Instrumente (CSDDD, EU-Konfliktmineralienverordnung), indem sie einen Durchsetzungsmechanismus schafft, der speziell auf Produkte abzielt, anstatt Sorgfaltspflichten für Unternehmen aufzuerlegen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission" loading="lazy" />
+<figcaption>Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Verbot
 
 Artikel 3 begründet ein umfassendes Verbot: Wirtschaftsakteure dürfen keine Produkte auf dem EU-Markt in Verkehr bringen oder bereitstellen oder aus der EU ausführen, die unter Einsatz von Zwangsarbeit hergestellt wurden. Das Verbot umfasst:
@@ -267,9 +278,19 @@ Die EU-Zollbehörde wird die grenzüberschreitende Durchsetzung koordinieren und
 
 Die Verordnung setzt die Verpflichtungen der EU aus dem ILO-Übereinkommen Nr. 29 und seinem Protokoll von 2014 (P029) um, das den internationalen Rahmen stärkte, indem es Staaten verpflichtete, wirksame Maßnahmen zur Verhütung von Zwangsarbeit, zum Schutz der Opfer und zur Gewährleistung des Zugangs zu Rechtsmitteln zu ergreifen. Das Protokoll trat am 9. November 2016 in Kraft und wurde von allen EU-Mitgliedstaaten ratifiziert.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ILO_Geneva.JPG/1280px-ILO_Geneva.JPG" alt="Hauptsitz der Internationalen Arbeitsorganisation in Genf" loading="lazy" />
+<figcaption>Hauptsitz der Internationalen Arbeitsorganisation in Genf<span class="credit">BiiJii, <a href="https://commons.wikimedia.org/wiki/File:ILO_Geneva.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### EMRK-Bestimmungen zur Zwangsarbeit
 
 Artikel 4 der EMRK verbietet Sklaverei und Zwangsarbeit. Der EGMR hat diese Bestimmung weit ausgelegt:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Siliadin gegen Frankreich (2005):** Der EGMR entschied, dass Frankreich Artikel 4 verletzt hatte, indem es keinen angemessenen strafrechtlichen Schutz gegen häusliche Leibeigenschaft gewährte, und etablierte positive Verpflichtungen zur Kriminalisierung und wirksamen Verfolgung von Zwangsarbeit.
 

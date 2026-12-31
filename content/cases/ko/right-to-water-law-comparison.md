@@ -4,7 +4,8 @@ name: "물에 대한 권리: 관할권별 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법적 분석", "비교법", "인권법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Communal_tap_for_drinking_water_%282941731238%29.jpg/1280px-Communal_tap_for_drinking_water_%282941731238%29.jpg"
+imageCredit: "SuSanA Secretariat, <a href=\"https://commons.wikimedia.org/wiki/File:Communal_tap_for_drinking_water_(2941731238).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Human_right_to_water_and_sanitation"
 lastUpdated: "2026-03-16"
@@ -81,6 +82,11 @@ lastUpdated: "2026-03-16"
 
 미시간주 플린트 수질 위기(2014-2019)에서 도시의 수원이 적절한 부식 방지 처리 없이 플린트 강으로 전환되어 10만 명 이상의 주민에게 영향을 미치는 납 오염이 발생하였으며, 이는 미국 물에 대한 권리 담론의 결정적 계기가 되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Flint-water-treatment-plant-tower.jpg/1280px-Flint-water-treatment-plant-tower.jpg" alt="플린트 정수장의 급수탑." loading="lazy" />
+<figcaption>플린트 정수장의 급수탑.<span class="credit">U.S. Environmental Protection Agency, <a href="https://commons.wikimedia.org/wiki/File:Flint-water-treatment-plant-tower.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Concerned Pastors for Social Action v. Khouri, No. 16-10277 (E.D. Mich. 2016):** 원고들은 플린트의 오염된 물이 수정헌법 제14조에 따른 적법절차 및 평등보호 권리를 침해하였다고 주장하였다. 법원은 일부 청구를 진행시켰으나, 독립적인 헌법적 깨끗한 물에 대한 권리를 확립하지는 않았다. 제6순회법원의 후속 판결은 일부 정부 관리에 대해 면책특권을 인정하면서도 일부 청구를 진행시켰다.
 
 **플린트 수질 소송(In re Flint Water Cases, No. 5:16-cv-10444, E.D. Mich.):** 6억 2,600만 달러의 합의(2021년 승인)에 이른 통합 집단소송으로, 80%가 납 노출로 영향을 받은 아동에게 배분되었다. 미시간주 역사상 최대 규모의 이 합의는 헌법적 권리가 아닌 주 불법행위 청구에 기반하였다.
@@ -154,6 +160,11 @@ lastUpdated: "2026-03-16"
 
 2020년 12월 16일 채택된 개정 음용수 지침은 물에 대한 인권을 명시적으로 언급하는 최초의 EU 입법이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Drinking_water.jpg" alt="수돗물 식수." loading="lazy" />
+<figcaption>수돗물 식수.<span class="credit">Alex Anlicker, <a href="https://commons.wikimedia.org/wiki/File:Drinking_water.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 - **전문 제2항:** "유럽의회는 위원회와 회원국에 물과 위생에 대한 권리를 인권으로 인정할 것을 요구하였다."
 - **제16조(인간 소비용 물에 대한 접근):** 회원국은 모든 사람, 특히 취약하고 소외된 집단의 물에 대한 접근을 개선하거나 유지하기 위해 필요한 조치를 취해야 한다. 회원국은 접근이 없거나 제한적인 사람들, 특히 취약하고 소외된 집단의 접근을 개선하기 위한 조치를 식별하고 취해야 한다.
 - **제16조 제2항:** 회원국은 수도 서비스의 가격이 경제적으로 감당 가능하여 사람들이 물에 대한 접근을 방해받지 않도록 보장해야 한다.
@@ -164,6 +175,11 @@ lastUpdated: "2026-03-16"
 ECHR은 물에 대한 특정 권리를 포함하지 않으나, 법원은 여러 협약 조항에 따라 물 접근을 다루어 왔다:
 
 **제3조(비인간적 처우 금지):** Hristovi v. Bulgaria (Application No. 42697/05, 2012)에서, 법원은 당국이 로마 정착지에 대한 수도 공급을 차단한 것에 대해 제3조 위반을 인정하여, 의도적인 물 접근 박탈이 비인간적 처우에 해당한다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소." loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **제8조(사생활 및 가정생활 존중권):** Dubetska and Others v. Ukraine (Application No. 30499/03, 2011)에서, 법원은 석탄 채굴 작업이 신청인의 수원을 오염시키고 국가가 영향받은 지역사회를 보호하기 위한 적절한 조치를 취하지 못한 경우 제8조 위반을 인정하였다. 법원은 심각한 환경 오염이 개인의 안녕에 영향을 미치고 자신의 주거를 향유하는 것을 방해할 수 있다고 판시하였다.
 

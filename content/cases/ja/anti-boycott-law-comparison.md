@@ -4,7 +4,8 @@ name: "反ボイコット法：各法域間の法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["通商法", "憲法", "国際関係"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Lotte_Mart_Beijing.jpg/1280px-Lotte_Mart_Beijing.jpg"
+imageCredit: "Kelapstick, <a href=\"https://commons.wikimedia.org/wiki/File:Lotte_Mart_Beijing.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Boycott"
 lastUpdated: "2026-03-11"
@@ -29,6 +30,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国には特定の反ボイコット法はないが、競争法と外交的対応を通じてボイコット関連行為に対処している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Thaad_missile_and_launcher.jpg/1280px-Thaad_missile_and_launcher.jpg" alt="THAAD迎撃ミサイルの発射。2017年の韓国配備は、中国による韓国製品・観光の非公式なボイコットを招いた。" loading="lazy" />
+<figcaption>THAAD迎撃ミサイルの発射。2017年の韓国配備は、中国による韓国製品・観光の非公式なボイコットを招いた。<span class="credit">National Missile Defense, <a href="https://commons.wikimedia.org/wiki/File:Thaad_missile_and_launcher.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### THAAD紛争（2017年）
 
@@ -58,6 +64,11 @@ lastUpdated: "2026-03-11"
 
 ドイツのボイコットへのアプローチはナチス時代のボイコットの歴史的トラウマと差別的経済排除の防止への取り組みによって形成されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/Bundesarchiv_Bild_102-14468%2C_Berlin%2C_NS-Boykott_gegen_j%C3%BCdische_Gesch%C3%A4fte.jpg" alt="1933年4月1日、ベルリンでナチスのユダヤ人商店ボイコットを強いる突撃隊（SA）隊員。" loading="lazy" />
+<figcaption>1933年4月1日、ベルリンでナチスのユダヤ人商店ボイコットを強いる突撃隊（SA）隊員。<span class="credit">Bundesarchiv, Bild 102-14468 / Georg Pahl / CC-BY-SA 3.0, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-14468%2C_Berlin%2C_NS-Boykott_gegen_j%C3%BCdische_Gesch%C3%A4fte.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **1933年ボイコットの歴史的文脈：** 1933年4月1日のナチス党によるユダヤ人事業のボイコット組織（Boykott jüdischer Geschäfte）は、ドイツにおけるボイコットに関する法的・政治的言説の決定的な参照点であり続けている。
 
 **連邦議会BDS決議（2019年）：** 2019年5月17日、連邦議会はBDS運動を反ユダヤ主義的であると宣言し、そのボイコット戦術をナチス時代の「ユダヤ人から買うな」キャンペーンと比較する法的拘束力のない決議を採択。法的には非拘束的だが、多数の自治体がBDS関連イベントへの公共スペースの貸出を拒否するなど、重大な実際的効果を有している。
@@ -67,6 +78,11 @@ lastUpdated: "2026-03-11"
 ### EUブロッキング法——Regulation (EC) No 2271/96
 
 EU域内の者に対し第三国が課す特定の域外的制裁（具体的にはイランおよびキューバに対する米国の二次制裁を対象）の遵守を禁止。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所（人権宮）。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所（人権宮）。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Bank Melli Iran v. Telekom Deutschland (Case C-124/20, CJEU 2021年12月21日判決)：** CJEUはブロッキング法がEU事業者に制裁対象事業体との取引関係の維持を義務づけるものではないが、米国の二次制裁に遵守するためだけの契約解除を禁止すると判示した。
 

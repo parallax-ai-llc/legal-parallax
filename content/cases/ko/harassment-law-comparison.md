@@ -4,7 +4,8 @@ name: "괴롭힘: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["형법", "고용법", "시민권"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/ILO_building_in_Geneva_with_Sunset_and_Sal%C3%A8ve.JPG"
+imageCredit: "Biosthmors, <a href=\"https://commons.wikimedia.org/wiki/File:ILO_building_in_Geneva_with_Sunset_and_Sal%C3%A8ve.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Harassment"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ lastUpdated: "2026-03-11"
 
 **양진호 사건(2018):** 웹호스팅 회사 회장이 직원들을 체계적으로 학대하여 체포되었으며, 물리적 폭행과 강제적 모욕을 포함하였다. 이 사건은 직장 내 괴롭힘 입법의 필요성을 더욱 입증하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Boeing_747-8I_Korean_Air.jpg/1280px-Boeing_747-8I_Korean_Air.jpg" alt="대한항공 여객기. 2014년 대한항공 &quot;땅콩 회항&quot; 사건은 갑질을 사회 문제로 부각시켰다." loading="lazy" />
+<figcaption>대한항공 여객기. 2014년 대한항공 &quot;땅콩 회항&quot; 사건은 갑질을 사회 문제로 부각시켰다.<span class="credit">Ziongarage, <a href="https://commons.wikimedia.org/wiki/File:Boeing_747-8I_Korean_Air.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 온라인 괴롭힘
 
 한국은 다음을 통해 온라인 괴롭힘에 대처하였다:
@@ -93,6 +99,11 @@ lastUpdated: "2026-03-11"
 **Burlington Industries v. Ellerth, 524 U.S. 742 (1998) 및 Faragher v. City of Boca Raton, 524 U.S. 775 (1998):** 법원은 사용자 책임에 대한 두 가지 기준을 확립하였다:
 - 괴롭힘이 유형적 고용 조치로 귀결되는 경우: 사용자는 엄격 책임
 - 유형적 조치가 없는 경우: 사용자가 (1) 괴롭힘을 예방하고 시정하기 위해 합리적 주의를 기울였으며, (2) 근로자가 예방적 또는 시정적 기회를 불합리하게 이용하지 않았음을 입증하지 않는 한 책임
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg/1280px-Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg" alt="1964년 민권법에 서명하는 린든 B. 존슨 대통령. 이 법 제7편이 미국 직장 내 괴롭힘 법리의 토대다." loading="lazy" />
+<figcaption>1964년 민권법에 서명하는 린든 B. 존슨 대통령. 이 법 제7편이 미국 직장 내 괴롭힘 법리의 토대다.<span class="credit">Cecil Stoughton, White House Press Office (WHPO), <a href="https://commons.wikimedia.org/wiki/File:Lyndon_Johnson_signing_Civil_Rights_Act,_July_2,_1964.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 형사적 괴롭힘
 
@@ -129,6 +140,11 @@ lastUpdated: "2026-03-11"
 
 **제12조 -- 사용자의 의무:** 사용자는 예방 조치, 교육, 고충처리 메커니즘을 포함하여 근로자를 괴롭힘으로부터 보호하기 위한 조치를 취해야 한다. 조치를 취하지 않으면 AGG 제15조에 따른 손해배상 책임이 발생할 수 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="2006년 일반평등대우법을 제정한 연방의회가 있는 베를린 제국의회 의사당." loading="lazy" />
+<figcaption>2006년 일반평등대우법을 제정한 연방의회가 있는 베를린 제국의회 의사당.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 형사 조항
 
 **형법 제185조 -- 모욕(Beleidigung):** "모욕은 2년 이하의 자유형 또는 벌금형에 처한다." 이 조항은 언어적 폭언, 음란한 몸짓, 기타 개인의 존엄성을 겨냥한 행위를 포괄한다.
@@ -164,6 +180,11 @@ lastUpdated: "2026-03-11"
 **제8조 -- 사생활:** 개인의 심리적 온전성에 영향을 미치는 괴롭힘은 제8조에 해당한다.
 
 **Söderman v. Sweden(신청번호 5786/08, 대재판부 2013년 11월 12일 판결):** 대재판부는 국가가 제8조에 따라 사인의 침해로부터 개인을 보호할 적극적 의무가 있으며, 이는 괴롭힘에 대한 효과적 형법 구제를 포함한다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 대법정." loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 대법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU 괴롭힘 방지 체계
 

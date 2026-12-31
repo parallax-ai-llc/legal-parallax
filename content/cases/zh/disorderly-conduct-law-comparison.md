@@ -4,7 +4,8 @@ name: "扰乱公共秩序罪：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "公共秩序", "宪法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/24/Police_and_protesters_-_geograph.org.uk_-_6294984.jpg"
+imageCredit: "David Lally, <a href=\"https://commons.wikimedia.org/wiki/File:Police_and_protesters_-_geograph.org.uk_-_6294984.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Disorderly_conduct"
 lastUpdated: "2026-03-11"
@@ -73,6 +74,11 @@ lastUpdated: "2026-03-11"
 
 **宪法法院2014헌가3号判决（2018年）：**法院废除了禁止在国会大厦100米范围内集会的全面禁令，认定其为对集会权利的违宪限制。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Korea_Candlelight_Protest_05.jpg/1280px-Korea_Candlelight_Protest_05.jpg" alt="依《集会和示威法》举行的2016年首尔市中心烛光集会" loading="lazy" />
+<figcaption>依《集会和示威法》举行的2016年首尔市中心烛光集会<span class="credit">Jirangmoon, <a href="https://commons.wikimedia.org/wiki/File:Korea_Candlelight_Protest_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 法律框架
@@ -94,6 +100,11 @@ lastUpdated: "2026-03-11"
 **Chaplinsky v. New Hampshire, 315 U.S. 568 (1942)：**法院确立了"挑衅言辞"——"仅凭其表述本身即可造成伤害或倾向于引发即时的治安违反"的言辞——不受第一修正案保护。然而，后续案件大幅缩小了这一例外的范围。
 
 **Cohen v. California, 403 U.S. 15 (1971)：**法院推翻了对一名在法院内穿着印有"Fuck the Draft"字样外套者的扰乱公共秩序定罪，认定在没有证明意图煽动即时违法行为的情况下，政府不得惩罚冒犯性言辞的展示。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="在Coates案（1971年）和Papachristou案（1972年）中宣告模糊的游荡、滋扰条例无效的美国联邦最高法院" loading="lazy" />
+<figcaption>在Coates案（1971年）和Papachristou案（1972年）中宣告模糊的游荡、滋扰条例无效的美国联邦最高法院<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 种族差异
 
@@ -145,6 +156,11 @@ lastUpdated: "2026-03-11"
 - 当局必须对示威者采取以合作为基础的方式（kooperativer Ansatz）
 - 与抗议相关行为的刑事制裁必须作为最后手段
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Brokdorfdemo.jpg" alt="促成德国联邦宪法法院关于集会自由的里程碑式布罗克多夫裁定（1985年）的1981年布罗克多夫核电站抗议" loading="lazy" />
+<figcaption>促成德国联邦宪法法院关于集会自由的里程碑式布罗克多夫裁定（1985年）的1981年布罗克多夫核电站抗议<span class="credit">Leonce49 - Hans Weingartz, <a href="https://commons.wikimedia.org/wiki/File:Brokdorfdemo.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR与欧盟
 
 ### 欧洲人权法院
@@ -162,6 +178,11 @@ ECHR在政治抗议和表达自由的背景下发展了关于扰乱公共秩序�
 **Kudrevičius and Others v. Lithuania (Application No. 37553/05, Grand Chamber Judgment of October 15, 2015)：**大审判庭审理了农民抗议堵塞公共道路的案件，认定虽然干扰是故意的，但所施加的刑事制裁不成比例。法院确立了"即使示威者未从事暴力行为，国内当局也应对和平集会表现出一定程度的容忍。"
 
 **Navalnyy and Yashin v. Russia (Application No. 76204/11, Judgment of December 4, 2014)：**法院认定反对派活动人士因参加政治抗议而被以扰乱公共秩序罪定罪违反了ECHR第10条和第11条。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院人权大厦" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院人权大厦<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧盟框架
 

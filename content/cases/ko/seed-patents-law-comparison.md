@@ -4,7 +4,8 @@ name: "종자 특허 및 식물 품종 보호: 국가 간 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "지식재산권"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Multicolor_soybeans_in_Hale_Township.jpg/1280px-Multicolor_soybeans_in_Hale_Township.jpg"
+imageCredit: "Nyttend, <a href=\"https://commons.wikimedia.org/wiki/File:Multicolor_soybeans_in_Hale_Township.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Plant_breeders%27_rights"
 lastUpdated: "2026-03-16"
@@ -60,6 +61,11 @@ lastUpdated: "2026-03-16"
 
 미국은 세계에서 가장 광범위한 식물 지식재산권 보호를 제공하며, 식물특허, 식물품종보호증서, 실용특허의 세 가지 중첩적 보호 형태를 제공한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/85/Pseudomonas_aeruginosa_01.jpg" alt="슈도모나스 세균. Diamond v. Chakrabarty(1980)는 유전자 조작된 슈도모나스 균주의 특허를 인정했다." loading="lazy" />
+<figcaption>슈도모나스 세균. Diamond v. Chakrabarty(1980)는 유전자 조작된 슈도모나스 균주의 특허를 인정했다.<span class="credit">CDC, <a href="https://commons.wikimedia.org/wiki/File:Pseudomonas_aeruginosa_01.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 1930년 식물특허법
 
 식물특허법(35 U.S.C. Sections 161-164)은 세계 최초로 식물에 대한 특허 보호를 부여한 법률이다. 이 법은 뚜렷하고 새로운 무성번식 식물(괴경번식 식물 제외)을 대상으로 한다. 식물특허는 타인이 해당 식물을 무성번식하거나 판매 또는 사용하는 것을 배제할 권리를 부여한다.
@@ -92,6 +98,11 @@ PVPA(7 U.S.C. Sections 2321-2583)는 USDA 산하 식물품종보호사무소가 
 
 독일은 UPOV 협약을 이행하는 식물품종보호법(Sortenschutzgesetz, SortSchG)을 통해 식물 품종 보호를 제공하며, 특허 보호는 특허법(Patentgesetz, PatG)과 유럽 특허 협약(EPC)에 의해 규율된다. 이 두 제도 간의 상호작용은 생물 소재에 대한 특허 보호의 경계에 관한 유럽 전체의 논쟁을 반영한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Bundessortenamt%2C_Hannover.jpg/1280px-Bundessortenamt%2C_Hannover.jpg" alt="독일 내 품종보호권을 부여하는 하노버의 연방품종청(Bundessortenamt)." loading="lazy" />
+<figcaption>독일 내 품종보호권을 부여하는 하노버의 연방품종청(Bundessortenamt).<span class="credit">Gerd Fahrenhorst, <a href="https://commons.wikimedia.org/wiki/File:Bundessortenamt,_Hannover.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 식물품종보호법 (Sortenschutzgesetz, SortSchG)
 
 연방식물품종관리청(Bundessortenamt)이 관장하는 독일 식물품종보호법은 DUS 기준과 신규성을 충족하는 보호 품종에 대해 육종가에게 배타적 권리를 부여한다. 보호 기간은 25년(홉, 감자, 포도 및 수목종은 30년)이다.
@@ -119,6 +130,11 @@ PVPA(7 U.S.C. Sections 2321-2583)는 USDA 산하 식물품종보호사무소가 
 ### UPOV 협약 체계
 
 국제식물신품종보호연맹(UPOV)은 식물 품종 보호의 국제 기준을 확립한다. 78개국과 EU가 가입한 1991년 개정법은 회원국에게 보호 품종에 대한 육종가의 배타적 권리를 부여하도록 요구하되, 사적/비상업적 사용 및 시험 목적 사용에 대한 의무적 예외와 자가보존 종자에 대한 선택적 예외를 조건으로 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0a/CPVO_%3Bqin_building.jpg" alt="EU 차원의 품종보호권을 관리하는 앙제의 유럽연합 식물품종청(CPVO)." loading="lazy" />
+<figcaption>EU 차원의 품종보호권을 관리하는 앙제의 유럽연합 식물품종청(CPVO).<span class="credit">CPVO communication, <a href="https://commons.wikimedia.org/wiki/File:CPVO_;qin_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **UPOV 1978 대 1991년 개정법:** 1978년 개정법은 더 넓은 농업인 특권(종자 보존에 대한 자동적 권리)을 제공하였으며 보호를 수확물까지 확대하지 않았다. 1991년 개정법은 농업인 특권을 선택적 예외로 축소하고, 보호를 수확물과 본질적 파생 품종으로 확대하며, 육종가의 권리를 강화하였다.
 
@@ -159,6 +175,11 @@ PVPA(7 U.S.C. Sections 2321-2583)는 USDA 산하 식물품종보호사무소가 
 ### 특허 대 PVP 보호
 
 검토된 관할권 간의 가장 근본적인 차이는 식물이 식물 품종 보호 외에 또는 그 대신 특허 보호를 받을 수 있는지 여부에 관한 것이다. 미국은 식물 품종에 대한 실용특허를 유일하게 허용하여 보존 종자 면제도 육종가 면제도 없는 가장 강력한 보호를 제공한다. EU와 그 회원국은 식물 품종을 특허 보호에서 명시적으로 제외하여, 의무적 육종가 면제와 선택적 농업인 특권이 있는 PVP 제도에 식물 품종에 대한 지식재산권을 한정한다. 한국은 식물 품종을 특허에서 제외하면서 생명공학 과정과 형질전환 구조에 대한 특허는 허용하는 유럽식 접근방식을 따른다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/PercySchmeiser2.jpg" alt="Monsanto Canada v. Schmeiser(2004) 사건의 피고인 캐나다 농부 퍼시 슈마이저." loading="lazy" />
+<figcaption>Monsanto Canada v. Schmeiser(2004) 사건의 피고인 캐나다 농부 퍼시 슈마이저.<span class="credit">José Lozano, European Photograpy Consultant for Roofnet Consulting, <a href="https://commons.wikimedia.org/wiki/File:PercySchmeiser2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 농업인 종자 보존권
 

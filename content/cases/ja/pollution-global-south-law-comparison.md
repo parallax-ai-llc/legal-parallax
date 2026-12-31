@@ -4,7 +4,8 @@ name: "汚染規制：グローバルサウス法比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "環境法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/Beijing_smog_comparison_August_2005.png"
+imageCredit: "Bobak, <a href=\"https://commons.wikimedia.org/wiki/File:Beijing_smog_comparison_August_2005.png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5\">CC BY-SA 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pollution"
 lastUpdated: "2026-03-17"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-17"
 
 インドの汚染法の枠組みは、植民地時代のニューサンス（迷惑行為）原則、独立後の立法、および拡張的な憲法解釈を通じて事実上環境基準を立法化してきた極めて活動的な司法を組み合わせている：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Low_visibility_due_to_Smog_at_New_Delhi_Railway_station_31st_Dec_2017_after_9AM_DSCN8829_1.jpg/1280px-Low_visibility_due_to_Smog_at_New_Delhi_Railway_station_31st_Dec_2017_after_9AM_DSCN8829_1.jpg" alt="2017年12月、スモッグで視界が悪化したニューデリー駅。" loading="lazy" />
+<figcaption>2017年12月、スモッグで視界が悪化したニューデリー駅。<span class="credit">Sumita Roy Dutta, <a href="https://commons.wikimedia.org/wiki/File:Low_visibility_due_to_Smog_at_New_Delhi_Railway_station_31st_Dec_2017_after_9AM_DSCN8829_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - **水質汚濁（防止および管理）法（1974年）：** インド初の汚染に特化した法令であり、中央汚染管理委員会（CPCB）および州汚染管理委員会（SPCBs）を設立した。排水基準の設定、汚染産業の設置・操業の同意権限、および閉鎖命令を含む執行権限を有する。
 - **大気汚染（防止および管理）法（1981年）：** CPCB/SPCB制度を大気質に拡張し、環境大気質基準および産業・車両の排出基準を確立した。
 - **環境（保護）法（1986年、EPA）：** ボパール事故後に制定された包括的法令であり、中央政府に広範な規則制定権を付与する。主要な下位法令には、危険廃棄物管理規則2016、環境影響評価通知2006、沿岸規制区域通知2019、および国家環境大気質基準2009が含まれる。
@@ -73,6 +79,11 @@ lastUpdated: "2026-03-17"
 - **M.C. Mehta v. Union of India（ガンジス川汚染、1987〜2017年）：** 30年にわたる一連の命令により、カンプルの汚染皮革工場の閉鎖、排水処理施設の設置、およびガンジス川の浄化を指示し、2億4,000万米ドル（2兆ルピー）の予算が配分されたNamami Gange計画（2014年）に至った。
 - **M.C. Mehta v. Union of India（車両汚染、1999年）：** 最高裁判所はデリーの全公共交通車両（バス、三輪車、タクシー）の圧縮天然ガス（CNG）への期限付き転換を命じ、デリーの大気質を変革し、技術的転換を命令する司法権力を確立した。
 - **NCRおよび隣接地域の大気質管理委員会法（2021年）：** デリーNCR地域のEPCA（環境汚染（防止・管理）局）に代わる法定委員会を設立し、大気質違反に対する最大1千万ルピーの罰金および最大5年の懲役を科す権限を有する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="ニューデリーのインド最高裁判所。" loading="lazy" />
+<figcaption>ニューデリーのインド最高裁判所。<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## アフリカ（ナイジェリアおよび南アフリカ）
 
@@ -129,6 +140,11 @@ lastUpdated: "2026-03-17"
 
 2015年11月5日、ミナスジェライス州マリアナのフンダォン尾鉱ダムの崩壊により4,370万立方メートルの鉄鉱石尾鉱が流出し、19名が死亡し、リオドーセ水系680kmが壊滅的被害を受けた。同ダムはVale S.A.とBHP Billitonの合弁事業であるSamarcoが操業していた。レノバ財団は2016年にSamarco、Vale、BHPと連邦・州政府間の行為調整合意（TAC）に基づき設立され、賠償と復元のためにBRL 200億（38億米ドル）が拠出された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Bento_Rodrigues%2C_Mariana%2C_Minas_Gerais_%2822828956680%29.jpg" alt="2015年のフンダン・ダム決壊で泥に埋まったミナスジェライス州マリアナのベント・ロドリゲス地区。" loading="lazy" />
+<figcaption>2015年のフンダン・ダム決壊で泥に埋まったミナスジェライス州マリアナのベント・ロドリゲス地区。<span class="credit">Rogério Alves/TV Senado, <a href="https://commons.wikimedia.org/wiki/File:Bento_Rodrigues,_Mariana,_Minas_Gerais_(22828956680).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 2019年1月25日、ブルマジーニョのコレゴ・ド・フェイジョン尾鉱ダムが崩壊し、270名が死亡した――ブラジル史上最悪の鉱業災害である。Vale S.A.は2021年2月にミナスジェライス州とBRL 376.8億（約70億米ドル）の和解に合意し、ラテンアメリカ史上最大の環境賠償合意となった。ValeおよびTÜV SÜDの従業員16名に対し、加重殺人（homicídio qualificado）の刑事告発がなされた。英国では、Municipio de Mariana v. BHP Group (2022) EWCA Civ 951の手続により、20万人超の原告が英国の裁判所でBHPを訴追することが認められた。
 
 ### 注目すべき判例
@@ -150,6 +166,11 @@ lastUpdated: "2026-03-17"
 ### 越境煙霧
 
 2015年のインドネシア煙霧危機は、主にスマトラ島およびカリマンタン島におけるオイルパーム・製紙用パルプ・プランテーション開発のための泥炭地・森林火災に起因する一連の越境汚染事象の中で最悪のものであった。危機はシンガポール、マレーシア、フィリピン、およびタイに影響を及ぼし、世界銀行はインドネシア単独で161億米ドルの経済損失を見積もり、健康影響は地域全体で推定100,300名の早期死亡（Koplitz et al., Environmental Research Letters, 2016年）を含んでいた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Satellite_image_of_2015_Southeast_Asian_haze_-_20150924.jpg/1280px-Satellite_image_of_2015_Southeast_Asian_haze_-_20150924.jpg" alt="インドネシアの火災から広がった2015年東南アジア煙害の衛星画像。" loading="lazy" />
+<figcaption>インドネシアの火災から広がった2015年東南アジア煙害の衛星画像。<span class="credit">NASA Earth Observatory, <a href="https://commons.wikimedia.org/wiki/File:Satellite_image_of_2015_Southeast_Asian_haze_-_20150924.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 2002年のASEAN越境煙霧汚染協定（2003年発効）が主要な多国間枠組みである。インドネシアは何年もの遅延の後、2014年に批准した。同協定は監視・通知制度、ASEAN越境煙霧汚染管理調整センター、および煙霧の防止・軽減の義務を確立しているが、拘束力のある執行メカニズムを含まず、不干渉と合意の「ASEANウェイ」に依拠している。
 

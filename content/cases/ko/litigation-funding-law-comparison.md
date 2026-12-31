@@ -4,7 +4,8 @@ name: "소송 자금 지원: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["민사소송법", "회사법", "사법 접근권"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg"
+imageCredit: "Sitacuisses, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legal_financing"
 lastUpdated: "2026-03-11"
@@ -153,17 +154,32 @@ lastUpdated: "2026-03-11"
 - 소송 결정에 대한 자금 제공자 통제 금지
 - 자금 제공자를 위한 윤리 기준
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="2022년 제3자 소송자금 조달에 관한 EU 규율을 요구한 유럽의회" loading="lazy" />
+<figcaption>2022년 제3자 소송자금 조달에 관한 EU 규율을 요구한 유럽의회.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 유럽인권협약 사법 접근
 
 유럽인권협약 제6조에 따른 사법 접근에 관한 판례법은 소송 자금 지원이 법원 접근권을 강화할 수 있다는 원칙을 지지한다:
 
 **Kreuz v. Poland (Application No. 28249/95, 2001년 6월 19일):** 법원은 법원 접근을 실질적으로 방해하는 법원 수수료의 부과가 제6조 제1항을 위반할 수 있다고 판시하였다. 유추적으로, 소송에 대한 재정적 장벽을 극복하는 소송 자금 지원은 효과적인 사법 접근을 보장하는 제6조의 목적에 부합한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁" loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Stanev v. Bulgaria (Application No. 36760/06, 대재판부, 2012년 1월 17일):** 대재판부는 법원 접근권이 이론적이고 허구적인 것이 아니라 실질적이고 효과적이어야 한다고 확인하였다.
 
 ### 유럽사법재판소 판례법
 
 **Case C-279/09, DEB Deutsche Energiehandels- und Beratungsgesellschaft (2010):** 유럽사법재판소는 EU 기본권 헌장 제47조에 따른 효과적인 사법적 보호에 대한 권리가 법적 구조의 거부가 EU법상 권리의 행사를 사실상 불가능하게 만드는 경우 법인(기업)에 대한 법률 구조의 제공을 요구할 수 있다고 판시하였다. 민간 소송 자금 지원을 직접적으로 다루지는 않으나, 이 결정은 효과적인 사법 접근에 대한 EU의 약속, 즉 상업적 소송 자금 지원이 기여할 수 있는 가치를 강조한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소.<span class="credit">Cédric Puisney from Brussels, Belgium, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

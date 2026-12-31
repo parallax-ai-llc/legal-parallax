@@ -4,7 +4,8 @@ name: "Homelessness: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Social Welfare Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Northeast_Portland_homeless_camp_tents.jpg/1280px-Northeast_Portland_homeless_camp_tents.jpg"
+imageCredit: "Graywalls, <a href=\"https://commons.wikimedia.org/wiki/File:Northeast_Portland_homeless_camp_tents.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Homelessness"
 lastUpdated: "2026-03-16"
@@ -83,6 +84,11 @@ The United States lacks a federal right to shelter or housing, and the legal lan
 
 **McKinney-Vento Education Provisions (42 U.S.C. Section 11431 et seq.):** Require public schools to provide educational access to children experiencing homelessness, including enrollment without documentation, transportation to the school of origin, and designation of a local homeless education liaison.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Homeless_encampment_in_Downtown_Los_Angeles_over_the_freeway_DSF8315.jpg/1280px-Homeless_encampment_in_Downtown_Los_Angeles_over_the_freeway_DSF8315.jpg" alt="A homeless encampment above a freeway in downtown Los Angeles." loading="lazy" />
+<figcaption>A homeless encampment above a freeway in downtown Los Angeles.<span class="credit">Levi Clancy, <a href="https://commons.wikimedia.org/wiki/File:Homeless_encampment_in_Downtown_Los_Angeles_over_the_freeway_DSF8315.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### Criminalization: Martin v. Boise and City of Grants Pass
 
 The most significant recent legal development concerned whether municipalities could criminalize sleeping outdoors when no shelter beds are available:
@@ -98,6 +104,11 @@ The most significant recent legal development concerned whether municipalities c
 Justice Sotomayor dissented, arguing that punishing people for sleeping outside when they have no alternative constitutes cruel and unusual punishment.
 
 Post-Grants Pass, numerous cities have enacted or enforced anti-camping ordinances, including sweeps of encampments. Governor Gavin Newsom issued Executive Order N-1-24 directing California state agencies to clear encampments on state property.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Old_City_Hall_-_Grants_Pass_Oregon.jpg/1280px-Old_City_Hall_-_Grants_Pass_Oregon.jpg" alt="Old City Hall in Grants Pass, Oregon, the city whose anti-camping ordinances the Supreme Court upheld in City of Grants Pass v. Johnson (2024)." loading="lazy" />
+<figcaption>Old City Hall in Grants Pass, Oregon, the city whose anti-camping ordinances the Supreme Court upheld in City of Grants Pass v. Johnson (2024).<span class="credit">publichall at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Old_City_Hall_-_Grants_Pass_Oregon.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Right to Shelter Jurisdictions
 
@@ -189,6 +200,11 @@ The **Bundesarbeitsgemeinschaft Wohnungslosenhilfe (BAG W)** estimated approxima
 **McCann v. United Kingdom (Application No. 19009/04, May 13, 2008):** The Court held that Article 8 requires that any person at risk of losing their home must be able to have the proportionality of the eviction reviewed by an independent tribunal.
 
 **Winterstein and Others v. France (Application No. 27013/07, October 17, 2013):** The eviction of Travellers from land they had occupied for decades violated Article 8 where the authorities failed to provide adequate alternative housing.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### European Social Charter
 

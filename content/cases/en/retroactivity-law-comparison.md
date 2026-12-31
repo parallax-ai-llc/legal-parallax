@@ -4,7 +4,8 @@ name: "Retroactive Legislation Prohibition: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Constitutional Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Berlin_Wall_death_strip%2C_1977.jpg/1280px-Berlin_Wall_death_strip%2C_1977.jpg"
+imageCredit: "George Garrigues (GeorgeLouis), <a href=\"https://commons.wikimedia.org/wiki/File:Berlin_Wall_death_strip,_1977.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ex_post_facto_law"
 lastUpdated: "2026-03-16"
@@ -51,6 +52,11 @@ The Constitutional Court adopted the German distinction between genuine and non-
 
 **Constitutional Court Decision 96Hun-Ka2 (1998) (Tax Retroactivity):** The Court struck down a retroactive tax provision that applied an increased tax rate to income earned before the law's enactment. The Court held that this constituted genuine retroactivity and violated the principles of legal certainty and protection of legitimate expectations. The Court established that retroactive tax legislation receives particularly strict scrutiny because taxpayers arrange their affairs based on existing tax law.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="The Constitutional Court of Korea in Seoul." loading="lazy" />
+<figcaption>The Constitutional Court of Korea in Seoul.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **Constitutional Court Decision 2001Hun-Ba36 (2004) (Pension Reform):** The Court upheld pension reform legislation that reduced future benefits for persons already in the pension system, characterizing this as non-genuine retroactivity affecting ongoing legal relationships. The Court applied proportionality analysis, finding that the public interest in fiscal sustainability outweighed the individual interest in maintaining expected pension levels, provided that adequate transitional provisions were included.
 
 **Constitutional Court Decision 2013Hun-Ba168 (2015) (Criminal Sentencing):** The Court addressed the retroactive application of enhanced criminal sentencing guidelines, holding that Article 13(1) prohibits not only the creation of new criminal offenses but also the retroactive increase of penalties for existing offenses. The prohibition is absolute and admits of no exceptions.
@@ -82,6 +88,11 @@ Critically, Justice Chase held that the Ex Post Facto Clause applies only to cri
 ### Ex Post Facto Clause Jurisprudence
 
 **Stogner v. California, 539 U.S. 607 (2003):** The Court held 5-4 that a California statute reviving previously time-barred criminal prosecutions for child sexual abuse violated the Ex Post Facto Clause, as applying it to cases where the statute of limitations had already expired constituted retroactive criminal legislation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court in Washington, D.C." loading="lazy" />
+<figcaption>The U.S. Supreme Court in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Smith v. Doe, 538 U.S. 84 (2003):** The Court held that Alaska's sex offender registration law was not punitive in nature and therefore did not violate the Ex Post Facto Clause when applied retroactively to offenders convicted before the law's enactment. The Court applied a multi-factor test from Kennedy v. Mendoza-Martinez (1963) to distinguish regulatory from punitive measures.
 
@@ -154,6 +165,11 @@ The reunification of Germany in 1990 presented unique retroactivity challenges. 
 
 **BVerfGE 95, 96 (1996) (Mauerschützen/Border Guards):** The Court upheld the criminal conviction of GDR border guards for shooting persons attempting to cross the Berlin Wall, holding that the killings violated GDR law as properly interpreted and international human rights obligations, even though the GDR regime had in practice encouraged such shootings. The Court held that the retroactivity prohibition does not protect expectations formed in reliance on state practice that was itself unlawful.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/East_Berlin_Death_Strip_seen_from_Axel_Springer_Building_1984.jpg/1280px-East_Berlin_Death_Strip_seen_from_Axel_Springer_Building_1984.jpg" alt="The border strip in Berlin in 1984; shootings at the Wall were later prosecuted after reunification." loading="lazy" />
+<figcaption>The border strip in Berlin in 1984; shootings at the Wall were later prosecuted after reunification.<span class="credit">GeorgeLouis, <a href="https://commons.wikimedia.org/wiki/File:East_Berlin_Death_Strip_seen_from_Axel_Springer_Building_1984.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### ECHR Article 7
@@ -167,6 +183,11 @@ Article 7 is non-derogable under Article 15(2) ECHR, reflecting its foundational
 ### ECtHR Jurisprudence
 
 **S.W. v. United Kingdom and C.R. v. United Kingdom (Applications Nos. 20166/92 and 20190/92, 1995):** The Court held that Article 7 does not prohibit the gradual judicial development of criminal law, including the removal of the marital rape immunity. The Court acknowledged that criminal law may be progressively clarified through judicial interpretation, provided that the development is consistent with the essence of the offense and could reasonably be foreseen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7c/Piece_of_Berlin_Wall_in_front_of_the_European_Court_of_Human_Rights%2C_Strasbourg.jpg" alt="A segment of the Berlin Wall outside the European Court of Human Rights, which decided Streletz, Kessler and Krenz v. Germany." loading="lazy" />
+<figcaption>A segment of the Berlin Wall outside the European Court of Human Rights, which decided Streletz, Kessler and Krenz v. Germany.<span class="credit">francois from Strasbourg, france, <a href="https://commons.wikimedia.org/wiki/File:Piece_of_Berlin_Wall_in_front_of_the_European_Court_of_Human_Rights,_Strasbourg.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Streletz, Kessler and Krenz v. Germany (Applications Nos. 34044/96, 35532/97, 44801/98, Grand Chamber 2001):** The Court upheld the conviction of former GDR officials for the border shooting regime, applying Article 7(2) and finding that the conduct was criminal under international law and under GDR law properly construed. This decision paralleled the BVerfG's Mauerschützen jurisprudence.
 

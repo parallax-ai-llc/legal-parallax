@@ -4,7 +4,8 @@ name: "Konnossemente: Rechtsvergleichende Analyse"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "See- und Transportrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/CARRIER_PIGEON_bill_of_lading%2C_%28clipper_ship%29_1853.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "Printers, <a href=\"https://commons.wikimedia.org/wiki/File:CARRIER_PIGEON_bill_of_lading,_(clipper_ship)_1853.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bill_of_lading"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ Konnossemente sind grundlegende Dokumente im internationalen Handel und erfülle
 ### Rechtlicher Rahmen
 
 Südkoreas Konnossementsregime ist im koreanischen Handelsgesetzbuch (상법), Teil V zum Seehandel (해상), kodifiziert, der 2007 wesentlich novelliert wurde, um das koreanische Seerecht zu modernisieren und an die Haag-Visby-Regeln anzugleichen. Korea hat die Haag-Visby-Regeln (Visby-Protokoll von 1968) ratifiziert, sodass das Übereinkommen unmittelbar neben den nationalen Bestimmungen anwendbar ist.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Busan_Container_Terminal_2006.jpg/1280px-Busan_Container_Terminal_2006.jpg" alt="Containerterminal im Hafen Busan" loading="lazy" />
+<figcaption>Ein Containerterminal im Hafen Busan, Koreas größtem Hafen; Seefrachtverträge und Konnossemente regelt das koreanische Handelsgesetzbuch.<span class="credit">Niels Johannes, <a href="https://commons.wikimedia.org/wiki/File:Busan_Container_Terminal_2006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Beförderung von Gütern auf See (Artikel 787-851):** Das Handelsgesetzbuch erlegt dem Frachtführer eine Pflicht zur Seetüchtigkeit (Artikel 794, 감항능력주의의무) auf, die ihn verpflichtet, vor und zu Beginn der Reise gehörige Sorgfalt anzuwenden, um das Schiff seetüchtig zu machen, ordnungsgemäß zu bemannen, auszurüsten und zu verproviantieren sowie die Laderäume und sonstigen Schiffsteile geeignet und sicher für die Aufnahme, Beförderung und Erhaltung der Güter zu machen. Diese Verpflichtung entspricht Artikel III(1) der Haag-Visby-Regeln.
 
@@ -96,6 +102,11 @@ Amerikanische Gerichte haben die Doktrin der "fair opportunity" entwickelt, wona
 
 Der Pomerene Act (49 U.S.C. §§ 80101-80116) regelt die Aspekte des Konnossements als Traditionspapier. Ein übertragbares Konnossement ist eines, das angibt, dass die Güter an die Order einer benannten Person geliefert werden (§ 80103). Ein übertragbares Konnossement kann durch Indossament und Übergabe übertragen werden, wodurch alle Rechte des Übertragenden auf den Inhaber übergehen (§ 80104). Ein Frachtführer, der Güter ohne Aushändigung eines ausstehenden übertragbaren Konnossements abliefert, haftet jeder Person, an die das Konnossement ordnungsgemäß übertragen wurde (§ 80110).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Bill_of_lading%2C_steamer_Benton%2C_St._Louis%2C_July_28%2C_1890.jpg/1280px-Bill_of_lading%2C_steamer_Benton%2C_St._Louis%2C_July_28%2C_1890.jpg" alt="Konnossement für den Dampfer Benton, St. Louis, 1890" loading="lazy" />
+<figcaption>Ein 1890 in St. Louis für den Dampfer Benton ausgestelltes Konnossement; solche Traditionspapiere fielen später unter den Pomerene Bills of Lading Act von 1916.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Bill_of_lading,_steamer_Benton,_St._Louis,_July_28,_1890.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Elektronische Konnossemente in den Vereinigten Staaten
 
 Die Vereinigten Staaten haben keine spezifische bundesrechtliche Gesetzgebung zu elektronischen Konnossementen erlassen. Der von 49 Bundesstaaten übernommene Uniform Electronic Transactions Act (UETA) und der bundesrechtliche E-SIGN Act (15 U.S.C. §§ 7001-7031) bieten jedoch allgemeine Rahmen für elektronische Aufzeichnungen und Signaturen. Branchenplattformen wie BOLERO, essDOCS und TradeLens (eingestellt 2022) haben die Nutzung elektronischer Konnossemente durch vertragliche Regelwerke und Registriersysteme erleichtert.
@@ -105,6 +116,11 @@ Die Vereinigten Staaten haben keine spezifische bundesrechtliche Gesetzgebung zu
 ### Rechtlicher Rahmen
 
 Deutschland hat sein Seehandelsrecht durch die Seehandelsrechtsreform von 2013 grundlegend reformiert und das antiquierte Vierte Buch des HGB durch modernisierte Bestimmungen in den HGB §§ 476-619 ersetzt. Die Reform stützte sich auf den Rahmen der Rotterdam-Regeln, obwohl Deutschland diese noch nicht ratifiziert hat, und schuf damit ein nationales Regime, das moderner ist als die von Deutschland ratifizierten Haag-Visby-Regeln.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Container_Terminal_Burchardkai_-_Hamburg_%282007%29.jpg/1280px-Container_Terminal_Burchardkai_-_Hamburg_%282007%29.jpg" alt="Containerterminal Burchardkai im Hamburger Hafen" loading="lazy" />
+<figcaption>Das Containerterminal Burchardkai in Hamburg; das Seehandelsrecht einschließlich des Konnossements ist im Fünften Buch des HGB geregelt.<span class="credit">Leo Johannes, <a href="https://commons.wikimedia.org/wiki/File:Container_Terminal_Burchardkai_-_Hamburg_(2007).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Haftung des Frachtführers (HGB § 498):** Der Frachtführer haftet für Verlust oder Beschädigung der Güter im Verantwortungszeitraum (vom Empfang bis zur Auslieferung) sowie für Lieferverzögerungen. Der Frachtführer ist befreit, wenn der Verlust, die Beschädigung oder die Verzögerung auf Umständen beruht, die durch die Sorgfalt eines ordentlichen Frachtführers nicht vermieden werden konnten und deren Folgen nicht abgewendet werden konnten (§ 498 Abs. 2). Die Reform schaffte die zuvor im deutschen Recht bestehende Einrede des nautischen Verschuldens ab.
 
@@ -141,6 +157,11 @@ Nach HGB § 504 ist die Haftung des Frachtführers auf 666,67 SZR je Packung ode
 ### Rotterdam-Regeln (2008)
 
 Das Übereinkommen der Vereinten Nationen über Verträge über die internationale Beförderung von Gütern ganz oder teilweise auf See (Rotterdam-Regeln), das 2008 angenommen wurde, stellt den ehrgeizigsten Versuch dar, das internationale Recht der Seebeförderung von Gütern zu modernisieren und zu vereinheitlichen. Die EU hat ihre Mitgliedstaaten ermutigt, das Übereinkommen zu unterzeichnen und zu ratifizieren, und mehrere EU-Mitgliedstaaten (darunter die Niederlande, Spanien, Dänemark und Frankreich) haben unterzeichnet, wenngleich die Ratifizierung begrenzt bleibt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Shipping_container_stacks_-_Port_of_Rotterdam_-_2014_-_4.jpg/1280px-Shipping_container_stacks_-_Port_of_Rotterdam_-_2014_-_4.jpg" alt="Gestapelte Container im Hafen Rotterdam" loading="lazy" />
+<figcaption>Containerstapel im Hafen Rotterdam, nach dem das UN-Übereinkommen von 2008 über Verträge über die Güterbeförderung ganz oder teilweise auf See (Rotterdam-Regeln) benannt ist.<span class="credit">AgainErick, <a href="https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2014_-_4.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Anwendungsbereich (Artikel 1-7):** Die Rotterdam-Regeln gelten für Beförderungsverträge von einem Staat in einen anderen, sofern sich der Lade- oder Löschhafen in einem Vertragsstaat befindet. Bemerkenswert ist, dass das Übereinkommen Tür-zu-Tür-Beförderungen erfasst und nicht nur Hafen-zu-Hafen-Beförderungen, womit es dem Bedarf des modernen containerisierten multimodalen Transports Rechnung trägt.
 

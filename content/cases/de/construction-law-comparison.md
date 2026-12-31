@@ -4,7 +4,8 @@ name: "Bauvertragsrecht: Rechtsvergleichende Analyse"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Baurecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Construction_site_and_tower_cranes_near_the_West_40th_Street_%28NYC%29_May_2023.jpg/1280px-Construction_site_and_tower_cranes_near_the_West_40th_Street_%28NYC%29_May_2023.jpg"
+imageCredit: "Benoît Prieur, <a href=\"https://commons.wikimedia.org/wiki/File:Construction_site_and_tower_cranes_near_the_West_40th_Street_(NYC)_May_2023.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Construction_law"
 lastUpdated: "2026-03-16"
@@ -53,6 +54,11 @@ Dieses Gesetz etabliert den Regulierungsrahmen für die Bauindustrie, einschlie�
 ### Wohnungsgesetz und Apartmentbau
 
 Angesichts des charakteristischen apartmentdominierten Wohnungsmarktes Koreas erlegen das Wohnungsgesetz (주택법) und das Gesetz über Eigentum und Verwaltung von Mehrfamilienhäusern (집합건물의 소유 및 관리에 관한 법률) spezifische Anforderungen an den Wohnungsbau auf, einschließlich obligatorischer Mängelgarantien, Mängeleinlagen und Rechte von Eigentümergemeinschaften, Mängelansprüche gegen Bauunternehmer zu verfolgen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/32/Jamsil_Apartment_Complex_Phase_5_%285460805782%29.jpg" alt="Hochhaus-Wohnblöcke der Jamsil-Siedlung in Seoul" loading="lazy" />
+<figcaption>Der von Apartments geprägte koreanische Wohnungsmarkt unterliegt dem Wohnungsbaugesetz und dem Gesetz über Wohnungseigentum, die zwingende Mängelgewährleistung und Mängelsicherheiten vorschreiben.<span class="credit">InSapphoWeTrust from Los Angeles, California, USA, <a href="https://commons.wikimedia.org/wiki/File:Jamsil_Apartment_Complex_Phase_5_(5460805782).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **Mängelstreitigkeiten in Apartmentkomplexen:** Das Gesetz über die Verwaltung von Apartmentkomplexen (공동주택관리법) etabliert ein spezialisiertes Verfahren zur Beilegung von Mängelstreitigkeiten, einschließlich obligatorischer Mängelinspektionen, Reparaturanforderungsverfahren und des Apartmentkomplex-Mängelstreitigkeitsschlichtungsausschusses.
 
@@ -132,6 +138,11 @@ Die Honorarordnung für Architekten und Ingenieure (HOAI) legt verbindliche Mind
 
 **BGH, VII ZR 269/20 (2022):** Der BGH klärte den Umfang des Änderungsrechts des Bestellers nach dem neuen § 650b BGB und entschied, dass sich das Recht auf Änderungen erstreckt, die das vereinbarte Bauergebnis ändern, nicht lediglich die Art und Weise der Ausführung.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Gebäude des Bundesgerichtshofs in Karlsruhe" loading="lazy" />
+<figcaption>In VII ZR 269/20 (2022) entschied der Bundesgerichtshof, dass sich das Anordnungsrecht des Bestellers nach § 650b BGB auch auf Änderungen des vereinbarten Werkerfolgs erstreckt.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BGH, VII ZR 192/19 (2021):** Das Gericht befasste sich mit dem Zusammenwirken von VOB/B und zwingenden Verbraucherschutzbestimmungen und entschied, dass einzelne VOB/B-Klauseln, die in Verbraucherbauverträge einbezogen werden, der AGB-Kontrolle der §§ 305-310 BGB unterliegen.
 
 ## EGMR & EU
@@ -153,6 +164,11 @@ Die Fédération Internationale des Ingénieurs-Conseils (FIDIC) veröffentlicht
 ### EU-Vergaberichtlinie 2014/24/EU
 
 Die Richtlinie harmonisiert Verfahren für die Vergabe öffentlicher Bauaufträge oberhalb der Schwelle (derzeit 5.382.000 EUR für Bauarbeiten). Die Mitgliedstaaten müssen offene, nicht offene, wettbewerbliche Dialog- oder Verhandlungsverfahren mit vorheriger Veröffentlichung anwenden. Die Richtlinie befasst sich mit ungewöhnlich niedrigen Angeboten, Unterauftragsbestimmungen und Vertragsänderungsregeln.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission" loading="lazy" />
+<figcaption>Die Richtlinie 2014/24/EU harmonisiert die Vergabeverfahren für öffentliche Bauaufträge oberhalb des EU-Schwellenwerts in allen Mitgliedstaaten.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Artikel 72 (Vertragsänderungen):** Verträge können unter bestimmten Bedingungen ohne neues Vergabeverfahren geändert werden, einschließlich: Änderungen unter 15 % des ursprünglichen Vertragswerts (bei Bauarbeiten); durch unvorhergesehene Umstände erforderliche Änderungen; und nicht wesentliche Änderungen. Diese Bestimmung befasst sich mit einer zentralen Spannung in der Baubeschaffung zwischen dem Bedarf an Flexibilität während der Ausführung und der Integrität des wettbewerblichen Beschaffungsprozesses.
 

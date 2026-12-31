@@ -4,7 +4,8 @@ name: "離婚：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["家族法", "民法", "人事法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Divorce"
 lastUpdated: "2026-03-11"
@@ -88,6 +89,11 @@ lastUpdated: "2026-03-11"
 | 1980年 | ほとんどの州が無過失離婚の選択肢を採用 |
 | 1985年 | サウスダコタ州が無過失事由を採用した最後の州に |
 | 2010年 | ニューヨーク州が無過失離婚を採用（最後の州） |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Portrait_of_President_Reagan_1981.jpg/1280px-Official_Portrait_of_President_Reagan_1981.jpg" alt="カリフォルニア州知事として家族法（Family Law Act）に署名し、同州を最初の破綻主義離婚の州としたロナルド・レーガン" loading="lazy" />
+<figcaption>カリフォルニア州知事として家族法（Family Law Act）に署名し、同州を最初の破綻主義離婚の州としたロナルド・レーガン<span class="credit">Michael Evans, <a href="https://commons.wikimedia.org/wiki/File:Official_Portrait_of_President_Reagan_1981.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 有責事由
 
@@ -174,6 +180,11 @@ Rome III規則は2012年6月21日に発効し、強化された協力の下で�
 **Airey v. Ireland (Application No. 6289/73, 1979年10月9日)：** 裁判所は、法律扶助の不在により申立人が司法別居手続きへのアクセスを得られなかった場合に第6条違反を認定し、国家は家事手続きへの実効的なアクセスを提供しなければならないことを確立した。
 
 **Babiarz v. Poland (Application No. 1955/10, 2017年1月10日)：** 裁判所は、ポーランドが「専ら有責な」配偶者に離婚を認めなかったことに第8条または第12条の違反はないとし、各国は離婚の規制において広い評価の余地を享有すると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Johnston対アイルランド事件（1986年）で条約は離婚する権利までは保障しないとした欧州人権裁判所" loading="lazy" />
+<figcaption>Johnston対アイルランド事件（1986年）で条約は離婚する権利までは保障しないとした欧州人権裁判所<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU基本権
 

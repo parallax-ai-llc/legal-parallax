@@ -4,7 +4,8 @@ name: "군 탈영: 다국적 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "군사법", "인권법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/The_Pentagon_January_2008.jpg/1280px-The_Pentagon_January_2008.jpg"
+imageCredit: "David B. Gleason from Chicago, IL, <a href=\"https://commons.wikimedia.org/wiki/File:The_Pentagon_January_2008.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Desertion"
 lastUpdated: "2026-03-11"
@@ -91,9 +92,19 @@ lastUpdated: "2026-03-11"
 
 보우 버그달 하사는 2009년 6월 30일 아프가니스탄 팍티카 주의 초소를 이탈하여 탈레반에 포로가 되었으며, 2014년 5월 논란이 된 포로 교환으로 석방되기까지 5년간 포로 생활을 하였다. 버그달은 탈영(제85조)과 적전 비위(제99조)로 기소되었다. 2017년 10월 유죄를 인정하고 불명예 제대, 이등병 강등, 급여 몰수를 선고받았으나 구금은 없었으며 -- 이 형량은 상당한 정치적 논란을 야기하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/USA_PFC_BoweBergdahl_ACU_Cropped.png/500px-USA_PFC_BoweBergdahl_ACU_Cropped.png" alt="2009년 아프가니스탄에서 이탈하기 전 일병 시절의 보 버그달" loading="lazy" />
+<figcaption>2009년 아프가니스탄에서 이탈하기 전 일병 시절의 보 버그달<span class="credit">United States Army, <a href="https://commons.wikimedia.org/wiki/File:USA_PFC_BoweBergdahl_ACU_Cropped.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 에디 슬로빅: 마지막으로 처형된 탈영병
 
 에디 슬로빅 이등병은 남북전쟁 이래 탈영으로 처형된 유일한 미국 군인이었다. 슬로빅은 1944년 10월 프랑스에서 부대를 이탈하였으며, 이후 군법회의에서 유죄 판결을 받고 1945년 1월 31일 총살형에 처해졌다. 이 사건은 탈영에 대해 이론적으로 가용한 극형의 예시로서 역사적 중요성을 유지하나, 이후 80년 이상 미사용된 점은 탈영에 대한 사형이 사실상 폐지되었음을 시사한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Plot_%22E%22%2C_Oise-Aisne_American_Cemetery.jpg/500px-Plot_%22E%22%2C_Oise-Aisne_American_Cemetery.jpg" alt="에디 슬로빅이 1987년까지 묻혀 있던 우아즈-엔 미군 묘지 E구역" loading="lazy" />
+<figcaption>에디 슬로빅이 1987년까지 묻혀 있던 우아즈-엔 미군 묘지 E구역<span class="credit">Timothy O'Connor, <a href="https://commons.wikimedia.org/wiki/File:Plot_%22E%22,_Oise-Aisne_American_Cemetery.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 베트남전 시대 탈영
 
@@ -137,6 +148,11 @@ lastUpdated: "2026-03-11"
 ### 유럽인권재판소
 
 **Bayatyan v. Armenia [GC] (Application No. 23459/03, 2011):** 대재판부의 획기적 판결은 군 복무에 대한 양심적 병역거부권이 제9조(사상, 양심, 종교의 자유)에 의해 보호됨을 확립하였다. 재판소는 제4조 제3항 (b) -- 병역을 "강제노동"의 정의에서 배제하는 조항 -- 가 양심적 병역거부를 협약 보호에서 묵시적으로 배제한다는 이전 입장을 번복하였다. 재판소는 대체 민간복무 선택지가 없는 상태에서 병역을 거부한 여호와의 증인에 대한 기소와 수감이 제9조를 위반한다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Adyan and Others v. Armenia (Application No. 75604/11, 2017):** 재판소는 대체복무가 존재하더라도 진정한 민간적 성격이어야 한다고 인정하였다. 군에 의해 감독되고 군사적 규율 요소를 포함한 아르메니아의 대체복무는 Bayatyan에서 확립된 요건을 충족하지 못하였다.
 

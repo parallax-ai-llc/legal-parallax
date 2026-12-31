@@ -4,7 +4,8 @@ name: "破产法：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["公司法", "破产法", "债权人权利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Lehman_Brothers_Times_Square_by_David_Shankbone.jpg/1280px-Lehman_Brothers_Times_Square_by_David_Shankbone.jpg"
+imageCredit: "David Shankbone, <a href=\"https://commons.wikimedia.org/wiki/File:Lehman_Brothers_Times_Square_by_David_Shankbone.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bankruptcy"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-11"
 
 美国破产法典（Title 11 U.S.C.）于1978年颁布，2005年经BAPCPA大幅修订，提供了世界上对债务人最友好的破产制度。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/US_Bankruptcy_Courthouse_Mobile_Sept_2012.jpg/1280px-US_Bankruptcy_Courthouse_Mobile_Sept_2012.jpg" alt="阿拉巴马州莫比尔的美国破产法院" loading="lazy" />
+<figcaption>阿拉巴马州莫比尔的美国破产法院。《美国法典》第11编的破产案件由各联邦司法区的专门破产法官审理。<span class="credit">Chris Pruitt, <a href="https://commons.wikimedia.org/wiki/File:US_Bankruptcy_Courthouse_Mobile_Sept_2012.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 第7章——清算
 
 第7章规定由受托人清算债务人的非豁免资产并将收益分配给债权人。个人债务人在完成后可获得大部分债务的免责。BAPCPA引入了"经济能力测试"（第707(b)条），要求收入高于中位数的申请人证明无力资助第13章计划，将高收入债务人从第7章清算转向第13章还款计划。
@@ -111,6 +117,11 @@ InsO第304-314条为消费者债务人提供简化程序。在强制进行庭外
 
 **Wirecard AG（2020年）：** 支付处理公司Wirecard AG因大规模会计欺诈（19亿欧元虚假银行余额）而破产，是德国最大的企业丑闻。破产程序于2020年8月25日开始。该案促使监管改革，包括加强联邦金融监管局（BaFin）和修订审计监督规则。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg/1280px-Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg" alt="慕尼黑附近阿施海姆的Wirecard前总部" loading="lazy" />
+<figcaption>阿施海姆的Wirecard前总部。Wirecard公司于2020年6月向慕尼黑初级法院申请破产。<span class="credit">Leo Molatore, <a href="https://commons.wikimedia.org/wiki/File:Wirecard_headquarters,_Aschheim_(49556187461).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院与欧盟
 
 ### 欧盟破产程序条例（2015/848）
@@ -118,6 +129,11 @@ InsO第304-314条为消费者债务人提供简化程序。在强制进行庭外
 重订条例取代了Regulation 1346/2000，协调欧盟内的跨境破产程序：
 
 **主要利益中心（COMI）：** 第3(1)条规定，债务人主要利益中心所在成员国的法院有权开始主要破产程序。主要利益中心推定为债务人的注册办事处所在地，除非有相反证明。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="卢森堡的欧盟法院" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院，负责为所有成员国解释欧盟法。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **普遍效力：** 主要破产程序具有普遍范围，覆盖债务人在整个欧盟的所有资产。债务人设有营业机构的成员国可开始次要程序。
 

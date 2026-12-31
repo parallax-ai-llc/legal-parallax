@@ -4,7 +4,8 @@ name: "LGBT Rights: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Human Rights", "Equality Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Seoul_Queer_Pride_Parade_2019%2C_Gwanghwamun_Plaza.jpg/1280px-Seoul_Queer_Pride_Parade_2019%2C_Gwanghwamun_Plaza.jpg"
+imageCredit: "Gaberoonie, <a href=\"https://commons.wikimedia.org/wiki/File:Seoul_Queer_Pride_Parade_2019,_Gwanghwamun_Plaza.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/LGBT_rights_by_country_or_territory"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ South Korean law allows individuals to change their legal gender, but the proces
 
 **Lawrence v. Texas, 539 U.S. 558 (2003):** The Supreme Court struck down Texas's sodomy law, holding that the liberty interest protected by the Due Process Clause of the Fourteenth Amendment encompasses the right of adults to engage in consensual intimate conduct.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Jim_Obergefell.jpg" alt="Jim Obergefell, lead plaintiff in Obergefell v. Hodges (2015)" loading="lazy" />
+<figcaption>Jim Obergefell, lead plaintiff in Obergefell v. Hodges (2015).<span class="credit">Elvert Barnes, <a href="https://commons.wikimedia.org/wiki/File:Jim_Obergefell.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **Obergefell v. Hodges, 576 U.S. 644 (2015):** Established the constitutional right to same-sex marriage.
 
 **Bostock v. Clayton County, 590 U.S. 644 (2020):** Held that Title VII's prohibition on discrimination "because of sex" encompasses discrimination based on sexual orientation and transgender status, establishing federal employment protections.
@@ -83,6 +89,11 @@ The Supreme Court has not yet addressed the constitutionality of these state law
 
 **Section 175 StGB:** Germany's criminalization of male homosexuality under Section 175 StGB dates to the formation of the German Empire in 1871. The provision was substantially tightened under the Nazi regime in 1935 and was maintained in the Federal Republic until 1969, when consensual homosexual acts between adults over 21 were decriminalized. The age of consent was equalized at 14 (matching heterosexual conduct) in 1994 with the formal abolition of Section 175. In 2002, the Bundestag passed a resolution formally apologizing for the persecution of homosexuals under Section 175.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Christopher_Street_Day_Berlin_2019_316.jpg/1280px-Christopher_Street_Day_Berlin_2019_316.jpg" alt="Christopher Street Day parade in Berlin, 2019" loading="lazy" />
+<figcaption>Christopher Street Day parade in Berlin, 2019.<span class="credit">C.Suthorn, <a href="https://commons.wikimedia.org/wiki/File:Christopher_Street_Day_Berlin_2019_316.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Marriage Equality (2017):** Same-sex marriage has been legal since October 1, 2017, with full equal rights including joint adoption.
 
 ### Self-Determination Act (Selbstbestimmungsgesetz, SBGG, 2024)
@@ -105,6 +116,11 @@ The Allgemeines Gleichbehandlungsgesetz (AGG, 2006) prohibits discrimination bas
 ### ECHR Jurisprudence
 
 **Dudgeon v. United Kingdom (Application No. 7525/76, 1981):** The Court's first LGBT rights case held that Northern Ireland's criminalization of consensual male homosexual conduct violated Article 8 (right to respect for private life). This decision effectively required all Council of Europe member states to decriminalize homosexuality.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights" loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Lustig-Prean and Beckett v. United Kingdom (Application Nos. 31417/96 and 32377/96, 1999):** Held that the investigation and discharge of service members from the UK armed forces on the basis of their homosexuality violated Article 8.
 

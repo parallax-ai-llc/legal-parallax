@@ -4,7 +4,8 @@ name: "高利貸法：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史的"
 occupation: ["法制史", "比較法", "金融法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg/1280px-Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg"
+imageCredit: "Quinten Metsys, <a href=\"https://commons.wikimedia.org/wiki/File:Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Usury"
 lastUpdated: "2026-03-16"
@@ -46,6 +47,11 @@ lastUpdated: "2026-03-16"
 
 **新バビロニア時代**：利息慣行は引き続き規制された。利率は何世紀にもわたって驚くほど安定しており、銀20%および穀物33 1/3%が慣習的な最高率として持続した。コルネリア・ヴンシュの新バビロニア商業文書の研究（特にエギビ銀行家の文書）は、洗練された信用手段、複利計算、および多様化した貸付実務を記録している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Cuneiform_tablet-_loan_of_silver_MET_ME86_11_224.jpg" alt="銀の貸付を記録したバビロニアの楔形文字粘土板（メトロポリタン美術館）。" loading="lazy" />
+<figcaption>銀の貸付を記録したバビロニアの楔形文字粘土板（メトロポリタン美術館）。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_loan_of_silver_MET_ME86_11_224.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 聖書の禁止
 
 古代イスラエル法はイスラエル人間の利息を禁止したが、外国人との取引では許容した：
@@ -79,6 +85,11 @@ lastUpdated: "2026-03-16"
 ### 哲学的背景
 
 アリストテレスの『政治学』（1258b）における高利貸の批判――貨幣は本質的に不毛であり繁殖できない（ギリシャ語のtokosは利息を意味するが、「子孫」をも意味する）――は、西洋の思想に深い影響を与えた。アリストテレスにとって、貨幣を使ってより多くの貨幣を生み出すこと（営利術、chrematistics）は不自然であり、貨幣は単に交換手段として発明されたものにすぎなかった。この哲学的議論はボエティウスおよび中世の翻訳を通じて伝えられ、教会法上の禁止の礎石となった。しかし、アリストテレスの営利術に対する敵意は、古代ギリシャやローマにおいて直接的な法的禁止には結びつかず、利息は規制された範囲内で一貫して許容された。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Aristotle_Altemps_Inv8575.jpg/1280px-Aristotle_Altemps_Inv8575.jpg" alt="利子を貨幣が貨幣を生む不自然なものと非難したアリストテレスの胸像（ローマ、アルテンプス宮）。" loading="lazy" />
+<figcaption>利子を貨幣が貨幣を生む不自然なものと非難したアリストテレスの胸像（ローマ、アルテンプス宮）。<span class="credit">After Lysippos, <a href="https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 東アジア法
 
@@ -158,6 +169,11 @@ lastUpdated: "2026-03-16"
 
 **トマスの分析**：トマス・アクィナスは『神学大全』（II-II, q. 78）で決定的な哲学的枠組みを提供した。アリストテレスに従い、アクィナスは貨幣は消費財（食物やワインのように、使用によって消費されるもの）であり、貸付（mutuum）においてその「使用」に対して対価を課すことは、存在しないもの――消費から離れた使用を持たないものの別個の使用――に対して対価を課すことであると論じた。これは不正義であった：売手に属さないものを売ることであった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Gratian.jpg" alt="古典教会法の基礎『教令集』（1140年頃）を編纂したグラティアヌス。13世紀の写本。" loading="lazy" />
+<figcaption>古典教会法の基礎『教令集』（1140年頃）を編纂したグラティアヌス。13世紀の写本。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Gratian.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 例外の枠組み
 
 理論上は絶対的な禁止にもかかわらず、中世の法学者たちは実際上利息を許容する精巧な例外の枠組みを発展させた：
@@ -201,6 +217,11 @@ lastUpdated: "2026-03-16"
 ### ジェレミー・ベンサムと規制撤廃
 
 ジェレミー・ベンサムの『Defence of Usury』（1787年）は廃止のための哲学的基盤を提供した。ベンサムは、高利貸法は父権主義的で非効率的かつ逆効果であると主張した：それは信用の供給を減少させ、貸付を地下に追いやり、正当な商業取引を妨げた。アダム・スミスは一般に独占と規制に反対しながらも、高利貸法の限定的な擁護を維持していた（『国富論』第2巻第4章）が、ベンサムの議論が勝利した。1854年高利貸法廃止法（17 & 18 Vict., c. 90）はイングランドにおける全ての残存する高利貸規制を廃止し、3世紀前に始まった禁止から自由市場貸付への移行を完了した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c8/Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg" alt="『高利擁護論』（1787年）を著したジェレミー・ベンサム。ヘンリー・ウィリアム・ピッカーズギル画。" loading="lazy" />
+<figcaption>『高利擁護論』（1787年）を著したジェレミー・ベンサム。ヘンリー・ウィリアム・ピッカーズギル画。<span class="credit">Henry William Pickersgill, <a href="https://commons.wikimedia.org/wiki/File:Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 歴史的意義と現代への遺産
 

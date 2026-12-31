@@ -4,7 +4,8 @@ name: "파산: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["기업법", "도산법", "채권자 권리"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Lehman_Brothers_Times_Square_by_David_Shankbone.jpg/1280px-Lehman_Brothers_Times_Square_by_David_Shankbone.jpg"
+imageCredit: "David Shankbone, <a href=\"https://commons.wikimedia.org/wiki/File:Lehman_Brothers_Times_Square_by_David_Shankbone.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bankruptcy"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-11"
 
 미국 연방 파산법전(Title 11 U.S.C.)은 1978년 제정되고 2005년 BAPCPA에 의해 대폭 개정되었으며, 세계에서 가장 채무자 친화적인 도산 제도를 제공한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/US_Bankruptcy_Courthouse_Mobile_Sept_2012.jpg/1280px-US_Bankruptcy_Courthouse_Mobile_Sept_2012.jpg" alt="앨라배마주 모빌의 미국 연방파산법원" loading="lazy" />
+<figcaption>앨라배마주 모빌의 연방파산법원. 연방파산법(Title 11) 사건은 각 연방 관할구의 전문 파산판사가 담당한다.<span class="credit">Chris Pruitt, <a href="https://commons.wikimedia.org/wiki/File:US_Bankruptcy_Courthouse_Mobile_Sept_2012.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Chapter 7 -- 청산
 
 Chapter 7은 관재인을 선임하여 채무자의 비면제 자산을 환가하고 채권자에게 배당하는 절차를 규정한다. 개인 채무자는 완료 시 대부분의 채무를 면책받는다. BAPCPA는 "자력심사"(Section 707(b))를 도입하여 중위소득 이상의 신청인이 Chapter 13 계획을 이행할 수 없음을 입증하도록 요구함으로써, 고소득 채무자를 Chapter 7 청산에서 Chapter 13 변제계획으로 전환하도록 하였다.
@@ -111,6 +117,11 @@ InsO 제304조부터 314조는 소비자 채무자를 위한 간이 절차를 �
 
 **Wirecard AG (2020):** 대규모 회계 사기(19억 유로의 허위 은행 잔고)에 따른 결제 처리업체 Wirecard AG의 도산은 독일 최대의 기업 스캔들이었다. 도산 절차는 2020년 8월 25일 개시되었다. 이 사건은 연방금융감독청(BaFin) 강화 및 감사 감독 규정 개정 등 규제 개혁을 촉발하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg/1280px-Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg" alt="뮌헨 인근 아샤임의 옛 와이어카드 본사" loading="lazy" />
+<figcaption>아샤임의 옛 와이어카드 본사. 와이어카드는 2020년 6월 뮌헨 구법원에 파산을 신청했다.<span class="credit">Leo Molatore, <a href="https://commons.wikimedia.org/wiki/File:Wirecard_headquarters,_Aschheim_(49556187461).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## ECHR 및 EU
 
 ### EU 도산절차에 관한 규정(Regulation 2015/848)
@@ -118,6 +129,11 @@ InsO 제304조부터 314조는 소비자 채무자를 위한 간이 절차를 �
 개정 규정은 Regulation 1346/2000을 대체하며 EU 내 국경 간 도산 절차를 조율한다:
 
 **COMI(주된 이익의 중심지):** 제3조 제1항은 채무자의 COMI가 소재하는 회원국의 법원이 주 도산 절차를 개시할 관할권을 가진다고 규정한다. COMI는 반증이 없는 한 채무자의 등기상 사무소로 추정된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소. 모든 회원국에 적용되는 EU법을 해석한다.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **보편적 효력:** 주 도산 절차는 EU 전역에 걸친 채무자의 모든 자산을 포괄하는 보편적 범위를 가진다. 채무자가 영업소를 가진 회원국에서 종된 절차가 개시될 수 있다.
 

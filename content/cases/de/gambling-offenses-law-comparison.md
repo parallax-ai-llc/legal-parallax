@@ -4,7 +4,8 @@ name: "Glücksspieldelikte: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafrecht", "Glücksspielregulierung", "Öffentliche Ordnung"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Roulette_casino.JPG/1280px-Roulette_casino.JPG"
+imageCredit: "Oniff, <a href=\"https://commons.wikimedia.org/wiki/File:Roulette_casino.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gambling"
 lastUpdated: "2026-03-11"
@@ -97,6 +98,11 @@ Zusätzliche Konsequenzen können die Einziehung von Vermögenswerten, die Künd
 
 Nach Murphy v. NCAA (2018) ist die Glücksspielregulierung in den Vereinigten Staaten überwiegend zu einer Angelegenheit der Bundesstaaten geworden. Anfang 2026 wurden Sportwetten in etwa 39 Bundesstaaten und im District of Columbia in irgendeiner Form legalisiert. Die staatlichen Ansätze reichen von:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Las_Vegas_Strip_at_night%2C_2012.jpg/1280px-Las_Vegas_Strip_at_night%2C_2012.jpg" alt="Der Las Vegas Strip in Nevada, das bekannteste Beispiel für staatlich lizenziertes Casino-Glücksspiel in den USA." loading="lazy" />
+<figcaption>Der Las Vegas Strip in Nevada, das bekannteste Beispiel für staatlich lizenziertes Casino-Glücksspiel in den USA.<span class="credit">Clément Bardot, <a href="https://commons.wikimedia.org/wiki/File:Las_Vegas_Strip_at_night,_2012.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 - **Sehr permissiv:** Nevada, New Jersey und Pennsylvania erlauben umfassendes Casinoglücksspiel, Online-Glücksspiel und Sportwetten mit gut entwickelten Regulierungsrahmen.
 - **Nur Sportwetten:** Viele Bundesstaaten haben Sportwetten legalisiert, während Beschränkungen für Casinoglücksspiel und Online-Poker bestehen bleiben.
 - **Restriktiv:** Utah und Hawaii unterhalten nahezu vollständige Glücksspielverbote ohne Casinos, Lotterien oder legale Sportwetten.
@@ -106,6 +112,11 @@ Die staatlichen Sanktionen variieren enorm: In einigen Jurisdiktionen ist einfac
 ### Wegweisende Fälle
 
 **Murphy v. National Collegiate Athletic Association, 584 U.S. 453 (2018):** Der Supreme Court erklärte in einer 6-3-Entscheidung, verfasst von Richter Samuel Alito, den PASPA nach der Anti-Commandeering-Doktrin des Zehnten Verfassungszusatzes für verfassungswidrig. Der Gerichtshof befand, dass der PASPA unzulässigerweise "vorschreibt, was eine staatliche Legislative tun und nicht tun darf", indem er den Bundesstaaten die Genehmigung von Sportwetten untersagte. Richter Alito schrieb: "Der Kongress kann Sportwetten direkt regulieren, aber wenn er sich dazu entscheidet, dies nicht zu tun, steht es jedem Bundesstaat frei, selbst zu handeln." Die Entscheidung löste eine Welle einzelstaatlicher Legalisierungen aus, die die amerikanische Sportwettenlandschaft veränderten.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Der U.S. Supreme Court, der in Murphy v. NCAA (2018) das Bundesverbot für Sportwetten der Bundesstaaten aufhob." loading="lazy" />
+<figcaption>Der U.S. Supreme Court, der in Murphy v. NCAA (2018) das Bundesverbot für Sportwetten der Bundesstaaten aufhob.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **United States v. Cohen, 260 F.3d 68 (2d Cir. 2001):** Jay Cohen, Gründer der auf Antigua ansässigen World Sports Exchange, wurde nach dem Wire Act verurteilt, weil er Sportwetten von US-Kunden über das Internet angenommen hatte. Der Second Circuit bestätigte seine Verurteilung und die 21-monatige Freiheitsstrafe und schuf damit einen wichtigen Präzedenzfall dafür, dass der Wire Act auch auf internetbasierte Glücksspielbetriebe anwendbar ist, selbst wenn sie im Ausland ansässig sind.
 
@@ -118,6 +129,11 @@ Die staatlichen Sanktionen variieren enorm: In einigen Jurisdiktionen ist einfac
 ### Rechtlicher Rahmen
 
 Deutschland reguliert Glücksspiel durch eine Kombination aus bundesrechtlichem Strafrecht und staatsvertraglicher Regelung:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Baden_Baden_-_Kurhaus_Casino.jpg/1280px-Baden_Baden_-_Kurhaus_Casino.jpg" alt="Die Spielbank im Kurhaus Baden-Baden, eine der staatlich konzessionierten Spielbanken Deutschlands." loading="lazy" />
+<figcaption>Die Spielbank im Kurhaus Baden-Baden, eine der staatlich konzessionierten Spielbanken Deutschlands.<span class="credit">Txllxt TxllxT, <a href="https://commons.wikimedia.org/wiki/File:Baden_Baden_-_Kurhaus_Casino.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **Glücksspielstaatsvertrag 2021 (GlüStV 2021):** Der Glücksspielstaatsvertrag, in Kraft seit dem 1. Juli 2021, ist das zentrale Regulierungsinstrument für sämtliche Formen des Glücksspiels -- sowohl terrestrisch als auch online -- in den sechzehn Bundesländern Deutschlands. Er ersetzte den restriktiveren Staatsvertrag von 2012 und führte erstmals ein Lizenzsystem für Online-Casinos, Online-Poker und virtuelle Automatenspiele ein, während die staatlichen Monopole auf Lotterien und Sportwetten durch lizenzierte Betreiber aufrechterhalten wurden.
 - **§ 284 StGB (Veranstalten unerlaubten Glücksspiels):** Stellt die unbefugte Veranstaltung, den Betrieb, die Verwaltung oder die Vermittlung öffentlichen Glücksspiels ohne behördliche Erlaubnis unter Strafe.
@@ -172,6 +188,11 @@ Die Glücksspielregulierung auf europäischer Ebene ist durch das Fehlen harmoni
 ### Wegweisende Rechtsprechung des EuGH
 
 Der EuGH hat über 20 Urteile zur Glücksspielregulierung erlassen und damit eine Rechtsprechung entwickelt, die die Grundsätze des freien Verkehrs mit dem Ermessensspielraum der Mitgliedstaaten in Einklang bringt:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Der Gerichtshof der Europäischen Union in Luxemburg, der das EU-Glücksspielrecht in Fällen wie Schindler und Gambelli prägte." loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg, der das EU-Glücksspielrecht in Fällen wie Schindler und Gambelli prägte.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Her Majesty's Customs and Excise v Schindler, Rechtssache C-275/92 (1994):** Der grundlegende Fall im EU-Glücksspielrecht. Deutsche Lotteriebetreiber fochten die Beschlagnahme britischer Zollbehörden von Lotterie-Werbematerial an, das an britische Bürger versandt worden war. Der Gerichtshof entschied, dass Lotterien wirtschaftliche Tätigkeiten darstellen, die in den Anwendungsbereich der Dienstleistungsfreiheit nach dem Vertrag fallen, dass aber die Mitgliedstaaten Glücksspieldienstleistungen aus Gründen des Verbraucherschutzes, der Kriminalitätsbekämpfung und der Wahrung der öffentlichen Moral beschränken können. Der Gerichtshof wies auf die "besondere Natur" des Glücksspiels angesichts seiner moralischen, religiösen und kulturellen Dimensionen, des Risikos von Kriminalität und Betrug und der potenziell schädlichen individuellen und sozialen Folgen hin.
 

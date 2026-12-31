@@ -4,7 +4,8 @@ name: "司法独立：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "司法制度"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg"
+imageCredit: "Subhashish Panigrahi, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Judicial_independence"
 lastUpdated: "2026-03-17"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-17"
 **第四次和第五次全会下的司法改革：** 中共十八届四中全会（2014年）通过了《中共中央关于全面推进依法治国若干重大问题的决定》（中共中央关于全面推进依法治国若干重大问题的决定），引入了包括最高人民法院巡回法庭、跨行政区划法院、法官员额制以及将司法预算和人事脱离地方政府的措施等改革。这些改革旨在减少审判中的地方保护主义（地方保护主义），但不改变根本性的党-国家-司法关系。
 
 **国家监察委员会（国家监察委员会，NSC）：** 于2018年通过宪法修正案设立并由《监察法》（监察法，2018年）付诸实施，国家监察委员会对所有行使公权力的人员包括法官行使监察权。国家监察委员会合并了监察部、国家预防腐败局和检察院的职务犯罪侦查职能，形成了在中共纪检监察委员会领导下运作的综合性反腐败监察机构。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supreme_People%27s_Court_in_Beijing.jpg/1280px-Supreme_People%27s_Court_in_Beijing.jpg" alt="北京的最高人民法院大楼" loading="lazy" />
+<figcaption>位于北京的最高人民法院，是中国人民法院体系的最高审判机关。<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Supreme_People's_Court_in_Beijing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 司法解释权
 
@@ -85,6 +91,11 @@ JSC面试过程是公开的，并引发了争议，特别是就候选人关于�
 - **S v. Makwanyane, 1995 (3) SA 391 (CC)：** 法院（查斯卡尔森法官主笔）废除了死刑，适用第11条（生命权）和第12条（人的尊严权），每位大法官均撰写了单独的协同意见，探讨了乌班图（Ubuntu，非洲社群哲学）作为宪法价值。
 - **Glenister v. President of the Republic of South Africa, 2011 (3) SA 347 (CC)：** 法院裁定宪法要求设立具有充分结构性和运作独立性的反腐败机构，援引了《联合国反腐败公约》下的国际义务。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="约翰内斯堡宪法山上的南非宪法法院" loading="lazy" />
+<figcaption>位于约翰内斯堡宪法山的南非宪法法院，建于昔日监狱旧址之上。<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 尼日利亚：压力下的司法独立
 
 尼日利亚的司法机构在1999年宪法下运作，面临包括行政主导经费、延迟的任命程序和腐败指控在内的结构性挑战。
@@ -109,6 +120,11 @@ JSC面试过程是公开的，并引发了争议，特别是就候选人关于�
 
 **独任裁决（Decisoes Monocraticas）：** STF实践中一个独特且有争议的特征是个别大法官裁决的广泛使用，包括在全体法官合议前可暂停立法或政府行为的独任禁令。批评者认为这种做法损害了合议制和可预见性。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg/1280px-Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg" alt="巴西利亚的巴西联邦最高法院（STF）大楼" loading="lazy" />
+<figcaption>位于巴西利亚三权广场的巴西联邦最高法院（Supremo Tribunal Federal）。<span class="credit">Falcão Alado, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_por_Henrique_Goldenstein_(01).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 哥伦比亚：宪法法院
 
 宪法法院根据1991年宪法设立，由九名裁判官组成，任期八年不可连任，由参议院从总统、最高司法法院和国务委员会各提出的三人候选名单中选举产生。
@@ -117,9 +133,19 @@ JSC面试过程是公开的，并引发了争议，特别是就候选人关于�
 
 **宪法保护令革命：** 宪法法院审查从所有法院中筛选的宪法保护令（tutela）裁决（仅2022年就提起了约270万件tutela诉讼），利用个案发展宪法学说。在Sentencia SU-559 de 1997中，法院确立了"违宪状态"（estado de cosas inconstitucional, ECI）原则，使法院能够对系统性权利侵犯实施结构性救济，随后适用于境内流离失所者（T-025 de 2004）、监狱体系（T-153 de 1998）和医疗体系（T-760 de 2008）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Palacio_de_Justicia_de_Colombia%2C_Bogot%C3%A1.jpg/1280px-Palacio_de_Justicia_de_Colombia%2C_Bogot%C3%A1.jpg" alt="波哥大玻利瓦尔广场的司法宫" loading="lazy" />
+<figcaption>波哥大的司法宫（Palacio de Justicia），宪法法院等哥伦比亚最高司法机关设于此处。<span class="credit">Bernard Gagnon, <a href="https://commons.wikimedia.org/wiki/File:Palacio_de_Justicia_de_Colombia,_Bogot%C3%A1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 墨西哥：最高法院与2021年改革
 
 最高法院（Suprema Corte de Justicia de la Nacion, SCJN）通过1994年宪法改革进行了重大转型，将规模从26人缩减至11人，引入了抽象审查（违宪诉讼和宪法争议），并加强了司法独立。大法官任期15年。洛佩斯·奥夫拉多尔总统于2024年提出的争议性司法改革提议民选联邦法官，在国内和国际上引发了关于民主问责制与司法独立之间关系的重大辩论。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/Suprema_Corte_de_Justicia_de_la_Naci%C3%B3n_-_M%C3%A9xico.jpg" alt="墨西哥城的墨西哥最高法院大楼" loading="lazy" />
+<figcaption>位于墨西哥城的墨西哥国家最高法院（Suprema Corte de Justicia de la Nación）。<span class="credit">Fernando Braulio Del Prado Monroy, <a href="https://commons.wikimedia.org/wiki/File:Suprema_Corte_de_Justicia_de_la_Naci%C3%B3n_-_M%C3%A9xico.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ## 东南亚（印度尼西亚和菲律宾）
 
@@ -130,6 +156,11 @@ JSC面试过程是公开的，并引发了争议，特别是就候选人关于�
 **制度独立与危机：** 在首席大法官吉姆利·阿什迪奇（2003-2008年）领导下的早期，MK确立了强有力的独立声誉。然而，2013年10月反腐败委员会（KPK）以选举争议案件中受贿罪逮捕首席大法官阿基尔·莫赫塔，严重损害了制度公信力。该事件导致政府发布紧急条例（Perpu No. 1/2013，后被批准为第4/2014号法律），设立司法伦理顾问委员会以审查MK候选人。
 
 **司法能动主义：** MK发展了创新的救济技术，包括附条件合宪判决（putusan konstitusional bersyarat）——宣告法律仅在以特定方式解释或适用时才合宪，以及附条件违宪判决（putusan inkonstitusional bersyarat）——宣告法律违宪，除非满足特定条件。在第46/PUU-VIII/2010号判决中，MK通过宣告《婚姻法》（第1/1974号法律）中的规定在未承认非婚生子女与其亲生父亲之间民事关系的范围内附条件违宪，扩大了儿童权利。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Mahkamah_Konstitusi.jpg" alt="雅加达的印度尼西亚宪法法院大楼" loading="lazy" />
+<figcaption>位于雅加达的印度尼西亚宪法法院（Mahkamah Konstitusi）。<span class="credit">Dimas Ardian, <a href="https://commons.wikimedia.org/wiki/File:Mahkamah_Konstitusi.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 菲律宾：最高法院
 
@@ -142,6 +173,11 @@ JSC面试过程是公开的，并引发了争议，特别是就候选人关于�
 - **Lagman v. Medialdea (G.R. No. 231658, 2017)：** 法院审查了杜特尔特总统在棉兰老岛的戒严宣告，认定其宣告有充分的事实依据，同时宣示了法院的审查权。
 
 **独立性挑战：** 2012年首席大法官雷纳托·科罗纳被弹劾和免职——菲律宾历史上第一次成功的弹劾——被一些人视为国会对司法问责的宣示，被另一些人视为对法院在Hacienda Luisita Inc. v. Presidential Agrarian Reform Council (G.R. No. 171101, 2011)案中下令分配科胡昂科-阿基诺家族糖业庄园的裁决的政治报复。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Supreme_Court_-_close-up_%28Padre_Faura%2C_Ermita%2C_Manila%29%282018-04-26%29.jpg/1280px-Supreme_Court_-_close-up_%28Padre_Faura%2C_Ermita%2C_Manila%29%282018-04-26%29.jpg" alt="马尼拉帕德雷·福拉街的菲律宾最高法院" loading="lazy" />
+<figcaption>位于马尼拉帕德雷·福拉街的菲律宾最高法院。<span class="credit">Patrickroque01, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_-_close-up_(Padre_Faura,_Ermita,_Manila)(2018-04-26).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

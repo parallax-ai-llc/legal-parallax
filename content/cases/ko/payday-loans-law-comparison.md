@@ -4,7 +4,8 @@ name: "급여일대출 규제: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["은행법", "소비자보호", "사회정책"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/CFPB_Consumer_Financial_Protection_Bureau_entrance_Washington_DC_2025-02-10_11-14-45.jpg/1280px-CFPB_Consumer_Financial_Protection_Bureau_entrance_Washington_DC_2025-02-10_11-14-45.jpg"
+imageCredit: "G. Edward Johnson, <a href=\"https://commons.wikimedia.org/wiki/File:CFPB_Consumer_Financial_Protection_Bureau_entrance_Washington_DC_2025-02-10_11-14-45.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Payday_loan"
 lastUpdated: "2026-03-11"
@@ -172,6 +173,11 @@ CCD II는 회원국의 이자율 상한 부과 권한을 명시적으로 확인�
 ### ECHR 판례법
 
 **Vaskrsić v. Slovenia (사건번호 31371/12, ECtHR, 2017년 4월 25일):** 재판소는 소액 채무를 회수하기 위해 불균형한 집행 수단(신청인의 주택 매각)이 사용된 경우 의정서 제1호 제1조 위반을 인정하였다. 이 사건은 국가가 비례적인 채무 집행 절차를 보장할 적극적 의무를 가진다는 것을 확립하였으며, 이는 공격적인 급여일대출 추심 관행에도 관련된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Zolotas v. Greece (제2호) (사건번호 66610/09, ECtHR, 2013년 6월 29일):** 재판소는 휴면 은행계좌에 대한 이자 부과 문제를 다루어 의정서 제1호 제1조 위반을 인정하였다. 불균형한 금융비용에 관한 이 판결의 원칙은 급여일대출 대환의 누적 비용에도 관련된다.
 

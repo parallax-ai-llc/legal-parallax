@@ -4,7 +4,8 @@ name: "厳格責任：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["不法行為法", "製品安全", "環境法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Mill_reservoir_at_Breightmet_Fold_-_geograph.org.uk_-_3040040.jpg/1280px-Mill_reservoir_at_Breightmet_Fold_-_geograph.org.uk_-_3040040.jpg"
+imageCredit: "Bill Boaden, <a href=\"https://commons.wikimedia.org/wiki/File:Mill_reservoir_at_Breightmet_Fold_-_geograph.org.uk_-_3040040.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Strict_liability"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の厳格責任制度は、民法（민법）第750条の一般的な過失責任の枠組みの上に重ねられた複数の専門法を通じて運用されている。最も重要な厳格責任法は、2002年に制定され2017年に大幅に改正された製造物責任法（제조물 책임법）である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草洞の韓国大法院。製造物責任法(2002年施行)は過失の立証なしに製造業者に責任を負わせる。" loading="lazy" />
+<figcaption>ソウル瑞草洞の韓国大法院。製造物責任法(2002年施行)は過失の立証なしに製造業者に責任を負わせる。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 製造物責任法（제조물 책임법）
 
@@ -86,6 +92,11 @@ Price-Anderson原子力産業補償法（42 U.S.C. Section 2210）は、段階�
 
 ドイツの厳格責任（Gefährdungshaftung）は、その一般的な効用により社会的に容認されている活動を通じて特別な危険源を創出する者は、過失にかかわらずその結果生じる費用を負担すべきであるという原則に基づいている。厳格責任はもっぱら法律に基づくものであり、BGB自体には一般的な厳格責任条項が含まれておらず、ドイツの裁判所は判例の発展を通じた厳格責任の創設を一貫して拒否してきた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所(BGH)。製造物責任法(Produkthaftungsgesetz)とBGB第833条の危険責任(Gefährdungshaftung)が判例で発展してきた。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所(BGH)。製造物責任法(Produkthaftungsgesetz)とBGB第833条の危険責任(Gefährdungshaftung)が判例で発展してきた。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 道路交通法（StVG第7条）
 
 道路交通法（Straßenverkehrsgesetz）第7条は、自動車の運行中に生じた損害について自動車の保有者（Halter）に厳格責任を課している。保有者は、損害が不可抗力（höhere Gewalt）により生じた場合を除き、死亡、身体の傷害または財産損害について責任を負う。責任は事故1件あたり人身損害について500万ユーロ、財産損害について100万ユーロに制限されている。
@@ -111,6 +122,11 @@ BGB第833条は愛玩動物（Luxustiere）と使役動物（Nutztiere）を区�
 ### 欧州人権裁判所
 
 ECHRは第2条（生命に対する権利）に基づく積極的義務の法理を通じて厳格責任の原則に取り組んできた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="1985年の製造物責任指令と2024年の改正を提案した欧州委員会のベルレモン・ビル。" loading="lazy" />
+<figcaption>1985年の製造物責任指令と2024年の改正を提案した欧州委員会のベルレモン・ビル。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Öneryıldız v. Turkey（申立番号48939/99、大法廷判決、2004年11月30日）：** 裁判所は、第2条に基づく国の積極的義務は産業活動およびその他の危険な活動に及び、当該活動が国家または民間の事業体により運営されているかにかかわらず、適切な規制、許認可および執行を通じた生命に対する脅威に対する効果的な抑止を要求すると判示した。爆発して39人が死亡した廃棄物集積場を規制しなかったことは、国の故意の行為の証明がなくても違反を構成した。
 

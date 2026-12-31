@@ -4,7 +4,8 @@ name: "トランスジェンダーの権利：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["憲法", "人権", "ジェンダーアイデンティティ法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Transgender_Pride_flag.svg/1280px-Transgender_Pride_flag.svg.png"
+imageCredit: "SVG file Dlloyd based on Monica Helms design, <a href=\"https://commons.wikimedia.org/wiki/File:Transgender_Pride_flag.svg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Transgender_rights"
 lastUpdated: "2026-03-11"
@@ -64,6 +65,11 @@ lastUpdated: "2026-03-11"
 
 トランスジェンダーの権利に関する最も重要な判決として、最高裁判所はL.W. v. Skrmettiにおいてテネシー州の未成年者に対する思春期抑制剤およびホルモンの禁止を支持し、同法がトランスジェンダーの地位そのものではなく医療行為を規制するものであるため厳格審査は適用されないと判示した。判決は合理的根拠の審査を適用し、禁止と実験的な医療行為から未成年者を保護するという州の利益との間に合理的関連性を認定した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所の建物" loading="lazy" />
+<figcaption>L.W. v. Skrmetti(2025)でテネシー州の未成年者への性別適合医療禁止を合憲とした合衆国最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 州法
 
 トランスジェンダーの権利に影響を与える州法の状況は2021年以降劇的に変化している：
@@ -98,6 +104,11 @@ lastUpdated: "2026-03-11"
 
 **申告手続：** 法的性別および名の変更は、戸籍役場（Standesamt）での申告により達成される。裁判手続、医学的評価、診断、または外科的介入は不要である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="ベルリンのドイツ連邦議会議事堂(ライヒスターク)" loading="lazy" />
+<figcaption>2024年11月1日施行の自己決定法(SBGG)を可決したドイツ連邦議会。<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **3ヶ月の熟慮期間：** 申請者は申告の効力発生の少なくとも3ヶ月前にその意思を届け出なければならない。
 
 **選択肢：** 利用可能なジェンダーマーカーは、男性（männlich）、女性（weiblich）、多様（divers）、および記載なし（keine Angabe）である。ドイツはこのように4つのジェンダーマーカーの選択肢を認めている。
@@ -113,6 +124,11 @@ lastUpdated: "2026-03-11"
 ### ECHRの判例法
 
 **Goodwin v. United Kingdom（申立番号28957/95、大法廷、2002年）：** 大法廷は、英国が術後のトランスジェンダーの人の性別を法的に認知しなかったことが第8条および第12条に違反すると判示し、各国が法的ジェンダー認知を提供する積極的義務を有することを確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="ストラスブールの欧州人権裁判所の建物" loading="lazy" />
+<figcaption>Goodwin v. United Kingdom(2002)で法的性別の承認を求めた欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **A.P., Garçon and Nicot v. France（申立番号79885/12、2017年）：** 裁判所は、フランスが法的ジェンダー認知の前提条件としてトランスジェンダーの個人に不妊化を受けることまたは不妊化をもたらす可能性の高い医学的処置を受けることを要求したことが第8条に違反すると判示した。この判決は、欧州評議会加盟国全体で手術および不妊化要件を事実上禁止した。
 

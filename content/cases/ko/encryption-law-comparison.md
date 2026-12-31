@@ -4,7 +4,8 @@ name: "암호화와 백도어: 관할권별 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["기술법", "국가안보법", "프라이버시법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Enigma_%28crittografia%29_-_Museo_scienza_e_tecnologia_Milano.jpg"
+imageCredit: "Alessandro Nassiri, <a href=\"https://commons.wikimedia.org/wiki/File:Enigma_(crittografia)_-_Museo_scienza_e_tecnologia_Milano.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Encryption"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-11"
 
 **Apple 대 FBI (2016):** 가장 저명한 암호화 분쟁은 FBI가 전권법(All Writs Act, 28 U.S.C. Section 1651)에 따라 샌버나디노 총격범 Syed Rizwan Farook의 아이폰 보안 기능을 우회하는 소프트웨어를 개발하도록 Apple에 법원 명령을 요청했을 때 발생하였다. Apple은 백도어 도구를 만드는 것이 모든 아이폰 사용자의 보안을 위험에 빠뜨릴 것이라고 주장하며 저항하였다. FBI가 제3자 도구를 통해 접근을 확보하면서 사건은 소각하였으나, 근본적인 법적·정책적 쟁점은 미해결 상태로 남아 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1280px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg" alt="워싱턴 D.C.의 FBI 본부 J. 에드거 후버 빌딩." loading="lazy" />
+<figcaption>워싱턴 D.C.의 FBI 본부 J. 에드거 후버 빌딩.<span class="credit">ajay_suresh, <a href="https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 헌법적 체계
 
 **수정헌법 제4조:** 수정헌법 제4조의 불합리한 수색 및 압수에 대한 보호는 암호화된 데이터에 대한 정부 접근을 제약한다. Riley v. California (573 U.S. 373, 2014)에서 연방대법원은 경찰이 일반적으로 휴대전화의 디지털 내용을 수색하기 위해 영장이 필요하다고 만장일치로 판시하였다. Carpenter v. United States (585 U.S. 296, 2018)에서 법원은 과거 기지국 위치 정보에 대한 접근이 영장을 요하는 수색에 해당한다고 판시하였다.
@@ -87,6 +93,11 @@ EARN IT법(Eliminating Abusive and Rampant Neglect of Interactive Technologies A
 
 **연방형사경찰법(BKAG) 및 형사소송법(StPO):** 독일법은 출발지 통신 감시(Quellen-Telekommunikationsuberwachung, Quellen-TKU) -- 대상자의 기기에 정부 감시 소프트웨어(일반적으로 "국가 트로이목마" 또는 Staatstrojaner로 불림)를 배포하여 암호화 전 또는 복호화 후 통신을 감청하는 것 -- 를 허가한다. 이 접근법은 종단간 암호화의 강도를 인정하면서 단말에서의 정보 접근을 추구한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="카를스루에의 독일 연방헌법재판소." loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **StPO 제100a조 제1항 제3호:** 특정 사실이 법률에 열거된 특히 중대한 범죄에 대한 혐의를 입증하고, 당해 범죄의 수사가 그렇지 않으면 현저히 곤란하거나 무의미할 경우 Quellen-TKU를 허가한다.
 
 **온라인 수색에 관한 연방헌법재판소(BVerfG) 판결:** 연방헌법재판소는 두 건의 획기적 판결에서 국가의 해킹을 다루었다:
@@ -102,6 +113,11 @@ EARN IT법(Eliminating Abusive and Rampant Neglect of Interactive Technologies A
 ### 유럽인권재판소
 
 **Podchasov v. Russia (사건번호 33696/19, 2024년 2월 13일 판결):** 획기적 판결에서 법원은 메시징 서비스에 정보기관을 위한 메시지 복호화를 요구하는 러시아 법률이 협약 제8조를 위반한다고 판시하였다. 법원은 특정 대상에 대한 감시를 위해 모든 사용자의 암호화를 약화시키도록 요구하는 것은 "민주사회에서 필요한" 것이 아니라고 판시하였다. 주요 판시 사항:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권 빌딩." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권 빌딩.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - 암호화는 통신의 비밀을 보호하며, 나아가 표현의 자유를 포함한 다른 협약상 권리를 보호한다.
 - 복호화 역량의 요구는 모든 사용자의 암호화를 약화시키는 것으로, 이는 비례적이지 않다.
@@ -121,6 +137,11 @@ EARN IT법(Eliminating Abusive and Rampant Neglect of Interactive Technologies A
 ### 아동성착취물규정(CSAR) 제안
 
 유럽위원회의 2022년 CSAR 제안은 메시징 서비스 제공자에게 암호화 전 암호화된 메시지의 클라이언트측 스캐닝을 통해 아동성착취물(CSAM)을 탐지하고 신고하도록 요구할 수 있다. 이 제안은 다음으로부터 반대에 직면하였다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩." loading="lazy" />
+<figcaption>브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 - **유럽데이터보호감독관:** 이 제안이 기본권과 양립할 수 없다고 비판하였다.
 - **유럽의회:** 암호화된 통신의 일반적 스캐닝에 반대하면서 제안을 크게 수정하였다.

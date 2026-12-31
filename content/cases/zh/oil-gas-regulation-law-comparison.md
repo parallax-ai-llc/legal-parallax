@@ -4,7 +4,8 @@ name: "石油和天然气监管：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["能源法", "自然资源", "环境监管"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Oil_platform_Norway.jpg"
+imageCredit: "Bluemoose at English Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Oil_platform_Norway.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Petroleum_industry"
 lastUpdated: "2026-03-11"
@@ -62,6 +63,11 @@ lastUpdated: "2026-03-11"
 
 **州级监管：**在州和私人土地上（约占美国石油产量的76%），州级机构行使主要监管权。德克萨斯铁路委员会——最古老的州石油天然气监管机构，成立于1891年——监管德克萨斯州的井距、产量配额和封井要求，该州生产了约43%的美国原油。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Holstein_at_Dusk.jpg/1280px-Holstein_at_Dusk.jpg" alt="黄昏时的Holstein海上石油平台" loading="lazy" />
+<figcaption>墨西哥湾的Holstein平台。外大陆架海上油气租赁受《外大陆架土地法》规制。<span class="credit">GuavaTrain, <a href="https://commons.wikimedia.org/wiki/File:Holstein_at_Dusk.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 环境监管
 
 **《国家环境政策法》（NEPA）：**要求对重大联邦行动编制环境影响报告，包括联邦石油天然气租赁拍卖。拜登政府的环境质量委员会NEPA第二阶段法规（2024年）要求在环境审查中考虑温室气体排放和气候变化影响，但这些法规面临持续的法律挑战。
@@ -69,6 +75,11 @@ lastUpdated: "2026-03-11"
 **《清洁空气法》——甲烷监管：**EPA于2023年12月最终确定了石油天然气行业的综合甲烷排放标准，要求对井、管道和加工设施的甲烷排放进行监测、泄漏检测和修复。IRA的废弃排放费（26 U.S.C. Section 136）对超过温室气体报告计划下设施规定门槛的甲烷排放征收每公吨900美元的费用，到2026年升至每公吨1,500美元。
 
 **《清洁水法》——水力压裂：**2005年《能源政策法》（所谓的"哈里伯顿漏洞"）将水力压裂液豁免于《安全饮用水法》的地下注入控制程序。与压裂相关的水污染仍受《清洁水法》排放许可制度和州地下水保护法的监管。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg/1280px-Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg" alt="消防船向燃烧中的深水地平线钻井平台喷水" loading="lazy" />
+<figcaption>2010年4月，消防船在墨西哥湾扑救深水地平线钻井平台大火。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 《通胀削减法》——石油天然气条款
 
@@ -97,6 +108,11 @@ IRA在清洁能源投资的同时包含了重要的石油天然气条款：
 **《天然气储存法》（Gasspeichergesetz，2022年4月）：**修订了EnWG以规定最低天然气储存水平：每年10月1日前达到80%，11月1日前达到90%，次年2月1日前达到40%。该法还授权联邦网络管理局接管关键天然气基础设施的运营控制权。
 
 **北溪管道后续：**2022年9月北溪1号和2号管道被破坏，消除了俄罗斯天然气进口的物理基础设施。德国的天然气进口组合迅速多元化，转向挪威管道气、荷兰管道气以及来自美国、卡塔尔和其他供应商的LNG。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Nord_Stream_pipe_in_Kotka.jpg/1280px-Nord_Stream_pipe_in_Kotka.jpg" alt="芬兰科特卡堆放的北溪管道管段" loading="lazy" />
+<figcaption>存放在芬兰科特卡的北溪管道管段。该管道于2022年9月被毁。<span class="credit">Vuo, <a href="https://commons.wikimedia.org/wiki/File:Nord_Stream_pipe_in_Kotka.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 上游活动
 
@@ -134,6 +150,11 @@ IRA在清洁能源投资的同时包含了重要的石油天然气条款：
 - 委员会将建立全球甲烷监测工具
 - 不合规进口可能面临处罚或被排除
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/North_Dakota_Flaring_of_Gas.JPG/1280px-North_Dakota_Flaring_of_Gas.JPG" alt="油井燃烧天然气的火炬" loading="lazy" />
+<figcaption>美国北达科他州油井的天然气火炬燃烧。欧盟甲烷法规限制常规排放与火炬燃烧。<span class="credit">Joshua Doubek, <a href="https://commons.wikimedia.org/wiki/File:North_Dakota_Flaring_of_Gas.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 《能源宪章条约》退出
 
 《能源宪章条约》（ECT，1994年）为能源部门投资者提供投资保护，包括投资者-国家争端解决（ISDS）机制。多个欧盟成员国——从意大利（2016年）开始，随后是法国、德国、西班牙、荷兰和其他国家在2022-2023年——退出了ECT，理由是其对化石燃料投资的保护与气候政策和《欧洲绿色协议》不相容。退出将在ECT二十年"日落条款"期满后生效。
@@ -163,6 +184,11 @@ KlimaSeniorinnen v. Switzerland（2024年）裁定确立了《欧洲人权公约
 ### 战略储备
 
 IEA成员国（包括韩国、美国和德国）有义务维持相当于90天净石油进口量的战略储备。2022年IEA协调释放1.8亿桶石油以应对能源危机，展示了储备体系作为集体保险机制的功能。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/62/Strategic_Petroleum_Reserves%2C_United_States.jpg" alt="美国战略石油储备设施分布图" loading="lazy" />
+<figcaption>位于墨西哥湾沿岸的美国战略石油储备设施分布图。<span class="credit">United States Department of Energy, <a href="https://commons.wikimedia.org/wiki/File:Strategic_Petroleum_Reserves,_United_States.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 时间线
 

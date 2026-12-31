@@ -4,7 +4,8 @@ name: "Continental Shelf Delimitation: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Law of the Sea"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Nordsee_One_Offshore_Windpark.jpg/1280px-Nordsee_One_Offshore_Windpark.jpg"
+imageCredit: "Capmat007, <a href=\"https://commons.wikimedia.org/wiki/File:Nordsee_One_Offshore_Windpark.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Continental_shelf"
 lastUpdated: "2026-03-16"
@@ -38,11 +39,21 @@ Korea's continental shelf situation is complicated by the semi-enclosed sea geog
 
 The Agreement between Japan and the Republic of Korea Concerning Joint Development of the Southern Part of the Continental Shelf Adjacent to the Two Countries (한일대륙붕공동개발협정), signed on January 30, 1974, and entering into force on June 22, 1978, established a Joint Development Zone (JDZ) in the East China Sea covering approximately 82,000 square kilometers. The agreement, with a 50-year initial term expiring in 2028, provides for joint exploration and exploitation of hydrocarbon resources with equal sharing of costs and revenues.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Japan_Korea_JDZ_K.png" alt="Map of the Korea-Japan Joint Development Zone" loading="lazy" />
+<figcaption>The Joint Development Zone established by the 1974 Korea-Japan agreement, in force since June 22, 1978, covers the southern part of the continental shelf between the two countries.<span class="credit">Garam, <a href="https://commons.wikimedia.org/wiki/File:Japan_Korea_JDZ_K.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 China has consistently protested the JDZ as encroaching on its continental shelf, arguing that the agreement was concluded without China's participation regarding areas over which China claims sovereign rights based on natural prolongation. The impending expiration of the JDZ agreement in 2028 has generated significant diplomatic activity, as the three states must determine whether to extend, renegotiate, or terminate the arrangement.
 
 ### Dokdo/Takeshima and Continental Shelf Delimitation
 
 The sovereignty dispute over Dokdo (독도, Japanese: Takeshima/竹島) directly affects continental shelf delimitation in the East Sea/Sea of Japan. Korea maintains effective control over Dokdo and asserts that the features generate a full continental shelf entitlement under UNCLOS Article 76. Japan contests Korean sovereignty and argues that the features, even if sovereign, would generate limited maritime zones. The ICJ has not adjudicated the dispute, and Korea rejects Japan's proposals for referral to the Court.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Dokdo_Photo.jpg" alt="The Dokdo/Takeshima islets" loading="lazy" />
+<figcaption>The sovereignty dispute over Dokdo/Takeshima directly affects continental shelf delimitation in the East Sea/Sea of Japan.<span class="credit">Rachouette, teacher in Seoul, SOUTH KOREA at en:Windows Live, <a href="https://commons.wikimedia.org/wiki/File:Dokdo_Photo.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### CLCS Submissions
 
@@ -98,6 +109,11 @@ Germany's continental shelf regime is governed by UNCLOS (ratified November 14, 
 ### North Sea Continental Shelf Cases (ICJ, 1969)
 
 The North Sea Continental Shelf Cases (Federal Republic of Germany/Denmark; Federal Republic of Germany/Netherlands, ICJ Reports 1969, p. 3) represent the seminal judicial pronouncement on continental shelf delimitation. The cases arose from Germany's objection to the equidistance method prescribed by Article 6 of the 1958 Geneva Convention on the Continental Shelf, which would have disadvantaged Germany due to its concave coastline configuration.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/La_haye_palais_paix_jardin_face.JPG/1280px-La_haye_palais_paix_jardin_face.JPG" alt="Peace Palace in The Hague, seat of the International Court of Justice" loading="lazy" />
+<figcaption>In the North Sea Continental Shelf Cases (1969) the International Court of Justice, sitting in the Peace Palace, rejected Germany's obligation to accept the equidistance method and called for delimitation by agreement on equitable principles.<span class="credit">Velvet, <a href="https://commons.wikimedia.org/wiki/File:La_haye_palais_paix_jardin_face.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 The ICJ held, by 11 votes to 6, that the equidistance-special circumstances rule in Article 6 of the 1958 Convention had not become a rule of customary international law and that delimitation must be effected "by agreement in accordance with equitable principles, and taking account of all the relevant circumstances." The Court identified several factors relevant to achieving an equitable result, including the general configuration of the coasts, the physical and geological structure of the shelf areas, and the principle of natural prolongation.
 

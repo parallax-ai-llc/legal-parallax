@@ -4,7 +4,8 @@ name: "种姓和阶级歧视：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "人权法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Dr._B._R._Ambedkar.jpg/1280px-Dr._B._R._Ambedkar.jpg"
+imageCredit: "Snehrashmi, <a href=\"https://commons.wikimedia.org/wiki/File:Dr._B._R._Ambedkar.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Caste_system_in_India"
 lastUpdated: "2026-03-17"
@@ -72,6 +73,11 @@ lastUpdated: "2026-03-17"
 
 印度的保留（平权行动）制度为指定群体在公共教育机构、政府就业和立法机构中保留席位：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="新德里印度最高法院中央楼" loading="lazy" />
+<figcaption>印度最高法院在 Indra Sawhney v. Union of India（1992年）案中确立了保留名额50%的上限，并排除了“奶油层”。<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - **在册种姓（SCs）：**15%保留（对应其在2011年人口普查中约16.6%的人口份额）
 - **在册部落（STs）：**7.5%保留（约占人口8.6%）
 - **其他落后阶层（OBCs）：**中央政府和机构27%保留（根据1980年曼达尔委员会报告实施，在Indra Sawhney v. Union of India (1992 Supp (3) SCC 217)案中获得维持）
@@ -98,6 +104,11 @@ lastUpdated: "2026-03-17"
 ### 南非：从种族种姓到宪法平等
 
 南非的种族隔离制度（1948-1994年）构成了一个极其精细的法定种族种姓体系，通过1950年第30号《人口登记法》将人口分为四个种族群体（白人、有色人、印度裔/亚裔、黑人/非洲人），并通过300多项法规和规章分配差异化权利，涉及居住（1950年第41号《集团区域法》）、教育（1953年第47号《班图教育法》）、劳工（《产业调解法》各版本）、流动（《通行证法》各版本）、婚姻（1949年第55号《禁止异族通婚法》）和性关系（1950年第21号《道德法》）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Apartheid.jpg" alt="种族隔离时期标明白人专用区域的双语告示" loading="lazy" />
+<figcaption>此类告示在1948年至1994年间用于执行种族隔离制度下的种族分类与隔离法律。<span class="credit">Ullischnulli (Ulrich Stelzner) at de.wikipedia., <a href="https://commons.wikimedia.org/wiki/File:Apartheid.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 1996年宪法建立了变革性反歧视框架：
 
@@ -137,6 +148,11 @@ lastUpdated: "2026-03-17"
 ### 平权行动
 
 **《配额法》（Lei de Cotas, Lei No. 12.711/2012）**要求联邦大学和联邦技术院校将50%的录取名额保留给公立中学毕业生，其中按各州人口比例为自我申报的黑人（pretos）、混血（pardos）和原住民学生设置子配额，并为低收入学生（家庭人均收入不超过1.5个最低工资）设置子配额。STF在**ADPF 186案（2012年）**中一致维持了高等教育中的种族配额，主审法官Ricardo Lewandowski认为平权行动政策构成实现实质平等的合法工具。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Brasilia_Supreme_Federal_Court_of_Brazil_2009.jpg/1280px-Brasilia_Supreme_Federal_Court_of_Brazil_2009.jpg" alt="巴西利亚的联邦最高法院大楼" loading="lazy" />
+<figcaption>巴西联邦最高法院在 ADPF 186（2012年）案中一致裁定高等教育中的种族配额制度合宪。<span class="credit">Cayambe, <a href="https://commons.wikimedia.org/wiki/File:Brasilia_Supreme_Federal_Court_of_Brazil_2009.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **《种族平等法规》（Estatuto da Igualdade Racial, Lei No. 12.288/2010）**建立了促进种族平等的综合框架，涉及健康（创建黑人人口综合健康国家政策）、教育（依据Lei No. 10.639/2003规定学校课程中须包含非裔巴西人历史和文化）、文化、体育、休闲、媒体和宗教自由（保护非裔巴西宗教传统）。该法还创建了国家种族平等促进体系（SINAPIR）。
 

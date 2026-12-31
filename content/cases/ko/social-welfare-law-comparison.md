@@ -4,7 +4,8 @@ name: "사회복지 제도: 관할권 간 법적 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["사회복지", "헌법", "공공정책"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Signing_Of_The_Social_Security_Act.jpg/1280px-Signing_Of_The_Social_Security_Act.jpg"
+imageCredit: "Social Security Online, <a href=\"https://commons.wikimedia.org/wiki/File:Signing_Of_The_Social_Security_Act.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Welfare"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 사회복지 제도는 개발 시대의 최소한의 사회보호에서 자산조사 부조가 보충되는 포괄적인 4대 사회보험 체계로 비약적인 확대를 이루었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Ministry_of_Health_and_Welfare%28South_Korea%29.JPG/1280px-Ministry_of_Health_and_Welfare%28South_Korea%29.JPG" alt="국민기초생활보장과 연금을 관장하는 정부세종청사의 보건복지부." loading="lazy" />
+<figcaption>국민기초생활보장과 연금을 관장하는 정부세종청사의 보건복지부.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Health_and_Welfare(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **헌법적 기초 -- 제34조(인간다운 생활을 할 권리):**
 1. "모든 국민은 인간다운 생활을 할 권리를 가진다."
@@ -101,6 +107,11 @@ EITC (26 U.S.C. Section 32)는 근로 가족을 위한 최대 연방 빈곤 퇴�
 
 독일은 사회법전(Sozialgesetzbuch, SGB)에 성문화된 세계에서 가장 포괄적인 복지국가 중 하나를 운영한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/59/Otto_von_Bismarck_1885_%28cropped%29.jpg" alt="1880년대 사회보험법으로 독일 복지국가의 기초를 놓은 오토 폰 비스마르크." loading="lazy" />
+<figcaption>1880년대 사회보험법으로 독일 복지국가의 기초를 놓은 오토 폰 비스마르크.<span class="credit">Unknown authorUnknown author, <a href="https://commons.wikimedia.org/wiki/File:Otto_von_Bismarck_1885_(cropped).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **헌법적 기초:**
 - **기본법 제1조 제1항(인간의 존엄, Menschenwürde):** "인간의 존엄은 불가침이다. 이를 존중하고 보호하는 것은 모든 국가권력의 의무이다."
 - **기본법 제20조 제1항(사회국가원리, Sozialstaatsprinzip):** "독일연방공화국은 민주적이고 사회적인 연방국가이다."
@@ -153,6 +164,11 @@ EITC (26 U.S.C. Section 32)는 근로 가족을 위한 최대 연방 빈곤 퇴�
 - **제13조:** 사회적 및 의료적 부조에 대한 권리
 - **제14조:** 사회복지 서비스로부터 혜택을 받을 권리
 - **제30조(개정 헌장):** 빈곤과 사회적 배제로부터의 보호에 대한 권리
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="사회·경제적 권리를 보장하는 유럽사회헌장을 채택한 유럽평의회 본부 유럽궁." loading="lazy" />
+<figcaption>사회·경제적 권리를 보장하는 유럽사회헌장을 채택한 유럽평의회 본부 유럽궁.<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ECSR은 국가 이행에 대한 결론을 발표하고 집단 소원을 접수할 수 있다. *European Federation of National Organisations Working with the Homeless (FEANTSA) v. France* (소원 제39/2006호)에서 위원회는 프랑스가 노숙 문제에 기여하는 불충분한 주거 정책으로 제31조 및 제16조를 위반하였다고 판단하였다.
 

@@ -4,7 +4,8 @@ name: "Föderalismus und territoriale Governance: Rechtsvergleich des Globalen S
 date: "2026-03-17"
 nationality: "Globaler Süden"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Föderalismus"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Brazilian_National_Congress.jpg/1280px-Brazilian_National_Congress.jpg"
+imageCredit: "Eurico Zimbres, <a href=\"https://commons.wikimedia.org/wiki/File:Brazilian_National_Congress.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5\">CC BY-SA 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Federalism"
 lastUpdated: "2026-03-17"
@@ -30,6 +31,11 @@ Föderale und unitäre Systeme im Globalen Süden spiegeln grundlegend unterschi
 
 Chinas System der territorialen Governance ist formell unitär, umfasst aber bemerkenswerte Vielfalt in den institutionellen Arrangements und operiert unter dem, was Wissenschaftler als "fragmentierten Autoritarismus" (Kenneth Lieberthal und Michel Oksenberg) oder "dezentralisierten Autoritarismus" (Pierre Landry) bezeichnet haben.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Great_Hall_of_the_People_Beijing_China.jpg/1280px-Great_Hall_of_the_People_Beijing_China.jpg" alt="Die Große Halle des Volkes in Peking, Tagungsort des Nationalen Volkskongresses" loading="lazy" />
+<figcaption>Die Große Halle des Volkes in Peking, Tagungsort des Nationalen Volkskongresses<span class="credit">Philip Nalangan, <a href="https://commons.wikimedia.org/wiki/File:Great_Hall_of_the_People_Beijing_China.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Das Steueraufteilungssystem (分税制, fenshuizhi):** Die Fiskalreform von 1994 restrukturierte die Zentral-Lokal-Finanzbeziehungen grundlegend, indem sie Steuern in Zentralsteuern (z. B. Zölle, Verbrauchsteuer), lokale Steuern (z. B. städtische Bodennutzungssteuer, Ackerbodennutzungssteuer) und geteilte Steuern (z. B. Mehrwertsteuer, anfänglich 75 % zentral/25 % lokal, später angepasst; Körperschaft- und Einkommensteuer, 60 % zentral/40 % lokal nach 2002) aufteilte. Diese Reform erhöhte den Anteil der Zentralregierung an den Steuereinnahmen drastisch (von etwa 22 % im Jahr 1993 auf über 55 % bis 2002), während die Ausgabenverantwortung weiterhin hauptsächlich bei den lokalen Regierungen verblieb, was das "vertikale fiskalische Ungleichgewicht" (纵向财政不平衡) schafft, das die lokalen Staatsschulden und die Abhängigkeit von der Bodenfinanzierung antreibt.
 
 **Gesetz über die regionale ethnische Autonomie (民族区域自治法, REAL, 1984, revidiert 2001):** Das REAL setzt die Bestimmungen der Verfassung (Artikel 4, 112-122) zur ethnischen regionalen Autonomie um. Zu den wesentlichen Bestimmungen gehören:
@@ -52,6 +58,11 @@ Die chinesische Governance ist entlang zweier sich überschneidender Achsen orga
 ### Verfassungsmäßiger Föderalismus
 
 Indiens föderale Struktur wurde vom Government of India Act von 1935 (der provinzielle Autonomie einführte), der kanadischen Verfassung (starkes Zentrum) und den Sorgen der Verfassungsväter um die nationale Einheit im Kontext der Teilung und der Integration der Fürstenstaaten beeinflusst.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Sansad_Bhavan%2C_New_Delhi.jpg/1280px-Sansad_Bhavan%2C_New_Delhi.jpg" alt="Sansad Bhavan, das frühere Parlamentsgebäude Indiens in Neu-Delhi" loading="lazy" />
+<figcaption>Sansad Bhavan, das frühere Parlamentsgebäude Indiens in Neu-Delhi<span class="credit">Nikhilb239, <a href="https://commons.wikimedia.org/wiki/File:Sansad_Bhavan,_New_Delhi.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Der Siebte Anhang:** Das Herz des indischen Föderalismus ist die dreilistige Aufteilung der gesetzgeberischen Zuständigkeit:
 - **Unionsliste (Liste I):** 97 Einträge, einschließlich Verteidigung, Außenbeziehungen, Bankwesen, Telekommunikation und Einkommensteuer.
@@ -76,6 +87,11 @@ Die inneren Grenzen Indiens wurden nach dem States Reorganisation Act von 1956 e
 
 Nigerias föderales System, das durch die Verfassung von 1999 eingerichtet wurde, ist geprägt von der Dominanz der Öleinnahmen und der politischen Dynamik seiner etwa 250 ethnischen Gruppen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/National_Assembly_Building%2C_Abuja%2C_Nigeria.jpg/1280px-National_Assembly_Building%2C_Abuja%2C_Nigeria.jpg" alt="Die Nationalversammlung Nigerias in Abuja" loading="lazy" />
+<figcaption>Die Nationalversammlung Nigerias in Abuja<span class="credit">Kabusa16, <a href="https://commons.wikimedia.org/wiki/File:National_Assembly_Building,_Abuja,_Nigeria.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Einnahmenverteilung (Section 162):** Alle von der Bundesregierung eingezogenen Einnahmen (außer den Erlösen der persönlichen Einkommensteuer des Personals der Streitkräfte, der Polizei, des Außenministeriums und der Bewohner des FCT) werden in das Federation Account eingezahlt. Die Revenue Mobilisation Allocation and Fiscal Responsibility Commission empfiehlt die Formel für die Verteilung auf die drei Ebenen (Bund, Bundesstaat, lokal). Ab 2024 beträgt die Zuweisung etwa 52,68 % Bund, 26,72 % Bundesstaat und 20,60 % lokal, mit zusätzlichen Bestimmungen für "Herleitung" (Section 162(2): nicht weniger als 13 % der aus natürlichen Ressourcen erzielten Einnahmen an den Herleitungsstaat).
 
 Der 13%-Herleitungsgrundsatz, der hauptsächlich für ölproduzierende Bundesstaaten im Niger-Delta gilt (Rivers, Delta, Bayelsa, Akwa Ibom, Edo, Ondo, Imo, Abia, Cross River), ist eine anhaltende Quelle von Rechtsstreitigkeiten. In *Attorney-General of the Federation v. Attorney-General of Abia State* [2002] 6 NWLR (Pt 764) 542 befasste sich der Supreme Court mit der geografischen Definition der Herleitungseinnahmen, einschließlich Offshore-Ressourcen, und entschied, dass die südliche Grenze der Küstenstaaten bis zur Niedrigwassermarke und nicht weiter reicht, eine Entscheidung, die anschließend durch den Allocation of Revenue (Abolition of Dichotomy in the Application of the Principle of Derivation) Act von 2004 modifiziert wurde.
@@ -85,6 +101,11 @@ Der 13%-Herleitungsgrundsatz, der hauptsächlich für ölproduzierende Bundessta
 ### Südafrika: Kooperative Regierung
 
 Die Verfassung Südafrikas von 1996 errichtet einen Einheitsstaat mit starker Dezentralisierungskomponente, der in Nationalregierung, neun Provinzen und 278 Gemeinden gegliedert ist. Kapitel 3 (Kooperative Regierung) legt Grundsätze kooperativer Regierung und intergouvernementaler Beziehungen fest.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Union_Buildings_Pretoria_05.jpg/1280px-Union_Buildings_Pretoria_05.jpg" alt="Die Union Buildings in Pretoria, Sitz der südafrikanischen Regierung" loading="lazy" />
+<figcaption>Die Union Buildings in Pretoria, Sitz der südafrikanischen Regierung<span class="credit">Ruby D-Brown, <a href="https://commons.wikimedia.org/wiki/File:Union_Buildings_Pretoria_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Provinzielle gesetzgeberische Zuständigkeit:** Anhang 4 (funktionale Bereiche konkurrierender nationaler und provinzieller gesetzgeberischer Zuständigkeit, einschließlich Landwirtschaft, Bildung, Umwelt, Gesundheitsdienste und Wohnungswesen) und Anhang 5 (funktionale Bereiche ausschließlich provinzieller gesetzgeberischer Zuständigkeit, einschließlich Schlachthöfe, Rettungsdienste und Alkohollizenzen) definieren provinzielle Befugnisse. Die Provinzen verfügen jedoch über begrenzte fiskalische Autonomie und erhalten etwa 96 % ihrer Einnahmen aus nationalen Transfers (equitable share nach Section 214 und bedingte Zuschüsse).
 

@@ -4,7 +4,8 @@ name: "Hassverbrechen: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafrecht", "Bürgerrechte", "Antidiskriminierungsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg/1280px-Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg"
+imageCredit: "Nize Nicolai Schäfer, <a href=\"https://commons.wikimedia.org/wiki/File:Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hate_crime"
 lastUpdated: "2026-03-11"
@@ -127,6 +128,11 @@ Bemerkenswerte Lücken: Wyoming, South Carolina und Arkansas hatten historisch k
 
 **United States v. Cannon (2011):** Eine der ersten erfolgreichen Strafverfolgungen nach dem Matthew Shepard Act. Die Angeklagten wurden wegen des Angriffs auf einen Mann in Kentucky aufgrund seiner sexuellen Orientierung verurteilt, was zu Bundesgefängnisstrafen führte.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Der US Supreme Court, der in Wisconsin v. Mitchell (1993) Strafschärfungen für vorurteilsmotivierte Taten bestätigte." loading="lazy" />
+<figcaption>Der US Supreme Court, der in Wisconsin v. Mitchell (1993) Strafschärfungen für vorurteilsmotivierte Taten bestätigte.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Hassverbrechensstatistiken
 
 Das Hassverbrechen-Statistikprogramm des FBI, betrieben im Rahmen des UCR-Systems, berichtet jährlich über vorurteilsmotivierte kriminelle Vorfälle. Das Berichtssystem umfasst nun sechs Kategorien von Vorurteilsmotivation und 34 spezifische Vorurteilstypen. Anhaltende Untererfassung bleibt ein bedeutendes methodisches Anliegen; das Bureau of Justice Statistics schätzt, dass die tatsächliche Anzahl von Hassverbrechen die gemeldeten Zahlen erheblich übersteigt, da viele Opfer keine Anzeige bei Strafverfolgungsbehörden erstatten und viele Strafverfolgungsbehörden nicht vollständig am Berichtsprogramm teilnehmen.
@@ -180,6 +186,11 @@ Das NetzDG wurde teilweise durch den EU Digital Services Act (Verordnung 2022/20
 
 **Bundesverfassungsgericht — BVerfG, 1 BvR 673/18 (2018):** Das Bundesverfassungsgericht wies eine Verfassungsbeschwerde gegen eine Verurteilung wegen Holocaust-Leugnung ab und bestätigte, dass § 130(3) nicht gegen Artikel 5 (Meinungsfreiheit) des Grundgesetzes verstößt. Das Gericht entschied, dass Holocaust-Leugnung keine geschützte Meinungsäußerung ist, weil sie eine Tatsachenbehauptung darstellt, die endgültig widerlegt wurde und deren Verbreitung von Natur aus die Würde der Opfer angreift.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Das Bundesverfassungsgericht in Karlsruhe, das 2018 die Strafbarkeit der Holocaustleugnung bestätigte." loading="lazy" />
+<figcaption>Das Bundesverfassungsgericht in Karlsruhe, das 2018 die Strafbarkeit der Holocaustleugnung bestätigte.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Durchsetzungsstatistiken
 
 Im Jahr 2024 dokumentierten die deutschen Behörden 5.097 Fälle von Volksverhetzung, was etwa 10,84 % aller politisch motivierten Kriminalität (PMK) ausmachte. Das Bundeskriminalamt (BKA) klassifiziert die meisten Volksverhetzungsdelikte unter Rechtsextremismus. Die Durchsetzung hat sich seit den 2010er Jahren intensiviert, getrieben durch zunehmende Online-Hassrede, die Migrationskrise von 2015–2016 und zunehmende antisemitische Vorfälle nach dem Hamas-Anschlag auf Israel am 7. Oktober 2023.
@@ -209,6 +220,11 @@ Die Europäische Menschenrechtskonvention (EMRK) enthält keine eigenständige B
 **Lehideux und Isorni gegen Frankreich, Beschwerde Nr. 24662/94 (1998):** Die Große Kammer etablierte den Grundsatz, dass die Leugnung oder Revision "klar etablierter historischer Tatsachen — wie des Holocaust" durch Artikel 17 vom Schutz des Artikels 10 ausgeschlossen ist. Das Gericht unterschied diesen Fall und stellte eine Verletzung von Artikel 10 fest, weil die Veröffentlichung der Beschwerdeführer, obwohl sie eine günstige Sicht auf Marschall Pétain darstellte, keine Holocaust-Tatsachen leugnete oder revidierte.
 
 **Identoba und andere gegen Georgien, Beschwerde Nr. 73235/12 (2015):** Das Gericht entschied, dass Georgien gegen die Artikel 3 (Verbot der Folter und unmenschlicher Behandlung), 8 (Recht auf Achtung des Privatlebens) und 14 (Nichtdiskriminierung) verstieß, indem es LGBTQ+-Demonstranten während des Internationalen Tages gegen Homophobie nicht vor gewalttätigen Angriffen schützte. Dieser Fall etablierte die positive Verpflichtung der Staaten, vorurteilsmotivierte Gewalt zu untersuchen und zu verfolgen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU-Rahmenbeschluss 2008/913/JI
 
@@ -242,6 +258,11 @@ Die Europäische Kommission, wie von Präsidentin Ursula von der Leyen in ihrer 
 ### Digital Services Act (Verordnung 2022/2065)
 
 Der EU Digital Services Act, der am 17. Februar 2024 vollständig in Kraft trat, etabliert einen umfassenden Rahmen für die Inhaltsmoderation durch Online-Plattformen, einschließlich Verpflichtungen im Zusammenhang mit Hassrede. Sehr große Online-Plattformen (VLOPs) und sehr große Online-Suchmaschinen (VLOSEs) müssen systemische Risikobewertungen durchführen, einschließlich Risiken im Zusammenhang mit der Verbreitung illegaler Inhalte wie Hassrede, und verhältnismäßige Minderungsmaßnahmen ergreifen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Der Plenarsaal des Europäischen Parlaments in Straßburg, in dem 2022 der Digital Services Act angenommen wurde." loading="lazy" />
+<figcaption>Der Plenarsaal des Europäischen Parlaments in Straßburg, in dem 2022 der Digital Services Act angenommen wurde.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

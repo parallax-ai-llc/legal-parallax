@@ -4,7 +4,8 @@ name: "Corporate Tax: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Tax Law", "Corporate Law", "Business Regulation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service%28NTS%29.jpg/1280px-South_Korea_National_Tax_Service%28NTS%29.jpg"
+imageCredit: "Minseong Kim, <a href=\"https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporate_tax"
 lastUpdated: "2026-03-11"
@@ -58,6 +59,11 @@ The Restriction of Special Taxation Act (조세특례제한법) provides various
 
 U.S. corporate income tax is imposed under the Internal Revenue Code, Subtitle A, Chapter 1, Subchapter C. The Tax Cuts and Jobs Act of 2017 (Pub. L. 115-97) represented the most significant reform of corporate taxation since the Tax Reform Act of 1986, fundamentally altering the rate structure and international provisions.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Internal_Revenue_Service_Building.jpg" alt="Internal Revenue Service Building in Washington, D.C." loading="lazy" />
+<figcaption>The Internal Revenue Service administers the federal corporate income tax under Subchapter C of the Internal Revenue Code, reshaped by the Tax Cuts and Jobs Act of 2017.<span class="credit">Wallstreethotrod at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Internal_Revenue_Service_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### TCJA Corporate Provisions
 
 **Flat 21 Percent Rate:** The TCJA replaced the prior graduated rate structure (15%-35%) with a single flat rate of 21 percent, effective January 1, 2018. Unlike the individual provisions, the corporate rate reduction is permanent and does not expire.
@@ -80,6 +86,11 @@ The Inflation Reduction Act of 2022 introduced a new 15 percent Corporate Altern
 
 **Gregory v. Helvering, 293 U.S. 465 (1935):** The Supreme Court established the "business purpose" doctrine, holding that a transaction must have economic substance beyond mere tax avoidance to be respected for tax purposes.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>In Gregory v. Helvering (1935) the U.S. Supreme Court established the business purpose doctrine for tax-motivated transactions.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Wayfair v. South Dakota, 585 U.S. 162 (2018):** While primarily concerning sales tax, the Court's decision overturning the physical presence requirement for state tax nexus has had significant implications for corporate state tax liability.
 
 ## Germany
@@ -87,6 +98,11 @@ The Inflation Reduction Act of 2022 introduced a new 15 percent Corporate Altern
 ### Legal Framework
 
 Germany's corporate tax system comprises two primary taxes: the Körperschaftsteuer (corporate income tax) governed by the Körperschaftsteuergesetz (KStG) and the Gewerbesteuer (trade tax) governed by the Gewerbesteuergesetz (GewStG). The combined burden creates an effective corporate tax rate of approximately 30 percent, varying by municipality.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Detlev-Rohwedder-Haus_2015.jpg/1280px-Detlev-Rohwedder-Haus_2015.jpg" alt="Detlev-Rohwedder-Haus in Berlin, seat of the Federal Ministry of Finance" loading="lazy" />
+<figcaption>The Federal Ministry of Finance in Berlin's Detlev-Rohwedder-Haus is responsible for federal tax legislation such as the Körperschaftsteuergesetz, while the Gewerbesteuer varies by municipality.<span class="credit">Perituss, <a href="https://commons.wikimedia.org/wiki/File:Detlev-Rohwedder-Haus_2015.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### Rate Components
 
@@ -123,6 +139,11 @@ While the EU has not achieved full harmonization of corporate tax rates, signifi
 
 Council Directive (EU) 2022/2523, adopted on December 14, 2022, implements the OECD/G20 Inclusive Framework's Pillar Two rules. The directive establishes:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_002.jpg/1280px-Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_002.jpg" alt="Château de la Muette in Paris, headquarters of the OECD" loading="lazy" />
+<figcaption>The Pillar Two global minimum tax was developed by the OECD/G20 Inclusive Framework, headquartered at the Château de la Muette in Paris, and implemented in the EU by Directive 2022/2523.<span class="credit">MySociety, <a href="https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_20_March_2019_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 - An Income Inclusion Rule (IIR) requiring parent entities to pay a top-up tax where their subsidiaries are taxed below the 15 percent minimum in any jurisdiction.
 - An Undertaxed Profits Rule (UTPR) providing a backstop mechanism where the IIR does not apply.
 - A Qualified Domestic Minimum Top-up Tax (QDMTT) option allowing jurisdictions to collect the top-up tax domestically.
@@ -134,6 +155,11 @@ The European Commission proposed the Business in Europe: Framework for Income Ta
 ### State Aid Enforcement
 
 The European Commission has actively used state aid rules (Articles 107-108 TFEU) to challenge preferential corporate tax arrangements:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>In September 2024 the Court of Justice in Luxembourg upheld the Commission's order that Ireland recover EUR 13 billion from Apple.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **Starbucks/Netherlands:** Commission found that a transfer pricing ruling provided selective advantage.
 - **Amazon/Luxembourg:** Commission ordered recovery of approximately EUR 250 million.

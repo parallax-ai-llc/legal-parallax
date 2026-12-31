@@ -4,7 +4,8 @@ name: "严格责任：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["侵权法", "产品安全", "环境法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Mill_reservoir_at_Breightmet_Fold_-_geograph.org.uk_-_3040040.jpg/1280px-Mill_reservoir_at_Breightmet_Fold_-_geograph.org.uk_-_3040040.jpg"
+imageCredit: "Bill Boaden, <a href=\"https://commons.wikimedia.org/wiki/File:Mill_reservoir_at_Breightmet_Fold_-_geograph.org.uk_-_3040040.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Strict_liability"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的严格责任制度通过若干专门法规运作，叠加在《民法》（민법）第750条的一般过错侵权框架之上。最重要的严格责任法规是2002年制定、2017年进行了重大修订的《产品责任法》（제조물 책임법）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院。《产品责任法》(2002年施行)无需证明过失即可追究制造商责任。" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院。《产品责任法》(2002年施行)无需证明过失即可追究制造商责任。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 产品责任法（제조물 책임법）
 
@@ -86,6 +92,11 @@ Price-Anderson核工业赔偿法（42 U.S.C. Section 2210）通过分级财务�
 
 德国的严格责任（Gefährdungshaftung）基于这样的原则：通过社会容忍的活动创造特定危险来源的人应当承担由此产生的费用，不论过错。严格责任完全是法定的；BGB本身不包含一般性严格责任条款，德国法院一贯拒绝通过司法发展创设严格责任。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国联邦最高法院(BGH)。依《产品责任法》(Produkthaftungsgesetz)和《德国民法典》第833条的危险责任(Gefährdungshaftung)由判例发展。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院(BGH)。依《产品责任法》(Produkthaftungsgesetz)和《德国民法典》第833条的危险责任(Gefährdungshaftung)由判例发展。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 道路交通法（StVG第7条）
 
 《道路交通法》（Straßenverkehrsgesetz）第7条对机动车保有人（Halter）因车辆运行中造成的损害建立严格责任。保有人对死亡、人身伤害或财产损害承担责任，除非损害由不可抗力（höhere Gewalt）造成。每次事故的人身伤害责任限额为500万欧元，财产损害限额为100万欧元。
@@ -111,6 +122,11 @@ BGB第833条区分了奢侈动物（Luxustiere）和实用动物（Nutztiere）�
 ### 欧洲人权法院
 
 欧洲人权法院通过第2条（生命权）下的积极义务原则审理了严格责任问题。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="提出1985年《产品责任指令》及其2024年修订的欧盟委员会贝尔莱蒙大楼。" loading="lazy" />
+<figcaption>提出1985年《产品责任指令》及其2024年修订的欧盟委员会贝尔莱蒙大楼。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Öneryıldız v. Turkey（申请号48939/99，大审判庭2004年11月30日判决）：** 法院裁定，国家根据第2条承担的积极义务延伸至工业和其他危险活动，要求通过充分的监管、许可和执法对生命威胁进行有效威慑——不论该活动由国家还是私人实体运营。未能监管导致爆炸并致39人死亡的垃圾场构成违反，即使没有证明故意的国家行为。
 

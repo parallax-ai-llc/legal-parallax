@@ -4,7 +4,8 @@ name: "Juvenile Justice: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Youth Law", "Human Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Cook_County_Juvenile_Detention_Facility_and_Court.jpg/1280px-Cook_County_Juvenile_Detention_Facility_and_Court.jpg"
+imageCredit: "Zol87 from Chicago, Illinois, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Cook_County_Juvenile_Detention_Facility_and_Court.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Juvenile_delinquency"
 lastUpdated: "2026-03-11"
@@ -120,6 +121,11 @@ The U.S. Supreme Court has established a constitutional framework for juvenile j
 
 **Montgomery v. Louisiana, 577 U.S. 190 (2016):** The Court held that Miller's prohibition on mandatory LWOP for juveniles applies retroactively, requiring states to provide new sentencing hearings for all inmates serving mandatory LWOP sentences for offenses committed as juveniles. The Court clarified that Miller requires sentencers to consider youth-related mitigating factors and that LWOP should be reserved for the rare juvenile offender whose crime reflects "irreparable corruption" rather than "transient immaturity."[^9]
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Warren_Court_%281967_-_1969%29.jpg/1280px-Warren_Court_%281967_-_1969%29.jpg" alt="Group portrait of the U.S. Supreme Court justices of the Warren Court, 1967-1969" loading="lazy" />
+<figcaption>The Warren Court, which extended due process protections to juveniles in Kent v. United States (1966) and In re Gault (1967).<span class="credit">Supreme Court Official Photo, <a href="https://commons.wikimedia.org/wiki/File:Warren_Court_(1967_-_1969).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Sentencing Framework
 
 | Offense Category | Juvenile Court | Adult Court (Transferred Juvenile) |
@@ -207,6 +213,11 @@ The European Convention on Human Rights does not contain provisions specifically
 
 **Article 8 (Right to Respect for Private Life):** The Court has recognized that the publication of identifying information about juvenile offenders may violate their Article 8 rights. Article 6(1) itself permits the exclusion of the public from proceedings where required in the interests of juveniles.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg, which applies Articles 3, 5, 6 and 8 of the Convention to juvenile proceedings.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### EU Directive 2016/800
 
 Directive (EU) 2016/800 of the European Parliament and of the Council of 11 May 2016 on procedural safeguards for children who are suspects or accused persons in criminal proceedings establishes minimum standards across EU member states:
@@ -242,6 +253,11 @@ The ECHR framework does not prescribe a minimum age of criminal responsibility, 
 ### Age of Criminal Responsibility
 
 The four jurisdictions reflect a global lack of consensus on the appropriate MACR. South Korea and Germany both set the threshold at 14, consistent with the CRC's recommendation. The United States has no uniform federal MACR, with some states setting no minimum age at all, while the ECHR framework defers to national determination but encourages higher thresholds. The trend in South Korea toward lowering the MACR stands in tension with the international consensus, as reflected in the CRC General Comment No. 24 (2019), which explicitly recommends that states not lower their MACR below 14.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Palais_Wilson_May_2023.jpg/1280px-Palais_Wilson_May_2023.jpg" alt="Palais Wilson in Geneva" loading="lazy" />
+<figcaption>Palais Wilson in Geneva, where the UN Committee on the Rights of the Child meets and urges states to set the minimum age of criminal responsibility at 14 or higher.<span class="credit">Nick-D, <a href="https://commons.wikimedia.org/wiki/File:Palais_Wilson_May_2023.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Rehabilitation vs. Punishment
 

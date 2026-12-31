@@ -4,7 +4,8 @@ name: "Pharmaceutical Liability: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Product Liability"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Aachen_Gr%C3%BCnenthal.jpg"
+imageCredit: "Norbert Schnitzler, <a href=\"https://commons.wikimedia.org/wiki/File:Aachen_Gr%C3%BCnenthal.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pharmaceutical_drug"
 lastUpdated: "2026-03-16"
@@ -40,6 +41,11 @@ South Korea's pharmaceutical liability framework combines product liability legi
 
 **Supreme Court Decision 2008Da17517 (2011):** In a hepatitis B vaccine injury case, the Supreme Court recognized that strict proof of pharmacological causation may be relaxed where (1) the plaintiff was a healthy individual before receiving the pharmaceutical, (2) the injury occurred within a medically plausible timeframe after administration, and (3) no other cause for the injury can be identified. This epidemiological-inference approach significantly eased the plaintiff's burden in pharmaceutical cases.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho-dong, Seoul." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-dong, Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Supreme Court Decision 2011Da22092 (2013):** The Court addressed the scope of the duty to warn, holding that pharmaceutical manufacturers must provide warnings that are adequate for the medical profession and that reflect the current state of scientific knowledge, including risks identified through post-marketing surveillance.
 
 ### Drug Injury Relief Program
@@ -63,6 +69,11 @@ The United States has produced the world's most extensive body of pharmaceutical
 ### Federal Preemption
 
 The interaction between federal FDA regulation and state tort liability has produced a complex preemption landscape:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court, which decided the drug-label preemption cases Wyeth v. Levine (2009) and PLIVA v. Mensing (2011)." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which decided the drug-label preemption cases Wyeth v. Levine (2009) and PLIVA v. Mensing (2011).<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | Case | Holding | Impact |
 |------|---------|--------|
@@ -137,6 +148,11 @@ Effective from June 25, 2023, this Directive requires member states to establish
 ### ECtHR Jurisprudence
 
 **Tatar v. Romania (Application No. 67021/01, Judgment of January 27, 2009):** While not directly a pharmaceutical case, the Court established that Article 8 ECHR imposes positive obligations on states to protect individuals from serious environmental and health risks, including those arising from industrial activities. This principle extends to pharmaceutical regulatory obligations.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Vasileva v. Bulgaria (Application No. 23796/10, Judgment of March 17, 2016):** The Court found a violation of Article 2 (right to life) where the state's regulatory framework failed to ensure adequate pharmacovigilance and timely response to reports of serious adverse drug reactions.
 

@@ -4,7 +4,8 @@ name: "自然法：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "法哲学"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Carlo_Crivelli_007.jpg/1280px-Carlo_Crivelli_007.jpg"
+imageCredit: "Carlo Crivelli, <a href=\"https://commons.wikimedia.org/wiki/File:Carlo_Crivelli_007.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Natural_law"
 lastUpdated: "2026-03-16"
@@ -39,11 +40,21 @@ lastUpdated: "2026-03-16"
 
 亚里士多德（公元前384-322年）在《尼各马可伦理学》（V.7, 1134b-1135a）中对自然正义提供了古代最系统的论述，区分了自然正义（physikon dikaion）和约定正义（nomikon dikaion）。亚里士多德论证说，自然正义"在任何地方都具有相同的效力，不取决于我们是否接受它"。在其《修辞学》（I.13, 1373b）中，亚里士多德引用索福克勒斯的《安提戈涅》来说明存在一种优于人类法令的"不成文且不变的法律"。亚里士多德的目的论框架——他关于事物具有自然目的（telos）并朝其方向发展的理解——成为后来自然法理论的基础，尤其是在托马斯主义传统中。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg/1280px-%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg" alt="拉斐尔《雅典学院》" loading="lazy" />
+<figcaption>拉斐尔《雅典学院》（1509—1511年），画面中央为柏拉图与亚里士多德。<span class="credit">Raphael, <a href="https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 斯多葛哲学与西塞罗
 
 斯多葛学派将自然法从亚里士多德式的区分转化为一种全面的宇宙论学说。基提翁的芝诺（约公元前334-262年）、克里安西斯尤其是克里西波斯发展了遍布宇宙的普遍逻各斯的理念，人类理性是其一个片段。依照自然而生活（kata physin）是至高的伦理律令，法律被恰当地理解为"与自然一致的正确理性"（recta ratio naturae congruens）。
 
 马库斯·图利乌斯·西塞罗（公元前106-43年）以无与伦比的雄辩将斯多葛自然法理论传入罗马法律传统。在《论共和国》（III.22.33）中，西塞罗阐述了经典表述："真正的法律是与自然一致的正确理性；它具有普遍适用性，不变且永恒；它通过其命令召唤履行义务，通过其禁令制止不法行为……试图改变这部法律是一种罪过，企图废除其任何部分是不允许的，完全废除它是不可能的。"在《论法律》（I.6.18-19）中，西塞罗将自然法建立在神与人共有的理性本性之上，论证正义不仅仅是约定俗成的，而是植根于自然本身。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/M._Tullius_Cicero%2C_Capitoline_Museum%2C_Rome.jpg/1280px-M._Tullius_Cicero%2C_Capitoline_Museum%2C_Rome.jpg" alt="卡比托利欧博物馆的西塞罗半身像" loading="lazy" />
+<figcaption>罗马卡比托利欧博物馆藏马库斯·图利乌斯·西塞罗半身像。<span class="credit">Wilfredor, <a href="https://commons.wikimedia.org/wiki/File:M._Tullius_Cicero,_Capitoline_Museum,_Rome.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### 罗马法学
 
@@ -58,6 +69,11 @@ lastUpdated: "2026-03-16"
 孔子（公元前551-479年）阐述了以礼（禮）为中心的社会和道德秩序愿景，这一概念涵盖了礼仪规范、习惯准则和人际关系的自然秩序。虽然不完全等同于西方的自然法，但礼具有类似的功能：它代表一种独立于统治者命令而存在的规范秩序，实定法（法）必须以之为衡量标准。在《论语》（2.3）中，孔子著名地将以法和刑罚治国与以德（德）和礼治国相对比，论证只有后者才能产生真正的道德转化。
 
 孟子（约公元前372-289年）提出了与自然法最接近的儒家平行理论，主张人性本善（性善）。在《孟子》（2A.6）中，他论证所有人都具有四种天生的道德萌芽（四端）：恻隐之心（仁）、羞恶之心（义）、辞让之心（礼）和是非之心（智）。这些天生的禀性如同未受阻碍就自然生长的种子，构成了写在人性本身之中的自然道德法则——与西方和伊斯兰的自然法及菲特拉概念存在着显著的平行。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Konfuzius-1770.jpg" alt="孔子传统画像" loading="lazy" />
+<figcaption>以&quot;礼&quot;的学说塑造东亚自然秩序观念的孔子之传统画像。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Konfuzius-1770.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 宋明理学的综合
 
@@ -122,6 +138,11 @@ lastUpdated: "2026-03-16"
 
 胡果·格劳秀斯（1583-1645年）传统上被认为实现了自然法的世俗化，他在《战争与和平法》（De Iure Belli ac Pacis, 1625年）中有一句著名论述：自然法即使"我们假设——这一假设不能不被视为极大的邪恶——上帝不存在"（etiamsi daremus non esse Deum），也将保持其效力。虽然这一假设并非格劳秀斯首创（苏亚雷斯和里米尼的格列高利已提出类似论证），但格劳秀斯将自然法系统地应用于国际关系——战争与和平的权利、海洋自由、条约义务——确立了自然法作为新兴国际法律秩序的基础。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/80/Michiel_Jansz_van_Mierevelt_-_Hugo_Grotius.jpg" alt="米希尔·范·米雷费尔特绘制的格劳秀斯像" loading="lazy" />
+<figcaption>米希尔·扬斯·范·米雷费尔特绘制的胡果·格劳秀斯像。<span class="credit">Michiel Jansz. van Mierevelt, <a href="https://commons.wikimedia.org/wiki/File:Michiel_Jansz_van_Mierevelt_-_Hugo_Grotius.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 普芬多夫、托马修斯和沃尔夫
 
 萨缪尔·冯·普芬多夫（1632-1694年）在《论自然法与万民法》（De Iure Naturae et Gentium, 1672年）中发展了一套综合性的自然法体系，将格劳秀斯式的理性主义与对上帝作为道德义务之源的唯意志论强调相结合。其著作在塑造整个新教欧洲的法学教育方面具有巨大影响力。
@@ -133,6 +154,11 @@ lastUpdated: "2026-03-16"
 ### 洛克与自然权利
 
 约翰·洛克（1632-1704年）在其《政府论两篇》（Two Treatises of Government, 1689年）中将自然法转化为自然权利理论。在《政府论下篇》（第二章）中，洛克假设了一个受自然法治理的自然状态，在其中所有人拥有生命、自由和财产的自然权利。政府仅因被治理者的同意而存在，并受其设立时旨在保护的自然权利的限制。洛克的阐述具有革命性，将重点从自然义务（前现代的主流框架）转向自然权利，并直接塑造了美国《独立宣言》、弗吉尼亚《权利宣言》和更广泛的自由宪政主义传统。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Godfrey_Kneller_-_Portrait_of_John_Locke_%28Hermitage%29.jpg/1280px-Godfrey_Kneller_-_Portrait_of_John_Locke_%28Hermitage%29.jpg" alt="戈弗雷·内勒绘制的约翰·洛克像" loading="lazy" />
+<figcaption>戈弗雷·内勒绘制的约翰·洛克像（1697年）。<span class="credit">Godfrey Kneller, <a href="https://commons.wikimedia.org/wiki/File:Godfrey_Kneller_-_Portrait_of_John_Locke_(Hermitage).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 自然法与实证主义之争
 
@@ -149,6 +175,11 @@ lastUpdated: "2026-03-16"
 爱德华·科克爵士（1552-1634年）在著名的博纳姆医生案（Dr. Bonham's Case, 1610, 8 Co. Rep. 114a）中援引自然法，提出"当议会法案违反共同权利和理性，或相互矛盾，或不可能执行时，普通法将控制它，并裁定此等法案无效"。虽然这一论述的宪法意义仍有争议，但它影响了美国的司法审查学说。
 
 威廉·布莱克斯通爵士（1723-1780年）在其《英格兰法律评注》（1765-69年，导论第二节）中阐述了经典的普通法自然法立场："这种自然法与人类同生，为上帝亲自颁布，当然在义务上优于任何其他法律。它在全球所有国家、所有时代都有约束力：任何人定法律如与此相悖则无效。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Sir_William_Blackstone_from_NPG.jpg/1280px-Sir_William_Blackstone_from_NPG.jpg" alt="威廉·布莱克斯通肖像" loading="lazy" />
+<figcaption>《英国法释义》（1765—1769年）作者威廉·布莱克斯通爵士。<span class="credit">Unidentified painter, <a href="https://commons.wikimedia.org/wiki/File:Sir_William_Blackstone_from_NPG.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 二十世纪的复兴
 

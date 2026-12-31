@@ -4,7 +4,8 @@ name: "Social Media Regulation: Cross-Jurisdictional Comparison"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Comparative Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg/1280px-Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg"
+imageCredit: "mikemacmarketing, <a href=\"https://commons.wikimedia.org/wiki/File:Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Social_media"
 lastUpdated: "2026-03-11"
@@ -19,6 +20,11 @@ Social media platform regulation represents one of the most rapidly evolving are
 ### Legal Framework
 
 South Korea's social media regulation rests on several interlocking statutes and an active administrative enforcement body.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Government_Complex_Sejong_20190611_Main_Entrance.jpg/1280px-Government_Complex_Sejong_20190611_Main_Entrance.jpg" alt="Government Complex Sejong, home of several ministries involved in online platform policy." loading="lazy" />
+<figcaption>Government Complex Sejong, home of several ministries involved in online platform policy.<span class="credit">*Youngjin, <a href="https://commons.wikimedia.org/wiki/File:Government_Complex_Sejong_20190611_Main_Entrance.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | Statute / Body | Purpose |
 |----------------|---------|
@@ -80,6 +86,11 @@ Non-compliance with KCSC orders carries penalties of up to two years imprisonmen
 
 The United States maintains a predominantly permissive approach to platform regulation, grounded in strong First Amendment protections and statutory immunity for intermediaries.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/President_Trump_Signs_an_Executive_Order_on_Preventing_Online_Censorship_%2849948964852%29.jpg/1280px-President_Trump_Signs_an_Executive_Order_on_Preventing_Online_Censorship_%2849948964852%29.jpg" alt="President Trump signing the 2020 executive order on &quot;Preventing Online Censorship,&quot; targeting Section 230." loading="lazy" />
+<figcaption>President Trump signing the 2020 executive order on "Preventing Online Censorship," targeting Section 230.<span class="credit">The White House from Washington, DC, <a href="https://commons.wikimedia.org/wiki/File:President_Trump_Signs_an_Executive_Order_on_Preventing_Online_Censorship_(49948964852).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 | Statute / Provision | Citation | Purpose |
 |---------------------|----------|---------|
 | Section 230, Communications Decency Act | 47 U.S.C. section 230 | Broad platform immunity for user-generated content; safe harbor for good-faith content moderation |
@@ -125,6 +136,11 @@ The United States maintains a predominantly permissive approach to platform regu
 ### Legal Framework
 
 Germany's platform regulation framework comprises the NetzDG, EU Digital Services Act obligations, and domestic criminal and competition law.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/51/2017-03-26_Heiko_Maas_by_Sandro_Halank.jpg" alt="Heiko Maas, the Federal Justice Minister who introduced the Network Enforcement Act (NetzDG) in 2017." loading="lazy" />
+<figcaption>Heiko Maas, the Federal Justice Minister who introduced the Network Enforcement Act (NetzDG) in 2017.<span class="credit">Sandro Halank, Wikimedia Commons, <a href="https://commons.wikimedia.org/wiki/File:2017-03-26_Heiko_Maas_by_Sandro_Halank.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | Legal Source | Purpose |
 |-------------|---------|
@@ -202,6 +218,11 @@ Germany's platform regulation framework comprises the NetzDG, EU Digital Service
 | **Very Large Online Search Engines (VLOSEs)** | 45M+ monthly active EU users | Same as VLOPs |
 
 **Risk Assessment and Mitigation (VLOPs/VLOSEs):** Articles 34 and 35 of the DSA require very large online platforms and search engines to conduct annual assessments of systemic risks arising from their services, including risks to public discourse, electoral processes, gender-based violence, and the protection of minors. Based on these assessments, platforms must implement reasonable, proportionate, and effective mitigation measures, which are subject to independent annual audits under Article 37.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="The Berlaymont building, seat of the European Commission, which enforces the Digital Services Act against very large online platforms." loading="lazy" />
+<figcaption>The Berlaymont building, seat of the European Commission, which enforces the Digital Services Act against very large online platforms.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Trusted Flaggers (Article 22):** The DSA establishes a system of "trusted flaggers" -- organizations with demonstrated expertise in detecting illegal content -- whose notices must be processed by platforms with priority. National Digital Services Coordinators award trusted flagger status, and platforms must report on their handling of trusted flagger notices.
 

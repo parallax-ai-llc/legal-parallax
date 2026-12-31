@@ -4,7 +4,8 @@ name: "Dual Citizenship: Cross-Jurisdictional Comparison"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Comparative Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Passports-assorted.jpg/1280px-Passports-assorted.jpg"
+imageCredit: "Normadic, Quistnix and others, <a href=\"https://commons.wikimedia.org/wiki/File:Passports-assorted.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Multiple_citizenship"
 lastUpdated: "2026-03-11"
@@ -28,6 +29,11 @@ South Korea's nationality law is governed by the Nationality Act (국적법, Act
 | Nationality Act, Art. 12 | Renunciation of Korean nationality | Voluntary renunciation permitted; irrevocable |
 | Nationality Act, Art. 13 | Deadline for nationality selection | By age 22 (female), or by March 31 of year turning 18 (male), with extensions |
 | Military Service Act, Art. 70 | Prohibition on renouncing nationality during military service period | Males cannot renounce Korean nationality from age 18 until military service is completed |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg" alt="The National Assembly, which allowed limited dual nationality in the 2010 Nationality Act amendment" loading="lazy" />
+<figcaption>The National Assembly, which allowed limited dual nationality in the 2010 Nationality Act amendment<span class="credit">Alain Seguin at Flickr , from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Key Principles
 
@@ -91,6 +97,11 @@ While nationality is exclusively a federal matter under the Constitution (Art. I
 
 **Kawakita v. United States, 343 U.S. 717 (1952):** Tomoya Kawakita, a dual U.S.-Japanese national, was convicted of treason for acts committed in Japan during World War II. The Court held that his dual nationality did not diminish his obligations as a U.S. citizen, and that dual nationals owe allegiance to both countries simultaneously.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court, which held in Afroyim v. Rusk (1967) that citizens cannot be stripped of citizenship for voting abroad" loading="lazy" />
+<figcaption>The U.S. Supreme Court, which held in Afroyim v. Rusk (1967) that citizens cannot be stripped of citizenship for voting abroad<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -137,6 +148,11 @@ Germany's nationality law underwent a historic transformation with the Staatsang
 
 **Post-2024 Reform Impact:** Within the first six months following the June 2024 reform, Germany reported a significant increase in naturalization applications, particularly from Turkish, Syrian, and other nationals who had previously been deterred by the renunciation requirement. Turkey, which is the country of origin of Germany's largest immigrant community, also permits dual citizenship.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="The Reichstag building; the Bundestag generally permitted dual citizenship in the 2024 nationality reform" loading="lazy" />
+<figcaption>The Reichstag building; the Bundestag generally permitted dual citizenship in the 2024 nationality reform<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU Framework
 
 ### Convention Articles
@@ -176,6 +192,11 @@ The European Convention on Human Rights does not contain an explicit right to na
 **Kuric and Others v. Slovenia (2012), Application No. 26828/06:** The Grand Chamber addressed the "erased" residents of Slovenia -- former Yugoslav nationals who had their permanent residence status unlawfully removed after Slovenian independence. The Court found violations of Articles 8 and 13, and of Article 14 in conjunction with Article 8, establishing that arbitrary changes to residence and nationality status violate Convention rights.
 
 **K2 v. United Kingdom (2017), Application No. 42387/13:** The Court addressed the deprivation of British citizenship from a dual British-Sudanese national on national security grounds. The application was declared inadmissible, but the Court's analysis confirmed that citizenship deprivation engages Article 8 and must be proportionate.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="The courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The courtroom of the European Court of Human Rights in Strasbourg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### Member State Obligations
 
@@ -266,6 +287,11 @@ All four jurisdictions recognize the importance of preventing statelessness, con
 - **United States:** The Supreme Court's holding in Afroyim v. Rusk provides strong protection against involuntary statelessness for U.S. citizens.
 - **Germany:** StAG section 17 explicitly provides that loss of German nationality may not result in statelessness.
 - **EU:** The CJEU's Rottmann and Tjebbes decisions require proportionality review when nationality withdrawal would result in loss of EU citizenship, providing an additional layer of protection.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Reiseausweis_Staatenlose1.jpg" alt="A German travel document for stateless persons issued under the 1954 Convention" loading="lazy" />
+<figcaption>A German travel document for stateless persons issued under the 1954 Convention<span class="credit">German government, <a href="https://commons.wikimedia.org/wiki/File:Reiseausweis_Staatenlose1.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Diplomatic Protection Dilemmas
 

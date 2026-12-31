@@ -4,7 +4,8 @@ name: "산림 파괴 규제: 관할권 간 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["환경법", "산림 보전", "토지 이용 규제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/DeforestationinBrazil2.jpg"
+imageCredit: "NASA LANCE FIRMS, <a href=\"https://commons.wikimedia.org/wiki/File:DeforestationinBrazil2.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deforestation"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-11"
 
 현재 한국의 산림 면적은 국토의 약 63%(약 630만 헥타르)로, 이러한 극적인 회복은 개발도상국의 모델로서 전 세계적으로 연구되고 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Korean_red_pine_forest_in_Hadong.JPG/1280px-Korean_red_pine_forest_in_Hadong.JPG" alt="하동의 소나무 숲. 한국은 1960년대 이후 헐벗은 산을 다시 숲으로 만들었다" loading="lazy" />
+<figcaption>하동의 소나무 숲. 한국은 1960년대 이후 헐벗은 산을 다시 숲으로 만들었다<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korean_red_pine_forest_in_Hadong.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 산림 전용 규제
 
 산지관리법은 산지를 다른 용도로 전용하고자 할 때 산지전용허가를 요구한다. 허가 체계는 산림을 다음과 같이 분류한다:
@@ -71,6 +77,11 @@ NFMA는 미국 산림청이 관리하는 1억 9,300만 에이커의 국유림 �
 - 지속적 수확 관리 및 생물다양성 고려 의무
 - 벌채 지역의 5년 이내 재조림 의무
 - 산림 계획에 대한 시민 참여 보장
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Stott_Logging_-_Kisatchie_National_Forest_-_006_%2851718070198%29.jpg/1280px-Stott_Logging_-_Kisatchie_National_Forest_-_006_%2851718070198%29.jpg" alt="국유림관리법에 따라 관리되는 루이지애나주 키사치 국유림의 벌채 작업" loading="lazy" />
+<figcaption>국유림관리법에 따라 관리되는 루이지애나주 키사치 국유림의 벌채 작업<span class="credit">US Forest Service - Southern Region, <a href="https://commons.wikimedia.org/wiki/File:Stott_Logging_-_Kisatchie_National_Forest_-_006_(51718070198).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 레이시법 (2008년 개정)
 
@@ -109,6 +120,11 @@ NFMA는 미국 산림청이 관리하는 1억 9,300만 에이커의 국유림 �
 
 **인증:** 독일 산림의 약 75%가 PEFC(산림인증제도지지프로그램) 또는 FSC(산림관리협의회) 기준에 따라 인증되어 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Lothar_Path_-_Black_Forest_National_Park_06.jpg/1280px-Lothar_Path_-_Black_Forest_National_Park_06.jpg" alt="독일 슈바르츠발트 국립공원 로타르 탐방로의 숲 재생 구역" loading="lazy" />
+<figcaption>독일 슈바르츠발트 국립공원 로타르 탐방로의 숲 재생 구역<span class="credit">H. Zell, <a href="https://commons.wikimedia.org/wiki/File:Lothar_Path_-_Black_Forest_National_Park_06.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 독일에서의 EUDR 이행
 
 독일은 지정 관할 당국(연방농업식품청, BLE)을 통해 EU 산림파괴규정을 이행하고 있으며, 전신인 EU 목재규정의 기존 실사 인프라를 조정하고 있다. 관련 상품을 시장에 출시하는 독일 기업은 다음을 포함하는 실사를 수행해야 한다:
@@ -144,6 +160,11 @@ NFMA는 미국 산림청이 관리하는 1억 9,300만 에이커의 국유림 �
 - 2024년 12월 30일: 대규모 운영자에 대한 적용일 (이행 과제로 인해 2025년 12월 30일로 연기)
 - 2025년 6월 30일: 중소기업에 대한 적용 (2026년 6월 30일로 연기)
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d2/Oil_palm_plantation_in_Cigudeg-02.jpg" alt="서자바의 기름야자 농장. 팜유는 EU 산림벌채규정(EUDR)이 다루는 7개 품목 중 하나다" loading="lazy" />
+<figcaption>서자바의 기름야자 농장. 팜유는 EU 산림벌채규정(EUDR)이 다루는 7개 품목 중 하나다<span class="credit">Achmad Rabin Taim from Jakarta, Indonesia, <a href="https://commons.wikimedia.org/wiki/File:Oil_palm_plantation_in_Cigudeg-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### EU 목재규정 (EUTR, Regulation 995/2010)
 
 EUDR의 전신인 EUTR은 불법 벌채 목재의 EU 시장 출시를 금지하고 운영자에게 실사를 요구하였다. EUTR은 EUDR로 대체되었으며, EUDR은 적용 범위를 대폭 확대하고 요건을 강화하며 산림파괴 무관련 기준을 추가하였다.
@@ -175,6 +196,11 @@ EUDR의 전신인 EUTR은 불법 벌채 목재의 EU 시장 출시를 금지하�
 ### 기후-산림 연계
 
 모든 관할권이 점점 더 기후 관점에서 산림 정책을 틀짓고 있다. EU의 LULUCF 규정은 산림 탄소 회계를 법적 구속력 있게 만들었다. 독일의 Waldklimafonds는 산림에 대한 기후 적응을 다룬다. 한국은 국가결정기여(NDC)에서 산림을 기후 완화 도구로 위치시킨다. 미국의 인플레이션감축법(IRA)은 산림 관련 기후 조항을 포함하지만 구속력 있는 산림 탄소 요건은 없다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Amazon_rainforest_%28Satellite_picture%29.jpg/1280px-Amazon_rainforest_%28Satellite_picture%29.jpg" alt="아마존 열대우림 위성사진" loading="lazy" />
+<figcaption>아마존 열대우림 위성사진<span class="credit">Alexander Gerst, <a href="https://commons.wikimedia.org/wiki/File:Amazon_rainforest_(Satellite_picture).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 집행 과제
 

@@ -4,7 +4,8 @@ name: "Entwaldung und Waldschutz: Rechtsvergleich des Globalen Südens"
 date: "2026-03-17"
 nationality: "Globaler Süden"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Umweltrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/SOBREVVO_EM_RONDONIA_DIA_07-08-2020_%28FOTO_BRUNO_KELLY%29_%2862%29_%2850224604772%29.jpg/1280px-SOBREVVO_EM_RONDONIA_DIA_07-08-2020_%28FOTO_BRUNO_KELLY%29_%2862%29_%2850224604772%29.jpg"
+imageCredit: "Amazônia Real from Manaus AM, Brasil, <a href=\"https://commons.wikimedia.org/wiki/File:SOBREVVO_EM_RONDONIA_DIA_07-08-2020_(FOTO_BRUNO_KELLY)_(62)_(50224604772).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deforestation"
 lastUpdated: "2026-03-17"
@@ -47,6 +48,11 @@ Chinas Waldverwaltung beruht auf dem Grundsatz, dass alle Wald- und Waldlandress
 - **Fall des Eingriffs in den tropischen Regenwald von Yunnan (2021):** Das mittlere Volksgericht von Xishuangbanna verurteilte illegale Kautschukplantagenbetreiber zu Freiheitsstrafen und ordnete die ökologische Wiederherstellung von 130 Hektar in Kautschukanbau umgewandelten tropischen Regenwald an, mit Wiederherstellungskosten von 4,7 Millionen RMB.
 - **System der Nationalparks (国家公园体制):** 2021 mit der Ausweisung von fünf Pilot-Nationalparks (Sanjiangyuan, Riesenpanda, Amurtiger und -leopard, Hainan Tropical Rainforest und Wuyishan) formell etabliert, wodurch 230.000 km² unter den höchsten Schutzstatus gestellt wurden.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/20251225_Tropical_rainforest_in_the_Xishuangbanna_Tropical_Botanical_Garden%2C_Chinese_Academy_of_Sciences.jpg/1280px-20251225_Tropical_rainforest_in_the_Xishuangbanna_Tropical_Botanical_Garden%2C_Chinese_Academy_of_Sciences.jpg" alt="Tropischer Regenwald in Xishuangbanna, Yunnan" loading="lazy" />
+<figcaption>Tropischer Regenwald in Xishuangbanna, Yunnan<span class="credit">Yumeto, <a href="https://commons.wikimedia.org/wiki/File:20251225_Tropical_rainforest_in_the_Xishuangbanna_Tropical_Botanical_Garden,_Chinese_Academy_of_Sciences.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Indien (भारत)
 
 ### Rechtsrahmen
@@ -71,6 +77,11 @@ Der FRA verkörpert den Grundsatz, dass Waldschutz am besten durch die Anerkennu
 - **Orissa Mining Corporation v. Ministry of Environment & Forest (Niyamgiri, 2013) 6 SCC 476:** Der Oberste Gerichtshof entschied, dass die Gram Sabhas der Stammesgemeinschaften der Dongria Kondh nach dem FRA und PESA das Recht hatten, zu bestimmen, ob in den (für die Dongria Kondh heiligen) Niyamgiri-Hügeln Bergbau gestattet werden sollte, und legte damit faktisch ein Veto gegen das Bauxit-Bergbauprojekt von Vedanta Resources ein.
 - **Wildlife First & Ors. v. Ministry of Environment & Forests & Ors. (2019):** Der Oberste Gerichtshof ordnete zunächst die Räumung von Millionen von Waldbewohnern an, deren FRA-Ansprüche abgelehnt worden waren, was landesweite Panik auslöste, bevor er die Anordnung aussetzte, bis das ordnungsgemäße Verfahren bei der Ablehnung von Ansprüchen überprüft sei.
 - **Godavarman v. Union of India (Anfechtung der Forest Conservation Act-Änderung, 2023):** Petitionen fochten die Änderung von 2023 wegen Schwächung des Waldschutzes durch Ausschluss angenommener Wälder an.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Supreme_Court_of_India.jpg/1280px-Supreme_Court_of_India.jpg" alt="Der Oberste Gerichtshof Indiens, der seit dem Godavarman-Fall (1996) den Waldschutz überwacht" loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Indiens, der seit dem Godavarman-Fall (1996) den Waldschutz überwacht<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Afrika (Nigeria und Südafrika)
 
@@ -133,6 +144,11 @@ Die lateinamerikanische Forstrechtstradition ist gekennzeichnet durch: (1) die s
 - **Verfassungsgericht Kolumbiens, T-622/2016 (Atrato-Fluss):** Obwohl in erster Linie ein Wasserfall, hat diese Entscheidung, die den Atrato-Fluss als Rechtssubjekt anerkennt, Auswirkungen auf Uferwälder, da das Gericht den Schutz der Wälder des Flussbeckens als integralen Bestandteil der Rechte des Flusses anordnete.
 - **Soja-Moratorium (Moratória da Soja, 2006-heute):** Eine freiwillige Lieferkettenvereinbarung, in der große Sojahändler sich verpflichteten, keine Sojabohnen zu kaufen, die auf Land angebaut wurden, das nach Juli 2006 im Amazonas entwaldet wurde. Obwohl es kein Gesetz ist, wurde es für die Reduzierung der sojabedingten Entwaldung verantwortlich gemacht und hat die EU-Entwaldungsverordnung (EUDR, 2023/1115) beeinflusst.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c6/Fazenda_Colorada.jpg" alt="Gerodeter Regenwald neben einer Rinderfarm im brasilianischen Amazonasgebiet" loading="lazy" />
+<figcaption>Gerodeter Regenwald neben einer Rinderfarm im brasilianischen Amazonasgebiet<span class="credit">Sanna Saunaluoma, <a href="https://commons.wikimedia.org/wiki/File:Fazenda_Colorada.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## Südostasien (Indonesien und Philippinen)
 
 ### Rechtsrahmen
@@ -160,6 +176,11 @@ Das philippinische Forstrecht spiegelt die Regalia-Doktrin wider, die aus dem sp
 - **WALHI v. PT Surya Panen Subur (2022):** WALHI focht erfolgreich die Umweltgenehmigung eines Palmölunternehmens in Nord-Sumatra wegen Torfmoorumwandlung unter Verstoß gegen das Moratorium an.
 - **Oposa v. Factoran (G.R. No. 101083, 1993, Philippinen):** Diese wegweisende Entscheidung des Obersten Gerichtshofs etablierte den Grundsatz der intergenerationellen Verantwortung und entschied, dass Kinder die Klagebefugnis haben, im Namen künftiger Generationen zum Schutz der Wälder zu klagen. Richter Davide schrieb, dass "das Recht auf eine ausgewogene und gesunde Umwelt" selbstvollziehend ist und keine Umsetzungsgesetzgebung erfordert.
 - **Province of Rizal v. Executive Secretary (G.R. No. 129546, 2000, Philippinen):** Der Oberste Gerichtshof annullierte eine Präsidialproklamation zur Umwandlung von Waldreservaten in Mineralland und bekräftigte den Vorrang des Waldschutzes vor Bergbauinteressen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Oil_palm_plantation_in_Indonesia.jpg/1280px-Oil_palm_plantation_in_Indonesia.jpg" alt="Eine Ölpalmenplantage in Indonesien" loading="lazy" />
+<figcaption>Eine Ölpalmenplantage in Indonesien<span class="credit">Rasyid Ridha, <a href="https://commons.wikimedia.org/wiki/File:Oil_palm_plantation_in_Indonesia.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

@@ -4,7 +4,8 @@ name: "証券詐欺：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "証券法", "金融犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/New_York_Stock_Exchange_August_2017_02.jpg/1280px-New_York_Stock_Exchange_August_2017_02.jpg"
+imageCredit: "Arild Vågen, <a href=\"https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Securities_fraud"
 lastUpdated: "2026-03-11"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-11"
 - **第179条（民事責任）：** 不公正取引行為の結果として損害を被った投資者に対する民事訴権を規定する。
 
 金融委員会（FSC）が主たる政策決定機関として機能し、金融監督院（FSS）が最前線の監視と執行を行っている。韓国取引所も市場監視を実施し、疑わしい違反をFSSに付託している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="資本市場法に基づき不公正取引を監視するソウル汝矣島の韓国取引所。" loading="lazy" />
+<figcaption>資本市場法に基づき不公正取引を監視するソウル汝矣島の韓国取引所。<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 刑事罰
 
@@ -98,9 +104,19 @@ SECは以下を通じて民事執行を追求する：
 
 Securities and Exchange Commission v. Jarkesy, 603 U.S. ___ (2024)において、最高裁判所は6対3で、SECが証券詐欺の民事罰金を求める場合には修正第7条が陪審裁判を要求すると判示した。この判決は、SECが内部の行政法判事（ALJ）を用いて詐欺事件を審理し民事罰金を課すという数十年にわたる慣行を事実上終わらせた。George Jarkeysyとその会社Patriot28は、約2,400万ドルを保有する2つのヘッジファンドの100人以上の投資者を欺罔したとして告発されていた。SECは行政手続を通じて30万ドルの民事罰金と685,000ドルの不当利得吐き出しを命じていた。ロバーツ首席裁判官は多数意見で、罰金を求める証券詐欺訴訟は陪審裁判を受ける権利を発動させるコモンロー上の訴訟であると判示した。この判決はSECの執行効率と資源配分に深い影響を与えている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="ワシントンD.C.の米国証券取引委員会(SEC)本部。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国証券取引委員会(SEC)本部。<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 画期的な事件
 
 **SEC v. Enron (2001-2006)：** 体系的な会計不正、簿外事業体、および財務状況の虚偽表示によるエンロン社の崩壊は、600億ドル以上の株主損失をもたらした。CEOのジェフリー・スキリングは24年の懲役（後に14年に減刑）を宣告された。CFOのアンドリュー・ファストウは6年を受けた。会長のケネス・レイは有罪判決を受けたが量刑前に死亡した。同スキャンダルは2002年のサーベンス・オクスリー法の制定に直接つながった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Bernard_Madoff_under_house_arrest.jpg/1280px-Bernard_Madoff_under_house_arrest.jpg" alt="ポンジ・スキームの破綻後、2009年に自宅軟禁下にあったバーナード・マドフ。" loading="lazy" />
+<figcaption>ポンジ・スキームの破綻後、2009年に自宅軟禁下にあったバーナード・マドフ。<span class="credit">Red Carlisle, <a href="https://commons.wikimedia.org/wiki/File:Bernard_Madoff_under_house_arrest.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **United States v. Madoff (2009)：** バーナード・マドフは史上最大のポンジ・スキームを運営し、数千人の投資者から約650億ドルの口座残高（実際の元本損失は約175億ドル）を詐取した。マドフは150年の懲役を宣告された。同事件はSECの監視・検査手続における重大な欠陥を露呈した。
 
@@ -135,6 +151,11 @@ BaFinはWpHGに基づき以下の行政罰金を課すことができる：
 - ドイツ秩序違反法（OWiG）に基づき、法人に対する罰金は最大1,000万ユーロ、またはWpHGの下での一定の場合には年間売上高の15パーセントに達し得る。
 
 BaFinは2024年だけで195件の行政違反手続を開始しており、ますます積極的な執行姿勢を反映している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg/1280px-Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg" alt="ミュンヘン近郊アシュハイムの旧ワイヤーカード本社。2020年の破綻はドイツの金融監督改革を促した。" loading="lazy" />
+<figcaption>ミュンヘン近郊アシュハイムの旧ワイヤーカード本社。2020年の破綻はドイツの金融監督改革を促した。<span class="credit">Leo Molatore, <a href="https://commons.wikimedia.org/wiki/File:Wirecard_headquarters,_Aschheim_(49556187461).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 画期的な事件
 

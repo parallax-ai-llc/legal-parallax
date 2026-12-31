@@ -4,7 +4,8 @@ name: "Environmental Crimes: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Environmental Law", "Regulatory Crime"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg/1280px-Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Environmental_crime"
 lastUpdated: "2026-03-11"
@@ -135,6 +136,11 @@ In 2016, German police registered approximately 12,000 environmental offenses. O
 
 The European Union adopted **Directive 2024/1203 on the protection of the environment through criminal law** on 11 April 2024, replacing the 2008 Environmental Crime Directive (Directive 2008/99/EC). The new Directive entered into force on 20 May 2024, with a transposition deadline of 21 May 2026 for all EU Member States.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission." loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 #### Expanded Catalogue of Offenses
 
 The Directive doubles the list of criminal offenses from 9 to 20, including:
@@ -185,6 +191,11 @@ Article 3(3) of the Directive introduces a qualified offense for conduct that ca
 ### ECHR Environmental Jurisprudence
 
 Although the European Convention on Human Rights contains no explicit right to a healthy environment, the European Court of Human Rights (ECtHR) has developed a substantial body of environmental case law through its interpretation of existing Convention rights:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **Article 2 (Right to Life):** Imposes positive obligations on states to protect life from environmental hazards, including industrial pollution and natural disasters.
 - **Article 8 (Right to Respect for Private and Family Life):** Protects individuals from severe environmental pollution that affects their home, private life, and physical well-being, even without proving a serious health risk.

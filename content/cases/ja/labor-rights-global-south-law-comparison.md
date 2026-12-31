@@ -4,7 +4,8 @@ name: "労働権：グローバル・サウス法的比較"
 date: "2026-03-17"
 nationality: "グローバル・サウス"
 occupation: ["法的分析", "比較法", "労働法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Indonesia_omnibus_law_protests_Okt_2020_in_Padang.jpg/1280px-Indonesia_omnibus_law_protests_Okt_2020_in_Padang.jpg"
+imageCredit: "Rhmtdns, <a href=\"https://commons.wikimedia.org/wiki/File:Indonesia_omnibus_law_protests_Okt_2020_in_Padang.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Labour_law"
 lastUpdated: "2026-03-17"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-17"
 ### 労働組合：ACFTUの独占
 
 中華全国総工会（ACFTU、中华全国总工会）は、工会法（gonghui fa、2001年）第10条に基づく唯一の合法的労働組合組織である：「25人以上の組合員を有する企業、事業単位、および政府機関における工会の設立は、上級工会への報告および承認を受けなければならない」。独立した組合は禁止されている。ACFTUは約280万の基層組合にわたる約3億200万人の組合員を持つと主張しており（2022年データ）、組合員数では世界最大の労働組織であるが、中国共産党への構造的従属を考慮すると、労働者代表機能は限定的である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/All-China_Federation_of_Trade_Unions_Bldg_%2820170629205712%29.jpg/1280px-All-China_Federation_of_Trade_Unions_Bldg_%2820170629205712%29.jpg" alt="北京の中華全国総工会(ACFTU)本部" loading="lazy" />
+<figcaption>北京の中華全国総工会(ACFTU)本部。<span class="credit">N509FZ, <a href="https://commons.wikimedia.org/wiki/File:All-China_Federation_of_Trade_Unions_Bldg_(20170629205712).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 山猫ストライキは、技術的には法的グレーゾーンにあるが（中国法はストライキを明示的に許可も禁止もしていない）、一定の頻度で発生している——中国労工通報（China Labour Bulletin）のストライキマップは2010年代半ばに年間1,000件以上の集団行動を記録したが、2015年以降の労働NGOへの弾圧強化後に減少した。深圳の佳士労働者支援グループ（2018年）を含む労働権活動家の逮捕・有罪判決は、容認される労働運動の限界を示した。
 
@@ -114,6 +120,11 @@ Petroleum Industry Act (2021)は、石油採掘の影響を受ける「ホスト
 
 統合労働法（CLT）は、ジェトゥリオ・ヴァルガスのエスタード・ノヴォ時代の1943年5月1日にDecreto-Lei No. 5,452として制定され、ブラジル労働法の基礎的枠組みであり続けている。イタリアのコーポラティスト労働法をモデルとしたCLTは、個別的雇用権利、unicidade sindical（単一組合）構造を通じた団体交渉、および専門労働裁判所（Justica do Trabalho）の包括的なシステムを確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/50/Getulio_Vargas_%281930%29.jpg" alt="1943年に労働法典(CLT)を制定した新国家(エスタド・ノヴォ)体制のジェトゥリオ・ヴァルガス" loading="lazy" />
+<figcaption>1943年に労働法典(CLT)を制定した新国家(エスタド・ノヴォ)体制のジェトゥリオ・ヴァルガス。<span class="credit">Governo do Brasil, <a href="https://commons.wikimedia.org/wiki/File:Getulio_Vargas_(1930).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 2017年労働改革（Reforma Trabalhista、Law No. 13,467/2017）は、テメル大統領の下で制定され、CLTに100以上の改正を導入し、CLT制定以来のブラジル労働法の最も大幅な規制緩和を代表している。主要な変更には以下が含まれる：特定の分野における法定規定に対する交渉された合意の優先の許可（第611-A条、「交渉されたものの法律に対する優先」）、中核的活動の外部委託の合法化（改正Law No. 6,019/1974の第4-A条）、「断続的労働」契約カテゴリーの創設（CLT第443条第3項）、組合への義務的拠出金の廃止（contribuicao sindical、従前は年間1日分の賃金に相当）、労働請求のための無料法律扶助（justica gratuita）へのアクセスの制限、および終了時の合意（第484-A条）が請求権の完全な免除を構成することの確立。
 
 STFは改革の主要規定を支持しており、ADI 5794 (2018)（義務的組合費の廃止）を含む。TST（上級労働裁判所）は改革された規定を解釈する広範な判例法を展開してきた。ブラジル最大の労働組合連合である統一労働者中央組織（CUT）を含む批判者は、改革が不安定雇用を増大させ、実質賃金を低下させ、団体交渉を弱体化させたと主張している。PNAD Continua（IBGE）のデータは、インフォーマル雇用が2017年の40.8%から2019年の43.4%に増加したことを示したが、パンデミックがその後のトレンドを中断させた。
@@ -131,6 +142,11 @@ USMCA迅速対応労働メカニズムは、個々の施設における特定の
 ### インドネシアのオムニバス法論争
 
 インドネシアの雇用創出法（UU Cipta Kerja、Law No. 11 of 2020）——一般に「オムニバス法」と呼ばれる——は、11の規制クラスターにわたる約79の既存法を改正し、労働規定は最も論争的なものの一つであった。主要な労働変更には以下が含まれる：最大退職金を32ヶ月分から19ヶ月分に削減する退職金計算の変更（Manpower Law No. 13/2003の第156条の改正）、有期契約期間の上限の廃止（従前はManpower Lawの下で3年に制限）、経済成長率およびインフレ率に基づく最低賃金算定式の変更（「適正生活必需品」調査に基づく要素の除去）、および従前制限されていた活動の外部委託の拡大。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Indonesia_omnibus_bill_protests_in_Jakarta_8_October_2020.jpg/1280px-Indonesia_omnibus_bill_protests_in_Jakarta_8_October_2020.jpg" alt="2020年10月8日、ジャカルタでの雇用創出法(オムニバス法)反対デモ" loading="lazy" />
+<figcaption>2020年10月8日、ジャカルタでの雇用創出法(オムニバス法)反対デモ。<span class="credit">Germartin1, <a href="https://commons.wikimedia.org/wiki/File:Indonesia_omnibus_bill_protests_in_Jakarta_8_October_2020.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 憲法裁判所はDecision No. 91/PUU-XVIII/2020（2021年11月25日）において、不十分な国民参加と透明性を含む立法過程の欠陥を理由に、同法を「条件付き違憲」と宣言した。裁判所は政府に対し2年以内にこれらの欠陥を是正するよう命じ、さもなければ同法は「恒久的に違憲」となるとした。立法過程に従うのではなく、ジョコウィ大統領は2022年12月30日にGovernment Regulation in Lieu of Law (Perppu) No. 2 of 2022を発出し、その後DPRによりLaw No. 6 of 2023として批准された。この論争的なアプローチは憲法裁判所に異議が申し立てられたが、同裁判所はDecision No. 54/PUU-XXI/2023においてPerppu／法律の合憲性を支持した。
 

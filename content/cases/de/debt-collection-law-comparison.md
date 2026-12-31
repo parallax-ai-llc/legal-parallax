@@ -4,7 +4,8 @@ name: "Forderungseinzug: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Verbraucherschutz", "Finanzregulierung", "Zivilverfahren"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Consumer_Financial_Protection_Bureau_%2853844898134%29.jpg/1280px-Consumer_Financial_Protection_Bureau_%2853844898134%29.jpg"
+imageCredit: "ajay_suresh, <a href=\"https://commons.wikimedia.org/wiki/File:Consumer_Financial_Protection_Bureau_(53844898134).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Debt_collection"
 lastUpdated: "2026-03-11"
@@ -168,6 +169,11 @@ Das Gesetz zur Verbesserung des Verbraucherschutzes im Inkassorecht, in Kraft se
 
 Die Vollstreckung von Geldurteilen in Deutschland erfolgt primär durch Gerichtsvollzieher, die staatliche Beamte sind, die zur Pfändung von Vermögen, Lohnpfändung und Vermögensermittlung befugt sind. Die Pfändungsfreigrenzen, die jährlich angepasst werden, schützen das Existenzminimum eines Schuldners vor Pfändung (etwa 1.409 Euro/Monat im Jahr 2024 für eine alleinstehende Person ohne Unterhaltspflichten).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Gerichtsvollzieher_Amtsgericht_Tirschenreuth.jpg/1280px-Gerichtsvollzieher_Amtsgericht_Tirschenreuth.jpg" alt="Hinweisschild der Gerichtsvollzieher am Amtsgericht Tirschenreuth" loading="lazy" />
+<figcaption>Hinweisschild der Gerichtsvollzieher am Amtsgericht Tirschenreuth<span class="credit">Richard Huber, <a href="https://commons.wikimedia.org/wiki/File:Gerichtsvollzieher_Amtsgericht_Tirschenreuth.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Restschuldbefreiung
 
 Die Insolvenzordnung (InsO) sieht die Restschuldbefreiung nach einer Wohlverhaltensperiode von drei Jahren vor (reduziert von sechs Jahren durch die Reform 2020 zur Umsetzung der EU-Richtlinie 2019/1023). Diese Reform verbesserte die Situation für überschuldete Verbraucher erheblich.
@@ -201,6 +207,11 @@ Die Richtlinie über vorbeugende Restrukturierung, Insolvenz und Restschuldbefre
 **Zehentner v. Österreich (Beschwerde Nr. 20082/02, 2009):** Der Gerichtshof stellte eine Verletzung von Artikel 8 fest, als die Wohnung einer Schuldnerin in einer Zwangsversteigerung ohne angemessene Schutzmaßnahmen für die Schuldnerin, die geistig handlungsunfähig war, verkauft wurde. Der Fall etablierte, dass Zwangsbeitreibungsmaßnahmen das Privat- und Familienleben des Schuldners respektieren müssen.
 
 **Rousk v. Schweden (Beschwerde Nr. 27183/04, 2013):** Der Gerichtshof stellte eine Verletzung von Artikel 8 fest, als das Haus eines Schuldners wegen Steuerrückständen verkauft wurde, was angesichts des relativ geringen geschuldeten Betrags und der Verfügbarkeit weniger eingriffsintensiver Beitreibungsmittel unverhältnismäßig war.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### Europäischer Beschluss zur vorläufigen Kontenpfändung
 

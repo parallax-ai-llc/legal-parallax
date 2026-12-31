@@ -4,7 +4,8 @@ name: "移民犯罪：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "移民法", "边境管控"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/US-Mexico_border_fence.jpg/1280px-US-Mexico_border_fence.jpg"
+imageCredit: "Office of Representative Phil Gingrey, <a href=\"https://commons.wikimedia.org/wiki/File:US-Mexico_border_fence.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Illegal_immigration"
 lastUpdated: "2026-03-11"
@@ -34,6 +35,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国通过《出入境管理法》（출입국관리법，最近一次修订于2025-2026年生效的修正案）规范移民犯罪。该法建立了管理外国国民入境、居留和离境的综合制度，刑事处罚规定在第93条至第99条中。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Korea_Immigration_Service_logo_at_the_Incheon_International_Airport.jpg/1280px-Korea_Immigration_Service_logo_at_the_Incheon_International_Airport.jpg" alt="仁川国际机场的韩国出入境·外国人政策本部标识" loading="lazy" />
+<figcaption>仁川国际机场的韩国出入境·外国人政策本部标识；《出入境管理法》由法务部出入境当局执行。<span class="credit">Vuong Tri Binh, <a href="https://commons.wikimedia.org/wiki/File:Korea_Immigration_Service_logo_at_the_Incheon_International_Airport.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第93条之3——非法入境：** 未经第12条规定的入境检查而进入大韩民国的人，处五年以下有期徒刑或三千万韩元（约22,000美元）以下罚款。该条适用于秘密越境和通过入境口岸但未接受移民检查的入境行为。
 
@@ -106,6 +112,11 @@ lastUpdated: "2026-03-11"
 
 移民犯罪构成美国联邦刑事起诉中最大的单一类别。截至2018年12月，违反第1325和1326条的案件合计占所有联邦刑事起诉的65%。这一前所未有的数量推动了"简化运作"（Operation Streamline）等快速审判程序的创建，该程序在边境地区法院通过集体诉讼程序处理大量移民被告。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Border_Wall_at_Tijuana_and_San_Diego_Border.jpg/1280px-Border_Wall_at_Tijuana_and_San_Diego_Border.jpg" alt="蒂华纳与圣迭戈之间的边境隔离墙" loading="lazy" />
+<figcaption>蒂华纳与圣迭戈之间的边境隔离墙；《美国法典》第8编第1325、1326条规定的非法入境和再入境构成联邦刑事起诉中数量最多的一类。<span class="credit">Tomascastelazo, <a href="https://commons.wikimedia.org/wiki/File:Border_Wall_at_Tijuana_and_San_Diego_Border.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 里程碑案例
 
 **Arizona v. United States, 567 U.S. 387 (2012)：** 最高法院推翻了亚利桑那州SB 1070的四项条款中的三项，该州法律试图扩大地方执法部门在移民执法中的角色。肯尼迪大法官的多数意见认为联邦政府在移民法及其执法方面拥有优先权。法院否决了要求非公民随时携带登记证件、授权州警员在怀疑可遣返移民身份时逮捕个人、以及禁止未经授权移民寻求就业的条款。该裁决确立了移民法及其执法本质上属于联邦而非州的权力。
@@ -123,6 +134,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国主要通过《居留法》（Aufenthaltsgesetz, AufenthG）将移民犯罪定为犯罪，该法于2005年合并并取代了原《外国人法》（Auslaendergesetz）。刑事条款集中在第95至98条。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Bundespolizei_sign_at_Frankfurt_Airport.jpg/1280px-Bundespolizei_sign_at_Frankfurt_Airport.jpg" alt="法兰克福机场的德国联邦警察标识" loading="lazy" />
+<figcaption>法兰克福机场的联邦警察（Bundespolizei）；联邦警察负责边境管控并执行《居留法》第95条的入境类犯罪。<span class="credit">Wiki.cullin, <a href="https://commons.wikimedia.org/wiki/File:Bundespolizei_sign_at_Frankfurt_Airport.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 **第95条——刑事犯罪（Straftaten）：** 这一核心条款定义了两级移民犯罪：
 
@@ -212,6 +228,11 @@ ECHR不直接将移民犯罪定为犯罪或予以禁止，但它确立了欧洲�
 | 司法审查 | 有权在司法机构前对遣返决定提起上诉 |
 
 **第2009/52/EC号指令——雇主制裁：** 确立了对雇用非法居留第三国国民的雇主的制裁和措施的最低标准，针对非正规移民的需求侧驱动因素。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Frontex_HQ_Warsaw_Spire_office_complex_Warsaw.jpg/1280px-Frontex_HQ_Warsaw_Spire_office_complex_Warsaw.jpg" alt="华沙之尖大厦内的弗朗特克斯总部" loading="lazy" />
+<figcaption>欧洲边境与海岸警卫局（Frontex）总部所在的华沙之尖大厦。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Frontex_HQ_Warsaw_Spire_office_complex_Warsaw.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 人道主义豁免争论
 

@@ -4,7 +4,8 @@ name: "국가승계: 관할권 간 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "국제법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg"
+imageCredit: "Unknown photographer, Reproduction by Lear 21 at English Wikipedia., <a href=\"https://commons.wikimedia.org/wiki/File:West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Succession_of_states"
 lastUpdated: "2026-03-16"
@@ -92,6 +93,11 @@ Restatement (Third) of the Foreign Relations Law of the United States (1987) 제
 
 1990년 10월 3일의 독일 통일은 냉전 이후 시대에서 가장 중요하고 가장 철저하게 기록된 국가승계 사례이다. 이 과정은 세 가지 상호 연결된 법적 문서를 통해 달성되었다: 화폐·경제·사회 연합 설립 조약(Staatsvertrag, 1990년 5월 18일), 통일조약(Einigungsvertrag, 1990년 8월 31일), 그리고 독일에 관한 최종합의조약(Two-Plus-Four Treaty, 1990년 9월 12일).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/00/Bundesarchiv_Bild_183-1990-0831-031%2C_Berlin%2C_Einigungsvertrag%2C_Sch%C3%A4uble%2C_Krause.jpg" alt="1990년 8월 31일 베를린에서 통일조약에 서명하는 볼프강 쇼이블레와 귄터 크라우제." loading="lazy" />
+<figcaption>1990년 8월 31일 베를린에서 통일조약에 서명하는 볼프강 쇼이블레와 귄터 크라우제.<span class="credit">Bernd Settnik, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1990-0831-031,_Berlin,_Einigungsvertrag,_Sch%C3%A4uble,_Krause.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 선택된 메커니즘 -- 기본법 제23조(1990년 이전 판)에 따른 동독의 서독 가입 -- 은 서독이 계속국으로 취급되고 동독이 기존 연방공화국에 흡수되어 소멸된 실체로 취급됨을 의미하였다. 이는 조약 승계에 심대한 결과를 가져왔다: 서독 조약은 확대된 영토에 자동으로 적용되었고, 동독 조약은 검토, 재협상 또는 종료의 대상이 되었다.
 
 ### 실무에서의 조약 승계
@@ -128,6 +134,11 @@ Restatement (Third) of the Foreign Relations Law of the United States (1987) 제
 
 유럽인권재판소는 여러 중요한 사건에서 국가승계를 다루었다. Bijelic v. Montenegro and Serbia (Application No. 11890/05, 2009년 6월 28일 판결)에서 재판소는 2006년 6월 세르비아로부터 독립을 선언한 몬테네그로가 독립일로부터 유럽인권협약에 따른 세르비아-몬테네그로의 의무를 승계한다고 확정하였다. 재판소는 몬테네그로가 승계 통지 시 행한 선언을 검토하고 협약이 2006년 6월 3일부터 몬테네그로에 적용된다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="프랑스 스트라스부르의 유럽인권재판소. Šilih v. Slovenia(2009)와 Kurić v. Slovenia(2012)는 유고슬라비아 해체에서 비롯된 사건이다." loading="lazy" />
+<figcaption>프랑스 스트라스부르의 유럽인권재판소. Šilih v. Slovenia(2009)와 Kurić v. Slovenia(2012)는 유고슬라비아 해체에서 비롯된 사건이다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 Silih v. Slovenia (Application No. 71463/01, 대재판부 판결, 2009년 4월 9일)에서 재판소는 슬로베니아의 구유고슬라비아 승계 및 1994년 6월 28일 유럽인권협약 비준으로 인해 발생하는 시간적 관할권 문제를 다루었다. 대재판부는 제2조(생명권)에 따른 사망 조사의 절차적 의무가 비준 이전에 발생한 사망에 대해서도 승계국을 구속하는 분리 가능한 의무가 될 수 있다고 판시하였으며, 이는 절차적 조치의 상당 부분이 비준 이후에 수행되었거나 수행되어야 했던 경우에 해당한다고 하였다.
 
 ### EU 확대와 승계
@@ -160,6 +171,11 @@ EU 가입 과정은 승계국이 연합에 가입하기 위한 구조화된 체�
 ### 계속성 대 백지주의
 
 국가승계법의 근본적인 이론적 논쟁 -- 승계국이 전임 국가의 조약 의무를 계승하는지(계속성) 아니면 새로이 시작하는지(백지주의) -- 는 승계의 유형에 따라 다르게 해결된다. 독일의 흡수에 의한 통일은 서독 조약의 완전한 계속성을 유지하였다. 소련과 유고슬라비아의 해체는 혼합적 접근을 낳았다: 러시아는 계속국으로 취급된 반면, 다른 승계국에는 다양한 정도의 백지주의적 지위가 부여되었다. 양측 모두 분단 이전 한국 국가로부터의 계속성을 주장하는 한국의 독특한 상황은 단순한 분류를 거부한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Former_Yugoslavia_2008.PNG/1280px-Former_Yugoslavia_2008.PNG" alt="옛 유고슬라비아 사회주의 연방공화국의 승계국들." loading="lazy" />
+<figcaption>옛 유고슬라비아 사회주의 연방공화국의 승계국들.<span class="credit">Ijanderson977, <a href="https://commons.wikimedia.org/wiki/File:Former_Yugoslavia_2008.PNG">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 실용적 접근 대 교의적 접근
 

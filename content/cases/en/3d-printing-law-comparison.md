@@ -4,7 +4,8 @@ name: "3D Printing Law: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Technology Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Prusa_i3_3D_Printer_-_Reprap_-_Completed.jpg/1280px-Prusa_i3_3D_Printer_-_Reprap_-_Completed.jpg"
+imageCredit: "John Abella, <a href=\"https://commons.wikimedia.org/wiki/File:Prusa_i3_3D_Printer_-_Reprap_-_Completed.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/3D_printing"
 lastUpdated: "2026-03-16"
@@ -63,6 +64,11 @@ South Korea is notable for having enacted the world's first dedicated statute on
 
 The United States has no dedicated 3D printing legislation, applying existing legal frameworks to the technology's multifaceted challenges.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Liberator.3d.gun.vv.01.jpg/1280px-Liberator.3d.gun.vv.01.jpg" alt="The Liberator, the single-shot pistol designed by Defense Distributed in 2013 and printed almost entirely in plastic." loading="lazy" />
+<figcaption>The Liberator, the single-shot pistol designed by Defense Distributed in 2013 and printed almost entirely in plastic.<span class="credit">Vvzvlad, <a href="https://commons.wikimedia.org/wiki/File:Liberator.3d.gun.vv.01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Intellectual Property:**
 
 - **Patent Law (35 U.S.C.):** Direct infringement under Section 271(a) occurs when a person makes, uses, or sells a patented invention without authorization. Manufacturing a 3D-printed object that embodies a patented invention constitutes direct infringement. More complex questions arise regarding indirect infringement: Section 271(b) (inducement) and Section 271(c) (contributory infringement) may reach the distribution of CAD files that enable others to 3D-print patented objects. The distributor of a CAD file may be liable for inducement if they specifically intend to encourage patent infringement, or for contributory infringement if the CAD file has no substantial non-infringing use.
@@ -72,6 +78,11 @@ The United States has no dedicated 3D printing legislation, applying existing le
 ### 3D-Printed Firearms
 
 **Undetectable Firearms Act (18 U.S.C. Section 922(p)):** Prohibits the manufacture, importation, sale, shipment, delivery, possession, transfer, or receipt of any firearm that is not detectable by walk-through metal detectors or that does not generate an image distinguishable from other objects when screened by x-ray machines. The Act was enacted in 1988 and reauthorized periodically, with its application to 3D-printed firearms (many of which are plastic) being a central concern.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/3-D_Printing_at_FDA_%288215%29.jpg/1280px-3-D_Printing_at_FDA_%288215%29.jpg" alt="FDA researchers examining 3D-printed medical device components in the agency’s laboratory." loading="lazy" />
+<figcaption>FDA researchers examining 3D-printed medical device components in the agency’s laboratory.<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:3-D_Printing_at_FDA_(8215).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Defense Distributed v. U.S. Department of State:** Defense Distributed, founded by Cody Wilson, sought to publish 3D-printable firearm CAD files online. The U.S. Department of State initially blocked publication under ITAR, arguing that the files constituted defense articles whose export required a license. In 2018, the State Department settled the case, effectively allowing publication, but multiple states (led by Washington) obtained injunctions blocking distribution. The case raised fundamental questions about the intersection of the First Amendment, arms export controls, and digital manufacturing technology.
 
@@ -96,6 +107,11 @@ The United States has no dedicated 3D printing legislation, applying existing le
 ### Legal Framework
 
 Germany regulates 3D printing within the EU regulatory framework, with domestic law providing additional specificity in firearms and product safety.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/3-D_Printed_Prosthetic_Hand_%285229%29_%2818306292659%29.jpg/1280px-3-D_Printed_Prosthetic_Hand_%285229%29_%2818306292659%29.jpg" alt="A 3D-printed prosthetic hand — custom medical devices are a fast-growing use of additive manufacturing." loading="lazy" />
+<figcaption>A 3D-printed prosthetic hand — custom medical devices are a fast-growing use of additive manufacturing.<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:3-D_Printed_Prosthetic_Hand_(5229)_(18306292659).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Intellectual Property:**
 
@@ -138,6 +154,11 @@ The revised PLD is particularly significant for 3D printing because of its expan
 ### EU Machinery Regulation (Regulation (EU) 2023/1230)
 
 Replacing the Machinery Directive 2006/42/EC from January 2027, the new Machinery Regulation applies to 3D printers themselves as machinery and to 3D-printed products that constitute machinery or machinery components. The Regulation requires conformity assessment and CE marking, with specific attention to additive manufacturing processes that may affect the structural integrity of machinery parts.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="The plenary chamber of the European Parliament in Strasbourg." loading="lazy" />
+<figcaption>The plenary chamber of the European Parliament in Strasbourg.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Intellectual Property at EU Level
 

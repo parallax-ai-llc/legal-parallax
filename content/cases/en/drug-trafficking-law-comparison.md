@@ -4,7 +4,8 @@ name: "Drug Trafficking: Cross-Jurisdictional Comparison"
 date: "2024-12-01"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Drug Policy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Coast_Guard_offloads_%2444.2_million_of_cocaine_interdicted_in_the_Caribbean_Sea_151026-G-KA744-001.jpg/1280px-Coast_Guard_offloads_%2444.2_million_of_cocaine_interdicted_in_the_Caribbean_Sea_151026-G-KA744-001.jpg"
+imageCredit: "Ricardo Castrodad, <a href=\"https://commons.wikimedia.org/wiki/File:Coast_Guard_offloads_$44.2_million_of_cocaine_interdicted_in_the_Caribbean_Sea_151026-G-KA744-001.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Illegal_drug_trade"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ South Korea's drug control regime rests on the Narcotics Control Act (마약류�
 | Overseas drug use by Korean nationals | Art. 59 | Up to 5 years imprisonment |
 | Possession of psychotropic substances | Art. 60 | Up to 5 years imprisonment |
 | Cannabis possession | Art. 61 | Up to 5 years imprisonment |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD_%EC%84%B8%EA%B4%80%EA%B2%80%EC%83%89%EB%8C%80_01.jpg/1280px-%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD_%EC%84%B8%EA%B4%80%EA%B2%80%EC%83%89%EB%8C%80_01.jpg" alt="Customs inspection at Incheon International Airport" loading="lazy" />
+<figcaption>Customs inspection at Incheon International Airport<span class="credit">revi, <a href="https://commons.wikimedia.org/wiki/File:%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD_%EC%84%B8%EA%B4%80%EA%B2%80%EC%83%89%EB%8C%80_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/kr/deed.en">CC BY 2.0 kr</a></span></figcaption>
+</figure>
 
 ### Key Principles
 
@@ -82,6 +88,11 @@ Federal drug trafficking law in the United States is governed primarily by the C
 
 **Alleyne v. United States, 570 U.S. 99 (2013):** The Court ruled that any fact increasing the mandatory minimum sentence must be submitted to a jury and proven beyond a reasonable doubt, applying Sixth Amendment protections to mandatory minimums in drug cases.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="The U.S. Supreme Court, which made the federal sentencing guidelines advisory in United States v. Booker (2005)" loading="lazy" />
+<figcaption>The U.S. Supreme Court, which made the federal sentencing guidelines advisory in United States v. Booker (2005)<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -118,6 +129,11 @@ Germany's drug trafficking law is primarily governed by the Narcotics Act (Betae
 
 German courts routinely impose suspended sentences (Bewaehrung) for first-time drug offenders convicted of basic trafficking under Section 29 BtMG, particularly when quantities are moderate and the defendant shows willingness to undergo treatment. For aggravated and gang-related trafficking, however, sentences of 3-8 years are typical, with the 15-year statutory maximum reserved for the most serious cases.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Bundeskriminalamt_-_panoramio.jpg/1280px-Bundeskriminalamt_-_panoramio.jpg" alt="The Federal Criminal Police Office (Bundeskriminalamt), which leads Germany's fight against organised drug trafficking" loading="lazy" />
+<figcaption>The Federal Criminal Police Office (Bundeskriminalamt), which leads Germany's fight against organised drug trafficking<span class="credit">Uli Herrmann, <a href="https://commons.wikimedia.org/wiki/File:Bundeskriminalamt_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## European Framework
 
 ### EU Drugs Strategy 2021-2025
@@ -131,6 +147,11 @@ The European Union adopted the EU Drugs Strategy 2021-2025 on December 18, 2020,
 ### EU Minimum Standards on Drug Trafficking
 
 Council Framework Decision 2004/757/JHA established minimum rules on the definition of drug trafficking offenses and penalties across EU member states. The Decision requires that the following acts be punishable when committed without authorization: production, manufacture, extraction, preparation, offering, distribution, sale, delivery, brokerage, dispatch, transit, transport, import, and export of drugs. Minimum maximum penalties were set at 1-3 years for basic offenses and 5-10 years for aggravated offenses involving organized crime or large quantities.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg" alt="Europol headquarters in The Hague, which coordinates cross-border drug trafficking investigations in the EU" loading="lazy" />
+<figcaption>Europol headquarters in The Hague, which coordinates cross-border drug trafficking investigations in the EU<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_931.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### National Variations Within the EU
 
@@ -149,6 +170,11 @@ Despite the common framework, enormous variation persists among EU member states
 ### European Court of Human Rights
 
 The ECHR has addressed drug trafficking primarily through Article 3 (prohibition of torture) and Article 6 (right to fair trial) of the European Convention on Human Rights. In cases such as Jalloh v. Germany (2006), the Court held that forcing an emetic on a suspected drug dealer to recover swallowed drugs constituted inhuman and degrading treatment under Article 3, establishing limits on enforcement methods even in trafficking cases.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="The courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The courtroom of the European Court of Human Rights in Strasbourg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

@@ -4,7 +4,8 @@ name: "企业社会责任：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["公司法", "ESG监管", "可持续发展法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg"
+imageCredit: "KenSwe72, <a href=\"https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporate_social_responsibility"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-11"
 
 金融委员会（금융위원회）于2021年宣布了KOSPI上市公司ESG披露的分阶段强制要求：资产超过2万亿韩元的公司自2025年起适用，所有KOSPI上市公司自2030年起适用。披露要求与国际标准接轨，包括ISSB（国际可持续发展准则理事会）标准和TCFD（气候相关金融信息披露工作组）框架。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="釜山的韩国交易所总部" loading="lazy" />
+<figcaption>金融委员会分阶段推行的ESG披露义务适用于韩国交易所KOSPI市场的上市公司，自2025年起从大型企业开始实施。<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 《重大灾害处罚法》（중대재해 처벌 등에 관한 법률）
 
 这部里程碑式的法律于2022年1月27日生效，当企业主和负责人员未履行安全与健康义务导致死亡或重伤时，对其施加刑事责任。处罚包括一年以上有期徒刑和最高实际损害五倍的惩罚性赔偿。该法适用于工业事故和公共安全事件，覆盖50人以上的企业（自2024年1月起从最初的5人以上门槛提高）。
@@ -60,6 +66,11 @@ lastUpdated: "2026-03-11"
 ### SEC气候披露
 
 SEC于2024年3月6日通过了最终气候相关披露规则，要求上市公司披露重大气候相关风险、风险管理流程、范围一和范围二温室气体排放（适用于大型加速申报人和加速申报人），以及严重天气事件和其他自然条件的财务影响。该规则立即在多个联邦法院受到挑战，SEC自愿暂停执行该规则以等待司法审查。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="华盛顿特区的美国证券交易委员会总部" loading="lazy" />
+<figcaption>SEC于2024年3月6日通过气候相关披露规则，但在司法审查期间暂停实施。<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 州ESG法令
 
@@ -104,6 +115,11 @@ SEC于2024年3月6日通过了最终气候相关披露规则，要求上市公�
 
 《联邦气候变化法》（Bundes-Klimaschutzgesetz, KSG，2019年），在联邦宪法法院里程碑式的Neubauer判决（BVerfGE 157, 30，2021年3月24日）后于2021年修订，设定了到2045年实现气候中和的约束性部门减排目标。宪法法院裁定，不充分的气候保护措施侵犯了《基本法》（Grundgesetz）第2条和第20a条所保障的后代人的基本权利。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="卡尔斯鲁厄的联邦宪法法院（Bundesverfassungsgericht）" loading="lazy" />
+<figcaption>联邦宪法法院在2021年3月24日的Neubauer裁定中认定气候保护不足侵犯了后代的基本权利，促成了2021年《气候保护法》的修订。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 非财务报告
 
 2017年《CSR指令实施法》（CSR-Richtlinie-Umsetzungsgesetz），实施了欧盟指令2014/95/EU，对大型面向资本市场的公司引入了非财务报告要求。这些要求正被CSRD的实施通过《商法典》（Handelsgesetzbuch, HGB）修正案所取代。
@@ -137,6 +153,11 @@ SEC于2024年3月6日通过了最终气候相关披露规则，要求上市公�
 ### 欧洲人权法院与环境权利
 
 **Klimaseniorinnen v. Switzerland（申请号53600/20，大审判庭2024年4月9日判决）：** 大审判庭裁定瑞士因未采取充分措施应对气候变化而违反了第8条。该判决确立了各国在《公约》下负有积极义务，通过充分的监管框架解决企业对气候变化的贡献。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院人权大楼" loading="lazy" />
+<figcaption>斯特拉斯堡大审判庭在Klimaseniorinnen v. Switzerland案（2024年4月9日）中认定，瑞士未采取充分的气候措施，违反了第8条。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

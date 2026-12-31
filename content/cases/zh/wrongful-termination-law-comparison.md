@@ -4,7 +4,8 @@ name: "非法解雇：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["劳动法", "就业法", "公民权利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Bundesarbeitsgericht_DSC_3338_b.jpg/1280px-Bundesarbeitsgericht_DSC_3338_b.jpg"
+imageCredit: "Alupus, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht_DSC_3338_b.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wrongful_dismissal"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的解雇保护制度扎根于《劳动标准法》（근로기준법）第23(1)条："雇主不得无正当理由解雇、裁员、停工或调动工人，不得减少工资或对工人采取其他惩罚性措施。"该条款创设了正当理由制度，适用于所有雇有五人或以上员工的工作场所（从2007年修订前十人以上的门槛扩大）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG/1280px-Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG" alt="韩国雇佣劳动部大楼" loading="lazy" />
+<figcaption>主管《劳动基准法》的韩国雇佣劳动部；该法第23条第1款禁止无正当理由解雇。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Employment_&_Labor_(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 正当理由标准
 
@@ -103,6 +109,11 @@ lastUpdated: "2026-03-11"
 
 蒙大拿州是美国唯一通过法律废除自由雇佣原则的州。《蒙大拿州解雇不当法》（1987年）要求雇主必须证明"正当理由"才能终止已完成试用期的员工。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Montana_State_Capitol_Building.jpg/1280px-Montana_State_Capitol_Building.jpg" alt="海伦娜的蒙大拿州议会大厦" loading="lazy" />
+<figcaption>蒙大拿州议会大厦。1987年《不当解雇法》使蒙大拿成为美国唯一以成文法废除“自由雇佣”原则的州。<span class="credit">Mattvw9287, <a href="https://commons.wikimedia.org/wiki/File:Montana_State_Capitol_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -160,9 +171,19 @@ KSchG下的主要救济是复职：如果发现解雇无社会正当理由，则
 
 《欧盟宪章》第30条规定："每位工人都有权根据欧盟法律和国家法律和惯例获得不受无正当理由解雇的保护。"该条款随着2009年《里斯本条约》生效而具有法律约束力，将无正当理由解雇保护确立为欧盟法律秩序内的基本权利。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="卢森堡欧盟法院" loading="lazy" />
+<figcaption>解释《欧盟基本权利宪章》第30条(防止不当解雇)的欧盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 国际劳工组织第158号公约
 
 国际劳工组织第158号《关于终止雇佣的公约》（1982年）确立了解雇保护的国际标准。第4条规定，除非存在与工人的能力或行为有关或基于企业经营要求的有效理由，否则不得解雇工人。该公约已被36个国家批准。值得注意的是，美国和韩国都没有批准它，尽管韩国的国内法大大超过公约标准。德国于1985年批准了该公约。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ILO_Geneva.JPG/1280px-ILO_Geneva.JPG" alt="日内瓦国际劳工组织总部" loading="lazy" />
+<figcaption>1982年通过第158号《终止雇佣公约》的日内瓦国际劳工组织。<span class="credit">BiiJii, <a href="https://commons.wikimedia.org/wiki/File:ILO_Geneva.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 欧盟集体裁员指令98/59/EC
 
@@ -175,6 +196,11 @@ KSchG下的主要救济是复职：如果发现解雇无社会正当理由，则
 **Bărbulescu v. Romania（申请号61496/08，2017年9月5日大审判庭判决）：** 大审判庭认为第8条（私生活）适用于工作场所背景，因员工个人使用雇主提供的通讯而解雇必须根据比例原则进行评估。各国必须在雇主监督权和员工隐私权之间取得公平平衡。
 
 **Redfearn v. United Kingdom（申请号47335/06，2012年11月6日判决）：** 法院发现违反第11条（结社自由），英国法律允许因员工加入政党（BNP）而被解雇，而不要求就业法庭审查解雇是否相称。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡欧洲人权法院大楼" loading="lazy" />
+<figcaption>在Heinisch诉德国案和Bărbulescu诉罗马尼亚案中认定与解雇有关的违约行为的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

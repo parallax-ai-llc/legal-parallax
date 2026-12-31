@@ -4,7 +4,8 @@ name: "Climate Displacement and Refugee Law: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Human Rights Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Tarawa%2C_Kiribati_ESA22224800.jpeg/1280px-Tarawa%2C_Kiribati_ESA22224800.jpeg"
+imageCredit: "European Space Agency, <a href=\"https://commons.wikimedia.org/wiki/File:Tarawa,_Kiribati_ESA22224800.jpeg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en\">CC BY-SA 3.0 igo</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Climate_refugee"
 lastUpdated: "2026-03-16"
@@ -81,6 +82,11 @@ Critical limitations of TPS for climate displacement include: (1) the designatio
 - **In re S-E-G-, 24 I&N Dec. 579 (BIA 2008):** While not a climate case, established the framework for "particular social group" analysis under which climate-displaced groups would need to demonstrate social distinction and particularity -- a standard that climate-based groups have struggled to meet.
 - **Torres v. Barr (9th Cir. 2020):** Guatemalan asylum seeker argued that drought-induced crop failure forcing rural-to-urban migration constituted a form of persecution. The Ninth Circuit rejected the claim, finding no nexus to a protected ground.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/South_Tarawa_from_the_air.jpg/1280px-South_Tarawa_from_the_air.jpg" alt="Aerial view of South Tarawa, a narrow strip of land between lagoon and ocean in Kiribati" loading="lazy" />
+<figcaption>Ioane Teitiota argued that sea-level rise made life on low-lying Kiribati atolls such as South Tarawa life-threatening; the UN Human Rights Committee decided his case in 2020.<span class="credit">Photo taken by Government of Kiribati employee in the course of their work, <a href="https://commons.wikimedia.org/wiki/File:South_Tarawa_from_the_air.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -105,11 +111,21 @@ The Federal Office for Migration and Refugees (Bundesamt für Migration und Flü
 - **VG Düsseldorf, Urteil vom 22. November 2023, 6 K 5679/23.A:** An administrative court granted a Somali national a deportation prohibition under § 60(5) AufenthG, citing the combined effects of drought, famine, and clan-based persecution, representing an emerging "climate-plus" approach in German jurisprudence.
 - **Sachverständigenrat für Integration und Migration (Expert Council on Integration and Migration) Report (2024):** The Expert Council recommended that Germany develop a proactive legal framework for climate displacement, including consideration of humanitarian visa programs and expanded subsidiary protection criteria.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Federal_Administrative_Court_Leipzig_at_night_1_%28aka%29.jpg/1280px-Federal_Administrative_Court_Leipzig_at_night_1_%28aka%29.jpg" alt="Federal Administrative Court building in Leipzig at night" loading="lazy" />
+<figcaption>In its judgment of June 29, 2010 (10 C 10.09), the Federal Administrative Court in Leipzig held that extreme humanitarian conditions in the destination country can bar deportation.<span class="credit">This file is licensed under the Creative Commons Attribution-Share Alike 2.5 Generic license. You are free: to share – to copy, distribut..., <a href="https://commons.wikimedia.org/wiki/File:Federal_Administrative_Court_Leipzig_at_night_1_(aka).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
+
 ## ECHR / EU Framework
 
 ### Convention Articles
 
 The European Convention on Human Rights provides the most developed regional human rights framework applicable to climate displacement:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights building in Strasbourg" loading="lazy" />
+<figcaption>The Strasbourg Court's case law on Articles 2, 3 and 8, including Verein KlimaSeniorinnen Schweiz v. Switzerland (2024), shapes protection against return to climate-related harm.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **Article 3 -- Prohibition of Torture and Inhuman or Degrading Treatment:** The absolute prohibition on return to conditions amounting to inhuman or degrading treatment is the most robust non-refoulement protection in the ECHR system. The ECtHR has progressively expanded Article 3's scope to cover socioeconomic deprivation in the destination country (M.S.S. v. Belgium and Greece, 2011), severe illness without access to medical treatment (Paposhvili v. Belgium, Grand Chamber, 2016, App. No. 41738/10), and conditions in reception facilities (Tarakhel v. Switzerland, Grand Chamber, 2014, App. No. 29217/12). Climate-induced extreme deprivation could engage Article 3.
 - **Article 2 -- Right to Life:** States have positive obligations to protect life from foreseeable risks, including environmental risks. The ECtHR's jurisprudence on environmental disasters (Budayeva v. Russia, 2008, App. No. 15339/02, mudslide deaths) and industrial hazards (Oneryildiz v. Turkey, Grand Chamber, 2004, App. No. 48939/99, methane explosion at waste site) establishes that failure to take reasonable protective measures against known environmental threats violates Article 2.

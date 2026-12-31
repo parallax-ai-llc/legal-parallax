@@ -4,7 +4,8 @@ name: "少年司法：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "青少年法", "人権"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Cook_County_Juvenile_Detention_Facility_and_Court.jpg/1280px-Cook_County_Juvenile_Detention_Facility_and_Court.jpg"
+imageCredit: "Zol87 from Chicago, Illinois, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Cook_County_Juvenile_Detention_Facility_and_Court.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Juvenile_delinquency"
 lastUpdated: "2026-03-11"
@@ -120,6 +121,11 @@ lastUpdated: "2026-03-11"
 
 **Montgomery v. Louisiana, 577 U.S. 190 (2016)：** 裁判所は、少年に対する義務的LWOPの禁止に関するMiller判決が遡及的に適用され、各州が少年として犯した犯罪について義務的LWOP判決に服するすべての被収容者に対し新たな量刑聴聞を提供することを義務付けると判示した。裁判所は、Miller判決が量刑者に若さに関連する軽減要因を考慮することを義務付けており、LWOPは犯罪が「一時的な未成熟」ではなく「矯正不可能な堕落」を反映するまれな少年犯罪者にのみ留保されるべきであることを明確にした。[^9]
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Warren_Court_%281967_-_1969%29.jpg/1280px-Warren_Court_%281967_-_1969%29.jpg" alt="ウォーレン・コート期の米国連邦最高裁判事の集合写真（1967〜1969年）" loading="lazy" />
+<figcaption>ウォーレン・コート。Kent v. United States（1966年）とIn re Gault（1967年）で少年にも適正手続の保障を拡大した。<span class="credit">Supreme Court Official Photo, <a href="https://commons.wikimedia.org/wiki/File:Warren_Court_(1967_-_1969).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 量刑の枠組み
 
 | 犯罪カテゴリー | 少年裁判所 | 成人裁判所（移送された少年） |
@@ -207,6 +213,11 @@ JGGは最小介入の原則（Subsidiarität）に従い適用される3つの�
 
 **第8条（私生活を尊重される権利）：** 裁判所は、少年犯罪者の身元を特定する情報の公開が第8条の権利を侵害する可能性があることを認めている。第6条第1項自体が、少年の利益のために必要な場合には手続から公衆を排除することを許容している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所（人権宮）" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。少年事件の手続に条約第3・5・6・8条を適用している。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### EU指令2016/800
 
 2016年5月11日付欧州議会および理事会指令(EU) 2016/800は、刑事手続における被疑者または被告人である子どもの手続的保障に関し、EU加盟国全体にわたる最低基準を確立している：
@@ -242,6 +253,11 @@ ECHR枠組みは刑事責任の最低年齢を規定していないが、子ど�
 ### 刑事責任年齢
 
 4つの法域は、適切なMACRに関する国際的合意の欠如を反映している。韓国およびドイツはともに14歳に基準を設定しており、CRCの勧告に適合している。米国は統一的な連邦MACRを持たず、一部の州はいかなる最低年齢も設定していない。一方、ECHRの枠組みは各国の判断に委ねつつ、より高い基準を奨励している。韓国におけるMACR引き下げへの傾向は、CRC一般的意見第24号（2019年）に反映された国際的合意と緊張関係にあり、同意見は各国がMACRを14歳未満に引き下げないよう明示的に勧告している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Palais_Wilson_May_2023.jpg/1280px-Palais_Wilson_May_2023.jpg" alt="ジュネーヴのパレ・ウィルソン" loading="lazy" />
+<figcaption>ジュネーヴのパレ・ウィルソン。国連子どもの権利委員会がここで会合を開き、刑事責任最低年齢を14歳以上とするよう各国に勧告している。<span class="credit">Nick-D, <a href="https://commons.wikimedia.org/wiki/File:Palais_Wilson_May_2023.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 更生と処罰
 

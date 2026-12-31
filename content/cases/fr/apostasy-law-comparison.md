@@ -4,7 +4,8 @@ name: "Lois sur l'apostasie : Analyse juridique comparée"
 date: "2026-03-11"
 nationality: "Comparatif"
 occupation: ["Droit religieux", "Droits de l'homme", "Droit pénal"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/K%C3%B6lner_Dom_nachts_2013.jpg/1280px-K%C3%B6lner_Dom_nachts_2013.jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_nachts_2013.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Apostasy"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ L'apostasie -- l'abandon ou la renonciation formelle à sa religion -- occupe un
 La Corée du Sud protège pleinement le droit de quitter une religion dans son cadre constitutionnel :
 
 **Article 20(1) (종교의 자유) :** « Tous les citoyens jouissent de la liberté de religion. » La doctrine constitutionnelle coréenne et la Cour constitutionnelle interprètent cet article comme un droit complet englobant la liberté de croire (신앙의 자유), la liberté de pratiquer une religion (종교적 행위의 자유), et la liberté de ne pas croire ou d'abandonner sa croyance (무신앙의 자유 / 종교이탈의 자유).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Shincheonji_Daegu_Church_6_20200302.jpg/1280px-Shincheonji_Daegu_Church_6_20200302.jpg" alt="Un bâtiment de l’Église Shincheonji à Daegu ; d’anciens membres ont poursuivi le groupe au sujet des dons et des méthodes de recrutement." loading="lazy" />
+<figcaption>Un bâtiment de l’Église Shincheonji à Daegu ; d’anciens membres ont poursuivi le groupe au sujet des dons et des méthodes de recrutement.<span class="credit">Namoroka, <a href="https://commons.wikimedia.org/wiki/File:Shincheonji_Daegu_Church_6_20200302.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 20(2) (정교분리) :** La séparation de l'Église et de l'État signifie que le gouvernement ne peut sanctionner l'apostasie ni encourager le maintien de l'appartenance religieuse.
 
@@ -61,6 +67,11 @@ Les États-Unis offrent une protection constitutionnelle complète de l'apostasi
 
 **Clause de libre exercice du Premier Amendement :** Protège le droit de détenir, changer ou abandonner des croyances religieuses sans ingérence gouvernementale. La Cour suprême dans Cantwell v. Connecticut, 310 U.S. 296 (1940), a établi que la clause de libre exercice protège « la liberté de croire et la liberté d'agir ».
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Church_of_Scientology_building_in_Hollywood%2C_Los_Angeles%2C_California.jpeg" alt="Le bâtiment de l’Église de scientologie à Hollywood, Los Angeles." loading="lazy" />
+<figcaption>Le bâtiment de l’Église de scientologie à Hollywood, Los Angeles.<span class="credit">Evil saltine, <a href="https://commons.wikimedia.org/wiki/File:Church_of_Scientology_building_in_Hollywood%2C_Los_Angeles%2C_California.jpeg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Clause d'établissement du Premier Amendement :** Interdit au gouvernement de favoriser la religion par rapport à la non-religion. Dans Torcaso v. Watkins, 367 U.S. 488 (1961), la Cour suprême a invalidé une disposition constitutionnelle du Maryland exigeant une déclaration de croyance en Dieu pour l'exercice d'une fonction publique, établissant que le gouvernement ne peut sanctionner la non-croyance.
 
 **Clause de non-test religieux (Article VI, Clause 3) :** « Aucun test religieux ne sera jamais requis comme qualification pour toute fonction ou charge publique relevant des États-Unis. »
@@ -86,6 +97,11 @@ La politique de « déconnexion » de l'Église de Scientologie, exigeant des me
 L'Allemagne combine de manière unique la protection constitutionnelle de l'apostasie avec un mécanisme administratif formel de sortie religieuse :
 
 **Article 4 GG (Glaubensfreiheit) :** La Cour constitutionnelle fédérale a systématiquement interprété l'article 4 comme protégeant à la fois la liberté religieuse positive (le droit de pratiquer une religion) et la liberté religieuse négative (le droit de ne détenir aucune religion et de quitter une communauté religieuse). Dans BVerfGE 44, 37 (1977), la Cour a confirmé que l'État ne peut tirer aucune conclusion défavorable ni imposer aucune conséquence fondée sur l'affiliation religieuse ou l'absence d'affiliation d'un individu.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Bescheinigung_%C3%BCber_den_Kirchenaustritt_von_1941.JPG/1280px-Bescheinigung_%C3%BCber_den_Kirchenaustritt_von_1941.JPG" alt="Un certificat de sortie de l’Église (Kirchenaustritt) délivré en Allemagne en 1941." loading="lazy" />
+<figcaption>Un certificat de sortie de l’Église (Kirchenaustritt) délivré en Allemagne en 1941.<span class="credit">Wikimedia Commons contributor, <a href="https://commons.wikimedia.org/wiki/File:Bescheinigung_%C3%BCber_den_Kirchenaustritt_von_1941.JPG">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0 1.0</a></span></figcaption>
+</figure>
 
 ### Kirchenaustritt (sortie de l'Église)
 
@@ -133,6 +149,11 @@ Le pic de 2022 a été largement motivé par la crise des abus sexuels dans l'É
 ### Article 9 de la CEDH -- Liberté de changer de religion
 
 L'article 9(1) protège explicitement la « liberté de changer de religion ou de conviction », faisant du droit à l'apostasie une garantie textuelle de la Convention.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="La salle d’audience de la Cour européenne des droits de l’homme à Strasbourg." loading="lazy" />
+<figcaption>La salle d’audience de la Cour européenne des droits de l’homme à Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Kokkinakis c. Grèce (Requête n° 14307/88, 25 mai 1993) :** La première affaire majeure de la Cour relative à l'article 9 a établi que la liberté de religion « inclut en principe le droit d'essayer de convaincre son prochain, par exemple par l'enseignement » et que les restrictions au prosélytisme -- et par extension, au changement de religion -- nécessitent une justification au titre de l'article 9(2). Bien que l'affaire ait concerné le prosélytisme plutôt que l'apostasie directement, elle a établi le principe selon lequel la liberté de changer de religion est protégée.
 

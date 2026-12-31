@@ -4,7 +4,8 @@ name: "Verbrauchsteuer: Rechtsvergleich zwischen Rechtsordnungen"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Steuerrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Tax_stamps_on_smuggled_cigarettes.jpg/1280px-Tax_stamps_on_smuggled_cigarettes.jpg"
+imageCredit: "H.M. Revenue &amp; Customs, <a href=\"https://commons.wikimedia.org/wiki/File:Tax_stamps_on_smuggled_cigarettes.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Excise"
 lastUpdated: "2026-03-16"
@@ -51,6 +52,11 @@ Die Erhöhung 2015 war die erste größere Anpassung der Tabaksteuer seit 2004. 
 ### Alkoholbesteuerung
 
 Das Alkoholsteuergesetz erhebt Wertsteuern auf den Abgabepreis des Herstellers oder Importeurs:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Soju.jpg/1280px-Soju.jpg" alt="Soju-Flaschen; der meistgetrunkene Spirituosentyp Koreas ist eine wichtige Bemessungsgrundlage der Alkoholsteuer." loading="lazy" />
+<figcaption>Soju-Flaschen; der meistgetrunkene Spirituosentyp Koreas ist eine wichtige Bemessungsgrundlage der Alkoholsteuer.<span class="credit">Graham Hills, <a href="https://commons.wikimedia.org/wiki/File:Soju.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 | Getränkeart | Steuersatz |
 |--------------|----------|
@@ -123,6 +129,11 @@ Die Vereinigten Staaten haben keine Bundessteuer auf zuckergesüßte Getränke (
 ### Richtungsweisende Fälle
 
 **National Federation of Independent Business v. Sebelius, 567 U.S. 519 (2012):** Der Supreme Court bestätigte das individuelle Mandat des ACA als gültige Ausübung der Besteuerungsbefugnis und charakterisierte die Zahlung der gemeinsamen Verantwortung als Verbrauchsteuer, während er die Befugnis nach der Commerce Clause ablehnte.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Der Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Der Supreme Court der Vereinigten Staaten in Washington, D.C.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Department of Revenue of Montana v. Kurth Ranch, 511 U.S. 767 (1994):** Der Gerichtshof entschied, dass Montanas "Steuer auf gefährliche Drogen" -- im Wesentlichen eine Verbrauchsteuer auf illegale Drogen, die nach strafrechtlicher Verfolgung erhoben wurde -- die Double Jeopardy Clause verletzte.
 
@@ -198,6 +209,11 @@ Deutschland hat trotz der Forderungen von Organisationen des öffentlichen Gesun
 
 Die EU hat durch mehrere Schlüsselrichtlinien eine erhebliche Harmonisierung der Verbrauchsteuern erreicht:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission." loading="lazy" />
+<figcaption>Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **Richtlinie (EU) 2020/262 des Rates (allgemeine Regelungen):** Legt den gemeinsamen Rahmen für Verbrauchsteuern auf Alkohol, Tabak und Energieerzeugnisse fest, einschließlich des Systems der Steueraussetzung bei der Beförderung zwischen Mitgliedstaaten unter Verwendung des Excise Movement and Control System (EMCS).
 
 **Richtlinie 2011/64/EU des Rates (verarbeiteter Tabak):** Legt Mindestsätze und Strukturanforderungen für die Tabakbesteuerung fest. Der Mindestverbrauchsteuerertrag muss mindestens 90 EUR pro 1.000 Zigaretten betragen, wobei die Gesamtbesteuerung (Verbrauchsteuer + MwSt.) mindestens 60 Prozent des gewichteten durchschnittlichen Kleinhandelsverkaufspreises betragen muss.
@@ -213,6 +229,11 @@ Die Verordnung (EU) 2023/956 richtete den CO2-Grenzausgleichsmechanismus ein, de
 ### EGMR-Rechtsprechung zur Verbrauchsbesteuerung
 
 **Ferrazzini ./. Italien (Beschwerde Nr. 44759/98, 2001):** Die Große Kammer entschied, dass Steuerstreitigkeiten, einschließlich Verbrauchsteuerangelegenheiten, keine "zivilrechtlichen Ansprüche und Verpflichtungen" nach Artikel 6 EMRK betreffen, was bedeutet, dass die Garantien eines fairen Verfahrens nach Artikel 6 nicht für materielle Steuerfestsetzungsstreitigkeiten gelten (obwohl sie für Strafen gelten, die eine "strafrechtliche Anklage" darstellen).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte." loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Bulves AD ./. Bulgarien (Beschwerde Nr. 3991/03, 2009):** Obwohl sich dieser Fall auf die Mehrwertsteuer und nicht auf Verbrauchsteuern konzentrierte, stellte er fest, dass die Verweigerung des Vorsteuerabzugs eines Steuerpflichtigen aufgrund des Versäumnisses eines Lieferanten, Steuerpflichten zu erfüllen, Protokoll 1, Artikel 1 verletzt. Das Prinzip wurde analog auf Verbrauchsteuererstattungssituationen angewandt.
 

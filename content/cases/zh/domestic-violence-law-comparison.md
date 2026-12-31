@@ -4,7 +4,8 @@ name: "家庭暴力：跨司法管辖区比较"
 date: "2024-11-05"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "比较法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG"
+imageCredit: "Adrian Grycuk, <a href=\"https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en\">CC BY-SA 3.0 pl</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Domestic_violence"
 lastUpdated: "2026-03-11"
@@ -42,6 +43,11 @@ lastUpdated: "2026-03-11"
 **保护处分（보호처분）：** 家庭法院法官可以命令限制施暴者亲自或通过电信方式接触受害者或家庭成员，限制亲权，命令参加社会服务，对施暴者实施缓刑，委托保护设施监管，或将施暴者转介至医疗或咨询机构。这些处分可持续最长六个月，允许延长一次六个月。
 
 **受害者保护令：** 法院可以命令将施暴者驱离共同住所，禁止其进入受害者住所或工作场所100米范围内，禁止通过电信方式联系，以及限制亲权的行使。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Korean_National_Police_Agency_Building02.jpg/1280px-Korean_National_Police_Agency_Building02.jpg" alt="位于首尔的韩国警察厅总部" loading="lazy" />
+<figcaption>位于首尔的韩国警察厅总部<span class="credit">Gohsuke Takama, <a href="https://commons.wikimedia.org/wiki/File:Korean_National_Police_Agency_Building02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 批评与持续改革
 
@@ -81,6 +87,11 @@ lastUpdated: "2026-03-11"
 ### 里程碑案例：United States v. Rahimi（2024年）
 
 2024年，最高法院以8比1裁决United States v. Rahimi案，维持了18 U.S.C. Section 922(g)(8)的合宪性，该条款禁止受家庭暴力限制令约束的个人持有枪支。法院认定该限制与国家枪支管制的历史传统一致，确认了政府解除对他人人身安全构成可信威胁的个人武装的权力。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="在美国诉拉希米案（2024年）中维持对家暴限制令对象禁枪规定的美国联邦最高法院" loading="lazy" />
+<figcaption>在美国诉拉希米案（2024年）中维持对家暴限制令对象禁枪规定的美国联邦最高法院<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 州级差异
 
@@ -153,6 +164,11 @@ lastUpdated: "2026-03-11"
 **监督机制——GREVIO：** 反对暴力侵害妇女行为和家庭暴力专家组（GREVIO）是一个独立的专家机构，通过逐国评估报告监督实施情况，并发布加强合规性的建议。
 
 **批准挑战：** 尽管框架全面，伊斯坦布尔公约面临政治阻力。土耳其是该公约的首批签署国之一，于2021年7月1日退出。2025年9月，拉脱维亚议会投票开始退出公约的程序。保加利亚、捷克、匈牙利、立陶宛和斯洛伐克仍是未批准该条约的欧盟成员国。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/1202_withdrawal_Istanbul_Convention_Turkey_Protest_Leipzig.jpg/1280px-1202_withdrawal_Istanbul_Convention_Turkey_Protest_Leipzig.jpg" alt="在莱比锡抗议土耳其2021年退出《伊斯坦布尔公约》的示威者" loading="lazy" />
+<figcaption>在莱比锡抗议土耳其2021年退出《伊斯坦布尔公约》的示威者<span class="credit">C.Suthorn, <a href="https://commons.wikimedia.org/wiki/File:1202_withdrawal_Istanbul_Convention_Turkey_Protest_Leipzig.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧洲人权法院关于家庭暴力的判例法
 

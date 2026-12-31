@@ -4,7 +4,8 @@ name: "Datenschutzverletzungen: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Datenschutzrecht", "Datenschutz", "Digitale Rechte"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg"
+imageCredit: "FrDr, <a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Information_privacy"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ Der Strafrahmen unter PIPA umfasst:
 
 **KakaoPay und Apple (2025):** Im Januar 2025 verhängte die PIPC Verwaltungsstrafen von KRW 5,9 Mrd. gegen KakaoPay und KRW 2,4 Mrd. gegen Apple Distribution International Limited, weil sie Nutzer nicht über die grenzüberschreitende Verarbeitung ihrer personenbezogenen Daten durch ihre Dienstleistungsbeziehung mit Alipay informiert hatten.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Government_Complex_Seoul_Main_Building.jpg/1280px-Government_Complex_Seoul_Main_Building.jpg" alt="Der Regierungskomplex Seoul, Sitz der Kommission für den Schutz personenbezogener Daten" loading="lazy" />
+<figcaption>Der Regierungskomplex Seoul, Sitz der Kommission für den Schutz personenbezogener Daten<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Government_Complex_Seoul_Main_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## Vereinigte Staaten
 
 ### Rechtsrahmen
@@ -119,6 +125,11 @@ Die dezentralisierte Durchsetzungsstruktur erzeugt eine breite Palette von Straf
 **CPPA v. Tractor Supply Company (2025):** Die bisher größte Durchsetzungsmaßnahme der CPPA, die zu einem Vergleich von 1,35 Mio. USD für Verstöße führte, einschließlich eines unwirksamen "Do Not Sell My Personal Information"-Mechanismus -- der Opt-out-Link führte Verbraucher zu einem Webformular, das den Verkauf oder das Teilen personenbezogener Daten durch Tracking-Technologien Dritter nicht tatsächlich stoppte.
 
 **CPPA v. Honda (2025):** Der CPPA-Vorstand erließ eine Entscheidung gegen Honda, weil es von Kalifornier verlangte, sich zu verifizieren und übermäßige personenbezogene Daten bereitzustellen, um ihre Datenschutzrechte auszuüben, und stellte fest, dass Datenschutzrechte ohne unangemessene Belastungen zugänglich sein müssen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="Die Federal Trade Commission, die 2019 gegen Facebook eine Rekordstrafe von 5 Milliarden US-Dollar verhängte" loading="lazy" />
+<figcaption>Die Federal Trade Commission, die 2019 gegen Facebook eine Rekordstrafe von 5 Milliarden US-Dollar verhängte<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Deutschland
 
@@ -221,6 +232,11 @@ Die zehn größten DSGVO-Bußgelder bis dato umfassen:
 **Big Brother Watch and Others v. United Kingdom (2021):** Die Große Kammer entschied, dass das Massenabhörregime des Vereinigten Königreichs nach Section 8(4) des Regulation of Investigatory Powers Act 2000 aufgrund unzureichender Aufsicht in der Auswahlphase und unzureichender Garantien zum Schutz vertraulichen journalistischen Materials gegen Artikel 8 verstieß. Die Entscheidung etablierte detaillierte Kriterien zur Bewertung der Verhältnismäßigkeit von Massenüberwachungsprogrammen.
 
 **Craco v. Italy (2024):** Der EGMR stellte einstimmig eine Verletzung von Artikel 8 in der Online-Veröffentlichung einer Gerichtsentscheidung fest, die die sensiblen medizinischen Daten des Beschwerdeführers offenlegte, und ordnete an, dass Italien das Urteil aus öffentlichen Datenbanken entfernen oder durch eine geschwärzte Version innerhalb von drei Monaten ersetzen müsse.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Der Menschenrechtspalast des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Der Menschenrechtspalast des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Wegweisende EuGH-Fälle
 

@@ -4,7 +4,8 @@ name: "Air Piracy and Hijacking: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Aviation Law", "International Security"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/TSA_Security_Checkpoint_at_Airport.jpg/1280px-TSA_Security_Checkpoint_at_Airport.jpg"
+imageCredit: "Tony Webster, <a href=\"https://commons.wikimedia.org/wiki/File:TSA_Security_Checkpoint_at_Airport.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aircraft_hijacking"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Air piracy and hijacking -- the unlawful seizure or exercise of control over an 
 ### Legal Framework
 
 South Korea's aviation security legislation reflects the country's direct experience with aircraft hijackings and bombings, particularly those perpetrated by North Korean agents during the Cold War period.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Korean_Airlines_YS-11A_Cargo_type_%E5%A4%A7%E9%9F%93%E8%88%AA%E7%A9%BA.jpg/1280px-Korean_Airlines_YS-11A_Cargo_type_%E5%A4%A7%E9%9F%93%E8%88%AA%E7%A9%BA.jpg" alt="A Korean Air Lines NAMC YS-11 photographed in 1971; a YS-11 was hijacked to North Korea in December 1969." loading="lazy" />
+<figcaption>A Korean Air Lines NAMC YS-11 photographed in 1971; a YS-11 was hijacked to North Korea in December 1969.<span class="credit">Japangyro, <a href="https://commons.wikimedia.org/wiki/File:Korean_Airlines_YS-11A_Cargo_type_%E5%A4%A7%E9%9F%93%E8%88%AA%E7%A9%BA.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Aviation Security Act (항공보안법):** This Act establishes the primary framework for aviation security, criminalizing hijacking and related offenses.
 
@@ -98,6 +104,11 @@ The Aviation and Transportation Security Act (ATSA) of November 19, 2001, create
 
 Germany addresses aircraft hijacking through Section 316c of the Strafgesetzbuch (Angriffe auf den Luft- und Seeverkehr), which covers attacks on both air and sea transport.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Library and courtroom of the Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe." loading="lazy" />
+<figcaption>Library and courtroom of the Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Section 316c(1) StGB:** Whoever, using force, threat of force or another serious harm, or through trickery, seizes or exercises control of a civil aircraft or a vehicle used in civilian shipping shall be punished with imprisonment of not less than five years.
 
 ### Penalty Structure
@@ -130,6 +141,11 @@ The Luftsicherheitsgesetz of 2005 controversially included a provision (Section 
 The international legal framework for combating aircraft hijacking rests on a series of conventions adopted under the auspices of the International Civil Aviation Organization (ICAO):
 
 **Tokyo Convention (1963):** The Convention on Offences and Certain Other Acts Committed on Board Aircraft establishes the jurisdiction of the state of registration over offenses committed on board and authorizes the aircraft commander to take reasonable measures to restrain persons who jeopardize the safety of the aircraft.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="The courtroom of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Hague Convention (1970):** The Convention for the Suppression of Unlawful Seizure of Aircraft (the Hijacking Convention) requires states parties to make hijacking punishable by severe penalties and establishes the aut dedere aut judicare obligation: states must either extradite the alleged offender or submit the case to prosecution.
 

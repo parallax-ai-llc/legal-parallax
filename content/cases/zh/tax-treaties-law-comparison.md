@@ -4,7 +4,8 @@ name: "税收协定：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "国际税法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Ch%C3%A2teau_de_la_Muette,_Paris_19_March_2019_001.jpg/1280px-Ch%C3%A2teau_de_la_Muette,_Paris_19_March_2019_001.jpg"
+imageCredit: "MySociety, <a href=\"https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_19_March_2019_001.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tax_treaty"
 lastUpdated: "2026-03-16"
@@ -109,6 +110,11 @@ ITCA第4–14条按照OECD转让定价指南实施了独立交易原则的转让
 
 **Boulez v. Commissioner, 83 T.C. 584 (1984)：** 税务法院审查了向指挥家皮埃尔·布列兹支付的款项是否构成美德税收协定下的特许权使用费或个人服务收入，说明了协定定性对确定预提税税率的重要性。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Pierre_Boulez_1968.jpg/1280px-Pierre_Boulez_1968.jpg" alt="皮埃尔·布列兹" loading="lazy" />
+<figcaption>指挥家皮埃尔·布列兹。在Boulez v. Commissioner(1984)案中,其在美国的录音报酬被认定为个人劳务所得而非条约免税的特许权使用费。<span class="credit">Joost Evers (ANEFO), <a href="https://commons.wikimedia.org/wiki/File:Pierre_Boulez_1968.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></span></figcaption>
+</figure>
+
 **National Westminster Bank, PLC v. United States, 512 F.3d 1347 (Fed. Cir. 2008)：** 联邦巡回法院处理了协定利益与有关分支机构利润税的国内规定之间的相互作用，澄清了非歧视条款与国内反滥用规则之间的关系。
 
 ## 德国
@@ -139,6 +145,11 @@ ITCA第4–14条按照OECD转让定价指南实施了独立交易原则的转让
 **BFH裁决I R 75/09（2013）：** 法院认为，外国公司使用德国服务器基础设施可能构成常设机构，前提是该公司对服务器具有有效控制，应用了OECD注释关于电子商务的指导。
 
 **BFH裁决I R 54/14（2016）：** 处理了独立代理人例外，认为在德国具有广泛谈判和签订合同权力的代理人构成从属代理常设机构，即使该代理人也代表其他委托人。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Bundesfinanzhof_M%C3%BCnchen_1.jpg/1280px-Bundesfinanzhof_M%C3%BCnchen_1.jpg" alt="慕尼黑的德国联邦财政法院" loading="lazy" />
+<figcaption>慕尼黑的德国联邦财政法院<span class="credit">Ricardalovesmonuments, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_M%C3%BCnchen_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 协定滥用预防
 
@@ -205,6 +216,11 @@ MLI（2017年6月7日开放签署；2018年7月1日生效）允许各司法管�
 ### ECHR与税收协定争议
 
 **Stec v. United Kingdom（申请号65731/01，2006）：** 虽然不是直接的税收协定案件，但大法庭关于财政政策裁量余地的讨论已被应用于协定利益争议。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲人权法院大楼<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **National & Provincial Building Society v. United Kingdom（申请号21319/93，1997）：** 法院维持了为弥补意外税收漏洞而颁布的追溯性税收立法，确立各国在设计税收制度方面具有广泛的自由裁量权，与协定推翻情况相关。
 

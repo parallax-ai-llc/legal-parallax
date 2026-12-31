@@ -4,7 +4,8 @@ name: "医療機器規制：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "医療規制"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Pacemaker_GuidantMeridianSR.jpg/500px-Pacemaker_GuidantMeridianSR.jpg"
+imageCredit: "J. Heuser, <a href=\"https://commons.wikimedia.org/wiki/File:Pacemaker_GuidantMeridianSR.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Medical_device"
 lastUpdated: "2026-03-16"
@@ -67,6 +68,11 @@ MFDSは包括的な市販後監視制度を運用しており、重篤な事象�
 ### 法的枠組み
 
 米国は世界で最も確立された医療機器規制制度のひとつを運用しており、FDAが主たる規制当局として機能している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/FDA_Building_66_-_CDRH_%285160772175%29.jpg/1280px-FDA_Building_66_-_CDRH_%285160772175%29.jpg" alt="メリーランド州ホワイトオークのFDA第66号棟。医療機器・放射線保健センター(CDRH)が入る" loading="lazy" />
+<figcaption>メリーランド州ホワイトオークのFDA第66号棟。医療機器・放射線保健センター(CDRH)が入る<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:FDA_Building_66_-_CDRH_(5160772175).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **連邦食品医薬品化粧品法（FDCA）：** 1976年の医療機器修正法（Public Law 94-295）、1990年の安全医療機器法、1997年のFDA近代化法、および2016年の21st Century Cures Actによって改正されたFDCAは、FDAによる医療機器規制の法的基盤を提供する。
 
@@ -145,6 +151,11 @@ MDRへの移行は、認定機関のキャパシティ不足、レガシー機�
 
 連邦医薬品・医療機器研究所（Bundesinstitut fuer Arzneimittel und Medizinprodukte, BfArM）はドイツの医療機器に関する所管当局として機能し、安全性監視制度の運用、ドイツ医療機器データベース（DMIDS）の維持、市場監視の実施、および臨床調査申請の評価を行っている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/2012-05-20_Bonn_Bundesinstitut_f%C3%BCr_Arzneimittel_und_Medizinprodukte.jpg/1280px-2012-05-20_Bonn_Bundesinstitut_f%C3%BCr_Arzneimittel_und_Medizinprodukte.jpg" alt="ボンの連邦医薬品医療機器研究所(BfArM)" loading="lazy" />
+<figcaption>ボンの連邦医薬品医療機器研究所(BfArM)<span class="credit">Sir James, <a href="https://commons.wikimedia.org/wiki/File:2012-05-20_Bonn_Bundesinstitut_f%C3%BCr_Arzneimittel_und_Medizinprodukte.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### EU医療機器規則（MDR 2017/745）
@@ -152,6 +163,11 @@ MDRへの移行は、認定機関のキャパシティ不足、レガシー機�
 MDRは最も包括的な超国家的医療機器規制枠組みを表している：
 
 **Eudamed（欧州医療機器データベース）：** MDR第33条はEudamedを医療機器の登録、UDI/機器識別、認定機関および証明書情報、臨床調査、安全性監視データ、および市場監視のためのEUレベルの集中化されたデータベースとして確立している。Eudamedはモジュールごとに展開されており、完全な機能は2026年の完成を目標としている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="ブリュッセルの欧州委員会本部(ベルレモン・ビル)" loading="lazy" />
+<figcaption>ブリュッセルの欧州委員会本部(ベルレモン・ビル)<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **市販後監視（PMS）制度：** 第83-86条は、製造業者に機器のリスククラスに比例したPMS制度の確立を義務付けており、機器のライフタイムを通じた性能に関するデータの能動的かつ体系的な収集と分析、クラスIIa、IIb、およびIII機器に対する少なくとも年1回の定期安全性更新報告（PSUR）、ならびに所管当局への傾向報告を含む。
 
@@ -170,6 +186,11 @@ EU人工知能法（Regulation (EU) 2024/1689）は医療機器規制と著し�
 ### ECtHR判例法
 
 **Dupin v. France (Application No. 2282/17, Judgment of January 18, 2024)：** PIP乳房インプラントスキャンダルから生じた事案において、ECtHRはフランスの規制枠組みが申請者の第8条上の権利を適切に保護していたかどうかを検討した。裁判所は市販前管理の適切性、市販後監視の有効性、および欠陥医療機器による被害者に対する国内救済手段の利用可能性を分析した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 体外診断用医療機器規則（IVDR, Regulation (EU) 2017/746）
 

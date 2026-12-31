@@ -4,7 +4,8 @@ name: "法典化運動：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史的"
 occupation: ["法制史", "比較法", "法哲学"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Code_civil_des_Fran%C3%A7ais_%281804%29.jpg/1280px-Code_civil_des_Fran%C3%A7ais_%281804%29.jpg"
+imageCredit: "De l'Imprimiere de la République, <a href=\"https://commons.wikimedia.org/wiki/File:Code_civil_des_Fran%C3%A7ais_(1804).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Codification_(law)"
 lastUpdated: "2026-03-16"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-16"
 
 法を文字に起こそうとする衝動は文明そのものと同じくらい古い。最古の既知の法典には以下が含まれる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="ルーヴル美術館所蔵のハンムラビ法典を刻んだ玄武岩の石碑" loading="lazy" />
+<figcaption>現在ルーヴル美術館にあるこのバビロニアの石碑に刻まれたハンムラビ法典は、知られている最古の法典の一つである。<span class="credit">anonymous, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 - **ウル・ナンム法典**（紀元前約2100〜2050年）：最古の既知の法典であり、ウル第三王朝の王ウル・ナンムによって公布され、家族法、奴隷制、および身体傷害に関する規定を含み、金銭的制裁が従来の身体的罰に代替している。
 - **リピト・イシュタル法典**（紀元前約1934〜1924年）：イシン市のシュメール法典。
 - **エシュヌンナ法**（紀元前約1930年）：ハンムラビに先行するアッカド語の法典。
@@ -44,6 +50,11 @@ lastUpdated: "2026-03-16"
 ### ローマの法典化
 
 ローマ法と法典化との関わりは複雑であった。十二表法（紀元前約450年）は、法的確実性を求める平民の要求に応えてローマ最初の成文立法として制定された。しかし十二表法は補充的なものであり包括的なものではなく、ローマ法はその後、体系的な法典化を通じてではなく、法学者の解釈、法務官の告示、元老院議決および皇帝の立法を通じて主として発展した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Corpus_juris_civilis_%281663%29.jpg/1280px-Corpus_juris_civilis_%281663%29.jpg" alt="1663年版『ローマ法大全』の扉" loading="lazy" />
+<figcaption>ここに示す1663年版のユスティニアヌス『ローマ法大全』は、ローマ法を保存し、中世・近代ヨーロッパでの復興を可能にした。<span class="credit">Yale Law Library, <a href="https://commons.wikimedia.org/wiki/File:Corpus_juris_civilis_(1663).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ユスティニアヌスの*Corpus Iuris Civilis*（529〜534年）は古代において最も野心的な法典化事業を代表する。*Codex*は皇帝勅法を編纂し、*Digest*は法学者の著作を集成し、*Institutes*は体系的な入門書を提供した。しかしユスティニアヌスの編纂でさえ、近代的な意味での新たな立法の創設ではなく、既存の権威の整理統合であった。
 
@@ -74,6 +85,11 @@ lastUpdated: "2026-03-16"
 ### 韓国の法近代化
 
 韓国の法近代化はより制約された状況下で進行した。朝鮮王朝の『経国大典』（經國大典、1485年）および『続大典』（續大典、1746年）は中国モデルによる伝統的韓国法典化を代表する。日韓併合条約（1910年）の後、日本の植民地行政は民法、刑法、商法を含む日本の法制度を施行した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Gyeongguk_daejeon_in_the_National_Museum_of_Korea_2016-11.jpg/1280px-Gyeongguk_daejeon_in_the_National_Museum_of_Korea_2016-11.jpg" alt="韓国国立中央博物館に展示された『経国大典』" loading="lazy" />
+<figcaption>朝鮮王朝の総合法典『経国大典』（1485年）の後代の刊本で、韓国国立中央博物館に展示されている。<span class="credit">猫猫的日记本, <a href="https://commons.wikimedia.org/wiki/File:Gyeongguk_daejeon_in_the_National_Museum_of_Korea_2016-11.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 独立（1945年）および朝鮮戦争（1950〜53年）の後、韓国は日本式（したがって究極的にはドイツ式）の構造モデルを維持しつつ、内容を韓国の事情に漸進的に適合させながら、独自の近代法典を発展させた。韓国民法（민법、1958年）、韓国刑法（형법、1953年）、および韓国商法（상법、1962年）はすべてこの重層的な継受を反映している：ドイツによって継受されたローマ法が、日本によって継受され、さらに韓国によって継受されたのである。
 
@@ -115,6 +131,11 @@ Mecelleは真に革新的な統合であった：内容においてはイスラ�
 ### プロイセンのAllgemeines Landrecht（1794年）
 
 プロイセンの*Allgemeines Landrecht für die Preußischen Staaten*（ALR、プロイセン諸邦一般ラント法）は最初の包括的な近代法典であった。フリードリヒ大王によって着手され（彼は「自然的理性と諸国民の慣行に基づく良き平明なドイツの法典が欲しい」と述べたと伝えられる）、宰相Johann Heinrich von Carmerの指揮の下、主としてCarl Gottlieb Svarez（1746〜1798年）によって起草され、ALRは1794年にフリードリヒ・ヴィルヘルム二世によって公布された。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Allgemeines_Landrecht_%281792%29.jpg/1280px-Allgemeines_Landrecht_%281792%29.jpg" alt="1792年『プロイセン諸邦一般法典』の扉" loading="lazy" />
+<figcaption>1792年のプロイセン一般法典は施行が延期され、1794年に最初の近代的包括法典であるプロイセン一般ラント法として改めて公布された。<span class="credit">Yale Law Library, <a href="https://commons.wikimedia.org/wiki/File:Allgemeines_Landrecht_(1792).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ALRは膨大であった――私法、公法、および刑法の全範囲にわたる19,000条以上――そして極めて詳細であり、考え得るあらゆる状況を予測し規制しようとした。その哲学的基盤はヴォルフ派の自然法と啓蒙絶対主義の温情主義的イデオロギーの結合であった。ALRの冗長性――裁判官の裁量に何も委ねないという野心に生まれた――は広く批判され、Code Napoléonの優雅な簡潔さと不利に対比された。それにもかかわらず、ALRは1900年にBGBに置き換えられるまでプロイセンで施行され、その後の法典化事業に重要な影響を与えた。
 

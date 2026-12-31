@@ -4,7 +4,8 @@ name: "殺人法：グローバルサウスの法的比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "刑法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Supreme_Court_of_India.jpg/1280px-Supreme_Court_of_India.jpg"
+imageCredit: "Subhashish Panigrahi, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Murder_(law)"
 lastUpdated: "2026-03-17"
@@ -85,6 +86,11 @@ BNS第37条（旧IPC第96条～第106条）に基づく私的防衛権は、死�
 
 南アフリカはS v. Makwanyane 1995 (3) SA 391 (CC)において死刑を廃止した。これは新設された憲法裁判所の最初の主要な判決であり、死刑が1996年憲法の第9条（平等）、第10条（人間の尊厳）、第11条（生命）と両立しないと判示した。殺人は1997年刑法改正法105（最低量刑法制）の附則6第I部に基づき義務的終身刑を科される（計画的殺人、法執行官の殺害、特定の加重事由を伴う殺人の場合）。「実質的かつやむを得ない事情」が所定の最低刑からの逸脱を許容する（S v. Malgas 2001 (1) SACR 469 (SCA)）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="ヨハネスブルグの南アフリカ憲法裁判所" loading="lazy" />
+<figcaption>ヨハネスブルグの南アフリカ憲法裁判所<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 南アフリカ法における正当防衛は比例性、切迫性、必要性を要件とする。Ex parte Minister of Safety and Security: In re S v. Walters 2002 (4) SA 613 (CC)において、憲法裁判所は逮捕執行時の致死的な力の行使を制限した。1977年刑事訴訟法第51条第49条（1998年司法事項第2次改正法122により改正）は、Minister of Safety and Security v. Van Duivenboden 2002 (6) SA 431 (SCA)においてさらに精緻化された。
 
 自警団による正義とリンチは持続的な課題である。南アフリカ警察サービス（SAPS）の年次犯罪統計は、毎年数百件の私刑事件を報告している。1995年南アフリカ警察サービス法68に基づき設立された地域警察フォーラムは、自警行為の削減に限定的な成功しか収めていない。ジェンダーに基づく暴力は極めて高いフェミサイド率を生み出しており――南アフリカ医学研究評議会は女性10万人あたり8.9のフェミサイド率を推定しており、世界で最も高い水準にある。
@@ -94,6 +100,11 @@ BNS第37条（旧IPC第96条～第106条）に基づく私的防衛権は、死�
 ### ブラジル
 
 ブラジルの刑法典第121条に基づく殺人法は、単純殺人（homicidio simples、6年～20年）、加重殺人（homicidio qualificado、12年～30年）、減軽殺人（homicidio privilegiado、減軽刑）を区別している。画期的なフェミサイド法（Lei do Feminicidio, Law 13.104/2015）は、第121条第2項を改正し、女性の条件を理由とする女性に対する殺人――家庭内/家族間暴力、または女性であることに対する軽蔑・差別を含む――をフェミサイド（feminicidio）として加重事由に追加した。これは12年～30年の懲役を科し、妊娠中、14歳未満の未成年者または60歳以上の者に対する犯行、または卑属・尊属の面前での犯行の場合は3分の1の加重がなされる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Supremo_Tribunal_Federal.jpg/1280px-Supremo_Tribunal_Federal.jpg" alt="ブラジリアの連邦最高裁判所(STF)" loading="lazy" />
+<figcaption>ブラジリアの連邦最高裁判所(STF)<span class="credit">Everton137, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ブラジルの殺人率――2022年で10万人あたり約23.6（IPEA Atlas da Violencia）――と故意殺人の推定有罪率わずか5～8%は、深刻な構造的課題を反映している。刑の執行法（Lei de execucao penal, Law 7.210/1984）が量刑の執行を規律し、武装解除法（Estatuto do Desarmamento, Law 10.826/2003）が銃器を規制している。警察による殺害は殺人の相当な割合を占めている：ブラジル公共安全年鑑2023は、2022年に警察の介入による6,429件の死亡を報告しており、ファベーラのコミュニティにおける黒人およびパルド（混血）の男性に不均衡な影響を与えている。連邦最高裁判所（STF）はADPF 635（2020年）においてCOVID-19パンデミック中のリオデジャネイロのファベーラでの警察活動に制限を課した。
 

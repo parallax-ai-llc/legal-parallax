@@ -4,7 +4,8 @@ name: "子女监护法：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "家庭法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supreme_People%27s_Court_in_Beijing.jpg/1280px-Supreme_People%27s_Court_in_Beijing.jpg"
+imageCredit: "Pauloleong2002, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_People's_Court_in_Beijing.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_custody"
 lastUpdated: "2026-03-17"
@@ -94,6 +95,11 @@ GWA是一部适用于所有宗教的世俗法规，为法院指定监护人提�
 
 最高法院在**Vasudha Sethi v. Kiran V. Bhaskar (2021)**案中强调，监护令必须促进与父母双方的有意义接触，在缺乏明确立法的情况下向事实上的共同育儿模式迈进。法院在**Yashita Sahu v. State of Rajasthan (2020) 3 SCC 67**案中援引第142条权力，制定了超越现有个人法局限的监护安排。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="新德里印度最高法院中央楼" loading="lazy" />
+<figcaption>印度最高法院在 Vasudha Sethi v. Kiran V. Bhaskar（2021年）案中强调，监护令必须保障子女与父母双方的实质性接触。<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 围绕《统一民法典》的辩论对监护法有直接影响：2024年北阿坎德邦统一民法典确立了不分宗教的统一监护条款，优先考虑儿童最佳利益并消除基于个人法的推定。
 
 ## 非洲
@@ -115,6 +121,11 @@ GWA是一部适用于所有宗教的世俗法规，为法院指定监护人提�
 ### 南非：2005年第38号《儿童法》
 
 南非《儿童法》从根本上改革了监护法，用"照料"和"联系"取代了"监护权"和"探视权"的概念，作为"父母责任和权利"的组成部分：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="约翰内斯堡宪法山的南非宪法法院" loading="lazy" />
+<figcaption>南非《儿童法》落实了宪法第28条第2款关于儿童最大利益至上的规定，宪法法院确保其得到执行。<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **第18条（父母责任和权利）：** 包括对儿童的照料责任和权利、保持联系、担任监护人、承担儿童抚养费。
 
@@ -140,6 +151,11 @@ GWA是一部适用于所有宗教的世俗法规，为法院指定监护人提�
 
 巴西的监护法经历了快速转型：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Supremo_Tribunal_Federal_%281%29.jpg/1280px-Supremo_Tribunal_Federal_%281%29.jpg" alt="巴西利亚三权广场的联邦最高法院大楼" loading="lazy" />
+<figcaption>自2014年民法典修订以来，巴西法院以共同监护（guarda compartilhada）作为默认规则。<span class="credit">Jorge Luiz Castro, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_(1).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **共同监护（Guarda Compartilhada）：** 2008年第11.698号法律将共同监护作为一种选项引入，但2014年第13.058号法律将其确立为**默认规则**，即使父母无法达成一致。《民法典》（修订后）第1584条第2款规定："当父母之间就子女监护未达成一致，且双方均有能力行使家庭权力时，应适用共同监护。"法院可指定一个"基础城市"（cidade-base）作为儿童的居住地，并建立平衡的时间分配安排。
 
 该法引发了重大争议：
@@ -163,6 +179,11 @@ GWA是一部适用于所有宗教的世俗法规，为法院指定监护人提�
 ### 印度尼西亚：宗教法院中的哈达纳
 
 对于穆斯林印度尼西亚人，子女监护（哈达纳）由《伊斯兰法汇编》（KHI）规范：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg/1280px-Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg" alt="印度尼西亚茂物的宗教法院（Pengadilan Agama）大楼" loading="lazy" />
+<figcaption>印度尼西亚穆斯林父母之间的监护（hadhanah）纠纷由茂物这类宗教法院依据《伊斯兰法汇编》（KHI）审理。<span class="credit">Nur Cholis, <a href="https://commons.wikimedia.org/wiki/File:Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **第105条：** 离婚情况下：
 - 尚未达到mumayyiz（未满12岁）的儿童归母亲的哈达纳之下

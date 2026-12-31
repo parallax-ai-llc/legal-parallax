@@ -4,7 +4,8 @@ name: "الحرية الأكاديمية: تحليل قانوني مقارن ع�
 date: "2026-03-11"
 nationality: "مقارن"
 occupation: ["قانون التعليم", "القانون الدستوري", "قانون العمل"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Frontansicht_des_Hauptgeb%C3%A4udes_der_Humboldt-Universit%C3%A4t_in_Berlin.jpg/1280px-Frontansicht_des_Hauptgeb%C3%A4udes_der_Humboldt-Universit%C3%A4t_in_Berlin.jpg"
+imageCredit: "Christian Wolf ( www.c-w-design.de ), <a href=\"https://commons.wikimedia.org/wiki/File:Frontansicht_des_Hauptgeb%C3%A4udes_der_Humboldt-Universit%C3%A4t_in_Berlin.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Academic_freedom"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 الحرية الأكاديمية في كوريا الجنوبية محمية بعدة أحكام دستورية:
 
 **المادة 22(1) من الدستور:** "يتمتع جميع المواطنين بحرية التعلم والفنون (모든 국민은 학문과 예술의 자유를 가진다)." فسرت المحكمة الدستورية الكورية هذا الحكم ليشمل حرية البحث وحرية التدريس وحرية نشر نتائج البحوث.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Seoul_National_University_Main_Gate_at_Night.jpg" alt="البوابة الرئيسية لجامعة سيول الوطنية." loading="lazy" />
+<figcaption>البوابة الرئيسية لجامعة سيول الوطنية.<span class="credit">Lawlite, <a href="https://commons.wikimedia.org/wiki/File:Seoul_National_University_Main_Gate_at_Night.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **المادة 31(4) من الدستور:** "تُضمن استقلالية مؤسسات التعليم العالي ومهنية التعليم وفقاً للشروط المنصوص عليها في القانون (대학의 자율성은 법률이 정하는 바에 의하여 보장된다)." يُرسي هذا الحكم الأساس الدستوري لاستقلالية الجامعات.
 
@@ -61,6 +67,11 @@ lastUpdated: "2026-03-11"
 ### الإطار القانوني
 
 لا تُذكر الحرية الأكاديمية صراحةً في الدستور الأمريكي لكنها استُمدت قضائياً من التعديل الأول بواسطة المحكمة العليا.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Harvard_Yard_im_Sommer.jpg/1280px-Harvard_Yard_im_Sommer.jpg" alt="ساحة هارفارد في جامعة هارفارد بمدينة كامبريدج في ولاية ماساتشوستس." loading="lazy" />
+<figcaption>ساحة هارفارد في جامعة هارفارد بمدينة كامبريدج في ولاية ماساتشوستس.<span class="credit">Marco Almbauer, <a href="https://commons.wikimedia.org/wiki/File:Harvard_Yard_im_Sommer.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### قرارات المحكمة العليا الرئيسية
 
@@ -92,6 +103,11 @@ lastUpdated: "2026-03-11"
 ### الإطار القانوني
 
 توفر ألمانيا أقوى حماية دستورية للحرية الأكاديمية بين الولايات القضائية المدروسة.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="مكتبة وقاعة المحكمة الدستورية الاتحادية الألمانية في كارلسروه." loading="lazy" />
+<figcaption>مكتبة وقاعة المحكمة الدستورية الاتحادية الألمانية في كارلسروه.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **المادة 5(3) من القانون الأساسي:** "الفن والعلم والبحث والتدريس حرة" (Kunst und Wissenschaft, Forschung und Lehre sind frei). على خلاف المادتين 5(1) (التعبير) و5(2) (الصحافة)، لا تحتوي المادة 5(3) على بند تقييد صريح (Gesetzesvorbehalt). قضت المحكمة الدستورية الاتحادية بأن هذا يعني أن الحرية الأكاديمية لا يمكن تقييدها إلا بقيم دستورية أخرى مساوية أو أعلى مرتبة، وليس بالتشريع العادي.
 
@@ -125,6 +141,11 @@ lastUpdated: "2026-03-11"
 ### ميثاق الاتحاد الأوروبي للحقوق الأساسية
 
 **المادة 13:** "الفنون والبحث العلمي حرة من القيود. يجب احترام الحرية الأكاديمية." هذا هو الحكم الوحيد بين الولايات القضائية الأربع الذي يُسمّي صراحةً "الحرية الأكاديمية" (akademische Freiheit) في نص دستوري أو شبه دستوري (إلى جانب حماية ألمانيا الضمنية من خلال Wissenschaftsfreiheit).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/N%C3%A1dor_Street_9%2C_Central_European_University_Front.jpg" alt="مبنى جامعة أوروبا الوسطى في شارع نادور ببودابست؛ أجبر قانون التعليم العالي المجري لعام 2017 الجامعة على نقل برامجها المعتمدة أمريكيًا إلى فيينا." loading="lazy" />
+<figcaption>مبنى جامعة أوروبا الوسطى في شارع نادور ببودابست؛ أجبر قانون التعليم العالي المجري لعام 2017 الجامعة على نقل برامجها المعتمدة أمريكيًا إلى فيينا.<span class="credit">Ok2play, <a href="https://commons.wikimedia.org/wiki/File:N%C3%A1dor_Street_9%2C_Central_European_University_Front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### المحكمة الأوروبية لحقوق الإنسان -- المادة 10 (حرية التعبير)
 

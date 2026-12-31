@@ -4,7 +4,8 @@ name: "施設責任：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["不法行為法", "財産法", "人身傷害"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Wet_floor_sign_CANEX.jpg/1280px-Wet_floor_sign_CANEX.jpg"
+imageCredit: "Dvermeirre, <a href=\"https://commons.wikimedia.org/wiki/File:Wet_floor_sign_CANEX.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Premises_liability"
 lastUpdated: "2026-03-11"
@@ -34,6 +35,11 @@ lastUpdated: "2026-03-11"
 ### 民法第758条――工作物責任
 
 第758条は次のように規定している：「工作物の設置又は保存の瑕疵により他人に損害を加えたときは、工作物の占有者が損害を賠償する責任を負う」（공작물의 설치 또는 보존의 하자로 인하여 타인에게 손해를 가한 때에는 공작물점유자가 손해를 배상할 책임이 있다）。占有者が相当の注意を証明した場合、責任は所有者に移転する。「工作物」（공작물）という用語は広く解釈されており、建物、道路、橋梁、エスカレーター、エレベーター、プール、およびその他の建造または改良された施設を含む。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル・瑞草洞にある韓国大法院の庁舎。" loading="lazy" />
+<figcaption>ソウル・瑞草洞にある韓国大法院の庁舎。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 大法院は、第758条における「瑕疵」（하자）の基準は客観的に判断されると判示している：すなわち、その種類、目的、および通常使用される態様に照らして通常期待される安全性を当該工作物が欠いているかどうかである（大法院判決 2005Da65678、2008年）。
 
@@ -93,6 +99,11 @@ lastUpdated: "2026-03-11"
 
 危険の原因を安全に確保する義務（Verkehrssicherungspflicht）は、ドイツ法における施設責任の主要な根拠である。危険の原因を創出し、維持し、または管理するすべての者――公衆に開放された施設を含む――は、予見的にその危険に遭遇し得る者を保護するための合理的措置を講じる義務を負う。この義務はBGB第823条第1項に由来し、具体的な状況に応じて調整される。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="社会生活上の安全配慮義務(Verkehrssicherungspflichten)の法理を発展させたカールスルーエの連邦通常裁判所。" loading="lazy" />
+<figcaption>社会生活上の安全配慮義務(Verkehrssicherungspflichten)の法理を発展させたカールスルーエの連邦通常裁判所。<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 連邦通常裁判所（BGH）は様々な施設類型について詳細な原則を発展させてきた：
 
 | 施設類型 | 義務 |
@@ -120,6 +131,11 @@ BGB第836条は、建物またはその他の土地上の工作物の占有者�
 ### 欧州人権裁判所
 
 ECHRは、第2条（生命に対する権利）に基づく積極的義務の法理を通じて施設に関連する責任に取り組んできた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Öneryıldız v. Turkey（申立番号 48939/99、大法廷判決、2004年11月30日）：** トルコは廃棄物処分場でのメタンガス爆発により39名が死亡した事案について第2条に基づく責任を認められ、国家はその規制権限の下にある施設が生命に対する予見可能なリスクをもたらさないことを確保する積極的義務を負うことが確立された。
 

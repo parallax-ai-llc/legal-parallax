@@ -4,7 +4,8 @@ name: "국민투표: 다법역 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["선거법", "헌법", "직접민주주의"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Swiss_voting_material.jpg/1280px-Swiss_voting_material.jpg"
+imageCredit: "Sandstein, <a href=\"https://commons.wikimedia.org/wiki/File:Swiss_voting_material.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Referendum"
 lastUpdated: "2026-03-11"
@@ -92,6 +93,11 @@ lastUpdated: "2026-03-11"
 
 독일의 기본법(Grundgesetz)은 연방 차원의 직접민주주의에 관해 특히 제한적이며, 이는 바이마르 공화국과 나치 시대의 국민투표 조작에 대한 제정자들의 우려를 반영한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="연방의회가 있는 라이히스타크 건물. 기본법은 연방 영역 재편 외에는 연방 차원의 국민투표를 두지 않는다." loading="lazy" />
+<figcaption>연방의회가 있는 라이히스타크 건물. 기본법은 연방 영역 재편 외에는 연방 차원의 국민투표를 두지 않는다.<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **기본법 제29조 -- 영토 재편:** 연방 차원의 유일한 국민투표 규정은 연방 영토의 재편에 적용된다. 영향을 받는 지역의 시민이 주(Land)의 합병, 분리 또는 재배정에 관한 제안에 투표한다. 가장 중요한 적용은 1996년 베를린과 브란덴부르크의 합병에 관한 국민투표였으며, 베를린 유권자의 승인에도 불구하고 브란덴부르크 유권자에 의해 부결되었다.
 
 **기본법 제146조 -- 기본법의 대체:** 이 조항은 독일 국민이 자유롭게 채택한 헌법이 시행되는 날에 기본법이 효력을 상실한다고 규정한다. 이는 암묵적으로 국민투표를 요구하지만, 제146조는 한 번도 원용된 적이 없으며 이론적 규정으로 남아 있다.
@@ -169,6 +175,11 @@ ECHR은 여러 중요한 사건에서 국민투표 권리를 다루었다.
 ### 가용성과 빈도
 
 각 법역은 직접민주주의에 대해 극적으로 다른 태도를 보인다. 스위스 -- 여기서 다루지 않으나 항상적 참조점 -- 는 연간 평균 4회의 국민투표일에 각각 여러 안건을 처리한다. 이와 대조적으로, 한국은 1987년 이래 국민투표를 실시하지 않았고, 미국은 연방 메커니즘이 없으며, 독일은 연방 국민투표를 영토 재편으로 제한한다. 하위국가 차원에서는 미국의 주와 독일의 주가 이 공백을 메우며, 캘리포니아만으로도 선거 주기마다 수십 개의 투표안을 처리한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Landsgemeinde_Glarus_2006.jpg/1280px-Landsgemeinde_Glarus_2006.jpg" alt="스위스 직접민주주의의 전통인 글라루스 주민총회(Landsgemeinde)." loading="lazy" />
+<figcaption>스위스 직접민주주의의 전통인 글라루스 주민총회(Landsgemeinde).<span class="credit">Adrian Sulc, <a href="https://commons.wikimedia.org/wiki/File:Landsgemeinde_Glarus_2006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 발의 권한
 

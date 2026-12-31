@@ -4,7 +4,8 @@ name: "労働組合：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["労働法", "憲法", "団体交渉"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Witten_-_IG_Metall_Warnstreik_2012_07_ies.JPG/1280px-Witten_-_IG_Metall_Warnstreik_2012_07_ies.JPG"
+imageCredit: "Frank Vincentz, <a href=\"https://commons.wikimedia.org/wiki/File:Witten_-_IG_Metall_Warnstreik_2012_07_ies.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trade_union"
 lastUpdated: "2026-03-11"
@@ -36,6 +37,11 @@ lastUpdated: "2026-03-11"
 ### 歴史的背景
 
 韓国の労働運動は、同国の権威主義的過去と民主化への移行によって形作られてきた。朴正熙および全斗煥軍事政権（1961年-1987年）の下では、独立した労働組合は厳しく弾圧された。1987年7月から9月にかけての大労働者闘争（노동자 대투쟁）は、3,000件以上の労働争議が発生し、民主化と時期を同じくする転換点となった。KCTUは1995年に設立されたが、1999年まで法的には認められなかった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/%EC%A0%84%ED%83%9C%EC%9D%BC_%ED%9D%89%EC%83%81.jpg/1280px-%EC%A0%84%ED%83%9C%EC%9D%BC_%ED%9D%89%EC%83%81.jpg" alt="全泰壱の胸像" loading="lazy" />
+<figcaption>1970年の焼身抗議で韓国労働運動の象徴となった労働運動家・全泰壱の胸像。<span class="credit">Dalgial, <a href="https://commons.wikimedia.org/wiki/File:%EC%A0%84%ED%83%9C%EC%9D%BC_%ED%9D%89%EC%83%81.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 主要改革
 
@@ -153,6 +159,11 @@ EU基本権憲章第28条は次のように規定する：「労働者及び使�
 ### Viking事件およびLaval事件
 
 **International Transport Workers' Federation v. Viking Line (Case C-438/05, CJEU, 2007年12月11日):** 裁判所は、ストライキ権を含む団体行動権がEU法上の基本的権利であるが、開業の自由（TFEU第49条）と均衡を図らなければならないと判示した。自由移動を制限する団体行動は、追求される目的に対して比例的でなければならない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Rosella_Mariehamn_20221201.jpg/1280px-Rosella_Mariehamn_20221201.jpg" alt="フェリー「ロゼラ」" loading="lazy" />
+<figcaption>フィンランドからエストニアへの船籍変更計画がバイキング・ライン事件の発端となったフェリー「ロゼラ」。<span class="credit">AleWi, <a href="https://commons.wikimedia.org/wiki/File:Rosella_Mariehamn_20221201.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Laval un Partneri v. Svenska Byggnadsarbetareförbundet (Case C-341/05, CJEU, 2007年12月18日):** 裁判所は、ラトビアの建設会社にスウェーデンの労働協約への署名を強制するためのスウェーデンの組合によるボイコットが、サービス提供の自由（TFEU第56条）に違反すると判示した。スウェーデン法が派遣労働者に要求できる最低条件を設定していなかったためである。
 

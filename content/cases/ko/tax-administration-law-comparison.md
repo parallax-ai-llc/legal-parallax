@@ -4,7 +4,8 @@ name: "세무행정: 국가 간 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "세법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/The_Internal_Revenue_Service_Building,_located_in_the_center_of_the_Federal_Triangle_complex_in_Washington,_D.C_LCCN2013634122.tif/lossy-page1-1280px-The_Internal_Revenue_Service_Building,_located_in_the_center_of_the_Federal_Triangle_complex_in_Washington,_D.C_LCCN2013634122.tif.jpg"
+imageCredit: "Carol M. Highsmith, <a href=\"https://commons.wikimedia.org/wiki/File:The_Internal_Revenue_Service_Building,_located_in_the_center_of_the_Federal_Triangle_complex_in_Washington,_D.C_LCCN2013634122.tif\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tax_administration"
 lastUpdated: "2026-03-16"
@@ -34,6 +35,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 한국의 세무행정은 포괄적 법률 체계 하에서 운영된다. 국세기본법(국세기본법, 법률 제19931호)은 부과, 징수, 분쟁 해결에 관한 일반적 절차 규칙을 수립한다. 국세징수법(국세징수법)은 강제 징수 절차를 규율한다. 1966년 설립된 국세청은 세종시에 본부를 두고 7개 지방국세청, 133개 세무서, 서울지방국세청 대기업 전담 부서를 포함한 전문 조직을 통해 운영된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service(NTS).jpg/1280px-South_Korea_National_Tax_Service(NTS).jpg" alt="세종시의 국세청 본청" loading="lazy" />
+<figcaption>세종시의 국세청 본청<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 소멸시효
 
@@ -137,6 +143,11 @@ IRS는 2014년 납세자 권리장전(TBOR)을 채택하고 IRC Section 7803(a)(
 
 추가 소득세, 유산세, 증여세를 부과하기 전에 IRS는 IRC Section 6212에 따라 법정 결정 통지서(90일 서한)를 발급해야 한다. 납세자는 90일(미국 외 주소의 경우 150일) 이내에 IRC Section 6213에 따라 미국 조세법원에 청구서를 제출할 수 있다. 조세법원은 소득세 분쟁에서 유일한 납부 전 사법 포럼으로, 납세자가 분쟁 세금을 먼저 납부하지 않고도 부과에 이의를 제기할 수 있게 한다. 대안적 납부 후 포럼으로는 미국 지방법원과 미국 연방청구법원(28 U.S.C. § 1346(a)(1)에 따른 환급 소송)이 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/United_States_Tax_Court_Building_02.jpg/1280px-United_States_Tax_Court_Building_02.jpg" alt="워싱턴 D.C.의 미국 조세법원 건물" loading="lazy" />
+<figcaption>미국 조세법원. 납세자는 세금을 내기 전에 결손통지에 불복할 수 있다.<span class="credit">Carol Highsmith, <a href="https://commons.wikimedia.org/wiki/File:United_States_Tax_Court_Building_02.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 제재
 
 | 위반 사항 | 제재 |
@@ -205,6 +216,11 @@ AO 제347조에 따른 이의(Einspruch)는 사법 심사 전 의무적 전제 �
 
 제1심 재정법원(Finanzgericht)이 세무 분쟁에 대한 전속 관할권을 가진다. 각 주(Land)에는 하나 이상의 재정법원이 있다(독일 전역 총 15개). 재정법원은 사실과 법률 모두에 대한 전면적 재심사(de novo)를 실시한다. 법률 문제에 대한 항소는 뮌헨에 소재한 독일 최고 조세법원인 연방재정법원(Bundesfinanzhof, BFH)에 제기된다. BFH는 절차적 하자에 기반한 상고(Revision)도 심리한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Bundesfinanzhof_M%C3%BCnchen_1.jpg/1280px-Bundesfinanzhof_M%C3%BCnchen_1.jpg" alt="뮌헨의 독일 연방재정법원(BFH)" loading="lazy" />
+<figcaption>뮌헨의 연방재정법원. 독일의 조세 사건 최고법원이다.<span class="credit">Ricardalovesmonuments, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_M%C3%BCnchen_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 제재 및 형사 처분
 
 | 위반 사항 | 처분 |
@@ -248,6 +264,11 @@ AO 제347조에 따른 이의(Einspruch)는 사법 심사 전 의무적 전제 �
 세무 절차에서 ECHR 제6조(공정한 재판을 받을 권리)에 따른 납세자 보호에 대한 접근은 크게 발전하였다:
 
 **Ferrazzini v. Italy (Application No. 44759/98, 2001):** 대재판부는 부과 세액에 관한 세무 분쟁은 "시민적 권리와 의무"에 해당하지 않으므로 제6조의 보호를 받지 않는다고 판시하였다. 이 획기적이나 논란이 있는 판결은 일반적 세무 부과 절차가 협약에 따른 공정한 재판 요건을 충족할 필요가 없음을 의미한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 건물<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Jussila v. Finland (Application No. 73053/01, 2006):** 대재판부는 Ferrazzini를 보완하여 제재적 성격의 세무 가산금은 제6조의 보호를 유발하는 "형사 혐의"에 해당한다고 판시하였다. 분류는 범죄의 성격, 잠재적 제재의 중대성, 국내법상 성격 규정(Engel 기준)에 따라 결정된다. 보상적 기능을 초과하는 세무 제재는 통상적으로 형사적으로 분류된다.
 

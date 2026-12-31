@@ -4,7 +4,8 @@ name: "Transparencia del Beneficiario Final: Un Análisis Jurídico Comparado"
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Derecho Corporativo", "Prevención del Lavado de Dinero", "Regulación Financiera"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Mossack_Fonseca_sign.JPG/1280px-Mossack_Fonseca_sign.JPG"
+imageCredit: "Valenciano, <a href=\"https://commons.wikimedia.org/wiki/File:Mossack_Fonseca_sign.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Beneficial_ownership"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ Corea del Sur no mantiene un registro centralizado de beneficiarios finales acce
 ### Marco Jurídico
 
 Estados Unidos históricamente carecía de un requisito federal de divulgación de beneficiarios finales, con la constitución de empresas gestionada a nivel estatal sin divulgación obligatoria de los propietarios personas físicas. Esto cambió con la Corporate Transparency Act (CTA).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/United_States_Treasury_building_2023.jpg/1280px-United_States_Treasury_building_2023.jpg" alt="Edificio del Departamento del Tesoro en Washington D. C." loading="lazy" />
+<figcaption>El Departamento del Tesoro en Washington; FinCEN, oficina del Tesoro que aplica la Corporate Transparency Act, gestiona la base federal de titulares reales.<span class="credit">Wisneyykarin, <a href="https://commons.wikimedia.org/wiki/File:United_States_Treasury_building_2023.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Corporate Transparency Act (31 U.S.C. Sections 5336):** Promulgada el 1 de enero de 2021, como parte de la National Defense Authorization Act para el Año Fiscal 2021. La CTA exige que las "empresas sujetas a reporte" informen sobre los beneficiarios finales a la Financial Crimes Enforcement Network (FinCEN), una oficina del U.S. Department of the Treasury.
 
@@ -133,6 +139,11 @@ La sentencia histórica en Joined Cases C-37/20 and C-601/20 (22 de noviembre de
 - La injerencia no se limita a lo estrictamente necesario. La disposición concede acceso a un número esencialmente ilimitado de personas sin exigir ninguna justificación.
 - El objetivo de prevenir el lavado de dinero y la financiación del terrorismo, si bien es legítimo, no justifica una restricción tan amplia de los derechos fundamentales.
 - La disposición es, por tanto, inválida.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Tribunal de Justicia de la Unión Europea en Luxemburgo" loading="lazy" />
+<figcaption>El Tribunal de Justicia de la Unión Europea en Luxemburgo interpreta el Derecho de la UE para todos los Estados miembros.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Paquete AML de 2024
 

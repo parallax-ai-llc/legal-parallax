@@ -4,7 +4,8 @@ name: "广播电视监管：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["媒体法", "电信法", "宪法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/KBS%EB%B3%B8%EA%B4%80_%EC%A0%84%EA%B2%BD.jpg/1280px-KBS%EB%B3%B8%EA%B4%80_%EC%A0%84%EA%B2%BD.jpg"
+imageCredit: "Narubaru7, <a href=\"https://commons.wikimedia.org/wiki/File:KBS%EB%B3%B8%EA%B4%80_%EC%A0%84%EA%B2%BD.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Broadcast_law"
 lastUpdated: "2026-03-11"
@@ -70,6 +71,11 @@ FCC通过许可、内容监管和所有权规则行使广播监管权：
 
 **许可：** 广播许可证发放期限为8年。许可续期须经公共利益审查。FCC对新许可证进行频谱拍卖。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/FCC_HQ.jpg/1280px-FCC_HQ.jpg" alt="美国联邦通信委员会总部" loading="lazy" />
+<figcaption>依据1934年《通信法》为广播机构发放许可证的联邦通信委员会总部。<span class="credit">Ser Amantio di Nicolao, <a href="https://commons.wikimedia.org/wiki/File:FCC_HQ.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **内容监管：** FCC监管广播内容的权限比大多数其他民主国家更为有限：
 - **淫秽内容（18 U.S.C. 第1464条）：** FCC可对在上午6时至晚上10时之间播出的"淫秽、不雅或亵渎语言"处以罚没金。最高法院在 FCC v. Pacifica Foundation, 438 U.S. 726 (1978) 案中维持了这一权限。
 - **《儿童电视法》（1990年）：** 要求广播机构满足儿童的教育和信息需求。
@@ -91,6 +97,11 @@ FCC的公平原则（1949-1987年）要求广播机构就争议性公共问题�
 ### 法律框架
 
 德国的广播监管是世界上最为精细的制度之一，反映了广播作为公共舆论形成媒介（öffentliche Meinungsbildung）所被赋予的宪法重要性。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/ZDF-Sendezentrum_20211105_Mainz_HOF07801.jpg/1280px-ZDF-Sendezentrum_20211105_Mainz_HOF07801.jpg" alt="美因茨的ZDF广播中心" loading="lazy" />
+<figcaption>美因茨的ZDF广播中心。德国公共广播由广播费（Rundfunkbeitrag）资助，并受各州间协定调整。<span class="credit">PantheraLeo1359531, <a href="https://commons.wikimedia.org/wiki/File:ZDF-Sendezentrum_20211105_Mainz_HOF07801.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **联邦宪法法院广播判决（Rundfunkurteile）：** 联邦宪法法院作出了一系列塑造广播法的里程碑判决：
 
@@ -143,6 +154,11 @@ MStV于2020年11月7日生效，取代了《州际广播条约》（Rundfunkstaa
 ### 欧洲人权法院判例法
 
 **Informationsverein Lentia v. Austria（申请号13914/88，1993年11月24日判决）：** 法院认定奥地利的国家广播垄断违反了第10条，因为广播频率的技术限制不能成为国家绝对垄断的正当理由。但法院承认，许可制度依据第10条第1款第三句是被允许的。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>位于斯特拉斯堡的人权大楼，欧洲人权法院所在地。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Centro Europa 7 S.r.l. and Di Stefano v. Italy（申请号38433/09，大审判庭2012年6月7日判决）：** 大审判庭认定意大利十余年未向已获许可的运营商分配广播频率违反了第10条和第1议定书第1条。该判决强调了国家确保有效媒体多元化的积极义务。
 

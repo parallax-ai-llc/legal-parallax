@@ -4,7 +4,8 @@ name: "通貨偽造：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "金融犯罪", "通貨法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg/1280px-Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg"
+imageCredit: "DXR, <a href=\"https://commons.wikimedia.org/wiki/File:Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Counterfeit"
 lastUpdated: "2026-03-11"
@@ -98,6 +99,11 @@ lastUpdated: "2026-03-11"
 
 **Fox v. State of Ohio, 46 U.S. 410 (1847)：** 偽造を扱った最も初期の最高裁判所判例のひとつであり、Foxは連邦政府と州政府の双方が二重処罰条項に違反することなく同一の行為から生じる偽造犯罪を訴追し得ることを確立した。被告はオハイオ州裁判所により偽造銀ドルの行使で有罪とされた。最高裁判所は、個々の被害者に対する詐欺に関する州の訴追は国家通貨制度に対する連邦犯罪とは別個であると判示し、偽造の文脈における二重主権原則を確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>合衆国最高裁判所はFox v. State of Ohio（1847年）で、連邦と州のいずれも通貨偽造関連行為を処罰できると判示した。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **スモーキング・ドラゴン作戦およびロイヤル・チャーム作戦（2002年〜2005年）：** この2つの並行した潜入捜査は、ニュージャージー州およびカリフォルニア州で連邦捜査官によって実施され、スーパーダラー――北朝鮮から発信されたと考えられる極めて高品質の偽造100ドル紙幣――を取引する中国の三合会（トライアド）犯罪組織のメンバーを対象とした。これらの作戦により少なくとも87名が逮捕され、約450万ドルの偽造通貨が押収された。これらの事件は偽造が組織犯罪および国家安全保障上の懸念と交差することを示した。
 
 **Anatasios Arnaouti（2005年）：** 英国マンチェスターで訴追されたが、この事件にはシークレットサービスの重要な協力があった。Arnaoutiは18か月間に約3,500万ドルの偽造米国100ドル紙幣および250万ポンドの偽造10ポンド紙幣を製造した偽造組織を率いた。8年の懲役刑を言い渡された。この事件は国際協力協定を通じた米国偽造対策執行の域外的到達を示した。
@@ -142,6 +148,11 @@ lastUpdated: "2026-03-11"
 
 連邦刑事警察庁（BKA）はドイツの偽造捜査の中央機関として機能し、欧州警察機構の欧州偽造通貨センターと連携している。ドイツ連邦銀行は、EU規則1338/2001の要求に従い、偽造ユーロ紙幣の検査および分類のための国家分析センターを運営している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Bka-wiesbaden-w1.jpg/1280px-Bka-wiesbaden-w1.jpg" alt="ヴィースバーデンの連邦刑事庁（Bundeskriminalamt）の航空写真" loading="lazy" />
+<figcaption>ヴィースバーデンの連邦刑事庁（BKA）はドイツの通貨偽造捜査の中央機関であり、ユーロポールの欧州偽造通貨センターと連携している。<span class="credit">Wo st 01 (There are 682 Pictures in my Category ) See also Toolserver, <a href="https://commons.wikimedia.org/wiki/File:Bka-wiesbaden-w1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 2024年上半期、ドイツでは約38,600枚の偽造ユーロ紙幣が額面約240万ユーロで検出され、2023年下半期比29%の増加となったが、流通する本物の通貨量と比較すると歴史的に低い水準を維持している。
 
 ### 画期的事件
@@ -184,6 +195,11 @@ ECHRは通貨偽造に特に対処する規定を含んでいないが、欧州�
 ### 欧州警察機構と制度的執行
 
 欧州警察機構は欧州偽造通貨センターを運営しており、ユーロ偽造に関する戦略的・作戦的分析のEU中央ハブとして機能している。2024年、欧州中央銀行は偽造ユーロ紙幣の数が歴史的に低水準を維持していると報告し、EU全体で約467,000枚の偽造紙幣が流通から回収された。これは流通する約300億枚の本物の紙幣のごく一部に相当する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/38/Europol_Headquarters%2C_The_Hague%2C_Netherlands_-_20100609.jpg" alt="ハーグのユーロポール本部" loading="lazy" />
+<figcaption>ハーグにあるユーロポールの欧州偽造通貨センターはユーロ偽造分析のEU拠点であり、2024年には約46万7千枚の偽造ユーロ紙幣が回収された。<span class="credit">Pikachu., <a href="https://commons.wikimedia.org/wiki/File:Europol_Headquarters,_The_Hague,_Netherlands_-_20100609.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 画期的事件および展開
 

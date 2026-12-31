@@ -4,7 +4,8 @@ name: "実用新案保護：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "知的財産"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Deutsches_Patent-_und_Markenamt_Muenchen-1.jpg/1280px-Deutsches_Patent-_und_Markenamt_Muenchen-1.jpg"
+imageCredit: "Rufus46, <a href=\"https://commons.wikimedia.org/wiki/File:Deutsches_Patent-_und_Markenamt_Muenchen-1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Utility_model"
 lastUpdated: "2026-03-16"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-16"
 
 **2006年改革：** 2006年改正前、韓国は実体審査なしの実用新案登録と別個の技術評価（기술평가）手続きの二重構造を運用していた。2006年改革は実用新案出願に対する実体審査を義務化し、進歩性のより低い基準を維持しつつ手続的枠組みを特許審査制度に合わせた。この改革は、登録された実用新案の品質への懸念および無審査権利が第三者に課す負担を動機としていた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Daejeon_Government_Complex_-_panoramio_-_dokaspar.jpg/1280px-Daejeon_Government_Complex_-_panoramio_-_dokaspar.jpg" alt="韓国特許庁（KIPO）が入居する政府大田庁舎。" loading="lazy" />
+<figcaption>韓国特許庁（KIPO）が入居する政府大田庁舎。<span class="credit">dokaspar, <a href="https://commons.wikimedia.org/wiki/File:Daejeon_Government_Complex_-_panoramio_-_dokaspar.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **出願および審査手続き：** 実用新案出願はKIPOに提出され、方式審査の後、産業上利用可能性、新規性、進歩性について実体審査が行われる。審査期間は通常12-18ヶ月であり、特許審査のタイムラインよりも大幅に短い。事業化されている実用新案、グリーン技術に関連するもの、または侵害紛争の対象であるものについては優先審査が利用可能である。
 
 ### 保護の範囲
@@ -70,6 +76,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 米国は実用新案保護を設けていない最も注目される法域であり、技術革新の保護について完全な特許制度のみに依拠している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Interior_of_the_US_Patent_and_Trademark_Madison_Building.jpg/1280px-Interior_of_the_US_Patent_and_Trademark_Madison_Building.jpg" alt="バージニア州アレクサンドリアの米国特許商標庁（USPTO）マディソン・ビルの内部。" loading="lazy" />
+<figcaption>バージニア州アレクサンドリアの米国特許商標庁（USPTO）マディソン・ビルの内部。<span class="credit">Hamaxides, <a href="https://commons.wikimedia.org/wiki/File:Interior_of_the_US_Patent_and_Trademark_Madison_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **実用特許（35 U.S.C.）：** 米国の特許制度は発明に対して新規性（第102条）、非自明性（第103条）、および有用性（第101条）を要求しており、非自明性の基準は他の法域で実用新案に要求される進歩性よりも大幅に高い。この基準はGraham v. John Deere Co., 383 U.S. 1 (1966)で最高裁判所により確立され、KSR International Co. v. Teleflex Inc., 550 U.S. 398 (2007)で精緻化された。同判決は発明を自明とし得る先行技術の組み合わせの範囲を拡大した。
 
@@ -104,6 +115,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 ドイツのGebrauchsmuster（実用新案）制度は、1891年のGebrauchsmustergesetzにより確立され（現行版：2021年改正によるGebrMG）、世界で最も古く最も影響力のある実用新案制度であり、韓国、日本、中国を含む多数の法域の実用新案法のモデルとなっている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Aerial_image_of_the_German_Patent_and_Trademark_Office_%28Deutsches_Patent-_und_Markenamt_-_DPMA%29_in_central_Munich%2C_Germany.jpg/1280px-Aerial_image_of_the_German_Patent_and_Trademark_Office_%28Deutsches_Patent-_und_Markenamt_-_DPMA%29_in_central_Munich%2C_Germany.jpg" alt="ミュンヘンのドイツ特許商標庁（DPMA）の航空写真。実用新案（Gebrauchsmuster）を登録する。" loading="lazy" />
+<figcaption>ミュンヘンのドイツ特許商標庁（DPMA）の航空写真。実用新案（Gebrauchsmuster）を登録する。<span class="credit">Carsten Steger, <a href="https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_German_Patent_and_Trademark_Office_(Deutsches_Patent-_und_Markenamt_-_DPMA)_in_central_Munich,_Germany.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Gebrauchsmustergesetz（GebrMG）：** 同法は、新規であり、進歩性（erfinderischer Schritt）を有し、産業上利用可能（gewerblich anwendbar）な技術的発明に対して保護を提供する。特許法との決定的な区別はより低い進歩性の基準にある。特許法（Patentgesetz, PatG）が当業者にとって自明でない発明（erfinderische Tätigkeit）を要求するのに対し、GebrMGは単なる職業的技能（handwerkliches Können）を超える進歩性のみを要求する。
 
@@ -144,6 +160,11 @@ Abzweigungは特許出願の戦略ツールとして広く使用されており�
 ### 統一特許裁判所との関係
 
 2023年6月1日に業務を開始した統一特許裁判所（UPC）は、実用新案に対する管轄権を有しない。実用新案は国内裁判所の専属管轄に留まり、欧州特許（または単一効特許）と類似の対象をカバーするドイツの実用新案の双方を保有する権利者にとって、並行的な権利行使制度を創出している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Entrance_to_the_UPC_Local_Division_in_Munich.jpg/1280px-Entrance_to_the_UPC_Local_Division_in_Munich.jpg" alt="統一特許裁判所（UPC）ミュンヘン地方部の入口。" loading="lazy" />
+<figcaption>統一特許裁判所（UPC）ミュンヘン地方部の入口。<span class="credit">Anton Porsche, <a href="https://commons.wikimedia.org/wiki/File:Entrance_to_the_UPC_Local_Division_in_Munich.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## ECHR・EU
 

@@ -4,7 +4,8 @@ name: "ピラミッドスキーム：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "消費者保護法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Ponzi1920.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Ponzi1920.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pyramid_scheme"
 lastUpdated: "2026-03-16"
@@ -115,6 +116,11 @@ lastUpdated: "2026-03-16"
 
 **FTC v. Herbalife International of America, Inc. (Case No. 2:16-cv-05217, C.D. Cal., 2016):** FTCは世界最大のMLM企業のひとつであるハーバライフに対する調査を2億ドルおよび包括的な事業再編で和解した。FTCはハーバライフを正式にピラミッドスキームとは指定しなかったが、同意命令はハーバライフに報酬体系を再構築して報酬が勧誘ではなく小売販売に基づくことを確保し、非参加者消費者への小売販売を追跡・検証することを求めた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/78/FTC_headquarters.jpg" alt="ワシントンD.C.の連邦取引委員会(FTC)本部。" loading="lazy" />
+<figcaption>ワシントンD.C.の連邦取引委員会(FTC)本部。<span class="credit">Postdlf, <a href="https://commons.wikimedia.org/wiki/File:FTC_headquarters.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **FTC v. Vemma Nutrition Company (Case No. 2:15-cv-01578, D. Ariz., 2015):** 裁判所は、参加者の73%が支払額を下回る収入しか得ておらず、新規勧誘者の購入が収益の大部分を占め、参加者の収入が小売販売ではなく主に勧誘量に連動していたことから、ベンマが違法なピラミッドスキームであると認定した。裁判所は2億3800万ドルの利益吐出を命じた。
 
 **FTC v. AdvoCare International (2019):** アドボケアは、FTCが販売員の72%が収入を得ていないピラミッドスキームとして運営されていると主張した後、1億5000万ドルを支払い、MLMから単一レベルの直接販売に転換することに合意した。
@@ -171,6 +177,11 @@ lastUpdated: "2026-03-16"
 
 **European Kings Club（1994年）：** ドイツ最大のピラミッドスキームのひとつであり、ドイツ、オーストリア、スイスの投資家から推定10億ドイツマルク（約5億ユーロ）を集めた。創設者のDamara BertgesおよびHans Guenter Spachtholzは詐欺罪で有罪判決を受け懲役刑を言い渡された。この事件はEU内の国境を越えた執行協力の強化につながった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="カールスルーエのドイツ連邦通常裁判所(BGH)。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所(BGH)。<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **S&Kグループ（2013年）：** フランクフルトに拠点を置く不動産投資詐欺であり、11,000人の投資家から約2億4000万ユーロを集めた。加重詐欺（StGB第263条3項）として訴追され、創設者らは8年半の懲役刑を言い渡された。連邦通常裁判所（BGH）は**BGH 1 StR 508/16 (2018)**において有罪判決を支持し、ポンジ構造の投資スキームが刑事詐欺を構成することを確認した。
 
 **OneCoin（2017年～2023年）：** 暗号資産ポンジスキームであるOneCoinは、Ruja Ignatova（「暗号の女王」）により創設され、ドイツにおいて重要な活動を行っていた。ビーレフェルトのドイツ検察はStGB第263条およびUWG第16条2項に基づき複数のOneCoin推進者を有罪とした。全世界の推定損失額は40億ドルを超えた。
@@ -196,6 +207,11 @@ lastUpdated: "2026-03-16"
 ### 欧州人権条約
 
 ECHRは主に財産権の保護および公正な裁判を受ける権利を通じてピラミッドスキームの文脈に関与している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第1議定書第1条（財産の保護）：**
 国家は、市民の財産を詐欺的スキームから保護する規制および執行の枠組みを維持する積極的義務を負う。**Zolotas v. Greece (No. 2) (Application No. 66610/09, June 29, 2013)**において、裁判所は金融機関の適切な規制を怠った国家の不作為が財産保護義務に関わり得ることを認めた。

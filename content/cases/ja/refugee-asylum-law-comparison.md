@@ -4,7 +4,8 @@ name: "難民・庇護法：法域横断的比較"
 date: "2025-02-25"
 nationality: "グローバル"
 occupation: ["法的分析", "刑法", "比較法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/An_Aerial_View_of_the_Za%27atri_Refugee_Camp.jpg/1280px-An_Aerial_View_of_the_Za%27atri_Refugee_Camp.jpg"
+imageCredit: "U.S. Department of State, <a href=\"https://commons.wikimedia.org/wiki/File:An_Aerial_View_of_the_Za%27atri_Refugee_Camp.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_of_asylum"
 lastUpdated: "2026-03-11"
@@ -101,6 +102,11 @@ lastUpdated: "2026-03-11"
 
 ドイツの庇護枠組みは、憲法、制定法、EU法を結合したものである。基本法（Grundgesetz, GG）第16a条(1)は「政治的理由で迫害される者は庇護の権利を有する」と宣言している。この憲法上の保障により、ドイツは世界でも数少ない庇護を基本権として明記している国の一つとなっている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Aerial_Nuremberg_Suedkaserne.jpg" alt="連邦移民難民庁（BAMF）が置かれるニュルンベルクの旧南兵舎。" loading="lazy" />
+<figcaption>連邦移民難民庁（BAMF）が置かれるニュルンベルクの旧南兵舎。<span class="credit">Nico Hofmann, <a href="https://commons.wikimedia.org/wiki/File:Aerial_Nuremberg_Suedkaserne.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 | 法源 | 条項 | 内容 |
 |------|------|------|
 | Grundgesetz第16a条 | 憲法 | 政治的被迫害者に対する庇護の権利 |
@@ -148,6 +154,11 @@ ECHRには庇護の明示的な権利は含まれていないが、欧州人権�
 - **第13条（効果的な救済を受ける権利）：** 庇護希望者は、第3条に基づく議論可能な主張を提起する退去決定に異議を唱えるために、自動的な執行停止効果を有する効果的な救済手段へのアクセスを持たなければならない。
 - **第5条（自由および安全に対する権利）：** 庇護希望者の収容を規制し、収容が合法的で、必要かつ比例的であり、司法審査へのアクセスを伴うことを要求する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 主要判例法
 
 ***Soering v. United Kingdom*（App. No. 14038/88, 1989年）：** ECHR第3条が、拷問または非人道的もしくは品位を傷つける取扱いの実質的なリスクに直面すると信じる実質的な根拠がある国への個人の送還を禁止することを確立した基礎的判例。庇護事件ではないが、Soeringは難民保護を支える第3条の域外適用を確立した。
@@ -175,6 +186,11 @@ ECHRには庇護の明示的な権利は含まれていないが、欧州人権�
 2024年5月に欧州議会および理事会により採択された移民・庇護に関する新協定は、CEAS創設以来の最も包括的なEU庇護制度の改革を代表する：
 
 **審査規則：** EU外部国境に非正規に到着するすべての第三国国民に対する義務的審査を導入し、Eurodacデータベース内での身元確認、健康・安全審査、指紋採取を含み、拘束から7日以内に完了する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/European_Parliament_hemicycle.jpg/1280px-European_Parliament_hemicycle.jpg" alt="2024年に移民・難民協定を採択した欧州議会。" loading="lazy" />
+<figcaption>2024年に移民・難民協定を採択した欧州議会。<span class="credit">European Parliament, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_hemicycle.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **庇護・移民管理規則：** Dublin III規則を改革された責任分担システムに置き換える。新規則は最初の非正規入国の加盟国が一般に責任を負うという原則を維持しつつ、すべての加盟国が庇護希望者の再配置、財政的貢献、または運営支援を通じて負担分担に貢献しなければならない義務的連帯メカニズムを導入する。
 

@@ -4,7 +4,8 @@ name: "管轄移送：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際比較"
 occupation: ["法的分析", "比較法", "管轄法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Change_of_venue"
 lastUpdated: "2026-03-16"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 韓国の管轄法は、主として民事訴訟法（민사소송법）に成文化されており、事物管轄については法院組織法（법원조직법）、国際管轄については大法院判例により補完されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの大法院庁舎" loading="lazy" />
+<figcaption>民事訴訟法と並び、大法院の判例が韓国の裁判所における国際裁判管轄を規律している。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 一般管轄規則
 
@@ -155,6 +161,11 @@ ZPOは多数の特別管轄規定を設けている：
 
 ドイツ法はフォーラム・ノン・コンビニエンスの法理を認めていない。連邦通常裁判所（BGH）は一貫して、ドイツの裁判所が適用される規則に基づき管轄を有する場合、管轄を行使しなければならず、便宜性の理由で行使を拒絶することはできないと判示してきた。この立場はBGH判決XII ZR 99/06（2007年）において確認され、裁判所は、ドイツの裁判所が国際家事紛争について他国の裁判所を支持して管轄を辞退すべきとの主張を棄却した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="カールスルーエの連邦通常裁判所庁舎" loading="lazy" />
+<figcaption>連邦通常裁判所は、管轄権を有するドイツの裁判所はそれを行使しなければならず、便宜を理由に拒むことはできないとしている。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 この立場の理論的正当化は、ドイツの制度においては管轄は裁量ではなく法の問題であるということにある。管轄規則は立法者が確立した客観的基準を反映しており、管轄行使の拒絶は許容し得ない法的不安定性を導入することになる。
 
 ### 国際管轄
@@ -176,6 +187,11 @@ EU加盟国に住所を有する被告について、国際管轄はブリュッ
 ### EU規則1215/2012（ブリュッセルI改正規則）
 
 ブリュッセルI改正規則は、民事及び商事事件におけるEU管轄及び執行法の基幹である。その管轄規定は強行的であり、すべてのEU加盟国（並行協定により参加するデンマークを除く）に直接適用される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルクの司法裁判所は、ブリュッセルI改正規則の強行的な管轄規定について拘束力ある解釈を示す。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第4条（一般管轄）：** 加盟国に住所を有する者は、国籍にかかわらず、当該加盟国の裁判所に訴えられなければならない。これは原告は被告の法廷に従うの原則を成文化している。
 

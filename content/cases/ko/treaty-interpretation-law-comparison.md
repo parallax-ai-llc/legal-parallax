@@ -4,7 +4,8 @@ name: "조약 해석: 비교법적 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "국제법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Neue_Burg,_Hofburg,_Viena,_Austria,_2020-01-31,_DD_25.jpg/1280px-Neue_Burg,_Hofburg,_Viena,_Austria,_2020-01-31,_DD_25.jpg"
+imageCredit: "Diego Delso, <a href=\"https://commons.wikimedia.org/wiki/File:Neue_Burg,_Hofburg,_Viena,_Austria,_2020-01-31,_DD_25.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vienna_Convention_on_the_Law_of_Treaties"
 lastUpdated: "2026-03-16"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-16"
 
 헌법재판소는 여러 획기적 사건에서 조약 해석을 다루었다. 1965년 한일 청구권협정에 관한 결정(헌재 2011. 8. 30. 2006헌마788)에서, 재판소는 전 위안부와 강제징용 피해자에 대한 보상 분쟁을 해결하기 위한 외교적 구제를 추구하지 않은 정부의 부작위가 위헌적 부작위에 해당한다고 판시했다. 재판소는 외교 경로를 통한 분쟁 해결과 그에 실패할 경우 중재를 규정한 청구권협정 제3조에 대한 상세한 해석을 수행했다. 재판소는 협정의 적용 범위가 한국과 일본 간에 분쟁이 되고 있으며 정부가 외교적 조치를 취할 헌법적 의무가 있다고 판단했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_(2015).jpg/1280px-Constitutional_Court_of_Korea_(2015).jpg" alt="서울의 헌법재판소" loading="lazy" />
+<figcaption>서울의 헌법재판소<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 대법원도 조약의 위계를 다루었다. 일본 기업에 대한 한국인 강제징용 피해자의 개인 청구에 관한 대법원 판결 2013다208388(2018)에서, 법원은 1965년 청구권협정이 개인의 손해배상 청구권을 소멸시키지 않았으며, 불법적 식민 지배와 강제동원에 기반한 청구는 협정의 적용 대상이 아니라고 판시했다. 이 해석은 일본의 입장과 크게 달랐으며, 양자 조약 해석의 논쟁적 성격을 잘 보여주었다.
 
 ### 조약과 국내법의 관계
@@ -68,6 +74,11 @@ lastUpdated: "2026-03-16"
 ### VCLT와 해석 방법
 
 미국은 VCLT를 비준하지 않았으나, 대법원은 그 해석 규정이 관습국제법을 반영하는 것으로 인정한다. Sanchez-Llamas v. Oregon, 548 U.S. 331 (2006)에서 법원은 VCLT 제31조 원칙을 적용하면서도 미국 법원이 조약 해석의 최종 권한을 보유한다고 강조했다. 미국 대외관계법 리스테이트먼트(제4차)(2018) 제306절은 법원이 "조약의 문언에 효력을 부여하되, 통상적 의미에 따라 문맥 속에서 대상 및 목적에 비추어 신의성실에 의해 해석한다"고 확인한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 건물" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 건물<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 실제로 미국 법원은 상원의 비준 이력(준비작업에 해당), 행정부 해석(Sumitomo Shoji America, Inc. v. Avagliano, 457 U.S. 176 (1982)에서 "큰 비중"을 부여받는), 그리고 연방 법률을 가능한 한 국제법 위반을 피하도록 해석할 것을 요구하는 Charming Betsy 원칙(Murray v. The Schooner Charming Betsy, 6 U.S. (2 Cranch) 64 (1804))을 참조하여 문언적 접근에 보완을 가한다.
 
@@ -104,6 +115,11 @@ Whitney v. Robertson, 120 U.S. 190 (1888)에 따르면, 조약과 연방 법률�
 
 연방헌법재판소는 제59조 제2항을 통해 전환된 조약이 연방 법률의 지위를 차지하며, 따라서 후속 입법에 의해 무효화될 수 있다(후법 우선)고 판시해 왔다. 그러나 국제법 친화성 원칙은 법원이 가능한 한 국내 법률을 국제 의무에 합치하도록 해석해야 함을 의미한다. Alteigentümer 판결(BVerfG, 2 BvR 955/00, 2004)에서, 재판소는 기본법이 국제조약법이 항상 국내 법률에 우선할 것을 요구하지는 않으나, 명확한 표시 없이 입법부가 조약 의무에서 이탈할 의도가 있었다고 추정되어서는 안 된다고 판시했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="카를스루에의 독일 연방헌법재판소" loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### EU 조약 해석과 독일법
 
 EU 회원국으로서 독일은 CJEU의 EU 조약 해석에 구속된다. 연방헌법재판소는 특정 헌법적 한계 하에 EU법의 우위를 인정해 왔으며, 이는 Solange 판결(Solange I, BVerfGE 37, 271 (1974); Solange II, BVerfGE 73, 339 (1986)), 마스트리히트 판결(BVerfGE 89, 155 (1993)), 리스본 판결(BVerfGE 123, 267 (2009)), 그리고 PSPP 판결(BVerfG, 2 BvR 859/15, 2020년 5월 5일)에서 제시되었으며, 후자에서 재판소는 처음으로 CJEU 판결이 권한 초월(ultra vires)이라고 선언했다.
@@ -123,11 +139,21 @@ EU 회원국으로서 독일은 CJEU의 EU 조약 해석에 구속된다. 연방
 
 유럽인권재판소는 유럽인권협약을 "현재의 상황에 비추어 해석되어야 하는 살아있는 문서"(Tyrer v. United Kingdom, Application No. 5856/72, 1978년 4월 25일 판결)로 취급하는 독특한 목적론적 해석 방법을 발전시켜 왔다. 이 역동적 해석 방법은 원래 기초자들이 상정했던 것을 넘어 협약상 권리의 발전을 허용한다. Golder v. United Kingdom (Application No. 4451/70, 1975)에서, 재판소는 VCLT 제31조-제33조에 대한 의존을 확인하면서도, "인권의 집단적 이행을 위한 조약으로서의 특수한 성격"을 강조했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>협약을 &quot;살아 있는 문서&quot;로 해석하는 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 자율적 개념 법리는 협약에 사용된 용어(예: 제6조의 "민사상 권리와 의무")가 어떤 단일 국내법 체계에 의해 결정되지 않는 독립적인 유럽적 의미를 가짐을 의미한다(Engel v. Netherlands, 1976). Handyside v. United Kingdom (Application No. 5493/72, 1976)에서 발전된 재량 여지(margin of appreciation) 법리는 국가에 협약 의무 이행에 있어 일정한 재량을 허용하며, 이는 권리의 성격과 유럽적 합의의 존재 여부에 따라 달라진다.
 
 ### EU 조약 해석
 
 유럽사법재판소는 EU 기본조약 해석에 주로 목적론적 접근을 적용하며, 조약 규정의 효과적 효력(effet utile)을 강조한다. Van Gend en Loos (Case 26/62, 1963)에서, 재판소는 EEC 조약이 국가들이 주권적 권리를 제한한 "국제법의 새로운 법질서"를 창설했으며, 조약 규정이 개인을 위한 직접적 권리를 창출할 수 있다고 확립했다. Costa v. ENEL (Case 6/64, 1964)은 후속 국내법을 포함한 상충하는 국내법에 대한 EU법의 우위를 확립했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 혼합 협정과 조약 해석
 

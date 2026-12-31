@@ -4,7 +4,8 @@ name: "Reproductive Technology: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Healthcare Law", "Family Law", "Bioethics"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/93/InVitroFertilization.jpg"
+imageCredit: "US Government Owned Photo, <a href=\"https://commons.wikimedia.org/wiki/File:InVitroFertilization.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Assisted_reproductive_technology"
 lastUpdated: "2026-03-11"
@@ -116,6 +117,11 @@ Directive 2004/23/EC of the European Parliament and of the Council of March 31, 
 ### European Court of Human Rights
 
 The ECtHR has developed extensive jurisprudence on ART under Article 8 (right to respect for private and family life) and Article 14 (prohibition of discrimination).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="A courtroom of the European Court of Human Rights." loading="lazy" />
+<figcaption>A courtroom of the European Court of Human Rights.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Evans v. United Kingdom (Application No. 6339/05, Grand Chamber Judgment of April 10, 2007):** The Grand Chamber held that the United Kingdom's requirement of ongoing consent from both gamete providers for the continued storage and use of embryos did not violate Article 8, granting a wide margin of appreciation to the state on the sensitive ethical question of the status of embryos. The applicant, whose former partner withdrew his consent to the use of their frozen embryos, was not permitted to use them for IVF.
 

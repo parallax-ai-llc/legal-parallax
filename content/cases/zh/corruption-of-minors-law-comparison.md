@@ -4,7 +4,8 @@ name: "腐蚀未成年人：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "青少年保护", "儿童福利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG"
+imageCredit: "Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corruption_of_minors"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ lastUpdated: "2026-03-11"
 ### 《儿童·青少年性保护法》（아동·청소년의 성보호에 관한 법률，APCYSO）
 
 该法在多起引发社会广泛关注的案件后得到了大幅加强：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg" alt="首尔汝矣岛的国会议事堂" loading="lazy" />
+<figcaption>首尔的国会针对重大案件多次强化《儿童青少年性保护法》。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **赵斗淳案（2008年）：** 赵斗淳对一名八岁女童实施性侵犯，但仅被判处12年有期徒刑（因其声称处于醉酒状态而获得减刑），引发全国公愤，并导致重大立法改革，包括对性犯罪者引入电子脚环监控、扩大性犯罪者登记要求，以及取消针对未成年人性犯罪的醉酒抗辩。
 
@@ -137,17 +143,32 @@ lastUpdated: "2026-03-11"
 
 《打击针对儿童的性暴力法》（Gesetz zur Bekämpfung sexualisierter Gewalt gegen Kinder，2021年）将儿童性虐待从Vergehen（轻罪）重新分类为Verbrechen（严重刑事犯罪），大幅提高了最低刑罚。《刑法典》第176条现规定对儿童性虐待最低处一年自由刑，并引入了第176b条（网络诱骗），处罚为三个月至五年。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="联邦议院所在的柏林国会大厦" loading="lazy" />
+<figcaption>联邦议院通过2021年《打击针对儿童的性暴力法》，将《刑法典》第176条规定的儿童性虐待升格为重罪（Verbrechen）。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院与欧盟
 
 ### 欧洲人权法院
 
 **A诉联合王国案（申请号25599/94，1998年）：** 法院认定违反第3条，因为英国法律允许父母对儿童进行"合理惩戒"，认定国家未能提供充分保护以防止超越第3条门槛的待遇或惩罚。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡法院在A v. United Kingdom案（1998年）中认定，“合理惩戒”抗辩使儿童未能获得第3条规定的充分保护。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **C.N.诉联合王国案（申请号4239/08，2012年）：** 法院认定违反第4条（禁止奴役和强迫劳动），因为英国法律未能提供充分的刑法条款来保护未成年人免受家庭奴役。
 
 ### 欧盟指令2011/93/EU
 
 《打击儿童性虐待和性剥削指令》在欧盟范围内确立了最低标准：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="斯特拉斯堡欧洲议会全会厅" loading="lazy" />
+<figcaption>欧洲议会和理事会通过了第2011/93/EU号指令，为打击儿童性虐待和性剥削设定了欧盟最低标准。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 - **第3条：** 性虐待犯罪，最低最高刑罚为5-10年。
 - **第4条：** 性剥削犯罪，最低最高刑罚为5-10年。

@@ -4,7 +4,8 @@ name: "Oil and Gas Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Energy Law", "Natural Resources", "Environmental Regulation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Oil_platform_Norway.jpg"
+imageCredit: "Bluemoose at English Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Oil_platform_Norway.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Petroleum_industry"
 lastUpdated: "2026-03-11"
@@ -62,6 +63,11 @@ The United States operates the world's largest oil and gas production industry, 
 
 **State Regulation:** On state and private lands (which account for approximately 76% of U.S. oil production), state agencies exercise primary regulatory authority. The Texas Railroad Commission -- the oldest state oil and gas regulatory body, established in 1891 -- regulates well spacing, production allowances, and plugging requirements for Texas, which produces approximately 43% of all U.S. crude oil.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Holstein_at_Dusk.jpg/1280px-Holstein_at_Dusk.jpg" alt="Holstein offshore oil platform at dusk" loading="lazy" />
+<figcaption>The Holstein platform in the Gulf of Mexico; offshore leasing on the outer continental shelf is governed by the Outer Continental Shelf Lands Act.<span class="credit">GuavaTrain, <a href="https://commons.wikimedia.org/wiki/File:Holstein_at_Dusk.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### Environmental Regulation
 
 **National Environmental Policy Act (NEPA):** Requires environmental impact statements for major federal actions, including federal oil and gas lease sales. The Biden administration's CEQ NEPA Phase 2 regulations (2024) required consideration of greenhouse gas emissions and climate change impacts in environmental reviews, though these regulations face ongoing legal challenges.
@@ -69,6 +75,11 @@ The United States operates the world's largest oil and gas production industry, 
 **Clean Air Act -- Methane Regulation:** The EPA finalized comprehensive methane emissions standards for the oil and gas sector in December 2023, requiring monitoring, leak detection, and repair of methane emissions from wells, pipelines, and processing facilities. The IRA's Waste Emissions Charge (26 U.S.C. Section 136) imposes a fee of $900 per metric ton on methane emissions exceeding specified thresholds from facilities reporting under the Greenhouse Gas Reporting Program, rising to $1,500 per metric ton by 2026.
 
 **Clean Water Act -- Hydraulic Fracturing:** The Energy Policy Act of 2005 (the so-called "Halliburton loophole") exempted hydraulic fracturing fluids from the Safe Drinking Water Act's underground injection control program. Fracking-related water contamination remains regulated under the Clean Water Act's discharge permit system and state groundwater protection laws.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg/1280px-Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg" alt="Fireboats spraying water on the burning Deepwater Horizon rig" loading="lazy" />
+<figcaption>Fireboats battle the blaze on the Deepwater Horizon rig in the Gulf of Mexico, April 2010.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Inflation Reduction Act -- Oil and Gas Provisions
 
@@ -97,6 +108,11 @@ Germany's pre-2022 energy strategy relied heavily on Russian pipeline gas, which
 **Gas Storage Act (Gasspeichergesetz, April 2022):** Amended the EnWG to mandate minimum gas storage levels: 80% by October 1, 90% by November 1, and 40% by February 1 of each year. The law also authorized the Federal Network Agency to assume operational control of critical gas infrastructure.
 
 **Nord Stream Aftermath:** The destruction of the Nord Stream 1 and 2 pipelines in September 2022 eliminated the physical infrastructure for Russian gas imports. Germany's gas import portfolio diversified rapidly toward Norwegian pipeline gas, Dutch pipeline gas, and LNG from the United States, Qatar, and other suppliers.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Nord_Stream_pipe_in_Kotka.jpg/1280px-Nord_Stream_pipe_in_Kotka.jpg" alt="Stacked Nord Stream pipeline sections in Kotka, Finland" loading="lazy" />
+<figcaption>Nord Stream pipeline sections stored in Kotka, Finland; the pipelines were destroyed in September 2022.<span class="credit">Vuo, <a href="https://commons.wikimedia.org/wiki/File:Nord_Stream_pipe_in_Kotka.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Upstream Activity
 
@@ -134,6 +150,11 @@ Adopted in May 2024, this regulation represents the first EU legislation directl
 - The Commission will establish a global methane monitoring tool
 - Non-compliant imports may face penalties or exclusion
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/North_Dakota_Flaring_of_Gas.JPG/1280px-North_Dakota_Flaring_of_Gas.JPG" alt="Natural gas being flared at an oil well" loading="lazy" />
+<figcaption>Gas flaring at an oil well in North Dakota; the EU Methane Regulation restricts routine venting and flaring.<span class="credit">Joshua Doubek, <a href="https://commons.wikimedia.org/wiki/File:North_Dakota_Flaring_of_Gas.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Energy Charter Treaty Withdrawal
 
 The Energy Charter Treaty (ECT, 1994) provided investment protection for energy sector investors, including investor-state dispute settlement (ISDS) mechanisms. Several EU member states -- beginning with Italy (2016), followed by France, Germany, Spain, Netherlands, and others in 2022-2023 -- withdrew from the ECT, arguing that its protections for fossil fuel investments were incompatible with climate policy and the European Green Deal. The withdrawals will take effect after the ECT's "sunset clause" period of twenty years.
@@ -163,6 +184,11 @@ All four jurisdictions maintain fossil fuel subsidies of varying types and magni
 ### Strategic Reserves
 
 IEA member states (including South Korea, the United States, and Germany) are obligated to maintain 90 days of net oil import equivalent in strategic reserves. The coordinated IEA release of 180 million barrels in 2022 in response to the energy crisis demonstrated the reserves system's function as a collective insurance mechanism.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/62/Strategic_Petroleum_Reserves%2C_United_States.jpg" alt="Map of U.S. Strategic Petroleum Reserve sites" loading="lazy" />
+<figcaption>Map of the U.S. Strategic Petroleum Reserve storage sites on the Gulf Coast.<span class="credit">United States Department of Energy, <a href="https://commons.wikimedia.org/wiki/File:Strategic_Petroleum_Reserves,_United_States.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## Timeline
 

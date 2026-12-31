@@ -4,7 +4,8 @@ name: "エネルギー規制緩和：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["エネルギー法", "規制政策", "市場競争"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/KEPCO-Bldg-02.jpg/1280px-KEPCO-Bldg-02.jpg"
+imageCredit: "J o, <a href=\"https://commons.wikimedia.org/wiki/File:KEPCO-Bldg-02.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deregulation"
 lastUpdated: "2026-03-11"
@@ -77,6 +78,11 @@ lastUpdated: "2026-03-11"
 
 カリフォルニア危機はエネルギー規制緩和の決定的な警告的事例であり続けている：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Enron_Complex.jpg/1280px-Enron_Complex.jpg" alt="ヒューストンの旧エンロン本社。エンロンの市場操作がカリフォルニア電力危機を悪化させた。" loading="lazy" />
+<figcaption>ヒューストンの旧エンロン本社。エンロンの市場操作がカリフォルニア電力危機を悪化させた。<span class="credit">Alex, <a href="https://commons.wikimedia.org/wiki/File:Enron_Complex.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 - カリフォルニア州の再構築法（AB 1890、1996年）は卸売市場を規制緩和しつつ小売料金を凍結した
 - 卸売価格は2000年～2001年の間に約30ドル/MWhから300ドル/MWhを超える水準に急騰した
 - Enronおよびその他のトレーダーによる市場操作が「Fat Boy」「Death Star」「Get Shorty」を含む戦略を通じて価格急騰を悪化させた
@@ -89,6 +95,11 @@ lastUpdated: "2026-03-11"
 ### テキサス州冬嵐ウリ（2021年）
 
 2021年2月の冬嵐はテキサス州の規制緩和された電力市場の重大な脆弱性を露呈した。ERCOTは極端な寒波により天然ガス、風力、および原子力発電施設が同時に機能停止し、連鎖的な発電障害を経験した。卸売価格は数日間連続で9,000ドル/MWhの上限に達した。この危機は推定246人の死亡、約1,950億ドルの損害、およびBrazos Electric Power Cooperativeと小売事業者Griddyの破産をもたらした。テキサス州はその後、発電施設およびガス施設の耐候性を義務付けるSB 3（2021年）を制定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Travis_County_Court_House_in_snow_during_the_2021_Texas_power_crisis.jpg/1280px-Travis_County_Court_House_in_snow_during_the_2021_Texas_power_crisis.jpg" alt="2021年2月のテキサス電力危機の際、雪に覆われたオースティンのトラビス郡庁舎。" loading="lazy" />
+<figcaption>2021年2月のテキサス電力危機の際、雪に覆われたオースティンのトラビス郡庁舎。<span class="credit">Jno.skinner, <a href="https://commons.wikimedia.org/wiki/File:Travis_County_Court_House_in_snow_during_the_2021_Texas_power_crisis.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## ドイツ
 
@@ -105,6 +116,11 @@ lastUpdated: "2026-03-11"
 ### 市場構造
 
 ドイツの電力小売市場は約4,800万の顧客アカウントをめぐって競争する1,000社以上のアクティブなサプライヤーを擁している。スイッチング率――毎年電力供給者を変更する顧客の割合――は2010年の約6%から2022年の約14%に増加したが、「ビッグ4」（E.ON、RWE、EnBW、Vattenfall）は合算で小売市場シェアの約40%を保持している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Alpha_Ventus_Windmills.JPG/1280px-Alpha_Ventus_Windmills.JPG" alt="北海にあるドイツ初の洋上風力発電所アルファ・ヴェントゥスの風車。" loading="lazy" />
+<figcaption>北海にあるドイツ初の洋上風力発電所アルファ・ヴェントゥスの風車。<span class="credit">SteKrueBe, <a href="https://commons.wikimedia.org/wiki/File:Alpha_Ventus_Windmills.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 卸売市場は先物およびデリバティブについて欧州エネルギー取引所（EEX、ライプツィヒ拠点）、日前および当日電力取引についてEPEX Spot（パリ拠点）を通じて運営されている。ドイツの卸売価格はEUの単一日前カップリング（SDAC）メカニズムを通じて近隣市場とカップリングされている。
 
@@ -123,6 +139,11 @@ lastUpdated: "2026-03-11"
 ### 3つのエネルギー自由化パッケージ
 
 EUは3つの連続した立法パッケージを通じてエネルギー市場の自由化を推進してきた：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="ブリュッセルの欧州委員会本部ベルレモン・ビル。" loading="lazy" />
+<figcaption>ブリュッセルの欧州委員会本部ベルレモン・ビル。<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **第1パッケージ（1996/1998年）：** 指令96/92/EC（電力）および指令98/30/EC（ガス）は限定的な市場開放を導入し、加盟国に大規模産業需要家が電力・ガス供給者を選択できるよう義務付けた。
 

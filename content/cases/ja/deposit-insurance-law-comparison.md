@@ -4,7 +4,8 @@ name: "預金保険：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["銀行法", "金融規制", "消費者保護"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/20/FDIC_Headquarters.jpg"
+imageCredit: "Federa Deposit Insurance Corporation, <a href=\"https://commons.wikimedia.org/wiki/File:FDIC_Headquarters.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deposit_insurance"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ KDICは預金支払い以外にもいくつかの役割を果たしている：
 | 金融機関の検査 | 預金者保護法第21条 |
 | 公的資金の回収 | 公的資金回収特別法 |
 | モラルハザードの防止 | 預金者保護法第21条の2 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/KDIC_Building.JPG/1280px-KDIC_Building.JPG" alt="韓国預金保険公社（KDIC）本社" loading="lazy" />
+<figcaption>韓国預金保険公社（KDIC）本社<span class="credit">Kianpark, <a href="https://commons.wikimedia.org/wiki/File:KDIC_Building.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 整理の枠組み
 
@@ -118,6 +124,11 @@ Silicon Valley Bank（2023年3月10日）、Signature Bank（2023年3月12日）
 - SVBは約1,750億ドルの預金を有し、そのうち約94パーセントが無保険であった
 - FDIC、連邦準備制度、および財務省は12 U.S.C. § 1823(c)(4)(G)に基づく「システミックリスク例外」を発動し、無保険預金者を含むすべての預金者を保護した
 - この措置はFDIC保護限度額の引上げに関する議会の議論を促し、事業口座向けの200万ドルから無制限保護までの提案がなされた
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/3003_West_Tasman_Drive_entrance%2C_Santa_Clara%2C_California.jpg/1280px-3003_West_Tasman_Drive_entrance%2C_Santa_Clara%2C_California.jpg" alt="2023年3月の破綻で当局に預金全額保護を決断させたシリコンバレー銀行の旧本社（カリフォルニア州サンタクララ）" loading="lazy" />
+<figcaption>2023年3月の破綻で当局に預金全額保護を決断させたシリコンバレー銀行の旧本社（カリフォルニア州サンタクララ）<span class="credit">Minh Nguyen, <a href="https://commons.wikimedia.org/wiki/File:3003_West_Tasman_Drive_entrance,_Santa_Clara,_California.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## ドイツ
 
@@ -182,6 +193,11 @@ Silicon Valley Bank（2023年3月10日）、Signature Bank（2023年3月12日）
 - モラルハザード：レガシー資産の処理完了前のリスク共有
 - 財政移転：より健全でないと認識される銀行システムへの間接的補助
 - 主権：国内預金保証制度は国内の財政的選択を反映するもの
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/European_Central_Bank_-_new_building_under_construction_-_Frankfurt_-_Germany_-_08.jpg/1280px-European_Central_Bank_-_new_building_under_construction_-_Frankfurt_-_Germany_-_08.jpg" alt="フランクフルトの欧州中央銀行。欧州預金保険制度（EDIS）はECBが監督する銀行同盟の最後の柱となる" loading="lazy" />
+<figcaption>フランクフルトの欧州中央銀行。欧州預金保険制度（EDIS）はECBが監督する銀行同盟の最後の柱となる<span class="credit">Dontworry, <a href="https://commons.wikimedia.org/wiki/File:European_Central_Bank_-_new_building_under_construction_-_Frankfurt_-_Germany_-_08.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### CJEU判例法
 

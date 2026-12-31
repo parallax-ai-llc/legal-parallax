@@ -4,7 +4,8 @@ name: "肯定性行动：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["宪法", "平等法", "劳动法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Students_for_Fair_Admissions_Rally.jpg/1280px-Students_for_Fair_Admissions_Rally.jpg"
+imageCredit: "Whoisjohngalt, <a href=\"https://commons.wikimedia.org/wiki/File:Students_for_Fair_Admissions_Rally.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Affirmative_action"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 
 未达到配额的雇主须为每个未填补的岗位缴纳征收金（장애인고용부담금）。截至2024年，征收金约为每月每个未填补岗位120万韩元。韩国残疾人就业公团（한국장애인고용공단）管理该系统。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="首尔汝矣岛的韩国国会议事堂。" loading="lazy" />
+<figcaption>首尔汝矣岛的韩国国会议事堂。<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 性别平等措施
 
 《男女雇佣平等和工作·家庭平衡支援法》（남녀고용평등과 일·가정 양립 지원에 관한 법률）授权为促进就业中的性别平等采取临时优惠措施（잠정적 우대조치）。《促进职业中断女性经济活动法》（경력단절여성등의 경제활동 촉진법）为重新进入劳动力市场的女性提供支持计划。
@@ -64,6 +70,11 @@ lastUpdated: "2026-03-11"
 
 第十四修正案平等保护条款要求基于种族的政府分类满足严格审查：它们必须为服务紧迫的政府利益而精确裁制。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="华盛顿特区的美国联邦最高法院大楼。" loading="lazy" />
+<figcaption>华盛顿特区的美国联邦最高法院大楼。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Students for Fair Admissions v. Harvard, 600 U.S. 181 (2023)
 
 最高法院6比3的判决裁定哈佛学院和北卡罗来纳大学的种族意识招生项目违反了平等保护条款。首席大法官Roberts的多数意见裁定这些项目：（1）将种族用作负面因素，基于种族惩罚申请人；（2）作为种族平衡运作；（3）所使用的手段与所追求的教育多元化目标之间缺乏有意义的联系；（4）没有逻辑终点。该判决有效终止了美国高等教育中的种族意识招生，推翻了Grutter v. Bollinger, 539 U.S. 306 (2003)中确立的框架。
@@ -81,6 +92,11 @@ Lyndon B. Johnson总统的第11246号行政命令（1965年）要求联邦承包
 ### 法律框架
 
 《基本法》第3条第2款规定："男女享有平等权利。国家应促进男女平等权利的实际实现并采取措施消除现存的不利地位。"该条款于1994年修订增加了第二句，为基于性别的肯定性行动提供了明确的宪法基础。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="德国联邦议院所在地——柏林国会大厦。" loading="lazy" />
+<figcaption>德国联邦议院所在地——柏林国会大厦。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 公司治理中的性别配额
 
@@ -101,6 +117,11 @@ Lyndon B. Johnson总统的第11246号行政命令（1965年）要求联邦承包
 ### 欧盟法律框架
 
 TFEU第157条第4款规定："为确保男女在职业生活中的实际完全平等，平等待遇原则不阻止任何成员国维持或采取为使代表性不足的性别更容易从事职业活动或防止或补偿职业生涯中的不利而提供特定优势的措施。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="位于卢森堡的欧盟法院。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧盟法院积极行动判例法
 

@@ -4,7 +4,8 @@ name: "Intellectual Property Crimes: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Intellectual Property", "Copyright Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/CBP_Officers_Seize_Counterfeit_Goods_%2848536232982%29.jpg/1280px-CBP_Officers_Seize_Counterfeit_Goods_%2848536232982%29.jpg"
+imageCredit: "CBP Photography, <a href=\"https://commons.wikimedia.org/wiki/File:CBP_Officers_Seize_Counterfeit_Goods_(48536232982).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Intellectual_property"
 lastUpdated: "2026-03-11"
@@ -129,6 +130,11 @@ The Department of Justice (DOJ) prosecutes federal IP crimes through the Compute
 
 **United States v. Hanjuan Jin (2014):** A former Motorola software engineer was sentenced to four years in prison under the Economic Espionage Act for stealing trade secrets related to telecommunications technology with the intent to benefit the Chinese military and a Chinese state-controlled telecommunications company. The case highlighted the intersection of trade secret theft and national security concerns.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/MegaUpload_FBI-Banner.jpg/500px-MegaUpload_FBI-Banner.jpg" alt="FBI seizure notice on the Megaupload website" loading="lazy" />
+<figcaption>The FBI seizure banner displayed on Megaupload's domain after the 2012 indictment for criminal copyright infringement and racketeering.<span class="credit">FBI Anti-Piracy, <a href="https://commons.wikimedia.org/wiki/File:MegaUpload_FBI-Banner.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -182,6 +188,11 @@ Criminal investigations are conducted by state prosecutors (Staatsanwaltschaft) 
 ### EU Legal Framework
 
 The European Union's approach to intellectual property enforcement is primarily civil rather than criminal, reflecting both the principle of subsidiarity and the political difficulty of harmonizing criminal law across Member States.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/EUIPO%2C_Alicante_01.jpg/1280px-EUIPO%2C_Alicante_01.jpg" alt="EUIPO headquarters in Alicante" loading="lazy" />
+<figcaption>Headquarters of the European Union Intellectual Property Office in Alicante, home of the European Observatory on Infringements of IP Rights.<span class="credit">Varondán, <a href="https://commons.wikimedia.org/wiki/File:EUIPO,_Alicante_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Directive 2004/48/EC (IPRED -- IP Rights Enforcement Directive):**
 

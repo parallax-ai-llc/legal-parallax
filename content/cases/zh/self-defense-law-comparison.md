@@ -4,7 +4,8 @@ name: "正当防卫：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "宪法", "武力使用"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Rock-of-Gibraltar-2011.jpg/1280px-Rock-of-Gibraltar-2011.jpg"
+imageCredit: "Acediscovery, <a href=\"https://commons.wikimedia.org/wiki/File:Rock-of-Gibraltar-2011.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Self-defense"
 lastUpdated: "2026-03-11"
@@ -36,6 +37,11 @@ lastUpdated: "2026-03-11"
 韩国的正当防卫由《刑法》（형법）第21条规定，位于第一编（总则）。该条款确立了三项不同的规则：
 
 **第21条第1款——正当防卫（정당방위）：**为防卫自己或他人的法律利益免受紧迫且不正的侵害而实施的行为，如具有相当理由，不予处罚。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院。韩国法院历来严格解释《刑法》第21条正当防卫的要件。" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院。韩国法院历来严格解释《刑法》第21条正当防卫的要件。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **第21条第2款——过当防卫（과잉방위）：**防卫行为超过正常限度的，根据情节可减轻或免除处罚。
 
@@ -87,6 +93,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 美国的正当防卫在联邦、州和地方法律的复杂多层体系中运作。基础性普通法原则已演变为两种主要的理论框架：传统的退避义务路径和现代的"不退让法"扩展。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/IRT_Broadway-Seventh_14th_Street_Northbound_Platform.jpg/1280px-IRT_Broadway-Seventh_14th_Street_Northbound_Platform.jpg" alt="曼哈顿14街地铁站,靠近1984年伯恩哈德·戈茨枪击案(People v. Goetz)现场。" loading="lazy" />
+<figcaption>曼哈顿14街地铁站,靠近1984年伯恩哈德·戈茨枪击案(People v. Goetz)现场。<span class="credit">GeneralPunger, <a href="https://commons.wikimedia.org/wiki/File:IRT_Broadway-Seventh_14th_Street_Northbound_Platform.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **《模范刑法典》Section 3.04——自我保护中武力的使用：**当行为人确信武力对于保护自己免受他人在当前情况下使用的非法武力是立即必要时，对他人使用或威胁使用武力是正当的。
 
@@ -141,6 +152,11 @@ lastUpdated: "2026-03-11"
 **第32条——正当防卫（Notwehr）：**
 (1) 实施正当防卫所要求之行为者，不具违法性。
 (2) 正当防卫系指为制止对自己或他人的现时不法侵害而采取的任何必要的防卫行为。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国联邦最高法院(BGH)。该院通过判例发展了《刑法典》第32条正当防卫的界限。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院(BGH)。该院通过判例发展了《刑法典》第32条正当防卫的界限。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第33条——过当防卫（Überschreitung der Notwehr）：**
 因惊慌、恐惧或惊吓（Verwirrung, Furcht oder Schrecken）而超越正当防卫限度者，不受处罚。
@@ -206,6 +222,11 @@ lastUpdated: "2026-03-11"
 《欧洲人权公约》主要通过第2条（生命权）处理正当防卫问题，该条确立了所比较司法管辖区中最严格的标准：
 
 **第2条第1款：**每个人的生命权应受法律保护。除执行依法被定罪的犯罪的法院判决外，不得故意剥夺任何人的生命。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。涉及1988年直布罗陀枪击事件的McCann v. UK案(1995年)界定了第2条下“绝对必要”的武力。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。涉及1988年直布罗陀枪击事件的McCann v. UK案(1995年)界定了第2条下“绝对必要”的武力。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第2条第2款：**以下情况下，使用绝对必要之武力造成的生命剥夺不视为违反本条：
 - (a) 保护任何人免受非法暴力的侵害；

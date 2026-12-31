@@ -4,7 +4,8 @@ name: "ユスティニアヌス法典：歴史的法的比較"
 date: "2026-03-16"
 nationality: "歴史的"
 occupation: ["法制史", "比較法", "ローマ法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Mosaic_of_Justinian_I_-_San_Vitale_-_Ravenna_2016.jpg/1280px-Mosaic_of_Justinian_I_-_San_Vitale_-_Ravenna_2016.jpg"
+imageCredit: "José Luiz Bernardes Ribeiro, <a href=\"https://commons.wikimedia.org/wiki/File:Mosaic_of_Justinian_I_-_San_Vitale_-_Ravenna_2016.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corpus_Juris_Civilis"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ Corpus Juris Civilisは、ユスティニアヌス1世帝（在位527-565年）�
 
 メソポタミアの法典群――ウル・ナンム法典、リピト・イシュタル法典、エシュヌンナ法典、ハンムラビ法典――は王の産物であり、個々の君主がその正義と敬虔の表現として発布したものである。それらは既存の法学者の意見の編纂（学説彙纂がそうであったように）ではなく、むしろ近代的な意味での拘束力ある法典というよりも法の理想化された陳述として機能したかもしれない王の宣言であった。ジャン・ボッテロ（「ハンムラビ『法典』」『メソポタミア：文字、推論、そして神々』1992年）によって提起され、レイモンド・ウェストブルック（「契約法典とは何か？」『聖書および楔形文字法の理論と方法』1994年）によって精緻化された、これらのテキストが何らかの意味のある意味で「法典」であったかどうかをめぐる学術的論争は続いている。Corpus Juris Civilisは本質的に異なるものであった：それは既存の法的素材――数世紀にわたる勅法（法典）、数世代の職業法学者の蓄積された知恵（学説彙纂）、および教育的総合（法学提要）――を、帝権の下に統一しつつ、その実質を豊かな法学的伝統から汲み取る、意図的かつ体系的な編纂であった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Code_of_Hammurabi_%28Louvre_Sb_8%29-31434550325.jpg/1280px-Code_of_Hammurabi_%28Louvre_Sb_8%29-31434550325.jpg" alt="ルーヴル美術館のハンムラビ法典碑" loading="lazy" />
+<figcaption>ルーヴル美術館のハンムラビ法典碑。王の特権としての法典編纂の初期の例。<span class="credit">Fred Romero, <a href="https://commons.wikimedia.org/wiki/File:Code_of_Hammurabi_(Louvre_Sb_8)-31434550325.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 法学研究：書記と法学者
 
 メソポタミアの法文化は法律テキストを筆写、研究し、おそらく適用した訓練を受けた書記（tupsharru）の階層を生み出したが、ローマ法を特徴づけるような自律的な法学的伝統を発展させることはなかった。バビロニアの書記学校（edubba）は、数千点の現存する実習契約書および裁判記録に証明されるように、法的書式において学生を訓練したが、学説彙纂が保存したローマの法学文献――鑑定意見（responsa）、注釈、および体系的な論文――に相当するメソポタミアのものは存在しない。この相違は根本的な構造的区別を反映している：メソポタミア法は王の任命する裁判官（dayyanum）により適用される王の法であったのに対し、ローマ法は法務官、法学者、および（後には）皇帝の相互作用を通じて発展し、ユスティニアヌスの法典化が調和を図ろうとした多層的な体系を形成したのである。
@@ -48,6 +54,11 @@ Corpus Juris Civilisは、ユスティニアヌス1世帝（在位527-565年）�
 ### 学説彙纂（パンデクテン）
 
 学説彙纂はCorpus Juris Civilisの知的核心である。それはクィントゥス・ムキウス・スカエウォラ（紀元前82年没）からヘルモゲニアヌス（295年頃活動）に至る約4世紀にまたがる39名の法学者の断片を保存しているが、素材の圧倒的大部分は426年の引用法により拘束力ある権威を与えられた5名の法学者に由来する：パピニアヌス（212年没）、パウルス（200年頃活動）、ウルピアヌス（228年没）、モデスティヌス（250年頃活動）、およびガイウス（160年頃活動）。ウルピアヌスだけで学説彙纂の内容の約3分の1を占める。委員会は矛盾や時代錯誤を除去するために原文を改変する権限を与えられており（いわゆる「補間」）、この慣行は16世紀の人文主義法学者からパンデクテン学派の体系的な補間探索を経て、トニー・オノレ（『トリボニアヌス』1978年）やデイヴィッド・ジョンストン（『文脈のなかのローマ法』1999年）のような現代の学者のより慎重なアプローチに至るまで、膨大な学術文献を生み出してきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Florence%2C_Biblioteca_Medicea_Laurenziana_Ms_Littera_Florentina_%28Codex_Florentinus%29_fol._27r_Digest_quoting_Gaius_institutes_liber_I_on_free_men_and_slaves.jpg/1280px-Florence%2C_Biblioteca_Medicea_Laurenziana_Ms_Littera_Florentina_%28Codex_Florentinus%29_fol._27r_Digest_quoting_Gaius_institutes_liber_I_on_free_men_and_slaves.jpg" alt="『学説彙纂』のフィレンツェ写本（Littera Florentina）の一葉" loading="lazy" />
+<figcaption>フィレンツェのラウレンツィアーナ図書館に所蔵される6世紀の『学説彙纂』写本Littera Florentina（Codex Florentinus）の一葉。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Florence,_Biblioteca_Medicea_Laurenziana_Ms_Littera_Florentina_(Codex_Florentinus)_fol._27r_Digest_quoting_Gaius_institutes_liber_I_on_free_men_and_slaves.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 法学提要
 
@@ -70,6 +81,11 @@ Corpus Juris Civilisは、ユスティニアヌス1世帝（在位527-565年）�
 ### 法学教育：ボローニャと科挙
 
 中世欧州におけるCorpus Juris Civilisの継受は、ユスティニアヌスのテキストの研究を中心とする職業的法学教育を創出した。ボローニャの注釈学派（イルネリウス、アクルシウス）および注解学派（バルトルス、バルドゥス）は、テキスト解釈、相互参照、および体系的分析の洗練された方法を発展させ、欧州全域の学識法学者の共通法であるius communeを生み出した。東アジアでは、法知識は科挙制度の一部として試験されたが、自律的な学問分野を構成するのではなく、より広い儒教のカリキュラムの中に埋め込まれていた。明朝および清朝は専門の法律官僚（刑名知吏）を維持したが、東アジアにおける法的専門知識の威信は欧州の法学者の地位に及ぶことはなかった。この相違は、法（法）を道徳的統治（徳/礼）に劣るものとする儒教的懐疑に部分的に遡ることができる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Archiginnasio_di_Bologna.jpg/1280px-Archiginnasio_di_Bologna.jpg" alt="ボローニャのアルキジンナジオ" loading="lazy" />
+<figcaption>ボローニャのアルキジンナジオ。ローマ法大全の研究を復興させたボローニャ大学のために16世紀に建てられた。<span class="credit">Anita.malina, <a href="https://commons.wikimedia.org/wiki/File:Archiginnasio_di_Bologna.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 体系的野心の比較
 
@@ -99,9 +115,19 @@ Corpus Juris Civilisに構造的に匹敵する形式でのイスラーム民法
 
 11世紀後半にピサまたはアマルフィで学説彙纂の完全な写本が「再発見」されたこと（いわゆるLittera Florentina、現在はフィレンツェ、メディチ・ラウレンツィアーナ図書館、番号なし写本として所蔵）、およびイルネリウス（1088年頃-1130年頃活動）の下でのボローニャにおける体系的教育の開始は、欧州の法文化を変革した。注釈学派（イルネリウス、「4人の博士」――ブルガルス、マルティヌス、フーゴ、ヤコブス――そしてアクルシウスの『標準注釈』（約1230年）に集大成）および注解学派または後期注釈学派（サソフェラートのバルトルス、1357年没；ウバルディスのバルドゥス、1400年没）は、ユスティニアヌスのテキストに基づく汎欧州的法学を創出した。このius commune――学識法学者の共通法――は、大陸欧州の大部分にわたって地方の慣習法を補完し、徐々に置き換えていった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Luigi_Serra_-_Irnerio_che_glossa_le_antiche_leggi.jpg/1280px-Luigi_Serra_-_Irnerio_che_glossa_le_antiche_leggi.jpg" alt="ルイジ・セッラ画、古代の法に注釈を施すイルネリウス" loading="lazy" />
+<figcaption>ルイジ・セッラ《古代の法に注釈を施すイルネリウス》（1886年）。ボローニャでのイルネリウスの講義が中世のローマ法継受の出発点となった。<span class="credit">Luigi Serra, <a href="https://commons.wikimedia.org/wiki/File:Luigi_Serra_-_Irnerio_che_glossa_le_antiche_leggi.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 継受の過程
 
 ローマ法の継受は地域によって異なる形で進行した。神聖ローマ帝国では、正式な継受は伝統的に帝室裁判所（Reichskammergericht）の設立（1495年）に遡るとされ、同裁判所は構成員の半数がローマ法の訓練を受けていることを要求し、地方慣習が適用されない場合には「共通法」（ius commune）に従って事件を判決することとした。フランスでは、過程はより漸進的であった：成文法地域（pays de droit écrit、南部地域）は古代以来ローマ法の伝統を維持していたのに対し、慣習法地域（pays de droit coutumier、北部地域）はより慣習法に依拠したが、ブールジュのジャック・キュジャス（1522-1590年）やフーゴ・ドネルス（1527-1591年）が発展させた人文主義法学は最終的な法典化に深い影響を与えた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Corpus_Iuris_Civilis_%281663%29.jpg/1280px-Corpus_Iuris_Civilis_%281663%29.jpg" alt="1663年刊『ローマ法大全』の扉" loading="lazy" />
+<figcaption>1663年刊の『ローマ法大全』。注釈付きの印刷本が近世ヨーロッパ全域にローマ法を広めた。<span class="credit">Yale Law Library, <a href="https://commons.wikimedia.org/wiki/File:Corpus_Iuris_Civilis_(1663).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 教会法とローマ法
 
@@ -120,6 +146,11 @@ Corpus Juris Civilisに構造的に匹敵する形式でのイスラーム民法
 ### ブラックストンと法学提要
 
 ウィリアム・ブラックストンの『イングランド法釈義』（1765-1769年）は、コモン・ロー史上最も影響力のある論文であるが、ユスティニアヌスの法学提要の構成体系に従っている：人の法、物の法（不動産および動産を含む）、私的不法行為（不法行為法）、および公的不法行為（刑法）。数世紀にわたる欧州法学を媒介としたユスティニアヌスに対するこの構造的負い目は、ローマ法からの独立を誇ったコモン・ローでさえ、Corpus Juris Civilisの引力から完全に逃れることができなかったことを示している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/bf/William_Blackstone_by_Thomas_Hamilton_Crawford_after_Joshua_Reynolds.jpg" alt="ジョシュア・レノルズの原画に基づくウィリアム・ブラックストン卿の肖像版画" loading="lazy" />
+<figcaption>ウィリアム・ブラックストン卿。『イングランド法釈義』（1765〜1769年）はユスティニアヌス『法学提要』の構成に倣った。<span class="credit">Thomas Hamilton Crawford, after Joshua Reynolds, <a href="https://commons.wikimedia.org/wiki/File:William_Blackstone_by_Thomas_Hamilton_Crawford_after_Joshua_Reynolds.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 歴史的意義と現代の遺産
 

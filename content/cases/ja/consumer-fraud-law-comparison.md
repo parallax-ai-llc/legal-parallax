@@ -4,7 +4,8 @@ name: "消費者詐欺：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["消費者保護", "刑法", "商法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Federal_Trade_Commission_Building_3.jpg/1280px-Federal_Trade_Commission_Building_3.jpg"
+imageCredit: "Kurt Kaiser, <a href=\"https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_3.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Consumer_fraud"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 ### ボイスフィッシング（보이스피싱）と通信詐欺
 
 韓国はボイスフィッシングおよび通信詐欺の深刻な蔓延を経験しており、2023年の報告被害額は7,000億ウォン（約5億2,500万ドル）を超えている。政府は以下のように対応してきた：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Voice_Phishing_Caution_Sticker_20200215_141527.jpg/1280px-Voice_Phishing_Caution_Sticker_20200215_141527.jpg" alt="ボイスフィッシングへの注意を呼びかけるソウル警察のステッカー" loading="lazy" />
+<figcaption>ボイスフィッシングへの注意を呼びかけるソウル警察のステッカー。2023年の韓国におけるボイスフィッシング被害の届出額は7,000億ウォンを超えた。<span class="credit">H. Y. Shin 000, <a href="https://commons.wikimedia.org/wiki/File:Voice_Phishing_Caution_Sticker_20200215_141527.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 **電気通信金融詐欺被害防止及び被害金環付に関する特別法（전기통신금융사기 피해 방지 및 피해금 환급에 관한 특별법）：** 以下を規定する：
 - 詐欺通報に基づく迅速な口座凍結
@@ -126,6 +132,11 @@ FTCは以下に対する取り組みを強化している：
 
 ドイツの消費者詐欺執行モデルは米国のモデルと根本的に異なる：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Kirchenallee_-_Verbraucherzentrale_Hamburg.jpg" alt="ハンブルク消費者センター（Verbraucherzentrale）の事務所" loading="lazy" />
+<figcaption>ドイツの消費者詐欺規制は、公的機関よりも競業者や、消費者センターとその連合体である消費者団体連盟（vzbv）などの適格消費者団体に依拠している。<span class="credit">Oxfordian Kissuth, <a href="https://commons.wikimedia.org/wiki/File:Kirchenallee_-_Verbraucherzentrale_Hamburg.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **競争者による執行：** UWG第8条に基づき、競争者は不公正な商慣行に対する差止訴訟の原告適格を有する。この「私的検事」モデルは、市場参加者が互いの慣行を監視することを意味する。
 
 **消費者団体による訴訟：** 適格消費者団体（qualifizierte Einrichtungen）、最も著名なのはドイツ消費者団体連合会（Verbraucherzentrale Bundesverband, vzbv）は、UWG第8条第3項第3号および差止訴訟法（Unterlassungsklagengesetz, UKlaG）に基づき差止訴訟の原告適格を有する。
@@ -191,6 +202,11 @@ CPC規則(EU) 2017/2394は、越境執行のための各国消費者保護当局
 ### デジタル消費者詐欺
 
 すべての法域がデジタル消費者詐欺への対応を急速に進めているが、EUがDSAのプラットフォーム義務、UCPDのデジタル慣行への拡張、および消費者権利指令のデジタルコンテンツ契約への適用を通じて最も包括的な規制アプローチを取っている。米国は特定の悪質業者に対するFTCの執行措置により重く依拠している。韓国は専門法令を通じた通信詐欺への対策に注力してきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/SMS_Phishing_Attack_Example.jpg/1280px-SMS_Phishing_Attack_Example.jpg" alt="フィッシングSMSが表示されたスマートフォン" loading="lazy" />
+<figcaption>スマートフォンに届いたスミッシングのメッセージ。4つの法体系はいずれも、こうしたデジタル上の欺罔に対応して消費者詐欺規制を整備しつつある。<span class="credit">Johnathan.g.freeman, <a href="https://commons.wikimedia.org/wiki/File:SMS_Phishing_Attack_Example.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 年表
 

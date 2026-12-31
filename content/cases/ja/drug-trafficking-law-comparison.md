@@ -4,7 +4,8 @@ name: "薬物密売：法域横断的比較"
 date: "2024-12-01"
 nationality: "グローバル"
 occupation: ["法的分析", "刑法", "薬物政策"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Coast_Guard_offloads_%2444.2_million_of_cocaine_interdicted_in_the_Caribbean_Sea_151026-G-KA744-001.jpg/1280px-Coast_Guard_offloads_%2444.2_million_of_cocaine_interdicted_in_the_Caribbean_Sea_151026-G-KA744-001.jpg"
+imageCredit: "Ricardo Castrodad, <a href=\"https://commons.wikimedia.org/wiki/File:Coast_Guard_offloads_$44.2_million_of_cocaine_interdicted_in_the_Caribbean_Sea_151026-G-KA744-001.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Illegal_drug_trade"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 | 韓国国民による海外での薬物使用 | 第59条 | 5年以下の懲役 |
 | 向精神性物質の所持 | 第60条 | 5年以下の懲役 |
 | 大麻の所持 | 第61条 | 5年以下の懲役 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD_%EC%84%B8%EA%B4%80%EA%B2%80%EC%83%89%EB%8C%80_01.jpg/1280px-%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD_%EC%84%B8%EA%B4%80%EA%B2%80%EC%83%89%EB%8C%80_01.jpg" alt="仁川国際空港の税関検査場" loading="lazy" />
+<figcaption>仁川国際空港の税関検査場<span class="credit">revi, <a href="https://commons.wikimedia.org/wiki/File:%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD_%EC%84%B8%EA%B4%80%EA%B2%80%EC%83%89%EB%8C%80_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/kr/deed.en">CC BY 2.0 kr</a></span></figcaption>
+</figure>
 
 ### 主要原則
 
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-11"
 
 **Alleyne v. United States, 570 U.S. 99 (2013)：** 最高裁判所は、法定最低刑を引き上げるいかなる事実も陪審に提出され、合理的疑いを超えて証明されなければならないと判示し、修正第6条の保護を薬物事件の法定最低刑に適用した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="United States v. Booker（2005年）で連邦量刑ガイドラインを勧告的なものとした合衆国最高裁判所" loading="lazy" />
+<figcaption>United States v. Booker（2005年）で連邦量刑ガイドラインを勧告的なものとした合衆国最高裁判所<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -118,6 +129,11 @@ lastUpdated: "2026-03-11"
 
 ドイツの裁判所は、BtMG第29条に基づく基本的密売で有罪判決を受けた初犯者に対し、特に量が中程度で被告人が治療を受ける意思を示している場合、日常的に執行猶予付き判決（Bewaehrung）を言い渡す。しかし、加重犯罪および組織的密売については、3年から8年の刑が典型的であり、15年の法定最高刑は最も重大な事件に限定される。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Bundeskriminalamt_-_panoramio.jpg/1280px-Bundeskriminalamt_-_panoramio.jpg" alt="ドイツの組織的麻薬密売対策を主導する連邦刑事庁（BKA）" loading="lazy" />
+<figcaption>ドイツの組織的麻薬密売対策を主導する連邦刑事庁（BKA）<span class="credit">Uli Herrmann, <a href="https://commons.wikimedia.org/wiki/File:Bundeskriminalamt_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 欧州の枠組み
 
 ### EU薬物戦略2021-2025
@@ -131,6 +147,11 @@ lastUpdated: "2026-03-11"
 ### EU薬物密売の最低基準
 
 理事会枠組み決定2004/757/JHAは、EU加盟国全体にわたる薬物密売犯罪の定義と刑罰に関する最低規則を設定した。同決定は、許可なく行われた場合に処罰されるべき行為として、薬物の生産、製造、抽出、調製、提供、流通、販売、配達、仲介、発送、通過、輸送、輸入、輸出を義務付けている。基本犯罪については1年から3年、組織犯罪や大量の薬物を伴う加重犯罪については5年から10年の最低限の法定最高刑が設定された。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg" alt="EU域内の国境を越えた麻薬密売捜査を調整するハーグのユーロポール本部" loading="lazy" />
+<figcaption>EU域内の国境を越えた麻薬密売捜査を調整するハーグのユーロポール本部<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_931.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### EU域内の各国間の差異
 
@@ -149,6 +170,11 @@ lastUpdated: "2026-03-11"
 ### 欧州人権裁判所
 
 ECtHRは主に欧州人権条約の第3条（拷問の禁止）および第6条（公正な裁判を受ける権利）を通じて薬物密売を扱ってきた。Jalloh v. Germany (2006)などの事件において、裁判所は薬物ディーラーの容疑者に催吐剤を強制して飲み込んだ薬物を回収することは第3条に基づく非人道的かつ品位を傷つける取扱いに該当すると判示し、密売事件においても取締方法に限界を設けた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

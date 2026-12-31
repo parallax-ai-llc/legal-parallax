@@ -4,7 +4,8 @@ name: "戦争法：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["国際法", "軍事法", "人道法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/1864_Geneva_Convention.jpg/1280px-1864_Geneva_Convention.jpg"
+imageCredit: "ICRC, <a href=\"https://commons.wikimedia.org/wiki/File:1864_Geneva_Convention.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Law_of_war"
 lastUpdated: "2026-03-11"
@@ -36,6 +37,11 @@ lastUpdated: "2026-03-11"
 
 1953年7月27日に署名された朝鮮戦争停戦協定は、国連軍（大韓民国および同盟国を代表）と朝鮮人民軍および中国人民志願軍との間の活発な敵対行為を停止させた。停戦協定は平和条約ではなく、南北両国は技術的には武力紛争状態にある。この法的地位はIHLの適用に影響を及ぼす：ジュネーブ条約および追加議定書は理論的に南北関係に引き続き適用され、非武装地帯（비무장지대、DMZ）は停戦条件に規律される。1991年の南北基本合意書および2018年の板門店宣言を含むその後の合意は平和体制の構築を模索してきたが、正式な平和条約の法的性格を欠いている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b3/General_Clark_signs_the_Korean_Armistice_Agreement.jpg" alt="1953年7月27日、朝鮮戦争休戦協定に署名するマーク・W・クラーク国連軍司令官" loading="lazy" />
+<figcaption>1953年7月27日、朝鮮戦争休戦協定に署名するマーク・W・クラーク国連軍司令官。<span class="credit">U.S. Navy, <a href="https://commons.wikimedia.org/wiki/File:General_Clark_signs_the_Korean_Armistice_Agreement.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### ベトナム戦争における責任
 
 韓国は1964年から1973年の間に約32万人の兵力をベトナムに派遣した。韓国軍による民間人虐殺の疑惑、特にフォンニ・フォンニャット（1968年）およびハミ（1968年）の事件は、韓国の裁判所においてベトナム市民の損害賠償請求の対象となってきた。2023年2月、ソウル中央地方裁判所はベトナム民間人原告に3,000万ウォンの賠償を認め、ベトナム戦争における行為に対する韓国政府への初の戦争犯罪損害賠償請求の成功事例となった。
@@ -66,6 +72,11 @@ lastUpdated: "2026-03-11"
 
 Hamdan v. Rumsfeld, 548 U.S. 557 (2006)において、最高裁判所は、グアンタナモ湾の被拘禁者を裁くためにブッシュ政権が設置した軍事委員会が、UCMJまたはジュネーブ条約に基づき適切に構成されていないと判示した。重要なことに、裁判所は、「国際的性格を有しない」武力紛争における最低限の人道的保護を定めるジュネーブ条約共通第3条がアルカイダとの紛争に適用されると判示し、テロとの戦争がジュネーブの枠組みの完全に外にあるという政府の主張を否認した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg/1280px-Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg" alt="Hamdan事件で争われた軍事委員会の対象となった被収容者がいたグアンタナモのキャンプ・デルタ" loading="lazy" />
+<figcaption>Hamdan事件で争われた軍事委員会の対象となった被収容者がいたグアンタナモのキャンプ・デルタ。<span class="credit">Kathleen T. Rhem, <a href="https://commons.wikimedia.org/wiki/File:Camp_Delta,_Guantanamo_Bay,_Cuba.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 主要事案と責任追及
 
 | 事案 | 対応 |
@@ -89,6 +100,11 @@ Hamdan v. Rumsfeld, 548 U.S. 557 (2006)において、最高裁判所は、グ�
 
 2009年9月4日、ISAF作戦中にドイツ軍のゲオルク・クライン大佐が命じたアフガニスタン・クンドゥズ近郊の空爆は、タリバン勢力に奪取された2台の燃料タンクローリーを標的とした。空爆により民間人を含む約142人が死亡した。この事案は広範な法的手続きを生じさせた。連邦検事総長（Generalbundesanwalt）はクラインの訴追を見送り、同人がIHLの枠組み内で行動したと認定した。議会調査委員会が意思決定過程を検討し、ドイツの裁判所に民事請求が提起された。連邦通常裁判所（BGH）は2016年（III ZR 140/15）において、国家賠償責任（Amtshaftung）の枠組みが適用されると判示したが、事実関係においてIHL上の義務違反は認められなかった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Wrecks_of_the_fuel_tankers_in_the_Kunduz_River_1.jpg/1280px-Wrecks_of_the_fuel_tankers_in_the_Kunduz_River_1.jpg" alt="2009年9月、ドイツ軍大佐の命令による空爆後にクンドゥズ川に残された燃料タンク車の残骸" loading="lazy" />
+<figcaption>2009年9月、ドイツ軍大佐の命令による空爆後にクンドゥズ川に残された燃料タンク車の残骸。<span class="credit">BRFBlake, <a href="https://commons.wikimedia.org/wiki/File:Wrecks_of_the_fuel_tankers_in_the_Kunduz_River_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### ドイツ軍事マニュアル
 
 武力紛争における国際人道法――ハンドブック（Humanitäres Völkerrecht in bewaffneten Konflikten、ZDv 15/2、後にA-2141/1に改称）は、ドイツのIHL軍事マニュアルとして機能している。武力紛争に展開する連邦軍の人員に対する拘束力のある交戦規則およびIHLガイダンスを提供している。
@@ -110,6 +126,11 @@ Hamdan v. Rumsfeld, 548 U.S. 557 (2006)において、最高裁判所は、グ�
 
 ECtHRは、武力紛争時における国際人道法と欧州人権条約の関係について重要な判例法を発展させてきた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれるストラスブールの人権宮" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれるストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Bankovic and Others v. Belgium and Others (Application No. 52207/99, Grand Chamber Decision of December 12, 2001)：** 大法廷は、ベオグラードのセルビア国営放送局（Radio Televizija Srbije）ビルに対するNATO爆撃から生じた申立てを不受理と宣言し、ECHRは、国家が当該地域に対する実効的支配を行使しない限り、軍事作戦に域外適用されないと判示した。この決定は域外管轄権に対する制限的アプローチを確立した。
 
 **Al-Skeini and Others v. United Kingdom (Application No. 55721/07, Grand Chamber Judgment of July 7, 2011)：** 大法廷はECHRの域外適用を拡大し、英国がイラク南部の軍事占領中に第2条（生命に対する権利）の義務に拘束されると判示した。同判決は、ECHR第1条に基づく国家の管轄権が、個人に対する物理的な権力と支配の行使（人的管轄モデル）から、または領域に対する実効的支配から生じ得ることを確立した。
@@ -126,11 +147,21 @@ EUはIHL遵守を支持するガイドラインおよび共通立場を採択し
 
 赤十字国際委員会は2005年に慣習国際人道法に関する画期的研究を公表し、国際的および非国際的武力紛争に適用される161の慣習IHL規則を特定した。同研究は国内および国際裁判所の訴訟手続きにおいて影響力を持ってきたが、米国を含む一部の国は特定の認定に異議を唱えている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Red_Cross_headquarters.JPG/1280px-Red_Cross_headquarters.JPG" alt="ジュネーヴの赤十字国際委員会(ICRC)本部" loading="lazy" />
+<figcaption>ジュネーヴの赤十字国際委員会(ICRC)本部。<span class="credit">Ypsilon from Finland, <a href="https://commons.wikimedia.org/wiki/File:Red_Cross_headquarters.JPG">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ## 比較分析
 
 ### 条約批准
 
 条約批准において重要な相違が存在する。ドイツと韓国は両追加議定書を批准しているが、米国は批准しておらず、代わりに追加議定書IおよびIIの多くの規定がすべての国を拘束する慣習国際法を反映しているという立場に依拠している。米国の追加議定書I未批准は、主にゲリラ戦闘員および民族解放運動の取扱いに関する意見の相違に関連している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Original_Geneva_Conventions.jpg/1280px-Original_Geneva_Conventions.jpg" alt="展示されているジュネーヴ諸条約の原本" loading="lazy" />
+<figcaption>展示されているジュネーヴ諸条約の原本。<span class="credit">Kevin Quinn, Ohio, US, <a href="https://commons.wikimedia.org/wiki/File:Original_Geneva_Conventions.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 訴追枠組み
 

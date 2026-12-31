@@ -4,7 +4,8 @@ name: "지구공학 거버넌스: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["환경법", "국제법", "기후정책"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Pinatubo91eruption_plume.jpg/1280px-Pinatubo91eruption_plume.jpg"
+imageCredit: "Dave Harlow, USGS, <a href=\"https://commons.wikimedia.org/wiki/File:Pinatubo91eruption_plume.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Climate_engineering"
 lastUpdated: "2026-03-11"
@@ -91,6 +92,11 @@ lastUpdated: "2026-03-11"
 
 TAB는 지구공학 거버넌스에 관한 두 편의 영향력 있는 보고서를 작성하였다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bundestag_Plenarsaal_24.06.2023_1.jpg/1280px-Bundestag_Plenarsaal_24.06.2023_1.jpg" alt="지구공학에 관한 보고서를 낸 기술영향평가처(TAB)를 둔 독일 연방의회의 본회의장." loading="lazy" />
+<figcaption>지구공학에 관한 보고서를 낸 기술영향평가처(TAB)를 둔 독일 연방의회의 본회의장.<span class="credit">Chaddy, <a href="https://commons.wikimedia.org/wiki/File:Bundestag_Plenarsaal_24.06.2023_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **TAB 보고서 제152호 (2012) -- "지구공학":** 이 포괄적 평가는 CDR 및 SRM 기술의 기술적 실현 가능성, 위험, 거버넌스 과제를 검토하였다. 보고서는 SRM 기법이 월경적 효과와 일방적 배치 가능성으로 인해 근본적인 거버넌스 과제를 제기한다고 결론짓고, 예방원칙에 기반한 국제 거버넌스 체계를 권고하였다.
 
 **TAB 보고서 (2022) -- "기후공학 재검토":** 2012년 이후 지구공학 기술 및 거버넌스의 발전을 검토한 갱신된 평가로, 배출 감축 진전 부족에 따른 CDR 배치의 증가하는 긴급성을 주목하면서도, SRM 거버넌스 공백에 대한 우려를 재확인하였다.
@@ -117,6 +123,11 @@ TAB는 지구공학 거버넌스에 관한 두 편의 영향력 있는 보고서
 
 런던 의정서(폐기물 해양투기 방지에 관한 협약 1996년 의정서) 2013년 개정은 해양 지구공학을 구체적으로 다루는 제6조의2를 추가하였다. 이 개정은 해양 기반 기후 개입에 대한 규제 체계를 수립하여, 평가 체계와 허가 제도를 요구한다. 당초 해양 비옥화에 초점을 맞추었으나, 2023년에 다른 해양 지구공학 기법으로 확대되었다. 이 개정은 비준 부족으로 아직 발효되지 않았다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/NASA_satellite_view_of_Southern_Ocean_phytoplankton_bloom.jpg/1280px-NASA_satellite_view_of_Southern_Ocean_phytoplankton_bloom.jpg" alt="남극해의 식물플랑크톤 대증식. 해양 철분 시비는 이런 증식을 일으키려는 기법으로, 2013년 런던의정서 개정으로 규제된다." loading="lazy" />
+<figcaption>남극해의 식물플랑크톤 대증식. 해양 철분 시비는 이런 증식을 일으키려는 기법으로, 2013년 런던의정서 개정으로 규제된다.<span class="credit">NASA, <a href="https://commons.wikimedia.org/wiki/File:NASA_satellite_view_of_Southern_Ocean_phytoplankton_bloom.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### UNFCCC 및 파리협정
 
 UNFCCC(1992)와 파리협정(2015) 어디에서도 지구공학을 명시적으로 다루지 않는다. 그러나 여러 조항이 관련된다:
@@ -137,6 +148,11 @@ UNFCCC(1992)와 파리협정(2015) 어디에서도 지구공학을 명시적으�
 
 **KlimaSeniorinnen v. Switzerland (사건번호 53600/20, 대재판부 2024년 4월 9일 판결):** 대재판부는 유럽인권협약 제8조 위반을 인정하며, 스위스가 온실가스 감축을 위한 적절하고 수량화 가능한 목표와 일정을 수립하지 않아 적극적 의무를 준수하지 못하였다고 판시하였다. 지구공학을 직접적으로 다루지는 않으나, 이 획기적 판결은 국가가 효과적인 기후 조치를 취할 집행 가능한 의무를 부담함을 확립하여, 국가가 기후 대응의 일환으로 지구공학을 추구하여야 하는지 또는 추구할 수 있는지에 관한 향후 결정에 영향을 미칠 수 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="KlimaSeniorinnen v. Switzerland(2024)에서 국가의 기후 보호 의무를 인정한 유럽인권재판소." loading="lazy" />
+<figcaption>KlimaSeniorinnen v. Switzerland(2024)에서 국가의 기후 보호 의무를 인정한 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 비교 분석
 
 ### 거버넌스 공백
@@ -146,6 +162,11 @@ UNFCCC(1992)와 파리협정(2015) 어디에서도 지구공학을 명시적으�
 ### CDR 대 SRM 거버넌스 분기
 
 CDR과 SRM에 대한 거버넌스 접근 방식 사이에 명확한 분기가 나타나고 있다. CDR 기술은 기존 규제 체계에 점점 더 통합되고 있다: 한국의 탄소중립법, 미국의 45Q 세액공제, EU CCS 지침은 모두 CDR 배치를 위한 법적 경로를 제공한다. SRM 기술은 CBD 모라토리엄과 초기 단계의 OSTP 연구 계획만이 체계를 제공하는 상태로 대부분 규제되지 않고 있다. 이러한 분기는 CDR의 상대적인 정치적 수용 가능성과 두 접근 방식의 근본적으로 다른 위험 프로파일을 모두 반영한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Climeworks-Anlage.jpg/1280px-Climeworks-Anlage.jpg" alt="2015년 스위스 베른에 전시된 클라임웍스의 직접공기포집 장치. 이산화탄소 제거(CDR) 기술의 한 예다." loading="lazy" />
+<figcaption>2015년 스위스 베른에 전시된 클라임웍스의 직접공기포집 장치. 이산화탄소 제거(CDR) 기술의 한 예다.<span class="credit">TRx340, <a href="https://commons.wikimedia.org/wiki/File:Climeworks-Anlage.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 예방적 접근 대 혁신 접근
 

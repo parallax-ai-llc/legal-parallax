@@ -4,7 +4,8 @@ name: "反SLAPP法：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["民事訴訟法", "表現の自由", "憲法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Malta_-_Sliema_-_Tower_Road_-_monument_for_Daphne_Caruana_Galizia_20220516.jpg/1280px-Malta_-_Sliema_-_Tower_Road_-_monument_for_Daphne_Caruana_Galizia_20220516.jpg"
+imageCredit: "Otter, <a href=\"https://commons.wikimedia.org/wiki/File:Malta_-_Sliema_-_Tower_Road_-_monument_for_Daphne_Caruana_Galizia_20220516.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Strategic_lawsuit_against_public_participation"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国には専用の反SLAPP法が存在せず、市民参加の保護に重大な欠陥がある。法的状況は、名誉毀損法、憲法上の表現の自由の保護、一般的な民事訴訟規則の相互作用によって規定されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="ソウル鍾路区にある韓国憲法裁判所。" loading="lazy" />
+<figcaption>ソウル鍾路区にある韓国憲法裁判所。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **刑事名誉毀損（형법第307条～第312条）：** 韓国の刑事名誉毀損規定はSLAPP的行為の主要な構造的要因として頻繁に指摘されている。
 
@@ -136,6 +142,11 @@ lastUpdated: "2026-03-11"
 ### 欧州人権条約第10条とSLAPP訴訟
 
 **Steel and Morris v. United Kingdom（Application No. 68416/01, 2005年2月15日）：** 「マクリベル」事件は、欧州人権裁判所の基本的な反SLAPP判決である。2人の環境活動家がマクドナルド社を批判するビラを配布したところ、同社が名誉毀損で訴訟を提起した。手続は10年以上に及んだ。裁判所は、第10条（表現の自由）および第6条（公正な裁判/法律扶助の拒否による司法アクセス）の違反を認定した。裁判所は、名誉毀損訴訟の不均衡な性質――多国籍企業が限られた資力の2人の個人に対して提起した――が活動家の表現の自由の権利を侵害したと判示し、当事者間の資力の格差と手続の長期化が市民参加に対する萎縮効果を有すると認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="ストラスブールの欧州議会本会議場。" loading="lazy" />
+<figcaption>ストラスブールの欧州議会本会議場。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Margulev v. Russia（Application No. 15449/09, 2019年10月8日）：** 裁判所は、公務員がジャーナリストに対して提起した名誉毀損訴訟においてロシアの裁判所が不均衡な損害賠償を認容した場合に第10条の違反を認定し、過度な損害賠償の裁定が報道の自由に対する萎縮効果を条約に違反すると判示した。
 

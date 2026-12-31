@@ -4,7 +4,8 @@ name: "食品安全：法域横断的比較"
 date: "2025-02-25"
 nationality: "国際"
 occupation: ["法的分析", "刑法", "比較法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/EFSA_Parma_Headquarters.jpeg/1280px-EFSA_Parma_Headquarters.jpeg"
+imageCredit: "Carlo Dani, <a href=\"https://commons.wikimedia.org/wiki/File:EFSA_Parma_Headquarters.jpeg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Food_safety"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ lastUpdated: "2026-03-11"
 ### 連邦枠組み
 
 米国の食品安全制度は、主に食品医薬品局（FDA）および米国農務省（USDA）が管轄する複雑な連邦法令の網により規律されている：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/FDA_Entrance_%2816792957331%29.jpg/1280px-FDA_Entrance_%2816792957331%29.jpg" alt="メリーランド州ホワイトオークの米国食品医薬品局(FDA)の入口" loading="lazy" />
+<figcaption>メリーランド州ホワイトオークの米国食品医薬品局(FDA)の入口<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:FDA_Entrance_(16792957331).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 - **連邦食品・医薬品・化粧品法（FDCA）、21 U.S.C. sections 301-399i：** 食品の安全性、表示、および偽装を規律する主要法令。1938年に初めて制定され、1906年のPure Food and Drug Actに代わるものである。
 
@@ -177,6 +183,11 @@ LFGBには詳細な罰則規定が含まれている：
 
 **馬肉スキャンダル（2013年）：** 他のEU加盟国に端を発するものであるが、牛肉として表示された製品に未表示の馬肉が発見されたことはドイツにおいても重大な影響をもたらした。ドイツ当局は広範な検査を実施し、ドイツのサプライチェーン内で不正に表示された製品を特定した。このスキャンダルはRegulation (EU) 2017/625に基づくEU全体の管理強化およびEU食品詐欺ネットワークの設立につながった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Huevos_de_gallina.jpg/1280px-Huevos_de_gallina.jpg" alt="鶏卵。汚染卵はドイツのダイオキシン事件(2010〜2011年)と2017年のフィプロニル危機の中心にあった" loading="lazy" />
+<figcaption>鶏卵。汚染卵はドイツのダイオキシン事件(2010〜2011年)と2017年のフィプロニル危機の中心にあった<span class="credit">Renérafael, <a href="https://commons.wikimedia.org/wiki/File:Huevos_de_gallina.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU枠組み
 
 ### 条約の条文
@@ -226,6 +237,11 @@ ECHRは具体的な食品安全規定を含んでいないが、いくつかの�
 **CJEU, Lidl Italia, C-134/15 (2016)：** 裁判所はRegulation (EU) No. 1169/2011に基づく食品のアレルゲン申告および原産地表示の要件を含む表示要件を扱った。本決定は、加盟国がEUの調和された規則と矛盾しない場合にのみ追加の国内表示要件を課すことができることを明確にした。
 
 **BVerfG, 1 BvR 1826/18 (2018)：** ドイツ連邦憲法裁判所はLFGB第40条に基づく食品安全違反の公表の合憲性を扱った。裁判所は、同条項が基本法の職業の自由の保護（第12条GG）および財産権の保護（第14条GG）と一般的に両立するが、十分な事実的根拠があり公益が事業者の秘密保持の利益を上回る場合に公表を限定しなければならないと判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 加盟国の義務
 

@@ -4,7 +4,8 @@ name: "Disinformation Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Media Law", "Election Law", "Digital Governance"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/A_stack_of_newspapers_%28cropped%29.jpg"
+imageCredit: "Daniel R. Blume from Orange County, California, USA, <a href=\"https://commons.wikimedia.org/wiki/File:A_stack_of_newspapers_(cropped).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Disinformation"
 lastUpdated: "2026-03-11"
@@ -120,6 +121,11 @@ The DSA (Regulation 2022/2065) addresses disinformation primarily through its sy
 
 **Article 36 (Crisis Response):** The Commission may require VLOPs to take urgent action during extraordinary circumstances affecting public security or public health (e.g., pandemics, armed conflicts).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission" loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission<span class="credit">EmDee, <a href="https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Strengthened Code of Practice on Disinformation (2022)
 
 The 2022 Strengthened Code of Practice, signed by 44 signatories including major platforms and advertisers, creates a co-regulatory framework under the DSA. Key commitments include:
@@ -146,6 +152,11 @@ Regulation (EU) 2024/1689 (AI Act), Article 50(4), requires that providers and d
 **Salov v. Ukraine (Application No. 65518/01, Judgment of September 6, 2005):** The Court found that Ukraine's criminal conviction of an individual for distributing false information about a presidential candidate during an election violated Article 10. The Court held that while states may restrict the dissemination of false information to protect electoral integrity, criminal sanctions must be proportionate and the definition of "false information" must be sufficiently clear.
 
 **Magyar Kétfarkú Kutya Párt v. Hungary (Application No. 201/17, Grand Chamber Judgment of January 20, 2020):** The Grand Chamber found that Hungary's sanctioning of a political party for operating a mobile application that allowed citizens to photograph and share spoiled ballots violated Article 10. The judgment emphasized the importance of digital tools for political participation and the need for narrow restrictions during elections.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="The courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The courtroom of the European Court of Human Rights in Strasbourg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### Health Disinformation
 
@@ -189,6 +200,11 @@ The emergence of AI-generated disinformation has prompted convergent responses a
 ### Election Integrity
 
 All jurisdictions recognize election disinformation as a particularly acute concern warranting stronger regulation than general disinformation. South Korea's Public Official Election Act and the EU's EDAP specifically target election-related false information. U.S. state-level deepfake laws focus primarily on election contexts. Germany applies general frameworks with enhanced attention during election periods.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/2021_storming_of_the_United_States_Capitol_09.jpg/1280px-2021_storming_of_the_United_States_Capitol_09.jpg" alt="The January 6, 2021 attack on the U.S. Capitol, fuelled by false claims of a stolen election" loading="lazy" />
+<figcaption>The January 6, 2021 attack on the U.S. Capitol, fuelled by false claims of a stolen election<span class="credit">Tyler Merbler, <a href="https://commons.wikimedia.org/wiki/File:2021_storming_of_the_United_States_Capitol_09.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## Timeline
 

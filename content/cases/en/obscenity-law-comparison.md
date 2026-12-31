@@ -4,7 +4,8 @@ name: "Obscenity Laws: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Freedom of Expression", "Censorship Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Index_Librorum_Prohibitorum_1.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Index_Librorum_Prohibitorum_1.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Obscenity"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ Obscenity law -- the regulation and criminalization of material deemed to offend
 **Article 243 -- Distribution of Obscene Materials (음란물 반포):** "A person who distributes, sells, rents, or publicly displays an obscene document, drawing, film, or other object shall be punished by imprisonment for not more than one year or a fine not exceeding 5 million KRW."
 
 **Article 244 -- Production of Obscene Materials (음란물 제조):** "A person who produces, possesses, imports, or exports an obscene document, drawing, film, or other object for the purpose of distribution, sale, rental, or public display shall be punished in accordance with the preceding Article."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="Constitutional Court of Korea building in Seoul" loading="lazy" />
+<figcaption>The Constitutional Court of Korea in Seoul, which upheld the criminal ban on distributing obscene materials in 2009.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### Definition of Obscenity
 
@@ -74,6 +80,11 @@ The Act on the Protection of Children and Youth Against Sexual Abuse (아동·�
 2. **Patent Offensiveness:** "Whether the work depicts or describes, in a patently offensive way, sexual conduct specifically defined by the applicable state law"
 3. **Lacking Serious Value:** "Whether the work, taken as a whole, lacks serious literary, artistic, political, or scientific value"
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="United States Supreme Court Building at dusk" loading="lazy" />
+<figcaption>The U.S. Supreme Court, which set out the three-part obscenity test in Miller v. California (1973).<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Historical Development
 
 **Roth v. United States, 354 U.S. 476 (1957):** The Court first held that obscenity is not protected by the First Amendment, defining it as material "utterly without redeeming social importance."
@@ -83,6 +94,11 @@ The Act on the Protection of Children and Youth Against Sexual Abuse (아동·�
 **Miller v. California, 413 U.S. 15 (1973):** Replaced the "utterly without" standard with "lacks serious value," making obscenity prosecution more feasible. Introduced the "contemporary community standards" concept, allowing local variation.
 
 **Ashcroft v. Free Speech Coalition, 535 U.S. 234 (2002):** The Court struck down provisions of the Child Pornography Prevention Act (CPPA) that criminalized "virtual" child pornography (computer-generated images), holding that the government's interest in protecting real children does not justify criminalizing constitutionally protected speech.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Anthony_Comstock.jpg/1280px-Anthony_Comstock.jpg" alt="Portrait of Anthony Comstock" loading="lazy" />
+<figcaption>Anthony Comstock, whose anti-vice campaign produced the federal Comstock Act of 1873 banning the mailing of obscene material.<span class="credit">Unknown photographer, <a href="https://commons.wikimedia.org/wiki/File:Anthony_Comstock.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Federal Obscenity Statutes
 
@@ -119,6 +135,11 @@ Germany takes a graduated regulatory approach, distinguishing between categories
 
 **Section 184c StGB -- Youth Pornography (Jugendpornographie):** Addresses sexual content involving persons aged 14-17. Penalties lower than for child abuse material but still significant.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Beate_Uhse_Hamburger_Stra%C3%9Fe2.jpg/1280px-Beate_Uhse_Hamburger_Stra%C3%9Fe2.jpg" alt="Beate Uhse adult store front in Germany" loading="lazy" />
+<figcaption>A Beate Uhse adult store in Germany, where simple pornography may be sold to adults but must be kept away from minors.<span class="credit">GeorgHH, <a href="https://commons.wikimedia.org/wiki/File:Beate_Uhse_Hamburger_Stra%C3%9Fe2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Definition of Pornography
 
 German courts define pornographic content through the "dominance of sexuality" test:
@@ -149,6 +170,11 @@ The Gesetz zur Bekämpfung sexualisierter Gewalt gegen Kinder (Act to Combat Sex
 **Müller and Others v. Switzerland (Application No. 10737/84, Judgment of May 24, 1988):** The Court upheld the confiscation of explicit paintings depicting sexual acts, finding no violation of Article 10. The Court emphasized the state's margin of appreciation while noting that artistic expression enjoys strong protection.
 
 **Perrin v. United Kingdom (Application No. 5446/03, Decision of October 18, 2005):** The Court declared inadmissible a complaint against a conviction for publishing obscene material on a freely accessible website, holding that the requirement to verify the age of website visitors was a proportionate restriction on Article 10 rights.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7c/Piece_of_Berlin_Wall_in_front_of_the_European_Court_of_Human_Rights%2C_Strasbourg.jpg" alt="Section of the Berlin Wall in front of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg, which held in Handyside v. United Kingdom (1976) that free expression extends to ideas that offend, shock or disturb.<span class="credit">francois from Strasbourg, france, <a href="https://commons.wikimedia.org/wiki/File:Piece_of_Berlin_Wall_in_front_of_the_European_Court_of_Human_Rights,_Strasbourg.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### EU Framework
 

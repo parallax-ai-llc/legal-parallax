@@ -4,7 +4,8 @@ name: "除斥期间：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "时效法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Sand_clock_Enschede.jpg/1280px-Sand_clock_Enschede.jpg"
+imageCredit: "Gianluca Miscione, <a href=\"https://commons.wikimedia.org/wiki/File:Sand_clock_Enschede.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Statute_of_repose"
 lastUpdated: "2026-03-16"
@@ -67,6 +68,11 @@ lastUpdated: "2026-03-16"
 
 美国发展出了最明确、最丰富的除斥期间法律体系，除斥期间作为区别于诉讼时效的概念已被牢固确立。这一概念区分在First United Methodist Church v. U.S. Gypsum Co.案（882 F.2d 862, 4th Cir. 1989）中得到阐明，该案解释道："诉讼时效阻止对已产生的诉因提起诉讼；除斥期间防止本来可能成为诉因的事项产生。"
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="华盛顿特区的美国联邦最高法院大楼。CTS Corp. v. Waldburger案(2014年)认定CERCLA不优先于州的除斥期间法律。" loading="lazy" />
+<figcaption>华盛顿特区的美国联邦最高法院大楼。CTS Corp. v. Waldburger案(2014年)认定CERCLA不优先于州的除斥期间法律。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 宪法基础
 
 **CTS Corp. v. Dynamics Corp. of America案（481 U.S. 69, 1987）：** 虽然主要是商业条款案件，但该裁决涉及了除斥期间的绝对性质。
@@ -119,6 +125,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 德国法律对请求权的时间限制采用系统性方法，区分了Verjährung（时效/消灭时效）、Ausschlussfrist（除斥期间或失权期间）和Verwirkung（基于迟延和信赖的衡平失权）。2002年的时效法改革（Schuldrechtsmodernisierungsgesetz）从根本上重构了这些时间限制。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国联邦最高法院(BGH)。《德国民法典》第199条规定的10年、30年最长期限等绝对期间在该院判例中得到适用。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院(BGH)。《德国民法典》第199条规定的10年、30年最长期限等绝对期间在该院判例中得到适用。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 常规时效期限（Regelverjährung）
 
@@ -176,6 +187,11 @@ Ausschlussfrist（除斥期间）与Verjährung（时效）之间的区分在德
 ### 欧洲人权法院比例性分析
 
 欧洲人权法院根据第6条第1款（诉诸法院的权利）和第一议定书第1条（财产保护，即诉因在构成财产的范围内受到保护）审查绝对时间限制。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="位于卢森堡的欧盟法院。O'Byrne v. Sanofi Pasteur案(2009年)解释了《产品责任指令》的十年除斥期间。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。O'Byrne v. Sanofi Pasteur案(2009年)解释了《产品责任指令》的十年除斥期间。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Stubbings v. United Kingdom（申请号22083/93, 1996年）：** 法院审查了一起案件，其中童年性虐待受害者的民事索赔被自成年起6年的绝对时效期限所禁止。法院认为时效期限服务于法律确定性和保护被告的正当目标，并认定英国的绝对限制并非不成比例。但该裁决受到广泛批评，其推理在后续判例法中被加以区分。
 

@@ -4,7 +4,8 @@ name: "Data Breach Notification: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Consumer Protection", "Privacy Law", "Cybersecurity"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg"
+imageCredit: "BalticServers.com, <a href=\"https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Data_breach"
 lastUpdated: "2026-03-11"
@@ -101,6 +102,11 @@ The SEC's final rules on Cybersecurity Risk Management, Strategy, Governance, an
 - Describe the nature, scope, timing, and material impact of the incident
 - Provide annual disclosure of cybersecurity risk management processes and governance
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="SEC headquarters in Washington, D.C.; the 2023 rules require public companies to disclose material cybersecurity incidents within four business days" loading="lazy" />
+<figcaption>SEC headquarters in Washington, D.C.; the 2023 rules require public companies to disclose material cybersecurity incidents within four business days<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Failure to Enact Federal Legislation
 
 Despite numerous attempts, Congress has not enacted a comprehensive federal data breach notification law. The American Data Privacy and Protection Act (ADPPA) passed the House Energy and Commerce Committee in 2022 but failed to reach a full vote. Key obstacles include disagreement over federal preemption of state laws (industry favors preemption; consumer groups oppose weakening stronger state standards), the scope of a private right of action, and the treatment of state laws like CCPA that provide broader protections.
@@ -162,6 +168,11 @@ The Network and Information Security Directive (NIS2), effective October 2024, i
 - **Incident Notification:** 72 hours with initial assessment
 - **Final Report:** Within one month with detailed description and cross-border impact assessment
 - **Penalties:** Up to EUR 10 million or 2% of total worldwide annual turnover for essential entities
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission" loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### ePrivacy Directive 2002/58/EC
 

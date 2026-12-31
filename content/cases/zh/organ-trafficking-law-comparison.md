@@ -4,7 +4,8 @@ name: "器官贩运入罪化：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "刑法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Council_of_Europe_Palais_de_l%27Europe_aerial_view.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe_aerial_view.JPG"
+imageCredit: "Architect: Henry Bernard Photo: Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe_aerial_view.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Organ_trafficking"
 lastUpdated: "2026-03-16"
@@ -140,6 +141,11 @@ TPG第8条为活体器官捐献建立了严格要求：
 
 德国参与Eurotransplant，这是在八个成员国（奥地利、比利时、克罗地亚、德国、匈牙利、卢森堡、荷兰和斯洛文尼亚）之间分配器官的国际器官共享组织。Eurotransplant运营中央等待名单和基于医学标准的分配算法，每种器官类型有不同的分配规则。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/03/IntlOrgan.png" alt="欧洲器官交换组织覆盖范围地图" loading="lazy" />
+<figcaption>欧洲器官交换组织的覆盖范围：Eurotransplant(蓝)、Scandiatransplant(绿)、Balttransplant(深红)。<span class="credit">Gadren at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:IntlOrgan.png">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院与欧盟
 
 ### 欧洲委员会《反人体器官贩运公约》（Santiago de Compostela公约，CETS No. 216）
@@ -160,6 +166,11 @@ TPG第8条为活体器官捐献建立了严格要求：
 
 **第22条——被害人保护：** 缔约方必须确保器官贩运被害人能够获得相关司法和行政程序的信息、身体、心理和社会康复方面的援助以及加害人的赔偿。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Santiago_Compostela_Cathedral_2023_-_Obradoiro_at_Dusk.jpg/1280px-Santiago_Compostela_Cathedral_2023_-_Obradoiro_at_Dusk.jpg" alt="黄昏时从奥布拉多伊罗广场望见的圣地亚哥-德孔波斯特拉主教座堂" loading="lazy" />
+<figcaption>2015年3月《打击人体器官贩运公约》在此开放签署的圣地亚哥-德孔波斯特拉。<span class="credit">Fernando Pascullo, <a href="https://commons.wikimedia.org/wiki/File:Santiago_Compostela_Cathedral_2023_-_Obradoiro_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 欧盟反贩运指令（Directive 2011/36/EU）
 
 该指令明确将"器官摘取"列为人口贩运的目的（第2条第3款）。成员国必须将贩运犯罪入罪化，最高刑罚至少为五年监禁（第4条第1款），加重情节至少为十年（第4条第2款），包括公职人员实施的或在犯罪组织框架内实施的贩运。
@@ -174,15 +185,30 @@ TPG第8条为活体器官捐献建立了严格要求：
 
 **Chowdury and Others v. Greece案（申请号21884/15，2017年3月30日判决）：** 法院认定违反了第4条第2款，认为国家未能有效调查和起诉贩运和强迫劳动，加强了适用于包括器官贩运在内的所有贩运形式的积极义务框架。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="欧洲人权法院审判庭" loading="lazy" />
+<figcaption>在Rantsev v. Cyprus and Russia(2010年)案中裁定人口贩运属于《公约》第4条范围的欧洲人权法院。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### 世界卫生组织《人体细胞、组织和器官移植指导原则》
 
 世卫组织指导原则（最初于1991年通过，2010年修订）为移植政策提供了基础性伦理框架。核心原则包括：细胞、组织和器官应当自由捐献且不接受金钱支付；如有理由相信器官系商业交易的标的，医生不应参与移植手术；分配应以临床标准和伦理规范为指导，而非经济考量。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/World_Health_Organisation_headquarters%2C_Geneva%2C_north_and_west_sides_2007.jpg/1280px-World_Health_Organisation_headquarters%2C_Geneva%2C_north_and_west_sides_2007.jpg" alt="日内瓦的世界卫生组织总部" loading="lazy" />
+<figcaption>日内瓦的世界卫生组织(WHO)总部。<span class="credit">Yann Forget, <a href="https://commons.wikimedia.org/wiki/File:World_Health_Organisation_headquarters,_Geneva,_north_and_west_sides_2007.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 
 ### 入罪化范围
 
 四个司法管辖区均将器官买卖入罪化，但范围和刑罚有所不同。韩国对《器官移植法》下的直接器官交易规定了最严厉的最高刑罚（10年）。美国TVPA对以器官摘取为目的的人口贩运规定了显著更高的刑罚（最高无期徒刑），但这适用于胁迫性贩运而非双方自愿的商业交易。德国TPG的刑罚（最高5年）与NOTA的最高刑罚一致，而StGB的贩运条款在严重案件中可达10年。Santiago de Compostela公约要求有效、相称且具威慑力的制裁，但未规定最低刑罚。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Organ_trade_legality_by_country.jpg/1280px-Organ_trade_legality_by_country.jpg" alt="各国器官买卖合法性世界地图" loading="lazy" />
+<figcaption>各国器官买卖的法律地位。<span class="credit">Bennett1203, <a href="https://commons.wikimedia.org/wiki/File:Organ_trade_legality_by_country.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 移植旅游
 

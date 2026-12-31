@@ -4,7 +4,8 @@ name: "सहायता और दुष्प्रेरणा: एक अ�
 date: "2026-03-11"
 nationality: "तुलनात्मक"
 occupation: ["आपराधिक कानून", "सहभागिता", "सहायक दायित्व"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Statue_of_Lady_Justice%2C_Bangladesh.png"
+imageCredit: "AimanAbir18plus, <a href=\"https://commons.wikimedia.org/wiki/File:Statue_of_Lady_Justice%2C_Bangladesh.png\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aiding_and_abetting"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### कानूनी ढांचा
 
 दक्षिण कोरिया की दंड संहिता आपराधिक भागीदारी के तीन रूपों में अंतर करती है: सह-मुख्य अपराधी (공동정범, धारा 30), उकसाने वाले (교사범, धारा 31), और सहायक/मददगार (종범, धारा 32)।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="सियोल के सोचो-गु में स्थित कोरिया का सर्वोच्च न्यायालय।" loading="lazy" />
+<figcaption>सियोल के सोचो-गु में स्थित कोरिया का सर्वोच्च न्यायालय।<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **धारा 32 -- सहायक (종범):** पैराग्राफ 1: "जो व्यक्ति मुख्य अपराधी की सहायता और दुष्प्रेरणा करता है उसे सहायक के रूप में दंडित किया जाएगा।" पैराग्राफ 2: "सहायक का दंड मुख्य अपराध के दंड से कम किया जाएगा।" यह अनिवार्य कमी कोरियाई कानून को समान दायित्व के अमेरिकी दृष्टिकोण से अलग करती है।
 
@@ -65,6 +71,11 @@ lastUpdated: "2026-03-11"
 
 **18 U.S.C. Section 2 -- सहायता और दुष्प्रेरणा:** "(a) जो कोई भी संयुक्त राज्य के विरुद्ध अपराध करता है या उसके निष्पादन में सहायता, दुष्प्रेरणा, परामर्श, आदेश, प्रेरणा या प्रबंधन करता है, मुख्य अपराधी के रूप में दंडनीय है। (b) जो कोई भी जानबूझकर ऐसा कार्य कराता है जो यदि सीधे उसके या किसी अन्य द्वारा किया जाता तो संयुक्त राज्य के विरुद्ध अपराध होता, मुख्य अपराधी के रूप में दंडनीय है।"
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="वाशिंगटन डी.सी. में अमेरिकी सर्वोच्च न्यायालय का भवन।" loading="lazy" />
+<figcaption>वाशिंगटन डी.सी. में अमेरिकी सर्वोच्च न्यायालय का भवन।<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 यह क़ानून प्रभावी रूप से मुख्य अपराधियों और तथ्य-पूर्व सहायकों के बीच कॉमन लॉ भेद को समाप्त करता है, सभी प्रतिभागियों को समान रूप से उत्तरदायी बनाता है। जैसा कि सर्वोच्च न्यायालय ने Standefer v. United States, 447 U.S. 10 (1980) में कहा, Section 2 "मुख्य अपराधियों और सहायकों के बीच भेद को समाप्त करता है और उन सभी को मुख्य अपराधी बनाता है।"
 
 **18 U.S.C. Section 3 -- तथ्य के बाद सहायक:** वह व्यक्ति जो यह जानते हुए कि अपराध किया गया है, अपराधी को उसकी गिरफ्तारी, मुकदमे या सजा को बाधित या रोकने के लिए प्राप्त, सहायता, सांत्वना या मदद करता है, अंतर्निहित अपराध के अधिकतम दंड के आधे तक का सामना करता है (या 15 वर्ष यदि अंतर्निहित अपराध आजीवन कारावास या मृत्युदंड से दंडनीय है)।
@@ -97,6 +108,11 @@ lastUpdated: "2026-03-11"
 ### कानूनी ढांचा
 
 जर्मन आपराधिक कानून भागीदारी का विस्तृत पदानुक्रम प्रदान करता है, अपराध-निष्पादन (Täterschaft) और भागीदारी (Teilnahme) के बीच अंतर करते हुए, बाद वाले को उकसावा (Anstiftung) और सहायता (Beihilfe) में विभाजित किया गया है।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="कार्ल्सरूहे में जर्मनी का सर्वोच्च दीवानी और फौजदारी न्यायालय, संघीय न्यायालय (BGH)।" loading="lazy" />
+<figcaption>कार्ल्सरूहे में जर्मनी का सर्वोच्च दीवानी और फौजदारी न्यायालय, संघीय न्यायालय (BGH)।<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **धारा 27 StGB -- सहायता (Beihilfe):** "(1) सहायक के रूप में, जो कोई भी जानबूझकर किसी अन्य व्यक्ति को जानबूझकर अवैध कार्य करने में सहायता करता है, दंडित किया जाएगा। (2) सहायक का दंड अपराधी पर लागू वैधानिक ढांचे के अनुसार निर्धारित किया जाएगा। दंड धारा 49(1) के अनुसार कम किया जाएगा।"
 
@@ -141,6 +157,11 @@ BGH ने सह-अपराध (धारा 25(2) StGB) और मात्�
 ECHR मुख्य रूप से सकारात्मक दायित्वों के सिद्धांत और निष्पक्ष सुनवाई गारंटी के माध्यम से सहभागिता को संबोधित करता है:
 
 **अनुच्छेद 3 -- सकारात्मक दायित्व:** राज्यों पर प्रभावी आपराधिक कानून प्रावधान स्थापित करने का सकारात्मक दायित्व है, जिसमें अनुच्छेद 3 के विपरीत उपचार से व्यक्तियों की रक्षा के लिए पर्याप्त सहभागिता ढांचे शामिल हैं। M.C. बनाम बुल्गारिया (आवेदन सं. 39272/98, 4 दिसंबर 2003 का निर्णय) जैसे मामलों में न्यायालय की न्यायशास्त्र ने राज्यों से अपेक्षा की है कि वे सुनिश्चित करें कि गंभीर अपराधों में सहायता सहित भागीदारी के सभी रूपों को प्रभावी रूप से अपराधीकृत और अभियोजित किया जाए।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="स्ट्रासबर्ग में यूरोपीय मानवाधिकार न्यायालय का मानवाधिकार भवन।" loading="lazy" />
+<figcaption>स्ट्रासबर्ग में यूरोपीय मानवाधिकार न्यायालय का मानवाधिकार भवन।<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **अनुच्छेद 6 -- सहभागिता मामलों में निष्पक्ष सुनवाई:** न्यायालय ने सहभागिता अभियोजन से उत्पन्न विशिष्ट निष्पक्ष सुनवाई मुद्दों को संबोधित किया है:
 

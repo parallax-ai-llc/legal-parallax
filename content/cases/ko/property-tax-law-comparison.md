@@ -4,7 +4,8 @@ name: "재산세: 관할권 간 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "세법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Teheran-ro_Yeongdong-daero_crossing_7.jpg/1280px-Teheran-ro_Yeongdong-daero_crossing_7.jpg"
+imageCredit: "kallerna, <a href=\"https://commons.wikimedia.org/wiki/File:Teheran-ro_Yeongdong-daero_crossing_7.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Property_tax"
 lastUpdated: "2026-03-16"
@@ -75,6 +76,11 @@ lastUpdated: "2026-03-16"
 
 헌법재판소(헌법재판소)는 결정 2006헌바112(2008)에서 종합부동산세의 합헌성을 인정하며, 이 세금이 헌법 제23조의 재산권과 제11조의 평등 원칙을 위반한다는 주장을 기각했다. 재판소는 이 세금이 주택 가격 안정화와 부의 편중 시정이라는 정당한 목적에 기여한다고 판시했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="2008년 종합부동산세에 대해 결정한 헌법재판소." loading="lazy" />
+<figcaption>2008년 종합부동산세에 대해 결정한 헌법재판소.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 법적 체계
@@ -114,6 +120,11 @@ lastUpdated: "2026-03-16"
 
 **Allegheny Pittsburgh Coal Co. v. County Commission, 488 U.S. 336 (1989):** 대법원은 카운티 평가관이 최근 매수된 재산을 취득가로 평가하면서 유사 재산의 평가를 갱신하지 않는 관행이 평등보호 조항을 위반한다고 판시했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Nordlinger v. Hahn, 505 U.S. 1 (1992):** 대법원은 캘리포니아 Proposition 13의 취득가치 제도에 대한 평등보호 이의를 기각하며, 이웃 안정성 및 평가 상승으로 인한 주택소유자 이주 방지에 대한 주의 이익에서 합리적 근거를 인정했다.
 
 **Kelo v. City of New London, 545 U.S. 469 (2005):** 주로 수용 사건이지만, 이 결정은 재산세 수입과 지방정부 권한 간의 연결을 부각했다. 해당 경제 개발 계획은 부분적으로 세원 확대를 동기로 했다.
@@ -127,6 +138,11 @@ lastUpdated: "2026-03-16"
 ### Grundsteuer 개혁
 
 2018년 4월 10일 연방헌법재판소 결정(1 BvL 11/14 등)은 기존 Grundsteuer가 1964년 1월 1일(서독) 및 1935년 1월 1일(동독)의 부동산 가치에 기초한 산정단위가치(Einheitswerte)에 의존하고 있어 위헌이라고 선언했다. 재판소는 이 구식 산정과 실제 부동산 가치 간의 막대한 괴리가 기본법 제3조(1)의 평등 원칙을 위반한다고 판단했는데, 유사한 가치의 부동산이 마지막 평가 시점에 따라 크게 다른 세부담에 직면할 수 있었기 때문이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="2018년 기존 재산세 평가 방식을 위헌으로 판단해 Grundsteuer 개혁을 이끈 연방헌법재판소." loading="lazy" />
+<figcaption>2018년 기존 재산세 평가 방식을 위헌으로 판단해 Grundsteuer 개혁을 이끈 연방헌법재판소.<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 재판소는 입법부에 2019년 12월 31일까지 새로운 법률을 제정하도록 기한을 부여하고, 2024년 12월 31일까지의 경과기간을 설정했다. 새 법은 2025년 1월 1일에 전면 시행되었다.
 
@@ -164,6 +180,11 @@ lastUpdated: "2026-03-16"
 ### ECHR 재산세 판례
 
 ECHR는 재산세가 재산권에 대한 합법적 개입임을 일관되게 인정해왔다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Sporrong and Lönnroth v. Sweden (Application No. 7151/75, 1982):** 수용에 초점을 맞추었으나, 이 획기적 사건은 재산권 침해 분석의 틀을 수립하여, 모든 침해가 정당한 목적에 기여하고 공익과 개인 권리 간의 "공정한 균형"을 유지할 것을 요구했다.
 

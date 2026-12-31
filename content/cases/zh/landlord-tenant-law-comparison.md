@@ -4,7 +4,8 @@ name: "房东-租户法：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["财产法", "住房法", "民法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/32/Jamsil_Apartment_Complex_Phase_5_%285460805782%29.jpg"
+imageCredit: "InSapphoWeTrust from Los Angeles, California, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Jamsil_Apartment_Complex_Phase_5_(5460805782).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Landlord%E2%80%93tenant_law"
 lastUpdated: "2026-03-11"
@@ -48,6 +49,11 @@ lastUpdated: "2026-03-11"
 
 传贳制度是韩国特有的租赁安排，租户向房东提供大额一次性押金（通常为房产市场价值的50-80%）以代替支付月租。房东投资押金并获取收益，在租期结束时全额返还押金。该制度在租赁总量中的占比已有所下降，但仍然普遍存在，特别是在首尔的公寓中。传贳制度产生了特定的法律风险，包括房东破产或无力返还押金的可能性，这促使《住宅押金保证法》的颁布和住宅都市保证公社（주택도시보증공사，HUG）的设立以提供押金保险。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg/1280px-Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg" alt="首尔大峙洞的公寓小区,当地全租押金常接近房价的大部分" loading="lazy" />
+<figcaption>首尔大峙洞的公寓小区,当地全租押金常接近房价的大部分。<span class="credit">kallerna, <a href="https://commons.wikimedia.org/wiki/File:Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 传贳欺诈危机（2022-2023年）
 
 2022-2023年爆发了一场重大危机，所谓的"缺口投资"（갭투자）——即利用购房价与传贳押金之间差额借款购买出租房产的做法——因房价下跌导致大量房东违约。数千名租户无法收回传贳押金，促使紧急立法回应，包括加大传贳欺诈刑事处罚、扩大押金保证覆盖范围以及设立专门处理传贳相关犯罪的特别检察组。
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-11"
 
 联邦《公平住房法》（42 U.S.C. Sections 3601-3619）禁止在住房中基于种族、肤色、国籍、宗教、性别、家庭状况和残疾的歧视，包括出租住房。许多州和地方增加了受保护类别，包括性取向、性别认同、收入来源和移民身份。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/LBJ_signing_Civil_Rights_Act_of_1968_ppmsca.03196.jpg/1280px-LBJ_signing_Civil_Rights_Act_of_1968_ppmsca.03196.jpg" alt="林登·B·约翰逊总统签署1968年《民权法》,其第八编即《公平住房法》" loading="lazy" />
+<figcaption>林登·B·约翰逊总统签署1968年《民权法》,其第八编即《公平住房法》。<span class="credit">Warren K. Leffler, U.S. News &amp; World Report, <a href="https://commons.wikimedia.org/wiki/File:LBJ_signing_Civil_Rights_Act_of_1968_ppmsca.03196.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -106,6 +117,11 @@ lastUpdated: "2026-03-11"
 
 租金制动由2015年《租赁法修正法》引入，并在2019年和2020年的修正中加强，限制了州政府指定的"紧张住房市场"（angespannte Wohnungsmarkte）中新租赁协议的租金涨幅：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Front_of_the_Mietenwahnsinn_demonstration_in_Berlin_06-04-2019_17.jpg/1280px-Front_of_the_Mietenwahnsinn_demonstration_in_Berlin_06-04-2019_17.jpg" alt="2019年4月柏林反对租金上涨的“疯狂房租”(Mietenwahnsinn)游行" loading="lazy" />
+<figcaption>2019年4月柏林反对租金上涨的“疯狂房租”(Mietenwahnsinn)游行。<span class="credit">Leonhard Lenz, <a href="https://commons.wikimedia.org/wiki/File:Front_of_the_Mietenwahnsinn_demonstration_in_Berlin_06-04-2019_17.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **新租赁：** 在指定区域，新租赁的租金不得超过当地参考租金（ortsübliche Vergleichsmiete）的10%以上，2014年10月1日后首次使用的新建筑、全面翻新以及前租户租金已超过上限的情况除外。
 
 **现有租赁：** 现有租赁期间的租金涨幅由第558条管辖，允许涨至当地参考租金水平，三年内涨幅上限为20%（紧张住房市场降至15%）。
@@ -113,6 +129,11 @@ lastUpdated: "2026-03-11"
 ### 柏林租金上限（Mietendeckel）（2020-2021年）
 
 柏林州议会于2020年2月23日颁布了《住房租金限制法》（Mietendeckel，租金上限法），实施五年租金冻结，并对超过规定阈值的租金强制降低。2021年4月15日，联邦宪法法院裁定Mietendeckel违宪（2 BvF 1/20 和 2 BvL 5/20），认为联邦政府已通过《德国民法典》详尽规范了租赁法，排除了州级租金规管的立法权限（《基本法》第72(1)条，并行立法权）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2021年4月宣布柏林租金上限法无效的卡尔斯鲁厄联邦宪法法院" loading="lazy" />
+<figcaption>2021年4月宣布柏林租金上限法无效的卡尔斯鲁厄联邦宪法法院。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 租金指数（Mietspiegel）
 
@@ -123,6 +144,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权公约第8条和住房权利
 
 欧洲人权法院根据《欧洲人权公约》第8条（尊重私人和家庭生活及住所的权利）形成了重要的住房相关判例法。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **McCann v. United Kingdom（申请号 19009/04，2008年）：** 法院认为，面临失去住所风险的任何人必须能够由独立法庭审查驱逐的比例性，无论其居住的法律基础如何。该裁决确立了即使没有正式租赁权利的居住者在被驱逐前也有权获得比例性审查。
 

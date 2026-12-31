@@ -4,7 +4,8 @@ name: "カージャック：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["刑法", "暴力犯罪", "財産犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Hijacking_Hotspot%2C_R511_in_Gauteng_%28South_Africa%29.jpg/1280px-Hijacking_Hotspot%2C_R511_in_Gauteng_%28South_Africa%29.jpg"
+imageCredit: "Olga Ernst, <a href=\"https://commons.wikimedia.org/wiki/File:Hijacking_Hotspot,_R511_in_Gauteng_(South_Africa).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carjacking"
 lastUpdated: "2026-03-11"
@@ -98,6 +99,11 @@ lastUpdated: "2026-03-11"
 **Holloway v. United States, 526 U.S. 1 (1999):**
 連邦最高裁判所は7対2の判決で18 U.S.C. Section 2119の故意要件を検討した。裁判所は、「条件付き故意」——運転者が車両の引渡しを拒否した場合にのみ殺害または重傷を負わせる意図——が同法の「死亡または重大な身体的傷害を引き起こす意図」の要件を充足すると判示した。裁判所は、議会が意図的な暴力の脅迫を伴う典型的なカージャックを犯罪とすることを意図しており、被害者の反応にかかわらず無条件に危害を加える意図のあるまれなケースのみを対象としたのではないと論じた。多数意見を執筆したスティーブンス判事は、被告人が車両を要求した時点で、車両を盗むために必要であれば運転者を重傷させるか殺害する意図を有していたことを政府が証明すれば、同法の故意要件は充足されると述べた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>連邦最高裁判所は Holloway v. United States（1999年）で、条件付きの故意でも連邦カージャック罪（18 U.S.C. § 2119）の故意要件を満たすと判示した。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **United States v. Randolph, 93 F.3d 656 (9th Cir. 1996):**
 第9巡回区控訴裁判所は、通商条項に基づくSection 2119の合憲性を支持し、車両が州境を越えて製造・出荷されたことにより州際通商との関連性要件が充足されるとした。
 
@@ -123,9 +129,19 @@ lastUpdated: "2026-03-11"
 
 Section 316aには注目すべき立法経緯がある。その前身である「自動車運転者に対する強盗攻撃禁止法」（Gesetz gegen Räuberischen Angriff auf Kraftfahrer）は1938年6月22日に制定された。この法律は、マックスおよびヴァルター・ゲッツェ兄弟がドイツの高速道路上で道路の罠や待ち伏せを用いて自動車運転者を襲撃した悪名高い強盗事件に端を発したものである。当初この法律は重罪（Verbrechen）として分類され、義務的な死刑を伴っていた。ナチス政権の崩壊後、この規定は連邦共和国の刑法典に保持されたが、現行の刑罰構造に改正された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Bundesarchiv_Bild_183-2005-0217-500%2C_Reichsautobahn_Berlin-M%C3%BCnchen.jpg" alt="1930年代のベルリン―ミュンヘン間のライヒスアウトバーン" loading="lazy" />
+<figcaption>刑法典第316a条の前身である1938年の自動車運転者強盗襲撃防止法は、新たなライヒスアウトバーン網で長距離自動車旅行が広がる中で制定された。<span class="credit">Unknown author Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-2005-0217-500,_Reichsautobahn_Berlin-M%C3%BCnchen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### 主要な構成要件
 
 **道路交通状況の悪用（Ausnutzung der besonderen Verhältnisse des Straßenverkehrs）：** 本犯罪は、犯人が道路交通から生じる特有の脆弱性——車両運転中の防御能力の制限、視界の制限、辺境の道路上での孤立など——を悪用することを要する。連邦通常裁判所（BGH）は、この要素について攻撃と交通状況との間の機能的関連を要求すると解釈している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="カールスルーエの連邦通常裁判所庁舎" loading="lazy" />
+<figcaption>カールスルーエの連邦通常裁判所は、道路交通状況の利用を含む刑法典第316a条の構成要件を判例で具体化してきた。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **意思決定の自由に対する攻撃（Angriff auf die Entschlussfreiheit）：** BGHは、攻撃が物理的暴力を伴う必要はなく、運転者の意思決定の自由への侵害で足りると判示している。これには脅迫、運転者を停車させる欺罔、または道路上の危険の創出が含まれる。
 

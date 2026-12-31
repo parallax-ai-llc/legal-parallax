@@ -4,7 +4,8 @@ name: "二重国籍：法域横断的比較"
 date: "2025-02-25"
 nationality: "グローバル"
 occupation: ["法的分析", "刑法", "比較法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Passports-assorted.jpg/1280px-Passports-assorted.jpg"
+imageCredit: "Normadic, Quistnix and others, <a href=\"https://commons.wikimedia.org/wiki/File:Passports-assorted.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Multiple_citizenship"
 lastUpdated: "2026-03-11"
@@ -28,6 +29,11 @@ lastUpdated: "2026-03-11"
 | 国籍法第12条 | 韓国国籍の放棄 | 任意の放棄が可能；取消不能 |
 | 国籍法第13条 | 国籍選択の期限 | 22歳まで（女性）、または18歳になる年の3月31日まで（男性）、延長あり |
 | 兵役法第70条 | 兵役期間中の国籍放棄の禁止 | 男性は18歳から兵役完了まで韓国国籍を放棄できない |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg" alt="2010年の国籍法改正で限定的に重国籍を認めた韓国国会" loading="lazy" />
+<figcaption>2010年の国籍法改正で限定的に重国籍を認めた韓国国会<span class="credit">Alain Seguin at Flickr , from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 主要原則
 
@@ -91,6 +97,11 @@ lastUpdated: "2026-03-11"
 
 **Kawakita v. United States, 343 U.S. 717 (1952)：** 米日二重国籍者であるカワキタ・トモヤは、第二次世界大戦中に日本で行った行為により反逆罪で有罪判決を受けた。裁判所は、二重国籍は米国市民としての義務を減じるものではなく、二重国籍者は両国に対して同時に忠誠義務を負うと判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Afroyim v. Rusk（1967年）で外国選挙での投票を理由に市民権を剥奪できないとした合衆国最高裁判所" loading="lazy" />
+<figcaption>Afroyim v. Rusk（1967年）で外国選挙での投票を理由に市民権を剥奪できないとした合衆国最高裁判所<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -137,6 +148,11 @@ lastUpdated: "2026-03-11"
 
 **2024年改革の影響：** 2024年6月の改革後最初の6ヶ月間で、ドイツは帰化申請の顕著な増加を報告し、特にトルコ、シリア、およびその他の国籍者で、以前は放棄要件により帰化を断念していた人々からの申請が増加した。ドイツ最大の移民コミュニティの出身国であるトルコも二重国籍を認めている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="帝国議会議事堂。ドイツ連邦議会は2024年の国籍法改革で重国籍を全面的に認めた" loading="lazy" />
+<figcaption>帝国議会議事堂。ドイツ連邦議会は2024年の国籍法改革で重国籍を全面的に認めた<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU の枠組み
 
 ### 条約の条文
@@ -176,6 +192,11 @@ lastUpdated: "2026-03-11"
 **Kuric and Others v. Slovenia (2012), Application No. 26828/06：** 大法廷はスロベニアの「抹消された」住民――スロベニア独立後に永住権を違法に剥奪された旧ユーゴスラビア国民――を扱った。裁判所は第8条および第13条の違反、ならびに第8条と併せた第14条の違反を認定し、住居および国籍の地位に対する恣意的な変更が条約上の権利を侵害することを確立した。
 
 **K2 v. United Kingdom (2017), Application No. 42387/13：** 裁判所は、国家安全保障上の理由による英国・スーダン二重国籍者からの英国市民権の剥奪を扱った。申請は不受理と宣言されたが、裁判所の分析は市民権の剥奪が第8条に関与し、比例的でなければならないことを確認した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 加盟国の義務
 
@@ -266,6 +287,11 @@ EU法は二重国籍にさらなる側面を加えている：
 - **米国：** 最高裁判所のAfroyim v. Ruskの判決は、米国市民の非自発的な無国籍に対する強力な保護を提供している。
 - **ドイツ：** StAG第17条は、ドイツ国籍の喪失が無国籍をもたらしてはならないと明示的に規定している。
 - **EU：** CJEUのRottmannおよびTjebbes判決は、国籍の撤回がEU市民権の喪失をもたらす場合に比例性の審査を要求し、追加的な保護の層を提供している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Reiseausweis_Staatenlose1.jpg" alt="1954年条約に基づき発給されるドイツの無国籍者用旅行証明書" loading="lazy" />
+<figcaption>1954年条約に基づき発給されるドイツの無国籍者用旅行証明書<span class="credit">German government, <a href="https://commons.wikimedia.org/wiki/File:Reiseausweis_Staatenlose1.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 外交的保護のジレンマ
 

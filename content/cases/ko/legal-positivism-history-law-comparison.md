@@ -4,7 +4,8 @@ name: "법실증주의: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사적"
 occupation: ["법제사", "비교법", "법철학"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Leviathan_frontispiece_cropped_British_Library.jpg/1280px-Leviathan_frontispiece_cropped_British_Library.jpg"
+imageCredit: "Abraham Bosse, <a href=\"https://commons.wikimedia.org/wiki/File:Leviathan_frontispiece_cropped_British_Library.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legal_positivism"
 lastUpdated: "2026-03-16"
@@ -84,6 +85,11 @@ lastUpdated: "2026-03-16"
 
 오스만 *메젤레*(*Majallat al-Ahkam al-'Adliyya*, 1869-1876)는 아흐메드 제브데트 파샤의 지휘 아래 작성되었으며, 이슬람 법전통 내에서 획기적인 실증주의 프로젝트를 대표한다. 사상 최초로 이슬람 상업법과 민법의 규칙이 하나피 학파의 법학 문헌에서 추출되어 유럽식으로 조직된 1,851개 조항의 체계적 법전으로 법전화되었다. 메젤레는 전통적 피크흐에서의 출처를 인정했지만 그 형식은 명백히 실증주의적이었다: 살아있는 학술 전통이 아닌 제정된 텍스트로서의 법.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Ahmed_Cevdet_Pasha.jpg" alt="오스만 민법전 메제레(Mecelle)를 편찬한 위원회를 이끈 아흐메트 제브데트 파샤" loading="lazy" />
+<figcaption>오스만 민법전 메제레(Mecelle)를 편찬한 위원회를 이끈 아흐메트 제브데트 파샤.<span class="credit">Osman Nuri, <a href="https://commons.wikimedia.org/wiki/File:Ahmed_Cevdet_Pasha.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 중세 유럽 전통
 
 ### 의지론 대 주지론
@@ -93,6 +99,11 @@ lastUpdated: "2026-03-16"
 ### 파도바의 마르실리우스
 
 파도바의 마르실리우스(약 1275-1342)는 *Defensor Pacis*(1324)에서 중세 사상 중 가장 명시적으로 실증주의적인 법이론 중 하나를 제시했다. 마르실리우스는 법을 인간 입법자(인민 또는 그 대표자)가 발한 강제적 명령으로서 통치자에 의해 집행되는 것으로 정의했다. 그는 법을 정의나 이성과 동일시하는 것을 거부하며, 규칙을 법으로 만드는 것은 도덕 원칙에 대한 적합성이 아니라 합법적 권위에 의한 제정과 강제적 제재에 의한 뒷받침이라고 주장했다. 마르실리우스의 이론은 오스틴의 명령이론을 5세기 앞서 선취한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Marsilius%2C_Defensor_pacis%2C_Basel_1522.jpg/1280px-Marsilius%2C_Defensor_pacis%2C_Basel_1522.jpg" alt="파도바의 마르실리우스 『평화의 수호자』 1522년 바젤판 표제지" loading="lazy" />
+<figcaption>파도바의 마르실리우스 『평화의 수호자』 1522년 바젤판 표제지.<span class="credit">Marsilius of Padua, <a href="https://commons.wikimedia.org/wiki/File:Marsilius,_Defensor_pacis,_Basel_1522.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 중세적 에우티프론 딜레마
 
@@ -108,17 +119,37 @@ lastUpdated: "2026-03-16"
 
 토마스 홉스(1588-1679)는 전근대적 의지론과 근대 법실증주의 사이의 결정적 교량을 제공한다. *Leviathan*(1651)에서 홉스는 자연상태에서는 법도, 정의도, 재산도 없으며 -- 만인의 만인에 대한 투쟁만 존재한다고 주장했다. 법은 오직 주권자의 명령을 통해서만 존재하게 되며, 그 타당성은 도덕적 내용이 아닌 전적으로 주권적 권위에 달려 있다. "Auctoritas, non veritas, facit legem" -- "진리가 아닌 권위가 법을 만든다"(*Leviathan*, 제26장). 홉스는 최소한의 자연법 틀(평화를 향한 이성의 정리로서의 자연법칙)을 유지했지만, 그의 실질적 결론은 철저하게 실증주의적이었다: 주권자의 명령이 국가 내에서 옳고 그름의 척도이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d8/Thomas_Hobbes_%28portrait%29.jpg" alt="존 마이클 라이트가 그린 토머스 홉스의 초상" loading="lazy" />
+<figcaption>존 마이클 라이트가 그린 토머스 홉스의 초상.<span class="credit">John Michael Wright, <a href="https://commons.wikimedia.org/wiki/File:Thomas_Hobbes_(portrait).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 벤담의 서술적 법학
 
 제러미 벤담(1748-1832)은 블랙스톤의 자연법적 가정에 대한 통렬한 비판으로 근대 실증주의 전통을 개시했다. *A Fragment on Government*(1776)에서 벤담은 자연법에 반하는 인간의 법은 타당할 수 없다는 블랙스톤의 주장을 공격하며, 이것이 법의 현재 모습과 법의 당위를 혼동하는 것이라고 주장했다. 사후 출판된 *Of Laws in General*(약 1782년 집필)에서 벤담은 법을 주권자의 의지의 표현으로 체계적으로 분석하여, "서술적 법학"(있는 그대로의 법을 기술하는 것)과 "비판적 법학"(공리의 기준에 의해 있어야 할 법을 평가하는 것)을 구분했다. 자연권을 "죽마 위의 허튼 소리"(*Anarchical Fallacies*, 1796)로 비난한 벤담의 선언은 자연법 전통에 대한 가장 기억에 남는 실증주의적 일격으로 남아 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c8/Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg" alt="헨리 윌리엄 피커스길이 그린 제러미 벤담의 초상" loading="lazy" />
+<figcaption>헨리 윌리엄 피커스길이 그린 제러미 벤담의 초상.<span class="credit">Henry William Pickersgill, <a href="https://commons.wikimedia.org/wiki/File:Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 오스틴의 명령이론
 
 존 오스틴(1790-1859)은 *The Province of Jurisprudence Determined*(1832)에서 벤담의 통찰을 최초의 포괄적 실증주의 법학으로 체계화했다. 오스틴은 법(본래 의미의)을 (1) 명령으로서 (2) 주권자에 의해 발해지고 (3) 복종 상태에 있는 사람 또는 사람들에게 (4) 제재의 위협에 의해 뒷받침되는 것으로 정의했다. 주권자는 주어진 사회의 대다수로부터 습관적 복종을 받지만 다른 어떤 인간 상위자에게도 습관적으로 복종하지 않는 확정적 인간 상위자로 정의된다. 오스틴은 실정법을 실정도덕, 신법, 관습적 규칙과 명확히 구분하며, 오직 주권자의 명령만이 엄격한 의미에서 법을 구성한다고 주장했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d9/John_Austin.jpg" alt="『법리학의 범위 확정』(1832)의 저자 존 오스틴" loading="lazy" />
+<figcaption>『법리학의 범위 확정』(1832)의 저자 존 오스틴.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:John_Austin.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 켈젠의 순수이론
 
 한스 켈젠(1881-1973)은 20세기에 가장 엄밀하고 체계적인 실증주의 법이론을 발전시켰다. *Reine Rechtslehre*(순수법학, 1934; 제2판 1960)에서 켈젠은 모든 정치적, 사회학적, 도덕적 고려로부터 정화된 법과학의 확립을 추구했다. 켈젠에게 법은 위계적으로 조직된 규범(당위, Sollen 명제)의 체계이다: 각 규범은 그 창설을 수권하는 상위 규범에서 타당성을 도출하며, 제정되는 것이 아니라 전제되는 가설적 근본규범(Grundnorm)으로 추적된다. 켈젠은 자연법(법과 도덕을 혼동하는 것으로)과 오스틴의 명령이론(법을 권력의 사실로 환원하는 것으로) 모두를 거부하며, 법의 규범성 -- 그 "당위" 성격 -- 이 환원 불가능한 범주로서 진지하게 받아들여져야 한다고 주장했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Hans_Kelsen.jpg" alt="순수법학의 창시자 한스 켈젠" loading="lazy" />
+<figcaption>순수법학의 창시자 한스 켈젠.<span class="credit">Georg Fayer, <a href="https://commons.wikimedia.org/wiki/File:Hans_Kelsen.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 하트의 규칙 기반 실증주의
 

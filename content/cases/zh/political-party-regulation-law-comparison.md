@@ -4,7 +4,8 @@ name: "政党规制：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["选举法", "宪法", "民主理论"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg"
+imageCredit: "Wei-Te Wong, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Political_party"
 lastUpdated: "2026-03-11"
@@ -81,6 +82,11 @@ lastUpdated: "2026-03-11"
 - 执政党多次更名（如新国家党 -> 自由韩国党 -> 国民力量党）
 - 这种流动性反映了韩国政党与西方民主国家相比制度化程度相对较弱
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/Seoul-National.Assembly-02.jpg" alt="位于首尔汝矣岛的韩国国会议事堂。" loading="lazy" />
+<figcaption>位于首尔汝矣岛的韩国国会议事堂。<span class="credit">frakorea, <a href="https://commons.wikimedia.org/wiki/File:Seoul-National.Assembly-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 法律框架
@@ -106,6 +112,11 @@ lastUpdated: "2026-03-11"
 
 **California Democratic Party v. Jones, 530 U.S. 567 (2000)：** 法院推翻了加利福尼亚州的全面初选制度（允许任何选民参与任何政党的初选），裁定其侵犯了政党选择自身候选人的第一修正案权利。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="位于华盛顿特区的美国联邦最高法院大楼。" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦最高法院大楼。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Tashjian v. Republican Party of Connecticut, 479 U.S. 208 (1986)：** 法院推翻了禁止政党向无党派选民开放初选的州法律，裁定政党有权界定自身的成员资格和参与标准。
 
 **Timmons v. Twin Cities Area New Party, 520 U.S. 351 (1997)：** 法院维持了各州禁止联合提名候选（多个政党提名同一候选人）的法律，赋予各州维护两党制稳定性的裁量空间。
@@ -128,6 +139,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国的政党规制是世界上宪法层面最为发达的，反映了《基本法》为防止魏玛共和国失败重演的审慎制度设计。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="德国联邦议院所在地——柏林国会大厦。" loading="lazy" />
+<figcaption>德国联邦议院所在地——柏林国会大厦。<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **《基本法》第21条：**
 1. "政党参与人民政治意志的形成。政党可自由设立。其内部组织须符合民主原则。须公开披露其资产及资金和财产的来源和用途。"
@@ -162,6 +178,11 @@ lastUpdated: "2026-03-11"
 
 **NPD禁止程序：**
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="德国唯一有权取缔政党的机构——卡尔斯鲁厄联邦宪法法院。" loading="lazy" />
+<figcaption>德国唯一有权取缔政党的机构——卡尔斯鲁厄联邦宪法法院。<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 | 程序 | 年份 | 结果 |
 |-----------|------|---------|
 | 第一次NPD禁止申请 | 2003 | 因NPD领导层中广泛使用政府线人(V-Leute)而终止(BVerfGE 107, 339) |
@@ -179,6 +200,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院关于政党解散的判例
 
 **Refah Partisi (The Welfare Party) and Others v. Turkey（申诉号41340/98, 41342/98, 41343/98, 41344/98，大法庭，2003年2月13日）：** 欧洲人权法院关于政党解散的里程碑案件。法院维持了土耳其解散繁荣党（当时该国最大政党）的决定，认定未违反第11条：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 | 要素 | 法院认定 |
 |---------|----------------|

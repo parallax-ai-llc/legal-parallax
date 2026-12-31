@@ -4,7 +4,8 @@ name: "越狱：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "矫正法", "人权"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Alcatraz_aerial.jpg/1280px-Alcatraz_aerial.jpg"
+imageCredit: "druchoy, <a href=\"https://commons.wikimedia.org/wiki/File:Alcatraz_aerial.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prison_escape"
 lastUpdated: "2026-03-11"
@@ -89,6 +90,11 @@ lastUpdated: "2026-03-11"
 
 **United States v. Bailey, 444 U.S. 394 (1980)：** 关于越狱抗辩的最高法院主要判例。1976年8月26日，四名联邦囚犯通过拆除窗户栏杆、顺打结的床单滑下来逃脱华盛顿特区监狱，在逃一至三个半月。被告人提出胁迫和紧急避险抗辩，援引恶劣的监狱条件（火灾、暴力、威胁）。最高法院裁定：（1）"越狱"指未经许可擅自离开羁押，证明知情即足以定罪，无需证明特定的逃避拘禁意图；（2）有效的胁迫或紧急避险抗辩要求被告证明除越狱外没有合理的合法替代方案，且被告在所称的胁迫情形消除后真诚地努力自首或返回羁押。这一严格标准在后续联邦和各州案件中被一贯适用以限制越狱抗辩。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="在United States v. Bailey案(1980年)中界定脱逃罪紧急避险抗辩的美国联邦最高法院。" loading="lazy" />
+<figcaption>在United States v. Bailey案(1980年)中界定脱逃罪紧急避险抗辩的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Lovecamp v. State of California (1974)：** 加利福尼亚上诉法院在一起越狱案中承认了紧急避险抗辩，该案中两名囚犯在遭受其他囚犯反复性侵犯后逃跑，法院认定越狱者已用尽内部救济途径并在越狱后不久自愿投案。该案确立了允许胁迫作为抗辩的狭窄例外，美国最高法院后来在Bailey案中对此加以限制。
 
 ### 量刑指南
@@ -144,6 +150,11 @@ lastUpdated: "2026-03-11"
 ### 《欧洲人权公约》
 
 欧洲人权法院不直接将越狱作为刑事犯罪加以规定，而是将此留给各成员国。然而，《公约》的几个条款创建了一个管辖囚犯权利以及国家在预防和应对越狱方面义务的框架。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第2条——生命权：** 各国对在押人员的生命负有积极保护义务。这延伸至涉及越狱的情形：
 - 使用致命武力防止越狱必须满足第2条第（2）款的严格比例性检验，该检验仅在"绝对必要"时才允许使用武力以实施合法逮捕

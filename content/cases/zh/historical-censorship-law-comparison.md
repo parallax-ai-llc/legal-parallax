@@ -4,7 +4,8 @@ name: "审查与言论管控：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "媒体法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Index_Librorum_Prohibitorum_1.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Index_Librorum_Prohibitorum_1.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Censorship"
 lastUpdated: "2026-03-16"
@@ -41,6 +42,11 @@ lastUpdated: "2026-03-16"
 
 记忆毁灭在埃及的神学意义极为深远。由于埃及人相信名字的存续对来世的继续存在至关重要，从所有纪念碑上抹去一个人的名字等同于摧毁其永恒存在——这是可以想象的最严厉惩罚。荷伦赫布敕令（约公元前1300年）虽主要涉及官员腐败，但也处理了应从纪念碑上抹去名字的官员的惩罚，表明这一做法已被法律正式化。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Kairo_Museum_Statue_Echnaton_01.jpg/1280px-Kairo_Museum_Statue_Echnaton_01.jpg" alt="开罗埃及博物馆的阿肯那顿雕像，其继任者曾试图从记录中抹去他的名字。" loading="lazy" />
+<figcaption>开罗埃及博物馆的阿肯那顿雕像，其继任者曾试图从记录中抹去他的名字。<span class="credit">Olaf Tausch, <a href="https://commons.wikimedia.org/wiki/File:Kairo_Museum_Statue_Echnaton_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## 罗马法
 
 ### 监察官与道德监督
@@ -65,6 +71,11 @@ lastUpdated: "2026-03-16"
 
 此记载的历史准确性已被学者们讨论（毁灭的规模可能被敌视秦朝的汉代史家所夸大），但此事件成为中国法律和政治思想中政治审查的典范案例。儒家学者随后将"秦焚"作为反对暴政的终极警世故事加以援引，统治者控制言论的欲望与学者谏议（諫, jian）的义务之间的张力成为中国政治法律思想的核心主题。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Qin_Shi_Huang.jpg" alt="公元前213年下令焚书的秦始皇（后世画像）。" loading="lazy" />
+<figcaption>公元前213年下令焚书的秦始皇（后世画像）。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Qin_Shi_Huang.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 文字狱（文字獄, Wenziyu）
 
 文字狱（文字獄, wenziyu，字面意思为"文字的监狱"）指对被视为煽动性、反朝廷或冒犯统治者情感的文本内容系统性地迫害作者、出版者和读者。虽然每个朝代都发生过文字案件，但此做法在清朝（1644-1912年），特别是康熙（1661-1722年）、雍正（1722-1735年）和乾隆（1735-1796年）皇帝统治时期达到顶峰。
@@ -74,6 +85,11 @@ lastUpdated: "2026-03-16"
 乾隆帝的文字狱（1772-1788年），与编纂《四库全书》同步进行，是前现代历史上最系统化的文本审查运动。在收集和编目所有重要著作的宏大文献学项目的幌子下，朝廷委员会系统性地识别含有反满、反清或其他令人反感内容的文本。二千六百余种书目被下令销毁，另有若干书目经过文本删改（删除或修改冒犯性段落）。拥有禁书的学者遭到起诉，刑罚从监禁到处决不等。
 
 文字狱的法律依据见于清律中关于煽动和叛国的条款。《大清律例》规定"大逆不道之言"处以严厉刑罚，包括株连（族誅, zuzhu，处决犯罪者的家族至不同程度）。这些条款的宽泛和模糊的措辞给予了当局在确定何种表达构成禁止言论方面的极大裁量权。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/59/Portrait_of_the_Qianlong_Emperor_in_Court_Dress.jpg" alt="身着朝服的乾隆皇帝，其在位期间文字狱最为严酷。" loading="lazy" />
+<figcaption>身着朝服的乾隆皇帝，其在位期间文字狱最为严酷。<span class="credit">Unidentified painter, <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_the_Qianlong_Emperor_in_Court_Dress.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 伊斯兰法
 
@@ -112,6 +128,11 @@ Fitna（فتنة，煽动、社会纷争、内乱）的概念提供了更广泛�
 英国审查法通过许可证制度发展而来，该制度要求所有出版物在印刷前获得官方批准。最早的系统性许可由Star Chamber Decree of 1586确立，要求所有书籍在印刷前须经坎特伯雷大主教或伦敦主教批准。Licensing of the Press Act 1662（14 Car. II c. 33）将此制度正式化，要求所有书籍在出版商公会（Stationers' Company）登记并由指定官员许可。
 
 许可证制度受到约翰·弥尔顿在Areopagitica（1644年）中的抨击，这是英语中最雄辩的新闻自由辩护之一："赐我自由去认知、去表达、去按良心自由争论，此为一切自由之首。"弥尔顿论证事先审查既无效又违背真理之追求："杀人者杀一理性生灵，即上帝之形象；而毁一好书者杀理性本身。"尽管弥尔顿的雄辩，许可证制度一直维持到1695年许可证法到期未续——并非因为议会接受了新闻自由原则，而是因为该法的实际运作被认为繁琐且无效。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Title_page_of_Areopagitica.png/1280px-Title_page_of_Areopagitica.png" alt="约翰·弥尔顿反对出版预先许可制的《论出版自由》（1644年）扉页。" loading="lazy" />
+<figcaption>约翰·弥尔顿反对出版预先许可制的《论出版自由》（1644年）扉页。<span class="credit">John Milton, <a href="https://commons.wikimedia.org/wiki/File:Title_page_of_Areopagitica.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 煽动性诽谤与新闻自由
 

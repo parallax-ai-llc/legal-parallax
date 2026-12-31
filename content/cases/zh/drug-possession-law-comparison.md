@@ -4,7 +4,8 @@ name: "毒品持有：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "毒品政策", "公共卫生法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Cannabis_sativa_plant_%284%29.JPG/1280px-Cannabis_sativa_plant_%284%29.JPG"
+imageCredit: "Chmee2, <a href=\"https://commons.wikimedia.org/wiki/File:Cannabis_sativa_plant_(4).JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Drug_possession"
 lastUpdated: "2026-03-11"
@@ -99,6 +100,11 @@ lastUpdated: "2026-03-11"
 
 **United States v. Booker, 543 U.S. 220 (2005)：** 虽然主要是一个量刑案件，Booker案使联邦量刑指南从强制性变为咨询性，赋予法官在毒品持有量刑中更大的裁量权。该裁决特别影响了毒品案件，允许根据个案情况偏离指南范围。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="在冈萨雷斯诉雷奇案（2005年）中裁定国会可禁止自种医用大麻的美国联邦最高法院" loading="lazy" />
+<figcaption>在冈萨雷斯诉雷奇案（2005年）中裁定国会可禁止自种医用大麻的美国联邦最高法院<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 量刑改革趋势
 
 美国量刑委员会于2025年12月发布了2026年联邦量刑指南修正案草案，延续了重新校准毒品犯罪量刑的多年趋势。毒品法庭将非暴力毒品持有犯罪者转入受监督的治疗项目，在全部50个州运营，已证明与传统监禁相比可降低累犯率。
@@ -166,6 +172,11 @@ BtMG第35条为药物依赖犯罪者提供了以药物治疗替代监禁的途�
 
 **BVerfG 2 BvL 8/22 (2023)：** 联邦宪法法院以程序性理由裁定关于大麻刑事化合宪性的法院提交不可受理，拒绝在Cannabis Act立法程序已在进行时重新审视1994年大麻裁决。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20200909091131.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20200909091131.jpg" alt="在1994年大麻案裁定中要求对个人使用的少量持有案件不予追诉的德国联邦宪法法院" loading="lazy" />
+<figcaption>在1994年大麻案裁定中要求对个人使用的少量持有案件不予追诉的德国联邦宪法法院<span class="credit">DrHackbert, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20200909091131.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR与欧盟
 
 ### EU Framework Decision 2004/757/JHA
@@ -201,6 +212,11 @@ BtMG第35条为药物依赖犯罪者提供了以药物治疗替代监禁的途�
 **第五条（人身自由权）：** 因轻微毒品持有犯罪的审前羁押必须符合第五条的比例性要求。因单纯持有而进行的延长羁押，如果缺乏充分的司法审查，可能构成任意剥夺自由。
 
 **第十四条（禁止歧视）：** 毒品持有法律的歧视性执法——针对特定民族、种族或社会群体进行不成比例的起诉——可能在与其他公约权利结合时触发第十四条。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院人权大厦" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院人权大厦<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 成员国方法的多样性
 

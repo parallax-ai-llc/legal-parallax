@@ -4,7 +4,8 @@ name: "Anti-Boycott Laws: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Trade Law", "Constitutional Law", "International Relations"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Lotte_Mart_Beijing.jpg/1280px-Lotte_Mart_Beijing.jpg"
+imageCredit: "Kelapstick, <a href=\"https://commons.wikimedia.org/wiki/File:Lotte_Mart_Beijing.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Boycott"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ Anti-boycott laws -- statutory provisions prohibiting or restricting participati
 ### Legal Framework
 
 South Korea lacks specific anti-boycott legislation but addresses boycott-related conduct through competition law and diplomatic responses.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Thaad_missile_and_launcher.jpg/1280px-Thaad_missile_and_launcher.jpg" alt="A THAAD interceptor launch; the system’s 2017 deployment in South Korea triggered an informal Chinese boycott of Korean goods and tourism." loading="lazy" />
+<figcaption>A THAAD interceptor launch; the system’s 2017 deployment in South Korea triggered an informal Chinese boycott of Korean goods and tourism.<span class="credit">National Missile Defense, <a href="https://commons.wikimedia.org/wiki/File:Thaad_missile_and_launcher.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Monopoly Regulation and Fair Trade Act (독점규제 및 공정거래에 관한 법률, MRFTA):** Article 26 prohibits "unfair trade practices" including concerted refusals to deal (공동의 거래거절) where businesses collectively refuse to transact with a specific party to their detriment. The Korea Fair Trade Commission (공정거래위원회, KFTC) enforces these provisions with administrative fines and corrective orders. However, the MRFTA targets anticompetitive commercial conduct rather than political boycotts.
 
@@ -85,6 +91,11 @@ The regulations were originally designed to counter the Arab League boycott of I
 
 Germany's approach to boycotts is shaped by the historical trauma of the Nazi-era boycotts and a commitment to preventing discriminatory economic exclusion.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/Bundesarchiv_Bild_102-14468%2C_Berlin%2C_NS-Boykott_gegen_j%C3%BCdische_Gesch%C3%A4fte.jpg" alt="SA men enforcing the Nazi boycott of Jewish businesses in Berlin on April 1, 1933." loading="lazy" />
+<figcaption>SA men enforcing the Nazi boycott of Jewish businesses in Berlin on April 1, 1933.<span class="credit">Bundesarchiv, Bild 102-14468 / Georg Pahl / CC-BY-SA 3.0, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-14468%2C_Berlin%2C_NS-Boykott_gegen_j%C3%BCdische_Gesch%C3%A4fte.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **GWB Section 1 (Prohibition of Anticompetitive Agreements):** The Gesetz gegen Wettbewerbsbeschränkungen prohibits agreements and concerted practices between undertakings that restrict competition. Coordinated commercial boycotts -- where competitors collectively refuse to deal with a specific entity -- may constitute violations of Section 1 GWB, subject to fines of up to 10 percent of annual turnover.
 
 **Boycott as Unfair Competition:** Under the Gesetz gegen den unlauteren Wettbewerb (UWG, Act Against Unfair Competition), commercially motivated boycott calls may constitute unfair competitive practices if they involve misleading claims, undue pressure, or exploitation of market power.
@@ -109,6 +120,11 @@ The EU Blocking Statute, adopted on November 22, 1996, and updated by Delegated 
 - **Article 6:** EU persons who suffer damage from compliance with extraterritorial sanctions may seek compensation from the imposing state in EU courts.
 
 In Bank Melli Iran v. Telekom Deutschland (Case C-124/20, CJEU Judgment of December 21, 2021), the CJEU held that the Blocking Statute does not require EU operators to maintain business relationships with sanctioned entities but prohibits termination of contracts solely to comply with U.S. secondary sanctions.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### European Court of Human Rights
 

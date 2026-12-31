@@ -4,7 +4,8 @@ name: "게리맨더링: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["선거법", "헌법", "민주주의 이론"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/The_Gerry-Mander_Edit.png/1280px-The_Gerry-Mander_Edit.png"
+imageCredit: "Elkanah Tisdale (1771-1835), <a href=\"https://commons.wikimedia.org/wiki/File:The_Gerry-Mander_Edit.png\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gerrymandering"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-11"
 
 **결정 95HunMa224 (1995):** 재판소가 처음으로 의석 불균형을 다루어, 최대·최소 선거구 인구 비율이 4:1을 초과하는 경우 선거의 평등성 위반을 인정하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="선거구 간 허용 인구 편차를 점차 엄격하게 좁혀 온 헌법재판소." loading="lazy" />
+<figcaption>선거구 간 허용 인구 편차를 점차 엄격하게 좁혀 온 헌법재판소.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **결정 2001HunMa560 (2001):** 재판소는 최대 허용 인구편차를 3:1로 확립하였다(이후 강화됨).
 
 **결정 2012HunMa192 (2014):** 최대 허용 인구편차를 2:1로 강화한 획기적 결정(각 선거구는 전국 평균 선거구 인구의 33.3퍼센트 이내여야 함). 이 결정은 대규모 재획정을 요구하고 심각하게 불균형한 여러 농촌 선거구를 폐지하였다.
@@ -74,6 +80,11 @@ lastUpdated: "2026-03-11"
 
 미국은 어떤 민주주의 국가보다도 가장 광범위하고 논쟁적인 선거구 획정 환경을 보유한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Elbridge-gerry-painting.jpg/960px-Elbridge-gerry-painting.jpg" alt="1812년 선거구 획정으로 &quot;게리맨더링&quot;이라는 말의 기원이 된 매사추세츠 주지사 엘브리지 게리." loading="lazy" />
+<figcaption>1812년 선거구 획정으로 &quot;게리맨더링&quot;이라는 말의 기원이 된 매사추세츠 주지사 엘브리지 게리.<span class="credit">James Bogle, <a href="https://commons.wikimedia.org/wiki/File:Elbridge-gerry-painting.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **헌법적 체계:**
 - 제1조 제2항: 하원 의원은 인구에 기초하여 주들 간에 배분
 - 제1조 제4항 (선거 조항): "상원의원과 하원의원의 선거를 실시하는 시간, 장소, 방법은 각 주의 입법부가 정한다; 다만, 연방의회는 언제든지 법률로써 그러한 규정을 제정하거나 변경할 수 있다"
@@ -82,6 +93,11 @@ lastUpdated: "2026-03-11"
 ### 연방대법원 판례
 
 **Baker v. Carr, 369 U.S. 186 (1962):** 의석 불균형 청구는 평등보호조항에 따라 사법심사 적격이며, 이전의 정치적 문제 원칙 적용을 변경하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Rucho v. Common Cause(2019)에서 당파적 게리맨더링은 사법 판단 대상이 아니라고 본 미국 연방대법원." loading="lazy" />
+<figcaption>Rucho v. Common Cause(2019)에서 당파적 게리맨더링은 사법 판단 대상이 아니라고 본 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Reynolds v. Sims, 377 U.S. 533 (1964):** "1인 1표" -- 주 의회 양원 모두 인구에 기초하여 배분되어야 한다.
 
@@ -144,6 +160,11 @@ lastUpdated: "2026-03-11"
 - 선거구 경계가 한 정당에 유리하게 획정되더라도 연방의회 전체 의석은 비례적으로 배분됨
 - 초과의석(Überhangmandate) -- 정당이 비례 배분 몫보다 더 많은 선거구 의석을 획득한 경우 -- 은 2013년 개혁 이후 추가적인 보정의석(Ausgleichsmandate)을 통해 완전히 보상됨
 - 2023년 개혁(2025년 선거부터 적용)은 초과의석과 보정의석을 전면 폐지하고, 연방의회를 630석으로 고정하며, "제2투표 충족" 요건을 통해 선거구 기반 왜곡을 해소함
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="혼합형 비례대표제로 의석이 비례 배분되는 독일 연방의회가 있는 베를린 제국의회 의사당." loading="lazy" />
+<figcaption>혼합형 비례대표제로 의석이 비례 배분되는 독일 연방의회가 있는 베를린 제국의회 의사당.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **BVerfGE 130, 212 (2012, 역투표 가중치):** 재판소는 당시 선거법이 한 주에서 정당이 더 많은 표를 얻으면 역설적으로 전국적으로 의석을 잃는 역투표 가중치(negatives Stimmgewicht)를 발생시켜 위헌이라고 결정하였다. 재판소는 선거 제도가 비례대표 원칙에 부합하는 결과를 산출하도록 요구하였다.
 

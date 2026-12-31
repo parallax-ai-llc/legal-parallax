@@ -4,7 +4,8 @@ name: "자율무기: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["국제인도법", "국방법", "기술 규제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/MQ-9_Reaper_in_flight_%282007%29.jpg/1280px-MQ-9_Reaper_in_flight_%282007%29.jpg"
+imageCredit: "U.S. Air Force photo/Staff Sgt. Brian Ferguson, <a href=\"https://commons.wikimedia.org/wiki/File:MQ-9_Reaper_in_flight_(2007).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lethal_autonomous_weapon"
 lastUpdated: "2026-03-11"
@@ -81,6 +82,11 @@ lastUpdated: "2026-03-11"
 
 독일은 헌법적 체계, 무기통제 법률, 국제 협상에의 적극적 참여를 통해 자율무기를 다룬다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/47/IAI_Heron_TP_GAF_92%2B52_at_Schleswig_AB_2025.JPG" alt="독일 공군의 IAI 헤론 TP. 연방의회는 수년간의 논쟁 끝에 2022년에야 이 무인기의 무장을 승인했다." loading="lazy" />
+<figcaption>독일 공군의 IAI 헤론 TP. 연방의회는 수년간의 논쟁 끝에 2022년에야 이 무인기의 무장을 승인했다.<span class="credit">Boevaya mashina, <a href="https://commons.wikimedia.org/wiki/File:IAI_Heron_TP_GAF_92%2B52_at_Schleswig_AB_2025.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **기본법 제25조:** "국제법의 일반원칙은 연방법의 구성 부분이 된다." 이 규정은 구별, 비례성, 사전주의의 원칙을 포함한 관습 국제인도법을 독일 헌법에 직접 편입시킨다.
 
 **기본법 제26조 제2항:** "전쟁 수행을 위해 설계된 무기는 연방정부의 허가가 있어야만 제조, 운반 또는 거래될 수 있다."
@@ -126,11 +132,21 @@ CCW LAWS GGE는 2014년부터 회의를 개최하여 CCW 제5차 검토회의(20
 
 미국과 네덜란드가 2023년 2월 책임 있는 AI 군사 영역 정상회의(REAIM)에서 발족한 이 정치적 선언은 50개 이상의 국가가 지지했다. 이 선언은 지지국들이 무기 체계에서의 AI에 대한 인간 감독, 엄격한 시험·평가, 훈련 요건, 의도치 않은 확전 방지 메커니즘을 포함한 실천 방안을 이행할 것을 약속한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg/1280px-Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg" alt="UNECE 자동차기준세계포럼(WP.29)과 특정재래식무기금지협약(CCW) 회의가 열리는 제네바 팔레 데 나시옹." loading="lazy" />
+<figcaption>UNECE 자동차기준세계포럼(WP.29)과 특정재래식무기금지협약(CCW) 회의가 열리는 제네바 팔레 데 나시옹.<span class="credit">MediaSociety, <a href="https://commons.wikimedia.org/wiki/File:Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 적용 가능한 IHL 원칙
 
 논쟁은 자율무기가 기본적 IHL 원칙을 준수할 수 있는지에 집중된다:
 
 **구별(추가의정서 I 제48조):** 분쟁 당사자는 민간인과 전투원을 구별하고 군사 목표물에 대해서만 공격을 지향해야 한다. AI 체계가 복잡한 환경에서 신뢰성 있게 구별 판단을 할 수 있는지는 핵심 질문으로 남아 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Campaign_to_Stop_Killer_Robots.jpg/1280px-Campaign_to_Stop_Killer_Robots.jpg" alt="자율무기 조약을 촉구하는 연대체 ‘킬러 로봇 반대 캠페인’의 2013년 회의." loading="lazy" />
+<figcaption>자율무기 조약을 촉구하는 연대체 ‘킬러 로봇 반대 캠페인’의 2013년 회의.<span class="credit">Campaign to Stop Killer Robots, <a href="https://commons.wikimedia.org/wiki/File:Campaign_to_Stop_Killer_Robots.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **비례성(추가의정서 I 제51조 제5항(b)):** 예상되는 구체적이고 직접적인 군사적 이점에 비해 과도한 부수적 민간 피해를 야기할 것으로 예상되는 공격은 금지된다. 비례성 평가에는 자율 체계가 복제하지 못할 수 있는 맥락적 인간 판단이 필요하다.
 

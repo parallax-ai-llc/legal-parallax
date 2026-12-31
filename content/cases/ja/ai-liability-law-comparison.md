@@ -4,7 +4,8 @@ name: "AI責任：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["テクノロジー法", "不法行為法", "製品安全法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg"
+imageCredit: "BalticServers.com, <a href=\"https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Artificial_intelligence"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ AI責任――自律的または半自律的AIが人を傷つけ、財産を損�
 
 米国は包括的な連邦AI責任法がなく、AI責任を既存の不法行為法枠組みに依存している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Tesla_Autopilot_cameras.jpg/1280px-Tesla_Autopilot_cameras.jpg" alt="テスラ車のオートパイロット用カメラ。運転支援システムが関わる事故は米国で初期のAI責任訴訟を生んだ。" loading="lazy" />
+<figcaption>テスラ車のオートパイロット用カメラ。運転支援システムが関わる事故は米国で初期のAI責任訴訟を生んだ。<span class="credit">Votpuske, <a href="https://commons.wikimedia.org/wiki/File:Tesla_Autopilot_cameras.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **製造物責任：** AIシステムは不法行為法リステイトメント（第三版）：製造物責任（1998年）に基づく厳格製造物責任の対象となり得る。第2条は製造欠陥、設計欠陥、および不十分な指示または警告の3つのカテゴリーの製品欠陥を確立している。
 
 **過失：** AI開発者および展開者は、AIシステムの設計、訓練、テスト、展開、監視において合理的注意義務を負う。この義務の違反が予見可能な損害をもたらした場合、過失責任が発生する。
@@ -81,6 +87,11 @@ AI責任――自律的または半自律的AIが人を傷つけ、財産を損�
 
 ドイツのAI責任枠組みは包括的なEU規制体系の中で運用されつつ、国内の責任規定を維持している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="カールスルーエにあるドイツの民事・刑事の最上級裁判所、連邦通常裁判所（BGH）。" loading="lazy" />
+<figcaption>カールスルーエにあるドイツの民事・刑事の最上級裁判所、連邦通常裁判所（BGH）。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **EU AI法（Regulation (EU) 2024/1689）：** 2024年8月1日に発効し2027年8月まで段階的に適用される。直接的に責任制度を創設するものではないが、義務違反が責任請求を裏付け得る義務を確立している。
 
 **提案AI責任指令（COM(2022) 496）：** 2つの重要なメカニズムを創設する：
@@ -100,6 +111,11 @@ AI責任――自律的または半自律的AIが人を傷つけ、財産を損�
 AI法は主に規制的であり責任法ではないが、その義務は民事責任に重要な影響を創出する：
 
 **注意義務基準としてのコンプライアンス：** AI提供者のAI法義務（リスク管理、データガバナンス、透明性、人的監督）の遵守または不遵守は不法行為責任の判断に影響し得る。義務的要件の不遵守は過失の証拠として扱われる可能性が高い。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="ストラスブールの欧州議会本会議場。" loading="lazy" />
+<figcaption>ストラスブールの欧州議会本会議場。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### ECHRの積極的義務
 

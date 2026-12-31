@@ -4,7 +4,8 @@ name: "原告適格：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["民事訴訟", "憲法", "行政法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg"
+imageCredit: "Pauloleong2002, <a href=\"https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Standing_(law)"
 lastUpdated: "2026-03-11"
@@ -84,6 +85,11 @@ lastUpdated: "2026-03-11"
 | Spokeo v. Robins | 2016年 | 具体的損害のない手続上の違反のみでは不十分 |
 | TransUnion v. Ramirez | 2021年 | 具体的損害には歴史的類推が必要 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>ワシントンD.C.の合衆国最高裁判所庁舎。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 裁量的原告適格の制限
 
 第3条の要件に加え、連邦裁判所は追加の裁量的原告適格の制限を適用する：
@@ -111,6 +117,11 @@ lastUpdated: "2026-03-11"
 
 連邦憲法裁判所（Bundesverfassungsgericht、BVerfG）への憲法訴願については、申立人が「selbst, gegenwärtig und unmittelbar betroffen」（自ら、現在、かつ直接に影響を受けている）ことが必要である：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="個人の憲法異議(Verfassungsbeschwerde)を審理するカールスルーエの連邦憲法裁判所" loading="lazy" />
+<figcaption>個人の憲法異議(Verfassungsbeschwerde)を審理するカールスルーエの連邦憲法裁判所。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 - **自己関連性（selbst betroffen）：** 申立人自身の基本権が影響を受けていなければならない
 - **現在関連性（gegenwärtig betroffen）：** 権利侵害が現在のものでなければならない
 - **直接関連性（unmittelbar betroffen）：** 行為が実施措置を必要とすることなく直接的に申立人に影響を及ぼさなければならない
@@ -129,6 +140,11 @@ lastUpdated: "2026-03-11"
 
 ECHR第34条は次のように規定する：「裁判所は、締約国のいずれかによる条約又は議定書に定める権利の侵害の被害者であると主張する個人、非政府組織又は個人の集団からの申立てを受理することができる。」
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **直接的被害者：** 主張される違反により直接影響を受けた者。
 
 **間接的被害者：** 裁判所は、特に生命に対する権利（第2条）および拷問の禁止（第3条）に関する事案において、直接的被害者の近親者の間接的被害者の地位を認めている。Centre for Legal Resources on Behalf of Valentin Câmpeanu v. Romania (Application No. 47848/08, Grand Chamber, July 17, 2014)において、裁判所は例外的に、既知の家族のない死亡した者のためにNGOが申立てを行う原告適格を認めた。
@@ -140,6 +156,11 @@ ECHR第34条は次のように規定する：「裁判所は、締約国のい�
 ### EU TFEU第263条第4項――EUの行為を争う原告適格
 
 **Plaumann判決（Case 25/62, Plaumann v. Commission, 1963年）：** CJEUは、個人がEUの行為を争う原告適格を有するのは、その行為が「当該個人に固有の一定の属性により、または他の全ての者から区別される状況により」影響を及ぼす場合のみであるという極めて制限的なテストを確立した。このテストは過度に制限的であるとして繰り返し批判されてきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。<span class="credit">Cédric Puisney from Brussels, Belgium, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **リスボン条約改正：** リスボン条約（2009年）により改正されたTFEU第263条第4項は、「申立人に直接関係し、実施措置を伴わない規制行為」を争う原告適格を追加し、このカテゴリーの行為について個別的関心の要件を排除した。Inuit Tapiriit Kanatami v. Parliament and Council (Case C-583/11 P, 2013)において、CJEUは「規制行為」を一般適用の非立法行為と定義し、この自由化の範囲を限定した。
 

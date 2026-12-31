@@ -4,7 +4,8 @@ name: "迷幻药辅助治疗监管：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "药物政策"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Psilocybe_semilanceata_6514.jpg"
+imageCredit: "Arp, <a href=\"https://commons.wikimedia.org/wiki/File:Psilocybe_semilanceata_6514.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Psychedelic_therapy"
 lastUpdated: "2026-03-16"
@@ -68,6 +69,11 @@ lastUpdated: "2026-03-16"
 ### FDA突破性疗法指定
 
 FDA已为两种迷幻疗法授予突破性疗法指定——加速开发和审查流程：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/FDA_Bldg_1_-_Exterior_With_Circle_%285161374950%29.jpg/1280px-FDA_Bldg_1_-_Exterior_With_Circle_%285161374950%29.jpg" alt="马里兰州白橡树的美国食品药品监督管理局(FDA)园区。" loading="lazy" />
+<figcaption>马里兰州白橡树的美国食品药品监督管理局(FDA)园区。<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:FDA_Bldg_1_-_Exterior_With_Circle_(5161374950).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 | 物质 | 适应症 | 指定年份 | 申办方 |
 |-----------|-----------|-----------------|---------|
@@ -158,6 +164,11 @@ FDA已为两种迷幻疗法授予突破性疗法指定——加速开发和审�
 
 欧盟没有关于迷幻物质的统一政策，因为药物管制分类和刑法仍主要属于国家权限。但若干欧盟层面的机制具有相关性：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Vivaldigebouw_2019.10.24_%281%29.jpg/1280px-Vivaldigebouw_2019.10.24_%281%29.jpg" alt="欧洲药品管理局(EMA)阿姆斯特丹总部。" loading="lazy" />
+<figcaption>欧洲药品管理局(EMA)阿姆斯特丹总部。<span class="credit">Ceescamel, <a href="https://commons.wikimedia.org/wiki/File:Vivaldigebouw_2019.10.24_(1).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **欧洲药品管理局（EMA）：**EMA为开展迷幻药物临床试验的申办方提供科学咨询，并将评估未来通过集中程序提交的迷幻疗法上市许可申请。EMA已通过科学会议参与治疗性迷幻药物领域，并发表了关于迷幻辅助疗法监管挑战的考量，包括治疗环境作为治疗不可分割部分的角色。
 
 **欧盟临床试验法规（536/2014）：**欧盟成员国的迷幻药物临床试验根据该法规通过欧盟临床试验信息系统（CTIS）提交。该法规的跨国试验便利化条款对迷幻药物研究尤为重要，此类研究通常需要大规模的多中心试验。
@@ -167,6 +178,11 @@ FDA已为两种迷幻疗法授予突破性疗法指定——加速开发和审�
 ### 欧洲人权法院与药物政策
 
 欧洲人权法院在药物政策事务上通常赋予各国较大的裁量余地：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Pagnon v. France（申请编号61087/16，2022年1月11日裁定）：**法院宣布一项挑战法国禁止死藤水（含DMT）的申诉不可受理，该申诉基于第9条（宗教自由）和第8条（尊重私人生活的权利），裁定对申诉人权利的干涉在公共卫生和公共安全例外条款下是正当的。法院承认禁止措施追求合法目的，但未要求严格的必要性分析。
 

@@ -4,7 +4,8 @@ name: "Ordnungswidriges Verhalten: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Strafrecht", "Öffentliche Ordnung", "Verfassungsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/24/Police_and_protesters_-_geograph.org.uk_-_6294984.jpg"
+imageCredit: "David Lally, <a href=\"https://commons.wikimedia.org/wiki/File:Police_and_protesters_-_geograph.org.uk_-_6294984.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Disorderly_conduct"
 lastUpdated: "2026-03-11"
@@ -73,6 +74,11 @@ Das Verfassungsgericht von Korea (헌법재판소) hat mehrere bedeutende Entsch
 
 **Verfassungsgerichtsentscheidung 2014헌가3 (2018):** Das Gericht hob das pauschale Verbot von Versammlungen innerhalb von 100 Metern vom Gebäude der Nationalversammlung als verfassungswidrige Einschränkung der Versammlungsrechte auf.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Korea_Candlelight_Protest_05.jpg/1280px-Korea_Candlelight_Protest_05.jpg" alt="Kerzenlicht-Proteste in der Seouler Innenstadt 2016 nach dem Versammlungs- und Demonstrationsgesetz" loading="lazy" />
+<figcaption>Kerzenlicht-Proteste in der Seouler Innenstadt 2016 nach dem Versammlungs- und Demonstrationsgesetz<span class="credit">Jirangmoon, <a href="https://commons.wikimedia.org/wiki/File:Korea_Candlelight_Protest_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Vereinigte Staaten
 
 ### Rechtsrahmen
@@ -94,6 +100,11 @@ Der Supreme Court hat den Disorderly-Conduct-Statuten erhebliche verfassungsrech
 **Chaplinsky v. New Hampshire, 315 U.S. 568 (1942):** Das Gericht etablierte, dass "fighting words" -- Worte, die "durch ihr bloßes Aussprechen Schaden zufügen oder dazu neigen, einen sofortigen Friedensbruch zu provozieren" -- nicht durch den First Amendment geschützt sind. Spätere Fälle haben diese Ausnahme jedoch dramatisch eingeengt.
 
 **Cohen v. California, 403 U.S. 15 (1971):** Das Gericht hob eine Disorderly-Conduct-Verurteilung wegen des Tragens einer Jacke mit der Aufschrift "Fuck the Draft" in einem Gerichtsgebäude auf und entschied, dass die Regierung die Anzeige anstößiger Worte nicht ohne Nachweis der Absicht, unmittelbares rechtswidriges Handeln zu provozieren, bestrafen kann.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Der U.S. Supreme Court, der in Coates (1971) und Papachristou (1972) vage Herumlungern- und Belästigungsverordnungen aufhob" loading="lazy" />
+<figcaption>Der U.S. Supreme Court, der in Coates (1971) und Papachristou (1972) vage Herumlungern- und Belästigungsverordnungen aufhob<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Rassische Disparitäten
 
@@ -145,6 +156,11 @@ Das Bundesversammlungsgesetz und die Versammlungsgesetze der Länder regeln öff
 - Behörden müssen einen kooperativen Ansatz mit Demonstranten verfolgen
 - Strafrechtliche Sanktionen für protestbezogenes Verhalten müssen ein letztes Mittel sein
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Brokdorfdemo.jpg" alt="Die Demonstration gegen das Kernkraftwerk Brokdorf 1981, die zum wegweisenden Brokdorf-Beschluss des Bundesverfassungsgerichts (1985) zur Versammlungsfreiheit führte" loading="lazy" />
+<figcaption>Die Demonstration gegen das Kernkraftwerk Brokdorf 1981, die zum wegweisenden Brokdorf-Beschluss des Bundesverfassungsgerichts (1985) zur Versammlungsfreiheit führte<span class="credit">Leonce49 - Hans Weingartz, <a href="https://commons.wikimedia.org/wiki/File:Brokdorfdemo.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## EMRK & EU
 
 ### Europäischer Gerichtshof für Menschenrechte
@@ -162,6 +178,11 @@ Die EMRK hat eine umfangreiche Rechtsprechung zu ordnungswidrigem Verhalten im K
 **Kudrevičius und andere gegen Litauen (Beschwerde Nr. 37553/05, Urteil der Großen Kammer vom 15. Oktober 2015):** Die Große Kammer befasste sich mit Bauernprotesten, die öffentliche Straßen blockierten, und stellte fest, dass die Störung zwar absichtlich war, die verhängten strafrechtlichen Sanktionen jedoch unverhältnismäßig waren. Das Gericht etablierte, dass "selbst dort, wo Demonstranten keine Gewaltakte begehen, es den innerstaatlichen Behörden offensteht, ein gewisses Maß an Toleranz gegenüber friedlichen Versammlungen zu zeigen".
 
 **Navalnyy und Yashin gegen Russland (Beschwerde Nr. 76204/11, Urteil vom 4. Dezember 2014):** Das Gericht stellte Verstöße gegen die Artikel 10 und 11 fest, als oppositionelle Aktivisten wegen ordnungswidrigen Verhaltens für die Teilnahme an politischen Protesten verurteilt wurden.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Der Menschenrechtspalast des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Der Menschenrechtspalast des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU-Rahmen
 

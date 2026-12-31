@@ -4,7 +4,8 @@ name: "Crowdfunding-Regulierung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Bankrecht", "Wertpapierrecht", "Finanzmarktregulierung"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG"
+imageCredit: "AgnosticPreachersKid, <a href=\"https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Crowdfunding"
 lastUpdated: "2026-03-11"
@@ -111,6 +112,11 @@ Regulation Crowdfunding besteht neben anderen Kapitalbeschaffungs-Ausnahmen:
 
 Die deutsche Crowdfunding-Regulierung hat einen bedeutenden Übergang von einem nationalen Rahmen zum harmonisierten EU-Regime vollzogen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg" alt="Gebäude der Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin) in Bonn" loading="lazy" />
+<figcaption>Seit dem Ende der ECSPR-Übergangsfrist am 10. November 2023 erteilt die BaFin deutschen Schwarmfinanzierungsdienstleistern die Zulassung nach dem EU-Rahmen.<span class="credit">Thomas Wolf ( Der Wolf im Wald ), <a href="https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **Pre-ECSPR-Rahmen (2015-2023):** Das Kleinanlegerschutzgesetz von 2015 änderte das Vermögensanlagengesetz (VermAnlG), um einen spezifischen Rahmen für Crowdfunding zu schaffen. Wesentliche Bestimmungen umfassten:
 - Prospektausnahme für Angebote bis 6 Mio. EUR (§ 2a VermAnlG)
 - Individuelle Anlagegrenze von 10.000 EUR pro Angebot
@@ -144,6 +150,11 @@ Immobilien-Crowdfunding ist in Deutschland besonders populär geworden und wird 
 ### Europäische Schwarmfinanzierungsdienstleister-Verordnung (ECSPR)
 
 Die Verordnung (EU) 2020/1503 des Europäischen Parlaments und des Rates vom 7. Oktober 2020 schafft einen harmonisierten Rahmen für Schwarmfinanzierungsdienstleister in der gesamten EU:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Plenarsaal des Europäischen Parlaments in Straßburg" loading="lazy" />
+<figcaption>Europäisches Parlament und Rat verabschiedeten die ECSPR, Verordnung (EU) 2020/1503, am 7. Oktober 2020.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Anwendungsbereich:** Die ECSPR deckt kreditbasiertes Crowdfunding (Peer-to-Peer-Lending) und investmentbasiertes Crowdfunding (Eigenkapital- und Schuldtitel) ab. Reward- und Donation-basiertes Crowdfunding bleibt außerhalb ihres Anwendungsbereichs.
 

@@ -4,7 +4,8 @@ name: "인신보호영장: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["헌법", "인권법", "형사소송법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/1280px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg"
+imageCredit: "Barons and King John of England, <a href=\"https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Habeas_corpus"
 lastUpdated: "2026-03-11"
@@ -41,9 +42,19 @@ lastUpdated: "2026-03-11"
 
 인신보호 청구는 피구금자, 친족, 법정대리인 또는 정당한 이해관계가 있는 자가 제기할 수 있다. 청구는 구금 장소를 관할하는 지방법원에 제출한다. 접수 즉시 법원은 구금 당국에 피구금자를 법원에 출석시키고 구금 사유에 관한 서면 설명을 제출하도록 명령을 발하여야 한다. 법원은 72시간 이내에 심리를 실시하고 결정을 내린다. 법원이 구금이 위법하다고 판단하면 즉시 석방을 명한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="인신보호법에 따른 구제청구의 최종심인 서울 서초동의 대법원." loading="lazy" />
+<figcaption>인신보호법에 따른 구제청구의 최종심인 서울 서초동의 대법원.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 헌법적 근거
 
 인신보호법은 "누구든지 법률에 의하지 아니하고는 체포·구속·압수·수색 또는 심문을 받지 아니하며" "법률에 의하지 아니하고는 처벌·보안처분 또는 강제노역을 받지 아니한다"고 규정하는 헌법 제12조(신체의 자유)의 헌법적 보장을 시행한다. 헌법재판소는 2008헌마222 결정(2012)에서 구금의 적법성에 이의를 제기할 권리가 제12조에 따른 핵심적 헌법적 권리임을 확인하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="서울 재동의 헌법재판소." loading="lazy" />
+<figcaption>서울 재동의 헌법재판소.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 주요 판례
 
@@ -56,6 +67,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 미국은 모든 관할권 중 가장 정교한 인신보호영장 체계를 보유하며, 이는 영미법 전통에서의 영장의 역사적 중심성과 미국 연방주의가 제기하는 고유한 과제를 반영한다. 헌법 제1조 제9절의 정지 조항은 "인신보호영장의 특권은 반란 또는 침략의 경우에 공공의 안전이 이를 요구할 때를 제외하고는 정지되지 아니한다"고 규정한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 법률 체계
 
@@ -85,9 +101,19 @@ lastUpdated: "2026-03-11"
 
 **Harrington v. Richter, 562 U.S. 86 (2011):** 연방대법원은 AEDPA의 심사 기준을 명확히 하여, 주 법원의 결정은 "공정한 법관들이 주 법원의 결론에 동의하지 않을 가능성이 없는" 경우에만 "불합리한" 것이라고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg/1280px-Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg" alt="관타나모 수용소 캠프 델타 입구. 이곳 수용자들은 Boumediene v. Bush(2008) 판결로 인신보호청구권을 인정받았다." loading="lazy" />
+<figcaption>관타나모 수용소 캠프 델타 입구. 이곳 수용자들은 Boumediene v. Bush(2008) 판결로 인신보호청구권을 인정받았다.<span class="credit">Kathleen T. Rhem, <a href="https://commons.wikimedia.org/wiki/File:Camp_Delta,_Guantanamo_Bay,_Cuba.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 역사적 정지
 
 인신보호영장은 제한된 경우에 정지된 바 있다: 남북전쟁 중 에이브러햄 링컨 대통령에 의해(이후 1863년 의회가 승인), 그리고 2006년 군사위원회법에 의해 특정 비시민 적 전투원에 대해 사실상 정지되었다(Boumediene에서 위헌 결정).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/1280px-Abraham_Lincoln_O-77_matte_collodion_print.jpg" alt="남북전쟁 중 인신보호영장을 정지한 에이브러햄 링컨(1863년 사진)." loading="lazy" />
+<figcaption>남북전쟁 중 인신보호영장을 정지한 에이브러햄 링컨(1863년 사진).<span class="credit">Alexander Gardner, <a href="https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 독일
 
@@ -104,6 +130,11 @@ lastUpdated: "2026-03-11"
 ### 헌법소원(Verfassungsbeschwerde)
 
 독일에서 불법 구금에 이의를 제기하는 가장 강력한 메커니즘은 기본법 제93조 제1항 제4a호 및 연방헌법재판소법(Bundesverfassungsgerichtsgesetz) 제90조-제95조에 따라 연방헌법재판소(Bundesverfassungsgericht)에 제기하는 헌법소원(Verfassungsbeschwerde)이다. 기본법 제2조 제2항 및 제104조에 따른 인신의 자유에 대한 권리를 포함한 기본권이 공권력에 의해 침해되었다고 주장하는 모든 사람은 통상적 법적 구제수단을 소진한 후 헌법소원을 제기할 수 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="카를스루에의 독일 연방헌법재판소(Bundesverfassungsgericht)." loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소(Bundesverfassungsgericht).<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 통상적 법원 구제수단
 
@@ -126,6 +157,11 @@ lastUpdated: "2026-03-11"
 ### 유럽인권협약 제5조 제4항
 
 유럽인권협약 제5조 제4항은 다음과 같이 규정한다: "체포 또는 구금에 의하여 자유를 박탈당한 모든 사람은 법원이 그의 구금의 적법성을 신속히 결정하고 구금이 적법하지 않은 경우 그의 석방을 명하는 절차를 취할 권리를 가진다." 이 조항은 유럽평의회 체계에서의 인신보호영장의 기능적 동등물이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 유럽인권재판소의 주요 원칙
 

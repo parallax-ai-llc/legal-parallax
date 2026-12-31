@@ -4,7 +4,8 @@ name: "精神障碍辩护：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑事诉讼", "精神卫生法", "司法精神病学"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Daniel_McNaughton_c_1856.jpg"
+imageCredit: "Henry Hering, photographer (1814-1893), <a href=\"https://commons.wikimedia.org/wiki/File:Daniel_McNaughton_c_1856.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Insanity_defense"
 lastUpdated: "2026-03-11"
@@ -75,6 +76,11 @@ lastUpdated: "2026-03-11"
 - 禁止专家就被告是否精神障碍的最终问题作证
 - 确立无罪后强制收容制度（18 U.S.C. Section 4243）
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Photograph_of_chaos_outside_the_Washington_Hilton_Hotel_after_the_assassination_attempt_on_President_Reagan_%28white_border_removed%29.png/1280px-Photograph_of_chaos_outside_the_Washington_Hilton_Hotel_after_the_assassination_attempt_on_President_Reagan_%28white_border_removed%29.png" alt="1981年里根总统遇刺未遂后华盛顿希尔顿酒店外的场景" loading="lazy" />
+<figcaption>1981年3月30日华盛顿希尔顿酒店外；小约翰·欣克利因精神失常被判无罪，促成了1984年《精神失常抗辩改革法》。<span class="credit">Michael Evans, <a href="https://commons.wikimedia.org/wiki/File:Photograph_of_chaos_outside_the_Washington_Hilton_Hotel_after_the_assassination_attempt_on_President_Reagan_(white_border_removed).png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 各州差异
 
 截至2025年，各州情况包括：
@@ -128,6 +134,11 @@ StGB第21条规定，如第20条所述能力在行为时"实质性减弱"，则�
 
 联邦宪法法院裁定，罪责原则（Schuldprinzip）是《基本法》第1条第1款（人的尊严）和第20条第3款（法治原则）所规定的宪法义务，这意味着无罪责的惩罚在宪法上不被允许。这实际上阻止了德国废除精神障碍辩护，与Kahler v. Kansas后某些美国州所允许的做法不同。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="卡尔斯鲁厄的德国联邦宪法法院" loading="lazy" />
+<figcaption>卡尔斯鲁厄的联邦宪法法院认定罪责原则（Schuldprinzip）为宪法要求，因而排除了废除精神失常抗辩的可能。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR与欧盟
 
 ### ECHR第5条第1款第(e)项——精神失常者的羁押
@@ -135,6 +146,11 @@ StGB第21条规定，如第20条所述能力在行为时"实质性减弱"，则�
 第5条第1款第(e)项允许对"精神失常者"进行"合法羁押"，但ECHR施加了严格条件：
 
 **Winterwerp v. the Netherlands，申诉号6301/73，1979年10月24日判决：**法院确立了合法羁押精神失常者的三项最低条件：(1) 必须通过客观的医学专业评估可靠地证明该人精神失常，(2) 精神障碍的种类或程度须足以需要强制收容，(3) 继续收容的合法性取决于该障碍的持续存在。Winterwerp标准至今仍是欧洲委员会范围内的基础性标准。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Courtroom_European_Court_of_Human_Rights_03.JPG/1280px-Courtroom_European_Court_of_Human_Rights_03.JPG" alt="欧洲人权法院法庭" loading="lazy" />
+<figcaption>通过第5条第1款(e)项判例确立精神失常者拘禁条件的欧洲人权法院。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_03.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Varbanov v. Bulgaria，申诉号31365/96，2000年10月5日判决：**法院裁定第5条第1款第(e)项要求在羁押前而非羁押后进行医学评估，认定申请人在未经事先医学评估的情况下被收容于精神病机构违反了第5条。
 

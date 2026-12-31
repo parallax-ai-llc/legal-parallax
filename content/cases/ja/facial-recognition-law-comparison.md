@@ -4,7 +4,8 @@ name: "顔認識技術：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["テクノロジー法", "プライバシー法", "生体認証規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg/1280px-Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg"
+imageCredit: "C.Suthorn, <a href=\"https://commons.wikimedia.org/wiki/File:Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Facial_recognition_system"
 lastUpdated: "2026-03-11"
@@ -48,6 +49,11 @@ PIPCは公的・私的環境における顔認識技術の使用に関する分�
 
 韓国は仁川国際空港の生体認証搭乗システムやソウルメトロの実験的な非接触決済システムなど、複数のパイロットプログラムで顔認識を導入している。これらの導入はPIPAの要件に基づいて運用され、定期的なPIPCの審査の対象となっている。スマートシティ法（스마트도시법）は、技術を活用した都市環境におけるデータガバナンスの補完的な枠組みを提供している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/20150209CCTV%EC%84%A4%EC%B9%98%EC%95%88%EB%82%B484.jpg/1280px-20150209CCTV%EC%84%A4%EC%B9%98%EC%95%88%EB%82%B484.jpg" alt="韓国のCCTV設置案内板。個人情報保護法はカメラ設置時の案内表示を義務づけている" loading="lazy" />
+<figcaption>韓国のCCTV設置案内板。個人情報保護法はカメラ設置時の案内表示を義務づけている<span class="credit">최광모, <a href="https://commons.wikimedia.org/wiki/File:20150209CCTV%EC%84%A4%EC%B9%98%EC%95%88%EB%82%B484.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 執行
 
 2024年、PIPCは顔認識に関連する最初の主要な執行措置を発動し、適切な顧客の同意や通知なしに店内顔認識を導入した小売チェーンに12億韓国ウォンの罰金を科した。委員会は収集されたすべての顔テンプレートの削除および違反の公表を命じた。
@@ -74,6 +80,11 @@ PIPCは公的・私的環境における顔認識技術の使用に関する分�
 ### 自治体および州レベルの禁止
 
 複数の法域が顔認識の全面的な禁止またはモラトリアムを制定している：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/San_Francisco_City_Hall%2C_nighttime%2C_September_2016.jpg/1280px-San_Francisco_City_Hall%2C_nighttime%2C_September_2016.jpg" alt="サンフランシスコ市庁舎。同市は2019年、行政機関による顔認識の利用を禁じた米国最初期の都市の一つとなった" loading="lazy" />
+<figcaption>サンフランシスコ市庁舎。同市は2019年、行政機関による顔認識の利用を禁じた米国最初期の都市の一つとなった<span class="credit">Dllu, <a href="https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall,_nighttime,_September_2016.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **サンフランシスコ**（2019年）：政府による顔認識の使用を禁止した最初の主要都市（秘密監視禁止条例）。
 - **ボストン**（2020年）：市政府による顔認識の使用を禁止。
@@ -103,6 +114,11 @@ PIPCは公的・私的環境における顔認識技術の使用に関する分�
 
 2017年から2018年にかけてドイツ連邦警察（Bundespolizei）がベルリン南十字駅（Berlin Südkreuz）で実施した顔認識のパイロットプロジェクトは、大きな社会的関心と法的議論を呼んだ。このパイロットはボランティアのデータベースに対するリアルタイム識別をテストし、検出率約80パーセントを報告したが、市民的自由団体は誤検出率を容認できないほど高いと評価した。ベルリンデータ保護委員（Berliner Beauftragte für Datenschutz und Informationsfreiheit）は、パイロットの法的根拠およびその拡大の可能性について懸念を表明した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Ueberwachungskamera.G01.Bahnhof.Berlin.Suedkreuz.jpg/1280px-Ueberwachungskamera.G01.Bahnhof.Berlin.Suedkreuz.jpg" alt="連邦警察の顔認識試験(2017〜2018年)が行われたベルリン南十字駅の監視カメラ" loading="lazy" />
+<figcaption>連邦警察の顔認識試験(2017〜2018年)が行われたベルリン南十字駅の監視カメラ<span class="credit">Membeth, <a href="https://commons.wikimedia.org/wiki/File:Ueberwachungskamera.G01.Bahnhof.Berlin.Suedkreuz.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### AI法の実施
 
 2024年のEU AI法の採択を受け、ドイツは公共空間でのリアルタイム遠隔生体認証識別の禁止を実施しており、狭い法執行上の例外には、規定された犯罪に対する事前の司法的認可が必要とされている。
@@ -112,6 +128,11 @@ PIPCは公的・私的環境における顔認識技術の使用に関する分�
 ### EU人工知能法（Regulation (EU) 2024/1689）
 
 AI法は2024年6月13日に採択され、顔認識技術に関する世界で最も包括的な法的枠組みを確立した：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="ストラスブールの欧州議会本会議場" loading="lazy" />
+<figcaption>ストラスブールの欧州議会本会議場<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **禁止される行為（第5条）：** AI法は、法執行目的での公共空間におけるリアルタイム遠隔生体認証識別システムを禁止しており、3つの狭い例外に従う。すなわち、誘拐、人身売買、または性的搾取の特定の被害者の捜索、特定の、実質的かつ差し迫った生命への脅威または合理的に予見可能なテロ攻撃の防止、および規定された重大犯罪の嫌疑者の識別である。各例外には事前の司法的認可（緊急の場合は24時間以内の認可）が必要である。
 
@@ -132,6 +153,11 @@ GDPR第9条は、有効な法的根拠なしに識別目的で生体データを
 **Gaughran v. United Kingdom (Application No. 45245/15, Judgment of February 13, 2020)：** 裁判所は、記録可能な犯罪について有罪判決を受けた者の写真、指紋、DNAプロファイルをその重大性にかかわらず無期限に保存した事案で、第8条の違反を認定した。裁判所は、生体データの保存は比例的でなければならず、審査および削除の可能性を含む実効的な保障措置に服さなければならないことを強調した。
 
 **Glukhin v. Russia (Application No. 11519/20, Judgment of July 4, 2023)：** 顔認識監視に関する重要な事件において、裁判所はロシアが顔認識技術を使用して政治的抗議者を識別しその後逮捕した事案が条約第8条および第10条に違反すると認定した。裁判所は、顔認識技術の使用を規律する適切な法的保障措置の欠如が、表現の自由に対する萎縮効果と相まって、監視を不均衡なものとしたと判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所(人権宮)" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所(人権宮)<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧州評議会のイニシアティブ
 

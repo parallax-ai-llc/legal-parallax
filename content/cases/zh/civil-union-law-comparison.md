@@ -4,7 +4,8 @@ name: "民事结合：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["家庭法", "民权", "LGBTQ+权利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Rainbow_flag_in_San_Francisco.jpg/1280px-Rainbow_flag_in_San_Francisco.jpg"
+imageCredit: "Burkhard Mücke, <a href=\"https://commons.wikimedia.org/wiki/File:Rainbow_flag_in_San_Francisco.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Civil_union"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-11"
 ### 最高法院2023年判决
 
 **最高法院2022두36728号判决（2023年7月21日）：**在一项里程碑性裁决中，最高法院裁定同性伴侣有权根据《国民健康保险法》（국민건강보험법）获得被抚养人保险。该案涉及苏成郁（So Seong-uk）和金龙民（Kim Yong-min）——一对于2019年举行了公开婚礼的同性伴侣。当苏成郁将金龙民登记为健康保险被抚养人时，国民健康保险公团（NHIS）最初接受了登记，但随后撤销，理由是同性伴侣不符合被抚养人资格。最高法院撤销了该撤销决定，裁定NHIS的解释过于狭隘，法律中的"配偶"（배우자）一词在健康保险目的上应被解释为包括同性伴侣。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="首尔的韩国大法院大楼" loading="lazy" />
+<figcaption>大法院在2022Du36728号判决（2023年7月21日）中认定，同性伴侣有权依据《国民健康保险法》获得被抚养人资格。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 该判决并未使同性婚姻合法化或建立民事结合框架，但标志着韩国法律中首次司法承认同性伴侣权利。
 
@@ -81,6 +87,11 @@ lastUpdated: "2026-03-11"
 
 **United States v. Windsor, 570 U.S. 744 (2013)：**最高法院推翻了《婚姻保护法》（DOMA）第3条，该条款为联邦目的将婚姻定义为一男一女之间的关系。Kennedy大法官撰写的多数意见裁定，DOMA通过对合法已婚的同性伴侣与异性伴侣在超过1,000项联邦法律和项目中实行差别待遇，违反了第五修正案的正当程序和平等保护原则。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>美国最高法院在 United States v. Windsor（2013年）案中推翻了《捍卫婚姻法》第3条，又在 Obergefell v. Hodges（2015年）案中要求各州颁发同性婚姻许可。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Obergefell v. Hodges, 576 U.S. 644 (2015)：**最高法院裁定第十四修正案要求各州许可和承认同性婚姻。Kennedy大法官撰写的多数意见同时基于正当程序条款（婚姻的基本权利）和平等保护条款（基于性取向的歧视）。
 
 ### 《尊重婚姻法》（2022）
@@ -118,6 +129,11 @@ lastUpdated: "2026-03-11"
 
 联邦宪法法院通过一系列判决系统性地消除了生活伴侣关系与婚姻之间的差异：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="卡尔斯鲁厄的联邦宪法法院大楼" loading="lazy" />
+<figcaption>自1 BvF 1/01号裁定（2002年）起，联邦宪法法院逐步消除了登记生活伴侣关系与婚姻之间的差别。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BVerfG 1 BvF 1/01（2002）：**法院维持了LPartG的合宪性，裁定为同性伴侣创设注册伴侣关系不违反《基本法》第6条第1款（婚姻和家庭保护），因为生活伴侣关系并未贬低婚姻。
 
 **BVerfG 1 BvR 1164/07（2009）：**法院推翻了将注册伴侣排除在公共服务养老金遗属待遇之外的规定，认定违反了第3条第1款（平等）。
@@ -129,6 +145,11 @@ lastUpdated: "2026-03-11"
 ### 人人婚姻（Ehe für alle，2017）
 
 2017年6月30日，联邦议会以393票对226票投票通过向同性伴侣开放婚姻。总理安格拉·默克尔投了反对票，但允许自由投票。该法于2017年10月1日生效。主要条款：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="联邦议院所在的柏林国会大厦" loading="lazy" />
+<figcaption>联邦议院于2017年6月30日以393票对226票通过向同性伴侣开放婚姻，该法于2017年10月1日生效。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 - 同性伴侣可以享有婚姻的所有权利和义务结婚
 - 现有生活伴侣关系可根据申请转换为婚姻
@@ -143,6 +164,11 @@ lastUpdated: "2026-03-11"
 
 **Schalk and Kopf v. Austria（Application No. 30141/04，2010年6月24日）：**大审判庭裁定ECHR第12条不要求各国向同性伴侣开放婚姻。但法院首次承认生活在稳定关系中的同性伴侣属于第8条下"家庭生活"的范畴。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>从 Schalk and Kopf v. Austria（2010年）到 Fedotova and Others v. Russia，斯特拉斯堡法院逐步走向要求对同性伴侣给予法律承认。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Oliari and Others v. Italy（Application No. 18766/11，2015年7月21日）：**法院认定违反了第8条，裁定意大利未能为同性伴侣提供任何形式的法律承认（既无婚姻也无民事结合）违反了尊重私生活和家庭生活的权利。法院裁定意大利未能在竞争利益之间取得公正平衡，指出欧洲委员会多数成员国已提供了某种形式的承认。
 
 **Fedotova and Others v. Russia（Application No. 40792/10，大审判庭，2023年1月17日）：**大审判庭认定违反了第8条，裁定俄罗斯全面拒绝为同性伴侣提供任何形式的法律承认——包括民事结合或注册伴侣关系——违反了尊重私生活和家庭生活的权利。
@@ -150,6 +176,11 @@ lastUpdated: "2026-03-11"
 ### 欧盟自由流动
 
 **Coman v. Romania（Case C-673/16，CJEU，2018年6月5日）：**欧盟法院裁定，成员国必须为根据Directive 2004/38/EC授予派生居留权的目的承认在另一成员国缔结的同性婚姻，即使该成员国国内不允许同性婚姻。该指令中的"配偶"一词是性别中立的，包括同性配偶。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="卢森堡的欧盟法院" loading="lazy" />
+<figcaption>欧盟法院在 Coman v. Romania（2018年）案中裁定，成员国在居留权问题上必须承认在其他欧盟国家缔结的同性婚姻。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Directive 2004/38/EC（自由流动指令）：**第2条第2款(b)项将注册伴侣纳入家庭成员，前提是东道成员国的法律将注册伴侣关系视为等同于婚姻。
 

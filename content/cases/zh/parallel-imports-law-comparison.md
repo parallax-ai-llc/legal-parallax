@@ -4,7 +4,8 @@ name: "平行进口与知识产权权利用尽：跨法域比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "知识产权"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Busan_Container_Terminal_2006.jpg/1280px-Busan_Container_Terminal_2006.jpg"
+imageCredit: "Niels Johannes, <a href=\"https://commons.wikimedia.org/wiki/File:Busan_Container_Terminal_2006.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Parallel_import"
 lastUpdated: "2026-03-16"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-16"
 
 在所比较的法域中，美国拥有判例法最为发达的平行进口框架，针对每一类知识产权都有不同的规则。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="在Kirtsaeng v. John Wiley &amp; Sons案(2013年)中采纳版权国际用尽原则的美国联邦最高法院。" loading="lazy" />
+<figcaption>在Kirtsaeng v. John Wiley &amp; Sons案(2013年)中采纳版权国际用尽原则的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **专利用尽——Impression Products v. Lexmark (2017)：** 最高法院在Impression Products, Inc. v. Lexmark International, Inc., 581 U.S. 1 (2017)中的里程碑式判决确立了专利的国际用尽。首席大法官Roberts代表多数意见认定，"在美国境外的授权销售，与在美国境内的销售一样，用尽了《专利法》下的所有权利。"法院驳回了Lexmark关于售后限制和附条件销售协议可以保留专利权的论点，推翻了联邦巡回法院在Jazz Photo Corp. v. International Trade Commission, 264 F.3d 1094 (Fed. Cir. 2001)中的相反裁定。该判决解决了长期存在的巡回法院分歧，使专利用尽与版权首次销售原则保持一致。
 
 **版权用尽——Kirtsaeng v. John Wiley & Sons (2013)：** 在Kirtsaeng v. John Wiley & Sons, Inc., 568 U.S. 519 (2013)中，最高法院认定17 U.S.C. Section 109(a)下的首次销售原则适用于在国外合法制作的受版权保护作品的副本，确立了国际用尽。Breyer大法官的多数意见认定，第109(a)条中"根据本编合法制作"的表述不构成地理限制，允许以较低价格在国外购买的正版受版权保护作品的进口和转售。
@@ -88,6 +94,11 @@ lastUpdated: "2026-03-16"
 
 德国法院广泛处理了平行进口商品的重新包装问题，尤其是药品，遵循欧盟法院的判例法：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="位于卡尔斯鲁厄的德国联邦最高法院(BGH)。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院(BGH)。<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **Bristol-Myers Squibb条件(BMS v. Paranova, Joined Cases C-427/93, C-429/93, C-436/93, 1996)：** 欧盟法院确立了平行进口商重新包装商标药品的五个累积条件：(1)重新包装对于在进口成员国销售产品客观上属于必要；(2)重新包装不影响产品的原始状况；(3)新包装清楚标明制造商和平行进口商；(4)重新包装后产品的呈现不损害商标声誉；(5)进口商提前通知商标所有人并应请求提供样品。
 
 联邦最高法院(Bundesgerichtshof)在多项判决中适用了这些条件，包括BGH I ZR 135/18 (2021)，完善了"客观必要性"要求和评估声誉损害的标准。
@@ -105,6 +116,11 @@ lastUpdated: "2026-03-16"
 ### 货物自由流动与知识产权用尽
 
 欧盟区域用尽制度是单一市场的基石，在TFEU第34-36条下的货物自由流动与知识产权保护之间取得平衡。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="位于卢森堡的欧盟法院。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Silhouette International Schmied v. Hartlauer (Case C-355/96, 1998)：** 欧盟法院的这一基础性判决确立了《商标指令》规定区域(EEA)用尽，成员国不得规定商标权的国际用尽。法院认定该指令全面协调了用尽问题，排除了各国向国际用尽方向的偏离。
 

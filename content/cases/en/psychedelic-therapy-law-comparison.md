@@ -4,7 +4,8 @@ name: "Psychedelic-Assisted Therapy Regulation: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Drug Policy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Psilocybe_semilanceata_6514.jpg"
+imageCredit: "Arp, <a href=\"https://commons.wikimedia.org/wiki/File:Psilocybe_semilanceata_6514.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Psychedelic_therapy"
 lastUpdated: "2026-03-16"
@@ -68,6 +69,11 @@ The United States has the most dynamic and complex psychedelic therapy regulator
 ### FDA Breakthrough Therapy Designations
 
 The FDA has granted Breakthrough Therapy designations -- which expedite the development and review process -- for two psychedelic therapies:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/FDA_Bldg_1_-_Exterior_With_Circle_%285161374950%29.jpg/1280px-FDA_Bldg_1_-_Exterior_With_Circle_%285161374950%29.jpg" alt="The U.S. Food and Drug Administration campus in White Oak, Maryland." loading="lazy" />
+<figcaption>The U.S. Food and Drug Administration campus in White Oak, Maryland.<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:FDA_Bldg_1_-_Exterior_With_Circle_(5161374950).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 | Substance | Indication | Year Designated | Sponsor |
 |-----------|-----------|-----------------|---------|
@@ -158,6 +164,11 @@ The 1971 Convention permits the medical and scientific use of Schedule I substan
 
 The EU does not have a harmonized policy on psychedelic substances, as drug scheduling and criminal law remain primarily national competences. However, several EU-level mechanisms are relevant:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Vivaldigebouw_2019.10.24_%281%29.jpg/1280px-Vivaldigebouw_2019.10.24_%281%29.jpg" alt="The Amsterdam headquarters of the European Medicines Agency." loading="lazy" />
+<figcaption>The Amsterdam headquarters of the European Medicines Agency.<span class="credit">Ceescamel, <a href="https://commons.wikimedia.org/wiki/File:Vivaldigebouw_2019.10.24_(1).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **European Medicines Agency (EMA):** The EMA provides scientific advice to sponsors conducting psychedelic clinical trials and will evaluate any future marketing authorization applications for psychedelic therapies submitted through the centralized procedure. The EMA has engaged with the therapeutic psychedelic field through scientific meetings and published considerations on the regulatory challenges of psychedelic-assisted therapy, including the role of the therapeutic setting as an integral part of the treatment.
 
 **EU Clinical Trials Regulation (536/2014):** Psychedelic clinical trials in EU member states are conducted under this Regulation, submitted through the EU Clinical Trials Information System (CTIS). The multinational trial facilitation provisions of the CTR are particularly relevant for psychedelic research, which typically requires large, multi-site trials.
@@ -167,6 +178,11 @@ The EU does not have a harmonized policy on psychedelic substances, as drug sche
 ### ECtHR and Drug Policy
 
 The ECtHR has generally afforded states a wide margin of appreciation in drug policy matters:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Pagnon v. France (Application No. 61087/16, Decision of January 11, 2022):** The Court declared inadmissible a complaint challenging France's prohibition of ayahuasca (containing DMT) under Article 9 (freedom of religion) and Article 8 (right to respect for private life), holding that the interference with the applicant's rights was justified under the public health and public safety exceptions. The Court acknowledged that the prohibition pursued legitimate aims but did not require strict necessity analysis.
 

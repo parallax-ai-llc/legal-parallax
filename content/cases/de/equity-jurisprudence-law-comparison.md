@@ -4,7 +4,8 @@ name: "Billigkeitsrechtsprechung: Ein historischer Rechtsvergleich"
 date: "2026-03-16"
 nationality: "Historisch"
 occupation: ["Rechtsgeschichte", "Rechtsvergleichung", "Rechtsphilosophie"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Westminster_Hall_interior.jpg/1280px-Westminster_Hall_interior.jpg"
+imageCredit: "Tristan Surtel, <a href=\"https://commons.wikimedia.org/wiki/File:Westminster_Hall_interior.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Equity_(law)"
 lastUpdated: "2026-03-16"
@@ -29,6 +30,11 @@ Billigkeit (Equity) -- der Grundsatz, dass die strikte Anwendung von Rechtsregel
 ### Aristoteles' Epieikeia
 
 Aristoteles' Behandlung der Billigkeit (epieikeia, ἐπιείκεια) in der *Nikomachischen Ethik* (V.10, 1137a31-1138a3) bleibt der grundlegende philosophische Text zu diesem Thema. Aristoteles argumentierte, dass Billigkeit der Gerechtigkeit nicht entgegengesetzt ist, sondern eine Form von Gerechtigkeit darstellt -- ja, eine höhere Form:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Aristotle_Altemps_Inv8575.jpg/1280px-Aristotle_Altemps_Inv8575.jpg" alt="Römische Kopie einer Aristoteles-Büste nach Lysipp (Palazzo Altemps, Rom)." loading="lazy" />
+<figcaption>Römische Kopie einer Aristoteles-Büste nach Lysipp (Palazzo Altemps, Rom).<span class="credit">After Lysippos, <a href="https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 "Was das Problem schafft, ist, dass die Billigkeit, obwohl gerecht, nicht die gesetzliche Gerechtigkeit ist, sondern eine Korrektur der gesetzlichen Gerechtigkeit. Der Grund ist, dass alles Recht universell ist, aber über manche Dinge ist es nicht möglich, eine universelle Aussage zu machen, die richtig wäre... Wenn daher das Gesetz universell spricht und ein Fall entsteht, der nicht von der universellen Aussage erfasst wird, dann ist es richtig, dort, wo der Gesetzgeber uns im Stich lässt und durch Übervereinfachung geirrt hat, die Auslassung zu korrigieren -- zu sagen, was der Gesetzgeber selbst gesagt hätte, wäre er anwesend gewesen, und was er in sein Gesetz aufgenommen hätte, hätte er den Fall gekannt."
 
@@ -55,6 +61,11 @@ Der Jurist Papinian (ca. 142-212 n. Chr.) definierte ius praetorium als "das Rec
 
 Kaiser Justinian (Reg. 527-565) verschmolz das ius civile und das ius praetorium faktisch zu einem einheitlichen Rechtskörper im *Corpus Iuris Civilis* (533 n. Chr.). Die *Digesten* bewahrten sowohl striktes Recht als auch billigkeitsrechtliche Innovationen in einer einzigen Sammlung, während die *Institutionen* sie als integriertes System darstellten. Justinian erklärte, sein Recht solle stets auf die billigste Weise ausgelegt werden (aequissima interpretatio), und etablierte damit die aequitas als allgemeines Auslegungsprinzip des Rechts statt als eigenständige Doktrin.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg/1280px-Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg" alt="Kaiser Justinian I. im Mosaik der Basilika San Vitale in Ravenna." loading="lazy" />
+<figcaption>Kaiser Justinian I. im Mosaik der Basilika San Vitale in Ravenna.<span class="credit">Petar Milošević, <a href="https://commons.wikimedia.org/wiki/File:Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_(Ravenna).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Ostasiatisches Rechtsdenken
 
 ### Konfuzianisches Qing (情) und richterliches Ermessen
@@ -76,6 +87,11 @@ Die chinesische kaiserliche Rechtspraxis entwickelte mehrere institutionelle Mec
 ### Die Bao-Gong-Tradition
 
 Der legendäre Richter Bao (包拯, Bao Zheng, 999-1062), ein historischer Beamter der Song-Dynastie, der zum Volkshelden erhoben wurde, verkörpert das chinesische Ideal der billigen Gerechtigkeit. Die literarische Tradition "Bao Gong" porträtiert einen unbestechlichen Richter, der die Täuschungen mächtiger Prozessparteien durchschaut und den Schwachen und Armen Gerechtigkeit widerfahren lässt, selbst gegen kaiserliche Verwandte. Diese Tradition spiegelt ein tiefes kulturelles Engagement für Billigkeit wider -- die Überzeugung, dass gerechte Rechtsprechung Aufmerksamkeit für die Realitäten von Macht und Verletzlichkeit erfordert, nicht bloß die mechanische Anwendung von Regeln.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Portrait_of_Bao_Zheng_%28998-1061%29.jpg/1280px-Portrait_of_Bao_Zheng_%28998-1061%29.jpg" alt="Ein traditionelles Porträt des Richters Bao (Bao Zheng) aus der Song-Dynastie." loading="lazy" />
+<figcaption>Ein traditionelles Porträt des Richters Bao (Bao Zheng) aus der Song-Dynastie.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Bao_Zheng_(998-1061).jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ## Islamische Rechtswissenschaft
 
@@ -121,6 +137,11 @@ Die Dispensationsdoktrin war gerade deshalb umstritten, weil sie dieselbe Sorge 
 
 Der englische Court of Chancery, der ausgefeilteste institutionelle Ausdruck der Billigkeit in der Rechtsgeschichte, entstand im 14. und 15. Jahrhundert. Der Chancellor, ursprünglich ein hoher kirchlicher Beamter und später ein prominenter Jurist, handelte als "keeper of the King's conscience" und empfing Petitionen von Untertanen, die in den Common-Law-Gerichten keine angemessene Gerechtigkeit erlangen konnten.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/06/Thomas_Egerton%2C_1st_Viscount_Brackley.jpg" alt="Thomas Egerton, Lord Ellesmere, Lordkanzler zur Zeit des Earl of Oxford's Case." loading="lazy" />
+<figcaption>Thomas Egerton, Lord Ellesmere, Lordkanzler zur Zeit des Earl of Oxford's Case.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Thomas_Egerton,_1st_Viscount_Brackley.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 Die Zuständigkeit des Chancellor wuchs und umfasste mehrere Kategorien:
 
 - **Uses and Trusts**: Der Chancellor setzte "uses" (die Vorläufer des modernen Trust) durch, wobei Land an eine Person (den feoffee to uses) zum Nutzen einer anderen (den cestui que use) übertragen wurde. Die Common-Law-Gerichte erkannten unter Anwendung des strikten Rechtstitels nur den feoffee an; der Chancellor zwang unter Anwendung des Gewissens den feoffee, das Land für den Begünstigten zu halten.
@@ -131,6 +152,11 @@ Die Zuständigkeit des Chancellor wuchs und umfasste mehrere Kategorien:
 ### Earl of Oxford's Case (1615)
 
 Das Verhältnis zwischen Recht und Billigkeit erreichte im *Earl of Oxford's Case* (1615) eine verfassungsrechtliche Krise, als der Court of Chancery und der Court of King's Bench unmittelbar widersprüchliche Anordnungen erließen. Lord Chancellor Ellesmere erließ eine einstweilige Verfügung, die die Vollstreckung eines in Chief Justice Cokes Gericht erwirkten Urteils untersagte. König James I., beraten von Francis Bacon, entschied zugunsten des Chancellor und etablierte den Grundsatz, dass Equity, wo Recht und Billigkeit in Konflikt stehen, Vorrang hat. Dieser Grundsatz wurde später in den Judicature Acts von 1873-1875 kodifiziert.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Edward_coke.jpg" alt="Sir Edward Coke, Oberrichter des King's Bench, der sich 1615 gegen den Chancery-Gerichtshof stellte." loading="lazy" />
+<figcaption>Sir Edward Coke, Oberrichter des King's Bench, der sich 1615 gegen den Chancery-Gerichtshof stellte.<span class="credit">attributed to Thomas Athow, after Unknown artist, after Cornelius Johnson, <a href="https://commons.wikimedia.org/wiki/File:Edward_coke.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Systematisierung und die "Verhärtung" der Equity
 

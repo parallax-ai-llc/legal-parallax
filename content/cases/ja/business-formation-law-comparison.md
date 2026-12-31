@@ -4,7 +4,8 @@ name: "会社設立：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["会社法", "商法", "起業"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Handelsregister_Bremen_H_Schuette_Gieseken_Co_1891.jpg/1280px-Handelsregister_Bremen_H_Schuette_Gieseken_Co_1891.jpg"
+imageCredit: "SimSebB, <a href=\"https://commons.wikimedia.org/wiki/File:Handelsregister_Bremen_H_Schuette_Gieseken_Co_1891.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Types_of_business_entity"
 lastUpdated: "2026-03-11"
@@ -77,6 +78,11 @@ lastUpdated: "2026-03-11"
 
 デラウェア州は、精緻なDelaware General Corporation Law、デラウェア衡平法裁判所（Court of Chancery）の専門性、予測可能なガバナンス基準を提供する独自の判例法体系、及び効率的な法人登記部門（24時間以内の設立、即日の迅速サービスあり）のため、法人設立の最も選好される法域であり続けている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/The_Circle_Georgetown_2020f.jpg/1280px-The_Circle_Georgetown_2020f.jpg" alt="デラウェア州ジョージタウンのデラウェア衡平法裁判所" loading="lazy" />
+<figcaption>ジョージタウンのデラウェア衡平法裁判所。専門化した会社法判例は、米国の大企業の多くがデラウェアで設立される主な理由である。<span class="credit">Antony-22, <a href="https://commons.wikimedia.org/wiki/File:The_Circle_Georgetown_2020f.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 設立統計
 
 2025年現在、アメリカ合衆国には約3,320万の中小企業がある。大半の州における新規事業体の届出の70%超をLLCが占めている。1997年1月1日に施行されたIRSの「チェック・ザ・ボックス」規則（Treasury Regulation Section 301.7701-3）は、非法人事業体が税務上の分類を選択できるようにし、LLCの台頭に不可欠であった。
@@ -90,6 +96,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツの事業体は、民法上の組合については民法典（BGB）、商事上の組合については商法典（HGB）、有限責任会社についてはGmbH法（GmbHG）、株式会社については株式法（AktG）により規律されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/86/Franz_Richter_G.m.b.H.%2C_Pelzhaus%2C_Dresden%2C_Neueintragung_1922.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" alt="1922年ドレスデンのGmbHの商業登記" loading="lazy" />
+<figcaption>1922年にドレスデンの商業登記簿に新規登記されたGmbHの公告。1892年以来、ドイツのGmbHは登記によって初めて成立する。<span class="credit">Der Rauchwarenmarkt, <a href="https://commons.wikimedia.org/wiki/File:Franz_Richter_G.m.b.H.,_Pelzhaus,_Dresden,_Neueintragung_1922.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 事業体の種類
 
@@ -135,6 +146,11 @@ lastUpdated: "2026-03-11"
 CJEUは一連の画期的判決を通じて、一つの加盟国で設立された会社が設立の自由（TFEU第49条及び第54条）に基づいて他の加盟国で事業を行う権利を有することを確立した：
 
 **Centros Ltd v. Erhvervs- og Selskabsstyrelsen (C-212/97, 1999)：** 裁判所は、デンマークがイギリスで設立された会社の支店の登録を拒否することはできないと判示した。当該会社がデンマークの最低資本金要件を回避する目的のみでイギリスで設立された場合であっても同様である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。全加盟国に適用されるEU法を解釈する。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Ueberseering BV v. Nordic Construction Company Baumanagement GmbH (C-208/00, 2002)：** 裁判所は、会社の実際の管理の中心がドイツにある場合であっても、ドイツはオランダで設立された会社の法的能力を認めなければならないと判示した。
 

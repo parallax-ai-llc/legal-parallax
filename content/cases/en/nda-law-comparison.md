@@ -4,7 +4,8 @@ name: "Non-Disclosure Agreements: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Contract Law", "Intellectual Property", "Employment Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Can_You_Hear_Me_Now%3F_-MeToo_%2839787332552%29.jpg/1280px-Can_You_Hear_Me_Now%3F_-MeToo_%2839787332552%29.jpg"
+imageCredit: "Alec Perkins from Hoboken, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Can_You_Hear_Me_Now%3F_-MeToo_(39787332552).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Non-disclosure_agreement"
 lastUpdated: "2026-03-11"
@@ -112,6 +113,11 @@ Directive (EU) 2016/943 of June 8, 2016, on the protection of undisclosed know-h
 
 **Exceptions (Article 5):** Trade secret protection does not extend to cases involving the exercise of the right to freedom of expression and information as set out in the Charter of Fundamental Rights of the EU; revealing misconduct, wrongdoing, or illegal activity for the purpose of protecting the general public interest; disclosure by workers to their representatives in the legitimate performance of their functions; or any other legitimate interest recognized by EU or national law.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union on the Kirchberg plateau in Luxembourg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### ECHR Jurisprudence
 
 The European Court of Human Rights has addressed NDA-related issues through its Article 10 (freedom of expression) jurisprudence:
@@ -119,6 +125,11 @@ The European Court of Human Rights has addressed NDA-related issues through its 
 **Heinisch v. Germany (Application No. 28274/08, Judgment of July 21, 2011):** The Court held that the dismissal of a geriatric nurse who reported deficiencies in care to the prosecuting authority after internal complaints failed violated her right to freedom of expression under Article 10. The Court established that confidentiality obligations owed to employers must yield to the public interest in disclosure of information about serious wrongdoing, provided the employee acts in good faith and external disclosure is a proportionate response.
 
 **Guja v. Moldova (Application No. 14277/04, Grand Chamber Judgment of February 12, 2008):** The Grand Chamber established six criteria for assessing whether a public employee's disclosure of confidential information is protected under Article 10: whether alternative channels were available; the public interest in the information disclosed; the authenticity of the information; the damage to the authority; good faith of the discloser; and the severity of the sanction imposed.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU Whistleblower Directive (2019/1937)
 

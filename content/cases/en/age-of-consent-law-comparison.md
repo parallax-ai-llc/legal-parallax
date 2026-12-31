@@ -4,7 +4,8 @@ name: "Age of Consent: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Family Law", "Human Rights Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG"
+imageCredit: "Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Age_of_consent"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ The age of consent -- the minimum age at which a person is legally considered ca
 ### Legal Framework
 
 South Korea's age of consent law underwent a transformative reform in 2020, raising the threshold from 13 to 16 years -- a change that had been demanded by child protection advocates, the UN Committee on the Rights of the Child, and international human rights organizations for over two decades.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="The National Assembly Proceeding Hall in Yeouido, Seoul." loading="lazy" />
+<figcaption>The National Assembly Proceeding Hall in Yeouido, Seoul.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 305 of the Criminal Act (형법 제305조 -- 의제강간·의제강제추행):** Prior to 2020, this provision criminalized sexual intercourse or sexual acts with a person under 13 years of age, regardless of consent. The September 2020 amendment raised this age to 16, meaning that any sexual intercourse with a person under 16 constitutes statutory rape (의제강간) punishable by imprisonment of 3 years or more, and any sexual molestation of a person under 16 constitutes statutory indecent assault (의제강제추행) punishable by imprisonment of up to 10 years or a fine of up to KRW 50 million.
 
@@ -94,6 +100,11 @@ The Sex Offender Registration and Notification Act (SORNA), Title I of the Adam 
 
 Germany maintains one of the lowest ages of sexual consent among Western democracies at 14 years, though this baseline is accompanied by a nuanced system of graduated protections for persons aged 14-17.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="The Reichstag building in Berlin, seat of the German Bundestag." loading="lazy" />
+<figcaption>The Reichstag building in Berlin, seat of the German Bundestag.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Section 176 StGB -- Sexual Abuse of Children (Sexueller Missbrauch von Kindern):** Sexual acts with or in front of a person under 14 years of age are punishable by imprisonment from 1 to 15 years. Following the Act to Combat Sexualized Violence against Children of June 2021 (Gesetz zur Bekämpfung sexualisierter Gewalt gegen Kinder), all sexual abuse of children under 14 was reclassified from a Vergehen (misdemeanor) to a Verbrechen (felony) with a mandatory minimum sentence of one year.
 
 **Section 174 StGB -- Sexual Abuse of Persons Entrusted (Sexueller Missbrauch von Schutzbefohlenen):** Sexual acts with a person under 18 who is entrusted to the perpetrator for upbringing, education, training, or care are punishable by imprisonment from 3 months to 5 years. This provision extends the effective age of consent to 18 in relationships involving a position of trust.
@@ -120,6 +131,11 @@ Unlike most European countries with ages of consent of 15 or 16, Germany has mai
 ### Lanzarote Convention (2007)
 
 The Council of Europe Convention on the Protection of Children against Sexual Exploitation and Sexual Abuse (CETS No. 201), opened for signature on October 25, 2007, in Lanzarote, Spain, is the most comprehensive international treaty addressing child sexual exploitation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 18 -- Sexual Abuse:** States parties must criminalize engaging in sexual activities with a child who, according to relevant national law, has not reached the legal age for sexual activities. Article 18(2) requires states to determine the age below which it is prohibited to engage in sexual activities with a child. Article 18(3) importantly provides that the criminalizing provisions "are not intended to govern consensual sexual activities between minors."
 

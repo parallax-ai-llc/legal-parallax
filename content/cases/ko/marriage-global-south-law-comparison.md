@@ -4,7 +4,8 @@ name: "혼인법: 글로벌 사우스 법적 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법적 분석", "비교법", "가족법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg"
+imageCredit: "Stefan Schäfer, Lich, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marriage_law"
 lastUpdated: "2026-03-17"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-17"
 
 인도의 혼인법은 식민지 행정의 유산으로서 헌법적으로 보존된 종교적 개인법을 중심으로 구조화되어 있다. 인도 헌법 Article 44는 통일민법(UCC)의 확보를 국가의 노력 의무로 규정하고 있으나, 이 지침 원칙은 2026년 현재까지 국가 차원에서 이행되지 않았다 -- 다만 우타라칸드 주가 Uniform Civil Code, Uttarakhand, 2024 (Act No. 2 of 2024)를 제정하여 최초로 이를 실시한 주가 되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Supreme_Court_of_India_-_Central_Wing.jpg" alt="뉴델리의 인도 대법원" loading="lazy" />
+<figcaption>뉴델리의 인도 대법원<span class="credit">MohitSingh, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_-_Central_Wing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **Hindu Marriage Act, 1955 (HMA):** 힌두교도, 불교도, 자이나교도, 시크교도 간의 혼인을 규율한다. 주요 조항은 다음과 같다:
 - Section 5: 유효한 힌두 혼인의 요건 -- 어느 당사자도 생존 배우자를 두어서는 안 되며, 양 당사자 모두 정신적으로 건전해야 하고, 신랑은 21세, 신부는 18세 이상이어야 하며, 당사자는 금혼친족 또는 사핀다(sapinda) 관계 내에 있어서는 안 된다.
 - Section 7: 의식 -- 힌두 혼인은 어느 일방의 관습적 의례에 따라 거행될 수 있으며, 의식에 삽타파디(saptapadi, 성화 주위를 일곱 번 도는 것)가 포함되는 경우 혼인은 일곱 번째 걸음으로 완성된다.
@@ -111,6 +117,11 @@ lastUpdated: "2026-03-17"
 ### 브라질: 헌법적 가족법
 
 브라질의 1988년 헌법은 "가족"의 개념을 공식적 혼인 너머로 확대함으로써 가족법을 변혁하였다. Article 226은 세 가지 형태의 가족을 인정한다: 혼인(§1-2), 안정적 결합(§3), 한부모 가족(§4). 이러한 다원적 접근은 브라질 법을 형식주의적 전통과 구별한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Supremo_Tribunal_Federal.jpg/1280px-Supremo_Tribunal_Federal.jpg" alt="브라질리아의 연방대법원(STF)" loading="lazy" />
+<figcaption>브라질리아의 연방대법원(STF)<span class="credit">Everton137, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **혼인(Casamento):** 민법(Lei No. 10.406/2002, Articles 1511-1582)에 의해 규율된다. 주요 특징:
 - Article 1514: 혼인은 민사 기관 앞에서 당사자의 자유로운 동의에 의해 성립한다.

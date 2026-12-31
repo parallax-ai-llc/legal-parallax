@@ -4,7 +4,8 @@ name: "Insolvenz: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Gesellschaftsrecht", "Insolvenzrecht", "Gläubigerrechte"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Lehman_Brothers_Times_Square_by_David_Shankbone.jpg/1280px-Lehman_Brothers_Times_Square_by_David_Shankbone.jpg"
+imageCredit: "David Shankbone, <a href=\"https://commons.wikimedia.org/wiki/File:Lehman_Brothers_Times_Square_by_David_Shankbone.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bankruptcy"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ Einzelpersonen mit regelmäßigem Einkommen und Schulden unterhalb festgelegter 
 
 Der United States Bankruptcy Code (Titel 11 U.S.C.), 1978 erlassen und 2005 durch BAPCPA wesentlich geändert, bietet das schuldnerfreundlichste Insolvenzsystem der Welt.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/US_Bankruptcy_Courthouse_Mobile_Sept_2012.jpg/1280px-US_Bankruptcy_Courthouse_Mobile_Sept_2012.jpg" alt="US-Konkursgericht in Mobile, Alabama" loading="lazy" />
+<figcaption>Ein US-Konkursgericht in Mobile, Alabama; Verfahren nach Title 11 führen in jedem Bundesbezirk spezialisierte Konkursrichter.<span class="credit">Chris Pruitt, <a href="https://commons.wikimedia.org/wiki/File:US_Bankruptcy_Courthouse_Mobile_Sept_2012.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Chapter 7 -- Liquidation
 
 Chapter 7 sieht die Bestellung eines Treuhänders vor, der die nicht freigestellten Vermögenswerte des Schuldners liquidiert und den Erlös an die Gläubiger verteilt. Einzelne Schuldner erhalten bei Abschluss eine Befreiung von den meisten Schulden. BAPCPA führte einen "Means Test" (Section 707(b)) ein, der von Antragstellern mit überdurchschnittlichem Einkommen verlangt, die Unfähigkeit nachzuweisen, einen Chapter-13-Plan zu finanzieren, wodurch Schuldner mit höherem Einkommen von der Chapter-7-Liquidation zu Chapter-13-Rückzahlungsplänen umgeleitet werden.
@@ -111,6 +117,11 @@ Die §§ 304-314 InsO bieten ein vereinfachtes Verfahren für Verbraucherschuldn
 
 **Wirecard AG (2020):** Die Insolvenz des Zahlungsdienstleisters Wirecard AG nach einem massiven Bilanzbetrug (1,9 Mrd. EUR an fiktiven Bankguthaben) war Deutschlands größter Unternehmensskandal. Das Insolvenzverfahren wurde am 25. August 2020 eröffnet. Der Fall führte zu regulatorischen Reformen, einschließlich der Stärkung der Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin) und der Änderung der Regeln zur Aufsicht über Wirtschaftsprüfer.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg/1280px-Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg" alt="Ehemalige Wirecard-Zentrale in Aschheim bei München" loading="lazy" />
+<figcaption>Die frühere Wirecard-Zentrale in Aschheim; die Wirecard AG stellte im Juni 2020 beim Amtsgericht München Insolvenzantrag.<span class="credit">Leo Molatore, <a href="https://commons.wikimedia.org/wiki/File:Wirecard_headquarters,_Aschheim_(49556187461).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## EMRK & EU
 
 ### EU-Insolvenzverordnung (2015/848)
@@ -118,6 +129,11 @@ Die §§ 304-314 InsO bieten ein vereinfachtes Verfahren für Verbraucherschuldn
 Die Neufassungsverordnung ersetzt die Verordnung 1346/2000 und koordiniert grenzüberschreitende Insolvenzverfahren innerhalb der EU:
 
 **COMI (Mittelpunkt der hauptsächlichen Interessen):** Artikel 3(1) sieht vor, dass die Gerichte des Mitgliedstaats, in dem der Schuldner seinen COMI hat, für die Eröffnung des Hauptinsolvenzverfahrens zuständig sind. Der COMI wird beim eingetragenen Sitz des Schuldners vermutet, sofern nicht das Gegenteil bewiesen wird.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Gerichtshof der Europäischen Union in Luxemburg" loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg legt das Unionsrecht für alle Mitgliedstaaten verbindlich aus.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Universelle Wirkung:** Hauptinsolvenzverfahren haben universellen Geltungsbereich und erfassen alle Vermögenswerte des Schuldners in der gesamten EU. Sekundärverfahren können in Mitgliedstaaten eröffnet werden, in denen der Schuldner eine Niederlassung hat.
 

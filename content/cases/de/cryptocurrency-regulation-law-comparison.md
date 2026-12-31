@@ -4,7 +4,8 @@ name: "Regulierung von Kryptowährungen und digitalen Vermögenswerten: Rechtsve
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Strafrecht", "Rechtsvergleichung"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Upbit_Entrence.jpg/1280px-Upbit_Entrence.jpg"
+imageCredit: "Altostratus, <a href=\"https://commons.wikimedia.org/wiki/File:Upbit_Entrence.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cryptocurrency_regulation"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Die Regulierung von Kryptowährungen und digitalen Vermögenswerten hat sich ras
 ### Rechtsrahmen
 
 Südkorea hat einen der detailliertesten Krypto-Regulierungsrahmen in Asien entwickelt, angetrieben durch die außergewöhnlich hohen Kryptoadoptionsraten des Landes (geschätzte 13-15 % der Bevölkerung halten Krypto-Vermögenswerte).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="Nationalversammlungsgebäude in Yeouido, Seoul" loading="lazy" />
+<figcaption>Die Nationalversammlung verabschiedete am 30. Juni 2023 das Gesetz zum Schutz von Nutzern virtueller Vermögenswerte, Südkoreas erstes umfassendes Kryptogesetz, in Kraft seit 19. Juli 2024.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Gesetz zum Schutz von Nutzern virtueller Vermögenswerte (VAUPA, 2023):**
 
@@ -73,6 +79,11 @@ Im Juni 2025 verabschiedet, ergänzt das DABA das VAUPA, indem es Lizenzierungs-
 ### Bundesrahmen
 
 Der Regulierungsansatz der Vereinigten Staaten für Kryptowährungen ist durch Zuständigkeitsfragmentierung gekennzeichnet, wobei mehrere Bundesbehörden überlappende Autorität beanspruchen:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg/1280px-Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg" alt="Fassade des Hauptsitzes der U.S. Securities and Exchange Commission in Washington, D.C." loading="lazy" />
+<figcaption>Die SEC ist neben CFTC und FinCEN eine von mehreren Bundesbehörden, die in den USA sich überschneidende Zuständigkeiten für Krypto-Assets beanspruchen.<span class="credit">David (Flickr user: dbking), <a href="https://commons.wikimedia.org/wiki/File:Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters,_Washington,_D.C.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Securities and Exchange Commission (SEC):**
 
@@ -127,6 +138,11 @@ Im Juli 2025 in Kraft getreten, schuf der GENIUS Act den ersten umfassenden Bund
 
 Deutschland hat sich als eine der kryptofreundlichsten Jurisdiktionen Europas positioniert und digitale Vermögenswerte in seine bestehende Finanzregulierungsarchitektur integriert, bevor EU-weite MiCA-Anforderungen hinzukamen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg" alt="Gebäude der Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin) in Bonn" loading="lazy" />
+<figcaption>Die BaFin beaufsichtigt Kryptogeschäfte in Deutschland, zunächst nach dem Kreditwesengesetz und heute als zuständige Behörde für die MiCA-Zulassung.<span class="credit">Thomas Wolf ( Der Wolf im Wald ), <a href="https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **Kreditwesengesetz (KWG):**
 
 Deutschland war der erste EU-Mitgliedstaat, der Kryptoverwahrgeschäft als regulierte Finanzdienstleistung definierte. Das Umsetzungsgesetz zur Vierten EU-Geldwäscherichtlinie (2020) änderte das KWG, um Folgendes einzubeziehen:
@@ -179,6 +195,11 @@ Obwohl die EMRK Finanzmärkte nicht direkt reguliert, sind mehrere Konventionsre
 ### Wichtige Rechtsprechung
 
 **MiCA-Verordnung (EU) 2023/1114 – Markets in Crypto-Assets:**
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Plenarsaal des Europäischen Parlaments in Straßburg" loading="lazy" />
+<figcaption>Europäisches Parlament und Rat verabschiedeten MiCA, die Verordnung (EU) 2023/1114, das zentrale EU-Instrument zur Regulierung von Krypto-Assets.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 MiCA ist das primäre EU-Rechtsinstrument für die Krypto-Regulierung. Ihre Struktur:
 

@@ -4,7 +4,8 @@ name: "Parental Leave: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Labor Law", "Family Policy", "Gender Equality"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/President_Joe_Biden_and_former_President_Bill_Clinton_attend_an_event_marking_the_30th_anniversary_of_the_Family_and_Medical_Leave_Act%2C_Thursday%2C_February_2%2C_2023%2C_in_the_East_Room_of_the_White_House.jpg/1280px-thumbnail.jpg"
+imageCredit: "The White House, <a href=\"https://commons.wikimedia.org/wiki/File:President_Joe_Biden_and_former_President_Bill_Clinton_attend_an_event_marking_the_30th_anniversary_of_the_Family_and_Medical_Leave_Act,_Thursday,_February_2,_2023,_in_the_East_Room_of_the_White_House.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Parental_leave"
 lastUpdated: "2026-03-11"
@@ -165,6 +166,11 @@ Adopted on June 20, 2019, with a transposition deadline of August 2, 2022, this 
 
 **Roca Álvarez v. Sesa Start (Case C-104/09, 2010):** The Court held that Spanish law granting breastfeeding leave exclusively to employed mothers constituted sex discrimination, as it perpetuated a traditional division of roles between men and women.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="The Court of Justice of the European Union in Luxembourg." loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg.<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **Maïstrellis v. Ypourgos Dikaiosynis (Case C-222/14, 2015):** The Court held that denying parental leave to a male civil servant because his wife was not employed constituted direct discrimination on grounds of sex.
 
 **Lyreco Belgium v. Rogiers (Case C-588/12, 2014):** The Court held that dismissal protection during parental leave applies from the date the employee informs the employer of the intention to take leave, not only from the leave's commencement.
@@ -172,6 +178,11 @@ Adopted on June 20, 2019, with a transposition deadline of August 2, 2022, this 
 ### ECHR
 
 The European Court of Human Rights has addressed parental leave discrimination under Article 14 in conjunction with Article 8 (private and family life). In Konstantin Markin v. Russia (Application No. 30078/06, Grand Chamber Judgment of March 22, 2012), the Court found that Russia's denial of parental leave to military servicemen while granting it to servicewomen violated Article 14 taken in conjunction with Article 8. The Grand Chamber held that the different treatment could not be justified by reference to traditional gender roles or the special nature of military service.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### ILO Standards
 

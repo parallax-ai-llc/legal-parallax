@@ -4,7 +4,8 @@ name: "Hate Speech: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Media Law", "Human Rights Law", "Criminal Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg"
+imageCredit: "Gzen92, <a href=\"https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hate_speech"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ South Korea's approach to hate speech is characterized by the absence of compreh
 
 The primary opposition has come from conservative Christian organizations, which argue that hate speech prohibitions covering sexual orientation would restrict religious expression and advance a "homosexuality normalization" agenda. Political parties, reluctant to alienate religious voting blocs, have repeatedly declined to advance the legislation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="The National Assembly building in Seoul, where comprehensive anti-discrimination bills have repeatedly stalled." loading="lazy" />
+<figcaption>The National Assembly building in Seoul, where comprehensive anti-discrimination bills have repeatedly stalled.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Existing Protections
 
 Despite the absence of comprehensive legislation, limited protections exist:
@@ -73,6 +79,11 @@ The United States stands alone among mature democracies in providing constitutio
 **Virginia v. Black, 538 U.S. 343 (2003):** The Court upheld Virginia's cross-burning statute to the extent it prohibited cross burning with the intent to intimidate, recognizing true threats as unprotected speech. However, the Court struck down the statutory provision that treated cross burning as prima facie evidence of intimidating intent.
 
 **Matal v. Tam, 582 U.S. 218 (2017):** The Court unanimously struck down the Lanham Act's "disparagement clause" prohibiting registration of trademarks that disparage persons, affirming that "speech may not be banned on the ground that it expresses ideas that offend."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court Building, where Brandenburg v. Ohio (1969) set the incitement test that protects most hate speech." loading="lazy" />
+<figcaption>The U.S. Supreme Court Building, where Brandenburg v. Ohio (1969) set the incitement test that protects most hate speech.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Hate Crimes vs. Hate Speech
 
@@ -106,6 +117,11 @@ Germany maintains arguably the most comprehensive hate speech regime among democ
 
 Section 130(3) StGB specifically criminalizes the denial or gross trivialization of acts committed under National Socialist rule that constitute genocide within the meaning of Section 6 of the Völkerstrafgesetzbuch (Code of Crimes Against International Law). The Federal Constitutional Court has repeatedly upheld this provision, holding in BVerfGE 90, 241 (1994) that the assertion of the Holocaust as a historical fact is not a protected opinion but a provably false factual claim, and that its denial constitutes an attack on the dignity of Holocaust victims.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg/1280px-Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg" alt="The Memorial to the Murdered Jews of Europe in Berlin; Holocaust denial is a crime under § 130(3) StGB." loading="lazy" />
+<figcaption>The Memorial to the Murdered Jews of Europe in Berlin; Holocaust denial is a crime under § 130(3) StGB.<span class="credit">Nize Nicolai Schäfer, <a href="https://commons.wikimedia.org/wiki/File:Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### NetzDG (Netzwerkdurchsetzungsgesetz, 2017)
 
 The NetzDG, enacted on October 1, 2017, required social media platforms with more than 2 million German users to:
@@ -117,6 +133,11 @@ The NetzDG, enacted on October 1, 2017, required social media platforms with mor
 - Designate a domestic agent for legal service
 
 Violations were punishable by fines up to 50 million EUR. The NetzDG has been largely superseded by the EU Digital Services Act since 2024 but served as an influential model for platform content regulation worldwide.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="The Reichstag building in Berlin, where the Bundestag passed the Network Enforcement Act in 2017." loading="lazy" />
+<figcaption>The Reichstag building in Berlin, where the Bundestag passed the Network Enforcement Act in 2017.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Enforcement Statistics
 
@@ -148,6 +169,11 @@ The ECHR applies two approaches to hate speech:
 - **Jersild v. Denmark (Application No. 15890/89, Judgment of September 23, 1994):** The Court found that Denmark's conviction of a journalist for aiding and abetting the dissemination of racist statements violated Article 10. The journalist had broadcast a news program featuring interviews with racist individuals and had not endorsed their views.
 - **Féret v. Belgium (Application No. 15615/07, Judgment of July 16, 2009):** The Court upheld Belgium's conviction of a political party leader for distributing racist leaflets during election campaigns, finding no violation of Article 10.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="The main courtroom of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The main courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### EU Code of Conduct on Illegal Hate Speech Online (2016)
 
 The European Commission and major technology companies (Facebook, Microsoft, Twitter, YouTube) agreed to a voluntary Code of Conduct in May 2016, committing companies to review the majority of notified hate speech within 24 hours and remove or disable access to content determined to be illegal. By 2023, participating platforms reported reviewing over 90% of notifications within 24 hours, with removal rates averaging approximately 63%.
@@ -155,6 +181,11 @@ The European Commission and major technology companies (Facebook, Microsoft, Twi
 ### Digital Services Act
 
 The DSA (Regulation 2022/2065) provides the comprehensive framework for addressing illegal content online, including hate speech. The DSA does not define what constitutes illegal hate speech (this remains a matter of national law under the Framework Decision), but establishes obligations for platforms to act on illegal content notifications, maintain transparent content moderation policies, and provide effective complaint mechanisms.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="The European Parliament's hemicycle in Strasbourg." loading="lazy" />
+<figcaption>The European Parliament's hemicycle in Strasbourg.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Gender-Based Hate Speech
 

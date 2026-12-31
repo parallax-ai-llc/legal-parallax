@@ -4,7 +4,8 @@ name: "Quiebra: Un Análisis Jurídico Comparado"
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Derecho Corporativo", "Derecho Concursal", "Derechos de los Acreedores"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Lehman_Brothers_Times_Square_by_David_Shankbone.jpg/1280px-Lehman_Brothers_Times_Square_by_David_Shankbone.jpg"
+imageCredit: "David Shankbone, <a href=\"https://commons.wikimedia.org/wiki/File:Lehman_Brothers_Times_Square_by_David_Shankbone.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bankruptcy"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ Las personas con ingresos regulares y deudas por debajo de umbrales específicos
 
 El United States Bankruptcy Code (Title 11 U.S.C.), promulgado en 1978 y sustancialmente reformado por la BAPCPA en 2005, proporciona el sistema concursal más favorable al deudor del mundo.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/US_Bankruptcy_Courthouse_Mobile_Sept_2012.jpg/1280px-US_Bankruptcy_Courthouse_Mobile_Sept_2012.jpg" alt="Tribunal federal de quiebras en Mobile, Alabama" loading="lazy" />
+<figcaption>Un tribunal federal de quiebras en Mobile (Alabama); los casos del Título 11 los conocen jueces de quiebras especializados en cada distrito federal.<span class="credit">Chris Pruitt, <a href="https://commons.wikimedia.org/wiki/File:US_Bankruptcy_Courthouse_Mobile_Sept_2012.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Chapter 7 -- Liquidación
 
 El Chapter 7 prevé el nombramiento de un síndico que liquida los activos no exentos del deudor y distribuye los ingresos a los acreedores. Los deudores individuales reciben una exoneración de la mayoría de las deudas tras la finalización. La BAPCPA introdujo una "prueba de medios" (Section 707(b)) que requiere que los solicitantes con ingresos superiores a la mediana demuestren su incapacidad para financiar un plan del Chapter 13, desviando a los deudores de mayores ingresos de la liquidación del Chapter 7 a los planes de pago del Chapter 13.
@@ -111,6 +117,11 @@ Las Sections 304-314 InsO proporcionan un procedimiento simplificado para deudor
 
 **Wirecard AG (2020):** La insolvencia del procesador de pagos Wirecard AG tras un fraude contable masivo (1.900 millones de EUR en saldos bancarios ficticios) fue el mayor escándalo corporativo de Alemania. Los procedimientos de insolvencia se abrieron el 25 de agosto de 2020. El caso impulsó reformas regulatorias, incluyendo el fortalecimiento de la Autoridad Federal de Supervisión Financiera (BaFin) y la modificación de las normas de supervisión de auditorías.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg/1280px-Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg" alt="Antigua sede de Wirecard en Aschheim, cerca de Múnich" loading="lazy" />
+<figcaption>La antigua sede de Wirecard en Aschheim; Wirecard AG solicitó la insolvencia ante el juzgado de Múnich en junio de 2020.<span class="credit">Leo Molatore, <a href="https://commons.wikimedia.org/wiki/File:Wirecard_headquarters,_Aschheim_(49556187461).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## TEDH y UE
 
 ### EU Regulation on Insolvency Proceedings (2015/848)
@@ -118,6 +129,11 @@ Las Sections 304-314 InsO proporcionan un procedimiento simplificado para deudor
 El Reglamento Refundido reemplaza al Regulation 1346/2000 y coordina los procedimientos de insolvencia transfronteriza dentro de la UE:
 
 **COMI (Centro de Intereses Principales):** El Article 3(1) establece que los tribunales del estado miembro donde el deudor tiene su COMI tienen jurisdicción para abrir los procedimientos principales de insolvencia. Se presume que el COMI es el domicilio social del deudor, salvo prueba en contrario.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Tribunal de Justicia de la Unión Europea en Luxemburgo" loading="lazy" />
+<figcaption>El Tribunal de Justicia de la Unión Europea en Luxemburgo interpreta el Derecho de la UE para todos los Estados miembros.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Efecto Universal:** Los procedimientos principales de insolvencia tienen alcance universal, abarcando todos los activos del deudor en la UE. Pueden abrirse procedimientos secundarios en estados miembros donde el deudor tenga un establecimiento.
 

@@ -4,7 +4,8 @@ name: "職場薬物検査：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["プライバシー法", "雇用法", "公衆衛生"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/US_Navy_010717-N-1350W-002_Drug_screening_lab_prepares_samples.jpg/1280px-US_Navy_010717-N-1350W-002_Drug_screening_lab_prepares_samples.jpg"
+imageCredit: "U.S. Navy photo by Photographer’s Mate 2nd Class Jim Watson, <a href=\"https://commons.wikimedia.org/wiki/File:US_Navy_010717-N-1350W-002_Drug_screening_lab_prepares_samples.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Drug_test"
 lastUpdated: "2026-03-11"
@@ -92,6 +93,11 @@ lastUpdated: "2026-03-11"
 
 **Chandler v. Miller, 520 U.S. 305 (1997)：** 裁判所は、州職の候補者に対する薬物検査合格をジョージア州が義務付けた要件を、この状況において無疑検査を正当化するに足る特別な必要性がないとして違憲と判断した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="米国連邦最高裁判所の庁舎" loading="lazy" />
+<figcaption>Skinner事件とVon Raab事件(1989年)で鉄道・税関職員の薬物検査を合憲とした米国連邦最高裁判所。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 州レベルの規制
 
 州法は大きく異なっている。
@@ -169,6 +175,11 @@ DOTが規制するポジションは州の合法化にかかわらず連邦の�
 - そのような侵害は「法律に従い」正当な目的を追求し「民主的社会において必要」でなければならない
 - 加盟国は検査の適切な範囲を決定する際に評価の余地を享受する
 - 安全に敏感な労働者の検査は一般に許容される。一般的労働力の検査はより高い正当化が必要である
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>Madsen対デンマーク事件やWretlund対スウェーデン事件で安全上重要な職務の労働者への薬物検査が第8条と両立するとした欧州人権裁判所の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### GDPRと健康データ
 

@@ -4,7 +4,8 @@ name: "Climate Change Litigation: Cross-Jurisdictional Comparison"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Comparative Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Den_Haag_-_Hoge_Raad_der_Nederlanden_%2824955700807%29.jpg/1280px-Den_Haag_-_Hoge_Raad_der_Nederlanden_%2824955700807%29.jpg"
+imageCredit: "Fred Romero from Paris, France, <a href=\"https://commons.wikimedia.org/wiki/File:Den_Haag_-_Hoge_Raad_der_Nederlanden_(24955700807).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Climate_change_litigation"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ South Korea's Nationally Determined Contribution (NDC) under the Paris Agreement
 - **Do-Hyun Kim et al. v. South Korea (Constitutional Court, 29 August 2024):** Four consolidated cases filed by 255 plaintiffs, many of whom were minors. The Court unanimously held that Article 8 of the Carbon Neutrality Act was unconstitutional in failing to provide adequate intermediate targets for the period 2031-2049. The Court ordered the National Assembly to amend the provision by 28 February 2026. This ruling was the first successful constitutional climate case in Asia and established that the state's duty to protect citizens' fundamental rights includes addressing the climate crisis.
 - **Youth Climate Petition (2020):** Filed by 19 young people aged 11-25, this was the first climate petition to the Constitutional Court, alleging that the government's insufficient climate action violated their constitutional rights.
 - **Korean Climate Litigation Coalition Cases (2020-2024):** A series of cases coordinated by civil society organizations including Green Korea United and the Korean Federation for Environmental Movement, challenging various aspects of the government's climate policy.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="Constitutional Court of Korea building in Seoul" loading="lazy" />
+<figcaption>On August 29, 2024, the Constitutional Court unanimously held Article 8 of the Carbon Neutrality Act unconstitutional in Do-Hyun Kim et al. v. South Korea.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## United States
 
@@ -141,6 +147,11 @@ This doctrinal innovation has influenced climate litigation worldwide, including
 - **Deutsche Umwelthilfe (DUH) v. Federal Government (2024):** The environmental organization sued the federal government for failing to comply with the KSG's sectoral emission budgets in the buildings and transport sectors. The Berlin Administrative Court ruled in DUH's favor in November 2024, ordering the government to implement emergency climate measures, though the government appealed.
 - **Greenpeace Germany v. Volkswagen (2021-present):** Greenpeace filed suit against Volkswagen in the Braunschweig Regional Court, seeking a court order requiring VW to cease manufacturing and selling combustion engine vehicles by 2030, relying on the BVerfG's Neubauer reasoning and tort law principles.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Federal Constitutional Court building in Karlsruhe" loading="lazy" />
+<figcaption>In Neubauer et al. v. Germany (2021), the First Senate of the Federal Constitutional Court held parts of the Federal Climate Protection Act incompatible with the Basic Law.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU Framework
 
 ### Convention Articles
@@ -155,6 +166,11 @@ This doctrinal innovation has influenced climate litigation worldwide, including
 - **Urgenda Foundation v. State of the Netherlands (Supreme Court, 20 December 2019, ECLI:NL:HR:2019:2007):** While a domestic Dutch case, the Supreme Court relied extensively on ECHR Articles 2 and 8 to uphold the order requiring the Dutch government to reduce emissions by at least 25% by 2020 compared to 1990 levels. This was the first case worldwide in which a court ordered a government to reduce emissions based on human rights obligations.
 - **Duarte Agostinho et al. v. Portugal and 32 Other States (Grand Chamber, 9 April 2024, App. No. 39371/20):** Six Portuguese youth alleged that 33 European states' inadequate climate policies violated their rights under Articles 2, 8, and 14. The Grand Chamber declared the case inadmissible for failure to exhaust domestic remedies, establishing that climate litigants must first pursue claims in national courts before resorting to the ECtHR.
 - **Carême v. France (Grand Chamber, 9 April 2024, App. No. 7189/21):** A former mayor of Grande-Synthe challenged France's climate policy. The Grand Chamber found that the applicant lacked victim status because he had moved away from the municipality, clarifying the personal nexus required for standing in climate cases.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights building in Strasbourg" loading="lazy" />
+<figcaption>The Grand Chamber in Strasbourg decided Verein KlimaSeniorinnen Schweiz v. Switzerland on April 9, 2024, finding a violation of Article 8.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **EU Legislative Framework:**
 
@@ -187,6 +203,11 @@ Constitutional climate litigation has proven most successful in jurisdictions wi
 ### Tort Liability Against Corporations
 
 Corporate climate tort litigation represents a distinct and growing strategy:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Kraftwerk_Neurath_Bl%C3%B6cke_A-E.JPG/1280px-Kraftwerk_Neurath_Bl%C3%B6cke_A-E.JPG" alt="Lignite-fired units A to E of the RWE power station at Neurath, Germany" loading="lazy" />
+<figcaption>In Lliuya v. RWE, a Peruvian farmer sought to hold the operator of plants like Neurath liable in proportion to RWE's share of global emissions.<span class="credit">Stodtmeister, <a href="https://commons.wikimedia.org/wiki/File:Kraftwerk_Neurath_Bl%C3%B6cke_A-E.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 - **Attribution Science:** The scientific basis for climate tort claims has strengthened significantly through carbon attribution research, particularly the Climate Accountability Institute's "Carbon Majors" dataset establishing that approximately 70% of cumulative global emissions are traceable to just 100 fossil fuel producers.
 - **Causation Challenges:** The primary legal obstacle remains establishing specific causation between individual emitters and localized climate harms. The Lliuya v. RWE case in Germany is pioneering the use of proportional liability (RWE's 0.47% contribution to global emissions) to overcome the "drop in the ocean" causation defense.

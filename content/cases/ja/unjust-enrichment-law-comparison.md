@@ -4,7 +4,8 @@ name: "不当利得と原状回復：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "債務法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/BGB_von_1896.jpg/1280px-BGB_von_1896.jpg"
+imageCredit: "Elleff Groom, <a href=\"https://commons.wikimedia.org/wiki/File:BGB_von_1896.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Unjust_enrichment"
 lastUpdated: "2026-03-16"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-16"
 
 **無効な契約と相互返還：** 契約が無効（무효）または取消（취소）された場合、大法院は双方がそれぞれの給付の返還について不当利得請求権を有すると判示してきた。裁判所は、（有形財産の引渡しではなく）役務を提供した当事者が、役務の客観的価値を回収できるか、相手方が実際に受けた利益の限度に留まるかという複雑な問題を取り扱っている（大法院判決2003Da24215）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草洞の韓国大法院。" loading="lazy" />
+<figcaption>ソウル瑞草洞の韓国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **不当利得と不動産登記：** 韓国の不当利得法の重要な一群は、不動産が真の所有者でない者の名義で登記されている状況に関するものである。大法院は、真の所有者でない登記名義人が登記上の権原を不当利得として保有しているとし、真の所有者は物権（물권）請求と並行して、またはそれに代えて登記移転請求（등기이전청구）としての不当利得請求を提起できると一貫して判示してきた。
 
 **三者関係（삼각관계）：** 三者間で利得が生じる場合（例えば、AがCの指示でBに支払う場合、またはAの財産がCの不法行為によりBに移転する場合）、大法院はどの当事者がどの相手方に対して不当利得請求を有するかを決定する法理を発展させ、ドイツのDreipersonenverhältnis（三者関係）の法理を韓国の状況に適合させている。
@@ -89,6 +95,11 @@ lastUpdated: "2026-03-16"
 ### 不法利得の吐き出し
 
 米国法は独自に吐き出し（disgorgement）を認めている。すなわち、原告の損失ではなく被告の利得によって原状回復を測定する。*Snepp v. United States*, 444 U.S. 507 (1980)において、最高裁判所は機密保持契約に違反して出版された元CIA職員の著書の利益に対して擬制信託を課し、政府の損失ではなく職員の印税によって測定した。吐き出しは故意の不法行為、信認義務違反、および一定の知的財産権侵害に対して利用可能である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="合衆国最高裁判所。Snepp v. United States（1980年）で元CIA職員の著書収益に擬制信託を認めた。" loading="lazy" />
+<figcaption>合衆国最高裁判所。Snepp v. United States（1980年）で元CIA職員の著書収益に擬制信託を認めた。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## ドイツ
 
@@ -126,6 +137,11 @@ lastUpdated: "2026-03-16"
 
 BGHは三者間の不当利得状況について、Leistungskondiktionの優先性および利得請求は給付連鎖に従うべきであるという原則に導かれた精巧な規則を発展させている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="カールスルーエの連邦通常裁判所（Bundesgerichtshof）。三者間の不当利得関係の法理を判例で形成してきた。" loading="lazy" />
+<figcaption>カールスルーエの連邦通常裁判所（Bundesgerichtshof）。三者間の不当利得関係の法理を判例で形成してきた。<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **指図事例（Anweisungsfälle）：** AがBに対しCへの支払いを指図する場合、BGHはこれを2つの給付を含むものとして扱う。すなわち、AからCへの給付（Bを通じて）が「補填関係」（Deckungsverhältnis）であり、AからBへの給付が「対価関係」（Valutaverhältnis）である。指図に瑕疵がある場合、CはAに（Bにではなく）利得を返還しなければならない。対価関係に瑕疵がある場合、BはAに対して請求しなければならない。
 
 **二重瑕疵事例（Doppelmangel）：** 指図と基礎的義務の双方に瑕疵がある場合、BGHは一般にLeistungskondiktionが給付連鎖に従うという原則を維持するが、不当な結果を避けるために直接請求（Durchgriffskondiktion）が必要な場合には例外が適用される。
@@ -136,6 +152,11 @@ BGHは三者間の不当利得状況について、Leistungskondiktionの優先�
 
 ECHRは不当利得の原理を主に国家行為および財産の原状回復の文脈で取り扱ってきた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Strasbourg-_European_Court_of_Human_Rights.jpg/1280px-Strasbourg-_European_Court_of_Human_Rights.jpg" alt="ストラスブールの欧州人権裁判所の法廷。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷。<span class="credit">CherryX, <a href="https://commons.wikimedia.org/wiki/File:Strasbourg-_European_Court_of_Human_Rights.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **国家の利得と財産：** *Stran Greek Refineries and Stratis Andreadis v. Greece*（申立番号13427/87, 1994年）において、裁判所は、国家に補償金の支払いを命じるはずであった仲裁裁定をギリシャが遡及的に無効としたことが第1議定書第1条の違反を構成すると判示し、契約上合意された補償を支払わずに利益を保持する国家の行為が不均衡であることを実質的に認めた。
 
 **移行国家における財産の原状回復：** 裁判所は、旧共産主義体制下で没収された財産の原状回復を広範に取り扱い、各国が原状回復制度の設計において広い評価の余地を有するが、制度が比例的に運用され、個人に過度の負担を課さないことを確保しなければならないとしている。*Broniowski v. Poland*（申立番号31443/96, 大法廷、2004年）において、裁判所はバグ川以東の領土から移住した者への補償財産に関する法定の権利の不履行から生じる組織的違反を認定した。
@@ -143,6 +164,11 @@ ECHRは不当利得の原理を主に国家行為および財産の原状回復�
 ### EU不当利得枠組み
 
 **Rome II規則（EC）No. 864/2007, 第10条：** 不当利得から生じる非契約的義務に関する準拠法規則を確立している。義務が既存の関係（契約など）との関連で生じる場合、その関係を規律する法が適用される。それ以外の場合、準拠法は以下により決定される。（1）当事者の共通常居所地法、または（2）利得が生じた国の法。ただし、明らかにより密接な関連を有する国への逸脱条項が適用される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg" alt="ルクセンブルクの欧州連合司法裁判所（CJEU）。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所（CJEU）。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **消費者保護における原状回復：** 不公正契約条項指令（93/13/EEC）に基づく不公正な契約条項の無効化後、CJEUは消費者が不公正条項の下で支払った金額の原状回復を受ける権利を有すると判示してきた。*Banco Español de Crédito*（Case C-618/10, 2012年）およびその後の判例において、CJEUは国内裁判所が実効的な原状回復を確保しなければならないという原則を発展させた。これには、不公正条項が存在しなかった場合に消費者が置かれていたであろう法的・事実的状況の回復が含まれる。
 

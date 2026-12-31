@@ -4,7 +4,8 @@ name: "过失杀人：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "杀人罪法", "量刑法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg"
+imageCredit: "Gerd Eichmann, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Involuntary_manslaughter"
 lastUpdated: "2026-03-11"
@@ -43,6 +44,11 @@ lastUpdated: "2026-03-11"
 韩国法院围绕不作为何时将过失致死转化为不作为故意杀人（부작위에 의한 살인）发展了判例：
 
 **大法院判决2015도6809（2015年）——世越号事件（船长）：** 光州高等法院以遗弃杀人而非过失致死罪判处船长李准硕有罪，认定其在明知乘客将溺亡的情况下故意未下达疏散命令构成不作为故意杀人。大法院维持了这一分析，确立了当负有注意义务的行为人在确知将产生致命后果的情况下有意识地决定不作为时，犯罪行为从过失转化为故意。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e9/Ferry_Sewol_1.jpg" alt="世越号客轮" loading="lazy" />
+<figcaption>2014年沉没前的世越号；船长被认定构成不作为杀人罪而非过失致人死亡罪。<span class="credit">jinjoo2713 (Naver User), <a href="https://commons.wikimedia.org/wiki/File:Ferry_Sewol_1.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **大法院判决2002도995（2002年）：** 法院审理了一起医生在明知患者不接受治疗将死亡的情况下拒绝提供急救治疗的案件。法院裁定，医生的故意不作为加上对死亡几乎确定发生的认知构成不作为杀人而非过失致死。
 
@@ -116,6 +122,11 @@ lastUpdated: "2026-03-11"
 
 **有认识过失：** 行为人认识到致死风险但相信该风险不会实现。属于第222条（过失致死，最高5年）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Berlin%2C_Verkehr_am_Kurf%C3%BCrstendamm_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._001529.jpg/1280px-Berlin%2C_Verkehr_am_Kurf%C3%BCrstendamm_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._001529.jpg" alt="柏林选帝侯大街上的交通" loading="lazy" />
+<figcaption>柏林选帝侯大街上的交通（历史照片），该街是2016年&quot;柏林飙车&quot;案的非法赛车现场；联邦最高法院基于间接故意维持了谋杀罪判决。<span class="credit">Staatsarchiv Freiburg, Landesarchiv Baden-Württemberg, <a href="https://commons.wikimedia.org/wiki/File:Berlin,_Verkehr_am_Kurf%C3%BCrstendamm_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._001529.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **间接故意（Dolus Eventualis）：** 行为人认识到致死风险并接受其作为行为可能后果。构成第212条下的故意杀人（Totschlag，5-15年）或可能构成第211条下的谋杀（Mord，终身监禁）。
 
 **联邦最高法院，2018年3月1日判决（4 StR 399/17——柏林飙车案）：** 在柏林非法飙车案中，联邦最高法院维持了一名在非法赛车过程中撞死行人的驾驶员的谋杀罪定罪，认定间接故意基于驾驶员对致命风险的接受。这一里程碑式判决显著扩大了故意杀人罪对传统上被归类为过失致死的鲁莽驾驶案件的适用范围。
@@ -149,6 +160,11 @@ lastUpdated: "2026-03-11"
 欧洲人权法院通过第2条（生命权）确立了关于过失杀人的重要义务：
 
 **实体义务：** 各国必须建立充分威慑和惩罚过失致死的刑法框架，特别是在国家工作人员负有责任的情况下。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧洲人权法院法庭" loading="lazy" />
+<figcaption>其第2条判例要求在特定情形下对过失致死作出有效刑法回应的欧洲人权法院。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **程序义务：** 各国必须对因过失导致的死亡进行有效调查，并确保适当的问责机制。
 

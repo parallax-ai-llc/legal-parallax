@@ -4,7 +4,8 @@ name: "보증: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["계약법", "소비자 보호", "상법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Federal_Trade_Commission_Building_3.jpg/1280px-Federal_Trade_Commission_Building_3.jpg"
+imageCredit: "Kurt Kaiser, <a href=\"https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_3.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Warranty"
 lastUpdated: "2026-03-11"
@@ -97,6 +98,11 @@ UCC Section 2-316은 구체적 요건에 따라 묵시적 보증의 면책을 �
 
 **적합성 기준(Section 434 BGB):** 물건은 위험이 이전되는 시점에 합의된 품질(주관적 요건)을 갖추고, 계약에서 의도한 통상적 사용 및 특정 사용에 적합하며, 합의된 부속품 및 설명서와 함께 인도되고, 매도인 또는 제조자의 공개적 진술에 기초하여 매수인이 합리적으로 기대할 수 있는 것에 부합하는 경우(객관적 요건) 하자가 없다. Directive (EU) 2019/771을 이행한 2022년 개혁은 조립 요건과 디지털 요소가 포함된 상품에 대한 지속적 업데이트 공급 요건을 추가하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Karlsruhe_BGH_2.jpg/1280px-Karlsruhe_BGH_2.jpg" alt="카를스루에의 독일 연방대법원(BGH)" loading="lazy" />
+<figcaption>하자 있는 물건에 대한 민법(BGB) 담보책임 규정을 해석하는 카를스루에의 연방대법원(BGH).<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_BGH_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 구제수단 위계(Nacherfullung 우선)
 
 독일 보증법은 엄격한 위계적 구제 체계를 부과한다:
@@ -150,6 +156,11 @@ Directive (EU) 2019/770은 스트리밍 서비스, 클라우드 저장소, 다�
 **Weber and Putz(Joined Cases C-65/09 and C-87/09, 2011):** 법원은 결함 상품을 교환할 매도인의 의무에는 원래 계약에 설치가 포함되지 않았더라도 결함 상품의 제거 및 교환 상품의 설치 비용을 부담하는 것이 포함된다고 판시하였으며, 다만 그러한 비용이 불균형적이지 않아야 한다고 하였다.
 
 **Faber v. Autobedrijf Hazet Ochten BV(Case C-497/13, 2015):** 법원은 당시 적용되던 Directive 1999/44/EC에 따른 입증책임 전환의 범위를 명확히 하여, 소비자가 적합성 결여의 원인을 입증하거나 이를 매도인에게 귀속시킬 필요가 없다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>회원국의 EU 소비자 보증 규정 적용 방식을 좌우하는 룩셈부르크의 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

@@ -4,7 +4,8 @@ name: "현대판 노예제와 인신매매: 다국적 비교"
 date: "2026-03-16"
 nationality: "국제"
 occupation: ["법률 분석", "비교법", "인권법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg"
+imageCredit: "Gzen92, <a href=\"https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Modern_slavery"
 lastUpdated: "2026-03-16"
@@ -92,6 +93,11 @@ FAR Subpart 22.17 및 52.222-50은 연방 계약업체와 하도급업체가 모
 
 **적용 범위:** 최초에 독일에 본사를 둔 3,000인 이상 기업(2023년 1월 1일부터)에 적용되었으며, 1,000인 이상 기업(2024년 1월 1일부터)으로 확대되었다. 이 법은 기업의 자체 사업 운영, 계약 파트너(직접 공급업체)의 행위, 그리고 입증된 인지가 있는 경우 공급망 하류의 간접 공급업체를 다룬다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="연방의회가 자리한 베를린 제국의회 의사당" loading="lazy" />
+<figcaption>연방의회가 자리한 베를린 제국의회 의사당<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **실사 의무:** 기업은 위험 관리 체계를 수립하고, 정기적 및 비정기적 위험 분석을 수행하며, 정책 선언을 채택하고, 자체 사업 영역 및 직접 공급업체에 대한 예방 조치를 시행하며, 위반이 확인되면 시정 조치를 취하고, 고충 처리 체계를 마련하며, 연간 준수 상황을 문서화하고 보고하여야 한다.
 
 **집행:** 연방경제수출통제청(BAFA)이 관할 집행 기관으로서, 조사를 수행하고 준수를 명하며 매출액 4억 유로 이상인 기업에 대해 연간 전 세계 평균 매출액의 최대 2%에 해당하는 과태료를 부과할 수 있다. 미준수 시 최대 3년간 공공조달에서 배제될 수도 있다.
@@ -109,6 +115,11 @@ FAR Subpart 22.17 및 52.222-50은 연방 계약업체와 하도급업체가 모
 유럽인권재판소는 ECHR 제4조(노예제 및 강제노동 금지)에 따라 변혁적 판례를 발전시켰다:
 
 **Siliadin v. France (Application No. 73316/01, 2005):** 프랑스가 가사 노동자로 예종 상태에 놓인 토고 국적자에게 적절한 형법적 보호를 제공하지 못하여 제4조를 위반한 획기적 사건이다. 법원은 제4조가 국가에 제4조가 금지하는 관행을 처벌하는 형사 법률을 채택하고 이를 실제로 적용할 것을 요구한다고 판시하여 적극적 의무를 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소 법정<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Rantsev v. Cyprus and Russia (Application No. 25965/04, 2010):** 법원은 인신매매가 ECHR 제4조의 적용 범위에 해당한다고 판시하며 키프로스와 러시아 양국의 위반을 인정하였다. 법원은 제4조가 인신매매에 대응하기 위한 입법 및 행정 체계를 수립하고, 확인된 또는 잠재적 피해자를 보호하기 위한 운영적 조치를 취하며, 잠재적 인신매매 상황을 수사할 적극적 의무를 수반한다고 확립하였다.
 
@@ -131,6 +142,11 @@ FAR Subpart 22.17 및 52.222-50은 연방 계약업체와 하도급업체가 모
 ### Corporate Sustainability Due Diligence Directive (CSDDD)
 
 2024년에 대대적인 협상 끝에 채택된 CSDDD는 지정된 기준을 충족하는 대규모 EU 및 비EU 기업에 가치사슬 전반에 걸친 인권 및 환경 실사를 요구한다. 이 지침은 강제노동과 인신매매를 포함한 부정적 인권 영향의 식별, 예방, 완화, 구제를 의무화하고, 실사 의무 위반에 대한 민사 책임을 수립한다. 기업은 또한 기후 전환 계획을 채택하여야 한다. CSDDD는 전체 가치사슬(직접 공급업체만이 아닌)을 다루고, 민사 책임을 수립하며, 기후 전환 계획을 요구한다는 점에서 독일의 LkSG보다 더 나아간다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부(베를레몽 빌딩)" loading="lazy" />
+<figcaption>브뤼셀의 유럽연합 집행위원회 본부(베를레몽 빌딩)<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### EU 강제노동 규정
 

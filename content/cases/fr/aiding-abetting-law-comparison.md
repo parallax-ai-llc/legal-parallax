@@ -4,7 +4,8 @@ name: "Complicité et aide : analyse juridique comparée"
 date: "2026-03-11"
 nationality: "Comparatif"
 occupation: ["Droit pénal", "Complicité", "Responsabilité accessoire"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Statue_of_Lady_Justice%2C_Bangladesh.png"
+imageCredit: "AimanAbir18plus, <a href=\"https://commons.wikimedia.org/wiki/File:Statue_of_Lady_Justice%2C_Bangladesh.png\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aiding_and_abetting"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ La complicité par aide et assistance -- l'acte d'aider, de faciliter ou d'encou
 ### Cadre juridique
 
 Le Code pénal sud-coréen distingue trois formes de participation criminelle : les co-auteurs (공동정범, article 30), les instigateurs (교사범, article 31) et les complices/aidants (종범, article 32).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="La Cour suprême de Corée à Seocho-gu, Séoul." loading="lazy" />
+<figcaption>La Cour suprême de Corée à Seocho-gu, Séoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Article 32 -- Complice (종범) :** Paragraphe 1 : « Toute personne qui aide et assiste un auteur principal est punie comme complice. » Paragraphe 2 : « La peine du complice est réduite par rapport à la peine de l'infraction principale. » Cette réduction obligatoire distingue le droit coréen de l'approche américaine de responsabilité égale.
 
@@ -65,6 +71,11 @@ La réduction obligatoire de peine pour les complices en vertu de l'article 32(2
 
 **18 U.S.C. Section 2 -- Aiding and Abetting :** « (a) Quiconque commet une infraction contre les États-Unis ou aide, assiste, conseille, commande, incite ou procure sa commission, est punissable comme auteur principal. (b) Quiconque cause volontairement l'accomplissement d'un acte qui, s'il était directement accompli par lui ou par un autre, constituerait une infraction contre les États-Unis, est punissable comme auteur principal. »
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Le bâtiment de la Cour suprême des États-Unis à Washington." loading="lazy" />
+<figcaption>Le bâtiment de la Cour suprême des États-Unis à Washington.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 Cette disposition abolit effectivement la distinction de common law entre auteurs principaux et complices avant le fait, rendant tous les participants également responsables. Comme la Cour suprême l'a déclaré dans Standefer v. United States, 447 U.S. 10 (1980), la Section 2 « abolit la distinction entre auteurs principaux et complices et les rend tous auteurs principaux ».
 
 **18 U.S.C. Section 3 -- Complice après le fait :** Une personne qui, sachant qu'une infraction a été commise, reçoit, soulage, réconforte ou assiste le délinquant pour empêcher ou prévenir son arrestation, son procès ou sa punition, encourt jusqu'à la moitié de la peine maximale pour l'infraction sous-jacente (ou 15 ans si l'infraction sous-jacente est passible de la réclusion à perpétuité ou de la peine de mort).
@@ -97,6 +108,11 @@ De nombreux États ont également reconsidéré cette doctrine. La Cour suprême
 ### Cadre juridique
 
 Le droit pénal allemand prévoit une hiérarchie détaillée de participation, distinguant entre l'exécution (Täterschaft) et la participation (Teilnahme), cette dernière étant subdivisée en instigation (Anstiftung) et aide (Beihilfe).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="La Cour fédérale de justice (BGH), plus haute juridiction civile et pénale d’Allemagne, à Karlsruhe." loading="lazy" />
+<figcaption>La Cour fédérale de justice (BGH), plus haute juridiction civile et pénale d’Allemagne, à Karlsruhe.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 27 StGB -- Aide (Beihilfe) :** « (1) Comme aidant, quiconque aide intentionnellement une autre personne dans la commission intentionnelle d'un acte illicite est puni. (2) La peine de l'aidant est déterminée selon le cadre légal applicable à l'auteur. La peine est atténuée conformément à l'article 49(1). »
 
@@ -141,6 +157,11 @@ En vertu de l'article 27(2), la peine de l'aidant est obligatoirement atténuée
 La CEDH aborde la complicité principalement à travers la doctrine des obligations positives et les garanties du procès équitable :
 
 **Article 3 -- Obligations positives :** Les États ont une obligation positive d'établir des dispositions pénales efficaces, y compris des cadres de complicité adéquats, pour protéger les individus contre des traitements contraires à l'article 3. La jurisprudence de la Cour dans des affaires telles que M.C. c. Bulgarie (Requête n° 39272/98, arrêt du 4 décembre 2003) a exigé des États qu'ils veillent à ce que toutes les formes de participation à des crimes graves, y compris l'aide, soient effectivement incriminées et poursuivies.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Le Palais des droits de l’homme de la Cour européenne des droits de l’homme à Strasbourg." loading="lazy" />
+<figcaption>Le Palais des droits de l’homme de la Cour européenne des droits de l’homme à Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 6 -- Procès équitable dans les affaires de complicité :** La Cour a abordé des questions spécifiques de procès équitable découlant des poursuites pour complicité :
 

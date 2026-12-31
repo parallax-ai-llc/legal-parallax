@@ -4,7 +4,8 @@ name: "算法定价监管：跨法域比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "竞争法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Store_Electronic_Systems_S-tag_Electronic_Shelf_Label.JPG/1280px-Store_Electronic_Systems_S-tag_Electronic_Shelf_Label.JPG"
+imageCredit: "Fdzevbez55, <a href=\"https://commons.wikimedia.org/wiki/File:Store_Electronic_Systems_S-tag_Electronic_Shelf_Label.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dynamic_pricing"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-16"
 
 KFTC对算法定价的方法经历了几个阶段。最初，委员会将动态定价视为总体上有利于竞争的，能够实现有效的价格发现。然而，越来越多关于Coupang、11st（11번가）和Gmarket等平台上竞争卖家之间算法协调的证据促使自2022年开始进行调查。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="位于世宗政府综合大楼的韩国公平交易委员会。" loading="lazy" />
+<figcaption>位于世宗政府综合大楼的韩国公平交易委员会。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 韩国方法的一个显著特征是KFTC关注"平台促进的算法共谋"，即市场平台推荐的定价算法有效地协调了竞争卖家之间的价格。KFTC于2023年发布了《平台经济竞争问题指南》，专门处理平台推荐或强制实施的定价算法可能构成第19条下促进协调的风险。
 
 韩国在网约车领域对急涨定价的监管也比大多数法域更为严格。《旅客运输事业法》（여객자동차 운수사업법）限制出行平台的票价附加费，将高峰需求期间的急涨倍数上限设为1.5倍，该条款是在针对Kakao Mobility动态定价做法的投诉后制定的。
@@ -62,6 +68,11 @@ KFTC对算法定价的方法经历了几个阶段。最初，委员会将动态�
 ### 联邦框架
 
 美国依赖百年历史的反垄断法律来处理算法定价，并辅以FTC的消费者保护权力：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg" alt="美国司法部反垄断司所在地——华盛顿特区罗伯特·F·肯尼迪司法部大楼。" loading="lazy" />
+<figcaption>美国司法部反垄断司所在地——华盛顿特区罗伯特·F·肯尼迪司法部大楼。<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - **《谢尔曼反垄断法》§ 1（15 U.S.C. § 1）：** 禁止"限制贸易的任何合同、联合……或共谋"。DOJ持以下立场：通过定价算法实施的协议与通过握手实施的协议同样违法。核心法律问题在于算法平行行为——竞争企业使用趋同于超竞争性价格的类似定价算法——是否构成"协议"还是仅仅是合法的有意识平行行为。DOJ于2023年对RealPage的起诉是首起直接针对算法共谋理论的重大联邦执法行动。
 
@@ -109,6 +120,11 @@ KFTC对算法定价的方法经历了几个阶段。最初，委员会将动态�
 
 联邦卡特尔局将自身定位为算法竞争问题的全球思想领袖。其2019年的研究《算法与竞争》（Algorithmen und Wettbewerb）确定了四类算法共谋风险：（1）算法作为现有人类共谋的工具；（2）共享算法协调竞争者的轮辐式安排；（3）算法在没有明确设计的情况下学会协调的可预测代理人情形；（4）自学习算法独立发展协调策略的自主机器共谋。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Bundeskartellamt_in_Bonn_Haus_1.jpg/1280px-Bundeskartellamt_in_Bonn_Haus_1.jpg" alt="位于波恩的德国联邦卡特尔局。" loading="lazy" />
+<figcaption>位于波恩的德国联邦卡特尔局。<span class="credit">Tefo, <a href="https://commons.wikimedia.org/wiki/File:Bundeskartellamt_in_Bonn_Haus_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 德国的执法方法认识到，传统竞争法中"协议"和"协同行为"的概念需要为算法环境进行调整。联邦卡特尔局持以下立场：即使没有明确的人类协调，使用固有地促进默契协调的算法可以构成GWB § 1下的"协同行为"，特别是在算法的设计使平行定价行为可预见且合理时。
 
 GWB § 19a指定机制已被证明特别有效：联邦卡特尔局将Meta（2023年1月）、Amazon（2023年7月）、Apple（2023年4月）、Alphabet/Google（2023年12月）和Microsoft（2024年9月）指定为具有卓越跨市场重要性的企业，使其能够对这些企业的定价算法和自我优待行为进行定向干预。
@@ -128,6 +144,11 @@ GWB § 19a指定机制已被证明特别有效：联邦卡特尔局将Meta（202
 ### 公约条款
 
 - **第一议定书第1条——财产保护：** 通过剥削性或歧视性定价有效榨取消费者剩余的算法定价行为可能涉及财产权保护，确立各国监管市场滥用的积极义务。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧盟委员会总部——布鲁塞尔贝尔莱蒙大楼。" loading="lazy" />
+<figcaption>欧盟委员会总部——布鲁塞尔贝尔莱蒙大楼。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - **第14条——禁止歧视：** 基于受保护特征（种族、民族、国籍，通过代理数据可检测）系统性地向消费者收取更高价格的个性化定价在与经济权利结合时涉及第14条。
 

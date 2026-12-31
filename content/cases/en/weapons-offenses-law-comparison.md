@@ -4,7 +4,8 @@ name: "Weapons Offenses: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Gun Control", "Public Safety"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg"
+imageCredit: "颐园居, <a href=\"https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gun_control"
 lastUpdated: "2026-03-11"
@@ -69,6 +70,11 @@ All licensed firearms must be stored at the nearest police station when not in a
 ### Landmark Cases and Enforcement
 
 Due to the near-total prohibition on civilian firearms, weapons cases in South Korea are relatively rare and typically involve organized crime, defectors, or military personnel. The Korean National Police Agency maintains strict oversight, conducting regular inspections of licensed firearms holders and maintaining a comprehensive registry. South Korea's gun homicide rate is among the lowest in the world, with fewer than 10 firearm deaths per year in a population of over 51 million.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea in Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea, the final court of appeal for prosecutions under the Act on the Safety Management of Guns, Swords, and Explosives.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## United States
 
@@ -172,6 +178,11 @@ Firearms must be stored in approved gun safes meeting European standard EN 1143-
 
 **Federal Administrative Court, BVerwG 6 C 24/06:** The Bundesverwaltungsgericht addressed the scope of the reliability requirement under the Weapons Act, establishing that weapons authorities have broad discretion in assessing whether an applicant poses risks to public safety, and that doubt is to be resolved against the applicant.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Bundesverwaltungsgericht_%28Deutschland%29.JPG/1280px-Bundesverwaltungsgericht_%28Deutschland%29.JPG" alt="Federal Administrative Court in Leipzig" loading="lazy" />
+<figcaption>The Federal Administrative Court (BVerwG) in Leipzig, which has defined the reliability requirement for firearms licences under the Weapons Act.<span class="credit">Manecke, <a href="https://commons.wikimedia.org/wiki/File:Bundesverwaltungsgericht_(Deutschland).JPG">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### EU Firearms Directive Framework
@@ -221,6 +232,11 @@ The European Convention on Human Rights does not contain any right to bear arms.
 ### CJEU Firearms Directive Jurisprudence
 
 **Czech Republic v. European Parliament and Council of the European Union (Case C-482/17, 2019):** The Czech Republic challenged the legality of Directive 2017/853, arguing that the EU lacked competence to impose the restrictions and that the measures were disproportionate. The Court of Justice of the European Union dismissed the action in its entirety, upholding the directive as a valid internal market measure under Article 114 TFEU. The Court held that the EU legislature had wide discretion in pursuing the objective of combating the illicit trafficking of weapons and that the restrictions on civilian firearms were proportionate to the legitimate aim of improving public safety.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union, which upheld the 2017 amendments to the Firearms Directive against a challenge by the Czech Republic.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

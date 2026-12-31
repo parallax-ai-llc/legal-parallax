@@ -4,7 +4,8 @@ name: "LGBT权利：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["宪法", "人权", "平等法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Seoul_Queer_Pride_Parade_2019%2C_Gwanghwamun_Plaza.jpg/1280px-Seoul_Queer_Pride_Parade_2019%2C_Gwanghwamun_Plaza.jpg"
+imageCredit: "Gaberoonie, <a href=\"https://commons.wikimedia.org/wiki/File:Seoul_Queer_Pride_Parade_2019,_Gwanghwamun_Plaza.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/LGBT_rights_by_country_or_territory"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ LGBT权利——即法律对女同性恋者、男同性恋者、双性恋者和�
 
 **Lawrence v. Texas, 539 U.S. 558 (2003)：** 最高法院推翻了德克萨斯州的鸡奸法，裁定第十四修正案正当程序条款所保护的自由利益涵盖成年人从事自愿亲密行为的权利。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Jim_Obergefell.jpg" alt="奥贝格费尔诉霍奇斯案(2015年)的首席原告吉姆·奥贝格费尔" loading="lazy" />
+<figcaption>奥贝格费尔诉霍奇斯案(2015年)的首席原告吉姆·奥贝格费尔。<span class="credit">Elvert Barnes, <a href="https://commons.wikimedia.org/wiki/File:Jim_Obergefell.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **Obergefell v. Hodges, 576 U.S. 644 (2015)：** 确立了同性婚姻的宪法权利。
 
 **Bostock v. Clayton County, 590 U.S. 644 (2020)：** 裁定Title VII禁止"因性别"歧视涵盖基于性取向和跨性别身份的歧视，确立了联邦就业保护。
@@ -83,6 +89,11 @@ LGBT权利——即法律对女同性恋者、男同性恋者、双性恋者和�
 
 **《刑法典》第175条：** 德国将男性同性恋行为入罪的第175条可追溯至1871年德意志帝国成立。该条款在1935年纳粹政权下被大幅收紧，在联邦德国一直保留到1969年，当时21岁以上成年人之间自愿的同性恋行为被非罪化。1994年，随着第175条的正式废除，性同意年龄统一为14岁（与异性恋行为一致）。2002年，联邦议会通过决议，正式就第175条对同性恋者的迫害道歉。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Christopher_Street_Day_Berlin_2019_316.jpg/1280px-Christopher_Street_Day_Berlin_2019_316.jpg" alt="2019年柏林克里斯托弗街日游行" loading="lazy" />
+<figcaption>2019年柏林克里斯托弗街日游行。<span class="credit">C.Suthorn, <a href="https://commons.wikimedia.org/wiki/File:Christopher_Street_Day_Berlin_2019_316.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **婚姻平等（2017年）：** 同性婚姻自2017年10月1日起合法，享有完全平等的权利，包括共同收养。
 
 ### 《自我认定法》（Selbstbestimmungsgesetz, SBGG, 2024年）
@@ -105,6 +116,11 @@ SBGG的主要规定：
 ### ECHR判例法
 
 **Dudgeon v. United Kingdom (Application No. 7525/76, 1981)：** 法院的首个LGBT权利案件裁定北爱尔兰将自愿男性同性恋行为入罪违反了第8条（尊重私人生活的权利）。该裁决实际上要求所有欧洲委员会成员国将同性恋非罪化。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Lustig-Prean and Beckett v. United Kingdom (Application Nos. 31417/96 and 32377/96, 1999)：** 裁定英国武装部队基于同性恋身份对军人进行调查和开除违反了第8条。
 

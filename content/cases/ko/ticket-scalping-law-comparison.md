@@ -4,7 +4,8 @@ name: "암표 거래: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["형법", "소비자 보호", "엔터테인먼트법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Olympiastadion_FIFA_World_Cup_2006_-_TTdesign_(343167597).jpg"
+imageCredit: "Tom from Berlin, Germany, <a href=\"https://commons.wikimedia.org/wiki/File:Olympiastadion_FIFA_World_Cup_2006_-_TTdesign_(343167597).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ticket_resale"
 lastUpdated: "2026-03-11"
@@ -78,6 +79,11 @@ lastUpdated: "2026-03-11"
 ### FTC 집행
 
 FTC는 BOTS Act와 FTC법 제5조(불공정 또는 기만적 관행)에 따라 집행 조치를 취하였다. 2021년 FTC는 콘서트 및 브로드웨이 공연 등의 이벤트 티켓을 봇을 사용하여 구매하고 재판매한 티켓 재판매자에 대해 3,100만 달러의 판결을 확보하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="워싱턴 D.C.의 미국 연방거래위원회 건물" loading="lazy" />
+<figcaption>티켓 봇을 규제하는 BOTS법을 집행하는 미국 연방거래위원회.<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 라이브 이벤트 업계 자율규제
 

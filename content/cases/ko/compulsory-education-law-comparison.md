@@ -4,7 +4,8 @@ name: "의무교육: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["교육법", "헌법", "아동권리"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Taylor_One-Room_Schoolhouse%2C_Kankakee%2C_IL.jpg/1280px-Taylor_One-Room_Schoolhouse%2C_Kankakee%2C_IL.jpg"
+imageCredit: "Nick Number, <a href=\"https://commons.wikimedia.org/wiki/File:Taylor_One-Room_Schoolhouse,_Kankakee,_IL.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Compulsory_education"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-11"
 
 한국의 의무교육 제도는 현대사에서 가장 극적인 교육 성공 사례 중 하나이다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Seoul_Eunjin_elementary_school_2.jpg/1280px-Seoul_Eunjin_elementary_school_2.jpg" alt="서울 은진초등학교 신축 건물" loading="lazy" />
+<figcaption>한국에서는 1948년 헌법 이래 초등교육이 의무교육이었으며, 이후 의무교육이 중학교까지 확대되었다.<span class="credit">Wikiwater2020, <a href="https://commons.wikimedia.org/wiki/File:Seoul_Eunjin_elementary_school_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 | 연도 | 이정표 |
 |------|--------|
 | 1948 | 헌법이 교육권 확립; 6년 의무 초등교육 |
@@ -91,6 +97,11 @@ lastUpdated: "2026-03-11"
 ### 대법원 판례
 
 **Pierce v. Society of Sisters, 268 U.S. 510 (1925):** 대법원은 모든 아동에게 공립학교 출석을 요구하는 오리건 주 법률을 위헌으로 판결하면서, 부모는 수정헌법 제14조에 따라 자녀 교육을 지시할 자유 이익을 가진다고 판시하였다. 이 판결은 주가 교육을 요구할 수 있지만 그것이 공립학교에서 이루어지도록 요구할 수는 없음을 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>미국 연방대법원은 Pierce v. Society of Sisters(1925)와 Wisconsin v. Yoder(1972)에서 주의 의무취학법에 헌법적 한계를 설정했다.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Wisconsin v. Yoder, 406 U.S. 205 (1972):** 법원은 종교 자유 조항이 위스콘신 주에 대해 아미시 가족에게 8학년(약 14세) 이후의 의무교육을 면제하도록 요구한다고 판시하였다. 법원은 추가적인 1-2년의 정규 교육이 아미시 공동체의 수세기에 걸친 종교적 관행을 압도할 만큼 충분한 긴요한 국가 이익에 기여하지 않는다고 판단하였다.
 
@@ -134,6 +145,11 @@ lastUpdated: "2026-03-11"
 
 독일은 유럽 국가 중 홈스쿨링을 사실상 금지하는 극소수 국가(스웨덴과 함께) 중 하나이다. 이 금지는 다수의 근거로 정당화된다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Tharandt_Grundschule_22.jpg/1280px-Tharandt_Grundschule_22.jpg" alt="작센주 타란트의 초등학교 건물" loading="lazy" />
+<figcaption>독일법은 인가된 학교에 직접 출석할 의무(Schulbesuchspflicht)를 부과하므로 홈스쿨링은 사실상 금지된다.<span class="credit">J.-H. Janßen, <a href="https://commons.wikimedia.org/wiki/File:Tharandt_Grundschule_22.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 1. **사회적 통합(soziale Integration):** 국가는 아동이 다양한 배경의 사람들과 교류하고 사회적 역량을 발전시키도록 보장하는 데 정당한 이익을 가진다
 2. **민주적 시민의식:** 학교는 아동을 민주사회 참여에 준비시키는 기능을 한다
 3. **병행사회 방지:** 의무 출석은 사회적 통합을 저해할 수 있는 고립된 종교적 또는 이념적 공동체의 형성을 방지한다
@@ -167,6 +183,11 @@ lastUpdated: "2026-03-11"
 ### ECHR -- 교육권
 
 **제1의정서 제2조:** "어느 누구도 교육에 대한 권리를 부정당하지 아니한다. 국가는 교육 및 교수에 관하여 수행하는 기능의 행사에 있어, 부모의 종교적 및 철학적 신념에 따른 교육과 교수를 보장받을 부모의 권리를 존중하여야 한다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>유럽인권재판소는 Konrad v. Germany(2006)와 Wunderlich v. Germany(2019)에서 독일의 취학 의무 제도가 협약에 부합한다고 보았다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Konrad v. Germany (Application No. 35504/03, 2006년 9월 11일 각하 결정):** 법원은 자녀를 홈스쿨링하고자 하는 독일 부모의 신청을 각하하면서, 독일의 의무 학교 출석 요건이 제1의정서 제2조 또는 제8조 ECHR를 위반하지 않는다고 인정하였다. 법원은 의무 출석이 사회적 통합과 병행사회 방지라는 정당한 목적에 기여한다는 독일의 주장을 수용하였다.
 

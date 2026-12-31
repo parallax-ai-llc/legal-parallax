@@ -4,7 +4,8 @@ name: "人口贩运：跨司法管辖区比较"
 date: "2024-06-30"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "人权"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Vienna_International_Centre_20150829.jpg/1280px-Vienna_International_Centre_20150829.jpg"
+imageCredit: "Suicasmo, <a href=\"https://commons.wikimedia.org/wiki/File:Vienna_International_Centre_20150829.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Human_trafficking"
 lastUpdated: "2026-03-11"
@@ -86,6 +87,11 @@ TVPA在美国国务院内设立了监测和打击人口贩运办公室，该办�
 
 美国在TIP报告中评估自身的反贩运工作，并一直维持第一级排名，但因自我评估的潜在利益冲突而受到批评。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg/1280px-Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg" alt="发布年度《人口贩运问题报告》的美国国务院总部——哈里·S·杜鲁门大楼。" loading="lazy" />
+<figcaption>发布年度《人口贩运问题报告》的美国国务院总部——哈里·S·杜鲁门大楼。<span class="credit">U.S. Department of State, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building,_Washington,_D.C.,_spring_2024_-_15.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -109,6 +115,11 @@ TVPA在美国国务院内设立了监测和打击人口贩运办公室，该办�
 | § 232b | 强迫劳动 | 6个月至10年 |
 | § 233 | 劳动剥削 | 3年以下或罚金 |
 | § 233a | 涉及剥夺自由的剥削 | 1至10年 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="联邦议院所在地——柏林国会大厦。" loading="lazy" />
+<figcaption>联邦议院所在地——柏林国会大厦。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 执法与挑战
 
@@ -136,6 +147,11 @@ TVPA在美国国务院内设立了监测和打击人口贩运办公室，该办�
 **不起诉原则：** 第8条规定，成员国应采取措施确保主管国家机关有权不起诉贩运受害者或不对其因被迫实施的犯罪活动予以处罚。
 
 **调查独立性：** 第9条规定，贩运犯罪的调查和起诉不应取决于受害者的举报或控告，即使受害者撤回陈述，刑事诉讼程序也可继续进行。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Berlaymont.jpg" alt="欧盟委员会总部所在的布鲁塞尔贝尔莱蒙大楼。" loading="lazy" />
+<figcaption>欧盟委员会总部所在的布鲁塞尔贝尔莱蒙大楼。<span class="credit">Stern, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 修正案：第(EU) 2024/1712号指令
 

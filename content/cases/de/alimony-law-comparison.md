@@ -4,7 +4,8 @@ name: "Ehegattenunterhalt: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Familienrecht", "Zivilrecht", "Finanzrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg/1280px-NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg"
+imageCredit: "Островский Александр, Киев, <a href=\"https://commons.wikimedia.org/wiki/File:NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alimony"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ Ehegattenunterhalt -- die finanzielle Unterstützung, die von einem ehemaligen E
 Südkorea hat kein westliches Unterhaltssystem (fortlaufender Ehegattenunterhalt). Stattdessen werden die finanziellen Folgen einer Scheidung durch zwei Mechanismen geregelt:
 
 **Trostgeld (위자료, Artikel 843 Civil Act):** Dem schuldhaften Ehegatten kann auferlegt werden, dem unschuldigen Ehegatten Trostgeld als Entschädigung für emotionales Leiden infolge des Scheiterns der Ehe zu zahlen. Die Höhe wird unter Berücksichtigung des Verschuldensgrades, der Ehedauer, der Umstände der Scheidung und des wirtschaftlichen Status beider Parteien bestimmt. Typische Beträge liegen zwischen 20 und 100 Millionen KRW, wobei die Beträge erheblich variieren.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Der Oberste Gerichtshof Koreas in Seocho-gu, Seoul." loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas in Seocho-gu, Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Vermögensaufteilung (재산분할, Artikel 839-2 Civil Act):** Bei einer Scheidung kann jede Partei die Aufteilung des ehelichen Vermögens beanspruchen. Der Oberste Gerichtshof (대법원) hat festgestellt, dass die Vermögensaufteilung zwei Funktionen erfüllt:
 
@@ -99,6 +105,11 @@ Eine bedeutende Reformbewegung hat versucht, dauerhaften Ehegattenunterhalt zu b
 - Ehe von 20 Jahren oder weniger: nicht mehr als 80 %
 - Ehe von mehr als 20 Jahren: Gericht kann unbefristeten Unterhalt anordnen
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="Das Kapitol in Washington, D.C., Sitz des US-Kongresses." loading="lazy" />
+<figcaption>Das Kapitol in Washington, D.C., Sitz des US-Kongresses.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Florida:** Nach mehreren erfolglosen Versuchen erließ Florida 2023 eine Unterhaltsreform, schaffte den dauerhaften Unterhalt prospektiv ab und etablierte einen formelbasierten Ansatz mit zeitlichen Begrenzungen.
 
 **Texas:** Begrenzt den Ehegattenunterhalt auf maximal 5.000 USD pro Monat oder 20 % des durchschnittlichen monatlichen Bruttoeinkommens des Verpflichteten, je nachdem, welcher Betrag geringer ist, mit einer Höchstdauer von 5-10 Jahren je nach Ehedauer.
@@ -120,6 +131,11 @@ Diese Änderung reduzierte die "Steuersubvention", die Unterhaltsvereinbarungen 
 ### Rechtsrahmen
 
 Der nacheheliche Unterhalt ist in den §§ 1569-1586b BGB geregelt. Das Unterhaltsrechtsänderungsgesetz von 2008 reformierte das System grundlegend und verlagerte es von einer Vermutung fortlaufender Unterstützung zu einer Vermutung der Eigenverantwortung.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Der Bundesgerichtshof in Karlsruhe, Deutschlands oberstes Gericht in Zivil- und Strafsachen." loading="lazy" />
+<figcaption>Der Bundesgerichtshof in Karlsruhe, Deutschlands oberstes Gericht in Zivil- und Strafsachen.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Grundsatz der Eigenverantwortung
 
@@ -168,6 +184,11 @@ Die EU-Unterhaltsverordnung regelt grenzüberschreitende Ehegattenunterhaltsansp
 ### EGMR-Rechtsprechung
 
 **Burden v. Vereinigtes Königreich (Beschwerde Nr. 13378/05, Große Kammer, 29. April 2008):** Während der Fall hauptsächlich Steuervergünstigungen für Lebenspartner betraf, unterschied die Große Kammer verheiratete Paare von anderen Beziehungen hinsichtlich der finanziellen Verpflichtungen und stellte fest, dass die rechtlichen Folgen der Ehe, einschließlich der Unterhaltspflichten, eine differenzierte Behandlung rechtfertigen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Airey v. Irland (1979):** Das Erfordernis des effektiven Zugangs zu Gerichten in Familienverfahren erstreckt sich auf Ansprüche auf Ehegattenunterhalt und erfordert Prozesskostenhilfe, wenn die Komplexität des Verfahrens dies verlangt.
 

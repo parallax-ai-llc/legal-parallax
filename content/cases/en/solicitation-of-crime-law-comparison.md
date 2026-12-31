@@ -4,7 +4,8 @@ name: "Solicitation of Crime: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Inchoate Offenses", "Criminal Participation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg"
+imageCredit: "APK, <a href=\"https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Solicitation"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Solicitation of crime -- the act of requesting, commanding, encouraging, or indu
 ### Legal Framework
 
 South Korea's approach to solicitation operates through the doctrine of instigation (교사), which functions as a form of criminal participation rather than a standalone inchoate offense.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho, Seoul. Instigation (교사) under Article 31 of the Criminal Act punishes the instigator like the principal." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho, Seoul. Instigation (교사) under Article 31 of the Criminal Act punishes the instigator like the principal.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Article 31 -- Instigation (교사범):**
 - Paragraph 1: "A person who instigates another to commit a specific crime shall be punished in accordance with the punishment prescribed for the principal offender." This establishes that a successful instigator receives the same penalty as the person who actually commits the crime.
@@ -74,6 +80,11 @@ Where the instigated person does not act on the solicitation, liability attaches
 
 The United States treats solicitation as a standalone inchoate offense, complete upon the making of the request regardless of the response.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Omar_Abdel-Rahman_%283x4_cropped%29.jpg" alt="Omar Abdel-Rahman, convicted in 1995 of seditious conspiracy and solicitation of crimes of violence (United States v. Rahman)." loading="lazy" />
+<figcaption>Omar Abdel-Rahman, convicted in 1995 of seditious conspiracy and solicitation of crimes of violence (United States v. Rahman).<span class="credit">Unknown author., <a href="https://commons.wikimedia.org/wiki/File:Omar_Abdel-Rahman_(3x4_cropped).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Model Penal Code Section 5.02 -- Criminal Solicitation:** "(1) Definition of Solicitation. A person is guilty of solicitation to commit a crime if with the purpose of promoting or facilitating its commission he commands, encourages or requests another person to engage in specific conduct that would constitute such crime or an attempt to commit such crime or which would establish his complicity in its commission or attempted commission."
 
 **18 U.S.C. Section 373 -- Solicitation to Commit a Crime of Violence:** "Whoever, with intent that another person engage in conduct constituting a felony that has as an element the use, attempted use, or threatened use of physical force against property or against the person of another in violation of the laws of the United States, and under circumstances strongly corroborative of that intent, solicits, commands, induces, or otherwise endeavors to persuade such other person to engage in such conduct, shall be imprisoned not more than half the maximum term of imprisonment or (notwithstanding section 3571) fined not more than half the maximum fine prescribed for the punishment of the crime solicited, or both."
@@ -115,6 +126,11 @@ Solicitation doctrine in the United States intersects with First Amendment free 
 
 Germany addresses solicitation through two provisions: Section 26 StGB (successful instigation) and Section 30 StGB (attempted participation), the latter being one of the most expansive solicitation provisions in continental European law.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe. It applies § 26 (instigation) and § 30 StGB (attempted instigation) in German law." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe. It applies § 26 (instigation) and § 30 StGB (attempted instigation) in German law.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Section 26 StGB -- Instigation (Anstiftung):** "Whoever intentionally instigates another to commit an intentional unlawful act shall be punished as an instigator in the same manner as the perpetrator." This provision applies when the instigated person actually commits or attempts the crime.
 
 **Section 30 StGB -- Attempted Participation (Versuchte Beteiligung):** This uniquely German provision addresses several forms of inchoate solicitation:
@@ -148,6 +164,11 @@ German law has developed extensive jurisprudence on agent provocateur situations
 The ECHR has developed the most significant body of case law on solicitation through its entrapment jurisprudence:
 
 **Teixeira de Castro v. Portugal (Application No. 25829/94, Judgment of June 9, 1998):** The Court held that the use of undercover agents must be restricted and safeguarded, and that their involvement must not amount to incitement to commit an offense. The Court found a violation of Article 6(1) where police officers effectively instigated the applicant to commit a drug offense he would not otherwise have committed.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights. Ramanauskas v. Lithuania (2008) held that police incitement (entrapment) violates the right to a fair trial." loading="lazy" />
+<figcaption>Courtroom of the European Court of Human Rights. Ramanauskas v. Lithuania (2008) held that police incitement (entrapment) violates the right to a fair trial.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Ramanauskas v. Lithuania (Application No. 74420/01, Grand Chamber Judgment of February 5, 2008):** The Grand Chamber established the definitive standard for police incitement: "Police incitement occurs where the officers involved -- whether members of the security forces or persons acting on their instructions -- do not confine themselves to investigating criminal activity in an essentially passive manner, but exert such an influence on the subject as to incite the commission of an offence that would otherwise not have been committed, in order to make it possible to establish the offence." Where such incitement is established, Article 6(1) is violated regardless of whether the evidence is admissible under domestic law.
 

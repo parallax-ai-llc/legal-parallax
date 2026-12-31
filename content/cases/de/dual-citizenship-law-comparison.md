@@ -4,7 +4,8 @@ name: "Doppelte Staatsbürgerschaft: Rechtsvergleichende Analyse"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Strafrecht", "Rechtsvergleichung"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Passports-assorted.jpg/1280px-Passports-assorted.jpg"
+imageCredit: "Normadic, Quistnix and others, <a href=\"https://commons.wikimedia.org/wiki/File:Passports-assorted.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Multiple_citizenship"
 lastUpdated: "2026-03-11"
@@ -28,6 +29,11 @@ Das südkoreanische Staatsangehörigkeitsrecht wird durch das Staatsangehörigke
 | Staatsangehörigkeitsgesetz, Art. 12 | Verzicht auf die koreanische Staatsangehörigkeit | Freiwilliger Verzicht zulässig; unwiderruflich |
 | Staatsangehörigkeitsgesetz, Art. 13 | Frist für Staatsangehörigkeitswahl | Bis Alter 22 (weiblich) oder bis 31. März des Jahres, in dem 18. Lebensjahr vollendet wird (männlich), mit Verlängerungen |
 | Wehrpflichtgesetz, Art. 70 | Verbot des Verzichts auf die Staatsangehörigkeit während der Wehrpflichtzeit | Männer können die koreanische Staatsangehörigkeit ab Alter 18 bis zum Abschluss des Wehrdienstes nicht aufgeben |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg" alt="Die Nationalversammlung, die 2010 mit der Änderung des Staatsangehörigkeitsgesetzes eine begrenzte doppelte Staatsangehörigkeit zuließ" loading="lazy" />
+<figcaption>Die Nationalversammlung, die 2010 mit der Änderung des Staatsangehörigkeitsgesetzes eine begrenzte doppelte Staatsangehörigkeit zuließ<span class="credit">Alain Seguin at Flickr , from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Grundsätze
 
@@ -91,6 +97,11 @@ Während die Staatsangehörigkeit nach der Verfassung ausschließlich Bundessach
 
 **Kawakita v. United States, 343 U.S. 717 (1952):** Tomoya Kawakita, ein US-japanischer Doppelstaater, wurde wegen Hochverrats für Handlungen verurteilt, die er während des Zweiten Weltkriegs in Japan begangen hatte. Das Gericht entschied, dass seine doppelte Staatsangehörigkeit seine Verpflichtungen als US-Bürger nicht minderte und dass Doppelstaater beiden Ländern gleichzeitig Treue schulden.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Der U.S. Supreme Court, der in Afroyim v. Rusk (1967) entschied, dass die Staatsbürgerschaft nicht wegen einer Stimmabgabe im Ausland entzogen werden darf" loading="lazy" />
+<figcaption>Der U.S. Supreme Court, der in Afroyim v. Rusk (1967) entschied, dass die Staatsbürgerschaft nicht wegen einer Stimmabgabe im Ausland entzogen werden darf<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## Deutschland
 
 ### Rechtlicher Rahmen
@@ -137,6 +148,11 @@ Das deutsche Staatsangehörigkeitsrecht erfuhr mit dem Staatsangehörigkeitsrech
 
 **Auswirkungen der Reform nach 2024:** Innerhalb der ersten sechs Monate nach der Reform vom Juni 2024 verzeichnete Deutschland einen erheblichen Anstieg der Einbürgerungsanträge, insbesondere von türkischen, syrischen und anderen Staatsangehörigen, die zuvor durch das Verzichtserfordernis abgeschreckt worden waren. Auch die Türkei, das Herkunftsland der größten Einwanderergruppe Deutschlands, erlaubt die doppelte Staatsbürgerschaft.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="Das Reichstagsgebäude; der Bundestag ließ mit der Staatsangehörigkeitsreform 2024 die doppelte Staatsbürgerschaft generell zu" loading="lazy" />
+<figcaption>Das Reichstagsgebäude; der Bundestag ließ mit der Staatsangehörigkeitsreform 2024 die doppelte Staatsbürgerschaft generell zu<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## EGMR / EU-Rahmen
 
 ### Konventionsartikel
@@ -176,6 +192,11 @@ Die Europäische Menschenrechtskonvention enthält kein ausdrückliches Recht au
 **Kuric und andere v. Slowenien (2012), Beschwerde Nr. 26828/06:** Die Große Kammer befasste sich mit den "ausgelöschten" Einwohnern Sloweniens -- ehemaligen jugoslawischen Staatsangehörigen, denen nach der slowenischen Unabhängigkeit ihr ständiger Aufenthaltsstatus rechtswidrig entzogen worden war. Der Gerichtshof stellte Verletzungen der Artikel 8 und 13 sowie von Artikel 14 in Verbindung mit Artikel 8 fest und stellte fest, dass willkürliche Änderungen des Aufenthalts- und Staatsangehörigkeitsstatus Konventionsrechte verletzen.
 
 **K2 v. Vereinigtes Königreich (2017), Beschwerde Nr. 42387/13:** Der Gerichtshof befasste sich mit dem Entzug der britischen Staatsbürgerschaft eines britisch-sudanesischen Doppelstaaters aus Gründen der nationalen Sicherheit. Die Beschwerde wurde für unzulässig erklärt, aber die Analyse des Gerichtshofs bestätigte, dass die Entziehung der Staatsbürgerschaft Artikel 8 berührt und verhältnismäßig sein muss.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### Verpflichtungen der Mitgliedstaaten
 
@@ -266,6 +287,11 @@ Alle vier Rechtsordnungen erkennen die Bedeutung der Verhinderung von Staatenlos
 - **Vereinigte Staaten:** Die Entscheidung des Supreme Court in Afroyim v. Rusk bietet starken Schutz vor unfreiwilliger Staatenlosigkeit für US-Bürger.
 - **Deutschland:** § 17 StAG sieht ausdrücklich vor, dass der Verlust der deutschen Staatsangehörigkeit nicht zu Staatenlosigkeit führen darf.
 - **EU:** Die Entscheidungen Rottmann und Tjebbes des EuGH erfordern eine Verhältnismäßigkeitsprüfung, wenn der Entzug der Staatsangehörigkeit zum Verlust der Unionsbürgerschaft führen würde, und bieten damit eine zusätzliche Schutzebene.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Reiseausweis_Staatenlose1.jpg" alt="Ein deutscher Reiseausweis für Staatenlose nach dem Übereinkommen von 1954" loading="lazy" />
+<figcaption>Ein deutscher Reiseausweis für Staatenlose nach dem Übereinkommen von 1954<span class="credit">German government, <a href="https://commons.wikimedia.org/wiki/File:Reiseausweis_Staatenlose1.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Dilemmata des diplomatischen Schutzes
 

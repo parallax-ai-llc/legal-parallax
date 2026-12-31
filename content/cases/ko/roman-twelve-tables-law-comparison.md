@@ -4,7 +4,8 @@ name: "12표법: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사"
 occupation: ["법제사", "비교법", "로마법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/Twelve_Tables_Engraving.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Twelve_Tables_Engraving.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Twelve_Tables"
 lastUpdated: "2026-03-16"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-16"
 
 12표법에서 가장 논쟁적인 규정은 채무 속박(nexum)에 관한 것이었으며, 이는 메소포타미아의 관행과의 비교를 특히 유의미하게 만든다. 함무라비법 제115-119조는 채무자의 신체 또는 가족 구성원을 담보로 압류하는 것을 규정하였다. 제117조는 다음과 같이 규정하였다: "사람이 채무에 잡히어 그의 아내, 아들 또는 딸을 은(銀)이나 노역의 대가로 넘기면, 그들은 매수인이나 채권자의 집에서 3년간 일해야 하며, 4년째에 그들의 자유가 회복되어야 한다." 이 3년의 채무 노역 제한은 12표법의 가혹함과 극명하게 대조된다. 12표법은 60일간의 공개 노출(제3표 3-5조) 후 채권자가 채무자를 외국 노예로 팔거나(trans Tiberim), 아울루스 겔리우스(Noctes Atticae 20.1.47-52)가 보고한 고대의 해석에 따르면, 복수의 채권자 간에 채무자의 신체를 분할할 수 있도록 허용하였다 — 다만 이 규정(제3표 6조, "tertiis nundinis partis secanto")이 실제로 문자 그대로 적용되었는지는 고대부터 논쟁되어 왔다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="루브르 박물관의 함무라비 법전 비석." loading="lazy" />
+<figcaption>루브르 박물관의 함무라비 법전 비석.<span class="credit">anonymous, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 절차적 유사점
 
 구 바빌로니아 시대의 문서에 기술된 메소포타미아 재판 절차는 로마의 법률소송(legis actiones) 제도와 특정 특징을 공유하였다. 양자 모두 지정된 권위자(바빌로니아 재판관 또는 로마 정무관) 앞에서의 공식적 절차 개시를 요구하였고, 양자 모두 선서에 증거적 절차로서 크게 의존하였으며, 양자 모두 허위 청구를 제기한 패소 당사자에게 벌칙을 부과하였다. 함무라비법 제1조 — "사람이 사람을 고발하여 살인 혐의를 씌우되 이를 증명하지 못하면, 고발자는 사형에 처해진다" — 는 제8표에 언급된 로마의 무고(calumnia) 절차에서 그 대응물을 찾을 수 있는 허위 고발에 대한 책임의 원칙을 확립한다.
@@ -43,6 +49,11 @@ lastUpdated: "2026-03-16"
 ### 정치적 배경: 신분투쟁
 
 12표법의 제정은 로마 평민이 귀족과의 법적·정치적 평등을 확보한 장기적 투쟁인 신분투쟁(기원전 494-287년)과 분리하여 이해할 수 없다. 리비우스(Ab Urbe Condita 3.31-37)와 할리카르나소스의 디오니시우스(Roman Antiquities 10.56-60)에 보존된 전통적 기록에 따르면, 기원전 462년 호민관 가이우스 테렌틸리우스 하르사가 귀족의 법 해석 독점을 제한하기 위해 법을 문서화할 것을 제안하였다. 10년간의 정치적 투쟁 끝에 기원전 451년 아피우스 클라우디우스 크라수스가 이끄는 10인 위원회(decemviri)가 임명되었다. 제1차 위원회는 10개의 표를 제작하였고, 기원전 450년의 제2차 위원회가 2개를 추가하였다. 제2차 위원회는 폭정적으로 변하여 전복되었으나, 법률 자체는 복원된 집정관 정부에 의해 확인되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Forum_romanum_6k_%285760x2097%29.jpg/1280px-Forum_romanum_6k_%285760x2097%29.jpg" alt="12표법이 게시되었던 로마 포룸." loading="lazy" />
+<figcaption>12표법이 게시되었던 로마 포룸.<span class="credit">BeBo86, <a href="https://commons.wikimedia.org/wiki/File:Forum_romanum_6k_(5760x2097).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 현대 학문, 특히 앨런 왓슨의 Rome of the XII Tables(1975)와 마이클 H. 크로포드의 Roman Statutes(1996)는 전통적 기록의 많은 세부사항의 역사성에 의문을 제기하면서도 법전 편찬의 본질적 실체는 인정하였다. 12표법 기초 전에 로마 사절단이 아테네에 파견되어 솔론의 법을 연구했다는 전설(리비우스 3.31.8)은 일반적으로 허구로 간주되나, 프리츠 슐츠를 포함한 일부 학자들은 특정 조항에서 가능한 그리스의 영향을 확인하였다.
 
@@ -72,6 +83,11 @@ lastUpdated: "2026-03-16"
 
 당률(653년)은 법가의 법(法)과 유가의 예(禮)의 성숙한 종합을 대표한다. 그 절차 규정은 로마의 법률소송과 형식은 다르지만, 질서 있고 예측 가능한 사법 과정을 창설하는 유사한 기능을 수행하였다. 예를 들어 당률 제484조는 공식적 상소 체계를 확립하였다: 현(縣)에서 주/부(州/府)로, 형부(刑部)로, 황제에게 이르며, 상소를 부적절하게 거부한 관리에게는 벌칙이 부과되었다. 로마의 인민에 대한 상소(provocatio ad populum)와 원수정(Principate) 하에서 확립된 이후의 상소 제도는 유사한 구조적 목적을 수행하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Tang_l%C3%BC_shu_%E5%94%90_%E5%BE%8B_%E7%96%8F._-_btv1b100974994.jpg/1280px-Tang_l%C3%BC_shu_%E5%94%90_%E5%BE%8B_%E7%96%8F._-_btv1b100974994.jpg" alt="당률소의(唐律疏議) 판본." loading="lazy" />
+<figcaption>당률소의(唐律疏議) 판본.<span class="credit">Bibliothèque nationale de France, <a href="https://commons.wikimedia.org/wiki/File:Tang_l%C3%BC_shu_%E5%94%90_%E5%BE%8B_%E7%96%8F._-_btv1b100974994.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 동아시아의 채무와 속박
 
 중국법은 메소포타미아나 로마법과는 현저히 다른 접근법을 채무 속박에 대해 취하였다. 당률은 채무 노예 자체를 인정하지 않았으나, "양인"(良民)과 "천인"(賤民)의 구분이 사실상의 계층화를 만들어냈다. 인신 매매는 금지되기보다 규제되었다: 당률 제198조는 자유인을 강제로 노예로 매매한 자에게 형벌을 부과하였으나, 기근 시 자발적 자기 매매는 공식적으로 지지되지는 않았더라도 실제로는 용인되었다.
@@ -98,6 +114,11 @@ lastUpdated: "2026-03-16"
 
 로마 이후 시기에 등장한 게르만 법전들은 관습법을 문서화한 사례로서 12표법에 가장 직접적인 유럽적 대응물을 제공한다. 12표법과 마찬가지로, 살리카법(Lex Salica, 약 507-511년)은 공동체적 심의 과정(계급 갈등이 아닌 왕의 후원하에서이긴 하지만)을 통해 생산되었으며, 12표법과 마찬가지로 모든 사회관계의 포괄적 규율을 시도하기보다는 주로 절차, 불법행위, 상속을 다루었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/38/St._Gallen_Stiftsbibliothek%2C_Cod._Sang._731%2C_S._235.jpg" alt="장크트갈렌 수도원 도서관 소장 살리카 법전 필사본." loading="lazy" />
+<figcaption>장크트갈렌 수도원 도서관 소장 살리카 법전 필사본.<span class="credit">Stiftsbibliothek St. Gallen, <a href="https://commons.wikimedia.org/wiki/File:St._Gallen_Stiftsbibliothek,_Cod._Sang._731,_S._235.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 배상금 제도 대 로마 불법행위
 
 게르만의 보트(bot)/베어길드(wergild) 제도와 제8표의 로마 불법행위적 벌금은 동일한 문제에 대한 두 가지 다른 해결책을 대표한다: 사적 복수를 규제된 배상으로 대체하는 방법. 12표법의 확정 벌금(자유인의 골절에 300아스, 노예에 150아스)은 살리카법의 배상금 요율과 구조적으로 동일하다: 뇌가 보일 정도로 자유인의 머리를 타격한 경우 15솔리두스(Solidus)(제17장 5조), 뼈가 노출되는 상처에 35솔리두스(제17장 7조). 양 체계 모두 부상의 심각성과 피해자의 신분에 따라 배상금을 등급화하였으며, 양자 모두 배상이 실패한 경우 동해보복(또는 혈투)을 잔여적 선택지로 유지하였다.
@@ -111,6 +132,11 @@ lastUpdated: "2026-03-16"
 ### 앵글로색슨 법전과 12표법
 
 앵글로색슨 법전들은 주로 구전 법문화에서 문자 문화로의 전환 산물로서 12표법과 계통적 유사성을 지닌다. 에셀베르트법(약 602년)은 12표법과 마찬가지로 포괄적 법전이라기보다는 주로 배상금의 요율표이다. 엄지손가락을 잘라낸 데 대한 보트는 20실링(제54조); 집게손가락에 9실링(제56조); 새끼손가락에 6실링(제60조)이었다. 신체 부위 가치를 매기는 이 해부학적 정밀함은 12표법의 등급별 상해 규정과 메소포타미아 법전들의 사지별 요율표를 모두 상기시킨다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Law_of_%C3%86thelberht.jpg" alt="『텍스투스 로펜시스』에 실린 애설버트 법의 첫 부분." loading="lazy" />
+<figcaption>『텍스투스 로펜시스』에 실린 애설버트 법의 첫 부분.<span class="credit">Ernulf, bishop of Rochester, <a href="https://commons.wikimedia.org/wiki/File:Law_of_%C3%86thelberht.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 영장 제도와 절차적 형식주의
 

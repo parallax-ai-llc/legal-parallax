@@ -4,7 +4,8 @@ name: "سن الرضا: تحليل قانوني مقارن عبر الولايا
 date: "2026-03-11"
 nationality: "مقارن"
 occupation: ["القانون الجنائي", "قانون الأسرة", "قانون حقوق الإنسان"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG"
+imageCredit: "Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Age_of_consent"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### الإطار القانوني
 
 خضع قانون سن الرضا في كوريا الجنوبية لإصلاح تحويلي عام 2020، حيث رُفع الحد من 13 إلى 16 سنة.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="مبنى الجمعية الوطنية في يويدو بسيول." loading="lazy" />
+<figcaption>مبنى الجمعية الوطنية في يويدو بسيول.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **المادة 305 من القانون الجنائي (형법 제305조 -- 의제강간·의제강제추행):** قبل 2020، جرّم هذا الحكم الجماع أو الأفعال الجنسية مع شخص دون 13 سنة بغض النظر عن الموافقة. رفع تعديل سبتمبر 2020 هذا السن إلى 16، مما يعني أن أي جماع مع شخص دون 16 يُشكّل اغتصاباً قانونياً (의제강간) يُعاقب عليه بالسجن 3 سنوات أو أكثر.
 
@@ -73,6 +79,11 @@ lastUpdated: "2026-03-11"
 
 تحتفظ ألمانيا بأحد أدنى أعمار الرضا الجنسي بين الديمقراطيات الغربية عند 14 سنة، رغم أن هذا الحد الأدنى مصحوب بنظام متدرج من الحمايات.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="مبنى الرايخستاغ في برلين، مقر البوندستاغ الألماني." loading="lazy" />
+<figcaption>مبنى الرايخستاغ في برلين، مقر البوندستاغ الألماني.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **المادة 176 StGB -- الاعتداء الجنسي على الأطفال:** الأفعال الجنسية مع أو أمام شخص دون 14 سنة يُعاقب عليها بالسجن من سنة إلى 15 سنة. بعد قانون مكافحة العنف الجنسي ضد الأطفال (يونيو 2021)، أُعيد تصنيف جميع الاعتداءات الجنسية على الأطفال دون 14 من جنحة (Vergehen) إلى جناية (Verbrechen).
 
 **المادة 174 StGB -- الاعتداء الجنسي على الأشخاص المعهود إليهم:** الأفعال الجنسية مع شخص دون 18 عُهد إلى الجاني تربيته أو تعليمه أو تدريبه أو رعايته يُعاقب عليها بالسجن من 3 أشهر إلى 5 سنوات.
@@ -92,6 +103,11 @@ lastUpdated: "2026-03-11"
 ### اتفاقية لانزاروت (2007)
 
 **المادة 18 -- الاعتداء الجنسي:** يجب على الدول الأطراف تجريم الانخراط في أنشطة جنسية مع طفل لم يبلغ السن القانوني للأنشطة الجنسية وفقاً للقانون الوطني المعني. تنص المادة 18(3) بشكل مهم على أن أحكام التجريم "لا تهدف إلى حكم الأنشطة الجنسية بالتراضي بين القصّر."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="مبنى حقوق الإنسان التابع للمحكمة الأوروبية لحقوق الإنسان في ستراسبورغ." loading="lazy" />
+<figcaption>مبنى حقوق الإنسان التابع للمحكمة الأوروبية لحقوق الإنسان في ستراسبورغ.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### توجيه الاتحاد الأوروبي 2011/93/EU
 

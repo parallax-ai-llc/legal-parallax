@@ -4,7 +4,8 @@ name: "Hostage Taking: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "International Security", "Counter-Terrorism"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Iran_hostage_crisis_-_Iraninan_students_comes_up_U.S._embassy_in_Tehran.jpg/1280px-Iran_hostage_crisis_-_Iraninan_students_comes_up_U.S._embassy_in_Tehran.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Iran_hostage_crisis_-_Iraninan_students_comes_up_U.S._embassy_in_Tehran.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hostage"
 lastUpdated: "2026-03-11"
@@ -89,6 +90,11 @@ Named after Robert Levinson, a former FBI agent who disappeared in Iran in 2007,
 
 The United States officially maintains a no-concessions policy regarding hostage situations, articulated in Executive Order 12333 and reaffirmed by subsequent administrations. Presidential Policy Directive PPD-30 (2015) formalized this policy while establishing the interagency framework for hostage recovery. The policy prohibits the payment of ransom to terrorist organizations but does not prevent the government from engaging in diplomatic negotiations or prisoner exchanges.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg/1280px-Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg" alt="The Harry S. Truman Building, headquarters of the U.S. State Department, home of the Special Presidential Envoy for Hostage Affairs." loading="lazy" />
+<figcaption>The Harry S. Truman Building, headquarters of the U.S. State Department, home of the Special Presidential Envoy for Hostage Affairs.<span class="credit">U.S. Department of State, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building,_Washington,_D.C.,_spring_2024_-_15.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -114,6 +120,11 @@ The hostage-taking provisions of German criminal law were decisively shaped by t
 
 **Munich Olympics Massacre (1972):** While predating Section 239b, the hostage taking and murder of eleven Israeli Olympic team members by the Palestinian Black September organization at the 1972 Munich Olympics profoundly influenced German counter-terrorism law and policy. The operational failures of the rescue attempt at Fürstenfeldbruck airport led directly to the creation of GSG 9, Germany's elite counter-terrorism unit.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/D-ABCE_B737-230C_Lufthansa_MAN_24OCT75_%286141698947%29.jpg/1280px-D-ABCE_B737-230C_Lufthansa_MAN_24OCT75_%286141698947%29.jpg" alt="The Lufthansa Boeing 737 &quot;Landshut&quot; in 1975; it was hijacked as Flight 181 in October 1977 and freed by GSG 9 in Mogadishu." loading="lazy" />
+<figcaption>The Lufthansa Boeing 737 &quot;Landshut&quot; in 1975; it was hijacked as Flight 181 in October 1977 and freed by GSG 9 in Mogadishu.<span class="credit">Ken Fielding, <a href="https://commons.wikimedia.org/wiki/File:D-ABCE_B737-230C_Lufthansa_MAN_24OCT75_(6141698947).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Terrorist Organization Provisions
 
 Sections 129a and 129b StGB (Bildung terroristischer Vereinigungen) provide additional penalties for membership in and support of terrorist organizations. Hostage taking committed as part of a terrorist organization's activities results in cumulative charges under both Section 239b and Section 129a, significantly increasing potential sentences.
@@ -134,6 +145,11 @@ The International Convention Against the Taking of Hostages, adopted by the UN G
 
 **Article 8 (Aut Dedere Aut Judicare):** States parties in whose territory the alleged offender is found must, if they do not extradite, submit the case to competent authorities for prosecution.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg/1280px-Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg" alt="The United Nations General Assembly building in New York, where the Hostages Convention was adopted in 1979." loading="lazy" />
+<figcaption>The United Nations General Assembly building in New York, where the Hostages Convention was adopted in 1979.<span class="credit">Jakub Hałun, <a href="https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations,_New_York_City,_20231001_1103_1006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### European Court of Human Rights
 
 **Isayeva v. Russia (Application No. 57950/00, 2005):** The Court found a violation of Article 2 in connection with Russian military operations during the Chechen conflict, establishing that the state's use of force during hostage rescue operations must be absolutely necessary and proportionate. The indiscriminate use of military weapons in areas where hostages were present violated the positive obligation to protect life.
@@ -141,6 +157,11 @@ The International Convention Against the Taking of Hostages, adopted by the UN G
 **Finogenov and Others v. Russia (Application No. 18299/03, 2011):** Concerning the 2002 Moscow theater hostage crisis, where Russian special forces used an incapacitating chemical agent to end a siege by Chechen militants, resulting in the deaths of approximately 130 hostages. The Court found a violation of Article 2, not because of the decision to use the gas (which fell within the state's margin of appreciation), but because of inadequate medical planning and insufficient post-rescue medical assistance.
 
 **Tagayeva and Others v. Russia (Application No. 26562/07, 2017):** Regarding the 2004 Beslan school siege, the Court found violations of Article 2 both in its substantive and procedural aspects, holding that Russian authorities used disproportionate force (including tanks and thermobaric rockets) in the rescue operation and failed to conduct an adequate investigation into the incident.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="The main courtroom of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The main courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU Counter-Terrorism Directive 2017/541
 

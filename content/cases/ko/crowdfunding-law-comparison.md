@@ -4,7 +4,8 @@ name: "크라우드펀딩 규제: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["은행법", "증권법", "금융 규제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG"
+imageCredit: "AgnosticPreachersKid, <a href=\"https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Crowdfunding"
 lastUpdated: "2026-03-11"
@@ -111,6 +112,11 @@ Regulation Crowdfunding은 다른 자본 조달 면제 제도와 병존한다:
 
 독일의 크라우드펀딩 규제는 국내 체계에서 EU 통합 제도로의 중대한 전환을 겪었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg" alt="본의 연방금융감독청(BaFin) 건물" loading="lazy" />
+<figcaption>ECSPR 전환 기간이 2023년 11월 10일 종료된 이후 BaFin은 EU 체계에 따라 독일 크라우드펀딩 서비스 제공자를 인가하고 있다.<span class="credit">Thomas Wolf ( Der Wolf im Wald ), <a href="https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **ECSPR 이전 체계 (2015-2023):** 2015년 Kleinanlegerschutzgesetz(소규모 투자자 보호법)는 Vermögensanlagengesetz(VermAnlG, 자산투자법)를 개정하여 크라우드펀딩을 위한 특별 체계를 수립하였다. 주요 규정은 다음과 같다:
 - 600만 유로 이하 공모에 대한 투자설명서 면제 (VermAnlG § 2a)
 - 공모당 개인 투자 한도 1만 유로
@@ -144,6 +150,11 @@ Regulation Crowdfunding은 다른 자본 조달 면제 제도와 병존한다:
 ### European Crowdfunding Service Providers Regulation (ECSPR)
 
 2020년 10월 7일 유럽의회 및 유럽이사회의 Regulation (EU) 2020/1503은 EU 전역의 크라우드펀딩 서비스 제공자에 대한 통합 체계를 수립한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="스트라스부르 유럽의회 본회의장" loading="lazy" />
+<figcaption>유럽의회와 이사회는 2020년 10월 7일 ECSPR, 즉 규정 (EU) 2020/1503을 채택했다.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **적용 범위:** ECSPR은 대출 기반 크라우드펀딩(P2P 대출)과 투자 기반 크라우드펀딩(지분 및 채무 증권)을 다룬다. 리워드형 및 기부형 크라우드펀딩은 적용 범위 밖에 있다.
 

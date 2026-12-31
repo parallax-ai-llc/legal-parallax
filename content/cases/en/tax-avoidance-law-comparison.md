@@ -4,7 +4,8 @@ name: "Tax Avoidance: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Tax Law", "Anti-Avoidance Regulation", "Fiscal Policy"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/02/Ugland_House.jpg"
+imageCredit: "Legis, <a href=\"https://commons.wikimedia.org/wiki/File:Ugland_House.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tax_avoidance"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Tax avoidance -- the use of legal means to minimize tax liability, as distinguis
 ### Legal Framework
 
 South Korea's anti-avoidance framework centers on the substance-over-form principle (실질과세 원칙) codified in Article 14 of the Framework Act on National Taxes (국세기본법). This provision states that where the nominal form of a transaction differs from its economic substance, taxation shall be based on the substance rather than the form. The Supreme Court of Korea has interpreted this provision as South Korea's GAAR, applying it to recharacterize transactions structured to avoid tax.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service(NTS).jpg/1280px-South_Korea_National_Tax_Service(NTS).jpg" alt="National Tax Service headquarters, Sejong" loading="lazy" />
+<figcaption>National Tax Service headquarters, Sejong<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Specific Anti-Avoidance Measures
 
@@ -96,6 +102,11 @@ The BFH has established several key principles in applying Section 42 AO:
 - The "ungewöhnlich" (unusual) nature of the arrangement is a key indicator of abuse.
 - Legitimate tax planning remains permissible; only arrangements that are "inappropriate" and produce "unintended" tax advantages are caught.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Bundesfinanzhof_M%C3%BCnchen_1.jpg/1280px-Bundesfinanzhof_M%C3%BCnchen_1.jpg" alt="Federal Fiscal Court (Bundesfinanzhof), Munich" loading="lazy" />
+<figcaption>The Bundesfinanzhof in Munich, which has developed the principles for applying Section 42 AO.<span class="credit">Ricardalovesmonuments, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_M%C3%BCnchen_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Specific Anti-Avoidance Provisions
 
 **CFC Rules (Hinzurechnungsbesteuerung):** Sections 7-14 AStG attribute the passive income of controlled foreign companies in low-tax jurisdictions (effective rate below 25 percent) to German shareholders. The 2022 AStG reform lowered the CFC threshold from one-third of the income being low-taxed passive income to any low-taxed passive income.
@@ -137,6 +148,11 @@ The EU maintains a list of non-cooperative tax jurisdictions, updated periodical
 ### CJEU Abuse of Rights Doctrine
 
 **Cadbury Schweppes (C-196/04, 2006):** The Court held that CFC legislation is compatible with freedom of establishment only where it targets "wholly artificial arrangements" that do not reflect economic reality. Genuine economic activities, even if tax-motivated, are protected by EU fundamental freedoms.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Court of Justice of the European Union, Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union, which decided Cadbury Schweppes and the Danish beneficial ownership cases.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Danish Beneficial Ownership Cases (Joined Cases C-116/16 and C-117/16, 2019):** The Court held that the prohibition of abuse of rights is a general principle of EU law, allowing member states to deny withholding tax exemptions under the Parent-Subsidiary and Interest and Royalties Directives where the recipient is a conduit entity without genuine economic substance.
 

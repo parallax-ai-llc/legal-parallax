@@ -4,7 +4,8 @@ name: "海事留置权：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "海事与海商法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Korea_busan_pusan_harbour_cargo_container_terminal.JPG/1280px-Korea_busan_pusan_harbour_cargo_container_terminal.JPG"
+imageCredit: "Martin Pueschel Eastberliner, <a href=\"https://commons.wikimedia.org/wiki/File:Korea_busan_pusan_harbour_cargo_container_terminal.JPG\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maritime_lien"
 lastUpdated: "2026-03-16"
@@ -184,6 +185,11 @@ lastUpdated: "2026-03-16"
 
 德国海事留置权法编入《商法典》（HGB）第5编（Seehandel，海商），第596-604条，于2013年通过《海商法改革法》（Seehandelsrechtsreformgesetz）进行了重大改革。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Hamburg_Hafen.jpg/1280px-Hamburg_Hafen.jpg" alt="德国最大港口汉堡港" loading="lazy" />
+<figcaption>德国最大港口汉堡港<span class="credit">4ever-online.de, <a href="https://commons.wikimedia.org/wiki/File:Hamburg_Hafen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **HGB第596-604条：** 这些条款确立了船舶债权人权利（Schiffsgläubigerrechte），构成对船舶的优先请求权。
 
 ### 海事留置权的类别
@@ -300,6 +306,11 @@ lastUpdated: "2026-03-16"
 ### 欧洲人权法院判例法
 
 **《第一议定书》第1条（财产权保护）：** 船舶抵押、海事留置权和船舶权益构成受公约保护的"财物"。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲人权法院<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Credito Fondiario诉意大利案（申请号26772/95，欧洲人权法院2001年2月15日判决）：** 虽然涉及的是土地抵押而非船舶抵押，但法院对执行程序中有担保请求权优先顺序的分析直接适用于海事留置权的优先顺序。法院认定，立法重新排列执行程序中优先请求权的顺序可能构成对财物的干涉，需要进行比例性分析。
 

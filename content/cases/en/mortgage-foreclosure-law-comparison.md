@@ -4,7 +4,8 @@ name: "Mortgage and Foreclosure Law: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Banking and Finance Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Foreclosure_sign.jpeg/1280px-Foreclosure_sign.jpeg"
+imageCredit: "Casey Serin, <a href=\"https://commons.wikimedia.org/wiki/File:Foreclosure_sign.jpeg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mortgage_law"
 lastUpdated: "2026-03-16"
@@ -136,6 +137,11 @@ The abstract nature of the Grundschuld historically created risks for borrowers,
 
 Foreclosure on real property in Germany is exclusively judicial, governed by the Gesetz über die Zwangsversteigerung und die Zwangsverwaltung (ZVG, Act on Compulsory Auction and Compulsory Administration) of 1897.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="Federal Court of Justice (Bundesgerichtshof), Karlsruhe" loading="lazy" />
+<figcaption>Federal Court of Justice (Bundesgerichtshof), Karlsruhe<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **Application and Court Order:** The creditor applies to the competent Amtsgericht (local court) for a compulsory auction order (Anordnung der Zwangsversteigerung). The court verifies the creditor's entitlement and the enforceability of the security right, and issues an order that is registered in the Grundbuch.
 
 **Valuation:** The court appoints an expert to determine the property's market value (Verkehrswert). The valuation is the basis for minimum bid requirements and is communicated to all parties.
@@ -157,6 +163,11 @@ Foreclosure on real property in Germany is exclusively judicial, governed by the
 ### ECHR Proportionality Framework
 
 The European Court of Human Rights has developed significant jurisprudence on the intersection of mortgage enforcement and fundamental rights.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights, Strasbourg" loading="lazy" />
+<figcaption>European Court of Human Rights, Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 1, Protocol No. 1 (Property):** Foreclosure constitutes a deprivation of property that must serve a legitimate aim and be proportionate. The Court examines whether the foreclosure procedure provides adequate procedural safeguards, whether alternatives to sale were considered, and whether the sale price bears a reasonable relationship to the property's market value.
 

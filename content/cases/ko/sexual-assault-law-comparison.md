@@ -4,7 +4,8 @@ name: "성폭력 및 강간: 다국가 비교 분석"
 date: "2025-01-10"
 nationality: "국제"
 occupation: ["법률 분석", "형사법", "비교법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Nein_heisst_nein%21_%285192419552%29_%28cropped%29.jpg/1280px-Nein_heisst_nein%21_%285192419552%29_%28cropped%29.jpg"
+imageCredit: "Max Pfandl from Vienna, Austria, <a href=\"https://commons.wikimedia.org/wiki/File:Nein_heisst_nein!_(5192419552)_(cropped).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sexual_assault"
 lastUpdated: "2026-03-11"
@@ -19,6 +20,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국 형법은 제297조부터 제303조까지를 통해 주로 성폭력 범죄를 다루며, 성폭력범죄의 처벌 등에 관한 특례법과 성폭력방지 및 피해자보호 등에 관한 법률로 보완된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="서울 여의도의 국회의사당. 2018년 미투 운동 이후 성폭력 관련 법률이 여러 차례 개정되었다." loading="lazy" />
+<figcaption>서울 여의도의 국회의사당. 2018년 미투 운동 이후 성폭력 관련 법률이 여러 차례 개정되었다.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **제297조 -- 강간죄:** 폭행 또는 협박으로 사람을 간음한 자는 3년 이상의 유기징역에 처한다. 대법원은 이 규정을 일관되게 해석하여, 폭행 또는 협박이 피해자를 항거불능 상태에 이르게 할 정도여야 한다고 판시하여 왔는데 -- 이는 검찰에 매우 높은 입증 책임을 부과하는 기준이다.
 
@@ -57,6 +63,11 @@ lastUpdated: "2026-03-11"
 
 미국의 성폭력법은 연방, 주, 군사 관할권에 걸쳐 상당한 차이를 보이며 운영된다. 강간에 대한 역사적 커먼로 정의인 "여성에 대한 폭력적이고 의사에 반한 육체적 지식"은 1970년대 이후 점진적으로 개혁되어 왔으나, 개혁의 속도와 방향은 관할권에 따라 극적으로 다르다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Women%27s_March_on_Washington_%2832593123745%29.jpg/1280px-Women%27s_March_on_Washington_%2832593123745%29.jpg" alt="미투 운동에 앞선 행동주의 흐름의 일부였던 2017년 워싱턴 D.C. 여성 행진." loading="lazy" />
+<figcaption>미투 운동에 앞선 행동주의 흐름의 일부였던 2017년 워싱턴 D.C. 여성 행진.<span class="credit">Mobilus In Mobili, <a href="https://commons.wikimedia.org/wiki/File:Women%27s_March_on_Washington_(32593123745).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **연방법:** 2022년 이전에는 특정 맥락(연방 재산, 인디언 부족 영토, 군사) 외에 비동의적 강간을 다루는 일반적인 연방 법률이 없었다. 2022년 VAWA 재인가법은 18 U.S.C. Section 2244A를 도입하여 타인의 동의 없이 고의로 성적 행위에 관여하는 것(강압을 포함)을 범죄화하였다. 이는 동의 부재에 기반한 최초의 일반 연방 성폭력 법률이었다.
 
 **군사법(10 U.S.C. Section 920 -- Article 120 UCMJ):** 통일군사재판법전은 포괄적인 정의를 제공한다: 동의는 유능한 자에 의한 해당 행위에 대한 자유로운 합의이다. 말이나 행동을 통한 동의 거부의 표현은 동의가 없음을 의미하며; 언어적 또는 신체적 저항의 부재는 동의를 구성하지 않으며; 폭행, 폭행 위협 또는 공포에 의한 복종은 동의를 구성하지 않는다.
@@ -93,6 +104,11 @@ lastUpdated: "2026-03-11"
 ### 2016년 이전의 법적 체계
 
 2016년 이전, Strafgesetzbuch(StGB) Section 177은 성폭행 또는 강간이 다음 세 가지 강압 수단 중 하나를 통해 이루어질 것을 요구하였다: (1) 폭행의 사용, (2) 생명 또는 신체에 대한 위협, (3) 피해자가 무방비 상태에서 가해자의 지배하에 있는 상황의 이용. 이 체계는 상당한 공백을 남겼는데 -- 피해자가 "아니오"라고 말했지만 폭행이나 명시적 위협을 받지 않은 상황은 포착되지 않았으며, 피해자의 이른바 "경직" 또는 "동결" 반응은 범죄가 인정되지 않을 수 있음을 의미하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="연방하원(분데스타크)이 있는 베를린 제국의회 의사당. 2016년 연방의회는 형법 제177조를 개정한 &quot;Nein heißt Nein(싫다면 싫은 것)&quot; 개혁을 채택했다." loading="lazy" />
+<figcaption>연방하원(분데스타크)이 있는 베를린 제국의회 의사당. 2016년 연방의회는 형법 제177조를 개정한 "Nein heißt Nein(싫다면 싫은 것)" 개혁을 채택했다.<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 2016년 "Nein heißt Nein" 개혁
 
@@ -131,6 +147,11 @@ lastUpdated: "2026-03-11"
 ### M.C. v. Bulgaria (Application No. 39272/98, 2003)
 
 유럽인권재판소의 M.C. v. Bulgaria 사건은 각국이 모든 비동의적 성적 행위를 범죄화하고 효과적으로 수사할 적극적 의무가 있다는 기본 원칙을 확립한 획기적 판결이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="유럽평의회 본부인 스트라스부르의 유럽궁. 이스탄불 협약(2011)은 동의에 기초한 강간 정의를 요구한다." loading="lazy" />
+<figcaption>유럽평의회 본부인 스트라스부르의 유럽궁. 이스탄불 협약(2011)은 동의에 기초한 강간 정의를 요구한다.<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **사실관계:** 신청인 M.C.는 1995년 7월 31일과 8월 1일에 두 남성에게 강간당했다고 주장하는 14세 소녀였다. 불가리아 당국은 수사하였으나, 폭행이나 저항에 대한 증거가 불충분하다고 결론지어 기소를 중단하였다. 신청인은 불가리아의 물리적 저항 증명 요구가 유럽인권협약상의 권리를 침해한다고 주장하였다.
 

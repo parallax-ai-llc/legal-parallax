@@ -4,7 +4,8 @@ name: "地役権：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["物権法", "民法", "不動産法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Public_footpath_sign.jpg"
+imageCredit: "Norman Rogers, <a href=\"https://commons.wikimedia.org/wiki/File:Public_footpath_sign.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Easement"
 lastUpdated: "2026-03-11"
@@ -96,6 +97,11 @@ lastUpdated: "2026-03-11"
 
 ドイツの地役権法は物権の限定列挙の原則（Typenzwang）と設定および第三者に対する効力のための土地登記簿（Grundbuch）登記の要件により特徴づけられている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg/1280px-B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg" alt="ドイツ民法典(BGB、1896年)の初期の版。" loading="lazy" />
+<figcaption>ドイツ民法典(BGB、1896年)の初期の版。<span class="credit">unknown graphic artist, <a href="https://commons.wikimedia.org/wiki/File:B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **不動産地役権（Grunddienstbarkeit、BGB第1018条～第1029条）：** 第1018条は、土地が他の土地の所有者の利益のために負担されうることを規定しており、他の土地の所有者が負担された土地を一定の方法で使用すること（積極的地役権）、負担された土地上で一定の行為が行われないこと（制限的地役権）、または負担された土地の所有者が他の土地の所有者に対して有する権利の行使が排除されること（消極的地役権）が含まれる。
 
 不動産地役権は要役地の使用に資するものでなければならず（BGB第1019条）、要役地に関連しない純粋に個人的な利益のために地役権が利用されることがないよう保証している。承役地所有者の義務は主として受忍義務（Duldungspflicht）――要役地所有者の地役権行使を受忍しなければならない――であり、積極的行為の義務ではない。
@@ -123,6 +129,11 @@ BGBが1900年に施行される前に設定された歴史的地役権（altrech
 ### ECHRと地役権
 
 ECHRは第1議定書第1条および第8条の下で地役権関連の問題を扱ってきた：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれるストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれるストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Sovtransavto Holding v. Ukraine (Application No. 48553/99, 2002)：** 主として企業財産の事件であったが、公的記録に登記された財産権を保護する国家の積極的義務に関する裁判所の原則は、登記された地役権にも及ぶ。
 

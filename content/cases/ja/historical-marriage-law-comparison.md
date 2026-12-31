@@ -4,7 +4,8 @@ name: "婚姻法：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史的"
 occupation: ["法制史", "比較法", "家族法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Van_Eyck_-_Arnolfini_Portrait.jpg/1280px-Van_Eyck_-_Arnolfini_Portrait.jpg"
+imageCredit: "Jan van Eyck, <a href=\"https://commons.wikimedia.org/wiki/File:Van_Eyck_-_Arnolfini_Portrait.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marriage_law"
 lastUpdated: "2026-03-16"
@@ -65,6 +66,11 @@ cum manu婚の下で、妻は生家との関係を失い、夫の家族におい
 
 **財産**：sine manu婚の下で、配偶者の財産は別個のままであった。妻の持参金（dos）は家族によって提供され、婚姻中は夫が管理したが、離婚時には返還されなければならなかった（actio rei uxoriae、後にユスティニアヌスによりactio ex stipulatuに改革）。夫は妻にdonatio propter nuptias（婚姻に因む贈与）をすることができ、持参金に対応するものであった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Lato_breve_di_sarcofago_con_scena_di_Dextrarum_Iunctio_%28Inv._8648%29._Palazzo_Altemps_-FG.jpg/1280px-Lato_breve_di_sarcofago_con_scena_di_Dextrarum_Iunctio_%28Inv._8648%29._Palazzo_Altemps_-FG.jpg" alt="婚礼で右手を結ぶ「デクストラルム・ユンクティオ」を刻んだローマの石棺側面（ローマ、アルテンプス宮）。" loading="lazy" />
+<figcaption>婚礼で右手を結ぶ「デクストラルム・ユンクティオ」を刻んだローマの石棺側面（ローマ、アルテンプス宮）。<span class="credit">Fabrizio Garrisi, <a href="https://commons.wikimedia.org/wiki/File:Lato_breve_di_sarcofago_con_scena_di_Dextrarum_Iunctio_(Inv._8648)._Palazzo_Altemps_-FG.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 離婚
 
 ローマの離婚は著しく自由であった。いずれの配偶者もrepudium（離婚通知）によって一方的に婚姻を解消することができ、理由も司法手続も必要としなかった。アウグストゥスのLex Iulia de Adulteriis（紀元前18年）は一定の手続的要件（7人の証人の前での通知）を課し、コンスタンティヌス以降のキリスト教皇帝は離婚を制限しようと試みたが、古典期を通じて離婚は比較的容易なままであった。中世キリスト教の不可解消性との対照は鮮明である。
@@ -74,6 +80,11 @@ cum manu婚の下で、妻は生家との関係を失い、夫の家族におい
 Lex Iulia de Maritandis Ordinibus（紀元前18年）およびLex Papia Poppaea（紀元後9年）は、未婚者および子なき者に対して罰則（相続能力の制限を含む）を課し、子のある既婚者に対して報奨（三子権、ius trium liberorum、三人の子を有する者に各種の特権を付与する）を与えた。市民の出生率低下に対するアウグストゥスの懸念に動機づけられたこれらの法律は、私的な婚姻決定への異例の国家介入を代表し、タキトゥスが報告するように（Annales 3.25）、大いに怨まれた。
 
 スーザン・トレッジアリの*Roman Marriage: Iusti Coniuges from the Time of Cicero to the Time of Ulpian*（1991年）が標準的な現代の取り扱いである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Statue-Augustus.jpg/1280px-Statue-Augustus.jpg" alt="ローマ初代皇帝アウグストゥスのプリマ・ポルタ像（バチカン美術館）。" loading="lazy" />
+<figcaption>ローマ初代皇帝アウグストゥスのプリマ・ポルタ像（バチカン美術館）。<span class="credit">Till Niermann, <a href="https://commons.wikimedia.org/wiki/File:Statue-Augustus.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 東アジア法
 
@@ -163,6 +174,11 @@ Lex Iulia de Maritandis Ordinibus（紀元前18年）およびLex Papia Poppaea�
 ### ハードウィック卿法（1753年）
 
 1753年婚姻法（26 Geo. II, c. 33）は、一般にハードウィック卿法として知られ、イングランドにおける教会法上の秘密婚の教義を終わらせた。すべての婚姻（ユダヤ教およびクエーカー教の儀式を除く）が、予告または免許に基づき、教区教会において、英国国教会の聖職者によって、証人の立会いの下に挙行されることを要求し、これに違反した場合は無効とした。これはイングランドで有効な婚姻に特定の儀式を要求した最初の法律であった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Philip_Yorke%2C_1st_Earl_of_Hardwicke_by_Michael_Dahl.jpg/1280px-Philip_Yorke%2C_1st_Earl_of_Hardwicke_by_Michael_Dahl.jpg" alt="1753年婚姻法を主導した大法官ハードウィック伯フィリップ・ヨーク。" loading="lazy" />
+<figcaption>1753年婚姻法を主導した大法官ハードウィック伯フィリップ・ヨーク。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Philip_Yorke,_1st_Earl_of_Hardwicke_by_Michael_Dahl.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 改革
 

@@ -4,7 +4,8 @@ name: "Satellite Communications Regulation: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Space Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Koreasat-5A_Mission_%2826280153539%29.jpg/1280px-Koreasat-5A_Mission_%2826280153539%29.jpg"
+imageCredit: "SpaceX, <a href=\"https://commons.wikimedia.org/wiki/File:Koreasat-5A_Mission_(26280153539).jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Regulation_of_satellite_communications"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ South Korea has rapidly developed its satellite regulatory framework as part of 
 ### Key Principles
 
 South Korea's satellite regulatory philosophy balances rapid space industry development with international obligations. The government's "Space Economy Roadmap 2045" (2023) targets a domestic satellite industry valued at KRW 15 trillion by 2045, encompassing communications, earth observation, and navigation augmentation satellites.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Koreasat_7.jpg" alt="Koreasat 7, a South Korean communications satellite operated by KT SAT." loading="lazy" />
+<figcaption>Koreasat 7, a South Korean communications satellite operated by KT SAT.<span class="credit">Rkasha, <a href="https://commons.wikimedia.org/wiki/File:Koreasat_7.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 A distinctive feature is South Korea's emphasis on satellite-based internet connectivity for the Korean Peninsula's mountainous terrain, where terrestrial broadband deployment is economically challenging. The government has authorized Korea Telecom's satellite broadband subsidiary to deploy a low-earth orbit (LEO) constellation of 2,000 satellites for domestic coverage, with licensing beginning in 2025.
 
@@ -94,6 +100,11 @@ While satellite regulation is primarily federal, states play roles in:
 
 - **Viasat v. FCC (SpaceX Starlink Environmental Review, D.C. Cir., 2023):** Viasat challenged the FCC's decision to authorize SpaceX's Starlink constellation modification without a full environmental review under NEPA, arguing that the deployment of thousands of additional satellites required environmental impact assessment for atmospheric effects and light pollution. The D.C. Circuit dismissed the petition, but the case highlighted growing concerns about cumulative environmental impacts of mega-constellations.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Starlink_6_satellites.jpg/1280px-Starlink_6_satellites.jpg" alt="Starlink satellites; large constellations are licensed by the FCC." loading="lazy" />
+<figcaption>Starlink satellites; large constellations are licensed by the FCC.<span class="credit">Jud McCranie, <a href="https://commons.wikimedia.org/wiki/File:Starlink_6_satellites.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -131,6 +142,11 @@ Germany's satellite regulatory approach reflects its dual role as both a major E
 - **DLR v. European Commission (EU Satellite Procurement, 2023):** DLR challenged the European Commission's procurement procedures for the IRIS² constellation, arguing that the selection criteria underweighted German industrial participation. The dispute was resolved through revised procurement guidelines ensuring "geographical return" principles consistent with ESA practice.
 
 - **OLG München, Satellite Interference Liability (2024):** The Oberlandesgericht München addressed a dispute between two satellite operators over harmful interference caused by one operator's satellite drifting from its assigned orbital position, applying BGB § 823 (delictual liability) and § 906 (analogous application of neighbor law) to determine liability for satellite-to-satellite interference.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/DLR_01_Vorstandsgeb%C3%A4ude_CCBY4.0.jpg/1280px-DLR_01_Vorstandsgeb%C3%A4ude_CCBY4.0.jpg" alt="Headquarters of the German Aerospace Center (DLR) in Cologne, which acts as the national space agency." loading="lazy" />
+<figcaption>Headquarters of the German Aerospace Center (DLR) in Cologne, which acts as the national space agency.<span class="credit">Own work, <a href="https://commons.wikimedia.org/wiki/File:DLR_01_Vorstandsgeb%C3%A4ude_CCBY4.0.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## ECHR / EU Framework
 
@@ -171,6 +187,11 @@ The international legal framework for satellite regulation rests on five core UN
 - **ITU, Spectrum Filing Disputes (Ongoing):** The ITU's Radio Regulations Board (RRB) regularly adjudicates disputes over satellite frequency coordination, including conflicts between SpaceX's Starlink filings and OneWeb's filings in Ku-band, and between Amazon's Project Kuiper filings and existing satellite operator assignments. These administrative proceedings shape the practical allocation of orbital resources.
 
 - **ECtHR, Groppera Radio AG v. Switzerland (1990, App. No. 10890/84):** The Court upheld Switzerland's refusal to authorize retransmission of satellite broadcasts from a station operating without proper Italian authorization, finding no violation of Article 10 where the regulation pursued the legitimate aim of maintaining international telecommunications order.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Darmstadt_ESOC.jpg/1280px-Darmstadt_ESOC.jpg" alt="ESA's European Space Operations Centre (ESOC) in Darmstadt." loading="lazy" />
+<figcaption>ESA's European Space Operations Centre (ESOC) in Darmstadt.<span class="credit">Reise Reise, <a href="https://commons.wikimedia.org/wiki/File:Darmstadt_ESOC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

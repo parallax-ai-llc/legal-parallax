@@ -4,7 +4,8 @@ name: "サイバー犯罪：法域横断比較"
 date: "2025-03-01"
 nationality: "グローバル"
 occupation: ["法的分析", "刑法", "テクノロジー法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Telegram_app_icon_on_smartphone_screen_%28perspective_render%29_%2849896396508%29.jpg/1280px-Telegram_app_icon_on_smartphone_screen_%28perspective_render%29_%2849896396508%29.jpg"
+imageCredit: "Yuri Samoilov, <a href=\"https://commons.wikimedia.org/wiki/File:Telegram_app_icon_on_smartphone_screen_(perspective_render)_(49896396508).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cybercrime"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### ディープフェイクおよびAI関連犯罪
 
 韓国はディープフェイク犯罪に対して積極的な姿勢を示している。2024年9月、国会はAI生成のディープフェイクポルノに具体的に対処するためAct on Special Cases Concerning the Punishment of Sexual Crimesを改正した：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="ソウル・汝矣島の国会議事堂" loading="lazy" />
+<figcaption>国会は2024年9月に性暴力犯罪処罰特例法を改正し、AIで生成されたディープフェイク性的映像物を処罰対象とした。<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - ディープフェイク性的コンテンツの**作成または頒布**：最大7年の懲役。
 - そのようなコンテンツの**所持または視聴**：最大3年の懲役または3,000万ウォン（約22,600ドル）以下の罰金。
@@ -90,6 +96,11 @@ CFAAに基づく罰金は1件につき最大250,000ドル、または犯罪か�
 
 **United States v. Van Buren (2021)：** 最高裁判所は6-3の判決で、CFAAの「権限を超えたアクセス」規定は、アクセスが及ばないコンピュータの領域の情報にアクセスする者にのみ適用され、本来アクセス権限のある情報を不正に利用する者には適用されないと判示した。この判決はCFAAの範囲を縮小し、長年の巡回裁判所間の分裂を解決した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>合衆国最高裁判所はVan Buren事件（2021年）で、6対3によりCFAAの「権限を超えるアクセス」条項の範囲を限定した。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Colonial Pipelineランサムウェア攻撃（2021年）：** DarkSideランサムウェアグループが米国東部最大の燃料パイプラインであるColonial Pipelineを攻撃し、6日間の操業停止と広範な燃料不足を引き起こした。Colonialはビットコインで440万ドルの身代金を支払い、DOJはその後約230万ドルの支払いを回収した。この攻撃は連邦のランサムウェア執行と政策策定を加速させた。
 
 **United States v. Astamirov and Vasiliev (Lockbit, 2023-2024)：** 連邦当局は世界で最も多産なランサムウェア・アズ・ア・サービスグループの一つであるLockBitランサムウェア作戦を妨害し、複数の個人を起訴した。この作戦は米国、英国、ユーロポールにわたる協調行動を伴い、ランサムウェア対策における国際協力の重要性を示した。
@@ -132,6 +143,11 @@ CFAAに基づく罰金は1件につき最大250,000ドル、または犯罪か�
 
 **連邦議会ハッキング（2015年）：** ドイツ連邦議会はロシアのAPT28（Fancy Bear）グループに帰属する大規模サイバー攻撃を受けた。攻撃者は議員のメールを含む約16ギガバイトのデータを流出させた。ドイツは2020年にGRU将校のDmitri Badinに対する逮捕状を発行したが、同人は未だ逮捕されていない。この事件は国家支援サイバー作戦の帰属と訴追の課題を浮き彫りにした。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="連邦議会が置かれるベルリンの帝国議会議事堂" loading="lazy" />
+<figcaption>ロシアのAPT28によるものとされる2015年の連邦議会ハッキングでは、攻撃者が約16ギガバイトの議会データを持ち出した。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **デュッセルドルフ大学病院攻撃（2020年）：** デュッセルドルフ大学病院へのランサムウェア攻撃により救急患者の転送が強制され、30キロメートル離れた病院に転送された患者が死亡した。ドイツの検察官は当初サイバー攻撃に関連する過失致死として捜査したが、直接的因果関係の立証の困難さから後に捜査は終了した。この事件は世界で初めてランサムウェアによる死亡に対する刑事責任の可能性を提起した事例の一つであった。
 
 ## 欧州の枠組み
@@ -139,6 +155,11 @@ CFAAに基づく罰金は1件につき最大250,000ドル、または犯罪か�
 ### Budapest Convention on Cybercrime（2001年）
 
 2001年11月23日にブダペストで署名のために開放され、2004年7月1日に発効したConvention on Cybercrimeは、サイバー犯罪に対処する最初かつ最も広く採択されている国際条約である。2025年時点で81か国が批准し、さらに2か国が未批准で署名している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="ストラスブールの欧州評議会本部パレ・ド・ルーロップ" loading="lazy" />
+<figcaption>2001年11月23日に署名開放された欧州評議会のブダペスト条約は、最も広く採択されたサイバー犯罪条約である。<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **実体規定：** 同条約は締約国に以下の犯罪化を要求している：
 

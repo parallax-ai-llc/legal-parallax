@@ -4,7 +4,8 @@ name: "Missachtung des Parlaments: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Verfassungsrecht", "Parlamentsrecht", "Gesetzgebungsverfahren"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/United_States_Capitol%2C_east_front_%282014%29.jpg/1280px-United_States_Capitol%2C_east_front_%282014%29.jpg"
+imageCredit: "Michael Scialdone, <a href=\"https://commons.wikimedia.org/wiki/File:United_States_Capitol,_east_front_(2014).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Contempt_of_Parliament"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ Die Missachtung des Parlaments -- Verhalten, das die Autorität, Würde oder Fun
 ### Rechtsrahmen
 
 Südkoreas Nationalversammlung besitzt nach Artikel 61 der Verfassung Inspektions- und Untersuchungsbefugnisse: "Die Nationalversammlung kann staatliche Angelegenheiten inspizieren oder bestimmte staatliche Angelegenheiten untersuchen und kann die Vorlage direkt damit zusammenhängender Dokumente, das Erscheinen eines Zeugen und die Erteilung von Aussagen oder Stellungnahmen verlangen."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg" alt="Plenargebäude der Nationalversammlung in Yeouido, Seoul" loading="lazy" />
+<figcaption>Artikel 61 der koreanischen Verfassung ermächtigt die Nationalversammlung, Staatsangelegenheiten zu prüfen und die Vorlage von Unterlagen sowie das Erscheinen von Zeugen zu verlangen.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Gesetz über Aussagen und Bewertungen vor der Nationalversammlung
 
@@ -69,6 +75,11 @@ Der Kongress besitzt drei verschiedene Missachtungsdurchsetzungsmechanismen:
 
 **Bannon v. United States (D.C. Cir. 2023):** Steve Bannon wurde wegen zwei Anklagen strafrechtlicher Missachtung des Kongresses verurteilt, weil er einer Vorladung des Sonderausschusses des Repräsentantenhauses, der den Angriff vom 6. Januar untersuchte, nicht nachkam. Bannon wurde zu vier Monaten Haft verurteilt. Der D.C. Circuit bestätigte die Verurteilung und wies Bannons Ansprüche auf Exekutivprivileg und Beratung durch einen Anwalt als Verteidigung zurück.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Steve_Bannon_by_Gage_Skidmore.jpg/1280px-Steve_Bannon_by_Gage_Skidmore.jpg" alt="Steve Bannon bei einer Rede auf der CPAC 2017" loading="lazy" />
+<figcaption>Steve Bannon wurde wegen Missachtung des Kongresses verurteilt, weil er eine Vorladung des Untersuchungsausschusses zum 6. Januar ignorierte; der D.C. Circuit bestätigte das Urteil.<span class="credit">Gage Skidmore, <a href="https://commons.wikimedia.org/wiki/File:Steve_Bannon_by_Gage_Skidmore.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Peter Navarro (2023-2024):** Der ehemalige Handelsberater des Weißen Hauses, Peter Navarro, wurde ebenfalls wegen Missachtung des Kongresses verurteilt, weil er einer Vorladung des Ausschusses zum 6. Januar trotzte, und erhielt eine viermonatige Strafe.
 
 **Eric Holder (2012):** Generalstaatsanwalt Eric Holder wurde vom Repräsentantenhaus wegen Missachtung beschuldigt, weil er sich weigerte, Dokumente im Zusammenhang mit der "Fast and Furious"-Operation vorzulegen. Die strafrechtliche Missachtungsverweisung wurde vom Justizministerium nicht verfolgt, und die zivile Vollstreckungsklage wurde jahrelang prozessiert.
@@ -97,6 +108,11 @@ Deutschland erkennt keine allgemeine parlamentarische Missachtungsbefugnis im an
 
 Das Untersuchungsausschussgesetz etabliert den verfahrensrechtlichen Rahmen:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Paul-L%C3%B6be-Haus%2C_Westseite%2C_Frontalansicht%2C_Berlin-Mitte%2C_151223%2C_ako.jpg/1280px-Paul-L%C3%B6be-Haus%2C_Westseite%2C_Frontalansicht%2C_Berlin-Mitte%2C_151223%2C_ako.jpg" alt="Westfassade des Paul-Löbe-Hauses in Berlin" loading="lazy" />
+<figcaption>Die Untersuchungsausschüsse des Bundestages nach dem PUAG von 2001 tagen in den Ausschusssälen des Paul-Löbe-Hauses neben dem Reichstagsgebäude.<span class="credit">Ansgar Koreng, <a href="https://commons.wikimedia.org/wiki/File:Paul-L%C3%B6be-Haus,_Westseite,_Frontalansicht,_Berlin-Mitte,_151223,_ako.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 | Befugnis | Rechtsgrundlage | Vollstreckung |
 |-------|-------------|-------------|
 | Vorladung von Zeugen | PUAG § 20 | Gerichtlich erzwungene Befolgung |
@@ -119,11 +135,21 @@ Der entscheidende Unterschied besteht darin, dass deutsche parlamentarische Auss
 
 Das Bundesverfassungsgericht hat wichtige Grundsätze zu parlamentarischen Untersuchungsbefugnissen etabliert. In BVerfGE 67, 100 (Flick-Untersuchung-Entscheidung, 1984) entschied das Gericht, dass das Minderheitsrecht zur Einsetzung von Untersuchungsausschüssen ein grundlegendes Element der parlamentarischen Oppositionsrechte ist und dass die Mehrheit Untersuchungen nicht durch verfahrensrechtliche Manipulation behindern kann.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Gebäude des Bundesverfassungsgerichts in Karlsruhe" loading="lazy" />
+<figcaption>Im Flick-Beschluss (BVerfGE 67, 100, 1984) schützte das Bundesverfassungsgericht das Recht der parlamentarischen Minderheit, Untersuchungsausschüsse einzusetzen und zu betreiben.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## EMRK & EU
 
 ### Europäisches Parlament
 
 Das Europäische Parlament besitzt nach Artikel 226 AEUV begrenzte Untersuchungsbefugnisse, der die Einsetzung temporärer Untersuchungsausschüsse erlaubt, "um angebliche Verstöße oder Misstände bei der Durchführung des Unionsrechts zu untersuchen".
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Plenarsaal des Europäischen Parlaments in Straßburg" loading="lazy" />
+<figcaption>Nach Art. 226 AEUV kann das Europäische Parlament nichtständige Untersuchungsausschüsse einsetzen, seine Untersuchungsbefugnisse bleiben jedoch begrenzt.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Verordnung (EU, Euratom) Nr. 2020/2092:** Die Rechtsstaatlichkeitskonditionalitätsverordnung, obwohl nicht direkt ein Missachtungsmechanismus, erlaubt der EU, Mittel von Mitgliedstaaten zurückzuhalten, die die Rechtsstaatlichkeit untergraben, einschließlich der Behinderung der gesetzgeberischen Aufsicht.
 

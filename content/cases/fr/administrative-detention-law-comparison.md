@@ -4,7 +4,8 @@ name: "Détention administrative : comparaison interjuridictionnelle"
 date: "2026-03-16"
 nationality: "Mondial"
 occupation: ["Analyse juridique", "Droit comparé", "Droit de l'immigration"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg/1280px-Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg"
+imageCredit: "E bailey, <a href=\"https://commons.wikimedia.org/wiki/File:Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Administrative_detention"
 lastUpdated: "2026-03-16"
@@ -35,6 +36,11 @@ La détention administrative -- la privation de liberté par des autorités exé
 L'article 12 de la Constitution de la République de Corée garantit la liberté et la sécurité de la personne :
 
 **Article 12(1) :** « Tous les citoyens jouissent de la liberté de la personne. Nul ne peut être arrêté, détenu, saisi, perquisitionné ou interrogé sauf dans les conditions prévues par la loi. Nul ne peut être puni, placé sous des restrictions préventives ou soumis à un travail forcé sauf dans les conditions prévues par la loi et selon des procédures légales. »
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="La Cour constitutionnelle de Corée à Jongno-gu, Séoul." loading="lazy" />
+<figcaption>La Cour constitutionnelle de Corée à Jongno-gu, Séoul.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **Article 12(3) :** « Pour l'arrestation, la détention, la saisie ou la perquisition, un mandat délivré par un juge selon les procédures régulières sur demande d'un procureur est requis. » Cependant, cette exigence de mandat a traditionnellement été interprétée comme s'appliquant aux procédures pénales et non à la rétention des étrangers, une distinction que la Cour constitutionnelle a abordée dans sa décision historique de 2023.
 
@@ -82,6 +88,11 @@ La loi sur la sécurité nationale de la Corée du Sud (국가보안법) autoris
 
 Le Cinquième Amendement prévoit que nul ne sera « privé de vie, de liberté ou de propriété sans procédure régulière ». La clause de procédure régulière s'applique à toutes les « personnes » sur le territoire des États-Unis, y compris les non-citoyens. Cependant, l'étendue des protections de procédure régulière disponibles pour les non-citoyens -- en particulier ceux à la frontière ou demandant l'admission -- a fait l'objet d'un débat constitutionnel permanent.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg/1280px-Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg" alt="L’entrée du Camp Delta de la base navale américaine de Guantánamo, où des détenus sont retenus sans procès depuis 2002." loading="lazy" />
+<figcaption>L’entrée du Camp Delta de la base navale américaine de Guantánamo, où des détenus sont retenus sans procès depuis 2002.<span class="credit">Kathleen T. Rhem, <a href="https://commons.wikimedia.org/wiki/File:Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Cadre statutaire de la rétention des étrangers
 
 L'Immigration and Nationality Act (INA) établit plusieurs catégories de rétention avec des normes juridiques différentes :
@@ -127,6 +138,11 @@ La rétention des étrangers aux États-Unis est administrée par l'Immigration 
 La Loi fondamentale (Grundgesetz) fournit des protections robustes contre la détention arbitraire :
 
 **Article 2(2) :** « Toute personne a droit à la vie et à l'intégrité physique. La liberté de la personne est inviolable. »
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Bibliothèque et salle d’audience de la Cour constitutionnelle fédérale allemande à Karlsruhe." loading="lazy" />
+<figcaption>Bibliothèque et salle d’audience de la Cour constitutionnelle fédérale allemande à Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Article 104 (Privation de liberté) :**
 - (1) « La liberté de la personne ne peut être restreinte qu'en vertu d'une loi formelle et uniquement dans le respect des procédures qui y sont prescrites. »
@@ -184,6 +200,11 @@ L'article 5 de la Convention européenne des droits de l'homme fournit le cadre 
 **Article 5(1) :** « Toute personne a droit à la liberté et à la sûreté. Nul ne peut être privé de sa liberté, sauf dans les cas suivants et selon les voies légales : » La liste exhaustive des motifs admissibles comprend :
 - (c) La détention régulière d'une personne aux fins de la conduire devant l'autorité judiciaire compétente, lorsqu'il y a des raisons plausibles de soupçonner qu'elle a commis une infraction ou qu'il y a des motifs raisonnables de croire à la nécessité de l'empêcher de commettre une infraction ou de s'enfuir après l'accomplissement de celle-ci.
 - (f) La détention régulière d'une personne pour l'empêcher de pénétrer irrégulièrement dans le territoire, ou contre laquelle une procédure d'expulsion ou d'extradition est en cours.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="La salle d’audience de la Cour européenne des droits de l’homme à Strasbourg." loading="lazy" />
+<figcaption>La salle d’audience de la Cour européenne des droits de l’homme à Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Article 5(2) :** Droit d'être informé promptement des raisons de la détention.
 

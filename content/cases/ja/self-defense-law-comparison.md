@@ -4,7 +4,8 @@ name: "正当防衛：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "憲法", "武力行使"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Rock-of-Gibraltar-2011.jpg/1280px-Rock-of-Gibraltar-2011.jpg"
+imageCredit: "Acediscovery, <a href=\"https://commons.wikimedia.org/wiki/File:Rock-of-Gibraltar-2011.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Self-defense"
 lastUpdated: "2026-03-11"
@@ -36,6 +37,11 @@ lastUpdated: "2026-03-11"
 韓国における正当防衛は、刑法（형법）第21条に規定されており、第1編（総則）に位置している。同規定は3つの別個の規則を確立している：
 
 **第21条(1)――正当防衛（정당방위）：** 自己または他人の法益に対する現在の不正な侵害を防衛するために行った行為は、相当な理由がある場合には罰しない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草洞の韓国大法院。韓国の裁判所は刑法第21条の正当防衛の要件を伝統的に厳格に解釈してきた。" loading="lazy" />
+<figcaption>ソウル瑞草洞の韓国大法院。韓国の裁判所は刑法第21条の正当防衛の要件を伝統的に厳格に解釈してきた。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **第21条(2)――過剰防衛（과잉방위）：** 防衛行為がその程度を超えた場合には、情状により刑を軽減し、または免除することができる。
 
@@ -87,6 +93,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 米国における正当防衛は、連邦法、州法、および地方法の複雑で多層的な制度にわたって機能している。基本的なコモンロー原則は、2つの主要な教義的枠組み、すなわち伝統的な退避義務アプローチと現代のスタンド・ユア・グラウンド拡張へと発展してきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/IRT_Broadway-Seventh_14th_Street_Northbound_Platform.jpg/1280px-IRT_Broadway-Seventh_14th_Street_Northbound_Platform.jpg" alt="1984年のバーナード・ゲッツ銃撃事件(People v. Goetz)の現場近くのマンハッタン14丁目駅。" loading="lazy" />
+<figcaption>1984年のバーナード・ゲッツ銃撃事件(People v. Goetz)の現場近くのマンハッタン14丁目駅。<span class="credit">GeneralPunger, <a href="https://commons.wikimedia.org/wiki/File:IRT_Broadway-Seventh_14th_Street_Northbound_Platform.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **模範刑法典第3.04条――自己防衛における武力の行使：** 行為者が当該武力が他の者による違法な武力の行使から自己を保護するためにその場で直ちに必要であると信じる場合、他の者に対する武力の行使は正当化される。
 
@@ -141,6 +152,11 @@ lastUpdated: "2026-03-11"
 **第32条――正当防衛（Notwehr）：**
 (1) 正当防衛により要求される行為を行った者は違法に行動するものではない。
 (2) 正当防衛とは、自己または他人に対する現在の違法な攻撃を回避するために必要なあらゆる防衛行為をいう。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所(BGH)。刑法(StGB)第32条の正当防衛の限界を判例で発展させてきた。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所(BGH)。刑法(StGB)第32条の正当防衛の限界を判例で発展させてきた。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第33条――過剰防衛（Überschreitung der Notwehr）：**
 混乱、恐怖、または驚愕（Verwirrung, Furcht oder Schrecken）から正当防衛の限界を超えた者は罰しない。
@@ -206,6 +222,11 @@ lastUpdated: "2026-03-11"
 欧州人権条約は、主として第2条（生命に対する権利）を通じて正当防衛を扱っており、比較対象法域の中で最も厳格な基準を確立している：
 
 **第2条(1)：** すべての者の生命に対する権利は、法律によって保護される。何人も、犯罪について有罪の判決を受けて裁判所がこの刑を定めた法律の規定に従う場合を除き、その生命を故意に奪われてはならない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。1988年のジブラルタル射殺事件に関するMcCann v. UK(1995年)は、第2条の「絶対に必要な」実力行使の意味を示した。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。1988年のジブラルタル射殺事件に関するMcCann v. UK(1995年)は、第2条の「絶対に必要な」実力行使の意味を示した。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第2条(2)：** 生命の剥奪は、以下の目的のために絶対的に必要以上でない武力の行使の結果である場合、本条に反して行われたものとはみなされない：
 - (a) 違法な暴力から何人かを防衛するため；

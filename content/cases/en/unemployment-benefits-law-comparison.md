@@ -4,7 +4,8 @@ name: "Unemployment Benefits: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Labor Law", "Social Security", "Welfare Policy"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Unemployed_men_queued_outside_a_depression_soup_kitchen_opened_in_Chicago_by_Al_Capone%2C_02-1931_-_NARA_-_541927_%28cropped%29.jpg/1280px-Unemployed_men_queued_outside_a_depression_soup_kitchen_opened_in_Chicago_by_Al_Capone%2C_02-1931_-_NARA_-_541927_%28cropped%29.jpg"
+imageCredit: "Unknown author (U.S. National Archives), <a href=\"https://commons.wikimedia.org/wiki/File:Unemployed_men_queued_outside_a_depression_soup_kitchen_opened_in_Chicago_by_Al_Capone,_02-1931_-_NARA_-_541927_(cropped).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Unemployment_benefits"
 lastUpdated: "2026-03-11"
@@ -78,6 +79,11 @@ The Korean system faces ongoing debates about benefit adequacy (the effective re
 
 The U.S. unemployment insurance system is a federal-state partnership established by the Social Security Act of 1935 and financed through the Federal Unemployment Tax Act (FUTA). The federal government sets broad parameters and provides administrative funding, while states design and administer their own programs with significant variation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Signing_Of_The_Social_Security_Act.jpg/1280px-Signing_Of_The_Social_Security_Act.jpg" alt="President Franklin D. Roosevelt signs the Social Security Act on 14 August 1935, creating the federal-state unemployment insurance system." loading="lazy" />
+<figcaption>President Franklin D. Roosevelt signs the Social Security Act on 14 August 1935, creating the federal-state unemployment insurance system.<span class="credit">U.S. Social Security Administration, <a href="https://commons.wikimedia.org/wiki/File:Signing_Of_The_Social_Security_Act.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Federal Framework
 
 **FUTA (26 U.S.C. § 3301):** Employers pay a federal payroll tax of 6.0 percent on the first $7,000 of each employee's annual wages. Employers in states with conforming programs receive a credit of up to 5.4 percent, resulting in an effective federal rate of 0.6 percent. State payroll taxes are experience-rated, with rates varying based on the employer's layoff history.
@@ -111,6 +117,11 @@ Several states reduced regular benefit duration and tightened eligibility after 
 The U.S. system has been criticized for low recipiency rates (the proportion of unemployed workers actually receiving benefits), which fell to approximately 28 percent in 2023 -- meaning approximately 72 percent of unemployed workers receive no unemployment compensation. Contributing factors include restrictive eligibility criteria, exclusion of part-time and gig workers, waiting periods, and administrative burdens.
 
 ## Germany
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Bundesagentur_f%C3%BCr_Arbeit%2C_Zentrale.jpg/1280px-Bundesagentur_f%C3%BCr_Arbeit%2C_Zentrale.jpg" alt="Headquarters of the Federal Employment Agency (Bundesagentur für Arbeit) in Nuremberg, which administers unemployment benefit and short-time work allowances." loading="lazy" />
+<figcaption>Headquarters of the Federal Employment Agency (Bundesagentur für Arbeit) in Nuremberg, which administers unemployment benefit and short-time work allowances.<span class="credit">Zepraba, <a href="https://commons.wikimedia.org/wiki/File:Bundesagentur_f%C3%BCr_Arbeit,_Zentrale.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Legal Framework
 
@@ -154,6 +165,11 @@ Germany's Kurzarbeit system, codified in §§ 95-111 SGB III, allows employers t
 
 In BVerfGE 152, 68 (November 5, 2019), the Federal Constitutional Court held that complete elimination of benefits (100 percent sanction) under Hartz IV violated the constitutional guarantee of a dignified minimum existence (menschenwürdiges Existenzminimum) derived from Article 1(1) GG (human dignity) in conjunction with the social state principle (Sozialstaatsprinzip, Article 20(1) GG). The Court ruled that sanctions exceeding 30 percent are constitutionally suspect and that total benefit withdrawal is categorically unconstitutional.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="The Federal Constitutional Court in Karlsruhe, which in 2019 held that the harshest Hartz IV benefit sanctions were unconstitutional." loading="lazy" />
+<figcaption>The Federal Constitutional Court in Karlsruhe, which in 2019 held that the harshest Hartz IV benefit sanctions were unconstitutional.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### Social Security Coordination (Regulation 883/2004)
@@ -175,6 +191,11 @@ The European Court of Human Rights has addressed unemployment benefits primarily
 ### ILO Convention No. 168
 
 ILO Convention No. 168 on Employment Promotion and Protection against Unemployment (1988) establishes minimum standards including coverage of not less than 85 percent of all employees, a replacement rate of at least 50 percent of previous earnings for an initial period, minimum benefit duration, and active labor market policy integration. Only 8 states have ratified the Convention; none of the three jurisdictions examined here has done so.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ea/ILO_building_in_Geneva_with_Sunset_and_Sal%C3%A8ve.JPG" alt="International Labour Organization headquarters in Geneva, where ILO Convention No. 168 on employment promotion and protection against unemployment was adopted in 1988." loading="lazy" />
+<figcaption>International Labour Organization headquarters in Geneva, where ILO Convention No. 168 on employment promotion and protection against unemployment was adopted in 1988.<span class="credit">Biosthmors, <a href="https://commons.wikimedia.org/wiki/File:ILO_building_in_Geneva_with_Sunset_and_Sal%C3%A8ve.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

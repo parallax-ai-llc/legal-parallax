@@ -4,7 +4,8 @@ name: "Responsabilidad por IA: Análisis Jurídico Comparado Interjurisdiccional
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Derecho Tecnológico", "Derecho de Responsabilidad Civil", "Derecho de Seguridad de Productos"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg"
+imageCredit: "BalticServers.com, <a href=\"https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Artificial_intelligence"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ Los principales desarrolladores de IA de Corea del Sur incluyen Samsung (Samsung
 
 Estados Unidos depende de los marcos existentes de derecho de responsabilidad civil para la responsabilidad por IA, sin una ley federal integral de responsabilidad por IA.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Tesla_Autopilot_cameras.jpg/1280px-Tesla_Autopilot_cameras.jpg" alt="Cámaras del Autopilot en un vehículo Tesla; los accidentes con sistemas de asistencia a la conducción originaron algunas de las primeras demandas de responsabilidad por IA en EE. UU." loading="lazy" />
+<figcaption>Cámaras del Autopilot en un vehículo Tesla; los accidentes con sistemas de asistencia a la conducción originaron algunas de las primeras demandas de responsabilidad por IA en EE. UU.<span class="credit">Votpuske, <a href="https://commons.wikimedia.org/wiki/File:Tesla_Autopilot_cameras.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Responsabilidad por Productos:** Los sistemas de IA pueden estar sujetos a responsabilidad objetiva por productos bajo el Restatement (Third) of Torts: Products Liability (1998). La Section 2 establece tres categorías de defecto de producto: defecto de fabricación, defecto de diseño e instrucciones o advertencias inadecuadas. La aplicación al software ha sido debatida:
 
 - **Software como Producto:** En Saloomey v. Jeppesen & Co., 707 F.2d 671 (2d Cir. 1983), el tribunal aplicó la responsabilidad por productos a cartas aeronáuticas, sugiriendo que los productos de información pueden tratarse como productos a efectos de responsabilidad.
@@ -83,6 +89,11 @@ La SB 24-205 de Colorado (2024) promulgó la primera regulación estatal integra
 ### Marco Jurídico
 
 El marco de responsabilidad por IA de Alemania opera dentro de la integral arquitectura regulatoria de la UE mientras mantiene disposiciones nacionales de responsabilidad.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="El Tribunal Federal de Justicia (BGH), máxima instancia civil y penal de Alemania, en Karlsruhe." loading="lazy" />
+<figcaption>El Tribunal Federal de Justicia (BGH), máxima instancia civil y penal de Alemania, en Karlsruhe.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Ley de IA de la UE (Reglamento (UE) 2024/1689):** La Ley de IA, que entró en vigor el 1 de agosto de 2024, con fechas de aplicación escalonadas hasta agosto de 2027, establece el primer marco regulatorio integral de IA basado en riesgo del mundo. Aunque no crea directamente un régimen de responsabilidad, la Ley de IA establece obligaciones cuyo incumplimiento puede respaldar reclamaciones de responsabilidad:
 
@@ -115,6 +126,11 @@ El marco de responsabilidad por IA de Alemania opera dentro de la integral arqui
 Aunque la Ley de IA es principalmente un estatuto regulatorio más que de responsabilidad, sus obligaciones crean importantes implicaciones para la responsabilidad civil:
 
 **Cumplimiento como Estándar de Diligencia:** El cumplimiento o incumplimiento de un proveedor de IA con las obligaciones de la Ley de IA (gestión de riesgos, gobernanza de datos, transparencia, supervisión humana) puede influir en las determinaciones de responsabilidad civil. El incumplimiento de los requisitos obligatorios probablemente será tratado como evidencia de culpa.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="El hemiciclo del Parlamento Europeo en Estrasburgo." loading="lazy" />
+<figcaption>El hemiciclo del Parlamento Europeo en Estrasburgo.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Autoridades Nacionales de Vigilancia del Mercado:** Cada Estado miembro debe designar autoridades de vigilancia del mercado (Artículo 70) con poderes para investigar y sancionar violaciones de la Ley de IA. Alemania ha designado a la Bundesnetzagentur (Agencia Federal de Redes) como la autoridad coordinadora.
 

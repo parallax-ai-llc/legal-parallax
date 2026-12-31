@@ -4,7 +4,8 @@ name: "생활방해법: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["불법행위법", "재산법", "환경법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Smoke_rising_from_a_factory_chimney.jpg/1280px-Smoke_rising_from_a_factory_chimney.jpg"
+imageCredit: "Shixart1985, <a href=\"https://commons.wikimedia.org/wiki/File:Smoke_rising_from_a_factory_chimney.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nuisance"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ lastUpdated: "2026-03-11"
 
 **경부고속도로 소음 사건:** 법원은 한국도로공사에 주간 65 dB(A)를 초과하는 소음에 노출된 고속도로변 주민에 대해 방음벽 설치와 배상금 지급을 명하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/T%27way_Air_HL8306_22.07.2018._Gimpo_International_Airport%2C_Seoul._A_Boeing_737-800.jpg/1280px-T%27way_Air_HL8306_22.07.2018._Gimpo_International_Airport%2C_Seoul._A_Boeing_737-800.jpg" alt="김포국제공항의 항공기" loading="lazy" />
+<figcaption>서울 김포국제공항. 대법원은 2015년 공항 주변 75웨클 이상의 항공기 소음이 수인한도를 넘는다고 판단했다.<span class="credit">Howard Pulling, <a href="https://commons.wikimedia.org/wiki/File:T%27way_Air_HL8306_22.07.2018._Gimpo_International_Airport,_Seoul._A_Boeing_737-800.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 법적 체계
@@ -71,6 +77,11 @@ lastUpdated: "2026-03-11"
 사적 뉘상스는 원고의 토지 사용 및 향유에 대한 실질적이고 부당한 방해의 증명을 요한다. 불법행위 리스테이트먼트(제2차) 제822조는 침해가 다음의 경우 부당하다고 규정한다: (a) 피해의 중대성이 행위자의 행위의 유용성을 초과하거나, (b) 행위에 의한 피해가 심각하고 이를 보상하기 위한 재정적 부담이 행위의 지속을 불가능하게 하지 않을 것인 경우.
 
 **Boomer v. Atlantic Cement Co., 26 N.Y.2d 219 (1970):** 뉴욕 항소법원은 뉘상스를 인정하면서도 시멘트 공장의 계속 운영을 허용하고, 영향을 받은 토지 소유자에 대한 영구 손해배상금 지급을 조건으로 하였다. 이 판결은 뉘상스 금지 명령 분석에 경제적 형량을 도입하여 법경제학 연구의 기초적 사례가 되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Exshaw_Cement_Plant.jpg/1280px-Exshaw_Cement_Plant.jpg" alt="굴뚝이 있는 시멘트 공장" loading="lazy" />
+<figcaption>시멘트 공장. Boomer v. Atlantic Cement Co.(1970)에서 법원은 이웃에게 영구 손해배상을 하는 조건으로 시멘트 공장의 가동을 허용했다.<span class="credit">The Cosmonaut, <a href="https://commons.wikimedia.org/wiki/File:Exshaw_Cement_Plant.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en">CC BY-SA 2.5 ca</a></span></figcaption>
+</figure>
 
 ### 공적 뉘상스
 
@@ -87,6 +98,11 @@ lastUpdated: "2026-03-11"
 ### 뉘상스에의 접근
 
 "뉘상스에의 접근" 항변 -- 원고가 기존 뉘상스 원인 근처로 자발적으로 이주하였다고 주장하는 것 -- 은 일부 관할권에서 인정되나 절대적 항변은 아니다. Spur Industries, Inc. v. Del E. Webb Development Co., 108 Ariz. 178 (1972)에서 애리조나 대법원은 새로운 유형의 "보상부 금지 명령"을 내려, 가축 사육장에 이전을 명하면서 개발업자에게 합리적 이전 비용을 보상하도록 요구하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Sun_City%2C_Arizona_%28101300784%29.jpg/1280px-Sun_City%2C_Arizona_%28101300784%29.jpg" alt="애리조나주 선시티 항공 사진" loading="lazy" />
+<figcaption>애리조나주 선시티. Spur Industries v. Del E. Webb(1972)에서 가축 사육장 쪽으로 개발을 넓힌 개발업자는 사육장 이전 비용을 부담해야 했다.<span class="credit">Ken Lund from Reno, Nevada, USA, <a href="https://commons.wikimedia.org/wiki/File:Sun_City,_Arizona_(101300784).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## 독일
 
@@ -121,6 +137,11 @@ lastUpdated: "2026-03-11"
 
 전 세계적으로 가장 중요한 기후 책임 사건 중 하나로, 페루 농부 사울 루치아노 유이야가 2015년에 RWE AG의 온실가스 배출이 자신의 주거지를 위협하는 빙하 융해에 기여하였다고 주장하며 에센 지방법원에 소송을 제기하였다. 함 고등지방법원은 2017년 11월에 청구가 원칙적으로 허용된다고 판결하며 RWE의 배출과 빙하 위협 간의 인과관계에 대한 증거 조사 단계를 명하였다. 이 사건은 여전히 계류 중이며 BGB 제1004조(제거 및 금지 청구)와 제906조를 결합한 뉘상스 기반 기후 책임에 대한 선례를 확립할 수 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Sa%C3%BAl_Luciano_Lliuya_en_Essen%2C_2016.jpg" alt="2016년 에센의 사울 루시아노 리우야" loading="lazy" />
+<figcaption>RWE를 상대로 기후 소송을 벌이던 2016년, 독일 에센을 찾은 페루의 농부이자 산악 가이드 사울 루시아노 리우야.<span class="credit">Alexander Luna, <a href="https://commons.wikimedia.org/wiki/File:Sa%C3%BAl_Luciano_Lliuya_en_Essen,_2016.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 구제 수단
 
 독일법상 뉘상스에 대한 주요 구제 수단은 BGB 제1004조(제거 및 부작위 청구, Beseitigungs- und Unterlassungsanspruch)에 따른 금지 청구로서, 피해 토지 소유자가 방해의 중지 및 예방을 요구할 수 있다. 제906조 제2항 제2문에 따른 보상은 생활침해가 관습적 지역 이용에서 발생하여 수인하여야 하는 경우에 이용 가능하다.
@@ -136,6 +157,16 @@ ECHR은 제8조(사생활 및 가정생활과 가정에 대한 존중의 권리)
 **Fadeyeva v. Russia (Application No. 55723/00, 2005년 6월 9일 판결):** 재판소는 러시아가 체레포베츠 제철소 주변 "위생 보안 구역"에서 청구인을 이주시키지 못한 것이 오염 수준이 국가 보건 기준을 초과함에도 불구하고 제8조 위반이라고 판결하였다. 재판소는 국가가 산업 오염이 건강과 복지를 심각하게 위협하는 수준에 이르는 것을 방지할 적극적 의무가 있다고 판결하였다.
 
 **Klimaseniorinnen v. Switzerland (Application No. 53600/20, 2024년 4월 9일 대재판부 판결):** 획기적 기후 판결에서 대재판부는 스위스가 기후변화에 대응하기 위한 충분한 조치를 채택하지 못한 것이 제8조 위반이라고 판결하였다. 재판소는 제8조가 기후변화의 심각한 부정적 영향으로부터 개인의 생명, 건강, 복지, 삶의 질을 효과적으로 보호하기 위한 국가 당국의 조치를 받을 권리를 포함한다고 판결하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 인권 건물" loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권 건물.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Lorca_Colegiata_de_San_Patricio_and_panorama_of_Lorca_from_Iglesia_de_Santa_Maria_1.jpg/1280px-Lorca_Colegiata_de_San_Patricio_and_panorama_of_Lorca_from_Iglesia_de_Santa_Maria_1.jpg" alt="스페인 로르카 전경" loading="lazy" />
+<figcaption>폐기물 처리 시설의 악취와 연기로 López Ostra v. Spain(1994) 사건이 일어난 스페인 로르카.<span class="credit">Ymblanter, <a href="https://commons.wikimedia.org/wiki/File:Lorca_Colegiata_de_San_Patricio_and_panorama_of_Lorca_from_Iglesia_de_Santa_Maria_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU 환경소음지침
 

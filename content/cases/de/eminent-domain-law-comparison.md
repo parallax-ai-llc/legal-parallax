@@ -4,7 +4,8 @@ name: "Enteignung: Eine jurisdiktionsübergreifende Rechtsanalyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Sachenrecht", "Verfassungsrecht", "Verwaltungsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eminent_domain"
 lastUpdated: "2026-03-11"
@@ -117,6 +118,11 @@ Der deutsche Rahmen für den Eigentumsschutz und die Enteignung nach Artikel 14 
 
 Die wegweisende Entscheidung des Bundesverfassungsgerichts zur Nassauskiesung etablierte die grundlegende Unterscheidung zwischen Inhalts- und Schrankenbestimmungen (die nach Artikel 14(1)-(2) keine Entschädigung erfordern) und Enteignungen (die nach Artikel 14(3) eine Entschädigung erfordern). Das Gericht stellte fest, dass die Bestimmung, ob eine Maßnahme eine Enteignung darstellt, auf gesetzgeberischer Ebene und nicht von Fall zu Fall getroffen werden muss -- und lehnte den früheren Einzelfallansatz (Einzelaktstheorie) zugunsten eines kategorialen Ansatzes (Schwellentheorie) ab.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Das Bundesverfassungsgericht in Karlsruhe." loading="lazy" />
+<figcaption>Das Bundesverfassungsgericht in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Entschädigungsstandard
 
 Artikel 14(3) verlangt "angemessene Entschädigung" statt "voller Entschädigung" oder "gerechter Entschädigung". Das Bundesverfassungsgericht hat entschieden, dass eine angemessene Entschädigung eine gerechte Abwägung zwischen dem öffentlichen Interesse an der Enteignung und dem Interesse des Eigentümers am Erhalt des Eigentums widerspiegeln muss. Während die Entschädigung typischerweise auf dem Marktwert basiert, erlaubt der Grundsatz der gerechten Abwägung Abweichungen in beide Richtungen je nach den Umständen.
@@ -134,6 +140,11 @@ Das deutsche Recht verlangt, dass jedes Gesetz, das eine Enteignung erlaubt, ein
 ### Protokoll Nr. 1, Artikel 1 EMRK
 
 Artikel 1 des Protokolls Nr. 1 zur Europäischen Menschenrechtskonvention bietet den supranationalen Rahmen für den Eigentumsschutz:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte." loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 "Jede natürliche oder juristische Person hat das Recht auf Achtung ihres Eigentums. Niemandem darf sein Eigentum entzogen werden, es sei denn im öffentlichen Interesse und unter den durch Gesetz und durch die allgemeinen Grundsätze des Völkerrechts vorgesehenen Bedingungen. Die vorstehenden Bestimmungen beeinträchtigen jedoch in keiner Weise das Recht des Staates, diejenigen Gesetze anzuwenden, die er zur Regelung der Benutzung des Eigentums im Einklang mit dem allgemeinen Interesse oder zur Sicherung der Zahlung der Steuern oder sonstigen Abgaben oder von Geldstrafen für erforderlich hält."
 

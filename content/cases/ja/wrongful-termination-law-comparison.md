@@ -4,7 +4,8 @@ name: "不当解雇：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["労働法", "雇用法", "公民権"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Bundesarbeitsgericht_DSC_3338_b.jpg/1280px-Bundesarbeitsgericht_DSC_3338_b.jpg"
+imageCredit: "Alupus, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht_DSC_3338_b.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wrongful_dismissal"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の解雇保護制度は、労働基準法（근로기준법）第23条(1)に根ざしている。「使用者は、正当な理由なく労働者を解雇、休職、停職、転勤、減給その他の懲罰的措置をしてはならない。」この規定は、2007年の改正により従前の10人から引き下げられた5人以上の従業員を有するすべての事業場に適用される正当事由制度を創設している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG/1280px-Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG" alt="韓国雇用労働部の庁舎" loading="lazy" />
+<figcaption>勤労基準法を所管する韓国雇用労働部。同法第23条1項は正当な理由のない解雇を禁止している。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Employment_&_Labor_(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 正当事由の基準
 
@@ -103,6 +109,11 @@ lastUpdated: "2026-03-11"
 
 モンタナ州は、法律により随意雇用の原則を廃止した唯一の米国の州である。1987年のモンタナ州不当解雇法（Wrongful Discharge from Employment Act）は、試用期間を完了した被雇用者の解雇について使用者に「正当事由」の証明を要求している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Montana_State_Capitol_Building.jpg/1280px-Montana_State_Capitol_Building.jpg" alt="ヘレナのモンタナ州議会議事堂" loading="lazy" />
+<figcaption>モンタナ州議会議事堂。1987年の不当解雇法により、モンタナは随意雇用原則を法律で廃止した唯一の州となった。<span class="credit">Mattvw9287, <a href="https://commons.wikimedia.org/wiki/File:Montana_State_Capitol_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -160,9 +171,19 @@ KSchGの下での主たる救済手段は復職である。解雇が社会的に
 
 EU憲章第30条は以下のように規定している。「すべての労働者は、EU法ならびに国内法および慣行に従って、不当解雇に対する保護の権利を有する。」2009年のリスボン条約の発効により法的拘束力を持つこの規定は、不当解雇からの保護をEU法秩序における基本的権利として確立している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>不当解雇からの保護を定めたEU基本権憲章第30条を解釈する欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### ILO第158号条約
 
 ILO第158号条約「雇用の終了に関する条約」（1982年）は、解雇保護の国際基準を確立している。第4条は、労働者の能力もしくは行為に関連する正当な理由または事業の運営上の必要性に基づく正当な理由がない限り、労働者を解雇してはならないと規定している。同条約は36カ国が批准している。注目すべきは、米国も韓国も批准していないが、韓国の国内法は条約の基準を実質的に上回っていることである。ドイツは1985年に条約を批准した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ILO_Geneva.JPG/1280px-ILO_Geneva.JPG" alt="ジュネーヴの国際労働機関(ILO)本部" loading="lazy" />
+<figcaption>1982年に雇用終了に関する第158号条約を採択したジュネーヴの国際労働機関(ILO)。<span class="credit">BiiJii, <a href="https://commons.wikimedia.org/wiki/File:ILO_Geneva.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### EU集団的整理解雇指令98/59/EC
 
@@ -175,6 +196,11 @@ ILO第158号条約「雇用の終了に関する条約」（1982年）は、解�
 **Bărbulescu v. Romania (Application No. 61496/08, 2017年9月5日大法廷判決)：** 大法廷は、第8条（私生活）が職場の文脈にも適用されること、および使用者が提供した通信手段の個人使用を理由とする被雇用者の解雇は比例原則に照らして評価されなければならないことを判示した。国家は使用者の監視権と被雇用者のプライバシー権の間に公正な均衡を確保しなければならない。
 
 **Redfearn v. United Kingdom (Application No. 47335/06, 2012年11月6日判決)：** 裁判所は、英国法が雇用審判所に解雇が比例的であったかどうかを審査することを要求せずに、政党（BNP）への所属を理由とする被雇用者の解雇を認めたことが、第11条（結社の自由）に違反すると認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>Heinisch対ドイツ事件やBărbulescu対ルーマニア事件で解雇に関連する条約違反を認めた欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

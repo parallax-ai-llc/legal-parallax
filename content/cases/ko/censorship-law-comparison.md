@@ -4,7 +4,8 @@ name: "검열: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["헌법", "표현의 자유", "미디어 규제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Index_Librorum_Prohibitorum_1711.jpg/1280px-Index_Librorum_Prohibitorum_1711.jpg"
+imageCredit: "Drw1, <a href=\"https://commons.wikimedia.org/wiki/File:Index_Librorum_Prohibitorum_1711.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Censorship"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ lastUpdated: "2026-03-11"
 
 헌법재판소는 금지되는 검열과 허용되는 규제를 구별하는 상세한 법리를 발전시켰다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="서울의 헌법재판소 청사" loading="lazy" />
+<figcaption>헌법재판소는 2001년 영화 등급분류 결정처럼 헌법 제21조가 금지하는 사전검열과 허용되는 등급분류를 구별해 왔다.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **영화 등급 제도 (2001헌가27, 2001):** 헌법재판소는 영상물등급위원회가 운영하는 의무적 영화 등급 제도를 합헌으로 판단하였으며, 연령 등급을 요구하는 분류 체계는 영화의 상영 자체를 금지하는 것이 아니라 연령 적합성에 따라 관객을 제한하는 것에 불과하므로 검열에 해당하지 않는다고 판시하였다.
 
 **음반 사전 심의 (93헌가13, 1996):** 헌법재판소는 음반의 유통 전에 정부가 지정한 기관으로부터 사전 심의를 받도록 요구하는 규정을 위헌으로 결정하였으며, 이는 위헌적 검열에 해당한다고 판시하였다.
@@ -66,6 +72,11 @@ lastUpdated: "2026-03-11"
 ### 사전 제한 법리
 
 **Near v. Minnesota, 283 U.S. 697 (1931):** 법원은 "악의적이고, 추문적이며, 명예훼손적인" 신문의 발행을 금지할 수 있도록 허용한 미네소타 주 법률을 위헌으로 판결하여, 사전 제한이 위헌성의 "강한 추정"을 수반한다는 원칙을 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>연방대법원은 New York Times Co. v. United States(1971)에서 기밀문서인 펜타곤 페이퍼의 보도 금지 청구를 받아들이지 않았다.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **New York Times Co. v. United States, 403 U.S. 713 (1971):** 펜타곤 페이퍼즈 사건에서 법원은 기밀 문서의 출판을 금지하려는 정부의 시도를 기각하여, 사전 제한에 대한 거의 절대적인 금지를 재확인하였다.
 
@@ -115,11 +126,21 @@ lastUpdated: "2026-03-11"
 
 네트워크집행법(Netzwerkdurchsetzungsgesetz, NetzDG, 2017)은 소셜 미디어 플랫폼에 "명백히 불법인" 콘텐츠를 24시간 이내에, 기타 불법 콘텐츠를 7일 이내에 삭제하도록 요구하였다. NetzDG는 EU 디지털서비스법(DSA, Regulation 2022/2065)에 의해 부분적으로 대체되었으며, DSA는 투명성 요건, 불만 처리 메커니즘, 플랫폼 규모에 따른 단계적 의무를 포함하는 포괄적인 EU 차원의 콘텐츠 조정 의무 체계를 수립한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="연방의회가 있는 베를린 제국의회 의사당" loading="lazy" />
+<figcaption>연방의회는 2017년 명백히 위법한 콘텐츠를 24시간 내에 삭제하도록 플랫폼에 의무를 부과한 네트워크집행법(NetzDG)을 통과시켰다.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR 및 EU
 
 ### ECHR 제10조와 사전 제한
 
 유럽인권재판소는 사전 제한에 대한 강력하되 절대적이지는 않은 추정을 확립하였다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 청사" loading="lazy" />
+<figcaption>스트라스부르 재판소는 Observer and Guardian v. United Kingdom(1991)에서 책이 공개된 이후에도 Spycatcher 발췌 보도를 금지한 것은 제10조 위반이라고 판단했다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Observer and Guardian v. United Kingdom (Application No. 13585/88, 1991):** 법원은 정보가 기밀로 유지되는 동안 가디언 및 옵서버 신문이 Spycatcher 회고록의 발췌를 출판하는 것을 금지한 가처분은 제10조를 위반하지 않지만, 해당 서적이 전 세계적으로 출판된 후 가처분을 유지하는 것은 제10조를 위반한다고 판단하였다.
 
@@ -132,6 +153,11 @@ lastUpdated: "2026-03-11"
 ### EU 디지털서비스법(DSA)
 
 DSA(Regulation 2022/2065)는 2024년 2월부터 전면 적용되며, 단계적 콘텐츠 조정 의무 체계를 수립한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="유럽연합 집행위원회 본부인 브뤼셀의 베를레몽 빌딩" loading="lazy" />
+<figcaption>브뤼셀의 유럽연합 집행위원회는 디지털서비스법(DSA)에 따라 초대형 온라인 플랫폼을 직접 감독한다.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 | 유형 | 의무 |
 |------|------|

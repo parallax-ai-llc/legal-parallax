@@ -4,7 +4,8 @@ name: "合同法：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "合同法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Microcosm_of_London_Plate_022_-_Court_of_Chancery%2C_Lincoln%27s_Inn_Hall_edited.jpg"
+imageCredit: "Thomas Rowlandson and Augustus Charles Pugin, <a href=\"https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_022_-_Court_of_Chancery,_Lincoln%27s_Inn_Hall_edited.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/History_of_contract_law"
 lastUpdated: "2026-03-16"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-16"
 
 **租赁与雇佣合同：** 第42-65条（农业租赁）、第228-233条（建筑合同）和第257-274条（农业劳工、驭牛者和工匠雇佣合同）提供了详尽规制。驭牛者的年薪为八古尔谷物（第258条）；工匠日薪为五格拉白银（第274条）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Cuneiform_tablet-_loan_of_silver_MET_ME86_11_224.jpg" alt="记录白银借贷的巴比伦楔形文字泥板（大都会艺术博物馆）。" loading="lazy" />
+<figcaption>记录白银借贷的巴比伦楔形文字泥板（大都会艺术博物馆）。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_loan_of_silver_MET_ME86_11_224.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 埃及合同实践
 
 埃及的合同实践主要通过后期的世俗体纸草得到证实，采用了独特的形式。"转让文书"（sh n db3-hd）记录买卖，而"放弃文书"（sh n wy）记录卖方对权利的放弃。在托勒密时期（公元前332-30年），世俗体和希腊语合同形式并存，法尤姆地区的纸草记录了详尽的登记要求。赫尔莫波利斯西部的世俗体法律手册（公元前3世纪）提供了对埃及合同法的系统性论述。
@@ -59,6 +65,11 @@ lastUpdated: "2026-03-16"
 **实物合同（re）：** 因交付物品而产生的义务，包括消费借贷（mutuum，借款人须返还等量物品）、使用借贷（commodatum，无偿使用借贷）、寄托（depositum，保管寄存）和质押（pignus，担保质押）。其本质特征是义务不仅仅产生于协议，而是产生于实际的占有转移。
 
 **诺成合同（consensu）：** 这是革命性的类别——四种仅凭合意（solo consensu）即可执行的合同，无需形式或交付：买卖（emptio venditio）、租赁（locatio conductio）、合伙（societas）和委任（mandatum）。如盖尤斯所述（《法学阶梯》3.136）："在这些合同中，义务仅由当事人的合意形成；因此可在当事人不在场时缔结，例如通过书信或使者。"对裸体协议可以创设可执行义务的承认是罗马法对法律思想最伟大的贡献之一。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Meister_von_San_Vitale_in_Ravenna_003.jpg/1280px-Meister_von_San_Vitale_in_Ravenna_003.jpg" alt="查士丁尼一世及其朝臣，拉文纳圣维塔莱教堂马赛克（约547年）。" loading="lazy" />
+<figcaption>查士丁尼一世及其朝臣，拉文纳圣维塔莱教堂马赛克（约547年）。<span class="credit">Meister von San Vitale in Ravenna, <a href="https://commons.wikimedia.org/wiki/File:Meister_von_San_Vitale_in_Ravenna_003.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 买卖（Emptio Venditio）
 
@@ -138,6 +149,11 @@ lastUpdated: "2026-03-16"
 
 萨拉曼卡学派的西班牙经院学者，特别是弗朗西斯科·德·维多利亚（1483-1546年）、多明戈·德·索托（1494-1560年）和路易斯·德·莫利纳（1535-1600年），进一步发展了合意的内在约束力思想，直接促成了雨果·格劳秀斯和萨缪尔·普芬道夫的自然法理论——现代合同法的理论基础。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Gratian.jpg" alt="编纂古典教会法基础《教令集》（约1140年）的格拉提安，13世纪手抄本。" loading="lazy" />
+<figcaption>编纂古典教会法基础《教令集》（约1140年）的格拉提安，13世纪手抄本。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Gratian.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 商人法（Lex Mercatoria）
 
 11至13世纪国际贸易的迅速扩展需要一套超越地方习惯和国家边界的商法体系。商人法（lex mercatoria）在香槟集市、意大利城市国家和汉萨同盟中发展起来，由专门的商人法院管辖（英格兰的piepowder法院，来自"pieds poudrés"——尘脚）。
@@ -145,6 +161,11 @@ lastUpdated: "2026-03-16"
 主要特征包括：基于诚信而非形式要求承认非正式合同；商业票据（汇票、本票）的流通性；商业交易中代理和代表的概念；注重速度和商业习惯的简易程序；以及在汇编中编纂的海商法原则，如《海事法典》（Consolato del Mare，巴塞罗那，14世纪）和《奥莱龙规则》（Rolls of Oléron，12世纪）。
 
 温德姆·安斯蒂斯·比尤斯的《商人法的传奇》（1923年）和莱昂·E·特拉克曼的《商人法：商法的演进》（1983年）提供了通俗易懂的论述。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bryggen_Bergen_the_German_Wharf.JPG/1280px-Bryggen_Bergen_the_German_Wharf.JPG" alt="挪威卑尔根的汉萨商人码头布吕根。" loading="lazy" />
+<figcaption>挪威卑尔根的汉萨商人码头布吕根。<span class="credit">Svein-Magne Tunli, <a href="https://commons.wikimedia.org/wiki/File:Bryggen_Bergen_the_German_Wharf.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 普通法起源
 

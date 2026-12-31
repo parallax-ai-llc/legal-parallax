@@ -4,7 +4,8 @@ name: "Piraterie aérienne et détournement d'aéronef : analyse juridique compa
 date: "2026-03-11"
 nationality: "Comparatif"
 occupation: ["Droit pénal", "Droit aéronautique", "Sécurité internationale"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/TSA_Security_Checkpoint_at_Airport.jpg/1280px-TSA_Security_Checkpoint_at_Airport.jpg"
+imageCredit: "Tony Webster, <a href=\"https://commons.wikimedia.org/wiki/File:TSA_Security_Checkpoint_at_Airport.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aircraft_hijacking"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ La piraterie aérienne et le détournement d'aéronef -- la prise de contrôle o
 ### Cadre juridique
 
 La législation sud-coréenne sur la sécurité aérienne reflète l'expérience directe du pays avec les détournements d'aéronefs et les attentats à la bombe, en particulier ceux perpétrés par des agents nord-coréens pendant la guerre froide.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Korean_Airlines_YS-11A_Cargo_type_%E5%A4%A7%E9%9F%93%E8%88%AA%E7%A9%BA.jpg/1280px-Korean_Airlines_YS-11A_Cargo_type_%E5%A4%A7%E9%9F%93%E8%88%AA%E7%A9%BA.jpg" alt="Un NAMC YS-11 de Korean Air Lines photographié en 1971 ; en décembre 1969, un YS-11 fut détourné vers la Corée du Nord." loading="lazy" />
+<figcaption>Un NAMC YS-11 de Korean Air Lines photographié en 1971 ; en décembre 1969, un YS-11 fut détourné vers la Corée du Nord.<span class="credit">Japangyro, <a href="https://commons.wikimedia.org/wiki/File:Korean_Airlines_YS-11A_Cargo_type_%E5%A4%A7%E9%9F%93%E8%88%AA%E7%A9%BA.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Loi sur la sécurité aérienne (항공보안법) :** Cette loi établit le cadre principal de la sécurité aérienne, incriminant le détournement et les infractions connexes.
 
@@ -98,6 +104,11 @@ L'Aviation and Transportation Security Act (ATSA) du 19 novembre 2001 a créé l
 
 L'Allemagne traite le détournement d'aéronef à travers l'article 316c du Strafgesetzbuch (Angriffe auf den Luft- und Seeverkehr), qui couvre les attaques contre le transport aérien et maritime.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Bibliothèque et salle d’audience de la Cour constitutionnelle fédérale allemande à Karlsruhe." loading="lazy" />
+<figcaption>Bibliothèque et salle d’audience de la Cour constitutionnelle fédérale allemande à Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Article 316c(1) StGB :** Quiconque, par la force, la menace de force ou d'un autre préjudice grave, ou par ruse, s'empare d'un aéronef civil ou d'un véhicule de navigation civile ou en exerce le contrôle est puni d'une peine d'emprisonnement d'au moins cinq ans.
 
 ### Structure des peines
@@ -130,6 +141,11 @@ La Luftsicherheitsgesetz de 2005 comportait une disposition controversée (artic
 Le cadre juridique international de lutte contre le détournement d'aéronef repose sur une série de conventions adoptées sous les auspices de l'Organisation de l'aviation civile internationale (OACI) :
 
 **Convention de Tokyo (1963) :** La Convention relative aux infractions et à certains autres actes survenant à bord des aéronefs établit la compétence de l'État d'immatriculation sur les infractions commises à bord et autorise le commandant de bord à prendre des mesures raisonnables pour maîtriser les personnes mettant en danger la sécurité de l'aéronef.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="La salle d’audience de la Cour européenne des droits de l’homme à Strasbourg." loading="lazy" />
+<figcaption>La salle d’audience de la Cour européenne des droits de l’homme à Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Convention de La Haye (1970) :** La Convention pour la répression de la capture illicite d'aéronefs (Convention anti-détournement) exige des États parties qu'ils rendent le détournement passible de peines sévères et établit l'obligation aut dedere aut judicare : les États doivent soit extrader l'auteur présumé, soit soumettre l'affaire aux autorités de poursuite.
 

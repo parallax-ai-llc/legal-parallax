@@ -4,7 +4,8 @@ name: "里親制度と家庭外措置：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "家族法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Jugendamt_Dortmund.jpg/1280px-Jugendamt_Dortmund.jpg"
+imageCredit: "Lucas Kaufmann, <a href=\"https://commons.wikimedia.org/wiki/File:Jugendamt_Dortmund.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foster_care"
 lastUpdated: "2026-03-16"
@@ -77,6 +78,11 @@ lastUpdated: "2026-03-16"
 - **DeShaney v. Winnebago County, 489 U.S. 189 (1989)：** 最高裁判所は、州が危険を認識している場合であっても、デュープロセス条項は州に対し児童を私的暴力から保護することを要求しないと判示した。同判決は、親の監護下にある児童を州が保護しなかったことは憲法上の権利を侵害しないとする一方、州の不法行為責任を排除するものではないことを確立した。
 - **Santosky v. Kramer, 455 U.S. 745 (1982)：** 最高裁判所は、デュープロセス条項が親権終了について「明白かつ説得力のある証拠」を要求し、より低い「証拠の優越」の基準では足りないと判示した。この加重された基準は、子どもの養育と監護に対する親の基本的自由利益を反映している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>ワシントンD.C.の合衆国最高裁判所庁舎<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -106,6 +112,11 @@ lastUpdated: "2026-03-16"
 - **連邦憲法裁判所、1 BvR 1178/14（2019年）：** 裁判所は、里親養護から生物学的親への児童の復帰には、児童の愛着関係および確立された絆の断絶による害のリスクを含む、児童の最善の利益の包括的評価が必要であると判示した。裁判所は、個別化された評価を行うことなく生物学的親の優先的権利（Elternrecht）を機械的に適用することを批判した。
 - **連邦通常裁判所、XII ZB 407/20（2021年）：** 連邦通常裁判所は、里親が児童の福祉に関する家庭裁判所の決定に対して上訴する適格を有することを明確にし、監護手続における里親家庭の手続上の地位を強化した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="カールスルーエのドイツ連邦憲法裁判所" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU枠組み
 
 ### 条約条文
@@ -124,6 +135,11 @@ lastUpdated: "2026-03-16"
 - **Johansen v. Norway（欧州人権裁判所、1996年、App. No. 17383/90）：** ノルウェーが養子縁組を見据えて母親の面会権および親権を剥奪したことについて第8条違反を認定した。裁判所は、そのような措置は「例外的な状況」においてのみ適用されるべきであり、「児童の最善の利益に関する最優先の要請」によってのみ正当化されうると述べた。
 - **Y.C. v. United Kingdom（欧州人権裁判所、2012年、App. No. 4547/10）：** 裁判所は、第8条が養護命令を検討する意思決定者に対し、再統合を主たる目標として重視する公正なバランス評価を行うことを要求することを確認しつつ、児童の最善の利益が親の家庭生活に対する権利に優越しうることを認めた。
 - **Abdi Ibrahim v. Norway（欧州人権裁判所大法廷、2021年、App. No. 15379/16）：** ソマリ系ムスリムの児童が母親の宗教的・文化的アイデンティティを十分に考慮することなくキリスト教徒の里親家庭に措置されその後養子縁組されたことについて第8条違反を認定した。裁判所は、措置決定において文化的・宗教的背景が考慮されなければならないことを強調した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所(人権宮)" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所(人権宮)<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 国連子どもの権利条約
 

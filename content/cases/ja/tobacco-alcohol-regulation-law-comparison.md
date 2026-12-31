@@ -4,7 +4,8 @@ name: "タバコおよびアルコール規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["消費者保護", "公衆衛生法", "租税法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Cigarettes_plain_packaging_in_Australia,_2024_mi.jpg/1280px-Cigarettes_plain_packaging_in_Australia,_2024_mi.jpg"
+imageCredit: "Chris Olszewski, <a href=\"https://commons.wikimedia.org/wiki/File:Cigarettes_plain_packaging_in_Australia,_2024_mi.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tobacco_control"
 lastUpdated: "2026-03-11"
@@ -113,6 +114,11 @@ lastUpdated: "2026-03-11"
 
 **修正第21条（1933年）：** 禁酒法を廃止し、各州にアルコール規制の主要な権限を付与した。この憲法上の委任により、4つの法域の中で最も分権化されたアルコール規制制度が生み出されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/New_York_City_Deputy_Police_Commissioner_John_A._Leach,_right,_watching_agents_pour_liquor_into_sewer_following_a_raid_during_the_height_of_prohibition_LCCN99405169.jpg/1280px-New_York_City_Deputy_Police_Commissioner_John_A._Leach,_right,_watching_agents_pour_liquor_into_sewer_following_a_raid_during_the_height_of_prohibition_LCCN99405169.jpg" alt="下水に酒を流す禁酒法取締官" loading="lazy" />
+<figcaption>1933年の修正第21条で廃止された禁酒法時代の酒類廃棄。<span class="credit">Miscellaneous Items in High Demand, PPOC, Library of Congress, <a href="https://commons.wikimedia.org/wiki/File:New_York_City_Deputy_Police_Commissioner_John_A._Leach,_right,_watching_agents_pour_liquor_into_sewer_following_a_raid_during_the_height_of_prohibition_LCCN99405169.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **National Minimum Drinking Age Act（1984年）：** 連邦高速道路資金を各州が最低購入年齢21歳を維持することに条件付けた。すべての州がこれに従い、21歳が事実上の全国飲酒年齢となっている——4つの法域の中で最も高い。
 
 **三層制度：** ほとんどの州が製造者、卸売/流通業者、小売業者を分離する三層流通制度を義務付けている。この禁酒法後の枠組みは垂直統合を防止し市場支配力の集中を抑制することを意図しているが、競争を低下させ消費者価格を上昇させると批判されている。
@@ -148,6 +154,11 @@ lastUpdated: "2026-03-11"
 - 親の同伴がある場合：14〜15歳の子どもはビールおよびワインを消費可能
 
 **ドイツビール純粋令（Reinheitsgebot）：** 主として1516年に遡る製品品質基準であるが、Reinheitsgebot（暫定ドイツビール法に法典化）はドイツのビールとの深い文化的関係を反映しており、アクセス制限よりも製品品質の規制に傾く規制アプローチに影響を与えている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Reinheitsgebot_M%C3%BCnchen_Viktualienmarkt_wiki.JPG/1280px-Reinheitsgebot_M%C3%BCnchen_Viktualienmarkt_wiki.JPG" alt="ミュンヘンのヴィクトアーリエンマルクトにあるビール純粋令の記念板" loading="lazy" />
+<figcaption>1516年のバイエルン・ビール純粋令の先駆けとなったアルブレヒト4世公の純粋令を記念するミュンヘン・ヴィクトアーリエンマルクトの記念板。<span class="credit">Evergreen68, <a href="https://commons.wikimedia.org/wiki/File:Reinheitsgebot_M%C3%BCnchen_Viktualienmarkt_wiki.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **アルコール広告：** ドイツのアルコール広告に対する法定規制は最小限である。不正競争防止法（UWG）および青少年保護法（JuSchG）は未成年者へのアルコール広告を禁止しているが、成人に対する一般広告はほぼ無制限である。ドイツ広告審議会（Deutscher Werberat）がアルコール広告に関する自主規制コードを運営している。
 
@@ -193,6 +204,11 @@ TPDはすべてのEU加盟国にわたるタバコおよび関連製品に関す
 | 第11条 | 包装および表示（主要表示面の50%以上を占める警告） |
 | 第13条 | タバコの広告、販売促進、およびスポンサーシップの包括的禁止 |
 | 第14条 | 禁煙プログラムによる需要抑制 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/World_Health_Organisation_headquarters,_Geneva,_north_and_west_sides_2007.jpg/1280px-World_Health_Organisation_headquarters,_Geneva,_north_and_west_sides_2007.jpg" alt="ジュネーヴの世界保健機関本部" loading="lazy" />
+<figcaption>ジュネーヴのWHO本部。たばこ規制枠組条約はWHOの下で交渉された初の条約である。<span class="credit">Yann Forget, <a href="https://commons.wikimedia.org/wiki/File:World_Health_Organisation_headquarters,_Geneva,_north_and_west_sides_2007.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### EUアルコール政策
 

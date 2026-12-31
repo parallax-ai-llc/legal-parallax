@@ -4,7 +4,8 @@ name: "仓单：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "商法和大宗商品法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Hamburg%2C_Speicherstadt%2C_Wasserschloss_--_2016_--_2971.jpg/1280px-Hamburg%2C_Speicherstadt%2C_Wasserschloss_--_2016_--_2971.jpg"
+imageCredit: "Dietmar Rabich, <a href=\"https://commons.wikimedia.org/wiki/File:Hamburg,_Speicherstadt,_Wasserschloss_--_2016_--_2971.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Warehouse_receipt"
 lastUpdated: "2026-03-16"
@@ -62,6 +63,11 @@ lastUpdated: "2026-03-16"
 | 进口融资 | 进口货物存储在保税仓库；银行在清关前接受仓单作为担保 |
 | 抵押品管理 | 补充基于仓单融资的第三方抵押品管理协议 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Hankkija_grain_storage_1960_%28JOKAMT2Pe98-2%29.tif/lossy-page1-1280px-Hankkija_grain_storage_1960_%28JOKAMT2Pe98-2%29.tif.jpg" alt="粮食仓储设施" loading="lazy" />
+<figcaption>粮食仓储设施。以粮食等存储商品签发的仓单，使存货人无需移动货物即可以其为担保融资。<span class="credit">Erkki Voutilainen, <a href="https://commons.wikimedia.org/wiki/File:Hankkija_grain_storage_1960_(JOKAMT2Pe98-2).tif">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 主要韩国判例法
 
 - **最高法院裁决98Da26475 (2000)：** 裁定未交回可流通仓单即交付货物的仓储经营者对合法仓单持有人的货物价值承担责任。
@@ -112,6 +118,11 @@ UCC第7篇2003年修订专门旨在适应电子仓单：
 仓单以重要方式与UCC第9篇（担保交易）互动。由可流通仓单代表的货物担保权益可以通过完善对仓单本身的担保权益来完善（§ 9-312(c)）。如果担保方占有或控制可流通仓单，则不需要提交融资声明。这使得银行能够在保持占有或控制的情况下接受仓单作为抵押品，而无需提交。
 
 ## 德国
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Hamburg%2C_Speicherstadt%2C_Block_P_--_2016_--_3330-6.jpg/1280px-Hamburg%2C_Speicherstadt%2C_Block_P_--_2016_--_3330-6.jpg" alt="汉堡仓库城的仓库楼" loading="lazy" />
+<figcaption>汉堡历史港口仓库区仓库城的P楼，其货物仓储适用《德国商法典》(HGB)第467—475h条的仓储营业规则。<span class="credit">Dietmar Rabich, <a href="https://commons.wikimedia.org/wiki/File:Hamburg,_Speicherstadt,_Block_P_--_2016_--_3330-6.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 法律框架
 

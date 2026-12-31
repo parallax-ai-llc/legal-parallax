@@ -4,7 +4,8 @@ name: "社会福祉制度：グローバルサウス法的比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "社会福祉法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/MGNREGA_Labour_at_work.jpg/1280px-MGNREGA_Labour_at_work.jpg"
+imageCredit: "Mulkh Singh, <a href=\"https://commons.wikimedia.org/wiki/File:MGNREGA_Labour_at_work.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Social_protection"
 lastUpdated: "2026-03-17"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-17"
 ### MGNREGA：就労の権利
 
 マハトマ・ガンジー全国農村雇用保障法（MGNREGA）は2005年8月25日に制定され（当初はNREGA、2009年に改称）、世界の社会保護における立法上の画期的成果である。同法はすべての農村世帯に対し、会計年度ごとに法定最低賃金率での非熟練肉体労働を少なくとも100日間保障する法的に強制力のある雇用の権利を確立している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/MGNREGA_workers_removing_mud_from_a_dry_pond.jpg/1280px-MGNREGA_workers_removing_mud_from_a_dry_pond.jpg" alt="マハトマ・ガンディー全国農村雇用保証法(MGNREGA)に基づき池の浚渫作業を行う労働者。" loading="lazy" />
+<figcaption>マハトマ・ガンディー全国農村雇用保証法(MGNREGA)に基づき池の浚渫作業を行う労働者。<span class="credit">Mulkh Singh, <a href="https://commons.wikimedia.org/wiki/File:MGNREGA_workers_removing_mud_from_a_dry_pond.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 主要な法的規定は以下の通り：
 
@@ -149,6 +155,11 @@ NFSA（2013年）は既存の公的配給制度（PDS）を行政的福祉施策
 ### フィリピン：Pantawid Pamilyang Pilipino Program（4Ps）
 
 4Psプログラムは2008年にパイロット事業として開始され、Republic Act No. 11310（Pantawid Pamilyang Pilipino Program Act、2019年4月17日署名）を通じて法制化された、フィリピンの主要社会保護施策である。同法はListahanan（貧困削減のための全国世帯対象設定システム）を通じて特定された貧困世帯に対する条件付き現金給付の法的枠組みを提供している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/cc/Dialogue_with_Pantawid_Pamilyang_Pilipino_Program_%284Ps%29_Beneficiaries.jpg" alt="フィリピンの条件付き現金給付プログラム(4Ps)受給者との対話集会。" loading="lazy" />
+<figcaption>フィリピンの条件付き現金給付プログラム(4Ps)受給者との対話集会。<span class="credit">Office of the Vice President of the Philippines, <a href="https://commons.wikimedia.org/wiki/File:Dialogue_with_Pantawid_Pamilyang_Pilipino_Program_(4Ps)_Beneficiaries.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 RA 11310の主要規定は以下の通り：
 

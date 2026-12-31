@@ -4,7 +4,8 @@ name: "Sentencing Guidelines: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Procedure", "Judicial Administration", "Penology"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Thurgood_Marshall_Federal_Judiciary_Building_photo_Don_Ramey_Logan.jpg/1280px-Thurgood_Marshall_Federal_Judiciary_Building_photo_Don_Ramey_Logan.jpg"
+imageCredit: "Don Ramey Logan, <a href=\"https://commons.wikimedia.org/wiki/File:Thurgood_Marshall_Federal_Judiciary_Building_photo_Don_Ramey_Logan.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sentencing_guidelines"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ Sentencing guidelines -- structured frameworks that direct judicial discretion i
 ### Legal Framework
 
 South Korea's sentencing guidelines system was established through amendments to the Court Organization Act (법원조직법) in 2007, creating the Sentencing Commission (양형위원회) as an advisory body under the Supreme Court of Korea. The Commission issued its first guidelines in 2009, initially covering murder (살인), bribery (뇌물), and sexual offenses (성범죄). The system has been progressively expanded to cover over forty offense categories, including fraud (사기), embezzlement (횡령), drug offenses (마약), domestic violence (가정폭력), and traffic offenses resulting in death or injury (교통사고).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho, Seoul. The Sentencing Commission, established under the Supreme Court in 2007, issues Korea's sentencing guidelines." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho, Seoul. The Sentencing Commission, established under the Supreme Court in 2007, issues Korea's sentencing guidelines.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Structure of the Guidelines
 
@@ -76,6 +82,11 @@ In response to public concern over lenient sentences for repeat offenders, parti
 
 The federal sentencing guidelines system was established by the Sentencing Reform Act of 1984 (28 U.S.C. Sections 991-998), which created the United States Sentencing Commission as an independent agency within the judicial branch. The Commission promulgated the Federal Sentencing Guidelines Manual (USSG), which took effect on November 1, 1987.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="The U.S. Supreme Court building in Washington, D.C. United States v. Booker (2005) made the federal Sentencing Guidelines advisory." loading="lazy" />
+<figcaption>The U.S. Supreme Court building in Washington, D.C. United States v. Booker (2005) made the federal Sentencing Guidelines advisory.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Pre-Booker Mandatory System (1987-2005):** The guidelines were mandatory, requiring judges to sentence within the calculated range unless specific grounds for departure existed under USSG Section 5K. Departures required written justification and were subject to appellate review.
 
 **Post-Booker Advisory System (2005-present):** The Supreme Court's decision in United States v. Booker, 543 U.S. 220 (2005), held that the mandatory application of the guidelines violated the Sixth Amendment right to jury trial because judges were required to find facts that increased sentences beyond the maximum supported by jury findings alone. The remedial opinion severed the mandatory provisions, rendering the guidelines advisory. Judges must still calculate the guidelines range and consider it along with the factors set forth in 18 U.S.C. Section 3553(a).
@@ -117,6 +128,11 @@ The First Step Act (Pub. L. 115-391) represented the most significant federal se
 
 Germany does not employ a commission-based sentencing guidelines system. Instead, sentencing operates through a principle-based framework established in the Strafgesetzbuch (StGB), particularly Sections 46 through 50, with significant judicial discretion guided by appellate precedent from the Federal Court of Justice (Bundesgerichtshof, BGH).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe. German sentencing rests on judicial discretion under § 46 StGB, reviewed by this court." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe. German sentencing rests on judicial discretion under § 46 StGB, reviewed by this court.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Section 46 StGB -- Principles of Sentencing (Grundsätze der Strafzumessung):**
 
 Section 46(1) establishes that "the guilt of the offender is the basis for sentencing" (Die Schuld des Täters ist Grundlage für die Zumessung der Strafe). The sentence must also consider the effects that the sentence can be expected to have on the offender's future life in society (positive special prevention).
@@ -152,6 +168,11 @@ For offenses punishable by fines, Germany employs the Tagessatzsystem (day-fine 
 ### Article 7 ECHR -- No Punishment Without Law
 
 Article 7(1) provides: "No one shall be held guilty of any criminal offence on account of any act or omission which did not constitute a criminal offence under national or international law at the time when it was committed. Nor shall a heavier penalty be imposed than the one that was applicable at the time the criminal offence was committed."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights. Vinter v. UK (2013) required a prospect of review for whole-life sentences." loading="lazy" />
+<figcaption>Courtroom of the European Court of Human Rights. Vinter v. UK (2013) required a prospect of review for whole-life sentences.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 The ECHR has interpreted Article 7 as requiring sufficient foreseeability of criminal penalties. In Kafkaris v. Cyprus (2008), the Grand Chamber held that the imposition of a life sentence following a change in remission policy did not violate Article 7, but emphasized that the law governing sentencing must be sufficiently clear and foreseeable.
 

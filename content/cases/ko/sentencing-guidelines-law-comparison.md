@@ -4,7 +4,8 @@ name: "양형기준: 국가 간 법적 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사절차", "사법행정", "형벌학"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Thurgood_Marshall_Federal_Judiciary_Building_photo_Don_Ramey_Logan.jpg/1280px-Thurgood_Marshall_Federal_Judiciary_Building_photo_Don_Ramey_Logan.jpg"
+imageCredit: "Don Ramey Logan, <a href=\"https://commons.wikimedia.org/wiki/File:Thurgood_Marshall_Federal_Judiciary_Building_photo_Don_Ramey_Logan.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sentencing_guidelines"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 양형기준 체계는 2007년 법원조직법 개정을 통해 대법원 산하 자문기구로서 양형위원회를 설립하면서 확립되었다. 위원회는 2009년 살인, 뇌물, 성범죄를 처음 대상으로 양형기준을 발표하였다. 이 체계는 사기, 횡령, 마약 범죄, 가정폭력, 교통사고로 인한 사망 또는 상해를 포함하여 40개 이상의 범죄 유형으로 점진적으로 확대되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원. 2007년 대법원 산하에 설치된 양형위원회가 양형기준을 정한다." loading="lazy" />
+<figcaption>서울 서초동의 대법원. 2007년 대법원 산하에 설치된 양형위원회가 양형기준을 정한다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 양형기준의 구조
 
@@ -76,6 +82,11 @@ lastUpdated: "2026-03-11"
 
 연방 양형기준 체계는 1984년 양형개혁법(28 U.S.C. Sections 991-998)에 의해 확립되었으며, 사법부 내 독립기관으로서 미국 양형위원회를 설립하였다. 위원회는 1987년 11월 1일 발효된 연방양형기준매뉴얼(USSG)을 공포하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사. United States v. Booker(2005)는 연방 양형기준을 권고적인 것으로 만들었다." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사. United States v. Booker(2005)는 연방 양형기준을 권고적인 것으로 만들었다.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Booker 이전 의무적 체계 (1987-2005):** 양형기준은 의무적이었으며, USSG 제5K장에 따른 특정 이탈 사유가 존재하지 않는 한 판사는 산출된 범위 내에서 양형하여야 했다. 이탈에는 서면 정당화가 필요하였고 항소 심사 대상이었다.
 
 **Booker 이후 권고적 체계 (2005-현재):** 대법원의 United States v. Booker, 543 U.S. 220 (2005) 결정은 양형기준의 의무적 적용이 배심원의 인정만으로 뒷받침되는 최대형을 초과하는 형량을 높이는 사실을 판사가 인정하도록 요구하였기 때문에 수정헌법 제6조의 배심재판 권리를 침해한다고 판시하였다. 구제적 의견은 의무적 규정을 분리하여 양형기준을 권고적으로 전환하였다. 판사는 여전히 양형기준 범위를 산출하고 18 U.S.C. Section 3553(a)에 규정된 요소와 함께 이를 고려하여야 한다.
@@ -117,6 +128,11 @@ lastUpdated: "2026-03-11"
 
 독일은 위원회 기반 양형기준 체계를 적용하지 않는다. 대신 양형은 형법(StGB), 특히 제46조부터 제50조에 확립된 원칙 기반 체계를 통해 운영되며, 연방대법원(Bundesgerichtshof, BGH)의 항소 판례에 의해 안내되는 상당한 사법적 재량이 부여된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(BGH). 독일의 양형은 형법 제46조에 따른 법관의 재량에 기초하며 이 법원이 심사한다." loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH). 독일의 양형은 형법 제46조에 따른 법관의 재량에 기초하며 이 법원이 심사한다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **StGB 제46조 -- 양형 원칙 (Grundsätze der Strafzumessung):**
 
 제46조 제1항은 "범죄자의 책임이 양형의 기초가 된다"(Die Schuld des Täters ist Grundlage für die Zumessung der Strafe)고 규정한다. 형은 또한 범죄자의 미래 사회생활에 대해 형이 미칠 것으로 예상되는 영향도 고려하여야 한다(적극적 특별예방).
@@ -152,6 +168,11 @@ BGH는 지배적 양형 방법론으로서 양형범위론(Spielraumtheorie)을 
 ### ECHR 제7조 -- 법률 없이 형벌 없음
 
 제7조 제1항은 규정한다: "누구도 행위 시 국내법 또는 국제법상 범죄를 구성하지 아니한 작위 또는 부작위를 이유로 유죄로 판결받지 아니한다. 또한 범죄가 행해진 당시 적용 가능하였던 형벌보다 중한 형벌이 부과되지 아니한다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="유럽인권재판소 법정. Vinter v. UK(2013)는 종신형에도 재심사 가능성이 있어야 한다고 판시했다." loading="lazy" />
+<figcaption>유럽인권재판소 법정. Vinter v. UK(2013)는 종신형에도 재심사 가능성이 있어야 한다고 판시했다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ECHR는 제7조를 형사 처벌의 충분한 예견 가능성을 요구하는 것으로 해석하였다. Kafkaris v. Cyprus (2008)에서 대재판부는 가석방 정책 변경 후 종신형 부과가 제7조를 위반하지 않는다고 판시하였으나, 양형을 규율하는 법률이 충분히 명확하고 예견 가능하여야 한다고 강조하였다.
 

@@ -4,7 +4,8 @@ name: "特许经营法：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["合同法", "商法", "商业监管"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/7-Eleven_store_Ahyeon_shop_20180915_134614.jpg/1280px-7-Eleven_store_Ahyeon_shop_20180915_134614.jpg"
+imageCredit: "LERK, <a href=\"https://commons.wikimedia.org/wiki/File:7-Eleven_store_Ahyeon_shop_20180915_134614.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Franchising"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ KFTC对特许经营法规进行了积极执法。重要行动包括：对主要�
 ### 法律框架
 
 美国对特许经营法采用联邦与州双层监管路径。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="位于华盛顿特区的美国联邦贸易委员会大楼" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦贸易委员会大楼<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **FTC《特许经营规则》（16 CFR Part 436）：** 联邦贸易委员会的《特许经营规则》最初于1978年颁布，于2007年7月1日全面修订生效，要求特许人在潜在加盟商签署具有约束力的协议或支付任何对价前至少14个日历日向其提供包含23个指定项目信息的《特许经营披露文件》（FDD）。23个项目包括特许人的商业背景、诉讼历史、破产历史、初始和持续费用、加盟商义务、领地、财务业绩陈述和经审计的财务报表。
 
@@ -111,6 +117,11 @@ FDD第19项允许但不强制特许人进行财务业绩陈述（收入声明）
 ### 欧盟竞争法框架
 
 欧盟对特许经营法的主要影响来自其规制纵向协议的竞争规则。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="位于卢森堡的欧盟法院" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **《纵向集团豁免条例》(EU) 2022/720：** 该条例取代了(EU) 330/2010号条例，于2022年6月1日生效，为纵向协议——包括特许经营协议——在特许人和加盟商的市场份额均不超过30%的情况下提供安全港。该条例允许特许经营体系运营所必需的某些领地和客户限制，包括加盟商不向特定类别客户销售或不在指定领地外销售的义务，以及仅为特许经营目的使用特许人知识产权的义务。
 

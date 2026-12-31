@@ -4,7 +4,8 @@ name: "GMO Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Agricultural Law", "Environmental Law", "Food Safety"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Corn_field.jpg/1280px-Corn_field.jpg"
+imageCredit: "Hyena, <a href=\"https://commons.wikimedia.org/wiki/File:Corn_field.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Regulation_of_genetically_modified_organisms"
 lastUpdated: "2026-03-11"
@@ -78,6 +79,11 @@ South Korea has been developing its regulatory approach to new breeding techniqu
 
 The United States has the world's highest GM crop adoption rates:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Multicolor_soybeans_in_Hale_Township.jpg/1280px-Multicolor_soybeans_in_Hale_Township.jpg" alt="Soybeans in an American field; most U.S. soybean acreage is planted with genetically engineered varieties." loading="lazy" />
+<figcaption>Soybeans in an American field; most U.S. soybean acreage is planted with genetically engineered varieties.<span class="credit">Nyttend, <a href="https://commons.wikimedia.org/wiki/File:Multicolor_soybeans_in_Hale_Township.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 | Crop | GM Adoption Rate (2024) |
 |------|------------------------|
 | Soybeans | 95% |
@@ -115,6 +121,11 @@ Germany applies one of the world's strictest GMO regulatory regimes, combining E
 
 The CJEU's judgment in Confédération paysanne et al. (C-528/16, July 25, 2018) held that organisms obtained by directed mutagenesis techniques (including CRISPR-Cas9 gene editing) constitute "genetically modified organisms" within the meaning of Directive 2001/18/EC and are therefore subject to the full GMO authorization, labeling, and traceability requirements. The ruling rejected arguments that gene editing should be treated as conventional mutagenesis (which is exempt from the Directive). The decision has had profound implications for European agricultural biotechnology, effectively subjecting gene-edited crops to the same lengthy and costly authorization process as transgenic GMOs.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="The Court of Justice of the European Union, whose 2018 Confédération paysanne ruling placed gene-edited crops under GMO rules." loading="lazy" />
+<figcaption>The Court of Justice of the European Union, whose 2018 Confédération paysanne ruling placed gene-edited crops under GMO rules.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Public Opinion
 
 German public opposition to GMOs is among the strongest in Europe. Eurobarometer surveys consistently show that over 70% of German consumers are concerned about GM food. The anti-GMO movement in Germany draws on broader environmental consciousness, the organic farming tradition, and distrust of agribusiness corporations.
@@ -130,6 +141,11 @@ The EU GMO authorization process under Regulation (EC) No 1829/2003 involves:
 4. Vote by the Standing Committee on Plants, Animals, Food and Feed (qualified majority)
 5. If no qualified majority: referral to the Appeal Committee
 6. If still no qualified majority: the Commission may adopt the authorization
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission, which grants GMO authorizations after EFSA review." loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission, which grants GMO authorizations after EFSA review.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 In practice, member states have been unable to form qualified majorities either for or against most GMO authorizations, with the Commission ultimately granting authorization based on positive EFSA scientific opinions despite political deadlock. This procedural dynamic has generated persistent criticism from both pro- and anti-GMO camps.
 

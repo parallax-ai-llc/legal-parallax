@@ -4,7 +4,8 @@ name: "医療詐欺：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "医療法", "金融犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg"
+imageCredit: "APK, <a href=\"https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Health_care_fraud"
 lastUpdated: "2026-03-11"
@@ -72,6 +73,11 @@ lastUpdated: "2026-03-11"
 - **反キックバック法（AKS、42 U.S.C. section 1320a-7b(b)）：** 連邦医療プログラムにより支払われるサービスの患者紹介又は業務創出を誘因し又は報酬するための報酬の故意の支払い又は受領を禁止している。違反はフェロニーであり、10年以下の懲役及び違反1件あたり10万ドル以下の罰金に処されるほか、違反1件あたり最大5万ドルの民事罰金及び関与した報酬の3倍の賠償が課される。
 - **スターク法（医師自己紹介法、42 U.S.C. section 1395nn）：** 医師が、当該医師又はその近親者が財務上の関係を有する事業体に対してメディケア又はメディケイド患者を指定医療サービスのために紹介することを禁止している（特定の例外が適用される場合を除く）。違反した場合、不適切なサービス1件あたり最大15,000ドル、回避スキーム1件あたり最大10万ドルの民事罰金、三倍損害賠償及びメディケアからの排除が課される。
 - **民事罰金法（CMPL、42 U.S.C. section 1320a-7a）：** HHSに対し、虚偽請求及びキックバック違反を含む各種医療詐欺に対する行政罰金の賦課を認容している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Hubert_H._Humphrey_Building.jpg/1280px-Hubert_H._Humphrey_Building.jpg" alt="メディケア・メディケイド詐欺を監督する監察総監室を擁する保健福祉省本部、ワシントンD.C.のヒューバート・H・ハンフリー・ビル。" loading="lazy" />
+<figcaption>メディケア・メディケイド詐欺を監督する監察総監室を擁する保健福祉省本部、ワシントンD.C.のヒューバート・H・ハンフリー・ビル。<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Hubert_H._Humphrey_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 犯罪構成要件（18 U.S.C. section 1347）
 
@@ -183,6 +189,11 @@ ECHRは医療詐欺に対処する特定の規定を含んでいない。しか�
 - **欧州検察庁（EPPO）：** PIF指令に基づき設立され、EU資金で賄われるプログラムに関する医療詐欺を含むEUの財政的利益に影響する犯罪の捜査及び訴追を行う。加盟国によるPIF指令の適切な国内法化が効果的なEPPOの運営に不可欠である。
 - **欧州医療詐欺・汚職ネットワーク（EHFCN）：** 医療及び不正対策に携わる欧州の組織のネットワークであり、医療詐欺の防止、検知、捜査及び訴追において加盟組織を支援する。EHFCNは2025年11月にマドリードで第16回国際会議を開催し、16か国45組織から115名以上が参加した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Berlaymont.jpg" alt="欧州不正対策局（OLAF）が属する欧州委員会の本部、ブリュッセルのベルレモン・ビル。" loading="lazy" />
+<figcaption>欧州不正対策局（OLAF）が属する欧州委員会の本部、ブリュッセルのベルレモン・ビル。<span class="credit">Stern, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 欧州における医療詐欺の規模
 
 EHFCN及び関連研究は、欧州全体で年間約560億ユーロが医療詐欺により失われていると推定している――1日あたり約8,000万ユーロであり、EUの全国民健康予算の合計の5%超に相当する。この数字は課題の規模と協調的な執行努力の推進力を示している。
@@ -192,6 +203,11 @@ EHFCN及び関連研究は、欧州全体で年間約560億ユーロが医療詐
 **Lopes de Sousa Fernandes v. Portugal（2017年、大法廷）：** 裁判所は、(a)規制枠組みが患者の生命を保護しない場合、又は(b)当局が病院サービスの機能不全から患者へのシステム的リスクを知っていた若しくは知るべきであった場合に、医療の文脈で第2条が関与しうることを確立した。主として医療過誤の事件であるが、医療詐欺がシステム的な資源の欠乏を引き起こす状況にもその原則が適用される。
 
 **Paposhvili v. Belgium（2016年、大法廷）：** 裁判所は医療事件における第3条の閾値を精緻化し、重病者の退去強制が、健康の深刻で急速かつ不可逆的な悪化又は余命の大幅な短縮をもたらす実質的なリスクがあると信じるに足る相当な根拠がある場合に第3条が関与しうると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の大法廷。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の大法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

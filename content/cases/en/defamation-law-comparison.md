@@ -4,7 +4,8 @@ name: "Defamation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Civil Law", "Freedom of Speech"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Heed_Their_Rising_Voices.jpg"
+imageCredit: "Committee to Defend Martin Luther King and the Struggle for Freedom in the South, <a href=\"https://commons.wikimedia.org/wiki/File:Heed_Their_Rising_Voices.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Defamation"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ Unlike most democracies, South Korea does not treat truth as an absolute defense
 
 **K-Pop Industry Defamation Cases:** South Korea's entertainment industry has become a significant driver of criminal defamation complaints. Celebrities and entertainment companies routinely file criminal defamation charges against online commenters, leveraging the low threshold for prosecution. Between 2017 and 2023, thousands of criminal defamation cases were filed in connection with online commentary about K-pop stars, raising concerns about the chilling effect on public discourse.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="The Constitutional Court of Korea, which upheld criminal defamation for true statements in 2021" loading="lazy" />
+<figcaption>The Constitutional Court of Korea, which upheld criminal defamation for true statements in 2021<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Penalties Summary
 
 | Provision | True Facts | False Facts |
@@ -113,6 +119,11 @@ The First Amendment provides the most robust speech protections in the world aga
 
 **Snyder v. Phelps, 562 U.S. 443 (2011):** The Court held that speech on matters of public concern, even if deeply offensive, is protected by the First Amendment when conducted in a public place in compliance with applicable laws.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court, which established the &quot;actual malice&quot; standard in New York Times Co. v. Sullivan (1964)" loading="lazy" />
+<figcaption>The U.S. Supreme Court, which established the &quot;actual malice&quot; standard in New York Times Co. v. Sullivan (1964)<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Remedies and Damages
 
 | Category | Description |
@@ -157,6 +168,11 @@ Germany's Network Enforcement Act (Netzwerkdurchsetzungsgesetz, NetzDG), enacted
 **Caroline von Hannover v. Germany (ECHR, 2004 and 2012):** The European Court of Human Rights ruled that German courts had failed to adequately protect Princess Caroline of Monaco's right to private life under Article 8 ECHR, finding that the publication of paparazzi photographs did not contribute to a debate of general interest. The decision prompted Germany to revise its approach to balancing privacy and press freedom.
 
 **Tucholsky Quote Case (BVerfG, 1995):** The Federal Constitutional Court held that the statement "Soldiers are murderers" (attributed to Kurt Tucholsky) was a constitutionally protected expression of opinion, reversing a conviction for insult. The decision affirmed that provocative and exaggerated statements on matters of public concern enjoy strong constitutional protection.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_1.jpg/1280px-Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_1.jpg" alt="The Federal Constitutional Court in Karlsruhe, whose Lüth decision (1958) requires courts to weigh freedom of opinion against personal honour" loading="lazy" />
+<figcaption>The Federal Constitutional Court in Karlsruhe, whose Lüth decision (1958) requires courts to weigh freedom of opinion against personal honour<span class="credit">Killarnee, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Penalties Summary
 
@@ -203,6 +219,11 @@ When a state interferes with freedom of expression through defamation proceeding
 
 **Delfi AS v. Estonia (2015):** The Grand Chamber held that holding an internet news portal liable for defamatory third-party comments did not violate Article 10, given the extreme nature of the comments, the commercial benefit derived from user engagement, and the portal's failure to implement adequate content moderation. This decision stands in contrast to the broad platform immunity provided by Section 230 in the United States.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="The courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The courtroom of the European Court of Human Rights in Strasbourg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### EU Digital Services Act (2024)
 
 The Digital Services Act (Regulation (EU) 2022/2065), which became fully applicable on February 17, 2024, replaced national platform liability frameworks such as Germany's NetzDG. Key provisions relevant to defamation include:
@@ -214,6 +235,11 @@ The Digital Services Act (Regulation (EU) 2022/2065), which became fully applica
 - **Very Large Online Platforms (VLOPs):** Platforms with more than 45 million monthly active users in the EU face additional obligations, including systemic risk assessments and independent audits.
 
 The DSA does not harmonize substantive defamation law -- each Member State retains its own criminal and civil defamation provisions -- but establishes a uniform procedural framework for content moderation across the EU.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission" loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

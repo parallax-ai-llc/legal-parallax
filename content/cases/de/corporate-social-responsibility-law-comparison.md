@@ -4,7 +4,8 @@ name: "Unternehmerische Sozialverantwortung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Gesellschaftsrecht", "ESG-Regulierung", "Nachhaltigkeitsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg"
+imageCredit: "KenSwe72, <a href=\"https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporate_social_responsibility"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ Das Ministerium für Handel, Industrie und Energie veröffentlichte im Dezember 
 
 Die Financial Services Commission (금융위원회) kündigte 2021 ein stufenweises ESG-Offenlegungsmandat für KOSPI-notierte Unternehmen an: Unternehmen mit einem Vermögen von über 2 Billionen KRW ab 2025 und alle KOSPI-notierten Unternehmen ab 2030. Die Offenlegungsanforderungen orientieren sich an internationalen Standards einschließlich der ISSB-Standards (International Sustainability Standards Board) und des TCFD-Rahmens (Task Force on Climate-Related Financial Disclosures).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="Hauptsitz der Korea Exchange in Busan" loading="lazy" />
+<figcaption>Die stufenweise ESG-Offenlegungspflicht der Financial Services Commission gilt für die im KOSPI-Segment der Korea Exchange notierten Unternehmen, beginnend 2025 mit den größten.<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Serious Accidents Punishment Act (중대재해 처벌 등에 관한 법률)
 
 Dieses wegweisende Gesetz, wirksam seit 27. Januar 2022, legt Unternehmensinhabern und verantwortlichen leitenden Angestellten eine strafrechtliche Haftung auf, wenn die Nichteinhaltung von Sicherheits- und Gesundheitspflichten zu Tod oder schwerer Verletzung führt. Die Strafen umfassen Freiheitsstrafen von mindestens einem Jahr und Strafschadensersatz bis zum Fünffachen des tatsächlichen Schadens. Das Gesetz gilt sowohl für Arbeitsunfälle als auch für öffentliche Sicherheitsvorfälle und erstreckt sich auf Unternehmen mit 50 oder mehr Beschäftigten (ab Januar 2024 auf 5 oder mehr Beschäftigte gesenkt).
@@ -60,6 +66,11 @@ Die Vereinigten Staaten bieten eine einzigartig fragmentierte CSR-Landschaft, in
 ### SEC-Klimaoffenlegung
 
 Die SEC verabschiedete am 6. März 2024 endgültige klimabezogene Offenlegungsregeln, die börsennotierte Unternehmen verpflichten, wesentliche klimabezogene Risiken, Risikomanagementprozesse, Scope-1- und Scope-2-Treibhausgasemissionen (für große beschleunigte und beschleunigte Anmelder) sowie die finanziellen Auswirkungen schwerer Wetterereignisse und anderer natürlicher Bedingungen offenzulegen. Die Regeln wurden unmittelbar vor mehreren Bundesgerichten angefochten, und die SEC setzte sie freiwillig bis zur gerichtlichen Überprüfung aus.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="Hauptsitz der U.S. Securities and Exchange Commission in Washington, D.C." loading="lazy" />
+<figcaption>Die SEC verabschiedete ihre Klima-Offenlegungsregeln am 6. März 2024, setzte sie aber bis zur gerichtlichen Überprüfung aus.<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Einzelstaatliche ESG-Mandate
 
@@ -104,6 +115,11 @@ Das Lieferkettensorgfaltspflichtengesetz (LkSG), wirksam seit 1. Januar 2023, ve
 
 Das Bundes-Klimaschutzgesetz (KSG) von 2019, in der 2021 nach dem wegweisenden Neubauer-Beschluss des Bundesverfassungsgerichts (BVerfGE 157, 30, 24. März 2021) geänderten Fassung, legt verbindliche sektorale Emissionsminderungsziele fest, die zur Klimaneutralität bis 2045 führen. Das Bundesverfassungsgericht entschied, dass unzureichende Klimaschutzmaßnahmen die Grundrechte künftiger Generationen nach Artikel 2 und 20a des Grundgesetzes verletzten.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Bundesverfassungsgericht in Karlsruhe" loading="lazy" />
+<figcaption>Im Neubauer-Beschluss vom 24. März 2021 entschied das Bundesverfassungsgericht, dass unzureichender Klimaschutz die Freiheitsrechte künftiger Generationen verletzt, worauf das Klimaschutzgesetz 2021 geändert wurde.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Nichtfinanzielle Berichterstattung
 
 Das CSR-Richtlinie-Umsetzungsgesetz von 2017 zur Umsetzung der EU-Richtlinie 2014/95/EU führte nichtfinanzielle Berichterstattungspflichten für große kapitalmarktorientierte Unternehmen ein. Diese Anforderungen werden durch die CSRD-Umsetzung über Änderungen des HGB (Handelsgesetzbuch) abgelöst.
@@ -137,6 +153,11 @@ Die Taxonomie-Verordnung schafft ein Klassifizierungssystem zur Identifizierung 
 ### EMRK und Umweltrechte
 
 **Klimaseniorinnen gegen Schweiz (Beschwerde-Nr. 53600/20, Urteil der Großen Kammer vom 9. April 2024):** Die Große Kammer entschied, dass die Schweiz Artikel 8 verletzt habe, indem sie keine ausreichenden Maßnahmen zur Bekämpfung des Klimawandels ergriffen habe. Diese Entscheidung legt fest, dass Staaten nach der Konvention positive Verpflichtungen haben, unternehmerische Beiträge zum Klimawandel durch angemessene Regelungsrahmen anzugehen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>In Klimaseniorinnen v. Switzerland (9. April 2024) stellte die Große Kammer in Straßburg fest, dass die Schweiz durch unzureichende Klimaschutzmaßnahmen Art. 8 verletzt hat.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

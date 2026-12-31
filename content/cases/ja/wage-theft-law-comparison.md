@@ -4,7 +4,8 @@ name: "賃金窃盗：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["労働法", "刑法", "労働者保護"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_7.jpg/1280px-Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_7.jpg"
+imageCredit: "US Department of Labor, <a href=\"https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington,_D.C._-_7.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wage_theft"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の賃金窃盗に対するアプローチは、韓国経済における賃金未払いの歴史的深刻さを反映し、主要な執行メカニズムとして刑事制裁に依拠している点で独自性を持つ。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG/1280px-Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG" alt="韓国雇用労働部の庁舎" loading="lazy" />
+<figcaption>勤労基準法に基づく賃金未払いの申告を処理する勤労監督官が所属する韓国雇用労働部の庁舎。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Employment_&_Labor_(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 勤労基準法の規定
 
@@ -156,6 +162,11 @@ AEntGは越境的文脈における賃金窃盗に対処し、ドイツに労働
 ### 欧州労働機関（ELA）
 
 Regulation (EU) 2019/1149により設立され2019年から運営されているELAは、越境的執行に関する各国労働当局間の協力を促進し、合同検査を調整し（2023年に58件の合同検査を実施）、各国当局間の紛争を調停し、闇労働および賃金詐欺との闘いを支援している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Landererova_12_02.jpg/1280px-Landererova_12_02.jpg" alt="ブラチスラヴァのランデレロヴァ12番地の建物" loading="lazy" />
+<figcaption>国境を越えた労働監督を調整する欧州労働機関(ELA)が置かれているブラチスラヴァのランデレロヴァ12番地の建物。<span class="credit">Wizzard, <a href="https://commons.wikimedia.org/wiki/File:Landererova_12_02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 倒産保護指令（2008/94/EC）
 

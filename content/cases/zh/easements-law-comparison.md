@@ -4,7 +4,8 @@ name: "地役权：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["物权法", "民法", "不动产法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Public_footpath_sign.jpg"
+imageCredit: "Norman Rogers, <a href=\"https://commons.wikimedia.org/wiki/File:Public_footpath_sign.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Easement"
 lastUpdated: "2026-03-11"
@@ -96,6 +97,11 @@ lastUpdated: "2026-03-11"
 
 德国地役权法以物权法定主义（Typenzwang）和设立及对第三人效力须进行土地登记簿登记的要求为特征。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg/1280px-B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg" alt="《德国民法典》(BGB，1896年)早期版本。" loading="lazy" />
+<figcaption>《德国民法典》(BGB，1896年)早期版本。<span class="credit">unknown graphic artist, <a href="https://commons.wikimedia.org/wiki/File:B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **地役权（Grunddienstbarkeit，BGB第1018-1029条）：** 第1018条规定，土地可为另一地块所有人的利益而承受负担，使其他地块的所有人可以特定方式使用负担土地（积极役权），或不得在负担土地上实施特定行为（限制性役权），或排除负担土地所有人对另一地块所有人享有的权利的行使（消极役权）。
 
 地役权须服务于支配地产的使用（BGB第1019条），确保地役权不能用于与支配地块无关的纯个人利益。服役地产所有人的义务主要是容忍义务（Duldungspflicht）——他们须容忍支配地产所有人行使地役权——而非积极作为的义务。
@@ -123,6 +129,11 @@ BGB第917条为袋地提供了法定通行权，类似于韩国的第219条和�
 ### 欧洲人权法院与地役权
 
 欧洲人权法院在《第一号议定书》第1条和第8条下处理了地役权相关问题：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权大楼。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Sovtransavto Holding v. Ukraine（申请号 48553/99，2002年）：** 虽然主要是公司财产案件，但法院关于国家有保护在官方记录中登记的财产权的积极义务的原则延伸至地役权。
 

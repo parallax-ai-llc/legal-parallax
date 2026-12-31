@@ -4,7 +4,8 @@ name: "宗教的服装規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["宗教法", "人権", "差別禁止"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg"
+imageCredit: "Asmodea Oaktree, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Religious_clothing"
 lastUpdated: "2026-03-11"
@@ -90,6 +91,11 @@ lastUpdated: "2026-03-11"
 | Groff v. DeJoy | 2023 | 宗教的配慮の過度の困難の基準を引き上げ |
 | Holt v. Hobbs | 2015 | RLUIPAは刑務所にムスリムの受刑者の短いひげの配慮を要求 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="EEOC対アバクロンビー＆フィッチ事件（2015年）を判断した米国連邦最高裁判所。" loading="lazy" />
+<figcaption>EEOC対アバクロンビー＆フィッチ事件（2015年）を判断した米国連邦最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -101,6 +107,11 @@ lastUpdated: "2026-03-11"
 ### 第一次ヘッドスカーフ判決――BVerfGE 108, 282（2003年、Ludin）
 
 ドイツ・アフガニスタン人教師フェレシュタ・ルーディンは、イスラムのヘッドスカーフを着用しているためにバーデン＝ヴュルテンベルク州の公務員への任用を拒否された。連邦憲法裁判所は5対3で、制限のための法律上の根拠がなかったため、当該拒否がGG第4条に基づく彼女の権利を侵害すると判示した。裁判所は、公立学校教師の宗教的服装の制限には具体的な立法上の基盤（Gesetzesvorbehalt）が必要であり、行政命令のみでは課すことができないと判示した。ただし、裁判所は州議会がそのような制限を制定する可能性は開いたままとした。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Bundesarchiv_B_145_Bild-F083314-0010%2C_Karlsruhe%2C_Bundesverfassungsgericht%2C_II._Senat.jpg" alt="第一次スカーフ決定を下した連邦憲法裁判所第二法廷。" loading="lazy" />
+<figcaption>第一次スカーフ決定を下した連邦憲法裁判所第二法廷。<span class="credit">Bundesarchiv, B 145 Bild-F083314-0010 / Lothar Schaack, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F083314-0010,_Karlsruhe,_Bundesverfassungsgericht,_II._Senat.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 ### 州のヘッドスカーフ法
 
@@ -130,11 +141,21 @@ Ludin判決を受けて、8つのドイツの州が教師の宗教的象徴を�
 
 **BAG、2020年8月27日判決（8 AZR 62/19）：** CJEUのAchbitaおよびWABE判決（下記参照）を受けて、連邦労働裁判所は、目立つ宗教的象徴の着用を禁止する民間使用者の服装規定は、使用者が政治的、哲学的、宗教的中立性の方針を追求し、その方針が一貫して適用されている場合、真正な職業上の要件として正当化されうると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Bundesarbeitsgericht_DSC_3338_b.jpg/1280px-Bundesarbeitsgericht_DSC_3338_b.jpg" alt="エアフルトの連邦労働裁判所（Bundesarbeitsgericht）。" loading="lazy" />
+<figcaption>エアフルトの連邦労働裁判所（Bundesarbeitsgericht）。<span class="credit">Alupus, <a href="https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht_DSC_3338_b.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU
 
 ### ECHR判例法
 
 欧州人権裁判所は多数の判例において宗教的服装を扱い、一般に各国に広い評価の余地を認めている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="欧州人権裁判所大法廷の法廷。" loading="lazy" />
+<figcaption>欧州人権裁判所大法廷の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Dahlab v. Switzerland（Application No. 42393/98、受理可能性決定、2001年2月15日）：** 裁判所は、授業中にイスラムのヘッドスカーフの着用を禁止されたスイスの小学校教師の申立てを受理不適格と宣言した。裁判所はスイスの制限が他者の権利の保護および公の秩序という正当な目的を追求しており、低年齢の児童の教師が着用するヘッドスカーフの潜在的な「布教効果」を指摘した。
 
@@ -151,6 +172,11 @@ Ludin判決を受けて、8つのドイツの州が教師の宗教的象徴を�
 ### CJEU――職場の宗教的服装
 
 **Case C-157/15、Achbita v. G4S（CJEU、大法廷、2017年3月14日）：** CJEUは、あらゆる政治的、哲学的、または宗教的象徴の目に見える着用を禁止する民間使用者の内部規則は指令2000/78/ECに基づく直接差別に該当しないと判示した。ただし、そのような規則は特定の宗教の者を特に不利にする場合、間接差別に該当しうるが、正当な目的（中立性の追求）により客観的に正当化され、比例的な手段で追求される場合は許容される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Sign_in_front_of_the_CJEU_complex_March_2023.png" alt="ルクセンブルクの欧州連合司法裁判所。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。<span class="credit">Luxofluxo, <a href="https://commons.wikimedia.org/wiki/File:Sign_in_front_of_the_CJEU_complex_March_2023.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Joined Cases C-804/18 and C-341/19、IX v. WABE and MH Müller Handel（CJEU、大法廷、2021年7月15日）：** CJEUはAchbitaの枠組みを精緻化し、以下を判示した：(1)目立つ大型の象徴に対する使用者の禁止は正当化されなければならない間接差別に該当しうる。(2)使用者は顧客の期待または不利な結果に言及して確立された真の必要性を実証しなければならない。(3)政治的、哲学的、または宗教的信条の目立つ大型の象徴に限定された禁止は正当化されうる。ただし(4)宗教の自由を保護する国内憲法規定が比例性分析において考慮されうる。
 

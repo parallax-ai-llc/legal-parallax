@@ -4,7 +4,8 @@ name: "Libertad Académica: Análisis Jurídico Comparado Interjurisdiccional"
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Derecho Educativo", "Derecho Constitucional", "Derecho Laboral"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Frontansicht_des_Hauptgeb%C3%A4udes_der_Humboldt-Universit%C3%A4t_in_Berlin.jpg/1280px-Frontansicht_des_Hauptgeb%C3%A4udes_der_Humboldt-Universit%C3%A4t_in_Berlin.jpg"
+imageCredit: "Christian Wolf ( www.c-w-design.de ), <a href=\"https://commons.wikimedia.org/wiki/File:Frontansicht_des_Hauptgeb%C3%A4udes_der_Humboldt-Universit%C3%A4t_in_Berlin.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Academic_freedom"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ La libertad académica -- el derecho de académicos, investigadores e institucio
 La libertad académica en Corea del Sur está protegida por múltiples disposiciones constitucionales:
 
 **Artículo 22(1) de la Constitución:** "Todos los ciudadanos disfrutarán de la libertad de aprendizaje y las artes (모든 국민은 학문과 예술의 자유를 가진다)." El Tribunal Constitucional de Corea ha interpretado esta disposición para abarcar la libertad de investigación, la libertad de enseñanza y la libertad de publicar resultados de investigación.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Seoul_National_University_Main_Gate_at_Night.jpg" alt="La puerta principal de la Universidad Nacional de Seúl." loading="lazy" />
+<figcaption>La puerta principal de la Universidad Nacional de Seúl.<span class="credit">Lawlite, <a href="https://commons.wikimedia.org/wiki/File:Seoul_National_University_Main_Gate_at_Night.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Artículo 31(4) de la Constitución:** "La autonomía de las instituciones de educación superior y la profesionalidad de la educación serán garantizadas bajo las condiciones prescritas por ley (대학의 자율성은 법률이 정하는 바에 의하여 보장된다)." Esta disposición establece la base constitucional para la autonomía universitaria.
 
@@ -61,6 +67,11 @@ Un desafío persistente para la libertad académica en Corea del Sur surge de la
 ### Marco Jurídico
 
 La libertad académica en Estados Unidos no se menciona explícitamente en la Constitución sino que ha sido derivada judicialmente de la Primera Enmienda por la Corte Suprema.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Harvard_Yard_im_Sommer.jpg/1280px-Harvard_Yard_im_Sommer.jpg" alt="Harvard Yard, en la Universidad de Harvard (Cambridge, Massachusetts)." loading="lazy" />
+<figcaption>Harvard Yard, en la Universidad de Harvard (Cambridge, Massachusetts).<span class="credit">Marco Almbauer, <a href="https://commons.wikimedia.org/wiki/File:Harvard_Yard_im_Sommer.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Decisiones Clave de la Corte Suprema
 
@@ -92,6 +103,11 @@ La Declaración de Principios de 1940 de la American Association of University P
 ### Marco Jurídico
 
 Alemania proporciona la protección constitucional más fuerte para la libertad académica entre las jurisdicciones examinadas.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Biblioteca y sala de audiencias del Tribunal Constitucional Federal alemán en Karlsruhe." loading="lazy" />
+<figcaption>Biblioteca y sala de audiencias del Tribunal Constitucional Federal alemán en Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Artículo 5(3) de la Grundgesetz:** "Kunst und Wissenschaft, Forschung und Lehre sind frei" (El arte y la ciencia, la investigación y la enseñanza serán libres). A diferencia de los Artículos 5(1) (expresión) y 5(2) (prensa), el Artículo 5(3) no contiene una cláusula de limitación expresa (Gesetzesvorbehalt). El Tribunal Constitucional Federal ha sostenido que esto significa que la libertad académica solo puede ser limitada por otros valores constitucionales de rango igual o superior, no por legislación ordinaria.
 
@@ -125,6 +141,11 @@ Una preocupación creciente en el discurso alemán sobre la libertad académica 
 ### Carta de Derechos Fundamentales de la UE
 
 **Artículo 13:** "Las artes y la investigación científica serán libres de restricciones. La libertad académica será respetada." Esta es la única disposición entre las cuatro jurisdicciones que nombra explícitamente la "libertad académica" (akademische Freiheit) en un texto constitucional o cuasi-constitucional (junto con la protección implícita de Alemania a través de la Wissenschaftsfreiheit).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/N%C3%A1dor_Street_9%2C_Central_European_University_Front.jpg" alt="El edificio de la Universidad Centroeuropea en la calle Nádor de Budapest; la ley húngara de educación superior de 2017 obligó a la CEU a trasladar a Viena sus programas acreditados en EE. UU." loading="lazy" />
+<figcaption>El edificio de la Universidad Centroeuropea en la calle Nádor de Budapest; la ley húngara de educación superior de 2017 obligó a la CEU a trasladar a Viena sus programas acreditados en EE. UU.<span class="credit">Ok2play, <a href="https://commons.wikimedia.org/wiki/File:N%C3%A1dor_Street_9%2C_Central_European_University_Front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### CEDH -- Artículo 10 (Libertad de Expresión)
 

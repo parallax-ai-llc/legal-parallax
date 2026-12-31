@@ -4,7 +4,8 @@ name: "医療用大麻：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["医療法", "薬物政策", "公衆衛生"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Cannabis_sativa_Koehler_drawing.jpg/1280px-Cannabis_sativa_Koehler_drawing.jpg"
+imageCredit: "Walther Otto Müller, <a href=\"https://commons.wikimedia.org/wiki/File:Cannabis_sativa_Koehler_drawing.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Medical_cannabis"
 lastUpdated: "2026-03-11"
@@ -79,6 +80,11 @@ lastUpdated: "2026-03-11"
 
 **Gonzales v. Raich (545 U.S. 1, 2005)：** 最高裁判所は、連邦議会の通商条項の権限が州内で栽培され完全に州内で消費されるカンナビスの規制にまで及ぶと判示した。この判決は、医療用大麻が合法の州においても連邦の執行権限が存続することを確認したが、実際上、連邦の執行は最小限にとどまっている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Gonzales v. Raich(2005年)で自家栽培の医療用大麻に対する連邦の権限を認めた米国連邦最高裁判所" loading="lazy" />
+<figcaption>Gonzales v. Raich(2005年)で自家栽培の医療用大麻に対する連邦の権限を認めた米国連邦最高裁判所<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Cole覚書（2013年）およびその後の政策：** 司法省のガイダンスは一般的に州の合法的カンナビス事業に対する連邦執行を優先度の低いものとしてきたが、この政策は政権を通じて変動してきた。
 
 ### DEA再分類（2024年）
@@ -123,6 +129,11 @@ FDAは以下のカンナビス由来またはカンナビス関連医薬品を�
 
 BfArMは医療目的の国内栽培を監督するために大麻庁（Cannabisagentur）を設立した。ドイツは複数の企業に栽培許可を付与し、国内生産がオランダ、カナダおよびその他の国からの輸入を補完している。2024年までに、ドイツは欧州最大の医療用大麻市場となり、年間約370,000件の処方が調剤されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Bonn_BfArM_2010-09.JPG/1280px-Bonn_BfArM_2010-09.JPG" alt="大麻庁(Cannabisagentur)が置かれたボンの連邦医薬品医療機器研究所(BfArM)" loading="lazy" />
+<figcaption>大麻庁(Cannabisagentur)が置かれたボンの連邦医薬品医療機器研究所(BfArM)<span class="credit">Leit, <a href="https://commons.wikimedia.org/wiki/File:Bonn_BfArM_2010-09.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 国際条約遵守
 
 CanGに基づくドイツの嗜好目的の部分的合法化は、国連麻薬単一条約の遵守に関する疑問を提起している。ドイツ政府はCanGが健康志向の規制アプローチを通じて条約上の義務と両立すると主張しているが、国際麻薬統制委員会（INCB）は同法に懸念を表明している。
@@ -158,6 +169,11 @@ EUには医療用大麻に関する統一された枠組みが存在しない。
 ECHRは医療用大麻へのアクセス権を直接扱っていない。しかし、関連する原則には以下が含まれる：
 
 **Wenner v. Germany (Application No. 62303/13, Judgment of September 1, 2016)：** 裁判所は、重度のオピオイド依存症を有する受刑者が薬物代替療法へのアクセスを拒否されたケースにおいて第3条違反を認定した。カンナビスの事案ではないが、この判決は、各国が拘禁下にある者に対して薬物治療を含む適切な医療を提供する義務を有することを確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 裁判所の第8条に基づく個人の自律性および健康に関する決定に関する判例法（Pretty v. United Kingdom, 2002; Haas v. Switzerland, 2011）は、医療用大麻アクセスの主張が提起され得る枠組みを提供しているが、健康政策事項における評価の余地は依然として広い。
 

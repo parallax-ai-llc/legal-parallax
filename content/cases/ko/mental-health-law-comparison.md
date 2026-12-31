@@ -4,7 +4,8 @@ name: "정신건강 법제: 다국적 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법적 분석", "비교법", "보건법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/AugustaME_RiverviewPsychiatricHospital.jpg/960px-AugustaME_RiverviewPsychiatricHospital.jpg"
+imageCredit: "Magicpiano, <a href=\"https://commons.wikimedia.org/wiki/File:AugustaME_RiverviewPsychiatricHospital.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mental_health_law"
 lastUpdated: "2026-03-16"
@@ -76,6 +77,11 @@ lastUpdated: "2026-03-16"
 - **절차적 보호:** 변호인의 조력을 받을 권리(종종 선임됨), 사법관 앞에서의 심리를 받을 권리, 증거 제출 및 반대 심문 권리, 명백하고 설득력 있는 증거 기준(Addington에 의거), 정기적 심사를 받을 권리.
 - **최소 제한적 대안:** 대부분의 주는 입원 대신 덜 제한적인 대안의 고려를 요구한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="O’Connor v. Donaldson(1975)과 Addington v. Texas(1979)에서 강제입원을 제한한 미국 연방대법원" loading="lazy" />
+<figcaption>O’Connor v. Donaldson(1975)과 Addington v. Texas(1979)에서 강제입원을 제한한 미국 연방대법원<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 외래 민사 입원(보조 외래 치료)
 
 1999년 뉴욕의 켄드라법(N.Y. Mental Hygiene Law Section 9.60) 제정 이후, 47개 주와 워싱턴 D.C.에서 현재 어떤 형태의 외래 민사 입원 또는 보조 외래 치료(AOT)를 허가하고 있다. 이 법률은 치료 불이행 및 입원의 이력이 있는 중증 정신 질환자에 대해 법원이 지역사회에서의 치료 계획 이행을 명령할 수 있도록 허용한다. 기준은 종종 입원보다 덜 엄격하며, 급박한 위험성보다는 악화와 치료 필요성에 초점을 맞춘다.
@@ -104,6 +110,11 @@ lastUpdated: "2026-03-16"
 
 **BVerfG, 2 BvR 882/09 (2011년 6월 23일):** 법원은 비자발적 치료를 허가하는 라인란트팔츠 PsychKG 규정이 환자에 대한 사전 통지, 의사결정에의 환자 참여, 독립적 사법 허가를 포함한 충분한 절차적 안전장치를 제공하지 못하여 위헌이라고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="카를스루에의 연방헌법재판소" loading="lazy" />
+<figcaption>카를스루에의 연방헌법재판소<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **BVerfG, 2 BvR 633/11 (2011년 10월 12일):** 후견법에 따른 비자발적 치료를 다루면서, 법원은 후견 하의 사람에 대한 강제 의료 행위가 허용되는 경우를 확립하였다: 당사자가 특정 치료에 대한 동의 능력이 없을 것, 치료가 심각한 건강 위험을 방지하기 위해 필요할 것, 덜 제한적인 대안이 없을 것, 잠재적 이익이 위험을 명확히 상회할 것, 자발적 동의를 얻기 위한 진지한 시도가 이루어지고 문서화되었을 것, 사전 사법 허가가 획득되었을 것.
 
 ### PsychKG 절차
@@ -129,6 +140,11 @@ BGB 제1901a조는 법적 구속력이 있는 사전의료의향서(Patientenver
 ### ECHR 제5조제1항(e) -- 정신이상자의 구금
 
 ECHR은 제5조제1항(e)에 따라 "정신이상자"의 합법적 구금을 허용하되, 법원의 판례에서 확립된 절차적 안전장치를 조건으로 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소 법정<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Winterwerp v. the Netherlands (사건번호 6301/73, 1979년 10월 24일 판결):** 정신 장애가 있는 사람의 합법적 구금을 위한 세 가지 최소 조건을 확립한 ECtHR의 기초적 결정: (1) 객관적 의학적 전문 지식에 기초하여 진정한 정신 장애가 있음이 신뢰할 수 있게 입증되어야 하고, (2) 정신 장애가 강제 구금을 정당화하는 종류 또는 정도여야 하며, (3) 계속 구금의 유효성은 장애의 지속에 달려 있다. 이 "Winterwerp 기준"은 현재까지 적용되는 기준으로 남아 있다.
 

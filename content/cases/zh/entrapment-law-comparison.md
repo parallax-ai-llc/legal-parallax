@@ -4,7 +4,8 @@ name: "诱捕：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑事诉讼", "警察权力", "宪法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1280px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg"
+imageCredit: "ajay_suresh, <a href=\"https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Entrapment"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ lastUpdated: "2026-03-11"
 
 **判决2005Do1247（2005年）：** 大法院确立了评估诱捕主张的最终框架，区分两个类别：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院大楼。" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院大楼。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **机会提供型诱捕（기회제공형 함정수사）：** 当嫌疑人已有犯罪意图或倾向，而警方仅提供机会或促进计划中犯罪的实施时，该侦查合法且所获证据可采纳。这种形式的诱捕被视为合法的侦查技术。
 
 **犯意引发型诱捕（범의유발형 함정수사）：** 当警方通过持续劝诱、利用弱点或欺骗性引诱，主动在一个此前无犯罪倾向的人中制造犯罪意图时，该侦查违法。通过此类方法获得的证据根据《刑事诉讼法》第308-2条（위법수집증거 배제법칙）被排除，被告人可被宣告无罪。
@@ -67,6 +73,11 @@ lastUpdated: "2026-03-11"
 ### 主观检验标准（联邦多数方法）
 
 **Sorrells v. United States, 287 U.S. 435 (1932)：** 最高法院在一起涉及禁酒令时代被告人被便衣官员说服售酒的案件中首次承认了诱捕辩护。Hughes大法官的多数意见裁定，辩护取决于被告人的倾向性："控制性问题"是"被告人是否是一个本来无辜的人，而政府试图因其自身官员的创造性活动所产生的所谓犯罪而对其进行惩罚。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="位于华盛顿特区的美国联邦最高法院。" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦最高法院。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Sherman v. United States, 356 U.S. 369 (1958)：** 法院在一起政府线人反复要求被告人（一名正在康复的吸毒者）为其获取毒品的案件中重申了主观检验标准。法院推翻了定罪，认定政府的行为"利用了无辜方的弱点，并诱骗其犯下其本不会尝试的罪行。"
 
@@ -100,6 +111,11 @@ StPO第110a条授权部署便衣侦查员（使用化名身份执行任务的警
 
 联邦最高法院（Bundesgerichtshof）裁定，警方教唆的犯罪违反了源自《基本法》第20(3)条法治国原则（Rechtsstaatsprinzip）的公正审判原则（faires Verfahren）：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="德国联邦最高法院(BGH)所在地——卡尔斯鲁厄的大公世子宫。" loading="lazy" />
+<figcaption>德国联邦最高法院(BGH)所在地——卡尔斯鲁厄的大公世子宫。<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **BGH, 1 StR 148/84（1984年）：** 联邦最高法院确立，警方犯罪挑衅构成要求大幅减刑的减轻情节，但不强制要求无罪判决或中止诉讼程序。
 
 **BGH, 2 StR 97/14（2015年）（Furcht案后）：** 在欧洲人权法院对Furcht v. Germany案的判决之后，联邦最高法院修改了其方法，要求因国家挑衅所导致的诱捕必须通过排除因挑衅而获得的证据来补救，或在特殊情况下通过中止诉讼程序来补救，而非仅仅减刑。
@@ -121,6 +137,11 @@ StPO第110a条授权部署便衣侦查员（使用化名身份执行任务的警
 ### 《欧洲人权公约》第6(1)条——公正审判权
 
 欧洲人权法院发展了所有体系中最具保护性的反诱捕框架，将警方教唆视为公正审判权的根本性侵犯：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的主审判庭。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的主审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Teixeira de Castro v. Portugal，申请号25829/94，1998年6月9日判决：** 两名便衣警官在未经司法授权的情况下，通过中间人接触申请人并要求其提供海洛因。申请人无犯罪记录且不在侦查之中，从第三方获取毒品后在交付时被逮捕。法院一致认定违反第6(1)条，裁定"两名警官并未将自己限制在以基本消极的方式调查Teixeira de Castro先生的犯罪活动，而是施加了足以教唆犯罪的影响。"该判决确立了警方不得超越"基本消极"侦查的基本原则。
 

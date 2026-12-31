@@ -4,7 +4,8 @@ name: "유기농 인증: 관할권별 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["농업법", "소비자 보호", "식품 안전"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Organic-vegetable-cultivation.jpeg/1280px-Organic-vegetable-cultivation.jpeg"
+imageCredit: "Hajhouse, <a href=\"https://commons.wikimedia.org/wiki/File:Organic-vegetable-cultivation.jpeg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Organic_certification"
 lastUpdated: "2026-03-11"
@@ -70,6 +71,11 @@ lastUpdated: "2026-03-11"
 
 **인가 인증기관:** NOP는 공공 및 민간 기관을 인증기관으로 인가한다. 2025년 현재 약 80개의 인증기관이 인가되어 있으며, Oregon Tilth, California Certified Organic Farmers(CCOF), Quality Assurance International 등 국내 기관과 120개 이상의 국가에서 운영되는 해외 인증기관이 포함된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/bc/National_Organic_Program.jpg" alt="USDA 유기농 인증 마크" loading="lazy" />
+<figcaption>국가유기농프로그램(NOP)이 관리하는 USDA 유기농 인증 마크.<span class="credit">U.S. Department of Agriculture, <a href="https://commons.wikimedia.org/wiki/File:National_Organic_Program.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 표시 범주
 
 | 범주 | 유기 함량 | 허용 표시 |
@@ -79,6 +85,11 @@ lastUpdated: "2026-03-11"
 | "유기 [원료]를 사용하여 만든 제품(Made with Organic [Ingredients])" | 70-95% 유기 원료 | 최대 3개 유기 원료 나열 가능; USDA 인장 없음 |
 | 70% 미만 유기 | 70% 미만 유기 원료 | 정보 패널에서만 유기 원료 나열 가능 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Organic_Apples_Pateros_WA_cropped.jpg" alt="워싱턴주 파테로스의 유기농 사과" loading="lazy" />
+<figcaption>워싱턴주 파테로스에서 재배된 유기농 사과.<span class="credit">Christopher Thomas, <a href="https://commons.wikimedia.org/wiki/File:Organic_Apples_Pateros_WA_cropped.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 유기농 집행 강화 규칙(2024)
 
 USDA는 2023년 1월 19일 유기농 집행 강화(Strengthening Organic Enforcement, SOE) 최종 규칙을 공표하였으며, 2024년 3월 19일까지 완전한 준수가 요구된다. 이 규칙은 NOP 도입 이래 유기 규정에 대한 가장 중요한 개정을 의미하며 유기 공급망에서 확인된 사기 취약성을 다룬다:
@@ -87,6 +98,11 @@ USDA는 2023년 1월 19일 유기농 집행 강화(Strengthening Organic Enforce
 - **공급망 추적성:** 공급망의 모든 인증 사업체는 농장에서 최종 판매까지 유기 무결성을 확인하기에 충분한 기록을 유지해야 한다.
 - **사전 예고 없는 검사:** 인증기관은 매년 인증 사업체의 최소 5%에 대해 사전 예고 없는 검사를 실시해야 한다.
 - **사기 조사 권한:** 인증받지 않은 기관의 사기적 유기농 주장에 대한 NOP의 조사 및 집행 조치 권한이 강화되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/06/Organic_cattle_in_Ohio%2C_United_States.jpg" alt="오하이오주 농장에서 방목 중인 유기농 소" loading="lazy" />
+<figcaption>오하이오주 인증 농장의 유기농 소. USDA 유기농 인증은 농작물뿐 아니라 가축에도 적용된다.<span class="credit">U.S. Department of Agriculture, <a href="https://commons.wikimedia.org/wiki/File:Organic_cattle_in_Ohio,_United_States.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 처벌
 
@@ -135,6 +151,11 @@ OFPA는 NOP 기준을 충족하지 않는 제품을 고의로 유기농으로 �
 ### 시장 현황
 
 독일은 유럽 최대의 유기농 시장으로, 2023년 소매 판매가 150억 유로를 초과하였다. 독일 연방 정부의 농업 정책 전략은 2024년 약 14%인 농경지의 유기 농업 비율을 2030년까지 30%로 확대하는 것을 목표로 한다. 이 목표는 유기 전환 및 유지를 위한 면적 기반 지불을 제공하는 공동농업정책(CAP) 전략 계획을 통해 지원된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Share_of_arable_land_which_is_organic%2C_2022.png/1280px-Share_of_arable_land_which_is_organic%2C_2022.png" alt="2022년 유기농 경작지 비율 세계 지도" loading="lazy" />
+<figcaption>2022년 국가별 경작지 중 유기농 비율(Our World in Data).<span class="credit">Our World in Data, <a href="https://commons.wikimedia.org/wiki/File:Share_of_arable_land_which_is_organic,_2022.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## ECHR / EU
 

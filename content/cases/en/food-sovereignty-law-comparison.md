@@ -4,7 +4,8 @@ name: "Food Sovereignty: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Agricultural Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Korea-Damyang-Rice_paddy_field-01.jpg"
+imageCredit: "yong chern lee from seoul, korea, <a href=\"https://commons.wikimedia.org/wiki/File:Korea-Damyang-Rice_paddy_field-01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Food_sovereignty"
 lastUpdated: "2026-03-16"
@@ -69,6 +70,11 @@ The United States approaches food systems primarily through a market-oriented fr
 
 The Agricultural Act (Farm Bill), reauthorized approximately every five years, is the omnibus legislation governing federal food and agriculture policy. The most recent authorization, the Agriculture Improvement Act of 2018 (P.L. 115-334), covers commodity programs, conservation, trade, nutrition assistance (SNAP), crop insurance, research, and rural development.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="West front of the United States Capitol, seat of Congress" loading="lazy" />
+<figcaption>West front of the United States Capitol, seat of Congress<span class="credit">Architect of the Capitol (derivative work: O.J.), <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Title I -- Commodities:** Price Loss Coverage (PLC) and Agriculture Risk Coverage (ARC) provide counter-cyclical support to producers of covered commodities (wheat, corn, soybeans, rice, peanuts, and other crops). These subsidies have been challenged in WTO dispute settlement, most notably in United States -- Subsidies on Upland Cotton (DS267), where Brazil successfully challenged US cotton subsidies.
 
 **Trade Promotion:** Title III of the Farm Bill authorizes the Market Access Program (MAP) and Foreign Market Development (FMD) Program, which fund export promotion activities. The US has historically been the world's largest agricultural exporter and has used trade negotiations to open foreign markets to US agricultural products, often at the expense of food sovereignty claims by importing countries.
@@ -122,6 +128,11 @@ The Grundstückverkehrsgesetz (Agricultural Land Transaction Act) restricts the 
 ### EU Common Agricultural Policy
 
 The CAP, established by Articles 38-44 of the Treaty on the Functioning of the European Union (TFEU), has evolved from a production-focused policy to one increasingly addressing environmental sustainability, food quality, and rural development. The 2023-2027 CAP framework introduces enhanced conditionality (formerly cross-compliance), eco-schemes linking payments to environmental practices, and requirements for CAP Strategic Plans.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission" loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Farm to Fork Strategy
 

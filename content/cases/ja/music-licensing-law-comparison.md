@@ -4,7 +4,8 @@ name: "音楽ライセンス：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["エンターテインメント法", "知的財産", "著作権法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Berlin-_GEMA_17.8.2011.JPG/1280px-Berlin-_GEMA_17.8.2011.JPG"
+imageCredit: "Jivee Blau, <a href=\"https://commons.wikimedia.org/wiki/File:Berlin-_GEMA_17.8.2011.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Music_licensing"
 lastUpdated: "2026-03-11"
@@ -120,6 +121,11 @@ EU音楽ライセンスの最も重要な最近の改革：
 
 **第17条（オンラインコンテンツ共有サービスプロバイダー）：** 大量のユーザーアップロード著作物を保存し公衆にアクセスを提供するプラットフォームは公衆への伝達行為を行うものであり、権利者から許諾を得なければならないことを確立した。この規定は、プラットフォームが依拠してきたホスティングのセーフハーバーを覆し、YouTubeなどのプラットフォーム上の音楽その他の著作物コンテンツに対する新たなライセンス義務を創設した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="ブリュッセルの欧州委員会本部(ベルレモン・ビル)" loading="lazy" />
+<figcaption>ブリュッセルの欧州委員会本部(ベルレモン・ビル)<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **第18条（公正な報酬）：** 著作者および実演家は、著作物の利用について適切かつ比例的な報酬を受ける権利を有し、加盟国は契約メカニズムがこの目的を達成することを確保しなければならない。
 
 **第19条（透明性）：** 著作者および実演家は、契約相手方から著作物の利用状況および支払うべき報酬に関する定期的かつ包括的な情報を受ける権利を有する。
@@ -137,6 +143,11 @@ EU音楽ライセンスの最も重要な最近の改革：
 ### ECHR判例
 
 **Ashby Donald and Others v. France (Application No. 36769/08, 2013)：** 裁判所は、著作権の執行が第10条に基づく表現の自由に対する制限に該当し、比例性の審査を要することを認定した。裁判所はフランスの裁判所のファッション写真家に対する著作権侵害認定を支持し、制限は比例的であると結論付けた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Peter_Sunde_during_TPB_trial.jpg/1280px-Peter_Sunde_during_TPB_trial.jpg" alt="Neij and Sunde Kolmisoppi v. Sweden事件の申立人であるパイレート・ベイのペーテル・スンデ" loading="lazy" />
+<figcaption>Neij and Sunde Kolmisoppi v. Sweden事件の申立人であるパイレート・ベイのペーテル・スンデ<span class="credit">xm7, <a href="https://commons.wikimedia.org/wiki/File:Peter_Sunde_during_TPB_trial.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Neij and Sunde Kolmisoppi v. Sweden (Application No. 40397/12, 2013, 受理可能性決定)：** 裁判所は、著作権侵害幇助に対する刑事有罪判決を争ったPirate Bay創設者の申立てを受理不能と宣言し、著作権保護は第10条2項に基づく他者の権利の保護という正当な目的に資すると認定した。
 

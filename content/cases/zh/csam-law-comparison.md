@@ -4,7 +4,8 @@ name: "儿童性剥削材料：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "儿童保护", "数字犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Le_Palais_de_l%27Europe_%C3%A0_Strasbourg.jpg/1280px-Le_Palais_de_l%27Europe_%C3%A0_Strasbourg.jpg"
+imageCredit: "Le Commissaire, <a href=\"https://commons.wikimedia.org/wiki/File:Le_Palais_de_l'Europe_%C3%A0_Strasbourg.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_sexual_abuse_material"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ lastUpdated: "2026-03-11"
 
 2024年9月，韩国修订了《关于惩处性犯罪的特例法》，以应对深度伪造色情制品的泛滥。修正案对制作或传播深度伪造性内容规定最高7年监禁，对持有或观看此类材料规定最高3年监禁或3000万韩元以下罚款。无论被描绘的个人是否为未成年人，这些条款均适用，但当受害者为儿童或青少年时刑罚加重。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg" alt="首尔汝矣岛的国会议事堂" loading="lazy" />
+<figcaption>国会于2024年9月修订《性暴力犯罪处罚特例法》，将持有或观看深度伪造性内容也纳入刑事处罚。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 法律框架
@@ -85,6 +91,11 @@ lastUpdated: "2026-03-11"
 ### 里程碑案例
 
 **New York v. Ferber, 458 U.S. 747 (1982)：** 最高法院一致裁定儿童色情制品不属于第一修正案保护的言论，确立了一种有别于淫秽物品的新的不受保护表达类别。法院认定了证明这一排除合理的五个理由：防止儿童剥削的压倒性政府利益；传播与虐待之间的内在联系；传播为制作创造的经济激励；此类材料的价值微乎其微；以及这一归类与先前第一修正案原则的一致性。Paul Ferber是曼哈顿一名书店老板，因出售描绘年幼男孩从事性行为的影片而被根据纽约州刑法定罪。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>美国最高法院在New York v. Ferber案（1982年）中一致裁定，儿童性虐待材料不受第一修正案保护。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Osborne v. Ohio, 495 U.S. 103 (1990)：** 法院将Ferber案延伸，维持了仅仅持有儿童色情制品入罪的合宪性，理由是国家保护儿童受害者的利益证明了在分销链的每个环节进行监管的合理性。法院认为禁止持有有助于"消除市场"对剥削材料的需求，并将虐待的永久记录从流通中移除。
 
@@ -118,6 +129,11 @@ lastUpdated: "2026-03-11"
 
 德国CSAM法律中最重要的近期发展是2024年6月28日生效的修正案，该修正案将第184b条下的持有和传播犯罪从Verbrechen（重罪/最低刑期一年）重新归类为Vergehen（轻罪）。这一对2021年改革的逆转引发了巨大的公众和政治争议。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="联邦议院所在的柏林国会大厦" loading="lazy" />
+<figcaption>联邦议院的修正案自2024年6月28日起生效，将《刑法典》第184b条规定的持有和传播犯罪由重罪（Verbrechen）重新改为轻罪（Vergehen）。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **2021年改革背景：** 2021年6月，德国立法机关将所有第184b条犯罪提升为重罪（Verbrechen）地位，最低刑期为一年监禁。虽然旨在彰显这些犯罪的严重性，但改革产生了意想不到的后果：检察官失去了对轻微或边界案件（如家长向警方转发材料或青少年在同龄人关系中分享图像）的酌情不起诉权，法官不能再对初犯判处缓刑，定罪自动导致录入联邦中央犯罪登记簿，带来严重的附带后果，包括丧失公职。
 
 **宪法关切：** 联邦宪法法院（Bundesverfassungsgericht）在2024年9月的判决（2 BvR 618/24）中审理了这些问题，认定修正前的StGB第184b(3)条第3项——最低刑期一年且未规定较轻情节（minder schwerer Fall）——与比例原则（Verhältnismässigkeitsgrundsatz）和禁止过度原则不相容。这一宪法裁决证明了立法机关重新归类犯罪的决定是正当的。
@@ -127,6 +143,11 @@ lastUpdated: "2026-03-11"
 ### 执法
 
 德国联邦刑警局（Bundeskriminalamt，BKA）设有打击在线儿童性剥削的专门部门。BKA与欧洲刑警组织的欧洲网络犯罪中心（EC3）合作，并参与国际行动。《网络执行法》（Netzwerkdurchsetzungsgesetz，NetzDG）和欧盟《数字服务法》（DSA）对在德国运营的平台施加了内容审核和报告义务。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/BKA-Wiesbaden-aeppelallee.JPG/1280px-BKA-Wiesbaden-aeppelallee.JPG" alt="威斯巴登的联邦刑事警察局（Bundeskriminalamt）大楼" loading="lazy" />
+<figcaption>位于威斯巴登的联邦刑事警察局（BKA）设有打击网络儿童性剥削的专门部门，并与欧洲刑警组织欧洲网络犯罪中心合作。<span class="credit">Wo st 01 (There are 682 Pictures in my Category ) See also Toolserver, <a href="https://commons.wikimedia.org/wiki/File:BKA-Wiesbaden-aeppelallee.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 ## 欧洲人权法院和欧盟框架
 
@@ -169,6 +190,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院判例法
 
 **K.U. v. Finland（申请号2872/02，2008年）：** 欧洲人权法院裁定芬兰违反了《欧洲人权公约》第8条（尊重私人和家庭生活的权利），因其未能提供法律框架使当局能够识别在互联网交友网站上发布关于一名12岁男孩的性广告的人。法院强调各国有积极义务确保对性剥削提供有效的刑法保护，指出"对申请人的实际和有效保护要求采取有效步骤识别和起诉犯罪人"。该裁决确立了互联网用户的隐私保护在妨碍对儿童性犯罪调查时不能是绝对的。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡法院在K.U. v. Finland案（2008年）中裁定，国家必须建立能够识别网上针对儿童者身份的法律框架。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **M.C. v. Bulgaria（申请号39272/98，2003年）：** 虽然主要是一起性侵案件，但法院的推理——各国须对任何未经同意的性行为进行处罚和有效起诉，包括受害者未进行身体抵抗的情况——已被适用于更广泛的儿童性剥削背景，以强化保护未成年人的国家积极义务原则。
 

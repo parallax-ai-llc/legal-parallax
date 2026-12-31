@@ -4,7 +4,8 @@ name: "대륙붕 경계획정: 관할권별 비교"
 date: "2026-03-16"
 nationality: "국제"
 occupation: ["법률 분석", "비교법", "해양법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Nordsee_One_Offshore_Windpark.jpg/1280px-Nordsee_One_Offshore_Windpark.jpg"
+imageCredit: "Capmat007, <a href=\"https://commons.wikimedia.org/wiki/File:Nordsee_One_Offshore_Windpark.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Continental_shelf"
 lastUpdated: "2026-03-16"
@@ -38,11 +39,21 @@ lastUpdated: "2026-03-16"
 
 일본과 대한민국 사이의 양국 인접 대륙붕 남부의 공동개발에 관한 협정(한일대륙붕공동개발협정)은 1974년 1월 30일 서명되고 1978년 6월 22일 발효되어, 동중국해에 약 82,000평방킬로미터에 이르는 공동개발구역(JDZ)을 설정하였다. 2028년에 만료되는 50년 초기 기간의 이 협정은 비용과 수익의 균등 분담에 의한 탄화수소 자원의 공동 탐사 및 개발을 규정한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Japan_Korea_JDZ_K.png" alt="한일 공동개발구역 지도" loading="lazy" />
+<figcaption>1974년 한일대륙붕공동개발협정(1978년 6월 22일 발효)으로 설정된 공동개발구역은 양국 사이 대륙붕의 남부 지역을 포함한다.<span class="credit">Garam, <a href="https://commons.wikimedia.org/wiki/File:Japan_Korea_JDZ_K.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 중국은 JDZ가 자국의 대륙붕을 침범한다고 일관되게 항의해 왔으며, 이 협정이 중국이 자연적 연장에 기초하여 주권적 권리를 주장하는 지역에 관하여 중국의 참여 없이 체결되었다고 주장한다. 2028년 JDZ 협정의 만료가 임박하면서 상당한 외교적 활동이 발생하고 있으며, 3국은 이 협정을 연장, 재협상 또는 종료할지 결정해야 한다.
 
 ### 독도/다케시마와 대륙붕 경계획정
 
 독도(독도, 일본어: 다케시마/竹島)에 대한 주권 분쟁은 동해/일본해에서의 대륙붕 경계획정에 직접적으로 영향을 미친다. 한국은 독도에 대한 실효적 지배를 유지하며, 이 지물이 UNCLOS 제76조에 따라 완전한 대륙붕 권원을 발생시킨다고 주장한다. 일본은 한국의 주권에 이의를 제기하며, 이 지물이 주권적이더라도 제한된 해양 수역만을 발생시킬 것이라고 주장한다. ICJ는 이 분쟁을 재판하지 않았으며, 한국은 ICJ 회부에 대한 일본의 제안을 거부한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Dokdo_Photo.jpg" alt="독도(다케시마)" loading="lazy" />
+<figcaption>독도(다케시마)를 둘러싼 영유권 분쟁은 동해(일본해)의 대륙붕 경계획정에 직접적인 영향을 미친다.<span class="credit">Rachouette, teacher in Seoul, SOUTH KOREA at en:Windows Live, <a href="https://commons.wikimedia.org/wiki/File:Dokdo_Photo.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### CLCS 제출
 
@@ -98,6 +109,11 @@ UNCLOS 미비준에도 불구하고, 미국은 NOAA, 국무부, 미국 지질조
 ### 북해대륙붕 사건 (ICJ, 1969)
 
 북해대륙붕 사건(독일연방공화국/덴마크; 독일연방공화국/네덜란드, ICJ Reports 1969, p. 3)은 대륙붕 경계획정에 관한 획기적인 사법적 판단이다. 이 사건은 1958년 대륙붕에 관한 제네바 협약 제6조에 규정된 등거리 방법에 대한 독일의 이의에서 발생하였으며, 이 방법은 독일의 오목한 해안선 형태로 인해 독일에 불리하게 작용했을 것이었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/La_haye_palais_paix_jardin_face.JPG/1280px-La_haye_palais_paix_jardin_face.JPG" alt="국제사법재판소가 있는 헤이그 평화궁" loading="lazy" />
+<figcaption>평화궁에 자리한 국제사법재판소는 북해대륙붕 사건(1969)에서 독일이 등거리 방식을 따를 의무가 없다고 보고 형평의 원칙에 따른 합의에 의한 경계획정을 요구했다.<span class="credit">Velvet, <a href="https://commons.wikimedia.org/wiki/File:La_haye_palais_paix_jardin_face.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ICJ는 11대 6으로, 1958년 협약 제6조의 등거리-특수사정 규칙이 관습국제법의 규칙이 되지 않았으며, 경계획정은 "형평 원칙에 따라 그리고 모든 관련 상황을 고려하여 합의에 의해" 이루어져야 한다고 판시하였다. 법원은 형평한 결과를 달성하기 위한 여러 관련 요소를 확인하였으며, 해안의 일반적 형태, 대륙붕 지역의 물리적 및 지질학적 구조, 자연적 연장 원칙을 포함한다.
 

@@ -4,7 +4,8 @@ name: "《民法大全》：历史法律比较"
 date: "2026-03-16"
 nationality: "历史研究"
 occupation: ["法律史", "比较法", "罗马法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Mosaic_of_Justinian_I_-_San_Vitale_-_Ravenna_2016.jpg/1280px-Mosaic_of_Justinian_I_-_San_Vitale_-_Ravenna_2016.jpg"
+imageCredit: "José Luiz Bernardes Ribeiro, <a href=\"https://commons.wikimedia.org/wiki/File:Mosaic_of_Justinian_I_-_San_Vitale_-_Ravenna_2016.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corpus_Juris_Civilis"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-16"
 
 美索不达米亚的法律汇编——乌尔纳木、利皮特-伊什塔尔、埃什嫩那、汉谟拉比——是王室产物，由各个君主作为其正义和虔诚的表达而颁布。它们不是对现有法学家意见的汇编（如《学说汇纂》那样），而是王室诏令，可能更多地作为法律的理想化陈述，而非现代意义上具有约束力的成文法典。让·博特罗（Jean Bottero，"《汉谟拉比法典》"，载于《美索不达米亚：文字、推理与众神》，1992年）发起的、雷蒙德·韦斯特布鲁克（Raymond Westbrook，"什么是圣约法典？"，载于《圣经法和楔形文字法的理论与方法》，1994年）进一步阐发的学术争论——即这些文本是否在任何有意义的层面上构成"法典"——至今仍在继续。《民法大全》在性质上截然不同：它是对现有法律材料的有意识的系统汇编——跨越数百年的帝国法令（《法典》）、历代职业法学家积累的智慧（《学说汇纂》）以及教学综合（《法学阶梯》）——在帝国权威下统一，但其实质内容源自丰富的法学传统。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Code_of_Hammurabi_%28Louvre_Sb_8%29-31434550325.jpg/1280px-Code_of_Hammurabi_%28Louvre_Sb_8%29-31434550325.jpg" alt="卢浮宫的《汉穆拉比法典》石碑" loading="lazy" />
+<figcaption>卢浮宫藏《汉穆拉比法典》石碑，是作为王权特权的法典编纂的早期范例。<span class="credit">Fred Romero, <a href="https://commons.wikimedia.org/wiki/File:Code_of_Hammurabi_(Louvre_Sb_8)-31434550325.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 法学学术：抄写员与法学家
 
 美索不达米亚的法律文化产生了一个训练有素的抄写员（tupsharru）阶层，他们抄写、研究并可能适用法律文本，但并未发展出罗马法所特有的那种自主性法学传统。巴比伦的抄写员学校（edubba）以法律程式训练学生，数以千计的留存练习合同和司法记录即为明证，但不存在美索不达米亚版的罗马法学文献——即《学说汇纂》所保存的答复、评注和系统论著。这一差异反映了一个根本性的结构区别：美索不达米亚法律是王室法律，由身为王室任命者的法官（dayyanum）适用，而罗马法则通过裁判官、法学家和（后来的）皇帝之间的互动发展而来，形成了一个多层次的体系，查士丁尼的法典化力图将其协调统一。
@@ -48,6 +54,11 @@ lastUpdated: "2026-03-16"
 ### 《学说汇纂》（潘德克吞）
 
 《学说汇纂》是《民法大全》的知识核心。它保存了39位具名法学家跨越约四个世纪的著述片段，从昆图斯·穆齐乌斯·斯凯沃拉（卒于公元前82年）到赫尔莫格尼安（活跃于约公元295年），但绝大部分材料来自公元426年《引用法》赋予拘束力权威的五位法学家：帕皮尼安（卒于公元212年）、保罗（活跃于约公元200年）、乌尔比安（卒于公元228年）、莫德斯提努斯（活跃于约公元250年）和盖尤斯（活跃于约公元160年）。仅乌尔比安一人就约占《学说汇纂》内容的三分之一。委员会被授权修改原文以消除矛盾和时代错误（即所谓的"窜改"），这一做法从16世纪人文主义法学家到潘德克吞学派系统性的窜改排查，再到托尼·奥诺雷（Tony Honore，《特里波尼安》，1978年）和大卫·约翰斯顿（David Johnston，《语境中的罗马法》，1999年）等当代学者更为审慎的研究方法，产生了大量学术文献。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Florence%2C_Biblioteca_Medicea_Laurenziana_Ms_Littera_Florentina_%28Codex_Florentinus%29_fol._27r_Digest_quoting_Gaius_institutes_liber_I_on_free_men_and_slaves.jpg/1280px-Florence%2C_Biblioteca_Medicea_Laurenziana_Ms_Littera_Florentina_%28Codex_Florentinus%29_fol._27r_Digest_quoting_Gaius_institutes_liber_I_on_free_men_and_slaves.jpg" alt="《学说汇纂》佛罗伦萨抄本的一页" loading="lazy" />
+<figcaption>现藏于佛罗伦萨美第奇-洛伦佐图书馆的六世纪《学说汇纂》抄本Littera Florentina（Codex Florentinus）的一页。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Florence,_Biblioteca_Medicea_Laurenziana_Ms_Littera_Florentina_(Codex_Florentinus)_fol._27r_Digest_quoting_Gaius_institutes_liber_I_on_free_men_and_slaves.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 《法学阶梯》
 
@@ -70,6 +81,11 @@ lastUpdated: "2026-03-16"
 ### 法学教育：博洛尼亚与科举考试
 
 《民法大全》在中世纪欧洲的继受创造了以研习查士丁尼文本为核心的专业法学教育。博洛尼亚的注释学派（伊尔内里乌斯、阿库修斯）和评注学派（巴尔托鲁斯、巴尔杜斯）发展了精密的文本解释、交叉引用和系统分析方法，产生了"共同法"（ius commune）——欧洲各地学识渊博的法学家共享的普通法。在东亚，法律知识作为科举考试制度的一部分受到检验，但它嵌入在更广泛的儒学课程之中，而非构成一门自主学科。明清两朝设有专门的法律官员（刑名之吏），但法律专业知识在东亚从未获得与欧洲法学家同等的社会地位，这种差异部分可追溯到儒家对法（fa）低于德治（德/礼）的看法。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Archiginnasio_di_Bologna.jpg/1280px-Archiginnasio_di_Bologna.jpg" alt="博洛尼亚的阿奇吉纳西奥宫" loading="lazy" />
+<figcaption>博洛尼亚的阿奇吉纳西奥宫，建于十六世纪，供复兴《民法大全》研究的博洛尼亚大学使用。<span class="credit">Anita.malina, <a href="https://commons.wikimedia.org/wiki/File:Archiginnasio_di_Bologna.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 系统化雄心的比较
 
@@ -99,9 +115,19 @@ lastUpdated: "2026-03-16"
 
 11世纪末在比萨或阿马尔菲"重新发现"《学说汇纂》的完整手稿（即所谓的《佛罗伦萨抄本》，现藏于佛罗伦萨美第奇-洛伦佐图书馆，无编号手稿）以及伊尔内里乌斯（活跃于约1088-1130年）在博洛尼亚开始系统教学，彻底改变了欧洲法律文化。注释学派（伊尔内里乌斯、"四博士"——布尔加鲁斯、马丁努斯、胡果、雅各布斯——以及以阿库修斯的《标准注释》约1230年完成为顶峰）和评注学派或后注释学派（巴尔托鲁斯·德·萨索费拉托，卒于1357年；巴尔杜斯·德·乌巴尔迪斯，卒于1400年）创造了以查士丁尼文本为基础的泛欧法律科学。这种"共同法"（ius commune）——学识法学家的普通法——补充并逐渐取代了欧洲大陆大部分地区的地方习惯法。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Luigi_Serra_-_Irnerio_che_glossa_le_antiche_leggi.jpg/1280px-Luigi_Serra_-_Irnerio_che_glossa_le_antiche_leggi.jpg" alt="路易吉·塞拉所绘《伊尔内留斯注释古代法律》" loading="lazy" />
+<figcaption>路易吉·塞拉《伊尔内留斯注释古代法律》（1886年）。伊尔内留斯在博洛尼亚的讲授开启了中世纪对罗马法的继受。<span class="credit">Luigi Serra, <a href="https://commons.wikimedia.org/wiki/File:Luigi_Serra_-_Irnerio_che_glossa_le_antiche_leggi.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 继受过程
 
 罗马法的继受在不同地区有不同的进程。在神圣罗马帝国，正式继受传统上以1495年帝国最高法院（Reichskammergericht）的设立为标志，该法院要求其一半成员接受过罗马法训练，案件在当地习惯法不适用时依"共同法"（ius commune）裁决。在法国，这一过程更为渐进：南部的成文法地区（pays de droit ecrit）自古以来就保持着罗马法传统，而北部的习惯法地区（pays de droit coutumier）更多依赖习惯法，尽管布尔日的法学家雅克·居雅斯（Jacques Cujas，1522-1590年）和雨果·多内鲁斯（Hugo Donellus，1527-1591年）发展的人文主义法学对最终的法典化产生了深远影响。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Corpus_Iuris_Civilis_%281663%29.jpg/1280px-Corpus_Iuris_Civilis_%281663%29.jpg" alt="1663年印刷版《民法大全》的扉页" loading="lazy" />
+<figcaption>1663年印刷版《民法大全》。附有注释的印刷本将罗马法传播至近代早期欧洲各地。<span class="credit">Yale Law Library, <a href="https://commons.wikimedia.org/wiki/File:Corpus_Iuris_Civilis_(1663).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 教会法与罗马法
 
@@ -120,6 +146,11 @@ lastUpdated: "2026-03-16"
 ### 布莱克斯通与《法学阶梯》
 
 威廉·布莱克斯通的《英格兰法律评论》（1765-1769年），普通法史上影响最大的论著，遵循了查士丁尼《法学阶梯》的组织框架：人法、物法（包括不动产和动产）、私人不法行为（侵权法）和公共不法行为（刑法）。这种对查士丁尼的结构性借鉴，通过数百年欧洲法学学术的中介，表明即使是以独立于罗马法为自豪的普通法，也无法完全摆脱《民法大全》的引力。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/bf/William_Blackstone_by_Thomas_Hamilton_Crawford_after_Joshua_Reynolds.jpg" alt="根据约书亚·雷诺兹原作制作的威廉·布莱克斯通爵士肖像版画" loading="lazy" />
+<figcaption>威廉·布莱克斯通爵士，其《英格兰法释义》（1765-1769年）沿用了查士丁尼《法学阶梯》的结构。<span class="credit">Thomas Hamilton Crawford, after Joshua Reynolds, <a href="https://commons.wikimedia.org/wiki/File:William_Blackstone_by_Thomas_Hamilton_Crawford_after_Joshua_Reynolds.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 历史意义与现代遗产
 

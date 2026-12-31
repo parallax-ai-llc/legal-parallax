@@ -4,7 +4,8 @@ name: "공공장소 촬영: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["미디어법", "프라이버시법", "사진법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg"
+imageCredit: "Gzen92, <a href=\"https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Photography_and_the_law"
 lastUpdated: "2026-03-11"
@@ -103,6 +104,11 @@ lastUpdated: "2026-03-11"
 ### 자기 초상에 대한 권리 (Recht am eigenen Bild)
 
 자기 초상에 대한 권리(Recht am eigenen Bild)는 일반적 인격권의 핵심 구성 요소이다. 이는 공개뿐 아니라 특정 상황에서 촬영 행위 자체에 대해서도 보호한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="카를스루에의 독일 연방대법원(BGH)." loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH).<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 **BGH, 1954년 5월 25일 판결 (Leserbrief):** 연방대법원은 인격권에 자신의 어떤 측면이 대중에게 공개되는지를 결정할 권리가 포함된다고 확립하였다.
 

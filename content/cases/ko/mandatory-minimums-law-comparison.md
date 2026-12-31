@@ -4,7 +4,8 @@ name: "필수적 최저형: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사소송법", "양형법", "형사사법 개혁"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mandatory_minimum_sentence"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 | 강도(제333조) | 3년 이상 징역 |
 | 현주건조물 방화(제164조) | 3년 이상 징역 |
 | 약취·유인(제287조) | 1년 이상 징역 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원" loading="lazy" />
+<figcaption>서울 서초동의 대법원<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 특별형사법
 
@@ -85,9 +91,19 @@ lastUpdated: "2026-03-11"
 | 헤로인 100~1,000g | 5년 | 40년 |
 | 중대 마약 전과 | 적용 가능한 최저형의 2배 | 해당 없음 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/CocaineHydrochloridePowder.jpg/1280px-CocaineHydrochloridePowder.jpg" alt="분말 코카인(염산 코카인)" loading="lazy" />
+<figcaption>분말 코카인(염산 코카인)<span class="credit">An employee of the DEA, <a href="https://commons.wikimedia.org/wiki/File:CocaineHydrochloridePowder.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 크랙-분말 코카인 격차
 
 연방 필수적 최저형에서 가장 비판받은 측면은 1986년 마약남용방지법과 1988년 종합마약남용방지법에 의해 확립된 크랙과 분말 코카인 사이의 100:1 양형 격차였다. 5그램의 크랙 코카인은 500그램의 분말 코카인과 동일한 5년 필수적 최저형을 초래하였다. 크랙 코카인 사용이 흑인 커뮤니티와 불균형적으로 연관되었기에, 이 격차는 연방 양형에서 심각한 인종 격차를 산출하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Rocks_of_crack_cocaine.jpg/1280px-Rocks_of_crack_cocaine.jpg" alt="크랙 코카인. 분말 코카인과의 100:1 비율은 수십 년간 양형 격차를 낳았다" loading="lazy" />
+<figcaption>크랙 코카인. 분말 코카인과의 100:1 비율은 수십 년간 양형 격차를 낳았다<span class="credit">DEA, <a href="https://commons.wikimedia.org/wiki/File:Rocks_of_crack_cocaine.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **2010년 공정양형법:** 격차를 100:1에서 18:1로 축소하여, 5년 최저형의 양 기준을 크랙 5그램에서 28그램으로 상향하였다.
 
@@ -138,6 +154,11 @@ lastUpdated: "2026-03-11"
 - 범죄의 중대성 및 범죄자의 책임과 합리적 관계가 없는 형은 기본법 제1조 제1항의 인간의 존엄을 침해한다
 - 양형에서 사법 재량을 전면 제거하는 입법은 좁게 제한되어야 하며 여전히 비례적 결과를 허용하여야 한다
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="카를스루에의 연방헌법재판소" loading="lazy" />
+<figcaption>카를스루에의 연방헌법재판소<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 독일의 필수적 최저형에 대한 저항
 
 독일 법학계와 사법 실무는 일반적으로 필수적 최저형에 적대적이다. 지배적 견해는 필수적 최저형이 개별화된 양형을 방해하여 책임 원칙(Schuldprinzip)을 위반하고, 비전형적 사례에서 부정의한 결과를 초래하며, 권력분립과 양립하지 않는 방식으로 양형 권한을 사법부에서 입법부로 이전한다고 본다.
@@ -147,6 +168,11 @@ lastUpdated: "2026-03-11"
 ### 유럽인권협약 제3조 -- 현저히 불균형적 형량
 
 **Vinter and Others v. United Kingdom [GC], 사건번호 66069/09, 130/10, 3896/10, 2013년 7월 9일 판결:** 대재판부는 심사 가능성 없는 무기형이 제3조를 위반한다고 판시하였다. 재판소는 제3조가 종신형에 대한 심사 메커니즘을 요구하며, 계속적 구금이 형사정책적 근거에 의해 정당화되는지를 검토할 수 있어야 하고, 이 심사는 형 선고 후 25년 이내에 이루어져야 하며 이후 정기적 심사가 뒤따라야 한다고 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Harkins and Edwards v. United Kingdom, 사건번호 9146/07, 2012년 1월 17일 판결:** 재판소는 필수적 형 자체가 제3조와 양립 불가능한 것은 아니며, 범한 범죄에 비해 현저히 불균형적이지 않은 한 그러하다고 판시하였다. 재판소는 불균형의 정확한 기준을 설정하는 것을 거부하였다.
 

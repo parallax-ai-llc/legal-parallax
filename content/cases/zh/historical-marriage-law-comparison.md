@@ -4,7 +4,8 @@ name: "婚姻法：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "家庭法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Van_Eyck_-_Arnolfini_Portrait.jpg/1280px-Van_Eyck_-_Arnolfini_Portrait.jpg"
+imageCredit: "Jan van Eyck, <a href=\"https://commons.wikimedia.org/wiki/File:Van_Eyck_-_Arnolfini_Portrait.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marriage_law"
 lastUpdated: "2026-03-16"
@@ -65,6 +66,11 @@ Raymond Westbrook的《古巴比伦婚姻法》（*Old Babylonian Marriage Law*�
 
 **财产**：在无夫权婚姻下，配偶的财产保持分离。妻子的嫁妆（dos），由其家族提供，在婚姻期间由丈夫管理，但离婚时须归还（嫁妆返还之诉actio rei uxoriae，后经优士丁尼改革为要式返还之诉actio ex stipulatu）。丈夫可向妻子作出因婚姻而赠与（donatio propter nuptias），与嫁妆相对应。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Lato_breve_di_sarcofago_con_scena_di_Dextrarum_Iunctio_%28Inv._8648%29._Palazzo_Altemps_-FG.jpg/1280px-Lato_breve_di_sarcofago_con_scena_di_Dextrarum_Iunctio_%28Inv._8648%29._Palazzo_Altemps_-FG.jpg" alt="刻有婚礼“右手相握”（dextrarum iunctio）场景的罗马石棺侧板（罗马阿尔腾普斯宫）。" loading="lazy" />
+<figcaption>刻有婚礼“右手相握”（dextrarum iunctio）场景的罗马石棺侧板（罗马阿尔腾普斯宫）。<span class="credit">Fabrizio Garrisi, <a href="https://commons.wikimedia.org/wiki/File:Lato_breve_di_sarcofago_con_scena_di_Dextrarum_Iunctio_(Inv._8648)._Palazzo_Altemps_-FG.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 离婚
 
 罗马离婚非常自由。任一配偶均可通过通知（repudium）单方面解除婚姻，无需理由且无需司法程序。奥古斯都的Lex Iulia de Adulteriis（公元前18年）施加了一些程序要求（须在七名证人面前通知），自君士坦丁起的基督教皇帝试图限制离婚，但在整个古典时期离婚仍相对容易。与中世纪基督教婚姻的不可解除性形成了鲜明对比。
@@ -74,6 +80,11 @@ Raymond Westbrook的《古巴比伦婚姻法》（*Old Babylonian Marriage Law*�
 Lex Iulia de Maritandis Ordinibus（公元前18年）和Lex Papia Poppaea（公元9年）对未婚者和无子者施加惩罚（包括限制继承能力），对有子女的已婚者给予奖励（三子女权ius trium liberorum，授予拥有三个子女者各种特权）。这些法律出于奥古斯都对公民出生率下降的担忧而制定，代表了国家对私人婚姻决定的非凡干预，如塔西佗所报道的那样受到广泛不满（Annales 3.25）。
 
 Susan Treggiari的《罗马婚姻：从西塞罗时代到乌尔比安时代的合法配偶》（*Roman Marriage*，1991年）是标准的现代论述。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Statue-Augustus.jpg/1280px-Statue-Augustus.jpg" alt="罗马首位皇帝奥古斯都的第一门像（梵蒂冈博物馆）。" loading="lazy" />
+<figcaption>罗马首位皇帝奥古斯都的第一门像（梵蒂冈博物馆）。<span class="credit">Till Niermann, <a href="https://commons.wikimedia.org/wiki/File:Statue-Augustus.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 东亚法
 
@@ -163,6 +174,11 @@ James A. Brundage的《中世纪欧洲的法律、性与基督教社会》（*La
 ### 哈德威克勋爵法案（1753年）
 
 1753年《婚姻法》（26 Geo. II, c. 33），通称哈德威克勋爵法案，在英格兰终结了秘密婚姻的教会法教义，要求所有婚姻（犹太教和贵格会仪式除外）由英国国教牧师主持，经公告或许可，在本堂教堂举行，并有证人在场，违者婚姻无效。这是英格兰首部要求有效婚姻须有特定仪式的法令。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Philip_Yorke%2C_1st_Earl_of_Hardwicke_by_Michael_Dahl.jpg/1280px-Philip_Yorke%2C_1st_Earl_of_Hardwicke_by_Michael_Dahl.jpg" alt="推动1753年《婚姻法》的大法官哈德威克伯爵菲利普·约克。" loading="lazy" />
+<figcaption>推动1753年《婚姻法》的大法官哈德威克伯爵菲利普·约克。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Philip_Yorke,_1st_Earl_of_Hardwicke_by_Michael_Dahl.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 改革
 

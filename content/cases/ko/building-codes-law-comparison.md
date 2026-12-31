@@ -4,7 +4,8 @@ name: "건축법규 및 안전기준: 비교법적 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "건설법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Einsturz_historisches_Archiv_K%C3%B6ln-1.jpg/1280px-Einsturz_historisches_Archiv_K%C3%B6ln-1.jpg"
+imageCredit: "Superbass, <a href=\"https://commons.wikimedia.org/wiki/File:Einsturz_historisches_Archiv_K%C3%B6ln-1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Building_code"
 lastUpdated: "2026-03-16"
@@ -83,6 +84,11 @@ lastUpdated: "2026-03-16"
 - **Ghost Ship 창고 화재(캘리포니아주 오클랜드, 2016년 12월 2일, 36명 사망):** 콘서트 중 불법 개조된 창고에서 발생한 화재로 36명이 사망하였다. 조사 결과 건물이 허가 없이 주거 및 행사 용도로 전환되었고, 스프링클러 시스템이 없었으며, 출구가 2개뿐이었음이 밝혀졌다. 건물 관리인(Derick Almena)이 36건의 비자발적 살인죄로 유죄 판결을 받았다.
 - **Hotel New World 붕괴(싱가포르, 1986) 및 미국 법규 개혁에 대한 영향:** 외국의 사건이지만, ICC가 IBC의 연쇄 붕괴 저항 규정을 강화하는 계기가 되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Champlain_Towers_South_%28Surfside%2C_Miami%2C_FL%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" alt="붕괴 전 플로리다주 서프사이드의 챔플레인 타워 사우스" loading="lazy" />
+<figcaption>2021년 6월 부분 붕괴 이전의 플로리다주 서프사이드 챔플레인 타워 사우스. 이 사고 이후 플로리다주는 공동주택의 정기 구조안전 점검을 의무화했다.<span class="credit">Microsoft (via Mapillary), <a href="https://commons.wikimedia.org/wiki/File:Champlain_Towers_South_(Surfside,_Miami,_FL).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -130,6 +136,11 @@ lastUpdated: "2026-03-16"
 - **Oneryildiz v. Turkey (유럽인권재판소 대재판부, 2004, App. No. 48939/99):** 판자촌에 인접한 폐기물 처리장의 메탄 폭발로 39명의 주민이 사망하였다. 재판소는 제2조(생명권) 및 제1의정서 제1조(재산권) 위반을 인정하여, 국가가 위험 활동에 대한 효과적 규제 체계를 시행하고 기존 건축 및 안전 규정을 집행하여야 한다고 확립하였다.
 - **Kolyadenko and Others v. Russia (유럽인권재판소, 2012, App. No. 17423/05):** 저수지의 긴급 방류로 인한 홍수가 주택을 파괴하였다. 재판소는 제2조 위반을 인정하며, 인프라를 유지하고 홍수 취약 지역에 대한 적절한 건축법규를 시행할 국가의 의무를 강조하였다.
 - **Grenfell Tower 조사(영국, 2017-2024):** 유럽인권재판소 사건은 아니지만, Grenfell Tower 화재에 대한 공개 조사(제2단계 보고서, 2024년 9월)는 영국 건축 규제 체계의 체계적 실패를 발견하였다. 이에는 화재 안전 시험 결과를 조작한 외장재 제조업체의 부정직한 행위, 고층건물에 가연성 외장재를 허용한 부적절한 건축 규정, 건축관리기관의 실패, 불충분한 정부 감독이 포함되었다. 이 조사의 결과는 강화된 CPR 집행 및 독립적 시험 체제에 대한 요구를 포함하여 유럽 전역의 건축 안전 개혁에 영향을 미쳤다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="유럽인권재판소 대법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 대법정. 이 글에서 인용한 협약 판례가 이곳에서 선고되었다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

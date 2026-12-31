@@ -4,7 +4,8 @@ name: "Coercion: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Personal Liberty", "Human Rights Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg"
+imageCredit: "Eisensafran, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Coercion"
 lastUpdated: "2026-03-11"
@@ -49,6 +50,11 @@ Korean criminal law distinguishes coercion (강요) from several adjacent offens
 
 The Supreme Court of Korea has developed a broad interpretation of "violence" (폭력) in the context of coercion. In Supreme Court Decision 2006Do734, the court held that "violence" need not be directed at the victim's physical person but includes any exercise of physical force that can restrict the victim's freedom of will or action. This includes blocking a person's path, seizing their belongings, or creating physical conditions that prevent free movement. The court has also held that "intimidation" (협박) in the coercion context is broader than the standalone threat offense, encompassing any communication that could induce fear sufficient to override the victim's free will.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea building in Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea has read &quot;violence&quot; in the coercion offense broadly, as in Supreme Court Decision 2006Do734.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Workplace Coercion
 
 South Korea has increasingly addressed coercion in workplace contexts. The amended Labor Standards Act (근로기준법) and the Serious Accidents Punishment Act (중대재해 처벌 등에 관한 법률) establish employer liability for coercive labor practices. The Anti-Corruption and Civil Rights Commission (국민권익위원회) has developed guidelines addressing coercive conduct by persons in positions of authority, particularly following high-profile cases involving chaebol families who used corporate authority to coerce employees and business partners.
@@ -87,6 +93,11 @@ Coercion also functions as a criminal defense (duress) in U.S. law. Under the co
 
 The distinction between criminal coercion and protected persuasion has generated significant First Amendment litigation. In NAACP v. Claiborne Hardware Co., 458 U.S. 886 (1982), the Supreme Court held that politically motivated boycotts involving speech and peaceful picketing are constitutionally protected, even when accompanied by strong language that might be perceived as coercive. However, the Court distinguished between protected advocacy and "true threats" or actual intimidation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court building in Washington, D.C." loading="lazy" />
+<figcaption>In NAACP v. Claiborne Hardware Co. (1982) the U.S. Supreme Court held that politically motivated boycotts and peaceful picketing are protected speech, not criminal coercion.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -107,6 +118,11 @@ The Bundesgerichtshof (Federal Court of Justice) has developed extensive case la
 
 The definition of "force" (Gewalt) in Section 240 has been one of the most contested issues in German criminal law. The Bundesverfassungsgericht (Federal Constitutional Court) addressed this in the landmark second sit-in decision (BVerfGE 92, 1, 1995), holding that the broad interpretation of "force" as including purely psychological compulsion violated the constitutional principle of legal certainty (Bestimmtheitsgrundsatz) under Article 103(2) of the Grundgesetz. The court ruled that passive sit-in blockades do not constitute "force" within the meaning of Section 240 merely because they create psychological pressure on blocked individuals to stop.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Blockade_leipzig_2004_10_03.jpg" alt="Crowd blocking a street in Leipzig, 2004" loading="lazy" />
+<figcaption>A sit-down street blockade in Leipzig in 2004; since the Bundesverfassungsgericht's second sit-in decision (BVerfGE 92, 1, 1995), purely psychological pressure from such passive blockades is not &quot;force&quot; under Section 240 StGB.<span class="credit">Herder3, <a href="https://commons.wikimedia.org/wiki/File:Blockade_leipzig_2004_10_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Penalty Structure
 
 | Offense | Provision | Penalty |
@@ -125,6 +141,11 @@ A distinctive application of Section 240 in German law involves coercive driving
 ### European Court of Human Rights
 
 The ECHR has addressed coercion primarily through three Convention articles:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>In Gäfgen v. Germany (2010) the Grand Chamber found that police threats of violence used to coerce a suspect violated Article 3 of the Convention.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Article 3 -- Prohibition of Torture and Inhuman Treatment:** The Court has held that coercion by state authorities may amount to inhuman or degrading treatment. In Gäfgen v. Germany [GC] (Application No. 22978/05, 2010), the Grand Chamber found that police threats of physical violence used to coerce a kidnapping suspect into revealing the victim's location violated Article 3, even though the threats were never carried out and were motivated by the urgent need to save the child's life. The Court held that the absolute prohibition of inhuman treatment admits of no exception, regardless of the circumstances or the victim's conduct.
 

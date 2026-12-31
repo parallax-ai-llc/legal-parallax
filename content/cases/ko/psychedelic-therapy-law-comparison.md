@@ -4,7 +4,8 @@ name: "사이키델릭 보조 치료 규제: 다국적 비교 분석"
 date: "2026-03-16"
 nationality: "국제"
 occupation: ["법률 분석", "비교법", "약물 정책"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Psilocybe_semilanceata_6514.jpg"
+imageCredit: "Arp, <a href=\"https://commons.wikimedia.org/wiki/File:Psilocybe_semilanceata_6514.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Psychedelic_therapy"
 lastUpdated: "2026-03-16"
@@ -68,6 +69,11 @@ lastUpdated: "2026-03-16"
 ### FDA 혁신 치료제 지정
 
 FDA는 두 가지 사이키델릭 치료에 혁신 치료제 지정 -- 개발 및 심사 과정을 촉진하는 -- 을 부여하였다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/FDA_Bldg_1_-_Exterior_With_Circle_%285161374950%29.jpg/1280px-FDA_Bldg_1_-_Exterior_With_Circle_%285161374950%29.jpg" alt="메릴랜드주 화이트오크의 미국 식품의약국(FDA) 청사." loading="lazy" />
+<figcaption>메릴랜드주 화이트오크의 미국 식품의약국(FDA) 청사.<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:FDA_Bldg_1_-_Exterior_With_Circle_(5161374950).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 | 물질 | 적응증 | 지정 연도 | 후원사 |
 |------|--------|----------|--------|
@@ -158,6 +164,11 @@ BtMG 부록 III(처방 가능)에 등재된 케타민은 일부 독일 정신과
 
 EU는 사이키델릭 물질에 대한 조화된 정책을 가지고 있지 않으며, 약물 분류와 형사법은 주로 국가 관할에 남아 있다. 그러나 여러 EU 차원의 메커니즘이 관련된다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Vivaldigebouw_2019.10.24_%281%29.jpg/1280px-Vivaldigebouw_2019.10.24_%281%29.jpg" alt="암스테르담의 유럽의약품청(EMA) 본부." loading="lazy" />
+<figcaption>암스테르담의 유럽의약품청(EMA) 본부.<span class="credit">Ceescamel, <a href="https://commons.wikimedia.org/wiki/File:Vivaldigebouw_2019.10.24_(1).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **유럽의약품청 (EMA):** EMA는 사이키델릭 임상시험을 수행하는 후원자에게 과학적 자문을 제공하며, 중앙 절차를 통해 제출되는 향후 사이키델릭 치료 허가 신청을 평가할 것이다. EMA는 과학 회의를 통해 치료적 사이키델릭 분야에 관여하였으며, 치료 환경의 역할을 포함한 사이키델릭 보조 치료의 규제적 과제에 관한 고려사항을 발표하였다.
 
 **EU 임상시험 규정 (536/2014):** EU 회원국에서의 사이키델릭 임상시험은 EU 임상시험정보시스템(CTIS)을 통해 제출되는 이 규정에 따라 수행된다. 일반적으로 대규모 다기관 시험을 필요로 하는 사이키델릭 연구에 있어 CTR의 다국적 시험 촉진 규정이 특히 관련된다.
@@ -167,6 +178,11 @@ EU는 사이키델릭 물질에 대한 조화된 정책을 가지고 있지 않�
 ### ECtHR과 약물 정책
 
 ECtHR은 약물 정책 문제에서 일반적으로 국가에 넓은 재량의 여지를 부여하였다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Pagnon v. France (Application No. 61087/16, 2022년 1월 11일 결정):** 법원은 제9조(종교의 자유)와 제8조(사생활 존중에 대한 권리)에 따른 프랑스의 아야와스카(DMT 함유) 금지에 대한 이의를 부적법 각하하였으며, 신청인의 권리에 대한 간섭이 공중 보건 및 공공 안전 예외에 의해 정당화된다고 판시하였다. 법원은 금지가 정당한 목적을 추구한다고 인정하였으나 엄격한 필요성 분석을 요구하지는 않았다.
 

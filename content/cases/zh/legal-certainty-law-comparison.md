@@ -4,7 +4,8 @@ name: "法的安定性（Rechtssicherheit）：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "宪法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG"
+imageCredit: "Guido Radig at German Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legal_certainty"
 lastUpdated: "2026-03-16"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-16"
 ### 宪法框架
 
 韩国宪法法院从法治国原则中推导出法的安定性原则，主要定位于《宪法》第1条（民主共和国）、第10条（人的尊严和追求幸福的权利）以及宪法的整体结构：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="位于首尔的韩国宪法法院大楼" loading="lazy" />
+<figcaption>位于首尔的韩国宪法法院大楼。<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **宪法法院裁定 92Hun-Ka8（1994年）：** 法院确立，法治国原则（법치국가원리）不仅要求形式法治（법률에 의한 행정），还要求实质法治，包括法的安定性、比例原则和基本权利保护。
 
@@ -69,6 +75,11 @@ lastUpdated: "2026-03-16"
 ### 模糊性原则
 
 确保法律明确性的美国主要机制是源自正当程序条款的模糊性原则：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="位于华盛顿特区的美国联邦最高法院大楼" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦最高法院大楼。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Connally v. General Construction Co.案（269 U.S. 385，1926年）：** "一项法律，以如此模糊的措辞禁止或要求某种行为，以致具有普通智识的人必然需要猜测其含义并对其适用产生分歧，则违反了正当程序的首要要求。"
 
@@ -118,6 +129,11 @@ lastUpdated: "2026-03-16"
 
 **1. Bestimmtheitsgebot（法律确定性要求）：**
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Kernwasser_Wunderland_-_Schneller_Br%C3%BCter_Kalkar_%280746%29.jpg/1280px-Kernwasser_Wunderland_-_Schneller_Br%C3%BCter_Kalkar_%280746%29.jpg" alt="从未投入运行的卡尔卡快中子增殖反应堆,即关于立法明确性的卡尔卡第一案所涉对象" loading="lazy" />
+<figcaption>从未投入运行的卡尔卡快中子增殖反应堆,即关于立法明确性的卡尔卡第一案所涉对象。<span class="credit">Raimond Spekking, <a href="https://commons.wikimedia.org/wiki/File:Kernwasser_Wunderland_-_Schneller_Br%C3%BCter_Kalkar_(0746).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 该要素要求法律必须足够精确，使公民能够理解其义务：
 
 **BVerfGE 49, 168（Kalkar I案，1978年）：** 法院审查了立法授权的具体性要求（Wesentlichkeitstheorie），裁定立法机关必须自行决定所有对实现基本权利"本质性"的事项，不得在未提供充分指导的情况下将这些决定委托给行政机关。
@@ -160,6 +176,11 @@ lastUpdated: "2026-03-16"
 
 欧洲人权公约要求对有限制条件的权利（第8至11条）的干预须"由法律规定"。法院已将该要求发展为实质性的法的安定性原则：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Sunday Times v. United Kingdom案（申请号6538/74，1979年）：** 法院确立"由法律规定"要求：
 1. **可获取性：** 法律必须充分可获取——公民必须能够获得适用于特定案件的法律规则的指引。
 2. **可预见性：** 法律必须以足够的精确性予以制定，使公民能够规范其行为——公民必须能够在合理程度上预见特定行为可能产生的后果。
@@ -179,6 +200,11 @@ lastUpdated: "2026-03-16"
 ### 欧盟法的安定性
 
 **一般原则：** 欧盟法院承认法的安定性为欧盟法的一般原则，要求欧盟立法在其适用中必须明确、精确和可预测：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="位于卢森堡的欧盟法院" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。<span class="credit">Cédric Puisney from Brussels, Belgium, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Amministrazione delle Finanze v. Salumi案（联合案件66、127和128/79，1980年）：** 法院确认"法的安定性原则是共同体法律秩序的组成部分"，且"一般而言，法的安定性原则排除共同体措施在其公布之前的时间点生效。"
 

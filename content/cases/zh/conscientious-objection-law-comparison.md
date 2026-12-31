@@ -4,7 +4,8 @@ name: "良心拒服兵役：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["军事法", "人权法", "宪法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Wehrdienst_Zivildienst.jpg"
+imageCredit: "Stefan Reitzner ( de:User:Xy01 ), <a href=\"https://commons.wikimedia.org/wiki/File:Wehrdienst_Zivildienst.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Conscientious_objector"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ lastUpdated: "2026-03-11"
 ### 宪法法院裁定（2018年）
 
 2018年6月28日，宪法法院在裁定2011헌바379等案中裁定缺乏替代服役条款违反宪法。法院认定，虽然国家在国防方面有正当利益，但完全否认任何兵役替代方案不成比例地侵害了《宪法》第19条保障的良心自由（양심의 자유）。法院命令国民议会在2019年12月31日前制定替代服役立法。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="位于首尔的韩国宪法法院大楼" loading="lazy" />
+<figcaption>2018年6月28日，韩国宪法法院裁定未为良心拒服兵役者设置替代役制度违宪。<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 裁定的关键要素：
 - 法院明确承认基于真诚宗教或个人信念的良心拒服兵役构成受保护的良心自由行使
@@ -76,6 +82,11 @@ lastUpdated: "2026-03-11"
 ### 最高法院的扩展
 
 **United States v. Seeger, 380 U.S. 163 (1965)：** 最高法院全体一致扩大了"宗教信仰和训练"的法定定义，裁定检验标准是"一个人的特定信仰是否真诚且有意义，在其持有者的生活中占据着与明确符合豁免条件的正统上帝信仰相当的地位"。法院授予Daniel Seeger良心拒服者身份，他表达了"对上帝存在的怀疑或不信"但持有对战争的深刻良心疑虑。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="黄昏时分的美国最高法院大楼" loading="lazy" />
+<figcaption>美国最高法院在United States v. Seeger案（1965年）和Welsh v. United States案（1970年）中将良心拒服兵役者身份扩展至传统宗教信仰之外。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Welsh v. United States, 398 U.S. 333 (1970)：** 法院进一步扩展了良心拒服者资格，裁定在登记者生活中发挥宗教功能的深刻道德、伦理或宗教信仰符合豁免条件，即使登记者不将其信仰定性为"宗教性的"。多数意见实际上取消了反对战争必须源于对至高存在信仰的要求。
 
@@ -128,6 +139,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院
 
 **Bayatyan v. Armenia（申诉号23459/03，大审判庭2011年7月7日判决）：** 大审判庭以16票对1票，在历史性地推翻先前判例法中裁定，亚美尼亚在缺乏真正民间替代服役的情况下，因拒绝服兵役而对一名耶和华见证人定罪并监禁违反了《公约》第9条（思想、良心和宗教自由）。法院推翻了此前以Autio v. Finland (1991)等裁决为代表的方法，此前认为第9条不保障良心拒服兵役权。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>自Bayatyan v. Armenia案（2011年）以来，欧洲人权法院将对兵役的良心拒绝视为受公约第9条保护。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 关键认定：
 - 反对服兵役，当其动机来自服役义务与个人良心或深刻信念之间严重且不可克服的冲突时，构成具有足够说服力、严肃性、一致性和重要性的信念，足以援引第9条的保障

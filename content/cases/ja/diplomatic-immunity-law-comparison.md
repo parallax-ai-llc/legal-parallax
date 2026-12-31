@@ -4,7 +4,8 @@ name: "外交特権免除：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["国際法", "外交関係", "主権免除"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/CD_diplomatic_license_plate_on_a_car.jpg/1280px-CD_diplomatic_license_plate_on_a_car.jpg"
+imageCredit: "Ivan Radic, <a href=\"https://commons.wikimedia.org/wiki/File:CD_diplomatic_license_plate_on_a_car.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Diplomatic_immunity"
 lastUpdated: "2026-03-11"
@@ -94,6 +95,11 @@ lastUpdated: "2026-03-11"
 
 **リビア大使館占拠への類似事案：** ドイツはVCDR第22条に基づく使節団施設の不可侵を適用し、外交施設に関する事件に対処してきた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Kleiner_Tiergarten_von_oben.jpg" alt="2019年のティーアガルテン殺人事件の現場となったベルリン・モアビットのクライナー・ティーアガルテン公園" loading="lazy" />
+<figcaption>2019年のティーアガルテン殺人事件の現場となったベルリン・モアビットのクライナー・ティーアガルテン公園<span class="credit">Maria Krüger, <a href="https://commons.wikimedia.org/wiki/File:Kleiner_Tiergarten_von_oben.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
+
 ### 雇用紛争と欧州人権裁判所
 
 ドイツの労働裁判所（Arbeitsgerichte）は、外国大使館の現地職員が提起した雇用紛争における外交特権免除の問題に取り組んできた。欧州人権裁判所のCudak v. LithuaniaおよびSabeh El Leil v. Franceの判決に従い、ドイツの裁判所は雇用問題における包括的免除が第6条ECHRと矛盾する可能性があることをますます認識するようになった。連邦労働裁判所（Bundesarbeitsgericht）は、非外交的機能に関する雇用事例において免除の制限的解釈を適用している。
@@ -113,6 +119,11 @@ lastUpdated: "2026-03-11"
 
 VCDR（1961年）およびVCCR（1963年）は外交特権免除の主要な国際法枠組みを形成する。VCDRの主要規定には以下が含まれる：第22条（使節団施設の不可侵）、第29条（外交官の身体の不可侵）、第31条（刑事、民事、および行政裁判管轄権からの免除）、第32条（派遣国による免除の放棄）、および第41条（外交官の受入国の法律を尊重する義務）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Vienna_Convention_on_Diplomatic_Relations.png/1280px-Vienna_Convention_on_Diplomatic_Relations.png" alt="外交関係に関するウィーン条約（1961年）の締約国" loading="lazy" />
+<figcaption>外交関係に関するウィーン条約（1961年）の締約国<span class="credit">Alinor ( talk ), <a href="https://commons.wikimedia.org/wiki/File:Vienna_Convention_on_Diplomatic_Relations.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 欧州人権裁判所
 
 欧州人権裁判所は、外交特権免除と第6条ECHRに基づく司法へのアクセスの関係について重要な判例法を発展させてきた。
@@ -122,6 +133,11 @@ VCDR（1961年）およびVCCR（1963年）は外交特権免除の主要な国�
 **Sabeh El Leil v. France (Application No. 34869/05, Grand Chamber Judgment of June 29, 2011)：** 大法廷は、フランスの裁判所がパリのクウェート大使館の元主任会計士による雇用請求を審理する管轄権を拒否した事例で第6条第1項の違反を認定した。裁判所は、非外交的機能を遂行する現地採用大使館職員に関する雇用紛争は一般に免除により排除されるべきではないと改めて確認した。
 
 **Radunović and Others v. Montenegro (Applications Nos. 45197/13, 53000/13, and 73404/13, Judgment of October 25, 2016)：** 裁判所はCudakおよびSabeh El Leilのアプローチを確認し、モンテネグロの裁判所が免除を理由に大使館現地職員の雇用請求を却下した事例で違反を認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU特権免除
 

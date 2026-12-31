@@ -4,7 +4,8 @@ name: "Wage Theft: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Labor Law", "Criminal Law", "Worker Protection"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_7.jpg/1280px-Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_7.jpg"
+imageCredit: "US Department of Labor, <a href=\"https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington,_D.C._-_7.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wage_theft"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Wage theft -- the illegal practice of employers failing to pay workers their leg
 ### Legal Framework
 
 South Korea's approach to wage theft is distinctive in its reliance on criminal sanctions as the primary enforcement mechanism, reflecting the historical severity of wage non-payment in the Korean economy.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG/1280px-Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG" alt="Ministry of Employment and Labor building in South Korea" loading="lazy" />
+<figcaption>South Korea’s Ministry of Employment and Labor, whose labor inspectors handle unpaid wage complaints under the Labor Standards Act.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Employment_&_Labor_(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Labor Standards Act Provisions
 
@@ -156,6 +162,11 @@ The 2018 revision of the Posted Workers Directive strengthened equal treatment p
 ### European Labour Authority (ELA)
 
 Established by Regulation (EU) 2019/1149 and operational since 2019, the ELA facilitates cooperation between national labor authorities on cross-border enforcement, coordinates joint inspections (conducting 58 joint inspections in 2023), mediates disputes between national authorities, and supports the fight against undeclared work and wage fraud.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Landererova_12_02.jpg/1280px-Landererova_12_02.jpg" alt="Landererova 12 office building in Bratislava" loading="lazy" />
+<figcaption>Landererova 12 in Bratislava, seat of the European Labour Authority, which coordinates cross-border labour inspections.<span class="credit">Wizzard, <a href="https://commons.wikimedia.org/wiki/File:Landererova_12_02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Insolvency Protection Directive (2008/94/EC)
 

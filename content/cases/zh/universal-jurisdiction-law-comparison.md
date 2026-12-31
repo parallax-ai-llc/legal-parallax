@@ -4,7 +4,8 @@ name: "普遍管辖权：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["国际法", "刑法", "人权法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/The_Hague_International_Criminal_Court_building_seen_from_Maurits_Kiekpad.jpg/1280px-The_Hague_International_Criminal_Court_building_seen_from_Maurits_Kiekpad.jpg"
+imageCredit: "Ymblanter, <a href=\"https://commons.wikimedia.org/wiki/File:The_Hague_International_Criminal_Court_building_seen_from_Maurits_Kiekpad.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Universal_jurisdiction"
 lastUpdated: "2026-03-11"
@@ -126,6 +127,11 @@ lastUpdated: "2026-03-11"
 
 ECtHR主要通过公平审判权（第6条）、刑法合法性（第7条）和自由权（第5条）的视角处理普遍管辖权。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/European_Court_of_Human_Rights_%28ECtHR%29-_Court_room.jpg/1280px-European_Court_of_Human_Rights_%28ECtHR%29-_Court_room.jpg" alt="斯特拉斯堡欧洲人权法院的审判庭。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">CherryX, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights_(ECtHR)-_Court_room.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Jorgic诉德国（申请号74613/01，2007年7月12日判决）：** 法院维持了德国对Nikola Jorgić的种族灭绝起诉行使普遍管辖权，Nikola Jorgić是波斯尼亚塞族人，因在波斯尼亚犯下的种族灭绝行为被德国法院定罪。法院认为不违反第6条第1款（管辖权的行使基于国际法承认的普遍管辖权原则）或第7条（申请人的定罪并非不可预见）。
 
 **Ould Dah诉法国（申请号13113/03，2009年3月17日决定）：** 法院宣布一位毛里塔尼亚陆军军官就其在毛里塔尼亚酷刑行为被法国法院缺席定罪的投诉不可受理。法院认为法国根据《禁止酷刑公约》行使普遍管辖权是可预见的，起诉并未违反第6条或第7条。
@@ -139,6 +145,11 @@ ECtHR主要通过公平审判权（第6条）、刑法合法性（第7条）和�
 ### 比利时的普遍管辖权经验
 
 比利时的经验为普遍管辖权的政治限制提供了一个警示故事。《关于压制严重违反国际人道法的法律》（1993年，1999年修订）建立了世界上最广泛的普遍管辖权框架之一，允许起诉国际罪行，无论与比利时存在任何联系。该法导致对许多世界领导人提出投诉，包括美国国防部长Donald Rumsfeld、以色列总理Ariel Sharon和刚果总统Laurent-Désiré Kabila。在《2000年4月11日逮捕令案》（刚果民主共和国诉比利时）中，国际法院于2002年裁定比利时针对刚果外交部长Yerodia Ndombasi发出的国际逮捕令违反了现任外交部长的主权豁免。在外交压力下——特别是来自美国的压力，美国威胁将北约总部从布鲁塞尔迁移——比利时在2003年实质性修订了该法，引入联系要求。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Palais_de_Justice_in_Bruxelles.jpg/1280px-Palais_de_Justice_in_Bruxelles.jpg" alt="布鲁塞尔司法宫（Palais de Justice），比利时法院曾在此审理依据1993年普遍管辖权法提起的案件。" loading="lazy" />
+<figcaption>布鲁塞尔司法宫（Palais de Justice），比利时法院曾在此审理依据1993年普遍管辖权法提起的案件。<span class="credit">Franek Vetulani, <a href="https://commons.wikimedia.org/wiki/File:Palais_de_Justice_in_Bruxelles.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

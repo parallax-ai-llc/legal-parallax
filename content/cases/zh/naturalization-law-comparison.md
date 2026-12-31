@@ -4,7 +4,8 @@ name: "入籍归化：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["移民法", "宪法", "国籍法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Immigrants_to_the_United_States_take_the_Oath_of_Allegiance.jpg/1280px-Immigrants_to_the_United_States_take_the_Oath_of_Allegiance.jpg"
+imageCredit: "NASA/Jim Grossmann, <a href=\"https://commons.wikimedia.org/wiki/File:Immigrants_to_the_United_States_take_the_Oath_of_Allegiance.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Naturalization"
 lastUpdated: "2026-03-11"
@@ -153,6 +154,11 @@ USCIS对N-400表格（归化申请）的审理时间因地方办事处而异，�
 
 **入籍测试（Einbürgerungstest）：** 由联邦移民和难民局（BAMF）管理，测试包含33道题（30道一般题+3道州特定题），取自310道题库。申请人须答对至少17道。主题包括德国民主制度、法治、平等、宗教自由和历史事件。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/1948-07-01_German_naturalization_certificate_Willy-Brandt.jpg/1280px-1948-07-01_German_naturalization_certificate_Willy-Brandt.jpg" alt="1948年7月1日维利·勃兰特的德国入籍证书" loading="lazy" />
+<figcaption>1948年7月1日签发的维利·勃兰特德国国籍证书。后来出任总理的勃兰特曾被纳粹政权剥夺国籍。<span class="credit">Sir James, <a href="https://commons.wikimedia.org/wiki/File:1948-07-01_German_naturalization_certificate_Willy-Brandt.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 2024年改革：关键变化
 
 2024年改革代表了德国国籍法的范式转变：
@@ -162,6 +168,11 @@ USCIS对N-400表格（归化申请）的审理时间因地方办事处而异，�
 **历史责任条款：** 2024年改革增加了要求申请人承诺"德国对国家社会主义不义及其后果的特殊历史责任，特别是保护犹太人的生活"。这一条款因反犹主义上升以及将历史意识融入归化程序的愿望而制定。
 
 **客工例外：** 考虑到1960至1970年代抵达德国的老年客工（Gastarbeiter）一代可能在语言测试方面面临困难，改革为能够证明口头德语能力但无正式B1证书的长期居民提供了简化归化途径。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="联邦议院所在的柏林国会大厦" loading="lazy" />
+<figcaption>德国联邦议院（Bundestag）所在的柏林国会大厦。<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 统计数据
 
@@ -194,6 +205,11 @@ USCIS对N-400表格（归化申请）的审理时间因地方办事处而异，�
 
 **Usmanov诉俄罗斯案（申请号43936/18，欧洲人权法院，2020年12月22日）：** 法院认定俄罗斯当局以申请人提供虚假信息为由撤销归化，未提供充分的程序保障或比例性评估，违反了第八条。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡欧洲人权法院人权大楼" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 欧盟法院与欧盟公民身份
 
 欧盟法院发展了一系列判例法，确立了成员国影响欧盟公民身份的国籍决定须受欧盟法律约束：
@@ -203,6 +219,11 @@ USCIS对N-400表格（归化申请）的审理时间因地方办事处而异，�
 **Tjebbes案（Case C-221/17, 2019）：** 因长期居住在国外而自动丧失国籍，必须允许个案比例性审查。
 
 **JY诉维也纳州政府案（Case C-118/20, 2022）：** 在申请人已放弃原国籍后拒绝其归化申请，如导致事实上的无国籍和丧失欧盟公民身份前景，必须接受比例性审查。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="卢森堡欧洲联盟法院" loading="lazy" />
+<figcaption>位于卢森堡基希贝格高原的欧洲联盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧盟长期居民
 

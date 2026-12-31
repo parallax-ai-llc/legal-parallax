@@ -4,7 +4,8 @@ name: "환경영향평가: 다국적 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["환경법", "행정법", "계획법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Saemangeum_seawall.JPG/1280px-Saemangeum_seawall.JPG"
+imageCredit: "Kussy, <a href=\"https://commons.wikimedia.org/wiki/File:Saemangeum_seawall.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en\">CC BY-SA 2.1 jp</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Environmental_impact_assessment"
 lastUpdated: "2026-03-11"
@@ -88,6 +89,11 @@ lastUpdated: "2026-03-11"
 
 **Robertson v. Methow Valley Citizens Council, 490 U.S. 332 (1989):** 대법원은 NEPA가 기관에 환경적으로 바람직한 대안을 채택하도록 요구하지 않는 절차적 법률이며 -- 환경적 결과가 의사결정 과정에서 고려되도록 요구할 뿐이라고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Calvert Cliffs' Coordinating Committee v. AEC, 449 F.2d 1109 (D.C. Cir. 1971):** NEPA가 기관에 단순히 문서를 작성하는 것이 아니라 환경 영향을 고려할 실질적 의무를 부과한다고 확립한 선도적 판례이다.
 
 ## 독일
@@ -120,6 +126,11 @@ UVPG 제3편은 환경에 중대한 영향을 미칠 가능성이 있는 계획�
 
 EU EIA 지침은 기본적 체계를 확립한다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩." loading="lazy" />
+<figcaption>브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **부속서 I 사업:** 정유 시설, 300MW 이상 열발전소, 고속도로, 공항, 화학 시설, 폐기물 처분 시설 등 대규모 사업에 대한 의무적 EIA.
 
 **부속서 II 사업:** 회원국은 부속서 III의 기준(사업의 특성, 입지 민감도, 잠재적 영향의 특성)을 고려하여 스크리닝을 통해 EIA 필요 여부를 결정해야 한다.
@@ -148,6 +159,11 @@ EU는 2005년 이 협약을 비준하였으며, 그 규정은 EIA 및 전략환�
 
 **Kraaijeveld (C-72/95, 1996):** 법원은 회원국이 잠재적 환경 영향에 관계없이 전체 범주의 사업이 EIA에서 제외되도록 스크리닝 기준치를 높게 설정해서는 안 된다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소." loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Wells (C-201/02, 2004):** 필요한 EIA를 수행하지 않으면 사업의 개발 동의가 정지 또는 취소될 수 있다고 확립하였다.
 
 **Commission v. Ireland (C-215/06, 2008):** 아일랜드가 풍력발전 및 이탄 채취 사업에 대한 EIA 스크리닝을 체계적으로 실시하지 않아 위반으로 인정되었다.
@@ -155,6 +171,11 @@ EU는 2005년 이 협약을 비준하였으며, 그 규정은 EIA 및 전략환�
 ### ECHR와 EIA
 
 **Hatton and Others v. United Kingdom (Application No. 36022/97, 대재판부, 2003):** 히드로 공항 야간 운항 소음에 관한 사건이지만, 대재판부는 제8조가 국가에 의사결정 시 환경 영향을 고려하도록 요구한다고 판시하여 암묵적으로 EIA 절차의 가치를 지지하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 대법정." loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 대법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Taskin and Others v. Turkey (Application No. 46117/99, 2004):** 법원은 터키 당국이 EIA 절차에서 중대한 위험이 확인되었음에도 금광 운영을 허가한 경우 제8조 위반을 인정하여, EIA 절차의 존재가 정당한 기대를 형성한다고 확립하였다.
 

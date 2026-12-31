@@ -4,7 +4,8 @@ name: "矿产权：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["财产法", "自然资源法", "能源法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Oil_pumpjack_in_the_Permian_Basin.jpg/1280px-Oil_pumpjack_in_the_Permian_Basin.jpg"
+imageCredit: "Quintin Soloviev, <a href=\"https://commons.wikimedia.org/wiki/File:Oil_pumpjack_in_the_Permian_Basin.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mineral_rights"
 lastUpdated: "2026-03-11"
@@ -88,6 +89,11 @@ SMCRA (30 U.S.C. Sections 1201-1328)建立了美国法律中最全面的矿山�
 
 德国的采矿法遵循欧陆传统的国家矿产主权(Berghoheit)，其根源可追溯至中世纪德语地区首先确立的王室特权(Bergregal)。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Tagebau_Garzweiler.jpg/1280px-Tagebau_Garzweiler.jpg" alt="北莱茵-威斯特法伦州的加尔茨魏勒褐煤露天矿" loading="lazy" />
+<figcaption>北莱茵-威斯特法伦州的加尔茨魏勒褐煤露天矿<span class="credit">Maya -s-fotografie, <a href="https://commons.wikimedia.org/wiki/File:Tagebau_Garzweiler.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **《联邦矿业法》(Bundesberggesetz, BBergG，1980年)：** BBergG以统一的联邦框架取代了此前各州采矿法的拼凑状态。该法将矿产分为两类：
 
 | 类别 | 所有权 | 示例 | 监管制度 |
@@ -136,6 +142,11 @@ BBergG为自由矿产建立了三级采矿授权制度：
 欧洲人权法院根据公约若干条款处理了与采矿相关的问题：
 
 **Taşkın and Others v. Turkey (申请号46117/99，2004年)：** 法院认定存在违反第8条的情形，因为使用氰化物浸出法的金矿活动威胁到附近居民的健康和环境，而国内当局未能执行下令停止采矿作业的法院裁决。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲人权法院<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Fadeyeva v. Russia (申请号55723/00，2005年)：** 虽然涉及的是钢铁厂而非具体的采矿作业，法院确立了关于国家保护居民免受工业污染的积极义务的重要原则，这些原则直接适用于采矿作业。
 

@@ -4,7 +4,8 @@ name: "गुजारा भत्ता: एक अंतर-क्षेत�
 date: "2026-03-11"
 nationality: "तुलनात्मक"
 occupation: ["पारिवारिक कानून", "नागरिक कानून", "वित्तीय कानून"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg/1280px-NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg"
+imageCredit: "Островский Александр, Киев, <a href=\"https://commons.wikimedia.org/wiki/File:NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alimony"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 दक्षिण कोरिया में पश्चिमी-शैली का गुजारा भत्ता (चालू वैवाहिक भरण-पोषण) प्रणाली नहीं है। तलाक के वित्तीय परिणामों को दो तंत्रों के माध्यम से संबोधित किया जाता है:
 
 **सांत्वना राशि (위자료, नागरिक अधिनियम धारा 843):** दोषी पति/पत्नी को वैवाहिक विघटन से हुई भावनात्मक पीड़ा के मुआवजे के रूप में निर्दोष पति/पत्नी को सांत्वना राशि का भुगतान करने का आदेश दिया जा सकता है। सामान्य राशि 20 से 100 मिलियन KRW तक होती है।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="सियोल के सोचो-गु में स्थित कोरिया का सर्वोच्च न्यायालय।" loading="lazy" />
+<figcaption>सियोल के सोचो-गु में स्थित कोरिया का सर्वोच्च न्यायालय।<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **संपत्ति विभाजन (재산분할, धारा 839-2):** सर्वोच्च न्यायालय (대법원) ने स्थापित किया है कि संपत्ति विभाजन दो कार्य करता है:
 
@@ -73,6 +79,11 @@ lastUpdated: "2026-03-11"
 - 20 वर्ष या कम: 80% से अधिक नहीं
 - 20 वर्ष से अधिक: न्यायालय अनिश्चितकालीन गुजारा भत्ता का आदेश दे सकता है
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="वाशिंगटन डी.सी. में अमेरिकी कांग्रेस का भवन, यूनाइटेड स्टेट्स कैपिटल।" loading="lazy" />
+<figcaption>वाशिंगटन डी.सी. में अमेरिकी कांग्रेस का भवन, यूनाइटेड स्टेट्स कैपिटल।<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Tax Cuts and Jobs Act (2017)
 
 TCJA ने 31 दिसंबर, 2018 के बाद अंतिम तलाक के लिए गुजारा भत्ते की अर्थव्यवस्था को मौलिक रूप से बदल दिया:
@@ -87,6 +98,11 @@ TCJA ने 31 दिसंबर, 2018 के बाद अंतिम तल�
 ### आत्म-जिम्मेदारी का सिद्धांत (Eigenverantwortung)
 
 **धारा 1569 BGB:** तलाक के बाद, प्रत्येक पति/पत्नी अपने भरण-पोषण के लिए स्वयं जिम्मेदार है। केवल तभी जब कोई पति/पत्नी ऐसा करने में असमर्थ है, उसे दूसरे पति/पत्नी से भरण-पोषण का दावा करने का अधिकार है।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="कार्ल्सरूहे में जर्मनी का सर्वोच्च दीवानी और फौजदारी न्यायालय, संघीय न्यायालय (BGH)।" loading="lazy" />
+<figcaption>कार्ल्सरूहे में जर्मनी का सर्वोच्च दीवानी और फौजदारी न्यायालय, संघीय न्यायालय (BGH)।<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### भरण-पोषण के प्रगणित आधार
 
@@ -112,6 +128,11 @@ TCJA ने 31 दिसंबर, 2018 के बाद अंतिम तल�
 - **सामान्य नियम:** लेनदार के अभ्यस्त निवास का कानून (अनुच्छेद 3)।
 - **अपवाद:** अंतिम सामान्य अभ्यस्त निवास का कानून (अनुच्छेद 5)।
 - **कानून का चयन:** पक्ष निर्दिष्ट विकल्पों में से लागू कानून पर सहमत हो सकते हैं (अनुच्छेद 8)।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="स्ट्रासबर्ग में यूरोपीय मानवाधिकार न्यायालय का मानवाधिकार भवन।" loading="lazy" />
+<figcaption>स्ट्रासबर्ग में यूरोपीय मानवाधिकार न्यायालय का मानवाधिकार भवन।<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## तुलनात्मक विश्लेषण
 

@@ -4,7 +4,8 @@ name: "대안적 분쟁해결: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["민사소송", "상사법", "재판접근권"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/25/Peace_Palace_The_Hague_west_and_rear_fa%C3%A7ade.jpg"
+imageCredit: "Anonymous (photographer), <a href=\"https://commons.wikimedia.org/wiki/File:Peace_Palace_The_Hague_west_and_rear_fa%C3%A7ade.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alternative_dispute_resolution"
 lastUpdated: "2026-03-11"
@@ -63,6 +64,11 @@ lastUpdated: "2026-03-11"
 
 미국은 연방, 주, 민간 기관 차원에서 운영되는 전 세계에서 가장 광범위한 ADR 생태계를 보유한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="워싱턴 D.C.의 미국 연방대법원 건물." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 건물.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **연방중재법 (FAA, 9 U.S.C. Section 1 이하, 1925):** FAA는 중재 합의를 선호하는 강력한 연방 정책을 확립한다. 제2조는 중재 합의가 "유효하고, 철회 불가능하며, 집행 가능하되, 계약의 취소를 위해 법 또는 형평에 존재하는 사유에 의해서만 예외"라고 규정한다. 연방대법원은 수십 년에 걸쳐 FAA를 확대 해석하여 소비자, 고용, 법정 청구에 적용하였다.
 
 **주요 연방대법원 중재 판결:**
@@ -83,6 +89,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일의 ADR 체계는 UNCITRAL 모델법 기반 중재, EU 지침 준수 조정, 의무적 화해의 독특한 전통을 결합한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="카를스루에에 있는 독일 최고 민·형사 법원인 연방대법원(BGH)." loading="lazy" />
+<figcaption>카를스루에에 있는 독일 최고 민·형사 법원인 연방대법원(BGH).<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **중재 (ZPO 제1025조-제1066조):** 독일은 1998년 UNCITRAL 모델법을 민사소송법 제10편에 편입하여 채택하였다. 독일중재기관(DIS)이 DIS 중재규칙(2018년 최근 개정)에 따라 중재를 관장하는 주요 중재기관이다.
 
@@ -105,6 +116,11 @@ lastUpdated: "2026-03-11"
 ECHR의 공정한 재판을 받을 권리(제6조)는 의무적 ADR에 한계를 설정한다:
 
 **Deweer v. Belgium (사건번호 6903/75, 1980년 2월 27일):** 법원은 제6조에 따른 법원 접근권이 절대적이지 않으나 제한이 권리의 본질을 침해하지 않고 정당한 목적을 비례적 수단으로 추구하는 한 제한될 수 있다고 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg/1280px-Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg" alt="뉴욕 유엔 본부. 1958년 외국중재판정에 관한 뉴욕협약이 이곳에서 체결되었다." loading="lazy" />
+<figcaption>뉴욕 유엔 본부. 1958년 외국중재판정에 관한 뉴욕협약이 이곳에서 체결되었다.<span class="credit">Jakub Hałun, <a href="https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **의무적 ADR 기준:** ECHR는 다음 조건 하에 법원 절차의 전제조건으로서 의무적 ADR을 허용한다: (1) ADR 절차가 법원 접근의 대체가 아닌 전제조건일 것; (2) 법원 접근을 불합리하게 지연시키지 않을 것; (3) ADR 중 소멸시효가 정지될 것; (4) 불비례적 비용이나 절차적 부담을 부과하지 않을 것.
 

@@ -4,7 +4,8 @@ name: "Foreign Sovereign Immunity: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["International Law", "Civil Procedure", "Sovereign Immunity"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Peace_Palace_The_Hague.jpg/1280px-Peace_Palace_The_Hague.jpg"
+imageCredit: "Iamthestig, <a href=\"https://commons.wikimedia.org/wiki/File:Peace_Palace_The_Hague.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_Sovereign_Immunities_Act"
 lastUpdated: "2026-03-11"
@@ -36,9 +37,19 @@ South Korea does not have a comprehensive statutory framework for foreign sovere
 
 The Supreme Court's decision of December 17, 1998 (대법원 1998. 12. 17. 선고 97다39216 판결) marked Korea's formal adoption of the restrictive theory of sovereign immunity. The Court held that foreign states enjoy immunity from Korean jurisdiction for acts of a sovereign nature (주권적 행위) but not for acts of a private or commercial nature (사법적/상업적 행위). The case involved a contract dispute with a foreign government entity, and the Court applied the distinction between acta jure imperii and acta jure gestionis consistently with international trends.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho-dong, Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-dong, Seoul<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Comfort Women Ruling (2021)
 
 The Seoul Central District Court's decision of January 8, 2021, ordering the Japanese government to pay 100 million KRW each to twelve surviving former comfort women, was one of the most controversial sovereign immunity decisions in recent international legal history. The court held that Japan was not entitled to sovereign immunity because the acts in question -- systematic sexual slavery -- constituted violations of jus cogens (peremptory norms of international law) that could not be shielded by sovereign immunity. The court cited the Italian Ferrini line of cases as precedent.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Japanese_Embassy_in_Seoul_and_watched_from_behind_a_bronze_statue_of_comfort_women.JPG/1280px-Japanese_Embassy_in_Seoul_and_watched_from_behind_a_bronze_statue_of_comfort_women.JPG" alt="The Statue of Peace facing the former Japanese Embassy in Seoul (2012)" loading="lazy" />
+<figcaption>The Statue of Peace facing the former Japanese Embassy in Seoul (2012)<span class="credit">Sakaori, <a href="https://commons.wikimedia.org/wiki/File:Japanese_Embassy_in_Seoul_and_watched_from_behind_a_bronze_statue_of_comfort_women.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 However, the same court reached the opposite conclusion in a subsequent case (April 21, 2021), holding that sovereign immunity barred similar claims by other comfort women plaintiffs, creating an internal jurisprudential inconsistency. Japan refused to participate in the proceedings and rejected the January 2021 judgment.
 
@@ -85,6 +96,11 @@ The FSIA provides several enumerated exceptions to sovereign immunity:
 | Bolivarian Republic of Venezuela v. Helmerich & Payne | 2017 | Expropriation exception requires non-frivolous claim |
 | Rubin v. Islamic Republic of Iran | 2018 | Strict interpretation of attachment immunity exceptions |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The United States Supreme Court Building in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -101,6 +117,11 @@ The ICJ ruled 12-3 that Italy had violated Germany's sovereign immunity by allow
 
 Following the ICJ judgment, Italy's Constitutional Court (Corte Costituzionale, Judgment No. 238/2014) declared that the Italian law implementing the ICJ judgment was unconstitutional, reasserting Italian courts' jurisdiction over German WWII claims. This created a direct tension between ICJ authority and Italian constitutional law. Germany has not sought further enforcement of the ICJ judgment, and the situation remains unresolved.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Domestic Application
 
 | Principle | German Application |
@@ -116,6 +137,11 @@ Following the ICJ judgment, Italy's Constitutional Court (Corte Costituzionale, 
 ### ECtHR Jurisprudence
 
 The ECtHR has addressed the tension between sovereign immunity and Article 6(1) ECHR (right of access to a court) in multiple landmark decisions.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Al-Adsani v. United Kingdom (Application No. 35763/97, Grand Chamber Judgment of November 21, 2001):** The Grand Chamber held, by nine votes to eight, that the UK's grant of sovereign immunity to Kuwait in a civil claim for torture did not violate Article 6(1). The Court recognized that the right of access to a court could be subject to limitations, including those imposed by sovereign immunity, provided the limitations pursue a legitimate aim and are proportionate. The narrow majority and strong dissents (arguing that jus cogens norms should override immunity) made this one of the most debated ECHR decisions.
 

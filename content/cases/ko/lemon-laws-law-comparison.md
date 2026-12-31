@@ -4,7 +4,8 @@ name: "레몬법: 관할권 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["소비자 보호", "자동차법", "상법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/BMW_F10_520d_Black_Sapphire_Metallic_%281%29.jpg/1280px-BMW_F10_520d_Black_Sapphire_Metallic_%281%29.jpg"
+imageCredit: "Damian B Oh, <a href=\"https://commons.wikimedia.org/wiki/File:BMW_F10_520d_Black_Sapphire_Metallic_(1).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lemon_law"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ lastUpdated: "2026-03-11"
 ### 획기적 사례: BMW 엔진 화재 사태(2018)
 
 2018년 BMW 엔진 화재 사태는 한국 레몬법 개혁의 촉매적 사건이었다. 결함 있는 배기가스 재순환(EGR) 밸브로 인해 40대 이상의 BMW 차량(주로 520d 모델)이 화재가 발생했다. 이 사건들은 광범위한 사회적 경각심을 일으켰고 리콜되지 않은 BMW 차량의 도로 운행 금지라는 전례 없는 조치로 이어졌다. BMW코리아는 112억 원의 과징금을 부과받았으며, 이 위기는 자동차 교환·환불 제도의 시행을 가속화했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/BMW_F10_520d_Black_Sapphire_Metallic_%284%29.jpg/1280px-BMW_F10_520d_Black_Sapphire_Metallic_%284%29.jpg" alt="2018년 한국에서 EGR 결함 화재가 가장 많이 일어난 BMW 520d(F10) 모델" loading="lazy" />
+<figcaption>2018년 한국에서 EGR 결함 화재가 가장 많이 일어난 BMW 520d(F10) 모델.<span class="credit">Damian B Oh, <a href="https://commons.wikimedia.org/wiki/File:BMW_F10_520d_Black_Sapphire_Metallic_(4).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 미국
 
@@ -140,6 +146,11 @@ Magnuson-Moss Warranty Act (15 U.S.C. §§2301-2312)는 차량을 포함한 소�
 
 **BGH, VIII ZR 94/13 (2015):** 2회 시도 후에도 수리할 수 없는 결함 있는 디젤 미립자 필터가 있는 차량은 구매자에게 계약 철회 자격을 부여한다고 판시했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="차량 하자 사건을 다루는 제8민사부가 있는 카를스루에의 독일 연방대법원(BGH)" loading="lazy" />
+<figcaption>차량 하자 사건을 다루는 제8민사부가 있는 카를스루에의 독일 연방대법원(BGH).<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **BGH, VIII ZR 234/15 (2016):** 판매자에 의한 하자의 사기적 은폐의 경우 구매자는 추가 이행 기간(Nachfrist) 부여 없이 즉시 철회할 수 있다고 확립했다.
 
 **디젤 배출가스 스캔들 사건:** 폭스바겐 디젤게이트 스캔들(2015)은 수천 건의 독일 법원 사건을 야기했다. BGH는 VIII ZR 225/17 (2020)에서 폭스바겐의 불법 엔진 조작 장치 사용이 BGB 제826조에 따른 고의적 반공서양속 행위(sittenwidrige vorsätzliche Schädigung)에 해당하여 통상적인 담보책임 체계 없이도 구매자에게 손해배상을 청구할 자격을 부여한다고 판시했다.
@@ -169,6 +180,11 @@ BGB 제477조(EU 지침 2019/771 이행)는 인도 후 1년 이내에 하자가 
 ### CJEU 판례
 
 **Quelle AG v. Bundesverband der Verbraucherzentralen (C-404/06, 2008):** 재판소는 적합성 보증에 따라 소비재가 교체되는 경우 판매자가 교체 전 기간 동안의 원래 결함 상품 사용에 대해 소비자에게 비용을 청구할 수 없다고 판시했다. 이 판결은 독일법이 이전에 요구하던 사용 보상을 폐지했기 때문에 차량 담보에 있어 중요했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소.<span class="credit">Cédric Puisney from Brussels, Belgium, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Weber and Putz (Joined Cases C-65/09 및 C-87/09, 2011):** 재판소는 판매자가 결함 상품의 제거 및 교체품 설치 비용을 포함하여 교체의 모든 비용을 부담해야 한다고 판시했다. 판매자는 비례하지 않는 비용만을 이유로 교체를 거부할 수 없으며, 대신 적절한 금액을 분담할 수 있다.
 

@@ -4,7 +4,8 @@ name: "自然法：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史"
 occupation: ["法制史", "比較法", "法哲学"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Carlo_Crivelli_007.jpg/1280px-Carlo_Crivelli_007.jpg"
+imageCredit: "Carlo Crivelli, <a href=\"https://commons.wikimedia.org/wiki/File:Carlo_Crivelli_007.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Natural_law"
 lastUpdated: "2026-03-16"
@@ -39,11 +40,21 @@ lastUpdated: "2026-03-16"
 
 アリストテレス（紀元前384〜322年）は、『ニコマコス倫理学』（V.7、1134b-1135a）において、自然的正義（physikon dikaion）と慣習的正義（nomikon dikaion）を区別し、古代における最も体系的な自然的正義の取扱いを提供した。アリストテレスは、自然的正義は「あらゆる場所で同一の効力を有し、われわれがそれを受け入れるか否かに依存しない」と論じた。『弁論術』（I.13、1373b）において、アリストテレスはソフォクレスの『アンティゴネ』を、人間の法令に優越する「不文にして不変の法」の存在を例証するものとして援用した。アリストテレスの目的論的枠組み――事物はそれに向けられた自然的な目的（テロス）を有するという理解――は、後の自然法理論、特にトマス主義の伝統の基盤となった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg/1280px-%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg" alt="ラファエロ《アテナイの学堂》" loading="lazy" />
+<figcaption>ラファエロ《アテナイの学堂》（1509〜1511年）。中央にプラトンとアリストテレスが立つ。<span class="credit">Raphael, <a href="https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### ストア派哲学とキケロ
 
 ストア派は自然法をアリストテレス的な区別から包括的な宇宙論的教説へと転換した。キティオンのゼノン（紀元前334〜262年頃）、クレアンテス、そして特にクリュシッポスは、宇宙に遍在する普遍的なロゴスの観念を展開し、人間の理性はその断片であるとした。自然に従って生きること（kata physin）が最高の倫理的命令であり、法は正しくは「自然と調和する正しい理性」（recta ratio naturae congruens）と理解された。
 
 マルクス・トゥッリウス・キケロ（紀元前106〜43年）は、比類なき雄弁でストア派の自然法理論をローマの法的伝統に伝えた。『国家論』（De Re Publica、III.22.33）において、キケロは古典的な定式を明確にした：「真の法は自然と調和する正しい理性である。それは普遍的に適用され、不変にして永遠である。それはその命令によって義務へと召喚し、その禁止によって悪行から遠ざける。……この法を変更しようとすることは罪であり、その一部を廃止しようとすることも許されず、これを完全に廃絶することは不可能である。」『法律論』（De Legibus、I.6.18-19）において、キケロは自然法を神と人間が共有する理性的本性に基礎づけ、正義は単に慣習的なものではなく本性そのものに根ざしていると論じた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/M._Tullius_Cicero%2C_Capitoline_Museum%2C_Rome.jpg/1280px-M._Tullius_Cicero%2C_Capitoline_Museum%2C_Rome.jpg" alt="カピトリーノ美術館のキケロ胸像" loading="lazy" />
+<figcaption>ローマ、カピトリーノ美術館のマルクス・トゥッリウス・キケロ胸像。<span class="credit">Wilfredor, <a href="https://commons.wikimedia.org/wiki/File:M._Tullius_Cicero,_Capitoline_Museum,_Rome.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### ローマ法学
 
@@ -58,6 +69,11 @@ lastUpdated: "2026-03-16"
 孔子（紀元前551〜479年）は、礼（禮）を中心とする社会的・道徳的秩序のヴィジョンを明確にした。礼は儀礼的作法、慣習的規範、人間関係の自然な秩序づけを包含する概念である。西洋の自然法と同一ではないが、礼はそれと類似した機能を果たす：すなわち、支配者の命令から独立して存在し、実定法（法 fa）が測られるべき規範的秩序を表している。『論語』（2.3）において、孔子は法と刑罰による統治と徳（de 徳）と礼による統治を有名に対比し、後者のみが真の道徳的変革をもたらすと論じた。
 
 孟子（紀元前372〜289年頃）は、人間の本性の先天的な善性（性善 xing shan）を主張することにより、自然法に最も強い儒教的な対応物を提供した。『孟子』（2A.6）において、孟子はすべての人間が四つの先天的な道徳的萌芽（四端 si duan）を有すると論じた：惻隠の情（仁 ren）、羞悪の情（義 yi）、辞譲の情（礼 li）、是非の情（智 zhi）。妨げられなければ自然に成長する種子のようなこれらの先天的な性向は、人間の本性に書き込まれた自然な道徳法を構成する――西洋とイスラームの自然法およびフィトラの概念との驚くべき並行である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Konfuzius-1770.jpg" alt="孔子の伝統的な肖像" loading="lazy" />
+<figcaption>礼の教えによって東アジアの自然秩序観を形づくった孔子の伝統的な肖像。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Konfuzius-1770.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 新儒教の総合
 
@@ -122,6 +138,11 @@ lastUpdated: "2026-03-16"
 
 フーゴー・グロティウス（1583〜1645年）は伝統的に自然法を世俗化した人物として評価されている。『戦争と平和の法』（De Iure Belli ac Pacis、1625年）において、グロティウスは自然法は「たとえわれわれが――最大の不敬なしには認め得ないことであるが――神は存在しないと仮定したとしても」（etiamsi daremus non esse Deum）その効力を保持するであろうと有名に述べた。この仮説はグロティウスに固有のものではなく（スアレスとリミニのグレゴリウスが同様の議論を展開していた）、グロティウスの自然法の国際関係への体系的適用――戦争と平和の権利、海洋の自由、条約上の義務――は、自然法を出現しつつある国際法秩序の基盤として確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/80/Michiel_Jansz_van_Mierevelt_-_Hugo_Grotius.jpg" alt="ミヒール・ファン・ミーレフェルト画のフーゴー・グロティウス" loading="lazy" />
+<figcaption>ミヒール・ヤンス・ファン・ミーレフェルトが描いたフーゴー・グロティウス。<span class="credit">Michiel Jansz. van Mierevelt, <a href="https://commons.wikimedia.org/wiki/File:Michiel_Jansz_van_Mierevelt_-_Hugo_Grotius.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### プーフェンドルフ、トマジウス、ヴォルフ
 
 サミュエル・フォン・プーフェンドルフ（1632〜1694年）は、『自然法と万民法について』（De Iure Naturae et Gentium、1672年）において、グロティウスの合理主義と道徳的義務の源泉としての神に関する主意主義的強調を結合した包括的な自然法体系を展開した。彼の著作はプロテスタント・ヨーロッパ全域の法学教育の形成に巨大な影響を及ぼした。
@@ -133,6 +154,11 @@ lastUpdated: "2026-03-16"
 ### ロックと自然権
 
 ジョン・ロック（1632〜1704年）は、『統治二論』（Two Treatises of Government、1689年）において、自然法を自然権の理論に転換した。第二論（第II章）において、ロックは自然法に支配される自然状態を想定し、その中ですべての人が生命、自由、財産に対する自然権を有すると述べた。政府は被治者の同意によってのみ存在し、それが保護するために設立された自然権によって制限される。ロックの定式は、自然的義務（近代以前の支配的な枠組み）から自然権への重点の移行において革命的であり、アメリカ独立宣言、ヴァージニア権利章典、そしてリベラルな立憲主義のより広い伝統を直接に形成した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Godfrey_Kneller_-_Portrait_of_John_Locke_%28Hermitage%29.jpg/1280px-Godfrey_Kneller_-_Portrait_of_John_Locke_%28Hermitage%29.jpg" alt="ゴドフリー・ネラー画のジョン・ロック" loading="lazy" />
+<figcaption>ゴドフリー・ネラーが描いたジョン・ロック（1697年）。<span class="credit">Godfrey Kneller, <a href="https://commons.wikimedia.org/wiki/File:Godfrey_Kneller_-_Portrait_of_John_Locke_(Hermitage).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 自然法と実証主義の論争
 
@@ -149,6 +175,11 @@ lastUpdated: "2026-03-16"
 エドワード・コーク卿（1552〜1634年）は、『ボナム医師事件』（Dr. Bonham's Case、1610年、8 Co. Rep. 114a）における有名な格言で自然法を援用した：「議会の法律がコモン・ローの権利と理性に反し、または矛盾し、または履行不可能である場合、コモン・ローはそれを制御し、かかる法律を無効と判断する。」この声明の憲法的意義は今なお議論されているが、アメリカの司法審査の法理に影響を与えた。
 
 ウィリアム・ブラックストン卿（1723〜1780年）は、その『イングランド法釈義』（Commentaries on the Laws of England、1765〜69年、序論、第II節）において、古典的なコモン・ローの自然法的立場を明確にした：「この自然の法は、人類と同じく古くまた神自身によって命じられたものであるから、もとよりその義務においていかなる他のものにも優越する。それは全地球上、すべての国において、すべての時代において拘束力を有し、いかなる人定法もこれに反する場合には効力を有しない。」
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Sir_William_Blackstone_from_NPG.jpg/1280px-Sir_William_Blackstone_from_NPG.jpg" alt="ウィリアム・ブラックストンの肖像" loading="lazy" />
+<figcaption>『イングランド法釈義』（1765〜1769年）の著者ウィリアム・ブラックストン。<span class="credit">Unidentified painter, <a href="https://commons.wikimedia.org/wiki/File:Sir_William_Blackstone_from_NPG.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 20世紀の復興
 

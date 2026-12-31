@@ -4,7 +4,8 @@ name: "医疗卫生体系：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["社会福利", "医疗卫生法", "宪法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Obama_signs_health_care-20100323.jpg"
+imageCredit: "Pete Souza, <a href=\"https://commons.wikimedia.org/wiki/File:Obama_signs_health_care-20100323.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Health_care_system"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-11"
 
 **宪法法院2003Hun-Ba71号决定（2005年）：** 法院认定国民健康保险的强制性质（包括强制缴费要求）不违反财产权（第23条）或契约自由，因为该制度根据国家健康保护义务（第36条第3款）服务于全民医疗卫生获取的根本公共利益。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="位于首尔的韩国宪法法院。" loading="lazy" />
+<figcaption>位于首尔的韩国宪法法院。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ### 挑战
 
 尽管实现了全民覆盖和快速就医，韩国仍面临挑战，包括：与其他全民覆盖体系相比相对较高的自付费用、医生集中于城市地区、人口快速老龄化（预计到2050年老年人口达40%），以及在OECD国家中最低的病床使用率和最高的人均病床数并存。
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-11"
 - 个人强制令（2017年《减税与就业法》将罚款降至0美元）
 - 对拥有50名以上全职雇员的企业实行雇主强制令
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Hubert_H._Humphrey_Building.jpg/1280px-Hubert_H._Humphrey_Building.jpg" alt="位于华盛顿特区的美国卫生与公众服务部总部休伯特·H·汉弗莱大楼。" loading="lazy" />
+<figcaption>位于华盛顿特区的美国卫生与公众服务部总部休伯特·H·汉弗莱大楼。<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Hubert_H._Humphrey_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 关键最高法院判决
 
 | 案件 | 年份 | 裁决要旨 |
@@ -89,6 +100,11 @@ lastUpdated: "2026-03-11"
 | NFIB v. Sebelius | 2012 | ACA个人强制令作为税收合宪；Medicaid扩展不得强制 |
 | King v. Burwell | 2015 | ACA补贴在联邦和州保险交易市场均可获得 |
 | California v. Texas | 2021 | ACA质疑者在强制令罚款降至0美元后缺乏诉讼资格 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="在 NFIB v. Sebelius（2012年）等案中维持《平价医疗法案》的美国联邦最高法院。" loading="lazy" />
+<figcaption>在 NFIB v. Sebelius（2012年）等案中维持《平价医疗法案》的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 未参保人口
 
@@ -132,6 +148,11 @@ lastUpdated: "2026-03-11"
 
 **BVerfGE 115, 25 (2005)——尼古拉斯判决：** 法院认定，《基本法》第2条第2款（身体完整权）结合社会国家原则（第20条第1款）要求法定健康保险为危及生命的疾病提供治疗覆盖，即使不存在常规批准的治疗方案，只要存在非可忽略的治疗获益可能性。该判决为危及生命情况下的医疗覆盖确立了宪法底线。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院（Bundesverfassungsgericht）。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院（Bundesverfassungsgericht）。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权公约/欧盟
 
 ### 欧洲人权法院判例法
@@ -143,6 +164,11 @@ lastUpdated: "2026-03-11"
 **N. v. United Kingdom (申诉号26565/05，大审判庭，2008年5月27日)：** 大审判庭认定将一名HIV阳性个人遣返乌干达（该国的医疗条件较差）不违反第3条，除非申请人"病情危重"且遣返将导致严重、迅速和不可逆转的健康恶化。这为基于医疗获取的第3条主张确立了较高门槛。
 
 **Paposhvili v. Belgium (申诉号41738/10，大审判庭，2016年12月13日)：** 大审判庭显著降低了N. v. UK案的门槛，认定当有充分理由相信遣返将使严重患病者面临"其健康状况严重、迅速和不可逆转的恶化，导致剧烈痛苦或预期寿命的显著缩短"时，第3条可能适用。各国必须评估接收国治疗的可获得性和可及性。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 欧盟跨境医疗指令2011/24/EU
 

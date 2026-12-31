@@ -4,7 +4,8 @@ name: "既判力与判决终局性：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "民事诉讼"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Res_judicata"
 lastUpdated: "2026-03-16"
@@ -95,6 +96,11 @@ lastUpdated: "2026-03-16"
 2. **相同当事人或其利害关系人：** 后续诉讼涉及相同当事人或与其有利害关系的人。
 3. **相同的诉讼请求或诉因：** 后续诉讼涉及相同的诉讼请求，根据交易标准定义为源于同一交易或事件的所有请求。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Inside_the_United_States_Supreme_Court.jpg/1280px-Inside_the_United_States_Supreme_Court.jpg" alt="美国联邦最高法院审判庭。" loading="lazy" />
+<figcaption>美国联邦最高法院审判庭。<span class="credit">Phil Roeder, <a href="https://commons.wikimedia.org/wiki/File:Inside_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **Cromwell v. County of Sac, 94 U.S. 351 (1876)：** 该基础性案例区分了禁止效力（诉讼请求排除效力）和吸收效力（争点排除效力），确立了判决不仅禁止所诉的特定请求，还禁止在先前诉讼中本可提出的所有请求。
 
 **Migra v. Warren City School District Board of Education, 465 U.S. 75 (1984)：** 根据28 U.S.C. Section 1738（充分信任与尊重法），联邦法院必须赋予州法院判决与该判决在作出判决的州法律下相同的排除效力，包括本可提出但未提出的请求，即使未提出的请求属于联邦法律请求。
@@ -151,6 +157,11 @@ lastUpdated: "2026-03-16"
 1. **仅主文具有拘束力：** 判决的主文部分（Tenor）——即法院对是否准许或驳回救济的裁判——具有拘束力。判决理由（Entscheidungsgründe）不具有拘束力。
 2. **限于诉讼标的：** 拘束力仅附着于所裁判的特定诉讼请求（Streitgegenstand），由所请求的救济与事实基础（Lebenssachverhalt）的结合界定。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="位于卡尔斯鲁厄的德国联邦最高法院（Bundesgerichtshof）。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院（Bundesgerichtshof）。<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BGH, BGHZ 157, 47 (2004)：** 联邦最高法院重申，民事判决的拘束力不扩展至判决理由中解决的先决法律问题（Vorfragen），即使这些问题曾被广泛争讼。判决理由中关于过失的认定、所有权的确定或合同条款的解释不排除在涉及不同请求的后续诉讼中重新审理这些争点。
 
 ### 无一般性争点排除效力
@@ -203,6 +214,11 @@ lastUpdated: "2026-03-16"
 
 欧洲人权法院就判决终局性作为法治要素和《公约》第6条项下公正审判权的组成部分发展了重要判例。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Brumarescu v. Romania [GC], Application No. 28342/95, Judgment of October 28, 1999：** 大审判庭认为，总检察长通过非常上诉撤销终局判决违反了第6条第1款所固有的法律确定性原则。法院指出："法治的基本方面之一是法律确定性原则，该原则尤其要求，当法院最终裁定了一个争议时，其裁决不应受到质疑。"
 
 **Ryabykh v. Russia, Application No. 52854/99, Judgment of July 24, 2003：** 法院认为，监督审查程序允许撤销终局判决并将案件发回重新审理构成违约。上级法院撤销具有拘束力的司法裁决的权力必须仅用于纠正根本性缺陷。
@@ -225,6 +241,11 @@ lastUpdated: "2026-03-16"
 
 - **第36条：** 在一成员国作出的判决应在其他成员国获得承认，无需任何特别程序（自动承认）。
 - **第45条（拒绝事由）：** 在以下情况下可拒绝承认：(a) 明显违反公共政策；(b) 被告未获得充分时间安排答辩的送达；(c) 与被请求国同一当事人之间的判决不可调和；(d) 与另一成员国或第三国涉及同一诉因的较早判决不可调和。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Sign_in_front_of_the_CJEU_complex_March_2023.png" alt="位于卢森堡的欧盟法院。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。<span class="credit">Luxofluxo, <a href="https://commons.wikimedia.org/wiki/File:Sign_in_front_of_the_CJEU_complex_March_2023.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

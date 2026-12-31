@@ -4,7 +4,8 @@ name: "反腐败法：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "反腐败"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Central_Commission_for_Discipline_Inspection_%2820230415142907%29.jpg/1280px-Central_Commission_for_Discipline_Inspection_%2820230415142907%29.jpg"
+imageCredit: "N509FZ, <a href=\"https://commons.wikimedia.org/wiki/File:Central_Commission_for_Discipline_Inspection_(20230415142907).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Political_corruption"
 lastUpdated: "2026-03-17"
@@ -86,6 +87,11 @@ lastUpdated: "2026-03-17"
 
 南非的反腐败格局由"国家俘获"现象定义——私人利益与政治权力结盟系统性地转移国家资源和颠覆国家机构。关于国家俘获指控的司法调查委员会（宗多委员会），根据2018年1月的总统公告设立，由时任副首席大法官雷蒙德·宗多主持，历时四年听证，发布了六卷报告（2022年），记录了古普塔家族在前总统雅各布·祖马和高级官员的默许下对国有企业Eskom、Transnet和Denel的俘获。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Zondo_Commission_2019.png/1280px-Zondo_Commission_2019.png" alt="2019年主持国家俘获调查委员会的副首席大法官Raymond Zondo" loading="lazy" />
+<figcaption>时任副首席大法官Raymond Zondo主持国家俘获指控司法调查委员会，该委员会于2022年发布六部分报告。<span class="credit">eNCA (eNews Channel Africa), <a href="https://commons.wikimedia.org/wiki/File:Zondo_Commission_2019.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 2004年第12号《预防和打击腐败活动法》（PRECCA）将公共和私营部门的腐败入罪，最高刑罚为终身监禁。第34条对担任权威职位的人员课以向南非警察局报告超过10万兰特腐败行为的义务。重点犯罪调查局（DPCI，"鹰队"），根据2008年《南非警察服务修正案法》第57号在解散"蝎子队"后设立，调查严重腐败。宪法法院在Glenister v. President of the Republic of South Africa 2011 (3) SA 347 (CC)案中裁定宪法要求设立具有充分结构和运营独立性的独立反腐败机构。
 
 公共保护官，根据宪法第182条设立，在塔利·马东塞拉倡导者任期内声名鹊起，其"国家俘获状况"报告（2016年）触发了宗多委员会的设立。然而，马东塞拉的继任者布西西韦·姆克韦巴尼于2023年9月因不当行为和不称职被国民议会弹劾。
@@ -95,6 +101,11 @@ lastUpdated: "2026-03-17"
 ### 巴西：洗车行动及其遗产
 
 洗车行动（Operacao Lava Jato），2014年3月从库里蒂巴第13联邦刑事法院的塞尔吉奥·莫罗法官启动，成为拉丁美洲历史上最大的反腐败调查。利用《反有组织犯罪法》（Law 12.850/2013）授权的colaboracao premiada（奖励合作）辩诉协议，检察官获得了170多名合作被告的证词，揭露了涉及巴西国家石油公司（Petrobras）、建筑巨头（奥德布雷希特，现Novonesis；安德拉德·古铁雷斯；卡马戈·科雷亚）以及多个政党数百名政客的数十亿美元贿赂计划。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/PF_na_Odebrecht%2C_14%C2%AA_fase_da_Lava_Jato.jpg/1280px-PF_na_Odebrecht%2C_14%C2%AA_fase_da_Lava_Jato.jpg" alt="2015年洗车行动搜查中位于奥德布雷希特总部的联邦警察" loading="lazy" />
+<figcaption>2015年6月，联邦警察在“洗车行动”第14阶段对奥德布雷希特总部执行搜查令。<span class="credit">Tânia Rêgo, <a href="https://commons.wikimedia.org/wiki/File:PF_na_Odebrecht,_14%C2%AA_fase_da_Lava_Jato.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/br/deed.en">CC BY 3.0 br</a></span></figcaption>
+</figure>
 
 该行动导致前总统路易斯·伊纳西奥·卢拉·达席尔瓦被定罪和入狱（2017年定罪，2018年4月至2019年11月入狱），但最高联邦法院随后于2021年3月以管辖权为由（HC 193.726）撤销了其定罪，并宣布莫罗法官存在偏见（habeas corpus 164.493），依据是2019年The Intercept Brazil发布的泄露的Telegram消息（"Vaza Jato"泄露事件）。这些消息揭示了莫罗法官与首席检察官德尔坦·达利亚尼奥尔之间的广泛协调，违反了控辩分离的控诉式诉讼体系原则。莫罗随后在博索纳罗总统手下担任司法部长（2019-2020年），并于2022年当选巴拉那州参议员。
 
@@ -111,6 +122,11 @@ lastUpdated: "2026-03-17"
 ### 印度尼西亚：KPK的兴衰
 
 腐败撤除委员会（KPK），根据2002年第30号法律设立，被设计为一个独立的、有力的反腐败委员会，有权进行窃听、开展钓鱼执法（operasi tangkap tangan, OTT），并无需通过警察或检察中介即可提起公诉。KPK在其头十年取得了100%的定罪率，起诉了部长、州长、法官、议员和警察将领。高知名度案件包括前民主党主席阿纳斯·乌尔巴宁格鲁姆的定罪（2014年）、前国会议长塞特亚·诺万托的定罪（2018年）和前社会事务部长朱利阿里·巴图巴拉的定罪（2021年，涉及COVID-19社会援助腐败）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Komisi_Pemberantasan_Korupsi_-_panoramio.jpg/1280px-Komisi_Pemberantasan_Korupsi_-_panoramio.jpg" alt="雅加达的肃贪委员会（KPK）大楼" loading="lazy" />
+<figcaption>依据2002年第30号法律设立的KPK起诉了部长、省长和法官，在成立后的首个十年中定罪率近乎百分之百。<span class="credit">musnahterinjak, <a href="https://commons.wikimedia.org/wiki/File:Komisi_Pemberantasan_Korupsi_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 然而，2019年第19号法律（KPK修正案法）通过以下方式显著削弱了该机构：将KPK调查员和检察官转为公务员（受政府控制）、设立监事会（Dewan Pengawas）有权批准窃听（此前仅需内部批准）、限制窃听时限，以及取消KPK独立发布旅行禁令的权力。宪法法院在2019年第70/PUU-XVII/2019号裁定中维持了修正案的合宪性。随后的"公民认知测试"（tes wawasan kebangsaan）导致2021年75名KPK员工被解雇，包括知名调查员，被普遍视为一次清洗。
 

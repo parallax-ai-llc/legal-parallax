@@ -4,7 +4,8 @@ name: "Zentralbankunabhängigkeit: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Bankrecht", "Geldpolitik", "Verfassungsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg/1280px-European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg"
+imageCredit: "Norbert Nagel, <a href=\"https://commons.wikimedia.org/wiki/File:European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Central_bank"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ Die Unabhängigkeit der Zentralbank -- der Grad, in dem die Geldbehörde eines L
 ### Rechtsrahmen
 
 Die Bank of Korea (한국은행, BOK) wurde am 12. Juni 1950 unter dem Bank of Korea Act (한국은행법) gegründet, nur Wochen vor Ausbruch des Koreakriegs. Die ursprüngliche Gesetzgebung stellte die Zentralbank fest unter die Kontrolle des Finanzministeriums, wobei der Finanzminister als Vorsitzender des Geldpolitischen Rates (금융통화위원회) fungierte. Diese Anordnung spiegelte das postkoloniale Modell des Entwicklungsstaates wider, in dem die Geldpolitik der staatlich gelenkten Industrialisierung untergeordnet war.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/36/Bank_of_Korea_002.jpg" alt="Historisches Hauptgebäude der Bank of Korea in Seoul" loading="lazy" />
+<figcaption>Die am 12. Juni 1950 auf Grundlage des Bank-of-Korea-Gesetzes gegründete Zentralbank hat ihr historisches Hauptgebäude im Zentrum Seouls.<span class="credit">ja:User:Otraff, <a href="https://commons.wikimedia.org/wiki/File:Bank_of_Korea_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 Die Asienkrise von 1997 katalysierte eine grundlegende Umstrukturierung der Governance der BOK. Der novellierte Bank of Korea Act von 1997, in Kraft getreten am 1. April 1998, führte mehrere Schlüsselreformen ein:
 
@@ -70,6 +76,11 @@ Trotz dieser Reformen bleibt die Unabhängigkeit der BOK in mehrfacher Hinsicht 
 
 Das Federal Reserve System wurde durch den Federal Reserve Act vom 23. Dezember 1913 geschaffen, von Präsident Woodrow Wilson unterzeichnet. Das System umfasst das Board of Governors in Washington, D.C., zwölf regionale Federal Reserve Banks und das Federal Open Market Committee (FOMC). Die Unabhängigkeit der Fed ist nicht verfassungsrechtlich garantiert, sondern beruht auf gesetzlichen Bestimmungen und historischer Praxis.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg/1280px-Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg" alt="Marriner S. Eccles Federal Reserve Board Building in Washington, D.C." loading="lazy" />
+<figcaption>Der Board of Governors des Federal Reserve System, geschaffen durch den Federal Reserve Act von 1913, hat seinen Sitz im Eccles Building in Washington, D.C.<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Ernennung und Amtszeit des Board of Governors:** Die sieben Mitglieder des Board of Governors werden vom Präsidenten ernannt und vom Senat für gestaffelte 14-jährige Amtszeiten bestätigt (12 U.S.C. § 241). Diese verlängerte Amtszeit -- die längste festgelegte Amtszeit für eine Bundesernennung -- ist darauf ausgerichtet, Board-Mitglieder vor kurzfristigem politischem Druck zu schützen. Der Vorsitzende und stellvertretende Vorsitzende werden vom Präsidenten aus den amtierenden Gouverneuren für vierjährige Amtszeiten benannt (12 U.S.C. § 242).
 
 **Abberufungsschutz:** Der Federal Reserve Act sieht vor, dass Board-Mitglieder vom Präsidenten „aus wichtigem Grund" abberufen werden können (12 U.S.C. § 242). Die Entscheidung des Supreme Court in Humphrey's Executor v. United States, 295 U.S. 602 (1935), etablierte, dass der Kongress die Abberufungsbefugnis des Präsidenten über Beamte unabhängiger Behörden auf Abberufung „aus wichtigem Grund" beschränken kann, und schuf damit die verfassungsrechtliche Grundlage für die Unabhängigkeit der Fed. Allerdings wurde der Umfang dieses Schutzes nach Seila Law LLC v. Consumer Financial Protection Bureau, 591 U.S. 197 (2020), in Frage gestellt, das den „for-cause"-Abberufungsschutz für Einzeldirektoren aufhob, wobei die Mehrkopfstruktur des Fed Board sie vom CFPB unterscheidet.
@@ -100,6 +111,11 @@ Die politische Unabhängigkeit der Federal Reserve war wiederholt Herausforderun
 
 Die Deutsche Bundesbank, errichtet durch das Bundesbankgesetz (BBankG) vom 26. Juli 1957, wurde als bewusstes Gegengewicht zu den hyperinflationären Erfahrungen der Weimarer Republik und der Unterordnung der Reichsbank unter die politische Autorität in der NS-Zeit konzipiert.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Deutschebundesbank001.jpg/1280px-Deutschebundesbank001.jpg" alt="Zentrale der Deutschen Bundesbank in Frankfurt am Main" loading="lazy" />
+<figcaption>Die 1957 durch das Bundesbankgesetz errichtete Deutsche Bundesbank in Frankfurt war als Gegengewicht zu den Inflationserfahrungen der Weimarer Republik und der NS-Zeit konzipiert.<span class="credit">dontworry, <a href="https://commons.wikimedia.org/wiki/File:Deutschebundesbank001.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **§ 12 BBankG -- Unabhängigkeit von der Regierung:** „Bei der Ausübung der Befugnisse, die ihr nach diesem Gesetz zustehen, ist die Deutsche Bundesbank von Weisungen der Bundesregierung unabhängig." Diese Bestimmung war in der Nachkriegsgesetzgebung im Zentralbankbereich beispiellos und etablierte die Vorlage, die später von der EZB übernommen werden sollte.
 
 **§ 3 BBankG -- Mandat:** Die primäre Verpflichtung der Bundesbank bestand darin, „die Währung zu sichern", was als Erhaltung der Preisstabilität ausgelegt wurde. Dieses ausschließliche Mandat stand in scharfem Kontrast zum Doppelmandat der Federal Reserve.
@@ -113,6 +129,11 @@ Mit der Errichtung der Europäischen Zentralbank 1998 und der Einführung des Eu
 ### Verfassungsrechtliche Grundlage
 
 Das Grundgesetz enthielt ursprünglich keine spezifischen Bestimmungen zur Zentralbankunabhängigkeit. Artikel 88 GG („Der Bund errichtet eine Währungs- und Notenbank als Bundesbank") wurde jedoch 1992 ergänzt um: „Ihre Aufgaben und Befugnisse können im Rahmen der Europäischen Union der Europäischen Zentralbank übertragen werden, die unabhängig ist und dem vorrangigen Ziel der Sicherung der Preisstabilität verpflichtet ist." Diese Verfassungsänderung schuf eine ausdrückliche innerstaatliche rechtliche Grundlage sowohl für die Unabhängigkeit der EZB als auch für ihr Preisstabilitätsmandat.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Gebäude des Bundesverfassungsgerichts in Karlsruhe" loading="lazy" />
+<figcaption>Das Bundesverfassungsgericht prüft, ob die Übertragung währungspolitischer Befugnisse nach Art. 88 GG verfassungsrechtliche Grenzen wahrt, wie im PSPP-Urteil von 2020 (2 BvR 859/15).<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## EMRK / EU
 
@@ -137,6 +158,11 @@ Die Europäische Zentralbank genießt den wohl stärksten rechtlichen Schutz der
 ### EuGH-Rechtsprechung
 
 **Rechtssache C-11/00, Kommission gegen EZB (OLAF) [2003] Slg. I-7147:** Der Gerichtshof entschied, dass die EZB den EU-Betrugsbekämpfungsverordnungen (OLAF) unterliegt, und stellte klar, dass sich die Unabhängigkeit auf geldpolitische Funktionen bezieht und keine allgemeine Befreiung von der EU-Rechtsordnung schafft. Das Urteil etablierte, dass die Unabhängigkeit „nicht zur Folge hat, [die EZB] vollständig von der Europäischen Gemeinschaft zu trennen und sie von jeder Vorschrift des Gemeinschaftsrechts auszunehmen".
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Gerichtshof der Europäischen Union in Luxemburg" loading="lazy" />
+<figcaption>Der Gerichtshof bestätigte die Anleihekaufprogramme der EZB in den Rechtssachen Gauweiler (2015) und Weiss (2018).<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Rechtssache C-62/14, Gauweiler u. a. gegen Deutscher Bundestag (OMT-Fall) [2015] ECLI:EU:C:2015:400:** Der Gerichtshof bestätigte das Outright-Monetary-Transactions-Programm (OMT) der EZB und stellte fest, dass es in das geldpolitische Mandat der EZB falle und keine verbotene Wirtschaftspolitik oder monetäre Staatsfinanzierung darstelle. Das Urteil bestätigte das weite Ermessen der EZB bei der Wahl geldpolitischer Instrumente.
 

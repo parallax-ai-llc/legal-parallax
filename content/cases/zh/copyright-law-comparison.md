@@ -4,7 +4,8 @@ name: "著作权法：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["知识产权", "文化法", "数字权利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Joseph_Ferdinand_Keppler_-_The_Pirate_Publisher_-_Puck_Magazine_-_Restoration_by_Adam_Cuerden.jpg/1280px-Joseph_Ferdinand_Keppler_-_The_Pirate_Publisher_-_Puck_Magazine_-_Restoration_by_Adam_Cuerden.jpg"
+imageCredit: "Original artist: Joseph Ferdinand Keppler (1838-1894) Restoration: Adam Cuerden, <a href=\"https://commons.wikimedia.org/wiki/File:Joseph_Ferdinand_Keppler_-_The_Pirate_Publisher_-_Puck_Magazine_-_Restoration_by_Adam_Cuerden.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Copyright"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的著作权体系经历了快速发展，这得益于该国作为K-pop、韩剧、电影、游戏和数字内容产业主要内容生产国的崛起。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Korea_Copyright_Commission_Headquarters.jpg/1280px-Korea_Copyright_Commission_Headquarters.jpg" alt="位于晋州的韩国著作权委员会总部" loading="lazy" />
+<figcaption>总部设在晋州的韩国著作权委员会依据《著作权法》负责著作权登记和纠纷调解。<span class="credit">최진영 - 한국저작권위원회 (Korea Copyright Commission), <a href="https://commons.wikimedia.org/wiki/File:Korea_Copyright_Commission_Headquarters.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **《著作权法》（저작권법）：** 该法最初于1957年颁布，经过多次全面修订（最近一次为2023年），保护文学、艺术、音乐、戏剧、建筑、摄影、电影和图形作品以及计算机程序（此前由单独的《计算机程序保护法》覆盖，直到2009年合并）。保护在作品以固定形式创作时自动产生，无需登记。
 
@@ -81,6 +87,11 @@ DMCA提供了两个关键框架：第512条为遵守通知-删除程序、在收
 ### 人工智能与著作权
 
 美国著作权局积极参与人工智能相关的著作权问题。2023年3月，该局发布指南声明著作权保护需要人类创作，拒绝为非人类创造性控制产物的人工智能生成内容进行登记。在Thaler v. Perlmutter案（D.D.C. 2023）中，法院支持了这一立场，认定人类创作是著作权登记的前提条件。著作权局于2023年启动了一项关于人工智能与著作权的研究，预计将发布多部分报告，涉及人工智能训练、人工智能生成输出以及著作权与人工智能系统之间的互动。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Madison_Building_by_Carol_M._Highsmith.jpg" alt="华盛顿特区国会图书馆詹姆斯·麦迪逊纪念大楼" loading="lazy" />
+<figcaption>设在国会图书馆詹姆斯·麦迪逊纪念大楼内的美国版权局在2023年3月的指南中表示，版权保护以人类创作为前提。<span class="credit">Carol M. Highsmith, <a href="https://commons.wikimedia.org/wiki/File:Madison_Building_by_Carol_M._Highsmith.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 德国
 
@@ -135,6 +146,11 @@ UrhG第44b条转化了DSM指令第4条，规定了允许为文本和数据挖掘
 ### 欧盟法院著作权判例
 
 **Infopaq International A/S v. Danske Dagblades Forening (Case C-5/08, 2009)：** 法院确立了欧盟自主的独创性标准：如果作品是"作者自身的智力创造"，通过自由和创造性选择反映作者的个性，则受著作权保护。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/68/Kraftwerk_live_in_Stockholm.jpg" alt="2004年在斯德哥尔摩演出的发电站乐队" loading="lazy" />
+<figcaption>演出中的发电站乐队（Kraftwerk）；该乐队《Metall auf Metall》的采样纠纷促成了欧盟法院关于极短采样的Pelham v. Hütter案判决（2019年）。<span class="credit">Andréas Hagström, <a href="https://commons.wikimedia.org/wiki/File:Kraftwerk_live_in_Stockholm.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **GS Media BV v. Sanoma Media Netherlands (Case C-160/15, 2016)：** 法院认定，将超链接发布到另一网站上可免费获取的内容不构成"向公众传播"，除非发布链接的人知道或应当知道该作品未经著作权人同意而发布。对于以营利为目的发布的链接，推定其知悉违法性质。
 

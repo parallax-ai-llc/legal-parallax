@@ -4,7 +4,8 @@ name: "サイバー戦争：法域横断法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["軍事法", "サイバーセキュリティ法", "国際人道法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/CCDCOE_in_Tallinn_Estonia_-_NATO_Cooperative_Cyber_Defence_Centre_of_Excellence_%2853998864302%29.jpg/1280px-CCDCOE_in_Tallinn_Estonia_-_NATO_Cooperative_Cyber_Defence_Centre_of_Excellence_%2853998864302%29.jpg"
+imageCredit: "Tony Webster, <a href=\"https://commons.wikimedia.org/wiki/File:CCDCOE_in_Tallinn_Estonia_-_NATO_Cooperative_Cyber_Defence_Centre_of_Excellence_(53998864302).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cyberwarfare"
 lastUpdated: "2026-03-11"
@@ -111,6 +112,11 @@ USCYBERCOMは2009年にサブ統合コマンドとして設立され、2018年5�
 
 BSI-Gesetz（BSI法）に基づいて設立されたBSIは、民間の重要インフラ保護のための国家サイバーセキュリティ当局として機能している。BSIは連邦行政のためのComputer Emergency Response Team（CERT-Bund）を運営し、国家のサイバー脅威状況を評価する年次報告書「Die Lage der IT-Sicherheit in Deutschland」を公表している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9d/Bonn_BSI.jpg" alt="ボンの連邦情報セキュリティ庁（BSI）の建物" loading="lazy" />
+<figcaption>ボンの連邦情報セキュリティ庁（BSI）は民間重要インフラを担うドイツの国家サイバーセキュリティ機関であり、CERT-Bundを運営している。<span class="credit">Qualle, <a href="https://commons.wikimedia.org/wiki/File:Bonn_BSI.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 攻撃的サイバー能力
 
 ドイツの攻撃的サイバー能力の発展は、法的慎重さと制度的複雑さが特徴的であった。2017年に設立されたZentrale Stelle für Informationstechnik im Sicherheitsbereich（ZITiS――安全保障分野情報技術中央センター）は、連邦安全保障機関のためのツールと能力を開発している。しかし、情報機関（BND、BfV）による情報目的での攻撃的サイバーツールの使用と、連邦軍による軍事目的でのその使用は、異なる法的権限と監督メカニズムを伴っている。
@@ -121,6 +127,11 @@ BSI-Gesetz（BSI法）に基づいて設立されたBSIは、民間の重要イ�
 - **連邦議会ハッキング（2015年）：** ロシアGRU（APT28/Fancy Bear）に帰属；メルケル首相のメールアカウントを含む議会ITネットワークの侵害
 - **連邦外務省侵害（2017-2018年）：** ロシアのグループTurla/Snakeに帰属
 - **デュッセルドルフ大学病院攻撃（2020年）：** デュッセルドルフ大学病院へのランサムウェア攻撃、患者の死亡に寄与したと考えられる最初のサイバー攻撃
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="連邦議会が置かれるベルリンの帝国議会議事堂" loading="lazy" />
+<figcaption>ロシアGRUのAPT28によるものとされる2015年の連邦議会ハッキングでは、議会のITネットワークが侵害された。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## ECHR & EU / 国際
 
@@ -155,6 +166,11 @@ Article 5（集団防衛）はサイバー攻撃に対応して発動されう�
 ### EU NIS2 Directive
 
 Directive (EU) 2022/2555（NIS2 Directive）は2024年10月18日から適用され、EU全域のサイバーセキュリティ要件を大幅に強化し、対象事業体の範囲を拡大し、より厳格なインシデント報告義務（24時間以内の初期通知）を課し、サプライチェーンリスク評価を要求し、1,000万ユーロまたは世界年間売上高の2%のいずれか高い方の行政罰金を設定している。同Directiveは ENISA（EUサイバーセキュリティ機関）の権限を強化し、EU Cyber Crisis Liaison Organisation Network（CyCLONe）を設立している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="ブリュッセルの欧州委員会本部ベルレモン・ビル" loading="lazy" />
+<figcaption>2024年10月18日から適用されるNIS2指令はEUのサイバーセキュリティ義務を拡大し、24時間以内の初期インシデント報告を導入した。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 国家安全保障上の脅威としてのランサムウェア
 

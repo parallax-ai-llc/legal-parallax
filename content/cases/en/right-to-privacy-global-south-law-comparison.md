@@ -4,7 +4,8 @@ name: "Right to Privacy: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Data Protection"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Surveillance_camera_at_Tiananmen_Square%2C_2009.jpg"
+imageCredit: "Andrey Belenko, <a href=\"https://commons.wikimedia.org/wiki/File:Surveillance_camera_at_Tiananmen_Square,_2009.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_privacy"
 lastUpdated: "2026-03-17"
@@ -57,11 +58,21 @@ The Xinjiang Integrated Joint Operations Platform (IJOP), documented by Human Ri
 
 Justice K.S. Puttaswamy (Retd.) v. Union of India ((2017) 10 SCC 1) stands as perhaps the most consequential privacy decision in Global South jurisprudence. A nine-judge bench of the Supreme Court unanimously held that the right to privacy is a constitutionally protected fundamental right, primarily under Article 21 (right to life and personal liberty) and also under Article 19 (freedom of speech and expression). The decision overruled M.P. Sharma v. Satish Chandra (1954) and Kharak Singh v. State of UP (1963), which had held that the Indian Constitution did not protect a right to privacy.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Supreme_Court_of_India_-_Central_Wing.jpg" alt="The Supreme Court of India, which recognised privacy as a fundamental right in Puttaswamy (2017)." loading="lazy" />
+<figcaption>The Supreme Court of India, which recognised privacy as a fundamental right in Puttaswamy (2017).<span class="credit">en:User:MohitSingh, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_-_Central_Wing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 Justice D.Y. Chandrachud's leading opinion articulated privacy as encompassing three spheres: the intimate zone (innermost core requiring the highest protection), the private zone (family, marriage, procreation, home), and the public zone (privacy in public spaces, informational privacy). The Court established that any state intrusion on privacy must satisfy a three-part test: legality (prescribed by law), legitimate aim (proper state objective), and proportionality (suitable, necessary, and balanced).
 
 ### Aadhaar: World's Largest Biometric System
 
 The Aadhaar system, administered by the Unique Identification Authority of India (UIDAI) established by the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016, has enrolled over 1.39 billion individuals, making it the world's largest biometric identification system. Each resident receives a unique 12-digit identification number linked to biometric data (fingerprints, iris scans, and facial photographs) and demographic information.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/AADHAAR_SEVA_KENDRA.jpg/1280px-AADHAAR_SEVA_KENDRA.jpg" alt="An Aadhaar Seva Kendra enrolment centre." loading="lazy" />
+<figcaption>An Aadhaar Seva Kendra enrolment centre.<span class="credit">Suyash.dwivedi, <a href="https://commons.wikimedia.org/wiki/File:AADHAAR_SEVA_KENDRA.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 In Justice K.S. Puttaswamy (Retd.) v. Union of India ((2019) 1 SCC 1) (the "Aadhaar judgment"), a five-judge bench upheld the constitutional validity of the Aadhaar Act by a 4:1 majority. The majority found that Aadhaar served the legitimate aim of preventing leakage in the distribution of subsidies and benefits, and that the architecture included adequate data protection safeguards. However, the Court struck down Section 57, which had permitted private entities to use Aadhaar for identity verification, and Section 33(2), which had allowed disclosure of identity information in the interest of national security without judicial oversight. Justice D.Y. Chandrachud's dissent argued that the entire Aadhaar framework violated proportionality principles and created a "surveillance state."
 

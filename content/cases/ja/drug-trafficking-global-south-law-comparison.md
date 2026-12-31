@@ -4,7 +4,8 @@ name: "薬物密売法：グローバルサウス法比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "薬物政策"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/41/First_Opium_War_Smuggling.jpg"
+imageCredit: "The International Anti-Opium Association, Peking &quot;The War Against Opium&quot;., <a href=\"https://commons.wikimedia.org/wiki/File:First_Opium_War_Smuggling.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Illegal_drug_trade"
 lastUpdated: "2026-03-17"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-17"
 ### 法的枠組み
 
 中国の薬物規制枠組みは刑法第347条から第357条および中華人民共和国禁毒法（中华人民共和国禁毒法、2007年）に基づいている。第347条はアヘン1,000グラム、ヘロインまたは覚醒剤50グラム、またはその他の物質の同等量の基準を超える数量での麻薬の密輸、密売、輸送、製造に対し、死刑、無期懲役、または15年以上の有期懲役に加え財産没収を規定している。戒毒条例（戒毒条例、2011年）は地域社会ベースおよび施設ベースの強制薬物リハビリテーション制度を確立している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Model_of_Lin_Zexu_Destroying_Opium_at_Canton%2C_1839_%2842781660312%29.jpg/1280px-Model_of_Lin_Zexu_Destroying_Opium_at_Canton%2C_1839_%2842781660312%29.jpg" alt="1839年に欽差大臣林則徐が虎門で没収したアヘンを廃棄する場面を再現した博物館の模型" loading="lazy" />
+<figcaption>1839年に欽差大臣林則徐が虎門で没収したアヘンを廃棄する場面を再現した博物館の模型<span class="credit">Gary Todd, <a href="https://commons.wikimedia.org/wiki/File:Model_of_Lin_Zexu_Destroying_Opium_at_Canton,_1839_(42781660312).jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### 反薬物キャンペーン
 
@@ -109,6 +115,11 @@ STFのRecurso Extraordinario 635.659における画期的判決（10年以上の
 
 フェリペ・カルデロン大統領が2006年12月に開始したメキシコの軍事化された薬物戦争は、2025年までに35万人以上の殺人および10万人以上の失踪を生じさせた。米州人権裁判所はAlvarado Espinoza et al. v. Mexico（2018年）において、薬物取締活動に従事する軍人による強制失踪についてメキシコの責任を認定した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Fuerza_del_Estado_Michoac%C3%A1n.jpg" alt="メキシコの麻薬カルテルとの戦いの中心地ミチョアカン州の州治安部隊" loading="lazy" />
+<figcaption>メキシコの麻薬カルテルとの戦いの中心地ミチョアカン州の州治安部隊<span class="credit">Diego Fernández, <a href="https://commons.wikimedia.org/wiki/File:Fuerza_del_Estado_Michoac%C3%A1n.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 東南アジア
 
 ### インドネシア
@@ -126,6 +137,11 @@ Republic Act 9165（包括的危険薬物法、2002年）はフィリピンの�
 ドゥテルテの薬物戦争（2016-2022年）はフィリピンで最も論争的な法執行作戦であり続けている。2017年大統領令第15号はフィリピン薬物取締庁（PDEA）を麻薬取締作戦の実施を許可された唯一の機関として再構成したが、フィリピン国家警察（PNP）は実際には作戦を継続した。「Oplan Tokhang」（セブアノ語：ノックして懇願する）キャンペーンは薬物使用容疑者の自宅を警察が訪問するものであったが、2017年人権委員会（CHR）報告書、Human Rights Watchの「License to Kill」報告書（2017年）、Amnesty Internationalの「If You Are Poor, You Are Killed」報告書（2017年）に記録された体系的な超法規的殺害に変質した。
 
 ICC捜査（ICC-01/21、2021年9月15日に認可）は2011年11月1日から2019年3月16日の間に薬物戦争の文脈で行われた人道に対する罪（殺人）を審理している。マルコス政権は当初2023年1月にICCの捜査再開要請に協力したが、その後協力を撤回した。国内ではジーザス・クリスピン・レムラ法務長官の下で国内審査が開始され、2017年から2023年まで広く政治的動機と見なされた薬物容疑で拘禁されていた元上院議員レイラ・デ・リマはすべての罪について無罪判決を受けた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Philippines_Drug_War_Protest_2.jpg/1280px-Philippines_Drug_War_Protest_2.jpg" alt="フィリピンの麻薬撲滅作戦での殺害に抗議するデモ" loading="lazy" />
+<figcaption>フィリピンの麻薬撲滅作戦での殺害に抗議するデモ<span class="credit">VOCAL-NY (Voices Of Community Activists &amp; Leaders), <a href="https://commons.wikimedia.org/wiki/File:Philippines_Drug_War_Protest_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

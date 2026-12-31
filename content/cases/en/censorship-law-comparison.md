@@ -4,7 +4,8 @@ name: "Censorship: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Freedom of Expression", "Media Regulation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Index_Librorum_Prohibitorum_1711.jpg/1280px-Index_Librorum_Prohibitorum_1711.jpg"
+imageCredit: "Drw1, <a href=\"https://commons.wikimedia.org/wiki/File:Index_Librorum_Prohibitorum_1711.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Censorship"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ Article 21(2) of the Constitution provides an absolute prohibition on censorship
 
 The Constitutional Court has developed a detailed doctrine distinguishing prohibited censorship from permissible regulation:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="Constitutional Court of Korea building in Seoul" loading="lazy" />
+<figcaption>The Constitutional Court distinguishes prohibited prior censorship under Article 21 of the Constitution from permissible classification, as in its 2001 film rating decision.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Film Rating System (2001헌가27, 2001):** The Court upheld the mandatory film rating system operated by the Korea Media Rating Board (영상물등급위원회), holding that a classification system requiring age ratings does not constitute censorship so long as it does not prevent the film from being shown entirely but merely restricts the audience based on age appropriateness.
 
 **Music Pre-Screening (93헌가13, 1996):** The Court struck down the requirement that music recordings receive prior review from a government-designated body before distribution, holding this constituted unconstitutional censorship.
@@ -66,6 +72,11 @@ The First Amendment's prohibition on laws "abridging the freedom of speech, or o
 ### Prior Restraint Doctrine
 
 **Near v. Minnesota, 283 U.S. 697 (1931):** Struck down a Minnesota statute allowing courts to enjoin publication of "malicious, scandalous, and defamatory" newspapers, establishing that prior restraint carries a "heavy presumption" of unconstitutionality.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court building in Washington, D.C." loading="lazy" />
+<figcaption>In New York Times Co. v. United States (1971), the Supreme Court refused to enjoin publication of the classified Pentagon Papers.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **New York Times Co. v. United States, 403 U.S. 713 (1971):** The Pentagon Papers case rejected the government's attempt to enjoin publication of classified documents, reinforcing the near-absolute prohibition on prior restraint.
 
@@ -115,11 +126,21 @@ German law prohibits specific categories of expression that would be protected i
 
 The Netzwerkdurchsetzungsgesetz (NetzDG, 2017) required social media platforms to remove "manifestly unlawful" content within 24 hours and other unlawful content within seven days. The NetzDG has been partially superseded by the EU Digital Services Act (DSA, Regulation 2022/2065), which establishes a comprehensive EU-wide framework for content moderation obligations, including transparency requirements, complaint mechanisms, and graduated obligations based on platform size.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstag building in Berlin, seat of the Bundestag" loading="lazy" />
+<figcaption>The Bundestag passed the Network Enforcement Act (NetzDG) in 2017, requiring platforms to remove manifestly unlawful content within 24 hours.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### ECHR Article 10 and Prior Restraint
 
 The European Court of Human Rights has established a strong but not absolute presumption against prior restraint:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights building in Strasbourg" loading="lazy" />
+<figcaption>In Observer and Guardian v. United Kingdom (1991), the Strasbourg Court held that injunctions against publishing Spycatcher excerpts breached Article 10 once the book was public.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Observer and Guardian v. United Kingdom (Application No. 13585/88, 1991):** The Court found that temporary injunctions preventing The Guardian and The Observer from publishing excerpts from the Spycatcher memoir did not violate Article 10 while the information remained confidential, but that continuation of the injunctions after the book was published worldwide did violate Article 10.
 
@@ -132,6 +153,11 @@ The European Court of Human Rights has established a strong but not absolute pre
 ### EU Digital Services Act (DSA)
 
 The DSA (Regulation 2022/2065), fully applicable since February 2024, establishes a tiered system of content moderation obligations:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Berlaymont building in Brussels, headquarters of the European Commission" loading="lazy" />
+<figcaption>The European Commission in Brussels directly supervises very large online platforms under the Digital Services Act.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 | Category | Obligations |
 |----------|-------------|

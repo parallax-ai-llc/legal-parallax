@@ -4,7 +4,8 @@ name: "Exclusionary Rule: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Procedure", "Constitutional Law", "Evidence Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Exclusionary_rule"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ The exclusionary rule -- the principle that evidence obtained in violation of co
 ### Supreme Court Development
 
 **Supreme Court Decision 2007도3061 (2007):** The leading case on the scope of Article 308-2. The court established a two-part framework:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho-dong, Seoul." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-dong, Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 1. **Primary exclusion:** Evidence obtained in direct violation of due process is excluded.
 2. **Derivative evidence (fruits of the poisonous tree):** Evidence derived from the primary illegally obtained evidence is also excludable, but the court applies a totality-of-circumstances analysis rather than automatic exclusion. Factors include the degree of the constitutional violation, the proximity between the violation and the derivative evidence, the existence of intervening circumstances, and the importance of the evidence to the prosecution.
@@ -76,6 +82,11 @@ The U.S. exclusionary rule is a judicially created remedy, not an explicitly con
 | Silverthorne Lumber Co. v. United States | 1920 | Derivative evidence ("fruit of the poisonous tree") also excluded |
 | Mapp v. Ohio | 1961 | Exclusionary rule incorporated against states through Fourteenth Amendment |
 | Wong Sun v. United States | 1963 | Fruit of the poisonous tree doctrine elaborated |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Dollree_Mapp_with_A._L._Kearns_1957.jpg/1280px-Dollree_Mapp_with_A._L._Kearns_1957.jpg" alt="Dollree Mapp with her attorney A. L. Kearns in 1957, before Mapp v. Ohio (1961)." loading="lazy" />
+<figcaption>Dollree Mapp with her attorney A. L. Kearns in 1957, before Mapp v. Ohio (1961).<span class="credit">Bob Williams, <a href="https://commons.wikimedia.org/wiki/File:Dollree_Mapp_with_A._L._Kearns_1957.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Exceptions to the Exclusionary Rule
 
@@ -134,6 +145,11 @@ For cases falling outside absolute prohibitions, German courts apply a balancing
 
 **BGH 5 StR 174/14 (2015):** The court held that evidence obtained through an unlawful search of a vehicle, where police lacked probable cause and conducted the search without a warrant, must be excluded. The court applied the balancing test and found that the severity of the Fourth Amendment equivalent violation (Article 13 GG) outweighed the prosecution's interest in the evidence.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="The Erbgroßherzogliches Palais in Karlsruhe, seat of the Federal Court of Justice (BGH)." loading="lazy" />
+<figcaption>The Erbgroßherzogliches Palais in Karlsruhe, seat of the Federal Court of Justice (BGH).<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **BGH 1 StR 701/16 (2017):** The court addressed the fruits of the poisonous tree (Fernwirkung) doctrine in German law. While acknowledging that German law does not automatically exclude derivative evidence, the court held that where the primary violation was severe (here, an unlawful telecommunications interception), derivative evidence obtained as a direct consequence must also be excluded.
 
 ### The Kernbereich Doctrine
@@ -145,6 +161,11 @@ The most absolute form of exclusion in German law applies to evidence obtained f
 ### ECHR Article 6 -- Overall Fairness
 
 The Court has consistently declined to adopt a categorical exclusionary rule, instead assessing whether the admission of improperly obtained evidence renders the overall proceedings unfair.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Schenk v. Switzerland (Application No. 10862/84, 1988):** The Court held that Article 6 does not lay down rules on the admissibility of evidence, which is primarily a matter for regulation under national law. The Court's task is to ascertain whether the proceedings as a whole were fair, including the way evidence was obtained.
 

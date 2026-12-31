@@ -4,7 +4,8 @@ name: "3Dプリンティング法：法域横断比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "テクノロジー法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Prusa_i3_3D_Printer_-_Reprap_-_Completed.jpg/1280px-Prusa_i3_3D_Printer_-_Reprap_-_Completed.jpg"
+imageCredit: "John Abella, <a href=\"https://commons.wikimedia.org/wiki/File:Prusa_i3_3D_Printer_-_Reprap_-_Completed.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/3D_printing"
 lastUpdated: "2026-03-16"
@@ -63,6 +64,11 @@ lastUpdated: "2026-03-16"
 
 米国には専用の3Dプリンティング法令がなく、この技術の多面的な課題に既存の法的枠組みを適用している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Liberator.3d.gun.vv.01.jpg/1280px-Liberator.3d.gun.vv.01.jpg" alt="2013年にDefense Distributedが設計した、ほぼ全体を樹脂で出力する単発拳銃「リベレーター」。" loading="lazy" />
+<figcaption>2013年にDefense Distributedが設計した、ほぼ全体を樹脂で出力する単発拳銃「リベレーター」。<span class="credit">Vvzvlad, <a href="https://commons.wikimedia.org/wiki/File:Liberator.3d.gun.vv.01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **知的財産権：**
 
 - **特許法（35 U.S.C.）：** 第271条(a)に基づく直接侵害は、特許発明を認可なく製造、使用、または販売した場合に発生する。特許発明を具現化する3Dプリント物の製造は直接侵害を構成する。より複雑な問題は間接侵害に関して生じる：第271条(b)（教唆）および第271条(c)（寄与侵害）は、他者が特許物を3Dプリントすることを可能にするCADファイルの配布に及び得る。CADファイルの配布者は、特許侵害を具体的に奨励する意図がある場合は教唆について、またはCADファイルに実質的な非侵害使用がない場合は寄与侵害について責任を負い得る。
@@ -72,6 +78,11 @@ lastUpdated: "2026-03-16"
 ### 3Dプリント銃器
 
 **探知不能銃器法（18 U.S.C. Section 922(p)）：** ウォークスルー金属探知機で検知できない、またはX線装置でスクリーニングした際に他の物体と区別可能な画像を生成しない銃器の製造、輸入、販売、出荷、引渡し、所持、譲渡、または受領を禁止している。同法は1988年に制定され定期的に再認可されており、多くがプラスチック製である3Dプリント銃器への適用が中心的な関心事である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/3-D_Printing_at_FDA_%288215%29.jpg/1280px-3-D_Printing_at_FDA_%288215%29.jpg" alt="研究所で3Dプリント医療機器の部品を調べる米国食品医薬品局（FDA）の研究者。" loading="lazy" />
+<figcaption>研究所で3Dプリント医療機器の部品を調べる米国食品医薬品局（FDA）の研究者。<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:3-D_Printing_at_FDA_(8215).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Defense Distributed v. U.S. Department of State：** Cody Wilsonが設立したDefense Distributedは、3Dプリント可能な銃器CADファイルのオンライン公開を求めた。米国国務省は当初、ITARに基づきファイルが防衛品に該当し輸出にはライセンスが必要と主張して公開を阻止した。2018年に国務省は訴訟を和解し、実質的に公開を許可したが、複数の州（ワシントン州が主導）が配布を禁止する差止命令を取得した。この訴訟は、合衆国憲法修正第1条、武器輸出規制、デジタル製造技術の交差に関する根本的な問題を提起した。
 
@@ -96,6 +107,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 ドイツはEUの規制枠組みの中で3Dプリンティングを規制しており、国内法が銃器および製品安全の分野で追加的な具体性を提供している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/3-D_Printed_Prosthetic_Hand_%285229%29_%2818306292659%29.jpg/1280px-3-D_Printed_Prosthetic_Hand_%285229%29_%2818306292659%29.jpg" alt="3Dプリントの義手。患者ごとの医療機器は積層造形の用途として急速に広がっている。" loading="lazy" />
+<figcaption>3Dプリントの義手。患者ごとの医療機器は積層造形の用途として急速に広がっている。<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:3-D_Printed_Prosthetic_Hand_(5229)_(18306292659).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **知的財産権：**
 
@@ -138,6 +154,11 @@ lastUpdated: "2026-03-16"
 ### EU機械規則（Regulation (EU) 2023/1230）
 
 2027年1月から機械指令2006/42/ECに代わる新しい機械規則は、機械としての3Dプリンター自体と、機械または機械部品を構成する3Dプリント製品に適用される。同規則は適合性評価およびCEマーキングを要求し、機械部品の構造的完全性に影響を与え得る付加製造プロセスに特に注意を払っている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="ストラスブールの欧州議会本会議場。" loading="lazy" />
+<figcaption>ストラスブールの欧州議会本会議場。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### EU レベルの知的財産
 

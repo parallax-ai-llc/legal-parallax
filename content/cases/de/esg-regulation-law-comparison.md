@@ -4,7 +4,8 @@ name: "ESG-Offenlegungsregulierung: Rechtsvergleichende Analyse"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Corporate Governance"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg/1280px-Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg"
+imageCredit: "David (Flickr user: dbking), <a href=\"https://commons.wikimedia.org/wiki/File:Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters,_Washington,_D.C.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Environmental,_social,_and_corporate_governance"
 lastUpdated: "2026-03-16"
@@ -131,6 +132,11 @@ Das deutsche Recht schafft mehrere Durchsetzungswege: Das Bundesamt für Justiz 
 
 Die CSRD (Richtlinie 2022/2464), verabschiedet am 14. Dezember 2022, reformiert die EU-Nachhaltigkeitsberichterstattung grundlegend. Sie ersetzt und erweitert die NFRD und dehnt die verpflichtende Berichterstattung von etwa 11.700 Unternehmen unter der NFRD auf etwa 50.000 Unternehmen aus.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission." loading="lazy" />
+<figcaption>Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### Stufenweise Anwendung
 
 | Phase | Wirksamkeitsdatum | Erfasste Unternehmen |
@@ -175,6 +181,11 @@ Die Verordnung (EU) 2020/852 etabliert ein Klassifikationssystem für ökologisc
 ### EGMR-Dimensionen
 
 Der EGMR hat sich nicht direkt mit ESG-Offenlegung befasst, aber seine Rechtsprechung zu Umweltinformationsrechten nach Artikel 8 (Recht auf Achtung des Privat- und Familienlebens) und Artikel 10 (Freiheit der Meinungsäußerung, einschließlich des Rechts auf Informationsempfang) unterstützt den Zugang zu Umweltdaten von Unternehmen. In Guerra gegen Italien (1998) entschied der Gerichtshof, dass Staaten positive Verpflichtungen haben, betroffenen Gemeinschaften Umweltinformationen bereitzustellen, und etablierte damit einen Grundsatz, der sich auf Nachhaltigkeitsoffenlegungen von Unternehmen erstrecken könnte.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/KlimaSeniorinnen_vor_dem_dem_Europ%C3%A4ischen_Gerichtshof_f%C3%BCr_Menschenrechte.jpg" alt="Mitglieder der KlimaSeniorinnen vor dem Europäischen Gerichtshof für Menschenrechte, der 2024 zu Klimapflichten urteilte." loading="lazy" />
+<figcaption>Mitglieder der KlimaSeniorinnen vor dem Europäischen Gerichtshof für Menschenrechte, der 2024 zu Klimapflichten urteilte.<span class="credit">Womenforwiki (wfw), <a href="https://commons.wikimedia.org/wiki/File:KlimaSeniorinnen_vor_dem_dem_Europ%C3%A4ischen_Gerichtshof_f%C3%BCr_Menschenrechte.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

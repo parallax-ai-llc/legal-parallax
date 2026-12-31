@@ -4,7 +4,8 @@ name: "死刑と極刑：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "憲法", "人権"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Overview_of_the_Old_Seodaemun_Prison_%28%EA%B5%AC%EC%84%9C%EB%8C%80%EB%AC%B8%ED%98%95%EB%AC%B4%EC%86%8C%29.jpg/1280px-Overview_of_the_Old_Seodaemun_Prison_%28%EA%B5%AC%EC%84%9C%EB%8C%80%EB%AC%B8%ED%98%95%EB%AC%B4%EC%86%8C%29.jpg"
+imageCredit: "Noh Mun Duek, <a href=\"https://commons.wikimedia.org/wiki/File:Overview_of_the_Old_Seodaemun_Prison_(%EA%B5%AC%EC%84%9C%EB%8C%80%EB%AC%B8%ED%98%95%EB%AC%B4%EC%86%8C).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Capital_punishment"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-11"
 
 この僅差――1票差――は、将来の申立てが違憲の方向に傾く可能性があるかについて継続的な議論を呼んでいる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="2010年に5対4で死刑制度を合憲とした韓国憲法裁判所" loading="lazy" />
+<figcaption>2010年に5対4で死刑制度を合憲とした韓国憲法裁判所<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ### 立法上の取り組み
 
 1999年以来、国会に死刑廃止法案が複数提出されている。2004年には国会議員175名（299名中）が廃止法案を共同提出したが、投票に至らず会期切れとなった。その後2008年、2012年、2016年、2020年に廃止法案が提出されたが、いずれも本会議の投票に至っていない。
@@ -106,6 +112,11 @@ lastUpdated: "2026-03-11"
 
 アイダホは2025年3月12日にHB 37を制定し、銃殺を主要な執行方法とした。サウスカロライナは2025年3月7日にブラッド・シグモンの処刑で15年ぶりの銃殺刑を実施した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d6/SQ_old_execution_room.jpg" alt="カリフォルニア州サン・クエンティン州立刑務所の旧死刑執行室" loading="lazy" />
+<figcaption>カリフォルニア州サン・クエンティン州立刑務所の旧死刑執行室<span class="credit">California Department of Corrections and Rehabilitation, <a href="https://commons.wikimedia.org/wiki/File:SQ_old_execution_room.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 2025年の執行急増
 
 数年間の執行件数減少の後、2025年には劇的な増加が見られた。フロリダが15件の執行で全国をリードし、アラバマとテキサスがそれぞれ5件で続いた。大多数が南部の州で行われ、それ以外の地域で行われたのは5件のみであった（アリゾナ2件、インディアナ2件、ミズーリ1件）。
@@ -123,6 +134,11 @@ lastUpdated: "2026-03-11"
 | **Glossip v. Gross**, 576 U.S. 863 | 2015 | ミダゾラムを使用した薬物注射は残虐かつ異常な刑罰に該当しない；異議申立者は既知かつ利用可能な代替方法を特定する必要 |
 | **Glossip v. Oklahoma**, 604 U.S. ___ | 2025 | 検察の不正行為による有罪判決と死刑判決を破棄；重要証人の精神医学的証拠の隠匿 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="死刑を停止させ（Furman、1972年）、その後復活させた（Gregg、1976年）合衆国最高裁判所" loading="lazy" />
+<figcaption>死刑を停止させ（Furman、1972年）、その後復活させた（Gregg、1976年）合衆国最高裁判所<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Kennedy v. Louisianaへの挑戦
 
 注目すべき傾向として、フロリダ（2023年）、テネシー（2024年）、アイダホ（2025年）、およびアラバマ（2025年）が児童強姦に対する死刑を規定する法律を制定し、2008年のKennedy v. Louisiana判決に直接異議を唱えている。これらの法律は違憲性の争いに直面すると予想される。
@@ -137,6 +153,11 @@ lastUpdated: "2026-03-11"
 > （「死刑は廃止された。」）
 
 この規定は1949年5月23日に発効し、ドイツは憲法上死刑を廃止した最も初期の国の一つとなった。第102条は第79条第3項の「永遠条項」（Ewigkeitsklausel）により保護されている。同条項は第1条および第20条に定められた原則に影響を及ぼす憲法改正を禁止しており、拡張解釈により、法学者は第102条が第1条第1項に基づく人間の尊厳の表現として保護されると広く主張している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Pr%C3%A4ambel_Grundgesetz_1949.jpeg/1280px-Pr%C3%A4ambel_Grundgesetz_1949.jpeg" alt="第102条で「死刑は廃止する」と定めた1949年のドイツ基本法" loading="lazy" />
+<figcaption>第102条で「死刑は廃止する」と定めた1949年のドイツ基本法<span class="credit">Parlamentarischer Rat, <a href="https://commons.wikimedia.org/wiki/File:Pr%C3%A4ambel_Grundgesetz_1949.jpeg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 歴史的背景
 
@@ -204,6 +225,11 @@ EUは1998年に最初の死刑ガイドラインを採択し、直近では2013�
 **Al-Saadoon and Mufdhi v. United Kingdom (2010), Application No. 61498/08：**
 裁判所は、英国軍が拘束する2名のイラク人被拘禁者を死刑に直面し得るイラク当局に移送することが第3条に違反すると認定した。重要なのは、裁判所が加盟国の一貫した慣行および第6・第13議定書の採択を通じて、条約第2条は「すべての状況において死刑を禁止するように修正された」と述べ、死刑の禁止が条約上の基本的な生命に対する権利の一部となったことを確認した点である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### 欧州評議会加盟条件
 
 1994年以来、欧州評議会はすべての新規加盟国に対し、加盟条件として死刑の即時モラトリアムを課し、指定された期間内に第6議定書を批准することを約束させている。ロシアは1996年にこうした約束のもとに加盟したが第6議定書を批准せず、2022年3月にウクライナ侵攻に伴い欧州評議会から除名された。ベラルーシは積極的に死刑を執行し続ける唯一の欧州の国であり、欧州評議会に加盟を認められたことがない。
@@ -221,6 +247,11 @@ EUは1998年に最初の死刑ガイドラインを採択し、直近では2013�
 3. **事実上のモラトリアム（韓国）：** 立法的変更を伴わない行政的抑制であり、法的不確実性を生じさせている。死刑は法律上利用可能なままであり、死刑囚は宙ぶらりんの状態に置かれ、モラトリアムは理論上行政的決定により撤回され得る。
 
 4. **内部的分裂を伴う積極的存置（米国）：** 廃止と存置が共存する連邦主義的なパッチワークであり、一部の州が廃止する一方で他の州が対象犯罪と執行方法を拡大するという乖離の傾向が近年見られる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Capital_punishment_in_the_world.png/1280px-Capital_punishment_in_the_world.png" alt="世界各国の死刑制度の状況を示す地図" loading="lazy" />
+<figcaption>世界各国の死刑制度の状況を示す地図<span class="credit">Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Capital_punishment_in_the_world.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 法理としての人間の尊厳
 

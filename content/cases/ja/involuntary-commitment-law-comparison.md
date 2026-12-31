@@ -4,7 +4,8 @@ name: "非自発的入院：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["医療法", "精神保健法", "市民的自由"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Utica_State_Hospital.jpg/500px-Utica_State_Hospital.jpg"
+imageCredit: "HRS, <a href=\"https://commons.wikimedia.org/wiki/File:Utica_State_Hospital.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Involuntary_commitment"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の非自発的入院制度は、2016年の憲法裁判所の決定および改革された精神健康福祉法の制定に続いて根本的に変革された。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/South_Korean_Constitutional_Court_building.jpg/500px-South_Korean_Constitutional_Court_building.jpg" alt="韓国憲法裁判所" loading="lazy" />
+<figcaption>2016年、保護義務者の同意と精神科専門医1人の診断だけで可能だった強制入院規定を違憲とした韓国憲法裁判所。<span class="credit">Wndeowjdqh, <a href="https://commons.wikimedia.org/wiki/File:South_Korean_Constitutional_Court_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **憲法裁判所決定（2014헌가9、2016年9月29日）：** 憲法裁判所は、家族の同意および入院施設の精神科医一人の診断のみに基づく非自発的入院を認めていた旧精神保健法の規定を違憲と宣言した。裁判所は、これらの規定が不当な自由の剥奪に対する適切な手続的保障を提供しなかったことにより、身体の自由に対する憲法上の権利（憲法第12条）および尊厳に対する権利（第10条）を侵害したと判示した。裁判所は国会に2018年9月30日までに改革立法を制定するよう命じた。
 
@@ -121,6 +127,11 @@ lastUpdated: "2026-03-11"
 
 **BVerfG、2018年7月24日判決（2 BvR 309/15および2 BvR 502/16）：** 裁判所は、精神科患者の五点固定（Fuenf-Punkt-Fixierung）は事前の司法許可（または緊急の場合は遅滞のない事後の司法審査）を要する自由の剥奪を構成すると判示した。この画期的な判決は、従来は施設の裁量内の医療上の決定と見なされていた機械的拘束にまで司法監督の要件を拡大した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="カールスルーエの連邦憲法裁判所" loading="lazy" />
+<figcaption>2018年に精神科患者の5点拘束（Fünf-Punkt-Fixierung）には事前の裁判官の許可が必要だと判断した連邦憲法裁判所。<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 司法の許可
 
 全ての非自発的入院には後見裁判所（Betreuungsgericht）による司法の許可が必要である。緊急の場合、限定された期間（通常24時間から翌日の終わりまで）司法の許可なしに一時的な入院が認められるが、その後司法の確認を得なければならない。
@@ -136,6 +147,11 @@ lastUpdated: "2026-03-11"
 2. 精神障害は強制収容を正当化する種類または程度のものでなければならない。
 3. 収容の継続の有効性は障害の持続に依存する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Courtroom_European_Court_of_Human_Rights_05.JPG/1280px-Courtroom_European_Court_of_Human_Rights_05.JPG" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>精神障害者の拘禁に第5条1項(e)を適用する欧州人権裁判所。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_05.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Stanev v. Bulgaria（申立番号36760/06、大法廷判決2012年1月17日）：** 大法廷は、制限された法的行為能力を有する成人の社会福祉施設への収容を取り扱った。裁判所は第3条、第5条、および第13条の違反を認定し、施設の状況は品位を傷つける取扱いを構成し、申立人は法律で定められた手続によらずに自由を剥奪されたと判示した。
 
 **Ilnseher v. Germany（申立番号10211/12および27505/14、大法廷判決2018年12月4日）：** 大法廷は、精神障害のある犯罪者に対する予防拘禁の遡及的賦課について第5条および第7条の違反を認定しなかった。裁判所は、予防拘禁には真正な治療目的および適切な治療が伴わなければならないことを確認した。
@@ -149,6 +165,11 @@ lastUpdated: "2026-03-11"
 ### 障害者の権利に関する国連条約（CRPD）
 
 韓国（2008年）、EU（2010年）、ドイツ（2009年）が批准し、アメリカ合衆国が署名したが批准していないCRPDは、第14条（自由及び身体の安全）を通じて非自発的入院に異議を唱えている。CRPD委員会はこの規定を、心理社会的障害を含む障害に基づく自由の剥奪を禁止するものと解釈している。この解釈は欧州人権条約第5条第1項(e)の枠組みおよび国内の入院法との緊張を生み出しており、各法域は様々な程度の調整で対応してきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg/1280px-Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg" alt="ジュネーブのパレ・デ・ナシオン" loading="lazy" />
+<figcaption>国連障害者権利委員会が会合を開くジュネーブのパレ・デ・ナシオン。<span class="credit">MediaSociety, <a href="https://commons.wikimedia.org/wiki/File:Palais_des_Nations,_United_Nations,_Geneva.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

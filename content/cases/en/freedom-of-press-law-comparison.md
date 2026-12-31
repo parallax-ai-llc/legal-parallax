@@ -4,7 +4,8 @@ name: "Freedom of the Press: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Media Law", "Freedom of Expression"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Double_Octuple_Newspaper_Press.jpg/1280px-Double_Octuple_Newspaper_Press.jpg"
+imageCredit: "Sue Clark, <a href=\"https://commons.wikimedia.org/wiki/File:Double_Octuple_Newspaper_Press.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_the_press"
 lastUpdated: "2026-03-11"
@@ -38,6 +39,11 @@ The Press Arbitration Act (언론중재 및 피해구제 등에 관한 법률) e
 
 South Korea's criminal defamation regime poses the most significant legal threat to press freedom. Article 307 of the Criminal Act (형법) criminalizes defamation through public allegation of facts, with penalties of up to two years' imprisonment for true statements and up to five years for false statements. Article 309 imposes enhanced penalties for defamation through publications, including up to three years' imprisonment for true statements and seven years for false statements.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="The Constitutional Court of Korea in Seoul" loading="lazy" />
+<figcaption>The Constitutional Court of Korea in Seoul<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 The Supreme Court of Korea (대법원) has developed a "public interest" defense under which defamation is not punishable if the statement concerns matters of public interest and the speaker had reasonable grounds to believe the statement was true. However, the burden of proof falls on the defendant, creating asymmetric pressure on journalists.
 
 ### Recent Developments
@@ -56,6 +62,11 @@ The First Amendment provides that "Congress shall make no law... abridging the f
 
 **Nebraska Press Association v. Stuart, 427 U.S. 539 (1976):** The Court struck down a gag order prohibiting press coverage of a criminal case, holding that prior restraints on speech are the "most serious and least tolerable infringement on First Amendment rights" and are presumptively unconstitutional.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Affidavit_signed_by_Robert_Smith_in_the_Pentagon_Papers_Case.jpg/1280px-Affidavit_signed_by_Robert_Smith_in_the_Pentagon_Papers_Case.jpg" alt="An affidavit filed in the Pentagon Papers case, New York Times Co. v. United States (1971)" loading="lazy" />
+<figcaption>An affidavit filed in the Pentagon Papers case, New York Times Co. v. United States (1971)<span class="credit">RHDavis720, <a href="https://commons.wikimedia.org/wiki/File:Affidavit_signed_by_Robert_Smith_in_the_Pentagon_Papers_Case.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Source Protection
 
 The Supreme Court in Branzburg v. Hayes, 408 U.S. 665 (1972), held 5-4 that reporters have no First Amendment privilege to refuse to testify before grand juries. However, Justice Powell's concurrence suggested a balancing test that lower courts have adopted. As of 2026, 49 states and the District of Columbia have enacted shield laws providing varying degrees of source protection for journalists, but no federal shield law exists. The PRESS Act has been introduced in Congress but has not been enacted.
@@ -73,6 +84,11 @@ Article 5(1) of the Basic Law guarantees freedom of the press and freedom of rep
 ### Spiegel Decision (BVerfGE 20, 162 (1966))
 
 The Federal Constitutional Court's Spiegel decision is the foundational ruling on press freedom in Germany. In 1962, the offices of Der Spiegel magazine were raided and its editor, Rudolf Augstein, was arrested following the publication of an article on NATO defense plans that the government alleged contained state secrets. The Court held that the free press serves an indispensable function in a democratic state and that restrictions on press freedom must be narrowly tailored and strictly proportionate. The decision established the institutional guarantee (institutionelle Garantie) of press freedom as a structural element of democratic governance.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Spiegel_Building_Hamburg_1.jpg" alt="The former Der Spiegel building in Hamburg; the 1962 Spiegel affair led to the Federal Constitutional Court's 1966 Spiegel decision" loading="lazy" />
+<figcaption>The former Der Spiegel building in Hamburg; the 1962 Spiegel affair led to the Federal Constitutional Court's 1966 Spiegel decision<span class="credit">SKopp, <a href="https://commons.wikimedia.org/wiki/File:Spiegel_Building_Hamburg_1.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Source Protection (Zeugnisverweigerungsrecht)
 
@@ -99,6 +115,11 @@ The European Court of Human Rights has recognized the press as a "public watchdo
 **Magyar Helsinki Bizottság v. Hungary (Application No. 18030/11, Grand Chamber, 2016):** The Grand Chamber recognized a right of access to state-held information under Article 10, holding that refusal to provide information requested by an NGO for the purpose of contributing to public debate could constitute an interference with Article 10 rights.
 
 **Sedletska v. Ukraine (Application No. 42634/18, 2021):** The Court found that a Ukrainian court's order granting prosecutors access to a journalist's phone records to identify a source violated Article 10, reaffirming the essential nature of source protection.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU Media Freedom Act
 

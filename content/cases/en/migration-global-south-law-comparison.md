@@ -4,7 +4,8 @@ name: "Migration and Displacement: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Migration Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Frontera_San_Antonio_-_C%C3%BAcuta_%282018%29_01.jpg/1280px-Frontera_San_Antonio_-_C%C3%BAcuta_%282018%29_01.jpg"
+imageCredit: "Proveaong, <a href=\"https://commons.wikimedia.org/wiki/File:Frontera_San_Antonio_-_C%C3%BAcuta_(2018)_01.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Forced_displacement"
 lastUpdated: "2026-03-17"
@@ -29,6 +30,11 @@ Migration and displacement in the Global South encompass vast internal populatio
 ### The Hukou System and Internal Migration
 
 China's internal migration regime is anchored in the Household Registration Regulations of the People's Republic of China (中华人民共和国户口登记条例), enacted by the National People's Congress Standing Committee on January 9, 1958. This foundational regulation establishes the hukou system, requiring every citizen to register with local authorities and classifying individuals by type (agricultural/non-agricultural) and locality. As discussed in the caste discrimination document, the hukou system creates structural barriers to internal migrants' integration in destination cities.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%B1%85%E6%B0%91%E6%88%B7%E5%8F%A3%E7%B0%BF.jpg/960px-%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%B1%85%E6%B0%91%E6%88%B7%E5%8F%A3%E7%B0%BF.jpg" alt="A household registration (hukou) booklet of the People’s Republic of China" loading="lazy" />
+<figcaption>A household registration (hukou) booklet of the People’s Republic of China<span class="credit">中华人民共和国政府, <a href="https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%B1%85%E6%B0%91%E6%88%B7%E5%8F%A3%E7%B0%BF.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 The scale of China's internal migration is unmatched globally. The National Bureau of Statistics (NBS) reported 376 million internal migrants (renkou liudong) in 2023, of whom approximately 172 million were inter-provincial migrants. This floating population (liudong renkou) -- roughly equivalent to the entire population of the United States -- faces a regime of differential access to public services based on hukou status.
 
@@ -78,6 +84,11 @@ The COVID-19 lockdown crisis generated significant Supreme Court intervention:
 - In **In Re: Problems and Miseries of Migrant Labourers (2020)**, the Supreme Court took suo motu cognizance of the migrant crisis, directing state governments to provide food, shelter, and transport to stranded workers. The Court issued orders requiring registration of migrant workers, operation of free transport, and provision of employment under MGNREGA upon return.
 - In **Alakh Alok Srivastava v. Union of India (2020)**, the Court addressed the plight of migrants walking on railway tracks, directing that no migrants be charged fares for travel.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Supreme_Court_of_India_-_Central_Wing.jpg" alt="Supreme Court of India, New Delhi" loading="lazy" />
+<figcaption>Supreme Court of India, New Delhi<span class="credit">MohitSingh, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_-_Central_Wing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### Citizenship and Cross-Border Migration
 
 India's cross-border migration issues intersect with citizenship law. The **Citizenship Amendment Act, 2019 (CAA)** amended the Citizenship Act, 1955, to provide accelerated citizenship for persecuted religious minorities (Hindus, Sikhs, Buddhists, Jains, Parsis, Christians) from Afghanistan, Bangladesh, and Pakistan who entered India before December 31, 2014. The Act's exclusion of Muslims triggered massive protests and was challenged as violating Article 14 (right to equality). The Supreme Court has not yet rendered a final decision on the CAA's constitutionality, though the rules for implementation were notified in March 2024.
@@ -93,6 +104,11 @@ South Africa's migration framework operates under the Immigration Act 13 of 2002
 - **Section 21(1):** Everyone has the right to freedom of movement.
 - **Section 21(3):** Every citizen has the right to enter, to remain in, and to reside anywhere in the Republic.
 - **Section 22:** Every citizen has the right to choose their trade, occupation, or profession freely.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="Constitutional Court of South Africa, Johannesburg" loading="lazy" />
+<figcaption>Constitutional Court of South Africa, Johannesburg<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 South Africa hosts approximately 250,000 recognized refugees and asylum seekers, primarily from the Democratic Republic of Congo, Somalia, Ethiopia, and Zimbabwe. The Refugees Act provides for non-refoulement (Section 2), the right to work and study (Section 27(f)), and access to basic services. However, the asylum system faces chronic backlogs (over 180,000 pending applications as of 2024), and the 2017 amendments introduced restrictions including a requirement that asylum applications be submitted within 5 days of entry.
 
@@ -149,6 +165,11 @@ Colombia's internal displacement crisis -- the largest in the Western Hemisphere
 
 - **Sentencia T-025/2004:** The Colombian Constitutional Court declared an "unconstitutional state of affairs" (estado de cosas inconstitucional) regarding the government's failure to protect displaced persons' rights, issuing over 400 follow-up orders through its Auto mechanism directing specific government actions.
 - **Law 1448 of 2011 (Victims and Land Restitution Law):** Established a comprehensive framework for victim reparation and land restitution, creating specialized land restitution judges and reversing the burden of proof regarding land abandonment.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Venezuelans_on_C%C3%BAcuta_streets.jpg/1280px-Venezuelans_on_C%C3%BAcuta_streets.jpg" alt="Venezuelan migrants on the streets of Cúcuta, Colombia" loading="lazy" />
+<figcaption>Venezuelan migrants on the streets of Cúcuta, Colombia<span class="credit">PROVEA, <a href="https://commons.wikimedia.org/wiki/File:Venezuelans_on_C%C3%BAcuta_streets.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## Southeast Asia
 

@@ -4,7 +4,8 @@ name: "跨境判决：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["国际法", "民事诉讼", "法律冲突"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg"
+imageCredit: "FrDr, <a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Enforcement_of_foreign_judgments"
 lastUpdated: "2026-03-11"
@@ -49,6 +50,11 @@ lastUpdated: "2026-03-11"
 
 大法院在2015다207747号判决（2017年6月29日）中阐明了互惠要件，认定互惠应参照外国司法管辖区承认的一般条件来评估，而非要求完全相同的程序机制。法院采用了灵活的方法，考察外国司法管辖区的要件是否实质上不比韩国的要件更为严苛。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="首尔的韩国大法院大楼" loading="lazy" />
+<figcaption>韩国大法院在2015Da207747号判决（2017年）中对《民事诉讼法》第217条的互惠要件采取了灵活的认定方法。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 方法总结
 
 | 要件 | 韩国适用情况 |
@@ -80,6 +86,11 @@ UFCMJRA规定对终局的、确定的和可执行的外国货币判决予以承�
 ### Hilton诉Guyot案（1895年）
 
 最高法院在Hilton v. Guyot, 159 U.S. 113（1895年）案中的判决确立了外国判决承认的普通法框架，包括互惠要件。但在已采用UFMJRA和UFCMJRA的州中，该两部统一法律已在很大程度上取代了Hilton案，取消了互惠要件。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>美国最高法院在Hilton v. Guyot案（1895年）中确立了承认外国判决的普通法框架，其中包括互惠要求。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 美国判决在海外
 
@@ -115,6 +126,11 @@ ZPO第328条第1款确立了承认非欧盟外国判决的五项要件：
 
 德国法院一贯认为，美国惩罚性赔偿判决在超出补偿性赔偿的部分违反德国公共政策（公共秩序）。联邦最高法院（BGH）在1992年6月4日判决（IX ZR 149/91）中确立了这一原则，认定美国损害赔偿判决的惩罚性部分不能依据ZPO第328条第1款第4项予以承认。但联邦最高法院承认了此类判决的补偿性部分。较近期的判决对此立场进行了细化，承认具有威慑功能的部分损害赔偿可能与德国法律兼容，特别是在德国法律本身已在某些领域纳入惩罚性因素的情况下。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="卡尔斯鲁厄的联邦最高法院（Bundesgerichtshof）" loading="lazy" />
+<figcaption>联邦最高法院（BGH）在1992年6月4日的裁决（IX ZR 149/91）中以违反德国公共秩序为由，拒绝承认美国损害赔偿判决中的惩罚性部分。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 《布鲁塞尔I重铸条例》（欧盟判决）
 
 在欧盟内部，Regulation (EU) No 1215/2012（《布鲁塞尔I重铸条例》）从根本上改变了判决的承认与执行。自2015年1月10日起生效，该条例取消了对其他欧盟成员国判决的执行许可程序。在一成员国作出且在该国可执行的判决，无需任何可执行性声明即可在其他成员国执行（第39条）。拒绝承认的理由受到限制，且不得包括对判决实质的审查（第45-46条）。
@@ -149,6 +165,11 @@ Regulation (EU) No 1215/2012——2012年12月12日欧洲议会和理事会关�
 ### 欧洲人权法院判例法
 
 欧洲人权法院依据《欧洲人权公约》第6条第1款处理了跨境判决执行问题。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡法院在Hornsby v. Greece案（1997年）中裁定，第6条第1款规定的诉诸法院权包括判决的执行。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Hornsby诉希腊案（申诉号18357/91，1997年3月19日判决）：** 法院认定第6条第1款下的诉诸法院权包括判决执行权。国家未能执行终局国内判决构成对第6条的违反。
 

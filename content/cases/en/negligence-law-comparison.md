@@ -4,7 +4,8 @@ name: "Negligence: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Tort Law", "Civil Liability", "Personal Injury"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Donoghue_v_Stevenson_Snail_In_The_Bottle_Paisley_-_geograph.org.uk_-_3796571.jpg"
+imageCredit: "david cameron photographer, <a href=\"https://commons.wikimedia.org/wiki/File:Donoghue_v_Stevenson_Snail_In_The_Bottle_Paisley_-_geograph.org.uk_-_3796571.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Negligence"
 lastUpdated: "2026-03-11"
@@ -36,6 +37,11 @@ South Korea's negligence law is anchored in the Civil Act (민법), enacted in 1
 ### Standard of Care
 
 The Korean standard of care is measured against the objective benchmark of a "good manager's duty of care" (선량한 관리자의 주의의무), derived from Civil Act Article 681. Courts evaluate whether the defendant exercised the level of care that a reasonable and prudent person in the same profession or position would have exercised under the same circumstances. The Supreme Court of Korea has consistently held that this standard must be assessed contextually, accounting for the nature of the activity, the foreseeability of harm, and the social utility of the conduct.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea building in Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-dong, Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Causation and Proof
 
@@ -69,6 +75,11 @@ The duty analysis in American law was profoundly shaped by Judge Benjamin Cardoz
 
 American courts apply a two-pronged causation analysis. Actual cause (cause-in-fact) is typically determined by the "but-for" test: but for the defendant's negligence, would the harm have occurred? In cases involving multiple sufficient causes, many jurisdictions apply the "substantial factor" test from Anderson v. Minneapolis, St. Paul & Sault Ste. Marie Railway Co., 146 Minn. 430 (1920). Proximate cause (legal cause) limits liability to harms within the scope of the risk created by the defendant's negligence, as articulated in the Restatement (Third).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/LIRR_train_at_East_New_York_station%2C_December_2017.JPG/1280px-LIRR_train_at_East_New_York_station%2C_December_2017.JPG" alt="Long Island Rail Road train at East New York station" loading="lazy" />
+<figcaption>East New York station on the Long Island Rail Road, where the 1924 platform accident behind Palsgraf v. Long Island Railroad Co. (1928) occurred.<span class="credit">Pi.1415926535, <a href="https://commons.wikimedia.org/wiki/File:LIRR_train_at_East_New_York_station,_December_2017.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Comparative and Contributory Fault
 
 American jurisdictions follow one of four approaches to plaintiff fault:
@@ -97,6 +108,11 @@ German negligence law is codified primarily in the Bürgerliches Gesetzbuch (BGB
 **Section 823(1) BGB -- Delictual Liability:** "A person who, intentionally or negligently, unlawfully injures the life, body, health, freedom, property or another right of another person is liable to make compensation to the other party for the damage arising from this" (Wer vorsätzlich oder fahrlässig das Leben, den Körper, die Gesundheit, die Freiheit, das Eigentum oder ein sonstiges Recht eines anderen widerrechtlich verletzt, ist dem anderen zum Ersatz des daraus entstehenden Schadens verpflichtet).
 
 **Section 276 BGB -- Fahrlässigkeit:** Negligence is defined as the failure to exercise the care required in ordinary dealings (die im Verkehr erforderliche Sorgfalt). This is an objective standard measured against a reasonable person in the defendant's position, though professional standards apply to persons acting in a professional capacity.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg/1280px-Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg" alt="Federal Court of Justice of Germany in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe, Germany's highest court for civil and criminal matters.<span class="credit">Kucharek, <a href="https://commons.wikimedia.org/wiki/File:Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Protected Rights under Section 823(1)
 
@@ -129,6 +145,11 @@ The ECHR has developed a significant body of jurisprudence addressing state negl
 **Öneryıldız v. Turkey (Application No. 48939/99, Grand Chamber Judgment of November 30, 2004):** The Court found a violation of Article 2 arising from a methane explosion at a municipal waste-collection site that killed 39 people. Turkey was held liable for negligent failure to enforce regulations and warn inhabitants of the known risk, establishing that state negligence in regulatory enforcement can give rise to Article 2 liability.
 
 **Z and Others v. United Kingdom (Application No. 29392/95, Judgment of May 10, 2001):** The Court found a violation of Article 3 where local authority social services negligently failed to protect children from prolonged abuse and neglect despite being aware of the situation, establishing that negligent failure to act can constitute inhuman or degrading treatment.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU Product Liability Framework
 

@@ -4,7 +4,8 @@ name: "Military Law and Discipline: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Military Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Trajan%27s_Column.jpg/1280px-Trajan%27s_Column.jpg"
+imageCredit: "Wknight94, <a href=\"https://commons.wikimedia.org/wiki/File:Trajan%27s_Column.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Military_justice"
 lastUpdated: "2026-03-16"
@@ -41,6 +42,11 @@ The Hittite Laws (ca. 1650-1500 BCE), while primarily civil and criminal in char
 
 The Hittite vassal treaties imposed military obligations on subject rulers, requiring them to provide troops on command and to refrain from harboring deserters. The treaty between Hattusili III and Ramesses II (ca. 1259 BCE), one of the earliest surviving international agreements, included provisions for the extradition of fugitives, including military deserters, demonstrating the international dimension of military law even in the Bronze Age.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Ankara_Anatolian_Civilizations_Carchemish_orthostats_Long_Wall_Warriors_in_2011_03.jpg/1280px-Ankara_Anatolian_Civilizations_Carchemish_orthostats_Long_Wall_Warriors_in_2011_03.jpg" alt="Warriors on Neo-Hittite orthostats from Carchemish (900–700 BCE), Museum of Anatolian Civilizations, Ankara." loading="lazy" />
+<figcaption>Warriors on Neo-Hittite orthostats from Carchemish (900–700 BCE), Museum of Anatolian Civilizations, Ankara.<span class="credit">Dosseman, <a href="https://commons.wikimedia.org/wiki/File:Ankara_Anatolian_Civilizations_Carchemish_orthostats_Long_Wall_Warriors_in_2011_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Roman Law
 
 ### Republican Military Discipline
@@ -70,6 +76,11 @@ The Sima Fa, attributed to Sima Rangju, the military minister of the state of Qi
 The Tang Code (唐律疏議, 653 CE) included comprehensive military provisions in its section on military defense (衛禁律, Weijin Lü). Article 63 prescribed penalties for failure to respond to a military summons: 100 strokes of the heavy staff for failure to report within the specified time, increasing to strangulation for failure to report when the enemy was at the border. Article 64 addressed unauthorized retreat: death for a commander who retreated without orders when the enemy was engaged. The Tang military code (軍防令, Junfang Ling) provided additional detail on camp discipline, guard duties, signal systems, and the chain of command.
 
 The Ming dynasty (1368-1644) developed a distinctive military-legal system through the weisuo (衛所) garrison system, in which hereditary military households (軍戶, junhu) were registered separately from civilian households and governed by military law administered through the five Chief Military Commissions (五軍都督府, Wujun Dudufu). The Ming military code prescribed harsh penalties for desertion (death for a soldier who deserted to the enemy; 100 strokes and frontier service for unauthorized absence), cowardice (death for a commander who fled battle), and insubordination.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Bamboo_book_-_binding_-_UCR.jpg/1280px-Bamboo_book_-_binding_-_UCR.jpg" alt="A bamboo-slip edition of Sun Tzu's The Art of War." loading="lazy" />
+<figcaption>A bamboo-slip edition of Sun Tzu's The Art of War.<span class="credit">vlasta2, bluefootedbooby on flickr.com, <a href="https://commons.wikimedia.org/wiki/File:Bamboo_book_-_binding_-_UCR.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### Korean and Japanese Military Law
 

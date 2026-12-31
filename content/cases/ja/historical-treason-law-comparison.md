@@ -4,7 +4,8 @@ name: "反逆罪と不敬罪：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史"
 occupation: ["法制史", "比較法", "憲法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Gunpowder_Plot_conspirators.jpg/1280px-Gunpowder_Plot_conspirators.jpg"
+imageCredit: "Crispijn van de Passe the Elder, <a href=\"https://commons.wikimedia.org/wiki/File:Gunpowder_Plot_conspirators.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treason"
 lastUpdated: "2026-03-16"
@@ -76,6 +77,11 @@ lastUpdated: "2026-03-16"
 - 有罪者の子に対する資格制限――maiestas で有罪となった者の子は、官職に就くことおよび相続を受けることを禁じられた（テオドシウス、C. 9.14）
 
 **死後の訴追：** 特異なことに、maiestas は被告人の死後であっても訴追可能であった。遺産は没収され、故人の記憶は断罪された。この特徴によりmaiestas は特に危険な告発となった。政治的敵対者に対していつでも向けることができたからである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Tarragona_Museum_Bust_Tiberius.jpg/1280px-Tarragona_Museum_Bust_Tiberius.jpg" alt="大逆罪（マイエスタス）訴追が急増したティベリウス帝の胸像（タラゴナ国立考古学博物館）。" loading="lazy" />
+<figcaption>大逆罪（マイエスタス）訴追が急増したティベリウス帝の胸像（タラゴナ国立考古学博物館）。<span class="credit">Ad Meskens, <a href="https://commons.wikimedia.org/wiki/File:Tarragona_Museum_Bust_Tiberius.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 東アジア法
 
@@ -172,6 +178,11 @@ lastUpdated: "2026-03-16"
 7. **大法官、財務長官、またはいずれかの裁判官を、その職務を遂行中にその場所において殺害すること。**
 
 **小逆罪：** 法令はまた小逆罪を定義した。自己の主君を殺すこと（使用人が主人を殺すこと）、妻が夫を殺すこと、または聖職者がその高位聖職者を殺すこと。小逆罪で有罪となった女性の刑罰は火刑であった（1790年に廃止）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/London%2C_Tower_of_London%2C_Traitors%27_Gate_--_2016_--_4652.jpg/1280px-London%2C_Tower_of_London%2C_Traitors%27_Gate_--_2016_--_4652.jpg" alt="反逆の罪に問われた多くの者が連行されたロンドン塔の「反逆者の門」。" loading="lazy" />
+<figcaption>反逆の罪に問われた多くの者が連行されたロンドン塔の「反逆者の門」。<span class="credit">Dietmar Rabich, <a href="https://commons.wikimedia.org/wiki/File:London,_Tower_of_London,_Traitors%27_Gate_--_2016_--_4652.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### その後の展開
 

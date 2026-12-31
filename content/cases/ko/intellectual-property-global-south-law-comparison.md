@@ -4,7 +4,8 @@ name: "지적재산권 보호: 글로벌 사우스 법률 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "지적재산권법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/WIPO_Headquarters_in_Autumn.jpg/1280px-WIPO_Headquarters_in_Autumn.jpg"
+imageCredit: "Emmanuel Berrod, <a href=\"https://commons.wikimedia.org/wiki/File:WIPO_Headquarters_in_Autumn.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Intellectual_property"
 lastUpdated: "2026-03-17"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-17"
 - **최고인민법원 지식산권법정**(最高人民法院知识产权法庭, 2019년 1월 1일 설립): 최고인민법원 내 전문 법정으로서 전국의 모든 특허 및 기술 지적재산권 사건에 대한 배타적 항소 관할권을 행사하여 통일된 항소 기준을 마련하였다. 설립 후 첫 5년간(2019~2023) 이 법정은 15,000건 이상의 사건을 처리하면서 표준필수특허(SEP) 실시허락, FRAND 요율, 소송금지명령, 영업비밀 보호에 관한 선례를 확립하였다.
 - **인터넷 법원**: 항저우 인터넷 법원(2017), 베이징 인터넷 법원(2018), 광저우 인터넷 법원(2018)은 블록체인 기반 증거 보전을 포함한 완전한 디지털 절차를 통해 온라인 지적재산권 분쟁을 처리한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supreme_People%27s_Court_in_Beijing.jpg/1280px-Supreme_People%27s_Court_in_Beijing.jpg" alt="베이징의 중국 최고인민법원" loading="lazy" />
+<figcaption>2019년부터 전국의 기술적 특허 사건 항소를 심리하는 지식재산법정을 둔 베이징의 최고인민법원.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Supreme_People%27s_Court_in_Beijing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 영업비밀 및 기술이전 문제
 
 극적인 입법 및 제도적 진전에도 불구하고, 중국은 지적재산권 보호, 특히 영업비밀 유용 및 기술이전과 관련하여 국제적 비판에 계속 직면하고 있다. 미국 무역대표부의 특별 301조 보고서는 중국을 우선감시대상국 목록에 유지하고 있다. 주요 동향은 다음과 같다:
@@ -66,6 +72,11 @@ lastUpdated: "2026-03-17"
 - **제3조(d)항 해석 -- Novartis AG v. Union of India, (2013) 6 SCC 1**: 대법원은 이마티닙 메실레이트(Glivec/Gleevec)의 베타결정형에 대한 Novartis의 특허 출원 거절을 확인하면서, 의약 물질에 대한 제3조(d)항의 "효능"은 "치료적 효능"을 의미하며, Novartis가 알려진 유리 염기 형태에 대한 베타결정형의 향상된 치료적 효능을 입증하지 못하였다고 판시하였다. 이 획기적 결정은 인도가 TRIPS가 최소한으로 요구하는 것보다 높은 발명 단계 기준을 설정할 권리를 확인하였으며, 전 세계 특허청과 법원에서 인용되고 있다.
 - **제82조~제94조(강제실시)**: 인도의 강제실시 체계는 특허 발명이 합리적으로 저렴한 가격으로 공중에게 이용 가능하지 않은 경우(제84조 제1항(b)), 특허 발명이 인도 영토 내에서 실시되지 않는 경우(제84조 제1항(c)), 공중의 합리적 요구가 충족되지 않는 경우(제84조 제1항(a))를 포함한 사유로 부여를 허용한다. 특허총국장은 제조 능력이 불충분한 국가에 대한 수출을 위한 강제실시(도하선언 제6항 메커니즘을 이행하는 제92A조)도 발행할 수 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Supreme_Court_of_India_front_view_06.jpg/1280px-Supreme_Court_of_India_front_view_06.jpg" alt="인도 대법원" loading="lazy" />
+<figcaption>Novartis AG v. Union of India(2013)에서 특허법 제3조(d)를 지지한 인도 대법원.<span class="credit">Pinakpani, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_front_view_06.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Natco v. Bayer 강제실시
 
 특허총국장이 2012년 3월 9일 Natco Pharma Ltd.에 소라페닙 토실산염(Nexavar, Bayer Corporation의 항암제 특허 IN/215758)에 대한 강제실시를 부여한 결정은 TRIPS 시대에서 가장 중요한 강제실시 부여로 남아 있다:
@@ -77,6 +88,11 @@ lastUpdated: "2026-03-17"
 ### 전통지식디지털도서관(TKDL)
 
 2001년에 설립된 인도의 TKDL은 세계에서 가장 포괄적인 전통지식 데이터베이스로, 인도 전통 의학 체계(아유르베다, 요가, 유나니, 싯다, 소와리그파)의 45만 건 이상의 처방을 특허 분류 형식으로 5개 언어(영어, 프랑스어, 독일어, 스페인어, 일본어)로 번역하여 포함하고 있다. TKDL은 미국(USPTO), EU(EPO), 영국(UKIPO), 호주(IP Australia), 일본(JPO), 캐나다(CIPO) 특허청에서 양자 협정을 통해 접근하여 심사관이 전통지식에서 선행기술을 확인하고 생물해적 특허 출원을 거절할 수 있도록 한다. 성공적인 이의 제기 사례로는 강황 상처 치유 특허(US Patent 5,401,504, 1997년 취소)와 님 기반 살균제 특허(EPO, 2005년 취소)의 철회가 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Turmeric_rhizome.jpg/1280px-Turmeric_rhizome.jpg" alt="강황 뿌리줄기" loading="lazy" />
+<figcaption>강황 뿌리줄기. 전통지식을 근거로 1997년 강황의 상처 치유 용도에 관한 미국 특허가 취소된 사건은 인도가 TKDL을 만드는 계기가 되었다.<span class="credit">Schlawensko, <a href="https://commons.wikimedia.org/wiki/File:Turmeric_rhizome.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 저작권 및 디지털 문제
 
@@ -164,6 +180,11 @@ INPI의 적체 해소 실행계획(Plano de Combate ao Backlog, 2019~현재)은 
 ### TRIPS 유연성 및 개발 정책
 
 글로벌 사우스의 TRIPS 유연성에 대한 접근 방식은 최대주의적 활용(인도, 제3조(d)항, 강제실시, TKDL)에서 최소주의적 주장(중국 및 멕시코, 양자 협정에서 TRIPS-plus 약속)에 이르는 스펙트럼을 정의한다. 브라질은 중간 위치를 차지하여 하나의 강제실시를 부여하면서 다른 강제실시의 전략적 위협을 유지하고 있다. 남아프리카공화국의 무심사 특허 제도는 역설적으로 취약성(저품질 특허)과 기회(제네릭 시장 진입에 대한 실체적 심사 장벽 없음, 특허는 소송에서 이의 제기 가능)를 동시에 창출한다. 필리핀과 인도네시아는 주로 실제 강제실시 부여를 통해 광범위하게 시험되지 않은 입법적 체계를 통해 TRIPS 유연성을 활용하고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Cwr_main_entrance.jpg/500px-Cwr_main_entrance.jpg" alt="제네바의 WTO 본부 윌리엄 라파르 센터" loading="lazy" />
+<figcaption>TRIPS 협정을 관장하는 세계무역기구(WTO)의 본부, 제네바 윌리엄 라파르 센터.<span class="credit">Lamerica at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Cwr_main_entrance.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 지적재산권 법원 및 집행 역량
 

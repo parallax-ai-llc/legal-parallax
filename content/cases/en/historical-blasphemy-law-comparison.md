@@ -4,7 +4,8 @@ name: "Blasphemy and Sacrilege Law: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Religious Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Francisco_de_Goya_-_Escena_de_Inquisici%C3%B3n_-_Google_Art_Project.jpg/1280px-Francisco_de_Goya_-_Escena_de_Inquisici%C3%B3n_-_Google_Art_Project.jpg"
+imageCredit: "Francisco Goya, <a href=\"https://commons.wikimedia.org/wiki/File:Francisco_de_Goya_-_Escena_de_Inquisici%C3%B3n_-_Google_Art_Project.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Blasphemy_law"
 lastUpdated: "2026-03-16"
@@ -38,6 +39,11 @@ In ancient Mesopotamia, the distinction between "religious" and "secular" law wa
 **Ritual Impurity and Prohibited Practices:** Mesopotamian texts record extensive prohibitions on improper ritual conduct:
 - The surpu incantation series (c. 1000 BCE) catalogued offenses that could provoke divine wrath, including: entering a temple in a state of impurity, eating taboo foods, performing unauthorized rituals, and revealing divine secrets.
 - The šurpu texts also condemned sorcery and malevolent magic (kišpu), treated as an offense against the divine order. The Code of Hammurabi (Law 2) addressed false accusations of sorcery: "If a man has charged another with sorcery and cannot prove it, the one who was charged shall go to the river [ordeal]; if the river overcomes him, the accuser shall take his house."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG/1280px-P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG" alt="The relief atop the Hammurabi stele shows the king receiving authority from the sun god Shamash." loading="lazy" />
+<figcaption>The relief atop the Hammurabi stele shows the king receiving authority from the sun god Shamash.<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### Egyptian Religious Offenses
 
@@ -162,6 +168,11 @@ The witch trials of the 15th-17th centuries represented the confluence of blasph
 
 - **Malleus Maleficarum (1487):** The Dominican inquisitors Kramer and Sprenger's treatise provided systematic guidance for identifying, prosecuting, and punishing witches. Witchcraft was treated as heresy compounded by a pact with the Devil.
 - **Constitutio Criminalis Carolina (1532):** Article 109 prescribed death by burning for harmful sorcery (Zauberei). Article 44 authorized the use of torture in witchcraft investigations.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Malleus_maleficarum%2C_K%C3%B6ln_1520%2C_Titelseite.jpg" alt="Title page of the Malleus Maleficarum (Cologne edition, 1520), the notorious witch-hunting manual." loading="lazy" />
+<figcaption>Title page of the Malleus Maleficarum (Cologne edition, 1520), the notorious witch-hunting manual.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Malleus_maleficarum,_K%C3%B6ln_1520,_Titelseite.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## Common Law Origins
 

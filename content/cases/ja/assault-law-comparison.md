@@ -4,7 +4,8 @@ name: "暴行・傷害：多法域間比較"
 date: "2024-06-20"
 nationality: "グローバル"
 occupation: ["法的分析", "刑法", "比較法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG"
+imageCredit: "Adrian Grycuk, <a href=\"https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en\">CC BY-SA 3.0 pl</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Assault"
 lastUpdated: "2026-03-11"
@@ -19,6 +20,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国刑法は暴行関連の犯罪を2つの異なるカテゴリーで扱っている：暴行の罪（第260条～第262条）と傷害の罪（第257条～第259条）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草区にある韓国大法院。" loading="lazy" />
+<figcaption>ソウル瑞草区にある韓国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 | 犯罪 | 条文 | 刑罰 |
 |------|------|------|
@@ -41,6 +47,11 @@ lastUpdated: "2026-03-11"
 
 米国の暴行・傷害法は連邦、州、地方の法域にわたって大きな差異がある。コモンローの伝統は暴行（他人に差し迫った有害又は侮辱的接触の合理的な懸念を生じさせる故意の行為）と傷害（有害又は侮辱的な身体的接触の故意の加害）を区別する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の米国連邦最高裁判所庁舎。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所庁舎。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **模範刑法典（Section 211.1）：** 両犯罪を「暴行」に統合し、単純暴行を軽罪、加重暴行を重罪と等級分けしている。
 
 ## ドイツ
@@ -60,11 +71,21 @@ lastUpdated: "2026-03-11"
 
 **同意の抗弁（第228条）：** 被害者の同意を得て行われた傷害は、行為が善良な風俗（gute Sitten）に反しない限り違法ではない。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="カールスルーエにあるドイツの民事・刑事の最上級裁判所、連邦通常裁判所（BGH）。" loading="lazy" />
+<figcaption>カールスルーエにあるドイツの民事・刑事の最上級裁判所、連邦通常裁判所（BGH）。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 欧州枠組み
 
 ### ECHR第3条：絶対的禁止
 
 第3条は「何人も拷問又は非人道的な若しくは品位を傷つける取扱い若しくは刑罰に服させられない」と規定する。この禁止は絶対的であり、戦時又は公の緊急事態においても例外や免脱を許さない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所（人権宮）。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所（人権宮）。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 画期的判例
 

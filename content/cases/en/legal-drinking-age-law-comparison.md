@@ -4,7 +4,8 @@ name: "Legal Drinking Age: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Public Health Law", "Consumer Protection", "Youth Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Soju_in_korean_restaurant.JPG/1280px-Soju_in_korean_restaurant.JPG"
+imageCredit: "Clément Bucco-Lechat, <a href=\"https://commons.wikimedia.org/wiki/File:Soju_in_korean_restaurant.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legal_drinking_age"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ South Korea's alcohol regulation framework combines youth protection legislation
 
 Despite legal prohibitions, alcohol consumption by minors remains widespread in South Korea. A 2023 survey by the Ministry of Health and Welfare found that approximately 16.8 percent of adolescents reported having consumed alcohol in the past year. The government has responded with increased enforcement operations, particularly around university entrance examination periods and school graduation seasons.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Bottle_soju.jpg/1280px-Bottle_soju.jpg" alt="Soju, the most widely consumed spirit in South Korea, may not be sold to anyone under 19" loading="lazy" />
+<figcaption>Soju, the most widely consumed spirit in South Korea, may not be sold to anyone under 19.<span class="credit">gteddy (Pixabay), <a href="https://commons.wikimedia.org/wiki/File:Bottle_soju.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 South Korea has one of the highest rates of alcohol consumption per capita among OECD nations, with a strong cultural tradition of communal drinking (회식). The government introduced the "sober culture campaign" (건전 음주문화 캠페인) in 2018, promoting moderate drinking practices and reducing social pressure to consume alcohol in workplace settings.
 
 ### Drunk Driving Reforms
@@ -55,6 +61,11 @@ The Yoon Chang-ho Act (윤창호법), enacted in December 2018 following the dea
 ### Legal Framework
 
 The United States maintains the highest minimum legal drinking age (MLDA) among developed nations at 21, a threshold that is historically recent and constitutionally grounded in the spending power of Congress.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court, which upheld the federal minimum-drinking-age funding condition in South Dakota v. Dole (1987)" loading="lazy" />
+<figcaption>The U.S. Supreme Court, which upheld the federal minimum-drinking-age funding condition in South Dakota v. Dole (1987).<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **National Minimum Drinking Age Act of 1984 (23 U.S.C. Section 158):** Signed by President Ronald Reagan on July 17, 1984, this Act does not directly mandate a drinking age of 21 but conditions 10 percent of federal highway funding on each state maintaining a minimum age of 21 for the purchase and public possession of alcoholic beverages. All 50 states and the District of Columbia had raised their drinking age to 21 by 1988 (Wyoming was the last state to comply).
 
@@ -104,6 +115,11 @@ Germany taxes alcohol through the Alkoholsteuergesetz (Alcohol Tax Act), with di
 ### Cultural Context and Public Health
 
 Germany has one of the highest per capita alcohol consumption rates in Europe, averaging approximately 10.6 liters of pure alcohol per person per year. The concept of Feierabendbier (after-work beer) and the cultural significance of beer gardens (Biergärten) and wine festivals (Weinfeste) reflect the deep integration of alcohol into German social life. The Gaststättengesetz permits the operation of alcohol-serving establishments until 5:00 AM in most Länder, with some jurisdictions imposing no closing time.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Biergarten_at_Night_2.JPG/1280px-Biergarten_at_Night_2.JPG" alt="A Bavarian beer garden; in Germany beer and wine may be bought from age 16" loading="lazy" />
+<figcaption>A Bavarian beer garden; in Germany beer and wine may be bought from age 16.<span class="credit">Martin Falbisoner, <a href="https://commons.wikimedia.org/wiki/File:Biergarten_at_Night_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Reform Proposals
 

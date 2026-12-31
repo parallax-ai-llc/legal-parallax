@@ -4,7 +4,8 @@ name: "Open Source Licensing: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Technology Law", "Intellectual Property", "Software Licensing"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Stallman_GPLv3_launch_MIT_060116.jpg/1280px-Stallman_GPLv3_launch_MIT_060116.jpg"
+imageCredit: "Photographer: Pingswept, <a href=\"https://commons.wikimedia.org/wiki/File:Stallman_GPLv3_launch_MIT_060116.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5\">CC BY-SA 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Open-source_license"
 lastUpdated: "2026-03-11"
@@ -91,6 +92,11 @@ Germany has developed the most extensive judicial precedent for open source lice
 
 **McHardy v. Various Defendants:** Patrick McHardy, a Linux kernel contributor, filed numerous enforcement actions against companies using Linux without GPL compliance, generating significant case law but also controversy regarding aggressive enforcement tactics. Courts addressed questions of standing (whether individual contributors to a collaborative work can enforce the GPL), with the Hamburg Regional Court (LG Hamburg) generally recognizing contributor standing.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Harald_Welte_27C3.jpg/1280px-Harald_Welte_27C3.jpg" alt="Harald Welte speaking at a conference" loading="lazy" />
+<figcaption>Harald Welte, founder of gpl-violations.org, who won the first court enforcement of the GNU GPL in Welte v. Sitecom (Munich, 2004).<span class="credit">Alexander Klink, <a href="https://commons.wikimedia.org/wiki/File:Harald_Welte_27C3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### Copyleft and German Contract Law
 
 German courts have consistently held that copyleft obligations (the requirement to distribute derivative works under the same license) are enforceable as conditions of the copyright license grant. The automatic termination of rights upon license violation (Verfall der Nutzungsrechte) provides an effective enforcement mechanism, as continued use after termination constitutes copyright infringement with all attendant remedies including injunctive relief, damages, and information disclosure.
@@ -108,6 +114,11 @@ The EU's foundational framework for software copyright, Directive 2009/24/EC, es
 ### SAS Institute v. World Programming Ltd (CJEU, Case C-406/10, 2012)
 
 The CJEU held that neither the functionality of a computer program nor the programming language or data file format it uses are protectable by copyright. This decision clarified the scope of software copyright protection across the EU, establishing that open source licenses cannot restrict the use of ideas, interfaces, or functionality -- only the expression of the software code itself.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Sign_in_front_of_the_CJEU_complex_March_2023.png" alt="Sign in front of the Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg, which held in SAS Institute v. World Programming that a program's functionality is not protected by copyright.<span class="credit">Luxofluxo, <a href="https://commons.wikimedia.org/wiki/File:Sign_in_front_of_the_CJEU_complex_March_2023.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### European Union Public Licence (EUPL)
 

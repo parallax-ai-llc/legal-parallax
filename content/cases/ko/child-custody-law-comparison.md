@@ -4,7 +4,8 @@ name: "아동 양육권: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["가족법", "아동 권리", "민사법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg/1280px-Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg"
+imageCredit: "Jakub Hałun, <a href=\"https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations,_New_York_City,_20231001_1103_1006.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_custody"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 대한민국의 아동 양육권은 주로 민법 제837조(이혼 시 양육 결정), 제909조(친권), 제912조(친권의 행사)에 의해 규율된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울의 대법원 청사" loading="lazy" />
+<figcaption>한국 가정법원은 민법 제837조, 제909조, 제912조에 따라 양육권을 정하며, 대법원이 최종심을 맡는다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **제837조:** 이혼 시 부모는 자녀의 양육에 관한 사항을 협의로 정한다. 협의가 이루어지지 않거나 협의할 수 없는 경우, 가정법원은 부모 일방의 청구에 의해 양육을 결정한다. 법원은 사정 변경이 있는 경우 언제든지 양육 방식을 변경할 수 있다.
 
@@ -101,6 +107,11 @@ lastUpdated: "2026-03-11"
 
 연방대법원은 Troxel v. Granville, 530 U.S. 57 (2000)에서 수정헌법 제14조 적법절차 조항에 따라 자녀의 양육과 교육을 지도할 부모의 기본권을 인정하였다. 이 권리는 부모의 결정에 대한 국가의 간섭을 제한하지만, 두 명의 적합한 부모 사이에서 양육권을 어떻게 배분해야 하는지를 지시하지는 않는다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>연방대법원은 Troxel v. Granville(2000)에서 자녀의 양육과 교육을 결정할 부모의 권리를 수정헌법 제14조상 기본권으로 인정했다.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -110,6 +121,11 @@ lastUpdated: "2026-03-11"
 ### 공동 부모 양육권 (gemeinsames Sorgerecht)
 
 **기혼 부모:** 한쪽 부모가 단독 양육권을 신청하지 않는 한, 이혼 후에도 공동 양육권이 자동으로 유지된다. 법원은 아동의 최선의 이익에 부합하는 경우에만 한쪽 부모에게 단독 양육권을 부여할 수 있다(BGB 제1671조). 실무상 이혼의 약 95%에서 공동 양육권이 유지된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="카를스루에의 연방헌법재판소 청사" loading="lazy" />
+<figcaption>연방헌법재판소는 2010년(1 BvR 420/09) 비혼 부(父)가 모의 동의가 있어야만 공동친권을 가질 수 있도록 한 규정을 위헌으로 선언했다.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **비혼 부모:** 2013년 이전에는 혼인 외 출생 자녀의 어머니가 단독 양육권을 가졌으며, 아버지는 어머니의 동의가 있어야만 공동 양육권을 획득할 수 있었다. 이는 다음을 계기로 개혁되었다:
 
@@ -143,6 +159,11 @@ BGB 제1684조는 아동이 각 부모와 접촉할 권리를 가지며, 각 부
 ### ECHR 제8조 판례법
 
 ECHR은 제8조에 따라 양육권 관련 광범위한 판례법을 발전시켰다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>대재판부는 Neulinger and Shuruk v. Switzerland(2010)에서 양육 및 아동 반환 절차에서 아동의 최선의 이익이 최우선이어야 한다고 판시했다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Neulinger and Shuruk v. Switzerland (Application No. 41615/07, 대재판부, 2010년 7월 6일):** 법원은 양육권 및 반환 절차에서 아동의 최선의 이익이 최우선적 고려사항이어야 하며, 국내 당국은 전체 가족 상황에 대한 심층적 검토를 수행해야 한다고 판시하였다.
 

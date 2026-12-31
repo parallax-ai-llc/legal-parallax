@@ -4,7 +4,8 @@ name: "Animal Legal Personhood: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Animal Law", "Constitutional Law", "Environmental Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Bronx_Zoo_Elephant_1400.jpg/1280px-Bronx_Zoo_Elephant_1400.jpg"
+imageCredit: "Anthony22 at en.wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Bronx_Zoo_Elephant_1400.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Animal_rights"
 lastUpdated: "2026-03-11"
@@ -81,6 +82,11 @@ The Supreme Court addressed animal-related standing in Sierra Club v. Morton, 40
 
 Germany has achieved some of the most significant legal advancements in animal protection among the four jurisdictions, including constitutional protection and a statutory declaration that animals are not things.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="The plenary chamber of the German Bundestag in the Reichstag building." loading="lazy" />
+<figcaption>The plenary chamber of the German Bundestag in the Reichstag building.<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **Article 20a Grundgesetz (Basic Law):** Amended in 2002 to add "and the animals" (und die Tiere) to the existing state objective of protecting the natural foundations of life: "Mindful also of its responsibility towards future generations, the state shall protect the natural foundations of life and the animals by legislation and, in accordance with law and justice, by executive and judicial action." Germany became the first EU country to incorporate animal protection into its constitution. The provision creates an objective state duty (Staatszielbestimmung) rather than a subjective right that animals could enforce.
 
 **BGB Section 90a:** Inserted by the Animal Protection Improvement Act of 1990: "Animals are not things (Tiere sind keine Sachen). They are protected by special legislation. The provisions applicable to things apply to them correspondingly, unless otherwise provided." This provision has symbolic significance but limited practical effect, as animals remain subject to property law rules in the absence of specific overriding legislation.
@@ -107,6 +113,11 @@ German legal scholarship has been at the forefront of the animal legal personhoo
 ### TFEU Article 13
 
 Article 13 of the Treaty on the Functioning of the European Union, introduced by the Treaty of Lisbon (2007, effective 2009), provides: "In formulating and implementing the Union's agriculture, fisheries, transport, internal market, research and technological development and space policies, the Union and the Member States shall, since animals are sentient beings, pay full regard to the welfare requirements of animals, while respecting the legislative or administrative provisions and customs of the Member States relating in particular to religious rites, cultural traditions and regional heritage."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="The plenary chamber of the European Parliament in Strasbourg." loading="lazy" />
+<figcaption>The plenary chamber of the European Parliament in Strasbourg.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 This provision recognizes animal sentience as a matter of EU primary law but operates as a cross-cutting requirement rather than granting rights to animals. It has been invoked by the CJEU in interpreting animal welfare regulations.
 

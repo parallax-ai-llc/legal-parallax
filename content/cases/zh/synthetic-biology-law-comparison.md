@@ -4,7 +4,8 @@ name: "合成生物学监管：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "生物技术法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Synthetic_Biology_Research_at_NASA_Ames.jpg/1280px-Synthetic_Biology_Research_at_NASA_Ames.jpg"
+imageCredit: "Alexander van Dijk from San Francisco, United States, <a href=\"https://commons.wikimedia.org/wiki/File:Synthetic_Biology_Research_at_NASA_Ames.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Synthetic_biology"
 lastUpdated: "2026-03-16"
@@ -58,6 +59,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 美国通过一个多机构框架监管合成生物学，该框架一直难以跟上快速的技术进步。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="华盛顿特区的美国联邦最高法院大楼。Association for Molecular Pathology v. Myriad Genetics案(2013年)认定天然DNA不可专利,而合成cDNA可以获得专利。" loading="lazy" />
+<figcaption>华盛顿特区的美国联邦最高法院大楼。Association for Molecular Pathology v. Myriad Genetics案(2013年)认定天然DNA不可专利,而合成cDNA可以获得专利。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **《生物技术监管协调框架》（1986年，2017年更新）：** 1986年建立的协调框架根据产品的预期用途在三个机构之间分配生物技术产品的监管管辖权：
 
@@ -119,6 +125,11 @@ lastUpdated: "2026-03-16"
 
 **指令2001/18/EC（GMO的有意释放）：** 关于GMO环境释放和销售的主要欧盟立法。第2(2)条将GMO定义为"除人类外，其遗传物质以非通过交配和/或自然重组而自然发生的方式被改变的生物体"。附件I A列出了引起基因改变的技术（包括重组核酸技术），而附件I B列出了排除在指令之外的技术（包括植物细胞的诱变和细胞融合）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="位于卢森堡的欧盟法院。在C-528/16案(2018年)中裁定通过新型诱变技术获得的生物属于转基因生物。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。在C-528/16案(2018年)中裁定通过新型诱变技术获得的生物属于转基因生物。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **欧洲法院：Confedération paysanne v. Premier ministre（C-528/16号案，大法庭，2018年7月25日）：** 大法庭认定，通过诱变技术（包括CRISPR-Cas9等自指令2001/18/EC通过以来出现的定向诱变技术）获得的生物体原则上是该指令含义内的"转基因生物体"，附件I B中的诱变豁免仅适用于具有长期安全记录的技术（常规诱变）。这一里程碑式的决定将基因编辑生物体明确置于欧盟GMO监管框架内，与美国和其他几个主要农业生产国采取的方法形成对比。
 
 **拟议的NGT条例（COM(2023) 411）：** 欧盟委员会于2023年7月提议关于通过新基因组技术获得的植物的条例，该条例将创建两个类别：第1类NGT植物（等同于常规植物）将免除GMO规则，而第2类NGT植物将继续受修改后的要求约束。该提议代表了欧盟生物技术监管的潜在范式转变。
@@ -148,6 +159,11 @@ lastUpdated: "2026-03-16"
 ### 基于过程与基于产品的监管
 
 根本的监管分歧涉及生物技术监管应关注所使用的过程（基因改造技术）还是最终产品的特征。欧盟和韩国遵循基于过程的方法：如果使用了现代生物技术技术，无论结果如何，该生物体都受GMO/LMO法规约束。美国遵循基于产品的方法：根据其特征和预期用途监管生物体，而非用于创造它的过程。这种分歧随着欧洲法院的Confedération paysanne决定和美国SECURE规则而扩大。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/CRISPR_Cas9_technology.jpg/1280px-CRISPR_Cas9_technology.jpg" alt="合成生物学核心工具CRISPR-Cas9基因组编辑示意图。" loading="lazy" />
+<figcaption>合成生物学核心工具CRISPR-Cas9基因组编辑示意图。<span class="credit">Elena I Leonova, <a href="https://commons.wikimedia.org/wiki/File:CRISPR_Cas9_technology.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 基因编辑处理
 

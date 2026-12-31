@@ -4,7 +4,8 @@ name: "비례성 원칙: 관할권 간 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "헌법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Statua_Iustitiae.jpg"
+imageCredit: "Deval Kulshrestha, <a href=\"https://commons.wikimedia.org/wiki/File:Statua_Iustitiae.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Proportionality_(law)"
 lastUpdated: "2026-03-16"
@@ -50,6 +51,11 @@ lastUpdated: "2026-03-16"
 
 **헌법재판소 결정 89헌가95(1990):** 재판소의 초기 비례성 적용으로, 반국가단체에 대한 찬양·고무를 처벌하는 국가보안법 조항이 과도하게 광범위하여 피해의 최소성 심사를 통과하지 못한다고 판시하며 위헌 결정했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="서울 재동의 헌법재판소 청사." loading="lazy" />
+<figcaption>서울 재동의 헌법재판소 청사.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **헌법재판소 결정 2002헌마518(2004):** 재판소는 선거 중 호별 방문 선거운동 금지를 위헌 결정하며, 4단계 심사를 적용하여 전면 금지가 시간·장소·방법 제한 같은 덜 제한적인 대안으로 입법 목적을 달성할 수 있었으므로 피해의 최소성 요건을 충족하지 못한다고 판시했다.
 
 **헌법재판소 결정 2009헌마256(2012)(인터넷 실명제):** 재판소는 의무적 인터넷 실명 인증 제도를 위헌 결정하며, 온라인 명예훼손 감소라는 목적이 정당하더라도, 익명 표현에 대한 포괄적 제한이 덜 제한적인 수단이 존재하고 명예훼손 감소의 미미한 효과 대비 표현의 자유에 대한 위축 효과가 더 크므로 비례성 심사를 통과하지 못한다고 판시했다.
@@ -65,6 +71,11 @@ lastUpdated: "2026-03-16"
 ### 단계적 심사 체계
 
 비례성 접근과 달리, 미국은 범주적 사법 심사 체계를 사용한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **엄격심사:** 정부 행위가 기본권(표현, 종교, 투표, 주간 이동)을 침해하거나 혐의 분류(인종, 출신 국적, 외국인 지위)를 사용하는 경우 적용된다. 정부는 조치가 긴박한 정부 이익에 기여하고 그 이익 달성을 위해 좁게 재단되었음을 입증해야 한다. 엄격심사는 "이론상 엄격하고 사실상 치명적"이라고 묘사되나, 법원이 이 기준 하에서 조치를 인정한 경우가 있다(Grutter v. Bollinger, 539 U.S. 306 (2003); Korematsu v. United States, 323 U.S. 214 (1944), 현재 불명예로 간주됨).
 
@@ -110,6 +121,11 @@ lastUpdated: "2026-03-16"
 
 **약국 사건(Apothekenurteil, BVerfGE 7, 377, 1958):** 비례성의 기초적 판례. 재판소는 신규 약국 설립을 제한하는 바이에른 법률을 위헌 결정하며, 직업의 자유(기본법 제12조)에 대한 제한이 비례성 심사를 통과하지 못한다고 판시했다. 재판소는 직업의 자유에 대한 단계이론(Stufentheorie)을 발전시켜, 직업 수행 방식의 규제(최저 심사), 주관적 입직 요건(중간 심사), 객관적 입직 요건(최고 심사)을 구분했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="카를스루에의 독일 연방헌법재판소." loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소.<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **뤼트 사건(Lüth, BVerfGE 7, 198, 1958):** 주로 객관적 가치질서(objektive Wertordnung)를 확립한 표현의 자유 사건이나, 뤼트 사건은 불매운동 호소에 대한 민사법원 금지 명령이 표현의 자유를 비례적으로 제한하는지 평가하는 데 비례성 추론을 사용했다.
 
 **대마초 결정(BVerfGE 90, 145, 1994):** 재판소는 대마초 소지의 범죄화를 합헌으로 인정하면서도, 개인 사용을 위한 소량 소지에 대한 기소는 비례성을 위반한다고 판시하여 검찰의 재량에 의한 불기소(Einstellung)를 요구했다. 이 결정은 비례성이 완전한 위헌 판단에 이르지 않는 미묘한 결과를 도출할 수 있는 능력을 보여준다.
@@ -135,6 +151,11 @@ ECHR의 조건부 권리(제8-11조)는 3단계 심사를 따른다:
 2. **정당한 목적:** 개입이 열거된 목적(예: 국가안보, 공공안전, 건강 또는 도덕의 보호, 타인의 권리 보호) 중 하나를 추구해야 한다.
 3. **민주사회에서 필요한:** 개입이 "절박한 사회적 필요"에 부합하고 추구하는 정당한 목적에 비례해야 한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 판단의 재량
 
 Handyside v. United Kingdom(Application No. 5493/72, 1976)에서 처음 명시된 판단의 재량(margin of appreciation) 교리는 개입이 "민주사회에서 필요한지" 결정함에 있어 체약국에 다양한 정도의 존중을 부여한다:
@@ -155,6 +176,11 @@ Handyside v. United Kingdom(Application No. 5493/72, 1976)에서 처음 명시�
 ### EU법의 비례성
 
 EU법은 다양한 맥락에서 비례성을 적용한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="룩셈부르크의 유럽연합 사법재판소." loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소.<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **EU 기본권헌장 제52조 제1항:** "이 헌장에서 인정된 권리와 자유에 대한 모든 제한은 법률에 의해 규정되어야 하며 그 권리와 자유의 본질을 존중해야 한다. 비례성 원칙에 따라, 제한은 EU가 인정한 일반 이익의 목적을 진정으로 충족하거나 타인의 권리와 자유를 보호할 필요가 있는 경우에만 허용된다."
 

@@ -4,7 +4,8 @@ name: "Carbon Pricing Mechanisms: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Environmental Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Heinersbr%C3%BCck%2C_view_to_J%C3%A4nschwalde_Power_Station.jpg/1280px-Heinersbr%C3%BCck%2C_view_to_J%C3%A4nschwalde_Power_Station.jpg"
+imageCredit: "Dguendel, <a href=\"https://commons.wikimedia.org/wiki/File:Heinersbr%C3%BCck,_view_to_J%C3%A4nschwalde_Power_Station.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carbon_tax"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ Carbon pricing mechanisms -- encompassing carbon taxes, emissions trading system
 ### Legal Framework
 
 South Korea, as a major industrialized economy and significant emitter, has developed a comprehensive emissions trading system as the centerpiece of its climate policy.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="Korea Exchange building in Busan" loading="lazy" />
+<figcaption>Korean Allowance Units under the K-ETS are traded on the Korea Exchange (KRX), headquartered in Busan.<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Framework Act on Carbon Neutrality and Green Growth (탄소중립·녹색성장 기본법, 2022):** This overarching legislation establishes Korea's 2050 carbon neutrality target and 2030 nationally determined contribution (NDC) of 40% reduction from 2018 levels. The Act provides the legal basis for climate policy instruments including the K-ETS.
 
@@ -102,6 +108,11 @@ Germany operates under a dual carbon pricing system: the EU ETS for power genera
 
 Revenue from the BEHG is directed to the Climate and Transformation Fund (Klima- und Transformationsfonds, KTF), which finances:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Detlev-Rohwedder-Haus_2015.jpg/1280px-Detlev-Rohwedder-Haus_2015.jpg" alt="Detlev-Rohwedder-Haus in Berlin, seat of the Federal Ministry of Finance" loading="lazy" />
+<figcaption>BEHG revenue flows into the federal Climate and Transformation Fund (KTF), managed from the Federal Ministry of Finance in Berlin.<span class="credit">Perituss, <a href="https://commons.wikimedia.org/wiki/File:Detlev-Rohwedder-Haus_2015.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **Building Efficiency:** Federal support for energy-efficient building renovation (Bundesförderung für effiziente Gebäude, BEG).
 
 **Transport Decarbonization:** Support for electric vehicle purchase (Umweltbonus, discontinued 2023), charging infrastructure, and rail investment.
@@ -119,6 +130,11 @@ The dual exposure to EU ETS costs (for installations) and BEHG costs (for fuels)
 ### EU Emissions Trading System (EU ETS)
 
 The EU ETS, established by Directive 2003/87/EC and reformed multiple times, is the world's largest carbon market:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Berlaymont building in Brussels, headquarters of the European Commission" loading="lazy" />
+<figcaption>The European Commission in Brussels sets the EU-wide cap and supervises the auctioning of allowances under the EU ETS.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Coverage and Cap:** The EU ETS covers approximately 10,000 installations in power generation, manufacturing industry, and intra-EU aviation across all 27 EU member states plus Iceland, Liechtenstein, and Norway. The cap decreases annually by a linear reduction factor of 4.3% (from 2024, increased from 2.2%) to achieve a 62% reduction from 2005 levels by 2030.
 
@@ -149,6 +165,11 @@ The Fit for 55 package established a new, separate emissions trading system (ETS
 ### ECHR and Climate Obligations
 
 **KlimaSeniorinnen v. Switzerland (Application No. 53600/20, Grand Chamber, 2024):** The landmark Grand Chamber judgment held that Switzerland violated Article 8 ECHR (right to respect for private and family life) by failing to adopt adequate measures to combat climate change. The Court established that the Convention requires states to adopt and implement regulations and measures capable of mitigating the effects of climate change, providing a human rights basis for climate action that reinforces the legal foundations for carbon pricing mechanisms.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights building in Strasbourg" loading="lazy" />
+<figcaption>In KlimaSeniorinnen v. Switzerland (2024), the Grand Chamber in Strasbourg held that Article 8 requires effective climate mitigation measures.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

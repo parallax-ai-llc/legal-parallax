@@ -4,7 +4,8 @@ name: "Right to Silence: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Procedure", "Constitutional Law", "Human Rights Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Chief_Justice_Earl_Warren_-_Miranda_v._Arizona_%281966%29.jpg"
+imageCredit: "Chief Justice Earl Warren (1891–1974), <a href=\"https://commons.wikimedia.org/wiki/File:Chief_Justice_Earl_Warren_-_Miranda_v._Arizona_(1966).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_silence"
 lastUpdated: "2026-03-11"
@@ -76,6 +77,11 @@ The Supreme Court held that the prosecution may not use statements stemming from
 3. They have the right to an attorney.
 4. If they cannot afford an attorney, one will be provided for them.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Ernesto_Miranda_1967.jpg" alt="Ernesto Miranda, the petitioner in Miranda v. Arizona." loading="lazy" />
+<figcaption>Ernesto Miranda, the petitioner in Miranda v. Arizona.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Ernesto_Miranda_1967.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Key Supreme Court Decisions
 
 | Case | Year | Holding |
@@ -123,6 +129,11 @@ Germany's right to silence is derived from the nemo tenetur se ipsum accusare pr
 
 **BGH 5 StR 15/99 (1999):** The Bundesgerichtshof established that a defendant's exercise of the right to silence may not be used to draw adverse inferences of guilt. The court emphasized that the right to silence is not merely a procedural formality but a fundamental protection that would be undermined if silence could be held against the accused.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe.<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BGH 5 StR 73/06 (2007):** The court addressed the scope of the right to silence in the context of pre-trial police questioning. The court held that where a suspect has been questioned by undercover police officers without being informed of the right to silence, any statements obtained are inadmissible, even if the suspect was not formally in custody at the time.
 
 ### Section 136a StPO: Prohibited Methods of Interrogation
@@ -152,6 +163,11 @@ German law recognizes the right to selective or partial silence. The defendant m
 ### ECHR Article 6
 
 The right to silence is not explicitly mentioned in Article 6 but is recognized as an implicit component of the fair trial guarantee.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Saunders v. United Kingdom (Application No. 19187/91, 1996):** The Court held that the use in criminal proceedings of statements compelled from the applicant during a DTI investigation violated Article 6. The Court established that the right not to incriminate oneself is "primarily concerned with respecting the will of an accused person to remain silent" and is closely linked to the presumption of innocence.
 

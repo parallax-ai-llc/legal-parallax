@@ -4,7 +4,8 @@ name: "학문의 자유: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["교육법", "헌법", "노동법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Frontansicht_des_Hauptgeb%C3%A4udes_der_Humboldt-Universit%C3%A4t_in_Berlin.jpg/1280px-Frontansicht_des_Hauptgeb%C3%A4udes_der_Humboldt-Universit%C3%A4t_in_Berlin.jpg"
+imageCredit: "Christian Wolf ( www.c-w-design.de ), <a href=\"https://commons.wikimedia.org/wiki/File:Frontansicht_des_Hauptgeb%C3%A4udes_der_Humboldt-Universit%C3%A4t_in_Berlin.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Academic_freedom"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 한국에서 학문의 자유는 여러 헌법 조항에 의해 보호된다:
 
 **헌법 제22조 제1항:** "모든 국민은 학문과 예술의 자유를 가진다." 헌법재판소는 이 조항을 연구의 자유, 교수의 자유, 연구 결과 발표의 자유를 포함하는 것으로 해석해 왔다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Seoul_National_University_Main_Gate_at_Night.jpg" alt="서울대학교 정문." loading="lazy" />
+<figcaption>서울대학교 정문.<span class="credit">Lawlite, <a href="https://commons.wikimedia.org/wiki/File:Seoul_National_University_Main_Gate_at_Night.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **헌법 제31조 제4항:** "대학의 자율성은 법률이 정하는 바에 의하여 보장된다." 이 조항은 대학 자율성의 헌법적 기반을 확립한다.
 
@@ -61,6 +67,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 미국에서 학문의 자유는 헌법에 명시적으로 언급되어 있지 않으나, 대법원에 의해 수정헌법 제1조로부터 도출되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Harvard_Yard_im_Sommer.jpg/1280px-Harvard_Yard_im_Sommer.jpg" alt="매사추세츠주 케임브리지의 하버드 대학교 하버드 야드." loading="lazy" />
+<figcaption>매사추세츠주 케임브리지의 하버드 대학교 하버드 야드.<span class="credit">Marco Almbauer, <a href="https://commons.wikimedia.org/wiki/File:Harvard_Yard_im_Sommer.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 주요 대법원 판결
 
@@ -92,6 +103,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일은 검토된 관할권 중 학문의 자유에 대해 가장 강력한 헌법적 보호를 제공한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="카를스루에에 있는 독일 연방헌법재판소의 도서관과 법정." loading="lazy" />
+<figcaption>카를스루에에 있는 독일 연방헌법재판소의 도서관과 법정.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **기본법 제5조 제3항:** "예술과 학문, 연구와 교수는 자유이다"(Kunst und Wissenschaft, Forschung und Lehre sind frei). 제5조 제1항(표현)과 제5조 제2항(언론)과 달리, 제5조 제3항은 명시적 제한 조항(Gesetzesvorbehalt)을 포함하지 않는다. 연방헌법재판소는 이것이 학문의 자유가 일반 법률이 아닌 동등하거나 상위의 헌법적 가치에 의해서만 제한될 수 있음을 의미한다고 판시했다.
 
@@ -125,6 +141,11 @@ Wissenschaftszeitvertragsgesetz(WissZeitVG, 학술 기간제 계약법, 2007년,
 ### EU 기본권 헌장
 
 **Article 13:** "예술과 과학적 연구는 제약 없이 자유이다. 학문의 자유는 존중되어야 한다." 이는 네 관할권 중 헌법적 또는 준헌법적 문서에서 "학문의 자유"(akademische Freiheit)를 명시적으로 명명한 유일한 조항이다(독일의 Wissenschaftsfreiheit를 통한 암묵적 보호와 함께).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/N%C3%A1dor_Street_9%2C_Central_European_University_Front.jpg" alt="부다페스트 나도르 거리의 중앙유럽대학교(CEU). 헝가리의 2017년 고등교육법으로 CEU는 미국 인가 과정을 빈으로 옮겨야 했다." loading="lazy" />
+<figcaption>부다페스트 나도르 거리의 중앙유럽대학교(CEU). 헝가리의 2017년 고등교육법으로 CEU는 미국 인가 과정을 빈으로 옮겨야 했다.<span class="credit">Ok2play, <a href="https://commons.wikimedia.org/wiki/File:N%C3%A1dor_Street_9%2C_Central_European_University_Front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### ECHR -- Article 10(표현의 자유)
 

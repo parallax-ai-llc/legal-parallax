@@ -4,7 +4,8 @@ name: "Subrogation Rights: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Insurance Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Microcosm_of_London_Plate_022_-_Court_of_Chancery%2C_Lincoln%27s_Inn_Hall_edited.jpg"
+imageCredit: "Thomas Rowlandson (1756–1827) and Augustus Charles Pugin (1762–1832) (after) John…, <a href=\"https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_022_-_Court_of_Chancery,_Lincoln%27s_Inn_Hall_edited.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Subrogation"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ Subrogation -- the legal mechanism by which one party who has satisfied the obli
 ### Legal Framework
 
 South Korea's subrogation regime is anchored in the Civil Act (민법) and the Commercial Act (상법), reflecting a continental legal tradition that treats subrogation as a statutory right arising by operation of law upon satisfaction of another's obligation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho, Seoul. Insurer subrogation under Article 682 of the Commercial Act has been shaped by its rulings." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho, Seoul. Insurer subrogation under Article 682 of the Commercial Act has been shaped by its rulings.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Civil Act Article 481 -- Legal Subrogation (변제자의 대위):** "A person who has performed an obligation on behalf of the debtor shall be subrogated to the rights of the creditor to the extent of the performance." This provision establishes the fundamental principle that any person who satisfies another's debt acquires the creditor's rights against the debtor by operation of law. The subrogee steps into the shoes of the original creditor, acquiring not only the principal claim but also accessory rights including security interests (담보권), priority rights (우선권), and related guarantees.
 
@@ -60,6 +66,11 @@ Under the National Health Insurance Act (국민건강보험법) Article 58, the 
 
 U.S. subrogation law operates through a dual framework of equitable subrogation (created by courts of equity) and conventional subrogation (created by contract), with significant variation among the fifty states and federal preemption adding further complexity.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="The U.S. Supreme Court building in Washington, D.C. US Airways v. McCutchen (2013) enforced an ERISA plan's subrogation terms over equitable defences." loading="lazy" />
+<figcaption>The U.S. Supreme Court building in Washington, D.C. US Airways v. McCutchen (2013) enforced an ERISA plan's subrogation terms over equitable defences.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Equitable Subrogation:** The Restatement (Third) of Restitution and Unjust Enrichment (2011) Section 57 provides: "If the claimant's payment of an obligation owed by the defendant to a third person has the effect of discharging or reducing the debt, the claimant is entitled to a lien on property of the defendant to the extent that a lien on the same property previously secured the obligation in question." Equitable subrogation requires that: (1) the subrogee paid the obligation of another; (2) the subrogee was not a volunteer; (3) the subrogee was not primarily liable for the debt; (4) the payment extinguished the obligation; and (5) justice requires the remedy to prevent unjust enrichment.
 
 **The "Made Whole" Doctrine:** Many states follow the common law "made whole" doctrine, which provides that an insurer may not exercise subrogation rights until the insured has been fully compensated for all losses. This doctrine has been codified in some states (e.g., Georgia Code Section 33-24-56.1) and rejected in others. The doctrine is particularly significant in personal injury litigation where insurance recoveries may be inadequate to cover the insured's total damages.
@@ -87,6 +98,11 @@ U.S. subrogation law operates through a dual framework of equitable subrogation 
 ### Legal Framework
 
 Germany's subrogation regime is rooted in the BGB's law of obligations and supplemented by the VVG for insurance-specific subrogation, reflecting a systematic civil-law approach to the transfer of creditor rights upon satisfaction by a third party.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe. Statutory assignment (cessio legis) to insurers under § 86 VVG is applied in its insurance senate." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe. Statutory assignment (cessio legis) to insurers under § 86 VVG is applied in its insurance senate.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **BGB Section 268 -- Right of Third Party to Satisfy Obligation (Abloesungsrecht):** A third party who has a right in the debtor's property that would be lost upon enforcement by the creditor may satisfy the creditor's claim. Upon satisfaction, the claim passes to the third party by operation of law (gesetzlicher Forderungsuebergang). This provision protects junior lienholders and other parties with interests in the debtor's property.
 

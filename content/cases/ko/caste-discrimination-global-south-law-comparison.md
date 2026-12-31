@@ -4,7 +4,8 @@ name: "카스트 및 계급 차별: 글로벌 사우스 법률 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "인권법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Dr._B._R._Ambedkar.jpg/1280px-Dr._B._R._Ambedkar.jpg"
+imageCredit: "Snehrashmi, <a href=\"https://commons.wikimedia.org/wiki/File:Dr._B._R._Ambedkar.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Caste_system_in_India"
 lastUpdated: "2026-03-17"
@@ -72,6 +73,11 @@ lastUpdated: "2026-03-17"
 
 인도의 유보(적극적 우대 조치) 시스템은 지정 집단을 위해 공공 교육 기관, 정부 고용, 입법 기관의 자리를 유보한다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="뉴델리 인도 대법원 중앙동" loading="lazy" />
+<figcaption>인도 대법원은 Indra Sawhney v. Union of India(1992)에서 할당 비율의 50% 상한을 설정하고 상층(크리미 레이어)을 제외했다.<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - **지정카스트(SC):** 15% 유보(2011년 인구 조사에서 약 16.6%의 인구 비율에 해당)
 - **지정부족(ST):** 7.5% 유보(인구의 약 8.6%)
 - **기타 후진 계급(OBC):** 중앙 정부 및 기관에서 27% 유보(1980년 만달위원회 보고서에 이어 시행, Indra Sawhney v. Union of India(1992 Supp (3) SCC 217)에서 합헌 확인)
@@ -98,6 +104,11 @@ Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act, 1989는, 2
 ### 남아프리카: 인종적 카스트에서 헌법적 평등으로
 
 남아프리카의 아파르트헤이트 시스템(1948-1994)은 Population Registration Act 30 of 1950을 통해 인구를 4개 인종 집단(백인, 유색인, 인도인/아시아인, 흑인/아프리카인)으로 분류하고, 거주(Group Areas Act 41 of 1950), 교육(Bantu Education Act 47 of 1953), 노동(Industrial Conciliation Act, 다양한 버전), 이동(통행법, 다양한 버전), 혼인(Prohibition of Mixed Marriages Act 55 of 1949), 성관계(Immorality Act 21 of 1950)를 규율하는 300개 이상의 법률과 규정을 통해 차등적 권리를 부여한, 극도로 정밀한 입법된 인종적 카스트 시스템을 구성했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Apartheid.jpg" alt="백인 전용 구역임을 알리는 아파르트헤이트 시대의 2개 언어 표지판" loading="lazy" />
+<figcaption>이러한 표지판은 1948년부터 1994년까지 아파르트헤이트 체제의 인종 분류 및 분리 법률을 집행하는 수단이었다.<span class="credit">Ullischnulli (Ulrich Stelzner) at de.wikipedia., <a href="https://commons.wikimedia.org/wiki/File:Apartheid.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 1996년 헌법은 변혁적 반차별 체계를 수립했다:
 
@@ -137,6 +148,11 @@ Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act, 1989는, 2
 ### 적극적 우대 조치
 
 **Lei de Cotas(Lei No. 12.711/2012)**는 연방 대학 및 연방 기술 교육 기관이 입학 정원의 50%를 공립 중등학교 출신 학생에게 유보하되, 자기 선언 흑인(pretos), 혼혈(pardos), 원주민 학생에 대한 하위 쿼터를 주 인구 비율에 비례하여, 그리고 저소득 학생(가족 1인당 소득 최저임금 1.5배 이하)에 대한 하위 쿼터를 설정하도록 요구한다. STF는 **ADPF 186(2012)**에서 만장일치로 고등교육에서의 인종 쿼터를 합헌으로 확인하며, Ricardo Lewandowski 보고관 대법관은 적극적 우대 조치 정책이 실질적 평등을 달성하기 위한 정당한 수단을 구성한다고 판시했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Brasilia_Supreme_Federal_Court_of_Brazil_2009.jpg/1280px-Brasilia_Supreme_Federal_Court_of_Brazil_2009.jpg" alt="브라질리아의 연방대법원 청사" loading="lazy" />
+<figcaption>브라질 연방대법원은 ADPF 186(2012)에서 고등교육의 인종 할당제를 만장일치로 합헌 판단했다.<span class="credit">Cayambe, <a href="https://commons.wikimedia.org/wiki/File:Brasilia_Supreme_Federal_Court_of_Brazil_2009.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **인종평등법(Estatuto da Igualdade Racial, Lei No. 12.288/2010)**은 인종 평등 촉진을 위한 포괄적 체계를 수립하여, 건강(흑인 인구 통합 건강을 위한 국가 정책 창설), 교육(Lei No. 10.639/2003에 따라 학교 교과 과정에 아프리카-브라질 역사 및 문화 의무화), 문화, 스포츠, 여가, 미디어, 종교의 자유(아프리카-브라질 종교 전통 보호)를 다루고 있다. 이 법률은 또한 인종 평등 촉진 국가 시스템(SINAPIR)을 창설했다.
 

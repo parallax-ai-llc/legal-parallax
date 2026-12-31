@@ -4,7 +4,8 @@ name: "保険契約法：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "保険法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/London_-_The_Lloyd%27s_building_%2832443440187%29.jpg/1280px-London_-_The_Lloyd%27s_building_%2832443440187%29.jpg"
+imageCredit: "Fred Romero from Paris, France, <a href=\"https://commons.wikimedia.org/wiki/File:London_-_The_Lloyd%27s_building_(32443440187).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Insurance_law"
 lastUpdated: "2026-03-16"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-16"
 **大法院判決2015Da243347号（2018年）：** 裁判所は保険詐欺事件における立証責任を明確化し、保険者が第659条に基づく故意による惹起の最終的な立証責任を負う一方で、被保険者の時期、状況、経済的動機を含む状況証拠が、証拠上の立証責任を転換する一応の証拠を確立し得ると判示した。
 
 **大法院判決2019Da292530号（2021年）：** 裁判所は自動車保険における代位権を扱い、第682条に基づく保険者の代位権には、自動車損害賠償保障法（자동차손해배상 보장법）に基づく無保険運転者に対する請求権が含まれると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草洞の韓国大法院" loading="lazy" />
+<figcaption>保険者の約款説明義務の範囲に関する判例を形成してきた韓国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 消費者保護
 
@@ -133,6 +139,11 @@ lastUpdated: "2026-03-16"
 ### 規制枠組み（VAGとソルベンシーII）
 
 保険監督法（Versicherungsaufsichtsgesetz, VAG）は、ソルベンシーII指令（2009/138/EC）をドイツ法に実施している。連邦金融監督庁（Bundesanstalt für Finanzdienstleistungsaufsicht, BaFin）が、認可、継続的なソルベンシーモニタリング、ガバナンス要件、自己リスクおよびソルベンシー評価（ORSA）を含む健全性監督を行っている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Frankfurt%2C_Bafin.JPG/1280px-Frankfurt%2C_Bafin.JPG" alt="フランクフルトの連邦金融監督庁（BaFin）" loading="lazy" />
+<figcaption>保険監督法（VAG）とソルベンシーIIに基づきドイツの保険会社を健全性監督する連邦金融監督庁（BaFin）。<span class="credit">Karsten11, <a href="https://commons.wikimedia.org/wiki/File:Frankfurt,_Bafin.JPG">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **ソルベンシーII三本柱制度：** 第1の柱（定量的要件：ソルベンシー資本要件（SCR）および最低資本要件（MCR））；第2の柱（定性的要件：ガバナンス、リスク管理、ORSA）；第3の柱（報告および開示要件）。
 

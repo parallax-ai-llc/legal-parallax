@@ -4,7 +4,8 @@ name: "참전용사 권리: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["군사법", "사회복지법", "행정법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Seoul_National_Cemetery_06_%2818474081582%29.jpg/1280px-Seoul_National_Cemetery_06_%2818474081582%29.jpg"
+imageCredit: "Republic of Korea, <a href=\"https://commons.wikimedia.org/wiki/File:Seoul_National_Cemetery_06_(18474081582).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Veterans%27_benefits"
 lastUpdated: "2026-03-11"
@@ -63,6 +64,11 @@ lastUpdated: "2026-03-11"
 
 재향군인부(VA)가 관리하는 미국의 참전용사 급여 체계는 세계에서 가장 광범위하다. 미합중국 법전 제38편이 포괄적인 법적 체계를 제공하며, 38 C.F.R.의 VA 규정에 의해 보완된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/VA_Headquarters_-_Department_of_Veterans_Affairs_-_Washington_D.C._%2853811785747%29.jpg/1280px-VA_Headquarters_-_Department_of_Veterans_Affairs_-_Washington_D.C._%2853811785747%29.jpg" alt="워싱턴 D.C.의 미국 보훈부 본부" loading="lazy" />
+<figcaption>미국 연방법전 제38편에 따른 급여를 관장하는 보훈부 본부.<span class="credit">Tony Webster, <a href="https://commons.wikimedia.org/wiki/File:VA_Headquarters_-_Department_of_Veterans_Affairs_-_Washington_D.C._(53811785747).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 의료
 
 재향군인건강관리청(VHA)은 미국 최대의 통합 의료 체계를 운영한다:
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-11"
 | Montgomery GI Bill | 1984 | 현역 및 예비역; 기여형 체계 |
 | Post-9/11 GI Bill | 2008 | 가장 비싼 공립대학 전액 학비; 주거 수당; 도서 보조금; 부양가족에게 이전 가능 |
 | Harry W. Colmery 참전용사 교육지원법 | 2017 | Post-9/11 GI Bill 15년 사용 기한 폐지 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/GI_Bill_signing.jpg/1280px-GI_Bill_signing.jpg" alt="1944년 G.I. 빌에 서명하는 프랭클린 D. 루스벨트 대통령" loading="lazy" />
+<figcaption>1944년 6월 22일 백악관 집무실에서 제대군인재적응법(최초의 G.I. 빌)에 서명하는 루스벨트 대통령.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:GI_Bill_signing.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 장애 보상
 

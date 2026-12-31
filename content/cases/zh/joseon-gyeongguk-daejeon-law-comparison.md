@@ -4,7 +4,8 @@ name: "《经国大典》(경국대전)：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "东亚法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Gyeongguk_daejeon_in_the_National_Museum_of_Korea_2016-11.jpg/1280px-Gyeongguk_daejeon_in_the_National_Museum_of_Korea_2016-11.jpg"
+imageCredit: "猫猫的日记本, <a href=\"https://commons.wikimedia.org/wiki/File:Gyeongguk_daejeon_in_the_National_Museum_of_Korea_2016-11.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gyeongguk_daejeon"
 lastUpdated: "2026-03-16"
@@ -33,6 +34,11 @@ lastUpdated: "2026-03-16"
 
 与《经国大典》部门组织最为接近的美索不达米亚对应物是中亚述宫廷敕令（约公元前1076年），该敕令规范了王室内部的行为以及宫廷妇女和官员的举止。如同《经国大典》的礼曹章节规范宫廷典礼、丧礼规程和外交礼仪一样，宫廷敕令也涉及礼仪规范与行政管理的交叉领域。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Code_of_Hammurabi_Louvre_Museum.jpg/1280px-Code_of_Hammurabi_Louvre_Museum.jpg" alt="卢浮宫的《汉穆拉比法典》石碑" loading="lazy" />
+<figcaption>卢浮宫藏《汉穆拉比法典》石碑（约公元前1754年），是美索不达米亚王室编纂法典的先例。<span class="credit">Gil Dbd, <a href="https://commons.wikimedia.org/wiki/File:Code_of_Hammurabi_Louvre_Museum.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 法典化官僚制概念
 
 汉谟拉比法典虽主要是一部实体法文本，但也规范了行政事务：第26-41条涉及军人和官员的职责与权利，对未履职的军官规定了处罚（第26条："如果被命令出征的军人或差役不去，该军人应被处死"），并在服兵役期间保护其土地权利。《经国大典》的兵曹章节同样规范了兵役义务、驻防制度和武举考试，反映了通过法律手段组织国家军事力量这一普遍性挑战。
@@ -50,6 +56,11 @@ lastUpdated: "2026-03-16"
 《经国大典》与其补充法典（1746年《续大典》、1785年《大典通编》和1865年《大典会通》）的关系，类似于Codex Justinianus与Novellae的关系：一部原始综合法典由后续立法补充，对原始条款进行更新、修改和扩展而不予取代。在两种情况下，原始法典都保持了其基础权威性，而补充部分则应对了变化的情况。
 
 朝鲜对法律文本进行官方注释（注）和交叉引用（参文）的传统，与罗马的法学注释传统（博洛尼亚学派对Corpus Juris Civilis的注疏和评注）以及中国对历代法典进行官方疏议（疏）的传统相平行。这三种传统都认识到，法典需要解释性阐述才能有效适用。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Florence%2C_Biblioteca_Medicea_Laurenziana_Ms_Littera_Florentina_%28Codex_Florentinus%29_fol._26v_Digest_1.5.17_Ulpian_on_Constitutio_Antoniniana.jpg/1280px-Florence%2C_Biblioteca_Medicea_Laurenziana_Ms_Littera_Florentina_%28Codex_Florentinus%29_fol._26v_Digest_1.5.17_Ulpian_on_Constitutio_Antoniniana.jpg" alt="查士丁尼《学说汇纂》佛罗伦萨抄本的一页" loading="lazy" />
+<figcaption>查士丁尼《学说汇纂》现存最古老的抄本——佛罗伦萨抄本（Codex Florentinus）的一页。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Florence,_Biblioteca_Medicea_Laurenziana_Ms_Littera_Florentina_(Codex_Florentinus)_fol._26v_Digest_1.5.17_Ulpian_on_Constitutio_Antoniniana.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 东亚法
 
@@ -105,11 +116,21 @@ lastUpdated: "2026-03-16"
 
 朝鲜考试制度原则上向所有自由人（常民及以上）开放，但实际上两班阶层通过家族资源、私立书院（서원）和社会关系网络垄断了入仕途径。欧洲大学在原则上同样开放，但在实际中受到费用和社会壁垒的限制。两种制度都培养出了一部分依靠展示智识能力而获得权威的治理精英——这在两种文明中都是对先前纯粹世袭贵族制的重大突破。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Sungkyunkwan_Myeongnyundang.jpg" alt="首尔成均馆明伦堂" loading="lazy" />
+<figcaption>成均馆明伦堂。成均馆是朝鲜王朝的最高国立学府，培养应考《经国大典》所规定科举的人才。<span class="credit">Junganghansik, <a href="https://commons.wikimedia.org/wiki/File:Sungkyunkwan_Myeongnyundang.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## 普通法渊源
 
 ### 中央集权司法：民事法庭与义禁府
 
 朝鲜义禁府（国家法庭）处理涉及贵族的严重刑事案件和政治犯罪，其功能在某种程度上类似于英格兰的王座法庭（King's Bench），后者对刑事事务和涉及王室利益的案件拥有管辖权。两种机构都代表了君主对过于重要而不能由普通法庭处理的事务行使直接司法权。《经国大典》关于义禁府管辖权和程序的规定——包括要求对刑讯须经王室批准以及对死刑判决的分级审批程序——反映了同样对集中化、受监督的司法的关注，正是这种关注推动了英格兰普通法将严重刑事管辖权集中在王室法庭。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Common_Pleas.JPG/1280px-Common_Pleas.JPG" alt="十五世纪描绘民事诉讼法院开庭的彩饰插图" loading="lazy" />
+<figcaption>描绘威斯敏斯特民事诉讼法院（Court of Common Pleas）开庭情景的十五世纪彩饰插图，是英格兰中央集权王室司法的代表。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Common_Pleas.JPG">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 令状与判例对成文法典
 

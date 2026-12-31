@@ -4,7 +4,8 @@ name: "连带责任：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "侵权法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Bern_Lady_Justice.JPG/1280px-Bern_Lady_Justice.JPG"
+imageCredit: "Hans Gieng (statue); photo by Yannismarou, <a href=\"https://commons.wikimedia.org/wiki/File:Bern_Lady_Justice.JPG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joint_and_several_liability"
 lastUpdated: "2026-03-16"
@@ -56,6 +57,11 @@ lastUpdated: "2026-03-16"
 
 **大法院判决2009Da66549（2010年4月29日）：** 处理了涉及多个排放者的环境污染案件中的连带责任。法院裁定，当污染损害不可分割且由多个工厂的共同排放造成时，无论每个排放者对总污染水平的个别贡献如何，全部排放者均依据第760条第(1)款承担连带责任。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="首尔瑞草洞的韩国大法院大楼" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院，其判例塑造了《民法》第760条下的共同侵权责任。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 国家赔偿
 
 根据《国家赔偿法》（국가배상법）第2条，国家与实施违法行为的公务员对受害方承担连带责任。第2(2)条规定国家对故意或重大过失行事的公务员享有追偿权。
@@ -91,6 +97,11 @@ lastUpdated: "2026-03-16"
 - **CERCLA第107(a)条（42 U.S.C. Section 9607(a)）：** 对环境污染清理费用向潜在责任方（PRPs）施加连带责任，在Burlington Northern & Santa Fe Railway Co. v. United States案（556 U.S. 599, 2009）之后承认可分性作为抗辩事由。
 - **第10(b)条/10b-5规则（证券）：** 1995年《私人证券诉讼改革法》（PSLRA）对非明知行事的证券欺诈被告以比例责任取代连带责任，仅对明知违法者保留连带责任。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国联邦最高法院大楼" loading="lazy" />
+<figcaption>美国联邦最高法院在Burlington Northern案（2009年）中承认损害可分性可作为CERCLA连带责任的抗辩。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -108,6 +119,11 @@ lastUpdated: "2026-03-16"
 **《民法典》第426条——内部关系（Ausgleichspflicht, Forderungsuebergang）：** 关键的内部分配条款。第426(1)条确立了平均分担的原则，除非"另有规定"（ein anderes bestimmt ist），在侵权案件中导致按比例过错分配。第426(2)条规定了法定代位（cessio legis）。
 
 **《民法典》第840条——多数侵权人的责任：** "数人因侵权行为并列承担损害赔偿责任的，作为连带债务人承担责任。"本条自动对竞合侵权人触发Gesamtschuld制度。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="卡尔斯鲁厄的德国联邦最高法院（Bundesgerichtshof）" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院（BGH）是德国最高民事法院，发展了《民法典》第421-426条下的连带债务（Gesamtschuld）理论。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 理论发展
 
@@ -143,6 +159,11 @@ lastUpdated: "2026-03-16"
 **Alisic and Others v. Bosnia and Herzegovina, Croatia, Serbia, Slovenia, and the Former Yugoslav Republic of Macedonia案（申请号60642/08，大审判庭，2014年）：** 大审判庭裁定多个继承国共同负责确保储户获取其旧外币储蓄的权利，在国家责任背景下适用了类似于连带责任的原则。
 
 **Varga and Others v. Hungary案（申请号14097/12等，2015年）：** 处理了监狱过度拥挤的系统性问题，裁定匈牙利违反了第3条。虽然本案本身不属于连带责任案件，但它体现了法院愿意就系统性损害对单一责任主体施加全面责任。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院人权大厦" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲人权法院，其大审判庭在Ališić案（2014年）中认定多个继承国须承担责任。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 法律选择
 

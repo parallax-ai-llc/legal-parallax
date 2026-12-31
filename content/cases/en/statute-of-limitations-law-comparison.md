@@ -4,7 +4,8 @@ name: "Statute of Limitations: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Procedure", "Civil Procedure", "Constitutional Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/70/Wooden_hourglass_3.jpg"
+imageCredit: "User:S Sepp, <a href=\"https://commons.wikimedia.org/wiki/File:Wooden_hourglass_3.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Statute_of_limitations"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ The Criminal Procedure Act (형사소송법) Articles 249 through 253 establish 
 
 A critical additional rule provides that crimes prosecuted more than 25 years after indictment are considered to have exceeded the statute of limitations.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="The National Assembly Building in Yeouido, Seoul. In 2015 the National Assembly abolished the limitation period for murder punishable by death." loading="lazy" />
+<figcaption>The National Assembly Building in Yeouido, Seoul. In 2015 the National Assembly abolished the limitation period for murder punishable by death.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### The 2015 Abolition for Murder
 
 The National Assembly passed an amendment on July 24, 2015, abolishing the 25-year statute of limitations for first-degree murder in a near-unanimous vote. This followed a prior extension from 15 to 25 years in December 2007. The amendment was driven by sustained public demand, particularly in connection with the Hwaseong serial murders (화성 연쇄 살인 사건), in which at least 10 women were raped and killed between 1986 and 1991. The statute of limitations for the last of those crimes expired in April 2006.
@@ -77,6 +83,11 @@ Korean civil law (민법) applies the following limitation periods:
 ### Federal Criminal Statute of Limitations
 
 The general federal statute of limitations is five years for non-capital offenses under 18 U.S.C. § 3282. Capital offenses carry no limitation period under 18 U.S.C. § 3281.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="The U.S. Supreme Court building in Washington, D.C. Stogner v. California (2003) barred reviving prosecutions after the limitation period had expired." loading="lazy" />
+<figcaption>The U.S. Supreme Court building in Washington, D.C. Stogner v. California (2003) barred reviving prosecutions after the limitation period had expired.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 | Offense Category | Limitation Period | Statutory Basis |
 |-------------------|-------------------|-----------------|
@@ -140,6 +151,11 @@ Germany's path to abolishing the statute of limitations for murder is one of the
 
 This abolition applied only to murder (Mord), not to manslaughter (Totschlag) or other offenses.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Bundesarchiv_B_145_Bild-F091457-0002%2C_Bundestag%2C_Plenarsaal_w%C3%A4hrend_Sitzung.jpg" alt="The Bundestag in session in Bonn; in 1979 it abolished the limitation period for murder, ensuring Nazi crimes could still be prosecuted." loading="lazy" />
+<figcaption>The Bundestag in session in Bonn; in 1979 it abolished the limitation period for murder, ensuring Nazi crimes could still be prosecuted.<span class="credit">Munker, Georg, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F091457-0002,_Bundestag,_Plenarsaal_w%C3%A4hrend_Sitzung.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### Absolute Limitation Period (Absolute Verjährung)
 
 For offenses other than murder, § 78c(3) StGB imposes an absolute maximum limitation period equal to twice the standard limitation period. Once this absolute period expires, prosecution is barred regardless of any interruptions or suspensions. For example, an offense with a 5-year limitation has an absolute cap of 10 years.
@@ -177,6 +193,11 @@ A distinctive feature of German law: under § 199(1) BGB, the standard 3-year pe
 The European Convention on Human Rights does not establish specific limitation periods. Instead, the European Court of Human Rights evaluates national statutes of limitations against the Convention's fundamental rights guarantees, particularly:
 
 **Article 6(1) — Right of Access to Court:** The Court recognizes that statutes of limitations serve legitimate purposes (legal certainty, protection of defendants, preservation of evidence) but holds that limitation periods must not impair the very essence of the right of access to a court. A limitation period that is disproportionately short or that begins running before a claimant could reasonably have known of their cause of action may violate Article 6.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights. Stubbings v. UK (1996) accepted limitation periods as a legitimate restriction on access to court." loading="lazy" />
+<figcaption>Courtroom of the European Court of Human Rights. Stubbings v. UK (1996) accepted limitation periods as a legitimate restriction on access to court.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Article 2 — Right to Life (Procedural Obligation):** States bear a procedural obligation to investigate deaths effectively. The Court has held that national statutes of limitations cannot absolve states of this duty when the investigation was inadequate.
 

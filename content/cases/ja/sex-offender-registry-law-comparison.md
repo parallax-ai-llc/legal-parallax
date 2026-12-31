@@ -4,7 +4,8 @@ name: "性犯罪者登録制度：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑事手続", "公共安全", "プライバシー法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Bonn_Bundesamt_f%C3%BCr_Justiz.jpg/1280px-Bonn_Bundesamt_f%C3%BCr_Justiz.jpg"
+imageCredit: "Leit, <a href=\"https://commons.wikimedia.org/wiki/File:Bonn_Bundesamt_f%C3%BCr_Justiz.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sex_offender_registry"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の性犯罪者登録制度は設立以降、段階的に強化されてきた。これは、国民からの説明責任と透明性に対する強い要望を生み出した、著名な性暴力事件に後押しされたものである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="ソウルの韓国憲法裁判所。性犯罪者の身上情報の登録・公開制度の範囲を何度も審査した。" loading="lazy" />
+<figcaption>ソウルの韓国憲法裁判所。性犯罪者の身上情報の登録・公開制度の範囲を何度も審査した。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 登録・通知制度
 
@@ -80,6 +86,11 @@ lastUpdated: "2026-03-11"
 
 米国は世界で最も包括的かつ広範な性犯罪者登録制度を維持しており、連邦、州、地方の各レベルで運用されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="ワシントンD.C.の米国連邦最高裁判所。Smith v. Doe(2003年)は、アラスカ州の登録制度は遡及処罰禁止の判断上、刑罰ではなく民事的措置であるとした。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。Smith v. Doe(2003年)は、アラスカ州の登録制度は遡及処罰禁止の判断上、刑罰ではなく民事的措置であるとした。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 連邦立法の経緯
 
 **ジェイコブ・ウェッターリング児童犯罪および性的暴力犯罪者登録法（1994年）：** 最初の連邦性犯罪者登録法であり、各州に性犯罪者登録プログラムの設立を義務付けた。1989年にミネソタ州で誘拐された11歳のジェイコブ・ウェッターリングにちなんで命名された。
@@ -121,6 +132,11 @@ NSOPWは米国司法省が運営しており、全50州、コロンビア特別�
 ### 法的枠組み
 
 ドイツは公開の性犯罪者登録簿を維持しておらず、これは公開通知よりも更生とプライバシーを優先する根本的に異なるアプローチを反映している。ドイツの枠組みは、性犯罪者のリスク管理のためにいくつかの代替メカニズムに依存している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Bundesamt_f%C3%BCr_Justiz%2C_Adenauerallee_99_-_103%2C_001.jpg/1280px-Bundesamt_f%C3%BCr_Justiz%2C_Adenauerallee_99_-_103%2C_001.jpg" alt="連邦中央犯罪記録簿を管理するボンの連邦司法庁。ドイツには公開の性犯罪者登録簿はない。" loading="lazy" />
+<figcaption>連邦中央犯罪記録簿を管理するボンの連邦司法庁。ドイツには公開の性犯罪者登録簿はない。<span class="credit">Wolkenkratzer, <a href="https://commons.wikimedia.org/wiki/File:Bundesamt_f%C3%BCr_Justiz,_Adenauerallee_99_-_103,_001.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 拡大行状証明書（Erweitertes Führungszeugnis）――BZRG第30a条
 
@@ -166,6 +182,11 @@ NSOPWは米国司法省が運営しており、全50州、コロンビア特別�
 ECHRは性犯罪者登録要件を私生活の権利の下で取り扱ってきた：
 
 **Gardel v. France, Application No. 16428/05, Judgment of December 17, 2009：** 裁判所はフランスの性犯罪者登録簿（FIJAISV――Fichier judiciaire automatisé des auteurs d'infractions sexuelles ou violentes）を第8条に対する比例的な干渉として支持した。裁判所は、性犯罪防止の正当な目的、保存されるデータの限定的性質、登録簿へのアクセスの制限、および30年後（未成年者については20年後）の削除の可能性を考慮した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧州人権裁判所の法廷。Gardel v. France(2009年)は非公開の性犯罪者データベースへの登録が第8条に違反しないとした。" loading="lazy" />
+<figcaption>欧州人権裁判所の法廷。Gardel v. France(2009年)は非公開の性犯罪者データベースへの登録が第8条に違反しないとした。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Bouchacourt v. France, Application No. 5335/06, Judgment of December 17, 2009：** Gardelの関連事件であり、登録制度に適切な保障措置が伴っている場合に同様に違反を認めなかった。
 

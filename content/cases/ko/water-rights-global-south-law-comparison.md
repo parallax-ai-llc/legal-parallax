@@ -4,7 +4,8 @@ name: "수자원 접근권 및 권리: 글로벌 사우스 법률 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "환경법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/20230331_Central_Line_of_South%E2%80%93North_Water_Transfer_in_Jiaozuo.jpg/1280px-20230331_Central_Line_of_South%E2%80%93North_Water_Transfer_in_Jiaozuo.jpg"
+imageCredit: "Windmemories, <a href=\"https://commons.wikimedia.org/wiki/File:20230331_Central_Line_of_South%E2%80%93North_Water_Transfer_in_Jiaozuo.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Water_right"
 lastUpdated: "2026-03-17"
@@ -48,6 +49,11 @@ lastUpdated: "2026-03-17"
 ### 남수북조공정(南水北调工程)
 
 남수북조공정은 1952년 마오쩌둥이 구상하고 2002년 국무원이 정식 승인한 인류 역사상 최대의 수자원 인프라 사업이다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Map_of_the_South%E2%80%93North_Water_Transfer_Project_in_China_%28blank%29.png/1280px-Map_of_the_South%E2%80%93North_Water_Transfer_Project_in_China_%28blank%29.png" alt="중국 남수북조 공정 지도" loading="lazy" />
+<figcaption>중국 남수북조 공정의 동선·중선·서선 노선.<span class="credit">Maximilian Dörrbecker (Chumwa), <a href="https://commons.wikimedia.org/wiki/File:Map_of_the_South%E2%80%93North_Water_Transfer_Project_in_China_(blank).png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **동선(东线):** 고대 대운하 인프라를 활용하여 양저우 인근 장강에서 장쑤, 산둥, 허베이를 거쳐 톈진까지 북으로 양수한다. 2013년부터 운용. 용량: 연간 약 148억 입방미터. 비용: 약 650억 위안.
 
@@ -101,6 +107,11 @@ Indian Easements Act 1882(Section 7, Illustration (g))에 따르면, 토지소�
 - **Narmada Bachao Andolan v. Union of India (2000) 10 SCC 664:** 사르다르 사로바르 댐을 인용하면서도, 법원은 피해 커뮤니티에 대한 급수 보장 의무를 강조하였다.
 
 2019년에 시작된 잘 지반 미션(JJM)은 2024년까지(연장됨) 모든 농촌 가구에 기능적 가정용 수도 연결을 제공하는 것을 목표로 한다. 2025년 현재 농촌 가구의 75% 이상이 연결되었으나, 수질과 공급 규칙성은 여전히 과제로 남아 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="뉴델리의 인도 대법원" loading="lazy" />
+<figcaption>헌법 제21조의 생명권에서 물에 대한 권리를 도출해 온 인도 대법원.<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 아프리카
 
@@ -168,6 +179,11 @@ Indian Easements Act 1882(Section 7, Illustration (g))에 따르면, 토지소�
 - 4개 주(페르남부쿠, 파라이바, 히우그란지두노르치, 세아라) 390개 시의 1,200만 명에게 급수하도록 설계.
 - 환경단체와 상프란시스쿠강 연안 지역사회(특히 원주민 및 히베이링요 지역사회)로부터 비판을 받았으며, 이들은 이 사업이 삼림벌채와 상류 물 사용으로 유량이 이미 크게 감소한 하천에서 물을 전환한다고 주장하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/River_diversion_North_Axle_at_Rio_S%C3%A3o_Francisco_em_Jati%2C_no_Cariri%2C_Cear%C3%A1.jpg/1280px-River_diversion_North_Axle_at_Rio_S%C3%A3o_Francisco_em_Jati%2C_no_Cariri%2C_Cear%C3%A1.jpg" alt="상프란시스쿠강 유역변경 수로 위성사진" loading="lazy" />
+<figcaption>세아라주 자치(Jati)의 상프란시스쿠강 유역변경 사업 북부 수로 위성사진.<span class="credit">Coordenação-Geral de Observação da Terra/INPE, <a href="https://commons.wikimedia.org/wiki/File:River_diversion_North_Axle_at_Rio_S%C3%A3o_Francisco_em_Jati,_no_Cariri,_Cear%C3%A1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ### 위생 개혁(Lei No. 14.026/2020)
 
 기본위생 신법적체계는 Lei No. 11.445/2007을 갱신하여 다음을 수립하였다:
@@ -205,6 +221,11 @@ Indian Easements Act 1882(Section 7, Illustration (g))에 따르면, 토지소�
 
 **자카르타 수자원 양허:** 1997년 자카르타의 급수 민영화(Suez/Ondeo와 Thames Water/Aetra에 대한 25년 양허 2건)는 쟁점이 되었다. 2015년 중앙자카르타 지방법원은 민영화가 위법하다고 판결하였다(항소에서 뒤집힘). 양허는 2022-2023년에 만료되었으며, 자카르타 주정부는 갱신하지 않기로 하여 PAM Jaya를 통해 급수 서비스를 공공 운영으로 복귀시켰다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/ConstitutionalCourtIndonesia.jpg" alt="자카르타의 인도네시아 헌법재판소" loading="lazy" />
+<figcaption>수자원에 관한 법률 제7/2004호가 헌법 제33조 제3항에 위반된다며 무효화한 인도네시아 헌법재판소.<span class="credit">Davidelit, <a href="https://commons.wikimedia.org/wiki/File:ConstitutionalCourtIndonesia.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 필리핀: 수자원법과 마닐라 물 위기
 
 **Presidential Decree No. 1067(필리핀 수자원법, 1976):** 모든 수자원이 국가에 속한다고 선언하며(제3조, 레갈리안 법리 이행), 수자원 전용에 대한 허가 제도를 수립한다:
@@ -222,6 +243,11 @@ Indian Easements Act 1882(Section 7, Illustration (g))에 따르면, 토지소�
 **Clean Water Act(Republic Act No. 9275, 2004):** 수질 관리 체계를 수립하며, 수질 기준, 폐수 배출 허가, 수질관리구역 지정, "오염원인자 부담" 원칙을 포함한다. DENR(환경천연자원부)이 환경관리국을 통해 이 법률을 관리한다.
 
 **지하수:** 국가통합수자원관리계획(2020)은 메트로 마닐라와 중앙 루손의 지하수 고갈을 위기적이라고 파악하였다. NWRB는 지하수 취수에 관정 허가를 요구하지만, 집행이 취약하여 -- 메트로 마닐라 관정의 추정 50%가 미등록이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Angat_Dam_reservoir_05-2010_-_Flickr.jpg/1280px-Angat_Dam_reservoir_05-2010_-_Flickr.jpg" alt="필리핀 불라칸의 앙갓 댐 저수지" loading="lazy" />
+<figcaption>마닐라 수도권과 두 민간 수도 사업자의 주 수원인 앙갓 댐 저수지.<span class="credit">Albert Lozada from Bacolod City, Philippines, <a href="https://commons.wikimedia.org/wiki/File:Angat_Dam_reservoir_05-2010_-_Flickr.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

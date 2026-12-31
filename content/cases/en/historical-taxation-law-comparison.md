@@ -4,7 +4,8 @@ name: "Taxation Systems Through History: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Tax Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/1280px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg"
+imageCredit: "Barons and King John of England, <a href=\"https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tax"
 lastUpdated: "2026-03-16"
@@ -41,6 +42,11 @@ The primary Egyptian taxes included: (1) agricultural tax -- assessed on land pr
 
 The biblical account of Joseph's administration in Egypt (Genesis 47:13-26), while of uncertain historicity, describes a system in which the pharaoh claimed one-fifth (20%) of agricultural produce as tax -- a rate consistent with Egyptian documentary evidence. The Nauri Decree of Seti I (ca. 1290 BCE) provides an example of tax exemption: the decree exempted the temple of Osiris at Abydos from all secular taxes and corvée demands, with severe penalties prescribed for any official who violated these exemptions.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/02/Saqqara%2C_Mereruka_1999_09.jpg" alt="Relief of scribes in the Mastaba of Mereruka at Saqqara; scribes recorded harvests and assessed dues." loading="lazy" />
+<figcaption>Relief of scribes in the Mastaba of Mereruka at Saqqara; scribes recorded harvests and assessed dues.<span class="credit">LBM1948, <a href="https://commons.wikimedia.org/wiki/File:Saqqara,_Mereruka_1999_09.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Roman Law
 
 ### Republican Taxation
@@ -72,6 +78,11 @@ Yang Yan's (楊炎) Two-Tax system (兩稅法, liangshuifa, 780 CE) represented 
 The Single Whip Reform (一條鞭法, yitiaobian fa), implemented gradually from the 1530s and codified nationally in 1581 under Grand Secretary Zhang Juzheng (張居正), consolidated dozens of separate tax and labor-service obligations into a single silver payment assessed on land. This reform had several revolutionary implications: it monetized the tax system (requiring payment in silver rather than grain or textiles), it shifted the burden from households to land (reducing the regressive impact of head taxes), and it simplified administration by eliminating the complex system of labor-service rotation.
 
 The Qing dynasty's merger of the ding (丁, head tax) into the land tax (攤丁入畝, tanding rumu), initiated by the Kangxi Emperor in 1712 and completed under the Yongzheng Emperor by 1724, carried the Single Whip logic to its conclusion. By freezing the head tax quota at the 1711 level and progressively merging it into the land tax, the reform effectively abolished the head tax and completed the transition to a land-based fiscal system. This reform has been credited with contributing to the dramatic population growth of the eighteenth century by removing the fiscal disincentive to register new household members.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/65/Zhang_Juzheng.jpg" alt="Zhang Juzheng (1525–1582), the Ming grand secretary who extended the Single Whip reform nationwide." loading="lazy" />
+<figcaption>Zhang Juzheng (1525–1582), the Ming grand secretary who extended the Single Whip reform nationwide.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Zhang_Juzheng.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## Islamic Law
 
@@ -113,11 +124,21 @@ The pivotal constitutional crisis in English tax law was the Case of Ship Money 
 
 The Crown argued that in cases of national emergency, the king was sole judge of the necessity and could levy taxes without parliamentary consent. Seven of twelve judges found for the king, but the two principal dissenting judgments -- by Sir George Croke and Sir Richard Hutton -- articulated the constitutional principle that no tax could be levied without parliamentary consent. Croke declared that "the common law of England sets a freedom in the subjects in respect of their persons and gives them a true property in their goods and estates, so that without their consent (that is to say, their private consent, or in Parliament) it cannot be taken from them." The Long Parliament subsequently reversed the judgment by statute (the Ship Money Act 1640) and declared ship money illegal.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Statue_of_John_Hampden%2C_Aylesbury%2C_January_2025.jpg/1280px-Statue_of_John_Hampden%2C_Aylesbury%2C_January_2025.jpg" alt="Statue of John Hampden in Aylesbury; his refusal to pay ship money led to R v Hampden (1637)." loading="lazy" />
+<figcaption>Statue of John Hampden in Aylesbury; his refusal to pay ship money led to R v Hampden (1637).<span class="credit">No Swan So Fine, <a href="https://commons.wikimedia.org/wiki/File:Statue_of_John_Hampden,_Aylesbury,_January_2025.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### The Bill of Rights and After
 
 The Bill of Rights 1689 settled the fiscal constitution definitively, declaring that "levying money for or to the use of the Crown by pretence of prerogative without grant of Parliament for longer time or in other manner than the same is or shall be granted is illegal." This principle, which Blackstone called "the grand fundamental maxim ... upon which the whole structure of government is founded," established that all taxation required parliamentary authorization.
 
 The practice of annual parliamentary appropriation -- voting supply for specific purposes and for limited periods -- developed through the seventeenth and eighteenth centuries, creating the modern system of parliamentary fiscal control. The introduction of the income tax by William Pitt in 1799 (as a wartime measure, initially at 10% on incomes above £200) represented a revolutionary expansion of the tax base, requiring unprecedented intrusion into subjects' private financial affairs and generating the administrative apparatus that would become Her Majesty's Revenue and Customs.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/English_Bill_of_Rights_of_1689.jpg" alt="The Bill of Rights 1689, which subjected royal taxing and suspending powers to Parliament." loading="lazy" />
+<figcaption>The Bill of Rights 1689, which subjected royal taxing and suspending powers to Parliament.<span class="credit">Parliament of the United Kingdom, <a href="https://commons.wikimedia.org/wiki/File:English_Bill_of_Rights_of_1689.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## Historical Significance and Modern Legacy
 

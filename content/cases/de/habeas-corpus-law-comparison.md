@@ -4,7 +4,8 @@ name: "Habeas Corpus: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Verfassungsrecht", "Menschenrechte", "Strafverfahrensrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/1280px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg"
+imageCredit: "Barons and King John of England, <a href=\"https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Habeas_corpus"
 lastUpdated: "2026-03-11"
@@ -41,9 +42,19 @@ Artikel 2 des Habeas Corpus Act definiert seinen Anwendungsbereich weit und umfa
 
 Ein Habeas-Corpus-Antrag (인신보호 청구) kann vom Inhaftierten, einem Verwandten, einem gesetzlichen Vertreter oder jeder Person mit legitimem Interesse gestellt werden. Der Antrag wird beim Bezirksgericht (지방법원) eingereicht, das für den Ort der Inhaftierung zuständig ist. Nach Eingang muss das Gericht unverzüglich eine Anordnung erlassen, die die inhaftierende Behörde verpflichtet, den Inhaftierten vor Gericht zu bringen und eine schriftliche Darlegung der Haftgründe vorzulegen. Das Gericht führt eine Anhörung innerhalb von 72 Stunden durch und trifft eine Entscheidung. Stellt das Gericht fest, dass die Inhaftierung rechtswidrig ist, ordnet es die sofortige Freilassung an.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Der Oberste Gerichtshof Koreas in Seoul, letzte Instanz für Anträge nach dem Habeas-Corpus-Gesetz." loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas in Seoul, letzte Instanz für Anträge nach dem Habeas-Corpus-Gesetz.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Verfassungsrechtliche Grundlage
 
 Der Habeas Corpus Act setzt die verfassungsmäßigen Garantien des Artikels 12 der Verfassung (persönliche Freiheit) um, der vorsieht, dass "niemand festgenommen, inhaftiert, beschlagnahmt, durchsucht oder verhört werden darf, außer wie in einem Gesetz vorgesehen" und dass "niemand bestraft, unter vorbeugende Beschränkungen gestellt oder zu Zwangsarbeit verpflichtet werden darf, außer wie in einem Gesetz vorgesehen und durch rechtmäßige Verfahren". Das Verfassungsgericht bestätigte in der Entscheidung 2008HeonMa222 (2012), dass das Recht, die Rechtmäßigkeit einer Inhaftierung anzufechten, ein grundlegendes Verfassungsrecht nach Artikel 12 ist.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="Das Verfassungsgericht Koreas in Seoul." loading="lazy" />
+<figcaption>Das Verfassungsgericht Koreas in Seoul.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### Wegweisende Fälle
 
@@ -56,6 +67,11 @@ Der Habeas Corpus Act setzt die verfassungsmäßigen Garantien des Artikels 12 d
 ### Rechtlicher Rahmen
 
 Die Vereinigten Staaten verfügen über den ausgefeiltesten Habeas-Corpus-Rahmen aller Rechtsordnungen, was sowohl die historische Bedeutung des Rechtsbehelfs in der angloamerikanischen Rechtstradition als auch die einzigartigen Herausforderungen des amerikanischen Föderalismus widerspiegelt. Die Suspension Clause des Artikels I, Abschnitt 9 der Verfassung bestimmt, dass "das Privileg des Writ of Habeas Corpus nicht ausgesetzt werden darf, außer wenn in Fällen von Aufruhr oder Invasion die öffentliche Sicherheit es erfordert".
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Gesetzlicher Rahmen
 
@@ -85,9 +101,19 @@ Der Antiterrorism and Effective Death Penalty Act von 1996 (AEDPA) führte die b
 
 **Harrington v. Richter, 562 U.S. 86 (2011):** Der Gerichtshof präzisierte den AEDPA-Prüfungsmaßstab und entschied, dass die Entscheidung eines Staatsgerichts nur dann "unangemessen" ist, wenn "keine Möglichkeit besteht, dass fair denkende Juristen mit der Schlussfolgerung des Staatsgerichts uneinig sein könnten".
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg/1280px-Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg" alt="Eingang zu Camp Delta in Guantanamo; die Häftlinge erhielten mit Boumediene v. Bush (2008) Zugang zu Habeas Corpus." loading="lazy" />
+<figcaption>Eingang zu Camp Delta in Guantanamo; die Häftlinge erhielten mit Boumediene v. Bush (2008) Zugang zu Habeas Corpus.<span class="credit">Kathleen T. Rhem, <a href="https://commons.wikimedia.org/wiki/File:Camp_Delta,_Guantanamo_Bay,_Cuba.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Historische Aussetzungen
 
 Der Rechtsbehelf wurde nur in begrenzten Fällen ausgesetzt: durch Präsident Abraham Lincoln während des Bürgerkriegs (später durch den Kongress 1863 genehmigt) und faktisch durch den Military Commissions Act von 2006 für bestimmte nicht-staatsangehörige feindliche Kombattanten (in Boumediene aufgehoben).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/1280px-Abraham_Lincoln_O-77_matte_collodion_print.jpg" alt="Abraham Lincoln, der im Bürgerkrieg das Habeas-Corpus-Recht aussetzte (Fotografie, 1863)." loading="lazy" />
+<figcaption>Abraham Lincoln, der im Bürgerkrieg das Habeas-Corpus-Recht aussetzte (Fotografie, 1863).<span class="credit">Alexander Gardner, <a href="https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## Deutschland
 
@@ -104,6 +130,11 @@ Deutschland gewährt Habeas-Corpus-Schutz durch verfassungsrechtliche Bestimmung
 ### Verfassungsbeschwerde
 
 Der wirksamste Mechanismus zur Anfechtung einer rechtswidrigen Inhaftierung in Deutschland ist die Verfassungsbeschwerde zum Bundesverfassungsgericht, die gemäß Artikel 93 Absatz 1 Nummer 4a des Grundgesetzes und den §§ 90-95 des Bundesverfassungsgerichtsgesetzes zulässig ist. Jede Person, die geltend macht, dass ihre Grundrechte, einschließlich des Rechts auf persönliche Freiheit gemäß Artikel 2 Absatz 2 und Artikel 104, durch die öffentliche Gewalt verletzt wurden, kann nach Erschöpfung der ordentlichen Rechtsbehelfe eine Verfassungsbeschwerde einlegen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Das Bundesverfassungsgericht in Karlsruhe." loading="lazy" />
+<figcaption>Das Bundesverfassungsgericht in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Rechtsbehelfe der ordentlichen Gerichte
 
@@ -126,6 +157,11 @@ Das Bundesverfassungsgericht hat eine umfangreiche Rechtsprechung zum Recht auf 
 ### EMRK Artikel 5 Absatz 4
 
 Artikel 5 Absatz 4 der Europäischen Menschenrechtskonvention bestimmt: "Jede Person, die festgenommen oder der die Freiheit entzogen ist, hat das Recht zu beantragen, dass ein Gericht innerhalb kurzer Frist über die Rechtmäßigkeit der Freiheitsentziehung entscheidet und ihre Entlassung anordnet, wenn die Freiheitsentziehung nicht rechtmäßig ist." Diese Bestimmung ist das funktionale Äquivalent zum Habeas Corpus im System des Europarats.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Der Menschenrechtspalast in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte." loading="lazy" />
+<figcaption>Der Menschenrechtspalast in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Zentrale EMRK-Prinzipien
 

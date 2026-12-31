@@ -4,7 +4,8 @@ name: "Cyberstalking: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Criminal Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Photo by Mr. Kjetil Ree., <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cyberstalking"
 lastUpdated: "2026-03-16"
@@ -35,6 +36,11 @@ South Korea's comprehensive anti-stalking legislation, enacted in 2021, was the 
 ### Stalking Punishment Act (스토킹범죄의 처벌 등에 관한 법률, 2021)
 
 Enacted on April 20, 2021, the Act defines and criminalizes stalking comprehensively:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg" alt="National Assembly Building in Yeouido, Seoul" loading="lazy" />
+<figcaption>The National Assembly enacted the Stalking Punishment Act in 2021 after decades of advocacy, criminalizing stalking comprehensively for the first time.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Article 2 (Definitions):**
 - **Stalking conduct (스토킹행위):** Any of the following acts directed at a specific person, against the person's will, causing anxiety or fear:
@@ -178,6 +184,11 @@ The **GewSchG** provides civil protective orders for stalking victims:
 
 The **NetzDG** imposes duties on social media platforms with more than 2 million registered users in Germany to:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstag building in Berlin, seat of the Bundestag" loading="lazy" />
+<figcaption>The Bundestag passed the NetzDG in 2017, imposing duties on social media platforms with more than 2 million registered users in Germany.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 - Maintain effective complaint management procedures for illegal content, including content constituting Nachstellung.
 - Remove "manifestly unlawful" content within 24 hours of notification.
 - Remove other unlawful content within seven days after notification.
@@ -216,6 +227,11 @@ Severe cyberstalking may engage Article 3 obligations. In **Volodina v. Russia (
 
 **Article 34 (Stalking):** "Parties shall take the necessary legislative or other measures to ensure that the intentional conduct of repeatedly engaging in threatening conduct directed at another person, causing her or him to fear for her or his safety, is criminalised." The Explanatory Report clarifies that stalking includes "following a person, engaging in unwanted communication with a person through any available means of communication, including modern communication tools" and "monitoring a person's activities by misusing their personal data."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Council_of_Europe_Agora_building_in_Strasbourg.JPG/1280px-Council_of_Europe_Agora_building_in_Strasbourg.JPG" alt="Agora building of the Council of Europe in Strasbourg" loading="lazy" />
+<figcaption>Article 34 of the Council of Europe's Istanbul Convention (2011) requires parties to criminalize stalking.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Agora_building_in_Strasbourg.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Article 33 (Psychological Violence):** Requires criminalization of conduct that "seriously impairs a person's psychological integrity through coercion or threats."
 
 **Article 53 (Restraining or Protection Orders):** Requires states to ensure that "appropriate restraining or protection orders are available to victims of all forms of violence," including stalking, and that such orders be available with "immediate effect" and be "independent of, or in addition to, other legal proceedings."
@@ -225,6 +241,11 @@ As of 2025, the Istanbul Convention has been ratified by 38 states and signed by
 ### EU Digital Services Act (Regulation 2022/2065)
 
 The **DSA**, fully applicable since February 17, 2024, imposes obligations on online platforms relevant to cyberstalking:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Berlaymont building, headquarters of the European Commission in Brussels" loading="lazy" />
+<figcaption>The Digital Services Act, fully applicable since February 17, 2024, is enforced by the European Commission against the largest online platforms.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - **Article 16:** Users must be able to notify platforms of illegal content, including cyberstalking content.
 - **Article 20:** Platforms must provide reasons for content moderation decisions and offer internal complaint mechanisms.

@@ -4,7 +4,8 @@ name: "妨碍逮捕：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "警察法", "公民自由"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Kontrolle_der_Bundespolizei.JPG/1280px-Kontrolle_der_Bundespolizei.JPG"
+imageCredit: "Alexander Blecher, blecher.info, all 452 pictures, overview, <a href=\"https://commons.wikimedia.org/wiki/File:Kontrolle_der_Bundespolizei.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Resisting_arrest"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 《刑法》第136条（공무집행방해죪）是主要规定："对正在执行公务的公务人员施以暴行或胁迫者，处五年以下有期徒刑或一千万韩元以下罚金。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Korean_National_Police_Agency_Building02.jpg/1280px-Korean_National_Police_Agency_Building02.jpg" alt="位于首尔的韩国警察厅总部。" loading="lazy" />
+<figcaption>位于首尔的韩国警察厅总部。<span class="credit">Gohsuke Takama, <a href="https://commons.wikimedia.org/wiki/File:Korean_National_Police_Agency_Building02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 刑罚结构
 
@@ -117,6 +123,11 @@ lastUpdated: "2026-03-11"
 
 联邦宪法法院在集会权的背景下涉及第113条。在布罗克多夫示威案（BVerfGE 69, 315）的判例中，法院强调第113条在政治示威背景下的适用必须受到集会基本权利的约束。解散示威活动的警察行动本身必须合法；如果不合法，对此类行动的抵抗受第113条第3款保护。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="位于卡尔斯鲁厄的联邦宪法法院。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的联邦宪法法院。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院与欧盟
 
 ### 欧洲人权法院
@@ -124,6 +135,11 @@ lastUpdated: "2026-03-11"
 欧洲人权法院通过多项公约条款涉及妨碍逮捕问题：
 
 **第3条——禁止逮捕过程中的不人道待遇：**
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Rehbock v. Slovenia (Application No. 29462/95, 2000)：** 法院认定警察在逮捕过程中对嫌疑人造成严重伤害构成违反第3条。法院确立了以下原则：即使一人被怀疑犯有严重罪行并正在抗拒逮捕，使用武力也必须成比例且不得超过严格必要的限度。
 

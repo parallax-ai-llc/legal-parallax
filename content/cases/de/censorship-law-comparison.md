@@ -4,7 +4,8 @@ name: "Zensur: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Verfassungsrecht", "Meinungsfreiheit", "Medienregulierung"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Index_Librorum_Prohibitorum_1711.jpg/1280px-Index_Librorum_Prohibitorum_1711.jpg"
+imageCredit: "Drw1, <a href=\"https://commons.wikimedia.org/wiki/File:Index_Librorum_Prohibitorum_1711.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Censorship"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ Artikel 21(2) der Verfassung enthält ein absolutes Zensurverbot: „Eine Lizenz
 
 Das Verfassungsgericht hat eine detaillierte Doktrin entwickelt, die verbotene Zensur von zulässiger Regulierung unterscheidet:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="Gebäude des Verfassungsgerichts der Republik Korea in Seoul" loading="lazy" />
+<figcaption>Das Verfassungsgericht unterscheidet, etwa in seiner Filmeinstufungsentscheidung von 2001, die nach Artikel 21 der Verfassung verbotene Vorzensur von zulässiger Altersklassifizierung.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Filmbewertungssystem (2001헌가27, 2001):** Das Gericht bestätigte das obligatorische Filmbewertungssystem, das vom Korea Media Rating Board (영상물등급위원회) betrieben wird, und entschied, dass ein Klassifizierungssystem, das Altersbewertungen vorschreibt, keine Zensur darstellt, sofern es nicht die Vorführung des Films insgesamt verhindert, sondern lediglich das Publikum nach Altersangemessenheit beschränkt.
 
 **Vorabprüfung von Musik (93헌가13, 1996):** Das Gericht erklärte die Anforderung für verfassungswidrig, dass Musikaufnahmen vor ihrer Verbreitung von einer staatlich benannten Stelle vorab geprüft werden müssen, und sah darin eine verfassungswidrige Zensur.
@@ -66,6 +72,11 @@ Das Verbot des First Amendment, Gesetze zu erlassen, die „die Freiheit der Red
 ### Vorzensurdoktrin
 
 **Near v. Minnesota, 283 U.S. 697 (1931):** Hob ein Gesetz von Minnesota auf, das Gerichten erlaubte, die Veröffentlichung „böswilliger, skandalöser und verleumderischer" Zeitungen zu untersagen, und etablierte, dass Vorzensur eine „starke Vermutung" der Verfassungswidrigkeit trägt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>In New York Times Co. v. United States (1971) lehnte der Supreme Court es ab, die Veröffentlichung der geheimen Pentagon-Papiere zu untersagen.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **New York Times Co. v. United States, 403 U.S. 713 (1971):** Der Pentagon-Papers-Fall wies den Versuch der Regierung zurück, die Veröffentlichung klassifizierter Dokumente zu untersagen, und bekräftigte das nahezu absolute Vorzensurverbot.
 
@@ -115,11 +126,21 @@ Das deutsche Recht verbietet bestimmte Kategorien von Äußerungen, die in den V
 
 Das Netzwerkdurchsetzungsgesetz (NetzDG, 2017) verlangte von sozialen Medienplattformen, „offensichtlich rechtswidrige" Inhalte innerhalb von 24 Stunden und sonstige rechtswidrige Inhalte innerhalb von sieben Tagen zu entfernen. Das NetzDG wurde teilweise durch die EU-Verordnung über digitale Dienste (DSA, Verordnung 2022/2065) abgelöst, die einen umfassenden EU-weiten Rahmen für Inhaltsmoderationspflichten etabliert, einschließlich Transparenzanforderungen, Beschwerdemechanismen und gestaffelter Pflichten basierend auf der Plattformgröße.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstagsgebäude in Berlin, Sitz des Bundestages" loading="lazy" />
+<figcaption>Der Bundestag beschloss 2017 das Netzwerkdurchsetzungsgesetz, das Plattformen zur Löschung offensichtlich rechtswidriger Inhalte binnen 24 Stunden verpflichtete.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## EMRK & EU
 
 ### Artikel 10 EMRK und Vorzensur
 
 Der Europäische Gerichtshof für Menschenrechte hat eine starke, aber nicht absolute Vermutung gegen Vorzensur etabliert:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Gebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Im Fall Observer und Guardian gegen Vereinigtes Königreich (1991) befand der Straßburger Gerichtshof, dass das Fortbestehen der Spycatcher-Verfügungen nach Erscheinen des Buches Artikel 10 verletzte.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Observer und Guardian gegen Vereinigtes Königreich (Beschwerde Nr. 13585/88, 1991):** Das Gericht stellte fest, dass einstweilige Verfügungen, die The Guardian und The Observer daran hinderten, Auszüge aus den Spycatcher-Memoiren zu veröffentlichen, Artikel 10 nicht verletzten, solange die Informationen vertraulich blieben, dass jedoch die Fortsetzung der Verfügungen nach weltweiter Veröffentlichung des Buches Artikel 10 verletzte.
 
@@ -132,6 +153,11 @@ Der Europäische Gerichtshof für Menschenrechte hat eine starke, aber nicht abs
 ### EU-Verordnung über digitale Dienste (DSA)
 
 Die DSA (Verordnung 2022/2065), seit Februar 2024 vollständig anwendbar, etabliert ein gestuftes System von Inhaltsmoderationspflichten:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission" loading="lazy" />
+<figcaption>Die Europäische Kommission in Brüssel beaufsichtigt sehr große Online-Plattformen nach dem Digital Services Act unmittelbar.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 | Kategorie | Pflichten |
 |-----------|-----------|

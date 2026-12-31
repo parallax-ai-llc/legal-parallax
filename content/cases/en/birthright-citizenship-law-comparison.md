@@ -4,7 +4,8 @@ name: "Birthright Citizenship: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Immigration Law", "Constitutional Law", "Nationality Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/92/WongKimArk.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "Unknown photographer, <a href=\"https://commons.wikimedia.org/wiki/File:WongKimArk.gif\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jus_soli"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ Birthright citizenship -- the legal principle determining whether citizenship is
 ### Legal Framework
 
 South Korea's nationality law is based exclusively on jus sanguinis, reflecting the historical emphasis on ethnic homogeneity and bloodline-based national identity.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/59/Republic_of_Korea_passport_1994.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" alt="Republic of Korea passport" loading="lazy" />
+<figcaption>A South Korean passport; under the Nationality Act, Korean citizenship passes by descent (jus sanguinis) from a Korean parent rather than by place of birth.<span class="credit">Ministry of Foreign Affairs (South Korea), <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_passport_1994.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Nationality Act (국적법, 1997):** Replacing the earlier 1948 Nationality Act, the current law was reformed in 1997 to achieve gender equality in nationality transmission.
 
@@ -66,6 +72,11 @@ With rising international marriages (approximately 7 percent of marriages in Kor
 
 The United States practices the most expansive form of jus soli among major nations, grounded in the Fourteenth Amendment.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The United States Supreme Court Building in Washington, D.C., whose decisions set the constitutional limits discussed here.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Fourteenth Amendment, Section 1 (1868):** "All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States and of the State wherein they reside."
 
 **United States v. Wong Kim Ark, 169 U.S. 649 (1898):** The Supreme Court held that a child born in San Francisco to Chinese parents who were permanent residents (but ineligible for naturalization under the Chinese Exclusion Act) was a citizen by birth under the Fourteenth Amendment. The Court interpreted "subject to the jurisdiction thereof" to exclude only children of foreign diplomats and children of enemy forces in hostile occupation, not children of ordinary foreign residents.
@@ -98,6 +109,11 @@ The practice of traveling to the United States to give birth ("birth tourism") h
 ### Legal Framework
 
 Germany's transition from pure jus sanguinis to a mixed system represents one of the most significant nationality law reforms in European history.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bundestag_Plenarsaal_24.06.2023_1.jpg/1280px-Bundestag_Plenarsaal_24.06.2023_1.jpg" alt="Plenary chamber of the German Bundestag" loading="lazy" />
+<figcaption>The plenary chamber of the Bundestag, which introduced conditional birthright citizenship in the 2000 nationality reform and allowed general dual citizenship in 2024.<span class="credit">Chaddy, <a href="https://commons.wikimedia.org/wiki/File:Bundestag_Plenarsaal_24.06.2023_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Historical Background -- RuStAG (1913):** The Reichs- und Staatsangehörigkeitsgesetz of 1913 established strict jus sanguinis, reflecting the ethnic conception of German nationality. This law remained in force, with amendments, until replaced by the Staatsangehörigkeitsgesetz (StAG) effective January 1, 2000.
 
@@ -155,6 +171,11 @@ The ECN has been ratified by 21 Council of Europe member states (notably not by 
 ### EU Citizenship and Nationality
 
 **Article 20 TFEU:** "Every person holding the nationality of a Member State shall be a citizen of the Union. Citizenship of the Union shall be additional to and not replace national citizenship."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg, which interprets EU law for all member states.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Rottmann v. Freistaat Bayern (Case C-135/08, CJEU, March 2, 2010):** The Court held that although nationality law falls within member state competence, a member state decision to withdraw nationality that results in the loss of EU citizenship must comply with the principle of proportionality under EU law.
 

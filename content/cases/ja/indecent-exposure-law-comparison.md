@@ -4,7 +4,8 @@ name: "公然わいせつ：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "公共秩序", "性犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg"
+imageCredit: "Gzen92, <a href=\"https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Indecent_exposure"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-11"
 **性犯罪特例法第12条――通信媒体を利用したわいせつ行為（통신매체를 이용한 음란행위）：**「性的欲求または関心をもって、電話、郵便、コンピュータその他の通信媒体を通じて相手方に到達し、わいせつな言語、音響、文書、図画、映像または物品を用いて相手方に性的羞恥心を感じさせた者は、2年以下の懲役または1,000万ウォン以下の罰金に処する。」
 
 **性犯罪特例法第13条――公衆密集場所における醜行（공중 밀집 장소에서의 추행）：**公共交通機関等の混雑した公共の場所における痴漢行為その他の性的接触に対処し、3年以下の懲役または3,000万ウォン以下の罰金に処される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草洞の韓国大法院" loading="lazy" />
+<figcaption>公然わいせつ罪の「公然と」（공연히）を不特定または多数人が認識しうる状態と解釈してきた韓国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 「モルカ」問題とデジタル露出
 
@@ -138,6 +144,11 @@ lastUpdated: "2026-03-11"
 - 各国は公然の裸体の規制において広い裁量の余地を享受する
 - 裸体を通じて人格を表現する権利は絶対的ではない
 - 持続的な露出行為に対する繰り返しの訴追は不均衡ではない
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Courtroom_European_Court_of_Human_Rights_03.JPG/1280px-Courtroom_European_Court_of_Human_Rights_03.JPG" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>2014年に「裸の旅人」事件Gough v. United Kingdomを不受理とした欧州人権裁判所。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_03.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU枠組み
 

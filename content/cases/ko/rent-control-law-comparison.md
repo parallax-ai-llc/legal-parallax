@@ -4,7 +4,8 @@ name: "임대료 규제: 관할권간 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "주거법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/%E2%80%9CSave_and_Strengthen_Rent_Control%E2%80%9D_Brooklyn.jpg/1280px-%E2%80%9CSave_and_Strengthen_Rent_Control%E2%80%9D_Brooklyn.jpg"
+imageCredit: "Community Council on Housing, <a href=\"https://commons.wikimedia.org/wiki/File:%E2%80%9CSave_and_Strengthen_Rent_Control%E2%80%9D_Brooklyn.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rent_regulation"
 lastUpdated: "2026-03-16"
@@ -81,6 +82,11 @@ HLPA는 여러 기본적 세입자 보호를 수립한다:
 ### 뉴욕시: 가장 광범위한 시스템
 
 뉴욕시는 미국에서 가장 오래되고 가장 포괄적인 임대료 규제 시스템을 운영하며, 약 100만 호의 아파트 -- 시내 전체 임대 주택의 약 절반 -- 을 대상으로 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Rent_Control_Protects_You_-_DPLA_-_b2c9346553b4cee79112df11c984111c.jpg/1280px-Rent_Control_Protects_You_-_DPLA_-_b2c9346553b4cee79112df11c984111c.jpg" alt="임대료 통제를 알리는 전시 연방정부 포스터." loading="lazy" />
+<figcaption>임대료 통제를 알리는 전시 연방정부 포스터.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Rent_Control_Protects_You_-_DPLA_-_b2c9346553b4cee79112df11c984111c.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **임대료 통제 (NYC Administrative Code, Title 26, Chapter 3):** 1947년 2월 1일 이전에 건축된 건물의 아파트로서 세입자(또는 적법한 승계인)가 1971년 7월 1일 이후 계속 거주하고 있는 경우에 적용된다. 2025년 기준 약 16,400호의 아파트가 임대료 통제하에 있다. 최대기준임대료(MBR) 시스템이 허용 임대료를 설정하며 2년마다 조정된다.
 
@@ -159,6 +165,11 @@ HLPA는 여러 기본적 세입자 보호를 수립한다:
 - **임대료 인하 요건:** 2020년 11월부터 임대인은 상한을 20% 이상 초과하는 임대료를 인하하도록 요구되었다.
 - **제재:** 위반 시 최대 EUR 500,000의 과태료가 부과되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2021년 베를린 임대료 상한제를 무효화한 연방헌법재판소." loading="lazy" />
+<figcaption>2021년 베를린 임대료 상한제를 무효화한 연방헌법재판소.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **2021년 4월 15일**, 연방헌법재판소(Bundesverfassungsgericht)는 결정 **2 BvF 1/20, 2 BvL 4/20, 2 BvL 5/20**에서 Mietendeckel을 위헌으로 판결하여, 베를린 주의회가 이 법을 제정할 권한이 없다고 판시하였다. 법원은 연방의 임대료제동장치가 신규 임대의 임대료 수준에 대한 "종결적"(abschliessend) 연방 규제를 구성하며, 기본법 제72조 제1항에 따라 주의회는 동일 분야에서 병행적 규제를 제정할 수 없다고 판결하였다. 이 결정은 임대료 상한의 실체적 당부는 다루지 않았다.
 
 | 특징 | 임대료제동장치(Mietpreisbremse, 연방) | 임대료상한(Mietendeckel, 베를린, 위헌) |
@@ -190,6 +201,11 @@ ECHR 체계는 주로 두 조항을 통해 임대료 규제를 다룬다:
 
 **Hutten-Czapska v. Poland (Application No. 35014/97, 대재판부, 2006년 6월 19일):**
 이 획기적 사건은 임대료를 시장 수준 및 유지보수 비용보다 훨씬 낮게 유지한 폴란드의 법정 임대료 상한 시스템을 다루었다. 대재판부는 폴란드 시스템이 임대인에게 유지보수 비용을 충당하기에 충분한 임대료를 받지 못하게 함으로써 "불균형적이고 과도한 부담"을 부과하여 제1의정서 제1조를 위반하였다고 판시하였다. 법원은 임대료 규제가 정당한 사회적 목적에 기여하지만, 국가는 공동체의 일반적 이익과 재산권 보호 간에 "공정한 균형"을 달성해야 한다고 강조하였다. 법원은 재산 사건에서 최초로 "시범판결"을 내려 폴란드에 임대료 규제 제도를 개혁하기 위한 체계적 조치를 채택하도록 요구하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소." loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Bittó and Others v. Slovakia (Application No. 30255/09, 2014년 1월 28일):**
 슬로바키아 임대료 규제법은 특정 세입자의 임대료를 시장 임대료의 약 4%에 해당하는 수준으로 유지하였다. 법원은 통제된 임대료와 시장 임대료 간의 극단적 불균형과 제한의 기간(20년 이상)이 임대인에게 과도한 개별적 부담을 부과하여 제1의정서 제1조를 위반하였다고 판시하였다.

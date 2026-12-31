@@ -4,7 +4,8 @@ name: "医療制度：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["社会福祉", "医療法", "憲法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Obama_signs_health_care-20100323.jpg"
+imageCredit: "Pete Souza, <a href=\"https://commons.wikimedia.org/wiki/File:Obama_signs_health_care-20100323.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Health_care_system"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-11"
 
 **憲法裁判所決定 2003Hun-Ba71（2005年）：** 裁判所は、強制加入保険料の義務を含む国民健康保険の強制的性格は、財産権（第23条）や契約の自由を侵害しないと判示した。同制度は、国の健康保護義務（第36条第3項）に基づく普遍的医療アクセスという本質的な公益に資するものであるとした。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="ソウルの韓国憲法裁判所。" loading="lazy" />
+<figcaption>ソウルの韓国憲法裁判所。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ### 課題
 
 普遍的保険適用と迅速なアクセスにもかかわらず、韓国は以下の課題に直面している：他の普遍的制度と比較して相対的に高い自己負担、都市部への医師の集中、急速な高齢化（2050年までに高齢者が40%に達すると予測）、そしてOECD加盟国中最低の病床稼働率と最多の人口当たり病床数の併存。
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-11"
 - 個人加入義務（2017年減税・雇用法により罰則額が0ドルに引き下げ）
 - フルタイム従業員50人以上の企業に対する使用者加入義務
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Hubert_H._Humphrey_Building.jpg/1280px-Hubert_H._Humphrey_Building.jpg" alt="ワシントンD.C.の米国保健福祉省本部、ヒューバート・H・ハンフリー・ビル。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国保健福祉省本部、ヒューバート・H・ハンフリー・ビル。<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Hubert_H._Humphrey_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 主要最高裁判決
 
 | 判例 | 年 | 判旨 |
@@ -89,6 +100,11 @@ lastUpdated: "2026-03-11"
 | NFIB v. Sebelius | 2012年 | ACAの個人加入義務を税として合憲と判断；Medicaid拡大の強制は不可 |
 | King v. Burwell | 2015年 | ACAの補助金は連邦・州双方のエクスチェンジで利用可能 |
 | California v. Texas | 2021年 | 加入義務の罰則が0ドルに引き下げられた後、ACA異議申立人には訴訟適格なし |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="NFIB v. Sebelius（2012年）などで医療保険改革法（ACA）を維持した米国連邦最高裁判所。" loading="lazy" />
+<figcaption>NFIB v. Sebelius（2012年）などで医療保険改革法（ACA）を維持した米国連邦最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 無保険者人口
 
@@ -132,6 +148,11 @@ ACAによる保険適用拡大にもかかわらず、約2,500万人が無保険
 
 **BVerfGE 115, 25（2005年）――ニコラウス決定：** 裁判所は、基本法第2条第2項（身体的完全性の権利）と社会国家原則（基本法第20条第1項）を併せ読むことにより、従来の承認された治療法が存在しない場合でも、治療効果の無視できない可能性がある場合には、法定健康保険は生命を脅かす疾病の治療を給付しなければならないと判示した。この決定は、生命を脅かす状況における医療給付の憲法上の最低基準を確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="カールスルーエのドイツ連邦憲法裁判所（Bundesverfassungsgericht）。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所（Bundesverfassungsgericht）。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU
 
 ### ECHRの判例法
@@ -143,6 +164,11 @@ ACAによる保険適用拡大にもかかわらず、約2,500万人が無保険
 **N. v. United Kingdom（申立番号26565/05、大法廷、2008年5月27日）：** 大法廷は、HIV陽性者のウガンダへの送還が、申立人が「重篤な状態」にあり送還により深刻かつ急速で不可逆的な悪化をもたらす場合でなければ第3条に違反しないと判示した。これにより、医療アクセスに基づく第3条の申立てに高い閾値が設定された。
 
 **Paposhvili v. Belgium（申立番号41738/10、大法廷、2016年12月13日）：** 大法廷はN. v. UK判決の閾値を大幅に引き下げ、重病者の送還が「健康状態の深刻かつ急速で不可逆的な悪化をもたらし、激しい苦痛を生じさせるか、または余命を著しく短縮する」と信じるに足る実質的な根拠がある場合には、第3条が適用される可能性があると判示した。各国は受入国における治療の利用可能性とアクセス可能性を評価しなければならない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の大法廷。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の大法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU越境医療指令 2011/24/EU
 

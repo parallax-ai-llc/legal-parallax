@@ -4,7 +4,8 @@ name: "虚拟财产：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["数字法", "财产法", "技术监管"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png/1280px-Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png"
+imageCredit: "Tiberiandusk, <a href=\"https://commons.wikimedia.org/wiki/File:Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Virtual_property"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国法律体系一直是全球承认和监管虚拟财产最积极主动的之一，由该国作为世界最大的在线游戏市场之一的地位推动。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="首尔的韩国大法院大楼" loading="lazy" />
+<figcaption>韩国大法院,2010年(2008도5200)判决认定网络游戏道具属于财物。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **《刑法》（형법）——虚拟物品盗窃：** 韩国最高法院在2010年2月11日的里程碑判决（案件号2008도5200）中确立了虚拟物品的刑事财产地位。法院认为，在线游戏物品尽管是无形数字数据，但在《刑法》第329条（盗窃）和第346条（盗窃和欺诈目的的财产定义）的含义内构成"财产"（재물）。法院推理，游戏物品具有独立的经济价值、受账户持有者的专有控制并可转让——这些特征足以使其纳入刑事财产保护范围。
 
@@ -108,6 +114,11 @@ MiCA于2023年5月31日通过，从2024年12月30日起完全适用，建立了�
 - **第五编（第59-83条）：** 加密资产服务提供商（CASP）的授权和监管，包括客户资产隔离、治理和消费者保护要求。
 - **第4(3)条：** "独特且不可与其他加密资产互换"的NFT被排除在MiCA的范围之外，尽管委员会可通过授权法案以指定标准。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="斯特拉斯堡欧洲议会全会厅" loading="lazy" />
+<figcaption>欧洲议会全会厅,MiCA于2023年在此通过。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 数字内容指令2019/770
 
 该指令要求成员国在2021年7月1日前转化，为购买或接收数字内容或数字服务的消费者确立权利。该指令适用于游戏内物品、虚拟商品和数字内容订阅：
@@ -127,6 +138,11 @@ MiCA于2023年5月31日通过，从2024年12月30日起完全适用，建立了�
 ### 欧洲法院——Usedsoft与数字穷竭
 
 在UsedSoft GmbH v. Oracle International Corp.（案件C-128/11，欧盟法院2012年7月3日判决）中，欧盟法院认为穷竭原则适用于在线下载的软件，意味着购买者可以转售合法获得的软件许可。然而，在Tom Kabinet（案件C-263/18，2019）中，法院认为穷竭不适用于电子书，限制了UsedSoft原则。数字穷竭在多大程度上适用于虚拟物品仍未解决。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="位于卢森堡的欧盟法院" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院,2012年审结UsedSoft诉Oracle案。<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

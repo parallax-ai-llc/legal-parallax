@@ -4,7 +4,8 @@ name: "歴史上の課税制度：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史"
 occupation: ["法制史", "比較法", "租税法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/1280px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg"
+imageCredit: "Barons and King John of England, <a href=\"https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tax"
 lastUpdated: "2026-03-16"
@@ -41,6 +42,11 @@ lastUpdated: "2026-03-16"
 
 聖書におけるヨセフのエジプト統治の記述（創世記47:13-26）は、その歴史的正確性については不確かであるが、ファラオが農業生産物の五分の一（20%）を税として請求する制度を記述している――エジプトの文書的証拠と一致する税率である。セティ1世のナウリ勅令（紀元前1290年頃）は免税の例を提供する。この勅令はアビュドスのオシリス神殿をすべての世俗的税およびコルヴェの要求から免除し、これらの免除に違反した官吏に対する厳罰を規定した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/02/Saqqara%2C_Mereruka_1999_09.jpg" alt="サッカラのメレルカのマスタバにある書記の浮彫。書記は収穫を記録し税を査定した。" loading="lazy" />
+<figcaption>サッカラのメレルカのマスタバにある書記の浮彫。書記は収穫を記録し税を査定した。<span class="credit">LBM1948, <a href="https://commons.wikimedia.org/wiki/File:Saqqara,_Mereruka_1999_09.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ローマ法
 
 ### 共和政期の課税
@@ -72,6 +78,11 @@ Digest（50.4-6）は財政的義務（munera）に関する広範な規定を�
 一条鞭法は1530年代から段階的に実施され、1581年に大学士張居正の下で全国的に法典化された。数十の別々の税および労役義務を土地に査定される単一の銀納に統合した。この改革にはいくつかの革命的な含意があった。課税制度を貨幣化し（穀物や織物ではなく銀での支払いを要求）、負担を戸から土地に移し（人頭税の逆進的影響を軽減）、複雑な労役交代の制度を廃止して行政を簡素化した。
 
 清王朝の丁（人頭税）の地税への統合（攤丁入畝）は、康熙帝により1712年に開始され雍正帝により1724年までに完了し、一条鞭法の論理を結論まで推し進めた。人頭税の割当てを1711年の水準で凍結し、漸進的に地税に統合することにより、改革は事実上人頭税を廃止し、土地に基づく財政制度への移行を完了した。この改革は、新たな家族構成員の登録に対する財政的阻害要因を除去したことにより、18世紀の劇的な人口増加に寄与したと評されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/65/Zhang_Juzheng.jpg" alt="一条鞭法を全国に広げた明の首輔・張居正（1525–1582）。" loading="lazy" />
+<figcaption>一条鞭法を全国に広げた明の首輔・張居正（1525–1582）。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Zhang_Juzheng.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## イスラーム法
 
@@ -113,11 +124,21 @@ Confirmatio Cartarum（1297年）はエドワード1世がその男爵と聖職�
 
 王権側は、国家の緊急事態においては国王が必要性の唯一の判断者であり議会の同意なく租税を徴収し得ると主張した。12人の裁判官のうち7人が国王に有利な判断を下したが、二つの主要な反対意見――ジョージ・クローク卿およびリチャード・ハットン卿による――は、議会の同意なくして租税を徴収することはできないという憲法原則を明瞭に表明した。クロークは「イングランドのコモン・ローは臣民にその人身に関する自由を設定し、その財産と所領に真正な所有権を与えるものであり、よってその同意（すなわち、その私的同意または議会における同意）なくしてはこれを奪うことはできない」と宣言した。長期議会は後に判決を法令により覆し（Ship Money Act 1640）、ship moneyを違法と宣言した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Statue_of_John_Hampden%2C_Aylesbury%2C_January_2025.jpg/1280px-Statue_of_John_Hampden%2C_Aylesbury%2C_January_2025.jpg" alt="エイルズベリーのジョン・ハムデン像。船舶税の支払拒否が R v Hampden（1637年）につながった。" loading="lazy" />
+<figcaption>エイルズベリーのジョン・ハムデン像。船舶税の支払拒否が R v Hampden（1637年）につながった。<span class="credit">No Swan So Fine, <a href="https://commons.wikimedia.org/wiki/File:Statue_of_John_Hampden,_Aylesbury,_January_2025.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 権利の章典とその後
 
 権利の章典1689は財政憲法を決定的に確定させ、「議会の承認なく、国王大権の口実により、議会が承認したよりも長い期間またはそれと異なる方法で国王の使用のために金銭を徴収することは違法である」と宣言した。ブラックストンが「全政府構造が立脚する大根本原則」と呼んだこの原則は、すべての課税が議会の承認を必要とすることを確立した。
 
 議会による年間予算の議決――特定の目的のために限定された期間の歳入を承認する――という慣行は17世紀から18世紀にかけて発展し、近代的な議会による財政統制の制度を創出した。ウィリアム・ピットによる1799年の所得税の導入（戦時措置として、当初200ポンド超の所得に対して10%）は課税基盤の革命的な拡大を表し、臣民の私的な財務事項への前例のない介入を必要とし、後のHer Majesty's Revenue and Customsとなる行政機構を生み出した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/English_Bill_of_Rights_of_1689.jpg" alt="国王の課税権・法律停止権を議会の同意の下に置いた1689年権利章典。" loading="lazy" />
+<figcaption>国王の課税権・法律停止権を議会の同意の下に置いた1689年権利章典。<span class="credit">Parliament of the United Kingdom, <a href="https://commons.wikimedia.org/wiki/File:English_Bill_of_Rights_of_1689.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 歴史的意義と現代への遺産
 

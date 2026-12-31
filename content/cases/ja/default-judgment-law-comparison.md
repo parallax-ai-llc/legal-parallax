@@ -4,7 +4,8 @@ name: "欠席判決：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "民事訴訟法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Legal_Gavel_%2827571702173%29.jpg/1280px-Legal_Gavel_%2827571702173%29.jpg"
+imageCredit: "Blogtrepreneur, <a href=\"https://commons.wikimedia.org/wiki/File:Legal_Gavel_(27571702173).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Default_judgment"
 lastUpdated: "2026-03-16"
@@ -56,6 +57,11 @@ lastUpdated: "2026-03-16"
 
 韓国大法院は欠席判決に関する重要な判例法を展開してきた。2008Da45828判決（2009年）において、裁判所は、原告が被告の実際の住所を知っていたにもかかわらず瑕疵ある公示送達の後に下された欠席判決は、被告の聴聞を受ける権利の侵害として再審で取り消されうると判示した。2015Da238185判決（2016年）において、裁判所は、欠席の状況においても裁判所は原告の請求が法的に十分な根拠を有するか否かを独自に評価しなければならず、被告が出頭しなかったという理由のみで法的に不十分な請求について判決を下すことはできないと強調した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル・瑞草区にある韓国大法院" loading="lazy" />
+<figcaption>ソウル・瑞草区にある韓国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 憲法上の保護
 
 韓国憲法裁判所は、憲法第27条第1項により保障される裁判を受ける権利には、十分な通知および聴聞を受ける機会の権利が含まれると判示している。2010Hun-Ma610決定（2012年）において、裁判所は公示送達規定が被告の憲法上の権利を十分に保護しているか否かを審査し、同規定は合憲であるが限定的に解釈されなければならず、被告を所在確認するための真摯な努力の後にのみ最後の手段として適用されるべきであると判示した。
@@ -77,6 +83,11 @@ lastUpdated: "2026-03-16"
 **Mullane v. Central Hanover Bank & Trust Co., 339 U.S. 306 (1950)：** デュー・プロセスが「すべての状況のもとで、利害関係者に訴訟の係属を知らしめ、異議を述べる機会を与えるのに合理的に計算された」通知を要求すると確立した基礎的最高裁判例。この基準はすべての欠席判決に適用され、擬制的送達方法に頼る前に実際の通知を提供する努力を要求する。
 
 **Jones v. Flowers, 547 U.S. 220 (2006)：** 裁判所は、政府がその通知提供の試みが失敗したことを認識した場合（例えば、書留郵便が受取人不在で返送された場合）、デュー・プロセスは財産所有者の権利に影響する措置を取る前に実際の通知を提供するための追加的な合理的措置を要求すると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Interior_of_the_Supreme_Court_Building_during_a_session%2C_June_7%2C_1937.jpg/1280px-Interior_of_the_Supreme_Court_Building_during_a_session%2C_June_7%2C_1937.jpg" alt="1937年の合衆国最高裁判所の開廷風景。Mullane（1950年）などのデュー・プロセス判例は、被告に届くと「合理的に見込まれる」通知を求める" loading="lazy" />
+<figcaption>1937年の合衆国最高裁判所の開廷風景。Mullane（1950年）などのデュー・プロセス判例は、被告に届くと「合理的に見込まれる」通知を求める<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Interior_of_the_Supreme_Court_Building_during_a_session,_June_7,_1937.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 訴状送達
 
@@ -111,6 +122,11 @@ lastUpdated: "2026-03-16"
 **原告に対するもの（ZPO第330条）：** 原告が懈怠した場合、被告は請求の棄却を申し立てることができる。裁判所は反訴について被告のために判決を下すのではなく、単に原告の訴えを却下する。
 
 **二度目のVersäumnisurteil（ZPO第345条）：** Einspruchにより最初のVersäumnisurteilが取り消された後に当事者が再び懈怠した場合、裁判所はさらなるEinspruchに服しない二度目のVersäumnisurteilを下すことができる。ただし、控訴（Berufung）により争うことは可能である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Amtsgericht_V%C3%B6lklingen_01.jpg/1280px-Amtsgericht_V%C3%B6lklingen_01.jpg" alt="ドイツの区裁判所（Amtsgericht）。当事者が出頭しない場合、欠席判決（Versäumnisurteil）が下され得る" loading="lazy" />
+<figcaption>ドイツの区裁判所（Amtsgericht）。当事者が出頭しない場合、欠席判決（Versäumnisurteil）が下され得る<span class="credit">Flocci Nivis, <a href="https://commons.wikimedia.org/wiki/File:Amtsgericht_V%C3%B6lklingen_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 送達要件（Zustellung、ZPO第166条～第213条）
 
@@ -151,6 +167,11 @@ Einspruchはドイツの欠席判決制度の最も特徴的な要素である�
 **Miragall Escolano and Others v. Spain（申立番号38366/97、2000年）：** 裁判所は、第6条第1項に基づく裁判を受ける権利は絶対的ではないが、その本質そのものが損なわれてはならないと判示した。欠席判決を生じさせる厳格な手続上の期限は正当な目的に奉仕し比例的でなければならない。
 
 **Perez de Rada Cavanilles v. Spain（申立番号28090/95、1998年）：** 裁判所は、欠席判決に対する申立人の控訴が本案の検討なく形式的理由で棄却された場合に第6条第1項の違反を認定し、手続規則の過度に形式主義的な解釈が裁判を受ける権利を侵害しうると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所「人権宮」" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所「人権宮」<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 聴聞を受ける権利
 

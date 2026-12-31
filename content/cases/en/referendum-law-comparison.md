@@ -4,7 +4,8 @@ name: "Referendum: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Election Law", "Constitutional Law", "Direct Democracy"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Swiss_voting_material.jpg/1280px-Swiss_voting_material.jpg"
+imageCredit: "Sandstein, <a href=\"https://commons.wikimedia.org/wiki/File:Swiss_voting_material.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Referendum"
 lastUpdated: "2026-03-11"
@@ -92,6 +93,11 @@ State courts exercise judicial review over ballot measures for compliance with s
 
 Germany's Basic Law (Grundgesetz) is notably restrictive regarding direct democracy at the federal level, reflecting the framers' concern about the manipulation of plebiscites during the Weimar Republic and the Nazi era.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="The Reichstag building, seat of the Bundestag; the Basic Law provides no federal referendum apart from territorial reorganisation." loading="lazy" />
+<figcaption>The Reichstag building, seat of the Bundestag; the Basic Law provides no federal referendum apart from territorial reorganisation.<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Article 29 GG -- Territorial Reorganization:** The sole federal-level referendum provision applies to the reorganization of federal territory. Citizens in affected areas vote on proposals to merge, divide, or reassign Länder. The most significant application was the 1996 referendum on the proposed merger of Berlin and Brandenburg, which was rejected by Brandenburg voters despite approval by Berlin voters.
 
 **Article 146 GG -- Replacement of the Basic Law:** This article states that the Basic Law shall cease to apply on the day a constitution freely adopted by the German people comes into force. While this implicitly requires a popular vote, Article 146 has never been invoked and remains a theoretical provision.
@@ -169,6 +175,11 @@ The Council of Europe's Venice Commission (European Commission for Democracy thr
 ### Availability and Frequency
 
 The jurisdictions exhibit dramatically different attitudes toward direct democracy. Switzerland -- not examined here but a constant reference point -- holds an average of four referendum dates per year with multiple questions each. By contrast, South Korea has not held a national referendum since 1987, the United States has no federal mechanism, and Germany restricts federal referendums to territorial reorganization. At the subnational level, U.S. states and German Länder fill this gap, with California alone processing dozens of ballot propositions per election cycle.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Landsgemeinde_Glarus_2006.jpg/1280px-Landsgemeinde_Glarus_2006.jpg" alt="The Landsgemeinde of Glarus, a traditional open-air assembly of Swiss direct democracy." loading="lazy" />
+<figcaption>The Landsgemeinde of Glarus, a traditional open-air assembly of Swiss direct democracy.<span class="credit">Adrian Sulc, <a href="https://commons.wikimedia.org/wiki/File:Landsgemeinde_Glarus_2006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Initiation Authority
 

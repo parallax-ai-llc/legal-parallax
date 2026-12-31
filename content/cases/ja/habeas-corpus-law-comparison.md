@@ -4,7 +4,8 @@ name: "人身保護令状：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["憲法", "人権法", "刑事手続"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/1280px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg"
+imageCredit: "Barons and King John of England, <a href=\"https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Habeas_corpus"
 lastUpdated: "2026-03-11"
@@ -41,9 +42,19 @@ lastUpdated: "2026-03-11"
 
 人身保護の請求（인신보호 청구）は、被拘禁者、親族、法定代理人、または正当な利害関係を有する者が申し立てることができる。請求は拘禁場所を管轄する地方裁判所（지방법원）に提出される。受理に際し、裁判所は速やかに拘禁当局に対し被拘禁者を裁判所に出頭させ、拘禁の根拠についての書面による説明を提出するよう命じる決定を発しなければならない。裁判所は72時間以内に審理を行い、決定を下す。裁判所が拘禁を違法と認めた場合、即時の釈放を命じる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="人身保護法に基づく救済請求の最終審である、ソウルの韓国大法院。" loading="lazy" />
+<figcaption>人身保護法に基づく救済請求の最終審である、ソウルの韓国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 憲法上の基盤
 
 人身保護法は、「何人も、法律によらずには、逮捕、拘禁、押収、捜索又は審問を受けない」こと、および「何人も、法律によらず、かつ適法な手続によらずには、処罰、予防的制限又は強制労役に服させられない」ことを規定する憲法第12条（身体の自由）の保障を実施するものである。憲法裁判所は2008HeonMa222決定（2012年）において、拘禁の適法性に異議を申し立てる権利が第12条に基づく中核的憲法上の権利であることを確認した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="ソウルの韓国憲法裁判所。" loading="lazy" />
+<figcaption>ソウルの韓国憲法裁判所。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 画期的判例
 
@@ -56,6 +67,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 米国は、あらゆる法域の中で最も精巧な人身保護令状の枠組みを有しており、これは英米法の伝統における令状の歴史的中心性と、アメリカの連邦制度が提起する固有の課題の両方を反映している。合衆国憲法第1条第9節の停止条項は、「人身保護令状の特権は、反乱または侵略に際し公共の安全がこれを要求する場合を除き、停止してはならない」と規定している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の米国連邦最高裁判所。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 制定法上の枠組み
 
@@ -85,9 +101,19 @@ lastUpdated: "2026-03-11"
 
 **Harrington v. Richter, 562 U.S. 86 (2011)：** 裁判所はAEDPAの審査基準を明確化し、州裁判所の判断が「不合理」であるのは、「公正な法律家が州裁判所の結論に異議を唱えることがあり得ない」場合に限られると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg/1280px-Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg" alt="グアンタナモ収容所キャンプ・デルタの入口。収容者は Boumediene v. Bush（2008年）で人身保護令状を求める権利を認められた。" loading="lazy" />
+<figcaption>グアンタナモ収容所キャンプ・デルタの入口。収容者は Boumediene v. Bush（2008年）で人身保護令状を求める権利を認められた。<span class="credit">Kathleen T. Rhem, <a href="https://commons.wikimedia.org/wiki/File:Camp_Delta,_Guantanamo_Bay,_Cuba.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 歴史的停止
 
 令状は限られた機会にのみ停止されている：南北戦争中のエイブラハム・リンカーン大統領によるもの（後に1863年に議会が承認）、および2006年の軍事委員会法による特定の非市民の敵性戦闘員に対する実質的な停止（Boumediene判決で無効とされた）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/1280px-Abraham_Lincoln_O-77_matte_collodion_print.jpg" alt="南北戦争中に人身保護令状を停止したエイブラハム・リンカーン（1863年撮影）。" loading="lazy" />
+<figcaption>南北戦争中に人身保護令状を停止したエイブラハム・リンカーン（1863年撮影）。<span class="credit">Alexander Gardner, <a href="https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## ドイツ
 
@@ -104,6 +130,11 @@ lastUpdated: "2026-03-11"
 ### 憲法訴願（Verfassungsbeschwerde）
 
 ドイツにおいて違法な拘禁に異議を申し立てるための最も強力なメカニズムは、基本法第93条第1項第4a号および連邦憲法裁判所法（Bundesverfassungsgerichtsgesetz）第90条から第95条に基づく連邦憲法裁判所（Bundesverfassungsgericht）への憲法訴願（Verfassungsbeschwerde）である。基本法第2条第2項および第104条に基づく身体の自由の権利を含む基本権が公権力により侵害されたと主張する者は、通常の法的救済手段を尽くした後に憲法訴願を提起することができる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="カールスルーエのドイツ連邦憲法裁判所（Bundesverfassungsgericht）。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所（Bundesverfassungsgericht）。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 通常裁判所による救済
 
@@ -126,6 +157,11 @@ lastUpdated: "2026-03-11"
 ### ECHR第5条第4項
 
 欧州人権条約第5条第4項は以下のように規定している：「逮捕または拘禁により自由を剥奪された全ての者は、裁判所がその拘禁の適法性について迅速に判断し、拘禁が適法でない場合にはその釈放を命じる手続をとる権利を有する。」この規定は、欧州評議会の制度における人身保護令状の機能的同等物である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれるストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれるストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### ECHRの主要原則
 

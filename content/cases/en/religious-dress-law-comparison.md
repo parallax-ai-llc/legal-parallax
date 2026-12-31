@@ -4,7 +4,8 @@ name: "Religious Dress Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Religious Law", "Human Rights", "Anti-Discrimination"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg"
+imageCredit: "Asmodea Oaktree, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Religious_clothing"
 lastUpdated: "2026-03-11"
@@ -90,6 +91,11 @@ The Department of Defense has progressively liberalized religious dress accommod
 | Groff v. DeJoy | 2023 | Raised undue hardship standard for religious accommodation |
 | Holt v. Hobbs | 2015 | RLUIPA requires prison to accommodate Muslim inmate's short beard |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court, which decided EEOC v. Abercrombie &amp; Fitch (2015)." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which decided EEOC v. Abercrombie &amp; Fitch (2015).<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -101,6 +107,11 @@ Germany has been a central arena for religious dress litigation, particularly re
 ### First Headscarf Decision -- BVerfGE 108, 282 (2003, Ludin)
 
 Fereshta Ludin, a German-Afghan teacher, was denied appointment to the Baden-Württemberg civil service because she wore an Islamic headscarf. The Federal Constitutional Court held (5-3) that the denial violated her rights under Article 4 GG because no statutory basis existed for the restriction. The Court ruled that restricting religious dress of public school teachers requires a specific legislative foundation (Gesetzesvorbehalt) and cannot be imposed by administrative order alone. However, the Court left open the possibility that state legislatures could enact such restrictions.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Bundesarchiv_B_145_Bild-F083314-0010%2C_Karlsruhe%2C_Bundesverfassungsgericht%2C_II._Senat.jpg" alt="The Second Senate of the Federal Constitutional Court, which decided the first headscarf case." loading="lazy" />
+<figcaption>The Second Senate of the Federal Constitutional Court, which decided the first headscarf case.<span class="credit">Bundesarchiv, B 145 Bild-F083314-0010 / Lothar Schaack, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F083314-0010,_Karlsruhe,_Bundesverfassungsgericht,_II._Senat.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 ### State Headscarf Laws
 
@@ -130,11 +141,21 @@ This landmark decision effectively invalidated the Christian-privilege exemption
 
 **BAG, Decision of August 27, 2020 (8 AZR 62/19):** Following the CJEU's decisions in Achbita and WABE (see below), the Federal Labor Court held that a private employer's dress code prohibiting conspicuous religious symbols can be justified as a genuine occupational requirement if the employer pursues a policy of political, philosophical, and religious neutrality and the policy is applied consistently.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Bundesarbeitsgericht_DSC_3338_b.jpg/1280px-Bundesarbeitsgericht_DSC_3338_b.jpg" alt="The Federal Labour Court (Bundesarbeitsgericht) in Erfurt." loading="lazy" />
+<figcaption>The Federal Labour Court (Bundesarbeitsgericht) in Erfurt.<span class="credit">Alupus, <a href="https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht_DSC_3338_b.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU
 
 ### ECHR Jurisprudence
 
 The European Court of Human Rights has addressed religious dress in numerous cases, generally granting states a wide margin of appreciation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="The Grand Chamber courtroom of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Grand Chamber courtroom of the European Court of Human Rights.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Dahlab v. Switzerland (Application No. 42393/98, Admissibility Decision, February 15, 2001):** The Court declared inadmissible the complaint of a Swiss primary school teacher prohibited from wearing an Islamic headscarf while teaching. The Court found that Switzerland's restriction pursued the legitimate aims of protecting the rights of others and public order, noting the potential "proselytising effect" of a headscarf worn by a teacher of young children.
 
@@ -151,6 +172,11 @@ The European Court of Human Rights has addressed religious dress in numerous cas
 ### CJEU -- Workplace Religious Dress
 
 **Case C-157/15, Achbita v. G4S (CJEU, Grand Chamber, March 14, 2017):** The CJEU held that a private employer's internal rule prohibiting the visible wearing of any political, philosophical, or religious sign does not constitute direct discrimination under Directive 2000/78/EC. However, such a rule may constitute indirect discrimination if it places persons of a particular religion at a particular disadvantage, which must be objectively justified by a legitimate aim (pursuit of neutrality) and pursued through proportionate means.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Sign_in_front_of_the_CJEU_complex_March_2023.png" alt="The Court of Justice of the European Union in Luxembourg." loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg.<span class="credit">Luxofluxo, <a href="https://commons.wikimedia.org/wiki/File:Sign_in_front_of_the_CJEU_complex_March_2023.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Joined Cases C-804/18 and C-341/19, IX v. WABE and MH Müller Handel (CJEU, Grand Chamber, July 15, 2021):** The CJEU refined the Achbita framework, holding that: (1) an employer's prohibition on conspicuous large-scale signs may constitute indirect discrimination that must be justified; (2) the employer must demonstrate a genuine need established by reference to customer expectations or adverse consequences; (3) a prohibition limited to conspicuous, large-scale signs of political, philosophical, or religious beliefs may be justified; but (4) national constitutional provisions protecting religious freedom may be considered in the proportionality analysis.
 

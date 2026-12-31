@@ -4,7 +4,8 @@ name: "性的暴行および強姦：法域横断的比較"
 date: "2025-01-10"
 nationality: "国際"
 occupation: ["法的分析", "刑法", "比較法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Nein_heisst_nein%21_%285192419552%29_%28cropped%29.jpg/1280px-Nein_heisst_nein%21_%285192419552%29_%28cropped%29.jpg"
+imageCredit: "Max Pfandl from Vienna, Austria, <a href=\"https://commons.wikimedia.org/wiki/File:Nein_heisst_nein!_(5192419552)_(cropped).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sexual_assault"
 lastUpdated: "2026-03-11"
@@ -19,6 +20,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の刑法（형법）は、第297条から第303条を中心に性暴力犯罪を規定しており、性犯罪の処罰等に関する特例法（성폭법）および性暴力防止及び被害者保護等に関する法律が補完している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="ソウル汝矣島の韓国国会議事堂。2018年の#MeToo運動以降、性暴力関連法が何度も改正された。" loading="lazy" />
+<figcaption>ソウル汝矣島の韓国国会議事堂。2018年の#MeToo運動以降、性暴力関連法が何度も改正された。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **第297条――強姦（강간죄）：** 暴行又は脅迫の手段により他人と性交した者は、3年以上の有期懲役に処する。大法院は一貫してこの規定を、暴行又は脅迫が被害者を抵抗不能の状態に陥らせるに足りる程度でなければならないと解釈しており――検察に極めて高い立証責任を課す基準となっている。
 
@@ -57,6 +63,11 @@ lastUpdated: "2026-03-11"
 
 米国の性的暴行法は連邦、州、軍事の各法域にわたって運用されており、大きな差異がある。強姦のコモンロー上の歴史的定義――「暴力的にかつ女性の意思に反して行われる肉体的知識」――は1970年代以降段階的に改革されてきたが、改革の速度と方向性は法域によって大きく異なる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Women%27s_March_on_Washington_%2832593123745%29.jpg/1280px-Women%27s_March_on_Washington_%2832593123745%29.jpg" alt="#MeTooに先立つ運動の流れの一部となった2017年のワシントンD.C.ウィメンズ・マーチ。" loading="lazy" />
+<figcaption>#MeTooに先立つ運動の流れの一部となった2017年のワシントンD.C.ウィメンズ・マーチ。<span class="credit">Mobilus In Mobili, <a href="https://commons.wikimedia.org/wiki/File:Women%27s_March_on_Washington_(32593123745).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **連邦法：** 2022年以前、連邦法には特定の文脈（連邦の財産、インディアン居留地、軍隊）以外の非同意の強姦を対象とする一般的な規定がなかった。2022年のVAWA再授権法は18 U.S.C. Section 2244Aを導入し、強制を含む他者の同意なく性的行為に故意に従事することを犯罪化した。これは同意の不存在に基づく最初の一般連邦性的暴行法となった。
 
 **軍法（10 U.S.C. Section 920――統一軍事裁判法典第120条）：** 統一軍事裁判法典は包括的な定義を規定している：同意とは、能力のある者による当該行為への自由に与えられた合意である。言葉又は行為による同意の不存在の表明は同意がないことを意味する；言葉又は物理的な抵抗がないことは同意を構成しない；暴力の行使、暴力の脅迫、又は恐怖状態に置くことにより生じた服従は同意を構成しない。
@@ -93,6 +104,11 @@ lastUpdated: "2026-03-11"
 ### 2016年以前の法的枠組み
 
 2016年以前、刑法典（StGB）第177条は、性的暴行又は強姦が3つの強制手段のいずれかによって行われることを要件としていた：（1）暴力の行使、（2）生命又は身体への脅迫、（3）被害者が無防備であり加害者の支配下にある状況の利用。この枠組みは重大な空白を残していた――被害者が「ノー」と言ったが暴力や明示的な脅迫を受けなかった状況は対象とならず、被害者のいわゆる「ショック」や「フリーズ」反応により犯罪が認識されない場合があった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="連邦議会が置かれるベルリンの帝国議会議事堂。2016年、連邦議会は刑法第177条を改正する「Nein heißt Nein(ノーはノー)」改革を採択した。" loading="lazy" />
+<figcaption>連邦議会が置かれるベルリンの帝国議会議事堂。2016年、連邦議会は刑法第177条を改正する「Nein heißt Nein(ノーはノー)」改革を採択した。<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 2016年「Nein heißt Nein」改革
 
@@ -131,6 +147,11 @@ lastUpdated: "2026-03-11"
 ### M.C. v. Bulgaria (Application No. 39272/98, 2003)
 
 欧州人権裁判所（ECHR）におけるM.C. v. Bulgariaの画期的事件は、国家がすべての非同意の性的行為を犯罪化し効果的に捜査する積極的義務を負うという基礎的原則を確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="欧州評議会本部のストラスブール「ヨーロッパ宮」。イスタンブール条約(2011年)は同意に基づく強姦の定義を求める。" loading="lazy" />
+<figcaption>欧州評議会本部のストラスブール「ヨーロッパ宮」。イスタンブール条約(2011年)は同意に基づく強姦の定義を求める。<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **事実：** 申立人M.C.は14歳の時に、1995年7月31日と8月1日に2人の男性から強姦されたと主張した。ブルガリア当局は捜査したが、暴力又は抵抗の証拠が不十分であると結論づけて訴追を中止した。申立人は、物理的抵抗の証明を要求するブルガリアの要件が欧州人権条約に基づく権利を侵害していると主張した。
 

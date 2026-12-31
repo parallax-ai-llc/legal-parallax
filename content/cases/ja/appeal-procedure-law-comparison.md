@@ -4,7 +4,8 @@ name: "上訴手続：多法域間比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "上訴実務"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg"
+imageCredit: "颐园居, <a href=\"https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Appeal"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,16 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 韓国の上訴制度は、別個の民事・刑事上訴経路を持つ三審制の裁判所構造を通じて運営され、憲法訴願に対する憲法裁判所の管轄権によって補完されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="ソウル鍾路区にある韓国憲法裁判所。" loading="lazy" />
+<figcaption>ソウル鍾路区にある韓国憲法裁判所。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草区にある韓国大法院。" loading="lazy" />
+<figcaption>ソウル瑞草区にある韓国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 第一審上訴（항소）——民事
 
@@ -77,6 +88,11 @@ lastUpdated: "2026-03-16"
 
 ドイツの上訴制度はBerufung（全面上訴）、Revision（法律審査）、Beschwerde（抗告）、Verfassungsbeschwerde（憲法訴願）を通じて包括的な多層審査を提供する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="カールスルーエにあるドイツの民事・刑事の最上級裁判所、連邦通常裁判所（BGH）。" loading="lazy" />
+<figcaption>カールスルーエにあるドイツの民事・刑事の最上級裁判所、連邦通常裁判所（BGH）。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Berufung（全面上訴）
 
 ZPO第511条～第541条が民事事件の第一審上訴を規定する。2001年のZPO改革により、上訴裁判所は第一審裁判所が確定した事実に基づいて判断を下し、新たな事実・証拠は限定的にのみ認められる（ZPO第529条、第531条）。
@@ -94,6 +110,11 @@ ZPO第542条～第566条がBGHへの上訴を規定する。Revisionは法律違
 ### ECHRと上訴の権利
 
 ECHRは民事事件における絶対的な上訴の権利を保障していない。ただし、上訴手続が存在する場合、第6条の公正な裁判の保障が適用される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **議定書第7号第2条（刑事上訴）：** 「裁判所により有罪判決を受けたすべての者は、その有罪判決又は量刑について上級裁判所の審査を受ける権利を有する。」
 

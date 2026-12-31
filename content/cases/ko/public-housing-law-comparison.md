@@ -4,7 +4,8 @@ name: "공공주택: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["사회복지", "주택법", "도시계획"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/D%C3%B6bling_%28Wien%29_-_Karl-Marx-Hof.JPG/1280px-D%C3%B6bling_%28Wien%29_-_Karl-Marx-Hof.JPG"
+imageCredit: "C.Stadler/Bwag, <a href=\"https://commons.wikimedia.org/wiki/File:D%C3%B6bling_(Wien)_-_Karl-Marx-Hof.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Public_housing"
 lastUpdated: "2026-03-11"
@@ -75,11 +76,21 @@ LH는 약 120만 호의 공공임대주택을 관리하는 세계 최대의 공�
 
 **헌법재판소 2017헌바441 결정 (2019):** 헌법재판소는 특정 인구 집단에 우선순위를 부여하는 공공주택 배분 기준의 합헌성을 인정하며, 취약 계층에 대한 우선 배분이 헌법 제34조 및 제35조 제3항에 따른 국가의 공공복리 증진 의무에 부합하고, 제11조의 평등권을 침해하지 않는다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="서울 재동의 헌법재판소 청사." loading="lazy" />
+<figcaption>서울 재동의 헌법재판소 청사.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 법적 체계
 
 **1937년 미국 주택법 (42 U.S.C. Section 1437 et seq.):** 기본적인 연방 공공주택 법률로서, 공공주택기관이 보조 임대주택을 개발하고 관리하는 체계를 수립하였다. 이 법은 여러 차례 개정되었으며, 가장 중요한 개정은 1974년 주택 및 지역사회 개발법(Section 8 신설)과 1998년 양질주택 및 근로책임법(QHWRA)이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Pruitt-igoeUSGS02.jpg/1280px-Pruitt-igoeUSGS02.jpg" alt="1970년대에 철거된 세인트루이스의 프루이트-아이고 공공주택 단지." loading="lazy" />
+<figcaption>1970년대에 철거된 세인트루이스의 프루이트-아이고 공공주택 단지.<span class="credit">United States Geological Survey, <a href="https://commons.wikimedia.org/wiki/File:Pruitt-igoeUSGS02.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **주택선택바우처 프로그램 (Section 8):** 약 230만 개의 바우처를 제공하는 최대 규모의 연방 임대 지원 프로그램으로, 민간 소유 주택에서 임차인의 임대료를 보조한다. 임차인은 조정 소득의 30%를 임대료로 지불하고, PHA가 지불 기준까지의 차액을 지급한다. 수요가 공급을 크게 초과하여 대부분의 관할권에서 대기 기간이 수년에 달한다.
 
@@ -144,6 +155,11 @@ LH는 약 120만 호의 공공임대주택을 관리하는 세계 최대의 공�
 
 베를린 주의회는 2020년 2월 임대료상한법(Mietendeckelgesetz)을 제정하여 약 150만 호의 아파트에 5년간 임대료 동결 및 임대료 인하 요건을 부과하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="2021년 베를린 임대료 상한제(Mietendeckel)를 위헌으로 판단한 연방헌법재판소." loading="lazy" />
+<figcaption>2021년 베를린 임대료 상한제(Mietendeckel)를 위헌으로 판단한 연방헌법재판소.<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BVerfGE 157, 223 (2021) -- 베를린 임대료 상한 결정:** 연방헌법재판소는 2021년 4월 15일 베를린 임대료 상한을 위헌으로 무효화하며, 민간 임대차에 대한 임대료 규제는 기본법 제74조 제1항 제1호(민법)에 따른 경합적 입법 사항이며, 연방 입법부가 BGB 임대차 규정과 Mietpreisbremse를 통해 그 권한을 최종적으로 행사하였다고 판시하였다. 이 결정은 실질적 비례성이 아닌 권한 근거(Kompetenzwidrigkeit)에 기초하여, 연방 차원의 임대료 상한이 합헌인지 여부는 열려 있는 상태로 남겨두었다.
 
 ### 임차인 보호
@@ -160,6 +176,11 @@ LH는 약 120만 호의 공공임대주택을 관리하는 세계 최대의 공�
 ### ECHR 제8조 -- 가정에 대한 존중의 권리
 
 ECHR의 "가정" 판례는 강제 퇴거에 대한 중요한 보호를 제공한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Yordanova and Others v. Bulgaria (Application No. 25446/06, 2012년 4월 24일):** 법원은 비공식 정착지에서의 로마 주민 퇴거가 제8조를 위반한다고 판시하였다. 법원은 다음을 확립하였다:
 - 가정을 상실할 위험에 처한 모든 사람은 독립적 재판소에 의해 조치의 비례성을 판단받을 수 있어야 한다

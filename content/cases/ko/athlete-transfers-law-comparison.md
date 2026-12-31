@@ -4,7 +4,8 @@ name: "선수 이적: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["스포츠법", "노동법", "계약법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/FIFA-Headquarter.jpg/1280px-FIFA-Headquarter.jpg"
+imageCredit: "MCaviglia digimen.ch, <a href=\"https://commons.wikimedia.org/wiki/File:FIFA-Headquarter.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Transfer_(association_football)"
 lastUpdated: "2026-03-11"
@@ -61,6 +62,11 @@ Korean labor law, particularly the Labor Standards Act (근로기준법), applie
 
 The United States operates a fundamentally different athlete transfer system from the rest of the world, built on collective bargaining rather than governing body regulations.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1a/Curt_Flood_1957.png" alt="1957년의 커트 플러드. 야구 보류조항에 맞선 그의 소송은 플러드 대 쿤(1972) 사건으로 연방대법원까지 갔다." loading="lazy" />
+<figcaption>1957년의 커트 플러드. 야구 보류조항에 맞선 그의 소송은 플러드 대 쿤(1972) 사건으로 연방대법원까지 갔다.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Curt_Flood_1957.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Collective Bargaining Agreements (CBAs):** Player movement rules in all four major leagues are negotiated between the league (management) and the players' union (labor) through collective bargaining:
 
 | League | Key Movement Provisions |
@@ -91,6 +97,11 @@ Unlike international football's transfer fee system, U.S. sports use a "trade" s
 ### 법적 체계
 
 German professional football operates within the FIFA/UEFA regulatory framework, substantially shaped by EU law following the Bosman ruling.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Signal_iduna_park_stadium_dortmund_2.jpg/1280px-Signal_iduna_park_stadium_dortmund_2.jpg" alt="도르트문트의 지그날 이두나 파르크. 분데스리가의 50+1 규칙에 따라 회원 협회가 구단의 의결권 과반을 유지한다." loading="lazy" />
+<figcaption>도르트문트의 지그날 이두나 파르크. 분데스리가의 50+1 규칙에 따라 회원 협회가 구단의 의결권 과반을 유지한다.<span class="credit">Arne Müseler / www.arne-mueseler.com, <a href="https://commons.wikimedia.org/wiki/File:Signal_iduna_park_stadium_dortmund_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 **DFB (Deutscher Fußball-Bund) Regulations:** The DFB's Spielordnung (playing regulations) and Lizenzierungsordnung (licensing regulations) implement FIFA and UEFA rules at the national level, governing player registration, transfer procedures, and eligibility requirements.
 
@@ -124,6 +135,11 @@ FIFA's RSTP establish the global framework for football transfers:
 - **Training compensation:** Articles 20-21 establish compensation for youth development
 - **International Transfer Certificate (ITC):** Required for all international transfers
 - **FIFA Football Tribunal:** Reformed dispute resolution body replacing the DRC and PSC
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크에 있는 유럽연합 사법재판소." loading="lazy" />
+<figcaption>룩셈부르크에 있는 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### CJEU Landmark Cases
 

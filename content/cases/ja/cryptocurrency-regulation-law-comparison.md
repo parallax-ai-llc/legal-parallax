@@ -4,7 +4,8 @@ name: "暗号資産・デジタル資産規制：法域横断的比較"
 date: "2025-02-25"
 nationality: "グローバル"
 occupation: ["法的分析", "刑法", "比較法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Upbit_Entrence.jpg/1280px-Upbit_Entrence.jpg"
+imageCredit: "Altostratus, <a href=\"https://commons.wikimedia.org/wiki/File:Upbit_Entrence.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cryptocurrency_regulation"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国はアジアで最も詳細な暗号資産規制枠組みの一つを構築しており、これは国内の極めて高い暗号資産普及率（人口の推定13〜15%が暗号資産を保有）に牽引されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="ソウル・汝矣島の国会議事堂" loading="lazy" />
+<figcaption>国会は2023年6月30日、韓国初の包括的な暗号資産法である仮想資産利用者保護法を可決し、同法は2024年7月19日に施行された。<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **仮想資産利用者保護等に関する法律（VAUPA、2023年）：**
 
@@ -73,6 +79,11 @@ VAUPA以前は、SFRTA（2021年改正）がVASPに対し、韓国金融情報�
 ### 連邦枠組み
 
 米国の暗号資産に対する規制アプローチは法域の断片化を特徴としており、複数の連邦機関が重複する権限を主張している：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg/1280px-Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg" alt="ワシントンD.C.の米国証券取引委員会本部の正面" loading="lazy" />
+<figcaption>SECは、CFTCやFinCENとともに米国で暗号資産に対し重複する権限を主張する連邦機関の一つである。<span class="credit">David (Flickr user: dbking), <a href="https://commons.wikimedia.org/wiki/File:Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters,_Washington,_D.C.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **証券取引委員会（SEC）：**
 
@@ -127,6 +138,11 @@ VAUPA以前は、SFRTA（2021年改正）がVASPに対し、韓国金融情報�
 
 ドイツは欧州で最も暗号資産に積極的な法域の一つとして位置付けられ、EU全体のMiCA要件を重ねる前に、デジタル資産を既存の金融規制体系に統合した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg" alt="ボンの連邦金融監督庁（BaFin）の建物" loading="lazy" />
+<figcaption>BaFinは当初は銀行法（KWG）に基づき、現在はMiCAの認可当局として、ドイツの暗号資産事業者を監督している。<span class="credit">Thomas Wolf ( Der Wolf im Wald ), <a href="https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **信用制度法（Kreditwesengesetz, KWG）：**
 
 ドイツは暗号資産保管業務（Kryptoverwahrgeschäft）を規制対象金融サービスとして定義した最初のEU加盟国である。第4次EU反マネーロンダリング指令実施法（2020年）によりKWGが改正され、以下が含まれた：
@@ -179,6 +195,11 @@ ECHRは金融市場を直接規制するものではないが、暗号資産規�
 ### 主要判例法
 
 **MiCA規則（EU）2023/1114——暗号資産市場規制：**
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="ストラスブールの欧州議会本会議場" loading="lazy" />
+<figcaption>欧州議会と理事会は、暗号資産規制のためのEUの主要な法律であるMiCA（規則(EU) 2023/1114）を採択した。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 MiCAは暗号資産規制に関するEUの主要な立法手段である。その構造：
 

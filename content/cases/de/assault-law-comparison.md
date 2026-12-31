@@ -4,7 +4,8 @@ name: "Körperverletzung und tätlicher Angriff: Rechtsvergleichende Analyse"
 date: "2024-06-20"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Strafrecht", "Rechtsvergleichung"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG"
+imageCredit: "Adrian Grycuk, <a href=\"https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en\">CC BY-SA 3.0 pl</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Assault"
 lastUpdated: "2026-03-11"
@@ -19,6 +20,11 @@ Tätlicher Angriff und Körperverletzung — die rechtswidrige Anwendung von Gew
 ### Rechtlicher Rahmen
 
 Das koreanische Strafgesetzbuch (hyeongbeop) behandelt körperverletzungsbezogene Straftaten in zwei verschiedenen Kategorien: Gewaltdelikte (polkhaeng-ui joe) nach den Artikeln 260-262 und Körperverletzungsdelikte (sanghae-ui joe) nach den Artikeln 257-259.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Der Oberste Gerichtshof Koreas in Seocho-gu, Seoul." loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas in Seocho-gu, Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Artikel 260 — Gewaltdelikt (einfacher tätlicher Angriff):** Wer eine Gewalttat gegen einen anderen begeht, wird mit Freiheitsstrafe bis zu 2 Jahren, Geldbuße bis zu 5 Millionen Won, Haft oder einer geringen Geldbuße bestraft. Entscheidend ist, dass diese Straftat keinen physischen Kontakt erfordert — das Werfen eines Gegenstands in der Nähe einer Person, das aggressive Annähern unter Schwingen der Fäuste oder das Spucken in Richtung einer Person können nach koreanischem Recht alle Gewalt darstellen.
 
@@ -52,6 +58,11 @@ Das Gesetz über besondere Fälle bei der Bestrafung von häuslichen Gewaltverbr
 
 Das US-amerikanische Recht zu assault und battery operiert auf bundes-, einzelstaatlicher und lokaler Ebene mit erheblichen Variationen. Die Common-Law-Tradition unterscheidet zwischen assault (vorsätzliche Handlung, die einen anderen in vernünftige Befürchtung eines unmittelbar bevorstehenden schädlichen oder offensiven Kontakts versetzt) und battery (vorsätzliches Zufügen schädlichen oder offensiven körperlichen Kontakts). Viele moderne einzelstaatliche Strafgesetze haben diese Straftaten jedoch zusammengeführt.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Model Penal Code (§ 211.1):** Der Model Penal Code des American Law Institute fasst beide Verbrechen unter "assault" zusammen und definiert einfachen tätlichen Angriff als absichtliches, wissentliches oder rücksichtsloses Verursachen von Körperverletzung oder fahrlässiges Verursachen von Körperverletzung mit einer tödlichen Waffe. Einfacher tätlicher Angriff wird als Misdemeanor (oder geringfügiges Misdemeanor, wenn er aus gegenseitigem Kampf entsteht) eingestuft. Schwerer tätlicher Angriff — Verursachen schwerer Körperverletzung oder Verursachen von Körperverletzung mit einer tödlichen Waffe — wird als Felony zweiten oder dritten Grades eingestuft.
 
 **Einzelstaatliche Variationen:**
@@ -83,6 +94,11 @@ Nach 18 U.S.C. § 111 wird der tätliche Angriff auf einen Bundesbeamten mit Fre
 Das deutsche Strafgesetzbuch (StGB) behandelt Körperverletzung im Siebzehnten Abschnitt "Straftaten gegen die körperliche Unversehrtheit" durch ein gestuftes System von Körperverletzungsdelikten:
 
 **§ 223 — Einfache Körperverletzung:** Wer eine andere Person körperlich misshandelt oder an der Gesundheit schädigt, wird mit Freiheitsstrafe bis zu 5 Jahren oder mit Geldstrafe bestraft. Der Versuch ist strafbar. Körperliche Misshandlung wird definiert als jede unsachgemäße Behandlung, die das körperliche Wohlbefinden oder die körperliche Unversehrtheit des Opfers erheblich beeinträchtigt, und die Beeinträchtigung muss eine geringfügige Schwelle überschreiten.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Der Bundesgerichtshof in Karlsruhe, Deutschlands oberstes Gericht in Zivil- und Strafsachen." loading="lazy" />
+<figcaption>Der Bundesgerichtshof in Karlsruhe, Deutschlands oberstes Gericht in Zivil- und Strafsachen.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **§ 224 — Gefährliche Körperverletzung:** Freiheitsstrafe von 6 Monaten bis 10 Jahren, wenn die Körperverletzung verursacht wird:
 - Durch Verabreichung von Gift oder anderen gesundheitsschädlichen Stoffen
@@ -119,6 +135,11 @@ Das deutsche Strafgesetzbuch (StGB) behandelt Körperverletzung im Siebzehnten A
 ### EMRK Artikel 3: Absolutes Verbot
 
 Artikel 3 der Europäischen Menschenrechtskonvention bestimmt: "Niemand darf der Folter oder unmenschlicher oder erniedrigender Strafe oder Behandlung unterworfen werden." Dieses Verbot ist absolut und lässt keine Ausnahmen oder Abweichungen zu, selbst in Kriegszeiten oder im öffentlichen Notstand (Artikel 15(2)).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Der Europäische Gerichtshof für Menschenrechte hat eine dreistufige Klassifizierung verbotener Behandlung entwickelt:
 

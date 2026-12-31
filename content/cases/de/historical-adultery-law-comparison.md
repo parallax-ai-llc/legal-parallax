@@ -4,7 +4,8 @@ name: "Ehebruchsrecht: Ein historischer Rechtsvergleich"
 date: "2026-03-16"
 nationality: "Historisch"
 occupation: ["Rechtsgeschichte", "Rechtsvergleichung", "Familienrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Statue-Augustus.jpg/1280px-Statue-Augustus.jpg"
+imageCredit: "Till Niermann, <a href=\"https://commons.wikimedia.org/wiki/File:Statue-Augustus.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adultery"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ Mesopotamische Rechtskodizes behandelten Ehebruch konsequent als ein Vergehen, d
 - **Tafel A, Gesetz 13:** Wenn eine Ehefrau in das Haus eines Mannes geht und er mit ihr Geschlechtsverkehr hat, wissend, dass sie verheiratet ist, sollen sowohl der Mann als auch die Frau getötet werden.
 - **Tafel A, Gesetz 15:** Wenn ein Mann einen anderen Mann mit seiner Frau ertappt und der gehörnte Ehemann beide tötet, trägt er keine Schuld. Bringt er sie vor den König oder die Richter und beweist den Fall, kann der König beide bestrafen, wie der Ehemann es für richtig hält -- tötet der Ehemann seine Frau, muss er auch den Mann töten; schneidet er seiner Frau die Nase ab, muss er den Mann kastrieren und sein Gesicht verstümmeln lassen. Dieses Gesetz gab dem Ehemann die Macht, die Strafe zu bestimmen, verlangte aber Verhältnismäßigkeit zwischen den Strafen, die den beiden Tätern auferlegt wurden.
 - **Tafel A, Gesetz 16:** Die Zustimmung der Frau war irrelevant -- wenn ein Mann mit der Frau eines anderen Mannes Geschlechtsverkehr hatte, selbst mit ihrer Zustimmung, war er haftbar, als wäre es gegen ihren Willen geschehen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="Die Stele des Codex Hammurapi, dessen Bestimmungen den Ehebruch der Ehefrau und ihres Liebhabers bestraften." loading="lazy" />
+<figcaption>Die Stele des Codex Hammurapi, dessen Bestimmungen den Ehebruch der Ehefrau und ihres Liebhabers bestraften.<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### Ägyptisches Ehebruchsrecht
 
@@ -107,6 +113,11 @@ Der Tang-Kodex formalisierte die konfuzianischen sieben Gründe, aus denen ein E
 7. Diebstahl (竊盗)
 
 Der Kodex sah jedoch auch „Drei Bedingungen für die Nichtscheidung" (三不去, san buqu) vor: Die Frau konnte nicht geschieden werden, wenn sie drei Jahre lang um ihre Schwiegereltern getrauert hatte, wenn die Familie nach der Heirat wohlhabend geworden war oder wenn sie keine Familie hatte, zu der sie zurückkehren konnte.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/54/Confucius_Tang_Dynasty.jpg" alt="Konfuzius als Lehrer, nach einem dem Tang-Maler Wu Daozi zugeschriebenen Bildnis." loading="lazy" />
+<figcaption>Konfuzius als Lehrer, nach einem dem Tang-Maler Wu Daozi zugeschriebenen Bildnis.<span class="credit">Wu Daozi, <a href="https://commons.wikimedia.org/wiki/File:Confucius_Tang_Dynasty.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Koreanische Rechtstradition
 
@@ -174,6 +185,11 @@ Weltliche Gerichte behielten die Gerichtsbarkeit über die gewalttätigen Aspekt
 - **Fuero Juzgo (Westgotischer Kodex, 654 n. Chr.):** Titel III, v erlaubte dem Ehemann, der eine ehebrecherische Frau auf frischer Tat ertappte, beide -- Ehefrau und Liebhaber -- ohne Strafe zu töten, vorausgesetzt, er tötete beide und nicht nur einen.
 - **Beaumanoir, Coutumes de Beauvaisis (ca. 1283):** Berichtete, dass in der Region Beauvaisis die Strafen für Ehebruch öffentliche Schamrituale umfassten: Die Schuldigen wurden nackt durch die Straßen geführt, manchmal zusammengebunden.
 - **Constitutio Criminalis Carolina (1532):** Artikel 120 behandelte Ehebruch und schrieb Körperstrafe und, für schwere Fälle, den Tod vor. Die Durchsetzung war jedoch uneinheitlich, und im 16. Jahrhundert hatten die meisten Jurisdiktionen begonnen, zu Geldstrafen und öffentlicher Buße überzugehen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Gratian.jpg" alt="Gratian, Verfasser des Decretum (um 1140), in einer Handschrift des 13. Jahrhunderts." loading="lazy" />
+<figcaption>Gratian, Verfasser des Decretum (um 1140), in einer Handschrift des 13. Jahrhunderts.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Gratian.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Strafspektakel
 

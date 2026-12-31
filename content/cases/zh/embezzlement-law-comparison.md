@@ -4,7 +4,8 @@ name: "贪污挪用公款：跨司法管辖区比较"
 date: "2024-07-18"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "白领犯罪"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Enron_Complex.jpg/1280px-Enron_Complex.jpg"
+imageCredit: "Alex, <a href=\"https://commons.wikimedia.org/wiki/File:Enron_Complex.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Embezzlement"
 lastUpdated: "2026-03-11"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-11"
 ### 财阀标志性案件
 
 韩国对财阀贪污案件的处理持续受到国际批评。其模式已被充分记录：定罪、缓刑或提前释放、总统特赦——批评者将这一循环描述为"大到不能坐牢"。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Lee_Kun-Hee.jpg" alt="三星会长李健熙，2008年因背信等罪被判有罪，后获特赦。" loading="lazy" />
+<figcaption>三星会长李健熙，2008年因背信等罪被判有罪，后获特赦。<span class="credit">Republic of Korea, <a href="https://commons.wikimedia.org/wiki/File:Lee_Kun-Hee.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **三星——李健熙（2008年）：**三星集团会长李健熙于2008年因贪污和逃税被判处3年有期徒刑、缓期5年执行，并处1100亿韩元罚金。他于2009年获得李明博总统特赦，公开理由是为了让李健熙参与韩国申办2018年冬季奥运会。后来在李明博本人的腐败审判中揭露，该特赦系以贿赂换取。
 
@@ -73,6 +79,11 @@ lastUpdated: "2026-03-11"
 ### 《萨班斯-奥克斯利法》（2002年）
 
 该法在安然和世通丑闻之后颁布，从根本上重构了美国的企业财务问责制度，并对企业欺诈和贪污引入了严厉的刑事处罚：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="美国国会所在地——华盛顿特区的国会大厦。" loading="lazy" />
+<figcaption>美国国会所在地——华盛顿特区的国会大厦。<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 - **第802条（篡改文件的刑事处罚）：**故意以妨碍联邦调查为目的篡改、销毁、毁损、隐匿或伪造记录、文件或有形物品的行为，最高可判处20年监禁。
 - **第906条（财务报告的企业责任）：**首席执行官和首席财务官必须亲自签署证明定期财务报告完全符合证券法并公正反映公司财务状况。故意违反者最高可处100万美元罚金和10年监禁；明知违反者最高可处500万美元罚金和20年监禁。
@@ -117,6 +128,11 @@ lastUpdated: "2026-03-11"
 
 **曼内斯曼事件（2004-2006年）：**德意志银行首席执行官约瑟夫·阿克曼及曼内斯曼股份公司其他监事会成员被指控背信罪——因在2000年沃达丰敌意收购后批准向曼内斯曼高管发放约5700万欧元奖金和养老金补贴。杜塞尔多夫地方法院于2004年宣告全部被告无罪，但联邦最高法院（Bundesgerichtshof）于2005年撤销无罪判决，认定该等奖金构成背信行为，因为它们未给公司带来任何利益。该案最终于2006年以被告缴纳罚金但不承认有罪而和解，至今仍是德国刑法中关于高管薪酬限制的标志性判决。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="德国联邦最高法院(BGH)所在地——卡尔斯鲁厄的大公世子宫。" loading="lazy" />
+<figcaption>德国联邦最高法院(BGH)所在地——卡尔斯鲁厄的大公世子宫。<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **HSH北方银行（2013-2016年）：**HSH北方银行数名前高管因一项复杂的衍生品交易（Omega 55）导致银行超过1.5亿欧元损失而被判处背信罪。该案体现了第266条对银行高管从事高风险金融交易的适用。
 
 ### 学术批评
@@ -136,6 +152,11 @@ StGB第266条被德国法律学者描述为具有"几乎无与伦比的模糊性
 ### 欧盟反腐败指令（2025-2026年）
 
 2025年12月2日，欧洲议会和理事会经过自2023年5月欧盟委员会提案以来两年多的谈判，就欧盟首部综合性反腐败指令达成政治协议。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="位于布鲁塞尔的欧盟委员会总部贝尔莱蒙大厦。" loading="lazy" />
+<figcaption>位于布鲁塞尔的欧盟委员会总部贝尔莱蒙大厦。<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 该指令为九项刑事犯罪建立了具有约束力的欧盟最低标准定义，包括：
 

@@ -4,7 +4,8 @@ name: "专属经济区：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "海洋法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Zonmar-en.svg/1280px-Zonmar-en.svg.png"
+imageCredit: "historicair, <a href=\"https://commons.wikimedia.org/wiki/File:Zonmar-en.svg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Exclusive_economic_zone"
 lastUpdated: "2026-03-16"
@@ -43,6 +44,11 @@ lastUpdated: "2026-03-16"
 ### 离於岛/苏岩礁争端
 
 离於岛（이어도，中文：苏岩礁，又称索科特拉岩礁）是东中国海中一处水下暗礁，位于韩国最南端岛屿马罗岛西南约149公里处，距中国最近海岸约287公里。韩国于2003年在该地物上建造了离於岛海洋科学基地（이어도 해양과학기지）。由于离於岛处于水面以下，依据UNCLOS第121条第3款和第60条，它不产生海洋区域，但其位于韩中两国专属经济区重叠主张区域内的位置使其成为划界争端的焦点。中国多次对韩国在该地物上的建设提出抗议。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Ieodo_Ocean_Research_Station_in_2021.jpg/1280px-Ieodo_Ocean_Research_Station_in_2021.jpg" alt="韩国在水下暗礁离於岛上建造的离於岛海洋科学基地。" loading="lazy" />
+<figcaption>韩国在水下暗礁离於岛上建造的离於岛海洋科学基地。<span class="credit">해양과학기지_Korea Ocean Research Station, <a href="https://commons.wikimedia.org/wiki/File:Ieodo_Ocean_Research_Station_in_2021.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 非法捕鱼执法
 
@@ -109,6 +115,11 @@ MSA在1996年的《可持续渔业法》修正案中引入了防止过度捕捞�
 
 德国专属经济区已成为全球海上风能开发最密集的区域之一。《海上风能法》（Windenergie-auf-See-Gesetz, WindSeeG）及其修订版提供了监管框架。截至2023年，德国已安装的海上风电装机容量超过8吉瓦，根据2023年WindSeeG修正案，目标是到2030年达到30吉瓦，到2045年达到70吉瓦。BSH的《海洋空间规划》（Maritimer Raumordnungsplan）于2021年通过，在专属经济区内为海上风电、航运、管道走廊和自然保护划分了功能区。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Alpha_Ventus_Windmills.JPG/1280px-Alpha_Ventus_Windmills.JPG" alt="德国北海专属经济区首个海上风电场alpha ventus。" loading="lazy" />
+<figcaption>德国北海专属经济区首个海上风电场alpha ventus。<span class="credit">SteKrueBe, <a href="https://commons.wikimedia.org/wiki/File:Alpha_Ventus_Windmills.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 专属经济区内的环境保护
 
 德国根据《欧盟栖息地指令》（92/43/EEC）和《鸟类指令》（2009/147/EC）在其专属经济区内指定了Natura 2000保护区，包括北海的多个区域（如多格尔沙洲、叙尔特外礁）和波罗的海的多个区域（如费马恩海峡、波美拉尼亚湾）。海洋保护区的指定与渔业利益和航运活动之间产生了紧张关系。
@@ -128,6 +139,11 @@ MSA在1996年的《可持续渔业法》修正案中引入了防止过度捕捞�
 ### 共同渔业政策
 
 共同渔业政策（CFP）由Regulation (EU) No 1380/2013规制，是欧盟管理成员国专属经济区内渔业的主要工具。CFP确立了平等进入欧盟水域的原则（0-12海里区域有有限例外）、最大可持续产量（MSY）目标、登岸义务（丢弃禁令），以及通过欧洲海洋、渔业和水产养殖基金（EMFAF）提供的结构性资助。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="位于布鲁塞尔的欧盟委员会总部贝尔莱蒙大厦。" loading="lazy" />
+<figcaption>位于布鲁塞尔的欧盟委员会总部贝尔莱蒙大厦。<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 2013年CFP改革引入了具有法律约束力的承诺——到2020年实现所有管理种群的MSY捕捞（某些数据有限的种群可延期）、2015至2019年分阶段实施登岸义务、通过咨询委员会实现管理区域化以及多年期管理计划。CJEU在多个案件中审理了CFP相关问题，包括Spain v. Council (Case C-36/98, 2001)关于配额分配的案件，以及Associazione Italia Nostra Onlus (Case C-444/15, 2016)关于捕鱼活动环境评估的案件。
 

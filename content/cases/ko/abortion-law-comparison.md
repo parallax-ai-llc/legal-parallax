@@ -4,7 +4,8 @@ name: "낙태: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["형법", "생식권", "헌법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Protests_in_front_of_SCOTUS_after_Dobbs_-_2022-06-24.jpg/1280px-Protests_in_front_of_SCOTUS_after_Dobbs_-_2022-06-24.jpg"
+imageCredit: "John Brighenti, <a href=\"https://commons.wikimedia.org/wiki/File:Protests_in_front_of_SCOTUS_after_Dobbs_-_2022-06-24.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abortion_law"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ lastUpdated: "2026-03-11"
 - **제270조(의사 등의 낙태):** 여성의 동의를 받아 낙태를 시행한 의사, 조산사, 약사 또는 이에 준하는 의료 전문가는 2년 이하의 징역에 처해졌다. 또한 해당 의료 전문가의 면허가 최대 7년간 정지될 수 있었다.
 
 **모자보건법**(1973)은 다음의 경우에 낙태를 허용하는 좁은 예외를 규정했다: (1) 부모 중 일방의 유전성 또는 전염성 질환; (2) 강간 또는 근친상간; (3) 모체의 건강에 대한 심각한 위협; (4) 법적 또는 윤리적으로 정당화할 수 없는 임신. 그러나 실제로 이러한 예외는 좁게 해석되었고, 불법 낙태는 광범위했다 -- 정부 데이터(2011)에 따르면 연간 약 169,000건에 달했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="서울 종로구에 있는 대한민국 헌법재판소." loading="lazy" />
+<figcaption>서울 종로구에 있는 대한민국 헌법재판소.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 헌법재판소 결정(2019)
 
@@ -73,6 +79,11 @@ Human Rights Watch는 2024년 6월 보고서에서 정부가 규제 체계 수�
 ### 법적 체계
 
 미국의 낙태 법적 환경은 대법원이 **Dobbs v. Jackson Women's Health Organization**(597 U.S. 215) 판결을 내린 **2022년 6월 24일** 근본적으로 재편되었다. Samuel Alito 대법관이 작성한 6대 3 다수의견은 헌법이 낙태권을 부여하지 않는다고 판시하며, **Roe v. Wade**(410 U.S. 113, 1973)와 **Planned Parenthood of Southeastern Pennsylvania v. Casey**(505 U.S. 833, 1992)를 모두 파기했다. 이 판결은 낙태 규제를 전적으로 주 차원의 정치 과정에 환원했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Protest_against_Supreme_Court_overturning_Roe_v_Wade_%2852048893903%29.jpg/1280px-Protest_against_Supreme_Court_overturning_Roe_v_Wade_%2852048893903%29.jpg" alt="2022년 연방대법원이 로 대 웨이드를 뒤집은 뒤 미네소타주 세인트폴에서 열린 낙태권 시위." loading="lazy" />
+<figcaption>2022년 연방대법원이 로 대 웨이드를 뒤집은 뒤 미네소타주 세인트폴에서 열린 낙태권 시위.<span class="credit">Fibonacci Blue from Minnesota, USA, <a href="https://commons.wikimedia.org/wiki/File:Protest_against_Supreme_Court_overturning_Roe_v_Wade_(52048893903).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### Dobbs 이전 체계
 
@@ -120,6 +131,11 @@ Dobbs가 연방 헌법적 권리를 제거했지만, 여러 연방 법률과 정
 ### 법적 체계
 
 독일은 세계에서 가장 독특한 낙태 규제 접근 중 하나를 유지한다: 낙태는 공식적으로 형사 범죄이지만, 특정 조건 하에서는 불처벌로 된다. "위법이나 불처벌"(rechtswidrig aber straffrei)로 설명되는 이 역설적 체계는 독일 형법(Strafgesetzbuch, StGB)과 임신갈등법(Schwangerschaftskonfliktgesetz, SchKG)의 상호작용에서 비롯된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="카를스루에에 있는 독일 연방헌법재판소의 도서관과 법정." loading="lazy" />
+<figcaption>카를스루에에 있는 독일 연방헌법재판소의 도서관과 법정.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Section 218 StGB(낙태):** 제1항은 임신을 종결하는 자가 3년 이하의 징역 또는 벌금에 처해진다고 규정한다. 특히 중대한 경우 형벌은 5년 이하의 징역으로 가중된다. 임산부 자신은 1년 이하의 징역 또는 벌금에 처해진다.
 
@@ -174,6 +190,11 @@ Section 219 StGB에 따른 상담 요건은 독일 모델의 초석이다. 상�
 ### 유럽인권협약
 
 유럽인권재판소(ECtHR)는 일련의 획기적 사건을 통해 낙태를 다루었으나, 협약에 따른 낙태의 자율적 권리를 인정하기를 일관되게 자제했다. 법원의 접근은 **판단 여지** 원칙에 기반하여, 회원국에 임산부의 권리와 잠재적 생명 보호 이익 간의 균형에 대한 넓은 재량을 부여한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르에 있는 유럽인권재판소 인권궁." loading="lazy" />
+<figcaption>스트라스부르에 있는 유럽인권재판소 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 주요 ECHR 판례
 

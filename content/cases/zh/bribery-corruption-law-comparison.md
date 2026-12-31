@@ -4,7 +4,8 @@ name: "贿赂与腐败：跨法域比较"
 date: "2025-02-14"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "反腐败"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Korea_Candlelight_Protest_04.jpg/1280px-Korea_Candlelight_Protest_04.jpg"
+imageCredit: "Jirangmoon, <a href=\"https://commons.wikimedia.org/wiki/File:Korea_Candlelight_Protest_04.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bribery"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ lastUpdated: "2026-03-11"
 
 **朴槿惠总统腐败丑闻（2016-2021年）：** 朴槿惠总统于2016年12月遭弹劾，2017年3月被免职，起因是其本人及密友崔顺实被揭露向包括三星在内的大型财阀索取并接受约774亿韩元，以换取政治上的优待。三星继承人李在镕被判向崔控制的组织行贿，以换取政府对企业合并的支持。朴槿惠被判犯有包括受贿、滥用职权、胁迫和泄露国家机密在内的多项罪名，最初被判处24年有期徒刑，后经大法院调整为20年。2021年12月获总统文在寅特赦。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="首尔的韩国宪法法院大楼" loading="lazy" />
+<figcaption>韩国宪法法院于2017年3月10日以全体法官一致意见维持对朴槿惠总统的弹劾。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **李明博腐败案（2018-2022年）：** 前总统李明博于2018年3月因贿赂、挪用公款和逃税指控被逮捕。他被判从三星接受约540万美元的贿赂，其中包括据称以特赦三星会长李健熙（此前因挪用公款和逃税被判有罪）为条件收受款项的交易。李明博还被查出以亲属名义隐瞒其对汽车零部件公司DAS的所有权，从该公司挪用240亿韩元。他最初被判处15年有期徒刑，大法院于2020年10月上诉审中加重至17年。2022年12月获总统尹锡悦特赦。
 
 ## 美国
@@ -65,6 +71,11 @@ lastUpdated: "2026-03-11"
 - **《反海外腐败法》（FCPA，15 U.S.C. 第78dd-1条及以下）：** 于1977年颁布，源于"水门事件"后美国证券交易委员会的调查发现美国公司向外国官员支付了数亿美元的贿赂。FCPA包含两大核心条款：(1) 反贿赂条款，禁止为获取或保持商业机会而向外国官员付款；(2) 会计条款，要求上市公司保持准确的账簿记录并建立充分的内部会计控制。
 - **诚实服务欺诈（18 U.S.C. 第1346条）：** 将邮件和电汇欺诈法律下的"欺诈计划或手段"定义为包括剥夺他人获得诚实服务的无形权利的计划。继最高法院在 Skilling v. United States (2010) 案中的判决后，该法律已被限于涉及贿赂或回扣的计划。
 - **《外国勒索预防法》（FEPA，2023年）：** 将外国贿赂的需求侧定为犯罪，规定外国官员向与美国有关联的实体索取或接受贿赂构成联邦犯罪。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Robert_F._Kennedy_Department_of_Justice_Building%2C_Washington%2C_D.C.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building%2C_Washington%2C_D.C.jpg" alt="华盛顿的美国司法部大楼" loading="lazy" />
+<figcaption>位于华盛顿的美国司法部，与证券交易委员会共同执行《反海外腐败法》。<span class="credit">Pelajanela, <a href="https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building,_Washington,_D.C.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 犯罪构成要件
 
@@ -98,6 +109,11 @@ lastUpdated: "2026-03-11"
 **西门子公司FCPA和解（2008年）：** 德国工业集团西门子公司在承认数十年间向全球各国政府官员支付总计约14亿美元贿赂以获取公共合同后，向美国和欧洲执法机构合计缴纳了16亿美元的罚金和追缴款。这仍然是历史上规模最大的FCPA执法行动之一。
 
 **奥德布雷希特/巴西石油丑闻（2016年）：** 巴西建筑公司奥德布雷希特和石化公司Braskem认罪，并同意向美国、巴西和瑞士当局合计支付35亿美元罚金，被美国司法部称为有史以来最大的外国贿赂案件。该阴谋涉及向12个国家的政府官员支付约7.88亿美元贿赂。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Petrobras_Headquarters%2C_Rio_de_Janeiro.jpg/1280px-Petrobras_Headquarters%2C_Rio_de_Janeiro.jpg" alt="里约热内卢的巴西国家石油公司总部" loading="lazy" />
+<figcaption>里约热内卢的巴西国家石油公司总部。奥德布雷希特—巴西石油贿赂案于2016年达成创纪录的35亿美元FCPA和解。<span class="credit">Edmund Nigel Gall, <a href="https://commons.wikimedia.org/wiki/File:Petrobras_Headquarters,_Rio_de_Janeiro.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **McDonnell v. United States (2016)：** 最高法院一致缩小了联邦贿赂罪中"官方行为"的定义，推翻了前弗吉尼亚州长Bob McDonnell的定罪。法院认定，仅仅安排会议、致电其他官员或举办活动本身不构成"官方行为"，而是要求对特定问题或事项正式行使政府权力。
 
@@ -136,7 +152,17 @@ lastUpdated: "2026-03-11"
 
 **西门子腐败丑闻（2006-2008年）：** 西门子贿赂丑闻仍然是德国最重大的反腐案件。调查揭示西门子在电信、发电、交通和医疗设备领域维持了数十年的系统性贿赂外国官员以获取合同的做法。在德国，慕尼黑公诉人对西门子处以约3.95亿欧元罚金和追缴款。多名前高管被起诉，包括前董事会成员、后任西门子首席执行官Heinrich von Pierer，他与公司以500万欧元达成和解。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Siemens_AG_-_Corporate_Headquarters%2C_Munich_01.jpg/1280px-Siemens_AG_-_Corporate_Headquarters%2C_Munich_01.jpg" alt="慕尼黑的西门子总部" loading="lazy" />
+<figcaption>慕尼黑的西门子总部。2006—2008年的贿赂丑闻使该公司在德国被处以约3.95亿欧元的罚款和没收。<span class="credit">Álvaro de la Paz Franco, <a href="https://commons.wikimedia.org/wiki/File:Siemens_AG_-_Corporate_Headquarters,_Munich_01.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **大众汽车工会贿赂案（2008年）：** 大众汽车前人事总监Peter Hartz因批准向大众工会主席支付约260万欧元不当款项而被定罪，包括资助嫖娼旅行以及向被安排在大众工资名册上的工会主席巴西情妇支付虚高工资。Hartz获判两年缓刑并处以57.6万欧元罚金。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Wolfsburg%2C_Volkswagenwerk_--_2009_--_0822.jpg/1280px-Wolfsburg%2C_Volkswagenwerk_--_2009_--_0822.jpg" alt="沃尔夫斯堡的大众汽车工厂" loading="lazy" />
+<figcaption>沃尔夫斯堡的大众汽车工厂。2008年职工委员会案涉及公司向员工代表支付不当款项。<span class="credit">Dietmar Rabich, <a href="https://commons.wikimedia.org/wiki/File:Wolfsburg,_Volkswagenwerk_--_2009_--_0822.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 欧洲框架
 

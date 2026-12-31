@@ -4,7 +4,8 @@ name: "Acción Afirmativa: Análisis Jurídico Comparado Interjurisdiccional"
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Derecho Constitucional", "Derecho de Igualdad", "Derecho Laboral"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Students_for_Fair_Admissions_Rally.jpg/1280px-Students_for_Fair_Admissions_Rally.jpg"
+imageCredit: "Whoisjohngalt, <a href=\"https://commons.wikimedia.org/wiki/File:Students_for_Fair_Admissions_Rally.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Affirmative_action"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ La Act on the Employment Promotion and Vocational Rehabilitation of Persons with
 
 Los empleadores que no cumplen la cuota deben pagar una contribución (장애인고용부담금) por cada posición no cubierta. La contribución era de aproximadamente 1,2 millones de KRW mensuales por posición no cubierta a partir de 2024. La Korea Employment Agency for Persons with Disabilities (한국장애인고용공단) administra el sistema.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="El edificio de la Asamblea Nacional en Yeouido, Seúl." loading="lazy" />
+<figcaption>El edificio de la Asamblea Nacional en Yeouido, Seúl.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Medidas de Igualdad de Género
 
 La Equal Employment Opportunity Act (남녀고용평등과 일·가정 양립 지원에 관한 법률) autoriza medidas preferenciales temporales (잠정적 우대조치) para promover la igualdad de género en el empleo. La Act on the Promotion of the Economic Activities of Career-interrupted Women (경력단절여성등의 경제활동 촉진법) proporciona programas de apoyo para las mujeres que se reincorporan al mercado laboral.
@@ -64,6 +70,11 @@ La Act on the Protection and Settlement Support of Residents Escaping from North
 
 La Cláusula de Igual Protección de la Decimocuarta Enmienda requiere que las clasificaciones gubernamentales basadas en la raza satisfagan el escrutinio estricto: deben estar estrechamente diseñadas para servir un interés gubernamental imperioso.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="El edificio de la Corte Suprema de los Estados Unidos en Washington D. C." loading="lazy" />
+<figcaption>El edificio de la Corte Suprema de los Estados Unidos en Washington D. C.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Students for Fair Admissions v. Harvard, 600 U.S. 181 (2023)
 
 La decisión de 6-3 de la Corte Suprema sostuvo que los programas de admisiones conscientes de la raza de Harvard College y la University of North Carolina violaban la Cláusula de Igual Protección. La opinión mayoritaria del Presidente del Tribunal Roberts sostuvo que los programas: (1) usaban la raza como factor negativo, penalizando a los solicitantes basándose en la raza; (2) operaban como equilibrio racial; (3) carecían de una conexión significativa entre los medios utilizados y los objetivos de diversidad educativa perseguidos; y (4) no tenían un punto final lógico. La decisión puso fin efectivamente a las admisiones conscientes de la raza en la educación superior estadounidense, revocando el marco establecido en Grutter v. Bollinger, 539 U.S. 306 (2003).
@@ -81,6 +92,11 @@ El Title VII de la Civil Rights Act de 1964 permite planes voluntarios de acció
 ### Marco Jurídico
 
 El Artículo 3(2) de la Ley Fundamental establece: "Hombres y mujeres tendrán igualdad de derechos. El Estado promoverá la implementación efectiva de la igualdad de derechos para mujeres y hombres y tomará medidas para eliminar las desventajas que actualmente existen." Esta disposición, modificada en 1994 para añadir la segunda frase, proporciona una base constitucional explícita para la acción afirmativa basada en el género.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="El edificio del Reichstag en Berlín, sede del Bundestag alemán." loading="lazy" />
+<figcaption>El edificio del Reichstag en Berlín, sede del Bundestag alemán.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Cuotas de Género en la Gobernanza Corporativa
 
@@ -101,6 +117,11 @@ A diferencia de Estados Unidos (históricamente) y Corea del Sur (cuotas regiona
 ### Marco Jurídico de la UE
 
 El Artículo 157(4) del TFUE establece: "Con el fin de garantizar en la práctica la plena igualdad entre hombres y mujeres en la vida laboral, el principio de igualdad de trato no impedirá a ningún Estado miembro mantener o adoptar medidas que prevean ventajas específicas destinadas a facilitar al sexo menos representado el ejercicio de actividades profesionales o a prevenir o compensar desventajas en sus carreras profesionales."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="El Tribunal de Justicia de la Unión Europea en Luxemburgo." loading="lazy" />
+<figcaption>El Tribunal de Justicia de la Unión Europea en Luxemburgo.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Jurisprudencia del TJUE sobre Acción Positiva
 

@@ -4,7 +4,8 @@ name: "気候変動法制：グローバル・サウス法比較"
 date: "2026-03-17"
 nationality: "グローバル・サウス"
 occupation: ["法的分析", "比較法", "環境法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Ardeotis_nigriceps%2C_Desert_National_Park%2C_Rajasthan%2C_India_1.jpg"
+imageCredit: "Original: SVKMBFLY; this edit: MPF, <a href=\"https://commons.wikimedia.org/wiki/File:Ardeotis_nigriceps,_Desert_National_Park,_Rajasthan,_India_1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Climate_change_mitigation"
 lastUpdated: "2026-03-17"
@@ -77,6 +78,11 @@ lastUpdated: "2026-03-17"
 - **Council for Social Justice and Awareness Trust v. Union of India (NGT, 2023)：** NGTは中央政府に対し、インド・ガンジス平原の大気汚染及び気候変動に対処する包括的枠組みの策定を指示し、大気質管理を気候義務と結びつけた。
 - **Indian Council for Enviro-Legal Action v. Union of India (1996) 3 SCC 212：** 「ビチュリ事件」は、環境被害を引き起こした危険産業が過失の有無にかかわらず絶対的に責任を負うと確立した。これはM.C. Mehta v. Union of India（オレウム・ガス漏洩事件、1987年）の原則を適用したものである。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="ニューデリーのインド最高裁判所中央棟" loading="lazy" />
+<figcaption>インド最高裁判所はインドオオノガンの保護をめぐる M.K. Ranjitsinh v. Union of India（2024年）で、憲法第14条・第21条に基づき気候変動の悪影響を受けない権利を認めた。<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## アフリカ（ナイジェリア及び南アフリカ）
 
 ### 南アフリカ
@@ -113,6 +119,11 @@ lastUpdated: "2026-03-17"
 - **Jonah Gbemre v. SPDC（執行）：** 画期的な判決にもかかわらず、執行は最小限にとどまっている。ガスフレアリングはニジェールデルタで継続しており、ナイジェリアは世界のガスフレアリング上位7か国の一つにとどまっている（世界銀行グローバルガスフレアリングトラッカー、2024年）。
 - **SERAP v. Federal Republic of Nigeria (ECOWAS Court, ECW/CCJ/JUD/18/12)：** ECOWAS共同体司法裁判所はナイジェリアがニジェールデルタの環境悪化を防止しなかったことについて責任を認定し、アフリカ憲章に基づく清浄な環境への権利及び健康への権利の侵害を認めた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/da/Niger_Delta_Gas-Flares.jpg" alt="ニジェール・デルタのガスフレアリング" loading="lazy" />
+<figcaption>ニジェール・デルタでのガスフレアリングは Gbemre v. Shell Petroleum Development Company（2005年）で生命と尊厳の権利を侵害すると判断されたが、今も続いている。<span class="credit">Chebyshev1983, <a href="https://commons.wikimedia.org/wiki/File:Niger_Delta_Gas-Flares.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## ラテンアメリカ（ブラジル、メキシコ、及びコロンビア）
 
 ### 法的枠組み
@@ -140,6 +151,11 @@ lastUpdated: "2026-03-17"
 - **Future Generations v. Ministry of Environment (Colombia, STC 4360-2018)：** 25名の青年原告はコロンビアのアマゾンにおける森林伐採が生命権、健康権、食料権、及び水への権利を侵害していると主張し、成功した。裁判所は2020年までにアマゾンにおけるネットゼロ森林伐採を命じたが、遵守は部分的にとどまっている。
 - **Lhaka Honhat v. Argentina (IACtHR, 2020)：** 米州人権裁判所は米州人権条約第26条に基づく自律的権利として健全な環境への権利を認定し、地域全体の気候訴訟に影響を与えた。
 - **メキシコ――Greenpeace v. SEMARNAT (2020)：** 環境団体はLGCCの再生可能エネルギー目標を弱体化させる行政命令を通じた化石燃料優先のエネルギー政策に対して異議を申し立て、連邦裁判所から仮差止命令を獲得した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg/1280px-Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg" alt="夜のブラジリア連邦最高裁判所庁舎" loading="lazy" />
+<figcaption>ブラジル連邦最高裁判所は ADPF 708（2022年）で、アマゾン基金の停止を違憲とし、その再開を命じた。<span class="credit">Falcão Alado, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_por_Henrique_Goldenstein_(01).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 東南アジア（インドネシア及びフィリピン）
 

@@ -4,7 +4,8 @@ name: "Kasten- und Klassendiskriminierung: Rechtsvergleich des Globalen Südens"
 date: "2026-03-17"
 nationality: "Globaler Süden"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Menschenrechtsrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Dr._B._R._Ambedkar.jpg/1280px-Dr._B._R._Ambedkar.jpg"
+imageCredit: "Snehrashmi, <a href=\"https://commons.wikimedia.org/wiki/File:Dr._B._R._Ambedkar.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Caste_system_in_India"
 lastUpdated: "2026-03-17"
@@ -72,6 +73,11 @@ Indiens Verfassung enthält die detailliertesten verfassungsrechtlichen Bestimmu
 
 Indiens Reservierungssystem (Affirmative Action) reserviert Plätze in öffentlichen Bildungseinrichtungen, in der Regierungsbeschäftigung und in gesetzgebenden Körperschaften für bestimmte Gruppen:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="Mittelflügel des Obersten Gerichtshofs von Indien in Neu-Delhi" loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Indiens begrenzte in Indra Sawhney v. Union of India (1992) Quoten auf 50 Prozent und nahm die sogenannte Creamy Layer aus.<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - **Scheduled Castes (SCs):** 15% Reservierung (entsprechend ihrem etwa 16,6% Bevölkerungsanteil im Zensus 2011)
 - **Scheduled Tribes (STs):** 7,5% Reservierung (etwa 8,6% der Bevölkerung)
 - **Other Backward Classes (OBCs):** 27% Reservierung in der Zentralregierung und in Einrichtungen (umgesetzt nach dem Mandal-Kommissionsbericht, 1980, und bestätigt in Indra Sawhney v. Union of India (1992 Supp (3) SCC 217))
@@ -98,6 +104,11 @@ Der Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act, 1989, 
 ### Südafrika: Von der rassischen Kaste zur verfassungsrechtlichen Gleichheit
 
 Südafrikas Apartheidsystem (1948-1994) stellte ein gesetzlich verankertes rassisches Kastensystem von außerordentlicher Spezifität dar, das die Bevölkerung in vier rassische Gruppen (Weiß, Farbig, Inder/Asiat, Schwarz/Afrikaner) durch den Population Registration Act 30 von 1950 klassifizierte und differenzierte Rechte durch über 300 Gesetze und Vorschriften zuwies, die Wohnsitz (Group Areas Act 41 von 1950), Bildung (Bantu Education Act 47 von 1953), Arbeit (Industrial Conciliation Act, verschiedene Iterationen), Mobilität (Pass Laws, verschiedene), Ehe (Prohibition of Mixed Marriages Act 55 von 1949) und sexuelle Beziehungen (Immorality Act 21 von 1950) regelten.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Apartheid.jpg" alt="Zweisprachiges Schild aus der Apartheid-Zeit, das einen Bereich für Weiße reserviert" loading="lazy" />
+<figcaption>Schilder wie dieses setzten zwischen 1948 und 1994 die Gesetze der Apartheid zur Rassenklassifizierung und Trennung durch.<span class="credit">Ullischnulli (Ulrich Stelzner) at de.wikipedia., <a href="https://commons.wikimedia.org/wiki/File:Apartheid.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 Die Verfassung von 1996 etablierte einen transformativen Antidiskriminierungsrahmen:
 
@@ -137,6 +148,11 @@ Das **Lei Caó (Lei No. 7.716/1989)** kriminalisierte Akte rassischer Vorurteile
 ### Affirmative Action
 
 Das **Lei de Cotas (Lei No. 12.711/2012)** verlangt von föderalen Universitäten und föderalen technischen Einrichtungen, 50% ihrer Zulassungsplätze für Studenten zu reservieren, die öffentliche Sekundarschulen besucht haben, mit Unterquoten für selbst erklärte schwarze (pretos), gemischtrassige (pardos) und indigene Studenten proportional zu ihrem Anteil an der Staatsbevölkerung und Unterquoten für einkommensschwache Studenten (Familien-Pro-Kopf-Einkommen bis zu 1,5 Mindestlöhnen). Der STF bestätigte einstimmig die Rassenquoten in der Hochschulbildung in **ADPF 186 (2012)**, wobei der Berichterstatter Richter Ricardo Lewandowski entschied, dass Maßnahmen der Affirmative Action legitime Instrumente zur Erreichung substanzieller Gleichheit darstellen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Brasilia_Supreme_Federal_Court_of_Brazil_2009.jpg/1280px-Brasilia_Supreme_Federal_Court_of_Brazil_2009.jpg" alt="Gebäude des Obersten Bundesgerichts in Brasília" loading="lazy" />
+<figcaption>Brasiliens Oberstes Bundesgericht bestätigte 2012 in ADPF 186 einstimmig Rassenquoten an Hochschulen.<span class="credit">Cayambe, <a href="https://commons.wikimedia.org/wiki/File:Brasilia_Supreme_Federal_Court_of_Brazil_2009.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 Das **Statut der Rassengleichheit (Estatuto da Igualdade Racial, Lei No. 12.288/2010)** etablierte einen umfassenden Rahmen zur Förderung der Rassengleichheit, der Gesundheit (Schaffung der Nationalen Politik für die integrale Gesundheit der schwarzen Bevölkerung), Bildung (Vorschrift afro-brasilianischer Geschichte und Kultur in Schullehrplänen gemäß Lei No. 10.639/2003), Kultur, Sport, Freizeit, Medien und Religionsfreiheit (Schutz afro-brasilianischer religiöser Traditionen) anspricht. Das Statut schuf auch das Nationale System zur Förderung der Rassengleichheit (SINAPIR).
 

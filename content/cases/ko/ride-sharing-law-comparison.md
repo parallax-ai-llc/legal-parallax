@@ -4,7 +4,8 @@ name: "승차 공유 규제: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["교통법", "디지털 플랫폼 규제", "노동법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Uber_offices%2C_Mission_Bay_%28July_2020%29_-2.jpg/1280px-Uber_offices%2C_Mission_Bay_%28July_2020%29_-2.jpg"
+imageCredit: "HaeB, <a href=\"https://commons.wikimedia.org/wiki/File:Uber_offices,_Mission_Bay_(July_2020)_-2.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ridesharing_company"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ VCNC(쏘카 자회사)는 2018년 10월 렌터카 면허 예외 규정을 활용
 
 승차 공유 운전자의 독립 계약자 또는 피용자 분류는 미국 승차 공유 규제에서 가장 논쟁적인 법적 쟁점이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a8/LyftLA.jpg" alt="로스앤젤레스의 리프트 차량." loading="lazy" />
+<figcaption>로스앤젤레스의 리프트 차량.<span class="credit">Praiselightmedia, <a href="https://commons.wikimedia.org/wiki/File:LyftLA.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **California AB 5 (2019):** Dynamex Operations West, Inc. v. Superior Court, 4 Cal.5th 903 (2018)의 ABC 테스트를 성문화하여, 고용 주체가 근로자가 (A) 통제와 지시로부터 자유롭고, (B) 고용 주체의 통상적 사업 범위 밖의 업무를 수행하며, (C) 독립적으로 확립된 직업에 관습적으로 종사하고 있음을 입증하지 않는 한 근로자를 피용자로 추정한다.
 
 **Proposition 22 (2020):** California 유권자들은 2020년 11월 Proposition 22를 승인하여, 앱 기반 운전자를 특정 혜택(최소 수입 보장, 의료비 보조, 사고 보험)이 있는 독립 계약자로 분류함으로써 AB 5에서 면제하였다. 2021년 Alameda County 상급법원은 Proposition 22의 일부 조항이 위헌이라고 판결하였다. 2024년 California 항소법원은 대체로 Proposition 22를 지지하였으나, 개정에 7/8 초다수결을 요구하는 조항은 무효화하였다.
@@ -120,11 +126,21 @@ Uber는 독일에서 지속적인 규제 과제에 직면하였다. 2014년 프�
 
 2017년 12월 20일 CJEU 대재판부 판결은 EU 차원에서 가장 중요한 승차 공유 규제 판결이었다. 이 사건은 바르셀로나에서 Uber의 무면허 운영에 대한 택시 협회의 이의 제기와 관련하여 바르셀로나 상사법원에서 회부되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Sign_in_front_of_the_CJEU_complex_March_2023.png" alt="엘리트 택시 대 우버 사건(C-434/15)을 판결한 유럽연합 사법재판소." loading="lazy" />
+<figcaption>엘리트 택시 대 우버 사건(C-434/15)을 판결한 유럽연합 사법재판소.<span class="credit">Luxofluxo, <a href="https://commons.wikimedia.org/wiki/File:Sign_in_front_of_the_CJEU_complex_March_2023.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 법원은 Uber의 중개 서비스가 "그 주요 구성 요소가 운송 서비스인 전체 서비스의 불가분적 부분을 구성하는 것으로 간주되어야 하며, 따라서 Directive 98/34 제1조 제2항의 '정보사회서비스'가 아닌 Directive 2006/123 제2조 제2항 (d)호의 '운송 분야의 서비스'로 분류되어야 한다"고 판시하였다. 이러한 분류는 Uber가 회원국의 운송 규제에 이의를 제기하기 위해 전자상거래 지침이나 서비스 지침을 원용할 수 없음을 의미하였다.
 
 ### EU 플랫폼 근로자 지침
 
 플랫폼 근로의 노동 조건 개선에 관한 지침은 2024년 3월 정치적 합의에 도달하고 2024년 10월 공식 채택되어, 특정 통제 지표가 존재하는 경우 플랫폼 근로자(승차 공유 운전자 포함)에 대한 고용관계의 반증 가능한 추정을 도입한다. 회원국은 2026년까지 지침을 국내법으로 전환해야 한다. 이 지침은 플랫폼에 대해: 알고리즘 관리에 관한 투명성 제공; 자동화된 결정에 대한 인적 검토 허용; 자동화된 모니터링 및 의사결정 시스템에 관해 근로자 및 그 대표에 대한 정보 제공을 요구한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="플랫폼 노동자 지침을 채택한 스트라스부르의 유럽의회." loading="lazy" />
+<figcaption>플랫폼 노동자 지침을 채택한 스트라스부르의 유럽의회.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Digital Services Act (DSA)
 

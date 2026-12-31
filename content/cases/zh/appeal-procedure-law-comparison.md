@@ -4,7 +4,8 @@ name: "上诉程序：跨法域比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "上诉实务"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg"
+imageCredit: "颐园居, <a href=\"https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Appeal"
 lastUpdated: "2026-03-16"
@@ -33,6 +34,11 @@ lastUpdated: "2026-03-16"
 
 韩国的上诉制度通过三审级法院结构运作，设有不同的民事和刑事上诉渠道，辅以宪法法院对宪法申诉的管辖权。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草区的韩国大法院。" loading="lazy" />
+<figcaption>位于首尔瑞草区的韩国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 第一次上诉（항소）——民事
 
 **《民事诉讼法》第390-410条**规范从地方法院到高等法院的上诉：
@@ -60,6 +66,11 @@ lastUpdated: "2026-03-16"
 ### 小额诉讼上诉限制
 
 对于小额案件（소액사건），《小额案件审判法》（소액사건심판법）限制了向大法院上诉的理由。根据第3条，对上诉法院判决的上诉仅限于判决违反宪法、法律、命令或规则，或与大法院判例冲突的理由。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="位于首尔钟路区的韩国宪法法院。" loading="lazy" />
+<figcaption>位于首尔钟路区的韩国宪法法院。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 宪法申诉（헌법소원）
 
@@ -151,6 +162,11 @@ lastUpdated: "2026-03-16"
 
 德国的上诉制度通过Berufung（全面上诉）、Revision（法律审查）、Beschwerde（抗告）和Verfassungsbeschwerde（宪法申诉）提供全面的多审级审查。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国最高民事和刑事法院——联邦最高法院（BGH）。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国最高民事和刑事法院——联邦最高法院（BGH）。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Berufung（全面上诉）——民事诉讼
 
 **ZPO第511-541条**规范民事事项的第一次上诉：
@@ -215,6 +231,11 @@ Verfassungsbeschwerde是德国宪法法律的独特特征，使任何人得以�
 ### ECHR与上诉权
 
 ECHR不保障民事事项的绝对上诉权。然而，当上诉程序存在时，第6条公正审判保障适用。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="位于卢森堡的欧盟法院。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第7号议定书第2条（刑事上诉）：** "被法庭以刑事罪定罪的每个人均有权要求上级法庭对其定罪或量刑进行审查。"对轻微犯罪或在一审即由最高法庭审理或因上诉无罪判决而被定罪的案件，可设例外。
 

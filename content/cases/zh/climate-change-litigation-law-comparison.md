@@ -4,7 +4,8 @@ name: "气候变化诉讼：跨司法管辖区比较"
 date: "2025-02-25"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "比较法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Den_Haag_-_Hoge_Raad_der_Nederlanden_%2824955700807%29.jpg/1280px-Den_Haag_-_Hoge_Raad_der_Nederlanden_%2824955700807%29.jpg"
+imageCredit: "Fred Romero from Paris, France, <a href=\"https://commons.wikimedia.org/wiki/File:Den_Haag_-_Hoge_Raad_der_Nederlanden_(24955700807).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Climate_change_litigation"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-11"
 - **Do-Hyun Kim et al. v. South Korea（宪法法院, 2024年8月29日）：** 四起合并案件由255名原告提起，其中许多为未成年人。法院一致裁定《碳中和法》第8条因未能为2031-2049年期间提供充分的中期目标而违宪。法院命令国会在2026年2月28日前修改该条款。该裁决是亚洲首起成功的宪法气候案件，确立了国家保护公民基本权利的义务包括应对气候危机。
 - **青年气候请愿（2020年）：** 由19名11至25岁的青年提起，这是首起向宪法法院提出的气候请愿，指控政府气候行动不足侵犯了其宪法权利。
 - **韩国气候诉讼联盟案件（2020-2024年）：** 由绿色韩国联合和韩国环境运动联合会等公民社会组织协调的一系列案件，质疑政府气候政策的各个方面。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="首尔的韩国宪法法院大楼" loading="lazy" />
+<figcaption>2024年8月29日，宪法法院在 Do-Hyun Kim et al. v. South Korea 案中一致认定《碳中和基本法》第8条违宪。<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 美国
 
@@ -141,6 +147,11 @@ Neubauer判决将"跨时间自由保护"（intertemporale Freiheitssicherung）�
 - **Deutsche Umwelthilfe (DUH) v. Federal Government（2024年）：** 该环保组织起诉联邦政府未遵守KSG在建筑和交通部门的排放预算。柏林行政法院于2024年11月裁定DUH胜诉，命令政府实施紧急气候措施，但政府已提起上诉。
 - **Greenpeace Germany v. Volkswagen（2021年至今）：** 绿色和平组织在不伦瑞克地方法院起诉大众汽车，寻求法院命令要求大众在2030年前停止生产和销售内燃机汽车，依据联邦宪法法院的Neubauer推理和侵权法原则。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="卡尔斯鲁厄的联邦宪法法院大楼" loading="lazy" />
+<figcaption>联邦宪法法院第一庭在 Neubauer et al. v. Germany（2021年）案中认定《联邦气候保护法》部分条款与《基本法》不符。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院/欧盟框架
 
 ### 公约条款
@@ -155,6 +166,11 @@ Neubauer判决将"跨时间自由保护"（intertemporale Freiheitssicherung）�
 - **Urgenda Foundation v. State of the Netherlands（最高法院, 2019年12月20日, ECLI:NL:HR:2019:2007）：** 虽然是荷兰国内案件，但最高法院广泛援引《欧洲人权公约》第2条和第8条维持了要求荷兰政府到2020年将排放量较1990年水平减少至少25%的命令。这是全球首起法院基于人权义务命令政府减少排放的案件。
 - **Duarte Agostinho et al. v. Portugal and 32 Other States（大法庭, 2024年4月9日, App. No. 39371/20）：** 六名葡萄牙青年指控33个欧洲国家气候政策不足侵犯了其第2、8和14条下的权利。大法庭因未穷尽国内救济而宣布案件不可受理，确立了气候诉讼者必须首先在国内法院寻求诉求后方可诉诸欧洲人权法院。
 - **Carême v. France（大法庭, 2024年4月9日, App. No. 7189/21）：** 大桑特市前市长质疑法国的气候政策。大法庭认为申请人已迁离该市而缺乏受害人身份，澄清了气候案件中诉讼资格所需的个人关联。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>斯特拉斯堡的大审判庭于2024年4月9日就 Verein KlimaSeniorinnen Schweiz v. Switzerland 案作出判决，认定违反第8条。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **欧盟立法框架：**
 
@@ -187,6 +203,11 @@ Neubauer判决将"跨时间自由保护"（intertemporale Freiheitssicherung）�
 ### 针对企业的侵权责任
 
 企业气候侵权诉讼代表了一种独特且不断增长的策略：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Kraftwerk_Neurath_Bl%C3%B6cke_A-E.JPG/1280px-Kraftwerk_Neurath_Bl%C3%B6cke_A-E.JPG" alt="德国诺伊拉特 RWE 褐煤电厂 A 至 E 号机组" loading="lazy" />
+<figcaption>在 Lliuya v. RWE 案中，一名秘鲁农民试图让运营诺伊拉特等电厂的 RWE 按其在全球排放中的占比承担责任。<span class="credit">Stodtmeister, <a href="https://commons.wikimedia.org/wiki/File:Kraftwerk_Neurath_Bl%C3%B6cke_A-E.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 - **归因科学：** 气候侵权诉求的科学基础通过碳排放归因研究得到了显著加强，特别是气候责任研究所的"碳巨头"数据集，确定约70%的全球累计排放量可追溯到仅100家化石燃料生产商。
 - **因果关系挑战：** 主要法律障碍仍然是确定个别排放者与局部气候损害之间的具体因果关系。德国的Lliuya v. RWE案在开创性地使用比例责任（RWE占全球排放量的0.47%）来克服"沧海一粟"的因果关系抗辩。

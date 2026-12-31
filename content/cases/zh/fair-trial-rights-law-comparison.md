@@ -4,7 +4,8 @@ name: "公正审判权：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["宪法", "刑事诉讼法", "人权"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Gideon_petition_for_certiorari.jpg/1280px-Gideon_petition_for_certiorari.jpg"
+imageCredit: "Clarence Earl Gideon, <a href=\"https://commons.wikimedia.org/wiki/File:Gideon_petition_for_certiorari.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_a_fair_trial"
 lastUpdated: "2026-03-11"
@@ -49,6 +50,11 @@ lastUpdated: "2026-03-11"
 
 宪法法院作出了若干里程碑式的公正审判判决：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="位于首尔的韩国宪法法院大楼" loading="lazy" />
+<figcaption>位于首尔的韩国宪法法院大楼<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **《国家安全法》案件（2002헌바1）：**法院裁定公正审判权要求《国家安全法》案件的被告人享有与普通刑事诉讼被告人相同的程序保护。
 
 **证人询问权（2012헌바23）：**法院裁定限制被告人交叉询问控方证人的行为侵犯了公正审判权，强化了韩国刑事诉讼中的对抗制要素。
@@ -58,6 +64,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 第五修正案规定："任何人不得因同一犯罪行为而两次被置于生命或肢体危险之中……不得在任何刑事案件中被迫自证其罪，亦不得未经正当法律程序而被剥夺生命、自由或财产。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="位于华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>位于华盛顿特区的美国最高法院大楼<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 第六修正案规定："在所有刑事诉讼中，被告人有权享有犯罪发生地所在州和地区的公正陪审团的迅速公开审判……有权与对其不利的证人对质；有权以强制手段获取对其有利的证人，并有权获得辩护律师的帮助。"
 
@@ -73,6 +84,11 @@ lastUpdated: "2026-03-11"
 | Strickland v. Washington | 1984 | 辩护律师无效援助的双重检验标准 |
 | Batson v. Kentucky | 1986 | 禁止基于种族的强制回避 |
 | Ramos v. Louisiana | 2020 | 各州刑事案件要求陪审团一致裁决 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/Clarence_Earl_Gideon.jpg" alt="克拉伦斯·厄尔·吉迪恩，他的手写申请促成了吉迪恩诉温赖特案(1963年)及获得指定律师的权利" loading="lazy" />
+<figcaption>克拉伦斯·厄尔·吉迪恩，他的手写申请促成了吉迪恩诉温赖特案(1963年)及获得指定律师的权利<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Clarence_Earl_Gideon.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 辩诉交易
 
@@ -98,6 +114,11 @@ lastUpdated: "2026-03-11"
 
 德国实行职权主义体系，法官在查明事实方面发挥积极作用。审判长（Vorsitzender Richter）依据《刑事诉讼法典》（Strafprozessordnung, StPO）第238条主导对证人和证据的审查。控方和辩方可以提出补充问题，但法官是主要的事实查明者。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国联邦最高法院(BGH)" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院(BGH)<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 强制辩护（Notwendige Verteidigung）
 
 StPO第140条规定在严重案件中必须有辩护律师，包括：在高等地区法院（Oberlandesgericht）审理的犯罪、重罪（Verbrechen）、可能导致执业禁令的诉讼、审前拘留以及涉及精神障碍被告人的案件。在适用强制辩护且被告人未聘请私人律师时，法院必须指定辩护律师（Pflichtverteidiger）。
@@ -111,6 +132,11 @@ StPO第140条规定在严重案件中必须有辩护律师，包括：在高等�
 ### 《欧洲人权公约》第6条
 
 第6条提供了最全面的国际公正审判权成文法编纂：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧洲人权法院的审判庭" loading="lazy" />
+<figcaption>欧洲人权法院的审判庭<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 "（1）在决定其公民权利义务或对其提出刑事指控时，人人有权在合理时间内由依法设立的独立公正法庭进行公正公开的审理……
 

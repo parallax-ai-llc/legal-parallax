@@ -4,7 +4,8 @@ name: "위조: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "금융범죄", "통화법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg/1280px-Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg"
+imageCredit: "DXR, <a href=\"https://commons.wikimedia.org/wiki/File:Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Counterfeit"
 lastUpdated: "2026-03-11"
@@ -98,6 +99,11 @@ section 471에 따른 유죄 판결을 확보하기 위해 검찰은 합리적 �
 
 **Fox v. State of Ohio, 46 U.S. 410 (1847):** 위조를 다룬 최초의 대법원 판례 중 하나로, Fox 사건은 동일한 행위에서 발생한 위조 범죄에 대해 연방 정부와 주 정부가 이중처벌조항을 위반하지 않고 모두 기소할 수 있음을 확립했다. 피고인은 위조 은화 달러를 행사한 혐의로 오하이오 법원에서 유죄 판결을 받았다. 대법원은 개별 피해자에 대한 사기에 대한 주 기소가 국가 통화 체계에 대한 연방 범죄와 구별된다고 판시하며, 위조 맥락에서 이중 주권 원칙을 확립했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>미국 연방대법원은 Fox v. State of Ohio(1847) 판결에서 연방정부와 주정부 모두 통화위조 관련 행위를 처벌할 수 있다고 판시했다.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **스모킹 드래곤 작전과 로얄 참 작전 (2002-2005):** 뉴저지와 캘리포니아에서 연방 요원이 수행한 이 두 가지 병행 비밀 작전은 북한에서 유래한 것으로 추정되는 탁월한 품질의 위조 100달러 지폐인 슈퍼달러를 밀매하는 중국 삼합회 범죄 조직원을 대상으로 했다. 작전 결과 최소 87명이 체포되고 약 450만 달러의 위조 통화가 압수되었다. 이 사건들은 위조와 조직범죄 및 국가 안보 우려의 교차점을 보여주었다.
 
 **아나타시오스 아르나우티 (2005):** 영국 맨체스터에서 기소되었지만, 이 사건은 미국 비밀경호국의 중요한 협력을 포함했다. 아르나우티는 18개월간 약 3,500만 달러의 위조 미국 100달러 지폐와 250만 파운드의 위조 10파운드 지폐를 생산한 위조 조직을 이끌었다. 그는 8년 징역을 선고받았다. 이 사건은 국제 협력 협정을 통한 미국 위조 집행의 역외 적용을 보여주었다.
@@ -142,6 +148,11 @@ section 471에 따른 유죄 판결을 확보하기 위해 검찰은 합리적 �
 
 연방범죄수사청(BKA -- 연방형사경찰청)은 독일의 위조 수사 중앙 기관으로 유로폴의 유럽위조통화센터와 협력한다. 독일연방은행은 EU 규정 1338/2001에 따라 위조 유로 지폐의 검사 및 분류를 위한 국가분석센터를 운영한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Bka-wiesbaden-w1.jpg/1280px-Bka-wiesbaden-w1.jpg" alt="비스바덴 연방범죄수사청(Bundeskriminalamt) 항공사진" loading="lazy" />
+<figcaption>비스바덴의 연방범죄수사청(BKA)은 독일의 통화위조 수사 중앙기관으로 유로폴 유럽위조통화센터와 협력한다.<span class="credit">Wo st 01 (There are 682 Pictures in my Category ) See also Toolserver, <a href="https://commons.wikimedia.org/wiki/File:Bka-wiesbaden-w1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 2024년 상반기에 독일에서 약 38,600장의 위조 유로 지폐가 적발되었으며, 액면가는 약 240만 유로로 -- 2023년 하반기 대비 29% 증가했으나, 유통 중인 진정 통화량 대비 역사적으로 낮은 수준이다.
 
 ### 주요 판례
@@ -184,6 +195,11 @@ ECHR는 위조를 구체적으로 다루는 규정을 포함하지 않지만, �
 ### 유로폴과 제도적 집행
 
 유로폴은 유로 위조에 대한 전략적 및 운영적 분석을 위한 EU 중앙 허브 역할을 하는 유럽위조통화센터를 운영한다. 2024년에 유럽중앙은행은 위조 유로 지폐 수가 역사적으로 낮은 수준을 유지했으며, EU 전역에서 약 467,000장의 위조 지폐가 유통에서 회수되었다고 보고했다 -- 이는 유통 중인 약 300억 장의 진정 지폐의 무시할 수 있는 비율이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/38/Europol_Headquarters%2C_The_Hague%2C_Netherlands_-_20100609.jpg" alt="헤이그의 유로폴 본부" loading="lazy" />
+<figcaption>헤이그에 있는 유로폴 유럽위조통화센터는 유로화 위조 분석의 EU 중심 기관이며, 2024년에는 약 46만 7천 장의 위조 유로 지폐가 회수되었다.<span class="credit">Pikachu., <a href="https://commons.wikimedia.org/wiki/File:Europol_Headquarters,_The_Hague,_Netherlands_-_20100609.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 주요 판례 및 발전
 

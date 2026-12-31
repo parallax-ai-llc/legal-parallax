@@ -4,7 +4,8 @@ name: "Regulamentacao da Publicidade: Uma Analise Juridica Comparada entre Juris
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Direito de Midia", "Protecao do Consumidor", "Direito Comercial"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Litfa%C3%9Fs%C3%A4ule_Oberfeldstra%C3%9Fe_Berlin-Biesdorf_01.jpg"
+imageCredit: "Singlespeedfahrer, <a href=\"https://commons.wikimedia.org/wiki/File:Litfa%C3%9Fs%C3%A4ule_Oberfeldstra%C3%9Fe_Berlin-Biesdorf_01.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Advertising_regulation"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ A regulamentacao da publicidade -- os marcos juridicos que governam o conteudo, 
 ### Marco Juridico
 
 **Act on Fair Labeling and Advertising (표시·광고의 공정화에 관한 법률):** O principal estatuto de protecao ao consumidor governando publicidade, aplicado pela KFTC. A Lei proibe publicidade falsa ou exagerada, publicidade enganosa, publicidade comparativa desleal e publicidade que difama concorrentes. A KFTC pode emitir ordens corretivas, impor sobretaxas (ate 2% da receita relacionada) e encaminhar casos para processo criminal.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="A Comissão de Comércio Justo da Coreia no Complexo Governamental de Sejong." loading="lazy" />
+<figcaption>A Comissão de Comércio Justo da Coreia no Complexo Governamental de Sejong.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Diretrizes da Korea Fair Trade Commission:**
 
@@ -68,6 +74,11 @@ A KCSC exerce autoridade sobre conteudo publicitario online. O E-Commerce Consum
 ### Marco Juridico
 
 **FTC Act (15 U.S.C. Section 45):** A Section 5 proibe "atos ou praticas desleais ou enganosas no comercio ou que afetem o comercio." A FTC interpreta publicidade como enganosa se contiver uma representacao ou omissao material que provavelmente engane um consumidor razoavel.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="A sede da Comissão Federal de Comércio (Apex Building) em Washington, D.C." loading="lazy" />
+<figcaption>A sede da Comissão Federal de Comércio (Apex Building) em Washington, D.C.<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Doutrina de Expressao Comercial:**
 
@@ -173,6 +184,11 @@ O Regulation (EU) 2022/2065 (DSA) introduz novos requisitos significativos para 
 ### Expressao Comercial no TEDH
 
 **Markt Intern Verlag v. Germany (Pedido No. 10572/83, Julgamento de 20 de novembro de 1989):** O Tribunal sustentou que a expressao comercial esta dentro da protecao do Artigo 10, mas que os estados gozam de margem de apreciacao mais ampla na regulamentacao em comparacao com expressao politica ou artistica.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="O edifício Berlaymont em Bruxelas, sede da Comissão Europeia." loading="lazy" />
+<figcaption>O edifício Berlaymont em Bruxelas, sede da Comissão Europeia.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Mouvement Raëlien Suisse v. Switzerland (Pedido No. 16354/06, Julgamento da Grande Camara de 13 de julho de 2012):** A Grande Camara confirmou a recusa da Suica em permitir publicidade em cartazes por um movimento religioso, afirmando a ampla margem de apreciacao para restricoes de publicidade comercial.
 

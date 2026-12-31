@@ -4,7 +4,8 @@ name: "児童監護権法：グローバルサウスの法的比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "家族法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supreme_People%27s_Court_in_Beijing.jpg/1280px-Supreme_People%27s_Court_in_Beijing.jpg"
+imageCredit: "Pauloleong2002, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_People's_Court_in_Beijing.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_custody"
 lastUpdated: "2026-03-17"
@@ -94,6 +95,11 @@ GWAは全宗教に適用される世俗的法律であり、裁判所による�
 
 最高裁判所は**Vasudha Sethi v. Kiran V. Bhaskar (2021)**において、監護命令は両方の親との有意義な接触を促進すべきであると強調し、明示的な法律がなくても事実上の共同養育モデルに向かっている。裁判所は**Yashita Sahu v. State of Rajasthan (2020) 3 SCC 67**において、既存の属人法の限界を超えた監護取決めを策定するため、第142条に基づく権限を行使した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="ニューデリーのインド最高裁判所中央棟" loading="lazy" />
+<figcaption>インド最高裁判所は Vasudha Sethi v. Kiran V. Bhaskar（2021年）で、監護命令は父母双方との実質的な交流を確保すべきだと強調した。<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 統一民事法典に関する議論は監護権法に直接的な影響を及ぼしている。ウッタラカンド州UCC（2024年）は、宗教に関係なく統一的な監護規定を確立し、子の最善の利益を優先し、属人法に基づく推定を排除した。
 
 ## アフリカ
@@ -115,6 +121,11 @@ GWAは全宗教に適用される世俗的法律であり、裁判所による�
 ### 南アフリカ：児童法（Children's Act 38 of 2005）
 
 南アフリカの児童法は、監護権法を根本的に改革し、「監護権」と「面会権」の概念を「親の責任と権利」の構成要素としての「養育」と「接触」に置き換えた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="ヨハネスブルグのコンスティテューション・ヒルにある南アフリカ憲法裁判所" loading="lazy" />
+<figcaption>南アフリカの児童法は、子どもの最善の利益を最優先とする憲法第28条2項を具体化しており、憲法裁判所がその実現を支えてきた。<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **第18条（親の責任と権利）：** 以下の責任と権利を含む：子の養育、接触の維持、後見人としての行動、子の扶養への貢献。
 
@@ -140,6 +151,11 @@ GWAは全宗教に適用される世俗的法律であり、裁判所による�
 
 ブラジルの監護権法は急速な変革を遂げてきた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Supremo_Tribunal_Federal_%281%29.jpg/1280px-Supremo_Tribunal_Federal_%281%29.jpg" alt="ブラジリア三権広場の連邦最高裁判所庁舎" loading="lazy" />
+<figcaption>ブラジルの裁判所は2014年の民法改正以降、共同監護（guarda compartilhada）を原則として適用している。<span class="credit">Jorge Luiz Castro, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_(1).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **共同監護（Guarda Compartilhada）：** 法律第11.698/2008号が共同監護を選択肢として導入したが、Lei No. 13.058/2014がそれを両親間で合意がない場合でも**デフォルトルール**とした。民法典第1584条第2項（改正後）は以下のように規定する：「子の監護について母と父の間に合意がなく、両親がともに家族の権限を行使できる場合、共同監護が適用される。」裁判所は子の居住のための「基盤都市」（cidade-base）を指定し、均衡のとれた時間配分を確立できる。
 
 この法律は大きな論争を引き起こした：
@@ -163,6 +179,11 @@ GWAは全宗教に適用される世俗的法律であり、裁判所による�
 ### インドネシア：宗教裁判所におけるハダーナ
 
 イスラム教徒のインドネシア人については、児童監護権（ハダーナ）はイスラム法集成（KHI）によって規律される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg/1280px-Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg" alt="インドネシア・ボゴールの宗教裁判所（Pengadilan Agama）庁舎" loading="lazy" />
+<figcaption>インドネシアのムスリムの父母間の監護（hadhanah）紛争は、ボゴールのこの裁判所のような宗教裁判所がイスラーム法集成（KHI）に基づき判断する。<span class="credit">Nur Cholis, <a href="https://commons.wikimedia.org/wiki/File:Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **第105条：** 離婚の場合：
 - まだムマイイズ（12歳）に達していない子は母のハダーナの下に置かれる

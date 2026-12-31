@@ -4,7 +4,8 @@ name: "价格欺诈：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["消费者保护", "竞争法", "紧急状态法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Mua_h%C3%A0ng_d%E1%BB%B1_tr%E1%BB%AF_d%E1%BB%8Bch_COVID-19_%28cropped%29.png"
+imageCredit: "Mongrangvebet, <a href=\"https://commons.wikimedia.org/wiki/File:Mua_h%C3%A0ng_d%E1%BB%B1_tr%E1%BB%AF_d%E1%BB%8Bch_COVID-19_(cropped).png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Price_gouging"
 lastUpdated: "2026-03-11"
@@ -104,6 +105,11 @@ lastUpdated: "2026-03-11"
 
 在新冠疫情期间，各州总检察长积极执行价格欺诈法规。全国总检察长协会报告，2020年3月至2021年12月期间，各成员办公室收到了超过130,000件价格欺诈投诉。著名执法行动包括对在线转售洗手液、口罩和消毒剂的卖家进行的数百万美元和解。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/Instant_Hand_Sanitizer.png" alt="新冠疫情期间常被哄抬价格的商品之一——免洗洗手液。" loading="lazy" />
+<figcaption>新冠疫情期间常被哄抬价格的商品之一——免洗洗手液。<span class="credit">NeoBatfreak, <a href="https://commons.wikimedia.org/wiki/File:Instant_Hand_Sanitizer.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 经济学争论
 
 价格欺诈法是激烈经济辩论的主题。支持者认为这些法律可以防止危机期间对脆弱消费者的剥削、维护社会团结并防止分配不公。反对者援引自由市场经济学观点认为，价格管控通过抑制供应增加而造成短缺，高价格发出需求信号并激励生产，管控导致消费者囤积行为。这一辩论在学术界和政策制定中均未得到解决。
@@ -141,6 +147,11 @@ lastUpdated: "2026-03-11"
 
 欧盟没有统一的价格欺诈框架，因为定价监管主要属于成员国权限。但若干欧盟层面的法律工具和行动具有相关性：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg" alt="欧盟委员会总部——布鲁塞尔贝尔莱蒙大楼。" loading="lazy" />
+<figcaption>欧盟委员会总部——布鲁塞尔贝尔莱蒙大楼。<span class="credit">EmDee, <a href="https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **《欧盟运行条约》第102条（滥用市场支配地位）：** 类似于GWB第19条，第102条禁止支配性企业"直接或间接强加不公平的购买或销售价格或其他不公平的交易条件"。欧盟委员会和各国竞争当局可对支配性企业的剥削性定价采取行动，但受支配地位要求的限制，对一般消费者价格欺诈的适用有限。
 
 **新冠疫情紧急措施：**
@@ -156,6 +167,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院——《第一议定书》第1条（财产权）
 
 欧洲人权法院承认价格管控构成对财产权的干涉，但可以公共利益为由予以正当化：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Stec and Others v. United Kingdom（大审判庭，2006年）：** 虽非直接关于价格欺诈，但法院确立了国家在制定经济和社会立法方面享有广泛的裁量余地，包括影响价格和市场条件的措施。
 

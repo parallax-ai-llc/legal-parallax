@@ -4,7 +4,8 @@ name: "動物虐待：各法域間の法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["刑法", "動物福祉", "環境法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Dog_in_animal_shelter_in_Washington%2C_Iowa.jpg/1280px-Dog_in_animal_shelter_in_Washington%2C_Iowa.jpg"
+imageCredit: "Nhandler, <a href=\"https://commons.wikimedia.org/wiki/File:Dog_in_animal_shelter_in_Washington%2C_Iowa.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.5\">CC BY 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cruelty_to_animals"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 
 韓国の動物虐待法は1991年に初めて制定され複数回大幅に改正された**動物保護法**（동물보호법、法律第14651号）を柱としている。同法は動物を虐待、放置、不必要な苦痛から保護すべきであるとの原則を確立し、動物の飼い主・管理者に積極的な注意義務を課している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="ソウル汝矣島の韓国国会議事堂。" loading="lazy" />
+<figcaption>ソウル汝矣島の韓国国会議事堂。<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **犬肉禁止特別法（2024年）：** 2024年1月9日に国会が全会一致で可決し、犬肉取引を禁止した。3年間の移行期間を設け2027年2月までに約1,100の残存する犬農場を閉鎖する。2025年初頭までに報告された1,537の犬農場の40%が自主的に閉鎖された。
 
 **民法改正（2021年）：** 動物は物ではないと宣言するよう改正され、単なる財産とは異なる独自の法的地位を付与した。
@@ -58,6 +64,11 @@ lastUpdated: "2026-03-11"
 
 州レベルでは全50州が反虐待法を有し、2025年時点で46州が意図的な拷問、切断、殺害を含む加重虐待に重罪規定を設けている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="連邦議会が置かれるワシントンD.C.の合衆国議会議事堂。" loading="lazy" />
+<figcaption>連邦議会が置かれるワシントンD.C.の合衆国議会議事堂。<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 画期的判例
 
 **United States v. Stevens, 559 U.S. 460 (2010)：** 最高裁は動物虐待描写を犯罪化する元の法律を第一修正の下で違憲な内容に基づく表現制限として8対1で無効とした。議会はこれに対応してより狭く限定された2010年の動物圧殺映像禁止法を制定し、2019年にPACT Actに拡大した。
@@ -67,6 +78,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツは世界で最も強力な動物に対する法的保護を提供しており、憲法上の委任、包括的な制定法規制、および刑事罰を組み合わせている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="国会議事堂（ライヒスターク）内のドイツ連邦議会本会議場。" loading="lazy" />
+<figcaption>国会議事堂（ライヒスターク）内のドイツ連邦議会本会議場。<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 - **基本法第20a条：** 2002年に「及び動物」（und die Tiere）を含めるよう改正。「国家は将来の世代に対する責任にも留意し、立法により、また法律及び正義に従い執行及び司法の措置により、生命の自然的基盤及び動物を保護する。」
 - **BGB第90a条：** 「動物は物ではない」（Tiere sind keine Sachen）と宣言。
@@ -79,6 +95,11 @@ lastUpdated: "2026-03-11"
 ### EU法的枠組み
 
 EUは1970年代以降、動物が感覚を持つ存在であるとの認識を基盤として包括的な動物福祉法制を発展させてきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="ストラスブールの欧州議会本会議場。" loading="lazy" />
+<figcaption>ストラスブールの欧州議会本会議場。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **TFEU第13条：** 「連合及び加盟国は、動物は感覚を持つ存在であるため、連合の農業、漁業、運輸、域内市場、研究・技術開発及び宇宙政策の策定及び実施において、動物の福祉要件に十分配慮するものとする。」
 

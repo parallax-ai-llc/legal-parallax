@@ -4,7 +4,8 @@ name: "Extortion & Blackmail: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Property Crime", "Coercion"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1280px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg"
+imageCredit: "ajay_suresh, <a href=\"https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Extortion"
 lastUpdated: "2026-03-11"
@@ -101,6 +102,11 @@ State extortion and blackmail statutes vary considerably:
 
 **Evans v. United States, 504 U.S. 255 (1992):** The Supreme Court held that an affirmative act of inducement by a public official is not a required element of extortion "under color of official right" under the Hobbs Act. A public official who passively accepts a bribe can be convicted of extortion. This decision significantly expanded the reach of the Hobbs Act as a public corruption tool.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="The Supreme Court of the United States in Washington, D.C." loading="lazy" />
+<figcaption>The Supreme Court of the United States in Washington, D.C.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Sekhar v. United States, 570 U.S. 729 (2013):** The Court unanimously held that attempting to compel a person to recommend an investment did not constitute extortion under the Hobbs Act because the recommendation of the General Counsel was not "obtainable property" that could be transferred from one person to another. Justice Scalia, writing for the majority, drew on the common-law tradition to constrain the meaning of "obtaining property."
 
 **Scheidler v. National Organization for Women, Inc., 537 U.S. 393 (2003):** The Court held that the Hobbs Act requires that the defendant actually obtain or attempt to obtain property, and that merely interfering with or depriving another of property rights does not suffice. This narrowed the application of the Hobbs Act in protest-related cases.
@@ -141,6 +147,11 @@ Whoever commits extortion by force against a person or by threatening present da
 
 The BGH has addressed the boundary between legitimate pressure in commercial disputes and criminal extortion. In cases where creditors threaten to expose debtors' conduct unless payment is made, the court applies the Verwerflichkeit test: if the exposure of the conduct bears a reasonable relationship to the claimed debt, the threat may be lawful. However, if the threat is disproportionate to the demand or unrelated to the underlying dispute, it constitutes criminal extortion.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="The Erbgroßherzogliches Palais in Karlsruhe, seat of the Federal Court of Justice (BGH)." loading="lazy" />
+<figcaption>The Erbgroßherzogliches Palais in Karlsruhe, seat of the Federal Court of Justice (BGH).<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 German courts have also addressed digital extortion extensively, applying Section 253 to ransomware attacks and online sextortion schemes. The Bundesamt fuer Sicherheit in der Informationstechnik (BSI) has reported significant increases in cyber-extortion cases, leading to enhanced investigative cooperation under Europol's European Cybercrime Centre (EC3).
 
 ## ECHR & EU
@@ -148,6 +159,11 @@ German courts have also addressed digital extortion extensively, applying Sectio
 ### ECHR Framework
 
 The European Convention on Human Rights does not directly criminalize extortion or blackmail but establishes a rights framework that imposes obligations on member states in both protecting victims and ensuring fair treatment of the accused:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 3 — Prohibition of Torture and Inhuman Treatment:**
 States bear positive obligations to protect individuals from coercive criminal conduct that reaches the threshold of inhuman or degrading treatment. Where extortion involves sustained psychological pressure, threats of violence, or exploitation of vulnerability, the state's failure to prevent or investigate such conduct may engage Article 3 liability.

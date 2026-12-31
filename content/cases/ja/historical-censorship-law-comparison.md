@@ -4,7 +4,8 @@ name: "検閲と表現統制：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史"
 occupation: ["法制史", "比較法", "メディア法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Index_Librorum_Prohibitorum_1.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Index_Librorum_Prohibitorum_1.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Censorship"
 lastUpdated: "2026-03-16"
@@ -41,6 +42,11 @@ lastUpdated: "2026-03-16"
 
 エジプトにおけるdamnatio memoriaeの神学的意義は深遠であった。エジプト人は名前の存続が来世における存在の継続に不可欠であると信じていたため、すべての記念碑からの人名の消去は永遠の存在の破壊に等しかった――想像しうる最も厳しい処罰。ホルエムヘブの勅令（紀元前1300年頃）は主として官吏の汚職を対象としたものであったが、記念碑から名前が消去されるべき官吏の処罰にも言及しており、この慣行の法的定式化を示している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Kairo_Museum_Statue_Echnaton_01.jpg/1280px-Kairo_Museum_Statue_Echnaton_01.jpg" alt="カイロのエジプト考古学博物館にあるアクエンアテン像。後継者たちはその名を記録から消そうとした。" loading="lazy" />
+<figcaption>カイロのエジプト考古学博物館にあるアクエンアテン像。後継者たちはその名を記録から消そうとした。<span class="credit">Olaf Tausch, <a href="https://commons.wikimedia.org/wiki/File:Kairo_Museum_Statue_Echnaton_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## ローマ法
 
 ### ケンソルと風紀監督
@@ -65,6 +71,11 @@ lastUpdated: "2026-03-16"
 
 この記述の歴史的正確性は学者間で議論されてきた（破壊の規模は秦に敵対的な漢代の歴史家によって誇張された可能性がある）が、このエピソードは中国の法的・政治的思想における政治的検閲の典型的な事例となった。儒教の学者はその後、「秦の焚書」を暴政に対する究極の訓戒として引用し、支配者の表現統制の欲望と学者の諫言（諫、jian）の義務の間の緊張は、中国の政治法思想の中心的テーマとなった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Qin_Shi_Huang.jpg" alt="前213年に焚書を命じた始皇帝（後世の肖像）。" loading="lazy" />
+<figcaption>前213年に焚書を命じた始皇帝（後世の肖像）。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Qin_Shi_Huang.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 文字獄
 
 文字獄（文字の牢獄）は、扇動的、反王朝的、または統治者の感情を害すると見なされたテキスト内容のゆえに著者、出版者、読者を組織的に迫害することを指す。文芸訴追はすべての王朝で行われたが、この慣行は清朝（1644年～1912年）、とりわけ康熙（1661年～1722年）、雍正（1722年～1735年）、乾隆（1735年～1796年）の治世の下で頂点に達した。
@@ -74,6 +85,11 @@ lastUpdated: "2026-03-16"
 乾隆帝の文字獄（1772年～1788年）は、四庫全書（すべての重要な著作を収集・分類する壮大な書目学的事業）の編纂と併せて行われ、前近代史上最も体系的なテキスト検閲運動であった。すべての重要な著作を収集・分類するという壮大な書目学的事業の名の下に、勅命委員会は反満州、反清、その他好ましくない内容を含むテキストを体系的に特定した。2,600以上の書目が破壊を命じられ、さらなる書目はテキストの修正（不快な箇所の削除または改変）を受けた。禁止されたテキストを所持した学者は訴追され、刑罰は投獄から死刑に及んだ。
 
 文字獄の法的根拠は、扇動と反逆に関する清律の規定に見出された。大清律例は「大逆不道の言」に対して、族誅（犯罪者の族の様々な程度における処刑）を含む厳罰を規定した。これらの規定の広範かつ曖昧な文言は、何が禁止された表現を構成するかの判断において当局に広い裁量を与えた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/59/Portrait_of_the_Qianlong_Emperor_in_Court_Dress.jpg" alt="朝服姿の乾隆帝。その治世に文字の獄は最も苛烈となった。" loading="lazy" />
+<figcaption>朝服姿の乾隆帝。その治世に文字の獄は最も苛烈となった。<span class="credit">Unidentified painter, <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_the_Qianlong_Emperor_in_Court_Dress.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## イスラーム法
 
@@ -112,6 +128,11 @@ lastUpdated: "2026-03-16"
 イングランドの検閲法は、すべての出版物が印刷前に公的承認を受けることを要求する出版許可制度を通じて発展した。最も初期の体系的な許可制度は1586年の星室庁法令により確立され、すべての書物がカンタベリー大主教またはロンドン主教の承認を印刷前に得ることを要求した。1662年の出版許可法（14 Car. II c. 33）はこの制度を定式化し、すべての書物が書籍商組合に登録され、指定された官吏の許可を得ることを要求した。
 
 出版許可制度はジョン・ミルトンによって『アレオパジティカ』（1644年）で攻撃された。英語における出版の自由の最も雄弁な擁護の一つである：「知り、語り、良心に従って自由に議論する自由を私に与えよ、すべての自由の中で至上のものを。」ミルトンは、事前抑制は非効果的であり真実の探求に反すると論じた：「人を殺す者は理性的被造物、神の像を殺す。しかし良き書物を破壊する者は理性そのものを殺す。」ミルトンの雄弁にもかかわらず、出版許可制度は1695年に出版許可法が更新されずに失効するまで存続した――議会が出版の自由の原則を受け入れたからではなく、同法の実際の運用が煩雑で非効果的と見なされたためであった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Title_page_of_Areopagitica.png/1280px-Title_page_of_Areopagitica.png" alt="出版の事前許可制に反対したジョン・ミルトン『アレオパジティカ』（1644年）の扉。" loading="lazy" />
+<figcaption>出版の事前許可制に反対したジョン・ミルトン『アレオパジティカ』（1644年）の扉。<span class="credit">John Milton, <a href="https://commons.wikimedia.org/wiki/File:Title_page_of_Areopagitica.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 煽動的文書と出版の自由
 

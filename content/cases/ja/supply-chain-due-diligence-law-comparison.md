@@ -4,7 +4,8 @@ name: "サプライチェーン・デューディリジェンス：法域横断�
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "企業の説明責任"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Steam_shovel_loading_copper_and_cobalt_ore_to_be_processed_at_Musonoi_Mine.jpg/1280px-Steam_shovel_loading_copper_and_cobalt_ore_to_be_processed_at_Musonoi_Mine.jpg"
+imageCredit: "Gécamines (Zairian company), <a href=\"https://commons.wikimedia.org/wiki/File:Steam_shovel_loading_copper_and_cobalt_ore_to_be_processed_at_Musonoi_Mine.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Supply_chain_due_diligence"
 lastUpdated: "2026-03-16"
@@ -75,6 +76,11 @@ SAPAの下請業者およびサプライチェーン労働者への適用は、�
 
 米国は包括的枠組みではなく、標的を絞った問題特定的なアプローチをサプライチェーン・デューディリジェンスに採用している。最も重要な法律はサプライチェーンにおける強制労働に対処するものであり、一般的な人権または環境デューディリジェンスを要求する連邦法は存在しない。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/President_Joe_Biden_signs_HR_6256.jpg/1280px-President_Joe_Biden_signs_HR_6256.jpg" alt="2021年12月、ウイグル強制労働防止法(H.R. 6256)に署名するバイデン大統領。" loading="lazy" />
+<figcaption>2021年12月、ウイグル強制労働防止法(H.R. 6256)に署名するバイデン大統領。<span class="credit">The White House, <a href="https://commons.wikimedia.org/wiki/File:President_Joe_Biden_signs_HR_6256.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### ウイグル強制労働防止法（UFLPA）
 
 UFLPAは2021年12月23日に署名され2022年6月21日に施行された。同法は、中国の新疆ウイグル自治区（XUAR）において全部または一部が採掘、生産または製造された商品が強制労働により生産されたという反証可能な推定を確立し、したがって関税法第307条に基づき米国への輸入が禁止されるとしている：
@@ -114,6 +120,11 @@ UFLPAは2021年12月23日に署名され2022年6月21日に施行された。同
 ### 法的枠組み
 
 ドイツはサプライチェーン・デューディリジェンス法（Lieferkettensorgfaltspflichtengesetz、LkSG）を2021年7月16日に制定し、包括的なサプライチェーン・デューディリジェンス法を採択した初めての主要EU加盟国となった。LkSGは国連ビジネスと人権に関する指導原則およびOECD多国籍企業ガイドラインのドイツにおける実施を反映している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="連邦議会が置かれるベルリンの帝国議会議事堂。2021年にサプライチェーン・デューディリジェンス法(Lieferkettengesetz)を可決し、2023年から施行された。" loading="lazy" />
+<figcaption>連邦議会が置かれるベルリンの帝国議会議事堂。2021年にサプライチェーン・デューディリジェンス法(Lieferkettengesetz)を可決し、2023年から施行された。<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 適用範囲
 
@@ -178,6 +189,11 @@ LkSG第3条第3項は、同法に基づくデューディリジェンス義務�
 ### 企業サステナビリティ・デューディリジェンス指令（CSDDD）
 
 CSDDD（Directive 2024/1760）は2024年7月5日に採択された。2024年2月にドイツを含むいくつかの加盟国（ドイツは棄権）が提案を阻止する恐れがある中でほぼ頓挫した激しい交渉の末、EU全域で強制的な人権・環境デューディリジェンスを確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="2024年に企業持続可能性デューディリジェンス指令(CSDDD)を採択した欧州議会本会議場。" loading="lazy" />
+<figcaption>2024年に企業持続可能性デューディリジェンス指令(CSDDD)を採択した欧州議会本会議場。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 適用範囲
 

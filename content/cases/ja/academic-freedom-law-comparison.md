@@ -4,7 +4,8 @@ name: "学問の自由：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["教育法", "憲法", "労働法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Frontansicht_des_Hauptgeb%C3%A4udes_der_Humboldt-Universit%C3%A4t_in_Berlin.jpg/1280px-Frontansicht_des_Hauptgeb%C3%A4udes_der_Humboldt-Universit%C3%A4t_in_Berlin.jpg"
+imageCredit: "Christian Wolf ( www.c-w-design.de ), <a href=\"https://commons.wikimedia.org/wiki/File:Frontansicht_des_Hauptgeb%C3%A4udes_der_Humboldt-Universit%C3%A4t_in_Berlin.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Academic_freedom"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 韓国における学問の自由は複数の憲法条項により保護されている：
 
 **憲法第22条第1項：**「すべての国民は学問と芸術の自由を有する（모든 국민은 학문과 예술의 자유를 가진다）。」大韓民国憲法裁判所はこの条項を研究の自由、教授の自由、および研究成果の発表の自由を包含するものと解釈している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Seoul_National_University_Main_Gate_at_Night.jpg" alt="ソウル大学校の正門。" loading="lazy" />
+<figcaption>ソウル大学校の正門。<span class="credit">Lawlite, <a href="https://commons.wikimedia.org/wiki/File:Seoul_National_University_Main_Gate_at_Night.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **憲法第31条第4項：**「大学の自治は法律の定めるところにより保障される（대학의 자율성은 법률이 정하는 바에 의하여 보장된다）。」この条項は大学の自治の憲法上の根拠を確立している。
 
@@ -61,6 +67,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 米国における学問の自由は憲法に明示的に言及されていないが、最高裁判所により合衆国憲法修正第1条から司法的に導出されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Harvard_Yard_im_Sommer.jpg/1280px-Harvard_Yard_im_Sommer.jpg" alt="マサチューセッツ州ケンブリッジのハーバード大学ハーバード・ヤード。" loading="lazy" />
+<figcaption>マサチューセッツ州ケンブリッジのハーバード大学ハーバード・ヤード。<span class="credit">Marco Almbauer, <a href="https://commons.wikimedia.org/wiki/File:Harvard_Yard_im_Sommer.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 主要な最高裁判所判決
 
@@ -95,6 +106,11 @@ lastUpdated: "2026-03-11"
 
 **基本法第5条第3項：**「芸術と学問、研究と教育は自由である」（Kunst und Wissenschaft, Forschung und Lehre sind frei）。第5条第1項（表現）および第5条第2項（出版）と異なり、第5条第3項は明示的制限条項（Gesetzesvorbehalt）を含まない。連邦憲法裁判所は、これは学問の自由が通常の法律ではなく、同等またはそれ以上の階位の他の憲法的価値によってのみ制限され得ることを意味すると判示している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="カールスルーエのドイツ連邦憲法裁判所の図書館と法廷。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所の図書館と法廷。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 連邦憲法裁判所の判例
 
 **大学判決（BVerfGE 35, 79, 1973）：** この基本的大学判決は、基本法第5条第3項が個人的学問の自由（教授の研究および教育の権利）と大学の自治の制度的保障の双方を保護すると判示した。裁判所は、大学改革が学問の自由の「構造的核心」を保存しなければならず、研究と教育に不可欠な事項が学術コミュニティの影響下にとどまることを要求した。
@@ -125,6 +141,11 @@ lastUpdated: "2026-03-11"
 ### EU基本権憲章
 
 **第13条：**「芸術および科学的研究は制約なく自由でなければならない。学問の自由は尊重されなければならない。」これは、4つの法域の中で憲法または準憲法文書に「学問の自由」（akademische Freiheit）を明示的に指定する唯一の条項である（ドイツのWissenschaftsfreiheitを通じた暗黙的保護と並んで）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/N%C3%A1dor_Street_9%2C_Central_European_University_Front.jpg" alt="ブダペスト・ナードル通りの中央ヨーロッパ大学（CEU）。ハンガリーの2017年高等教育法により、CEUは米国認定課程をウィーンへ移した。" loading="lazy" />
+<figcaption>ブダペスト・ナードル通りの中央ヨーロッパ大学（CEU）。ハンガリーの2017年高等教育法により、CEUは米国認定課程をウィーンへ移した。<span class="credit">Ok2play, <a href="https://commons.wikimedia.org/wiki/File:N%C3%A1dor_Street_9%2C_Central_European_University_Front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### ECHR――第10条（表現の自由）
 

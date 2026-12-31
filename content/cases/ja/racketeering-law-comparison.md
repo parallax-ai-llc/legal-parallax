@@ -4,7 +4,8 @@ name: "ラケッティア（組織犯罪）：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "RICO", "組織犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg"
+imageCredit: "OSeveno, <a href=\"https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_931.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Racket_(crime)"
 lastUpdated: "2026-03-11"
@@ -97,6 +98,11 @@ Racketeer Influenced and Corrupt Organizations Act（18 U.S.C. SS 1961-1968）�
 
 **United States v. Turkette, 452 U.S. 576 (1981)：** 最高裁判所は、RICOの「企業体」の定義が合法的組織と非合法的組織の双方を包含すると判示した。検察は企業体がいかなる合法的目的を有していたことを証明する必要はなく、純粋に犯罪的な結合も該当する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="民事・刑事事件でRICOの適用範囲を形作ってきた米国連邦最高裁判所。" loading="lazy" />
+<figcaption>民事・刑事事件でRICOの適用範囲を形作ってきた米国連邦最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **H.J. Inc. v. Northwestern Bell Telephone Co., 492 U.S. 229 (1989)：** 裁判所は「パターン」要件を明確にし、検察官は前提行為が相互に関連しており、かつ継続的な犯罪活動に該当するか又はその脅威をもたらすことを証明しなければならないとした。この「関連性」と「継続性」の二重要件により、RICOが孤立した犯罪行為に及ぶことが防止されている。
 
 **Boyle v. United States, 556 U.S. 938 (2009)：** 裁判所は「事実上の結合による」企業体が正式な階層的構造を有する必要はないと判示した。共通の目的、構成員間の関係、およびその目的を追求するのに十分な存続期間を有する集団は、規約、定期的な会合、または定義された役割がなくともRICO企業体として該当する。
@@ -154,6 +160,11 @@ Racketeer Influenced and Corrupt Organizations Act（18 U.S.C. SS 1961-1968）�
 
 **BGH、2021年6月2日（3 StR 61/21および3 StR 21/21）：** 連邦通常裁判所（Bundesgerichtshof）は、ドイツからトルコに3億5600万ユーロ以上を送金した違法なハワラ・バンキング・ネットワークの文脈において犯罪組織の存在を確認した。裁判所は、匿名性を保証した無許可の金融送金システムの運営が、個々の取引が異なる参加者によって行われたとしても、第129条に基づく犯罪組織に該当すると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="カールスルーエのドイツ連邦通常裁判所（Bundesgerichtshof）。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所（Bundesgerichtshof）。<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **組織的薬物密売に関するBGH判決：** ドイツの裁判所は、第129条を麻薬法（BtMG）と組み合わせて適用し、組織的薬物密売ネットワークを訴追しており、BtMG第30a条に基づく組織的薬物犯罪（bandenmässiger Drogenhandel）が立証された場合、最大15年の罰則を課している。
 
 ### 資産没収
@@ -189,6 +200,11 @@ EUは枠組み決定、指令、および制度的協力メカニズムの組み
 - **Europol：** 国境を超える組織犯罪捜査に対する運用上および分析上の支援を提供。年次のSerious and Organised Crime Threat Assessment（SOCTA）により優先犯罪分野を特定している。
 - **Eurojust：** 国境を超える事件における司法協力を調整し、共同捜査チームおよび刑事共助を促進している。
 - **欧州検察庁（EPPO）：** 2021年6月以降、EPPOはEUの財政的利益に影響を与える犯罪（組織犯罪の側面を持つ詐欺および資金洗浄を含む）を捜査・訴追する権限を有している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Eurojust-building-2017.jpg" alt="国境を越えた訴追を調整するハーグのユーロジャスト本部。" loading="lazy" />
+<figcaption>国境を越えた訴追を調整するハーグのユーロジャスト本部。<span class="credit">Eurojust, <a href="https://commons.wikimedia.org/wiki/File:Eurojust-building-2017.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></span></figcaption>
+</figure>
 
 ### 組織犯罪訴追に対するECHRの制約
 

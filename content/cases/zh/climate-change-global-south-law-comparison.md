@@ -4,7 +4,8 @@ name: "气候变化立法：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "环境法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Ardeotis_nigriceps%2C_Desert_National_Park%2C_Rajasthan%2C_India_1.jpg"
+imageCredit: "Original: SVKMBFLY; this edit: MPF, <a href=\"https://commons.wikimedia.org/wiki/File:Ardeotis_nigriceps,_Desert_National_Park,_Rajasthan,_India_1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Climate_change_mitigation"
 lastUpdated: "2026-03-17"
@@ -77,6 +78,11 @@ lastUpdated: "2026-03-17"
 - **Council for Social Justice and Awareness Trust v. Union of India（NGT, 2023年）：** 国家绿色法庭指示中央政府制定应对印度恒河平原空气污染和气候变化的综合框架，将空气质量治理与气候义务联系起来。
 - **Indian Council for Enviro-Legal Action v. Union of India (1996) 3 SCC 212：** "比赫里案"确立了造成环境损害的危险产业无论过错均承担绝对责任，适用了M.C. Mehta v. Union of India案（奥莱姆毒气泄漏案，1987年）中确立的原则。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="新德里印度最高法院中央楼" loading="lazy" />
+<figcaption>印度最高法院在涉及印度大鸨保护的 M.K. Ranjitsinh v. Union of India（2024年）案中，依据宪法第14条和第21条承认了免受气候变化不利影响的权利。<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 非洲（尼日利亚和南非）
 
 ### 南非
@@ -113,6 +119,11 @@ lastUpdated: "2026-03-17"
 - **Jonah Gbemre v. SPDC（执行）：** 尽管有这一里程碑式裁决，执行仍然极为有限。天然气燃放在尼日尔三角洲持续进行，尼日利亚仍是全球前七大天然气燃放国之一（世界银行全球天然气燃放追踪器，2024年）。
 - **SERAP v. Federal Republic of Nigeria (ECOWAS Court, ECW/CCJ/JUD/18/12)：** 西非国家经济共同体共同体法院裁定尼日利亚未能防止尼日尔三角洲的环境退化，认定其违反了《非洲宪章》下的清洁环境权和健康权。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/da/Niger_Delta_Gas-Flares.jpg" alt="尼日尔三角洲的天然气燃除" loading="lazy" />
+<figcaption>在 Gbemre v. Shell Petroleum Development Company（2005年）案中，尼日尔三角洲的天然气燃除被认定侵犯生命权和尊严权，但这一做法至今仍在继续。<span class="credit">Chebyshev1983, <a href="https://commons.wikimedia.org/wiki/File:Niger_Delta_Gas-Flares.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 拉丁美洲（巴西、墨西哥和哥伦比亚）
 
 ### 法律框架
@@ -140,6 +151,11 @@ lastUpdated: "2026-03-17"
 - **Future Generations v. Ministry of Environment（哥伦比亚, STC 4360-2018）：** 25名青年原告成功论证了哥伦比亚亚马逊的毁林侵犯了他们的生命权、健康权、食物权和水权。法院命令到2020年在亚马逊实现零净毁林，尽管合规仅是部分性的。
 - **Lhaka Honhat v. Argentina（美洲人权法院, 2020年）：** 美洲人权法院承认健康环境权作为《美洲公约》第26条下的自主权利，影响了整个地区的气候诉讼。
 - **墨西哥——Greenpeace v. SEMARNAT（2020年）：** 环保组织质疑政府通过行政命令优先发展化石燃料的能源政策，该政策削弱了LGCC的可再生能源目标，从联邦法院获得了临时禁令。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg/1280px-Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg" alt="夜色中的巴西利亚联邦最高法院大楼" loading="lazy" />
+<figcaption>巴西联邦最高法院在 ADPF 708（2022年）案中宣布亚马逊基金陷入停摆违宪，并下令重新启动该基金。<span class="credit">Falcão Alado, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_por_Henrique_Goldenstein_(01).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 东南亚（印度尼西亚和菲律宾）
 

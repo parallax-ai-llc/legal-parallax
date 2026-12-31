@@ -4,7 +4,8 @@ name: "インサイダー取引：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "証券法", "金融犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/No_Known_Restrictions_Trading_Floor%2C_New_York_Stock_Exchange_%28Highsmith_LOC%29_%286718386525%29.jpg/1280px-No_Known_Restrictions_Trading_Floor%2C_New_York_Stock_Exchange_%28Highsmith_LOC%29_%286718386525%29.jpg"
+imageCredit: "Carol M. Highsmith, <a href=\"https://commons.wikimedia.org/wiki/File:No_Known_Restrictions_Trading_Floor,_New_York_Stock_Exchange_(Highsmith_LOC)_(6718386525).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Insider_trading"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国のインサイダー取引規制は、2009年に同国の証券規制を包括的に改編して制定された金融投資サービス及び資本市場法（FSCMA、資本市場法とも呼ばれる）に規律される。FSCMA第174条は、韓国取引所に上場されている会社の特定のインサイダー――役員、従業員、主要株主（10%以上保有）、規制権限を行使する者を含む――が、未公開の重要情報を保有している間に当該会社の有価証券を売買することを禁止する。この禁止はインサイダーから直接情報を受領した者（第一世代のティッピー）にも及ぶ。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="釜山の韓国取引所本社" loading="lazy" />
+<figcaption>釜山の韓国取引所本社。韓国取引所市場でのインサイダー取引は資本市場法第174条で禁止されている。<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 重要情報とは、発行者の事業又は経営に関する情報であって、公衆に開示されておらず、投資家の投資判断又は有価証券の価格に重大な影響を与える蓋然性がある情報と定義される。
 
@@ -71,6 +77,11 @@ FSCMA第443条に基づき、インサイダー取引およびその他の不公
 ### 法的枠組み
 
 米国はインサイダー取引を明示的に定義又は禁止する独立した連邦法を有していない。代わりに、インサイダー取引責任は1934年証券取引所法第10条(b)およびSEC規則10b-5の広範な詐欺禁止規定の司法的解釈を通じて発展してきた。同規定は、有価証券の売買に関連して「詐欺するための手段、計画又は策略」を用い又は「いかなる者に対しても詐欺又は欺罔として作用し又は作用し得る行為、実務又は業務過程」に従事することを禁止している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="ワシントンD.C.の米国証券取引委員会（SEC）本部" loading="lazy" />
+<figcaption>証券取引所法第10条(b)およびRule 10b-5に基づきインサイダー取引の民事訴追を行う米国証券取引委員会（SEC）本部。<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 追加的な法的根拠には以下が含まれる：
 
@@ -161,6 +172,11 @@ BaFinは過失又はより軽微な違反に対し行政罰金を科し得る：
 
 連邦金融監督庁（Bundesanstalt für Finanzdienstleistungsaufsicht, BaFin）が主たる執行当局である。BaFinは証券市場を監視し、疑わしいインサイダー取引を調査し、刑事訴追のために検察官に事件を送致し得る。ワイヤーカード・スキャンダルを受けて、2021年の金融市場健全性強化法（FISG）はBaFinの権限を拡大し、上場会社の財務諸表に対する法定監査を実施する権限を付与した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Bafin_Frankfurt.jpg/1280px-Bafin_Frankfurt.jpg" alt="フランクフルトの連邦金融監督庁（BaFin）" loading="lazy" />
+<figcaption>ドイツの主要なインサイダー取引執行機関である連邦金融監督庁（BaFin）のフランクフルト庁舎。<span class="credit">Asdrubal, <a href="https://commons.wikimedia.org/wiki/File:Bafin_Frankfurt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 画期的判例
 
 **ポルシェ・フォルクスワーゲン買収（2008年～2015年）：** ドイツで最も著名な市場操縦およびインサイダー取引捜査の一つにおいて、BaFinは元ポルシェCEOのヴェンデリン・ヴィーデキングおよびCFOのホルガー・ハルターのフォルクスワーゲン買収未遂における役割を捜査した。ポルシェはVW株の43%を秘密裏に取得し、さらに32%の未開示オプションを保有していたため、ショートスクイーズが発生し、フォルクスワーゲンは一時的に時価総額で世界最高額の企業となった。ヴィーデキングとハルターは2016年にシュトゥットガルト地方裁判所により市場操縦の嫌疑で無罪となった。市場操縦の意図を示す十分な証拠がないとされた。
@@ -194,6 +210,11 @@ EUの市場濫用規制は2014年に採択された二つの主要な法的手�
 ### Spectorの推定
 
 Spector Photo Group NV v. CBFA（Case C-45/08、2009年）において、欧州連合司法裁判所は、内部情報を保有し関連する金融商品を取引した者がその情報を「使用」したとの反証可能な推定を確立した。CJEUは、被告人が推定を覆す権利を保持し防御権が保障されるため、この推定が欧州人権条約第6条(2)に基づく無罪推定に違反しないと判示した。この客観的アプローチ――保有＋取引＝推定的使用――は、米国における主観的故意の立証要件と比較して規制当局の挙証負担を大幅に軽減した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>Spector Photo Group（2009年）で内部情報の「利用」に関する反証可能な推定を確立した欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### ECHR判例法
 

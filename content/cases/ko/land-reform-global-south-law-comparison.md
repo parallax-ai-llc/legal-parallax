@@ -4,7 +4,8 @@ name: "토지 개혁: 글로벌 사우스 법률 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "재산법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/MST02May2005_man_with_flag.jpg/1280px-MST02May2005_man_with_flag.jpg"
+imageCredit: "Valter Campanato/ABr, <a href=\"https://commons.wikimedia.org/wiki/File:MST02May2005_man_with_flag.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/br/deed.en\">CC BY 3.0 br</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Land_reform"
 lastUpdated: "2026-03-17"
@@ -142,6 +143,11 @@ Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Ri
 - **제185조:** 다음은 수용 대상이 아니다: 소규모 및 중규모 농촌 재산(소유자가 다른 재산을 소유하지 않는 경우) 및 생산적 재산.
 - **제186조:** 농촌 재산이 다음을 동시에 충족할 때 사회적 기능이 이행된다: (1) 합리적이고 적절한 사용, (2) 천연자원의 적절한 사용과 환경 보전, (3) 노동 규정 준수, (4) 소유자와 노동자의 복지를 증진하는 개발.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/MST_in_Brasilia_May05.jpeg/1280px-MST_in_Brasilia_May05.jpeg" alt="2005년 5월 브라질리아에서 행진하는 무토지농민운동(MST)" loading="lazy" />
+<figcaption>2005년 5월 브라질리아에서 행진하는 무토지농민운동(MST).<span class="credit">Valter Campanato/ABr, <a href="https://commons.wikimedia.org/wiki/File:MST_in_Brasilia_May05.jpeg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/br/deed.en">CC BY 3.0 br</a></span></figcaption>
+</figure>
+
 **토지법(Estatuto da Terra, Lei No. 4.504/1964):** 라티푼디오(대규모 비생산적 농장), 미니푼디오(경제적으로 존속 가능한 규모 이하의 분할), 농촌 모듈(módulos rurais)의 개념을 정의하는 기본 농지개혁법이다. INCRA(국립식민농지개혁연구소)가 프로그램을 관리한다.
 
 **MST(무토지 농촌 노동자 운동, Movimento dos Trabalhadores Rurais Sem Terra):** 1984년에 설립된 MST는 라틴아메리카 최대의 사회운동이라 할 수 있다. 그 전략은 수용을 압박하기 위한 비생산적 토지의 조직적 점거(ocupação)에 중심을 둔다. MST는 약 750만 헥타르에 37만 가구 이상을 정착시켰다. 점거의 헌법적·법적 지위는 논쟁 중이다:
@@ -152,6 +158,11 @@ Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Ri
 ### 멕시코: 에히도 제도
 
 **헌법 제27조(1917):** 국가가 모든 토지와 수자원에 대한 원초적 소유권을 가지며, 공익이 요구하는 바에 따라 사유재산에 조건을 부과할 권리가 있다는 혁명적 원칙을 확립했다. 에히도 제도는 농민 공동체에 공동 토지 권리를 부여했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/99/Emiliano_Zapata4.jpg" alt="&quot;토지와 자유&quot;를 외쳐 1917년 헌법의 에히도 토지개혁에 영향을 준 에밀리아노 사파타" loading="lazy" />
+<figcaption>&quot;토지와 자유&quot;를 외쳐 1917년 헌법의 에히도 토지개혁에 영향을 준 에밀리아노 사파타.<span class="credit">Agustín Casasola, <a href="https://commons.wikimedia.org/wiki/File:Emiliano_Zapata4.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **1992년 개혁(Ley Agraria):** 에히도 토지의 사유화를 허용하도록 제27조를 개정 -- 에히다타리오(ejidatarios)는 에히도를 해산하고 개인 소유권을 받을 수 있도록 투표할 수 있게 되었다. NAFTA 및 신자유주의적 구조조정과 관련된 이 개혁은 농업 근대화를 의도했으나, 원주민 및 농민 공동체의 토지 집중과 이탈을 가속화했다는 비판을 받았다.
 
@@ -184,6 +195,11 @@ Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Ri
 ### 필리핀: CARP
 
 **Republic Act No. 6657(포괄적 농지개혁법, 1988):** 코라손 아키노 대통령 하에서 마르코스 이후 민주 개혁의 초석으로 제정되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Plowing_land_for_cane_planting_on_Hacienda_Luisita%2C_Central_Tarlac%2C_P.I.jpg/1280px-Plowing_land_for_cane_planting_on_Hacienda_Luisita%2C_Central_Tarlac%2C_P.I.jpg" alt="훗날 CARP 농지개혁의 쟁점이 된 타를라크 아시엔다 루이시타의 사탕수수밭 경작" loading="lazy" />
+<figcaption>훗날 CARP 농지개혁의 쟁점이 된 타를라크 아시엔다 루이시타의 사탕수수밭 경작.<span class="credit">USDA-ARS Sugarcane Field Station, <a href="https://commons.wikimedia.org/wiki/File:Plowing_land_for_cane_planting_on_Hacienda_Luisita,_Central_Tarlac,_P.I.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **적용 범위:** 보유 형태와 생산 품목에 관계없이 모든 공공 및 사유 농업용 토지를 대상으로 한다. 이 법은 소작 경작 쌀·옥수수 농지, 기타 모든 양도 가능한 공유지, 모든 사유 농업용 토지(보유 한도에 따름), 그리고 농업에 적합한 기타 토지에 적용된다.
 

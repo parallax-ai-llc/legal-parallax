@@ -4,7 +4,8 @@ name: "敲诈勒索与有组织犯罪：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "RICO", "有组织犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg"
+imageCredit: "OSeveno, <a href=\"https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_931.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Racket_(crime)"
 lastUpdated: "2026-03-11"
@@ -97,6 +98,11 @@ lastUpdated: "2026-03-11"
 
 **United States v. Turkette, 452 U.S. 576 (1981)：** 最高法院裁定RICO对"企业"的定义涵盖合法和非法组织。政府无需证明企业具有任何合法目的——纯粹的犯罪团伙也符合条件。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="在民事和刑事案件中塑造RICO适用范围的美国联邦最高法院。" loading="lazy" />
+<figcaption>在民事和刑事案件中塑造RICO适用范围的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **H.J. Inc. v. Northwestern Bell Telephone Co., 492 U.S. 229 (1989)：** 法院阐明了"模式"要求，裁定检察官必须证明前置犯罪行为彼此相关，且构成或具有持续犯罪活动的威胁。"关联性"和"持续性"的双重要求防止RICO适用于孤立的犯罪行为。
 
 **Boyle v. United States, 556 U.S. 938 (2009)：** 法院裁定"事实上结合"的企业无需具有正式的等级结构。一个具有共同目的、成员间存在联系且持续时间足以追求该目的的团体即符合RICO企业的条件，即使没有章程、定期会议或明确角色。
@@ -154,6 +160,11 @@ lastUpdated: "2026-03-11"
 
 **BGH, 2021年6月2日（3 StR 61/21和3 StR 21/21）：** 联邦最高法院（Bundesgerichtshof）在一个非法哈瓦拉银行网络的案件中确认了犯罪组织的存在，该网络从德国向土耳其转移了超过3.56亿欧元。法院裁定，经营保证匿名的非法资金转移系统构成S 129意义上的犯罪组织，即使个别交易由不同参与者执行。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="位于卡尔斯鲁厄的德国联邦最高法院（Bundesgerichtshof）。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院（Bundesgerichtshof）。<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **联邦最高法院关于有组织贩毒的裁决：** 德国法院已将S 129与《麻醉品法》（BtMG）结合适用，起诉有组织贩毒网络，在认定BtMG S 30a下的团伙贩毒（bandenmässiger Drogenhandel）时最高可判处十五年监禁。
 
 ### 资产没收
@@ -189,6 +200,11 @@ lastUpdated: "2026-03-11"
 - **欧洲刑警组织（Europol）：** 为跨境有组织犯罪调查提供业务和分析支持。其年度《严重和有组织犯罪威胁评估》（SOCTA）确定优先打击犯罪领域。
 - **欧洲司法合作局（Eurojust）：** 协调跨境案件的司法合作，促进联合调查组和司法互助。
 - **欧洲检察官办公室（EPPO）：** 自2021年6月起，EPPO有权调查和起诉损害欧盟财政利益的犯罪，包括具有有组织犯罪特征的欺诈和洗钱。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Eurojust-building-2017.jpg" alt="负责协调跨境起诉的海牙欧洲司法合作署总部。" loading="lazy" />
+<figcaption>负责协调跨境起诉的海牙欧洲司法合作署总部。<span class="credit">Eurojust, <a href="https://commons.wikimedia.org/wiki/File:Eurojust-building-2017.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></span></figcaption>
+</figure>
 
 ### 欧洲人权公约对有组织犯罪起诉的约束
 

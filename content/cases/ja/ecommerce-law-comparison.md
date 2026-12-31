@@ -4,7 +4,8 @@ name: "電子商取引規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["テクノロジー法", "消費者保護", "デジタルコマース"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Amazon_Fulfillment_Center_MSP1_%2848609899896%29.jpg/1280px-Amazon_Fulfillment_Center_MSP1_%2848609899896%29.jpg"
+imageCredit: "Tony Webster from Minneapolis, Minnesota, United States, <a href=\"https://commons.wikimedia.org/wiki/File:Amazon_Fulfillment_Center_MSP1_(48609899896).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Electronic_commerce"
 lastUpdated: "2026-03-11"
@@ -71,6 +72,11 @@ KFTCが一次的な執行権限を行使し、是正命令を発する権限、�
 
 FTCは電子商取引違反に対して積極的な執行を追求してきた：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Federal_Trade_Commission_Building.jpg/1280px-Federal_Trade_Commission_Building.jpg" alt="ワシントンD.C.の米連邦取引委員会(FTC)庁舎。" loading="lazy" />
+<figcaption>ワシントンD.C.の米連邦取引委員会(FTC)庁舎。<span class="credit">Carol M. Highsmith, <a href="https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 | 措置 | 年 | 対象 | 結果 |
 |------|-----|------|------|
 | FTC v. Amazon.com（Primeサブスクリプション） | 2023年 | Primeの加入・解約におけるダークパターン | 訴訟継続中；消費者被害は数十億ドル規模と主張 |
@@ -99,6 +105,11 @@ FTCは電子商取引違反に対して積極的な執行を追求してきた�
 ### 撤回権（Widerrufsrecht）
 
 EU指令2011/83/EUを実施するドイツ法は、消費者に対し理由を示すことなく遠隔契約から14日間の撤回権を付与している。撤回期間は商品受領時から、またはサービス契約の場合は契約締結日から起算される。事業者は撤回のモデル様式を提供しなければならない。消費者に撤回権を適切に通知しなかった場合、期間は12か月と14日間に延長される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b4/B%C3%BCrgerliches_Gesetzbuch_%282014%29.jpg" alt="現行のドイツ民法典(BGB)。" loading="lazy" />
+<figcaption>現行のドイツ民法典(BGB)。<span class="credit">Deutscher Taschenbuch Verlag, <a href="https://commons.wikimedia.org/wiki/File:B%C3%BCrgerliches_Gesetzbuch_(2014).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### ボタン解決策（Button-Lösung）
 
@@ -129,6 +140,11 @@ EU指令2019/770を実施するBGB第327条から第327u条は、デジタルコ
 ### デジタルサービス法（Regulation (EU) 2022/2065）
 
 2024年2月17日に完全に適用されたDSAは、電子商取引指令が確立した仲介者責任の枠組みを大幅に改革した。プラットフォームの規模と性質に基づく段階的なデューデリジェンス義務を導入している：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="ブリュッセルの欧州委員会本部ベルレモン・ビル。" loading="lazy" />
+<figcaption>ブリュッセルの欧州委員会本部ベルレモン・ビル。<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **超大規模オンラインプラットフォーム（VLOPs）および超大規模オンライン検索エンジン（VLOSEs）：** EU域内で月間アクティブユーザーが4,500万人を超えるプラットフォームは、システミックリスク評価の実施、独立監査の受入、研究者へのデータアクセスの提供、コンプライアンス担当者の任命が義務付けられている。欧州委員会は2023年4月に19のVLOPsと2つのVLOSEsを指定した。
 

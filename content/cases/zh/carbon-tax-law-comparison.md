@@ -4,7 +4,8 @@ name: "碳定价机制：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "环境法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Heinersbr%C3%BCck%2C_view_to_J%C3%A4nschwalde_Power_Station.jpg/1280px-Heinersbr%C3%BCck%2C_view_to_J%C3%A4nschwalde_Power_Station.jpg"
+imageCredit: "Dguendel, <a href=\"https://commons.wikimedia.org/wiki/File:Heinersbr%C3%BCck,_view_to_J%C3%A4nschwalde_Power_Station.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carbon_tax"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 韩国作为主要工业化经济体和重要排放国，已建立了以综合排放交易体系为气候政策核心的制度。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="釜山的韩国交易所大楼" loading="lazy" />
+<figcaption>韩国碳排放交易体系下的配额（KAU）在总部位于釜山的韩国交易所（KRX）进行交易。<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **《碳中和与绿色增长框架法》（탄소중립·녹색성장 기본법，2022年）：**这一总括性立法确立了韩国2050年碳中和目标和2030年国家自主贡献（NDC）即比2018年减排40%。该法为包括K-ETS在内的气候政策工具提供了法律依据。
 
@@ -102,6 +108,11 @@ lastUpdated: "2026-03-16"
 
 BEHG收入拨入气候与转型基金（Klima- und Transformationsfonds, KTF），资助以下领域：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Detlev-Rohwedder-Haus_2015.jpg/1280px-Detlev-Rohwedder-Haus_2015.jpg" alt="联邦财政部所在地柏林德特勒夫·罗韦德大楼" loading="lazy" />
+<figcaption>《燃料排放交易法》（BEHG）的收入流入由柏林联邦财政部管理的气候与转型基金（KTF）。<span class="credit">Perituss, <a href="https://commons.wikimedia.org/wiki/File:Detlev-Rohwedder-Haus_2015.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **建筑能效：**联邦高效建筑补贴（Bundesförderung für effiziente Gebäude, BEG）。
 
 **交通脱碳：**支持电动汽车购买（Umweltbonus环保补贴，2023年停止）、充电基础设施和铁路投资。
@@ -119,6 +130,11 @@ BEHG收入拨入气候与转型基金（Klima- und Transformationsfonds, KTF）�
 ### 欧盟排放交易体系（EU ETS）
 
 依据第2003/87/EC号指令设立并经多次改革的EU ETS是世界上最大的碳市场：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧盟委员会总部所在的布鲁塞尔贝尔莱蒙大楼" loading="lazy" />
+<figcaption>位于布鲁塞尔的欧盟委员会确定欧盟碳排放交易体系的排放总量上限，并监督配额拍卖。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **覆盖范围和上限：**EU ETS覆盖全部27个欧盟成员国以及冰岛、列支敦士登和挪威约10,000个发电、制造业和欧盟内部航空设施。总量上限以每年4.3%的线性减排因子递减（自2024年起，从2.2%提高），目标是到2030年覆盖排放量比2005年减少62%。
 
@@ -149,6 +165,11 @@ Fit for 55一揽子方案为现有EU ETS未覆盖的建筑、道路交通和其�
 ### 欧洲人权法院与气候义务
 
 **KlimaSeniorinnen v. Switzerland案（Application No. 53600/20, 大审判庭, 2024年）：**这一里程碑式的大审判庭判决认定瑞士未能采取充分措施应对气候变化，违反了《欧洲人权公约》第8条（尊重私人和家庭生活的权利）。法院确立了《公约》要求各国采取和实施能够减缓气候变化影响的法规和措施，为气候行动提供了人权基础，加强了碳定价机制的法律根基。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>斯特拉斯堡的大审判庭在 KlimaSeniorinnen v. Switzerland（2024年）案中认定，第8条要求国家采取有效的气候减缓措施。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

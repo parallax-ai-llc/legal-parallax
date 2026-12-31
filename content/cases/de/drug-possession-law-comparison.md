@@ -4,7 +4,8 @@ name: "Drogenbesitz: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafrecht", "Drogenpolitik", "Gesundheitsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Cannabis_sativa_plant_%284%29.JPG/1280px-Cannabis_sativa_plant_%284%29.JPG"
+imageCredit: "Chmee2, <a href=\"https://commons.wikimedia.org/wiki/File:Cannabis_sativa_plant_(4).JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Drug_possession"
 lastUpdated: "2026-03-11"
@@ -99,6 +100,11 @@ Das markanteste Merkmal des US-Drogenbesitzrechts ist die akute Spannung zwische
 
 **United States v. Booker, 543 U.S. 220 (2005):** Während Booker in erster Linie ein Strafzumessungsfall war, machte er die bundesweiten Strafzumessungsrichtlinien beratend statt verbindlich und gab Richtern größeren Ermessensspielraum bei der Strafzumessung für Drogenbesitz. Diese Entscheidung wirkte sich besonders auf Drogenfälle aus, da sie Abweichungen von den Richtlinienbereichen aufgrund individueller Umstände erlaubte.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="Der U.S. Supreme Court, der in Gonzales v. Raich (2005) entschied, dass der Kongress auch selbst angebautes medizinisches Cannabis verbieten darf" loading="lazy" />
+<figcaption>Der U.S. Supreme Court, der in Gonzales v. Raich (2005) entschied, dass der Kongress auch selbst angebautes medizinisches Cannabis verbieten darf<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Strafzumessungsreform-Trends
 
 Die U.S. Sentencing Commission veröffentlichte im Dezember 2025 vorgeschlagene Änderungen 2026 zu den bundesweiten Strafzumessungsrichtlinien und setzte einen mehrjährigen Trend zur Neukalibrierung der Strafen für Drogendelikte fort. Drogengerichte, die gewaltlose Drogenbesitztäter in überwachte Behandlungsprogramme umleiten, sind in allen 50 Bundesstaaten tätig und haben im Vergleich zur traditionellen Inhaftierung reduzierte Rückfallraten gezeigt.
@@ -166,6 +172,11 @@ Das Cannabisgesetz, das am 1. April 2024 in Kraft trat, stellt die bedeutendste 
 
 **BVerfG 2 BvL 8/22 (2023):** Das Bundesverfassungsgericht erklärte richterliche Vorlagen zur Verfassungsmäßigkeit der Cannabis-Kriminalisierung für unzulässig und lehnte es aus verfahrensrechtlichen Gründen ab, die Cannabis-Entscheidung von 1994 zu überprüfen, während das Gesetzgebungsverfahren für das Cannabisgesetz bereits im Gange war.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20200909091131.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20200909091131.jpg" alt="Das Bundesverfassungsgericht, dessen Cannabis-Beschluss von 1994 die Einstellung von Verfahren wegen geringer Mengen zum Eigenverbrauch verlangte" loading="lazy" />
+<figcaption>Das Bundesverfassungsgericht, dessen Cannabis-Beschluss von 1994 die Einstellung von Verfahren wegen geringer Mengen zum Eigenverbrauch verlangte<span class="credit">DrHackbert, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20200909091131.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## EMRK & EU
 
 ### EU-Rahmenbeschluss 2004/757/JI
@@ -201,6 +212,11 @@ Der Europäische Gerichtshof für Menschenrechte hat sich mit Drogenbesitz tange
 **Artikel 5 (Recht auf Freiheit):** Untersuchungshaft wegen geringfügiger Drogenbesitzdelikte muss den Verhältnismäßigkeitsanforderungen von Artikel 5 entsprechen. Eine längere Haft wegen einfachen Besitzes ohne angemessene gerichtliche Überprüfung kann eine willkürliche Freiheitsentziehung darstellen.
 
 **Artikel 14 (Diskriminierungsverbot):** Diskriminierende Durchsetzung von Drogenbesitzgesetzen -- gezielte Verfolgung bestimmter ethnischer, rassischer oder sozialer Gruppen -- könnte Artikel 14 in Verbindung mit anderen Konventionsrechten berühren.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Der Menschenrechtspalast des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Der Menschenrechtspalast des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Vielfalt der Ansätze der Mitgliedstaaten
 

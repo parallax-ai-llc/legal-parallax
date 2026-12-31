@@ -4,7 +4,8 @@ name: "Kaution und Untersuchungshaft: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafprozessrecht", "Verfassungsrecht", "Menschenrechte"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Bail_Bonds_-_Manhattan_%2848129008206%29.jpg/1280px-Bail_Bonds_-_Manhattan_%2848129008206%29.jpg"
+imageCredit: "Ajay Suresh from New York, NY, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Bail_Bonds_-_Manhattan_(48129008206).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bail"
 lastUpdated: "2026-03-11"
@@ -34,6 +35,11 @@ Kaution und Untersuchungshaft stellen eine der folgenreichsten Schnittstellen zw
 ### Rechtlicher Rahmen
 
 Südkoreas System von Untersuchungshaft und Kaution wird durch das Strafprozessgesetz (hyeongsasosongbeop, Gesetz Nr. 341 von 1954, in der geltenden Fassung) geregelt, insbesondere durch die Artikel 69 bis 107. Die koreanische Verfassung garantiert in Artikel 12 die persönliche Freiheit und verlangt, dass Festnahme, Haft oder Durchsuchung nur aufgrund eines von einem Richter erlassenen Haftbefehls erfolgen, außer in Fällen flagranter Delikte.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Gebäude des Obersten Gerichtshofs Koreas in Seoul" loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas in Seocho-gu, Seoul – letzte Instanz in Zivil- und Strafsachen.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Untersuchungshaft (gusoek):** Ein Verdächtiger kann während der Ermittlung aufgrund eines Festnahmehaftbefehls (chaepojangjangsang) nach Artikel 200-2 oder eines Haftbefehls (gusokjangjangsang) nach Artikel 73 in Haft genommen werden. Der Staatsanwalt muss bei einem Richter den Haftbefehl beantragen, und der Richter muss eine Haftbefehlsanhörung (yeongjangsiljilsimsa) durchführen, um zu prüfen, ob die Haft gerechtfertigt ist.
 
@@ -80,6 +86,11 @@ Das US-Kautionssystem operiert sowohl auf Bundes- als auch auf Landesebene und s
 
 **Bundessystem -- Der Bail Reform Act of 1984 (18 U.S.C. Sections 3141-3156):** Dieses Gesetz ersetzte den Bail Reform Act of 1966 und gestaltete die bundesrechtliche vorprozessuale Freilassung grundlegend um, indem es die präventive Haft einführte -- die Befugnis, Kaution allein aufgrund von Gefährlichkeit vollständig zu verweigern. Nach Section 3142 besteht eine allgemeine Vermutung, dass Beklagte bis zum Prozess freigelassen werden "shall", sofern die Regierung in einer Haftanhörung nicht nachweist, dass keine Bedingung oder Kombination von Bedingungen das Erscheinen der Person und die Sicherheit der Gemeinschaft hinreichend gewährleisten wird.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Bail_Bonds.jpg/1280px-Bail_Bonds.jpg" alt="Ladenlokal eines gewerblichen Kautionsagenten in den USA" loading="lazy" />
+<figcaption>Gewerbliche Kautionsagenturen, die gegen Gebühr die Kaution stellen, sind ein Kennzeichen des amerikanischen Geldkautionssystems.<span class="credit">Daniel Schwen, <a href="https://commons.wikimedia.org/wiki/File:Bail_Bonds.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Section 3142(e) -- Widerlegbare Haftvermutung:** Für bestimmte schwere Delikte schafft das Gesetz eine widerlegbare Vermutung zugunsten der Haft. Dazu zählen Delikte mit einer Höchststrafe lebenslanger Freiheitsstrafe oder Tod, schwere Drogendelikte (mit Höchststrafe von 10 Jahren oder mehr), Delikte unter Verwendung von Schusswaffen und Fälle mit minderjährigen Opfern von Sexualdelikten.
 
 **Anforderungen an die Haftanhörung (Section 3142(f)):** Die Regierung kann eine Haftanhörung wegen Fluchtrisikos oder Gefährlichkeit beantragen. Der Beklagte hat das Recht auf Verteidiger bei der Anhörung, auf Aussage, auf Vorlage von Zeugen und auf Kreuzverhör von Regierungszeugen. Der Justizbeamte muss berücksichtigen: die Art und die Umstände des Delikts, das Gewicht der Beweise, die Vorgeschichte und die Eigenschaften des Beklagten sowie die Art und Schwere der durch die Freilassung entstehenden Gefahr.
@@ -100,6 +111,11 @@ Die Systeme der Bundesstaaten variieren enorm, lassen sich aber im Allgemeinen i
 ### Verfassungsrechtliche Rechtsprechung
 
 **Stack v. Boyle, 342 U.S. 1 (1951):** Der Supreme Court entschied, dass eine Kaution, die höher ist als ein Betrag, der vernünftigerweise zur Sicherstellung des Erscheinens des Beklagten beim Prozess berechnet ist, nach dem Achten Verfassungszusatz "übermäßig" ist. Das Gericht erklärte: "The right to release before trial is conditioned upon the accused's giving adequate assurance that he will stand trial and submit to sentence if found guilty." In diesem Fall wurde eine Kaution von 50.000 USD pro Beklagter, der nach dem Smith Act angeklagt war, angesichts der finanziellen Situation der Beklagten und des Mangels an Beweisen für Fluchtrisiko als übermäßig befunden.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Gebäude des US Supreme Court in Washington, D.C." loading="lazy" />
+<figcaption>Der US Supreme Court in Washington, D.C., dessen Entscheidungen die hier behandelten verfassungsrechtlichen Grenzen ziehen.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **United States v. Salerno, 481 U.S. 739 (1987):** Der bedeutendste Kautionsfall in der modernen amerikanischen Rechtsprechung. Der Supreme Court bestätigte die präventiven Haftbestimmungen des Bail Reform Act of 1984 gegen Anfechtungen nach dem Achten Verfassungszusatz und Due Process. Chief Justice Rehnquist, der für die Mehrheit schrieb, entschied, dass der Achte Verfassungszusatz kein absolutes Recht auf Kaution garantiert -- er verbietet lediglich übermäßige Kaution, wenn Kaution verfügbar ist. Das Gericht stellte fest, dass der Kongress Kaution allein aufgrund von Gefährlichkeit verweigern könne, da "preventing danger to the community is a legitimate regulatory goal". Salerno etablierte praktisch, dass Untersuchungshaft auf der Grundlage prognostizierter zukünftiger Gefährlichkeit verfassungsrechtlich zulässig ist.
 
@@ -163,6 +179,11 @@ Vor Anordnung der Haft müssen die Gerichte mildere Mittel in Betracht ziehen. �
 
 **BVerfG, 2 BvR 2299/09 (2009):** Das Bundesverfassungsgericht entschied, dass eine über ein Jahr andauernde Untersuchungshaft das Grundrecht auf Freiheit des Beschuldigten verletzt, wenn das Gericht das Verfahren nicht mit hinreichender Beschleunigung geführt hat. Das Gericht betonte den Beschleunigungsgrundsatz in Fällen von Untersuchungshaft.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg" alt="Bundesverfassungsgericht in Karlsruhe" loading="lazy" />
+<figcaption>Das Bundesverfassungsgericht in Karlsruhe prüft Gesetze am Maßstab des Grundgesetzes.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BVerfG, 2 BvR 1190/20 (2020):** Das Bundesverfassungsgericht entschied über die Verhältnismäßigkeit der Untersuchungshaft während der COVID-19-Pandemie und stellte fest, dass Verfahrensverzögerungen, die auf pandemiebedingte Gerichtsschließungen zurückzuführen sind, nicht automatisch eine verlängerte Haft rechtfertigen können und dass die Gerichte zusätzliche Anstrengungen unternehmen müssen, um unverhältnismäßige Haft zu vermeiden.
 
 **BGH StB 16/19 (2019):** Der Bundesgerichtshof befasste sich mit dem Maßstab des "dringenden Tatverdachts" nach § 112(1) und stellte klar, dass die Beweisschwelle während der gesamten Haftdauer neu bewertet werden muss und nicht allein auf der Grundlage der Beweise des ursprünglichen Haftbefehls aufrechterhalten werden kann.
@@ -201,6 +222,11 @@ Der Gerichtshof hat konsequent festgestellt, dass die Schwere der Anklagen und d
 ### Wegweisende EGMR-Fälle
 
 **Wemhoff ./. Deutschland, Beschwerde Nr. 2122/64 (1968):** Der erste Fall, in dem der Gerichtshof die Angemessenheit der Dauer der Untersuchungshaft nach Artikel 5(3) prüfte. Wemhoff war über drei Jahre während der Ermittlung und des Prozesses wegen Betrugs und Untreue inhaftiert. Der Gerichtshof stellte keine Verletzung fest und entschied, dass die Komplexität des Falles und das Fluchtrisiko die Haftzeit rechtfertigten, etablierte aber den analytischen Rahmen für alle nachfolgenden Fälle -- dass Gerichte prüfen müssen, ob die Haftgründe während der gesamten Haftzeit "relevant und ausreichend" blieben.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Gebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Neumeister ./. Österreich, Beschwerde Nr. 1936/63 (1968):** Der Gerichtshof stellte seine erste Verletzung von Artikel 5(3) in einem Fall der Untersuchungshaft fest. Neumeister war über zwei Jahre wegen Steuerhinterziehung inhaftiert. Der Gerichtshof entschied, dass die österreichischen Gerichte die Fortdauer der Haft nicht hinreichend begründet hatten, insbesondere angesichts der Verfügbarkeit der Kaution als Alternative. Der Gerichtshof etablierte den Grundsatz, dass die Behörden bei der Beurteilung des Fluchtrisikos prüfen müssen, ob Kaution oder andere Garantien das Risiko angemessen mildern könnten, statt standardmäßig auf eine Fortsetzung der Haft auszuweichen.
 

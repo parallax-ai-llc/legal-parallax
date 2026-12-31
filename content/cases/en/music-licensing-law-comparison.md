@@ -4,7 +4,8 @@ name: "Music Licensing: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Entertainment Law", "Intellectual Property", "Copyright Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Berlin-_GEMA_17.8.2011.JPG/1280px-Berlin-_GEMA_17.8.2011.JPG"
+imageCredit: "Jivee Blau, <a href=\"https://commons.wikimedia.org/wiki/File:Berlin-_GEMA_17.8.2011.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Music_licensing"
 lastUpdated: "2026-03-11"
@@ -120,6 +121,11 @@ The most significant recent reform of EU music licensing:
 
 **Article 17 (Online Content-Sharing Service Providers):** Establishes that platforms that store and give public access to large amounts of user-uploaded copyrighted works perform an act of communication to the public and must obtain authorization from rights holders. This provision reversed the hosting safe harbor that platforms had relied upon and created a new licensing obligation specifically for music and other copyrighted content on platforms like YouTube.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="Berlaymont building, headquarters of the European Commission, Brussels" loading="lazy" />
+<figcaption>Berlaymont building, headquarters of the European Commission, Brussels<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **Article 18 (Fair Remuneration):** Authors and performers are entitled to receive appropriate and proportionate remuneration for the exploitation of their works, with member states required to ensure that contractual mechanisms achieve this objective.
 
 **Article 19 (Transparency):** Authors and performers have the right to receive regular and comprehensive information from their contractual counterparts regarding the exploitation of their works and the remuneration due.
@@ -137,6 +143,11 @@ This directive harmonizes rules on the governance, transparency, and multi-terri
 ### ECHR Jurisprudence
 
 **Ashby Donald and Others v. France (Application No. 36769/08, 2013):** The Court recognized that copyright enforcement constitutes an interference with the right to freedom of expression under Article 10, requiring a proportionality assessment. The Court upheld the French courts' copyright infringement finding against fashion photographers, concluding that the interference was proportionate.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Peter_Sunde_during_TPB_trial.jpg/1280px-Peter_Sunde_during_TPB_trial.jpg" alt="Peter Sunde of The Pirate Bay, an applicant in Neij and Sunde Kolmisoppi v. Sweden" loading="lazy" />
+<figcaption>Peter Sunde of The Pirate Bay, an applicant in Neij and Sunde Kolmisoppi v. Sweden<span class="credit">xm7, <a href="https://commons.wikimedia.org/wiki/File:Peter_Sunde_during_TPB_trial.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Neij and Sunde Kolmisoppi v. Sweden (Application No. 40397/12, 2013, admissibility decision):** The Court declared inadmissible the complaint by Pirate Bay founders challenging their criminal conviction for facilitating copyright infringement, finding that copyright protection serves the legitimate aim of protecting the rights of others under Article 10(2).
 

@@ -4,7 +4,8 @@ name: "부부재산제: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["가족법", "재산법", "민사법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Community_property"
 lastUpdated: "2026-03-11"
@@ -125,6 +126,11 @@ UPMAA(2012)는 통일혼전계약법(UPAA, 1983)을 대체하였으며, 혼전 �
 
 **BGB 제1363조:** 배우자가 혼인계약으로 달리 합의하지 않는 한 잉여공동제(Zugewinngemeinschaft)가 적용된다. "축적잉여공동체"라는 명칭에도 불구하고 혼인 중에는 공동재산제가 아니다. 각 배우자는 자기 재산의 별도 소유권 및 관리권을 유지한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="카를스루에의 연방대법원(BGH)" loading="lazy" />
+<figcaption>카를스루에의 연방대법원(BGH)<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **잉여균등화 (Zugewinnausgleich):** 제도 종료 시(이혼, 사망 또는 계약상 종료) 혼인 중 각 배우자의 잉여(Zugewinn)가 산정된다:
 
 | 단계 | 산정 |
@@ -172,6 +178,11 @@ UPMAA(2012)는 통일혼전계약법(UPAA, 1983)을 대체하였으며, 혼전 �
 ### ECHR 판례법
 
 **Pla and Puncernau v. Andorra (Application No. 69498/01, 2004년 7월 13일):** 법원은 혼인 중 및 혼인 외 출생 자녀를 구별하는 상속 규칙의 차별적 적용에서 제14조와 제8조 위반을 인정하였다. 주로 상속 사건이나 자녀의 부부재산권에 대한 시사점이 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소 법정<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Belli and Arquier-Martinez v. Switzerland (Application No. 65550/13, 2018년 12월 11일):** 법원은 부부재산 합의가 불공정하다는 주장을 다루었으나 부적법 각하하였으며, 제1의정서 제1조가 재산분할 청구에 적용될 수 있으나 국가가 재산제도 설계에 있어 넓은 재량의 여지를 누린다고 확인하였다.
 

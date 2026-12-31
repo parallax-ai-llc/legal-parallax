@@ -4,7 +4,8 @@ name: "殡葬服务监管：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["消费者保护", "公共卫生法", "许可法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/R.S._Lewis_%26_Sons_Funeral_Home%2C_Memphis%2C_Tennessee.jpg/1280px-R.S._Lewis_%26_Sons_Funeral_Home%2C_Memphis%2C_Tennessee.jpg"
+imageCredit: "Magnolia677, <a href=\"https://commons.wikimedia.org/wiki/File:R.S._Lewis_%26_Sons_Funeral_Home,_Memphis,_Tennessee.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Funeral"
 lastUpdated: "2026-03-11"
@@ -70,6 +71,11 @@ lastUpdated: "2026-03-11"
 
 美国通过联邦消费者保护和各州职业许可的组合来监管殡葬行业。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="位于华盛顿特区的美国联邦贸易委员会大楼" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦贸易委员会大楼<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **联邦贸易委员会《殡葬规则》（16 C.F.R. Part 453）：**于1984年通过、1994年最后修订的《殡葬规则》是殡葬服务的主要联邦消费者保护法规。主要要求包括：
 
 - **通用价格表（GPL）：**殡葬服务提供者须在任何面对面讨论殡葬安排之初向消费者提供书面逐项价格表。GPL须列明每项服务和产品的价格，包括基本服务费、防腐处理、其他准备工作、瞻仰/守灵、殡葬仪式、追悼仪式、墓地仪式、遗体运送、棺材、外层墓葬容器和直接火葬。
@@ -97,6 +103,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国通过各州殡葬法、联邦营业法规和行业自律标准的组合来监管殡葬行业。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sommerhausen_Friedhof_Grabsteine_760.jpg/1280px-Sommerhausen_Friedhof_Grabsteine_760.jpg" alt="巴伐利亚州佐默豪森墓地的墓碑；殡葬法由各州制定" loading="lazy" />
+<figcaption>巴伐利亚州佐默豪森墓地的墓碑；殡葬法由各州制定<span class="credit">GFreihalter, <a href="https://commons.wikimedia.org/wiki/File:Sommerhausen_Friedhof_Grabsteine_760.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **《营业条例》（GewO）：**殡葬服务提供者须依据《营业条例》进行营业登记。联邦层面的登记程序不要求特定的专业资质，相比美国的许可模式进入门槛较低。
 
@@ -131,6 +142,11 @@ lastUpdated: "2026-03-11"
 **Girard v. France（申请号22590/04，2011年6月30日判决）：**法院审理了申请人关于法国当局处理其女儿殡葬安排的投诉，审视了国家殡葬监管框架是否充分保护了第8条下的家庭权利。
 
 **Solska and Rybicka v. Poland（申请号30491/17和31083/17，2018年9月20日判决）：**法院认定波兰当局拒绝将2010年斯摩棱斯克空难遇难者遗体归还家属以重新安葬违反了第8条，裁定长期扣留遗体干扰了申请人的私人和家庭生活权。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院大楼<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 竞争法
 

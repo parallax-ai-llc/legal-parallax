@@ -4,7 +4,8 @@ name: "Naturalization: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Immigration Law", "Constitutional Law", "Nationality Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Immigrants_to_the_United_States_take_the_Oath_of_Allegiance.jpg/1280px-Immigrants_to_the_United_States_take_the_Oath_of_Allegiance.jpg"
+imageCredit: "NASA/Jim Grossmann, <a href=\"https://commons.wikimedia.org/wiki/File:Immigrants_to_the_United_States_take_the_Oath_of_Allegiance.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Naturalization"
 lastUpdated: "2026-03-11"
@@ -153,6 +154,11 @@ Germany's naturalization law underwent its most significant reform in decades wi
 
 **Einbürgerungstest (Naturalization Test):** Administered by the Bundesamt für Migration und Flüchtlinge (BAMF), the test comprises 33 questions (30 general + 3 state-specific) drawn from a catalogue of 310 questions. Applicants must answer at least 17 correctly. Topics include German democratic institutions, rule of law, equality, freedom of religion, and historical events.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/1948-07-01_German_naturalization_certificate_Willy-Brandt.jpg/1280px-1948-07-01_German_naturalization_certificate_Willy-Brandt.jpg" alt="Willy Brandt's German naturalization certificate of 1 July 1948" loading="lazy" />
+<figcaption>Willy Brandt's certificate restoring his German citizenship, dated 1 July 1948. Brandt, later Chancellor, had been stripped of it by the Nazi regime.<span class="credit">Sir James, <a href="https://commons.wikimedia.org/wiki/File:1948-07-01_German_naturalization_certificate_Willy-Brandt.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 2024 Reform: Key Changes
 
 The 2024 reform represented a paradigm shift in German nationality law:
@@ -162,6 +168,11 @@ The 2024 reform represented a paradigm shift in German nationality law:
 **Historical Responsibility Clause:** The 2024 reform added a requirement for applicants to commit to "the special historical responsibility of Germany for the National Socialist injustice and its consequences, in particular the protection of Jewish life." This provision was prompted by rising antisemitism and the desire to embed historical consciousness in the naturalization process.
 
 **Gastarbeiter Exception:** Recognizing that elderly members of the guest worker generation (Gastarbeiter) who arrived in Germany in the 1960s-1970s may struggle with language testing, the reform provides simplified naturalization for long-term residents who can demonstrate oral German proficiency without a formal B1 certificate.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="Reichstag building in Berlin, seat of the Bundestag" loading="lazy" />
+<figcaption>The Reichstag building in Berlin, where the Bundestag sits.<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Statistics
 
@@ -194,6 +205,11 @@ The largest source countries for naturalization include Syria, Turkey, Iraq, Rom
 
 **Usmanov v. Russia (Application No. 43936/18, ECtHR, December 22, 2020):** The Court found a violation of Article 8 where Russian authorities annulled naturalization on the basis that the applicant had provided false information, without adequate procedural safeguards or proportionality assessment.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### CJEU and EU Citizenship
 
 The CJEU has developed a body of case law establishing that member state nationality decisions affecting EU citizenship are subject to EU law:
@@ -203,6 +219,11 @@ The CJEU has developed a body of case law establishing that member state nationa
 **Tjebbes (Case C-221/17, 2019):** Automatic loss of nationality for long-term residence abroad must allow individual proportionality review.
 
 **JY v. Wiener Landesregierung (Case C-118/20, 2022):** Denial of naturalization after applicant renounced prior nationality must be subject to proportionality review where it results in de facto statelessness and loss of prospect of EU citizenship.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union on the Kirchberg plateau in Luxembourg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU Long-Term Residents
 

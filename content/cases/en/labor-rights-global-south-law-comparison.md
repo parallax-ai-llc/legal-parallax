@@ -4,7 +4,8 @@ name: "Labor Rights: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Labor Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Indonesia_omnibus_law_protests_Okt_2020_in_Padang.jpg/1280px-Indonesia_omnibus_law_protests_Okt_2020_in_Padang.jpg"
+imageCredit: "Rhmtdns, <a href=\"https://commons.wikimedia.org/wiki/File:Indonesia_omnibus_law_protests_Okt_2020_in_Padang.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Labour_law"
 lastUpdated: "2026-03-17"
@@ -55,6 +56,11 @@ The rise of platform/gig economy work has created new challenges. Food delivery 
 ### Trade Unions: The ACFTU Monopoly
 
 The All-China Federation of Trade Unions (ACFTU, Zhonghua Quanguo Zonggonghui) is the sole legal trade union organization under Article 10 of the Trade Union Law (gonghui fa, 2001): "The establishment of trade unions in enterprises, institutions, and government organs with 25 or more members shall be subject to reporting to the trade union at the next higher level for approval." Independent unions are prohibited. The ACFTU claims approximately 302 million members across 2.8 million primary-level unions (2022 data), making it the world's largest labor organization by membership but one with limited worker representation capacity given its structural subordination to the CPC.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/All-China_Federation_of_Trade_Unions_Bldg_%2820170629205712%29.jpg/1280px-All-China_Federation_of_Trade_Unions_Bldg_%2820170629205712%29.jpg" alt="Headquarters of the All-China Federation of Trade Unions in Beijing" loading="lazy" />
+<figcaption>Headquarters of the All-China Federation of Trade Unions in Beijing.<span class="credit">N509FZ, <a href="https://commons.wikimedia.org/wiki/File:All-China_Federation_of_Trade_Unions_Bldg_(20170629205712).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Wildcat strikes, while technically in a legal grey zone (Chinese law neither explicitly permits nor prohibits strikes), occur with some frequency -- the China Labour Bulletin Strike Map documented over 1,000 collective actions annually in the mid-2010s, declining after increased repression of labor NGOs from 2015 onward. The arrest and conviction of labor rights advocates, including the Jasic workers' support group in Shenzhen (2018), demonstrated the limits of tolerated labor activism.
 
@@ -114,6 +120,11 @@ The Petroleum Industry Act (2021) included provisions for "host communities" aff
 
 The Consolidacao das Leis do Trabalho (CLT), enacted by Decree-Law No. 5,452 on May 1, 1943, during the Estado Novo of Getulio Vargas, remains the foundational framework for Brazilian labor law. Modeled on Italian corporatist labor law, the CLT established a comprehensive system of individual employment rights, collective bargaining through the unicidade sindical (single union) structure, and specialized labor courts (Justica do Trabalho).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/50/Getulio_Vargas_%281930%29.jpg" alt="Getúlio Vargas, whose Estado Novo government enacted the CLT labour code in 1943" loading="lazy" />
+<figcaption>Getúlio Vargas, whose Estado Novo government enacted the CLT labour code in 1943.<span class="credit">Governo do Brasil, <a href="https://commons.wikimedia.org/wiki/File:Getulio_Vargas_(1930).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 The 2017 Labor Reform (Reforma Trabalhista, Law No. 13,467/2017), enacted under President Temer, introduced more than 100 amendments to the CLT, representing the most significant deregulation of Brazilian labor law since the CLT's creation. Key changes include: permitting negotiated agreements to prevail over statutory provisions in specified areas (Article 611-A, the "prevalence of the negotiated over the legislated"); legitimizing outsourcing of core activities (Article 4-A, Law No. 6,019/1974 as amended); creating the "intermittent work" contract category (Article 443, para. 3 CLT); eliminating the mandatory union contribution (contribuicao sindical, previously equivalent to one day's wages annually); restricting access to free legal aid (justica gratuita) for labor claims; and establishing that agreements upon termination (Article 484-A) constitute full discharge of claims.
 
 The STF upheld key provisions of the reform, including in ADI 5794 (2018) (elimination of mandatory union dues), while the TST (Superior Labor Court) has developed extensive case law interpreting the reformed provisions. Critics, including the Central Unica dos Trabalhadores (CUT, Brazil's largest trade union federation), argue that the reform increased precarity, reduced real wages, and weakened collective bargaining. Data from PNAD Continua (IBGE) showed that informal employment increased from 40.8% in 2017 to 43.4% in 2019 before the pandemic disrupted trends.
@@ -131,6 +142,11 @@ The USMCA Rapid Response Labor Mechanism, used by the United States to address s
 ### Indonesia's Omnibus Law Controversy
 
 Indonesia's Job Creation Law (UU Cipta Kerja, Law No. 11 of 2020) -- commonly called the "Omnibus Law" -- amended approximately 79 existing laws across 11 regulatory clusters, with labor provisions among the most controversial. Key labor changes include: modified severance pay calculations reducing maximum severance from 32 months to 19 months of wages (amending Article 156 of Manpower Law No. 13/2003); elimination of the cap on fixed-term contract duration (previously limited to 3 years under the Manpower Law); modification of the minimum wage formula to be based on economic growth and inflation (removing the component based on "decent living needs" surveys); and expanded outsourcing of previously restricted activities.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Indonesia_omnibus_bill_protests_in_Jakarta_8_October_2020.jpg/1280px-Indonesia_omnibus_bill_protests_in_Jakarta_8_October_2020.jpg" alt="Protesters in Jakarta against the Job Creation (Omnibus) Law, 8 October 2020" loading="lazy" />
+<figcaption>Protesters in Jakarta against the Job Creation (Omnibus) Law, 8 October 2020.<span class="credit">Germartin1, <a href="https://commons.wikimedia.org/wiki/File:Indonesia_omnibus_bill_protests_in_Jakarta_8_October_2020.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 The Constitutional Court in Decision No. 91/PUU-XVIII/2020 (November 25, 2021) declared the law "conditionally unconstitutional" due to deficiencies in the legislative process, including inadequate public participation and transparency. The Court ordered the government to remedy these defects within two years or the law would become "permanently unconstitutional." Rather than follow the legislative process, President Jokowi issued Government Regulation in Lieu of Law (Perppu) No. 2 of 2022 on December 30, 2022, subsequently ratified by the DPR as Law No. 6 of 2023. This controversial approach was challenged before the Constitutional Court, which in Decision No. 54/PUU-XXI/2023 upheld the constitutionality of the Perppu/Law.
 

@@ -4,7 +4,8 @@ name: "Right to Counsel: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Procedure", "Constitutional Law", "Human Rights Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Gideon_petition_for_certiorari.jpg/1280px-Gideon_petition_for_certiorari.jpg"
+imageCredit: "Clarence Earl Gideon, <a href=\"https://commons.wikimedia.org/wiki/File:Gideon_petition_for_certiorari.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_counsel"
 lastUpdated: "2026-03-11"
@@ -93,6 +94,11 @@ Despite constitutional protections, the quality of appointed counsel has been a 
 
 The Supreme Court's unanimous decision in Gideon established that the Sixth Amendment right to counsel is a fundamental right applicable to the states through the Fourteenth Amendment. Clarence Earl Gideon, charged with felony breaking and entering in Florida, was denied appointed counsel because Florida law provided free counsel only in capital cases. Gideon's handwritten petition to the Supreme Court led to one of the most consequential decisions in American criminal justice history.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/Clarence_Earl_Gideon.jpg" alt="Clarence Earl Gideon, whose handwritten petition led to Gideon v. Wainwright (1963)." loading="lazy" />
+<figcaption>Clarence Earl Gideon, whose handwritten petition led to Gideon v. Wainwright (1963).<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Clarence_Earl_Gideon.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Indigent Defense Systems
 
 The United States employs three primary models for providing counsel to indigent defendants:
@@ -130,6 +136,11 @@ The two-prong test for ineffective assistance of counsel requires the defendant 
 | § 148 | Unrestricted communication between counsel and accused |
 | § 148a | Limitations on communication in terrorism cases |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe.<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Mandatory Defense (Notwendige Verteidigung, § 140)
 
 German law requires the appointment of defense counsel in specified circumstances:
@@ -166,6 +177,11 @@ The Pflichtverteidiger (appointed defense counsel) is selected by the court from
 ### Salduz v. Turkey [GC] (Application No. 36391/02, 2008)
 
 The Grand Chamber held that access to a lawyer should be provided from the first interrogation by police, unless there are compelling reasons to restrict the right. The Court established that the right of access to a lawyer is not merely an abstract guarantee but a practical and effective requirement. Statements obtained without access to counsel may not be used as the basis for a conviction.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="The Grand Chamber courtroom of the European Court of Human Rights, which decided Salduz v. Turkey." loading="lazy" />
+<figcaption>The Grand Chamber courtroom of the European Court of Human Rights, which decided Salduz v. Turkey.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### Ibrahim and Others v. United Kingdom [GC] (Application No. 50541/08, 2016)
 

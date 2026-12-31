@@ -4,7 +4,8 @@ name: "Klinische Prüfungen: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Gesundheitsrecht", "Arzneimittelregulierung", "Forschungsethik"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Paul_Ehrlich_Institut_building_Langen_-_2022-05-16.jpg/1280px-Paul_Ehrlich_Institut_building_Langen_-_2022-05-16.jpg"
+imageCredit: "Wvdp, <a href=\"https://commons.wikimedia.org/wiki/File:Paul_Ehrlich_Institut_building_Langen_-_2022-05-16.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Clinical_trial"
 lastUpdated: "2026-03-11"
@@ -105,6 +106,11 @@ Der deutsche Rahmen für klinische Prüfungen wurde durch die EU-Verordnung übe
 
 Nach der EU-CTR werden Anträge für klinische Prüfungen über CTIS eingereicht und gemeinsam vom berichterstattenden Mitgliedstaat (für die wissenschaftlichen/medizinischen Aspekte) und jedem betroffenen Mitgliedstaat (für nationale Aspekte einschließlich Ethik und Patientenrechten) bewertet. Deutschlands Verfahren:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Bonn_BfArM_2010-09.JPG/1280px-Bonn_BfArM_2010-09.JPG" alt="Gebäude des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM) in Bonn" loading="lazy" />
+<figcaption>Das BfArM in Bonn übernimmt die wissenschaftliche Bewertung (Teil I) von Prüfanträgen für Arzneimittel, das Paul-Ehrlich-Institut die für Biologika und Impfstoffe.<span class="credit">Leit, <a href="https://commons.wikimedia.org/wiki/File:Bonn_BfArM_2010-09.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - **Teil-I-Bewertung (Wissenschaftlich):** Durchgeführt vom BfArM (für Arzneimittel) oder PEI (für biologische Produkte einschließlich Impfstoffe). Bewertungszeitraum: 45 Tage (verlängerbar auf 91 für komplexe Fälle).
 - **Teil-II-Bewertung (National):** Durchgeführt von der zuständigen Ethik-Kommission, mit Behandlung der aufgeklärten Einwilligung, Teilnehmerrekrutierung, Qualifikationen der Prüfer und Eignung des Standorts. Bewertungszeitraum: 45 Tage.
 
@@ -143,15 +149,30 @@ Die CTR stellt den umfassendsten supranationalen Rahmen für klinische Prüfunge
 
 Die EMA koordiniert die Aufsicht über klinische Prüfungen in der gesamten EU, unterhält die EudraCT-Datenbank (jetzt in CTIS integriert), führt GCP-Inspektionen durch und bietet Sponsoren wissenschaftliche Beratung. Der EMA-Ausschuss für Humanarzneimittel (CHMP) bewertet Anträge auf Marktzulassung auf der Grundlage von Daten aus klinischen Prüfungen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/2020_European_Medicines_Agency.jpg/1280px-2020_European_Medicines_Agency.jpg" alt="Schild am Sitz der Europäischen Arzneimittel-Agentur in Amsterdam" loading="lazy" />
+<figcaption>Die Europäische Arzneimittel-Agentur in Amsterdam betreibt das Clinical Trials Information System (CTIS) und koordiniert GCP-Inspektionen in der EU.<span class="credit">Ceescamel, <a href="https://commons.wikimedia.org/wiki/File:2020_European_Medicines_Agency.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Europarat -- Oviedo-Konvention
 
 **Artikel 16 -- Schutz von Personen, die an Forschung teilnehmen:** Forschung an einer Person darf nur durchgeführt werden, wenn keine Alternative von vergleichbarer Wirksamkeit zur Forschung am Menschen besteht, die Risiken im Verhältnis zu den potenziellen Vorteilen nicht unverhältnismäßig sind, das Forschungsprojekt von einer zuständigen Stelle genehmigt wurde, die Person ihre aufgeklärte Einwilligung speziell erteilt hat und der Rückzug aus der Forschung jederzeit möglich ist.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="Palais de l'Europe, Sitz des Europarats in Straßburg" loading="lazy" />
+<figcaption>Die Oviedo-Konvention des Europarats und ihr Zusatzprotokoll über biomedizinische Forschung von 2005 setzen europaweite Standards für Forschung am Menschen.<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **Zusatzprotokoll zur biomedizinischen Forschung (2005):** Dieses Protokoll zur Oviedo-Konvention etabliert detaillierte Anforderungen an die Forschungsethikprüfung, aufgeklärte Einwilligung und den Schutz der Teilnehmer und bietet einen europaratsweiten Rahmen, der über die EU hinausgeht.
 
 ### Europäischer Gerichtshof für Menschenrechte
 
 **Hristozov und andere gegen Bulgarien (Beschwerden Nr. 47039/11 und 358/12, Urteil vom 13. November 2012):** Todkranke Krebspatienten fochten Bulgariens Weigerung an, den Zugang zu nicht zugelassenen experimentellen Arzneimitteln zu gestatten. Der Gerichtshof stellte keine Verletzung der Artikel 2 oder 8 fest und entschied, dass Staaten bei der Regulierung des Zugangs zu experimentellen Behandlungen einen weiten Ermessensspielraum genießen und dass der Regulierungsrahmen (einschließlich der Anforderungen an klinische Prüfungen) dem legitimen Ziel des Gesundheitsschutzes dient.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Im Fall Hristozov u. a. gegen Bulgarien (2012) sah der Straßburger Gerichtshof in der Verweigerung des Zugangs zu nicht zugelassenen Prüfpräparaten keine Konventionsverletzung.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 Der Gerichtshof erkannte die Spannung zwischen individueller Autonomie (das Recht todkranker Patienten, experimentelle Behandlungen zu versuchen) und regulatorischem Schutz (die Anforderung evidenzbasierter Bewertung durch kontrollierte klinische Prüfungen) an. Diese Spannung bleibt zentral für laufende Debatten über Compassionate Use, Right-to-Try-Gesetzgebung und adaptive Studiendesigns.
 

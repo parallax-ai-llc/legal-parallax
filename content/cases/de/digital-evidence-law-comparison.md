@@ -4,7 +4,8 @@ name: "Digitale Beweise: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafprozessrecht", "Digitale Forensik", "Datenschutzrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Google_Nexus_S_smartphone.jpg"
+imageCredit: "Beth Kanter, <a href=\"https://commons.wikimedia.org/wiki/File:Google_Nexus_S_smartphone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Digital_evidence"
 lastUpdated: "2026-03-11"
@@ -51,6 +52,11 @@ Diese wegweisende Entscheidung legte die grundlegenden Prinzipien für digitale 
 
 **Relevanz und Verhältnismäßigkeit:** Die Suche muss auf für die Ermittlung relevante Daten beschränkt sein, im Einklang mit dem Grundsatz der minimalen Beschlagnahme.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Der Oberste Gerichtshof Südkoreas in Seocho-gu, Seoul" loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Südkoreas in Seocho-gu, Seoul<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Standards der digitalen Forensik
 
 Die Oberste Staatsanwaltschaft (대검찰청) betreibt das National Digital Forensic Center (국가디지털포렌식센터), das 2008 gegründet wurde und standardisierte forensische Untersuchungsdienste bereitstellt und die Digital Forensic Guidelines (디지털 포렌식 가이드라인) entwickelt hat, die Verfahren für die Beweissammlung, -aufbewahrung und -analyse festlegen.
@@ -72,6 +78,11 @@ Die Vereinigten Staaten haben das Recht der digitalen Beweise in erster Linie du
 **Carpenter v. United States, 585 U.S. 296 (2018):** Der Gerichtshof entschied (5-4), dass die Erlangung historischer Funkzellenstandortdaten (CSLI) eine Durchsuchung im Sinne des Vierten Verfassungszusatzes darstellt, die einen Durchsuchungsbefehl erfordert. Die Entscheidung war bahnbrechend, indem sie den Schutz des Vierten Verfassungszusatzes auf digitale Aufzeichnungen ausweitete, die von Dritten gehalten werden, und die in Smith v. Maryland (1979) etablierte Drittparteien-Doktrin einschränkte.
 
 **United States v. Jones, 565 U.S. 400 (2012):** Der Gerichtshof entschied, dass die Installation eines GPS-Trackinggeräts an einem Fahrzeug eine "Durchsuchung" im Sinne des Vierten Verfassungszusatzes darstellt. Das übereinstimmende Votum von Justice Sotomayor signalisierte eine breitere Überdenkung der Doktrin des Vierten Verfassungszusatzes für das digitale Zeitalter.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="Der U.S. Supreme Court, der in Riley v. California (2014) für die Durchsuchung eines Mobiltelefons einen Durchsuchungsbefehl verlangte" loading="lazy" />
+<figcaption>Der U.S. Supreme Court, der in Riley v. California (2014) für die Durchsuchung eines Mobiltelefons einen Durchsuchungsbefehl verlangte<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Stored Communications Act (SCA) -- 18 U.S.C. Sections 2701-2712
 
@@ -111,6 +122,11 @@ In dieser wegweisenden Entscheidung erkannte das Bundesverfassungsgericht ein ne
 - Zugriff auf das gesamte digitale Leben einer Person
 
 Das Recht darf nur eingeschränkt werden, wenn tatsächliche Anhaltspunkte für eine konkrete Gefahr für ein besonders wichtiges Rechtsgut (Leben, Freiheit oder die Grundlagen des Staates) vorliegen, und der Zugriff muss von einem Richter genehmigt werden.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20200909090945.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20200909090945.jpg" alt="Das Bundesverfassungsgericht, das 2008 das Grundrecht auf Gewährleistung der Vertraulichkeit und Integrität informationstechnischer Systeme anerkannte" loading="lazy" />
+<figcaption>Das Bundesverfassungsgericht, das 2008 das Grundrecht auf Gewährleistung der Vertraulichkeit und Integrität informationstechnischer Systeme anerkannte<span class="credit">DrHackbert, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20200909090945.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Bestimmungen der StPO
 

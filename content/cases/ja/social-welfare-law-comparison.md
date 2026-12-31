@@ -4,7 +4,8 @@ name: "社会福祉制度：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["社会福祉", "憲法", "公共政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Signing_Of_The_Social_Security_Act.jpg/1280px-Signing_Of_The_Social_Security_Act.jpg"
+imageCredit: "Social Security Online, <a href=\"https://commons.wikimedia.org/wiki/File:Signing_Of_The_Social_Security_Act.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Welfare"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の社会福祉制度は驚異的な拡大を遂げ、開発時代の最小限の社会保護から、資力調査付き扶助を補完する包括的な4本柱の社会保険制度へと成長した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Ministry_of_Health_and_Welfare%28South_Korea%29.JPG/1280px-Ministry_of_Health_and_Welfare%28South_Korea%29.JPG" alt="国民基礎生活保障と年金を所管する政府世宗庁舎の保健福祉部。" loading="lazy" />
+<figcaption>国民基礎生活保障と年金を所管する政府世宗庁舎の保健福祉部。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Health_and_Welfare(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **憲法上の基盤――第34条（인간다운 생활을 할 권리）：**
 1. 「すべての国民は、人間としての尊厳に値する生活を営む権利を有する。」
@@ -101,6 +107,11 @@ EITC（26 U.S.C. Section 32）は就労家庭向けの最大の連邦反貧困�
 
 ドイツは社会法典（Sozialgesetzbuch, SGB）に法典化された、世界で最も包括的な福祉国家のひとつを運営している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/59/Otto_von_Bismarck_1885_%28cropped%29.jpg" alt="1880年代の社会保険立法でドイツ福祉国家の基礎を築いたオットー・フォン・ビスマルク。" loading="lazy" />
+<figcaption>1880年代の社会保険立法でドイツ福祉国家の基礎を築いたオットー・フォン・ビスマルク。<span class="credit">Unknown authorUnknown author, <a href="https://commons.wikimedia.org/wiki/File:Otto_von_Bismarck_1885_(cropped).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **憲法上の基盤：**
 - **基本法第1条第1項（Menschenwuerde）：** 「人間の尊厳は不可侵である。これを尊重し保護することは、すべての国家権力の義務である。」
 - **基本法第20条第1項（Sozialstaatsprinzip）：** 「ドイツ連邦共和国は、民主的かつ社会的な連邦国家である。」
@@ -153,6 +164,11 @@ EITC（26 U.S.C. Section 32）は就労家庭向けの最大の連邦反貧困�
 - **第13条：** 社会的・医療的扶助の権利
 - **第14条：** 社会福祉サービスの恩恵を受ける権利
 - **第30条（改正憲章）：** 貧困および社会的排除からの保護の権利
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="社会的・経済的権利を保障する欧州社会憲章を採択した欧州評議会本部「ヨーロッパ宮」。" loading="lazy" />
+<figcaption>社会的・経済的権利を保障する欧州社会憲章を採択した欧州評議会本部「ヨーロッパ宮」。<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ECSRは締約国の遵守状況に関する結論を発出し、集団的苦情を受理することができる。European Federation of National Organisations Working with the Homeless (FEANTSA) v. France（苦情第39/2006号）において、委員会はホームレスに寄与する不十分な住宅政策について第31条および第16条のフランスによる違反を認定した。
 

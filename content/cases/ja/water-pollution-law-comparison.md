@@ -4,7 +4,8 @@ name: "水質汚染：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["環境法", "公衆衛生", "水資源管理"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Blue_Plains_Advanced_Wastewater_Treatment_Plant_aerial_view%2C_2025.jpg/1280px-Blue_Plains_Advanced_Wastewater_Treatment_Plant_aerial_view%2C_2025.jpg"
+imageCredit: "Sdkb, <a href=\"https://commons.wikimedia.org/wiki/File:Blue_Plains_Advanced_Wastewater_Treatment_Plant_aerial_view,_2025.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Water_pollution"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ lastUpdated: "2026-03-11"
 
 四大河川再生事業（4대강 살리기 사업）は2012年に完了し、16基の堰の建設と約22兆ウォンの費用をかけた大規模な浚渫を伴った。この事業は水生態系の破壊やアオコの発生を引き起こしたとして大きな論争を呼んだ。再評価の一環として2017年以降、複数の堰が開門または撤去されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/%EB%8B%AC%EC%84%B1%EB%B3%B4.jpg/1280px-%EB%8B%AC%EC%84%B1%EB%B3%B4.jpg" alt="洛東江の達城洑" loading="lazy" />
+<figcaption>2012年に完了した四大河川再生事業で建設された堰の一つ、洛東江の達城洑。<span class="credit">Sanggok0225, <a href="https://commons.wikimedia.org/wiki/File:%EB%8B%AC%EC%84%B1%EB%B3%B4.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### 法的枠組み
@@ -70,6 +76,11 @@ NPDES許可プログラムは、許可なく「点源」から「航行可能水
 ### Sackett v. EPA, 598 U.S. 651 (2023)
 
 最高裁判所はCWAの管轄範囲を大幅に狭め、「米国の水域」には、「水域と湿地の間に明確な区分がない」ように、伝統的な航行可能水域と「連続的な表面接続」を有する湿地のみが含まれると判示した。この判決は、EPAが以前使用していた「重要な関連性」テストを否定し、孤立した湿地および間欠的な水路に対する連邦の規制権限を大幅に縮小した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="米国連邦最高裁判所の庁舎" loading="lazy" />
+<figcaption>Sackett対EPA事件(2023年)で湿地に対する水質浄化法の管轄を狭めた米国連邦最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 非点源汚染
 
@@ -139,11 +150,21 @@ UWWTDは都市排水の収集および処理を要求している。
 
 改正UWWTDは2024年に採択され、処理要件を拡大し、処理施設のエネルギー中立目標を導入し、医薬品および化粧品由来の微量汚染物質に対する拡大生産者責任を確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Daugavgr%C4%ABva_wastewater_treatment_plant%2C_2022.jpg/1280px-Daugavgr%C4%ABva_wastewater_treatment_plant%2C_2022.jpg" alt="リガのダウガヴグリーヴァ下水処理場" loading="lazy" />
+<figcaption>ラトビア・リガのダウガヴグリーヴァ下水処理場。都市廃水処理指令はEUの都市に生活排水の収集・処理を義務づけている。<span class="credit">Mosbatho, <a href="https://commons.wikimedia.org/wiki/File:Daugavgr%C4%ABva_wastewater_treatment_plant,_2022.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### ECHRの環境権
 
 **Budayeva and Others v. Russia（Application No. 15339/02, 2008）：** 裁判所は、水供給を汚染した土石流から住民を保護しなかった国家の不作為に関して、第2条（生命権）および第13条の違反を認定し、環境災害防止に関する積極的義務を確立した。
 
 **Tatar v. Romania（Application No. 67021/01, 2009）：** バイア・マレのシアン化物流出事故（2000年）に関し、裁判所は深刻な水質汚染をもたらした鉱業活動を規制しなかった国家の不作為により第8条（私生活）の違反を認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>第8条の私生活の尊重を受ける権利から環境保護の義務を導いてきたストラスブールの欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

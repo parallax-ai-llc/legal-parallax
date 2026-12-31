@@ -4,7 +4,8 @@ name: "ハラスメント：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "労働法", "公民権"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/ILO_building_in_Geneva_with_Sunset_and_Sal%C3%A8ve.JPG"
+imageCredit: "Biosthmors, <a href=\"https://commons.wikimedia.org/wiki/File:ILO_building_in_Geneva_with_Sunset_and_Sal%C3%A8ve.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Harassment"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ lastUpdated: "2026-03-11"
 
 **ヤン・ジンホ事件（2018年）：** ウェブホスティング会社の会長が、身体的暴行や強制的な侮辱行為を含む組織的な従業員への虐待により逮捕された。この事件は職場ハラスメント立法の必要性をさらに示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Boeing_747-8I_Korean_Air.jpg/1280px-Boeing_747-8I_Korean_Air.jpg" alt="大韓航空の旅客機。2014年の「ナッツ・リターン」事件はカプチルを社会問題に押し上げた。" loading="lazy" />
+<figcaption>大韓航空の旅客機。2014年の「ナッツ・リターン」事件はカプチルを社会問題に押し上げた。<span class="credit">Ziongarage, <a href="https://commons.wikimedia.org/wiki/File:Boeing_747-8I_Korean_Air.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### オンラインハラスメント
 
 韓国は以下を通じてオンラインハラスメントに対処してきた：
@@ -93,6 +99,11 @@ lastUpdated: "2026-03-11"
 **Burlington Industries v. Ellerth, 524 U.S. 742 (1998)およびFaragher v. City of Boca Raton, 524 U.S. 775 (1998)：** 裁判所は使用者責任に関する2段階テストを確立した：
 - ハラスメントが有形の雇用上の措置をもたらした場合：使用者は厳格責任を負う
 - 有形の措置がない場合：使用者は、(1)ハラスメントを防止し是正するための合理的な注意を払ったこと、および(2)労働者が防止的又は是正的な機会を不合理に利用しなかったことを証明しない限り責任を負う
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg/1280px-Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg" alt="1964年公民権法に署名するリンドン・B・ジョンソン大統領。同法第7編が米国の職場ハラスメント法の基礎である。" loading="lazy" />
+<figcaption>1964年公民権法に署名するリンドン・B・ジョンソン大統領。同法第7編が米国の職場ハラスメント法の基礎である。<span class="credit">Cecil Stoughton, White House Press Office (WHPO), <a href="https://commons.wikimedia.org/wiki/File:Lyndon_Johnson_signing_Civil_Rights_Act,_July_2,_1964.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 刑事ハラスメント
 
@@ -129,6 +140,11 @@ lastUpdated: "2026-03-11"
 
 **第12条――使用者の義務：** 使用者は、予防措置、研修、苦情処理メカニズムを含む、ハラスメントから労働者を保護するための措置を講じなければならない。措置を怠った場合、AGG第15条に基づく損害賠償責任が生じ得る。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="2006年に一般平等待遇法を制定した連邦議会が置かれるベルリンの帝国議会議事堂。" loading="lazy" />
+<figcaption>2006年に一般平等待遇法を制定した連邦議会が置かれるベルリンの帝国議会議事堂。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 刑事規定
 
 **StGB第185条――侮辱罪（Beleidigung）：** 「侮辱は、2年以下の自由刑又は罰金に処する。」この規定は、言語による虐待、わいせつなジェスチャー、その他の個人の尊厳を対象とする行為を対象とする。
@@ -164,6 +180,11 @@ lastUpdated: "2026-03-11"
 **第8条――私生活：** 人の心理的完全性に影響を及ぼすハラスメントは第8条に該当する。
 
 **Söderman v. Sweden (Application No. 5786/08, Grand Chamber Judgment of November 12, 2013)：** 大法廷は、国は第8条に基づき、ハラスメントに対する効果的な刑法上の救済を含め、私人による侵害から個人を保護する積極的義務を負うと判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の大法廷。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の大法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EUのハラスメント防止枠組み
 

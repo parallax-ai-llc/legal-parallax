@@ -4,7 +4,8 @@ name: "脱獄：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "行刑法", "人権"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Alcatraz_aerial.jpg/1280px-Alcatraz_aerial.jpg"
+imageCredit: "druchoy, <a href=\"https://commons.wikimedia.org/wiki/File:Alcatraz_aerial.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prison_escape"
 lastUpdated: "2026-03-11"
@@ -89,6 +90,11 @@ lastUpdated: "2026-03-11"
 
 **United States v. Bailey, 444 U.S. 394 (1980)：** 脱獄の抗弁に関する最も重要な最高裁判例。1976年8月26日、4人の連邦受刑者がD.C.刑務所から窓の鉄格子を外し、結んだベッドシーツで降下して脱獄し、1か月から3か月半にわたり逃亡を続けた。被告人は劣悪な刑務所環境（火災、暴力、脅迫）を理由に強迫および緊急避難の抗弁を主張した。最高裁判所は以下のように判示した：（1）「逃走」とは許可なく拘禁から離脱することを意味し、認識の証明で有罪判決に足り、拘禁を回避する具体的意図の証明は不要である；（2）有効な強迫または緊急避難の抗弁には、被告人が逃走以外に合理的な法的代替手段がなかったこと、および主張された強制力が消滅した後速やかに投降または復帰する誠実な努力を行ったことを証明しなければならない。この厳格な基準はその後の連邦および州の事件において一貫して適用され、逃走の抗弁を制限している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="United States v. Bailey(1980年)で逃走罪に対する緊急避難の抗弁を示した合衆国最高裁判所。" loading="lazy" />
+<figcaption>United States v. Bailey(1980年)で逃走罪に対する緊急避難の抗弁を示した合衆国最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Lovecamp v. State of California（1974年）：** カリフォルニア州控訴裁判所は、他の受刑者からの度重なる性的暴行の後に逃走した二人の受刑者について、脱獄事件における緊急避難の抗弁を認めた。逃走者が内部の救済手段を尽くし、逃走後間もなく自発的に投降したことが認定された。この判例は強迫を抗弁として認める狭い例外を確立したが、最高裁判所はその後Baileyにおいてこれを制約した。
 
 ### 量刑ガイドライン
@@ -144,6 +150,11 @@ lastUpdated: "2026-03-11"
 ### 欧州人権条約
 
 ECHRは脱獄を犯罪として直接扱っておらず、これを個々の加盟国に委ねている。ただし、条約のいくつかの条文が受刑者の権利および逃走の防止と対応における国家の義務を規律する枠組みを形成している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第2条――生命に対する権利：** 国家は拘禁中の者の生命を保護する積極的義務を負う。これは脱獄に関わる状況にも及ぶ：
 - 逃走を阻止するための致死的な武力の行使は、第2条第2項の厳格な比例性の基準を満たさなければならず、同条は適法な逮捕の実行に「絶対的に必要な」場合にのみ武力を認めている

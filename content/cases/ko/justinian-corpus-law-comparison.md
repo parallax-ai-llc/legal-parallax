@@ -4,7 +4,8 @@ name: "유스티니아누스 법전: 역사적 법 비교"
 date: "2026-03-16"
 nationality: "역사"
 occupation: ["법제사", "비교법", "로마법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Mosaic_of_Justinian_I_-_San_Vitale_-_Ravenna_2016.jpg/1280px-Mosaic_of_Justinian_I_-_San_Vitale_-_Ravenna_2016.jpg"
+imageCredit: "José Luiz Bernardes Ribeiro, <a href=\"https://commons.wikimedia.org/wiki/File:Mosaic_of_Justinian_I_-_San_Vitale_-_Ravenna_2016.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corpus_Juris_Civilis"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ Corpus Juris Civilis는 유스티니아누스 1세 황제(재위 527-565)와 그
 
 메소포타미아의 법전들 -- 우르남무, 리피트이쉬타르, 에슈눈나, 함무라비 -- 은 왕의 산물로서, 개별 군주가 자신의 정의와 경건의 표현으로 발표하였다. 이들은 (Digest처럼) 기존 법학적 견해의 편찬이 아니라, 오히려 현대적 의미에서 구속력 있는 법전이라기보다는 이상화된 법의 진술로서 기능했을 수 있는 왕의 선포였다. 장 보테로("'함무라비 법전'," Mesopotamia: Writing, Reasoning, and the Gods, 1992)가 시작하고 레이먼드 웨스트브룩("약법전이란 무엇인가?," Theory and Method in Biblical and Cuneiform Law, 1994)이 정교화한, 이러한 텍스트가 어떤 의미있는 의미에서 "법전"이었는지에 대한 학술적 논쟁은 계속되고 있다. Corpus Juris Civilis는 본질적으로 달랐다: 그것은 기존 법적 자료의 의도적이고 체계적인 편찬 -- 수세기에 걸친 황제 칙령(Codex), 세대를 넘어 축적된 전문 법학자들의 지혜(Digest), 그리고 교육적 종합(Institutes) -- 으로서, 황제의 권위 아래 통합되었으나 풍부한 법학적 전통으로부터 실체를 도출하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Code_of_Hammurabi_%28Louvre_Sb_8%29-31434550325.jpg/1280px-Code_of_Hammurabi_%28Louvre_Sb_8%29-31434550325.jpg" alt="루브르 박물관의 함무라비 법전 비석" loading="lazy" />
+<figcaption>루브르 박물관의 함무라비 법전 비석. 왕의 특권으로서 법전 편찬의 초기 사례다.<span class="credit">Fred Romero, <a href="https://commons.wikimedia.org/wiki/File:Code_of_Hammurabi_(Louvre_Sb_8)-31434550325.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 법학: 서기와 법학자
 
 메소포타미아의 법적 문화는 법적 텍스트를 필사, 연구하고, 아마도 적용했을 훈련된 서기(tupsharru) 계급을 배출하였으나, 로마법을 특징짓는 종류의 자율적 법학적 전통을 발전시키지는 못하였다. 바빌로니아의 서기 학교(edubba)는 수천 건의 현존하는 실습 계약서와 재판 기록이 증거하듯 학생들에게 법적 서식을 가르쳤으나, Digest가 보존한 것과 같은 로마 법학 문헌 -- 의견서, 주석, 체계적 논고 -- 에 해당하는 메소포타미아의 것은 존재하지 않는다. 이 차이는 근본적인 구조적 구별을 반영한다: 메소포타미아법은 왕의 법이었으며, 왕이 임명한 재판관(dayyanum)에 의해 적용된 반면, 로마법은 법무관, 법학자 그리고 (후에) 황제의 상호작용을 통해 발전하여, 유스티니아누스의 법전 편찬이 조화시키고자 한 다층적 체계를 형성하였다.
@@ -48,6 +54,11 @@ Corpus Juris Civilis는 유스티니아누스 1세 황제(재위 527-565)와 그
 ### Digest (Pandects)
 
 Digest는 Corpus Juris Civilis의 지적 핵심이다. 이는 킨투스 무키우스 스카이볼라(사망 기원전 82년)에서 헤르모게니아누스(활동 약 295년)에 이르기까지 대략 4세기에 걸친 39명의 이름이 명시된 법학자들의 단편을 보존하고 있으나, 자료의 압도적 대부분은 426년 인용법에 의해 구속력 있는 권위를 부여받은 5인의 법학자에게서 나온다: 파피니아누스(사망 212년), 파울루스(활동 약 200년), 울피아누스(사망 228년), 모데스티누스(활동 약 250년), 가이우스(활동 약 160년). 울피아누스 한 사람의 저작이 Digest 내용의 약 3분의 1을 차지한다. 위원회는 모순과 시대착오를 제거하기 위해 원문을 변경할 권한(이른바 "삽입개변(interpolations)")을 부여받았는데, 이 관행은 16세기 인문주의 법학자들부터 판덱텐학파의 체계적 삽입개변 추적, 토니 호노레(Tribonian, 1978)와 데이비드 존스턴(Roman Law in Context, 1999) 같은 현대 학자들의 보다 신중한 접근에 이르기까지 방대한 학술 문헌을 산출하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Florence%2C_Biblioteca_Medicea_Laurenziana_Ms_Littera_Florentina_%28Codex_Florentinus%29_fol._27r_Digest_quoting_Gaius_institutes_liber_I_on_free_men_and_slaves.jpg/1280px-Florence%2C_Biblioteca_Medicea_Laurenziana_Ms_Littera_Florentina_%28Codex_Florentinus%29_fol._27r_Digest_quoting_Gaius_institutes_liber_I_on_free_men_and_slaves.jpg" alt="학설휘찬의 피렌체 사본(Littera Florentina) 한 면" loading="lazy" />
+<figcaption>피렌체 메디치 라우렌치아나 도서관에 있는 6세기 학설휘찬 사본 Littera Florentina(Codex Florentinus)의 한 면.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Florence,_Biblioteca_Medicea_Laurenziana_Ms_Littera_Florentina_(Codex_Florentinus)_fol._27r_Digest_quoting_Gaius_institutes_liber_I_on_free_men_and_slaves.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Institutes
 
@@ -70,6 +81,11 @@ Novellae(신법)는 535년에서 565년 사이에 발표된 유스티니아누�
 ### 법학 교육: 볼로냐와 과거시험
 
 중세 유럽에서의 Corpus Juris Civilis 계수는 유스티니아누스 텍스트 연구를 중심으로 한 전문적 법학 교육을 창출하였다. 볼로냐의 주석학파(이르네리우스, 아쿠르시우스)와 후주석학파(바르톨루스, 발두스)는 유럽 전역의 학자 법학자들의 공통법(ius commune)을 만들어낸 정교한 텍스트 해석, 상호참조, 체계적 분석 방법을 발전시켰다. 동아시아에서 법률 지식은 과거시험의 일부로 시험되었으나, 자율적 학문 분과를 구성하기보다 더 넓은 유교적 교과과정에 편입되어 있었다. 명·청 왕조는 전문 법률 관리(형명지리)를 유지하였으나, 동아시아에서 법적 전문지식의 위상은 유럽 법학자의 지위에 결코 미치지 못하였으며, 이 차이는 부분적으로 법(法)을 도덕적 통치(德/禮)보다 열등한 것으로 보는 유교적 의심에서 기인한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Archiginnasio_di_Bologna.jpg/1280px-Archiginnasio_di_Bologna.jpg" alt="볼로냐의 아르키진나지오" loading="lazy" />
+<figcaption>볼로냐의 아르키진나지오. 로마법대전 연구를 부활시킨 볼로냐 대학을 위해 16세기에 지어졌다.<span class="credit">Anita.malina, <a href="https://commons.wikimedia.org/wiki/File:Archiginnasio_di_Bologna.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 체계적 야심의 비교
 
@@ -99,9 +115,19 @@ Corpus Juris Civilis와 구조적으로 비견할 수 있는 형태의 이슬람
 
 11세기 후반 피사 또는 아말피에서 Digest의 완전한 사본(이른바 Littera Florentina, 현재 피렌체 메디치 라우렌치아나 도서관, MS sine numero)의 "재발견"과 이르네리우스(활동 약 1088-1130) 아래 볼로냐에서의 체계적 교수 시작은 유럽 법문화를 변혁하였다. 주석학파(이르네리우스, "네 박사" -- 불가루스, 마르티누스, 후고, 야코부스 -- 그리고 아쿠르시우스의 Glossa Ordinaria, 약 1230년에 정점)와 후주석학파(바르톨루스 데 삭소페라토, 사망 1357년; 발두스 데 우발디스, 사망 1400년)는 유스티니아누스 텍스트에 기초한 범유럽적 법학을 창출하였다. 이 공통법(ius commune) -- 학자 법학자들의 공통법 -- 은 대륙 유럽 대부분에서 지역 관습법을 보충하고 점차 대체하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Luigi_Serra_-_Irnerio_che_glossa_le_antiche_leggi.jpg/1280px-Luigi_Serra_-_Irnerio_che_glossa_le_antiche_leggi.jpg" alt="루이지 세라가 그린, 고대 법을 주석하는 이르네리우스" loading="lazy" />
+<figcaption>루이지 세라의 〈고대 법을 주석하는 이르네리우스〉(1886). 볼로냐에서 이르네리우스의 강의가 중세 로마법 계수의 출발점이 되었다.<span class="credit">Luigi Serra, <a href="https://commons.wikimedia.org/wiki/File:Luigi_Serra_-_Irnerio_che_glossa_le_antiche_leggi.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 계수의 과정
 
 로마법의 계수는 지역마다 다르게 진행되었다. 신성로마제국에서 공식적 계수는 전통적으로 1495년 제국고등법원(Reichskammergericht)의 설립으로 기산되는데, 이 법원은 구성원의 절반이 로마법 교육을 받을 것과, 지역 관습이 적용되지 않는 경우 "공통법"(ius commune)에 따라 사건을 판결할 것을 요구하였다. 프랑스에서 이 과정은 더 점진적이었다: 성문법 지역(남부)은 고대부터 로마 법적 전통을 유지하였고, 관습법 지역(북부)은 관습법에 더 의존하였으나, 부르주의 자크 퀴자스(1522-1590)와 위고 도넬루스(1527-1591) 같은 법학자들이 최종적 법전화에 심대한 영향을 미친 인문주의 법학을 발전시켰다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Corpus_Iuris_Civilis_%281663%29.jpg/1280px-Corpus_Iuris_Civilis_%281663%29.jpg" alt="1663년 인쇄본 로마법대전의 표제지" loading="lazy" />
+<figcaption>1663년 인쇄본 로마법대전. 주석이 달린 인쇄본이 근세 유럽 전역에 로마법을 전파했다.<span class="credit">Yale Law Library, <a href="https://commons.wikimedia.org/wiki/File:Corpus_Iuris_Civilis_(1663).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 교회법과 로마법
 
@@ -120,6 +146,11 @@ Corpus Juris Civilis와 구조적으로 비견할 수 있는 형태의 이슬람
 ### 블랙스턴과 Institutes
 
 윌리엄 블랙스턴의 영국법 주석(Commentaries on the Laws of England, 1765-1769)은 보통법 역사상 가장 영향력 있는 논고로, 유스티니아누스 Institutes의 조직 체계를 따랐다: 인(人)의 법, 물(物)의 법(부동산 및 동산 포함), 사적 불법행위(불법행위), 공적 불법행위(범죄). 수세기에 걸친 유럽 법학을 매개로 한 유스티니아누스에 대한 이러한 구조적 부채는, 로마법으로부터의 독립을 자부하던 보통법조차도 Corpus Juris Civilis의 중력에서 완전히 벗어날 수 없었음을 보여준다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/bf/William_Blackstone_by_Thomas_Hamilton_Crawford_after_Joshua_Reynolds.jpg" alt="조슈아 레이놀즈 원화를 바탕으로 한 윌리엄 블랙스톤 경의 초상 판화" loading="lazy" />
+<figcaption>윌리엄 블랙스톤 경. 그의 『영국법 주해』(1765~1769)는 유스티니아누스 법학제요의 구조를 따랐다.<span class="credit">Thomas Hamilton Crawford, after Joshua Reynolds, <a href="https://commons.wikimedia.org/wiki/File:William_Blackstone_by_Thomas_Hamilton_Crawford_after_Joshua_Reynolds.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 역사적 의의와 현대적 유산
 

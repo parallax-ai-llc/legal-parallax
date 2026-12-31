@@ -4,7 +4,8 @@ name: "不法侵入：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "財産法", "公共秩序"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/No_Trespassing_sign.jpg/1280px-No_Trespassing_sign.jpg"
+imageCredit: "Downtowngal, <a href=\"https://commons.wikimedia.org/wiki/File:No_Trespassing_sign.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trespass"
 lastUpdated: "2026-03-11"
@@ -105,6 +106,11 @@ lastUpdated: "2026-03-11"
 
 **Florida v. Jardines, 569 U.S. 1 (2013)：** 最高裁判所は5対4で、私邸の玄関ポーチにおける訓練された麻薬探知犬の警察による使用は、修正第4条に基づく「捜索」を構成すると判示した。多数意見を執筆したスカリア裁判官は、財産権に基づく不法侵入テストを適用した：捜査官らは有罪の証拠を収集するために、憲法上保護された財産（住居の敷地）に物理的に侵入しており、この物理的侵入は有罪の証拠を発見しようとする試みと相まって、違法な捜索を構成する。この判例は、修正第4条の保護が財産法および不法侵入のコモン・ローに深い根源を有することを再確認した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所の建物" loading="lazy" />
+<figcaption>Florida v. Jardines(2013)で玄関先での麻薬探知犬の使用を捜索とした合衆国最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Caniglia v. Strom, 593 U.S. ___ (2021)：** 最高裁判所は全員一致で、修正第4条の令状要件に対する「地域社会の安全管理」例外は住居には及ばないと判示した。警察官らは福祉確認の際にエドワード・カニリアの自宅に令状なく立ち入り、銃器を押収していた。裁判所は、修正第4条の核心は自らの住居に退去し、不合理な政府の侵入から自由でいる権利であることを強調し、地域社会の安全管理を名目とした無令状の住居立入りに対する無制限の許可を否定した。
 
 **State v. Shack, 58 N.J. 297 (1971)：** ニュージャージー州最高裁判所は、農場で働く移民農業労働者を支援するために農場主の敷地に立ち入った法律扶助弁護士と保健サービス従事者に対する不法侵入の有罪判決は維持できないと判示した。裁判所は、財産権は絶対的なものではなく、敷地に居住する脆弱な人々に対する不可欠なサービスの提供という上位の利益に譲歩しなければならないと判示した。この判例は、不法侵入法が基本的な人間のニーズと衝突する場合の重要な限界を確立した。
@@ -142,6 +148,11 @@ lastUpdated: "2026-03-11"
 
 **ブロクドルフ判決、BVerfGE 69, 315（1985年）：** 狭義の不法侵入事件ではないが、集会の自由（基本法第8条）に関するこの画期的判決は、デモは争われている場所への立入りまたはその付近であっても強い憲法上の保護を享受することを確立した。裁判所は、当局は刑事制裁を反射的に適用するのではなく「協力モデル」を採用しなければならないと判示し、抗議の文脈における不法侵入の起訴の評価方法に影響を与えた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/2020-12-29-Kernkraftwerk-Brokdorf-Schleswig-Holstein-1.jpg/1280px-2020-12-29-Kernkraftwerk-Brokdorf-Schleswig-Holstein-1.jpg" alt="ブロックドルフ原子力発電所" loading="lazy" />
+<figcaption>反対デモが1985年の連邦憲法裁判所による集会の自由に関する画期的決定につながったブロックドルフ原発。<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2020-12-29-Kernkraftwerk-Brokdorf-Schleswig-Holstein-1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **商業施設運営者の家宅権：** ドイツの裁判所は、商業施設運営者（スーパーマーケット、ショッピングセンター、スポーツスタジアム）が施設立入禁止（Hausverbote）を発する権利を一貫して認めてきた。有効なHausverbotを受けた後に施設に立ち入った者は、第123条に基づく住居侵害を犯すことになる。しかし、反差別法（一般平等待遇法、AGG）がこの権限を制限している――人種、民族、その他の保護対象特性に基づくHausverbotは違法となり得る。
 
 ### 民事救済
@@ -174,6 +185,11 @@ lastUpdated: "2026-03-11"
 ### 画期的判例
 
 **Yordanova and Others v. Bulgaria（申立番号25446/06号、2012年）：** この画期的判決において、ECtHRは全員一致で、市有地に不法に建てられた住居からのロマ家族の退去を試みたブルガリアの行為がECHR第8条に違反すると判示した。退去命令は国内法上は合法であり正当な目的（公共財産および都市計画の保護）を追求していたが、裁判所は、不均衡な干渉に対する適切な保障措置が意思決定プロセスに欠如していたため「民主的社会において必要」とはいえないと認定した。裁判所は、当局が退去を命じる前に、占有者の脆弱性、占有期間、代替住居の利用可能性、および影響を受ける者の個人的事情を考慮しなければならないと判示した。この判例は、不法占有者であっても個別的な比例性評価なしには退去させることができないことを確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="ストラスブールの欧州人権裁判所の建物" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の建物<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **McCann v. United Kingdom（申立番号19009/04号、2008年）：** 裁判所は、地方当局が退去の比例性についての独立した審査の可能性なく賃借人に対する占有回復命令を取得した場合、第8条の違反を認定した。この判決は、住居を失う危険にさらされているいかなる者も、その占有が国内法に基礎を有するか否かにかかわらず、独立した裁判所において措置の比例性に異議を唱える能力を有しなければならないことを確立した。
 

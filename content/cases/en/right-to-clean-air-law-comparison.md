@@ -4,7 +4,8 @@ name: "Right to Clean Air: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Environmental Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Seoul_with_lots_of_fine_dust.jpg/1280px-Seoul_with_lots_of_fine_dust.jpg"
+imageCredit: "Hyeonyoung Lee 21, <a href=\"https://commons.wikimedia.org/wiki/File:Seoul_with_lots_of_fine_dust.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_a_healthy_environment"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ This act, first enacted in 1990 and substantially amended multiple times, establ
 
 Enacted in 2019 in response to public outcry over severe fine dust episodes, this special act established the National Fine Dust Information Center, mandated seasonal fine dust management measures (December-March), authorized emergency reduction measures including restrictions on vehicle operation and construction activities, and created the Fine Dust Management Comprehensive Plan.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Pollution_in_South-Korea.jpg/1280px-Pollution_in_South-Korea.jpg" alt="Haze over a South Korean city during a fine-dust episode." loading="lazy" />
+<figcaption>Haze over a South Korean city during a fine-dust episode.<span class="credit">ElisaRoxanna, <a href="https://commons.wikimedia.org/wiki/File:Pollution_in_South-Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Key Measures:** Grade 5 emission vehicle operation restrictions in the Seoul Metropolitan Area (수도권) during high pollution episodes; mandatory installation of air quality monitoring in schools and public facilities; coal-fired power plant seasonal shutdowns; and a national emissions inventory system.
 
 ### Seoul Metropolitan Area Air Quality Improvement
@@ -65,6 +71,11 @@ The United States has the world's most developed statutory framework for air qua
 
 **National Ambient Air Quality Standards (NAAQS):** The EPA sets primary standards (protecting public health with an adequate margin of safety) and secondary standards (protecting public welfare including visibility, crops, and buildings) for six criteria pollutants: PM2.5 and PM10, ozone, NO2, SO2, CO, and lead.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/President_Richard_Nixon_Signing_the_Clean_Air_Act_of_1970_-_DPLA_-_ac3a845d229fd20c924ced98545a1f71.jpg/1280px-President_Richard_Nixon_Signing_the_Clean_Air_Act_of_1970_-_DPLA_-_ac3a845d229fd20c924ced98545a1f71.jpg" alt="President Nixon signs the Clean Air Act Amendments of 1970." loading="lazy" />
+<figcaption>President Nixon signs the Clean Air Act Amendments of 1970.<span class="credit">White House Photo Office, <a href="https://commons.wikimedia.org/wiki/File:President_Richard_Nixon_Signing_the_Clean_Air_Act_of_1970_-_DPLA_-_ac3a845d229fd20c924ced98545a1f71.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **2024 PM2.5 Standard Revision:** In February 2024, the EPA finalized a strengthened annual PM2.5 standard from 12 μg/m³ to 9 μg/m³, the most significant tightening in over a decade, bringing the US standard closer to WHO recommendations.
 
 **State Implementation Plans (SIPs):** States must develop and implement plans to achieve NAAQS, with EPA retaining authority to impose a Federal Implementation Plan (FIP) if state plans are inadequate.
@@ -74,6 +85,11 @@ The United States has the world's most developed statutory framework for air qua
 ### Key Litigation
 
 **Massachusetts v. EPA, 549 U.S. 497 (2007):** The Supreme Court held that greenhouse gases are "air pollutants" under the Clean Air Act and that EPA had authority and obligation to regulate them. This landmark decision established that states have standing to challenge federal agency inaction on climate-related air pollution.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/EPA_HQ_-_WJ_Clinton_Building_-_Main_entrance_-_2018a.jpg/1280px-EPA_HQ_-_WJ_Clinton_Building_-_Main_entrance_-_2018a.jpg" alt="EPA headquarters in Washington, D.C." loading="lazy" />
+<figcaption>EPA headquarters in Washington, D.C.<span class="credit">Moreau1, <a href="https://commons.wikimedia.org/wiki/File:EPA_HQ_-_WJ_Clinton_Building_-_Main_entrance_-_2018a.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **West Virginia v. EPA, 597 U.S. 697 (2022):** The Supreme Court invoked the "major questions doctrine" to hold that EPA could not use Section 111(d) of the Clean Air Act to implement the Clean Power Plan's generation-shifting approach to reducing power sector emissions. This decision significantly constrained EPA's authority to address climate change through existing statutory authority.
 
@@ -115,6 +131,11 @@ The environmental organization DUH has been the most aggressive litigant in Euro
 
 The Federal Constitutional Court (Bundesverfassungsgericht) held in this landmark climate case that Germany's Federal Climate Protection Act (Bundes-Klimaschutzgesetz, KSG) was partially unconstitutional because its emissions reduction targets for the period after 2030 were insufficiently specified, effectively deferring excessive reduction burdens to future generations. The Court found that Article 20a GG (state obligation to protect natural foundations of life) in conjunction with fundamental rights created an "intertemporal guarantee of freedom" (intertemporale Freiheitssicherung) prohibiting the state from consuming the remaining carbon budget so rapidly that future generations would face disproportionate restrictions on their freedoms.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="The Federal Constitutional Court in Karlsruhe, which decided Neubauer in 2021." loading="lazy" />
+<figcaption>The Federal Constitutional Court in Karlsruhe, which decided Neubauer in 2021.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Impact:** The decision prompted the German government to amend the KSG within months, advancing the climate neutrality target from 2050 to 2045 and tightening intermediate targets.
 
 ### Clean Air Plans and Urban Mobility
@@ -140,6 +161,11 @@ The European Commission proposed a revision of Directive 2008/50/EC in October 2
 ### ECHR Jurisprudence
 
 **Fadeyeva v. Russia (Application No. 55723/00, Judgment of June 9, 2005):** The Court held that the state's failure to relocate residents living near a severely polluting steel plant violated Article 8. The Court established that environmental pollution, even without direct physical harm, can constitute an interference with private and family life when it reaches a certain level of severity.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="The Grand Chamber courtroom of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Grand Chamber courtroom of the European Court of Human Rights.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Tatar v. Romania (Application No. 67021/01, Judgment of January 27, 2009):** Following a sodium cyanide spill from a gold mine, the Court held that the state violated Article 8 by failing to protect the applicants from environmental harm, emphasizing the precautionary principle and the state's positive obligations to regulate hazardous activities.
 

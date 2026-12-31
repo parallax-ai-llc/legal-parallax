@@ -4,7 +4,8 @@ name: "Surrogacy Laws: Cross-Jurisdictional Comparison"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Comparative Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Diagram_showing_human_embryo_grades_for_in_vitro_fertilisation_%28IVF%29.jpg/1280px-Diagram_showing_human_embryo_grades_for_in_vitro_fertilisation_%28IVF%29.jpg"
+imageCredit: "K. Hardy, <a href=\"https://commons.wikimedia.org/wiki/File:Diagram_showing_human_embryo_grades_for_in_vitro_fertilisation_(IVF).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Surrogacy_laws_by_country"
 lastUpdated: "2026-03-11"
@@ -126,6 +127,11 @@ The New Jersey Supreme Court's landmark decision invalidated a traditional surro
 
 Germany maintains one of the most restrictive surrogacy regimes in Europe, rooted in the principle that the dignity of the birth mother and child precludes the commodification of reproductive capacity.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe. In 2014 (XII ZB 463/13) it recognised a Californian judgment naming the intended parents as legal parents." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe. In 2014 (XII ZB 463/13) it recognised a Californian judgment naming the intended parents as legal parents.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Embryonenschutzgesetz (ESchG -- Embryo Protection Act, 1990):**
 
 - **Section 1(1)(7):** Makes it a criminal offense to undertake the transfer of an embryo to a woman (the "substitute mother") who is prepared to give up the child permanently after birth. Penalty: up to three years' imprisonment or a fine.
@@ -181,6 +187,11 @@ A French couple traveled to California, where twin girls were born through gesta
 - Where a genetic link exists between the intended parent and the child, the state must provide a mechanism for legal recognition of that relationship
 
 **Labassee v. France, App. No. 65941/11 (2014):** Decided the same day as Mennesson, with identical reasoning -- France's refusal to recognize a parent-child relationship established through surrogacy in Minnesota violated Article 8.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg. Mennesson v. France (2014) required recognition of the legal parent–child relationship of children born through surrogacy abroad." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg. Mennesson v. France (2014) required recognition of the legal parent–child relationship of children born through surrogacy abroad.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Paradiso and Campanelli v. Italy, App. No. 25358/12 (Grand Chamber, January 24, 2017):**
 

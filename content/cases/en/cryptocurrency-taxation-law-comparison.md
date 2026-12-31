@@ -4,7 +4,8 @@ name: "Cryptocurrency Taxation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Tax Law", "Digital Assets", "Financial Regulation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png/1280px-Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png"
+imageCredit: "Tiberiandusk, <a href=\"https://commons.wikimedia.org/wiki/File:Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cryptocurrency_and_taxation"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ South Korea's cryptocurrency taxation framework was established through the 2020
 
 The implementation timeline reflects extraordinary political sensitivity:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg" alt="National Assembly Building in Yeouido, Seoul" loading="lazy" />
+<figcaption>The National Assembly has deferred the crypto gains tax three times, most recently to January 2027 through the Tax Revision Act of 2024.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 | Year | Scheduled Implementation | Outcome |
 |------|------------------------|---------|
 | 2020 | January 2022 originally planned | Deferred to January 2023 |
@@ -64,6 +70,11 @@ All virtual asset service providers (VASPs) operating in South Korea must regist
 ### Legal Framework
 
 The IRS established the foundational treatment of cryptocurrency in Notice 2014-21, which classified virtual currency as "property" for federal tax purposes. This means general tax principles applicable to property transactions apply: gains and losses are recognized upon disposition, the character (capital or ordinary) depends on the nature of the asset in the taxpayer's hands, and basis and holding period rules apply.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Internal_Revenue_Service_Building.jpg" alt="Internal Revenue Service Building in Washington, D.C." loading="lazy" />
+<figcaption>In Notice 2014-21 the IRS classified virtual currency as property for federal tax purposes.<span class="credit">Wallstreethotrod at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Internal_Revenue_Service_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Capital Gains Treatment
 
@@ -98,6 +109,11 @@ As of 2025, the wash sale rule under Section 1091 (which disallows loss deductio
 ### Legal Framework
 
 Germany treats cryptocurrency gains under the private disposal transaction (privates Veräußerungsgeschäft) provisions of Section 23(1)(2) EStG. The Federal Ministry of Finance (BMF) issued comprehensive guidance on the tax treatment of virtual currencies and other tokens on May 10, 2022 (BMF-Schreiben IV C 1 - S 2256/19/10003 :001), providing detailed rules for classification, income recognition, and reporting.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Detlev-Rohwedder-Haus_front.jpg/1280px-Detlev-Rohwedder-Haus_front.jpg" alt="Detlev-Rohwedder-Haus in Berlin, seat of the Federal Ministry of Finance" loading="lazy" />
+<figcaption>The Federal Ministry of Finance issued its comprehensive guidance on the taxation of virtual currencies and tokens on May 10, 2022.<span class="credit">JorgeDV97, <a href="https://commons.wikimedia.org/wiki/File:Detlev-Rohwedder-Haus_front.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Holding Period Exemption
 
@@ -152,6 +168,11 @@ The OECD published the CARF in August 2022, providing a standardized global fram
 ### CJEU -- VAT Treatment
 
 The CJEU addressed the VAT treatment of cryptocurrency in **Hedqvist (C-264/14, 2015)**, holding that the exchange of Bitcoin for fiat currency constitutes a supply of services exempt from VAT under Article 135(1)(e) of the VAT Directive (exemption for transactions concerning currency, banknotes, and coins used as legal tender). This decision confirmed that Bitcoin functions as a "means of payment" for VAT purposes.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>In Hedqvist (C-264/14, 2015) the Court of Justice held that exchanging Bitcoin for fiat currency is a VAT-exempt supply of services.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

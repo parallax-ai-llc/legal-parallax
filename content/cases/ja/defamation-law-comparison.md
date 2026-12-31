@@ -4,7 +4,8 @@ name: "名誉毀損：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "民法", "表現の自由"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Heed_Their_Rising_Voices.jpg"
+imageCredit: "Committee to Defend Martin Luther King and the Struggle for Freedom in the South, <a href=\"https://commons.wikimedia.org/wiki/File:Heed_Their_Rising_Voices.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Defamation"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ lastUpdated: "2026-03-11"
 
 **K-POPの名誉毀損事件：** 韓国のエンターテインメント業界は刑事名誉毀損告訴の重要な原動力となっている。セレブリティやエンターテインメント企業は、訴追のハードルが低いことを利用して、オンラインコメント投稿者に対して日常的に刑事名誉毀損を告訴している。2017年から2023年の間にK-POPスターに関するオンラインコメンタリーに関連して数千件の刑事名誉毀損事件が提起され、公共の言論に対する萎縮効果への懸念が高まっている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="2021年に事実摘示による名誉毀損罪を合憲とした韓国憲法裁判所" loading="lazy" />
+<figcaption>2021年に事実摘示による名誉毀損罪を合憲とした韓国憲法裁判所<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 罰則一覧
 
 | 規定 | 事実 | 虚偽の事実 |
@@ -113,6 +119,11 @@ lastUpdated: "2026-03-11"
 
 **Snyder v. Phelps, 562 U.S. 443 (2011)：** 裁判所は、公的関心事に関する言論は、たとえ深く不快であっても、適用法に従って公共の場所で行われた場合、修正第1条により保護されると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ニューヨーク・タイムズ対サリバン事件（1964年）で「現実の悪意」基準を確立した合衆国最高裁判所" loading="lazy" />
+<figcaption>ニューヨーク・タイムズ対サリバン事件（1964年）で「現実の悪意」基準を確立した合衆国最高裁判所<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 救済および損害賠償
 
 | 種類 | 説明 |
@@ -157,6 +168,11 @@ lastUpdated: "2026-03-11"
 **Caroline von Hannover v. Germany（ECHR、2004年および2012年）：** 欧州人権裁判所は、ドイツの裁判所がECHR第8条に基づくモナコのカロリーヌ王女の私生活への権利を十分に保護しなかったと判断し、パパラッチ写真の公表が一般的関心事項に関する議論に寄与していないと認定した。この判決はドイツにプライバシーと報道の自由の均衡に対するアプローチの見直しを促した。
 
 **トゥホルスキー引用事件（BVerfG、1995年）：** 連邦憲法裁判所は、「兵士は殺人者である」（クルト・トゥホルスキーに帰せられる）という発言が憲法上保護される意見の表明であると判示し、侮辱罪の有罪判決を破棄した。この判決は、公的関心事に関する挑発的かつ誇張的な発言が強い憲法上の保護を享受することを確認した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_1.jpg/1280px-Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_1.jpg" alt="意見表明の自由と人格的名誉の衡量を求めたリュート判決（1958年）のドイツ連邦憲法裁判所" loading="lazy" />
+<figcaption>意見表明の自由と人格的名誉の衡量を求めたリュート判決（1958年）のドイツ連邦憲法裁判所<span class="credit">Killarnee, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 罰則一覧
 
@@ -203,6 +219,11 @@ lastUpdated: "2026-03-11"
 
 **Delfi AS v. Estonia（2015年）：** 大法廷は、インターネットニュースポータルが名誉毀損的な第三者コメントに対する責任を負わされることは第10条に違反しないと判示した。コメントの極端な性質、ユーザーのエンゲージメントから得られる商業的利益、ポータルの不十分なコンテンツモデレーションが考慮された。この判決は米国のセクション230による広範なプラットフォーム免責とは対照的である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### EUデジタルサービス法（2024年）
 
 デジタルサービス法（Regulation (EU) 2022/2065）は2024年2月17日に完全適用となり、ドイツのNetzDGなどの国内プラットフォーム責任の枠組みを置き換えた。名誉毀損に関連する主要規定は以下の通りである。
@@ -214,6 +235,11 @@ lastUpdated: "2026-03-11"
 - **超大規模オンラインプラットフォーム（VLOPs）：** EU域内で月間4,500万人以上のアクティブユーザーを有するプラットフォームは、体系的リスク評価および独立監査を含む追加的義務に服する。
 
 DSAは実体的名誉毀損法を調和するものではない――各加盟国がそれぞれの刑事・民事名誉毀損規定を維持する――が、EU全体にわたるコンテンツモデレーションの統一的手続枠組みを確立している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="欧州委員会本部が置かれるブリュッセルのベルレモン・ビル" loading="lazy" />
+<figcaption>欧州委員会本部が置かれるブリュッセルのベルレモン・ビル<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

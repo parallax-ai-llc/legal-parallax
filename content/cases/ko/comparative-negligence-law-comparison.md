@@ -4,7 +4,8 @@ name: "비교과실: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["불법행위법", "민사소송", "보험법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg"
+imageCredit: "Gerd Eichmann, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Comparative_negligence"
 lastUpdated: "2026-03-11"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-11"
 
 한국 비교과실의 독특한 특징은 법원이 피고가 적극적 항변으로 제기하지 않더라도 직권으로 비교과실을 적용할 수 있다는 점이다. 대법원은 대법원 2007다18883 판결에서 이 원칙을 확인하면서, 비교과실은 당사자가 쟁점을 제기하였는지 여부와 관계없이 법원이 공정하고 적정한 손해배상을 결정함에 있어 고려해야 하는 법률 문제라고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원 청사" loading="lazy" />
+<figcaption>대법원은 2007다18883 판결에서 법원이 피해자의 과실을 직권으로 참작해야 한다는 원칙을 확인했다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 확장된 비교과실 개념
 
 한국 법원은 비교과실 원칙을 원고의 직접적 과실을 넘어 확장하였다:
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-11"
 ### 역사적 발전
 
 Butterfield v. Forrester (1809)에서 유래한 기여과실의 전통적 보통법 원칙은, 원고 자신의 과실이 아무리 미미하더라도 손해 발생에 기여한 경우 원고의 모든 배상을 차단하였다. 이 가혹한 원칙은 20세기부터 점진적으로 폐기되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/The_Earl_Warren_Building_and_Courthouse.jpg/1280px-The_Earl_Warren_Building_and_Courthouse.jpg" alt="캘리포니아주 대법원이 있는 샌프란시스코 얼 워런 빌딩 입구" loading="lazy" />
+<figcaption>샌프란시스코 얼 워런 빌딩에 있는 캘리포니아주 대법원은 Li v. Yellow Cab Co. of California 판결(1975)에서 순수 비교과실 원칙을 채택했다.<span class="credit">Marincyclist, <a href="https://commons.wikimedia.org/wiki/File:The_Earl_Warren_Building_and_Courthouse.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Li v. Yellow Cab Co. of California, 13 Cal.3d 804 (1975):** 캘리포니아 대법원은 기여과실을 폐기하고 순수 비교과실을 사법적으로 채택하였다. Sullivan 대법관은 다음과 같이 기술하였다: "기여과실 원칙의 전부-아니면-전무 접근방식은 과실에 비례하여 책임을 분배하지 못하고 적정한 구제를 제공하지 못한다는 점에서 불공평하다."
 

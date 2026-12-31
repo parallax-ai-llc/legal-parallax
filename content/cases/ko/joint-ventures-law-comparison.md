@@ -4,7 +4,8 @@ name: "합작투자: 국가 간 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "기업·상사법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg"
+imageCredit: "Andersen Pecorone, <a href=\"https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joint_venture"
 lastUpdated: "2026-03-16"
@@ -77,6 +78,11 @@ lastUpdated: "2026-03-16"
 
 **대법원 2013두24471 판결(2015):** 재판부는 두 주요 철강 생산업체 간의 합작투자를 금지한 공정거래위원회의 결정을 확인하면서, 합작투자가 특수강 시장에서 지배적 지위를 창출하고 경쟁을 실질적으로 제한할 것이라고 판단하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="세종시 공정거래위원회 청사" loading="lazy" />
+<figcaption>세종시의 공정거래위원회. 공정거래법상 기업결합으로서 합작투자를 심사한다.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 합작투자 지배구조
 
 한국법은 합작투자 지배구조 설계에 유연성을 제공하나, 상법의 특정 조항은 강행규정이다:
@@ -131,6 +137,11 @@ lastUpdated: "2026-03-16"
 - 출자 당사자 각각의 총자산 또는 연간 순매출이 2,390만 달러 이상(2025년 기준, 매년 조정)
 - 합작투자 지분의 가치가 1억 1,950만 달러 초과(2025년 기준)
 - 설립이 의결권 있는 증권 또는 자산의 "취득"에 해당하는 경우
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Federal_Trade_Commission_Building_3.jpg/1280px-Federal_Trade_Commission_Building_3.jpg" alt="워싱턴 D.C.의 연방거래위원회 본부(Apex Building)" loading="lazy" />
+<figcaption>워싱턴 D.C.의 연방거래위원회(FTC) 본부 Apex Building. FTC와 법무부가 Hart-Scott-Rodino 사전신고 심사를 나누어 맡는다.<span class="credit">Kurt Kaiser, <a href="https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></span></figcaption>
+</figure>
 
 ### CFIUS 심사
 
@@ -209,6 +220,11 @@ lastUpdated: "2026-03-16"
 - **B4-39/21(루프트한자 / ITA항공 합작투자, 2022):** 기업결합 심사 및 카르텔 금지 조항에 따른 항공사 합작투자 평가
 - **B2-96/14(에데카 / 텐겔만 합작투자):** 연방카르텔청 금지 후 장관 허가(Ministererlaubnis) 부여
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Bundeskartellamt%2C_Adenauerallee%2C_Bonn.jpg/1280px-Bundeskartellamt%2C_Adenauerallee%2C_Bonn.jpg" alt="본의 독일 연방카르텔청(Bundeskartellamt)" loading="lazy" />
+<figcaption>본의 독일 연방카르텔청. 경쟁제한방지법(GWB)의 기업결합 규정에 따라 합작투자를 심사한다.<span class="credit">Atelier Ralf Majewska, <a href="https://commons.wikimedia.org/wiki/File:Bundeskartellamt,_Adenauerallee,_Bonn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 외국인투자 심사
 
 **대외경제법(Außenwirtschaftsgesetz, AWG) 및 대외경제법 시행령(Außenwirtschaftsverordnung, AWV):** 2020년 개정 이후 독일은 외국인투자 심사 체제를 상당히 강화하였다:
@@ -285,6 +301,11 @@ EUMR에 따른 기업결합에 해당하지 않는 합작투자는 TFEU 제101�
 **OAO Neftyanaya Kompaniya Yukos v. Russia(신청 번호 14902/04, 유럽인권재판소 대재판부 판결, 2014년 7월 31일):** 합작투자가 아닌 기업 과세에 관한 것이나, 비례적이지 않은 집행 조치를 통한 기업 재산권에 대한 국가의 간섭에 관한 대재판부의 분석은 합작투자 참여자에게 직접적 함의를 갖는다.
 
 **Bosphorus Hava Yollari Turizm ve Ticaret Anonim Şirketi v. Ireland(신청 번호 45036/98, 유럽인권재판소 대재판부 판결, 2005년 6월 30일):** 재판소는 EU법 준수가 협약 준수에 대한 반증 가능한 추정을 창출한다고 확립하였으며("Bosphorus 추정"), 이는 EU 경쟁법 결정이 합작투자 참여자의 재산권에 영향을 미치는 경우에 관련된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

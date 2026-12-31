@@ -4,7 +4,8 @@ name: "住房权：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["宪法", "社会权利", "住房政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/33/Taut_Wilskistrasse_Berlin.jpeg"
+imageCredit: "Gyxmz, <a href=\"https://commons.wikimedia.org/wiki/File:Taut_Wilskistrasse_Berlin.jpeg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_housing"
 lastUpdated: "2026-03-11"
@@ -71,6 +72,11 @@ lastUpdated: "2026-03-11"
 
 1968年《公平住房法》作为1968年《民权法》第八编制定，禁止在住房销售、出租和融资中基于种族、肤色、宗教、性别、国籍、家庭状况和残疾的歧视。联邦最高法院在Texas Department of Housing and Community Affairs v. Inclusive Communities Project, 576 U.S. 519 (2015)中认定，差别影响主张可依据《公平住房法》提出。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Lbjsigningbill.jpg/1280px-Lbjsigningbill.jpg" alt="约翰逊总统签署包含《公平住房法》的1968年《民权法案》。" loading="lazy" />
+<figcaption>约翰逊总统签署包含《公平住房法》的1968年《民权法案》。<span class="credit">Warren K. Leffler, <a href="https://commons.wikimedia.org/wiki/File:Lbjsigningbill.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 联邦住房项目
 
 **公共住房：** 由约3,300个地方公共住房管理局（PHAs）管理，公共住房服务约90万户家庭。公共住房存量自其高峰以来已显著下降，HOPE VI和租赁援助示范（RAD）项目将公共住房改造为混合收入社区。
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-11"
 ### Grants Pass v. Johnson (2024)
 
 在City of Grants Pass v. Johnson, 603 U.S. ___ (2024)中，联邦最高法院以6比3裁定，对无家可归者执行普遍适用的公共露营条例不构成第八修正案下的残忍和非常惩罚。该判决推翻了第九巡回上诉法院在Martin v. Boise (2018)中的裁决，后者认为在没有庇护所可用时将户外睡觉定为犯罪违反第八修正案。Grants Pass判决消除了市政当局执行反露营法律的宪法限制，引发了关于应对无家可归问题方法的新一轮辩论。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="作出格兰茨帕斯市诉约翰逊案（2024年）判决的美国联邦最高法院。" loading="lazy" />
+<figcaption>作出格兰茨帕斯市诉约翰逊案（2024年）判决的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 德国
 
@@ -105,6 +116,11 @@ Mietpreisbremse立法于2015年制定并于2019年和2020年加强，将指定�
 
 柏林州议会于2020年2月制定了《柏林住房租金限制法》（Gesetz zur Mietenbegrenzung im Wohnungswesen in Berlin，Mietendeckel），冻结并在某些情况下降低了柏林全市的住宅租金。联邦宪法法院于2021年4月15日推翻了该法（2 BvF 1/20），认为租赁法的规制（包括租金水平）属于联邦政府依据《基本法》第74条第1款第1项的排他性竞合立法权，联邦层面的Mietpreisbremse已穷尽性地占据了该领域，排除了州级租金管制。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2021年宣布柏林租金上限法无效的联邦宪法法院。" loading="lazy" />
+<figcaption>2021年宣布柏林租金上限法无效的联邦宪法法院。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 社会住房
 
 德国的社会住房存量（Sozialer Wohnungsbau）已从1980年代的约400万套大幅下降至2024年的约110万套，因为受补贴住房的可负担性限制已到期。联邦政府启动了建设攻势（Bau-Offensive），目标为每年建设40万套新住房，其中包括10万套社会住房，但建设数据未能达到这些目标。
@@ -120,6 +136,11 @@ Mietpreisbremse立法于2015年制定并于2019年和2020年加强，将指定�
 ### 欧洲人权法院判例法
 
 **Connors v. United Kingdom (Application No. 66746/01, 2004年)：** 法院认定将一个罗姆人家庭从地方当局大篷车营地驱逐违反了第8条，因为缺乏程序保障且未考虑该家庭的具体情况使干预不成比例。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **McCann v. United Kingdom (Application No. 19009/04, 2008年)：** 大审庭认为，丧失住所是对第8条权利"最极端形式的干预"，要求驱逐的比例性须由独立法庭裁定。
 

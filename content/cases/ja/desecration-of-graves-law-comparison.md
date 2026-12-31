@@ -4,7 +4,8 @@ name: "墓地の冒涜：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "文化遺産法", "葬祭法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/J%C3%BCdischer_Friedhof_Worms-4277.jpg/1280px-J%C3%BCdischer_Friedhof_Worms-4277.jpg"
+imageCredit: "Dietrich Krieger, <a href=\"https://commons.wikimedia.org/wiki/File:J%C3%BCdischer_Friedhof_Worms-4277.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Desecration"
 lastUpdated: "2026-03-11"
@@ -46,6 +47,11 @@ lastUpdated: "2026-03-11"
 ### 文化遺産保護
 
 文化財保護法（문화재보호법）は、歴史的または考古学的に重要な埋葬地に対する追加的保護を規定している。朝鮮王朝の王陵（조선왕릉）の多くはユネスコ世界遺産に指定されており、最高レベルの保護を受けている。同法は指定文化財への無許可の発掘、変更、または損傷を禁止しており、7年以下の懲役または7,000万ウォン以下の罰金を科している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/UNESCO_World_Heritage%2C_Royal_Tombs_of_the_Joseon_Dynasty.jpg/1280px-UNESCO_World_Heritage%2C_Royal_Tombs_of_the_Joseon_Dynasty.jpg" alt="文化遺産として保護されるユネスコ世界遺産・朝鮮王陵" loading="lazy" />
+<figcaption>文化遺産として保護されるユネスコ世界遺産・朝鮮王陵<span class="credit">Jeon Han, <a href="https://commons.wikimedia.org/wiki/File:UNESCO_World_Heritage,_Royal_Tombs_of_the_Joseon_Dynasty.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 葬事等に関する法律
 
@@ -118,6 +124,11 @@ lastUpdated: "2026-03-11"
 
 ユダヤ人墓地の冒涜はドイツにおいて持続的な問題であり、重大な法的・政治的影響を有している。ドイツ・ユダヤ人中央評議会（Zentralrat der Juden in Deutschland）が持続的な事件を記録している。2021年のGeilenkirchen における注目すべき事案では、ユダヤ人の墓にナチのシンボルを冒涜した加害者が第168条（墓地冒涜）と第130条StGB（Volksverhetzung、憎悪扇動）の両方で有罪判決を受け、3年以上の併合刑を宣告された。検察は墓地冒涜とホロコーストの記憶の相互関連性を強調し、そのような行為が民主主義的価値への攻撃を構成すると主張した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Freudental_judenfriedhof_gesch%C3%A4ndet_1.jpg/1280px-Freudental_judenfriedhof_gesch%C3%A4ndet_1.jpg" alt="バーデン＝ヴュルテンベルク州フロイデンタールのユダヤ人墓地で倒された墓石" loading="lazy" />
+<figcaption>バーデン＝ヴュルテンベルク州フロイデンタールのユダヤ人墓地で倒された墓石<span class="credit">Zacharias L., <a href="https://commons.wikimedia.org/wiki/File:Freudental_judenfriedhof_gesch%C3%A4ndet_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 記念物保護法（Denkmalschutzrecht）
 
 ドイツの各ラント（連邦州）は、歴史的に重要な埋葬地に対する追加的保護を規定する独自の記念物保護法（Denkmalschutzgesetze）を維持している。これらの法律は保護された遺跡のあらゆる発掘や改変に許可を要求し、違反に対して行政罰を科している。保護は中世の教会墓地、戦争墓地（Kriegsgräber）、および先史時代の墳墓にまで及ぶ。
@@ -125,6 +136,11 @@ lastUpdated: "2026-03-11"
 ### 戦争墓地（Kriegsgräbergesetz）
 
 1965年の戦争墓地維持法（Gesetz über die Erhaltung der Gräber der Opfer von Krieg und Gewaltherrschaft, Gräbergesetz）は、戦争と暴力支配の犠牲者の墓に特別な保護を規定している。ドイツ戦争墓地管理協会（Volksbund Deutsche Kriegsgräberfürsorge e.V.）は46ヶ国で約832の戦争墓地を維持している。戦争墓地の冒涜にはStGB第168条に基づく刑事罰とGräbergesetzに基づく行政上の帰結の両方が伴う。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Bitburg_%28Eifel%29%3B_Soldatenfriedhof_und_Kriegsgr%C3%A4berst%C3%A4tte_Kolmesh%C3%B6he_a.jpg/1280px-Bitburg_%28Eifel%29%3B_Soldatenfriedhof_und_Kriegsgr%C3%A4berst%C3%A4tte_Kolmesh%C3%B6he_a.jpg" alt="ドイツ戦没者墓地法で保護されるビットブルクのコルメスヘーエ戦没者墓地" loading="lazy" />
+<figcaption>ドイツ戦没者墓地法で保護されるビットブルクのコルメスヘーエ戦没者墓地<span class="credit">Colling-architektur, <a href="https://commons.wikimedia.org/wiki/File:Bitburg_(Eifel);_Soldatenfriedhof_und_Kriegsgr%C3%A4berst%C3%A4tte_Kolmesh%C3%B6he_a.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## ECHR・EU
 
@@ -137,6 +153,11 @@ ECHRは複数の条約条文を通じて墓地の冒涜を検討してきた：
 **Elli Poluhas Dödsbo v. Sweden (Application No. 61564/00, 2006)：** 裁判所は、亡き夫の遺体の発掘・移転に関する寡婦の要請を国家が拒否した事案を検討した。違反は認定しなかったが、埋葬および遺体の取扱いに関する事項が第8条の範囲に含まれることを確認した。
 
 **Sabanchiyeva and Others v. Russia (Application No. 38450/05, 2013)：** 裁判所は、ロシア当局が武装勢力容疑者の遺体を埋葬のために家族に返還することを拒否した事案で第8条違反を認定した。裁判所は死者を埋葬する権利が私生活および家族生活の尊重の権利の一側面であることを強調した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU枠組み決定2008/913/JHA
 

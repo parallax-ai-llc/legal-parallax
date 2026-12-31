@@ -4,7 +4,8 @@ name: "臨床試験規制：多法域間法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["医療法", "医薬品規制", "研究倫理"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Paul_Ehrlich_Institut_building_Langen_-_2022-05-16.jpg/1280px-Paul_Ehrlich_Institut_building_Langen_-_2022-05-16.jpg"
+imageCredit: "Wvdp, <a href=\"https://commons.wikimedia.org/wiki/File:Paul_Ehrlich_Institut_building_Langen_-_2022-05-16.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Clinical_trial"
 lastUpdated: "2026-03-11"
@@ -105,6 +106,11 @@ FDAのインフォームド・コンセント要件には以下の開示が含�
 
 EU CTRの下では、臨床試験の申請はCTISを通じて提出され、報告加盟国（科学的・医学的側面について）及び各関係加盟国（倫理及び被験者の権利を含む国内的側面について）が共同で審査する。ドイツの手続き：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Bonn_BfArM_2010-09.JPG/1280px-Bonn_BfArM_2010-09.JPG" alt="ボンの連邦医薬品医療機器研究所（BfArM）の建物" loading="lazy" />
+<figcaption>ボンの BfArM は医薬品の治験申請について科学的なパートI評価を行い、生物製剤とワクチンはパウル・エールリッヒ研究所が担当する。<span class="credit">Leit, <a href="https://commons.wikimedia.org/wiki/File:Bonn_BfArM_2010-09.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - **第I部審査（科学的）：** BfArM（医薬品）またはPEI（ワクチンを含む生物製剤）が実施。審査期間：45日（複雑な場合は91日に延長可能）。
 - **第II部審査（国内的）：** 管轄倫理委員会が実施し、インフォームド・コンセント、被験者募集、研究者の資格、及び施設の適合性を扱う。審査期間：45日。
 
@@ -143,15 +149,30 @@ CTRは最も包括的な超国家的臨床試験枠組みを代表する：
 
 EMAはEU全体の臨床試験監督を調整し、EudraCTデータベース（現在CTISに統合）を維持し、GCP査察を実施し、スポンサーに科学的助言を提供する。EMAのヒト用医薬品委員会（CHMP）は臨床試験のエビデンスに基づき販売承認申請を評価する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/2020_European_Medicines_Agency.jpg/1280px-2020_European_Medicines_Agency.jpg" alt="アムステルダムの欧州医薬品庁本部の看板" loading="lazy" />
+<figcaption>アムステルダムの欧州医薬品庁（EMA）は臨床試験情報システム（CTIS）を運営し、EU 全域の GCP 査察を調整している。<span class="credit">Ceescamel, <a href="https://commons.wikimedia.org/wiki/File:2020_European_Medicines_Agency.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 欧州評議会――オビエド条約
 
 **第16条――研究対象者の保護：** ヒトを対象とする研究は以下の条件を満たす場合にのみ実施できる。ヒトを対象としない同等の有効性を持つ代替手段がないこと、リスクが潜在的利益に比して不均衡でないこと、研究計画が管轄機関により承認されていること、被験者が特定の同意を与えていること、及び研究からの撤退がいつでも可能であること。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="ストラスブールの欧州評議会本部パレ・ド・ルーロップ" loading="lazy" />
+<figcaption>欧州評議会のオビエド条約と2005年の生物医学研究に関する追加議定書は、人を対象とする研究の欧州共通基準を定めている。<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **生物医学研究に関する追加議定書（2005年）：** オビエド条約のこの議定書は研究倫理審査、インフォームド・コンセント、及び被験者保護に関する詳細な要件を定めており、EUを超える欧州評議会全域の枠組みを提供する。
 
 ### 欧州人権裁判所
 
 **Hristozov and Others v. Bulgaria (Applications Nos. 47039/11 and 358/12, 2012年11月13日判決)：** 末期がん患者が承認されていない実験的薬剤へのアクセスをブルガリアが拒否したことを争った。裁判所は第2条または第8条の違反を認めず、国家は実験的治療へのアクセスの規制において広い裁量の余地を享受し、規制枠組み（臨床試験要件を含む）は健康保護という正当な目的に資すると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの裁判所は Hristozov and Others v. Bulgaria（2012年）で、未承認の試験薬の使用を認めなかったブルガリアの措置に条約違反はないと判断した。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 裁判所は、個人の自律性（末期患者が実験的治療を試みる権利）と規制的保護（管理された臨床試験を通じたエビデンスに基づく評価の要件）との間の緊張関係を認めた。この緊張関係はコンパッショネート・ユース、トライ・トゥ・ライト法制、及びアダプティブ試験設計に関する継続的な議論の中心にある。
 

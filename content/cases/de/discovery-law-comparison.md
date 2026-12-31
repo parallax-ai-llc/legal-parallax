@@ -4,7 +4,8 @@ name: "Zivilprozessuale Beweiserhebung und Offenlegung: Rechtsvergleichung"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Zivilprozessrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/CICR-ICRC-PublicArchives_HQ-Geneva_RomanDeckert09062020.jpg/1280px-CICR-ICRC-PublicArchives_HQ-Geneva_RomanDeckert09062020.jpg"
+imageCredit: "RomanDeckert, <a href=\"https://commons.wikimedia.org/wiki/File:CICR-ICRC-PublicArchives_HQ-Geneva_RomanDeckert09062020.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Discovery_(law)"
 lastUpdated: "2026-03-16"
@@ -41,6 +42,11 @@ Das südkoreanische Beweissystem folgt der civil-law-Tradition mit gerichtlich k
 - **Artikel 344(2) (Allgemeine Vorlagepflicht):** In der Reform von 2002 hinzugefügt, begründet diese Bestimmung eine allgemeine Pflicht zur Vorlage von Urkunden mit Ausnahme von: Urkunden mit Informationen über die strafrechtliche Verantwortlichkeit des Inhabers oder eines nahen Angehörigen, Berufsgeheimnissen (Anwalt, Arzt usw.), ausschließlich internen Urkunden zur eigenen Verwendung des Inhabers und Urkunden, die der Amtsverschwiegenheit unterliegen.
 
 **Entscheidung des Obersten Gerichtshofs 2006Da22852 (2007):** Der Gerichtshof legte die Ausnahme für "ausschließlich interne" Urkunden weit aus und entschied, dass im normalen Geschäftsverlauf erstellte Urkunden, die für den Streit relevant und nicht ausschließlich für den internen Entscheidungsprozess des Inhabers erstellt wurden, der zwangsweisen Vorlage unterliegen können.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Der Oberste Gerichtshof Südkoreas in Seocho-gu, Seoul" loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Südkoreas in Seocho-gu, Seoul<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Auskunftsersuchen (사실조회)
 
@@ -98,6 +104,11 @@ Die Änderungen der Federal Rules von 2006 befassten sich formell mit elektronis
 
 **Zubulake v. UBS Warburg LLC (S.D.N.Y. 2003-2004):** Die Reihe von fünf Entscheidungen von Richterin Scheindlin etablierte grundlegende Prinzipien für E-Discovery, einschließlich der Pflicht zur Aufbewahrung potenziell relevanter Beweise, sobald ein Rechtsstreit vernünftigerweise zu erwarten ist, der Verteilung der Kosten für die Wiederherstellung unzugänglicher elektronischer Daten und des Umfangs der Litigation-Hold-Pflicht.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg" alt="Ein Serverraum; elektronisch gespeicherte Informationen prägen heute die US-Discovery" loading="lazy" />
+<figcaption>Ein Serverraum; elektronisch gespeicherte Informationen prägen heute die US-Discovery<span class="credit">BalticServers.com, <a href="https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Discovery-Missbrauch und Verhältnismäßigkeit
 
 Der Discovery-Missbrauch ist ein anhaltendes Anliegen. Die Änderungen von 2015 betonten die Verhältnismäßigkeit als Reaktion auf die steigenden Kosten der modernen Discovery. Schlüsselreformen umfassten:
@@ -132,6 +143,11 @@ Deutschland folgt dem Beibringungsgrundsatz, nach dem jede Partei die Verantwort
 
 Deutsche Gerichte lehnen konsequent Anträge ab, die "Beweisausforschung" (fishing expeditions) ähneln -- breit gefasste Anträge, die darauf abzielen, unbekannte Beweise aufzudecken. Die ersuchende Partei muss die gesuchten Urkunden konkret identifizieren und darlegen, warum sie relevant sind. Der BGH entschied in der Entscheidung III ZR 163/08 (2009), dass § 142 ZPO keine Urkundenvorlageanträge ermächtigt, die darauf abzielen, einer Partei zu ermöglichen, Ansprüche zu substantiieren, die sie noch nicht beweisen kann.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="Der Bundesgerichtshof in Karlsruhe" loading="lazy" />
+<figcaption>Der Bundesgerichtshof in Karlsruhe<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Beweise von Dritten
 
 **§ 142 Abs. 1 ZPO** gilt auch für Dritte, jedoch können Dritte die Vorlage aus Gründen ablehnen, die für Zeugen gelten, einschließlich Berufsgeheimnis und Selbstbelastungsfreiheit. Dritte können auch unzumutbare Belastung geltend machen.
@@ -164,6 +180,11 @@ Das Haager Übereinkommen über die Beweisaufnahme im Ausland in Zivil- oder Han
 
 **Societe Nationale Industrielle Aerospatiale v. U.S. District Court, 482 U.S. 522 (1987):** Der U.S. Supreme Court entschied, dass das Haager Beweisübereinkommen nicht das ausschließliche Mittel zur Erlangung von Beweisen von ausländischen Prozessparteien vor US-Gerichten darstellt. Gerichte können die Federal Rules of Civil Procedure direkt anwenden, obwohl das Übereinkommen als Option in Betracht gezogen werden sollte. Diese Entscheidung schuf eine erhebliche Spannung zwischen US-amerikanischen und europäischen Ansätzen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Evidence_Convention.png/1280px-Evidence_Convention.png" alt="Vertragsstaaten des Haager Beweisaufnahmeübereinkommens (1970)" loading="lazy" />
+<figcaption>Vertragsstaaten des Haager Beweisaufnahmeübereinkommens (1970)<span class="credit">L.tak, <a href="https://commons.wikimedia.org/wiki/File:Evidence_Convention.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### EU-Beweisaufnahmeverordnung (Verordnung (EU) 2020/1783)
 
 In Ablösung der Verordnung (EG) Nr. 1206/2001 begründet die aktuelle Beweisaufnahmeverordnung ein vereinfachtes Verfahren für die Beweisaufnahme zwischen EU-Mitgliedstaaten:
@@ -180,6 +201,11 @@ In Ablösung der Verordnung (EG) Nr. 1206/2001 begründet die aktuelle Beweisauf
 **Niderost-Huber gegen die Schweiz, Beschwerde Nr. 18990/91, Urteil vom 18. Februar 1997:** Der Gerichtshof entschied, dass das Recht auf ein kontradiktorisches Verfahren nach Artikel 6 verlangt, dass die Parteien Zugang zu allen Beweisen und Stellungnahmen haben, die dem Gericht vorgelegt werden und seine Entscheidung beeinflussen können.
 
 **Regner gegen die Tschechische Republik [GK], Beschwerde Nr. 35289/11, Urteil vom 19. September 2017:** Die Große Kammer befasste sich mit Beschränkungen der Beweisoffenlegung aus Gründen der nationalen Sicherheit und entschied, dass eine Nichtoffenlegung zwar gerechtfertigt sein kann, aber ausreichende Verfahrensgarantien zum Schutz der Interessen der Partei bestehen müssen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU-Richtlinie über den Schutz von Geschäftsgeheimnissen
 

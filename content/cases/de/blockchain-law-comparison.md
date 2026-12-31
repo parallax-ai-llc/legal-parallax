@@ -4,7 +4,8 @@ name: "Blockchain und Smart Contracts: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Technologierecht", "Finanzregulierung", "Vertragsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Physical_bitcoin_statistic_coin.JPG/1280px-Physical_bitcoin_statistic_coin.JPG"
+imageCredit: "AntanaCoins, <a href=\"https://commons.wikimedia.org/wiki/File:Physical_bitcoin_statistic_coin.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Smart_contract"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Blockchain und Smart Contracts (블록체인/스마트계약) -- verteilte Ledge
 
 Südkorea hat sich von einem Beinahe-Verbot von Initial Coin Offerings (ICOs) im Jahr 2017 zu einem der entwickeltsten Regulierungsrahmen für virtuelle Vermögenswerte in Asien entwickelt.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Upbit_Entrence.jpg/1280px-Upbit_Entrence.jpg" alt="Eingang der Kryptobörse Upbit in Seoul" loading="lazy" />
+<figcaption>Eingang von Upbit, Koreas größter Börse für virtuelle Vermögenswerte; Börsen müssen sich nach dem Gesetz über besondere Finanztransaktionen registrieren und das Nutzerschutzgesetz von 2024 einhalten.<span class="credit">Altostratus, <a href="https://commons.wikimedia.org/wiki/File:Upbit_Entrence.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Virtual Asset User Protection Act (가상자산 이용자 보호법):** Im Juli 2023 von der Nationalversammlung erlassen und seit dem 19. Juli 2024 in Kraft, etabliert dieses Gesetz umfassenden Anlegerschutz für Transaktionen mit virtuellen Vermögenswerten:
 
 - **Verbot von Marktmanipulation:** Das Gesetz verbietet unfaire Handelspraktiken einschließlich Marktmanipulation, Insiderhandel und Preismanipulation virtueller Vermögenswerte und spiegelt damit Verbote des Wertpapierrechts wider. Verstöße können mit Freiheitsstrafen bis zu lebenslang für Gewinne über 5 Mrd. KRW geahndet werden.
@@ -54,6 +60,11 @@ Das koreanische Recht hat keine spezifische Smart-Contract-Gesetzgebung, erkennt
 ### Rechtlicher Rahmen
 
 Der regulatorische Ansatz der Vereinigten Staaten zu Blockchain und Krypto-Vermögenswerten ist durch sich überschneidende Behördenzuständigkeiten und laufende Gesetzgebungsbemühungen zur Schaffung eines umfassenden Rahmens gekennzeichnet.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="Hauptsitz der US-Börsenaufsicht SEC" loading="lazy" />
+<figcaption>Sitz der SEC in Washington, die viele Token nach dem Howey-Test als Wertpapiere einstuft, wie im Verfahren SEC v. Ripple Labs.<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **SEC-Zuständigkeit -- Wertpapiereinstufung:** Die SEC wendet den Howey-Test (SEC v. W.J. Howey Co., 328 U.S. 293, 1946) an, um zu bestimmen, ob ein digitaler Vermögenswert einen "Investment Contract" (und damit ein Wertpapier) darstellt. Der Test prüft, ob eine Geldinvestition in ein gemeinsames Unternehmen mit Gewinnerwartung vorliegt, die hauptsächlich aus den Bemühungen anderer abgeleitet wird.
 
@@ -83,6 +94,11 @@ Bundesgesetzgebung zu Stablecoins war eine Priorität, wobei das Clarity for Pay
 
 Deutschland hat einen proaktiven, blockchainfreundlichen Regulierungsansatz innerhalb des EU-Rahmens verfolgt.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Bafin_Frankfurt.jpg/1280px-Bafin_Frankfurt.jpg" alt="Gebäude der BaFin in Frankfurt am Main" loading="lazy" />
+<figcaption>Die BaFin in Frankfurt erteilt Erlaubnisse für das Kryptoverwahrgeschäft nach dem KWG und ist die zuständige deutsche Behörde nach MiCA.<span class="credit">Asdrubal, <a href="https://commons.wikimedia.org/wiki/File:Bafin_Frankfurt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Gesetz über elektronische Wertpapiere (eWpG, 2021):** Das am 10. Juni 2021 erlassene eWpG erlaubt die Begebung von Inhaberschuldverschreibungen und Fondsanteilen als elektronische Wertpapiere, die in einem Kryptowertpapierregister auf einem verteilten Ledger geführt werden. Dies beseitigt die Erfordernis einer physischen Wertpapierurkunde und ermöglicht eine vollständig digitale Wertpapierbegebung. Das eWpG war die erste bedeutende europäische Rechtsvorschrift, die DLT-basierte Wertpapierbegebungen zuließ.
 
 **BaFin-Kryptolizenzierung:** Deutschland gehörte zu den ersten EU-Jurisdiktionen, die ein eigenes Lizenzregime für kryptobezogene Aktivitäten etablierten. Das Kreditwesengesetz (KWG) wurde 2020 geändert, um das Kryptoverwahrgeschäft als regulierte Finanzdienstleistung aufzunehmen, die einer BaFin-Genehmigung bedarf. Bis 2025 hatte die BaFin über 30 kryptobezogene Lizenzen erteilt.
@@ -104,6 +120,11 @@ Mit der vollständigen Anwendbarkeit von MiCA ab dem 30. Dezember 2024 hat Deuts
 MiCA, am 9. Juni 2023 angenommen und seit dem 30. Dezember 2024 vollständig anwendbar, schafft den weltweit ersten umfassenden Regulierungsrahmen für Krypto-Vermögenswerte:
 
 **Anwendungsbereich:** MiCA erfasst Krypto-Vermögenswerte, die nicht bereits als Finanzinstrumente reguliert sind, einschließlich Utility Token, vermögenswertereferenzierter Token (ARTs) und E-Geld-Token (EMTs). Sie erfasst keine NFTs (sofern sie nicht der Definition von Krypto-Vermögenswerten entsprechen), DeFi-Protokolle (in zukünftiger Regulierung zu behandeln) oder Krypto-Vermögenswerte, die als Finanzinstrumente nach MiFID II qualifiziert sind.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Hemicycle_of_the_European_Parliament%2C_Strasbourg_2023_002.jpg/1280px-Hemicycle_of_the_European_Parliament%2C_Strasbourg_2023_002.jpg" alt="Plenarsaal des Europäischen Parlaments in Straßburg" loading="lazy" />
+<figcaption>Das Europäische Parlament in Straßburg verabschiedete im April 2023 die Verordnung über Märkte für Kryptowerte (MiCA).<span class="credit">Sebastian Wallroth, <a href="https://commons.wikimedia.org/wiki/File:Hemicycle_of_the_European_Parliament,_Strasbourg_2023_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Genehmigung von Krypto-Vermögenswertdienstleistern (CASP):** CASPs müssen eine Genehmigung von der zuständigen Behörde ihres Heimatmitgliedstaats erhalten. Genehmigungsanforderungen umfassen Governance-Vereinbarungen, Aufsichtsrechtliche Schutzvorkehrungen, Verwahrungspflichten, Beschwerdeverfahren und das Management von Interessenkonflikten.
 

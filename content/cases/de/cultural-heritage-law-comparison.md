@@ -4,7 +4,8 @@ name: "Schutz des Kulturerbes: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Unterhaltungsrecht", "Kulturgüterrecht", "Internationales Recht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Benin_Bronzes%2C_Horniman_Museum.jpg/1280px-Benin_Bronzes%2C_Horniman_Museum.jpg"
+imageCredit: "Photograph by Mike Peel ( www.mikepeel.net )., <a href=\"https://commons.wikimedia.org/wiki/File:Benin_Bronzes,_Horniman_Museum.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cultural_heritage"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Das Recht zum Schutz des Kulturerbes umfasst die rechtlichen Rahmen für die Ide
 
 Südkoreas Schutzsystem für Kulturerbe spiegelt sowohl das reiche kulturelle Erbe des Landes als auch die traumatischen Verluste während der japanischen Kolonialherrschaft (1910-1945) und des Koreakriegs (1950-1953) wider.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg/1280px-Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg" alt="Thronhalle Geunjeongjeon im Gyeongbokgung-Palast in Seoul" loading="lazy" />
+<figcaption>Das Gelände des Gyeongbokgung-Palasts in Seoul ist nach dem Kulturgüterschutzgesetz von 1962 als historische Stätte ausgewiesen.<span class="credit">Basile Morin, <a href="https://commons.wikimedia.org/wiki/File:Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Cultural Heritage Protection Act (문화재보호법, 1962):** Dieses umfassende Gesetz legt die Klassifizierung, Ausweisung, Verwaltung und den Schutz materiellen und immateriellen Kulturerbes fest. Die Cultural Heritage Administration (문화재청, CHA) unter dem Ministerium für öffentliche Verwaltung und Inneres dient als primäre Regulierungsbehörde.
 
 **Klassifizierungssystem:**
@@ -50,6 +56,11 @@ Südkoreas Schutzsystem für Kulturerbe spiegelt sowohl das reiche kulturelle Er
 ### Rückführungsbemühungen
 
 Südkorea ist eines der aktivsten Länder bei der Verfolgung der Rückführung von Kulturgut, das während der Kolonialzeit und danach entfernt wurde.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Exterior_of_the_National_Museum_of_Korea_in_Seoul.jpg/1280px-Exterior_of_the_National_Museum_of_Korea_in_Seoul.jpg" alt="Außenansicht des Nationalmuseums von Korea in Seoul" loading="lazy" />
+<figcaption>Die 297 Oekyujanggak-Bände, die 2011 im Rahmen einer verlängerbaren Leihe von der Bibliothèque nationale de France zurückkehrten, befinden sich im Nationalmuseum von Korea.<span class="credit">Ethan Doyle White, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_the_National_Museum_of_Korea_in_Seoul.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Wesentliche Rückführungsfälle:**
 - **Königliche Joseon-Protokolle (조선왕조의궤, 2011):** 1.205 Bände königlicher Protokolle der Joseon-Dynastie wurden von Japan nach diplomatischen Verhandlungen und einem bilateralen Abkommen von 2010 zurückgegeben, das mit dem hundertjährigen Jubiläum der japanischen Annexion Koreas zusammenfiel.
@@ -132,6 +143,11 @@ Der Schutz des Kulturerbes liegt nach dem Grundgesetz primär in der Zuständigk
 ### EGMR-Rechtsprechung
 
 **Beyeler/Italien (Große Kammer, Beschw.-Nr. 33202/96, 2000):** Der Gerichtshof stellte eine Verletzung von Artikel 1 des Protokolls 1 fest, als Italien ein Vorkaufsrecht über ein vom Beschwerdeführer erworbenes Van-Gogh-Gemälde ausübte. Der Gerichtshof entschied, dass der Schutz des Kulturerbes zwar ein legitimes Ziel ist, das einen Eingriff in Eigentumsrechte rechtfertigt, der Eingriff jedoch verhältnismäßig sein muss, und dass das Verhalten der Behörden (jahrelange Verzögerung des Vorkaufs, während sie von der Wertsteigerung des Gemäldes profitierten) unverhältnismäßig war.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>In Beyeler v. Italy (2000) sah die Große Kammer in Italiens verzögerter Ausübung des Vorkaufsrechts an einem Van-Gogh-Gemälde einen unverhältnismäßigen Eingriff in das Eigentum.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Kozacioglu/Türkei (Große Kammer, Beschw.-Nr. 2334/03, 2009):** Der Gerichtshof stellte eine Verletzung von Artikel 1 des Protokolls 1 fest, als die Enteignungsentschädigung für ein eingetragenes historisches Gebäude den zusätzlichen kulturellen Wert des Gebäudes nicht widerspiegelte. Der Gerichtshof entschied, dass die Entschädigung in einem angemessenen Verhältnis zum vollen Wert der Liegenschaft, einschließlich ihrer kulturellen Bedeutung, stehen muss.
 

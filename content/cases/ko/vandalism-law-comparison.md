@@ -4,7 +4,8 @@ name: "기물 파손: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "재산범죄", "공공질서"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Berlin_2006_graffiti_railway.jpg/1280px-Berlin_2006_graffiti_railway.jpg"
+imageCredit: "Smiley.toerist, <a href=\"https://commons.wikimedia.org/wiki/File:Berlin_2006_graffiti_railway.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vandalism"
 lastUpdated: "2026-03-11"
@@ -51,6 +52,11 @@ lastUpdated: "2026-03-11"
 ### 주요 판례
 
 **경복궁 낙서 사건(2023):** 2023년 12월, 18세 남성과 17세 여성이 한국의 대표적 조선시대 궁궐이자 최고 국보인 경복궁의 영추문과 주변 담장에 약 30미터의 낙서를 스프레이 페인트로 칠했다. 다음 날, 별도의 인물이 궁전 담벽에 추가로 4미터의 낙서를 남겼다. 용의자들은 지정문화재에 글씨를 쓰거나, 그림을 그리거나, 조각하는 것을 금지하는 문화재보호법 제82조의3에 따라 수사를 받았다. 한국문화재청은 복원 비용에 대한 보상을 구하는 민사소송을 제기했으며, 최종적으로 약 1억 5천만 원(약 11만 5천 달러)에 달했다. 이 사건은 문화재 보안과 문화재 기물 파손 처벌의 적정성에 관한 전국적 논쟁을 촉발했다.[^1]
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Namdaemun_2008_fire-01.jpg/1280px-Namdaemun_2008_fire-01.jpg" alt="2008년 방화 직후의 서울 숭례문(남대문)" loading="lazy" />
+<figcaption>창경궁 훼손으로 기소된 전력이 있는 사람의 2008년 방화로 소실된 국보 제1호 숭례문.<span class="credit">hojusaram, <a href="https://commons.wikimedia.org/wiki/File:Namdaemun_2008_fire-01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **낙서와 예술 논쟁(2019):** 기물 파손으로서의 낙서와 예술적 표현으로서의 낙서 사이의 경계에 관해 한국에서 중요한 법적, 문화적 논란이 일어났다. 이 사건은 형법 제366조와 예술의 자유에 대한 헌법적 보호 사이의 긴장을 부각했으며, 법원은 일반적으로 타인의 재산에 무단으로 낙서를 하는 것은 예술적 의도와 관계없이 형사상 재물손괴에 해당한다고 판시했다.[^2]
 
@@ -149,6 +155,11 @@ lastUpdated: "2026-03-11"
 3. 공공 소장품에 보관되거나 공개 전시된 예술, 학문 또는 상업 물품
 4. 공공 유틸리티에 기여하거나 공공 도로, 장소 또는 시설의 미화에 기여하는 물품
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Graffiti-train-DSF.jpg/1280px-Graffiti-train-DSF.jpg" alt="베를린 S-Bahn 열차의 그라피티" loading="lazy" />
+<figcaption>베를린 S-Bahn 차량의 그라피티. 독일 법원은 대중교통 차량 낙서를 공공시설 손괴로 본다.<span class="credit">Naomir, <a href="https://commons.wikimedia.org/wiki/File:Graffiti-train-DSF.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **(2)** 무단 외관 변경(제303조 제2항과 동일)은 제304조 대상 물품에도 적용된다.
 
 #### 제305조 -- 건물 파괴(Zerstoerung von Bauwerken)
@@ -170,6 +181,11 @@ lastUpdated: "2026-03-11"
 ### 주요 판례
 
 **BVerfG, 낙서 입법 결정(2005-2006):** 새로 제정된 제303조 제2항의 합헌성이 기본법(Grundgesetz) 제103조 제2항에 따른 법적 명확성 원칙(Bestimmtheitsgrundsatz) 위반을 이유로 도전받았다. 비평가들은 "단순히 사소하지 않은" 및 "단순히 일시적이지 않은" 등의 용어가 허용될 수 없을 정도로 모호하다고 주장했다. 이 입법은 법원이 해당 용어가 재물손괴에 관한 확립된 판례를 참고하여 충분히 정의되었다고 판단하면서 합헌 심사를 통과했다.[^7]
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/BGH_-_Palais_1.JPG/1280px-BGH_-_Palais_1.JPG" alt="카를스루에의 독일 연방대법원(BGH)" loading="lazy" />
+<figcaption>독일 형사사건 최고법원인 카를스루에의 연방대법원(Bundesgerichtshof).<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_1.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **KG Berlin, 2014년 4월 28일 결정((4) 161 Ss 47/14):** 베를린 항소법원(Kammergericht)은 StGB 제304조에 따른 대중교통 차량에 대한 낙서를 다루었다. 법원은 대중교통 차량에 스프레이 페인트를 칠하는 행위가 공공 유틸리티에 기여하는 물품의 손괴에 해당한다고 판시했는데, 이는 청소 요구가 정상적인 유지보수 일정 이상으로 차량을 운행에서 제외해야 하는 상황을 초래하여 공공 기능을 저해하기 때문이다.[^8]
 
@@ -224,6 +240,11 @@ ECHR에는 기물 파손을 범죄화하는 구체적 규정이 없다. 재판�
 ### 주요 판례
 
 **Oneryildiz v. Turkey, App. No. 48939/99 (대재판부, 2004):** 의도적 기물 파손이 아닌 폭발로 인해 발생했지만, 이 대재판부 판결은 재산 보호를 위한 국가 의무에 관한 기본 원칙을 확립했다. 재판소는 제1의정서 제1조가 예방 조치와 규제 체계를 포함하여 재산을 보호하기 위한 적절한 조치를 취할 적극적 의무를 국가에 부과한다고 판시했다. 재판소는 시영 폐기물 부지에서의 예측 가능한 메탄 폭발로부터 신청인의 주거를 보호하지 못함으로써 터키가 제1의정서 제1조를 위반했다고 판단했다. 이 판결은 불법 건축물도 협약에 의해 보호되는 "소유물"에 해당할 수 있음을 확립했다.[^10]
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 대법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Blecic v. Croatia, App. No. 59532/00 (대재판부, 2006):** 대재판부는 제1의정서 제1조에 따른 "소유물"의 범위를 다루면서, 이 개념이 공식적인 법적 소유권을 넘어서는 광범위한 재산 이익을 포괄한다는 것을 확인했다. 이 판결은 국가가 형사적 간섭으로부터의 보호를 포함하여 재산 이익에 대한 적절한 보호를 제공해야 한다는 점을 강화했다.[^11]
 

@@ -4,7 +4,8 @@ name: "学生权利：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["教育法", "宪法", "青少年权利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Mary_and_John_Tinker_show_black_armbands.jpg/1280px-Mary_and_John_Tinker_show_black_armbands.jpg"
+imageCredit: "UPI, <a href=\"https://commons.wikimedia.org/wiki/File:Mary_and_John_Tinker_show_black_armbands.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Students%27_rights"
 lastUpdated: "2026-03-11"
@@ -73,6 +74,11 @@ lastUpdated: "2026-03-11"
 
 美国的学生权利主要源于最高法院解释的宪法条款，并由联邦法律补充。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Bong_Hits_for_Jesus.jpg/1280px-Bong_Hits_for_Jesus.jpg" alt="Morse v. Frederick案(2007年)中引发争议的“Bong Hits 4 Jesus”横幅。" loading="lazy" />
+<figcaption>Morse v. Frederick案(2007年)中引发争议的“Bong Hits 4 Jesus”横幅。<span class="credit">Mlschafer at en.wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bong_Hits_for_Jesus.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 里程碑性最高法院判决
 
 **Tinker v. Des Moines Independent Community School District, 393 U.S. 503 (1969)：** 学生佩戴黑色臂章抗议越战并被停学。法院认为学生在学校保留第一修正案权利，除非表达"实质性和实质上干扰[ed]学校运作中适当纪律的要求"。该案确立了学生是宪法下"人"，具有学校必须尊重的权利的基础原则。
@@ -108,6 +114,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国的学生权利由《基本法》和16个州的学校法（Schulgesetze）管辖。基本法第7(1)条将整个学校系统置于国家监督（Schulaufsicht）之下，但这一权力受学生基本权利的限制。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院。该院认为学校规则同样受学生基本权利和议会保留原则的约束。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院。该院认为学校规则同样受学生基本权利和议会保留原则的约束。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 宪法保护
 
@@ -149,6 +160,11 @@ lastUpdated: "2026-03-11"
 ### 第一议定书第2条——受教育权
 
 "任何人都不应被拒绝受教育的权利。在国家行使其在教育和教学方面所承担的任何职能时，应尊重父母确保此种教育和教学符合他们自己的宗教和哲学信念的权利。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧洲人权法院的审判庭。Campbell and Cosans v. UK案(1982年)承认在学校纪律中应尊重父母的信念。" loading="lazy" />
+<figcaption>欧洲人权法院的审判庭。Campbell and Cosans v. UK案(1982年)承认在学校纪律中应尊重父母的信念。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ECHR对该条款作了广泛解释：
 

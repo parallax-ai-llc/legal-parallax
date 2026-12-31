@@ -4,7 +4,8 @@ name: "Fischereirechte: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Energierecht", "Seerecht", "Umweltregulierung"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Bundesarchiv_Bild_183-80805-0024%2C_Wismar%2C_Hafen%2C_Fischkutter.jpg"
+imageCredit: "Jürgen Sindermann, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-80805-0024,_Wismar,_Hafen,_Fischkutter.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fishing_rights"
 lastUpdated: "2026-03-11"
@@ -154,6 +155,11 @@ Die EU-IUU-Verordnung etabliert ein dreistufiges System zur Behandlung der IUU-F
 - **Rote Karte:** Identifizierung als nicht kooperierendes Land, wodurch Einfuhrverbote ausgelöst werden
 - **Grüne Karte:** Entfernung von der Warnliste nach zufriedenstellenden Reformen
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission" loading="lazy" />
+<figcaption>Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 Zu den Ländern, die gelbe Karten erhalten haben, gehören Südkorea (2013, aufgehoben 2015), Thailand (2015, aufgehoben 2019), Vietnam (2017, zum Stand 2026 weiterhin gelb) und Kamerun (2021).
 
 ### EMRK-Eigentumsrechte und Fischerei
@@ -163,6 +169,11 @@ Zu den Ländern, die gelbe Karten erhalten haben, gehören Südkorea (2013, aufg
 **Alatulkkila v. Finnland (Beschwerde Nr. 33538/96, 2005):** Der Gerichtshof stellte fest, dass durch historische Privilegien oder langjährige Nutzung etablierte Fischereirechte als Besitz geschützt sind und dass der Eingriff des Staates in diese Rechte den Verhältnismäßigkeitstest erfüllen muss.
 
 **Brosset-Triboulet v. Frankreich (Große Kammer, 2010):** Obwohl es sich in erster Linie um einen Eigentumsfall über Bauwerke im maritimen öffentlichen Bereich handelte, befasste sich das Urteil mit dem Umfang der Eigentumsrechte in Küsten- und Meeresgebieten, mit Implikationen für gewohnheitsrechtliche Rechte von Fischereigemeinschaften.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

@@ -4,7 +4,8 @@ name: "Bestechung und Korruption: Rechtsvergleichende Analyse"
 date: "2025-02-14"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Strafrecht", "Korruptionsbekämpfung"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Korea_Candlelight_Protest_04.jpg/1280px-Korea_Candlelight_Protest_04.jpg"
+imageCredit: "Jirangmoon, <a href=\"https://commons.wikimedia.org/wiki/File:Korea_Candlelight_Protest_04.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bribery"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ Nach dem Kim-Young-ran-Gesetz sind die Tatbestandsmerkmale erheblich erweitert:
 
 **Korruptionsskandal um Präsidentin Park Geun-hye (2016-2021):** Präsidentin Park Geun-hye wurde im Dezember 2016 ihres Amtes enthoben und im März 2017 entfernt, nachdem bekannt wurde, dass sie und ihre Vertraute Choi Soon-sil etwa 77,4 Mrd. Won von großen Konglomeraten, darunter Samsung, im Austausch für politische Gefälligkeiten gefordert und erhalten hatten. Samsung-Erbe Lee Jae-yong wurde verurteilt, an von Choi kontrollierte Organisationen Bestechungsgelder im Austausch für die staatliche Unterstützung einer Unternehmensfusion gezahlt zu haben. Park wurde wegen Anklagen einschließlich Bestechung, Amtsmissbrauch, Nötigung und Verrat staatlicher Geheimnisse verurteilt und zunächst zu 24 Jahren Freiheitsstrafe verurteilt, später vom Obersten Gerichtshof auf 20 Jahre angepasst. Sie wurde im Dezember 2021 von Präsident Moon Jae-in begnadigt.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="Gebäude des Verfassungsgerichts Koreas in Seoul" loading="lazy" />
+<figcaption>Das Verfassungsgericht Koreas bestätigte am 10. März 2017 einstimmig die Amtsenthebung von Präsidentin Park Geun-hye.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **Korruptionsfall Lee Myung-bak (2018-2022):** Der ehemalige Präsident Lee Myung-bak wurde im März 2018 wegen Bestechung, Veruntreuung und Steuerhinterziehung verhaftet. Er wurde verurteilt, etwa 5,4 Millionen Dollar an Bestechungsgeldern von Samsung angenommen zu haben, einschließlich eines mutmaßlichen Austauschs, bei dem Lee dem Samsung-Vorsitzenden Lee Kun-hee (der wegen Veruntreuung und Steuerhinterziehung verurteilt worden war) im Gegenzug für Zahlungen eine Präsidentschaftsbegnadigung gewährte. Es wurde auch festgestellt, dass Lee seine Eigentümerschaft an dem Autoteilehersteller DAS unter den Namen von Verwandten verschleiert und 24 Mrd. Won aus dem Unternehmen veruntreut hatte. Er wurde zunächst zu 15 Jahren Freiheitsstrafe verurteilt, die der Oberste Gerichtshof im Berufungsverfahren im Oktober 2020 auf 17 Jahre erhöhte. Er wurde von Präsident Yoon Suk-yeol im Dezember 2022 begnadigt.
 
 ## Vereinigte Staaten
@@ -65,6 +71,11 @@ Die Vereinigten Staaten verwenden einen mehrschichtigen gesetzlichen Ansatz zur 
 - **Foreign Corrupt Practices Act (FCPA, 15 U.S.C. §§ 78dd-1 ff.):** Erlassen 1977 nach SEC-Untersuchungen nach Watergate, die hunderte Millionen Dollar an Bestechungsgeldern aufdeckten, die US-Unternehmen an ausländische Beamte gezahlt hatten. Der FCPA enthält zwei Hauptbestimmungen: (1) Antibestechungsbestimmungen, die Zahlungen an ausländische Amtsträger zum Zweck der Erlangung oder Beibehaltung von Geschäften verbieten, und (2) Buchführungsbestimmungen, die börsennotierte Unternehmen verpflichten, korrekte Bücher und Aufzeichnungen sowie angemessene interne Buchhaltungskontrollen zu führen.
 - **Honest Services Fraud (18 U.S.C. § 1346):** Definiert "Schema oder Kunstgriff zum Betrug" nach den Postal- und Wire-Fraud-Gesetzen so, dass Schemata zur Vorenthaltung des immateriellen Rechts auf ehrliche Dienstleistungen erfasst werden. Nach der Entscheidung des Supreme Court in Skilling v. United States (2010) wurde dieses Gesetz auf Schemata beschränkt, die Bestechungsgelder oder Schmiergelder beinhalten.
 - **Foreign Extortion Prevention Act (FEPA, 2023):** Kriminalisiert die Nachfrageseite ausländischer Bestechung, indem es zu einem Bundesverbrechen wird, wenn ausländische Amtsträger Bestechungsgelder von mit den Vereinigten Staaten verbundenen Stellen fordern oder annehmen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Robert_F._Kennedy_Department_of_Justice_Building%2C_Washington%2C_D.C.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building%2C_Washington%2C_D.C.jpg" alt="Gebäude des US-Justizministeriums in Washington" loading="lazy" />
+<figcaption>Das US-Justizministerium in Washington setzt gemeinsam mit der SEC den Foreign Corrupt Practices Act durch.<span class="credit">Pelajanela, <a href="https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building,_Washington,_D.C.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Tatbestandsmerkmale
 
@@ -98,6 +109,11 @@ Für Honest Services Fraud nach § 1346:
 **Siemens AG FCPA-Vergleich (2008):** Der deutsche Industriekonzern Siemens AG zahlte zusammen 1,6 Mrd. USD an Geldbußen und Disgorgement an US-amerikanische und europäische Behörden, nachdem er ein jahrzehntelanges Muster der Zahlung von Bestechungsgeldern in Höhe von etwa 1,4 Mrd. USD an Regierungsbeamte weltweit zur Sicherung öffentlicher Aufträge eingestanden hatte. Dies bleibt eine der größten FCPA-Vollstreckungsmaßnahmen der Geschichte.
 
 **Odebrecht/Petrobras-Skandal (2016):** Das brasilianische Bauunternehmen Odebrecht S.A. und das petrochemische Unternehmen Braskem S.A. bekannten sich schuldig und stimmten zu, zusammen 3,5 Mrd. USD an Strafen an Behörden in den Vereinigten Staaten, Brasilien und der Schweiz zu zahlen, in dem das DOJ als den größten Fall ausländischer Bestechung in der Geschichte beschrieb. Das Schema beinhaltete die Zahlung von etwa 788 Mio. USD an Bestechungsgeldern an Regierungsbeamte in 12 Ländern.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Petrobras_Headquarters%2C_Rio_de_Janeiro.jpg/1280px-Petrobras_Headquarters%2C_Rio_de_Janeiro.jpg" alt="Petrobras-Zentrale in Rio de Janeiro" loading="lazy" />
+<figcaption>Die Petrobras-Zentrale in Rio de Janeiro; der Odebrecht-Petrobras-Bestechungsskandal endete 2016 in einem weltweiten FCPA-Vergleich über die Rekordsumme von 3,5 Milliarden Dollar.<span class="credit">Edmund Nigel Gall, <a href="https://commons.wikimedia.org/wiki/File:Petrobras_Headquarters,_Rio_de_Janeiro.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **McDonnell v. United States (2016):** Der Supreme Court schränkte einstimmig die Definition der "Amtshandlung" für Zwecke der Bundesbestechung ein und hob die Verurteilung des ehemaligen Gouverneurs von Virginia, Bob McDonnell, auf. Der Gerichtshof entschied, dass das Vereinbaren eines Treffens, das Anrufen eines anderen Amtsträgers oder die Ausrichtung einer Veranstaltung allein keine "Amtshandlung" darstellt, sondern stattdessen eine formelle Ausübung staatlicher Macht in einer bestimmten Frage oder Angelegenheit erfordert.
 
@@ -136,7 +152,17 @@ Das deutsche Recht kennt keine Ausnahme für Beschleunigungszahlungen. Zahlungen
 
 **Siemens-Korruptionsskandal (2006-2008):** Der Siemens-Bestechungsskandal bleibt der bedeutendste deutsche Antikorruptionsfall. Untersuchungen ergaben, dass Siemens jahrzehntelang ein systematisches Praktizieren der Bestechung ausländischer Amtsträger zur Gewinnung von Aufträgen in Telekommunikation, Energieerzeugung, Verkehr und Medizintechnik unterhalten hatte. In Deutschland zahlte Siemens etwa 395 Mio. EUR an Geldbußen und Disgorgement, die von der Münchner Staatsanwaltschaft verhängt wurden. Mehrere ehemalige Führungskräfte wurden strafrechtlich verfolgt, darunter das ehemalige Vorstandsmitglied und spätere Siemens-CEO Heinrich von Pierer, der sich mit dem Unternehmen für 5 Mio. EUR verglich.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Siemens_AG_-_Corporate_Headquarters%2C_Munich_01.jpg/1280px-Siemens_AG_-_Corporate_Headquarters%2C_Munich_01.jpg" alt="Siemens-Konzernzentrale in München" loading="lazy" />
+<figcaption>Die Siemens-Zentrale in München; der Bestechungsskandal 2006–2008 kostete das Unternehmen in Deutschland rund 395 Millionen Euro an Geldbußen und Gewinnabschöpfung.<span class="credit">Álvaro de la Paz Franco, <a href="https://commons.wikimedia.org/wiki/File:Siemens_AG_-_Corporate_Headquarters,_Munich_01.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **Volkswagen-Betriebsratsbestechungsfall (2008):** Der ehemalige Volkswagen-Personalvorstand Peter Hartz wurde verurteilt, etwa 2,6 Mio. EUR an unzulässigen Zahlungen an den Vorsitzenden des VW-Betriebsrats genehmigt zu haben, einschließlich der Finanzierung von Reisen mit Prostituierten und der Zahlung überhöhter Gehälter an die brasilianische Mätresse des Betriebsratsvorsitzenden, die in die VW-Gehaltsliste aufgenommen worden war. Hartz erhielt eine zweijährige Bewährungsstrafe und eine Geldstrafe von 576.000 EUR.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Wolfsburg%2C_Volkswagenwerk_--_2009_--_0822.jpg/1280px-Wolfsburg%2C_Volkswagenwerk_--_2009_--_0822.jpg" alt="Volkswagenwerk in Wolfsburg" loading="lazy" />
+<figcaption>Das Volkswagenwerk in Wolfsburg; der Betriebsratsfall von 2008 betraf unzulässige Zahlungen an Arbeitnehmervertreter.<span class="credit">Dietmar Rabich, <a href="https://commons.wikimedia.org/wiki/File:Wolfsburg,_Volkswagenwerk_--_2009_--_0822.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Europäischer Rahmen
 

@@ -4,7 +4,8 @@ name: "종교의 자유: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["헌법", "인권", "종교의 자유"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/K%C3%B6lner_Dom_von_Osten.jpg/1280px-K%C3%B6lner_Dom_von_Osten.jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_von_Osten.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_religion"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-11"
 
 대한민국에서 가장 중요한 종교의 자유 소송은 양심적 병역거부에 관한 것이었다. 병역법에 따라 모든 남성 국민은 의무 군복무 대상이다. 수십 년간 양심적 병역거부자 -- 주로 여호와의 증인 -- 는 체계적으로 투옥되었으며, 대한민국은 여러 시점에서 전 세계 나머지 국가를 합한 것보다 더 많은 수감된 양심적 병역거부자를 보유하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="서울의 헌법재판소 청사" loading="lazy" />
+<figcaption>서울의 헌법재판소 청사<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 헌법재판소는 2004년(2002헌가1)과 2011년에 대체복무 조항의 부재에 대한 병역법의 합헌성을 처음에 인정하였다. 그러나 2018년 6월 28일의 획기적 결정(2011헌바379)에서 재판소는 입장을 변경하여, 대체복무 옵션의 부재가 양심의 자유(제19조)를 과도하게 제한하여 헌법에 위반된다고 판시하였다. 재판소는 대체 민간복무를 제공하는 것이 진지한 종교적 및 양심적 신앙을 수용하면서도 국가의 방위 필요를 충분히 충족시킬 수 있다고 판단하였다.
 
 이 결정에 따라 대체역의 편입 및 복무 등에 관한 법률이 2019년 12월 제정되어 2020년 1월 1일부터 시행되었다. 대체복무는 일반 군복무의 18-21개월에 비해 36개월의 교정시설 복무를 요구한다.
@@ -70,6 +76,11 @@ lastUpdated: "2026-03-11"
 | Fulton v. City of Philadelphia | 2021 | 동성 커플 인증에 대한 위탁기관의 종교적 반대 보호 |
 | Kennedy v. Bremerton School District | 2022 | 코치의 경기 후 기도 보호; 역사적 관행 접근법이 Lemon 대체 |
 | 303 Creative v. Elenis | 2023 | 웹 디자이너가 표현의 자유를 이유로 동성결혼 웹사이트 제작 거부 가능 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 종교자유회복법(RFRA)
 
@@ -112,6 +123,11 @@ StGB 제166조(Beschimpfung von Bekenntnissen, Religionsgesellschaften und Welta
 **S.A.S. v. France (Application No. 43835/11, 대재판부, 2014):** 대재판부는 공공장소에서의 전면 안면가림 금지에 관한 프랑스법을 인정하면서, 동 금지가 "함께 살기"(vivre ensemble)의 조건 보호라는 정당한 목적을 추구한다는 프랑스 정부의 주장을 수용하였다.
 
 **Bayatyan v. Armenia (Application No. 23459/03, 대재판부, 2011):** 대재판부는 기존 판례법을 번복하고 제9조가 양심적 병역거부자의 군복무 거부 권리를 보호한다고 판시하면서, 아르메니아가 복무를 거부한 여호와의 증인을 투옥한 것이 협약을 위반한다고 판단하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="유럽인권재판소 법정" loading="lazy" />
+<figcaption>유럽인권재판소 법정<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU 체계
 

@@ -4,7 +4,8 @@ name: "Jury System: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Procedure", "Constitutional Law", "Judicial Administration"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/The_Jury_%281861%29.jpg/1280px-The_Jury_%281861%29.jpg"
+imageCredit: "John Morgan, <a href=\"https://commons.wikimedia.org/wiki/File:The_Jury_(1861).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jury_trial"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ This advisory mechanism was a deliberate constitutional compromise. The Constitu
 
 The Constitutional Court of Korea upheld the constitutionality of the citizen participation system in a 2015 decision, finding that the advisory nature of jury verdicts did not violate the constitutional right to a trial by judges. The Court emphasized that the system enhances judicial transparency and public trust without displacing professional adjudication.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="Constitutional Court of Korea building in Seoul" loading="lazy" />
+<figcaption>The Constitutional Court of Korea, which upheld the citizen participation trial system with its advisory jury verdicts.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Participation Statistics
 
 Since implementation in 2008, citizen participation trials have been requested in a growing number of cases, though they remain a small fraction of total criminal proceedings. The Supreme Court of Korea reported that approximately 2,500 citizen participation trials were conducted between 2008 and 2024, with conviction rates comparable to bench trials. The acquittal rate in citizen participation trials has been marginally higher than in bench trials, prompting scholarly debate about the system's impact on prosecutorial standards.
@@ -67,6 +73,11 @@ The United States maintains the most extensive jury trial system in the world, r
 **Sixth Amendment (1791):** "In all criminal prosecutions, the accused shall enjoy the right to a speedy and public trial, by an impartial jury of the State and district wherein the crime shall have been committed." The Supreme Court incorporated this right against the states in Duncan v. Louisiana, 391 U.S. 145 (1968), holding that the right to a jury trial in criminal cases is "fundamental to the American scheme of justice."
 
 **Seventh Amendment (1791):** "In suits at common law, where the value in controversy shall exceed twenty dollars, the right of trial by jury shall be preserved." This right has not been incorporated against the states, and state civil jury trial rights derive from state constitutions.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Jury_box_in_the_courtroom_of_the_Van_Buren_County_Courthouse_in_Clinton%2C_Arkansas.jpg/1280px-Jury_box_in_the_courtroom_of_the_Van_Buren_County_Courthouse_in_Clinton%2C_Arkansas.jpg" alt="Empty jury box in a county courtroom in Clinton, Arkansas" loading="lazy" />
+<figcaption>A jury box in the Van Buren County Courthouse in Clinton, Arkansas. The Sixth and Seventh Amendments guarantee jury trial in criminal and many civil cases.<span class="credit">Brandonrush, <a href="https://commons.wikimedia.org/wiki/File:Jury_box_in_the_courtroom_of_the_Van_Buren_County_Courthouse_in_Clinton,_Arkansas.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></span></figcaption>
+</figure>
 
 ### Key Supreme Court Jurisprudence
 
@@ -108,6 +119,11 @@ Germany abandoned the traditional jury system (Schwurgerichte) in 1924 during th
 | Schwurgericht (Assize Court) | 3 professional judges + 2 Schöffen | Murder, manslaughter, and other capital offenses |
 | Handelskammer (Commercial Chamber) | 1 professional judge + 2 commercial lay judges | Commercial disputes |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Landgericht_-_Schwurgerichtssaal_-_Richtertisch_jh.jpg/1280px-Landgericht_-_Schwurgerichtssaal_-_Richtertisch_jh.jpg" alt="Judges’ bench in the Schwurgericht courtroom of the Bremen court building" loading="lazy" />
+<figcaption>The judges’ bench in the Schwurgericht courtroom of the court building at Domsheide, Bremen. Since 1924 German assize courts have been mixed panels of professional judges and Schöffen.<span class="credit">Godewind, <a href="https://commons.wikimedia.org/wiki/File:Landgericht_-_Schwurgerichtssaal_-_Richtertisch_jh.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Lay Judges (Schöffen)
 
 Schöffen are selected from lists compiled by municipal councils for four-year terms. Candidates must be German citizens between 25 and 69 years of age. Unlike American jurors who are selected for individual cases, Schöffen serve regular sessions throughout their term. They have full voting rights equal to professional judges on questions of both guilt and sentencing. Conviction requires a two-thirds majority of the full panel (including both professional judges and Schöffen), meaning that in a Schöffengericht (one professional judge plus two Schöffen), both Schöffen could theoretically outvote the professional judge on acquittal.
@@ -135,6 +151,11 @@ The landmark case concerning jury systems under the ECHR is Taxquet v. Belgium (
 - However, when a state chooses to employ a jury system, the proceedings must satisfy Article 6 fairness requirements.
 - Unreasoned general verdicts are not automatically incompatible with Article 6, but sufficient procedural safeguards must exist to allow the accused to understand the basis for conviction.
 - Such safeguards may include precise questions put to the jury, adequate jury instructions, and the availability of appellate review.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>A courtroom of the European Court of Human Rights, which in Taxquet v. Belgium (2010) examined whether unreasoned jury verdicts satisfy Article 6.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### Judge v. United Kingdom (2011)
 

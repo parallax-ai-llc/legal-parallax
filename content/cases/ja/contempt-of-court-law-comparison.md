@@ -4,7 +4,8 @@ name: "法廷侮辱：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["刑事法", "裁判手続", "司法権限"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg/1280px-Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg"
+imageCredit: "Joe Gratz, <a href=\"https://commons.wikimedia.org/wiki/File:Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Contempt_of_court"
 lastUpdated: "2026-03-11"
@@ -57,6 +58,11 @@ lastUpdated: "2026-03-11"
 
 **大法院判決2007정모3：** 大法院は第61条に基づく裁判長の法廷警察権の範囲を明確にし、この権限が手続の公正かつ秩序ある遂行に不可欠な司法権の固有の属性であるが、法定の限度内で行使されなければならないことを確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの韓国大法院庁舎" loading="lazy" />
+<figcaption>韓国大法院は2007JeongMo3決定で、裁判長の法廷警察権を司法権に内在する権限としつつ、抑制的に行使すべきものとした。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **憲法裁判所決定（第61条について）（2014年）：** 憲法裁判所は略式拘留権限の合憲性を審査し、正式な刑事手続を経ない拘留は無罪推定の下で懸念を生じさせるものの、即時抗告の権利を含む適切な手続的保障が維持される限り、法廷秩序を維持するための差し迫った必要性により憲法上正当化されると判示した。
 
 ## 米国
@@ -89,6 +95,11 @@ lastUpdated: "2026-03-11"
 
 **International Union, United Mine Workers v. Bagwell, 512 U.S. 821 (1994)：** バージニア州裁判所がストライキ中に差止命令に違反したとして全米鉱山労働者組合に6,400万ドル超の表面上強制的な罰金を科した。最高裁判所はこれらの非補償的罰金は刑事的性質のものであり、陪審裁判を含む刑事手続の保護を必要とすると判示した。本判決は、複雑な差止命令違反に対する多額の非補償的侮辱罰金の課徴は一般に刑事手続を必要とすることを確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="夕暮れの合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>合衆国最高裁はUnited Mine Workers v. Bagwell判決（1994年）で、名目上は強制的な6,400万ドルの制裁金が実質的に刑事的性格を有し、陪審審理を要すると判断した。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Bloom v. Illinois, 391 U.S. 194 (1968)：** 最高裁判所は刑事侮辱はあらゆる根本的な点において犯罪であり、重大な侮辱罪（6ヶ月を超える潜在的拘禁を伴うもの）は修正第6条に基づく陪審裁判の権利を有すると判示した。
 
 **Cooke v. United States, 267 U.S. 517 (1925)：** 裁判所は、略式裁定は間接侮辱――裁判所の直接の面前外で発生するもの――には不適切であると判示した。弁護士とその依頼人が裁判官の公平性を非難する書簡を提出したとして投獄されたケースである。裁判所は差し戻し、間接侮辱には通知、審理、および完全な刑事手続の保護が必要であることを確立した。
@@ -102,6 +113,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツはアングロ・アメリカの伝統に匹敵する統一的な「法廷侮辱」（Missachtung des Gerichts）の法理を認めていない。代わりに、ドイツ法は法廷内の不当行為および裁判所命令への不遵守を、それぞれ独自の手続規則および刑罰構造を持つ複数の異なる法的手段を通じて対処している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Berlin_Landgericht_courtroom.jpg/1280px-Berlin_Landgericht_courtroom.jpg" alt="ベルリン地方裁判所の歴史的な法廷" loading="lazy" />
+<figcaption>ドイツの裁判長は一般的な法廷侮辱権限ではなく、裁判所構成法178条の秩序金（Ordnungsgeld）や秩序拘禁といった法定の措置によって法廷の秩序を維持する。<span class="credit">PetrusSilesius, <a href="https://commons.wikimedia.org/wiki/File:Berlin_Landgericht_courtroom.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **GVG第178条（法廷内不当行為――Ungebuehr）：** 裁判所構成法（Gerichtsverfassungsgesetz）第178条は法廷秩序を維持するための主要な手段を提供している。裁判期日中に「不当行為」（Ungebuehr）を行った当事者、被告人、証人、鑑定人、または無関係の者に対し、裁判所は最大1,000ユーロの秩序金（Ordnungsgeld）または最大1週間の秩序拘留（Ordnungshaft）を即時に命じることができる。秩序金を科す場合、裁判所は同時に、罰金が徴収できない場合にどの程度まで拘留に代替できるかを決定しなければならない。決定は、無関係の者については裁判長単独で、当事者およびその他の関係者については合議体によって行われる。制裁を科す前に、関係者に対し聴聞および弁明・謝罪の機会が与えられなければならない。
 
@@ -154,6 +170,11 @@ lastUpdated: "2026-03-11"
 ### 主要判例
 
 **Sunday Times v. United Kingdom (No. 1), App. No. 6538/74 (1979)：** サンデー・タイムズ紙はサリドマイド災害の和解交渉に関する記事を掲載し、係属中の訴訟を「予断する」ものとしてイギリスの法廷侮辱法に基づき差止命令を受けた。欧州人権裁判所は、差止命令は「法律によって規定されて」おり司法権威の維持という正当な目的を追求するものであるが、公衆が論争の余地のない公共的関心事項に関する情報を受ける重大な利益を有していたため、「民主主義社会において必要」ではなかったと判示した。本判決は、報道を制限する侮辱法は厳格に正当化され、狭く調整されなければならないことを確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>欧州人権裁判所はSunday Times v. United Kingdom判決（1979年）で、サリドマイド訴訟の報道を差し止めた英国の法廷侮辱法に基づく命令が条約10条に違反すると判断した。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Kyprianou v. Cyprus, App. No. 73797/01（大法廷、2005年）：** キプロスの弁護士が反対尋問中に裁判所が無礼と見なした発言をしたとして5日間の拘禁刑を言い渡された。大法廷は第10条（表現の自由）および第6条（公正な裁判）の双方の違反を認定した。裁判所は、弁護士の発言によって個人的に不快感を覚えた裁判官自身が侮辱の審理を公平に行うことはできないとし、拘禁は「当該弁護士個人のみならず弁護士という職業全体に萎縮効果」をもたらす不釣り合いな制裁であると判示した。
 

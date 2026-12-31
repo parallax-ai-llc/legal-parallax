@@ -4,7 +4,8 @@ name: "食料支援プログラム：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["社会福祉", "食料安全保障", "公的扶助法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Deputy_Secretary_Kathleen_Merrigan_helps_launch_Wireless_EBT_at_Baltimore_Farmers%27_Market_and_Bazaar_%2820120708-OSEC-LSC-0040%29.jpg/1280px-Deputy_Secretary_Kathleen_Merrigan_helps_launch_Wireless_EBT_at_Baltimore_Farmers%27_Market_and_Bazaar_%2820120708-OSEC-LSC-0040%29.jpg"
+imageCredit: "USDAgov, <a href=\"https://commons.wikimedia.org/wiki/File:Deputy_Secretary_Kathleen_Merrigan_helps_launch_Wireless_EBT_at_Baltimore_Farmers%27_Market_and_Bazaar_(20120708-OSEC-LSC-0040).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Food_bank"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の食料支援システムは、人間の尊厳に値する最低限の生活水準の憲法的保障を基軸とする包括的な社会的セーフティネットの中で運営されている。大韓民国憲法第34条（대한민국 헌법 제34조）はすべての国民が人間の尊厳に値する生活を営む権利を有し、国は社会福祉の増進に努めなければならないと規定している。この憲法上の委任は相互に連関するいくつかの法律を通じて実施されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/A_South_Korean_school_lunch.jpg/1280px-A_South_Korean_school_lunch.jpg" alt="学校給食法に基づいて提供される韓国の学校給食" loading="lazy" />
+<figcaption>学校給食法に基づいて提供される韓国の学校給食<span class="credit">570cjk, <a href="https://commons.wikimedia.org/wiki/File:A_South_Korean_school_lunch.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **国民基礎生活保障法（국민기초생활보장법）：** 1999年9月7日に制定され2000年10月1日に施行されたこの法律は、1961年の生活保護法（생활보호법）を置き換えた。同法は所得が定められた基準を下回る個人および世帯に対して、食料を含む最低限の生存支援を受ける法的に執行可能な権利を定めている。生計給与（생계급여）は認定所得が中央生活保障委員会（중앙생활보장위원회）が毎年決定する中央値所得の30%未満の世帯に提供される。2024年における単身世帯の生計給与基準は月額約713,102ウォンに設定された。
 
@@ -107,6 +113,11 @@ COVID-19パンデミックは緊急食料支援の大幅な拡大を促した。
 
 **BVerfG、2019年11月5日判決（1 BvL 7/16）――制裁判決：** 裁判所は基準需要額の30%を超える給付制裁は違憲であると判示した。最低生存水準を脅かすためである。この判決は雇用要件への不遵守に対する罰として食料関連給付をどの程度まで削減できるかを制限することにより、食料安全保障に直接影響を与えた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="カールスルーエのドイツ連邦憲法裁判所" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### ターフェル（フードバンク）ネットワーク
 
 1993年に設立され米国のフードバンクモデルに触発されたDeutsche Tafel e.V.のネットワークは、約60,000人のボランティアが運営する970以上のターフェル（食料配給センター）で構成されている。ターフェルは小売業者、生産者、レストランから余剰食品を回収し、約200万人に名目的な費用（通常1回あたり1～2ユーロ）で配布している。ターフェルは一般慈善法（Gemeinnützigkeitsrecht）の下で運営され、租税基本法（Abgabenordnung、AO）第52条に基づく免税団体として認定されている。フードバンクの運営を規律する特別な連邦法は存在しない。
@@ -132,6 +143,11 @@ Regulation (EU) 2016/791はEU学校果物・野菜・牛乳スキームを設立
 ### 欧州人権裁判所
 
 ECHRは食料に対する明示的な権利を含んでいない。しかし、裁判所はいくつかの条約規定を通じて食料安全保障を間接的に取り扱ってきた：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所(人権宮)" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所(人権宮)<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第3条（非人道的または品位を傷つける取扱いの禁止）：** M.S.S. v. Belgium and Greece (Application No. 30696/09, Grand Chamber Judgment of January 21, 2011)において、裁判所はギリシャが庇護希望者に食料へのアクセスを含む適切な生活条件を提供しなかったことが第3条に違反すると認定した。申請者は食料を含む基本的ニーズを満たす手段がないまま数か月間極端な貧困の中で生活していた。裁判所は申請者の基本的ニーズを満たさなかったギリシャ当局の不作為が品位を傷つける取扱いに該当すると判示した。
 

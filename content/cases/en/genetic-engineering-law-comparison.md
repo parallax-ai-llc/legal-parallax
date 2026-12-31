@@ -4,7 +4,8 @@ name: "Genetic Engineering: Cross-Jurisdictional Comparison"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Comparative Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/DNA_Overview.png/500px-DNA_Overview.png"
+imageCredit: "Michael Ströck (mstroeck), <a href=\"https://commons.wikimedia.org/wiki/File:DNA_Overview.png\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Regulation_of_genetic_engineering"
 lastUpdated: "2026-03-11"
@@ -19,6 +20,11 @@ Genetic engineering law -- encompassing the regulation of genetically modified o
 ### Legal Framework
 
 South Korea's genetic engineering regulatory regime involves multiple agencies and statutes:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Dolly_the_Sheep_National_Museum_of_Scotland.jpg/1280px-Dolly_the_Sheep_National_Museum_of_Scotland.jpg" alt="Dolly the sheep, the first mammal cloned from an adult cell (1996), now at the National Museum of Scotland." loading="lazy" />
+<figcaption>Dolly the sheep, the first mammal cloned from an adult cell (1996), now at the National Museum of Scotland.<span class="credit">Sgerbic, <a href="https://commons.wikimedia.org/wiki/File:Dolly_the_Sheep_National_Museum_of_Scotland.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 | Legislation | Scope | Enforcing Authority |
 |------------|-------|-------------------|
@@ -46,6 +52,11 @@ Key provisions of the Bioethics and Biosafety Act:
 ### Notable Cases
 
 **Hwang Woo-suk Stem Cell Fraud (2004-2006):** Professor Hwang Woo-suk of Seoul National University published two landmark papers in Science claiming to have created human embryonic stem cells through somatic cell nuclear transfer. Both papers were found to be fabricated. Hwang was convicted of embezzlement and bioethics violations in 2009 and sentenced to two years imprisonment (suspended). The scandal led to significant strengthening of the Bioethics and Biosafety Act and the establishment of more rigorous research oversight mechanisms.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Hwang_Woo-suk.jpg/960px-Hwang_Woo-suk.jpg" alt="Hwang Woo-suk in 2004, before his stem cell research was exposed as fraudulent." loading="lazy" />
+<figcaption>Hwang Woo-suk in 2004, before his stem cell research was exposed as fraudulent.<span class="credit">MBC PD수첩, <a href="https://commons.wikimedia.org/wiki/File:Hwang_Woo-suk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **GM Rice Field Trials Controversy (2011-2014):** Field trials of genetically modified rice varieties developed by the Rural Development Administration (RDA) faced strong opposition from environmental groups and organic farmers. The controversy contributed to South Korea's cautious approach to GM crop cultivation -- as of 2025, no GM crops are commercially cultivated in South Korea, though the country is one of the world's largest importers of GM soybeans, corn, and canola for food and feed use.
 
@@ -80,6 +91,11 @@ The United States regulates genetic engineering through the Coordinated Framewor
 ### Notable Cases
 
 **Diamond v. Chakrabarty, 447 U.S. 303 (1980):** The Supreme Court held 5-4 that a genetically modified bacterium capable of breaking down crude oil was patentable subject matter under 35 U.S.C. section 101. Chief Justice Burger wrote that Congress intended patentable subject matter to include "anything under the sun that is made by man." This landmark decision opened the door to patenting of genetically modified organisms and was foundational to the commercial biotechnology industry.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="The U.S. Supreme Court, which decided Diamond v. Chakrabarty (1980) and Myriad Genetics (2013) on patenting life and genes." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which decided Diamond v. Chakrabarty (1980) and Myriad Genetics (2013) on patenting life and genes.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Association of Molecular Pathology v. Myriad Genetics, 569 U.S. 576 (2013):** The Supreme Court held unanimously that naturally occurring DNA segments are products of nature and not patent-eligible merely because they have been isolated. However, complementary DNA (cDNA), which is synthetically created, remains patent-eligible. The decision established important boundaries for genetic engineering intellectual property.
 
@@ -131,6 +147,11 @@ Key GenTG provisions:
 
 **BVerfG, 1 BvF 2/05 (November 24, 2010):** The Federal Constitutional Court upheld the constitutionality of the GenTG, including the co-existence provisions (sections 16a-16d) and the strict liability regime (sections 32, 36a-36c). The applicant (the state of Saxony-Anhalt) argued that the liability provisions disproportionately restricted the freedom of agricultural practice. The Court found the provisions justified by the legislature's legitimate aim of protecting organic and conventional farming from GMO contamination, and consistent with the precautionary principle.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="The Federal Constitutional Court in Karlsruhe, which upheld the Genetic Engineering Act in 2010 (1 BvF 2/05)." loading="lazy" />
+<figcaption>The Federal Constitutional Court in Karlsruhe, which upheld the Genetic Engineering Act in 2010 (1 BvF 2/05).<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BVL Suspension of MON 810 (2009):** The Federal Office for Consumer Protection and Food Safety (BVL) invoked the safeguard clause under Directive 2001/18/EC to suspend the cultivation of MON 810 maize in Germany, citing new scientific evidence of potential environmental risks to certain butterfly species and aquatic organisms. The decision was upheld by the European General Court.
 
 **Prosecution of Unauthorized GMO Release:** German authorities have prosecuted several cases of unauthorized release of GMOs. Penalties have included fines and, in more serious cases involving deliberate circumvention of containment requirements, criminal prosecution under section 39 GenTG with sentences of up to three years imprisonment.
@@ -174,6 +195,11 @@ Establishes traceability requirements throughout the food and feed chain. Operat
 ### Key Case Law
 
 **CJEU, Case C-528/16, Confedration paysanne v. Premier ministre (July 25, 2018):** The landmark ruling establishing that organisms obtained through new mutagenesis techniques (including CRISPR-Cas9) are GMOs under Directive 2001/18/EC. The Court held that the mutagenesis exemption in Annex I B applies only to techniques with a "long safety record" that have been "conventionally used in a number of applications." New gene editing techniques do not meet these criteria and are therefore subject to full GMO regulation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="The Court of Justice of the European Union, which held in 2018 that gene-edited organisms are GMOs (Case C-528/16)." loading="lazy" />
+<figcaption>The Court of Justice of the European Union, which held in 2018 that gene-edited organisms are GMOs (Case C-528/16).<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **CJEU, Case C-442/09, Bablok v. Freistaat Bayern (September 6, 2011):** The Court held that honey containing pollen from GM maize MON 810 constitutes a food "produced from GMOs" within the meaning of Regulation (EC) No. 1829/2003 and must therefore be authorized before it can be placed on the market. This decision had significant implications for beekeepers near GM crop fields and strengthened the case for strict co-existence measures.
 
@@ -267,6 +293,11 @@ Synthetic biology -- the design and construction of new biological parts, device
 ### Agricultural Biotechnology and Global Trade
 
 Divergent regulatory approaches to GMOs and gene-edited organisms create significant international trade friction:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Golden_Rice.jpg/1280px-Golden_Rice.jpg" alt="Golden Rice (left) beside ordinary white rice; the beta-carotene-enriched crop is a test case for agricultural biotechnology rules." loading="lazy" />
+<figcaption>Golden Rice (left) beside ordinary white rice; the beta-carotene-enriched crop is a test case for agricultural biotechnology rules.<span class="credit">International Rice Research Institute (IRRI), <a href="https://commons.wikimedia.org/wiki/File:Golden_Rice.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 - The EU's strict regulation of gene-edited organisms (following Case C-528/16) puts it at odds with major agricultural exporters including the United States, Canada, Argentina, Brazil, and Australia, all of which have adopted more permissive approaches to gene-edited organisms that do not contain foreign DNA.
 - South Korea, as a major food importer, faces practical challenges in distinguishing between gene-edited and conventionally bred products in imported commodities, particularly given that gene-edited organisms may be molecularly indistinguishable from naturally occurring variants.

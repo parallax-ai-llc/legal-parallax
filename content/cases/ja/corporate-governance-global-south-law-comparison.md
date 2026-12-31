@@ -4,7 +4,8 @@ name: "コーポレートガバナンス：グローバル・サウス法的比�
 date: "2026-03-17"
 nationality: "グローバル・サウス"
 occupation: ["法的分析", "比較法", "会社法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/31/Shanghai_Stock_Exchange_Building.jpg"
+imageCredit: "Baycrest, <a href=\"https://commons.wikimedia.org/wiki/File:Shanghai_Stock_Exchange_Building.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5\">CC BY-SA 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporate_governance"
 lastUpdated: "2026-03-17"
@@ -75,6 +76,11 @@ lastUpdated: "2026-03-17"
 
 インド証券取引委員会（SEBI）のLODR（上場義務および開示要件）規則2015年は、上場企業に対し追加的なガバナンス要件を課している：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Phiroze_Jeejeebhoy_Towers_Bombay_Stock_Exchange.jpg" alt="ムンバイのボンベイ証券取引所が入るフィローズ・ジージーボイ・タワーズ" loading="lazy" />
+<figcaption>ボンベイ証券取引所などインドの取引所に上場する会社は、2015年のSEBI上場義務・開示要件規則（LODR）を遵守しなければならない。<span class="credit">Appaiah, <a href="https://commons.wikimedia.org/wiki/File:Phiroze_Jeejeebhoy_Towers_Bombay_Stock_Exchange.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 - **規則17**：取締役会の構成要件。時価総額上位2,000社については少なくとも6名の取締役を義務付け、会長が非業務執行取締役の場合は取締役の2分の1以上を独立取締役とし、会長が業務執行取締役またはプロモーター取締役の場合は3分の2を独立取締役としなければならない。
 - **規則17A**：取締役兼任数の上限――上場企業の独立取締役として7社を超えて就任することはできず、いずれかの上場企業で常勤取締役を務める場合は3社を超えることができない。
 - **規則18**：監査委員会は少なくとも3分の2の独立取締役で構成し、財務リテラシーを有するメンバーおよび会計または財務管理の専門知識を有するメンバーを少なくとも1名含めなければならない。
@@ -92,6 +98,11 @@ lastUpdated: "2026-03-17"
 ### 南アフリカ
 
 南アフリカのコーポレートガバナンス枠組みは二重軌道制度で運用されている：2008年会社法71号（改正を含む）が法的基盤を提供し、コーポレートガバナンスに関するキング報告書が南アフリカをステークホルダーガバナンスのグローバルリーダーとしたソフトローの原則と実践を提供している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/35/JSE_Lted_HQ_%28Crop%29.png" alt="ヨハネスブルグ証券取引所が入るサントンのエクスチェンジ・スクエア" loading="lazy" />
+<figcaption>ヨハネスブルグ証券取引所（JSE）の上場規則は、上場会社に「適用して説明せよ」方式でキングIVコーポレートガバナンス報告書の遵守を義務付けている。<span class="credit">DEMETERE, <a href="https://commons.wikimedia.org/wiki/File:JSE_Lted_HQ_(Crop).png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **キングIVコーポレートガバナンス報告書（2016年）**：
 
@@ -121,6 +132,11 @@ CAMA 2020は以下を通じてナイジェリアのコーポレートガバナ�
 ### ブラジル
 
 ブラジルのコーポレートガバナンスは株式会社法（Lei das Sociedades por Ações、法律6,404/1976号、法律10,303/2001号およびその後の改正により改正）およびCVM（Comissão de Valores Mobiliários）規則に基づいている。株式会社法は以下を規定している：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/S%C3%A3o_Paulo_Stock_Exchange_Building.jpg" alt="サンパウロ証券取引所の建物" loading="lazy" />
+<figcaption>現在のB3であるサンパウロ証券取引所は、2000年に1株1議決権と独立取締役要件を備えたノボ・メルカド上場区分を創設した。<span class="credit">Rockmysock at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:S%C3%A3o_Paulo_Stock_Exchange_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 - **第116条**：支配株主を定義し、会社の利益および社会的機能のために支配権を行使する義務を課し、少数株主に対する損害について責任を負う（第117条、支配の濫用）。
 - **第161条から第163条**：経営活動の監督、財務諸表の検討、不正行為の報告の権限を有する、株主選出の機関（取締役会とは別個の）としてFiscal Council（Conselho Fiscal）を設立している。Fiscal Councilは議決権付き株式の10%以上を保有する株主が請求した場合に義務的に設置される。
@@ -157,6 +173,11 @@ OJK規則73/POJK.04/2017は、インドネシアのコーポレートガバナ�
 ### フィリピン
 
 改正会社法（共和国法11232号、2019年）は、40年間施行された旧会社法（Batas Pambansa Blg. 68、1980年）に代わりフィリピンのコーポレートガバナンスを近代化した：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Philippine_Stock_Exchange_Center_%28Tektite_Bldg.%29_-_Top_Shot_From_BSA_Twin_Towers_%28Ortigas_Center%2C_Pasig_City%3B_2015-05-26%29.jpg/1280px-Philippine_Stock_Exchange_Center_%28Tektite_Bldg.%29_-_Top_Shot_From_BSA_Twin_Towers_%28Ortigas_Center%2C_Pasig_City%3B_2015-05-26%29.jpg" alt="パシッグ市オルティガス・センターのフィリピン証券取引所センター" loading="lazy" />
+<figcaption>2019年の改正会社法は、フィリピン証券取引所の上場会社を含むフィリピン企業のガバナンス規定を近代化した。<span class="credit">Patrick Roque, <a href="https://commons.wikimedia.org/wiki/File:Philippine_Stock_Exchange_Center_(Tektite_Bldg.)_-_Top_Shot_From_BSA_Twin_Towers_(Ortigas_Center,_Pasig_City%3B_2015-05-26).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **第22条**：1人会社（OPC）を導入し、単一の株主による法人設立を可能にした。
 - **第23条**：公共の利益に関わる法人（上場企業、銀行、保険会社、その他の公開保有会社）に少なくとも2名の独立取締役を義務付け、独立性はSECにより定義される。

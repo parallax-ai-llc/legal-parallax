@@ -4,7 +4,8 @@ name: "다크 패턴 규제: 다국적 관할권 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "소비자 보호"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Federal_Trade_Commission_Building.jpg/1280px-Federal_Trade_Commission_Building.jpg"
+imageCredit: "Carol M. Highsmith, <a href=\"https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dark_pattern"
 lastUpdated: "2026-03-16"
@@ -52,6 +53,11 @@ lastUpdated: "2026-03-16"
 - **KCC v. 네이버(2024년):** 방송통신위원회는 검색 포털의 조작적 쿠키 동의 배너에 대해 네이버에 시정명령을 부과하였다. 해당 배너는 비대칭적 버튼 설계(밝은 녹색 "모두 수락" 버튼 대 작은 회색 "설정 관리" 텍스트 링크)와 필수적이지 않은 쿠키의 사전 선택을 사용하여 개인정보 보호법의 동의 요건을 위반하였다.
 
 - **개인정보보호위원회 행정 조치 v. 카카오(2023년):** 개인정보보호위원회는 핵심 메시징 서비스 기능에 대한 동의와 맞춤형 광고에 대한 동의를 묶어 개인정보 보호법 제15조상 "강제 행위" 다크 패턴에 해당한다고 보고 카카오에 1억 5천만 원의 과징금을 부과하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="기만적인 구독·해지 설계를 제재해 온 공정거래위원회" loading="lazy" />
+<figcaption>기만적인 구독·해지 설계를 제재해 온 공정거래위원회<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 미국
 
@@ -119,6 +125,11 @@ lastUpdated: "2026-03-16"
 
 - **LDI NRW v. 다수 전자상거래 사업자(2024년):** 노르트라인-베스트팔렌 주 데이터 보호 및 정보 자유 위원은 비대칭적 설계, 수락을 선호하는 감정적 문구, 의도적으로 혼란스러운 토글 상태를 사용하는 기만적 쿠키 동의 인터페이스에 대해 독일에서 운영되는 15개 주요 전자상거래 플랫폼에 행정 명령을 발하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/141019_Kammergericht_Berlin.jpg/1280px-141019_Kammergericht_Berlin.jpg" alt="독일소비자단체연맹(vzbv)이 제기한 구글 동의 화면 설계 사건을 판결한 베를린 고등법원(Kammergericht)" loading="lazy" />
+<figcaption>독일소비자단체연맹(vzbv)이 제기한 구글 동의 화면 설계 사건을 판결한 베를린 고등법원(Kammergericht)<span class="credit">Ansgar Koreng, <a href="https://commons.wikimedia.org/wiki/File:141019_Kammergericht_Berlin.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ## 유럽인권협약/EU 체계
 
 ### 협약 조항
@@ -142,6 +153,11 @@ EU는 여러 교차하는 법률을 통해 전 세계적으로 가장 포괄적�
 - **소비자 권리 지침(2011/83/EU, 옴니버스 지침 2019/2161에 의해 개정):** 제6조a는 "이중 품질" 기만과 숨겨진 요금을 금지한다. 제22조는 주된 계약 의무를 넘어서는 추가 지불에 대해 명시적 동의(기본 옵트인이 아닌)를 요구한다. Directive (EU) 2019/2161("옴니버스 지침")에 의한 개정은 국경 간 침해에 대한 과징금을 연간 매출의 최소 4%로 강화하였다.
 
 - **불공정 상업 관행 지침(2005/29/EC, UCPD):** 부록 I에는 모든 상황에서 불공정한 것으로 간주되는 31가지 상업 관행의 "블랙리스트"가 포함되어 있으며, 그 중 몇 가지는 다크 패턴을 직접 다룬다: 제7호(허위 시간 제한 제안), 제20호(무료가 아닌 제품을 "무료"로 표시), 제26호(지속적이고 원치 않는 권유). 유럽집행위원회의 2021년 UCPD 해석 지침은 디지털 다크 패턴을 구체적으로 다룬다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="다크 패턴 금지를 담은 디지털서비스법을 채택한 스트라스부르의 유럽의회" loading="lazy" />
+<figcaption>다크 패턴 금지를 담은 디지털서비스법을 채택한 스트라스부르의 유럽의회<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 주요 판례
 

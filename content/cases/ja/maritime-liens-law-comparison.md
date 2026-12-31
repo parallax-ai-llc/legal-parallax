@@ -4,7 +4,8 @@ name: "海事先取特権：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "海事法・海商法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Korea_busan_pusan_harbour_cargo_container_terminal.JPG/1280px-Korea_busan_pusan_harbour_cargo_container_terminal.JPG"
+imageCredit: "Martin Pueschel Eastberliner, <a href=\"https://commons.wikimedia.org/wiki/File:Korea_busan_pusan_harbour_cargo_container_terminal.JPG\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maritime_lien"
 lastUpdated: "2026-03-16"
@@ -184,6 +185,11 @@ lastUpdated: "2026-03-16"
 
 ドイツの海事先取特権法は、商法典（HGB）第5編（Seehandel、海商）第596〜604条に法典化されており、2013年の海商法改正法（Seehandelsrechtsreformgesetz）により大幅に改正された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Hamburg_Hafen.jpg/1280px-Hamburg_Hafen.jpg" alt="ドイツ最大の港であるハンブルク港" loading="lazy" />
+<figcaption>ドイツ最大の港であるハンブルク港<span class="credit">4ever-online.de, <a href="https://commons.wikimedia.org/wiki/File:Hamburg_Hafen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **HGB第596〜604条：** これらの規定は、船舶に対する優先的請求権であるSchiffsgläubigerrechte（船舶債権者権利）を定めている。
 
 ### 海事先取特権の類型
@@ -300,6 +306,11 @@ lastUpdated: "2026-03-16"
 ### ECHRの判例法
 
 **第1議定書第1条（財産の保護）：** 船舶抵当権、海事先取特権、および船舶に対する利益は、条約により保護される「所有物」を構成する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Credito Fondiario v. Italy (Application No. 26772/95, ECtHR Judgment of February 15, 2001)：** 土地抵当権に関する事件であるが、執行手続きにおける担保請求権の優先順位に関する裁判所の分析は海事先取特権の優先順位に直接適用可能である。裁判所は、執行手続きにおける優先請求権の立法的再編成は、比例性分析を要する所有物への干渉を構成しうると判示した。
 

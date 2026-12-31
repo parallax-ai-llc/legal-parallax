@@ -4,7 +4,8 @@ name: "医療を受ける権利：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["憲法", "保健法", "社会権"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Obama_signs_health_care-20100323.jpg"
+imageCredit: "Pete Souza, <a href=\"https://commons.wikimedia.org/wiki/File:Obama_signs_health_care-20100323.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_health"
 lastUpdated: "2026-03-11"
@@ -103,6 +104,11 @@ lastUpdated: "2026-03-11"
 
 **強制保障：** 2009年以降、すべての住民は健康保険に加入する義務がある。年間所得上限（Versicherungspflichtgrenze、2024年は69,300ユーロ）未満の被用者はGKVへの加入が義務付けられている。上限を超える者は民間健康保険（PKV）を選択できる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/2016_Charite_Hospital.jpg" alt="ベルリンのシャリテー病院。" loading="lazy" />
+<figcaption>ベルリンのシャリテー病院。<span class="credit">INTERRAILS, <a href="https://commons.wikimedia.org/wiki/File:2016_Charite_Hospital.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **保険基金（Krankenkassen）：** 2024年時点で約96のKrankenkassenが加入者を巡って競争している。すべての基金は連邦合同委員会（Gemeinsamer Bundesausschuss, G-BA）が定める標準化された給付パッケージを提供しなければならない。加入者は基金を自由に選択・変更できる。
 
 **保険料：** 総保険料率は総給与の14.6パーセントで、雇用主と被用者が均等に負担する（各7.3パーセント）。基金は追加保険料（Zusatzbeitrag）を課すことができ、2024年の平均は約1.7パーセントである。
@@ -119,6 +125,11 @@ lastUpdated: "2026-03-11"
 
 **生存最低限保障（Existenzminimum）（BVerfGE 125, 175、2010年）：** 主として福祉給付を扱った判決であるが、ハルツIV判決は国が医療を含む最低生存水準（Existenzminimum）を保障しなければならず、この保障は司法的に強制可能であることを確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="カールスルーエの連邦憲法裁判所。" loading="lazy" />
+<figcaption>カールスルーエの連邦憲法裁判所。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **ニコラウス判決（BVerfGE 115, 25、2005年）：** 裁判所は、GKVは生命を脅かす疾患または通常致死的な疾患について、被保険者が全く可能性がないとは言えない治療成功の見込みを主張する場合、治療がまだ標準給付カタログに含まれていなくても、保障を拒否することはできないと判示した。
 
 ## ECHR及びEU
@@ -128,6 +139,11 @@ lastUpdated: "2026-03-11"
 ECHRは明示的な医療を受ける権利を含んでいないが、裁判所は第2条および第3条から医療義務を導出してきた：
 
 **Lopes de Sousa Fernandes v. Portugal (Application No. 56080/13, 大法廷、2017年)：** 大法廷は第2条に基づく医療過失事件の枠組みを明確にし、個々の医療過失事件（第2条が適用されるためにはシステム的欠陥または治療拒否が必要）と病院サービスにおけるシステム的または構造的機能不全を伴う事件を区別した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Paposhvili v. Belgium (Application No. 41738/10, 大法廷、2016年)：** 大法廷は重病者の退去に対する第3条の保護の閾値を引き下げ、受入国において適切な治療が受けられないために、健康の深刻かつ急速で不可逆的な悪化に直面し、それが激しい苦痛または余命の著しい短縮をもたらす現実的リスクにさらされる場合、退去は第3条に違反し得ると判示した。
 

@@ -4,7 +4,8 @@ name: "Same-Sex Marriage: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Family Law", "LGBTQ+ Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Obergefell_v._Hodges_Decision_Announced_%E2%80%94_June_26%2C_2015_%2819183483666%29.jpg/1280px-Obergefell_v._Hodges_Decision_Announced_%E2%80%94_June_26%2C_2015_%2819183483666%29.jpg"
+imageCredit: "Matt Popovich from Washington, DC, United States, <a href=\"https://commons.wikimedia.org/wiki/File:Obergefell_v._Hodges_Decision_Announced_%E2%80%94_June_26,_2015_(19183483666).jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Same-sex_marriage"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Same-sex marriage -- the legal recognition of marriage between two persons of th
 
 South Korea's Civil Act (민법) does not explicitly define marriage as between a man and a woman, but uses gendered terms (남편/아내, husband/wife) throughout its marriage provisions (Articles 807-833), and administrative practice has consistently interpreted marriage as exclusively heterosexual. Same-sex marriages are not registered by local district offices, and no court has ordered the registration of a same-sex marriage.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Seoul_Queer_Pride_Parade_2019%2C_Gwanghwamun_Plaza.jpg/1280px-Seoul_Queer_Pride_Parade_2019%2C_Gwanghwamun_Plaza.jpg" alt="The Seoul Queer Culture Festival parade at Gwanghwamun Plaza, 2019." loading="lazy" />
+<figcaption>The Seoul Queer Culture Festival parade at Gwanghwamun Plaza, 2019.<span class="credit">Gaberoonie, <a href="https://commons.wikimedia.org/wiki/File:Seoul_Queer_Pride_Parade_2019,_Gwanghwamun_Plaza.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Supreme Court Health Insurance Decision (2023)
 
 On July 20, 2023, the Supreme Court (대법원) issued a landmark decision in the case of So Seong-uk and Kim Yong-min, ruling that the National Health Insurance Service (국민건강보험공단) had unlawfully revoked dependent spousal health insurance coverage from So Seong-uk, who was the partner of Kim Yong-min. The Court held that the couple's relationship qualified as a "de facto marital relationship" (사실혼 관계) for the purpose of health insurance coverage, marking the first time South Korea's highest court recognized a same-sex partnership as conferring any legal rights analogous to marriage.
@@ -51,6 +57,11 @@ Representative Jung Eui-yong introduced the Life Partnership Act (생활동반�
 ### Legal Framework
 
 **Obergefell v. Hodges, 576 U.S. 644 (2015):** The Supreme Court held 5-4 that the Fourteenth Amendment requires all states to license same-sex marriages and to recognize same-sex marriages lawfully performed in other states. Justice Kennedy's majority opinion grounded the right in four principles: individual autonomy in intimate choices, the unique importance of marriage to the committed couple, marriage as safeguarding children and families, and marriage as a keystone of the nation's social order.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Jim_Obergefell.jpg" alt="Jim Obergefell, lead plaintiff in Obergefell v. Hodges (2015)." loading="lazy" />
+<figcaption>Jim Obergefell, lead plaintiff in Obergefell v. Hodges (2015).<span class="credit">Elvert Barnes, <a href="https://commons.wikimedia.org/wiki/File:Jim_Obergefell.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **Respect for Marriage Act (RFMA), Pub. L. 117-228 (2022):** Enacted on December 13, 2022, the RFMA repealed the Defense of Marriage Act (DOMA) and requires the federal government and all states to recognize marriages that were valid in the jurisdiction where they were performed. The Act also provides that religious organizations and their affiliated entities are not required to solemnize or celebrate marriages that conflict with their religious beliefs and cannot lose tax-exempt status for declining to do so.
 
@@ -75,6 +86,11 @@ Following Obergefell, same-sex couples obtained equal rights in all areas govern
 
 Same-sex marriage has been legal in Germany since October 1, 2017, when the Gesetz zur Einführung des Rechts auf Eheschließung für Personen gleichen Geschlechts entered into force. The law amended Section 1353(1) of the Civil Code (Bürgerliches Gesetzbuch, BGB) to provide: "Marriage is entered into for life by two persons of different or the same sex."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Erste_gleichgeschlechtliche_Eheschlie%C3%9Fung_am_1._Oktober_2017_31.jpg/1280px-Erste_gleichgeschlechtliche_Eheschlie%C3%9Fung_am_1._Oktober_2017_31.jpg" alt="One of Germany's first same-sex weddings on 1 October 2017, the day the 'Ehe für alle' law took effect." loading="lazy" />
+<figcaption>One of Germany's first same-sex weddings on 1 October 2017, the day the 'Ehe für alle' law took effect.<span class="credit">This image is a work by Wikipedia and Wikimedia Commons user C.Suthorn. When reusing,…, <a href="https://commons.wikimedia.org/wiki/File:Erste_gleichgeschlechtliche_Eheschlie%C3%9Fung_am_1._Oktober_2017_31.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Eingetragene Lebenspartnerschaft (2001-2017)
 
 Prior to marriage equality, the Lebenspartnerschaftsgesetz (Life Partnership Act, LPartG), enacted in 2001, provided registered life partnerships for same-sex couples. The Federal Constitutional Court progressively expanded the rights of life partners to achieve near-parity with marriage:
@@ -98,6 +114,11 @@ Existing registered life partnerships were not automatically converted to marria
 ### ECHR Jurisprudence
 
 **Schalk and Kopf v. Austria (Application No. 30141/04, 2010):** The Court held that Article 12 ECHR does not require states to open marriage to same-sex couples, noting that the reference to "men and women" in Article 12 need not be interpreted as exclusively requiring different-sex couples, but that the question of same-sex marriage falls within the margin of appreciation. The Court also held for the first time that same-sex couples living in a stable relationship fall within the notion of "family life" under Article 8.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg. It decided Oliari and Others v. Italy (2015) on legal recognition of same-sex couples." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg. It decided Oliari and Others v. Italy (2015) on legal recognition of same-sex couples.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Oliari and Others v. Italy (Application No. 18766/11, 2015):** The Court held that Italy's failure to provide any form of legal recognition for same-sex couples violated Article 8, recognizing a positive obligation to provide a framework for legal recognition of same-sex partnerships. This was the first time the Court found a state obligated to create legal recognition for same-sex couples.
 

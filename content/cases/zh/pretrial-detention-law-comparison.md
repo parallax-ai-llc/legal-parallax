@@ -4,7 +4,8 @@ name: "审前羁押：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑事诉讼法", "宪法", "人权法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/RSM_%E2%80%94_Citt%C3%A0_di_San_Marino_%E2%80%94_Salita_Alla_Rocca%2C_61_%28prison_cell%29_%E2%80%94_2024-05-07_Mattes.jpg/1280px-RSM_%E2%80%94_Citt%C3%A0_di_San_Marino_%E2%80%94_Salita_Alla_Rocca%2C_61_%28prison_cell%29_%E2%80%94_2024-05-07_Mattes.jpg"
+imageCredit: "Mateus2019, <a href=\"https://commons.wikimedia.org/wiki/File:RSM_%E2%80%94_Citt%C3%A0_di_San_Marino_%E2%80%94_Salita_Alla_Rocca,_61_(prison_cell)_%E2%80%94_2024-05-07_Mattes.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Preventive_detention"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-11"
 
 宪法法院多次处理了审前羁押问题。在2015HeonBa77号判决（2016年）中，宪法法院维持了审判期间最长羁押期限的合宪性，但强调法院在延长羁押时必须特别谨慎，且长期审前羁押引发宪法第12条和第27条下的严重关切。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="位于首尔斋洞的韩国宪法法院。" loading="lazy" />
+<figcaption>位于首尔斋洞的韩国宪法法院。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 法律框架
@@ -77,6 +83,11 @@ lastUpdated: "2026-03-11"
 ### 审前羁押规模
 
 在美国任何一天，约有470,000人被关押在地方看守所等候审判，约占地方看守所总关押人口的74%。尽管犯罪率下降，这一数字自1990年代以来大幅增加，主要由审前羁押实践的扩大以及许多被告无力缴纳保释金所驱动。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Rikers_Island.jpg/1280px-Rikers_Island.jpg" alt="主要关押候审人员的纽约市监狱群——赖克斯岛。" loading="lazy" />
+<figcaption>主要关押候审人员的纽约市监狱群——赖克斯岛。<span class="credit">Sfoskett, <a href="https://commons.wikimedia.org/wiki/File:Rikers_Island.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 德国
 
@@ -106,6 +117,11 @@ lastUpdated: "2026-03-11"
 
 德国的审前羁押率在欧洲属于最低之列，约占在押人口的20%，2024年全国约有13,000人处于审前羁押状态。联邦宪法法院（Bundesverfassungsgericht）定期审查审前羁押裁定，并在多起案件中因理由不充分或期限不成比例而撤销羁押裁定。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院。<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院与欧盟
 
 ### 《欧洲人权公约》第5条
@@ -115,6 +131,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院里程碑判例
 
 **Wemhoff v. Germany, Application No. 2122/64, 1968年6月27日判决：** 法院的第一个重要审前羁押案件确立了第5条第3款中的合理期限保障从逮捕之日起算至一审判决之日（而非终审判决之日）。法院在评估合理性时审查了案件的复杂性、被追诉人的行为以及当局的行为。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Letellier v. France, Application No. 12369/86, 1991年6月26日判决：** 法院确立了合理怀疑的持续存在是续押的必要但非充分条件。国家机关须为续押提供相关且充分的理由，须逐案审查，并须考虑替代性的、较轻限制措施是否能充分解决羁押理由。
 

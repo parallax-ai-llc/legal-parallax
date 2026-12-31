@@ -4,7 +4,8 @@ name: "ワクチン接種義務：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["医療法", "公衆衛生", "憲法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Melingue_Jenner_peint.jpg/1280px-Melingue_Jenner_peint.jpg"
+imageCredit: "Gaston Mélingue, <a href=\"https://commons.wikimedia.org/wiki/File:Melingue_Jenner_peint.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vaccination_policy"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-11"
 
 米国はワクチン接種義務に関して最も長く、最も広範に訴訟が行われた歴史を有する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Smallpox_vaccine.jpg/1280px-Smallpox_vaccine.jpg" alt="天然痘ワクチン接種キットの構成品" loading="lazy" />
+<figcaption>天然痘ワクチン接種キット。Jacobson v. Massachusetts(1905年)は天然痘の強制接種条例を支持した。<span class="credit">James Gathany / CDC, <a href="https://commons.wikimedia.org/wiki/File:Smallpox_vaccine.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Jacobson v. Massachusetts (197 U.S. 11, 1905)：**最高裁判所はマサチューセッツ州ケンブリッジの天然痘ワクチン接種を義務付ける条例を支持し、個人の自由に対する異議を退けた。ハーラン判事は次のように述べた：「憲法で保障される自由は、各人がいかなる時にもいかなる状況においても完全に拘束から免れる絶対的権利を意味するものではない。」この判決は、地域社会の健康が危険にさらされている場合に州がワクチン接種を強制する警察権を行使し得ることを確立した。
 
 **Zurich v. King (260 U.S. 174, 1922)：**裁判所はテキサス州サンアントニオにおける就学時ワクチン接種要件を支持し、Jacobsonを引用して州が就学の条件としてワクチン接種を課す権限を確認した。
@@ -73,6 +79,11 @@ lastUpdated: "2026-03-11"
 ### COVID-19時代の義務
 
 **Biden v. Missouri (595 U.S. ___, 2022)：**最高裁判所（6対3）は、メディケアおよびメディケイドに参加する施設の医療従事者に対するCOVID-19ワクチン接種を義務付けるCMSの暫定最終規則を支持し、患者の健康と安全を保護するための参加条件を課す長官の権限の範囲内であると判断した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の米国連邦最高裁判所庁舎" loading="lazy" />
+<figcaption>2022年1月にBiden v. MissouriとNFIB v. OSHAを判断した米国連邦最高裁判所。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **NFIB v. OSHA (595 U.S. ___, 2022)：**最高裁判所（6対3）は、100人以上の従業員を有する雇用者に労働者のワクチン接種または週次検査を確保することを義務付けるOSHAの緊急一時基準を停止した。多数意見は、COVID-19は職場に固有の職業上の危険ではないため、OSHAにはそのような広範な義務を課す権限がないと判示した。
 
@@ -97,6 +108,11 @@ lastUpdated: "2026-03-11"
 
 **BVerfG、2022年8月21日決定（1 BvR 469/20, 1 BvR 472/20, 1 BvR 1295/20, 1 BvR 1454/20）：**連邦憲法裁判所は麻疹ワクチン接種義務を支持し、基本法と適合すると判断した。主要な判示事項は以下の通りである。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="カールスルーエのドイツ連邦憲法裁判所" loading="lazy" />
+<figcaption>カールスルーエの連邦憲法裁判所は2022年に麻疹予防法を合憲とした。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 - **第2条第2項（身体の不可侵）：**義務は身体の不可侵の権利に介入するが、この介入は公衆衛生およびワクチン接種を受けられない脆弱な人々の健康を保護するという正当な目的により正当化される。
 - **第6条第2項（親の権利）：**親は子どもの健康に関する決定を行う権利を有するが、この権利は子どもの福祉（Kindeswohl）と公衆衛生を保護する国家の義務により制限される。
 - **比例原則：**麻疹は重篤かつ高度に伝染性の疾患であり、ワクチン接種は安全かつ効果的であり、医療免除がワクチン接種を受けられない人々を保護し、執行メカニズム（罰金、保育排除）が穏健であるため、義務は比例的である。
@@ -104,6 +120,11 @@ lastUpdated: "2026-03-11"
 ### COVID-19ワクチン接種義務
 
 **施設ベースの義務（einrichtungsbezogene Impfpflicht）：**2021年12月に制定されたこの義務は、医療・介護施設の労働者に2022年3月15日までにCOVID-19ワクチン接種、回復、または医療禁忌の証明を提供することを求めた。不遵守の労働者は職場への立入りを禁止され得た。この義務は2022年12月31日に失効した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/2021-12-22_COVID-19-Impfzentrum_K%C3%B6nigshofen_01.jpg/1280px-2021-12-22_COVID-19-Impfzentrum_K%C3%B6nigshofen_01.jpg" alt="2021年12月、ドイツ・ケーニヒスホーフェンの新型コロナワクチン接種センター" loading="lazy" />
+<figcaption>施設職員へのワクチン接種義務が制定された2021年12月のドイツの地域接種センター。<span class="credit">Schorle, <a href="https://commons.wikimedia.org/wiki/File:2021-12-22_COVID-19-Impfzentrum_K%C3%B6nigshofen_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **一般義務の不成立：**2022年4月、連邦議会は成人に対する一般的なCOVID-19ワクチン接種義務に関する複数の提案について投票した（当初は60歳以上を対象とし、その後全成人への拡大が提案された）。すべての提案が否決され、強制的なCOVID-19ワクチン接種に対する深い政治的分裂と国民の抵抗を反映した。
 
@@ -117,6 +138,11 @@ IfSGは予防接種の推奨を含む感染症予防の一般的枠組みを提�
 
 **Application Nos. 47621/13および他5件、2021年4月8日大法廷判決：**ワクチン接種義務に関する最も重要な国際人権判決である。大法廷（16対1）は、チェコ共和国の強制小児ワクチン接種プログラムが条約第8条（私生活の尊重）に違反しないと判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所庁舎" loading="lazy" />
+<figcaption>2021年に大法廷がVavřička事件を判断したストラスブールの欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **主要な認定事項：**
 
 - **第8条への介入：**強制ワクチン接種は私生活の尊重に対する権利、特に身体の不可侵への介入を構成する。
@@ -129,6 +155,11 @@ IfSGは予防接種の推奨を含む感染症予防の一般的枠組みを提�
 ### EU衛生政策
 
 EUには統一されたワクチン接種義務の枠組みは存在しない。ワクチン接種政策はTFEU第168条に基づく国家権限である。ただし、EUは以下を通じて調整を行っている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/EU_Digital_COVID_Certificate_-_P051282-46559.jpg/1280px-EU_Digital_COVID_Certificate_-_P051282-46559.jpg" alt="スマートフォンに表示されたEUデジタルCOVID証明書" loading="lazy" />
+<figcaption>規則(EU)2021/953に基づくEUデジタルCOVID証明書。接種・検査・回復を標準化された形式で証明する。<span class="credit">European Commission, <a href="https://commons.wikimedia.org/wiki/File:EU_Digital_COVID_Certificate_-_P051282-46559.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - **欧州疾病予防管理センター（ECDC）：**監視データ、リスク評価、およびワクチン接種に関するガイダンスを提供する。
 - **ワクチン予防可能疾患に対する協力強化に関する理事会勧告（2018年）：**加盟国に対し、予防接種プログラムの強化、監視の改善、およびワクチン忌避への対処を奨励する。

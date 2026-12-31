@@ -4,7 +4,8 @@ name: "아동학대: 다국가 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "가족법", "아동보호"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG"
+imageCredit: "Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_abuse"
 lastUpdated: "2026-03-11"
@@ -28,6 +29,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 아동학대 법적 체계는 형법과 지난 10년간 제정 및 개정된 여러 특별법을 통해 운영된다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg" alt="서울 여의도의 국회의사당" loading="lazy" />
+<figcaption>국회는 2014년 「아동학대범죄의 처벌 등에 관한 특례법」을 시작으로 아동학대 관련 법률을 거듭 강화해 왔다.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **형법:** 아동학대를 다루는 기본적 형사 규정은 다음에서 발견된다:
 
@@ -96,6 +102,11 @@ lastUpdated: "2026-03-11"
 
 **DeShaney v. Winnebago County Department of Social Services, 489 U.S. 189 (1989):** 1979년에 태어난 Joshua DeShaney는 위스콘신주 니나에서 아버지 Randy DeShaney에게 반복적으로 구타당하였다. Winnebago 카운티 사회서비스국은 1982년부터 여러 차례 학대 신고를 접수하였고 -- 1983년 1월에는 다수의 멍을 동반한 입원으로 임시보호명령이 내려짐 -- 그러나 결국 Joshua를 아버지의 양육권으로 돌려보냈다. 1984년 3월, Randy는 Joshua를 너무 심하게 구타하여 아이가 혼수상태에 빠지고 영구적 뇌 손상을 입어 심각한 지적 장애를 갖게 되었다. 대법원은 6대 3으로 수정헌법 제14조의 적법절차 조항이 국가가 위험을 인지하고 있는 경우에도 사인의 폭력으로부터 개인을 보호해야 하는 적극적 의무를 부과하지 않는다고 판시하였다. Rehnquist 대법원장은 다수의견에서 피해가 사인에 의해 가해졌으므로 국가의 보호 실패는 자유의 박탈을 구성하지 않는다고 결론지었다. Blackmun 대법관의 반대의견인 "불쌍한 Joshua!"는 헌법학에서 가장 많이 인용되는 반대의견 중 하나가 되었다.[^4]
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>연방대법원은 DeShaney v. Winnebago County(1989)에서 적법절차조항이 사인에 의한 학대로부터 아동을 보호할 일반적 의무를 국가에 부과하지 않는다고 판시했다.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Prince v. Massachusetts, 321 U.S. 158 (1944):** 대법원은 9세 피후견인에게 공공 거리에서 종교 문서를 판매하게 한 여호와의 증인에 대한 수정헌법 제1조의 이의 제기에 맞서 매사추세츠 아동노동법을 지지하였다. Rutledge 대법관은 5대 4의 다수의견에서 "가족 자체도 공익을 위한 규제를 넘어서지 않는다"는 기본 원칙과 국가가 부모의 권리나 종교적 자유의 주장에 맞서서도 아동의 처우를 규제할 광범위한 권한을 가진다는 원칙을 확립하였다. 이 판결은 "아동의 활동에 대한 국가의 권한은 성인의 유사한 행위에 대한 것보다 광범위하다"고 선언하였다.[^5]
 
 **Maryland v. Craig, 497 U.S. 836 (1990):** 대법원은 아동학대 피해자가 단방향 폐쇄회로 텔레비전을 통해 증언할 수 있도록 허용하는 메릴랜드 법률의 합헌성을 인정하며, 이 절차가 피고인의 수정헌법 제6조 대면권을 침해하지 않는다고 판단하였다. 이 판결은 아동 증인을 학대자와의 대면 증언의 트라우마로부터 보호하는 국가의 긴요한 이익을 인정하였다.[^6]
@@ -132,6 +143,11 @@ BGB 제1631조 제2항은 2000년 11월 아동양육에서의 폭력 금지법(G
 
 일련의 고위 아동학대 스캔들에 대응하여, 독일 연방의회는 2021년 6월 아동에 대한 성폭력 근절법(Gesetz zur Bekampfung sexualisierter Gewalt gegen Kinder)을 제정하였다. 주요 변경사항은 다음과 같다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="연방의회가 있는 베를린 제국의회 의사당" loading="lazy" />
+<figcaption>연방의회는 2021년 6월 아동 성폭력 근절법을 통과시켜 아동 성적 학대를 중죄(Verbrechen)로 격상했다.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 - 아동 성학대(StGB 제176조)를 경범죄(Vergehen)에서 중죄(Verbrechen)로 재분류하여, 최소형을 6개월에서 1년 징역으로 상향.
 - 아동 성착취물의 소지 및 유통(StGB 제184b조)을 최소 1년 징역의 의무적 최소형이 있는 중죄로 격상.
 - 형사절차에서 아동 피해자를 위한 의무적 법원 선임 소송후견인 도입.
@@ -166,6 +182,11 @@ BGB 제1631조 제2항은 2000년 11월 아동양육에서의 폭력 금지법(G
 ### ECtHR 주요 판례
 
 **A v. United Kingdom (1998), 사건번호 25599/94:** 9세 소년이 의붓아버지에 의해 정원 지팡이로 반복적으로 매를 맞아 심각한 멍이 생겼다. 의붓아버지는 영국법에 따라 기소되었으나 "합리적 징계"를 항변으로 성공적으로 주장하여 무죄 판결을 받았다. ECtHR은 만장일치로 영국이 형법을 통해 아동에게 적절한 보호를 제공하지 못하여 제3조를 위반하였다고 판결하였다. 법원은 제1조와 제3조가 함께 제3조의 기준에 도달하는 처우에 대해 아동에게 효과적 형법적 보호를 제공해야 하는 적극적 의무를 부과하며, 합리적 징계의 항변은 이 의무를 충족하기에 불충분하다고 확립하였다.[^12]
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 재판소는 A v. United Kingdom(1998)과 Z and Others v. United Kingdom(2001)에서 국가가 아동을 학대로부터 보호하지 못한 것을 제3조 위반으로 판단했다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Z and Others v. United Kingdom (2001), 사건번호 29392/95:** 네 명의 아동이 수년에 걸쳐 부모에 의한 심각하고 장기적인 학대와 방임을 당하였다. 지방당국이 상황을 인지하고 있었음에도 -- 사회복지사들이 아동이 방에 갇히고, 굶주리며, 쓰레기통에서 음식을 찾는 참혹한 상황을 기록하였다 -- 4년 이상 효과적 조치가 취해지지 않았다. ECtHR은 만장일치로 영국이 제3조를 위반하였다고 판결하며, 방임과 학대가 명백히 비인도적이고 굴욕적인 대우의 기준에 도달하였고 국가가 당국이 알고 있던 학대를 방지하기 위한 합리적 조치를 취하지 못하였다고 판단하였다. 법원은 또한 아동이 효과적 국내 구제를 받지 못한 점에서 제13조 위반도 인정하였다.[^13]
 

@@ -4,7 +4,8 @@ name: "育児休業：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["労働法", "家族政策", "ジェンダー平等"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/President_Joe_Biden_and_former_President_Bill_Clinton_attend_an_event_marking_the_30th_anniversary_of_the_Family_and_Medical_Leave_Act%2C_Thursday%2C_February_2%2C_2023%2C_in_the_East_Room_of_the_White_House.jpg/1280px-thumbnail.jpg"
+imageCredit: "The White House, <a href=\"https://commons.wikimedia.org/wiki/File:President_Joe_Biden_and_former_President_Bill_Clinton_attend_an_event_marking_the_30th_anniversary_of_the_Family_and_Medical_Leave_Act,_Thursday,_February_2,_2023,_in_the_East_Room_of_the_White_House.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Parental_leave"
 lastUpdated: "2026-03-11"
@@ -165,6 +166,11 @@ BEEG第18条は、従業員が育児休業を申請した日（ただし休業�
 
 **Roca Álvarez v. Sesa Start (Case C-104/09, 2010)：** 裁判所は、授乳休暇を就労する母親のみに認めるスペイン法が性差別を構成すると判示した。これは男女間の伝統的な役割分担を固定化するものであるためである。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="ルクセンブルクの欧州連合司法裁判所。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **Maïstrellis v. Ypourgos Dikaiosynis (Case C-222/14, 2015)：** 裁判所は、配偶者が就労していないことを理由に男性公務員の育児休業を拒否することが性別に基づく直接差別を構成すると判示した。
 
 **Lyreco Belgium v. Rogiers (Case C-588/12, 2014)：** 裁判所は、育児休業中の解雇保護は、休業の開始時点からではなく、従業員が雇用主に休業取得の意思を通知した時点から適用されると判示した。
@@ -172,6 +178,11 @@ BEEG第18条は、従業員が育児休業を申請した日（ただし休業�
 ### ECHR
 
 欧州人権裁判所は、第14条（差別の禁止）と第8条（私生活および家族生活の尊重）の併用により育児休業の差別を取り扱ってきた。Konstantin Markin v. Russia（Application No. 30078/06、大法廷判決、2012年3月22日）において、裁判所はロシアが軍の男性兵士に育児休業を拒否する一方で女性兵士には認めていたことが、第8条と併せて読んだ第14条に違反すると認定した。大法廷は、伝統的な性別役割の参照や軍務の特殊性によってこの異なる取扱いを正当化することはできないと判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### ILO基準
 

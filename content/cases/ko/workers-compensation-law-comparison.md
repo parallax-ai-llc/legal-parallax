@@ -4,7 +4,8 @@ name: "산업재해보상: 다국가 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["노동법", "보험법", "사회보장"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Wisconsin_State_Capitol_Building_6.jpg/1280px-Wisconsin_State_Capitol_Building_6.jpg"
+imageCredit: "Wikideas1, <a href=\"https://commons.wikimedia.org/wiki/File:Wisconsin_State_Capitol_Building_6.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Workers%27_compensation"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-11"
 ### 관리
 
 산업재해보상보험법에 의거하여 설립된 근로복지공단(COMWEL)은 보험 제도의 모든 측면을 관리한다: 보험료 징수, 청구 심사, 산하 병원 및 재활센터를 통한 의료 치료, 직업재활, 직장 복귀 프로그램. 이 제도는 경험률이 적용된 사용자 보험료로 전액 재원이 조달되며, 근로자는 기여금을 납부하지 않는다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG/1280px-Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG" alt="고용노동부 청사" loading="lazy" />
+<figcaption>산재보험을 운영하는 근로복지공단(COMWEL)을 감독하는 고용노동부.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Employment_&_Labor_(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 급여 구조
 
@@ -85,6 +91,11 @@ lastUpdated: "2026-03-11"
 | Black Lung Benefits Act | 진폐증에 걸린 탄광 광부 | 노동부 OWCP |
 | Energy Employees Occupational Illness Compensation Program | 방사선/독성물질에 노출된 에너지부 근로자 | 노동부 OWCP |
 | Defense Base Act | 해외 군사기지 계약자 | 노동부 OWCP |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_1.jpg/1280px-Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_1.jpg" alt="미국 노동부 프랜시스 퍼킨스 빌딩" loading="lazy" />
+<figcaption>연방공무원재해보상법(FECA)에 따른 연방 공무원 보상 등 연방 프로그램을 운영하는 미국 노동부.<span class="credit">US Department of Labor, <a href="https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington,_D.C._-_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 현대적 쟁점
 
@@ -154,9 +165,19 @@ Commission Recommendation 2003/670/EC는 회원국이 채택하도록 권장하�
 
 ILO Convention No. 121 고용재해급여협약(1964)은 산재보상 제도의 최소 기준을 수립한다. 주요 요건에는 공공 부문 근로자를 포함한 모든 근로자 포괄, 직장 사고 및 직업병에 대한 보상, 기한 없는 의료 치료, 일시적 근로불능 시 최소 60%의 임금 대체, 영구 장해 및 사망에 대한 정기 급여(일시금이 아닌)가 포함된다. 한국은 1992년 Convention 121을 비준하였으며, 미국과 독일은 비준하지 않았으나 양국 모두 최소 기준을 실질적으로 초과하고 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ILO_Geneva.JPG/1280px-ILO_Geneva.JPG" alt="제네바의 국제노동기구(ILO) 본부" loading="lazy" />
+<figcaption>1964년 업무상 재해급여에 관한 제121호 협약을 채택한 제네바의 국제노동기구(ILO).<span class="credit">BiiJii, <a href="https://commons.wikimedia.org/wiki/File:ILO_Geneva.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 유럽인권재판소
 
 ECHR는 제1의정서 제1조(재산 보호)와 제6조(공정한 재판)의 관점에서 산재보상 관련 문제를 다루었다. Moskal v. Poland (Application No. 10373/05, 2009)에서 법원은 장해급여를 포함한 사회보장 급여가 제1의정서 제1조상의 "재산"을 구성하며, 급여의 철회는 비례성 심사를 충족해야 한다고 판시하였다. 법원은 또한 산재보상 절차가 합리적인 기간과 독립적인 재판부에 대한 접근을 포함하여 제6조 공정한 재판 보장을 준수해야 한다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="유럽인권재판소 법정" loading="lazy" />
+<figcaption>제1의정서 제1조(재산권)와 제6조(공정한 재판)를 통해 산재보상 문제를 다뤄 온 유럽인권재판소의 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

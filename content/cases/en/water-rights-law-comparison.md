@@ -4,7 +4,8 @@ name: "Water Rights: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Property Law", "Environmental Law", "Natural Resources Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Soyang_River_Dam_231207.jpg/1280px-Soyang_River_Dam_231207.jpg"
+imageCredit: "Youngjin, <a href=\"https://commons.wikimedia.org/wiki/File:Soyang_River_Dam_231207.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Water_right"
 lastUpdated: "2026-03-11"
@@ -38,6 +39,11 @@ South Korea's water law reflects the country's geographic and climatic character
 ### Surface Water (River Act)
 
 The River Act (하천법) classifies rivers into national rivers (국가하천) and local rivers (지방하천). All rivers are classified as public property, and the use of river water beyond basic domestic use requires a permit from the relevant river management authority. The Act establishes a permit system for water extraction, diversion, and use, with permits assessed based on available water quantity, impact on downstream users, environmental flow requirements, and the applicant's intended use.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7f/Han_River_aerial_view.jpg" alt="Aerial view of the Han River in Seoul" loading="lazy" />
+<figcaption>The Han River through Seoul. Under the River Act, rivers are public property and water use requires a permit.<span class="credit">Brit in Seoul, <a href="https://commons.wikimedia.org/wiki/File:Han_River_aerial_view.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Groundwater (Underground Water Act)
 
@@ -89,6 +95,11 @@ Groundwater law in the United States varies significantly by state:
 
 The ongoing water crisis in the Colorado River Basin exemplifies the challenges of prior appropriation under climate change. The 1922 Colorado River Compact divided the river's water between the Upper Basin (Wyoming, Colorado, Utah, New Mexico) and Lower Basin (Arizona, Nevada, California) states, allocating a total of 15 million acre-feet per year based on what proved to be an unusually wet period in the river's history. Chronic over-allocation, prolonged drought, and climate change have reduced Lake Mead and Lake Powell to historically low levels, prompting emergency curtailment measures, the 2023 Lower Basin Supplemental Environmental Impact Statement, and ongoing negotiations for post-2026 operating guidelines.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Glen_Canyon_Dam%2C_Arizona.jpg/1280px-Glen_Canyon_Dam%2C_Arizona.jpg" alt="Glen Canyon Dam and Lake Powell on the Colorado River" loading="lazy" />
+<figcaption>Glen Canyon Dam and Lake Powell on the Colorado River. Falling levels at Lake Powell and Lake Mead are at the center of the Colorado River crisis.<span class="credit">YosemiteYamper, <a href="https://commons.wikimedia.org/wiki/File:Glen_Canyon_Dam,_Arizona.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Federal Water Law
 
 Federal water law overlays state water rights through the Clean Water Act (33 U.S.C. Sections 1251-1387), the Safe Drinking Water Act (42 U.S.C. Sections 300f-300j), the Endangered Species Act (which may require maintenance of minimum flows for protected species), and federal reserved water rights (the Winters doctrine, establishing that the creation of federal reservations impliedly reserves water sufficient for the reservation's purposes).
@@ -100,6 +111,11 @@ Federal water law overlays state water rights through the Clean Water Act (33 U.
 Germany treats all water resources as public goods requiring state management, reflecting the continental European tradition of public water governance.
 
 **Wasserhaushaltsgesetz (WHG, Federal Water Resources Act):** The WHG, originally enacted in 1957 and comprehensively revised in 2009 to implement the EU Water Framework Directive, establishes the federal framework for water management. Article 72(3) of the Grundgesetz grants the federal government concurrent legislative competence for water resource management, while the Länder (federal states) implement and supplement federal law through their Landeswassergesetze (state water laws).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Bislicher_Insel_Niederrhein_%2849779269688%29.jpg/1280px-Bislicher_Insel_Niederrhein_%2849779269688%29.jpg" alt="Floodplain of the Lower Rhine at Bislicher Insel" loading="lazy" />
+<figcaption>The Bislicher Insel floodplain on the Lower Rhine, one of Germany’s few remaining natural river floodplains.<span class="credit">Federal Waterways Engineering and Research Institute, <a href="https://commons.wikimedia.org/wiki/File:Bislicher_Insel_Niederrhein_(49779269688).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### Water Use Permits
 
@@ -141,6 +157,11 @@ The Water Framework Directive (WFD), adopted on October 23, 2000, is the corners
 
 **Commission v. Germany (Nitrates) (Case C-543/16, 2018):** The Court found that Germany failed to fulfil its obligations under the Nitrates Directive 91/676/EEC by not taking sufficient measures to prevent nitrate pollution of waters from agricultural sources.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union, which in the Weser case (C-461/13) set a strict duty not to let water bodies deteriorate under the Water Framework Directive.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Groundwater Directive (2006/118/EC)
 
 The Groundwater Directive establishes criteria for assessing good groundwater chemical status, criteria for identifying significant upward trends in pollutant concentrations, and measures for preventing or limiting inputs of pollutants into groundwater. Member states must establish threshold values for groundwater pollutants and monitor trends in groundwater quality.
@@ -156,6 +177,11 @@ The ECHR has addressed water-related issues under several Convention provisions:
 **Dubetska and Others v. Ukraine (Application No. 30499/03, 2011):** The Court found a violation of Article 8 where the state failed to protect the applicants' home environment from industrial water pollution, holding that the state's positive obligation under Article 8 extends to ensuring effective protection against environmental pollution that affects the quality of life and the enjoyment of the home.
 
 **Hudorovič and Others v. Slovenia (Application Nos. 24816/14 and 25140/14, 2020):** The Court addressed the question of access to drinking water and sanitation under Article 8, holding that while there is no explicit right to water under the Convention, the lack of access to safe drinking water and sanitation may engage Article 8 where it affects the enjoyment of private and family life.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights building in Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg, where water access claims are brought under Article 8 of the Convention.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

@@ -4,7 +4,8 @@ name: "ギグエコノミー規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["労働法", "プラットフォーム経済", "社会的保護"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Uber_drivers_on_strike_at_Montparnasse%2C_Paris_3_February_2016.jpg/1280px-Uber_drivers_on_strike_at_Montparnasse%2C_Paris_3_February_2016.jpg"
+imageCredit: "Guilhem Vellut from Paris, France, <a href=\"https://commons.wikimedia.org/wiki/File:Uber_drivers_on_strike_at_Montparnasse,_Paris_3_February_2016.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gig_worker"
 lastUpdated: "2026-03-11"
@@ -73,6 +74,11 @@ COVID-19パンデミック中の過労した配達ライダーの一連の注目
 
 **Dynamex Operations West v. Superior Court (2018)：** カリフォルニア最高裁判所は州の賃金命令に基づく被用者の地位の判定にABCテストを採用した：労働者は被用者であり、雇用主体が(A)労働者が管理および指揮から自由であること、(B)労働者が雇用主体の通常の事業過程の外で業務を遂行していること、(C)労働者が慣行的に独立して確立された職業または事業に従事していることを証明しない限り、被用者とされる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/California_State_Capitol.jpg/1280px-California_State_Capitol.jpg" alt="2019年にAB 5が制定されたサクラメントのカリフォルニア州議会議事堂。" loading="lazy" />
+<figcaption>2019年にAB 5が制定されたサクラメントのカリフォルニア州議会議事堂。<span class="credit">Ronbo76, Killiondude, <a href="https://commons.wikimedia.org/wiki/File:California_State_Capitol.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **AB 5（2019年）：** ABCテストをデフォルトの分類基準として法典化した。「B」要件は配車サービス会社にとって特に困難であることが判明した。配車サービス企業の「通常の事業過程の外」で配車サービスドライバーが業務を遂行しているとは主張しがたいためである。
 
 **住民投票提案22号（2020年）：** Uber、Lyft、DoorDashおよびInstacartから2億ドルの資金提供を受けた住民投票により、アプリベースの交通およびデリバリーネットワーク企業がAB 5から適用除外された。提案22号は「福利厚生付き独立請負業者」のハイブリッドモデルを創設し、従事時間中の地域の最低賃金の少なくとも120パーセントの収入保証、週15時間以上のドライバーに対するヘルスケア補助金、および労災保険を保証した。カリフォルニア上級裁判所は2021年8月に提案22号を違憲と宣言したが、カリフォルニア控訴裁判所は2023年3月にこれを覆し、同措置の有効性を支持した。
@@ -136,6 +142,11 @@ COVID-19パンデミック中の過労した配達ライダーの一連の注目
 
 欧州委員会は2022年12月29日にガイドラインを採択し、EU競争法は労働者と比較可能な状況にある単独自営業者による団体交渉を妨げないことを明確にした。これは分類にかかわらずプラットフォーム労働者の集団的交渉を妨げてきた独禁法上の障壁に対処するものである。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="2024年にプラットフォーム労働指令を採択した欧州議会の本会議場。" loading="lazy" />
+<figcaption>2024年にプラットフォーム労働指令を採択した欧州議会の本会議場。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### CJEU
 
 **Uber BV v. Aslam（英国最高裁判所、2021年）：** 厳密にはBrexit後の英国判決であるが、Uberドライバーが最低賃金、有給休暇およびその他の保護を受ける資格のある「労働者」であるとする英国最高裁判所の全員一致の判決は、ヨーロッパ全体で影響力を持ってきた。
@@ -145,6 +156,11 @@ COVID-19パンデミック中の過労した配達ライダーの一連の注目
 ### 欧州社会憲章
 
 欧州社会権委員会は第1条（労働の権利）および第4条（公正な報酬の権利）の解釈を通じてプラットフォーム労働に対処し、各国は分類の如何にかかわらずプラットフォーム労働者が公正な労働条件にアクセスできることを確保しなければならないと認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

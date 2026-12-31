@@ -4,7 +4,8 @@ name: "Treaty Interpretation: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "International Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Neue_Burg,_Hofburg,_Viena,_Austria,_2020-01-31,_DD_25.jpg/1280px-Neue_Burg,_Hofburg,_Viena,_Austria,_2020-01-31,_DD_25.jpg"
+imageCredit: "Diego Delso, <a href=\"https://commons.wikimedia.org/wiki/File:Neue_Burg,_Hofburg,_Viena,_Austria,_2020-01-31,_DD_25.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vienna_Convention_on_the_Law_of_Treaties"
 lastUpdated: "2026-03-16"
@@ -38,6 +39,11 @@ The treaty-making power is vested in the President under Article 73, but treatie
 
 The Constitutional Court (헌법재판소) has addressed treaty interpretation in several landmark cases. In the decision concerning the Korea-Japan Claims Agreement of 1965 (헌재 2011. 8. 30. 2006헌마788), the Court held that the government's failure to pursue diplomatic remedies to resolve the dispute over compensation for former comfort women and forced laborers constituted an unconstitutional omission. The Court engaged in detailed interpretation of Article III of the Claims Agreement, which provided for dispute resolution through diplomatic channels and, failing that, arbitration. The Court determined that the agreement's scope was disputed between Korea and Japan and that the government had a constitutional duty to take diplomatic action.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_(2015).jpg/1280px-Constitutional_Court_of_Korea_(2015).jpg" alt="Constitutional Court of Korea, Seoul" loading="lazy" />
+<figcaption>Constitutional Court of Korea, Seoul<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 The Supreme Court (대법원) has also addressed treaty hierarchy. In the Supreme Court Decision 2013Da208388 (2018), concerning individual claims by Korean forced labor victims against Japanese corporations, the Court held that the 1965 Claims Agreement did not extinguish individuals' rights to claim damages and that claims based on illegal colonial rule and forced mobilization were not covered by the agreement. This interpretation diverged significantly from Japan's position and illustrated the contentious nature of bilateral treaty interpretation.
 
 ### Relationship Between Treaties and Domestic Law
@@ -68,6 +74,11 @@ The Supreme Court's decision in Medellin v. Texas, 552 U.S. 491 (2008), dramatic
 ### VCLT and Interpretive Methods
 
 Although the United States has not ratified the VCLT, the Supreme Court recognizes its interpretive provisions as reflecting customary international law. In Sanchez-Llamas v. Oregon, 548 U.S. 331 (2006), the Court applied VCLT Article 31 principles while emphasizing that U.S. courts retain the ultimate authority to interpret treaties. The Restatement (Fourth) of the Foreign Relations Law of the United States (2018) Section 306 confirms that courts "give effect to the text of treaties, interpreted in good faith in accordance with their ordinary meaning, in their context, and in light of their object and purpose."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="United States Supreme Court Building, Washington, D.C." loading="lazy" />
+<figcaption>United States Supreme Court Building, Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 In practice, U.S. courts employ a textual approach tempered by reference to the Senate's ratification history (comparable to travaux preparatoires), executive branch interpretations (which receive "great weight" under Sumitomo Shoji America, Inc. v. Avagliano, 457 U.S. 176 (1982)), and the Charming Betsy canon (Murray v. The Schooner Charming Betsy, 6 U.S. (2 Cranch) 64 (1804)), which requires courts to construe federal statutes to avoid violating international law where possible.
 
@@ -104,6 +115,11 @@ Germany, as a party to the VCLT since 1987, directly applies its interpretive ru
 
 The BVerfG has held that treaties, upon transformation through Article 59(2), occupy the rank of federal statutory law and may therefore be overridden by subsequent legislation (lex posterior). However, the principle of Volkerrechtsfreundlichkeit means that courts must interpret domestic statutes in conformity with international obligations wherever possible. In the Alteigentumer decision (BVerfG, 2 BvR 955/00, 2004), the Court held that the Basic Law does not require that international treaty law always prevails over domestic statutory law but that the legislature should be presumed not to have intended to deviate from treaty obligations without clear indication.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Federal Constitutional Court of Germany, Karlsruhe" loading="lazy" />
+<figcaption>Federal Constitutional Court of Germany, Karlsruhe<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### EU Treaty Interpretation and German Law
 
 As an EU member state, Germany is bound by the CJEU's interpretations of EU treaties. The BVerfG has recognized EU law primacy with certain constitutional limits, as articulated in the Solange decisions (Solange I, BVerfGE 37, 271 (1974); Solange II, BVerfGE 73, 339 (1986)), the Maastricht decision (BVerfGE 89, 155 (1993)), the Lisbon decision (BVerfGE 123, 267 (2009)), and the PSPP decision (BVerfG, 2 BvR 859/15, May 5, 2020), in which the Court declared for the first time that a CJEU judgment was ultra vires.
@@ -123,11 +139,21 @@ As an EU member state, Germany is bound by the CJEU's interpretations of EU trea
 
 The European Court of Human Rights has developed a distinctive teleological approach to treaty interpretation, treating the European Convention on Human Rights as a "living instrument which must be interpreted in the light of present-day conditions" (Tyrer v. United Kingdom, Application No. 5856/72, Judgment of April 25, 1978). This dynamic interpretive method permits the evolution of Convention rights beyond what the original drafters contemplated. In Golder v. United Kingdom (Application No. 4451/70, 1975), the Court confirmed its reliance on VCLT Articles 31-33, while emphasizing the Convention's "special character as a treaty for the collective enforcement of human rights."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="European Court of Human Rights building, Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights, which treats the Convention as a &quot;living instrument&quot;.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 The autonomous concepts doctrine means that terms used in the Convention (such as "civil rights and obligations" in Article 6) have independent European meanings not determined by any single national legal system (Engel v. Netherlands, 1976). The margin of appreciation doctrine, developed in Handyside v. United Kingdom (Application No. 5493/72, 1976), allows states a degree of discretion in implementing Convention obligations, varying with the nature of the right and the existence or absence of European consensus.
 
 ### EU Treaty Interpretation
 
 The Court of Justice of the European Union applies a predominantly teleological approach to interpreting EU founding treaties, emphasizing the effet utile (useful effect) of treaty provisions. In Van Gend en Loos (Case 26/62, 1963), the Court established that the EEC Treaty created a "new legal order of international law" for the benefit of which states limited their sovereign rights, and that treaty provisions could create direct rights for individuals. Costa v. ENEL (Case 6/64, 1964) established the primacy of EU law over conflicting national law, including subsequent national legislation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Court of Justice of the European Union, Luxembourg" loading="lazy" />
+<figcaption>Court of Justice of the European Union, Luxembourg<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Mixed Agreements and Treaty Interpretation
 

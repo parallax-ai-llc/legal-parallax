@@ -4,7 +4,8 @@ name: "Kapitalertragsteuer: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Steuerrecht", "Investitionsregulierung", "Finanzrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/New_York_Stock_Exchange_August_2017_02.jpg/1280px-New_York_Stock_Exchange_August_2017_02.jpg"
+imageCredit: "Arild Vågen, <a href=\"https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Capital_gains_tax"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ Die Kapitalertragsteuer -- erhoben auf den Gewinn aus dem Verkauf oder der Verä
 
 Südkoreas Bestimmungen zur Kapitalertragsteuer finden sich primär in Kapitel V des Einkommensteuergesetzes (소득세법 제5장 양도소득세). Kapitalerträge werden getrennt vom Gesamteinkommen (종합소득) besteuert, mit eigener Satzstruktur und eigenen Abzugsregeln. Das System legt besonderen Wert auf Immobiliengewinne und spiegelt jahrzehntelange Politik wider, die darauf abzielt, spekulative Immobilientransaktionen in einem Markt einzudämmen, der von extremer Preisvolatilität in den großen Ballungsräumen geprägt ist.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service%28NTS%29.jpg/1280px-South_Korea_National_Tax_Service%28NTS%29.jpg" alt="Sitz des Nationalen Steueramts in Sejong, Südkorea" loading="lazy" />
+<figcaption>Das Nationale Steueramt in Sejong vollzieht die Besteuerung von Veräußerungsgewinnen nach Kapitel V des Einkommensteuergesetzes.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Kapitalerträge aus Immobilien
 
 | Haltedauer / Klassifizierung | Satz |
@@ -42,6 +48,11 @@ Südkoreas Bestimmungen zur Kapitalertragsteuer finden sich primär in Kapitel V
 | Über 2 Jahre | Grundsätzliche Progressivsätze (6-45%) |
 | Mehrhauseigentümer-Zuschlag (2+ Häuser) | Zusätzliche 20% (ausgewiesene Gebiete) |
 | Mehrhauseigentümer-Zuschlag (3+ Häuser) | Zusätzliche 30% (ausgewiesene Gebiete) |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg/1280px-Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg" alt="Hochhaus-Wohnanlage in Daechi-dong, Gangnam, Seoul" loading="lazy" />
+<figcaption>Wohnungen im Seouler Bezirk Gangnam, deren Veräußerungsgewinne bei Mehrfachbesitz seit Langem im Fokus der koreanischen Steuerpolitik stehen.<span class="credit">kallerna, <a href="https://commons.wikimedia.org/wiki/File:Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Die Ausweisung von 투기과열지구 (spekulativ überhitzte Bezirke) und 조정대상지역 (Anpassungszielgebiete) löst die höheren Sätze aus. Seoul und die umliegende Provinz Gyeonggi sind durchgängig ausgewiesen, obwohl einige Gebiete 2022-2023 abgemeldet wurden, als sich der Wohnungsmarkt abkühlte.
 
@@ -85,6 +96,11 @@ Der TCJA schuf Qualified Opportunity Zones (26 U.S.C. § 1400Z-2), die Kapitaler
 
 **Cottage Savings Association v. Commissioner, 499 U.S. 554 (1991):** Der Supreme Court entschied, dass ein Tausch wirtschaftlich ähnlicher Hypothekenportfolios ein "Realisierungs"-Ereignis für Kapitalertragszwecke darstellte, weil die getauschten Vermögenswerte in ihren rechtlichen Ansprüchen "wesentlich unterschiedlich" waren, und etablierte damit den Wesentlichkeitsstandard für die Realisierung.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Der Supreme Court bestimmte in Cottage Savings Association v. Commissioner (1991), wann ein Veräußerungsgewinn steuerlich realisiert ist.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Helvering v. Horst, 311 U.S. 112 (1940):** Etablierte die Doktrin der Einkommenszuordnung im Kapitalertragskontext und verhinderte, dass Steuerzahler Kapitalerträge vermeiden, indem sie einkommensgenerierende Eigentumsrechte an verbundene Parteien abtreten.
 
 ## Deutschland
@@ -96,6 +112,11 @@ Die Behandlung der Kapitalertragsteuer in Deutschland unterscheidet sich erhebli
 ### Finanzanlagen -- Abgeltungsteuer
 
 Seit dem 1. Januar 2009 unterliegen Gewinne aus der Veräußerung von Finanzanlagen (Aktien, Anleihen, Investmentfondsanteile, Derivate), die in privaten Portfolios gehalten werden, der Abgeltungsteuer (pauschale Quellensteuer) zu einem Satz von 25 Prozent, zuzüglich 5,5 Prozent Solidaritätszuschlag auf den Steuerbetrag (effektiver Satz etwa 26,375 Prozent), zuzüglich gegebenenfalls Kirchensteuer. Dies ersetzte das vorherige System, unter dem private Kapitalerträge auf Wertpapiere, die länger als ein Jahr gehalten wurden (die frühere Spekulationsfrist), vollständig steuerfrei waren.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Frankfurt_Stock_Exchange_%28Ank_Kumar%29_03.jpg/1280px-Frankfurt_Stock_Exchange_%28Ank_Kumar%29_03.jpg" alt="Gebäude der Frankfurter Wertpapierbörse" loading="lazy" />
+<figcaption>Seit 2009 unterliegen private Gewinne aus Aktien, die etwa an der Frankfurter Börse gehandelt werden, der Abgeltungsteuer von 25 Prozent.<span class="credit">Ank Kumar, <a href="https://commons.wikimedia.org/wiki/File:Frankfurt_Stock_Exchange_(Ank_Kumar)_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Immobilien -- Spekulationsfrist
 
@@ -118,6 +139,11 @@ Deutschland erlegt strenge Verlustverrechnungsbeschränkungen auf. Verluste aus 
 ### EuGH-Rechtsprechung zur Wegzugsbesteuerung
 
 Der EuGH hat eine bedeutende Rechtsprechung entwickelt, die die Wegzugsbesteuerung der Mitgliedstaaten auf nicht realisierte Kapitalerträge einschränkt:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Gerichtshof der Europäischen Union in Luxemburg" loading="lazy" />
+<figcaption>Der Gerichtshof in Luxemburg entschied in National Grid Indus (C-371/10, 2011), dass die sofortige Erhebung einer Wegzugsteuer auf nicht realisierte Gewinne unverhältnismäßig ist.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **National Grid Indus (C-371/10, 2011):** Der Gerichtshof entschied, dass die sofortige Erhebung der Steuer auf nicht realisierte Gewinne durch die Niederlande, als ein Unternehmen seinen Sitz ins Vereinigte Königreich verlegte, gegen die Niederlassungsfreiheit verstieß. Während die Festsetzung der Steuer zum Zeitpunkt der Verlegung zulässig war, war die sofortige Erhebung unverhältnismäßig. Die Mitgliedstaaten müssen die Möglichkeit der Stundung anbieten.
 

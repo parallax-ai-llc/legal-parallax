@@ -4,7 +4,8 @@ name: "수색 및 압수: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사소송법", "헌법", "프라이버시법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/National_Archives_of_the_United_States_-_Bill_of_Rights.jpg/1280px-National_Archives_of_the_United_States_-_Bill_of_Rights.jpg"
+imageCredit: "Runner1928, <a href=\"https://commons.wikimedia.org/wiki/File:National_Archives_of_the_United_States_-_Bill_of_Rights.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Search_and_seizure"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 **헌법 제12조 제3항:** "체포·구속·압수 또는 수색을 할 때에는 적법한 절차에 따라 검사의 신청에 의하여 법관이 발부한 영장을 제시하여야 한다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Seoul_Central_District_Prosecutors%27_Office_2026.jpg/1280px-Seoul_Central_District_Prosecutors%27_Office_2026.jpg" alt="서울중앙지방검찰청. 한국의 압수·수색은 검사가 청구한 영장을 필요로 한다." loading="lazy" />
+<figcaption>서울중앙지방검찰청. 한국의 압수·수색은 검사가 청구한 영장을 필요로 한다.<span class="credit">Endearing9721, <a href="https://commons.wikimedia.org/wiki/File:Seoul_Central_District_Prosecutors%27_Office_2026.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 **헌법 제16조:** "모든 국민은 주거의 자유를 침해받지 아니한다. 주거에 대한 압수나 수색을 할 때에는 검사의 신청에 의하여 법관이 발부한 영장을 제시하여야 한다."
 
@@ -71,6 +77,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 **수정헌법 제4조:** "국민이 부당한 수색 및 압수로부터 그 신체, 주거, 서류 및 소유물의 안전을 보장받을 권리는 침해되어서는 아니 되며, 영장은 상당한 이유에 기초하여 선서 또는 확인에 의하여 뒷받침되고, 수색할 장소와 압수할 사람 또는 물건을 특정하여 기재한 경우가 아니면 발부되어서는 아니 된다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사. Katz(1967), Riley(2014), Carpenter(2018)는 수정헌법 제4조의 보호를 통화·휴대전화·위치정보로 넓혔다." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사. Katz(1967), Riley(2014), Carpenter(2018)는 수정헌법 제4조의 보호를 통화·휴대전화·위치정보로 넓혔다.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 주요 대법원 판결
 
@@ -113,6 +124,11 @@ Carpenter v. United States, 585 U.S. 296 (2018)에서 대법원은 정부가 무
 
 "(1) 주거는 불가침이다. (2) 수색은 법관에 의해서만, 또는 긴박한 경우 법률이 정한 다른 기관에 의해서만 명령될 수 있으며, 법률이 정한 방식으로만 집행될 수 있다."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg" alt="카를스루에의 독일 연방헌법재판소. 온라인 수색과 통신정보 보관에 관한 결정으로 디지털 감시의 한계를 설정했다." loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소. 온라인 수색과 통신정보 보관에 관한 결정으로 디지털 감시의 한계를 설정했다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### StPO 수색 및 압수 규정
 
 | 조항 | 내용 |
@@ -152,6 +168,11 @@ Carpenter v. United States, 585 U.S. 296 (2018)에서 대법원은 정부가 무
 ### 주요 유럽인권재판소 판결
 
 **Funke v. France (사건번호 10828/84, 1993):** 법원은 프랑스 세관 직원이 행정적 승인만으로 사법 영장 없이 신청인의 주거를 수색한 사건에서 제8조 위반을 인정하였다. 법원은 사적 건물의 수색에는 효과적인 사법적 감독이 필요하다고 강조하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="유럽인권재판소 법정. Big Brother Watch v. UK(2021)는 제8조에 비추어 대량 감청을 심사했다." loading="lazy" />
+<figcaption>유럽인권재판소 법정. Big Brother Watch v. UK(2021)는 제8조에 비추어 대량 감청을 심사했다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Iliya Stefanov v. Bulgaria (사건번호 65755/01, 2008):** 법원은 변호사 사무실에 대한 수색이 변호사-의뢰인 특권을 보호하는 적절한 사법적 감독 및 절차적 보장에 따르지 않은 사건에서 제8조 위반을 인정하였다.
 

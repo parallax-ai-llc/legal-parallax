@@ -4,7 +4,8 @@ name: "抵当権法および差押え法：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "銀行・金融法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Foreclosure_sign.jpeg/1280px-Foreclosure_sign.jpeg"
+imageCredit: "Casey Serin, <a href=\"https://commons.wikimedia.org/wiki/File:Foreclosure_sign.jpeg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mortgage_law"
 lastUpdated: "2026-03-16"
@@ -136,6 +137,11 @@ Grundschuldの抽象的性質は、特にGrundschuldが元の貸付人に対す�
 
 ドイツにおける不動産の差押えは排他的に司法的であり、1897年の強制競売・強制管理法（Gesetz über die Zwangsversteigerung und die Zwangsverwaltung, ZVG）に基づく。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="カールスルーエの連邦通常裁判所(BGH)" loading="lazy" />
+<figcaption>カールスルーエの連邦通常裁判所(BGH)<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **申立ておよび裁判所命令：** 債権者は管轄の区裁判所（Amtsgericht）に強制競売命令（Anordnung der Zwangsversteigerung）を申立てる。裁判所は債権者の権原と担保権の執行力を確認し、土地登記簿に登記される命令を発する。
 
 **鑑定：** 裁判所は不動産の市場価値（Verkehrswert）を決定する専門家を任命する。この鑑定が最低入札額要件の基礎となり、すべての当事者に通知される。
@@ -157,6 +163,11 @@ Grundschuldの抽象的性質は、特にGrundschuldが元の貸付人に対す�
 ### ECHRの比例性枠組み
 
 欧州人権裁判所は、抵当権の実行と基本権の交差について重要な判例法を発展させてきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第1議定書第1条（財産権）：** 差押えは正当な目的に資し、かつ比例的でなければならない財産の剥奪を構成する。裁判所は、差押え手続が適切な手続的保障を提供しているか、売却の代替手段が検討されたか、売却価格が不動産の市場価値と合理的な関係にあるかを審査する。
 

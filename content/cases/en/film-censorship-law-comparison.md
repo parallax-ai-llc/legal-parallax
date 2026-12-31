@@ -4,7 +4,8 @@ name: "Film Classification and Censorship: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Media Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Hollywood_Sign.jpg/1280px-Hollywood_Sign.jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:Hollywood_Sign.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Film_censorship"
 lastUpdated: "2026-03-16"
@@ -41,6 +42,11 @@ South Korea's film classification system has evolved from outright censorship to
 
 The Constitutional Court has played a decisive role in shaping Korea's film classification system:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="The Constitutional Court of Korea in Seoul" loading="lazy" />
+<figcaption>The Constitutional Court of Korea in Seoul<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - **Constitutional Court Decision 93 Hun-Ka 13 (4 October 1996):** The landmark ruling striking down the mandatory pre-screening (사전검열) system as unconstitutional prior restraint. The Court held that Article 21(2) of the Constitution ("censorship of speech and the press shall not be permitted") imposed an absolute prohibition on prior censorship by government bodies. The Court distinguished between impermissible prior censorship (사전검열, where government approval is required before expression) and permissible classification (등급분류, where content is categorized but not prohibited). This decision led to the replacement of the Public Performance Ethics Committee (공연윤리위원회) with the KMRB.
 - **Constitutional Court Decision 2006 Hun-Ka 20 (2008):** Upheld the constitutionality of the Restricted Exhibition rating, finding that the category did not constitute prior censorship because films were not prohibited outright but merely subject to exhibition restrictions. However, the Court emphasized that the classification must be administered through fair procedures and subject to judicial review.
 - **Constitutional Court Decision 2013 Hun-Ma 619 (2016):** Ruled on the KMRB's refusal to classify a documentary film critical of the government, finding that the Board's broad discretion in applying the Restricted Exhibition category must be exercised in a manner consistent with freedom of expression.
@@ -50,6 +56,11 @@ The Constitutional Court has played a decisive role in shaping Korea's film clas
 - **"Moebius" Rating Controversy (2013):** Director Kim Ki-duk's film was initially refused classification by the KMRB due to explicit sexual content. The Seoul Administrative Court overturned the decision, and the film was eventually rated Restricted Exhibition. The case highlighted tensions between artistic expression and the classification system.
 - **"The Interview" (2014):** The KMRB's handling of the controversial Seth Rogen/James Franco comedy about a plot to assassinate North Korean leader Kim Jong-un drew attention to the geopolitical dimensions of film classification in Korea.
 - **"Burning" (2018) and International Festival Films:** Korean filmmakers have complained that the classification system disadvantages art-house films that receive high ratings, limiting their domestic distribution while they succeed internationally.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Busan_Cinema_Center.jpg/1280px-Busan_Cinema_Center.jpg" alt="Busan Cinema Center, home of the Busan International Film Festival" loading="lazy" />
+<figcaption>Busan Cinema Center, home of the Busan International Film Festival<span class="credit">399scout, <a href="https://commons.wikimedia.org/wiki/File:Busan_Cinema_Center.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## United States
 
@@ -87,6 +98,11 @@ The NC-17 rating carries significant commercial consequences: many theater chain
 
 Germany's film classification system combines industry self-regulation with statutory youth protection obligations:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Schloss_Biebrich%2C_Wiesbaden%2C_150726%2C_ako.jpg/1280px-Schloss_Biebrich%2C_Wiesbaden%2C_150726%2C_ako.jpg" alt="Schloss Biebrich in Wiesbaden, where the FSK began its work in 1949" loading="lazy" />
+<figcaption>Schloss Biebrich in Wiesbaden, where the FSK began its work in 1949<span class="credit">Ansgar Koreng, <a href="https://commons.wikimedia.org/wiki/File:Schloss_Biebrich,_Wiesbaden,_150726,_ako.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 - **Grundgesetz Article 5(1):** Guarantees freedom of expression, press freedom, and freedom of art and science. Article 5(1) sentence 3 states: "Eine Zensur findet nicht statt" ("Censorship does not take place"). The Federal Constitutional Court has interpreted this as prohibiting prior censorship (Vorzensur) by government authorities but permitting post-publication restrictions for the protection of youth and personal honor (Article 5(2)).
 - **Jugendschutzgesetz (JuSchG, Youth Protection Act):** Establishes the legal framework for protecting minors from harmful media content. § 11 prohibits the exhibition of films to minors that have not been classified as appropriate for their age group by the supreme Landesbehörde (state authority) or an organization recognized by the state. § 12 restricts the distribution of video recordings to minors in the same manner. § 14 establishes the age classification categories: FSK 0 (no age restriction), FSK 6, FSK 12, FSK 16, FSK 18. § 15 prohibits the distribution to minors of media included in the Index (Liste jugendgefährdender Medien).
 - **FSK (Freiwillige Selbstkontrolle der Filmwirtschaft):** Founded in 1949 under the supervision of the Spitzenorganisation der Filmwirtschaft (SPIO, Peak Organization of the Film Industry). Despite its name suggesting voluntariness, FSK classification is practically mandatory because § 11 JuSchG requires age classification for exhibition to minors. FSK decisions are made by committees including both industry representatives and government-appointed assessors (Ständige Vertreter der Obersten Landesjugendbehörden). Classification criteria include: violence and its depiction, sexual content, use of drugs and alcohol, frightening content, and antisocial behavior.
@@ -107,6 +123,11 @@ The BzKJ's indexing procedure (Indizierung) is a distinctive feature of German m
 - **"Apocalypse Now" Indexing Controversy (1983-2003):** Francis Ford Coppola's film was indexed by the BPjM in 1983 due to its violence. The indexing was removed in 2003 following a reassessment, illustrating the evolving standards of the indexing system and its responsiveness to changing societal norms.
 - **Video Game Indexing Cases:** Germany's indexing system has been particularly active regarding video games, with titles such as "Doom," "Wolfenstein 3D," and "Dead Rising" being indexed or confiscated. The 2021 JuSchG reform introduced a more nuanced approach, requiring consideration of the interactive context and age-appropriate design features.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU Framework
 
 ### Convention Articles
@@ -120,6 +141,11 @@ The BzKJ's indexing procedure (Indizierung) is a distinctive feature of German m
 - **Vereinigung Bildender Künstler v. Austria (ECtHR, 2007, App. No. 68354/01):** The Court found a violation of Article 10 where Austrian courts ordered the removal of a painting by Otto Mühl that satirically depicted public figures in sexual positions. The Court held that artistic satire is a form of expression protected by Article 10 and that the injunction was disproportionate.
 - **Akdas v. Turkey (ECtHR, 2010, App. No. 41056/04):** The Court found a violation of Article 10 where Turkish courts convicted the publisher of Guillaume Apollinaire's novel "The Exploits of a Young Don Juan." The Court held that the conviction of a publisher for distributing a recognized work of European literature was disproportionate.
 - **Mouvement raelien suisse v. Switzerland (ECtHR Grand Chamber, 2012, App. No. 16354/06):** While not a film case, the Grand Chamber addressed the margin of appreciation in content regulation, holding that states have broader latitude regarding the protection of morals but must still demonstrate proportionality.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### AVMSD (Audiovisual Media Services Directive)
 

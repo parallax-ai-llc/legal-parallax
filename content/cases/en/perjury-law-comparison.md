@@ -4,7 +4,8 @@ name: "Perjury: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Court Procedure", "Judicial Integrity"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Statua_Iustitiae.jpg"
+imageCredit: "Deval Kulshrestha, <a href=\"https://commons.wikimedia.org/wiki/File:Statua_Iustitiae.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Perjury"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ When a person who has committed perjury makes a voluntary confession or self-den
 
 **Namsan 300 Million Won Case:** Former Shinhan Bank Chairman Shin Sang-hoon and former president Lee Baek-soon were acquitted of perjury charges. The appellate court, relying on Supreme Court precedent, held that even when defendants are procedurally eligible to testify as witnesses, their status as defendants takes precedence, and they cannot be charged with perjury for false testimony related to their own crimes.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho-dong, Seoul." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-dong, Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Lee Jae-myung Subornation Case (2024):** This politically charged case tested the boundaries of perjury subornation law. Prosecutors sought a 3-year prison term for the opposition leader, alleging he instructed a witness to lie about Lee's past criminal conviction. The acquittal highlighted the high evidentiary burden required to prove subornation.
 
 ## United States
@@ -90,6 +96,11 @@ Each of the 50 states has its own perjury statutes. Penalties vary considerably:
 ### Landmark Cases
 
 **Bronston v. United States, 409 U.S. 352 (1973):** The Supreme Court unanimously held that a literally true but misleading answer to a question under oath does not constitute perjury. Samuel Bronston, a movie producer in bankruptcy proceedings, was asked whether he had ever had any Swiss bank accounts. He responded that his company had an account there for about six months -- a truthful statement that concealed his personal Swiss account held for five years. The Court reasoned that the perjury statute targets willful falsehood, not misleading implication, and that the burden falls on the examining attorney to ask precise follow-up questions. This case remains the leading authority on the "literal truth" defense.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court, which narrowed federal perjury to literally false answers in Bronston v. United States (1973)." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which narrowed federal perjury to literally false answers in Bronston v. United States (1973).<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **United States v. Dunnigan, 507 U.S. 87 (1993):** The Supreme Court upheld sentence enhancement for perjury committed during trial testimony. Sharon Dunnigan testified in her own defense at a cocaine conspiracy trial, denying the inculpatory statements of other witnesses. The district court found she committed perjury and enhanced her sentence under section 3C1.1 of the Sentencing Guidelines. The Court held that this practice does not unconstitutionally burden the right to testify in one's own defense, provided the trial court makes specific findings that the defendant gave false testimony on a material matter with willful intent.
 
@@ -140,6 +151,11 @@ The European Convention on Human Rights does not contain a standalone perjury pr
 ### Landmark ECHR Cases
 
 **Vidal v. Belgium (1992):** The European Court found a violation of Article 6 when the Brussels Court of Appeal refused to hear any defense witnesses and convicted the applicant, a prison warden accused of aiding an escape, to four years imprisonment. The Court held that while Article 6(3)(d) does not require every requested witness to be heard, the refusal to hear any defense witnesses, without reasons, restricted the rights of the defense to an extent incompatible with a fair trial. The case underscores the importance of adversarial testing of testimony as a safeguard against unreliable or false evidence.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Doorson v. The Netherlands (1996):** The Court accepted the use of anonymous witness testimony but held that convictions must not be based "solely or to a decisive extent" on such testimony. This principle, later codified as the "sole or decisive rule," limits the risk that unchallenged -- and potentially false -- testimony can form the basis of a conviction.
 

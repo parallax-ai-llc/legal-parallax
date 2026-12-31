@@ -4,7 +4,8 @@ name: "オープンバンキング規制：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "金融規制"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Euro_bank_notes_centered_%2850s%2C_100s%2C_500s%29%2C_maestro_card%2C_master_card_%E2%80%94_Mattes_2006-05-12.jpg"
+imageCredit: "User:Mattes, <a href=\"https://commons.wikimedia.org/wiki/File:Euro_bank_notes_centered_(50s,_100s,_500s),_maestro_card,_master_card_%E2%80%94_Mattes_2006-05-12.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Open_banking"
 lastUpdated: "2026-03-16"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-16"
 - **Electronic Financial Transactions Act（전자금융거래법）：** 電子決済サービスを規律し、マイデータ体制を補完する決済開始および口座情報サービスの法的枠組みを確立する。
 - **Financial Innovation Support Special Act（금융혁신지원 특별법、2019年）：** 革新的な金融サービスのための規制サンドボックスを設立し、フィンテック企業が最長4年間の緩和された規制条件下でオープンバンキングアプリケーションをテストすることを可能にする。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Government_Complex_Seoul_Main_Building.jpg/1280px-Government_Complex_Seoul_Main_Building.jpg" alt="政府ソウル庁舎本館" loading="lazy" />
+<figcaption>韓国のオープンバンキング制度を所管する金融委員会が入る政府ソウル庁舎。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Government_Complex_Seoul_Main_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 主要原則
 
 韓国のマイデータシステムは2021年12月1日に正式に開始され、金融委員会がマイデータ事業者のライセンス付与および監督を管轄している。2025年時点で、従来の銀行、フィンテックスタートアップ、テクノロジー企業を含む60以上の事業者がマイデータ事業ライセンスを保有している。このシステムは、韓国金融決済院（KFTC、금융결제원）が運営する集中型APIインフラを使用し、データ交換のための標準化されたインターフェースを提供している。
@@ -74,6 +80,11 @@ lastUpdated: "2026-03-16"
   - **実施タイムライン：** 最大規模のデータプロバイダー（資産5,000億ドル超）は2026年4月までに遵守；中規模機関は2027年まで；小規模機関は2028-2030年まで。
 - **Gramm-Leach-Bliley Act（GLBA、15 U.S.C. §§ 6801-6809）：** オープンバンキングのデータ共有と相互作用する金融プライバシーおよびデータセキュリティ要件を確立し、金融機関に対し管理的、技術的、物理的なセーフガードを通じて消費者金融情報を保護することを要求する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Consumer_Financial_Protection_Bureau_%2853844898134%29.jpg/1280px-Consumer_Financial_Protection_Bureau_%2853844898134%29.jpg" alt="ワシントンD.C.の消費者金融保護局(CFPB)本部" loading="lazy" />
+<figcaption>ドッド・フランク法第1033条に基づき消費者の金融データアクセスを規律する消費者金融保護局(CFPB)の本部。<span class="credit">ajay_suresh, <a href="https://commons.wikimedia.org/wiki/File:Consumer_Financial_Protection_Bureau_(53844898134).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 業界標準
 
 単一の義務付けられたAPI標準がない中、米国のオープンバンキングエコシステムは業界主導の標準化に依拠してきた：
@@ -102,6 +113,11 @@ lastUpdated: "2026-03-16"
 - **BGB §§ 675c-676c（決済サービス規定）：** 無権限取引の責任配分（§ 675u：重大な過失がない場合、消費者の負担は最大50ユーロでPSPが責任を負う）および情報提供義務を含む、決済サービス契約の民法上の枠組み。
 - **GDPRおよびBDSG：** オープンバンキングに基づくデータ共有は、処理の適法性（第6条）、目的制限（第5条第1項(b)）、データ主体の権利（第15-22条）を含むGDPR要件に準拠しなければならない。PSD2の同意とGDPRの同意の交差は、重要なコンプライアンス上の課題となっている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg" alt="ドイツ連邦金融監督庁(BaFin)の庁舎" loading="lazy" />
+<figcaption>ドイツでオープンバンキングサービスを提供する決済機関を認可・監督する連邦金融監督庁(BaFin)。<span class="credit">Thomas Wolf (Der Wolf im Wald), <a href="https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 主要原則
 
 ドイツのPSD2実施は、いくつかの特徴的な要因によって形成されてきた：
@@ -126,6 +142,11 @@ lastUpdated: "2026-03-16"
 - **第8条――私生活および家庭生活の尊重を受ける権利：** 金融データ共有は、私生活の構成要素としての個人データに対する第8条の保護に関係する。ECtHRは、金融情報が第8条により保護される個人データを構成することを認めている（M.N. and Others v. San Marino, 2015, App. No. 28005/12）。いかなる強制的データ共有体制も、第8条第2項の比例性要件を満たさなければならない。
 - **第1議定書第1条――財産の保護：** 銀行が保有する金融データは、銀行（独自の事業情報として）と消費者（権利を有する個人データとして）の双方の「所有物」を構成し得る。オープンバンキング義務を通じたかかるデータの強制共有は第1議定書の保護に関わり、データ共有が正当な目的に資し、比例性を維持することが求められる。
 - **第6条――公正な裁判を受ける権利：** オープンバンキング枠組みに基づく規制執行の対象となる消費者および金融機関は、規制決定の司法審査へのアクセスを含む公正な手続きを受ける権利を有する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7c/Piece_of_Berlin_Wall_in_front_of_the_European_Court_of_Human_Rights%2C_Strasbourg.jpg" alt="ストラスブールの欧州人権裁判所前に置かれたベルリンの壁の一部" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。条約第8条は個人の金融データのプライバシーを保護する。<span class="credit">francois from Strasbourg, france, <a href="https://commons.wikimedia.org/wiki/File:Piece_of_Berlin_Wall_in_front_of_the_European_Court_of_Human_Rights,_Strasbourg.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### EU立法枠組み
 

@@ -4,7 +4,8 @@ name: "Divorce Law: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Family Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Supreme_Court_of_India_front_view_03.jpg/1280px-Supreme_Court_of_India_front_view_03.jpg"
+imageCredit: "Pinakpani, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_front_view_03.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Divorce_law_by_country"
 lastUpdated: "2026-03-17"
@@ -45,6 +46,11 @@ The cooling-off period was criticized by feminist scholars and domestic violence
 - The court must first attempt mediation (调解). If mediation fails and the relationship has irretrievably broken down (感情确已破裂), the court shall grant the divorce.
 - Specific circumstances constituting breakdown include: bigamy or cohabitation with a third party, domestic violence or abuse, gambling or drug addiction, and separation for two continuous years.
 - **The "first rejection" problem:** Chinese courts frequently reject first-time divorce petitions, particularly where the non-filing spouse objects. After a petition is rejected, the filing spouse must wait six months before refiling (Article 1079, paragraph 5, added in 2021, provides that if the court rejects a divorce petition and the parties have been separated for a further year, the court shall grant the divorce upon refiling -- addressing the notorious "three-petition" divorce problem).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Marriage_Registration_Office_of_Beijing_Haidian_Civil_Affairs_Bureau_%2820260101152942%29.jpg/1280px-Marriage_Registration_Office_of_Beijing_Haidian_Civil_Affairs_Bureau_%2820260101152942%29.jpg" alt="A marriage registration office of the Haidian District Civil Affairs Bureau in Beijing, where uncontested divorces are registered" loading="lazy" />
+<figcaption>A marriage registration office of the Haidian District Civil Affairs Bureau in Beijing, where uncontested divorces are registered<span class="credit">N509FZ, <a href="https://commons.wikimedia.org/wiki/File:Marriage_Registration_Office_of_Beijing_Haidian_Civil_Affairs_Bureau_(20260101152942).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Property Division
 
@@ -108,6 +114,11 @@ The **Divorce Act 70 of 1979** governs dissolution of civil marriages and, after
 
 **Maintenance:** The Maintenance Act 99 of 1998 provides a mechanism for claiming maintenance, while the Divorce Act section 7(2) allows the court to order a redistribution of assets on divorce from a marriage out of community of property, considering each party's contributions and future needs.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Constitutional_Court_South_Africa.jpg" alt="The Constitutional Court of South Africa, which addressed customary marriages in Mayelane v Ngwenyama (2013)" loading="lazy" />
+<figcaption>The Constitutional Court of South Africa, which addressed customary marriages in Mayelane v Ngwenyama (2013)<span class="credit">Ashraf Hendricks, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## Latin America
 
 ### Brazil: The No-Fault Revolution
@@ -146,6 +157,11 @@ Indonesia's divorce system is bifurcated by religion:
 **Non-Muslim Divorce (District Courts):** Governed by the Civil Code (BW/Burgerlijk Wetboek) and Government Regulation No. 9 of 1975. Grounds include adultery, malicious abandonment, imprisonment for five or more years, severe assault, disability, and continuous disputes.
 
 **Property Division:** Joint marital property (harta bersama) acquired during the marriage is divided equally upon divorce (Article 37, Marriage Law; Article 97, KHI). Pre-marital property (harta bawaan) returns to the original owner. The Religious Courts apply these principles, though local adat (customary law) may influence the characterization of property.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg/1280px-Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg" alt="The Religious Court (Pengadilan Agama) in Bogor, which hears Muslim divorce cases in Indonesia" loading="lazy" />
+<figcaption>The Religious Court (Pengadilan Agama) in Bogor, which hears Muslim divorce cases in Indonesia<span class="credit">Nur Cholis, <a href="https://commons.wikimedia.org/wiki/File:Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Philippines: Life Without Divorce
 

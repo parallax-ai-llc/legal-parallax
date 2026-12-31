@@ -4,7 +4,8 @@ name: "Föderalismus vs. Einheitsstaat: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Verfassungsrecht", "Staatsaufbau", "Dezentralisierung"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Exterior_of_the_Independence_Hall%2C_Aug_2019.jpg/1280px-Exterior_of_the_Independence_Hall%2C_Aug_2019.jpg"
+imageCredit: "Mys 721tx, <a href=\"https://commons.wikimedia.org/wiki/File:Exterior_of_the_Independence_Hall,_Aug_2019.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Federalism"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ Südkorea verfügt über ein zweistufiges Kommunalverwaltungssystem:
 
 Das Gesetz über die kommunale Autonomie (지방자치법) wurde mit Wirkung vom 13. Januar 2022 umfassend überarbeitet. Zentrale Reformen umfassten die Erweiterung des Umfangs lokaler Gesetzgebungsbefugnisse, die Stärkung der Kontrollbefugnisse der Kommunalräte und die Einführung eines kommunalen Autonomie-Ombudssystems. Das umfassende Gesetz über Dezentralisierung und regionale Ausgewogene Entwicklung (지방자치분권 및 지역균형발전에 관한 특별법, 2022) schuf einen Rahmen für die Übertragung zentralstaatlicher Funktionen auf Kommunalverwaltungen und die Förderung einer ausgewogenen regionalen Entwicklung.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Government_Complex_Sejong_20190611_Main_Entrance.jpg/1280px-Government_Complex_Sejong_20190611_Main_Entrance.jpg" alt="Der Regierungskomplex Sejong, errichtet, um zentrale Ministerien aus Seoul zu verlagern" loading="lazy" />
+<figcaption>Der Regierungskomplex Sejong, errichtet, um zentrale Ministerien aus Seoul zu verlagern<span class="credit">Youngjin, <a href="https://commons.wikimedia.org/wiki/File:Government_Complex_Sejong_20190611_Main_Entrance.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 Trotz dieser Reformen bleibt Südkoreas Finanzstruktur stark zentralisiert. Kommunalverwaltungen sind für rund 60 Prozent ihrer Einnahmen von zentralstaatlichen Transfers abhängig, und der Umfang der lokalen Besteuerungsbefugnis bleibt begrenzt. Der National Tax Service (국세청) erhebt rund 78 Prozent der gesamten staatlichen Steuereinnahmen, während lokale Steuern nur etwa 22 Prozent ausmachen.
 
 ## Vereinigte Staaten
@@ -88,6 +94,11 @@ Die Verfassung der Vereinigten Staaten etabliert ein föderales System durch die
 | United States v. Morrison | 2000 | VAWA-Zivilrechtsanspruch überschreitet Handelsbefugnis | Fortgesetzte Grenzen |
 | Gonzales v. Raich | 2005 | Bundesregulierung von selbst angebautem Marihuana im Rahmen der Handelsbefugnis gültig | Weitreichende Auslegung bleibt bestehen |
 | NFIB v. Sebelius | 2012 | Individual Mandate überschreitet Handelsbefugnis (aber als Steuer gültig) | Neue Grenzen der Handelsbefugnis |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Kooperativer Föderalismus
 
@@ -125,6 +136,11 @@ Die Finanzausgleichsreform von 2017 (wirksam ab 2020) konsolidierte das System u
 
 Der Bundesrat besteht aus Mitgliedern der Landesregierungen, wobei jedes Land je nach Bevölkerungszahl drei bis sechs Stimmen erhält. Im Gegensatz zum US-Senat werden Bundesratsmitglieder nicht gewählt, sondern sind Delegierte ihrer Landesregierungen. Jedes Land muss seine Stimmen einheitlich abgeben. Die Zustimmung des Bundesrates ist für Gesetze erforderlich, die Länderinteressen berühren (Zustimmungsgesetze), und er kann gegen andere Gesetze Einspruch erheben (Einspruchsgesetze), wobei solche Einsprüche vom Bundestag zurückgewiesen werden können.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/20220811_Bundesrat_building_01.jpg/1280px-20220811_Bundesrat_building_01.jpg" alt="Das Bundesratsgebäude in Berlin, über das die Länder an der Bundesgesetzgebung mitwirken" loading="lazy" />
+<figcaption>Das Bundesratsgebäude in Berlin, über das die Länder an der Bundesgesetzgebung mitwirken<span class="credit">Flocci Nivis, <a href="https://commons.wikimedia.org/wiki/File:20220811_Bundesrat_building_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## EMRK & EU
 
 ### EU-Grundsätze der Kompetenzausübung
@@ -148,6 +164,11 @@ Artikel 5 EUV legt drei Grundsätze für die Ausübung der EU-Kompetenzen fest:
 ### Europäische Charta der kommunalen Selbstverwaltung
 
 Die Europäische Charta der kommunalen Selbstverwaltung des Europarates (CETS Nr. 122, 1985), die von allen 46 Mitgliedstaaten des Europarats ratifiziert wurde, legt Mindeststandards für die kommunale Autonomie fest, einschließlich:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="Der Europapalast in Straßburg, Sitz des Europarats" loading="lazy" />
+<figcaption>Der Europapalast in Straßburg, Sitz des Europarats<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 - Artikel 2: Der Grundsatz der kommunalen Selbstverwaltung ist in der innerstaatlichen Gesetzgebung und, soweit praktikabel, in der Verfassung anzuerkennen.
 - Artikel 3: Kommunale Selbstverwaltung bezeichnet das Recht und die Fähigkeit der kommunalen Gebietskörperschaften, im Rahmen der Gesetze einen wesentlichen Teil der öffentlichen Angelegenheiten in eigener Verantwortung zum Wohle ihrer Einwohner zu regeln und zu gestalten.

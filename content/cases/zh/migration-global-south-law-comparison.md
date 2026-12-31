@@ -4,7 +4,8 @@ name: "移民与流离失所：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "移民法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Frontera_San_Antonio_-_C%C3%BAcuta_%282018%29_01.jpg/1280px-Frontera_San_Antonio_-_C%C3%BAcuta_%282018%29_01.jpg"
+imageCredit: "Proveaong, <a href=\"https://commons.wikimedia.org/wiki/File:Frontera_San_Antonio_-_C%C3%BAcuta_(2018)_01.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Forced_displacement"
 lastUpdated: "2026-03-17"
@@ -29,6 +30,11 @@ lastUpdated: "2026-03-17"
 ### 户口制度与内部迁移
 
 中国的内部迁移制度以《中华人民共和国户口登记条例》（1958年1月9日由全国人大常委会通过）为基础。这一基础性法规建立了户口制度，要求每个公民向当地机关登记，并按类型（农业/非农业）和地域分类。如种姓歧视文件所述，户口制度为内部流动人口在目的地城市的融入设置了结构性障碍。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%B1%85%E6%B0%91%E6%88%B7%E5%8F%A3%E7%B0%BF.jpg/960px-%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%B1%85%E6%B0%91%E6%88%B7%E5%8F%A3%E7%B0%BF.jpg" alt="中华人民共和国居民户口簿" loading="lazy" />
+<figcaption>中华人民共和国居民户口簿<span class="credit">中华人民共和国政府, <a href="https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%B1%85%E6%B0%91%E6%88%B7%E5%8F%A3%E7%B0%BF.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 中国内部迁移的规模在全球无出其右。国家统计局（NBS）报告2023年有3.76亿国内流动人口（人口流动），其中约1.72亿为跨省流动人口。这一流动人口——大致相当于美国的总人口——面临着基于户口身份的公共服务差异化获取制度。
 
@@ -78,6 +84,11 @@ lastUpdated: "2026-03-17"
 - 在**In Re: Problems and Miseries of Migrant Labourers (2020)**案中，最高法院主动审查流动人口危机，指示各邦政府为滞留劳工提供食物、住所和交通。法院发布命令要求登记流动劳工、运行免费交通，并在返回后提供MGNREGA下的就业。
 - 在**Alakh Alok Srivastava v. Union of India (2020)**案中，法院处理了流动人口在铁轨上步行的困境，指示不得向流动人口收取旅费。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Supreme_Court_of_India_-_Central_Wing.jpg" alt="新德里的印度最高法院" loading="lazy" />
+<figcaption>新德里的印度最高法院<span class="credit">MohitSingh, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_-_Central_Wing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 公民身份与跨境移民
 
 印度的跨境移民问题与公民身份法交织。**2019年《公民身份修正法》（CAA）** 修改了1955年《公民身份法》，为在2014年12月31日之前进入印度的来自阿富汗、孟加拉国和巴基斯坦的受迫害宗教少数族裔（印度教徒、锡克教徒、佛教徒、耆那教徒、祆教徒、基督徒）提供加速公民身份。该法对穆斯林的排斥引发了大规模抗议，并被质疑违反第14条（平等权）。最高法院尚未就CAA的合宪性作出最终裁决，但实施细则已于2024年3月发布。
@@ -93,6 +104,11 @@ lastUpdated: "2026-03-17"
 - **第21(1)条：** 每个人都有迁徙自由权。
 - **第21(3)条：** 每个公民都有进入、留在和居住在共和国任何地方的权利。
 - **第22条：** 每个公民都有自由选择其贸易、职业或专业的权利。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="约翰内斯堡的南非宪法法院" loading="lazy" />
+<figcaption>约翰内斯堡的南非宪法法院<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 南非接纳约25万名经认可的难民和寻求庇护者，主要来自刚果民主共和国、索马里、埃塞俄比亚和津巴布韦。《难民法》规定了不驱回原则（第2条）、工作和学习权（第27(f)条）以及获取基本服务。然而，庇护系统面临长期积压（截至2024年超过18万件待审申请），2017年修正案引入了限制，包括要求在入境5天内提交庇护申请。
 
@@ -149,6 +165,11 @@ lastUpdated: "2026-03-17"
 
 - **T-025/2004判决：** 哥伦比亚宪法法院宣布政府在保护流离失所者权利方面存在"违宪状态"（estado de cosas inconstitucional），通过其Auto机制发布了400多项后续命令，指示政府采取具体行动。
 - **2011年第1448号法律（受害者与土地归还法）：** 建立了受害者赔偿和土地归还的综合框架，设立了专门的土地归还法官并在土地遗弃方面实行举证责任倒置。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Venezuelans_on_C%C3%BAcuta_streets.jpg/1280px-Venezuelans_on_C%C3%BAcuta_streets.jpg" alt="哥伦比亚库库塔街头的委内瑞拉移民" loading="lazy" />
+<figcaption>哥伦比亚库库塔街头的委内瑞拉移民<span class="credit">PROVEA, <a href="https://commons.wikimedia.org/wiki/File:Venezuelans_on_C%C3%BAcuta_streets.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 东南亚
 

@@ -4,7 +4,8 @@ name: "사법적 고문: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사"
 occupation: ["법률사", "비교법", "인권법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Cesare_Beccaria.jpg"
+imageCredit: "Eliseo Sala, <a href=\"https://commons.wikimedia.org/wiki/File:Cesare_Beccaria.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Judicial_torture"
 lastUpdated: "2026-03-16"
@@ -192,6 +193,11 @@ lastUpdated: "2026-03-16"
 4. **다리 나사(Beinschrauben/Spanische Stiefel, "스페인 장화"):** 정강이에 적용되는 금속 또는 목재 만력기.
 5. **물 고문:** 물의 강제 삼킴, 또는 이마에 물 떨어뜨리기.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/De_Constitutio_criminalis_Carolina_%281533%29_001.jpg" alt="사법 고문을 규율한 신성로마제국 형사법전 『카롤리나 형법전』(1533) 표지." loading="lazy" />
+<figcaption>사법 고문을 규율한 신성로마제국 형사법전 『카롤리나 형법전』(1533) 표지.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:De_Constitutio_criminalis_Carolina_(1533)_001.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 계몽주의 폐지 운동
 
 사법적 고문의 폐지는 유럽 계몽주의의 대표적 성과 중 하나였다.
@@ -237,6 +243,11 @@ lastUpdated: "2026-03-16"
 - **인신보호법(1679년):** 인신보호 영장을 강화함으로써, 이 법률은 자의적 구금과 강제 심문에 대한 절차적 보호를 강화했다.
 
 **윌리엄 블랙스톤 경(잉글랜드법 주석, 1765~1769년):** 블랙스톤은 "고문대는 국가의 도구이지, 법의 도구가 아니다"라고 선언했다. 그는 커먼로가 사법적 고문을 결코 허가한 적이 없으며, 대권에 의한 사용은 남용이었고, 자기 부죄 거부권(nemo tenetur seipsum accusare)이 잉글랜드의 자유에 근본적이라고 주장했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/White_Tower%2C_Tower_of_London.jpg" alt="영국에서 국왕 영장에 따른 고문이 주로 행해진 런던탑의 화이트 타워." loading="lazy" />
+<figcaption>영국에서 국왕 영장에 따른 고문이 주로 행해진 런던탑의 화이트 타워.<span class="credit">kazuh from Tokyo, Japan, <a href="https://commons.wikimedia.org/wiki/File:White_Tower,_Tower_of_London.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 역사적 의의와 현대적 유산
 

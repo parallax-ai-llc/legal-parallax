@@ -4,7 +4,8 @@ name: "소유권유보: 관할권별 비교"
 date: "2026-03-16"
 nationality: "국제"
 occupation: ["법률 분석", "비교법", "상법 및 물권법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG"
+imageCredit: "ComQuat, <a href=\"https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Retention_of_title"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-16"
 - **대법원 2003다30463 판결 (2005):** 소유권유보 매도인과 매수인으로부터의 선의취득자 간의 충돌을 다루었다. 법원은 소유권유보 대상 물품을 점유하는 매수인이 민법의 선의취득 규정(제249조)에 따라 선의의 제3자에게 소유권을 이전할 수 있으며, 이는 매도인의 유보된 소유권을 소멸시킨다고 판시하였다.
 - **대법원 2010다49752 판결 (2012):** 매수인이 대금 전액 지급 전에 소유권유보 대상 물품을 전매한 경우, 매도인의 유보된 소유권은 선의의 매수인에 대한 전매에 의해 소멸되며, 매도인은 매수인에 대하여 미지급 대금의 인적 청구권만을 가진다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="판례로 소유권 유보 법리를 발전시킨 대법원." loading="lazy" />
+<figcaption>판례로 소유권 유보 법리를 발전시킨 대법원.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 연장형 및 확대형 소유권유보
 
 한국법은 독일법과 같은 정도로 연장형 또는 확대형 소유권유보를 발전시키지 못하였다. 대법원은 독일의 verlängerter Eigentumsvorbehalt에 상응하는 것(전매대금을 원래 매도인에게 양도) 또는 Kontokorrentvorbehalt(당사자 간 모든 채권을 담보하는 소유권유보)를 권위적으로 인정하지 않았다. 실무적으로 한국의 공급업체들은 연장된 보호를 위해 2010년 동산·채권 등의 담보에 관한 법률을 활용하여 매수인의 재고자산이나 매출채권에 대한 담보권을 등록하고 있다.
@@ -58,6 +64,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 미국은 소유권유보를 유보된 소유권으로 인정하는 대신, UCC 제9편에 따라 담보권으로 재성격화하는 근본적으로 다른 접근법을 취한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Uniform_Commercial_Code.jpg/1280px-Uniform_Commercial_Code.jpg" alt="제9편에서 소유권 유보를 담보권으로 다루는 미국 통일상법전(UCC)." loading="lazy" />
+<figcaption>제9편에서 소유권 유보를 담보권으로 다루는 미국 통일상법전(UCC).<span class="credit">Coolcaesar at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Uniform_Commercial_Code.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **UCC § 2-401(1):** 매수인에게 선적 또는 인도된 물품에 대한 매도인의 소유권(재산권)의 유보 또는 보유는 그 효력이 담보권의 유보로 한정된다. 이 규정은 § 1-201(b)(35)의 "담보권" 정의와 함께, 매수인에게 인도된 물품에 대하여 소유권을 유보한다고 주장하는 매도인은 소유권을 유보한 것이 아니라 제9편의 담보권을 설정한 것으로 간주됨을 의미한다.
 
@@ -170,6 +181,11 @@ DCFR 제IX편은 소유권유보를 물적 담보의 한 형태로 취급하여,
 
 - **CJEU, Lutz v. Bäuerle (Case C-557/13, 2015):** 소유권유보와 EU 도산규정의 상호작용을 다루어, 도산재단에 속하는 자산에 관한 계류 중인 소송에 대한 도산절차의 효력은 절차 개시 회원국의 법에 의해 규율된다고 판시하였다.
 - **CJEU, Senior Home (Case C-195/15, 2016):** 국경 간 소유권유보 상황에서 제10조의 적용을 명확히 하여, 물품이 다른 회원국에 소재하는 경우 매도인 권리의 보호를 확인하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Sign_in_front_of_the_CJEU_complex_March_2023.png" alt="룩셈부르크의 유럽연합 사법재판소." loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소.<span class="credit">Luxofluxo, <a href="https://commons.wikimedia.org/wiki/File:Sign_in_front_of_the_CJEU_complex_March_2023.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

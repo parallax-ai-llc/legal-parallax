@@ -4,7 +4,8 @@ name: "범죄 신고 의무 불이행: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "법조윤리", "공공안전"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Misprision_of_felony"
 lastUpdated: "2026-03-11"
@@ -105,6 +106,11 @@ lastUpdated: "2026-03-11"
 
 독일에서 광범위한 기관 내 아동 성학대가 밝혀진 이후, 2021년 6월의 아동에 대한 성폭력 방지법(Gesetz zur Bekämpfung sexualisierter Gewalt gegen Kinder)은 StGB 제138조의 열거 범죄에 아동 성학대 범죄(StGB 제176조)를 포함하도록 확대하였다. 이는 이전에 가장 중대한 성범죄만 신고의무를 발동시켰던 것에서 중요한 확대였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="연방하원이 있는 베를린 제국의회 의사당" loading="lazy" />
+<figcaption>연방하원이 있는 베를린 제국의회 의사당<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 제139조 -- 면제 및 특권
 
 제139조는 신고의무에 대한 중요한 제한을 규정한다:
@@ -119,11 +125,21 @@ lastUpdated: "2026-03-11"
 
 독일은 과거 범죄의 단순한 미신고를 범죄화하지 않는다. 제138조는 범죄가 계획되었거나 실행 중이며 결과를 아직 회피할 수 있는 경우에만 적용된다. 이는 예방의무(Gefahrenabwehr)와 과거 사건의 소추 지원의무를 구별하는 독일 법적 전통을 반영한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(BGH)" loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH)<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR 및 EU
 
 ### 유럽인권재판소
 
 ECHR는 주로 적극적 의무 원칙을 통해 신고의무를 다루었다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 청사" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 청사<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Z and Others v. United Kingdom (Application No. 29392/95, 2001):** 법원은 영국 사회복지서비스가 상황을 알고 있었음에도 아동을 심각한 학대와 방임으로부터 보호하지 못한 경우 제3조 위반을 인정하였다. 법원은 국가가 알고 있거나 알았어야 할 비인도적 처우를 방지하기 위한 합리적 조치를 취해야 하는 적극적 의무가 있다고 확립하였다.
 
@@ -132,6 +148,11 @@ ECHR는 주로 적극적 의무 원칙을 통해 신고의무를 다루었다:
 ### EU 내부고발자보호지침 2019/1937
 
 이 지침은 EU법 위반을 신고하는 자의 보호에 관한 EU 전역의 최소 기준을 수립한다. 전통적인 형사범죄보다는 기업 및 규제 위반에 초점을 맞추나, 이 지침은 신고의무에 보복에 대한 보호가 수반되어야 한다는 EU의 인식을 반영한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="스트라스부르의 유럽의회 본회의장" loading="lazy" />
+<figcaption>스트라스부르의 유럽의회 본회의장<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### EU 자금세탁방지지침
 

@@ -4,7 +4,8 @@ name: "삼진법: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["형사절차", "양형법", "재범 정책"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Avenal_State_Prison,_Avenal,_California_(20961446413).jpg/1280px-Avenal_State_Prison,_Avenal,_California_(20961446413).jpg"
+imageCredit: "Ken Lund from Reno, Nevada, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Avenal_State_Prison,_Avenal,_California_(20961446413).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Three-strikes_law"
 lastUpdated: "2026-03-11"
@@ -83,6 +84,11 @@ California의 삼진법은 전국에서 가장 광범위한 것으로, 반복 �
 
 **Ewing v. California, 538 U.S. 11 (2003):** 연방대법원은 California의 삼진법이 수정헌법 제8조에 대한 도전에서 합헌이라고 판시하였다. Gary Ewing은 세 번째 삼진으로 골프 클럽 3개(약 1,200달러 상당)를 절취하여 25년~종신형을 선고받았다. O'Connor 대법관의 다수의견은 "좁은 비례성 원칙"을 적용하여, 이 형벌이 극도로 불비례적이지 않으며 각 주가 재범자 양형에서 광범위한 재량을 가진다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 건물" loading="lazy" />
+<figcaption>Ewing v. California(2003)에서 캘리포니아 삼진아웃법을 합헌으로 본 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Lockyer v. Andrade, 538 U.S. 63 (2003):** 법원은 세 번째 삼진으로 150달러 상당의 비디오테이프 상점절도에 대해 50년~종신형(연속 2회)을 유지하며, 이 형벌을 금지하는 명확하게 확립된 연방법이 없다고 판시하였다.
 
 ### California Proposition 36(2012) — 삼진법 개혁법
@@ -126,9 +132,19 @@ Proposition 36은 2012년 11월 6일 유권자의 69%의 찬성으로 승인되�
 
 **M. v. Germany, Application No. 19359/04, 2009년 12월 17일 판결:** 유럽인권재판소는 이전 10년 최대 기한을 넘어선 보안감호의 소급 연장이 제5조 제1항(자유에 대한 권리)과 제7조 제1항(법률 없이 처벌 없음)을 위반한다고 판시하였다. 재판소는 실제로 구금 조건이 일반 징역과 구별되지 않았기 때문에 보안감호를 유럽인권협약상 "형벌"로 분류하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>M. v. Germany(2009) 판결로 보안감호 제도 개혁을 이끈 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 이 획기적 판결은 포괄적인 개혁을 촉발하였다:
 
 **연방헌법재판소, BVerfG 2 BvR 2365/09 (2011):** 연방헌법재판소는 기존 보안감호 규정을 위헌으로 선언하고, 2013년 5월까지 근본적 개혁을 요구하는 과도적 체계를 부과하였다. 재판소는 예방적 구금이 징역형과 질적으로 달라야 한다고 요구하였다(거리유지의무 — Abstandsgebot).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="카를스루에의 독일 연방헌법재판소" loading="lazy" />
+<figcaption>2011년 보안감호 규정을 위헌으로 선언한 연방헌법재판소.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **2013년 개혁법:** 개혁된 규정은 다음을 요구한다:
 - 별도 시설 또는 별도 동에서의 구별된 조건

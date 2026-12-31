@@ -4,7 +4,8 @@ name: "Organized Crime: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Organized Crime", "RICO"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/57/Mafioso_Joseph_Valachi_%28cropped%29.jpg"
+imageCredit: "Warren K. Leffler, <a href=\"https://commons.wikimedia.org/wiki/File:Mafioso_Joseph_Valachi_(cropped).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Organized_crime"
 lastUpdated: "2026-03-11"
@@ -65,6 +66,11 @@ South Korea has witnessed a dramatic transformation of organized crime activity 
 
 South Korean courts have historically taken a strict view of organized crime offenses. The Judicial Research and Training Institute of the Supreme Court has emphasized the need for proportionate sentencing that accounts for both the organizational threat posed by criminal syndicates and the individual culpability of defendants. The Constitutional Court has upheld the enhanced penalty provisions of the Violence Act against challenges based on the principle of proportionality (비례의 원칙) and the presumption of innocence.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea building in Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Legal Framework
@@ -87,6 +93,11 @@ RICO's definitional structure is foundational to its operation:
 | RICO violation (predicate carrying life) | § 1963(a) | Life imprisonment |
 | Criminal forfeiture | § 1963(a) | Mandatory forfeiture of all RICO proceeds and interests |
 | Conspiracy to violate RICO | § 1962(d) | Same penalties as substantive RICO offense |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b6/John_Gotti_FBI_booking_%28cropped%29_2.jpg" alt="FBI booking photo of John Gotti" loading="lazy" />
+<figcaption>Gambino family boss John Gotti, convicted under RICO in 1992 and sentenced to life imprisonment.<span class="credit">FBI New York, <a href="https://commons.wikimedia.org/wiki/File:John_Gotti_FBI_booking_(cropped)_2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Civil RICO (18 U.S.C. Section 1964)
 
@@ -148,6 +159,11 @@ The Bundesgerichtshof (Federal Court of Justice) issued two significant decision
 - **BGH, June 1, 2023 (3 StR 414/22):** The Court upheld the conviction of defendants involved in a hawala banking network that transferred assets totaling over 356 million euros from Germany to Turkey. The Court confirmed that the group constituted a criminal organization under Section 129(2), meeting the requirements of an organized group with an overriding common interest designed to last.
 - **BGH, June 28, 2023 (3 StR 4003/20):** The Court held that the legal requirements of Section 129 can be met in the case of purely online communication, significantly expanding the provision's applicability to digital-age criminal networks that operate without physical meetings or traditional hierarchical structures.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="Federal Court of Justice palace in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe.<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Section 129b — Foreign Criminal and Terrorist Associations
 
 Section 129b extends criminal liability under Sections 129 and 129a to organizations based outside Germany. Prosecution under Section 129b requires authorization by the Federal Ministry of Justice, ensuring a political-legal checkpoint before extending German criminal jurisdiction to foreign entities. This provision has been used extensively in prosecutions related to foreign terrorist organizations, including cases involving the Islamic State and the PKK.
@@ -197,12 +213,22 @@ Europol's EU Serious and Organised Crime Threat Assessment 2025 (EU-SOCTA), rele
 - Online threats — including cyber-attacks, fraud schemes, and child sexual exploitation — have reached unprecedented scale.
 - Physical threats persist in drug trafficking, migrant smuggling, firearms trafficking, and waste crime.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg" alt="Europol headquarters in The Hague" loading="lazy" />
+<figcaption>Europol headquarters in The Hague, which publishes the EU Serious and Organised Crime Threat Assessment.<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_931.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Europol and Eurojust
 
 The EU's operational framework for combating organized crime relies on two key agencies:
 
 - **Europol** (European Union Agency for Law Enforcement Cooperation): Provides intelligence analysis, coordinates cross-border operations, and maintains the Europol Information System. Europol does not possess independent arrest or investigative powers but supports member state law enforcement through Joint Investigation Teams (JITs) and analytical support.
 - **Eurojust** (European Union Agency for Criminal Justice Cooperation): Facilitates judicial cooperation between member states in cross-border organized crime cases, assists with mutual legal assistance requests, and coordinates parallel prosecutions.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Eurojust-building-2017.jpg" alt="Eurojust building in The Hague" loading="lazy" />
+<figcaption>The Eurojust building in The Hague, which coordinates cross-border prosecutions among EU member states.<span class="credit">Eurojust, <a href="https://commons.wikimedia.org/wiki/File:Eurojust-building-2017.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### ECHR Jurisprudence
 
@@ -215,6 +241,11 @@ The European Convention on Human Rights imposes constraints on how member states
 **Article 11 — Freedom of Association:** While Article 11 protects the right to freedom of association, it permits restrictions that are "prescribed by law and necessary in a democratic society" for the prevention of disorder or crime. The Court has upheld the dissolution of associations found to constitute criminal organizations, provided that the interference is proportionate and subject to judicial review.
 
 **Article 1 of Protocol No. 1 — Protection of Property:** Asset confiscation measures must comply with the principle of proportionality. The Court has examined whether confiscation orders in organized crime cases strike a fair balance between the public interest in combating crime and the individual's right to peaceful enjoyment of possessions.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="Courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>The courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

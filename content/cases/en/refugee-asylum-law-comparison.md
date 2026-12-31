@@ -4,7 +4,8 @@ name: "Refugee & Asylum Law: Cross-Jurisdictional Comparison"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Comparative Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/An_Aerial_View_of_the_Za%27atri_Refugee_Camp.jpg/1280px-An_Aerial_View_of_the_Za%27atri_Refugee_Camp.jpg"
+imageCredit: "U.S. Department of State, <a href=\"https://commons.wikimedia.org/wiki/File:An_Aerial_View_of_the_Za%27atri_Refugee_Camp.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_of_asylum"
 lastUpdated: "2026-03-11"
@@ -101,6 +102,11 @@ While immigration law is exclusively federal, state and local governments affect
 
 Germany's asylum framework combines constitutional, statutory, and EU law. Article 16a(1) of the Basic Law (Grundgesetz, GG) declares: "Persons persecuted on political grounds shall have the right of asylum." This constitutional guarantee makes Germany one of the few countries worldwide to enshrine asylum as a fundamental right.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Aerial_Nuremberg_Suedkaserne.jpg" alt="The former Südkaserne in Nuremberg, home of the Federal Office for Migration and Refugees (BAMF)." loading="lazy" />
+<figcaption>The former Südkaserne in Nuremberg, home of the Federal Office for Migration and Refugees (BAMF).<span class="credit">Nico Hofmann, <a href="https://commons.wikimedia.org/wiki/File:Aerial_Nuremberg_Suedkaserne.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 | Source of Law | Provision | Content |
 |---------------|-----------|---------|
 | Grundgesetz Art. 16a | Constitutional law | Right to asylum for politically persecuted persons |
@@ -148,6 +154,11 @@ The ECHR does not contain an express right to asylum, but the European Court of 
 - **Article 13 (Right to an Effective Remedy):** Asylum seekers must have access to an effective remedy with automatic suspensive effect to challenge removal decisions that raise arguable claims under Article 3.
 - **Article 5 (Right to Liberty and Security):** Regulates the detention of asylum seekers, requiring that detention be lawful, necessary, and proportionate, with access to judicial review.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Key Case Law
 
 ***Soering v. United Kingdom* (App. No. 14038/88, 1989):** The foundational case establishing that Article 3 ECHR prohibits removal of a person to a state where there are substantial grounds for believing they would face a real risk of torture or inhuman or degrading treatment. Though not an asylum case, Soering established the extraterritorial application of Article 3 that underpins refugee protection.
@@ -175,6 +186,11 @@ The ECHR does not contain an express right to asylum, but the European Court of 
 The New Pact on Migration and Asylum, adopted by the European Parliament and Council in May 2024, represents the most comprehensive overhaul of the EU asylum system since the CEAS was first established:
 
 **Screening Regulation:** Introduces mandatory screening of all third-country nationals arriving irregularly at EU external borders, including identity checks, health and security screenings, and fingerprinting within the Eurodac database, to be completed within seven days of apprehension.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/European_Parliament_hemicycle.jpg/1280px-European_Parliament_hemicycle.jpg" alt="The European Parliament, which adopted the Pact on Migration and Asylum in 2024." loading="lazy" />
+<figcaption>The European Parliament, which adopted the Pact on Migration and Asylum in 2024.<span class="credit">European Parliament, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_hemicycle.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Asylum and Migration Management Regulation:** Replaces the Dublin III Regulation with a reformed responsibility-sharing system. The new rules maintain the principle that the Member State of first irregular entry is generally responsible, but introduce a mandatory solidarity mechanism under which all Member States must contribute to burden-sharing through relocation of asylum seekers, financial contributions, or operational support.
 

@@ -4,7 +4,8 @@ name: "Factoring and Receivables Financing: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Commercial Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Onesimus_Ustonson_1772_invoice_and_receipt.jpg/1280px-Onesimus_Ustonson_1772_invoice_and_receipt.jpg"
+imageCredit: "Onesimus Ustonson, <a href=\"https://commons.wikimedia.org/wiki/File:Onesimus_Ustonson_1772_invoice_and_receipt.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Factoring_(finance)"
 lastUpdated: "2026-03-16"
@@ -110,6 +111,11 @@ Germany's factoring law operates within the BGB's general assignment framework b
 
 **Section 407 BGB:** If the debtor performs to the assignor without knowledge of the assignment, or if legal transactions (including set-off) occur between the debtor and the assignor, the debtor is protected against the assignee. This provision creates the practical importance of notification: while not legally required for the validity of the assignment, notification prevents the debtor from discharging the debt by payment to the assignor.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Factoring Contract Law
 
 German law distinguishes between "echtes Factoring" (non-recourse factoring, where the factor assumes the credit risk) and "unechtes Factoring" (recourse factoring, where the assignor retains the credit risk). This distinction has significant consequences for accounting treatment, insolvency law classification, and regulatory requirements.
@@ -136,6 +142,11 @@ Since November 25, 2008, factoring has been classified as a financial service (F
 
 The Ottawa Convention, adopted on May 28, 1988, was the first international instrument specifically addressing factoring. It entered into force on May 1, 1995, and has been ratified by relatively few states (including France, Italy, Germany, Hungary, Latvia, and Nigeria, but not South Korea, the United States, or the United Kingdom).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Sede_UNIDROIT_Roma.jpeg/1280px-Sede_UNIDROIT_Roma.jpeg" alt="Villa Aldobrandini in Rome, seat of UNIDROIT, which drafted the 1988 Ottawa Convention on International Factoring" loading="lazy" />
+<figcaption>Villa Aldobrandini in Rome, seat of UNIDROIT, which drafted the 1988 Ottawa Convention on International Factoring<span class="credit">Carlo Dani, <a href="https://commons.wikimedia.org/wiki/File:Sede_UNIDROIT_Roma.jpeg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Article 1 -- Scope:** The Convention applies to factoring contracts where the factor performs at least two of the following functions: financing the supplier, maintenance of accounts relating to receivables, collection of receivables, and protection against default in payment by debtors.
 
 **Article 6 -- Override of Anti-Assignment Clauses:** The assignment of a receivable by the supplier to the factor is effective notwithstanding any agreement between the supplier and the debtor prohibiting such assignment. This provision was groundbreaking at the time of adoption and influenced subsequent developments in national law.
@@ -153,6 +164,11 @@ The UN Convention, adopted by the General Assembly on December 12, 2001, has not
 ### EU Late Payment Directive 2011/7/EU
 
 The directive combats late payment in commercial transactions by establishing maximum payment terms (30 days for public authorities, 60 days for business-to-business unless expressly agreed) and automatic interest on late payments. By reducing payment uncertainty, the directive indirectly supports factoring by making receivables more predictable and valuable.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission" loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### EU Anti-Money Laundering Framework
 

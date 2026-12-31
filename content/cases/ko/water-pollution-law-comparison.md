@@ -4,7 +4,8 @@ name: "수질 오염: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["환경법", "공중보건", "수자원 관리"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Blue_Plains_Advanced_Wastewater_Treatment_Plant_aerial_view%2C_2025.jpg/1280px-Blue_Plains_Advanced_Wastewater_Treatment_Plant_aerial_view%2C_2025.jpg"
+imageCredit: "Sdkb, <a href=\"https://commons.wikimedia.org/wiki/File:Blue_Plains_Advanced_Wastewater_Treatment_Plant_aerial_view,_2025.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Water_pollution"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ lastUpdated: "2026-03-11"
 
 4대강 살리기 사업은 2012년에 완료되었으며, 약 22조 원의 비용으로 16개 보 건설과 대규모 준설을 포함하였다. 이 사업은 수생 생태계 교란과 조류 발생을 야기한다는 비판을 받아 크게 논란이 되었다. 2017년 이후 재평가 노력의 일환으로 여러 보가 개방되거나 철거되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/%EB%8B%AC%EC%84%B1%EB%B3%B4.jpg/1280px-%EB%8B%AC%EC%84%B1%EB%B3%B4.jpg" alt="낙동강 달성보" loading="lazy" />
+<figcaption>2012년 완공된 4대강 살리기 사업으로 건설된 보 가운데 하나인 낙동강 달성보.<span class="credit">Sanggok0225, <a href="https://commons.wikimedia.org/wiki/File:%EB%8B%AC%EC%84%B1%EB%B3%B4.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 법적 체계
@@ -70,6 +76,11 @@ NPDES 허가 프로그램은 허가 없이 "점오염원"에서 "항행 가능�
 ### Sackett v. EPA, 598 U.S. 651 (2023)
 
 연방대법원은 CWA의 관할 범위를 크게 축소하여, "미국의 수역"에는 전통적 항행 가능 수역과 "지속적인 표면 연결"이 있어 "수역과 습지 사이에 명확한 경계가 없는" 습지만이 포함된다고 판시하였다. 이 판결은 EPA가 이전에 사용하던 "중요한 연관성" 기준을 기각하고 고립된 습지와 간헐적 수로에 대한 연방 규제 권한을 실질적으로 축소하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="미국 연방대법원 청사" loading="lazy" />
+<figcaption>Sackett v. EPA(2023)에서 습지에 대한 청정수법 관할 범위를 좁힌 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 비점오염원
 
@@ -139,11 +150,21 @@ UWWTD는 도시 폐수의 수집 및 처리를 요구한다:
 
 2024년에 개정된 UWWTD가 채택되어 처리 요건을 확대하고, 처리장의 에너지 중립 목표를 도입하며, 의약품 및 화장품 미량오염물질에 대한 확대생산자책임을 수립하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Daugavgr%C4%ABva_wastewater_treatment_plant%2C_2022.jpg/1280px-Daugavgr%C4%ABva_wastewater_treatment_plant%2C_2022.jpg" alt="리가의 다우가브그리바 하수처리장" loading="lazy" />
+<figcaption>라트비아 리가의 다우가브그리바 하수처리장. 도시폐수처리지침은 EU 도시들에 생활하수의 수집과 처리를 의무화한다.<span class="credit">Mosbatho, <a href="https://commons.wikimedia.org/wiki/File:Daugavgr%C4%ABva_wastewater_treatment_plant,_2022.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### ECHR 환경권
 
 **Budayeva and Others v. Russia(Application No. 15339/02, 2008):** 법원은 상수도를 오염시킨 산사태로부터 주민을 보호하지 못한 국가의 부작위에 관하여 제2조(생명권) 및 제13조 위반을 인정하여 환경 재해 예방에 대한 적극적 의무를 수립하였다.
 
 **Tatar v. Romania(Application No. 67021/01, 2009):** 2000년 Baia Mare 시안화물 유출 사고에 관하여, 법원은 심각한 수질 오염을 초래한 광산 활동을 규제하지 못한 국가의 부작위로 인한 제8조(사생활) 위반을 인정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>제8조의 사생활 존중권에서 환경 보호 의무를 도출해 온 스트라스부르의 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

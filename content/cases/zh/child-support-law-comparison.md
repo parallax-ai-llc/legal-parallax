@@ -4,7 +4,8 @@ name: "子女抚养费：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["家庭法", "儿童权利", "福利法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg/1280px-NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg"
+imageCredit: "Островский Александр, Киев, <a href=\"https://commons.wikimedia.org/wiki/File:NRW,_D%C3%BCsseldorf_-_Oberlandesgericht.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_support"
 lastUpdated: "2026-03-11"
@@ -101,6 +102,11 @@ lastUpdated: "2026-03-11"
 
 在Turner v. Rogers, 564 U.S. 431 (2011)案中，最高法院裁定正当程序条款不自动要求在因子女抚养费未支付的民事藐视法庭程序中为经济困难被告指定律师。但法院要求替代性程序保障，包括关于支付能力是关键问题的通知、报告经济信息的表格以及法院关于支付能力的明确认定。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>美国最高法院在 Turner v. Rogers（2011年）案中裁定，因未付抚养费面临民事藐视法庭程序的贫困父母并不当然享有指定律师的权利，但必须获得替代性程序保障。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 追收统计
 
 联邦子女抚养费计划在2023财年收取了约348亿美元，服务约1320万名儿童。然而，累计欠款总额超过1130亿美元，反映出裁定金额与实际收取金额之间长期存在的差距。成本效益比（每美元支出的收取额）已从2008年的约4.68美元提高到2023年的约5.72美元。
@@ -154,6 +160,11 @@ StGB第170条（Verletzung der Unterhaltspflicht——违反赡养义务）将�
 
 第4/2009号理事会条例关于赡养义务的管辖权、准据法、判决的承认和执行，为欧盟内跨境赡养案件提供了全面框架。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="卢森堡的欧盟法院" loading="lazy" />
+<figcaption>卢森堡的欧盟法院负责解释《扶养条例》在跨境案件中的管辖与承认规则。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **管辖权：** 该条例基于被告的惯常居所、债权人的惯常居所或对身份诉讼（如离婚）有管辖权的法院确立管辖权（第3条）。
 
 **准据法：** 对于受2007年海牙议定书约束的成员国，通常适用债权人惯常居所地的法律（议定书第3条）。当事人在特定情况下也可约定准据法。
@@ -172,6 +183,11 @@ StGB第170条（Verletzung der Unterhaltspflicht——违反赡养义务）将�
 ### 欧洲人权法院判例法
 
 **Airey v. Ireland (1979)：** 法院确立第6条要求有效获得家庭法院诉讼的途径，包括必要时的法律援助，涵盖子女抚养费请求。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>欧洲人权法院依据家庭生活受尊重权和公正审判权审查子女抚养费的执行。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Iosub Caras v. Romania（申请号7198/04，2006年7月27日）：** 法院强调各国在第8条下有积极义务确保子女赡养令得到有效执行，认定执行中的不合理延迟侵犯了申请人的权利。
 

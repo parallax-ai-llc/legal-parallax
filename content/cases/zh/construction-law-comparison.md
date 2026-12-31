@@ -4,7 +4,8 @@ name: "建设工程合同法：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "建设工程法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Construction_site_and_tower_cranes_near_the_West_40th_Street_%28NYC%29_May_2023.jpg/1280px-Construction_site_and_tower_cranes_near_the_West_40th_Street_%28NYC%29_May_2023.jpg"
+imageCredit: "Benoît Prieur, <a href=\"https://commons.wikimedia.org/wiki/File:Construction_site_and_tower_cranes_near_the_West_40th_Street_(NYC)_May_2023.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Construction_law"
 lastUpdated: "2026-03-16"
@@ -53,6 +54,11 @@ lastUpdated: "2026-03-16"
 ### 《住宅法》与公寓建设
 
 鉴于韩国以公寓为主导的独特住宅市场，《住宅法》（주택법）和《集合建筑物所有及管理法》（집합건물의 소유 및 관리에 관한 법률）对住宅建设提出了具体要求，包括强制性缺陷保修、缺陷保证金托管以及业主委员会对建筑商提起缺陷索赔的权利。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/32/Jamsil_Apartment_Complex_Phase_5_%285460805782%29.jpg" alt="首尔蚕室公寓小区的高层住宅楼" loading="lazy" />
+<figcaption>以公寓为主的韩国住房市场受《住宅法》和《集合建筑法》规制，这些法律规定了强制性瑕疵担保和瑕疵保证金。<span class="credit">InSapphoWeTrust from Los Angeles, California, USA, <a href="https://commons.wikimedia.org/wiki/File:Jamsil_Apartment_Complex_Phase_5_(5460805782).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **公寓小区缺陷争议：** 《公寓管理法》（공동주택관리법）建立了专门的缺陷争议解决程序，包括强制性缺陷检查、修补请求程序和公寓小区缺陷纠纷调解委员会。
 
@@ -132,6 +138,11 @@ VOB/B是德国建设合同中占主导地位的标准格式，尤其在公共采
 
 **BGH, VII ZR 269/20 (2022)：** 联邦最高法院澄清了新第650b条下定作人变更权的范围，认定该权利适用于改变约定建设成果的变更，而不仅仅是改变履行方式。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="卡尔斯鲁厄的德国联邦最高法院大楼" loading="lazy" />
+<figcaption>德国联邦最高法院在VII ZR 269/20号判决（2022年）中认定，《民法典》第650b条规定的发包人变更权亦及于对约定工程结果的变更。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BGH, VII ZR 192/19 (2021)：** 法院处理了VOB/B与强制性消费者保护条款之间的关系，认定纳入消费者建设合同的个别VOB/B条款须受《民法典》第305-310条一般交易条件审查的约束。
 
 ## 欧洲人权法院与欧盟
@@ -153,6 +164,11 @@ VOB/B是德国建设合同中占主导地位的标准格式，尤其在公共采
 ### 欧盟公共采购指令2014/24/EU
 
 该指令统一了超过门槛金额（目前工程为538.2万欧元）的公共工程合同的授予程序。成员国须适用公开程序、限制程序、竞争性对话程序或事先公告的谈判程序。该指令涉及异常低报价、分包条款和合同变更规则。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="布鲁塞尔欧盟委员会总部贝尔莱蒙大楼" loading="lazy" />
+<figcaption>第2014/24/EU号指令统一了各成员国超过欧盟门槛的公共工程合同授予程序。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **第72条（合同变更）：** 在特定条件下无需新的采购程序即可变更合同，包括：工程合同变更金额低于原合同价值15%的变更；因不可预见情况导致的必要变更；以及非实质性变更。该条款解决了建设采购中执行阶段灵活性需求与竞争性采购程序完整性之间的关键张力。
 

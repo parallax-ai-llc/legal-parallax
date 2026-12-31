@@ -4,7 +4,8 @@ name: "Food Safety: Cross-Jurisdictional Comparison"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Comparative Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/EFSA_Parma_Headquarters.jpeg/1280px-EFSA_Parma_Headquarters.jpeg"
+imageCredit: "Carlo Dani, <a href=\"https://commons.wikimedia.org/wiki/File:EFSA_Parma_Headquarters.jpeg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Food_safety"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ Key provisions of the Food Sanitation Act:
 ### Federal Framework
 
 The United States food safety system is governed by a complex web of federal statutes administered primarily by the Food and Drug Administration (FDA) and the United States Department of Agriculture (USDA):
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/FDA_Entrance_%2816792957331%29.jpg/1280px-FDA_Entrance_%2816792957331%29.jpg" alt="Entrance to the U.S. Food and Drug Administration campus at White Oak, Maryland" loading="lazy" />
+<figcaption>Entrance to the U.S. Food and Drug Administration campus at White Oak, Maryland<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:FDA_Entrance_(16792957331).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 - **Federal Food, Drug, and Cosmetic Act (FDCA), 21 U.S.C. sections 301-399i:** The primary statute governing the safety, labeling, and adulteration of food products. First enacted in 1938, it replaced the Pure Food and Drug Act of 1906.
 
@@ -177,6 +183,11 @@ Additional criminal provisions under the Strafgesetzbuch (StGB):
 
 **Horse Meat Scandal (2013):** While originating in other EU member states, the discovery of undeclared horse meat in products labeled as beef had significant ramifications in Germany. German authorities conducted extensive testing and identified fraudulently labeled products in the German supply chain. The scandal led to enhanced EU-wide controls under Regulation (EU) 2017/625 and the establishment of the EU Food Fraud Network.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Huevos_de_gallina.jpg/1280px-Huevos_de_gallina.jpg" alt="Hen's eggs; contaminated eggs were at the centre of Germany's dioxin scandal (2010–2011) and the 2017 fipronil crisis" loading="lazy" />
+<figcaption>Hen's eggs; contaminated eggs were at the centre of Germany's dioxin scandal (2010–2011) and the 2017 fipronil crisis<span class="credit">Renérafael, <a href="https://commons.wikimedia.org/wiki/File:Huevos_de_gallina.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU Framework
 
 ### Convention Articles
@@ -226,6 +237,11 @@ Requires member states to ensure that serious violations of EU environmental law
 **CJEU, Lidl Italia, C-134/15 (2016):** The Court addressed the labeling requirements for food products under Regulation (EU) No. 1169/2011, including requirements for allergen declarations and country of origin labeling. The decision clarified that member states may impose additional national labeling requirements only where not in conflict with EU harmonized rules.
 
 **BVerfG, 1 BvR 1826/18 (2018):** The German Federal Constitutional Court addressed the constitutionality of public disclosure of food safety violations under LFGB section 40. The Court held that the provision was generally compatible with the Basic Law's protection of professional freedom (Art. 12 GG) and property (Art. 14 GG), but required that disclosure be limited to cases where there is a sufficient factual basis and the public interest outweighs the business's interest in confidentiality.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="The Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Member State Obligations
 

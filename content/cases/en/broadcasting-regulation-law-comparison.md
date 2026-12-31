@@ -4,7 +4,8 @@ name: "Broadcasting Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Media Law", "Telecommunications Law", "Constitutional Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/KBS%EB%B3%B8%EA%B4%80_%EC%A0%84%EA%B2%BD.jpg/1280px-KBS%EB%B3%B8%EA%B4%80_%EC%A0%84%EA%B2%BD.jpg"
+imageCredit: "Narubaru7, <a href=\"https://commons.wikimedia.org/wiki/File:KBS%EB%B3%B8%EA%B4%80_%EC%A0%84%EA%B2%BD.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Broadcast_law"
 lastUpdated: "2026-03-11"
@@ -70,6 +71,11 @@ The FCC exercises regulatory authority over broadcasting through licensing, cont
 
 **Licensing:** Broadcast licenses are issued for eight-year terms. License renewal is subject to public interest review. The FCC conducts spectrum auctions for new licenses.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/FCC_HQ.jpg/1280px-FCC_HQ.jpg" alt="Federal Communications Commission headquarters" loading="lazy" />
+<figcaption>Headquarters of the Federal Communications Commission, which licenses broadcasters under the Communications Act of 1934.<span class="credit">Ser Amantio di Nicolao, <a href="https://commons.wikimedia.org/wiki/File:FCC_HQ.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **Content Regulation:** The FCC's authority to regulate broadcast content is narrower than in most other democracies:
 - **Indecency (18 U.S.C. Section 1464):** The FCC may impose forfeiture penalties for "obscene, indecent, or profane language" broadcast between 6 AM and 10 PM. The Supreme Court upheld this authority in FCC v. Pacifica Foundation, 438 U.S. 726 (1978).
 - **Children's Television Act (1990):** Requires broadcasters to serve the educational and informational needs of children.
@@ -91,6 +97,11 @@ The Corporation for Public Broadcasting (CPB), established by the Public Broadca
 ### Legal Framework
 
 Germany's broadcasting regulation is among the most elaborate in the world, reflecting the constitutional significance attached to broadcasting as a medium of public opinion formation (öffentliche Meinungsbildung).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/ZDF-Sendezentrum_20211105_Mainz_HOF07801.jpg/1280px-ZDF-Sendezentrum_20211105_Mainz_HOF07801.jpg" alt="ZDF broadcasting centre in Mainz" loading="lazy" />
+<figcaption>The ZDF broadcasting centre in Mainz; Germany’s public broadcasters are funded by the Rundfunkbeitrag and governed by interstate treaties of the Länder.<span class="credit">PantheraLeo1359531, <a href="https://commons.wikimedia.org/wiki/File:ZDF-Sendezentrum_20211105_Mainz_HOF07801.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Federal Constitutional Court Broadcasting Decisions (Rundfunkurteile):** The BVerfG has issued a series of landmark decisions shaping broadcasting law:
 
@@ -143,6 +154,11 @@ Regulation (EU) 2024/1083, adopted on April 11, 2024, represents the first EU-wi
 ### ECHR Jurisprudence
 
 **Informationsverein Lentia v. Austria (Application No. 13914/88, Judgment of November 24, 1993):** The Court held that Austria's state broadcasting monopoly violated Article 10, as the technical restrictions on broadcasting frequencies do not justify an absolute state monopoly. However, the Court recognized that licensing systems are permitted under Article 10(1), third sentence.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Centro Europa 7 S.r.l. and Di Stefano v. Italy (Application No. 38433/09, Grand Chamber Judgment of June 7, 2012):** The Grand Chamber found that Italy's failure to allocate broadcasting frequencies to a licensed operator for more than a decade violated Article 10 and Article 1 of Protocol No. 1. The judgment emphasized the state's positive obligation to ensure effective media pluralism.
 

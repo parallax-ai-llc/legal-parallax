@@ -4,7 +4,8 @@ name: "フィンテック規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["銀行法", "金融規制", "テクノロジー法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg"
+imageCredit: "Thomas Wolf (Der Wolf im Wald), <a href=\"https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Financial_technology"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 米国には統一されたフィンテック規制枠組みが存在せず、フィンテック企業が対処しなければならない連邦法と州法の複雑なパッチワークが生じている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="ワシントンD.C.の米国証券取引委員会(SEC)本部" loading="lazy" />
+<figcaption>ワシントンD.C.の米国証券取引委員会(SEC)本部<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **連邦規制の状況：**
 
@@ -146,6 +152,11 @@ EUは世界で最も包括的なフィンテック規制パッケージを採択
 
 EUはフィンテックの異なる側面に対応する階層的規制アーキテクチャを構築してきた：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧州委員会本部のベルレモン・ビル(ブリュッセル)" loading="lazy" />
+<figcaption>欧州委員会本部のベルレモン・ビル(ブリュッセル)<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 | 規則/指令 | 焦点 | 状況 |
 |-----------|------|------|
 | PSD2 (2015/2366) | 決済サービスおよびオープンバンキング | 施行中；PSD3提案（2023年） |
@@ -172,6 +183,11 @@ EU AI法（Regulation (EU) 2024/1689）は、いくつかのフィンテック�
 **Satakunnan Markkinapörssi Oy v. Finland (Application No. 931/13, Grand Chamber, June 27, 2017)：** 裁判所は金融データの公開の文脈においてデータ保護と情報の自由のバランスを取り扱い、オープンバンキングおよび金融データの集約に関連する原則を確立した。
 
 **ECHR第8条と金融データ：** ECHRは金融データが第8条により保護される「私生活」の情報を構成することを一貫して判示してきた。したがって、フィンテック企業による金融データの処理は、GDPRおよび各国のデータ保護法を通じて実施される条約の要件に準拠しなければならない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所(人権宮)" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所(人権宮)<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### PSD2とオープンバンキング
 

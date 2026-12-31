@@ -4,7 +4,8 @@ name: "脅迫罪：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "公共安全", "脅威評価"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Photo by Mr. Kjetil Ree., <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Intimidation"
 lastUpdated: "2026-03-11"
@@ -49,6 +50,11 @@ lastUpdated: "2026-03-11"
 ### 司法解釈
 
 大韓民国大法院（대법원）は脅迫罪の解釈において複数の重要な原則を確立してきた。大法院判決2007Do606（2007年）において、裁判所は脅迫が明示的に言語的である必要はなく、危害の黙示的約束を伝達する行為、身振り、または状況を通じて伝達され得ると判示した。裁判所はまた、脅迫は被害者の立場にある合理的な人間の観点から、当事者間の関係、伝達がなされた文脈、および脅迫された危害の具体性を考慮して評価されなければならないと明確にした。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの韓国大法院庁舎" loading="lazy" />
+<figcaption>大法院は2007ド606判決で、脅迫は行動や状況によっても伝えられ得るものであり、合理的な人の視点から判断すべきだと判示した。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 他の法令との関係
 
@@ -100,6 +106,11 @@ lastUpdated: "2026-03-11"
 
 ドイツはStGB第241条（Bedrohung）を通じて脅迫罪に対処しており、同条は2021年3月30日の右翼過激主義およびヘイトクライム対策法（Gesetz zur Bekämpfung des Rechtsextremismus und der Hasskriminalität）により大幅に拡大された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="連邦議会が置かれるベルリンの帝国議会議事堂" loading="lazy" />
+<figcaption>連邦議会は2021年3月30日の右翼過激主義・ヘイトクライム対策法により、刑法典第241条を拡大した。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **2021年改正前の条文：** 第241条は従来、Verbrechen（最低1年以上の自由刑が科される重大犯罪）を犯す旨の脅迫のみを犯罪化していた。この制限は、軽微な暴行、セクシャルハラスメント、または器物損壊の脅迫が重大犯罪の脅迫を構成しない限り対象とならないことを意味していた。
 
 **2021年改正後の条文：** 改正された第241条は脅迫罪の範囲を大幅に拡大した：
@@ -123,11 +134,21 @@ lastUpdated: "2026-03-11"
 
 連邦憲法裁判所（Bundesverfassungsgericht）は複数の判決において保護される表現と脅迫罪の境界を扱ってきた。画期的なWunsiedel判決（BVerfGE 124, 300、2009年）において、裁判所は基本法第5条第2項に基づく表現制限の一般的枠組みは、制限が正当な目的に資し、適切かつ必要であり、比例性を維持することを要求すると判示した。脅迫罪に適用すると、政治的言論の文脈における曖昧または誇張的な声明は高度の保護を受ける一方、特定された個人に向けられた具体的かつ信用性のある脅迫は憲法上の保護の範囲外にあることを意味する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="カールスルーエの連邦憲法裁判所（Bundesverfassungsgericht）" loading="lazy" />
+<figcaption>連邦憲法裁判所はWunsiedel決定（BVerfGE 124, 300, 2009年）で、基本法第5条2項に基づく表現制限の比例性の枠組みを示した。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR・EU
 
 ### 欧州人権裁判所
 
 ECHRは主に第10条（表現の自由）および第8条（私生活の尊重に対する権利）の視点から脅迫罪に関する実質的な判例法を発展させてきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>大法廷はPerinçek v. Switzerland（2015年）で、表現が第10条の下で刑事制裁を正当化するほど危険かどうかを判断する要素を示した。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Perinçek対スイス[大法廷]（申立番号27510/08、2015年）：** 主にジェノサイド否認に関する事件であるが、大法廷の分析は、言論がいつ刑事制裁を正当化するのに十分な危険を生じさせるかを評価するための包括的な枠組みを確立した。裁判所は6つの要素を特定した：声明が緊迫した政治的・社会的背景のもとでなされたか否か、暴力への直接的または間接的な扇動とみなし得るか否か、声明を行った者が影響力のある地位にあるか否か、および声明が広く流布されたか否か。
 

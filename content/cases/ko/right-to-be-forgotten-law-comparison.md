@@ -4,7 +4,8 @@ name: "잊힐 권리: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["기술법", "프라이버시법", "디지털 권리"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Sign_in_front_of_the_CJEU_complex_March_2023.png"
+imageCredit: "Luxofluxo, <a href=\"https://commons.wikimedia.org/wiki/File:Sign_in_front_of_the_CJEU_complex_March_2023.png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_be_forgotten"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 - 개인의 프라이버시 이익이 지속적인 접근 가능성에 대한 공익을 상회하는 경우.
 - 해당 정보가 그 정보적 가치에 비해 불균형적으로 지속적인 피해를 야기하는 경우.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원." loading="lazy" />
+<figcaption>서울 서초동의 대법원.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 법원은 정보의 성격, 개인의 공적 역할, 시간의 경과 및 피해의 심각성을 고려하는 형량 테스트를 채택하였다. 이 체계는 CJEU의 Google Spain 접근 방식과 유사하지만, 한국 헌법 및 법률에 근거한다.
 
 ### 개인정보보호위원회 집행
@@ -79,6 +85,11 @@ lastUpdated: "2026-03-11"
 
 미국 법원은 잊힐 권리를 확립하려는 시도를 일관되게 거부하였다. Garcia v. Google (786 F.3d 733, 9th Cir. 2015, en banc)에서 제9순회 항소법원은 Google에 YouTube에서 동영상을 제거하도록 명하는 법원 명령이 허용되지 않는 사전 제한에 해당한다고 판시하였다. Martin v. Hearst Corporation (2021, 2d Cir.)에서 법원은 이후 기각된 형사 혐의에 관한 온라인 뉴스 기사의 제거를 구하는 명예훼손 기반 청구를 기각하며, 공적 기록에 대한 진실한 보도는 보호된다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 주 차원의 발전
 
 Virginia(VCDPA), Colorado(CPA), Connecticut(CTDPA) 등 여러 주가 포괄적 프라이버시법을 통해 제한적 버전의 삭제권을 제정하였다. 이러한 법률은 데이터 삭제권을 제공하지만 EU의 삭제권보다 범위가 좁으며 비색인화 의무를 포함하지 않는다.
@@ -96,6 +107,11 @@ Virginia(VCDPA), Colorado(CPA), Connecticut(CTDPA) 등 여러 주가 포괄적 �
 ### 연방헌법재판소(BVerfG) 판결
 
 **"잊힐 권리 I" (BVerfG, 2019년 11월 6일 결정, 1 BvR 16/13):** 법원은 EU법(GDPR)이 해당 분야를 완전히 조화시킨 경우, 관련 기본권 기준은 독일 기본법이 아닌 EU 기본권 헌장이라고 판시하였다. 이 사건은 1982년 살인 유죄 판결에 연결되는 검색 결과의 비색인화 요청에 관한 것이었으며, 법원은 EU 기본권 기준에 따른 재검토를 위해 사건을 환송하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2019년 잊힐 권리 I·II 결정을 내린 연방헌법재판소." loading="lazy" />
+<figcaption>2019년 잊힐 권리 I·II 결정을 내린 연방헌법재판소.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **"잊힐 권리 II" (BVerfG, 2019년 11월 6일 결정, 1 BvR 276/17):** EU법이 완전히 조화시키지 않는 경우(여기서는 공영 방송사의 온라인 뉴스 아카이브), 독일 기본법이 적용된다. 법원은 일반적 인격권이 상당한 시간이 경과한 후 언론 매체에 자체 검색 기능으로부터의 비색인화 요청을 고려하도록 요구하며, 보도된 사건의 심각성, 당해 인물의 역할, 정보의 관련성이 지속되는 정도를 형량해야 한다고 판시하였다.
 
@@ -144,6 +160,11 @@ CJEU는 비색인화 권리의 영토적 범위를 다루어, EU법이 검색 �
 ### 유럽인권재판소
 
 **Hurbain v. Belgium (사건번호 57292/16, 대재판부 2023년 7월 4일 판결):** 대재판부는 신문사에 치명적 교통사고에 관한 온라인 아카이브 기사를 익명화하도록 명하는 벨기에 법원의 명령이 제10조(표현의 자유)를 위반하지 않는다고 판시하였다. 법원은 온라인 뉴스 아카이브의 맥락에서 프라이버시(제8조)와 표현(제10조)의 형량을 위한 상세한 기준을 확립하였으며, 이에는 보도된 사건의 성격과 심각성, 경과한 시간, 당해 인물의 현재 인지도, 지속적 접근 가능성의 영향이 포함된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소." loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **M.L. and W.W. v. Germany (사건번호 60798/10 및 65599/10, 2018년 6월 28일 판결):** 법원은 독일 법원이 언론 매체에 신청인의 형사 유죄 판결에 관한 온라인 아카이브 기사를 익명화하도록 명하는 것을 거부한 것에서 제8조 위반이 없다고 판시하였다. 법원은 온라인 뉴스 아카이브가 역사적 기록의 보존과 공적 토론에의 기여에 있어 중요한 기능을 수행한다고 인정하였다.
 

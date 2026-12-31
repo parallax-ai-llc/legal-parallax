@@ -4,7 +4,8 @@ name: "Notstandsbefugnisse: Eine jurisdiktionsübergreifende Rechtsanalyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Verfassungsrecht", "Nationale Sicherheit", "Bürgerrechte"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg"
+imageCredit: "Alain Seguin at Flickr, from Ottawa, Canada, <a href=\"https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/State_of_emergency"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ Artikel 77(3) unterscheidet zwischen außerordentlichem Kriegsrecht (비상계�
 
 Am 3. Dezember 2024 erklärte Präsident Yoon Suk-yeol das Notstandskriegsrecht und verwies auf Bedrohungen durch "antistaatliche Kräfte". Militärpersonal wurde zur Nationalversammlung und zur Nationalen Wahlkommission entsandt. Die Nationalversammlung trat jedoch zusammen und stimmte mit 190-0 für die Aufhebung des Kriegsrechts und übte damit ihre verfassungsmäßige Befugnis nach Artikel 77(5) aus. Präsident Yoon hob die Erklärung des Kriegsrechts etwa sechs Stunden nach ihrer Verhängung auf. Der Vorfall führte am 14. Dezember 2024 zur Amtsenthebung von Präsident Yoon durch die Nationalversammlung und zu seiner anschließenden Verhaftung. Das Verfassungsgericht entscheidet Anfang 2026 über die Amtsenthebung.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/2024%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EA%B3%84%EC%97%84_%EB%B0%98%EB%8C%80_%EC%8B%9C%EC%9C%84%EB%8C%80_%EA%B9%83%EB%B0%9C.jpg/1280px-2024%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EA%B3%84%EC%97%84_%EB%B0%98%EB%8C%80_%EC%8B%9C%EC%9C%84%EB%8C%80_%EA%B9%83%EB%B0%9C.jpg" alt="Fahnen bei einer Kundgebung in Seoul gegen die Ausrufung des Kriegsrechts im Dezember 2024." loading="lazy" />
+<figcaption>Fahnen bei einer Kundgebung in Seoul gegen die Ausrufung des Kriegsrechts im Dezember 2024.<span class="credit">Hashflu, <a href="https://commons.wikimedia.org/wiki/File:2024%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EA%B3%84%EC%97%84_%EB%B0%98%EB%8C%80_%EC%8B%9C%EC%9C%84%EB%8C%80_%EA%B9%83%EB%B0%9C.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Vereinigte Staaten
 
 ### Rechtsrahmen
@@ -68,6 +74,11 @@ Die Verfassung enthält keine umfassende Notstandsklausel, sondern verteilt die 
 ### Youngstown-Rahmenwerk
 
 **Youngstown Sheet & Tube Co. v. Sawyer, 343 U.S. 579 (1952):** Die Beschlagnahme von Stahlwerken durch Präsident Truman während des Koreakrieges wurde aufgehoben. Justice Jacksons übereinstimmende Meinung etablierte ein dreistufiges Rahmenwerk:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Der Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Der Supreme Court der Vereinigten Staaten in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | Kategorie | Situation | Präsidiale Macht |
 |----------|-----------|-------------------|
@@ -110,6 +121,11 @@ Die Notstandsbestimmungen des Grundgesetzes wurden durch die Notstandsgesetze vo
 
 Der restriktive Ansatz des Grundgesetzes bei Notstandsbefugnissen war eine direkte Reaktion auf den Missbrauch von Artikel 48 der Weimarer Verfassung, der den Reichspräsidenten ermächtigte, die zur Wiederherstellung der öffentlichen Sicherheit und Ordnung notwendigen Maßnahmen zu treffen, einschließlich der Suspendierung von Grundrechten. Präsident Hindenburg berief sich zwischen 1919 und 1933 etwa 250 Mal auf Artikel 48, und er wurde verwendet, um den Reichstag zu umgehen und den Weg für das NS-Ermächtigungsgesetz vom 23. März 1933 zu ebnen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Offizielle_Postkarte_Weimarer_Nationalversammlung.jpg" alt="Offizielle Postkarte der Weimarer Nationalversammlung 1919, die die Verfassung mit Artikel 48 beschloss." loading="lazy" />
+<figcaption>Offizielle Postkarte der Weimarer Nationalversammlung 1919, die die Verfassung mit Artikel 48 beschloss.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Offizielle_Postkarte_Weimarer_Nationalversammlung.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### COVID-19-Notstandsmaßnahmen
 
 Deutschlands Reaktion auf COVID-19 stellte den Notstandsrahmen in einem neuen Kontext auf die Probe. Anstatt einen formellen Notstand nach dem Grundgesetz zu erklären, stützte sich die Regierung auf das Infektionsschutzgesetz (IfSG), das mehrfach geändert wurde, um Rechtsgrundlagen für pandemische Beschränkungen zu schaffen. Das Bundesverfassungsgericht bestätigte die Bundesnotbremse-Maßnahmen, einschließlich Ausgangssperren und Kontaktbeschränkungen, in seiner Entscheidung vom November 2021 (1 BvR 781/21).
@@ -125,6 +141,11 @@ Artikel 15(2) verbietet die Abweichung von: Artikel 2 (Recht auf Leben, außer r
 ### EMRK-Rechtsprechung
 
 **Lawless v. Irland (Nr. 3) (Beschwerde Nr. 332/57, 1961):** Der erste Abweichungsfall des Gerichtshofs bestätigte Irlands Inhaftierung eines IRA-Mitglieds ohne Verfahren und stellte fest, dass ein "öffentlicher Notstand, der das Leben der Nation bedroht", eine tatsächliche oder unmittelbar bevorstehende außergewöhnliche Krise erfordert, die die gesamte Bevölkerung betrifft und eine Bedrohung für das organisierte Leben der Gemeinschaft darstellt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte." loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Irland v. Vereinigtes Königreich (Beschwerde Nr. 5310/71, 1978):** Befasste sich mit der Abweichung des Vereinigten Königreichs während des Nordirland-Konflikts und stellte fest, dass die "fünf Techniken" der Verhörmethoden eine unmenschliche und erniedrigende Behandlung (Artikel 3) darstellten, aber keine Folter. Entscheidend bestätigte der Gerichtshof, dass Artikel 3 nicht abdingbar ist.
 

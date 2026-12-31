@@ -4,7 +4,8 @@ name: "可持续金融监管：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "金融监管"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Nordsee_One_Offshore_Windpark.jpg/1280px-Nordsee_One_Offshore_Windpark.jpg"
+imageCredit: "Capmat007, <a href=\"https://commons.wikimedia.org/wiki/File:Nordsee_One_Offshore_Windpark.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sustainable_finance"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 韩国的可持续金融框架建立在监管指引、K-Taxonomy和将可持续性因素纳入金融监管的组合之上。该方法反映了政府到2050年实现碳中和的承诺，以及对金融体系转型对实现这一目标至关重要的认识。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="负责管理上市公司可持续发展信息披露的首尔韩国交易所。" loading="lazy" />
+<figcaption>负责管理上市公司可持续发展信息披露的首尔韩国交易所。<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 韩国绿色分类目录（K-Taxonomy）
 
@@ -75,6 +81,11 @@ FSC制定了ESG基金披露指引，要求基金管理人披露ESG整合方法�
 
 美国没有全面的联邦可持续金融立法。监管活动分散在多个机构之间，且该领域已变得政治极化，拜登政府下采纳的可持续金融条款面临回退压力，州级反ESG立法在某些司法管辖区造成了独特的敌对监管环境。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="位于华盛顿特区的美国证监会总部。该机构于2024年通过了气候相关信息披露规则。" loading="lazy" />
+<figcaption>位于华盛顿特区的美国证监会总部。该机构于2024年通过了气候相关信息披露规则。<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### SEC ESG基金监督
 
 SEC通过现有监管权限处理ESG投资产品：
@@ -114,6 +125,11 @@ SEC通过现有监管权限处理ESG投资产品：
 ### 法律框架
 
 德国作为欧元区最大经济体和领先的绿色债券市场，全面实施欧盟可持续金融条例，并增加国家层面的监管指引和市场基础设施。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg" alt="负责监管德国金融机构可持续发展风险管理和ESG披露的联邦金融监管局(BaFin)。" loading="lazy" />
+<figcaption>负责监管德国金融机构可持续发展风险管理和ESG披露的联邦金融监管局(BaFin)。<span class="credit">Thomas Wolf (Der Wolf im Wald), <a href="https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### BaFin可持续金融指引
 
@@ -164,6 +180,11 @@ BaFin于2019年12月发布了《关于处理可持续性风险的指导通知》
 6. 保护和恢复生物多样性和生态系统
 
 一项活动被认定为环境可持续，必须：(a) 对一项或多项目标作出实质性贡献；(b) 不对其他目标造成重大损害；(c) 符合最低社会保障；(d) 满足授权法案中的技术筛选标准。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="设计欧盟分类法和《可持续金融披露条例》(SFDR)的欧盟委员会贝尔莱蒙大楼。" loading="lazy" />
+<figcaption>设计欧盟分类法和《可持续金融披露条例》(SFDR)的欧盟委员会贝尔莱蒙大楼。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **争议：** 包括核能和天然气在某些条件下作为过渡活动的补充授权法案（2022/1214）引发了重大争议，奥地利和卢森堡在T-628/22案中向欧盟普通法院提出挑战（2024年驳回）。
 

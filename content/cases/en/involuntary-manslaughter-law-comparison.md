@@ -4,7 +4,8 @@ name: "Involuntary Manslaughter: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Homicide Law", "Sentencing Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg"
+imageCredit: "Gerd Eichmann, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Involuntary_manslaughter"
 lastUpdated: "2026-03-11"
@@ -43,6 +44,11 @@ South Korea does not use the term "involuntary manslaughter" (과실치사 trans
 Korean courts have developed jurisprudence on when failure to act transforms negligent homicide into intentional killing through omission (부작위에 의한 살인):
 
 **Supreme Court Decision 2015도6809 (2015) -- Sewol Ferry Case (Captain):** The Gwangju High Court convicted Captain Lee Jun-seok of murder through abandonment rather than negligent homicide, holding that his deliberate failure to order evacuation while knowing passengers would drown constituted intentional killing through omission. The Supreme Court upheld this analysis, establishing that when an actor with a duty of care consciously decides not to act despite certain knowledge of fatal consequences, the offense transitions from negligence to intent.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e9/Ferry_Sewol_1.jpg" alt="The ferry Sewol" loading="lazy" />
+<figcaption>The ferry Sewol before its 2014 sinking; its captain was convicted of murder by omission rather than negligent homicide.<span class="credit">jinjoo2713 (Naver User), <a href="https://commons.wikimedia.org/wiki/File:Ferry_Sewol_1.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Supreme Court Decision 2002도995 (2002):** The Court addressed a case where a doctor failed to provide emergency treatment to a patient despite knowing the patient would die without treatment. The Court held that the doctor's deliberate failure to act, combined with awareness of the near-certainty of death, constituted murder through omission rather than negligent homicide.
 
@@ -116,6 +122,11 @@ The most litigated question in German homicide law is the distinction between co
 
 **Conscious Negligence:** The actor recognizes the risk of death but trusts that it will not materialize. This falls under Section 222 (negligent killing, max 5 years).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Berlin%2C_Verkehr_am_Kurf%C3%BCrstendamm_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._001529.jpg/1280px-Berlin%2C_Verkehr_am_Kurf%C3%BCrstendamm_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._001529.jpg" alt="Traffic on the Kurfürstendamm in Berlin" loading="lazy" />
+<figcaption>Traffic on Berlin's Kurfürstendamm (historical photograph), the street that was the scene of the 2016 street race in the &quot;Berliner Raser&quot; case, where the BGH upheld a murder conviction based on conditional intent.<span class="credit">Staatsarchiv Freiburg, Landesarchiv Baden-Württemberg, <a href="https://commons.wikimedia.org/wiki/File:Berlin,_Verkehr_am_Kurf%C3%BCrstendamm_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._001529.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Conditional Intent (Dolus Eventualis):** The actor recognizes the risk of death and accepts it as a possible consequence of their conduct. This constitutes intentional homicide under Section 212 (Totschlag, 5-15 years) or potentially murder under Section 211 (Mord, life imprisonment).
 
 **BGH, Judgment of March 1, 2018 (4 StR 399/17 -- Berliner Raser):** In the Berlin street racing case, the BGH upheld the murder conviction of a driver who killed a pedestrian during an illegal street race, finding conditional intent based on the driver's acceptance of the lethal risk. This landmark decision significantly expanded the scope of intentional homicide for reckless driving cases that would traditionally have been classified as negligent killing.
@@ -149,6 +160,11 @@ German law requires proof of causation through the theory of objective attributi
 The ECHR has established significant obligations regarding involuntary manslaughter through Article 2 (right to life):
 
 **Substantive Obligation:** States must establish a criminal law framework that adequately deters and punishes negligent killings, particularly where state agents are responsible.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>The European Court of Human Rights, whose Article 2 case law requires effective criminal-law responses to negligent loss of life in certain contexts.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Procedural Obligation:** States must conduct effective investigations into deaths resulting from negligence and ensure adequate accountability mechanisms.
 

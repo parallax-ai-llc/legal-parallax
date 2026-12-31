@@ -4,7 +4,8 @@ name: "前科抹消：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑事手続", "プライバシー法", "更生政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg"
+imageCredit: "Pauloleong2002, <a href=\"https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Expungement"
 lastUpdated: "2026-03-11"
@@ -72,6 +73,11 @@ lastUpdated: "2026-03-11"
 
 米国の前科抹消法における最も重要な展開は「クリーンスレート」運動であり、適格な個人の記録の自動消去を提唱している：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Pennsylvania_State_Capitol_west_front_PA1.jpg/1280px-Pennsylvania_State_Capitol_west_front_PA1.jpg" alt="ハリスバーグのペンシルベニア州議会議事堂西正面" loading="lazy" />
+<figcaption>ペンシルベニア州議会は、初の包括的な自動記録封印法である2018年Clean Slate Actを制定し、同法は2019年6月28日に施行された。<span class="credit">Acroterion, <a href="https://commons.wikimedia.org/wiki/File:Pennsylvania_State_Capitol_west_front_PA1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **ペンシルベニア州クリーンスレート法（2018年）：** 最初の包括的な自動抹消法であり、2019年6月28日に施行され、不起訴記録、10年間再犯のない略式犯罪の有罪判決、および適格な軽罪有罪判決の自動封印を定めた。
 
 **ユタ州クリーンスレート法（2019年）：** 2022年2月に施行され、5年から7年の待機期間後の適格な軽罪および重罪有罪判決の自動抹消を定めた。
@@ -103,6 +109,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツの犯罪記録制度は連邦中央犯罪登録法（Bundeszentralregistergesetz――BZRG）に規律されており、ボンの連邦司法庁（Bundesamt für Justiz）が管理するBundeszentralregister（連邦中央犯罪登録簿）を確立している。この制度は、刑事有罪判決が個人を永続的に烙印すべきではなく、十分な時間の経過後に公的記録から削除されるべきであるとの原則に基づいて設計されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Bundesamt_f%C3%BCr_Justiz%2C_Adenauerallee_99_-_103%2C_001.jpg/1280px-Bundesamt_f%C3%BCr_Justiz%2C_Adenauerallee_99_-_103%2C_001.jpg" alt="ボンのアデナウアー通りにある連邦司法庁の建物" loading="lazy" />
+<figcaption>ボンの連邦司法庁（Bundesamt für Justiz）は、連邦中央登録法（BZRG）に基づき連邦中央犯罪記録簿を管理している。<span class="credit">Wolkenkratzer, <a href="https://commons.wikimedia.org/wiki/File:Bundesamt_f%C3%BCr_Justiz,_Adenauerallee_99_-_103,_001.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 削除期間
 
@@ -143,6 +154,11 @@ Führungszeugnis（身上調書）は、犯罪記録情報が第三者に開示�
 ### ECHR第8条と犯罪記録
 
 欧州人権裁判所は、犯罪記録データの保持および開示が条約第8条に基づく私生活の尊重を受ける権利に関わることを確立している：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの裁判所はM.M. v. United Kingdom（2012年）とBrunet v. France（2014年）で、犯罪記録情報の保存と開示が第8条に違反すると判断した。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **M.M. v. United Kingdom、申立番号24029/07、2012年11月13日判決：** 裁判所は、雇用目的の犯罪記録開示に関する英国の制度において第8条違反を認定した。申立人は児童略取（親権紛争中の自身の子の）により戒告を受けており、これが社会福祉の雇用に必要な強化犯罪記録照会で開示された。裁判所は、開示制度が適切な保障措置を欠き、十分に範囲が限定されておらず、第8条第2項が求める「法律に従って」の要件を満たしていないと判示した。
 

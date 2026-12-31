@@ -4,7 +4,8 @@ name: "職場におけるセクシュアル・ハラスメント：法域横断�
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["労働法", "ジェンダー平等", "人権"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/-MeToo_Vs_Kavanaugh_%2843163923660%29.jpg/1280px--MeToo_Vs_Kavanaugh_%2843163923660%29.jpg"
+imageCredit: "Mobilus In Mobili, <a href=\"https://commons.wikimedia.org/wiki/File:-MeToo_Vs_Kavanaugh_(43163923660).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sexual_harassment"
 lastUpdated: "2026-03-11"
@@ -89,6 +90,11 @@ EEOCの1980年セクシュアル・ハラスメントに関するガイドライ
 | Faragher v. City of Boca Raton, 524 U.S. 775 | 1998 | 使用者は上司によるハラスメントにつき代位責任を負う；積極的抗弁あり |
 | Burlington Industries v. Ellerth, 524 U.S. 742 | 1998 | Faragherと同旨；使用者がハラスメント防止方針を有し、被害者が不合理にもそれを利用しなかったことが抗弁の要件 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/United_States_Supreme_Court_Building_Front_Door_photo_Don_Ramey_Logan.jpg/1280px-United_States_Supreme_Court_Building_Front_Door_photo_Don_Ramey_Logan.jpg" alt="米国連邦最高裁判所の庁舎" loading="lazy" />
+<figcaption>Meritor Savings Bank対Vinson事件(1986年)でセクシュアル・ハラスメントを公民権法第7編上の性差別と認めた米国連邦最高裁判所。<span class="credit">Don Ramey Logan, <a href="https://commons.wikimedia.org/wiki/File:United_States_Supreme_Court_Building_Front_Door_photo_Don_Ramey_Logan.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Faragher/Ellerth積極的抗弁
 
 上司によるハラスメントが有形の雇用上の不利益（採用、解雇、降格、配置転換）をもたらさなかった場合、使用者は以下の2つの要素を証明することにより責任を免れることができる。(1) 使用者がハラスメント行為を防止し、速やかに是正するための合理的な注意を払ったこと、(2) 被雇用者が使用者の提供した予防的または是正的機会を不合理にも利用しなかったこと。ハラスメントが有形の雇用上の不利益をもたらした場合、この抗弁は利用できない。
@@ -129,6 +135,11 @@ Ending Forced Arbitration of Sexual Assault and Sexual Harassment Act（9 U.S.C.
 
 2015年/2016年の大晦日にケルンで発生した集団的な性暴力および強盗事件は、被害者1,200人以上が届け出たものであり、ドイツのセクシュアル・ハラスメントおよび性暴力に関する刑法の重大な欠陥を露呈した。その後の2016年の性刑法改革（「Nein heißt Nein」すなわち「ノーはノーを意味する」改革）は、StGB第177条を改正して同意に基づくモデルを採用し、セクシュアル・ハラスメントを特に対象とする新たなStGB第184i条を導入した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Domplatte_und_K%C3%B6lner_Hauptbahnhof.jpg/1280px-Domplatte_und_K%C3%B6lner_Hauptbahnhof.jpg" alt="ケルン大聖堂前広場とケルン中央駅" loading="lazy" />
+<figcaption>2015/16年の大晦日の集団性暴力事件が起きたケルン大聖堂と中央駅の間の広場。<span class="credit">Toscana 2016, <a href="https://commons.wikimedia.org/wiki/File:Domplatte_und_K%C3%B6lner_Hauptbahnhof.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 救済手段
 
 AGG第15条(1)は財産的損害賠償（過失要件あり）を、第15条(2)は採用差別の場合に3ヶ月分の給与を超えない非財産的損害賠償を規定している。セクシュアル・ハラスメントに対する損害賠償は、採用差別に適用される3ヶ月の上限の対象外であるが、ドイツの裁判所は米国の基準と比較して伝統的に比較的控えめな金額を認容してきた。
@@ -151,6 +162,11 @@ ILO暴力およびハラスメント条約は、2019年6月21日に採択され�
 - 予防、保護、執行、救済を含む包括的アプローチの要件
 
 2025年時点で、46カ国が第190号条約を批准している。ドイツは2023年6月に批准した。韓国および米国は批准していない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ILO_Geneva.JPG/1280px-ILO_Geneva.JPG" alt="ジュネーヴの国際労働機関(ILO)本部" loading="lazy" />
+<figcaption>2019年6月に暴力とハラスメント条約(第190号)を採択したジュネーヴの国際労働機関(ILO)。<span class="credit">BiiJii, <a href="https://commons.wikimedia.org/wiki/File:ILO_Geneva.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### ECHR
 

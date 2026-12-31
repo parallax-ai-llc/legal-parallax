@@ -4,7 +4,8 @@ name: "Freiheitsberaubung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafrecht", "Bürgerrechte", "Deliktsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg"
+imageCredit: "Gzen92, <a href=\"https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/False_imprisonment"
 lastUpdated: "2026-03-11"
@@ -52,6 +53,11 @@ Das koreanische Recht unterscheidet zwischen:
 - **체포 (Festnahme):** Direkte körperliche Beschränkung des Körpers einer Person durch Gewalt, die Bewegung unmöglich macht
 - **감금 (Einsperrung):** Beschränkung der Bewegungsfreiheit einer Person auf einen bestimmten Bereich, sei es durch physische Hindernisse, Drohungen oder andere Mittel
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Der Oberste Gerichtshof Koreas in Seoul-Seocho" loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas in Seoul-Seocho<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Entscheidung des Obersten Gerichtshofs 2007도1767 (2008):** Der Gerichtshof entschied, dass Einsperrung keine physischen Hindernisse erfordert -- psychologischer Zwang oder Einschüchterung, die eine Person wirksam am Verlassen eines Ortes hindern, stellen Einsperrung dar.
 
 ### Fälle der Einsperrung durch religiöse Organisationen
@@ -90,6 +96,11 @@ Die unfreiwillige psychiatrische Unterbringung wird durch das Mental Health and 
 **Manuel v. City of Joliet, 580 U.S. 357 (2017):** Der Supreme Court entschied, dass Untersuchungshaft ohne hinreichenden Verdacht gegen den Vierten Verfassungszusatz verstößt und eine Section-1983-Klage wegen Freiheitsberaubung stützen kann.
 
 **Qualifizierte Immunität:** Regierungsbeamte, einschließlich Strafverfolgungsbeamter, können qualifizierte Immunität als Verteidigung gegen Section-1983-Klagen geltend machen, die sie vor Haftung schützt, es sei denn, sie verletzten "klar etablierte" verfassungsmäßige Rechte (Harlow v. Fitzgerald, 457 U.S. 800 (1982)).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Strafrechtliche Sanktionen der Bundesstaaten
 
@@ -137,6 +148,11 @@ Das "shopkeeper's privilege" oder "merchant's defense" erlaubt es Einzelhändler
 - Absatz 3: Bei Verdacht festgehaltene Person muss spätestens am Tag nach der Festnahme einem Richter vorgeführt werden
 - Absatz 4: Ein Angehöriger oder eine Vertrauensperson ist unverzüglich zu benachrichtigen
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Das Bundesverfassungsgericht in Karlsruhe" loading="lazy" />
+<figcaption>Das Bundesverfassungsgericht in Karlsruhe<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Wesentliche Verfahren
 
 **BGH, Urteil vom 5. September 2017 (4 StR 116/17):** Der Gerichtshof entschied, dass das Einsperren einer Person in einem Raum auch für kurze Zeit eine Freiheitsberaubung im Sinne des § 239 darstellt, unabhängig von der Dauer, da der Tatbestand die potenzielle Bewegungsfreiheit des Opfers schützt.
@@ -155,6 +171,11 @@ Opfer der Freiheitsberaubung können zivilrechtliche Ansprüche geltend machen n
 ### Europäischer Gerichtshof für Menschenrechte
 
 Artikel 5 EMRK bietet den detailliertesten internationalen Rahmen für den Schutz vor Freiheitsberaubung:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Ein Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte" loading="lazy" />
+<figcaption>Ein Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Artikel 5(1):** "Jede Person hat das Recht auf Freiheit und Sicherheit. Die Freiheit darf nur in den folgenden Fällen und nur auf die gesetzlich vorgeschriebene Weise entzogen werden:" gefolgt von einer abschließenden Liste von sechs zulässigen Haftgründen (rechtmäßige Festnahme, Missachtung des Gerichts, präventive Haft, Minderjährige, ansteckende Krankheiten/Geisteskranke/Landstreicher, Einwanderung).
 

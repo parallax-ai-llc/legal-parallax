@@ -4,7 +4,8 @@ name: "Instituciones Anticorrupción: Comparación Jurídica del Sur Global"
 date: "2026-03-17"
 nationality: "Sur Global"
 occupation: ["Análisis Jurídico", "Derecho Comparado", "Derecho Anticorrupción"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Komisi_Pemberantasan_Korupsi_-_panoramio.jpg/1280px-Komisi_Pemberantasan_Korupsi_-_panoramio.jpg"
+imageCredit: "musnahterinjak, <a href=\"https://commons.wikimedia.org/wiki/File:Komisi_Pemberantasan_Korupsi_-_panoramio.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anti-corruption"
 lastUpdated: "2026-03-17"
@@ -28,6 +29,11 @@ Las instituciones anticorrupción en el Sur Global han desarrollado modelos dist
 
 **Ley de Supervisión (监察法, 2018):** El Artículo 22 establece que las comisiones de supervisión pueden tomar a un sospechoso en liuzhi (留置, retención bajo custodia) por un período inicial de tres meses extensible a seis meses.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Central_Commission_for_Discipline_Inspection_%2820230415142907%29.jpg/1280px-Central_Commission_for_Discipline_Inspection_%2820230415142907%29.jpg" alt="Las oficinas de la Comisión Central de Control Disciplinario y la Comisión Nacional de Supervisión en Pekín." loading="lazy" />
+<figcaption>Las oficinas de la Comisión Central de Control Disciplinario y la Comisión Nacional de Supervisión en Pekín.<span class="credit">N509FZ, <a href="https://commons.wikimedia.org/wiki/File:Central_Commission_for_Discipline_Inspection_(20230415142907).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Escala de la Campaña Anticorrupción:** Entre noviembre de 2012 y diciembre de 2024, el sistema CCDI/NSC investigó y sancionó a más de 4,7 millones de funcionarios, incluyendo más de 500 a nivel provincial/ministerial y superior. Los casos de alto perfil incluyen a Zhou Yongkang, Bo Xilai y Ling Jihua.
 
 ## India (भारत)
@@ -44,11 +50,21 @@ Las instituciones anticorrupción en el Sur Global han desarrollado modelos dist
 
 **Comisión Zondo (2018-2022):** Presidida por el Vicepresidente del Tribunal Supremo Raymond Zondo, escuchó testimonios de más de 300 testigos en 430 días de audiencia, produciendo un informe de seis partes que documentó la captura del estado durante la presidencia de Jacob Zuma.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Zondo_Commission_2019.png/1280px-Zondo_Commission_2019.png" alt="El vicepresidente del Tribunal Supremo Raymond Zondo preside en 2019 la Comisión Judicial de Investigación sobre la Captura del Estado." loading="lazy" />
+<figcaption>El vicepresidente del Tribunal Supremo Raymond Zondo preside en 2019 la Comisión Judicial de Investigación sobre la Captura del Estado.<span class="credit">eNCA (eNews Channel Africa), <a href="https://commons.wikimedia.org/wiki/File:Zondo_Commission_2019.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## América Latina (Brasil, México, Colombia)
 
 ### Brasil: El MPF y Lava Jato
 
 **Lava Jato (Lava-Jato, 2014-2021):** La mayor investigación anticorrupción en la historia de Brasil. Resultados: más de 270 casos penales, más de 170 condenas, recuperación de más de R$4.000 millones. El STF encontró posteriormente al Juez Moro parcial (HC 193.726, 2021), anulando las condenas de Lula.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Entrega_de_malotes_na_31%C2%AA_fase_da_Opera%C3%A7%C3%A3o_Lava_Jato.jpg/1280px-Entrega_de_malotes_na_31%C2%AA_fase_da_Opera%C3%A7%C3%A3o_Lava_Jato.jpg" alt="La Policía Federal entrega material incautado en la 31.ª fase de la Operación Lava Jato en Brasil, en 2016." loading="lazy" />
+<figcaption>La Policía Federal entrega material incautado en la 31.ª fase de la Operación Lava Jato en Brasil, en 2016.<span class="credit">Rovena Rosa/Agência Brasil, <a href="https://commons.wikimedia.org/wiki/File:Entrega_de_malotes_na_31%C2%AA_fase_da_Opera%C3%A7%C3%A3o_Lava_Jato.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/br/deed.en">CC BY 3.0 br</a></span></figcaption>
+</figure>
 
 ## Sudeste Asiático (Indonesia y Filipinas)
 

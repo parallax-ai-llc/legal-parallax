@@ -4,7 +4,8 @@ name: "과실: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["불법행위법", "민사 책임", "인신 손해"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Donoghue_v_Stevenson_Snail_In_The_Bottle_Paisley_-_geograph.org.uk_-_3796571.jpg"
+imageCredit: "david cameron photographer, <a href=\"https://commons.wikimedia.org/wiki/File:Donoghue_v_Stevenson_Snail_In_The_Bottle_Paisley_-_geograph.org.uk_-_3796571.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Negligence"
 lastUpdated: "2026-03-11"
@@ -36,6 +37,11 @@ lastUpdated: "2026-03-11"
 ### 주의의 기준
 
 한국의 주의 기준은 민법 제681조에서 유래한 "선량한 관리자의 주의의무"(선량한 관리자의 주의의무)의 객관적 기준에 의해 측정된다. 법원은 피고가 동일한 직업 또는 지위에 있는 합리적이고 신중한 사람이 동일한 상황에서 행사하였을 수준의 주의를 행사하였는지를 평가한다. 대법원은 이 기준이 활동의 성격, 손해의 예견 가능성, 행위의 사회적 유용성을 고려하여 상황에 따라 평가되어야 한다고 일관되게 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원 청사" loading="lazy" />
+<figcaption>서울 서초동에 있는 대한민국 대법원 청사.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 인과관계와 입증
 
@@ -69,6 +75,11 @@ lastUpdated: "2026-03-11"
 
 미국 법원은 2단계 인과관계 분석을 적용한다. 사실적 원인(cause-in-fact)은 통상 "but-for" 검정에 의해 결정된다: 피고의 과실이 없었다면 손해가 발생했겠는가? 다수의 충분한 원인이 관련된 사건에서 많은 관할권은 Anderson v. Minneapolis, St. Paul & Sault Ste. Marie Railway Co., 146 Minn. 430(1920)의 "실질적 원인" 검정을 적용한다. 근인(proximate cause, 법적 원인)은 Restatement (Third)에서 천명된 바와 같이, 피고의 과실에 의해 창출된 위험의 범위 내에 있는 손해로 책임을 제한한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/LIRR_train_at_East_New_York_station%2C_December_2017.JPG/1280px-LIRR_train_at_East_New_York_station%2C_December_2017.JPG" alt="이스트뉴욕역의 롱아일랜드 철도 열차" loading="lazy" />
+<figcaption>Palsgraf v. Long Island Railroad Co.(1928) 사건의 발단이 된 1924년 승강장 사고가 일어난 롱아일랜드 철도 이스트뉴욕역.<span class="credit">Pi.1415926535, <a href="https://commons.wikimedia.org/wiki/File:LIRR_train_at_East_New_York_station,_December_2017.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 비교 과실 및 기여 과실
 
 미국 관할권은 원고 과실에 대해 네 가지 접근 중 하나를 따른다:
@@ -97,6 +108,11 @@ lastUpdated: "2026-03-11"
 **BGB 제823조 제1항 -- 불법행위 책임:** "고의 또는 과실로 타인의 생명, 신체, 건강, 자유, 소유권 또는 기타 권리를 위법하게 침해한 자는 그로부터 발생하는 손해를 배상할 의무를 진다"(Wer vorsätzlich oder fahrlässig das Leben, den Körper, die Gesundheit, die Freiheit, das Eigentum oder ein sonstiges Recht eines anderen widerrechtlich verletzt, ist dem anderen zum Ersatz des daraus entstehenden Schadens verpflichtet).
 
 **BGB 제276조 -- 과실(Fahrlässigkeit):** 과실은 통상의 거래에서 요구되는 주의(die im Verkehr erforderliche Sorgfalt)를 행사하지 못한 것으로 정의된다. 이는 피고의 지위에 있는 합리인에 의해 측정되는 객관적 기준이나, 전문적 능력으로 행위하는 자에게는 전문적 기준이 적용된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg/1280px-Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg" alt="카를스루에의 독일 연방대법원" loading="lazy" />
+<figcaption>독일의 민·형사 최고 법원인 카를스루에의 연방대법원(Bundesgerichtshof).<span class="credit">Kucharek, <a href="https://commons.wikimedia.org/wiki/File:Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 제823조 제1항에 따른 보호 권리
 
@@ -129,6 +145,11 @@ ECHR는 적극적 의무 법리를 통해 국가의 과실을 다루는 중요�
 **Oneryildiz v. Turkey (사건번호 48939/99, 대재판부 판결 2004년 11월 30일):** 법원은 39명이 사망한 시립 폐기물 수집장에서의 메탄 폭발에서 제2조 위반을 인정하였다. 터키는 규정의 집행을 태만히 하고 주민에게 알려진 위험을 경고하지 않은 과실로 책임을 졌으며, 규제 집행에서의 국가 과실이 제2조 책임을 발생시킬 수 있음을 확립하였다.
 
 **Z and Others v. United Kingdom (사건번호 29392/95, 2001년 5월 10일 판결):** 법원은 지방 당국 사회 서비스가 상황을 인지하면서도 아동을 장기간의 학대와 방치로부터 보호하지 못한 과실에서 제3조 위반을 인정하여, 과실적 부작위가 비인도적 또는 굴욕적 처우에 해당할 수 있음을 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 인권 건물" loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권 건물.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU 제조물 책임 체계
 

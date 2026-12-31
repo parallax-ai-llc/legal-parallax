@@ -4,7 +4,8 @@ name: "노동조합: 다국가 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["노동법", "헌법", "단체교섭"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Witten_-_IG_Metall_Warnstreik_2012_07_ies.JPG/1280px-Witten_-_IG_Metall_Warnstreik_2012_07_ies.JPG"
+imageCredit: "Frank Vincentz, <a href=\"https://commons.wikimedia.org/wiki/File:Witten_-_IG_Metall_Warnstreik_2012_07_ies.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trade_union"
 lastUpdated: "2026-03-11"
@@ -36,6 +37,11 @@ lastUpdated: "2026-03-11"
 ### 역사적 맥락
 
 한국의 노동운동은 권위주의 과거와 민주화 과정에 의해 형성되었다. 박정희·전두환 군사정권(1961-1987) 하에서 독립적 노동조합은 심각하게 탄압받았다. 1987년 7-9월의 노동자 대투쟁은 3,000건 이상의 노동쟁의가 발생한 전환점으로, 민주화와 시기를 같이하였다. 민주노총(KCTU)은 1995년 창립되었으나 1999년까지 합법적 인정을 받지 못하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/%EC%A0%84%ED%83%9C%EC%9D%BC_%ED%9D%89%EC%83%81.jpg/1280px-%EC%A0%84%ED%83%9C%EC%9D%BC_%ED%9D%89%EC%83%81.jpg" alt="전태일 흉상" loading="lazy" />
+<figcaption>1970년 분신으로 한국 노동운동의 상징이 된 노동운동가 전태일의 흉상.<span class="credit">Dalgial, <a href="https://commons.wikimedia.org/wiki/File:%EC%A0%84%ED%83%9C%EC%9D%BC_%ED%9D%89%EC%83%81.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 주요 개혁
 
@@ -153,6 +159,11 @@ EU 기본권 헌장 제28조는 다음과 같이 규정한다: "근로자와 사
 ### Viking 및 Laval 사건
 
 **International Transport Workers' Federation v. Viking Line (Case C-438/05, CJEU, 2007년 12월 11일):** 법원은 파업권을 포함한 단체행동권이 EU법상 기본권이나, 설립의 자유(TFEU 제49조)와 균형을 이루어야 한다고 판시하였다. 자유이동을 제한하는 단체행동은 추구하는 목적에 비례하여야 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Rosella_Mariehamn_20221201.jpg/1280px-Rosella_Mariehamn_20221201.jpg" alt="여객선 로젤라호" loading="lazy" />
+<figcaption>핀란드에서 에스토니아로의 선적 변경 계획이 바이킹 라인 사건의 발단이 된 여객선 로젤라호.<span class="credit">AleWi, <a href="https://commons.wikimedia.org/wiki/File:Rosella_Mariehamn_20221201.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Laval un Partneri v. Svenska Byggnadsarbetareförbundet (Case C-341/05, CJEU, 2007년 12월 18일):** 법원은 라트비아 건설회사에 스웨덴 단체협약 체결을 강제하기 위한 스웨덴 노조의 봉쇄 조치가 서비스 제공의 자유(TFEU 제56조)를 위반한다고 판시하였는데, 이는 스웨덴법이 파견 근로자에게 요구할 수 있는 최저 조건을 설정하지 않았기 때문이다.
 

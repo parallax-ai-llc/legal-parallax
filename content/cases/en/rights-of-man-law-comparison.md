@@ -4,7 +4,8 @@ name: "Rights of Man: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Legal Philosophy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg/1280px-Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg"
+imageCredit: "Jean-Jacques-François Le Barbier, <a href=\"https://commons.wikimedia.org/wiki/File:Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights"
 lastUpdated: "2026-03-16"
@@ -35,6 +36,11 @@ However, Greek thought also accepted slavery as natural (Aristotle, *Politics*, 
 
 Cicero (106-43 BCE) articulated the most influential ancient statement of universal human dignity. In *De Legibus* (I.10.28-30), Cicero argued that all human beings, regardless of nationality, share a common rational nature that makes them subject to the same natural law: "There is one, single, justice which holds together human society and which is established by one, single, law -- that law which is right reason in commanding and forbidding." In *De Officiis* (III.6.27), Cicero declared that "there is no difference in kind between man and man" -- a universalist statement that transcended the usual Roman distinctions between citizen and non-citizen, free and slave.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Bust_of_Cicero_%281st-cent._BC%29_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg/1280px-Bust_of_Cicero_%281st-cent._BC%29_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg" alt="Bust of Cicero, Capitoline Museums, Rome." loading="lazy" />
+<figcaption>Bust of Cicero, Capitoline Museums, Rome.<span class="credit">José Luiz, <a href="https://commons.wikimedia.org/wiki/File:Bust_of_Cicero_(1st-cent._BC)_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Roman Legal Concepts
 
 Roman law developed several concepts that would later be invoked in support of human rights:
@@ -56,6 +62,11 @@ Mencius (孟子, c. 372-289 BCE) articulated the most rights-adjacent position i
 ### Peng-chun Chang and the UDHR
 
 The contribution of Chinese philosophy to the modern human rights framework is embodied in Peng-chun Chang (張彭春, 1892-1957), the Chinese delegate to the UN Human Rights Commission and one of the principal drafters of the UDHR. Chang argued that the declaration should reflect not only Western natural law and Enlightenment thought but also Confucian concepts of ren and the capacity for moral cultivation. He was instrumental in broadening the philosophical foundations of the UDHR beyond a purely Western framework, insisting on the inclusion of "conscience" (liangxin 良心) alongside reason in Article 1: "All human beings are born free and equal in dignity and rights. They are endowed with reason and conscience and should act towards one another in a spirit of brotherhood."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ec/%E5%BC%A0%E5%BD%AD%E6%98%A5.jpg" alt="Peng-chun Chang, vice-chair of the UDHR drafting committee." loading="lazy" />
+<figcaption>Peng-chun Chang, vice-chair of the UDHR drafting committee.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:%E5%BC%A0%E5%BD%AD%E6%98%A5.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### The Asian Values Debate
 
@@ -97,17 +108,32 @@ Aquinas, in *Summa Theologiae* (I, q. 29, a. 3), defined "person" (persona) as a
 
 The Spanish conquest of the Americas provoked the first major European debate about the universality of human rights. Bartolomé de las Casas (1484-1566), a Dominican friar, argued passionately that the indigenous peoples of the Americas possessed the same natural rights as Europeans and that the Spanish conquest was unjust. His opponent, Juan Ginés de Sepúlveda (1494-1573), invoking Aristotle's theory of natural slavery, argued that the indigenous peoples were natural slaves who benefited from Spanish rule.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Fray_Bartolom%C3%A9_de_las_Casas.jpg" alt="Bartolomé de las Casas, who argued for the humanity of Indigenous peoples at Valladolid." loading="lazy" />
+<figcaption>Bartolomé de las Casas, who argued for the humanity of Indigenous peoples at Valladolid.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Fray_Bartolom%C3%A9_de_las_Casas.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 Francisco de Vitoria (c. 1483-1546), lecturing at the University of Salamanca, had already argued in *De Indis* (1532) that the indigenous peoples were the true owners of their lands by natural law and that the Spanish had no right of conquest based on religious difference. Vitoria's arguments -- grounded in Thomistic natural law -- represented a landmark in the application of universal principles of justice to colonial domination and are often cited as foundational to both international law and human rights.
 
 ### Magna Carta and Medieval Liberties
 
 The English Magna Carta (1215), while far from a universal human rights document (it protected the privileges of barons and free men, not the rights of all persons), established principles that would become foundational to the human rights tradition: no free man shall be imprisoned, dispossessed, or destroyed "except by the lawful judgment of his peers or by the law of the land" (Chapter 39); justice shall not be sold, denied, or delayed (Chapter 40). These principles of due process and equal access to justice, originally class-specific, would be progressively universalized over the following centuries.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/1280px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg" alt="A 1215 exemplification of Magna Carta in the British Library." loading="lazy" />
+<figcaption>A 1215 exemplification of Magna Carta in the British Library.<span class="credit">Barons and King John of England, <a href="https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## Early Modern and Enlightenment Development
 
 ### The English Bill of Rights (1689)
 
 The English Bill of Rights, enacted following the Glorious Revolution, established key civil and political rights that directly influenced later declarations: freedom from royal interference with the law; freedom from taxation without parliamentary consent; freedom to petition the king; freedom from cruel and unusual punishment; freedom of speech in Parliament; and the right to bear arms (for Protestants). While limited in scope (it applied primarily to Parliament and to Protestants), the Bill of Rights established the principle that rights are legal constraints on governmental power.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/English_Bill_of_Rights_of_1689.jpg" alt="The English Bill of Rights of 1689." loading="lazy" />
+<figcaption>The English Bill of Rights of 1689.<span class="credit">Parliament of the United Kingdom, <a href="https://commons.wikimedia.org/wiki/File:English_Bill_of_Rights_of_1689.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### The Virginia Declaration of Rights (1776)
 
@@ -118,6 +144,11 @@ The Virginia Declaration directly influenced both the Declaration of Independenc
 ### The Declaration of Independence (1776)
 
 Thomas Jefferson's Declaration of Independence (July 4, 1776) articulated the Lockean natural rights philosophy in its most celebrated form: "We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness. -- That to secure these rights, Governments are instituted among Men, deriving their just powers from the consent of the governed."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg/1280px-Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg" alt="John Trumbull's painting of the presentation of the Declaration of Independence." loading="lazy" />
+<figcaption>John Trumbull's painting of the presentation of the Declaration of Independence.<span class="credit">John Trumbull, <a href="https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_(1819),_by_John_Trumbull.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 The Declaration's universalist language -- "all men" -- existed in stark tension with the realities of chattel slavery and the exclusion of women and indigenous peoples from the political community. This tension between universal aspiration and particular exclusion would drive the expansion of rights claims for the next two centuries.
 
@@ -135,6 +166,11 @@ Olympe de Gouges (1748-1793) exposed the Declaration's gender exclusions in her 
 ### The Haitian Revolution and Declaration (1804)
 
 The Haitian Revolution (1791-1804) -- the only successful slave revolution in history -- produced the most radical challenge to the Enlightenment's exclusionary universalism. The enslaved population of Saint-Domingue, inspired by the French Declaration's principles but excluded from its benefits, took the Declaration's universalist rhetoric at face value and fought a thirteen-year war for freedom and independence. The Haitian Declaration of Independence (January 1, 1804), drafted by Louis Félix Boisrond-Tonnerre, proclaimed Haiti the world's first state founded by formerly enslaved people.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/32/G%C3%A9n%C3%A9ral_Toussaint_Louverture.jpg" alt="Toussaint Louverture, leader of the Haitian Revolution." loading="lazy" />
+<figcaption>Toussaint Louverture, leader of the Haitian Revolution.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:G%C3%A9n%C3%A9ral_Toussaint_Louverture.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 The Haitian Constitution of 1805 declared that "all citizens are known by the generic denomination of Blacks" (Article 14) -- a radical inversion of the racial categories that had defined colonial slavery -- and abolished slavery forever. The Haitian Revolution demonstrated that the rhetoric of universal rights, once unleashed, could not be contained within the racial boundaries its European authors had intended.
 
@@ -162,6 +198,11 @@ The women's rights movement, beginning in earnest in the late eighteenth century
 ### The Universal Declaration of Human Rights (1948)
 
 The UDHR, adopted by the UN General Assembly on December 10, 1948, represents the culmination of the long historical development traced in this document. Drafted by a committee representing the world's major legal and philosophical traditions, the UDHR proclaimed for the first time a comprehensive set of rights belonging to "all members of the human family" -- without distinction of race, sex, language, religion, or national origin.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Eleanor_Roosevelt_UDHR.jpg/1280px-Eleanor_Roosevelt_UDHR.jpg" alt="Eleanor Roosevelt holding the Universal Declaration of Human Rights." loading="lazy" />
+<figcaption>Eleanor Roosevelt holding the Universal Declaration of Human Rights.<span class="credit">FDR Presidential Library &amp; Museum, <a href="https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt_UDHR.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 The UDHR's 30 articles encompass both civil and political rights (Articles 1-21: dignity, equality, life, liberty, security, prohibition of slavery and torture, due process, privacy, freedom of movement, asylum, nationality, marriage, property, thought, expression, assembly, participation in government) and economic, social, and cultural rights (Articles 22-27: social security, work, rest, adequate standard of living, education, cultural participation, protection of intellectual property).
 

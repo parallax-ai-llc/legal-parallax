@@ -4,7 +4,8 @@ name: "선거 제도: 글로벌 사우스 법률 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "선거법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Polling_Station_Indonesia_2019.jpg/1280px-Polling_Station_Indonesia_2019.jpg"
+imageCredit: "Davidelit, <a href=\"https://commons.wikimedia.org/wiki/File:Polling_Station_Indonesia_2019.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Electoral_system"
 lastUpdated: "2026-03-17"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-17"
 ### 인민대표대회 선거 제도
 
 중국의 선거 제도는 민주집중제(民主集中制, 민주지중지) 원칙에 따라 운영되며, 직접 선거는 현/구(县/区)급과 향/진(乡/镇)급에서만 이루어지고, 모든 상급 인민대표대회는 바로 아래 단계의 대표대회에 의해 간접적으로 선출된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Great_Hall_of_the_People_Beijing_China.jpg/1280px-Great_Hall_of_the_People_Beijing_China.jpg" alt="전국인민대표대회가 열리는 베이징 인민대회당." loading="lazy" />
+<figcaption>전국인민대표대회가 열리는 베이징 인민대회당.<span class="credit">Philip Nalangan, <a href="https://commons.wikimedia.org/wiki/File:Great_Hall_of_the_People_Beijing_China.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **전국인민대표대회 및 지방 각급 인민대표대회 선거법(全国人民代表大会和地方各级人民代表大会选举法, 1953년 최초 제정, 현행 2020년판):**
 
@@ -98,6 +104,11 @@ EVM 시스템은 제어장치(선거관리관 보유)와 투표장치(투표소 
 
 브라질은 1996년 지방선거에서 전자투표기(urna eletrônica, DRE -- 직접기록전자 -- 시스템)를 도입하고 2000년 선거에서 전국적으로 배치하여 전자투표의 글로벌 선도국이 되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Urna_eletr%C3%B4nica_brasileira_UE2020.jpg/1280px-Urna_eletr%C3%B4nica_brasileira_UE2020.jpg" alt="브라질 전자투표기(우르나 엘레트로니카) 2020년 모델." loading="lazy" />
+<figcaption>브라질 전자투표기(우르나 엘레트로니카) 2020년 모델.<span class="credit">TSE - Tribunal Superior Eleitoral, <a href="https://commons.wikimedia.org/wiki/File:Urna_eletr%C3%B4nica_brasileira_UE2020.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **전자투표기:** TSE와 브라질 기술 기업의 협력으로 개발된 전자투표기는 인터넷에 연결되지 않은 독립형 전자 장치로 숫자 키패드를 갖추고 있다. 유권자는 후보의 번호를 입력하고, 화면에서 후보의 사진과 정당을 확인한 후 투표를 확인한다. 투표소 마감 시 각 전자투표기는 인쇄된 결과 요약(투표소보고서, Boletim de Urna, BU)을 생성하며, 이는 공개적으로 게시되고 TSE의 집계 시스템으로 전송된다.
 
 **선거 사법부:** 브라질의 선거 사법부는 헌법적으로 구별되는 부문(헌법 제118-121조)으로 TSE(7인, 연방대법원 판사 3인, 상급법원 판사 2인, 대통령이 임명하는 변호사 2인 포함), 27개 지역선거법원(TRE, 주당 1개), 선거 판사, 선거 배심원단으로 구성된다. 이 통합 시스템은 행정적(선거 조직) 기능과 사법적(분쟁 해결) 기능 모두를 수행한다.
@@ -109,6 +120,11 @@ EVM 시스템은 제어장치(선거관리관 보유)와 투표장치(투표소 
 ### 멕시코: INE와 제도적 독립성
 
 멕시코의 국가선거연구소(INE, 2014년 IFE에서 개명)는 헌법 제41조에 따른 자치 헌법 기관으로, 하원이 3분의 2 투표로 선출하는 엇갈린 9년 임기의 시민 위원 11인으로 구성된 총회를 갖추고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Sede_central_del_Instituto_Nacional_Electoral.jpg/1280px-Sede_central_del_Instituto_Nacional_Electoral.jpg" alt="멕시코시티의 멕시코 국가선거관리청(INE) 본부." loading="lazy" />
+<figcaption>멕시코시티의 멕시코 국가선거관리청(INE) 본부.<span class="credit">ProtoplasmaKid, <a href="https://commons.wikimedia.org/wiki/File:Sede_central_del_Instituto_Nacional_Electoral.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **혼합 선거 제도:** 멕시코 하원(500명)은 혼합 제도를 사용한다: 300명의 의원은 단일의원 선거구에서 소선거구제로 선출되고, 200명은 5개 다수의원 지역 선거구에서 폐쇄형 비례대표로 선출된다. 상원(128명)은 다수대표, 제1소수, 비례대표 의석을 결합한 제도를 사용한다.
 
@@ -124,6 +140,11 @@ EVM 시스템은 제어장치(선거관리관 보유)와 투표장치(투표소 
 
 인도네시아의 2024년 선거는 약 2억 400만 명의 유권자가 대통령, DPR(국회) 580석, DPD(지역대표의회) 136석, 수천 개의 지방 및 시·군의회 의석에 동시에 투표하는 것을 포함하며, 모두 같은 날 종이 투표와 수개표를 사용하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/2019_Indonesian_legislative_ballot_-_size_comparison.jpg/1280px-2019_Indonesian_legislative_ballot_-_size_comparison.jpg" alt="2019년 인도네시아 동시선거의 투표용지 크기 비교." loading="lazy" />
+<figcaption>2019년 인도네시아 동시선거의 투표용지 크기 비교.<span class="credit">Komisi Pemilihan Umum, <a href="https://commons.wikimedia.org/wiki/File:2019_Indonesian_legislative_ballot_-_size_comparison.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **개방형 비례대표제:** 헌법재판소의 결정 No. 22-24/PUU-VI/2008에 따라 폐쇄형 명부제가 유권자의 주권을 침해한다고 위헌 결정된 후, 인도네시아는 DPR에 개방형 비례대표를 사용한다. 유권자는 정당 또는 정당 명부의 특정 후보를 선택할 수 있다. BPP(Bilangan Pembagi Pemilih, 선거구 내 총 유효 투표수를 가용 의석 수로 나눈 의석 배분수)의 100% 이상의 득표를 한 후보는 명부 순위에 관계없이 당선된다.
 
 **대통령 후보 추천 기준:** 법률 No. 7/2017 제222조는 대통령 후보가 이전 선거에서 DPR 의석의 최소 20% 또는 유효 투표의 25%를 보유한 정당이나 연합에 의해 추천될 것을 요구한다. 헌법재판소는 결정 No. 53/PUU-XV/2017에서 이 기준이 정부 참여의 헌법적 권리를 침해하지 않는다고 판시하며 이를 인정하였다.
@@ -133,6 +154,11 @@ EVM 시스템은 제어장치(선거관리관 보유)와 투표장치(투표소 
 ### 필리핀: 자동화 선거
 
 필리핀은 RA 8436(1997)과 RA 9369(2007)를 통해 자동화 선거로 전환하였다. 이 시스템은 광학마크판독(OMR) 기술을 사용한다: 유권자가 종이 투표용지의 타원형을 칠하면, 투표수집기(VCM, 이전의 PCOS -- 투표소광학판독 -- 기기)가 투표를 전자적으로 판독하고 집계한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/COMELEC_Smartmatic_VCM_Demo_SM_Marikina_subo_%28Marcos_Highway%2C_Marikina%3B_04-22-2022%29.jpg/1280px-COMELEC_Smartmatic_VCM_Demo_SM_Marikina_subo_%28Marcos_Highway%2C_Marikina%3B_04-22-2022%29.jpg" alt="2022년 필리핀 선거를 앞둔 선거관리위원회(COMELEC)의 개표기 시연." loading="lazy" />
+<figcaption>2022년 필리핀 선거를 앞둔 선거관리위원회(COMELEC)의 개표기 시연.<span class="credit">Patrickroque01, <a href="https://commons.wikimedia.org/wiki/File:COMELEC_Smartmatic_VCM_Demo_SM_Marikina_subo_(Marcos_Highway,_Marikina;_04-22-2022).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **COMELEC:** 선거관리위원회는 대통령이 사법위원회가 준비한 명단에서 임명하는 위원장 1인과 위원 6인으로 구성되며, 재임 없이 7년 임기를 수행한다. COMELEC은 선거에 관한 모든 법률의 집행 및 관리, 선거 사건의 결정(대통령, 부통령, 상원의원 및 하원의원에 관한 이의는 각각 대통령선거법원, 상원선거법원, 하원선거법원이 결정하므로 제외)에 대한 헌법적 권한을 가진다.
 

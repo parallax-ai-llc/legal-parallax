@@ -4,7 +4,8 @@ name: "合成生物学規制：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "バイオテクノロジー法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Synthetic_Biology_Research_at_NASA_Ames.jpg/1280px-Synthetic_Biology_Research_at_NASA_Ames.jpg"
+imageCredit: "Alexander van Dijk from San Francisco, United States, <a href=\"https://commons.wikimedia.org/wiki/File:Synthetic_Biology_Research_at_NASA_Ames.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Synthetic_biology"
 lastUpdated: "2026-03-16"
@@ -58,6 +59,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 米国は急速な技術進歩に追いつくのに苦慮してきた複数機関の枠組みを通じて合成生物学を規制している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="ワシントンD.C.の米国連邦最高裁判所。Association for Molecular Pathology v. Myriad Genetics(2013年)は、天然のDNAは特許の対象とならないが合成cDNAは特許を受けうるとした。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。Association for Molecular Pathology v. Myriad Genetics(2013年)は、天然のDNAは特許の対象とならないが合成cDNAは特許を受けうるとした。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **バイオテクノロジー規制のための調整枠組み（1986年、2017年更新）：** 1986年に策定された調整枠組みは、製品の意図される用途に基づき、バイオテクノロジー製品に対する規制管轄権を3つの機関に配分する。
 
@@ -119,6 +125,11 @@ CJEUの2018年のConfédération paysanne判決（以下のEUの節を参照）�
 
 **指令2001/18/EC（GMOの意図的放出）：** GMOの環境放出および市場流通を規律するEUの主要な法令である。第2条(2)は、GMOを「人間を除く生物であって、その遺伝物質が交配および/または自然組換えにより自然に生じない方法で改変されたもの」と定義する。附属書I Aは遺伝子改変をもたらす技術（組換え核酸技術を含む）を記載し、附属書I Bは指令から除外される技術（変異誘発および植物細胞の細胞融合を含む）を記載している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所。C-528/16事件(2018年)で、新たな突然変異誘発技術で得られた生物も遺伝子組換え生物(GMO)であるとした。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。C-528/16事件(2018年)で、新たな突然変異誘発技術で得られた生物も遺伝子組換え生物(GMO)であるとした。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **CJEU：Confédération paysanne v. Premier ministre（Case C-528/16、大法廷、2018年7月25日）：** 大法廷は、指令2001/18/ECの採択後に出現した、CRISPR-Cas9などの指向性変異誘発技術を含む変異誘発技術によって得られた生物は、原則として同指令の意味における「遺伝子組換え生物」であり、附属書I Bの変異誘発免除は長期間の安全実績を有する技術（従来の変異誘発）にのみ適用されると判示した。この画期的判決は、遺伝子編集生物をEUのGMO規制枠組みの中に明確に位置付けるものであり、米国および他の主要な農業生産国のアプローチとは対照的である。
 
 **NGT規則案（COM(2023) 411）：** 欧州委員会は2023年7月に新ゲノム技術によって得られた植物に関する規則を提案した。これは2つのカテゴリーを設けるもので、カテゴリー1 NGT植物（従来の植物と同等）はGMO規則から免除され、カテゴリー2 NGT植物は修正された要件の対象となる。この提案はEUバイオテクノロジー規制における潜在的なパラダイムシフトを代表する。
@@ -148,6 +159,11 @@ CJEUの2018年のConfédération paysanne判決（以下のEUの節を参照）�
 ### プロセスベース規制とプロダクトベース規制
 
 根本的な規制上の相違は、バイオテクノロジー規制が使用されたプロセス（遺伝子改変技術）に焦点を当てるべきか、最終製品の特性に焦点を当てるべきかという点に関係する。EUおよび韓国はプロセスベースのアプローチに従っている。すなわち、現代のバイオテクノロジー技術が使用された場合、結果にかかわらず、その生物はGMO/LMO規制の対象となる。米国はプロダクトベースのアプローチに従い、生物はその作出に使用されたプロセスではなく、その特性および意図される用途に基づいて規制される。この相違は、CJEUのConfédération paysanne判決および米国のSECURE Ruleによってさらに拡大した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/CRISPR_Cas9_technology.jpg/1280px-CRISPR_Cas9_technology.jpg" alt="合成生物学の中核的手法であるCRISPR-Cas9ゲノム編集の模式図。" loading="lazy" />
+<figcaption>合成生物学の中核的手法であるCRISPR-Cas9ゲノム編集の模式図。<span class="credit">Elena I Leonova, <a href="https://commons.wikimedia.org/wiki/File:CRISPR_Cas9_technology.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 遺伝子編集の取扱い
 

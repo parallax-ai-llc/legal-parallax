@@ -4,7 +4,8 @@ name: "竞选资金：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["选举法", "宪法", "反腐败法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Photo by Mr. Kjetil Ree., <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Campaign_finance"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的竞选资金制度是民主国家中最严格的之一，反映了其政治腐败丑闻的历史以及中央选举管理委员会的强大权力。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Republic_of_Korea_National_Election_Commission_1.jpg/1280px-Republic_of_Korea_National_Election_Commission_1.jpg" alt="韩国果川的中央选举管理委员会大楼" loading="lazy" />
+<figcaption>位于果川的中央选举管理委员会负责执行《政治资金法》，并将违法行为移送追诉。<span class="credit">최광모, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_National_Election_Commission_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **《政治资金法》（정치자금법）：**
 
@@ -131,6 +137,11 @@ lastUpdated: "2026-03-11"
 
 德国的政党资金制度强调公共资助、党费和受监管的私人捐款，并配以严格的披露要求。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="联邦议院所在的柏林国会大厦" loading="lazy" />
+<figcaption>德国政党须向设在柏林国会大厦的联邦议院议长提交年度财务报告。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **《政党法》（Parteiengesetz, PartG, 1967年）：**
 
 **公共资助（PartG第18-22条）：**
@@ -158,6 +169,11 @@ lastUpdated: "2026-03-11"
 
 **BVerfGE 20, 56 (1966年，政党资金案一)：** 法院认定对政党一般活动的直接国家资助违宪，仅允许竞选费用的报销。该判决从根本上塑造了德国政党资金的结构。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="卡尔斯鲁厄的联邦宪法法院大楼" loading="lazy" />
+<figcaption>卡尔斯鲁厄的联邦宪法法院自1966年以来通过一系列判决塑造了德国政党财务制度。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BVerfGE 85, 264 (1992年，政党资金案二)：** 法院修改了其立场，允许对政党进行一般性国家资助，但确立了相对上限（国家资助不得超过自筹收入）和绝对上限，确保政党植根于社会而非成为国家附属。
 
 **BVerfGE 111, 54 (2004年)：** 法院处理了政党资金法与平等选举参与权的关系，认定公共资助资格门槛（得票率0.5%）合宪。
@@ -172,6 +188,11 @@ lastUpdated: "2026-03-11"
 
 **Bowman v. United Kingdom（申诉号24839/94，1998年2月19日）：** 法院认定违反了第10条（表达自由），因为英国选举法对选举期间支持或反对候选人的第三方支出施加了5英镑的支出限额。法院认为，虽然平衡候选人之间财务手段的目标是正当的，但该支出限额过低，构成了对政治表达的不相称限制。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院，曾就第三方竞选支出上限作出 Bowman v. United Kingdom（1998年）判决。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Parti nationaliste basque -- Organisation régionale d'Iparralde v. France（申诉号71251/01，2007年6月7日）：** 法院维持了法国对政党外国捐款的禁令，认定防止外国干预选举的目标证明了依据第11条（结社自由）对该限制的正当性。
 
 **Animal Defenders International v. United Kingdom（申诉号48876/08，大审判庭，2013年4月22日）：** 法院维持了英国对广播媒体政治广告的全面禁令，认定不违反第10条。该判决认可了拉平竞争环境的理据，认定该一般性措施对于防止富裕团体通过媒体获取不当政治影响力在民主社会中是必要的。
@@ -181,6 +202,11 @@ lastUpdated: "2026-03-11"
 ### 欧盟政党监管
 
 **第(EU, Euratom) No 1141/2014号条例：** 设立了欧洲政党和欧洲政治基金会管理局（APPF），管辖范围包括：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="全体会议期间的斯特拉斯堡欧洲议会半圆形会议厅" loading="lazy" />
+<figcaption>在欧洲议会拥有席位的欧洲政党依据第1141/2014号条例（EU, Euratom）获得资助并接受监督。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | 条款 | 要求 |
 |-----------|-------------|

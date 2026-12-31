@@ -4,7 +4,8 @@ name: "식품 안전: 다국적 비교"
 date: "2025-02-25"
 nationality: "국제"
 occupation: ["법률 분석", "형사법", "비교법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/EFSA_Parma_Headquarters.jpeg/1280px-EFSA_Parma_Headquarters.jpeg"
+imageCredit: "Carlo Dani, <a href=\"https://commons.wikimedia.org/wiki/File:EFSA_Parma_Headquarters.jpeg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Food_safety"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ lastUpdated: "2026-03-11"
 ### 연방 체계
 
 미국의 식품 안전 시스템은 주로 식품의약국(FDA)과 미국 농무부(USDA)가 관리하는 복잡한 연방 법률 체계에 의해 규율된다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/FDA_Entrance_%2816792957331%29.jpg/1280px-FDA_Entrance_%2816792957331%29.jpg" alt="메릴랜드주 화이트오크의 미국 식품의약국(FDA) 청사 입구" loading="lazy" />
+<figcaption>메릴랜드주 화이트오크의 미국 식품의약국(FDA) 청사 입구<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:FDA_Entrance_(16792957331).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 - **연방식품·의약품·화장품법(FDCA), 21 U.S.C. sections 301-399i:** 식품의 안전, 표시 및 불량을 규율하는 주요 법률. 1938년에 최초 제정되었으며, 1906년의 순수식품의약품법을 대체했다.
 
@@ -177,6 +183,11 @@ LFGB는 상세한 벌칙 조항을 포함한다:
 
 **말고기 스캔들(2013):** 다른 유럽연합 회원국에서 발생했지만, 쇠고기로 표시된 제품에서 미표시 말고기가 발견된 사건은 독일에서도 상당한 파급효과를 가졌다. 독일 당국은 광범위한 검사를 실시하여 독일 공급망에서 부정 표시된 제품을 확인했다. 이 스캔들은 규정(EU) 2017/625에 따른 유럽연합 전역의 강화된 관리와 유럽연합 식품사기네트워크의 설립으로 이어졌다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Huevos_de_gallina.jpg/1280px-Huevos_de_gallina.jpg" alt="달걀. 독일의 다이옥신 파동(2010~2011)과 2017년 피프로닐 사태의 중심에 오염된 달걀이 있었다" loading="lazy" />
+<figcaption>달걀. 독일의 다이옥신 파동(2010~2011)과 2017년 피프로닐 사태의 중심에 오염된 달걀이 있었다<span class="credit">Renérafael, <a href="https://commons.wikimedia.org/wiki/File:Huevos_de_gallina.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 유럽인권협약 / 유럽연합 체계
 
 ### 협약 조항
@@ -226,6 +237,11 @@ LFGB는 상세한 벌칙 조항을 포함한다:
 **유럽연합 사법재판소, Lidl Italia, C-134/15 (2016):** 재판소는 알레르기 유발 물질 표시 및 원산지 표시 요건을 포함하여 규정(EU) No. 1169/2011에 따른 식품 제품의 표시 요건을 다루었다. 이 결정은 회원국이 유럽연합 조화 규칙과 충돌하지 않는 경우에만 추가적인 국내 표시 요건을 부과할 수 있음을 명확히 했다.
 
 **연방헌법재판소, 1 BvR 1826/18 (2018):** 독일 연방헌법재판소는 LFGB 제40조에 따른 식품 안전 위반의 공개의 합헌성을 다루었다. 재판소는 해당 조항이 기본법의 직업의 자유(제12조 GG) 및 재산(제14조 GG) 보호와 일반적으로 양립 가능하지만, 공개가 충분한 사실적 근거가 있고 공익이 기업의 비밀유지 이익을 능가하는 경우로 제한되어야 한다고 판시했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 회원국 의무
 

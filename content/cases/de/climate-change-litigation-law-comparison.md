@@ -4,7 +4,8 @@ name: "Klimaklagen: Rechtsvergleich zwischen den Rechtsordnungen"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Strafrecht", "Rechtsvergleichung"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Den_Haag_-_Hoge_Raad_der_Nederlanden_%2824955700807%29.jpg/1280px-Den_Haag_-_Hoge_Raad_der_Nederlanden_%2824955700807%29.jpg"
+imageCredit: "Fred Romero from Paris, France, <a href=\"https://commons.wikimedia.org/wiki/File:Den_Haag_-_Hoge_Raad_der_Nederlanden_(24955700807).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Climate_change_litigation"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ Südkoreas Nationally Determined Contribution (NDC) im Rahmen des Pariser Abkomm
 - **Do-Hyun Kim et al. v. Südkorea (Verfassungsgericht, 29. August 2024):** Vier verbundene Verfahren, eingereicht von 255 Klägern, viele davon Minderjährige. Das Gericht stellte einstimmig fest, dass Artikel 8 des Carbon Neutrality Act verfassungswidrig sei, soweit er keine angemessenen Zwischenziele für den Zeitraum 2031-2049 vorsehe. Das Gericht ordnete die Nationalversammlung an, die Bestimmung bis zum 28. Februar 2026 zu ändern. Dieses Urteil war der erste erfolgreiche verfassungsrechtliche Klimafall in Asien und etablierte, dass die Pflicht des Staates zum Schutz der Grundrechte der Bürger die Bewältigung der Klimakrise einschließt.
 - **Jugend-Klimapetition (2020):** Eingereicht von 19 jungen Personen im Alter von 11-25 Jahren, war dies die erste Klimapetition an das Verfassungsgericht und behauptete, dass die unzureichenden Klimamaßnahmen der Regierung ihre verfassungsmäßigen Rechte verletzten.
 - **Korean Climate Litigation Coalition Cases (2020-2024):** Eine Reihe von Verfahren, koordiniert von zivilgesellschaftlichen Organisationen einschließlich Green Korea United und der Korean Federation for Environmental Movement, die verschiedene Aspekte der Klimapolitik der Regierung anfochten.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="Gebäude des Verfassungsgerichts der Republik Korea in Seoul" loading="lazy" />
+<figcaption>Am 29. August 2024 erklärte das Verfassungsgericht in Do-Hyun Kim u. a. gegen Südkorea Artikel 8 des Kohlenstoffneutralitätsgesetzes einstimmig für verfassungswidrig.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Vereinigte Staaten
 
@@ -141,6 +147,11 @@ Diese dogmatische Innovation hat Klimaverfahren weltweit beeinflusst, einschlie�
 - **Deutsche Umwelthilfe (DUH) v. Bundesregierung (2024):** Die Umweltorganisation verklagte die Bundesregierung, weil sie die sektoralen Emissionsbudgets des KSG in den Sektoren Gebäude und Verkehr nicht eingehalten habe. Das Verwaltungsgericht Berlin entschied im November 2024 zugunsten der DUH und ordnete die Regierung an, Sofortmaßnahmen zum Klimaschutz umzusetzen, obwohl die Regierung Berufung einlegte.
 - **Greenpeace Deutschland v. Volkswagen (2021-heute):** Greenpeace reichte beim Landgericht Braunschweig Klage gegen Volkswagen ein und beantragte einen Gerichtsbeschluss, der VW verpflichten soll, bis 2030 die Herstellung und den Verkauf von Verbrennungsmotorfahrzeugen einzustellen, gestützt auf die Argumentation des BVerfG in Neubauer und deliktsrechtliche Grundsätze.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Gebäude des Bundesverfassungsgerichts in Karlsruhe" loading="lazy" />
+<figcaption>Im Verfahren Neubauer u. a. (2021) erklärte der Erste Senat des Bundesverfassungsgerichts Teile des Bundes-Klimaschutzgesetzes für mit dem Grundgesetz unvereinbar.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## EMRK / EU-Rahmen
 
 ### Konventionsartikel
@@ -155,6 +166,11 @@ Diese dogmatische Innovation hat Klimaverfahren weltweit beeinflusst, einschlie�
 - **Stiftung Urgenda v. Staat der Niederlande (Oberster Gerichtshof, 20. Dezember 2019, ECLI:NL:HR:2019:2007):** Obwohl ein innerstaatlicher niederländischer Fall, stützte sich der Oberste Gerichtshof umfassend auf die EMRK-Artikel 2 und 8, um die Anordnung aufrechtzuerhalten, die die niederländische Regierung verpflichtete, die Emissionen bis 2020 um mindestens 25 % gegenüber 1990 zu reduzieren. Dies war der erste Fall weltweit, in dem ein Gericht eine Regierung anordnete, Emissionen auf der Grundlage menschenrechtlicher Verpflichtungen zu reduzieren.
 - **Duarte Agostinho et al. v. Portugal und 32 andere Staaten (Große Kammer, 9. April 2024, Beschwerde Nr. 39371/20):** Sechs portugiesische Jugendliche behaupteten, dass die unzureichenden Klimapolitiken von 33 europäischen Staaten ihre Rechte nach den Artikeln 2, 8 und 14 verletzten. Die Große Kammer erklärte den Fall wegen Nichterschöpfung innerstaatlicher Rechtsbehelfe für unzulässig und stellte fest, dass Klimakläger zuerst Ansprüche vor nationalen Gerichten geltend machen müssen, bevor sie sich an den EGMR wenden.
 - **Carême gegen Frankreich (Große Kammer, 9. April 2024, Beschwerde Nr. 7189/21):** Ein ehemaliger Bürgermeister von Grande-Synthe focht die französische Klimapolitik an. Die Große Kammer stellte fest, dass dem Antragsteller der Opferstatus fehlte, weil er aus der Gemeinde weggezogen war, und klärte den persönlichen Bezug, der für die Klagebefugnis in Klimafällen erforderlich ist.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Gebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Die Große Kammer in Straßburg entschied am 9. April 2024 im Fall Verein KlimaSeniorinnen Schweiz gegen Schweiz und stellte eine Verletzung von Artikel 8 fest.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **EU-Gesetzgebungsrahmen:**
 
@@ -187,6 +203,11 @@ Verfassungsrechtliche Klimaverfahren haben sich als am erfolgreichsten in Rechts
 ### Deliktshaftung gegen Unternehmen
 
 Klimadeliktsverfahren gegen Unternehmen stellen eine eigenständige und wachsende Strategie dar:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Kraftwerk_Neurath_Bl%C3%B6cke_A-E.JPG/1280px-Kraftwerk_Neurath_Bl%C3%B6cke_A-E.JPG" alt="Braunkohleblöcke A bis E des RWE-Kraftwerks Neurath" loading="lazy" />
+<figcaption>Im Fall Lliuya gegen RWE wollte ein peruanischer Landwirt den Betreiber von Kraftwerken wie Neurath anteilig nach dessen Beitrag zu den globalen Emissionen haften lassen.<span class="credit">Stodtmeister, <a href="https://commons.wikimedia.org/wiki/File:Kraftwerk_Neurath_Bl%C3%B6cke_A-E.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 - **Attributionswissenschaft:** Die wissenschaftliche Grundlage für Klimadeliktsklagen wurde durch Forschung zur CO2-Zuordnung erheblich gestärkt, insbesondere durch den "Carbon Majors"-Datensatz des Climate Accountability Institute, der feststellt, dass etwa 70 % der kumulativen globalen Emissionen auf nur 100 Produzenten fossiler Brennstoffe zurückgeführt werden können.
 - **Kausalitätsherausforderungen:** Das primäre rechtliche Hindernis bleibt die Feststellung einer spezifischen Kausalität zwischen einzelnen Emittenten und lokalisierten Klimaschäden. Der Fall Lliuya v. RWE in Deutschland leistet Pionierarbeit bei der Verwendung anteiliger Haftung (RWE-Beitrag von 0,47 % zu globalen Emissionen), um die Kausalitätsverteidigung des "Tropfen im Ozean" zu überwinden.

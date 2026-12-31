@@ -4,7 +4,8 @@ name: "법인세: 국제 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["세법", "기업법", "사업 규제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service%28NTS%29.jpg/1280px-South_Korea_National_Tax_Service%28NTS%29.jpg"
+imageCredit: "Minseong Kim, <a href=\"https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporate_tax"
 lastUpdated: "2026-03-11"
@@ -58,6 +59,11 @@ lastUpdated: "2026-03-11"
 
 미국 법인소득세는 Internal Revenue Code, Subtitle A, Chapter 1, Subchapter C에 따라 부과된다. 2017년 세금감면 및 일자리법(Tax Cuts and Jobs Act, Pub. L. 115-97)은 1986년 세제개혁법 이래 법인과세의 가장 중대한 개혁으로, 세율 구조와 국제 규정을 근본적으로 변경하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Internal_Revenue_Service_Building.jpg" alt="워싱턴 D.C.의 국세청(IRS) 건물" loading="lazy" />
+<figcaption>미국 국세청(IRS)은 2017년 감세 및 일자리법으로 재편된 내국세입법 Subchapter C에 따른 연방 법인소득세를 집행한다.<span class="credit">Wallstreethotrod at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Internal_Revenue_Service_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### TCJA 법인세 규정
 
 **21% 단일세율:** TCJA는 이전의 누진세율 구조(15%~35%)를 2018년 1월 1일부터 적용되는 21%의 단일세율로 대체하였다. 개인 규정과 달리, 법인세율 인하는 영구적이며 만료되지 않는다.
@@ -80,6 +86,11 @@ lastUpdated: "2026-03-11"
 
 **Gregory v. Helvering, 293 U.S. 465 (1935):** 대법원은 "사업목적" 원칙을 확립하여, 거래가 세무상 인정받기 위해서는 단순한 조세회피를 넘어서는 경제적 실질을 가져야 한다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>미국 연방대법원은 Gregory v. Helvering(1935) 판결에서 조세 회피 목적 거래에 대한 사업목적 원칙을 확립했다.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Wayfair v. South Dakota, 585 U.S. 162 (2018):** 주로 판매세에 관한 사건이지만, 주 세금 관할권에 대한 물리적 존재 요건을 폐지한 이 판결은 법인의 주세 납세의무에 중대한 함의를 가졌다.
 
 ## 독일
@@ -87,6 +98,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일의 법인세 체계는 법인세법(Körperschaftsteuergesetz, KStG)에 의해 규율되는 법인소득세(Körperschaftsteuer)와 영업세법(Gewerbesteuergesetz, GewStG)에 의해 규율되는 영업세(Gewerbesteuer)의 두 가지 주요 세금으로 구성된다. 합산 부담은 지자체에 따라 약 30%의 실효 법인세율을 형성한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Detlev-Rohwedder-Haus_2015.jpg/1280px-Detlev-Rohwedder-Haus_2015.jpg" alt="연방재무부가 있는 베를린의 데틀레프 로베더 하우스" loading="lazy" />
+<figcaption>베를린 데틀레프 로베더 하우스에 있는 연방재무부는 법인세법(KStG) 등 연방 세법을 담당하며, 영업세(Gewerbesteuer)는 지방자치단체마다 다르다.<span class="credit">Perituss, <a href="https://commons.wikimedia.org/wiki/File:Detlev-Rohwedder-Haus_2015.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### 세율 구성요소
 
@@ -123,6 +139,11 @@ EU는 법인세율의 완전한 조화를 달성하지는 못했으나, 여러 �
 
 2022년 12월 14일 채택된 이사회 지침 (EU) 2022/2523은 OECD/G20 포용적 프레임워크의 필라 2 규정을 이행한다. 이 지침은 다음을 수립한다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_002.jpg/1280px-Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_002.jpg" alt="OECD 본부가 있는 파리의 라 뮈에트 성" loading="lazy" />
+<figcaption>글로벌 최저한세(필라 2)는 파리 라 뮈에트 성에 본부를 둔 OECD/G20 포괄적 이행체계가 마련했으며, EU에서는 지침 2022/2523으로 시행되었다.<span class="credit">MySociety, <a href="https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_20_March_2019_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 - 자회사가 특정 관할권에서 15% 최저세율 미만으로 과세되는 경우 모기업에 보충세를 납부하도록 요구하는 소득합산규정(IIR).
 - IIR이 적용되지 않는 경우의 안전장치 메커니즘인 저과세이익규정(UTPR).
 - 관할권이 보충세를 국내에서 징수할 수 있도록 하는 적격국내최저보충세(QDMTT) 선택지.
@@ -134,6 +155,11 @@ EU는 법인세율의 완전한 조화를 달성하지는 못했으나, 여러 �
 ### 국가보조 집행
 
 유럽집행위원회는 국가보조 규정(TFEU 제107-108조)을 적극적으로 활용하여 우대적 법인세 조치에 이의를 제기해 왔다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소는 2024년 9월 아일랜드가 Apple로부터 130억 유로를 환수하도록 한 집행위원회의 명령을 확정했다.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **Starbucks/네덜란드:** 위원회는 이전가격 사전확인이 선별적 이점을 제공하였다고 인정하였다.
 - **Amazon/룩셈부르크:** 위원회는 약 2억 5,000만 유로의 회수를 명령하였다.

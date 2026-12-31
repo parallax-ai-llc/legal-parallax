@@ -4,7 +4,8 @@ name: "唐律疏議：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史"
 occupation: ["法制史", "比較法", "東アジア法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/TangTaizong.jpg/1280px-TangTaizong.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:TangTaizong.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tang_Code"
 lastUpdated: "2026-03-16"
@@ -52,6 +53,11 @@ lastUpdated: "2026-03-16"
 
 ハンムラビの刑罰は対照的に場当たり的であった。死刑（溺死、火刑、串刺しなど複数の形態）、身体切断（手、耳、舌、乳房の切断）、鞭打ち、金銭罰、および追放があり、これらを結びつける統一的尺度はなかった。同害報復の規定（第196条〜第205条）は、同等の身分の者の間の特定の暴行犯罪にのみ適用された。唐律の刑罰の体系的段階化――最も軽い笞10回から最も重い斬首まで――は、根本的に異なるアプローチを代表する。すなわち、すべての犯罪類型にわたって一貫して適用される校正された手段としての刑罰である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="ルーヴル美術館のハンムラビ法典碑" loading="lazy" />
+<figcaption>ハンムラビ法典を刻んだ碑(ルーヴル美術館)。その刑罰は唐律の段階的な五刑と対照的である。<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## ローマ法
 
 ### 刑法：比較上の欠落
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-16"
 ### 唐律の「総則」とローマ法学
 
 唐律の名例編（総則）は「総論」（allgemeiner Teil）――すべての後続の個別規定の適用を規律する抽象的規則の集合――を代表し、ドイツ刑法典（1871年）その他の近代的刑法典の総論に1000年以上先行する。ローマ法学も同等の一般原則（dolus、culpa、casus；未遂；共犯；正当防衛）を発展させたが、それらを体系的な序論部分に集約するのではなく、学説彙纂における個別犯罪の注釈全体に散在させていた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Mosaic_of_Justinian_I_-_San_Vitale_-_Ravenna_2016.jpg/1280px-Mosaic_of_Justinian_I_-_San_Vitale_-_Ravenna_2016.jpg" alt="ラヴェンナのサン・ヴィターレ聖堂のユスティニアヌス1世のモザイク" loading="lazy" />
+<figcaption>ラヴェンナのサン・ヴィターレ聖堂のユスティニアヌス1世。彼のローマ法大全は唐律に比肩するヨーロッパの法典である。<span class="credit">José Luiz, <a href="https://commons.wikimedia.org/wiki/File:Mosaic_of_Justinian_I_-_San_Vitale_-_Ravenna_2016.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 唐律の第50条は、法典が明示的に規定していない状況に、類似する条文からの推論により法典を適用することを裁判官に許可し、上級機関への義務的照会による審査を伴う類推（bijia）の原則を確立しており、特に注目に値する。ローマ法は法学者の解釈および法務官の衡平法上の管轄権を通じて類似の原則を発展させたが、唐律における裁判方法論としての類推的推論の正式な明文化と、裁判官の裁量に対する制度的チェックは、法技術への独自の貢献を代表している。
 

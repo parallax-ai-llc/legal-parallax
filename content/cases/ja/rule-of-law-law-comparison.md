@@ -4,7 +4,8 @@ name: "法の支配（Rechtsstaat）：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "憲法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/A_mosaic_LAW_by_Frederick_Dielman%2C_1847-1935.JPG"
+imageCredit: "Frederick Dielman, <a href=\"https://commons.wikimedia.org/wiki/File:A_mosaic_LAW_by_Frederick_Dielman,_1847-1935.JPG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rule_of_law"
 lastUpdated: "2026-03-16"
@@ -61,6 +62,11 @@ lastUpdated: "2026-03-16"
 
 **盧武鉉弾劾（2004年）：** 国会は選挙法違反を理由に盧武鉉大統領を弾劾した。憲法裁判所は全員一致の決定（2004Hun-Na1）で弾劾を棄却し、大統領が選挙の中立性に関する規定に違反したことは認めつつも、当該違反は罷免に必要とされる重大性の水準に達していないとし、弾劾には法的違反と十分な重大性の双方が必要であることを確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="2017年に朴槿恵大統領の弾劾を認容した韓国憲法裁判所。" loading="lazy" />
+<figcaption>2017年に朴槿恵大統領の弾劾を認容した韓国憲法裁判所。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **朴槿恵弾劾（2016-2017年）：** 憲法裁判所は全員一致で弾劾を認容し（2016Hun-Na1）、朴大統領が選出されていない私人（崔順実）に国政への介入を許し、崔が支配する財団への企業献金を強要し、これらの行為を隠蔽したことにより、憲法および法律に違反したと認定した。この決定は憲法裁判所の憲法秩序の究極的守護者としての役割を確認し、韓国の民主主義における法の支配のメカニズムの実効的な機能を示した。
 
 ### 検察の独立
@@ -84,6 +90,11 @@ lastUpdated: "2026-03-16"
 ### 違憲審査
 
 **Marbury v. Madison, 5 U.S. (1 Cranch) 137 (1803)：** マーシャル首席裁判官は違憲審査の権限を確立し、「法が何であるかを述べることは明らかに司法部門の職分であり義務である」とした。この判決は、法の支配を政治部門に対して執行するための制度的メカニズムを創出した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/John_Marshall_by_Henry_Inman%2C_1832.jpg" alt="マーベリー対マディソン判決（1803年）を書いたジョン・マーシャル首席裁判官。" loading="lazy" />
+<figcaption>マーベリー対マディソン判決（1803年）を書いたジョン・マーシャル首席裁判官。<span class="credit">Henry Inman, <a href="https://commons.wikimedia.org/wiki/File:John_Marshall_by_Henry_Inman,_1832.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 司法の独立
 
@@ -117,6 +128,11 @@ lastUpdated: "2026-03-16"
 ### 憲法的枠組み
 
 **基本法第20条第3項：** 「立法権は憲法秩序に、行政権および司法権は法律および法に拘束される（Die Gesetzgebung ist an die verfassungsmäßige Ordnung, die vollziehende Gewalt und die Rechtsprechung sind an Gesetz und Recht gebunden）。」
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="カールスルーエの連邦憲法裁判所。" loading="lazy" />
+<figcaption>カールスルーエの連邦憲法裁判所。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **基本法第28条第1項：** 「各州における憲法秩序は、この基本法の意味における共和制的、民主的かつ社会的法治国家の原則に適合しなければならない（Die verfassungsmäßige Ordnung in den Ländern muß den Grundsätzen des republikanischen, demokratischen und sozialen Rechtsstaates im Sinne dieses Grundgesetzes entsprechen）。」
 
@@ -170,6 +186,11 @@ lastUpdated: "2026-03-16"
 
 **前文：** 「世界における正義と平和の基盤であり、一方では効果的な政治的民主主義により、他方ではそれらが依拠する人権の共通の理解と尊重により最もよく維持される基本的自由への深い信念を再確認し、……同じ志を有し、政治的伝統、理想、自由および法の支配の共通の遺産を有する欧州諸国の政府として、世界人権宣言に述べられた一定の権利の集団的実施のための最初の措置を講ずることを決意し」
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **第6条（公正な裁判を受ける権利）：** 法律により設立された独立かつ公平な法廷による合理的期間内の公正かつ公開の審理を受ける権利は、ECHRに基づく法の支配の手続的中核を構成する。
 
 **第13条（効果的な救済を受ける権利）：** 「この条約に定める権利及び自由を侵害された者は、公的機関によるものであっても、国内当局の前で効果的な救済を受ける権利を有する。」
@@ -183,6 +204,11 @@ lastUpdated: "2026-03-16"
 CJEUはEU条約第19条第1項に基づき司法の独立に関する堅固な法理を発展させてきた：
 
 **Associacao Sindical dos Juizes Portugueses (ASJP) (C-64/16, 2018)：** 裁判所は、EU条約第19条第1項が加盟国に「EU法の対象となる分野において効果的な法的保護を確保するのに十分な救済手段を提供する」ことを求め、司法の独立を保障する一般的義務を加盟国に課すとした。この画期的な判決は、第19条第1項を手続的規定から実質的な法の支配の執行メカニズムに転換した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Sign_in_front_of_the_CJEU_complex_March_2023.png" alt="EU条約19条に基づく司法の独立の守り手である欧州連合司法裁判所。" loading="lazy" />
+<figcaption>EU条約19条に基づく司法の独立の守り手である欧州連合司法裁判所。<span class="credit">Luxofluxo, <a href="https://commons.wikimedia.org/wiki/File:Sign_in_front_of_the_CJEU_complex_March_2023.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Commission v. Poland（懲戒部）(C-791/19, 2021)：** 裁判所は、与党「法と正義」の司法改革により設置されたポーランド最高裁判所の懲戒部が、EU条約第19条第1項およびEU基本権憲章第47条が求める独立性と公平性の要件を満たしていないとした。裁判所は不遵守に対し1日あたり100万ユーロの制裁金を課した。
 

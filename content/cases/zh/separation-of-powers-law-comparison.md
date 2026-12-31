@@ -4,7 +4,8 @@ name: "三权分立：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["宪法", "政治学", "政府结构"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Montesquieu_1.png"
+imageCredit: "After Jacques-Antoine Dassier, <a href=\"https://commons.wikimedia.org/wiki/File:Montesquieu_1.png\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Separation_of_powers"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ lastUpdated: "2026-03-11"
 
 1987年宪法确立了以三权分立为结构原则的总统制。虽然没有任何单一条款明确宣告三权分立，但它源于宪法架构：第三章（국회，国会）确立立法机关，第四章（정부，政府）确立行政机关，第五章（법원，法院）和第六章（헌법재판소，宪法裁判所）确立司法机关。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="位于首尔的韩国宪法法院。该院负责审理总统弹劾案和国家机关之间的权限争议。" loading="lazy" />
+<figcaption>位于首尔的韩国宪法法院。该院负责审理总统弹劾案和国家机关之间的权限争议。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ### 行政部门
 
 总统（대통령）由直接选举产生，任期五年且不得连任（第70条）。总统同时担任国家元首和政府首脑，统帅武装力量（第74条），经国会同意任命总理（第86条），根据总理推荐任命部长（第87条），并在国会追认下行使紧急权力（第76条）。
@@ -58,6 +64,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 宪法将政府权力分配于三个条款：第一条将"一切立法权"授予国会；第二条将"行政权"授予总统；第三条将"司法权"授予最高法院和下级法院。制宪者受孟德斯鸠《论法的精神》（1748年）的影响以及与英国行政权越权的经验，设计了精密的制衡体系。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/Harry_S._Truman.jpg" alt="哈里·S·杜鲁门总统,其1952年接管钢厂的行动在Youngstown Sheet &amp; Tube Co. v. Sawyer案中被判违宪。" loading="lazy" />
+<figcaption>哈里·S·杜鲁门总统,其1952年接管钢厂的行动在Youngstown Sheet &amp; Tube Co. v. Sawyer案中被判违宪。<span class="credit">Frank Gatteri, United States Army Signal Corps, <a href="https://commons.wikimedia.org/wiki/File:Harry_S._Truman.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 制衡
 
@@ -87,6 +98,11 @@ lastUpdated: "2026-03-11"
 
 《基本法》确立了议会制，三权分立原则（Gewaltenteilung）隐含于宪法架构中，并在第20条第2款中被明确提及："一切国家权力来自人民。由人民通过选举和公民投票以及通过特定的立法、行政和司法机构行使。"
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院。该院监督联邦议院、联邦政府与各州之间的权力平衡。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院。该院监督联邦议院、联邦政府与各州之间的权力平衡。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 议会模式
 
 与美国和韩国的严格分立不同，德国的议会制涉及行政和立法之间的显著交织（Gewaltenverschränkung）：
@@ -115,6 +131,11 @@ lastUpdated: "2026-03-11"
 ### 欧盟制度平衡
 
 欧盟并不正式使用"三权分立"一词，而是基于制度平衡原则运作，即每个欧盟机构必须在条约授予其权力的范围内行事（TEU第13条第2款）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Warszawa_-_Trybuna%C5%82_Konstytucyjny%2C_DSC_1460.JPG/1280px-Warszawa_-_Trybuna%C5%82_Konstytucyjny%2C_DSC_1460.JPG" alt="华沙的波兰宪法法庭。Xero Flor v. Poland案(2021年)认定其并非依法设立的法庭。" loading="lazy" />
+<figcaption>华沙的波兰宪法法庭。Xero Flor v. Poland案(2021年)认定其并非依法设立的法庭。<span class="credit">Wistula, <a href="https://commons.wikimedia.org/wiki/File:Warszawa_-_Trybuna%C5%82_Konstytucyjny,_DSC_1460.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | 机构 | 主要职能 | 条约依据 |
 |------|----------|----------|

@@ -4,7 +4,8 @@ name: "沉默权：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑事诉讼", "宪法", "人权法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Chief_Justice_Earl_Warren_-_Miranda_v._Arizona_%281966%29.jpg"
+imageCredit: "Chief Justice Earl Warren (1891–1974), <a href=\"https://commons.wikimedia.org/wiki/File:Chief_Justice_Earl_Warren_-_Miranda_v._Arizona_(1966).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_silence"
 lastUpdated: "2026-03-11"
@@ -76,6 +77,11 @@ lastUpdated: "2026-03-11"
 3. 他们有权获得律师帮助。
 4. 如果请不起律师，将为其提供一名律师。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Ernesto_Miranda_1967.jpg" alt="米兰达诉亚利桑那州案上诉人埃内斯托·米兰达。" loading="lazy" />
+<figcaption>米兰达诉亚利桑那州案上诉人埃内斯托·米兰达。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Ernesto_Miranda_1967.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 最高法院重要判决
 
 | 案件 | 年份 | 裁决 |
@@ -123,6 +129,11 @@ lastUpdated: "2026-03-11"
 
 **BGH 5 StR 15/99 (1999)：**联邦最高法院确立被告行使沉默权不得被用于作不利推断。法院强调沉默权不仅是程序形式，更是一项基本保护，如果沉默可被用于不利于被告，该保护将被削弱。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="位于卡尔斯鲁厄的德国联邦最高法院（Bundesgerichtshof）。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院（Bundesgerichtshof）。<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BGH 5 StR 73/06 (2007)：**法院处理了审前警方讯问中沉默权的范围。法院裁定，嫌疑人在未被告知沉默权的情况下被便衣警察讯问所获得的任何陈述均不得采纳，即使嫌疑人当时未被正式羁押。
 
 ### StPO第136a条：禁止的讯问方法
@@ -152,6 +163,11 @@ lastUpdated: "2026-03-11"
 ### ECHR第6条
 
 沉默权未在第6条中被明确提及，但被承认为公正审判保障的隐含组成部分。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Saunders v. United Kingdom (Application No. 19187/91, 1996)：**法院裁定，在刑事诉讼中使用申请人在DTI调查期间被强迫作出的陈述违反了第6条。法院确立不自证其罪的权利"主要关注尊重被告保持沉默的意愿"，并与无罪推定密切相关。
 

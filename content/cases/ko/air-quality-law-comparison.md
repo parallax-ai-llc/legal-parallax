@@ -4,7 +4,8 @@ name: "대기질 기준: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["환경법", "공중보건", "대기규제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Smog_nad_Los_Angeles.jpg/1280px-Smog_nad_Los_Angeles.jpg"
+imageCredit: "Mateusz Kudła, <a href=\"https://commons.wikimedia.org/wiki/File:Smog_nad_Los_Angeles.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Air_quality_law"
 lastUpdated: "2026-03-11"
@@ -66,6 +67,11 @@ lastUpdated: "2026-03-11"
 
 대기청정법은 1970년과 1990년에 포괄적으로 개정되었으며, 역사상 가장 성공적인 환경법 중 하나로 EPA의 2020년 추정에 따르면 연간 230,000건 이상의 조기 사망을 방지한 것으로 평가된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/LOS_ANGELES_IN_HEAVY_SMOG_-_NARA_-_552394.jpg/1280px-LOS_ANGELES_IN_HEAVY_SMOG_-_NARA_-_552394.jpg" alt="대기오염방지법이 자리 잡던 1970년대 국립문서보관소 Documerica 사진 속 짙은 스모그에 덮인 로스앤젤레스." loading="lazy" />
+<figcaption>대기오염방지법이 자리 잡던 1970년대 국립문서보관소 Documerica 사진 속 짙은 스모그에 덮인 로스앤젤레스.<span class="credit">Gene Daniels (U.S. National Archives), <a href="https://commons.wikimedia.org/wiki/File:LOS_ANGELES_IN_HEAVY_SMOG_-_NARA_-_552394.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 국가대기환경기준 (NAAQS)
 
 Section 109는 EPA에 기준 오염물질에 대해 1차 NAAQS(적절한 안전 마진을 갖춘 공중보건 보호)와 2차 NAAQS(시정거리, 작물 및 재료를 포함한 공공복지 보호)를 설정하도록 요구한다:
@@ -101,6 +107,11 @@ Section 112는 기술 기반 최대달성가능제어기술(MACT) 기준을 통�
 
 독일의 대기질 규제는 주로 연방임미시온방지법(BImSchG)에 의해 규율된다. BImSchG는 대기질기준과 배출한도를 설정하는 제39차 BImSchV(Verordnung ueber Luftqualitaetsstandards und Emissionshoechstmengen)를 비롯한 일련의 시행령(Verordnungen)을 통해 EU 대기질 지침과 산업배출 지침을 모두 이행한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Bundesverwaltungsgericht_Leipzig_Eingang_2013.jpg/1280px-Bundesverwaltungsgericht_Leipzig_Eingang_2013.jpg" alt="라이프치히에 있는 독일 연방행정법원." loading="lazy" />
+<figcaption>라이프치히에 있는 독일 연방행정법원.<span class="credit">Tuxyso, <a href="https://commons.wikimedia.org/wiki/File:Bundesverwaltungsgericht_Leipzig_Eingang_2013.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 대기환경기준 (제39차 BImSchV)
 
 현행 기준은 EU Directive 2008/50/EC를 전환한 것이다:
@@ -132,6 +143,11 @@ BImSchG는 제4차 BImSchV에 열거된 시설에 대해 허가(Genehmigungen)�
 원래 지침은 PM10, PM2.5, NO2, SO2, CO, 납, 벤젠 및 오존에 대한 한계치를 설정하였다. 한계치 미준수는 광범위한 CJEU 소송의 대상이 되었다:
 
 **Commission v. Italy (C-644/18, 2020):** 이탈리아가 PM10 일간 한계치의 체계적이고 지속적인 초과에 대해 위반 판정을 받았다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Mobile_air_quality_monitoring_station_in_Z%C3%BCrich.jpg/1280px-Mobile_air_quality_monitoring_station_in_Z%C3%BCrich.jpg" alt="이동식 대기질 측정소. 대기질 지침은 고정·이동식 측정망에 기대어 집행된다." loading="lazy" />
+<figcaption>이동식 대기질 측정소. 대기질 지침은 고정·이동식 측정망에 기대어 집행된다.<span class="credit">Balise42, <a href="https://commons.wikimedia.org/wiki/File:Mobile_air_quality_monitoring_station_in_Z%C3%BCrich.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Commission v. Germany (C-635/18, 2021):** 독일이 다수의 대기질 구역에서 NO2 연간 한계치의 체계적 초과에 대해 위반 판정을 받았다.
 

@@ -4,7 +4,8 @@ name: "Pressefreiheit: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Verfassungsrecht", "Medienrecht", "Meinungsfreiheit"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Double_Octuple_Newspaper_Press.jpg/1280px-Double_Octuple_Newspaper_Press.jpg"
+imageCredit: "Sue Clark, <a href=\"https://commons.wikimedia.org/wiki/File:Double_Octuple_Newspaper_Press.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_the_press"
 lastUpdated: "2026-03-11"
@@ -38,6 +39,11 @@ Das Gesetz über die Presseschlichtung (언론중재 및 피해구제 등에 관
 
 Das strafrechtliche Verleumdungsregime Südkoreas stellt die bedeutendste rechtliche Bedrohung für die Pressefreiheit dar. Artikel 307 des Strafgesetzbuchs (형법) stellt die Verleumdung durch öffentliche Tatsachenbehauptung unter Strafe, mit Freiheitsstrafe von bis zu zwei Jahren für wahre Aussagen und bis zu fünf Jahren für falsche Aussagen. Artikel 309 sieht verschärfte Strafen für Verleumdung durch Veröffentlichungen vor, einschließlich bis zu drei Jahren Freiheitsstrafe für wahre Aussagen und sieben Jahren für falsche Aussagen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="Das Gebäude des koreanischen Verfassungsgerichts in Seoul" loading="lazy" />
+<figcaption>Das Gebäude des koreanischen Verfassungsgerichts in Seoul<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 Der Oberste Gerichtshof von Korea (대법원) hat eine Verteidigung des „öffentlichen Interesses" entwickelt, nach der die Verleumdung nicht strafbar ist, wenn die Aussage Angelegenheiten von öffentlichem Interesse betrifft und der Sprecher begründete Gründe hatte, die Aussage für wahr zu halten. Die Beweislast liegt jedoch beim Angeklagten, was einen asymmetrischen Druck auf Journalisten erzeugt.
 
 ### Aktuelle Entwicklungen
@@ -56,6 +62,11 @@ Der Erste Zusatzartikel sieht vor: „Der Kongress darf kein Gesetz erlassen, ..
 
 **Nebraska Press Association v. Stuart, 427 U.S. 539 (1976):** Der Gerichtshof hob eine Unterlassungsverfügung auf, die die Presseberichterstattung über einen Strafprozess verbot, und stellte fest, dass Vorzensuren von Äußerungen die „schwerste und am wenigsten tolerierbare Verletzung der Rechte des Ersten Zusatzartikels" darstellen und vermutlich verfassungswidrig sind.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Affidavit_signed_by_Robert_Smith_in_the_Pentagon_Papers_Case.jpg/1280px-Affidavit_signed_by_Robert_Smith_in_the_Pentagon_Papers_Case.jpg" alt="Eine eidesstattliche Erklärung aus dem Pentagon-Papers-Verfahren New York Times Co. v. United States (1971)" loading="lazy" />
+<figcaption>Eine eidesstattliche Erklärung aus dem Pentagon-Papers-Verfahren New York Times Co. v. United States (1971)<span class="credit">RHDavis720, <a href="https://commons.wikimedia.org/wiki/File:Affidavit_signed_by_Robert_Smith_in_the_Pentagon_Papers_Case.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Quellenschutz
 
 Der Supreme Court entschied in Branzburg v. Hayes, 408 U.S. 665 (1972), mit 5:4, dass Journalisten kein Privileg aus dem Ersten Zusatzartikel haben, eine Aussage vor einer Grand Jury zu verweigern. Die abweichende zustimmende Meinung von Richter Powell schlug jedoch einen Abwägungstest vor, den untere Gerichte übernommen haben. Bis 2026 haben 49 Bundesstaaten und der District of Columbia Schutzgesetze erlassen, die Journalisten unterschiedlich starken Quellenschutz bieten, es gibt jedoch kein bundesweites Schutzgesetz. Der PRESS Act wurde im Kongress eingebracht, aber nicht verabschiedet.
@@ -73,6 +84,11 @@ Artikel 5 Abs. 1 des Grundgesetzes garantiert die Pressefreiheit und die Freihei
 ### Spiegel-Entscheidung (BVerfGE 20, 162 (1966))
 
 Die Spiegel-Entscheidung des Bundesverfassungsgerichts ist die grundlegende Entscheidung zur Pressefreiheit in Deutschland. 1962 wurden die Büros des Spiegel-Magazins durchsucht und sein Herausgeber Rudolf Augstein verhaftet, nachdem ein Artikel über NATO-Verteidigungspläne veröffentlicht worden war, von dem die Regierung behauptete, er enthalte Staatsgeheimnisse. Das Gericht entschied, dass die freie Presse eine unverzichtbare Funktion in einem demokratischen Staat erfüllt und dass Einschränkungen der Pressefreiheit eng gefasst und streng verhältnismäßig sein müssen. Die Entscheidung begründete die institutionelle Garantie der Pressefreiheit als strukturelles Element demokratischer Staatsführung.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Spiegel_Building_Hamburg_1.jpg" alt="Das frühere Spiegel-Gebäude in Hamburg; die Spiegel-Affäre von 1962 führte zum Spiegel-Urteil des Bundesverfassungsgerichts 1966" loading="lazy" />
+<figcaption>Das frühere Spiegel-Gebäude in Hamburg; die Spiegel-Affäre von 1962 führte zum Spiegel-Urteil des Bundesverfassungsgerichts 1966<span class="credit">SKopp, <a href="https://commons.wikimedia.org/wiki/File:Spiegel_Building_Hamburg_1.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Quellenschutz (Zeugnisverweigerungsrecht)
 
@@ -99,6 +115,11 @@ Der Europäische Gerichtshof für Menschenrechte hat die Presse als „öffentli
 **Magyar Helsinki Bizottság ./. Ungarn (Beschwerde-Nr. 18030/11, Große Kammer, 2016):** Die Große Kammer erkannte ein Recht auf Zugang zu staatlich gehaltenen Informationen nach Artikel 10 an und entschied, dass die Weigerung, von einer NGO zum Zwecke der Beteiligung an einer öffentlichen Debatte angeforderte Informationen bereitzustellen, einen Eingriff in die Rechte aus Artikel 10 darstellen könnte.
 
 **Sedletska ./. Ukraine (Beschwerde-Nr. 42634/18, 2021):** Das Gericht stellte fest, dass die Anordnung eines ukrainischen Gerichts, der Staatsanwaltschaft Zugang zu den Telefonaufzeichnungen eines Journalisten zur Identifizierung einer Quelle zu gewähren, Artikel 10 verletzte, und bekräftigte die wesentliche Bedeutung des Quellenschutzes.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU-Medienfreiheitsgesetz
 

@@ -4,7 +4,8 @@ name: "记者信息来源保护：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["媒体法", "表达自由", "隐私法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Spiegel-Aff%C3%A4re_Demonstranten_vor_Untersuchungsgef%C3%A4ngnis.jpg/1280px-Spiegel-Aff%C3%A4re_Demonstranten_vor_Untersuchungsgef%C3%A4ngnis.jpg"
+imageCredit: "Fritz Peyer, <a href=\"https://commons.wikimedia.org/wiki/File:Spiegel-Aff%C3%A4re_Demonstranten_vor_Untersuchungsgef%C3%A4ngnis.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Protection_of_sources"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 韩国的记者信息来源保护主要依靠宪法解释而非明确的法定规定。宪法第21条保障言论自由和新闻自由，最高法院（대법원）从这一规定中推导出有限的新闻特权。
 
 **最高法院裁定99Mo26号（1999年）：** 最高法院承认记者享有拒绝披露机密来源的有限权利，裁定强制披露需要考虑所寻求信息的公共利益、替代来源的可获得性以及对新闻自由的潜在寒蝉效应。然而，法院未确立绝对特权。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="首尔的韩国大法院大楼" loading="lazy" />
+<figcaption>首尔的韩国大法院。韩国没有关于记者消息来源保护的一般性法定特权，相关保护依赖判例和新闻相关法律。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 国家安全限制
 
@@ -65,6 +71,11 @@ lastUpdated: "2026-03-11"
 | 有限法定特权 | 大多数州 | 来源受保护，除非当事方证明有迫切需要 |
 | 仅司法承认 | 若干州 | 法院承认的普通法有限特权 |
 | 无保护 | 怀俄明州（截至2026年） | 无盾牌法或已承认的特权 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="美国联邦最高法院大楼" loading="lazy" />
+<figcaption>美国联邦最高法院在Branzburg v. Hayes案（1972年）中裁定，第一修正案并不使记者免于大陪审团传票。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 《隐私保护法》（1980年）
 
@@ -102,6 +113,11 @@ lastUpdated: "2026-03-11"
 
 公众的愤怒是巨大的——这是联邦德国历史上最大的新闻自由危机。施特劳斯被迫辞职，联邦宪法法院随后加强了新闻自由保护。该事件被广泛认为是确立了德国政府对新闻界权力实际限制的转折点。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/26/Augstein%2CRudolf_1985_Hamburg.jpg" alt="1985年的《明镜》周刊出版人鲁道夫·奥格斯坦" loading="lazy" />
+<figcaption>《明镜》周刊创办人兼出版人鲁道夫·奥格斯坦，在1962年“明镜事件”中被羁押三个多月。<span class="credit">GFHund, <a href="https://commons.wikimedia.org/wiki/File:Augstein,Rudolf_1985_Hamburg.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### Cicero案裁决（BVerfGE 117, 244 (2007)）
 
 联邦宪法法院这一具有里程碑意义的裁决涉及对记者布鲁诺·席拉办公室和住所的搜查，席拉曾在Cicero杂志上发表了来自联邦刑事警察局（BKA）的机密信息。法院裁定：
@@ -110,6 +126,11 @@ lastUpdated: "2026-03-11"
 - 来源保护对新闻自由的运作至关重要，因此享有强有力的宪法保护
 - 只有在记者本人被怀疑犯有严重刑事罪行时才允许搜查新闻材料，仅仅因为记者收到了泄露的材料不足以构成搜查理由
 - 泄密调查不能成为推翻记者保护来源的宪法权利的正当理由
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="卡尔斯鲁厄的德国联邦宪法法院" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院在“西塞罗案”裁决（2007年）中认定，为查明消息来源而搜查编辑部侵犯新闻自由。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 违反来源保护的处罚
 
@@ -130,6 +151,11 @@ lastUpdated: "2026-03-11"
 **Tillack v. Belgium（申诉号20477/05，2007年11月27日判决）：** 法院认定比利时当局为查明泄露欧盟反欺诈办公室（OLAF）文件来源而对记者住所和办公室进行的搜查违反了第10条，尽管搜查是在刑事调查的背景下进行的。
 
 **Big Brother Watch v. United Kingdom（申诉号58170/13、62322/14、24960/15，大审判庭2021年5月25日判决）：** 大审判庭审理了大规模监控项目，认定英国的批量拦截制度违反了第10条，因为在信号情报的背景下缺乏保护新闻来源机密性的充分保障。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭" loading="lazy" />
+<figcaption>欧洲人权法院审判庭。法院在Goodwin v. United Kingdom案（1996年）中承认消息来源保护是新闻自由的基本条件。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 欧洲委员会建议
 

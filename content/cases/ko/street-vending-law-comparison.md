@@ -4,7 +4,8 @@ name: "노점상 규제: 관할권별 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["도시법", "상법", "노동법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Seoul_street_food_2011_march_28.jpg/1280px-Seoul_street_food_2011_march_28.jpg"
+imageCredit: "LinasD, <a href=\"https://commons.wikimedia.org/wiki/File:Seoul_street_food_2011_march_28.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Street_vendor"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 
 한국의 노점상 환경은 법적 회색지대에서 운영되는 대규모 비공식 부문이 특징이며, 규제가 여러 법률에 분산되어 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Seoul-Myeongdong-03.jpg" alt="서울 명동의 노점. 서울시의 거리가게 허가제는 도로 위 노점을 규율한다." loading="lazy" />
+<figcaption>서울 명동의 노점. 서울시의 거리가게 허가제는 도로 위 노점을 규율한다.<span class="credit">by thelearnr, <a href="https://commons.wikimedia.org/wiki/File:Seoul-Myeongdong-03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **식품위생법:** 제37조는 모든 식품 관련 영업이 지방자치단체로부터 허가, 등록 또는 신고를 받도록 요구한다. 노점 식품 판매업자는 기술적으로 식품 관련 영업자로서 신고가 필요하지만 대다수는 공식 등록 없이 영업한다. 제97조는 필요한 허가 없이 식품 영업을 운영한 경우 최대 3년 이하의 징역 또는 3,000만 원 이하의 벌금에 처하도록 규정한다.
 
 **도로법 제61조:** 공공 도로의 상업적 목적 무단 점용을 금지한다. 위반 시 행정 과태료와 철거 명령이 부과된다. 제61조는 인도와 차도를 점유하는 노점상에 대한 단속 조치의 주요 법적 근거이다.
@@ -56,6 +62,11 @@ lastUpdated: "2026-03-11"
 
 미국의 노점상 규제는 압도적으로 지방자치단체 사안으로서 도시 간 막대한 차이를 만들어 낸다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Halal_Food_Stand_at_Night_-_Manhattan_-_New_York_-_NY_-_USA_%2852498013071%29.jpg/1280px-Halal_Food_Stand_at_Night_-_Manhattan_-_New_York_-_NY_-_USA_%2852498013071%29.jpg" alt="맨해튼의 할랄 푸드 카트. 뉴욕시는 이동식 음식 판매 허가 수를 제한한다." loading="lazy" />
+<figcaption>맨해튼의 할랄 푸드 카트. 뉴욕시는 이동식 음식 판매 허가 수를 제한한다.<span class="credit">Adam Jones from Kelowna, BC, Canada, <a href="https://commons.wikimedia.org/wiki/File:Halal_Food_Stand_at_Night_-_Manhattan_-_New_York_-_NY_-_USA_(52498013071).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **뉴욕시:** 시는 매우 제한적인 허가 체계를 운영한다. 이동 식품 판매 허가는 약 5,100개로 제한되며, 대기자 명단은 역사적으로 10,000명을 초과하고 대기 기간은 15~20년에 달한다. Street Vendor Project의 옹호 활동은 Int. 1116 (2021)의 통과로 이어져 400개의 새로운 식품 판매 허가를 창설하고 노점 판매업자 자문위원회를 설립하였다. 무허가 판매에 대한 처벌은 위반당 200~1,000달러이다.
 
 **로스앤젤레스 / 캘리포니아 SB 946 (2018):** 2018년 9월 17일 Jerry Brown 주지사가 서명한 캘리포니아 안전보도판매법은 주 전역에서 보도 판매를 비범죄화하고 도시가 판매업자에게 형사 처벌을 부과하는 것을 금지하였다. 도시는 허가, 식품 안전 요건, 공간적 제한을 포함한 규제 체계를 채택할 수 있으나 판매 자체를 범죄화할 수 없다. 로스앤젤레스는 2022년에 연간 541달러의 허가 수수료로 보도 판매 프로그램을 시행하였다.
@@ -75,6 +86,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일의 노점상 규제는 질서 있는 공공 공간 관리와 높은 상업적 공식화의 전통을 반영한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Currywurst_Stand_Berlin.jpg/1280px-Currywurst_Stand_Berlin.jpg" alt="베를린의 커리부어스트 노점. 도로에서의 영업에는 특별사용허가(Sondernutzungserlaubnis)가 필요하다." loading="lazy" />
+<figcaption>베를린의 커리부어스트 노점. 도로에서의 영업에는 특별사용허가(Sondernutzungserlaubnis)가 필요하다.<span class="credit">Geoprofi Lars, <a href="https://commons.wikimedia.org/wiki/File:Currywurst_Stand_Berlin.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **영업법(GewO) 제55조 -- 이동 영업(Reisegewerbe):** 이동 상업 활동 -- 노점 판매, 방문 판매, 시장 거래 포함 -- 은 질서관청(Ordnungsamt)이 발급하는 이동영업허가증(Reisegewerbekarte)을 필요로 한다. 허가증은 신청 및 신뢰성(Zuverlässigkeit) 입증 시 부여된다. 자가 생산 농산물 판매 및 자선 판매 등 특정 활동은 면제된다. 필요한 허가 없이 영업하는 것은 최대 5,000유로의 과태료에 처해지는 질서위반(Ordnungswidrigkeit)을 구성한다(제145조 GewO).
 

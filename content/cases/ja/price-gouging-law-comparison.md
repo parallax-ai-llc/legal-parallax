@@ -4,7 +4,8 @@ name: "便乗値上げ：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["消費者保護", "競争法", "緊急事態法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Mua_h%C3%A0ng_d%E1%BB%B1_tr%E1%BB%AF_d%E1%BB%8Bch_COVID-19_%28cropped%29.png"
+imageCredit: "Mongrangvebet, <a href=\"https://commons.wikimedia.org/wiki/File:Mua_h%C3%A0ng_d%E1%BB%B1_tr%E1%BB%AF_d%E1%BB%8Bch_COVID-19_(cropped).png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Price_gouging"
 lastUpdated: "2026-03-11"
@@ -104,6 +105,11 @@ lastUpdated: "2026-03-11"
 
 COVID-19パンデミック中、各州の司法長官は便乗値上げ法を積極的に執行した。全米司法長官協会は、2020年3月から2021年12月の間に加盟事務所が13万件を超える便乗値上げの苦情を受理したと報告した。注目すべき執行措置には、手指消毒液、フェイスマスク、および消毒剤のオンライン転売業者との数百万ドル規模の和解が含まれた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/Instant_Hand_Sanitizer.png" alt="COVID-19流行時に便乗値上げの対象となった代表的な品目である手指消毒剤。" loading="lazy" />
+<figcaption>COVID-19流行時に便乗値上げの対象となった代表的な品目である手指消毒剤。<span class="credit">NeoBatfreak, <a href="https://commons.wikimedia.org/wiki/File:Instant_Hand_Sanitizer.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 経済学上の論争
 
 便乗値上げ法は激しい経済学的論争の対象である。賛成派は、危機時の脆弱な消費者の搾取を防止し、社会的連帯を維持し、分配上の不正義を防止すると主張する。反対派は、自由市場経済学に基づき、価格統制は供給増加を阻害することにより品不足を生じさせ、高価格は需要のシグナルとなり生産を促進し、統制は消費者による買占めにつながると主張する。この論争は学界と政策の双方において未解決のままである。
@@ -141,6 +147,11 @@ COVID-19パンデミック中、各州の司法長官は便乗値上げ法を積
 
 EUには調和された便乗値上げの枠組みは存在せず、価格規制は主に加盟国の権限である。ただし、いくつかのEUレベルの措置および行動が関連する：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg" alt="欧州委員会本部が置かれたブリュッセルのベルレモン・ビル。" loading="lazy" />
+<figcaption>欧州委員会本部が置かれたブリュッセルのベルレモン・ビル。<span class="credit">EmDee, <a href="https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **TFEU第102条（支配的地位の濫用）：** GWB第19条と同様に、第102条は支配的企業が「不公正な購入価格もしくは販売価格またはその他の不公正な取引条件を直接もしくは間接に課すこと」を禁止する。欧州委員会および各国競争当局は支配的企業による搾取的な価格設定に対して行動することができるが、消費者に対する一般的な便乗値上げへの適用は支配的地位の要件により限定される。
 
 **COVID-19の緊急措置：**
@@ -156,6 +167,11 @@ EUには調和された便乗値上げの枠組みは存在せず、価格規制
 ### ECHR――第1議定書第1条（財産）
 
 ECHRは価格統制が財産権を侵害するものの公共の利益のために正当化されうることを認めている：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Stec and Others v. United Kingdom（大法廷、2006年）：** 便乗値上げを直接扱ったものではないが、裁判所は国家が価格および市場条件に影響する措置を含む経済的・社会的立法の制定において広い評価の余地を有することを確立した。
 

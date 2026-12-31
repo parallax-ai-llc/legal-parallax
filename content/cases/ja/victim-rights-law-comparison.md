@@ -4,7 +4,8 @@ name: "被害者の権利：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑事手続法", "人権法", "被害者支援"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ae/Statue_of_Justice.jpg"
+imageCredit: "Ibrahimmusa4, <a href=\"https://commons.wikimedia.org/wiki/File:Statue_of_Justice.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Victim%27s_rights"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の被害者の権利の枠組みは、憲法上の保護、法律上の権利、制度的支援サービスの3つの柱に依拠している。憲法第27条第5項は「犯罪被害者は法律の定めるところにより裁判手続において陳述をする権利を有する」と規定しており、被害者の参加を単なる法律上の特権ではなく憲法上の権利として確立している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="韓国憲法裁判所の庁舎" loading="lazy" />
+<figcaption>韓国憲法裁判所。憲法第27条第5項は犯罪被害者の裁判手続における陳述権を保障する。<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 犯罪被害者保護法（범죄피해자 보호법）
 
@@ -142,6 +148,11 @@ StPO第403条-第406c条は、被害者が別個の民事訴訟を提起する�
 
 2012年10月25日に採択され、2015年11月16日までに国内法化が求められた被害者の権利に関する指令は、すべてのEU加盟国における犯罪被害者の権利、支援および保護に関する最低基準を確立している。主要規定は以下のとおりである。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="ストラスブールの欧州議会本会議場" loading="lazy" />
+<figcaption>2012年に理事会とともに被害者権利指令を採択した欧州議会。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **情報を受ける権利（第4条-第6条）：** 被害者には、権限ある機関との最初の接触時から、自らの権利、利用可能な支援サービス、法的助言へのアクセス方法、および手続への参加方法に関する情報が提供されなければならない。
 
 **理解し理解される権利（第3条）：** 被害者とのすべてのコミュニケーションは、障害、年齢および成熟度を含む個人的特性を考慮した、平易で理解しやすい言語で行われなければならない。
@@ -155,6 +166,11 @@ StPO第403条-第406c条は、被害者が別個の民事訴訟を提起する�
 ### ECHRの積極的義務
 
 欧州人権裁判所は、効果的な捜査と訴追を通じて被害者を保護することを国に要求する広範な判例法を発展させてきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>効果的な捜査と訴追によって被害者を保護することを国家に求める欧州人権裁判所。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Osman v. United Kingdom, Application No. 23452/94, Judgment of October 28, 1998：** 裁判所は、第2条が国に対し、他者の犯罪行為から生命が危険にさらされている個人を保護するための予防的運用措置を講じる積極的義務を課すことを確立した。ただし、当局が現実的かつ切迫した危険を知っていたかまたは知るべきであった場合に限る。
 

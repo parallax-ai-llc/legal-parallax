@@ -4,7 +4,8 @@ name: "Regulierung von Desinformation: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Medienrecht", "Wahlrecht", "Digital Governance"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/A_stack_of_newspapers_%28cropped%29.jpg"
+imageCredit: "Daniel R. Blume from Orange County, California, USA, <a href=\"https://commons.wikimedia.org/wiki/File:A_stack_of_newspapers_(cropped).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Disinformation"
 lastUpdated: "2026-03-11"
@@ -120,6 +121,11 @@ Der DSA (Verordnung 2022/2065) befasst sich mit Desinformation primär durch sei
 
 **Artikel 36 (Krisenreaktion):** Die Kommission kann VLOPs verpflichten, in außergewöhnlichen Umständen, die die öffentliche Sicherheit oder die öffentliche Gesundheit beeinträchtigen (z. B. Pandemien, bewaffnete Konflikte), dringende Maßnahmen zu ergreifen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg" alt="Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission" loading="lazy" />
+<figcaption>Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission<span class="credit">EmDee, <a href="https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Gestärkter Verhaltenskodex zur Bekämpfung von Desinformation (2022)
 
 Der gestärkte Verhaltenskodex von 2022, der von 44 Unterzeichnern einschließlich großer Plattformen und Werbetreibender unterzeichnet wurde, schafft einen koregulatorischen Rahmen unter dem DSA. Wichtige Verpflichtungen umfassen:
@@ -146,6 +152,11 @@ Verordnung (EU) 2024/1689 (KI-Gesetz), Artikel 50(4), verlangt, dass Anbieter un
 **Salov gegen die Ukraine (Beschwerde Nr. 65518/01, Urteil vom 6. September 2005):** Der Gerichtshof befand, dass die strafrechtliche Verurteilung einer Person durch die Ukraine wegen Verbreitung falscher Informationen über einen Präsidentschaftskandidaten während einer Wahl gegen Artikel 10 verstieß. Der Gerichtshof entschied, dass Staaten zwar die Verbreitung falscher Informationen zum Schutz der Wahlintegrität einschränken dürfen, aber strafrechtliche Sanktionen verhältnismäßig sein müssen und die Definition "falscher Informationen" hinreichend klar sein muss.
 
 **Magyar Kétfarkú Kutya Párt gegen Ungarn (Beschwerde Nr. 201/17, Urteil der Großen Kammer vom 20. Januar 2020):** Die Große Kammer befand, dass die Sanktionierung einer politischen Partei durch Ungarn für den Betrieb einer mobilen Anwendung, die es Bürgern ermöglichte, verdorbene Stimmzettel zu fotografieren und zu teilen, gegen Artikel 10 verstieß. Das Urteil betonte die Bedeutung digitaler Werkzeuge für die politische Teilhabe und die Notwendigkeit enger Beschränkungen während Wahlen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### Gesundheitsdesinformation
 
@@ -189,6 +200,11 @@ Das Aufkommen KI-generierter Desinformation hat zu konvergenten Reaktionen über
 ### Wahlintegrität
 
 Alle Jurisdiktionen erkennen Wahldesinformation als besonders akutes Anliegen an, das eine stärkere Regulierung als allgemeine Desinformation rechtfertigt. Südkoreas Public Official Election Act und der EDAP der EU zielen speziell auf wahlbezogene Falschinformationen ab. US-bundesstaatliche Deepfake-Gesetze konzentrieren sich primär auf Wahlkontexte. Deutschland wendet allgemeine Rahmen mit verstärkter Aufmerksamkeit während Wahlperioden an.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/2021_storming_of_the_United_States_Capitol_09.jpg/1280px-2021_storming_of_the_United_States_Capitol_09.jpg" alt="Der Sturm auf das US-Kapitol am 6. Januar 2021, angeheizt durch Falschbehauptungen über eine gestohlene Wahl" loading="lazy" />
+<figcaption>Der Sturm auf das US-Kapitol am 6. Januar 2021, angeheizt durch Falschbehauptungen über eine gestohlene Wahl<span class="credit">Tyler Merbler, <a href="https://commons.wikimedia.org/wiki/File:2021_storming_of_the_United_States_Capitol_09.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## Zeitleiste
 

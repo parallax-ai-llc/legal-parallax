@@ -4,7 +4,8 @@ name: "Insolvenz- und Konkursrecht: Rechtsvergleich des Globalen Südens"
 date: "2026-03-17"
 nationality: "Globaler Süden"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Insolvenzrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg"
+imageCredit: "Subhashish Panigrahi, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Insolvency"
 lastUpdated: "2026-03-17"
@@ -87,6 +88,11 @@ Der IBC hat eine umfangreiche Rechtsprechung des Obersten Gerichtshofs hervorgeb
 - **Jaypee Kensington Boulevard Apartments Welfare Association v. NBCC (India) Ltd., (2021) 2 SCC 1 (Jaypee Infratech)**: Der Oberste Gerichtshof genehmigte den Sanierungsplan für Jaypee Infratech (die erste große Immobilieninsolvenz) und entschied, dass Wohnungskäufer (nach der Änderung von 2018 als Finanzgläubiger behandelt) im CoC abstimmen dürfen und das NCLT den Plan zum Schutz ihrer Interessen innerhalb des gesetzlichen Rahmens ändern kann.
 - **Vidarbha Industries Power Ltd. v. Axis Bank Ltd., (2022) 8 SCC 352**: Der Oberste Gerichtshof stellte klar, dass das NCLT nach Section 7(5)(a) Ermessen hat, einen Zulassungsantrag auch dann abzulehnen, wenn der Unternehmensschuldner in Verzug ist, wenn die Umstände dies rechtfertigen (z. B. die Finanzlage des Schuldners ist tragfähig, es bestehen Streitigkeiten über die Schuld).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Supreme_Court_of_India_front_view_03.jpg/1280px-Supreme_Court_of_India_front_view_03.jpg" alt="Oberster Gerichtshof Indiens in Neu-Delhi" loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Indiens bestätigte den Insolvency and Bankruptcy Code in Swiss Ribbons v. Union of India (2019).<span class="credit">Pinakpani, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_front_view_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Ergebnisse und Statistiken
 
 Bis Dezember 2025 hatte der IBC die folgenden Ergebnisse erbracht (laut IBBI-Daten):
@@ -134,6 +140,11 @@ Das brasilianische Insolvenzregime, geregelt durch Gesetz 11.101 vom 9. Februar 
 - **Gerichtliche Sanierung (Recuperação Judicial)**: Verfügbar für Schuldner, die seit mehr als zwei Jahren im Geschäft sind. Der Schuldner reicht einen Antrag beim Gericht für gerichtliche Sanierung ein und hat 60 Tage Zeit, einen Sanierungsplan vorzulegen. Eine automatische Aussetzung von 180 Tagen (die "Stay-Periode", durch das Gericht im Rahmen der Reform 2020 verlängerbar) schützt den Schuldner vor Vollstreckungsmaßnahmen. Gläubiger werden in vier Klassen organisiert: (1) Arbeitnehmerforderungen bis zu 150 Mindestlöhnen pro Gläubiger; (2) gesicherte Forderungen bis zum Wert der Sicherheit; (3) ungesicherte Forderungen; und (4) KMU-Gläubiger (durch die Reform 2020 hinzugefügt). Der Plan erfordert die Zustimmung mit Mehrheitsbeschluss in jeder Klasse (Mehrheit nach Anzahl und mehr als die Hälfte am Wert, mit Ausnahme von Klasse 1, die eine einfache Mehrheit erfordert). Artikel 58 erlaubt einen gerichtlichen Cram-down, wenn keine Gläubigerklasse gegen den Plan gestimmt hat und mindestens ein Drittel jeder dissentierenden Klasse zugestimmt hat.
 - **Außergerichtliche Sanierung (Recuperação Extrajudicial)**: Ein vorab verhandelter Plan, der mit Gläubigern vereinbart wird, die mehr als 3/5 der Gesamtforderungen in jeder Klasse repräsentieren, und dem Gericht zur Bestätigung vorgelegt wird. Die Reform 2020 erlaubte es dem Gericht, den außergerichtlichen Plan dissentierenden Gläubigern aufzuzwingen (Cram-down), was zuvor nicht möglich war.
 - **Konkurs/Liquidation (Falência)**: Gerichtlich angeordnete Liquidation mit Rangverteilung: Arbeitnehmerforderungen (bis zu 150 Mindestlöhne pro Gläubiger), gesicherte Forderungen, Steuerforderungen, allgemeine Vorrechtsforderungen und ungesicherte Forderungen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Edif%C3%ADcio_do_Tribunal_de_Justi%C3%A7a_de_S%C3%A3o_Paulo_%281%29.jpg/1280px-Edif%C3%ADcio_do_Tribunal_de_Justi%C3%A7a_de_S%C3%A3o_Paulo_%281%29.jpg" alt="Justizpalast des Tribunal de Justiça de São Paulo" loading="lazy" />
+<figcaption>Das Tribunal de Justiça de São Paulo, dessen Wirtschaftskammern viele der größten brasilianischen Sanierungsverfahren (recuperação judicial) führen.<span class="credit">Fernanda Grillo, <a href="https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_do_Tribunal_de_Justi%C3%A7a_de_S%C3%A3o_Paulo_(1).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Die Reform 2020 (Gesetz 14.112) führte mehrere kritische Änderungen ein:
 

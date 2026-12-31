@@ -4,7 +4,8 @@ name: "空中劫持与航空劫机：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "航空法", "国际安全"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/TSA_Security_Checkpoint_at_Airport.jpg/1280px-TSA_Security_Checkpoint_at_Airport.jpg"
+imageCredit: "Tony Webster, <a href=\"https://commons.wikimedia.org/wiki/File:TSA_Security_Checkpoint_at_Airport.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aircraft_hijacking"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的航空安全立法反映了该国直接经历航空器劫持和爆炸事件的历史，尤其是冷战期间朝鲜特工所实施的事件。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Korean_Airlines_YS-11A_Cargo_type_%E5%A4%A7%E9%9F%93%E8%88%AA%E7%A9%BA.jpg/1280px-Korean_Airlines_YS-11A_Cargo_type_%E5%A4%A7%E9%9F%93%E8%88%AA%E7%A9%BA.jpg" alt="1971年拍摄的大韩航空YS-11客机；1969年12月一架YS-11被劫持至朝鲜。" loading="lazy" />
+<figcaption>1971年拍摄的大韩航空YS-11客机；1969年12月一架YS-11被劫持至朝鲜。<span class="credit">Japangyro, <a href="https://commons.wikimedia.org/wiki/File:Korean_Airlines_YS-11A_Cargo_type_%E5%A4%A7%E9%9F%93%E8%88%AA%E7%A9%BA.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **《航空保安法》（항공보안법）：** 该法确立了航空安全的主要框架，将劫机及相关犯罪行为定为犯罪。
 
@@ -98,6 +104,11 @@ lastUpdated: "2026-03-11"
 
 德国通过《刑法典》第316c条（Angriffe auf den Luft- und Seeverkehr）对航空器劫持进行规制，该条涵盖对航空和航海运输的攻击。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院图书馆与审判庭。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院图书馆与审判庭。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **《刑法典》第316c条第1款：** 使用暴力、以暴力或其他严重损害相威胁，或以欺骗手段，夺取或控制民用航空器或民用航运工具的，处五年以上有期徒刑。
 
 ### 刑罚结构
@@ -130,6 +141,11 @@ lastUpdated: "2026-03-11"
 打击航空器劫持的国际法律框架建立在国际民用航空组织（ICAO）主持下通过的一系列公约之上：
 
 **《东京公约》（1963年）：** 《关于在航空器内犯罪及某些其他行为的公约》确立了登记国对机上犯罪的管辖权，并授权机长采取合理措施约束危害航空器安全的人员。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **《海牙公约》（1970年）：** 《关于制止非法劫持航空器的公约》（劫机公约）要求缔约国对劫机行为处以严厉刑罚，并确立了"或引渡或起诉"义务：各国必须引渡涉嫌罪犯或将案件提交起诉。
 

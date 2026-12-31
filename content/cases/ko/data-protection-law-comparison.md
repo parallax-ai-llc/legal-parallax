@@ -4,7 +4,8 @@ name: "개인정보 보호: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["기술법", "프라이버시법", "정보 거버넌스"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg"
+imageCredit: "FrDr, <a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Information_privacy"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ lastUpdated: "2026-03-11"
 
 주요 집행 조치에는 부적절한 동의 메커니즘 및 무허가 데이터 공유에 대한 주요 기술 기업 과태료가 포함된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Government_Complex_Seoul_Main_Building.jpg/1280px-Government_Complex_Seoul_Main_Building.jpg" alt="개인정보보호위원회가 입주한 정부서울청사" loading="lazy" />
+<figcaption>개인정보보호위원회가 입주한 정부서울청사<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Government_Complex_Seoul_Main_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### EU 적정성 결정
 
 2021년 12월 17일 유럽위원회는 GDPR 제45조에 따라 한국에 대한 적정성 결정을 채택하여, 한국이 개인정보에 대해 적정한 수준의 보호를 제공함을 인정했다. 이 결정은 추가적 안전장치 없이 EU-한국 데이터 이동을 촉진한다. 적정성 인정은 PIPA의 포괄적 체계, PIPC의 독립성, 한국 당국이 제공한 보충적 안전장치에 기반했다.
@@ -102,6 +108,11 @@ lastUpdated: "2026-03-11"
 
 연방거래위원회는 FTC법 제5조(불공정 또는 기만적 관행)에 따라 사실상의 개인정보 보호 권한을 행사한다. 주요 집행 조치에는 Facebook/Meta에 대한 50억 달러 벌금(2019)과 Google, Amazon 등 기술 기업에 대한 중요한 조치가 포함된다. FTC는 포괄적 프라이버시 규칙 제정을 제안했다(사전 고지 의견수렴 규정, 2022).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Federal_Trade_Commission_Building.jpg/1280px-Federal_Trade_Commission_Building.jpg" alt="워싱턴 D.C.의 미국 연방거래위원회(FTC) 청사" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방거래위원회(FTC) 청사<span class="credit">Carol M. Highsmith, <a href="https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -134,6 +145,11 @@ BDSG 제26조는 근로자 데이터 처리(Beschäftigtendatenschutz)에 관한
 
 CJEU의 Schrems I(C-362/14, 2015)과 Schrems II(C-311/18, 2020) 판결은 모두 Facebook의 EU 데이터 미국 이전에 대한 아일랜드 DPA 민원에서 비롯되었으며, 대서양 횡단 데이터 흐름을 근본적으로 재편했다. Schrems II는 EU-미국 프라이버시 실드 체계를 무효화하여 미국 감시법(특히 FISA 702조와 행정명령 12333)이 적정한 보호를 제공하지 않는다고 판시했다. 이는 데이터보호심사법원을 설치하는 행정명령 14086에 기반한 EU-미국 데이터 프라이버시 프레임워크(2023년 7월 채택)로 이어졌다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/2015_Max_Schrems_%2817227117226%29_%28cropped%29.jpg/1280px-2015_Max_Schrems_%2817227117226%29_%28cropped%29.jpg" alt="세이프 하버(2015)와 프라이버시 실드(2020)를 무효화한 유럽사법재판소 판결을 이끌어 낸 오스트리아의 개인정보 운동가 막스 슈렘스" loading="lazy" />
+<figcaption>세이프 하버(2015)와 프라이버시 실드(2020)를 무효화한 유럽사법재판소 판결을 이끌어 낸 오스트리아의 개인정보 운동가 막스 슈렘스<span class="credit">Eleleleven from Bielefeld, Deutschland, <a href="https://commons.wikimedia.org/wiki/File:2015_Max_Schrems_(17227117226)_(cropped).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## ECHR 및 EU
 
 ### GDPR(Regulation 2016/679)
@@ -157,6 +173,11 @@ ECHR은 광범위한 개인정보 보호 판례를 발전시켜 왔다:
 **Big Brother Watch and Others v. United Kingdom(대재판부, 2021):** 법원은 영국의 대량 감청 체계(에드워드 스노든이 폭로한 GCHQ/NSA 프로그램)에서 제8조 및 제10조 위반을 인정하여, 대량 감시 프로그램의 허가, 감독, 안전장치에 대한 상세한 요건을 확립했다.
 
 **Barbulescu v. Romania(대재판부, 2017):** 법원은 고용주가 적절한 통지 없이 직원의 개인 통신을 감시한 경우 제8조 위반을 인정하여, 제8조가 직장에서의 통신 프라이버시를 보호한다고 확립했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU-미국 데이터 프라이버시 프레임워크
 

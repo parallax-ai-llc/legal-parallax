@@ -4,7 +4,8 @@ name: "騒音公害：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["環境法", "公衆衛生", "都市計画"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Qantas_b747_over_houses_arp.jpg/1280px-Qantas_b747_over_houses_arp.jpg"
+imageCredit: "Adrian Pingstone, <a href=\"https://commons.wikimedia.org/wiki/File:Qantas_b747_over_houses_arp.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Noise_regulation"
 lastUpdated: "2026-03-11"
@@ -49,6 +50,11 @@ lastUpdated: "2026-03-11"
 - 住宅法は層間騒音基準を設けている：衝撃騒音（충격소음）は軽量衝撃で43 dB(A)、重量衝撃で50 dB(A)を超えてはならない
 - 韓国環境公団が層間騒音隣人センター（층간소음 이웃사이센터）を運営し、無料の調停および測定サービスを提供している
 - 年間40,000件以上の報告があり、騒音紛争に起因する暴力事件を含む複数の重大な刑事事件が発生している
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Wide_view_of_Nowon-gu_Apartment_buildings.jpg/1280px-Wide_view_of_Nowon-gu_Apartment_buildings.jpg" alt="韓国の高層マンション団地" loading="lazy" />
+<figcaption>多くの世帯が隣家と床や壁を共有し、上下階の騒音（層間騒音）をめぐる紛争が多い韓国の高層マンション団地。<span class="credit">Ox1997cow, <a href="https://commons.wikimedia.org/wiki/File:Wide_view_of_Nowon-gu_Apartment_buildings.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 環境紛争調整
 
@@ -124,9 +130,19 @@ Verkehrslärmschutzverordnung（第16次BImSchV）は道路および鉄道の新
 
 限度を超過した場合、受動的な騒音防護（防音措置）または能動的な措置（防音壁）が道路・鉄道当局の費用で実施されなければならない。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Wuppertal%2C_Juliusstr._13%2C_BAB-L%C3%A4rmschutzwand.jpg/1280px-Wuppertal%2C_Juliusstr._13%2C_BAB-L%C3%A4rmschutzwand.jpg" alt="ドイツのアウトバーン沿いの防音壁" loading="lazy" />
+<figcaption>第16連邦イミッシオン防止法施行令（16. BImSchV）の交通騒音基準に基づき設置されたドイツのアウトバーン沿いの防音壁（Lärmschutzwand）。<span class="credit">Im Fokus, <a href="https://commons.wikimedia.org/wiki/File:Wuppertal,_Juliusstr._13,_BAB-L%C3%A4rmschutzwand.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 航空機騒音（Fluglärmschutzgesetz）
 
 2007年に改正されたFluglärmschutzgesetz（FlugLärmG）は空港周辺に建築制限および防音要件を伴う騒音防護区域を設定する。同法は等価連続音圧レベルに基づく昼間および夜間の基準を持つ2つの防護区域を定めている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/L%C3%A4rmkarte_Flughafen_Frankfurt_am_Main.png" alt="フランクフルト空港の騒音マップ" loading="lazy" />
+<figcaption>フランクフルト空港の騒音マップ。航空機騒音防止法（Fluglärmschutzgesetz）の保護区域はこうした騒音コンターをもとに定められる。<span class="credit">Alexrk2, <a href="https://commons.wikimedia.org/wiki/File:L%C3%A4rmkarte_Flughafen_Frankfurt_am_Main.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 騒音マッピング
 

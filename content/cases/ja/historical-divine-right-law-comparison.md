@@ -4,7 +4,8 @@ name: "王権神授と神聖王権：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史"
 occupation: ["法制史", "比較法", "憲法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Louis_XIV_of_France.jpg/1280px-Louis_XIV_of_France.jpg"
+imageCredit: "Hyacinthe Rigaud, <a href=\"https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Divine_right_of_kings"
 lastUpdated: "2026-03-16"
@@ -36,6 +37,11 @@ lastUpdated: "2026-03-16"
 
 シュメール語のensi（都市総督、文字通り「鋤の主」）とlugal（「偉大なる人」、王）の区別は重要な憲法的含意を持っていた。ensiは単一の都市をその守護神の管理者として統治し、都市の土地を神のために信託保管した。lugalはより広い主権を行使し、しばしば複数の都市を統治した。ensiからlugalの統治への移行は、ラガシュのウルカギナの改革（紀元前2350年頃）に記録されており、ウルカギナがニンギルスからの直接の委任を主張して「昔の法を回復する」ことを正当化した王権法的権威の拡大を含んでいた――法改革の神聖な認可の初期の事例である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG/1280px-P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG" alt="ハンムラビ法典碑上部の浮彫。王が太陽神シャマシュから権威を授かる場面。" loading="lazy" />
+<figcaption>ハンムラビ法典碑上部の浮彫。王が太陽神シャマシュから権威を授かる場面。<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### エジプトのファラオの神性
 
 エジプトは古代世界において最も絶対的な形態の神聖王権を発展させた。神の管理者として仕えたメソポタミアの統治者とは異なり、ファラオは自身が神であった――生けるホルス神の化身、ラーの息子、そして死後はオシリスと同一視された。この神学は比喩的なものではなく、エジプトの法と統治の基礎的憲法原則を構成した。ピラミッド・テクスト（紀元前2400-2300年頃）――現存する最古のエジプト宗教文学の体系――は、王の神聖な本質を明白な法的用語で明確に述べている：ファラオは「偉大なる神」（ntr aa）であり、その言葉は神性の発話であるがゆえに法である。
@@ -59,6 +65,11 @@ lastUpdated: "2026-03-16"
 帝国主権を結晶化させた法的教義はlex regia（王権法）であり、ウルピアヌス（Digest 1.4.1）によって言及されている：「元首が決定したことは法の力を持つ。なぜなら、彼のインペリウムについて制定されたlex regiaにより、人民は彼にそしてその上にすべての権力と権威を移転したからである」（Quod principi placuit legis habet vigorem, cum lege regia, quae de imperio eius lata est, populus ei et in eum omne suum imperium et potestatem concessit）。この定式化は帝国の権威を人民の委任に基礎づけると同時に、実際上はそれを絶対的なものとした。
 
 コンスタンティヌス以降の変容は、帝国の権威をキリスト教神学と融合させた。カイサリアのエウセビオスのVita Constantini（337年頃）は、キリスト教皇帝を地上における神の代理人として描き、神の天の王国の鏡として地上の帝国を統治する者とした。ユスティニアヌス1世（在位527-565年）はCorpus Juris Civilisにおいてこの統合を論理的帰結にまで推し進めた。新勅法6（535年）は聖職と帝国を「神が人間に与えた二つの最大の贈り物」と宣言し、法学提要（I.2.6）は人民がlex regiaを通じてすべての権威を彼に移転したがゆえに皇帝の立法意思が法の力を持つことを確認した。学説彙纂の編纂はこれらの教義を保存し体系化し、中世および近世の主権理論が構築されるテクスト的基盤を創出した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Statue-Augustus.jpg/1280px-Statue-Augustus.jpg" alt="ローマ初代皇帝アウグストゥスのプリマ・ポルタ像（バチカン美術館）。" loading="lazy" />
+<figcaption>ローマ初代皇帝アウグストゥスのプリマ・ポルタ像（バチカン美術館）。<span class="credit">Till Niermann, <a href="https://commons.wikimedia.org/wiki/File:Statue-Augustus.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 東アジア法
 
@@ -106,6 +117,11 @@ lastUpdated: "2026-03-16"
 
 フランスの理論家Jacques-Bénigne BossuetはPolitique tirée des propres paroles de l'Écriture Sainte（『聖書の言葉そのものから引き出された政治学』、死後1709年に出版）において王権神授の最も体系的な表明を明確にした。Bossuetは聖書に基づいて王権が神聖であり（王は「神の奉仕者」）、父権的であり（父の権威をモデルとする）、絶対的であり（いかなる地上の法廷にも従属しない）、理性に従うべきである（王は法と正義に従って統治しなければならない）と論じた。絶対的権威と理性的制約の間の明白な矛盾は、Bossuetの恣意的統治（非正統的）と絶対的統治（管轄権において無限だが理性と神法によって統治される）の区別によって解消された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/James_I_of_England_by_Daniel_Mytens.jpg/1280px-James_I_of_England_by_Daniel_Mytens.jpg" alt="『自由なる君主国の真の法』（1598年）を著したイングランド王ジェームズ1世。ダニエル・マイテンス画（1621年）。" loading="lazy" />
+<figcaption>『自由なる君主国の真の法』（1598年）を著したイングランド王ジェームズ1世。ダニエル・マイテンス画（1621年）。<span class="credit">Daniël Mijtens, <a href="https://commons.wikimedia.org/wiki/File:James_I_of_England_by_Daniel_Mytens.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## コモン・ローの起源
 
 ### アングロ・サクソンの神聖王権
@@ -123,6 +139,11 @@ Sir John Fortescueは、De Laudibus Legum Angliae（1470年頃）とThe Governan
 ### 憲法的和解
 
 権利章典（1689年）と王位継承法（1701年）は、イングランドの王権神授理論から立憲君主制への変容を完成させた。王位継承法は、議会の制定法と宗教的資格（カトリック教徒およびカトリック教徒と婚姻した者を排除）に従って継承を規律することにより、王冠が無条件の王権神授によるのではなく法の下に保持されるという原則を決定的に確立した。ウィリアム・ブラックストンは『イングランド法釈義』（1765-69年）において結果としての憲法的地位を要約した：「さらに王は、不正を行い得ないのみならず、不正を考えることさえできない。彼に愚かさや弱さはない」（I.iii）――王の完全性の擬制を維持しつつ、実質的な権威を議会に対して責任を負う大臣に位置づける定式化であった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/English_Bill_of_Rights_of_1689.jpg" alt="国王の課税権・法律停止権を議会の同意の下に置いた1689年権利章典。" loading="lazy" />
+<figcaption>国王の課税権・法律停止権を議会の同意の下に置いた1689年権利章典。<span class="credit">Parliament of the United Kingdom, <a href="https://commons.wikimedia.org/wiki/File:English_Bill_of_Rights_of_1689.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 歴史的意義と現代への遺産
 

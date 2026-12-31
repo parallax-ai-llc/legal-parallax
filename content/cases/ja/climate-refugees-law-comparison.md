@@ -4,7 +4,8 @@ name: "気候変動による強制移動と難民法：多法域間比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "人権法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Tarawa%2C_Kiribati_ESA22224800.jpeg/1280px-Tarawa%2C_Kiribati_ESA22224800.jpeg"
+imageCredit: "European Space Agency, <a href=\"https://commons.wikimedia.org/wiki/File:Tarawa,_Kiribati_ESA22224800.jpeg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en\">CC BY-SA 3.0 igo</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Climate_refugee"
 lastUpdated: "2026-03-16"
@@ -81,6 +82,11 @@ TPSは米国の環境的な強制移動に対する主要な対応手段であ�
 - **In re S-E-G-, 24 I&N Dec. 579 (BIA 2008)：** 気候事件ではないが、「特定の社会的集団」分析の枠組みを確立した。これに基づき、気候変動により強制移動した集団は社会的識別性及び特殊性を示す必要がある。気候に基づく集団はこの基準を満たすのに苦労してきた。
 - **Torres v. Barr (9th Cir. 2020)：** グアテマラの庇護希望者が干ばつによる農作物の不作が農村から都市への移住を強いる形態の迫害を構成すると主張した。第9巡回区控訴裁判所は保護対象事由との関連性がないとして請求を棄却した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/South_Tarawa_from_the_air.jpg/1280px-South_Tarawa_from_the_air.jpg" alt="ラグーンと外洋に挟まれた細長い土地、キリバス・南タラワの空撮" loading="lazy" />
+<figcaption>イオアネ・テイティオタは海面上昇により南タラワのようなキリバスの低地環礁での生活が生命を脅かすと主張し、国連自由権規約委員会は2020年に判断を示した。<span class="credit">Photo taken by Government of Kiribati employee in the course of their work, <a href="https://commons.wikimedia.org/wiki/File:South_Tarawa_from_the_air.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -105,11 +111,21 @@ TPSは米国の環境的な強制移動に対する主要な対応手段であ�
 - **VG Düsseldorf, Urteil vom 22. November 2023, 6 K 5679/23.A：** 行政裁判所がソマリア国民に対しAufenthG第60条(5)に基づく退去強制禁止を認めた。干ばつ、飢饉、及び氏族に基づく迫害の複合的影響を引用しており、ドイツの法理における新たな「気候プラス」アプローチを代表する。
 - **統合移民専門家評議会（Sachverständigenrat für Integration und Migration）報告書（2024年）：** 専門家評議会はドイツが人道的ビザ・プログラム及び補完的保護基準の拡大を含む気候変動による強制移動のための積極的な法的枠組みを策定するよう勧告した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Federal_Administrative_Court_Leipzig_at_night_1_%28aka%29.jpg/1280px-Federal_Administrative_Court_Leipzig_at_night_1_%28aka%29.jpg" alt="夜のライプツィヒ連邦行政裁判所庁舎" loading="lazy" />
+<figcaption>ライプツィヒの連邦行政裁判所は2010年6月29日の判決（10 C 10.09）で、送還先国の極度の人道的状況が退去強制の禁止事由となりうると判断した。<span class="credit">This file is licensed under the Creative Commons Attribution-Share Alike 2.5 Generic license. You are free: to share – to copy, distribut..., <a href="https://commons.wikimedia.org/wiki/File:Federal_Administrative_Court_Leipzig_at_night_1_(aka).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
+
 ## 欧州人権裁判所 / EU の枠組み
 
 ### 条約条文
 
 欧州人権条約は気候変動による強制移動に適用可能な最も発達した地域的人権枠組みを提供する：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所庁舎" loading="lazy" />
+<figcaption>Verein KlimaSeniorinnen Schweiz v. Switzerland（2024年）を含むストラスブールの裁判所の第2条・第3条・第8条に関する判例は、気候関連の危害がある地への送還からの保護を方向づけている。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **第3条――拷問及び非人道的もしくは品位を傷つける取扱いの禁止：** 非人道的もしくは品位を傷つける取扱いに該当する状況への送還の絶対的禁止は、ECHR制度における最も強力なノン・ルフールマン保護である。欧州人権裁判所は第3条の範囲を目的地国における社会経済的困窮（M.S.S. v. Belgium and Greece, 2011）、医療へのアクセスなしの重篤な疾患（Paposhvili v. Belgium, 大法廷, 2016, App. No. 41738/10）、及び受入れ施設の状況（Tarakhel v. Switzerland, 大法廷, 2014, App. No. 29217/12）にまで段階的に拡大してきた。気候変動による極度の困窮は第3条を発動させ得る。
 - **第2条――生命に対する権利：** 国家は環境リスクを含む予見可能なリスクから生命を保護する積極的義務を負う。環境災害（Budayeva v. Russia, 2008, App. No. 15339/02、土石流死亡事故）及び産業上の危険（Oneryildiz v. Turkey, 大法廷, 2004, App. No. 48939/99、廃棄物処理場でのメタンガス爆発）に関する欧州人権裁判所の判例法は、既知の環境上の脅威に対する合理的な保護措置を講じなかったことが第2条に違反することを確立している。

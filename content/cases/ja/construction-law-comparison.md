@@ -4,7 +4,8 @@ name: "建設契約法：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "建設法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Construction_site_and_tower_cranes_near_the_West_40th_Street_%28NYC%29_May_2023.jpg/1280px-Construction_site_and_tower_cranes_near_the_West_40th_Street_%28NYC%29_May_2023.jpg"
+imageCredit: "Benoît Prieur, <a href=\"https://commons.wikimedia.org/wiki/File:Construction_site_and_tower_cranes_near_the_West_40th_Street_(NYC)_May_2023.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Construction_law"
 lastUpdated: "2026-03-16"
@@ -53,6 +54,11 @@ lastUpdated: "2026-03-16"
 ### 住宅法と集合住宅建設
 
 韓国の特徴的なマンション主導型住宅市場に鑑み、住宅法（주택법）および集合建物の所有及び管理に関する法律（집합건물의 소유 및 관리에 관한 법률）は住宅建設について特別の要件を課しており、義務的瑕疵担保、瑕疵エスクロー預託金、および建設業者に対する瑕疵請求に関する管理組合の権利を含む。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/32/Jamsil_Apartment_Complex_Phase_5_%285460805782%29.jpg" alt="ソウル・蚕室の高層アパート団地" loading="lazy" />
+<figcaption>アパート中心の韓国の住宅市場は住宅法と集合建物法の規律を受け、これらの法律は瑕疵担保責任と瑕疵補修保証金の預託を義務付けている。<span class="credit">InSapphoWeTrust from Los Angeles, California, USA, <a href="https://commons.wikimedia.org/wiki/File:Jamsil_Apartment_Complex_Phase_5_(5460805782).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **集合住宅の瑕疵紛争：** 共同住宅管理法（공동주택관리법）は、義務的瑕疵検査、修補請求手続、および集合住宅瑕疵紛争調整委員会を含む専門的な瑕疵紛争解決手続を定めている。
 
@@ -132,6 +138,11 @@ VOB/Bはドイツにおける建設契約、特に公共調達において支配
 
 **BGH, VII ZR 269/20 (2022)：** 連邦通常裁判所は、新しいBGB第650b条に基づく注文者の変更権の範囲を明確化し、同権利は施工方法のみならず合意された建設成果を変更する変更にも及ぶと判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="カールスルーエの連邦通常裁判所庁舎" loading="lazy" />
+<figcaption>連邦通常裁判所はVII ZR 269/20判決（2022年）で、民法650b条に基づく注文者の変更指示権は合意された工事結果の変更にも及ぶと判断した。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BGH, VII ZR 192/19 (2021)：** 裁判所はVOB/Bと強行的消費者保護規定の相互作用を取り上げ、消費者建設契約に組み入れられたVOB/Bの個別条項はBGB第305条〜第310条の約款規制に服すると判示した。
 
 ## ECHR & EU
@@ -153,6 +164,11 @@ VOB/Bはドイツにおける建設契約、特に公共調達において支配
 ### EU公共調達指令2014/24/EU
 
 本指令は、基準額（現在、工事について5,382,000ユーロ）を超える公共工事契約の発注手続を調和させる。加盟国は公開手続、制限手続、競争的対話、または事前公示付き交渉手続を適用しなければならない。本指令は異常に低い入札、下請規定、および契約変更規則を扱う。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="ブリュッセルの欧州委員会本部ベルレモン・ビル" loading="lazy" />
+<figcaption>指令2014/24/EUは、EUの基準額を超える公共工事契約の落札手続を加盟国間で調和させている。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **第72条（契約の変更）：** 契約は、一定の条件下で新たな調達手続なしに変更することができ、これには当初の契約金額の15%以下の変更（工事の場合）、予見不能な事情により必要となった変更、および非本質的な変更が含まれる。この規定は、履行中の柔軟性の必要性と競争的調達プロセスの健全性との間の重要な緊張に対処している。
 

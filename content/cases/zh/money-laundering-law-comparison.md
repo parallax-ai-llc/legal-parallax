@@ -4,7 +4,8 @@ name: "洗钱：跨司法管辖区比较"
 date: "2024-10-22"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "金融犯罪"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Op_Krona_cash_1_%2826781461021%29.jpg/960px-Op_Krona_cash_1_%2826781461021%29.jpg"
+imageCredit: "HM Revenue &amp; Customs, <a href=\"https://commons.wikimedia.org/wiki/File:Op_Krona_cash_1_(26781461021).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Money_laundering"
 lastUpdated: "2026-03-11"
@@ -141,6 +142,11 @@ Section 1956将四种不同类型的洗钱行为入刑：
 | 第四次AMLD（2015/849） | 2015 | 中央实际受益所有人登记册；强化政治公众人物筛查 |
 | 第五次AMLD（2018/843） | 2018 | 公众可查阅实际受益所有人登记册；虚拟货币提供商被纳入 |
 | 第六次AMLD（2024/1640） | 2024 | 协调统一刑事法律；设立AMLA；全面改革方案 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="布鲁塞尔的欧盟委员会总部(贝尔莱蒙大楼)" loading="lazy" />
+<figcaption>布鲁塞尔的欧盟委员会总部(贝尔莱蒙大楼)<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 第六次反洗钱指令（AMLD6）
 

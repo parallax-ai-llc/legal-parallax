@@ -4,7 +4,8 @@ name: "대위권: 비교법적 분석"
 date: "2026-03-16"
 nationality: "국제"
 occupation: ["법률 분석", "비교법", "보험법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Microcosm_of_London_Plate_022_-_Court_of_Chancery%2C_Lincoln%27s_Inn_Hall_edited.jpg"
+imageCredit: "Thomas Rowlandson (1756–1827) and Augustus Charles Pugin (1762–1832) (after) John…, <a href=\"https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_022_-_Court_of_Chancery,_Lincoln%27s_Inn_Hall_edited.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Subrogation"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 한국의 대위 제도는 민법과 상법에 기반하며, 타인의 채무 이행 시 법률의 작용에 의해 발생하는 법정 권리로서 대위를 다루는 대륙법 전통을 반영한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원. 상법 제682조에 따른 보험자대위는 대법원 판례로 구체화되었다." loading="lazy" />
+<figcaption>서울 서초동의 대법원. 상법 제682조에 따른 보험자대위는 대법원 판례로 구체화되었다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **민법 제481조 -- 법정대위 (변제자의 대위):** "채무자를 위하여 변제한 자는 변제한 한도에서 채권자의 권리를 대위한다." 이 조항은 타인의 채무를 변제한 자가 법률의 작용에 의해 채무자에 대한 채권자의 권리를 취득한다는 근본 원칙을 확립한다. 대위자는 원채권자의 지위를 승계하여 원금채권뿐만 아니라 담보권, 우선권, 관련 보증을 포함한 부종적 권리도 취득한다.
 
@@ -60,6 +66,11 @@ lastUpdated: "2026-03-16"
 
 미국의 대위법은 형평법상 대위(형평법원에 의해 창설)와 약정대위(계약에 의해 창설)의 이중 체계를 통해 운영되며, 50개 주 간의 상당한 차이와 연방 전점이 추가적 복잡성을 더한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사. US Airways v. McCutchen(2013)는 형평법상 항변보다 ERISA 플랜의 대위 조항을 우선 적용했다." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사. US Airways v. McCutchen(2013)는 형평법상 항변보다 ERISA 플랜의 대위 조항을 우선 적용했다.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **형평법상 대위:** Restatement (Third) of Restitution and Unjust Enrichment (2011) 제57조는 "원고가 피고가 제3자에게 부담하는 채무를 변제하여 그 채무를 소멸 또는 감축시킨 경우, 원고는 해당 채무를 이전에 담보한 피고의 재산에 대한 유치권을 부여받는다"고 규정한다. 형평법상 대위는 다음을 요건으로 한다: (1) 대위자가 타인의 채무를 변제하였을 것; (2) 대위자가 자발적 변제자가 아닐 것; (3) 대위자가 해당 채무의 제1차적 채무자가 아닐 것; (4) 변제가 채무를 소멸시켰을 것; (5) 부당이득 방지를 위해 정의가 구제수단을 요구할 것.
 
 **"완전보상" 법리:** 다수의 주가 보통법상 "완전보상" 법리를 따르며, 이는 보험자가 피보험자의 모든 손해에 대해 완전히 보상될 때까지 대위권을 행사할 수 없다고 규정한다. 이 법리는 일부 주에서 성문화되었으며(예: Georgia Code Section 33-24-56.1), 다른 주에서는 거부되었다. 이 법리는 보험 회수가 피보험자의 총 손해를 충당하기에 부적절할 수 있는 인신상해 소송에서 특히 중요하다.
@@ -87,6 +98,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 독일의 대위 제도는 BGB의 채권법에 기반하며, 보험 특유의 대위에 관해서는 VVG로 보충되고, 제3자의 이행에 의한 채권자 권리의 이전에 대한 체계적 민법적 접근을 반영한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(BGH). 보험계약법(VVG) 제86조에 따른 보험자에 대한 법정 채권양도(cessio legis)를 보험 전담부가 적용한다." loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH). 보험계약법(VVG) 제86조에 따른 보험자에 대한 법정 채권양도(cessio legis)를 보험 전담부가 적용한다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **BGB 제268조 -- 제3자의 변제권 (Abloesungsrecht):** 채무자의 재산에 대한 권리를 가진 제3자로서 채권자의 집행에 의해 그 권리를 상실할 수 있는 자는 채권자의 청구를 이행할 수 있다. 이행 시 해당 채권은 법률의 작용에 의해(gesetzlicher Forderungsuebergang) 제3자에게 이전된다. 이 조항은 후순위 유치권자 및 채무자의 재산에 이해관계를 가진 기타 당사자를 보호한다.
 

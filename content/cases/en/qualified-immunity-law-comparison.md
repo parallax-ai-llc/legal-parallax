@@ -4,7 +4,8 @@ name: "Qualified Immunity: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Civil Rights Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Qualified_immunity"
 lastUpdated: "2026-03-16"
@@ -55,11 +56,21 @@ South Korean police accountability operates through multiple channels:
 
 **Administrative Litigation:** Under the Administrative Litigation Act (행정소송법), individuals may challenge unlawful police actions through administrative courts, seeking annulment of administrative dispositions, confirmation of illegality, or injunctive relief.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Korean_National_Police_Agency_Building02.jpg/1280px-Korean_National_Police_Agency_Building02.jpg" alt="Korean National Police Agency headquarters in Seodaemun-gu, Seoul" loading="lazy" />
+<figcaption>The Korean National Police Agency headquarters in Seoul. Claims arising from police misconduct are brought against the State under the State Compensation Act.<span class="credit">Gohsuke Takama, <a href="https://commons.wikimedia.org/wiki/File:Korean_National_Police_Agency_Building02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### Judicial Interpretation
 
 The Supreme Court of Korea has interpreted the State Compensation Act to impose a relatively claimant-friendly standard. In Supreme Court Decision 2001Da53950 (2003), the Court held that "illegality" for purposes of state compensation encompasses not only violations of specific statutory provisions but also conduct that violates objective standards of care expected of public officials. The Court has also held that emotional distress (위자료) is compensable under the Act.
 
 In Supreme Court Decision 2012Da201041 (2014), the Court addressed police liability for failure to protect, holding that the State may be liable when police officers with knowledge of a specific and imminent threat to an identifiable individual fail to take reasonable protective measures.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea building in Seocho-gu, Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seoul, which interprets the intentional misconduct and gross negligence thresholds for officers' personal liability.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Landmark Cases
 
@@ -116,6 +127,11 @@ Qualified immunity has become one of the most debated legal doctrines in the Uni
 - **State-level reforms:** Colorado (SB 20-217, 2020), New Mexico (HB 4, 2021), and New York City (Intro. 2220, 2021) have enacted laws eliminating or restricting qualified immunity for state law claims against officers.
 - **Academic criticism:** Justice Sonia Sotomayor has repeatedly dissented from qualified immunity decisions, and scholars including Joanna Schwartz and William Baude have argued that the doctrine lacks historical foundation and impedes accountability.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/92/Sonia_Sotomayor_portrait.jpg" alt="Official portrait of Sonia Sotomayor, 2009" loading="lazy" />
+<figcaption>Justice Sonia Sotomayor, photographed in 2009, has repeatedly dissented from decisions granting qualified immunity.<span class="credit">The Official White House Photostream, <a href="https://commons.wikimedia.org/wiki/File:Sonia_Sotomayor_portrait.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## Germany
 
 ### Constitutional Framework
@@ -139,6 +155,11 @@ Key elements of an Amtshaftung claim:
 4. **Fault (Verschulden):** The officer must have acted intentionally or negligently. An objective standard of care applies -- the question is whether a diligent officer in the same position would have acted differently.
 
 5. **Subsidiarity (Subsidiarität):** Under BGB § 839(1) sentence 2, if the officer acted only negligently, liability is excluded if the injured party can obtain compensation by other means (e.g., from a third-party tortfeasor). This "subsidiarity clause" significantly limits state liability in negligence cases.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="Federal Court of Justice (Bundesgerichtshof) in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe, the highest civil court deciding official liability claims under § 839 BGB and Article 34 GG.<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 ### Police Liability
 
@@ -172,6 +193,11 @@ The European Court of Human Rights has developed a substantial body of case law 
 
 **Al-Adsani v. United Kingdom, App. No. 35763/97 (2001):** The Grand Chamber held that the grant of sovereign immunity to Kuwait in a torture claim brought in UK courts did not violate Article 6(1), as state immunity pursued the legitimate aim of compliance with international law and was proportionate. However, the narrow 9-8 majority and vigorous dissents signaled the Court's evolving approach to immunity in cases involving fundamental rights.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights building in Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg, which reviews immunity rules under Article 6 (access to court) and Article 13 (effective remedy).<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### State Obligation to Investigate (Articles 2 and 3)
 
 The ECHR has established robust procedural obligations requiring states to conduct effective investigations into deaths and serious injuries at the hands of state agents:
@@ -189,6 +215,11 @@ The ECHR has established robust procedural obligations requiring states to condu
 **Giuliani and Gaggio v. Italy, App. No. 23458/02 (2011):** The Grand Chamber established that domestic laws and regulations governing police operations must afford adequate protection against arbitrary deprivation of life, including clear guidelines on the use of force, effective training, and post-incident accountability mechanisms.
 
 **Cestaro v. Italy, App. No. 6884/11 (2015):** The Court found that the brutal police assault on the Diaz School during the 2001 Genoa G8 summit constituted torture under Article 3, and that Italy's failure to have adequate legal mechanisms to punish those responsible -- including the absence of a specific crime of torture in Italian law at the time -- constituted a systemic violation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>The courtroom of the European Court of Human Rights, where cases on police use of force such as Makaratzis v. Greece are heard.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU Framework on Official Liability
 

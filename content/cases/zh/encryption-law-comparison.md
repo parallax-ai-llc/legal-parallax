@@ -4,7 +4,8 @@ name: "加密与后门：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["技术法", "国家安全法", "隐私法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Enigma_%28crittografia%29_-_Museo_scienza_e_tecnologia_Milano.jpg"
+imageCredit: "Alessandro Nassiri, <a href=\"https://commons.wikimedia.org/wiki/File:Enigma_(crittografia)_-_Museo_scienza_e_tecnologia_Milano.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Encryption"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-11"
 
 **Apple v. FBI（2016年）：** 最著名的加密争议发生在FBI根据《全面授权令法》（28 U.S.C. Section 1651）寻求法院命令，强制Apple创建可绕过圣贝纳迪诺枪手Syed Rizwan Farook的iPhone安全功能的软件时。Apple拒绝，辩称创建后门工具将危及所有iPhone用户的安全。该案在FBI通过第三方工具获得访问权后成为悬案，但潜在的法律和政策问题仍未解决。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1280px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg" alt="位于华盛顿特区的FBI总部埃德加·胡佛大楼。" loading="lazy" />
+<figcaption>位于华盛顿特区的FBI总部埃德加·胡佛大楼。<span class="credit">ajay_suresh, <a href="https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 宪法框架
 
 **第四修正案：** 第四修正案对不合理搜查和扣押的保护限制了政府访问加密数据的权力。在Riley v. California（573 U.S. 373，2014年）案中，最高法院一致裁定警察通常需要搜查令才能搜查手机的数字内容。在Carpenter v. United States（585 U.S. 296，2018年）案中，法院裁定访问历史基站位置信息构成需要搜查令的搜查。
@@ -87,6 +93,11 @@ lastUpdated: "2026-03-11"
 
 **《联邦刑事调查局法》（Bundeskriminalamtgesetz，BKAG）和《刑事诉讼法》（Strafprozessordnung，StPO）：** 德国法律授权进行源端电信监控（Quellen-Telekommunikationsüberwachung，Quellen-TKÜ）——在目标设备上部署政府监控软件（通常称为"Staatstrojaner"或国家木马）以在加密前或解密后拦截通信。这种方法在承认端到端加密强度的同时访问终端信息。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **StPO第100a(1)(3)条：** 当具体事实确立了对法定列举的特别严重刑事犯罪的嫌疑，且对该犯罪的侦查在其他情况下将明显更加困难或无效时，授权进行Quellen-TKÜ。
 
 **联邦宪法法院关于在线搜查的判决：** 联邦宪法法院（Bundesverfassungsgericht）在两项具有里程碑意义的判决中涉及国家黑客行为：
@@ -102,6 +113,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院
 
 **Podchasov v. Russia（申请号33696/19，2024年2月13日判决）：** 在这一具有里程碑意义的判决中，法院认定俄罗斯要求消息服务为情报机构解密消息的立法违反了《公约》第8条。法院裁定，为了对特定目标进行监控而要求削弱所有用户的加密在"民主社会中不是必要的"。主要裁定：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权大楼。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - 加密保护通信隐私，并延伸保护包括言论自由在内的其他公约权利。
 - 要求解密能力等同于削弱所有用户的加密，这不成比例。
@@ -121,6 +137,11 @@ lastUpdated: "2026-03-11"
 ### 拟议的《儿童性虐待法规》（CSAR）
 
 欧盟委员会2022年的CSAR提案将要求消息服务提供商检测和报告儿童性虐待材料，可能通过在加密前对加密消息进行客户端扫描来实现。该提案遭到以下方面的反对：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="位于布鲁塞尔的欧盟委员会总部贝尔莱蒙大厦。" loading="lazy" />
+<figcaption>位于布鲁塞尔的欧盟委员会总部贝尔莱蒙大厦。<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 - **欧洲数据保护监督员：** 批评该提案与基本权利不兼容。
 - **欧洲议会：** 大幅修改了该提案，反对对加密通信进行普遍扫描。

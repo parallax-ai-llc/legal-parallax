@@ -4,7 +4,8 @@ name: "海難救助：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["海事法", "海商法", "国際貿易"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Costa_Concordia_parbuckling_11.jpg/1280px-Costa_Concordia_parbuckling_11.jpg"
+imageCredit: "Rvongher, <a href=\"https://commons.wikimedia.org/wiki/File:Costa_Concordia_parbuckling_11.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Law_of_salvage"
 lastUpdated: "2026-03-11"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-11"
 ### 韓国海事産業の文脈
 
 韓国は世界最大級の造船国かつ主要な海上貿易国であり、救助法は大きな経済的重要性を有している。HMM（旧現代商船）およびSM Lineを含む韓国の海運会社は大規模な船隊を運航している。2014年4月16日のセウォル号転覆事故は304名（その大部分が高校生）の命を奪い、主として海上安全および責任に関する事案であったが、2017年に上海サルベージ社が実施したその後の船体引き揚げ作業において複雑な救助および難破物除去の問題を提起した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Busan_Container_Terminal_2006.jpg/1280px-Busan_Container_Terminal_2006.jpg" alt="韓国最大の港、釜山のコンテナターミナル" loading="lazy" />
+<figcaption>韓国最大の港、釜山のコンテナターミナル<span class="credit">Niels Johannes, <a href="https://commons.wikimedia.org/wiki/File:Busan_Container_Terminal_2006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 救助報酬の算定要素
 
@@ -109,6 +115,11 @@ lastUpdated: "2026-03-11"
 
 ドイツ最大の港湾であり欧州で最も繁忙な港湾のひとつであるハンブルクは、海事仲裁および紛争解決の主要な拠点として機能している。ドイツ海事仲裁協会（Deutscher Verein für internationales Seerecht）およびハンブルク仲裁法廷は、多数の救助紛争を処理している。多くのドイツの救助事案はまた、LOF契約に基づくロンドン仲裁を通じて解決されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Containerschiff_im_Hamburger_Hafen_mit_Kr%C3%A4nen.jpg/1280px-Containerschiff_im_Hamburger_Hafen_mit_Kr%C3%A4nen.jpg" alt="ハンブルク港のコンテナ船" loading="lazy" />
+<figcaption>ハンブルク港のコンテナ船<span class="credit">Uli Köhler, <a href="https://commons.wikimedia.org/wiki/File:Containerschiff_im_Hamburger_Hafen_mit_Kr%C3%A4nen.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 罰則
 
 | 違反 | 罰則 |
@@ -132,6 +143,11 @@ lastUpdated: "2026-03-11"
 ### 2007年ナイロビ難破物除去国際条約
 
 2007年5月18日に採択され2015年4月14日に発効したナイロビ条約は、救助法（財産の救済に焦点）と難破物除去（航行上および環境上の危険の排除に焦点）の間の空隙に対処している。同条約は、危険を生じる難破物を所在確認、標識および除去する国家の権限を確立し、船舶所有者に難破物除去保険の維持を義務付けている。EUは加盟国の批准を奨励した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Costa_Concordia_parbuckling_01.jpg/1280px-Costa_Concordia_parbuckling_01.jpg" alt="2013年ジリオ島沖で座礁したコスタ・コンコルディア号の引き起こし作業。史上最大級の残骸撤去作業の一つ" loading="lazy" />
+<figcaption>2013年ジリオ島沖で座礁したコスタ・コンコルディア号の引き起こし作業。史上最大級の残骸撤去作業の一つ<span class="credit">Rvongher, <a href="https://commons.wikimedia.org/wiki/File:Costa_Concordia_parbuckling_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### EU環境責任
 

@@ -4,7 +4,8 @@ name: "人権宣言：歴史的法的比較"
 date: "2026-03-16"
 nationality: "歴史的"
 occupation: ["法制史", "比較法", "法哲学"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg/1280px-Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg"
+imageCredit: "Jean-Jacques-François Le Barbier, <a href=\"https://commons.wikimedia.org/wiki/File:Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights"
 lastUpdated: "2026-03-16"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-16"
 
 キケロ（紀元前106年-43年）は、普遍的人間の尊厳に関する古代で最も影響力のある声明を明確に述べた。*De Legibus*（I.10.28-30）において、キケロはすべての人間は国籍にかかわらず共通の理性的本性を共有し、それゆえ同一の自然法に服すると論じた。「人間社会を結合する唯一の正義があり、それは唯一の法――命令と禁止における正しき理性たる法――によって確立される。」*De Officiis*（III.6.27）において、キケロは「人間と人間の間に種類の差はない」と宣言した。これは市民と非市民、自由人と奴隷の間のローマ的区別を超越する普遍主義的声明であった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Bust_of_Cicero_%281st-cent._BC%29_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg/1280px-Bust_of_Cicero_%281st-cent._BC%29_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg" alt="ローマ・カピトリーノ美術館のキケロ胸像。" loading="lazy" />
+<figcaption>ローマ・カピトリーノ美術館のキケロ胸像。<span class="credit">José Luiz, <a href="https://commons.wikimedia.org/wiki/File:Bust_of_Cicero_(1st-cent._BC)_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### ローマ法の概念
 
 ローマ法は、後に人権の支持に援用されることになるいくつかの概念を発展させた：
@@ -56,6 +62,11 @@ lastUpdated: "2026-03-16"
 ### 張彭春とUDHR
 
 中国哲学の近代人権枠組みへの貢献は、国連人権委員会の中国代表であり、UDHRの主要起草者の一人であった張彭春（張彭春、1892年-1957年）に体現されている。張は、宣言は西洋の自然法および啓蒙思想のみならず、仁と道徳的修養の能力に関する儒教的概念をも反映すべきであると主張した。彼はUDHRの哲学的基盤を純粋に西洋的な枠組みを超えて拡大することに尽力し、第1条において理性とともに「良心」（良心）の包含を主張した。「すべての人間は、生まれながらにして自由であり、かつ、尊厳と権利とについて平等である。人間は、理性と良心とを授けられており、互いに同胞の精神をもって行動しなければならない。」
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ec/%E5%BC%A0%E5%BD%AD%E6%98%A5.jpg" alt="世界人権宣言起草委員会副委員長の張彭春。" loading="lazy" />
+<figcaption>世界人権宣言起草委員会副委員長の張彭春。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:%E5%BC%A0%E5%BD%AD%E6%98%A5.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### アジア的価値観論争
 
@@ -97,17 +108,32 @@ lastUpdated: "2026-03-16"
 
 スペインのアメリカ大陸征服は、人権の普遍性に関するヨーロッパ初の主要な論争を引き起こした。ドミニコ会修道士バルトロメ・デ・ラス・カサス（1484年-1566年）は、アメリカ大陸の先住民がヨーロッパ人と同じ自然的権利を有し、スペインの征服は不正であると情熱的に論じた。彼の論敵フアン・ヒネス・デ・セプルベダ（1494年-1573年）は、アリストテレスの自然奴隷理論を援用し、先住民はスペインの統治から恩恵を受ける自然奴隷であると主張した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Fray_Bartolom%C3%A9_de_las_Casas.jpg" alt="バリャドリッド論争で先住民の人間性を擁護したバルトロメ・デ・ラス・カサス。" loading="lazy" />
+<figcaption>バリャドリッド論争で先住民の人間性を擁護したバルトロメ・デ・ラス・カサス。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Fray_Bartolom%C3%A9_de_las_Casas.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 フランシスコ・デ・ビトリア（1483年頃-1546年）は、サラマンカ大学での講義において、すでに*De Indis*（1532年）で先住民が自然法により自らの土地の真の所有者であり、スペイン人には宗教的差異に基づく征服権がないと論じていた。トマス主義的自然法に基づくビトリアの議論は、植民地支配に対する正義の普遍的原則の適用における画期的なものであり、国際法と人権の双方にとって基礎的なものとしてしばしば引用される。
 
 ### マグナ・カルタと中世の自由
 
 イングランドのマグナ・カルタ（1215年）は、普遍的な人権文書からは程遠いもの（貴族と自由人の特権を保護したものであり、すべての人の権利ではない）であったが、後に人権の伝統の基盤となる原則を確立した。いかなる自由人も「同輩の合法的な判決または国法によるのでなければ」投獄、財産没収、あるいは破滅させられてはならない（第39章）。正義は売られ、拒否され、あるいは遅延されてはならない（第40章）。これらの適正手続と司法への平等なアクセスの原則は、もともと階級特有のものであったが、その後数世紀にわたって漸次的に普遍化されていった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/1280px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg" alt="大英図書館所蔵の1215年マグナ・カルタ写本。" loading="lazy" />
+<figcaption>大英図書館所蔵の1215年マグナ・カルタ写本。<span class="credit">Barons and King John of England, <a href="https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 近世と啓蒙主義の発展
 
 ### イングランド権利章典（1689年）
 
 名誉革命に続いて制定されたイングランド権利章典は、後の宣言に直接影響を与える主要な市民的・政治的権利を確立した。王権による法への干渉からの自由、議会の同意なき課税からの自由、国王への請願の自由、残虐かつ異常な刑罰からの自由、議会における言論の自由、武器を携帯する権利（プロテスタントに対して）。その範囲は限定的であった（主に議会とプロテスタントに適用された）が、権利章典は、権利が政府権力に対する法的制約であるという原則を確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/English_Bill_of_Rights_of_1689.jpg" alt="1689年イングランド権利章典。" loading="lazy" />
+<figcaption>1689年イングランド権利章典。<span class="credit">Parliament of the United Kingdom, <a href="https://commons.wikimedia.org/wiki/File:English_Bill_of_Rights_of_1689.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### バージニア権利宣言（1776年）
 
@@ -118,6 +144,11 @@ lastUpdated: "2026-03-16"
 ### 独立宣言（1776年）
 
 トマス・ジェファーソンの独立宣言（1776年7月4日）は、ロック的自然権哲学をその最も有名な形式で表現した。「われわれは、以下の事実を自明の真理と考える。すなわち、すべての人間は平等に創造され、創造主によって一定の譲ることのできない権利を与えられ、その中に生命、自由、幸福の追求が含まれる。これらの権利を確保するために人々の間に政府が設立され、その正当な権力は被治者の同意に由来する。」
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg/1280px-Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg" alt="独立宣言の提出を描いたジョン・トランブルの絵画。" loading="lazy" />
+<figcaption>独立宣言の提出を描いたジョン・トランブルの絵画。<span class="credit">John Trumbull, <a href="https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_(1819),_by_John_Trumbull.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 独立宣言の普遍主義的言語――「すべての人」――は、動産奴隷制の現実、そして女性と先住民の政治共同体からの排除と鋭い緊張の中にあった。普遍的な志向と特殊な排除の間のこの緊張が、その後二世紀にわたる権利要求の拡大を駆動することになる。
 
@@ -135,6 +166,11 @@ lastUpdated: "2026-03-16"
 ### ハイチ革命と独立宣言（1804年）
 
 ハイチ革命（1791年-1804年）――歴史上唯一成功した奴隷革命――は、啓蒙の排他的普遍主義に対する最もラディカルな挑戦をもたらした。サン＝ドマングの被奴隷民は、フランスの宣言の原則に触発されながらもその恩恵から排除され、宣言の普遍主義的修辞をそのまま受け取り、自由と独立のための13年間の戦争を戦った。ハイチ独立宣言（1804年1月1日）はルイ・フェリクス・ボワロン＝トネールによって起草され、ハイチが元奴隷によって建国された世界初の国家であることを宣言した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/32/G%C3%A9n%C3%A9ral_Toussaint_Louverture.jpg" alt="ハイチ革命の指導者トゥーサン・ルーヴェルチュール。" loading="lazy" />
+<figcaption>ハイチ革命の指導者トゥーサン・ルーヴェルチュール。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:G%C3%A9n%C3%A9ral_Toussaint_Louverture.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 1805年のハイチ憲法は、「すべての市民は黒人の一般的呼称で呼ばれる」（第14条）と宣言した。これは植民地奴隷制を定義していた人種的カテゴリーのラディカルな逆転であった。そして奴隷制を永久に廃止した。ハイチ革命は、一度解き放たれた普遍的権利の修辞が、そのヨーロッパの著者たちが意図していた人種的境界の中に封じ込められ得ないことを実証した。
 
@@ -162,6 +198,11 @@ lastUpdated: "2026-03-16"
 ### 世界人権宣言（1948年）
 
 1948年12月10日に国連総会で採択されたUDHRは、本文書で辿ってきた長い歴史的発展の集大成を代表する。世界の主要な法的・哲学的伝統を代表する委員会によって起草されたUDHRは、初めて、人種、性別、言語、宗教、国籍の区別なく、「人類家族のすべての構成員」に帰属する包括的な一連の権利を宣言した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Eleanor_Roosevelt_UDHR.jpg/1280px-Eleanor_Roosevelt_UDHR.jpg" alt="世界人権宣言を手にするエレノア・ルーズベルト。" loading="lazy" />
+<figcaption>世界人権宣言を手にするエレノア・ルーズベルト。<span class="credit">FDR Presidential Library &amp; Museum, <a href="https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt_UDHR.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 UDHRの30箇条は、市民的及び政治的権利（第1条-第21条：尊厳、平等、生命、自由、安全、奴隷制および拷問の禁止、適正手続、プライバシー、移動の自由、庇護、国籍、婚姻、財産、思想、表現、集会、政治参加）と経済的、社会的及び文化的権利（第22条-第27条：社会保障、労働、休息、十分な生活水準、教育、文化的参加、知的財産の保護）の双方を包含する。
 

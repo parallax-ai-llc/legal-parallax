@@ -4,7 +4,8 @@ name: "转基因生物监管：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较"
 occupation: ["农业法", "环境法", "食品安全"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Corn_field.jpg/1280px-Corn_field.jpg"
+imageCredit: "Hyena, <a href=\"https://commons.wikimedia.org/wiki/File:Corn_field.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Regulation_of_genetically_modified_organisms"
 lastUpdated: "2026-03-11"
@@ -78,6 +79,11 @@ lastUpdated: "2026-03-11"
 
 美国的转基因作物采用率为全球最高：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Multicolor_soybeans_in_Hale_Township.jpg/1280px-Multicolor_soybeans_in_Hale_Township.jpg" alt="美国农田中的大豆。美国大豆种植面积大部分为转基因品种。" loading="lazy" />
+<figcaption>美国农田中的大豆。美国大豆种植面积大部分为转基因品种。<span class="credit">Nyttend, <a href="https://commons.wikimedia.org/wiki/File:Multicolor_soybeans_in_Hale_Township.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 | 作物 | 转基因采用率（2024年） |
 |------|----------------------|
 | 大豆 | 95% |
@@ -115,6 +121,11 @@ lastUpdated: "2026-03-11"
 
 欧盟法院在Confédération paysanne et al.案（C-528/16，2018年7月25日）中裁定，通过定向诱变技术（包括CRISPR-Cas9基因编辑）获得的生物构成Directive 2001/18/EC意义上的"转基因生物"，因此须接受完整的转基因授权、标签和可追溯性要求。该裁决驳回了基因编辑应被视为常规诱变（免于该指令）的论点。该裁决对欧洲农业生物技术产生了深远影响，实际上使基因编辑作物须经历与转基因作物相同的漫长而昂贵的授权程序。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="2018年Confédération paysanne案判决将基因编辑作物纳入转基因监管的欧盟法院。" loading="lazy" />
+<figcaption>2018年Confédération paysanne案判决将基因编辑作物纳入转基因监管的欧盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 公众舆论
 
 德国公众对转基因生物的反对在欧洲最为强烈。欧洲晴雨表调查一致显示超过70%的德国消费者对转基因食品表示担忧。德国的反转基因运动源于更广泛的环保意识、有机农业传统和对农业企业的不信任。
@@ -130,6 +141,11 @@ Regulation (EC) No 1829/2003下的欧盟转基因授权程序包括：
 4. 植物、动物、食品和饲料常设委员会投票（有效多数）
 5. 如无有效多数：提交上诉委员会
 6. 如仍无有效多数：委员会可通过授权
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="布鲁塞尔贝尔莱蒙大楼，欧盟委员会总部；委员会在EFSA评估后批准转基因产品。" loading="lazy" />
+<figcaption>布鲁塞尔贝尔莱蒙大楼，欧盟委员会总部；委员会在EFSA评估后批准转基因产品。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 实践中，成员国无法就大多数转基因授权形成支持或反对的有效多数，委员会最终根据EFSA的积极科学意见批准授权，尽管存在政治僵局。这种程序性动态招致了支持和反对转基因双方的持续批评。
 

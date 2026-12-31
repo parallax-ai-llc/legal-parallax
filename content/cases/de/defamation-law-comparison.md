@@ -4,7 +4,8 @@ name: "Verleumdung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafrecht", "Zivilrecht", "Meinungsfreiheit"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Heed_Their_Rising_Voices.jpg"
+imageCredit: "Committee to Defend Martin Luther King and the Struggle for Freedom in the South, <a href=\"https://commons.wikimedia.org/wiki/File:Heed_Their_Rising_Voices.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Defamation"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ Anders als die meisten Demokratien behandelt Südkorea Wahrheit nicht als absolu
 
 **K-Pop-Industrie-Verleumdungsfälle:** Südkoreas Unterhaltungsindustrie ist zu einem wichtigen Treiber strafrechtlicher Verleumdungsbeschwerden geworden. Prominente und Unterhaltungsunternehmen erheben routinemäßig strafrechtliche Verleumdungsanzeigen gegen Online-Kommentatoren und nutzen die niedrige Verfolgungsschwelle. Zwischen 2017 und 2023 wurden Tausende strafrechtlicher Verleumdungsverfahren im Zusammenhang mit Online-Kommentaren über K-Pop-Stars eingeleitet, was Bedenken über die abschreckende Wirkung auf den öffentlichen Diskurs weckte.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="Das Verfassungsgericht Koreas, das 2021 die Strafbarkeit der Verleumdung auch bei wahren Tatsachen bestätigte" loading="lazy" />
+<figcaption>Das Verfassungsgericht Koreas, das 2021 die Strafbarkeit der Verleumdung auch bei wahren Tatsachen bestätigte<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Strafenübersicht
 
 | Vorschrift | Wahre Tatsachen | Falsche Tatsachen |
@@ -113,6 +119,11 @@ Das First Amendment bietet den weltweit robustesten Meinungsfreiheitsschutz gege
 
 **Snyder v. Phelps, 562 U.S. 443 (2011):** Der Gerichtshof entschied, dass Äußerungen zu Angelegenheiten von öffentlichem Interesse, selbst wenn sie zutiefst beleidigend sind, durch das First Amendment geschützt sind, wenn sie an einem öffentlichen Ort in Übereinstimmung mit den geltenden Gesetzen geäußert werden.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Der U.S. Supreme Court, der in New York Times Co. v. Sullivan (1964) den „actual malice“-Maßstab begründete" loading="lazy" />
+<figcaption>Der U.S. Supreme Court, der in New York Times Co. v. Sullivan (1964) den „actual malice“-Maßstab begründete<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Rechtsbehelfe und Schadensersatz
 
 | Kategorie | Beschreibung |
@@ -157,6 +168,11 @@ Deutschlands Netzwerkdurchsetzungsgesetz (NetzDG), erlassen 2017, verpflichtete 
 **Caroline von Hannover gegen Deutschland (EGMR, 2004 und 2012):** Der Europäische Gerichtshof für Menschenrechte entschied, dass deutsche Gerichte das Recht von Prinzessin Caroline von Monaco auf Privatleben nach Artikel 8 EMRK nicht angemessen geschützt hatten, und stellte fest, dass die Veröffentlichung von Paparazzi-Fotos nicht zu einer Debatte von allgemeinem Interesse beitrug. Die Entscheidung veranlasste Deutschland, seinen Ansatz zur Abwägung von Privatsphäre und Pressefreiheit zu überarbeiten.
 
 **Tucholsky-Zitat-Fall (BVerfG, 1995):** Das Bundesverfassungsgericht entschied, dass die Aussage „Soldaten sind Mörder" (zugeschrieben Kurt Tucholsky) eine verfassungsrechtlich geschützte Meinungsäußerung sei, und hob eine Verurteilung wegen Beleidigung auf. Die Entscheidung bestätigte, dass provokante und übertriebene Äußerungen zu Angelegenheiten öffentlichen Interesses starken verfassungsrechtlichen Schutz genießen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_1.jpg/1280px-Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_1.jpg" alt="Das Bundesverfassungsgericht in Karlsruhe, dessen Lüth-Urteil (1958) eine Abwägung zwischen Meinungsfreiheit und persönlicher Ehre verlangt" loading="lazy" />
+<figcaption>Das Bundesverfassungsgericht in Karlsruhe, dessen Lüth-Urteil (1958) eine Abwägung zwischen Meinungsfreiheit und persönlicher Ehre verlangt<span class="credit">Killarnee, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Strafenübersicht
 
@@ -203,6 +219,11 @@ Wenn ein Staat durch Verleumdungsverfahren in die Meinungsfreiheit eingreift, we
 
 **Delfi AS gegen Estland (2015):** Die Große Kammer entschied, dass die Haftung eines Internet-Nachrichtenportals für verleumderische Kommentare Dritter nicht gegen Artikel 10 verstößt, angesichts der extremen Natur der Kommentare, des kommerziellen Nutzens aus dem Nutzer-Engagement und des Versäumnisses des Portals, eine angemessene Inhaltsmoderation zu implementieren. Diese Entscheidung steht im Gegensatz zur umfassenden Plattform-Immunität, die Section 230 in den Vereinigten Staaten gewährt.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### EU Digital Services Act (2024)
 
 Der Digital Services Act (Verordnung (EU) 2022/2065), der am 17. Februar 2024 vollständig anwendbar wurde, ersetzte nationale Plattformhaftungsrahmen wie Deutschlands NetzDG. Wesentliche verleumdungsrelevante Bestimmungen umfassen:
@@ -214,6 +235,11 @@ Der Digital Services Act (Verordnung (EU) 2022/2065), der am 17. Februar 2024 vo
 - **Sehr große Online-Plattformen (VLOPs):** Plattformen mit mehr als 45 Millionen monatlich aktiven Nutzern in der EU unterliegen zusätzlichen Pflichten, einschließlich systemischer Risikobewertungen und unabhängiger Prüfungen.
 
 Der DSA harmonisiert nicht das materielle Verleumdungsrecht -- jeder Mitgliedstaat behält seine eigenen straf- und zivilrechtlichen Verleumdungsvorschriften --, etabliert aber einen einheitlichen verfahrensrechtlichen Rahmen für die Inhaltsmoderation in der gesamten EU.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission" loading="lazy" />
+<figcaption>Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

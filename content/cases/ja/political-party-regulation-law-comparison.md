@@ -4,7 +4,8 @@ name: "政党規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["選挙法", "憲法", "民主主義理論"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg"
+imageCredit: "Wei-Te Wong, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Political_party"
 lastUpdated: "2026-03-11"
@@ -81,6 +82,11 @@ lastUpdated: "2026-03-11"
 - 与党は何度も党名を変更している（例：セヌリ党→自由韓国党→国民の力）
 - この流動性は、西洋の民主主義国家と比較した韓国の政党の比較的弱い制度化を反映している
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/Seoul-National.Assembly-02.jpg" alt="ソウル・汝矣島の韓国国会議事堂。" loading="lazy" />
+<figcaption>ソウル・汝矣島の韓国国会議事堂。<span class="credit">frakorea, <a href="https://commons.wikimedia.org/wiki/File:Seoul-National.Assembly-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### 法的枠組み
@@ -106,6 +112,11 @@ lastUpdated: "2026-03-11"
 
 **California Democratic Party v. Jones, 530 U.S. 567 (2000)：** 裁判所はカリフォルニア州のブランケット・プライマリー制度（すべての有権者がいずれかの政党の予備選挙に参加できる制度）を違憲とし、それが政党自身の候補者を選ぶ修正第1条上の権利を侵害すると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所庁舎。" loading="lazy" />
+<figcaption>ワシントンD.C.の合衆国最高裁判所庁舎。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Tashjian v. Republican Party of Connecticut, 479 U.S. 208 (1986)：** 裁判所は、政党が予備選挙を無党派の有権者に開放することを禁じる州法を違憲とし、政党が自らの党員資格および参加基準を定義する憲法上の権利を有すると判示した。
 
 **Timmons v. Twin Cities Area New Party, 520 U.S. 351 (1997)：** 裁判所は融合立候補（複数の政党が同一の候補者を指名すること）の州による禁止を合憲とし、二大政党制の安定性を維持する裁量を州に認めた。
@@ -128,6 +139,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツの政党規制は世界で最も憲法上発展したものであり、ワイマール共和国の失敗を防ぐための基本法の意図的な制度設計を反映している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="ドイツ連邦議会が置かれたベルリンの国会議事堂。" loading="lazy" />
+<figcaption>ドイツ連邦議会が置かれたベルリンの国会議事堂。<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **基本法第21条：**
 1. 「政党は、国民の政治的意思形成に参与する。その設立は自由である。その内部組織は、民主主義の諸原則に適合しなければならない。政党はその資産、ならびにその資金および財産の出所および使途について公に報告しなければならない。」
@@ -162,6 +178,11 @@ lastUpdated: "2026-03-11"
 
 **NPD禁止手続：**
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="ドイツで政党を禁止できる唯一の機関であるカールスルーエの連邦憲法裁判所。" loading="lazy" />
+<figcaption>ドイツで政党を禁止できる唯一の機関であるカールスルーエの連邦憲法裁判所。<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 | 手続 | 年 | 結果 |
 |------|-----|------|
 | 第1次NPD禁止申立 | 2003 | NPD指導部における政府情報提供者（V-Leute）の広範な利用により中止（BVerfGE 107, 339） |
@@ -179,6 +200,11 @@ lastUpdated: "2026-03-11"
 ### 政党解散に関するECHRの判例
 
 **Refah Partisi (The Welfare Party) and Others v. Turkey（申立番号 41340/98, 41342/98, 41343/98, 41344/98、大法廷、2003年2月13日）：** 政党解散に関するECHRの画期的判例。裁判所はトルコの福祉党（当時同国最大の政党）の解散を支持し、第11条の違反はないと判示した：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 | 要素 | 裁判所の認定 |
 |------|-------------|

@@ -4,7 +4,8 @@ name: "Social Welfare Systems: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Social Welfare", "Constitutional Law", "Public Policy"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Signing_Of_The_Social_Security_Act.jpg/1280px-Signing_Of_The_Social_Security_Act.jpg"
+imageCredit: "Social Security Online, <a href=\"https://commons.wikimedia.org/wiki/File:Signing_Of_The_Social_Security_Act.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Welfare"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Social welfare systems -- the comprehensive frameworks through which governments
 ### Legal Framework
 
 South Korea's social welfare system has undergone extraordinary expansion, growing from minimal social protection during the development era to a comprehensive four-pillar social insurance system supplemented by means-tested assistance.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Ministry_of_Health_and_Welfare%28South_Korea%29.JPG/1280px-Ministry_of_Health_and_Welfare%28South_Korea%29.JPG" alt="The Ministry of Health and Welfare at Government Complex Sejong, which administers basic livelihood security and pensions." loading="lazy" />
+<figcaption>The Ministry of Health and Welfare at Government Complex Sejong, which administers basic livelihood security and pensions.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Health_and_Welfare(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Constitutional Foundation -- Article 34 (인간다운 생활을 할 권리):**
 1. "All citizens shall have the right to a life worthy of human dignity."
@@ -101,6 +107,11 @@ The EITC (26 U.S.C. Section 32) is the largest federal anti-poverty program for 
 
 Germany operates one of the world's most comprehensive welfare states, codified in the Sozialgesetzbuch (Social Code, SGB).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/59/Otto_von_Bismarck_1885_%28cropped%29.jpg" alt="Otto von Bismarck, whose social insurance laws of the 1880s founded the German welfare state." loading="lazy" />
+<figcaption>Otto von Bismarck, whose social insurance laws of the 1880s founded the German welfare state.<span class="credit">Unknown authorUnknown author, <a href="https://commons.wikimedia.org/wiki/File:Otto_von_Bismarck_1885_(cropped).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Constitutional Foundation:**
 - **Article 1(1) GG (Menschenwürde):** "Human dignity shall be inviolable. To respect and protect it shall be the duty of all state authority."
 - **Article 20(1) GG (Sozialstaatsprinzip):** "The Federal Republic of Germany is a democratic and social federal state."
@@ -153,6 +164,11 @@ The European Social Charter (1961, revised 1996), monitored by the European Comm
 - **Article 13:** Right to social and medical assistance
 - **Article 14:** Right to benefit from social welfare services
 - **Article 30 (Revised Charter):** Right to protection against poverty and social exclusion
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="The Palais de l'Europe, seat of the Council of Europe, whose European Social Charter guarantees social and economic rights." loading="lazy" />
+<figcaption>The Palais de l'Europe, seat of the Council of Europe, whose European Social Charter guarantees social and economic rights.<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 The ECSR issues conclusions on state compliance and can receive collective complaints. In European Federation of National Organisations Working with the Homeless (FEANTSA) v. France (Complaint No. 39/2006), the Committee found France in violation of Articles 31 and 16 for insufficient housing policies contributing to homelessness.
 

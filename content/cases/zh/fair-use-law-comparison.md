@@ -4,7 +4,8 @@ name: "版权合理使用与合理利用：跨法域比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "知识产权"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg"
+imageCredit: "FrDr, <a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fair_use"
 lastUpdated: "2026-03-16"
@@ -64,6 +65,11 @@ lastUpdated: "2026-03-16"
 
 韩国法院已在越来越多的判决中适用第35条之5：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **首尔中央地方法院，2014GaHap567810：**法院运用合理使用因素评估互联网搜索引擎使用缩略图的行为，基于促进信息检索的转化性目的和对原作品市场的最小影响，认定构成合理使用。
 
 **韩国大法院（대법원），2018Do13945（2021年）：**大法院审理了第28条引用例外的适用范围，裁定为批评或评论目的的引用要求被引用作品从属于新作品，且引用须因其目的而正当。法院指出，在列举例外可能不适用时，第35条之5提供了额外的灵活性。
@@ -92,6 +98,11 @@ lastUpdated: "2026-03-16"
 **Campbell v. Acuff-Rose Music, Inc., 510 U.S. 569（1994年）：**最高法院裁定2 Live Crew对Roy Orbison的"Oh, Pretty Woman"的戏仿可以构成合理使用，确立了第一个因素下的核心问题是新作品是否具有"转化性"——即是否添加了具有不同目的或特征的新内容，以新的表达、意义或信息改变了原作品。
 
 **Andy Warhol Foundation for the Visual Arts v. Goldsmith, 598 U.S. 508（2023年）：**最高法院显著重新校准了转化性使用原则。Sotomayor大法官撰写的多数意见裁定，将沃霍尔的橙色王子丝网印刷作品许可用于杂志封面不构成合理使用，因为该使用与原始照片具有相同的商业许可目的。法院强调，第一个因素要求审查新使用是否具有与原作品"不同的目的或特征"，且转化程度必须与使用的商业性质相权衡。该判决将合理使用分析重新聚焦于具体使用的目的，而非作品本身的艺术转化。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="位于华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>位于华盛顿特区的美国最高法院大楼<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 教育合理使用
 
@@ -122,6 +133,11 @@ lastUpdated: "2026-03-16"
 ### 引用权（《著作权法》第51条）
 
 第51条允许为引用目的复制、传播和向公众传播已发表的作品，但引用的程度须因特定目的而正当。引用须在新作品中服务于独立目的（Belegfunktion或Zitatzweck）——即必须支持、说明或批判性地参与论证：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国联邦最高法院(BGH)" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院(BGH)<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **联邦最高法院（BGH），Metall auf Metall案（I ZR 112/06，2008年）：**联邦最高法院最初裁定，即使对唱片的最小采样也构成侵权，但在欧盟法院的Pelham裁决后，这一立场有所调整。联邦最高法院对引用的严格态度体现了德国的限制性传统。
 
@@ -186,6 +202,11 @@ lastUpdated: "2026-03-16"
 ### 欧洲人权法院与表达自由
 
 **Ashby Donald and Others v. France（申请号36769/08，2013年）：**欧洲人权法院裁定，版权执行可构成对《欧洲人权公约》第10条表达自由的干预，须受比例原则检验。虽然法院在该具体案件（未经授权发布时装秀照片）中认定干预正当，但该判决确立了版权限制须根据第10条要求进行评估的原则。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院大楼<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

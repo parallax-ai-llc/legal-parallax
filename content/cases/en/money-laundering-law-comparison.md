@@ -4,7 +4,8 @@ name: "Money Laundering: Cross-Jurisdictional Comparison"
 date: "2024-10-22"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Financial Crime"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Op_Krona_cash_1_%2826781461021%29.jpg/960px-Op_Krona_cash_1_%2826781461021%29.jpg"
+imageCredit: "HM Revenue &amp; Customs, <a href=\"https://commons.wikimedia.org/wiki/File:Op_Krona_cash_1_(26781461021).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Money_laundering"
 lastUpdated: "2026-03-11"
@@ -141,6 +142,11 @@ The European Union has developed its AML framework through successive directives
 | 4th AMLD (2015/849) | 2015 | Central beneficial ownership registers; enhanced PEP screening |
 | 5th AMLD (2018/843) | 2018 | Public access to beneficial ownership registers; virtual currency providers included |
 | 6th AMLD (2024/1640) | 2024 | Harmonized criminal law; AMLA establishment; comprehensive reform package |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="Berlaymont building, headquarters of the European Commission, Brussels" loading="lazy" />
+<figcaption>Berlaymont building, headquarters of the European Commission, Brussels<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### Sixth Anti-Money Laundering Directive (AMLD6)
 

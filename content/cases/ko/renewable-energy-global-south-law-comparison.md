@@ -4,7 +4,8 @@ name: "재생에너지 전환: 글로벌 사우스 법률 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "에너지법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Wind_power_plants_in_Xinjiang%2C_China.jpg/1280px-Wind_power_plants_in_Xinjiang%2C_China.jpg"
+imageCredit: "林 慕尧 / Chris Lim from East Coast (东海岸), Singapore (新加坡), <a href=\"https://commons.wikimedia.org/wiki/File:Wind_power_plants_in_Xinjiang,_China.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Renewable_energy_in_developing_countries"
 lastUpdated: "2026-03-17"
@@ -49,6 +50,11 @@ lastUpdated: "2026-03-17"
 - **세계 최대 재생에너지 프로젝트:** 내몽골 쿠부치사막 1단계 풍력-태양광-수소 프로젝트(16GW, 2023년 승인)는 사막 기지 전략을 예시한다.
 - **전기차-태양광 통합:** 2023년 "신에너지 자동차 및 충전 인프라 건설 추가 강화에 관한 의견"의 지원을 받아 차량-계통(V2G) 통합 및 전기차 충전 인프라의 분산 태양광을 촉진하는 정부 정책.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Panda_Solar_Station_SkySat.jpg/1280px-Panda_Solar_Station_SkySat.jpg" alt="위성에서 본 중국의 판다 모양 태양광 발전소." loading="lazy" />
+<figcaption>위성에서 본 중국의 판다 모양 태양광 발전소.<span class="credit">Planet Labs, <a href="https://commons.wikimedia.org/wiki/File:Panda_Solar_Station_SkySat.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 인도 (भारत)
 
 ### 법적 체계
@@ -88,6 +94,11 @@ RPO는 재생에너지 수요 창출을 위한 주요 규제 메커니즘이다.
 - **전력규제개정법 (2024년):** 전력규제법을 개정하여 자가발전 면허 면제 기준을 1MW에서 100MW로 인상함으로써 상업 및 산업 소비자가 NERSA(국가에너지규제기관) 면허 없이 대규모 태양광을 설치할 수 있도록 하고, 경쟁적 전력시장 운영자를 설립하였다.
 - **공정에너지전환파트너십(JETP, 2021년):** COP26에서 발표된, 프랑스, 독일, 영국, 미국, EU로부터의 USD 85억 규모 자금 지원 패키지로 남아공의 석탄 전환을 지원한다. JETP 투자 계획은 재생에너지 배치, 그린수소, 전기차 제조, 석탄 지역사회 전환을 다룬다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Jeffreys_Bay_Windfarm-001.JPG/1280px-Jeffreys_Bay_Windfarm-001.JPG" alt="남아공 REIPPPP로 조달된 제프리스베이 풍력단지." loading="lazy" />
+<figcaption>남아공 REIPPPP로 조달된 제프리스베이 풍력단지.<span class="credit">NJR ZA, <a href="https://commons.wikimedia.org/wiki/File:Jeffreys_Bay_Windfarm-001.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 #### 주요 과제
 
 Eskom의 재정 및 운영 위기(총 부채 약 ZAR 4,000억; 2023년 335일의 계획정전)는 기업과 가정이 정전을 완화하기 위해 옥상 태양광을 설치하면서 민간 재생에너지 도입의 주요 동인이 되었다. 전력규제개정법에 따른 Eskom의 3개 법인(발전, 송전, 배전)으로의 분리는 경쟁적 전력시장을 가능하게 하기 위한 것이다.
@@ -116,6 +127,11 @@ Eskom의 재정 및 운영 위기(총 부채 약 ZAR 4,000억; 2023년 335일의
 - **멕시코 -- 에너지전환법 (Ley de Transición Energética, LTE, 2015):** 청정에너지인증서(CELs) 및 2024년까지 청정에너지 35% 목표를 설정하였다. LTE는 국영 전력회사 CFE를 우선시하고 청정에너지 경매를 중단한 López Obrador 행정부(2018-2024)에 의해 약화되었으며, 이는 헌법적 도전으로 이어졌다.
 - **멕시코 -- 2021년 전력산업법 개혁:** AMLO의 개혁은 민간 재생에너지 발전사업자보다 CFE 급전을 우선시하여 기존 PPA 및 LTE를 위반하였다. 대법원(SCJN)은 2022년 여러 조항을 위헌으로 판결하였으나, 에너지 정책에 관한 행정부와 사법부 간 갈등은 2024년 헌법적 에너지 개혁까지 지속되었다.
 - **콜롬비아 -- Law 1715/2014:** 비전통적 재생에너지원(FNCER)에 대한 법적 체계를 수립하여 세금 인센티브(재생에너지 투자에 대한 소득세 50% 공제), 부가가치세 면제, 가속상각, 관세 면제를 제공한다. 이 법률은 특히 La Guajira(풍력) 및 카리브해 연안(태양광)에서 태양광 및 풍력 프로젝트 개발 붐을 이끌었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/81/Cachoeira_de_Paulo_Afonso.jpg" alt="브라질 대형 수력발전의 거점인 상프란시스쿠강 파울루아폰수 폭포." loading="lazy" />
+<figcaption>브라질 대형 수력발전의 거점인 상프란시스쿠강 파울루아폰수 폭포.<span class="credit">Maria Hsu, <a href="https://commons.wikimedia.org/wiki/File:Cachoeira_de_Paulo_Afonso.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 주요 발전 사항
 
@@ -146,6 +162,11 @@ Eskom의 재정 및 운영 위기(총 부채 약 ZAR 4,000억; 2023년 335일의
 - **필리핀 -- 녹색에너지경매프로그램 1차(2022년):** 에너지부가 태양광, 풍력, 바이오매스, 유입식 수력 2,000MW의 재생에너지 용량을 경매하였으며, 태양광이 PHP 3.3718/kWh(약 USD 0.06/kWh)의 사상 최저 FIT 동등 가격으로 다수를 차지하였다. 2차(2023년)에서는 추가 3,500MW가 경매되었다.
 - **인도네시아 -- 최초의 유틸리티 규모 수상 태양광:** 서부 자바의 Cirata 수상 태양광 프로젝트(145MW)는 Masdar(UAE) 및 PLN NP가 개발하여 2023년 가동 시 동남아시아 최대 수상 태양광 발전소가 되었다.
 - **필리핀 -- 재생에너지 비중:** 재생에너지는 2024년까지 필리핀 전력 발전믹스의 약 22%에 도달하였으며, 이는 지열(10.7%), 수력(8.2%), 태양광(2.4%), 풍력(1.2%)에 의해 주도되었으나 2030년 35% 목표에는 미달한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f4/COLLECTIE_TROPENMUSEUM_Bij_de_exploitatie_van_de_energiebronnen_van_de_vulkaan_Kawah_Kamodjang_stijgt_de_uit_waterdamp_betaande_gaskolom_boven_de_boonkruinen_uit_Oost-Java_TMnr_10004505.jpg" alt="자바섬 카모장 화산의 초기 지열 개발." loading="lazy" />
+<figcaption>자바섬 카모장 화산의 초기 지열 개발.<span class="credit">Lux Fotostudio / Tropenmuseum, <a href="https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Bij_de_exploitatie_van_de_energiebronnen_van_de_vulkaan_Kawah_Kamodjang_stijgt_de_uit_waterdamp_betaande_gaskolom_boven_de_boonkruinen_uit_Oost-Java_TMnr_10004505.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

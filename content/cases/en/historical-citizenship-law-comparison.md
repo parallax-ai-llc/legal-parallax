@@ -4,7 +4,8 @@ name: "Citizenship and Subject Status: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Constitutional Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/Caracalla.jpg"
+imageCredit: "The Metropolitan Museum of Art, <a href=\"https://commons.wikimedia.org/wiki/File:Caracalla.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Citizenship"
 lastUpdated: "2026-03-16"
@@ -55,6 +56,11 @@ The history of Roman citizenship is one of gradual expansion, from the exclusive
 
 Caracalla's Constitutio Antoniniana (212 CE), preserved fragmentarily in P.Giessen 40, extended Roman citizenship to virtually all free inhabitants of the Empire. The edict's motivations have been debated since Cassius Dio (78.9) attributed it to fiscal motives (expanding the tax base to include all citizens in inheritance taxes). Whatever the motivation, the legal effect was revolutionary: for the first time in history, a polity encompassing tens of millions of people across three continents shared a common legal status. The implications for private law were profound -- questions of applicable law (the coexistence of Roman ius civile with local customary laws) generated the complex jurisprudential problems addressed by the classical jurists and ultimately resolved in Justinian's codification.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Gie%C3%9Fen%2C_MS_Papyrus_Gissensis_40_Constitutio_Antoniniana_crop.jpg/1280px-Gie%C3%9Fen%2C_MS_Papyrus_Gissensis_40_Constitutio_Antoniniana_crop.jpg" alt="Papyrus Gissensis 40, preserving fragments of the Constitutio Antoniniana (212 CE), which extended citizenship to nearly all free inhabitants of the empire." loading="lazy" />
+<figcaption>Papyrus Gissensis 40, preserving fragments of the Constitutio Antoniniana (212 CE), which extended citizenship to nearly all free inhabitants of the empire.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Gie%C3%9Fen,_MS_Papyrus_Gissensis_40_Constitutio_Antoniniana_crop.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Freedmen and the Limits of Inclusion
 
 Roman law's treatment of freed slaves (libertini) illustrates both the inclusiveness and the limitations of the citizenship system. A slave manumitted by a Roman citizen according to proper legal forms (vindicta, census, or testament) became a Roman citizen, but carried the stain of servile origin. Freedmen could not hold magistracies or serve in the legions, and they owed ongoing obligations (operae) to their former masters (now their patroni). Their freeborn children (ingenui), however, suffered no legal disability, creating a mechanism for full integration within a single generation. The Lex Iunia Norbana (19 CE) created the intermediate status of Latini Iuniani for informally manumitted slaves, who received Latin rights but could not make wills -- a disability remedied only by subsequent formal manumission or special grant.
@@ -72,6 +78,11 @@ The Tang Code (唐律疏議, 653 CE) codified the distinction between "good peop
 The Chinese civil service examination system (科舉, keju), established in rudimentary form under the Sui dynasty (605 CE) and fully developed under the Tang and Song, created a distinctive form of functional citizenship. While all registered males of good status were theoretically eligible to sit for the examinations, success conferred a transformative change in legal and social status. The holder of the jinshi (進士, "presented scholar") degree gained exemption from corvée labor, immunity from corporal punishment, eligibility for official appointment, and social prestige comparable to European nobility.
 
 The Korean adaptation of this system under the Joseon dynasty (1392-1897) illustrates the intersection of examination meritocracy with hereditary status. The yangban (兩班, "two orders" -- civil and military officialdom) constituted a hereditary aristocratic class that monopolized access to the civil service examinations through educational advantages and legal restrictions. The sangmin (常民, commoners), chungin (中人, technical specialists), and cheonmin (賤民, base people including slaves, butchers, and entertainers) occupied descending positions in the legal hierarchy. The Gyeongguk Daejeon (經國大典, 1485) codified these status distinctions and their legal consequences, including differential criminal penalties, marriage restrictions, and access to official positions.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Xu_Yang_-_Examination_hall.jpg/1280px-Xu_Yang_-_Examination_hall.jpg" alt="An examination hall in Suzhou, detail of a scroll by the 18th-century court painter Xu Yang." loading="lazy" />
+<figcaption>An examination hall in Suzhou, detail of a scroll by the 18th-century court painter Xu Yang.<span class="credit">Xu Yang, <a href="https://commons.wikimedia.org/wiki/File:Xu_Yang_-_Examination_hall.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## Islamic Law
 
@@ -110,6 +121,11 @@ The institution of safe-conduct (salvus conductus, Geleit) provided temporary le
 The foundational case of English citizenship law is Calvin's Case (1608, 7 Co. Rep. 1a), in which the Court of Exchequer Chamber held that Robert Calvin, born in Scotland after the accession of James VI of Scotland to the English throne as James I, was a natural-born subject of the English Crown and therefore entitled to own land in England. Lord Chancellor Ellesmere and Sir Edward Coke, reporting the case, established several principles of lasting significance. First, subjectship was determined by birth within the king's dominions (ius soli), not by descent (ius sanguinis). Second, allegiance was owed to the king's natural person, not to the body politic or the kingdom. Third, the relationship of subject and sovereign was a "natural" relationship, arising from the law of nature rather than from positive law.
 
 The case also established the legal position of aliens. An alien born (alienigenus) could not own freehold land in England, could not inherit, could not bring real actions in the courts, and was subject to additional taxation. An alien friend (whose sovereign was at peace with England) could bring personal actions and engage in trade, while an alien enemy had no legal standing whatsoever.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b6/Edward_Coke.jpg" alt="Sir Edward Coke, whose report of Calvin's Case (1608) grounded English subjecthood in birth within the king's allegiance." loading="lazy" />
+<figcaption>Sir Edward Coke, whose report of Calvin's Case (1608) grounded English subjecthood in birth within the king's allegiance.<span class="credit">Gilbert Jackson, <a href="https://commons.wikimedia.org/wiki/File:Edward_Coke.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Denization and Naturalization
 

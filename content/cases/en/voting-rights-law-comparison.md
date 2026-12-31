@@ -4,7 +4,8 @@ name: "Voting Rights: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Electoral Law", "Democratic Governance"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Korean_5th_local_election_ballot_paper_with_envelope_-_Muju_na.jpg/1280px-Korean_5th_local_election_ballot_paper_with_envelope_-_Muju_na.jpg"
+imageCredit: "Ha98574 (Min's), <a href=\"https://commons.wikimedia.org/wiki/File:Korean_5th_local_election_ballot_paper_with_envelope_-_Muju_na.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Suffrage"
 lastUpdated: "2026-03-11"
@@ -51,6 +52,11 @@ South Korea uses a parallel mixed system for National Assembly elections. Of 300
 
 **Malapportionment (2014헌마189, 2014):** The Constitutional Court ruled that the population deviation between the largest and smallest electoral districts must not exceed 2:1 (previously 3:1), requiring redistricting before the 2016 general election. This decision significantly reduced urban-rural representational disparities.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="Main building of the Constitutional Court of Korea" loading="lazy" />
+<figcaption>The Constitutional Court of Korea, which has repeatedly struck down malapportioned electoral districts.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **Overseas Voting (2007헌마1083, 2007):** The Court declared the denial of absentee voting rights to overseas Korean citizens unconstitutional, leading to the 2009 amendment enabling overseas voting beginning with the 2012 presidential election.
 
 ## United States
@@ -71,6 +77,11 @@ The Constitution addresses voting rights through multiple amendments:
 The VRA, signed by President Lyndon B. Johnson on August 6, 1965, is the most significant piece of voting rights legislation in U.S. history. Key provisions include:
 
 **Section 2:** Prohibits voting practices or procedures that discriminate on the basis of race, color, or membership in a language minority group. Applies nationwide.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Lyndon_Johnson_and_Martin_Luther_King%2C_Jr._-_Voting_Rights_Act.jpg/1280px-Lyndon_Johnson_and_Martin_Luther_King%2C_Jr._-_Voting_Rights_Act.jpg" alt="President Lyndon B. Johnson and Martin Luther King Jr. at the signing of the Voting Rights Act" loading="lazy" />
+<figcaption>President Johnson and Martin Luther King Jr. at the signing of the Voting Rights Act on August 6, 1965.<span class="credit">Yoichi Okamoto, <a href="https://commons.wikimedia.org/wiki/File:Lyndon_Johnson_and_Martin_Luther_King,_Jr._-_Voting_Rights_Act.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Section 5 (Preclearance):** Required covered jurisdictions (primarily in the South) to obtain federal approval before changing voting practices. Effectively invalidated by the Supreme Court's decision in Shelby County v. Holder, 570 U.S. 529 (2013), which struck down the coverage formula of Section 4(b) as based on outdated data.
 
@@ -94,6 +105,11 @@ Article 38(1) of the Basic Law provides: "Members of the German Bundestag shall 
 
 Germany's mixed-member proportional (MMP) system combines single-member constituency elections (Erststimme, first vote) with proportional representation through party lists (Zweitstimme, second vote). The system is designed to produce a Bundestag that accurately reflects the parties' share of the second vote while maintaining the constituency link of the first vote.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1a/Stimmzettel_Bundestagswahl_2021_Wahlkreis_229_Passau.jpg" alt="Ballot paper for the 2021 Bundestag election in Passau" loading="lazy" />
+<figcaption>A 2021 Bundestag ballot: the first vote (left) for a constituency candidate, the second vote (right) for a party list.<span class="credit">Der rausch, <a href="https://commons.wikimedia.org/wiki/File:Stimmzettel_Bundestagswahl_2021_Wahlkreis_229_Passau.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 2023 Electoral Reform
 
 The Federal Electoral Act (Bundeswahlgesetz) was comprehensively reformed in March 2023 to address the problem of Überhangmandate (overhang seats) and Ausgleichsmandate (compensatory seats) that had inflated the Bundestag to 736 members in 2021 (far exceeding the nominal size of 598). The reform establishes a fixed Bundestag size of 630 seats and eliminates overhang mandates by awarding constituency seats to parties only up to their proportional entitlement, with the Federal Constitutional Court upholding the core of the reform in its July 2024 decision while striking down the elimination of the basic mandate clause (Grundmandatsklausel).
@@ -115,6 +131,11 @@ Article 3 of Protocol No. 1 provides: "The High Contracting Parties undertake to
 ### Key ECHR Jurisprudence
 
 **Mathieu-Mohin and Clerfayt v. Belgium (Application No. 9267/81, 1987):** The Court established that Article 3 of Protocol 1 guarantees individual subjective rights, including the right to vote and the right to stand for election, not merely institutional obligations on states.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>The European Court of Human Rights, which held blanket prisoner voting bans incompatible with Protocol 1, Article 3 in Hirst v. United Kingdom (No. 2).<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Hirst v. United Kingdom (No. 2) (Application No. 74025/01, Grand Chamber, 2005):** The Grand Chamber held that the UK's blanket ban on prisoner voting violated Article 3 of Protocol 1, finding that a general, automatic, and indiscriminate restriction on a vitally important Convention right was disproportionate. The UK's protracted non-compliance with this judgment became a major point of contention between the UK and the Council of Europe.
 

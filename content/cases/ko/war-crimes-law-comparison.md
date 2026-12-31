@@ -4,7 +4,8 @@ name: "전쟁범죄: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["국제법", "형법", "인도주의법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/International_Criminal_Court_building_%282019%29_in_The_Hague_01.jpg/1280px-International_Criminal_Court_building_%282019%29_in_The_Hague_01.jpg"
+imageCredit: "OSeveno, <a href=\"https://commons.wikimedia.org/wiki/File:International_Criminal_Court_building_(2019)_in_The_Hague_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/War_crime"
 lastUpdated: "2026-03-11"
@@ -13,6 +14,11 @@ lastUpdated: "2026-03-11"
 ## 요약
 
 전쟁범죄 — 개인의 형사책임을 수반하는 무력 충돌의 법률 및 관습에 대한 중대한 위반 — 는 국내 형법과 국제공법의 교차점에서 독특한 위치를 차지한다. 전쟁범죄를 기소할 법적 의무는 196개 당사국에 중대한 위반 혐의자를 수색, 기소 또는 인도할 의무를 부과하는 1949년 제네바 협약에서 비롯된다. 2002년 7월 1일에 발효된 국제형사재판소 로마규정(1998년)은 제8조에서 전쟁범죄를 성문화하고 보충성의 원칙을 확립하였다: ICC는 국내 법원이 기소할 의사가 없거나 진정으로 기소할 수 없는 경우에만 관할권을 행사한다. 이 체계는 국내 법체계에 일차적 책임을 부여하며, 각국이 이 책임을 이행하는 방식은 상당히 다르다. 한국은 2007년에 국제형사재판소 관할 범죄의 처벌 등에 관한 법률을 제정하여, 사형을 포함한 형벌로 로마규정 범죄를 국내법에 편입하였다. 로마규정 당사국이 아닌 미국은 주로 1996년 전쟁범죄법(18 U.S.C. Section 2441)과 통일군사재판법(UCMJ)에 의존하여 전쟁범죄를 기소하며, 관할권은 미국 국민 또는 군대 구성원이 관련된 범죄에 한정된다. 독일의 국제형법전(VStGB)은 2002년에 제정되고 2024년에 대폭 개정되어, 집단학살, 인도에 반한 죄, 전쟁범죄에 대한 순수한 보편적 관할권을 확립하여 독일을 국제형법 집행에서 가장 활발한 국가 중 하나로 만들었다. 유럽인권협약(ECHR)은 전쟁범죄 자체를 범죄화하지 않으나, 제7조(죄형법정주의)와 제3조(고문 금지)를 통해 기소에 영향을 미치며, EU의 제도적 체계 — Council Decision 2003/335/JHA와 Eurojust가 조율하는 EU 집단학살 네트워크를 포함 — 는 국제범죄의 수사 및 기소에 있어 국경 간 협력을 촉진한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Original_Geneva_Conventions.jpg/1280px-Original_Geneva_Conventions.jpg" alt="1864년 제네바 협약 원본 복제본" loading="lazy" />
+<figcaption>1864년 제1차 제네바 협약 복제본. 중대한 위반 혐의자를 기소하거나 인도할 의무를 규정한 1949년 4개 제네바 협약의 전신이다.<span class="credit">Kevin Quinn, Ohio, US, <a href="https://commons.wikimedia.org/wiki/File:Original_Geneva_Conventions.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 비교표
 
@@ -63,6 +69,11 @@ ICC 범죄법은 집단학살(제8조), 인도에 반한 죄(제9조), 전쟁범
 **베트남전 행위:** 1964년부터 1973년까지 한국은 약 35만 명의 병력을 남베트남에 파병하였다. 한국군은 빈따이, 빈안, 빈화, 하미 등의 마을에서 45건 이상의 사건에서 약 9,000명의 민간인 사상자를 낸 학살을 자행한 혐의가 있다. 2023년 2월, 한국 법원은 국가 차원에서 최초로 한국군의 베트남전 민간인 학살을 인정하고, 베트남인 생존자에게 정부가 배상금을 지급하도록 명하였다. 한국 정부는 이러한 사건들에 대해 공식적으로 인정하거나 사과하지 않았다.
 
 **시민법정 (2018년):** 2018년, 시민사회단체에 의해 서울에서 한국군의 베트남전 전쟁범죄에 관한 시민법정이 개최되었으나, 법적 구속력은 없었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Railroad_bridge_at_No_Gun_Ri%2C_South_Korea.jpg/1280px-Railroad_bridge_at_No_Gun_Ri%2C_South_Korea.jpg" alt="충북 영동 노근리 철교" loading="lazy" />
+<figcaption>1950년 7월 미군이 피란민을 살해한 노근리 쌍굴다리. 이 사건은 1999년 AP 통신 보도 이후에야 조사가 이루어졌다.<span class="credit">Charles J. Hanley, <a href="https://commons.wikimedia.org/wiki/File:Railroad_bridge_at_No_Gun_Ri,_South_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 제도적 체계
 
@@ -194,6 +205,11 @@ UCMJ(10 U.S.C. Chapter 47)는 미국 전쟁범죄 기소의 대다수가 이루�
 
 연방검찰총장(GBA)은 VStGB 범죄에 대한 전속 관할권을 가진다. GBA 내에 전문 부서가 국제형법 사건을 처리한다. 독일 연방범죄수사청(Bundeskriminalamt, BKA)은 전담 부서 — 전쟁범죄 대응 중앙사무소(ZBKV) — 를 운영하여 수사를 수행한다. 독일은 EU 집단학살 네트워크에 적극 참여하고 시리아를 위한 국제적·공정·독립적 메커니즘(IIIM)을 포함한 국제 수사 메커니즘과 협력한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Generalbundesanwaltschaft1.JPG/1280px-Generalbundesanwaltschaft1.JPG" alt="카를스루에의 독일 연방검찰청" loading="lazy" />
+<figcaption>국제형법전(VStGB) 범죄에 대한 전속 관할권을 가진 카를스루에의 연방검찰청(GBA).<span class="credit">Voskos, <a href="https://commons.wikimedia.org/wiki/File:Generalbundesanwaltschaft1.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### 유럽인권협약
@@ -214,6 +230,11 @@ ECHR은 전쟁범죄를 직접 정의하거나 범죄화하지 않는다. 전쟁
 
 협약 당사국의 국내 법원에서 재판을 받는 전쟁범죄 피고인은 무죄 추정, 증인 심문권, 변호 준비를 위한 적절한 시간과 편의를 포함한 제6조의 전면적 보호를 받을 권리가 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Interior_of_Courtroom_600_-_Palace_of_Justice_-_Where_Nuremberg_Trials_Were_Held_-_Nuremberg-Nurnberg_-_Germany_-_01.jpg/1280px-Interior_of_Courtroom_600_-_Palace_of_Justice_-_Where_Nuremberg_Trials_Were_Held_-_Nuremberg-Nurnberg_-_Germany_-_01.jpg" alt="뉘른베르크 법원 600호 법정" loading="lazy" />
+<figcaption>1945~46년 국제군사재판소가 나치 지도부를 재판한 뉘른베르크 법원 600호 법정. 협약 제7조 제2항은 이러한 기소를 보호하기 위해 마련되었다.<span class="credit">Adam Jones, Ph.D., <a href="https://commons.wikimedia.org/wiki/File:Interior_of_Courtroom_600_-_Palace_of_Justice_-_Where_Nuremberg_Trials_Were_Held_-_Nuremberg-Nurnberg_-_Germany_-_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 주요 ECHR 판례
 
 **Kononov v. Latvia (대재판부, 2010년):** 전 소련 적색 빨치산 Vassili Kononov는 1944년에 저지른 전쟁범죄 — 구체적으로 마지에 바티 마을에 대한 응징 작전 지휘로 임산부를 포함한 9명의 마을 주민이 살해된 사건 — 로 라트비아 법원에서 유죄판결을 받았다. 그는 자신의 행위가 1944년 당시 적용 가능한 법률상 전쟁범죄를 구성하지 않는다고 주장하며 제7조에 따라 이의를 제기하였다. 소법정은 처음에 4대 3으로 제7조 위반을 인정하였으나(2008년), 대재판부는 14대 3으로 이를 번복하여, 1907년 헤이그 규칙과 전투원과 민간인 간의 구별 원칙을 포함한 1944년 당시 적용 가능한 전쟁의 법률 및 관습이 유죄판결에 충분히 명확한 법적 근거를 제공한다고 판시하였다. 재판소는 살해된 마을 주민이 민간인이었으며 그들의 처형이 당시 국제법상 전쟁범죄를 구성한다고 강조하였다.
@@ -223,6 +244,11 @@ ECHR은 전쟁범죄를 직접 정의하거나 범죄화하지 않는다. 전쟁
 **Streletz, Kessler and Krenz v. Germany (대재판부, 2001년):** 독일민주공화국의 전 고위 관료들이 베를린 장벽에서의 "사살 정책"에서의 역할로 유죄판결을 받았다. 재판소는 제7조 위반이 없다고 판단하며, 신청인들이 국내법이 허용하는 것처럼 보였음에도 불구하고 자신들의 행위가 국제법상 범죄로 간주될 것을 합리적으로 예견할 수 있었다고 판시하였다.
 
 **Janowiec and Others v. Russia (대재판부, 2013년):** 1940년 카틴 학살과 러시아의 절차적 의무에 관한 사건에서, 재판소는 잠재적 전쟁범죄를 조사할 의무를 다루면서, 해당 사건이 재판소의 시간적 관할권 밖에 있음을 확인하면서도 효과적 조사의 원칙에 관여하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>Kononov v. Latvia, Janowiec v. Russia 사건을 판단한 스트라스부르의 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU의 법적 및 제도적 체계
 

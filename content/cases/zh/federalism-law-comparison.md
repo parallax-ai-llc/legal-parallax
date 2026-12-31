@@ -4,7 +4,8 @@ name: "联邦制与单一制国家：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["宪法", "政府结构", "权力下放"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Exterior_of_the_Independence_Hall%2C_Aug_2019.jpg/1280px-Exterior_of_the_Independence_Hall%2C_Aug_2019.jpg"
+imageCredit: "Mys 721tx, <a href=\"https://commons.wikimedia.org/wiki/File:Exterior_of_the_Independence_Hall,_Aug_2019.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Federalism"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ lastUpdated: "2026-03-11"
 
 《地方自治法》（지방자치법）于2022年1月13日进行了全面修订。主要改革包括扩大地方立法权范围、加强地方议会的监督权力以及引入地方自治监察官制度。《地方自治分权及地区均衡发展特别法》（지방자치분권 및 지역균형발전에 관한 특별법，2022年）建立了将中央政府职能移交给地方政府和促进地区均衡发展的框架。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Government_Complex_Sejong_20190611_Main_Entrance.jpg/1280px-Government_Complex_Sejong_20190611_Main_Entrance.jpg" alt="为将中央部委迁出首尔而建的世宗政府综合大楼" loading="lazy" />
+<figcaption>为将中央部委迁出首尔而建的世宗政府综合大楼<span class="credit">Youngjin, <a href="https://commons.wikimedia.org/wiki/File:Government_Complex_Sejong_20190611_Main_Entrance.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 尽管进行了这些改革，韩国的财政结构仍然高度集中。地方政府约60%的收入依赖中央政府转移支付，地方征税权范围仍然有限。国税厅（국세청）征收约78%的政府税收总额，地方税仅占约22%。
 
 ## 美国
@@ -88,6 +94,11 @@ lastUpdated: "2026-03-11"
 | United States v. Morrison | 2000 | VAWA民事救济超越商业权力 | 持续限制 |
 | Gonzales v. Raich | 2005 | 联邦对自种大麻的管制在商业权力下有效 | 广义解读延续 |
 | NFIB v. Sebelius | 2012 | 个人强制令超越商业权力（但作为税收有效） | 商业权力新限制 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="位于华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>位于华盛顿特区的美国最高法院大楼<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 合作联邦制
 
@@ -125,6 +136,11 @@ lastUpdated: "2026-03-11"
 
 联邦参议院由各州政府成员组成，根据人口每州获得三至六票。与美国参议院不同，联邦参议院成员不是选举产生的，而是作为各州政府的代表。每个州必须统一投票。涉及州利益的立法（Zustimmungsgesetze）需要联邦参议院同意，它也可以对其他立法提出异议（Einspruchsgesetze），但此类异议可被联邦议院推翻。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/20220811_Bundesrat_building_01.jpg/1280px-20220811_Bundesrat_building_01.jpg" alt="各州参与联邦立法的柏林联邦参议院大楼" loading="lazy" />
+<figcaption>各州参与联邦立法的柏林联邦参议院大楼<span class="credit">Flocci Nivis, <a href="https://commons.wikimedia.org/wiki/File:20220811_Bundesrat_building_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权公约与欧盟
 
 ### 欧盟权限原则
@@ -148,6 +164,11 @@ lastUpdated: "2026-03-11"
 ### 《欧洲地方自治宪章》
 
 欧洲委员会的《欧洲地方自治宪章》（CETS No. 122, 1985），已获全部46个欧洲委员会成员国批准，确立了地方自治的最低标准，包括：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="欧洲委员会总部所在的斯特拉斯堡欧洲宫" loading="lazy" />
+<figcaption>欧洲委员会总部所在的斯特拉斯堡欧洲宫<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 - 第2条：地方自治原则应在国内法中予以承认，在可行的情况下在宪法中予以承认。
 - 第3条：地方自治是指地方当局在自己负责下并为当地居民利益，规范和管理公共事务中相当份额的权利和能力。

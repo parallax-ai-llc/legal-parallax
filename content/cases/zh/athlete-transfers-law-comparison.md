@@ -4,7 +4,8 @@ name: "运动员转会：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["体育法", "劳动法", "合同法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/FIFA-Headquarter.jpg/1280px-FIFA-Headquarter.jpg"
+imageCredit: "MCaviglia digimen.ch, <a href=\"https://commons.wikimedia.org/wiki/File:FIFA-Headquarter.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Transfer_(association_football)"
 lastUpdated: "2026-03-11"
@@ -48,6 +49,11 @@ lastUpdated: "2026-03-11"
 
 美国运营着与世界其他地区根本不同的运动员转会制度，建立在集体谈判而非管理机构规则之上。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1a/Curt_Flood_1957.png" alt="1957年的柯特·弗勒德；他对棒球保留条款的挑战以“弗勒德诉库恩案”（1972年）诉至最高法院。" loading="lazy" />
+<figcaption>1957年的柯特·弗勒德；他对棒球保留条款的挑战以“弗勒德诉库恩案”（1972年）诉至最高法院。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Curt_Flood_1957.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **集体谈判协议（CBAs）：** 四大联赛中球员流动规则均由联盟（管理层）和球员工会（劳方）通过集体谈判协商：
 
 | 联盟 | 关键流动条款 |
@@ -75,6 +81,11 @@ lastUpdated: "2026-03-11"
 
 德国职业足球在Bosman裁决后受欧盟法律实质性影响的FIFA/UEFA监管框架内运作。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Signal_iduna_park_stadium_dortmund_2.jpg/1280px-Signal_iduna_park_stadium_dortmund_2.jpg" alt="多特蒙德的西格纳伊度纳公园球场；根据德甲“50+1”规则，会员协会保留对俱乐部的表决控制权。" loading="lazy" />
+<figcaption>多特蒙德的西格纳伊度纳公园球场；根据德甲“50+1”规则，会员协会保留对俱乐部的表决控制权。<span class="credit">Arne Müseler / www.arne-mueseler.com, <a href="https://commons.wikimedia.org/wiki/File:Signal_iduna_park_stadium_dortmund_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **Bosman对德国足球的影响：** 1995年CJEU在Bosman (C-415/93)案中的裁决对德国足球产生了变革性影响：废除了合同到期欧盟球员的转会费，从根本上改变了球员培养的经济学；取消了欧盟/EEA公民的国籍配额，使欧盟球员可以不受限制地流动；导致德甲外援比例大幅上升（从Bosman前约25%到2020年代超过50%）。
 
 **劳动法交叉：** 德国职业足球运动员受德国劳动法保护。《非全日制和定期就业法》（Teilzeit- und Befristungsgesetz, TzBfG）一般将定期劳动合同限制在最长两年。然而，联邦劳动法院（Bundesarbeitsgericht, BAG）承认了职业运动员的特定例外，裁定职业体育的性质（身体衰退、成绩不确定性）为该运动中惯常期限的定期合同（通常2-5年）提供了客观正当化理由。BAG, 7 AZR 312/10, February 16, 2012。
@@ -88,6 +99,11 @@ DFL的"50+1规则"要求母足球俱乐部保留其商业实体中的多数投�
 ### CJEU里程碑案例
 
 **Bosman (C-415/93, 1995)：** CJEU裁定(1)合同到期欧盟球员的转会费违反TFEU第45条（劳动者自由流动），(2)俱乐部赛事中欧盟公民的国籍配额违反同一条款。该裁决从根本上重塑了全球职业足球。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="位于卢森堡的欧盟法院。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Olympique Lyonnais v. Bernard (C-325/08, 2010)：** CJEU裁定要求球员因拒绝与培训他的俱乐部签署职业合同而支付损害赔偿构成对自由流动的限制。但法院承认鼓励招募和培训年轻球员的目标是合法的，相称的补偿制度（而非惩罚性赔偿）可以获得正当化。
 

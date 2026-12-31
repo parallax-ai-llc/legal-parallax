@@ -4,7 +4,8 @@ name: "数据保护：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["科技法", "隐私法", "信息治理"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg"
+imageCredit: "FrDr, <a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Information_privacy"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ lastUpdated: "2026-03-11"
 
 值得注意的执法行动包括对主要科技公司因同意机制不完善和未经授权的数据共享处以罚款。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Government_Complex_Seoul_Main_Building.jpg/1280px-Government_Complex_Seoul_Main_Building.jpg" alt="个人信息保护委员会所在的政府首尔办公楼" loading="lazy" />
+<figcaption>个人信息保护委员会所在的政府首尔办公楼<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Government_Complex_Seoul_Main_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 欧盟充分性认定
 
 2021年12月17日，欧盟委员会根据GDPR第45条对韩国作出充分性认定，认可韩国为个人数据提供了充分的保护水平。该认定促进了欧盟与韩国之间的数据流通，无需额外保障措施。充分性认定基于PIPA的综合框架、PIPC的独立性以及韩国当局提供的补充保障。
@@ -102,6 +108,11 @@ lastUpdated: "2026-03-11"
 
 联邦贸易委员会根据《联邦贸易委员会法》第5条（不公平或欺骗性行为）行使事实上的数据保护权力。主要执法行动包括2019年对Facebook/Meta处以50亿美元罚款以及对Google、Amazon和其他科技公司的重大执法行动。联邦贸易委员会已提出全面的隐私规则制定（2022年高级拟议规则制定通知）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Federal_Trade_Commission_Building.jpg/1280px-Federal_Trade_Commission_Building.jpg" alt="位于华盛顿特区的美国联邦贸易委员会（FTC）大楼" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦贸易委员会（FTC）大楼<span class="credit">Carol M. Highsmith, <a href="https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -134,6 +145,11 @@ BDSG第26条为员工数据处理（Beschäftigtendatenschutz）提供了具体�
 
 欧盟法院在Schrems I（C-362/14，2015年）和Schrems II（C-311/18，2020年）中的裁决——均源于就Facebook将欧盟数据传输至美国向爱尔兰数据保护局提出的投诉——从根本上重塑了跨大西洋数据流。Schrems II废止了欧美隐私盾框架，认定美国监控法律（特别是FISA第702条和第12333号行政命令）未提供充分保护。这导致了欧美数据隐私框架的建立（2023年7月通过），该框架基于第14086号行政命令设立了数据保护审查法院。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/2015_Max_Schrems_%2817227117226%29_%28cropped%29.jpg/1280px-2015_Max_Schrems_%2817227117226%29_%28cropped%29.jpg" alt="促使欧盟法院宣告“安全港”（2015年）和“隐私盾”（2020年）无效的奥地利隐私活动人士马克斯·施雷姆斯" loading="lazy" />
+<figcaption>促使欧盟法院宣告“安全港”（2015年）和“隐私盾”（2020年）无效的奥地利隐私活动人士马克斯·施雷姆斯<span class="credit">Eleleleven from Bielefeld, Deutschland, <a href="https://commons.wikimedia.org/wiki/File:2015_Max_Schrems_(17227117226)_(cropped).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院与欧盟
 
 ### GDPR（Regulation 2016/679）
@@ -157,6 +173,11 @@ GDPR于2018年5月25日生效，是世界上最具影响力的数据保护法律
 **Big Brother Watch等诉联合王国（大审判庭，2021年）：** 法院认定英国的大规模拦截制度（爱德华·斯诺登揭露的GCHQ/NSA项目）违反了第8条和第10条，为大规模监控项目的授权、监督和保障确立了详细要求。
 
 **Barbulescu诉罗马尼亚（大审判庭，2017年）：** 法院认定雇主在未充分通知的情况下监控员工的个人通信违反了第8条，确立了第8条保护工作场所通信隐私。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 欧美数据隐私框架
 

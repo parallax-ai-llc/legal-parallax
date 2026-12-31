@@ -4,7 +4,8 @@ name: "구상과 면책: 관할권별 비교"
 date: "2026-03-16"
 nationality: "국제"
 occupation: ["법률 분석", "비교법", "불법행위법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg"
+imageCredit: "Gerd Eichmann, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Contribution_(law)"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 한국의 구상과 면책에 대한 접근은 민법의 공동불법행위 책임 및 연대채무에 관한 규정에 기초하며, 사법적 발전이 법률 체계의 공백을 메운다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원 청사" loading="lazy" />
+<figcaption>한국의 구상 법리는 민법의 공동불법행위 책임 규정에 기초하며, 대법원 판례가 법률의 공백을 메우고 있다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **민법 제760조 -- 공동불법행위 책임 (공동불법행위):** 제760조 제1항은 "수인이 공동의 불법행위로 타인에게 손해를 가한 때에는 연대하여 그 손해를 배상할 책임이 있다"고 규정한다. 제760조 제2항은 교사자와 방조자에게 공동 책임을 확장한다. 제760조 제3항은 수인의 경합적 불법행위자 중 어느 자가 실제 원인인지 확인할 수 없는 경우 공동 책임의 추정을 확립한다.
 
@@ -80,6 +86,11 @@ lastUpdated: "2026-03-16"
 
 **McDermott, Inc. v. AmClyde, 511 U.S. 202 (1994):** 대법원은 화해한 불법행위자와 화해하지 않은 불법행위자가 있는 해사 사건에서, 화해 공제에 대한 비례적 분담 접근이 공정성의 이익에 가장 잘 부합하며, 화해하지 않은 피고는 판결의 자신의 비례적 분담에 대해서만 책임을 진다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>미국 연방대법원은 McDermott, Inc. v. AmClyde 판결(1994)에서 해사 사건의 화해금 공제에 비례분담 방식을 채택했다.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Knabe v. National Supply Division, 592 F.2d 841 (5th Cir. 1979):** 제조물 책임에서 비교 구상 원칙을 적용하여, 구상 분담이 균등 분할이 아닌 상대적 과실에 기초해야 한다고 판시하였다.
 
 **Weyerhaeuser Co. v. Commercial Union Insurance Co., 142 Wash. 2d 654 (2000):** 계약상 면책 해석에 대한 현대적 접근의 예시로, 피면책자 자신의 과실에 대한 책임을 이전하기 위해 명확하고 모호하지 않은 문언을 요구하였다.
@@ -87,6 +98,11 @@ lastUpdated: "2026-03-16"
 ### 연방 법률상 구상
 
 여러 연방 법률이 특정 구상 체계를 창설한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Wade_%28ABM%29_Superfund_Site.jpg/1280px-Wade_%28ABM%29_Superfund_Site.jpg" alt="펜실베이니아주 체스터의 웨이드(ABM) 슈퍼펀드 부지" loading="lazy" />
+<figcaption>CERCLA 제113조(f)는 펜실베이니아주 체스터의 이 부지와 같은 슈퍼펀드 부지의 정화비용 책임자들에게 형평적 요소에 따라 배분되는 구상청구권을 부여한다.<span class="credit">Dwkaminski, <a href="https://commons.wikimedia.org/wiki/File:Wade_(ABM)_Superfund_Site.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **CERCLA 제113조(f)(1) (42 U.S.C. Section 9613(f)(1)):** 환경 오염 정화 비용에 대해 책임이 있는 당사자 간의 구상권을 제공하며, 형평 요소에 기초한 배분을 한다.
 - **증권거래법 제11조(f) (15 U.S.C. Section 77k(f)):** 증권 등록신고서의 중대한 허위 진술에 대해 제11조에 따라 책임이 있는 자 간의 구상을 규정한다.

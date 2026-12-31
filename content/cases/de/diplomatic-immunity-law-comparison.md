@@ -4,7 +4,8 @@ name: "Diplomatische Immunität: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Völkerrecht", "Diplomatische Beziehungen", "Staatenimmunität"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/CD_diplomatic_license_plate_on_a_car.jpg/1280px-CD_diplomatic_license_plate_on_a_car.jpg"
+imageCredit: "Ivan Radic, <a href=\"https://commons.wikimedia.org/wiki/File:CD_diplomatic_license_plate_on_a_car.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Diplomatic_immunity"
 lastUpdated: "2026-03-11"
@@ -94,6 +95,11 @@ Deutschland ratifizierte das WÜD am 11. November 1964 und setzt die diplomatisc
 
 **Parallele zur libyschen Botschaftsbelagerung:** Deutschland hat sich mit Vorfällen befasst, die diplomatische Räumlichkeiten betrafen, und dabei den WÜD-Grundsatz der Unverletzlichkeit der Missionsräumlichkeiten nach Artikel 22 angewandt.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Kleiner_Tiergarten_von_oben.jpg" alt="Der Kleine Tiergarten in Berlin-Moabit, Schauplatz des Tiergartenmords von 2019" loading="lazy" />
+<figcaption>Der Kleine Tiergarten in Berlin-Moabit, Schauplatz des Tiergartenmords von 2019<span class="credit">Maria Krüger, <a href="https://commons.wikimedia.org/wiki/File:Kleiner_Tiergarten_von_oben.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
+
 ### Arbeitsrechtliche Streitigkeiten und EMRK
 
 Deutsche Arbeitsgerichte haben sich mit der Frage der diplomatischen Immunität bei arbeitsrechtlichen Streitigkeiten von lokal angestelltem Personal ausländischer Botschaften auseinandergesetzt. Im Anschluss an die EGMR-Entscheidungen in Cudak gegen Litauen und Sabeh El Leil gegen Frankreich haben deutsche Gerichte zunehmend anerkannt, dass eine pauschale Immunität in Beschäftigungsangelegenheiten möglicherweise mit Artikel 6 EMRK unvereinbar ist. Das Bundesarbeitsgericht hat eine restriktive Auslegung der Immunität in Beschäftigungssachen mit nicht-diplomatischen Funktionen angewandt.
@@ -113,6 +119,11 @@ Deutsche Arbeitsgerichte haben sich mit der Frage der diplomatischen Immunität 
 
 Das WÜD (1961) und das WÜK (1963) bilden den primären völkerrechtlichen Rahmen für die diplomatische Immunität. Wichtige WÜD-Bestimmungen umfassen: Artikel 22 (Unverletzlichkeit der Missionsräumlichkeiten), Artikel 29 (Unverletzlichkeit der Person des diplomatischen Vertreters), Artikel 31 (Immunität von der Straf-, Zivil- und Verwaltungsgerichtsbarkeit), Artikel 32 (Verzicht auf die Immunität durch den Entsendestaat) und Artikel 41 (Verpflichtung der Diplomaten, die Gesetze des Empfangsstaates zu achten).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Vienna_Convention_on_Diplomatic_Relations.png/1280px-Vienna_Convention_on_Diplomatic_Relations.png" alt="Vertragsstaaten des Wiener Übereinkommens über diplomatische Beziehungen (1961)" loading="lazy" />
+<figcaption>Vertragsstaaten des Wiener Übereinkommens über diplomatische Beziehungen (1961)<span class="credit">Alinor ( talk ), <a href="https://commons.wikimedia.org/wiki/File:Vienna_Convention_on_Diplomatic_Relations.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Europäischer Gerichtshof für Menschenrechte
 
 Der EGMR hat eine bedeutende Rechtsprechung zum Verhältnis zwischen diplomatischer Immunität und Zugang zur Justiz nach Artikel 6 EMRK entwickelt.
@@ -122,6 +133,11 @@ Der EGMR hat eine bedeutende Rechtsprechung zum Verhältnis zwischen diplomatisc
 **Sabeh El Leil gegen Frankreich (Beschwerde Nr. 34869/05, Urteil der Großen Kammer vom 29. Juni 2011):** Die Große Kammer stellte einen Verstoß gegen Artikel 6 Absatz 1 fest, als französische Gerichte die Zuständigkeit für eine Beschäftigungsklage des ehemaligen Chefbuchhalters der kuwaitischen Botschaft in Paris ablehnten. Der Gerichtshof bekräftigte, dass arbeitsrechtliche Streitigkeiten mit lokal angestelltem Botschaftspersonal in nicht-diplomatischen Funktionen generell nicht durch Immunität ausgeschlossen sein sollten.
 
 **Radunović und andere gegen Montenegro (Beschwerden Nr. 45197/13, 53000/13 und 73404/13, Urteil vom 25. Oktober 2016):** Der Gerichtshof bestätigte den Cudak/Sabeh El Leil-Ansatz und stellte einen Verstoß fest, als montenegrinische Gerichte Beschäftigungsklagen lokalen Botschaftspersonals aus Immunitätsgründen abwiesen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU-Vorrechte und -Immunitäten
 

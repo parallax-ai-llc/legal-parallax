@@ -4,7 +4,8 @@ name: "国家承継：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "国際法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg"
+imageCredit: "Unknown photographer, Reproduction by Lear 21 at English Wikipedia., <a href=\"https://commons.wikimedia.org/wiki/File:West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Succession_of_states"
 lastUpdated: "2026-03-16"
@@ -92,6 +93,11 @@ Restatement (Third) of the Foreign Relations Law of the United States（1987年�
 
 1990年10月3日のドイツ再統一は、冷戦後における最も重要かつ詳細に記録された国家承継事例を構成する。このプロセスは三つの相互に連関する法的文書を通じて達成された：通貨・経済・社会同盟設立条約（Staatsvertrag、1990年5月18日）、統一条約（Einigungsvertrag、1990年8月31日）、およびドイツに関する最終規定条約（2プラス4条約、1990年9月12日）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/00/Bundesarchiv_Bild_183-1990-0831-031%2C_Berlin%2C_Einigungsvertrag%2C_Sch%C3%A4uble%2C_Krause.jpg" alt="1990年8月31日、ベルリンで統一条約に署名するヴォルフガング・ショイブレとギュンター・クラウゼ。" loading="lazy" />
+<figcaption>1990年8月31日、ベルリンで統一条約に署名するヴォルフガング・ショイブレとギュンター・クラウゼ。<span class="credit">Bernd Settnik, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1990-0831-031,_Berlin,_Einigungsvertrag,_Sch%C3%A4uble,_Krause.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 選択されたメカニズム――基本法第23条（1990年以前の版）に基づくGDRのFRGへの加入――は、FRGが継続国として扱われ、GDRが既存の連邦共和国に吸収された解消体とされることを意味した。これは条約承継に関して深遠な帰結をもたらした：FRGの条約は拡大された領域に自動的に適用され続けた一方、GDRの条約は見直し、再交渉、または終了の対象となった。
 
 ### 実務における条約承継
@@ -128,6 +134,11 @@ Restatement (Third) of the Foreign Relations Law of the United States（1987年�
 
 欧州人権裁判所はいくつかの重要な事件で国家承継を扱ってきた。Bijelić v. Montenegro and Serbia（Application No. 11890/05、2009年6月28日判決）において、裁判所は、2006年6月にセルビアから独立を宣言したモンテネグロが、独立の日からセルビア・モンテネグロの条約上の義務を承継したと認定した。裁判所は、モンテネグロが承継通知時に行った宣言を検討し、条約が2006年6月3日からモンテネグロに適用されると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。Šilih v. Slovenia(2009年)とKurić v. Slovenia(2012年)はユーゴスラビア解体から生じた事件である。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。Šilih v. Slovenia(2009年)とKurić v. Slovenia(2012年)はユーゴスラビア解体から生じた事件である。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 Silih v. Slovenia（Application No. 71463/01、大法廷判決、2009年4月9日）において、裁判所は、スロベニアのSFRYからの承継およびECHRの1994年6月28日の批准から生じる時間的管轄の問題に取り組んだ。大法廷は、第2条（生命の権利）に基づく死亡の調査に関する手続的義務は、批准前に発生した死亡についても承継国を拘束する分離可能な義務となり得るとした。ただし、手続的措置の相当部分が批准後に実施されたか、実施されるべきであった場合に限る。
 
 ### EU拡大と承継
@@ -160,6 +171,11 @@ CJEUは一般的な国家承継原則について直接判断を下していな�
 ### 継続性対クリーンスレート
 
 国家承継法における基本的な理論的議論――承継国が先行国の条約義務を継承するか（継続性）、新たに出発するか（クリーンスレート）――は、承継の種類によって異なる形で解決される。ドイツの吸収による再統一はFRGの条約の完全な継続性を維持した。ソ連とユーゴスラビアの解体は混合的なアプローチを生み出した：ロシアは継続国として扱われ、他の承継国には様々な程度のクリーンスレートの地位が与えられた。韓国の独特の状況は、両国が分断前の朝鮮国家からの継続性を主張しており、単純な分類を拒む。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Former_Yugoslavia_2008.PNG/1280px-Former_Yugoslavia_2008.PNG" alt="旧ユーゴスラビア社会主義連邦共和国の承継国。" loading="lazy" />
+<figcaption>旧ユーゴスラビア社会主義連邦共和国の承継国。<span class="credit">Ijanderson977, <a href="https://commons.wikimedia.org/wiki/File:Former_Yugoslavia_2008.PNG">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 実務的アプローチ対教義的アプローチ
 

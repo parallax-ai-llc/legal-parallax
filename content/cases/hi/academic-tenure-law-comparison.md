@@ -4,7 +4,8 @@ name: "शैक्षणिक कार्यकाल प्रणालि�
 date: "2026-03-16"
 nationality: "वैश्विक"
 occupation: ["कानूनी विश्लेषण", "तुलनात्मक कानून", "उच्च शिक्षा कानून"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Old_building_of_Heidelberg_University.JPG/1280px-Old_building_of_Heidelberg_University.JPG"
+imageCredit: "Avi1111 dr. avishai teicher, <a href=\"https://commons.wikimedia.org/wiki/File:Old_building_of_Heidelberg_University.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Academic_tenure"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-16"
 कोरियाई शैक्षणिक कार्यकाल प्रणाली देश की पदानुक्रमित शैक्षिक परंपरा और उच्च शिक्षा शासन में राज्य की केंद्रीय भूमिका को दर्शाती है:
 
 **Higher Education Act (고등교육법):** अनुच्छेद 14-17 विश्वविद्यालय संकाय की श्रेणियां स्थापित करते हैं: प्रोफेसर (교수), सहयोगी प्रोफेसर (부교수), सहायक प्रोफेसर (조교수), और व्याख्याता (강사)। अधिनियम विस्तृत नियुक्ति और कार्यकाल विनियमों को राष्ट्रपति डिक्री और संस्थागत उपनियमों को सौंपता है।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Seoul_National_University_Main_Gate_at_Night.jpg" alt="सियोल नेशनल यूनिवर्सिटी का मुख्य द्वार।" loading="lazy" />
+<figcaption>सियोल नेशनल यूनिवर्सिटी का मुख्य द्वार।<span class="credit">Lawlite, <a href="https://commons.wikimedia.org/wiki/File:Seoul_National_University_Main_Gate_at_Night.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Educational Officials Act (교육공무원법):** राष्ट्रीय और सार्वजनिक विश्वविद्यालय प्रोफेसरों के लिए, यह कानून सेवानिवृत्ति आयु (वर्तमान में 65 वर्ष) तक गारंटीकृत कार्यकाल के साथ सिविल सेवक स्थिति स्थापित करता है। अनुच्छेद 47 प्रावधान करता है कि प्रोफेसरों की सेवानिवृत्ति आयु 65 है, नियुक्ति से अनिवार्य सेवानिवृत्ति तक एक वास्तविक कार्यकाल अवधि बनाता है।
 
@@ -70,6 +76,11 @@ lastUpdated: "2026-03-16"
 ### कानूनी ढांचा
 
 अमेरिकी शैक्षणिक कार्यकाल मुख्य रूप से एक संविदात्मक और संस्थागत व्यवस्था है न कि वैधानिक अधिकार, जो AAUP के मानक ढांचे पर आधारित है और संस्थागत नीतियों और सामूहिक सौदेबाजी समझौतों के माध्यम से लागू किया जाता है।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Harvard_Yard_im_Sommer.jpg/1280px-Harvard_Yard_im_Sommer.jpg" alt="कैम्ब्रिज, मैसाचुसेट्स में हार्वर्ड विश्वविद्यालय का हार्वर्ड यार्ड।" loading="lazy" />
+<figcaption>कैम्ब्रिज, मैसाचुसेट्स में हार्वर्ड विश्वविद्यालय का हार्वर्ड यार्ड।<span class="credit">Marco Almbauer, <a href="https://commons.wikimedia.org/wiki/File:Harvard_Yard_im_Sommer.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### AAUP 1940 Statement of Principles
 
@@ -113,6 +124,11 @@ lastUpdated: "2026-03-16"
 ### कानूनी ढांचा
 
 जर्मन शैक्षणिक नियुक्ति प्रणाली सभी परीक्षित न्यायक्षेत्रों में कार्यकालिक प्रोफेसरों के लिए सबसे मजबूत रोजगार सुरक्षा प्रदान करती है, जो Berufsbeamtentum की संवैधानिक गारंटी में निहित है।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="कार्ल्सरूहे में जर्मनी के संघीय संवैधानिक न्यायालय का पुस्तकालय और न्यायकक्ष।" loading="lazy" />
+<figcaption>कार्ल्सरूहे में जर्मनी के संघीय संवैधानिक न्यायालय का पुस्तकालय और न्यायकक्ष।<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Habilitation परंपरा
 
@@ -160,6 +176,11 @@ Habilitation -- डॉक्टरेट के बाद की योग्य
 ### EU मौलिक अधिकार चार्टर
 
 **अनुच्छेद 13:** "कला और वैज्ञानिक शोध बाधाओं से मुक्त होंगे। शैक्षणिक स्वतंत्रता का सम्मान किया जाएगा।" यह प्रावधान, सीधे कार्यकाल प्रणालियों को अनिवार्य नहीं करते हुए, एक संवैधानिक-स्तरीय अपेक्षा स्थापित करता है कि सदस्य राज्य शैक्षणिक स्वतंत्रता की रक्षा के लिए पर्याप्त संस्थागत ढांचे बनाए रखें, जिसके लिए व्यवहार में विद्वानों के लिए सार्थक रोजगार सुरक्षा की आवश्यकता है।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="लक्ज़मबर्ग में यूरोपीय संघ का न्यायालय।" loading="lazy" />
+<figcaption>लक्ज़मबर्ग में यूरोपीय संघ का न्यायालय।<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Directive 1999/70/EC और शैक्षणिक रोजगार
 

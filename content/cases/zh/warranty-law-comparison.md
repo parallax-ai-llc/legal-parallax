@@ -4,7 +4,8 @@ name: "保证：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["合同法", "消费者保护", "商法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Federal_Trade_Commission_Building_3.jpg/1280px-Federal_Trade_Commission_Building_3.jpg"
+imageCredit: "Kurt Kaiser, <a href=\"https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_3.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Warranty"
 lastUpdated: "2026-03-11"
@@ -97,6 +98,11 @@ UCC第2-316节允许默示保证的免责声明，但须符合特定要求：适
 
 **一致性标准（BGB第434节）：** 如果在风险转移时，货物具有约定的质量（主观要求），适合合同预期的通常使用和特定使用，已连同约定的附件和说明一起交付，并符合买方基于卖方或制造商的公开声明可以合理期待的内容（客观要求），则货物没有物质缺陷。2022年实施指令 (EU) 2019/771的改革增加了组装要求以及关于为具有数字元素的商品持续提供更新的要求。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Karlsruhe_BGH_2.jpg/1280px-Karlsruhe_BGH_2.jpg" alt="卡尔斯鲁厄德国联邦最高法院(BGH)" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的联邦最高法院(BGH)，其判决解释《德国民法典》(BGB)关于瑕疵物的担保规定。<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_BGH_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 救济等级（Nacherfüllung优先）
 
 德国保证法施加严格的等级救济制度：
@@ -150,6 +156,11 @@ BGB第474-479节为消费者销售（Verbrauchsgüterkauf）提供增强保护�
 **Weber and Putz（合并案件C-65/09和C-87/09, 2011）：** 法院裁定，卖方更换缺陷货物的义务包括承担拆除缺陷货物和安装替代货物的费用，即使原始合同不包括安装，前提是此类费用不成比例。
 
 **Faber v. Autobedrijf Hazet Ochten BV（案件C-497/13, 2015）：** 法院澄清了当时适用的指令1999/44/EC下举证责任倒置的范围，裁定消费者无需证明不一致性的原因或将其归因于卖方。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="卢森堡欧盟法院" loading="lazy" />
+<figcaption>卢森堡欧盟法院，其判决决定各成员国如何适用欧盟消费者保修规则。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

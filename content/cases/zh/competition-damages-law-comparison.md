@@ -4,7 +4,8 @@ name: "竞争法私人损害赔偿：跨法域比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "竞争法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Eifel-Autobahn_mit_LKW_Kolonne_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._118630.jpg/1280px-Eifel-Autobahn_mit_LKW_Kolonne_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._118630.jpg"
+imageCredit: "Willy Pragher, <a href=\"https://commons.wikimedia.org/wiki/File:Eifel-Autobahn_mit_LKW_Kolonne_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._118630.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Private_antitrust_litigation"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-16"
 
 KFTC的认定和纠正命令在后续私人损害赔偿诉讼中构成有力证据。依据第56-2条，KFTC关于卡特尔违法的终局决定创设了违法行为存在和损害发生的可推翻推定。但KFTC同意裁决（동의의결）不具有此种推定效力。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="位于世宗政府综合大楼的韩国公平交易委员会" loading="lazy" />
+<figcaption>根据《垄断规制与公平交易法》第56条之2，公平交易委员会关于卡特尔的终局决定在后续损害赔偿诉讼中构成对违法行为及损害存在的可反驳推定。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 关键判例
 
 **最高法院2012Da11775号判决（2014年）——面粉卡特尔案：** 法院认定原告购买者可基于卡特尔期间实际支付价格与不存在卡特尔时应有的"假设"价格之间的差额获得赔偿。法院接受了计量经济学回归分析作为确定超额收费的有效方法。
@@ -72,6 +78,11 @@ KFTC的认定和纠正命令在后续私人损害赔偿诉讼中构成有力证�
 ### Illinois Brick案与直接购买人规则
 
 **Illinois Brick Co. v. Illinois, 431 U.S. 720 (1977)：** 最高法院认定，依据联邦反垄断法，仅有直接从反垄断违法者处购买的人才有诉讼资格。间接购买人（从将超额收费转嫁的中间商处购买的人）不得提起联邦索赔。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>美国最高法院在Illinois Brick Co. v. Illinois案（1977年）中将联邦反垄断损害赔偿请求权限定于直接购买者。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **各州Illinois Brick废除法规：** 作为回应，37个州和哥伦比亚特区颁布了"Illinois Brick废除"法规，允许间接购买人依据州反垄断法或消费者保护法提起损害赔偿请求。这形成了复杂的双轨制——直接购买人在联邦法院起诉，间接购买人在州法院起诉，有时导致重复赔偿。
 
@@ -119,6 +130,11 @@ GWB第9次修正案于2017年6月9日生效，将指令2014/104/EU转化为德�
 
 **LKW-Kartell（卡车卡特尔）诉讼：** 在欧盟委员会对卡车制造商（Daimler、MAN、Volvo/Renault、DAF、Iveco）因价格操纵处以共计约38亿欧元罚款的决定之后，数千起后续损害赔偿诉讼在德国法院提起。斯图加特地方法院和其他法院就损害量化、委员会决定的约束力和转嫁抗辩的范围作出了重要裁判。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="布鲁塞尔欧盟委员会总部贝尔莱蒙大楼" loading="lazy" />
+<figcaption>欧盟委员会对卡车制造商处以约38亿欧元罚款，引发了德国法院中数以千计的后续损害赔偿诉讼。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **BGH, KZR 19/20（铁路卡特尔案，2022年）：** 联邦最高法院处理了卡特尔损害量化问题，认定当精确计算不可能时法院应依据《民事诉讼法》第287条（司法估算）估算损害，且假设价格须反映不存在卡特尔时本应存在的竞争条件。
 
 **BGH, KZR 35/17 (Schienenkartell II, 2020年)：** 联邦最高法院确认，GWB第33b条规定的竞争主管机关决定的约束力延伸至与违法行为认定相关的事实认定，而非仅限于法律定性。
@@ -126,6 +142,11 @@ GWB第9次修正案于2017年6月9日生效，将指令2014/104/EU转化为德�
 ### 损害量化
 
 德国法院已发展出成熟的损害量化方法。联邦卡特尔局发布了损害量化指南，法院日益依赖经济专家证据。"假设"方法（Differenzmethode）将实际价格与假设的竞争价格进行比较，使用的计量经济学技术包括回归分析、基准比较和市场模拟模型。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Bundeskartellamt_Rheinseite%2C_Bonn.jpg/1280px-Bundeskartellamt_Rheinseite%2C_Bonn.jpg" alt="波恩莱茵河畔的德国联邦卡特尔局大楼" loading="lazy" />
+<figcaption>位于波恩的联邦卡特尔局发布了卡特尔损害量化指南，德国法院越来越多地加以参考。<span class="credit">Atelier Ralf Majewska, <a href="https://commons.wikimedia.org/wiki/File:Bundeskartellamt_Rheinseite,_Bonn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ## 欧洲人权法院与欧盟
 

@@ -4,7 +4,8 @@ name: "Military Conscription: Cross-Jurisdictional Comparison"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Comparative Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/1951.1.4_%EB%8C%80%EA%B5%AC_%EC%8B%A0%EB%B3%91%ED%9B%88%EB%A0%A8%EC%86%8C_%EC%82%AC%EA%B2%A9%EC%88%A0_%EC%98%88%EB%B9%84%ED%9B%88%EB%A0%A8_%287445955118%29.jpg/1280px-1951.1.4_%EB%8C%80%EA%B5%AC_%EC%8B%A0%EB%B3%91%ED%9B%88%EB%A0%A8%EC%86%8C_%EC%82%AC%EA%B2%A9%EC%88%A0_%EC%98%88%EB%B9%84%ED%9B%88%EB%A0%A8_%287445955118%29.jpg"
+imageCredit: "대한민국 국군 Republic of Korea Armed Forces, <a href=\"https://commons.wikimedia.org/wiki/File:1951.1.4_%EB%8C%80%EA%B5%AC_%EC%8B%A0%EB%B3%91%ED%9B%88%EB%A0%A8%EC%86%8C_%EC%82%AC%EA%B2%A9%EC%88%A0_%EC%98%88%EB%B9%84%ED%9B%88%EB%A0%A8_(7445955118).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Conscription"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Military conscription -- the compulsory enlistment of citizens for military serv
 ### Legal Framework
 
 South Korea's conscription system is among the most comprehensive in the world, rooted in constitutional mandate and detailed statutory provisions. The legal foundation comprises:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Military_Manpower_Administration%2C_Huam-dong%2C_Yongsan-gu%2C_Seoul%2C_1993.jpg/1280px-Military_Manpower_Administration%2C_Huam-dong%2C_Yongsan-gu%2C_Seoul%2C_1993.jpg" alt="Military Manpower Administration building in Huam-dong, Seoul, 1993" loading="lazy" />
+<figcaption>The Military Manpower Administration administers conscription under the Military Service Act, which obliges all able-bodied male citizens to serve.<span class="credit">Daehannews, <a href="https://commons.wikimedia.org/wiki/File:Military_Manpower_Administration,_Huam-dong,_Yongsan-gu,_Seoul,_1993.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Constitution of the Republic of Korea:**
 
@@ -83,6 +89,11 @@ Following the Constitutional Court's June 2018 decision (2011Hun-Ba379), the Nat
 
 The United States transitioned from active conscription to an all-volunteer military force on January 27, 1973, following the end of the Vietnam War draft. However, the legal infrastructure for conscription remains intact:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/67/Draft_card_burning_NYC_1967.jpg" alt="Protesters burning draft cards in New York, 1967" loading="lazy" />
+<figcaption>Draft card burning at an anti-Vietnam War protest in New York in April 1967; the United States ended active conscription in 1973 but retains Selective Service registration.<span class="credit">Universal News, <a href="https://commons.wikimedia.org/wiki/File:Draft_card_burning_NYC_1967.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Military Selective Service Act (50 U.S.C. Chapter 49):**
 
 - **Section 3802 (Registration):** Requires every male citizen and resident alien aged 18-25 to register with the Selective Service System within 30 days of their 18th birthday.
@@ -125,6 +136,11 @@ While conscription is a federal matter, states impose additional penalties for f
 ### Legal Framework
 
 Germany has a complex constitutional and statutory framework for conscription that remains formally in place despite the suspension of compulsory service:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Feierliches_Gel%C3%B6bnis.jpg/1280px-Feierliches_Gel%C3%B6bnis.jpg" alt="Defence Minister Karl-Theodor zu Guttenberg and Chancellor Angela Merkel at a Bundeswehr pledge ceremony, 2010" loading="lazy" />
+<figcaption>Defence Minister Karl-Theodor zu Guttenberg, who initiated the 2011 suspension of compulsory military service, with Chancellor Angela Merkel at a recruits' pledge ceremony on July 20, 2010.<span class="credit">Bundeswehr/S.Wilke, <a href="https://commons.wikimedia.org/wiki/File:Feierliches_Gel%C3%B6bnis.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Grundgesetz (Basic Law):**
 
@@ -177,6 +193,11 @@ The European Convention on Human Rights addresses military service in several pr
 ### Key Case Law
 
 **Bayatyan v. Armenia, App. No. 23459/03 (Grand Chamber, July 7, 2011):** This landmark ruling fundamentally changed the ECHR's approach to conscientious objection. Vahan Bayatyan, a Jehovah's Witness, was imprisoned in Armenia for refusing military service. The Grand Chamber held, by a vote of 16 to 1, that the right to conscientious objection is protected under Article 9, overruling the prior Chamber decision and decades of Commission jurisprudence. The Court found that "opposition to military service, where it is motivated by a serious and insurmountable conflict between the obligation to serve in the army and a person's conscience or his deeply and genuinely held religious or other beliefs, constitutes a conviction or belief of sufficient cogency, seriousness, cohesion and importance to attract the guarantees of Article 9."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights building in Strasbourg" loading="lazy" />
+<figcaption>In Bayatyan v. Armenia (Grand Chamber, 2011) the Strasbourg court held for the first time that Article 9 protects conscientious objection to military service.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Bukharatyan v. Armenia, App. No. 37819/03 (2012):** Following *Bayatyan*, the Court found a violation of Article 9 where Armenia had imprisoned a Jehovah's Witness for refusing military service, reaffirming that the right extends to situations where no alternative service was available.
 

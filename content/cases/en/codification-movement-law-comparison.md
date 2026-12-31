@@ -4,7 +4,8 @@ name: "Codification Movement: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Legal Philosophy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Code_civil_des_Fran%C3%A7ais_%281804%29.jpg/1280px-Code_civil_des_Fran%C3%A7ais_%281804%29.jpg"
+imageCredit: "De l'Imprimiere de la République, <a href=\"https://commons.wikimedia.org/wiki/File:Code_civil_des_Fran%C3%A7ais_(1804).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Codification_(law)"
 lastUpdated: "2026-03-16"
@@ -30,6 +31,11 @@ The codification movement -- the systematic effort to reduce the law of a given 
 
 The impulse to reduce law to writing is as old as civilization itself. The earliest known law codes include:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="Basalt stele inscribed with the Code of Hammurabi in the Louvre" loading="lazy" />
+<figcaption>The Code of Hammurabi, carved on this Babylonian stele now in the Louvre, is among the earliest known law codes.<span class="credit">anonymous, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 - **Code of Ur-Nammu** (c. 2100-2050 BCE): The oldest known law code, promulgated by Ur-Nammu, king of the Third Dynasty of Ur, containing provisions on family law, slavery, and bodily injury, with monetary penalties replacing earlier physical punishments.
 - **Code of Lipit-Ishtar** (c. 1934-1924 BCE): A Sumerian law code from the city of Isin.
 - **Laws of Eshnunna** (c. 1930 BCE): An Akkadian law code predating Hammurabi.
@@ -44,6 +50,11 @@ Ancient Greek lawgiving (nomothesia) produced notable legislative achievements b
 ### Roman Codification
 
 Roman law's engagement with codification was complex. The Twelve Tables (c. 450 BCE) represented Rome's first written legislation, produced in response to plebeian demands for legal certainty. However, the Twelve Tables were supplementary rather than comprehensive, and Roman law subsequently developed primarily through juristic interpretation, magisterial edicts, and senatorial and imperial legislation rather than through systematic codification.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Corpus_juris_civilis_%281663%29.jpg/1280px-Corpus_juris_civilis_%281663%29.jpg" alt="Title page of a 1663 edition of the Corpus Juris Civilis" loading="lazy" />
+<figcaption>Justinian's Corpus Juris Civilis, here in a 1663 edition, preserved Roman law for its later revival in medieval and modern Europe.<span class="credit">Yale Law Library, <a href="https://commons.wikimedia.org/wiki/File:Corpus_juris_civilis_(1663).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 Justinian's *Corpus Iuris Civilis* (529-534 CE) represented the most ambitious ancient codification project. The *Codex* compiled imperial constitutions; the *Digest* anthologized juristic writings; the *Institutes* provided a systematic introduction. Yet even Justinian's compilation was a consolidation of existing authorities rather than a fresh legislative creation in the modern sense.
 
@@ -74,6 +85,11 @@ Japan's Meiji-era legal modernization (1868-1912) represents the most dramatic a
 ### Korean Legal Modernization
 
 Korea's legal modernization occurred under more constrained circumstances. The Joseon Dynasty's *Gyeongguk Daejeon* (經國大典, 1485) and *Sok Daejeon* (續大典, 1746) represented traditional Korean codification in the Chinese model. Following the Japan-Korea Annexation Treaty (1910), Japanese colonial administration imposed the Japanese legal system, including the Japanese civil, criminal, and commercial codes.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Gyeongguk_daejeon_in_the_National_Museum_of_Korea_2016-11.jpg/1280px-Gyeongguk_daejeon_in_the_National_Museum_of_Korea_2016-11.jpg" alt="Copy of the Gyeongguk Daejeon displayed at the National Museum of Korea" loading="lazy" />
+<figcaption>The Gyeongguk Daejeon (1485), the Joseon Dynasty's comprehensive code, shown in a later printing at the National Museum of Korea.<span class="credit">猫猫的日记本, <a href="https://commons.wikimedia.org/wiki/File:Gyeongguk_daejeon_in_the_National_Museum_of_Korea_2016-11.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 After independence (1945) and the Korean War (1950-53), South Korea developed its own modern legal codes, retaining the Japanese (and thus ultimately German) structural model while progressively adapting the content to Korean conditions. The Korean Civil Code (민법, 1958), Korean Criminal Code (형법, 1953), and Korean Commercial Code (상법, 1962) all reflect this layered reception: Roman law received by Germany, received by Japan, and received by Korea.
 
@@ -115,6 +131,11 @@ Several pre-modern consolidation efforts anticipated the modern codification mov
 ### The Prussian Allgemeines Landrecht (1794)
 
 The Prussian *Allgemeines Landrecht für die Preußischen Staaten* (ALR, General Law for the Prussian States) was the first comprehensive modern codification. Initiated by Frederick the Great (who reportedly declared, "I want a good, plain German code based on natural reason and the usage of nations") and drafted primarily by Carl Gottlieb Svarez (1746-1798) under the direction of Chancellor Johann Heinrich von Carmer, the ALR was promulgated in 1794 by Frederick William II.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Allgemeines_Landrecht_%281792%29.jpg/1280px-Allgemeines_Landrecht_%281792%29.jpg" alt="Title page of the 1792 Allgemeines Gesetzbuch für die Preussischen Staaten" loading="lazy" />
+<figcaption>The 1792 General Code for the Prussian States was suspended and reissued in 1794 as the Allgemeines Landrecht, the first comprehensive modern codification.<span class="credit">Yale Law Library, <a href="https://commons.wikimedia.org/wiki/File:Allgemeines_Landrecht_(1792).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 The ALR was enormous -- over 19,000 articles covering the entire range of private, public, and criminal law -- and extraordinarily detailed, attempting to anticipate and regulate every conceivable situation. Its philosophical foundation was Wolffian natural law combined with the paternalistic ideology of enlightened absolutism. The ALR's prolixity -- born of the ambition to leave nothing to judicial discretion -- was widely criticized and contrasted unfavorably with the Code Napoléon's elegant concision. Nevertheless, the ALR remained in force in Prussia until replaced by the BGB in 1900 and exercised significant influence on subsequent codification projects.
 

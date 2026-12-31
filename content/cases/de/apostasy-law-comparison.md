@@ -4,7 +4,8 @@ name: "Apostasie-Gesetze: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Religionsrecht", "Menschenrechte", "Strafrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/K%C3%B6lner_Dom_nachts_2013.jpg/1280px-K%C3%B6lner_Dom_nachts_2013.jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_nachts_2013.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Apostasy"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Apostasie -- die formelle Aufgabe oder Lossagung von der eigenen Religion -- nim
 Südkorea schützt das Recht, eine Religion zu verlassen, in seinem Verfassungsrahmen vollständig:
 
 **Artikel 20(1) (종교의 자유):** "Alle Bürger genießen Religionsfreiheit." Die koreanische Verfassungslehre und das Verfassungsgericht legen dies als umfassendes Recht aus, das die Freiheit zu glauben (신앙의 자유), die Freiheit zur Ausübung der Religion (종교적 행위의 자유) und die Freiheit, nicht zu glauben oder den Glauben aufzugeben (무신앙의 자유 / 종교이탈의 자유), umfasst.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Shincheonji_Daegu_Church_6_20200302.jpg/1280px-Shincheonji_Daegu_Church_6_20200302.jpg" alt="Ein Gebäude der Shincheonji-Kirche in Daegu; ehemalige Mitglieder verklagten die Gruppe wegen Spenden und Anwerbemethoden." loading="lazy" />
+<figcaption>Ein Gebäude der Shincheonji-Kirche in Daegu; ehemalige Mitglieder verklagten die Gruppe wegen Spenden und Anwerbemethoden.<span class="credit">Namoroka, <a href="https://commons.wikimedia.org/wiki/File:Shincheonji_Daegu_Church_6_20200302.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Artikel 20(2) (정교분리):** Die Trennung von Kirche und Staat bedeutet, dass die Regierung Apostasie nicht bestrafen oder fortgesetzte religiöse Mitgliedschaft nicht begünstigen darf.
 
@@ -61,6 +67,11 @@ Die Vereinigten Staaten gewähren umfassenden verfassungsrechtlichen Schutz für
 
 **Free Exercise Clause des First Amendment:** Schützt das Recht, religiöse Überzeugungen zu haben, zu ändern oder aufzugeben, ohne staatliche Einmischung. Der Supreme Court hat in Cantwell v. Connecticut, 310 U.S. 296 (1940), festgestellt, dass die Free Exercise Clause die "Freiheit zu glauben und die Freiheit zu handeln" schützt.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Church_of_Scientology_building_in_Hollywood%2C_Los_Angeles%2C_California.jpeg" alt="Das Gebäude der Scientology-Kirche in Hollywood, Los Angeles." loading="lazy" />
+<figcaption>Das Gebäude der Scientology-Kirche in Hollywood, Los Angeles.<span class="credit">Evil saltine, <a href="https://commons.wikimedia.org/wiki/File:Church_of_Scientology_building_in_Hollywood%2C_Los_Angeles%2C_California.jpeg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Establishment Clause des First Amendment:** Verbietet der Regierung, Religion gegenüber Nicht-Religion zu bevorzugen. In Torcaso v. Watkins, 367 U.S. 488 (1961), erklärte der Supreme Court eine Verfassungsbestimmung Marylands für ungültig, die für ein öffentliches Amt eine Erklärung des Glaubens an Gott verlangte, und stellte fest, dass der Staat Nichtglauben nicht bestrafen darf.
 
 **No Religious Test Clause (Artikel VI, Klausel 3):** "Keine religiöse Prüfung darf jemals als Qualifikation für ein Amt oder öffentliches Vertrauen unter den Vereinigten Staaten verlangt werden."
@@ -86,6 +97,11 @@ Die "Disconnection"-Politik der Scientology-Kirche, die Mitglieder dazu verpflic
 Deutschland verbindet den verfassungsrechtlichen Schutz der Apostasie auf einzigartige Weise mit einem formellen Verwaltungsmechanismus für den religiösen Austritt:
 
 **Artikel 4 GG (Glaubensfreiheit):** Das Bundesverfassungsgericht hat Artikel 4 konsequent so ausgelegt, dass er sowohl die positive Religionsfreiheit (das Recht, Religion auszuüben) als auch die negative Religionsfreiheit (das Recht, keiner Religion anzugehören und eine religiöse Gemeinschaft zu verlassen) schützt. In BVerfGE 44, 37 (1977) bestätigte das Gericht, dass der Staat keine nachteiligen Schlüsse ziehen oder Konsequenzen aufgrund der religiösen Zugehörigkeit oder deren Fehlens auferlegen darf.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Bescheinigung_%C3%BCber_den_Kirchenaustritt_von_1941.JPG/1280px-Bescheinigung_%C3%BCber_den_Kirchenaustritt_von_1941.JPG" alt="Eine Bescheinigung über den Kirchenaustritt aus dem Jahr 1941." loading="lazy" />
+<figcaption>Eine Bescheinigung über den Kirchenaustritt aus dem Jahr 1941.<span class="credit">Wikimedia Commons contributor, <a href="https://commons.wikimedia.org/wiki/File:Bescheinigung_%C3%BCber_den_Kirchenaustritt_von_1941.JPG">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0 1.0</a></span></figcaption>
+</figure>
 
 ### Kirchenaustritt
 
@@ -133,6 +149,11 @@ Der Höchststand 2022 wurde maßgeblich durch die Missbrauchskrise der katholisc
 ### EMRK Artikel 9 -- Freiheit zum Religionswechsel
 
 Artikel 9(1) schützt ausdrücklich die "Freiheit, [die] Religion oder Weltanschauung zu wechseln", wodurch das Recht auf Apostasie eine ausdrückliche Garantie der Konvention darstellt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Kokkinakis v. Griechenland (Beschwerde Nr. 14307/88, 25. Mai 1993):** Der erste bedeutende Artikel-9-Fall des Gerichts stellte fest, dass die Religionsfreiheit "grundsätzlich das Recht einschließt, zu versuchen, seinen Nächsten zu überzeugen, beispielsweise durch 'Lehre'" und dass Beschränkungen der Missionierung -- und damit auch des Religionswechsels -- nach Artikel 9(2) gerechtfertigt sein müssen. Während der Fall die Missionierung und nicht direkt die Apostasie betraf, etablierte er den Grundsatz, dass die Freiheit zum Religionswechsel geschützt ist.
 

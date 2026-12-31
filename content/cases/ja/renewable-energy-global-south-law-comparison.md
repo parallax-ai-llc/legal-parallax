@@ -4,7 +4,8 @@ name: "再生可能エネルギー転換：グローバル・サウス法的比�
 date: "2026-03-17"
 nationality: "グローバル・サウス"
 occupation: ["法的分析", "比較法", "エネルギー法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Wind_power_plants_in_Xinjiang%2C_China.jpg/1280px-Wind_power_plants_in_Xinjiang%2C_China.jpg"
+imageCredit: "林 慕尧 / Chris Lim from East Coast (东海岸), Singapore (新加坡), <a href=\"https://commons.wikimedia.org/wiki/File:Wind_power_plants_in_Xinjiang,_China.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Renewable_energy_in_developing_countries"
 lastUpdated: "2026-03-17"
@@ -49,6 +50,11 @@ lastUpdated: "2026-03-17"
 - **世界最大の再生可能エネルギープロジェクト：** 内モンゴルのクブチ砂漠第1期風力・太陽光・水素プロジェクト（16GW、2023年承認）は砂漠基地戦略の典型例である。
 - **EV・太陽光統合：** 車両から送電網へ（V2G）の統合およびEV充電インフラにおける分散型太陽光を促進する政府政策が、2023年の「新エネルギー車および充電インフラ建設のさらなる強化に関する意見」に支えられている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Panda_Solar_Station_SkySat.jpg/1280px-Panda_Solar_Station_SkySat.jpg" alt="衛星から見た中国のパンダ形太陽光発電所。" loading="lazy" />
+<figcaption>衛星から見た中国のパンダ形太陽光発電所。<span class="credit">Planet Labs, <a href="https://commons.wikimedia.org/wiki/File:Panda_Solar_Station_SkySat.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## インド（भारत）
 
 ### 法的枠組み
@@ -88,6 +94,11 @@ RPOは再生可能エネルギー需要創出のための主要な規制メカ�
 - **Electricity Regulation Amendment Act (2024)：** Electricity Regulation Actを改正し、埋込型発電の免許免除閾値を1MWから100MWに引き上げ、商業・産業消費者がNERSA（南アフリカ国家エネルギー規制機関）のライセンスなしに大規模太陽光を設置することを可能にし、競争的電力市場運営者を設立した。
 - **Just Energy Transition Partnership (JETP, 2021)：** COP26で発表された、南アフリカの石炭からの転換を支援するためのフランス、ドイツ、英国、米国、およびEUからの85億米ドルの資金パッケージ。JETP投資計画は再生可能エネルギー展開、グリーン水素、EV製造、および石炭コミュニティの転換をカバーしている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Jeffreys_Bay_Windfarm-001.JPG/1280px-Jeffreys_Bay_Windfarm-001.JPG" alt="南アフリカのREIPPPPで調達されたジェフリーズベイ風力発電所。" loading="lazy" />
+<figcaption>南アフリカのREIPPPPで調達されたジェフリーズベイ風力発電所。<span class="credit">NJR ZA, <a href="https://commons.wikimedia.org/wiki/File:Jeffreys_Bay_Windfarm-001.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 #### 主要課題
 
 Eskomの財務的・運営的危機（総債務約4,000億ランド；2023年に335日の計画停電）が民間再生可能エネルギー採用の主要な推進力となっており、企業や家庭がブラックアウトの軽減のために屋上太陽光を設置している。Electricity Regulation Amendment Actに基づくEskomの3つの事業体（発電、送電、配電）への分割は、競争的電力市場を可能にすることを目的としている。
@@ -116,6 +127,11 @@ Eskomの財務的・運営的危機（総債務約4,000億ランド；2023年に
 - **メキシコ——Energy Transition Law（Ley de Transición Energética, LTE, 2015）：** Clean Energy Certificates（CEL）を確立し、2024年までにクリーンエネルギー35%の目標を設定した。LTEはロペス・オブラドール政権（2018〜2024年）により損なわれ、同政権はCFE（国営電力会社）を優先し、クリーンエネルギー入札を停止し、違憲訴訟につながった。
 - **メキシコ——2021年電力産業法改正：** AMLOの改正は民間再生可能エネルギー発電事業者よりもCFEの給電を優先し、既存のPPAおよびLTEに違反した。最高裁判所（SCJN）は2022年にいくつかの条項を違憲として無効にしたが、エネルギー政策をめぐる行政府と司法府の対立は2024年の憲法エネルギー改革まで続いた。
 - **コロンビア——Law 1715/2014：** 非慣行型再生可能エネルギー源（FNCER）の法的枠組みを確立し、税制インセンティブ（再生可能エネルギー投資に対する所得税50%控除）、VAT免除、加速償却、および関税免除を提供した。同法はラ・グアヒラ（風力）およびカリブ海沿岸（太陽光）を中心とした太陽光・風力プロジェクト開発のブームを牽引した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/81/Cachoeira_de_Paulo_Afonso.jpg" alt="ブラジルの大規模水力発電の拠点、サンフランシスコ川のパウロ・アフォンソの滝。" loading="lazy" />
+<figcaption>ブラジルの大規模水力発電の拠点、サンフランシスコ川のパウロ・アフォンソの滝。<span class="credit">Maria Hsu, <a href="https://commons.wikimedia.org/wiki/File:Cachoeira_de_Paulo_Afonso.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 注目すべき動向
 
@@ -146,6 +162,11 @@ Eskomの財務的・運営的危機（総債務約4,000億ランド；2023年に
 - **フィリピン——Green Energy Auction Programラウンド1（2022年）：** DOEは2,000MWの再生可能エネルギー容量（太陽光、風力、バイオマス、流れ込み式水力）を入札にかけ、太陽光がPHP 3.3718/kWh（約0.06米ドル/kWh）の記録的な低FIT相当価格で大半を落札した。ラウンド2（2023年）では追加3,500MWが入札された。
 - **インドネシア——初のユーティリティ規模浮体式太陽光：** 西ジャワのチラタ浮体式太陽光プロジェクト（145MW）は、Masdar（UAE）とPLN NPが開発し、2023年のコミッショニング時に東南アジア最大の浮体式太陽光発電所となった。
 - **フィリピン——再生可能エネルギーシェア：** 再生可能エネルギーは2024年までにフィリピンの電力発電ミックスの約22%に達したが、2030年の35%目標を下回っており、地熱（10.7%）、水力（8.2%）、太陽光（2.4%）、風力（1.2%）により構成されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f4/COLLECTIE_TROPENMUSEUM_Bij_de_exploitatie_van_de_energiebronnen_van_de_vulkaan_Kawah_Kamodjang_stijgt_de_uit_waterdamp_betaande_gaskolom_boven_de_boonkruinen_uit_Oost-Java_TMnr_10004505.jpg" alt="ジャワ島カモジャン火山での初期の地熱開発。" loading="lazy" />
+<figcaption>ジャワ島カモジャン火山での初期の地熱開発。<span class="credit">Lux Fotostudio / Tropenmuseum, <a href="https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Bij_de_exploitatie_van_de_energiebronnen_van_de_vulkaan_Kawah_Kamodjang_stijgt_de_uit_waterdamp_betaande_gaskolom_boven_de_boonkruinen_uit_Oost-Java_TMnr_10004505.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

@@ -4,7 +4,8 @@ name: "車両による殺人：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "交通法", "殺人"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Kurf%C3%BCrstendamm.jpg/1280px-Kurf%C3%BCrstendamm.jpg"
+imageCredit: "Emmeff, <a href=\"https://commons.wikimedia.org/wiki/File:Kurf%C3%BCrstendamm.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vehicular_homicide"
 lastUpdated: "2026-03-11"
@@ -84,6 +85,11 @@ lastUpdated: "2026-03-11"
 
 画期的なカリフォルニア最高裁判所判決People v. Watson (1981)は、他者を死亡させた飲酒運転者が単なる車両過失致死ではなく第二級謀殺で起訴され得ることを確立した。1979年、法定限度値をはるかに超えるBAC値で高度に酩酊したロバート・ワトソンは、時速35マイル制限区域を約85マイルで走行し、赤信号を無視して別の車両に衝突し、2人の乗員を死亡させた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Supreme_Court_of_California.jpg/1280px-Supreme_Court_of_California.jpg" alt="サンフランシスコのカリフォルニア州最高裁判所庁舎" loading="lazy" />
+<figcaption>1981年にPeople v. Watson事件を判断したカリフォルニア州最高裁判所。<span class="credit">Marincyclist, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_California.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 裁判所はワトソンの行為が「人命に対する無分別な無視」を示しており、未必の故意（implied malice）の認定を支持するのに十分であると判示した。被告人はその行為が他者の生命を危険にさらすことを知りつつ、生命に対する意識的な無視をもって行動した。これにより犯罪はカリフォルニア刑法第187条に基づく車両過失致死から第二級謀殺に格上げされた。
 
 Watsonに続き、カリフォルニアの裁判所は「Watson警告」を発展させた。これはすべての飲酒運転有罪判決者に対し、飲酒運転は本質的に人命に危険であり、将来の飲酒運転による死亡は謀殺として起訴される可能性があると正式に警告するものである。事前のWatson警告の存在はリスクの主観的認識の強力な証拠となり、その後の謀殺の起訴を実質的に容易にする。
@@ -145,6 +151,11 @@ Watson murderの有罪判決はカリフォルニアの「三振法」（Three S
 
 2016年2月1日、2人の若者が高性能車両でベルリン中心部のクーダム大通り（Kurfürstendamm）において自然発生的なストリートレースに参加し、時速50キロ制限区域で最大170キロ（時速106マイル）に達し、複数の赤信号を無視した。運転者の一人が合法的に交差点に進入したジープに衝突し、69歳の運転者を即死させた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="カールスルーエのドイツ連邦通常裁判所(BGH)" loading="lazy" />
+<figcaption>クーダム・レース事件の殺人罪判決を審査したカールスルーエの連邦通常裁判所。<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ベルリン地方裁判所（Landgericht Berlin）は両被告人をStGB第211条に基づく謀殺で有罪とした。これはドイツにおける交通事件での歴史的な初例である。それまでの裁判所は最も悪質な交通死亡事故であっても常に過失致死（第222条）として扱い、しばしば執行猶予付きの判決を下していた。裁判所は被告人が条件付き故意（bedingter Vorsatz / dolus eventualis）をもって行動したと認定した。すなわち、レースが誰かを死亡させる可能性を認識し、その結果を受け入れていたのである。
 
 連邦通常裁判所（Bundesgerichtshof）は当初、条件付き故意が十分に立証されているかを疑問視し、有罪判決を破棄して差し戻した。差戻審において、ベルリン地方裁判所は再び主運転者を謀殺で、第二の運転者を謀殺未遂で有罪とした。この事件はドイツにおける致死的交通事件をめぐる法的言説を根本的に転換し、ハンドルを握っての極端な無謀行為が単なる過失ではなく謀殺を構成し得ることを確立した。
@@ -162,6 +173,11 @@ Watson murderの有罪判決はカリフォルニアの「三振法」（Three S
 ### 欧州人権条約――第2条
 
 欧州人権裁判所は車両による殺人を直接定義または処罰していない。その影響力は条約第2条を通じて作用し、同条は「すべての者の生命に対する権利は、法律によって保護される」と規定する。裁判所は第2条に基づく国家の義務について3部構成の枠組みを発展させてきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所庁舎" loading="lazy" />
+<figcaption>交通死亡事故に関する国家の義務に第2条を適用するストラスブールの欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 1. **消極的義務：**国家は違法な生命の剥奪を控えなければならない。
 2. **積極的実体的義務：**国家は管轄内の者の生命を保護するための適切な措置を講じなければならず、効果的な道路安全法の制定と執行を含む。

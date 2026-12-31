@@ -4,7 +4,8 @@ name: "Edad de Consentimiento Sexual: Análisis Jurídico Comparado Interjurisdi
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Derecho Penal", "Derecho de Familia", "Derecho de los Derechos Humanos"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG"
+imageCredit: "Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Age_of_consent"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ La edad de consentimiento sexual -- la edad mínima a la cual una persona se con
 ### Marco Jurídico
 
 La ley de edad de consentimiento de Corea del Sur experimentó una reforma transformadora en 2020, elevando el umbral de 13 a 16 años -- un cambio que había sido exigido por defensores de la protección infantil, el Comité de los Derechos del Niño de la ONU y organizaciones internacionales de derechos humanos durante más de dos décadas.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="El edificio de la Asamblea Nacional en Yeouido, Seúl." loading="lazy" />
+<figcaption>El edificio de la Asamblea Nacional en Yeouido, Seúl.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Artículo 305 del Código Penal (형법 제305조 -- 의제강간·의제강제추행):** Antes de 2020, esta disposición criminalizaba las relaciones sexuales o los actos sexuales con una persona menor de 13 años, independientemente del consentimiento. La enmienda de septiembre de 2020 elevó esta edad a 16, lo que significa que cualquier relación sexual con una persona menor de 16 constituye violación estatutaria (의제강간) punible con prisión de 3 años o más, y cualquier abuso sexual de una persona menor de 16 constituye atentado estatutario contra el pudor (의제강제추행) punible con prisión de hasta 10 años o multa de hasta 50 millones de KRW.
 
@@ -94,6 +100,11 @@ La Sex Offender Registration and Notification Act (SORNA), Título I de la Adam 
 
 Alemania mantiene una de las edades de consentimiento sexual más bajas entre las democracias occidentales a los 14 años, aunque esta base se acompaña de un sistema matizado de protecciones graduadas para personas de 14-17 años.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="El edificio del Reichstag en Berlín, sede del Bundestag alemán." loading="lazy" />
+<figcaption>El edificio del Reichstag en Berlín, sede del Bundestag alemán.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Section 176 StGB -- Abuso Sexual de Menores (Sexueller Missbrauch von Kindern):** Los actos sexuales con o en presencia de una persona menor de 14 años son punibles con prisión de 1 a 15 años. Tras la Ley para Combatir la Violencia Sexualizada contra Menores de junio de 2021 (Gesetz zur Bekämpfung sexualisierter Gewalt gegen Kinder), todo abuso sexual de menores de 14 fue reclasificado de Vergehen (delito menor) a Verbrechen (delito grave) con una pena mínima obligatoria de un año.
 
 **Section 174 StGB -- Abuso Sexual de Personas Confiadas (Sexueller Missbrauch von Schutzbefohlenen):** Los actos sexuales con una persona menor de 18 que está confiada al perpetrador para su crianza, educación, formación o cuidado son punibles con prisión de 3 meses a 5 años. Esta disposición extiende la edad efectiva de consentimiento a 18 en relaciones que involucran una posición de confianza.
@@ -120,6 +131,11 @@ A diferencia de la mayoría de los países europeos con edades de consentimiento
 ### Convenio de Lanzarote (2007)
 
 El Convenio del Consejo de Europa sobre Protección de Menores contra la Explotación y el Abuso Sexual (CETS No. 201), abierto a la firma el 25 de octubre de 2007 en Lanzarote, España, es el tratado internacional más completo que aborda la explotación sexual infantil.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="El Palacio de los Derechos Humanos del Tribunal Europeo de Derechos Humanos en Estrasburgo." loading="lazy" />
+<figcaption>El Palacio de los Derechos Humanos del Tribunal Europeo de Derechos Humanos en Estrasburgo.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Artículo 18 -- Abuso Sexual:** Los Estados parte deben criminalizar la participación en actividades sexuales con un menor que, según la legislación nacional pertinente, no haya alcanzado la edad legal para las actividades sexuales. El Artículo 18(2) requiere que los Estados determinen la edad por debajo de la cual se prohíbe participar en actividades sexuales con un menor. El Artículo 18(3) establece importantemente que las disposiciones de criminalización "no pretenden regular las actividades sexuales consensuales entre menores."
 

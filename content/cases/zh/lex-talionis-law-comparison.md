@@ -4,7 +4,8 @@ name: "同态复仇法：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "法律哲学"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG"
+imageCredit: "Mbzt, <a href=\"https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eye_for_an_eye"
 lastUpdated: "2026-03-16"
@@ -13,6 +14,11 @@ lastUpdated: "2026-03-16"
 ## 概述
 
 同态复仇法（Lex talionis）——即惩罚在种类和程度上与所造成的伤害相对应的报复性正义原则——是人类历史上最古老、最广泛的法律原则之一。"以眼还眼、以牙还牙"这一表述独立出现在《汉谟拉比法典》（约公元前1754年，特别是第196-199条）、《希伯来圣经》（Exodus 21:23-25, Leviticus 24:19-20, Deuteronomy 19:21）以及几乎所有古代法律传统的各种形式中。然而，该原则表面上的简洁性掩盖了深层的复杂性：同态复仇法是否曾被字面适用，还是主要作为金钱赔偿的比例性衡量标准？不同文明如何在报复冲动与社会和平的实际需求之间取得平衡？美索不达米亚法典揭示了一个精密的体系：在社会等级相同者之间适用字面上的同态复仇，但在跨阶级伤害的情况下则转为金钱赔偿。犹太教拉比传统（Talmud, Bava Kamma 83b-84a）将圣经法律解释为始终是隐喻性的——要求金钱赔偿（mammon）而非身体报复。伊斯兰法学发展了精密的齐萨斯（qisas，قصاص，报复）和迪亚（diyah，دية，血金）制度，赋予受害者家属在同等报复、金钱赔偿或宽恕之间进行选择的权利。罗马法在很大程度上拒绝了字面上的同态复仇，转而采用固定的金钱处罚（poena），《十二铜表法》（公元前450年）代表了一个早期的过渡阶段。普通法传统则从暴力自助和血族仇杀，经过盎格鲁-撒克逊的"人命金"（wergild）制度，发展到皇家对刑事司法的垄断。受儒家重社会和谐和法家重威慑思想影响的东亚法律传统，发展出了独特的比例性惩罚方法。同态复仇法的历史最终就是刑事司法本身的历史：从私人复仇到公诉、从身体报复到金钱赔偿、从报应性正义到康复性和恢复性正义模式的漫长、不均衡且仍未完成的转变。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Milkau_Oberer_Teil_der_Stele_mit_dem_Text_von_Hammurapis_Gesetzescode_369-2.jpg" alt="《汉谟拉比法典》石碑顶部:国王站在太阳神沙马什面前;第196—199条规定了“以眼还眼”" loading="lazy" />
+<figcaption>《汉谟拉比法典》石碑顶部:国王站在太阳神沙马什面前;第196—199条规定了“以眼还眼”。<span class="credit">Luestling, <a href="https://commons.wikimedia.org/wiki/File:Milkau_Oberer_Teil_der_Stele_mit_dem_Text_von_Hammurapis_Gesetzescode_369-2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 比较表
 
@@ -38,6 +44,11 @@ lastUpdated: "2026-03-16"
 ### 罗马法：从同态复仇到罚金
 
 罗马法提供了从字面同态复仇到金钱赔偿转变过程中记录最为清晰的案例。《十二铜表法》（Lex Duodecim Tabularum，约公元前450年），作为罗马最早的成文法，包含了明确的同态复仇条款。表八规定：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/37/Loix_des_Douze_Tables.jpg" alt="描绘罗马最早成文法《十二铜表法》(约公元前450年)的18世纪版画" loading="lazy" />
+<figcaption>描绘罗马最早成文法《十二铜表法》(约公元前450年)的18世纪版画。<span class="credit">Drawing by Silvestre David Mirys (1742-1810). Engraved by Claude-Nicolas Malapeau (1755…, <a href="https://commons.wikimedia.org/wiki/File:Loix_des_Douze_Tables.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 - **VIII.2**："若一人致使他人肢体残废，除非双方达成和解，否则应施以同态复仇"（si membrum rupsit, ni cum eo pacit, talio esto）。
 - **VIII.3**："若一人以手或棍棒打断自由人的骨头，应赔偿300阿斯；若对象为奴隶，赔偿150阿斯。"
@@ -113,6 +124,11 @@ lastUpdated: "2026-03-16"
 
 塑造中世纪欧洲法律的日耳曼法律传统深深植根于同态复仇和赔偿原则。血族仇杀（Fehde）是一种被接受的制度：杀人或严重伤害使受害者的亲属群体有权对犯罪者或犯罪者的亲属进行报复。然而，日耳曼法典（leges barbarorum）发展了精密的金钱赔偿体系，以遏制仇杀的破坏性潜力。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Lex_Salica_Wandalgarius_03.jpg/1280px-Lex_Salica_Wandalgarius_03.jpg" alt="《萨利克法典》(万达尔加里乌斯抄本,793年)书页,该法以偿命金取代血亲复仇" loading="lazy" />
+<figcaption>《萨利克法典》(万达尔加里乌斯抄本,793年)书页,该法以偿命金取代血亲复仇。<span class="credit">Abbey library of St. Gallen, <a href="https://commons.wikimedia.org/wiki/File:Lex_Salica_Wandalgarius_03.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 盎格鲁-撒克逊人命金（wer-geld，"人的价格"）制度根据社会等级为每个人指定金钱价值：
 
 - 国王：30,000 thrymsas（金币）
@@ -140,6 +156,11 @@ lastUpdated: "2026-03-16"
 
 启蒙运动将同态复仇法从字面上的报复原则转变为抽象的比例性原则。切萨雷·贝卡里亚（1738-1794）在《论犯罪与刑罚》（Dei Delitti e delle Pene, 1764）中论证：刑罚应与犯罪造成的社会危害成比例，在适用上具有确定性，并且不应超过威慑所需的严厉程度。贝卡里亚明确拒绝了字面同态复仇和当时刑罚实践的过度残忍，转而主张分级的、可预测的刑罚。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Cesare_Beccaria.jpg" alt="切萨雷·贝卡里亚,其《论犯罪与刑罚》(1764年)主张罪刑相适应" loading="lazy" />
+<figcaption>切萨雷·贝卡里亚,其《论犯罪与刑罚》(1764年)主张罪刑相适应。<span class="credit">Eliseo Sala, <a href="https://commons.wikimedia.org/wiki/File:Cesare_Beccaria.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 伊曼努尔·康德（1724-1804）则在《道德形而上学》（The Metaphysics of Morals, 1797）中为一种精致的同态复仇版本辩护。对康德而言，报复原则（ius talionis）是唯一能在"质量和数量"上根据正义确定刑罚的原则。杀人者必须被处死，康德论证道，因为只有死刑与谋杀罪相称——任何更轻的刑罚都未能以该罪行应得的严肃性对待它。然而，康德对同态复仇的理解不是粗暴的身体对应，而是道德等价原则：刑罚必须对犯罪者施加与其对受害者所施伤害在道德份量上等价的损害。
 
 ### 残酷刑罚的废除
@@ -149,6 +170,11 @@ lastUpdated: "2026-03-16"
 ### 杰里米·边沁的功利主义批判
 
 杰里米·边沁（1748-1832）对同态复仇法进行了毁灭性的功利主义批判。在《刑罚原理》（The Rationale of Punishment, 1830）和《道德与立法原理导论》（An Introduction to the Principles of Morals and Legislation, 1789）中，边沁论证：刑罚只有在其所防止的痛苦大于其所造成的痛苦时才是正当的。字面同态复仇未能通过这一检验：它施加痛苦而不考虑是否实际上防止了未来犯罪。边沁转而主张根据威慑效果来校准刑罚，以快乐和痛苦的"幸福计算"来衡量。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c8/Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg" alt="亨利·威廉·皮克斯吉尔所绘杰里米·边沁像" loading="lazy" />
+<figcaption>亨利·威廉·皮克斯吉尔所绘杰里米·边沁像。<span class="credit">Henry William Pickersgill, <a href="https://commons.wikimedia.org/wiki/File:Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 普通法传统
 

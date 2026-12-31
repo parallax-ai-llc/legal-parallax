@@ -4,7 +4,8 @@ name: "商標法：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["知的財産", "商法", "ブランド保護"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Semelle_Louboutin.jpg"
+imageCredit: "Arroser, <a href=\"https://commons.wikimedia.org/wiki/File:Semelle_Louboutin.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trademark"
 lastUpdated: "2026-03-11"
@@ -93,6 +94,11 @@ Lanham Actは、混同のおそれの有無に関わらず、また当事者間�
 
 1984年の商標偽造法（18 U.S.C. Section 2320）は、偽造品の流通に対して個人には最大10年の懲役および200万ドルの罰金（組織には500万ドル）の刑事罰を規定している。米国税関・国境取締局（CBP）は年間25,000件以上の偽造品の押収を記録している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/CBP_Officers_Seize_Counterfeit_Goods_(48536232982).jpg/1280px-CBP_Officers_Seize_Counterfeit_Goods_(48536232982).jpg" alt="米国税関が押収した偽造品" loading="lazy" />
+<figcaption>米国税関・国境警備局(CBP)が押収した偽造品。<span class="credit">CBP Photography, <a href="https://commons.wikimedia.org/wiki/File:CBP_Officers_Seize_Counterfeit_Goods_(48536232982).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -141,9 +147,19 @@ MarkenG第14条は商標侵害を3段階で定義している：
 
 改正された欧州連合商標規則は、EUIPOへの登録を通じた統一的商標保護を規定している。主要な特徴として、加盟27カ国すべてをカバーする単一出願、集中的な異議手続、統一的な取消制度、およびEU商標裁判所として指定された国内裁判所を通じた執行が含まれる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/EUIPO,_Alicante_01.jpg/1280px-EUIPO,_Alicante_01.jpg" alt="アリカンテの欧州連合知的財産庁(EUIPO)" loading="lazy" />
+<figcaption>規則2017/1001に基づきEU商標を登録するアリカンテのEUIPO。<span class="credit">Varondán, <a href="https://commons.wikimedia.org/wiki/File:EUIPO,_Alicante_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### CJEU画期的判決
 
 **SABEL BV v. Puma AG (Case C-251/95, 1997):** 裁判所は混同のおそれの評価枠組みを確立し、商標の類似性、商品の類似性、先行商標の識別力を含む状況に関連するすべての要素を考慮して全体的に評価しなければならないと判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>SABEL v. Puma、L'Oréal v. Bellure、Louboutin v. Van Harenを判断した欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **L'Oréal SA v. Bellure NV (Case C-487/07, 2009):** 裁判所は、名声のある商標の識別力または名声から不当な利益を得る商標類似の標識の使用は、混同のおそれがなく商標への害がない場合であっても侵害を構成すると判示した。
 

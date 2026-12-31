@@ -4,7 +4,8 @@ name: "Foreign Exchange Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Banking Law", "International Trade", "Monetary Policy"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Bank_of_Korea_002.jpg"
+imageCredit: "Otraff, <a href=\"https://commons.wikimedia.org/wiki/File:Bank_of_Korea_002.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_exchange_controls"
 lastUpdated: "2026-03-11"
@@ -100,6 +101,11 @@ The United States maintains a generally open capital account, with foreign excha
 
 The Federal Reserve operates a network of bilateral central bank liquidity swap lines providing dollar liquidity to foreign central banks during periods of market stress. Standing swap lines exist with the Bank of Canada, Bank of England, Bank of Japan, ECB, and Swiss National Bank. Temporary lines were activated extensively during the 2008 financial crisis and the 2020 COVID-19 pandemic.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/1280px-Eccles_Building_%2826088200676%29.jpg" alt="The Eccles Building, headquarters of the Federal Reserve Board" loading="lazy" />
+<figcaption>The Eccles Building, headquarters of the Federal Reserve Board<span class="credit">Federalreserve, <a href="https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -128,6 +134,11 @@ As a eurozone member state, Germany has delegated monetary policy and exchange r
 
 Germany's adoption of the euro in 1999 eliminated foreign exchange risk within the eurozone and transferred exchange rate policy to the ECB:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg/1280px-Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg" alt="The European Central Bank and the Frankfurt skyline" loading="lazy" />
+<figcaption>The European Central Bank and the Frankfurt skyline<span class="credit">DXR, <a href="https://commons.wikimedia.org/wiki/File:Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Article 219 TFEU:** The Council may conclude formal exchange rate agreements with non-EU currencies (on ECB or Commission recommendation) or adopt general orientations for exchange rate policy vis-à-vis non-EU currencies. No formal exchange rate agreements currently exist.
 
 **ERM II:** EU member states preparing for euro adoption may participate in the Exchange Rate Mechanism II, maintaining their currency within a fluctuation band of ±15 percent against the euro. As of 2026, Bulgaria and Denmark participate in ERM II (Denmark with a narrower ±2.25 percent band under a special arrangement).
@@ -155,6 +166,11 @@ The EU's free movement of capital is the most liberal capital movement regime in
 **Case C-483/99, Commission v. France (Golden Shares) (2002):** The Court held that French golden share provisions in privatized companies constituted restrictions on the free movement of capital, finding that the discretionary nature of the government's power to approve foreign acquisitions was disproportionate.
 
 **Case C-212/09, Commission v. Portugal (Golden Shares II) (2011):** The Court struck down Portuguese golden share provisions as disproportionate restrictions on capital movements, establishing that even non-discriminatory restrictions require justification.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="The Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU Cross-Border Cash Controls
 

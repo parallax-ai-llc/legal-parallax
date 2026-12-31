@@ -4,7 +4,8 @@ name: "재산권: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["법률사", "비교법", "재산법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Babylonian_Kassite_Kudurru_Boundary_Stone_Louvre_Museum.jpg/1280px-Babylonian_Kassite_Kudurru_Boundary_Stone_Louvre_Museum.jpg"
+imageCredit: "Ywpark2003, <a href=\"https://commons.wikimedia.org/wiki/File:Babylonian_Kassite_Kudurru_Boundary_Stone_Louvre_Museum.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Property_law"
 lastUpdated: "2026-03-16"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-16"
 
 **왕실 및 ilkum 토지**: 함무라비 법전에서 중요한 재산 범주는 군인과 관리에게 봉사 보유(ilkum)로 하사된 토지(제26-41조)였다. 이 토지는 매각하거나 아내나 딸에게 양도할 수 없었고, 보유자가 봉사 의무를 이행하지 않으면 궁전에 귀속되었다(제30조). 이는 후대의 봉건적 보조금과 놀라울 정도로 유사한 초기 형태의 조건부 보유를 만들어냈다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="함무라비 법전 비석(기원전 1754년경), 루브르 박물관." loading="lazy" />
+<figcaption>함무라비 법전 비석(기원전 1754년경), 루브르 박물관.<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 이집트 재산법
 
 데모틱 파피루스와 히에라틱 법률 문서에 입증된 고대 이집트 재산법은 다른 방향으로 발전했다. 파라오가 이론적으로 이집트의 모든 토지를 소유했으나, 실제로는 세 범주의 토지 보유가 존재했다: 왕실 영지, 신전 토지, 사유지. 윌버 파피루스(기원전 약 1143년, 람세스 5세)는 중부 이집트 60마일 구간에 걸친 토지 보유의 광범위한 증거를 제공하며, 기관적 및 사적 보유의 복잡한 양상을 기록한다.
@@ -62,6 +68,11 @@ lastUpdated: "2026-03-16"
 로마 재산법의 중심 개념은 dominium(때로 dominium ex iure Quiritium이라 함)이었으며, 바르톨루스 데 삭소페라토가 후에 ius de re corporali perfecte disponendi nisi lege prohibeatur -- 법에 의해 금지되지 않는 한 유체물에 대한 완전한 처분의 권리 -- 로 정의했다. 후대의 봉건적 관념과 달리 로마의 dominium은 절대적이고 단일적으로 인식되었다: 한 명의 소유자가 물건에 대한 모든 권리를 보유했다.
 
 가이우스의 법학제요(기원후 약 161년)는 res mancipi(이탈리아의 토지, 노예, 역축, 전원지역권)와 res nec mancipi(기타 모든 것)를 구별한다. 이 구별은 요구되는 양도 방식을 결정했다: res mancipi는 5인의 증인과 저울 지기(libripens) 앞에서의 엄숙한 mancipatio 의식을 요구했고, res nec mancipi는 단순한 traditio(인도)로 양도될 수 있었다. 로마법의 최초기로 거슬러 올라가는 이 구별은 유스티니아누스에 의해 6세기에 최종 폐지되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Meister_von_San_Vitale_in_Ravenna_003.jpg/1280px-Meister_von_San_Vitale_in_Ravenna_003.jpg" alt="유스티니아누스 1세와 신하들. 라벤나 산 비탈레 성당 모자이크(547년경)." loading="lazy" />
+<figcaption>유스티니아누스 1세와 신하들. 라벤나 산 비탈레 성당 모자이크(547년경).<span class="credit">Meister von San Vitale in Ravenna, <a href="https://commons.wikimedia.org/wiki/File:Meister_von_San_Vitale_in_Ravenna_003.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 취득 방식
 
@@ -151,6 +162,11 @@ Gewere는 로마의 possessio와는 다르게 작동했다: 추상적 소유보�
 
 장원 내에서 토지는 영주의 직영지(영주를 위해 직접 경작)와 보유인의 토지로 나뉘었다. 농노(villeins)는 장원 관습에 따라, 장원 법정 기록부에 기록된 토지를 보유했으며, 영주의 동의 없이는 양도할 수 없었다. 자유 보유인은 기사 복무, 직역 복무, 소케이지, 프랭크앨머인(자유 자선 보유, 종교 기관에 부여) 등 다양한 보유 형태로 보유했다. 이러한 배치의 복잡성은 Bracton의 *De Legibus et Consuetudinibus Angliae* (약 1235년)와 작센슈피겔에 기록되어 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg" alt="루브르 성 아래에서 씨를 뿌리고 써레질하는 농민들. 『베리 공의 매우 호화로운 기도서』 10월 면(1412–1416년경)." loading="lazy" />
+<figcaption>루브르 성 아래에서 씨를 뿌리고 써레질하는 농민들. 『베리 공의 매우 호화로운 기도서』 10월 면(1412–1416년경).<span class="credit">Limbourg brothers / Barthélemy d'Eyck, <a href="https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 사수(Mortmain)와 교회 재산
 
 종교 기관에 의한 토지 축적 -- 영구적으로 재산을 보유하며 봉건적 부담(상속료, 후견권, 혼인권)을 지불하지 않는 -- 은 지속적인 우려였다. 영국의 사수 법령(De Religiosis, 1279)은 왕실 인가 없이 종교 법인에 토지를 양도하는 것을 금지했다. 유사한 제한이 유럽 전역에 나타났으며, 이는 재산 축적을 원하는 종교 기관과 양도 및 사망 시 납부되는 부담에 의존하는 봉건 제도 사이의 긴장을 반영한다.
@@ -169,6 +185,11 @@ Gewere는 로마의 possessio와는 다르게 작동했다: 추상적 소유보�
 - **부자유 보유**: 부자유한 보유로, 농노가 장원 관습에 따라 영주의 의사에 의해 보유
 
 Statute Quia Emptores(1290)는 재분봉(새로운 중간 보유의 창설)을 금지하여, 모든 양도가 대체에 의해 이루어지도록 함으로써 사실상 봉건 위계를 동결했다. 이 법률은 현재까지 잉글랜드에서 효력이 있으며 토지 소유의 단순화에 근본적이었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Domesday-book-1804x972.jpg/1280px-Domesday-book-1804x972.jpg" alt="정복왕 윌리엄이 명한 토지 조사 기록인 둠즈데이 북(1086)." loading="lazy" />
+<figcaption>정복왕 윌리엄이 명한 토지 조사 기록인 둠즈데이 북(1086).<span class="credit">Andrews, William, <a href="https://commons.wikimedia.org/wiki/File:Domesday-book-1804x972.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 부동산 교리
 

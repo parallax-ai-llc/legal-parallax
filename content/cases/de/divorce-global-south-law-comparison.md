@@ -4,7 +4,8 @@ name: "Scheidungsrecht: Rechtsvergleichung des Globalen Südens"
 date: "2026-03-17"
 nationality: "Globaler Süden"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Familienrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Supreme_Court_of_India_front_view_03.jpg/1280px-Supreme_Court_of_India_front_view_03.jpg"
+imageCredit: "Pinakpani, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_front_view_03.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Divorce_law_by_country"
 lastUpdated: "2026-03-17"
@@ -45,6 +46,11 @@ Die Abkühlungsphase wurde von feministischen Gelehrten und Befürwortern gegen 
 - Das Gericht muss zunächst einen Vermittlungsversuch (调解) unternehmen. Wenn die Vermittlung scheitert und die Beziehung unwiederbringlich zerrüttet ist (感情确已破裂), gewährt das Gericht die Scheidung.
 - Spezifische Umstände, die eine Zerrüttung darstellen, umfassen: Bigamie oder Zusammenleben mit einer dritten Partei, häusliche Gewalt oder Missbrauch, Spielsucht oder Drogenabhängigkeit und zweijährige ununterbrochene Trennung.
 - **Das "Erst-Ablehnung"-Problem:** Chinesische Gerichte lehnen häufig erstmalige Scheidungsanträge ab, insbesondere wenn der nicht antragstellende Ehegatte Einspruch erhebt. Nach Ablehnung eines Antrags muss der antragstellende Ehegatte sechs Monate warten, bevor er erneut einreicht (Artikel 1079, Absatz 5, hinzugefügt 2021, sieht vor, dass das Gericht bei erneuter Antragstellung die Scheidung gewährt, wenn das Gericht einen Scheidungsantrag abgelehnt hat und die Parteien ein weiteres Jahr getrennt waren -- wodurch das berüchtigte "Drei-Anträge"-Scheidungsproblem angegangen wird).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Marriage_Registration_Office_of_Beijing_Haidian_Civil_Affairs_Bureau_%2820260101152942%29.jpg/1280px-Marriage_Registration_Office_of_Beijing_Haidian_Civil_Affairs_Bureau_%2820260101152942%29.jpg" alt="Das Eheregisteramt des Amts für zivile Angelegenheiten im Pekinger Bezirk Haidian, wo einvernehmliche Scheidungen registriert werden" loading="lazy" />
+<figcaption>Das Eheregisteramt des Amts für zivile Angelegenheiten im Pekinger Bezirk Haidian, wo einvernehmliche Scheidungen registriert werden<span class="credit">N509FZ, <a href="https://commons.wikimedia.org/wiki/File:Marriage_Registration_Office_of_Beijing_Haidian_Civil_Affairs_Bureau_(20260101152942).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Vermögensaufteilung
 
@@ -108,6 +114,11 @@ Der **Divorce Act 70 of 1979** regelt die Auflösung ziviler Ehen und erstreckt 
 
 **Unterhalt:** Der Maintenance Act 99 of 1998 sieht einen Mechanismus zur Geltendmachung von Unterhalt vor, während der Divorce Act § 7(2) es dem Gericht erlaubt, eine Umverteilung von Vermögenswerten bei Scheidung aus einer Gütertrennungs-Ehe anzuordnen, unter Berücksichtigung der Beiträge und zukünftigen Bedürfnisse jeder Partei.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Constitutional_Court_South_Africa.jpg" alt="Das Verfassungsgericht Südafrikas, das sich in Mayelane v Ngwenyama (2013) mit Ehen nach Gewohnheitsrecht befasste" loading="lazy" />
+<figcaption>Das Verfassungsgericht Südafrikas, das sich in Mayelane v Ngwenyama (2013) mit Ehen nach Gewohnheitsrecht befasste<span class="credit">Ashraf Hendricks, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## Lateinamerika
 
 ### Brasilien: Die Verschuldensfreiheits-Revolution
@@ -146,6 +157,11 @@ Indonesiens Scheidungssystem ist nach Religion zweigeteilt:
 **Nicht-muslimische Scheidung (Bezirksgerichte):** Geregelt durch das Zivilgesetzbuch (BW/Burgerlijk Wetboek) und Regierungsverordnung Nr. 9 von 1975. Gründe umfassen Ehebruch, böswilliges Verlassen, Gefängnis für fünf oder mehr Jahre, schwere Körperverletzung, Behinderung und anhaltende Streitigkeiten.
 
 **Vermögensaufteilung:** Während der Ehe erworbenes gemeinsames Ehevermögen (harta bersama) wird bei Scheidung gleich aufgeteilt (Artikel 37, Ehegesetz; Artikel 97, KHI). Voreheliches Vermögen (harta bawaan) geht an den ursprünglichen Eigentümer zurück. Die Religionsgerichte wenden diese Prinzipien an, obwohl das lokale Adat (Gewohnheitsrecht) die Charakterisierung des Vermögens beeinflussen kann.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg/1280px-Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg" alt="Das Religionsgericht (Pengadilan Agama) in Bogor, zuständig für muslimische Scheidungen in Indonesien" loading="lazy" />
+<figcaption>Das Religionsgericht (Pengadilan Agama) in Bogor, zuständig für muslimische Scheidungen in Indonesien<span class="credit">Nur Cholis, <a href="https://commons.wikimedia.org/wiki/File:Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Philippinen: Leben ohne Scheidung
 

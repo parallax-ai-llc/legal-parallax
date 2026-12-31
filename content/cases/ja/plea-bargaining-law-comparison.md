@@ -4,7 +4,8 @@ name: "司法取引：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑事訴訟法", "裁判手続", "量刑"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Statua_Iustitiae.jpg"
+imageCredit: "Deval Kulshrestha, <a href=\"https://commons.wikimedia.org/wiki/File:Statua_Iustitiae.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Plea_bargain"
 lastUpdated: "2026-03-11"
@@ -108,6 +109,11 @@ North Carolina v. Alford, 400 U.S. 25 (1970)の下で、被告人は答弁が任
 
 **Brady v. United States, 397 U.S. 742 (1970)：** 最高裁判所は死刑を回避するために行われた有罪答弁の有効性を支持し、潜在的な刑罰を制限したいという動機に基づく答弁は、任意的かつ理性的になされた限り、違憲的に強制的ではないとする基準を確立した。裁判所は有罪答弁が「脅迫、虚偽表示、またはその性質上不適切な約束によって誘引された」のでない限り維持されなければならないと判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所庁舎。" loading="lazy" />
+<figcaption>ワシントンD.C.の合衆国最高裁判所庁舎。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Boykin v. Alabama, 395 U.S. 238 (1969)：** 裁判所は、有罪答弁が被告人によって理解と任意の下に、放棄される憲法上の権利を十分に認識した上でなされたことを記録が積極的に示す場合にのみ、憲法上有効であると判示した。
 
 **Santobello v. New York, 404 U.S. 257 (1971)：** 裁判所は司法取引を「司法運営の不可欠な要素」として認め、検察官が答弁合意の一部として約束した場合、その約束は履行されなければならないと判示した。政府の答弁合意違反は特定履行または答弁の撤回のいずれかを要する。
@@ -136,6 +142,11 @@ North Carolina v. Alford, 400 U.S. 25 (1970)の下で、被告人は答弁が任
 ### 連邦憲法裁判所の2013年3月19日判決
 
 連邦憲法裁判所（Bundesverfassungsgericht, BVerfG）は2013年3月19日に司法取引に関する画期的判決を下した（2 BvR 2628/10、2 BvR 683/11、2 BvR 691/11）。裁判所はStPO第257c条の規定を「現時点ではまだ違憲ではない」と認定したが、「深刻な実施上の欠陥」を特定した――実証研究は法定の保障措置に対する広範な不遵守を示していた。主要な判旨は以下の通りである：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="2013年3月19日に厳格な条件のもとで刑事手続上の合意(Verständigung)を合憲としたカールスルーエの連邦憲法裁判所。" loading="lazy" />
+<figcaption>2013年3月19日に厳格な条件のもとで刑事手続上の合意(Verständigung)を合憲としたカールスルーエの連邦憲法裁判所。<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 - **合憲性の条件付き支持：** 法的枠組みは基本法（Grundgesetz）と両立すると判断された。具体的には責任原則（Schuldprinzip）、実体的真実を確定する義務（Amtsermittlungsgrundsatz）、および公正な裁判を受ける権利との両立性が認められた。
 - **非公式合意の禁止：** 第257c条の法的枠組みの外で締結された合意は許されない。いわゆる「非公式取引」（informelle Absprachen）は憲法上の要件に違反する。
@@ -168,6 +179,11 @@ ECHRは、被告人が司法取引を通じて第6条の特定の保障を放棄
 ### ECHR画期的判例法
 
 **Natsvlishvili and Togonidze v. Georgia (Application No. 9043/05, 2014年4月29日判決)：** これは欧州人権裁判所が司法取引制度を詳細に分析した最初の事案である。裁判所は第6条第1項、第6条第2項、または議定書第7号第2条の違反を認めなかった。主要な認定：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - 申立人の司法取引の受諾は「疑いなく意識的かつ任意の決定」であり、強制または虚偽の約束によるものではなかった。
 - 裁判所は、司法取引による有罪判決に対する上訴審査の範囲が通常の公判後の有罪判決よりも限定的であることを正当に認めた。

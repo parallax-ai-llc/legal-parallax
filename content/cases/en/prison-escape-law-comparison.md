@@ -4,7 +4,8 @@ name: "Prison Escape: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Corrections Law", "Human Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Alcatraz_aerial.jpg/1280px-Alcatraz_aerial.jpg"
+imageCredit: "druchoy, <a href=\"https://commons.wikimedia.org/wiki/File:Alcatraz_aerial.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prison_escape"
 lastUpdated: "2026-03-11"
@@ -89,6 +90,11 @@ Each U.S. state has its own escape statutes with significantly varying penalties
 
 **United States v. Bailey, 444 U.S. 394 (1980):** The leading Supreme Court case on prison escape defenses. On August 26, 1976, four federal prisoners escaped the D.C. jail by removing a window bar, sliding down a knotted bedsheet, and remaining at large for one to three and a half months. The defendants raised duress and necessity defenses, citing deplorable prison conditions (fires, violence, threats). The Supreme Court held that: (1) "escape" means absenting oneself from custody without permission, and proof of knowledge suffices for conviction without proving specific intent to avoid confinement; (2) a valid duress or necessity defense requires the defendant to demonstrate there was no reasonable legal alternative to escape and that the defendant made a bona fide effort to surrender or return to custody as soon as the claimed coercion had lost its force. This strict standard has been consistently applied to limit escape defenses in subsequent federal and state cases.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court, which defined the necessity defense to escape in United States v. Bailey (1980)." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which defined the necessity defense to escape in United States v. Bailey (1980).<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Lovecamp v. State of California (1974):** A California appellate court recognized the defense of necessity in a prison escape case where two inmates fled after repeated sexual assaults by other prisoners, finding that the escapees had exhausted internal remedies and surrendered voluntarily shortly after escaping. The case established a narrow exception allowing duress as a defense, which the U.S. Supreme Court later constrained in Bailey.
 
 ### Sentencing Guidelines
@@ -144,6 +150,11 @@ Several other jurisdictions share this approach to varying degrees:
 ### European Convention on Human Rights
 
 The ECHR does not directly address prison escape as a criminal offense, leaving this to individual member states. However, several Convention articles create a framework governing the rights of prisoners and the obligations of states in preventing and responding to escapes.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 2 -- Right to Life:** States bear a positive obligation to protect the lives of persons in custody. This extends to situations involving prison escape:
 - Use of lethal force to prevent escape must satisfy the strict proportionality test of Article 2(2), which permits force only when "absolutely necessary" to effect a lawful arrest

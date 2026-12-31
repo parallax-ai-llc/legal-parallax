@@ -4,7 +4,8 @@ name: "뺑소니: 다법역 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["형법", "교통법", "도로 안전"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Gunpo_City_Hosu-ro_School_Zone_20240722.jpg/1280px-Gunpo_City_Hosu-ro_School_Zone_20240722.jpg"
+imageCredit: "LandAndTree, <a href=\"https://commons.wikimedia.org/wiki/File:Gunpo_City_Hosu-ro_School_Zone_20240722.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hit_and_run"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ lastUpdated: "2026-03-11"
 **대법원 2012도6141 판결:** 법원은 사고가 발생하였음을 인지한 즉시, 운전자의 부상 정도에 대한 주관적 판단에 관계없이, 현장에 남아 구호 조치를 해야 하는 의무가 발생한다고 판시하였다. 보행자가 충격을 받은 것을 관찰한 운전자는 부상이 경미해 보였다는 주장으로 책임을 면할 수 없다.
 
 **대법원 2018도10112 판결:** 법원은 "도주"(逃走)가 단순한 현장에서의 물리적 이탈이 아니라 신원 확인 및 구호의 법적 의무를 회피하려는 의도를 요구한다고 명확히 하였다. 복귀할 의도를 가지고 인근 장소에서 긴급 서비스를 호출하기 위해 잠시 자리를 떠난 운전자는 뺑소니 범죄를 저지른 것이 아니다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원." loading="lazy" />
+<figcaption>서울 서초동의 대법원.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 윤창호법 (2018년)
 
@@ -121,6 +127,11 @@ lastUpdated: "2026-03-11"
 
 **BGH 4 StR 230/17:** 법원은 "관련성"의 범위를 명확히 하여, 위치가 사고에 기여한 주차 차량은 운전자가 당시 현장에 없었더라도 "관련"되어 있으며, 사고를 알게 된 후 신고할 의무가 발생한다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="옛 대공세자궁에 자리한 카를스루에의 독일 연방대법원(Bundesgerichtshof)." loading="lazy" />
+<figcaption>옛 대공세자궁에 자리한 카를스루에의 독일 연방대법원(Bundesgerichtshof).<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### 교통 피해자 지원 협회 (Verkehrsopferhilfe e.V.)
 
 독일의 교통 피해자 지원 협회(Verkehrsopferhilfe e.V.)는 미확인 또는 무보험 운전자의 피해자를 위한 보증 기금 역할을 한다. 독일에서 영업하는 모든 자동차 보험사의 출연금으로 재원이 조달되는 이 협회는 뺑소니 사고 후 책임 운전자를 식별할 수 없는 경우 피해자의 인적 손해와 제한된 상황에서 재물 손해를 배상한다.
@@ -134,6 +145,11 @@ lastUpdated: "2026-03-11"
 **Anna Todorova v. Bulgaria (사건번호 23302/03, 2009년):** 재판소는 불가리아 당국이 치명적 뺑소니 사건에 대한 효과적 수사를 수행하지 못한 경우 제2조의 절차적 위반을 인정하였다. 수사는 상당한 지연, 현장에서의 법의학적 증거 확보 실패, 궁극적으로 가해자의 불처벌이라는 특징을 보였다. 재판소는 제2조의 절차적 의무가 국가에 사실을 확립하고, 과실 있는 자에게 책임을 지우며, 적절한 구제를 제공할 수 있는 효과적인 사법 체계를 마련할 것을 요구한다고 강조하였다.
 
 **Smiljanić v. Croatia (사건번호 35983/14, 2021년):** 재판소는 절차적 측면에서 제2조 위반을 인정하여, 크로아티아 당국의 치명적 뺑소니 수사가 증거 수집 및 보존의 실패, 과도한 지연, 절차에서 피해자 가족의 의미 있는 참여 부재로 인해 비효과적이었다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 대법정." loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 대법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 도로 교통에 관한 비엔나 협약 (1968년)
 

@@ -4,7 +4,8 @@ name: "Gerrymandering: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Wahlrecht", "Verfassungsrecht", "Demokratietheorie"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/The_Gerry-Mander_Edit.png/1280px-The_Gerry-Mander_Edit.png"
+imageCredit: "Elkanah Tisdale (1771-1835), <a href=\"https://commons.wikimedia.org/wiki/File:The_Gerry-Mander_Edit.png\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gerrymandering"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ Eingerichtet nach Artikel 24 des Gesetzes über die Wahl öffentlicher Bedienste
 
 **Entscheidung 95HunMa224 (1995):** Das Gericht befasste sich erstmals mit Malapportionment und stellte einen Verstoß gegen die Wahlgleichheit fest, wenn das Bevölkerungsverhältnis zwischen dem größten und dem kleinsten Wahlkreis 4:1 überschritt.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="Das Verfassungsgericht Koreas, das die zulässige Bevölkerungsabweichung zwischen Wahlkreisen schrittweise verschärft hat." loading="lazy" />
+<figcaption>Das Verfassungsgericht Koreas, das die zulässige Bevölkerungsabweichung zwischen Wahlkreisen schrittweise verschärft hat.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **Entscheidung 2001HunMa560 (2001):** Das Gericht legte eine maximal zulässige Bevölkerungsabweichung von 3:1 (später verschärft) fest und forderte eine Neueinteilung zur Erreichung größerer Gleichheit.
 
 **Entscheidung 2012HunMa192 (2014):** Die wegweisende Entscheidung verschärfte die maximal zulässige Bevölkerungsabweichung auf 2:1 (jeder Wahlkreis muss innerhalb von 33,3 Prozent der nationalen durchschnittlichen Wahlkreisbevölkerung liegen). Diese Entscheidung erforderte eine erhebliche Neueinteilung und beseitigte mehrere stark malapportionierte ländliche Wahlkreise.
@@ -74,6 +80,11 @@ Südkoreas Bevölkerungskonzentration im Hauptstadtgebiet Seoul (ca. 50 Prozent 
 
 Die Vereinigten Staaten haben die umfangreichste und umstrittenste Redistricting-Landschaft aller Demokratien.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Elbridge-gerry-painting.jpg/960px-Elbridge-gerry-painting.jpg" alt="Elbridge Gerry, Gouverneur von Massachusetts, dessen Wahlkreiszuschnitt von 1812 dem „Gerrymandering“ den Namen gab." loading="lazy" />
+<figcaption>Elbridge Gerry, Gouverneur von Massachusetts, dessen Wahlkreiszuschnitt von 1812 dem „Gerrymandering“ den Namen gab.<span class="credit">James Bogle, <a href="https://commons.wikimedia.org/wiki/File:Elbridge-gerry-painting.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Verfassungsrechtlicher Rahmen:**
 - Artikel I, Abschnitt 2: Mitglieder des Repräsentantenhauses werden auf die Bundesstaaten nach Bevölkerung verteilt (Zehnjahreszensus)
 - Artikel I, Abschnitt 4 (Elections Clause): "Die Zeiten, Orte und die Art der Durchführung von Wahlen für Senatoren und Repräsentanten werden in jedem Bundesstaat von dessen Legislative vorgeschrieben; der Kongress kann jedoch jederzeit durch Gesetz solche Regelungen erlassen oder ändern"
@@ -82,6 +93,11 @@ Die Vereinigten Staaten haben die umfangreichste und umstrittenste Redistricting
 ### Rechtsprechung des Supreme Court
 
 **Baker v. Carr, 369 U.S. 186 (1962):** Malapportionment-Klagen sind nach der Equal Protection Clause justiziabel und heben die vorherige Anwendung der Political Question Doctrine auf.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Der U.S. Supreme Court, der parteipolitisches Gerrymandering in Rucho v. Common Cause (2019) für nicht justiziabel erklärte." loading="lazy" />
+<figcaption>Der U.S. Supreme Court, der parteipolitisches Gerrymandering in Rucho v. Common Cause (2019) für nicht justiziabel erklärte.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Reynolds v. Sims, 377 U.S. 533 (1964):** "Eine Person, eine Stimme" -- beide Kammern eines staatlichen Parlaments müssen auf Grundlage der Bevölkerung verteilt werden.
 
@@ -144,6 +160,11 @@ Der proportionale Ausgleichsmechanismus des deutschen MMP-Systems dient als inh�
 - Selbst wenn die Wahlkreisgrenzen zur Begünstigung einer Partei gezogen werden, werden die Gesamtmandate des Bundestages proportional verteilt
 - Überhangmandate -- bei denen eine Partei mehr Wahlkreismandate gewinnt, als ihr proportionaler Anteil zusteht -- werden seit der Reform von 2013 durch zusätzliche Ausgleichsmandate vollständig kompensiert
 - Die Reform von 2023 (wirksam für die Wahl 2025) schaffte Überhang- und Ausgleichsmandate vollständig ab, begrenzte den Bundestag auf 630 Sitze und eliminierte wahlkreisbasierte Verzerrungen durch eine Anforderung der "Zweitstimmendeckung"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Das Reichstagsgebäude in Berlin, Sitz des Bundestages, dessen Sitze nach personalisierter Verhältniswahl verteilt werden." loading="lazy" />
+<figcaption>Das Reichstagsgebäude in Berlin, Sitz des Bundestages, dessen Sitze nach personalisierter Verhältniswahl verteilt werden.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **BVerfGE 130, 212 (2012, Negatives Stimmgewicht):** Das Gericht erklärte das damals geltende Wahlrecht für nichtig, weil es ein negatives Stimmgewicht erzeugte, bei dem eine Partei durch Gewinn weiterer Stimmen in einem Land paradoxerweise national Mandate verlieren konnte. Das Gericht forderte, dass das Wahlsystem Ergebnisse hervorbringt, die mit den Grundsätzen der Verhältniswahl vereinbar sind.
 

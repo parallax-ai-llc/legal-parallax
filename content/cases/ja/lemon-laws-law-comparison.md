@@ -4,7 +4,8 @@ name: "レモン法：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["消費者保護", "自動車法", "商法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/BMW_F10_520d_Black_Sapphire_Metallic_%281%29.jpg/1280px-BMW_F10_520d_Black_Sapphire_Metallic_%281%29.jpg"
+imageCredit: "Damian B Oh, <a href=\"https://commons.wikimedia.org/wiki/File:BMW_F10_520d_Black_Sapphire_Metallic_(1).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lemon_law"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ lastUpdated: "2026-03-11"
 ### 画期的事件：BMWエンジン火災危機（2018年）
 
 2018年のBMWエンジン火災危機は、韓国のレモン法改正の契機となった事件である。40台以上のBMW車両（主に520dモデル）が欠陥のあるEGR（排気ガス再循環）バルブにより火災を起こした。この事件は広範な社会的不安を引き起こし、リコール未実施のBMW車両の路上走行を禁止するという前例のない措置につながった。BMW韓国は112億ウォンの罰金を科され、この危機は車両交換・返金制度の実施を加速させた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/BMW_F10_520d_Black_Sapphire_Metallic_%284%29.jpg/1280px-BMW_F10_520d_Black_Sapphire_Metallic_%284%29.jpg" alt="2018年に韓国でEGR欠陥による車両火災が最も多く発生したBMW 520d(F10)" loading="lazy" />
+<figcaption>2018年に韓国でEGR欠陥による車両火災が最も多く発生したBMW 520d(F10)。<span class="credit">Damian B Oh, <a href="https://commons.wikimedia.org/wiki/File:BMW_F10_520d_Black_Sapphire_Metallic_(4).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 米国
 
@@ -138,6 +144,11 @@ Magnuson-Moss Warranty Act（15 U.S.C. §§2301-2312）は、車両を含む消�
 
 連邦通常裁判所（BGH）は、車両保証に関する広範な判例法を発展させてきた：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="車両の瑕疵事件を扱う第8民事部があるカールスルーエの連邦通常裁判所(BGH)" loading="lazy" />
+<figcaption>車両の瑕疵事件を扱う第8民事部があるカールスルーエの連邦通常裁判所(BGH)。<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **BGH, VIII ZR 94/13（2015年）：** 2回の修理でも修復できない欠陥のあるディーゼル微粒子フィルターを有する車両は、買主に契約からの撤回を認めるとの判断を示した。
 
 **BGH, VIII ZR 234/15（2016年）：** 売主が欠陥を詐欺的に隠蔽した場合、買主はNachfristを設定することなく直ちに撤回できるとの判断を確立した。
@@ -169,6 +180,11 @@ BGB第477条（EU指令2019/771を実施）は、引渡しから1年以内に欠
 ### CJEU判例法
 
 **Quelle AG v. Bundesverband der Verbraucherzentralen（C-404/06、2008年）：** 裁判所は、消費者商品が適合性保証に基づき交換された場合、売主は交換前の期間における元の欠陥品の使用に対して消費者に対価を請求できないとの判断を示した。この判決は、ドイツ法が以前要求していた使用利益の返還を排除したため、車両保証にとって重要であった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。<span class="credit">Cédric Puisney from Brussels, Belgium, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Weber and Putz（併合事件C-65/09およびC-87/09、2011年）：** 裁判所は、売主は欠陥品の撤去および代替品の設置費用を含む交換に要するすべての費用を負担しなければならないとの判断を示した。売主は費用の不均衡のみを理由に交換を拒否することはできない；代わりに売主は適切な金額を拠出することができる。
 

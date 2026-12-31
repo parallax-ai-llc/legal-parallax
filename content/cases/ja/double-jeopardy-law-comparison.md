@@ -4,7 +4,8 @@ name: "二重処罰の禁止：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑事手続法", "憲法", "人権"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_3.jpg/1280px-Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_3.jpg"
+imageCredit: "Killarnee, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_3.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Double_jeopardy"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-11"
 
 - **憲法裁判所決定 94Hun-Ka12（1994年）：** 第13条第1項の二重処罰条項は判決が確定した後にのみ適用され、上訴手続きは新たな訴追ではなく原審の継続を構成することを確認した。
 - **大法院判決 2009Do14407（2010年）：** 被告人に有利な新たに発見された証拠を理由とする確定有罪判決後の再審（재심）は、被告人の利益のために機能するものであるため、*ne bis in idem*に違反しないことを明確化した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="ソウル・鍾路区にある韓国憲法裁判所" loading="lazy" />
+<figcaption>ソウル・鍾路区にある韓国憲法裁判所<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## 米国
 
@@ -117,6 +123,11 @@ lastUpdated: "2026-03-11"
 | *Gamble v. United States* | 2019年 | 二重主権の法理を再確認（7対2） |
 | *Denezpi v. United States* | 2022年 | 二重主権を部族裁判所手続きに拡張 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Gamble v. United States（2019年）で二重主権の法理を再確認した合衆国最高裁判所" loading="lazy" />
+<figcaption>Gamble v. United States（2019年）で二重主権の法理を再確認した合衆国最高裁判所<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -145,6 +156,11 @@ lastUpdated: "2026-03-11"
 - この規定は二重処罰の禁止と遡及禁止の原則の双方に違反した
 
 この判決は、ドイツの*ne bis in idem*の保護が世界で最も絶対的なものの一つであり、最も重大な犯罪に対してさえ例外を許さないことを再確認した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2023年に殺人罪の無罪確定後の再審を認めた法律を違憲としたドイツ連邦憲法裁判所" loading="lazy" />
+<figcaption>2023年に殺人罪の無罪確定後の再審を認めた法律を違憲としたドイツ連邦憲法裁判所<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 再審手続の再開（Wiederaufnahme）
 
@@ -209,6 +225,11 @@ StPO第359条から第362条に基づき、刑事手続きは厳格に限定さ�
 
 大法廷は「確定」判決の意義を明確化し、判決は取消不能となった時点、すなわち通常の救済手段がもはや利用できない時点で確定すると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### EU基本権憲章：第50条
 
 **EU基本権憲章第50条**は以下のように規定している：
@@ -226,6 +247,11 @@ EU司法裁判所（CJEU）は独自の*ne bis in idem*判例法を発展させ�
 
 - **Menci (C-524/15, 2018)：** 同一加盟国内の並行的な刑事・行政税務手続きは、権利の制限が比例的であり真に補完的な目的を反映する場合、憲章第50条と両立し得る。
 - **Spasic (C-129/14, 2014)：** CISA第54条の執行条件（刑罰が執行済みまたは現在執行中であることの要件）は、憲章第50条と両立する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所<span class="credit">Cédric Puisney from Brussels, Belgium, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

@@ -4,7 +4,8 @@ name: "单独监禁：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑事诉讼法", "人权法", "矫正政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/ESP-cell.jpg/1280px-ESP-cell.jpg"
+imageCredit: "Thesab, <a href=\"https://commons.wikimedia.org/wiki/File:ESP-cell.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Solitary_confinement"
 lastUpdated: "2026-03-11"
@@ -75,6 +76,11 @@ lastUpdated: "2026-03-11"
 
 美国将更多个人关押在单独监禁中，超过其他任何民主国家，该做法深深嵌入矫正系统，尽管其心理伤害的证据不断增加，国内和国际批评也日益增长。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Aerial_shot_of_Pelican_Bay_State_Prison%2C_taken_27-July-2009.jpg/1280px-Aerial_shot_of_Pelican_Bay_State_Prison%2C_taken_27-July-2009.jpg" alt="加州鹈鹕湾州立监狱。Ashker v. Governor of California案(2015年)和解终结了其安全监区的无限期单独监禁。" loading="lazy" />
+<figcaption>加州鹈鹕湾州立监狱。Ashker v. Governor of California案(2015年)和解终结了其安全监区的无限期单独监禁。<span class="credit">Jelson25, <a href="https://commons.wikimedia.org/wiki/File:Aerial_shot_of_Pelican_Bay_State_Prison,_taken_27-July-2009.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 规模
 
 司法统计局和倡导组织的研究提供了以下估计：
@@ -120,6 +126,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国严格限制单独监禁，与其宪法对人的尊严和康复的承诺相一致。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Aerial_image_of_the_Stuttgart_prison_%28view_from_the_east%29.jpg/1280px-Aerial_image_of_the_Stuttgart_prison_%28view_from_the_east%29.jpg" alt="斯图加特-施塔姆海姆监狱,20世纪70年代红军派(RAF)成员曾在此被严格隔离关押。" loading="lazy" />
+<figcaption>斯图加特-施塔姆海姆监狱,20世纪70年代红军派(RAF)成员曾在此被严格隔离关押。<span class="credit">Carsten Steger, <a href="https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Stuttgart_prison_(view_from_the_east).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 宪法基础
 
@@ -167,6 +178,11 @@ lastUpdated: "2026-03-11"
 ### 《欧洲人权公约》第3条判例法
 
 **Ramirez Sanchez v. France [GC], Application No. 59450/00, Judgment of July 4, 2006：** 大审判庭评估了对恐怖分子"豺狼卡洛斯"长期单独监禁（超过八年）的情况。虽然在具体情况下（鉴于申请人可以观看电视、报纸、法律会见和医疗护理）未认定违反第3条，但法院确立了重要原则：完全的感官和社会隔离构成不人道待遇；长期单独监禁是不可取的；任何非因囚犯自身行为而施加的单独监禁必须受到特别严格的审查。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Cellule_du_quartier_d%27isolement_de_la_prison_Jacques-Cartier%2C_%C3%A0_travers_le_judas%2C_Rennes%2C_France.jpg/1280px-Cellule_du_quartier_d%27isolement_de_la_prison_Jacques-Cartier%2C_%C3%A0_travers_le_judas%2C_Rennes%2C_France.jpg" alt="法国监狱的隔离牢房。在Ramirez Sanchez v. France案(2006年)中,欧洲人权法院依第3条审查了长年单独监禁。" loading="lazy" />
+<figcaption>法国监狱的隔离牢房。在Ramirez Sanchez v. France案(2006年)中,欧洲人权法院依第3条审查了长年单独监禁。<span class="credit">Édouard Hue (User:EdouardHue), <a href="https://commons.wikimedia.org/wiki/File:Cellule_du_quartier_d%27isolement_de_la_prison_Jacques-Cartier,_%C3%A0_travers_le_judas,_Rennes,_France.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Ahmad v. Turkey, Application No. 9684/05, Judgment of December 16, 2014：** 法院认定在小牢房中约五个月的单独监禁，且通风、照明和卫生条件不足，加上限制户外运动和通信，违反了第3条。
 

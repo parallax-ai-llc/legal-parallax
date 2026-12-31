@@ -4,7 +4,8 @@ name: "Illegal Wiretapping: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Privacy Law", "Telecommunications Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/This_Phone_Is_Tapped.jpg/1280px-This_Phone_Is_Tapped.jpg"
+imageCredit: "david drexler, <a href=\"https://commons.wikimedia.org/wiki/File:This_Phone_Is_Tapped.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wiretapping"
 lastUpdated: "2026-03-11"
@@ -97,6 +98,11 @@ Edward Snowden's disclosure of classified NSA documents revealed:
 - **Section 215 Metadata Program:** Bulk collection of domestic telephone metadata
 - **UPSTREAM:** Interception of internet communications from fiber-optic cables
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Edward_Snowden-2.jpg" alt="Edward Snowden" loading="lazy" />
+<figcaption>Edward Snowden, whose 2013 disclosures revealed the scale of NSA bulk surveillance programs.<span class="credit">Laura Poitras / Praxis Films, <a href="https://commons.wikimedia.org/wiki/File:Edward_Snowden-2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **Legislative Response -- USA FREEDOM Act (2015):** Ended bulk metadata collection by requiring the government to obtain specific court orders for telecommunications metadata. Established the amicus curiae process for FISC proceedings.
 
 ### One-Party Consent
@@ -139,6 +145,11 @@ The G10 Act regulates surveillance by intelligence services, implementing the co
 
 **BVerfG, May 19, 2020 (1 BvR 2835/17 -- BND Act):** The Court ruled that the German foreign intelligence service's (BND) surveillance of foreign nationals' telecommunications violated fundamental rights under the Basic Law, even when conducted outside German territory.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG" alt="Federal Constitutional Court in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Constitutional Court (BVerfG) in Karlsruhe, whose rulings set the limits of telecommunications surveillance under Article 10 of the Basic Law.<span class="credit">Guido Radig at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Penalties
 
 | Offense | Penalty |
@@ -156,6 +167,11 @@ The G10 Act regulates surveillance by intelligence services, implementing the co
 The ECHR has developed the most comprehensive surveillance jurisprudence of any international court:
 
 **Klass and Others v. Germany (Application No. 5029/71, Judgment of September 6, 1978):** The first major surveillance case, in which the Court held that secret surveillance measures are compatible with Article 8 only if they are "strictly necessary" and subject to adequate safeguards. The Court recognized that the existence of legislation permitting surveillance may itself constitute an interference with Article 8 rights.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>The main courtroom of the European Court of Human Rights in Strasbourg, where Article 8 surveillance cases are heard.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Malone v. United Kingdom (Application No. 8691/79, Judgment of August 2, 1984):** The Court found a violation of Article 8 because UK law lacked a clear statutory framework governing communications interception. This decision prompted the UK to enact the Interception of Communications Act 1985.
 

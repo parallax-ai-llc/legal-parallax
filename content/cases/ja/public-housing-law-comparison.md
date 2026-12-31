@@ -4,7 +4,8 @@ name: "公営住宅：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["社会福祉", "住宅法", "都市計画"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/D%C3%B6bling_%28Wien%29_-_Karl-Marx-Hof.JPG/1280px-D%C3%B6bling_%28Wien%29_-_Karl-Marx-Hof.JPG"
+imageCredit: "C.Stadler/Bwag, <a href=\"https://commons.wikimedia.org/wiki/File:D%C3%B6bling_(Wien)_-_Karl-Marx-Hof.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Public_housing"
 lastUpdated: "2026-03-11"
@@ -75,11 +76,21 @@ LHは世界最大の公営住宅開発者であり、約120万戸の公共賃貸
 
 **憲法裁判所決定 2017Hun-Ba441（2019年）：** 裁判所は特定の人口統計グループを優先する公営住宅の配分基準の合憲性を支持し、脆弱な集団への優先配分は第34条および第35条第3項に基づく公共福祉を促進する国の憲法上の義務に資するものであり、第11条に基づく平等権を侵害しないと判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="ソウル・斎洞にある韓国憲法裁判所。" loading="lazy" />
+<figcaption>ソウル・斎洞にある韓国憲法裁判所。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### 法的枠組み
 
 **1937年米国住宅法（42 U.S.C. Section 1437 et seq.）：** 公営住宅当局が補助付き賃貸住宅を開発・管理するための枠組みを確立した基本的な連邦公営住宅法。この法律は何度も改正されており、最も重要なものは1974年住宅・地域開発法（セクション8を創設）および1998年質の高い住宅と就労責任法（QHWRA）である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Pruitt-igoeUSGS02.jpg/1280px-Pruitt-igoeUSGS02.jpg" alt="1970年代に取り壊されたセントルイスのプルーイット・アイゴー公営住宅。" loading="lazy" />
+<figcaption>1970年代に取り壊されたセントルイスのプルーイット・アイゴー公営住宅。<span class="credit">United States Geological Survey, <a href="https://commons.wikimedia.org/wiki/File:Pruitt-igoeUSGS02.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **住宅選択バウチャープログラム（セクション8）：** 最大の連邦賃貸支援プログラムであり、約230万のバウチャーを提供し、民間所有の住宅における賃借人の家賃を補助している。賃借人は調整後所得の30パーセントを家賃に充当し、PHAが支払基準額との差額を支払う。需要は供給を大幅に上回っており、ほとんどの法域で数年の待機リストがある。
 
@@ -144,6 +155,11 @@ LHは世界最大の公営住宅開発者であり、約120万戸の公共賃貸
 
 ベルリン州議会は2020年2月にMietendeckelgesetz（家賃上限法）を制定し、約150万戸のアパートに5年間の家賃凍結および家賃引き下げ要件を課した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="2021年にベルリンの家賃上限規制(Mietendeckel)を違憲とした連邦憲法裁判所。" loading="lazy" />
+<figcaption>2021年にベルリンの家賃上限規制(Mietendeckel)を違憲とした連邦憲法裁判所。<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BVerfGE 157, 223（2021年）――ベルリン家賃上限決定：** 連邦憲法裁判所は2021年4月15日にベルリン家賃上限を無効と判断し、民間賃貸借の家賃規制は基本法第74条第1項第1号（民事法）に基づく競合的連邦立法事項であり、連邦立法者がBGBの賃貸借規定およびMietpreisbremseを通じてその権限を網羅的に行使したと判示した。この決定は権限の逸脱（Kompetenzwidrigkeit）に基づくものであり、実体的な比例性ではなく、連邦レベルの家賃上限が合憲であるかどうかは未解決のままである。
 
 ### 賃借人保護
@@ -160,6 +176,11 @@ LHは世界最大の公営住宅開発者であり、約120万戸の公共賃貸
 ### ECHR第8条――住居の尊重に対する権利
 
 ECtHRの「住居」に関する判例法は強制退去に対する重要な保護を提供している：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Yordanova and Others v. Bulgaria（Application No. 25446/06、2012年4月24日）：** 裁判所は非公式居住地からのロマ住民の退去がブルガリアによる第8条違反であると認定した。裁判所は以下を確立した：
 - 住居を失う危険にある者は独立した裁判所によってその措置の比例性を判断してもらうことができなければならない

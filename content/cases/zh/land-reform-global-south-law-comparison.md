@@ -4,7 +4,8 @@ name: "土地改革：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "财产法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/MST02May2005_man_with_flag.jpg/1280px-MST02May2005_man_with_flag.jpg"
+imageCredit: "Valter Campanato/ABr, <a href=\"https://commons.wikimedia.org/wiki/File:MST02May2005_man_with_flag.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/br/deed.en\">CC BY 3.0 br</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Land_reform"
 lastUpdated: "2026-03-17"
@@ -142,6 +143,11 @@ lastUpdated: "2026-03-17"
 - **第185条：** 以下不受征收：中小型农村财产（前提是业主无其他财产）和有生产力的财产。
 - **第186条：** 当农村财产同时满足以下条件时即履行社会功能：(1)合理和充分利用，(2)充分利用自然资源和保护环境，(3)遵守劳动法规，(4)有利于业主和工人福祉的经营方式。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/MST_in_Brasilia_May05.jpeg/1280px-MST_in_Brasilia_May05.jpeg" alt="2005年5月,无地农民运动(MST)在巴西利亚游行" loading="lazy" />
+<figcaption>2005年5月,无地农民运动(MST)在巴西利亚游行。<span class="credit">Valter Campanato/ABr, <a href="https://commons.wikimedia.org/wiki/File:MST_in_Brasilia_May05.jpeg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/br/deed.en">CC BY 3.0 br</a></span></figcaption>
+</figure>
+
 **《土地法》（Estatuto da Terra，Lei No. 4.504/1964）：** 基础性的土地改革法律，界定了大庄园（latifundio，大型无生产力庄园）、小庄园（minifundio，低于经济可行规模的细分地块）和农村模块（modulos rurais）的概念。INCRA（国家殖民和土地改革研究所）管理该计划。
 
 **MST（无地农村工人运动）：** 成立于1984年，MST可以说是拉丁美洲最大的社会运动。其策略以有组织地占领（ocupacao）无生产力土地来施压征收为核心。MST已在约750万公顷土地上安置了超过370,000个家庭。占地的宪法和法律地位存在争议：
@@ -152,6 +158,11 @@ lastUpdated: "2026-03-17"
 ### 墨西哥：共有地制度
 
 **1917年宪法第27条：** 确立了国家对所有土地和水源拥有原始所有权的革命性原则，有权根据公共利益对私有财产施加条件。共有地（ejido）制度向农民社区授予集体土地权利。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/99/Emiliano_Zapata4.jpg" alt="埃米利亚诺·萨帕塔,其“土地与自由”的口号影响了1917年宪法中的村社(ejido)土地改革" loading="lazy" />
+<figcaption>埃米利亚诺·萨帕塔,其“土地与自由”的口号影响了1917年宪法中的村社(ejido)土地改革。<span class="credit">Agustín Casasola, <a href="https://commons.wikimedia.org/wiki/File:Emiliano_Zapata4.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **1992年改革（《土地法》）：** 修改第27条，允许共有地土地私有化——共有地成员可投票解散共有地并获得个人产权。与北美自由贸易协定和新自由主义重组相关的这一改革旨在实现农业现代化，但被批评加速了土地集中和原住民及农民社区的流离失所。
 
@@ -184,6 +195,11 @@ lastUpdated: "2026-03-17"
 ### 菲律宾：CARP
 
 **Republic Act No. 6657（《综合土地改革法》，1988年）：** 在科拉松·阿基诺总统任期内颁布，是后马科斯民主改革的基石。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Plowing_land_for_cane_planting_on_Hacienda_Luisita%2C_Central_Tarlac%2C_P.I.jpg/1280px-Plowing_land_for_cane_planting_on_Hacienda_Luisita%2C_Central_Tarlac%2C_P.I.jpg" alt="打拉省路易西塔庄园的甘蔗田耕作;该庄园后来成为CARP土地改革的焦点" loading="lazy" />
+<figcaption>打拉省路易西塔庄园的甘蔗田耕作;该庄园后来成为CARP土地改革的焦点。<span class="credit">USDA-ARS Sugarcane Field Station, <a href="https://commons.wikimedia.org/wiki/File:Plowing_land_for_cane_planting_on_Hacienda_Luisita,_Central_Tarlac,_P.I.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **适用范围：** 涵盖所有公有和私有农业用地，不论保有安排和生产的商品。该法适用于：佃农种植的水稻和玉米地、所有其他可处分和可转让的公有土地、所有私有农业用地（受保留限制），以及其他适宜农业的土地。
 

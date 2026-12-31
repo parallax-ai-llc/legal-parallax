@@ -4,7 +4,8 @@ name: "枪支管控：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["宪法", "公共安全", "枪支监管"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Glock_17_%28transparent_background%29.jpg/1280px-Glock_17_%28transparent_background%29.jpg"
+imageCredit: "U.S. Bureau of Alcohol, Tobacco, Firearms and Explosives, <a href=\"https://commons.wikimedia.org/wiki/File:Glock_17_(transparent_background).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gun_control"
 lastUpdated: "2026-03-11"
@@ -62,6 +63,11 @@ lastUpdated: "2026-03-11"
 
 **District of Columbia v. Heller, 554 U.S. 570 (2008)：**最高法院以5比4裁定，第二修正案保护与民兵服役无关的个人持有枪支权利，推翻了哥伦比亚特区的手枪禁令和扳机锁要求。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Antonin_Scalia_Official_SCOTUS_Portrait_crop.jpg/1280px-Antonin_Scalia_Official_SCOTUS_Portrait_crop.jpg" alt="撰写哥伦比亚特区诉赫勒案（2008年）多数意见的安东宁·斯卡利亚大法官。" loading="lazy" />
+<figcaption>撰写哥伦比亚特区诉赫勒案（2008年）多数意见的安东宁·斯卡利亚大法官。<span class="credit">Steve Petteway, photographer, Supreme Court of the United States, <a href="https://commons.wikimedia.org/wiki/File:Antonin_Scalia_Official_SCOTUS_Portrait_crop.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **McDonald v. City of Chicago, 561 U.S. 742 (2010)：**法院通过第十四修正案将第二修正案纳入对州和地方政府的适用。
 
 **New York State Rifle & Pistol Association v. Bruen, 597 U.S. 1 (2022)：**法院以6比3裁定，第二修正案和第十四修正案保护个人在家外携带手枪自卫的权利，枪支法规必须与"本国枪支监管的历史传统"一致。该判决以文本、历史和传统标准取代了手段-目的审查框架。
@@ -105,6 +111,11 @@ WaffG第4条要求任何希望获取、持有或携带枪支的人须获得许�
 
 **温嫩登枪击案（2009年3月11日）：**一名17岁少年在巴登-符腾堡州温嫩登的阿尔贝维尔实科中学使用其父亲合法持有但存放不当的手枪杀害了15人。2009年修正案引入了对枪支存储的突击检查、国家枪支登记册，并禁止了某些大口径运动射击枪支。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bundestag_Plenarsaal_24.06.2023_1.jpg/1280px-Bundestag_Plenarsaal_24.06.2023_1.jpg" alt="德国联邦议院全体会议厅；联邦议院在埃尔富特和温嫩登校园枪击案后收紧了《武器法》。" loading="lazy" />
+<figcaption>德国联邦议院全体会议厅；联邦议院在埃尔富特和温嫩登校园枪击案后收紧了《武器法》。<span class="credit">Chaddy, <a href="https://commons.wikimedia.org/wiki/File:Bundestag_Plenarsaal_24.06.2023_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **2020年修正案：**继哈勒犹太教堂袭击（2019年）和哈瑙袭击（2020年）之后，WaffG进一步修正以加强背景调查，包括在颁发许可证前向国内情报机构（宪法保卫局）查询。
 
 ## 欧洲人权法院与欧盟
@@ -112,6 +123,11 @@ WaffG第4条要求任何希望获取、持有或携带枪支的人须获得许�
 ### 欧盟枪支指令
 
 《欧洲枪支指令》（Directive 91/477/EEC），最初于1991年颁布并由Directive 2008/51/EC和Directive (EU) 2017/853大幅修正，为欧盟内枪支的获取、持有和转让建立了最低协调标准。该指令将枪支分为四类：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="欧盟《枪支指令》的共同立法者——欧洲议会全体会议厅。" loading="lazy" />
+<figcaption>欧盟《枪支指令》的共同立法者——欧洲议会全体会议厅。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | 类别 | 描述 | 监管方式 |
 |------|------|----------|
@@ -126,11 +142,21 @@ Directive 2017/853在2015年11月巴黎袭击事件后制定，加强了对A类�
 
 欧洲人权法院未根据《公约》承认个人携带武器的权利。但法院通过第2条（生命权）和第8条（私人生活）的视角处理了枪支相关问题：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Kotilainen and Others v. Finland（申诉号62439/12，2020年）：**法院在约克拉校园枪击案（2007年）和考哈约基校园枪击案（2008年）之后审查了芬兰的枪支许可制度，裁定第2条对国家施加了积极义务，要求建立和执行充分的枪支许可程序以防止可预见的生命威胁。
 
 ### 武器贸易条约（ATT）
 
 《武器贸易条约》（ATT）于2013年4月2日由联合国大会通过，2014年12月24日生效，为常规武器的跨境贸易建立了国际标准。该条约要求缔约国评估出口武器被用于实施严重违反国际人道主义法行为的风险，并在存在压倒性风险时拒绝出口授权。截至2026年，113个国家为ATT的缔约国。美国已签署但尚未批准该条约。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg/1280px-Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg" alt="纽约联合国总部。联合国大会于2013年通过《武器贸易条约》。" loading="lazy" />
+<figcaption>纽约联合国总部。联合国大会于2013年通过《武器贸易条约》。<span class="credit">Jakub Hałun, <a href="https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations,_New_York_City,_20231001_1103_1006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

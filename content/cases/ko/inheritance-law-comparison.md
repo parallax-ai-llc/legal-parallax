@@ -4,7 +4,8 @@ name: "상속: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["가족법", "재산법", "상속법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Testament_p.01_Victor_de_Marsac.jpg/1280px-Testament_p.01_Victor_de_Marsac.jpg"
+imageCredit: "GV3, <a href=\"https://commons.wikimedia.org/wiki/File:Testament_p.01_Victor_de_Marsac.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Inheritance"
 lastUpdated: "2026-03-11"
@@ -112,6 +113,11 @@ UPC는 모범 법정상속 제도를 규정한다:
 
 연방 유산세는 $13.61M(2024년 공제 한도, 물가 연동)을 초과하는 유산에 최고 40%의 세율로 적용된다. 2017년 세제개혁법(Tax Cuts and Jobs Act)은 공제 한도를 약 $5.5M에서 두 배로 인상하였으나, 이 인상분은 2025년 12월 31일 이후 만료될 예정이며 약 $7M(물가 조정 후)으로 환원된다. 무제한 배우자 공제(26 U.S.C. Section 2056)는 배우자에게의 비과세 이전을 허용한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Internal_Revenue_Service_Building.jpg" alt="워싱턴 D.C.의 미국 국세청(IRS) 건물" loading="lazy" />
+<figcaption>연방 유산세를 집행하는 미국 국세청(IRS).<span class="credit">Wallstreethotrod at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Internal_Revenue_Service_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 유언 방식
 
 대부분의 주에서는 증인식 유언(일반적으로 최소 2인의 증인 앞에서 유언자가 서명)을 요구한다. UPC는 중요 부분이 유언자의 자필인 경우 자필 유언(제2-502조)을 허용한다. 전자 유언은 점차 인정되고 있으며, 네바다(2001년), 인디애나(2018년) 및 여러 다른 주들이 전자 유언 법률을 제정하였다.
@@ -153,6 +159,11 @@ UPC는 모범 법정상속 제도를 규정한다:
 **청구권자:** 직계비속, 부모(직계비속이 없는 경우), 배우자.
 
 **연방헌법재판소 결정 (BVerfGE 112, 332, 2005년 4월 19일):** 연방헌법재판소는 유류분이 기본법 제14조 제1항(재산 및 상속)과 제6조 제1항(혼인과 가족의 보호)에 의해 헌법적으로 요구된다고 판시하였다. 자녀의 완전한 상속 배제는 가족 관계에서 비롯되는 피상속인 유산에 대한 헌법적 최소 참여권을 침해하는 것이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG" alt="카를스루에의 독일 연방헌법재판소" loading="lazy" />
+<figcaption>2005년 유류분(Pflichtteil)이 기본법 제14조 제1항과 제6조 제1항에 의해 헌법상 보장된다고 판단한 연방헌법재판소.<span class="credit">Guido Radig at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 유언 방식
 
@@ -196,6 +207,11 @@ EU 상속규정은 2015년 8월 17일 발효되어 EU 내(덴마크 및 아일�
 **Fabris v. France (Application No. 16574/08, 대재판부, 2013년 2월 7일):** 대재판부는 상속 권리를 균등화하는 새 법률의 혜택을 혼외 출생 자녀가 받지 못하도록 하는 경과 규정이 제14조 및 제1의정서 제1조를 위반한다고 판시하였다.
 
 **Briani and Others v. Italy (Application No. 33817/18, 2023년 11월 14일):** 재판소는 제1의정서 제1조에 따라 부당한 영향력을 이유로 유언에 이의를 제기할 상속인의 권리를 다루었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소" loading="lazy" />
+<figcaption>Marckx v. Belgium(1979)에서 혼인 외 출생자에게 평등한 상속권을 보장하도록 요구한 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### ECHR 제1의정서 제1조
 

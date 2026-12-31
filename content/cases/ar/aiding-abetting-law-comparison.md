@@ -4,7 +4,8 @@ name: "المساعدة والتحريض: تحليل قانوني مقارن ع�
 date: "2026-03-11"
 nationality: "مقارن"
 occupation: ["القانون الجنائي", "الاشتراك في الجريمة", "المسؤولية التبعية"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Statue_of_Lady_Justice%2C_Bangladesh.png"
+imageCredit: "AimanAbir18plus, <a href=\"https://commons.wikimedia.org/wiki/File:Statue_of_Lady_Justice%2C_Bangladesh.png\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aiding_and_abetting"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### الإطار القانوني
 
 يميز القانون الجنائي الكوري الجنوبي بين ثلاثة أشكال من المشاركة الجنائية: الفاعلون المشتركون (공동정범، المادة 30)، والمحرضون (교사범، المادة 31)، والشركاء/المساعدون (종범، المادة 32).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="المحكمة العليا الكورية في حي سوتشو بسيول." loading="lazy" />
+<figcaption>المحكمة العليا الكورية في حي سوتشو بسيول.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **المادة 32 -- الشريك (종범):** الفقرة 1: "كل من يساعد ويحرض فاعلاً أصلياً يُعاقب كشريك." الفقرة 2: "تُخفف عقوبة الشريك عن عقوبة الجريمة الأصلية." هذا التخفيف الإلزامي يميز القانون الكوري عن النهج الأمريكي في المسؤولية المتساوية.
 
@@ -65,6 +71,11 @@ lastUpdated: "2026-03-11"
 
 **18 U.S.C. Section 2 -- المساعدة والتحريض:** "(أ) كل من يرتكب جريمة ضد الولايات المتحدة أو يساعد أو يحرض أو يشير أو يأمر أو يحث أو يدبر ارتكابها، يُعاقب كفاعل أصلي. (ب) كل من يتسبب عمداً في تنفيذ فعل لو نفذه مباشرة هو أو آخر لكان جريمة ضد الولايات المتحدة، يُعاقب كفاعل أصلي."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="مبنى المحكمة العليا الأمريكية في واشنطن العاصمة." loading="lazy" />
+<figcaption>مبنى المحكمة العليا الأمريكية في واشنطن العاصمة.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 يلغي هذا النص فعلياً التمييز في القانون العام بين الفاعلين الأصليين والشركاء قبل الواقعة، مما يجعل جميع المشاركين مسؤولين بالتساوي. كما صرحت المحكمة العليا في Standefer v. United States, 447 U.S. 10 (1980)، فإن المادة 2 "تلغي التمييز بين الفاعلين الأصليين والشركاء وتجعلهم جميعاً فاعلين أصليين."
 
 **18 U.S.C. Section 3 -- الشريك بعد الواقعة:** الشخص الذي، مع علمه بارتكاب جريمة، يستقبل أو يعين أو يواسي أو يساعد الجاني لمنع أو عرقلة القبض عليه أو محاكمته أو معاقبته، يواجه عقوبة تصل إلى نصف العقوبة القصوى للجريمة الأساسية (أو 15 سنة إذا كانت الجريمة الأساسية معاقباً عليها بالسجن المؤبد أو الإعدام).
@@ -97,6 +108,11 @@ lastUpdated: "2026-03-11"
 ### الإطار القانوني
 
 يوفر القانون الجنائي الألماني تسلسلاً هرمياً مفصلاً للمشاركة، مميزاً بين الفاعلية (Täterschaft) والمشاركة (Teilnahme)، مع تقسيم الأخيرة إلى تحريض (Anstiftung) ومساعدة (Beihilfe).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="محكمة العدل الاتحادية (BGH)، أعلى محكمة مدنية وجنائية في ألمانيا، في كارلسروه." loading="lazy" />
+<figcaption>محكمة العدل الاتحادية (BGH)، أعلى محكمة مدنية وجنائية في ألمانيا، في كارلسروه.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **المادة 27 StGB -- المساعدة (Beihilfe):** "(1) كمساعد، كل من يساعد عمداً شخصاً آخر في ارتكاب فعل غير مشروع عمدي يُعاقب. (2) تُحدد عقوبة المساعد وفقاً للإطار القانوني المطبق على الفاعل. تُخفف العقوبة وفقاً للمادة 49(1)."
 
@@ -141,6 +157,11 @@ lastUpdated: "2026-03-11"
 تعالج المحكمة الأوروبية لحقوق الإنسان الاشتراك بشكل أساسي من خلال مبدأ الالتزامات الإيجابية وضمانات المحاكمة العادلة:
 
 **المادة 3 -- الالتزامات الإيجابية:** على الدول التزام إيجابي بوضع أحكام جنائية فعالة، بما في ذلك أطر اشتراك مناسبة، لحماية الأفراد من المعاملة المخالفة للمادة 3. اشترطت اجتهادات المحكمة في قضايا مثل M.C. ضد بلغاريا (الطلب رقم 39272/98، حكم 4 ديسمبر 2003) أن تضمن الدول تجريم جميع أشكال المشاركة في الجرائم الخطيرة ومحاكمتها بفعالية.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="مبنى حقوق الإنسان التابع للمحكمة الأوروبية لحقوق الإنسان في ستراسبورغ." loading="lazy" />
+<figcaption>مبنى حقوق الإنسان التابع للمحكمة الأوروبية لحقوق الإنسان في ستراسبورغ.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **المادة 6 -- المحاكمة العادلة في قضايا الاشتراك:** عالجت المحكمة مسائل محددة تتعلق بالمحاكمة العادلة الناشئة عن ملاحقات الاشتراك:
 

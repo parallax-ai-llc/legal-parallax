@@ -4,7 +4,8 @@ name: "人身保护令与自由保障：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "刑法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/1280px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg"
+imageCredit: "Barons and King John of England, <a href=\"https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Habeas_corpus"
 lastUpdated: "2026-03-16"
@@ -105,11 +106,21 @@ Statute of Westminster I（1275年，3 Edw. I c. 15）涉及保释权，确立�
 
 该令状在Edward I统治时期（1272-1307年）即从王座法院签发，其使用在整个14和15世纪不断扩大。年鉴记录了法院使用该令状调查皇家官员、私人和下级法院监禁合法性的早期案例。然而，该令状的效力受到若干程序缺陷的限制：在法院休庭期间不能签发，王室可以将囚犯转移至法院管辖范围之外的地点来规避，监狱看管人可以作出法院不愿深究的回避性答复。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Microcosm_of_London_Plate_024_-_Court_of_King%27s_Bench%2C_Westminster_Hall_%28colour%29.jpg/1280px-Microcosm_of_London_Plate_024_-_Court_of_King%27s_Bench%2C_Westminster_Hall_%28colour%29.jpg" alt="签发人身保护令的威斯敏斯特大厅王座法院（《伦敦缩影》，1808年）。" loading="lazy" />
+<figcaption>签发人身保护令的威斯敏斯特大厅王座法院（《伦敦缩影》，1808年）。<span class="credit">Thomas Rowlandson and Augustus Charles Pugin, <a href="https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_024_-_Court_of_King%27s_Bench,_Westminster_Hall_(colour).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 17世纪的危机
 
 17世纪的宪法冲突将人身保护令从一种有用的程序手段转变为根本性的宪法原则。五骑士案（Darnel's Case，1627年）因查理一世下令监禁五名因拒绝缴纳强制贷款的骑士而引发，他们寻求人身保护令。王室的答复仅声明骑士们被"per speciale mandatum domini regis"（依国王特别命令）拘留。法院接受这一答复为充分理由，裁定不能追究国王命令背后的原因——这一判决引发了强烈抗议，直接导致了Petition of Right（1628年）的提出。
 
 Petition of Right由议会向查理一世提出，宣布"任何自由人不得在无诉因的情况下被监禁或拘留，且该诉因须使其能依法答辩"。虽然查理批准了该请愿书，但在内战和护国政体期间其执行仍有问题。Bushell's Case（1670年），首席法官Vaughan释放了一名因作出与法官指示相反的陪审裁决而被审判法官监禁的陪审员，确立了人身保护令可用于挑战任何监禁（而不仅限于王室监禁）之合法性的原则。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Sir_Anthony_Van_Dyck_-_Charles_I_%281600-49%29_-_Google_Art_Project.jpg/1280px-Sir_Anthony_Van_Dyck_-_Charles_I_%281600-49%29_-_Google_Art_Project.jpg" alt="在五骑士案（1627年）中未说明理由即行关押、引发《权利请愿书》的查理一世，安东尼·范戴克绘。" loading="lazy" />
+<figcaption>在五骑士案（1627年）中未说明理由即行关押、引发《权利请愿书》的查理一世，安东尼·范戴克绘。<span class="credit">Anthony van Dyck, <a href="https://commons.wikimedia.org/wiki/File:Sir_Anthony_Van_Dyck_-_Charles_I_(1600-49)_-_Google_Art_Project.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Habeas Corpus Act 1679
 
@@ -120,6 +131,11 @@ Habeas Corpus Act 1679（31 Car. II c. 2），英格兰宪法的基础性法律�
 ### Sommersett's Case与令状的扩展
 
 Mansfield勋爵在Sommersett's Case（1772年）中的判决以最具戏剧性的方式展示了人身保护令保护自由的力量。James Sommersett，一名被其主人Charles Stewart带到英格兰的被奴役非洲人，在即将被运往牙买加时被扣押。Granville Sharp取得了人身保护令，Mansfield勋爵在听取了广泛的辩论后裁定，奴隶制的状态"如此令人憎恶，除实定法外不能以任何理由加以支持"。由于在英格兰没有发现确立奴隶制的实定法，Mansfield命令释放Sommersett。虽然该判决的范围一直受到历史学家的争议（它并未废除大英帝国的奴隶制），但它有力地证明了人身保护令可以挑战人身奴役制度本身。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/William_Murray%2C_1st_Earl_of_Mansfield_by_John_Singleton_Copley.jpg/1280px-William_Murray%2C_1st_Earl_of_Mansfield_by_John_Singleton_Copley.jpg" alt="审理萨默塞特案（1772年）的王座法院首席大法官曼斯菲尔德勋爵，约翰·辛格尔顿·科普利绘。" loading="lazy" />
+<figcaption>审理萨默塞特案（1772年）的王座法院首席大法官曼斯菲尔德勋爵，约翰·辛格尔顿·科普利绘。<span class="credit">John Singleton Copley, <a href="https://commons.wikimedia.org/wiki/File:William_Murray,_1st_Earl_of_Mansfield_by_John_Singleton_Copley.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 历史意义与现代遗产
 

@@ -4,7 +4,8 @@ name: "गोद लेना: एक अंतर-न्यायक्षे�
 date: "2026-03-11"
 nationality: "तुलनात्मक"
 occupation: ["पारिवारिक कानून", "बाल अधिकार", "अंतर्राष्ट्रीय कानून"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg/1280px-Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg"
+imageCredit: "TgsVenom, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_the_United_States_(Washington_D.C.).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adoption"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### कानूनी ढांचा
 
 दक्षिण कोरियाई गोद लेने का कानून दो शासनों के तहत संचालित होता है: नागरिक संहिता (민법) के अनुच्छेद 878-908 के तहत सामान्य गोद लेना (일반입양), जो अभिभावकत्व हस्तांतरण की तरह कार्य करता है और जैविक परिवार से संबंधों को पूरी तरह से नहीं तोड़ता, और Special Adoption Act के तहत विशेष गोद लेना (입양특례법에 의한 입양), जो जैविक पितृत्व के समकक्ष पूर्ण माता-पिता-बच्चे का संबंध बनाता है।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="सियोल के योइदो में नेशनल असेंबली भवन।" loading="lazy" />
+<figcaption>सियोल के योइदो में नेशनल असेंबली भवन।<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### ऐतिहासिक संदर्भ: अंतर्देशीय गोद लेना
 
@@ -93,6 +99,11 @@ Obergefell v. Hodges, 576 U.S. 644 (2015) के बाद, समलैंग�
 
 जर्मन गोद लेने का कानून BGB धारा 1741-1772, Adoption Placement Act (Adoptionsvermittlungsgesetz, AdVermiG), और 2021 के Adoptionshilfegesetz द्वारा शासित है।
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="कार्ल्सरूहे में जर्मनी के संघीय संवैधानिक न्यायालय का पुस्तकालय और न्यायकक्ष।" loading="lazy" />
+<figcaption>कार्ल्सरूहे में जर्मनी के संघीय संवैधानिक न्यायालय का पुस्तकालय और न्यायकक्ष।<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### गोद लेने के प्रकार
 
 **नाबालिगों का पूर्ण गोद लेना (Minderjährigenadoption, Volladoption):** BGB धारा 1755 के तहत, पूर्ण गोद लेना बच्चे और जैविक परिवार के बीच सभी कानूनी संबंधों को तोड़ता है।
@@ -124,6 +135,11 @@ Obergefell v. Hodges, 576 U.S. 644 (2015) के बाद, समलैंग�
 ### ECHR अनुच्छेद 8 न्यायशास्त्र
 
 **Strand Lobben v. Norway (आवेदन सं. 37283/13, ग्रैंड चैंबर, 10 सितंबर, 2019):** न्यायालय ने अनुच्छेद 8 का उल्लंघन पाया जहां नॉर्वे ने जैविक माता की इच्छा के विरुद्ध एक बच्चे के गोद लेने को अधिकृत किया बिना पुनर्मिलन की संभावना पर पर्याप्त विचार किए। ग्रैंड चैंबर ने इस बात पर बल दिया कि राष्ट्रीय प्राधिकरणों को यह प्रदर्शित करना चाहिए कि उन्होंने गोद लेने के सभी व्यावहारिक विकल्पों पर विचार किया है और गोद लेने को "विशेष रूप से महत्वपूर्ण कारणों" द्वारा समर्थित है।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="स्ट्रासबर्ग में यूरोपीय मानवाधिकार न्यायालय का मानवाधिकार भवन।" loading="lazy" />
+<figcaption>स्ट्रासबर्ग में यूरोपीय मानवाधिकार न्यायालय का मानवाधिकार भवन।<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **X and Others v. Austria (आवेदन सं. 19010/07, ग्रैंड चैंबर, 19 फरवरी, 2013):** न्यायालय ने अनुच्छेद 14 का अनुच्छेद 8 के साथ पठित उल्लंघन पाया जहां ऑस्ट्रियाई कानून ने अविवाहित विषमलैंगिक जोड़ों को अनुमति दी लेकिन समलैंगिक जोड़ों को दूसरे-माता-पिता गोद लेने के लिए आवेदन करने की अनुमति नहीं दी।
 

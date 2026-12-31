@@ -4,7 +4,8 @@ name: "Bigamy and Polygamy: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Family Law", "Religious Freedom"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Group_of_polygamists_in_the_Utah_Penitentiary_LCCN2002709525.jpg/1280px-Group_of_polygamists_in_the_Utah_Penitentiary_LCCN2002709525.jpg"
+imageCredit: "Library of Congress, <a href=\"https://commons.wikimedia.org/wiki/File:Group_of_polygamists_in_the_Utah_Penitentiary_LCCN2002709525.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bigamy"
 lastUpdated: "2026-03-11"
@@ -40,6 +41,11 @@ The provision criminalizes: (1) a married person who enters into another marriag
 
 **Constitutional Court Decision 2009헌바17 (February 26, 2015):** In a landmark 7-2 decision, the Constitutional Court struck down the criminalization of adultery (간통죄) under Article 241, holding that it violated the right to sexual self-determination and the right to privacy. The Court reasoned that criminal punishment was a disproportionate means of protecting marital fidelity in modern society, particularly given changes in gender equality and social attitudes.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="Constitutional Court of Korea building in Seoul" loading="lazy" />
+<figcaption>The Constitutional Court of Korea in Jongno-gu, Seoul, which reviews whether statutes conform to the Constitution.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **Impact on Bigamy:** The Court's decision specifically preserved the bigamy prohibition, distinguishing between the state's interest in protecting the institution of monogamous marriage (which justifies criminal sanctions) and the state's interest in enforcing sexual fidelity within marriage (which does not).
 
 ### Historical Context
@@ -63,6 +69,11 @@ Korea's monogamy requirement has roots in both traditional law and modern reform
 All 50 states criminalize bigamy, though penalties and enforcement vary enormously:
 
 **Reynolds v. United States, 98 U.S. 145 (1878):** The Supreme Court's foundational polygamy decision upheld the federal Anti-Bigamy Act of 1862 (Morrill Act) against a Free Exercise Clause challenge by George Reynolds, a member of the Church of Jesus Christ of Latter-day Saints. Chief Justice Waite's opinion established the "belief-action" distinction: "Laws are made for the government of actions, and while they cannot interfere with mere religious belief and opinions, they may with practices."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/38/George_Reynolds_%28LDS%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" alt="Portrait of George Reynolds" loading="lazy" />
+<figcaption>George Reynolds, secretary to Brigham Young, whose bigamy conviction the Supreme Court upheld in Reynolds v. United States (1878), rejecting a religious-freedom defence.<span class="credit">Young Men's Mutual Improvement Association, <a href="https://commons.wikimedia.org/wiki/File:George_Reynolds_(LDS).JPG">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Modern Developments
 
@@ -127,6 +138,11 @@ In 2018, the CDU/CSU parliamentary group proposed legislation explicitly barring
 ### European Court of Human Rights
 
 **Article 12 -- Right to Marry:** "Men and women of marriageable age have the right to marry and to found a family, according to the national laws governing the exercise of this right." The phrase "according to national laws" grants states a wide margin of appreciation in defining marriage.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Bibi v. United Kingdom (Application No. 19628/92, Commission Decision of June 29, 1992):** The European Commission of Human Rights held that the prohibition of polygamy did not violate Article 12 or Article 8, as the right to marry does not include the right to contract a polygamous marriage where domestic law prohibits it.
 

@@ -4,7 +4,8 @@ name: "이혼법: 글로벌 사우스 비교법적 분석"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법적 분석", "비교법", "가족법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Supreme_Court_of_India_front_view_03.jpg/1280px-Supreme_Court_of_India_front_view_03.jpg"
+imageCredit: "Pinakpani, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_front_view_03.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Divorce_law_by_country"
 lastUpdated: "2026-03-17"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-17"
 - 법원은 먼저 조정(调解)을 시도해야 한다. 조정이 실패하고 부부관계가 회복 불가능하게 파탄된(感情确已破裂) 경우, 법원은 이혼을 허가해야 한다.
 - 파탄을 구성하는 구체적 상황으로는 중혼 또는 제3자와의 동거, 가정폭력이나 학대, 도박이나 약물 중독, 2년 이상의 계속적 별거 등이 포함된다.
 - **"첫 번째 기각" 문제:** 중국 법원은 특히 비신청 배우자가 반대하는 경우 첫 번째 이혼 청구를 빈번하게 기각한다. 청구가 기각된 후, 신청 배우자는 재신청까지 6개월을 기다려야 한다(2021년에 추가된 제1079조 제5항은 법원이 이혼 청구를 기각한 후 당사자가 추가로 1년 이상 별거한 경우, 재신청 시 법원이 이혼을 허가해야 한다고 규정하여 악명 높은 "3회 청구" 이혼 문제를 다루었다).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Marriage_Registration_Office_of_Beijing_Haidian_Civil_Affairs_Bureau_%2820260101152942%29.jpg/1280px-Marriage_Registration_Office_of_Beijing_Haidian_Civil_Affairs_Bureau_%2820260101152942%29.jpg" alt="협의이혼이 등기되는 베이징 하이뎬구 민정국 혼인등기소" loading="lazy" />
+<figcaption>협의이혼이 등기되는 베이징 하이뎬구 민정국 혼인등기소<span class="credit">N509FZ, <a href="https://commons.wikimedia.org/wiki/File:Marriage_Registration_Office_of_Beijing_Haidian_Civil_Affairs_Bureau_(20260101152942).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 재산분할
 
@@ -108,6 +114,11 @@ Code of Criminal Procedure, 1973 제125조(현재 Bharatiya Nagarik Suraksha San
 
 **부양료:** Maintenance Act 99 of 1998은 부양료 청구 메커니즘을 제공하며, Divorce Act 제7조 제2항은 법원이 재산공동체 밖의 혼인으로부터의 이혼 시 각 당사자의 기여와 향후 필요를 고려하여 재산 재분배를 명할 수 있도록 허용한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Constitutional_Court_South_Africa.jpg" alt="Mayelane v Ngwenyama(2013)에서 관습혼 문제를 다룬 남아프리카공화국 헌법재판소" loading="lazy" />
+<figcaption>Mayelane v Ngwenyama(2013)에서 관습혼 문제를 다룬 남아프리카공화국 헌법재판소<span class="credit">Ashraf Hendricks, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 라틴아메리카
 
 ### 브라질: 무과실 혁명
@@ -146,6 +157,11 @@ Code of Criminal Procedure, 1973 제125조(현재 Bharatiya Nagarik Suraksha San
 **비무슬림 이혼(지방법원):** 민법전(BW/Burgerlijk Wetboek) 및 1975년 정부령 제9호에 의해 규율된다. 사유로는 간통, 악의적 유기, 5년 이상의 수감, 심각한 폭행, 장애, 계속적 분쟁이 포함된다.
 
 **재산분할:** 혼인 기간 중 취득한 혼인공동재산(harta bersama)은 이혼 시 균등하게 분할된다(혼인법 제37조; KHI 제97조). 혼인 전 재산(harta bawaan)은 원소유자에게 귀속된다. 종교법원이 이러한 원칙을 적용하지만, 지역 아다트(관습법)가 재산의 성격 규정에 영향을 미칠 수 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg/1280px-Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg" alt="인도네시아 무슬림 이혼 사건을 관할하는 보고르 종교법원(Pengadilan Agama)" loading="lazy" />
+<figcaption>인도네시아 무슬림 이혼 사건을 관할하는 보고르 종교법원(Pengadilan Agama)<span class="credit">Nur Cholis, <a href="https://commons.wikimedia.org/wiki/File:Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 필리핀: 이혼 없는 삶
 

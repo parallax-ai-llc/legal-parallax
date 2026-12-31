@@ -4,7 +4,8 @@ name: "网络战争：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["军事法", "网络安全法", "国际人道法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/CCDCOE_in_Tallinn_Estonia_-_NATO_Cooperative_Cyber_Defence_Centre_of_Excellence_%2853998864302%29.jpg/1280px-CCDCOE_in_Tallinn_Estonia_-_NATO_Cooperative_Cyber_Defence_Centre_of_Excellence_%2853998864302%29.jpg"
+imageCredit: "Tony Webster, <a href=\"https://commons.wikimedia.org/wiki/File:CCDCOE_in_Tallinn_Estonia_-_NATO_Cooperative_Cyber_Defence_Centre_of_Excellence_(53998864302).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cyberwarfare"
 lastUpdated: "2026-03-11"
@@ -111,6 +112,11 @@ USCYBERCOM于2009年作为二级统一司令部成立，2018年5月4日升格为
 
 BSI依据《BSI法》（BSI-Gesetz）设立，作为民用关键基础设施保护的国家网络安全机构。BSI运营联邦行政机构计算机应急响应团队（CERT-Bund），并发布年度报告"Die Lage der IT-Sicherheit in Deutschland"评估国家网络威胁态势。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9d/Bonn_BSI.jpg" alt="波恩的联邦信息安全局（BSI）大楼" loading="lazy" />
+<figcaption>位于波恩的联邦信息安全局（BSI）是德国负责民用关键基础设施的国家网络安全机构，并运营CERT-Bund。<span class="credit">Qualle, <a href="https://commons.wikimedia.org/wiki/File:Bonn_BSI.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 进攻性网络能力
 
 德国进攻性网络能力的发展以法律审慎和制度复杂性为特征。2017年成立的安全领域信息技术中央机构（ZITiS——Zentrale Stelle für Informationstechnik im Sicherheitsbereich）为联邦安全机构开发工具和能力。然而，情报机构（联邦情报局BND、联邦宪法保卫局BfV）出于情报目的使用进攻性网络工具与联邦国防军出于军事目的使用之间涉及不同的法律授权和监督机制。
@@ -121,6 +127,11 @@ BSI依据《BSI法》（BSI-Gesetz）设立，作为民用关键基础设施保�
 - **联邦议院黑客攻击（2015年）：** 归因于俄罗斯格鲁乌（APT28/Fancy Bear）；议会信息技术网络被入侵，包括默克尔总理的电子邮箱账户
 - **联邦外交部数据泄露（2017-2018年）：** 归因于俄罗斯Turla/Snake组织
 - **杜塞尔多夫医院攻击（2020年）：** 针对杜塞尔多夫大学医院的勒索软件攻击，是首起被认为导致患者死亡的网络攻击
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="联邦议院所在的柏林国会大厦" loading="lazy" />
+<figcaption>被归咎于俄罗斯格鲁乌APT28的2015年联邦议院黑客事件攻破了议会IT网络。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 欧洲人权法院与欧盟/国际
 
@@ -155,6 +166,11 @@ BSI依据《BSI法》（BSI-Gesetz）设立，作为民用关键基础设施保�
 ### 欧盟NIS2指令
 
 Directive (EU) 2022/2555（NIS2指令）自2024年10月18日起适用，大幅加强了整个欧盟的网络安全要求，扩大了涵盖实体的范围，实施更严格的事件报告义务（二十四小时内初始通知），要求供应链风险评估，并设定最高一千万欧元或全球年营业额百分之二的行政罚款。该指令加强了欧盟网络安全局（ENISA）的职权，并建立了欧盟网络危机联络组织网络（CyCLONe）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="布鲁塞尔欧盟委员会总部贝尔莱蒙大楼" loading="lazy" />
+<figcaption>自2024年10月18日起适用的NIS2指令扩大了欧盟的网络安全义务，并引入24小时内初步报告事件的要求。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 勒索软件作为国家安全威胁
 

@@ -4,7 +4,8 @@ name: "过失杀人：跨司法管辖区比较"
 date: "2025-01-15"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "比较法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ferry_Sewol_1.jpg"
+imageCredit: "jinjoo2713, <a href=\"https://commons.wikimedia.org/wiki/File:Ferry_Sewol_1.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Manslaughter"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ lastUpdated: "2026-03-11"
 
 **Commonwealth v. Welansky（马萨诸塞州，1944年）：** 波士顿椰林夜总会老板巴内特·韦兰斯基在其场所发生火灾、造成492人死亡后，被判非自愿过失杀人罪。韦兰斯基明知消防出口不合格且违反建筑规范。马萨诸塞州最高司法法院将恣意或鲁莽行为的标准定义为"故意的作为或不作为行为（在有义务作为的情况下），该行为极有可能导致他人遭受重大损害。"该案仍然是基于鲁莽不作为认定非自愿过失杀人的基础性判例。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Cocoanut_Grove_Memorial.jpg/1280px-Cocoanut_Grove_Memorial.jpg" alt="Commonwealth v. Welansky案背后的1942年波士顿椰林夜总会火灾纪念标志" loading="lazy" />
+<figcaption>Commonwealth v. Welansky案背后的1942年波士顿椰林夜总会火灾纪念标志<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Cocoanut_Grove_Memorial.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
+
 **People v. Berry（加利福尼亚州，1976年）：** 加利福尼亚州最高法院将谋杀定罪减轻为自愿过失杀人，认为受害者的持续挑衅（口头承认不忠）即使在传统的"冷静期"已过的情况下，也能支持激情杀人抗辩。法院认定"漫长的挑衅性行为过程……在杀人时达到了最终高潮"，扩大了激情杀人理论的时间范围。该案因其对挑衅抗辩的争议性扩展而在美国法学院中被广泛教授。
 
 **State v. Williams（华盛顿州，1971年）：** 一对美洲原住民夫妇在其17个月大的孩子因脓肿牙齿发展为致命感染而死亡后，被判非自愿过失杀人罪。由于担心孩子会被福利机构带走，这对父母未寻求医疗救助。法院适用了简单过失标准，而非更常见的重大过失或鲁莽标准，由此引发了关于非自愿过失杀人适当主观要件门槛的持续讨论。
@@ -70,6 +76,11 @@ lastUpdated: "2026-03-11"
 **第212条——故意杀人罪（Totschlag）**
 - 标准刑罚：5至15年有期徒刑
 - 在特别严重的情形下（besonders schwerer Fall）：无期徒刑
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="卡尔斯鲁厄的联邦最高法院(BGH)" loading="lazy" />
+<figcaption>卡尔斯鲁厄的联邦最高法院(BGH)<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 **第213条——减轻情节的故意杀人（Minder schwerer Fall des Totschlags）**
 - 刑罚：1至10年有期徒刑
@@ -98,6 +109,11 @@ lastUpdated: "2026-03-11"
 ### 第2条：生命权与国家义务
 
 欧洲人权法院本身不界定或起诉过失杀人，但其依据《欧洲人权公约》第2条的判例法对签约国在预防、调查和惩罚非法杀人（包括过失致死）方面创设了具有约束力的义务。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲人权法院<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 第2条施加了三类义务：
 

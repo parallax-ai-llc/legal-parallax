@@ -4,7 +4,8 @@ name: "黙秘権：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑事手続法", "憲法", "人権法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Chief_Justice_Earl_Warren_-_Miranda_v._Arizona_%281966%29.jpg"
+imageCredit: "Chief Justice Earl Warren (1891–1974), <a href=\"https://commons.wikimedia.org/wiki/File:Chief_Justice_Earl_Warren_-_Miranda_v._Arizona_(1966).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_silence"
 lastUpdated: "2026-03-11"
@@ -71,6 +72,11 @@ lastUpdated: "2026-03-11"
 
 連邦最高裁判所は、自己負罪拒否特権を確保するための有効な手続的保護措置の使用を立証しない限り、検察は被告人の身柄拘束下の取調べから生じた供述を使用してはならないと判示した。今日広く知られるMiranda警告は、捜査官が被疑者に以下を告知することを要求する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Ernesto_Miranda_1967.jpg" alt="ミランダ対アリゾナ事件の上告人エルネスト・ミランダ。" loading="lazy" />
+<figcaption>ミランダ対アリゾナ事件の上告人エルネスト・ミランダ。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Ernesto_Miranda_1967.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 1. 黙秘する権利を有すること。
 2. 供述はすべて法廷で不利に使用される可能性があること。
 3. 弁護人の権利を有すること。
@@ -123,6 +129,11 @@ lastUpdated: "2026-03-11"
 
 **BGH 5 StR 15/99 (1999)：** 連邦通常裁判所は、被告人の黙秘権の行使を有罪の不利な推認のために使用してはならないと確立した。裁判所は、黙秘権は単なる手続上の形式ではなく、黙秘が被告人に不利に取り扱われるならば損なわれる基本的保護であると強調した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="カールスルーエのドイツ連邦通常裁判所（Bundesgerichtshof）。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所（Bundesgerichtshof）。<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BGH 5 StR 73/06 (2007)：** 裁判所は公判前の警察による尋問の文脈における黙秘権の範囲を扱った。裁判所は、被疑者が黙秘権の告知を受けずに秘密捜査員により尋問された場合、得られた供述は、被疑者がその時点で正式に身柄を拘束されていなかったとしても証拠能力を有しないと判示した。
 
 ### StPO第136a条：禁止された取調方法
@@ -152,6 +163,11 @@ lastUpdated: "2026-03-11"
 ### ECHR第6条
 
 黙秘権は第6条に明示的には規定されていないが、公正な裁判の保障の暗黙の構成要素として承認されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Saunders v. United Kingdom (Application No. 19187/91, 1996)：** 裁判所は、DTI調査中に申立人から強制された供述を刑事手続きで使用することが第6条に違反すると判示した。裁判所は、自己負罪を拒否する権利は「主として被告人の黙秘の意思を尊重することに関わる」ものであり、推定無罪と密接に結びついていることを確立した。
 

@@ -4,7 +4,8 @@ name: "空气质量标准：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["环境法", "公共卫生", "大气监管"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Smog_nad_Los_Angeles.jpg/1280px-Smog_nad_Los_Angeles.jpg"
+imageCredit: "Mateusz Kudła, <a href=\"https://commons.wikimedia.org/wiki/File:Smog_nad_Los_Angeles.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Air_quality_law"
 lastUpdated: "2026-03-11"
@@ -66,6 +67,11 @@ lastUpdated: "2026-03-11"
 
 《清洁空气法》于1970年和1990年进行了全面修订，是历史上最成功的环境法律之一，据EPA估算截至2020年每年防止超过23万例过早死亡。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/LOS_ANGELES_IN_HEAVY_SMOG_-_NARA_-_552394.jpg/1280px-LOS_ANGELES_IN_HEAVY_SMOG_-_NARA_-_552394.jpg" alt="20世纪70年代《清洁空气法》成形时期，美国国家档案馆Documerica项目拍摄的浓雾笼罩下的洛杉矶。" loading="lazy" />
+<figcaption>20世纪70年代《清洁空气法》成形时期，美国国家档案馆Documerica项目拍摄的浓雾笼罩下的洛杉矶。<span class="credit">Gene Daniels (U.S. National Archives), <a href="https://commons.wikimedia.org/wiki/File:LOS_ANGELES_IN_HEAVY_SMOG_-_NARA_-_552394.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 国家环境空气质量标准（NAAQS）
 
 第109条要求EPA制定一级NAAQS（以充足的安全边际保护公共健康）和二级NAAQS（保护公共福利，包括能见度、农作物和材料）基准污染物标准：
@@ -101,6 +107,11 @@ lastUpdated: "2026-03-11"
 
 德国的空气质量监管主要由《联邦排放控制法》（Bundes-Immissionsschutzgesetz, BImSchG）管辖。BImSchG通过一系列条例（Verordnungen）实施欧盟《环境空气质量指令》和《工业排放指令》，其中最重要的是确立环境空气质量标准的第39号BImSchV（Verordnung uber Luftqualitatsstandards und Emissionshochstmengen）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Bundesverwaltungsgericht_Leipzig_Eingang_2013.jpg/1280px-Bundesverwaltungsgericht_Leipzig_Eingang_2013.jpg" alt="位于莱比锡的德国联邦行政法院。" loading="lazy" />
+<figcaption>位于莱比锡的德国联邦行政法院。<span class="credit">Tuxyso, <a href="https://commons.wikimedia.org/wiki/File:Bundesverwaltungsgericht_Leipzig_Eingang_2013.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 环境空气质量标准（第39号BImSchV）
 
 现行标准转化了EU Directive 2008/50/EC：
@@ -132,6 +143,11 @@ BImSchG要求第4号BImSchV所列设施获得许可（Genehmigungen）。许可�
 原指令确立了PM10、PM2.5、NO2、SO2、CO、铅、苯和臭氧的限值。不符合限值的情况已成为欧盟法院大量诉讼的主题：
 
 **Commission v. Italy (C-644/18, 2020)：** 意大利因系统性和持续性超过PM10日限值被认定违反。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Mobile_air_quality_monitoring_station_in_Z%C3%BCrich.jpg/1280px-Mobile_air_quality_monitoring_station_in_Z%C3%BCrich.jpg" alt="移动式空气质量监测站；环境空气指令依赖固定与移动采样点网络。" loading="lazy" />
+<figcaption>移动式空气质量监测站；环境空气指令依赖固定与移动采样点网络。<span class="credit">Balise42, <a href="https://commons.wikimedia.org/wiki/File:Mobile_air_quality_monitoring_station_in_Z%C3%BCrich.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Commission v. Germany (C-635/18, 2021)：** 德国因在众多空气质量区域系统性超过NO2年限值被认定违反。
 

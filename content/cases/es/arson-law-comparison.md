@@ -4,7 +4,8 @@ name: "Incendio Provocado: Un Análisis Jurídico Comparado"
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Derecho Penal", "Delitos contra la Propiedad", "Seguridad Pública"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Sungnyemun_restored.jpg/1280px-Sungnyemun_restored.jpg"
+imageCredit: "Mark Froelich, <a href=\"https://commons.wikimedia.org/wiki/File:Sungnyemun_restored.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arson"
 lastUpdated: "2026-03-11"
@@ -28,6 +29,11 @@ El incendio provocado — la provocación deliberada de fuego en bienes — es t
 ### Marco jurídico
 
 El incendio provocado está regulado por el Capítulo XIII del Código Penal coreano ("Delitos de incendio provocado e incendio causado por negligencia"), que comprende los Artículos 164 a 176. La severidad de la pena se determina principalmente por el tipo y estado de ocupación del bien incendiado.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Namdaemun_2008_fire-01.jpg/1280px-Namdaemun_2008_fire-01.jpg" alt="Sungnyemun la mañana siguiente al incendio provocado del 10 de febrero de 2008, que destruyó la mayor parte de su pabellón de madera." loading="lazy" />
+<figcaption>Sungnyemun la mañana siguiente al incendio provocado del 10 de febrero de 2008, que destruyó la mayor parte de su pabellón de madera.<span class="credit">hojusaram, <a href="https://commons.wikimedia.org/wiki/File:Namdaemun_2008_fire-01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 | Artículo | Delito | Pena |
 |----------|--------|------|
@@ -108,6 +114,11 @@ La mayoría de los estados clasifican el incendio provocado por grados, aunque l
 
 El derecho alemán sobre incendio provocado está codificado en el Capítulo Vigésimo Octavo del Strafgesetzbuch (StGB), Secciones 306 a 306f. La estructura refleja un sistema cuidadosamente graduado que avanza desde delitos contra la propiedad hasta delitos que ponen en peligro la vida.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="El Tribunal Federal de Justicia (BGH), máxima instancia civil y penal de Alemania, en Karlsruhe." loading="lazy" />
+<figcaption>El Tribunal Federal de Justicia (BGH), máxima instancia civil y penal de Alemania, en Karlsruhe.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 #### Sección 306 — Incendio provocado (Brandstiftung)
 
 Quien provoque un incendio o destruya mediante incendio, total o parcialmente, bienes pertenecientes a otro en las siguientes categorías será castigado con prisión de 1 a 10 años:
@@ -178,6 +189,11 @@ Prisión de 1 a 10 años por hacer un espacio vulnerable al fuego mediante almac
 ### Convenio Europeo de Derechos Humanos
 
 El CEDH no contiene una disposición específica que criminalice el incendio provocado. En cambio, el Tribunal aborda el incendio a través del prisma de las obligaciones positivas derivadas de los derechos sustantivos del Convenio.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="La sala de audiencias del Tribunal Europeo de Derechos Humanos en Estrasburgo." loading="lazy" />
+<figcaption>La sala de audiencias del Tribunal Europeo de Derechos Humanos en Estrasburgo.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 #### Artículo 2 — Derecho a la vida
 

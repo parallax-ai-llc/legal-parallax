@@ -4,7 +4,8 @@ name: "社会福利制度：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["社会福利", "宪法", "公共政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Signing_Of_The_Social_Security_Act.jpg/1280px-Signing_Of_The_Social_Security_Act.jpg"
+imageCredit: "Social Security Online, <a href=\"https://commons.wikimedia.org/wiki/File:Signing_Of_The_Social_Security_Act.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Welfare"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的社会福利制度经历了非凡的扩展，从发展时期的最低社会保护发展到全面的四支柱社会保险体系辅以经济状况调查援助。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Ministry_of_Health_and_Welfare%28South_Korea%29.JPG/1280px-Ministry_of_Health_and_Welfare%28South_Korea%29.JPG" alt="负责国民基本生活保障和养老金的世宗政府综合大楼保健福祉部。" loading="lazy" />
+<figcaption>负责国民基本生活保障和养老金的世宗政府综合大楼保健福祉部。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Health_and_Welfare(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **宪法基础——第34条（인간다운 생활을 할 권리）：**
 1. "所有公民有权享有合乎人之尊严的生活。"
@@ -101,6 +107,11 @@ EITC（26 U.S.C. Section 32）是联邦最大的工作家庭反贫困项目，�
 
 德国运营着世界上最全面的福利国家之一，编纂于《社会法典》（Sozialgesetzbuch, SGB）中。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/59/Otto_von_Bismarck_1885_%28cropped%29.jpg" alt="奥托·冯·俾斯麦,其19世纪80年代的社会保险立法奠定了德国福利国家的基础。" loading="lazy" />
+<figcaption>奥托·冯·俾斯麦,其19世纪80年代的社会保险立法奠定了德国福利国家的基础。<span class="credit">Unknown authorUnknown author, <a href="https://commons.wikimedia.org/wiki/File:Otto_von_Bismarck_1885_(cropped).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **宪法基础：**
 - **《基本法》第1条第1款（Menschenwuerde）：** "人之尊严不可侵犯。尊重和保护人之尊严是所有国家权力的义务。"
 - **《基本法》第20条第1款（Sozialstaatsprinzip）：** "德意志联邦共和国是一个民主的和社会的联邦国家。"
@@ -153,6 +164,11 @@ EITC（26 U.S.C. Section 32）是联邦最大的工作家庭反贫困项目，�
 - **第13条：** 社会和医疗救助权
 - **第14条：** 享受社会福利服务权
 - **第30条（修订宪章）：** 免受贫困和社会排斥权
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="欧洲委员会总部欧洲宫。欧洲委员会的《欧洲社会宪章》保障社会与经济权利。" loading="lazy" />
+<figcaption>欧洲委员会总部欧洲宫。欧洲委员会的《欧洲社会宪章》保障社会与经济权利。<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ECSR对国家遵守情况发布结论，并可受理集体申诉。在European Federation of National Organisations Working with the Homeless (FEANTSA) v. France（Complaint No. 39/2006）中，委员会认定法国因住房政策不足导致无家可归问题而违反了第31条和第16条。
 

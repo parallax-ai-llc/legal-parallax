@@ -4,7 +4,8 @@ name: "臓器売買の犯罪化：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "刑法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Council_of_Europe_Palais_de_l%27Europe_aerial_view.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe_aerial_view.JPG"
+imageCredit: "Architect: Henry Bernard Photo: Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe_aerial_view.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Organ_trafficking"
 lastUpdated: "2026-03-16"
@@ -140,6 +141,11 @@ TPG第8条は生体臓器提供のための厳格な要件を確立する：
 
 ドイツは、8つの加盟国（オーストリア、ベルギー、クロアチア、ドイツ、ハンガリー、ルクセンブルク、オランダ、スロベニア）にわたって臓器を配分する国際的な臓器共有組織であるEurotransplantに参加している。Eurotransplantは中央待機リストと医学的基準に基づく配分アルゴリズムを運営し、臓器の種類ごとに個別の配分規則を定めている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/03/IntlOrgan.png" alt="欧州の臓器交換機構の管轄地図" loading="lazy" />
+<figcaption>欧州の臓器交換機構の管轄地域:ユーロトランスプラント(青)、スカンジアトランスプラント(緑)、バルトトランスプラント(濃い赤)。<span class="credit">Gadren at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:IntlOrgan.png">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### Council of Europe Convention against Trafficking in Human Organs（Santiago de Compostela Convention、CETS No. 216）
@@ -160,6 +166,11 @@ TPG第8条は生体臓器提供のための厳格な要件を確立する：
 
 **第22条――被害者の保護：** 締約国は、臓器売買の被害者が関連する司法・行政手続きに関する情報、身体的・心理的・社会的回復のための支援、および加害者からの賠償にアクセスできることを確保しなければならない。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Santiago_Compostela_Cathedral_2023_-_Obradoiro_at_Dusk.jpg/1280px-Santiago_Compostela_Cathedral_2023_-_Obradoiro_at_Dusk.jpg" alt="夕暮れのオブラドイロ広場から見たサンティアゴ・デ・コンポステーラ大聖堂" loading="lazy" />
+<figcaption>2015年3月に人体臓器取引防止条約が署名のために開放されたサンティアゴ・デ・コンポステーラ。<span class="credit">Fernando Pascullo, <a href="https://commons.wikimedia.org/wiki/File:Santiago_Compostela_Cathedral_2023_-_Obradoiro_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### EU反人身売買指令（2011/36/EU）
 
 本指令は、「臓器の摘出」を人身売買の目的として明示的に含む（第2条第3項）。加盟国は、人身売買犯罪を最低5年以上の懲役（第4条第1項）、公務員による犯行または犯罪組織の枠組み内での犯行を含む加重事由がある場合は最低10年以上の懲役（第4条第2項）で犯罪化しなければならない。
@@ -174,15 +185,30 @@ TPG第8条は生体臓器提供のための厳格な要件を確立する：
 
 **Chowdury and Others v. Greece（Application No. 21884/15、2017年3月30日判決）：** 裁判所は、国が人身売買および強制労働を効果的に捜査・起訴しなかったとして第4条第2項の違反を認定し、臓器売買を含むすべての形態の人身売買に適用される積極的義務の枠組みを強化した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>Rantsev v. Cyprus and Russia(2010年)で人身取引が条約第4条の対象となると判示した欧州人権裁判所。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### WHO ヒト細胞・組織・臓器移植に関する指導原則
 
 WHO指導原則（1991年に当初採択、2010年に改訂）は移植政策の基盤的な倫理的枠組みを提供する。主要原則には以下が含まれる：細胞、組織、臓器は金銭的報酬なしに自由に提供されるべきであること、医師は臓器が商業的取引の対象であると信じる理由がある場合には移植手術に参加すべきではないこと、配分は金銭的考慮ではなく臨床的基準および倫理的規範に基づくべきであること。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/World_Health_Organisation_headquarters%2C_Geneva%2C_north_and_west_sides_2007.jpg/1280px-World_Health_Organisation_headquarters%2C_Geneva%2C_north_and_west_sides_2007.jpg" alt="ジュネーブの世界保健機関本部" loading="lazy" />
+<figcaption>ジュネーブの世界保健機関(WHO)本部。<span class="credit">Yann Forget, <a href="https://commons.wikimedia.org/wiki/File:World_Health_Organisation_headquarters,_Geneva,_north_and_west_sides_2007.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 
 ### 犯罪化の範囲
 
 4つの法域すべてが臓器の売買を犯罪化しているが、範囲と刑罰は異なる。韓国は臓器移植法に基づく直接的な臓器取引に対して最も厳しい最高刑（10年）を課す。米国のTVPAは臓器摘出目的の人身売買に対し大幅に重い刑罰（最大終身懲役）を規定するが、これは合意に基づく商業取引ではなく強制的な売買に適用される。ドイツのTPGの刑罰（最大5年）はNOTAの最高刑と一致し、StGBの人身売買規定は重大な事案で10年に達する。Santiago de Compostela Conventionは効果的、比例的、抑止的な制裁を要求するが、最低刑は定めていない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Organ_trade_legality_by_country.jpg/1280px-Organ_trade_legality_by_country.jpg" alt="国別の臓器売買の合法性を示す世界地図" loading="lazy" />
+<figcaption>国別の臓器売買の法的地位。<span class="credit">Bennett1203, <a href="https://commons.wikimedia.org/wiki/File:Organ_trade_legality_by_country.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 移植ツーリズム
 

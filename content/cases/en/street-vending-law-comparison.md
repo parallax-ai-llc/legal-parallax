@@ -4,7 +4,8 @@ name: "Street Vending: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Urban Law", "Commercial Law", "Labor Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Seoul_street_food_2011_march_28.jpg/1280px-Seoul_street_food_2011_march_28.jpg"
+imageCredit: "LinasD, <a href=\"https://commons.wikimedia.org/wiki/File:Seoul_street_food_2011_march_28.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Street_vendor"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Street vending regulation -- the legal framework governing the sale of goods and
 
 South Korea's street vending landscape is characterized by a large informal sector operating in a legal gray zone, with regulation fragmented across multiple statutes.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Seoul-Myeongdong-03.jpg" alt="Street stalls in Myeongdong, Seoul; Seoul's street-stall permit system regulates vendors on public roads." loading="lazy" />
+<figcaption>Street stalls in Myeongdong, Seoul; Seoul's street-stall permit system regulates vendors on public roads.<span class="credit">by thelearnr, <a href="https://commons.wikimedia.org/wiki/File:Seoul-Myeongdong-03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **Food Sanitation Act (식품위생법):** Article 37 requires all food service businesses to obtain a permit (허가), registration (등록), or notification (신고) from the local government. Street food vendors technically require notification as food service operators, but the vast majority operate without formal registration. Article 97 provides penalties of up to 3 years imprisonment or KRW 30 million fine for operating a food business without required permits.
 
 **Road Act (도로법) Article 61:** Prohibits the unauthorized occupation of public roads for commercial purposes. Violation carries administrative fines and removal orders. Article 61 is the primary legal basis for enforcement actions against street vendors occupying sidewalks and roadways.
@@ -56,6 +62,11 @@ Seoul has adopted a pragmatic approach, designating approximately 3,000 "tolerat
 
 Street vending regulation in the United States is overwhelmingly a municipal matter, creating vast variation between cities.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Halal_Food_Stand_at_Night_-_Manhattan_-_New_York_-_NY_-_USA_%2852498013071%29.jpg/1280px-Halal_Food_Stand_at_Night_-_Manhattan_-_New_York_-_NY_-_USA_%2852498013071%29.jpg" alt="A halal food cart in Manhattan; New York City caps the number of mobile food vending permits." loading="lazy" />
+<figcaption>A halal food cart in Manhattan; New York City caps the number of mobile food vending permits.<span class="credit">Adam Jones from Kelowna, BC, Canada, <a href="https://commons.wikimedia.org/wiki/File:Halal_Food_Stand_at_Night_-_Manhattan_-_New_York_-_NY_-_USA_(52498013071).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **New York City:** The City operates a highly restrictive permit system. Mobile food vendor licenses are capped at approximately 5,100, with a waiting list that has historically exceeded 10,000 applicants and wait times of 15-20 years. Street Vendor Project advocacy led to the passage of Int. 1116 (2021), which created 400 new food vending permits and established a Street Vendor Advisory Board. Penalties for vending without a license range from $200 to $1,000 per violation.
 
 **Los Angeles / California SB 946 (2018):** California's Safe Sidewalk Vending Act, signed by Governor Jerry Brown on September 17, 2018, decriminalized sidewalk vending statewide and prohibited cities from imposing criminal penalties on vendors. Cities may adopt regulatory frameworks including permits, food safety requirements, and spatial restrictions but cannot criminalize vending itself. Los Angeles implemented the Sidewalk Vending Program in 2022 with a permit fee of $541 annually.
@@ -75,6 +86,11 @@ Street vending regulation in the United States is overwhelmingly a municipal mat
 ### Legal Framework
 
 Germany's street vending regulation reflects its tradition of orderly public space management and high commercial formalization.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Currywurst_Stand_Berlin.jpg/1280px-Currywurst_Stand_Berlin.jpg" alt="A currywurst stand in Berlin; street trading requires a special-use permit (Sondernutzungserlaubnis) for public roads." loading="lazy" />
+<figcaption>A currywurst stand in Berlin; street trading requires a special-use permit (Sondernutzungserlaubnis) for public roads.<span class="credit">Geoprofi Lars, <a href="https://commons.wikimedia.org/wiki/File:Currywurst_Stand_Berlin.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Gewerbeordnung (GewO) Section 55 -- Reisegewerbe (Itinerant Trade):** Mobile commercial activity -- including street vending, door-to-door sales, and market trading -- requires a Reisegewerbekarte (itinerant trade license) issued by the Ordnungsamt (public order office). The license is granted upon application and proof of reliability (Zuverlässigkeit). Certain activities are exempt, including the sale of self-produced agricultural products and charitable sales. Operating without the required license constitutes an Ordnungswidrigkeit punishable by fines up to EUR 5,000 (Section 145 GewO).
 

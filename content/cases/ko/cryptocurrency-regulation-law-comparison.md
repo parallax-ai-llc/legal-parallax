@@ -4,7 +4,8 @@ name: "암호화폐 및 디지털 자산 규제: 다국적 비교"
 date: "2025-02-25"
 nationality: "글로벌"
 occupation: ["법률 분석", "형법", "비교법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Upbit_Entrence.jpg/1280px-Upbit_Entrence.jpg"
+imageCredit: "Altostratus, <a href=\"https://commons.wikimedia.org/wiki/File:Upbit_Entrence.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cryptocurrency_regulation"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국은 아시아에서 가장 상세한 암호화폐 규제 체계 중 하나를 발전시켜 왔으며, 이는 국민의 약 13-15%가 암호자산을 보유하는 매우 높은 암호화폐 채택률에 의해 추동되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="서울 여의도의 국회의사당" loading="lazy" />
+<figcaption>국회는 2023년 6월 30일 한국 최초의 포괄적 가상자산 법률인 가상자산 이용자 보호법을 통과시켰으며, 이 법은 2024년 7월 19일 시행되었다.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **가상자산이용자보호법 (VAUPA, 2023):**
 
@@ -73,6 +79,11 @@ VAUPA 이전에 특금법(2021년 개정)은 VASP에게 한국금융정보분석
 ### 연방 체계
 
 미국의 암호화폐에 대한 규제 접근은 여러 연방 기관이 중첩된 관할권을 주장하는 관할권 분절을 특징으로 한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg/1280px-Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg" alt="워싱턴 D.C.의 미국 증권거래위원회 본부 정면" loading="lazy" />
+<figcaption>SEC는 CFTC, FinCEN과 함께 미국에서 가상자산에 대해 중첩적 권한을 주장하는 여러 연방기관 중 하나이다.<span class="credit">David (Flickr user: dbking), <a href="https://commons.wikimedia.org/wiki/File:Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters,_Washington,_D.C.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **증권거래위원회 (SEC):**
 
@@ -127,6 +138,11 @@ VAUPA 이전에 특금법(2021년 개정)은 VASP에게 한국금융정보분석
 
 독일은 EU 전역의 MiCA 요건을 상위에 적용하기 전에 디지털 자산을 기존 금융 규제 체계에 통합함으로써 유럽에서 가장 암호화폐 친화적인 관할권 중 하나로 자리매김하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg" alt="본의 연방금융감독청(BaFin) 건물" loading="lazy" />
+<figcaption>BaFin은 처음에는 은행법(KWG)에 따라, 현재는 MiCA 인가 관할 당국으로서 독일의 가상자산 사업자를 감독한다.<span class="credit">Thomas Wolf ( Der Wolf im Wald ), <a href="https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **Kreditwesengesetz (KWG -- 독일 은행법):**
 
 독일은 EU 회원국 중 최초로 암호화폐 수탁(Kryptoverwahrgeschäft)을 규제 금융서비스로 정의하였다. 제4차 EU 자금세탁방지지침 이행법(2020)은 KWG를 개정하여 다음을 포함시켰다:
@@ -179,6 +195,11 @@ ECHR이 금융시장을 직접 규제하지는 않지만, 여러 협약상 권�
 ### 주요 판례법
 
 **MiCA Regulation (EU) 2023/1114 -- Markets in Crypto-Assets:**
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="스트라스부르 유럽의회 본회의장" loading="lazy" />
+<figcaption>유럽의회와 이사회는 가상자산 규제를 위한 EU의 핵심 법률인 MiCA, 즉 규정 (EU) 2023/1114를 채택했다.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 MiCA는 암호화폐 규제를 위한 EU의 주요 입법 수단이다. 구조:
 

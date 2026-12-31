@@ -4,7 +4,8 @@ name: "Maritime Pollution: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Maritime Law", "Environmental Law", "International Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg/1280px-Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marine_pollution"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ The Act implements South Korea's obligations under the International Convention 
 
 On December 7, 2007, the Hong Kong-registered oil tanker Hebei Spirit was struck by a crane barge owned by Samsung Heavy Industries while at anchor approximately 5 nautical miles off Taean, South Chungcheong Province. The collision ruptured three cargo tanks, releasing approximately 10,900 tonnes of crude oil into the Yellow Sea. The spill contaminated over 375 kilometers of coastline, devastated local fishing and aquaculture industries, and became the worst maritime environmental disaster in Korean history.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/A_monument_of_2007_Samsung-Hebei_Spirit_oil_spill.JPG/1280px-A_monument_of_2007_Samsung-Hebei_Spirit_oil_spill.JPG" alt="Monument to the 2007 Hebei Spirit oil spill off Taean" loading="lazy" />
+<figcaption>Monument to the 2007 Hebei Spirit oil spill off Taean<span class="credit">Jjw, <a href="https://commons.wikimedia.org/wiki/File:A_monument_of_2007_Samsung-Hebei_Spirit_oil_spill.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 The aftermath prompted comprehensive legislative reform. The Marine Environment Management Act was substantially strengthened, response protocols were overhauled, and a domestic compensation regime supplementing the IOPC Fund was established. Criminal proceedings resulted in the conviction of both the Hebei Spirit's master and the Samsung Heavy Industries employees responsible for the barge. The Supreme Court of Korea (대법원) ultimately confirmed Samsung Heavy Industries' liability in 2015.
 
 ### Penalties
@@ -60,6 +66,11 @@ South Korea has designated over 30 marine protected areas under the Marine Ecosy
 ### Legal Framework
 
 The United States maintains the world's most comprehensive unilateral maritime pollution regime, structured around three principal statutes.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Exxon_Valdez_Cleanup.jpg/1280px-Exxon_Valdez_Cleanup.jpg" alt="Cleanup after the 1989 Exxon Valdez spill, which prompted the Oil Pollution Act of 1990" loading="lazy" />
+<figcaption>Cleanup after the 1989 Exxon Valdez spill, which prompted the Oil Pollution Act of 1990<span class="credit">PH2 POCHE, <a href="https://commons.wikimedia.org/wiki/File:Exxon_Valdez_Cleanup.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Oil Pollution Act of 1990 (OPA 90, 33 U.S.C. Section 2701 et seq.):** Enacted on August 18, 1990, in direct response to the Exxon Valdez oil spill of March 24, 1989, OPA 90 established a strict liability regime for oil discharges into navigable waters, shorelines, and the exclusive economic zone. Key provisions include mandatory double-hull requirements for tank vessels, creation of the Oil Spill Liability Trust Fund (currently funded at approximately $3.318 billion through a per-barrel tax on imported and domestically produced oil), mandatory oil spill response plans for vessels and facilities, and the elimination of liability caps for parties found to have acted with gross negligence or willful misconduct.
 
@@ -138,6 +149,11 @@ EMSA, established by Regulation (EC) No 1406/2002, provides technical assistance
 ### European Court of Human Rights
 
 The ECHR has addressed marine pollution through the lens of Article 8 (right to respect for private and family life) and Article 2 (right to life).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights, Strasbourg" loading="lazy" />
+<figcaption>Courtroom of the European Court of Human Rights, Strasbourg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Tatar v. Romania (Application No. 67021/01, Judgment of January 27, 2009):** While primarily concerning freshwater contamination from the Baia Mare cyanide spill, the Court established that severe environmental pollution, including that affecting marine and aquatic ecosystems, can constitute interference with Article 8 rights, even absent proof of direct physical harm to the applicant.
 

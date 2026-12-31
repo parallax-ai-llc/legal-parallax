@@ -4,7 +4,8 @@ name: "捜索・押収：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑事手続法", "憲法", "プライバシー法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/National_Archives_of_the_United_States_-_Bill_of_Rights.jpg/1280px-National_Archives_of_the_United_States_-_Bill_of_Rights.jpg"
+imageCredit: "Runner1928, <a href=\"https://commons.wikimedia.org/wiki/File:National_Archives_of_the_United_States_-_Bill_of_Rights.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Search_and_seizure"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 **憲法第12条第3項：**「逮捕、拘禁、押収または捜索の場合には、検察官の請求に基づき正当な手続きを経て裁判官が発付した令状を提示しなければならない。」
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Seoul_Central_District_Prosecutors%27_Office_2026.jpg/1280px-Seoul_Central_District_Prosecutors%27_Office_2026.jpg" alt="ソウル中央地方検察庁。韓国の押収・捜索には検事が請求した令状が必要である。" loading="lazy" />
+<figcaption>ソウル中央地方検察庁。韓国の押収・捜索には検事が請求した令状が必要である。<span class="credit">Endearing9721, <a href="https://commons.wikimedia.org/wiki/File:Seoul_Central_District_Prosecutors%27_Office_2026.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 **憲法第16条：**「すべての国民は住居の自由について侵害されない。住居における捜索または押収については、検察官の請求に基づき裁判官が発付した令状を提示しなければならない。」
 
@@ -71,6 +77,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 **修正第4条：**「人民が、その身体、住居、書類および所持品において、不合理な捜索および押収から安全である権利は侵してはならない。令状は、宣誓または確約による裏付けのある相当な理由に基づき、かつ捜索すべき場所および押収すべき人または物を特定して記述しなければ、発付されてはならない。」
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="ワシントンD.C.の米国連邦最高裁判所。Katz(1967年)、Riley(2014年)、Carpenter(2018年)は修正第4条の保護を通話・携帯電話・位置情報に広げた。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。Katz(1967年)、Riley(2014年)、Carpenter(2018年)は修正第4条の保護を通話・携帯電話・位置情報に広げた。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 主要な最高裁判決
 
@@ -113,6 +124,11 @@ Carpenter v. United States, 585 U.S. 296 (2018)において、最高裁判所は
 
 「（1）住居は不可侵である。（2）捜索は裁判官のみが、または緊急の場合には法律により指定されたその他の機関が許可することができ、法律に定められた方法によってのみ実施することができる。」
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg" alt="カールスルーエのドイツ連邦憲法裁判所。オンライン捜索や通信データ保存に関する決定でデジタル監視の限界を定めた。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所。オンライン捜索や通信データ保存に関する決定でデジタル監視の限界を定めた。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### StPOの捜索・押収に関する規定
 
 | 条文 | 内容 |
@@ -152,6 +168,11 @@ Carpenter v. United States, 585 U.S. 296 (2018)において、最高裁判所は
 ### 主要なECHR判決
 
 **Funke v. France (Application No. 10828/84, 1993)：** 裁判所は、フランスの税関職員が司法令状なしに行政的許可のみに基づいて申立人の住居を捜索した事案で第8条の違反を認定した。裁判所は、住居の捜索には実効的な司法的監督が必要であることを強調した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧州人権裁判所の法廷。Big Brother Watch v. UK(2021年)は第8条に照らして大量傍受を審査した。" loading="lazy" />
+<figcaption>欧州人権裁判所の法廷。Big Brother Watch v. UK(2021年)は第8条に照らして大量傍受を審査した。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Iliya Stefanov v. Bulgaria (Application No. 65755/01, 2008)：** 裁判所は、弁護士の事務所に対する捜索が十分な司法的監督および弁護士の職業上の秘匿特権を保護する手続的保障に服していなかった事案で第8条の違反を認定した。
 

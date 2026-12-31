@@ -4,7 +4,8 @@ name: "Status of Forces Agreements: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["International Law", "Military Law", "Bilateral Agreements"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Brussels_NATO_Headquarters.jpg/1280px-Brussels_NATO_Headquarters.jpg"
+imageCredit: "Ad Meskens, <a href=\"https://commons.wikimedia.org/wiki/File:Brussels_NATO_Headquarters.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Status_of_forces_agreement"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Status of forces agreements (SOFAs) -- bilateral or multilateral international a
 ### Legal Framework
 
 The ROK-US SOFA was concluded pursuant to Article IV of the Mutual Defense Treaty between the Republic of Korea and the United States (한미상호방위조약, signed October 1, 1953). The original SOFA was signed on July 9, 1966, and entered into force on February 9, 1967. A significant revision was agreed in 2001, following years of public pressure catalyzed by incidents involving US military personnel.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/U_S_Army_Garrison_Humphreys_Change_of_Command_Ceremony_%289173924%29.jpg/1280px-U_S_Army_Garrison_Humphreys_Change_of_Command_Ceremony_%289173924%29.jpg" alt="A ceremony at U.S. Army Garrison Humphreys in Pyeongtaek; U.S. forces in Korea are governed by the Korea–U.S. SOFA." loading="lazy" />
+<figcaption>A ceremony at U.S. Army Garrison Humphreys in Pyeongtaek; U.S. forces in Korea are governed by the Korea–U.S. SOFA.<span class="credit">U.S. Army USAG-H by [null Courtesy], <a href="https://commons.wikimedia.org/wiki/File:U_S_Army_Garrison_Humphreys_Change_of_Command_Ceremony_(9173924).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Criminal Jurisdiction (Article XXII)
 
@@ -64,6 +70,11 @@ Approximately 12,000 Korean nationals are employed by US Forces Korea (USFK) und
 
 The United States maintains SOFAs with over 100 countries, operating the world's largest network of overseas military installations (approximately 750 bases in about 80 countries). The principal multilateral SOFA is the NATO Status of Forces Agreement (Agreement between the Parties to the North Atlantic Treaty regarding the Status of their Forces, June 19, 1951).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Aerial_photograph_of_the_Pentagon.jpg/1280px-Aerial_photograph_of_the_Pentagon.jpg" alt="The Pentagon, headquarters of the U.S. Department of Defense, which negotiates SOFAs with host states." loading="lazy" />
+<figcaption>The Pentagon, headquarters of the U.S. Department of Defense, which negotiates SOFAs with host states.<span class="credit">David, <a href="https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_the_Pentagon.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **NATO SOFA Article VII (Criminal Jurisdiction):** The cornerstone provision establishes concurrent jurisdiction with priorities: the sending state has primary jurisdiction over offenses arising from official duty and offenses against the sending state's property, security, or personnel; the host state has primary jurisdiction in all other cases. Either state may request a waiver of its primary jurisdiction.
 
 **Bilateral SOFAs:** The US negotiates bilateral SOFAs tailored to specific relationships. Key bilateral SOFAs include the ROK-US SOFA, the Japan-US SOFA (Agreement Under Article VI of the Treaty of Mutual Cooperation and Security, 1960), the Philippines Visiting Forces Agreement (VFA, 1998; Enhanced Defense Cooperation Agreement, 2014), and the Iraq-US Strategic Framework Agreement (2008).
@@ -92,6 +103,11 @@ The Military Claims Act (10 U.S.C. Section 2734) authorizes the settlement of cl
 ### Legal Framework
 
 Germany hosts the largest US military presence in Europe, with approximately 35,000 US personnel at installations including Ramstein Air Base, Landstuhl Regional Medical Center, and the US Army Garrison Stuttgart. The legal framework for foreign forces in Germany operates through multiple layers.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Europe_District_supported%2C_managed_construction_projects_around_U.S._air_base_%283985995069%29.jpg/1280px-Europe_District_supported%2C_managed_construction_projects_around_U.S._air_base_%283985995069%29.jpg" alt="Ramstein Air Base in Rhineland-Palatinate; U.S. forces in Germany operate under the NATO SOFA and its Supplementary Agreement." loading="lazy" />
+<figcaption>Ramstein Air Base in Rhineland-Palatinate; U.S. forces in Germany operate under the NATO SOFA and its Supplementary Agreement.<span class="credit">U.S. Army Corps of Engineers Europe District from Wiesbaden, Germany, <a href="https://commons.wikimedia.org/wiki/File:Europe_District_supported,_managed_construction_projects_around_U.S._air_base_(3985995069).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **NATO SOFA (1951):** Germany acceded to the NATO SOFA upon joining NATO in 1955. The Agreement applies to all NATO forces stationed in Germany.
 
@@ -125,6 +141,11 @@ The end of the Cold War and subsequent US military realignments resulted in sign
 ### NATO SOFA Framework
 
 The NATO SOFA of June 19, 1951, provides the foundational multilateral SOFA framework for Western military alliances. All NATO member states are parties. Key provisions include: Article I (definitions of "force," "civilian component," and "dependent"); Article VII (criminal jurisdiction); Article VIII (civil claims and damages); and Article IX (customs and tax exemptions).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg. Al-Skeini v. UK (2011) extended Convention jurisdiction to British forces abroad." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg. Al-Skeini v. UK (2011) extended Convention jurisdiction to British forces abroad.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### ECtHR Jurisprudence
 

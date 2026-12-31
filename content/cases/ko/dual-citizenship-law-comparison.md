@@ -4,7 +4,8 @@ name: "이중국적: 관할권 간 비교"
 date: "2025-02-25"
 nationality: "글로벌"
 occupation: ["법률 분석", "형법", "비교법학"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Passports-assorted.jpg/1280px-Passports-assorted.jpg"
+imageCredit: "Normadic, Quistnix and others, <a href=\"https://commons.wikimedia.org/wiki/File:Passports-assorted.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Multiple_citizenship"
 lastUpdated: "2026-03-11"
@@ -28,6 +29,11 @@ lastUpdated: "2026-03-11"
 | 국적법 제12조 | 한국 국적 포기 | 자발적 포기 허용; 취소 불가 |
 | 국적법 제13조 | 국적 선택 기한 | 22세까지(여성), 또는 18세가 되는 해의 3월 31일까지(남성), 연장 가능 |
 | 병역법 제70조 | 병역 기간 중 국적 포기 금지 | 남성은 18세부터 병역 이행 완료 시까지 한국 국적을 포기할 수 없음 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg" alt="2010년 국적법 개정으로 제한적 복수국적을 허용한 국회" loading="lazy" />
+<figcaption>2010년 국적법 개정으로 제한적 복수국적을 허용한 국회<span class="credit">Alain Seguin at Flickr , from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 핵심 원칙
 
@@ -91,6 +97,11 @@ lastUpdated: "2026-03-11"
 
 **Kawakita v. United States, 343 U.S. 717 (1952):** 미일 이중국적자 가와키타 토모야는 제2차 세계대전 중 일본에서 행한 행위로 반역죄로 유죄 판결을 받았다. 법원은 그의 이중국적이 미국 시민으로서의 의무를 감소시키지 않으며, 이중국적자는 양국에 동시에 충성을 부담한다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Afroyim v. Rusk(1967)에서 외국 선거 투표를 이유로 시민권을 박탈할 수 없다고 판시한 미국 연방대법원" loading="lazy" />
+<figcaption>Afroyim v. Rusk(1967)에서 외국 선거 투표를 이유로 시민권을 박탈할 수 없다고 판시한 미국 연방대법원<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -137,6 +148,11 @@ lastUpdated: "2026-03-11"
 
 **2024년 개혁 이후 영향:** 2024년 6월 개혁 이후 첫 6개월 동안 독일은 귀화 신청의 상당한 증가를 보고하였으며, 특히 포기 요건으로 인해 이전에 저해되었던 터키인, 시리아인 및 기타 국적자로부터의 신청이 증가하였다. 독일 최대 이민자 공동체의 출신국인 터키도 이중국적을 허용하고 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="제국의회 의사당. 독일 연방하원은 2024년 국적법 개혁으로 복수국적을 전면 허용했다" loading="lazy" />
+<figcaption>제국의회 의사당. 독일 연방하원은 2024년 국적법 개혁으로 복수국적을 전면 허용했다<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 유럽인권재판소/EU 체계
 
 ### 협약 조항
@@ -176,6 +192,11 @@ lastUpdated: "2026-03-11"
 **Kuric and Others v. Slovenia(2012), 신청번호 26828/06:** 대재판부는 슬로베니아의 "말소된" 거주자 -- 슬로베니아 독립 이후 영주권이 불법적으로 박탈된 구 유고슬라비아 국적자 -- 의 사건을 다루었다. 재판소는 제8조와 제13조, 그리고 제8조와 결합한 제14조의 위반을 인정하여, 거주권과 국적 지위의 자의적 변경이 협약 권리를 침해한다고 확립하였다.
 
 **K2 v. United Kingdom(2017), 신청번호 42387/13:** 재판소는 국가안보를 이유로 영국-수단 이중국적자의 영국 시민권 박탈을 다루었다. 신청은 부적법 각하되었으나, 재판소의 분석은 시민권 박탈이 제8조를 적용하며 비례적이어야 한다고 확인하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 회원국 의무
 
@@ -266,6 +287,11 @@ EU법은 이중국적에 추가적 차원을 더한다:
 - **미국:** Afroyim v. Rusk에서 대법원의 판시는 미국 시민의 비자발적 무국적에 대한 강력한 보호를 제공한다.
 - **독일:** StAG 제17조는 독일 국적의 상실이 무국적을 초래해서는 안 된다고 명시적으로 규정한다.
 - **EU:** CJEU의 Rottmann 및 Tjebbes 판결은 국적 철회가 EU 시민권의 상실을 초래할 때 비례성 심사를 요구하여 추가적인 보호 계층을 제공한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Reiseausweis_Staatenlose1.jpg" alt="1954년 협약에 따라 발급되는 독일의 무국적자 여행증명서" loading="lazy" />
+<figcaption>1954년 협약에 따라 발급되는 독일의 무국적자 여행증명서<span class="credit">German government, <a href="https://commons.wikimedia.org/wiki/File:Reiseausweis_Staatenlose1.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 외교적 보호의 딜레마
 

@@ -4,7 +4,8 @@ name: "信教の自由：グローバルサウス法比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "信教の自由"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Jakarta_Cathedral_view_from_Istiqlal_Mosque_14.jpg/1280px-Jakarta_Cathedral_view_from_Istiqlal_Mosque_14.jpg"
+imageCredit: "Aisha Tanduk, <a href=\"https://commons.wikimedia.org/wiki/File:Jakarta_Cathedral_view_from_Istiqlal_Mosque_14.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_religion_by_country"
 lastUpdated: "2026-03-17"
@@ -76,6 +77,11 @@ lastUpdated: "2026-03-17"
 
 Indian Young Lawyers Association v. State of Kerala (2018 (SC))、いわゆるサバリマラ事件では、4対1の多数決で、月経年齢（10歳～50歳）の女性をサバリマラ寺院から排除することは第14条、第15条、第25条、第26条に違反すると判示した。D.Y.チャンドラチュード裁判官は「宗教におけるパトリアーキー（家父長制）が礼拝する権利を凌駕することは許されない」と述べた。反対意見のインドゥ・マルホトラ裁判官は宗教の本質的慣行への不干渉を主張した。その後9人の裁判官による見直しが命じられたが、未決のままである。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Sabarimala_3.jpg/1280px-Sabarimala_3.jpg" alt="2018年の女性参拝をめぐる最高裁判決の対象となったケーララ州のサバリマラ寺院" loading="lazy" />
+<figcaption>2018年の女性参拝をめぐる最高裁判決の対象となったケーララ州のサバリマラ寺院<span class="credit">Dhinakar01, <a href="https://commons.wikimedia.org/wiki/File:Sabarimala_3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 M. Siddiq (D) Thr. Lrs. v. Mahant Suresh Das (2019)において、最高裁判所は全員一致で、係争中のアヨーディヤーの土地（1992年にバーブリー・マスジドが解体されるまで存在した場所）をラーム寺院の建設のためにヒンドゥー教側に付与し、同時に政府に対しムスリム側に代替の5エーカーの土地を提供するよう命じた。裁判所はモスクの破壊が「法の支配に対する甚だしい違反」であると認定したが、考古学的および歴史的証拠に基づいて財産の所有権を決定した。
 
 ## アフリカ
@@ -83,6 +89,11 @@ M. Siddiq (D) Thr. Lrs. v. Mahant Suresh Das (2019)において、最高裁判�
 ### ナイジェリア：シャリーアと憲法上の緊張
 
 ナイジェリア憲法（1999年）第10条は次のように規定する。「連邦政府または州政府はいかなる宗教も国教として採用してはならない。」第38条第1項は「思想、良心および信教の自由を保障し、宗教または信念を変更する自由を含む」としている。しかし、北部12州――ザムファラ（1999年、最初）、カノ、ソコト、カツィナ、バウチ、ボルノ、ジガワ、ケビ、ニジェール、ゴンベ、ヨベ、およびカドゥナ（一部）――は1999年から2002年にかけて拡大されたシャリーア刑法典を採択し、窃盗に対する切断刑や姦通に対する石打ち刑を含むハッド刑を適用している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Abuja_National_Mosque.jpg/1280px-Abuja_National_Mosque.jpg" alt="ナイジェリア・アブジャの国立モスク" loading="lazy" />
+<figcaption>ナイジェリア・アブジャの国立モスク<span class="credit">Mark Fischer, <a href="https://commons.wikimedia.org/wiki/File:Abuja_National_Mosque.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 これらのシャリーア法典の合憲性は最高裁判所によって決定的に解決されたことはないが、技術的にはムスリムへの適用に限定されている。カツィナ州のシャリーア裁判所で2002年に姦通罪で石打ち刑を宣告されたアミナ・ラワルの事件（2003年にシャリーア控訴裁判所で覆された）は国際的注目を集め、連邦憲法上の権利と州のシャリーア管轄権の間の緊張を明らかにした。憲法第275条はそれを必要とする州にシャリーア控訴裁判所を設置し、第277条はその管轄をイスラム属人法およびムスリムに適用される刑法の問題に限定している。
 
@@ -107,6 +118,11 @@ Christian Education South Africa v. Minister of Education (2000 (4) SA 757 (CC))
 ### ブラジルの宗教的景観
 
 ブラジル1988年憲法（第5条第6号）は次のように規定する。「良心および信仰の自由は不可侵であり、宗教的実践の自由な行使が保障され、法律に従い、礼拝所およびその儀式の保護が保障される。」第5条第8号は「何人も宗教的信仰または哲学的もしくは政治的確信を理由として権利を剥奪されてはならない」と規定している。第19条第1号は国家が「宗教の宗派もしくは教会を設立し、これに助成し、その機能を妨害し、またはこれらもしくはその代表者と依存もしくは同盟関係を維持すること」を禁止している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Christ_the_Redeemer_-_Cristo_Redentor.jpg/1280px-Christ_the_Redeemer_-_Cristo_Redentor.jpg" alt="リオデジャネイロのコルコバードのキリスト像" loading="lazy" />
+<figcaption>リオデジャネイロのコルコバードのキリスト像<span class="credit">Arne Müseler, <a href="https://commons.wikimedia.org/wiki/File:Christ_the_Redeemer_-_Cristo_Redentor.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 この世俗的枠組みにもかかわらず、アフロ・ブラジルの宗教は根強い差別に直面している。連邦検察庁は2015年から2023年の間に500件以上の宗教的不寛容事例を報告しており、カンドンブレとウンバンダの実践者が被害者の大多数を占めている。リオデジャネイロ州法第3,459/2000号（宗教差別禁止）は最初期の具体的保護の一つであった。STFはRE 494601 (2019)において宗教儀式における動物犠牲の合憲性を支持し（カンドンブレの慣行に関連）、アフロ・ブラジルの宗教的慣行が憲法上保護されることを認める重要な判決を下した。
 

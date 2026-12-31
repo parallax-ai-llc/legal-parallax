@@ -4,7 +4,8 @@ name: "Military-Civilian Relations: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Security Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Chinese_honor_guard_in_column_070322-F-0193C-014.JPEG/1280px-Chinese_honor_guard_in_column_070322-F-0193C-014.JPEG"
+imageCredit: "Staff Sgt. D. Myles Cullen (USAF), <a href=\"https://commons.wikimedia.org/wiki/File:Chinese_honor_guard_in_column_070322-F-0193C-014.JPEG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Civil%E2%80%93military_relations"
 lastUpdated: "2026-03-17"
@@ -107,6 +108,11 @@ South Africa's transition from apartheid involved the integration of seven armed
 
 Brazil's military government (1964-1985) was characterized by institutional military rule -- decisions were made collectively by the military high command rather than by a single strongman, and power was transferred through controlled successions among five military presidents.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Deposi%C3%A7%C3%A3o_do_Governo_Jo%C3%A3o_Goulart_%E2%80%93_Golpe_de_1964_10.tif/lossy-page1-1280px-Deposi%C3%A7%C3%A3o_do_Governo_Jo%C3%A3o_Goulart_%E2%80%93_Golpe_de_1964_10.tif.jpg" alt="Troops in the streets during the 1964 coup that deposed President João Goulart" loading="lazy" />
+<figcaption>Troops in the streets during the 1964 coup that deposed President João Goulart<span class="credit">Milton, <a href="https://commons.wikimedia.org/wiki/File:Deposi%C3%A7%C3%A3o_do_Governo_Jo%C3%A3o_Goulart_%E2%80%93_Golpe_de_1964_10.tif">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Article 142 and the "Moderating Power" Debate:** The 1988 Constitution's Article 142 states: "The Armed Forces, consisting of the Navy, the Army and the Air Force, are permanent and regular national institutions, organized on the basis of hierarchy and discipline, under the supreme authority of the President of the Republic, and are intended for the defense of the Fatherland, for the guarantee of the constitutional branches of government (garantia dos poderes constitucionais), and, on the initiative of any of these, for law and order." The phrase "guarantee of the constitutional branches of government" has been interpreted by some military and conservative actors as a constitutional mandate for the military to intervene in constitutional crises -- a modern version of the imperial-era "moderating power" (poder moderador). The STF addressed this interpretation in ADPF 519 (2020), holding that Article 142 does not authorize "moderating" military intervention and that the armed forces are subject to civilian constitutional authority.
 
 **National Truth Commission (Comissao Nacional da Verdade, CNV, 2012-2014):** Established by Law 12.528/2011, the CNV investigated human rights violations during the period 1946-1988, focusing on the military dictatorship (1964-1985). The CNV documented 434 killings and disappearances, identified 377 perpetrators, and recommended the repeal of the 1979 Amnesty Law (Lei de Anistia, Law 6.683/1979). However, the STF had previously upheld the Amnesty Law in ADPF 153 (2010), a decision that contrasts with the Inter-American Court of Human Rights' ruling in *Gomes Lund v. Brazil* (2010), which held that Brazil's Amnesty Law violated the American Convention on Human Rights.
@@ -148,6 +154,11 @@ Indonesia's military doctrine of dwifungsi (dual function), formalized under Suh
 The Philippine military has intervened in politics repeatedly since the Marcos era, though not through successful coups:
 
 **Marcos Martial Law (1972-1981/1986):** President Marcos declared martial law through Proclamation No. 1081 (September 21, 1972), invoking the communist and Muslim secessionist threats. The Supreme Court in *Aquino v. Enrile* (G.R. No. L-35546, 1972) initially declined to review the martial law declaration. Martial law was nominally lifted in 1981 but authoritarian rule continued through the 1973 Constitution's Amendment 6, which granted the President legislative powers.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Spirit_of_EDSA_Monument%2C_Makati_City%2C_Jul_2024.jpg/1280px-The_Spirit_of_EDSA_Monument%2C_Makati_City%2C_Jul_2024.jpg" alt="Spirit of EDSA Monument, commemorating the 1986 People Power Revolution" loading="lazy" />
+<figcaption>Spirit of EDSA Monument, commemorating the 1986 People Power Revolution<span class="credit">Ralff Nestor Nacor, <a href="https://commons.wikimedia.org/wiki/File:The_Spirit_of_EDSA_Monument,_Makati_City,_Jul_2024.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Post-1986 Coup Attempts:** The military staged at least nine coup attempts against the Aquino and Ramos administrations (1986-1998), the most serious being the December 1989 attempt by the Reform the Armed Forces Movement (RAM) faction, which required U.S. air support to suppress. The 2003 Oakwood Mutiny (led by Navy Lieutenant Senior Grade Antonio Trillanes) and the 2007 Manila Peninsula Incident further demonstrated the military's political inclinations.
 

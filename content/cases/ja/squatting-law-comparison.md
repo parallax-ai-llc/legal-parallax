@@ -4,7 +4,8 @@ name: "不法占拠：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["財産法", "刑法", "住宅法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Barcelona_okupa_Can_Vies.jpg/1280px-Barcelona_okupa_Can_Vies.jpg"
+imageCredit: "Otto Normalverbraucher, <a href=\"https://commons.wikimedia.org/wiki/File:Barcelona_okupa_Can_Vies.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Squatting"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の不法占拠に対するアプローチは、民事上の占有法と刑事上の不法侵入規定の相互作用を通じて運用されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草洞の韓国大法院。民法第245条に基づく20年の占有による取得時効は大法院の判例で具体化されてきた。" loading="lazy" />
+<figcaption>ソウル瑞草洞の韓国大法院。民法第245条に基づく20年の占有による取得時効は大法院の判例で具体化されてきた。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **民法（민법）――取得時効（취득시효）：**
 
@@ -92,7 +98,17 @@ lastUpdated: "2026-03-11"
 
 ドイツにおける不法占拠の法的取扱いは、登記された財産権にほぼ絶対的な保護を提供するGrundbuch（土地登記簿）制度により根本的に形成されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Hafenstrassen_H%C3%A4user_-_panoramio.jpg/1280px-Hafenstrassen_H%C3%A4user_-_panoramio.jpg" alt="1981年に占拠され、後に協同組合を通じて合法化されたハンブルク・ザンクトパウリのハーフェン通りの住宅群。" loading="lazy" />
+<figcaption>1981年に占拠され、後に協同組合を通じて合法化されたハンブルク・ザンクトパウリのハーフェン通りの住宅群。<span class="credit">hh oldman, <a href="https://commons.wikimedia.org/wiki/File:Hafenstrassen_H%C3%A4user_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **登記された土地の取得時効の不存在：** コモン・ロー法系と異なり、ドイツ法は登記された不動産の取得時効（Ersitzung）を認めていない。BGB第937条はErsitzungを動産に限定している（10年間の善意の占有を要件とする）。Grundbuchordnung（GBO）により確立されたGrundbuch制度は、占有期間の長短にかかわらず単なる物理的占有では覆すことのできない正確性の推定（BGB第891条）を創出する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Rigaer_Stra%C3%9Fe_94_in_Berlin-Friedrichshain.jpg/1280px-Rigaer_Stra%C3%9Fe_94_in_Berlin-Friedrichshain.jpg" alt="長年争いの的となってきたベルリン・フリードリヒスハインの占拠建物リガー通り94番地。" loading="lazy" />
+<figcaption>長年争いの的となってきたベルリン・フリードリヒスハインの占拠建物リガー通り94番地。<span class="credit">Singlespeedfahrer, <a href="https://commons.wikimedia.org/wiki/File:Rigaer_Stra%C3%9Fe_94_in_Berlin-Friedrichshain.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 **BGB第985条――返還請求権（Herausgabeanspruch）：** 登記された所有者はいつでもいかなる占有者からも財産の返還を請求できる。この権利は時間の経過によって消滅しない（コモン・ローでは取得時効により所有者の権原が消滅するのとは異なる）。
 
@@ -115,6 +131,11 @@ lastUpdated: "2026-03-11"
 ### ECHR――議定書第1条第1項（財産）
 
 **J.A. Pye (Oxford) Ltd v. United Kingdom (Application No. 44302/02, 大法廷判決、2007年8月30日)：** 大法廷は10対7の票決により、1980年出訴期限法に基づくイングランドの取得時効制度は議定書第1条第1項に違反しないと判示した。申立人は12年間の取得時効により23ヘクタールの農地の権原を失った。大法廷は、取得時効制度は公益上の正当な目的（法的安定性、陳腐な請求の防止、土地取引の円滑化）に資し、財産権の規制における国の広い評価の余地の範囲内にあると認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。Yordanova v. Bulgaria(2012年)は長年存在するロマの居住地を立ち退かせる前に比例性審査が必要であるとした。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。Yordanova v. Bulgaria(2012年)は長年存在するロマの居住地を立ち退かせる前に比例性審査が必要であるとした。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Depalle v. France (Application No. 34044/02, 大法廷判決、2010年3月29日)：** 大法廷は公有海洋地域に建てられた家屋の取壊しを扱い、正式な財産権がなくとも、申立人の長期にわたる占有は議定書第1条の意味における「財産」を構成すると判示したが、干渉は正当化されるとした。
 

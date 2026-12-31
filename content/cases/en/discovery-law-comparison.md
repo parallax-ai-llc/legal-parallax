@@ -4,7 +4,8 @@ name: "Civil Discovery and Disclosure: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Civil Procedure"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/CICR-ICRC-PublicArchives_HQ-Geneva_RomanDeckert09062020.jpg/1280px-CICR-ICRC-PublicArchives_HQ-Geneva_RomanDeckert09062020.jpg"
+imageCredit: "RomanDeckert, <a href=\"https://commons.wikimedia.org/wiki/File:CICR-ICRC-PublicArchives_HQ-Geneva_RomanDeckert09062020.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Discovery_(law)"
 lastUpdated: "2026-03-16"
@@ -41,6 +42,11 @@ South Korea's evidence system follows the civil law tradition, with court-contro
 - **Article 344(2) (General Duty of Submission):** Added in the 2002 reform, this provision establishes a general duty to submit documents except for: documents containing information relating to the holder's or a close relative's criminal liability, professional secrets (attorney, physician, etc.), exclusively internal documents prepared for the holder's own use, and documents covered by official secrecy.
 
 **Supreme Court Decision 2006Da22852 (2007):** The Court broadly interpreted the "exclusively internal" document exception, holding that documents prepared in the ordinary course of business that are relevant to the dispute and not prepared solely for the holder's internal decision-making process may be subject to compulsory production.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho-gu, Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-gu, Seoul<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Requests for Information (사실조회)
 
@@ -98,6 +104,11 @@ The 2006 amendments to the Federal Rules formally addressed electronically store
 
 **Zubulake v. UBS Warburg LLC (S.D.N.Y. 2003-2004):** Judge Scheindlin's series of five opinions established foundational principles for e-discovery, including the duty to preserve potentially relevant evidence once litigation is reasonably anticipated, the allocation of costs for restoring inaccessible electronic data, and the scope of the litigation hold obligation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg" alt="A server room; electronically stored information now dominates U.S. discovery" loading="lazy" />
+<figcaption>A server room; electronically stored information now dominates U.S. discovery<span class="credit">BalticServers.com, <a href="https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Discovery Abuse and Proportionality
 
 Discovery abuse has been a persistent concern. The 2015 amendments emphasized proportionality as a response to the escalating costs of modern discovery. Key reforms included:
@@ -132,6 +143,11 @@ Germany follows the principle of party presentation (Beibringungsgrundsatz), und
 
 German courts consistently reject requests that resemble "fishing expeditions" -- broadly framed requests designed to uncover unknown evidence. The requesting party must specifically identify the documents sought and articulate why they are relevant. The BGH in Decision III ZR 163/08 (2009) held that Section 142 ZPO does not authorize document production requests aimed at enabling a party to substantiate claims it cannot yet prove.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Third-Party Evidence
 
 **Section 142(1) ZPO** also applies to third parties, but third parties may refuse production on grounds that apply to witnesses, including professional privilege and self-incrimination. Third parties may also claim undue burden.
@@ -164,6 +180,11 @@ The Hague Convention on the Taking of Evidence Abroad in Civil or Commercial Mat
 
 **Societe Nationale Industrielle Aerospatiale v. U.S. District Court, 482 U.S. 522 (1987):** The U.S. Supreme Court held that the Hague Evidence Convention does not provide the exclusive means for obtaining evidence from foreign litigants in U.S. courts. Courts may apply the Federal Rules of Civil Procedure directly, though the Convention should be considered as an option. This decision created a significant tension between U.S. and European approaches.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Evidence_Convention.png/1280px-Evidence_Convention.png" alt="States parties to the Hague Evidence Convention (1970)" loading="lazy" />
+<figcaption>States parties to the Hague Evidence Convention (1970)<span class="credit">L.tak, <a href="https://commons.wikimedia.org/wiki/File:Evidence_Convention.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### EU Evidence Regulation (Regulation (EU) 2020/1783)
 
 Replacing Regulation (EC) No. 1206/2001, the current Evidence Regulation establishes a streamlined procedure for taking evidence between EU member states:
@@ -180,6 +201,11 @@ Replacing Regulation (EC) No. 1206/2001, the current Evidence Regulation establi
 **Niderost-Huber v. Switzerland, Application No. 18990/91, Judgment of February 18, 1997:** The Court held that the right to adversarial proceedings under Article 6 requires that parties have access to all evidence and observations submitted to the court that may influence its decision.
 
 **Regner v. Czech Republic [GC], Application No. 35289/11, Judgment of September 19, 2017:** The Grand Chamber addressed limitations on evidence disclosure for national security reasons, holding that while non-disclosure may be justified, sufficient procedural safeguards must exist to protect the party's interests.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="The courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The courtroom of the European Court of Human Rights in Strasbourg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU Directive on the Protection of Trade Secrets
 

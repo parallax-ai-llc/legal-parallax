@@ -4,7 +4,8 @@ name: "광물권: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["재산법", "천연자원법", "에너지법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Oil_pumpjack_in_the_Permian_Basin.jpg/1280px-Oil_pumpjack_in_the_Permian_Basin.jpg"
+imageCredit: "Quintin Soloviev, <a href=\"https://commons.wikimedia.org/wiki/File:Oil_pumpjack_in_the_Permian_Basin.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mineral_rights"
 lastUpdated: "2026-03-11"
@@ -88,6 +89,11 @@ SMCRA (30 U.S.C. Sections 1201-1328)는 미국법상 가장 포괄적인 폐광 
 
 독일의 광업법은 중세에 독일어권 지역에서 처음 성문화된 중세 국왕 특권(Bergregal)에 그 뿌리를 둔 국가 광물 주권(Berghoheit)의 대륙 유럽 전통을 따른다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Tagebau_Garzweiler.jpg/1280px-Tagebau_Garzweiler.jpg" alt="노르트라인베스트팔렌주의 가르츠바일러 갈탄 노천광" loading="lazy" />
+<figcaption>노르트라인베스트팔렌주의 가르츠바일러 갈탄 노천광<span class="credit">Maya -s-fotografie, <a href="https://commons.wikimedia.org/wiki/File:Tagebau_Garzweiler.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Bundesberggesetz (BBergG, 1980년 연방광업법):** BBergG는 이전의 각 주별 산재된 광업법을 통일된 연방 체계로 대체하였다. 이 법은 광물을 두 가지 범주로 분류한다:
 
 | 범주 | 소유권 | 예시 | 규제 체계 |
@@ -136,6 +142,11 @@ Environmental Impact Assessment Directive 2011/92/EU (2014/52/EU에 의해 개�
 ECHR은 여러 협약 조항에 따라 광업 관련 문제를 다루었다:
 
 **Taşkın and Others v. Turkey (Application No. 46117/99, 2004):** 법원은 시안화물 침출을 사용하는 금광 채굴 활동이 인근 주민의 건강과 환경을 위협하고, 국내 당국이 광업 운영 중단을 명하는 법원 결정을 이행하지 않은 경우에 제8조 위반을 인정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Fadeyeva v. Russia (Application No. 55723/00, 2005):** 광업이 아닌 제철소에 관한 사건이었으나, 법원은 산업 오염으로부터 주민을 보호할 국가의 적극적 의무에 관한 중요한 원칙을 확립하였으며, 이 원칙은 광업 운영에 직접 적용 가능하다.
 

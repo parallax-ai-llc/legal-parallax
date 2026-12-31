@@ -4,7 +4,8 @@ name: "Sterbehilfe & assistierter Suizid: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Strafrecht", "Medizinethik", "Menschenrechte"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Severance_Hospital.jpg/1280px-Severance_Hospital.jpg"
+imageCredit: "Integral, <a href=\"https://commons.wikimedia.org/wiki/File:Severance_Hospital.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en\">CC BY-SA 2.0 kr</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Euthanasia"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ Zwischen Februar 2018 und April 2019 übten mehr als 45.000 Patienten ihr Recht 
 **Boramae-Krankenhaus-Fall (1997-2004):** 1997 entließen zwei Ärzte des Boramae-Krankenhauses in Seoul einen 58-jährigen hirngeschädigten Patienten mit maschineller Beatmung auf Wunsch seiner Frau entgegen der medizinischen Praxis. Der Patient starb kurz nach der Entlassung. 1998 wurden beide Ärzte wegen Beihilfe zum Totschlag verurteilt und erhielten Bewährungsstrafen. Der Oberste Gerichtshof bestätigte die Verurteilungen im Juni 2004 (Supreme Court 2004Do611). Dieser Fall hatte eine abschreckende Wirkung auf medizinische Entscheidungen am Lebensende in Südkorea, da Ärzte aus Angst vor strafrechtlicher Verfolgung zögerten, lebenserhaltende Behandlungen abzubrechen.
 
 **Severance Hospital "Oma Kim"-Fall (2008-2009):** Eine 77-jährige Frau, identifiziert als "Oma Kim" (김 할머니), fiel nach einer Lungenbiopsie im Severance Hospital in einen persistierenden vegetativen Zustand. Ihre Familie beantragte die Entfernung des Beatmungsgeräts. Am 21. Mai 2009 entschied der Oberste Gerichtshof von Korea (Supreme Court 2009Da17417), dass der Abbruch lebenserhaltender Behandlung zulässig sein könne, wenn ein unheilbar kranker Patient einen solchen Abbruch gewünscht hätte, basierend auf der Schlussfolgerung des mutmaßlichen Willens des Patienten. Das Gericht gründete seine Entscheidung auf das verfassungsrechtliche Recht auf Würde und das Recht, nach Glück zu streben (Artikel 10 und 37 der Verfassung). Diese Entscheidung katalysierte direkt den Gesetzgebungsprozess, der das Well-Dying Act von 2018 hervorbrachte.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Der Oberste Gerichtshof Koreas in Seocho-dong, Seoul." loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas in Seocho-dong, Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Vorgeschlagene Gesetzgebung
 
@@ -114,6 +120,11 @@ Etwa 40 Staaten kriminalisieren ausdrücklich den assistierten Suizid. Die Straf
 
 **Cruzan v. Director, Missouri Department of Health, 497 U.S. 261 (1990):** Der Supreme Court erkannte erstmals an, dass kompetente Erwachsene ein verfassungsrechtlich geschütztes Freiheitsinteresse daran haben, unerwünschte medizinische Behandlung einschließlich lebenserhaltender Behandlung abzulehnen. Das Gericht bestätigte jedoch Missouris Anforderung eines klaren und überzeugenden Beweises für die Wünsche des Patienten.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Der Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Der Supreme Court der Vereinigten Staaten in Washington, D.C.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Gonzales v. Oregon, 546 U.S. 243 (2006):** Der Supreme Court entschied, dass der US-Generalstaatsanwalt den Controlled Substances Act nicht nutzen könne, um Ärzten die Verschreibung von Medikamenten für assistierten Suizid nach Oregons Recht zu verbieten, und erhielt damit die staatliche Autorität über medizinische Praxis aufrecht.
 
 ## Deutschland
@@ -131,6 +142,11 @@ Das deutsche Recht unterscheidet scharf zwischen drei Kategorien von Verhalten a
 ### Die wegweisende BVerfG-Entscheidung (26. Februar 2020)
 
 In seinem Urteil vom 26. Februar 2020 (BVerfG, 2 BvR 2347/15) erklärte das Bundesverfassungsgericht einstimmig § 217 StGB für verfassungswidrig und nichtig. Das Gericht entschied:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Das Bundesverfassungsgericht in Karlsruhe." loading="lazy" />
+<figcaption>Das Bundesverfassungsgericht in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - Das allgemeine Persönlichkeitsrecht nach Artikel 2 Absatz 1 in Verbindung mit Artikel 1 Absatz 1 des Grundgesetzes umfasst ein **Recht auf selbstbestimmtes Sterben**.
 - Dieses Recht schließt die Freiheit ein, sich das Leben zu nehmen und die freiwillige Hilfe Dritter zu suchen.
@@ -171,6 +187,11 @@ Die Europäische Menschenrechtskonvention behandelt Sterbehilfe oder assistierte
 ### Wegweisende EMRK-Fälle
 
 **Pretty gegen Vereinigtes Königreich (Beschwerde-Nr. 2346/02, 2002):** Diane Pretty litt an der Motoneuronenerkrankung und suchte die Zusicherung, dass ihr Mann nicht wegen Beihilfe zu ihrem Suizid nach Section 2(1) des britischen Suicide Act 1961 strafrechtlich verfolgt werden würde. Der Gerichtshof entschied:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Der große Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Der große Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 - Artikel 2 verleiht kein Recht zu sterben: "Das Recht auf Leben...kann nicht, ohne die Sprache zu verzerren, so ausgelegt werden, dass es das diametral entgegengesetzte Recht verleiht, nämlich ein Recht zu sterben."
 - Artikel 8 war betroffen, da das Verbot ihre Fähigkeit beeinträchtigte, Entscheidungen über ihren eigenen Körper und ihr Leben zu treffen. Der Eingriff war jedoch nach Artikel 8 Absatz 2 als notwendig zum Schutz der Rechte gefährdeter Personen gerechtfertigt.

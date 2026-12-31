@@ -4,7 +4,8 @@ name: "現代の奴隷制と人身取引：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "人権法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg"
+imageCredit: "Gzen92, <a href=\"https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Modern_slavery"
 lastUpdated: "2026-03-16"
@@ -92,6 +93,11 @@ FAR Subpart 22.17および52.222-50は、連邦請負業者および下請業者
 
 **適用範囲：** ドイツに本社を置き従業員3,000人以上の企業に当初適用され（2023年1月1日から）、従業員1,000人以上の企業に拡大された（2024年1月1日から）。同法は、企業自身の事業活動、契約相手方（直接サプライヤー）の行為、および確認された情報に基づき、サプライチェーンのさらに下流にある間接サプライヤーを対象としている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="連邦議会が置かれるベルリンの帝国議会議事堂" loading="lazy" />
+<figcaption>連邦議会が置かれるベルリンの帝国議会議事堂<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **デューデリジェンス義務：** 企業はリスク管理システムを構築し、定期的および臨時のリスク分析を実施し、方針声明を採択し、自社の事業領域および直接サプライヤーに対する予防措置を実施し、違反が特定された場合に是正措置を講じ、苦情処理メカニズムを設立し、年次で遵守状況を文書化・報告しなければならない。
 
 **執行：** 連邦経済・輸出管理庁（BAFA）が所管執行機関であり、調査の実施、遵守命令の発出、売上高4億ユーロ以上の企業に対して年間平均世界売上高の最大2%の制裁金を課す権限を有している。コンプライアンス違反は最大3年間の公共調達からの排除にもつながり得る。
@@ -109,6 +115,11 @@ FAR Subpart 22.17および52.222-50は、連邦請負業者および下請業者
 欧州人権裁判所は、ECHR第4条（奴隷制および強制労働の禁止）に基づく画期的な判例法を発展させてきた：
 
 **Siliadin v. France (Application No. 73316/01, 2005)：** 裁判所が第4条違反を認定した画期的な事件であり、フランスが家事労働者として隷属状態に置かれたトーゴ国籍者に対して適切な刑法上の保護を提供しなかったと判示した。裁判所は、第4条が国家に対し、第4条で禁止される行為を処罰する刑事法令を制定し、実際にそのような法令を適用することを要求する積極的義務を確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Rantsev v. Cyprus and Russia (Application No. 25965/04, 2010)：** 裁判所は、人身取引がECHR第4条の範囲に含まれると判示し、キプロスとロシアの両方の違反を認定した。裁判所は、第4条が人身取引に対処する法的・行政的枠組みの整備、特定された又は潜在的な被害者を保護するための運用上の措置の実施、および潜在的な人身取引状況の調査に関する積極的義務を伴うことを確立した。
 
@@ -131,6 +142,11 @@ FAR Subpart 22.17および52.222-50は、連邦請負業者および下請業者
 ### 企業持続可能性デューデリジェンス指令（CSDDD）
 
 CSDDDは、大幅な交渉を経て2024年に採択され、指定された基準を満たすEUおよび非EU企業に対し、バリューチェーン全体にわたる人権・環境デューデリジェンスの実施を義務付けている。同指令は、強制労働および人身取引を含む人権への悪影響の特定、予防、軽減、是正を義務付け、デューデリジェンス義務の不履行に対する民事責任を確立している。企業は気候移行計画も策定しなければならない。CSDDDは、バリューチェーン全体を対象とし（限定的な間接サプライヤーの対象に留まらない直接サプライヤーのみではなく）、民事責任を確立し、気候移行計画を要求する点で、ドイツのLkSGを超えるものである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="ブリュッセルの欧州委員会本部(ベルレモン・ビル)" loading="lazy" />
+<figcaption>ブリュッセルの欧州委員会本部(ベルレモン・ビル)<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### EU強制労働規則
 

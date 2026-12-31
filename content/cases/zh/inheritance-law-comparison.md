@@ -4,7 +4,8 @@ name: "继承法：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["家庭法", "财产法", "继承法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Testament_p.01_Victor_de_Marsac.jpg/1280px-Testament_p.01_Victor_de_Marsac.jpg"
+imageCredit: "GV3, <a href=\"https://commons.wikimedia.org/wiki/File:Testament_p.01_Victor_de_Marsac.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Inheritance"
 lastUpdated: "2026-03-11"
@@ -112,6 +113,11 @@ UPC提供了示范无遗嘱继承方案：
 
 联邦遗产税适用于超过1361万美元（2024年免税额，按通货膨胀指数调整）的遗产，最高税率为40%。2017年Tax Cuts and Jobs Act将免税额从约550万美元翻倍，但该增幅计划于2025年12月31日后到期，届时将回落至约700万美元（经通货膨胀调整）。无限配偶扣除（26 U.S.C. Section 2056）允许向配偶免税转移。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Internal_Revenue_Service_Building.jpg" alt="华盛顿特区的美国国税局（IRS）大楼" loading="lazy" />
+<figcaption>负责征管联邦遗产税的美国国税局（IRS）。<span class="credit">Wallstreethotrod at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Internal_Revenue_Service_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 遗嘱形式要求
 
 大多数州要求见证遗嘱（通常由立遗嘱人在至少两名证人面前签署）。UPC允许自书遗嘱（第2-502条），前提是实质性内容为立遗嘱人亲笔书写。电子遗嘱日益获得认可，内华达州（2001年）、印第安纳州（2018年）和其他若干州已颁布电子遗嘱法规。
@@ -153,6 +159,11 @@ UPC提供了示范无遗嘱继承方案：
 **有权主张的人：**卑亲属、父母（无卑亲属时）和配偶。
 
 **联邦宪法法院判决（BVerfGE 112, 332, 2005年4月19日）：**联邦宪法法院裁定，Pflichtteil是《基本法》第14条第1款（财产和继承）和第6条第1款（婚姻和家庭保护）所规定的宪法义务。完全剥夺子女继承权将违反源自家庭关系的、参与被继承人遗产的宪法最低保障。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG" alt="卡尔斯鲁厄的德国联邦宪法法院" loading="lazy" />
+<figcaption>2005年裁定特留份（Pflichtteil）受《基本法》第14条第1款和第6条第1款宪法保障的联邦宪法法院。<span class="credit">Guido Radig at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 遗嘱形式
 
@@ -196,6 +207,11 @@ EU Succession Regulation于2015年8月17日生效，为欧盟内的跨境继承�
 **Fabris v. France（申诉号16574/08，大审判庭，2013年2月7日）：**大审判庭认定过渡性立法阻止非婚生子女享受平等继承权新法的情况违反了第14条和第一议定书第1条。
 
 **Briani and Others v. Italy（申诉号33817/18，2023年11月14日）：**法院就继承人依据第一议定书第1条以不当影响为由质疑遗嘱的权利作出裁决。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院" loading="lazy" />
+<figcaption>在Marckx诉比利时案（1979年）中要求保障非婚生子女平等继承权的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### ECHR第一议定书第1条
 

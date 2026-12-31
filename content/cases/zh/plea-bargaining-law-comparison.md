@@ -4,7 +4,8 @@ name: "辩诉交易：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑事诉讼程序", "法庭程序", "量刑"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Statua_Iustitiae.jpg"
+imageCredit: "Deval Kulshrestha, <a href=\"https://commons.wikimedia.org/wiki/File:Statua_Iustitiae.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Plea_bargain"
 lastUpdated: "2026-03-11"
@@ -108,6 +109,11 @@ lastUpdated: "2026-03-11"
 
 **Brady v. United States, 397 U.S. 742 (1970)：** 最高法院维持了为避免死刑而作出的认罪的有效性，确立了出于限制潜在刑罚动机的认罪并非违宪强迫，前提是系自愿且明智作出。法院确立的标准是，认罪应予维持，除非系"通过威胁、虚假陈述或本质上不当的承诺所诱使"。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="位于华盛顿特区的美国联邦最高法院大楼。" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦最高法院大楼。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Boykin v. Alabama, 395 U.S. 238 (1969)：** 法院裁定，认罪仅在记录确认被告系理解且自愿地作出，并充分了解所放弃的宪法权利时，方具宪法效力。
 
 **Santobello v. New York, 404 U.S. 257 (1971)：** 法院承认辩诉交易是"司法行政的基本组成部分"，并裁定当检察官在认罪协议中作出承诺时，该承诺必须兑现。政府违反认罪协议要求具体履行或撤回认罪。
@@ -136,6 +142,11 @@ lastUpdated: "2026-03-11"
 ### 2013年3月19日宪法法院判决
 
 联邦宪法法院(Bundesverfassungsgericht, BVerfG)于2013年3月19日就辩诉交易作出其里程碑式判决(2 BvR 2628/10, 2 BvR 683/11, 2 BvR 691/11)。法院认定StPO第257c条"目前尚非违宪"，尽管认定存在"严重的执行缺陷"——实证研究显示对法定保障措施的广泛不遵守。关键裁判要旨包括：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="2013年3月19日在严格条件下认可刑事协商(Verständigung)合宪的卡尔斯鲁厄联邦宪法法院。" loading="lazy" />
+<figcaption>2013年3月19日在严格条件下认可刑事协商(Verständigung)合宪的卡尔斯鲁厄联邦宪法法院。<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 - **有条件维持合宪性：** 法定框架被认为与《基本法》(Grundgesetz)相兼容，具体涉及罪责原则(Schuldprinzip)、查明实质真实的义务(Amtsermittlungsgrundsatz)以及公正审判权。
 - **禁止非正式协议：** 在第257c条法定框架之外达成的协议为不可容许的。所谓的"非正式交易"(informelle Absprachen)违反宪法要求。
@@ -168,6 +179,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院里程碑判例
 
 **Natsvlishvili and Togonidze v. Georgia（申诉号9043/05，2014年4月29日判决）：** 这是欧洲人权法院首次详细分析辩诉交易制度的案件。法院认定未违反第6条第1款、第6条第2款或第7号议定书第2条。关键结论：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - 申诉人接受辩诉交易系"无疑是有意识的自愿决定"，并非受胁迫或虚假承诺的结果。
 - 法院接受对辩诉交易定罪的上诉审查范围可合法地比常规审判后的定罪更为有限。

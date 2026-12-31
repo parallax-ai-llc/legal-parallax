@@ -4,7 +4,8 @@ name: "陪审制度：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑事诉讼", "宪法", "司法行政"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/The_Jury_%281861%29.jpg/1280px-The_Jury_%281861%29.jpg"
+imageCredit: "John Morgan, <a href=\"https://commons.wikimedia.org/wiki/File:The_Jury_(1861).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jury_trial"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-11"
 
 韩国宪法法院在2015年的裁决中维持了国民参与制度的合宪性，认定陪审裁决的咨询性质不违反由法官审判的宪法权利。法院强调，该制度增强了司法透明度和公众信任，而不取代专业裁判。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="首尔的韩国宪法法院大楼" loading="lazy" />
+<figcaption>韩国宪法法院认定陪审团裁决仅具建议效力的国民参与审判制度合宪。<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 参与统计数据
 
 自2008年实施以来，申请国民参与审判的案件数量不断增长，但仍占全部刑事诉讼的很小比例。韩国最高法院报告，2008年至2024年间共进行了约2,500次国民参与审判，定罪率与法官独任审判相当。国民参与审判的无罪率略高于法官独任审判，引发了学术界关于该制度对检控标准影响的讨论。
@@ -67,6 +73,11 @@ lastUpdated: "2026-03-11"
 **第六修正案（1791年）：** "在一切刑事诉讼中，被告人有权获得犯罪发生的州和地区内公正陪审团的迅速和公开审判。"最高法院在Duncan v. Louisiana, 391 U.S. 145 (1968)案中将此权利并入对各州的适用，裁定刑事案件中的陪审审判权"对美国正义制度而言是根本性的"。
 
 **第七修正案（1791年）：** "在诉讼标的超过二十美元的普通法诉讼中，陪审审判权应予保留。"此权利未被并入对各州的适用，各州民事陪审审判权源于州宪法。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Jury_box_in_the_courtroom_of_the_Van_Buren_County_Courthouse_in_Clinton%2C_Arkansas.jpg/1280px-Jury_box_in_the_courtroom_of_the_Van_Buren_County_Courthouse_in_Clinton%2C_Arkansas.jpg" alt="阿肯色州克林顿县法院审判庭中的陪审席" loading="lazy" />
+<figcaption>阿肯色州克林顿市范布伦县法院的陪审席。第六和第七修正案保障刑事案件及许多民事案件中的陪审审判。<span class="credit">Brandonrush, <a href="https://commons.wikimedia.org/wiki/File:Jury_box_in_the_courtroom_of_the_Van_Buren_County_Courthouse_in_Clinton,_Arkansas.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></span></figcaption>
+</figure>
 
 ### 关键最高法院判例
 
@@ -108,6 +119,11 @@ lastUpdated: "2026-03-11"
 | 重罪法庭（Schwurgericht） | 3名职业法官加2名参审员 | 谋杀、故意杀人及其他重大犯罪 |
 | 商事审判庭（Handelskammer） | 1名职业法官加2名商事非职业法官 | 商事纠纷 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Landgericht_-_Schwurgerichtssaal_-_Richtertisch_jh.jpg/1280px-Landgericht_-_Schwurgerichtssaal_-_Richtertisch_jh.jpg" alt="不来梅法院大楼陪审法庭的审判席" loading="lazy" />
+<figcaption>不来梅多姆斯海德法院大楼陪审法庭（Schwurgerichtssaal）的审判席。自1924年起，德国重罪法庭（Schwurgericht）由职业法官与参审员（Schöffen）共同组成。<span class="credit">Godewind, <a href="https://commons.wikimedia.org/wiki/File:Landgericht_-_Schwurgerichtssaal_-_Richtertisch_jh.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 非职业法官（Schöffen）
 
 参审员从市政委员会编制的名单中选任，任期四年。候选人须为25至69岁的德国公民。与美国为个案选任的陪审员不同，参审员在其任期内定期出庭参与审判。他们在有罪和量刑问题上享有与职业法官同等的投票权。定罪须经全体合议庭三分之二多数通过（包括职业法官和参审员），这意味着在参审法庭（一名职业法官加两名参审员）中，两名参审员理论上可以在无罪问题上否决职业法官。
@@ -135,6 +151,11 @@ lastUpdated: "2026-03-11"
 - 然而，当国家选择采用陪审制度时，诉讼程序须满足第6条的公正性要求。
 - 无理由的一般裁决并非自动与第6条不兼容，但须有充分的程序保障使被告人能够理解定罪依据。
 - 此类保障可包括向陪审团提出的精确问题、充分的陪审团指示以及上诉审查的可获得性。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭" loading="lazy" />
+<figcaption>欧洲人权法院审判庭。法院在Taxquet v. Belgium案（2010年）中审查了不附理由的陪审团裁决是否符合第6条。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### Judge v. United Kingdom（2011年）
 

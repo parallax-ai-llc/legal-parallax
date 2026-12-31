@@ -4,7 +4,8 @@ name: "文書偽造：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "文書詐欺", "財産犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/KOR_ePassport.jpg"
+imageCredit: "Globalpasser, <a href=\"https://commons.wikimedia.org/wiki/File:KOR_ePassport.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Forgery"
 lastUpdated: "2026-03-11"
@@ -64,6 +65,11 @@ lastUpdated: "2026-03-11"
 **大法院判決 2004Do5904（2005年）――「文書」の範囲：** 韓国大法院は、文書偽造規定における「文書」の概念が、事実の記述または意思の表示を体現し、特定の作成者に帰属しうるあらゆる書面的文書に及ぶことを明確にした。本判決は、非伝統的な書面的文書（法的取引における証拠として機能する場合の特定の電子印刷物を含む）にまで文書偽造法の適用範囲を拡大した。
 
 **ソウル中央地方法院――卒業証書偽造組織事件（2010年代）：** 偽造大学卒業証書と専門資格証明書を大量生産したネットワークに対する大規模な起訴。韓国の大学卒業証書は公的機関の文書とみなされるため、組織者は第225条（公文書偽造）により有罪判決を受けた。量刑は3年から7年の懲役であり、組織的な卒業証書詐欺が資格認証制度に対する公的信頼を損なうとする裁判所の判断を反映している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草洞にある韓国大法院" loading="lazy" />
+<figcaption>ソウル瑞草洞にある韓国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 米国
 
@@ -154,6 +160,11 @@ lastUpdated: "2026-03-11"
 
 **BGH 5 StR 318/19（2020年）――団体的身分証明書偽造：** 裁判所は、複数のEU加盟国にまたがって偽造身分証明書を製造・流通させた犯罪ネットワークに第267条第4項を適用した。量刑は3年から8年の懲役であり、犯行の組織的かつ営業的性格およびシェンゲン圏内の国境を越えた法的取引の安全に対する脅威を反映している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所(BGH)" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所(BGH)<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR・EU
 
 ### 欧州人権条約の枠組み
@@ -209,6 +220,11 @@ EUは偽造に関連するいくつかの法令を発展させてきたが、包
 ### EuropolおよびEurojustの調整
 
 Europolの欧州重大組織犯罪センター（ESOCC）は、文書偽造ネットワークの国境を越えた捜査を調整している。Eurojustは、特にシェンゲン圏内における偽造身分証明書の製造または流通に関する多法域の偽造事件における司法協力を促進している。Europolが公表する年次脅威評価は、文書偽造をEU域内における組織犯罪、テロリズム、不法入国の主要な手段として一貫して特定している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/38/Europol_Headquarters%2C_The_Hague%2C_Netherlands_-_20100609.jpg" alt="ハーグのユーロポール本部" loading="lazy" />
+<figcaption>ハーグのユーロポール本部<span class="credit">Pikachu., <a href="https://commons.wikimedia.org/wiki/File:Europol_Headquarters,_The_Hague,_Netherlands_-_20100609.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

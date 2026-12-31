@@ -4,7 +4,8 @@ name: "任期制限：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["選挙法", "憲法", "統治"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/FDR_in_1933.jpg/1280px-FDR_in_1933.jpg"
+imageCredit: "Elias Goldensky, <a href=\"https://commons.wikimedia.org/wiki/File:FDR_in_1933.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Term_limit"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の大統領の任期制限は世界で最も厳格なものの一つである：再選の可能性が一切ない単任5年制。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Blue_House_Seoul_3.jpg/1280px-Blue_House_Seoul_3.jpg" alt="ソウルの青瓦台" loading="lazy" />
+<figcaption>ソウルの旧大統領府・青瓦台。1987年以降、韓国大統領の任期は5年単任である。<span class="credit">kallerna, <a href="https://commons.wikimedia.org/wiki/File:Blue_House_Seoul_3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **憲法第70条（헌법 제70조）：** 「大統領の任期は5年とし、重任することができない」（대통령의 임기는 5년으로 하며, 중임할 수 없다）。この規定は第128条第2項によって強化されており、大統領の任期延長または再選を可能にする憲法改正案は、その提案時の現職大統領に対しては効力を有しないと規定されている。
 
@@ -59,6 +65,11 @@ lastUpdated: "2026-03-11"
 憲法裁判所はいくつかの決定で任期制限の問題を扱ってきた：
 
 **96Hun-Ma74決定（1996年）：** 裁判所は、第70条における大統領の再選禁止が1987年憲法の根本的な民主主義的価値を反映する中核的な憲法規定であることを確認した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_(2015).jpg/1280px-Constitutional_Court_of_Korea_(2015).jpg" alt="ソウルの韓国憲法裁判所" loading="lazy" />
+<figcaption>ソウルの韓国憲法裁判所<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **2004Hun-Na1決定（2004年、大統領弾劾）：** 盧武鉉大統領に対する弾劾手続きにおいて、裁判所の分析は単任制の構造を、主張された憲法違反の重大性を評価する要素として暗黙的に依拠し、単任大統領制は権力と責任を集中させるため、憲法上の規範への一層の遵守が求められると指摘した。
 
@@ -118,6 +129,11 @@ lastUpdated: "2026-03-11"
 ### 首相の任期制限に関する議論
 
 アンゲラ・メルケルの16年間の在任を受けて、首相の任期制限に関する提案が新たな注目を集めた。CDU/CSUは自発的な2期のコミットメントを党則に組み込むことを一時的に議論した。しかし、ハンス＝ペーター・シュナイダーやクリストフ・メラースを含む憲法学者は、首相の正式な任期制限には憲法改正が必要であり、永遠条項（基本法第79条第3項）により保護された議会制民主主義の原則の下での、自らが支持する政府を選出し維持する連邦議会の主権的権利と抵触する可能性があると主張してきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Angela_Merkel_2019_cropped.jpg/1280px-Angela_Merkel_2019_cropped.jpg" alt="アンゲラ・メルケル" loading="lazy" />
+<figcaption>16年間の首相在任で首相任期制限の議論を再燃させたアンゲラ・メルケル。<span class="credit">Raimond Spekking, <a href="https://commons.wikimedia.org/wiki/File:Angela_Merkel_2019_cropped.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## ECHR / EU
 

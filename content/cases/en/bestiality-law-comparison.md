@@ -4,7 +4,8 @@ name: "Bestiality Laws: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Animal Welfare Law", "Sexual Offenses"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bundestag_Plenarsaal_24.06.2023_1.jpg/1280px-Bundestag_Plenarsaal_24.06.2023_1.jpg"
+imageCredit: "Chaddy, <a href=\"https://commons.wikimedia.org/wiki/File:Bundestag_Plenarsaal_24.06.2023_1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legality_of_bestiality_by_country"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ South Korea's approach to bestiality has evolved from effective non-regulation t
 The Act underwent major amendments in 2017, 2020, and 2024:
 
 **Article 8 -- Prohibition of Animal Cruelty (동물학대의 금지):** Prohibits acts of cruelty against animals, including acts causing unnecessary pain or suffering. The 2024 amendment explicitly added sexual abuse of animals to the enumerated list of prohibited cruel acts.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="National Assembly Proceeding Hall in Yeouido, Seoul" loading="lazy" />
+<figcaption>The National Assembly Proceeding Hall in Yeouido, Seoul, where Korea's statutes are enacted and amended.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **2024 Amendment Key Provisions:**
 - Sexual abuse of animals (동물 성학대) explicitly defined as a form of animal cruelty
@@ -114,6 +120,11 @@ While no court has found a constitutional right to engage in bestiality:
 
 **Lawrence v. Texas, 539 U.S. 558 (2003):** The Supreme Court expressly limited its holding to consensual relations between adults. Animals cannot consent, removing the privacy analysis from consideration.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The United States Supreme Court Building in Washington, D.C., whose decisions set the constitutional limits discussed here.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **First Amendment Issues:** The Supreme Court in United States v. Stevens, 559 U.S. 460 (2010), struck down the original federal animal crush video statute as overbroad. Congress responded by enacting a narrower statute in 2010.
 
 ## Germany
@@ -155,6 +166,11 @@ Prior to recriminalization, Germany was home to organized zoophile advocacy grou
 The ECHR has not directly addressed bestiality. However, several principles from existing jurisprudence are relevant:
 
 **Article 8 -- Private Life:** While Article 8 protects private sexual conduct between consenting adults, animals cannot consent. The Court's analysis in cases such as Dudgeon v. United Kingdom (1981) and Lustig-Prean and Beckett v. United Kingdom (1999) concerning the decriminalization of homosexual conduct does not extend to acts involving animals.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Margin of Appreciation:** Given the lack of European consensus on the precise scope of bestiality prohibitions (most but not all member states criminalize it), states enjoy a margin of appreciation in determining the appropriate legal framework.
 

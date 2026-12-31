@@ -4,7 +4,8 @@ name: "Virtual Property: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Digital Law", "Property Law", "Technology Regulation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png/1280px-Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png"
+imageCredit: "Tiberiandusk, <a href=\"https://commons.wikimedia.org/wiki/File:Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Virtual_property"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Virtual property -- digital assets existing within online environments including
 ### Legal Framework
 
 South Korea's legal system has been among the most proactive globally in recognizing and regulating virtual property, driven by the country's status as one of the world's largest online gaming markets.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea building in Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea, which held in 2010 (2008도5200) that online game items are property.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Criminal Act (형법) -- Virtual Item Theft:** The Supreme Court of Korea established the criminal property status of virtual items in its landmark judgment of February 11, 2010 (Case No. 2008도5200). The Court held that online game items, despite being intangible digital data, constitute "property" (재물) within the meaning of Articles 329 (theft) and 346 (definition of property for purposes of theft and fraud) of the Criminal Act. The Court reasoned that game items possess independent economic value, are subject to exclusive control by the account holder, and are transferable -- characteristics sufficient to bring them within the scope of criminal property protection.
 
@@ -108,6 +114,11 @@ MiCA, adopted on May 31, 2023, and fully applicable from December 30, 2024, esta
 - **Title V (Articles 59-83):** Authorization and supervision of crypto-asset service providers (CASPs), including requirements for segregation of client assets, governance, and consumer protection.
 - **Article 4(3):** NFTs that are "unique and not fungible with other crypto-assets" are excluded from the scope of MiCA, though the Commission may adopt delegated acts to specify criteria.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Hemicycle of the European Parliament in Strasbourg" loading="lazy" />
+<figcaption>The European Parliament plenary chamber, where MiCA was adopted in 2023.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Digital Content Directive 2019/770
 
 This Directive, which member states were required to transpose by July 1, 2021, establishes rights for consumers who purchase or receive digital content or digital services. The Directive applies to in-game items, virtual goods, and digital content subscriptions:
@@ -127,6 +138,11 @@ Article 1 of Protocol No. 1 to the ECHR protects the right to peaceful enjoyment
 ### European Court of Justice -- Usedsoft and Digital Exhaustion
 
 In UsedSoft GmbH v. Oracle International Corp. (Case C-128/11, CJEU Judgment of July 3, 2012), the CJEU held that the principle of exhaustion applies to software downloaded online, meaning that a purchaser may resell a lawfully acquired software license. However, in Tom Kabinet (Case C-263/18, 2019), the Court held that exhaustion does not apply to e-books, limiting the UsedSoft principle. The extent to which digital exhaustion applies to virtual items remains unresolved.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg, which decided UsedSoft v. Oracle in 2012.<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

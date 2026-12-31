@@ -4,7 +4,8 @@ name: "전자상거래 규제: 글로벌 사우스 법률 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "디지털 상거래법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Alibaba_Center_in_Binjiang_Hangzhou2021.jpg/1280px-Alibaba_Center_in_Binjiang_Hangzhou2021.jpg"
+imageCredit: "Charlie fong, <a href=\"https://commons.wikimedia.org/wiki/File:Alibaba_Center_in_Binjiang_Hangzhou2021.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/E-commerce"
 lastUpdated: "2026-03-17"
@@ -68,6 +69,11 @@ lastUpdated: "2026-03-17"
 - **아마존/퓨처 그룹 분쟁(2020-2022):** 아마존의 퓨처 쿠폰(퓨처 리테일의 지주회사) 투자와 퓨처 그룹의 릴라이언스 매각을 저지하기 위한 싱가포르 국제중재센터(SIAC)에서의 중재는 FDI 준수와 플랫폼-소매업체 관계에 대한 복잡한 문제를 수반하였다. 대법원은 Amazon.com NV Investment Holdings LLC v. Future Retail Limited(2021) 사건에서 SIAC 긴급중재인의 결정의 집행력을 인정하였다.
 - **CCI 대 구글(안드로이드)(2022):** CCI는 구글에 안드로이드 OS 관련 반경쟁 관행에 대해 1,337.76 크로르 루피의 과징금을 부과하였으며, 여기에는 구글 앱의 강제 사전 설치가 포함된다. 이는 전자상거래 전용 사건은 아니지만, 구글 플레이 스토어의 앱 유통 및 인앱 상거래 분야 지배력에 영향을 미쳤다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Flipkart_minutes%2C_Banashakari_3rd_stage%2C_Bengaluru_%282026%29.jpg/1280px-Flipkart_minutes%2C_Banashakari_3rd_stage%2C_Bengaluru_%282026%29.jpg" alt="인도 벵갈루루의 플립카트 미니츠 퀵커머스 매장." loading="lazy" />
+<figcaption>인도 벵갈루루의 플립카트 미니츠 퀵커머스 매장.<span class="credit">Gpkp, <a href="https://commons.wikimedia.org/wiki/File:Flipkart_minutes,_Banashakari_3rd_stage,_Bengaluru_(2026).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 아프리카 (나이지리아 및 남아프리카공화국)
 
 ### 나이지리아
@@ -79,6 +85,11 @@ lastUpdated: "2026-03-17"
 - **나이지리아 스타트업법 2022:** 전자상거래 기업을 포함한 기술 스타트업을 위한 규제 체계를 제공하며, 스타트업 지원 및 참여 포털, 스타트업 투자 시드 펀드, 규제 샌드박스 조항을 설립한다.
 - **중요경제적현존(SEP) 명령(2020, 재정법 2019 제4조):** 디지털 플랫폼을 통해 나이지리아에서 "중요한 경제적 현존"을 가진 비거주 기업의 소득에 대해 스트리밍, 다운로드, 데이터 수집, 중개를 포함하여 6%의 세금을 부과한다. SEP 기준은 나이지리아에서의 연간 매출 2,500만 나이라로 설정되어 있다.
 - **전자상거래 시장:** 주미아 테크놀로지스(최초의 아프리카 기술 기업으로 2019년 NYSE 상장)와 콩가가 선도 플랫폼이다. 나이지리아의 전자상거래 시장은 2024년 약 80억 달러로 평가되었으며, 물류 인프라, 결제 시스템 한계, 신뢰 부족으로 인해 상당한 성장 제약이 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Jumia_Egypt_HQ.jpg/1280px-Jumia_Egypt_HQ.jpg" alt="범아프리카 전자상거래 플랫폼 주미아의 이집트 본사." loading="lazy" />
+<figcaption>범아프리카 전자상거래 플랫폼 주미아의 이집트 본사.<span class="credit">Mohamed Ouda, <a href="https://commons.wikimedia.org/wiki/File:Jumia_Egypt_HQ.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 남아프리카공화국
 
@@ -111,6 +122,11 @@ lastUpdated: "2026-03-17"
 - **브라질 -- STF 왓츠앱 차단 사건(2015-2016):** 연방대법원은 전국적으로 왓츠앱을 차단(1억 명 이상의 사용자에게 영향)하는 여러 사법 명령 사례를 다루며, 비례성 원칙이 개별 판사의 인터넷 차단 권한을 제한한다고 판시하였으며, 이는 전자상거래 플랫폼 집행에 시사점을 가진다.
 - **멕시코 -- PROFECO 대 우버(2023):** PROFECO는 우버의 가격 정책 및 취소 정책을 조사하여 투명한 가격 책정 및 불만 처리와 관련된 LFPC 소비자 보호 조항 위반으로 과징금을 부과하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Mercadolibre_edificio_saavedra.jpg/1280px-Mercadolibre_edificio_saavedra.jpg" alt="부에노스아이레스 사아베드라 지구의 메르카도리브레 사옥." loading="lazy" />
+<figcaption>부에노스아이레스 사아베드라 지구의 메르카도리브레 사옥.<span class="credit">Fernando Martello, <a href="https://commons.wikimedia.org/wiki/File:Mercadolibre_edificio_saavedra.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 동남아시아 (인도네시아 및 필리핀)
 
 ### 법적 체계
@@ -137,6 +153,11 @@ lastUpdated: "2026-03-17"
 - **쇼피 지배력:** 쇼피(Sea Group, 싱가포르)는 인도네시아와 필리핀 모두에서 전자상거래를 지배하며, 양국에서 약 40%의 시장 점유율을 보유하고 있다. 쇼피의 가격 정책, 판매자 보조금, 데이터 처리에 대한 규제 관심이 집중되었다.
 - **필리핀 -- 디지털 경제:** 필리핀의 전자상거래는 2024년 약 1.1조 페소(190억 달러)에 달하며, GDP의 약 8%를 차지한다. 인터넷거래법은 현재 DTI 등록 없이 소셜 미디어(페이스북 마켓플레이스, 인스타그램)를 통해 운영되는 많은 온라인 판매자의 공식화를 가속화할 것으로 예상된다.
 - **인도네시아 -- 전자상거래 시장:** 인도네시아의 전자상거래 GMV는 2024년 620억 달러를 초과하여 동남아시아 최대 규모이다. 토코피디아-틱톡 샵 결합, 쇼피, 부칼라팍, 블리블리가 시장 점유율을 두고 경쟁하며, 판매자 보호, 세금 준수, 국경 간 저가 상품이 국내 제조업체에 미치는 영향에 대한 규제 관심이 집중되고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Shopee_Xpress_Delivery_04.jpg/1280px-Shopee_Xpress_Delivery_04.jpg" alt="동남아시아의 쇼피 익스프레스 배송 차량." loading="lazy" />
+<figcaption>동남아시아의 쇼피 익스프레스 배송 차량.<span class="credit">FBenjr123, <a href="https://commons.wikimedia.org/wiki/File:Shopee_Xpress_Delivery_04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

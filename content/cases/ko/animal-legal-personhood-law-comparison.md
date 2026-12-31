@@ -4,7 +4,8 @@ name: "동물 법적 인격: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["동물법", "헌법", "환경법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Bronx_Zoo_Elephant_1400.jpg/1280px-Bronx_Zoo_Elephant_1400.jpg"
+imageCredit: "Anthony22 at en.wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Bronx_Zoo_Elephant_1400.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Animal_rights"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ lastUpdated: "2026-03-11"
 
 **기본법 제20a조:** 2002년 개정: "국가는 미래 세대에 대한 책임 하에 입법을 통해, 그리고 법과 정의에 따라 집행부와 사법부의 조치를 통해 자연적 생활 기반과 동물을 보호한다." 이 규정은 동물이 집행할 수 있는 주관적 권리가 아닌 국가의 객관적 의무(Staatszielbestimmung)를 창출한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="라이히스탁 건물 안 독일 연방의회 본회의장." loading="lazy" />
+<figcaption>라이히스탁 건물 안 독일 연방의회 본회의장.<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **BGB 제90a조:** 1990년 동물보호개선법에 의해 삽입: "동물은 물건이 아니다(Tiere sind keine Sachen). 동물은 특별한 법률에 의해 보호된다. 달리 규정하지 않는 한 물건에 적용되는 규정이 상응적으로 적용된다." 이 규정은 상징적 중요성을 가지나 실제적 효과는 제한적이다.
 
 ### 헌법적 형량
@@ -69,6 +75,11 @@ lastUpdated: "2026-03-11"
 ### TFEU 제13조
 
 리스본 조약(2007, 2009년 발효)에 의해 도입된 TFEU 제13조: "연합과 회원국은 연합의 농업, 어업, 운송, 역내시장, 연구·기술개발 및 우주정책의 수립 및 시행에 있어, 동물이 감각 있는 존재이므로, 동물의 복지 요건에 충분한 주의를 기울여야 한다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="스트라스부르의 유럽의회 본회의장." loading="lazy" />
+<figcaption>스트라스부르의 유럽의회 본회의장.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 이 규정은 동물 감각을 EU 일차법의 문제로 인정하나 동물에게 권리를 부여하기보다 횡단적 요건으로 운용된다.
 

@@ -4,7 +4,8 @@ name: "农药监管：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["农业法", "环境法", "公共卫生"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Cropduster_spraying_pesticides.jpg"
+imageCredit: "Charles O'Rear (USDA), <a href=\"https://commons.wikimedia.org/wiki/File:Cropduster_spraying_pesticides.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pesticide_regulation"
 lastUpdated: "2026-03-11"
@@ -92,6 +93,11 @@ lastUpdated: "2026-03-11"
 
 德国作为2017年和2023年草甘膦重新授权评估的欧盟报告成员国，使BfR处于欧洲历史上最两极化的监管辩论的中心：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Glyphosate-3D-balls.png" alt="除草剂草甘膦的球棍分子模型。" loading="lazy" />
+<figcaption>除草剂草甘膦的球棍分子模型。<span class="credit">Benjah-bmm27, <a href="https://commons.wikimedia.org/wiki/File:Glyphosate-3D-balls.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 - **2017年重新授权：** 在EFSA评估得出草甘膦不太可能致癌的结论后，欧盟委员会将草甘膦重新授权五年，尽管IARC在2015年将其归类为"可能对人类致癌"（Group 2A）。德国在最终理事会投票中弃权。
 - **2023年重新授权：** EFSA于2023年完成了更新评估，再次未发现关键关注领域。欧盟委员会将草甘膦重新授权十年（至2033年12月）。德国在理事会中投了反对票，但未达到阻止所需的特定多数票。
 - **国家限制：** 德国通过修订《植物保护使用条例》（Pflanzenschutz-Anwendungsverordnung），采取了在特定场景（公园、私人花园、收获前施用）逐步淘汰草甘膦使用的国家计划，但未实施全面禁令。
@@ -100,11 +106,21 @@ lastUpdated: "2026-03-11"
 
 欧盟于2018年通过Commission Implementing Regulations 2018/783、2018/784和2018/785，基于EFSA对蜜蜂和其他传粉昆虫风险的评估，禁止了三种新烟碱类杀虫剂（噻虫胺、吡虫啉、噻虫嗪）的户外使用。德国支持该禁令，并通过国家执法措施予以实施。该禁令在Bayer CropScience v. Commission（T-429/18, 2021）案中被普通法院维持。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/%28MHNT%29_Apis_mellifera_%28female%29_-_on_viburnum_tinus_flowers.jpg/1280px-%28MHNT%29_Apis_mellifera_%28female%29_-_on_viburnum_tinus_flowers.jpg" alt="西方蜜蜂。保护传粉昆虫推动了欧盟对新烟碱类农药的限制。" loading="lazy" />
+<figcaption>西方蜜蜂。保护传粉昆虫推动了欧盟对新烟碱类农药的限制。<span class="credit">Didier Descouens, <a href="https://commons.wikimedia.org/wiki/File:(MHNT)_Apis_mellifera_(female)_-_on_viburnum_tinus_flowers.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院/欧盟
 
 ### 欧盟监管框架
 
 **最大残留限量（Regulation (EC) No 396/2005）：** 欧盟范围内统一的食品和饲料中农药残留MRL。任何没有特定MRL的物质-作物组合的默认MRL为0.01 mg/kg。EFSA协调MRL评估，欧盟委员会通过委员会程序通过MRL。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/EFSA_Parma_Headquarters.jpeg/1280px-EFSA_Parma_Headquarters.jpeg" alt="位于意大利帕尔马的欧洲食品安全局(EFSA)总部。" loading="lazy" />
+<figcaption>位于意大利帕尔马的欧洲食品安全局(EFSA)总部。<span class="credit">Carlo Dani, <a href="https://commons.wikimedia.org/wiki/File:EFSA_Parma_Headquarters.jpeg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **《可持续使用指令》（2009/128/EC）：** 要求成员国制定农药可持续使用国家行动计划，推广综合害虫管理（IPM），保护水体和敏感区域免受农药污染。
 
@@ -119,6 +135,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院与农药暴露
 
 **Tatar v. Romania（Application No. 67021/01, 2009）：** 虽然该案涉及使用氰化钠的金矿开采而非农业农药，但法院关于国家评估和减轻环境健康风险义务的裁定直接适用于农药监管。法院认定，第8条要求国家在授权可能有害的活动之前进行充分的环境和健康影响评估。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Fadeyeva v. Russia（Application No. 55723/00, 2005）：** 法院认定，在申请人住所附近的工业污染（包括化学品暴露）超过安全水平时，违反了第8条。所确立的原则——国家有积极义务保护个人免受严重环境污染——适用于农业农药暴露情景，特别是对集约化农业作业附近的社区。
 

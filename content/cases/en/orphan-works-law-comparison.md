@@ -4,7 +4,8 @@ name: "Orphan Works Licensing: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Copyright Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Library_of_Congress%2C_showing_three_levels_crowded_with_stacks_of_books_and_newspapers_LCCN2017646700.jpg"
+imageCredit: "Library of Congress, <a href=\"https://commons.wikimedia.org/wiki/File:Library_of_Congress,_showing_three_levels_crowded_with_stacks_of_books_and_newspapers_LCCN2017646700.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Orphan_work"
 lastUpdated: "2026-03-16"
@@ -59,6 +60,11 @@ South Korea has undertaken ambitious digitization projects that rely on the stat
 
 **Korean Studies Digital Archive:** The Academy of Korean Studies (한국학중앙연구원) operates a digital archive of historical and cultural materials, using the statutory license system for 20th-century materials with unlocatable rights holders.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/190902_%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%8F%84%EC%84%9C%EA%B4%80_%EB%B3%B8%EA%B4%80_%EC%A0%84%EA%B2%BD002.jpg/1280px-190902_%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%8F%84%EC%84%9C%EA%B4%80_%EB%B3%B8%EA%B4%80_%EC%A0%84%EA%B2%BD002.jpg" alt="Main building of the National Library of Korea in Seoul" loading="lazy" />
+<figcaption>The National Library of Korea in Seoul, a leading institution in Korea's cultural heritage digitization.<span class="credit">Kso19840627, <a href="https://commons.wikimedia.org/wiki/File:190902_%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%8F%84%EC%84%9C%EA%B4%80_%EB%B3%B8%EA%B4%80_%EC%A0%84%EA%B2%BD002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Legal Framework
@@ -85,9 +91,19 @@ In the absence of legislation, fair use (17 U.S.C. Section 107) serves as the pr
 
 **Google Books Settlement (Rejected):** The proposed Google Books settlement (2009), which would have created a comprehensive framework for the use of orphan works including a Book Rights Registry and revenue-sharing mechanism, was rejected by Judge Chin in Authors Guild v. Google (770 F. Supp. 2d 666 (S.D.N.Y. 2011)) on the grounds that it effectively rewrote copyright law and raised antitrust concerns.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Google_Book_Search_-_notice_board_at_michigan_university_library.jpg/1280px-Google_Book_Search_-_notice_board_at_michigan_university_library.jpg" alt="Google Book Search notice board at the University of Michigan library" loading="lazy" />
+<figcaption>A Google Book Search notice at the University of Michigan Library, one of the libraries whose collections Google digitized.<span class="credit">Andrew Turner, <a href="https://commons.wikimedia.org/wiki/File:Google_Book_Search_-_notice_board_at_michigan_university_library.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### Section 108 Library Exception
 
 17 U.S.C. Section 108 provides limited exceptions for libraries and archives to reproduce and distribute copies for preservation, replacement of damaged copies, and interlibrary loan. However, Section 108 does not specifically address orphan works or mass digitization, and its scope is narrower than what most cultural institutions need for comprehensive digitization programs. The Copyright Office's ongoing Section 108 Study Group has recommended modernizing the provision, but Congress has not acted.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/LOC_Main_Reading_Room_Highsmith.jpg/1280px-LOC_Main_Reading_Room_Highsmith.jpg" alt="Main Reading Room of the Library of Congress" loading="lazy" />
+<figcaption>The Main Reading Room of the Library of Congress in Washington, D.C.<span class="credit">Carol M. Highsmith, <a href="https://commons.wikimedia.org/wiki/File:LOC_Main_Reading_Room_Highsmith.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Risk-Based Approaches
 
@@ -167,6 +183,11 @@ The DSM Directive (2019/790) significantly expanded the EU framework for cultura
 
 The EUIPO Orphan Works Database, established under Article 3(6) of the Directive, maintains a public register of orphan works identified by cultural heritage institutions across the EU. As of 2025, the database contains records for over 14,000 orphan works, with the largest contributions from institutions in the United Kingdom (pre-Brexit entries), Germany, France, and the Netherlands. The database facilitates mutual recognition and provides transparency regarding the orphan works status of specific works.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/EUIPO_building_garden.jpg/1280px-EUIPO_building_garden.jpg" alt="EUIPO headquarters building and garden in Alicante" loading="lazy" />
+<figcaption>EUIPO headquarters in Alicante, Spain, which maintains the EU Orphan Works Database.<span class="credit">Kristof Roomp, <a href="https://commons.wikimedia.org/wiki/File:EUIPO_building_garden.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### ECHR Considerations
 
 **Article 1 Protocol No. 1 (Property Rights):** The use of orphan works without explicit rights holder consent raises potential issues under the ECHR's protection of property rights. The Orphan Works Directive addresses this through the diligent search requirement and the rights holder's ability to put an end to orphan works status and claim fair compensation, mechanisms designed to achieve a proportionate balance between cultural access and property rights.
@@ -194,6 +215,11 @@ The ECL mechanism, originating in the Nordic countries (Denmark, Finland, Icelan
 ### Mass Digitization: The Unresolved Challenge
 
 Despite progress in all jurisdictions, mass digitization of cultural heritage collections remains a largely unresolved challenge. The scale of the problem -- tens of millions of works in library and archive collections whose rights holders cannot be located -- exceeds the capacity of even streamlined diligent search procedures. The EU's combination of orphan works designation, ECL for out-of-commerce works, and the fallback exception represents the most comprehensive attempt to address mass digitization, but implementation across member states has been uneven. The United States' reliance on fair use, while validated by Google Books and HathiTrust, provides insufficient certainty for many institutions.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Scribe_Machine_Acquisition_3.jpg/1280px-Scribe_Machine_Acquisition_3.jpg" alt="Internet Archive Scribe book-scanning machine" loading="lazy" />
+<figcaption>An Internet Archive Scribe book-scanning station used for mass digitization.<span class="credit">Jason "Textfiles" Scott, <a href="https://commons.wikimedia.org/wiki/File:Scribe_Machine_Acquisition_3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## Timeline
 

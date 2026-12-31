@@ -4,7 +4,8 @@ name: "Letters of Credit: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Trade Finance Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Busan_Container_Terminal_2006.jpg/1280px-Busan_Container_Terminal_2006.jpg"
+imageCredit: "Niels Johannes, <a href=\"https://commons.wikimedia.org/wiki/File:Busan_Container_Terminal_2006.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Letter_of_credit"
 lastUpdated: "2026-03-16"
@@ -40,6 +41,11 @@ South Korea lacks a dedicated statute governing letters of credit, instead relyi
 
 Korean courts firmly uphold the independence principle (독립성의 원칙), recognizing that the bank's obligation under a letter of credit is independent of the underlying sales contract.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea, which has repeatedly affirmed the independence of letter-of-credit obligations" loading="lazy" />
+<figcaption>The Supreme Court of Korea, which has repeatedly affirmed the independence of letter-of-credit obligations.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Supreme Court Decision 2003다60828 (2003):** The Court held that a confirming bank's obligation to pay under a letter of credit is independent of disputes between the applicant and beneficiary regarding the underlying contract of sale, and that the bank must honor complying presentations regardless of claims raised between the commercial parties.
 
 **Supreme Court Decision 99다67602 (2000):** The Court reaffirmed that the issuing bank cannot refuse payment based on defenses arising from the underlying transaction, establishing that the independence principle is a fundamental feature of Korean letter of credit law.
@@ -59,6 +65,11 @@ Korean law recognizes a narrow fraud exception to the independence principle, th
 ### Strict Compliance Standard
 
 **Supreme Court Decision 2001다67600 (2002):** The Court adopted the strict compliance doctrine, holding that banks must examine documents with reasonable care to determine whether they appear on their face to constitute a complying presentation. Minor discrepancies in document descriptions that do not create genuine ambiguity may not justify dishonor, but the standard remains substantially stricter than a "functional equivalence" approach.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Bill_of_lading%2C_steamer_Benton%2C_St._Louis%2C_July_28%2C_1890.jpg/1280px-Bill_of_lading%2C_steamer_Benton%2C_St._Louis%2C_July_28%2C_1890.jpg" alt="A 19th-century bill of lading; banks examine such shipping documents strictly against the credit terms" loading="lazy" />
+<figcaption>A 19th-century bill of lading; banks examine such shipping documents strictly against the credit terms.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Bill_of_lading,_steamer_Benton,_St._Louis,_July_28,_1890.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Recent Developments
 
@@ -130,6 +141,11 @@ Germany treats the letter of credit (Dokumentenakkreditiv) as an atypical bankin
 ### Independence Principle (Abstraktionsprinzip)
 
 The German Abstraktionsprinzip provides a strong doctrinal foundation for the independence of letter of credit obligations. The BGH has consistently held that the bank's payment obligation under a confirmed letter of credit is abstract (losgelöst) from the underlying commercial transaction.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="The Federal Court of Justice (BGH) in Karlsruhe, whose XI Civil Senate rules on documentary credits" loading="lazy" />
+<figcaption>The Federal Court of Justice (BGH) in Karlsruhe, whose XI Civil Senate rules on documentary credits.<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 **BGH, November 10, 1998 (XI ZR 370/97):** The Court held that the confirming bank's obligation to pay against conforming documents is independent of the underlying sale contract and cannot be affected by disputes between buyer and seller.
 

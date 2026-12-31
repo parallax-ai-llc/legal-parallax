@@ -4,7 +4,8 @@ name: "防欺诈法规与书面形式要求：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "合同法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/King_Charles_II_by_John_Michael_Wright_or_studio.jpg/1280px-King_Charles_II_by_John_Michael_Wright_or_studio.jpg"
+imageCredit: "John Michael Wright, <a href=\"https://commons.wikimedia.org/wiki/File:King_Charles_II_by_John_Michael_Wright_or_studio.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Statute_of_frauds"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 韩国合同法遵循民法的意思主义原则（의사주의），据此合同因意思表示的合致（합의）而成立，不论是否以书面形式记录。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院。韩国法原则上不要求书面合同,但依《民法》第428条之2,保证须采用书面形式。" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院。韩国法原则上不要求书面合同,但依《民法》第428条之2,保证须采用书面形式。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **《民法》（민법）：**《民法》不包含一般性的防欺诈法规等效规定。第105条确立了合同自由原则，第527条及以下各条规范合同的成立而不施加一般性的书面要求。口头合同，包括不动产买卖的口头合同，在当事人之间是有效和可强制执行的。
 
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 美国的防欺诈法规直接源于1677年英格兰《防欺诈法》（29 Car. 2 c. 3），该法的制定旨在通过要求某些重要合同以书面证据来防止欺诈和伪证。美国每个州（及哥伦比亚特区）都颁布了某种版本的防欺诈法规，但所涵盖的合同具体类别和可用的例外各不相同。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Uniform_Commercial_Code.jpg/1280px-Uniform_Commercial_Code.jpg" alt="《统一商法典》(UCC)。第2-201条要求500美元以上的货物买卖须有书面形式。" loading="lazy" />
+<figcaption>《统一商法典》(UCC)。第2-201条要求500美元以上的货物买卖须有书面形式。<span class="credit">Coolcaesar at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Uniform_Commercial_Code.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 传统类别
 
@@ -103,6 +114,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 德国法律提供了所有法律体系中最全面和最精细的形式要求制度之一，反映了大陆法系对法律形式的系统化处理。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国联邦最高法院(BGH)。依《德国民法典》第311b条,土地转让合同须经公证(notarielle Beurkundung)。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院(BGH)。依《德国民法典》第311b条,土地转让合同须经公证(notarielle Beurkundung)。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 形式类别（BGB §§ 125-129）
 

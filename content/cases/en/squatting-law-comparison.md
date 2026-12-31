@@ -4,7 +4,8 @@ name: "Squatting Laws: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Property Law", "Criminal Law", "Housing Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Barcelona_okupa_Can_Vies.jpg/1280px-Barcelona_okupa_Can_Vies.jpg"
+imageCredit: "Otto Normalverbraucher, <a href=\"https://commons.wikimedia.org/wiki/File:Barcelona_okupa_Can_Vies.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Squatting"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ Squatting laws -- the legal provisions governing the unauthorized occupation of 
 ### Legal Framework
 
 South Korea's approach to squatting operates through the interaction of civil possession law and criminal trespass provisions.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho, Seoul. Its case law shapes acquisitive prescription of land through 20 years of possession under Article 245 of the Civil Act." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho, Seoul. Its case law shapes acquisitive prescription of land through 20 years of possession under Article 245 of the Civil Act.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Civil Act (민법) -- Acquisitive Prescription (취득시효):**
 
@@ -92,7 +98,17 @@ Adverse possession in the United States is governed by state statutes and common
 
 Germany's legal treatment of squatting is fundamentally shaped by the Grundbuch (land register) system, which provides near-absolute protection of registered property rights.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Hafenstrassen_H%C3%A4user_-_panoramio.jpg/1280px-Hafenstrassen_H%C3%A4user_-_panoramio.jpg" alt="The Hafenstraße houses in Hamburg's St. Pauli, occupied in 1981 and later legalised through a cooperative." loading="lazy" />
+<figcaption>The Hafenstraße houses in Hamburg's St. Pauli, occupied in 1981 and later legalised through a cooperative.<span class="credit">hh oldman, <a href="https://commons.wikimedia.org/wiki/File:Hafenstrassen_H%C3%A4user_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **No Adverse Possession of Registered Land:** Unlike common law systems, German law does not recognize adverse possession (Ersitzung) of registered real property. BGB Section 937 limits Ersitzung to movable property (requiring 10 years of good-faith possession). The Grundbuch system, established by the Grundbuchordnung (GBO), creates a presumption of correctness (Section 891 BGB) that cannot be overcome by mere physical possession, regardless of duration.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Rigaer_Stra%C3%9Fe_94_in_Berlin-Friedrichshain.jpg/1280px-Rigaer_Stra%C3%9Fe_94_in_Berlin-Friedrichshain.jpg" alt="Rigaer Straße 94 in Berlin-Friedrichshain, a long-contested squatted building." loading="lazy" />
+<figcaption>Rigaer Straße 94 in Berlin-Friedrichshain, a long-contested squatted building.<span class="credit">Singlespeedfahrer, <a href="https://commons.wikimedia.org/wiki/File:Rigaer_Stra%C3%9Fe_94_in_Berlin-Friedrichshain.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 **BGB Section 985 -- Vindication Claim (Herausgabeanspruch):** The registered owner may demand return of property from any possessor at any time. This right does not expire through passage of time (unlike the common law, where adverse possession extinguishes the owner's title).
 
@@ -115,6 +131,11 @@ Article 14 GG protects property rights while also establishing that property ent
 ### ECHR -- Article 1 Protocol 1 (Property)
 
 **J.A. Pye (Oxford) Ltd v. United Kingdom (Application No. 44302/02, Grand Chamber Judgment of August 30, 2007):** The Grand Chamber held by 10 votes to 7 that England's adverse possession regime under the Limitation Act 1980 did not violate Article 1 Protocol 1. The applicants lost title to 23 hectares of agricultural land through adverse possession after 12 years. The Grand Chamber found that the adverse possession regime served a legitimate aim in the public interest (legal certainty, preventing stale claims, facilitating land transactions) and fell within the state's wide margin of appreciation in regulating property rights.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg. Yordanova v. Bulgaria (2012) required proportionality before evicting a long-standing Roma settlement." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg. Yordanova v. Bulgaria (2012) required proportionality before evicting a long-standing Roma settlement.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Depalle v. France (Application No. 34044/02, Grand Chamber Judgment of March 29, 2010):** The Grand Chamber addressed the demolition of a house built on public maritime domain, holding that even without formal property rights, the applicant's long-standing occupation created a "possession" within the meaning of Protocol 1, though the interference was justified.
 

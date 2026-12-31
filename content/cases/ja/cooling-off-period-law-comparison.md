@@ -4,7 +4,8 @@ name: "クーリングオフ期間：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["消費者保護", "契約法", "電子商取引法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Signing_for_a_parcel_delivery_on_a_phone.jpg/1280px-Signing_for_a_parcel_delivery_on_a_phone.jpg"
+imageCredit: "Meanwell Packaging, <a href=\"https://commons.wikimedia.org/wiki/File:Signing_for_a_parcel_delivery_on_a_phone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cooling-off_period"
 lastUpdated: "2026-03-11"
@@ -83,6 +84,11 @@ lastUpdated: "2026-03-11"
 - **適用範囲：** 購入者の自宅、職場、または臨時の販売場所（例：ホテルの部屋、コンベンションセンター）での25ドル以上の訪問販売
 - **要件：** 売主は購入者に解約権を告知し、解約用紙を2部提供し、解約情報を記載した領収書を提供しなければならない
 - **除外：** 25ドル未満の販売、売主の常設営業所での販売、不動産・保険・有価証券の販売、購入者が要請した緊急住宅修理の販売
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="ワシントンD.C.の連邦取引委員会ビル" loading="lazy" />
+<figcaption>連邦取引委員会（FTC）のクーリングオフ規則は、自宅や臨時の販売場所で行われた25ドル以上の訪問販売について、購入者に3営業日の取消権を与えている。<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **2023年規則更新：** FTCは2023年に規則を近代化し、（1）売主が固定営業所にいない場合のビデオ通話その他の遠隔手段による販売への適用範囲の拡大、および（2）電子的に行われた販売については売主が解約用紙を電子的に提供することの義務化を行った。
 
@@ -169,6 +175,11 @@ FTCの「クリックで解約」規則は2024年10月に最終化され、企�
 
 連邦通常裁判所は撤回権に関する多数の事件を判断している：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="カールスルーエの連邦通常裁判所庁舎" loading="lazy" />
+<figcaption>連邦通常裁判所は、民法312g条2項の衛生上の例外の範囲など、撤回権に関する多数の事件を判断してきた。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BGH, VIII ZR 249/14（2016年）：** 保護包装を除去したマットレスの購入者はなお撤回権を行使できるとした。衛生上の例外（BGB第312g条第2項第3号）は、製品が「密封」されており、その封印が健康または衛生に関連するものであることを要求するが、通常のマットレス包装はそのような封印に該当しないとした。
 
 **BGH, I ZR 7/16（2017年）：** 「製品を返品したい」という消費者の電子メールは、「Widerruf」（撤回）という語を使用していなくとも、十分に明確な撤回の意思表示を構成するとした。
@@ -200,6 +211,11 @@ FTCの「クリックで解約」規則は2024年10月に最終化され、企�
 ### 欧州司法裁判所の判例
 
 **Messner v. Firma Stefan Krüger（C-489/07、2009年）：** 裁判所は、撤回期間中の商品使用に対する補償を消費者に支払わせる国内規則は、（当時適用されていた）通信販売指令と矛盾するとした。そのような規則は消費者が撤回権を行使することを抑止するためである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>欧州連合司法裁判所はMessner v. Firma Stefan Krüger判決（2009年）で、撤回期間中の商品使用について消費者に一般的に補償を求めることはできないと判断した。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Walbusch Walter Busch（C-430/17、2019年）：** 裁判所は、限られたスペースでの通信（マーケティングレターなど）における情報提供要件を扱い、事業者は常に撤回権に関する情報を提供しなければならないが、スペースが限られている場合は撤回モデルフォームを他の手段で提供することができるとした。
 

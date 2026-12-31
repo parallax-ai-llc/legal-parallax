@@ -4,7 +4,8 @@ name: "Fintech-Regulierung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Bankrecht", "Finanzregulierung", "Technologierecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg"
+imageCredit: "Thomas Wolf (Der Wolf im Wald), <a href=\"https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Financial_technology"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ Trotz progressiver Politiken steht die südkoreanische Fintech-Regulierung vor H
 ### Rechtlicher Rahmen
 
 In den Vereinigten Staaten fehlt ein einheitlicher Fintech-Regulierungsrahmen, was zu einem komplexen Flickenteppich aus bundes- und bundesstaatlicher Regulierung führt, den Fintech-Unternehmen navigieren müssen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="Hauptsitz der US-Börsenaufsicht SEC in Washington, D.C." loading="lazy" />
+<figcaption>Hauptsitz der US-Börsenaufsicht SEC in Washington, D.C.<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Bundesregulatorische Landschaft:**
 
@@ -146,6 +152,11 @@ Die EU hat das weltweit umfassendste Fintech-Regulierungspaket verabschiedet:
 
 Die EU hat eine geschichtete Regulierungsarchitektur entwickelt, die verschiedene Dimensionen von Fintech behandelt:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission" loading="lazy" />
+<figcaption>Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 | Verordnung/Richtlinie | Schwerpunkt | Status |
 |---------------------|-------|--------|
 | PSD2 (2015/2366) | Zahlungsdienste und Open Banking | In Kraft; PSD3 vorgeschlagen (2023) |
@@ -172,6 +183,11 @@ Die EU-KI-Verordnung (Verordnung (EU) 2024/1689) klassifiziert mehrere Fintech-A
 **Satakunnan Markkinapörssi Oy v. Finnland (Beschwerde Nr. 931/13, Große Kammer, 27. Juni 2017):** Der Gerichtshof befasste sich mit dem Gleichgewicht zwischen Datenschutz und Informationsfreiheit im Kontext der Veröffentlichung von Finanzdaten und stellte Grundsätze auf, die für Open Banking und Finanzdatenaggregation relevant sind.
 
 **Artikel 8 EMRK und Finanzdaten:** Die EMRK hat konsequent festgestellt, dass Finanzdaten "Privatleben"-Informationen darstellen, die nach Artikel 8 geschützt sind. Die Verarbeitung von Finanzdaten durch Fintech-Unternehmen muss daher den Anforderungen der Konvention entsprechen, die durch die DSGVO und nationale Datenschutzgesetze umgesetzt werden.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### PSD2 und Open Banking
 

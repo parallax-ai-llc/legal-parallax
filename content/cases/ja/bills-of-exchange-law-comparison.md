@@ -4,7 +4,8 @@ name: "為替手形：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "有価証券法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Promissory_Note_1774.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "Broderick, Thomas, <a href=\"https://commons.wikimedia.org/wiki/File:Promissory_Note_1774.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bill_of_exchange"
 lastUpdated: "2026-03-16"
@@ -13,6 +14,11 @@ lastUpdated: "2026-03-16"
 ## 概要
 
 為替手形及び有価証券――一方の当事者（振出人）が他方の当事者（名宛人）に対し、指定された金額を第三者（受取人）または持参人に支払うよう指示する書面による命令――は、中世の商人銀行業以来、商事法の基盤であり、その規制はコモンロー法体系と大陸法体系の間の深い構造的差異を明らかにしている。韓国は手形法（어음법、1962年1月20日制定法律第1001号）を通じて為替手形及び約束手形を規律しており、同法はジュネーブ統一為替手形・約束手形法（1930年ジュネーブ条約）を直接のモデルとし、小切手法（수표법）が小切手を、電子手形の発行及び流通に関する法律（전자어음의 발행 및 유통에 관한 법률、2004年）が電子手形を補完的に規律している。米国は1990年に改正され全50州で採択されたUniform Commercial Code（U.C.C.）のArticle 3（§§ 3-101から3-605）及びArticle 4（銀行預金及び取立て）を通じて有価証券を規律しており、ジュネーブ体系とは独立して発展した英米コモンロー法体系を代表する。ドイツのWechselgesetz（WG、手形法、1933年6月21日制定）はジュネーブ統一法を直接実施しており、韓国及び日本の有価証券法に影響を与えた大陸欧州のモデルを提供するとともに、Scheckgesetz（ScheckG、1933年）がジュネーブ統一小切手法に基づき小切手を規律する。EUは有価証券法を調和化しておらず、加盟国はジュネーブ統一法体系またはコモンロー法の原則のいずれかを適用するが、ECHRは有価証券から生じる権利をProtocol No. 1のArticle 1に基づく所有物として保護している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg/1280px-Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg" alt="ジュネーヴのパレ・デ・ナシオン" loading="lazy" />
+<figcaption>国際連盟のために建てられたジュネーヴのパレ・デ・ナシオン。1930・31年の手形・小切手に関するジュネーヴ条約は連盟の下で締結された。<span class="credit">MediaSociety, <a href="https://commons.wikimedia.org/wiki/File:Palais_des_Nations,_United_Nations,_Geneva.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較表
 
@@ -178,6 +184,11 @@ Check Clearing for the 21st Century Act（Check 21、Pub. L. 108-100、2003年�
 - 保証なしの仮執行（vorläufige Vollstreckbarkeit）を規定する
 - 債務者は追加の抗弁を提起するためにNachverfahren（後続手続）を追行しうる
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所（BGH）。民事・刑事事件の最上級審である。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **意義：** Wechselprozessは、有価証券が迅速かつ確実な執行を要求する流通機能（Umlaufsfunktion）に資するという原則を体現している。
 
 ### 為替手形の実務上の衰退
@@ -210,6 +221,11 @@ EUは有価証券法を調和化しておらず、これは各国制度の定着
 **有価証券に基づく権利の「所有物」としての保護：**
 
 ECHRは主にProtocol No. 1のArticle 1（財産の保護）及びArticle 6(1)（公正な審理を受ける権利）のレンズを通じて有価証券を扱ってきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の大法廷。本稿で引用する条約判例はここで言い渡された。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Stran Greek Refineries and Stratis Andreadis v. Greece（Application No. 13427/87、1994年12月9日ECtHR判決）：** 有価証券を直接扱ったものではなく仲裁判断に関するものであるが、裁判所は、確認された債権請求権――有価証券から生じる請求権を含む――がProtocol No. 1のArticle 1の意味における「所有物」を構成すると確立した。
 

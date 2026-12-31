@@ -4,7 +4,8 @@ name: "조정 제도 규제: 국가 간 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법적 분석", "비교법", "분쟁 해결"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mediation"
 lastUpdated: "2026-03-16"
@@ -196,6 +197,11 @@ ODR은 특히 COVID-19 이후 급속히 확대되었다. Tyler Technologies (mod
 - **제7조 (비밀유지):** 조정인 및 조정 관리에 관여하는 자는 아동의 최선의 이익 보호, 신체적 또는 심리적 무결성에 대한 위해 방지, 또는 공공정책상 공개가 필요한 경우를 제외하고, 조정에서 발생하는 정보에 관하여 민사 또는 상사소송에서 증거를 제출하도록 강제되어서는 안 된다.
 - **제8조 (소멸시효):** 회원국은 조정 절차 중 소멸시효 및 제척기간이 만료되지 않도록 보장해야 한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부(베를레몽 빌딩)" loading="lazy" />
+<figcaption>브뤼셀의 유럽연합 집행위원회 본부(베를레몽 빌딩)<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 유럽연합사법재판소의 필수적 조정에 관한 판례
 
 **Menini and Rampanelli v. Banco Popolare (C-75/16, 2017):** 유럽연합사법재판소는 지침 2013/11/EU(소비자 ADR 지침) 제1조가 소비자 분쟁에서 조정을 법원 소송 제기의 필수적 전제조건으로 하는 국내법을 배제하지 않는다고 판시하였으며, 다음의 조건이 충족되는 경우에 한한다:
@@ -218,6 +224,11 @@ ODR은 특히 COVID-19 이후 급속히 확대되었다. Tyler Technologies (mod
 ### 유럽인권재판소와 필수적 조정
 
 **Momcilovic v. Croatia, Application No. 11839/15, 2015년 10월 29일 결정:** 재판소는 법원 절차 전 필수적 조정이 그 자체로 유럽인권협약 제6조 제1항을 위반하지 않는다고 판시하였으며, 다음의 조건을 전제로 한다: (a) 조정 요건이 추구하는 정당한 목적에 비례할 것; (b) 조정이 실패할 경우 당사자들이 법원 체계에 대한 접근을 유지할 것; (c) 조정 절차가 불합리한 지연을 야기하지 않을 것.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Siginur v. Iceland, Application No. 48283/17, 2020년 5월 7일 판결:** 재판소는 필수적 조정을 포함한 ADR 메커니즘이 불비례적 제한을 부과하지 않고 사법적 판단에 대한 권리의 본질을 유지하는 한 법원 접근권과 양립 가능하다고 재확인하였다.
 

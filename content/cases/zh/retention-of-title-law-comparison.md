@@ -4,7 +4,8 @@ name: "所有权保留：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "商法与财产法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG"
+imageCredit: "ComQuat, <a href=\"https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Retention_of_title"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-16"
 - **大法院2003Da30463号判决（2005年）：** 处理了保留所有权的出卖人与买受人的善意购买人之间的冲突。法院认为，占有受所有权保留约束货物的买受人可根据《民法》善意取得规则（第249条）向善意第三人转让所有权，消灭出卖人保留的所有权。
 - **大法院2010Da49752号判决（2012年）：** 认为买受人在全额付款前转售受所有权保留约束的货物时，出卖人保留的所有权因向善意购买人的转售而消灭，出卖人仅对买受人享有未付价款的个人请求权。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="通过判例发展所有权保留法理的韩国大法院。" loading="lazy" />
+<figcaption>通过判例发展所有权保留法理的韩国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 延伸型和扩大型所有权保留
 
 韩国法律在延伸型或扩大型所有权保留方面的发展程度不如德国法。韩国大法院尚未权威性地承认与延伸所有权保留（将转售所得债权让与原出卖人）或往来账户保留（担保当事人之间全部债权的所有权保留）相当的制度。实践中，寻求延伸保护的韩国供应商依赖2010年《动产担保法》对买受人的库存或应收账款登记担保权益。
@@ -58,6 +64,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 美国对所有权保留采取了根本不同的方法，将其重新定性为UCC第9编下的担保权益，而非承认为保留所有权。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Uniform_Commercial_Code.jpg/1280px-Uniform_Commercial_Code.jpg" alt="在第9编中将所有权保留视为担保权益的美国《统一商法典》（UCC）。" loading="lazy" />
+<figcaption>在第9编中将所有权保留视为担保权益的美国《统一商法典》（UCC）。<span class="credit">Coolcaesar at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Uniform_Commercial_Code.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **UCC § 2-401(1)：** 出卖人对已发运或交付给买受人的货物的所有权（财产）的任何保留或留置，其效力仅限于保留一项担保权益。该规定与§ 1-201(b)(35)对"担保权益"的定义一起，意味着声称对交付给买受人的货物保留所有权的出卖人被视为设立了第9编担保权益，而非保留了所有权。
 
@@ -170,6 +181,11 @@ DCFR第IX编将所有权保留视为一种物权担保形式，使其适用与�
 
 - **CJEU, Lutz v. Bäuerle (Case C-557/13, 2015)：** 涉及所有权保留与欧盟《破产条例》的交叉问题，认为破产程序对涉及破产财团资产的未决诉讼的效力由开启程序的成员国法律规范。
 - **CJEU, Senior Home (Case C-195/15, 2016)：** 阐明了第10条在跨境所有权保留场景中的适用，确认了货物位于不同成员国时对出卖人权利的保护。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Sign_in_front_of_the_CJEU_complex_March_2023.png" alt="位于卢森堡的欧盟法院。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。<span class="credit">Luxofluxo, <a href="https://commons.wikimedia.org/wiki/File:Sign_in_front_of_the_CJEU_complex_March_2023.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

@@ -4,7 +4,8 @@ name: "Filmklassifizierung und Zensur: Rechtsvergleichende Betrachtung"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Medienrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Hollywood_Sign.jpg/1280px-Hollywood_Sign.jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:Hollywood_Sign.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Film_censorship"
 lastUpdated: "2026-03-16"
@@ -41,6 +42,11 @@ Südkoreas Filmklassifizierungssystem hat sich nach wegweisender Verfassungsrech
 
 Das Verfassungsgericht hat eine entscheidende Rolle bei der Gestaltung des koreanischen Filmklassifizierungssystems gespielt:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="Das Gebäude des koreanischen Verfassungsgerichts in Seoul" loading="lazy" />
+<figcaption>Das Gebäude des koreanischen Verfassungsgerichts in Seoul<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - **Verfassungsgerichtsentscheidung 93 Hun-Ka 13 (4. Oktober 1996):** Das wegweisende Urteil, das das obligatorische Vorprüfungssystem (사전검열) als verfassungswidrige Vorzensur aufhob. Das Gericht stellte fest, dass Artikel 21(2) der Verfassung ("Zensur der Rede und der Presse ist nicht zulässig") ein absolutes Verbot der Vorzensur durch staatliche Stellen auferlegt. Das Gericht unterschied zwischen unzulässiger Vorzensur (사전검열, bei der eine staatliche Genehmigung vor der Äußerung erforderlich ist) und zulässiger Klassifizierung (등급분류, bei der Inhalte kategorisiert, aber nicht verboten werden). Diese Entscheidung führte zur Ersetzung des Public Performance Ethics Committee (공연윤리위원회) durch das KMRB.
 - **Verfassungsgerichtsentscheidung 2006 Hun-Ka 20 (2008):** Bestätigte die Verfassungsmäßigkeit der Kategorie Beschränkte Vorführung mit der Begründung, dass diese Kategorie keine Vorzensur darstelle, da Filme nicht vollständig verboten, sondern lediglich Vorführungsbeschränkungen unterworfen würden. Das Gericht betonte jedoch, dass die Klassifizierung nach fairen Verfahren und unter gerichtlicher Überprüfung zu verwalten sei.
 - **Verfassungsgerichtsentscheidung 2013 Hun-Ma 619 (2016):** Entschied über die Weigerung des KMRB, einen regierungskritischen Dokumentarfilm einzustufen, und stellte fest, dass der weite Ermessensspielraum des Gremiums bei der Anwendung der Kategorie Beschränkte Vorführung in einer mit der Meinungsfreiheit vereinbaren Weise ausgeübt werden müsse.
@@ -50,6 +56,11 @@ Das Verfassungsgericht hat eine entscheidende Rolle bei der Gestaltung des korea
 - **"Moebius"-Kontroverse (2013):** Der Film des Regisseurs Kim Ki-duk wurde zunächst vom KMRB aufgrund expliziter sexueller Inhalte zur Klassifizierung abgelehnt. Das Verwaltungsgericht Seoul hob die Entscheidung auf, und der Film wurde schließlich mit Beschränkter Vorführung bewertet. Der Fall verdeutlichte die Spannungen zwischen künstlerischer Ausdrucksform und dem Klassifizierungssystem.
 - **"The Interview" (2014):** Der Umgang des KMRB mit der umstrittenen Komödie von Seth Rogen/James Franco über einen Plan zur Ermordung des nordkoreanischen Führers Kim Jong-un lenkte die Aufmerksamkeit auf die geopolitischen Dimensionen der Filmklassifizierung in Korea.
 - **"Burning" (2018) und Internationale Festivalfilme:** Koreanische Filmemacher haben sich beschwert, dass das Klassifizierungssystem Arthouse-Filme benachteilige, die hohe Altersfreigaben erhalten, wodurch ihr inländischer Vertrieb eingeschränkt werde, während sie international erfolgreich seien.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Busan_Cinema_Center.jpg/1280px-Busan_Cinema_Center.jpg" alt="Das Busan Cinema Center, Heimat des Internationalen Filmfestivals Busan" loading="lazy" />
+<figcaption>Das Busan Cinema Center, Heimat des Internationalen Filmfestivals Busan<span class="credit">399scout, <a href="https://commons.wikimedia.org/wiki/File:Busan_Cinema_Center.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Vereinigte Staaten
 
@@ -87,6 +98,11 @@ Die NC-17-Bewertung hat erhebliche kommerzielle Folgen: Viele Kinoketten zeigen 
 
 Das deutsche Filmklassifizierungssystem kombiniert Branchen-Selbstkontrolle mit gesetzlichen Jugendschutzverpflichtungen:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Schloss_Biebrich%2C_Wiesbaden%2C_150726%2C_ako.jpg/1280px-Schloss_Biebrich%2C_Wiesbaden%2C_150726%2C_ako.jpg" alt="Schloss Biebrich in Wiesbaden, wo die FSK 1949 ihre Arbeit aufnahm" loading="lazy" />
+<figcaption>Schloss Biebrich in Wiesbaden, wo die FSK 1949 ihre Arbeit aufnahm<span class="credit">Ansgar Koreng, <a href="https://commons.wikimedia.org/wiki/File:Schloss_Biebrich,_Wiesbaden,_150726,_ako.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 - **Grundgesetz Artikel 5(1):** Garantiert Meinungsfreiheit, Pressefreiheit und Freiheit von Kunst und Wissenschaft. Artikel 5(1) Satz 3 besagt: "Eine Zensur findet nicht statt." Das Bundesverfassungsgericht hat dies als Verbot der Vorzensur durch Behörden ausgelegt, erlaubt jedoch nachträgliche Beschränkungen zum Schutz der Jugend und der persönlichen Ehre (Artikel 5(2)).
 - **Jugendschutzgesetz (JuSchG):** Legt den rechtlichen Rahmen für den Schutz Minderjähriger vor schädlichen Medieninhalten fest. § 11 verbietet die Vorführung von Filmen für Minderjährige, die nicht von der obersten Landesbehörde oder einer staatlich anerkannten Organisation als für ihre Altersgruppe geeignet eingestuft wurden. § 12 beschränkt die Abgabe von Videoaufnahmen an Minderjährige in gleicher Weise. § 14 legt die Alterskategorien fest: FSK 0 (keine Altersbeschränkung), FSK 6, FSK 12, FSK 16, FSK 18. § 15 verbietet die Abgabe von Medien, die in die Liste jugendgefährdender Medien aufgenommen wurden, an Minderjährige.
 - **FSK (Freiwillige Selbstkontrolle der Filmwirtschaft):** Gegründet 1949 unter der Aufsicht der Spitzenorganisation der Filmwirtschaft (SPIO). Trotz ihres Namens, der Freiwilligkeit suggeriert, ist die FSK-Klassifizierung praktisch obligatorisch, da § 11 JuSchG eine Altersklassifizierung für die Vorführung an Minderjährige verlangt. FSK-Entscheidungen werden von Ausschüssen getroffen, denen sowohl Branchenvertreter als auch von der Regierung ernannte Ständige Vertreter der Obersten Landesjugendbehörden angehören. Klassifizierungskriterien umfassen: Gewalt und ihre Darstellung, sexuelle Inhalte, Drogen- und Alkoholkonsum, beängstigende Inhalte und antisoziales Verhalten.
@@ -107,6 +123,11 @@ Das Indizierungsverfahren der BzKJ ist ein charakteristisches Merkmal der deutsc
 - **"Apocalypse Now"-Indizierungskontroverse (1983-2003):** Francis Ford Coppolas Film wurde 1983 wegen seiner Gewaltdarstellung von der BPjM indiziert. Die Indizierung wurde 2003 nach einer Neubewertung aufgehoben, was die sich wandelnden Standards des Indizierungssystems und seine Reaktionsfähigkeit auf sich ändernde gesellschaftliche Normen veranschaulicht.
 - **Videospiel-Indizierungsfälle:** Deutschlands Indizierungssystem war insbesondere bei Videospielen aktiv, wobei Titel wie "Doom", "Wolfenstein 3D" und "Dead Rising" indiziert oder beschlagnahmt wurden. Die JuSchG-Reform von 2021 führte einen differenzierteren Ansatz ein, der die Berücksichtigung des interaktiven Kontexts und altersgerechter Gestaltungsmerkmale erfordert.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Das Bundesverfassungsgericht in Karlsruhe" loading="lazy" />
+<figcaption>Das Bundesverfassungsgericht in Karlsruhe<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## EMRK / EU-Rahmen
 
 ### Konventionsartikel
@@ -120,6 +141,11 @@ Das Indizierungsverfahren der BzKJ ist ein charakteristisches Merkmal der deutsc
 - **Vereinigung Bildender Künstler gegen Österreich (EGMR, 2007, App. Nr. 68354/01):** Das Gericht stellte einen Verstoß gegen Artikel 10 fest, als österreichische Gerichte die Entfernung eines Gemäldes von Otto Mühl anordneten, das öffentliche Personen satirisch in sexuellen Positionen darstellte. Das Gericht stellte fest, dass künstlerische Satire eine durch Artikel 10 geschützte Ausdrucksform sei und dass die einstweilige Verfügung unverhältnismäßig sei.
 - **Akdaş gegen Türkei (EGMR, 2010, App. Nr. 41056/04):** Das Gericht stellte einen Verstoß gegen Artikel 10 fest, als türkische Gerichte den Herausgeber von Guillaume Apollinaires Roman "Les Exploits d'un jeune Don Juan" verurteilten. Das Gericht entschied, dass die Verurteilung eines Verlegers wegen des Vertriebs eines anerkannten Werks der europäischen Literatur unverhältnismäßig sei.
 - **Mouvement raelien suisse gegen die Schweiz (EGMR Große Kammer, 2012, App. Nr. 16354/06):** Obwohl nicht ein Filmfall, befasste sich die Große Kammer mit dem Beurteilungsspielraum bei der Inhaltsregulierung und entschied, dass die Staaten in Bezug auf den Schutz der Moral einen weiteren Spielraum haben, aber dennoch die Verhältnismäßigkeit nachweisen müssen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### AVMD-Richtlinie (Richtlinie über audiovisuelle Mediendienste)
 

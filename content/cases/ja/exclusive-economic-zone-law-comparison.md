@@ -4,7 +4,8 @@ name: "排他的経済水域：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "海洋法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Zonmar-en.svg/1280px-Zonmar-en.svg.png"
+imageCredit: "historicair, <a href=\"https://commons.wikimedia.org/wiki/File:Zonmar-en.svg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Exclusive_economic_zone"
 lastUpdated: "2026-03-16"
@@ -43,6 +44,11 @@ lastUpdated: "2026-03-16"
 ### 離於島/蘇岩礁紛争
 
 離於島（이어도、中国語：蘇岩礁/苏岩礁、ソコトラ岩礁としても知られる）は、韓国最南端の島である馬羅島から南西約149キロメートル、中国最寄りの海岸から約287キロメートルに位置する東シナ海の水没岩礁である。韓国は2003年にこの地物の上に離於島海洋科学基地（이어도 해양과학기지）を建設した。離於島は水没しているため、UNCLOS第121条第3項および第60条に基づく海洋区域を生成しないが、韓国と中国のEEZ主張の重複する地域内に位置しているため、境界画定紛争の焦点となっている。中国はこの地物への韓国の建設に繰り返し抗議している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Ieodo_Ocean_Research_Station_in_2021.jpg/1280px-Ieodo_Ocean_Research_Station_in_2021.jpg" alt="韓国が暗礁・離於島に建設した離於島海洋科学基地。" loading="lazy" />
+<figcaption>韓国が暗礁・離於島に建設した離於島海洋科学基地。<span class="credit">해양과학기지_Korea Ocean Research Station, <a href="https://commons.wikimedia.org/wiki/File:Ieodo_Ocean_Research_Station_in_2021.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 違法漁業の取締り
 
@@ -109,6 +115,11 @@ EU加盟国として、ドイツのEEZにおける漁業管理は、規則（EU�
 
 ドイツのEEZは世界で最も集約的な洋上風力エネルギー開発地域のひとつとなっている。洋上風力エネルギー法（Windenergie-auf-See-Gesetz, WindSeeG）（改正後）が規制枠組みを提供している。ドイツの洋上風力発電設備容量は2023年までに8GWを超え、WindSeeGの2023年改正に基づき2030年までに30GW、2045年までに70GWの目標が設定されている。BSHの海洋空間計画（Maritimer Raumordnungsplan）は2021年に採択され、EEZ内の洋上風力、海運、パイプライン回廊、および自然保護のための区域を配分している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Alpha_Ventus_Windmills.JPG/1280px-Alpha_Ventus_Windmills.JPG" alt="ドイツ北海EEZ初の洋上風力発電所アルファ・ヴェントゥス。" loading="lazy" />
+<figcaption>ドイツ北海EEZ初の洋上風力発電所アルファ・ヴェントゥス。<span class="credit">SteKrueBe, <a href="https://commons.wikimedia.org/wiki/File:Alpha_Ventus_Windmills.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### EEZにおける環境保護
 
 ドイツは、EUの生息地指令（92/43/EEC）および鳥類指令（2009/147/EC）に基づき、EEZ内にNatura 2000保護区域を指定しており、北海の数区域（例：ドッガーバンク、ジルト外洋礁）およびバルト海の数区域（例：フェーマルンベルト、ポメラニア湾）が含まれる。海洋保護区の指定は漁業利益および海運活動との緊張を生んでいる。
@@ -128,6 +139,11 @@ EU加盟国として、ドイツのEEZにおける漁業管理は、規則（EU�
 ### 共通漁業政策
 
 共通漁業政策（CFP）は規則（EU）第1380/2013号により規律されており、加盟国のEEZ内の漁業を管理するためのEUの主要な手段である。CFPはEU水域への平等なアクセスの原則（0〜12海里水域の限定的例外あり）、最大持続生産量（MSY）目標、水揚げ義務（投棄禁止）、および欧州海洋・漁業・養殖基金（EMFAF）を通じた構造的資金を定めている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="ブリュッセルの欧州委員会本部ベルレモン・ビル。" loading="lazy" />
+<figcaption>ブリュッセルの欧州委員会本部ベルレモン・ビル。<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 2013年のCFP改革は、2020年までにすべての管理対象魚種資源についてMSYでの漁獲を達成するための法的拘束力のある義務（特定のデータ限定魚種については延長）、2015年から2019年にかけて段階的に導入された水揚げ義務、諮問理事会を通じた管理の地域化、および多年度管理計画を導入した。CJEUはSpain v. Council（Case C-36/98, 2001）における割当配分やAssociazione Italia Nostra Onlus（Case C-444/15, 2016）における漁業活動の環境影響評価を含む多数の事件でCFP問題を扱っている。
 

@@ -134,6 +134,11 @@ SGB 제5권(법정 건강보험) 및 SGB 제10권(사회행정절차 및 사회 
 
 ECtHR은 ECHR 제8조(사생활 및 가정생활에 대한 존중의 권리)에 따라 의무기록 프라이버시에 관한 중요한 판례를 발전시켰다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Z v. Finland (사건번호 22009/93, 1997년 2월 25일 판결):** 법원은 개인 데이터, 특히 의료 데이터의 보호가 사생활 및 가정생활에 대한 존중의 권리 향유에 근본적으로 중요하다고 판시하였다. 형사 법원 판결문에서 신청인의 HIV 양성 상태와 신원이 공개된 것은 제8조 위반을 구성하였다. 법원은 "건강 데이터의 비밀 유지를 존중하는 것은 협약 모든 체약국의 법률 체계에서 핵심적 원칙"이라고 확립하였다.
 
 **I v. Finland (사건번호 20511/03, 2008년 7월 17일 판결):** 법원은 병원이 병원 직원의 신청인 의무기록에 대한 무단 접근을 방지하기 위한 적절한 안전장치를 이행하지 못한 경우 제8조 위반을 인정하였다. 이 사건은 국가가 의료 현장에서 적절한 데이터 보안 조치를 보장할 적극적 의무가 있음을 확립하였다.

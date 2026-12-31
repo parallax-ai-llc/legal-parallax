@@ -4,7 +4,8 @@ name: "安乐死与协助自杀：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "医学伦理", "人权"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Severance_Hospital.jpg/1280px-Severance_Hospital.jpg"
+imageCredit: "Integral, <a href=\"https://commons.wikimedia.org/wiki/File:Severance_Hospital.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en\">CC BY-SA 2.0 kr</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Euthanasia"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ lastUpdated: "2026-03-11"
 **宝来美医院案（1997-2004年）：** 1997年，首尔宝来美医院的两名医生应患者妻子的要求，违反医疗政策为一名58岁使用呼吸机的脑损伤患者办理了出院手续。该患者在出院后不久死亡。1998年，两名医生被判犯有帮助和教唆杀人罪，获缓刑。最高法院于2004年6月维持了有罪判决（最高法院2004Do611）。此案对韩国的临终医疗决定产生了寒蝉效应，医生因担心刑事追诉而不愿撤除任何维持生命的治疗。
 
 **世福兰斯医院"金奶奶"案（2008-2009年）：** 一位77岁的女性被称为"金奶奶"（김 할머니），在世福兰斯医院进行肺活检后陷入持续性植物状态。其家人要求拔除呼吸机。2009年5月21日，韩国最高法院（最高法院2009Da17417）裁定，当末期患者会希望撤除维持生命治疗时，基于对患者推定意愿的推断，可以允许撤除治疗。法院将其判决建立在宪法尊严权和追求幸福权（《宪法》第10条和第37条）的基础上。该判决直接推动了产生2018年《善终法》的立法进程。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院大楼。" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院大楼。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 拟议立法
 
@@ -114,6 +120,11 @@ lastUpdated: "2026-03-11"
 
 **Cruzan v. Director, Missouri Department of Health, 497 U.S. 261 (1990)：** 最高法院首次承认有行为能力的成年人拥有宪法保护的自由利益来拒绝不需要的医疗治疗，包括维持生命的治疗。然而，法院维持了密苏里州要求以清晰且令人信服的证据证明患者意愿的要求。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="位于华盛顿特区的美国联邦最高法院。" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦最高法院。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Gonzales v. Oregon, 546 U.S. 243 (2006)：** 最高法院裁定美国司法部长不能利用《受控物质法》禁止医生根据俄勒冈州法律为协助自杀开具药物，维护了各州对医疗实践的权力。
 
 ## 德国
@@ -131,6 +142,11 @@ lastUpdated: "2026-03-11"
 ### 联邦宪法法院里程碑判决（2020年2月26日）
 
 联邦宪法法院在2020年2月26日的判决（BVerfG, 2 BvR 2347/15）中一致裁定《刑法》第217条违宪并宣布无效。法院认为：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - 《基本法》第2条第1款与第1条第1款规定的一般人格权（allgemeines Persönlichkeitsrecht）包含**自我决定死亡权**（Recht auf selbstbestimmtes Sterben）。
 - 该权利包括自行结束生命的自由以及寻求第三方自愿协助的自由。
@@ -171,6 +187,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院里程碑案例
 
 **Pretty诉英国案（申请号2346/02，2002年）：** Diane Pretty患有运动神经元疾病，寻求保证其丈夫不会因根据英国1961年《自杀法》第2条第1款协助她自杀而受到起诉。法院裁定：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的主审判庭。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的主审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 - 第2条不赋予死亡权："生命权……不能在不歪曲语言的情况下被解释为赋予截然相反的权利，即死亡权。"
 - 第8条受到牵涉，因为该禁令影响了她对自己身体和生命做出选择的能力。但是，该干涉根据第8条第2款作为保护弱势群体权利所必需而获得正当化。

@@ -4,7 +4,8 @@ name: "Internationale Handelsschiedsgerichtsbarkeit: Eine rechtsvergleichende An
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Vertragsrecht", "Internationaler Handel", "Streitbeilegung"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/2003-03-New-York-Headquarters-of-the-United-Nations.jpg/1280px-2003-03-New-York-Headquarters-of-the-United-Nations.jpg"
+imageCredit: "Gunnar Klack, <a href=\"https://commons.wikimedia.org/wiki/File:2003-03-New-York-Headquarters-of-the-United-Nations.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/International_arbitration"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ Das südkoreanische Schiedsrecht spiegelt eine bewusste Strategie wider, Seoul a
 
 Das Korean Commercial Arbitration Board (대한상사중재원), 1966 gegründet, ist die wichtigste Schiedsinstitution in Südkorea. 2012 etablierte das KCAB KCAB International als separate Abteilung mit eigenen Regeln, die speziell für internationale Schiedsverfahren konzipiert wurden. Die zuletzt 2016 überarbeiteten KCAB International Arbitration Rules sehen ein gestrafftes Ernennungsverfahren, Notschiedsrichterbestimmungen und beschleunigte Verfahren für geringwertige Streitigkeiten vor.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/World_Trade_Center_Seoul.jpg/1280px-World_Trade_Center_Seoul.jpg" alt="World Trade Center Seoul in Samseong-dong" loading="lazy" />
+<figcaption>Das 1966 gegründete Korean Commercial Arbitration Board hat seinen Sitz im Trade Tower des World Trade Center Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:World_Trade_Center_Seoul.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Fallzahlstatistik:** Das KCAB verwaltete 2024 ungefähr 580 Schiedsfälle, von denen etwa 120 mindestens eine ausländische Partei betrafen. Die häufigsten Sektoren umfassen Bau, Schiffbau, internationaler Handel und Technologielizenzierung.
 
 ### Seoul International Dispute Resolution Center (SIDRC)
@@ -48,6 +54,11 @@ Das Seoul International Dispute Resolution Center, 2013 mit staatlicher Unterst�
 ### Gerichtliche Unterstützung und Überprüfung
 
 Koreanische Gerichte haben eine schiedsfreundliche Rechtsprechung im Einklang mit den Modellgesetz-Prinzipien entwickelt. Der Oberste Gerichtshof Koreas (대법원) hat das Prinzip der Kompetenz-Kompetenz bestätigt (das Schiedsgerichten erlaubt, über ihre eigene Zuständigkeit zu entscheiden), Schiedsvereinbarungen weitgehend durchgesetzt und die gerichtliche Überprüfung von Schiedssprüchen auf die in Artikel 36 des Schiedsgesetzes (entsprechend Modellgesetz Artikel 34 und New Yorker Übereinkommen Artikel V) genannten Gründe beschränkt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Gebäude des Obersten Gerichtshofs Koreas in Seoul" loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas hat im Einklang mit dem Modellgesetz die Kompetenz-Kompetenz des Schiedsgerichts bestätigt und setzt Schiedsvereinbarungen in der Regel durch.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Anerkennung und Vollstreckung
 
@@ -83,6 +94,11 @@ Das International Centre for Dispute Resolution der American Arbitration Associa
 ### Schiedsfreundliche Bundespolitik
 
 Der Supreme Court hat konsequent eine starke bundesstaatliche Politik zugunsten von Schiedsverfahren bestätigt, wie in Moses H. Cone Memorial Hospital v. Mercury Construction Corp., 460 U.S. 1 (1983), festgelegt und durch Entscheidungen erweitert, einschließlich Mitsubishi Motors Corp. v. Soler Chrysler-Plymouth, Inc., 473 U.S. 614 (1985) (Antitrust-Ansprüche schiedsfähig), Scherk v. Alberto-Culver Co., 417 U.S. 506 (1974) (Wertpapieransprüche in internationalen Verträgen schiedsfähig), und BG Group plc v. Republic of Argentina, 572 U.S. 25 (2014) (verfahrensrechtliche Voraussetzungen für Schiedsverfahren sind im Allgemeinen von Schiedsrichtern zu entscheiden).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Gebäude des US Supreme Court in der Abenddämmerung" loading="lazy" />
+<figcaption>Seit Moses H. Cone (1983) und Mitsubishi Motors v. Soler hält der US Supreme Court an einer entschieden schiedsfreundlichen Bundespolitik fest.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## Deutschland
 
@@ -123,6 +139,11 @@ Das Übereinkommen über die Anerkennung und Vollstreckung ausländischer Schied
 ### UNCITRAL-Modellgesetz
 
 Das UNCITRAL-Modellgesetz über die internationale Handelsschiedsgerichtsbarkeit, verabschiedet 1985 und 2006 überarbeitet, wurde von über 85 Staaten übernommen und dient als Vorlage für moderne nationale Schiedsgesetzgebung. Die Revisionen von 2006 befassten sich mit einstweiligen Maßnahmen (Artikel 17), boten einen umfassenden Rahmen für vom Schiedsgericht angeordnete einstweilige Maßnahmen und deren Vollstreckung und liberalisierten die Formerfordernisse für Schiedsvereinbarungen (Option I von Artikel 7).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Vienna_International_Centre_20150829.jpg/1280px-Vienna_International_Centre_20150829.jpg" alt="Vienna International Centre, der UN-Komplex in Wien" loading="lazy" />
+<figcaption>Das UNCITRAL-Sekretariat, das das Modellgesetz über die internationale Handelsschiedsgerichtsbarkeit von 1985 ausarbeitete, hat seinen Sitz im Vienna International Centre.<span class="credit">Suicasmo, <a href="https://commons.wikimedia.org/wiki/File:Vienna_International_Centre_20150829.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Internationaler Schiedsgerichtshof der ICC
 

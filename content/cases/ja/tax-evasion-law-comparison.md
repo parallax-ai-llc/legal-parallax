@@ -4,7 +4,8 @@ name: "脱税：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "金融犯罪", "税法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Al_Capone_in_1930.jpg/1280px-Al_Capone_in_1930.jpg"
+imageCredit: "Chicago Bureau (Federal Bureau of Investigation) - Wide World Photos., <a href=\"https://commons.wikimedia.org/wiki/File:Al_Capone_in_1930.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tax_evasion"
 lastUpdated: "2026-03-11"
@@ -65,6 +66,11 @@ lastUpdated: "2026-03-11"
 ### 主要判例
 
 **財閥の税務執行：** 韓国の大規模家族経営企業グループ（財閥）は持続的な税務執行運動の対象となってきた。SKグループの崔泰源、現代の鄭夢九、韓火の金昇淵、ロッテの辛東彬はすべて、脱税および横領を含むホワイトカラー犯罪で起訴、有罪判決、または懲役刑を受けている。これらの訴追は韓国政府の企業不正に対する定期的な取り締まりを反映している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service(NTS).jpg/1280px-South_Korea_National_Tax_Service(NTS).jpg" alt="世宗市の韓国国税庁本庁" loading="lazy" />
+<figcaption>財閥や芸能人への税務調査を担う世宗市の国税庁本庁。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **チャ・ウヌ税務紛争（2026年）：** 2026年初頭、国税庁は報道によると200億ウォン超（約1,370万米ドル）の追加課税をK-popスターで俳優のチャ・ウヌ（本名：イ・ドンミン）に対して行った。この再調査は、同芸能人と所属事務所ファンタジオの間に母親が設立した「一人代理店」に対する税務調査に基づくものであった。調査官はこの会社がペーパーカンパニーとして機能し、芸能所得をより高い個人所得税率ではなく低い法人税率で課税することを可能にしていたと結論付けた。この事案は韓国史上最大の芸能人税務査定であり、ソロ芸能事務所を通じた脱税を規制する立法提案を促した。
 
@@ -163,6 +169,11 @@ IRSは自主申告制度を維持しており、不遵守の納税者が未申�
 
 **ウリ・ヘーネス（2014年）：** バイエルン・ミュンヘン会長ウリ・ヘーネスの脱税裁判は、ドイツ法史上最も著名なホワイトカラー犯罪事件のひとつとなった。ヘーネスはスイスの銀行口座に資金を隠匿することにより約2,720万ユーロ（3,760万ドル）の税を逃れたことを認めた。彼は自主申告（Selbstanzeige）を提出していたが、裁判所は申告が不完全であり、第371条AOに基づく免責要件を満たしていないと判断した。ヘーネスは3年半の懲役刑を宣告された。この事案はドイツ国民に衝撃を与え、数千人の他の脱税者が自主申告を行うきっかけとなった。また、有効なSelbstanzeige提出の条件を厳格化する立法改革も促進した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Uli_Hoene%C3%9F_2019.jpg/1280px-Uli_Hoene%C3%9F_2019.jpg" alt="ウリ・ヘーネス" loading="lazy" />
+<figcaption>2014年に脱税で禁錮3年6か月の判決を受けたバイエルン・ミュンヘン元会長ウリ・ヘーネス。<span class="credit">Sven Mandel, <a href="https://commons.wikimedia.org/wiki/File:Uli_Hoene%C3%9F_2019.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **CumExスキャンダル（2012年〜現在）：** CumEx-Filesはドイツおよびヨーロッパ史上最大の税詐欺事案を代表する。このスキームは、配当基準日前後に配当付き株式を急速に売買し（cum/ex取引）、複数の所有者の外観を作り出し、一度しか――あるいは全く――支払われていない配当源泉徴収税の複数回の還付請求を可能にするものであった。欧州各国の財務省に対する推定損失総額は550億ユーロを超え、ドイツが約362億ドルで最も大きな被害を受けた。ドイツ当局は有罪判決および和解を通じて約34億ユーロを回収した。画期的な判決において、元Freshfields Bruckhaus Deringerの税務パートナーであるウルフ・ヨハネスマンが重大な脱税幇助で有罪判決を受け、3年半の懲役刑を宣告された。この判決は連邦裁判所（Bundesgerichtshof）により維持された。このスキャンダルはまた、ヴァールブルク銀行がCumEx関連の疑わしい税還付を受けた際にハンブルク市長であった元首相オラフ・ショルツにも波及し、議会調査の対象となった。
 
 ## ECHR・EU
@@ -211,6 +222,11 @@ ECtHRは、課税が議定書第1号第1条に基づく財産権への干渉を�
 ### EU主要判例
 
 **アップル国家補助事件（2016〜2020年）：** 2016年、欧州委員会はアイルランドに対しアップルから最大130億ユーロの未納税を回収するよう命じ、アイルランドの2つの税務裁定がTFEU第107条に基づく違法な国家補助を構成する選択的利益をアップルに付与したと結論付けた。2020年、一般裁判所は欧州委員会の決定を取り消し、選択的利益の存在が立証されていないと判断した。しかし、2024年、EU司法裁判所は一般裁判所の判決を破棄し、欧州委員会の決定を復活させ、130億ユーロの回収命令を支持した。この事案はEU史上最大の税務国家補助回収を代表し、EU国家補助法と各国の税務主権との関係を形作った。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Berlaymont_building_(DSCF7542-DSCF7548).jpg/1280px-Berlaymont_building_(DSCF7542-DSCF7548).jpg" alt="ブリュッセルの欧州委員会本部ベルレモン・ビル" loading="lazy" />
+<figcaption>アイルランドにアップルから130億ユーロの回収を命じた欧州委員会のブリュッセル本部。<span class="credit">Trougnouf (Benoit Brummer), <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **フィアットおよびスターバックス移転価格事件：** 欧州委員会はフィアット・ファイナンス・アンド・トレード（ルクセンブルク）およびスターバックス（オランダ）の移転価格取決めを調査し、有利な税務裁定が違法な国家補助を構成すると認定した。これらの事案は、国内税法に準拠していても、多国籍企業に選択的利益を付与する移転価格裁定がEU国家補助規則に違反し得ることを確立した。
 

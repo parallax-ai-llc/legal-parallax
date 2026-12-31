@@ -4,7 +4,8 @@ name: "Verfassungsrahmen: Rechtsvergleichung des Globalen Südens"
 date: "2026-03-17"
 nationality: "Globaler Süden"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Verfassungsrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Supreme_Court_of_India_front_view_06.jpg/1280px-Supreme_Court_of_India_front_view_06.jpg"
+imageCredit: "Pinakpani, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_front_view_06.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Comparative_constitutional_law"
 lastUpdated: "2026-03-17"
@@ -30,6 +31,11 @@ Die Verfassungsrahmen des Globalen Südens repräsentieren philosophische Grundl
 ### Verfassungsrahmen
 
 Chinas Verfassungssystem operiert innerhalb eines grundlegend anderen Paradigmas als der liberale Konstitutionalismus, das Wissenschaftler wie Jiang Shigong und Qiang Shigong als „Partei-Staats-Konstitutionalismus" (党国宪政) bezeichnet haben, bei dem die Führungsrolle der KPCh nicht lediglich politische Konvention, sondern eine in Artikel 1 Absatz 2 (in der Fassung von 2018) verankerte verfassungsrechtliche Norm ist: „Das bestimmende Merkmal des Sozialismus chinesischer Prägung ist die Führung der Kommunistischen Partei Chinas."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Great_Hall_of_the_People_%2854135740967%29.jpg/1280px-Great_Hall_of_the_People_%2854135740967%29.jpg" alt="Große Halle des Volkes in Peking" loading="lazy" />
+<figcaption>Der Nationale Volkskongress tagt in der Großen Halle des Volkes; die Verfassungskontrolle liegt bei seinem Ständigen Ausschuss, nicht bei den Gerichten.<span class="credit">xiquinhosilva, <a href="https://commons.wikimedia.org/wiki/File:Great_Hall_of_the_People_(54135740967).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Verfassung der Volksrepublik China (中华人民共和国宪法, 1982):** Die gegenwärtige Verfassung, die vierte seit 1949, wurde am 4. Dezember 1982 verabschiedet und fünfmal geändert (1988, 1993, 1999, 2004, 2018). Wesentliche strukturelle Merkmale sind:
 
@@ -66,6 +72,11 @@ Die indische Verfassung, die am 26. Januar 1950 in Kraft trat, ist das Produkt e
 
 Die Entscheidung des Obersten Gerichtshofs in Kesavananda Bharati v. State of Kerala, AIR 1973 SC 1461 (entschieden von einer Bank aus 13 Richtern, Mehrheit 7-6), stellte fest, dass die Änderungsbefugnis des Parlaments gemäß Artikel 368 einer impliziten Einschränkung unterliegt: Änderungen dürfen die „Grundstruktur" der Verfassung nicht zerstören. Diese Doktrin -- die keine textliche Grundlage in der Verfassung selbst hat -- wurde von Wissenschaftlern wie Sudhir Krishnaswamy als „die wichtigste verfassungsrechtliche Entwicklung in der postkolonialen Rechtsgeschichte" bezeichnet.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="Mittelflügel des Supreme Court of India in Neu-Delhi" loading="lazy" />
+<figcaption>In Kesavananda Bharati v. State of Kerala (1973) entschied ein Spruchkörper von 13 Richtern des Supreme Court of India, dass Verfassungsänderungen die Grundstruktur der Verfassung nicht zerstören dürfen.<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 Die Grundstruktur umfasst (wie in nachfolgenden Fällen ausgeführt): die Überlegenheit der Verfassung, die republikanische und demokratische Regierungsform, den säkularen Charakter, die Gewaltenteilung, den föderalen Charakter, die Souveränität und Integrität Indiens, die Würde des Einzelnen (Minerva Mills v. Union of India, AIR 1980 SC 1789), die Einheit und Integrität der Nation, die richterliche Überprüfung (L. Chandra Kumar v. Union of India, AIR 1997 SC 1125) und die Rechtsstaatlichkeit.
 
 ### Public Interest Litigation (PIL)
@@ -81,6 +92,11 @@ Die Koexistenz verfassungsrechtlich garantierter Gleichheit (Artikel 14-15) mit 
 ### Südafrika: Transformativer Konstitutionalismus
 
 Die Verfassung der Republik Südafrika, 1996 (Gesetz 108 von 1996), repräsentiert das, was Karl Klare in seinem wegweisenden Artikel von 1998 als „transformativen Konstitutionalismus" bezeichnete -- ein langfristiges Projekt der verfassungsrechtlichen Inkraftsetzung, Auslegung und Durchsetzung, das sich der Transformation der politischen und sozialen Institutionen und Machtverhältnisse eines Landes in eine demokratische, partizipatorische und egalitäre Richtung verschrieben hat.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="Verfassungsgericht Südafrikas auf dem Constitution Hill in Johannesburg" loading="lazy" />
+<figcaption>Das auf dem Gelände eines ehemaligen Gefängnisses errichtete Verfassungsgericht Südafrikas setzt die Verfassung von 1996 einschließlich ihrer einklagbaren sozialen Rechte durch.<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Bill of Rights (Kapitel 2):** Die Abschnitte 7-39 zählen umfassende Rechte auf, bemerkenswert durch die Einbeziehung justiziabler sozioökonomischer Rechte:
 
@@ -104,6 +120,11 @@ Die Verfassung der Bundesrepublik Nigeria, 1999 (in der geänderten Fassung) eta
 ### Brasilien: Die Bürgerverfassung
 
 Die Constituição Federal vom 5. Oktober 1988 wurde nach einem verfassungsgebenden Versammlungsprozess mit erheblicher Volksbeteiligung verkündet, bei dem von der Zivilgesellschaft über 60.000 vorgeschlagene Änderungen eingereicht wurden. Ulysses Guimarães, Präsident der verfassungsgebenden Versammlung, nannte sie die „Bürgerverfassung" (Constituição Cidadã).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg/1280px-Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg" alt="Gebäude des Supremo Tribunal Federal in Brasília bei Nacht" loading="lazy" />
+<figcaption>Der Supremo Tribunal Federal in Brasília ist Hüter der &quot;Bürgerverfassung&quot; von 1988.<span class="credit">Falcão Alado, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_por_Henrique_Goldenstein_(01).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Wesentliche Merkmale:**
 
@@ -141,6 +162,11 @@ Das Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 (UUD 1945) wurde ur
 ### Philippinen: Post-Marcos-Konstitutionalismus
 
 Die Verfassung der Republik der Philippinen von 1987 wurde am 2. Februar 1987 durch Volksabstimmung ratifiziert, nach der People-Power-Revolution vom Februar 1986, die die Marcos-Diktatur beendete.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/EDSA_People_Power_historical_marker.jpg" alt="Historische Gedenktafel &quot;EDSA People Power&quot;" loading="lazy" />
+<figcaption>Gedenktafel für die People-Power-Revolution vom Februar 1986, die die Marcos-Diktatur beendete und zur Verfassung von 1987 führte.<span class="credit">Kej Andrés (Ryomaandres), <a href="https://commons.wikimedia.org/wiki/File:EDSA_People_Power_historical_marker.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Wesentliche Merkmale:**
 

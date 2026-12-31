@@ -4,7 +4,8 @@ name: "Social Welfare Systems: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Social Welfare Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/MGNREGA_Labour_at_work.jpg/1280px-MGNREGA_Labour_at_work.jpg"
+imageCredit: "Mulkh Singh, <a href=\"https://commons.wikimedia.org/wiki/File:MGNREGA_Labour_at_work.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Social_protection"
 lastUpdated: "2026-03-17"
@@ -54,6 +55,11 @@ The Social Insurance Law of the PRC (2010) consolidated five social insurance sc
 ### MGNREGA: The Right to Work
 
 The Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA), enacted on August 25, 2005 (initially as NREGA; renamed in 2009), is a legislative landmark in global social protection. It establishes a legally enforceable right to employment for every rural household, guaranteeing at least 100 days of unskilled manual work per financial year at the statutory minimum wage rate.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/MGNREGA_workers_removing_mud_from_a_dry_pond.jpg/1280px-MGNREGA_workers_removing_mud_from_a_dry_pond.jpg" alt="Workers under the Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA) desilting a pond." loading="lazy" />
+<figcaption>Workers under the Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA) desilting a pond.<span class="credit">Mulkh Singh, <a href="https://commons.wikimedia.org/wiki/File:MGNREGA_workers_removing_mud_from_a_dry_pond.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Key legal provisions include:
 
@@ -149,6 +155,11 @@ Colombia's Familias en Accion, established in 2001 under Law 1532 of 2012, provi
 ### Philippines: Pantawid Pamilyang Pilipino Program (4Ps)
 
 The 4Ps program, launched as a pilot in 2008 and institutionalized through Republic Act No. 11310 (Pantawid Pamilyang Pilipino Program Act, signed April 17, 2019), is the Philippines' flagship social protection intervention. The Act provides the legal framework for conditional cash transfers to poor households identified through the Listahanan (National Household Targeting System for Poverty Reduction).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/cc/Dialogue_with_Pantawid_Pamilyang_Pilipino_Program_%284Ps%29_Beneficiaries.jpg" alt="A dialogue with beneficiaries of the Philippines' Pantawid Pamilyang Pilipino Program (4Ps) conditional cash transfer." loading="lazy" />
+<figcaption>A dialogue with beneficiaries of the Philippines' Pantawid Pamilyang Pilipino Program (4Ps) conditional cash transfer.<span class="credit">Office of the Vice President of the Philippines, <a href="https://commons.wikimedia.org/wiki/File:Dialogue_with_Pantawid_Pamilyang_Pilipino_Program_(4Ps)_Beneficiaries.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 Key provisions of RA 11310 include:
 

@@ -4,7 +4,8 @@ name: "살인법: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["법률사", "비교법", "형법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/17/Microcosm_of_London_Plate_058_-_Old_Bailey_edited.jpg"
+imageCredit: "Thomas Rowlandson and Augustus Pugin, <a href=\"https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_058_-_Old_Bailey_edited.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/History_of_criminal_law"
 lastUpdated: "2026-03-16"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-16"
 - **제153법:** 여성이 다른 남자를 위해 남편을 죽게 만들면 장대에 찔러 처형한다 -- 이는 배우자 살인의 엄격함과 메소포타미아 사회의 가부장적 구조를 모두 반영한다.
 
 **히타이트 법전 (기원전 약 1650-1500년):** 살인에 대한 히타이트의 접근은 바빌론에 비해 보상 지향적이었다는 점이 주목할 만하다. 히타이트 법전은 대부분의 살인에 대해 사형이 아닌 사람(노예)의 지불을 규정했다. 제1법은 "싸움 중 남녀를 죽인 자는 장례를 치르고 남녀 4명을 주어야 하며, 사망자의 가문에 대해 그것으로 속죄해야 한다"고 규정했다. 제3법은 피해자가 노예인 경우 이를 2명으로 줄였다. 히타이트인은 또한 격분 중 살인(喧 살인)과 사전모의 살인을 구별했으나, 많은 경우 양자 모두 보상적 제재로 처리했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="함무라비 법전 비석(기원전 1754년경), 루브르 박물관." loading="lazy" />
+<figcaption>함무라비 법전 비석(기원전 1754년경), 루브르 박물관.<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 이집트 살인법
 
@@ -86,6 +92,11 @@ lastUpdated: "2026-03-16"
 ### 유스티니아누스의 법전화
 
 유스티니아누스 법전(Corpus Juris Civilis, 529-534년)은 로마 살인법을 통합했다. Digest 48.8은 lex Cornelia에 관한 주요 텍스트를 수집했다. 유스티니아누스의 신칙 134(556년)은 고의적 살인과 과실치사의 구분을 강화했고, 법학제요(4.18.5)는 학생을 위해 살인법을 요약하면서, 법령이 살해한 자뿐 아니라 살인 의도로 무기를 소지한 자도 포함함을 강조했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Meister_von_San_Vitale_in_Ravenna_003.jpg/1280px-Meister_von_San_Vitale_in_Ravenna_003.jpg" alt="유스티니아누스 1세와 신하들. 라벤나 산 비탈레 성당 모자이크(547년경)." loading="lazy" />
+<figcaption>유스티니아누스 1세와 신하들. 라벤나 산 비탈레 성당 모자이크(547년경).<span class="credit">Meister von San Vitale in Ravenna, <a href="https://commons.wikimedia.org/wiki/File:Meister_von_San_Vitale_in_Ravenna_003.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 동아시아법
 
@@ -172,6 +183,11 @@ lastUpdated: "2026-03-16"
 
 **신의 평화와 신의 휴전 (10-11세기):** 교회는 신의 평화 운동(샤루 시노드, 989; 르퓌 시노드, 990)을 통해 사적 전쟁을 제한하려 했는데, 이는 성직자, 상인, 여성, 농민에 대한 폭력을 금지했고, 신의 휴전은 성스러운 계절과 주중 지정된 날에 전투를 금지했다. 이 운동들은 사적 복수에서 공적 형법으로의 결정적 전환을 대표했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Lex_Salica_%28MS_4404%29_01.jpg/1280px-Lex_Salica_%28MS_4404%29_01.jpg" alt="살인에 대한 배상금(베르겔트)을 정한 살리카 법전 필사본(프랑스 국립도서관)." loading="lazy" />
+<figcaption>살인에 대한 배상금(베르겔트)을 정한 살리카 법전 필사본(프랑스 국립도서관).<span class="credit">Bibliothèque nationale de France, <a href="https://commons.wikimedia.org/wiki/File:Lex_Salica_(MS_4404)_01.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 봉건법과 교회법
 
 **교회법과 살인:** 중세 교회는 성직자 관련 살인 사건(성직자 특권)에 대한 관할권을 주장하고 자체적인 참회 체계를 발전시켰다. 그라티아누스의 교령집(약 1140년)은 살인에 관한 교부와 공의회의 권위를 편찬했다. 원인 23은 전쟁에서의 살인이 죄인지를 다루어, 합법적 권위에 의해 명령된 정의의 전쟁에서의 살인은 허용된다고 결론지었다. 제4차 라테란 공의회(1215)는 성직자가 신판과 사법적 결투에 참여하는 것을 금지하여 살인 사건에서 이성적 증거로의 전환을 가속화했다.
@@ -198,6 +214,11 @@ lastUpdated: "2026-03-16"
 - **범죄적 살인(Criminal homicide):** Bracton에 의해 자발적(고의 또는 사전 모의에 의한)과 비자발적으로 세분됨.
 
 Bracton은 로마의 voluntas spectatur 원칙에서 도출하여 영국법에 범의(mens rea, "유죄의 마음") 개념을 도입했다. 그의 격언 "actus non facit reum nisi mens sit rea"(마음이 유죄가 아닌 한 행위는 사람을 유죄로 만들지 않는다)는 보통법 형사 교리의 기초가 되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b3/Bracton%2C_Henry_de_%E2%80%93_De_legibus_Angliae%2C_13th-century_%E2%80%93_BEIC_11560027.jpg" alt="13세기 브랙턴 『잉글랜드의 법과 관습에 관하여』 필사본." loading="lazy" />
+<figcaption>13세기 브랙턴 『잉글랜드의 법과 관습에 관하여』 필사본.<span class="credit">Bracton, Henry de, <a href="https://commons.wikimedia.org/wiki/File:Bracton,_Henry_de_%E2%80%93_De_legibus_Angliae,_13th-century_%E2%80%93_BEIC_11560027.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Murder와 Manslaughter의 발전
 

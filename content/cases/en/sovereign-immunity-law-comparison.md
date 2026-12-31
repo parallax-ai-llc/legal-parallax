@@ -4,7 +4,8 @@ name: "Sovereign Immunity: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Public Law", "State Liability"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Friedenspalast_Den_Haag_%28100MP%29.jpg/1280px-Friedenspalast_Den_Haag_%28100MP%29.jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:Friedenspalast_Den_Haag_(100MP).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sovereign_immunity"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Sovereign immunity -- the legal doctrine that the state and its instrumentalitie
 ### Legal Framework
 
 South Korea's state liability system rests on the constitutional guarantee of Article 29, which establishes both the right to compensation and the framework for official liability.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho, Seoul. Korean courts apply the restrictive theory of state immunity and the State Compensation Act." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho, Seoul. Korean courts apply the restrictive theory of state immunity and the State Compensation Act.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Constitutional Provisions
 
@@ -80,6 +86,11 @@ The 2008 amendment to the State Compensation Act made the Council review process
 
 The United States has the most complex sovereign immunity landscape of any jurisdiction examined, with multiple overlapping doctrines at the federal and state levels.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="The U.S. Capitol; Congress waived federal immunity for many torts in the Federal Tort Claims Act (1946)." loading="lazy" />
+<figcaption>The U.S. Capitol; Congress waived federal immunity for many torts in the Federal Tort Claims Act (1946).<span class="credit">United_States_Capitol_-_west_front.jpg: Architect of the Capitol derivative work: O.J., <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Federal Government -- Federal Tort Claims Act (FTCA)
 
 The FTCA (28 U.S.C. Sections 1346(b), 2671-2680) waives sovereign immunity for tort claims against the federal government, subject to significant exceptions:
@@ -122,6 +133,11 @@ The qualified immunity doctrine has generated intense controversy:
 
 Germany has effectively abolished sovereign immunity for liability purposes, creating one of the most comprehensive state liability systems in the world through the combination of Article 34 GG and Section 839 BGB.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe. State liability (Amtshaftung) under § 839 BGB and Article 34 of the Basic Law is litigated before the civil courts." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe. State liability (Amtshaftung) under § 839 BGB and Article 34 of the Basic Law is litigated before the civil courts.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Article 34 GG -- State Liability Substitution
 
 Article 34 provides: "Where any person, in the exercise of a public office entrusted to him, violates his official duty to a third party, liability shall rest principally with the state or the public body that employs him. In the event of intentional wrongdoing or gross negligence, the right of recourse against the individual official shall be reserved."
@@ -163,6 +179,11 @@ German courts apply the CJEU's Francovich doctrine, holding the state liable for
 ### ECHR -- Right to an Effective Remedy (Article 13)
 
 Article 13 provides: "Everyone whose rights and freedoms as set forth in this Convention are violated shall have an effective remedy before a national authority." This provision constrains sovereign immunity by requiring that states provide accessible and effective mechanisms for individuals to obtain redress for Convention violations.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights. Al-Adsani v. UK (2001) upheld state immunity even against claims of torture." loading="lazy" />
+<figcaption>Courtroom of the European Court of Human Rights. Al-Adsani v. UK (2001) upheld state immunity even against claims of torture.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Kudła v. Poland [GC], Application No. 30210/96, Judgment of October 26, 2000:** The Grand Chamber held that Article 13 requires a remedy that is effective both in practice and in law, enabling the competent authority to deal with the substance of the complaint and to grant appropriate relief.
 

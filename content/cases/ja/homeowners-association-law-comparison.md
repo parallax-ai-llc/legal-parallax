@@ -4,7 +4,8 @@ name: "管理組合：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["不動産法", "住宅法", "コミュニティ・ガバナンス"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/32/Jamsil_Apartment_Complex_Phase_5_%285460805782%29.jpg"
+imageCredit: "InSapphoWeTrust from Los Angeles, California, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Jamsil_Apartment_Complex_Phase_5_(5460805782).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Homeowner_association"
 lastUpdated: "2026-03-11"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-11"
 **入居者代表会議（입주자대표회의）：** 会議は団地の各棟または区画から選出された代表者（동별 대표자）で構成される。会議は、管理会社の選定・監督、年間管理予算および費用体系の承認、長期修繕積立金の監督、管理規約（관리규약）の制定、および管理会社や外部当事者との交渉における入居者の代表を含む重要な権限を行使する。
 
 **管理会社（관리사무소／위탁관리업체）：** 300戸以上の団地は、認可を受けた専門管理会社（위탁관리）による管理か、有資格者による自主管理（자치관리）のいずれかにより管理されなければならない。管理会社は、保守、清掃、警備、駐車場管理、および財務管理を含む日常業務を担当する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Wide_view_of_Nowon-gu_Apartment_buildings.jpg/1280px-Wide_view_of_Nowon-gu_Apartment_buildings.jpg" alt="入居者代表会議が運営するソウル蘆原区のアパート団地群。" loading="lazy" />
+<figcaption>入居者代表会議が運営するソウル蘆原区のアパート団地群。<span class="credit">Ox1997cow, <a href="https://commons.wikimedia.org/wiki/File:Wide_view_of_Nowon-gu_Apartment_buildings.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 財務管理
 
@@ -95,6 +101,11 @@ HOAは通常負担金（月額または年額の会費）および臨時費用�
 
 2021年6月24日のフロリダ州サーフサイドにおけるシャンプラン・タワーズ・サウスの崩壊は98人が死亡し、区分所有建物の構造的保守と積立金の資金調達における重大な欠陥を露呈した。この悲劇により、フロリダ州はSB 4-D（2022年）およびその後の法令を制定し、築30年以上（沿岸地域では25年以上）の区分所有建物に対する義務的な構造検査、構造部分に対する義務的な積立金の積立て（所有者が積立金を免除する投票を行う以前の能力を排除）、および公開報告要件を伴うマイルストーン検査を義務付けた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Champlain_Towers_South_%28Surfside%2C_Miami%2C_FL%29.jpg" alt="2021年6月の部分崩落前のフロリダ州サーフサイドのチャンプレイン・タワーズ・サウス。" loading="lazy" />
+<figcaption>2021年6月の部分崩落前のフロリダ州サーフサイドのチャンプレイン・タワーズ・サウス。<span class="credit">Mapillary user Microsoft, <a href="https://commons.wikimedia.org/wiki/File:Champlain_Towers_South_(Surfside,_Miami,_FL).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -112,6 +123,11 @@ WEMoGにより導入された主要な変更点：
 **管理権限の強化：** 管理者（Verwalter）は共用財産を管理し共同体を対外的に代表する拡大された権限を与えられた（WEG第9b条）。管理者は所有者の特段の授権なしに通常の管理措置を講じることができる。
 
 **改修および近代化：** この改革は改修および近代化措置に関する意思決定規則を大幅に自由化した。エネルギー効率の高い建物の改善、電気自動車充電ステーションの設置、バリアフリー改修、および光ファイバーブロードバンド接続を含むほとんどの改修・近代化措置について、単純多数決（einfache Mehrheitsbeschlüsse）で十分となった。以前は、このような措置の多くが特別多数決または全会一致の同意を必要としていた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="2020年の住居所有権法改正（WEMoG）を可決した連邦議会が置かれるベルリンの帝国議会議事堂。" loading="lazy" />
+<figcaption>2020年の住居所有権法改正（WEMoG）を可決した連邦議会が置かれるベルリンの帝国議会議事堂。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### ガバナンス構造
 
@@ -138,6 +154,11 @@ EUはHOAまたは区分所有法を統一していないが、EUのエネルギ�
 **再生可能エネルギー指令(EU) 2018/2001：** この指令は集合住宅を含む建物における再生可能エネルギーシステムの設置を促進している。太陽光パネルやその他の再生可能エネルギーシステムの共用財産への設置には通常、集団的承認が必要であるため、HOAおよび区分所有のガバナンスに影響を与えている。
 
 **電気自動車インフラ：** 代替燃料インフラに関する指令2014/94/EUおよび規則(EU) 2023/1804は、住宅用建物を含む電気自動車充電インフラの展開を求めている。ドイツのWEG改革は、個々の所有者が共用駐車場における充電ステーションの設置を要求できるようにすることにより、この問題に具体的に対処した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Berlaymont.jpg" alt="欧州委員会本部が入るブリュッセルのベルレモン・ビル。" loading="lazy" />
+<figcaption>欧州委員会本部が入るブリュッセルのベルレモン・ビル。<span class="credit">Stern, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### ECHRとコミュニティ・アソシエーションの権利
 

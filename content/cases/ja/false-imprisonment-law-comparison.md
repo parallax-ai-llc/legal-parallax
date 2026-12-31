@@ -4,7 +4,8 @@ name: "不法監禁：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "市民的権利", "不法行為法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg"
+imageCredit: "Gzen92, <a href=\"https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/False_imprisonment"
 lastUpdated: "2026-03-11"
@@ -52,6 +53,11 @@ lastUpdated: "2026-03-11"
 - **체포（逮捕）：**力を用いて人の身体を直接的に物理的に拘束し、移動を不可能にすること
 - **감금（監禁）：**物理的障壁、脅迫、またはその他の手段により、人の移動の自由を特定の場所に制限すること
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草洞にある韓国大法院" loading="lazy" />
+<figcaption>ソウル瑞草洞にある韓国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **大法院判決2007도1767（2008年）：**裁判所は、監禁は物理的障壁を必要としない――人がその場所を離れることを事実上阻止する心理的強制または脅迫は監禁に該当すると判示した。
 
 ### 宗教団体における監禁事件
@@ -90,6 +96,11 @@ lastUpdated: "2026-03-11"
 **Manuel v. City of Joliet, 580 U.S. 357 (2017)：**最高裁判所は、相当な理由（probable cause）なき公判前拘禁は合衆国憲法修正第4条に違反し、不法監禁に関するSection 1983の請求を基礎づけうると判示した。
 
 **限定的免責：**法執行官を含む政府職員は、「明確に確立された」憲法上の権利に違反しない限り責任を免れる限定的免責をSection 1983の請求に対する抗弁として主張できる（Harlow v. Fitzgerald, 457 U.S. 800 (1982)）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>ワシントンD.C.の合衆国最高裁判所庁舎<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 各州の刑事罰
 
@@ -137,6 +148,11 @@ lastUpdated: "2026-03-11"
 - 第3項：嫌疑により拘束された者は逮捕の翌日の終了までに裁判官の前に引致されなければならない
 - 第4項：親族または信頼できる者に遅滞なく通知されなければならない
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="カールスルーエのドイツ連邦憲法裁判所" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 重要判例
 
 **BGH、2017年9月5日判決（4 StR 116/17）：**裁判所は、たとえ短時間であっても人を部屋に閉じ込めることは第239条に基づく自由の剥奪に該当すると判示した。この犯罪は被害者の潜在的な移動の自由を保護するものであるため、期間は問わない。
@@ -155,6 +171,11 @@ lastUpdated: "2026-03-11"
 ### 欧州人権裁判所
 
 ECHRの第5条は、不法監禁に対する保護のための最も詳細な国際的枠組みを提供している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>欧州人権裁判所の法廷<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **第5条第1項：**「何人も自由および安全に対する権利を有する。何人も、以下の場合において法律で定める手続に従う場合を除き、その自由を奪われない。」これに続いて、拘禁の許容事由の網羅的リスト（合法的逮捕、法廷侮辱、予防拘禁、未成年者、感染症・精神障害者・浮浪者、出入国管理）が列挙されている。
 

@@ -4,7 +4,8 @@ name: "마누법전(Manusmriti): 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사"
 occupation: ["법제사", "비교법", "고대법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/1407_CE%2C_Manava-nyaya-sastra-tika_Hindu_law_text_and_commentary%2C_palm_leaf_manuscript%2C_Sanskrit%2C_Bhujimol_script%2C_Malla_kingdom.jpg/1280px-1407_CE%2C_Manava-nyaya-sastra-tika_Hindu_law_text_and_commentary%2C_palm_leaf_manuscript%2C_Sanskrit%2C_Bhujimol_script%2C_Malla_kingdom.jpg"
+imageCredit: "Ramadatta, <a href=\"https://commons.wikimedia.org/wiki/File:1407_CE,_Manava-nyaya-sastra-tika_Hindu_law_text_and_commentary,_palm_leaf_manuscript,_Sanskrit,_Bhujimol_script,_Malla_kingdom.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Manusmriti"
 lastUpdated: "2026-03-16"
@@ -34,6 +35,11 @@ lastUpdated: "2026-03-16"
 
 마누법전의 우주론적 체계 -- 법적 규칙을 창조, 우주적 순환, 영혼의 본질에 관한 설명 안에 내장하는 것 -- 는 법을 우주론이 아닌 왕권 이데올로기 안에서 구성한 메소포타미아 법전과 구별된다. 함무라비의 서문은 아누, 엔릴, 마르둑 신을 통치하고 정의를 실현하도록 자신을 선택한 존재로 소환하였지만, 법전 자체는 실용적 법문서이지 신학적 논서가 아니었다. 이에 반해 마누법전은 우주의 창조(제1장)로 시작하여 영혼의 윤회와 해탈의 길(제12장)로 끝나며, 법적 규칙을 포괄적인 형이상학적 비전 안에 위치시킨다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Code_of_Hammurabi_%28Louvre_Sb_8%29-31434550325.jpg/1280px-Code_of_Hammurabi_%28Louvre_Sb_8%29-31434550325.jpg" alt="루브르 박물관의 함무라비 법전 비석" loading="lazy" />
+<figcaption>마누법전과 달리 이 바빌로니아 비석의 함무라비 법전은 법을 우주론이 아닌 왕권 이념 속에 위치시킨다.<span class="credit">anonymous, <a href="https://commons.wikimedia.org/wiki/File:Code_of_Hammurabi_(Louvre_Sb_8)-31434550325.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 이집트의 마아트(Ma'at) 개념 -- 파라오가 유지할 의무가 있는 진리, 정의, 조화의 우주적 질서 -- 은 마누법전의 다르마에 보다 가까운 유비를 제공한다. 다르마처럼 마아트는 우주적 질서와 사회적 질서, 도덕적 의무와 법적 의무를 모두 포괄하였다. 프타호텝의 교훈(기원전 약 2400년)과 아메네모페의 교훈(기원전 약 1100년)은 우주적 원리에 기초한 행위 규범을 명시하였으며, 이는 마누법전이 우주의 구조로부터 사회 규칙을 도출한 것과 유사하다. 그러나 이집트의 지혜문학은 증거, 절차, 계약, 재산, 폭행, 절도 등 표준적 법적 주제를 다루는 마누법전의 라자다르마 장(제8-9장)에서 발견되는 체계적 법전 구조를 발전시키지는 않았다.
 
 ### 사회적 계층화: 바르나와 메소포타미아 계급
@@ -51,6 +57,11 @@ lastUpdated: "2026-03-16"
 ### 법학적 방법론: 학설집과 주석
 
 마누법전은 로마의 학설집(Digest)에 보존된 로마 법학 전통에 유비되는 광범위한 주석 전통을 낳았다. 가장 중요한 주석에는 Medhatithi(9세기), Govindaraja(12-13세기), Kulluka Bhatta(15세기, 가장 널리 사용된 주석), Raghavananda(17-18세기)가 포함된다. 이 주석가들은 로마 법학자들이 십이표법과 시민법(ius civile)을 정교화하고, 볼로냐의 주석학자와 주해학자가 Corpus Juris Civilis를 해석한 것처럼 마누법전의 규정을 설명하고 조정하며 갱신하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Corpus_iuris_civilis.jpg/1280px-Corpus_iuris_civilis.jpg" alt="1583년에 간행된 로마법대전(Corpus Iuris Civilis)" loading="lazy" />
+<figcaption>마누법전의 주석 전통은 유스티니아누스의 학설휘찬에 보존된 로마 법학자들의 저술과 유사하며, 사진은 1583년판 로마법대전이다.<span class="credit">Corpus iuris civilis, <a href="https://commons.wikimedia.org/wiki/File:Corpus_iuris_civilis.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 유비는 해석 방법론에까지 확장된다. 양 전통 모두 외견상 모순되는 텍스트를 조정하는 기법을 개발하였다: 로마 법학자들은 구별(distinctio), 조화, 법원의 위계를 사용하였고, 다르마샤스트라 주석가들은 유사한 전략을 사용하되 마누법전 2.14에서 명시된 "슈루티(계시 경전)와 스므리티(기억된 전통)가 충돌하면 슈루티가 우선한다"는 원칙에 의하여 지도되었다. 힌두 철학적 해석의 미망사(Mimamsa) 학파는 특히 Jaimini의 Mimamsa Sutras(기원전 약 3-1세기)에서 텍스트 분석 규칙을 개발하였으며, 이는 Ludo Rocher 같은 학자들에 의하여 로마의 해석 규칙(regulae iuris)과 비교되어 왔다.
 
@@ -116,6 +127,11 @@ lastUpdated: "2026-03-16"
 
 마누법전 전통과 보통법 사이의 가장 직접적인 상호작용은 인도에 대한 영국 식민 통치(1757-1947) 기간에 발생하였다. 워렌 헤이스팅스(Warren Hastings)의 1772년 사법 계획은 힌두법이 가족, 상속, 종교 사항에서 힌두교도를, 이슬람법이 무슬림을 규율하며, 공통 형사법(결국 1860년 Indian Penal Code로 법전화)이 모든 사람에게 적용된다는 원칙을 확립하였다. 이 체계는 영국 판사들이 "힌두법"을 확인하고 적용해야 하는 과제를 부과하였으며 -- 이는 헤이스팅스가 의뢰한 산스크리트 법전의 페르시아어 번역에 기초한 Nathaniel Brassey Halhed의 A Code of Gentoo Laws(1776)에서 시작하여 H.T. Colebrooke의 미탁샤라와 다야바가 번역(1810)으로 정점에 이르는 다르마샤스트라 텍스트의 번역과 법전화로 이어졌다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Portrait_of_Warren_Hastings%2C_Esq._MET_DP835548.jpg/1280px-Portrait_of_Warren_Hastings%2C_Esq._MET_DP835548.jpg" alt="조지 스터브스 원작의 워런 헤이스팅스 판화 초상" loading="lazy" />
+<figcaption>워런 헤이스팅스의 1772년 사법계획은 신분 관계에서 힌두교도에게 힌두법을 적용하도록 하여, 식민지 법원에서 마누법전 같은 문헌의 지위를 높였다.<span class="credit">George Stubbs, <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Warren_Hastings,_Esq._MET_DP835548.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 식민지적 조우는 다르마샤스트라를 다원적이고 주석에 기초한 전통에서 고정적이고 선례에 기초한 체계로 변환하였다 -- 학자들이 영국 법원의 보통법 방법론을 통한 다르마샤스트라 텍스트 적용에서 출현한 "앵글로-힌두법"이라 부르는 것이다. 그 결과는 전통적인 판디트도 영국 변호사도 완전히 알아보지 못할 혼종 법학이었다: 주석 전통에서 분리된 다르마샤스트라 규칙이 보통법의 구속력 있는 선례라는 판례법 방법론을 통하여 적용되었다.
 
 ### 자연법과 다르마
@@ -127,6 +143,11 @@ lastUpdated: "2026-03-16"
 ## 역사적 의의와 현대적 유산
 
 마누법전은 법제사에서 독특하고 논쟁적인 위치를 점한다. 다르마샤스트라 전통의 가장 체계적인 표현으로서, 거의 2천년 동안 인도 아대륙의 통치에 영향을 미쳤으며, 식민지적 조우를 통하여 인도, 네팔, 동남아시아 힌두 공동체의 현대 법체계를 형성하였다. 가족법, 상속, 사회적 의무에 관한 규정은 수정되고 법전화된 형태로 수억 명의 사람들을 규율하는 "힌두 인사법"의 기초를 형성하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Dr._B._R._Ambedkar.jpg/1280px-Dr._B._R._Ambedkar.jpg" alt="마하라슈트라주 마하발레슈와르의 B. R. 암베드카르 흉상" loading="lazy" />
+<figcaption>인도 헌법의 주요 설계자인 B. R. 암베드카르는 마누법전을 카스트 억압의 이념적 토대로 보았다.<span class="credit">Snehrashmi, <a href="https://commons.wikimedia.org/wiki/File:Dr._B._R._Ambedkar.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 동시에 마누법전의 바르나 기반 사회적 위계 -- 특히 수드라와 바르나 체계 밖의 사람들(안뜨야자/달리트)에 대한 가혹한 처우 -- 은 비판의 피뢰침이 되었다. 인도 헌법의 주요 기초자이자 스스로 달리트인 B.R. 암베드카르는 마누법전을 카스트 억압의 이데올로기적 토대로 보았으며 그 위계적 다르마를 불교의 평등주의적 담마(dhamma)와 대비시켰다. 1950년의 인도 헌법(암베드카르의 지도 하에 기초)은 평등 규정(제14조~제18조), 불가촉천민의 금지(제17조), 지정 카스트 및 부족을 위한 유보 제도를 통하여 바르나 체계를 명시적으로 거부하였다.
 

@@ -4,7 +4,8 @@ name: "反洗钱合规：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["银行法", "刑法", "金融监管"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/United_States_Treasury_building_2023.jpg/1280px-United_States_Treasury_building_2023.jpg"
+imageCredit: "Wisneyykarin, <a href=\"https://commons.wikimedia.org/wiki/File:United_States_Treasury_building_2023.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Money_laundering"
 lastUpdated: "2026-03-11"
@@ -107,6 +108,11 @@ lastUpdated: "2026-03-11"
 
 德国的AML义务主要编纂于2017年全面修订以转化欧盟第四反洗钱指令（Directive (EU) 2015/849）和2020年修订以适应第五指令（Directive (EU) 2018/843）的《反洗钱法》（Geldwaschegesetz, GwG）中。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg/1280px-Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg" alt="慕尼黑附近阿施海姆的前Wirecard总部；该公司2020年的崩溃暴露了德国金融监管的漏洞。" loading="lazy" />
+<figcaption>慕尼黑附近阿施海姆的前Wirecard总部；该公司2020年的崩溃暴露了德国金融监管的漏洞。<span class="credit">Leo Molatore, <a href="https://commons.wikimedia.org/wiki/File:Wirecard_headquarters%2C_Aschheim_(49556187461).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **GwG主要条款：**
 
 | 条款 | 要求 |
@@ -119,6 +125,11 @@ lastUpdated: "2026-03-11"
 | § 56 | 最高500万欧元或年营业额10%的行政罚款 |
 
 **刑事责任——《刑法典》§ 261（Geldwasche）：** 洗钱根据《刑法典》第261条定为犯罪。2021年的改革（2021年3月生效）通过取消上游犯罪须来自封闭目录的要求，从根本上扩大了犯罪范围；现在所有犯罪均可作为潜在上游犯罪（Allkriminalitatansatz）。加重情形最高刑罚：十年有期徒刑（§ 261(4) StGB）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Bafin_Frankfurt.jpg/1280px-Bafin_Frankfurt.jpg" alt="位于美因河畔法兰克福的德国联邦金融监管局（BaFin）。" loading="lazy" />
+<figcaption>位于美因河畔法兰克福的德国联邦金融监管局（BaFin）。<span class="credit">Asdrubal, <a href="https://commons.wikimedia.org/wiki/File:Bafin_Frankfurt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 透明度登记
 
@@ -152,6 +163,11 @@ lastUpdated: "2026-03-11"
 - 最高25%受益所有权阈值的统一CDD规则（第16-29条）
 - 全面覆盖加密资产服务提供者（CASPs）
 - 第三国政策要求
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧盟委员会总部——布鲁塞尔贝尔莱蒙大楼。" loading="lazy" />
+<figcaption>欧盟委员会总部——布鲁塞尔贝尔莱蒙大楼。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Regulation (EU) 2024/1620 (AMLA)：** 设立总部位于德国法兰克福的反洗钱局。AMLA将：
 - 直接监管风险最高的跨境义务实体（最初最多40个选定实体）

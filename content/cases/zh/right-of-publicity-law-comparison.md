@@ -4,7 +4,8 @@ name: "公开权：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["媒体法", "知识产权法", "隐私法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/03/The-Blue-Angel-Dietrich.jpg"
+imageCredit: "Paramount Pictures, <a href=\"https://commons.wikimedia.org/wiki/File:The-Blue-Angel-Dietrich.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Personality_rights"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-11"
 
 韩国的K-pop和娱乐产业使公开权成为一个尤为紧迫的商业问题。娱乐经纪公司（如HYBE、SM Entertainment、JYP Entertainment）在艺人合同中常规性地纳入公开权条款。围绕这些合同权利范围的争议——尤其是经纪公司在合同终止后是否保留公开权——引发了大量诉讼。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/af/BTS_NOTHS_2_0205.jpg" alt="BTS演唱会；K-pop的全球影响推动了韩国关于形象权的讨论。" loading="lazy" />
+<figcaption>BTS演唱会；K-pop的全球影响推动了韩国关于形象权的讨论。<span class="credit">Alison Jackson, <a href="https://commons.wikimedia.org/wiki/File:BTS_NOTHS_2_0205.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 法律框架
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-11"
 公开权与第一修正案之间的紧张关系产生了若干重要的学理方法：
 
 **转化性使用测试（加利福尼亚）：** 在Comedy III Productions v. Gary Saderup, 25 Cal. 4th 387 (2001)案中，加利福尼亚最高法院采用了一项测试，考察被告的作品是否添加了"重大创造性元素"，将名人的肖像转化为超越单纯再现的作品。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="作出扎奇尼诉斯克里普斯-霍华德案（1977年）判决的美国联邦最高法院。" loading="lazy" />
+<figcaption>作出扎奇尼诉斯克里普斯-霍华德案（1977年）判决的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Rogers v. Grimaldi测试：** 最初是第二巡回法院的兰哈姆法测试（875 F.2d 994 (1989)），在某些司法管辖区适用于涉及表达性作品的公开权诉求。
 
@@ -112,11 +123,21 @@ lastUpdated: "2026-03-11"
 
 联邦最高法院的这一里程碑式判决确立了一般人格权包含理想（非商业）和物质（商业）双重成分。当个人身份的商业方面未经授权被利用时，受害方（或其继承人）可依据许可类推法（Lizenzanalogie）——即授权使用本应支付的费用——主张损害赔偿。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b6/Gedenktafel_Marlene_Dietrich.jpg" alt="柏林的玛琳·黛德丽纪念牌。" loading="lazy" />
+<figcaption>柏林的玛琳·黛德丽纪念牌。<span class="credit">Axel Mauruszat, <a href="https://commons.wikimedia.org/wiki/File:Gedenktafel_Marlene_Dietrich.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/de/deed.en">CC BY 2.0 de</a></span></figcaption>
+</figure>
+
 **死后保护：** 法院认定人格权的商业方面在死后继续存在，可由继承人在KUG第22条保护期限（死后10年）内行使。这是一项突破性的扩展，因为人格权传统上被认为在死亡时消灭。
 
 ### Nena判决（BGH，2006年）
 
 联邦最高法院认定，未经授权将一位歌手（Nena）的形象用于广告目的违反了KUG第22条和人格权，且即使对于商业价值有限的非名人，也可使用许可类推法计算损害赔偿。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Nena_live.jpg" alt="舞台上的歌手妮娜。" loading="lazy" />
+<figcaption>舞台上的歌手妮娜。<span class="credit">Michael-schilling, <a href="https://commons.wikimedia.org/wiki/File:Nena_live.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 宪法维度
 
@@ -127,6 +148,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院
 
 欧洲人权法院主要通过第8条（尊重私生活的权利）处理人格权和公开权问题，并与第10条（表达自由）进行平衡。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Von Hannover v. Germany（第一号）（申请号59320/00，2004年6月24日判决）：** 摩纳哥卡罗琳公主对在公共场所拍摄其照片的发布提出了质疑。法院认定德国未能保护其私生活从而违反了第8条，指出决定性因素在于"所发表的照片和文章对公众利益讨论的贡献"。
 

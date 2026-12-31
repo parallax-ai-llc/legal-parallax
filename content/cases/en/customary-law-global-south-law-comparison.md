@@ -4,7 +4,8 @@ name: "Customary and Traditional Law: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Legal Pluralism"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg"
+imageCredit: "Stefan Schäfer, Lich, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Customary_law"
 lastUpdated: "2026-03-17"
@@ -55,6 +56,11 @@ Outside the ethnic autonomy framework, customary dispute resolution persists at 
 ### Sixth Schedule: Tribal Autonomous Governance
 
 India's most developed customary law framework operates through the Sixth Schedule to the Constitution, which applies to tribal areas in the northeastern states of Assam, Meghalaya, Mizoram, and Tripura. The Sixth Schedule establishes Autonomous District Councils and Regional Councils with legislative, judicial, and executive powers over tribal areas:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Khasi_Autonomous_Council.jpg/1280px-Khasi_Autonomous_Council.jpg" alt="Building of the Khasi Hills Autonomous District Council in Meghalaya" loading="lazy" />
+<figcaption>The Khasi Hills Autonomous District Council in Meghalaya is one of the councils created under the Sixth Schedule, with legislative, judicial and executive powers over tribal areas.<span class="credit">आशीष भटनागर, <a href="https://commons.wikimedia.org/wiki/File:Khasi_Autonomous_Council.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **Paragraph 3:** District and Regional Councils may make laws on: allotment, occupation, and use of land; management of forests (excluding reserved forests); use of canals or watercourses for agriculture; regulation of practice of jhum (shifting cultivation); establishment of village or town committees; inheritance of property; marriage and divorce; social customs.
 - **Paragraph 4:** Administration of justice by village councils or courts constituted under the Sixth Schedule; these courts apply customary law in civil and criminal matters.
@@ -110,6 +116,11 @@ After decades of debate, South Africa enacted the Traditional Courts Act in 2024
 
 Nigeria operates the most complex system of legal pluralism in the Global South, with three parallel legal traditions:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/The_Customary_Court_building_at_Ile-Ife.jpg/1280px-The_Customary_Court_building_at_Ile-Ife.jpg" alt="Customary Court building in Ile-Ife, Osun State, Nigeria" loading="lazy" />
+<figcaption>Customary courts such as this one in Ile-Ife apply the customary law strand of Nigeria's tripartite legal system alongside English-derived and Islamic law.<span class="credit">Abby's Lens, <a href="https://commons.wikimedia.org/wiki/File:The_Customary_Court_building_at_Ile-Ife.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 1. **Common Law/English Law:** The received English common law, doctrines of equity, and statutes of general application (as modified by Nigerian legislation) apply through the courts of record established under the Constitution. The High Courts of the states exercise general civil and criminal jurisdiction.
 
 2. **Customary Law:** Each ethnic community maintains distinct customary law governing marriage, inheritance, land tenure, and chieftaincy. Customary Courts (in southern states) and Area Courts (in northern states) apply customary law, with appeals to the Customary Court of Appeal of each state (Constitution, Section 280). Customary law is subject to the "repugnancy test": it must not be "repugnant to natural justice, equity, and good conscience" (a standard inherited from the colonial Supreme Court Ordinance of 1914).
@@ -135,6 +146,11 @@ The phrase "original rights" (direitos originarios) establishes that indigenous 
 
 In **Pet. 3.388 (Raposa Serra do Sol, 2009)**, the STF upheld the continuous (contiguous) demarcation of the Raposa Serra do Sol Indigenous Territory in Roraima, ordering the removal of non-indigenous rice farmers. The decision established 19 conditions (salvaguardas) for indigenous land demarcation, including federal government control over environmental policy, mineral exploitation, and strategic defense within indigenous territories. Controversially, the STF in **RE 1.017.365 (2023)** rejected the "marco temporal" (temporal framework) thesis -- which would have limited indigenous land claims to areas occupied as of October 5, 1988 (the date of the Constitution's promulgation) -- holding that indigenous land rights exist independently of the date of occupation. However, Congress subsequently passed Lei No. 14.701/2023, which legislatively imposed the marco temporal, creating a direct conflict between legislative and judicial authority that remains unresolved.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Raposa_sol.JPG/1280px-Raposa_sol.JPG" alt="Landscape of the Raposa Serra do Sol Indigenous Territory in Roraima, Brazil" loading="lazy" />
+<figcaption>In Pet. 3.388 (2009) the STF upheld the continuous demarcation of the Raposa Serra do Sol Indigenous Territory in Roraima.<span class="credit">Roosevelt Pinheiro, <a href="https://commons.wikimedia.org/wiki/File:Raposa_sol.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/br/deed.en">CC BY 3.0 br</a></span></figcaption>
+</figure>
+
 ### Colombia: Indigenous Jurisdiction
 
 Colombia's 1991 Constitution is the most advanced in Latin America regarding indigenous legal pluralism:
@@ -159,6 +175,11 @@ Ecuador's 2008 Constitution similarly recognizes the plurinational character of 
 ### Indonesia: Adat Law Tradition
 
 Indonesia has one of the richest traditions of customary law scholarship in the world, rooted in the Dutch colonial study of adat law (adatrecht). The term "adat" -- from Arabic adah (custom) -- refers to the diverse customary legal systems of Indonesia's hundreds of ethnic groups. Cornelis van Vollenhoven's monumental work "Het Adatrecht van Nederlandsch-Indie" (1918-1933) identified 19 adat law areas (adatrechtskringen) across the archipelago, each with distinct rules on land tenure, marriage, inheritance, and governance.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Rumah_Gadang.jpg/1280px-Rumah_Gadang.jpg" alt="Traditional rumah gadang house in Pandai Sikek, West Sumatra" loading="lazy" />
+<figcaption>A rumah gadang in West Sumatra, home of the matrilineal Minangkabau, one of the many communities whose adat law Indonesia recognizes.<span class="credit">MichaelJLowe, <a href="https://commons.wikimedia.org/wiki/File:Rumah_Gadang.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
 
 The 1945 Constitution, as amended in 2000, provides in Article 18B(2):
 

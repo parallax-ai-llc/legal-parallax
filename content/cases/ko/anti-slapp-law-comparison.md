@@ -4,7 +4,8 @@ name: "반-SLAPP법: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["민사소송법", "표현의 자유", "헌법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Malta_-_Sliema_-_Tower_Road_-_monument_for_Daphne_Caruana_Galizia_20220516.jpg/1280px-Malta_-_Sliema_-_Tower_Road_-_monument_for_Daphne_Caruana_Galizia_20220516.jpg"
+imageCredit: "Otter, <a href=\"https://commons.wikimedia.org/wiki/File:Malta_-_Sliema_-_Tower_Road_-_monument_for_Daphne_Caruana_Galizia_20220516.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Strategic_lawsuit_against_public_participation"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국은 전용 반-SLAPP 법률이 없어 공중참여 보호에 상당한 공백이 존재한다. 법적 환경은 명예훼손법, 헌법상 표현의 자유 보호, 일반 민사소송 규칙의 상호작용으로 정의된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="서울 종로구에 있는 대한민국 헌법재판소." loading="lazy" />
+<figcaption>서울 종로구에 있는 대한민국 헌법재판소.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **형사 명예훼손(형법 제307조-제312조):** 한국의 형사 명예훼손 규정은 SLAPP형 행위의 주된 구조적 촉진자로 빈번히 지적된다:
 
@@ -136,6 +142,11 @@ lastUpdated: "2026-03-11"
 ### ECHR 제10조 및 SLAPP 소송
 
 **Steel and Morris v. United Kingdom (Application No. 68416/01, February 15, 2005):** "McLibel" 사건은 ECHR의 기초적인 반-SLAPP 결정이다. 두 환경 활동가가 McDonald's Corporation을 비판하는 전단을 배포했고, 회사가 명예훼손으로 소를 제기했다. 소송은 10년 이상 지속되었다. 재판소는 제10조(표현의 자유) 및 제6조(공정한 재판/법률구조 거부로 인한 재판 접근) 위반을 인정했다. 재판소는 다국적 기업이 소박한 수입의 두 개인을 상대로 제기한 명예훼손 소송의 불균형적 성격이, 당사자 간 자원의 불균형과 소송의 장기간이 공중참여에 위축 효과를 가져 활동가들의 표현의 자유를 침해했다고 판시했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="스트라스부르의 유럽의회 본회의장." loading="lazy" />
+<figcaption>스트라스부르의 유럽의회 본회의장.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Margulev v. Russia (Application No. 15449/09, October 8, 2019):** 재판소는 공직자가 언론인을 상대로 제기한 명예훼손 사건에서 러시아 법원이 불균형적 손해배상을 인정한 것이 제10조 위반이라고 판단하여, 과도한 손해배상의 언론 자유에 대한 위축 효과가 협약을 위반한다고 판시했다.
 

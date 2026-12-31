@@ -4,7 +4,8 @@ name: "海上運送責任：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["海事法", "国際貿易", "責任法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/HMM_Garam_container_ship_at_Port_de_Barcelona%2C_Barcelona%2C_Catalonia%2C_Spain%2C_2024_January.jpg/1280px-HMM_Garam_container_ship_at_Port_de_Barcelona%2C_Barcelona%2C_Catalonia%2C_Spain%2C_2024_January.jpg"
+imageCredit: "Ximonic (Simo Räsänen), <a href=\"https://commons.wikimedia.org/wiki/File:HMM_Garam_container_ship_at_Port_de_Barcelona,_Barcelona,_Catalonia,_Spain,_2024_January.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Admiralty_law"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の海上運送責任制度は主として商法第5編海商編（상법 제5편 해상편）に法典化されており、同編は2007年にヘーグ・ヴィスビー・ルールズおよびその他の国際条約の原則を取り入れ、韓国海事法を近代化するための包括的な改正が行われた。この改正は、それまで主にヘーグ・ルールズに基づいていた旧制度を置き換えたものである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Busan_Container_Terminal_2006.jpg/1280px-Busan_Container_Terminal_2006.jpg" alt="韓国の主要港である釜山のコンテナターミナル。海上物品運送は商法第5編が規律する。" loading="lazy" />
+<figcaption>韓国の主要港である釜山のコンテナターミナル。海上物品運送は商法第5編が規律する。<span class="credit">Niels Johannes, <a href="https://commons.wikimedia.org/wiki/File:Busan_Container_Terminal_2006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 貨物責任
 
@@ -62,6 +68,11 @@ lastUpdated: "2026-03-11"
 
 米国はその長い海事法の伝統を反映した特徴的な海上責任制度を適用している。海上物品運送法（COGSA、46 U.S.C. Section 30701 note）は1936年に制定され、ヘーグ・ルールズ（1924年）を修正を加えて取り入れたものである。COGSAは米国との外国貿易における海上物品運送に強制的に適用される。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Exxon_Valdez_Aerial.jpg/1280px-Exxon_Valdez_Aerial.jpg" alt="1989年に座礁したエクソン・バルディーズ号。この流出事故を受けて1990年油濁法(OPA)が制定された。" loading="lazy" />
+<figcaption>1989年に座礁したエクソン・バルディーズ号。この流出事故を受けて1990年油濁法(OPA)が制定された。<span class="credit">Exxon Valdez Oil Spill Trustee Council, <a href="https://commons.wikimedia.org/wiki/File:Exxon_Valdez_Aerial.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **COGSA第4条第5項――包装制限：** COGSAは運送人の責任を1包装又は慣習的運賃単位当たり500ドルに制限しており、荷送人がより高い価額を申告した場合を除く。この制限額は1936年以来変更されておらず、ヘーグ・ヴィスビー・ルールズの制限額（666.67 SDR、約900ドル）よりもかなり低い。裁判所はコンテナ輸送における「包装」の定義について広範な訴訟を行ってきたが、主要判例はMitsui & Co. v. American Export Lines, 636 F.2d 807 (2d Cir. 1981)である。
 
 **責任制限法（1851年）：** 責任制限法（46 U.S.C. Sections 30501-30512）は米国最古の海事法のひとつであり、船主に対して航海後の船舶の価額と未払い運賃の額に責任を制限することを認めている。同法はすべての海事請求に広く適用される。米国はLLMC条約を批准していない。
@@ -90,6 +101,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツの海上運送責任制度は2013年の海商法改革法（Gesetz zur Reform des Seehandelsrechts）により包括的に改正され、商法典（HGB）の海上商事規定が再構成された。HGB第498条から第525条が運送人の貨物責任を規律しており、19世紀以来実質的な改正が行われていなかった旧規定を置き換えた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Container_Terminal_Burchardkai_-_Hamburg_%282007%29.jpg/1280px-Container_Terminal_Burchardkai_-_Hamburg_%282007%29.jpg" alt="ハンブルクのブルヒャルトカイ・コンテナターミナル。海上運送は商法典(HGB)第5編が規律する。" loading="lazy" />
+<figcaption>ハンブルクのブルヒャルトカイ・コンテナターミナル。海上運送は商法典(HGB)第5編が規律する。<span class="credit">Leo Johannes, <a href="https://commons.wikimedia.org/wiki/File:Container_Terminal_Burchardkai_-_Hamburg_(2007).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 貨物責任（HGB第498条-第525条）
 
@@ -121,6 +137,11 @@ lastUpdated: "2026-03-11"
 国際的な海上運送責任制度は、相互に連関する複数の条約から構成されている：
 
 **ヘーグ・ヴィスビー・ルールズ：** 船荷証券に関する一定規則の統一のための国際条約（ブリュッセル、1924年）は、ヴィスビー議定書（1968年）およびSDR議定書（1979年）による改正を経て、依然として支配的な貨物責任制度である。世界貿易量の約90%がヘーグ・ルールズ又はヘーグ・ヴィスビー・ルールズに準拠した船荷証券の下で運送されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Maasvlakte_-_luchtfoto_20191024-02.jpg/1280px-Maasvlakte_-_luchtfoto_20191024-02.jpg" alt="欧州最大の港であるロッテルダム港のマースフラクテ地区。" loading="lazy" />
+<figcaption>欧州最大の港であるロッテルダム港のマースフラクテ地区。<span class="credit">Pymouss, <a href="https://commons.wikimedia.org/wiki/File:Maasvlakte_-_luchtfoto_20191024-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **ハンブルク・ルールズ（1978年）：** 海上物品運送に関する国際連合条約（ハンブルク、1978年）は、貨物側に有利なより高い責任制限額を持つ過失に基づく責任制度を採用した。同ルールズは約35カ国が批准しているが、主要海運国は批准していない。
 

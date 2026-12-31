@@ -4,7 +4,8 @@ name: "反垄断违法行为：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "竞争法", "经济规制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Standard_oil_octopus_loc_color.jpg/1280px-Standard_oil_octopus_loc_color.jpg"
+imageCredit: "Udo J. Keppler, <a href=\"https://commons.wikimedia.org/wiki/File:Standard_oil_octopus_loc_color.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Antitrust"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的竞争制度受《垄断规制及公正交易法》（MRFTA，又称《公正交易法》）规范，该法于1980年首次颁布，经过多次全面修订，最近一次重大修订于2024年下半年生效。MRFTA确立了四类主要禁止行为：（1）不正当共同行为（卡特尔和反竞争协议），（2）滥用市场支配地位，（3）不公正交易行为，以及（4）实质性减少竞争的并购。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="位于世宗政府综合大楼的韩国公平交易委员会。" loading="lazy" />
+<figcaption>位于世宗政府综合大楼的韩国公平交易委员会。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 韩国公正交易委员会（KFTC）是总理权限下的部级中央行政机构，负责制定和管理竞争政策、调查潜在违法行为以及裁决反垄断案件。KFTC拥有将反垄断案件移送刑事追诉的专属权力——私人和检察官未经KFTC移送不得独立发起刑事反垄断程序。
 
@@ -76,6 +82,11 @@ KFTC积极将其执法范围扩展到数字市场。2024年9月，委员会披�
 美国拥有世界上最古老、最发达的反垄断制度，建立在三部基础性联邦法律之上：
 
 **Sherman Antitrust Act (1890)：**美国反垄断法的基石。第1条（15 U.S.C. § 1）禁止"任何限制贸易或商业的合同、联合（以托拉斯或其他形式）或共谋"。第2条（15 U.S.C. § 2）规定"垄断或企图垄断，或与任何其他人或多人联合或共谋垄断州际贸易或商业的任何部分"为违法行为。违反Sherman Act构成刑事重罪。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg" alt="美国司法部反垄断司所在地——华盛顿特区罗伯特·F·肯尼迪司法部大楼。" loading="lazy" />
+<figcaption>美国司法部反垄断司所在地——华盛顿特区罗伯特·F·肯尼迪司法部大楼。<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Clayton Act (1914)：**处理Sherman Act未明确涵盖的特定反竞争行为。第3条禁止独家交易和搭售安排。第7条禁止"在任何商业领域或影响商业的任何活动中，在国内任何地区，其效果可能实质性减少竞争或趋向形成垄断"的并购。与Sherman Act不同，违反Clayton Act仅承担民事责任。
 
@@ -121,6 +132,11 @@ KFTC积极将其执法范围扩展到数字市场。2024年9月，委员会披�
 
 德国的竞争法制度主要受《反限制竞争法》（Gesetz gegen Wettbewerbsbeschränkungen, GWB）规范，该法于1958年1月1日生效。GWB经历了十一次重大修订，其中第十次修订（2021年）显著扩展了数字市场条款，第十一次修订（2023年）引入了新的行业调查权力。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Bundeskartellamt_in_Bonn_Haus_1.jpg/1280px-Bundeskartellamt_in_Bonn_Haus_1.jpg" alt="位于波恩的德国联邦卡特尔局。" loading="lazy" />
+<figcaption>位于波恩的德国联邦卡特尔局。<span class="credit">Tefo, <a href="https://commons.wikimedia.org/wiki/File:Bundeskartellamt_in_Bonn_Haus_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 GWB与欧盟竞争法紧密对齐，涵盖四个主要领域：
 
 1. **反竞争协议**（GWB §§ 1-3）：对应TFEU第101条，禁止企业之间、企业联合组织的决定以及具有阻止、限制或扭曲竞争目的或效果的协同行为。
@@ -165,6 +181,11 @@ GWB第33a条规定任何因反垄断违法行为受到损害的人有权提起�
 欧盟的竞争法制度以《欧盟运作条约》（TFEU）为基础：
 
 **TFEU第101条**禁止企业之间、企业联合组织的决定以及可能影响成员国之间贸易且其目的或效果是阻止、限制或扭曲内部市场竞争的协同行为。第101条第2款规定此类协议自动无效。第101条第3款为有助于改善生产、促进技术或经济进步或惠及消费者的协议提供豁免，条件是限制措施是不可或缺的且不消除相关产品的实质性竞争。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Margrethe_Vestager%2C_2019.jpg/1280px-Margrethe_Vestager%2C_2019.jpg" alt="主导谷歌购物、安卓和苹果案的欧盟竞争事务专员玛格丽特·维斯塔格（2014—2024年）。" loading="lazy" />
+<figcaption>主导谷歌购物、安卓和苹果案的欧盟竞争事务专员玛格丽特·维斯塔格（2014—2024年）。<span class="credit">© European Union, <a href="https://commons.wikimedia.org/wiki/File:Margrethe_Vestager%2C_2019.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **TFEU第102条**禁止一个或多个企业在内部市场中滥用其市场支配地位，只要可能影响成员国之间的贸易。禁止行为的例子包括设定不公平的购买或销售价格、限制生产、对等价交易适用不同条件以及搭售。
 

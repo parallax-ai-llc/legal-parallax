@@ -4,7 +4,8 @@ name: "저작권 공정이용 및 공정거래: 비교법적 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "지적재산권"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg"
+imageCredit: "FrDr, <a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fair_use"
 lastUpdated: "2026-03-16"
@@ -64,6 +65,11 @@ lastUpdated: "2026-03-16"
 
 한국 법원은 증가하는 판결에서 제35조의5를 적용해 왔다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원 청사" loading="lazy" />
+<figcaption>서울 서초동의 대법원 청사<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **서울중앙지방법원, 2014가합567810:** 법원은 인터넷 검색엔진에 의한 썸네일 이미지 이용을 평가하기 위해 공정이용 요소를 적용하여, 정보 검색 촉진이라는 변형적 목적과 원저작물에 대한 최소한의 시장 영향을 근거로 공정이용을 인정하였다.
 
 **대법원, 2018도13945 (2021):** 대법원은 제28조에 따른 인용 예외의 범위를 다루면서, 비평이나 논평을 위한 인용은 인용된 저작물이 새 저작물에 종속적이어야 하며 인용이 그 목적에 의해 정당화되어야 한다고 판시하였다. 대법원은 열거된 예외가 적용되지 않는 경우 제35조의5가 추가적인 유연성을 제공한다고 언급하였다.
@@ -92,6 +98,11 @@ lastUpdated: "2026-03-16"
 **Campbell v. Acuff-Rose Music, Inc., 510 U.S. 569 (1994):** 대법원은 2 Live Crew의 Roy Orbison의 "Oh, Pretty Woman" 패러디가 공정이용으로 인정될 수 있다고 판시하면서, 첫 번째 요소의 핵심 질문은 새 저작물이 "변형적"인지 -- 다른 목적이나 성격을 가진 새로운 것을 추가하여 새로운 표현, 의미 또는 메시지로 원본을 변경하는지 여부라고 확립하였다.
 
 **Andy Warhol Foundation for the Visual Arts v. Goldsmith, 598 U.S. 508 (2023):** 대법원은 변형적 이용 법리를 상당히 재조정하였다. Sotomayor 대법관의 다수의견은 잡지 표지를 위한 Warhol의 Orange Prince 실크스크린 라이선스가 공정이용이 아니라고 판시하였는데, 이는 해당 이용이 원본 사진과 동일한 상업적 라이선스 목적을 가졌기 때문이다. 대법원은 첫 번째 요소가 새로운 이용이 원본과 "구별되는 목적이나 성격"을 가지는지를 검토할 것을 요구하며, 변형의 정도가 이용의 상업적 성격에 대비하여 형량되어야 한다고 강조하였다. 이 결정은 공정이용 분석의 초점을 저작물 자체의 예술적 변형에서 문제된 특정 이용의 목적으로 재전환하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 교육적 공정이용
 
@@ -122,6 +133,11 @@ Campbell 이후 미국법은 패러디(원저작물에 대해 논평하며 그 �
 ### 인용권 (저작권법 제51조)
 
 제51조는 인용 목적으로 공표된 저작물의 복제, 배포 및 공중전달을 허용하며, 인용의 범위가 특정 목적에 의해 정당화되어야 한다. 인용은 새 저작물 내에서 독립적 목적(Belegfunktion 또는 Zitatzweck)에 기여해야 한다 -- 논거를 뒷받침하거나, 예시하거나, 비판적으로 다루어야 한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(BGH)" loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH)<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **연방대법원 (BGH), Metall auf Metall (I ZR 112/06, 2008):** BGH는 음반의 최소한의 샘플링조차 침해를 구성한다고 초기에 판시하였으나, 이는 이후 CJEU의 Pelham 판결 이후 수정되었다. BGH의 엄격한 접근 방식은 제한적인 독일 전통을 예시한다.
 
@@ -186,6 +202,11 @@ DSM 지침은 새로운 의무적 예외를 도입하였다:
 ### ECHR와 표현의 자유
 
 **Ashby Donald and Others v. France (Application No. 36769/08, 2013):** 유럽인권재판소는 저작권 집행이 ECHR 제10조에 따른 표현의 자유에 대한 침해를 구성할 수 있으며, 비례성 기준의 대상이 된다고 판시하였다. 법원이 특정 사건(패션쇼 사진의 무단 출판)에서 침해가 정당화된다고 인정하였지만, 이 결정은 저작권 제한이 제10조 요건에 비추어 평가되어야 한다는 원칙을 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 청사" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 청사<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

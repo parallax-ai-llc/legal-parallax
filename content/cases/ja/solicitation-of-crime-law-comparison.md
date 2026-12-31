@@ -4,7 +4,8 @@ name: "犯罪の教唆：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "未遂犯罪", "犯罪関与"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg"
+imageCredit: "APK, <a href=\"https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Solicitation"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の教唆に対するアプローチは教唆（교사）の法理を通じて運営されており、独立した未遂犯罪としてではなく犯罪関与の一形態として機能している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草洞の韓国大法院。刑法第31条の教唆犯は正犯と同じ刑で処罰される。" loading="lazy" />
+<figcaption>ソウル瑞草洞の韓国大法院。刑法第31条の教唆犯は正犯と同じ刑で処罰される。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **第31条――教唆犯（교사범）：**
 - 第1項：「他の者を特定の犯罪の実行に誘引した者は、正犯に対して定められた刑罰に従い処罰する。」これにより、成功した教唆者は実際に犯罪を実行した者と同一の刑罰を受ける。
@@ -74,6 +80,11 @@ lastUpdated: "2026-03-11"
 
 米国は教唆を独立した未遂犯罪として扱い、被教唆者の反応にかかわらず要請がなされた時点で完成する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Omar_Abdel-Rahman_%283x4_cropped%29.jpg" alt="1995年に扇動共謀と暴力犯罪の教唆で有罪となったオマル・アブデル・ラフマン(United States v. Rahman)。" loading="lazy" />
+<figcaption>1995年に扇動共謀と暴力犯罪の教唆で有罪となったオマル・アブデル・ラフマン(United States v. Rahman)。<span class="credit">Unknown author., <a href="https://commons.wikimedia.org/wiki/File:Omar_Abdel-Rahman_(3x4_cropped).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **模範刑法典第5.02条――犯罪の教唆：** 「(1)教唆の定義。犯罪の遂行を促進または容易にする目的で、他の者に対して当該犯罪もしくはその未遂を構成し、またはその遂行もしくは未遂における共犯を成立させる特定の行為に従事するよう命令、奨励、または要請した者は、犯罪教唆の罪を犯す。」
 
 **18 U.S.C. Section 373――暴力犯罪の教唆：** 「他の者に対して、合衆国法に違反して財産またはは他の者の身体に対する物理的暴力の行使、行使の未遂、もしくは脅迫を構成要件とする重罪を構成する行為に従事させる意図をもって、かつ、当該意図を強く裏付ける状況の下で、当該他の者にそのような行為を行うよう教唆し、命令し、誘引し、またはその他説得を試みた者は、教唆された犯罪に定められた最高拘禁刑の半分以下の拘禁刑もしくは（第3571条にかかわらず）最高罰金の半分以下の罰金またはこれらを併科される。」
@@ -115,6 +126,11 @@ lastUpdated: "2026-03-11"
 
 ドイツはStGB第26条（成功した教唆）および第30条（未遂の関与）の2つの規定を通じて教唆に対処しており、後者は大陸ヨーロッパ刑法の中で最も広範な教唆規定のひとつである。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所(BGH)。ドイツ刑法第26条(教唆)と第30条(教唆の未遂)を適用する。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所(BGH)。ドイツ刑法第26条(教唆)と第30条(教唆の未遂)を適用する。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **StGB第26条――教唆（Anstiftung）：** 「故意に他の者を故意の違法行為の遂行に誘引した者は、教唆犯として正犯と同一の方法で処罰する。」この規定は被教唆者が実際に犯罪を遂行または未遂した場合に適用される。
 
 **StGB第30条――未遂の関与（Versuchte Beteiligung）：** この独自のドイツ的規定はいくつかの形態の未遂教唆に対処する：
@@ -148,6 +164,11 @@ lastUpdated: "2026-03-11"
 ECHRはエントラップメントに関する判例法を通じて教唆に関する最も重要な法体系を発展させてきた：
 
 **Teixeira de Castro v. Portugal（Application No. 25829/94, 1998年6月9日判決）：** 裁判所は潜入捜査官の使用は制限され保障措置が講じられなければならず、その関与が犯罪遂行の教唆に及んではならないと判示した。裁判所は、警察官が申立人を本来犯さなかったであろう薬物犯罪の遂行に事実上教唆した場合に第6条第1項の違反を認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧州人権裁判所の法廷。Ramanauskas v. Lithuania(2008年)は警察による犯罪の誘発(おとり捜査)が公正な裁判を受ける権利を侵害するとした。" loading="lazy" />
+<figcaption>欧州人権裁判所の法廷。Ramanauskas v. Lithuania(2008年)は警察による犯罪の誘発(おとり捜査)が公正な裁判を受ける権利を侵害するとした。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Ramanauskas v. Lithuania（Application No. 74420/01、大法廷判決 2008年2月5日）：** 大法廷は警察による教唆に関する確定的な基準を確立した：「警察による教唆は、関与した捜査官――治安部隊の構成員であれ、その指示の下で行動する者であれ――が犯罪活動の捜査を本質的に受動的な方法で行うことにとどまらず、本来犯されなかったであろう犯罪を遂行するよう対象者を教唆するような影響力を行使し、もって犯罪の立証を可能にしようとした場合に生じる。」そのような教唆が立証された場合、証拠が国内法上許容されるか否かにかかわらず第6条第1項に違反する。
 

@@ -4,7 +4,8 @@ name: "外国投资监管：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["公司法", "国际贸易", "国家安全"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/United_States_Treasury_building_2023.jpg/1280px-United_States_Treasury_building_2023.jpg"
+imageCredit: "Wisneyykarin, <a href=\"https://commons.wikimedia.org/wiki/File:United_States_Treasury_building_2023.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_direct_investment"
 lastUpdated: "2026-03-11"
@@ -45,6 +46,11 @@ FIPA确立了开放推定：除负面清单上的行业外，外国投资在所�
 ### 投资激励
 
 FIPA为指定为"享受优惠的外国投资"(외국인투자 지원)提供丰厚激励：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Songdo_International_Business_District_08.JPG/1280px-Songdo_International_Business_District_08.JPG" alt="为外商投资企业提供优惠的仁川经济自由区松岛国际商务区" loading="lazy" />
+<figcaption>为外商投资企业提供优惠的仁川经济自由区松岛国际商务区<span class="credit">Piotrus, <a href="https://commons.wikimedia.org/wiki/File:Songdo_International_Business_District_08.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | 激励措施 | 详情 |
 |-----------|---------|
@@ -112,6 +118,11 @@ CFIUS是由财政部长主持的跨部门委员会，审查外国收购和投资
 
 **Elmos半导体 (2022)：** BMWK禁止瑞典-中国Silex微系统公司收购Elmos半导体的晶圆制造部门，标志着收紧审查制度下的首次正式禁令。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/KUKA_Industrial_Robots_IR.jpg/1280px-KUKA_Industrial_Robots_IR.jpg" alt="库卡工业机器人；2016年美的集团收购库卡促使德国收紧投资审查" loading="lazy" />
+<figcaption>库卡工业机器人；2016年美的集团收购库卡促使德国收紧投资审查<span class="credit">Mixabest, <a href="https://commons.wikimedia.org/wiki/File:KUKA_Industrial_Robots_IR.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 欧盟协调
 
 德国积极参与FDI审查条例合作机制，既提交又接收关于其他成员国外国投资的通知。德国的审查决定日益与欧盟委员会意见相协调。
@@ -121,6 +132,11 @@ CFIUS是由财政部长主持的跨部门委员会，审查外国收购和投资
 ### FDI审查条例 (2019/452)
 
 Regulation 2019/452自2020年10月11日起适用，建立了成员国和欧盟委员会之间的FDI审查合作机制：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧盟委员会总部所在的布鲁塞尔贝尔莱蒙大楼" loading="lazy" />
+<figcaption>欧盟委员会总部所在的布鲁塞尔贝尔莱蒙大楼<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **合作机制：** 成员国必须将正在审查的外国直接投资通知欧盟委员会和其他成员国。其他成员国可提供评论，欧盟委员会可发布无约束力意见。最终审查决定由投资所在成员国作出。
 

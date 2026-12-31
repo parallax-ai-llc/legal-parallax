@@ -4,7 +4,8 @@ name: "地位協定：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["国際法", "軍事法", "二国間協定"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Brussels_NATO_Headquarters.jpg/1280px-Brussels_NATO_Headquarters.jpg"
+imageCredit: "Ad Meskens, <a href=\"https://commons.wikimedia.org/wiki/File:Brussels_NATO_Headquarters.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Status_of_forces_agreement"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓米SOFAは、大韓民国と米国の相互防衛条約（한미상호방위조약、1953年10月1日署名）第IV条に基づいて締結された。元のSOFAは1966年7月9日に署名され、1967年2月9日に発効した。大幅な改定が2001年に合意されたが、これは米軍人に関する事件をきっかけとした何年にもわたる世論の圧力に基づくものであった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/U_S_Army_Garrison_Humphreys_Change_of_Command_Ceremony_%289173924%29.jpg/1280px-U_S_Army_Garrison_Humphreys_Change_of_Command_Ceremony_%289173924%29.jpg" alt="平沢のキャンプ・ハンフリーズでの式典。在韓米軍の法的地位は韓米地位協定(SOFA)が規律する。" loading="lazy" />
+<figcaption>平沢のキャンプ・ハンフリーズでの式典。在韓米軍の法的地位は韓米地位協定(SOFA)が規律する。<span class="credit">U.S. Army USAG-H by [null Courtesy], <a href="https://commons.wikimedia.org/wiki/File:U_S_Army_Garrison_Humphreys_Change_of_Command_Ceremony_(9173924).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 刑事管轄権（第XXII条）
 
@@ -64,6 +70,11 @@ lastUpdated: "2026-03-11"
 
 米国は100か国以上とSOFAを維持し、世界最大の海外軍事施設ネットワーク（約80か国に約750の基地）を運営している。主要な多国間SOFAはNATO地位協定（北大西洋条約の締約国間における軍隊の地位に関する協定、1951年6月19日）である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Aerial_photograph_of_the_Pentagon.jpg/1280px-Aerial_photograph_of_the_Pentagon.jpg" alt="受入国とSOFAを交渉する米国防総省本部ペンタゴン。" loading="lazy" />
+<figcaption>受入国とSOFAを交渉する米国防総省本部ペンタゴン。<span class="credit">David, <a href="https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_the_Pentagon.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **NATO SOFA第VII条（刑事管轄権）：** 基礎となる規定は、優先権を伴う競合管轄を確立する：派遣国は公務に起因する犯罪および派遣国の財産、安全、または人員に対する犯罪について優先管轄権を有し、受入国はその他のすべての場合に優先管轄権を有する。いずれの国もその優先管轄権の放棄を要請できる。
 
 **二国間SOFA：** 米国は特定の関係に合わせた二国間SOFAを交渉する。主要な二国間SOFAには、韓米SOFA、日米SOFA（安全保障条約第6条に基づく協定、1960年）、フィリピン訪問軍地位協定（VFA、1998年；強化防衛協力協定、2014年）、およびイラク・米国戦略枠組み協定（2008年）が含まれる。
@@ -92,6 +103,11 @@ Military Claims Act (10 U.S.C. Section 2734)は、米国外における米軍人
 ### 法的枠組み
 
 ドイツは欧州最大の米軍の駐留を受け入れており、ラムシュタイン空軍基地、ランドシュトゥール地域医療センター、米陸軍シュトゥットガルト駐屯地を含む施設に約35,000人の米軍人が駐留している。ドイツにおける外国軍の法的枠組みは複数の層を通じて機能する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Europe_District_supported%2C_managed_construction_projects_around_U.S._air_base_%283985995069%29.jpg/1280px-Europe_District_supported%2C_managed_construction_projects_around_U.S._air_base_%283985995069%29.jpg" alt="ラインラント=プファルツ州のラムシュタイン空軍基地。在独米軍はNATO地位協定とその補足協定の下で活動する。" loading="lazy" />
+<figcaption>ラインラント=プファルツ州のラムシュタイン空軍基地。在独米軍はNATO地位協定とその補足協定の下で活動する。<span class="credit">U.S. Army Corps of Engineers Europe District from Wiesbaden, Germany, <a href="https://commons.wikimedia.org/wiki/File:Europe_District_supported,_managed_construction_projects_around_U.S._air_base_(3985995069).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **NATO SOFA（1951年）：** ドイツは1955年のNATO加盟時にNATO SOFAに加入した。この協定はドイツに駐留するすべてのNATO軍に適用される。
 
@@ -125,6 +141,11 @@ Military Claims Act (10 U.S.C. Section 2734)は、米国外における米軍人
 ### NATO SOFA枠組み
 
 1951年6月19日のNATO SOFAは、西側軍事同盟の基礎的な多国間SOFA枠組みを提供する。すべてのNATO加盟国が締約している。主要な規定には以下が含まれる：第I条（「軍隊」、「文民要素」、および「家族」の定義）；第VII条（刑事管轄権）；第VIII条（民事請求および損害賠償）；および第IX条（関税および租税免除）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。Al-Skeini v. UK(2011年)は国外の英国軍にも条約上の管轄権が及ぶとした。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。Al-Skeini v. UK(2011年)は国外の英国軍にも条約上の管轄権が及ぶとした。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### ECtHRの判例
 

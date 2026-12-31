@@ -4,7 +4,8 @@ name: "Hassrede: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Medienrecht", "Menschenrechtsrecht", "Strafrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg"
+imageCredit: "Gzen92, <a href=\"https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hate_speech"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ Südkoreas Ansatz zur Hassrede ist durch das Fehlen einer umfassenden Gesetzgebu
 
 Die Hauptopposition kommt von konservativen christlichen Organisationen, die argumentieren, dass Hassrede-Verbote, die die sexuelle Orientierung abdecken, religiöse Ausdrucksformen einschränken und eine Agenda der "Homosexualitätsnormalisierung" fördern würden. Politische Parteien, die es vermeiden, religiöse Wählerblöcke zu entfremden, haben wiederholt abgelehnt, die Gesetzgebung voranzubringen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="Das Nationalversammlungsgebäude in Seoul, in dem umfassende Antidiskriminierungsgesetze wiederholt scheiterten." loading="lazy" />
+<figcaption>Das Nationalversammlungsgebäude in Seoul, in dem umfassende Antidiskriminierungsgesetze wiederholt scheiterten.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Bestehende Schutzmaßnahmen
 
 Trotz des Fehlens einer umfassenden Gesetzgebung gibt es begrenzte Schutzmaßnahmen:
@@ -73,6 +79,11 @@ Die Vereinigten Staaten stehen unter reifen Demokratien allein da, indem sie Has
 **Virginia v. Black, 538 U.S. 343 (2003):** Das Gericht bestätigte Virginias Kreuzverbrennungsgesetz insoweit, als es Kreuzverbrennung mit Einschüchterungsabsicht verbot, und anerkannte echte Drohungen als ungeschützte Meinungsäußerung. Das Gericht hob jedoch die gesetzliche Bestimmung auf, die Kreuzverbrennung als Anscheinsbeweis für einschüchternde Absicht behandelte.
 
 **Matal v. Tam, 582 U.S. 218 (2017):** Das Gericht hob einstimmig die "Disparagement Clause" des Lanham Act auf, die die Registrierung von Marken verbot, die Personen herabwürdigen, und bekräftigte, dass "Meinungsäußerung nicht verboten werden darf, weil sie Ideen ausdrückt, die beleidigen".
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Der US Supreme Court, der mit Brandenburg v. Ohio (1969) den Anstiftungstest schuf, der die meisten Hassreden schützt." loading="lazy" />
+<figcaption>Der US Supreme Court, der mit Brandenburg v. Ohio (1969) den Anstiftungstest schuf, der die meisten Hassreden schützt.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Hassverbrechen vs. Hassrede
 
@@ -106,6 +117,11 @@ Deutschland unterhält wohl das umfassendste Hassrede-Regime unter den Demokrati
 
 § 130(3) StGB kriminalisiert speziell die Leugnung oder grobe Verharmlosung von unter nationalsozialistischer Herrschaft begangenen Taten, die Völkermord im Sinne von § 6 des Völkerstrafgesetzbuchs darstellen. Das Bundesverfassungsgericht hat diese Bestimmung wiederholt bestätigt und in BVerfGE 90, 241 (1994) entschieden, dass die Behauptung des Holocaust als historische Tatsache keine geschützte Meinung, sondern eine nachweislich falsche Tatsachenbehauptung ist und dass ihre Leugnung einen Angriff auf die Würde der Holocaust-Opfer darstellt.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg/1280px-Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg" alt="Das Denkmal für die ermordeten Juden Europas in Berlin; die Holocaustleugnung ist nach § 130 Abs. 3 StGB strafbar." loading="lazy" />
+<figcaption>Das Denkmal für die ermordeten Juden Europas in Berlin; die Holocaustleugnung ist nach § 130 Abs. 3 StGB strafbar.<span class="credit">Nize Nicolai Schäfer, <a href="https://commons.wikimedia.org/wiki/File:Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### NetzDG (Netzwerkdurchsetzungsgesetz, 2017)
 
 Das am 1. Oktober 2017 erlassene NetzDG verpflichtete soziale Medienplattformen mit mehr als 2 Millionen deutschen Nutzern:
@@ -117,6 +133,11 @@ Das am 1. Oktober 2017 erlassene NetzDG verpflichtete soziale Medienplattformen 
 - Einen inländischen Zustellungsbevollmächtigten zu benennen
 
 Verstöße waren mit Bußgeldern bis zu 50 Millionen EUR strafbar. Das NetzDG wurde seit 2024 weitgehend durch den EU Digital Services Act ersetzt, diente jedoch als einflussreiches Modell für die Plattforminhaltsregulierung weltweit.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Das Reichstagsgebäude in Berlin, wo der Bundestag 2017 das Netzwerkdurchsetzungsgesetz beschloss." loading="lazy" />
+<figcaption>Das Reichstagsgebäude in Berlin, wo der Bundestag 2017 das Netzwerkdurchsetzungsgesetz beschloss.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Durchsetzungsstatistiken
 
@@ -148,6 +169,11 @@ Der EGMR wendet zwei Ansätze auf Hassrede an:
 - **Jersild gegen Dänemark (Beschwerde Nr. 15890/89, Urteil vom 23. September 1994):** Das Gericht stellte fest, dass die Verurteilung eines Journalisten durch Dänemark wegen Beihilfe zur Verbreitung rassistischer Äußerungen Artikel 10 verletzte. Der Journalist hatte eine Nachrichtensendung mit Interviews mit rassistischen Personen ausgestrahlt und deren Ansichten nicht befürwortet.
 - **Féret gegen Belgien (Beschwerde Nr. 15615/07, Urteil vom 16. Juli 2009):** Das Gericht bestätigte die Verurteilung eines Parteivorsitzenden in Belgien wegen Verteilung rassistischer Flugblätter während Wahlkämpfen und stellte keine Verletzung von Artikel 10 fest.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### EU-Verhaltenskodex zur Bekämpfung illegaler Hassrede im Internet (2016)
 
 Die Europäische Kommission und große Technologieunternehmen (Facebook, Microsoft, Twitter, YouTube) einigten sich im Mai 2016 auf einen freiwilligen Verhaltenskodex und verpflichteten sich, die Mehrheit der gemeldeten Hassrede innerhalb von 24 Stunden zu überprüfen und Inhalte zu entfernen oder den Zugang zu ihnen zu sperren, die als illegal eingestuft werden. Bis 2023 berichteten teilnehmende Plattformen, dass sie über 90 % der Meldungen innerhalb von 24 Stunden überprüften, mit durchschnittlichen Entfernungsraten von etwa 63 %.
@@ -155,6 +181,11 @@ Die Europäische Kommission und große Technologieunternehmen (Facebook, Microso
 ### Digital Services Act
 
 Der DSA (Verordnung 2022/2065) bietet den umfassenden Rahmen für die Behandlung illegaler Inhalte im Internet, einschließlich Hassrede. Der DSA definiert nicht, was illegale Hassrede darstellt (dies bleibt eine Angelegenheit des nationalen Rechts unter dem Rahmenbeschluss), legt jedoch Verpflichtungen für Plattformen fest, auf Meldungen illegaler Inhalte zu reagieren, transparente Inhaltsmoderationsrichtlinien aufrechtzuerhalten und wirksame Beschwerdemechanismen bereitzustellen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Der Plenarsaal des Europäischen Parlaments in Straßburg." loading="lazy" />
+<figcaption>Der Plenarsaal des Europäischen Parlaments in Straßburg.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Geschlechtsbezogene Hassrede
 

@@ -4,7 +4,8 @@ name: "广告监管：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["媒体法", "消费者保护", "商法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Litfa%C3%9Fs%C3%A4ule_Oberfeldstra%C3%9Fe_Berlin-Biesdorf_01.jpg"
+imageCredit: "Singlespeedfahrer, <a href=\"https://commons.wikimedia.org/wiki/File:Litfa%C3%9Fs%C3%A4ule_Oberfeldstra%C3%9Fe_Berlin-Biesdorf_01.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Advertising_regulation"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 **《表示·广告公正化法》（표시·광고의 공정화에 관한 법률）：** 监管广告的主要消费者保护法规，由KFTC执法。该法禁止虚假或夸大广告、欺骗性广告、不公平比较广告和贬低竞争对手的广告。KFTC可以发出纠正命令、征收附加金（相关收入的最高2%），并将案件移交刑事追诉。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="位于世宗政府综合大楼的韩国公平交易委员会。" loading="lazy" />
+<figcaption>位于世宗政府综合大楼的韩国公平交易委员会。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **公正交易委员会指南：**
 
@@ -68,6 +74,11 @@ KCSC对在线广告内容行使权力。《电子商务消费者保护法》（�
 ### 法律框架
 
 **《FTC法》（15 U.S.C. Section 45）：** 第5条禁止"影响商业的不公平或欺骗性行为或做法"。FTC将广告解释为欺骗性的，如果它包含可能误导合理消费者的重大陈述或遗漏。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="华盛顿特区的美国联邦贸易委员会（FTC）总部（Apex大楼）。" loading="lazy" />
+<figcaption>华盛顿特区的美国联邦贸易委员会（FTC）总部（Apex大楼）。<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **商业言论学说：**
 
@@ -173,6 +184,11 @@ Regulation (EU) 2022/2065 (DSA)引入了对在线广告的重大新要求：
 ### 欧洲人权法院商业言论
 
 **Markt Intern Verlag v. Germany（申请号10572/83，1989年11月20日判决）：** 法院裁定商业表达属于第10条保护范围，但与政治或艺术表达相比，各国在监管方面享有更宽的裁量余地。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧盟委员会总部——布鲁塞尔贝尔莱蒙大楼。" loading="lazy" />
+<figcaption>欧盟委员会总部——布鲁塞尔贝尔莱蒙大楼。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Mouvement Raëlien Suisse v. Switzerland（申请号16354/06，大审判庭2012年7月13日判决）：** 大审判庭维持了瑞士拒绝允许一个宗教运动的海报广告，确认了商业广告限制的广泛裁量余地。
 

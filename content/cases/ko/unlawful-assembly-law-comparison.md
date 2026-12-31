@@ -4,7 +4,8 @@ name: "불법 집회: 다국가 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "헌법", "공공질서"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Korea_Candlelight_Protest_05.jpg/1280px-Korea_Candlelight_Protest_05.jpg"
+imageCredit: "Jirangmoon, <a href=\"https://commons.wikimedia.org/wiki/File:Korea_Candlelight_Protest_05.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Unlawful_assembly"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-11"
 
 **2008헌가25 (2009) -- 야간 집회 금지:** 헌법재판소는 구 집시법 제10조에 따른 자정부터 일출까지의 옥외 집회에 대한 포괄적 금지를 위헌으로 결정했다. 법원은 야간 집회가 높은 공공질서 우려를 야기할 수 있지만, 포괄적 금지는 비례성에 반하며 헌법 제21조의 집회의 자유를 침해한다고 판시했다. 법원은 2008년 미국산 쇠고기 수입 반대 촛불시위를 포함한 많은 중요한 민주적 시위가 필연적으로 야간 시간까지 연장되었음을 지적했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="서울의 헌법재판소. 2009년 야간 옥외집회 금지 조항에 대해 헌법불합치 결정을 내렸다." loading="lazy" />
+<figcaption>서울의 헌법재판소. 2009년 야간 옥외집회 금지 조항에 대해 헌법불합치 결정을 내렸다.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **2003헌바457 (2005) -- 국회 인근 완충 지대:** 헌법재판소는 국회의사당으로부터 100미터 이내의 집회 금지를 지지하면서, 그 제한이 외부의 물리적 압력 없이 입법 기능을 수행할 수 있도록 보장하는 정당한 목적에 기여한다고 판단했다. 그러나 법원은 이 제한이 입법 기능을 방해할 수 있는 집회에만 적용되도록 좁게 해석되어야 한다고 강조했다.
 
 ### 촛불시위와 민주적 시위
@@ -70,6 +76,11 @@ lastUpdated: "2026-03-11"
 ### 헌법 교리
 
 **DeJonge v. Oregon, 299 U.S. 353 (1937):** 대법원은 평화적 집회의 권리가 언론의 자유 및 출판의 자유와 동족이며 동등하게 기본적이라고 판시했다. 국가는 불법적 행위에도 관여한 단체가 소집한 평화적 집회에의 단순 참여를 범죄화할 수 없다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="미국 연방대법원. 수정헌법 제1조 판례로 불법집회 규제의 헌법적 한계를 정해 왔다." loading="lazy" />
+<figcaption>미국 연방대법원. 수정헌법 제1조 판례로 불법집회 규제의 헌법적 한계를 정해 왔다.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Brandenburg v. Ohio, 395 U.S. 444 (1969):** 법원은 정부가 폭력의 사용 또는 법 위반의 옹호를 처벌할 수 없다고 판시했으며, 다만 그러한 옹호가 임박한 불법 행위의 선동 또는 야기를 지향하고 그러한 행위를 선동하거나 야기할 가능성이 있는 경우는 예외로 했다. 이 기준은 사실상 참가자들의 발언 내용에 기반하여 집회를 불법으로 선언하는 정부의 능력을 제한한다.
 
@@ -104,6 +115,11 @@ lastUpdated: "2026-03-11"
 
 연방헌법재판소의 Brokdorf 결정은 독일법에서 집회권에 관한 기초적 판결이다. 이 사건은 Brokdorf 원자력 발전소 인근 반핵 시위에 대한 금지에서 비롯되었다. 법원은 다음과 같이 판시했다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/37/Demonstration_gegen_den_Bau_des_Kernkraftwerks_Brokdorf_%28Kiel_68.534%29.jpg" alt="브로크도르프 원자력발전소 건설 반대 시위. 1981년 브로크도르프 집회 금지가 브로크도르프 결정으로 이어졌다." loading="lazy" />
+<figcaption>브로크도르프 원자력발전소 건설 반대 시위. 1981년 브로크도르프 집회 금지가 브로크도르프 결정으로 이어졌다.<span class="credit">Magnussen, Friedrich (1914-1987), <a href="https://commons.wikimedia.org/wiki/File:Demonstration_gegen_den_Bau_des_Kernkraftwerks_Brokdorf_(Kiel_68.534).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 - 시위권은 단순한 개인적 권리가 아니라 민주적 참여에 필수적인 집단적 행사이다.
 - 국가는 평화적 집회를 단순히 용인할 뿐 아니라 보호할 의무가 있다.
 - 집회에 대한 제한은 단순한 의심이 아닌 위험의 구체적 증거에 기반해야 한다.
@@ -127,6 +143,11 @@ lastUpdated: "2026-03-11"
 
 Bannmeilengesetz는 연방의회와 특정 기타 헌법기관 주변에 제한 구역을 설정하며, 이 구역 내 집회는 특별 허가를 필요로 한다. 연방헌법재판소는 이러한 제한을 좁게 해석하여, Bannmeile 내의 모든 금지가 보호되는 기관의 기능에 대한 구체적 위협으로 정당화되어야 한다고 요구했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="베를린의 제국의회 의사당(연방의회). 주변에 집회 제한 구역(befriedeter Bezirk)이 설정되어 있다." loading="lazy" />
+<figcaption>베를린의 제국의회 의사당(연방의회). 주변에 집회 제한 구역(befriedeter Bezirk)이 설정되어 있다.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 극우 집회 논쟁
 
 독일법은 극우 집회, 특히 홀로코스트 기념지 인근에서의 집회에 관해 특별한 도전에 직면한다. Wunsiedel 결정(BVerfGE 124, 300, 2009)은 집회권과 국가사회주의 찬양 금지 사이의 긴장을 다루면서, 나치 정권을 찬양하는 데 기여하는 집회에 대한 제한을 지지했다. 형법 제130조 제4항은 피해자의 존엄성을 침해하는 방식으로 국가사회주의 통치를 공개적으로 찬양하여 공공 평화를 교란하는 것을 범죄화한다.
@@ -136,6 +157,11 @@ Bannmeilengesetz는 연방의회와 특정 기타 헌법기관 주변에 제한 
 ### 유럽인권재판소
 
 유럽인권협약 제11조는 평화적 집회의 자유에 대한 권리를 보호한다. 법원은 광범위한 판례를 발전시켜 왔다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소. 집회의 자유에 관한 협약 제11조를 적용한다." loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소. 집회의 자유에 관한 협약 제11조를 적용한다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Kudrevičius and Others v. Lithuania [대재판부] (신청 번호 37553/05, 2015):** 대재판부는 농민의 도로 봉쇄 시위가 상당한 혼란을 야기했음에도 제11조에 의해 보호된다고 판시했다. 법원은 시위 주최자에 대한 형사 유죄 판결이 비례적이지 않다고 판단하면서, 일정 정도의 혼란은 평화적 집회권의 행사에 내재적이라고 강조했다.
 

@@ -4,7 +4,8 @@ name: "サイケデリック補助療法規制：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "薬物政策"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4a/Psilocybe_semilanceata_6514.jpg"
+imageCredit: "Arp, <a href=\"https://commons.wikimedia.org/wiki/File:Psilocybe_semilanceata_6514.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Psychedelic_therapy"
 lastUpdated: "2026-03-16"
@@ -68,6 +69,11 @@ lastUpdated: "2026-03-16"
 ### FDAの画期的治療法指定
 
 FDAは2つのサイケデリック療法に画期的治療法指定――開発および審査プロセスを迅速化する指定――を付与した：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/FDA_Bldg_1_-_Exterior_With_Circle_%285161374950%29.jpg/1280px-FDA_Bldg_1_-_Exterior_With_Circle_%285161374950%29.jpg" alt="メリーランド州ホワイトオークの米国食品医薬品局(FDA)。" loading="lazy" />
+<figcaption>メリーランド州ホワイトオークの米国食品医薬品局(FDA)。<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:FDA_Bldg_1_-_Exterior_With_Circle_(5161374950).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 | 物質 | 適応症 | 指定年 | スポンサー |
 |------|--------|--------|------------|
@@ -158,6 +164,11 @@ Anlage III BtMG（処方可能）に分類されるケタミンは、治療抵�
 
 EUはサイケデリック物質に関する調和された政策を有していない。薬物の規制分類および刑事法は主に各国の権限に属するためである。しかし、いくつかのEUレベルのメカニズムが関連している：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Vivaldigebouw_2019.10.24_%281%29.jpg/1280px-Vivaldigebouw_2019.10.24_%281%29.jpg" alt="アムステルダムの欧州医薬品庁(EMA)本部。" loading="lazy" />
+<figcaption>アムステルダムの欧州医薬品庁(EMA)本部。<span class="credit">Ceescamel, <a href="https://commons.wikimedia.org/wiki/File:Vivaldigebouw_2019.10.24_(1).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **欧州医薬品庁（EMA）：** EMAはサイケデリック臨床試験を実施するスポンサーに科学的助言を提供しており、中央手続きを通じて提出されるサイケデリック療法の将来の市場承認申請を評価する。EMAは科学的会議を通じて治療的サイケデリック分野に関与し、治療環境を治療の不可欠な部分として含むサイケデリック補助療法の規制上の課題に関する検討事項を公表している。
 
 **EU臨床試験規則（536/2014）：** EU加盟国におけるサイケデリック臨床試験は、EU臨床試験情報システム（CTIS）を通じて提出されるこの規則のもとで実施される。CTRの多国間試験促進規定は、通常、大規模な複数施設試験を必要とするサイケデリック研究にとって特に重要である。
@@ -167,6 +178,11 @@ EUはサイケデリック物質に関する調和された政策を有してい
 ### ECtHRと薬物政策
 
 ECtHRは薬物政策に関して一般的に各国に広い評価の余地を付与してきた：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Pagnon v. France（Application No. 61087/16、2022年1月11日決定）：** 裁判所は、第9条（信教の自由）および第8条（私生活の尊重に対する権利）に基づくフランスのアヤワスカ（DMT含有）禁止に対する申立てを不受理と宣言し、申立人の権利への介入は公衆衛生および公共の安全の例外のもとで正当化されると判示した。裁判所は禁止が正当な目的を追求していることを認めたが、厳格な必要性分析は要求しなかった。
 

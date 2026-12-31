@@ -4,7 +4,8 @@ name: "軍民関係：グローバル・サウス法的比較"
 date: "2026-03-17"
 nationality: "グローバル・サウス"
 occupation: ["法的分析", "比較法", "安全保障法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Chinese_honor_guard_in_column_070322-F-0193C-014.JPEG/1280px-Chinese_honor_guard_in_column_070322-F-0193C-014.JPEG"
+imageCredit: "Staff Sgt. D. Myles Cullen (USAF), <a href=\"https://commons.wikimedia.org/wiki/File:Chinese_honor_guard_in_column_070322-F-0193C-014.JPEG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Civil%E2%80%93military_relations"
 lastUpdated: "2026-03-17"
@@ -107,6 +108,11 @@ PLAが党の軍隊としてのアイデンティティを持つことは、こ�
 
 ブラジルの軍政府（1964年～1985年）は、制度的軍政――決定は単一の独裁者ではなく軍上層部の集団によって下され、権力は5人の軍人大統領の間で統制された承継を通じて移転された――を特徴としていた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Deposi%C3%A7%C3%A3o_do_Governo_Jo%C3%A3o_Goulart_%E2%80%93_Golpe_de_1964_10.tif/lossy-page1-1280px-Deposi%C3%A7%C3%A3o_do_Governo_Jo%C3%A3o_Goulart_%E2%80%93_Golpe_de_1964_10.tif.jpg" alt="1964年にジョアン・グラール大統領を失脚させたクーデター時、街頭に展開した軍部隊" loading="lazy" />
+<figcaption>1964年にジョアン・グラール大統領を失脚させたクーデター時、街頭に展開した軍部隊<span class="credit">Milton, <a href="https://commons.wikimedia.org/wiki/File:Deposi%C3%A7%C3%A3o_do_Governo_Jo%C3%A3o_Goulart_%E2%80%93_Golpe_de_1964_10.tif">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **第142条と「調停権」論争：** 1988年憲法第142条は次のように規定する：「海軍、陸軍および空軍からなる軍は、恒久的かつ正規の国家機関であり、階層と規律に基づいて組織され、共和国大統領の最高権限の下に、祖国の防衛、立憲権力の保障（garantia dos poderes constitucionais）、およびこれらのいずれかの発議に基づく法と秩序のために存在する。」「立憲権力の保障」という文言は、一部の軍人や保守派によって、憲法上の危機に軍が介入する憲法的委任――帝政時代の「調停権」（poder moderador）の現代版――と解釈されてきた。STF（連邦最高裁判所）はADPF 519（2020年）においてこの解釈に取り組み、第142条は「調停的」軍事介入を認めておらず、軍は文民の憲法的権威に服するとの判断を示した。
 
 **国家真実委員会（Comissão Nacional da Verdade、CNV、2012年～2014年）：** 法律第12.528/2011号により設立されたCNVは、1946年～1988年の期間、特に軍事独裁政権（1964年～1985年）の間の人権侵害を調査した。CNVは434件の殺害・失踪を記録し、377人の加害者を特定し、1979年恩赦法（Lei de Anistia、法律第6.683/1979号）の廃止を勧告した。しかし、STFは先にADPF 153（2010年）において恩赦法を支持しており、この決定は米州人権裁判所の*Gomes Lund v. Brazil*（2010年）の判決と対照的である。同判決は、ブラジルの恩赦法が米州人権条約に違反すると判断した。
@@ -146,6 +152,11 @@ PLAが党の軍隊としてのアイデンティティを持つことは、こ�
 ### フィリピン：戒厳令の遺産と持続的な軍国主義
 
 フィリピン軍は、成功したクーデターによるものではないが、マルコス時代以降繰り返し政治に介入してきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Spirit_of_EDSA_Monument%2C_Makati_City%2C_Jul_2024.jpg/1280px-The_Spirit_of_EDSA_Monument%2C_Makati_City%2C_Jul_2024.jpg" alt="1986年のピープルパワー革命を記念するEDSA精神記念碑" loading="lazy" />
+<figcaption>1986年のピープルパワー革命を記念するEDSA精神記念碑<span class="credit">Ralff Nestor Nacor, <a href="https://commons.wikimedia.org/wiki/File:The_Spirit_of_EDSA_Monument,_Makati_City,_Jul_2024.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **マルコスの戒厳令（1972年～1981年/1986年）：** マルコス大統領は、共産主義者およびムスリム分離主義者の脅威を理由に、布告第1081号（1972年9月21日）により戒厳令を宣言した。最高裁判所は*Aquino v. Enrile* (G.R. No. L-35546, 1972)において当初、戒厳令宣言の審査を拒否した。戒厳令は1981年に名目上解除されたが、1973年憲法の修正第6号により大統領に立法権が付与され、権威主義的統治は継続した。
 

@@ -4,7 +4,8 @@ name: "Derecho de Representación y Mandato: Análisis Jurídico Comparado Inter
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Derecho Contractual", "Derecho Mercantil", "Derecho Civil"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg/1280px-Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg"
+imageCredit: "Kucharek, <a href=\"https://commons.wikimedia.org/wiki/File:Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Law_of_agency"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ El derecho de representación y mandato regula la relación jurídica en la que 
 ### Marco Jurídico
 
 El derecho de representación de Corea del Sur está codificado tanto en el Código Civil como en el Código de Comercio, siguiendo la tradición del derecho civil de distinguir entre la representación civil general y las formas específicas de representación comercial.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="La Corte Suprema de Corea en Seocho-gu, Seúl." loading="lazy" />
+<figcaption>La Corte Suprema de Corea en Seocho-gu, Seúl.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Código Civil (민법) -- Representación (대리):** Los Artículos 114-136 establecen el marco general para las relaciones de representación. El Artículo 114 establece que un acto jurídico realizado por un representante dentro del alcance de su autoridad en nombre del principal tiene efecto directamente para y contra el principal. El Artículo 115 establece que la validez del acto del agente no se ve afectada por la capacidad limitada del agente, reflejando el principio de que es la esfera jurídica del principal la que se ve afectada. El Artículo 116 aborda la cuestión del conocimiento o la conducta dolosa del agente, estableciendo que el principal es afectado por el conocimiento o la negligencia del agente en la realización del acto autorizado.
 
@@ -128,6 +134,11 @@ La Section 181 del BGB prohíbe la autocontratación por parte de los agentes: u
 ### Directiva de Agentes Comerciales 86/653/CEE
 
 La Directiva 86/653/CEE del Consejo de 18 de diciembre de 1986, relativa a la coordinación de los derechos de los Estados miembros en lo referente a los agentes comerciales independientes, es el principal instrumento de la UE sobre derecho de representación. La Directiva armoniza los derechos y obligaciones de los agentes comerciales y sus principales en toda la UE.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="El Tribunal de Justicia de la Unión Europea en Luxemburgo." loading="lazy" />
+<figcaption>El Tribunal de Justicia de la Unión Europea en Luxemburgo.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Ámbito (Artículo 1):** La Directiva se aplica a los intermediarios autónomos que tienen autoridad continua para negociar o concluir la venta o compra de bienes en nombre de sus principales. No se aplica a agentes cuyas actividades no son remuneradas, agentes comerciales que operan en bolsas o mercados de materias primas, ni a agentes de la Corona.
 

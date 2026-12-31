@@ -4,7 +4,8 @@ name: "해양법: 교차 관할권 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["국제법", "해사법", "환경법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/07/Hamburg.IntSeegerichtshof.Elbseite.wmt.jpg"
+imageCredit: "Wmeinhart, <a href=\"https://commons.wikimedia.org/wiki/File:Hamburg.IntSeegerichtshof.Elbseite.wmt.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/United_Nations_Convention_on_the_Law_of_the_Sea"
 lastUpdated: "2026-03-11"
@@ -65,6 +66,11 @@ lastUpdated: "2026-03-11"
 
 **외측대륙붕법(OCSLA, 43 U.S.C. Section 1331 et seq.):** 주 수역 밖의 수몰 토지에 대한 연방 관할권을 확립하고 외측대륙붕의 광물자원 개발을 규율한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Exxon_Valdez_Cleanup.jpg/1280px-Exxon_Valdez_Cleanup.jpg" alt="1990년 유류오염법 제정의 계기가 된 1989년 엑슨 발데즈호 기름 유출 방제 작업" loading="lazy" />
+<figcaption>1990년 유류오염법 제정의 계기가 된 1989년 엑슨 발데즈호 기름 유출 방제 작업.<span class="credit">PH2 POCHE, <a href="https://commons.wikimedia.org/wiki/File:Exxon_Valdez_Cleanup.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **매그너슨-스티븐스 수산보존관리법(16 U.S.C. Section 1801 et seq.):** 미국 EEZ 내 수산 관리의 체계를 확립하며, NOAA가 지역 수산관리위원회를 통해 관리한다.
 
 **1990년 유류오염법(OPA, 33 U.S.C. Section 2701 et seq.):** 엑손 발데즈 유출 사고 이후 제정되어, 유류 오염에 대한 책임, 보상, 예방 요건을 확립한다.
@@ -91,6 +97,11 @@ ICJ의 북해대륙붕 사건 판결(독일연방공화국 대 덴마크; 독일
 ### 해상 재생에너지
 
 독일은 해양법에 중요한 함의를 갖는 해상 풍력 에너지 규제의 세계적 선두주자가 되었다. 해양시설법(Seeanlagengesetz)과 해상풍력에너지법(Windenergie-auf-See-Gesetz, WindSeeG, 2017)은 독일 EEZ 내 해상 풍력 발전소의 건설과 운영을 규율한다. 독일의 2023년 해상 풍력 에너지 전략은 2030년까지 30GW, 2045년까지 70GW의 설치 용량을 목표로 하며, 해양 수역의 광범위한 공간 계획을 요구한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Nordsee_One_Offshore_Windpark.jpg/1280px-Nordsee_One_Offshore_Windpark.jpg" alt="독일 배타적 경제수역의 노르트제 원(Nordsee One) 해상풍력단지" loading="lazy" />
+<figcaption>독일 배타적 경제수역의 노르트제 원(Nordsee One) 해상풍력단지.<span class="credit">Capmat007, <a href="https://commons.wikimedia.org/wiki/File:Nordsee_One_Offshore_Windpark.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 환경 보호
 
@@ -124,6 +135,11 @@ UNCLOS 제XV부에 따라 설립되고 독일 함부르크에 본부를 둔 국�
 ### Philippines v. China(2016)
 
 남중국해 중재(Philippines v. China, PCA Case No. 2013-19, 2016년 7월 12일 판정)에서의 부속서 VII 중재재판소 판정은 가장 중요한 해양법 판결 중 하나였다. 중재재판소는 구단선 내에서의 역사적 권리에 대한 중국의 주장이 UNCLOS에 따른 법적 근거가 없으며, 스프래틀리 군도의 특정 지형은 제121조(3)에 따라 EEZ나 대륙붕 권원이 없고, 중국이 필리핀 EEZ 내에서의 주권적 권리를 침해했다고 판결했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Peace_Palace_The_Hague.jpg/1280px-Peace_Palace_The_Hague.jpg" alt="남중국해 중재 사건을 다룬 상설중재재판소가 있는 헤이그 평화궁" loading="lazy" />
+<figcaption>남중국해 중재 사건을 다룬 상설중재재판소가 있는 헤이그 평화궁.<span class="credit">Iamthestig, <a href="https://commons.wikimedia.org/wiki/File:Peace_Palace_The_Hague.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### EU 해양전략기본지침
 

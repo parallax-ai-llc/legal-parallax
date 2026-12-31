@@ -4,7 +4,8 @@ name: "紛争鉱物規制：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "天然資源法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Can10.jpg/1280px-Can10.jpg"
+imageCredit: "Dit33, <a href=\"https://commons.wikimedia.org/wiki/File:Can10.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Conflict_resource"
 lastUpdated: "2026-03-16"
@@ -36,6 +37,11 @@ lastUpdated: "2026-03-16"
 ### グローバルサプライチェーンを通じたエクスポージャー
 
 韓国は、その支配的な電子機器・半導体産業を通じて、世界最大の3TG鉱物消費国の一つである。紛争鉱物サプライチェーンへの重大なエクスポージャーを有する主な韓国企業は以下のとおりである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Tantal-P1100196c.jpg" alt="さまざまな形状のタンタル電解コンデンサ" loading="lazy" />
+<figcaption>タンタルコンデンサは、韓国の輸出を牽引する電子・半導体製品に使われる代表的な3TG部品である。<span class="credit">Elcap, Jens Both, <a href="https://commons.wikimedia.org/wiki/File:Tantal-P1100196c.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | 企業 | セクター | 3TGとの関連性 |
 |------|----------|---------------|
@@ -70,6 +76,11 @@ KRXはサステナビリティ情報開示要件を上場規則に組み込ん�
 ### Dodd-Frank法第1502条（15 U.S.C. Section 78m(p)）
 
 第1502条は、紛争鉱物が「機能性または生産に不可欠」である製品を製造または製造委託するすべてのSEC報告企業（発行者）に対し、以下を要求している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg/1280px-Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg" alt="ワシントンD.C.の米国証券取引委員会本部のガラス張りの外観" loading="lazy" />
+<figcaption>発行会社は1502条に基づき証券取引委員会（SEC）に報告し、SECは2012年に規則13p-1とForm SDでこれを実施した。<span class="credit">David (Flickr user: dbking), <a href="https://commons.wikimedia.org/wiki/File:Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters,_Washington,_D.C.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 1. **合理的な原産国調査（RCOI）：** 紛争鉱物がDRCまたは隣接国を原産地とするか、またはリサイクルもしくはスクラップ由来であるかを判断するための合理的な調査を実施すること
 2. **デューデリジェンス：** RCOIにより鉱物がリサイクル/スクラップ由来であること、または対象国を原産地としないことが確認できない場合、国際的に認知されたデューデリジェンス枠組み（事実上OECDガイダンス）に適合した原産地およびサプライチェーンに関するデューデリジェンスを実施すること
@@ -150,6 +161,11 @@ BGRの監視アプローチは以下を含む。
 ### BGR分析フィンガープリンティング
 
 ドイツは、BGRの分析フィンガープリント（AFP）手法を通じて紛争鉱物の追跡可能性に独自の貢献をしている。この手法は、地球化学的および鉱物学的分析を用いて鉱物サンプルの地理的原産地を特定するものである。この科学的手法は、書類ベースのデューデリジェンスを補完する法科学レベルの鉱物出所検証を提供している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Geozentrum_Hannover.jpg/1280px-Geozentrum_Hannover.jpg" alt="連邦地球科学天然資源研究所（BGR）が置かれるハノーファーのゲオツェントルム" loading="lazy" />
+<figcaption>ハノーファーのゲオツェントルムに置かれるBGRは、規則2017/821に基づくドイツの所管当局であり、分析的指紋（AFP）法を開発した。<span class="credit">Gerd Fahrenhorst, <a href="https://commons.wikimedia.org/wiki/File:Geozentrum_Hannover.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### LkSGとの統合
 
@@ -247,6 +263,11 @@ EUの世界的なCAHRAアプローチは、Dodd-Frankの「DRC＋9カ国」の�
 ### 技術と追跡可能性
 
 すべての法域が、複雑な多層サプライチェーンを通じた鉱物追跡可能性の技術的課題に取り組んでいる。ブロックチェーンベースの追跡可能性システム、採掘現場でのバッグアンドタグプログラム、分析フィンガープリンティング（BGRのAFP手法）、および統合された業界データベース（RMIの責任ある鉱物保証プロセス）がすべて導入されているが、完全な確実性をもってエンドツーエンドの追跡可能性を提供する単一の技術は存在しない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/SRSG_visits_coltan_mine_in_Rubaya_%2813406579753%29.jpg" alt="2014年、北キヴ州ルバヤ近郊のルウォウォ・コルタン鉱山" loading="lazy" />
+<figcaption>地域の認証基準に基づき検証された鉱山の一つである北キヴ州ルバヤ近郊のルウォウォ・コルタン鉱山（2014年の国連訪問時）。<span class="credit">MONUSCO Photos, <a href="https://commons.wikimedia.org/wiki/File:SRSG_visits_coltan_mine_in_Rubaya_(13406579753).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## 年表
 

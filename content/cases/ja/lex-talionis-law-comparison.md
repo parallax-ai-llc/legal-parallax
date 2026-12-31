@@ -4,7 +4,8 @@ name: "同害報復法：歴史的法的比較"
 date: "2026-03-16"
 nationality: "歴史"
 occupation: ["法制史", "比較法", "法哲学"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG"
+imageCredit: "Mbzt, <a href=\"https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eye_for_an_eye"
 lastUpdated: "2026-03-16"
@@ -13,6 +14,11 @@ lastUpdated: "2026-03-16"
 ## 概要
 
 同害報復法（lex talionis）――刑罰が加害の種類と程度に応じて対応するという報復的正義の原則――は、人類の歴史において最も古くかつ最も広く見られる法原則のひとつである。「目には目を、歯には歯を」という言い回しは、ハンムラビ法典（紀元前約1754年、特に第196条～第199条）、ヘブライ聖書（出エジプト記21:23-25、レビ記24:19-20、申命記19:21）、そして事実上すべての古代法伝統において独立して現れている。しかし、この原則の見かけの単純さは深い複雑さを隠している。同害報復法は文字通り適用されたことがあるのか、それとも主に金銭賠償の比例性の尺度として機能したのか。異なる文明はどのように報復への衝動と社会的平和の実際的要請のバランスをとったのか。メソポタミア法典は、同害報復法が社会的平等者間では文字通り適用される一方、階級を超えた傷害には金銭賠償に移行する精緻な制度を明らかにしている。聖書の法はラビ伝統（タルムード、バヴァ・カマ83b-84a）により、常に比喩的に意図されていた――身体的報復ではなく金銭賠償（mammon）を要求する――と解釈されてきた。イスラム法学は被害者の家族に同等の報復、金銭賠償、または赦免の選択を与える精緻なqisas（قصاص、報復）およびdiyah（دية、血の代償金）の制度を発展させた。ローマ法は概ね文字通りの同害報復を拒否し、固定的な金銭罰（poena）を採用し、十二表法（紀元前450年）は初期の過渡段階を示している。コモンロー伝統は暴力的な自力救済および血の復讐から、アングロ・サクソンのwergild（人命金）制度を経て、王権による刑事司法の独占へと独自の軌跡をたどった。儒教の社会調和と法家の抑止への強調により形成された東アジアの法伝統は、比例的刑罰に対する独特のアプローチを発展させた。同害報復法の歴史は究極的には刑事司法そのものの歴史である。すなわち、私的復讐から公的訴追への、身体的報復から金銭賠償への、そして応報的モデルから更生的・修復的正義モデルへの、長く、不均等で、なお不完全な移行の歴史である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Milkau_Oberer_Teil_der_Stele_mit_dem_Text_von_Hammurapis_Gesetzescode_369-2.jpg" alt="ハンムラビ法典碑の上部。シャマシュ神の前に立つ王が刻まれ、第196〜199条が「目には目を」を定める" loading="lazy" />
+<figcaption>ハンムラビ法典碑の上部。シャマシュ神の前に立つ王が刻まれ、第196〜199条が「目には目を」を定める。<span class="credit">Luestling, <a href="https://commons.wikimedia.org/wiki/File:Milkau_Oberer_Teil_der_Stele_mit_dem_Text_von_Hammurapis_Gesetzescode_369-2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 比較表
 
@@ -38,6 +44,11 @@ lastUpdated: "2026-03-16"
 ### ローマ法：同害報復から金銭罰へ
 
 ローマ法は、文字通りの同害報復から金銭賠償への最も明確に文書化された移行を提供する。ローマの最古の成文法である十二表法（Lex Duodecim Tabularum、紀元前約450年）には、明示的な同害報復規定が含まれていた。第VIII表は以下のように規定した：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/37/Loix_des_Douze_Tables.jpg" alt="ローマ最古の成文法である十二表法(紀元前450年頃)を描いた18世紀の版画" loading="lazy" />
+<figcaption>ローマ最古の成文法である十二表法(紀元前450年頃)を描いた18世紀の版画。<span class="credit">Drawing by Silvestre David Mirys (1742-1810). Engraved by Claude-Nicolas Malapeau (1755…, <a href="https://commons.wikimedia.org/wiki/File:Loix_des_Douze_Tables.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 - **VIII.2**：「人が他人の肢体を損壊したときは、和解しない限り、同害報復をなすべし」（si membrum rupsit, ni cum eo pacit, talio esto）。
 - **VIII.3**：「人が自由人の骨を手または棍棒で折ったときは、300アスを支払うべし；奴隷の場合は150アスを支払うべし」。
@@ -113,6 +124,11 @@ qisasはサウジアラビア、イラン、パキスタン、イエメンを含
 
 中世ヨーロッパ法を形成したゲルマンの法的伝統は、同害報復的および賠償的原則に深く根ざしていた。血の復讐（Fehde）は受容された制度であった。殺害または重大な傷害は、被害者の親族集団に加害者またはその親族に対する報復の権利を与えた。しかし、ゲルマン法典（leges barbarorum）は復讐の破壊的可能性を抑制するための精緻な金銭賠償制度を発展させた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Lex_Salica_Wandalgarius_03.jpg/1280px-Lex_Salica_Wandalgarius_03.jpg" alt="血讐に代えて人命金(ヴェルギルト)を定めたサリカ法典(ヴァンダルガリウス写本、793年)の一葉" loading="lazy" />
+<figcaption>血讐に代えて人命金(ヴェルギルト)を定めたサリカ法典(ヴァンダルガリウス写本、793年)の一葉。<span class="credit">Abbey library of St. Gallen, <a href="https://commons.wikimedia.org/wiki/File:Lex_Salica_Wandalgarius_03.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 アングロ・サクソンのwergild（wer-geld、「人命金」）制度は、社会的階級に基づいてすべての人に金銭的価値を割り当てた：
 
 - 国王：30,000トリムサス（金貨）
@@ -140,6 +156,11 @@ qisasはサウジアラビア、イラン、パキスタン、イエメンを含
 
 啓蒙思想は同害報復法を文字通りの報復の原則から抽象的な比例性の原則へと変容させた。チェーザレ・ベッカリーア（1738年-1794年）は『犯罪と刑罰について』（*Dei Delitti e delle Pene*、1764年）において、刑罰は犯罪によって引き起こされる社会的害悪に比例し、適用において確実であり、抑止に必要な以上に厳しくあるべきではないと論じた。ベッカリーアは文字通りの同害報復と既存の刑罰実務の不均衡な残虐さの双方を明確に拒否し、代わりに段階的で予測可能な刑罰を主張した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Cesare_Beccaria.jpg" alt="『犯罪と刑罰』(1764年)で刑罰の均衡を説いたチェーザレ・ベッカリーア" loading="lazy" />
+<figcaption>『犯罪と刑罰』(1764年)で刑罰の均衡を説いたチェーザレ・ベッカリーア。<span class="credit">Eliseo Sala, <a href="https://commons.wikimedia.org/wiki/File:Cesare_Beccaria.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 対照的に、イマヌエル・カント（1724年-1804年）は『道徳の形而上学』（1797年）において、精緻な同害報復の擁護を展開した。カントにとって、報復原則（ius talionis）は正義に従って刑罰を「質においても量においても」決定する唯一の原則である。殺人者は死ななければならないとカントは論じた。なぜなら死のみが殺人の犯罪に比例するからである――それ以下のものは犯罪をそれにふさわしい深刻さをもって扱うことに失敗するであろう。しかし、カントが理解した同害報復は粗雑な身体的対応ではなく、道徳的同等性の原則であった。刑罰は加害者が被害者に加えた損害と道徳的重さにおいて同等の害を加害者に与えなければならない。
 
 ### 残虐刑の廃止
@@ -149,6 +170,11 @@ qisasはサウジアラビア、イラン、パキスタン、イエメンを含
 ### ジェレミー・ベンサムの功利主義的批判
 
 ジェレミー・ベンサム（1748年-1832年）は同害報復法に壊滅的な功利主義的批判を加えた。『刑罰の原理』（1830年）および『道徳と立法の原理序説』（1789年）において、ベンサムは刑罰はそれが与える苦痛よりも大きな苦痛を防止する限りにおいてのみ正当化されると論じた。文字通りの同害報復はこのテストに失敗する。それは実際に将来の犯罪を防止するかどうかにかかわらず苦痛を与える。ベンサムは代わりに、快楽と苦痛の「幸福計算」によって測定される抑止効果に応じて調整された刑罰を主張した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c8/Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg" alt="ヘンリー・ウィリアム・ピカーズギルによるジェレミー・ベンサムの肖像" loading="lazy" />
+<figcaption>ヘンリー・ウィリアム・ピカーズギルによるジェレミー・ベンサムの肖像。<span class="credit">Henry William Pickersgill, <a href="https://commons.wikimedia.org/wiki/File:Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## コモンロー伝統
 

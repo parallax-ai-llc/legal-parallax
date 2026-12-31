@@ -4,7 +4,8 @@ name: "选举舞弊：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "选举法", "宪法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Election_MG_3455.JPG/1280px-Election_MG_3455.JPG"
+imageCredit: "Rama, <a href=\"https://commons.wikimedia.org/wiki/File:Election_MG_3455.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en\">CC BY-SA 2.0 fr</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Electoral_fraud"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ lastUpdated: "2026-03-11"
 
 中央选举管理委员会作为拥有准司法权力的独立宪法机关运作。其工作人员可以制止违规行为、发出警告或纠正命令，并向检察机关提起刑事指控。中央选举管理委员会在中央、广域市/道和区三级均设有选举监察组，并运营实时选举监控系统。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Republic_of_Korea_National_Election_Commission_1.jpg/1280px-Republic_of_Korea_National_Election_Commission_1.jpg" alt="位于果川的韩国中央选举管理委员会大楼。" loading="lazy" />
+<figcaption>位于果川的韩国中央选举管理委员会大楼。<span class="credit">최광모, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_National_Election_Commission_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 法律框架
@@ -120,6 +126,11 @@ lastUpdated: "2026-03-11"
 
 德国通过《刑法典》（StGB）中的专门刑事条款集来处理选举舞弊问题，辅以《联邦选举法》（Bundeswahlgesetz, BWahlG）和《欧洲选举法》（Europawahlgesetz, EuWG）。相关刑事条款见于StGB第107条至第108d条，位于"针对宪法机关和选举的犯罪"（Straftaten gegen Verfassungsorgane sowie bei Wahlen und Abstimmungen）章节。这些条款保护联邦、州（Land）和地方选举以及欧洲议会选举的公正性。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="德国联邦议院所在地——柏林国会大厦。" loading="lazy" />
+<figcaption>德国联邦议院所在地——柏林国会大厦。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 主要犯罪与处罚
 
 **破坏选举（第107条StGB）：** 以暴力、暴力威胁或诡计（List）非法阻止或破坏选举或其结果确定的，处最高5年监禁或罚金。未遂可罚。
@@ -167,6 +178,11 @@ lastUpdated: "2026-03-11"
 ### 标志性欧洲人权法院案件
 
 **Mathieu-Mohin and Clerfayt v. Belgium (1987)：** 法院确立了解释第一议定书第3条的基础框架，裁定该条款保障个人权利——包括投票权和参选权——且限制必须与正当目的相称。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权大楼。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Hirst v. United Kingdom (No. 2) [GC] (2005)：** 大审判庭裁定英国对囚犯投票的全面禁令违反了第一议定书第3条。法院裁定，对所有已定罪囚犯不论其犯罪的性质或严重程度一概自动剥夺选举权，与公约不相容。该案确立了选举权限制必须具有比例性和个别化。
 

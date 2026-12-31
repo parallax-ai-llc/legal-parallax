@@ -4,7 +4,8 @@ name: "Brandstiftung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Strafrecht", "Eigentumsdelikte", "Öffentliche Sicherheit"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Sungnyemun_restored.jpg/1280px-Sungnyemun_restored.jpg"
+imageCredit: "Mark Froelich, <a href=\"https://commons.wikimedia.org/wiki/File:Sungnyemun_restored.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arson"
 lastUpdated: "2026-03-11"
@@ -28,6 +29,11 @@ Brandstiftung -- das vorsätzliche Inbrandsetzen von Eigentum -- wird in allen g
 ### Rechtlicher Rahmen
 
 Brandstiftung wird durch Kapitel XIII des koreanischen Strafgesetzbuchs ("Brandstiftungsdelikte und durch Fahrlässigkeit verursachte Brände") geregelt, das die Artikel 164 bis 176 umfasst. Die Schwere der Strafe wird in erster Linie durch die Art und den Belegungsstatus des in Brand gesetzten Eigentums bestimmt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Namdaemun_2008_fire-01.jpg/1280px-Namdaemun_2008_fire-01.jpg" alt="Sungnyemun am Morgen nach der Brandstiftung vom 10. Februar 2008, die den Großteil des hölzernen Torhauses zerstörte." loading="lazy" />
+<figcaption>Sungnyemun am Morgen nach der Brandstiftung vom 10. Februar 2008, die den Großteil des hölzernen Torhauses zerstörte.<span class="credit">hojusaram, <a href="https://commons.wikimedia.org/wiki/File:Namdaemun_2008_fire-01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 | Artikel | Straftat | Strafe |
 |---------|----------|--------|
@@ -110,6 +116,11 @@ Die meisten Bundesstaaten klassifizieren Brandstiftung nach Graden, obwohl spezi
 
 Das deutsche Brandstiftungsrecht ist in Kapitel Achtundzwanzig des Strafgesetzbuchs (StGB), §§ 306 bis 306f, kodifiziert. Die Struktur spiegelt ein sorgfältig abgestuftes System wider, das von Eigentumsdelikten zu lebensgefährdenden Delikten übergeht.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Der Bundesgerichtshof in Karlsruhe, Deutschlands oberstes Gericht in Zivil- und Strafsachen." loading="lazy" />
+<figcaption>Der Bundesgerichtshof in Karlsruhe, Deutschlands oberstes Gericht in Zivil- und Strafsachen.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 #### § 306 -- Brandstiftung
 
 Wer eines der nachstehenden fremden Sachen in Brand setzt oder durch eine Brandlegung ganz oder teilweise zerstört, wird mit Freiheitsstrafe von 1 bis 10 Jahren bestraft:
@@ -180,6 +191,11 @@ Freiheitsstrafe von 1 bis 10 Jahren für das Schaffen einer Brandanfälligkeit e
 ### Europäische Menschenrechtskonvention
 
 Die EMRK enthält keine spezifische Bestimmung, die Brandstiftung kriminalisiert. Stattdessen behandelt das Gericht Brandstiftung durch das Prisma positiver Verpflichtungen, die sich aus materiellen Konventionsrechten ableiten.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 #### Artikel 2 -- Recht auf Leben
 

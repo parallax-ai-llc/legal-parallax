@@ -4,7 +4,8 @@ name: "동해보복법(Lex Talionis): 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사적"
 occupation: ["법제사", "비교법", "법철학"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG"
+imageCredit: "Mbzt, <a href=\"https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eye_for_an_eye"
 lastUpdated: "2026-03-16"
@@ -13,6 +14,11 @@ lastUpdated: "2026-03-16"
 ## 요약
 
 동해보복법(Lex talionis) -- 형벌이 가해진 손해와 종류 및 정도에서 상응하는 보복적 정의의 원칙 -- 은 인류 역사에서 가장 오래되고 광범위하게 퍼진 법적 원칙 중 하나이다. "눈에는 눈, 이에는 이"라는 문구는 함무라비 법전(기원전 약 1754년, 특히 제196-199조), 히브리 성경(출애굽기 21:23-25, 레위기 24:19-20, 신명기 19:21), 그리고 사실상 모든 고대 법 전통에서 다양한 형태로 독립적으로 나타난다. 그러나 이 원칙의 표면적 단순함은 심오한 복잡성을 감추고 있다: 동해보복법은 문자 그대로 적용된 적이 있는가, 아니면 주로 금전 배상을 위한 비례성의 척도로 기능했는가? 서로 다른 문명은 보복에 대한 충동과 사회적 평화의 실질적 요구를 어떻게 균형 잡았는가? 메소포타미아 법전은 동등한 사회적 지위 간에는 동해보복법이 문자적으로 적용되지만 계급 간 손해에 대해서는 금전 배상으로 등급화되는 정교한 체계를 보여준다. 성경법은 랍비 전통(탈무드, Bava Kamma 83b-84a)에 의해 항상 비유적으로 의도되었던 것으로 해석되어 왔다 -- 신체적 보복이 아닌 금전 배상(마몬)을 요구한다. 이슬람 법학은 키사스(قصاص, 보복)와 디야(دية, 혈액대금)의 정교한 체계를 발전시켜, 피해자의 가족에게 동등한 보복, 금전 배상, 또는 용서 중 선택권을 부여했다. 로마법은 고정 금전 형벌(poena)을 선호하여 문자적 동해보복을 대체로 거부했으며, 십이표법(기원전 450년)은 초기 과도기를 대표한다. 보통법 전통은 폭력적 자조와 혈족복수로부터 앵글로색슨의 베르길트(인가, man-price) 체계를 거쳐 왕실의 형사 사법 독점에 이르는 고유한 궤적을 발전시켰다. 유교적 사회 조화 강조와 법가적 억제 강조에 의해 형성된 동아시아 법 전통은 비례적 형벌에 대한 독특한 접근법을 발전시켰다. 동해보복법의 역사는 궁극적으로 형사 사법 그 자체의 역사이다: 사적 복수에서 공적 기소로, 신체적 보복에서 금전 배상으로, 응보적 모델에서 교화적 및 회복적 정의 모델로의 길고, 불균등하며, 아직 완결되지 않은 전환이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Milkau_Oberer_Teil_der_Stele_mit_dem_Text_von_Hammurapis_Gesetzescode_369-2.jpg" alt="함무라비 법전 비석 윗부분. 샤마시 신 앞에 선 왕이 새겨져 있으며 제196~199조가 &quot;눈에는 눈&quot;을 정한다" loading="lazy" />
+<figcaption>함무라비 법전 비석 윗부분. 샤마시 신 앞에 선 왕이 새겨져 있으며 제196~199조가 &quot;눈에는 눈&quot;을 정한다.<span class="credit">Luestling, <a href="https://commons.wikimedia.org/wiki/File:Milkau_Oberer_Teil_der_Stele_mit_dem_Text_von_Hammurapis_Gesetzescode_369-2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 비교표
 
@@ -42,6 +48,11 @@ lastUpdated: "2026-03-16"
 - **VIII.2**: "만약 어떤 사람이 다른 사람의 지체를 손상시킨 경우, 합의하지 않는 한 동종보복(talio esto)에 처한다" (si membrum rupsit, ni cum eo pacit, talio esto).
 - **VIII.3**: "만약 어떤 사람이 자유인의 뼈를 손이나 몽둥이로 부러뜨린 경우 300아스를, 노예의 것이면 150아스를 지급하라."
 - **VIII.4**: "만약 어떤 사람이 단순 폭행을 가한 경우 25아스를 지급하라."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/37/Loix_des_Douze_Tables.jpg" alt="로마 최초의 성문법인 12표법(기원전 450년경)을 묘사한 18세기 판화" loading="lazy" />
+<figcaption>로마 최초의 성문법인 12표법(기원전 450년경)을 묘사한 18세기 판화.<span class="credit">Drawing by Silvestre David Mirys (1742-1810). Engraved by Claude-Nicolas Malapeau (1755…, <a href="https://commons.wikimedia.org/wiki/File:Loix_des_Douze_Tables.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 이 체계는 여러 중요한 특징을 보여준다: 동해보복은 가장 심각한 손해(membrum ruptum, 지체 손상)에만 적용되었고, 덜 심각한 손해(os fractum, 골절; iniuria, 단순 폭행)에는 고정 금전 형벌이 부과되었으며, 동해보복 사건에서조차 당사자는 합의(pacit)로 해결할 수 있었는데, 이는 금전 배상이 통상적 결과였음을 시사한다.
 
@@ -113,6 +124,11 @@ lastUpdated: "2026-03-16"
 
 중세 유럽법을 형성한 게르만 법 전통은 동해보복적이고 배상적인 원칙에 깊이 뿌리박고 있었다. 혈족복수(Fehde)는 수용된 제도였다: 살인이나 심각한 손해는 피해자의 친족 집단에게 가해자 또는 가해자의 친족에 대한 보복 자격을 부여했다. 그러나 게르만 법전(leges barbarorum)은 복수의 파괴적 잠재력을 억제하기 위해 정교한 금전 배상 체계를 발전시켰다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Lex_Salica_Wandalgarius_03.jpg/1280px-Lex_Salica_Wandalgarius_03.jpg" alt="혈족 복수 대신 배상금(베르길트)을 정한 살리카 법전(반달가리우스 사본, 793년)의 한 면" loading="lazy" />
+<figcaption>혈족 복수 대신 배상금(베르길트)을 정한 살리카 법전(반달가리우스 사본, 793년)의 한 면.<span class="credit">Abbey library of St. Gallen, <a href="https://commons.wikimedia.org/wiki/File:Lex_Salica_Wandalgarius_03.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 앵글로색슨의 베르길트(wer-geld, "인가") 체계는 사회적 지위에 따라 모든 사람에게 금전적 가치를 부여했다:
 
 - 왕: 30,000 트림사스(금화)
@@ -140,6 +156,11 @@ lastUpdated: "2026-03-16"
 
 계몽주의는 동해보복법을 문자적 보복 원칙에서 추상적 비례성 원칙으로 변환시켰다. 체사레 베카리아(1738-1794)는 *범죄와 형벌에 관하여*(Dei Delitti e delle Pene, 1764)에서 형벌은 범죄에 의해 야기된 사회적 해악에 비례해야 하고, 적용에서 확실해야 하며, 억제에 필요한 것 이상으로 가혹하지 않아야 한다고 주장했다. 베카리아는 문자적 동해보복과 기존 형벌 관행의 불비례적 잔혹함 모두를 명시적으로 거부하며, 대신 등급화되고 예측 가능한 형벌을 옹호했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Cesare_Beccaria.jpg" alt="『범죄와 형벌』(1764)에서 비례적 형벌을 주장한 체사레 베카리아" loading="lazy" />
+<figcaption>『범죄와 형벌』(1764)에서 비례적 형벌을 주장한 체사레 베카리아.<span class="credit">Eliseo Sala, <a href="https://commons.wikimedia.org/wiki/File:Cesare_Beccaria.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 이마누엘 칸트(1724-1804)는 반대로 *도덕 형이상학*(1797)에서 정교화된 형태의 동해보복을 옹호했다. 칸트에게 응보 원칙(ius talionis)은 정의에 따라 형벌을 "질과 양 모두에서" 결정하는 유일한 원칙이다. 살인자는 죽어야 한다고 칸트는 주장했는데, 오직 죽음만이 살인의 범죄에 비례하기 때문이다 -- 그보다 가벼운 것은 범죄를 마땅한 심각성으로 대우하지 못하는 것이다. 그러나 칸트는 동해보복을 조야한 물리적 대응이 아닌 도덕적 동등성의 원칙으로 이해했다: 형벌은 가해자가 피해자에게 가한 것과 도덕적 무게에서 동등한 해악을 가해자에게 가해야 한다.
 
 ### 잔혹한 형벌의 폐지
@@ -149,6 +170,11 @@ lastUpdated: "2026-03-16"
 ### 제러미 벤담의 공리주의적 비판
 
 제러미 벤담(1748-1832)은 동해보복법을 파괴적인 공리주의적 비판에 노출시켰다. *형벌의 근거*(1830)와 *도덕 및 입법의 원리 서론*(1789)에서 벤담은 형벌은 그것이 가하는 것보다 더 큰 고통을 방지하는 한에서만 정당화된다고 주장했다. 문자적 동해보복은 이 기준에 실패한다: 실제로 미래의 범죄를 방지하는지 여부와 관계없이 고통을 가한다. 벤담은 대신 쾌락과 고통의 "행복 계산"에 의해 측정되는 억제 효과에 맞추어 조정된 형벌을 옹호했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c8/Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg" alt="헨리 윌리엄 피커스길이 그린 제러미 벤담의 초상" loading="lazy" />
+<figcaption>헨리 윌리엄 피커스길이 그린 제러미 벤담의 초상.<span class="credit">Henry William Pickersgill, <a href="https://commons.wikimedia.org/wiki/File:Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 보통법 전통
 

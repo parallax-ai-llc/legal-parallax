@@ -4,7 +4,8 @@ name: "受教育权：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "教育权利"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/National_Higher_Education_Entrance_Examination_NK.JPG/1280px-National_Higher_Education_Entrance_Examination_NK.JPG"
+imageCredit: "Honeyhuyue, <a href=\"https://commons.wikimedia.org/wiki/File:National_Higher_Education_Entrance_Examination_NK.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_education"
 lastUpdated: "2026-03-17"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-17"
 
 全国普通高等学校招生统一考试（高考），每年6月举行，为期两至四天，是进入高等教育的主要途径，也是世界上影响最深远的考试之一，2024年约有1,291万考生参加。高考实行省级配额制度，每所大学向不同省份分配录取名额，造成了显著的区域差异。北京和上海的考生因精英高校集中于此而面临较低的录取门槛，而来自河南或山东等人口大省的考生则面临更激烈的竞争。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Vertical_banners_about_NCEE_at_Beijing_No._14_High_School_%2820230608144119%29.jpg/1280px-Vertical_banners_about_NCEE_at_Beijing_No._14_High_School_%2820230608144119%29.jpg" alt="北京一所中学悬挂的高考条幅。" loading="lazy" />
+<figcaption>北京一所中学悬挂的高考条幅。<span class="credit">N509FZ, <a href="https://commons.wikimedia.org/wiki/File:Vertical_banners_about_NCEE_at_Beijing_No._14_High_School_(20230608144119).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 高考改革自2014年国务院发布《关于深化考试招生制度改革的实施意见》以来持续推进。"3+3"模式（2017年起在上海和浙江试行，随后推广至其他省份）允许学生在语文、数学、英语三门必考科目之外自选三门科目，取代了传统的文理分科。"3+1+2"模式（2021年起在广东、河北等省份实施）要求在物理或历史中必选一门。
 
 高考的社会流动功能备受争议。北京大学中国教育财政科学研究所的研究发现，2022年精英（C9联盟）高校的录取学生中，农村地区学生仅占16.3%，而农村人口约占总人口的36%。"专项计划"包括2012年推出的《国家农村和贫困地区专项计划》，每年为来自指定县域的学生额外分配约10万个精英高校名额，部分缓解但未能根本解决城乡差距。
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-17"
 ### 从指导原则到基本权利
 
 印度承认教育为基本权利的历程跨越了五十年。最初的《宪法》（1950年）将教育列入国家政策指导原则：第45条指示国家"应在本宪法生效后十年内努力为所有儿童提供免费义务教育直至其年满十四岁"。第41条指示国家"有效保障工作权、受教育权以及在失业、年老、疾病和残疾情况下获得公共救助的权利"。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Supreme_Court_of_India_-_Central_Wing.jpg" alt="从宪法第21条中解释出受教育权的印度最高法院。" loading="lazy" />
+<figcaption>从宪法第21条中解释出受教育权的印度最高法院。<span class="credit">en:User:MohitSingh, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_-_Central_Wing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 最高法院教育权判例法的演进始于Mohini Jain v. State of Karnataka (1992 (3) SCC 666)，库尔迪普·辛格法官裁定"受教育权直接源于第21条规定的生命权"。在Unni Krishnan v. State of Andhra Pradesh ((1993) 1 SCC 645)中，法院确认14岁以下儿童的受教育权是一项基本权利，源自第21条结合第45条的解读，但超过该年龄段后则非无限度的权利。
 
@@ -127,6 +138,11 @@ FUNDEB（基础教育发展和教育工作者工资保障基金），最初作�
 ### 印度尼西亚教育预算规定
 
 印度尼西亚《宪法》第31(4)条（2002年修正）规定："国家应优先将国家预算和地区预算中至少20%的比例用于满足国民教育实施的需要。"该条款——全球少数在宪法中规定教育支出最低比例的条款之一——是宪法法院第012/PUU-III/2005号裁决的审理对象，法院认定政府未达到20%门槛的做法违反了《宪法》。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Sekolah_Santa_Ursula_Jakarta.jpg/1280px-Sekolah_Santa_Ursula_Jakarta.jpg" alt="印度尼西亚雅加达的一所学校。" loading="lazy" />
+<figcaption>印度尼西亚雅加达的一所学校。<span class="credit">Rantemario, <a href="https://commons.wikimedia.org/wiki/File:Sekolah_Santa_Ursula_Jakarta.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 《国家教育制度法》（UU Sisdiknas, 2003年第20号法律）规定：九年义务教育（第6条，2015年通过部长令延长至12年）；每位公民享有优质教育的权利（第5条）；中央和地方政府保障国民教育经费可用性的义务（第46条）；以及国家课程框架（第36-38条）。
 

@@ -4,7 +4,8 @@ name: "Location Tracking: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Privacy Law", "Criminal Procedure", "Technology Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/GPS_Satellite_NASA_art-iif.jpg"
+imageCredit: "NASA, <a href=\"https://commons.wikimedia.org/wiki/File:GPS_Satellite_NASA_art-iif.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Location_tracking"
 lastUpdated: "2026-03-11"
@@ -49,11 +50,21 @@ South Korea has one of the most comprehensive location data protection framework
 
 **Constitutional Court Decision 2016Hun-Ma263 (2018):** The Court ruled that real-time location tracking of suspects through cell-site data constitutes a significant intrusion on the right to privacy (Article 17) and freedom of movement, requiring judicial authorization equivalent to a warrant. The decision strengthened procedural protections beyond the statutory framework.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="The Constitutional Court of Korea in Seoul" loading="lazy" />
+<figcaption>The Constitutional Court of Korea in Seoul.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Constitutional Court Decision 2012Hun-Ma191 (2014):** The Court addressed the retention of location data by telecommunications providers, holding that extended retention without adequate justification and safeguards may violate the right to informational self-determination (개인정보자기결정권).
 
 ### GPS Ankle Monitoring
 
 South Korea's Electronic Monitoring Act (전자장치 부착 등에 관한 법률) authorizes GPS ankle bracelet monitoring for convicted sex offenders and certain violent offenders. The Constitutional Court upheld the constitutionality of electronic monitoring in Decision 2012Hun-Ba258 (2016), finding that the system serves the compelling interest of preventing recidivism and protecting public safety, subject to proportionality constraints on duration and conditions.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Ankle_monitor_for_electronic_tagging.jpg/1280px-Ankle_monitor_for_electronic_tagging.jpg" alt="An electronic ankle monitor of the kind used for GPS supervision of offenders" loading="lazy" />
+<figcaption>An electronic ankle monitor of the kind used for GPS supervision of offenders.<span class="credit">Whoisjohngalt, <a href="https://commons.wikimedia.org/wiki/File:Ankle_monitor_for_electronic_tagging.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Penalties
 
@@ -69,6 +80,11 @@ South Korea's Electronic Monitoring Act (전자장치 부착 등에 관한 법�
 ### Legal Framework
 
 **United States v. Jones, 565 U.S. 400 (2012):** The Supreme Court unanimously held that installation and use of a GPS tracking device on a suspect's vehicle for 28 days constituted a "search" under the Fourth Amendment. Justice Scalia's majority opinion relied on the physical trespass theory (government physically occupied private property to obtain information). Justice Alito's concurrence, joined by three justices, applied the reasonable expectation of privacy test, arguing that long-term GPS monitoring violates privacy expectations even without physical trespass. Justice Sotomayor's concurrence suggested that the third-party doctrine may need reconsideration in the digital age.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Mobile_phone_mast.jpg/1280px-Mobile_phone_mast.jpg" alt="A mobile phone mast; Carpenter v. United States (2018) requires a warrant for historical cell-site location records" loading="lazy" />
+<figcaption>A mobile phone mast; Carpenter v. United States (2018) requires a warrant for historical cell-site location records.<span class="credit">Diacius, <a href="https://commons.wikimedia.org/wiki/File:Mobile_phone_mast.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Carpenter v. United States, 585 U.S. 296 (2018):** The Court held 5-4 that the government's acquisition of 127 days of historical CSLI from wireless carriers constituted a Fourth Amendment search requiring a probable cause warrant. Chief Justice Roberts's majority opinion stated that an individual "maintains a legitimate expectation of privacy in the record of his physical movements as captured through CSLI." The decision carved out several exceptions: (1) the opinion does not address real-time CSLI; (2) it does not apply to "conventional" surveillance techniques; (3) it does not reach national security or foreign affairs contexts; (4) it applies only to retrospective collection of comprehensive location records.
 
@@ -104,6 +120,11 @@ South Korea's Electronic Monitoring Act (전자장치 부착 등에 관한 법�
 
 **BVerfGE 125, 260 (2010) -- Data Retention Decision:** The Federal Constitutional Court struck down Germany's implementation of the EU Data Retention Directive, holding that the blanket retention of telecommunications data, including location data, violated Article 10 GG (telecommunications secrecy) and Article 2(1) with Article 1(1) GG (informational self-determination). The Court held that data retention is not per se unconstitutional but requires strict safeguards including data security, limited purposes of access, judicial authorization, transparency, and effective sanctions for misuse.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="The Federal Constitutional Court in Karlsruhe, which reviewed location tracking in the BKA Act decision (2016)" loading="lazy" />
+<figcaption>The Federal Constitutional Court in Karlsruhe, which reviewed location tracking in the BKA Act decision (2016).<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **BVerfGE 141, 220 (2016) -- BKA Act Decision:** The Court addressed location tracking by the Federal Criminal Police Office (Bundeskriminalamt), holding that GPS surveillance measures must be based on specific statutory authorization, subject to judicial authorization, limited in duration, and subject to notification requirements.
 
 ### GDPR Application
@@ -124,6 +145,11 @@ Location data is personal data under GDPR Article 4(1). Where location data is c
 
 **Uzun v. Germany (Application No. 35623/05, September 2, 2010):** The Court addressed GPS surveillance by German authorities, finding no violation of Article 8. The Court held that GPS surveillance of a suspect's car movements in public spaces constitutes an interference with Article 8(1) but was justified under Article 8(2) as being "in accordance with the law" (based on a general provision of the StPO), pursuing the legitimate aim of national security and crime prevention, and "necessary in a democratic society" given the seriousness of the investigated offenses and the proportionality safeguards applied. The Court distinguished GPS tracking from more intrusive surveillance measures (wiretapping), according it a lower level of protection while still requiring legal basis and proportionality.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="A courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>A courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Ben Faiza v. France (Application No. 31446/12, February 8, 2018):** The Court found a violation of Article 8 where French authorities obtained real-time geolocation data from a telecommunications provider without a specific legal framework governing such surveillance. The Court held that the interference was not "in accordance with the law" because French law at the time lacked a sufficiently clear and detailed legal basis for real-time location surveillance, including procedural safeguards, duration limits, and oversight mechanisms.
 
 ### ePrivacy Directive 2002/58/EC
@@ -133,6 +159,11 @@ Location data is personal data under GDPR Article 4(1). Where location data is c
 ### CJEU Data Retention and Location Data
 
 **La Quadrature du Net (2020):** The CJEU held that general and indiscriminate retention of location data is incompatible with EU law. However, targeted retention of location data is permissible for persons presenting a threat to national security or for specific geographic areas experiencing elevated crime rates.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="The Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg.<span class="credit">Cédric Puisney from Brussels, Belgium, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **SpaceNet (Joined Cases C-793/19 and C-794/19, September 20, 2022):** The Court struck down German data retention provisions under TKG, confirming that even limited retention of cell-site location data (4 weeks) constitutes a serious interference with fundamental rights and cannot be imposed in a general and indiscriminate manner.
 

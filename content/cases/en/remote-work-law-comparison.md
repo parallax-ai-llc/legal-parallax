@@ -4,7 +4,8 @@ name: "Remote Work: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Employment Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/There_is_a_strong_feeling_that_most_of_us_will_be_working_from_home_in_20_years_to_help_save_the_planet.jpg/1280px-There_is_a_strong_feeling_that_most_of_us_will_be_working_from_home_in_20_years_to_help_save_the_planet.jpg"
+imageCredit: "European Investment Bank, <a href=\"https://commons.wikimedia.org/wiki/File:There_is_a_strong_feeling_that_most_of_us_will_be_working_from_home_in_20_years_to_help_save_the_planet.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en\">CC BY-SA 3.0 igo</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Telecommuting"
 lastUpdated: "2026-03-16"
@@ -73,6 +74,11 @@ The United States lacks federal remote work legislation. Instead, remote work is
 
 **Fair Labor Standards Act (FLSA, 29 U.S.C. Section 201 et seq.):** The FLSA's minimum wage, overtime, and recordkeeping requirements apply regardless of work location. The Department of Labor has confirmed that employers must compensate non-exempt remote workers for all hours worked, including unscheduled overtime, and must maintain accurate time records. **Fact Sheet #22** addresses home workers under the FLSA.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/USMC-100324-M-6847A-001.jpg/1280px-USMC-100324-M-6847A-001.jpg" alt="Telework in the U.S. federal workforce." loading="lazy" />
+<figcaption>Telework in the U.S. federal workforce.<span class="credit">U.S. Marine Corps, <a href="https://commons.wikimedia.org/wiki/File:USMC-100324-M-6847A-001.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Occupational Safety and Health Act (OSHA, 29 U.S.C. Section 651 et seq.):** OSHA's General Duty Clause (Section 5(a)(1)) technically applies to home offices. However, in a February 2000 directive letter, OSHA clarified that it would not conduct inspections of home offices, would not hold employers liable for home office conditions, and would not require employers to inspect home offices. This position was reaffirmed during the pandemic. The practical result is minimal federal enforcement of workplace safety standards for remote workers.
 
 **Americans with Disabilities Act (ADA, 42 U.S.C. Section 12101 et seq.):** Remote work may constitute a reasonable accommodation under the ADA. The EEOC has guidance confirming that telework is a form of reasonable accommodation that employers must consider, though it is not automatically required. Post-pandemic, EEOC v. ISS Facility Services (2023) and related cases have addressed when employers can revoke previously granted remote work accommodations.
@@ -128,6 +134,11 @@ The **Works Council Modernization Act** (Betriebsraetemodernisierungsgesetz, Jun
 
 In October 2020, Federal Labour Minister Hubertus Heil (SPD) proposed a **Mobile Work Act** (Mobile-Arbeit-Gesetz) that would have established a statutory right for employees to work remotely for at least 24 days per year, provided the nature of their work permitted it. The proposal was blocked by the CDU/CSU coalition partner, and only the narrower works council co-determination provision was enacted in 2021.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="The Bundestag plenary chamber, where proposals for a statutory right to mobile work stalled." loading="lazy" />
+<figcaption>The Bundestag plenary chamber, where proposals for a statutory right to mobile work stalled.<span class="credit">Photo: Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 The 2021 coalition agreement (SPD-Greens-FDP) included a commitment to "create a legal framework for mobile work," but no comprehensive legislation was enacted during the Scholz government's term. As of early 2026, Germany does not have a statutory right to request remote work.
 
 ### Working Time (Arbeitszeitgesetz, ArbZG)
@@ -176,6 +187,11 @@ On January 21, 2021, the European Parliament adopted a resolution (2019/2181(INL
 - Workers should have the right to refrain from work-related electronic communications outside working hours without adverse consequences.
 - The right to disconnect should be a fundamental social right.
 - Member states should ensure effective enforcement mechanisms.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/European_Parliament_hemicycle.jpg/1280px-European_Parliament_hemicycle.jpg" alt="The European Parliament, which called for an EU right to disconnect in 2021." loading="lazy" />
+<figcaption>The European Parliament, which called for an EU right to disconnect in 2021.<span class="credit">European Parliament, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_hemicycle.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 The Commission has not yet proposed a binding directive, though several member states have enacted domestic legislation:
 

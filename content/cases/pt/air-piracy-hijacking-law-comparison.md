@@ -4,7 +4,8 @@ name: "Pirataria Aérea e Sequestro de Aeronaves: Uma Análise Jurídica Transju
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Direito Penal", "Direito Aeronáutico", "Segurança Internacional"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/TSA_Security_Checkpoint_at_Airport.jpg/1280px-TSA_Security_Checkpoint_at_Airport.jpg"
+imageCredit: "Tony Webster, <a href=\"https://commons.wikimedia.org/wiki/File:TSA_Security_Checkpoint_at_Airport.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aircraft_hijacking"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Pirataria aérea e sequestro de aeronaves -- a tomada ou exercício ilegal de co
 ### Arcabouço Jurídico
 
 A legislação de segurança aeronáutica da Coreia do Sul reflete a experiência direta do país com sequestros de aeronaves e atentados à bomba, particularmente aqueles perpetrados por agentes norte-coreanos durante a Guerra Fria.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Korean_Airlines_YS-11A_Cargo_type_%E5%A4%A7%E9%9F%93%E8%88%AA%E7%A9%BA.jpg/1280px-Korean_Airlines_YS-11A_Cargo_type_%E5%A4%A7%E9%9F%93%E8%88%AA%E7%A9%BA.jpg" alt="Um NAMC YS-11 da Korean Air Lines fotografado em 1971; em dezembro de 1969 um YS-11 foi sequestrado para a Coreia do Norte." loading="lazy" />
+<figcaption>Um NAMC YS-11 da Korean Air Lines fotografado em 1971; em dezembro de 1969 um YS-11 foi sequestrado para a Coreia do Norte.<span class="credit">Japangyro, <a href="https://commons.wikimedia.org/wiki/File:Korean_Airlines_YS-11A_Cargo_type_%E5%A4%A7%E9%9F%93%E8%88%AA%E7%A9%BA.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Lei de Segurança Aeronáutica (항공보안법):** Esta Lei estabelece o arcabouço primário para a segurança aeronáutica, tipificando o sequestro de aeronaves e crimes conexos.
 
@@ -98,6 +104,11 @@ O Aviation and Transportation Security Act (ATSA) de 19 de novembro de 2001 crio
 
 A Alemanha trata o sequestro de aeronaves por meio da Seção 316c do Strafgesetzbuch (Angriffe auf den Luft- und Seeverkehr), que abrange ataques tanto ao transporte aéreo quanto marítimo.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Biblioteca e sala de audiências do Tribunal Constitucional Federal alemão em Karlsruhe." loading="lazy" />
+<figcaption>Biblioteca e sala de audiências do Tribunal Constitucional Federal alemão em Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Seção 316c(1) StGB:** Quem, usando força, ameaça de força ou outro dano grave, ou por meio de ardil, toma ou exerce controle de uma aeronave civil ou de um veículo utilizado na navegação civil será punido com pena de prisão não inferior a cinco anos.
 
 ### Estrutura de Penas
@@ -130,6 +141,11 @@ O Luftsicherheitsgesetz de 2005 incluiu controversamente uma disposição (Seç�
 O arcabouço jurídico internacional para o combate ao sequestro de aeronaves fundamenta-se em uma série de convenções adotadas sob os auspícios da Organização da Aviação Civil Internacional (OACI):
 
 **Convenção de Tóquio (1963):** A Convenção sobre Infrações e Certos Outros Atos Praticados a Bordo de Aeronaves estabelece a jurisdição do Estado de registro sobre infrações cometidas a bordo e autoriza o comandante da aeronave a tomar medidas razoáveis para conter pessoas que ponham em risco a segurança da aeronave.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="A sala de audiências do Tribunal Europeu dos Direitos Humanos em Estrasburgo." loading="lazy" />
+<figcaption>A sala de audiências do Tribunal Europeu dos Direitos Humanos em Estrasburgo.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Convenção de Haia (1970):** A Convenção para a Repressão da Captura Ilícita de Aeronaves (a Convenção sobre Sequestro) exige que os Estados partes tornem o sequestro punível com penas severas e estabelece a obrigação aut dedere aut judicare: os Estados devem extraditar o suposto infrator ou submeter o caso à ação penal.
 

@@ -4,7 +4,8 @@ name: "Disorderly Conduct: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Public Order", "Constitutional Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/24/Police_and_protesters_-_geograph.org.uk_-_6294984.jpg"
+imageCredit: "David Lally, <a href=\"https://commons.wikimedia.org/wiki/File:Police_and_protesters_-_geograph.org.uk_-_6294984.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Disorderly_conduct"
 lastUpdated: "2026-03-11"
@@ -73,6 +74,11 @@ The Constitutional Court of Korea (헌법재판소) has issued several significa
 
 **Constitutional Court Decision 2014헌가3 (2018):** The Court struck down the blanket prohibition on assemblies within 100 meters of the National Assembly building as an unconstitutional restriction on assembly rights.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Korea_Candlelight_Protest_05.jpg/1280px-Korea_Candlelight_Protest_05.jpg" alt="Candlelight protests in central Seoul in 2016, held under the Assembly and Demonstration Act" loading="lazy" />
+<figcaption>Candlelight protests in central Seoul in 2016, held under the Assembly and Demonstration Act<span class="credit">Jirangmoon, <a href="https://commons.wikimedia.org/wiki/File:Korea_Candlelight_Protest_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Legal Framework
@@ -94,6 +100,11 @@ The Supreme Court has imposed significant constitutional limits on disorderly co
 **Chaplinsky v. New Hampshire, 315 U.S. 568 (1942):** The Court established that "fighting words" -- words that "by their very utterance, inflict injury or tend to incite an immediate breach of the peace" -- are not protected by the First Amendment. However, subsequent cases have dramatically narrowed this exception.
 
 **Cohen v. California, 403 U.S. 15 (1971):** The Court reversed a disorderly conduct conviction for wearing a jacket bearing "Fuck the Draft" in a courthouse, holding that the government cannot punish the display of offensive words absent a showing of intent to incite imminent lawless action.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court, which struck down vague loitering and annoyance ordinances in Coates (1971) and Papachristou (1972)" loading="lazy" />
+<figcaption>The U.S. Supreme Court, which struck down vague loitering and annoyance ordinances in Coates (1971) and Papachristou (1972)<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Racial Disparities
 
@@ -145,6 +156,11 @@ The federal Versammlungsgesetz (Assembly Act) and state-level assembly laws regu
 - Authorities must pursue a cooperation-based approach (kooperativer Ansatz) with demonstrators
 - Criminal sanctions for protest-related conduct must be a last resort
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Brokdorfdemo.jpg" alt="The 1981 demonstration against the Brokdorf nuclear plant, which led to the Federal Constitutional Court's landmark Brokdorf decision (1985) on freedom of assembly" loading="lazy" />
+<figcaption>The 1981 demonstration against the Brokdorf nuclear plant, which led to the Federal Constitutional Court's landmark Brokdorf decision (1985) on freedom of assembly<span class="credit">Leonce49 - Hans Weingartz, <a href="https://commons.wikimedia.org/wiki/File:Brokdorfdemo.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### European Court of Human Rights
@@ -162,6 +178,11 @@ The ECHR has developed extensive jurisprudence on disorderly conduct in the cont
 **Kudrevičius and Others v. Lithuania (Application No. 37553/05, Grand Chamber Judgment of October 15, 2015):** The Grand Chamber addressed farmers' protests that blocked public roads, finding that while the disruption was intentional, the criminal sanctions imposed were disproportionate. The Court established that "even where demonstrators do not engage in acts of violence, it is open to the domestic authorities to deploy a certain degree of tolerance toward peaceful gatherings."
 
 **Navalnyy and Yashin v. Russia (Application No. 76204/11, Judgment of December 4, 2014):** The Court found violations of Articles 10 and 11 where opposition activists were convicted of disorderly conduct for participating in political protests.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU Framework
 

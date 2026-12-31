@@ -4,7 +4,8 @@ name: "限定的免責：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "公民権法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Qualified_immunity"
 lastUpdated: "2026-03-16"
@@ -55,11 +56,21 @@ lastUpdated: "2026-03-16"
 
 **行政訴訟：** 行政訴訟法（행정소송법）に基づき、個人は行政裁判所を通じて違法な警察の行為に異議を申し立て、行政処分の取消、違法性の確認、または差止救済を求めることができる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Korean_National_Police_Agency_Building02.jpg/1280px-Korean_National_Police_Agency_Building02.jpg" alt="ソウル西大門区の韓国警察庁本庁舎" loading="lazy" />
+<figcaption>ソウルの韓国警察庁本庁舎。警察の違法行為による請求は国家賠償法に基づき国を相手に提起される。<span class="credit">Gohsuke Takama, <a href="https://commons.wikimedia.org/wiki/File:Korean_National_Police_Agency_Building02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 司法の解釈
 
 大法院は国家賠償法を比較的請求者に有利な基準で解釈してきた。大法院判決2001Da53950（2003年）において、裁判所は国家賠償における「違法性」が特定の法令の違反のみならず、公務員に期待される客観的な注意基準に違反する行為をも包含すると判示した。裁判所はまた、精神的苦痛（위자료）が同法に基づき賠償可能であるとしている。
 
 大法院判決2012Da201041（2014年）において、裁判所は保護義務の不履行に対する警察の責任を扱い、特定かつ差し迫った脅威を知る警察官が特定可能な個人に対して合理的な保護措置を講じなかった場合、国家は責任を負い得ると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草区の韓国大法院庁舎" loading="lazy" />
+<figcaption>ソウルの韓国大法院。公務員個人の責任要件である故意・重過失の基準を解釈する。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 画期的な事件
 
@@ -116,6 +127,11 @@ lastUpdated: "2026-03-16"
 - **州レベルの改革：** コロラド州（SB 20-217、2020年）、ニューメキシコ州（HB 4、2021年）、およびニューヨーク市（Intro. 2220、2021年）が公務員に対する州法上の請求について限定的免責を廃止または制限する法律を制定した。
 - **学術的批判：** ソニア・ソトマイヨール判事は限定的免責の決定に繰り返し反対意見を述べており、Joanna SchwartzおよびWilliam Baudeを含む学者は、この法理が歴史的根拠を欠き、説明責任を妨げていると主張している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/92/Sonia_Sotomayor_portrait.jpg" alt="2009年のソニア・ソトマイヨールの公式写真" loading="lazy" />
+<figcaption>2009年のソニア・ソトマイヨール判事。限定的免責を認めた判決に繰り返し反対意見を述べている。<span class="credit">The Official White House Photostream, <a href="https://commons.wikimedia.org/wiki/File:Sonia_Sotomayor_portrait.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 憲法上の枠組み
@@ -139,6 +155,11 @@ Amtshaftung請求の主要な要素：
 4. **過失（Verschulden）：** 公務員が故意または過失で行動したことが必要である。客観的な注意基準が適用される――同じ状況に置かれた勤勉な公務員であれば異なる行動をとったかどうかが問われる。
 
 5. **補充性（Subsidiarität）：** BGB第839条1項2文に基づき、公務員が過失のみで行動した場合、被害者が他の手段（例えば第三者の不法行為者から）により補償を得ることができるときは、責任は排除される。この「補充性条項」は過失事案における国家責任を著しく制限する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="カールスルーエのドイツ連邦通常裁判所（Bundesgerichtshof）" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所（Bundesgerichtshof）。民法典839条と基本法34条に基づく職務責任請求を扱う最上級の民事裁判所である。<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 ### 警察の責任
 
@@ -172,6 +193,11 @@ BGB第839条2項は裁判官に対する特別な免責を規定している。�
 
 **Al-Adsani v. United Kingdom, App. No. 35763/97 (2001):** 大法廷は、英国裁判所における拷問訴訟においてクウェートに付与された主権免責が第6条1項に違反しないと判示した。国家免責は国際法の遵守という正当な目的を追求しており比例的であるとした。しかし、僅差の9対8の多数意見と激しい反対意見は、基本権に関わる事件における免責に対する裁判所の発展的なアプローチを示唆した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所の建物" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。第6条（裁判を受ける権利）と第13条（実効的救済）に照らして免責規定を審査する。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 調査に関する国家の義務（第2条および第3条）
 
 ECHRは国家機関の手による死亡および重傷に対して実効的な調査を行うことを国家に求める確固たる手続的義務を確立してきた。
@@ -189,6 +215,11 @@ ECHRは国家機関の手による死亡および重傷に対して実効的な�
 **Giuliani and Gaggio v. Italy, App. No. 23458/02 (2011):** 大法廷は、警察活動を規律する国内法令が生命の恣意的剥奪に対する適切な保護を提供しなければならず、武力行使に関する明確なガイドライン、実効的な訓練、および事後の説明責任メカニズムを含むと確立した。
 
 **Cestaro v. Italy, App. No. 6884/11 (2015):** 裁判所は、2001年のジェノバG8サミット中のDiaz Schoolに対する残虐な警察の暴行が第3条に基づく拷問を構成し、責任者を処罰するための適切な法的メカニズムがイタリアに欠如していたこと――当時のイタリア法に拷問の特定の犯罪が存在しなかったことを含む――が体系的違反を構成すると認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>欧州人権裁判所の法廷。Makaratzis v. Greece など警察の実力行使に関する事件がここで審理される。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU公務員責任枠組み
 

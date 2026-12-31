@@ -4,7 +4,8 @@ name: "Kinderarbeit: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Arbeitsrecht", "Kinderrechte", "Internationale Menschenrechte"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/ILO_Geneva_%28cropped_to_16by9%29.JPG/1280px-ILO_Geneva_%28cropped_to_16by9%29.JPG"
+imageCredit: "BiiJii, <a href=\"https://commons.wikimedia.org/wiki/File:ILO_Geneva_(cropped_to_16by9).JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_labour"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Das Kinderarbeitsrecht -- der rechtliche Rahmen, der Mindestalter für die Besch
 ### Rechtsrahmen
 
 Die Regulierung der Kinderarbeit in Südkorea wird durch Kapitel V des Arbeitsstandardsgesetzes (근로기준법) geregelt, ergänzt durch die Durchführungsverordnung des Arbeitsstandardsgesetzes, die für Minderjährige verbotene gefährliche Berufe spezifiziert.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG/1280px-Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG" alt="Ministerium für Beschäftigung und Arbeit im Regierungskomplex Sejong" loading="lazy" />
+<figcaption>Das Ministerium für Beschäftigung und Arbeit überwacht die Regeln des Arbeitsstandardgesetzes zu Mindestalter, Arbeitserlaubnis und Arbeitszeiten Minderjähriger.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Employment_%26_Labor_(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Altersanforderungen und Arbeitserlaubnisse
 
@@ -62,6 +68,11 @@ Als Reaktion auf das wachsende Phänomen der Kinder-YouTube- und Social-Media-In
 ### Rechtsrahmen
 
 Kinderarbeit in den Vereinigten Staaten wird durch den Fair Labor Standards Act (FLSA) von 1938 geregelt, mit zusätzlichem Schutz durch Landesgesetze. Der FLSA wendet unterschiedliche Standards auf landwirtschaftliche und nicht-landwirtschaftliche Beschäftigung an und schafft eine erhebliche Schutzlücke für landwirtschaftliche Kinderarbeiter.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_5.jpg/1280px-Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_5.jpg" alt="Frances Perkins Building, Sitz des US-Arbeitsministeriums in Washington, D.C." loading="lazy" />
+<figcaption>Die Wage and Hour Division des Arbeitsministeriums setzt die Kinderarbeitsvorschriften des Fair Labor Standards Act von 1938 durch.<span class="credit">US Department of Labor, <a href="https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington,_D.C._-_5.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### Nicht-landwirtschaftliche Beschäftigung
 
@@ -114,6 +125,11 @@ Diese Maßnahmen der Bundesstaaten zogen Kritik vom DOL, von Kinderwohlorganisat
 
 Das deutsche Jugendarbeitsschutzgesetz (JArbSchG), erlassen am 12. April 1976, bietet umfassenden Schutz für junge Arbeitnehmer. Das JArbSchG unterscheidet zwischen Kindern (unter 15 oder noch in der Schulpflicht) und Jugendlichen (15-17 Jahre, die die Schulpflicht abgeschlossen haben).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstagsgebäude in Berlin, Sitz des Bundestages" loading="lazy" />
+<figcaption>Das 1976 vom Bundestag beschlossene Jugendarbeitsschutzgesetz regelt bis heute die Arbeit von Kindern und Jugendlichen.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Verbote und Ausnahmen für Kinder (unter 15)
 
 **Allgemeines Verbot (§ 5 Abs. 1 JArbSchG):** Die Beschäftigung von Kindern ist verboten.
@@ -152,6 +168,11 @@ Die Gewerbeaufsichtsämter jedes Bundeslandes setzen das JArbSchG durch Inspekti
 ### EU-Richtlinie 94/33/EG
 
 Die am 22. Juni 1994 verabschiedete Richtlinie 94/33/EG über den Jugendschutz am Arbeitsplatz legt EU-weit Mindeststandards fest:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Plenarsaal des Europäischen Parlaments in Straßburg" loading="lazy" />
+<figcaption>Die Richtlinie 94/33/EG über den Jugendarbeitsschutz legt Mindeststandards fest, die alle EU-Mitgliedstaaten umsetzen müssen.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Mindestalter (Artikel 4):** Die Mitgliedstaaten müssen die Beschäftigung von Kindern (unter 15 oder im Schulpflichtalter) verbieten. Leichte Arbeit kann ab 13 Jahren erlaubt werden (12 für kulturelle, künstlerische, sportliche oder Werbeaktivitäten unter strengen Bedingungen).
 

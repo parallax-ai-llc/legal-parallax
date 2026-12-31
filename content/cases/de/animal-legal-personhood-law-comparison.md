@@ -4,7 +4,8 @@ name: "Rechtspersönlichkeit von Tieren: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Tierrecht", "Verfassungsrecht", "Umweltrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Bronx_Zoo_Elephant_1400.jpg/1280px-Bronx_Zoo_Elephant_1400.jpg"
+imageCredit: "Anthony22 at en.wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Bronx_Zoo_Elephant_1400.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Animal_rights"
 lastUpdated: "2026-03-11"
@@ -81,6 +82,11 @@ Der Supreme Court befasste sich in Sierra Club v. Morton, 405 U.S. 727 (1972), m
 
 Deutschland hat einige der bedeutendsten rechtlichen Fortschritte im Tierschutz unter den vier Rechtsordnungen erzielt, einschließlich verfassungsrechtlichem Schutz und einer gesetzlichen Erklärung, dass Tiere keine Sachen sind.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="Der Plenarsaal des Deutschen Bundestages im Reichstagsgebäude." loading="lazy" />
+<figcaption>Der Plenarsaal des Deutschen Bundestages im Reichstagsgebäude.<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **Artikel 20a Grundgesetz:** 2002 geändert, um "und die Tiere" zu dem bestehenden Staatsziel des Schutzes der natürlichen Lebensgrundlagen hinzuzufügen: "Der Staat schützt auch in Verantwortung für die künftigen Generationen die natürlichen Lebensgrundlagen und die Tiere im Rahmen der verfassungsmäßigen Ordnung durch die Gesetzgebung und nach Maßgabe von Gesetz und Recht durch die vollziehende Gewalt und die Rechtsprechung." Deutschland wurde das erste EU-Land, das Tierschutz in seine Verfassung aufnahm. Die Bestimmung schafft eine objektive Staatszielbestimmung statt eines subjektiven Rechts, das Tiere durchsetzen könnten.
 
 **§ 90a BGB:** Eingefügt durch das Gesetz zur Verbesserung der Rechtsstellung des Tieres im bürgerlichen Recht von 1990: "Tiere sind keine Sachen. Sie werden durch besondere Gesetze geschützt. Auf sie sind die für Sachen geltenden Vorschriften entsprechend anzuwenden, soweit nichts anderes bestimmt ist." Diese Bestimmung hat symbolische Bedeutung, aber begrenzte praktische Wirkung, da Tiere weiterhin den Eigentumsrechtsregeln unterliegen, sofern keine spezifische überlagernde Gesetzgebung vorliegt.
@@ -107,6 +113,11 @@ Die deutsche Rechtswissenschaft stand an der Spitze der Debatte über die Rechts
 ### Artikel 13 AEUV
 
 Artikel 13 des Vertrags über die Arbeitsweise der Europäischen Union, eingeführt durch den Vertrag von Lissabon (2007, in Kraft 2009), sieht vor: "Bei der Festlegung und Durchführung der Politik der Union in den Bereichen Landwirtschaft, Fischerei, Verkehr, Binnenmarkt, Forschung, technologische Entwicklung und Raumfahrt tragen die Union und die Mitgliedstaaten den Erfordernissen des Wohlergehens der Tiere als fühlende Wesen in vollem Umfang Rechnung; sie berücksichtigen hierbei die Rechts- und Verwaltungsvorschriften und die Gepflogenheiten der Mitgliedstaaten insbesondere in Bezug auf religiöse Riten, kulturelle Traditionen und das regionale Erbe."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Der Plenarsaal des Europäischen Parlaments in Straßburg." loading="lazy" />
+<figcaption>Der Plenarsaal des Europäischen Parlaments in Straßburg.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 Diese Bestimmung erkennt die Empfindungsfähigkeit von Tieren als Angelegenheit des EU-Primärrechts an, wirkt jedoch als Querschnittsanforderung statt als Gewährung von Rechten an Tiere. Sie wurde vom EuGH bei der Auslegung von Tierschutzverordnungen herangezogen.
 

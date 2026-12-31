@@ -4,7 +4,8 @@ name: "ヒトクローニング：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["医療法", "生命倫理", "バイオテクノロジー規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Dolly_face_closeup.jpg"
+imageCredit: "Toni Barros from São Paulo, Brasil, <a href=\"https://commons.wikimedia.org/wiki/File:Dolly_face_closeup.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Human_cloning"
 lastUpdated: "2026-03-11"
@@ -48,6 +49,11 @@ lastUpdated: "2026-03-11"
 ### 黄禹錫スキャンダル
 
 韓国クローニング法史上最も重要な事件は、2005年12月の黄禹錫による捏造研究の発覚であった。黄禹錫はScience誌に発表した2本の画期的論文（2004年および2005年）において、SCNTによるヒト胚性幹細胞の作成に成功したと主張していた。ソウル大学の調査委員会は2006年1月に両論文にデータ捏造が含まれていたことを確認した。黄は2009年に横領および生命倫理法違反で有罪判決を受け、2年の執行猶予付き懲役刑を言い渡された。このスキャンダルは生命倫理及び安全に関する法律の2008年包括改正を促し、IRB監督要件の強化、罰則の引き上げ、および一層厳格な研究倫理プロトコルの確立につながった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Hwang_Woo-suk.jpg" alt="2004年2月の帰国記者会見に臨む黄禹錫。この時期に発表されたクローン胚の成果は後に捏造と判明した。" loading="lazy" />
+<figcaption>2004年2月の帰国記者会見に臨む黄禹錫。この時期に発表されたクローン胚の成果は後に捏造と判明した。<span class="credit">MBC PD수첩, <a href="https://commons.wikimedia.org/wiki/File:Hwang_Woo-suk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 国家生命倫理審議委員会
 
@@ -95,6 +101,11 @@ lastUpdated: "2026-03-11"
 
 2002年6月28日に制定された幹細胞法（StZG）は、研究目的でのヒト胚性幹細胞の輸入および使用を規定している。当初の法律は2002年1月1日以前に得られた幹細胞株の輸入のみを許可していた。2008年4月の連邦議会（Bundestag）での広範な審議を経て、基準日は2007年5月1日に変更された（StZG第一次改正、2008年11月14日施行）。Robert Koch研究所が輸入許可の付与および承認済み幹細胞株の登録の管轄機関として機能する。幹細胞研究に関する中央倫理委員会（Zentrale Ethikkommission für Stammzellenforschung, ZES）が申請に対する専門的意見を提供する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="2002年に幹細胞法を可決した連邦議会が置かれるベルリンの帝国議会議事堂。" loading="lazy" />
+<figcaption>2002年に幹細胞法を可決した連邦議会が置かれるベルリンの帝国議会議事堂。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 基本法上の保護
 
 基本法（Grundgesetz）第1条(1)は「人間の尊厳は不可侵である」と規定しており、連邦憲法裁判所（Bundesverfassungsgericht）はこの保障をヒトの初期の生命形態にまで及ぶものと解釈し、厳格なクローニング禁止に対する憲法的裏付けを提供している。基本法第5条(3)は研究の自由を保護するが、人間の尊厳を含む競合する憲法的価値による制限を受ける。
@@ -117,6 +128,11 @@ lastUpdated: "2026-03-11"
 **第1条：** 「生存するか死亡しているかを問わず、他のヒトと遺伝的に同一のヒトの作成を目的とするあらゆる介入は禁止される。」説明報告書は「遺伝的に同一」とは「他者と同一の核遺伝子セットを共有すること」を意味すると説明している。
 
 議定書は2026年時点で24カ国が批准している。注目すべきことに、英国、ドイツ、ロシアを含むいくつかの主要な欧州諸国はオビエド条約そのものを批准していないが、同等またはより厳格な禁止を達成する国内法を制定している。韓国は締約国ではない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="1998年にヒト・クローン禁止議定書を採択した欧州評議会の本部、ストラスブールの欧州宮。" loading="lazy" />
+<figcaption>1998年にヒト・クローン禁止議定書を採択した欧州評議会の本部、ストラスブールの欧州宮。<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 欧州人権裁判所
 

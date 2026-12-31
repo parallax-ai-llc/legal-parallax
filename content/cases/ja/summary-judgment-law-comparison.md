@@ -4,7 +4,8 @@ name: "略式判決：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "民事訴訟法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Norges_lover_rettssal.jpg/1280px-Norges_lover_rettssal.jpg"
+imageCredit: "Glennstangeland, <a href=\"https://commons.wikimedia.org/wiki/File:Norges_lover_rettssal.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Summary_judgment"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-16"
 
 韓国の民事訴訟法（민사소송법）は、コモンロー上の略式判決申立に直接類似する手続装置を有していない。代わりに、韓国の制度は完全な審理なしに請求を処分する重複的な機能を果たすいくつかのメカニズムを提供している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草洞の韓国大法院。韓国の民事訴訟には略式判決制度はなく、代わりに支払命令や無弁論判決で解決されうる。" loading="lazy" />
+<figcaption>ソウル瑞草洞の韓国大法院。韓国の民事訴訟には略式判決制度はなく、代わりに支払命令や無弁論判決で解決されうる。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **支払命令手続（독촉절차、第462-473条）：** この手続は、特定の金額または特定量の代替物に関する債権を有する債権者が、完全な審理なしに裁判所に支払命令（지급명령）の発付を申請することを可能にする。裁判所は書面で申請を審査し、請求に理由があると認められる場合は命令を発する。債務者は第470条に基づき2週間以内に異議（이의신청）を申し立てることができ、これにより自動的に通常訴訟に転換される。異議が申し立てられない場合、支払命令は強制執行力を有する。このメカニズムはドイツのMahnverfahrenおよび欧州支払命令手続と密接に類似している。
 
 **簡易判決（간이판결）：** 少額事件審判法（소액사건심판법）に基づく、所定の金額上限（現在3,000万ウォン）を超えない請求については、裁判所は簡略化された証拠手続を採用し、口頭証言に代えて書面を受理し、完全な審理なしに判決を下すことができる。1973年の少額事件審判法は地方裁判所に手続の簡素化に関する広範な裁量を付与している。
@@ -54,6 +60,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 米国における略式判決は、連邦裁判所では連邦民事訴訟規則第56条により、州裁判所では類似の州規則により規律されている。第56条(a)は以下のように規定する：「重要な事実に関して真正な争いが存在せず、申立当事者が法律問題として判決を受ける権利を有することを示した場合、裁判所は略式判決を下さなければならない。」
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="ワシントンD.C.の米国連邦最高裁判所。1986年の三部作(Celotex、Anderson v. Liberty Lobby、Matsushita)が連邦民事訴訟規則56条の現代的なサマリー・ジャッジメントを形作った。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。1986年の三部作(Celotex、Anderson v. Liberty Lobby、Matsushita)が連邦民事訴訟規則56条の現代的なサマリー・ジャッジメントを形作った。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Celotex三部作（1986年）
 
@@ -84,6 +95,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 ドイツの民事訴訟法典（ZPO）はコモンロー上の略式判決に直接対応するメカニズムを有していない。ドイツの手続上の伝統は、当事者弁論主義（Beibringungsgrundsatz）と能動的な裁判所の訴訟指揮を組み合わせ、請求の早期処分のために異なる手段を採用している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所(BGH)。ドイツ法は一般的なサマリー・ジャッジメントではなく証書訴訟(Urkundenprozess)を設けている。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所(BGH)。ドイツ法は一般的なサマリー・ジャッジメントではなく証書訴訟(Urkundenprozess)を設けている。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欠席判決（Versäumnisurteil）
 

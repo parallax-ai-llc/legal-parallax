@@ -4,7 +4,8 @@ name: "Pensión Alimenticia: Análisis Jurídico Comparado"
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Derecho de Familia", "Derecho Civil", "Derecho Financiero"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg/1280px-NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg"
+imageCredit: "Островский Александр, Киев, <a href=\"https://commons.wikimedia.org/wiki/File:NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alimony"
 lastUpdated: "2026-03-11"
@@ -34,6 +35,11 @@ Corea del Sur no tiene un sistema de pensión alimenticia de estilo occidental (
 
 **Dinero de Consolación (위자료, Artículo 843 del Código Civil):** El cónyuge culpable puede ser condenado a pagar dinero de consolación al cónyuge inocente como compensación por el sufrimiento emocional causado por la ruptura matrimonial. El monto se determina considerando el grado de culpa, la duración del matrimonio, las circunstancias del divorcio y la situación económica de ambas partes. Las adjudicaciones típicas oscilan entre 20 y 100 millones de KRW, aunque los montos varían significativamente.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="La Corte Suprema de Corea en Seocho-gu, Seúl." loading="lazy" />
+<figcaption>La Corte Suprema de Corea en Seocho-gu, Seúl.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **División de Bienes (재산분할, Artículo 839-2 del Código Civil):** Tras el divorcio, cualquiera de las partes puede reclamar la división de los bienes matrimoniales. El Tribunal Supremo (대법원) ha establecido que la división de bienes cumple dos funciones:
 
 | Función | Descripción |
@@ -62,6 +68,11 @@ Corea del Sur no tiene un sistema de pensión alimenticia de estilo occidental (
 ### Marco Legal
 
 La pensión alimenticia en Estados Unidos se rige enteramente por ley estatal, sin estatuto federal de pensión alimenticia. Los tribunales generalmente consideran: duración del matrimonio, nivel de vida, capacidad de generar ingresos, edad y salud, contribuciones y conducta matrimonial (en algunos estados).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="El Capitolio de los Estados Unidos, sede del Congreso, en Washington D. C." loading="lazy" />
+<figcaption>El Capitolio de los Estados Unidos, sede del Congreso, en Washington D. C.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Tipos de Pensión Alimenticia
 
@@ -98,6 +109,11 @@ La TCJA alteró fundamentalmente la economía de la pensión alimenticia para di
 
 La manutención conyugal post-divorcio (nachehelicher Unterhalt) se rige por las Secciones 1569-1586b del BGB. La Unterhaltsrechtsänderungsgesetz de 2008 reformó fundamentalmente el sistema, pasando de una presunción de apoyo continuo a una presunción de autorresponsabilidad.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="El Tribunal Federal de Justicia (BGH), máxima instancia civil y penal de Alemania, en Karlsruhe." loading="lazy" />
+<figcaption>El Tribunal Federal de Justicia (BGH), máxima instancia civil y penal de Alemania, en Karlsruhe.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Principio de Autorresponsabilidad (Eigenverantwortung)
 
 **Sección 1569 BGB:** Después del divorcio, cada cónyuge proveerá a su propia manutención. Solo si un cónyuge no está en posición de hacerlo tendrá derecho a manutención contra el otro cónyuge de conformidad con las siguientes disposiciones.
@@ -131,6 +147,11 @@ El Reglamento de la UE sobre Obligaciones de Alimentos rige las reclamaciones tr
 ### Jurisprudencia del TEDH
 
 **Burden v. United Kingdom (Demanda Nº 13378/05, Gran Sala, 29 de abril de 2008):** Aunque principalmente sobre beneficios fiscales para convivientes, la Gran Sala distinguió a las parejas casadas de otras relaciones en términos de obligaciones financieras, señalando que las consecuencias legales del matrimonio, incluyendo las obligaciones de manutención, justifican un tratamiento diferencial.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="El Palacio de los Derechos Humanos del Tribunal Europeo de Derechos Humanos en Estrasburgo." loading="lazy" />
+<figcaption>El Palacio de los Derechos Humanos del Tribunal Europeo de Derechos Humanos en Estrasburgo.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Airey v. Ireland (1979):** El requisito de acceso efectivo a los tribunales para procedimientos familiares se extiende a las reclamaciones de manutención conyugal, requiriendo asistencia jurídica gratuita cuando la complejidad de los procedimientos lo demande.
 

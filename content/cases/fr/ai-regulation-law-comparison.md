@@ -4,7 +4,8 @@ name: "Réglementation de l'intelligence artificielle : comparaison interjuridic
 date: "2025-02-25"
 nationality: "Mondial"
 occupation: ["Analyse juridique", "Droit pénal", "Droit comparé"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg"
+imageCredit: "Diliff, <a href=\"https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Regulation_of_artificial_intelligence"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ La réglementation de l'intelligence artificielle est devenue l'un des domaines 
 ### Cadre juridique
 
 La loi fondamentale sur l'IA de la Corée du Sud (인공지능 기본법, loi-cadre sur le développement de l'intelligence artificielle) a été adoptée par l'Assemblée nationale le 26 décembre 2024 et promulguée le 21 janvier 2025. Elle entre en vigueur le 29 janvier 2026 après une période de transition d'un an. La loi représente l'effort de la Corée du Sud pour s'établir comme le premier pays d'Asie doté d'une législation complète sur l'IA.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="Le bâtiment de l’Assemblée nationale à Yeouido, Séoul." loading="lazy" />
+<figcaption>Le bâtiment de l’Assemblée nationale à Yeouido, Séoul.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Dispositions statutaires clés :
 
@@ -61,6 +67,11 @@ Comme la loi fondamentale sur l'IA n'entre en vigueur qu'en janvier 2026, les ac
 
 Début 2026, les États-Unis n'ont pas de loi fédérale complète sur l'IA. Le paysage réglementaire est façonné par :
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="Le Capitole des États-Unis, siège du Congrès, à Washington." loading="lazy" />
+<figcaption>Le Capitole des États-Unis, siège du Congrès, à Washington.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 - **Executive Order 14110 (30 octobre 2023) :** L'ordonnance du Président Biden sur le « développement et l'utilisation sûrs, sécurisés et dignes de confiance de l'intelligence artificielle » a ordonné aux agences fédérales de développer des normes de sécurité de l'IA, a établi des obligations de déclaration pour les développeurs de modèles d'IA puissants et a chargé le NIST d'élaborer des orientations de gestion des risques de l'IA. Cependant, une grande partie de cette ordonnance a été rescindée par l'Executive Order 14179 du Président Trump (20 janvier 2025), qui mettait l'accent sur la suppression des obstacles à l'innovation en matière d'IA.
 - **Cadre de gestion des risques de l'IA du NIST (AI RMF 1.0, janvier 2023) :** Un cadre volontaire fournissant des orientations pour la gestion des risques de l'IA tout au long du cycle de vie de l'IA, organisé autour des fonctions Gouverner, Cartographier, Mesurer et Gérer.
 - **FTC Act Section 5 (15 U.S.C. § 45) :** La Federal Trade Commission a utilisé son autorité sur les pratiques commerciales déloyales ou trompeuses pour poursuivre les applications liées à l'IA, y compris les actions contre les entreprises faisant de fausses déclarations sur les capacités de l'IA ou utilisant l'IA de manière discriminatoire.
@@ -87,6 +98,11 @@ La législation étatique sur l'IA a proliféré rapidement :
 ### Cadre juridique
 
 En tant qu'État membre de l'UE, l'Allemagne est directement soumise au Règlement (UE) 2024/1689 (le règlement IA). La mise en œuvre de l'Allemagne est façonnée par son infrastructure réglementaire existante robuste et son cadre constitutionnel en vertu de la Loi fondamentale (Grundgesetz).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Le Reichstag à Berlin, siège du Bundestag allemand." loading="lazy" />
+<figcaption>Le Reichstag à Berlin, siège du Bundestag allemand.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 Dispositions juridiques clés applicables en Allemagne :
 
@@ -128,6 +144,11 @@ La Convention européenne des droits de l'homme fournit des principes fondamenta
 - **Glukhin c. Russie (2023, Req. n° 11519/20) :** La Cour a constaté une violation de l'article 8 lorsque les autorités russes ont utilisé la technologie de reconnaissance faciale pour identifier et poursuivre un manifestant, marquant le premier arrêt de la CrEDH traitant directement de l'utilisation de la reconnaissance faciale par l'IA dans le cadre de l'application de la loi.
 
 Le règlement IA de l'UE (Règlement 2024/1689) représente la culmination législative de ces principes des droits de l'homme, traduisant les protections au niveau de la Convention en exigences réglementaires contraignantes avec des mécanismes d'application. Le règlement fait explicitement référence aux droits fondamentaux tels qu'inscrits dans la Charte des droits fondamentaux de l'UE, qui reflète et étend les protections de la CEDH.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Le bâtiment Berlaymont à Bruxelles, siège de la Commission européenne." loading="lazy" />
+<figcaption>Le bâtiment Berlaymont à Bruxelles, siège de la Commission européenne.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Obligations des États membres
 

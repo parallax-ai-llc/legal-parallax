@@ -4,7 +4,8 @@ name: "不可抗力：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["契約法", "国際取引", "民法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Oroton_Store_Temporarily_Closed_sign_during_the_COVID-19_pandemic_in_Indooroopilly_Shopping_Centre%2C_Australia%2C_March_2020.jpg/1280px-Oroton_Store_Temporarily_Closed_sign_during_the_COVID-19_pandemic_in_Indooroopilly_Shopping_Centre%2C_Australia%2C_March_2020.jpg"
+imageCredit: "Kgbo, <a href=\"https://commons.wikimedia.org/wiki/File:Oroton_Store_Temporarily_Closed_sign_during_the_COVID-19_pandemic_in_Indooroopilly_Shopping_Centre,_Australia,_March_2020.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Force_majeure"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 ### COVID-19判例
 
 COVID-19パンデミックは韓国の不可抗力法理を広範に試した。ソウル中央地方法院およびその他の下級裁判所は、商業賃貸紛争、イベントキャンセル、および供給契約の不履行に関する多数の事例を評価した。複数の重要な判決において、裁判所は政府の社会的距離確保命令および営業停止指示が、不可抗力またはそれに類する民法第628条（使用不能の部分的不能による賃料減額）に基づく賃料減額の根拠に該当すると判示した。国会はまたパンデミック期間中の賃料減額調停および賃貸人・賃借人紛争解決のための暫定的法律も制定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草洞にある韓国大法院" loading="lazy" />
+<figcaption>ソウル瑞草洞にある韓国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 商業慣行
 
@@ -96,6 +102,11 @@ BGB第313条は2002年の債務法現代化（Schuldrechtsmodernisierung）の�
 ### COVID-19の適用
 
 ドイツの裁判所はパンデミック関連の紛争にBGB第313条を広範に適用した。連邦通常裁判所（Bundesgerichtshof）は2022年1月12日の画期的な判決（XII ZR 8/21）において、COVID-19パンデミック中の政府による営業停止命令は商業賃貸借契約の行為基礎の障害を構成し、賃借人にBGB第313条に基づく賃料の調整を請求する権利を与えると判示した。裁判所は、営業妨害の程度、賃借人の政府財政支援の利用、および閉鎖命令に帰すべき実際の収益減少の事例ごとの評価を要求する枠組みを確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所(BGH)" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所(BGH)<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 特別法における不可抗力（Höhere Gewalt）
 

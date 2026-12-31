@@ -4,7 +4,8 @@ name: "임차인 권리: 국가 간 비교 분석"
 date: "2025-02-25"
 nationality: "글로벌"
 occupation: ["법률 분석", "형사법", "비교법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/32/Jamsil_Apartment_Complex_Phase_5_(5460805782).jpg"
+imageCredit: "InSapphoWeTrust from Los Angeles, California, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Jamsil_Apartment_Complex_Phase_5_(5460805782).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Renting"
 lastUpdated: "2026-03-11"
@@ -103,6 +104,11 @@ lastUpdated: "2026-03-11"
 - **Lindsey v. Normet, 405 U.S. 56 (1972):** 연방대법원은 연방 헌법상 주거권이 존재하지 않으며, "적절한 주거"에 대한 필요성이 오리건 주에 이를 제공할 의무를 부과하지 않는다고 판시하였다. 이는 부적절한 주거에 대한 연방 헌법적 이의를 제한하는 기본 판례로 남아 있다.
 - **Block v. Hirsh, 256 U.S. 135 (1921):** 연방대법원은 임대료 규제가 경찰권의 합법적 행사로서 합헌임을 인정하여, 임대료 규제가 그 자체로 위헌적 수용에 해당하지 않는다는 지속적 원칙을 확립하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 건물" loading="lazy" />
+<figcaption>2021년 CDC 퇴거 유예 조치를 무효화하고 1921년 Block v. Hirsh에서 임대료 규제를 합헌으로 본 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -141,6 +147,11 @@ Mietspiegel은 임대인 및 임차인 단체와 협력하여 지방자치단체
 - **BGH, VIII ZR 109/20 (2022년 1월 12일):** 연방대법원은 임대인이 자가사용(Eigenbedarf) 해지의 구체적 사유를 공개해야 하며, 가장적 Eigenbedarf 주장은 임차인에게 손해배상 및 복원 청구권을 부여하는 사기에 해당한다고 판시하였다.
 - **BGH, VIII ZR 277/16 (2017년 11월 22일):** 사회적 곤란 항변(§ 574)의 범위를 다루며, 고령 및 장기 거주가 Eigenbedarf에 대한 임대인의 정당한 이익을 무효로 할 수 있는 충분한 곤란을 구성할 수 있다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="카를스루에의 독일 연방헌법재판소" loading="lazy" />
+<figcaption>2021년 베를린 임대료 상한제(Mietendeckel)를 무효로 선언한 연방헌법재판소.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU 체계
 
 ### 협약 조항
@@ -156,6 +167,11 @@ Mietspiegel은 임대인 및 임차인 단체와 협력하여 지방자치단체
 - **Gladysheva v. Russia (2011, App. No. 7097/10):** 법원은 부동산 소유권 이전 과정에서 이전의 사기 거래로 인해 선의로 아파트를 매입한 임차인이 퇴거된 사건에서 제8조 및 제1의정서 제1조 위반을 인정하여, 임차인 및 점유자가 국가에 대해 행사 가능한 재산권을 가질 수 있음을 확립하였다.
 - **FH v. Sweden (2024, App. No. 69311/17, 허용결정):** 법원은 스웨덴이 노숙 가족에게 적절한 사회주택을 제공하지 못한 것이 제8조를 위반하는지 검토하여, 주거에 관한 적극적 의무에 대한 판례법 발전에 기여하였다.
 - **Bitto and Others v. Slovakia (2014, App. No. 30255/09):** Hutten-Czapska의 시범판결 접근 방식에 따라, 법원은 슬로바키아의 임대료 규제 제도가 인위적으로 낮은 규제 임대료를 유지하여 마찬가지로 임대인 재산권을 침해하였다고 판단하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 건물<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 회원국 의무
 

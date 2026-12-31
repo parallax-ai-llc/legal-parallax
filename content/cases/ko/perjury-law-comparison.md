@@ -4,7 +4,8 @@ name: "위증: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사법", "소송절차", "사법적 청렴성"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Statua_Iustitiae.jpg"
+imageCredit: "Deval Kulshrestha, <a href=\"https://commons.wikimedia.org/wiki/File:Statua_Iustitiae.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Perjury"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ lastUpdated: "2026-03-11"
 
 **남산 3억 원 사건:** 전 신한은행 회장 신상훈과 전 행장 이백순이 위증 혐의에 대해 무죄를 선고받았다. 항소심은 대법원 판례에 의거하여 피고인이 절차상 증인으로 증언할 자격이 있더라도 피고인으로서의 지위가 우선하며, 자신의 범죄와 관련된 허위 증언에 대해 위증으로 기소될 수 없다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원 청사." loading="lazy" />
+<figcaption>서울 서초동의 대법원 청사.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **이재명 위증교사 사건 (2024):** 이 정치적으로 민감한 사건은 위증교사법의 한계를 시험하였다. 검찰은 야당 대표에 대해 이 대표의 과거 형사 유죄판결에 대해 거짓말하도록 증인에게 지시한 혐의로 징역 3년을 구형하였다. 무죄 판결은 교사를 입증하기 위해 요구되는 높은 증거 기준을 부각하였다.
 
 ## 미국
@@ -90,6 +96,11 @@ lastUpdated: "2026-03-11"
 ### 주요 판례
 
 **Bronston v. United States, 409 U.S. 352 (1973):** 연방대법원은 선서 하에서 문자적으로는 진실이나 오해의 소지가 있는 답변은 위증에 해당하지 않는다고 만장일치로 판시하였다. 파산절차 중인 영화 프로듀서 사무엘 브론스턴은 스위스 은행 계좌를 가진 적이 있느냐는 질문에 자신의 회사가 약 6개월간 그곳에 계좌를 가지고 있었다고 답변하였다 -- 이는 5년간 보유한 자신의 개인 스위스 계좌를 은폐한 진실한 진술이었다. 법원은 위증 법률이 고의적 허위를 대상으로 하며 오해의 소지가 있는 함의는 대상이 아니며, 정확한 후속 질문을 할 부담은 심문 변호사에게 있다고 판단하였다. 이 사건은 "문자적 진실" 항변에 관한 선례적 권위로 남아 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Bronston v. United States(1973)에서 연방 위증죄를 문자 그대로 거짓인 답변으로 한정한 미국 연방대법원." loading="lazy" />
+<figcaption>Bronston v. United States(1973)에서 연방 위증죄를 문자 그대로 거짓인 답변으로 한정한 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **United States v. Dunnigan, 507 U.S. 87 (1993):** 연방대법원은 공판 증언 중 범한 위증에 대한 양형 가중을 지지하였다. 샤론 더니건은 코카인 공모 재판에서 자신의 변호를 위해 증언하면서 다른 증인들의 유죄 입증 진술을 부인하였다. 지방법원은 그녀가 위증을 범하였다고 인정하고 양형지침 제3C1.1조에 따라 형을 가중하였다. 법원은 이 관행이 피고인이 중요한 사항에 대해 고의적으로 허위 증언을 하였다는 구체적 인정을 하는 경우, 자신의 변호를 위해 증언할 권리를 위헌적으로 제한하지 않는다고 판시하였다.
 
@@ -140,6 +151,11 @@ lastUpdated: "2026-03-11"
 ### ECHR 주요 판례
 
 **Vidal v. Belgium (1992):** 유럽재판소는 브뤼셀 항소법원이 어떠한 변호 측 증인도 심문하지 않고 탈옥 방조 혐의의 교도관 신청인에게 징역 4년을 선고한 경우 제6조 위반을 인정하였다. 재판소는 제6조 제3항 (d)가 요청된 모든 증인을 심문할 것을 요구하지는 않으나, 이유 없이 변호 측 증인의 심문을 거부하는 것은 공정한 재판에 양립할 수 없는 정도로 변호 권리를 제한한다고 판시하였다. 이 사건은 신뢰할 수 없거나 허위의 증거에 대한 안전장치로서 대심적 증거 검증의 중요성을 강조한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Doorson v. The Netherlands (1996):** 재판소는 익명 증인 증언의 사용을 수용하였으나 유죄판결이 그러한 증언에 "유일하게 또는 결정적으로" 기초해서는 안 된다고 판시하였다. 이 원칙은 이후 "유일한 또는 결정적" 규칙으로 법제화되어, 다투어지지 않은 -- 그리고 잠재적으로 허위인 -- 증언이 유죄판결의 기초가 될 위험을 제한한다.
 

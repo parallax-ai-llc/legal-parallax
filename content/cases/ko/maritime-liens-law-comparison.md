@@ -4,7 +4,8 @@ name: "해상유치권: 다국적 비교 분석"
 date: "2026-03-16"
 nationality: "국제"
 occupation: ["법률 분석", "비교법", "해사 및 해상법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Korea_busan_pusan_harbour_cargo_container_terminal.JPG/1280px-Korea_busan_pusan_harbour_cargo_container_terminal.JPG"
+imageCredit: "Martin Pueschel Eastberliner, <a href=\"https://commons.wikimedia.org/wiki/File:Korea_busan_pusan_harbour_cargo_container_terminal.JPG\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maritime_lien"
 lastUpdated: "2026-03-16"
@@ -184,6 +185,11 @@ lastUpdated: "2026-03-16"
 
 독일의 해상유치권법은 독일상법전(HGB) 제5편(해상거래) 제596조~제604조에 성문화되어 있으며, 2013년 해상거래법개혁법(Seehandelsrechtsreformgesetz)에 의해 대폭 개혁되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Hamburg_Hafen.jpg/1280px-Hamburg_Hafen.jpg" alt="독일 최대 항구인 함부르크항" loading="lazy" />
+<figcaption>독일 최대 항구인 함부르크항<span class="credit">4ever-online.de, <a href="https://commons.wikimedia.org/wiki/File:Hamburg_Hafen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **HGB 제596조~제604조:** 이 규정들은 선박채권자권(Schiffsglaubigerrechte), 즉 선박에 대한 우선적 청구를 확립한다.
 
 ### 해상유치권의 범주
@@ -300,6 +306,11 @@ lastUpdated: "2026-03-16"
 ### ECHR 판례법
 
 **제1의정서 제1조 (재산의 보호):** 선박저당, 해상유치권, 선박에 대한 이해관계는 협약에 의해 보호되는 "재산"에 해당한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Credito Fondiario v. Italy (Application No. 26772/95, ECtHR, 2001년 2월 15일 판결):** 선박저당이 아닌 토지저당에 관한 사건이지만, 법원의 집행 절차에서 담보 청구의 우선순위에 대한 분석은 해상유치권 우선순위에 직접 적용 가능하다. 법원은 집행 절차에서 우선 청구의 입법적 순서 변경이 비례성 분석을 요하는 재산에 대한 간섭에 해당할 수 있다고 판시하였다.
 

@@ -4,7 +4,8 @@ name: "Separation of Powers: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Political Science", "Government Structure"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Montesquieu_1.png"
+imageCredit: "After Jacques-Antoine Dassier, <a href=\"https://commons.wikimedia.org/wiki/File:Montesquieu_1.png\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Separation_of_powers"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ The separation of powers -- the constitutional principle that governmental autho
 
 The 1987 Constitution establishes a presidential system with the separation of powers as a structural principle. While no single article explicitly declares the separation of powers, it is derived from the constitutional architecture: Chapter III (국회, National Assembly) establishes the legislature, Chapter IV (정부, Government) the executive, and Chapter V (법원, Courts) and Chapter VI (헌법재판소, Constitutional Court) the judiciary.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="The Constitutional Court of Korea in Seoul. It decides presidential impeachments and competence disputes between state organs." loading="lazy" />
+<figcaption>The Constitutional Court of Korea in Seoul. It decides presidential impeachments and competence disputes between state organs.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ### Executive Branch
 
 The President (대통령) is directly elected for a single five-year term (Article 70). The President serves as both head of state and head of government, commands the armed forces (Article 74), appoints the Prime Minister with National Assembly consent (Article 86), appoints ministers on the Prime Minister's recommendation (Article 87), and exercises emergency powers subject to National Assembly ratification (Article 76).
@@ -58,6 +64,11 @@ The Korean system features inherent tensions between the President and the Natio
 ### Legal Framework
 
 The Constitution distributes governmental power across three articles: Article I vests "all legislative Powers" in Congress; Article II vests "the executive Power" in the President; and Article III vests "the judicial Power" in the Supreme Court and inferior courts. The Framers, influenced by Montesquieu's De l'Esprit des Lois (1748) and their experience with British executive overreach, designed an elaborate system of checks and balances.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/Harry_S._Truman.jpg" alt="President Harry S. Truman, whose 1952 seizure of steel mills was struck down in Youngstown Sheet &amp; Tube Co. v. Sawyer." loading="lazy" />
+<figcaption>President Harry S. Truman, whose 1952 seizure of steel mills was struck down in Youngstown Sheet &amp; Tube Co. v. Sawyer.<span class="credit">Frank Gatteri, United States Army Signal Corps, <a href="https://commons.wikimedia.org/wiki/File:Harry_S._Truman.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Checks and Balances
 
@@ -87,6 +98,11 @@ The nondelegation doctrine -- which holds that Congress may not delegate its leg
 
 The Grundgesetz establishes a parliamentary system in which the principle of separation of powers (Gewaltenteilung) is implicit in the constitutional architecture and explicitly referenced in Article 20(2): "All state authority is derived from the people. It shall be exercised by the people through elections and other votes and through specific legislative, executive, and judicial bodies."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg" alt="The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe. It polices the balance between the Bundestag, the federal government and the Länder." loading="lazy" />
+<figcaption>The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe. It polices the balance between the Bundestag, the federal government and the Länder.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### The Parliamentary Model
 
 Unlike the strict separation in the United States and South Korea, Germany's parliamentary system involves significant executive-legislative interconnection (Gewaltenverschränkung):
@@ -115,6 +131,11 @@ Article 97(1) declares judges independent and subject only to the law. The Bunde
 ### EU Institutional Balance
 
 The EU does not formally employ the term "separation of powers" but operates on the principle of institutional balance, under which each EU institution must act within the limits of the powers conferred upon it by the treaties (Article 13(2) TEU).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Warszawa_-_Trybuna%C5%82_Konstytucyjny%2C_DSC_1460.JPG/1280px-Warszawa_-_Trybuna%C5%82_Konstytucyjny%2C_DSC_1460.JPG" alt="Poland's Constitutional Tribunal in Warsaw; Xero Flor v. Poland (2021) found it was not a lawfully established tribunal." loading="lazy" />
+<figcaption>Poland's Constitutional Tribunal in Warsaw; Xero Flor v. Poland (2021) found it was not a lawfully established tribunal.<span class="credit">Wistula, <a href="https://commons.wikimedia.org/wiki/File:Warszawa_-_Trybuna%C5%82_Konstytucyjny,_DSC_1460.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | Institution | Primary Function | Treaty Basis |
 |------------|-----------------|--------------|

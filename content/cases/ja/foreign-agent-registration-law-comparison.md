@@ -4,7 +4,8 @@ name: "外国代理人登録：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["選挙法", "国家安全保障", "透明性法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg/1280px-2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg"
+imageCredit: "Gunnar Klack, <a href=\"https://commons.wikimedia.org/wiki/File:2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_Agents_Registration_Act"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-11"
 
 2022年大統領選挙を標的とした外国影響工作の露呈を受け、包括的な外国代理人登録法（외국대리인등록법）を提案する複数の法案が国会に提出された。推進者は、特に米国と中国の間における韓国の地政学的立場を踏まえ、外国政府および国有企業によるロビー活動に関する透明性の必要性を主張している。反対者は、そのような法制が正当な学術的・文化的交流を抑圧し、在外韓国人ディアスポラコミュニティに不均衡な影響を及ぼし、ロシアの外国代理人法の権威主義的可能性を再現し得るとの懸念を示している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg" alt="ソウル汝矣島の韓国国会議事堂" loading="lazy" />
+<figcaption>ソウル汝矣島の韓国国会議事堂<span class="credit">Alain Seguin, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### 法的枠組み
@@ -99,6 +105,11 @@ FARAの執行は歴史的に最小限であり、司法省は刑事訴追より�
 
 ドイツの外国代理活動の規制は大きな変革を遂げ、2024年の外国代理人透明性法に結実した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="連邦議会が置かれるベルリンの国会議事堂(ライヒスターク)" loading="lazy" />
+<figcaption>連邦議会が置かれるベルリンの国会議事堂(ライヒスターク)<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **第99条StGB――外国勢力のための諜報活動（Geheimdienstliche Agententätigkeit）：** ドイツ刑法典の国家に対する犯罪の章に属するこの刑事規定は、ドイツ連邦共和国に向けられた外国勢力またはその仲介者のための情報活動に従事することを犯罪化している。刑罰は5年以下の懲役または罰金である。第99条は、公開のロビー活動や擁護活動ではなく、秘密の情報収集に焦点を当てている。
 
 **ロビー活動登録法（Lobbyregistergesetz, 2022年）：** 2022年1月1日に施行されたこの法律は、連邦議会および連邦政府に影響を及ぼそうとする利益代表者の義務的な公開登録簿を設置した。外国代理人を特に対象としたものではないが、外国の利益のために活動し連邦機関に向けたロビー活動を行う団体は登録対象となる。登録者は顧客、関心分野、および財務資源を開示しなければならない。
@@ -124,6 +135,11 @@ FARAの執行は歴史的に最小限であり、司法省は刑事訴追より�
 ### Ecodefence v. Russia（大法廷、2022年）
 
 Ecodefence and Others v. Russia（Application No. 9988/13、2022年6月14日判決）における画期的な大法廷判決は、ロシアの2012年非営利団体外国代理人法（一般に「外国代理人法」と呼ばれる）を取り上げた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所(人権宮)" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所(人権宮)<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **背景：** ロシアの法律は、外国から資金を受け取り、広く定義された「政治活動」に従事する非営利団体に対し、「外国代理人」として登録することを義務付けた――これはソビエト時代に由来する強い蔑称的含意を持つ用語である。外国代理人に指定された団体は、強化された報告義務、すべての公表物への義務的表示、および定期的な監査の対象とされた。不遵守には重大な金銭的罰則および強制解散の可能性が伴った。
 

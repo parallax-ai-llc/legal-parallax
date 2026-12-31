@@ -4,7 +4,8 @@ name: "ビザ制度：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["入管法", "国際関係", "行政法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Visa_stamps.jpg/1280px-Visa_stamps.jpg"
+imageCredit: "Ged Carroll, <a href=\"https://commons.wikimedia.org/wiki/File:Visa_stamps.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Travel_visa"
 lastUpdated: "2026-03-11"
@@ -52,6 +53,11 @@ lastUpdated: "2026-03-11"
 
 韓国電子渡航認証（K-ETA）は2021年9月1日に導入され、ビザ免除国の国民に渡航前の電子認証の取得を義務づけた。ただし、このシステムは2023年4月に22か国の国民に対して停止され、その後、観光促進の一環として2025年12月までK-ETA対象のすべての国について停止された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Incheon_International_Airport_Terminal_1_Departure.jpg/1280px-Incheon_International_Airport_Terminal_1_Departure.jpg" alt="仁川国際空港第1ターミナルの内部" loading="lazy" />
+<figcaption>K-ETAを利用するビザ免除旅行者の主要な入国地点である仁川国際空港。<span class="credit">Arne Müseler, <a href="https://commons.wikimedia.org/wiki/File:Incheon_International_Airport_Terminal_1_Departure.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### 最近の改革
 
 - **2023年：** 最低収入基準を超えるリモートワーカー向けのデジタルノマドビザ（F-1-D、워케이션 비자）の導入
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 米国のビザ制度は世界で最も複雑であり、80以上の異なるビザカテゴリーを有する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg/1280px-Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg" alt="米国国務省本部ハリー・S・トルーマン・ビル" loading="lazy" />
+<figcaption>移民国籍法に基づき在外公館で米国ビザを発給する国務省。<span class="credit">U.S. Department of State, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building,_Washington,_D.C.,_spring_2024_-_15.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **非移民ビザカテゴリー（INA § 101(a)(15)）：**
 
@@ -151,6 +162,11 @@ H-1B専門職ビザは米国移民政策の最も議論の多い要素である�
 ### EUの共通ビザ政策
 
 EUの共通ビザ政策は、自由・安全・司法の領域の最も統合された側面のひとつである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Map_of_the_Schengen_Area.svg/1280px-Map_of_the_Schengen_Area.svg.png" alt="シェンゲン圏の地図" loading="lazy" />
+<figcaption>査証コードに基づき統一短期ビザを発給するシェンゲン圏。<span class="credit">Rob984, <a href="https://commons.wikimedia.org/wiki/File:Map_of_the_Schengen_Area.svg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **ビザコード（Regulation (EC) No 810/2009、改正済み）：**
 - シェンゲンビザ発給の統一規則
@@ -255,6 +271,11 @@ COVID-19パンデミックはデジタルノマドおよびリモートワーク
 ### ビザ詐欺および文書セキュリティ
 
 すべての法域がビザ詐欺および文書の完全性に関する継続的な課題に直面している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Passport_stamps.jpg" alt="パスポートに押された出入国スタンプ" loading="lazy" />
+<figcaption>パスポートの出入国スタンプ。EUの出入国システム(EES)はこれを電子記録に置き換える。<span class="credit">Jesse Edwards, <a href="https://commons.wikimedia.org/wiki/File:Passport_stamps.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 - **生体認証の統合：** すべての法域がビザ申請に生体情報データ（指紋、顔画像）を要求している。EUのビザ情報システム（VIS）はすべてのシェンゲンビザ申請者の生体情報データを保存している
 - **韓国：** 韓国出入国統合システム（KIIS）は入国港での生体認証を組み込んでいる。K-ETAシステムはビザ免除渡航者の事前審査を提供している

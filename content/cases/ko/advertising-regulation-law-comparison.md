@@ -4,7 +4,8 @@ name: "광고 규제: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["미디어법", "소비자 보호", "상법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Litfa%C3%9Fs%C3%A4ule_Oberfeldstra%C3%9Fe_Berlin-Biesdorf_01.jpg"
+imageCredit: "Singlespeedfahrer, <a href=\"https://commons.wikimedia.org/wiki/File:Litfa%C3%9Fs%C3%A4ule_Oberfeldstra%C3%9Fe_Berlin-Biesdorf_01.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Advertising_regulation"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 **표시·광고의 공정화에 관한 법률:** KFTC가 집행하는 주요 소비자 보호 법률로 광고를 규율한다. 이 법은 허위 또는 과장 광고, 기만적 광고, 부당하게 비교하는 광고, 경쟁자를 비방하는 광고를 금지한다. KFTC는 시정명령, 과징금(관련 매출의 최대 2%), 형사 고발을 할 수 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="정부세종청사에 있는 공정거래위원회." loading="lazy" />
+<figcaption>정부세종청사에 있는 공정거래위원회.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **공정거래위원회 가이드라인:**
 
@@ -68,6 +74,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 **FTC법(15 U.S.C. Section 45):** Section 5는 "상업에 영향을 미치는 불공정하거나 기만적인 행위 또는 관행"을 금지한다. FTC는 중요한 표시나 누락이 합리적 소비자를 오도할 가능성이 있는 경우 광고를 기만적인 것으로 해석한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="워싱턴 D.C.의 미국 연방거래위원회(FTC) 본부(에이펙스 빌딩)." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방거래위원회(FTC) 본부(에이펙스 빌딩).<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **상업적 표현 법리:**
 
@@ -173,6 +184,11 @@ Regulation (EU) 2022/2065(DSA)는 온라인 광고에 대한 중요한 새 요�
 ### ECHR 상업적 표현
 
 **Markt Intern Verlag v. Germany(Application No. 10572/83, 1989년 11월 20일 판결):** 법원은 상업적 표현이 Article 10 보호에 해당하지만, 국가가 정치적 또는 예술적 표현에 비해 규제에서 더 넓은 판단 여지를 누린다고 판시했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="브뤼셀에 있는 유럽연합 집행위원회 본부 베를레몽 빌딩." loading="lazy" />
+<figcaption>브뤼셀에 있는 유럽연합 집행위원회 본부 베를레몽 빌딩.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Mouvement Raelien Suisse v. Switzerland(Application No. 16354/06, 대재판부, 2012년 7월 13일 판결):** 대재판부는 종교 운동에 의한 포스터 광고를 허용하지 않은 스위스의 거부를 인정하며, 상업적 광고 제한에 대한 넓은 판단 여지를 확인했다.
 

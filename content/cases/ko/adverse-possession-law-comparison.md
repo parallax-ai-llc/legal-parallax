@@ -4,7 +4,8 @@ name: "취득시효: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["재산법", "민법", "부동산법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Belchen_Boundary_Stone.jpg/1280px-Belchen_Boundary_Stone.jpg"
+imageCredit: "Prosthetic Head, <a href=\"https://commons.wikimedia.org/wiki/File:Belchen_Boundary_Stone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adverse_possession"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 취득시효 원칙은 민법에 성문화되어 있으며, 시효에 대한 대륙법 전통의 체계적 접근을 반영한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초구에 있는 대법원." loading="lazy" />
+<figcaption>서울 서초구에 있는 대법원.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **제245조(부동산의 취득시효):**
 
@@ -105,6 +111,11 @@ lastUpdated: "2026-03-11"
 
 독일의 취득시효에 대한 접근은 재산 소유권의 매우 신뢰할 수 있는 기록을 제공하고 부동산에 대한 취득시효의 실질적 필요성을 상당히 줄이는 토지등기부(Grundbuch) 제도에 의해 크게 형성된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg/1280px-Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg" alt="타우버비쇼프스하임 지방법원 부동산등기과(Grundbuchamt). 독일의 부동산등기부는 점유에 의한 취득을 대부분 대신한다." loading="lazy" />
+<figcaption>타우버비쇼프스하임 지방법원 부동산등기과(Grundbuchamt). 독일의 부동산등기부는 점유에 의한 취득을 대부분 대신한다.<span class="credit">Triplec85, <a href="https://commons.wikimedia.org/wiki/File:Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BGB 제900조 -- 등기부상 시효(Tabularersitzung):** 실제로 소유자가 아닌데도 토지등기부에 소유자로 등기된 자는 등기가 된 후 30년이 경과하고 그 기간 동안 해당 부지를 소유자적으로 점유(Eigenbesitz)한 경우 소유권을 취득한다. 진정한 소유자의 토지등기부 정정(제894조 BGB) 청구권은 시효에 의해 소멸한다.
 
 이 규정에는 여러 독특한 특징이 있다. 첫째, 등기를 요구한다 -- 점유자가 실제로 토지등기부에 소유자로 등기되어 있어야 하며, 등기 없는 순수한 사실상의 점유는 부동산 소유권으로 성숙할 수 없다. 둘째, 소유자적 점유(Eigenbesitz, 제872조 BGB)를 요구한다 -- 점유자가 소유자로서 점유하려는 의사로 재산에 대한 실질적 지배를 행사해야 한다. 셋째, 30년 기간은 비교법상 가장 긴 기간에 속한다.
@@ -128,6 +139,11 @@ lastUpdated: "2026-03-11"
 ### ECHR 비례성 분석
 
 유럽인권재판소는 Protocol No. 1의 Article 1에 따라 취득시효를 검토하며, 국내 취득시효 체계가 점유자의 이익과 원 소유자의 이익 사이에 공정한 균형을 달성하는지를 평가했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 법정." loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **JA Pye (Oxford) Ltd v. United Kingdom(Application No. 44302/02, 대재판부, 2007):** 취득시효에 관한 가장 중요한 ECHR 판결이다. Oxford 인근 23헥타르의 농지를 소유한 신청인은 점유자(농부)가 12년간 허가 없이 토지를 점유한 후 영국 Limitation Act 1980에 따른 취득시효로 재산을 상실했다. 대재판부는 10대 7로 영국의 취득시효 체계가 Protocol No. 1의 Article 1을 위반하지 않는다고 판시했다. 다수의견은 취득시효가 재산의 "박탈"이 아닌 "사용의 통제"이며, 소유자가 조치를 취하여 시효를 중단할 수 있는 가능성과 함께 12년의 법정 기간이 경쟁적 이익 간의 공정한 균형을 달성한다고 판단했다. 그러나 7명의 반대 의견 재판관은 이 체계가 원 소유자에게 불비례적 부담을 부과한다고 주장했다.
 

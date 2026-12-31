@@ -4,7 +4,8 @@ name: "性侵害与强奸：跨司法管辖区比较"
 date: "2025-01-10"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "比较法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Nein_heisst_nein%21_%285192419552%29_%28cropped%29.jpg/1280px-Nein_heisst_nein%21_%285192419552%29_%28cropped%29.jpg"
+imageCredit: "Max Pfandl from Vienna, Austria, <a href=\"https://commons.wikimedia.org/wiki/File:Nein_heisst_nein!_(5192419552)_(cropped).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sexual_assault"
 lastUpdated: "2026-03-11"
@@ -19,6 +20,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国《刑法》（형법）主要通过第297条至第303条处理性暴力犯罪，辅以《性暴力犯罪处罚等特例法》（성폭법）和《性暴力防止及被害人保护法》。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="位于首尔汝矣岛的韩国国会议事堂。2018年#MeToo运动后,韩国多次修订性暴力相关法律。" loading="lazy" />
+<figcaption>位于首尔汝矣岛的韩国国会议事堂。2018年#MeToo运动后,韩国多次修订性暴力相关法律。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **第297条——强奸（강간죄）：**以暴力或胁迫手段与他人发生性交者，处三年以上有期徒刑。韩国大法院一贯将该条解释为要求暴力或胁迫的程度须足以使被害人不能抗拒——这一标准对控方施加了极高的举证负担。
 
@@ -57,6 +63,11 @@ lastUpdated: "2026-03-11"
 
 美国性侵害法在联邦、州和军事管辖权中运行，各地差异显著。强奸的历史普通法定义——"以暴力违背妇女意愿与之发生性关系"——自20世纪70年代以来逐步改革，但改革的速度和方向因司法管辖区而大不相同。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Women%27s_March_on_Washington_%2832593123745%29.jpg/1280px-Women%27s_March_on_Washington_%2832593123745%29.jpg" alt="2017年华盛顿特区女性大游行,是#MeToo运动之前社会运动浪潮的一部分。" loading="lazy" />
+<figcaption>2017年华盛顿特区女性大游行,是#MeToo运动之前社会运动浪潮的一部分。<span class="credit">Mobilus In Mobili, <a href="https://commons.wikimedia.org/wiki/File:Women%27s_March_on_Washington_(32593123745).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **联邦法律：**在2022年之前，联邦法律在特定情境（联邦财产、印第安领地、军队）之外缺乏处理非自愿强奸的一般性法规。2022年《暴力侵害妇女法》重新授权法案引入了18 U.S.C. Section 2244A，将明知在未经他人同意（包括通过胁迫）的情况下与之发生性行为定为犯罪。这标志着首部基于缺乏同意的一般性联邦性侵害法规。
 
 **军事法（10 U.S.C. Section 920——《统一军事司法法典》第120条）：**《统一军事司法法典》提供了全面定义：同意是具有行为能力的人对相关行为自愿给予的同意。通过言语或行为表达的不同意即意味着没有同意；缺乏言语或身体抵抗不构成同意；因使用武力、武力威胁或使他人处于恐惧状态而导致的屈从不构成同意。
@@ -93,6 +104,11 @@ lastUpdated: "2026-03-11"
 ### 2016年前的法律框架
 
 2016年之前，《刑法》第177条要求性侵害或强奸必须通过以下三种强制手段之一实施：（1）使用暴力，（2）威胁生命或身体安全，或（3）利用被害人不受保护且处于加害人支配之下的处境。这一框架留下了重大漏洞——被害人说了"不"但未遭受暴力或明确威胁的情形不在涵盖范围内，而被害人的所谓"休克"或"僵化"反应可能意味着不构成犯罪。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="德国联邦议院所在地——柏林国会大厦。2016年联邦议院通过了修订《刑法典》第177条的“不就是不”(Nein heißt Nein)改革。" loading="lazy" />
+<figcaption>德国联邦议院所在地——柏林国会大厦。2016年联邦议院通过了修订《刑法典》第177条的“不就是不”(Nein heißt Nein)改革。<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 2016年"Nein heißt Nein"改革
 
@@ -131,6 +147,11 @@ lastUpdated: "2026-03-11"
 ### M.C. v. Bulgaria（申请号39272/98，2003年）
 
 M.C. v. Bulgaria案是欧洲人权法院的里程碑案件，确立了各国对所有非自愿性行为承担将其定为犯罪并予以有效调查的积极义务这一基本原则。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="欧洲委员会总部——斯特拉斯堡欧洲宫。《伊斯坦布尔公约》(2011年)要求以同意为基础界定强奸。" loading="lazy" />
+<figcaption>欧洲委员会总部——斯特拉斯堡欧洲宫。《伊斯坦布尔公约》(2011年)要求以同意为基础界定强奸。<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **事实：**申请人M.C.在被指控于1995年7月31日和8月1日遭到两名男子强奸时年仅14岁。保加利亚当局进行了调查但中止了起诉，认定缺乏关于暴力或抵抗的充分证据。申请人主张保加利亚要求证明身体抵抗的要求违反了其依《欧洲人权公约》享有的权利。
 

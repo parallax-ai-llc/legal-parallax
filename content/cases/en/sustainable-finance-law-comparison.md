@@ -4,7 +4,8 @@ name: "Sustainable Finance Regulation: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Financial Regulation"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Nordsee_One_Offshore_Windpark.jpg/1280px-Nordsee_One_Offshore_Windpark.jpg"
+imageCredit: "Capmat007, <a href=\"https://commons.wikimedia.org/wiki/File:Nordsee_One_Offshore_Windpark.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sustainable_finance"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ Sustainable finance regulation -- the legal frameworks governing the integration
 ### Legal Framework
 
 South Korea's sustainable finance framework is built on a combination of regulatory guidelines, the K-Taxonomy, and integration of sustainability factors into financial supervision. The approach reflects the government's commitment to carbon neutrality by 2050 and the recognition that financial system transformation is essential to achieving this goal.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="The Korea Exchange in Seoul, which oversees sustainability disclosure by listed companies." loading="lazy" />
+<figcaption>The Korea Exchange in Seoul, which oversees sustainability disclosure by listed companies.<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Korea Green Taxonomy (K-Taxonomy)
 
@@ -75,6 +81,11 @@ The Korea Stewardship Code (한국 스튜어드십 코드), modeled on the UK St
 
 The United States has no comprehensive federal sustainable finance legislation. Regulatory activity is fragmented across multiple agencies, and the field has become politically polarized, with sustainable finance provisions adopted under the Biden administration facing rollback pressures and state-level anti-ESG legislation creating a uniquely hostile regulatory environment in certain jurisdictions.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="SEC headquarters in Washington, D.C.; the agency adopted climate-related disclosure rules in 2024." loading="lazy" />
+<figcaption>SEC headquarters in Washington, D.C.; the agency adopted climate-related disclosure rules in 2024.<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### SEC ESG Fund Oversight
 
 The SEC has addressed ESG investment products through existing regulatory authority:
@@ -114,6 +125,11 @@ This guidance faced immediate political opposition, with Republican members of C
 ### Legal Framework
 
 Germany, as the eurozone's largest economy and a leading green bond market, implements the full suite of EU sustainable finance regulations while adding national-level supervisory guidance and market infrastructure.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg" alt="BaFin, which supervises sustainability risk management and ESG disclosures of German financial institutions." loading="lazy" />
+<figcaption>BaFin, which supervises sustainability risk management and ESG disclosures of German financial institutions.<span class="credit">Thomas Wolf (Der Wolf im Wald), <a href="https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### BaFin Sustainable Finance Guidance
 
@@ -164,6 +180,11 @@ The cornerstone of EU sustainable finance regulation, the Taxonomy establishes a
 6. Protection and restoration of biodiversity and ecosystems
 
 An activity qualifies as environmentally sustainable if it: (a) makes a substantial contribution to one or more objectives; (b) does no significant harm to other objectives; (c) complies with minimum social safeguards; and (d) meets technical screening criteria in delegated acts.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="The Berlaymont building, seat of the European Commission, architect of the EU Taxonomy and the SFDR." loading="lazy" />
+<figcaption>The Berlaymont building, seat of the European Commission, architect of the EU Taxonomy and the SFDR.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Controversy:** The Complementary Delegated Act (2022/1214) including nuclear energy and natural gas under certain conditions as transitional activities generated significant controversy, with Austria and Luxembourg challenging the inclusion in Case T-628/22 before the EU General Court (dismissed in 2024).
 

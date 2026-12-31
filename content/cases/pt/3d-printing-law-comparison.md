@@ -4,7 +4,8 @@ name: "Legislacao sobre Impressao 3D: Comparacao entre Jurisdicoes"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Analise Juridica", "Direito Comparado", "Direito da Tecnologia"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Prusa_i3_3D_Printer_-_Reprap_-_Completed.jpg/1280px-Prusa_i3_3D_Printer_-_Reprap_-_Completed.jpg"
+imageCredit: "John Abella, <a href=\"https://commons.wikimedia.org/wiki/File:Prusa_i3_3D_Printer_-_Reprap_-_Completed.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/3D_printing"
 lastUpdated: "2026-03-16"
@@ -63,6 +64,11 @@ A Coreia do Sul e notavel por ter promulgado o primeiro estatuto dedicado do mun
 
 Os Estados Unidos nao possuem legislacao dedicada a impressao 3D, aplicando marcos juridicos existentes aos desafios multifacetados da tecnologia.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Liberator.3d.gun.vv.01.jpg/1280px-Liberator.3d.gun.vv.01.jpg" alt="O Liberator, pistola de tiro único projetada pela Defense Distributed em 2013 e impressa quase inteiramente em plástico." loading="lazy" />
+<figcaption>O Liberator, pistola de tiro único projetada pela Defense Distributed em 2013 e impressa quase inteiramente em plástico.<span class="credit">Vvzvlad, <a href="https://commons.wikimedia.org/wiki/File:Liberator.3d.gun.vv.01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Propriedade Intelectual:**
 
 - **Legislacao de Patentes (35 U.S.C.):** A violacao direta sob a Section 271(a) ocorre quando uma pessoa fabrica, usa ou vende uma invencao patenteada sem autorizacao. Fabricar um objeto impresso em 3D que incorpore uma invencao patenteada constitui violacao direta. Questoes mais complexas surgem em relacao a violacao indireta: Section 271(b) (induzimento) e Section 271(c) (violacao contributiva) podem alcancar a distribuicao de arquivos CAD que permitem a outros imprimir em 3D objetos patenteados. O distribuidor de um arquivo CAD pode ser responsabilizado por induzimento se tiver intencao especifica de encorajar a violacao de patente, ou por violacao contributiva se o arquivo CAD nao tiver uso substancial nao infrator.
@@ -72,6 +78,11 @@ Os Estados Unidos nao possuem legislacao dedicada a impressao 3D, aplicando marc
 ### Armas de Fogo Impressas em 3D
 
 **Undetectable Firearms Act (18 U.S.C. Section 922(p)):** Proibe a fabricacao, importacao, venda, remessa, entrega, posse, transferencia ou recebimento de qualquer arma de fogo que nao seja detectavel por detectores de metais de passagem ou que nao gere uma imagem distinguivel de outros objetos quando examinada por maquinas de raios-X. A Lei foi promulgada em 1988 e reautorizada periodicamente, com sua aplicacao a armas de fogo impressas em 3D (muitas das quais sao de plastico) sendo uma preocupacao central.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/3-D_Printing_at_FDA_%288215%29.jpg/1280px-3-D_Printing_at_FDA_%288215%29.jpg" alt="Pesquisadores da FDA examinam em laboratório componentes de dispositivos médicos impressos em 3D." loading="lazy" />
+<figcaption>Pesquisadores da FDA examinam em laboratório componentes de dispositivos médicos impressos em 3D.<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:3-D_Printing_at_FDA_(8215).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Defense Distributed v. U.S. Department of State:** A Defense Distributed, fundada por Cody Wilson, buscou publicar arquivos CAD de armas de fogo imprimiveis em 3D online. O U.S. Department of State inicialmente bloqueou a publicacao sob o ITAR, argumentando que os arquivos constituiam artigos de defesa cuja exportacao exigia licenca. Em 2018, o Department of State resolveu o caso, efetivamente permitindo a publicacao, mas multiplos estados (liderados por Washington) obtiveram liminar bloqueando a distribuicao. O caso levantou questoes fundamentais sobre a interseccao entre a Primeira Emenda, controles de exportacao de armas e tecnologia de fabricacao digital.
 
@@ -96,6 +107,11 @@ Os Estados Unidos nao possuem legislacao dedicada a impressao 3D, aplicando marc
 ### Marco Juridico
 
 A Alemanha regula a impressao 3D dentro do marco regulatorio da UE, com a legislacao nacional fornecendo especificidade adicional em armas de fogo e seguranca de produtos.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/3-D_Printed_Prosthetic_Hand_%285229%29_%2818306292659%29.jpg/1280px-3-D_Printed_Prosthetic_Hand_%285229%29_%2818306292659%29.jpg" alt="Uma prótese de mão impressa em 3D — dispositivos médicos sob medida são um dos usos que mais crescem da fabricação aditiva." loading="lazy" />
+<figcaption>Uma prótese de mão impressa em 3D — dispositivos médicos sob medida são um dos usos que mais crescem da fabricação aditiva.<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:3-D_Printed_Prosthetic_Hand_(5229)_(18306292659).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Propriedade Intelectual:**
 
@@ -138,6 +154,11 @@ A PLD revisada e particularmente significativa para a impressao 3D por causa de 
 ### Regulamento de Maquinas da UE (Regulation (EU) 2023/1230)
 
 Substituindo a Machinery Directive 2006/42/EC a partir de janeiro de 2027, o novo Regulamento de Maquinas aplica-se as impressoras 3D como maquinas e aos produtos impressos em 3D que constituem maquinas ou componentes de maquinas. O Regulamento exige avaliacao de conformidade e marcacao CE, com atencao especifica aos processos de manufatura aditiva que podem afetar a integridade estrutural de pecas de maquinas.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="O hemiciclo do Parlamento Europeu em Estrasburgo." loading="lazy" />
+<figcaption>O hemiciclo do Parlamento Europeu em Estrasburgo.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Propriedade Intelectual no Nivel da UE
 

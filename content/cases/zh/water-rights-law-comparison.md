@@ -4,7 +4,8 @@ name: "水权：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["财产法", "环境法", "自然资源法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Soyang_River_Dam_231207.jpg/1280px-Soyang_River_Dam_231207.jpg"
+imageCredit: "Youngjin, <a href=\"https://commons.wikimedia.org/wiki/File:Soyang_River_Dam_231207.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Water_right"
 lastUpdated: "2026-03-11"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-11"
 ### 地表水（《河川法》）
 
 《河川法》（하천법）将河流分为国家河流（국가하천）和地方河流（지방하천）。所有河流均被分类为公共财产，超出基本家庭使用的河水使用需要相关河流管理机关的许可。该法建立了水的取用、引水和使用的许可制度，许可基于可用水量、对下游用户的影响、环境流量要求以及申请人的预期用途进行评估。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7f/Han_River_aerial_view.jpg" alt="首尔汉江航拍" loading="lazy" />
+<figcaption>流经首尔的汉江。根据《河川法》，河流属于公物，用水须经许可。<span class="credit">Brit in Seoul, <a href="https://commons.wikimedia.org/wiki/File:Han_River_aerial_view.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 地下水（《地下水法》）
 
@@ -89,6 +95,11 @@ lastUpdated: "2026-03-11"
 
 科罗拉多河流域正在进行的水危机体现了气候变化下优先占用的挑战。1922年《科罗拉多河契约》将该河的水分配给上流域（怀俄明、科罗拉多、犹他、新墨西哥）和下流域（亚利桑那、内华达、加利福尼亚）各州，根据后来证明是该河历史上异常潮湿时期的数据，每年共分配1500万英亩英尺。长期过度分配、长期干旱和气候变化已将米德湖和鲍威尔湖减少至历史低位，促使采取紧急削减措施、2023年下流域补充环境影响声明以及对2026年后运营指南的持续谈判。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Glen_Canyon_Dam%2C_Arizona.jpg/1280px-Glen_Canyon_Dam%2C_Arizona.jpg" alt="科罗拉多河上的格伦峡谷大坝和鲍威尔湖" loading="lazy" />
+<figcaption>科罗拉多河上的格伦峡谷大坝和鲍威尔湖。鲍威尔湖与米德湖水位下降是科罗拉多河危机的核心。<span class="credit">YosemiteYamper, <a href="https://commons.wikimedia.org/wiki/File:Glen_Canyon_Dam,_Arizona.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 联邦水法
 
 联邦水法通过《清洁水法》（《美国法典》第33编第1251-1387条）、《安全饮用水法》（《美国法典》第42编第300f-300j条）、《濒危物种法》（可能要求维持受保护物种的最低流量）以及联邦保留水权（Winters原则，确立联邦保留地的创建隐含地保留了足以满足保留地目的的水）覆盖州水权。
@@ -100,6 +111,11 @@ lastUpdated: "2026-03-11"
 德国将所有水资源视为需要国家管理的公共物品，反映了欧洲大陆的公共水治理传统。
 
 **Wasserhaushaltsgesetz (WHG, 联邦水资源法)：** WHG最初于1957年颁布，2009年全面修订以实施欧盟《水框架指令》，建立了水管理的联邦框架。《基本法》第72(3)条赋予联邦政府对水资源管理的并行立法权，而州（Länder）通过其Landeswassergesetze（州水法）实施和补充联邦法律。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Bislicher_Insel_Niederrhein_%2849779269688%29.jpg/1280px-Bislicher_Insel_Niederrhein_%2849779269688%29.jpg" alt="莱茵河下游比斯利歇岛河漫滩" loading="lazy" />
+<figcaption>莱茵河下游的比斯利歇岛河漫滩，德国仅存的少数天然河漫滩之一。<span class="credit">Federal Waterways Engineering and Research Institute, <a href="https://commons.wikimedia.org/wiki/File:Bislicher_Insel_Niederrhein_(49779269688).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 水使用许可
 
@@ -141,6 +157,11 @@ WHG将地下水分类为水循环的组成部分，需要特别保护。WHG第47
 
 **Commission v. Germany（硝酸盐）（案件C-543/16, 2018）：** 法院认定德国未采取足够措施防止农业源硝酸盐污染水源，未能履行《硝酸盐指令》91/676/EEC下的义务。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg" alt="卢森堡欧盟法院" loading="lazy" />
+<figcaption>欧盟法院在威悉河案(C-461/13)中确立了《水框架指令》下严格的水体“禁止恶化”义务。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 地下水指令（2006/118/EC）
 
 《地下水指令》确立了评估良好地下水化学状态的标准、识别污染物浓度显著上升趋势的标准以及防止或限制污染物输入地下水的措施。成员国必须为地下水污染物建立阈值并监测地下水质量趋势。
@@ -156,6 +177,11 @@ ECHR根据《公约》的几项规定处理了与水有关的问题：
 **Dubetska and Others v. Ukraine (Application No. 30499/03, 2011)：** 法院认定违反第8条，国家未能保护申请人的家庭环境免受工业水污染，认为国家在第8条下的积极义务延伸至确保有效保护免受影响生活质量和家庭享受的环境污染。
 
 **Hudorovič and Others v. Slovenia (Application Nos. 24816/14 and 25140/14, 2020)：** 法院在第8条下处理了饮用水和卫生获取问题，认为虽然《公约》下没有明确的水权，但缺乏获得安全饮用水和卫生可能涉及第8条，因为它影响私人和家庭生活的享受。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡欧洲人权法院大楼" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院，涉及用水的诉求依据公约第8条提出。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

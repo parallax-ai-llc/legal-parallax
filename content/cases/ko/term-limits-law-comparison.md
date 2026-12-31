@@ -4,7 +4,8 @@ name: "임기 제한: 국가 간 법적 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["선거법", "헌법", "통치"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/FDR_in_1933.jpg/1280px-FDR_in_1933.jpg"
+imageCredit: "Elias Goldensky, <a href=\"https://commons.wikimedia.org/wiki/File:FDR_in_1933.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Term_limit"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 대통령 임기 제한은 세계에서 가장 엄격한 수준이다: 재선 가능성이 전혀 없는 단일 5년 임기이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Blue_House_Seoul_3.jpg/1280px-Blue_House_Seoul_3.jpg" alt="서울의 청와대" loading="lazy" />
+<figcaption>옛 대통령 집무실 청와대. 1987년 이후 한국 대통령은 5년 단임이다.<span class="credit">kallerna, <a href="https://commons.wikimedia.org/wiki/File:Blue_House_Seoul_3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **헌법 제70조:** "대통령의 임기는 5년으로 하며, 중임할 수 없다." 이 규정은 제128조 제2항에 의해 보강되며, 동 조항은 대통령의 임기 연장이나 중임 허용을 위한 헌법 개정 제안이 해당 제안 당시 재임 중인 대통령에게는 효력이 없다고 규정한다.
 
@@ -59,6 +65,11 @@ lastUpdated: "2026-03-11"
 헌법재판소는 여러 결정에서 임기 제한 문제를 다루었다:
 
 **96헌마74 결정 (1996):** 헌법재판소는 제70조의 대통령 중임 금지가 1987년 헌법의 근본적 민주적 가치를 반영하는 핵심적 헌법 규정임을 확인하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_(2015).jpg/1280px-Constitutional_Court_of_Korea_(2015).jpg" alt="서울의 헌법재판소" loading="lazy" />
+<figcaption>서울의 헌법재판소<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **2004헌나1 결정 (2004, 대통령 탄핵):** 노무현 대통령 탄핵 심판에서 헌법재판소의 분석은 단임 체제를 주장된 헌법 위반의 중대성을 평가하는 요소로 암묵적으로 원용하며, 단임 대통령제가 헌법 규범에 대한 강화된 준수를 요구하는 방식으로 권한과 책임을 집중시킨다고 지적하였다.
 
@@ -118,6 +129,11 @@ lastUpdated: "2026-03-11"
 ### 수상 임기 제한 논쟁
 
 앙겔라 메르켈의 16년 재임 이후, 수상 임기 제한 제안이 새롭게 주목받았다. CDU/CSU는 자발적 2선 약속을 당 규약에 포함시키는 것을 잠시 논의하였다. 그러나 한스-페터 슈나이더와 크리스토프 묄러스를 포함한 헌법학자들은 공식적 수상 임기 제한이 헌법 개정을 요구하며, 영구 조항(기본법 제79조 제3항)에 의해 보호되는 의회 민주주의 원칙 하에서 연방의회가 선호하는 정부를 선출하고 유지할 주권적 권리와 충돌할 수 있다고 주장하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Angela_Merkel_2019_cropped.jpg/1280px-Angela_Merkel_2019_cropped.jpg" alt="앙겔라 메르켈" loading="lazy" />
+<figcaption>16년 재임으로 총리 임기 제한 논쟁을 다시 불러일으킨 앙겔라 메르켈.<span class="credit">Raimond Spekking, <a href="https://commons.wikimedia.org/wiki/File:Angela_Merkel_2019_cropped.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## ECHR / EU
 

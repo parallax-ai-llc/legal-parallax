@@ -4,7 +4,8 @@ name: "体育兴奋剂：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["体育法", "刑法", "公共卫生"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Berlinger_Bereg_Kit_doping_sampling_bottles_by_Augustas_Didzgalvis.jpg/1280px-Berlinger_Bereg_Kit_doping_sampling_bottles_by_Augustas_Didzgalvis.jpg"
+imageCredit: "Augustas Didžgalvis, <a href=\"https://commons.wikimedia.org/wiki/File:Berlinger_Bereg_Kit_doping_sampling_bottles_by_Augustas_Didzgalvis.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Doping_in_sport"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ lastUpdated: "2026-03-11"
 - 结果管理和处罚
 - 教育和预防项目
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Park_Tae-hwan.jpg" alt="游泳运动员朴泰桓,2015年因药检阳性被禁赛18个月。" loading="lazy" />
+<figcaption>游泳运动员朴泰桓,2015年因药检阳性被禁赛18个月。<span class="credit">LGEPR, <a href="https://commons.wikimedia.org/wiki/File:Park_Tae-hwan.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 该法未将运动员自我使用兴奋剂定为犯罪。反兴奋剂违规行为由体育联合会依据WADA条例施加行政处罚——主要是比赛禁令。
 
 **KADA（한국도핑방지위원회）：** KADA成立于2006年，作为韩国的国家反兴奋剂组织，每年进行约5,000至6,000次兴奋剂检测（赛内和赛外）。KADA在首尔韩国科学技术研究院（KIST）运营一个WADA认可的实验室。
@@ -56,6 +62,11 @@ KADA管理韩国运动员的治疗用途豁免（TUE）程序，该程序曾引�
 ### 法律框架
 
 **USADA与奥运体育：** 美国反兴奋剂机构成立于2000年，根据美国奥林匹克和残疾人奥林匹克委员会依据《特德·史蒂文斯奥林匹克和业余体育法》（36 U.S.C. Sections 220501-220529）委托的权限，管理美国所有奥运和残奥体育项目的反兴奋剂计划。USADA每年进行约8,000至10,000次检测，运营着世界上最为积极的赛外检测计划之一。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Lance_Armstrong%2C_Tour_de_France_2009_n2.jpg/1280px-Lance_Armstrong%2C_Tour_de_France_2009_n2.jpg" alt="2009年环法自行车赛上的兰斯·阿姆斯特朗。美国反兴奋剂机构于2012年剥夺了他的冠军头衔。" loading="lazy" />
+<figcaption>2009年环法自行车赛上的兰斯·阿姆斯特朗。美国反兴奋剂机构于2012年剥夺了他的冠军头衔。<span class="credit">Josh Hallett, <a href="https://commons.wikimedia.org/wiki/File:Lance_Armstrong,_Tour_de_France_2009_n2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **《罗琴科夫反兴奋剂法》（21 U.S.C. Section 2401 et seq., 2020年）：** 以格里高利·罗琴科夫博士命名——他曾是俄罗斯WADA认可反兴奋剂实验室主任，后成为揭露俄罗斯国家支持兴奋剂计划的举报人——该联邦刑事法规：
 - 将参与在有美国运动员、赞助商或转播商参与的"重大国际体育赛事"中使用禁用物质或方法的计划定为犯罪
@@ -85,6 +96,11 @@ KADA管理韩国运动员的治疗用途豁免（TUE）程序，该程序曾引�
 ### 法律框架
 
 **《反兴奋剂法》（Anti-Doping-Gesetz, AntiDopG, 2015年）：** 德国的反兴奋剂法规属于世界上最全面的法规之一，独特之处在于将精英运动员的自我使用兴奋剂定为犯罪。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Claudia_Pechstein_%2808-12-2007%29.jpg/1280px-Claudia_Pechstein_%2808-12-2007%29.jpg" alt="速滑运动员克劳迪娅·佩希施泰因,她对兴奋剂禁赛的挑战一直诉至联邦最高法院和联邦宪法法院。" loading="lazy" />
+<figcaption>速滑运动员克劳迪娅·佩希施泰因,她对兴奋剂禁赛的挑战一直诉至联邦最高法院和联邦宪法法院。<span class="credit">McSmit, <a href="https://commons.wikimedia.org/wiki/File:Claudia_Pechstein_(08-12-2007).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **主要条款：**
 
@@ -126,6 +142,11 @@ WADA条例（最新版本于2021年1月1日生效）建立了适用于所有奥�
 9. 共谋
 10. 被禁止的关联
 11. 运动员或其他人员阻止举报的行为
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Court_of_Arbitration_for_Sport_-_Lausanne.jpg/1280px-Court_of_Arbitration_for_Sport_-_Lausanne.jpg" alt="洛桑的国际体育仲裁法庭(CAS)。Mutu and Pechstein v. Switzerland案(2018年)将第6条适用于CAS程序。" loading="lazy" />
+<figcaption>洛桑的国际体育仲裁法庭(CAS)。Mutu and Pechstein v. Switzerland案(2018年)将第6条适用于CAS程序。<span class="credit">Fanny Schertzer, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Arbitration_for_Sport_-_Lausanne.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **标准处罚：** 首次检出/使用违规：4年禁赛（故意）或2年禁赛（非故意）。特定物质（较低风险）：警告至2年禁赛。贩卖/施用：4年至终身禁赛。
 

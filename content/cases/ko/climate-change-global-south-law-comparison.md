@@ -4,7 +4,8 @@ name: "기후변화 입법: 글로벌 사우스 법률 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "환경법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Ardeotis_nigriceps%2C_Desert_National_Park%2C_Rajasthan%2C_India_1.jpg"
+imageCredit: "Original: SVKMBFLY; this edit: MPF, <a href=\"https://commons.wikimedia.org/wiki/File:Ardeotis_nigriceps,_Desert_National_Park,_Rajasthan,_India_1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Climate_change_mitigation"
 lastUpdated: "2026-03-17"
@@ -77,6 +78,11 @@ lastUpdated: "2026-03-17"
 - **Council for Social Justice and Awareness Trust v. Union of India (NGT, 2023):** NGT는 중앙정부에 인도갠지스평원의 대기오염 및 기후변화 대응을 위한 포괄적 체계를 수립하도록 지시하여 대기질 거버넌스와 기후 의무를 연결하였다.
 - **Indian Council for Enviro-Legal Action v. Union of India (1996) 3 SCC 212:** "비크리 사건"은 환경 피해를 야기한 유해 산업이 과실과 무관하게 절대적 책임을 진다고 확립하였으며, M.C. Mehta v. Union of India (올레움 가스 누출 사건, 1987)의 원칙을 적용하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="뉴델리 인도 대법원 중앙동" loading="lazy" />
+<figcaption>인도 대법원은 큰느시(Great Indian Bustard) 보호에 관한 M.K. Ranjitsinh v. Union of India(2024)에서 헌법 제14조와 제21조에 근거해 기후변화의 악영향으로부터 자유로울 권리를 인정했다.<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 아프리카 (나이지리아 및 남아프리카공화국)
 
 ### 남아프리카공화국
@@ -113,6 +119,11 @@ lastUpdated: "2026-03-17"
 - **Jonah Gbemre v. SPDC (집행):** 획기적인 판결에도 불구하고 집행은 미미하였다. 니제르 델타에서 가스 플레어링이 계속되고 있으며, 나이지리아는 세계 7대 가스 플레어링 국가 중 하나이다(세계은행 글로벌가스플레어링추적기, 2024).
 - **SERAP v. Federal Republic of Nigeria (ECOWAS Court, ECW/CCJ/JUD/18/12):** ECOWAS 공동체재판소는 나이지리아가 니제르 델타의 환경파괴를 방지하지 못한 것에 대해 책임이 있다고 판시하며, 아프리카헌장에 따른 청정환경권 및 건강권 침해를 인정하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/da/Niger_Delta_Gas-Flares.jpg" alt="니제르 삼각주의 가스 플레어링" loading="lazy" />
+<figcaption>니제르 삼각주의 가스 플레어링은 Gbemre v. Shell Petroleum Development Company(2005)에서 생명권과 존엄권 침해로 판단되었지만 여전히 계속되고 있다.<span class="credit">Chebyshev1983, <a href="https://commons.wikimedia.org/wiki/File:Niger_Delta_Gas-Flares.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 라틴아메리카 (브라질, 멕시코, 콜롬비아)
 
 ### 법적 체계
@@ -140,6 +151,11 @@ lastUpdated: "2026-03-17"
 - **Future Generations v. Ministry of Environment (콜롬비아, STC 4360-2018):** 25명의 청소년 원고는 콜롬비아 아마존의 산림전용이 생명, 건강, 식량, 물에 대한 권리를 침해한다고 성공적으로 주장하였다. 법원은 2020년까지 아마존의 순산림전용 제로를 명령하였으나, 이행은 부분적이다.
 - **Lhaka Honhat v. Argentina (IACtHR, 2020):** 미주인권재판소는 미주협약 제26조에 따라 건강한 환경에 대한 권리를 독립적 권리로 인정하여 지역 전역의 기후소송에 영향을 미쳤다.
 - **멕시코 -- Greenpeace v. SEMARNAT (2020):** 환경단체가 LGCC의 재생에너지 목표를 훼손하는 행정명령을 통해 화석연료를 우선시하는 정부의 에너지정책에 이의를 제기하여 연방법원으로부터 임시금지명령을 확보하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg/1280px-Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg" alt="밤의 브라질리아 연방대법원 청사" loading="lazy" />
+<figcaption>브라질 연방대법원은 ADPF 708(2022)에서 아마존 기금의 운영 중단을 위헌으로 선언하고 기금 재가동을 명령했다.<span class="credit">Falcão Alado, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_por_Henrique_Goldenstein_(01).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 동남아시아 (인도네시아 및 필리핀)
 

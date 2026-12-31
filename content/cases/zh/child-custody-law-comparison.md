@@ -4,7 +4,8 @@ name: "子女监护：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["家庭法", "儿童权利", "民法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg/1280px-Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg"
+imageCredit: "Jakub Hałun, <a href=\"https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations,_New_York_City,_20231001_1103_1006.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_custody"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的子女监护主要由《民法》（민법）第837条（离婚时的监护确定）、第909条（亲权）和第912条（亲权的行使）规范。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="首尔的韩国大法院大楼" loading="lazy" />
+<figcaption>韩国家庭法院依据《民法》第837条、第909条和第912条确定子女监护，大法院为终审法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **第837条：** 离婚时，父母应通过协议确定谁拥有子女的监护权。如未达成协议或无法协议，家庭法院应根据任何一方父母的请求确定监护。法院可在情况需要时随时变更监护安排。
 
@@ -101,6 +107,11 @@ lastUpdated: "2026-03-11"
 
 最高法院根据第十四修正案正当程序条款承认了父母指导子女照料和抚养的基本权利（Troxel v. Granville, 530 U.S. 57 (2000)）。该权利限制了国家对父母决定的干预，但不决定两个适格父母之间应如何分配监护权。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>美国最高法院在 Troxel v. Granville（2000年）案中承认，父母决定子女照护与抚养的权利是第十四修正案保护的基本权利。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -110,6 +121,11 @@ lastUpdated: "2026-03-11"
 ### 共同亲权（gemeinsames Sorgerecht）
 
 **已婚父母：** 离婚后共同监护自动延续，除非一方父母申请单独监护。法院仅在符合儿童最佳利益时才可将单独监护授予一方父母（BGB第1671条）。在实践中，约95%的离婚案件维持共同监护。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="卡尔斯鲁厄的联邦宪法法院大楼" loading="lazy" />
+<figcaption>联邦宪法法院于2010年（1 BvR 420/09）宣布，非婚生子女的父亲须经母亲同意方能取得共同监护权的规定违宪。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **未婚父母：** 2013年之前，非婚生子女的母亲拥有单独监护权，父亲只能在母亲同意的情况下获得共同监护。以下发展推动了改革：
 
@@ -143,6 +159,11 @@ UNCRC已被除美国以外的所有司法管辖区批准，确立了以下原则
 ### 欧洲人权公约第8条判例法
 
 欧洲人权法院根据第8条发展了大量与监护相关的判例法：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>大审判庭在 Neulinger and Shuruk v. Switzerland（2010年）案中裁定，在监护和儿童返还程序中，儿童最大利益必须居于首要地位。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Neulinger and Shuruk v. Switzerland（申请号41615/07，大审判庭，2010年7月6日）：** 法院裁定，在监护和返还诉讼中，儿童最佳利益必须是首要考量，国内当局必须对整个家庭状况进行深入审查。
 

@@ -4,7 +4,8 @@ name: "State Succession: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "International Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg"
+imageCredit: "Unknown photographer, Reproduction by Lear 21 at English Wikipedia., <a href=\"https://commons.wikimedia.org/wiki/File:West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Succession_of_states"
 lastUpdated: "2026-03-16"
@@ -92,6 +93,11 @@ Under U.S. law, the President has exclusive authority to recognize foreign gover
 
 German reunification on October 3, 1990, constitutes the most significant and thoroughly documented case of state succession in the post-Cold War era. The process was accomplished through three interconnected legal instruments: the Treaty Establishing a Monetary, Economic and Social Union (Staatsvertrag, May 18, 1990), the Unification Treaty (Einigungsvertrag, August 31, 1990), and the Treaty on the Final Settlement with Respect to Germany (Two-Plus-Four Treaty, September 12, 1990).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/00/Bundesarchiv_Bild_183-1990-0831-031%2C_Berlin%2C_Einigungsvertrag%2C_Sch%C3%A4uble%2C_Krause.jpg" alt="Wolfgang Schäuble and Günther Krause sign the Unification Treaty in Berlin on 31 August 1990." loading="lazy" />
+<figcaption>Wolfgang Schäuble and Günther Krause sign the Unification Treaty in Berlin on 31 August 1990.<span class="credit">Bernd Settnik, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1990-0831-031,_Berlin,_Einigungsvertrag,_Sch%C3%A4uble,_Krause.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 The mechanism chosen -- accession of the GDR to the FRG under Article 23 of the Basic Law (in its pre-1990 version) -- meant that the FRG was treated as the continuing state and the GDR as a dissolved entity absorbed into the existing Federal Republic. This had profound consequences for treaty succession: FRG treaties continued to apply automatically to the enlarged territory, while GDR treaties were subject to review, renegotiation, or termination.
 
 ### Treaty Succession in Practice
@@ -128,6 +134,11 @@ The extension of EC/EU membership to the former GDR territory was accomplished w
 
 The European Court of Human Rights has addressed state succession in several important cases. In Bijelić v. Montenegro and Serbia (Application No. 11890/05, Judgment of June 28, 2009), the Court established that Montenegro, which declared independence from Serbia in June 2006, succeeded to Serbia and Montenegro's obligations under the Convention from the date of independence. The Court examined the declaration made by Montenegro upon notification of succession and held that the Convention applied to Montenegro from June 3, 2006.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg. Šilih v. Slovenia (2009) and Kurić v. Slovenia (2012) arose from the dissolution of Yugoslavia." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg. Šilih v. Slovenia (2009) and Kurić v. Slovenia (2012) arose from the dissolution of Yugoslavia.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 In Silih v. Slovenia (Application No. 71463/01, Grand Chamber Judgment of April 9, 2009), the Court addressed the temporal jurisdiction question arising from Slovenia's succession to the SFRY and ratification of the ECHR on June 28, 1994. The Grand Chamber held that the procedural obligation under Article 2 (right to life) to investigate a death could be a detachable obligation binding the successor state even for deaths occurring before ratification, provided a significant proportion of the procedural steps were or ought to have been carried out after ratification.
 
 ### EU Enlargement and Succession
@@ -160,6 +171,11 @@ The Council of Europe has developed a practice regarding successor states and th
 ### Continuity vs. Clean Slate
 
 The fundamental theoretical debate in state succession law -- whether a successor state inherits the predecessor's treaty obligations (continuity) or starts fresh (clean slate) -- is resolved differently depending on the type of succession. Germany's reunification by absorption maintained full FRG treaty continuity. The dissolution of the Soviet Union and Yugoslavia produced a mixed approach: Russia was treated as a continuing state, while other successor states were given varying degrees of clean slate status. South Korea's unique situation, with both states claiming continuity from the pre-division Korean state, defies simple categorization.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Former_Yugoslavia_2008.PNG/1280px-Former_Yugoslavia_2008.PNG" alt="The successor states of the former Socialist Federal Republic of Yugoslavia." loading="lazy" />
+<figcaption>The successor states of the former Socialist Federal Republic of Yugoslavia.<span class="credit">Ijanderson977, <a href="https://commons.wikimedia.org/wiki/File:Former_Yugoslavia_2008.PNG">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Practical vs. Doctrinal Approaches
 

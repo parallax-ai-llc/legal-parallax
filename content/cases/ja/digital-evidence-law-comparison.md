@@ -4,7 +4,8 @@ name: "デジタル証拠：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑事訴訟法", "デジタルフォレンジクス", "プライバシー法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Google_Nexus_S_smartphone.jpg"
+imageCredit: "Beth Kanter, <a href=\"https://commons.wikimedia.org/wiki/File:Google_Nexus_S_smartphone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Digital_evidence"
 lastUpdated: "2026-03-11"
@@ -51,6 +52,11 @@ lastUpdated: "2026-03-11"
 
 **関連性と比例性：** 捜索は最小侵害の原則に沿って、捜査に関連するデータに限定されなければならない。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル・瑞草区にある韓国大法院" loading="lazy" />
+<figcaption>ソウル・瑞草区にある韓国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### デジタルフォレンジクスの基準
 
 大検察庁（대검찰청）は2008年に設立された国家デジタルフォレンジックセンター（국가디지털포렌식센터）を運営しており、標準化されたフォレンジック鑑定サービスを提供し、証拠の収集、保全、および分析の手続を定めるデジタルフォレンジクスガイドライン（디지털 포렌식 가이드라인）を策定している。
@@ -72,6 +78,11 @@ lastUpdated: "2026-03-11"
 **Carpenter v. United States, 585 U.S. 296 (2018)：** 連邦最高裁は5対4で、過去のセルサイト位置情報（CSLI）の取得は令状を必要とする修正第4条の「捜索」に該当すると判示した。この判決は修正第4条の保護を第三者が保有するデジタル記録に拡大した画期的なものであり、Smith v. Maryland (1979)で確立された第三者法理を制限した。
 
 **United States v. Jones, 565 U.S. 400 (2012)：** 連邦最高裁は、車両へのGPS追跡装置の設置が修正第4条に基づく「捜索」に該当すると判示した。Sotomayor判事の同意意見はデジタル時代における修正第4条の法理のより広範な再考を示唆した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="Riley v. California（2014年）で携帯電話の捜索に令状が必要だとした合衆国最高裁判所" loading="lazy" />
+<figcaption>Riley v. California（2014年）で携帯電話の捜索に令状が必要だとした合衆国最高裁判所<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Stored Communications Act (SCA) -- 18 U.S.C. Sections 2701-2712
 
@@ -111,6 +122,11 @@ Clarifying Lawful Overseas Use of Data (CLOUD) Act (Pub. L. 115-141, Title V)は
 - 個人のデジタル生活の全体へのアクセス
 
 この権利は、特に重要な法益（生命、自由、または国家の基盤）に対する具体的危険の事実上の徴表がある場合にのみ制限され得、アクセスには裁判官の許可が必要である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20200909090945.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20200909090945.jpg" alt="2008年に情報技術システムの機密性・完全性の保障に関する基本権を認めたドイツ連邦憲法裁判所" loading="lazy" />
+<figcaption>2008年に情報技術システムの機密性・完全性の保障に関する基本権を認めたドイツ連邦憲法裁判所<span class="credit">DrHackbert, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20200909090945.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### StPOの規定
 

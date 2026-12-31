@@ -4,7 +4,8 @@ name: "백신 의무접종: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["보건의료법", "공중보건", "헌법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Melingue_Jenner_peint.jpg/1280px-Melingue_Jenner_peint.jpg"
+imageCredit: "Gaston Mélingue, <a href=\"https://commons.wikimedia.org/wiki/File:Melingue_Jenner_peint.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vaccination_policy"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-11"
 
 미국은 백신 의무접종에 관한 가장 길고 가장 광범위하게 소송된 역사를 가지고 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Smallpox_vaccine.jpg/1280px-Smallpox_vaccine.jpg" alt="천연두 백신 접종 키트 구성품" loading="lazy" />
+<figcaption>천연두 백신 접종 키트. Jacobson v. Massachusetts(1905) 판결은 천연두 의무접종 조례를 합헌으로 보았다.<span class="credit">James Gathany / CDC, <a href="https://commons.wikimedia.org/wiki/File:Smallpox_vaccine.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Jacobson v. Massachusetts (197 U.S. 11, 1905):** 대법원은 매사추세츠주 케임브리지시의 천연두 예방접종 의무 조례를 합헌으로 판결하여 개인의 자유에 대한 이의를 기각했다. Harlan 대법관은 "헌법이 보장하는 자유는 모든 사람이 항상 모든 상황에서 구속으로부터 완전히 자유로울 절대적 권리를 의미하지 않는다"고 기술했다. 이 판결은 공동체의 건강이 위험에 처할 때 주 정부가 경찰권을 행사하여 강제 예방접종을 시행할 수 있다는 원칙을 확립했다.
 
 **Zurich v. King (260 U.S. 174, 1922):** 대법원은 텍사스주 샌안토니오의 학교 예방접종 요건을 Jacobson을 인용하여 합헌으로 판결하고, 학교 출석에 예방접종 조건을 부과할 수 있는 주의 권한을 확인했다.
@@ -73,6 +79,11 @@ lastUpdated: "2026-03-11"
 ### 코로나19 시대 의무접종
 
 **Biden v. Missouri (595 U.S. ___, 2022):** 대법원(6-3)은 메디케어 및 메디케이드 참여 시설의 의료 종사자에 대한 코로나19 예방접종을 요구하는 CMS의 잠정 최종 규칙을 지지했으며, 이를 환자 건강과 안전을 보호하기 위한 참여 조건을 부과할 수 있는 장관의 권한 범위 내라고 판단했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 건물" loading="lazy" />
+<figcaption>2022년 1월 Biden v. Missouri와 NFIB v. OSHA를 선고한 미국 연방대법원.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **NFIB v. OSHA (595 U.S. ___, 2022):** 대법원(6-3)은 100명 이상의 직원을 둔 사업주에게 근로자의 예방접종 또는 주간 검사를 보장하도록 요구하는 OSHA의 긴급 임시 기준을 정지시켰다. 다수 의견은 코로나19가 직장에 고유한 직업적 위험이 아니므로 OSHA가 이러한 광범위한 의무를 부과할 권한이 없다고 판시했다.
 
@@ -101,9 +112,19 @@ lastUpdated: "2026-03-11"
 - **제6조 제2항 (부모의 권리):** 부모는 자녀의 건강에 관한 결정권이 있지만, 이 권리는 아동복지(Kindeswohl)와 공중보건을 보호해야 할 국가의 의무에 의해 제한된다.
 - **비례성:** 홍역이 심각하고 전염성이 높은 질병이며, 예방접종이 안전하고 효과적이며, 의학적 면제가 예방접종을 받을 수 없는 사람을 보호하며, 집행 메커니즘(벌금, 보육시설 배제)이 온건하므로 의무접종은 비례적이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="카를스루에의 독일 연방헌법재판소" loading="lazy" />
+<figcaption>카를스루에의 연방헌법재판소는 2022년 홍역예방법을 합헌으로 판단했다.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 코로나19 예방접종 의무
 
 **시설 기반 의무(einrichtungsbezogene Impfpflicht):** 2021년 12월에 제정된 이 의무는 의료 및 요양시설 종사자가 2022년 3월 15일까지 코로나19 예방접종, 회복, 또는 의학적 금기 증명을 제출하도록 요구했다. 미준수 종사자는 직장 출입이 금지될 수 있었다. 이 의무는 2022년 12월 31일에 만료되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/2021-12-22_COVID-19-Impfzentrum_K%C3%B6nigshofen_01.jpg/1280px-2021-12-22_COVID-19-Impfzentrum_K%C3%B6nigshofen_01.jpg" alt="2021년 12월 독일 쾨니히스호펜의 코로나19 예방접종센터" loading="lazy" />
+<figcaption>시설 종사자 의무접종이 입법된 2021년 12월 독일의 지역 코로나19 예방접종센터.<span class="credit">Schorle, <a href="https://commons.wikimedia.org/wiki/File:2021-12-22_COVID-19-Impfzentrum_K%C3%B6nigshofen_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **일반 의무 실패:** 2022년 4월, 연방의회는 성인에 대한 일반적인 코로나19 예방접종 의무에 관한 복수의 제안에 투표했다(처음에는 60세 이상, 이후 모든 성인으로 확대 제안). 모든 제안이 부결되어, 팬데믹 중에도 강제 코로나19 예방접종에 대한 깊은 정치적 분열과 공공의 저항을 반영했다.
 
@@ -116,6 +137,11 @@ IfSG는 로베르트 코흐 연구소(RKI)의 상임예방접종위원회(Ständ
 ### Vavřička and Others v. Czech Republic (대재판부, 2021)
 
 **신청번호 47621/13 및 5건, 대재판부 2021년 4월 8일 판결:** 백신 의무접종에 관한 가장 중요한 국제인권 판결이다. 대재판부(16-1)는 체코의 의무 아동 예방접종 프로그램이 유럽인권협약 제8조(사생활 존중)를 위반하지 않는다고 판시했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>2021년 대재판부가 Vavřička 사건을 선고한 스트라스부르의 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **주요 판시사항:**
 
@@ -133,6 +159,11 @@ EU에는 통일된 백신 의무접종 체계가 없다. 예방접종 정책은 
 - **유럽질병예방통제센터(ECDC):** 감시 데이터, 위험 평가, 예방접종에 관한 지침을 제공한다.
 - **백신 예방 가능 질병에 대한 협력 강화에 관한 이사회 권고(2018):** 회원국들이 예방접종 프로그램을 강화하고, 감시를 개선하며, 백신 주저를 해결하도록 장려한다.
 - **EU 디지털 코로나 인증서(Regulation (EU) 2021/953):** 팬데믹 동안 예방접종, 검사, 회복의 표준화된 증명을 제공하여 자유로운 이동을 촉진했으며, 2021년 7월부터 2023년 6월까지 적용되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/EU_Digital_COVID_Certificate_-_P051282-46559.jpg/1280px-EU_Digital_COVID_Certificate_-_P051282-46559.jpg" alt="스마트폰에 표시된 EU 디지털 코로나19 증명서" loading="lazy" />
+<figcaption>규칙(EU) 2021/953에 따른 EU 디지털 코로나19 증명서. 접종·검사·회복 사실을 표준화된 형식으로 증명한다.<span class="credit">European Commission, <a href="https://commons.wikimedia.org/wiki/File:EU_Digital_COVID_Certificate_-_P051282-46559.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 유럽인권재판소 -- 추가 판례
 

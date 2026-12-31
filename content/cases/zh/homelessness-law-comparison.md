@@ -4,7 +4,8 @@ name: "无家可归问题：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "社会福利法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Northeast_Portland_homeless_camp_tents.jpg/1280px-Northeast_Portland_homeless_camp_tents.jpg"
+imageCredit: "Graywalls, <a href=\"https://commons.wikimedia.org/wiki/File:Northeast_Portland_homeless_camp_tents.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Homelessness"
 lastUpdated: "2026-03-16"
@@ -83,6 +84,11 @@ lastUpdated: "2026-03-16"
 
 **McKinney-Vento教育条款（42 U.S.C. Section 11431 et seq.）：**要求公立学校为遭遇无家可归的儿童提供教育机会，包括无需文件即可入学、提供往返原就读学校的交通，以及指定当地无家可归教育联络员。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Homeless_encampment_in_Downtown_Los_Angeles_over_the_freeway_DSF8315.jpg/1280px-Homeless_encampment_in_Downtown_Los_Angeles_over_the_freeway_DSF8315.jpg" alt="洛杉矶市中心高速公路上方的无家可归者营地。" loading="lazy" />
+<figcaption>洛杉矶市中心高速公路上方的无家可归者营地。<span class="credit">Levi Clancy, <a href="https://commons.wikimedia.org/wiki/File:Homeless_encampment_in_Downtown_Los_Angeles_over_the_freeway_DSF8315.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 刑事化：Martin v. Boise案与City of Grants Pass案
 
 最重要的近期法律发展涉及市镇是否可以在没有收容床位可用时将户外睡觉行为刑事化：
@@ -98,6 +104,11 @@ lastUpdated: "2026-03-16"
 大法官Sotomayor在反对意见中认为，在人们没有替代选择的情况下惩罚其在户外睡觉构成残忍和不寻常的惩罚。
 
 在Grants Pass案之后，众多城市颁布或执行了反露营法令，包括清理营地。加利福尼亚州州长Gavin Newsom签发了第N-1-24号行政命令，指示加利福尼亚州各机构清理州属物业上的营地。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Old_City_Hall_-_Grants_Pass_Oregon.jpg/1280px-Old_City_Hall_-_Grants_Pass_Oregon.jpg" alt="俄勒冈州格兰茨帕斯旧市政厅；联邦最高法院在 City of Grants Pass v. Johnson（2024年）案中维持了该市的禁止露营条例。" loading="lazy" />
+<figcaption>俄勒冈州格兰茨帕斯旧市政厅；联邦最高法院在 City of Grants Pass v. Johnson（2024年）案中维持了该市的禁止露营条例。<span class="credit">publichall at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Old_City_Hall_-_Grants_Pass_Oregon.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 住所权司法管辖区
 
@@ -189,6 +200,11 @@ HUD自奥巴马政府以来一直将住房优先作为循证模式加以推广�
 **McCann v. United Kingdom (Application No. 19009/04，2008年5月13日)：**法院裁定第8条要求任何面临失去住所风险的人必须能够由独立法庭审查驱逐的比例性。
 
 **Winterstein and Others v. France (Application No. 27013/07，2013年10月17日)：**在当局未能提供适当替代住房的情况下，驱逐已在某地居住数十年的旅行者违反了第8条。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧洲社会宪章
 

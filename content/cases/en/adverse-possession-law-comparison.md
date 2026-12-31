@@ -4,7 +4,8 @@ name: "Adverse Possession: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Property Law", "Civil Law", "Real Estate Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Belchen_Boundary_Stone.jpg/1280px-Belchen_Boundary_Stone.jpg"
+imageCredit: "Prosthetic Head, <a href=\"https://commons.wikimedia.org/wiki/File:Belchen_Boundary_Stone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adverse_possession"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Adverse possession -- the legal doctrine by which a person who possesses another
 ### Legal Framework
 
 South Korea's acquisitive prescription (취득시효) doctrine is codified in the Civil Code, reflecting the civil law tradition's systematic approach to prescription.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho-gu, Seoul." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-gu, Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Article 245 (Acquisitive Prescription of Immovable Property):**
 
@@ -105,6 +111,11 @@ Under the common law doctrine of nullum tempus occurrit regi (time does not run 
 
 Germany's approach to adverse possession is significantly shaped by the Grundbuch (land register) system, which provides a highly reliable record of property ownership and substantially reduces the practical need for adverse possession of real property.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg/1280px-Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg" alt="The land registry department (Grundbuchamt) of the Tauberbischofsheim local court; Germany’s land register largely displaces acquisition by possession." loading="lazy" />
+<figcaption>The land registry department (Grundbuchamt) of the Tauberbischofsheim local court; Germany’s land register largely displaces acquisition by possession.<span class="credit">Triplec85, <a href="https://commons.wikimedia.org/wiki/File:Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BGB Section 900 -- Tabular Prescription (Tabularersitzung):** A person who is registered in the land register as the owner of a plot of land without actually being the owner acquires ownership if 30 years have elapsed since the registration was made and the person has been in proprietary possession (Eigenbesitz) of the plot during this period. The claim of the true owner to rectification of the land register (Section 894 BGB) is then extinguished by prescription.
 
 This provision has several distinctive features. First, it requires registration -- the possessor must actually be registered as owner in the Grundbuch, meaning pure factual possession without registration cannot ripen into ownership of real property. Second, it requires proprietary possession (Eigenbesitz, Section 872 BGB) -- the possessor must exercise actual control over the property with the intent to possess as owner. Third, the 30-year period is among the longest in comparative law.
@@ -128,6 +139,11 @@ German reunification in 1990 created unique adverse possession challenges. Prope
 ### ECHR Proportionality Analysis
 
 The European Court of Human Rights has examined adverse possession under Article 1 of Protocol No. 1, assessing whether domestic adverse possession regimes achieve a fair balance between the interests of the possessor and the original owner.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="The courtroom of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **JA Pye (Oxford) Ltd v. United Kingdom (Application No. 44302/02, Grand Chamber, 2007):** The most significant ECHR decision on adverse possession. The applicants, who owned 23 hectares of agricultural land near Oxford, lost their property through adverse possession under the English Limitation Act 1980 after the possessor (a farmer) had occupied the land without permission for 12 years. The Grand Chamber held, by a vote of 10 to 7, that the English adverse possession regime did not violate Article 1 of Protocol No. 1. The majority reasoned that adverse possession was a "control of use" of property rather than a deprivation, and that the statutory limitation period of 12 years, with the possibility for the owner to interrupt prescription by taking action, achieved a fair balance between competing interests. However, seven dissenting judges argued that the regime imposed a disproportionate burden on the original owner.
 

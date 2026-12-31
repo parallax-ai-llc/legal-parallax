@@ -4,7 +4,8 @@ name: "堕胎：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "生育权", "宪法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Protests_in_front_of_SCOTUS_after_Dobbs_-_2022-06-24.jpg/1280px-Protests_in_front_of_SCOTUS_after_Dobbs_-_2022-06-24.jpg"
+imageCredit: "John Brighenti, <a href=\"https://commons.wikimedia.org/wiki/File:Protests_in_front_of_SCOTUS_after_Dobbs_-_2022-06-24.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abortion_law"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ lastUpdated: "2026-03-11"
 - **第270条（医师实施的堕胎）：** 在妇女同意下实施堕胎的医师、助产士、药剂师或类似医疗专业人员面临最高两年监禁。此外，该医疗专业人员的执照可被吊销最长七年。
 
 **《母子保健法》**（모자보건법，1973年）规定了允许堕胎的狭窄例外情况：（1）父母一方有遗传性或传染性疾病；（2）强奸或乱伦；（3）对母亲健康的严重威胁；（4）在法律上或伦理上不合理的妊娠。然而，实际上这些例外被狭义解释，非法堕胎广泛存在——根据政府数据（2011年），估计每年约169,000例。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="位于首尔钟路区的韩国宪法法院。" loading="lazy" />
+<figcaption>位于首尔钟路区的韩国宪法法院。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 宪法法院判决（2019年）
 
@@ -73,6 +79,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 美国的堕胎法律格局在**2022年6月24日**发生了根本性重构，当时最高法院在**Dobbs v. Jackson Women's Health Organization**（597 U.S. 215）案中做出判决。大法官Samuel Alito代表6比3的多数意见写道，宪法不赋予堕胎权，推翻了**Roe v. Wade**（410 U.S. 113, 1973）和**Planned Parenthood of Southeastern Pennsylvania v. Casey**（505 U.S. 833, 1992）。该判决将堕胎监管完全交还给州层面的政治进程。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Protest_against_Supreme_Court_overturning_Roe_v_Wade_%2852048893903%29.jpg/1280px-Protest_against_Supreme_Court_overturning_Roe_v_Wade_%2852048893903%29.jpg" alt="2022年最高法院推翻罗诉韦德案后，明尼苏达州圣保罗的堕胎权抗议活动。" loading="lazy" />
+<figcaption>2022年最高法院推翻罗诉韦德案后，明尼苏达州圣保罗的堕胎权抗议活动。<span class="credit">Fibonacci Blue from Minnesota, USA, <a href="https://commons.wikimedia.org/wiki/File:Protest_against_Supreme_Court_overturning_Roe_v_Wade_(52048893903).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### Dobbs案前的框架
 
@@ -120,6 +131,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国维持着世界上最独特的堕胎监管方式之一：堕胎在形式上是刑事犯罪，但在特定条件下不予处罚。这种矛盾的框架——被描述为"违法但不处罚"（rechtswidrig aber straffrei）——源于德国《刑法典》（Strafgesetzbuch, StGB）和《妊娠冲突法》（Schwangerschaftskonfliktgesetz, SchKG）的相互作用。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院图书馆与审判庭。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院图书馆与审判庭。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **StGB第218条（堕胎）：** 第1款规定，终止妊娠的人可处最高三年监禁或罚款。在特别严重的情况下，刑期增加到最高五年。孕妇本人面临最高一年监禁或罚款。
 
@@ -174,6 +190,11 @@ StGB第219条下的咨询要求是德国模式的基石。咨询必须：
 ### 《欧洲人权公约》
 
 欧洲人权法院（ECtHR）通过一系列里程碑案件处理了堕胎问题，但一贯避免承认公约下的自主堕胎权。法院的方法基于**裁量余地**原则，在平衡孕妇权利与保护潜在生命利益方面给予成员国广泛的自由裁量权。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院人权大楼。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 关键欧洲人权法院案例
 

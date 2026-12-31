@@ -4,7 +4,8 @@ name: "Child Labor: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Labor Law", "Children's Rights", "International Human Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/ILO_Geneva_%28cropped_to_16by9%29.JPG/1280px-ILO_Geneva_%28cropped_to_16by9%29.JPG"
+imageCredit: "BiiJii, <a href=\"https://commons.wikimedia.org/wiki/File:ILO_Geneva_(cropped_to_16by9).JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_labour"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Child labor law -- the legal framework establishing minimum ages for employment,
 ### Legal Framework
 
 Child labor regulation in South Korea is governed by Chapter V of the Labor Standards Act (근로기준법), supplemented by the Enforcement Decree of the Labor Standards Act, which specifies hazardous occupations prohibited for minors.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG/1280px-Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG" alt="Ministry of Employment and Labor at the Government Complex Sejong" loading="lazy" />
+<figcaption>The Ministry of Employment and Labor enforces the Labor Standards Act's rules on minimum age, work permits and working hours for minors.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Employment_%26_Labor_(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Age Requirements and Work Permits
 
@@ -62,6 +68,11 @@ In response to the growing phenomenon of child YouTube and social media influenc
 ### Legal Framework
 
 Child labor in the United States is regulated under the Fair Labor Standards Act (FLSA) of 1938, with additional protections provided by state laws. The FLSA applies different standards to agricultural and non-agricultural employment, creating a significant gap in protection for agricultural child workers.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_5.jpg/1280px-Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_5.jpg" alt="Frances Perkins Building, headquarters of the U.S. Department of Labor in Washington, D.C." loading="lazy" />
+<figcaption>The Department of Labor's Wage and Hour Division enforces the child labor provisions of the Fair Labor Standards Act of 1938.<span class="credit">US Department of Labor, <a href="https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington,_D.C._-_5.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### Non-Agricultural Employment
 
@@ -114,6 +125,11 @@ These state actions drew criticism from the DOL, child welfare organizations, an
 
 Germany's Jugendarbeitsschutzgesetz (JArbSchG), enacted on April 12, 1976, provides comprehensive protections for young workers. The JArbSchG distinguishes between Kinder (children under 15 or those still in compulsory education) and Jugendliche (adolescents aged 15-17 who have completed compulsory education).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstag building in Berlin, seat of the Bundestag" loading="lazy" />
+<figcaption>The Youth Employment Protection Act (Jugendarbeitsschutzgesetz) was enacted by the Bundestag in 1976 and still governs work by children and adolescents.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Prohibitions and Exceptions for Children (Under 15)
 
 **General Prohibition (§ 5(1) JArbSchG):** Employment of children is prohibited.
@@ -152,6 +168,11 @@ The Gewerbeaufsichtsämter (trade supervisory authorities) of each Land enforce 
 ### EU Directive 94/33/EC
 
 Adopted on June 22, 1994, Directive 94/33/EC on the protection of young people at work establishes minimum standards across the EU:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Hemicycle of the European Parliament in Strasbourg" loading="lazy" />
+<figcaption>Directive 94/33/EC on the protection of young people at work sets minimum standards that all EU member states must transpose.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Minimum Age (Article 4):** Member states must prohibit the employment of children (under 15 or the age of compulsory schooling). Light work may be permitted from age 13 (12 for cultural, artistic, sporting, or advertising activities under strict conditions).
 

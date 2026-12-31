@@ -4,7 +4,8 @@ name: "공공조달 규제: 다국적 비교 분석"
 date: "2026-03-16"
 nationality: "국제"
 occupation: ["법률 분석", "비교법", "행정법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg"
+imageCredit: "EmDee, <a href=\"https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Government_procurement"
 lastUpdated: "2026-03-16"
@@ -188,6 +189,11 @@ EU 조달 지침은 특정 금액 기준 이상에서만 적용되며, 이는 2�
 ### CJEU 조달 판례
 
 **Telaustria (Case C-324/98, 2000):** 법원은 지침 기준금액 이하에서도 발주기관이 국적에 기한 비차별 원칙과 투명성 의무를 포함한 조약의 기본 규칙을 준수해야 한다고 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="룩셈부르크의 유럽연합 사법재판소." loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소.<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Pressetext Nachrichtenagentur (Case C-454/06, 2008):** 법원은 계약 변경이 새로운 조달 절차를 요구하는 시점을 정의하여, 이후 Directive 2014/24/EU 제72조에 성문화된 기준을 확립하였다.
 

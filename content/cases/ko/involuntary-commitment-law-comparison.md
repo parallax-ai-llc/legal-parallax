@@ -4,7 +4,8 @@ name: "비자의 입원: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["의료법", "정신건강법", "시민적 자유"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Utica_State_Hospital.jpg/500px-Utica_State_Hospital.jpg"
+imageCredit: "HRS, <a href=\"https://commons.wikimedia.org/wiki/File:Utica_State_Hospital.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Involuntary_commitment"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 비자의 입원 제도는 2016년 헌법재판소 결정과 개정 정신건강복지법의 제정에 따라 근본적으로 변환되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/South_Korean_Constitutional_Court_building.jpg/500px-South_Korean_Constitutional_Court_building.jpg" alt="헌법재판소" loading="lazy" />
+<figcaption>2016년 보호의무자 동의와 정신과 전문의 1인의 진단만으로 가능하던 강제입원 조항에 헌법불합치 결정을 내린 헌법재판소.<span class="credit">Wndeowjdqh, <a href="https://commons.wikimedia.org/wiki/File:South_Korean_Constitutional_Court_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **헌법재판소 결정(2014헌가9, 2016년 9월 29일):** 헌법재판소는 가족 구성원 1인의 동의와 입원 기관 소속 정신건강의학과 전문의 1인의 진단만으로 비자의 입원을 허용한 종전 정신보건법의 조항을 위헌으로 선언하였다. 헌법재판소는 이러한 조항이 부당한 자유 박탈에 대한 적절한 절차적 보호를 제공하지 못함으로써 신체의 자유에 관한 헌법적 권리(헌법 제12조)와 인간 존엄성에 관한 권리(헌법 제10조)를 침해한다고 판시하였다. 헌법재판소는 국회에 2018년 9월 30일까지 개혁 입법을 제정하도록 명하였다.
 
@@ -121,6 +127,11 @@ lastUpdated: "2026-03-11"
 
 **연방헌법재판소, 2018년 7월 24일 판결(2 BvR 309/15 및 2 BvR 502/16):** 재판소는 정신과 환자에 대한 5점 억제(Fünf-Punkt-Fixierung)가 사전 사법 허가(또는 긴급 시 지체 없는 사후 사법 심사)를 요구하는 자유 박탈에 해당한다고 판시하였다. 이 획기적 결정은 종전에 기관 재량 내의 의학적 결정으로 간주되던 물리적 억제에까지 사법 감독 요건을 확대하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="카를스루에의 독일 연방헌법재판소" loading="lazy" />
+<figcaption>2018년 정신과 환자에 대한 5점 강박(Fünf-Punkt-Fixierung)에 사전 법관 승인이 필요하다고 판결한 연방헌법재판소.<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 사법 허가
 
 모든 비자의 입원은 보호법원(Betreuungsgericht)의 사법 허가를 요구한다. 긴급 시에는 제한된 기간(통상 24시간~익일 종료) 동안 사법 허가 없는 임시 입원이 허용되며, 이후 사법 확인을 받아야 한다.
@@ -136,6 +147,11 @@ ECHR 제5조 제1항 (e)호는 자유권에 대한 예외로서 "정신이상자
 2. 정신질환이 강제 수용을 정당화하는 종류나 정도여야 한다.
 3. 계속 수용의 유효성은 질환의 지속에 달려 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Courtroom_European_Court_of_Human_Rights_05.JPG/1280px-Courtroom_European_Court_of_Human_Rights_05.JPG" alt="유럽인권재판소 법정" loading="lazy" />
+<figcaption>정신이상자의 구금에 제5조 제1항 (e)호를 적용하는 유럽인권재판소.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_05.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Stanev v. Bulgaria(신청 번호 36760/06, 대재판부 판결, 2012년 1월 17일):** 대재판부는 제한된 법적 능력을 가진 성인을 사회복지시설에 배치한 사안을 다루었다. 재판소는 제3조, 제5조, 제13조 위반을 인정하면서, 시설의 상태가 굴욕적 처우에 해당하고 신청인이 법률이 정하는 절차 없이 자유를 박탈당했다고 판시하였다.
 
 **Ilnseher v. Germany(신청 번호 10211/12 및 27505/14, 대재판부 판결, 2018년 12월 4일):** 대재판부는 정신장애가 있는 범죄자에 대한 소급적 보안 구금 부과와 관련하여 제5조 또는 제7조 위반이 없다고 판단하였다. 재판소는 보안 구금에 진정한 치료 목적과 적절한 치료가 수반되어야 한다고 확인하였다.
@@ -149,6 +165,11 @@ ECHR 제5조 제1항 (e)호는 자유권에 대한 예외로서 "정신이상자
 ### UN 장애인권리협약(CRPD)
 
 한국(2008), EU(2010), 독일(2009)이 비준하고 미국이 서명(미비준)한 CRPD는 제14조(인신의 자유 및 안전)를 통해 비자의 입원에 도전하며, CRPD 위원회는 이를 심리사회적 장애를 포함한 장애에 기반한 자유 박탈을 금지하는 것으로 해석한다. 이러한 해석은 ECHR 제5조 제1항 (e)호 체계 및 국내 입원법과 긴장을 조성하며, 관할권들은 다양한 정도의 수용으로 대응하고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg/1280px-Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg" alt="제네바 유엔 사무국(팔레 데 나시옹)" loading="lazy" />
+<figcaption>유엔 장애인권리위원회가 회의를 여는 제네바의 팔레 데 나시옹.<span class="credit">MediaSociety, <a href="https://commons.wikimedia.org/wiki/File:Palais_des_Nations,_United_Nations,_Geneva.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

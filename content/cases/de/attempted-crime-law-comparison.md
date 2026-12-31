@@ -4,7 +4,8 @@ name: "Versuchte Straftat (unvollendete Delikte): Eine rechtsvergleichende Analy
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafrecht", "Versuchsdelikte", "Strafzumessungsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Statue_of_Lady_Justice%2C_Bangladesh.png"
+imageCredit: "AimanAbir18plus, <a href=\"https://commons.wikimedia.org/wiki/File:Statue_of_Lady_Justice%2C_Bangladesh.png\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Attempt_(crime)"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Die versuchte Straftat -- die Vornahme wesentlicher Schritte zur Begehung eines 
 ### Rechtlicher Rahmen
 
 Südkoreas Strafgesetz (형법, Gesetz Nr. 293 von 1953, in der geltenden Fassung) behandelt die versuchte Straftat in Kapitel 4, Artikel 25 bis 29. Der koreanische Ansatz spiegelt eine kontinentaleuropäische Tradition wider, die sorgfältig zwischen Vorbereitung (예비), Versuch (미수) und Vollendung (기수) strafrechtlicher Delikte unterscheidet.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Der Oberste Gerichtshof Koreas in Seocho-gu, Seoul." loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas in Seocho-gu, Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Artikel 25 (미수범 -- Versuchte Straftat):** Absatz 1 bestimmt: "Hat die Ausführung einer Straftat begonnen, ist aber nicht vollendet, oder ist der beabsichtigte Erfolg nicht eingetreten, so ist der Täter wegen versuchter Straftat zu bestrafen." Absatz 2 lautet: "Die Strafe für eine versuchte Straftat kann gegenüber der für die vollendete Straftat gemildert werden." Damit wird eine fakultative -- nicht zwingende -- Milderung für den Versuch festgelegt.
 
@@ -71,6 +77,11 @@ Der Oberste Gerichtshof Koreas (대법원) hat einen gemischten Ansatz angenomme
 ### Rechtlicher Rahmen
 
 Die Vereinigten Staaten wenden für die Versuchshaftung mehrere doktrinäre Rahmen an, die in den Bundes- und Einzelstaatsgerichtsbarkeiten erheblich variieren. Die Entwicklung von den common-law-Tests zum "substantial step"-Ansatz des Model Penal Code stellt eine der bedeutendsten Entwicklungen in der amerikanischen Strafrechtstheorie dar.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Model Penal Code Section 5.01 (1962):** Der vom American Law Institute herausgegebene Model Penal Code, hauptsächlich von Professor Herbert Wechsler von der Columbia Law School verfasst, führte den "substantial step"-Test ein, der von der Mehrheit der Bundesgerichtskreise und etwa zwei Dritteln der Einzelstaaten übernommen wurde. Nach Section 5.01(1)(c) ist eine Person des Versuchs schuldig, wenn sie absichtlich ein Verhalten an den Tag legt, das einen "substantial step in a course of conduct planned to culminate in commission of the crime" darstellt. Section 5.01(2) enthält eine nicht abschließende Liste von Handlungen, die einen substantiellen Schritt darstellen können, einschließlich Auflauern, Anlocken des Opfers, Ausspähen des geplanten Tatorts, unrechtmäßiges Eindringen sowie Besitz von Tatmitteln.
 
@@ -115,6 +126,11 @@ Das amerikanische Recht unterscheidet zwischen "legal impossibility" (eine zulä
 
 Das deutsche Strafrecht behandelt den Versuch in den §§ 22 bis 24 des Strafgesetzbuches (StGB). Der deutsche Ansatz verbindet subjektive und objektive Elemente in einem differenzierten Rahmen, der das Strafrecht in ganz Kontinentaleuropa beeinflusst hat.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Der Bundesgerichtshof in Karlsruhe, Deutschlands oberstes Gericht in Zivil- und Strafsachen." loading="lazy" />
+<figcaption>Der Bundesgerichtshof in Karlsruhe, Deutschlands oberstes Gericht in Zivil- und Strafsachen.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **§ 22 StGB -- Begriffsbestimmung:** "Eine Straftat versucht, wer nach seiner Vorstellung von der Tat zur Verwirklichung des Tatbestandes unmittelbar ansetzt." Diese Definition enthält sowohl ein subjektives Element (die Vorstellung des Täters von der Tat) als auch ein objektives Element (unmittelbares Ansetzen).
 
 **§ 23 StGB -- Strafbarkeit des Versuchs:**
@@ -158,6 +174,11 @@ Der BGH unterscheidet zwischen dem unbeendeten und dem beendeten Versuch:
 Die EMRK regelt die Versuchshaftung nicht unmittelbar, sondern berührt sie über mehrere fundamentale Prinzipien:
 
 **Artikel 7 -- Keine Strafe ohne Gesetz (Nulla Poena Sine Lege):** Das Legalitätsprinzip verlangt, dass Straftaten, einschließlich des Versuchs, gesetzlich klar definiert sind. Der Europäische Gerichtshof für Menschenrechte hat betont, dass die Definition des Versuchs hinreichend präzise sein muss, damit der Einzelne die Folgen seines Verhaltens vorhersehen kann.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Kafkaris ./. Zypern (Beschwerde Nr. 21906/04, Urteil der Großen Kammer vom 12. Februar 2008):** Obwohl dieser Fall den Versuch nicht unmittelbar betraf, stellte er wesentliche Grundsätze zur Vorhersehbarkeit strafrechtlicher Sanktionen auf und entschied, dass Artikel 7 verlangt, dass das Gesetz sowohl die Straftat als auch die anwendbare Strafe klar definiert, einschließlich der Voraussetzungen für eine Strafmilderung.
 

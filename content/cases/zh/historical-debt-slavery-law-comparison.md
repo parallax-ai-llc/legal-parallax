@@ -4,7 +4,8 @@ name: "债务奴役与奴隶制法：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "劳动法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/Marshalsea_prison%2C_London%2C_18th_century.jpg"
+imageCredit: "W. P., <a href=\"https://commons.wikimedia.org/wiki/File:Marshalsea_prison,_London,_18th_century.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Debt_bondage"
 lastUpdated: "2026-03-16"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-16"
 - **Amargi（苏美尔语，"回归母亲"，即自由）：** 最早已知的含有"自由"之意的词语，见于拉格什乌鲁卡基那的改革敕令（约公元前2350年）。乌鲁卡基那宣布他为受债务和官僚压榨之苦的公民"确立了自由"（amargi）。
 - **Mīšarum敕令（巴比伦语，"正义/公平"）：** 古巴比伦国王定期发布mīšarum敕令，免除消费债务（但不包括商业债务）、释放债务奴隶并归还被质押的财产。Ammi-Saduqa的敕令（约公元前1646年）是保存最完整的例子，详细规定了哪些类别的债务被免除，哪些不被免除。Raymond Westbrook等学者已证明，这些敕令不是随意的慷慨行为，而是系统性的法律工具，旨在防止土地和劳动力过度集中于债权人手中，从而维护国家的税基和军事人力。
 - **圣经中的对应：** 禧年（Leviticus 25），规定每五十年释放希伯来奴隶并归还被转让的土地，以及安息年（Deuteronomy 15），规定每七年免除债务，被普遍认为反映了美索不达米亚mīšarum传统，并适应了以色列的神学和社会框架。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="规定因债被卖者服役三年后获释的《汉谟拉比法典》石碑。" loading="lazy" />
+<figcaption>规定因债被卖者服役三年后获释的《汉谟拉比法典》石碑。<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 埃及的债务奴役
 
@@ -204,6 +210,11 @@ Lex Poetelia Papiria被视为个人自由史上的分水岭——首次系统性
 - **黑死病（1348-1351年）：** 瘟疫造成的人口大规模减少从根本上打乱了隶农制度，造成劳动力短缺并增加了农民的谈判能力。试图将工资冻结在瘟疫前水平的Statute of Labourers（1351年）在很大程度上无法执行。
 - **农民起义（1381年）：** 英格兰农民起义要求废除隶农制。虽然起义被镇压，但隶农制在15世纪和16世纪通过经济变革、法律消耗和释放的结合而逐步衰退。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg" alt="卢浮宫城堡下播种耙地的农民，《贝里公爵的豪华时祷书》十月页（约1412–1416年）。" loading="lazy" />
+<figcaption>卢浮宫城堡下播种耙地的农民，《贝里公爵的豪华时祷书》十月页（约1412–1416年）。<span class="credit">Limbourg brothers / Barthélemy d'Eyck, <a href="https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 普通法的起源
 
 ### 英格兰法中的隶农制
@@ -266,6 +277,11 @@ Lex Poetelia Papiria被视为个人自由史上的分水岭——首次系统性
 - **1861年：** 俄国废除农奴制（解放改革）
 - **1869年：** Debtors Act废除英格兰的因债入狱
 - **1894年：** 甲午改革正式废除韩国奴婢制度
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Liberation_of_the_serfs%2C_1861%2C_Russia%2C_by_F._P._Tolstoy_-_National_Museum_of_Finland_-_DSC04129.JPG/1280px-Liberation_of_the_serfs%2C_1861%2C_Russia%2C_by_F._P._Tolstoy_-_National_Museum_of_Finland_-_DSC04129.JPG" alt="费奥多尔·托尔斯泰为纪念1861年俄国农奴解放所作的纪念章（芬兰国家博物馆）。" loading="lazy" />
+<figcaption>费奥多尔·托尔斯泰为纪念1861年俄国农奴解放所作的纪念章（芬兰国家博物馆）。<span class="credit">Fyodor Petrovich Tolstoy, <a href="https://commons.wikimedia.org/wiki/File:Liberation_of_the_serfs,_1861,_Russia,_by_F._P._Tolstoy_-_National_Museum_of_Finland_-_DSC04129.JPG">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ## 参考文献
 

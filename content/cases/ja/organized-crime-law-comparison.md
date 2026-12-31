@@ -4,7 +4,8 @@ name: "組織犯罪：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "組織犯罪", "RICO"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/57/Mafioso_Joseph_Valachi_%28cropped%29.jpg"
+imageCredit: "Warren K. Leffler, <a href=\"https://commons.wikimedia.org/wiki/File:Mafioso_Joseph_Valachi_(cropped).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Organized_crime"
 lastUpdated: "2026-03-11"
@@ -65,6 +66,11 @@ lastUpdated: "2026-03-11"
 
 韓国の裁判所は歴史的に組織犯罪に対して厳格な姿勢をとってきた。最高裁判所の司法研修院は、犯罪シンジケートがもたらす組織的脅威と被告人の個人的責任の両方を考慮した均衡のとれた量刑の必要性を強調してきた。憲法裁判所は、比例の原則（비례의 원칙）および無罪推定に基づく暴力行為法の加重刑規定に対する異議申立てを棄却している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの韓国大法院庁舎" loading="lazy" />
+<figcaption>ソウルの韓国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### 法的枠組み
@@ -87,6 +93,11 @@ RICOの定義構造はその運用の基盤である：
 | RICO違反（前提犯罪が無期の場合） | § 1963(a) | 無期懲役 |
 | 刑事没収 | § 1963(a) | すべてのRICO収益および利益の強制没収 |
 | RICO違反の共謀 | § 1962(d) | 実体的RICO犯罪と同一の刑罰 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b6/John_Gotti_FBI_booking_%28cropped%29_2.jpg" alt="FBIが撮影したジョン・ゴッティの逮捕写真" loading="lazy" />
+<figcaption>1992年にRICO法違反で有罪となり終身刑を言い渡されたガンビーノ・ファミリーのボス、ジョン・ゴッティ。<span class="credit">FBI New York, <a href="https://commons.wikimedia.org/wiki/File:John_Gotti_FBI_booking_(cropped)_2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 民事RICO（18 U.S.C. Section 1964）
 
@@ -148,6 +159,11 @@ RICOを補完するContinuing Criminal Enterprise法は、薬物密売組織を�
 - **BGH、2023年6月1日（3 StR 414/22）：** 裁判所は、ドイツからトルコへ総額3億5,600万ユーロ以上の資産を送金したハワラバンキングネットワークに関与した被告人の有罪判決を支持した。裁判所は、このグループが第129条第2項に基づく犯罪組織を構成し、長期にわたり存続するよう設計された包括的な共通利益を持つ組織化されたグループの要件を満たすことを確認した。
 - **BGH、2023年6月28日（3 StR 4003/20）：** 裁判所は、第129条の法的要件が純粋にオンラインでのコミュニケーションの場合にも満たされ得ると判示し、物理的な会合や伝統的な階層構造なしに運営されるデジタル時代の犯罪ネットワークへの同規定の適用可能性を大幅に拡張した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="カールスルーエの連邦通常裁判所(BGH)庁舎" loading="lazy" />
+<figcaption>カールスルーエの連邦通常裁判所(Bundesgerichtshof)。<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 第129b条――外国の犯罪組織およびテロ組織
 
 第129b条は第129条および第129a条に基づく刑事責任をドイツ国外に拠点を置く組織に拡張する。第129b条に基づく起訴には連邦法務省の許可が必要であり、ドイツの刑事管轄権を外国の実体に拡張する前に政治的・法的チェックポイントを確保している。この規定はイスラム国やPKKに関連する事件を含む外国テロ組織の起訴に広く使用されてきた。
@@ -197,12 +213,22 @@ RICOを補完するContinuing Criminal Enterprise法は、薬物密売組織を�
 - オンラインの脅威――サイバー攻撃、詐欺スキーム、児童の性的搾取を含む――は前例のない規模に達している。
 - 薬物密売、移民密入国、銃器密売、廃棄物犯罪における物理的脅威が持続している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg" alt="ハーグのユーロポール本部" loading="lazy" />
+<figcaption>EU重大・組織犯罪脅威評価(EU-SOCTA)を公表するハーグのユーロポール本部。<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_931.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### EuropolおよびEurojust
 
 EUの組織犯罪対策の運用枠組みは2つの主要な機関に依拠している：
 
 - **Europol**（欧州連合法執行協力機関）：情報分析を提供し、越境作戦を調整し、Europol情報システムを維持する。Europolは独立した逮捕権や捜査権を持たないが、共同捜査チーム（JIT）および分析支援を通じて加盟国の法執行機関を支援する。
 - **Eurojust**（欧州連合刑事司法協力機関）：越境組織犯罪事件における加盟国間の司法協力を促進し、司法共助要請を支援し、並行起訴を調整する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Eurojust-building-2017.jpg" alt="ハーグのユーロジャスト庁舎" loading="lazy" />
+<figcaption>EU加盟国間の越境訴追を調整するハーグのユーロジャスト庁舎。<span class="credit">Eurojust, <a href="https://commons.wikimedia.org/wiki/File:Eurojust-building-2017.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### ECHR判例法
 
@@ -215,6 +241,11 @@ EUの組織犯罪対策の運用枠組みは2つの主要な機関に依拠し�
 **第11条――結社の自由：** 第11条は結社の自由の権利を保護するが、犯罪の防止のために「法律により規定され民主主義社会において必要な」制限を許容する。裁判所は、干渉が均衡のとれたものであり司法審査に服することを条件として、犯罪組織と認定された団体の解散を支持してきた。
 
 **第1議定書第1条――財産の保護：** 資産没収措置は比例原則に適合しなければならない。裁判所は、組織犯罪事件における没収命令が犯罪対策の公共利益と個人の財産の平穏な享有の権利との間で公正なバランスを達成しているかどうかを審査してきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

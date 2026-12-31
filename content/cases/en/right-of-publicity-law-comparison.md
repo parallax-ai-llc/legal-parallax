@@ -4,7 +4,8 @@ name: "Right of Publicity: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Media Law", "Intellectual Property Law", "Privacy Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/03/The-Blue-Angel-Dietrich.jpg"
+imageCredit: "Paramount Pictures, <a href=\"https://commons.wikimedia.org/wiki/File:The-Blue-Angel-Dietrich.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Personality_rights"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ None have been enacted, leaving the right in a state of judicial development.
 
 South Korea's K-pop and entertainment industries have made the right of publicity a particularly pressing commercial issue. Entertainment agencies (e.g., HYBE, SM Entertainment, JYP Entertainment) routinely include publicity rights provisions in artist contracts. Disputes over the scope of these contractual rights -- particularly whether agencies retain publicity rights after contract termination -- have generated significant litigation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/af/BTS_NOTHS_2_0205.jpg" alt="BTS in concert; K-pop's global reach has driven debate over publicity rights in Korea." loading="lazy" />
+<figcaption>BTS in concert; K-pop's global reach has driven debate over publicity rights in Korea.<span class="credit">Alison Jackson, <a href="https://commons.wikimedia.org/wiki/File:BTS_NOTHS_2_0205.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Legal Framework
@@ -82,6 +88,11 @@ The United States has the most developed right of publicity doctrine, originatin
 The tension between the right of publicity and the First Amendment has produced several significant doctrinal approaches:
 
 **Transformative Use Test (California):** In Comedy III Productions v. Gary Saderup, 25 Cal. 4th 387 (2001), the California Supreme Court adopted a test asking whether the defendant's work adds "significant creative elements" that transform the celebrity's likeness into something more than a mere representation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court, which decided Zacchini v. Scripps-Howard (1977)." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which decided Zacchini v. Scripps-Howard (1977).<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Rogers v. Grimaldi Test:** Originally a Lanham Act test from the Second Circuit (875 F.2d 994 (1989)), applied in some jurisdictions to right-of-publicity claims involving expressive works.
 
@@ -112,11 +123,21 @@ Germany addresses publicity rights through the Allgemeines Persönlichkeitsrecht
 
 The Federal Court of Justice's landmark decision established that the general personality right contains both an ideal (non-commercial) and a material (commercial) component. When the commercial aspects of a person's identity are exploited without authorization, the injured party (or their heirs) may claim damages measured by a license analogy (Lizenzanalogie) -- the fee that would have been paid for authorized use.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b6/Gedenktafel_Marlene_Dietrich.jpg" alt="Memorial plaque to Marlene Dietrich in Berlin." loading="lazy" />
+<figcaption>Memorial plaque to Marlene Dietrich in Berlin.<span class="credit">Axel Mauruszat, <a href="https://commons.wikimedia.org/wiki/File:Gedenktafel_Marlene_Dietrich.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/de/deed.en">CC BY 2.0 de</a></span></figcaption>
+</figure>
+
 **Post-Mortem Protection:** The Court held that the commercial aspects of the personality right survive death and are exercisable by heirs for a period corresponding to the KUG Section 22 protection period (10 years post-mortem). This was a groundbreaking extension, as the personality right had traditionally been considered to extinguish at death.
 
 ### Nena Decision (BGH, 2006)
 
 The Federal Court of Justice held that the unauthorized use of a singer's (Nena's) image for advertising purposes violated both KUG Section 22 and the personality right, and that damages could be calculated using the license analogy method even for non-celebrities whose commercial value was limited.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Nena_live.jpg" alt="Singer Nena on stage." loading="lazy" />
+<figcaption>Singer Nena on stage.<span class="credit">Michael-schilling, <a href="https://commons.wikimedia.org/wiki/File:Nena_live.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Constitutional Dimension
 
@@ -127,6 +148,11 @@ The Federal Constitutional Court has repeatedly emphasized the primacy of human 
 ### European Court of Human Rights
 
 The ECHR addresses personality and publicity rights primarily through Article 8 (right to respect for private life), balanced against Article 10 (freedom of expression).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Von Hannover v. Germany (No. 1) (Application No. 59320/00, Judgment of June 24, 2004):** Princess Caroline of Monaco challenged the publication of photographs showing her in public places. The Court found Germany violated Article 8 by failing to protect her private life, holding that the decisive factor is the "contribution that the published photos and articles make to a debate of general interest."
 

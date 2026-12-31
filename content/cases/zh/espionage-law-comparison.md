@@ -4,7 +4,8 @@ name: "间谍活动：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "国家安全", "情报法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1280px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg"
+imageCredit: "ajay_suresh, <a href=\"https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Espionage"
 lastUpdated: "2026-03-11"
@@ -104,6 +105,11 @@ lastUpdated: "2026-03-11"
 
 **朱利叶斯和埃塞尔·罗森伯格（1951-1953年）：** 罗森伯格夫妇因串谋从事间谍活动、向苏联传递原子弹秘密而被定罪。他们根据《间谍法》第2条被判处死刑，于1953年6月19日被执行——这是美国首次在和平时期对平民执行间谍罪死刑。此案仍极具争议；此后的证据证实了朱利叶斯的参与，但对埃塞尔的角色程度提出了质疑。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Julius_and_Ethel_Rosenberg_NYWTS.jpg/1280px-Julius_and_Ethel_Rosenberg_NYWTS.jpg" alt="1951年依《间谍法》被定罪的朱利叶斯和埃塞尔·罗森堡夫妇。" loading="lazy" />
+<figcaption>1951年依《间谍法》被定罪的朱利叶斯和埃塞尔·罗森堡夫妇。<span class="credit">Roger Higgins, photographer from "New York World-Telegram and the Sun", <a href="https://commons.wikimedia.org/wiki/File:Julius_and_Ethel_Rosenberg_NYWTS.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **乔纳森·波拉德（1985-2015年）：** 波拉德是前美国海军情报分析员，对一项串谋向外国政府（以色列）提供国防信息的指控（18 U.S.C. Section 794(c)）认罪。尽管达成了认罪协议，他仍于1987年被判处无期徒刑。服刑30年后，波拉德于2015年11月获假释释放，并于2020年移居以色列。
 
 **奥尔德里奇·艾姆斯（1994年）：** 艾姆斯是一名职业CIA反情报官员，于1985年至1994年间为苏联和俄罗斯从事间谍活动，导致100多项情报行动被破坏，直接导致至少10名CIA线人被处决。他对串谋从事间谍活动的指控认罪，被判处无期徒刑，不得假释。
@@ -112,7 +118,17 @@ lastUpdated: "2026-03-11"
 
 **切尔西·曼宁（2010-2017年）：** 曼宁是一名美国陆军情报分析员，于2013年因违反《间谍法》多项条款（Section 793(e)）——向维基解密传递约75万份机密军事和外交文件——而被定罪。曼宁被判处35年监禁，但在服刑约七年后于2017年1月获奥巴马总统减刑。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Chelsea_Manning.jpg/1280px-Chelsea_Manning.jpg" alt="2013年依《间谍法》被定罪的切尔西·曼宁。" loading="lazy" />
+<figcaption>2013年依《间谍法》被定罪的切尔西·曼宁。<span class="credit">Mattia Luigi Nappi, <a href="https://commons.wikimedia.org/wiki/File:Chelsea_Manning.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **爱德华·斯诺登（2013年至今）：** 斯诺登是前NSA承包商雇员，于2013年被指控违反18 U.S.C. Sections 793(d)和798(a)(3)，因向记者披露NSA秘密监控项目。斯诺登在被指控前离开美国，于2022年获得俄罗斯公民身份。他的案件重新引发了关于《间谍法》缺乏公共利益抗辩的辩论。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Edward_Snowden-2.jpg" alt="2013年被依《间谍法》起诉的爱德华·斯诺登。" loading="lazy" />
+<figcaption>2013年被依《间谍法》起诉的爱德华·斯诺登。<span class="credit">Laura Poitras / Praxis Films, <a href="https://commons.wikimedia.org/wiki/File:Edward_Snowden-2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 举报人保护的空白
 
@@ -158,6 +174,11 @@ lastUpdated: "2026-03-11"
 
 **海因茨·费尔费案（1961年）：** 费尔费是一名资深联邦情报局官员，担任苏联克格勃特工超过十年，导致100多名CIA在铁幕后方行动的特工身份暴露。他被依据StGB第94条以叛国罪定罪，判处14年监禁。费尔费在服刑六年后于1969年通过换俘获释。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="德国联邦最高法院(BGH)所在地——卡尔斯鲁厄的大公世子宫。" loading="lazy" />
+<figcaption>德国联邦最高法院(BGH)所在地——卡尔斯鲁厄的大公世子宫。<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **加布里埃尔·加斯特案（1990年）：** 加斯特是一名资深联邦情报局分析员，在德国统一后被揭露为东德对外情报总局（Hauptverwaltung Aufklärung, HVA）的长期特工。她被依据StGB第99条定罪，获得六年九个月的缓刑判决——这一相对宽大的结果部分归因于统一后与前东德特工和解的政治背景。
 
 **卡斯滕·L案（2022年至今）：** 一名联邦情报局雇员于2022年12月因涉嫌向俄罗斯联邦安全局（FSB）传递联邦情报局总部的机密文件而被捕。检察官指控卡斯滕·L收取了约45万欧元作为情报交换。德国检察官依据StGB第94条寻求八年监禁的判决。此案凸显了在乌克兰战争背景下俄罗斯针对德国的间谍活动的加剧。
@@ -189,6 +210,11 @@ StGB第97条第5款为记者提供了有限的抗辩，在报道背景下免除�
 ### 欧洲人权法院里程碑判例
 
 **Roman Zakharov v. Russia案（2015年）[申请号47143/06]：**
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权大楼。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 大审判庭一致裁定，俄罗斯的监控立法——特别是使安全部门能够直接拦截移动通信的SORM系统——违反了第8条。法院认定：通信监控被允许用于范围过于广泛的犯罪类别；当局行使了"几乎不受限制的裁量权"；启动、确定范围和终止监控的标准定义不充分；以及监督机制和救济途径无效。该判决确立了秘密监控制度必须在监控过程的每个阶段提供"端到端"保障。
 

@@ -4,7 +4,8 @@ name: "煽動罪：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "国家安全保障", "表現の自由"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Alien_and_Sedition_Acts_%281798%29.png/1280px-Alien_and_Sedition_Acts_%281798%29.png"
+imageCredit: "United States Federal Government, <a href=\"https://commons.wikimedia.org/wiki/File:Alien_and_Sedition_Acts_(1798).png\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sedition"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国は2つの主要な立法手段を通じて煽動罪および煽動に関連する犯罪に対処している：刑法（형법）と国家保安法（국가보안법）である。両法令は大幅に重複するが、国家保安法は暴力の使用や唱道を一切必要とせずに表現および結社を犯罪化することで、より広範な責任を課している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="ソウル汝矣島の韓国国会議事堂。2024年12月の非常戒厳宣布の際に戒厳軍が投入された場所で、内乱罪起訴の背景となった。" loading="lazy" />
+<figcaption>ソウル汝矣島の韓国国会議事堂。2024年12月の非常戒厳宣布の際に戒厳軍が投入された場所で、内乱罪起訴の背景となった。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **刑法――内乱罪（第87条から第90条）：**
 
@@ -77,7 +83,17 @@ lastUpdated: "2026-03-11"
 
 米国は煽動罪の法律に関する長く論争的な歴史を有し、国家的危機と認識される時期に政府が煽動法を用いて政治的反対意見を抑圧した時期が幾度か存在する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/94/Eugene_Debs_speech_in_Canton.jpg" alt="1918年、オハイオ州カントンで演説するユージン・V・デブス。この演説で防諜法違反の有罪となり、Debs v. United States(1919年)で維持された。" loading="lazy" />
+<figcaption>1918年、オハイオ州カントンで演説するユージン・V・デブス。この演説で防諜法違反の有罪となり、Debs v. United States(1919年)で維持された。<span class="credit">James V. McCann, a U.S. Army soldier who attended the speech as an agent of the…, <a href="https://commons.wikimedia.org/wiki/File:Eugene_Debs_speech_in_Canton.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **外国人および煽動法（1798年）：** 1798年の煽動法は、フランスとの準戦争中に連邦党が支配する議会により制定され、政府またはその官吏に対する「虚偽で、中傷的で、悪意のある著述」を公表することを犯罪とした。同法はジョン・アダムズ大統領を批判する新聞編集者の訴追に使用された。1801年に失効し再制定されなかったが、米国の表現の自由に関する法学に長い影を落とした。トーマス・ジェファーソンは就任時に同法に基づくすべての有罪判決者を恩赦した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/2021_storming_of_the_United_States_Capitol_DSC09254-2_%2850820534063%29_%28retouched%29.jpg/1280px-2021_storming_of_the_United_States_Capitol_DSC09254-2_%2850820534063%29_%28retouched%29.jpg" alt="2021年1月6日の米国議会議事堂襲撃。18 U.S.C. § 2384の扇動共謀罪による有罪判決につながった。" loading="lazy" />
+<figcaption>2021年1月6日の米国議会議事堂襲撃。18 U.S.C. § 2384の扇動共謀罪による有罪判決につながった。<span class="credit">Tyler Merbler from USA, <a href="https://commons.wikimedia.org/wiki/File:2021_storming_of_the_United_States_Capitol_DSC09254-2_(50820534063)_(retouched).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **1917年スパイ活動防止法および1918年煽動法：** 1918年煽動法はスパイ活動防止法を改正し、戦時中に政府、憲法、軍隊、または国旗に対する「不忠実で、冒涜的で、誹謗的で、または侮辱的な言辞」を犯罪化した。社会党指導者のユージン・V・デブスを含む2,000人以上が訴追され、デブスは反戦演説に対し10年の刑を宣告された。最高裁判所はDebs v. United States, 249 U.S. 211 (1919)で有罪判決を支持した。煽動法は1920年に廃止された。
 
@@ -133,6 +149,11 @@ lastUpdated: "2026-03-11"
 ### 憲法的・法的枠組み
 
 ドイツの煽動関連犯罪へのアプローチは、民主主義の転覆を明示的に防止するために設計された憲法秩序――基本法（Grundgesetz）に定められた戦闘的民主主義（wehrhafte Demokratie〔防衛的民主主義〕）の概念――を反映している。基本法第18条は、表現、報道、集会、または結社の自由を濫用して自由で民主的な基本秩序を攻撃する者に対する基本権の剥奪を許容している。第21条第2項は、自由で民主的な基本秩序を損ない又は廃止しようとする政党の禁止を連邦憲法裁判所に許容している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="連邦議会が置かれるベルリンの帝国議会議事堂。ライヒスビュルガー組織は2022年のクーデター計画でここを襲撃しようとした。" loading="lazy" />
+<figcaption>連邦議会が置かれるベルリンの帝国議会議事堂。ライヒスビュルガー組織は2022年のクーデター計画でここを襲撃しようとした。<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 刑法典（StGB）は煽動関連の行為を複数の規定を通じて扱っている：
 
@@ -197,6 +218,11 @@ lastUpdated: "2026-03-11"
 ### 第17条――権利濫用の禁止
 
 第17条は、条約のいかなる規定も、条約上の権利の破壊を目的とする活動を行いまたは行為を行う権利を含意するものと解釈してはならないと規定する。裁判所は、ホロコースト否定や人種的憎悪の扇動を含む、民主的価値を根本的に損なう言論に対して第10条の保護を否定するために第17条を援用してきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。Incal v. Turkey(1998年)などの第10条判決は政治的表現の処罰を制限した。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。Incal v. Turkey(1998年)などの第10条判決は政治的表現の処罰を制限した。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 画期的な判例
 

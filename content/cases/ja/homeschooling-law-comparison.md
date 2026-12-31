@@ -4,7 +4,8 @@ name: "ホームスクーリング：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["教育法", "親の権利", "憲法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg"
+imageCredit: "Asmodea Oaktree, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Homeschooling"
 lastUpdated: "2026-03-11"
@@ -83,6 +84,11 @@ lastUpdated: "2026-03-11"
 | 1993年 | ミシシッピ州がホームスクーリングを合法化した最後の州に |
 | 2008年 | カリフォルニア州控訴裁判所、In re Rachel L.：当初は教員資格を要求したが覆される |
 | 2020年 | COVID-19パンデミックがホームスクーリングの急増を促進 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Pierce v. Society of Sisters（1925年）と Wisconsin v. Yoder（1972年）で親の教育権を形づくった米国連邦最高裁判所。" loading="lazy" />
+<figcaption>Pierce v. Society of Sisters（1925年）と Wisconsin v. Yoder（1972年）で親の教育権を形づくった米国連邦最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 規制のスペクトラム
 
@@ -185,6 +191,11 @@ lastUpdated: "2026-03-11"
 - 教育問題に関する評価の余地は広い。
 
 **Campbell and Cosans v. United Kingdom（申立番号7511/76、1982年2月25日判決）：** 体罰を扱った事案であるが、裁判所は教育における親の哲学的信念を尊重すべきであるとの原則を確立した。ただし、これは義務教育制度そのものからの免除にまでは及ばない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Konrad（2006年）と Wunderlich（2019年）でドイツの就学義務を是認した欧州人権裁判所の法廷。" loading="lazy" />
+<figcaption>Konrad（2006年）と Wunderlich（2019年）でドイツの就学義務を是認した欧州人権裁判所の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 欧州各国の状況
 

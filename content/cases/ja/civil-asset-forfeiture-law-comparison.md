@@ -4,7 +4,8 @@ name: "民事資産没収：多法域間法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["刑事手続", "財産法", "憲法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg/1280px-2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg"
+imageCredit: "Gunnar Klack, <a href=\"https://commons.wikimedia.org/wiki/File:2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Civil_forfeiture_in_the_United_States"
 lastUpdated: "2026-03-11"
@@ -101,6 +102,11 @@ CAFRA (Pub. L. 106-185)はいくつかの改革を実施した：
 
 **Timbs v. Indiana, 586 U.S. 149 (2019):** 連邦最高裁判所は全員一致で、修正第8条の過大な罰金条項が修正第14条を通じて州に適用され、民事没収手続きにも適用されると判示した。この事案は、最大罰金額10,000ドルの薬物犯罪による有罪判決後に、Tyson Timbsの42,000ドルのLand Roverが差し押さえられたものである。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>連邦最高裁判所は Timbs v. Indiana（2019年）で、修正第8条の過大な罰金の禁止が民事没収を含めて州にも適用されると全員一致で判示した。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Austin v. United States, 509 U.S. 602 (1993):** 裁判所は、民事対物没収は過大な罰金条項の趣旨における「刑罰」に該当し、比例性審査の対象となると判示した。
 
 **United States v. Bajakajian, 524 U.S. 321 (1998):** 裁判所は、没収額が犯罪の重大性に対して「著しく不均衡」である場合、すなわち没収額が引き起こされた損害と何ら関係がない場合に違憲となると判示した。
@@ -117,6 +123,11 @@ CAFRA (Pub. L. 106-185)はいくつかの改革を実施した：
 ### 法的枠組み
 
 ドイツの没収制度は、刑事資産回復の改革に関する法律（Gesetz zur Reform der strafrechtlichen Vermögensabschöpfung）により、2017年7月1日に発効する包括的な改革を経た。改革によりStGB第73条から第76b条が再構成され、以前のVerfall（収益の剥奪）とEinziehung（手段の没収）の区別が、両カテゴリーをカバーする統一的なEinziehungの制度に置き換えられた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="連邦議会が置かれるベルリンの帝国議会議事堂" loading="lazy" />
+<figcaption>2017年7月1日施行の刑事財産剥奪改革法は、刑法典第73条から第76b条を再編し、有罪判決を要しない没収を導入した。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 犯罪収益の没収（Einziehung von Taterträgen）― StGB第73条
 
@@ -142,6 +153,11 @@ StGB第73b条は、収益を無償で又は法的正当性なしに取得した�
 
 2014年4月3日の欧州議会及び理事会指令2014/42/EUは、欧州連合における犯罪手段及び犯罪収益の凍結及び没収に関する最低限の規則を定めている：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="ストラスブールの欧州議会議場" loading="lazy" />
+<figcaption>欧州議会と理事会が採択した指令2014/42/EU は、犯罪収益の凍結と没収に関する最低基準を定めている。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **第4条 ― 没収:** 加盟国に対し、最終的な有罪判決後に犯罪手段及び犯罪収益、又は同等価値の財産の没収を可能にする措置を講じることを要求している。
 
 **第5条 ― 拡大没収:** 加盟国に対し、直接的又は間接的に経済的利益を生じさせる可能性のある犯罪について有罪判決を受けた者に属する財産について、裁判所がその財産が犯罪行為から派生したと確信した場合に没収を可能にすることを要求している。
@@ -151,6 +167,11 @@ StGB第73b条は、収益を無償で又は法的正当性なしに取得した�
 ### ECHR ― 議定書第1号第1条
 
 ECHRは、財産保護の保障の下で没収を扱ってきた：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所庁舎" loading="lazy" />
+<figcaption>ストラスブールの裁判所は Raimondo v. Italy（1994年）で、犯罪由来が疑われる財産の予防的没収は財産権と両立しうると認めた。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Raimondo v. Italy, Application No. 12954/87, Judgment of February 22, 1994:** 裁判所は、犯罪的出所の疑いのある資産の没収は公益における正当な目的を追求し、有罪判決なしに予防的に適用される場合でもそれ自体として不均衡ではないことを認めた。
 

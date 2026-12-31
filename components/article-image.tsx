@@ -7,9 +7,11 @@ interface ArticleImageProps {
   src: string;
   alt: string;
   priority?: boolean;
+  /** Author, source and license as HTML, shown under the image. */
+  credit?: string;
 }
 
-export function ArticleImage({ src, alt, priority = false }: ArticleImageProps) {
+export function ArticleImage({ src, alt, priority = false, credit }: ArticleImageProps) {
   const [hasError, setHasError] = React.useState(false);
 
   if (hasError) {
@@ -33,7 +35,14 @@ export function ArticleImage({ src, alt, priority = false }: ArticleImageProps) 
         loading={priority ? "eager" : "lazy"}
         sizes="(max-width: 768px) 100vw, 320px"
       />
-      <figcaption className="sr-only">{alt}</figcaption>
+      {credit ? (
+        <figcaption
+          className="mt-2 max-w-[320px] text-xs leading-snug text-muted-foreground [&_a]:underline"
+          dangerouslySetInnerHTML={{ __html: credit }}
+        />
+      ) : (
+        <figcaption className="sr-only">{alt}</figcaption>
+      )}
     </figure>
   );
 }

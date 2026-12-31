@@ -4,7 +4,8 @@ name: "抵押权与止赎法律：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "银行与金融法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Foreclosure_sign.jpeg/1280px-Foreclosure_sign.jpeg"
+imageCredit: "Casey Serin, <a href=\"https://commons.wikimedia.org/wiki/File:Foreclosure_sign.jpeg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mortgage_law"
 lastUpdated: "2026-03-16"
@@ -136,6 +137,11 @@ Grundschuld的抽象性质在历史上给借款人造成了风险，特别是当
 
 德国不动产止赎完全采用司法程序，受1897年《强制拍卖与强制管理法》（Gesetz über die Zwangsversteigerung und die Zwangsverwaltung, ZVG）规制。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="卡尔斯鲁厄的联邦最高法院(BGH)" loading="lazy" />
+<figcaption>卡尔斯鲁厄的联邦最高法院(BGH)<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **申请与法院裁定：** 债权人向有管辖权的初级法院（Amtsgericht）申请强制拍卖裁定（Anordnung der Zwangsversteigerung）。法院审查债权人的资格和担保权利的可执行性，并作出裁定登记于土地登记簿（Grundbuch）。
 
 **估价：** 法院指定专家确定不动产的市场价值（Verkehrswert）。估价是最低出价要求的基础，并通知所有当事人。
@@ -157,6 +163,11 @@ Grundschuld的抽象性质在历史上给借款人造成了风险，特别是当
 ### 欧洲人权法院比例原则框架
 
 欧洲人权法院就抵押权执行与基本权利交叉问题发展了重要的判例法。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲人权法院<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第一议定书第1条（财产权）：** 止赎构成财产剥夺，必须服务于合法目的且符合比例原则。法院审查止赎程序是否提供了充分的程序保障、是否考虑了出售以外的替代方案，以及出售价格是否与不动产市场价值存在合理关系。
 

@@ -4,7 +4,8 @@ name: "재생에너지 의무: 관할권간 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["에너지법", "환경법", "기후정책"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Alpha_Ventus_Windmills.JPG/1280px-Alpha_Ventus_Windmills.JPG"
+imageCredit: "SteKrueBe, <a href=\"https://commons.wikimedia.org/wiki/File:Alpha_Ventus_Windmills.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Renewable_energy"
 lastUpdated: "2026-03-11"
@@ -61,6 +62,11 @@ lastUpdated: "2026-03-11"
 
 미국은 포괄적인 연방 재생에너지 의무가 없어, 주로 주 단위 조치와 연방 세제 인센티브에 의해 주도되는 파편화된 규제 환경을 초래하고 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/San_gorgonio_pass_wind_farm_california_pano.jpg/1280px-San_gorgonio_pass_wind_farm_california_pano.jpg" alt="캘리포니아 샌고고니오 고개 풍력단지." loading="lazy" />
+<figcaption>캘리포니아 샌고고니오 고개 풍력단지.<span class="credit">Matthew Field, <a href="https://commons.wikimedia.org/wiki/File:San_gorgonio_pass_wind_farm_california_pano.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **주 재생에너지 포트폴리오 기준:** 2026년 기준 30개 주와 컬럼비아 특별구가 의무적 RPS 프로그램을 유지하며, 추가로 7개 주가 자발적 재생에너지 목표를 가지고 있다.
 
 | 주 | 목표 | 연도 | 주요 특징 |
@@ -91,6 +97,11 @@ lastUpdated: "2026-03-11"
 
 독일의 에너지전환(Energiewende)은 재생에너지원법(EEG)과 연방기후보호법에 기반한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/SolarparkEggebek.jpg/1280px-SolarparkEggebek.jpg" alt="슐레스비히홀슈타인주 에게베크의 태양광 단지." loading="lazy" />
+<figcaption>슐레스비히홀슈타인주 에게베크의 태양광 단지.<span class="credit">Schirello, <a href="https://commons.wikimedia.org/wiki/File:SolarparkEggebek.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **재생에너지원법(Erneuerbare-Energien-Gesetz, EEG):** 2000년 4월 1일 처음 제정된 EEG는 발전차액지원제도의 글로벌 모델을 수립하였다. 원래 법률은 재생에너지 발전사업자에게 20년간 고정 가격을 보장하고, 계통 운영자가 시장 가격 이상으로 모든 재생에너지 전력을 구매하도록 요구하였다. 이 법은 여러 차례 포괄적으로 개혁되었다:
 
 | 버전 | 주요 변경 사항 |
@@ -109,6 +120,11 @@ lastUpdated: "2026-03-11"
 ### Neubauer 결정 (BVerfG, 2021)
 
 연방헌법재판소의 Neubauer 결정은 전 세계적으로 가장 중요한 기후법 판결 중 하나이다. 법원은 원래 KSG의 2030년 감축 목표가 배출 감축 부담을 미래 세대에 사실상 전가하여 기본법 제20a조(자연적 생활기반 보호에 대한 국가 의무)와 제2조 제1항(인격의 자유로운 발현권)에 따른 청구인의 기본권을 침해한다는 점에서 헌법적으로 불충분하다고 판시하였다. 법원은 불충분한 단기 조치가 후기에 자유에 대한 과감한 제한을 필요하게 하여 헌법적으로 허용되지 않는 미래 자유에 대한 "사전적 침해"(eingriffsähnliche Vorwirkung)를 구성한다고 판단하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2021년 노이바우어 결정을 내린 카를스루에의 연방헌법재판소." loading="lazy" />
+<figcaption>2021년 노이바우어 결정을 내린 카를스루에의 연방헌법재판소.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 허가 개혁
 
@@ -137,6 +153,11 @@ Regulation (EU) 2021/1119 (유럽기후법)은 2050년까지 기후중립 및 19
 
 Verein KlimaSeniorinnen Schweiz and Others v. Switzerland (Application No. 53600/20, 대재판부 판결 2024년 4월 9일)에서 유럽인권재판소는 국가가 기후변화의 부정적 영향으로부터 개인을 보호할 제8조(사생활과 가정생활을 존중받을 권리)상 적극적 의무가 있음을 최초로 확립하였다. 법원은 스위스가 탄소예산 또는 기타 수단을 통해 국가 온실가스 배출 한도를 정량화하지 못하고 과거 배출 감축 목표를 달성하지 못하는 등 기후변화를 완화하기 위한 충분한 조치를 채택하지 않아 제8조를 위반하였다고 판시하였다. 이 판결은 재생에너지 의무에 중대한 함의를 가지며, 재생에너지의 불충분한 촉진이 이제 협약 위반을 구성할 수 있기 때문이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="유럽인권재판소 대재판부 법정." loading="lazy" />
+<figcaption>유럽인권재판소 대재판부 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### EU 배출권거래제
 
 Directive 2003/87/EC에 의해 설립되고 Directive (EU) 2023/959에 의해 개혁된 EU ETS는 세계 최대 탄소시장이다. ETS 4단계(2021-2030)는 연간 4.3%의 선형 감축 계수를 도입하여 2005년 대비 2030년까지 ETS 부문에서 62% 배출 감축을 달성하기 위해 전체 상한을 줄인다. 2023년 톤당 100유로를 초과한 탄소 가격은 화석연료 발전보다 재생에너지를 선호하는 경제적 인센티브를 만든다.
@@ -158,6 +179,11 @@ Directive 2003/87/EC에 의해 설립되고 Directive (EU) 2023/959에 의해 �
 ### 계통 통합 과제
 
 모든 관할권은 유연하지 않은 화석연료 및 원자력 발전을 위해 설계된 전력망에 변동성 재생에너지를 통합하는 공통 과제에 직면한다. 독일의 불충분한 남북 송전 용량으로 인한 북부 풍력 출력제한, 미국의 계통 연결 대기열 적체, 대한민국의 에너지 섬 지위는 모두 이 기술적 과제의 서로 다른 측면을 예시한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Dolwin_Beta_%2814823021740%29.jpg/1280px-Dolwin_Beta_%2814823021740%29.jpg" alt="북해 풍력단지를 전력망에 연결하는 해상 변환 플랫폼 DolWin beta." loading="lazy" />
+<figcaption>북해 풍력단지를 전력망에 연결하는 해상 변환 플랫폼 DolWin beta.<span class="credit">Sten Dueland from Haugesund and Stavanger, Norway, <a href="https://commons.wikimedia.org/wiki/File:Dolwin_Beta_(14823021740).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## 연표
 

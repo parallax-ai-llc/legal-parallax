@@ -4,7 +4,8 @@ name: "지리적 표시 보호: 다국적 비교 분석"
 date: "2026-03-16"
 nationality: "국제"
 occupation: ["법률 분석", "비교법", "지적재산권"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Blick_von_Ch%C3%A2tillon-sur-Marne_%C3%BCber_die_Weinberge_der_Champagne_01.jpg/1280px-Blick_von_Ch%C3%A2tillon-sur-Marne_%C3%BCber_die_Weinberge_der_Champagne_01.jpg"
+imageCredit: "JensKunstfreund, <a href=\"https://commons.wikimedia.org/wiki/File:Blick_von_Ch%C3%A2tillon-sur-Marne_%C3%BCber_die_Weinberge_der_Champagne_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Geographical_indication"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-16"
 ### 보호 대상 상품
 
 주요 한국 GI:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Boseong_Green_Tea_Field.jpg/1280px-Boseong_Green_Tea_Field.jpg" alt="보성 차밭. 보성 녹차는 2002년 한국 최초의 지리적 표시로 등록되었다." loading="lazy" />
+<figcaption>보성 차밭. 보성 녹차는 2002년 한국 최초의 지리적 표시로 등록되었다.<span class="credit">Jakob Reichmann, <a href="https://commons.wikimedia.org/wiki/File:Boseong_Green_Tea_Field.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | 상품 | 지역 | 보호 유형 |
 |------|------|-----------|
@@ -121,6 +127,11 @@ lastUpdated: "2026-03-16"
 
 바이에른 순수법(Bayerisches Reinheitsgebot, 1516년)과 국가 잠정 맥주법(Vorläufiges Biergesetz)은 독일 맥주에 대한 GI 보호와 상호작용한다. Bayerisches Bier PGI 등록은 순수법의 원료 제한(물, 맥아, 홉, 효모)의 준수를 요구하여, 전통적 품질 규제와 지리적 표시 보호 사이의 시너지를 형성한다. PGI 명세서는 또한 맥주가 전적으로 바이에른에서 양조될 것을 요구한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Reinheitsgebot.jpg/330px-Reinheitsgebot.jpg" alt="1516년 바이에른의 맥주 순수령(Reinheitsgebot)." loading="lazy" />
+<figcaption>1516년 바이에른의 맥주 순수령(Reinheitsgebot).<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Reinheitsgebot.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 유럽인권재판소 및 EU
 
 ### EU GI 규정 체계
@@ -148,7 +159,17 @@ EU 사법재판소는 GI 보호의 범위를 해석하는 광범위한 판례를
 
 **Consorzio del Prosciutto di Parma v. Asda Stores (사건 C-108/01, 2003):** 재판소는 PDO 명칭이 상품 명세에 규정되어 있고 품질 보존 및 추적 가능성 확보를 위해 정당화되는 경우, 상품이 생산 지역에서 절단되고 포장될 것을 요구할 수 있다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Prosciutto_di_Parma%2C_Italia.jpg/1280px-Prosciutto_di_Parma%2C_Italia.jpg" alt="원산지에서 썰고 포장할 것을 요구한 원산지 명칭 보호(PDO) 대상 프로슈토 디 파르마(C-108/01)." loading="lazy" />
+<figcaption>원산지에서 썰고 포장할 것을 요구한 원산지 명칭 보호(PDO) 대상 프로슈토 디 파르마(C-108/01).<span class="credit">Naturpuur, <a href="https://commons.wikimedia.org/wiki/File:Prosciutto_di_Parma,_Italia.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **페타 -- Commission v. Germany and Denmark (병합 사건 C-465/02 및 C-466/02, 2005):** EU 사법재판소가 그리스 치즈에 대한 "페타"의 PDO 등록을 지지한 획기적 사건으로, "페타"가 보통명칭이 되었다는 독일과 덴마크의 주장을 기각하였다. 재판소는 소비 패턴, 표시 관행, "페타"와 그리스 원산지 간 연관의 강도에 기반한 위원회의 평가에 따랐다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Feta_Cheese.jpg/1280px-Feta_Cheese.jpg" alt="유럽연합 사법재판소가 그리스의 원산지 명칭으로 인정한 페타 치즈(C-465/02, C-466/02)." loading="lazy" />
+<figcaption>유럽연합 사법재판소가 그리스의 원산지 명칭으로 인정한 페타 치즈(C-465/02, C-466/02).<span class="credit">JJ Harrison, <a href="https://commons.wikimedia.org/wiki/File:Feta_Cheese.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
 
 **Scotch Whisky Association v. Klotz (사건 C-44/17 -- Queso Manchego, 2019):** 실제로는 Queso Manchego (사건 C-614/17)로 판결되었으며, 재판소는 합리적으로 신중한 유럽 소비자의 마음에 PDO를 가진 상품과의 직접적 연관을 촉발할 수 있는 경우, PDO의 환기가 언어적 참조뿐 아니라 도형적 표지(이미지)의 사용을 통해서도 발생할 수 있다고 판시하였다.
 

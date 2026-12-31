@@ -4,7 +4,8 @@ name: "Todesstrafe: Rechtsvergleich des Globalen Südens"
 date: "2026-03-17"
 nationality: "Globaler Süden"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Menschenrechte"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg"
+imageCredit: "Stefan Schäfer, Lich, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Capital_punishment"
 lastUpdated: "2026-03-17"
@@ -39,6 +40,11 @@ Die Rezentralisierung der Befugnis zur Überprüfung von Todesurteilen beim Ober
 
 Die Todesstrafe mit zweijähriger Aussetzung (死刑缓期二年执行, sixing huanqi liangnian zhixing, "si huan") ist eine einzigartig chinesische Institution. Artikel 50 des Strafgesetzes sieht vor, dass, wenn ein zur Todesstrafe mit Aussetzung Verurteilter während der zweijährigen Frist keine vorsätzliche Straftat begeht, die Strafe in lebenslange Freiheitsstrafe umgewandelt wird; bei verdienstvollen Leistungen kann sie in 15-20 Jahre Freiheitsstrafe umgewandelt werden. Die Neunte Änderung fügte hinzu, dass das Gericht in Korruptionsfällen mit besonders hohen Beträgen gleichzeitig entscheiden kann, dass die Strafe nach Umwandlung in lebenslange Freiheitsstrafe nicht weiter umgewandelt oder auf Bewährung ausgesetzt werden kann (Artikel 383 Abs. 4). In der Praxis führt die überwältigende Mehrheit der Todesurteile mit Aussetzung zur Umwandlung, sodass "si huan" funktional einer lebenslangen Freiheitsstrafe entspricht.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supreme_People%27s_Court_in_Beijing.jpg/1280px-Supreme_People%27s_Court_in_Beijing.jpg" alt="Das Oberste Volksgericht in Peking, das seit 2007 jedes Todesurteil überprüft" loading="lazy" />
+<figcaption>Das Oberste Volksgericht in Peking, das seit 2007 jedes Todesurteil überprüft<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Supreme_People%27s_Court_in_Beijing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Hinrichtungsmethoden und Geheimhaltung
 
 China wechselte vom Erschießen (枪决, qiangjue) als primäre Hinrichtungsmethode zur Giftspritze (注射死刑, zhushe sixing) nach der Strafgesetzrevision von 1997 und Anordnung Nr. 7 des Obersten Volksgerichtshofs (2008), die die Giftspritze förderte. Mobile Hinrichtungswagen (流动执行车, liudong zhixing che), ausgestattet mit Giftspritzeneinrichtungen, werden in Gebieten ohne feste Hinrichtungsstätten eingesetzt. Hinrichtungsstatistiken bleiben Staatsgeheimnis nach dem Gesetz zum Schutz von Staatsgeheimnissen (保守国家秘密法, Revision 2010), Artikel 9. Die Dui Hua Foundation, das Cornell Center on the Death Penalty Worldwide und Amnesty International liefern Schätzungen auf Grundlage von Teildaten, Informanteninformationen und Medienbeobachtung und beziffern die jährlichen Hinrichtungen Chinas konsistent auf mehrere Tausend.
@@ -54,6 +60,11 @@ China beendete offiziell im Januar 2015 die Praxis der Organentnahme bei hingeri
 Der Rahmen des Obersten Gerichtshofs für die Anwendung der Todesstrafe beruht auf dem wegweisenden Urteil in Bachan Singh v. State of Punjab (1980) 2 SCC 684, das die Verfassungsmäßigkeit der Todesstrafe nach den Artikeln 14, 19 und 21 der Verfassung bestätigte, aber feststellte, dass sie nur in den "rarest of rare cases when the alternative option is unquestionably foreclosed" verhängt werden sollte. Die Mehrheitsmeinung von Richter Sarkaria etablierte einen Abwägungstest zwischen erschwerenden Umständen (z. B. Vorsatz, extreme Brutalität, Verletzlichkeit des Opfers, antisoziale oder abscheuliche Natur) und mildernden Umständen (z. B. Jugend, geistiger Zustand, Möglichkeit der Reform, keine Vorstrafen).
 
 Das Gericht versuchte in Machhi Singh v. State of Punjab (1983) 3 SCC 470, Fälle zu kategorisieren, die die Todesstrafe rechtfertigen: (1) Art der Begehung (extrem brutal, grotesk, diabolisch); (2) Motiv (totale Verkommenheit und Niedertracht); (3) antisoziale oder gesellschaftlich abscheuliche Natur; (4) Ausmaß (Opferzahl, Auswirkung auf die Gemeinschaft); (5) Persönlichkeit des Opfers (Kind, Hilfloser, geschützte Person). Trotz dieser Leitlinien hat empirische Forschung des Project 39A der National Law University Delhi erhebliche Inkonsistenzen dokumentiert: Vergleichbar gelagerte Angeklagte erhalten unterschiedliche Strafen je nach richterlichen Präferenzen, regionalen Unterschieden und Qualität der Rechtsvertretung. Der "Death Penalty India Report" (2016) von Project 39A stellte fest, dass 74,1 % der Todestraktinsassen aus wirtschaftlich verletzlichen Verhältnissen stammen und 76 % niederen Kasten (Dalits, OBCs) oder religiösen Minderheiten angehören.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Supreme_Court_of_India_02.jpg/1280px-Supreme_Court_of_India_02.jpg" alt="Der Oberste Gerichtshof Indiens, der die Todesstrafe im Fall Bachan Singh (1980) auf die „seltensten der seltenen“ Fälle beschränkte" loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Indiens, der die Todesstrafe im Fall Bachan Singh (1980) auf die „seltensten der seltenen“ Fälle beschränkte<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Jüngste Hinrichtungen
 
@@ -87,6 +98,11 @@ Das Gericht wandte die Schrankenanalyse von Section 33 der Übergangsverfassung 
 
 Die Abschaffung wurde in der Verfassung von 1996 (Section 11: "Everyone has the right to life") konsolidiert, und der Criminal Law Amendment Act 105 von 1997 ersetzte Todesstrafen durch lebenslange Freiheitsstrafe als Höchststrafe. Etwa 453 Todestraktinsassen erhielten Strafumwandlungen. Die öffentliche Meinung befürwortet konsistent eine Wiedereinführung (Umfragen zeigen 60-70 % Zustimmung), aber der verfassungsrechtliche Schutz erfordert eine Verfassungsänderung mit Zweidrittelmehrheit im Parlament, die keine Partei verfolgt hat.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Constitutional_Court_of_South_Africa_-_Foyer.jpg/1280px-Constitutional_Court_of_South_Africa_-_Foyer.jpg" alt="Das Foyer des südafrikanischen Verfassungsgerichts, dessen erstes großes Urteil S v Makwanyane (1995) die Todesstrafe abschaffte" loading="lazy" />
+<figcaption>Das Foyer des südafrikanischen Verfassungsgerichts, dessen erstes großes Urteil S v Makwanyane (1995) die Todesstrafe abschaffte<span class="credit">Ossewa, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa_-_Foyer.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Lateinamerika
 
 ### Brasilien: Tief verwurzelte Abschaffung
@@ -117,6 +133,11 @@ Indonesien hat 2015 14 Drogenverurteilte hingerichtet (in zwei Runden, April und
 
 Das Verfassungsgericht bestätigte in Entscheidung Nr. 2-3/PUU-V/2007 die Todesstrafe für Drogendelikte und stellte fest, dass sie mit Artikel 28A (Recht auf Leben) in Verbindung mit Artikel 28J Abs. 2 (Schrankenklausel: Rechte unterliegen gesetzlichen Beschränkungen "ausschließlich zum Zweck der Gewährleistung der Anerkennung und Achtung der Rechte und Freiheiten anderer und der Erfüllung gerechter Forderungen aufgrund von Erwägungen der Moral, religiöser Werte, der Sicherheit und der öffentlichen Ordnung in einer demokratischen Gesellschaft") vereinbar ist. Das Gericht stellte fest, dass das Recht auf Leben in der indonesischen Verfassung nicht absolut ist, und unterschied es vom robusteren Schutz der Europäischen Konvention. Allerdings ordnete das Gericht eine Mindestwartezeit von 10 Jahren im Todestrakt vor der Vollstreckung an, und 2024 kündigte die Regierung ein Hinrichtungsmoratorium an, bis die Bestimmungen des neuen KUHP überprüft sind.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Pemandangan_pesisir_selatan_Nusakambangan.jpg/1280px-Pemandangan_pesisir_selatan_Nusakambangan.jpg" alt="Die Südküste von Nusakambangan, der indonesischen Gefängnisinsel, auf der Hinrichtungen vollzogen werden" loading="lazy" />
+<figcaption>Die Südküste von Nusakambangan, der indonesischen Gefängnisinsel, auf der Hinrichtungen vollzogen werden<span class="credit">Tyo Satriany, <a href="https://commons.wikimedia.org/wiki/File:Pemandangan_pesisir_selatan_Nusakambangan.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Philippinen: Abschaffungs-Wiedereinführungs-Zyklus
 
 Die philippinische Oszillation in Bezug auf die Todesstrafe ist weltweit einzigartig. Die Verfassung von 1987 (Artikel III, Section 19(1)) bestimmte: "Excessive fines shall not be imposed, nor cruel, degrading or inhuman punishment inflicted. Neither shall death penalty be imposed, unless, for compelling reasons involving heinous crimes, the Congress hereafter provides for it." Republic Act 7659 (1993) führte die Todesstrafe für abscheuliche Verbrechen wieder ein, darunter Mord, Vergewaltigung, Entführung, Drogenhandel und Plünderung. Zwischen 1999 und 2006 hingerichteten die Philippinen 7 Personen durch Giftspritze (die erste war Leo Echegaray 1999, nach der Entscheidung des Obersten Gerichtshofs in People v. Echegaray, G.R. No. 117472, 1996, der die Verfassungsmäßigkeit von RA 7659 bestätigte).
@@ -125,11 +146,21 @@ Republic Act 9346 (2006) schaffte die Todesstrafe ab und sah vor, dass "die Tode
 
 Während der Duterte-Regierung (2016-2022) verabschiedete das Repräsentantenhaus House Bill 4727 zur Wiedereinführung der Todesstrafe für Drogendelikte (März 2017), aber der Senat handelte nicht darüber. Die Marcos-Regierung hat die Wiedereinführung nicht priorisiert, obwohl einzelne Abgeordnete weiterhin Wiedereinführungsvorlagen einbringen. Die Philippinen ratifizierten 2007 unter dem Umsetzungsrahmen von RA 9346 das Zweite Fakultativprotokoll zum IPbpR (auf Abschaffung gerichtet), wodurch ein völkerrechtliches Hindernis für die Wiedereinführung geschaffen wurde.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Batasang_Pambansa_Plenary_Hall.jpg/1280px-Batasang_Pambansa_Plenary_Hall.jpg" alt="Der Plenarsaal des philippinischen Repräsentantenhauses, in dem die Wiedereinführung der Todesstrafe wiederholt debattiert wurde" loading="lazy" />
+<figcaption>Der Plenarsaal des philippinischen Repräsentantenhauses, in dem die Wiedereinführung der Todesstrafe wiederholt debattiert wurde<span class="credit">Congress of the Philippines, <a href="https://commons.wikimedia.org/wiki/File:Batasang_Pambansa_Plenary_Hall.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## Vergleichende Analyse
 
 ### Abschaffungsverläufe
 
 Der Globale Süden zeigt, dass Abschaffung kein linearer oder unwiderruflicher Prozess ist. Südafrika erreichte die Abschaffung durch verfassungsrechtliche Transformation nach der Apartheid. Brasiliens Abschaffung hat tiefe historische Wurzeln, die der modernen Menschenrechtsbewegung vorausgehen. Kolumbien schaffte die Todesstrafe vor über einem Jahrhundert trotz anhaltenden bewaffneten Konflikts ab. Mexiko schaffte 2005 verfassungsmäßig ab. Die Philippinen schaffte ab, führten wieder ein und schafften erneut ab. China hat Kapitalverbrechen reduziert, zeigt aber keinen Trend zur Abschaffung. Indien behält die Todesstrafe bei, vollstreckt sie aber selten. Nigeria behält sie im Gesetz bei, beachtet aber ein faktisches Moratorium. Indonesien vollstreckt aktiv, vor allem für Drogendelikte. Diese unterschiedlichen Verläufe stellen die teleologische Annahme infrage, dass alle Staaten unweigerlich zur Abschaffung gelangen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Capital_punishment_in_the_world.png/1280px-Capital_punishment_in_the_world.png" alt="Weltkarte zum Rechtsstatus der Todesstrafe" loading="lazy" />
+<figcaption>Weltkarte zum Rechtsstatus der Todesstrafe<span class="credit">Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Capital_punishment_in_the_world.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Verfassungsrechtliche Rahmen
 

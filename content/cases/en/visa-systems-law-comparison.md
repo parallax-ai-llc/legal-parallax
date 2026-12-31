@@ -4,7 +4,8 @@ name: "Visa Systems: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Immigration Law", "International Relations", "Administrative Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Visa_stamps.jpg/1280px-Visa_stamps.jpg"
+imageCredit: "Ged Carroll, <a href=\"https://commons.wikimedia.org/wiki/File:Visa_stamps.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Travel_visa"
 lastUpdated: "2026-03-11"
@@ -52,6 +53,11 @@ South Korea's visa system is structured around status of sojourn (체류자격) 
 
 The Korea Electronic Travel Authorization (K-ETA), launched September 1, 2021, required nationals of visa-exempt countries to obtain electronic authorization before travel. However, the system was suspended for nationals of 22 countries in April 2023, and subsequently for all K-ETA-eligible countries through December 2025, as part of tourism promotion efforts.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Incheon_International_Airport_Terminal_1_Departure.jpg/1280px-Incheon_International_Airport_Terminal_1_Departure.jpg" alt="Interior of Terminal 1 at Incheon International Airport" loading="lazy" />
+<figcaption>Incheon International Airport, the main entry point for visa-exempt travellers using K-ETA.<span class="credit">Arne Müseler, <a href="https://commons.wikimedia.org/wiki/File:Incheon_International_Airport_Terminal_1_Departure.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### Recent Reforms
 
 - **2023:** Introduction of digital nomad visa (F-1-D, 워케이션 비자) for remote workers earning above a minimum threshold
@@ -63,6 +69,11 @@ The Korea Electronic Travel Authorization (K-ETA), launched September 1, 2021, r
 ### Legal Framework
 
 The U.S. visa system is the most complex in the world, with over 80 distinct visa categories.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg/1280px-Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg" alt="Harry S. Truman Building, headquarters of the U.S. Department of State" loading="lazy" />
+<figcaption>The Department of State, whose consular posts issue U.S. visas under the Immigration and Nationality Act.<span class="credit">U.S. Department of State, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building,_Washington,_D.C.,_spring_2024_-_15.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Nonimmigrant Visa Categories (INA § 101(a)(15)):**
 
@@ -158,6 +169,11 @@ The EU's common visa policy is one of the most integrated aspects of the Area of
 - Visa fee: €80 (reduced to €40 for children 6-12; free for children under 6)
 - Multiple-entry visas: preference for long-validity MEVs for regular travelers
 - Visa leverage mechanism (2019 amendment): visa processing conditions may be adjusted based on third countries' cooperation on readmission
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Map_of_the_Schengen_Area.svg/1280px-Map_of_the_Schengen_Area.svg.png" alt="Map of the Schengen Area" loading="lazy" />
+<figcaption>The Schengen Area, whose members issue uniform short-stay visas under the Visa Code.<span class="credit">Rob984, <a href="https://commons.wikimedia.org/wiki/File:Map_of_the_Schengen_Area.svg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Visa Lists (Regulation (EU) 2018/1806):** Establishes two lists:
 - Annex I: countries whose nationals require a visa (visa-required list)
@@ -260,6 +276,11 @@ All jurisdictions face ongoing challenges with visa fraud and document integrity
 - **South Korea:** The Korea Immigration & Integration System (KIIS) incorporates biometric verification at ports of entry; the K-ETA system provides pre-screening for visa-exempt travelers
 - **United States:** The National Visa Center and consular officers utilize the Consular Consolidated Database (CCD) and Automated Biometric Identification System (IDENT/HART) for fraud detection
 - **Document fraud trends:** AI-generated supporting documents (bank statements, employment letters) pose emerging challenges for all consular services; the EU's anti-fraud network (FADO) coordinates document authentication across member states
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Passport_stamps.jpg" alt="Entry and exit stamps in a passport" loading="lazy" />
+<figcaption>Entry and exit stamps in a passport, which the EU's Entry/Exit System replaces with digital records.<span class="credit">Jesse Edwards, <a href="https://commons.wikimedia.org/wiki/File:Passport_stamps.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## Timeline
 

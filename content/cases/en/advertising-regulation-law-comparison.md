@@ -4,7 +4,8 @@ name: "Advertising Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Media Law", "Consumer Protection", "Commercial Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Litfa%C3%9Fs%C3%A4ule_Oberfeldstra%C3%9Fe_Berlin-Biesdorf_01.jpg"
+imageCredit: "Singlespeedfahrer, <a href=\"https://commons.wikimedia.org/wiki/File:Litfa%C3%9Fs%C3%A4ule_Oberfeldstra%C3%9Fe_Berlin-Biesdorf_01.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Advertising_regulation"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Advertising regulation -- the legal frameworks governing the content, form, targ
 ### Legal Framework
 
 **Act on Fair Labeling and Advertising (표시·광고의 공정화에 관한 법률):** The primary consumer protection statute governing advertising, enforced by the KFTC. The Act prohibits false or exaggerated advertising, deceptive advertising, unfairly comparative advertising, and advertising that disparages competitors. The KFTC may issue corrective orders, impose surcharges (up to 2% of related revenue), and refer cases for criminal prosecution.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="The Korea Fair Trade Commission at the Government Complex Sejong." loading="lazy" />
+<figcaption>The Korea Fair Trade Commission at the Government Complex Sejong.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Korea Fair Trade Commission Guidelines:**
 
@@ -68,6 +74,11 @@ The KCSC exercises authority over online advertising content. The E-Commerce Con
 ### Legal Framework
 
 **FTC Act (15 U.S.C. Section 45):** Section 5 prohibits "unfair or deceptive acts or practices in or affecting commerce." The FTC interprets advertising as deceptive if it contains a material representation or omission that is likely to mislead a reasonable consumer.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="The Federal Trade Commission headquarters (Apex Building) in Washington, D.C." loading="lazy" />
+<figcaption>The Federal Trade Commission headquarters (Apex Building) in Washington, D.C.<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Commercial Speech Doctrine:**
 
@@ -173,6 +184,11 @@ Regulation (EU) 2022/2065 (DSA) introduces significant new requirements for onli
 ### ECHR Commercial Speech
 
 **Markt Intern Verlag v. Germany (Application No. 10572/83, Judgment of November 20, 1989):** The Court held that commercial expression falls within Article 10 protection but that states enjoy a wider margin of appreciation in regulating it compared to political or artistic expression.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission." loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Mouvement Raëlien Suisse v. Switzerland (Application No. 16354/06, Grand Chamber Judgment of July 13, 2012):** The Grand Chamber upheld Switzerland's refusal to allow poster advertising by a religious movement, affirming the wide margin of appreciation for commercial advertising restrictions.
 

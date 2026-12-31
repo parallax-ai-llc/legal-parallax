@@ -4,7 +4,8 @@ name: "侵犯隐私权：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["侵权法", "隐私权", "数据保护"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Louis_Brandeis_portrait%2C_1915.jpg/250px-Louis_Brandeis_portrait%2C_1915.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Louis_Brandeis_portrait,_1915.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Invasion_of_privacy"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-11"
 ### 宪法基础
 
 《宪法》第17条规定："任何公民的隐私不受侵犯"(모든 국민은 사생활의 비밀과 자유를 침해받지 아니한다)。第18条保障通信秘密。宪法法院(헌법재판소)对这些条款进行了扩展解释。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="韩国宪法法院" loading="lazy" />
+<figcaption>从宪法第10条和第17条推导出个人信息自决权的韩国宪法法院。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **指纹采集判决(2005HunMa513, 2005年)：** 宪法法院承认"信息自决权"(개인정보자기결정권)为宪法保护的权利，认定国民身份证的强制指纹采集需要经受严格的比例性审查。
 
@@ -99,6 +105,11 @@ William Prosser在1960年的体系化归纳被《侵权法重述（第二版）�
 
 **信息自决权(Recht auf informationelle Selbstbestimmung)：** 在人口普查判决(Volkszählungsurteil, BVerfGE 65, 1, 1983年12月15日)中确立，该权利保障个人决定其个人数据的披露和使用的权利。联邦宪法法院认定，人格的自由发展要求保护个人数据免遭无限制的收集、存储、使用和传输。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG" alt="卡尔斯鲁厄的德国联邦宪法法院" loading="lazy" />
+<figcaption>在1983年人口普查判决中确立信息自决权的联邦宪法法院。<span class="credit">Guido Radig at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **信息技术系统保密和完整权(Grundrecht auf Gewährleistung der Vertraulichkeit und Integrität informationstechnischer Systeme)：** 在联邦特洛伊木马判决(BVerfGE 120, 274, 2008年2月27日)中确立，这一"计算机基本权利"保护个人信息技术系统免受国家入侵。
 
 ### 侵权保护
@@ -128,6 +139,11 @@ William Prosser在1960年的体系化归纳被《侵权法重述（第二版）�
 Regulation (EU) 2016/679自2018年5月25日起适用，在欧盟和欧洲经济区全境建立了全面的数据保护规则。主要条款包括：
 
 **第5条——原则：** 合法性、公正性和透明性；目的限制；数据最小化；准确性；存储限制；完整性和保密性；问责制。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg" alt="卢森堡的欧盟法院" loading="lazy" />
+<figcaption>GDPR的最终解释机关——欧盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第17条——删除权：** "被遗忘权"，以欧盟法院Google Spain SL v. AEPD (C-131/12, 2014)判决为基础，该判决认定搜索引擎运营商必须将与处理目的不相称、不相关或过度的结果予以删除。
 

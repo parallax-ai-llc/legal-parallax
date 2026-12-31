@@ -4,7 +4,8 @@ name: "所有権留保：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "商法・物権法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG"
+imageCredit: "ComQuat, <a href=\"https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Retention_of_title"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-16"
 - **大法院判決 2003Da30463（2005年）：** 所有権留保付きの売主と、買主から取得した善意の購入者との間の対立を扱った。裁判所は、所有権留保付き物品を占有する買主は、民法の善意取得規定（第249条）に基づき善意の第三者に所有権を移転し得ると判示し、売主の留保された所有権は消滅する。
 - **大法院判決 2010Da49752（2012年）：** 買主が全額支払い前に所有権留保付き物品を転売した場合、売主の留保された所有権は善意の購入者への転売により消滅し、売主は買主に対する未払代金の人的債権のみを有すると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="判例により所有権留保の法理を発展させた韓国大法院。" loading="lazy" />
+<figcaption>判例により所有権留保の法理を発展させた韓国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 延長型および拡大型所有権留保
 
 韓国法はドイツ法と同程度に延長型または拡大型所有権留保を発展させていない。大法院はverlängerter Eigentumsvorbehalt（原売主への転売代金の譲渡）やKontokorrentvorbehalt（当事者間の全債権を担保する留保）に相当するものを権威的に承認していない。実務上、拡張的な保護を求める韓国の供給者は、2010年の動産担保に関する法律に依拠して、買主の在庫または債権に担保権を登録している。
@@ -58,6 +64,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 米国は所有権留保に対して根本的に異なるアプローチを採り、留保された所有権として認める代わりにUCC第9編に基づく担保権として性質変更する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Uniform_Commercial_Code.jpg/1280px-Uniform_Commercial_Code.jpg" alt="第9編で所有権留保を担保権として扱う米国統一商事法典（UCC）。" loading="lazy" />
+<figcaption>第9編で所有権留保を担保権として扱う米国統一商事法典（UCC）。<span class="credit">Coolcaesar at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Uniform_Commercial_Code.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **UCC § 2-401(1)：** 出荷されたまたは引き渡された物品における売主による所有権（財産権）の保持又は留保は、担保権の留保に限定された効果を有する。この規定は、§ 1-201(b)(35)の「担保権」の定義と合わせて、買主に引き渡された物品の所有権を留保すると主張する売主は、所有権を留保したのではなく第9編の担保権を設定したとみなされることを意味する。
 
@@ -170,6 +181,11 @@ EU倒産規則にもかかわらず、EU域内における所有権留保の越�
 
 - **CJEU, Lutz v. Bäuerle (Case C-557/13, 2015)：** 所有権留保とEU倒産規則の相互作用を扱い、倒産財団に属する資産に関する係属中の訴訟に対する倒産手続の効果は、手続開始国の加盟国の法律によって規律されると判示。
 - **CJEU, Senior Home (Case C-195/15, 2016)：** 越境所有権留保の場面における第10条の適用を明確化し、物品が異なる加盟国に所在する場合の売主の権利の保護を確認。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Sign_in_front_of_the_CJEU_complex_March_2023.png" alt="ルクセンブルクの欧州連合司法裁判所。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。<span class="credit">Luxofluxo, <a href="https://commons.wikimedia.org/wiki/File:Sign_in_front_of_the_CJEU_complex_March_2023.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

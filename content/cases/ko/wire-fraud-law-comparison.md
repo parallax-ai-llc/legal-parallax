@@ -4,7 +4,8 @@ name: "통신사기: 국제 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사법", "금융범죄", "통신법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Bitcoin_on_Laptop_Keyboard.jpg/1280px-Bitcoin_on_Laptop_Keyboard.jpg"
+imageCredit: "Satheesh Sankaran, <a href=\"https://commons.wikimedia.org/wiki/File:Bitcoin_on_Laptop_Keyboard.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mail_and_wire_fraud"
 lastUpdated: "2026-03-11"
@@ -58,11 +59,21 @@ lastUpdated: "2026-03-11"
 - 2025년 3월, 대법원은 약물 음료와 협박 위협을 사용하여 청소년과 부모를 대상으로 한 보이스피싱 공모자에 대해 23년 징역형을 확정하였다.
 - 전기통신사업법은 보이스피싱 계획의 핵심 수단인 변조된 발신자번호 및 위조된 전화번호의 사용을 범죄화한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Voice_Phishing_Caution_Sticker_20200215_141527.jpg/1280px-Voice_Phishing_Caution_Sticker_20200215_141527.jpg" alt="서울경찰청의 보이스피싱 주의 스티커" loading="lazy" />
+<figcaption>서울경찰청의 보이스피싱 주의 스티커. 보이스피싱은 한국 전기통신금융사기 사건의 큰 비중을 차지한다.<span class="credit">H. Y. Shin 000, <a href="https://commons.wikimedia.org/wiki/File:Voice_Phishing_Caution_Sticker_20200215_141527.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 주요 사건
 
 **대법원 보이스피싱 협박 판결(2025):** 대법원은 중국 보이스피싱 조직과 공모한 28세 이 모에 대해 23년 형을 확정하였다. 이 씨는 학생들에게 필로폰이 든 음료를 마시도록 유도한 후 약물 사용을 경찰에 신고하겠다고 위협하여 부모를 협박하였다. 이 계획은 13명의 청소년과 6명의 부모를 대상으로 하였다. 이 판결은 조직적 보이스피싱을 폭력범죄만큼 엄중하게 다루겠다는 사법부의 의지를 보여주었다.
 
 **우리은행 횡령 사건(2025):** 대법원은 내부 은행 시스템을 악용하여 무권한 이체를 행한 우리은행 직원들이 관련된 700억 원(5,300만 달러) 횡령 사건의 형사 판결을 확정하였다 -- 이 사건은 제347조의2(컴퓨터사기)와 특정경제범죄 가중처벌법 모두에 따라 기소되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동 대법원" loading="lazy" />
+<figcaption>2025년 보이스피싱 갈취 사건에서 징역 23년을 확정한 대법원.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 미국
 
@@ -103,6 +114,11 @@ lastUpdated: "2026-03-11"
 **Ciminelli v. United States, 598 U.S. 306(2023):** 대법원은 만장일치로 통신사기의 "통제권" 이론을 거부하며, section 1343은 자산 사용에 대한 통제권과 같은 무형적 권리가 아닌 전통적 재산 이익을 박탈하는 계획만을 범죄화한다고 판시하였다.
 
 **Kousisis v. United States(2025):** 대법원은 금전 또는 재산을 소비하게 될 거래를 유도하기 위해 의도적으로 거짓말하는 피고인이 통신사기법을 위반한다고 판시하여, 정부의 "사기적 유도" 이론이 section 1343의 문언과 일치함을 확인하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/George_Washington_Bridge_001.JPG/1280px-George_Washington_Bridge_001.JPG" alt="허드슨강의 조지 워싱턴 브리지" loading="lazy" />
+<figcaption>2013년 차로 폐쇄로 ‘브리지게이트’ 기소로 이어진 조지 워싱턴 브리지. 연방대법원은 Kelly v. United States(2020)에서 전신사기 유죄를 파기했다.<span class="credit">Gryffindor, <a href="https://commons.wikimedia.org/wiki/File:George_Washington_Bridge_001.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 전제범죄로서의 통신사기
 
@@ -157,6 +173,11 @@ lastUpdated: "2026-03-11"
 **BGH 판결, 4 StR 194/16(2016):** 연방대법원(Bundesgerichtshof)은 제263a조의 "데이터의 무권한 사용" 범위를 다루며, 물리적 카드가 제시되지 않고 판매시점관리 단말기가 조작되지 않은 온라인 거래에서의 결제카드 데이터 무권한 사용이 컴퓨터사기를 구성한다고 판시하였다.
 
 **LG Duisburg, 33 KLs - 111 Js 32/16(2017):** 뒤스부르크 지방법원은 무권한 금융거래를 생성하기 위한 컴퓨터 프로그램 조작 사건에 제263a조를 적용하여, 단순한 데이터 입력 사기를 넘어서는 정교한 기술적 조작에 대한 이 법률의 적용 가능성을 강화하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(BGH)" loading="lazy" />
+<figcaption>형법(StGB) 제263a조 컴퓨터사기의 ‘권한 없는 데이터 사용’ 요건을 정립해 온 카를스루에의 연방대법원(BGH).<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU법과의 관계
 
@@ -216,6 +237,11 @@ EU 내 통신형 사기의 국경 간 집행은 다음에 의해 촉진된다:
 - **Eurojust:** EU 형사사법협력기관은 전자통신과 관련된 사건을 포함하여 국경 간 사기의 공동 수사 및 기소를 조정한다.
 - **Europol의 유럽사이버범죄센터(EC3):** 사이버를 통한 사기에 대한 회원국 수사에 운영 지원, 전략 분석 및 조정을 제공한다.
 - **유럽체포영장(EAW):** 최대형이 최소 3년인 사기 범죄에 대해 쌍방가벌성 요건을 제거하여 EU 회원국 간의 신속한 인도를 가능하게 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Europol_building%2C_The_Hague%2C_the_Netherlands_-_002.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_002.jpg" alt="헤이그의 유로폴 본부" loading="lazy" />
+<figcaption>국경을 넘는 사기 수사를 지원하는 유럽사이버범죄센터(EC3)가 있는 헤이그의 유로폴 본부.<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

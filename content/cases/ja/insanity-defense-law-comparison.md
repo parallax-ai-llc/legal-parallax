@@ -4,7 +4,8 @@ name: "心神喪失の抗弁：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑事手続", "精神保健法", "法精神医学"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Daniel_McNaughton_c_1856.jpg"
+imageCredit: "Henry Hering, photographer (1814-1893), <a href=\"https://commons.wikimedia.org/wiki/File:Daniel_McNaughton_c_1856.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Insanity_defense"
 lastUpdated: "2026-03-11"
@@ -75,6 +76,11 @@ lastUpdated: "2026-03-11"
 - 被告人が心神喪失であったかどうかの最終的争点に関する専門家証言を禁止した
 - 無罪後の義務的収容を確立した（18 U.S.C. Section 4243）
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Photograph_of_chaos_outside_the_Washington_Hilton_Hotel_after_the_assassination_attempt_on_President_Reagan_%28white_border_removed%29.png/1280px-Photograph_of_chaos_outside_the_Washington_Hilton_Hotel_after_the_assassination_attempt_on_President_Reagan_%28white_border_removed%29.png" alt="1981年のレーガン大統領暗殺未遂直後のワシントン・ヒルトン前" loading="lazy" />
+<figcaption>1981年3月30日のワシントン・ヒルトン前。この事件のジョン・ヒンクリー・ジュニアが心神喪失で無罪とされたことが1984年の心神喪失抗弁改革法につながった。<span class="credit">Michael Evans, <a href="https://commons.wikimedia.org/wiki/File:Photograph_of_chaos_outside_the_Washington_Hilton_Hotel_after_the_assassination_attempt_on_President_Reagan_(white_border_removed).png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 州による差異
 
 2025年時点で、州にわたる状況は以下の通りである：
@@ -128,6 +134,11 @@ StGB第21条は、第20条に述べる能力が行為の時に「著しく減少
 
 連邦憲法裁判所は、責任原則（Schuldprinzip）がBasic Law第1条(1)（人間の尊厳）および第20条(3)（法の支配）に基づき憲法上義務付けられていると判示しており、これは責任なき刑罰が憲法上許容されないことを意味する。これにより、Kahler v. Kansas後に米国の一部の州で許容されたアプローチとは異なり、ドイツが心神喪失の抗弁を廃止することは事実上不可能となっている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="カールスルーエの連邦憲法裁判所" loading="lazy" />
+<figcaption>責任主義（Schuldprinzip）を憲法上の要請とし、心神喪失抗弁の廃止を許さないカールスルーエの連邦憲法裁判所。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### ECHR第5条(1)(e)――精神異常者の拘禁
@@ -135,6 +146,11 @@ StGB第21条は、第20条に述べる能力が行為の時に「著しく減少
 第5条(1)(e)は「精神異常者の合法的拘禁」を許容するが、ECHRは厳格な条件を課している：
 
 **Winterwerp v. the Netherlands, Application No. 6301/73, Judgment of October 24, 1979：** 裁判所は精神異常者の合法的拘禁のための三つの最低条件を確立した：(1)当該個人が客観的な医学的専門知識により精神異常であることが信頼性をもって示されなければならない、(2)精神障害が強制的拘禁を正当化する種類又は程度のものでなければならない、(3)継続的拘禁の有効性はそのような障害の持続に依存する。Winterwerp基準は欧州評議会全体で基礎的基準であり続けている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Courtroom_European_Court_of_Human_Rights_03.JPG/1280px-Courtroom_European_Court_of_Human_Rights_03.JPG" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>第5条1項(e)の判例で精神障害者の拘禁要件を定めてきた欧州人権裁判所。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_03.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Varbanov v. Bulgaria, Application No. 31365/96, Judgment of October 5, 2000：** 裁判所は第5条(1)(e)が拘禁後ではなく拘禁前の医学的評価を要求すると判示し、事前の医学的評価なしに精神科施設に拘禁された申請人について第5条違反を認定した。
 

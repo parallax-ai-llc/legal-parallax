@@ -4,7 +4,8 @@ name: "Trunkenheit am Steuer: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Strafrecht", "Verkehrsrecht", "Öffentliche Sicherheit"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Transportation_Systems_Center_Staff_Member_Demonstrates_Alcohol_Breath_Analyzer_-_NARA_-_6882631_%28cropped%29.jpg/1280px-Transportation_Systems_Center_Staff_Member_Demonstrates_Alcohol_Breath_Analyzer_-_NARA_-_6882631_%28cropped%29.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Transportation_Systems_Center_Staff_Member_Demonstrates_Alcohol_Breath_Analyzer_-_NARA_-_6882631_(cropped).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Driving_under_the_influence"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ Die Trunkenheitsfahrgesetze Südkoreas werden hauptsächlich vom Straßenverkehr
 
 **Sondergesetz über Verkehrsunfälle (Teukjeongbeomjoega-jung-cheobeolle-gwanhan-beopyul):** Wenn ein Trunkenheitsunfall Verletzungen verursacht, droht dem Fahrer 1 bis 15 Jahre Haft oder eine Geldstrafe von 10 bis 30 Mio. KRW. Wenn ein Trunkenheitsunfall den Tod verursacht, droht dem Fahrer lebenslange Haft oder eine Mindeststrafe von 3 Jahren.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Korean_National_Police_Agency_Building02.jpg/1280px-Korean_National_Police_Agency_Building02.jpg" alt="Der Sitz der koreanischen Nationalen Polizeibehörde in Seoul" loading="lazy" />
+<figcaption>Der Sitz der koreanischen Nationalen Polizeibehörde in Seoul<span class="credit">Gohsuke Takama, <a href="https://commons.wikimedia.org/wiki/File:Korean_National_Police_Agency_Building02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### Das Yoon-Chang-ho-Gesetz (2018-2019)
 
 Am 25. September 2018 wurde Yoon Chang-ho, ein 22-jähriger Wehrpflichtiger und Student, in Busan beim Spazierengehen von einem betrunkenen Fahrer angefahren. Nach 46 Tagen an lebenserhaltenden Geräten wurde Yoon für hirntot erklärt und starb. Die darauf folgende öffentliche Empörung veranlasste die koreanische Nationalversammlung, die bedeutendste Reform des DUI-Rechts in der Geschichte des Landes zu erlassen.
@@ -67,6 +73,11 @@ Der Trunkenheitsfahrer, der Yoon Chang-ho angefahren hatte, wurde zu sechs Jahre
 ### Verfassungsrechtliche Überprüfung
 
 Im Dezember 2025 bestätigte der Verfassungsgerichtshof Koreas die Verfassungsmäßigkeit der erhöhten Strafen für DUI im Wiederholungsfall (dritte Tat) und wies Argumente zurück, dass die obligatorischen Mindeststrafen den Grundsatz der Verhältnismäßigkeit verletzten. Das Gericht stellte fest, dass die Härte der Strafen durch die schwere Gefahr, die von Wiederholungstätern ausgeht, und das zwingende staatliche Interesse an Verkehrssicherheit gerechtfertigt sei.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="Das Verfassungsgericht Koreas, das die verschärften Strafen für wiederholte Trunkenheitsfahrten mehrfach überprüft hat" loading="lazy" />
+<figcaption>Das Verfassungsgericht Koreas, das die verschärften Strafen für wiederholte Trunkenheitsfahrten mehrfach überprüft hat<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Gesetzgebungsänderungen 2026
 
@@ -109,6 +120,11 @@ Das DUI-Recht in den Vereinigten Staaten operiert über bundesstaatliche, einzel
 
 **Missouri v. McNeely, 569 U.S. 141 (2013):** Der Supreme Court wies das Argument zurück, dass der natürliche Abbau von Alkohol im Blut in jedem DUI-Fall einen per-se-Notfall darstellt, der warrantlose Blutentnahmen rechtfertigt. Das Gericht entschied, dass die Gesamtumstände bei der Bestimmung, ob ein Notfall vorliegt, berücksichtigt werden müssen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="Der U.S. Supreme Court, der in Birchfield v. North Dakota (2016) nach einer DUI-Festnahme Atemtests ohne Durchsuchungsbefehl erlaubte, Bluttests jedoch nicht" loading="lazy" />
+<figcaption>Der U.S. Supreme Court, der in Birchfield v. North Dakota (2016) nach einer DUI-Festnahme Atemtests ohne Durchsuchungsbefehl erlaubte, Bluttests jedoch nicht<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Implied-Consent-Gesetze
 
 Alle 50 Bundesstaaten haben Implied-Consent-Gesetze erlassen, wonach jede Person, die ein Kraftfahrzeug auf öffentlichen Straßen führt, stillschweigend in chemische Tests auf Trunkenheit eingewilligt hat. Die Folgen einer Verweigerung variieren jedoch erheblich:
@@ -120,6 +136,11 @@ Alle 50 Bundesstaaten haben Implied-Consent-Gesetze erlassen, wonach jede Person
 ### Wegfahrsperren
 
 Stand 2025 verlangen 34 Bundesstaaten Wegfahrsperren (Ignition Interlock Devices, IIDs) bei allen DUI-Verurteilungen, einschließlich Ersttaten. IIDs verlangen vom Fahrer eine Atemprobe unter einem voreingestellten BAK-Wert, bevor das Fahrzeug starten kann. Die National Highway Traffic Safety Administration (NHTSA) entwickelt im Rahmen des DADSS-Programms (Driver Alcohol Detection System for Safety) passive Alkoholdetektionstechnologie, die BAK-Tests bis 2026-2027 in allen neuen Fahrzeugen automatisch machen könnte.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Draeger_Interlock_7000.jpg/1280px-Draeger_Interlock_7000.jpg" alt="Eine alkoholempfindliche Wegfahrsperre (Alkolock), die den Motorstart erst nach bestandenem Atemtest erlaubt" loading="lazy" />
+<figcaption>Eine alkoholempfindliche Wegfahrsperre (Alkolock), die den Motorstart erst nach bestandenem Atemtest erlaubt<span class="credit">Ninapayan, <a href="https://commons.wikimedia.org/wiki/File:Draeger_Interlock_7000.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Deutschland
 
@@ -169,6 +190,11 @@ Die MPU hat eine Durchfallquote von etwa 35-40 % und macht die Wiedererteilung d
 
 **BGH-Entscheidung zur 0,3-Promille-Grenze:** Der Bundesgerichtshof bestätigte, dass selbst bei BAK-Werten von nur 0,3 Promille ein Fahrer nach § 316 StGB strafbar sein kann, wenn konkrete Beweise für eine eingeschränkte Fahrtüchtigkeit vorliegen. Damit wurde die untere Grenze möglicher strafrechtlicher Verantwortung für alkoholbedingtes Fahren etabliert.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="Der Bundesgerichtshof, der 1990 die Grenze der absoluten Fahruntüchtigkeit auf 1,1 Promille festlegte" loading="lazy" />
+<figcaption>Der Bundesgerichtshof, der 1990 die Grenze der absoluten Fahruntüchtigkeit auf 1,1 Promille festlegte<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### Regeln für E-Scooter und Fahrräder
 
 Deutsche Gerichte haben die Trunkenheitsfahrregeln auf E-Scooter ausgeweitet und behandeln sie für die Zwecke der BAK-Grenzwerte und der strafrechtlichen Haftung wie Kraftfahrzeuge. Fahrräder unterliegen jedoch einer höheren absoluten Fahruntüchtigkeitsschwelle von 0,16 % (1,6 Promille), die durch BGH-Rechtsprechung festgelegt wurde.
@@ -186,6 +212,11 @@ Der Europäische Gerichtshof für Menschenrechte (EGMR) erlässt nicht direkt DU
 **Artikel 8 -- Recht auf Privatleben:** Obligatorische Bluttests für BAK können den Schutz von Artikel 8 hinsichtlich körperlicher Integrität und Privatleben berühren. Der Gerichtshof hat im Allgemeinen entschieden, dass solche Eingriffe nach Artikel 8(2) als in einer demokratischen Gesellschaft zur Verhütung von Straftaten und zum Schutz der öffentlichen Sicherheit notwendig gerechtfertigt sind, sofern sie gesetzlich vorgesehen und verhältnismäßig sind.
 
 **Artikel 1 des Protokolls 4 -- Verbot der Schuldhaft:** Diese Bestimmung ist potenziell relevant, wenn Staaten Freiheitsstrafen für die Nichtzahlung von DUI-bezogenen Geldstrafen verhängen, obwohl der Gerichtshof im Allgemeinen zwischen Strafgeldern und zivilrechtlichen Schulden unterschieden hat.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Der Menschenrechtspalast des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Der Menschenrechtspalast des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU-Rechtsrahmen
 

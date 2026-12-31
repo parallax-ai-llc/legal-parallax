@@ -4,7 +4,8 @@ name: "电信欺诈：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "金融犯罪", "通信法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Bitcoin_on_Laptop_Keyboard.jpg/1280px-Bitcoin_on_Laptop_Keyboard.jpg"
+imageCredit: "Satheesh Sankaran, <a href=\"https://commons.wikimedia.org/wiki/File:Bitcoin_on_Laptop_Keyboard.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mail_and_wire_fraud"
 lastUpdated: "2026-03-11"
@@ -58,11 +59,21 @@ lastUpdated: "2026-03-11"
 - 2025年3月，韩国最高法院维持了对一名使用掺药饮料和勒索威胁针对青少年及其父母的语音钓鱼共谋者的23年监禁判决。
 - 《电信业务法》（전기통신사업법）将使用篡改的主叫号码识别和欺骗性电话号码（语音钓鱼计划的关键工具）定为犯罪。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Voice_Phishing_Caution_Sticker_20200215_141527.jpg/1280px-Voice_Phishing_Caution_Sticker_20200215_141527.jpg" alt="首尔警察的电话诈骗警示贴纸" loading="lazy" />
+<figcaption>首尔警察提醒防范电话诈骗(보이스피싱)的贴纸，此类诈骗在韩国电子诈骗案件中占很大比例。<span class="credit">H. Y. Shin 000, <a href="https://commons.wikimedia.org/wiki/File:Voice_Phishing_Caution_Sticker_20200215_141527.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 重要案例
 
 **关于语音钓鱼勒索的最高法院判决（2025）：** 最高法院维持了对28岁的Lee的23年判决，他与一个中国语音钓鱼团伙共谋。Lee说服学生饮用掺有甲基苯丙胺的饮料，然后通过威胁向警方报告吸毒来勒索他们的父母。该计划针对13名青少年和6名父母。这一判决表明司法机关愿意将有组织的语音钓鱼视为与暴力犯罪同样严重。
 
 **友利银行挪用案（2025）：** 最高法院最终确定了一起涉及700亿韩元（5,300万美元）的友利银行挪用案的刑事判决，该案涉及利用内部银行系统进行未经授权转账的友利银行员工——根据第347-2条（计算机欺诈）和《特定经济犯罪加重处罚法》起诉。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="首尔韩国大法院" loading="lazy" />
+<figcaption>2025年在一宗电话诈骗勒索案中维持23年刑期的韩国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 美国
 
@@ -103,6 +114,11 @@ lastUpdated: "2026-03-11"
 **Ciminelli v. United States, 598 U.S. 306 (2023)：** 最高法院一致拒绝了电信欺诈的"控制权"理论，认为第1343条仅将剥夺他人传统财产利益的计划定为犯罪，而不是控制其资产使用的权利等无形权利。
 
 **Kousisis v. United States (2025)：** 最高法院认为，故意撒谎以诱导受害者进入将花费金钱或财产的交易的被告违反了电信欺诈法规，确认政府的"欺诈性诱导"理论与第1343条文本一致。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/George_Washington_Bridge_001.JPG/1280px-George_Washington_Bridge_001.JPG" alt="哈德逊河上的乔治·华盛顿大桥" loading="lazy" />
+<figcaption>乔治·华盛顿大桥，2013年的车道封闭引发“桥门”案起诉；最高法院在Kelly诉美国案(2020年)中撤销了电信欺诈定罪。<span class="credit">Gryffindor, <a href="https://commons.wikimedia.org/wiki/File:George_Washington_Bridge_001.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 电信欺诈作为前提罪行
 
@@ -159,6 +175,11 @@ lastUpdated: "2026-03-11"
 **BGH判决，4 StR 194/16 (2016)：** 联邦最高法院（Bundesgerichtshof）讨论了第263a条下"未经授权使用数据"的范围，认为在线交易中未经授权使用支付卡数据构成计算机欺诈，即使没有出示实物卡也没有操纵销售点终端。
 
 **LG Duisburg, 33 KLs - 111 Js 32/16 (2017)：** 杜伊斯堡地方法院在涉及操纵计算机程序以产生未经授权的金融交易的案件中适用第263a条，加强该法规对超越简单数据输入欺诈的复杂技术操纵的适用性。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="卡尔斯鲁厄德国联邦最高法院(BGH)" loading="lazy" />
+<figcaption>卡尔斯鲁厄联邦最高法院(BGH)，界定了《德国刑法典》第263a条计算机诈骗罪中“未经授权使用数据”的要件。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 与欧盟法律的关系
 
@@ -218,6 +239,11 @@ lastUpdated: "2026-03-11"
 - **Eurojust：** 欧盟刑事司法合作局协调跨境欺诈的联合调查和起诉，包括涉及电子通信的案件。
 - **Europol的欧洲网络犯罪中心（EC3）：** 为成员国对网络启用欺诈的调查提供业务支持、战略分析和协调。
 - **欧洲逮捕令（EAW）：** 实现欧盟成员国之间欺诈罪行的加速引渡，对最高处罚至少3年的罪行免除双重犯罪要求。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Europol_building%2C_The_Hague%2C_the_Netherlands_-_002.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_002.jpg" alt="海牙欧洲刑警组织总部" loading="lazy" />
+<figcaption>海牙欧洲刑警组织总部，设有支持跨境欺诈调查的欧洲网络犯罪中心(EC3)。<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

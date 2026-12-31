@@ -4,7 +4,8 @@ name: "전통지식 보호: 다국가 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법적 분석", "비교법", "원주민 권리"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Neem_tree_with_neem_fruits.jpg/1280px-Neem_tree_with_neem_fruits.jpg"
+imageCredit: "Mukesh721, <a href=\"https://commons.wikimedia.org/wiki/File:Neem_tree_with_neem_fruits.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Traditional_knowledge"
 lastUpdated: "2026-03-16"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-16"
 ### 한의학
 
 한의학은 공식적으로 제도화된 전통지식의 독특한 위치를 차지한다. 의료법에 따라 한의사는 양의사와 동등한 공식 교육, 면허, 규제를 받는다. 한의약 육성법(2003)은 한의학의 연구, 개발, 산업화를 구체적으로 촉진한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/77/Dongibogam.jpg" alt="동의보감" loading="lazy" />
+<figcaption>유네스코 세계기록유산에 등재된 한의학 고전 『동의보감』(1613).<span class="credit">en:Heo Jun, <a href="https://commons.wikimedia.org/wiki/File:Dongibogam.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **한국 전통지식 데이터베이스:** 특허청은 인도의 전통지식 디지털 라이브러리(TKDL)를 모델로 한 전통지식 데이터베이스를 개발하여, 동의보감(1613) 및 향약집성방(1433) 등 고전 문헌의 전통 한의학 처방을 기록하고 있다. 이 데이터베이스는 전통지식을 특허심사관이 접근 가능한 선행기술로 제공함으로써 전통지식에 대한 오류적 특허 부여를 방지하는 방어적 도구로 기능한다.
 
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-16"
 
 독일은 유럽특허청(EPO)을 유치하고 있으며, EPO는 전통지식 데이터베이스를 선행기술 검색 도구에 통합하였다. EPO 심사 가이드라인(Part G, Chapter IV)은 신규성 및 진보성 판단 시 전통지식의 고려를 다루고 있으며, EPO는 세계지적재산기구 및 인도 정부와 파트너십을 맺어 심사관 검색을 위한 전통지식 데이터베이스에 접근하고 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/European_Patent_Office_Munich.jpg/1280px-European_Patent_Office_Munich.jpg" alt="뮌헨의 유럽특허청" loading="lazy" />
+<figcaption>전통지식 데이터베이스를 선행기술로 검색하는 뮌헨의 유럽특허청.<span class="credit">Kārlis Dambrāns, <a href="https://commons.wikimedia.org/wiki/File:European_Patent_Office_Munich.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 문화유산 및 무형유산
 
 독일의 문화재보호법(Kulturgutschutzgesetz, KGSG, 2016)은 주로 유형 문화재를 다루나, 전통지식 체계를 구현하는 물건 및 수집품의 보호를 통해 전통지식과 교차한다. 독일은 UNESCO 무형문화유산 보호 협약(2003)의 당사국이며, 전통 공예, 농업 관행, 민간 의료 전통을 포함한 전국적 무형문화유산 목록을 수립하였다.
@@ -120,6 +131,11 @@ EU 생명공학 지침은 생명공학 발명의 특허성을 다루며, 전통�
 
 **2024년 WIPO 유전자원 외교회의:** 2024년 5월 제네바에서 개최된 외교회의는 청구된 발명이 유전자원에 기초한 경우 특허 출원인이 유전자원의 원산국 또는 출처와 유전자원 관련 전통지식을 공개하도록 요구하는 새로운 조약을 채택하였다. 20년 이상의 협상을 거친 이 획기적 조약은 특허 제도를 유전자원 접근 및 이익공유 의무에 직접 연결하는 최초의 국제 문서이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/WIPO_Headquarters_in_Autumn.jpg/1280px-WIPO_Headquarters_in_Autumn.jpg" alt="제네바의 세계지식재산기구 본부" loading="lazy" />
+<figcaption>2024년 외교회의에서 유전자원·전통지식 조약을 채택한 제네바의 WIPO 본부.<span class="credit">Emmanuel Berrod, <a href="https://commons.wikimedia.org/wiki/File:WIPO_Headquarters_in_Autumn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### ECHR와 원주민 문화권
 
 ECHR은 전통지식에 관한 구체적 조항을 포함하지 않으나, 유럽인권재판소는 기존 협약 권리에 따라 관련 쟁점을 다루어 왔다:
@@ -127,6 +143,11 @@ ECHR은 전통지식에 관한 구체적 조항을 포함하지 않으나, 유�
 **G. and E. v. Norway (Application No. 9278/81, 1983):** 인권위원회는 사미족의 전통적 생활양식이 제8조(사생활 및 가족생활 존중권)의 범위에 해당할 수 있음을 인정하였다.
 
 **Handolsdalen Sami Village v. Sweden (Application No. 39013/04, 2010):** 법원은 사미족의 전통적 순록 방목 관행에 관한 권리를 다루어, 토지 관리에 관한 전통지식을 체현하는 순록 방목권에 관한 절차에서 제6조(공정한 재판을 받을 권리) 위반을 인정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Reindeer_herding.jpg/1280px-Reindeer_herding.jpg" alt="사미족의 순록 목축" loading="lazy" />
+<figcaption>노르웨이·스웨덴 관련 스트라스부르 사건에서 다뤄진 사미족의 전통 생업인 순록 목축.<span class="credit">Mats Andersson, <a href="https://commons.wikimedia.org/wiki/File:Reindeer_herding.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Muonio Sami Village v. Sweden (Application No. 28222/18):** 최근 사건들은 제8조 및 제1의정서 제1조(재산 보호)를 포함하여 원주민 전통 관행과 협약 권리 간의 교차점을 더욱 탐구하고 있다.
 

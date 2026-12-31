@@ -4,7 +4,8 @@ name: "Foster Care and Out-of-Home Placement: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Family Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Jugendamt_Dortmund.jpg/1280px-Jugendamt_Dortmund.jpg"
+imageCredit: "Lucas Kaufmann, <a href=\"https://commons.wikimedia.org/wiki/File:Jugendamt_Dortmund.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foster_care"
 lastUpdated: "2026-03-16"
@@ -77,6 +78,11 @@ Each state administers its own child welfare system, resulting in significant va
 - **DeShaney v. Winnebago County, 489 U.S. 189 (1989):** The Supreme Court held that the Due Process Clause does not require the state to protect a child from private violence, even when the state is aware of the danger. The decision established that the state's failure to protect a child in parental custody does not violate constitutional rights, though it does not preclude state tort liability.
 - **Santosky v. Kramer, 455 U.S. 745 (1982):** The Supreme Court held that the Due Process Clause requires "clear and convincing evidence" for termination of parental rights, rather than the lower "preponderance of the evidence" standard. This heightened standard reflects the fundamental liberty interest of parents in the care and custody of their children.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The United States Supreme Court Building in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -106,6 +112,11 @@ Germany's foster care system is embedded within its comprehensive child and yout
 - **BVerfG, 1 BvR 1178/14 (2019):** The Court held that the return of children from foster care to biological parents requires a comprehensive assessment of the child's best interests, including the child's attachment relationships and the risk of harm from disrupting established bonds. The Court criticized mechanical application of the biological parents' priority right (Elternrecht) without individualized assessment.
 - **BGH, XII ZB 407/20 (2021):** The Federal Court of Justice clarified that foster parents have standing to appeal family court decisions regarding the child's welfare, strengthening the procedural position of foster families in custody proceedings.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU Framework
 
 ### Convention Articles
@@ -124,6 +135,11 @@ The European Convention on Human Rights provides the most developed supranationa
 - **Johansen v. Norway (ECtHR, 1996, App. No. 17383/90):** Found a violation of Article 8 where Norway deprived a mother of access and parental rights with a view to adoption. The Court stated that such measures should only be applied in "exceptional circumstances" and can only be justified by an "overriding requirement pertaining to the child's best interests."
 - **Y.C. v. United Kingdom (ECtHR, 2012, App. No. 4547/10):** The Court confirmed that Article 8 requires decision-makers considering a care order to conduct a fair balancing exercise, giving weight to reunification as the primary objective, but acknowledged that the child's best interests may override the parent's right to family life.
 - **Abdi Ibrahim v. Norway (ECtHR Grand Chamber, 2021, App. No. 15379/16):** Found a violation of Article 8 where a Somali Muslim child was placed with a Christian foster family and subsequently adopted, without adequate consideration of the mother's religious and cultural identity. The Court emphasized that cultural and religious background must be taken into account in placement decisions.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### UN Convention on the Rights of the Child
 

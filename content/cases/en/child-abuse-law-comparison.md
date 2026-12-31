@@ -4,7 +4,8 @@ name: "Child Abuse: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Family Law", "Child Protection"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG"
+imageCredit: "Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_abuse"
 lastUpdated: "2026-03-11"
@@ -28,6 +29,11 @@ Child abuse -- encompassing physical violence, sexual exploitation, emotional ma
 ### Legal Framework
 
 South Korea's child abuse legal framework operates through the Criminal Act and several specialized statutes enacted and amended over the past decade:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg" alt="National Assembly Building in Yeouido, Seoul" loading="lazy" />
+<figcaption>The National Assembly has repeatedly tightened Korea's child abuse statutes, beginning with the 2014 Act on Special Cases Concerning the Punishment of Crimes of Child Abuse.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Criminal Act (형법):** The foundational criminal provisions addressing child abuse are found in:
 
@@ -96,6 +102,11 @@ The United States addresses child abuse through a complex, multi-layered system 
 
 **DeShaney v. Winnebago County Department of Social Services, 489 U.S. 189 (1989):** Joshua DeShaney, born in 1979, was repeatedly beaten by his father, Randy DeShaney, in Neenah, Wisconsin. The Winnebago County Department of Social Services received multiple reports of abuse beginning in 1982 -- including a hospital admission with multiple bruises in January 1983 that led to a temporary protective order -- but ultimately returned Joshua to his father's custody. In March 1984, Randy beat Joshua so severely that the child fell into a coma and suffered permanent brain damage, rendering him profoundly intellectually disabled. The Supreme Court held 6-3 that the Fourteenth Amendment's Due Process Clause does not impose an affirmative obligation on the state to protect individuals from private violence, even when the state is aware of the danger. Chief Justice Rehnquist, writing for the majority, concluded that the state's failure to protect Joshua did not constitute a deprivation of liberty because the harm was inflicted by a private actor. Justice Blackmun's dissent, noting "Poor Joshua!", became one of the most cited dissents in constitutional law.[^4]
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court building in Washington, D.C." loading="lazy" />
+<figcaption>In DeShaney v. Winnebago County (1989), the Supreme Court held that the Due Process Clause imposes no general duty on the state to protect a child from private abuse.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Prince v. Massachusetts, 321 U.S. 158 (1944):** The Supreme Court upheld Massachusetts child labor laws against a First Amendment challenge by a Jehovah's Witness who had her nine-year-old ward sell religious literature on public streets. Justice Rutledge, writing for the 5-4 majority, established the foundational principle that "the family itself is not beyond regulation in the public interest" and that the state has broad authority to regulate the treatment of children, even against claims of parental or religious liberty. The decision declared: "The state's authority over children's activities is broader than over like actions of adults."[^5]
 
 **Maryland v. Craig, 497 U.S. 836 (1990):** The Supreme Court upheld the constitutionality of a Maryland statute allowing child abuse victims to testify via one-way closed-circuit television, finding that the procedure did not violate the defendant's Sixth Amendment right to confront witnesses. The decision recognized the state's compelling interest in protecting child witnesses from the trauma of face-to-face confrontation with their abusers.[^6]
@@ -132,6 +143,11 @@ Section 8a of Book VIII of the Social Code (Kinder- und Jugendhilfegesetz) estab
 
 In response to a series of high-profile child abuse scandals, the German Bundestag enacted the Act to Combat Sexualized Violence Against Children (Gesetz zur Bekampfung sexualisierter Gewalt gegen Kinder) in June 2021. Key changes included:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstag building in Berlin, seat of the Bundestag" loading="lazy" />
+<figcaption>In June 2021 the Bundestag passed the Act to Combat Sexualized Violence Against Children, reclassifying child sexual abuse as a felony.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 - Reclassification of child sexual abuse (Section 176 StGB) from a misdemeanor (Vergehen) to a felony (Verbrechen), raising the minimum sentence from 6 months to 1 year imprisonment.
 - Elevation of possession and distribution of child sexual abuse material (Section 184b StGB) to felony status with a mandatory minimum sentence of 1 year imprisonment.
 - Introduction of mandatory court-appointed guardians ad litem for child victims in criminal proceedings.
@@ -166,6 +182,11 @@ The European Convention on Human Rights does not contain specific provisions add
 ### Landmark ECtHR Cases
 
 **A v. United Kingdom (1998), Application No. 25599/94:** A nine-year-old boy was repeatedly caned by his stepfather with a garden cane, resulting in significant bruising. The stepfather was prosecuted under English law but acquitted after successfully arguing "reasonable chastisement" as a defense. The ECtHR unanimously held that the United Kingdom had violated Article 3 by failing to provide adequate protection to the child through its criminal law. The Court established that Articles 1 and 3 together impose a positive obligation on states to provide effective criminal law protection for children against treatment reaching the threshold of Article 3, and that the defense of reasonable chastisement was insufficient to meet this obligation.[^12]
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>In A v. United Kingdom (1998) and Z and Others v. United Kingdom (2001), the Strasbourg Court found violations of Article 3 where the state failed to protect children from abuse.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Z and Others v. United Kingdom (2001), Application No. 29392/95:** Four children suffered severe and prolonged abuse and neglect at the hands of their parents over several years. Despite the local authority's awareness of the situation -- social workers had documented appalling conditions including children being locked in rooms, starved, and found scavenging for food in dustbins -- no effective action was taken for over four years. The ECtHR held unanimously that the United Kingdom had violated Article 3, finding that the neglect and abuse clearly reached the threshold of inhuman and degrading treatment and that the state had failed to take reasonable measures to prevent the ill-treatment of which the authorities had knowledge. The Court also found a violation of Article 13, as the children had no effective domestic remedy.[^13]
 

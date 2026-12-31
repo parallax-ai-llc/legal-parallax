@@ -4,7 +4,8 @@ name: "カニバリズム（人肉食）に関する法律：法域横断的法�
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["刑法", "人間の尊厳に関する法", "生命倫理"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/The_Raft_of_the_Medusa_-_Louvre.jpg/1280px-The_Raft_of_the_Medusa_-_Louvre.jpg"
+imageCredit: "Théodore Géricault, <a href=\"https://commons.wikimedia.org/wiki/File:The_Raft_of_the_Medusa_-_Louvre.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cannibalism"
 lastUpdated: "2026-03-11"
@@ -77,6 +78,11 @@ lastUpdated: "2026-03-11"
 
 **R v. Dudley and Stephens (1884)：** イギリスの判例であるが、この判決は生存のためのカニバリズムに関するアメリカ法に深い影響を与えた。ヨットが沈没した後、船員のトマス・ダドリーとエドウィン・スティーブンスは海上で20日間漂流した後、少年リチャード・パーカーを殺害して食した。女王座裁判所はその緊急避難の抗弁を退け、無辜の生命を奪うことは緊急避難によって正当化されることはないと判示した。この原則はアメリカの裁判所に採用され、支配的な見解であり続けている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/50/RichardParkerTombstone.jpg" alt="サウサンプトン、ピアツリー・グリーンのジーザス・チャペルにあるリチャード・パーカーの記念碑" loading="lazy" />
+<figcaption>海上で殺害され R v. Dudley and Stephens（1884年）の発端となった給仕リチャード・パーカーのサウサンプトンの記念碑。<span class="credit">Hethurs ( talk ) 18:11, 22 May 2008 (UTC), <a href="https://commons.wikimedia.org/wiki/File:RichardParkerTombstone.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **ジェフリー・ダーマー（ウィスコンシン州、1992年）：** おそらくアメリカで最も悪名高いカニバリズム事件であり、ジェフリー・ダーマーは1978年から1991年の間に17人の男性及び少年を殺害し、複数の被害者の一部を食した。ウィスコンシン州にはカニバリズムに特化した法律がないため、ダーマーはカニバリズムではなく殺人罪で訴追された。15件の殺人罪で有罪となり、15回の連続終身刑を言い渡された。
 
 **アルバート・フィッシュ（ニューヨーク州、1935年）：** フィッシュは10歳のグレース・バッドの誘拐及び殺害で殺人罪により有罪判決を受け処刑された。遺体の一部が食されていた。この裁判はカニバリズム的行動を伴う事件における心神喪失の抗弁について重大な問題を提起した。
@@ -95,6 +101,11 @@ lastUpdated: "2026-03-11"
 
 アルミン・マイヴェス事件は現代ヨーロッパの法学におけるカニバリズム事件として最も法的に重要なものである。2001年、マイヴェスはインターネット上に殺されて食されることを望む自発的な被害者を求める広告を掲載した。ベルント・ユルゲン・ブランデスがこれに応じ、2001年3月9日、ローテンブルクにあるマイヴェスの自宅を訪れた。マイヴェスはブランデスの同意の下で彼を殺害し、その後数か月にわたって遺体の一部を食した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Landgericht_Kassel.jpg/1280px-Landgericht_Kassel.jpg" alt="ドイツ・カッセルの地方裁判所庁舎" loading="lazy" />
+<figcaption>カッセル地方裁判所は2004年にアルミン・マイヴェスを故殺罪で有罪としたが、この判決は上告審で破棄された。<span class="credit">Gerd Fahrenhorst, <a href="https://commons.wikimedia.org/wiki/File:Landgericht_Kassel.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **第一審（LG Kassel、2004年）：** カッセル地方裁判所はマイヴェスをMord（殺人、StGB第211条）ではなくTotschlag（故殺、StGB第212条）で有罪とし、8年6か月の懲役刑を言い渡した。裁判所は、被害者の同意は抗弁とはならないものの、第211条の殺人に必要な「卑劣な動機」（niedrige Beweggruende）の要素を否定すると判断した。
 
 **BGH上告審（BGH 2 StR 35/05, 2005年）：** 連邦通常裁判所は故殺の有罪判決を破棄し、差戻審を命じた。BGHは下級裁判所の殺人の要素に関する分析に誤りがあったと判示した。BGHは、性的充足のための殺害（裁判所はマイヴェスが性的に動機づけられていたと認定）が「性欲を満たすための」（zur Befriedigung des Geschlechtstriebs）殺害を構成するとし、これは第211条に列挙された殺人の要素であるとした。
@@ -109,6 +120,11 @@ lastUpdated: "2026-03-11"
 | 性的動機 | 性欲を満たすための殺害は第211条のMordを構成 |
 | 動機としてのカニバリズム | 独立した分析は行われず；性的動機に包摂 |
 | 第216条（嘱託殺人）| 裁判所は適用を否定；殺されるという被害者の「要求」はToetung auf Verlangenに減縮されない |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="カールスルーエの連邦通常裁判所庁舎" loading="lazy" />
+<figcaption>カールスルーエの連邦通常裁判所は2005年（2 StR 35/05）、マイヴェスの殺害が刑法典第211条の謀殺の要件を満たすと判断した。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 嘱託殺人（Toetung auf Verlangen）
 
@@ -127,6 +143,11 @@ StGB第216条は、被害者の明示的かつ真摯な要求に基づいて殺�
 ### 欧州人権裁判所
 
 ECHRの判例がカニバリズムを直接扱った事件はないが、裁判所の判例法はカニバリズムの法的取扱いに関連するいくつかの原則を確立している：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの裁判所は Pretty v. United Kingdom と Laskey, Jaggard and Brown v. United Kingdom で、重大な身体侵害における同意の役割を限定した。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **第2条――生命に対する権利：** 第2条に基づく生命に対する権利は、消極的義務（国家は恣意的に生命を奪ってはならない）と積極的義務（国家は生命を保護しなければならない）の両方を課す。Pretty v. United Kingdom (Application No. 2346/02, 2002)において、裁判所は第2条は死ぬ権利を付与するものと解釈することはできず、国家には自殺幇助を許可する義務はないと判示した。その延長として、カニバリズムの目的で殺害されることへの同意は、国家が尊重しなければならない第2条上の権利を創出するものではない。
 

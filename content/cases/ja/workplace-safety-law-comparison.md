@@ -4,7 +4,8 @@ name: "労働安全：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["労働法", "産業保健", "産業規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Construction_worker_CT.jpg/1280px-Construction_worker_CT.jpg"
+imageCredit: "HelenOnline, <a href=\"https://commons.wikimedia.org/wiki/File:Construction_worker_CT.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Occupational_safety_and_health"
 lastUpdated: "2026-03-11"
@@ -63,11 +64,21 @@ lastUpdated: "2026-03-11"
 
 雇用労働部は地方労働事務所を通じて事業場の検査を実施している。2023年には35,000件以上の検査が実施され、約12,000件の是正命令が発出された。重大災害処罰法に基づく最初の有罪判決は2023年11月に下され、物流会社のCEOが労働者の死亡事故を受けて執行猶予付きの懲役刑を言い渡された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG/1280px-Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG" alt="韓国雇用労働部の庁舎" loading="lazy" />
+<figcaption>事業場を監督し、産業安全保健法と重大災害処罰法を執行する韓国雇用労働部。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Employment_&_Labor_(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### 法的枠組み
 
 1970年労働安全衛生法（OSH Act）は、リチャード・ニクソン大統領が1970年12月29日に署名し、現代の連邦労働安全枠組みを創設した。同法は、労働省内にOSHAを、現在の疾病管理予防センター（CDC）内に国立労働安全衛生研究所（NIOSH）を、そして独立した審判機関として労働安全衛生審査委員会（OSHRC）を設立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Nixon_signing_Occupational_Safety_and_Health_Act_of_1970.png" alt="1970年に労働安全衛生法に署名するニクソン大統領" loading="lazy" />
+<figcaption>1970年12月29日、労働安全衛生法(OSH Act)に署名するリチャード・ニクソン大統領。同法により労働省内にOSHAが設置された。<span class="credit">U.S. Department of Labor, <a href="https://commons.wikimedia.org/wiki/File:Nixon_signing_Occupational_Safety_and_Health_Act_of_1970.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 一般的義務条項
 
@@ -103,6 +114,11 @@ OSH法第18条は、連邦プログラムと「少なくとも同等の効果」
 ### 限界と批判
 
 OSHAは人員不足について持続的な批判に直面してきた。約800万の事業場を対象とする連邦検査官は約1,850人であり、現在の人員水準では各事業場の検査は約165年に1回しか実施できないと推定されている。死亡をもたらす故意の違反に対する刑事罰は最長6ヶ月の拘禁刑――軽罪――に制限されており、批判者は十分な抑止力とはならないと主張している。刑事罰を重罪レベルに引き上げるProtecting America's Workers Actは繰り返し提出されてきたが、一度も成立していない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Triangle_Shirtwaist_Factory_fire_building.jpg/1280px-Triangle_Shirtwaist_Factory_fire_building.jpg" alt="1911年トライアングル・シャツウエスト工場火災の現場、ニューヨークのブラウン・ビル" loading="lazy" />
+<figcaption>1911年のトライアングル・シャツウエスト工場火災で縫製労働者146人が死亡したニューヨークのブラウン・ビル。米国の労働安全規制の転換点となった。<span class="credit">Beyond My Ken, <a href="https://commons.wikimedia.org/wiki/File:Triangle_Shirtwaist_Factory_fire_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## ドイツ
 
@@ -171,6 +187,11 @@ OSHAは人員不足について持続的な批判に直面してきた。約800�
 ### 欧州人権裁判所
 
 ECHRは主に第2条（生命に対する権利）の積極的義務を通じて労働安全を扱ってきた。Öneryıldız v. Turkey（Application No. 48939/99、2004年11月30日大法廷判決）において、裁判所は、39人の住民を死亡させた爆発を引き起こしたメタンガス集積場の安全規制を国家が執行しなかったことが第2条および第13条に違反すると判示した。同判決は、国家が産業上の危険を含む生命に対する脅威を抑止するための適切な立法的・行政的枠組みを確立しなければならないことを確認した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>Öneryıldız対トルコ事件のように第2条の生命権から職場の安全義務を導いてきた欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

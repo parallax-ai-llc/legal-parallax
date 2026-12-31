@@ -4,7 +4,8 @@ name: "条約の執行：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["国際法", "憲法", "外交関係"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Friedenspalast_Den_Haag_(100MP).jpg/1280px-Friedenspalast_Den_Haag_(100MP).jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:Friedenspalast_Den_Haag_(100MP).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treaty"
 lastUpdated: "2026-03-11"
@@ -65,6 +66,11 @@ lastUpdated: "2026-03-11"
 
 **Medellín v. Texas, 552 U.S. 491 (2008)：** 最高裁判所は、国際司法裁判所のアベナ判決（ウィーン領事関係条約に基づく領事通報権に関するもの）も、州裁判所にICJ判決を遵守するよう指示した大統領の行政覚書も、直接的に執行可能な連邦法ではないと判示した。裁判所は、ICJ判決は自動執行的ではなく、大統領は非自動執行的条約義務を一方的に拘束力ある国内法に変換する権限を有さないと判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所の建物" loading="lazy" />
+<figcaption>Medellín v. Texas(2008)で国際司法裁判所のアヴェナ判決は直接執行できないとした合衆国最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 条約の終了
 
 いずれの部門が条約を終了させる権限を有するかという問題は、憲法上未解決のままである。Goldwater v. Carter, 444 U.S. 996 (1979)において、最高裁判所はカーター大統領による台湾との相互防衛条約の一方的終了に対する異議申立てを却下し、多数意見は本件が統治行為として司法判断不適合であるとした。大統領はその後も一方的に条約を終了させている（例えば、2019年のINF条約からの脱退や2020年のオープンスカイズ条約からの脱退）。
@@ -90,6 +96,11 @@ lastUpdated: "2026-03-11"
 
 連邦憲法裁判所の2004年10月14日の画期的判決（2 BvR 1481/04）――ゲルギュリュ事件――は、ドイツの裁判所が国内法を解釈する際にECHRおよびECtHRの判例法を考慮に入れる義務を有することを確立した。裁判所は、ECHRは通常の連邦法律の順位を有するものの、国際法への友好性の原則および基本的権利の憲法的保護は、ECHR基準に解釈上の重みが付与されることを要求すると判示した。ただし、連邦憲法裁判所はECtHR判決の適用が基本法そのものに違反する場合にはこれから逸脱する権限を留保した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="カールスルーエのドイツ連邦憲法裁判所" loading="lazy" />
+<figcaption>Görgülü決定(2004)でドイツの裁判所は欧州人権裁判所判決を考慮すべきとした連邦憲法裁判所。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### EU条約の執行――リスボン判決（2009年）
 
 リスボン条約判決（Lissabon-Urteil、2009年6月30日、2 BvE 2/08）において、連邦憲法裁判所はリスボン条約の合憲性を支持しつつ、EUへの主権的権限の移譲に限界を設定した。裁判所は、欧州統合を通じて放棄しえない「憲法的同一性」（Verfassungsidentität）の概念を明確にし、EU行為が権限踰越または憲法的同一性の侵害に該当するかを審査する権限を主張した。
@@ -109,6 +120,11 @@ lastUpdated: "2026-03-11"
 
 EUは世界で最も発達した超国家的条約執行システムを代表しており、条約（TEU、TFEU）は複数のメカニズムを通じて執行される。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>Van Gend en Loosで直接効果を、Costa v. ENELで優位性を確立した欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **直接効果――Van Gend en Loos（Case 26/62、1963年）：** CJEUは、EU条約の規定が、それが明確で、精密で、無条件であり、さらなる立法措置を必要としない場合に、国内裁判所で執行可能な個人の権利を創出しうることを確立した。
 
 **優越性――Costa v. ENEL（Case 6/64、1964年）：** CJEUは、EU法が矛盾する国内法（後の国内法を含む）に優先すると判示した。この原則は後の判例法で確認・拡大されてきたが、国内の憲法裁判所（連邦憲法裁判所を含む）は限界を主張してきた。
@@ -118,6 +134,11 @@ EUは世界で最も発達した超国家的条約執行システムを代表し
 ### ECHRの執行
 
 ECHRの執行システムは欧州人権裁判所を通じて運営され、その判決は当事者を拘束する（ECHR第46条(1)）。欧州評議会閣僚委員会が第46条(2)に基づき判決の執行を監督する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="ストラスブールの欧州人権裁判所の建物" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の建物<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **パイロット判決：** ECtHRは、多数の類似申立てを生み出す加盟国の体系的または構造的問題に対処するため「パイロット判決」手続を開発した。Broniowski v. Poland（申立番号31443/96、大法廷、2004年）などのパイロット判決において、裁判所は体系的問題を特定し、国に一般的な救済措置の実施を要求する。
 

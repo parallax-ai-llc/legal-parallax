@@ -4,7 +4,8 @@ name: "データ侵害通知：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["消費者保護", "プライバシー法", "サイバーセキュリティ"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg"
+imageCredit: "BalticServers.com, <a href=\"https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Data_breach"
 lastUpdated: "2026-03-11"
@@ -101,6 +102,11 @@ SECのサイバーセキュリティリスク管理、戦略、ガバナンス�
 - インシデントの性質、範囲、時期、および重大な影響を記載
 - サイバーセキュリティリスク管理プロセスおよびガバナンスに関する年次開示を提供
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="SEC本部（ワシントンD.C.）。2023年の規則は上場企業に重大なサイバーセキュリティ事案の4営業日以内の開示を求める" loading="lazy" />
+<figcaption>SEC本部（ワシントンD.C.）。2023年の規則は上場企業に重大なサイバーセキュリティ事案の4営業日以内の開示を求める<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 連邦法の制定失敗
 
 数多くの試みにもかかわらず、連邦議会は包括的な連邦データ侵害通知法を制定していない。American Data Privacy and Protection Act（ADPPA）は2022年に下院エネルギー・商業委員会を通過したが、本会議での投票には至らなかった。主な障害には、州法の連邦専占（業界は専占を支持；消費者団体はより強力な州基準の弱体化に反対）をめぐる意見の相違、私人の訴権の範囲、およびより広範な保護を提供するCCPAのような州法の取扱いが含まれる。
@@ -162,6 +168,11 @@ GDPRのデータ侵害通知枠組み（第33条-第34条）は世界的な参�
 - **インシデント通知：** 初期評価を含め72時間以内
 - **最終報告：** 1か月以内に詳細な記述および越境影響評価を含む
 - **罰則：** 必須事業体に対し最大1,000万ユーロまたは世界年間売上高の2%
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧州委員会本部が置かれるブリュッセルのベルレモン・ビル" loading="lazy" />
+<figcaption>欧州委員会本部が置かれるブリュッセルのベルレモン・ビル<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### eプライバシー指令2002/58/EC
 

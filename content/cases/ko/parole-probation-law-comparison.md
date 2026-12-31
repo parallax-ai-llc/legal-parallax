@@ -4,7 +4,8 @@ name: "가석방 및 보호관찰: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사소송", "양형법", "교정 정책"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Ankle_monitor_for_electronic_tagging.jpg/1280px-Ankle_monitor_for_electronic_tagging.jpg"
+imageCredit: "Whoisjohngalt, <a href=\"https://commons.wikimedia.org/wiki/File:Ankle_monitor_for_electronic_tagging.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Parole"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-11"
 
 연방대법원은 두 개의 획기적 판결에서 가석방 및 보호관찰 취소에 대한 기초적 절차 보호를 확립했다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Morrissey v. Brewer, 408 U.S. 471 (1972):** 법원은 가석방 취소가 수정헌법 제14조의 적법절차조항에 의해 보호되는 자유 이익에 관련되며, 이중 절차가 필요하다고 판시했다: 취소에 대한 상당한 이유를 결정하기 위한 예비 심리와, 서면 통지, 증거 공개, 의견 진술 및 증인 제출 기회, 중립적 심리 기관, 결정 이유의 서면 진술을 갖춘 최종 취소 심리이다.
 
 **Gagnon v. Scarpelli, 411 U.S. 778 (1973):** 법원은 Morrissey를 보호관찰 취소에까지 확대 적용하고, 취소 심리에서 변호인 조력권은 쟁점의 복잡성과 보호관찰 대상자의 효과적 자기변호 능력을 고려하여 개별 사건별로 결정된다고 판시했다.
@@ -81,6 +87,11 @@ StGB 제56조(1)에 따라 법원은 형 자체가 충분한 경고 역할을 �
 
 StGB 제57조(1)은 수형자가 형기의 3분의 2를 복역한 후 수형자가 동의하고, 공공 안전 이익을 고려하여 유예가 정당화되며, 향후 준법적 행동에 관한 유리한 예후가 있는 경우 법원이 잔형을 보호관찰로 유예하도록 규정한다. StGB 제57조(2)에 따라 범행과 범죄자의 인격이 특별히 유리한 사정을 제시하는 예외적 경우에는 형기의 절반 복역 후 석방이 가능하다. 무기형에 대해 StGB 제57a조는 조건부 석방을 고려하기 전 최소 15년의 복역을 요구하며, 이는 기본법이 무기형 수형자에게 석방 가능성을 요구한다고 확립한 연방헌법재판소의 1977년 BVerfGE 45, 187 (무기형 사건) 판결에 부합한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="카를스루에의 독일 연방헌법재판소." loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소.<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 보호관찰 서비스
 
 독일의 보호관찰 제도는 주(Länder) 차원에서 운영되며, 16개 연방주 각각이 자체 보호관찰 서비스(Bewährungshilfe)를 유지한다. 보호관찰관은 보호관찰 대상자를 감독하고 형집행부에 보고하는 사회복지사 또는 사회교육사이다. 평균 담당 건수는 보호관찰관 1인당 60건에서 80건으로, 미국 평균보다 상당히 낮다.
@@ -102,6 +113,11 @@ StGB 제57조(1)은 수형자가 형기의 3분의 2를 복역한 후 수형자�
 ### 유럽인권재판소
 
 ECHR은 주로 제5조(4)(구금의 적법성에 대한 이의제기권)에 따라 가석방 및 조건부 석방 결정의 절차적 요건에 관한 광범위한 판례법을 발전시켰다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Stafford v. United Kingdom [GC], Application No. 46295/99, 2002년 5월 28일 판결:** 대재판부는 제5조(4)가 형기의 형벌적 요소(최소형, tariff)가 만료된 후 의무적 무기형 수형자가 석방 명령 권한을 가진 법원 유사 기관에 접근할 수 있어야 한다고 판시했다. 이 결정은 사실상 영국이 무기형 수형자 심사 시스템을 개혁하여 내무장관에서 가석방위원회로 결정 권한을 이관하도록 요구했다.
 

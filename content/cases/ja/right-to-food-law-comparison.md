@@ -4,7 +4,8 @@ name: "食料への権利：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "人権法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Food_and_Agriculture_Organization_HQ_2008.jpg/1280px-Food_and_Agriculture_Organization_HQ_2008.jpg"
+imageCredit: "Scopritore, <a href=\"https://commons.wikimedia.org/wiki/File:Food_and_Agriculture_Organization_HQ_2008.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_food"
 lastUpdated: "2026-03-16"
@@ -62,6 +63,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 米国には連邦レベルで憲法上認められた食料への権利がなく、代わりに広範だが裁量的な食料支援プログラムの制度に依拠している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/First-Printing-US-Food-Stamps-1939.jpg/1280px-First-Printing-US-Food-Stamps-1939.jpg" alt="1939年に初めて印刷された米国のフードスタンプ。" loading="lazy" />
+<figcaption>1939年に初めて印刷された米国のフードスタンプ。<span class="credit">Harris &amp; Ewing, <a href="https://commons.wikimedia.org/wiki/File:First-Printing-US-Food-Stamps-1939.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **憲法上の地位：** 米国の裁判所は連邦憲法が食料への権利を保障していないと一貫して判示してきた。Lindsey v. Normet, 405 U.S. 56 (1972)において、最高裁判所は住居に対する憲法上の権利を認めることを拒否したが、この論理は下級裁判所により食料への権利の請求を退けるために適用されてきた。Hannon v. Hartley, No. 19-cv-1127 (W.D. Pa. 2019)において、裁判所は受刑者の栄養のある食料への憲法上の権利の主張を独立した実体的デュープロセスの権利として退けた。ただし、合衆国憲法修正第8条の残虐で異常な刑罰の禁止は収監者に対する適切な食料を要求している。
 
@@ -146,6 +152,11 @@ lastUpdated: "2026-03-16"
 ### EUの枠組み
 
 **欧州連合の機能に関する条約（TFEU）第39条：** 共通農業政策の当初の目的は「農業共同体の公正な生活水準の確保」および「消費者に合理的な価格で供給が届くことの確保」を含む。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ec/Directorate-General_for_Agriculture_and_Rural_Development_in_Brussels.jpg" alt="ブリュッセルの欧州委員会農業・農村開発総局。" loading="lazy" />
+<figcaption>ブリュッセルの欧州委員会農業・農村開発総局。<span class="credit">Hanna Penzer, <a href="https://commons.wikimedia.org/wiki/File:Directorate-General_for_Agriculture_and_Rural_Development_in_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **最困窮者支援のためのEU基金（FEAD、Regulation (EU) 2014/223）：** 最困窮者に食料および物資の支援を提供する加盟国のプログラムを支援している。FEADは2021-2027年のプログラミング期間にはRegulation (EU) 2021/1057に基づきESF+（欧州社会基金プラス）に統合された。
 

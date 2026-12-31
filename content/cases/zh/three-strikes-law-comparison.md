@@ -4,7 +4,8 @@ name: "三振出局法：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑事程序", "量刑法", "累犯政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Avenal_State_Prison,_Avenal,_California_(20961446413).jpg/1280px-Avenal_State_Prison,_Avenal,_California_(20961446413).jpg"
+imageCredit: "Ken Lund from Reno, Nevada, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Avenal_State_Prison,_Avenal,_California_(20961446413).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Three-strikes_law"
 lastUpdated: "2026-03-11"
@@ -83,6 +84,11 @@ lastUpdated: "2026-03-11"
 
 **Ewing v. California, 538 U.S. 11 (2003)：** 最高法院在第八修正案的挑战下维持了加州的三振出局法。Gary Ewing因偷窃三根高尔夫球杆（价值约1,200美元）作为他的第三振而被判处25年至终身。O'Connor大法官的多数意见认为，该判决并非严重不成比例，适用了"狭窄相称性原则"，赋予各州在累犯量刑方面广泛的自由裁量权。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>在Ewing v. California(2003)案中支持加州“三振出局法”的美国最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Lockyer v. Andrade, 538 U.S. 63 (2003)：** 法院维持了对偷窃价值150美元录像带的50年至终身判决（两个连续刑期）作为第三振，认为没有明确的联邦法律禁止该判决。
 
 ### 加州36号提案（2012年）——三振出局改革法
@@ -126,9 +132,19 @@ lastUpdated: "2026-03-11"
 
 **M. v. Germany, 申诉号19359/04，2009年12月17日判决：** 欧洲人权法院认定，将预防性拘留追溯延长超过先前的十年最高期限违反了第5(1)条（自由权）和第7(1)条（无法律即无刑罚）。法院将Sicherungsverwahrung归类为公约目的下的"刑罚"，因为在实践中，拘留条件与普通监禁无法区分。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>以M. v. Germany(2009)判决促成预防性羁押改革的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 这一里程碑式判决促成了全面改革：
 
 **联邦宪法法院，BVerfG 2 BvR 2365/09 (2011)：** BVerfG宣布现有的Sicherungsverwahrung规定违宪，并施加了一个过渡制度，要求在2013年5月之前进行根本性改革。法院要求预防性拘留必须在性质上不同于监禁（Abstandsgebot——距离要求）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="卡尔斯鲁厄的德国联邦宪法法院" loading="lazy" />
+<figcaption>2011年宣布预防性羁押规定违宪的联邦宪法法院。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **2013年改革法：** 改革后的规定要求：
 - 单独的设施或具有独特条件的单独翼楼

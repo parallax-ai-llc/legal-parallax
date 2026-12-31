@@ -4,7 +4,8 @@ name: "집단소송 인가: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["민사소송법", "소비자보호", "회사법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Wolfsburg_Volkswagen_Plant.jpg/1280px-Wolfsburg_Volkswagen_Plant.jpg"
+imageCredit: "Jorge Franganillo, <a href=\"https://commons.wikimedia.org/wiki/File:Wolfsburg_Volkswagen_Plant.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Class_action"
 lastUpdated: "2026-03-11"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-11"
 
 **서울중앙지방법원 2009가합116019 판결 (2012) -- 삼성증권 사건:** 한국 최초의 중요한 증권 집단소송 중 하나로, 삼성물산 재무제표의 허위공시 혐의와 관련된 사건이다. 법원은 집단소송 허가를 승인하여 대표의 적정성 및 공통성 요건에 관한 중요한 선례를 확립하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="부산의 한국거래소 건물" loading="lazy" />
+<figcaption>Samsung Securities 사건(2012)처럼 증권관련 집단소송법에 따른 소송허가는 한국거래소에서 거래되는 주식 등 증권 관련 청구로 한정된다.<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **대법원 2015다248342 판결 (2018):** 대법원은 집단소송 허가의 "우월성" 요건이 대안적 분쟁해결 메커니즘 및 개별 소송과의 비교를 필요로 하며, 개별 청구액이 소송비용에 비해 적어 개별 소송이 경제적으로 실행 불가능한 경우 집단소송이 적절하다고 판시하였다.
 
 ### 통계
@@ -71,6 +77,11 @@ lastUpdated: "2026-03-11"
 ### 연방대법원 주요 판결
 
 **Wal-Mart Stores, Inc. v. Dukes, 564 U.S. 338 (2011):** 연방대법원은 역사상 최대의 고용차별 집단(여성 직원 150만 명)의 인가를 취소하면서, Rule 23(a)(2)에 따른 공통성은 집단 구성원의 청구가 "집단 전체적 해결이 가능한" "공통 주장에 의존"하여야 함을 입증할 것을 요구한다고 판시하였다 -- 즉, "그 진위 여부의 판단이 각 청구의 유효성에 핵심적인 쟁점을 일거에 해결할 수 있어야" 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>연방대법원은 Wal-Mart Stores, Inc. v. Dukes(2011)에서 역사상 최대 규모의 고용차별 집단에 대한 인가를 취소하고 규칙 23의 공통성 요건을 강화했다.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Comcast Corp. v. Behrend, 569 U.S. 27 (2013):** 대법원은 집단소송 인가 단계에서 원고가 손해배상이 책임 이론에 부합하는 방식으로 집단 전체적으로 측정 가능함을 입증하여야 한다고 판시하였다. 이 판결은 손해배상 집단소송의 인가 요건을 강화하였다.
 
@@ -111,6 +122,11 @@ CAFA (28 U.S.C. Section 1332(d))는 다음의 경우 집단소송에 대한 최�
 
 최초이자 가장 중요한 Musterfeststellungsklage는 독일소비자연합(Verbraucherzentrale Bundesverband, vzbv)이 2018년 11월 1일 폭스바겐 AG를 상대로 제기하였다. 약 470,000명의 차량 소유자가 청구를 등록하였다. 이 사건은 2020년 2월 28일 합의로 종결되었으며, 폭스바겐은 총 8억 3천만 유로를 지급하기로 합의하여 차량 모델과 연식에 따라 개인별 1,350유로에서 6,257유로의 보상금을 지급하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/OLG_Braunschweig.jpg/1280px-OLG_Braunschweig.jpg" alt="브라운슈바이크 고등법원" loading="lazy" />
+<figcaption>약 47만 명의 차량 소유자가 등록한 vzbv의 폭스바겐 상대 모델확인소송은 브라운슈바이크 고등법원에서 심리되어 2020년 2월 화해로 종결되었다.<span class="credit">User:Alkibiades, <a href="https://commons.wikimedia.org/wiki/File:OLG_Braunschweig.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### EU 대표소송 지침 이행
 
 독일은 소비자권리집행법(Verbraucherrechtedurchsetzungsgesetz)을 통해 Directive (EU) 2020/1828을 국내법으로 전환하였으며, 2023년 10월 13일 시행되었다. 이 법은 구제소송(Abhilfeklage)을 도입하여, 적격단체가 소비자를 대신하여 확인적 구제뿐만 아니라 직접적인 손해배상, 지급 및 기타 구제를 청구할 수 있게 하였다. Abhilfeklage는 직접적인 금전 회수를 가능하게 함으로써 Musterfeststellungsklage를 넘어서는 중대한 확장을 나타낸다.
@@ -120,6 +136,11 @@ CAFA (28 U.S.C. Section 1332(d))는 다음의 경우 집단소송에 대한 최�
 ### EU 대표소송 지침 (EU) 2020/1828
 
 2020년 11월 25일 채택된 이 지침은 모든 회원국이 소비자보호를 위한 대표소송 메커니즘을 수립하도록 요구한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="유럽연합 집행위원회 본부인 브뤼셀의 베를레몽 빌딩" loading="lazy" />
+<figcaption>유럽연합 집행위원회가 제안한 대표소송 지침은 회원국이 집단적 소비자 청구를 제기할 적격기관을 지정하도록 요구한다.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **제3조 (적격단체):** 회원국은 대표소송을 제기할 수 있는 적격단체(소비자단체, 공공기관 또는 임시단체)를 지정하여야 한다. 단체는 제3자 자금원으로부터의 독립성을 입증하고, 소비자 이익 보호에 대한 정당한 이해관계를 가지며, 비영리 성격을 보유하여야 한다.
 

@@ -4,7 +4,8 @@ name: "Umweltstraftaten: Rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Strafrecht", "Umweltrecht", "Regulierungsstrafrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg/1280px-Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Environmental_crime"
 lastUpdated: "2026-03-11"
@@ -135,6 +136,11 @@ Im Jahr 2016 registrierte die deutsche Polizei etwa 12.000 Umweltdelikte. Davon 
 
 Die Europäische Union verabschiedete am 11. April 2024 die **Richtlinie 2024/1203 über den strafrechtlichen Schutz der Umwelt**, die die Umweltstrafrechtsrichtlinie von 2008 (Richtlinie 2008/99/EG) ersetzt. Die neue Richtlinie trat am 20. Mai 2024 in Kraft, mit einer Umsetzungsfrist bis zum 21. Mai 2026 für alle EU-Mitgliedstaaten.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission." loading="lazy" />
+<figcaption>Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 #### Erweiterter Katalog von Straftaten
 
 Die Richtlinie verdoppelt die Liste der Straftaten von 9 auf 20, einschließlich:
@@ -185,6 +191,11 @@ Artikel 3 Absatz 3 der Richtlinie führt einen qualifizierten Tatbestand ein fü
 ### EMRK-Umweltrechtsprechung
 
 Obwohl die Europäische Menschenrechtskonvention kein ausdrückliches Recht auf eine gesunde Umwelt enthält, hat der Europäische Gerichtshof für Menschenrechte (EGMR) einen umfangreichen Korpus von Umweltrechtsprechung durch seine Auslegung bestehender Konventionsrechte entwickelt:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte." loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **Artikel 2 (Recht auf Leben):** Erlegt den Staaten positive Verpflichtungen auf, das Leben vor Umweltgefahren, einschließlich industrieller Verschmutzung und Naturkatastrophen, zu schützen.
 - **Artikel 8 (Recht auf Achtung des Privat- und Familienlebens):** Schützt Einzelpersonen vor schwerer Umweltverschmutzung, die ihr Zuhause, ihr Privatleben und ihr körperliches Wohlbefinden beeinträchtigt, auch ohne den Nachweis eines ernsten Gesundheitsrisikos.

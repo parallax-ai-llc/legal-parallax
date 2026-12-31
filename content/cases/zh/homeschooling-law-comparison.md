@@ -4,7 +4,8 @@ name: "在家教育：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["教育法", "父母权利", "宪法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg"
+imageCredit: "Asmodea Oaktree, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Homeschooling"
 lastUpdated: "2026-03-11"
@@ -83,6 +84,11 @@ lastUpdated: "2026-03-11"
 | 1993 | 密西西比州成为最后一个合法化在家教育的州 |
 | 2008 | 加利福尼亚上诉法院，In re Rachel L.：最初要求教师资格证，后被推翻 |
 | 2020 | 新冠疫情推动在家教育大幅增长 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="通过 Pierce v. Society of Sisters（1925年）与 Wisconsin v. Yoder（1972年）塑造父母教育权的美国联邦最高法院。" loading="lazy" />
+<figcaption>通过 Pierce v. Society of Sisters（1925年）与 Wisconsin v. Yoder（1972年）塑造父母教育权的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 监管范围
 
@@ -185,6 +191,11 @@ lastUpdated: "2026-03-11"
 - 在教育事务上的裁量余地较宽
 
 **Campbell and Cosans v. United Kingdom (Application No. 7511/76，1982年2月25日判决)：**虽然涉及体罚问题，法院确立了国家必须尊重父母在教育中的哲学信念的原则，但这不延伸至免于义务教育制度本身。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="在 Konrad（2006年）与 Wunderlich（2019年）案中支持德国义务入学制度的欧洲人权法院审判庭。" loading="lazy" />
+<figcaption>在 Konrad（2006年）与 Wunderlich（2019年）案中支持德国义务入学制度的欧洲人权法院审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 欧洲各国差异
 

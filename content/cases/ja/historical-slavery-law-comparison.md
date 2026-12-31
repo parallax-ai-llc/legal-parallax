@@ -4,7 +4,8 @@ name: "奴隷法：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史"
 occupation: ["法制史", "比較法", "人権法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Official_medallion_of_the_British_Anti-Slavery_Society_%281795%29.jpg"
+imageCredit: "Josiah Wedgwood, <a href=\"https://commons.wikimedia.org/wiki/File:Official_medallion_of_the_British_Anti-Slavery_Society_(1795).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Slavery"
 lastUpdated: "2026-03-16"
@@ -42,6 +43,11 @@ lastUpdated: "2026-03-16"
 **解放**：自由は購入（蓄積したpeculiumで自由を買い取る奴隷）、主人の自発的付与、養子縁組（主人が奴隷を子として養子にする）、または神殿奉仕への献納を通じて得ることができた。手続きは正式な文書化を必要とし、解放された奴隷は以前の主人に対する一定の義務を保持することがあった。
 
 Muhammad Dandamaevの *Slavery in Babylonia: From Nabopolassar to Alexander the Great (626-331 BC)*（1984年）が新バビロニアの奴隷制に関する最も包括的な研究を提供している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="奴隷の売買・逃亡・烙印を規定したハンムラビ法典碑。" loading="lazy" />
+<figcaption>奴隷の売買・逃亡・烙印を規定したハンムラビ法典碑。<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### エジプトの奴隷制
 
@@ -155,6 +161,11 @@ Keith Bradleyの *Slaves and Masters in the Roman Empire*（1987年）および 
 
 転換点となった **Somerset v. Stewart**（1772年、98 ER 499）事件において、マンスフィールド卿は動産奴隷制がイングランド・コモン・ローに根拠を持たず、イングランドに連れて来られた奴隷は強制的に連れ出されることはできないと判示した。マンスフィールドの有名な格言――「奴隷制の状態は、道徳的または政治的理由によっては導入され得ず、実定法によってのみ導入され得るような性質のものである」――は、奴隷制が積極的な立法的許可を必要とし、慣習やコモン・ローのみによって存在し得ないことを確立した。この判決の範囲は議論があったが（植民地における奴隷制を廃止したわけではなかった）、人間の自由の歴史における画期的な判決となった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/William_Murray%2C_1st_Earl_of_Mansfield_by_John_Singleton_Copley.jpg/1280px-William_Murray%2C_1st_Earl_of_Mansfield_by_John_Singleton_Copley.jpg" alt="サマセット事件（1772年）を裁いた王座裁判所首席裁判官マンスフィールド卿。ジョン・シングルトン・コプリー画。" loading="lazy" />
+<figcaption>サマセット事件（1772年）を裁いた王座裁判所首席裁判官マンスフィールド卿。ジョン・シングルトン・コプリー画。<span class="credit">John Singleton Copley, <a href="https://commons.wikimedia.org/wiki/File:William_Murray,_1st_Earl_of_Mansfield_by_John_Singleton_Copley.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 植民地の奴隷法典
 
 植民地の奴隷立法は、その厳格さにおいて歴史的前例のない人種的動産奴隷制の制度を創出した。
@@ -165,9 +176,19 @@ Keith Bradleyの *Slaves and Masters in the Roman Empire*（1987年）および 
 
 **South Carolina Slave Code（1740年）：** ストーノの反乱（1739年）の後に制定された最も厳格な法典のひとつ。奴隷に読み書きの習得、集団での集合、金銭の獲得、書面による許可証なしの移動を禁止した。すべての黒人は反対の証明ができない限り奴隷であるという推定であった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Mus%C3%A9e_d%27histoire_de_Nantes_-_620_-_Code_noir%2C_ed._1767.jpg/1280px-Mus%C3%A9e_d%27histoire_de_Nantes_-_620_-_Code_noir%2C_ed._1767.jpg" alt="ナント歴史博物館に展示されたフランス黒人法典（1685年）の1767年版。" loading="lazy" />
+<figcaption>ナント歴史博物館に展示されたフランス黒人法典（1685年）の1767年版。<span class="credit">Koreller, <a href="https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_d%27histoire_de_Nantes_-_620_-_Code_noir,_ed._1767.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 廃止
 
 大英帝国および合衆国における奴隷制の廃止は段階的に進行した。Slave Trade Act 1807（大西洋奴隷取引の廃止）、Slavery Abolition Act 1833（大英帝国全体の奴隷の解放、移行期間と所有者への補償を伴う）、合衆国憲法修正第13条（1865年）。1833年の補償付き解放モデル――イギリス政府が奴隷所有者に2,000万ポンドを支払った――は、アメリカ南北戦争後の無補償の解放と鮮明な対照をなす。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/13th_Amendment_Pg1of1_AC.jpg/1280px-13th_Amendment_Pg1of1_AC.jpg" alt="米国で奴隷制を廃止した合衆国憲法修正第13条（1865年）。" loading="lazy" />
+<figcaption>米国で奴隷制を廃止した合衆国憲法修正第13条（1865年）。<span class="credit">National Archives of the United States, <a href="https://commons.wikimedia.org/wiki/File:13th_Amendment_Pg1of1_AC.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 歴史的意義と現代への遺産
 

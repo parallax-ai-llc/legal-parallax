@@ -4,7 +4,8 @@ name: "Right to Internet Access: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Digital Rights"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Internet_map_1024_-_transparent%2C_inverted.png"
+imageCredit: "The Opte Project, <a href=\"https://commons.wikimedia.org/wiki/File:Internet_map_1024_-_transparent,_inverted.png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.5\">CC BY 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_Internet_access"
 lastUpdated: "2026-03-16"
@@ -54,6 +55,11 @@ South Korea's approach to internet shutdowns is also notable. While no explicit 
 
 - **Constitutional Court, Decision 2012헌마191 (Internet Real-Name System, 2012):** The Court struck down the Internet Real-Name Verification System (인터넷 실명제), which required identity verification before posting on large platforms, as an unconstitutional restriction on freedom of expression. The decision affirmed that anonymous internet access is protected under Article 21.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="The Constitutional Court of Korea, which struck down the Internet real-name system in 2012." loading="lazy" />
+<figcaption>The Constitutional Court of Korea, which struck down the Internet real-name system in 2012.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 - **Constitutional Court, Decision 2018헌마730 (Internet Access Restriction, 2020):** The Court reviewed a case where a prisoner's internet access was completely denied. While upholding the restriction under the specific facts (security concerns), the Court recognized that internet access is "closely connected to the exercise of fundamental rights including freedom of expression, right to know, and right to education," signaling that blanket internet denial may be unconstitutional outside the prison context.
 
 - **Seoul Administrative Court, Digital Divide and Elderly Access (2023):** The court held that the government's transition to digital-only service delivery for certain social welfare benefits, without adequate accommodations for elderly citizens lacking internet access or digital literacy, violated the Framework Act on Intelligent Informatization Article 42's digital divide bridging obligation.
@@ -85,6 +91,11 @@ The United States treats internet access primarily as a commercial service rathe
 ### Notable Cases
 
 - **Packingham v. North Carolina (582 U.S. 98, 2017):** The Supreme Court struck down a North Carolina law prohibiting registered sex offenders from accessing social media, calling the internet "the modern public square" and stating that access to it is "important for speaking and listening" under the First Amendment. While not establishing a right to internet access per se, the decision recognized the internet's fundamental role in democratic participation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court, which decided Packingham v. North Carolina (2017)." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which decided Packingham v. North Carolina (2017).<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 - **Ohio Telecom Association v. FCC (6th Cir., 2025):** The Sixth Circuit vacated the FCC's 2024 reinstatement of net neutrality rules and Title II classification of broadband, holding that the FCC lacked authority to reclassify broadband without clear congressional authorization under the "major questions doctrine" established in West Virginia v. EPA (2022). This decision leaves broadband regulation in a state of legal uncertainty.
 
@@ -118,6 +129,11 @@ Germany also addresses internet access during emergencies through the Civil Prot
 
 - **BVerfG, Hartz IV Decision (1 BvL 1/09, 2010):** The Constitutional Court held that the human dignity guarantee in Article 1(1) GG, combined with the social state principle in Article 20(1), establishes a fundamental right to a dignified subsistence minimum that evolves with societal conditions. While the case predated the internet access right, subsequent academic commentary and government policy explicitly extend this principle to internet connectivity as an essential component of modern existence.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="The Federal Constitutional Court in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Constitutional Court in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 - **BVerfG, Computer Grundrecht (1 BvR 370/07, 2008):** The Court recognized a new fundamental right to the "confidentiality and integrity of information technology systems" (Grundrecht auf Gewährleistung der Vertraulichkeit und Integrität informationstechnischer Systeme). While focused on state surveillance, this decision implicitly affirmed the constitutional significance of digital infrastructure access.
 
 - **BSG, Internet Costs in Social Assistance (B 14 AS 6/18 R, 2020):** The Federal Social Court held that internet access costs are part of the standard benefit needs covered by SGB XII, confirming that welfare recipients have a legal entitlement to assistance covering internet connectivity.
@@ -147,6 +163,11 @@ Germany also addresses internet access during emergencies through the Civil Prot
 ### Key Case Law
 
 - **Yıldırım v. Turkey (ECtHR, 2012, App. No. 3111/10):** Found a violation of Article 10 where Turkey blocked all access to Google Sites based on a court order targeting a single page. The Court stated that "the Internet has now become one of the principal means by which individuals exercise their right to freedom of expression and information."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **Cengiz and Others v. Turkey (ECtHR, 2015, App. No. 48226/10):** Found a violation of Article 10 in the blanket blocking of YouTube in Turkey. The Court emphasized that YouTube had become "an important platform for exercising the freedom of expression" and that blanket blocking was disproportionate.
 

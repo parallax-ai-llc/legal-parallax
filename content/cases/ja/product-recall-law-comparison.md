@@ -4,7 +4,8 @@ name: "製品リコール：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["消費者保護", "製品安全", "規制法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg"
+imageCredit: "EmDee, <a href=\"https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Product_recall"
 lastUpdated: "2026-03-11"
@@ -185,6 +186,11 @@ GPSRは、消費者製品のリコール完了率の低さ（しばしば30%未�
 ### ECHRの側面
 
 ECHRは製品リコールを直接扱っていないが、第2条（生命に対する権利）および第8条（私生活）に基づく積極的義務の法理は、国家が危険な製品からの既知のリスクに対して保護する規制枠組みを維持することを要求している。Öneryıldız v. Turkey (2004)において、大法廷は、国家が第2条に基づき生命に対する権利への脅威に対する効果的な抑止を提供するよう設計された立法的・行政的枠組みを確立し適用する積極的義務を有すると判示し、これは製品安全規制にも及ぶ。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

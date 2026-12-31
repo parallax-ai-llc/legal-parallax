@@ -4,7 +4,8 @@ name: "상속법: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사"
 occupation: ["법제사", "비교법", "상속법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Wax_writing_tablet_with_part_of_a_Roman_will.jpg/1280px-Wax_writing_tablet_with_part_of_a_Roman_will.jpg"
+imageCredit: "Mx. Granger, <a href=\"https://commons.wikimedia.org/wiki/File:Wax_writing_tablet_with_part_of_a_Roman_will.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Inheritance"
 lastUpdated: "2026-03-16"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-16"
 **과부의 보호**: 과부는 남편의 유산에서 직접 상속하지 않았으나 혼인지참금(nudunnu)과 혼인 선물(terhatu)을 보유했다. 제171조는 남편이 아내에게 혼인 선물을 주지 않았다면 유산에서 아들의 지분을 받도록 규정한다. 과부는 생존 기간 동안 부부 주거에 거주할 수 있었으며(제172조), 이 권리는 후일의 과부 지참금(dower)과 유사하다.
 
 **노비 소생 자녀**: 제170-171조는 자유인과 노비 여성 사이에서 태어난 자녀의 상속권을 다룬다. 아버지가 생전에 그들을 인정했다면("나의 자녀들") 적자 아들과 균등하게 상속했다. 인정받지 못했다면 자유를 얻었으나 상속분은 받지 못했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="아들들 사이의 상속분과 딸의 지참금을 규율한 함무라비 법전 비석." loading="lazy" />
+<figcaption>아들들 사이의 상속분과 딸의 지참금을 규율한 함무라비 법전 비석.<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 입양과 유산 계획
 
@@ -171,6 +177,11 @@ Noel Coulson의 *Succession in the Muslim Family*(1971)가 필수적인 영어 �
 ### 유언법(1540)
 
 1540년 이전에는, 영국 보통법에서 자유보유 토지를 유언으로 처분할 수 없었다(비록 형평법에서 집행되는 용익권(uses)이 우회 수단을 제공했지만). 헨리 8세의 유언법(32 Hen. VIII, c. 1)은 자유사회보유(socage tenure)로 보유한 토지와 기사 봉사(knight service)로 보유한 토지의 3분의 2를 유증하는 것을 허용하여, 마침내 부동산에 대한 유언 권한을 부여했다. 1660년의 봉건적 보유 폐지법(Tenures Abolition Act)은 기사 봉사를 자유 공통 사회보유로 전환하여, 모든 토지를 유증 가능하게 함으로써 이 과정을 완성했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Henry_VIII_of_England%2C_by_Hans_Holbein_the_Younger.jpg/1280px-Henry_VIII_of_England%2C_by_Hans_Holbein_the_Younger.jpg" alt="유언으로 토지를 처분할 수 있게 한 유언법(1540)이 제정된 헨리 8세. 한스 홀바인(子) 원작." loading="lazy" />
+<figcaption>유언으로 토지를 처분할 수 있게 한 유언법(1540)이 제정된 헨리 8세. 한스 홀바인(子) 원작.<span class="credit">Hans Holbein the Younger, <a href="https://commons.wikimedia.org/wiki/File:Henry_VIII_of_England,_by_Hans_Holbein_the_Younger.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 동산 분배법(1670)
 

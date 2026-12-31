@@ -4,7 +4,8 @@ name: "이중처벌금지: 관할권 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사소송법", "헌법", "인권"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_3.jpg/1280px-Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_3.jpg"
+imageCredit: "Killarnee, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_3.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Double_jeopardy"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-11"
 
 - **헌법재판소 결정 94헌가12 (1994):** 헌법 제13조 제1항의 이중처벌금지 조항은 판결이 확정된 후에만 적용되며, 항소 절차는 새로운 소추가 아닌 원래 재판의 연속을 구성한다고 확인하였다.
 - **대법원 판결 2009도14407 (2010):** 피고인에게 유리한 새로운 증거를 근거로 한 확정 유죄판결에 대한 재심(再審)은 피고인의 이익을 위해 작동하므로 일사부재리를 위반하지 않는다고 명확히 하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="서울 종로구 재동의 헌법재판소" loading="lazy" />
+<figcaption>서울 종로구 재동의 헌법재판소<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## 미국
 
@@ -117,6 +123,11 @@ lastUpdated: "2026-03-11"
 | *Gamble v. United States* | 2019 | 이중 주권 원칙 재확인 (7대 2) |
 | *Denezpi v. United States* | 2022 | 이중 주권을 부족 법원 절차까지 확장 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Gamble v. United States(2019)에서 이중주권 법리를 재확인한 미국 연방대법원" loading="lazy" />
+<figcaption>Gamble v. United States(2019)에서 이중주권 법리를 재확인한 미국 연방대법원<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법률 체계
@@ -145,6 +156,11 @@ lastUpdated: "2026-03-11"
 - 이 조항은 이중처벌금지와 소급금지 원칙을 모두 위반하였다
 
 이 판결은 독일의 일사부재리 보호가 가장 중대한 범죄에 대해서도 예외를 허용하지 않는 세계에서 가장 절대적인 것 중 하나임을 재확인하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2023년 살인죄 무죄 확정 후 재심을 허용한 법률을 위헌으로 결정한 독일 연방헌법재판소" loading="lazy" />
+<figcaption>2023년 살인죄 무죄 확정 후 재심을 허용한 법률을 위헌으로 결정한 독일 연방헌법재판소<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 재심(Wiederaufnahme)
 
@@ -209,6 +225,11 @@ lastUpdated: "2026-03-11"
 
 대재판부는 "최종" 결정의 의미를 명확히 하여, 결정은 취소불가능한 때, 즉 더 이상 통상적 구제수단이 없을 때 최종이 된다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="스트라스부르 유럽인권재판소의 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### EU 기본권헌장: 제50조
 
 **EU 헌장 제50조**는 다음과 같이 규정한다.
@@ -226,6 +247,11 @@ lastUpdated: "2026-03-11"
 
 - **Menci (C-524/15, 2018):** 동일 회원국 내에서의 병행적 형사 및 행정 세금 절차는 그 권리 제한이 비례적이고 진정으로 보완적 목적을 반영하는 경우 EU 헌장 제50조와 양립할 수 있다.
 - **Spasic (C-129/14, 2014):** CISA 제54조의 집행 조건(형이 집행되었거나 현재 집행 중일 것을 요구)은 EU 헌장 제50조와 양립한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소<span class="credit">Cédric Puisney from Brussels, Belgium, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

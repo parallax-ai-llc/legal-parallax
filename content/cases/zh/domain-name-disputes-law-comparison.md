@@ -4,7 +4,8 @@ name: "域名争议：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["科技法", "知识产权", "互联网治理"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/WIPO_Headquarters_in_Autumn.jpg/1280px-WIPO_Headquarters_in_Autumn.jpg"
+imageCredit: "Emmanuel Berrod, <a href=\"https://commons.wikimedia.org/wiki/File:WIPO_Headquarters_in_Autumn.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Domain_name_dispute"
 lastUpdated: "2026-03-11"
@@ -111,9 +112,19 @@ UDRP仍被美国商标持有人广泛用于gTLD争议，提供比联邦诉讼更
 
 **ambiente.de（BGH, 2005年5月19日判决, I ZR 269/02）：** BGH处理了通用词汇作为域名与同一词汇的商标之间的冲突，认定在域名用于其通用含义时，通用域名不固然侵犯商标权。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="以shell.de案判决（2001年）确立姓名域名争议规则的德国联邦最高法院" loading="lazy" />
+<figcaption>以shell.de案判决（2001年）确立姓名域名争议规则的德国联邦最高法院<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### DENIC与.de域名
 
 DENIC eG是.de国家代码顶级域名的注册机构，通过其条款和条件运作争议解决程序。与ICANN的UDRP不同，DENIC的程序不是完整的行政裁决；DENIC在收到法院命令后将暂停域名。因此，.de域名争议主要通过德国法院解决。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Denic_Frankfurt.jpg/1280px-Denic_Frankfurt.jpg" alt="位于法兰克福的.de域名注册管理机构DENIC" loading="lazy" />
+<figcaption>位于法兰克福的.de域名注册管理机构DENIC<span class="credit">Joho345, <a href="https://commons.wikimedia.org/wiki/File:Denic_Frankfurt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 欧洲人权法院与欧盟
 
@@ -132,6 +143,11 @@ UDRP由ICANN于1999年8月26日通过并于1999年12月1日实施，是解决涉
 
 **统计数据：** 截至2025年，仅WIPO就受理了超过65,000件UDRP案件，涉及超过120,000个域名。投诉人在已裁决案件中的胜诉率约为85%。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/ICANN_Headquarters.jpg/1280px-ICANN_Headquarters.jpg" alt="1999年通过《统一域名争议解决政策》（UDRP）的ICANN洛杉矶总部" loading="lazy" />
+<figcaption>1999年通过《统一域名争议解决政策》（UDRP）的ICANN洛杉矶总部<span class="credit">Coolcaesar, <a href="https://commons.wikimedia.org/wiki/File:ICANN_Headquarters.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### WIPO第二次互联网域名进程
 
 WIPO第二次互联网域名进程（2001年）审视了商标以外的域名问题，包括个人姓名、地理标志、国际非专有名称（INN，用于药物）以及国际组织名称。虽然其建议尚未被ICANN完全采纳，但已影响了国家代码顶级域名争议解决政策和国家立法。
@@ -139,6 +155,11 @@ WIPO第二次互联网域名进程（2001年）审视了商标以外的域名问
 ### 欧盟商标法规与域名
 
 《欧盟商标条例》（Regulation (EU) 2017/1001）赋予欧盟商标持有人在所有成员国可强制执行的权利，包括针对域名注册。由EURID根据Regulation (EU) 2019/517管理的.eu顶级域名拥有基于UDRP模式的替代争议解决程序，由捷克仲裁法院管理。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg" alt="位于卢森堡的欧盟法院" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧洲人权法院
 

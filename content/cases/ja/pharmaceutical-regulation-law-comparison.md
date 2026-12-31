@@ -4,7 +4,8 @@ name: "医薬品規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["医療法", "医薬品安全", "公衆衛生"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/FDA_Bldg_1_-_Exterior_With_Circle_%285161374950%29.jpg/1280px-FDA_Bldg_1_-_Exterior_With_Circle_%285161374950%29.jpg"
+imageCredit: "The U.S. Food and Drug Administration, <a href=\"https://commons.wikimedia.org/wiki/File:FDA_Bldg_1_-_Exterior_With_Circle_(5161374950).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pharmaceutical_industry"
 lastUpdated: "2026-03-11"
@@ -110,6 +111,11 @@ FDAの市販後調査制度には、MedWatch（副作用報告）、既知の重
 - **相互承認手続き（MRP）：** 既存の国内承認を他の加盟国に拡大する場合。
 - **国内手続き：** ドイツ国内のみで販売される製品の場合。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bonn-Bundesinstitut_f%C3%BCr_Arzneimittel_u._Medizinprodukte.jpg/1280px-Bonn-Bundesinstitut_f%C3%BCr_Arzneimittel_u._Medizinprodukte.jpg" alt="ボンのドイツ連邦医薬品医療機器研究所(BfArM)。" loading="lazy" />
+<figcaption>ボンのドイツ連邦医薬品医療機器研究所(BfArM)。<span class="credit">Wolkenkratzer, <a href="https://commons.wikimedia.org/wiki/File:Bonn-Bundesinstitut_f%C3%BCr_Arzneimittel_u._Medizinprodukte.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### AMNOGと早期便益評価
 
 薬剤市場再編法（Arzneimittelmarktneuordnungsgesetz, AMNOG、2011年）はドイツ独自の薬価設定枠組みを導入した：
@@ -139,6 +145,11 @@ FDAの市販後調査制度には、MedWatch（副作用報告）、既知の重
 
 **規則(EC) No 726/2004：** EMAおよび中央集権的販売承認手続きを設立する。中央集権的手続きはバイオテクノロジー製品、希少医薬品、およびHIV/AIDS、がん、神経変性疾患、糖尿病に対する医薬品について義務的である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Vivaldigebouw_2019.10.24_%281%29.jpg/1280px-Vivaldigebouw_2019.10.24_%281%29.jpg" alt="アムステルダムの欧州医薬品庁(EMA)本部。" loading="lazy" />
+<figcaption>アムステルダムの欧州医薬品庁(EMA)本部。<span class="credit">Ceescamel, <a href="https://commons.wikimedia.org/wiki/File:Vivaldigebouw_2019.10.24_(1).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **指令2001/83/EC：** ヒト用医薬品に関するEUコードを確立し、国内および分散型承認手続き、ラベル表示、ファーマコビジランスおよび広告を対象としている。
 
 ### 2023年医薬品法制改革
@@ -157,6 +168,11 @@ EudraVigilanceは、医薬品の副作用が疑われる症例に関する情報
 ### 欧州人権裁判所
 
 **Hristozov and Others v. Bulgaria (2012)：** 裁判所は末期患者の未承認医薬品へのアクセスを扱い、第2条または第8条の違反を認めず、医薬品規制における国家の広い評価の余地を認めた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Duarte Agostinho and Others v. Portugal and 32 Other States (2024)：** 主に気候変動の事案であるが、大法廷が第8条に基づく健康への影響を考慮したことは、特に医薬品製造の環境衛生への影響に関して、医薬品規制に対するより広範な示唆を有する。
 

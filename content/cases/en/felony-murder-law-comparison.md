@@ -4,7 +4,8 @@ name: "Felony Murder Rule: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Homicide Law", "Constitutional Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Central_Criminal_Court%2C_Old_Bailey_-_geograph.org.uk_-_2503473.jpg"
+imageCredit: "Stephen Richards, <a href=\"https://commons.wikimedia.org/wiki/File:Central_Criminal_Court,_Old_Bailey_-_geograph.org.uk_-_2503473.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Felony_murder_rule"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ South Korea addresses deaths during felonies through result-qualified offenses (
 | Article 301-2 (강간살인) | Rape | Intentional killing | Death or life imprisonment |
 | Article 259 (상해치사) | Assault causing injury | Death | 3+ years imprisonment |
 | Article 277 (중체포·중감금치사) | Unlawful arrest/confinement (aggravated) | Death | 3+ years imprisonment |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho-dong, Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-dong, Seoul<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Mental State Requirement
 
@@ -98,6 +104,11 @@ Courts have developed several doctrines to limit the felony murder rule's reach:
 
 The most significant felony murder reform in American history occurred in California:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/California_State_Capitol%2C_June_2019.jpg/1280px-California_State_Capitol%2C_June_2019.jpg" alt="The California State Capitol in Sacramento, where SB 1437 (2018) narrowed the felony murder rule" loading="lazy" />
+<figcaption>The California State Capitol in Sacramento, where SB 1437 (2018) narrowed the felony murder rule<span class="credit">Frank Schulenburg, <a href="https://commons.wikimedia.org/wiki/File:California_State_Capitol,_June_2019.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **SB 1437 (2018):** Amended California Penal Code Sections 188 and 189 to require that a felony murder defendant either: (1) was the actual killer; (2) was not the actual killer but acted with intent to kill, aided, abetted, counseled, commanded, induced, solicited, requested, or assisted the actual killer; or (3) was a "major participant" in the underlying felony and acted with "reckless indifference to human life."
 
 **SB 775 (2021):** Expanded the resentencing provisions of SB 1437 to cover attempted murder convictions based on the natural and probable consequences doctrine.
@@ -113,6 +124,11 @@ The most significant felony murder reform in American history occurred in Califo
 | Enmund v. Florida, 458 U.S. 782 | 1982 | Death penalty unconstitutional for felony murder without intent to kill or major participation |
 | Tison v. Arizona, 481 U.S. 137 | 1987 | Death penalty permissible for major participant with reckless indifference |
 | People v. Banks, 61 Cal. 4th 788 | 2015 | Multi-factor test for "major participant" |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The United States Supreme Court Building in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## Germany
 
@@ -146,6 +162,11 @@ German law addresses deaths during felonies through specific result-qualified pr
 
 **BVerfG, Decision of March 14, 1972 (2 BvR 41/71):** The Federal Constitutional Court established that criminal penalties must be proportionate to the offender's personal guilt, derived from the principle of human dignity (Article 1 GG) in conjunction with the Rechtsstaatsprinzip (rule of law, Article 20 GG). This constitutional framework precludes the imposition of murder liability without proof of a culpable mental state regarding the death.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Academic Critique
 
 German legal scholars have been particularly critical of the felony murder rule. Professor Claus Roxin described it as a "relic of archaic strict liability" incompatible with modern principles of culpability. Professor Hans-Heinrich Jescheck similarly characterized the doctrine as violating the fundamental requirement that punishment correspond to individual guilt.
@@ -155,6 +176,11 @@ German legal scholars have been particularly critical of the felony murder rule.
 ### European Court of Human Rights
 
 The ECHR has not directly ruled on the felony murder doctrine, but several Convention principles bear directly on its compatibility:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 7 -- Legality Principle:** The Court's Article 7 jurisprudence requires that criminal offenses and penalties be clearly defined and foreseeable. The felony murder rule's imputation of murder intent from an unrelated felony raises questions about whether the resulting conviction for murder is "foreseeable" within the meaning of Article 7.
 

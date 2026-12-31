@@ -4,7 +4,8 @@ name: "Dark Patterns Regulation: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Consumer Protection"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Federal_Trade_Commission_Building.jpg/1280px-Federal_Trade_Commission_Building.jpg"
+imageCredit: "Carol M. Highsmith, <a href=\"https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dark_pattern"
 lastUpdated: "2026-03-16"
@@ -52,6 +53,11 @@ A distinctive feature of South Korea's framework is the emphasis on subscription
 - **KCC v. Naver (2024):** The KCC imposed corrective orders on Naver for manipulative cookie consent banners on its search portal that used asymmetric button design (bright green "Accept All" button versus small grey "Manage Settings" text link) and pre-selected non-essential cookies, violating PIPA consent requirements.
 
 - **PIPC Administrative Action against Kakao (2023):** The PIPC fined Kakao KRW 150 million for bundling consent for targeted advertising with consent for core messaging service functionality, constituting a "forced action" dark pattern under PIPA Article 15.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="The Korea Fair Trade Commission, which has sanctioned deceptive subscription and cancellation designs" loading="lazy" />
+<figcaption>The Korea Fair Trade Commission, which has sanctioned deceptive subscription and cancellation designs<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## United States
 
@@ -119,6 +125,11 @@ The German approach is also notable for the integration of data protection enfor
 
 - **LDI NRW v. Various E-Commerce Operators (2024):** The North Rhine-Westphalia State Commissioner for Data Protection and Freedom of Information issued administrative orders against 15 major e-commerce platforms operating in Germany for deceptive cookie consent interfaces that used dark patterns including asymmetric design, emotional language favoring acceptance, and deliberately confusing toggle states.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/141019_Kammergericht_Berlin.jpg/1280px-141019_Kammergericht_Berlin.jpg" alt="The Kammergericht, Berlin's higher regional court, which ruled on Google's consent design in a case brought by the Federation of German Consumer Organisations (vzbv)" loading="lazy" />
+<figcaption>The Kammergericht, Berlin's higher regional court, which ruled on Google's consent design in a case brought by the Federation of German Consumer Organisations (vzbv)<span class="credit">Ansgar Koreng, <a href="https://commons.wikimedia.org/wiki/File:141019_Kammergericht_Berlin.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ## ECHR / EU Framework
 
 ### Convention Articles
@@ -142,6 +153,11 @@ The EU has developed the most comprehensive dark patterns regulatory framework g
 - **Consumer Rights Directive (2011/83/EU, as amended by Omnibus Directive 2019/2161):** Article 6a prohibits "dual quality" deception and hidden charges. Article 22 requires explicit consent (not default opt-in) for any additional payments beyond the main contractual obligation. The amendment by Directive (EU) 2019/2161 (the "Omnibus Directive") strengthened penalties for cross-border infringement to at least 4% of annual turnover.
 
 - **Unfair Commercial Practices Directive (2005/29/EC, UCPD):** Annex I contains a "blacklist" of 31 commercial practices considered unfair in all circumstances, several of which directly address dark patterns: No. 7 (false time-limited offers), No. 20 (describing a product as "free" when it is not), No. 26 (persistent and unwanted solicitations). The European Commission's 2021 Guidance on the interpretation of the UCPD specifically addresses digital dark patterns.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="The European Parliament in Strasbourg, where the Digital Services Act and its ban on dark patterns were adopted" loading="lazy" />
+<figcaption>The European Parliament in Strasbourg, where the Digital Services Act and its ban on dark patterns were adopted<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Key Case Law
 

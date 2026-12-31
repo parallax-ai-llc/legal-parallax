@@ -4,7 +4,8 @@ name: "직장 내 성희롱: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["노동법", "성평등", "인권"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/-MeToo_Vs_Kavanaugh_%2843163923660%29.jpg/1280px--MeToo_Vs_Kavanaugh_%2843163923660%29.jpg"
+imageCredit: "Mobilus In Mobili, <a href=\"https://commons.wikimedia.org/wiki/File:-MeToo_Vs_Kavanaugh_(43163923660).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sexual_harassment"
 lastUpdated: "2026-03-11"
@@ -89,6 +90,11 @@ EEOC의 1980년 성희롱 지침(29 CFR Section 1604.11)은 소송 가능한 성
 | Faragher v. City of Boca Raton, 524 U.S. 775 | 1998 | 상급자 성희롱에 대한 사용자 대위 책임; 적극적 항변 가능 |
 | Burlington Industries v. Ellerth, 524 U.S. 742 | 1998 | Faragher와 동일; 항변 요건으로 사용자의 반성희롱 정책 존재 및 피해자의 불합리한 미활용 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/United_States_Supreme_Court_Building_Front_Door_photo_Don_Ramey_Logan.jpg/1280px-United_States_Supreme_Court_Building_Front_Door_photo_Don_Ramey_Logan.jpg" alt="미국 연방대법원 청사" loading="lazy" />
+<figcaption>Meritor Savings Bank v. Vinson(1986)에서 성희롱을 민권법 제7편상의 성차별로 인정한 미국 연방대법원.<span class="credit">Don Ramey Logan, <a href="https://commons.wikimedia.org/wiki/File:United_States_Supreme_Court_Building_Front_Door_photo_Don_Ramey_Logan.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Faragher/Ellerth 적극적 항변
 
 감독자의 성희롱이 유형적 고용 조치(채용, 해고, 강등, 전배)로 귀결되지 않은 경우, 사용자는 두 가지 요소를 입증함으로써 책임을 회피할 수 있다: (1) 사용자가 성희롱 행위를 예방하고 신속히 시정하기 위해 합리적인 주의를 기울였으며, (2) 피해 근로자가 사용자가 제공한 예방적 또는 시정적 기회를 불합리하게 활용하지 않았다는 것이다. 이 항변은 성희롱이 유형적 고용 조치로 귀결된 경우에는 적용되지 않는다.
@@ -129,6 +135,11 @@ EEOC의 1980년 성희롱 지침(29 CFR Section 1604.11)은 소송 가능한 성
 
 2015/2016 쾰른 신년전야에 1,200명 이상의 피해자가 보고된 대규모 성폭행 및 강도 사건은 성희롱과 성폭행에 관한 독일 형사법의 중대한 공백을 노출시켰다. 이후 2016년 성범죄법 개혁("Nein heißt Nein" 또는 "아니오는 아니오를 의미한다" 개혁)은 형법 제177조를 동의 기반 모델로 개정하고, 성희롱을 구체적으로 대상으로 하는 새로운 제184i조를 도입하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Domplatte_und_K%C3%B6lner_Hauptbahnhof.jpg/1280px-Domplatte_und_K%C3%B6lner_Hauptbahnhof.jpg" alt="쾰른 대성당 광장과 쾰른 중앙역" loading="lazy" />
+<figcaption>2015/16년 새해 전야 집단 성폭력 사건이 일어난 쾰른 대성당과 중앙역 사이의 광장.<span class="credit">Toscana 2016, <a href="https://commons.wikimedia.org/wiki/File:Domplatte_und_K%C3%B6lner_Hauptbahnhof.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 구제수단
 
 AGG 제15조 제1항은 물질적 손해배상(과실 요건 있음)을 규정하고, 제15조 제2항은 채용 차별 사건에서 3개월분 급여를 초과하지 않는 비물질적 손해배상을 규정한다. 성희롱에 대해 이용 가능한 손해배상은 채용 차별에 적용되는 3개월 상한의 적용을 받지 않으나, 독일 법원은 전통적으로 미국 기준에 비해 비교적 소액을 인정해 왔다.
@@ -151,6 +162,11 @@ AGG 제15조 제1항은 물질적 손해배상(과실 요건 있음)을 규정�
 - 예방, 보호, 집행, 구제를 포함하는 포괄적 접근법 요구
 
 2025년 현재 46개국이 제190호 협약을 비준하였다. 독일은 2023년 6월에 비준하였다. 한국과 미국은 비준하지 않았다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ILO_Geneva.JPG/1280px-ILO_Geneva.JPG" alt="제네바의 국제노동기구(ILO) 본부" loading="lazy" />
+<figcaption>2019년 6월 폭력과 괴롭힘 협약(제190호)을 채택한 제네바의 국제노동기구(ILO).<span class="credit">BiiJii, <a href="https://commons.wikimedia.org/wiki/File:ILO_Geneva.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### ECHR
 

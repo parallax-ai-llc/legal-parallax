@@ -4,7 +4,8 @@ name: "상소 절차: 비교법적 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "상소 실무"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg"
+imageCredit: "颐园居, <a href=\"https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Appeal"
 lastUpdated: "2026-03-16"
@@ -34,6 +35,11 @@ Appellate procedure -- the mechanisms by which parties challenge judicial decisi
 
 South Korea's appellate system operates through a three-tier court structure with distinct civil and criminal appellate tracks, supplemented by the Constitutional Court's jurisdiction over constitutional complaints.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초구에 있는 대법원." loading="lazy" />
+<figcaption>서울 서초구에 있는 대법원.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### First Appeal (항소) -- Civil
 
 **Articles 390-410 of the Civil Procedure Act** govern appeals from District Courts to High Courts:
@@ -46,6 +52,11 @@ South Korea's appellate system operates through a three-tier court structure wit
 ### First Appeal (항소) -- Criminal
 
 **Articles 358-372 of the Criminal Procedure Act:**
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="서울 종로구에 있는 대한민국 헌법재판소." loading="lazy" />
+<figcaption>서울 종로구에 있는 대한민국 헌법재판소.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 - **Article 358 (Right of Appeal):** The defendant, prosecutor, or both may appeal from a first-instance criminal judgment.
 - **Article 361 (Time for Filing):** The notice of appeal must be filed within 7 days of the pronouncement of the judgment.
@@ -152,6 +163,11 @@ Standards of review determine the degree of deference the appellate court gives 
 
 Germany's appellate system provides comprehensive multi-tier review through Berufung (full appeal), Revision (legal review), Beschwerde (complaint), and the Verfassungsbeschwerde (constitutional complaint).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="카를스루에에 있는 독일 최고 민·형사 법원인 연방대법원(BGH)." loading="lazy" />
+<figcaption>카를스루에에 있는 독일 최고 민·형사 법원인 연방대법원(BGH).<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Berufung (Full Appeal) -- Civil Proceedings
 
 **Sections 511-541 ZPO** govern the first appeal in civil matters:
@@ -216,6 +232,11 @@ The Verfassungsbeschwerde is a unique feature of German constitutional law, enab
 ### ECHR and the Right to Appeal
 
 The ECHR does not guarantee an absolute right to appeal in civil matters. However, when appellate proceedings exist, Article 6 fair trial guarantees apply.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크에 있는 유럽연합 사법재판소." loading="lazy" />
+<figcaption>룩셈부르크에 있는 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 2 of Protocol 7 (Criminal Appeals):** "Everyone convicted of a criminal offence by a tribunal shall have the right to have his conviction or sentence reviewed by a higher tribunal." The exercise of this right may be subject to exceptions for minor offences or cases where the person was tried in the first instance by the highest tribunal or was convicted following an appeal against acquittal.
 

@@ -4,7 +4,8 @@ name: "Plastic Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Environmental Law", "Consumer Protection", "Waste Management"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Plastic_Pollution_in_Ghana.jpg/1280px-Plastic_Pollution_in_Ghana.jpg"
+imageCredit: "Muntaka Chasant, <a href=\"https://commons.wikimedia.org/wiki/File:Plastic_Pollution_in_Ghana.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Plastic_pollution"
 lastUpdated: "2026-03-11"
@@ -113,6 +114,11 @@ Germany pioneered packaging EPR with the Verpackungsverordnung (1991), establish
 
 Germany operates one of the most extensive deposit-return systems globally:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Bottle_reverse_vending_machines_at_the_Lidl%2C_Bunde_%282019%29.jpg/1280px-Bottle_reverse_vending_machines_at_the_Lidl%2C_Bunde_%282019%29.jpg" alt="Reverse vending machines for returning deposit (Pfand) bottles at a German supermarket." loading="lazy" />
+<figcaption>Reverse vending machines for returning deposit (Pfand) bottles at a German supermarket.<span class="credit">Donald Trung Quoc Don, <a href="https://commons.wikimedia.org/wiki/File:Bottle_reverse_vending_machines_at_the_Lidl,_Bunde_(2019).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 | Container Type | Deposit Amount |
 |---------------|---------------|
 | Single-use PET bottles | EUR 0.25 |
@@ -140,6 +146,11 @@ Germany banned lightweight plastic carrier bags (thickness 15-50 micrometers) fr
 ### Single-Use Plastics Directive (2019/904)
 
 The SUP Directive addresses the 10 single-use plastic items most commonly found on European beaches:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission." loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission.<span class="credit">EmDee, <a href="https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 | Measure | Products |
 |---------|----------|

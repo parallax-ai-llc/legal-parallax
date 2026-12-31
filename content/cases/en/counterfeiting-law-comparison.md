@@ -4,7 +4,8 @@ name: "Counterfeiting: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Financial Crime", "Currency Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg/1280px-Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg"
+imageCredit: "DXR, <a href=\"https://commons.wikimedia.org/wiki/File:Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Counterfeit"
 lastUpdated: "2026-03-11"
@@ -98,6 +99,11 @@ The Secret Service was established in 1865 specifically to combat counterfeiting
 
 **Fox v. State of Ohio, 46 U.S. 410 (1847):** One of the earliest Supreme Court cases addressing counterfeiting, Fox established that both federal and state governments may prosecute counterfeiting offenses arising from the same act without violating the Double Jeopardy Clause. The defendant had been convicted by Ohio courts for passing a counterfeit silver dollar. The Supreme Court held that the state prosecution for the fraud committed upon the individual victim was distinct from the federal offense against the national currency system, establishing the dual sovereignty doctrine in the counterfeiting context.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>In Fox v. State of Ohio (1847) the U.S. Supreme Court held that both federal and state governments may punish counterfeiting-related conduct.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Operation Smoking Dragon and Operation Royal Charm (2002-2005):** These two parallel undercover operations, conducted by federal agents in New Jersey and California, targeted members of Chinese Triad criminal syndicates trafficking in superdollars -- counterfeit $100 bills of extraordinary quality believed to originate from North Korea. The operations resulted in the arrest of at least 87 individuals and the seizure of approximately $4.5 million in counterfeit currency. The cases demonstrated the intersection of counterfeiting with organized crime and national security concerns.
 
 **Anatasios Arnaouti (2005):** Although prosecuted in Manchester, England, this case involved significant U.S. Secret Service cooperation. Arnaouti led a forgery operation that produced approximately $35 million in counterfeit U.S. $100 bills and 2.5 million GBP in counterfeit 10 pound notes over 18 months. He was sentenced to eight years' imprisonment. The case illustrated the extraterritorial reach of U.S. counterfeiting enforcement through international cooperation agreements.
@@ -142,6 +148,11 @@ In less serious cases under subsection (1), the penalty is imprisonment from thr
 
 The Bundeskriminalamt (BKA -- Federal Criminal Police Office) serves as Germany's central authority for counterfeiting investigations and coordinates with Europol's European Counterfeit Currency Centre. The Deutsche Bundesbank operates the National Analysis Centre for the examination and classification of counterfeit euro banknotes, as required by EU Regulation 1338/2001.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Bka-wiesbaden-w1.jpg/1280px-Bka-wiesbaden-w1.jpg" alt="Aerial view of the Federal Criminal Police Office (Bundeskriminalamt) in Wiesbaden" loading="lazy" />
+<figcaption>The Bundeskriminalamt in Wiesbaden is Germany's central authority for counterfeiting investigations and works with Europol's European Counterfeit Currency Centre.<span class="credit">Wo st 01 (There are 682 Pictures in my Category ) See also Toolserver, <a href="https://commons.wikimedia.org/wiki/File:Bka-wiesbaden-w1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 In the first half of 2024, approximately 38,600 counterfeit euro banknotes were detected in Germany with a nominal value of approximately 2.4 million euros -- a 29% increase over the second half of 2023, though still historically low relative to the volume of genuine currency in circulation.
 
 ### Landmark Cases
@@ -184,6 +195,11 @@ While the ECHR does not contain provisions specifically addressing counterfeitin
 ### Europol and Institutional Enforcement
 
 Europol operates the European Counterfeit Currency Centre, which serves as the central EU hub for strategic and operational analysis of euro counterfeiting. In 2024, the European Central Bank reported that the number of counterfeit euro banknotes remained historically low, with approximately 467,000 counterfeit notes withdrawn from circulation EU-wide -- a figure representing a negligible fraction of the approximately 30 billion genuine banknotes in circulation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/38/Europol_Headquarters%2C_The_Hague%2C_Netherlands_-_20100609.jpg" alt="Europol headquarters in The Hague" loading="lazy" />
+<figcaption>Europol's European Counterfeit Currency Centre in The Hague is the EU hub for analysing euro counterfeiting; about 467,000 counterfeit euro notes were withdrawn in 2024.<span class="credit">Pikachu., <a href="https://commons.wikimedia.org/wiki/File:Europol_Headquarters,_The_Hague,_Netherlands_-_20100609.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Landmark Cases and Developments
 

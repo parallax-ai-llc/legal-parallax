@@ -4,7 +4,8 @@ name: "보험사기: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["형법", "보험법", "금융범죄"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Verkehrsunfall1.jpg/500px-Verkehrsunfall1.jpg"
+imageCredit: "Stefan Lampert, <a href=\"https://commons.wikimedia.org/wiki/File:Verkehrsunfall1.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Insurance_fraud"
 lastUpdated: "2026-03-11"
@@ -117,6 +118,11 @@ lastUpdated: "2026-03-11"
 
 미국 법무부, FBI, 보건복지부 감찰실이 연방 보험사기법을 공동으로 집행한다. 연례 의료사기 및 남용 통제 프로그램은 수십억 달러를 회수하였으며 -- 2023 회계연도에만 $22억 이상을 회수하였다. 주 차원의 집행은 주 검찰총장 및 전담 보험사기 수사국에 의해 수행된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1280px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg" alt="FBI 본부 J. 에드거 후버 빌딩" loading="lazy" />
+<figcaption>워싱턴 D.C.의 FBI 본부. FBI는 법무부, 보건복지부 감찰관실(HHS-OIG)과 함께 연방 보험·의료 사기 법률을 집행한다.<span class="credit">ajay_suresh, <a href="https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -208,6 +214,11 @@ ECHR은 보험사기를 직접 다루지 않으나, 그 조항은 유럽평의�
 - **OLAF (유럽부정방지사무소):** EU 기관 내의 사기, 부패 및 중대한 비위를 조사하고 EU 예산에 영향을 미치는 사기에 대하여 각국 당국과 조율한다.
 - **EPPO (유럽검찰청):** Regulation (EU) 2017/1939에 의해 설립된 EPPO는 참여 회원국에서 사기를 포함한 EU 재정적 이익에 대한 범죄를 수사하고 기소할 권한을 가진다.
 - **EIOPA (유럽보험연금감독청):** 주로 규제 기관이지만, EIOPA는 회원국 전역의 감독 활동을 조율하고 보험 부문의 건전성에 관한 경고, 권고 및 지침을 발할 수 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg" alt="헤이그의 유로폴 본부" loading="lazy" />
+<figcaption>사기를 포함한 중대·조직범죄에 대한 EU 법집행 협력 기관인 헤이그의 유로폴 본부.<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_931.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 사기 기소에 관련된 획기적 ECHR 판례법
 

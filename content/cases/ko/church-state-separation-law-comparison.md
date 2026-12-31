@@ -4,7 +4,8 @@ name: "정교분리: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["종교법", "헌법", "인권"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/National_Archives_of_the_United_States_-_Bill_of_Rights.jpg/1280px-National_Archives_of_the_United_States_-_Bill_of_Rights.jpg"
+imageCredit: "Runner1928, <a href=\"https://commons.wikimedia.org/wiki/File:National_Archives_of_the_United_States_-_Bill_of_Rights.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Separation_of_church_and_state"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 
 한국의 정교분리 체계는 헌법(대한민국 헌법) 제20조에 뿌리를 두며, 두 가지 근본적 보장을 제공한다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Myeongdong_Cathedral_2.jpg/1280px-Myeongdong_Cathedral_2.jpg" alt="서울의 명동성당" loading="lazy" />
+<figcaption>헌법 제20조는 종교의 자유를 보장하고 국교를 인정하지 않으며, 가톨릭·개신교·불교 등이 공존하는 다종교 사회의 틀을 이룬다.<span class="credit">kallerna, <a href="https://commons.wikimedia.org/wiki/File:Myeongdong_Cathedral_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **제20조 제1항(종교의 자유):** "모든 국민은 종교의 자유를 가진다." 이 규정은 종교적 신앙을 가질 자유, 예배, 의식, 실천, 교육을 통해 종교를 표현할 자유, 그리고 어떤 종교도 갖거나 실천하지 않을 자유를 포함한다.
 
 **제20조 제2항(정교분리):** "국교는 인정되지 아니하며, 종교와 정치는 분리된다." (국교는 인정되지 아니하며, 종교와 정치는 분리된다.) 이 규정은 국교의 설립을 명시적으로 금지하고 종교적 권위와 정부 권위의 제도적 분리를 명령한다.
@@ -41,6 +47,11 @@ lastUpdated: "2026-03-11"
 ### 헌법재판소 판례
 
 **헌법재판소 2010헌바430 결정(2013) -- 불교 군목 사건:** 헌법재판소는 불교, 개신교, 가톨릭 군목을 군 장교로 임명하는 것을 포함한 군목 제도를 합헌으로 판단하며, 이 제도가 민간 종교 시설에 대한 접근이 제한되는 군 복무자의 종교의 자유를 보호하는 정당한 목적에 부합한다고 판결하였다. 법원은 비례성 분석을 적용하여, 복수 종교의 군목이 임명되므로 이 제도가 특정 종교에 대한 국가 지지에 해당하지 않는다고 판단하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="서울의 헌법재판소 청사" loading="lazy" />
+<figcaption>헌법재판소는 2010헌바430 결정(2013)에서 여러 종교의 군종장교 제도를 합헌으로 판단했다.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **헌법재판소 2001헌마687 결정(2007) -- 종교 교육 사건:** 법원은 정부 보조금을 받는 사립학교에서의 의무 종교 교육의 합헌성을 다루었다. 법원은 사립 종교학교가 교육의 자유(제31조)와 종교의 자유(제20조 제1항)를 향유하는 한편, 학생의 소극적 종교의 자유 -- 종교 교육을 받도록 강요받지 않을 권리 -- 도 보호되어야 한다고 판결하였다. 법원은 종교 교육에 반대하는 학생을 위한 대안 수업이 제공되어야 한다고 판결하였다.
 
@@ -89,6 +100,11 @@ lastUpdated: "2026-03-11"
 | Kennedy v. Bremerton | 2022 | Lemon 심사를 역사적 관행 접근으로 대체 |
 | 303 Creative LLC v. Elenis | 2023 | 종교적 신념에 반하는 표현 창작 거부에 대한 표현의 자유 권리 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>연방대법원은 Everson v. Board of Education(1947)부터 Kennedy v. Bremerton School District(2022)까지 국교수립금지조항의 의미를 거듭 재정의해 왔다.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 면세
 
 종교 단체는 IRC Section 501(c)(3)에 따라 연방 소득세가 면제된다. 대법원은 Walz v. Tax Commission, 397 U.S. 664(1970)에서 이 면제의 합헌성을 확인하며, 교회 과세가 면제보다 더 큰 유착을 야기할 것이라고 논증하였다. 종교 단체는 다른 501(c)(3) 단체와 달리 IRS에 연간 Form 990 정보 보고서를 제출할 의무가 없다.
@@ -109,6 +125,11 @@ lastUpdated: "2026-03-11"
 
 독일 정교 모델의 가장 독특한 특징은 교회세(Kirchensteuer)로, 세금을 징수하는 종교 공동체의 등록 회원의 소득세에 8%(바이에른 및 바덴뷔르템베르크) 또는 9%(기타 주)를 추가 부과하는 것이다. 이 세금은 국가 세무 당국이 징수하여 종교 공동체에 전달한다. 2023년 교회세는 가톨릭과 개신교 교회 합산 약 130억 유로를 창출하였다. 납세자는 민사등록소나 법원에서 종교 공동체 탈퇴(Kirchenaustritt)를 공식적으로 선언하여 교회세 납부를 중단할 수 있으며, 이 과정은 극적으로 가속화되었다 -- 2022년에만 약 900,000명이 양대 교회를 떠났다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/K%C3%B6lner_Dom_nachts_2013.jpg/1280px-K%C3%B6lner_Dom_nachts_2013.jpg" alt="밤의 쾰른 대성당" loading="lazy" />
+<figcaption>쾰른 대교구 등 교회세를 징수하는 교회의 등록 신자는 소득세의 8% 또는 9%를 교회세로 납부하며, 이는 국가 세무당국이 징수한다.<span class="credit">Thomas Wolf, www.foto-tw.de, <a href="https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_nachts_2013.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### 공법상 단체 지위
 
 독일의 주요 종교 공동체는 공법상 단체(Körperschaften des öffentlichen Rechts)의 지위를 보유하여, 교회세 부과권, 특정 공무원 규정 면제, 특별 노동법 규정(노사 관계에서의 이른바 "제3의 길"), 공립학교에서의 종교 교육 제공권 등의 특권이 부여된다. 연방헌법재판소는 BVerfGE 102, 370(2000)에서 종교 공동체가 규모나 공적 활동의 정도와 관계없이 영속성과 조직적 구조를 증명하면 공법상 단체 지위를 얻을 수 있음을 확인하였다.
@@ -120,6 +141,11 @@ lastUpdated: "2026-03-11"
 ### 십자가 결정
 
 **BVerfGE 93, 1(1995) -- Kruzifix-Beschluss:** 연방헌법재판소는 모든 공립학교 교실에 십자가를 설치하도록 한 바이에른 주 규정이 기본법 제4조에 따른 비기독교 학생의 종교의 자유를 침해한다고 판결하였다. 이 결정은 특히 바이에른에서 엄청난 공적 논란을 야기하였고, 구체적 이의 제기가 있을 때에만 십자가를 제거하도록 하는 타협적 규정이 마련되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="카를스루에의 연방헌법재판소 청사" loading="lazy" />
+<figcaption>연방헌법재판소는 1995년 십자가 결정(BVerfGE 93, 1)에서 교실에 십자가 설치를 의무화한 바이에른 규정을 위헌으로 판단했다.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 연방헌법재판소 판례
 
@@ -134,6 +160,11 @@ lastUpdated: "2026-03-11"
 ### 판단 여지
 
 유럽인권법원은 유럽의 다양한 전통을 반영하여 정교 관계 결정에 있어 국가에 넓은 판단 여지를 일관되게 인정하여 왔다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 청사" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소는 국가가 종교 공동체와의 관계를 형성하는 데 넓은 재량의 여지를 인정한다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Lautsi v. Italy(신청 번호 30814/06, 대재판부, 2011년 3월 18일):** 대재판부는 소재판부의 판단을 뒤집고 이탈리아의 공립학교 교실 내 십자가 설치가 제1의정서 제2조(교육을 받을 권리)를 ECHR 제9조와 함께 읽어 위반하지 않는다고 판결하였다. 법원은 십자가가 "본질적으로 수동적 상징"이며 그러한 전통을 유지할지 여부는 판단 여지 내에 해당한다고 판단하였다.
 

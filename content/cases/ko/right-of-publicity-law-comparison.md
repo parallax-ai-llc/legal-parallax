@@ -4,7 +4,8 @@ name: "퍼블리시티권: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["미디어법", "지적재산법", "프라이버시법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/03/The-Blue-Angel-Dietrich.jpg"
+imageCredit: "Paramount Pictures, <a href=\"https://commons.wikimedia.org/wiki/File:The-Blue-Angel-Dietrich.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Personality_rights"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-11"
 
 한국의 K-pop 및 엔터테인먼트 산업은 퍼블리시티권을 특히 시급한 상업적 쟁점으로 만들었다. 엔터테인먼트 기획사(예: HYBE, SM 엔터테인먼트, JYP 엔터테인먼트)는 아티스트 계약에 퍼블리시티권 조항을 관행적으로 포함한다. 이러한 계약상 권리의 범위 -- 특히 기획사가 계약 종료 후에도 퍼블리시티권을 보유하는지 여부 -- 에 관한 분쟁은 상당한 소송을 야기하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/af/BTS_NOTHS_2_0205.jpg" alt="BTS 공연. K팝의 세계적 인기는 한국의 퍼블리시티권 논의를 이끌었다." loading="lazy" />
+<figcaption>BTS 공연. K팝의 세계적 인기는 한국의 퍼블리시티권 논의를 이끌었다.<span class="credit">Alison Jackson, <a href="https://commons.wikimedia.org/wiki/File:BTS_NOTHS_2_0205.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 법적 체계
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-11"
 퍼블리시티권과 수정헌법 제1조 사이의 긴장은 여러 중요한 법리적 접근을 낳았다:
 
 **변형적 사용 테스트 (California):** Comedy III Productions v. Gary Saderup, 25 Cal. 4th 387 (2001)에서 California 대법원은 피고의 작품이 유명인의 초상을 단순한 재현 이상의 것으로 변형하는 "중대한 창작적 요소"를 추가하는지를 묻는 테스트를 채택하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="자키니 대 스크립스하워드 사건(1977)을 판결한 미국 연방대법원." loading="lazy" />
+<figcaption>자키니 대 스크립스하워드 사건(1977)을 판결한 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Rogers v. Grimaldi 테스트:** 원래 제2순회 항소법원(875 F.2d 994 (1989))의 Lanham Act 테스트로, 일부 관할권에서 표현적 저작물과 관련된 퍼블리시티권 청구에 적용된다.
 
@@ -112,11 +123,21 @@ AI 생성 딥페이크와 합성 미디어의 등장은 입법 활동을 가속�
 
 연방대법원의 획기적 판결은 일반적 인격권이 이상적(비상업적) 구성요소와 물질적(상업적) 구성요소를 모두 포함한다고 확립하였다. 개인 신원의 상업적 측면이 무단으로 이용된 경우, 피해자(또는 상속인)는 라이선스 유추(Lizenzanalogie) -- 허가된 사용에 대해 지불되었을 금액 -- 에 의해 측정되는 손해배상을 청구할 수 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b6/Gedenktafel_Marlene_Dietrich.jpg" alt="베를린의 마를레네 디트리히 기념 명판." loading="lazy" />
+<figcaption>베를린의 마를레네 디트리히 기념 명판.<span class="credit">Axel Mauruszat, <a href="https://commons.wikimedia.org/wiki/File:Gedenktafel_Marlene_Dietrich.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/de/deed.en">CC BY 2.0 de</a></span></figcaption>
+</figure>
+
 **사후 보호:** 법원은 인격권의 상업적 측면이 사망 후에도 존속하며 KUG 제22조 보호 기간(사후 10년)에 해당하는 기간 동안 상속인에 의해 행사될 수 있다고 판시하였다. 이는 인격권이 전통적으로 사망 시 소멸하는 것으로 간주되었기 때문에 획기적인 확장이었다.
 
 ### Nena 판결 (BGH, 2006)
 
 연방대법원은 가수 Nena의 초상을 광고 목적으로 무단 사용한 것이 KUG 제22조와 인격권 모두를 침해하며, 상업적 가치가 제한적인 비유명인의 경우에도 라이선스 유추 방법을 사용하여 손해배상을 산정할 수 있다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Nena_live.jpg" alt="무대 위의 가수 네나." loading="lazy" />
+<figcaption>무대 위의 가수 네나.<span class="credit">Michael-schilling, <a href="https://commons.wikimedia.org/wiki/File:Nena_live.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 헌법적 차원
 
@@ -127,6 +148,11 @@ AI 생성 딥페이크와 합성 미디어의 등장은 입법 활동을 가속�
 ### 유럽인권재판소
 
 ECHR는 주로 제8조(사생활 존중에 관한 권리)를 통해, 제10조(표현의 자유)와의 균형을 고려하면서 인격권 및 퍼블리시티권을 다룬다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소." loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Von Hannover v. Germany (제1호) (사건번호 59320/00, 2004년 6월 24일 판결):** 모나코의 Caroline 공주는 공공장소에서 자신을 촬영한 사진의 게재에 이의를 제기하였다. 법원은 독일이 그녀의 사생활을 보호하지 못함으로써 제8조를 위반하였다고 판시하며, 결정적 요소는 "게재된 사진과 기사가 일반적 관심사에 대한 토론에 기여하는 바"라고 판시하였다.
 

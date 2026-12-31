@@ -4,7 +4,8 @@ name: "담배 및 주류 규제: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["소비자 보호", "공중보건법", "조세법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Cigarettes_plain_packaging_in_Australia,_2024_mi.jpg/1280px-Cigarettes_plain_packaging_in_Australia,_2024_mi.jpg"
+imageCredit: "Chris Olszewski, <a href=\"https://commons.wikimedia.org/wiki/File:Cigarettes_plain_packaging_in_Australia,_2024_mi.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tobacco_control"
 lastUpdated: "2026-03-11"
@@ -113,6 +114,11 @@ lastUpdated: "2026-03-11"
 
 **수정헌법 제21조(1933):** 금주법을 폐지하고 주에 주류 규제에 대한 일차적 권한을 부여하였다. 이 헌법적 위임은 4개 관할권 중 가장 분산된 주류 규제 체계를 만들어냈다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/New_York_City_Deputy_Police_Commissioner_John_A._Leach,_right,_watching_agents_pour_liquor_into_sewer_following_a_raid_during_the_height_of_prohibition_LCCN99405169.jpg/1280px-New_York_City_Deputy_Police_Commissioner_John_A._Leach,_right,_watching_agents_pour_liquor_into_sewer_following_a_raid_during_the_height_of_prohibition_LCCN99405169.jpg" alt="하수구에 술을 쏟아붓는 금주법 단속요원" loading="lazy" />
+<figcaption>1933년 수정헌법 제21조로 폐지된 금주법 시대의 주류 폐기 단속.<span class="credit">Miscellaneous Items in High Demand, PPOC, Library of Congress, <a href="https://commons.wikimedia.org/wiki/File:New_York_City_Deputy_Police_Commissioner_John_A._Leach,_right,_watching_agents_pour_liquor_into_sewer_following_a_raid_during_the_height_of_prohibition_LCCN99405169.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **국가최소음주연령법(National Minimum Drinking Age Act, 1984):** 연방 고속도로 기금을 21세 이상의 최소 구매 연령을 유지하는 조건에 연계한다. 모든 주가 준수하여 21세가 사실상의 전국적 음주 연령이 되었으며 — 4개 관할권 중 가장 높다.
 
 **3단계 시스템:** 대부분의 주는 생산자, 도매업자/유통업자, 소매업자를 분리하는 3단계 유통 시스템을 요구한다. 이 금주법 이후의 체계는 수직적 통합을 방지하고 시장 지배력 집중을 줄이기 위한 것이지만, 경쟁을 줄이고 소비자 가격을 인상한다는 비판을 받아왔다.
@@ -148,6 +154,11 @@ lastUpdated: "2026-03-11"
 - 부모 동반 시: 14~15세 아동은 맥주와 와인을 소비할 수 있음
 
 **독일 맥주순수법(Reinheitsgebot):** 주로 1516년에 기원한 제품 품질 기준이지만, Reinheitsgebot(잠정독일맥주법으로 성문화)은 독일과 맥주의 깊은 문화적 관계를 반영하며, 접근을 제한하기보다 제품 품질을 규제하는 경향의 규제 접근에 영향을 미친다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Reinheitsgebot_M%C3%BCnchen_Viktualienmarkt_wiki.JPG/1280px-Reinheitsgebot_M%C3%BCnchen_Viktualienmarkt_wiki.JPG" alt="뮌헨 빅투알리엔마르크트의 맥주순수령 기념판" loading="lazy" />
+<figcaption>1516년 바이에른 맥주순수령의 선구가 된 알브레히트 4세 공작의 맥주 순수 법령을 기리는 뮌헨 빅투알리엔마르크트의 기념판.<span class="credit">Evergreen68, <a href="https://commons.wikimedia.org/wiki/File:Reinheitsgebot_M%C3%BCnchen_Viktualienmarkt_wiki.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **주류 광고:** 독일은 주류 광고에 대한 법률적 규제가 최소한이다. 부정경쟁방지법(UWG)과 청소년보호법(JuSchG)은 미성년자에 대한 주류 광고를 금지하나, 성인에 대한 일반 광고는 대체로 규제되지 않는다. 독일광고위원회(Deutscher Werberat)가 주류 광고에 대한 자율규제 규약을 운영한다.
 
@@ -193,6 +204,11 @@ FCTC는 2003년 5월 21일 채택되어 2005년 2월 27일 발효된 WHO 최초�
 | 제11조 | 포장 및 표시(주요 표시면의 50% 이상을 차지하는 경고) |
 | 제13조 | 담배 광고, 판촉 및 후원에 대한 포괄적 금지 |
 | 제14조 | 금연 프로그램을 통한 수요 감소 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/World_Health_Organisation_headquarters,_Geneva,_north_and_west_sides_2007.jpg/1280px-World_Health_Organisation_headquarters,_Geneva,_north_and_west_sides_2007.jpg" alt="제네바의 세계보건기구 본부" loading="lazy" />
+<figcaption>제네바의 세계보건기구 본부. 담배규제기본협약은 WHO가 처음으로 교섭한 조약이다.<span class="credit">Yann Forget, <a href="https://commons.wikimedia.org/wiki/File:World_Health_Organisation_headquarters,_Geneva,_north_and_west_sides_2007.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### EU 주류 정책
 

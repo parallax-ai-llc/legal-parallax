@@ -4,7 +4,8 @@ name: "Manusmriti (Laws of Manu): A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Ancient Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/1407_CE%2C_Manava-nyaya-sastra-tika_Hindu_law_text_and_commentary%2C_palm_leaf_manuscript%2C_Sanskrit%2C_Bhujimol_script%2C_Malla_kingdom.jpg/1280px-1407_CE%2C_Manava-nyaya-sastra-tika_Hindu_law_text_and_commentary%2C_palm_leaf_manuscript%2C_Sanskrit%2C_Bhujimol_script%2C_Malla_kingdom.jpg"
+imageCredit: "Ramadatta, <a href=\"https://commons.wikimedia.org/wiki/File:1407_CE,_Manava-nyaya-sastra-tika_Hindu_law_text_and_commentary,_palm_leaf_manuscript,_Sanskrit,_Bhujimol_script,_Malla_kingdom.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Manusmriti"
 lastUpdated: "2026-03-16"
@@ -34,6 +35,11 @@ The Manusmriti (मनुस्मृति, "Recollection of Manu"), also known
 
 The Manusmriti's cosmological framework -- its embedding of legal rules within an account of creation, cosmic cycles, and the nature of the soul -- distinguishes it from the Mesopotamian codes, which framed law within royal ideology rather than cosmology. Hammurabi's prologue invoked the gods Anu, Enlil, and Marduk as having chosen him to rule and dispense justice, but the code itself is a practical legal document, not a theological treatise. The Manusmriti, by contrast, begins with the creation of the universe (Chapter 1) and ends with the transmigration of souls and the path to liberation (Chapter 12), situating legal rules within a comprehensive metaphysical vision.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Code_of_Hammurabi_%28Louvre_Sb_8%29-31434550325.jpg/1280px-Code_of_Hammurabi_%28Louvre_Sb_8%29-31434550325.jpg" alt="Stele of the Code of Hammurabi in the Louvre" loading="lazy" />
+<figcaption>Unlike the Manusmriti, the Code of Hammurabi on this Babylonian stele frames law within royal ideology rather than cosmology.<span class="credit">anonymous, <a href="https://commons.wikimedia.org/wiki/File:Code_of_Hammurabi_(Louvre_Sb_8)-31434550325.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 The Egyptian concept of Ma'at -- the cosmic order of truth, justice, and harmony that the pharaoh was duty-bound to maintain -- offers a closer parallel to the Manusmriti's dharma. Like dharma, Ma'at encompassed both cosmic and social order, both moral duty and legal obligation. The Instructions of Ptahhotep (ca. 2400 BC) and the Instructions of Amenemope (ca. 1100 BC) articulated behavioral norms grounded in cosmic principles, much as the Manusmriti derived social rules from the structure of the universe. However, the Egyptian wisdom literature did not develop the systematic legal code structure found in the Manusmriti's chapters on rajadharma (8-9), which address evidence, procedure, contract, property, assault, theft, and other standard legal topics.
 
 ### Social Stratification: Varna and Mesopotamian Classes
@@ -51,6 +57,11 @@ The Manusmriti did not exist in isolation but belonged to a broader dharmashastr
 ### Juristic Methodology: Digest and Commentary
 
 The Manusmriti generated an extensive commentary tradition that parallels the Roman juristic tradition preserved in the Digest. The most important commentaries include Medhatithi (9th century), Govindaraja (12th-13th century), Kulluka Bhatta (15th century, the most widely used commentary), and Raghavananda (17th-18th century). These commentators explained, reconciled, and updated the Manusmriti's provisions much as the Roman jurists elaborated the Twelve Tables and the ius civile, and as the Bolognese glossators and commentators interpreted the Corpus Juris Civilis.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Corpus_iuris_civilis.jpg/1280px-Corpus_iuris_civilis.jpg" alt="Printed edition of the Corpus Iuris Civilis from 1583" loading="lazy" />
+<figcaption>The commentary tradition on the Manusmriti parallels the Roman juristic writings preserved in Justinian's Digest, shown here in a 1583 edition of the Corpus Iuris Civilis.<span class="credit">Corpus iuris civilis, <a href="https://commons.wikimedia.org/wiki/File:Corpus_iuris_civilis.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 The parallel extends to interpretive methodology. Both traditions developed techniques for reconciling apparently contradictory texts: the Roman jurists used distinguishing (distinctio), harmonization, and hierarchy of sources; the dharmashastra commentators employed similar strategies, guided by the principle articulated in Manusmriti 2.14 that "where shruti (revealed scripture) and smriti (remembered tradition) conflict, shruti prevails." The Mimamsa school of Hindu philosophical interpretation developed rules of textual analysis (particularly in Jaimini's Mimamsa Sutras, ca. 3rd-1st century BC) that have been compared by scholars like Ludo Rocher to the Roman rules of interpretation (regulae iuris).
 
@@ -116,6 +127,11 @@ The medieval Christian penitential system and the Manusmriti's prayascitta (expi
 
 The most direct interaction between the Manusmriti tradition and the common law occurred during British colonial rule in India (1757-1947). Warren Hastings's Judicial Plan of 1772 established the principle that Hindu law would govern Hindus and Islamic law would govern Muslims in matters of family, succession, and religion, while a common criminal law (eventually codified as the Indian Penal Code of 1860) would apply to all. This system required British judges to ascertain and apply "Hindu law" -- a task that led to the translation and codification of dharmashastra texts, beginning with Nathaniel Brassey Halhed's A Code of Gentoo Laws (1776), based on a Persian translation of a Sanskrit digest commissioned by Hastings, and culminating in H.T. Colebrooke's translation of the Mitakshara and Dayabhaga (1810).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Portrait_of_Warren_Hastings%2C_Esq._MET_DP835548.jpg/1280px-Portrait_of_Warren_Hastings%2C_Esq._MET_DP835548.jpg" alt="Engraved portrait of Warren Hastings after George Stubbs" loading="lazy" />
+<figcaption>Warren Hastings's Judicial Plan of 1772 provided that Hindu law would govern Hindus in personal matters, elevating texts such as the Manusmriti in colonial courts.<span class="credit">George Stubbs, <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Warren_Hastings,_Esq._MET_DP835548.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 The colonial encounter transformed dharmashastra from a pluralistic, commentary-based tradition into a fixed, precedent-based system -- what scholars have called the "Anglo-Hindu law" that emerged from British courts' application of dharmashastra texts through common law methodology. The result was a hybrid jurisprudence that neither traditional pandits nor English lawyers would have fully recognized: dharmashastra rules extracted from their commentary tradition and applied through the common law's case-law methodology of binding precedent.
 
 ### Natural Law and Dharma
@@ -127,6 +143,11 @@ This parallel was recognized by early comparative legal scholars. Henry Maine's 
 ## Historical Significance and Modern Legacy
 
 The Manusmriti occupies a unique and contested position in legal history. As the most systematic articulation of the dharmashastra tradition, it influenced the governance of the Indian subcontinent for nearly two millennia and, through the colonial encounter, shaped the modern legal systems of India, Nepal, and the Hindu communities of Southeast Asia. Its provisions on family law, inheritance, and social obligation formed the basis of "Hindu personal law" that, in modified and codified form, continues to govern hundreds of millions of people.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Dr._B._R._Ambedkar.jpg/1280px-Dr._B._R._Ambedkar.jpg" alt="Bust of B. R. Ambedkar at Mahabaleshwar, Maharashtra" loading="lazy" />
+<figcaption>B. R. Ambedkar, principal architect of the Indian Constitution, regarded the Manusmriti as the ideological foundation of caste oppression.<span class="credit">Snehrashmi, <a href="https://commons.wikimedia.org/wiki/File:Dr._B._R._Ambedkar.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 At the same time, the Manusmriti's varna-based social hierarchy -- and particularly its severe treatment of Shudras and those outside the varna system (Antyajas/Dalits) -- has made it a lightning rod for criticism. B.R. Ambedkar, the principal architect of the Indian Constitution and himself a Dalit, viewed the Manusmriti as the ideological foundation of caste oppression and contrasted its hierarchical dharma with the egalitarian dhamma of Buddhism. The Indian Constitution of 1950 (drafted under Ambedkar's leadership) explicitly rejected the varna system through its equality provisions (Articles 14-18), the prohibition of untouchability (Article 17), and the reservation system for Scheduled Castes and Tribes.
 

@@ -4,7 +4,8 @@ name: "Mass Surveillance: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Privacy Law", "National Security", "Constitutional Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg/1280px-National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg"
+imageCredit: "National Security Agency, <a href=\"https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mass_surveillance"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ South Korea's surveillance framework is governed by multiple statutes addressing
 
 **Constitutional Court Decision 2018Hun-Ma68 (2022) -- Metadata Retention:** The Court held that the mandatory retention of communications metadata by telecommunications providers for extended periods without sufficient safeguards violates the right to privacy (Article 17) and the secrecy of communications (Article 18). The Court ordered the National Assembly to amend the law by December 31, 2023, to establish proportionate retention periods and access restrictions.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="Constitutional Court of Korea, Seoul" loading="lazy" />
+<figcaption>Constitutional Court of Korea, Seoul<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Constitutional Court Decision 2016Hun-Ma263 (2018) -- Packet Inspection:** The Court addressed the NIS's practice of deep packet inspection (DPI) for monitoring internet communications, holding that inspection of communication content without individualized judicial authorization violates Article 18 of the Constitution. The Court distinguished between metadata (subject to a lower standard) and content (requiring judicial warrant).
 
 **Constitutional Court Decision 2009Hun-Ga17 (2010) -- National Security Surveillance:** The Court upheld the basic framework of national security-related surveillance under the Protection of Communications Secrets Act but required enhanced procedural safeguards, including notification to surveillance targets after the investigation concludes and judicial review of the necessity of continued surveillance.
@@ -77,6 +83,11 @@ The 2020 amendment to the National Intelligence Service Act (effective 2024) rep
 | Upstream Collection | Section 702 | Collection from internet backbone infrastructure |
 | XKeyscore | EO 12333 / Section 702 | NSA analytical tool for collected communications data |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Edward_Snowden-2.jpg" alt="Edward Snowden, whose 2013 disclosures revealed PRISM and bulk collection programs" loading="lazy" />
+<figcaption>Edward Snowden, whose 2013 disclosures revealed PRISM and bulk collection programs<span class="credit">Laura Poitras / Praxis Films, <a href="https://commons.wikimedia.org/wiki/File:Edward_Snowden-2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### RISA (Reforming Intelligence and Securing America Act, 2024)
 
 Congress reauthorized Section 702 through April 2026 via RISA, signed on April 20, 2024. Key provisions:
@@ -100,6 +111,11 @@ Congress reauthorized Section 702 through April 2026 via RISA, signed on April 2
 On May 19, 2020, the Federal Constitutional Court issued its landmark ruling on the BND's foreign surveillance activities, holding:
 
 1. **Extraterritorial Application of Fundamental Rights:** For the first time, the Court held that Article 10 GG (telecommunications secrecy) protects foreign nationals located abroad whose communications are intercepted by German intelligence from German territory. This represented a dramatic expansion of fundamental rights protection beyond the traditional territorial scope.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Bundesverfassungsgericht.jpg/1280px-Bundesverfassungsgericht.jpg" alt="Federal Constitutional Court (Bundesverfassungsgericht), Karlsruhe" loading="lazy" />
+<figcaption>Federal Constitutional Court (Bundesverfassungsgericht), Karlsruhe<span class="credit">Nicola Quarz, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 2. **Insufficient Safeguards:** The Court found that the BND-Gesetz lacked adequate safeguards for foreign-to-foreign surveillance, including: insufficient targeting criteria, inadequate protections for journalistic communications, lack of independent oversight, and insufficient restrictions on intelligence sharing with foreign partners.
 
@@ -125,6 +141,11 @@ The reformed BND-Gesetz, enacted on March 26, 2021, implements the Constitutiona
 - Precautions when communicating material to foreign partners
 - Circumstances in which material must be deleted
 - Oversight by an independent body with effective powers
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Aerial_of_GCHQ%2C_Cheltenham%2C_Gloucestershire%2C_England_24May2017_arp.jpg/1280px-Aerial_of_GCHQ%2C_Cheltenham%2C_Gloucestershire%2C_England_24May2017_arp.jpg" alt="GCHQ headquarters in Cheltenham, whose bulk interception regime was examined in Big Brother Watch v. United Kingdom" loading="lazy" />
+<figcaption>GCHQ headquarters in Cheltenham, whose bulk interception regime was examined in Big Brother Watch v. United Kingdom<span class="credit">Adrian Pingstone, <a href="https://commons.wikimedia.org/wiki/File:Aerial_of_GCHQ,_Cheltenham,_Gloucestershire,_England_24May2017_arp.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Centrum för rättvisa v. Sweden (Application No. 35252/08, Grand Chamber, May 25, 2021):** Issued on the same day as Big Brother Watch, the Court found that Sweden's bulk interception regime also violated Article 8. The Court applied the same "end-to-end safeguards" framework but found Sweden's system, while more robust than the UK's in some respects, still lacked sufficient independent authorization of selectors and adequate oversight of the intelligence-sharing process.
 

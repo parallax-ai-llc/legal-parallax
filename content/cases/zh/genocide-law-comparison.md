@@ -4,7 +4,8 @@ name: "种族灭绝：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["国际法", "刑法", "人权"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Raphael_Lemkin_02.jpg/500px-Raphael_Lemkin_02.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Raphael_Lemkin_02.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Genocide"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国于2002年批准《罗马规约》，并于2007年11月23日颁布了**《国际刑事法院管辖犯罪惩处法》**（ICC犯罪法）。该法第8条定义和规定了种族灭绝罪，密切反映了《罗马规约》第6条的定义。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/International_Criminal_Court_building_%282019%29_in_The_Hague_01.jpg/1280px-International_Criminal_Court_building_%282019%29_in_The_Hague_01.jpg" alt="位于海牙的国际刑事法院；韩国通过2007年《国际刑事法院管辖犯罪法》实施了《罗马规约》。" loading="lazy" />
+<figcaption>位于海牙的国际刑事法院；韩国通过2007年《国际刑事法院管辖犯罪法》实施了《罗马规约》。<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:International_Criminal_Court_building_(2019)_in_The_Hague_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 该法将以下以消灭全部或部分民族、族裔、种族或宗教群体为目的而实施的行为定为犯罪：
 
@@ -115,6 +121,11 @@ lastUpdated: "2026-03-11"
 
 **Nikola Jorgić案（1997/2007年）：**一名波黑塞族人因在波黑战争期间实施的种族灭绝行为被杜塞尔多夫高等地区法院定罪。他领导了一个在多博伊地区恐吓穆斯林平民的准军事组织。其定罪得到了联邦宪法法院的维持，并在*Jorgić v. Germany*案（2007年）中得到了欧洲人权法院的维持，法院确认德国行使普遍管辖权不违反ECHR第5、6或7条。该案为种族灭绝的普遍管辖权确立了重要先例。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="维持尼古拉·约尔吉奇种族灭绝罪判决的卡尔斯鲁厄联邦宪法法院。" loading="lazy" />
+<figcaption>维持尼古拉·约尔吉奇种族灭绝罪判决的卡尔斯鲁厄联邦宪法法院。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Onesphore R.案（2021年）：**一名卢旺达籍人士被法兰克福高等地区法院认定为1994年4月卢旺达基齐古罗教堂种族灭绝的共同正犯。他被判参与杀害在教堂避难的400多名图西族平民。
 
 **Taha Al-Jumailly案（2021年）：**一名伊拉克籍人士被法兰克福高等地区法院判犯有针对雅兹迪人的种族灭绝罪、危害人类罪、战争罪和人口贩卖罪。法院认定他参与了ISIS在2014-2015年对雅兹迪妇女和女童的奴役和虐待。他被判处终身监禁并被命令支付约5万欧元赔偿金。该案是一个里程碑式案件，系**全球首例针对雅兹迪人种族灭绝的定罪**。
@@ -122,6 +133,11 @@ lastUpdated: "2026-03-11"
 ### 种族灭绝否认
 
 根据**StGB第130条第3款**（Volksverhetzung / 煽动仇恨），公开赞同、否认或淡化在纳粹统治下实施的种族灭绝、危害人类罪或战争罪，可处最高5年有期徒刑。2022年的修正案扩大了该条款的范围，涵盖以可能煽动仇恨或扰乱公共和平的方式否认或严重淡化其他国际公认的种族灭绝行为。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Holocaust-Mahnmal_Berlin_2006.jpg/1280px-Holocaust-Mahnmal_Berlin_2006.jpg" alt="柏林欧洲被害犹太人纪念碑。德国依《刑法典》第130条第3款惩处否认大屠杀的行为。" loading="lazy" />
+<figcaption>柏林欧洲被害犹太人纪念碑。德国依《刑法典》第130条第3款惩处否认大屠杀的行为。<span class="credit">K. Weisser, <a href="https://commons.wikimedia.org/wiki/File:Holocaust-Mahnmal_Berlin_2006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/de/deed.en">CC BY-SA 2.0 de</a></span></figcaption>
+</figure>
 
 ### 2024年VStGB改革
 
@@ -142,6 +158,11 @@ ECHR本身不定义或将种族灭绝入罪——它是一部人权条约，而�
 ### ECHR标志性案例
 
 **Jorgić v. Germany案（2007年）：**法院维持了德国对在波黑实施的种族灭绝行使普遍管辖权，未发现违反ECHR第5、6或7条。法院确认惩罚种族灭绝的对世义务允许各国行使普遍管辖权，无论被告的国籍。法院还认可了对"消灭意图"的更广泛解释，接受消灭一个群体不必仅指物理或生物意义上的消灭。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Perinçek v. Switzerland案（2015年，大审判庭）：**土耳其政治家Doğu Perinçek因公开否认亚美尼亚种族灭绝被瑞士法院定罪。大审判庭以10比7裁定瑞士违反了第10条（表达自由），认为定罪在民主社会中不是"必要的"。关键推理包括：(a) Perinçek的言论虽然冒犯性，但不构成煽动仇恨或暴力的号召；(b) 瑞士与1915年事件之间不存在直接联系；(c) 法院区分了否认大屠杀——鉴于其与反民主意识形态的直接联系，可以合法入罪——与否认其他种族灭绝事件。该判决因被认为在大屠杀与其他被承认的种族灭绝事件之间设立了双重标准而引发了重大争议。
 

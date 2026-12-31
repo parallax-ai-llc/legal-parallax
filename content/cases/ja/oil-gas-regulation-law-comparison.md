@@ -4,7 +4,8 @@ name: "石油・ガス規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["エネルギー法", "天然資源", "環境規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Oil_platform_Norway.jpg"
+imageCredit: "Bluemoose at English Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Oil_platform_Norway.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Petroleum_industry"
 lastUpdated: "2026-03-11"
@@ -62,6 +63,11 @@ lastUpdated: "2026-03-11"
 
 **州規制：** 州有地および私有地（米国石油生産の約76%を占める）では、州の機関が主要な規制権限を行使する。テキサス鉄道委員会――1891年設立の最も古い州の石油・ガス規制機関――はテキサス州の坑井間隔、生産許可量および閉塞要件を規制しており、テキサス州は全米原油生産量の約43%を生産している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Holstein_at_Dusk.jpg/1280px-Holstein_at_Dusk.jpg" alt="夕暮れのホルスタイン海上石油プラットフォーム" loading="lazy" />
+<figcaption>メキシコ湾のホルスタイン・プラットフォーム。外縁大陸棚での鉱区リースは外縁大陸棚土地法(OCSLA)が規律する。<span class="credit">GuavaTrain, <a href="https://commons.wikimedia.org/wiki/File:Holstein_at_Dusk.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 環境規制
 
 **国家環境政策法（NEPA）：** 連邦石油・ガスリース売却を含む重大な連邦行為に対して環境影響評価書を要求する。バイデン政権のCEQ NEPA第2段階規則（2024年）は環境審査における温室効果ガス排出量と気候変動への影響の考慮を要求したが、これらの規則は継続的な法的異議に直面している。
@@ -69,6 +75,11 @@ lastUpdated: "2026-03-11"
 **大気浄化法――メタン規制：** EPAは2023年12月に石油・ガス部門に対する包括的メタン排出基準を最終決定し、坑井、パイプラインおよび処理施設からのメタン排出のモニタリング、漏洩検知および修理を要求した。IRAの廃棄排出課金（26 U.S.C. Section 136）は温室効果ガス報告プログラムに基づき報告する施設のうち、指定された閾値を超えるメタン排出に対しメトリックトンあたり900ドルの課金を課し、2026年までにメトリックトンあたり1,500ドルに増額される。
 
 **水質浄化法――水圧破砕：** 2005年エネルギー政策法（いわゆる「ハリバートン抜け穴」）は水圧破砕液を安全飲料水法の地下注入管理プログラムから免除した。フラッキング関連の水質汚染は水質浄化法の排出許可制度および州の地下水保護法の規制を受けている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg/1280px-Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg" alt="炎上するディープウォーター・ホライズンに放水する消防船" loading="lazy" />
+<figcaption>2010年4月、メキシコ湾で炎上するディープウォーター・ホライズンと消火にあたる消防船。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### インフレ削減法――石油・ガス規定
 
@@ -97,6 +108,11 @@ IRAはクリーンエネルギー投資と並んで重要な石油・ガス規�
 **ガス貯蔵法（Gasspeichergesetz、2022年4月）：** EnWGを改正し、最低ガス貯蔵水準を義務化した：毎年10月1日までに80%、11月1日までに90%、翌年2月1日までに40%。同法はまた連邦ネットワーク庁に重要ガスインフラの運営管理を引き受ける権限を付与した。
 
 **ノルドストリームの事後：** 2022年9月のノルドストリーム1号および2号パイプラインの破壊はロシアからのガス輸入の物理的インフラを消失させた。ドイツのガス輸入ポートフォリオはノルウェーのパイプラインガス、オランダのパイプラインガス、および米国、カタールその他のサプライヤーからのLNGへと急速に多様化した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Nord_Stream_pipe_in_Kotka.jpg/1280px-Nord_Stream_pipe_in_Kotka.jpg" alt="フィンランド・コトカに積まれたノルドストリームのパイプ" loading="lazy" />
+<figcaption>フィンランド・コトカに保管されたノルドストリームのパイプ。このパイプラインは2022年9月に破壊された。<span class="credit">Vuo, <a href="https://commons.wikimedia.org/wiki/File:Nord_Stream_pipe_in_Kotka.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 上流活動
 
@@ -134,6 +150,11 @@ IRAはクリーンエネルギー投資と並んで重要な石油・ガス規�
 - 欧州委員会はグローバルメタンモニタリングツールを構築する
 - 非準拠の輸入品は制裁または排除に直面する可能性
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/North_Dakota_Flaring_of_Gas.JPG/1280px-North_Dakota_Flaring_of_Gas.JPG" alt="油井で天然ガスを燃やすフレアリング" loading="lazy" />
+<figcaption>米ノースダコタ州の油井でのガスフレアリング。EUメタン規則は日常的なベンティングとフレアリングを制限している。<span class="credit">Joshua Doubek, <a href="https://commons.wikimedia.org/wiki/File:North_Dakota_Flaring_of_Gas.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### エネルギー憲章条約からの脱退
 
 エネルギー憲章条約（ECT、1994年）はエネルギー部門の投資家に対し、投資家対国家紛争解決（ISDS）メカニズムを含む投資保護を提供していた。複数のEU加盟国――イタリア（2016年）を皮切りに、フランス、ドイツ、スペイン、オランダその他が2022年から2023年にかけて――ECTから脱退し、化石燃料投資に対するその保護が気候政策および欧州グリーンディールと両立しないと主張した。脱退はECTの「サンセット条項」期間（20年間）の後に効力を生じる。
@@ -163,6 +184,11 @@ KlimaSeniorinnen v. Switzerland判決（2024年）はECHR第8条に基づく気�
 ### 戦略備蓄
 
 IEA加盟国（韓国、米国およびドイツを含む）は純石油輸入量の90日分に相当する戦略備蓄を維持する義務がある。エネルギー危機に対応した2022年のIEAによる1億8,000万バレルの協調放出は、備蓄制度が集団的保険メカニズムとして機能することを実証した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/62/Strategic_Petroleum_Reserves%2C_United_States.jpg" alt="米国戦略石油備蓄の貯蔵施設地図" loading="lazy" />
+<figcaption>メキシコ湾岸にある米国戦略石油備蓄の貯蔵施設地図。<span class="credit">United States Department of Energy, <a href="https://commons.wikimedia.org/wiki/File:Strategic_Petroleum_Reserves,_United_States.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 年表
 

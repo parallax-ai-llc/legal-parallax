@@ -4,7 +4,8 @@ name: "Trade Secrets: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Intellectual Property", "Commercial Law", "Employment Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Waymo_self-driving_car_front_view.gk.jpg/1280px-Waymo_self-driving_car_front_view.gk.jpg"
+imageCredit: "Grendelkhan, <a href=\"https://commons.wikimedia.org/wiki/File:Waymo_self-driving_car_front_view.gk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trade_secret"
 lastUpdated: "2026-03-11"
@@ -145,6 +146,11 @@ The Directive establishes important limitations on trade secret protection:
 ### CJEU Trade Secret Jurisprudence
 
 The CJEU has begun developing trade secret jurisprudence under the Directive. In Roquette Frères SA (Case C-694/20, 2022), the Court addressed the relationship between trade secret protection and access to court files, holding that national courts must balance trade secret protection against the right to effective judicial protection when deciding whether to disclose trade secrets included in court files.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Court of Justice of the European Union, Luxembourg" loading="lazy" />
+<figcaption>Court of Justice of the European Union, Luxembourg<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Relationship with Whistleblower Directive
 

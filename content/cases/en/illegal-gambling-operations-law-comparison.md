@@ -4,7 +4,8 @@ name: "Illegal Gambling Operations: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Regulatory Law", "Consumer Protection"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Slot_Machines_at_the_Rio_Casino_in_Las_Vegas_1.jpg/1280px-Slot_Machines_at_the_Rio_Casino_in_Las_Vegas_1.jpg"
+imageCredit: "Lchung9779, <a href=\"https://commons.wikimedia.org/wiki/File:Slot_Machines_at_the_Rio_Casino_in_Las_Vegas_1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Illegal_gambling"
 lastUpdated: "2026-03-11"
@@ -58,6 +59,11 @@ South Korea permits gambling only through specifically authorized entities:
 
 Kangwon Land (강원랜드), opened in 2000, is the sole casino in South Korea where Korean nationals may gamble. Located in Jeongseon County, Gangwon Province, it was established under the Act on Assistance to Development of Abandoned Mine Areas (폐광지역 개발 지원에 관한 특별법) to support the economically depressed former coal mining region. The casino imposes entry restrictions including a maximum of 15 visits per month and a 180,000 KRW loss limit per visit, though enforcement has been criticized as insufficient.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Kangwon_Land_Resort_and_Magical_Box.jpg/1280px-Kangwon_Land_Resort_and_Magical_Box.jpg" alt="Kangwon Land resort in Jeongseon" loading="lazy" />
+<figcaption>Kangwon Land in Jeongseon, Gangwon Province, the only casino in South Korea that Korean nationals may legally enter.<span class="credit">Laserland, <a href="https://commons.wikimedia.org/wiki/File:Kangwon_Land_Resort_and_Magical_Box.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Online Gambling Enforcement
 
 South Korean authorities have aggressively pursued online gambling operations. The Korea Communications Standards Commission (방송통신심의위원회) maintains a blacklist of gambling websites, and internet service providers are required to block access. The National Police Agency's cybercrime division has conducted numerous operations against illegal online gambling rings, with arrests exceeding 10,000 persons annually in recent years. Penalties for operating illegal online gambling sites can reach ten years' imprisonment under habitual gambling operation provisions.
@@ -84,9 +90,19 @@ The National Gambling Control Commission (사행산업통합감독위원회), es
 
 The Supreme Court's decision in Murphy v. NCAA, 584 U.S. 453 (2018), struck down the Professional and Amateur Sports Protection Act (PASPA) of 1992, which had effectively prohibited states from authorizing sports betting. The Court held that PASPA violated the anti-commandeering doctrine by prohibiting states from modifying their own laws to permit sports gambling. Following the decision, more than 38 states and the District of Columbia have legalized some form of sports betting, generating billions in tax revenue.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="United States Supreme Court Building" loading="lazy" />
+<figcaption>The U.S. Supreme Court, which struck down the federal ban on state-authorized sports betting in Murphy v. NCAA (2018).<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Tribal Gaming
 
 The Indian Gaming Regulatory Act (IGRA) of 1988 (25 U.S.C. Section 2701) established the framework for tribal gaming operations on Native American lands. Tribal casinos, operating under compacts negotiated between tribes and state governments, have become a massive industry generating over $40 billion annually. IGRA establishes three classes of gaming, with Class III (casino-style) gaming requiring tribal-state compacts and oversight by the National Indian Gaming Commission.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Foxwoods_Resort_Casino.jpg/500px-Foxwoods_Resort_Casino.jpg" alt="Foxwoods Resort Casino in Connecticut" loading="lazy" />
+<figcaption>Foxwoods Resort Casino, operated by the Mashantucket Pequot Tribal Nation under the Indian Gaming Regulatory Act framework.<span class="credit">Stilfehler, <a href="https://commons.wikimedia.org/wiki/File:Foxwoods_Resort_Casino.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Wire Act Reinterpretation
 
@@ -97,6 +113,11 @@ The Department of Justice's 2011 Office of Legal Counsel opinion reinterpreted t
 ### Legal Framework
 
 Germany's gambling regulation underwent a fundamental transformation with the Glücksspielstaatsvertrag 2021 (GlüStV 2021), which entered into force on July 1, 2021.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Spielbank_Baden-Baden_-_panoramio.jpg/1280px-Spielbank_Baden-Baden_-_panoramio.jpg" alt="Spielbank Baden-Baden casino" loading="lazy" />
+<figcaption>The state-licensed Spielbank in the Kurhaus of Baden-Baden, one of Germany's best-known land-based casinos.<span class="credit">Baden de, <a href="https://commons.wikimedia.org/wiki/File:Spielbank_Baden-Baden_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **Section 284 StGB (Unerlaubte Veranstaltung eines Glücksspiels):** "Whoever, without administrative authorization, publicly organizes or maintains a gambling operation or provides the equipment for it shall be punished with imprisonment for not more than two years or a fine."
 

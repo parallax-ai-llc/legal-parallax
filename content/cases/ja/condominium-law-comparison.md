@@ -4,7 +4,8 @@ name: "マンション・区分所有法：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "不動産法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Wide_view_of_Nowon-gu_Apartment_buildings.jpg/1280px-Wide_view_of_Nowon-gu_Apartment_buildings.jpg"
+imageCredit: "Ox1997cow, <a href=\"https://commons.wikimedia.org/wiki/File:Wide_view_of_Nowon-gu_Apartment_buildings.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Condominium"
 lastUpdated: "2026-03-16"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-16"
 ### 区分所有（구분소유）
 
 区分所有は、建物が独立して使用可能な住戸に構造的に分割された場合に成立する。各区分所有者（구분소유자）は以下を保有する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Daechi_Dongbo_Centreville_Apartment_Complex_2.jpg/1280px-Daechi_Dongbo_Centreville_Apartment_Complex_2.jpg" alt="ソウル・大峙洞の東部センタービル・アパート団地" loading="lazy" />
+<figcaption>韓国のアパート団地では、各区分所有者が専有部分の区分所有権とともに共用部分の共有持分と敷地利用権を有する。<span class="credit">kallerna, <a href="https://commons.wikimedia.org/wiki/File:Daechi_Dongbo_Centreville_Apartment_Complex_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **専有部分（전유부분）：** 個別の住戸を排他的に所有し使用する権利であり、住戸の構造的境界（通常は壁、床、および天井の内側表面）により定義される。
 
@@ -105,6 +111,11 @@ lastUpdated: "2026-03-16"
 ### 積立金調査と資金
 
 2021年6月のフロリダ州サーフサイドにおけるChamplain Towers South崩壊事故（98名が死亡）を受けて、多くの州が積立金調査および構造検査の要件を大幅に強化した。フロリダ州はSB 4-D（2022年）を制定し、3階建て以上で築30年（海岸から3マイル以内では25年）の建物に対するマイルストーン構造検査を義務づけ、構造積立金の放棄を禁止した。同様の立法が複数の州で制定または提案されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Champlain_Towers_South_%28Surfside%2C_Miami%2C_FL%29.jpg" alt="2015年、フロリダ州サーフサイドのシャンプレーン・タワーズ・サウス" loading="lazy" />
+<figcaption>2015年のシャンプレーン・タワーズ・サウス。2021年6月の部分崩落を受け、フロリダ州などは定期的な構造点検と修繕積立金を義務付けた。<span class="credit">Mapillary user &quot; Microsoft &quot;, <a href="https://commons.wikimedia.org/wiki/File:Champlain_Towers_South_(Surfside,_Miami,_FL).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## ドイツ
 

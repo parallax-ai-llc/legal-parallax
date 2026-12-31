@@ -4,7 +4,8 @@ name: "Trial by Ordeal and Combat: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Procedural Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Matthew_Paris_Chronica_Maiora_Fourth_Lateran_Council.jpg/1280px-Matthew_Paris_Chronica_Maiora_Fourth_Lateran_Council.jpg"
+imageCredit: "Matthew Paris, <a href=\"https://commons.wikimedia.org/wiki/File:Matthew_Paris_Chronica_Maiora_Fourth_Lateran_Council.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trial_by_ordeal"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ Several provisions of the Code of Hammurabi prescribed the river ordeal:
 **Theological Foundation:** The river ordeal invoked the judgment of the river deity, known as Id (Sumerian) or Naru (Akkadian). Mesopotamian omen texts record the belief that the river had the power to distinguish truth from falsehood. The river was understood not as an arbitrary natural force but as a sentient divine agent capable of rendering just verdicts.
 
 **Decline:** By the Neo-Assyrian period (c. 900-612 BCE), references to the river ordeal become rare, suggesting that it was gradually displaced by other evidentiary methods including judicial oaths, witness testimony, and documentary evidence. The reasons for this decline are debated, but may include the development of more sophisticated bureaucratic legal procedures and changing theological assumptions about divine intervention in human affairs.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="The stele of the Code of Hammurabi, whose second law sends an accused sorcerer to the river ordeal." loading="lazy" />
+<figcaption>The stele of the Code of Hammurabi, whose second law sends an accused sorcerer to the river ordeal.<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### Egyptian Divine Judgment
 
@@ -221,6 +227,11 @@ The English jury trial evolved significantly from its post-1215 origins:
 - **Unanimous Verdict:** By the 14th century, the requirement of a unanimous verdict was established. Juries that failed to agree could be kept without food, drink, or fire until they reached agreement (a practice that persisted into the 17th century).
 - **Evidence Rules:** The common law gradually developed rules of evidence to govern what information the jury could receive: the hearsay rule, the rule against character evidence, and the privilege against self-incrimination all emerged from the jury trial context.
 - **Bushel's Case (1670):** Edward Bushel, a juror who refused to convict William Penn for unlawful assembly, was fined and imprisoned for his verdict. The Court of Common Pleas, per Chief Justice Vaughan, held that jurors could not be punished for their verdicts, establishing the principle of jury independence.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Microcosm_of_London_Plate_024_-_Court_of_King%27s_Bench%2C_Westminster_Hall_%28colour%29.jpg/1280px-Microcosm_of_London_Plate_024_-_Court_of_King%27s_Bench%2C_Westminster_Hall_%28colour%29.jpg" alt="The Court of King's Bench in Westminster Hall (Microcosm of London, 1808)." loading="lazy" />
+<figcaption>The Court of King's Bench in Westminster Hall (Microcosm of London, 1808).<span class="credit">Thomas Rowlandson and Augustus Charles Pugin, <a href="https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_024_-_Court_of_King%27s_Bench,_Westminster_Hall_(colour).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## Historical Significance and Modern Legacy
 

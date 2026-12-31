@@ -4,7 +4,8 @@ name: "秘密保持契約：法域横断的法的分析"
 date: "2026-03-24"
 nationality: "比較法"
 occupation: ["契約法", "知的財産", "労働法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Can_You_Hear_Me_Now%3F_-MeToo_%2839787332552%29.jpg/1280px-Can_You_Hear_Me_Now%3F_-MeToo_%2839787332552%29.jpg"
+imageCredit: "Alec Perkins from Hoboken, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Can_You_Hear_Me_Now%3F_-MeToo_(39787332552).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Non-disclosure_agreement"
 lastUpdated: "2026-03-24"
@@ -112,6 +113,11 @@ lastUpdated: "2026-03-24"
 
 **例外（第5条）：** 営業秘密保護は以下の場合には及ばない。EU基本権憲章に規定される表現および情報の自由の権利の行使、一般公共の利益を保護する目的での不正行為、悪事、または違法行為の暴露、その機能の正当な遂行における労働者からその代表への開示、またはEU法もしくは国内法により認められたその他の正当な利益。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルク・キルヒベルク地区にある欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### ECHRの判例法
 
 欧州人権裁判所は、第10条（表現の自由）の判例法を通じてNDA関連の問題を扱っている。
@@ -119,6 +125,11 @@ lastUpdated: "2026-03-24"
 **Heinisch v. Germany（Application No. 28274/08、2011年7月21日判決）：** 裁判所は、内部での苦情が不調に終わった後に介護上の欠陥を検察当局に報告した老人介護士の解雇が、第10条に基づく表現の自由の権利を侵害すると判示した。裁判所は、使用者に対する守秘義務は、従業員が善意で行動し外部への開示が比例的な対応である場合には、重大な不正行為に関する情報の開示における公益に譲歩しなければならないことを確立した。
 
 **Guja v. Moldova（Application No. 14277/04、大法廷2008年2月12日判決）：** 大法廷は、公務員による機密情報の開示が第10条により保護されるかどうかを評価するための6つの基準を確立した。代替的チャネルが利用可能であったか、開示された情報の公益性、情報の真実性、当局に対する損害、開示者の善意、および課された制裁の厳格さである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所人権ビル" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれているストラスブールの人権ビル。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU内部告発者指令（2019/1937）
 

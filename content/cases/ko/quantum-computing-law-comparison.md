@@ -4,7 +4,8 @@ name: "양자 컴퓨팅 규제: 다국적 법률 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "기술 규제"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/IBM_Quantum_System_One.jpg/1280px-IBM_Quantum_System_One.jpg"
+imageCredit: "OJB Quantum, <a href=\"https://commons.wikimedia.org/wiki/File:IBM_Quantum_System_One.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Quantum_computing"
 lastUpdated: "2026-03-16"
@@ -66,6 +67,11 @@ lastUpdated: "2026-03-16"
 - **NIST 포스트양자 암호 표준 (2024년 8월):** NIST가 세 가지 포스트양자 암호 표준을 확정하였다: FIPS 203 (ML-KEM, CRYSTALS-Kyber 기반), FIPS 204 (ML-DSA, CRYSTALS-Dilithium 기반), FIPS 205 (SLH-DSA, SPHINCS+ 기반). FALCON에 기반한 네 번째 표준은 2025년에 예상된다.
 - **CHIPS 및 과학법 (Pub. L. 117-167, 2022):** 양자정보과학 연구에 상당한 자금을 인가하였으며, 양자 컴퓨팅 인력 양성 및 국가양자이니셔티브 자문위원회에 관한 조항을 포함한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/NIST_campus_aerial_2019.jpg/1280px-NIST_campus_aerial_2019.jpg" alt="메릴랜드주 게이더스버그의 NIST 캠퍼스 항공 사진" loading="lazy" />
+<figcaption>메릴랜드주 게이더스버그의 미국 국립표준기술연구소(NIST) 캠퍼스. NIST는 2024년 8월 양자내성암호 표준 FIPS 203·204·205를 확정했다.<span class="credit">Antony-22, <a href="https://commons.wikimedia.org/wiki/File:NIST_campus_aerial_2019.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 수출통제
 
 산업안보국(BIS)은 양자 기술에 대한 수출통제를 점진적으로 강화해왔다:
@@ -80,6 +86,11 @@ lastUpdated: "2026-03-16"
 - **United States v. Jin (2023):** 법무부가 전 구글 엔지니어를 초전도 큐비트 아키텍처와 양자 알고리즘 관련 양자 컴퓨팅 영업비밀 절도 혐의로 기소하였으며, 경제스파이법(18 U.S.C. § 1831) 및 영업비밀보호법(18 U.S.C. § 1836) 위반을 적용하였다.
 - **CISA 양자 대비 자문 (2024년):** 사이버보안 및 인프라보안국이 연방 민간 기관들에 암호 목록을 완료하고 "지금 수집, 나중에 해독(harvest now, decrypt later)" 공격에 가장 취약한 시스템을 식별하도록 요구하는 구속력 있는 운영 지침을 발표하였다.
 - **NSA CNSA 2.0 슈트 (2022년):** NSA가 국가안보 시스템의 양자저항 알고리즘 전환 일정을 확립하는 상용 국가안보 알고리즘 슈트 2.0을 발표하였으며, 소프트웨어는 2030년, 펌웨어 및 하드웨어는 2033년까지 ML-KEM과 ML-DSA의 의무적 도입을 규정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Wire_Bonded_Superconducting_Quantum_Chip_with_6_Transmons_001.png/1280px-Wire_Bonded_Superconducting_Quantum_Chip_with_6_Transmons_001.png" alt="트랜스몬 큐비트 6개를 갖춘 와이어 본딩 초전도 양자 칩 렌더링" loading="lazy" />
+<figcaption>트랜스몬 큐비트 6개를 갖춘 초전도 양자 칩 렌더링. 영업비밀 형사 사건에서 문제된 큐비트 구조의 예이다.<span class="credit">OJB Quantum, <a href="https://commons.wikimedia.org/wiki/File:Wire_Bonded_Superconducting_Quantum_Chip_with_6_Transmons_001.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 독일
 
@@ -101,11 +112,21 @@ lastUpdated: "2026-03-16"
 
 독일 양자 컴퓨팅 이니셔티브(코로나19 경제 회복 프로그램에 따라 21억 유로 지원)는 독일 및 유럽 연구자들이 접근 가능한 IBM 및 IQM 양자 시스템을 운영하는 율리히 슈퍼컴퓨팅 센터를 중심으로 경쟁력 있는 양자 컴퓨팅 생태계를 구축하는 것을 목표로 한다. 이 이니셔티브는 독일항공우주센터(DLR)에서의 광자 양자 컴퓨터 개발도 지원한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Juelich_FZJ_JSC_a.jpg/1280px-Juelich_FZJ_JSC_a.jpg" alt="율리히 연구센터의 율리히 슈퍼컴퓨팅 센터" loading="lazy" />
+<figcaption>율리히 연구센터의 율리히 슈퍼컴퓨팅 센터. 독일과 유럽 연구자가 이용할 수 있는 양자 시스템을 운영한다.<span class="credit">JiriMatejicek, <a href="https://commons.wikimedia.org/wiki/File:Juelich_FZJ_JSC_a.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 주요 사례
 
 - **BSI 주요기반시설 양자 위험 평가 (2025년):** BSI가 독일 주요기반시설 부문 전반의 양자 취약성에 대한 포괄적 평가를 완료하여, 에너지 전력망 통신 시스템의 65%와 통신 백본 암호화의 72%가 양자 취약 알고리즘에 의존하고 있음을 발견하였으며, 이에 따라 BSI-KritisV에 의한 의무적 전환 일정이 촉발되었다.
 - **BAFA 양자 수출 거부 (2024년):** BAFA가 중국 국가 양자 연구 프로그램과 관련된 실체에 대한 양자 컴퓨팅 부품의 수출 라이선스를 거부하였으며, 군사적 최종 용도 우려에 기초하여 EU 이중용도 규정 제4조에 따른 포괄적 통제를 적용하였다.
 - **프라운호퍼-IBM 양자 파트너십 검토 (2023년):** 연방카르텔청(Bundeskartellamt)이 프라운호퍼협회와 IBM 간 양자 컴퓨팅 접근을 위한 전략적 파트너십의 경쟁법적 시사점을 검토하여, 개방적 접근 원칙의 필요성을 지적하면서 경쟁법상 해당 협정을 승인하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/IBM_Q_system_%28Fraunhofer_2%29.jpg/1280px-IBM_Q_system_%28Fraunhofer_2%29.jpg" alt="독일 에닝겐의 IBM Quantum System One" loading="lazy" />
+<figcaption>프라운호퍼 협회와의 협력으로 운영되는 독일 에닝겐의 IBM Quantum System One. 이 협력은 연방카르텔청의 심사를 받았다.<span class="credit">IBM Research, <a href="https://commons.wikimedia.org/wiki/File:IBM_Q_system_(Fraunhofer_2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 유럽인권재판소 / EU 체계
 

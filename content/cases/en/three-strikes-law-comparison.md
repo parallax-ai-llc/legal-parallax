@@ -4,7 +4,8 @@ name: "Three Strikes Laws: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Procedure", "Sentencing Law", "Recidivism Policy"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Avenal_State_Prison,_Avenal,_California_(20961446413).jpg/1280px-Avenal_State_Prison,_Avenal,_California_(20961446413).jpg"
+imageCredit: "Ken Lund from Reno, Nevada, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Avenal_State_Prison,_Avenal,_California_(20961446413).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Three-strikes_law"
 lastUpdated: "2026-03-11"
@@ -83,6 +84,11 @@ California's three strikes law, the most far-reaching in the nation, was enacted
 
 **Ewing v. California, 538 U.S. 11 (2003):** The Supreme Court upheld California's three strikes law against an Eighth Amendment challenge. Gary Ewing received 25 years to life for stealing three golf clubs (valued at approximately $1,200) as his third strike. Justice O'Connor's plurality opinion held that the sentence was not grossly disproportionate, applying a "narrow proportionality principle" that grants states broad discretion in sentencing recidivists.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="United States Supreme Court Building, Washington, D.C." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which upheld California's three strikes law in Ewing v. California (2003).<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Lockyer v. Andrade, 538 U.S. 63 (2003):** The Court upheld a 50-years-to-life sentence (two consecutive terms) for shoplifting $150 worth of videotapes as a third strike, finding no clearly established federal law prohibiting the sentence.
 
 ### California Proposition 36 (2012) -- Three Strikes Reform Act
@@ -126,9 +132,19 @@ Preventive detention is a measure of reform and prevention (Maßregel der Besser
 
 **M. v. Germany, Application No. 19359/04, Judgment of December 17, 2009:** The ECHR found that the retroactive extension of preventive detention beyond the previous ten-year maximum violated Article 5(1) (right to liberty) and Article 7(1) (no punishment without law). The Court classified Sicherungsverwahrung as a "penalty" for Convention purposes because, in practice, conditions of detention were indistinguishable from ordinary imprisonment.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="European Court of Human Rights building, Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights, whose M. v. Germany judgment (2009) forced reform of preventive detention.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 This landmark judgment precipitated comprehensive reform:
 
 **Federal Constitutional Court, BVerfG 2 BvR 2365/09 (2011):** The BVerfG declared the existing Sicherungsverwahrung provisions unconstitutional and imposed a transitional regime requiring fundamental reform by May 2013. The Court required that preventive detention be qualitatively different from imprisonment (Abstandsgebot -- distance requirement).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Federal Constitutional Court of Germany, Karlsruhe" loading="lazy" />
+<figcaption>The Federal Constitutional Court, which declared the preventive detention provisions unconstitutional in 2011.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Reform Act of 2013:** The reformed provisions require:
 - Separate facilities or separate wings with distinct conditions

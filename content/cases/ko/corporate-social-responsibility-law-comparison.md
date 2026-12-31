@@ -4,7 +4,8 @@ name: "기업의 사회적 책임: 국제 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["기업법", "ESG 규제", "지속가능성법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg"
+imageCredit: "KenSwe72, <a href=\"https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporate_social_responsibility"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-11"
 
 금융위원회는 2021년 KOSPI 상장회사에 대한 단계적 ESG 공시 의무를 발표하였다: 자산 2조 원 초과 기업은 2025년부터, 모든 KOSPI 상장회사는 2030년부터 적용된다. 공시 요건은 ISSB(국제지속가능성기준위원회) 기준과 TCFD(기후 관련 재무정보 공개 태스크포스) 체계를 포함한 국제 기준에 부합한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="부산의 한국거래소 본사" loading="lazy" />
+<figcaption>금융위원회의 단계적 ESG 공시 의무화는 한국거래소 코스피 시장 상장사에 적용되며, 2025년 대형사부터 시작된다.<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 중대재해 처벌 등에 관한 법률
 
 2022년 1월 27일 시행된 이 획기적 법률은 안전·보건 의무 불이행으로 사망 또는 중상해가 발생한 경우 사업주 및 경영책임자에게 형사책임을 부과한다. 처벌에는 최소 1년의 징역과 실제 손해액의 최대 5배의 징벌적 손해배상이 포함된다. 이 법은 산업재해와 공중안전사고 모두에 적용되며, 50인 이상 사업장에 적용된다(2024년 1월부터 당초 5인 이상 기준에서 하향 조정).
@@ -60,6 +66,11 @@ lastUpdated: "2026-03-11"
 ### SEC 기후 공시
 
 SEC는 2024년 3월 6일 기후 관련 공시 최종 규정을 채택하여, 상장회사에 중요한 기후 관련 위험, 위험관리 절차, Scope 1 및 Scope 2 온실가스 배출량(대형 가속공시 기업 및 가속공시 기업 대상), 심각한 기상현상 및 기타 자연재해의 재무적 영향을 공시하도록 요구하였다. 이 규정은 즉시 여러 연방법원에서 이의가 제기되었으며, SEC는 사법심사 계류 중 자발적으로 규정을 정지하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="워싱턴 D.C.의 미국 증권거래위원회 본부" loading="lazy" />
+<figcaption>SEC는 2024년 3월 6일 기후 관련 공시 규칙을 채택했으나 사법 심사가 끝날 때까지 시행을 보류했다.<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 주 차원 ESG 의무
 
@@ -104,6 +115,11 @@ SEC는 2024년 3월 6일 기후 관련 공시 최종 규정을 채택하여, 상
 
 2019년 연방기후보호법(Bundes-Klimaschutzgesetz, KSG)은 연방헌법재판소의 획기적인 Neubauer 판결(BVerfGE 157, 30, 2021년 3월 24일) 이후 2021년 개정되어, 2045년까지 기후중립을 달성하기 위한 구속력 있는 부문별 배출 감축 목표를 설정한다. 헌법재판소는 불충분한 기후보호 조치가 기본법(Grundgesetz) 제2조 및 제20a조에 따른 미래 세대의 기본권을 침해한다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="카를스루에의 연방헌법재판소(Bundesverfassungsgericht)" loading="lazy" />
+<figcaption>연방헌법재판소는 2021년 3월 24일 Neubauer 결정에서 불충분한 기후 보호가 미래 세대의 기본권을 침해한다고 판단했고, 이에 따라 2021년 기후보호법이 개정되었다.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 비재무보고
 
 2017년 CSR 지침 시행법(CSR-Richtlinie-Umsetzungsgesetz)은 EU 지침 2014/95/EU를 이행하여 대형 자본시장 지향 기업에 대한 비재무보고 요건을 도입하였다. 이 요건은 상법(Handelsgesetzbuch, HGB) 개정을 통한 CSRD 시행으로 대체되고 있다.
@@ -137,6 +153,11 @@ SEC는 2024년 3월 6일 기후 관련 공시 최종 규정을 채택하여, 상
 ### ECHR과 환경권
 
 **Klimaseniorinnen v. Switzerland (청구 번호 53600/20, 대재판부 판결 2024년 4월 9일):** 대재판부는 스위스가 기후변화에 대응하기 위한 충분한 조치를 채택하지 못하여 제8조를 위반하였다고 판시하였다. 이 판결은 국가가 적절한 규제 체계를 통해 기후변화에 대한 기업의 기여를 다룰 협약상 적극적 의무를 부담한다는 것을 확립한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 인권궁" loading="lazy" />
+<figcaption>스트라스부르의 대재판부는 Klimaseniorinnen v. Switzerland(2024년 4월 9일) 판결에서 스위스가 충분한 기후 조치를 채택하지 않아 제8조를 위반했다고 판단했다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

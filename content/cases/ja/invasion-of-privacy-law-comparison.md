@@ -4,7 +4,8 @@ name: "プライバシー侵害：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["不法行為法", "プライバシー権", "データ保護"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Louis_Brandeis_portrait%2C_1915.jpg/250px-Louis_Brandeis_portrait%2C_1915.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Louis_Brandeis_portrait,_1915.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Invasion_of_privacy"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-11"
 ### 憲法上の基盤
 
 憲法第17条は「すべての国民は私生活の秘密と自由を侵害されない」（모든 국민은 사생활의 비밀과 자유를 침해받지 아니한다）と規定している。第18条は通信の秘密を保障している。憲法裁判所（헌법재판소）はこれらの規定を拡張的に解釈してきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="韓国憲法裁判所" loading="lazy" />
+<figcaption>憲法第10条と第17条から個人情報自己決定権を導き出した韓国憲法裁判所。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **指紋収集決定（2005HunMa513、2005年）：** 憲法裁判所は「情報自己決定権」（개인정보자기결정권）を憲法上保護される権利として認め、国民身分証明書のための義務的な指紋収集には厳格な比例性審査が必要であると判示した。
 
@@ -99,6 +105,11 @@ PIPA第39条は、データ取扱者の故意または重過失によるPIPA違�
 
 **情報自己決定権（Recht auf informationelle Selbstbestimmung）：** 国勢調査判決（Volkszaehlungsurteil, BVerfGE 65, 1、1983年12月15日）で確立されたこの権利は、個人情報の開示および使用を決定する個人の権限を保障している。連邦憲法裁判所は、人格の自由な発展には個人データの無制限な収集、保存、使用、および伝送に対する保護が必要であると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG" alt="カールスルーエの連邦憲法裁判所" loading="lazy" />
+<figcaption>1983年の国勢調査判決で情報自己決定権を確立した連邦憲法裁判所。<span class="credit">Guido Radig at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **IT システムの機密性および完全性に関する権利（Grundrecht auf Gewaehrleistung der Vertraulichkeit und Integritaet informationstechnischer Systeme）：** 連邦トロイの木馬判決（BVerfGE 120, 274、2008年2月27日）で確立されたこの「コンピュータ基本権」は、個人のITシステムへの国家による侵入に対して保護する。
 
 ### 不法行為上の保護
@@ -128,6 +139,11 @@ PIPA第39条は、データ取扱者の故意または重過失によるPIPA違�
 規則（EU）2016/679は、2018年5月25日から適用され、EU及びEEA全域にわたる包括的なデータ保護規則を確立している。主要な規定は以下のとおりである：
 
 **第5条――原則：** 合法性、公正性、透明性；目的の限定；データの最小化；正確性；保存の限定；完全性および機密性；説明責任。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>GDPRの最終的な解釈機関である欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第17条――消去権：** CJEU のGoogle Spain SL v. AEPD（C-131/12、2014年）判決に基づく「忘れられる権利」であり、同判決は検索エンジン運営者が処理目的との関係で不適切、無関係、または過度な結果を非表示にしなければならないと判示した。
 

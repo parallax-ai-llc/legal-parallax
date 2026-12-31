@@ -4,7 +4,8 @@ name: "강제노동 수입금지: 국가 간 비교분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "통상법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/U_S_Customs_%26_Border_Protection_Port_of_New_York_-_Newark_Resumes_Vessel_and_Cargo_Container_Inspection_Following_Hurricane_Sandy_%288167655254%29.jpg/1280px-U_S_Customs_%26_Border_Protection_Port_of_New_York_-_Newark_Resumes_Vessel_and_Cargo_Container_Inspection_Following_Hurricane_Sandy_%288167655254%29.jpg"
+imageCredit: "CBP Photography, <a href=\"https://commons.wikimedia.org/wiki/File:U_S_Customs_%26_Border_Protection_Port_of_New_York_-_Newark_Resumes_Vessel_and_Cargo_Container_Inspection_Following_Hurricane_Sandy_(8167655254).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Forced_labour"
 lastUpdated: "2026-03-16"
@@ -114,6 +115,11 @@ CBP는 두 가지 주요 수단을 통해 제307조를 집행한다:
 
 2022년 6월 21일 시행된 UFLPA는 전 세계적으로 가장 공격적인 강제노동 통상 조치를 대표한다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="미국 의회가 있는 국회의사당(캐피톨) 서쪽 전경" loading="lazy" />
+<figcaption>미국 의회가 있는 국회의사당(캐피톨) 서쪽 전경<span class="credit">Architect of the Capitol (derivative work: O.J.), <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **반증 가능 추정:** 중국 신장 위구르 자치구(XUAR)에서 또는 UFLPA 목록 등재 주체에 의해 전체 또는 일부 채굴, 생산 또는 제조된 모든 상품은 강제노동 제품으로 추정되며, 수입이 금지된다.
 
 **UFLPA 목록:** 국토안보부(DHS)가 의장을 맡고 국무부, 재무부, 상무부, 법무부, 노동부 및 미국 무역대표부가 참여하는 강제노동집행태스크포스(FLETF)가 관리한다. 2024년 현재 목록에는 다음이 포함된다:
@@ -195,6 +201,11 @@ CBP는 두 가지 주요 수단을 통해 제307조를 집행한다:
 
 2024년 11월 19일 채택된 유럽연합 시장에서의 강제노동 제조 제품 금지에 관한 규정은, 단일 시장에서 강제노동 상품을 금지하기 위한 유럽연합 최초의 전용 규범이다. 동 규정은 기업 실사 의무를 부과하는 것이 아니라 제품을 구체적으로 대상으로 하는 집행 메커니즘을 창설함으로써 기존 규범(기업지속가능성실사지침, 유럽연합 분쟁광물규정)을 보완한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="유럽연합 집행위원회 본부인 브뤼셀 베를레몽 빌딩" loading="lazy" />
+<figcaption>유럽연합 집행위원회 본부인 브뤼셀 베를레몽 빌딩<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 금지
 
 제3조는 포괄적 금지를 확립한다: 경제 주체는 강제노동으로 제조된 제품을 유럽연합 시장에 출시하거나 유통하거나, 유럽연합에서 수출해서는 안 된다. 금지 대상은 다음을 포함한다:
@@ -267,9 +278,19 @@ CBP는 두 가지 주요 수단을 통해 제307조를 집행한다:
 
 동 규정은 ILO 제29호 협약 및 2014년 의정서(P029)에 따른 유럽연합의 약속을 이행하는 것으로, 동 의정서는 국가에 강제노동 방지, 피해자 보호 및 구제 접근 보장을 위한 효과적 조치를 요구하여 국제적 체계를 강화하였다. 동 의정서는 2016년 11월 9일 발효되었으며, 모든 유럽연합 회원국이 비준하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ILO_Geneva.JPG/1280px-ILO_Geneva.JPG" alt="제네바의 국제노동기구(ILO) 본부" loading="lazy" />
+<figcaption>제네바의 국제노동기구(ILO) 본부<span class="credit">BiiJii, <a href="https://commons.wikimedia.org/wiki/File:ILO_Geneva.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 유럽인권협약 강제노동 규정
 
 유럽인권협약 제4조는 노예제 및 강제노동을 금지한다. 유럽인권재판소는 이 규정을 광범위하게 해석하였다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 청사" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 청사<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Siliadin v. France(2005):** 유럽인권재판소는 프랑스가 가사 예속에 대한 적절한 형사법적 보호를 제공하지 못하여 제4조를 위반하였다고 판시하였으며, 강제노동을 형사처벌하고 효과적으로 기소해야 할 적극적 의무를 확립하였다.
 

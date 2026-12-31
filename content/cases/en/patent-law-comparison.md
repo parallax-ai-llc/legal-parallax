@@ -4,7 +4,8 @@ name: "Patent Law: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Intellectual Property", "Technology Law", "Innovation Policy"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Drawing_of_the_Incandescent_Light_Bulb_by_Thomas_Edison%2C_01-27-1880_%28Page_1_of_2%29_%285286032634%29.jpg/1280px-Drawing_of_the_Incandescent_Light_Bulb_by_Thomas_Edison%2C_01-27-1880_%28Page_1_of_2%29_%285286032634%29.jpg"
+imageCredit: "The U.S. National Archives, <a href=\"https://commons.wikimedia.org/wiki/File:Drawing_of_the_Incandescent_Light_Bulb_by_Thomas_Edison,_01-27-1880_(Page_1_of_2)_(5286032634).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Patent"
 lastUpdated: "2026-03-11"
@@ -62,11 +63,21 @@ Korean courts may grant injunctive relief (Article 126), damages calculated thro
 
 The United States patent system, authorized by Article I, Section 8, Clause 8 of the Constitution ("to promote the Progress of Science and useful Arts"), provides one of the most extensive and litigated patent frameworks in the world.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Usptojamesmadisonbuildingsouthside.jpg/1280px-Usptojamesmadisonbuildingsouthside.jpg" alt="The James Madison Building in Alexandria, Virginia, headquarters of the USPTO." loading="lazy" />
+<figcaption>The James Madison Building in Alexandria, Virginia, headquarters of the USPTO.<span class="credit">Coolcaesar, <a href="https://commons.wikimedia.org/wiki/File:Usptojamesmadisonbuildingsouthside.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **35 U.S.C. -- Patent Act:** The patent statute establishes patentability requirements, prosecution procedures, patent rights, and enforcement mechanisms. The America Invents Act (AIA, Pub. L. 112-29, signed September 16, 2011) represented the most significant reform since the Patent Act of 1952, transitioning from first-to-invent to first-inventor-to-file, creating inter partes review (IPR) and other administrative validity challenges, and eliminating interference proceedings.
 
 ### Subject Matter Eligibility (Section 101)
 
 The Supreme Court's decision in Alice Corp. v. CLS Bank International, 573 U.S. 208 (2014), established a two-step test for patent eligibility under Section 101: (1) determine whether the patent claims are directed to a patent-ineligible concept (abstract idea, law of nature, or natural phenomenon); and (2) if so, determine whether the claim elements, individually or as an ordered combination, transform the nature of the claim into a patent-eligible application. The Alice decision has significantly restricted software and business method patents, generating ongoing uncertainty and substantial litigation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The United States Supreme Court Building in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Inter Partes Review (IPR)
 
@@ -90,6 +101,11 @@ Germany operates a dual patent system comprising national patents (Patentgesetz,
 
 Germany's distinctive bifurcated system separates infringement and validity proceedings:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/2012-07-18-Bundespatentgericht-24.jpg/1280px-2012-07-18-Bundespatentgericht-24.jpg" alt="The Federal Patent Court (Bundespatentgericht) in Munich, which hears patent nullity actions." loading="lazy" />
+<figcaption>The Federal Patent Court (Bundespatentgericht) in Munich, which hears patent nullity actions.<span class="credit">Tobias Klenze, <a href="https://commons.wikimedia.org/wiki/File:2012-07-18-Bundespatentgericht-24.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **Infringement Courts (Verletzungsgerichte):** Civil courts -- primarily the Landgerichte (District Courts) of Mannheim, Düsseldorf, and Munich -- adjudicate patent infringement claims. These courts may not invalidate patents but may stay infringement proceedings pending the outcome of parallel validity challenges. The Mannheim and Düsseldorf courts have developed particular expertise and attract a disproportionate share of European patent litigation.
 
 **Federal Patent Court (Bundespatentgericht):** Located in Munich, the Bundespatentgericht has exclusive jurisdiction over patent validity challenges (Nichtigkeitsklagen). The Court's technically qualified judges (including judges with scientific or engineering backgrounds) conduct thorough examination of validity issues. Decisions are appealable to the Bundesgerichtshof (Federal Court of Justice).
@@ -111,6 +127,11 @@ The Gesetz über Arbeitnehmererfindungen (Act on Employee Inventions, ArbnErfG) 
 ### European Patent Convention (EPC)
 
 The European Patent Convention, signed on October 5, 1973, and substantially revised in 2000 (EPC 2000), established the European Patent Organisation and the European Patent Office (EPO). The EPC provides for centralized patent examination and grant through a single application to the EPO, which, upon grant, produces a bundle of national patents in the designated contracting states.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/20230410_European_Patent_Office_Munich.jpg/1280px-20230410_European_Patent_Office_Munich.jpg" alt="The European Patent Office headquarters in Munich." loading="lazy" />
+<figcaption>The European Patent Office headquarters in Munich.<span class="credit">Flocci Nivis, <a href="https://commons.wikimedia.org/wiki/File:20230410_European_Patent_Office_Munich.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Patentability (Articles 52-57):** Article 52(1) provides that European patents shall be granted for inventions in all fields of technology that are new, involve an inventive step, and are susceptible of industrial application. Article 52(2)-(3) excludes from patentability (to the extent they relate to such subject matter "as such") discoveries, scientific theories, mathematical methods, aesthetic creations, computer programs, and presentations of information.
 

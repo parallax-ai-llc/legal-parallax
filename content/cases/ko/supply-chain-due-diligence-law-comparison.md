@@ -4,7 +4,8 @@ name: "공급망 실사: 비교법적 분석"
 date: "2026-03-16"
 nationality: "국제"
 occupation: ["법률 분석", "비교법", "기업 책임"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Steam_shovel_loading_copper_and_cobalt_ore_to_be_processed_at_Musonoi_Mine.jpg/1280px-Steam_shovel_loading_copper_and_cobalt_ore_to_be_processed_at_Musonoi_Mine.jpg"
+imageCredit: "Gécamines (Zairian company), <a href=\"https://commons.wikimedia.org/wiki/File:Steam_shovel_loading_copper_and_cobalt_ore_to_be_processed_at_Musonoi_Mine.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Supply_chain_due_diligence"
 lastUpdated: "2026-03-16"
@@ -75,6 +76,11 @@ lastUpdated: "2026-03-16"
 
 미국은 포괄적 체계가 아닌 대상별·쟁점별 접근방식으로 공급망 실사를 추구하고 있다. 가장 중요한 법률은 공급망 내 강제노동을 다루며, 일반적 인권 또는 환경 실사를 요구하는 연방 법률은 존재하지 않는다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/President_Joe_Biden_signs_HR_6256.jpg/1280px-President_Joe_Biden_signs_HR_6256.jpg" alt="2021년 12월 위구르 강제노동방지법(H.R. 6256)에 서명하는 바이든 대통령." loading="lazy" />
+<figcaption>2021년 12월 위구르 강제노동방지법(H.R. 6256)에 서명하는 바이든 대통령.<span class="credit">The White House, <a href="https://commons.wikimedia.org/wiki/File:President_Joe_Biden_signs_HR_6256.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 위구르 강제노동방지법 (UFLPA)
 
 2021년 12월 23일 서명되어 2022년 6월 21일 시행된 UFLPA는 중국 신장 위구르 자치구(XUAR)에서 전체적으로 또는 부분적으로 채굴, 생산 또는 제조된 상품이 강제노동으로 생산된 것으로 추정하는 반증 가능한 추정을 확립하며, 따라서 관세법 제307조에 따라 미국 입국이 금지된다:
@@ -114,6 +120,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 독일은 2021년 7월 16일 공급망실사의무법(LkSG, Lieferkettensorgfaltspflichtengesetz)을 제정하여 주요 EU 회원국 중 최초로 포괄적 공급망 실사 법률을 채택하였다. LkSG는 유엔 기업과 인권에 관한 이행원칙 및 OECD 다국적기업 가이드라인의 독일적 이행을 반영한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="연방하원(분데스타크)이 있는 베를린 제국의회 의사당. 2021년 공급망 실사법(Lieferkettengesetz)을 통과시켰으며 2023년부터 시행되었다." loading="lazy" />
+<figcaption>연방하원(분데스타크)이 있는 베를린 제국의회 의사당. 2021년 공급망 실사법(Lieferkettengesetz)을 통과시켰으며 2023년부터 시행되었다.<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 범위 및 적용
 
@@ -178,6 +189,11 @@ LkSG 제3조 제3항은 이 법에 따른 실사 의무 위반이 민사 책임�
 ### 기업지속가능성실사지침 (CSDDD)
 
 CSDDD (Directive 2024/1760)는 2024년 2월 독일을 포함한 여러 회원국이 제안을 저지하겠다고 위협하여(독일은 기권) 거의 무산될 뻔한 논쟁적 협상 끝에 2024년 7월 5일 채택되었으며, EU 전역에 의무적 인권 및 환경 실사를 확립한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="2024년 기업 지속가능성 실사 지침(CSDDD)을 채택한 유럽의회 본회의장." loading="lazy" />
+<figcaption>2024년 기업 지속가능성 실사 지침(CSDDD)을 채택한 유럽의회 본회의장.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 범위
 

@@ -4,7 +4,8 @@ name: "Regulierung der Gig-Economy: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Arbeitsrecht", "Plattformökonomie", "Soziale Sicherung"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Uber_drivers_on_strike_at_Montparnasse%2C_Paris_3_February_2016.jpg/1280px-Uber_drivers_on_strike_at_Montparnasse%2C_Paris_3_February_2016.jpg"
+imageCredit: "Guilhem Vellut from Paris, France, <a href=\"https://commons.wikimedia.org/wiki/File:Uber_drivers_on_strike_at_Montparnasse,_Paris_3_February_2016.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gig_worker"
 lastUpdated: "2026-03-11"
@@ -73,6 +74,11 @@ Die Einstufung von Gig-Beschäftigten war in den 2020er Jahren das rechtlich ums
 
 **Dynamex Operations West v. Superior Court (2018):** Der Oberste Gerichtshof Kaliforniens übernahm den ABC-Test zur Bestimmung des Arbeitnehmerstatus nach den staatlichen Lohnverordnungen: Eine Arbeitskraft ist ein Arbeitnehmer, es sei denn, der einstellende Auftraggeber beweist, dass (A) die Arbeitskraft frei von Kontrolle und Weisung ist, (B) die Arbeitskraft Arbeit außerhalb des üblichen Geschäftsbetriebs des einstellenden Auftraggebers ausführt und (C) die Arbeitskraft üblicherweise in einem unabhängig etablierten Gewerbe oder Geschäft tätig ist.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/California_State_Capitol.jpg/1280px-California_State_Capitol.jpg" alt="Das California State Capitol in Sacramento, wo 2019 AB 5 verabschiedet wurde." loading="lazy" />
+<figcaption>Das California State Capitol in Sacramento, wo 2019 AB 5 verabschiedet wurde.<span class="credit">Ronbo76, Killiondude, <a href="https://commons.wikimedia.org/wiki/File:California_State_Capitol.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **AB 5 (2019):** Kodifizierte den ABC-Test als Standardeinstufung. Die "B"-Komponente erwies sich für Plattformunternehmen als besonders schwierig, da es schwer zu argumentieren ist, dass ein Fahrdienstfahrer Arbeit "außerhalb des üblichen Geschäftsbetriebs" eines Fahrdienstunternehmens ausführt.
 
 **Proposition 22 (2020):** Eine von Uber, Lyft, DoorDash und Instacart mit 200 Mio. USD finanzierte Wahlinitiative nahm App-basierte Transport- und Lieferunternehmen von AB 5 aus. Prop 22 schuf ein hybrides "unabhängiger Auftragnehmer mit Leistungen"-Modell, das Einkommen von mindestens 120 Prozent des lokalen Mindestlohns für aktive Zeit, Gesundheitsvorsorge-Zuschüsse für Fahrer mit durchschnittlich 15+ Stunden pro Woche und eine Unfallversicherung garantiert. Ein kalifornisches Superior Court erklärte Prop 22 im August 2021 für verfassungswidrig, aber das California Court of Appeal hob dies im März 2023 auf und bestätigte die Gültigkeit der Maßnahme.
@@ -136,6 +142,11 @@ Am 14. Dezember 2024 nach jahrelangen Verhandlungen verabschiedet, ist die Platt
 
 Die Kommission verabschiedete am 29. Dezember 2022 Leitlinien, die klarstellen, dass das EU-Wettbewerbsrecht Kollektivverhandlungen von Solo-Selbständigen, die sich in einer mit Arbeitnehmern vergleichbaren Situation befinden, nicht verhindert. Damit wird die kartellrechtliche Hürde angegangen, die Plattformbeschäftigte, die als selbständig eingestuft waren, daran hinderte, kollektiv zu verhandeln.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Der Plenarsaal des Europäischen Parlaments, das 2024 die Plattformarbeitsrichtlinie annahm." loading="lazy" />
+<figcaption>Der Plenarsaal des Europäischen Parlaments, das 2024 die Plattformarbeitsrichtlinie annahm.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### EuGH
 
 **Uber BV v. Aslam (UK Supreme Court, 2021):** Obwohl technisch ein post-Brexit entschiedener britischer Fall, war die einstimmige Entscheidung des UK Supreme Court, dass Uber-Fahrer "Worker" sind, die Anspruch auf Mindestlohn, bezahlten Urlaub und andere Schutzmaßnahmen haben, in ganz Europa einflussreich.
@@ -145,6 +156,11 @@ Die Kommission verabschiedete am 29. Dezember 2022 Leitlinien, die klarstellen, 
 ### Europäische Sozialcharta
 
 Der Europäische Ausschuss für soziale Rechte hat sich mit Plattformarbeit durch seine Auslegung von Artikel 1 (Recht auf Arbeit) und Artikel 4 (Recht auf angemessene Entlohnung) befasst und festgestellt, dass Staaten sicherstellen müssen, dass Plattformbeschäftigte unabhängig von ihrem Einstufungsstatus Zugang zu fairen Arbeitsbedingungen haben.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Der Gerichtshof der Europäischen Union in Luxemburg." loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

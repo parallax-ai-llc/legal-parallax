@@ -4,7 +4,8 @@ name: "言论自由：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["宪法", "人权", "言论自由"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_speech"
 lastUpdated: "2026-03-11"
@@ -42,6 +43,11 @@ lastUpdated: "2026-03-11"
 ### 刑事诽谤
 
 韩国维持着严格的刑事诽谤制度。《刑法》第307条（형법 제307조）将通过公开指摘事实进行诽谤定为犯罪，最高处两年有期徒刑或500万韩元罚金。值得注意的是，第307条第1款即使所指摘的事实属实也构成诽谤罪，使韩国成为少数几个事实真实性不构成诽谤绝对抗辩的民主国家之一。第309条对通过出版物进行的诽谤处以加重刑罚，最高七年有期徒刑。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="位于首尔的韩国宪法法院大楼" loading="lazy" />
+<figcaption>位于首尔的韩国宪法法院大楼<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 《促进信息通信网络利用和信息保护等相关法律》（정보통신망 이용촉진 및 정보보호 등에 관한 법률），通称《信息通信网法》，此前包含的第70条对网络诽谤处以加重刑事处罚。宪法法院在2016年（2013헌바105）维持了其合宪性，但强调需要严格解释。
 
@@ -92,11 +98,21 @@ lastUpdated: "2026-03-11"
 
 《网络执行法》（Netzwerkdurchsetzungsgesetz，NetzDG）于2017年10月颁布，要求在德国拥有超过200万注册用户的社交媒体平台在收到投诉后24小时内删除"明显违法"的内容，在七日内删除其他违法内容。不遵守规定可被处以最高5000万欧元罚款。NetzDG已被欧盟《数字服务法》（2022/2065号条例，于2024年2月全面生效）部分取代。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="联邦议院所在地柏林国会大厦" loading="lazy" />
+<figcaption>联邦议院所在地柏林国会大厦<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权公约与欧盟
 
 ### 欧洲人权公约第10条
 
 《欧洲人权公约》第10条规定："（1）人人享有言论自由。该权利包括持有意见的自由，以及在不受公共机关干预且不分国界的情况下接收和传递信息和思想的自由……（2）这些自由的行使，由于伴随着义务和责任，得受法律规定的、在民主社会中为国家安全、领土完整或公共安全，为防止骚乱或犯罪，为保护健康或道德，为保护他人的名誉或权利，为防止机密信息泄露，或为维护司法机关的权威和公正性所必要的程式、条件、限制或处罚约束。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院大楼<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧洲人权法院关键判例
 
@@ -111,6 +127,11 @@ lastUpdated: "2026-03-11"
 ### 欧盟宪章与数字服务法
 
 《欧盟基本权利宪章》第11条与欧洲人权公约第10条一致。《数字服务法》（DSA，2022/2065号条例）于2024年2月全面适用，建立了欧盟范围内在线平台内容审核的综合框架，要求内容审核决定的透明度，提供用户救济机制，并对超大型在线平台和搜索引擎施加强化义务。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧盟委员会总部所在的布鲁塞尔贝尔莱蒙大楼" loading="lazy" />
+<figcaption>欧盟委员会总部所在的布鲁塞尔贝尔莱蒙大楼<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

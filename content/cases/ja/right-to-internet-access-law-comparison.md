@@ -4,7 +4,8 @@ name: "インターネットアクセス権：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "デジタル権利"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Internet_map_1024_-_transparent%2C_inverted.png"
+imageCredit: "The Opte Project, <a href=\"https://commons.wikimedia.org/wiki/File:Internet_map_1024_-_transparent,_inverted.png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.5\">CC BY 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_Internet_access"
 lastUpdated: "2026-03-16"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-16"
 
 - **憲法裁判所決定 2012헌마191（インターネット実名制、2012年）：** 裁判所は大規模プラットフォームへの投稿前に本人確認を求めるインターネット実名確認制度（인터넷 실명제）を表現の自由に対する違憲的制限として無効とした。同決定は匿名でのインターネットアクセスが第21条の下で保護されることを確認した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="2012年にインターネット実名制を違憲とした韓国憲法裁判所。" loading="lazy" />
+<figcaption>2012年にインターネット実名制を違憲とした韓国憲法裁判所。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 - **憲法裁判所決定 2018헌마730（インターネットアクセス制限、2020年）：** 裁判所は受刑者のインターネットアクセスが完全に拒否された事件を審理した。具体的事実関係（セキュリティ上の懸念）の下で制限を支持しつつも、裁判所はインターネットアクセスが「表現の自由、知る権利、教育を受ける権利を含む基本権の行使と密接に結びついている」ことを認め、刑務所の文脈外では全面的なインターネット拒否が違憲となり得ることを示唆した。
 
 - **ソウル行政裁判所、デジタルデバイドと高齢者のアクセス（2023年）：** 裁判所は、インターネットアクセスやデジタルリテラシーを欠く高齢市民に対する十分な配慮なく、特定の社会福祉給付のサービス提供をデジタルのみに移行した政府の対応が、知能情報化基本法第42条のデジタルデバイド解消義務に違反すると判示した。
@@ -85,6 +91,11 @@ lastUpdated: "2026-03-16"
 ### 主要な判例
 
 - **Packingham v. North Carolina (582 U.S. 98, 2017)：** 最高裁判所は登録性犯罪者のソーシャルメディアへのアクセスを禁止するノースカロライナ州法を違憲とし、インターネットを「現代の公共広場」と呼び、そのアクセスが修正第1条の下で「発言および傾聴のために重要」であると述べた。インターネットアクセス権そのものを確立したわけではないが、同判決はインターネットの民主的参加における根本的役割を認めた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="パッキンガム対ノースカロライナ事件（2017年）を判断した米国連邦最高裁判所。" loading="lazy" />
+<figcaption>パッキンガム対ノースカロライナ事件（2017年）を判断した米国連邦最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 - **Ohio Telecom Association v. FCC (第6巡回区、2025年)：** 第6巡回区控訴裁判所はFCCの2024年のネット中立性規則の復活およびブロードバンドのタイトルII分類を無効とし、West Virginia v. EPA (2022)で確立された「重要問題法理」の下、明確な議会の授権なくFCCがブロードバンドを再分類する権限を有さないと判示した。同判決はブロードバンド規制を法的不確実性の状態に置いている。
 
@@ -118,6 +129,11 @@ BNetzAは電気通信規制機関およびブロードバンド権の執行機�
 
 - **BVerfG、ハルツIV判決（1 BvL 1/09、2010年）：** 連邦憲法裁判所は、基本法第1条第1項の人間の尊厳の保障が第20条第1項の社会国家原理と結びつき、社会的条件の変化に伴って発展する尊厳ある生存最低限に対する基本権を確立すると判示した。この判決はインターネットアクセス権に先行するが、その後の学術的論評および政策は、この原理をインターネット接続が現代的生存の不可欠な構成要素としてのインターネットに明示的に拡張している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="カールスルーエの連邦憲法裁判所。" loading="lazy" />
+<figcaption>カールスルーエの連邦憲法裁判所。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 - **BVerfG、コンピュータ基本権（1 BvR 370/07、2008年）：** 裁判所は「情報技術システムの機密性および完全性の保障に対する基本権」（Grundrecht auf Gewährleistung der Vertraulichkeit und Integrität informationstechnischer Systeme）という新たな基本権を認めた。国家の監視に焦点を当てたものであるが、同判決はデジタルインフラアクセスの憲法的重要性を暗黙のうちに確認した。
 
 - **BSG、社会扶助におけるインターネット費用（B 14 AS 6/18 R、2020年）：** 連邦社会裁判所はインターネットアクセス費用がSGB XIIによってカバーされる標準給付需要の一部であると判示し、福祉受給者がインターネット接続をカバーする援助に対する法的権利を有することを確認した。
@@ -147,6 +163,11 @@ BNetzAは電気通信規制機関およびブロードバンド権の執行機�
 ### 主要な判例
 
 - **Yıldırım v. Turkey (ECtHR, 2012, App. No. 3111/10)：** トルコが単一のページを対象とする裁判所命令に基づきGoogle Sites全体へのアクセスを遮断した場合に第10条の違反を認定した。裁判所は「インターネットは今や個人が表現および情報の自由の権利を行使する主要な手段の一つとなった」と述べた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **Cengiz and Others v. Turkey (ECtHR, 2015, App. No. 48226/10)：** トルコにおけるYouTubeの全面遮断について第10条の違反を認定した。裁判所はYouTubeが「表現の自由を行使するための重要なプラットフォーム」となっていることを強調し、全面遮断は不均衡であるとした。
 

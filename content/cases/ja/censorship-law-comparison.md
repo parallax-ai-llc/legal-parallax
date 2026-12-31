@@ -4,7 +4,8 @@ name: "検閲：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["憲法", "表現の自由", "メディア規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Index_Librorum_Prohibitorum_1711.jpg/1280px-Index_Librorum_Prohibitorum_1711.jpg"
+imageCredit: "Drw1, <a href=\"https://commons.wikimedia.org/wiki/File:Index_Librorum_Prohibitorum_1711.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Censorship"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ lastUpdated: "2026-03-11"
 
 憲法裁判所は、禁止される検閲と許容される規制を区別する詳細な法理を展開してきた：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="ソウルの憲法裁判所庁舎" loading="lazy" />
+<figcaption>憲法裁判所は2001年の映画等級分類決定のように、憲法第21条が禁じる事前検閲と許容される等級分類とを区別してきた。<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **映画等級制度（2001헌가27、2001年）：** 裁判所は、映像物等級委員会（영상물등급위원회）が運営する義務的映画等級制度を合憲と判示した。年齢別等級を義務付ける分類制度は、映画の上映自体を妨げるものではなく、年齢の適切性に基づいて観客を制限するにすぎない限り、検閲に該当しないとした。
 
 **音楽の事前審査（93헌가13、1996年）：** 裁判所は、音楽録音物を配布前に政府指定機関の事前審査に付すことを義務付ける要件を違憲と判示し、これが違憲の検閲に当たるとした。
@@ -66,6 +72,11 @@ KCSCは、特に政府に批判的な政治的コンテンツに関して、過�
 ### 事前抑制の法理
 
 **Near v. Minnesota, 283 U.S. 697 (1931)：** ミネソタ州の「悪意ある、スキャンダラスな、名誉毀損的な」新聞の出版を差し止めることを裁判所に認める法律を違憲とし、事前抑制には「重い違憲の推定」が伴うことを確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>連邦最高裁判所は New York Times Co. v. United States（1971年）で、機密文書ペンタゴン・ペーパーズの公表差止めを認めなかった。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **New York Times Co. v. United States, 403 U.S. 713 (1971)：** ペンタゴン・ペーパーズ事件は、機密文書の出版差止めを求める政府の試みを棄却し、事前抑制のほぼ絶対的な禁止を再確認した。
 
@@ -115,11 +126,21 @@ KCSCは、特に政府に批判的な政治的コンテンツに関して、過�
 
 ネットワーク執行法（Netzwerkdurchsetzungsgesetz、NetzDG、2017年）は、ソーシャルメディアプラットフォームに「明白に違法な」コンテンツを24時間以内に、その他の違法コンテンツを7日以内に削除することを義務付けた。NetzDGは、EUデジタルサービス法（DSA、Regulation 2022/2065）により一部置き換えられた。DSAは、透明性要件、苦情処理メカニズム、プラットフォームの規模に応じた段階的義務を含む、コンテンツモデレーション義務に関するEU全体の包括的な枠組みを確立している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="連邦議会が置かれるベルリンの帝国議会議事堂" loading="lazy" />
+<figcaption>連邦議会は2017年、明白に違法なコンテンツを24時間以内に削除するようプラットフォームに義務づけるネットワーク執行法（NetzDG）を可決した。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR及びEU
 
 ### ECHR第10条と事前抑制
 
 欧州人権裁判所は、事前抑制に対する強力だが絶対的ではない推定を確立してきた：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所庁舎" loading="lazy" />
+<figcaption>ストラスブールの裁判所は Observer and Guardian v. United Kingdom（1991年）で、書籍公刊後も Spycatcher の抜粋掲載を差し止め続けたことは第10条違反だと判断した。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Observer and Guardian v. United Kingdom (Application No. 13585/88, 1991)：** 裁判所は、ガーディアン紙及びオブザーバー紙がスパイキャッチャー回顧録の抜粋を出版することを禁止する仮差止命令は、情報が秘密である間は第10条に違反しないが、同書が世界中で出版された後も差止めを継続することは第10条に違反すると判示した。
 
@@ -132,6 +153,11 @@ KCSCは、特に政府に批判的な政治的コンテンツに関して、過�
 ### EUデジタルサービス法（DSA）
 
 DSA（Regulation 2022/2065）は2024年2月から完全適用され、段階的なコンテンツモデレーション義務の制度を確立している：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧州委員会本部が置かれるブリュッセルのベルレモン・ビル" loading="lazy" />
+<figcaption>ブリュッセルの欧州委員会は、デジタルサービス法（DSA）に基づき超大規模オンラインプラットフォームを直接監督する。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 | カテゴリー | 義務 |
 |------------|------|

@@ -4,7 +4,8 @@ name: "现代奴隶制与人口贩运：跨法域比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "人权法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg"
+imageCredit: "Gzen92, <a href=\"https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Modern_slavery"
 lastUpdated: "2026-03-16"
@@ -92,6 +93,11 @@ FAR第22.17小节和52.222-50条禁止联邦承包商及分包商从事与贩运
 
 **适用范围：** 初始适用于在德国注册且拥有至少3,000名员工的企业（自2023年1月1日起），扩展至拥有至少1,000名员工的企业（自2024年1月1日起）。该法涵盖企业自身的业务运营、合同伙伴（直接供应商）的行为，以及在获得确证信息的情况下涵盖供应链下游的间接供应商。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="联邦议院所在地柏林国会大厦" loading="lazy" />
+<figcaption>联邦议院所在地柏林国会大厦<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **尽职调查义务：** 企业须建立风险管理体系、进行定期和临时风险分析、制定政策声明、对自身业务领域和直接供应商实施预防措施、在发现违规时采取补救行动、建立投诉机制并每年记录和报告合规情况。
 
 **执法：** 联邦经济和出口管制局(Bundesamt für Wirtschaft und Ausfuhrkontrolle, BAFA)为主管执法机构，有权进行调查、发出合规令，并对年营业额超过4亿欧元的企业处以最高全球年平均营业额2%的罚款。不合规还可能导致最长三年被排除在公共采购之外。
@@ -109,6 +115,11 @@ FAR第22.17小节和52.222-50条禁止联邦承包商及分包商从事与贩运
 欧洲人权法院根据《欧洲人权公约》第4条（禁止奴隶制和强迫劳动）发展了具有变革性的判例法：
 
 **Siliadin v. France (申请号73316/01，2005年)：** 这一里程碑案件中，法院裁定法国违反第4条，未能为一名被迫作为家政工人从事奴役的多哥国民提供充分的刑法保护。法院认定第4条要求各国制定惩罚第4条所禁止行为的刑事立法并在实践中适用该立法，确立了积极义务。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院审判庭<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Rantsev v. Cyprus and Russia (申请号25965/04，2010年)：** 法院裁定人口贩运属于《欧洲人权公约》第4条的范围，认定塞浦路斯和俄罗斯均有违反。法院确立了第4条要求建立打击贩运的立法和行政框架、采取操作性措施保护已识别或潜在受害者以及调查潜在贩运情况的积极义务。
 
@@ -131,6 +142,11 @@ FAR第22.17小节和52.222-50条禁止联邦承包商及分包商从事与贩运
 ### 《企业可持续发展尽职调查指令》(CSDDD)
 
 2024年经过广泛谈判后通过的CSDDD要求达到规定门槛的大型欧盟和非欧盟企业在整个价值链中进行人权和环境尽职调查。指令要求识别、预防、减轻和补救包括强迫劳动和贩运在内的不利人权影响，并确立不遵守尽职调查义务的民事责任。企业还须制定气候转型计划。CSDDD超越了德国的LkSG，覆盖整个价值链（而非仅限于直接供应商加有限的间接供应商覆盖）、确立民事责任并要求气候转型计划。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="布鲁塞尔的欧盟委员会总部(贝尔莱蒙大楼)" loading="lazy" />
+<figcaption>布鲁塞尔的欧盟委员会总部(贝尔莱蒙大楼)<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 欧盟强迫劳动产品法规
 

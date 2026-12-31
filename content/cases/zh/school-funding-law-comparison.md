@@ -4,7 +4,8 @@ name: "教育经费制度：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "教育财政法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/South_High_School%2C_Cleveland%2C_Ohio_-_DPLA_-_21127c66aef47327a5a0d971ba345ee9_%28page_1%29.jpg/1280px-South_High_School%2C_Cleveland%2C_Ohio_-_DPLA_-_21127c66aef47327a5a0d971ba345ee9_%28page_1%29.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:South_High_School,_Cleveland,_Ohio_-_DPLA_-_21127c66aef47327a5a0d971ba345ee9_(page_1).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Education_finance"
 lastUpdated: "2026-03-16"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-16"
 4. "教育的自主性、专业性和政治中立性以及高等院校的自治应予保障。"
 5. "国家应促进终身教育。"
 6. "有关教育制度的基本事项，包括学校教育和终身教育、教育行政、教育经费以及教师地位，应由法律确定。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Seoul_Seobu_Office_of_Education.jpg/1280px-Seoul_Seobu_Office_of_Education.jpg" alt="首尔市教育厅下属西部教育支援厅。各市道教育厅负责向学校分配地方教育财政拨款。" loading="lazy" />
+<figcaption>首尔市教育厅下属西部教育支援厅。各市道教育厅负责向学校分配地方教育财政拨款。<span class="credit">95016maphack, <a href="https://commons.wikimedia.org/wiki/File:Seoul_Seobu_Office_of_Education.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### 公共经费架构
 
@@ -73,6 +79,11 @@ lastUpdated: "2026-03-16"
 ### 宪法框架
 
 美国呈现出最为复杂和争议性最强的教育经费格局，其特征是缺乏联邦宪法规定的受教育权以及各州之间的巨大差异。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="华盛顿特区的美国联邦最高法院大楼。在San Antonio Independent School District v. Rodriguez案(1973年)中裁定受教育并非联邦宪法上的基本权利。" loading="lazy" />
+<figcaption>华盛顿特区的美国联邦最高法院大楼。在San Antonio Independent School District v. Rodriguez案(1973年)中裁定受教育并非联邦宪法上的基本权利。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### San Antonio v. Rodriguez案与联邦宪法
 
@@ -119,6 +130,11 @@ Marshall大法官的反对意见主张对平等保护采用渐进式方法，承
 德国教育经费受联邦制结构和各州的文化主权（Kulturhoheit）影响：
 
 **《基本法》第7条第1款：** "整个学校制度应处于国家监督之下。"该条款确立了国家对教育的全面责任，但未具体规定经费机制。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/2015-02-28_Bonn_Graurheindorfer_Str_157_Vorderansicht.JPG/1280px-2015-02-28_Bonn_Graurheindorfer_Str_157_Vorderansicht.JPG" alt="协调负责学校经费与运营的各州的常设文教部长联席会议(KMK)波恩办公楼。" loading="lazy" />
+<figcaption>协调负责学校经费与运营的各州的常设文教部长联席会议(KMK)波恩办公楼。<span class="credit">Sir James, <a href="https://commons.wikimedia.org/wiki/File:2015-02-28_Bonn_Graurheindorfer_Str_157_Vorderansicht.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **《基本法》第104c条（2017年修正案）：** "联邦可以向各州提供财政援助，用于各州和市镇在财政薄弱市镇的市政教育基础设施方面的重大投资。"该修正案作为教育投资攻势（Investitionsoffensive Bildung）的一部分通过，代表了联邦在教育经费领域权限的重大扩展，克服了此前限制联邦参与教育的传统合作禁令（Kooperationsverbot）。
 
@@ -170,6 +186,11 @@ Marshall大法官的反对意见主张对平等保护采用渐进式方法，承
 ### 受教育权
 
 **《欧洲人权公约》第一议定书第2条：** "任何人不得被剥夺受教育的权利。"该条款确立了各国不得拒绝提供现有教育机构入学机会的消极义务，但也被解释为在教育的质量和可及性方面施加了有限的积极义务。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。《第一议定书》第2条保障受教育权。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。《第一议定书》第2条保障受教育权。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **比利时语言案（Application No. 1474/62，欧洲人权法院，1968年）：** 这一关于受教育权的基础性案例确立了《第一议定书》第2条不要求各国建立或资助任何特定类型的教育，但保障获得现有教育机构的入学权利。法院裁定，虽然不存在以任何特定语言资助教育的义务，但现有机构的经费分配方式不得具有歧视性。
 

@@ -4,7 +4,8 @@ name: "婚姻法：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "家庭法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg"
+imageCredit: "Stefan Schäfer, Lich, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marriage_law"
 lastUpdated: "2026-03-17"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-17"
 
 印度的婚姻法围绕宗教属人法构建，这是殖民管理的遗产，并在宪法中得到保留。印度《宪法》第44条指示国家努力确保统一民法典（UCC），但截至2026年，这一指导原则在国家层面仍未实施——尽管北阿坎德邦于2024年颁布了《北阿坎德邦统一民法典》（2024年第2号法案），成为第一个这样做的邦。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Supreme_Court_of_India_-_Central_Wing.jpg" alt="新德里的印度最高法院" loading="lazy" />
+<figcaption>新德里的印度最高法院<span class="credit">MohitSingh, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_-_Central_Wing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **《1955年印度教婚姻法》（HMA）：** 规范印度教徒、佛教徒、耆那教徒和锡克教徒的婚姻。主要条款包括：
 - 第5条：有效印度教婚姻的条件——任何一方不得有在世配偶，双方必须精神健全，新郎须满21岁、新娘须满18岁，当事人不得在禁止的亲属关系或sapinda关系范围内。
 - 第7条：仪式——印度教婚姻可按照任何一方的习惯仪式举行；当仪式包括saptapadi（围绕圣火走七步）时，婚姻在第七步后完成。
@@ -111,6 +117,11 @@ lastUpdated: "2026-03-17"
 ### 巴西：宪法家庭法
 
 巴西1988年《宪法》通过扩展"家庭"概念超越正式婚姻，改变了家庭法。第226条承认三种家庭形式：婚姻（§1-2）、稳定结合（§3）和单亲家庭（§4）。这种多元化方法使巴西法律区别于形式主义传统。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Supremo_Tribunal_Federal.jpg/1280px-Supremo_Tribunal_Federal.jpg" alt="巴西利亚的联邦最高法院(STF)" loading="lazy" />
+<figcaption>巴西利亚的联邦最高法院(STF)<span class="credit">Everton137, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **婚姻（Casamento）：** 由《民法典》（Lei No. 10.406/2002，第1511-1582条）规范。主要特征：
 - 第1514条：婚姻通过双方在民事机关面前自由同意而缔结。

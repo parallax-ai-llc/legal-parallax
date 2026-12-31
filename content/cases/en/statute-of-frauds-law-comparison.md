@@ -4,7 +4,8 @@ name: "Statute of Frauds and Writing Requirements: Cross-Jurisdictional Comparis
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Contract Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/King_Charles_II_by_John_Michael_Wright_or_studio.jpg/1280px-King_Charles_II_by_John_Michael_Wright_or_studio.jpg"
+imageCredit: "John Michael Wright, <a href=\"https://commons.wikimedia.org/wiki/File:King_Charles_II_by_John_Michael_Wright_or_studio.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Statute_of_frauds"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ Writing requirements for contracts -- the rules mandating that certain agreement
 ### Legal Framework
 
 Korean contract law adheres to the civil law principle of consensualism (의사주의), under which a contract is perfected by the meeting of minds (합의) regardless of whether it is reduced to writing.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho, Seoul. Korean law generally does not require written contracts, though guarantees must be in writing under Article 428-2 of the Civil Act." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho, Seoul. Korean law generally does not require written contracts, though guarantees must be in writing under Article 428-2 of the Civil Act.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Civil Code (민법):** The Civil Code does not contain a general Statute of Frauds equivalent. Article 105 establishes freedom of contract, and Article 527 et seq. govern the formation of contracts without imposing general writing requirements. Oral contracts, including oral contracts for the sale of real property, are valid and enforceable as between the parties.
 
@@ -63,6 +69,11 @@ The Supreme Court has consistently upheld the enforceability of oral contracts. 
 ### Legal Framework
 
 The American Statute of Frauds traces directly to the English Statute of Frauds of 1677 (29 Car. 2 c. 3), enacted to prevent fraud and perjury by requiring written evidence of certain important contracts. Every U.S. state (and the District of Columbia) has enacted some version of the Statute of Frauds, though the specific categories of contracts covered and the exceptions available vary.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Uniform_Commercial_Code.jpg/1280px-Uniform_Commercial_Code.jpg" alt="The Uniform Commercial Code; § 2-201 requires a writing for sales of goods of $500 or more." loading="lazy" />
+<figcaption>The Uniform Commercial Code; § 2-201 requires a writing for sales of goods of $500 or more.<span class="credit">Coolcaesar at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Uniform_Commercial_Code.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Traditional Categories
 
@@ -103,6 +114,11 @@ Critically, non-compliance with the Statute of Frauds renders a contract unenfor
 ### Legal Framework
 
 German law provides one of the most comprehensive and differentiated systems of form requirements in any legal system, reflecting the civil law tradition's systematic approach to legal formalities.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe. Under § 311b BGB, contracts to transfer land require notarial certification (notarielle Beurkundung)." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe. Under § 311b BGB, contracts to transfer land require notarial certification (notarielle Beurkundung).<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Form Categories (BGB §§ 125-129)
 

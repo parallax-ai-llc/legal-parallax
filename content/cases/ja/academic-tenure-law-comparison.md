@@ -4,7 +4,8 @@ name: "学術テニュア制度：法域横断比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "高等教育法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Old_building_of_Heidelberg_University.JPG/1280px-Old_building_of_Heidelberg_University.JPG"
+imageCredit: "Avi1111 dr. avishai teicher, <a href=\"https://commons.wikimedia.org/wiki/File:Old_building_of_Heidelberg_University.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Academic_tenure"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-16"
 韓国の学術テニュア制度は、国の階層的教育伝統と高等教育ガバナンスにおける国家の中心的役割を反映している：
 
 **高等教育法（고등교육법）：** 第14条から第17条が大学教員のカテゴリーを確立している：教授（교수）、副教授（부교수）、助教授（조교수）、および講師（강사）。同法は詳細な任用およびテニュア規定を大統領令および機関の規則に委任している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Seoul_National_University_Main_Gate_at_Night.jpg" alt="ソウル大学校の正門。" loading="lazy" />
+<figcaption>ソウル大学校の正門。<span class="credit">Lawlite, <a href="https://commons.wikimedia.org/wiki/File:Seoul_National_University_Main_Gate_at_Night.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **教育公務員法（교육공무원법）：** 国立および公立大学の教授について、同法は定年退職年齢（現在65歳）までのテニュアを保障する公務員の身分を確立している。第47条は教授の定年退職年齢を65歳と規定し、任命から定年退職までの事実上のテニュア期間を創出している。
 
@@ -72,6 +78,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 米国の学術テニュアは、法定の権利ではなく主に契約的・制度的な取り決めであり、AAUPの規範的枠組みに基づき、機関の方針と労働協約を通じて実施されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Harvard_Yard_im_Sommer.jpg/1280px-Harvard_Yard_im_Sommer.jpg" alt="マサチューセッツ州ケンブリッジのハーバード大学ハーバード・ヤード。" loading="lazy" />
+<figcaption>マサチューセッツ州ケンブリッジのハーバード大学ハーバード・ヤード。<span class="credit">Marco Almbauer, <a href="https://commons.wikimedia.org/wiki/File:Harvard_Yard_im_Sommer.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### AAUP 1940年原則声明
 
@@ -121,6 +132,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 ドイツの学術任用制度は、検討対象のすべての法域の中でテニュア教授に対する最も強力な雇用保護を提供し、終身専門職公務員制度（Berufsbeamtentum）の憲法上の保障に根ざしている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="カールスルーエのドイツ連邦憲法裁判所の図書館と法廷。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所の図書館と法廷。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### ハビリタツィオンの伝統
 
@@ -174,6 +190,11 @@ lastUpdated: "2026-03-16"
 ### EU基本権憲章
 
 **第13条：**「芸術および科学的研究は制約なく自由でなければならない。学問の自由は尊重されなければならない。」この条項は直接的にテニュア制度を義務付けるものではないが、加盟国が学問の自由を保護するのに十分な制度的枠組みを維持するという憲法レベルの期待を確立しており、実際には学者に対する意味のある雇用保護が必要となる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 指令1999/70/ECと学術雇用
 

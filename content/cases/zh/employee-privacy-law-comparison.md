@@ -4,7 +4,8 @@ name: "雇员隐私：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["劳动法", "数据保护", "隐私法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg"
+imageCredit: "Gzen92, <a href=\"https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Employee_monitoring"
 lastUpdated: "2026-03-11"
@@ -122,6 +123,11 @@ BetrVG第87条第1款第6项赋予企业委员会关于引入和使用旨在监�
 
 **秘密视频监控：**联邦劳动法院认定秘密视频监控雇员仅在非常严格的条件下方可进行：存在刑事犯罪的具体嫌疑、没有侵入性更小的调查手段、监控在时间和空间上有限制，以及与所怀疑的犯罪行为相称（BAG 2 AZR 153/11，2012年）。通过不成比例的秘密监控获得的证据在解雇程序中不可采纳。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/26/Bundesarbeitsgericht.jpg" alt="位于埃尔福特的德国联邦劳动法院。" loading="lazy" />
+<figcaption>位于埃尔福特的德国联邦劳动法院。<span class="credit">TomKidd, <a href="https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **私人电子邮件使用：**如果雇主允许私人使用工作电子邮件，雇主将被视为《电信法》（Telekommunikationsgesetz）下的电信提供者，通常被禁止访问私人电子邮件。因此许多雇主要么禁止私人使用，要么通过企业协议（Betriebsvereinbarungen）规定监控条件。
 
 ### 拟议的《雇员数据保护法》
@@ -134,6 +140,11 @@ BetrVG第87条第1款第6项赋予企业委员会关于引入和使用旨在监�
 
 **第88条——雇佣领域的处理：**成员国可就雇员个人数据的处理制定更具体的规则，包括用于招聘、绩效监控、工作场所健康和安全以及终止雇佣关系。此类规则必须包含适当和具体的措施以保障数据主体的人格尊严、合法利益和基本权利。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="位于布鲁塞尔的欧盟委员会总部贝尔莱蒙大厦。" loading="lazy" />
+<figcaption>位于布鲁塞尔的欧盟委员会总部贝尔莱蒙大厦。<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **第9条——特殊类别数据：**处理生物识别数据、健康数据和其他特殊类别数据需要明确同意或第9条第2款规定的有限例外之一（包括第9条第2款(b)项的雇佣法义务）。
 
 **第22条——自动化个人决策：**雇员有权不受完全基于自动化处理——产生法律效力或类似重大影响——的决定的约束。该条款适用于算法绩效评估、自动排班以及人工智能驱动的招聘/解雇决定。
@@ -141,6 +152,11 @@ BetrVG第87条第1款第6项赋予企业委员会关于引入和使用旨在监�
 ### 欧洲人权公约第8条——职场隐私
 
 **Bărbulescu v. Romania（申诉号61496/08，大审判庭2017年9月5日判决）：**大审判庭确立了评估雇主监控雇员通信的详细比例性框架，考虑：雇员是否被告知监控、监控范围和对隐私的侵入程度、雇主是否有合法理由、是否有侵入性更小的方法、对雇员的后果以及是否存在充分的程序保障。未考虑这些因素构成对第8条的违反。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的主审判庭。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的主审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Antović and Mirković v. Montenegro（申诉号70838/13，2017年11月28日判决）：**法院认定大学讲堂的视频监控构成对申请人第8条私人生活的干涉。该判决确立了"私人生活"的概念延伸至职业活动，且在工作场所对雇员的监控属于第8条的范围。
 

@@ -4,7 +4,8 @@ name: "住居の権利：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["憲法", "社会権", "住宅政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/33/Taut_Wilskistrasse_Berlin.jpeg"
+imageCredit: "Gyxmz, <a href=\"https://commons.wikimedia.org/wiki/File:Taut_Wilskistrasse_Berlin.jpeg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_housing"
 lastUpdated: "2026-03-11"
@@ -71,6 +72,11 @@ lastUpdated: "2026-03-11"
 
 1968年の公正住宅法は1968年公民権法の第VIII編として制定され、人種、肌の色、宗教、性別、出身国、家族の状況、および障害に基づく住宅の販売、賃貸、および融資における差別を禁止している。最高裁判所はTexas Department of Housing and Community Affairs v. Inclusive Communities Project, 576 U.S. 519 (2015)において、差別的効果（disparate impact）に基づく請求が公正住宅法の下で認められると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Lbjsigningbill.jpg/1280px-Lbjsigningbill.jpg" alt="公正住宅法を含む1968年公民権法に署名するジョンソン大統領。" loading="lazy" />
+<figcaption>公正住宅法を含む1968年公民権法に署名するジョンソン大統領。<span class="credit">Warren K. Leffler, <a href="https://commons.wikimedia.org/wiki/File:Lbjsigningbill.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 連邦住宅プログラム
 
 **公営住宅：** 約3,300の地方公営住宅当局（PHA）により管理され、約90万世帯に住居を提供している。公営住宅ストックは最盛期から大幅に減少しており、HOPE VIおよび賃貸援助実証（RAD）プログラムが公営住宅を混合所得開発に転換している。
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-11"
 ### Grants Pass v. Johnson (2024)
 
 City of Grants Pass v. Johnson, 603 U.S. ___ (2024)において、最高裁判所は6対3でホームレスに対する一般的な公共野営禁止条例の執行は合衆国憲法修正第8条に基づく残虐かつ異常な刑罰に該当しないと判示した。同判決は、利用可能なシェルターがない場合に屋外での睡眠を犯罪化することは修正第8条に違反するとした第9巡回区控訴裁判所のMartin v. Boise (2018)における判決を覆した。Grants Pass判決は自治体が野営禁止法を執行する能力に対する憲法上の制約を撤廃し、ホームレスへの対処方法に関する議論を再燃させた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="グランツパス市対ジョンソン事件（2024年）を判断した米国連邦最高裁判所。" loading="lazy" />
+<figcaption>グランツパス市対ジョンソン事件（2024年）を判断した米国連邦最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## ドイツ
 
@@ -105,6 +116,11 @@ BGB第535条から第580a条に法典化されたドイツの賃貸借法は、�
 
 ベルリン州議会は2020年2月にGesetz zur Mietenbegrenzung im Wohnungswesen in Berlin（Mietendeckel）を制定し、ベルリン全域の住居の家賃を凍結し、場合によっては引き下げた。連邦憲法裁判所は2021年4月15日にこの法律を違憲と判断し（2 BvF 1/20）、賃貸借法（家賃水準を含む）の規制は基本法第74条第1項第1号に基づく連邦政府の専属的競合立法権限に属し、連邦のMietpreisbremseがこの分野を網羅的に占有しており、ラントレベルの家賃規制を排除すると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2021年にベルリン家賃上限法を無効とした連邦憲法裁判所。" loading="lazy" />
+<figcaption>2021年にベルリン家賃上限法を無効とした連邦憲法裁判所。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 社会住宅
 
 ドイツの社会住宅ストック（Sozialer Wohnungsbau）は、1980年代の約400万戸から2024年には約110万戸に大幅に減少しており、補助対象住宅の手頃さの制限が期限切れとなっている。連邦政府は年間40万戸の新規住宅（うち10万戸は社会住宅）を目標とする建設攻勢（Bau-Offensive）を開始したが、建設実績はこれらの目標を下回っている。
@@ -120,6 +136,11 @@ BGB第535条から第580a条に法典化されたドイツの賃貸借法は、�
 ### ECHR判例法
 
 **Connors v. United Kingdom (Application No. 66746/01、2004年)：** 裁判所は、地方当局のキャラバンサイトからのロマの家族の退去が第8条に違反すると判示した。手続的保障の欠如および家族の状況を考慮しなかったことが、干渉を不均衡なものとした。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **McCann v. United Kingdom (Application No. 19009/04、2008年)：** 大法廷は、住居の喪失は第8条の権利に対する「最も極端な形態の干渉」であり、退去の比例性は独立の裁判所によって判断されなければならないと判示した。
 

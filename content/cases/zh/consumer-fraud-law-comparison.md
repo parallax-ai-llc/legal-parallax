@@ -4,7 +4,8 @@ name: "消费者欺诈：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["消费者保护", "刑法", "商法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Federal_Trade_Commission_Building_3.jpg/1280px-Federal_Trade_Commission_Building_3.jpg"
+imageCredit: "Kurt Kaiser, <a href=\"https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_3.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Consumer_fraud"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 ### 语音钓鱼（보이스피싱）和电信欺诈
 
 韩国经历了严重的语音钓鱼和电信诈骗疫情，2023年报告损失超过7000亿韩元（约5.25亿美元）。政府作出了以下应对：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Voice_Phishing_Caution_Sticker_20200215_141527.jpg/1280px-Voice_Phishing_Caution_Sticker_20200215_141527.jpg" alt="首尔警方提醒防范电话诈骗的贴纸" loading="lazy" />
+<figcaption>首尔警方的电话诈骗（语音钓鱼）警示贴纸；2023年韩国报告的电话诈骗损失超过7000亿韩元。<span class="credit">H. Y. Shin 000, <a href="https://commons.wikimedia.org/wiki/File:Voice_Phishing_Caution_Sticker_20200215_141527.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 **《电信金融诈骗防止特别法》（전기통신금융사기 피해 방지 및 피해금 환급에 관한 특별법）：** 规定：
 - 收到诈骗举报后快速冻结账户
@@ -126,6 +132,11 @@ lastUpdated: "2026-03-11"
 
 德国的消费者欺诈执法模式与美国模式根本不同：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Kirchenallee_-_Verbraucherzentrale_Hamburg.jpg" alt="汉堡消费者中心（Verbraucherzentrale）办公处" loading="lazy" />
+<figcaption>德国的消费者欺诈执法主要依靠竞争者以及各地消费者中心及其联合会（vzbv）等合格消费者组织，而非公共机构。<span class="credit">Oxfordian Kissuth, <a href="https://commons.wikimedia.org/wiki/File:Kirchenallee_-_Verbraucherzentrale_Hamburg.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **竞争者执法：** 根据UWG第8条，竞争者有权对不公平商业行为提起禁令诉讼。这种"私人检察总长"模式意味着市场参与者相互监督对方的行为。
 
 **消费者组织诉讼：** 适格消费者组织（qualifizierte Einrichtungen），最著名的是德国消费者组织联合会（Verbraucherzentrale Bundesverband, vzbv），有权依据UWG第8(3)(3)条和《禁令诉讼法》（Unterlassungsklagengesetz, UKlaG）提起禁令诉讼。
@@ -191,6 +202,11 @@ UCPD在欧盟成员国范围内实现了不公平商业行为法律的最大限�
 ### 数字消费者欺诈
 
 所有司法管辖区都在迅速适应数字消费者欺诈，但欧盟通过DSA的平台义务、UCPD向数字行为的扩展以及《消费者权利指令》对数字内容合同的适用，采取了最全面的监管方式。美国更多依赖联邦贸易委员会对特定不良行为者的执法行动。韩国通过专门立法重点打击电信诈骗。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/SMS_Phishing_Attack_Example.jpg/1280px-SMS_Phishing_Attack_Example.jpg" alt="显示钓鱼短信的智能手机" loading="lazy" />
+<figcaption>智能手机收到的短信钓鱼信息；四个法域均在调整消费者欺诈规则以应对此类数字欺骗。<span class="credit">Johnathan.g.freeman, <a href="https://commons.wikimedia.org/wiki/File:SMS_Phishing_Attack_Example.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 时间线
 

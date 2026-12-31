@@ -4,7 +4,8 @@ name: "Sistemas de Titularidad Académica: Comparación Interjurisdiccional"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Análisis Jurídico", "Derecho Comparado", "Derecho de Educación Superior"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Old_building_of_Heidelberg_University.JPG/1280px-Old_building_of_Heidelberg_University.JPG"
+imageCredit: "Avi1111 dr. avishai teicher, <a href=\"https://commons.wikimedia.org/wiki/File:Old_building_of_Heidelberg_University.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Academic_tenure"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ La titularidad académica -- el sistema de otorgar empleo permanente o casi perm
 El sistema de titularidad académica coreano refleja la tradición educativa jerárquica del país y el papel central del Estado en la gobernanza de la educación superior:
 
 **Higher Education Act (고등교육법):** Los Artículos 14-17 establecen las categorías de profesorado universitario: profesor (교수), profesor asociado (부교수), profesor asistente (조교수) y docente (강사). La Ley delega las regulaciones detalladas de nombramiento y titularidad al decreto presidencial y los estatutos institucionales.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Seoul_National_University_Main_Gate_at_Night.jpg" alt="La puerta principal de la Universidad Nacional de Seúl." loading="lazy" />
+<figcaption>La puerta principal de la Universidad Nacional de Seúl.<span class="credit">Lawlite, <a href="https://commons.wikimedia.org/wiki/File:Seoul_National_University_Main_Gate_at_Night.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Educational Officials Act (교육공무원법):** Para los profesores de universidades nacionales y públicas, esta ley establece el estatus de funcionario con titularidad garantizada hasta la edad de jubilación (actualmente 65 años). El Artículo 47 dispone que la edad de jubilación de los profesores es 65, creando un período de titularidad de facto desde el nombramiento hasta la jubilación obligatoria.
 
@@ -72,6 +78,11 @@ Durante décadas, los docentes sin titularidad (시간강사) en universidades c
 ### Marco Jurídico
 
 La titularidad académica estadounidense es principalmente un acuerdo contractual e institucional más que un derecho estatutario, fundamentado en el marco normativo de la AAUP e implementado a través de políticas institucionales y acuerdos de negociación colectiva.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Harvard_Yard_im_Sommer.jpg/1280px-Harvard_Yard_im_Sommer.jpg" alt="Harvard Yard, en la Universidad de Harvard (Cambridge, Massachusetts)." loading="lazy" />
+<figcaption>Harvard Yard, en la Universidad de Harvard (Cambridge, Massachusetts).<span class="credit">Marco Almbauer, <a href="https://commons.wikimedia.org/wiki/File:Harvard_Yard_im_Sommer.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Declaración de Principios de 1940 de la AAUP
 
@@ -121,6 +132,11 @@ Las decisiones de titularidad han generado litigios significativos:
 ### Marco Jurídico
 
 El sistema alemán de nombramiento académico proporciona las protecciones laborales más fuertes para profesores titulares entre todas las jurisdicciones examinadas, arraigado en la garantía constitucional del Berufsbeamtentum.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Biblioteca y sala de audiencias del Tribunal Constitucional Federal alemán en Karlsruhe." loading="lazy" />
+<figcaption>Biblioteca y sala de audiencias del Tribunal Constitucional Federal alemán en Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### La Tradición de la Habilitation
 
@@ -174,6 +190,11 @@ El Tribunal Constitucional Federal ha vinculado explícitamente la titularidad c
 ### Carta de Derechos Fundamentales de la UE
 
 **Artículo 13:** "Las artes y la investigación científica serán libres de restricciones. La libertad académica será respetada." Esta disposición, aunque no ordena directamente sistemas de titularidad, establece una expectativa de nivel constitucional de que los Estados miembros mantengan marcos institucionales suficientes para proteger la libertad académica, lo que en la práctica requiere protecciones laborales significativas para los académicos.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="El Tribunal de Justicia de la Unión Europea en Luxemburgo." loading="lazy" />
+<figcaption>El Tribunal de Justicia de la Unión Europea en Luxemburgo.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Directiva 1999/70/CE y Empleo Académico
 

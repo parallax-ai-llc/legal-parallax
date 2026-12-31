@@ -4,7 +4,8 @@ name: "培養肉規制：法域横断比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "食品安全法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Cultivated_hamburger%2C_2013.jpg/1280px-Cultivated_hamburger%2C_2013.jpg"
+imageCredit: "Mosa Meat, <a href=\"https://commons.wikimedia.org/wiki/File:Cultivated_hamburger,_2013.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cultured_meat"
 lastUpdated: "2026-03-16"
@@ -56,6 +57,11 @@ MFDSは、EUや米国で見られる政治的に紛糾した議論よりも、�
 
 米国は培養肉に対して独自の二元的規制枠組みを運用しており、これは2019年3月のFDAとUSDA-FSISの間の正式合意によって確立された：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/UPSIDE_Foods_%E2%80%94_the_world%27s_first_FDA_Approval_of_Cultivated_Meat_%2852504910490%29.jpg" alt="培養肉として初めてFDAの市販前協議を通過したUPSIDE Foods(2022年)" loading="lazy" />
+<figcaption>培養肉として初めてFDAの市販前協議を通過したUPSIDE Foods(2022年)。<span class="credit">Steve Jurvetson from Los Altos, USA, <a href="https://commons.wikimedia.org/wiki/File:UPSIDE_Foods_%E2%80%94_the_world%27s_first_FDA_Approval_of_Cultivated_Meat_(52504910490).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 - **FDA管轄権（収穫前）：** FDAは、Federal Food, Drug, and Cosmetic Act (21 U.S.C. § 301 et seq.)に基づく食品安全に関する権限の下で、細胞採取、細胞バンキング、細胞増殖、および細胞分化を監督している。FDAは細胞株、培養培地、足場材料、および全体的な生産プロセスの安全性を評価する市場前協議を実施する。FDAは2022年11月にUpside Foodsに、2023年3月にGOOD Meatに「質問なし」書簡を発行し、製品がヒトの消費に安全であることを確認した。
 - **USDA-FSIS管轄権（収穫後）：** 細胞がバイオリアクターから収穫された後、USDA-FSISがFederal Meat Inspection Act (21 U.S.C. § 601 et seq.)およびPoultry Products Inspection Act (21 U.S.C. § 451 et seq.)に基づき規制権限を引き継ぐ。USDA-FSISは施設許可を付与し、施設検査を実施し、製品表示を承認する。2023年6月、USDA-FSISはUpside FoodsとGOOD Meatに初の商業認可を付与し、培養鶏肉製品の販売を許可した。
 
@@ -75,6 +81,11 @@ MFDSは、EUや米国で見られる政治的に紛糾した議論よりも、�
 - **Upside FoodsおよびGOOD Meatの認可（2023年6月）：** 米国初の培養肉の商業認可であり、当初の販売は高級レストランに限定された。Upside Foodsの培養鶏肉はサンフランシスコのBar Crennで提供され、GOOD Meatの製品はワシントンD.C.のJose Andres氏のChina Chilcanoで提供された。
 - **Turtle Island Foods v. Thompson (W.D. Mo. 2019)：** 植物性食品会社Tofurkyによるミズーリ州の肉表示法への異議申立て。裁判所は合衆国憲法修正第1条の主張を退け、州には消費者の混乱を防止する合理的根拠があると認定した。
 - **フロリダ州培養肉禁止訴訟（2024年～2025年）：** Upside FoodsとGOOD Meatはフロリダ州のSB 1084が休眠通商条項に違反すると主張し、同禁止が州際通商を不当に差別していると訴えた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Good_Meat_Cultivated_Chicken_pasta_dish.jpg/1280px-Good_Meat_Cultivated_Chicken_pasta_dish.jpg" alt="2020年にシンガポールで初めて販売承認を受けたGOOD Meatの培養鶏肉料理" loading="lazy" />
+<figcaption>2020年にシンガポールで初めて販売承認を受けたGOOD Meatの培養鶏肉料理。<span class="credit">Jpatokal, <a href="https://commons.wikimedia.org/wiki/File:Good_Meat_Cultivated_Chicken_pasta_dish.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## ドイツ
 
@@ -100,6 +111,11 @@ EU加盟国として、ドイツの培養肉規制はRegulation (EU) 2015/2283 o
 - **BfR培養肉リスクコミュニケーション（2023年）：** 連邦リスク評価研究所は包括的な消費者コミュニケーション報告書を公表し、ドイツの消費者の62%が培養肉技術を知らないこと、また受容度が教育水準と環境意識と強く相関することを明らかにした。
 - **Aleph FarmsのBVL事前提出会議（2024年）：** イスラエルの培養肉企業Aleph Farmsは、Regulation 2015/2283に基づく新規食品申請の準備として、BVLとの事前提出会議を開催した。これはドイツにおける培養肉の最初の正式な規制当局との協議の一つとなった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Mark_Post_with_Maastricht_Burger.jpg/1280px-Mark_Post_with_Maastricht_Burger.jpg" alt="2013年にロンドンで世界初の培養牛肉バーガーを披露したマーストリヒト大学のマーク・ポスト" loading="lazy" />
+<figcaption>2013年にロンドンで世界初の培養牛肉バーガーを披露したマーストリヒト大学のマーク・ポスト。<span class="credit">Mosa Meat, <a href="https://commons.wikimedia.org/wiki/File:Mark_Post_with_Maastricht_Burger.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 欧州人権条約／EU枠組み
 
 ### 条約条項
@@ -113,6 +129,11 @@ EU加盟国として、ドイツの培養肉規制はRegulation (EU) 2015/2283 o
 ### EU規制枠組み
 
 培養肉に対するEUのアプローチは、予防原則（TFEU第191条(2)）および以下の規制手段によって規定されている：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Kultivierter_Fleischball_von_Mosa_Meat.jpg/1280px-Kultivierter_Fleischball_von_Mosa_Meat.jpg" alt="オランダのMosa Meatによる培養肉ミートボール。EUで販売するには新規食品の認可が必要である" loading="lazy" />
+<figcaption>オランダのMosa Meatによる培養肉ミートボール。EUで販売するには新規食品の認可が必要である。<span class="credit">Mosa Meat, <a href="https://commons.wikimedia.org/wiki/File:Kultivierter_Fleischball_von_Mosa_Meat.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **Regulation (EU) 2015/2283（新規食品規則）：** 主要な規制上の関門である。第10条は申請者に、毒性データ、組成分析、およびアレルゲン性評価を含む新規食品の安全性を証明する書類の提出を義務付けている。EFSAが書類を評価し、科学的意見を公表する。その後、欧州委員会が製品の認可を決定し、加盟国が植物・動物・食品・飼料に関する常設委員会（SCoPAFF）で投票する。
 - **Regulation (EU) No 1829/2003（GM食品および飼料）：** 培養肉の生産に遺伝子改変細胞株が使用される場合に適用される可能性があり、GMO枠組みに基づく追加の認可要件が発動される。

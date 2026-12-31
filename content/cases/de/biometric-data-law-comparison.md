@@ -4,7 +4,8 @@ name: "Regulierung biometrischer Daten: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Technologierecht", "Datenschutzrecht", "Datenschutz"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Fingerprint_scanner_identification.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "Rachmaninoff, <a href=\"https://commons.wikimedia.org/wiki/File:Fingerprint_scanner_identification.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Biometrics"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ Der Credit Information Act (신용정보법) regelt die biometrische Authentifiz
 ### Rechtlicher Rahmen
 
 Die Vereinigten Staaten stützen sich auf bundesstaatliche Datenschutzgesetze für biometrische Daten ohne umfassendes Bundesgesetz und schaffen damit ein Geflecht aus Pflichten, die je nach Jurisdiktion stark variieren.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Illinois_State_Capitol_dome.jpg/1280px-Illinois_State_Capitol_dome.jpg" alt="Kuppel des Illinois State Capitol in Springfield" loading="lazy" />
+<figcaption>Das Illinois State Capitol, in dem 2008 der Biometric Information Privacy Act (BIPA) beschlossen wurde – das einzige US-Biometriegesetz mit privatem Klagerecht.<span class="credit">Daniel Schwen, <a href="https://commons.wikimedia.org/wiki/File:Illinois_State_Capitol_dome.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Illinois Biometric Information Privacy Act (BIPA, 740 ILCS 14, 2008):** BIPA bleibt das weltweit folgenreichste Datenschutzgesetz für biometrische Daten. Es wurde 2008 nach dem Konkurs von Pay By Touch (einem fingerabdruckbasierten Zahlungsunternehmen) erlassen und sollte verhindern, dass biometrische Daten auf den unregulierten Markt gelangen. Wesentliche Bestimmungen:
 
@@ -125,6 +131,11 @@ Die KI-Verordnung (Verordnung (EU) 2024/1689) führt zusätzliche Beschränkunge
 
 **Verbotene Praktiken (Artikel 5):** Die biometrische Echtzeit-Fernidentifizierung in öffentlich zugänglichen Räumen ist für die Strafverfolgung verboten, mit engen Ausnahmen, die eine richterliche Genehmigung erfordern.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Live_Facial_Recognition_van.jpg/1280px-Live_Facial_Recognition_van.jpg" alt="Polizeifahrzeug mit Kameras zur Live-Gesichtserkennung" loading="lazy" />
+<figcaption>Ein Polizeifahrzeug mit Kameras zur Live-Gesichtserkennung; die KI-Verordnung der EU verbietet biometrische Echtzeit-Fernidentifizierung im öffentlichen Raum zu Strafverfolgungszwecken weitgehend.<span class="credit">Secretlondon, <a href="https://commons.wikimedia.org/wiki/File:Live_Facial_Recognition_van.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Hochrisikoklassifizierung:** Biometrische Identifizierungssysteme, die nicht unter das Verbot fallen, werden als hochriskant eingestuft (Anhang III, Kategorie 1) und unterliegen Konformitätsbewertungen, Risikomanagement, Transparenz- und Genauigkeitsanforderungen.
 
 ### Richtlinie zur Strafverfolgung (2016/680)
@@ -134,6 +145,11 @@ Die Richtlinie 2016/680 regelt die Verarbeitung personenbezogener Daten, einschl
 ### Europäischer Gerichtshof für Menschenrechte
 
 **S. and Marper gegen Vereinigtes Königreich (Beschwerden Nr. 30562/04 und 30566/04, Urteil der Großen Kammer vom 4. Dezember 2008):** Das wegweisende EGMR-Urteil zur Speicherung biometrischer Daten. Die Große Kammer stellte einstimmig eine Verletzung von Artikel 8 fest, weil das Vereinigte Königreich Fingerabdrücke, Zellproben und DNA-Profile von Personen aufbewahrte, die zwar verhaftet, aber nicht verurteilt worden waren. Der Gerichtshof hielt fest, dass die pauschale und unterschiedslose Aufbewahrung biometrischer Daten nicht verurteilter Personen unverhältnismäßig sei, ungeachtet des legitimen Ziels der Verbrechensverhütung.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte" loading="lazy" />
+<figcaption>Der große Sitzungssaal des EGMR in Straßburg, in dem die hier zitierte Konventionsrechtsprechung ergangen ist.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Gaughran gegen Vereinigtes Königreich (Beschwerde Nr. 45245/15, Urteil vom 13. Februar 2020):** Der Gerichtshof stellte eine Verletzung von Artikel 8 fest, weil die Polizei biometrische Daten (Fotografien, Fingerabdrücke, DNA) aller verurteilten Personen unbefristet ohne jegliche Überprüfungsmechanismen aufbewahrte. Der Gerichtshof betonte, dass auch verurteilte Personen Datenschutzrechte hinsichtlich ihrer biometrischen Daten behalten und dass die Speicherung verhältnismäßig sein und einer regelmäßigen Überprüfung unterliegen muss.
 

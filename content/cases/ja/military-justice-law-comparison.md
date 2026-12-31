@@ -4,7 +4,8 @@ name: "軍事司法：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["軍事法", "刑事司法", "憲法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Court_of_Appeals_for_the_Armed_Forces_by_Matthew_Bisanz.JPG/1280px-Court_of_Appeals_for_the_Armed_Forces_by_Matthew_Bisanz.JPG"
+imageCredit: "MBisanz, <a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Appeals_for_the_Armed_Forces_by_Matthew_Bisanz.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Military_justice"
 lastUpdated: "2026-03-11"
@@ -62,6 +63,11 @@ lastUpdated: "2026-03-11"
 - **2013Hun-Ka12（2016年）：** 同性軍人間の合意に基づく性的行為を犯罪とする軍刑法の規定（第92条の6）を違憲とした。ただし、この決定は2023年の僅差の判決で一旦覆された後、2024年に同規定が再び違憲とされた。
 - **2008Hun-Ka22（2009年）：** 軍事裁判所制度が指揮官からの十分な独立性を欠いていることは、憲法第27条に基づく公正な裁判を受ける権利を侵害すると認定した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="ソウルの韓国憲法裁判所" loading="lazy" />
+<figcaption>ソウルの韓国憲法裁判所<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### 法的枠組み
@@ -113,6 +119,11 @@ UCMJ制定以来最も重要な改革であるMJIPAは、2022会計年度国防�
 
 ドイツ連邦議会連邦軍政務官（Wehrbeauftragte des Deutschen Bundestages）は、基本法第45b条に基づき設立され、軍人のためのオンブズパーソンとして機能し、基本権およびInnere Führung（指揮と市民教育）の原則の違反に関する苦情を受理し調査する。政務官は毎年、軍の統治における体系的問題を詳述する報告書を連邦議会に提出する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Berlin%2C_Mitte%2C_Neust%C3%A4dtische_Kirchstra%C3%9Fe_15%2C_B%C3%BCrogeb%C3%A4ude_Bundestag%2C_Dienstsitz_Wehrbeauftragter.jpg/1280px-Berlin%2C_Mitte%2C_Neust%C3%A4dtische_Kirchstra%C3%9Fe_15%2C_B%C3%BCrogeb%C3%A4ude_Bundestag%2C_Dienstsitz_Wehrbeauftragter.jpg" alt="ベルリンの連邦議会防衛監察委員(Wehrbeauftragter)の庁舎" loading="lazy" />
+<figcaption>ベルリンの連邦議会防衛監察委員(Wehrbeauftragter)の庁舎<span class="credit">Jörg Zägel, <a href="https://commons.wikimedia.org/wiki/File:Berlin,_Mitte,_Neust%C3%A4dtische_Kirchstra%C3%9Fe_15,_B%C3%BCrogeb%C3%A4ude_Bundestag,_Dienstsitz_Wehrbeauftragter.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 軍刑法に基づく刑罰
 
 | 犯罪 | 刑罰 |
@@ -129,6 +140,11 @@ UCMJ制定以来最も重要な改革であるMJIPAは、2022会計年度国防�
 ### 欧州人権裁判所の判例法
 
 ECHRは軍事司法に関する広範な判例法を発展させており、軍事裁判所に対して第6条（公正な裁判を受ける権利）の要件を一貫して適用している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Findlay v. United Kingdom（申立番号22107/93、1997年2月25日判決）：** 裁判所は、召集官――訴追確認官でもあり、被告人の上官でもあった――が訴追において中心的な役割を果たしていたため、裁判所の独立性と公平性が損なわれているとして、英国の軍法会議制度が第6条(1)に違反すると認定した。この判決は、2006年軍隊法を通じた英国の軍事司法制度の包括的改革を促進した。
 

@@ -4,7 +4,8 @@ name: "Insanity Defense: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Procedure", "Mental Health Law", "Forensic Psychiatry"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Daniel_McNaughton_c_1856.jpg"
+imageCredit: "Henry Hering, photographer (1814-1893), <a href=\"https://commons.wikimedia.org/wiki/File:Daniel_McNaughton_c_1856.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Insanity_defense"
 lastUpdated: "2026-03-11"
@@ -75,6 +76,11 @@ Enacted in direct response to the acquittal of John Hinckley Jr. for the 1981 at
 - Prohibited expert testimony on the ultimate issue of whether the defendant was insane
 - Established mandatory commitment following acquittal (18 U.S.C. Section 4243)
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Photograph_of_chaos_outside_the_Washington_Hilton_Hotel_after_the_assassination_attempt_on_President_Reagan_%28white_border_removed%29.png/1280px-Photograph_of_chaos_outside_the_Washington_Hilton_Hotel_after_the_assassination_attempt_on_President_Reagan_%28white_border_removed%29.png" alt="Scene outside the Washington Hilton after the 1981 attempt on President Reagan" loading="lazy" />
+<figcaption>Outside the Washington Hilton on March 30, 1981; John Hinckley Jr.'s acquittal by reason of insanity for this attack led to the Insanity Defense Reform Act of 1984.<span class="credit">Michael Evans, <a href="https://commons.wikimedia.org/wiki/File:Photograph_of_chaos_outside_the_Washington_Hilton_Hotel_after_the_assassination_attempt_on_President_Reagan_(white_border_removed).png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### State Variations
 
 As of 2025, the landscape across states includes:
@@ -128,6 +134,11 @@ German law addresses the problem of self-induced incapacity through two mechanis
 
 The Federal Constitutional Court has held that the guilt principle (Schuldprinzip) is constitutionally mandated under Article 1(1) (human dignity) and Article 20(3) (rule of law) of the Basic Law, meaning that punishment without guilt is constitutionally impermissible. This effectively prevents Germany from abolishing the insanity defense, unlike the approach permitted in some U.S. states after Kahler v. Kansas.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Federal Constitutional Court in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Constitutional Court in Karlsruhe, which holds the guilt principle (Schuldprinzip) to be constitutionally mandated, ruling out abolition of the insanity defense.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### ECHR Article 5(1)(e) -- Detention of Persons of Unsound Mind
@@ -135,6 +146,11 @@ The Federal Constitutional Court has held that the guilt principle (Schuldprinzi
 Article 5(1)(e) permits the "lawful detention of persons of unsound mind," but the ECHR has imposed strict conditions:
 
 **Winterwerp v. the Netherlands, Application No. 6301/73, Judgment of October 24, 1979:** The Court established three minimum conditions for the lawful detention of persons of unsound mind: (1) the individual must be reliably shown by objective medical expertise to be of unsound mind, (2) the mental disorder must be of a kind or degree warranting compulsory confinement, and (3) the validity of continued confinement depends on the persistence of such a disorder. The Winterwerp criteria remain the foundational standard across the Council of Europe.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Courtroom_European_Court_of_Human_Rights_03.JPG/1280px-Courtroom_European_Court_of_Human_Rights_03.JPG" alt="Courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>The European Court of Human Rights, whose Article 5(1)(e) case law sets the conditions for detaining persons of unsound mind.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_03.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Varbanov v. Bulgaria, Application No. 31365/96, Judgment of October 5, 2000:** The Court held that Article 5(1)(e) requires a medical assessment before detention, not merely after, finding that the applicant's detention in a psychiatric institution without prior medical assessment violated Article 5.
 

@@ -4,7 +4,8 @@ name: "Lois anti-boycott : analyse juridique comparée"
 date: "2026-03-11"
 nationality: "Comparatif"
 occupation: ["Droit commercial", "Droit constitutionnel", "Relations internationales"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Lotte_Mart_Beijing.jpg/1280px-Lotte_Mart_Beijing.jpg"
+imageCredit: "Kelapstick, <a href=\"https://commons.wikimedia.org/wiki/File:Lotte_Mart_Beijing.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Boycott"
 lastUpdated: "2026-03-11"
@@ -29,6 +30,11 @@ Les lois anti-boycott -- dispositions législatives interdisant ou restreignant 
 ### Cadre juridique
 
 La Corée du Sud ne dispose pas de législation anti-boycott spécifique mais traite les comportements liés aux boycotts à travers le droit de la concurrence et les réponses diplomatiques.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Thaad_missile_and_launcher.jpg/1280px-Thaad_missile_and_launcher.jpg" alt="Lancement d’un intercepteur THAAD ; son déploiement en Corée du Sud en 2017 a déclenché un boycott chinois informel des produits et du tourisme coréens." loading="lazy" />
+<figcaption>Lancement d’un intercepteur THAAD ; son déploiement en Corée du Sud en 2017 a déclenché un boycott chinois informel des produits et du tourisme coréens.<span class="credit">National Missile Defense, <a href="https://commons.wikimedia.org/wiki/File:Thaad_missile_and_launcher.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Boycotts organisés par les consommateurs :** Les boycotts de consommateurs coréens (불매운동) ont constitué un élément significatif de l'activisme de la société civile. Le boycott de 2019 des produits japonais (일본 불매운동, mouvement « No Japan ») suite aux restrictions japonaises sur les exportations de matériaux semi-conducteurs fut l'un des boycotts de consommateurs les plus répandus de l'histoire coréenne, avec des ventes de bière japonaise en baisse de plus de 90 % et des ventes d'automobiles japonaises en chute de 60 %.
 
@@ -64,6 +70,11 @@ La question juridique et économique liée au boycott la plus significative de l
 
 L'approche allemande des boycotts est façonnée par le traumatisme historique des boycotts de l'ère nazie et un engagement à prévenir l'exclusion économique discriminatoire.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/Bundesarchiv_Bild_102-14468%2C_Berlin%2C_NS-Boykott_gegen_j%C3%BCdische_Gesch%C3%A4fte.jpg" alt="Des SA imposent à Berlin le boycott nazi des commerces juifs, le 1er avril 1933." loading="lazy" />
+<figcaption>Des SA imposent à Berlin le boycott nazi des commerces juifs, le 1er avril 1933.<span class="credit">Bundesarchiv, Bild 102-14468 / Georg Pahl / CC-BY-SA 3.0, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-14468%2C_Berlin%2C_NS-Boykott_gegen_j%C3%BCdische_Gesch%C3%A4fte.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **Contexte historique -- Boycott de 1933 :** Le boycott du 1er avril 1933 des entreprises juives organisé par le parti nazi reste un point de référence déterminant dans le discours juridique et politique allemand sur les boycotts.
 
 **Résolution du Bundestag sur le BDS (2019) :** Le 17 mai 2019, le Bundestag a adopté une résolution non contraignante déclarant le mouvement BDS antisémite et comparant ses tactiques de boycott à la campagne nazie « N'achetez pas chez les juifs ». Bien que juridiquement non contraignante, la résolution a eu des effets pratiques significatifs.
@@ -77,6 +88,11 @@ La relation entre la résolution BDS du Bundestag et l'article 5 GG (liberté d'
 ### Statut de blocage UE -- Règlement (CE) n° 2271/96
 
 Le Statut de blocage de l'UE interdit aux personnes de l'UE de se conformer à certaines sanctions extraterritoriales spécifiées imposées par des pays tiers (ciblant spécifiquement les sanctions secondaires américaines sur l'Iran et Cuba).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Le Palais des droits de l’homme de la Cour européenne des droits de l’homme à Strasbourg." loading="lazy" />
+<figcaption>Le Palais des droits de l’homme de la Cour européenne des droits de l’homme à Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Dans Bank Melli Iran c. Telekom Deutschland (Affaire C-124/20, CJUE, 21 décembre 2021), la CJUE a jugé que le Statut de blocage n'oblige pas les opérateurs de l'UE à maintenir des relations commerciales avec des entités sanctionnées mais interdit la résiliation de contrats uniquement pour se conformer aux sanctions secondaires américaines.
 

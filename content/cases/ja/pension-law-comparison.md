@@ -4,7 +4,8 @@ name: "年金制度：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["労働法", "社会保障", "退職政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Signing_Of_The_Social_Security_Act.jpg/1280px-Signing_Of_The_Social_Security_Act.jpg"
+imageCredit: "Social Security Online, <a href=\"https://commons.wikimedia.org/wiki/File:Signing_Of_The_Social_Security_Act.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pension"
 lastUpdated: "2026-03-11"
@@ -115,6 +116,11 @@ DB型からDC型プランへの移行は投資リスクを事業主から被用�
 
 **設立：** ドイツはオットー・フォン・ビスマルクの1889年の障害・老齢保険法（Gesetz betreffend die Invaliditäts- und Altersversicherung）を通じて世界初の国民年金制度を設立した。同制度は現在、社会法典第VI編（SGB VI）に法典化されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/66/2005-09-29%2C_Stralsund%2C_Logo_Deutsche_Rentenversicherung_am_Geb%C3%A4ude_der_Deutschen_Rentenversicherung_Bund.jpg" alt="シュトラールズントにあるドイツ公的年金保険(Deutsche Rentenversicherung)の建物のロゴ。" loading="lazy" />
+<figcaption>シュトラールズントにあるドイツ公的年金保険(Deutsche Rentenversicherung)の建物のロゴ。<span class="credit">Klugschnacker, <a href="https://commons.wikimedia.org/wiki/File:2005-09-29,_Stralsund,_Logo_Deutsche_Rentenversicherung_am_Geb%C3%A4ude_der_Deutschen_Rentenversicherung_Bund.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.5">CC BY 2.5</a></span></figcaption>
+</figure>
+
 **構造：** GRVは給与拠出率18.6パーセント（事業主9.3パーセント、被用者9.3パーセント）で賄われる賦課方式の制度であり、総支出の約24パーセントをカバーする連邦補助金（Bundeszuschuss）で補完されている。事実上すべての被用者および特定のカテゴリーの自営業者を対象としている。
 
 **給付算定：** 年金算定式は報酬ポイント（Entgeltpunkte）に基づく。平均所得の1年分が1報酬ポイントとなる。年金額は報酬ポイント数に現在の年金ポイント価値（Rentenwert）を掛けて算出され、2024年7月時点で月額39.32ユーロ（旧西独地域）であった。45年間の平均所得に対する標準年金（Standardrente またはEckrente）は平均所得の約48パーセント（税引前）の所得代替率を提供する。
@@ -174,6 +180,11 @@ EU規則883/2004は加盟国間の移動労働者の年金権を調整してい�
 ### ECHR
 
 欧州人権裁判所は主に第1議定書第1条（財産の保護）に基づき年金権を扱ってきた。Stec and Others v. United Kingdom（2006年）で大法廷は年金給付が「財産」を構成することを確認し、差別的取扱いは第14条の無差別要件を充たさなければならないとした。Carson v. United Kingdom（申立番号42184/05、2010年）で大法廷は、特定のEU域外国の退職者に対する年金の不改定という英国の政策が第1議定書第1条と合わせた第14条に違反しないと判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

@@ -4,7 +4,8 @@ name: "政教分离：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["宗教法", "宪法", "人权"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/National_Archives_of_the_United_States_-_Bill_of_Rights.jpg/1280px-National_Archives_of_the_United_States_-_Bill_of_Rights.jpg"
+imageCredit: "Runner1928, <a href=\"https://commons.wikimedia.org/wiki/File:National_Archives_of_the_United_States_-_Bill_of_Rights.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Separation_of_church_and_state"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 
 韩国的政教分离框架根植于宪法（대한민국 헌법）第20条，该条提供了两项基本保障：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Myeongdong_Cathedral_2.jpg/1280px-Myeongdong_Cathedral_2.jpg" alt="首尔明洞天主教堂" loading="lazy" />
+<figcaption>韩国宪法第20条保障宗教自由并规定不承认国教，为天主教、新教、佛教等并存的多元宗教社会提供了框架。<span class="credit">kallerna, <a href="https://commons.wikimedia.org/wiki/File:Myeongdong_Cathedral_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **第20条第1款（종교의 자유）：**"全体国民享有宗教自由。"该条款涵盖持有宗教信仰的自由、通过崇拜、遵守、实践和教导表现宗教的自由，以及不持有或不信仰任何宗教的自由。
 
 **第20条第2款（정교분리）：**"不承认国教，宗教与政治分离。"（국교는 인정되지 아니하며, 종교와 정치는 분리된다。）该条款明确禁止设立国教，并要求宗教和政府权力在制度上分离。
@@ -41,6 +47,11 @@ lastUpdated: "2026-03-11"
 ### 宪法法院判例法
 
 **宪法法院2010Hun-Ba430号决定（2013）——佛教随军牧师案：**宪法法院维持了军队随军牧师制度，包括任命佛教、新教和天主教牧师为军官的做法，裁定该制度服务于保护行动自由受限而无法接触民间宗教机构的军事人员宗教自由的正当目的。法院适用了比例原则分析，认定该制度不构成国家对特定宗教的背书，因为多个信仰的牧师均被任命。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="首尔的韩国宪法法院大楼" loading="lazy" />
+<figcaption>宪法法院在2010Hun-Ba430号决定（2013年）中认定多宗教军中牧师制度合宪。<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **宪法法院2001Hun-Ma687号决定（2007）——宗教教育案：**法院审查了接受政府补贴的私立学校强制宗教教育的合宪性。法院裁定，虽然私立宗教学校享有教育自由（第31条）和宗教自由（第20条第1款），但学生的消极宗教自由——不被强迫接受宗教教育的权利——也必须受到保护。法院裁定必须为拒绝宗教教育的学生提供替代课程。
 
@@ -89,6 +100,11 @@ lastUpdated: "2026-03-11"
 | Kennedy v. Bremerton | 2022 | 以历史实践方法取代Lemon测试 |
 | 303 Creative LLC v. Elenis | 2023 | 拒绝创作违反宗教信仰表达的言论自由权 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>从 Everson v. Board of Education（1947年）到 Kennedy v. Bremerton School District（2022年），美国最高法院一再重新界定“禁止确立国教条款”。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 税收豁免
 
 宗教组织根据IRC Section 501(c)(3)免征联邦所得税。最高法院在Walz v. Tax Commission, 397 U.S. 664 (1970)中维持了这一豁免的合宪性，理由是对教会征税将比豁免产生更大的纠缠。宗教组织与其他501(c)(3)实体不同，不需要向IRS提交年度990信息申报表。
@@ -109,6 +125,11 @@ lastUpdated: "2026-03-11"
 
 德国政教模式最显著的特征是教会税（Kirchensteuer），即对征税宗教团体注册成员的所得税征收8%（在巴伐利亚州和巴登-符腾堡州）或9%（在其他州）的附加税。税款由国家税务机关征收后转交宗教团体。2023年，教会税为天主教和新教教会合计带来了约130亿欧元的收入。纳税人可以通过在民事登记处或法院正式声明退出其宗教团体（Kirchenaustritt）来停止缴纳教会税，这一过程近年来急剧加速——仅2022年就有约90万人离开了两大教会。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/K%C3%B6lner_Dom_nachts_2013.jpg/1280px-K%C3%B6lner_Dom_nachts_2013.jpg" alt="夜色中的科隆大教堂" loading="lazy" />
+<figcaption>科隆总教区等征收教会税的教会的登记成员须缴纳相当于所得税8%或9%的教会税，由国家税务机关代为征收。<span class="credit">Thomas Wolf, www.foto-tw.de, <a href="https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_nachts_2013.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### 公法法人地位
 
 德国主要宗教团体拥有公法法人（Körperschaften des öffentlichen Rechts）地位，享有包括征收教会税的权利、免于某些公务员法规约束、特殊劳动法条款（所谓劳动关系中的"第三条道路"）以及在公立学校提供宗教教育的权利。联邦宪法法院在BVerfGE 102, 370（2000）中确认，宗教团体无论其规模或公共活动范围如何，只要证明具有持久性和组织架构，即可获得公法法人地位。
@@ -120,6 +141,11 @@ lastUpdated: "2026-03-11"
 ### 十字架判决
 
 **BVerfGE 93, 1（1995）——Kruzifix-Beschluss：**联邦宪法法院裁定，巴伐利亚州关于在所有公立学校教室悬挂十字架的法令侵犯了非基督徒学生根据《基本法》第4条享有的宗教自由。该判决引发了巨大的公共争议，尤其是在巴伐利亚州，最终达成了妥协方案，仅在有人提出具体异议时才移除十字架。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="卡尔斯鲁厄的联邦宪法法院大楼" loading="lazy" />
+<figcaption>联邦宪法法院在1995年的“十字架裁定”（BVerfGE 93, 1）中宣布巴伐利亚州强制教室悬挂十字架的规定违宪。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 联邦宪法法院判例法
 
@@ -134,6 +160,11 @@ lastUpdated: "2026-03-11"
 ### 裁量余地
 
 欧洲人权法院一贯承认成员国在确定其政教安排方面享有广泛的裁量余地，反映了欧洲传统的多样性。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲人权法院在国家如何安排与宗教团体关系的问题上给予其广泛的裁量余地。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Lautsi v. Italy（Application No. 30814/06，大审判庭，2011年3月18日）：**大审判庭推翻了审判庭的认定，裁定意大利在公立学校教室悬挂十字架不违反第一议定书第2条（教育权）与ECHR第9条的结合解读。法院认为十字架是一种"本质上被动的象征"，是否延续这一传统属于裁量余地范围内的决定。
 

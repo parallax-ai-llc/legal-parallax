@@ -4,7 +4,8 @@ name: "自然の権利：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["環境法", "憲法", "法哲学"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Whanganui_River.jpg"
+imageCredit: "James Shook, <a href=\"https://commons.wikimedia.org/wiki/File:Whanganui_River.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.5\">CC BY 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rights_of_nature"
 lastUpdated: "2026-03-11"
@@ -105,6 +106,11 @@ lastUpdated: "2026-03-11"
 - 立法府に2030年以降の温室効果ガス削減経路の定義を義務づけ
 - 自然そのものの権利を創出するものではないが、自然保護に実務的効果において権利に類似するものに近づく憲法上の緊急性を与えた
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2021年にノイバウアー決定を下したカールスルーエの連邦憲法裁判所。" loading="lazy" />
+<figcaption>2021年にノイバウアー決定を下したカールスルーエの連邦憲法裁判所。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 動物の権利と法的人格
 
 ドイツの動物に対する憲法上の保護および堅固な動物保護法（Tierschutzgesetz）は、ドイツ法における非人間の権利への最も近いアプローチを代表する。動物は法的人格ではないが、民法典（BGB）第90a条は「動物は物ではない」（Tiere sind keine Sachen）と規定し、特別法により保護されるとする。これは法の客体と主体の間の中間的地位を代表する。
@@ -120,6 +126,11 @@ lastUpdated: "2026-03-11"
 ECHRには明示的な健全な環境への権利は含まれていないが、裁判所は第2条および第8条を通じて環境保護を発展させてきた：
 
 **KlimaSeniorinnen v. Switzerland（大法廷、2024年）：** 裁判所は第8条が国に気候変動に対処するための適切な措置の採用を要求すると認定し、環境保護に関する積極的義務を確立した。自然の権利を認めるものではないが、同判決は自然保護のための法的枠組みを大幅に強化する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Duarte Agostinho and Others v. Portugal and Others（大法廷、2024年）：** 手続上の理由により不受理とされたが、ポルトガルの若者が32の欧州諸国を相手に提起した同事件は、自然の権利の理論に関連する世代間環境正義に関する問題を提起した。
 
@@ -148,6 +159,11 @@ ECHRには明示的な健全な環境への権利は含まれていないが、�
 | コロンビア | 2016年 | 憲法裁判所：アトラート川を権利の主体として認定（T-622/2016） |
 | パナマ | 2022年 | 法律287号：自然の権利（中米初の国） |
 | スペイン | 2022年 | マール・メノール潟湖が国法により法的人格として認定 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Cartagena%2C_Mar_Menor%2C_i_Cap_de_Pals_%28foto_sat%C3%A8l%C2%B7lit%29.jpg/1280px-Cartagena%2C_Mar_Menor%2C_i_Cap_de_Pals_%28foto_sat%C3%A8l%C2%B7lit%29.jpg" alt="2022年にスペインが法人格を付与したマル・メノール潟の衛星写真。" loading="lazy" />
+<figcaption>2022年にスペインが法人格を付与したマル・メノール潟の衛星写真。<span class="credit">NASA Johnson Space Center, <a href="https://commons.wikimedia.org/wiki/File:Cartagena,_Mar_Menor,_i_Cap_de_Pals_(foto_sat%C3%A8l%C2%B7lit).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### EUにおける学術的・政策的議論
 

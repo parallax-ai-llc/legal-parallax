@@ -4,7 +4,8 @@ name: "非法集会：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "宪法", "公共秩序"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Korea_Candlelight_Protest_05.jpg/1280px-Korea_Candlelight_Protest_05.jpg"
+imageCredit: "Jirangmoon, <a href=\"https://commons.wikimedia.org/wiki/File:Korea_Candlelight_Protest_05.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Unlawful_assembly"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-11"
 
 **2008헌가25 (2009) -- 夜间集会禁令：** 宪法法院根据前《集会法》第 10 条宣布对午夜至日出之间户外集会的全面禁令违宪。法院认为，虽然夜间集会可能引起加剧的公共秩序担忧，但全面禁止是不成比例的，违反了《宪法》第 21 条下的集会权利。法院指出，许多重大民主抗议——包括 2008 年反对美国牛肉进口的烛光守夜——必然延伸到夜间。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="位于首尔的韩国宪法法院，2009年裁定夜间户外集会禁令违宪。" loading="lazy" />
+<figcaption>位于首尔的韩国宪法法院，2009年裁定夜间户外集会禁令违宪。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **2003헌바457 (2005) -- 国会附近缓冲区：** 宪法法院维持了对国会大楼 100 米内集会的禁令，认为该限制服务于确保立法机构在没有外部物理压力的情况下运作的合法目的。然而，法院强调，该限制必须狭义解释，仅适用于可能干扰立法职能的集会。
 
 ### 烛光守夜与民主抗议
@@ -70,6 +76,11 @@ lastUpdated: "2026-03-11"
 ### 宪法学说
 
 **DeJonge v. Oregon, 299 U.S. 353 (1937)：** 最高法院认为和平集会权利与言论自由和新闻自由的权利同源，且同样基本。州不能仅因参加由也从事非法行为的组织召集的和平集会而将其定为犯罪。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="美国最高法院，其第一修正案判例划定了非法集会法的宪法界限。" loading="lazy" />
+<figcaption>美国最高法院，其第一修正案判例划定了非法集会法的宪法界限。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Brandenburg v. Ohio, 395 U.S. 444 (1969)：** 法院认为，政府不能惩罚使用武力或违法的倡导，除非这种倡导旨在煽动或产生迫在眉睫的非法行动，并且可能煽动或产生这种行动。这一标准有效地限制了政府基于参与者言论内容宣布集会非法的能力。
 
@@ -104,6 +115,11 @@ lastUpdated: "2026-03-11"
 
 联邦宪法法院的 Brokdorf 判决是德国法中关于集会权利的基础性裁决。该案源于禁止在 Brokdorf 核电站附近举行反核示威活动。法院认为：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/37/Demonstration_gegen_den_Bau_des_Kernkraftwerks_Brokdorf_%28Kiel_68.534%29.jpg" alt="反对建设布罗克多夫核电站的示威；1981年布罗克多夫集会禁令引发了布罗克多夫判决。" loading="lazy" />
+<figcaption>反对建设布罗克多夫核电站的示威；1981年布罗克多夫集会禁令引发了布罗克多夫判决。<span class="credit">Magnussen, Friedrich (1914-1987), <a href="https://commons.wikimedia.org/wiki/File:Demonstration_gegen_den_Bau_des_Kernkraftwerks_Brokdorf_(Kiel_68.534).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 - 示威权不仅仅是一项个人权利，而是民主参与必不可少的集体行使。
 - 国家有保护和平集会的义务，而不仅仅是容忍它们。
 - 对集会的限制必须基于具体危险证据，而非单纯怀疑。
@@ -127,6 +143,11 @@ lastUpdated: "2026-03-11"
 
 《Bannmeilengesetz》在联邦议院和某些其他宪法机关周围设立限制区域，在这些区域内集会需要特别授权。联邦宪法法院对这些限制进行了狭义解释，要求 Bannmeile 内的任何禁令必须基于对受保护机构运作的具体威胁。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="柏林国会大厦（联邦议院所在地），其周边设有限制集会的保护区（befriedeter Bezirk）。" loading="lazy" />
+<figcaption>柏林国会大厦（联邦议院所在地），其周边设有限制集会的保护区（befriedeter Bezirk）。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 右翼集会争议
 
 德国法在右翼集会方面面临特殊挑战，特别是在大屠杀纪念地附近。Wunsiedel 判决（BVerfGE 124, 300, 2009）处理了集会权利与禁止美化国家社会主义之间的紧张关系，维持了对旨在美化纳粹政权的集会的限制。《德国刑法典》第 130(4) 条将以违反受害者尊严的方式公开扰乱和平美化国家社会主义统治的行为定为犯罪。
@@ -136,6 +157,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院
 
 《欧洲人权公约》第 11 条保护和平集会自由的权利。法院已发展了广泛的判例：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院，适用关于集会自由的《公约》第11条。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院，适用关于集会自由的《公约》第11条。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Kudrevičius and Others v. Lithuania [GC]（申请号 37553/05，2015）：** 大法庭认为农民的道路封锁抗议活动受第 11 条保护，即使封锁造成了重大干扰。法院发现对抗议组织者的刑事定罪是不成比例的，强调某种程度的干扰是和平集会权利行使的固有部分。
 

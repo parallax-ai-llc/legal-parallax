@@ -4,7 +4,8 @@ name: "文化遺産保護：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["芸能・文化法", "文化財", "国際法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Benin_Bronzes%2C_Horniman_Museum.jpg/1280px-Benin_Bronzes%2C_Horniman_Museum.jpg"
+imageCredit: "Photograph by Mike Peel ( www.mikepeel.net )., <a href=\"https://commons.wikimedia.org/wiki/File:Benin_Bronzes,_Horniman_Museum.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cultural_heritage"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 
 韓国の文化遺産保護制度は、同国の豊かな文化的遺産と日本植民地支配期（1910〜1945年）および朝鮮戦争（1950〜1953年）中に被った甚大な損失の両方を反映している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg/1280px-Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg" alt="ソウル・景福宮の勤政殿" loading="lazy" />
+<figcaption>ソウルの景福宮一帯は、1962年の文化財保護法に基づき史跡に指定されている。<span class="credit">Basile Morin, <a href="https://commons.wikimedia.org/wiki/File:Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **文化財保護法（문화재보호법、1962年）：** この包括的な法律は有形および無形の文化遺産の分類、指定、管理、保護を確立する。行政安全部の下に置かれた文化財庁（문화재청、CHA）が主要な規制機関として機能する。
 
 **分類制度：**
@@ -50,6 +56,11 @@ lastUpdated: "2026-03-11"
 ### 返還の取組み
 
 韓国は植民地時代およびそれ以降に持ち出された文化財の返還を追求する上で最も積極的な国の一つである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Exterior_of_the_National_Museum_of_Korea_in_Seoul.jpg/1280px-Exterior_of_the_National_Museum_of_Korea_in_Seoul.jpg" alt="ソウルの国立中央博物館の外観" loading="lazy" />
+<figcaption>2011年に更新可能な貸与の形でフランス国立図書館から戻った外奎章閣図書297冊は、国立中央博物館に収蔵されている。<span class="credit">Ethan Doyle White, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_the_National_Museum_of_Korea_in_Seoul.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **主要な返還事例：**
 - **朝鮮王朝儀軌（조선왕조의궤、2011年）：** 朝鮮王朝儀軌1,205冊が外交交渉および日本の韓国併合100周年に合わせた2010年の二国間合意を経て日本から返還された。
@@ -132,6 +143,11 @@ NAGPRAの2024年改正規則（2024年1月12日施行）は以下により法律
 ### ECHR判例法
 
 **Beyeler対イタリア事件（大法廷、Application No. 33202/96、2000年）：** 裁判所は、イタリアが申立人の購入したゴッホの絵画に対し先買権を行使した事案において第1議定書第1条の違反を認定した。裁判所は、文化遺産保護は財産権への介入を正当化する正当な目的であるが、介入は比例的でなければならず、当局の行為（絵画の価値上昇の恩恵を受けながら何年も先買権の行使を遅延させたこと）は不均衡であったと判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>大法廷はBeyeler v. Italy（2000年）で、イタリアがゴッホの絵画に対する先買権の行使を遅らせたことは財産権に対する不均衡な制限であると判断した。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Kozacioglu対トルコ事件（大法廷、Application No. 2334/03、2009年）：** 裁判所は、登録された歴史的建造物の収用補償が建物の追加的遺産価値を反映していなかった事案において第1議定書第1条の違反を認定した。裁判所は、補償は文化的重要性を含む財産の完全な価値に合理的に関連していなければならないと判示した。
 

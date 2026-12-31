@@ -4,7 +4,8 @@ name: "Aiding and Abetting: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Complicity", "Accessory Liability"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Statue_of_Lady_Justice%2C_Bangladesh.png"
+imageCredit: "AimanAbir18plus, <a href=\"https://commons.wikimedia.org/wiki/File:Statue_of_Lady_Justice%2C_Bangladesh.png\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aiding_and_abetting"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Aiding and abetting -- the act of intentionally assisting, facilitating, or enco
 ### Legal Framework
 
 South Korea's Criminal Act distinguishes three forms of criminal participation: co-principals (공동정범, Article 30), instigators (교사범, Article 31), and accessories/aiders (종범, Article 32).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho-gu, Seoul." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-gu, Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Article 32 -- Accessory (종범):** Paragraph 1: "A person who aids and abets a principal offender shall be punished as an accessory." Paragraph 2: "The punishment of an accessory shall be reduced from the punishment of the principal offense." This mandatory reduction distinguishes Korean law from the American approach of equal liability.
 
@@ -65,6 +71,11 @@ The mandatory sentence reduction for accessories under Article 32(2) operates th
 
 **18 U.S.C. Section 2 -- Aiding and Abetting:** "(a) Whoever commits an offense against the United States or aids, abets, counsels, commands, induces or procures its commission, is punishable as a principal. (b) Whoever willfully causes an act to be done which if directly performed by him or another would be an offense against the United States, is punishable as a principal."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="The United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The United States Supreme Court Building in Washington, D.C.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 This statute effectively abolishes the common law distinction between principals and accessories before the fact, making all participants equally liable. As the Supreme Court stated in Standefer v. United States, 447 U.S. 10 (1980), Section 2 "abolishes the distinction between principals and accessories and makes them all principals."
 
 **18 U.S.C. Section 3 -- Accessory After the Fact:** A person who, knowing that an offense has been committed, receives, relieves, comforts, or assists the offender to hinder or prevent their apprehension, trial, or punishment, faces up to half the maximum penalty for the underlying offense (or 15 years if the underlying offense carries life imprisonment or death).
@@ -97,6 +108,11 @@ Many states have also reconsidered this doctrine. The California Supreme Court i
 ### Legal Framework
 
 German criminal law provides a detailed hierarchy of participation, distinguishing between perpetration (Täterschaft) and participation (Teilnahme), with the latter subdivided into instigation (Anstiftung) and aiding (Beihilfe).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="The Federal Court of Justice (Bundesgerichtshof), Germany’s highest civil and criminal court, in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof), Germany’s highest civil and criminal court, in Karlsruhe.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Section 27 StGB -- Aiding (Beihilfe):** "(1) As an aider, whoever intentionally assists another person in the intentional commission of an unlawful act shall be punished. (2) The sentence for the aider shall be determined according to the statutory framework applicable to the perpetrator. The sentence shall be mitigated pursuant to Section 49(1)."
 
@@ -141,6 +157,11 @@ Under Section 27(2), the aider's sentence is mandatorily mitigated pursuant to S
 The ECHR addresses complicity primarily through the positive obligations doctrine and fair trial guarantees:
 
 **Article 3 -- Positive Obligations:** States have a positive obligation to establish effective criminal law provisions, including adequate complicity frameworks, to protect individuals from treatment contrary to Article 3. The Court's jurisprudence in cases such as M.C. v. Bulgaria (Application No. 39272/98, Judgment of December 4, 2003) has required states to ensure that all forms of participation in serious crimes, including aiding, are effectively criminalized and prosecuted.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 6 -- Fair Trial in Complicity Cases:** The Court has addressed specific fair trial issues arising in complicity prosecutions:
 

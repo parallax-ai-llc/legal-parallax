@@ -4,7 +4,8 @@ name: "医疗欺诈：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "医疗卫生法", "金融犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg"
+imageCredit: "APK, <a href=\"https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Health_care_fraud"
 lastUpdated: "2026-03-11"
@@ -72,6 +73,11 @@ lastUpdated: "2026-03-11"
 - **《反回扣法》（AKS，42 U.S.C. section 1320a-7b(b)）：** 禁止明知且故意支付或接收报酬以引诱或奖励涉及任何联邦医疗计划可支付项目或服务的患者转介或业务产生。违反者构成重罪，可处10年以下监禁和每次违规最高10万美元罚金，另加每次违规最高5万美元的民事罚款和所涉报酬的三倍。
 - **《斯塔克法》（医生自我转介法，42 U.S.C. section 1395nn）：** 禁止医生将Medicare或Medicaid患者转介至与该医生或其直系亲属有经济关系的实体接受指定健康服务（除非适用特定例外）。违规者面临每项不当服务最高15000美元、每个规避计划最高10万美元的民事罚款、三倍赔偿以及被排除在Medicare之外。
 - **《民事罚款法》（CMPL，42 U.S.C. section 1320a-7a）：** 授权卫生与公众服务部对各种形式的医疗欺诈施加行政罚款，包括虚假申报和回扣违规。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Hubert_H._Humphrey_Building.jpg/1280px-Hubert_H._Humphrey_Building.jpg" alt="美国卫生与公众服务部总部休伯特·H·汉弗莱大楼，其监察长办公室负责查处联邦医疗保险与医疗补助欺诈。" loading="lazy" />
+<figcaption>美国卫生与公众服务部总部休伯特·H·汉弗莱大楼，其监察长办公室负责查处联邦医疗保险与医疗补助欺诈。<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Hubert_H._Humphrey_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 犯罪构成要件（18 U.S.C. section 1347）
 
@@ -183,6 +189,11 @@ lastUpdated: "2026-03-11"
 - **欧洲检察官办公室（EPPO）：** 根据PIF指令设立，EPPO对影响欧盟财政利益的犯罪进行调查和起诉，包括涉及欧盟资助项目的医疗欺诈。成员国对PIF指令的适当转化对于EPPO有效运作至关重要。
 - **欧洲医疗欺诈和腐败网络（EHFCN）：** 由活跃于医疗卫生和反欺诈领域的欧洲组织组成的网络，支持成员在预防、检测、调查和起诉医疗欺诈方面的工作。EHFCN于2025年11月在马德里举办了第16届国际会议，来自16个国家和45个组织的115多名参与者出席。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Berlaymont.jpg" alt="欧洲反欺诈办公室（OLAF）所属的欧盟委员会总部——布鲁塞尔贝尔莱蒙大楼。" loading="lazy" />
+<figcaption>欧洲反欺诈办公室（OLAF）所属的欧盟委员会总部——布鲁塞尔贝尔莱蒙大楼。<span class="credit">Stern, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 欧洲医疗欺诈的规模
 
 EHFCN及相关研究估计，欧洲每年因医疗欺诈损失约560亿欧元——几乎每天8000万欧元，占所有欧盟国家卫生预算总额的5%以上。这一数字凸显了挑战的严重性以及协调执法行动的必要性。
@@ -192,6 +203,11 @@ EHFCN及相关研究估计，欧洲每年因医疗欺诈损失约560亿欧元—
 **Lopes de Sousa Fernandes v. Portugal (2017，大审判庭)：** 法院确立了第2条可在医疗卫生领域适用的情形：(a)监管框架未能保护患者生命，或(b)当局已知或应当知道医院服务的系统性功能障碍对患者构成系统性风险。虽然主要是一起医疗过失案件，但其原则适用于医疗欺诈导致系统性资源匮乏的情况。
 
 **Paposhvili v. Belgium (2016，大审判庭)：** 法院完善了医疗案件中第3条的门槛，认为将一名重病患者驱逐出境可能涉及第3条——当有充分理由相信这将导致"其健康状况严重、迅速和不可逆转的恶化，导致剧烈痛苦或预期寿命的显著缩短"。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

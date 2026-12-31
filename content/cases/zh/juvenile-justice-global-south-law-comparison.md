@@ -4,7 +4,8 @@ name: "少年司法法：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "儿童权利"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/UN-Palais-WoodrowWilson_Geneva_15112020.jpg/1280px-UN-Palais-WoodrowWilson_Geneva_15112020.jpg"
+imageCredit: "RomanDeckert, <a href=\"https://commons.wikimedia.org/wiki/File:UN-Palais-WoodrowWilson_Geneva_15112020.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Juvenile_delinquency"
 lastUpdated: "2026-03-17"
@@ -62,6 +63,11 @@ lastUpdated: "2026-03-17"
 
 少年司法委员会（JJB）的运作在印度766个地区之间差异显著。最高法院在Sampurna Behrua v. Union of India案（2018年）中指示各邦确保在每个地区设立并正常运作JJB。然而，2023年全国儿童权利保护委员会（NCPCR）的审计发现，许多JJB缺乏足够的基础设施、受过培训的社会工作者或心理支持服务。JJB积压的案件——部分案件拖延数年之久——损害了该法的矫正目的。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Supreme_Court_of_India_02.jpg/1280px-Supreme_Court_of_India_02.jpg" alt="新德里的印度最高法院大楼" loading="lazy" />
+<figcaption>印度最高法院通过Sampurna Behrua v. Union of India等公益诉讼监督少年司法委员会的运作。<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 童工与少年犯罪的关联
 
 印度的少年司法制度在童工和贫困广泛存在的背景下运作。2016年《童工（禁止和规范）修正法》禁止雇用14岁以下儿童从事所有职业（家庭企业和娱乐业除外），并将雇用青少年（14-18岁）从事危险职业规定为可认知的犯罪。全国犯罪记录局报告2022年约有35,000名少年被逮捕，最常见的犯罪为盗窃、伤害/严重伤害和入室盗窃。贫困、童工、街头儿童与少年犯罪之间的关系仍然是一个系统性挑战，JJ法的矫正条款尚未充分应对。
@@ -87,6 +93,11 @@ lastUpdated: "2026-03-17"
 CJA的核心是其分流框架（第六章）。第41条要求初审治安法官在审判附表一和附表二犯罪之前考虑分流。分流选项（第53条）包括正式警告、社区服务、家庭团组会议、受害人-犯罪者调解和安置在住宿项目中。第69条限制对儿童的监禁：14岁以下儿童不得被判处监禁；14至18岁儿童仅可作为最后手段在尽可能短的期限内被判处监禁，附表三犯罪（包括谋杀、强奸、加重抢劫）不超过25年。最低刑期立法（1997年第105号《刑法修正法》）不适用于儿童。
 
 社会发展部运营的安全看护设施和2005年第38号《儿童法》下的儿童和青少年照护中心提供了监禁的机构替代方案。然而，惩教署报告称2023年约有200名已判决儿童仍留在成人惩教设施中，违反了CJA的要求，反映出机构容量的限制。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Constitutional_Court_South_Africa.jpg" alt="约翰内斯堡的南非宪法法院" loading="lazy" />
+<figcaption>位于约翰内斯堡的南非宪法法院。2008年《儿童司法法》（Child Justice Act 75 of 2008）落实了《宪法》第28条规定的儿童权利，包括仅将羁押作为最后手段。<span class="credit">Ashraf Hendricks, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 拉丁美洲
 

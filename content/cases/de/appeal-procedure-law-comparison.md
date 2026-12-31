@@ -4,7 +4,8 @@ name: "Rechtsmittelverfahren: Rechtsvergleichende Analyse"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Rechtsmittelpraxis"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg"
+imageCredit: "颐园居, <a href=\"https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Appeal"
 lastUpdated: "2026-03-16"
@@ -33,6 +34,11 @@ Das Rechtsmittelverfahren -- die Mechanismen, durch die Parteien gerichtliche En
 
 Das südkoreanische Rechtsmittelsystem basiert auf einer dreistufigen Gerichtsstruktur mit getrennten zivil- und strafrechtlichen Rechtsmittelwegen, ergänzt durch die Zuständigkeit des Verfassungsgerichts für Verfassungsbeschwerden.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Der Oberste Gerichtshof Koreas in Seocho-gu, Seoul." loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas in Seocho-gu, Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Erstes Rechtsmittel (항소) -- Zivilsachen
 
 **Artikel 390-410 des Zivilprozessgesetzes** regeln Rechtsmittel von den Bezirksgerichten an die Obergerichte:
@@ -45,6 +51,11 @@ Das südkoreanische Rechtsmittelsystem basiert auf einer dreistufigen Gerichtsst
 ### Erstes Rechtsmittel (항소) -- Strafsachen
 
 **Artikel 358-372 des Strafprozessgesetzes:**
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="Das Verfassungsgericht der Republik Korea in Jongno-gu, Seoul." loading="lazy" />
+<figcaption>Das Verfassungsgericht der Republik Korea in Jongno-gu, Seoul.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 - **Artikel 358 (Recht auf Rechtsmittel):** Der Angeklagte, der Staatsanwalt oder beide können gegen ein erstinstanzliches Strafurteil Rechtsmittel einlegen.
 - **Artikel 361 (Frist):** Die Rechtsmittelschrift muss innerhalb von 7 Tagen nach Verkündung des Urteils eingereicht werden.
@@ -151,6 +162,11 @@ Die Courts of Appeals haben Zuständigkeit über "final decisions" der District 
 
 Das deutsche Rechtsmittelsystem bietet eine umfassende mehrstufige Überprüfung durch Berufung (vollständiges Rechtsmittel), Revision (rechtliche Überprüfung), Beschwerde und Verfassungsbeschwerde.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Der Bundesgerichtshof in Karlsruhe, Deutschlands oberstes Gericht in Zivil- und Strafsachen." loading="lazy" />
+<figcaption>Der Bundesgerichtshof in Karlsruhe, Deutschlands oberstes Gericht in Zivil- und Strafsachen.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Berufung -- Zivilverfahren
 
 **§§ 511-541 ZPO** regeln das erste Rechtsmittel in Zivilsachen:
@@ -215,6 +231,11 @@ Die Verfassungsbeschwerde ist ein einzigartiges Merkmal des deutschen Verfassung
 ### EMRK und das Recht auf Rechtsmittel
 
 Die EMRK garantiert kein absolutes Recht auf Rechtsmittel in Zivilsachen. Wo jedoch Rechtsmittelverfahren bestehen, gelten die Garantien fairer Verfahren nach Artikel 6.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Der Gerichtshof der Europäischen Union in Luxemburg." loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Artikel 2 des 7. Zusatzprotokolls (Strafrechtsmittel):** "Jeder, der von einem Gericht wegen einer strafbaren Handlung verurteilt worden ist, hat das Recht, das Schuldspruch oder die Strafe von einem höheren Gericht überprüfen zu lassen." Die Ausübung dieses Rechts kann Ausnahmen für geringfügige Straftaten oder Fälle unterliegen, in denen die Person in erster Instanz vom höchsten Gericht verurteilt wurde oder nach einem Rechtsmittel gegen einen Freispruch verurteilt wurde.
 

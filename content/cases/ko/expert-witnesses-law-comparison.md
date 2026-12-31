@@ -4,7 +4,8 @@ name: "전문가 증인 증언: 다국적 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "증거법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Kjetil Ree, <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Expert_witness"
 lastUpdated: "2026-03-16"
@@ -36,6 +37,11 @@ lastUpdated: "2026-03-16"
 ### 법원 선임 감정인
 
 **민사소송법 제333조~제342조**가 법원 선임 전문가 증거의 체계를 수립한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원 청사." loading="lazy" />
+<figcaption>서울 서초동의 대법원 청사.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - **제333조(감정 명령):** 분쟁 사실의 확인에 전문적 지식이 필요한 경우 법원이 감정인을 선임한다. 법원이 감정인을 선정하며, 통상 법원이 관리하는 자격 전문가 등록부에서 선정한다.
 - **제334조(자격):** 필요한 전문적 지식을 가진 자는 누구나 감정인으로 활동할 수 있다. 법원은 전문가 단체가 유지하는 공식 명부에서 선정하거나 특정 개인을 지정할 수 있다.
@@ -146,6 +152,11 @@ Daubert 체계는 광범위한 소송을 야기하였다. 법원은 전문가 �
 
 **ZPO 제402조~제414조**가 체계를 수립한다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="연방대법원(BGH)이 자리한 카를스루에의 대공세자궁." loading="lazy" />
+<figcaption>연방대법원(BGH)이 자리한 카를스루에의 대공세자궁.<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 - **제402조:** 증인에 관한 규정이 감정인에게 유추 적용되며, 수정이 있다.
 - **제404조(선정):** 법원이 감정인을 선정하며, 통상 상공회의소(IHK), 전문직 단체, 법원이 관리하는 공식 명부(Sachverständigenlisten)에서 선정한다. 당사자가 특정 감정인에 합의할 수 있으며, 법원은 이에 구속되지 않으나 일반적으로 존중한다.
 - **제404a조(감정인 지휘):** 법원이 감정인의 업무를 지휘하며, 답변할 질문과 조사 범위를 특정한다. 법원은 추가 지시를 내리고 중간 보고를 요구할 수 있다.
@@ -201,6 +212,11 @@ BGH는 사실심 법원이 추가 전문가 증거에 대한 증거신청을 부
 
 ECHR은 전문가 증거에 대한 이의제기권, 무기 평등 원칙, 대심적 소송절차 원칙에 초점을 맞추어 제6조의 공정한 재판 보장을 통해 전문가 증거를 다루어왔다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 대법정." loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 대법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Mantovanelli v. France, Application No. 21497/93, 1997년 3월 18일 판결:** 법원은 법원 선임 감정인의 보고서가 법원의 판단에 지배적 영향을 미칠 가능성이 있는 경우, 당사자는 감정인의 조사에 참여하고, 감정인의 보고서에 대해 의견을 제출하며, 감정인의 결론에 효과적으로 이의를 제기할 기회를 가져야 한다고 판시하였다. 이러한 기회를 제공하지 않는 것은 제6조 제1항을 위반한다.
 
 **Sara Lind Eggertsdottir v. Iceland, Application No. 31930/04, 2007년 7월 5일 판결:** 법원은 법원 선임 감정기관이 신청인이 소송을 제기한 상대방 당사자와 기관적 관련이 있어 감정인의 독립성과 공정성에 우려가 제기된 경우 제6조 제1항 위반을 인정하였다.
@@ -212,6 +228,11 @@ ECHR은 전문가 증거에 대한 이의제기권, 무기 평등 원칙, 대심
 ### EU 통합특허법원
 
 통합특허법원에 관한 협정(UPCA)과 통합특허법원 절차규칙은 전문가 증거에 관한 구체적 규정을 포함한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Europe_Unified_Patent_Court_laea_location_map_%28configurable%29.svg/1280px-Europe_Unified_Patent_Court_laea_location_map_%28configurable%29.svg.png" alt="유럽 통합특허법원의 소재지와 지부 지도." loading="lazy" />
+<figcaption>유럽 통합특허법원의 소재지와 지부 지도.<span class="credit">L.tak, <a href="https://commons.wikimedia.org/wiki/File:Europe_Unified_Patent_Court_laea_location_map_(configurable).svg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **Rule 185(법원 감정인):** 법원은 특정 기술적 쟁점에 관한 보고서를 제출할 감정인을 선임할 수 있다. 당사자는 감정인의 위임사항과 자격에 대해 의견을 제출할 수 있다.
 - **Rule 181-184(당사자 감정인):** 당사자는 감정 의견을 제출할 수 있다. 법원은 당사자 감정인에게 출석하여 질문에 응하도록 명할 수 있다.

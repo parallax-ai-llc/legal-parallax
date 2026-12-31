@@ -4,7 +4,8 @@ name: "オープンソースライセンス：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["テクノロジー法", "知的財産", "ソフトウェアライセンス"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Stallman_GPLv3_launch_MIT_060116.jpg/1280px-Stallman_GPLv3_launch_MIT_060116.jpg"
+imageCredit: "Photographer: Pingswept, <a href=\"https://commons.wikimedia.org/wiki/File:Stallman_GPLv3_launch_MIT_060116.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5\">CC BY-SA 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Open-source_license"
 lastUpdated: "2026-03-11"
@@ -91,6 +92,11 @@ Federal Source Code Policy（M-16-21、2016年）は、連邦機関に対しカ�
 
 **McHardy v. 各被告：** Patrick McHardyはLinuxカーネルのコントリビューターとして、GPL遵守なしにLinuxを使用する企業に対し多数の執行訴訟を提起し、重要な判例法を生み出したが、攻撃的な執行手法に関する論争も招いた。裁判所は、共同著作物への個々のコントリビューターがGPLを執行できるかという当事者適格の問題に取り組み、ハンブルク地方裁判所（LG Hamburg）はコントリビューターの当事者適格を概ね認めた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Harald_Welte_27C3.jpg/1280px-Harald_Welte_27C3.jpg" alt="カンファレンスで講演するハラルド・ヴェルテ" loading="lazy" />
+<figcaption>Welte v. Sitecom(ミュンヘン、2004年)でGNU GPLの世界初の裁判上の執行を勝ち取ったgpl-violations.org創設者ハラルド・ヴェルテ。<span class="credit">Alexander Klink, <a href="https://commons.wikimedia.org/wiki/File:Harald_Welte_27C3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### コピーレフトとドイツ契約法
 
 ドイツの裁判所は、コピーレフト義務（派生著作物を同一ライセンスの下で配布する要件）が著作権ライセンス付与の条件として執行可能であると一貫して判示してきた。ライセンス違反時の権利の自動的終了（Verfall der Nutzungsrechte）は効果的な執行メカニズムを提供し、終了後の継続使用は差止命令、損害賠償、情報開示を含むすべての付随的救済を伴う著作権侵害を構成する。
@@ -108,6 +114,11 @@ EU Cyber Resilience Act（Regulation (EU) 2024/2847）は、2024年10月に採�
 ### SAS Institute v. World Programming Ltd（CJEU、Case C-406/10、2012年）
 
 CJEUは、コンピュータプログラムの機能性も、それが使用するプログラミング言語やデータファイル形式も著作権による保護の対象とはならないと判示した。この判決はEU全域におけるソフトウェア著作権保護の範囲を明確にし、オープンソースライセンスがアイデア、インターフェース、機能性の使用を制限できず、ソフトウェアコード自体の表現のみを制限できることを確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Sign_in_front_of_the_CJEU_complex_March_2023.png" alt="ルクセンブルクの欧州連合司法裁判所前の標識" loading="lazy" />
+<figcaption>SAS Institute v. World Programmingでプログラムの機能は著作権で保護されないと判断したルクセンブルクの欧州連合司法裁判所。<span class="credit">Luxofluxo, <a href="https://commons.wikimedia.org/wiki/File:Sign_in_front_of_the_CJEU_complex_March_2023.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### European Union Public Licence（EUPL）
 

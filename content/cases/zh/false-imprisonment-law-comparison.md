@@ -4,7 +4,8 @@ name: "非法拘禁：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "公民权利", "侵权法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg"
+imageCredit: "Gzen92, <a href=\"https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/False_imprisonment"
 lastUpdated: "2026-03-11"
@@ -52,6 +53,11 @@ lastUpdated: "2026-03-11"
 - **체포（逮捕）：** 通过武力直接对人身进行身体控制，使其无法移动
 - **감금（拘禁）：** 通过物理障碍、威胁或其他手段将他人的行动自由限制在特定区域内
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **大法院判决2007도1767 (2008)：** 法院认定拘禁不以物理障碍为必要条件——有效阻止他人离开某一地点的心理胁迫或恐吓构成拘禁。
 
 ### 宗教组织拘禁案件
@@ -90,6 +96,11 @@ lastUpdated: "2026-03-11"
 **Manuel v. City of Joliet, 580 U.S. 357 (2017)：** 最高法院认定，在没有合理根据的情况下进行审前羁押违反了《第四修正案》，可以支持依据Section 1983提起的非法拘禁索赔。
 
 **有条件豁免：** 政府官员（包括执法人员）可以主张有条件豁免作为Section 1983索赔的抗辩，使其免于承担责任，除非他们违反了"明确确立"的宪法权利（Harlow v. Fitzgerald, 457 U.S. 800 (1982)）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="位于华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>位于华盛顿特区的美国最高法院大楼<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 各州刑事处罚
 
@@ -137,6 +148,11 @@ lastUpdated: "2026-03-11"
 - 第3款：因犯罪嫌疑被拘留的人必须在逮捕次日结束前被带到法官面前
 - 第4款：必须立即通知其亲属或其信任的人
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 重要判例
 
 **联邦最高法院2017年9月5日判决 (4 StR 116/17)：** 法院认定，即使将他人锁在房间中仅短暂时间，无论持续时间长短，也构成第239条意义上的剥夺自由，因为该犯罪保护的是被害人潜在的行动自由。
@@ -155,6 +171,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院
 
 《欧洲人权公约》第5条为防止非法拘禁提供了最详尽的国际框架：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧洲人权法院的审判庭" loading="lazy" />
+<figcaption>欧洲人权法院的审判庭<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **第5条第1款：** "人人享有自由和人身安全权。除在下列情况下并依照法律规定的程序外，不得剥夺任何人的自由："后附详尽的六项允许拘留的事由（合法逮捕、藐视法庭、预防性拘留、未成年人、传染病/精神疾病患者/流浪者、移民）。
 

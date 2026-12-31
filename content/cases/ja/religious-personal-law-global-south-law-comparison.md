@@ -4,7 +4,8 @@ name: "宗教的属人法制度：グローバル・サウス法的比較"
 date: "2026-03-17"
 nationality: "グローバル・サウス"
 occupation: ["法的分析", "比較法", "宗教法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Supreme_Court_of_India_-_200705_%28cropped%29.jpg/1280px-Supreme_Court_of_India_-_200705_%28cropped%29.jpg"
+imageCredit: "Legaleagle86 at English Wikipedia., <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_-_200705_(cropped).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Religious_law"
 lastUpdated: "2026-03-17"
@@ -81,6 +82,11 @@ lastUpdated: "2026-03-17"
 
 インド史上最も重要な宗教的属人法事件は**Mohd. Ahmed Khan v. Shah Bano Begum（1985 AIR SC 945）**である。62歳のムスリム女性Shah Banoは40年の婚姻の後、夫により即時三重タラークで離婚され、刑事訴訟法（CrPC）第125条に基づく扶養を求めた。同条は宗教にかかわらずすべての妻、子、親に扶養を提供するものである。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Rajiv_Gandhi_at_7_Race_course_road_1988_%28cropped%29.jpg/1280px-Rajiv_Gandhi_at_7_Race_course_road_1988_%28cropped%29.jpg" alt="シャー・バーノー判決後に1986年ムスリム女性法を制定したラジーヴ・ガンディー首相。" loading="lazy" />
+<figcaption>シャー・バーノー判決後に1986年ムスリム女性法を制定したラジーヴ・ガンディー首相。<span class="credit">Santosh Kumar Shukla, <a href="https://commons.wikimedia.org/wiki/File:Rajiv_Gandhi_at_7_Race_course_road_1988_(cropped).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 最高裁判所はY.V. Chandrachud首席裁判官による判決において、CrPC第125条はすべての女性に宗教にかかわらず適用され、Shah Banoは扶養を受ける権利を有すると判示した。裁判所はさらに第44条に基づく統一民法典の制定を支持し、「我が国の憲法第44条が空文にとどまっていることは遺憾の事である…統一民法典は国民統合の大義に資するであろう」と述べた。
 
 この判決はイスラム属人法への干渉とみなしたムスリム共同体の指導者から大規模な反対を招いた。ラジーヴ・ガンディー政権は政治的圧力に応じて**ムスリム女性（離婚に関する権利の保護）法、1986年**を制定し、離婚されたムスリム女性にイッダ期間後は元夫ではなく親族またはワクフ委員会から扶養を求めることを事実上要求して、Shah Banoを覆した。**Danial Latifi v. Union of India（2001 (7) SCC 740）**において、最高裁判所は1986年法を再解釈し、イッダ期間中に女性の将来の必要を実質的にカバーする合理的かつ公正な扶養が提供されなければならないとし、Shah Banoの原則を部分的に回復した。
@@ -121,6 +127,11 @@ lastUpdated: "2026-03-17"
 ### 南アフリカ：宗教裁判所なき宗教的多元主義
 
 南アフリカの憲法（第15条）は宗教、信仰、意見の自由を保護する一方、第15条(3)(a)は「いかなる伝統、または宗教的、属人的もしくは家族的法の制度のもとで締結された婚姻」を認知する立法を許容している。慣習的婚姻の認知に関する法律（1998年法律第120号）はアフリカの慣習法のもとで締結された婚姻に法的認知を与え、憲法上の権利に服しつつ一夫多妻婚を含む。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="ヨハネスブルグのコンスティテューション・ヒルにある南アフリカ憲法裁判所。" loading="lazy" />
+<figcaption>ヨハネスブルグのコンスティテューション・ヒルにある南アフリカ憲法裁判所。<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 しかし、ムスリム婚姻は数十年にわたる提唱にもかかわらず法律により認知されていない。南アフリカ法改革委員会のプロジェクト59は、2003年に初めて提出されたムスリム婚姻法案を作成し、ムスリム婚姻（条件付き一夫多妻婚を含む）の認知、ムスリムの夫婦財産制度の規定、イスラム法の問題を扱う司法委員会の設立を定めるものであった。法案はムスリム共同体間、フェミニスト団体、保守的宗教団体の間の意見の相違により繰り返し停滞している。
 
@@ -168,6 +179,11 @@ lastUpdated: "2026-03-17"
 - ワクフ（寄進）管理
 - ザカート（喜捨）紛争
 - シャリーア経済紛争（2006年改正により追加）
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Pengadilan_Tinggi_Agama_Ambon.jpg/1280px-Pengadilan_Tinggi_Agama_Ambon.jpg" alt="インドネシア・アンボンの高等宗教裁判所（Pengadilan Tinggi Agama）。" loading="lazy" />
+<figcaption>インドネシア・アンボンの高等宗教裁判所（Pengadilan Tinggi Agama）。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Pengadilan_Tinggi_Agama_Ambon.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 宗教裁判所は3つのレベルで運営されている：第一審宗教裁判所（Pengadilan Agama）、宗教高等裁判所（Pengadilan Tinggi Agama）、最高裁判所宗教法廷（Kamar Agama Mahkamah Agung）。2024年時点で、368の第一審宗教裁判所と30の宗教高等裁判所がある。
 

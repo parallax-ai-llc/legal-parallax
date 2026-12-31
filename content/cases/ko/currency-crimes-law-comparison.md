@@ -4,7 +4,8 @@ name: "통화 범죄: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "금융 범죄", "통화 정책"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/The_Bureau_of_Engraving_and_Printing_%28BEP%29_in_Washington%2C_D.C.jpg/1280px-The_Bureau_of_Engraving_and_Printing_%28BEP%29_in_Washington%2C_D.C.jpg"
+imageCredit: "Harrison Keely, <a href=\"https://commons.wikimedia.org/wiki/File:The_Bureau_of_Engraving_and_Printing_(BEP)_in_Washington,_D.C.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Counterfeit_money"
 lastUpdated: "2026-03-11"
@@ -130,6 +131,11 @@ lastUpdated: "2026-03-11"
 
 유로존 회원국으로서 독일은 ECB의 위조 방지 체계에 참여한다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg/1280px-European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg" alt="프랑크푸르트의 유럽중앙은행 본부" loading="lazy" />
+<figcaption>프랑크푸르트의 유럽중앙은행은 유로 지폐 생산과 보안 요소를 조정하고 위조분석센터를 운영한다.<span class="credit">Norbert Nagel, <a href="https://commons.wikimedia.org/wiki/File:European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **유럽중앙은행:** ECB는 유로존 각국 중앙은행 간 유로 지폐 생산을 조율하고 기술적 보안 장치를 유지한다. ECB의 위조분석센터(CAC)와 위조통화 데이터베이스(CCDB)는 법 집행을 지원한다.
 
 **연방은행 역할:** 독일연방은행은 독일의 국가분석센터(NAC)를 운영하여 회수된 위조지폐를 분석하고 ECB 및 유로폴과 조율한다.
@@ -140,6 +146,11 @@ lastUpdated: "2026-03-11"
 - 독일에서 연간 약 55,000~60,000매의 위조 유로 지폐가 회수됨
 - 가장 많이 위조되는 권종은 20유로 및 50유로 지폐
 - 독일 내 위조로 인한 총 피해액: 연간 약 300만~400만 유로
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Deutsche_Bundesbank_by_Matthew_Bisanz.jpg" alt="프랑크푸르트의 독일연방은행 본점" loading="lazy" />
+<figcaption>독일연방은행(Deutsche Bundesbank)은 독일 국가분석센터를 운영하며 연례 위조통화 보고서를 발표한다.<span class="credit">MBisanz, <a href="https://commons.wikimedia.org/wiki/File:Deutsche_Bundesbank_by_Matthew_Bisanz.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## ECHR 및 EU
 
@@ -176,6 +187,11 @@ ECHR는 주로 절차적 보장을 통해 통화 범죄를 다루었다:
 - 유로폴 분석 파일 "통화"가 위조 동향을 추적
 - 합동수사팀(JITs)이 국경 간 수사를 조율
 - 유로폴의 유럽 금융경제범죄센터(EFECC)가 회원국 수사를 지원
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg" alt="헤이그의 유로폴 본부" loading="lazy" />
+<figcaption>헤이그의 유로폴은 통화 위조 동향을 추적하고 국경을 넘는 공동수사팀을 지원한다.<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_931.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

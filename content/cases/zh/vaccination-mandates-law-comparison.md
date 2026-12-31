@@ -4,7 +4,8 @@ name: "疫苗强制接种：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["医疗保健法", "公共卫生", "宪法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Melingue_Jenner_peint.jpg/1280px-Melingue_Jenner_peint.jpg"
+imageCredit: "Gaston Mélingue, <a href=\"https://commons.wikimedia.org/wiki/File:Melingue_Jenner_peint.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vaccination_policy"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-11"
 
 美国拥有疫苗强制接种最长且最广泛诉讼的历史。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Smallpox_vaccine.jpg/1280px-Smallpox_vaccine.jpg" alt="天花疫苗接种套件的组成部分" loading="lazy" />
+<figcaption>天花疫苗接种套件。Jacobson v. Massachusetts(1905年)案支持了强制接种天花疫苗的条例。<span class="credit">James Gathany / CDC, <a href="https://commons.wikimedia.org/wiki/File:Smallpox_vaccine.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Jacobson v. Massachusetts (197 U.S. 11, 1905)：** 最高法院维持了马萨诸塞州剑桥的天花疫苗接种条例，拒绝了个人自由的挑战。Harlan 大法官写道："宪法保障的自由并不意味着每个人在所有时间和所有情况下都有完全免于约束的绝对权利。" 该判决确立了各州在社区健康受到威胁时可以行使警察权强制疫苗接种。
 
 **Zurich v. King (260 U.S. 174, 1922)：** 法院维持了德克萨斯州圣安东尼奥的学校疫苗接种要求，引用 Jacobson 并确认州在入学时附加疫苗接种条件的权威。
@@ -73,6 +79,11 @@ lastUpdated: "2026-03-11"
 ### COVID-19 时代强制
 
 **Biden v. Missouri (595 U.S. ___, 2022)：** 最高法院（6-3）维持了 CMS 的临时最终规则，要求参与 Medicare 和 Medicaid 设施的医护人员接种 COVID-19 疫苗，认为这是部长在保护患者健康和安全方面强加参与条件的权限范围内。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国联邦最高法院大楼" loading="lazy" />
+<figcaption>2022年1月就Biden v. Missouri案和NFIB v. OSHA案作出裁决的美国联邦最高法院。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **NFIB v. OSHA (595 U.S. ___, 2022)：** 最高法院（6-3）暂停了 OSHA 的紧急临时标准，该标准要求 100 多名雇员的雇主确保工人接种疫苗或每周接受检测。多数派认为 OSHA 缺乏施加这种广泛强制的权力，因为 COVID-19 不是工作场所独有的职业危害。
 
@@ -101,9 +112,19 @@ lastUpdated: "2026-03-11"
 - **第 6 条第 2 款（父母权利）：** 虽然父母有权为子女做出健康决定，但这一权利受到国家保护儿童福利 (Kindeswohl) 和公共健康义务的限制。
 - **比例性：** 该强制接种是相称的，因为麻疹是一种严重和高度传染性的疾病，疫苗接种是安全有效的，医疗豁免保护了那些无法接种的人，执行机制（罚款、日托排除）是适度的。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院" loading="lazy" />
+<figcaption>卡尔斯鲁厄的联邦宪法法院于2022年维持了《麻疹防护法》。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### COVID-19 疫苗强制接种
 
 **基于设施的强制接种 (einrichtungsbezogene Impfpflicht)：** 于 2021 年 12 月颁布，这项强制接种要求医疗保健和护理设施工作人员在 2022 年 3 月 15 日之前提供 COVID-19 疫苗接种、康复或医疗禁忌证证明。不合规的工作人员可能被禁止进入工作场所。该强制于 2022 年 12 月 31 日到期。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/2021-12-22_COVID-19-Impfzentrum_K%C3%B6nigshofen_01.jpg/1280px-2021-12-22_COVID-19-Impfzentrum_K%C3%B6nigshofen_01.jpg" alt="2021年12月德国柯尼希斯霍芬的新冠疫苗接种中心" loading="lazy" />
+<figcaption>2021年12月德国一处地区新冠疫苗接种中心,当时德国通过了针对机构人员的疫苗接种义务。<span class="credit">Schorle, <a href="https://commons.wikimedia.org/wiki/File:2021-12-22_COVID-19-Impfzentrum_K%C3%B6nigshofen_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **失败的一般强制接种：** 2022 年 4 月，联邦议院对成人 COVID-19 普遍疫苗强制接种的多个提案进行投票（最初提议针对 60 岁以上者，后来扩展到所有成人）。所有提案均被否决，反映了深刻的政治分歧和公众对强制 COVID-19 疫苗接种的抵制。
 
@@ -116,6 +137,11 @@ IfSG 为传染病预防提供一般框架，包括对罗伯特·科赫研究所 
 ### Vavřička and Others v. Czech Republic（大法庭，2021）
 
 **申请号 47621/13 和其他 5 项，大法庭 2021 年 4 月 8 日判决：** 关于疫苗强制接种最重要的国际人权裁决。大法庭（16-1）认为捷克共和国的强制儿童疫苗接种规划没有违反《公约》第 8 条（尊重私人生活）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲人权法院,其大审判庭于2021年审结Vavřička案。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **主要发现：**
 
@@ -133,6 +159,11 @@ IfSG 为传染病预防提供一般框架，包括对罗伯特·科赫研究所 
 - **欧洲疾病预防和控制中心 (ECDC)：** 提供监测数据、风险评估和疫苗接种指导。
 - **理事会关于加强应对疫苗可预防疾病合作的建议（2018）：** 鼓励成员国加强免疫规划、改善监测和应对疫苗犹豫。
 - **欧盟数字 COVID 证书（条例 (EU) 2021/953）：** 通过提供标准化的疫苗接种、检测或康复证明，便利大流行期间的自由流动，从 2021 年 7 月到 2023 年 6 月适用。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/EU_Digital_COVID_Certificate_-_P051282-46559.jpg/1280px-EU_Digital_COVID_Certificate_-_P051282-46559.jpg" alt="智能手机上显示的欧盟数字新冠证书" loading="lazy" />
+<figcaption>依据第(EU)2021/953号条例签发的欧盟数字新冠证书,以统一格式证明接种、检测或康复情况。<span class="credit">European Commission, <a href="https://commons.wikimedia.org/wiki/File:EU_Digital_COVID_Certificate_-_P051282-46559.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 欧洲人权法院 -- 其他判例
 

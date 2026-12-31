@@ -4,7 +4,8 @@ name: "Domestic Violence: Cross-Jurisdictional Comparison"
 date: "2024-11-05"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Comparative Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG"
+imageCredit: "Adrian Grycuk, <a href=\"https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en\">CC BY-SA 3.0 pl</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Domestic_violence"
 lastUpdated: "2026-03-11"
@@ -42,6 +43,11 @@ Under the Special Act, a judge may issue emergency temporary measures and formal
 **Protective Dispositions (보호처분):** A family court judge may order the offender's access to victims or family members restricted in person or through telecommunications, restrict parental authority, order social service attendance, place the offender on probation, entrust custody in protective facilities, or refer the offender to medical or counseling institutions. These dispositions can last up to six months, with one six-month extension permitted.
 
 **Victim Protection Orders:** Courts may order the removal of the offender from the shared residence, denial of access within 100 meters of the victim's residence or workplace, prohibition of contact through telecommunications, and restriction on the exercise of parental rights.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Korean_National_Police_Agency_Building02.jpg/1280px-Korean_National_Police_Agency_Building02.jpg" alt="The Korean National Police Agency headquarters in Seoul" loading="lazy" />
+<figcaption>The Korean National Police Agency headquarters in Seoul<span class="credit">Gohsuke Takama, <a href="https://commons.wikimedia.org/wiki/File:Korean_National_Police_Agency_Building02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### Criticisms and Ongoing Reform
 
@@ -81,6 +87,11 @@ The VAWA Reauthorization Act of 2022 introduced several significant expansions:
 ### Landmark Case: United States v. Rahimi (2024)
 
 In 2024, the Supreme Court ruled 8-1 in United States v. Rahimi to uphold the constitutionality of 18 U.S.C. Section 922(g)(8), which prohibits individuals subject to domestic violence restraining orders from possessing firearms. The Court held that this restriction is consistent with the nation's historical tradition of firearm regulation, affirming the government's authority to disarm individuals who pose a credible threat to the physical safety of others.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="The U.S. Supreme Court, which upheld the federal gun ban for people under domestic-violence restraining orders in United States v. Rahimi (2024)" loading="lazy" />
+<figcaption>The U.S. Supreme Court, which upheld the federal gun ban for people under domestic-violence restraining orders in United States v. Rahimi (2024)<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### State-Level Variation
 
@@ -153,6 +164,11 @@ The Council of Europe Convention on Preventing and Combating Violence Against Wo
 **Monitoring Mechanism -- GREVIO:** The Group of Experts on Action Against Violence Against Women and Domestic Violence (GREVIO), an independent expert body, monitors implementation through country-by-country evaluation reports and publishes recommendations for strengthening compliance.
 
 **Ratification Challenges:** Despite its comprehensive framework, the Istanbul Convention has faced political resistance. Turkey, one of the Convention's first signatories, withdrew on July 1, 2021. In September 2025, Latvia's Saeima voted to begin the process of withdrawing from the Convention. Bulgaria, Czechia, Hungary, Lithuania, and Slovakia remain EU member states that have not ratified the treaty.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/1202_withdrawal_Istanbul_Convention_Turkey_Protest_Leipzig.jpg/1280px-1202_withdrawal_Istanbul_Convention_Turkey_Protest_Leipzig.jpg" alt="Demonstrators in Leipzig protesting Turkey's 2021 withdrawal from the Istanbul Convention" loading="lazy" />
+<figcaption>Demonstrators in Leipzig protesting Turkey's 2021 withdrawal from the Istanbul Convention<span class="credit">C.Suthorn, <a href="https://commons.wikimedia.org/wiki/File:1202_withdrawal_Istanbul_Convention_Turkey_Protest_Leipzig.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### ECHR Jurisprudence on Domestic Violence
 

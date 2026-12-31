@@ -4,7 +4,8 @@ name: "수간 관련 법률: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "동물복지법", "성범죄"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bundestag_Plenarsaal_24.06.2023_1.jpg/1280px-Bundestag_Plenarsaal_24.06.2023_1.jpg"
+imageCredit: "Chaddy, <a href=\"https://commons.wikimedia.org/wiki/File:Bundestag_Plenarsaal_24.06.2023_1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legality_of_bestiality_by_country"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ lastUpdated: "2026-03-11"
 이 법률은 2017년, 2020년, 2024년에 주요 개정을 거쳤다:
 
 **제8조 -- 동물학대의 금지:** 불필요한 고통이나 괴로움을 야기하는 행위를 포함하여 동물에 대한 잔혹행위를 금지한다. 2024년 개정은 동물에 대한 성적 학대를 금지되는 잔혹행위 목록에 명시적으로 추가하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="서울 여의도 국회의사당" loading="lazy" />
+<figcaption>서울 여의도의 국회의사당. 한국의 법률이 이곳에서 제정·개정된다.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **2024년 개정 주요 조항:**
 - 동물 성학대가 동물학대의 한 형태로 명시적으로 정의됨
@@ -114,6 +120,11 @@ lastUpdated: "2026-03-11"
 
 **Lawrence v. Texas, 539 U.S. 558 (2003):** 대법원은 판시 범위를 성인 간의 합의에 의한 관계로 명시적으로 제한하였다. 동물은 동의할 수 없으므로 프라이버시 분석이 적용되지 않는다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원. 이 글에서 다루는 헌법적 한계가 이곳의 판결로 정해졌다.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **수정헌법 제1조 문제:** 대법원은 United States v. Stevens, 559 U.S. 460 (2010)에서 원래의 연방 동물학대 동영상 법률을 과도하게 광범위하다고 하여 위헌 판결하였다. 의회는 이에 대응하여 2010년 더 좁은 법률을 제정하였다.
 
 ## 독일
@@ -155,6 +166,11 @@ lastUpdated: "2026-03-11"
 ECHR은 수간을 직접 다루지 않았다. 그러나 기존 판례법에서 여러 원칙이 관련된다:
 
 **제8조 -- 사생활:** 제8조는 동의한 성인 간의 사적 성적 행위를 보호하지만, 동물은 동의할 수 없다. 동성애 행위의 비범죄화에 관한 Dudgeon v. United Kingdom(1981) 및 Lustig-Prean and Beckett v. United Kingdom(1999) 등 사건에서의 재판소의 분석은 동물이 관련된 행위에는 적용되지 않는다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권 건물.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **재량의 여지:** 수간 금지의 정확한 범위에 관한 유럽 합의가 부재하므로(대부분의 회원국이 범죄화하지만 전부는 아님), 국가들은 적절한 법적 체계를 결정하는 데 재량의 여지를 누린다.
 

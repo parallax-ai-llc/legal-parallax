@@ -4,7 +4,8 @@ name: "Rights of Nature: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Environmental Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b2/RioAtrato_al_atardecer.jpg"
+imageCredit: "Alex guillermo duarte rojas, <a href=\"https://commons.wikimedia.org/wiki/File:RioAtrato_al_atardecer.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rights_of_nature"
 lastUpdated: "2026-03-17"
@@ -43,6 +44,11 @@ The Yangtze River Protection Law (长江保护法), adopted by the NPC Standing 
 - **Article 53:** Ten-year fishing ban on the main stem of the Yangtze and designated tributaries and lakes, prohibiting all natural fish resource extraction (the "ten-year fishing moratorium," commenced January 1, 2021).
 - **Article 87-94:** Legal liability provisions including fines of up to 5 million RMB for illegal discharge and criminal referral for serious violations.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/ThreeGorgesDam-China2009.jpg/1280px-ThreeGorgesDam-China2009.jpg" alt="The Three Gorges Dam on the Yangtze River." loading="lazy" />
+<figcaption>The Three Gorges Dam on the Yangtze River.<span class="credit">Le Grand Portage; derivative work: Rehman, <a href="https://commons.wikimedia.org/wiki/File:ThreeGorgesDam-China2009.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 The Yellow River Protection Law (黄河保护法), adopted on October 30, 2022 (effective April 1, 2023), followed a similar model for the Yellow River basin, emphasizing water conservation, sediment management, and ecological restoration.
 
 ### Civil Code and Environmental Liability
@@ -76,6 +82,11 @@ The Supreme Court has read the right to a healthy environment into the right to 
 ### Ganges and Yamuna River Personhood
 
 In **Mohd. Salim v. State of Uttarakhand (2017, Uttarakhand High Court, Writ Petition (PIL) No. 126 of 2014)**, a Division Bench of the Uttarakhand High Court declared the rivers Ganga and Yamuna, their tributaries, and associated natural features to be "legal persons/living entities having the status of a legal person with all corresponding rights, duties and liabilities." The Court appointed the Director of NAMAMI Gange, the Chief Secretary of Uttarakhand, and the Advocate General of Uttarakhand as "persons in loco parentis" (guardians) of the rivers.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Varanasiganga.jpg" alt="The Ganges at Varanasi." loading="lazy" />
+<figcaption>The Ganges at Varanasi.<span class="credit">Babasteve, <a href="https://commons.wikimedia.org/wiki/File:Varanasiganga.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 The Court drew on New Zealand's Te Awa Tupua (Whanganui River Claims Settlement) Act 2017, which granted legal personhood to the Whanganui River, and on Ecuadorian and Colombian jurisprudence. The ruling was grounded in the Hindu religious significance of the Ganges as well as in the constitutional duty to protect the environment.
 
@@ -164,6 +175,11 @@ However, Bolivia's rights-of-nature framework has faced sharp criticism for cont
 
 Colombia's Constitutional Court decision in **Sentencia T-622/2016 (Atrato River)** declared the Atrato River and its basin an "entity subject to rights to protection, conservation, maintenance, and restoration" (entidad sujeto de derechos a la proteccion, conservacion, mantenimiento y restauracion). The Court appointed the Colombian government and the ethnic communities of the river basin as joint guardians. The decision was grounded in the constitutional right to a healthy environment (Article 79), biocultural rights of ethnic communities, and the ecocentric principle.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Atrato_river_Medio_Atrato_region.jpg/1280px-Atrato_river_Medio_Atrato_region.jpg" alt="The Atrato River, recognised as a subject of rights by Colombia's Constitutional Court in 2016." loading="lazy" />
+<figcaption>The Atrato River, recognised as a subject of rights by Colombia's Constitutional Court in 2016.<span class="credit">Luukslegers, <a href="https://commons.wikimedia.org/wiki/File:Atrato_river_Medio_Atrato_region.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 Subsequent Colombian judicial decisions have extended the rights-of-nature approach:
 
 - **STC4360-2018 (Colombian Amazon, Supreme Court of Justice):** The Court declared the Colombian Amazon an "entity subject of rights" and ordered the government to create an intergenerational pact to reduce deforestation to zero and to develop an action plan for addressing climate change.
@@ -186,6 +202,11 @@ In **Resident Marine Mammals of the Protected Seascape Tanon Strait v. Secretary
 ### Oposa v. Factoran
 
 The foundational Philippine environmental case is **Oposa v. Factoran (G.R. No. 101083, 1993)**, where the Supreme Court recognized the standing of minors to sue on behalf of their generation and future generations to stop logging licenses that threatened the remaining old-growth forests. Justice Davide's landmark opinion established the doctrine of intergenerational equity in Philippine law, holding that the right to a balanced and healthful ecology carries with it a correlative duty to refrain from impairing the environment, and that this right belongs to all future generations.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/57/Hilario_Davide.jpg" alt="Justice Hilario Davide Jr., author of the Oposa v. Factoran decision." loading="lazy" />
+<figcaption>Justice Hilario Davide Jr., author of the Oposa v. Factoran decision.<span class="credit">Supreme Court of the Philippines, <a href="https://commons.wikimedia.org/wiki/File:Hilario_Davide.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Indonesia: Environmental Law and Adat Forests
 

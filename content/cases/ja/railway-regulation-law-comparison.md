@@ -4,7 +4,8 @@ name: "鉄道規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["交通法", "インフラ規制", "安全法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/KTX-Sancheon.jpg/1280px-KTX-Sancheon.jpg"
+imageCredit: "Minseong Kim, <a href=\"https://commons.wikimedia.org/wiki/File:KTX-Sancheon.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rail_transport"
 lastUpdated: "2026-03-11"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-11"
 
 2004年4月1日に運行を開始したKTX高速鉄道システムは、ソウルと釜山を最高速度305 km/hで約2時間15分で結んでいる。同システムはフランスのTGV技術（KTX-I）および国内開発の車両（KTX-산천、KTX-이음）を使用している。2016年以降、第二の高速鉄道運営者であるSR社が水西平沢高速線でSRT（Super Rapid Train）を運行し、韓国の高速鉄道に競争を導入した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Korail_KTX-Cheongryong%2C_Guro_%2820241103a%29_%2854220770284%29.jpg/1280px-Korail_KTX-Cheongryong%2C_Guro_%2820241103a%29_%2854220770284%29.jpg" alt="KORAILが運行するKTX-青龍高速列車。" loading="lazy" />
+<figcaption>KORAILが運行するKTX-青龍高速列車。<span class="credit">Takeshi Aida from Hong Kong, Hong Kong, <a href="https://commons.wikimedia.org/wiki/File:Korail_KTX-Cheongryong,_Guro_(20241103a)_(54220770284).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ### 安全規制
 
 航空・鉄道事故調査委員会（항공·철도사고조사위원회、ARAIB）が鉄道事故の独立した調査を実施している。鉄道安全法は鉄道運営者に対し安全管理システムの義務化、定期的な安全検査、および列車運転士の資格認定要件を定めている。
@@ -67,6 +73,11 @@ lastUpdated: "2026-03-11"
 
 全米鉄道旅客輸送公社（Amtrak）は、1970年の鉄道旅客輸送法（Public Law 91-518）により設立され、米国におけるほぼすべての都市間旅客鉄道サービスを運営している。Amtrakは約21,400路線マイルにわたり運行する政府支援の法人である。1997年のAmtrak改革説明責任法および後続の再授権法がその構造と資金を規律している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/48/Acela_old_saybrook_ct_summer2011.jpg" alt="北東回廊を走るアムトラックのアセラ。" loading="lazy" />
+<figcaption>北東回廊を走るアムトラックのアセラ。<span class="credit">Michael Kurras (Shreder 9100 at English Wikipedia), <a href="https://commons.wikimedia.org/wiki/File:Acela_old_saybrook_ct_summer2011.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### インフラ投資雇用法（2021年）
 
 インフラ投資雇用法（IIJA、Public Law 117-58、2021年11月15日）は鉄道投資に660億ドルを提供した――Amtrak設立以来最大の連邦鉄道投資である。主要プログラムには、連邦・州都市間旅客鉄道パートナーシップ（360億ドル）、統合鉄道インフラ安全改善（CRISI）プログラム、および北東回廊への資金が含まれる。
@@ -74,6 +85,11 @@ lastUpdated: "2026-03-11"
 ### 自動列車防護装置
 
 PTCは、25人が死亡したカリフォルニア州チャッツワースの衝突事故を受けて2008年の鉄道安全改善法（Public Law 110-432）により義務化された自動システムであり、列車同士の衝突、速度超過による脱線、および作業区域への無許可の進入を防止するよう設計されている。複数の期限延長の後、すべての義務化路線でのPTCの完全実施は2020年12月に達成された。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/PTC%2C_Metrolink_891%2C_ARTIC%2C_night.jpg/1280px-PTC%2C_Metrolink_891%2C_ARTIC%2C_night.jpg" alt="列車自動制御装置（PTC）を搭載したメトロリンクの機関車。" loading="lazy" />
+<figcaption>列車自動制御装置（PTC）を搭載したメトロリンクの機関車。<span class="credit">Xnatedawgx, <a href="https://commons.wikimedia.org/wiki/File:PTC,_Metrolink_891,_ARTIC,_night.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 主要な規制構造
 
@@ -101,9 +117,19 @@ PTCは、25人が死亡したカリフォルニア州チャッツワースの衝
 
 DB AGはDB Fernverkehr（長距離旅客）、DB Regio（地域旅客）、DB Cargo（貨物）、およびDB Netz（インフラ）を含む子会社を持つ持株会社として運営されている。構造的分離――DB Netzを輸送事業から完全に分離するか否か――は長年の政策議論となっている。2019年に発表されたDeutschlandtakt（ドイツ全国ダイヤ）構想は、定時間隔のスケジュールによる全国的な鉄道ダイヤの調整を目指している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/ICE_3_Oberhaider-Wald-Tunnel.jpg/1280px-ICE_3_Oberhaider-Wald-Tunnel.jpg" alt="ドイツ鉄道のICE 3高速列車。" loading="lazy" />
+<figcaption>ドイツ鉄道のICE 3高速列車。<span class="credit">Sebastian Terfloth, <a href="https://commons.wikimedia.org/wiki/File:ICE_3_Oberhaider-Wald-Tunnel.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Deutschlandticket
 
 2023年5月1日に導入されたDeutschlandticket（49ユーロチケット、後に価格改定）は、ドイツ全土のすべてのローカルおよび地域公共交通機関で有効な月額定期券であり、画期的な政策革新であった。同チケットは2022年夏の一時的な9ユーロチケットに代わるものであり、欧州で最も野心的な公共交通料金実験の一つである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/HVV_Deutschlandticket_230420_Front.jpg/1280px-HVV_Deutschlandticket_230420_Front.jpg" alt="ドイチュラントチケットのチップカード。" loading="lazy" />
+<figcaption>ドイチュラントチケットのチップカード。<span class="credit">MissyWegner, <a href="https://commons.wikimedia.org/wiki/File:HVV_Deutschlandticket_230420_Front.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 安全および事故調査
 

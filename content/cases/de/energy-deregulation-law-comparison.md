@@ -4,7 +4,8 @@ name: "Energiederegulierung: Rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Energierecht", "Regulierungspolitik", "Marktwettbewerb"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/KEPCO-Bldg-02.jpg/1280px-KEPCO-Bldg-02.jpg"
+imageCredit: "J o, <a href=\"https://commons.wikimedia.org/wiki/File:KEPCO-Bldg-02.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deregulation"
 lastUpdated: "2026-03-11"
@@ -77,6 +78,11 @@ Die Vereinigten Staaten betreiben das komplexeste Energieregulierungssystem der 
 
 Die kalifornische Krise bleibt die definierende Warngeschichte der Energiederegulierung:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Enron_Complex.jpg/1280px-Enron_Complex.jpg" alt="Die ehemalige Enron-Zentrale in Houston; Enrons Marktmanipulation verschärfte die Kalifornien-Krise." loading="lazy" />
+<figcaption>Die ehemalige Enron-Zentrale in Houston; Enrons Marktmanipulation verschärfte die Kalifornien-Krise.<span class="credit">Alex, <a href="https://commons.wikimedia.org/wiki/File:Enron_Complex.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 - Das Umstrukturierungsgesetz Kaliforniens (AB 1890, 1996) fror die Einzelhandelspreise ein, während es die Großhandelsmärkte deregulierte
 - Die Großhandelspreise stiegen während 2000-2001 von etwa 30 USD/MWh auf über 300 USD/MWh
 - Marktmanipulation durch Enron und andere Händler verschärfte die Preisspitzen durch Strategien wie "Fat Boy", "Death Star" und "Get Shorty"
@@ -89,6 +95,11 @@ Die kalifornische Krise bleibt die definierende Warngeschichte der Energiederegu
 ### Texas-Wintersturm Uri (2021)
 
 Der Wintersturm im Februar 2021 deckte kritische Schwachstellen im deregulierten Strommarkt von Texas auf. ERCOT erlitt einen kaskadierenden Erzeugungsausfall, als extreme Kälte gleichzeitig Erdgas-, Wind- und Atomkraftwerke außer Betrieb setzte. Die Großhandelspreise erreichten mehrere Tage in Folge die Obergrenze von 9.000 USD/MWh. Die Krise führte zu schätzungsweise 246 Todesfällen, etwa 195 Milliarden USD Schäden und dem Konkurs von Brazos Electric Power Cooperative und dem Einzelhandelsanbieter Griddy. Texas erließ daraufhin SB 3 (2021), das die Winterfestmachung von Erzeugungs- und Gasanlagen vorschreibt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Travis_County_Court_House_in_snow_during_the_2021_Texas_power_crisis.jpg/1280px-Travis_County_Court_House_in_snow_during_the_2021_Texas_power_crisis.jpg" alt="Das Travis County Courthouse in Austin im Schnee während der Stromkrise in Texas im Februar 2021." loading="lazy" />
+<figcaption>Das Travis County Courthouse in Austin im Schnee während der Stromkrise in Texas im Februar 2021.<span class="credit">Jno.skinner, <a href="https://commons.wikimedia.org/wiki/File:Travis_County_Court_House_in_snow_during_the_2021_Texas_power_crisis.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Deutschland
 
@@ -105,6 +116,11 @@ Deutschland setzte ab 1998 eine umfassende Liberalisierung des Energiemarktes um
 ### Marktstruktur
 
 Der deutsche Stromeinzelhandelsmarkt verfügt über mehr als 1.000 aktive Anbieter, die um etwa 48 Millionen Kundenkonten konkurrieren. Die Wechselrate -- der Prozentsatz der Kunden, die jährlich ihren Stromanbieter wechseln -- ist von etwa 6 % im Jahr 2010 auf etwa 14 % im Jahr 2022 gestiegen, obwohl die "Big Four" (E.ON, RWE, EnBW, Vattenfall) gemeinsam etwa 40 % des Einzelhandelsmarktanteils halten.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Alpha_Ventus_Windmills.JPG/1280px-Alpha_Ventus_Windmills.JPG" alt="Anlagen von alpha ventus, dem ersten deutschen Offshore-Windpark in der Nordsee." loading="lazy" />
+<figcaption>Anlagen von alpha ventus, dem ersten deutschen Offshore-Windpark in der Nordsee.<span class="credit">SteKrueBe, <a href="https://commons.wikimedia.org/wiki/File:Alpha_Ventus_Windmills.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 Der Großhandelsmarkt arbeitet über die European Energy Exchange (EEX, mit Sitz in Leipzig) für Futures und Derivate und EPEX Spot (mit Sitz in Paris) für den Stromhandel am Vortag und untertägig. Die deutschen Großhandelspreise sind über den Single Day-Ahead Coupling (SDAC)-Mechanismus der EU mit den Nachbarmärkten gekoppelt.
 
@@ -123,6 +139,11 @@ Die durch den Russland-Ukraine-Konflikt ausgelöste Energiekrise führte zu beis
 ### Drei Energieliberalisierungspakete
 
 Die EU hat die Liberalisierung des Energiemarktes durch drei aufeinanderfolgende Gesetzgebungspakete vorangetrieben:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission." loading="lazy" />
+<figcaption>Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Erstes Paket (1996/1998):** Die Richtlinie 96/92/EG (Strom) und die Richtlinie 98/30/EG (Gas) führten eine begrenzte Marktöffnung ein und verlangten von den Mitgliedstaaten, großen Industriekunden die Wahl ihrer Strom- und Gasanbieter zu ermöglichen.
 

@@ -4,7 +4,8 @@ name: "기업 설립: 비교법적 분석"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Corporate Law", "Commercial Law", "Entrepreneurship"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Handelsregister_Bremen_H_Schuette_Gieseken_Co_1891.jpg/1280px-Handelsregister_Bremen_H_Schuette_Gieseken_Co_1891.jpg"
+imageCredit: "SimSebB, <a href=\"https://commons.wikimedia.org/wiki/File:Handelsregister_Bremen_H_Schuette_Gieseken_Co_1891.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Types_of_business_entity"
 lastUpdated: "2026-03-11"
@@ -77,6 +78,11 @@ lastUpdated: "2026-03-11"
 
 Delaware는 정교한 Delaware General Corporation Law, Delaware Court of Chancery의 전문성, 예측 가능한 지배구조 기준을 제공하는 독자적 판례법, 효율적인 Division of Corporations(24시간 내 설립, 또는 신속 서비스로 당일 설립)로 인해 법인 설립의 선호 관할권으로 남아 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/The_Circle_Georgetown_2020f.jpg/1280px-The_Circle_Georgetown_2020f.jpg" alt="델라웨어주 조지타운의 델라웨어 형평법원" loading="lazy" />
+<figcaption>조지타운의 델라웨어 형평법원. 전문화된 회사법 판례는 미국 대기업 다수가 델라웨어에 설립하는 주된 이유다.<span class="credit">Antony-22, <a href="https://commons.wikimedia.org/wiki/File:The_Circle_Georgetown_2020f.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 설립 통계
 
 2025년 기준 미국에는 약 3,320만 개의 소규모 사업체가 있다. LLC는 대부분의 주에서 신규 법인 신고의 70% 이상을 차지한다. 비법인 법인이 세금 분류를 선택할 수 있게 한 IRS "check-the-box" 규정(Treasury Regulation Section 301.7701-3, 1997년 1월 1일 시행)은 LLC의 지배적 지위 부상에 핵심적 역할을 했다.
@@ -90,6 +96,11 @@ Corporate Transparency Act(CTA, 2021년)는 National Defense Authorization Act�
 ### 법적 체계
 
 독일 사업체는 민법상 조합에 대한 Bürgerliches Gesetzbuch(BGB), 상사조합에 대한 Handelsgesetzbuch(HGB), 유한책임회사에 대한 GmbH-Gesetz(GmbHG), 주식회사에 대한 Aktiengesetz(AktG)에 의해 규율된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/86/Franz_Richter_G.m.b.H.%2C_Pelzhaus%2C_Dresden%2C_Neueintragung_1922.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" alt="1922년 드레스덴 GmbH의 상업등기 신규등기 공고" loading="lazy" />
+<figcaption>1922년 드레스덴 상업등기부에 신규 등기된 GmbH 공고. 1892년 이래 독일 GmbH는 등기를 마쳐야 성립한다.<span class="credit">Der Rauchwarenmarkt, <a href="https://commons.wikimedia.org/wiki/File:Franz_Richter_G.m.b.H.,_Pelzhaus,_Dresden,_Neueintragung_1922.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 법인 유형
 
@@ -135,6 +146,11 @@ Regulation 2157/2001은 유럽 공개 유한책임회사로서의 Societas Europ
 CJEU는 일련의 획기적 판결을 통해 한 회원국에서 설립된 회사가 설립의 자유(TFEU 제49조 및 제54조)에 따라 다른 회원국에서 영업할 권리가 있음을 확립했다:
 
 **Centros Ltd v. Erhvervs- og Selskabsstyrelsen (C-212/97, 1999):** 법원은 회사가 오로지 덴마크의 최소 자본금 요건을 피하기 위해 영국에서 설립되었더라도 덴마크가 영국 법인 회사의 지점 등기를 거부할 수 없다고 판시했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소. 모든 회원국에 적용되는 EU법을 해석한다.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Überseering BV v. Nordic Construction Company Baumanagement GmbH (C-208/00, 2002):** 법원은 회사의 실제 관리 중심지가 독일에 있더라도 독일이 네덜란드에서 설립된 회사의 법적 능력을 인정해야 한다고 판시했다.
 

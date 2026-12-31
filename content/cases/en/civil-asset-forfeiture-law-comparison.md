@@ -4,7 +4,8 @@ name: "Civil Asset Forfeiture: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Procedure", "Property Law", "Constitutional Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg/1280px-2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg"
+imageCredit: "Gunnar Klack, <a href=\"https://commons.wikimedia.org/wiki/File:2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Civil_forfeiture_in_the_United_States"
 lastUpdated: "2026-03-11"
@@ -101,6 +102,11 @@ The DOJ Equitable Sharing Program permits state and local law enforcement agenci
 
 **Timbs v. Indiana, 586 U.S. 149 (2019):** The Supreme Court unanimously held that the Excessive Fines Clause of the Eighth Amendment is incorporated against the states through the Fourteenth Amendment, applying to civil forfeiture proceedings. The case involved the seizure of Tyson Timbs' $42,000 Land Rover after a drug conviction carrying a maximum fine of $10,000.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court building in Washington, D.C." loading="lazy" />
+<figcaption>In Timbs v. Indiana (2019), the Supreme Court unanimously held that the Eighth Amendment's Excessive Fines Clause applies to the states, including in civil forfeiture.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Austin v. United States, 509 U.S. 602 (1993):** The Court held that civil in rem forfeiture constitutes "punishment" for purposes of the Excessive Fines Clause, subjecting it to proportionality review.
 
 **United States v. Bajakajian, 524 U.S. 321 (1998):** The Court established that a forfeiture is "grossly disproportional" to the gravity of the offense if the amount forfeited bears no relationship to the harm caused.
@@ -117,6 +123,11 @@ Growing criticism of civil forfeiture has prompted state-level reforms. As of 20
 ### Legal Framework
 
 Germany's confiscation system underwent comprehensive reform through the Act Reforming Criminal Asset Recovery (Gesetz zur Reform der strafrechtlichen Vermögensabschöpfung), effective July 1, 2017. The reform restructured Sections 73-76b StGB, replacing the previous distinction between Verfall (forfeiture of proceeds) and Einziehung (confiscation of instrumentalities) with a unified system of Einziehung covering both categories.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstag building in Berlin, seat of the Bundestag" loading="lazy" />
+<figcaption>The Bundestag's Act Reforming Criminal Asset Recovery, effective July 1, 2017, restructured Sections 73-76b StGB and introduced non-conviction-based confiscation.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Einziehung von Taterträgen (Confiscation of Proceeds) -- Section 73 StGB
 
@@ -142,6 +153,11 @@ Section 73b StGB permits confiscation from third parties who obtained the procee
 
 Directive 2014/42/EU of the European Parliament and of the Council of April 3, 2014, on the freezing and confiscation of instrumentalities and proceeds of crime in the European Union establishes minimum rules:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Hemicycle of the European Parliament in Strasbourg" loading="lazy" />
+<figcaption>Directive 2014/42/EU, adopted by the European Parliament and the Council, sets minimum rules on freezing and confiscating the proceeds of crime.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Article 4 -- Confiscation:** Requires member states to take measures enabling confiscation of instrumentalities and proceeds, or property of equivalent value, following a final conviction.
 
 **Article 5 -- Extended Confiscation:** Requires member states to enable confiscation of property belonging to a person convicted of a criminal offense that is liable to give rise directly or indirectly to economic benefit, where the court is satisfied that the property is derived from criminal conduct.
@@ -151,6 +167,11 @@ Directive 2014/42/EU of the European Parliament and of the Council of April 3, 2
 ### ECHR -- Article 1 of Protocol No. 1
 
 The ECHR has addressed forfeiture under the protection of property guarantee:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights building in Strasbourg" loading="lazy" />
+<figcaption>In Raimondo v. Italy (1994), the Strasbourg Court accepted that preventive confiscation of suspected criminal assets can be compatible with the right to property.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Raimondo v. Italy, Application No. 12954/87, Judgment of February 22, 1994:** The Court accepted that confiscation of assets suspected to be of criminal origin pursues a legitimate aim in the general interest and is not per se disproportionate, even when applied preventively without a conviction.
 

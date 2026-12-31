@@ -4,7 +4,8 @@ name: "아동 온라인 프라이버시: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["기술법", "개인정보보호법", "아동 보호"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Federal_Trade_Commission_Building_3.jpg/1280px-Federal_Trade_Commission_Building_3.jpg"
+imageCredit: "Kurt Kaiser, <a href=\"https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_3.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Children%27s_Online_Privacy_Protection_Act"
 lastUpdated: "2026-03-11"
@@ -50,11 +51,21 @@ lastUpdated: "2026-03-11"
 
 한국의 청소년 디지털 보호에 대한 역사적 접근은 게임 규제에 의해 크게 형성되었다. 현재 폐지된 "셧다운법"(신데렐라법, 2011~2021)은 16세 미만 미성년자의 자정부터 오전 6시 사이 온라인 게임 접속을 금지하였다. 그 폐지는 보호자 선택 모델로의 전환을 반영하며, 현재 게임산업진흥에 관한 법률이 보호자 동의 기반의 "선택적 보호제도"(선택적 보호제도)를 규정하고 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/2020-03-08_10.25.33_PC_bang_in_South_Korea.jpg/1280px-2020-03-08_10.25.33_PC_bang_in_South_Korea.jpg" alt="한국의 PC방 내부" loading="lazy" />
+<figcaption>한국의 청소년 온라인 보호 정책은 16세 미만의 자정~오전 6시 온라인 게임 이용을 금지한 셧다운제(2011-2021) 등 게임 규제의 영향을 오랫동안 받았다.<span class="credit">MatthieuRicard, <a href="https://commons.wikimedia.org/wiki/File:2020-03-08_10.25.33_PC_bang_in_South_Korea.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 법적 체계
 
 미국은 COPPA를 통해 아동 온라인 프라이버시 보호를 선도하였으며 최근 KOSA를 통해 보호를 확대하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/1280px-US_Capitol_west_side.JPG" alt="워싱턴 D.C. 미국 국회의사당 서쪽 정면" loading="lazy" />
+<figcaption>의회는 1998년 13세 미만 아동의 정보 수집 전에 검증 가능한 부모 동의를 요구하는 아동온라인개인정보보호법(COPPA)을 제정했다.<span class="credit">Martin Falbisoner, <a href="https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **아동 온라인 프라이버시 보호법(COPPA, 15 U.S.C. Sections 6501-6506, 1998):** COPPA는 13세 미만 아동을 대상으로 하는 상업적 웹사이트 및 온라인 서비스의 운영자, 또는 13세 미만 아동의 개인정보를 수집하고 있다는 실제 인식이 있는 운영자에게 적용된다. FTC가 COPPA 규칙(16 C.F.R. Part 312)을 통해 COPPA를 집행한다.
 
@@ -126,9 +137,19 @@ FTC는 2024년 COPPA 규칙을 대폭 갱신하였다:
 
 제8조는 정보사회서비스가 아동에게 직접 제공되는 경우, 동의에 기반한 처리는 아동이 최소 16세(또는 회원국이 설정한 더 낮은 연령, 13세 미만은 불가)인 경우에만 적법하다고 규정한다. 아동이 해당 연령 미만인 경우, 처리는 친권자가 동의를 하거나 승인한 경우에만 적법하다. 개인정보처리자는 이용 가능한 기술을 고려하여 부모 동의를 확인하기 위한 합리적 노력을 기울여야 한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="스트라스부르 유럽의회 반원형 회의장" loading="lazy" />
+<figcaption>GDPR 제8조는 디지털 동의 연령을 원칙적으로 16세로 정하되, 회원국이 13세 이상으로 낮출 수 있도록 한다.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 디지털서비스법 -- 미성년자 보호
 
 **제28조(미성년자 보호):** 미성년자가 접근 가능한 온라인 플랫폼은 미성년자에 대한 높은 수준의 프라이버시, 안전, 보안을 보장하기 위해 적절하고 비례적인 조치를 취해야 한다. 플랫폼은 수신자가 미성년자임을 합리적 확실성으로 인식하는 경우 미성년 이용자의 개인정보를 사용한 프로파일링에 기반한 광고를 표시해서는 안 된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="유럽연합 집행위원회 본부인 브뤼셀의 베를레몽 빌딩" loading="lazy" />
+<figcaption>디지털서비스법 제28조에 따라 미성년자 대상 프로파일링 기반 광고는 금지되며, 초대형 플랫폼은 유럽연합 집행위원회가 감독한다.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **제34~35조(초대형 온라인 플랫폼 위험 평가):** 초대형 온라인 플랫폼은 설계, 기능, 이용에서 발생하는 체계적 위험을 평가해야 하며, 이는 아동의 신체적·정신적 안녕에 대한 위험을 포함한다. 합리적이고 비례적이며 효과적인 완화 조치를 이행해야 한다.
 
@@ -143,6 +164,11 @@ FTC는 2024년 COPPA 규칙을 대폭 갱신하였다:
 ### 유럽인권법원
 
 **K.U. v. Finland(신청 번호 2872/02, 2008년 12월 2일 판결):** 법원은 핀란드법이 인터넷 교제 사이트에 12세 소년에 관한 성적 광고를 게시한 사람의 신원 확인을 허용하지 않은 경우 제8조 위반을 인정하였다. 이 판결은 국가가 인터넷 이용자의 익명성을 제한해야 하는 경우에도 아동에 대한 온라인 범죄 가해자의 식별을 위한 효과적 메커니즘을 제공할 제8조상 적극적 의무가 있음을 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 재판소는 K.U. v. Finland(2008)에서 제8조가 온라인에서 아동을 겨냥한 자를 식별할 실효적 법적 수단을 요구한다고 판단했다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Buturugă v. Romania(신청 번호 56867/15, 2020년 2월 11일 판결):** 법원은 미성년자에게 영향을 미치는 온라인 폭력을 다루며, 국내 당국이 아동을 대상으로 한 사이버 괴롭힘을 적절히 수사하지 못한 경우 제8조 위반을 인정하였다. 이 판결은 아동의 디지털 프라이버시와 보안을 보호할 국가의 적극적 의무를 강화하였다.
 

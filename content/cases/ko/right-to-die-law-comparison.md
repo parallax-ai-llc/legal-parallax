@@ -4,7 +4,8 @@ name: "죽을 권리: 다국가 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["헌법", "의료윤리", "인권"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/David_-_The_Death_of_Socrates.jpg/1280px-David_-_The_Death_of_Socrates.jpg"
+imageCredit: "Jacques-Louis David, <a href=\"https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_die"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-11"
 ### 김 할머니 사건 (2009)
 
 입법 개혁의 촉매제는 흔히 "김 할머니" 사건으로 알려진 대법원 판결(대법원 2009.5.21. 선고 2009다17417 전원합의체 판결)이었다. 76세의 김 씨는 2008년 11월 세브란스병원에서 폐 조직검사 합병증으로 인공호흡기에 연결되었다. 가족들은 김 씨가 이전에 인위적 수단으로 생명을 유지하는 것을 원하지 않는다는 의사를 표현한 적이 있다고 주장하며 인공호흡기 제거를 요청하였다. 대법원은 환자가 비가역적 사망 과정에 있고 환자의 추정적 의사를 확인할 수 있는 경우 생명유지치료의 중단이 허용된다고 판시하였다. 인공호흡기는 2009년 6월 제거되었으며, 김 씨는 2010년 1월까지 생존하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="2009년 연명치료 중단을 인정한 대법원." loading="lazy" />
+<figcaption>2009년 연명치료 중단을 인정한 대법원.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 연명의료결정법 주요 내용
 
@@ -88,6 +94,11 @@ lastUpdated: "2026-03-11"
 
 Gonzales v. Oregon, 546 U.S. 243 (2006)에서 연방대법원은 오레곤주의 존엄사법에 따라 의사가 치사약을 처방하는 것을 금지하기 위해 규제약물법(Controlled Substances Act)을 사용하려는 부시 행정부의 시도를 기각하였다. 법원은 법무장관이 CSA에 따라 의사조력자살을 불법으로 선언할 권한이 없다고 판시하여, 각 주가 존엄사 법률을 제정할 수 있는 가능성을 보존하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="곤잘레스 대 오리건 사건(2006)을 판결한 미국 연방대법원." loading="lazy" />
+<figcaption>곤잘레스 대 오리건 사건(2006)을 판결한 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -101,6 +112,11 @@ Gonzales v. Oregon, 546 U.S. 243 (2006)에서 연방대법원은 오레곤주의
 ### 형법 제217조의 경과
 
 **제정 (2015):** 연방의회는 2015년 12월 3일 형법 제217조를 제정하여, 조직적 조력자살 서비스(geschäftsmäßige Förderung der Selbsttötung)를 범죄화하였다. 이 규정은 Sterbehilfe Deutschland 및 Dignitas와 같이 체계적으로 자살을 지원하는 단체를 대상으로 하였다. 형벌은 3년 이하의 징역 또는 벌금이었다. 가족 및 가까운 친지는 기소에서 면제되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2020년 형법 제217조를 위헌으로 결정한 연방헌법재판소." loading="lazy" />
+<figcaption>2020년 형법 제217조를 위헌으로 결정한 연방헌법재판소.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **연방헌법재판소 결정 (2020년 2월 26일, BVerfG 2 BvR 2347/15):** 획기적 판결에서 연방헌법재판소 제2원은 제217조가 위헌이라고 선언하며 다음과 같이 판시하였다:
 
@@ -120,6 +136,11 @@ Gonzales v. Oregon, 546 U.S. 243 (2006)에서 연방대법원은 오레곤주의
 ### 유럽인권재판소
 
 유럽인권재판소는 주로 제2조(생명권)와 제8조(사생활 존중권)에 따라 죽을 권리에 관한 정교한 판례법을 발전시켜 왔다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소." loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Pretty v. United Kingdom (사건번호 2346/02, 2002년 4월 29일):** 운동신경세포 질환을 앓고 있던 다이앤 프리티(Diane Pretty)는 남편이 자신의 자살을 조력하더라도 기소하지 않겠다는 검찰총장의 확약을 구하였다. 법원은 제2조가 죽을 권리를 부여하는 것으로 해석될 수 없다고 판시하였으나, 제8조가 품위 없고 고통스러운 삶의 마감을 피할 권리를 포함한다고 인정하였다. 그러나 영국의 조력자살에 대한 포괄적 금지는 취약한 사람의 보호라는 국가의 정당한 목적에 비추어 비례적(proportionate)이라고 판단되었다.
 

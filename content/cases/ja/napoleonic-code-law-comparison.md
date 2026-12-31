@@ -4,7 +4,8 @@ name: "ナポレオン法典：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史"
 occupation: ["法制史", "比較法", "大陸法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e7/Code_Civil_1804.png"
+imageCredit: "Imprimerie nationale, <a href=\"https://commons.wikimedia.org/wiki/File:Code_Civil_1804.png\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Napoleonic_Code"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-16"
 
 ナポレオン法典は、法を王の恩賜とする古代近東のモデルとの根本的な断絶を表している。ハンムラビが自らの法典を神に選ばれた支配者から臣民への恩恵として提示したのに対し、ナポレオン法典は、法がその権威を君主ではなく国民（人民）から得るという革命的原則を体現した。人と市民の権利宣言（1789年）第1条――「人は、自由かつ権利において平等なものとして生まれ、かつ生存する」――は、封建的特権を廃止し、法的平等を確立し、家族法を世俗化した法典の哲学的基盤を提供した。ハンムラビの「余、高貴な君主ハンムラビは、神を畏れ、この地に正義の支配をもたらさんがために」から、法典の非人格的かつ体系的な市民の権利と義務の表現への移行は、法の目的と権威のまさにその概念における変革を示している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="ルーヴル美術館のハンムラビ法典碑" loading="lazy" />
+<figcaption>ルーヴル美術館所蔵のハンムラビ法典碑（紀元前1754年頃）。<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 財産：王の恩賜から個人の権利へ
 
 ハンムラビ法典は私有財産を認めたが、王の権威に従属させた。土地は王から付与され、兵役の不履行により没収され得た（第26〜41条）。これに対しナポレオン法典は、私有財産をほぼ神聖な地位に高めた。第544条は財産を「法律または規則により禁じられた方法で使用されない限り、最も絶対的な方法で物を享有し処分する権利」と定義した。この絶対主義的な財産概念――時に「最も絶対的な」条文と呼ばれる――は、Corpus Juris Civilisを通じて継受されたローマのdominiumとロックの自然法理論に依拠したが、個人の財産権の無条件な擁護においてはそのいずれをも超えるものであった。1789年8月4〜11日の革命的立法による封建的土地保有の廃止――法典がこれを確認し体系化した――は、中世ヨーロッパのみならず、形を変えたメソポタミアの土地保有をも特徴づけた重層的権利の複雑な網（領主的賦課金、バナリテ、コルヴェ、十分の一税）を破壊した。
@@ -48,6 +54,11 @@ lastUpdated: "2026-03-16"
 
 法典に浸透する具体的なローマ法概念には以下が含まれる：動産と不動産の区別（res mobiles/immobiles、第516〜525条）、用益権（usus fructus、第578〜624条）、地役権（servitutes、第637〜710条）、売買契約（emptio venditio、第1582〜1701条）、賃貸借契約（locatio conductio、第1708〜1831条）、委任（mandatum、第1984〜2010条）、および一般的な債務法（第1101〜1386条）。最後の部分は、ロベール＝ジョゼフ・ポティエの『債務論』（Traite des Obligations、1761年）――フランスの慣習法の伝統の中で継受されたローマの債務法の体系的再述――に大きく依拠している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Meister_von_San_Vitale_in_Ravenna_003.jpg/1280px-Meister_von_San_Vitale_in_Ravenna_003.jpg" alt="ラヴェンナのサン・ヴィターレ聖堂のユスティニアヌス1世のモザイク" loading="lazy" />
+<figcaption>『ローマ法大全（Corpus Juris Civilis）』を編纂させたユスティニアヌス1世。ラヴェンナ、サン・ヴィターレ聖堂のモザイク（547年頃）。<span class="credit">Meister von San Vitale in Ravenna, <a href="https://commons.wikimedia.org/wiki/File:Meister_von_San_Vitale_in_Ravenna_003.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### ローマ法を超えて：法典の革新
 
 ローマ法の基盤にもかかわらず、ナポレオン法典はいくつかの根本的な点でローマ法から逸脱した。法典はres mancipiとres nec mancipi（異なる譲渡手続きを要する財産のカテゴリー）の区別を廃止し、ローマの複雑な譲渡方式（mancipatio、in iure cessio、traditio）を排除し、単なる合意に基づく簡素化された移転制度を確立した（第1138条：「物を引き渡す義務は、当事者の単なる合意により完成する」）。この「合意による移転」の原則は、ローマ法（所有権の移転に引渡しを要した）には知られておらず、啓蒙思想の合理主義を反映する重要な簡素化であった。
@@ -59,6 +70,11 @@ lastUpdated: "2026-03-16"
 1900年1月1日に施行されたドイツ民法典（Burgerliches Gesetzbuch、BGB）は、ローマ法の伝統におけるもうひとつの偉大な法典編纂であり、しばしばナポレオン法典と比較される。ナポレオン法典が市民のために書かれた明瞭でアクセスしやすい文章であった（ポルタリスは「法律は人のために作られたのであり、人が法律のために作られたのではない」と述べた）のに対し、BGBは法律家のために書かれた技術的で体系的な言語であった。BGBの五編構成（総則、債務関係、物権、家族法、相続法）と抽象的な「総則」（Allgemeiner Teil）――後続の全編に適用される定義と規則を含む――は、19世紀ドイツの教授陣、特にフリードリヒ・カール・フォン・サヴィニー、ベルンハルト・ヴィントシャイト、ゲオルク・フリードリヒ・プフタのパンデクテン法学（Pandektenwissenschaft）を反映している。
 
 ナポレオン法典とBGBは、世界中の民法典編纂の2つの主要モデルとなった。両者の選択は一般に政治的・文化的親和性に従った。ラテンアメリカ、中東（エジプト、レバノン、シリア）、アフリカの多くがフランスモデルに従い、東アジア（1898年の日本民法典、1929〜1930年の中華民国民法典、1958年の韓国民法典）は通常日本を媒介としてドイツモデルに従った。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/BGB_von_1896.jpg/1280px-BGB_von_1896.jpg" alt="ドイツ民法典（BGB）の扉" loading="lazy" />
+<figcaption>1896年制定・1900年施行のドイツ民法典（Bürgerliches Gesetzbuch）の初期の版。<span class="credit">Elleff Groom, <a href="https://commons.wikimedia.org/wiki/File:BGB_von_1896.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 東アジア法
 
@@ -83,6 +99,11 @@ lastUpdated: "2026-03-16"
 オスマン帝国のMecelle（Mecelle-i Ahkam-i Adliye、1869〜1876年）は、アフメト・ジェヴデト・パシャの下で編纂され、イスラーム世界がヨーロッパの法典編纂モデルと初めて出会った成果物である。ナポレオン法典を単純に採用するという提案（アリ・パシャと近代化派が主張）と並行して議論されたMecelleは、代わりにハナフィー学派のフィクフの規則を近代的な法典の形式で法典化することを選択した。16編に編成された1,851条は、民事法（売買、賃貸借、保証、債権譲渡、質権、信託、贈与、不当取得、組合、代理、和解、債権の譲渡、訴訟、証拠、宣誓、裁判所による管理）を網羅した。Mecelleはこうして全面的な西洋化に対する意識的な代替案を表した：ヨーロッパの形式、イスラームの内容。
 
 Mecelleのアプローチはいくつかの点でナポレオン法典と異なった。Mecelleは民事上の債務と手続きのみを対象とし、家族法と相続法（伝統的なシャリーアの規制下に留まった）を除外した。イスラームの原則に従い利子（リバー）を禁止したのに対し、ナポレオン法典は利付き貸付を規制した（第1905〜1914条）。また、その実体法規則をローマ法源からではなく、法学者の見解（主にアル＝マルギーナーニーの『ヒダーヤ』とイブン・アービディーンの『ラッド・アル＝ムフタール』）から導いた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Ahmed_Cevdet_Pasha.jpg" alt="アフメト・ジェヴデト・パシャの肖像" loading="lazy" />
+<figcaption>オスマン帝国の民法典メジェッレ（1869〜1876年）の起草委員会を率いたアフメト・ジェヴデト・パシャ。<span class="credit">Osman Nuri, <a href="https://commons.wikimedia.org/wiki/File:Ahmed_Cevdet_Pasha.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### エジプトにおけるナポレオン法典の継受
 
@@ -112,6 +133,11 @@ Mecelleのアプローチはいくつかの点でナポレオン法典と異な�
 
 ナポレオン法典は、イングランドが有名にも選ばなかった道を表している。フランシス・ベーコンの17世紀初頭の提案からジェレミー・ベンサムの体系的な主張（『法典の一般的概観』1802年）、インド刑法典（1860年）、および種々の植民地の法典編纂に至るまで、法典編纂の提案は定期的になされたにもかかわらず、イングランドおよび後の米国は包括的な民法典編纂に抵抗してきた。その理由は複合的である：コモン・ローの制度的基盤（法曹界、司法府、法曹院）、その文化的威信、そしてサヴィニーが有名な論争的著作『立法と法律学に対するわれわれの時代の使命について』（Vom Beruf unserer Zeit fur Gesetzgebung und Rechtswissenschaft、1814年）で表明した、法典編纂は法をある特定の瞬間に凍結させその有機的な発展を妨げ得るという哲学的確信である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c8/Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg" alt="ジェレミー・ベンサムの肖像" loading="lazy" />
+<figcaption>「法典化（codification）」という語を生み、イングランドに法典の採用を説いたが実現しなかったジェレミー・ベンサム。<span class="credit">Henry William Pickersgill, <a href="https://commons.wikimedia.org/wiki/File:Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 契約法：約因（consideration）対原因（cause）
 
 ナポレオン法典とコモン・ローの間の示唆に富む比較は、契約上の義務の法理的基盤に関するものである。ナポレオン法典は、ローマおよび教会法の伝統に従い、有効な契約に「原因」（cause）を要求した（第1131条：「原因なき、または虚偽の原因に基づく、または不法な原因に基づく債務は、いかなる効力も有し得ない」）。コモン・ローは「約因」（consideration）――対価の交渉された交換――を要求する。両法理は強制力ある約束を無償の約束から区別するという同一の機能を果たすが、その作用は異なる：原因は債務の目的に焦点を当て、約因は交換の要素に焦点を当てる。2016年のフランス契約法改革（2016-131号オルドナンス）は原因の要件を廃止し、フランス法を一部の現代的なコモン・ローの立場に近づけたが、基礎にある概念的伝統は依然として異なっている。
@@ -123,6 +149,11 @@ Mecelleのアプローチはいくつかの点でナポレオン法典と異な�
 ## 歴史的意義と現代的遺産
 
 ナポレオン法典の意義は、法的、政治的、知的の三つの側面にある。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg/1280px-Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg" alt="ジャック＝ルイ・ダヴィッド《テュイルリー宮殿の書斎のナポレオン》" loading="lazy" />
+<figcaption>ジャック＝ルイ・ダヴィッド《テュイルリー宮殿の書斎におけるナポレオン皇帝》（1812年）。机上の書類に「Code」と記されている。<span class="credit">Jacques-Louis David, <a href="https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 法的には、近代的な民法典編纂のモデルを確立した。その構造（人、財産、債務）、その原則（法的平等、世俗法、契約の自由、絶対的所有権）、そのスタイル（明瞭で体系的かつアクセスしやすい文章）は世界中で模倣されてきた。「ナポレオン法典ファミリー」には、フランス語圏の諸国の法典だけでなく、イタリア（1865年、1942年改訂）、スペイン（1889年）、ポルトガル（1867年、1966年改訂）、ルーマニア（1864年、2009年改訂）の民法典とそのグローバルな後継法典も含まれる。
 

@@ -4,7 +4,8 @@ name: "劫持人质：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "国际安全", "反恐"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Iran_hostage_crisis_-_Iraninan_students_comes_up_U.S._embassy_in_Tehran.jpg/1280px-Iran_hostage_crisis_-_Iraninan_students_comes_up_U.S._embassy_in_Tehran.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Iran_hostage_crisis_-_Iraninan_students_comes_up_U.S._embassy_in_Tehran.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hostage"
 lastUpdated: "2026-03-11"
@@ -89,6 +90,11 @@ lastUpdated: "2026-03-11"
 
 美国在人质问题上正式维持不让步政策，体现在第12333号行政命令中并由历届政府重申。2015年第PPD-30号总统政策指令将该政策正式化，同时建立了人质救援的跨机构框架。该政策禁止向恐怖组织支付赎金，但不阻止政府参与外交谈判或囚犯交换。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg/1280px-Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg" alt="设有总统人质事务特使办公室的美国国务院总部——哈里·S·杜鲁门大楼。" loading="lazy" />
+<figcaption>设有总统人质事务特使办公室的美国国务院总部——哈里·S·杜鲁门大楼。<span class="credit">U.S. Department of State, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building,_Washington,_D.C.,_spring_2024_-_15.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -114,6 +120,11 @@ lastUpdated: "2026-03-11"
 
 **慕尼黑奥运会屠杀（1972年）：**虽然早于第239b条，但巴勒斯坦"黑色九月"组织在1972年慕尼黑奥运会上劫持和杀害11名以色列奥运代表团成员的事件深刻影响了德国反恐法律和政策。在菲尔斯滕费尔德布鲁克机场营救行动的惨痛失败直接导致了德国精英反恐部队GSG 9的成立。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/D-ABCE_B737-230C_Lufthansa_MAN_24OCT75_%286141698947%29.jpg/1280px-D-ABCE_B737-230C_Lufthansa_MAN_24OCT75_%286141698947%29.jpg" alt="1975年的汉莎航空波音737“兰茨胡特”号，1977年10月作为181航班遭劫持，后在摩加迪沙被GSG 9解救。" loading="lazy" />
+<figcaption>1975年的汉莎航空波音737“兰茨胡特”号，1977年10月作为181航班遭劫持，后在摩加迪沙被GSG 9解救。<span class="credit">Ken Fielding, <a href="https://commons.wikimedia.org/wiki/File:D-ABCE_B737-230C_Lufthansa_MAN_24OCT75_(6141698947).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 恐怖组织条款
 
 《刑法典》第129a条和第129b条（Bildung terroristischer Vereinigungen）对恐怖组织的成员身份和支持行为规定了额外的刑罚。作为恐怖组织活动一部分实施的劫持人质行为将同时根据第239b条和第129a条累计指控，大幅增加潜在刑期。
@@ -134,6 +145,11 @@ lastUpdated: "2026-03-11"
 
 **第8条（或引渡或起诉）：**涉嫌犯罪者所在领土上的缔约国如不予引渡，则必须将案件移交主管当局进行起诉。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg/1280px-Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg" alt="1979年通过《反对劫持人质国际公约》的纽约联合国大会大楼。" loading="lazy" />
+<figcaption>1979年通过《反对劫持人质国际公约》的纽约联合国大会大楼。<span class="credit">Jakub Hałun, <a href="https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations,_New_York_City,_20231001_1103_1006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 欧洲人权法院
 
 **Isayeva v. Russia (Application No. 57950/00, 2005)：**法院认定在与车臣冲突相关的俄罗斯军事行动中违反了第2条，确立了国家在人质救援行动中使用武力必须绝对必要且具有比例性的原则。在人质所在地区不加区分地使用军事武器违反了保护生命的积极义务。
@@ -141,6 +157,11 @@ lastUpdated: "2026-03-11"
 **Finogenov and Others v. Russia (Application No. 18299/03, 2011)：**涉及2002年莫斯科剧院人质危机，俄罗斯特种部队使用麻醉性化学剂结束了车臣武装分子的围困，导致约130名人质死亡。法院认定违反了第2条，不是因为使用毒气的决定（该决定属于国家裁量余地范围），而是因为医疗规划不充分和救援后医疗救助不足。
 
 **Tagayeva and Others v. Russia (Application No. 26562/07, 2017)：**涉及2004年别斯兰学校围困事件，法院认定在实体和程序方面均违反了第2条，裁定俄罗斯当局在救援行动中使用了不成比例的武力（包括坦克和温压弹），且未对事件进行充分调查。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 欧盟反恐指令2017/541
 

@@ -4,7 +4,8 @@ name: "炭素価格メカニズム：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "環境法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Heinersbr%C3%BCck%2C_view_to_J%C3%A4nschwalde_Power_Station.jpg/1280px-Heinersbr%C3%BCck%2C_view_to_J%C3%A4nschwalde_Power_Station.jpg"
+imageCredit: "Dguendel, <a href=\"https://commons.wikimedia.org/wiki/File:Heinersbr%C3%BCck,_view_to_J%C3%A4nschwalde_Power_Station.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carbon_tax"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 韓国は、主要工業国かつ重要な排出国として、気候政策の中核として包括的な排出権取引制度を構築してきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="釜山の韓国取引所ビル" loading="lazy" />
+<figcaption>K-ETS の排出枠（KAU）は、釜山に本社を置く韓国取引所（KRX）で取引される。<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **炭素中立・グリーン成長基本法（탄소중립·녹색성장 기본법、2022年）：** この包括的立法は、韓国の2050年カーボンニュートラル目標と2018年比40％削減という2030年NDC（国が決定する貢献）を確立している。同法はK-ETSを含む気候政策手段の法的根拠を提供している。
 
@@ -102,6 +108,11 @@ PROVE IT Act（S. 1863、2023年提出）は、エネルギー省に主要商品
 
 BEHGからの収入は気候・変革基金（Klima- und Transformationsfonds, KTF）に充てられ、以下の資金に供されている：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Detlev-Rohwedder-Haus_2015.jpg/1280px-Detlev-Rohwedder-Haus_2015.jpg" alt="連邦財務省が置かれるベルリンのデトレフ・ローヴェダー・ハウス" loading="lazy" />
+<figcaption>BEHG の収入は、ベルリンの連邦財務省が管理する気候・転換基金（KTF）に繰り入れられる。<span class="credit">Perituss, <a href="https://commons.wikimedia.org/wiki/File:Detlev-Rohwedder-Haus_2015.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **建物の効率化：** エネルギー効率の高い建物改修のための連邦支援（Bundesförderung für effiziente Gebäude, BEG）。
 
 **運輸の脱炭素化：** 電気自動車購入支援（Umweltbonus、2023年に終了）、充電インフラ、鉄道投資の支援。
@@ -119,6 +130,11 @@ EU ETSのコスト（施設向け）とBEHGのコスト（燃料向け）の二�
 ### EU排出権取引制度（EU ETS）
 
 指令2003/87/ECに基づき設立され複数回改正されたEU ETSは、世界最大の炭素市場である：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧州委員会本部が置かれるブリュッセルのベルレモン・ビル" loading="lazy" />
+<figcaption>ブリュッセルの欧州委員会は EU ETS の域内排出上限を定め、排出枠の競売を監督する。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **対象範囲と排出上限：** EU ETSはEU全27加盟国ならびにアイスランド、リヒテンシュタイン、ノルウェーにまたがる発電、製造業、EU域内航空の約10,000施設を対象としている。排出上限は年間線形削減係数4.3％（2024年から、2.2％から引上げ）で減少し、2005年比で2030年までに対象排出量の62％削減を目標としている。
 
@@ -149,6 +165,11 @@ Fit for 55パッケージは、既存のEU ETSの対象外である建物、道�
 ### ECHRと気候義務
 
 **KlimaSeniorinnen v. Switzerland事件（Application No. 53600/20、大法廷、2024年）：** 画期的な大法廷判決は、スイスが気候変動対策のための適切な措置を講じなかったことによりECHR第8条（私生活および家庭生活の尊重を受ける権利）に違反したと判示した。裁判所は、条約が各国に気候変動の影響を緩和し得る規制および措置を採択・実施することを求めており、炭素価格メカニズムの法的基盤を強化する気候行動の人権的根拠を提供していることを確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所庁舎" loading="lazy" />
+<figcaption>ストラスブールの大法廷は KlimaSeniorinnen v. Switzerland（2024年）で、第8条が実効的な気候変動緩和措置を求めると判断した。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

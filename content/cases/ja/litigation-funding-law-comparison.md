@@ -4,7 +4,8 @@ name: "訴訟資金提供：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["民事訴訟法", "企業法", "司法アクセス"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg"
+imageCredit: "Sitacuisses, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legal_financing"
 lastUpdated: "2026-03-11"
@@ -153,9 +154,19 @@ lastUpdated: "2026-03-11"
 - 資金提供者による訴訟上の決定の支配の禁止
 - 資金提供者の倫理基準
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="2022年に第三者訴訟資金提供に関するEU規則を求めた欧州議会" loading="lazy" />
+<figcaption>2022年に第三者訴訟資金提供に関するEU規則を求めた欧州議会。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### ECHRの司法アクセス
 
 第6条に基づく司法アクセスに関するECHRの判例法は、訴訟資金提供が裁判所へのアクセスの権利を強化し得るとの原則を支持している：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれるストラスブールの人権宮" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれるストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Kreuz v. Poland (Application No. 28249/95, June 19, 2001)：** 裁判所は、裁判所へのアクセスを事実上妨げる訴訟費用の賦課は第6条1項に違反し得ると判示した。類推により、訴訟に対する経済的障壁を克服する訴訟資金提供は、司法への実効的なアクセスを確保するという第6条の目的に資するものである。
 
@@ -164,6 +175,11 @@ lastUpdated: "2026-03-11"
 ### CJEU判例
 
 **Case C-279/09, DEB Deutsche Energiehandels- und Beratungsgesellschaft (2010)：** CJEUは、EU基本権憲章第47条に基づく実効的な司法的保護の権利は、法的扶助の拒否がEU法上の権利行使を事実上不可能にする場合、法人（企業）に対する法的扶助の提供を要求し得ると判示した。民間の訴訟資金提供を直接扱うものではないが、この判決は、商業的訴訟資金提供が果たし得る価値である司法への実効的なアクセスに対するEUのコミットメントを強調している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。<span class="credit">Cédric Puisney from Brussels, Belgium, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

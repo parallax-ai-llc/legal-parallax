@@ -4,7 +4,8 @@ name: "실용신안 보호: 다국가 비교"
 date: "2026-03-16"
 nationality: "세계"
 occupation: ["법적 분석", "비교법", "지적재산권"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Deutsches_Patent-_und_Markenamt_Muenchen-1.jpg/1280px-Deutsches_Patent-_und_Markenamt_Muenchen-1.jpg"
+imageCredit: "Rufus46, <a href=\"https://commons.wikimedia.org/wiki/File:Deutsches_Patent-_und_Markenamt_Muenchen-1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Utility_model"
 lastUpdated: "2026-03-16"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-16"
 
 **2006년 개혁:** 2006년 개정 이전에 한국은 실체심사 없는 실용신안 등록과 별도의 기술평가 절차를 포함하는 이원적 체제를 운영했다. 2006년 개혁은 실용신안 출원에 대한 의무적 실체심사를 도입하여, 더 낮은 진보성 기준을 유지하면서도 절차적 체계를 특허심사 제도와 일치시켰다. 이 개혁은 등록된 실용신안의 품질에 대한 우려와 심사되지 않은 권리가 제3자에게 부과하는 부담에 의해 동기 부여되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Daejeon_Government_Complex_-_panoramio_-_dokaspar.jpg/1280px-Daejeon_Government_Complex_-_panoramio_-_dokaspar.jpg" alt="특허청이 자리한 정부대전청사." loading="lazy" />
+<figcaption>특허청이 자리한 정부대전청사.<span class="credit">dokaspar, <a href="https://commons.wikimedia.org/wiki/File:Daejeon_Government_Complex_-_panoramio_-_dokaspar.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **출원 및 심사 절차:** 실용신안 출원은 특허청에 접수되어 형식심사 후 산업상 이용 가능성, 신규성, 진보성에 대한 실체심사를 거친다. 심사 과정은 통상 12-18개월이 소요되며, 이는 특허 심사 기간보다 상당히 짧다. 상용화되고 있거나, 녹색기술에 관련되거나, 침해 분쟁의 대상인 실용신안에 대해 우선심사가 이용 가능하다.
 
 ### 보호 범위
@@ -70,6 +76,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 미국은 실용신안 보호를 제공하지 않는 가장 주목할 만한 관할권으로, 기술 혁신의 보호를 위해 완전한 특허 제도에만 전적으로 의존한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Interior_of_the_US_Patent_and_Trademark_Madison_Building.jpg/1280px-Interior_of_the_US_Patent_and_Trademark_Madison_Building.jpg" alt="버지니아주 알렉산드리아의 미국 특허상표청(USPTO) 매디슨 빌딩 내부." loading="lazy" />
+<figcaption>버지니아주 알렉산드리아의 미국 특허상표청(USPTO) 매디슨 빌딩 내부.<span class="credit">Hamaxides, <a href="https://commons.wikimedia.org/wiki/File:Interior_of_the_US_Patent_and_Trademark_Madison_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **실용특허(35 U.S.C.):** 미국 특허 제도는 발명이 신규하고(제102조), 비자명하며(제103조), 유용할(제101조) 것을 요구하며, 비자명성 기준은 다른 관할권의 실용신안에 요구되는 진보성보다 상당히 높은 기준을 대표한다. 이 기준은 대법원이 Graham v. John Deere Co., 383 U.S. 1 (1966)에서 확립하고 KSR International Co. v. Teleflex Inc., 550 U.S. 398 (2007)에서 정제하여, 발명을 자명하게 만들 수 있는 선행기술 조합의 범위를 확대했다.
 
@@ -104,6 +115,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 독일의 Gebrauchsmuster(실용신안) 제도는 1891년 Gebrauchsmustergesetz에 의해 확립되어(현행 버전: 2021년 개정 GebrMG), 한국, 일본, 중국을 포함한 수많은 관할권의 실용신안 입법 모델로 기능해 온 세계에서 가장 오래되고 가장 영향력 있는 실용신안 제도이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Aerial_image_of_the_German_Patent_and_Trademark_Office_%28Deutsches_Patent-_und_Markenamt_-_DPMA%29_in_central_Munich%2C_Germany.jpg/1280px-Aerial_image_of_the_German_Patent_and_Trademark_Office_%28Deutsches_Patent-_und_Markenamt_-_DPMA%29_in_central_Munich%2C_Germany.jpg" alt="뮌헨 독일특허상표청(DPMA) 항공사진. 실용신안(Gebrauchsmuster)을 등록한다." loading="lazy" />
+<figcaption>뮌헨 독일특허상표청(DPMA) 항공사진. 실용신안(Gebrauchsmuster)을 등록한다.<span class="credit">Carsten Steger, <a href="https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_German_Patent_and_Trademark_Office_(Deutsches_Patent-_und_Markenamt_-_DPMA)_in_central_Munich,_Germany.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Gebrauchsmustergesetz(GebrMG):** 이 법은 신규하고, 진보적 단계(erfinderischer Schritt)를 수반하며, 산업상 이용 가능한(gewerblich anwendbar) 기술적 발명에 보호를 제공한다. 특허법과의 핵심적 차이는 더 낮은 진보성 기준이다: Patentgesetz(PatG)가 해당 기술 분야의 통상의 기술자에게 자명하지 않은 발명(erfinderische Tätigkeit)을 요구하는 반면, GebrMG는 단순한 직업적 기능(handwerkliches Können)을 넘어서는 진보적 단계만을 요구한다.
 
@@ -144,6 +160,11 @@ Abzweigung은 특허 출원 절차에서 전략적 수단으로 널리 사용되
 ### 통합특허법원과의 관계
 
 2023년 6월 1일 운영을 개시한 통합특허법원(UPC)은 실용신안에 대한 관할권을 갖지 않는다. 실용신안은 국내 법원의 전속적 관할에 남아, 유사한 대상을 포괄하는 유럽특허(또는 단일특허)와 독일 실용신안을 모두 보유한 권리자에게 병렬적 집행 체계를 창출한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Entrance_to_the_UPC_Local_Division_in_Munich.jpg/1280px-Entrance_to_the_UPC_Local_Division_in_Munich.jpg" alt="통합특허법원(UPC) 뮌헨 지방부 입구." loading="lazy" />
+<figcaption>통합특허법원(UPC) 뮌헨 지방부 입구.<span class="credit">Anton Porsche, <a href="https://commons.wikimedia.org/wiki/File:Entrance_to_the_UPC_Local_Division_in_Munich.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 유럽인권재판소 및 EU
 

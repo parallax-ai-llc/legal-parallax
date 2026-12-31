@@ -4,7 +4,8 @@ name: "审查制度：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["宪法", "言论自由", "媒体监管"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Index_Librorum_Prohibitorum_1711.jpg/1280px-Index_Librorum_Prohibitorum_1711.jpg"
+imageCredit: "Drw1, <a href=\"https://commons.wikimedia.org/wiki/File:Index_Librorum_Prohibitorum_1711.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Censorship"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ lastUpdated: "2026-03-11"
 
 宪法法院就被禁止的审查与可容许的监管之间的区分发展了详细的原则：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="首尔的韩国宪法法院大楼" loading="lazy" />
+<figcaption>宪法法院在2001年电影分级决定等案件中，将宪法第21条禁止的事前审查与允许的分级制度区分开来。<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **电影分级制度（2001헌가27，2001年）：** 法院维持了由韩国影像物等级委员会（영상물등급위원회）运营的强制电影分级制度，裁定要求年龄分级的分类制度不构成审查，前提是它不阻止电影的放映，而仅根据年龄适宜性限制观众。
 
 **音乐事前审查（93헌가13，1996年）：** 法院推翻了音乐录制品在发行前须经政府指定机构事前审查的要求，裁定此举构成违宪审查。
@@ -66,6 +72,11 @@ KCSC因过度删除内容（特别是批评政府的政治内容）而遭到国�
 ### 事前限制原则
 
 **Near v. Minnesota, 283 U.S. 697 (1931)：** 推翻了明尼苏达州允许法院禁止"恶意的、诽谤性的和中伤性的"报纸出版的法规，确立事前限制承受"违宪的重大推定"。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>美国最高法院在 New York Times Co. v. United States（1971年）案中拒绝禁止公布机密的五角大楼文件。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **New York Times Co. v. United States, 403 U.S. 713 (1971)：** "五角大楼文件"案驳回了政府阻止出版机密文件的企图，强化了对事前限制的近乎绝对禁止。
 
@@ -115,11 +126,21 @@ KCSC因过度删除内容（特别是批评政府的政治内容）而遭到国�
 
 《网络执行法》（Netzwerkdurchsetzungsgesetz，NetzDG，2017年）要求社交媒体平台在24小时内删除"明显违法"内容，在七天内删除其他违法内容。NetzDG已被欧盟《数字服务法》（DSA，Regulation 2022/2065）部分取代，该法建立了全面的欧盟范围内容审核义务框架，包括透明度要求、投诉机制以及基于平台规模的分级义务。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="联邦议院所在的柏林国会大厦" loading="lazy" />
+<figcaption>联邦议院于2017年通过《网络执行法》（NetzDG），要求平台在24小时内删除明显违法的内容。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院与欧盟
 
 ### ECHR第10条与事前限制
 
 欧洲人权法院确立了对事前限制的强烈但非绝对的推定：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>斯特拉斯堡法院在 Observer and Guardian v. United Kingdom（1991年）案中认定，在 Spycatcher 一书公开出版后仍禁止刊登其摘录违反了第10条。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Observer and Guardian v. United Kingdom（Application No. 13585/88, 1991年）：** 法院认定，在信息保密期间，阻止《卫报》和《观察家报》刊登Spycatcher回忆录摘录的临时禁令不违反第10条，但在该书已在全球出版后继续维持禁令确实违反了第10条。
 
@@ -132,6 +153,11 @@ KCSC因过度删除内容（特别是批评政府的政治内容）而遭到国�
 ### 欧盟《数字服务法》（DSA）
 
 DSA（Regulation 2022/2065）自2024年2月起全面适用，建立了分层的内容审核义务体系：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧盟委员会总部所在的布鲁塞尔贝尔莱蒙大楼" loading="lazy" />
+<figcaption>位于布鲁塞尔的欧盟委员会依据《数字服务法》直接监管超大型在线平台。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 | 类别 | 义务 |
 |------|------|

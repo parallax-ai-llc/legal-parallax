@@ -4,7 +4,8 @@ name: "生体データ規制：法域横断法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["テクノロジー法", "プライバシー法", "データ保護"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Fingerprint_scanner_identification.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "Rachmaninoff, <a href=\"https://commons.wikimedia.org/wiki/File:Fingerprint_scanner_identification.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Biometrics"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 米国は包括的な連邦法を持たず、州レベルの生体プライバシー法に依拠しており、法域によって義務が劇的に異なるパッチワーク状態を作り出している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Illinois_State_Capitol_dome.jpg/1280px-Illinois_State_Capitol_dome.jpg" alt="スプリングフィールドのイリノイ州議会議事堂" loading="lazy" />
+<figcaption>イリノイ州議会議事堂。私人訴権を認める米国唯一の生体情報法である2008年の生体情報プライバシー法（BIPA）はここで制定された。<span class="credit">Daniel Schwen, <a href="https://commons.wikimedia.org/wiki/File:Illinois_State_Capitol_dome.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **イリノイ州 Biometric Information Privacy Act（BIPA、740 ILCS 14、2008年）：** BIPAは世界的に最も影響力のある生体プライバシー法令であり続けている。指紋ベースの決済会社Pay By Touchの破産を受けて2008年に制定されたBIPAは、生体データが規制されていない市場に流出することを防止するために設計された。主要規定は以下の通りである：
 
@@ -125,6 +131,11 @@ AI規則（Regulation (EU) 2024/1689）は追加的な制限を導入してい�
 
 **禁止される行為（第5条）：** 法執行目的での公共空間におけるリアルタイム遠隔生体識別は禁止されており、司法の許可を要する限定的な例外のみが認められている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Live_Facial_Recognition_van.jpg/1280px-Live_Facial_Recognition_van.jpg" alt="リアルタイム顔認識カメラを搭載した警察車両" loading="lazy" />
+<figcaption>リアルタイム顔認識カメラを搭載した警察車両。EUのAI法は、公共空間での法執行目的のリアルタイム遠隔生体識別を原則として禁止する。<span class="credit">Secretlondon, <a href="https://commons.wikimedia.org/wiki/File:Live_Facial_Recognition_van.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **高リスク分類：** 禁止対象に含まれない生体識別システムは高リスク（附属書III、カテゴリー1）に分類され、適合性評価、リスク管理、透明性、および精度要件の対象となる。
 
 ### 法執行指令（2016/680）
@@ -134,6 +145,11 @@ AI規則（Regulation (EU) 2024/1689）は追加的な制限を導入してい�
 ### 欧州人権裁判所
 
 **S. and Marper v. United Kingdom（申請番号 30562/04 および 30566/04、大法廷判決、2008年12月4日）：** 生体データの保持に関するECHRの画期的判決。大法廷は全員一致で、英国が逮捕されたが有罪とされなかった者の指紋、細胞サンプル、およびDNAプロファイルを保持していたことは第8条違反であると認定した。裁判所は、有罪とされていない者の生体データの包括的かつ無差別的な保持は、犯罪防止という正当な目的にかかわらず、不均衡であると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の大法廷。本稿で引用する条約判例はここで言い渡された。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Gaughran v. United Kingdom（申請番号 45245/15、判決、2020年2月13日）：** 裁判所は、警察が見直しメカニズムなくすべての有罪者の生体データ（写真、指紋、DNA）を無期限に保持していたことは第8条違反であると認定した。裁判所は、有罪者であっても生体データに関するプライバシー権を保持しており、保持は比例的かつ定期的な審査の対象でなければならないことを強調した。
 

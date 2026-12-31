@@ -4,7 +4,8 @@ name: "탈세: 다국적 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "금융범죄", "세법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Al_Capone_in_1930.jpg/1280px-Al_Capone_in_1930.jpg"
+imageCredit: "Chicago Bureau (Federal Bureau of Investigation) - Wide World Photos., <a href=\"https://commons.wikimedia.org/wiki/File:Al_Capone_in_1930.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tax_evasion"
 lastUpdated: "2026-03-11"
@@ -65,6 +66,11 @@ lastUpdated: "2026-03-11"
 ### 주요 판례
 
 **재벌 세금 집행:** 한국의 대형 가족 경영 대기업(재벌)은 지속적인 세금 집행 캠페인의 대상이 되어 왔다. SK그룹의 최태원, 현대의 정몽구, 한화의 김승연, 롯데의 신동빈은 모두 탈세와 횡령을 포함한 화이트칼라 범죄로 기소, 유죄판결 또는 수감된 바 있다. 이러한 기소는 기업 비리에 대한 한국 정부의 주기적 단속을 반영한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service(NTS).jpg/1280px-South_Korea_National_Tax_Service(NTS).jpg" alt="세종시의 국세청 본청" loading="lazy" />
+<figcaption>재벌과 연예인 세무조사를 담당하는 세종시 국세청 본청.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **차은우 세금 분쟁 (2026):** 2026년 초, 국세청은 K-pop 스타이자 배우인 차은우(본명 이동민)에 대해 200억 원(약 1,370만 미국 달러)을 초과하는 것으로 알려진 추가 세금 부과 처분을 내렸다. 이 재부과는 그의 어머니가 설립하여 엔터테이너와 소속사 판타지오 사이에 배치한 '1인 기획사'에 대한 세무조사 이후 이루어졌다. 조사관들은 이 회사가 실체 없는 페이퍼 컴퍼니로 기능하여 엔터테인먼트 소득이 높은 개인소득세율이 아닌 낮은 법인세율로 과세되도록 했다고 결론지었다. 한국 역사상 최대 규모의 연예인 세금 부과 사건인 이 사건은 1인 엔터테인먼트 기획사를 통한 탈세를 억제하기 위한 입법 제안을 촉발시켰다.
 
@@ -163,6 +169,11 @@ AO 제371조에 따른 독일의 자진신고(Selbstanzeige) 제도는 세금 �
 
 **울리 호이네스 (2014):** 바이에른 뮌헨 회장 울리 호이네스의 탈세 재판은 독일 법률 역사상 가장 저명한 화이트칼라 범죄 사건 중 하나가 되었다. 호이네스는 스위스 은행 계좌에 자금을 은닉하여 약 2,720만 유로(3,760만 달러)의 세금을 포탈했음을 인정했다. 그는 자진신고(Selbstanzeige)를 제출했으나, 법원은 그 공개가 불완전하여 AO 제371조에 따른 면책 요건을 충족하지 못한다고 판결했다. 호이네스는 3년 6개월의 징역을 선고받았다. 이 사건은 독일 대중에게 충격을 주었고 수천 명의 다른 탈세자들이 자진신고를 제출하도록 촉발했다. 또한 유효한 자진신고의 조건을 강화하는 입법 개혁으로 이어졌다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Uli_Hoene%C3%9F_2019.jpg/1280px-Uli_Hoene%C3%9F_2019.jpg" alt="울리 회네스" loading="lazy" />
+<figcaption>2014년 탈세로 징역 3년 6개월을 선고받은 전 바이에른 뮌헨 회장 울리 회네스.<span class="credit">Sven Mandel, <a href="https://commons.wikimedia.org/wiki/File:Uli_Hoene%C3%9F_2019.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **CumEx 스캔들 (2012~현재):** CumEx 파일은 독일 및 유럽 역사상 최대의 세금 사기 사건이다. 이 수법은 배당기준일 전후로 배당부 주식을 빠르게 거래(cum/ex 거래)하여 여러 명의 소유자가 있는 것처럼 보이게 하고, 한 번만 납부된 -- 또는 전혀 납부되지 않은 -- 배당 원천징수세에 대해 복수의 환급 청구를 가능하게 하는 것이었다. 유럽 재정에 대한 추정 총 손실은 550억 유로를 초과하며, 독일이 약 362억 달러로 가장 큰 피해를 입은 국가이다. 독일 당국은 유죄판결과 합의를 통해 약 34억 유로를 회수했다. 획기적인 판결에서, 프레시필즈 브룩하우스 데링거의 전 조세 파트너 울프 요하네만은 중대한 탈세 방조로 유죄판결을 받고 3년 6개월의 징역을 선고받았으며, 이 선고는 연방대법원(Bundesgerichtshof)에 의해 확정되었다. 이 스캔들은 또한 전 총리 올라프 숄츠를 연루시켰는데, 그는 함부르크 시장 재임 시 바르부르크 은행이 의문스러운 CumEx 관련 세금 환급을 받은 것과 관련하여 의회 조사에 직면했다.
 
 ## ECHR 및 EU
@@ -211,6 +222,11 @@ ECtHR은 과세가 Protocol 1 Article 1에 따른 재산권에 대한 간섭에 
 ### EU 주요 판례
 
 **Apple 국가보조금 사건 (2016-2020):** 2016년 유럽위원회는 아일랜드에 두 건의 아일랜드 세금 결정이 Apple에 TFEU Article 107에 따른 불법 국가보조금에 해당하는 선택적 이점을 부여했다고 결론짓고 최대 130억 유로의 미납 세금을 회수할 것을 명했다. 2020년 일반법원은 위원회가 선택적 이점의 존재를 입증하지 못했다고 판단하여 위원회의 결정을 취소했다. 그러나 2024년 유럽연합사법재판소는 일반법원의 판결을 파기하고 위원회의 결정을 복원하여 130억 유로의 회수 명령을 확정했다. 이 사건은 EU 역사상 최대의 세금 국가보조금 회수 사건이며 EU 국가보조금법과 각국의 세금 주권 간의 관계를 형성했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Berlaymont_building_(DSCF7542-DSCF7548).jpg/1280px-Berlaymont_building_(DSCF7542-DSCF7548).jpg" alt="브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩" loading="lazy" />
+<figcaption>아일랜드에 애플로부터 130억 유로를 회수하라고 명령한 유럽연합 집행위원회의 브뤼셀 본부.<span class="credit">Trougnouf (Benoit Brummer), <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Fiat 및 Starbucks 이전가격 사건:** 위원회는 Fiat Finance and Trade(룩셈부르크) 및 Starbucks(네덜란드)의 이전가격 약정을 조사하여, 유리한 세금 결정이 불법 국가보조금에 해당한다고 판단했다. 이러한 사건들은 다국적 기업에 선택적 이점을 부여하는 이전가격 결정이 국내 세법에 부합하더라도 EU 국가보조금 규칙을 위반할 수 있다는 것을 확립했다.
 

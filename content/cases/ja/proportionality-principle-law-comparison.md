@@ -4,7 +4,8 @@ name: "比例原則：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "憲法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Statua_Iustitiae.jpg"
+imageCredit: "Deval Kulshrestha, <a href=\"https://commons.wikimedia.org/wiki/File:Statua_Iustitiae.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Proportionality_(law)"
 lastUpdated: "2026-03-16"
@@ -50,6 +51,11 @@ lastUpdated: "2026-03-16"
 
 **憲法裁判所決定89Hun-Ka95（1990年）：** 裁判所による比例原則の初期適用は、反国家団体の称賛または同調を犯罪化する国家保安法の規定を違憲とし、同規定が過度に広範であり被害の最小性テストに不適合であると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="ソウル・斎洞にある韓国憲法裁判所。" loading="lazy" />
+<figcaption>ソウル・斎洞にある韓国憲法裁判所。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **憲法裁判所決定2002Hun-Ma518（2004年）：** 裁判所は選挙期間中の戸別訪問運動の禁止を違憲とし、四段階テストを適用して、包括的な禁止がより制限の少ない代替手段（時間・場所・方法の規制）で立法目的を達成できる場合に被害の最小性の要件を充足しないと認定した。
 
 **憲法裁判所決定2009Hun-Ma256（2012年）（インターネット実名制）：** 裁判所はインターネット上の実名確認義務制度を違憲とし、オンライン名誉毀損の削減という目的は正当であるが、匿名表現に対する包括的制約はより制限の少ない手段が存在しかつ言論の自由に対する萎縮効果が名誉毀損削減のわずかな利益を上回るため比例原則テストに不適合であると判示した。
@@ -65,6 +71,11 @@ lastUpdated: "2026-03-16"
 ### 段階的審査制度
 
 比例原則アプローチとは異なり、米国は司法審査の分類的制度を採用している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所庁舎。" loading="lazy" />
+<figcaption>ワシントンD.C.の合衆国最高裁判所庁舎。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **厳格審査：** 政府の行為が基本権（言論、宗教、投票、州際移動）を侵害する場合、または疑わしい分類（人種、出身国、外国人資格）を用いる場合に適用される。政府はその措置がやむにやまれぬ政府利益に資しかつその利益の達成に狭く適合していることを証明しなければならない。厳格審査は「理論上厳格で事実上致命的」と表現されるが、裁判所はこの基準の下で措置を支持したことがある（Grutter v. Bollinger, 539 U.S. 306 (2003)；Korematsu v. United States, 323 U.S. 214 (1944)、現在は否認）。
 
@@ -110,6 +121,11 @@ lastUpdated: "2026-03-16"
 
 **薬局判決（BVerfGE 7, 377, 1958）：** 比例原則の基礎的判例。裁判所は新薬局の設立を制限するバイエルン州法を違憲とし、職業の自由（基本法第12条）に対する制約が比例原則テストに不適合であると判示した。裁判所は職業の自由に関する段階理論（Stufentheorie）を発展させ、職業の遂行方法に対する規制（最低の審査）、主観的参入要件（中間）、客観的参入要件（最高の審査）を区別した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="カールスルーエのドイツ連邦憲法裁判所。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所。<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **リュート判決（BVerfGE 7, 198, 1958）：** 主として客観的価値秩序（objektive Wertordnung）を確立した表現の自由の判例であるが、リュート判決はボイコットの呼びかけに対する民事裁判所の差止命令が表現の自由を不均衡に制約するかの評価に比例原則推論を用いた。
 
 **大麻判決（BVerfGE 90, 145, 1994）：** 裁判所は大麻所持の犯罪化を支持したが、個人使用のための少量所持の訴追は比例原則に違反するとし、少量の場合の検察による不起訴（Einstellung）を義務付けた。この判決は、完全な無効に至らない微妙な結果を生み出す比例原則の能力を例示している。
@@ -135,6 +151,11 @@ ECHRの限定付き権利（第8条～第11条）は三段階のテストに従�
 2. **正当な目的：** 干渉は列挙された目的の一つ（例えば、国家安全保障、公共の安全、健康または道徳の保護、他者の権利の保護）を追求しなければならない。
 3. **民主主義社会において必要：** 干渉は「切迫した社会的必要」に対応し、追求される正当な目的に比例していなければならない。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 評価の余地
 
 評価の余地の法理は、Handyside v. United Kingdom (Application No. 5493/72, 1976)で初めて明確化され、干渉が「民主主義社会において必要」であるかの判断において締約国にさまざまな程度の敬譲を認めるものである。
@@ -155,6 +176,11 @@ ECHRの限定付き権利（第8条～第11条）は三段階のテストに従�
 ### EU法の比例原則
 
 EU法は複数の文脈で比例原則を適用する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="ルクセンブルクの欧州連合司法裁判所。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **EU基本権憲章第52条第1項：** 「この憲章が認める権利と自由の行使に対するいかなる制限も、法律で規定され、それらの権利と自由の本質を尊重するものでなければならない。比例原則に従い、制限は必要であり、かつ連合が認める一般的利益の目的又は他者の権利と自由の保護の必要に真に応ずる場合にのみ設けることができる。」
 

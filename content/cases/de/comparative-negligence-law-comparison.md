@@ -4,7 +4,8 @@ name: "Mitverschulden: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Deliktsrecht", "Zivilprozessrecht", "Versicherungsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg"
+imageCredit: "Gerd Eichmann, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Comparative_negligence"
 lastUpdated: "2026-03-11"
@@ -40,6 +41,11 @@ Artikel 396 sieht vor: "Wenn der Gläubiger an der Nichterfüllung oder am Eintr
 
 Ein charakteristisches Merkmal des koreanischen Mitverschuldens ist, dass Gerichte das Mitverschulden von Amts wegen aufwerfen und anwenden können, ohne dass der Beklagte es als affirmative defense vorbringt. Der Oberste Gerichtshof bestätigte dieses Prinzip in der Entscheidung des Obersten Gerichtshofs 2007Da18883 und entschied, dass das Mitverschulden eine Rechtsfrage ist, die das Gericht bei der Bestimmung eines fairen und gerechten Schadenersatzes berücksichtigen muss, unabhängig davon, ob die Parteien die Frage aufgeworfen haben.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Gebäude des Obersten Gerichtshofs Koreas in Seoul" loading="lazy" />
+<figcaption>In der Entscheidung 2007Da18883 bestätigte der Oberste Gerichtshof Koreas, dass Gerichte ein Mitverschulden des Geschädigten von Amts wegen berücksichtigen müssen.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Erweiterte Mitverschuldenskonzepte
 
 Koreanische Gerichte haben die Mitverschuldensdoktrin über die direkte Fahrlässigkeit des Klägers hinaus erweitert:
@@ -63,6 +69,11 @@ Die Vereinigten Staaten weisen die größte interne Variation in Mitverschuldens
 ### Historische Entwicklung
 
 Die traditionelle Common-Law-Regel der contributory negligence, abgeleitet aus Butterfield v. Forrester (1809), schloss einen Kläger von jeglicher Wiederherstellung aus, wenn die eigene Fahrlässigkeit des Klägers zur Verletzung beigetragen hatte, wie geringfügig auch immer. Diese harte Regel wurde im Laufe des zwanzigsten Jahrhunderts schrittweise aufgegeben.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/The_Earl_Warren_Building_and_Courthouse.jpg/1280px-The_Earl_Warren_Building_and_Courthouse.jpg" alt="Eingang des Earl Warren Building in San Francisco, Sitz des California Supreme Court" loading="lazy" />
+<figcaption>Der California Supreme Court im Earl Warren Building in San Francisco führte mit Li v. Yellow Cab Co. of California (1975) die reine comparative negligence ein.<span class="credit">Marincyclist, <a href="https://commons.wikimedia.org/wiki/File:The_Earl_Warren_Building_and_Courthouse.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Li v. Yellow Cab Co. of California, 13 Cal.3d 804 (1975):** Der Oberste Gerichtshof Kaliforniens nahm gerichtlich die reine comparative negligence an und gab die contributory negligence auf. Richter Sullivan schrieb: "Der Alles-oder-Nichts-Ansatz der contributory-negligence-Regel ist unbillig, sowohl weil er die Verantwortung nicht im Verhältnis zum Verschulden verteilt, als auch weil er kein gerechtes Rechtsmittel bietet."
 

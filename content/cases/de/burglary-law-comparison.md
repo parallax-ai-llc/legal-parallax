@@ -4,7 +4,8 @@ name: "Einbruchdiebstahl: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafrecht", "Eigentumsdelikte", "Einbruch"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/George_Cruikshank_-_The_Burglary_-_B1998.14.134_-_Yale_Center_for_British_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "George Cruikshank, <a href=\"https://commons.wikimedia.org/wiki/File:George_Cruikshank_-_The_Burglary_-_B1998.14.134_-_Yale_Center_for_British_Art.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Burglary"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ Das südkoreanische Strafrecht behandelt den Einbruchdiebstahl durch zwei sich �
 
 Der koreanische Oberste Gerichtshof befasste sich in Entscheidung 2009Do14376 mit dem Anwendungsbereich von "Wohnung" nach Artikel 319 und entschied, dass das Konzept sich auf eingefriedete Höfe (위요지) und Nebenflächen erstreckt, die funktional Teil einer Wohnstätte sind. In Entscheidung 2021Do15507 befasste sich das Gericht mit der Frage, ob der Eintritt durch eine unverschlossene Tür einen Hausfriedensbruch darstellt, und bestätigte, dass das Fehlen physischer Barrieren das Delikt nicht ausschließt, wenn der Eintritt unbefugt und gegen den mutmaßlichen Willen des Bewohners erfolgt.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Gebäude des Obersten Gerichtshofs Koreas in Seoul" loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas in Seocho-gu, Seoul – letzte Instanz in Zivil- und Strafsachen.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## Vereinigte Staaten
 
 ### Common-Law-Ursprünge und moderne Entwicklung
@@ -109,6 +115,11 @@ Während es kein allgemeines bundesstaatliches Einbruchsgesetz gibt, wird Einbru
 ### Wegweisende Fälle
 
 **Taylor v. United States, 495 U.S. 575 (1990):** Der Supreme Court etablierte die "generische" Definition des Einbruchdiebstahls für bundesstaatliche Strafzumessungszwecke: unrechtmäßiges oder unbefugtes Eindringen in oder Verbleiben in einem Gebäude oder einer anderen Struktur mit der Absicht, eine Straftat zu begehen. Das Gericht nahm einen kategorischen Ansatz an und verglich die Elemente der vorherigen Verurteilung mit dieser generischen Definition, anstatt die zugrunde liegenden Tatsachen zu prüfen. Diese Entscheidung bleibt grundlegend für die bundesstaatliche Strafzumessung mit früheren Einbruchsverurteilungen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Gebäude des US Supreme Court in Washington, D.C." loading="lazy" />
+<figcaption>Der US Supreme Court in Washington, D.C., dessen Entscheidungen die hier behandelten verfassungsrechtlichen Grenzen ziehen.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **United States v. Taylor, 596 U.S. 845 (2022):** Der Supreme Court entschied, dass versuchter Hobbs Act Robbery sich nicht als "Gewaltverbrechen" nach 18 U.S.C. Section 924(c)(3)(A) qualifiziert, wodurch der Anwendungsbereich obligatorischer aufeinanderfolgender Schusswaffenstrafen in bundesstaatlichen Raub- und einbruchsbezogenen Verfolgungen eingeengt wurde.
 
@@ -156,6 +167,11 @@ Die gesetzgeberische Motivation verwies auf die schwerwiegenden psychologischen 
 
 Der Bundesgerichtshof (BGH) hat eine umfangreiche Rechtsprechung zur Auslegung von § 244 entwickelt. In BGH 2 StR 78/17 befasste sich das Gericht mit dem Anwendungsbereich des "Einsteigens" und entschied, dass es das Eindringen durch eine Öffnung erfordert, die nicht für den regulären Zugang vorgesehen ist -- das Klettern durch ein Fenster qualifiziert sich, das Hindurchgehen durch eine offene Haustür jedoch nicht. In BGH 4 StR 300/18 stellte das Gericht klar, dass ein zum Aufbrechen einer Tür verwendeter Schraubenzieher sich als "nicht zur ordnungsmäßigen Öffnung bestimmtes Werkzeug" nach § 244(1) Nr. 3 qualifiziert.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="Bundesgerichtshof in Karlsruhe" loading="lazy" />
+<figcaption>Der Bundesgerichtshof in Karlsruhe, oberstes Gericht der ordentlichen Gerichtsbarkeit in Zivil- und Strafsachen.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## EMRK & EU
 
 ### Europäische Menschenrechtskonvention
@@ -193,6 +209,11 @@ Die Richtlinie ersetzte den früheren Rahmenbeschluss 2001/220/JHA und musste bi
 ### Relevante EMRK-Rechtsprechung
 
 **Osman gegen Vereinigtes Königreich (1998):** Etablierte positive Verpflichtungen für Staaten, Einzelpersonen vor vorhersehbarer krimineller Gewalt zu schützen, und schuf einen Rahmen, der auf systematische Versagen bei der Einbruchsprävention und -ermittlung anwendbar ist.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Gebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Vinter gegen Vereinigtes Königreich (2013):** Die Große Kammer entschied, dass lebenslange Freiheitsstrafe ohne jede Aussicht auf Überprüfung Artikel 3 verletzt, was Mitgliedstaaten einschränkt, die lebenslange Strafen für qualifizierten Einbruchdiebstahl oder verwandte Delikte verhängen.
 

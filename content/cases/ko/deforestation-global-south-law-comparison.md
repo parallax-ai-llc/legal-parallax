@@ -4,7 +4,8 @@ name: "산림 파괴와 산림 보호: 글로벌 사우스 법률 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "환경법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/SOBREVVO_EM_RONDONIA_DIA_07-08-2020_%28FOTO_BRUNO_KELLY%29_%2862%29_%2850224604772%29.jpg/1280px-SOBREVVO_EM_RONDONIA_DIA_07-08-2020_%28FOTO_BRUNO_KELLY%29_%2862%29_%2850224604772%29.jpg"
+imageCredit: "Amazônia Real from Manaus AM, Brasil, <a href=\"https://commons.wikimedia.org/wiki/File:SOBREVVO_EM_RONDONIA_DIA_07-08-2020_(FOTO_BRUNO_KELLY)_(62)_(50224604772).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deforestation"
 lastUpdated: "2026-03-17"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-17"
 - **윈난 열대우림 침탈 사건 (2021):** 시솽반나 중급인민법원은 불법 고무 농장 운영자에게 징역형을 선고하고 고무 재배를 위해 전용된 130헥타르의 열대우림에 대한 생태 복원을 명령하였으며, 복원 비용은 470만 위안에 달하였다.
 - **국가공원체제 (国家公园体制):** 2021년에 5개 시범 국가공원(삼강원, 자이언트판다, 동북호표, 하이난열대우림, 무이산)을 지정하면서 공식 수립되었으며, 23만 km²를 최고 수준의 보호 하에 두었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/20251225_Tropical_rainforest_in_the_Xishuangbanna_Tropical_Botanical_Garden%2C_Chinese_Academy_of_Sciences.jpg/1280px-20251225_Tropical_rainforest_in_the_Xishuangbanna_Tropical_Botanical_Garden%2C_Chinese_Academy_of_Sciences.jpg" alt="윈난성 시솽반나의 열대우림" loading="lazy" />
+<figcaption>윈난성 시솽반나의 열대우림<span class="credit">Yumeto, <a href="https://commons.wikimedia.org/wiki/File:20251225_Tropical_rainforest_in_the_Xishuangbanna_Tropical_Botanical_Garden,_Chinese_Academy_of_Sciences.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 인도 (भारत)
 
 ### 법적 체계
@@ -71,6 +77,11 @@ lastUpdated: "2026-03-17"
 - **Orissa Mining Corporation v. Ministry of Environment & Forest (니야마기리, 2013) 6 SCC 476:** 대법원은 동그리아 콘드 부족 공동체의 그람사바가 산림권리법 및 PESA에 따라 니야마기리 구릉지대(동그리아 콘드에게 신성한 곳)에서의 채굴 허가 여부를 결정할 권리가 있다고 판시하여, Vedanta Resources의 보크사이트 채굴 사업에 사실상 거부권을 행사하였다.
 - **Wildlife First & Ors. v. Ministry of Environment & Forests & Ors. (2019):** 대법원은 처음에 산림권리법 청구가 기각된 수백만 명의 산림 거주민 퇴거를 명하여 전국적 공황을 일으켰으나, 이후 청구 기각의 적법절차 확인을 기다리며 명령을 정지하였다.
 - **Godavarman v. Union of India (산림보전법 개정 이의, 2023):** 간주 산림을 제외함으로써 산림 보호를 약화시킨다는 이유로 2023년 개정에 대한 청원이 제기되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Supreme_Court_of_India.jpg/1280px-Supreme_Court_of_India.jpg" alt="고다바르만 사건(1996) 이후 산림 보호를 직접 감독해 온 인도 대법원" loading="lazy" />
+<figcaption>고다바르만 사건(1996) 이후 산림 보호를 직접 감독해 온 인도 대법원<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 아프리카 (나이지리아와 남아프리카공화국)
 
@@ -133,6 +144,11 @@ lastUpdated: "2026-03-17"
 - **콜롬비아 헌법재판소, T-622/2016 (아트라토 강):** 주로 수자원 사건이지만, 아트라토 강을 권리의 주체로 인정한 이 결정은 하천 유역의 산림을 강의 권리의 불가분한 부분으로 보호하도록 명한 점에서 하천변 산림에 대한 함의를 갖는다.
 - **대두 모라토리엄 (Moratória da Soja, 2006-현재):** 주요 대두 무역상들이 2006년 7월 이후 아마존에서 산림이 파괴된 토지에서 재배된 대두를 구매하지 않기로 한 자발적 공급망 합의이다. 법률은 아니지만, 대두 주도의 산림 파괴를 줄이는 데 기여한 것으로 평가되며 EU 산림파괴규정(EUDR, 2023/1115)에 영향을 미쳤다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c6/Fazenda_Colorada.jpg" alt="브라질 아마존의 목장 옆으로 벌채된 열대우림" loading="lazy" />
+<figcaption>브라질 아마존의 목장 옆으로 벌채된 열대우림<span class="credit">Sanna Saunaluoma, <a href="https://commons.wikimedia.org/wiki/File:Fazenda_Colorada.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 동남아시아 (인도네시아와 필리핀)
 
 ### 법적 체계
@@ -160,6 +176,11 @@ lastUpdated: "2026-03-17"
 - **WALHI v. PT Surya Panen Subur (2022):** WALHI는 모라토리엄을 위반하여 이탄지를 전환한 북부 수마트라의 팜유 회사의 환경 허가에 이의를 제기하여 승소하였다.
 - **Oposa v. Factoran (G.R. No. 101083, 1993, 필리핀):** 이 획기적인 대법원 판결은 세대 간 책임의 원칙을 확립하여, 어린이가 미래 세대를 대신하여 산림을 보호하기 위해 소를 제기할 원고적격이 있다고 판시하였다. 다비데 대법관은 "균형 잡히고 건강한 생태계에 대한 권리"는 자기 집행적이며 시행 법률을 필요로 하지 않는다고 기술하였다.
 - **Province of Rizal v. Executive Secretary (G.R. No. 129546, 2000, 필리핀):** 대법원은 산림보전구역을 광물 토지로 전환하는 대통령 포고를 무효화하여, 광업 이익에 대한 산림 보전의 우선성을 확인하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Oil_palm_plantation_in_Indonesia.jpg/1280px-Oil_palm_plantation_in_Indonesia.jpg" alt="인도네시아의 기름야자 농장" loading="lazy" />
+<figcaption>인도네시아의 기름야자 농장<span class="credit">Rasyid Ridha, <a href="https://commons.wikimedia.org/wiki/File:Oil_palm_plantation_in_Indonesia.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

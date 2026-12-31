@@ -4,7 +4,8 @@ name: "抢劫罪：跨司法管辖区比较"
 date: "2024-09-10"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "比较法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robbery"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-11"
 ### 核心原则
 
 **压制反抗（반항 억압）：** 韩国法院要求抢劫罪中使用的暴力或威胁必须足以压制被害人的反抗。在大法院2004Do2389号判决中，法院阐明了暴力程度应当根据全部情况进行客观评估，包括犯罪人与被害人之间的体力差距、时间段和地点等因素。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔的韩国大法院。" loading="lazy" />
+<figcaption>位于首尔的韩国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **准抢劫学说（준강도）：** 第335条将抢劫罪的刑事责任扩展到在完成盗窃后为保留赃物、抗拒逮捕或毁灭证据而使用暴力或威胁的窃贼。大法院在2003Do3906号判决中裁定，使用的暴力必须达到与基本抢劫罪相同的门槛——仅推搡以逃跑是不够的。
 
@@ -121,6 +127,11 @@ lastUpdated: "2026-03-11"
 
 联邦最高法院（Bundesgerichtshof）在BGH 4 StR 558/11号判决中阐明，在抢劫过程中使用气枪仅在作为暴力手段使用时才适用第250条第2款第1项，而非仅仅是携带。在BGH 3 StR 324/17号判决中，法院裁定危险工具必须以对被害人身体安全造成客观危险的方式使用。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="位于卡尔斯鲁厄的德国联邦最高法院（Bundesgerichtshof）。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院（Bundesgerichtshof）。<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 欧洲框架
 
 ### 与抢劫罪相关的欧洲人权公约条款
@@ -139,6 +150,11 @@ lastUpdated: "2026-03-11"
 ### 里程碑案例
 
 **Delta v. France (1990)：** 申请人仅基于两名从未在庭审中接受质询的证人的陈述被判抢劫罪。法院认定违反了第6条第1款和第6条第3款第d项，裁定辩方必须有充分机会质疑和询问其证词构成定罪基础的证人。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="作出格夫根诉德国案判决的欧洲人权法院大审判庭。" loading="lazy" />
+<figcaption>作出格夫根诉德国案判决的欧洲人权法院大审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Gafgen v. Germany (2010)：** 在一起绑架和谋杀案之后，警方威胁嫌疑人实施酷刑以迫使其透露被害人所在位置。法院裁定审讯期间的酷刑威胁违反了第3条，但只要未依赖被污染的证据，基于独立证据的后续定罪不违反第6条。
 

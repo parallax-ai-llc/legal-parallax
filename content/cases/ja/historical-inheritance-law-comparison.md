@@ -4,7 +4,8 @@ name: "相続法：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史的"
 occupation: ["法制史", "比較法", "相続法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Wax_writing_tablet_with_part_of_a_Roman_will.jpg/1280px-Wax_writing_tablet_with_part_of_a_Roman_will.jpg"
+imageCredit: "Mx. Granger, <a href=\"https://commons.wikimedia.org/wiki/File:Wax_writing_tablet_with_part_of_a_Roman_will.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Inheritance"
 lastUpdated: "2026-03-16"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-16"
 **寡婦の保護**：寡婦は夫の遺産を直接相続しなかったが、持参金（ヌドゥンヌ）および婚姻贈与（テルハトゥ）を保持した。第171条は、夫が妻に婚姻贈与を与えていなかった場合、妻は遺産から息子と同等の分配を受けると規定している。妻は生涯にわたって婚姻住居に居住することができた（第172条）。この権利は後の寡婦産に類似している。
 
 **奴隷の母の子**：第170条-第171条は、自由人と奴隷女性の間に生まれた子の相続権を取り上げている。父が生前にその子を認知していた場合（「我が子」と宣言）、嫡出の息子たちと均等に分配を受けた。認知されていなければ、自由は与えられたが相続分は与えられなかった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="息子たちの相続分と娘の持参財を定めたハンムラビ法典碑。" loading="lazy" />
+<figcaption>息子たちの相続分と娘の持参財を定めたハンムラビ法典碑。<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 養子縁組と相続計画
 
@@ -171,6 +177,11 @@ lastUpdated: "2026-03-16"
 ### 遺言法1540年
 
 1540年以前、イングランドのコモンローの下では自由保有地を遺言によって処分することができなかった（もっとも衡平法上強制力のある用益権がその回避手段を提供していた）。ヘンリー8世の遺言法（32 Hen. VIII, c. 1）は、ソーケジ保有の土地およびナイト・サービス保有の土地の3分の2の遺贈を許可し、ついに不動産に対する遺言権を付与した。1660年のテニュア廃止法は、ナイト・サービスを自由かつ一般的なソーケジに転換し、すべての土地を遺贈可能とすることによってこの過程を完成させた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Henry_VIII_of_England%2C_by_Hans_Holbein_the_Younger.jpg/1280px-Henry_VIII_of_England%2C_by_Hans_Holbein_the_Younger.jpg" alt="遺言による土地処分を初めて認めた遺言法（1540年）が制定されたヘンリー8世。ハンス・ホルバイン（子）原作。" loading="lazy" />
+<figcaption>遺言による土地処分を初めて認めた遺言法（1540年）が制定されたヘンリー8世。ハンス・ホルバイン（子）原作。<span class="credit">Hans Holbein the Younger, <a href="https://commons.wikimedia.org/wiki/File:Henry_VIII_of_England,_by_Hans_Holbein_the_Younger.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 分配法1670年
 

@@ -4,7 +4,8 @@ name: "童婚：跨司法管辖区比较"
 date: "2025-02-25"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "比较法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Wedding_band.jpg/1280px-Wedding_band.jpg"
+imageCredit: "Pictureperfect photography, <a href=\"https://commons.wikimedia.org/wiki/File:Wedding_band.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_marriage"
 lastUpdated: "2026-03-11"
@@ -57,6 +58,11 @@ lastUpdated: "2026-03-11"
 - **宪法法院裁决97Hun-Ka12（1997年）：** 宪法法院维持了此前性别差异化的结婚年龄制度（18/16），认为鉴于当时的社会条件，不违反平等原则。该裁决实质上被2007年立法修正案所取代。
 - **首尔家庭法院，2012Beu-XXXX（匿名化）：** 法院撤销了一起使用伪造年龄文件结婚的17岁人士的婚姻，重申年龄要求的不可协商性，并对文件造假处以处罚。
 - **国家人权委员会关于童婚承认的建议（2019年）：** 韩国国家人权委员会建议政府采取不承认外国童婚用于移民目的的政策，加强对跨境童婚的保护。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="首尔的韩国宪法法院大楼" loading="lazy" />
+<figcaption>宪法法院于1997年认定此前男女分别为18岁和16岁的婚龄规定合宪，该规定后经2007年民法修订统一。<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 美国
 
@@ -113,6 +119,11 @@ lastUpdated: "2026-03-11"
 
 德国的童婚法自2017年起经历了戏剧性转变，直接原因是大量来自童婚盛行国家的难民抵达：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="联邦议院所在的柏林国会大厦" loading="lazy" />
+<figcaption>联邦议院于2017年将法定婚龄无例外地提高至18岁，并规定涉及未满16岁者的外国婚姻在德国法下无效。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **《民法典》（Bürgerliches Gesetzbuch，BGB）：**
 
 - **第1303条——适婚年龄（Ehemündigkeit）：** 自2017年修正以来，结婚要求双方均已年满18岁。此前的规定（旧版第1303(2)条）允许在另一方已成年且法院认为未成年人足够成熟的情况下，经家庭法院批准16岁结婚。该例外已被废除。
@@ -151,6 +162,11 @@ lastUpdated: "2026-03-11"
 - **BGH，XII ZB 292/16（2018年11月14日）：** 联邦最高法院将BGB第1303条的合宪性问题转介联邦宪法法院，指出对2017年法律追溯适用于在国外有效缔结的婚姻的担忧。
 - **OLG Bamberg，2 UF 58/17（2016年5月12日）：** 在2017年法律之前，班贝格高等地方法院根据德国国际私法适用叙利亚家庭法，承认了一名叙利亚男子与其14岁表妹之间的婚姻。该裁决引发公众愤怒，成为2017年立法的直接催化剂。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="卡尔斯鲁厄的联邦宪法法院大楼" loading="lazy" />
+<figcaption>联邦宪法法院在 1 BvL 7/18（2023年）案中以缺乏关于婚姻无效后果的规定为由，认定2017年法律部分违宪。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院/欧盟框架
 
 ### 公约条款
@@ -164,6 +180,11 @@ lastUpdated: "2026-03-11"
 - **Z.H. and R.H. v. Switzerland（2015年，申请号60119/12）：** 申请人是一对在伊朗结婚时妻子年仅14岁的阿富汗夫妇，对瑞士拒绝承认其婚姻提出质疑。法院裁定第8条和第12条均未要求各国承认14岁缔结的婚姻，强调涉及的"敏感道德选择"以及儿童保护的重要性。法院在设定最低结婚年龄方面赋予各国广泛的裁量余地。
 - **Muñoz Díaz v. Spain（2009年，申请号49151/07）：** 虽未直接涉及童婚，法院处理了罗姆习惯婚姻的承认问题，裁定西班牙拒绝为社会保障目的承认一起罗姆婚姻违反了第14条结合第一议定书第1条。该案例说明了文化习俗与婚姻承认的交叉。
 - **Khan v. United Kingdom（2018年，申请号47486/06，可受理性裁决）：** 法院审议了一名年轻女性的强迫婚姻以及英国根据第4条（禁止奴役）和第8条保护强迫婚姻受害者的义务。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>斯特拉斯堡法院在 Z.H. and R.H. v. Switzerland（2015年）案中认定，第8条和第12条并不要求承认妻子14岁时缔结的婚姻。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **欧洲委员会文书：**
 

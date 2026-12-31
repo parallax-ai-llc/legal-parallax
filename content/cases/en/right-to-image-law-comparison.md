@@ -4,7 +4,8 @@ name: "Right to One's Own Image: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Privacy Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bratislava_Bronze_Paparazzo.jpg/1280px-Bratislava_Bronze_Paparazzo.jpg"
+imageCredit: "photo by Benmil222, <a href=\"https://commons.wikimedia.org/wiki/File:Bratislava_Bronze_Paparazzo.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Personality_rights"
 lastUpdated: "2026-03-16"
@@ -52,6 +53,11 @@ Korea's entertainment industry generates significant litigation regarding celebr
 - **Seoul Central District Court Decision 2019GaHap527399 (2020):** Awarded KRW 30 million in damages to a celebrity whose image was used in unauthorized advertising by a cosmetics company, applying both the personality right doctrine and the Unfair Competition Prevention Act.
 - **"Burning Sun" and Hidden Camera Cases (2019):** The criminal prosecution of individuals involved in the distribution of non-consensual intimate images in connection with the "Burning Sun" nightclub scandal led to enhanced enforcement of the Sexual Violence Prevention Act Article 14 and public debate about image rights in the digital age.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seoul." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Constitutional and Common Law Framework
@@ -76,6 +82,11 @@ While the US has no general anti-paparazzi statute, several state laws address a
 - **California Anti-Paparazzi Act (Cal. Civ. Code § 1708.8, 1998, amended 2005, 2009):** Creates a cause of action against any person who captures an image of another person in a "personal or familial activity" through trespass or the use of visual or auditory enhancing devices. Enhanced damages (treble) for first offenses; disgorgement of profits derived from the image.
 - **California AB 2306 (Drone Anti-Paparazzi Law, 2014):** Extended § 1708.8 to images captured by drones.
 - **Galella v. Onassis, 487 F.2d 986 (2d Cir. 1973):** The foundational paparazzi case. The Second Circuit upheld an injunction requiring photographer Ron Galella to stay at least 25 feet from Jacqueline Kennedy Onassis and 30 feet from her children, finding that his aggressive pursuit constituted tortious intrusion upon seclusion.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Paparazzi_La_Dolce_Vita.jpg" alt="Photographers on Rome's Via Veneto in the era that gave paparazzi their name." loading="lazy" />
+<figcaption>Photographers on Rome's Via Veneto in the era that gave paparazzi their name.<span class="credit">Federico Fellini, <a href="https://commons.wikimedia.org/wiki/File:Paparazzi_La_Dolce_Vita.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Notable Cases
 
@@ -112,6 +123,11 @@ Following the Caroline von Hannover decisions at the ECHR, German courts adopted
 - **BGH, VI ZR 7/17 (10 April 2018):** Addressed the publication of images from a police operation, holding that even law enforcement officers have image rights that must be balanced against the public's information interest.
 - **BVerfG, 1 BvR 1602/07 (26 February 2008, "Esra"):** While primarily a literary freedom case, the Constitutional Court addressed the intersection of personality rights (including image/likeness) with artistic freedom, establishing that even fictional depictions that are recognizably based on a real person can violate personality rights.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe.<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU Framework
 
 ### Convention Articles
@@ -126,6 +142,11 @@ The ECtHR's Caroline von Hannover decisions are the foundational European case l
 - **Von Hannover v. Germany (No. 1) (ECtHR, 2004, App. No. 59320/00):** Princess Caroline of Monaco challenged the publication of paparazzi photographs showing her in various private settings (horse riding, shopping, dining, skiing). The Court found a violation of Article 8, holding that Germany had not adequately protected her right to respect for private life. The Court established that the decisive factor is whether the published photographs contribute to a debate of general interest, rather than merely satisfying public curiosity. The Court rejected the German courts' distinction between "absolute" and "relative" persons of contemporary history as insufficient to protect Article 8 rights.
 - **Von Hannover v. Germany (No. 2) (ECtHR Grand Chamber, 2012, App. No. 40660/08 and 60641/08):** The Grand Chamber refined the criteria for balancing Article 8 and Article 10 in image rights cases, establishing six factors: (1) contribution to a debate of general interest; (2) how well known the person concerned is and the subject of the report; (3) prior conduct of the person concerned (whether they sought publicity); (4) content, form, and consequences of the publication; (5) circumstances in which the photographs were taken (consent, hidden camera, harassment); and (6) severity of the sanction imposed. Applying these criteria, the Court found no violation, holding that the German courts had properly balanced the competing rights regarding photographs of Princess Caroline and Prince Ernst August on vacation, published alongside an article about the health of Prince Rainier.
 - **Von Hannover v. Germany (No. 3) (ECtHR, 2013, App. No. 8772/10):** The Court again found no violation, holding that German courts had applied the Von Hannover criteria correctly in permitting publication of photographs of Princess Caroline on vacation, as they accompanied an article discussing the trend of celebrities renting out their holiday homes.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Princess_Caroline.jpg" alt="Princess Caroline of Hanover, applicant in the Von Hannover cases." loading="lazy" />
+<figcaption>Princess Caroline of Hanover, applicant in the Von Hannover cases.<span class="credit">simone.brunozzi; derivative work: Surtsicna, <a href="https://commons.wikimedia.org/wiki/File:Princess_Caroline.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### GDPR and Image Rights
 

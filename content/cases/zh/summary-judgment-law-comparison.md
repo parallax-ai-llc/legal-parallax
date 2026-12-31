@@ -4,7 +4,8 @@ name: "简易判决：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "民事诉讼"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Norges_lover_rettssal.jpg/1280px-Norges_lover_rettssal.jpg"
+imageCredit: "Glennstangeland, <a href=\"https://commons.wikimedia.org/wiki/File:Norges_lover_rettssal.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Summary_judgment"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-16"
 
 韩国《民事诉讼法》（민사소송법）不包含直接类似于普通法简易判决动议的程序装置。相反，韩国制度提供了几种在无完整审判程序的情况下处置请求方面发挥重叠功能的机制。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院。韩国民事诉讼没有简易判决制度,可通过支付令或不经辩论的判决解决案件。" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院。韩国民事诉讼没有简易判决制度,可通过支付令或不经辩论的判决解决案件。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **支付令程序（독촉절차，第462-473条）：** 该程序允许持有特定金额货币请求或特定数量同种货物请求的债权人在不进行完整听证的情况下向法院申请支付令（지급명령）。法院在书面上审查申请，如果请求看起来有充分依据，则发出命令。债务人可在两周内根据第470条提出异议（이의신청），这自动将事项转为普通诉讼。如果未提出异议，支付令变为可执行。该机制与德国的督促程序和欧洲支付令程序密切相似。
 
 **简化判决（간이판결）：** 根据小额请求程序（소액사건심판법），对于不超过特定金额门槛（目前为3,000万韩元）的请求，法院可采用简化的证据程序，接受书面陈述代替口头证词，无需完整审判程序即可作出判决。1973年《小额请求法》（소액사건심판법）授予地方法院广泛的简化程序裁量权。
@@ -54,6 +60,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 美国的简易判决在联邦法院由《联邦民事诉讼规则》第56条管辖，类似的州规则也适用。规则56(a)规定："如果申请方表明对任何重大事实没有真正争议，且申请方依法有权获得判决，则法院应当作出简易判决。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="华盛顿特区的美国联邦最高法院大楼。1986年的三部曲判决(Celotex、Anderson v. Liberty Lobby、Matsushita)塑造了《联邦民事诉讼规则》第56条下的现代简易判决。" loading="lazy" />
+<figcaption>华盛顿特区的美国联邦最高法院大楼。1986年的三部曲判决(Celotex、Anderson v. Liberty Lobby、Matsushita)塑造了《联邦民事诉讼规则》第56条下的现代简易判决。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Celotex三部曲（1986）
 
@@ -84,6 +95,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 德国《民事诉讼法》（ZPO）不包括直接等同于普通法简易判决的机制。德国程序传统将当事人陈述（Beibringungsgrundsatz）与积极的司法案件管理相结合，采用不同的工具实现请求的早期处置。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国联邦最高法院(BGH)。德国法没有一般性的简易判决,而是设有证书诉讼(Urkundenprozess)。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院(BGH)。德国法没有一般性的简易判决,而是设有证书诉讼(Urkundenprozess)。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 缺席判决（Versäumnisurteil，因未参与的违约判决）
 

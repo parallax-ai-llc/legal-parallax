@@ -4,7 +4,8 @@ name: "Elder Abuse: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Family Law", "Criminal Law", "Social Welfare Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Alters-_und_Pflegeheim_Wangensbach_in_K%C3%BCsnacht_ZH.jpg"
+imageCredit: "Saxifraga mutata, <a href=\"https://commons.wikimedia.org/wiki/File:Alters-_und_Pflegeheim_Wangensbach_in_K%C3%BCsnacht_ZH.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elder_abuse"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ The United States addresses elder abuse through a dual framework of state and fe
 
 The EJA established several institutional mechanisms:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="The United States Capitol, seat of Congress, in Washington, D.C." loading="lazy" />
+<figcaption>The United States Capitol, seat of Congress, in Washington, D.C.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Elder Justice Coordinating Council:** Chaired by the Secretary of Health and Human Services, the Council coordinates federal elder justice activities across departments, including HHS, DOJ, FTC, and CFPB.
 
 **Advisory Board on Elder Abuse, Neglect, and Exploitation:** Provides recommendations to the Elder Justice Coordinating Council on policy, research, and practice.
@@ -116,6 +122,11 @@ Section 225 StGB (Misshandlung von Schutzbefohlenen) is particularly relevant, a
 
 **Heimgesetz and State Successors:** The federal Heimgesetz (Residential Homes Act), originally enacted in 1974, established minimum standards for residential care facilities and provided for state inspections. Following the 2006 federalism reform, regulatory authority over nursing homes was transferred to the Länder, which enacted their own successor statutes (e.g., the Wohn- und Teilhabegesetz in North Rhine-Westphalia, the Pflege- und Wohnqualitätsgesetz in Bavaria).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/20190910105DR_Dresden-Mockritz_Pflegeheim_Olga_K%C3%B6rner.jpg/1280px-20190910105DR_Dresden-Mockritz_Pflegeheim_Olga_K%C3%B6rner.jpg" alt="A care home in Dresden; German care facilities are subject to state supervisory inspections." loading="lazy" />
+<figcaption>A care home in Dresden; German care facilities are subject to state supervisory inspections.<span class="credit">Jörg Blobelt, <a href="https://commons.wikimedia.org/wiki/File:20190910105DR_Dresden-Mockritz_Pflegeheim_Olga_K%C3%B6rner.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Medizinischer Dienst (MD):** The MD (formerly MDK -- Medizinischer Dienst der Krankenversicherung) conducts quality inspections of all nursing homes and home care services at least once annually. Inspection results have been publicly available since 2009 through the Pflege-TÜV transparency system, reformed in 2019 to include more meaningful quality indicators.
 
 ### Pflegestärkungsgesetze (Care Strengthening Acts)
@@ -135,6 +146,11 @@ The Betreuungsrecht reform of 2023 (effective January 1, 2023) strengthened the 
 ### European Convention on Human Rights
 
 The European Court of Human Rights has developed a body of jurisprudence establishing positive obligations on states to protect vulnerable adults, including older persons, from abuse.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 3 -- Prohibition of Torture and Inhuman or Degrading Treatment:** The Court has held that Article 3 requires states to take measures to ensure that individuals within their jurisdiction are not subjected to treatment falling below the minimum severity threshold, including at the hands of private individuals.
 

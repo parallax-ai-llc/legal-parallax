@@ -4,7 +4,8 @@ name: "反汚職機関：グローバル・サウスの法的比較"
 date: "2026-03-17"
 nationality: "グローバル・サウス"
 occupation: ["法的分析", "比較法", "反汚職法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Komisi_Pemberantasan_Korupsi_-_panoramio.jpg/1280px-Komisi_Pemberantasan_Korupsi_-_panoramio.jpg"
+imageCredit: "musnahterinjak, <a href=\"https://commons.wikimedia.org/wiki/File:Komisi_Pemberantasan_Korupsi_-_panoramio.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anti-corruption"
 lastUpdated: "2026-03-17"
@@ -29,6 +30,11 @@ lastUpdated: "2026-03-17"
 ### CCDI-NSCシステム
 
 中国の反汚職体制は党の規律検査と国家監察機能の統合の産物であり、中国共産党の指導の下で統一されたシステムを創出している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Central_Commission_for_Discipline_Inspection_%2820230415142907%29.jpg/1280px-Central_Commission_for_Discipline_Inspection_%2820230415142907%29.jpg" alt="北京の中央規律検査委員会・国家監察委員会の庁舎。" loading="lazy" />
+<figcaption>北京の中央規律検査委員会・国家監察委員会の庁舎。<span class="credit">N509FZ, <a href="https://commons.wikimedia.org/wiki/File:Central_Commission_for_Discipline_Inspection_(20230415142907).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **CCDI（中央纪律检查委员会）：** 党員（2024年時点で約9,900万人）に対する監察権限を行使する。CCDI書記は政治局常務委員（現在は李希、2022年以降）であり、反汚職政策が最高の政治的権限レベルで策定されることを保証している。
 
@@ -56,6 +62,11 @@ lastUpdated: "2026-03-17"
 
 **Glenister判例法：** *Glenister v. President* (Glenister II), 2011 (3) SA 347 (CC)において、憲法裁判所は国連腐敗防止条約およびAU腐敗防止条約に基づく国際義務と合わせ読んだ憲法が、十分に独立した反汚職機関の存在を求めていると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Zondo_Commission_2019.png/1280px-Zondo_Commission_2019.png" alt="2019年、国家捕獲（ステート・キャプチャー）司法調査委員会を主宰するレイモンド・ゾンド副首席裁判官。" loading="lazy" />
+<figcaption>2019年、国家捕獲（ステート・キャプチャー）司法調査委員会を主宰するレイモンド・ゾンド副首席裁判官。<span class="credit">eNCA (eNews Channel Africa), <a href="https://commons.wikimedia.org/wiki/File:Zondo_Commission_2019.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Zondo委員会（2018年-2022年）：** 430日間の審理で300人以上の証人から証言を聴取し、Eskom（国営電力事業）、Transnet（国営貨物物流会社）、Denel（防衛会社）、南アフリカ歳入庁（SARS）および複数の政府省庁における国家捕獲を記録する6部構成の報告書を作成。
 
 ## ラテンアメリカ（ブラジル、メキシコ、コロンビア）
@@ -63,6 +74,11 @@ lastUpdated: "2026-03-17"
 ### ブラジル：MPFとLava Jato
 
 **Lava Jato（洗車場、2014年-2021年）：** ブラジル史上最大の反汚職捜査。クリチバのガソリンスタンド洗車場でのマネーロンダリング捜査から始まり、国営石油会社Petrobrasを中心とした大規模汚職スキームを明らかにした。270件以上の刑事事件、170件以上の有罪判決、司法取引合意で40億レアル超を回収。しかし、STFは最終的にMoro判事の偏見を認定し（HC 193.726, 2021）、Lula元大統領の有罪判決を取り消した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Entrega_de_malotes_na_31%C2%AA_fase_da_Opera%C3%A7%C3%A3o_Lava_Jato.jpg/1280px-Entrega_de_malotes_na_31%C2%AA_fase_da_Opera%C3%A7%C3%A3o_Lava_Jato.jpg" alt="2016年、ブラジルの「洗車作戦（ラヴァ・ジャット）」第31段階で押収物を運ぶ連邦警察。" loading="lazy" />
+<figcaption>2016年、ブラジルの「洗車作戦（ラヴァ・ジャット）」第31段階で押収物を運ぶ連邦警察。<span class="credit">Rovena Rosa/Agência Brasil, <a href="https://commons.wikimedia.org/wiki/File:Entrega_de_malotes_na_31%C2%AA_fase_da_Opera%C3%A7%C3%A3o_Lava_Jato.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/br/deed.en">CC BY 3.0 br</a></span></figcaption>
+</figure>
 
 ## 東南アジア（インドネシアおよびフィリピン）
 

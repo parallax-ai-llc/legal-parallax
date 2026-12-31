@@ -4,7 +4,8 @@ name: "受刑者の権利：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑事手続法", "人権法", "矯正政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Eastern_state_penitentiary09.JPG/1280px-Eastern_state_penitentiary09.JPG"
+imageCredit: "Davidt8, <a href=\"https://commons.wikimedia.org/wiki/File:Eastern_state_penitentiary09.JPG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prisoners%27_rights"
 lastUpdated: "2026-03-11"
@@ -65,6 +66,11 @@ lastUpdated: "2026-03-11"
 - 制度的問題に関する法務部への勧告
 - 拘禁条件に関する報告書の公表
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/National_Human_Rights_Commission_of_Korea.jpg/1280px-National_Human_Rights_Commission_of_Korea.jpg" alt="拘禁施設を調査する韓国国家人権委員会。" loading="lazy" />
+<figcaption>拘禁施設を調査する韓国国家人権委員会。<span class="credit">EllalineSeoul, <a href="https://commons.wikimedia.org/wiki/File:National_Human_Rights_Commission_of_Korea.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 2007年以降、国家人権委員会は15,000件以上の被収容者の苦情を調査し、過剰収容、医療の質、拘束具の使用、独居拘禁、脆弱な人々の保護に関する多数の勧告を発出した。
 
 ## 米国
@@ -76,6 +82,11 @@ lastUpdated: "2026-03-11"
 ### 修正第8条――拘禁条件
 
 **Estelle v. Gamble, 429 U.S. 97 (1976)：** 最高裁判所は、受刑者の重大な医療上の必要性に対する故意の無関心は残虐で異常な刑罰に該当すると判示し、刑務所における医療を受ける権利を確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所庁舎。" loading="lazy" />
+<figcaption>ワシントンD.C.の合衆国最高裁判所庁舎。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Farmer v. Brennan, 511 U.S. 825 (1994)：** 裁判所は、刑務所職員が被収容者に対する重大な危害の実質的なリスクに故意に無関心である場合、他の被収容者からの暴力のリスクを含め、修正第8条に違反すると判示した。
 
@@ -114,6 +125,11 @@ PLRAは受刑者の訴訟に重大な障壁を課した：
 ### 憲法上の基盤
 
 **BVerfGE 33, 1 (1972) ――受刑者の権利に関する決定：** 裁判所は、被収容者が拘禁の目的上必ずしも制限されない全ての基本権を保持するという基本原則を確立した。制限は法律によって（単なる行政規則ではなく）課されなければならず、比例原則を満たさなければならない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="カールスルーエのドイツ連邦憲法裁判所。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所。<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **BVerfGE 40, 276 (1975) ――法律の留保：** 裁判所は、受刑者の基本権に対する制限は正式な法律上の根拠（Gesetzesvorbehalt）を要し、単なる刑務所内部規則では不十分であると判示した。この決定は1976年の連邦行刑法（Strafvollzugsgesetz）の制定を促した。
 
@@ -155,6 +171,11 @@ PLRAは受刑者の訴訟に重大な障壁を課した：
 ### ECHR第3条――拘禁条件
 
 ECHRの第3条に基づく刑務所の条件に関する判例法は最も広範なものの一つである：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Muršić v. Croatia [GC], Application No. 7334/13, Judgment of October 20, 2016：** 大法廷は、被収容者1人当たりの床面積最低3平方メートルが第3条の評価のための関連基準であることを確立した。個人スペースが3平方メートルを下回る場合、違反の強い推定が生じ、これはその削減が短期的、偶発的かつ軽微であり、居室外での十分な移動の自由および適切な活動を伴っていることを証明することによってのみ覆すことができる。
 

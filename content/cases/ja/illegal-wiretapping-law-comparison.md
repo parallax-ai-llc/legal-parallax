@@ -4,7 +4,8 @@ name: "違法盗聴：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "プライバシー法", "電気通信法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/This_Phone_Is_Tapped.jpg/1280px-This_Phone_Is_Tapped.jpg"
+imageCredit: "david drexler, <a href=\"https://commons.wikimedia.org/wiki/File:This_Phone_Is_Tapped.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wiretapping"
 lastUpdated: "2026-03-11"
@@ -97,6 +98,11 @@ lastUpdated: "2026-03-11"
 - **第215条メタデータプログラム：** 国内電話メタデータの一括収集
 - **UPSTREAM：** 光ファイバーケーブルからのインターネット通信の傍受
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Edward_Snowden-2.jpg" alt="エドワード・スノーデン" loading="lazy" />
+<figcaption>2013年の暴露によって米国家安全保障局（NSA）の大規模監視プログラムの実態を明らかにしたエドワード・スノーデン。<span class="credit">Laura Poitras / Praxis Films, <a href="https://commons.wikimedia.org/wiki/File:Edward_Snowden-2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **立法上の対応――USA FREEDOM法（2015年）：** 政府に電気通信メタデータの特定の裁判所命令の取得を義務付けることにより、一括メタデータ収集を終了させた。FISC手続における法廷助言者プロセスを確立した。
 
 ### 一方当事者の同意
@@ -139,6 +145,11 @@ G10法は、基本法第10条(2)に基づく憲法上の要件を実施し、情
 
 **BVerfG、2020年5月19日（1 BvR 2835/17――BND法）：** 裁判所は、ドイツの連邦情報局（BND）による外国人の電気通信監視が、ドイツ領土外で行われた場合であっても基本法に基づく基本権を侵害すると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG" alt="カールスルーエの連邦憲法裁判所" loading="lazy" />
+<figcaption>基本法第10条に基づく通信傍受の限界を判例で定めてきたカールスルーエの連邦憲法裁判所（BVerfG）。<span class="credit">Guido Radig at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 罰則
 
 | 犯罪行為 | 罰則 |
@@ -156,6 +167,11 @@ G10法は、基本法第10条(2)に基づく憲法上の要件を実施し、情
 ECHRは国際裁判所の中で最も包括的な監視法理を発展させてきた：
 
 **Klass and Others v. Germany（申立番号5029/71、1978年9月6日判決）：** 最初の主要な監視事件であり、裁判所は秘密の監視措置は「厳格に必要」であり、十分な保障措置の対象となる場合にのみ第8条と両立すると判示した。裁判所は、監視を許容する法律の存在自体が第8条の権利への干渉を構成し得ることを認めた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>第8条の監視事件を審理するストラスブールの欧州人権裁判所の大法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Malone v. United Kingdom（申立番号8691/79、1984年8月2日判決）：** 裁判所は、英国法が通信傍受を規律する明確な制定法上の枠組みを欠いていたため、第8条違反を認定した。この判決により英国は1985年通信傍受法を制定するに至った。
 

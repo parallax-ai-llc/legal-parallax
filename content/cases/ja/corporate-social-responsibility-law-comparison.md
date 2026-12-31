@@ -4,7 +4,8 @@ name: "企業の社会的責任：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["会社法", "ESG規制", "持続可能性法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg"
+imageCredit: "KenSwe72, <a href=\"https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporate_social_responsibility"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-11"
 
 金融委員会（금융위원회）は2021年に、KOSPI上場企業に対するESG開示義務の段階的導入を発表した。資産2兆ウォンを超える企業は2025年から、全KOSPI上場企業は2030年から開示が義務付けられる。開示要件は、ISSB（国際持続可能性基準審議会）の基準やTCFD（気候関連財務情報開示タスクフォース）の枠組みを含む国際基準と整合している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="釜山の韓国取引所本社" loading="lazy" />
+<figcaption>金融委員会による段階的なESG開示義務は韓国取引所のKOSPI市場上場企業に適用され、2025年に大企業から始まる。<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 重大災害処罰法（중대재해 처벌 등에 관한 법률）
 
 2022年1月27日から施行されたこの画期的な法律は、安全衛生義務の不遵守により死亡または重傷が生じた場合に事業主および責任ある役員に刑事責任を課す。罰則には少なくとも1年の懲役および実際の損害額の最大5倍の懲罰的損害賠償が含まれる。同法は産業事故および公衆安全事故の両方に適用され、従業員50人以上の企業に適用される（2024年1月から当初の5人以上の閾値に引き下げ）。
@@ -60,6 +66,11 @@ lastUpdated: "2026-03-11"
 ### SEC気候開示
 
 SECは2024年3月6日に気候関連開示の最終規則を採択し、公開企業に対し、重要な気候関連リスク、リスク管理プロセス、Scope 1およびScope 2の温室効果ガス排出量（大規模早期提出会社および早期提出会社に適用）、ならびに厳しい気象現象その他の自然条件による財務上の影響の開示を義務付けた。同規則は直ちに複数の連邦裁判所で異議申立てを受け、SECは司法審査の係属中に任意で規則を差止めた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="ワシントンD.C.の米国証券取引委員会本部" loading="lazy" />
+<figcaption>SECは2024年3月6日に気候関連開示規則を採択したが、司法審査が終わるまで施行を停止した。<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 州のESG義務
 
@@ -104,6 +115,11 @@ Lieferkettensorgfaltspflichtengesetz（LkSG）は2023年1月1日から施行さ�
 
 Bundes-Klimaschutzgesetz（連邦気候変動法、KSG）は2019年に制定され、連邦憲法裁判所の画期的なNoybauer判決（BVerfGE 157, 30、2021年3月24日）を受けて2021年に改正された。同法は2045年までの気候中立に向けた拘束力のあるセクター別排出削減目標を定めている。憲法裁判所は、不十分な気候保護措置が基本法（Grundgesetz）第2条および第20a条に基づく将来世代の基本権を侵害すると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="カールスルーエの連邦憲法裁判所（Bundesverfassungsgericht）" loading="lazy" />
+<figcaption>連邦憲法裁判所は2021年3月24日のNeubauer決定で、不十分な気候保護は将来世代の基本権を侵害すると判断し、同年の気候保護法改正につながった。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 非財務報告
 
 2017年のCSR-Richtlinie-Umsetzungsgesetz（CSR指令施行法）は、EU指令2014/95/EUを実施し、大規模な資本市場志向企業に非財務報告要件を導入した。これらの要件は、HGB（商法典）の改正によるCSRDの実施に取って代わられつつある。
@@ -137,6 +153,11 @@ Bundes-Klimaschutzgesetz（連邦気候変動法、KSG）は2019年に制定さ�
 ### ECHRと環境権
 
 **Klimaseniorinnen v. Switzerland（Application No. 53600/20、大法廷判決2024年4月9日）：** 大法廷は、スイスが気候変動に対処するための十分な措置を講じなかったことにより第8条に違反したと判示した。この判決は、条約に基づき、気候変動への企業の寄与に対して適切な規制枠組みを通じて対処する積極的義務を国家が負うことを確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所・人権宮" loading="lazy" />
+<figcaption>ストラスブールの大法廷はKlimaseniorinnen v. Switzerland（2024年4月9日）で、スイスが十分な気候対策を講じず第8条に違反したと判断した。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

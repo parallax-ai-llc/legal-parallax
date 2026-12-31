@@ -4,7 +4,8 @@ name: "未经同意的私密影像：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "隐私法", "数字犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Main_conference_room_of_South_korean_national_assembly_building.JPG/1280px-Main_conference_room_of_South_korean_national_assembly_building.JPG"
+imageCredit: "Dmthoth, <a href=\"https://commons.wikimedia.org/wiki/File:Main_conference_room_of_South_korean_national_assembly_building.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Revenge_porn"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ N号房事件是韩国历史上最臭名昭著的数字性犯罪案件之一。�
 
 美国通过各州刑事法规的拼凑以及自2025年起的联邦立法来处理NCII问题。历史上，没有专门针对未经同意传播私密影像的联邦刑法，尽管检察官偶尔依据与网络跟踪（18 U.S.C. Section 2261A）、敲诈勒索或儿童剥削相关的一般性法规进行起诉。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG" alt="通过《TAKE IT DOWN法案》的美国国会大厦。" loading="lazy" />
+<figcaption>通过《TAKE IT DOWN法案》的美国国会大厦。<span class="credit">Martin Falbisoner, <a href="https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **TAKE IT DOWN法案（2025年5月19日签署）：** 这部具有里程碑意义的联邦法律——首部在联邦层面直接将NCII定为犯罪的法律——禁止任何人在未经同意的情况下故意发布未同意的成年人或未成年人的私密视觉描绘，包括旨在造成伤害的人工智能生成的深度伪造。该法案还要求受管辖的平台（公共网站和移动应用）建立通知与下架程序，在收到有效举报后48小时内调查和删除被标记的材料。不遵守规定将被视为《联邦贸易委员会法》第18(a)(1)(B)条下的不公平或欺骗性行为，使平台面临FTC执法。
 
 **SHIELD法案（2025年2月重新提出，待定）：** 由参议员Amy Klobuchar和参议员John Cornyn推动的《制止有害影像利用和限制传播法》将建立更广泛的联邦刑事责任，涵盖传播或威胁传播私密影像的行为，对涉及未成年人的犯罪加重刑罚。该法案于2024年在参议院通过但在众议院未获通过；已在第119届国会重新提出。
@@ -124,6 +130,11 @@ StGB第201a条保护"最私密的生活领域"（hoechstpersoenlicher Lebensbere
 - **偷拍裙底：** 2020年立法修正后，未经同意在衣物下方拍照（偷拍裙底）被StGB第184k条明确定为犯罪，最高可判处两年监禁。
 - **深度伪造：** StGB第201a条适用于篡改影像，包括人工智能生成的私密描绘，因为该条款涵盖任何侵犯私密隐私的录像，无论其制作方法如何。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="位于卡尔斯鲁厄的德国联邦最高法院（Bundesgerichtshof）。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院（Bundesgerichtshof）。<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 民事救济
 
 除刑事追诉外，德国的受害者可依据《民法典》（BGB）寻求民事救济。BGB第823条提供了因侵犯人格权而产生的一般侵权责任请求权，BGB第1004条（类推适用）使受害者能够获得禁止进一步传播的禁令救济。《艺术著作权法》（KunstUrhG）第22-23条确立的肖像权（Recht am eigenen Bild）提供了额外的民事保护，要求任何发布个人肖像的行为均须获得同意。
@@ -138,6 +149,11 @@ StGB第201a条保护"最私密的生活领域"（hoechstpersoenlicher Lebensbere
 
 欧洲人权法院依据公约第8条（保障尊重私人和家庭生活的权利）处理未经同意的私密影像问题。法院逐步承认各国不仅有消极义务不干涉私人生活，还有积极义务采取措施保护个人免受私人行为者实施的基于影像的性侵犯。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **K.U. v. Finland（2008年）：** 虽然严格来说这不是一个报复性色情案件，但这一基础性判决（申请号2872/02）确立了第8条要求各国确保有效的刑法机制来保护个人免受通过数字手段侵犯人身完整性的原则。法院认定，当一名儿童的身份被用于具有性暗示的在线广告时，芬兰未能提供充分保护。
 
 **Buturuga v. Romania（2020年）：** 在这一具有里程碑意义的案件（申请号56867/15）中，法院审查了罗马尼亚当局是否履行了其依据第8条保护受害者免受前伴侣传播私密照片的在线骚扰的积极义务。法院确认第8条的保护延伸至数字领域的基于影像的性侵犯，各国必须确保对此类行为的有效调查和追诉。
@@ -147,6 +163,11 @@ StGB第201a条保护"最私密的生活领域"（hoechstpersoenlicher Lebensbere
 ### 欧盟第2024/1385号指令——暴力侵害妇女和家庭暴力
 
 2024年5月14日通过的第（EU）2024/1385号指令是首个将基于影像的性侵犯作为刑事犯罪加以处理的具有约束力的欧盟范围立法。该指令标志着欧盟刑法的分水岭时刻，为所有成员国建立了最低标准。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/European_Parliament_hemicycle.jpg/1280px-European_Parliament_hemicycle.jpg" alt="通过第2024/1385号指令的欧洲议会。" loading="lazy" />
+<figcaption>通过第2024/1385号指令的欧洲议会。<span class="credit">European Parliament, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_hemicycle.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **关于NCII的关键条款：**
 

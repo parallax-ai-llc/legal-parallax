@@ -4,7 +4,8 @@ name: "Obstruction of Justice: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Judicial Process", "Court Procedure"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Watergate_complex.jpg/1280px-Watergate_complex.jpg"
+imageCredit: "U.S. District Court for the District of Columbia, <a href=\"https://commons.wikimedia.org/wiki/File:Watergate_complex.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Obstruction_of_justice"
 lastUpdated: "2026-03-11"
@@ -85,6 +86,11 @@ South Korea's approach to obstruction of justice is distributed across several c
 
 **National Intelligence Service (NIS) Evidence Destruction Case (2017):** Former NIS directors were charged under Article 155 with ordering the systematic destruction of documents and digital records relating to the agency's illegal surveillance of civilians and political interference during the 2012 presidential election. The case highlighted the application of evidence destruction provisions to high-ranking intelligence officials who attempted to shield their agencies from judicial scrutiny.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="Constitutional Court of Korea building in Seoul" loading="lazy" />
+<figcaption>The Constitutional Court of Korea, which upheld the impeachment of President Park Geun-hye in March 2017.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Legal Framework
@@ -102,6 +108,11 @@ The United States maintains the most comprehensive and broadly defined obstructi
 - **18 U.S.C. section 1519 -- Destruction, Alteration, or Falsification of Records in Federal Investigations:** Enacted as part of the Sarbanes-Oxley Act of 2002, this provision broadly criminalizes the knowing destruction or concealment of any record, document, or tangible object with intent to obstruct, influence, or impede any federal investigation or proceeding, whether or not such a proceeding is pending at the time.
 
 - **18 U.S.C. section 1001 -- False Statements:** While technically outside Chapter 73, this provision criminalizes knowingly making materially false statements to federal agents or in federal proceedings.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Enron_Complex.jpg/1280px-Enron_Complex.jpg" alt="Former Enron headquarters towers in Houston" loading="lazy" />
+<figcaption>The former Enron headquarters in Houston; the Enron and Arthur Andersen scandal led Congress to enact 18 U.S.C. section 1519 in the Sarbanes-Oxley Act of 2002.<span class="credit">Alex, <a href="https://commons.wikimedia.org/wiki/File:Enron_Complex.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### Elements of the Offense
 
@@ -147,6 +158,11 @@ The United States maintains the most comprehensive and broadly defined obstructi
 **United States v. Stewart (2004):** Martha Stewart was convicted of conspiracy, obstruction of justice, and making false statements to federal investigators in connection with her sale of ImClone Systems stock. She was never charged with insider trading itself. Stewart was sentenced to five months imprisonment and five months of home confinement, demonstrating the principle that obstruction of the investigation can carry more serious consequences than the conduct being investigated.
 
 **Fischer v. United States, 603 U.S. ___ (2024):** The Supreme Court narrowed the scope of 18 U.S.C. section 1512(c)(2), holding that the provision's application requires that the defendant's conduct must have some connection to evidence or records, rather than serving as a catchall for any conduct that obstructs an official proceeding. This decision had significant implications for the prosecution of participants in the January 6, 2021, Capitol breach.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Martha_Stewart_David_Shankbone_2010.jpg/1280px-Martha_Stewart_David_Shankbone_2010.jpg" alt="Martha Stewart in 2010" loading="lazy" />
+<figcaption>Martha Stewart, convicted in 2004 of obstruction of justice and making false statements to federal investigators.<span class="credit">David Shankbone, <a href="https://commons.wikimedia.org/wiki/File:Martha_Stewart_David_Shankbone_2010.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ## Germany
 
@@ -197,6 +213,11 @@ Germany's approach to obstruction of justice is codified principally in sections
 
 **Volkswagen Emissions Scandal -- Evidence Destruction Proceedings (2015-ongoing):** In connection with the "Dieselgate" emissions fraud, German prosecutors investigated allegations that Volkswagen employees destroyed or concealed documents and communications relevant to pending investigations. Multiple employees faced charges related to Strafvereitelung for allegedly deleting data from mobile phones and servers after learning of the impending regulatory investigation, illustrating the application of section 258 to corporate obstruction in the modern regulatory context.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="Federal Court of Justice palace in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe, Germany's highest court in criminal matters.<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### Legal Framework
@@ -239,6 +260,11 @@ The EU has historically addressed obstruction of justice through sector-specific
 **Kress v. France (2001):** The Court addressed the appearance of impartiality in judicial proceedings, finding that the participation of the Government Commissioner in the deliberations of the Conseil d'Etat, even in a non-voting capacity, violated Article 6, thereby establishing standards against structural impediments to fair proceedings.
 
 **Navalnyy v. Russia (2018):** The Grand Chamber found that the repeated arrest, detention, and prosecution of opposition leader Alexei Navalny was politically motivated and constituted a restriction on his rights for purposes not prescribed by the Convention (Article 18 in conjunction with Article 5), establishing that the instrumentalization of the justice system for political ends constitutes a form of systemic obstruction that violates multiple Convention provisions simultaneously.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>The courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU Directive Implementation
 

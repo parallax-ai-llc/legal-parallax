@@ -4,7 +4,8 @@ name: "Rundfunkregulierung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Medienrecht", "Telekommunikationsrecht", "Verfassungsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/KBS%EB%B3%B8%EA%B4%80_%EC%A0%84%EA%B2%BD.jpg/1280px-KBS%EB%B3%B8%EA%B4%80_%EC%A0%84%EA%B2%BD.jpg"
+imageCredit: "Narubaru7, <a href=\"https://commons.wikimedia.org/wiki/File:KBS%EB%B3%B8%EA%B4%80_%EC%A0%84%EA%B2%BD.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Broadcast_law"
 lastUpdated: "2026-03-11"
@@ -70,6 +71,11 @@ Die FCC übt ihre Regulierungsbefugnis über den Rundfunk durch Lizenzierung, In
 
 **Lizenzierung:** Rundfunklizenzen werden für achtjährige Zeiträume erteilt. Lizenzverlängerungen unterliegen einer Prüfung des öffentlichen Interesses. Die FCC führt Frequenzauktionen für neue Lizenzen durch.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/FCC_HQ.jpg/1280px-FCC_HQ.jpg" alt="Hauptsitz der Federal Communications Commission" loading="lazy" />
+<figcaption>Sitz der Federal Communications Commission, die Rundfunkveranstalter nach dem Communications Act von 1934 lizenziert.<span class="credit">Ser Amantio di Nicolao, <a href="https://commons.wikimedia.org/wiki/File:FCC_HQ.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **Inhaltsregulierung:** Die Befugnis der FCC zur Regulierung von Rundfunkinhalten ist enger als in den meisten anderen Demokratien:
 - **Indecency (18 U.S.C. Section 1464):** Die FCC kann Bußgelder für "obszöne, anstößige oder profane Sprache" verhängen, die zwischen 6 Uhr und 22 Uhr ausgestrahlt wird. Der Supreme Court bestätigte diese Befugnis in FCC v. Pacifica Foundation, 438 U.S. 726 (1978).
 - **Children's Television Act (1990):** Verpflichtet die Sender, den Bildungs- und Informationsbedürfnissen von Kindern zu dienen.
@@ -91,6 +97,11 @@ Die Corporation for Public Broadcasting (CPB), gegründet durch den Public Broad
 ### Rechtlicher Rahmen
 
 Die deutsche Rundfunkregulierung gehört zu den ausgefeiltesten der Welt und spiegelt die verfassungsrechtliche Bedeutung wider, die dem Rundfunk als Medium der öffentlichen Meinungsbildung beigemessen wird.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/ZDF-Sendezentrum_20211105_Mainz_HOF07801.jpg/1280px-ZDF-Sendezentrum_20211105_Mainz_HOF07801.jpg" alt="ZDF-Sendezentrum in Mainz" loading="lazy" />
+<figcaption>Das ZDF-Sendezentrum in Mainz; der öffentlich-rechtliche Rundfunk wird über den Rundfunkbeitrag finanziert und durch Staatsverträge der Länder geregelt.<span class="credit">PantheraLeo1359531, <a href="https://commons.wikimedia.org/wiki/File:ZDF-Sendezentrum_20211105_Mainz_HOF07801.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Rundfunkurteile des Bundesverfassungsgerichts:** Das BVerfG hat eine Reihe wegweisender Entscheidungen erlassen, die das Rundfunkrecht prägen:
 
@@ -143,6 +154,11 @@ Die Verordnung (EU) 2024/1083, am 11. April 2024 verabschiedet, stellt die erste
 ### EMRK-Rechtsprechung
 
 **Informationsverein Lentia gegen Österreich (Beschwerde Nr. 13914/88, Urteil vom 24. November 1993):** Der Gerichtshof entschied, dass das österreichische staatliche Rundfunkmonopol Artikel 10 verletzte, da die technischen Beschränkungen der Rundfunkfrequenzen kein absolutes staatliches Monopol rechtfertigen. Der Gerichtshof erkannte jedoch an, dass Lizenzierungssysteme nach Artikel 10(1) Satz 3 zulässig sind.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Gebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Centro Europa 7 S.r.l. und Di Stefano gegen Italien (Beschwerde Nr. 38433/09, Urteil der Großen Kammer vom 7. Juni 2012):** Die Große Kammer stellte fest, dass Italiens Versäumnis, einem lizenzierten Betreiber über mehr als ein Jahrzehnt Rundfunkfrequenzen zuzuweisen, Artikel 10 und Artikel 1 des Protokolls Nr. 1 verletzte. Das Urteil betonte die positive Verpflichtung des Staates, einen wirksamen Medienpluralismus zu gewährleisten.
 

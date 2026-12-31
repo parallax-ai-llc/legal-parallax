@@ -4,7 +4,8 @@ name: "줄기세포 연구: 관할권별 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["보건의료법", "생명윤리", "연구 규제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Human_embryonic_stem_cell_colony_phase.jpg"
+imageCredit: "Id711 at English Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Human_embryonic_stem_cell_colony_phase.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stem_cell_laws"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 줄기세포 연구 규제는 2004년에 최초 제정되고 2005년 황우석 스캔들 이후 포괄적으로 개정되었으며, 2008년과 2012년에 추가 주요 개정이 이루어진 생명윤리 및 안전에 관한 법률에 의해 규율된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Hwang_Woo-suk_%283%C3%974_cropped%29.jpg" alt="2005년 줄기세포 연구 조작 사건으로 생명윤리법 강화의 계기가 된 황우석." loading="lazy" />
+<figcaption>2005년 줄기세포 연구 조작 사건으로 생명윤리법 강화의 계기가 된 황우석.<span class="credit">MBC PD수첩, <a href="https://commons.wikimedia.org/wiki/File:Hwang_Woo-suk_(3%C3%974_cropped).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **주요 금지 사항:**
 - 생식 목적 인간 복제(제11조): 체세포핵이식을 통한 인간 개체 생성이 금지된다.
@@ -67,6 +73,11 @@ lastUpdated: "2026-03-11"
 
 미국에는 줄기세포 연구를 규율하는 포괄적인 연방 법률이 없다. 규제는 행정 정책, 세출 법안 부대 조항, 연방 기관 가이드라인, 주법의 조합을 통해 이루어진다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/62/President_Barack_Obama_signs_Executive_Order_on_Stem_Cell_Research.jpg" alt="2009년 부시 행정부의 줄기세포 연구 연방 지원 제한을 해제한 행정명령 13505호에 서명하는 오바마 대통령." loading="lazy" />
+<figcaption>2009년 부시 행정부의 줄기세포 연구 연방 지원 제한을 해제한 행정명령 13505호에 서명하는 오바마 대통령.<span class="credit">Chuck Kennedy, White House photographer, <a href="https://commons.wikimedia.org/wiki/File:President_Barack_Obama_signs_Executive_Order_on_Stem_Cell_Research.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Dickey-Wicker 수정안 (1996):** 1996년 이래 매년 보건복지부 세출 법안에 첨부되는 이 부대 조항은 "(1) 연구 목적의 인간 배아 생성; 또는 (2) 인간 배아가 파괴, 폐기되거나 자궁 내 태아에 대한 연구에 허용되는 것보다 큰 상해 또는 사망 위험에 고의로 노출되는 연구"에 대한 연방 자금 지원을 금지한다. 이 규정은 배아줄기세포 연구 자체를 금지하는 것이 아니라 배아 파괴에 대한 연방 자금 사용을 금지한다.
 
 **대통령 정책 변화:**
@@ -98,6 +109,11 @@ FDA는 공중보건서비스법과 연방 식품·의약품·화장품법에 따
 ### 법적 체계
 
 독일은 나치 시대 의학 실험의 역사적 경험에 뿌리를 둔 생명윤리 문제에 대한 특별한 민감성을 반영하여 서구 세계에서 가장 제한적인 줄기세포 연구 체계를 유지하고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Wedding_Nordufer_Robert_Koch_Institut.jpg/1280px-Wedding_Nordufer_Robert_Koch_Institut.jpg" alt="줄기세포법(Stammzellgesetz)에 따라 배아줄기세포주 수입을 허가하는 베를린의 로베르트 코흐 연구소." loading="lazy" />
+<figcaption>줄기세포법(Stammzellgesetz)에 따라 배아줄기세포주 수입을 허가하는 베를린의 로베르트 코흐 연구소.<span class="credit">Fridolin freudenfett (Peter Kuley), <a href="https://commons.wikimedia.org/wiki/File:Wedding_Nordufer_Robert_Koch_Institut.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **배아보호법 (Embryonenschutzgesetz, ESchG, 1990):**
 
@@ -133,6 +149,11 @@ RKI는 줄기세포법의 허가 절차를 관리한다. 연구자들은 배아�
 ### EU 기본권 헌장
 
 EU 기본권 헌장 제3조 제2항은 다음과 같이 규정한다: "의학 및 생물학 분야에서 특히 다음 사항이 준수되어야 한다: ... (d) 인간의 생식 목적 복제 금지." 이 규정은 EU 전역의 최소한의 생식 목적 복제 금지를 규정하지만 치료적 복제나 배아줄기세포 연구는 다루지 않는다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소. Brüstle v. Greenpeace(2011)는 인간 배아 파괴가 필요한 발명을 특허 대상에서 제외했다." loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소. Brüstle v. Greenpeace(2011)는 인간 배아 파괴가 필요한 발명을 특허 대상에서 제외했다.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Horizon Europe 연구 자금 지원
 

@@ -4,7 +4,8 @@ name: "犯罪不報告：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "法倫理", "公共の安全"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Misprision_of_felony"
 lastUpdated: "2026-03-11"
@@ -105,6 +106,11 @@ lastUpdated: "2026-03-11"
 
 ドイツにおける広範な組織的児童性的虐待の発覚を受けて、2021年6月の児童に対する性暴力対策法（Gesetz zur Bekämpfung sexualisierter Gewalt gegen Kinder）は第138条を拡大し、通報すべき列挙犯罪に児童性的虐待（StGB第176条）を含めた。これは重要な拡大であり、それまでは最も重大な性犯罪のみが通報義務を発動していた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="連邦議会が置かれるベルリンの国会議事堂(ライヒスターク)" loading="lazy" />
+<figcaption>連邦議会が置かれるベルリンの国会議事堂(ライヒスターク)<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 第139条――免除および特権
 
 第139条は通報義務に関する重要な制限を規定している：
@@ -119,11 +125,21 @@ lastUpdated: "2026-03-11"
 
 ドイツは過去の犯罪の単なる不報告を犯罪としていない。第138条は犯罪が計画されている場合、またはその犯行が進行中であり結果がなお回避できる場合にのみ適用される。これは、予防義務（Gefahrenabwehr）と過去の出来事の訴追を支援する義務との間の区別を重視するドイツ法の伝統を反映している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所(BGH)" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所(BGH)<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR・EU
 
 ### 欧州人権裁判所
 
 ECHRは報告義務を主に積極的義務の法理を通じて取り扱ってきた：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所(人権宮)" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所(人権宮)<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Z and Others v. United Kingdom (Application No. 29392/95, 2001)：** 裁判所は、英国の社会福祉機関が状況を知りながら児童を重大な虐待およびネグレクトから保護しなかった事案で第3条の違反を認定した。裁判所は、国は知りまたは知るべきであった非人道的な取扱いを防止するための合理的措置を講じる積極的義務を有すると確立した。
 
@@ -132,6 +148,11 @@ ECHRは報告義務を主に積極的義務の法理を通じて取り扱って�
 ### EU内部告発者保護指令2019/1937
 
 この指令はEU法の違反を報告する者の保護に関するEU全体の最低基準を確立している。伝統的な刑事犯罪よりも企業および規制上の違反に焦点を当てているが、この指令は報告義務が報復からの保護を伴わなければならないというEUの認識を反映している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="ストラスブールの欧州議会本会議場" loading="lazy" />
+<figcaption>ストラスブールの欧州議会本会議場<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### EUマネーロンダリング防止指令
 

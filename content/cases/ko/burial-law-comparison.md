@@ -4,7 +4,8 @@ name: "매장 및 화장 관련 법률: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["공중보건법", "종교법", "환경법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Friedhof_ohlsdorf_november_2019_30.jpg/1280px-Friedhof_ohlsdorf_november_2019_30.jpg"
+imageCredit: "Dirtsc, <a href=\"https://commons.wikimedia.org/wiki/File:Friedhof_ohlsdorf_november_2019_30.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Burial"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국은 단일 세대 내에 거의 전적인 토장(土葬)에서 화장 우세로 전환하면서, 모든 국가 중 가장 극적인 유해 처리 방식의 변화를 경험하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Seoul_National_Cemetery_01_%2818290569278%29.jpg/1280px-Seoul_National_Cemetery_01_%2818290569278%29.jpg" alt="서울 동작구의 국립서울현충원" loading="lazy" />
+<figcaption>국립서울현충원. 한국의 매장·화장·자연장은 장사법이 규율하며 화장률은 90%를 넘었다.<span class="credit">Republic of Korea (Korea.net), <a href="https://commons.wikimedia.org/wiki/File:Seoul_National_Cemetery_01_(18290569278).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **장사 등에 관한 법률:** 2000년 1월 13일에 제정되고 2001년 1월부터 시행된 이 포괄적 법률은 이전의 매장 및 묘지 등에 관한 법률을 대체하였다. 이 법률은 국토 부족이라는 현실적 과제에 의해 추동되었다: 약 5,200만 인구가 100,210제곱킬로미터의 산악 반도를 점유하는 상황에서, 전통적인 산지 매장 관행이 국토의 약 1%를 잠식하고 있었다.
 
@@ -76,6 +82,11 @@ lastUpdated: "2026-03-11"
 
 미국은 상당한 주별 편차와 연방 소비자보호 상위규범을 갖춘 분산적 규제 접근 방식을 채용한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Spring_Time_at_Arlington_National_Cemetery%2C_Arlington%2C_Virginia_on_April_18%2C_2024_-_26.jpg/1280px-Spring_Time_at_Arlington_National_Cemetery%2C_Arlington%2C_Virginia_on_April_18%2C_2024_-_26.jpg" alt="버지니아주 알링턴 국립묘지" loading="lazy" />
+<figcaption>알링턴 국립묘지. 미국의 매장·묘지법은 주로 각 주가 정하며, 국립묘지에는 연방 규정이 적용된다.<span class="credit">Arlington National Cemetery, <a href="https://commons.wikimedia.org/wiki/File:Spring_Time_at_Arlington_National_Cemetery,_Arlington,_Virginia_on_April_18,_2024_-_26.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **FTC Funeral Rule(16 C.F.R. Part 453):** 1984년에 채택되고 1994년에 개정된 Funeral Rule은 장례 제공자에게 모든 재화와 용역을 항목별로 기재한 일반가격표(GPL)를 소비자에게 제공할 것을 요구하고, 방부처리가 법률상 요구된다는 부실 표시를 금지하며(일반적으로 요구되지 않음), 화장을 위한 관 구매를 요구하는 것을 금지하고(대안이 제공되어야 함), 소비자가 원치 않는 물품의 구매를 서비스 제공의 조건으로 하는 것을 금지한다. 위반 시 건당 최대 $50,120의 민사 과태료가 부과된다(2024년 조정).
 
 **주 매장법:** 주법은 묘지 인허가 및 운영, 매장 허가증 및 사망증명서, 화장 허가 및 절차, 자택 매장(다양한 제한 하에 대부분의 주에서 허용), 친환경/자연 매장 옵션을 규율한다. 약 30개 주가 방부처리나 비분해성 관 없는 자연 매장의 합법성을 구체적으로 규정하거나 확인하는 법률을 제정하였다.
@@ -116,6 +127,11 @@ lastUpdated: "2026-03-11"
 ### 개혁 논의
 
 Friedhofszwang에 대한 비판이 소비자권리단체, 세속주의자 및 환경 옹호자들로부터 제기되고 있다. 독일소비자단체연합(Verbraucherzentrale Bundesverband)은 자유화를 요구하여 왔으며, 여러 시민단체(Burgerinitiativen)는 골호를 자택에 보관하거나 자유롭게 산골할 권리를 옹호한다. 반론은 Friedhofszwang이 고인의 존엄을 보호하고, 환경 기준을 확보하며, 유해의 부적절한 처리를 방지한다고 강조한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Weg_im_Friedwald_Reinhardswald_%282018%29.jpg/1280px-Weg_im_Friedwald_Reinhardswald_%282018%29.jpg" alt="라인하르츠발트 수목장림의 길" loading="lazy" />
+<figcaption>라인하르츠발트의 수목장림(FriedWald). 독일의 엄격한 묘지 강제(Friedhofszwang)를 둘러싼 개혁 논의에서 수목장은 대안 중 하나다.<span class="credit">Rehabeam, <a href="https://commons.wikimedia.org/wiki/File:Weg_im_Friedwald_Reinhardswald_(2018).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 헌법적 차원
 

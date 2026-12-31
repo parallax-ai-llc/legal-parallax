@@ -4,7 +4,8 @@ name: "Capital Punishment: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Human Rights Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg"
+imageCredit: "Stefan Schäfer, Lich, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Capital_punishment"
 lastUpdated: "2026-03-17"
@@ -39,6 +40,11 @@ The 2007 recentralization of death penalty review authority to the SPC -- previo
 
 The death penalty with a two-year suspension (死刑缓期二年执行, sixing huanqi liangnian zhixing, "si huan") is a uniquely Chinese institution. Article 50 of the Criminal Law provides that if a convict sentenced to death with suspension does not commit an intentional crime during the two-year period, the sentence is commuted to life imprisonment; if the convict performs meritorious service, it may be commuted to 15-20 years' imprisonment. The Ninth Amendment added that for cases of corruption involving especially huge amounts, the court may simultaneously decide that the sentence cannot be commuted or paroled after commutation to life imprisonment (Article 383(4)). In practice, the vast majority of death sentences with suspension result in commutation, making "si huan" functionally equivalent to life imprisonment.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supreme_People%27s_Court_in_Beijing.jpg/1280px-Supreme_People%27s_Court_in_Beijing.jpg" alt="The Supreme People's Court in Beijing, which has reviewed every death sentence since 2007" loading="lazy" />
+<figcaption>The Supreme People's Court in Beijing, which has reviewed every death sentence since 2007<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Supreme_People%27s_Court_in_Beijing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Execution Methods and Secrecy
 
 China transitioned from shooting (枪决, qiangjue) as the primary execution method to lethal injection (注射死刑, zhushe sixing) following the 1997 Criminal Law revision and SPC Order No. 7 (2008) promoting lethal injection. Mobile execution vans (流动执行车, liudong zhixing che), equipped with lethal injection facilities, are used in areas without fixed execution facilities. Execution statistics remain classified as state secrets under the Law on Guarding State Secrets (保守国家秘密法, 2010 revision), Article 9. The Dui Hua Foundation, Cornell Center on the Death Penalty Worldwide, and Amnesty International provide estimates based on partial data, informant information, and media monitoring, consistently placing China's annual executions in the thousands.
@@ -54,6 +60,11 @@ China officially ended the practice of harvesting organs from executed prisoners
 The Supreme Court's framework for death penalty application rests on the landmark judgment in Bachan Singh v. State of Punjab (1980) 2 SCC 684, which upheld the constitutionality of the death penalty under Articles 14, 19, and 21 of the Constitution but established that it should be imposed only in the "rarest of rare cases when the alternative option is unquestionably foreclosed." Justice Sarkaria's majority opinion established a balancing test weighing aggravating circumstances (e.g., premeditation, extreme brutality, victim vulnerability, anti-social or abhorrent nature) against mitigating circumstances (e.g., youth, mental condition, possibility of reform, no prior criminal history).
 
 The Court in Machhi Singh v. State of Punjab (1983) 3 SCC 470 attempted to categorize cases warranting the death penalty: (1) manner of commission (extremely brutal, grotesque, diabolical); (2) motive (exhibiting total depravity and meanness); (3) anti-social or socially abhorrent nature; (4) magnitude (victim count, community impact); (5) personality of victim (child, helpless, protected person). Despite these guidelines, empirical research by the National Law University Delhi's Project 39A has documented significant inconsistency: similarly situated defendants receive different sentences based on judicial preferences, regional variation, and quality of legal representation. Project 39A's "Death Penalty India Report" (2016) found that 74.1% of death row prisoners are from economically vulnerable backgrounds and 76% are from lower castes (Dalits, OBCs) or religious minorities.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Supreme_Court_of_India_02.jpg/1280px-Supreme_Court_of_India_02.jpg" alt="The Supreme Court of India, which confined the death penalty to the &quot;rarest of rare&quot; cases in Bachan Singh (1980)" loading="lazy" />
+<figcaption>The Supreme Court of India, which confined the death penalty to the &quot;rarest of rare&quot; cases in Bachan Singh (1980)<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Recent Executions
 
@@ -87,6 +98,11 @@ The Court applied the limitations analysis of Section 33 of the Interim Constitu
 
 The abolition was consolidated in the 1996 Constitution (Section 11: "Everyone has the right to life") and the Criminal Law Amendment Act 105 of 1997 replaced death sentences with life imprisonment as the maximum penalty. Approximately 453 death row prisoners had their sentences commuted. Public opinion consistently favors reinstatement (polls showing 60-70% support), but the constitutional protection requires a constitutional amendment with a two-thirds parliamentary majority, which no party has pursued.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Constitutional_Court_of_South_Africa_-_Foyer.jpg/1280px-Constitutional_Court_of_South_Africa_-_Foyer.jpg" alt="Foyer of the Constitutional Court of South Africa, whose first major judgment, S v Makwanyane (1995), abolished the death penalty" loading="lazy" />
+<figcaption>Foyer of the Constitutional Court of South Africa, whose first major judgment, S v Makwanyane (1995), abolished the death penalty<span class="credit">Ossewa, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa_-_Foyer.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Latin America
 
 ### Brazil: Deep-Rooted Abolition
@@ -117,6 +133,11 @@ Indonesia executed 14 drug convicts in 2015 (in two rounds, April and January) a
 
 The Constitutional Court in Decision No. 2-3/PUU-V/2007 upheld the death penalty for drug offenses, finding it consistent with Article 28A (right to life) read together with Article 28J(2) (limitations clause: rights are subject to limitations established by law "solely for the purpose of guaranteeing recognition and respect for the rights and freedoms of others and of satisfying just demands based on considerations of morality, religious values, security, and public order in a democratic society"). The Court noted that the right to life in the Indonesian Constitution is not absolute, distinguishing it from the European Convention's more robust protections. However, the Court mandated a minimum 10-year waiting period on death row before execution could proceed, and in 2024, the government announced a moratorium on executions pending review of the new KUHP's provisions.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Pemandangan_pesisir_selatan_Nusakambangan.jpg/1280px-Pemandangan_pesisir_selatan_Nusakambangan.jpg" alt="The southern coast of Nusakambangan, the Indonesian prison island where executions are carried out" loading="lazy" />
+<figcaption>The southern coast of Nusakambangan, the Indonesian prison island where executions are carried out<span class="credit">Tyo Satriany, <a href="https://commons.wikimedia.org/wiki/File:Pemandangan_pesisir_selatan_Nusakambangan.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Philippines: Abolition-Reinstatement Cycle
 
 The Philippines' oscillation on the death penalty is unique globally. The 1987 Constitution (Article III, Section 19(1)) provided: "Excessive fines shall not be imposed, nor cruel, degrading or inhuman punishment inflicted. Neither shall death penalty be imposed, unless, for compelling reasons involving heinous crimes, the Congress hereafter provides for it." Republic Act 7659 (1993) reinstated the death penalty for heinous crimes including murder, rape, kidnapping, drug trafficking, and plunder. Between 1999 and 2006, the Philippines executed 7 persons by lethal injection (the first being Leo Echegaray in 1999, following the Supreme Court's ruling in People v. Echegaray, G.R. No. 117472, 1996, upholding RA 7659's constitutionality).
@@ -125,11 +146,21 @@ Republic Act 9346 (2006) abolished the death penalty, providing that "the death 
 
 During the Duterte administration (2016-2022), the House of Representatives passed House Bill 4727 reinstating the death penalty for drug-related offenses (March 2017), but the Senate did not act on it. The Marcos administration has not prioritized reinstatement, though individual legislators continue to file reinstatement bills. The Philippines ratified the Second Optional Protocol to the ICCPR (aimed at abolition) in 2007 under RA 9346's implementing framework, creating an international law obstacle to reinstatement.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Batasang_Pambansa_Plenary_Hall.jpg/1280px-Batasang_Pambansa_Plenary_Hall.jpg" alt="The plenary hall of the Philippine House of Representatives, where reinstating the death penalty has been repeatedly debated" loading="lazy" />
+<figcaption>The plenary hall of the Philippine House of Representatives, where reinstating the death penalty has been repeatedly debated<span class="credit">Congress of the Philippines, <a href="https://commons.wikimedia.org/wiki/File:Batasang_Pambansa_Plenary_Hall.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## Comparative Analysis
 
 ### Abolition Trajectories
 
 The Global South demonstrates that abolition is not a linear or irreversible process. South Africa achieved abolition through constitutional transformation after apartheid. Brazil's abolition has deep historical roots predating the modern human rights movement. Colombia abolished the death penalty over a century ago despite ongoing armed conflict. Mexico abolished constitutionally in 2005. The Philippines abolished, reinstated, and abolished again. China has reduced capital offenses but shows no trajectory toward abolition. India maintains the death penalty but rarely executes. Nigeria retains it in law but observes a de facto moratorium. Indonesia actively executes, primarily for drug offenses. These diverse trajectories challenge the teleological assumption that all states move inevitably toward abolition.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Capital_punishment_in_the_world.png/1280px-Capital_punishment_in_the_world.png" alt="World map of the legal status of capital punishment" loading="lazy" />
+<figcaption>World map of the legal status of capital punishment<span class="credit">Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Capital_punishment_in_the_world.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Constitutional Frameworks
 

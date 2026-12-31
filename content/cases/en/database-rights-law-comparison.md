@@ -4,7 +4,8 @@ name: "Database Rights and Protection: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Information Technology Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/National_Telephone_Directory_from_October_1896.jpg/1280px-National_Telephone_Directory_from_October_1896.jpg"
+imageCredit: "Robert-brook, <a href=\"https://commons.wikimedia.org/wiki/File:National_Telephone_Directory_from_October_1896.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Database_right"
 lastUpdated: "2026-03-16"
@@ -77,6 +78,11 @@ The United States provides the narrowest database protection among the jurisdict
 - **Misappropriation:** The "hot news" misappropriation doctrine from International News Service v. Associated Press, 248 U.S. 215 (1918), survives federal preemption in narrow circumstances where the plaintiff generates time-sensitive information, the defendant free-rides on plaintiff's investment, and the free-riding threatens the incentive to produce the information (NBA v. Motorola, 105 F.3d 841 (2d Cir. 1997))
 - **Trade secret law:** The Defend Trade Secrets Act (DTSA, 18 U.S.C. Section 1836) protects databases maintained as trade secrets through reasonable confidentiality measures
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/LinkedIn_Headquarters_Sunnyvale.jpg/1280px-LinkedIn_Headquarters_Sunnyvale.jpg" alt="LinkedIn headquarters in Sunnyvale, California; in hiQ Labs v. LinkedIn the Ninth Circuit held that scraping public profiles did not violate the CFAA" loading="lazy" />
+<figcaption>LinkedIn headquarters in Sunnyvale, California; in hiQ Labs v. LinkedIn the Ninth Circuit held that scraping public profiles did not violate the CFAA<span class="credit">LPS.1, <a href="https://commons.wikimedia.org/wiki/File:LinkedIn_Headquarters_Sunnyvale.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### Failed Legislative Proposals
 
 Multiple congressional proposals to create sui generis database protection have failed:
@@ -113,6 +119,11 @@ Germany provides comprehensive database protection through both copyright and th
 
 **BGH, Scraping von Webseiten (I ZR 3/22, 2024):** In a significant decision addressing AI-era data practices, the BGH examined the interaction between the database right, the text and data mining exception under Section 44b UrhG, and the sui generis right under Section 87b. The Court held that the TDM exception applies to the extraction of data from databases for text and data mining purposes, but that systematic reutilization of extracted data for competing database products exceeds the scope of the TDM exception.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Karlsruhe_BGH_2.jpg/1280px-Karlsruhe_BGH_2.jpg" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe<span class="credit">Photo: Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_BGH_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### Unfair Competition Supplement
 
 **Gesetz gegen den unlauteren Wettbewerb (UWG):** Beyond the sui generis database right, German unfair competition law provides additional protection. Section 4 No. 3 UWG prohibits the imitation of products (including databases) where the imitation causes an avoidable deception as to the commercial origin or unreasonably exploits or impairs the reputation of the imitated product. Section 3 UWG's general clause against unfair commercial practices may also be invoked against systematic free-riding on another's database.
@@ -138,6 +149,11 @@ The Directive, adopted on March 11, 1996, established the dual protection framew
 **Ryanair Ltd v. PR Aviation BV (Case C-30/14, 2015):** The CJEU held that the Database Directive does not apply to databases that are not protected by either copyright or the sui generis right, meaning that contractual restrictions on the use of such unprotected databases are not precluded by the Directive and may be enforceable under national contract law. This decision created an avenue for protecting databases that fall outside the Directive's scope through contractual mechanisms.
 
 **CV-Online Latvia SIA v. Melons SIA (Case C-762/19, 2022):** The CJEU clarified that a search engine's dedicated meta-search of job advertisements in an online database may constitute "reutilization" within the meaning of the Directive, even if the search engine does not store the extracted data, where the search service provides a substitute for the database itself.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg" alt="The Court of Justice of the European Union, which defined the scope of the sui generis database right in British Horseracing Board v. William Hill (2004)" loading="lazy" />
+<figcaption>The Court of Justice of the European Union, which defined the scope of the sui generis database right in British Horseracing Board v. William Hill (2004)<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Data Act and Database Rights
 

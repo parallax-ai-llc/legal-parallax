@@ -4,7 +4,8 @@ name: "抵销：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "债务法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Microcosm_of_London_Plate_022_-_Court_of_Chancery%2C_Lincoln%27s_Inn_Hall_edited.jpg"
+imageCredit: "Thomas Rowlandson (1756–1827) and Augustus Charles Pugin (1762–1832) (after) John…, <a href=\"https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_022_-_Court_of_Chancery,_Lincoln%27s_Inn_Hall_edited.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Set-off_(law)"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 韩国抵销法（상계）编纂于《民法典》第492条至第499条，反映了继承自德国《民法典》的系统化方法。抵销被归类为单方法律行为（단독행위）——仅需一方当事人的意思表示，无需对方同意。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院。抵销由《民法》第492条至第499条规定。" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院。抵销由《民法》第492条至第499条规定。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 抵销要件（第492条）
 
@@ -79,6 +85,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 美国抵销法比大陆法系国家更为分散，其渊源包括普通法、衡平法、《统一商法典》、《破产法》和联邦银行监管法规等多个来源。术语本身也有所不同："set-off"（或"setoff"）一般指当事人之间相互债务的抵消，而"recoupment"（补偿）指被告以源自同一交易的请求权来减少原告的请求。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="华盛顿特区的美国联邦最高法院大楼。Citizens Bank of Maryland v. Strumpf案(1995年)处理了破产程序中银行为保全抵销权而冻结账户的问题。" loading="lazy" />
+<figcaption>华盛顿特区的美国联邦最高法院大楼。Citizens Bank of Maryland v. Strumpf案(1995年)处理了破产程序中银行为保全抵销权而冻结账户的问题。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 法定抵销
 
@@ -129,6 +140,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 德国的Aufrechnung（抵销）编纂于BGB第387条至第396条，是比较法中最系统化的抵销制度之一。抵销被归类为Gestaltungsrecht（形成权）——一种单方改变当事人之间法律关系的权利。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国联邦最高法院(BGH)。《德国民法典》第387至396条规定的抵销(Aufrechnung)以意思表示生效,并由该院判例具体化。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院(BGH)。《德国民法典》第387至396条规定的抵销(Aufrechnung)以意思表示生效,并由该院判例具体化。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 要件（BGB § 387）
 

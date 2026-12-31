@@ -4,7 +4,8 @@ name: "특수교육: 관할권별 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["교육법", "장애인 권리", "아동복지"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Reading_Braille.jpg/1280px-Reading_Braille.jpg"
+imageCredit: "Stefan Malmesjö, <a href=\"https://commons.wikimedia.org/wiki/File:Reading_Braille.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Special_education"
 lastUpdated: "2026-03-11"
@@ -72,6 +73,11 @@ lastUpdated: "2026-03-11"
 
 미국은 연방법률의 체계를 통해 세계에서 가장 포괄적이고 가장 빈번하게 소송이 제기되는 특수교육 체계를 제공한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사. Board of Education v. Rowley(1982)와 Endrew F. v. Douglas County(2017)는 IDEA의 &quot;무상의 적절한 공교육&quot; 기준을 정립했다." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사. Board of Education v. Rowley(1982)와 Endrew F. v. Douglas County(2017)는 IDEA의 "무상의 적절한 공교육" 기준을 정립했다.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **장애인교육법 (IDEA, 20 U.S.C. §§1400-1482):** 원래 1975년 전장애아교육법(P.L. 94-142)으로 제정된 IDEA는 모든 장애아동에게 출생부터 21세까지 무상적정공교육(FAPE)을 보장한다.
 
 **재활법 제504조 (29 U.S.C. §794):** 학교를 포함한 연방 지원 프로그램에서의 장애 차별을 금지한다. IDEA 자격이 없는 학생도 Section 504 계획에 따라 편의를 받을 수 있다.
@@ -117,6 +123,11 @@ IDEA Part B는 장애아동 교육의 초과비용의 40퍼센트를 부담하�
 ### 법적 체계
 
 독일의 특수교육은 기본법의 교육 권한 배분(제70조)에 따라 주로 주(州)의 관할 사항이다. 16개 주는 특수교육을 규율하는 자체 학교법을 가지고 있어 접근 방식에 상당한 차이를 보인다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Mansfeld-F%C3%B6rderschule_Fassade.jpg/1280px-Mansfeld-F%C3%B6rderschule_Fassade.jpg" alt="특수교육 대상 학생 상당수가 여전히 분리 교육을 받는 독일의 특수학교(Förderschule)." loading="lazy" />
+<figcaption>특수교육 대상 학생 상당수가 여전히 분리 교육을 받는 독일의 특수학교(Förderschule).<span class="credit">Nakonana, <a href="https://commons.wikimedia.org/wiki/File:Mansfeld-F%C3%B6rderschule_Fassade.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### CRPD 이전 체계: 촉진학교(Förderschulen)
 

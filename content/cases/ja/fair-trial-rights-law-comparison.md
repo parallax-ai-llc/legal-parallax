@@ -4,7 +4,8 @@ name: "公正な裁判を受ける権利：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["憲法", "刑事訴訟法", "人権"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Gideon_petition_for_certiorari.jpg/1280px-Gideon_petition_for_certiorari.jpg"
+imageCredit: "Clarence Earl Gideon, <a href=\"https://commons.wikimedia.org/wiki/File:Gideon_petition_for_certiorari.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_a_fair_trial"
 lastUpdated: "2026-03-11"
@@ -49,6 +50,11 @@ lastUpdated: "2026-03-11"
 
 憲法裁判所はいくつかの画期的な公正裁判に関する決定を下してきた：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="ソウルにある韓国憲法裁判所の庁舎" loading="lazy" />
+<figcaption>ソウルにある韓国憲法裁判所の庁舎<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **国家保安法手続（2002헌바1）：** 裁判所は、公正な裁判を受ける権利は国家保安法事件の被告人が通常の刑事手続の被告人と同じ手続的保護を受けることを要求すると判示した。
 
 **証人尋問権（2012헌바23）：** 裁判所は、被告人の検察側証人に対する反対尋問の能力を制限することは公正な裁判を受ける権利を侵害すると判示し、韓国の刑事訴訟における当事者主義的要素を強化した。
@@ -58,6 +64,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 修正第5条は次のように規定している。「何人も、大陪審の提出する起訴状または告発状によらなければ、死刑に相当する罪または不名誉な犯罪について責任を問われることはない……何人も同一の犯罪について二度生命または身体の危険にさらされることはない。何人もいかなる刑事事件においても自己に不利な証人となることを強制されない。何人も法の適正な手続によらずに生命、自由、または財産を奪われることはない。」
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>ワシントンD.C.の合衆国最高裁判所庁舎<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 修正第6条は次のように規定している。「すべての刑事訴追において、被告人は犯罪が行われた州および地区の公平な陪審による迅速かつ公開の裁判を受ける権利……自己に不利な証人と対面する権利、自己に有利な証人を強制的手続により出廷させる権利、および弁護人の援助を受ける権利を有する。」
 
@@ -73,6 +84,11 @@ lastUpdated: "2026-03-11"
 | Strickland v. Washington | 1984年 | 弁護の不備に関する二段階テスト |
 | Batson v. Kentucky | 1986年 | 人種に基づく理由なし忌避の禁止 |
 | Ramos v. Louisiana | 2020年 | 州の刑事事件において全員一致の陪審評決が必要 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/Clarence_Earl_Gideon.jpg" alt="手書きの上告受理申立てによってギデオン対ウェインライト判決(1963年)と国選弁護人を付される権利を導いたクラレンス・アール・ギデオン" loading="lazy" />
+<figcaption>手書きの上告受理申立てによってギデオン対ウェインライト判決(1963年)と国選弁護人を付される権利を導いたクラレンス・アール・ギデオン<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Clarence_Earl_Gideon.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 有罪答弁交渉
 
@@ -98,6 +114,11 @@ lastUpdated: "2026-03-11"
 
 ドイツは裁判官が真実の発見において能動的な役割を果たす職権主義制度の下で運用されている。裁判長（Vorsitzender Richter）が刑事訴訟法（Strafprozessordnung, StPO）第238条に基づき証人および証拠の主たる尋問を行う。検察および弁護側は補充的な質問をすることができるが、裁判官が主たる事実認定者である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所(BGH)" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所(BGH)<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 必要的弁護（Notwendige Verteidigung）
 
 StPO第140条は重大事件における必要的弁護人を規定しており、以下を含む。すなわち、高等地方裁判所（Oberlandesgericht）における犯罪、重罪（Verbrechen）、職業禁止をもたらし得る手続き、未決拘禁、および精神障害のある被告人の事件である。必要的弁護が適用され被告人が私選弁護人を選任していない場合、裁判所は弁護人（Pflichtverteidiger）を選任しなければならない。
@@ -111,6 +132,11 @@ StPO第140条は重大事件における必要的弁護人を規定しており�
 ### ECHR第6条
 
 第6条は公正な裁判を受ける権利の最も包括的な国際的法典化を提供している：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>欧州人権裁判所の法廷<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 「(1)すべての者は、その民事上の権利義務の決定または刑事上の罪の決定に当たり、法律で設置された独立かつ公平な裁判所による合理的な期間内の公正かつ公開の審理を受ける権利を有する……
 

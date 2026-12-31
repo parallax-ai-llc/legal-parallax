@@ -4,7 +4,8 @@ name: "인간 복제: 국제 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["보건의료법", "생명윤리", "생명공학 규제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Dolly_face_closeup.jpg"
+imageCredit: "Toni Barros from São Paulo, Brasil, <a href=\"https://commons.wikimedia.org/wiki/File:Dolly_face_closeup.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Human_cloning"
 lastUpdated: "2026-03-11"
@@ -48,6 +49,11 @@ lastUpdated: "2026-03-11"
 ### 황우석 스캔들
 
 한국 복제법 역사에서 가장 중요한 사건은 2005년 12월 황우석의 조작된 연구가 폭로된 것이다. 황우석은 Science지에 발표된 두 편의 획기적 논문(2004년과 2005년)에서 SCNT를 통한 인간 배아줄기세포 생성에 성공했다고 주장하였다. 서울대학교 조사위원회는 2006년 1월 양 논문 모두에 조작된 데이터가 포함되어 있음을 확인하였다. 황우석은 2009년 횡령 및 생명윤리법 위반으로 유죄 판결을 받아 2년의 집행유예를 선고받았다. 이 스캔들은 2008년 생명윤리 및 안전에 관한 법률의 전면 개정을 촉발하여 IRB 감독 요건 강화, 형벌 가중, 더 엄격한 연구 윤리 프로토콜 수립으로 이어졌다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Hwang_Woo-suk.jpg" alt="2004년 2월 귀국 기자회견에 나선 황우석. 이 시기 발표된 복제 배아 성과는 훗날 조작으로 드러났다." loading="lazy" />
+<figcaption>2004년 2월 귀국 기자회견에 나선 황우석. 이 시기 발표된 복제 배아 성과는 훗날 조작으로 드러났다.<span class="credit">MBC PD수첩, <a href="https://commons.wikimedia.org/wiki/File:Hwang_Woo-suk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 국가생명윤리심의위원회
 
@@ -95,6 +101,11 @@ lastUpdated: "2026-03-11"
 
 2002년 6월 28일 제정된 줄기세포법(StZG)은 연구 목적의 인간 배아줄기세포 수입 및 사용을 다룬다. 원래 법은 2002년 1월 1일 이전에 유래한 줄기세포주의 수입만 허용하였다. 2008년 4월 연방의회의 광범위한 토론을 거쳐 기준일이 2007년 5월 1일로 변경되었다(줄기세포법 제1차 개정, 2008년 11월 14일 시행). 로베르트 코흐 연구소가 수입 허가 부여 및 승인된 줄기세포주 등록부 유지를 위한 관할 기관이다. 줄기세포연구중앙윤리위원회(Zentrale Ethikkommission für Stammzellenforschung, ZES)가 신청에 대한 전문 의견을 제공한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="2002년 줄기세포법을 의결한 연방의회가 있는 베를린 제국의회 의사당." loading="lazy" />
+<figcaption>2002년 줄기세포법을 의결한 연방의회가 있는 베를린 제국의회 의사당.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 기본법의 보호
 
 기본법 제1조 제1항은 "인간의 존엄성은 불가침이다"라고 규정하며, 연방헌법재판소는 이 보장이 초기 형태의 인간 생명에까지 확장되는 것으로 해석하여 엄격한 복제 금지에 대한 헌법적 근거를 제공한다. 기본법 제5조 제3항은 연구의 자유를 보호하지만 인간의 존엄성을 포함한 경쟁하는 헌법적 가치에 의한 제한을 받는다.
@@ -117,6 +128,11 @@ lastUpdated: "2026-03-11"
 **제1조:** "생존하거나 사망한 다른 인간과 유전적으로 동일한 인간을 생성하고자 하는 모든 개입은 금지된다." 설명 보고서는 "유전적으로 동일"이 "다른 사람과 동일한 핵 유전자 세트를 공유하는 것"을 의미한다고 명시한다.
 
 이 의정서는 2026년 기준 24개국이 비준하였다. 주목할 점은 영국, 독일, 러시아 등 주요 유럽 국가들이 오비에도 협약 자체를 비준하지 않았다는 것이나, 이들은 동등하거나 더 엄격한 금지를 달성하는 국내 법률을 제정하였다. 한국은 당사국이 아니다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="1998년 인간 복제 금지 의정서를 채택한 유럽평의회 본부, 스트라스부르의 유럽궁." loading="lazy" />
+<figcaption>1998년 인간 복제 금지 의정서를 채택한 유럽평의회 본부, 스트라스부르의 유럽궁.<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 유럽인권재판소
 

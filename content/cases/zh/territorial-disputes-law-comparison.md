@@ -4,7 +4,8 @@ name: "领土争端：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["国际法", "主权", "地缘政治法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/22/Dokdo_Island.jpg"
+imageCredit: "Morales9199, <a href=\"https://commons.wikimedia.org/wiki/File:Dokdo_Island.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Territorial_dispute"
 lastUpdated: "2026-03-11"
@@ -73,6 +74,11 @@ lastUpdated: "2026-03-11"
 
 **波多黎各：** 最重要的持续领土地位问题。波多黎各已举行多次地位公投（1967、1993、1998、2012、2017、2020），2020年公投显示52.5%支持建州。《波多黎各地位法》于2022年在国会提出但未颁布。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Puerto_Rico_Capitol.JPG/1280px-Puerto_Rico_Capitol.JPG" alt="圣胡安的波多黎各议会大厦" loading="lazy" />
+<figcaption>圣胡安的波多黎各议会大厦。其“未合并领土”地位源于海岛案系列判决。<span class="credit">User:Mtmelendez, <a href="https://commons.wikimedia.org/wiki/File:Puerto_Rico_Capitol.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 海洋边界
 
 美国未批准UNCLOS，但承认大多数条款反映习惯国际法。美国已通过双边条约解决与许多国家的海洋边界争端，并已与加拿大、墨西哥、古巴、俄罗斯和其他国家划定海洋边界。
@@ -101,6 +107,11 @@ lastUpdated: "2026-03-11"
 
 《德波边界条约》（Deutsch-polnischer Grenzvertrag）于1990年11月14日签署，确认奥得-尼斯河线为德国和波兰之间的永久边界。该条约解决了欧洲最具争议性的战后领土问题之一，德国明确放弃了对奥得-尼斯河线以东领土（西里西亚、波美拉尼亚、东普鲁士）的主张。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/79/Oder-Neisse_line_between_Germany_and_Poland.jpg" alt="德国与波兰边界上的奥得河" loading="lazy" />
+<figcaption>1990年条约确认为德波边界的奥得—尼斯线上的奥得河。<span class="credit">Christoph Lingg, <a href="https://commons.wikimedia.org/wiki/File:Oder-Neisse_line_between_Germany_and_Poland.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/de/">CC BY-SA 2.0 de</a></span></figcaption>
+</figure>
+
 ### 萨尔问题
 
 二战后由法国管辖的萨尔保护领在1957年1月1日重新并入联邦共和国，此前1955年的公投中萨尔居民拒绝了自治的欧洲地位。这是统一前涉及德国的最后一次领土变更。
@@ -119,6 +130,11 @@ lastUpdated: "2026-03-11"
 ### 国际法院
 
 ICJ已裁决许多领土争端，确立了国际法的基本原则。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Friedenspalast_Den_Haag_(100MP).jpg/1280px-Friedenspalast_Den_Haag_(100MP).jpg" alt="国际法院所在地海牙和平宫" loading="lazy" />
+<figcaption>国际法院所在地海牙和平宫<span class="credit">Thomas Wolf, www.foto-tw.de, <a href="https://commons.wikimedia.org/wiki/File:Friedenspalast_Den_Haag_(100MP).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 **Pedra Branca/Pulau Batu Puteh主权案（马来西亚/新加坡，2008）：** 法院应用原始权属、有效管理（effectivités）和默认原则解决相互竞争的主张。
 

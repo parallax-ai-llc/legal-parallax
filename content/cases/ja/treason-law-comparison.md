@@ -4,7 +4,8 @@ name: "反逆罪：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "国家安全保障", "憲法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Constitution_of_the_United_States,_page_3.jpg/1280px-Constitution_of_the_United_States,_page_3.jpg"
+imageCredit: "Constitutional Convention, <a href=\"https://commons.wikimedia.org/wiki/File:Constitution_of_the_United_States,_page_3.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treason"
 lastUpdated: "2026-03-11"
@@ -72,6 +73,11 @@ lastUpdated: "2026-03-11"
 
 2024年12月3日、尹錫悦（ユン・ソンニョル）大統領は深夜のテレビ演説で緊急戒厳令を宣言し、野党民主党内に北朝鮮に同調する「反国家勢力」が存在すると主張した。宣言により軍と警察の部隊が国会議事堂に展開し、戒厳令の解除を議決するための議員の入場を阻止する命令が出された。尹は同時に、民主党代表の李在明（イ・ジェミョン）および与党代表の韓東勲（ハン・ドンフン）を含む野党指導者の逮捕を命じた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="ソウル汝矣島の韓国国会議事堂" loading="lazy" />
+<figcaption>2024年12月3日に宣布された非常戒厳の解除を議決した韓国国会。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 戒厳令は約6時間続いた後、国会が壁を乗り越え警察の封鎖を突破した議員たちによる劇的な会議を開き、定足数に達して全会一致（190対0）で戒厳令の解除を議決した。憲法裁判所はその後、国会の決定を支持し、弾劾手続が直ちに開始された。
 
 2026年2月19日、ソウル中央地方裁判所は尹を刑法第87条に基づく内乱罪で有罪とし、無期懲役を宣告した。裁判所は、尹の戒厳令宣言が真正な国家安全保障上の脅威に基づくものではなく、国会を機能不全にし政治的野党を排除する意図に基づくものであったと認定した。元防衛相の金龍顕（キム・ヨンヒョン）には30年の刑が、元首相の韓悳洙（ハン・ドクス）には23年の刑が宣告された。これは韓国史上初めて現職首相が内乱罪で有罪となった事例である。
@@ -120,6 +126,11 @@ lastUpdated: "2026-03-11"
 **Kawakita v. United States, 343 U.S. 717 (1952)：** 日米二重国籍者の川北友弥は、第二次世界大戦中に日本の鉱山収容所で通訳として勤務中にアメリカ人捕虜を残虐に虐待したことで反逆罪に問われた。最高裁判所は有罪を認め、二重国籍者は合衆国に対する忠誠を負っており、他方の国籍国の領域内にいても反逆罪を犯しうると判示した。川北は死刑判決を受けたが、アイゼンハワー大統領が無期懲役に減刑し、ケネディ大統領が後に永久国外追放を条件に釈放を命じた。
 
 **伊波徳里・ダキノ（「東京ローズ」）、1949年：** ダキノは第二次世界大戦中にラジオ東京で宣伝放送を行ったとして反逆罪で有罪とされた。彼女は10年の懲役と1万ドルの罰金を宣告された。有罪判決は後に冤罪として広く認識され、主要な検察側証人が証言を撤回し、ジェラルド・フォード大統領が1977年1月19日に完全恩赦を与えた。これは米国史上初の反逆罪に対する大統領恩赦であった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1f/Iva_Toguri_D%27Aquino_mug_shot_Sugamo_Prison_JAPAN_March_7,_1946.jpg" alt="アイバ・戸栗" loading="lazy" />
+<figcaption>1949年に反逆罪で有罪となり1977年にフォード大統領に恩赦されたアイバ・戸栗・ダキノ(「東京ローズ」)。<span class="credit">David Shapinsky from Washington, D.C., United States, <a href="https://commons.wikimedia.org/wiki/File:Iva_Toguri_D%27Aquino_mug_shot_Sugamo_Prison_JAPAN_March_7,_1946.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 関連する連邦犯罪
 
@@ -183,6 +194,11 @@ lastUpdated: "2026-03-11"
 
 反逆罪の訴追は、裁判所構成法（Gerichtsverfassungsgesetz, GVG）第120条に基づき、連邦裁判所（Bundesgerichtshof）の連邦検事総長（Generalbundesanwalt）の専管事項である。捜査は連邦刑事庁（Bundeskriminalamt, BKA）が実施する。第一審の管轄は、連邦検事総長が指定した上級地方裁判所（Oberlandesgerichte）にある。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所" loading="lazy" />
+<figcaption>カールスルーエの連邦通常裁判所。内乱事件は連邦検事総長が上級地方裁判所に起訴する。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### ライヒスビュルガー・クーデター計画（2022年〜進行中）
 
 2022年12月、ドイツ連邦警察は同国史上最大規模の対テロ作戦のひとつを実施し、ライヒスビュルガー運動に関連する25人を逮捕した。ライヒスビュルガー運動は、現代のドイツ国家の正統性を否定し、ドイツ帝国が国際法上引き続き存在すると主張する極右運動である。
@@ -229,6 +245,11 @@ ECHRの枠組みは、欧州評議会加盟国全体で死刑を段階的に廃�
 **Incal v. Turkey, Application No. 22678/93（1998年）：**
 
 人民労働党（HEP）の執行委員会メンバーであったイブラヒム・インジャルは、クルド人に対する政府の政策を批判するビラの作成でトルコの国家安全保障法に基づき有罪とされた。大法廷はトルコが第10条（表現の自由）に違反したと判示し、「野党の一員である政治家の表現の自由への干渉は、裁判所の側で最も厳密な審査を求める」と強調した。この判決は、国家安全保障上の考慮が政治的言論に対する不均衡な制限を正当化しえないことを確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="ストラスブールの欧州人権裁判所の建物" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の建物<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Castells v. Spain, Application No. 11798/85（1992年）：**
 

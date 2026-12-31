@@ -4,7 +4,8 @@ name: "外国判決：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["民事訴訟法", "国際法", "商事法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg"
+imageCredit: "Gzen92, <a href=\"https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Enforcement_of_foreign_judgments"
 lastUpdated: "2026-03-11"
@@ -52,6 +53,11 @@ lastUpdated: "2026-03-11"
 
 **大法院Decision 2016Da237624（2019年）――中国判決の承認：** 裁判所は、中国が韓国の判決を承認するための条件が韓国が中国の判決を承認するための条件よりも実質的に負担が重いことを理由に、相互保証の観点から中国裁判所の判決の承認を拒否した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草洞にある韓国大法院" loading="lazy" />
+<figcaption>ソウル瑞草洞にある韓国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 不遵守に対する罰則
 
 外国判決に任意に従わないことに対する罰則は存在しない。判決債権者は韓国の裁判所を通じて承認および執行を追求しなければならない。執行判決が得られた後は、標準的な民事執行手続（財産差押え、給与差押え等）が適用される。
@@ -61,6 +67,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 米国には外国判決の承認を規律する連邦法が存在しない。承認は主に州法の問題である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>ワシントンD.C.の合衆国最高裁判所庁舎<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **統一外国金銭判決承認法（UFCMJRA、2005年）：** 約30州およびコロンビア特別区が採択しているUFCMJRAは、外国の金銭判決を承認するための体系的な枠組みを提供している。主要条項は以下の通りである：
 
@@ -115,6 +126,11 @@ EU域内では、ドイツはブリュッセルI改正規則の包括的な枠�
 
 ドイツの裁判所は、外国の懲罰的損害賠償は部分的にドイツの公序（ordre public）に反するとの立場を一貫して維持してきた。BGH Decision IX ZB 2/97（2001年）において、連邦通常裁判所は、損害賠償が実際の損害を超える範囲において米国の懲罰的損害賠償の承認は排除されると判示した。ただし、「懲罰的損害賠償」の表示の中に埋め込まれた補償的要素は承認され得る。このアプローチは韓国大法院のその後の取扱いを反映している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所(BGH)" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所(BGH)<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### ルガノ条約
 
 ドイツは（EU加盟国として）2007年の民事及び商事に関する裁判管轄権並びに判決の承認及び執行に関するルガノ条約の当事国であり、ブリュッセル体制をスイス、ノルウェー、およびアイスランドにまで拡大している。
@@ -150,6 +166,11 @@ EU域内では、ドイツはブリュッセルI改正規則の包括的な枠�
 **Case C-559/14, Meroni v. Recoletos（2016年）：** CJEUはブリュッセルI改正規則と公序の関係を取り上げ、公序の例外は厳格に解釈されなければならず、承認または執行が被請求国の法秩序と明白に相容れず基本原則に影響を及ぼす場合にのみ適用されると判示した。
 
 **Case C-681/13, Diageo Brands v. Simiramida（2015年）：** CJEUは、原裁判所によるEU法に関するものを含む法律上の誤りがそれ自体で公序の例外に基づく承認拒否の理由を構成しないと判示した。裁判所はEU加盟国間の相互信頼の原則を強調した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

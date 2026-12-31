@@ -4,7 +4,8 @@ name: "Electoral Fraud: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Election Law", "Constitutional Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Election_MG_3455.JPG/1280px-Election_MG_3455.JPG"
+imageCredit: "Rama, <a href=\"https://commons.wikimedia.org/wiki/File:Election_MG_3455.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en\">CC BY-SA 2.0 fr</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Electoral_fraud"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ Conviction for an election offense carries severe collateral consequences beyond
 
 The National Election Commission operates as an independent constitutional organ with quasi-judicial authority. Its staff can halt violations, issue warnings or corrective orders, and file criminal charges with prosecutorial authorities. The NEC maintains election monitoring teams at all levels -- central, metropolitan/provincial, and district -- and operates a real-time election monitoring system.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Republic_of_Korea_National_Election_Commission_1.jpg/1280px-Republic_of_Korea_National_Election_Commission_1.jpg" alt="The National Election Commission of the Republic of Korea in Gwacheon." loading="lazy" />
+<figcaption>The National Election Commission of the Republic of Korea in Gwacheon.<span class="credit">최광모, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_National_Election_Commission_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Legal Framework
@@ -120,6 +126,11 @@ The Department of Justice's Public Integrity Section and the Election Crimes Bra
 
 Germany addresses electoral fraud through a dedicated cluster of criminal provisions in the Strafgesetzbuch (StGB), supplemented by the Federal Electoral Act (Bundeswahlgesetz, BWahlG) and the European Election Act (Europawahlgesetz, EuWG). The relevant criminal provisions are found in sections 107 through 108d of the StGB, located in the chapter on "Offenses Against Constitutional Organs and Elections" (Straftaten gegen Verfassungsorgane sowie bei Wahlen und Abstimmungen). These provisions protect the integrity of federal, state (Land), and local elections, as well as European Parliament elections.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="The Reichstag building in Berlin, seat of the German Bundestag." loading="lazy" />
+<figcaption>The Reichstag building in Berlin, seat of the German Bundestag.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Key Offenses and Penalties
 
 **Disruption of an Election (section 107 StGB):** Whoever unlawfully prevents or disrupts an election or the determination of its result by force, threat of force, or through trickery (List) faces imprisonment for up to 5 years or a fine. Attempt is punishable.
@@ -167,6 +178,11 @@ The Court applies a proportionality test to restrictions on electoral rights, re
 ### Landmark ECHR Cases
 
 **Mathieu-Mohin and Clerfayt v. Belgium (1987):** The Court established the foundational framework for interpreting Article 3 of Protocol No. 1, holding that the provision guarantees individual rights -- including the right to vote and stand for election -- and that restrictions must be proportionate to a legitimate aim.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Hirst v. United Kingdom (No. 2) [GC] (2005):** The Grand Chamber held that the United Kingdom's blanket ban on prisoner voting violated Article 3 of Protocol No. 1. The Court ruled that a general, automatic, and indiscriminate disenfranchisement of all convicted prisoners, irrespective of the nature or gravity of their offense, was incompatible with the Convention. This case established that voting rights restrictions must be proportionate and individualized.
 

@@ -4,7 +4,8 @@ name: "检察裁量权：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑事诉讼", "宪法", "法律伦理"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg"
+imageCredit: "APK, <a href=\"https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prosecutorial_discretion"
 lastUpdated: "2026-03-11"
@@ -70,6 +71,11 @@ lastUpdated: "2026-03-11"
 
 **United States v. Armstrong, 517 U.S. 456 (1996)：** 最高法院重申了检察官在起诉决定上的"广泛裁量权"，裁定质疑选择性起诉的被告必须证明歧视性效果和歧视性目的——法院认为这一标准几乎不可能达到。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="位于华盛顿特区的美国联邦最高法院大楼。" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦最高法院大楼。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Wayte v. United States, 470 U.S. 598 (1985)：** 法院裁定起诉决定"特别不适合司法审查"，除非有违宪行为的证据，法院不应审查起诉决定背后的理由。
 
 ### 辩诉交易
@@ -132,6 +138,11 @@ StPO第152条第2款规定："除法律另有规定外，[检察机关]有义务
 - 出现新事实时法院不受协议约束
 - 被告人的认罪须出于自愿
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院。<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 在BVerfGE 133, 168（2013）中，联邦宪法法院维持了第257c条的合宪性，但施加了严格条件，认定实践中大量偏离法定要求的情况（特别是庭外协议）属于违宪。
 
 ### 强制追诉程序（Klageerzwingungsverfahren）
@@ -147,6 +158,11 @@ StPO第152条第2款规定："除法律另有规定外，[检察机关]有义务
 ### 积极义务原则
 
 ECHR主要通过调查和起诉严重犯罪的积极义务来处理检察裁量权问题：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Osman v. United Kingdom, Application No. 23452/94, 1998年10月28日判决：** 法院确立了第2条（生命权）可能要求对犯罪者进行有效追诉，但并不要求在每个个案中都进行追诉。
 

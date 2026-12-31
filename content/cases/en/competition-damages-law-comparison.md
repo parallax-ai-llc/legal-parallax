@@ -4,7 +4,8 @@ name: "Private Competition Damages: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Competition Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Eifel-Autobahn_mit_LKW_Kolonne_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._118630.jpg/1280px-Eifel-Autobahn_mit_LKW_Kolonne_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._118630.jpg"
+imageCredit: "Willy Pragher, <a href=\"https://commons.wikimedia.org/wiki/File:Eifel-Autobahn_mit_LKW_Kolonne_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._118630.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Private_antitrust_litigation"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ South Korea's private competition damages framework has undergone significant ex
 
 The KFTC's findings and corrective orders serve as powerful evidence in subsequent private damages actions. Under Article 56-2, KFTC final decisions on cartel violations create a rebuttable presumption of the existence of the infringement and the harm caused. However, KFTC consent orders (동의의결) do not carry this presumptive effect.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="Korea Fair Trade Commission at Government Complex Sejong" loading="lazy" />
+<figcaption>Final KFTC decisions on cartel violations create a rebuttable presumption of infringement and harm in follow-on damages actions under Article 56-2 MRFTA.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Key Case Law
 
 **Supreme Court Decision 2012Da11775 (2014) -- Flour Cartel Case:** The Court held that plaintiff purchasers could recover damages based on the difference between the actual price paid during the cartel period and the "but-for" price that would have prevailed absent the cartel. The Court accepted econometric regression analysis as a valid method for establishing the overcharge.
@@ -72,6 +78,11 @@ The treble damages provision is mandatory -- courts have no discretion to award 
 ### Illinois Brick and Direct Purchaser Rule
 
 **Illinois Brick Co. v. Illinois, 431 U.S. 720 (1977):** The Supreme Court held that only direct purchasers from the antitrust violator have standing to sue for damages under federal antitrust law. Indirect purchasers (those who purchased from intermediaries who passed on the overcharge) are barred from federal claims.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court building in Washington, D.C." loading="lazy" />
+<figcaption>In Illinois Brick Co. v. Illinois (1977) the U.S. Supreme Court limited federal antitrust damages claims to direct purchasers.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **State Illinois Brick Repealer Statutes:** In response, 37 states and the District of Columbia have enacted "Illinois Brick repealer" statutes permitting indirect purchaser damages claims under state antitrust or consumer protection laws. This creates a complex dual-track system where direct purchasers sue federally while indirect purchasers sue in state court, sometimes leading to overlapping recovery.
 
@@ -119,6 +130,11 @@ The 9th Amendment to the GWB, effective June 9, 2017, transposed Directive 2014/
 
 **LKW-Kartell (Truck Cartel) Litigation:** Following the European Commission's decisions fining truck manufacturers (Daimler, MAN, Volvo/Renault, DAF, Iveco) a total of approximately EUR 3.8 billion for price-fixing, thousands of follow-on damages claims have been filed in German courts. The Landgericht Stuttgart and other courts have issued important rulings on damages quantification, the binding effect of Commission decisions, and the scope of the passing-on defense.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Berlaymont building in Brussels, headquarters of the European Commission" loading="lazy" />
+<figcaption>The European Commission's fines of about EUR 3.8 billion on truck manufacturers triggered thousands of follow-on damages claims in German courts.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **BGH, KZR 19/20 (Rail Cartel, 2022):** The BGH addressed the quantification of cartel damages, holding that courts should estimate damages under Section 287 ZPO (judicial estimation) when precise calculation is impossible, and that the but-for price must reflect the competitive conditions that would have prevailed absent the cartel.
 
 **BGH, KZR 35/17 (Schienenkartell II, 2020):** The BGH confirmed that the binding effect of NCA decisions under Section 33b GWB extends to factual findings relevant to the determination of the infringement, not merely the legal characterization.
@@ -126,6 +142,11 @@ The 9th Amendment to the GWB, effective June 9, 2017, transposed Directive 2014/
 ### Damages Quantification
 
 German courts have developed sophisticated approaches to damages quantification. The Bundeskartellamt has published guidance on damages quantification, and courts increasingly rely on economic expert evidence. The "but-for" method (Differenzmethode) compares actual prices with hypothetical competitive prices, using econometric techniques including regression analysis, benchmark comparisons, and simulation models.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Bundeskartellamt_Rheinseite%2C_Bonn.jpg/1280px-Bundeskartellamt_Rheinseite%2C_Bonn.jpg" alt="Bundeskartellamt building on the Rhine in Bonn" loading="lazy" />
+<figcaption>The Bundeskartellamt in Bonn has published guidance on quantifying cartel damages, on which German courts increasingly draw.<span class="credit">Atelier Ralf Majewska, <a href="https://commons.wikimedia.org/wiki/File:Bundeskartellamt_Rheinseite,_Bonn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ## ECHR & EU
 

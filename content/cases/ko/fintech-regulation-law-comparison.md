@@ -4,7 +4,8 @@ name: "핀테크 규제: 관할권 간 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["은행법", "금융 규제", "기술법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg"
+imageCredit: "Thomas Wolf (Der Wolf im Wald), <a href=\"https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Financial_technology"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 미국은 통합된 핀테크 규제 체계가 없어, 핀테크 기업이 탐색해야 하는 연방법과 주법의 복잡한 체계를 초래하고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="워싱턴 D.C.의 미국 증권거래위원회(SEC) 본부" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 증권거래위원회(SEC) 본부<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **연방 규제 환경:**
 
@@ -146,6 +152,11 @@ EU는 세계에서 가장 포괄적인 핀테크 규제 패키지를 채택하�
 
 EU는 핀테크의 상이한 차원을 다루는 계층적 규제 구조를 발전시켜 왔다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="유럽연합 집행위원회 본부인 브뤼셀 베를레몽 빌딩" loading="lazy" />
+<figcaption>유럽연합 집행위원회 본부인 브뤼셀 베를레몽 빌딩<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 | 규정/지침 | 초점 | 현황 |
 |-----------|------|------|
 | PSD2 (2015/2366) | 결제 서비스 및 오픈 뱅킹 | 시행 중; PSD3 제안 (2023) |
@@ -172,6 +183,11 @@ EU AI법 (Regulation (EU) 2024/1689)은 여러 핀테크 응용을 강화된 의
 **Satakunnan Markkinapoerssi Oy 대 핀란드 (사건번호 931/13, 대재판부, 2017년 6월 27일):** 법원은 금융 데이터 공개 맥락에서 데이터 보호와 정보의 자유 사이의 균형을 다루어, 오픈 뱅킹 및 금융 데이터 통합에 관련된 원칙을 확립하였다.
 
 **ECHR 제8조와 금융 데이터:** ECHR는 금융 데이터가 제8조에 의해 보호되는 "사생활" 정보에 해당한다고 일관되게 판시해 왔다. 따라서 핀테크 기업의 금융 데이터 처리는 GDPR 및 국내 데이터 보호 법률을 통해 시행되는 협약 요건을 준수해야 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 청사" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 청사<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### PSD2와 오픈 뱅킹
 

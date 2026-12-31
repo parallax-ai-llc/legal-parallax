@@ -4,7 +4,8 @@ name: "消費者契約：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["契約法", "消費者保護", "商法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Kirchenallee_-_Verbraucherzentrale_Hamburg.jpg"
+imageCredit: "Oxfordian Kissuth, <a href=\"https://commons.wikimedia.org/wiki/File:Kirchenallee_-_Verbraucherzentrale_Hamburg.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Consumer_protection"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ lastUpdated: "2026-03-11"
 
 韓国の制度の特徴的な点は、KFTCが指定業種で使用される標準契約条項を事前に審査・承認する権限を有することである。約款の規制に関する法律第19条の2に基づき、KFTCは通信、保険、不動産仲介、マンション管理を含む業種のモデル標準約款を公表している。これらの業種でモデル約款から重大に逸脱する事業者は規制上の監視および是正命令の対象となる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Fair_Trade_Commission_%28South_Korea%29.jpg/1280px-Fair_Trade_Commission_%28South_Korea%29.jpg" alt="韓国公正取引委員会の庁舎" loading="lazy" />
+<figcaption>韓国公正取引委員会は約款規制法に基づき標準約款を審査・承認し、不公正な約款条項の是正を命じることができる。<span class="credit">user:altostratus, <a href="https://commons.wikimedia.org/wiki/File:Fair_Trade_Commission_(South_Korea).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 消費者紛争解決
 
 韓国消費者院（한국소비자원）は消費者紛争調整委員会を運営し、訴訟に代わる低費用の手段を提供している。2024年、同院は約58,000件の消費者苦情を受け付け、約75パーセントを調停または和解により解決した。KFTCが公表する消費者紛争解決基準（소비자분쟁해결기준）は、各種消費者紛争カテゴリーにおける補償の詳細なガイドラインを定めている。
@@ -84,6 +90,11 @@ lastUpdated: "2026-03-11"
 ### 仲裁とクラスアクション放棄
 
 米国消費者契約法の特徴的な点は、紛争前の義務的仲裁条項およびクラスアクション放棄条項の広範な執行可能性である。最高裁判所のAT&T Mobility LLC v. Concepcion, 563 U.S. 333 (2011)およびEpic Systems Corp. v. Lewis, 584 U.S. 497 (2018)の判決を受け、連邦仲裁法（9 U.S.C. Sections 1-16）は仲裁合意を無効とする州法を専占する。この枠組みは、少額消費者請求に対する集団的救済へのアクセスを実質的に排除するとして消費者擁護者から強い批判を受けてきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>合衆国最高裁はAT&amp;T Mobility LLC v. Concepcion判決（2011年）で、消費者契約におけるクラスアクション放棄条項を無効とする州法ルールは連邦仲裁法により専占されると判断した。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 州の消費者保護
 
@@ -136,6 +147,11 @@ EU指令2019/770および2019/771の国内法化を受けて、ドイツはBGB�
 ### CJEU画期的判決
 
 欧州連合司法裁判所は消費者契約法の発展において変革的な役割を果たしてきた：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>欧州連合司法裁判所はOcéano Grupo判決（2000年）以来、各国裁判所に消費者契約条項の不公正性を職権で審査するよう求めてきた。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Océano Grupo Editorial SA v. Roció Murciano Quintero（併合事件C-240/98〜C-244/98、2000年）：** 裁判所は、国内裁判所が職権で契約条項の不公正性を判断し得ると判示し、EU消費者保護の礎石となった職権審査の原則を確立した。
 

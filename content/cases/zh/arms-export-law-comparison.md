@@ -4,7 +4,8 @@ name: "武器出口管制：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["军事法", "国际贸易法", "外交政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/A_Polish_K9_howitzer_fires_an_artillery_round_during_a_live_fire_demonstration.jpg/1280px-A_Polish_K9_howitzer_fires_an_artillery_round_during_a_live_fire_demonstration.jpg"
+imageCredit: "Staff Sgt. Matthew Foster, <a href=\"https://commons.wikimedia.org/wiki/File:A_Polish_K9_howitzer_fires_an_artillery_round_during_a_live_fire_demonstration.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arms_industry"
 lastUpdated: "2026-03-11"
@@ -69,6 +70,11 @@ lastUpdated: "2026-03-11"
 
 **Arms Export Control Act (AECA, 22 U.S.C. Section 2751 et seq.)和ITAR：** AECA授权总统控制国防物品和国防服务的出口和进口。International Traffic in Arms Regulations (ITAR, 22 C.F.R. Parts 120-130)实施AECA，确立United States Munitions List (USML)和由国务院Directorate of Defense Trade Controls (DDTC)管理的许可程序。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="美国国会所在地——华盛顿特区的国会大厦。" loading="lazy" />
+<figcaption>美国国会所在地——华盛顿特区的国会大厦。<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Export Administration Regulations (EAR)：** 商务部Bureau of Industry and Security (BIS)根据Export Control Reform Act of 2018 (ECRA, 50 U.S.C. Section 4811 et seq.)管理两用物项的管制。Commerce Control List (CCL)确定受管制物项和适用的管制原因（国家安全、外交政策、防扩散、反恐）。
 
 ### 国会监督
@@ -93,6 +99,11 @@ AECA第36条要求行政部门在拟议武器销售超过规定门槛时通知�
 ### 法律框架
 
 德国的武器出口管制体系反映了该国对军事出口的历史敏感性及其基本法对和平的宪法承诺（基本法第26条宣布准备侵略战争违宪）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Leopard_2A6_Klietz_2018.jpg/1280px-Leopard_2A6_Klietz_2018.jpg" alt="德国豹2A6主战坦克；豹式坦克的出口长期以来是检验德国严格出口原则的案例。" loading="lazy" />
+<figcaption>德国豹2A6主战坦克；豹式坦克的出口长期以来是检验德国严格出口原则的案例。<span class="credit">Ministerie van Defensie, <a href="https://commons.wikimedia.org/wiki/File:Leopard_2A6_Klietz_2018.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Kriegswaffenkontrollgesetz (KrWaffKontrG——战争武器管制法)：** 该法实施基本法第26条第2款，该条规定战争武器的制造、运输或销售只能经联邦政府许可。该法确立了对Kriegswaffenliste（战争武器清单）所列战争武器的生产、获取、转让和运输的许可要求。
 
@@ -143,6 +154,11 @@ ATT于2013年4月2日由联合国大会通过，2014年12月24日生效，是第
 ECHR在有限但重要的语境中处理了武器出口责任：
 
 **Stichting Mothers of Srebrenica v. Netherlands (Application No. 65542/12, 2013)：** 虽然主要涉及联合国豁免，该案提出了国家因未能阻止武器流入武装冲突方而应承担责任的问题。法院宣布申请不可受理，但通过武器转让的国家共犯这一更广泛问题仍是不断发展的判例法领域。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Luxembourg_Ratifies_the_Arms_Trade_Treaty_2014.jpg/1280px-Luxembourg_Ratifies_the_Arms_Trade_Treaty_2014.jpg" alt="2014年卢森堡向联合国交存《武器贸易条约》批准书。" loading="lazy" />
+<figcaption>2014年卢森堡向联合国交存《武器贸易条约》批准书。<span class="credit">controlarms, <a href="https://commons.wikimedia.org/wiki/File:Luxembourg_Ratifies_the_Arms_Trade_Treaty_2014.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 欧盟成员国的国内法院越来越多地被要求审查武器出口决定。英国上诉法院在Campaign Against Arms Trade v. Secretary of State for International Trade [2019] EWCA Civ 1020案中裁定英国政府在批准武器出口许可之前未能正确评估沙特阿拉伯是否在也门实施了违反国际人道法的行为，其行为属于违法。
 

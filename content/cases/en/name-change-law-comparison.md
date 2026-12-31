@@ -4,7 +4,8 @@ name: "Name Change: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Civil Law", "Family Law", "Identity Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Altes_Standesamt_Schwerin_Fassade_01.jpg"
+imageCredit: "Marlenska, <a href=\"https://commons.wikimedia.org/wiki/File:Altes_Standesamt_Schwerin_Fassade_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Name_change"
 lastUpdated: "2026-03-11"
@@ -154,6 +155,11 @@ The ECHR has developed significant jurisprudence on name change rights as a comp
 
 **A.P., Garçon and Nicot v. France (Application No. 79885/12, Judgment of April 6, 2017):** The Court held that the requirement of sterilization as a condition for legal gender recognition (and associated name change) violated Article 8, establishing that states may not impose irreversible medical procedures as prerequisites for legal gender transition.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### EU Regulation 2016/1191 -- Public Documents
 
 Regulation (EU) 2016/1191 on promoting the free movement of citizens by simplifying requirements for presenting certain public documents, applicable from February 16, 2019, eliminates the requirement for apostille or legalization for certain public documents including name change certificates. The Regulation also provides multilingual standard forms to facilitate cross-border recognition.
@@ -161,6 +167,11 @@ Regulation (EU) 2016/1191 on promoting the free movement of citizens by simplify
 ### CJEU -- Garcia Avello (Case C-148/02, 2003)
 
 The Court of Justice held that Belgium's refusal to allow children with Belgian-Spanish dual nationality to use the Spanish-style double surname violated Article 18 EC (now Article 21 TFEU) on non-discrimination based on nationality. The judgment established that EU citizens have a right to recognition of their name as registered in another EU member state, creating important protections for name portability within the EU.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union on the Kirchberg plateau in Luxembourg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Grunkin-Paul (Case C-353/06, 2008)
 

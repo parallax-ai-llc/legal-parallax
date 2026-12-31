@@ -4,7 +4,8 @@ name: "不可抗力：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["合同法", "国际贸易", "民法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Oroton_Store_Temporarily_Closed_sign_during_the_COVID-19_pandemic_in_Indooroopilly_Shopping_Centre%2C_Australia%2C_March_2020.jpg/1280px-Oroton_Store_Temporarily_Closed_sign_during_the_COVID-19_pandemic_in_Indooroopilly_Shopping_Centre%2C_Australia%2C_March_2020.jpg"
+imageCredit: "Kgbo, <a href=\"https://commons.wikimedia.org/wiki/File:Oroton_Store_Temporarily_Closed_sign_during_the_COVID-19_pandemic_in_Indooroopilly_Shopping_Centre,_Australia,_March_2020.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Force_majeure"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 ### 新冠疫情判例
 
 新冠疫情对韩国的不可抗力原则进行了广泛考验。首尔中央地方法院和其他下级法院审理了大量涉及商业租赁纠纷、活动取消和供应合同不履行的案件。在若干重要判决中，法院认定政府社交距离令和强制停业指令构成不可抗力或依据《民法典》第628条（使用部分不能时的租金减少）的类似减租理由。国会还制定了临时立法，规定在疫情期间进行租金减免调解和房东-租户纠纷解决。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 商业实践
 
@@ -96,6 +102,11 @@ Section 313 BGB在2002年债法现代化（Schuldrechtsmodernisierung）中编�
 ### 新冠疫情的适用
 
 德国法院广泛将Section 313 BGB适用于疫情相关纠纷。联邦最高法院（Bundesgerichtshof）于2022年1月12日作出里程碑式裁决（XII ZR 8/21），认定新冠疫情期间政府下达的停业令构成商业租赁合同的交易基础障碍，承租人有权根据Section 313 BGB主张租金调整。法院建立了一个要求逐案评估的框架，考虑经营中断的程度、承租人对政府财政援助的使用情况以及可归因于关闭令的实际收入损失。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国联邦最高法院(BGH)" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院(BGH)<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 特别立法中的"不可抗力"（Höhere Gewalt）
 

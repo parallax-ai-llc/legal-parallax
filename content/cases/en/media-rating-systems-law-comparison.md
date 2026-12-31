@@ -4,7 +4,8 @@ name: "Media Rating Systems: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Entertainment Law", "Consumer Protection", "Freedom of Expression"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Columbia_City_Cinema_main_hall.jpg/1280px-Columbia_City_Cinema_main_hall.jpg"
+imageCredit: "Joe Mabel, <a href=\"https://commons.wikimedia.org/wiki/File:Columbia_City_Cinema_main_hall.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Content_rating"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ The Constitutional Court of Korea has addressed content classification in severa
 
 **Decision 2006Hun-Ba109 (2008):** The Court upheld the constitutionality of the film rating system, finding that the requirement of pre-distribution classification does not constitute unconstitutional censorship (검열) prohibited by Article 21(2) of the Constitution, provided that the classification body is independent, the process includes procedural safeguards, and judicial review of rating decisions is available.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="Constitutional Court of Korea, Seoul" loading="lazy" />
+<figcaption>Constitutional Court of Korea, Seoul<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Decision 2011Hun-Ka25 (2015):** The Court struck down a provision of the former Juvenile Protection Act that allowed administrative authorities to designate "media harmful to juveniles" without adequate procedural protections, finding it constituted prior restraint in violation of Article 21.
 
 ### Online Content Regulation
@@ -92,6 +98,11 @@ The system is entirely voluntary; there is no legal requirement for films to be 
 
 Germany operates a hybrid model in which industry self-regulatory bodies exercise rating authority under government supervision and within a comprehensive statutory framework.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/FSK-Karte.jpg/1280px-FSK-Karte.jpg" alt="FSK age-rating card shown before films in Germany" loading="lazy" />
+<figcaption>FSK age-rating card shown before films in Germany<span class="credit">Gmhofmann, <a href="https://commons.wikimedia.org/wiki/File:FSK-Karte.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Jugendschutzgesetz (JuSchG, Protection of Young Persons Act):** This federal statute, comprehensively reformed in 2021, establishes the framework for protecting minors from harmful media content. The JuSchG governs the classification of films and video games for retail distribution and establishes the Bundeszentrale für Kinder- und Jugendmedienschutz (BzKJ, previously BPjM) with authority to "index" (place on a list of youth-endangering media) content that is deemed harmful to minors.
 
 **FSK (Freiwillige Selbstkontrolle der Filmwirtschaft):** The FSK, established in 1949, classifies films for theatrical and home video distribution. Despite its name ("voluntary self-control"), FSK classification is effectively mandatory for commercial distribution under the JuSchG. FSK ratings (0, 6, 12, 16, 18) are legally binding when adopted by the relevant Länder authorities.
@@ -127,6 +138,11 @@ PEGI, established in 2003, provides a voluntary age rating system for video game
 ### ECHR Case Law
 
 **Handyside v. United Kingdom (Application No. 5493/72, 1976):** The Court established that Article 10(2) permits restrictions on freedom of expression for the "protection of morals," including the protection of minors. The Court recognized a "margin of appreciation" allowing states to determine the necessity of content restrictions based on their domestic conditions.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights, Strasbourg" loading="lazy" />
+<figcaption>Courtroom of the European Court of Human Rights, Strasbourg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Wingrove v. United Kingdom (Application No. 17419/90, 1996):** The Court upheld the British Board of Film Classification's refusal to certify a short film depicting ecstatic visions of Saint Teresa, finding that the refusal constituted a proportionate restriction on expression for the protection of morals within the state's margin of appreciation.
 

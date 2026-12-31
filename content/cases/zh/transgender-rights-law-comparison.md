@@ -4,7 +4,8 @@ name: "跨性别权利：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["宪法", "人权", "性别认同法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Transgender_Pride_flag.svg/1280px-Transgender_Pride_flag.svg.png"
+imageCredit: "SVG file Dlloyd based on Monica Helms design, <a href=\"https://commons.wikimedia.org/wiki/File:Transgender_Pride_flag.svg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Transgender_rights"
 lastUpdated: "2026-03-11"
@@ -64,6 +65,11 @@ lastUpdated: "2026-03-11"
 
 在其最重要的跨性别权利判决中，最高法院在L.W. v. Skrmetti案中维持了田纳西州禁止对跨性别未成年人使用青春期阻断剂和激素的禁令，认定该法不触发更严格的审查，因为它规范的是医疗程序，而非根据跨性别身份本身进行分类。该判决适用了合理基础审查，认定禁令与该州保护未成年人免受实验性医疗程序伤害的利益之间存在合理关系。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>在L.W. v. Skrmetti(2025)案中支持田纳西州禁止对未成年人提供性别确认治疗的美国最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 州立法
 
 自2021年以来，影响跨性别权利的州立法格局发生了巨大变化：
@@ -98,6 +104,11 @@ lastUpdated: "2026-03-11"
 
 **声明程序：** 法律性别和名字变更通过户籍登记处（Standesamt）的声明完成。无需法院程序、医学评估、诊断或外科手术干预。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="柏林的德国联邦议院大厦(国会大厦)" loading="lazy" />
+<figcaption>通过2024年11月1日生效的《自我决定法》的德国联邦议院。<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **三个月反思期：** 申请人必须在声明生效前至少三个月登记其意图。
 
 **选项：** 可用的性别标记为男性（männlich）、女性（weiblich）、多元（divers）和无条目（keine Angabe）。德国因此承认四种性别标记选项。
@@ -113,6 +124,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院判例法
 
 **Goodwin v. United Kingdom（申请号28957/95，大法庭，2002年）：** 大法庭认定，英国未能法律承认跨性别人士的术后性别违反了第8条和第12条，确立了各国具有提供法律性别承认的积极义务。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>在Goodwin v. United Kingdom(2002)案中要求法律承认性别的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **A.P., Garçon and Nicot v. France（申请号79885/12，2017年）：** 法院认定，法国要求跨性别个体接受绝育或可能导致绝育的医学治疗作为法律性别承认的先决条件违反了第8条。该判决有效地禁止了欧洲委员会成员国的手术和绝育要求。
 

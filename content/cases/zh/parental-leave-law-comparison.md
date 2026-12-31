@@ -4,7 +4,8 @@ name: "育儿假：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["劳动法", "家庭政策", "性别平等"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/President_Joe_Biden_and_former_President_Bill_Clinton_attend_an_event_marking_the_30th_anniversary_of_the_Family_and_Medical_Leave_Act%2C_Thursday%2C_February_2%2C_2023%2C_in_the_East_Room_of_the_White_House.jpg/1280px-thumbnail.jpg"
+imageCredit: "The White House, <a href=\"https://commons.wikimedia.org/wiki/File:President_Joe_Biden_and_former_President_Bill_Clinton_attend_an_event_marking_the_30th_anniversary_of_the_Family_and_Medical_Leave_Act,_Thursday,_February_2,_2023,_in_the_East_Room_of_the_White_House.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Parental_leave"
 lastUpdated: "2026-03-11"
@@ -165,6 +166,11 @@ BEEG第18条规定，从雇员申请育儿假之日（但不早于休假开始�
 
 **Roca Álvarez v. Sesa Start (Case C-104/09, 2010)：** 法院认定，西班牙法律仅向在职母亲授予哺乳假构成性别歧视，因为这固化了男女之间的传统角色分工。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="位于卢森堡的欧盟法院。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **Maïstrellis v. Ypourgos Dikaiosynis (Case C-222/14, 2015)：** 法院认定，以妻子未就业为由拒绝男性公务员享受育儿假构成基于性别的直接歧视。
 
 **Lyreco Belgium v. Rogiers (Case C-588/12, 2014)：** 法院认定，育儿假期间的解雇保护从雇员通知雇主休假意向之日起适用，而非仅从休假开始之日起。
@@ -172,6 +178,11 @@ BEEG第18条规定，从雇员申请育儿假之日（但不早于休假开始�
 ### 欧洲人权法院
 
 欧洲人权法院根据第14条（结合第8条，私人和家庭生活）审理了育儿假歧视案件。在Konstantin Markin v. Russia (Application No. 30078/06，大审判庭2012年3月22日判决)中，法院认定俄罗斯拒绝给予男性军人育儿假而给予女性军人育儿假违反了第14条结合第8条。大审判庭认为，这种差别待遇不能以传统性别角色或军事服务的特殊性质为由得到正当化。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 国际劳工组织标准
 

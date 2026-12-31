@@ -4,7 +4,8 @@ name: "Drug Possession: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Drug Policy", "Public Health Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Cannabis_sativa_plant_%284%29.JPG/1280px-Cannabis_sativa_plant_%284%29.JPG"
+imageCredit: "Chmee2, <a href=\"https://commons.wikimedia.org/wiki/File:Cannabis_sativa_plant_(4).JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Drug_possession"
 lastUpdated: "2026-03-11"
@@ -99,6 +100,11 @@ The most distinctive feature of U.S. drug possession law is the acute tension be
 
 **United States v. Booker, 543 U.S. 220 (2005):** While primarily a sentencing case, Booker rendered the Federal Sentencing Guidelines advisory rather than mandatory, giving judges greater discretion in drug possession sentencing. This decision particularly affected drug cases by allowing departures from guideline ranges based on individual circumstances.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="The U.S. Supreme Court, which held in Gonzales v. Raich (2005) that Congress may ban home-grown medical marijuana" loading="lazy" />
+<figcaption>The U.S. Supreme Court, which held in Gonzales v. Raich (2005) that Congress may ban home-grown medical marijuana<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Sentencing Reform Trends
 
 The U.S. Sentencing Commission published proposed 2026 amendments to the Federal Sentencing Guidelines in December 2025, continuing a multi-year trend toward recalibrating drug offense sentences. Drug courts, which divert non-violent drug possession offenders into supervised treatment programs, operate in all 50 states and have demonstrated reduced recidivism rates compared to traditional incarceration.
@@ -166,6 +172,11 @@ Section 35 BtMG provides a pathway for drug-dependent offenders to substitute im
 
 **BVerfG 2 BvL 8/22 (2023):** The Federal Constitutional Court declared judicial referrals regarding the constitutionality of cannabis criminalization inadmissible, declining to revisit the 1994 Cannabis Decision on procedural grounds while the legislative process for the Cannabis Act was already underway.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20200909091131.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20200909091131.jpg" alt="The Federal Constitutional Court, whose 1994 cannabis decision required prosecutors to drop cases involving small amounts for personal use" loading="lazy" />
+<figcaption>The Federal Constitutional Court, whose 1994 cannabis decision required prosecutors to drop cases involving small amounts for personal use<span class="credit">DrHackbert, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20200909091131.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### EU Framework Decision 2004/757/JHA
@@ -201,6 +212,11 @@ The European Court of Human Rights has addressed drug possession tangentially th
 **Article 5 (Right to liberty):** Pre-trial detention for minor drug possession offenses must comply with the proportionality requirements of Article 5. Extended detention for simple possession without adequate judicial review may constitute an arbitrary deprivation of liberty.
 
 **Article 14 (Prohibition of discrimination):** Discriminatory enforcement of drug possession laws -- targeting specific ethnic, racial, or social groups for disproportionate prosecution -- could engage Article 14 in conjunction with other Convention rights.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Diversity of Member State Approaches
 

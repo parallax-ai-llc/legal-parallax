@@ -4,7 +4,8 @@ name: "상계: 국가 간 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "채권법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Microcosm_of_London_Plate_022_-_Court_of_Chancery%2C_Lincoln%27s_Inn_Hall_edited.jpg"
+imageCredit: "Thomas Rowlandson (1756–1827) and Augustus Charles Pugin (1762–1832) (after) John…, <a href=\"https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_022_-_Court_of_Chancery,_Lincoln%27s_Inn_Hall_edited.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Set-off_(law)"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 한국 상계법은 민법 제492조부터 제499조에 성문화되어 있으며, 독일 BGB로부터 계수된 체계적 접근을 반영한다. 상계는 단독행위로 분류된다 -- 일방의 의사표시만을 요하며 상대방의 동의를 요하지 않는다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원. 상계는 민법 제492조부터 제499조까지가 규율한다." loading="lazy" />
+<figcaption>서울 서초동의 대법원. 상계는 민법 제492조부터 제499조까지가 규율한다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 상계의 요건 (제492조)
 
@@ -79,6 +85,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 미국 상계법은 대륙법 체계보다 더 파편화되어 있으며, 보통법, 형평법, 통일상법전, 파산법, 연방 은행 규정 등 다수의 법원(法源)에서 도출된다. 용어 자체도 다양하다: "상계"(set-off 또는 setoff)는 일반적으로 당사자 간 채무의 상호 상쇄를 지칭하며, "상환 청구"(recoupment)는 동일 거래에서 발생한 피고의 채권에 의해 원고의 청구를 감축하는 것을 지칭한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사. Citizens Bank of Maryland v. Strumpf(1995)는 파산 절차에서 은행이 상계권 보전을 위해 계좌를 동결한 문제를 다루었다." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사. Citizens Bank of Maryland v. Strumpf(1995)는 파산 절차에서 은행이 상계권 보전을 위해 계좌를 동결한 문제를 다루었다.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 법적 상계
 
@@ -129,6 +140,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 독일의 상계(Aufrechnung)는 BGB 제387조부터 제396조에 성문화되어 있으며, 비교법에서 가장 체계적으로 발전된 상계 제도 중 하나이다. 상계는 형성권(Gestaltungsrecht) -- 당사자 간 법률관계를 일방적으로 변경할 수 있는 권리 -- 으로 분류된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(BGH). BGB 제387조~제396조의 상계(Aufrechnung)는 의사표시로 효력이 발생하며 이 법원의 판례로 구체화되었다." loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH). BGB 제387조~제396조의 상계(Aufrechnung)는 의사표시로 효력이 발생하며 이 법원의 판례로 구체화되었다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 요건 (BGB § 387)
 

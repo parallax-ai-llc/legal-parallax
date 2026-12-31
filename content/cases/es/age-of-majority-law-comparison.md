@@ -4,7 +4,8 @@ name: "Mayoría de Edad: Análisis Jurídico Comparado Interjurisdiccional"
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Derecho Constitucional", "Derechos Civiles", "Derecho de Menores"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Korean_ballots_box.jpg/1280px-Korean_ballots_box.jpg"
+imageCredit: "revi, <a href=\"https://commons.wikimedia.org/wiki/File:Korean_ballots_box.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/kr/deed.en\">CC BY 2.0 kr</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Age_of_majority"
 lastUpdated: "2026-03-11"
@@ -64,6 +65,11 @@ El Tribunal Constitucional de Corea (헌법재판소) ha considerado las clasifi
 
 Estados Unidos carece de una mayoría de edad única y uniforme. La 26a Enmienda a la Constitución, ratificada el 1 de julio de 1971, establece que el derecho de voto no será denegado a los ciudadanos de dieciocho años de edad o mayores, creando efectivamente un piso constitucional para la mayoría política. Sin embargo, los estados individuales retienen el poder de definir la mayoría de edad para propósitos civiles bajo la reserva de poderes de la Décima Enmienda.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Notes_Related_to_Certification_of_the_26th_Amendment_to_the_U.S._Constitution_-_DPLA_-_14f12088e06a08180ab0a12ce01052c7_%28page_1%29.jpg/1280px-Notes_Related_to_Certification_of_the_26th_Amendment_to_the_U.S._Constitution_-_DPLA_-_14f12088e06a08180ab0a12ce01052c7_%28page_1%29.jpg" alt="Notas del Archivo Nacional sobre la certificación de la Vigesimosexta Enmienda (1971), que rebajó la edad de voto en EE. UU. a 18 años." loading="lazy" />
+<figcaption>Notas del Archivo Nacional sobre la certificación de la Vigesimosexta Enmienda (1971), que rebajó la edad de voto en EE. UU. a 18 años.<span class="credit">Office of the President (U.S. National Archives), <a href="https://commons.wikimedia.org/wiki/File:Notes_Related_to_Certification_of_the_26th_Amendment_to_the_U.S._Constitution_-_DPLA_-_14f12088e06a08180ab0a12ce01052c7_(page_1).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Variación Estatal:** La mayoría de los estados establecen la mayoría de edad general en 18, pero Alabama y Nebraska la establecen en 19, y Mississippi en 21. Estas variaciones afectan principalmente la capacidad contractual, el derecho a demandar en nombre propio y la terminación de las obligaciones de manutención parental.
 
 ### Umbrales de Edad por Dominio
@@ -97,6 +103,11 @@ La Corte Suprema ha abordado las clasificaciones basadas en la edad bajo la Clá
 
 La mayoría de edad (Volljährigkeit) en Alemania se establece en 18 bajo la Section 2 del Bürgerliches Gesetzbuch (BGB). Este umbral se redujo de 21 a 18 mediante la Ley sobre la Revisión de la Mayoría de Edad (Gesetz zur Neuregelung des Volljährigkeitsalters), que entró en vigor el 1 de enero de 1975. Al alcanzar la mayoría, una persona adquiere plena capacidad jurídica (volle Geschäftsfähigkeit) bajo la BGB Section 104 y el derecho a celebrar contratos, administrar su propiedad y emprender acciones legales sin representante legal.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="El salón de plenos del Bundestag alemán en el edificio del Reichstag." loading="lazy" />
+<figcaption>El salón de plenos del Bundestag alemán en el edificio del Reichstag.<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### Sistema de Capacidad Graduada
 
 La ley alemana establece un sofisticado sistema graduado de capacidad jurídica:
@@ -122,6 +133,11 @@ La Ley para Combatir el Matrimonio Infantil (Gesetz zur Bekämpfung von Kindereh
 ### Convención de las Naciones Unidas sobre los Derechos del Niño
 
 La CDN, adoptada por la Asamblea General de la ONU el 20 de noviembre de 1989, define al niño como "todo ser humano menor de dieciocho años de edad, salvo que en virtud de la ley que le sea aplicable haya alcanzado antes la mayoría de edad" (Artículo 1). Todos los Estados miembros de la UE y del Consejo de Europa excepto Estados Unidos han ratificado la CDN. La Convención establece derechos incluyendo el principio del interés superior del niño (Artículo 3), el derecho a ser escuchado (Artículo 12) y la protección contra la explotación económica (Artículo 32).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="La sala de audiencias del Tribunal Europeo de Derechos Humanos en Estrasburgo." loading="lazy" />
+<figcaption>La sala de audiencias del Tribunal Europeo de Derechos Humanos en Estrasburgo.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### Tribunal Europeo de Derechos Humanos
 

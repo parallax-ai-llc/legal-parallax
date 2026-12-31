@@ -4,7 +4,8 @@ name: "성년 연령: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["헌법", "시민권", "청소년법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Korean_ballots_box.jpg/1280px-Korean_ballots_box.jpg"
+imageCredit: "revi, <a href=\"https://commons.wikimedia.org/wiki/File:Korean_ballots_box.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/kr/deed.en\">CC BY 2.0 kr</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Age_of_majority"
 lastUpdated: "2026-03-11"
@@ -64,6 +65,11 @@ lastUpdated: "2026-03-11"
 
 미국은 단일하고 통일된 성년 연령이 없다. 1971년 7월 1일 비준된 수정헌법 제26조는 18세 이상 시민의 투표권이 부인될 수 없음을 확립하여, 정치적 성년에 대한 헌법적 최저선을 사실상 만든다. 그러나 개별 주는 수정헌법 제10조의 권한 유보에 따라 민사 목적의 성년 연령을 정의할 권한을 보유한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Notes_Related_to_Certification_of_the_26th_Amendment_to_the_U.S._Constitution_-_DPLA_-_14f12088e06a08180ab0a12ce01052c7_%28page_1%29.jpg/1280px-Notes_Related_to_Certification_of_the_26th_Amendment_to_the_U.S._Constitution_-_DPLA_-_14f12088e06a08180ab0a12ce01052c7_%28page_1%29.jpg" alt="미국의 선거권 연령을 18세로 낮춘 수정헌법 제26조(1971) 인증 관련 국립문서보관소 기록." loading="lazy" />
+<figcaption>미국의 선거권 연령을 18세로 낮춘 수정헌법 제26조(1971) 인증 관련 국립문서보관소 기록.<span class="credit">Office of the President (U.S. National Archives), <a href="https://commons.wikimedia.org/wiki/File:Notes_Related_to_Certification_of_the_26th_Amendment_to_the_U.S._Constitution_-_DPLA_-_14f12088e06a08180ab0a12ce01052c7_(page_1).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **주별 차이:** 대부분의 주는 일반 성년 연령을 18세로 설정하지만, Alabama와 Nebraska는 19세, Mississippi는 21세로 설정한다. 이러한 차이는 주로 계약 능력, 자기 명의 소송권, 부모 부양 의무 종료에 영향을 미친다.
 
 ### 영역별 연령 문턱
@@ -97,6 +103,11 @@ lastUpdated: "2026-03-11"
 
 독일의 성년 연령(Volljahrigkeit)은 BGB 제2조에 따라 18세로 설정된다. 이 문턱은 1975년 1월 1일 시행된 성년 연령 재조정법(Gesetz zur Neuregelung des Volljahrigkeitsalters)에 의해 21세에서 18세로 인하되었다. 성년에 달하면 BGB 제104조에 따라 완전한 법적 능력(volle Geschaftsfahigkeit)을 취득하여, 법정대리인 없이 계약 체결, 재산 관리, 법적 절차를 수행할 수 있는 권리를 가진다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="라이히스탁 건물 안 독일 연방의회 본회의장." loading="lazy" />
+<figcaption>라이히스탁 건물 안 독일 연방의회 본회의장.<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 단계적 능력 제도
 
 독일법은 정교한 단계적 법적 능력 제도를 확립한다:
@@ -122,6 +133,11 @@ lastUpdated: "2026-03-11"
 ### 유엔아동권리협약
 
 1989년 11월 20일 유엔총회에서 채택된 UNCRC는 아동을 "해당 아동에게 적용되는 법에 따라 성년에 달하는 경우가 더 이른 경우를 제외하고 18세 미만의 모든 인간"으로 정의한다(Article 1). 미국을 제외한 모든 EU 회원국과 유럽평의회 회원국이 UNCRC를 비준했다. 이 협약은 아동의 최선의 이익 원칙(Article 3), 의견이 청취될 권리(Article 12), 경제적 착취로부터의 보호(Article 32)를 포함한 권리를 확립한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 법정." loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 유럽인권재판소
 

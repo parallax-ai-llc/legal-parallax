@@ -4,7 +4,8 @@ name: "儿童在线隐私：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["科技法", "隐私法", "儿童保护"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Federal_Trade_Commission_Building_3.jpg/1280px-Federal_Trade_Commission_Building_3.jpg"
+imageCredit: "Kurt Kaiser, <a href=\"https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_3.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Children%27s_Online_Privacy_Protection_Act"
 lastUpdated: "2026-03-11"
@@ -50,11 +51,21 @@ lastUpdated: "2026-03-11"
 
 韩国在青少年数字保护方面的历史做法在很大程度上受到游戏监管的影响。现已废除的"宵禁法"（灰姑娘法，2011-2021）禁止16岁以下未成年人在午夜至早上6点之间访问在线游戏。其废除反映了向父母选择模式的转变，《游戏产业促进法》现在提供了基于父母同意的"选择性保护制度"（선택적 보호제도）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/2020-03-08_10.25.33_PC_bang_in_South_Korea.jpg/1280px-2020-03-08_10.25.33_PC_bang_in_South_Korea.jpg" alt="韩国网吧（PC房）内部" loading="lazy" />
+<figcaption>韩国的青少年网络保护政策长期受游戏监管影响，例如禁止16岁以下者在午夜至早上6点玩网络游戏的“关机制度”（2011-2021年）。<span class="credit">MatthieuRicard, <a href="https://commons.wikimedia.org/wiki/File:2020-03-08_10.25.33_PC_bang_in_South_Korea.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 法律框架
 
 美国通过COPPA开创了儿童在线隐私保护，并最近通过KOSA扩展了保护范围。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/1280px-US_Capitol_west_side.JPG" alt="华盛顿特区美国国会大厦西立面" loading="lazy" />
+<figcaption>国会于1998年制定《儿童在线隐私保护法》（COPPA），要求在收集13岁以下儿童信息前取得可核实的家长同意。<span class="credit">Martin Falbisoner, <a href="https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **《儿童在线隐私保护法》（COPPA，15 U.S.C. Sections 6501-6506，1998）：**COPPA适用于面向13岁以下儿童的商业网站和在线服务运营商，或实际知道正在收集13岁以下儿童个人信息的运营商。FTC通过COPPA规则（16 C.F.R. Part 312）执行COPPA。
 
@@ -126,9 +137,19 @@ KOSA于2024年签署成为法律，是自COPPA以来儿童在线保护最重大�
 
 第8条规定，在直接向儿童提供信息社会服务的情况下，基于同意的处理只有在儿童年满16岁（或成员国设定的较低年龄，但不得低于13岁）时才合法。在儿童低于适用年龄的情况下，处理仅在获得父母监护人的同意或授权时才合法。控制者必须考虑可用技术，作出合理努力以验证父母同意。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="斯特拉斯堡欧洲议会半圆形会议厅" loading="lazy" />
+<figcaption>GDPR 第8条将数字同意年龄默认设定为16岁，成员国可将其降低，但不得低于13岁。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 《数字服务法》——未成年人保护
 
 **第28条（未成年人保护）：**可供未成年人访问的在线平台必须采取适当且成比例的措施，确保未成年人享有高水平的隐私、安全和安保。在平台合理确信接收者为未成年人的情况下，不得基于使用未成年用户个人数据的画像来呈现广告。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧盟委员会总部所在的布鲁塞尔贝尔莱蒙大楼" loading="lazy" />
+<figcaption>根据《数字服务法》第28条，禁止向未成年人投放基于画像的广告；超大型平台由欧盟委员会监管。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **第34-35条（超大型在线平台风险评估）：**超大型在线平台必须评估其设计、运作和使用所产生的系统性风险，包括对儿童身心健康的风险。它们必须实施合理、成比例和有效的缓解措施。
 
@@ -143,6 +164,11 @@ BIK+战略于2022年5月通过，更新了欧盟在儿童数字权利方面的�
 ### 欧洲人权法院
 
 **K.U. v. Finland（Application No. 2872/02，2008年12月2日判决）：**法院认定违反了第8条，因为芬兰法律不允许识别在互联网交友网站上发布关于一名12岁男孩的性广告的人。该判决确立了国家根据第8条有积极义务提供识别在线侵害儿童犯罪行为人的有效机制，即使这需要限制互联网用户的匿名性。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡法院在 K.U. v. Finland（2008年）案中认定，第8条要求国家具备识别网上针对儿童者的有效法律手段。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Buturugă v. Romania（Application No. 56867/15，2020年2月11日判决）：**法院处理了影响未成年人的在线暴力问题，认定违反了第8条，因为国内当局未能充分调查针对儿童的网络欺凌。该判决加强了国家保护儿童数字隐私和安全的积极义务。
 

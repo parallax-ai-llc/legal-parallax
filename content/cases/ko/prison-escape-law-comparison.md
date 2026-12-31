@@ -4,7 +4,8 @@ name: "탈옥: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["형법", "교정법", "인권"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Alcatraz_aerial.jpg/1280px-Alcatraz_aerial.jpg"
+imageCredit: "druchoy, <a href=\"https://commons.wikimedia.org/wiki/File:Alcatraz_aerial.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prison_escape"
 lastUpdated: "2026-03-11"
@@ -89,6 +90,11 @@ lastUpdated: "2026-03-11"
 
 **United States v. Bailey, 444 U.S. 394 (1980):** 탈옥 항변에 관한 대법원의 주도적 판례이다. 1976년 8월 26일 4명의 연방 수감자가 D.C. 교도소에서 창문 격자를 제거하고 매듭 지은 침대 시트를 타고 내려와 탈출하여 1개월에서 3개월 반 동안 도주하였다. 피고인들은 열악한 교도소 환경(화재, 폭력, 위협)을 이유로 강박 및 긴급피난 항변을 제기하였다. 대법원은 다음과 같이 판시하였다: (1) "도주"는 허가 없이 구금으로부터 이탈하는 것을 의미하며, 구금 회피의 구체적 의도를 증명하지 않고도 인식의 증명으로 유죄 판결에 충분하다; (2) 유효한 강박 또는 긴급피난 항변은 피고인이 도주에 대한 합리적인 법적 대안이 없었음을 입증하고 주장된 강제가 그 효력을 잃은 후 가능한 한 빨리 자수하거나 구금에 복귀하기 위한 선의의 노력을 했음을 입증해야 한다. 이 엄격한 기준은 후속 연방 및 주 사건에서 도주 항변을 제한하기 위해 일관되게 적용되어 왔다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="United States v. Bailey(1980)에서 도주죄에 대한 긴급피난 항변을 정리한 미국 연방대법원." loading="lazy" />
+<figcaption>United States v. Bailey(1980)에서 도주죄에 대한 긴급피난 항변을 정리한 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Lovecamp v. State of California (1974):** 캘리포니아 항소 법원은 다른 수감자에 의한 반복적인 성폭행 후 도주한 두 수감자의 사건에서 긴급피난 항변을 인정하여, 탈주자들이 내부 구제 수단을 소진하였고 도주 직후 자발적으로 자수하였음을 인정하였다. 이 사건은 강박을 항변으로 허용하는 좁은 예외를 확립하였으나, 미국 대법원이 이후 Bailey에서 이를 제한하였다.
 
 ### 양형 지침
@@ -144,6 +150,11 @@ lastUpdated: "2026-03-11"
 ### 유럽인권협약
 
 ECHR는 탈옥을 형사 범죄로 직접 다루지 않으며, 이를 개별 회원국에 위임한다. 그러나 여러 협약 조항이 수감자의 권리와 탈주 방지 및 대응에 있어 국가의 의무를 규율하는 체계를 만든다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **제2조 -- 생명권:** 국가는 구금 중인 사람의 생명을 보호할 적극적 의무를 진다. 이는 탈옥과 관련된 상황에도 적용된다:
 - 탈주 방지를 위한 치명적 무력 사용은 합법적 체포를 위해 "절대적으로 필요한" 경우에만 무력을 허용하는 제2조 제2항의 엄격한 비례성 심사를 충족해야 한다

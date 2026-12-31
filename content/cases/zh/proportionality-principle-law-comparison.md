@@ -4,7 +4,8 @@ name: "比例原则：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "宪法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Statua_Iustitiae.jpg"
+imageCredit: "Deval Kulshrestha, <a href=\"https://commons.wikimedia.org/wiki/File:Statua_Iustitiae.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Proportionality_(law)"
 lastUpdated: "2026-03-16"
@@ -50,6 +51,11 @@ lastUpdated: "2026-03-16"
 
 **宪法裁判所89Hun-Ka95号裁定（1990年）：** 法院早期适用比例原则，宣告《国家安全法》中将赞扬或同情反国家组织定为犯罪的条款违宪，认定该条款过于宽泛，未通过最小侵害性检验。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="位于首尔斋洞的韩国宪法法院。" loading="lazy" />
+<figcaption>位于首尔斋洞的韩国宪法法院。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **宪法裁判所2002Hun-Ma518号裁定（2004年）：** 法院宣告选举期间禁止上门拉票的规定违宪，适用四步检验认定全面禁止未通过最小侵害性要求，因为存在限制更小的替代方案（时间/地点/方式限制）即可实现立法目的。
 
 **宪法裁判所2009Hun-Ma256号裁定（2012年）（互联网实名制）：** 法院宣告强制性互联网实名认证制度违宪，认为虽然减少网络诽谤的目的合法，但对匿名表达的全面限制因存在限制更小的替代手段而未通过比例原则检验，且对言论自由的寒蝉效应超过了减少诽谤的有限收益。
@@ -65,6 +71,11 @@ lastUpdated: "2026-03-16"
 ### 分层审查制度
 
 与比例原则方法不同，美国采用分类化的司法审查制度：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="位于华盛顿特区的美国联邦最高法院大楼。" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦最高法院大楼。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **严格审查：** 适用于政府行为侵犯基本权利（言论、宗教、投票、州际旅行）或采用可疑分类（种族、国籍、外国人身份）的情形。政府须证明该措施服务于急迫的政府利益且系为实现该利益而窄化裁量。严格审查被描述为"理论上严格，事实上致命"，尽管法院偶尔在该标准下维持了措施的效力（Grutter v. Bollinger, 539 U.S. 306 (2003)；Korematsu v. United States, 323 U.S. 214 (1944)，后者现已失去信誉）。
 
@@ -110,6 +121,11 @@ lastUpdated: "2026-03-16"
 
 **药房案（BVerfGE 7, 377, 1958）：** 比例原则的奠基性案例。法院宣告一项限制新药房开设的巴伐利亚法律违宪，认定对职业自由（基本法第12条）的限制未通过比例原则检验。法院发展了职业自由的阶梯理论（Stufentheorie），区分了对执业方式的规制（最低审查强度）、主观准入要求（中间审查强度）和客观准入要求（最高审查强度）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院。<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **吕特案（BVerfGE 7, 198, 1958）：** 虽然主要是一个言论自由案件，确立了客观价值秩序（objektive Wertordnung），但吕特案在评估民事法院的禁令是否不成比例地限制了言论自由时运用了比例原则推理。
 
 **大麻案（BVerfGE 90, 145, 1994）：** 法院维持了持有大麻行为的刑事化，但裁定对个人少量持有的追诉将违反比例原则，要求检察官对小量持有行使不起诉裁量权（Einstellung）。该判决展示了比例原则产生介于完全无效化之间的细致结果的能力。
@@ -135,6 +151,11 @@ ECHR的限定性权利（第8至11条）遵循三部分检验：
 2. **合法目的：** 干涉须追求列举的目的之一（如国家安全、公共安全、保护健康或道德、保护他人权利）。
 3. **在民主社会中必要：** 干涉须符合"紧迫的社会需要"且与所追求的合法目的成比例。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 裁量余地
 
 裁量余地原则首次在Handyside v. United Kingdom (Application No. 5493/72, 1976)中阐述，赋予各成员国在判定干涉是否"在民主社会中必要"方面不同程度的自由裁量权：
@@ -155,6 +176,11 @@ ECHR的限定性权利（第8至11条）遵循三部分检验：
 ### 欧盟法比例原则
 
 欧盟法在多个语境中适用比例原则：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="位于卢森堡的欧盟法院。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **《欧盟基本权利宪章》第52条第1款：** "对本宪章所承认的权利和自由行使的任何限制须由法律规定并尊重这些权利和自由的本质。在符合比例原则的前提下，限制仅在必要且确实符合联盟所承认的公共利益目标或保护他人权利和自由的需要时方可施加。"
 

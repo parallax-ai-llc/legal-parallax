@@ -4,7 +4,8 @@ name: "Mergers and Acquisitions: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Corporate Law", "Securities Regulation", "Competition Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/NYSE127.jpg/1280px-NYSE127.jpg"
+imageCredit: "Ryan Lawler, <a href=\"https://commons.wikimedia.org/wiki/File:NYSE127.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mergers_and_acquisitions"
 lastUpdated: "2026-03-11"
@@ -50,6 +51,11 @@ The Financial Investment Services and Capital Markets Act requires any person ac
 
 The Korea Fair Trade Commission reviews mergers where combined assets or turnover exceed 300 billion KRW and at least one party has assets or turnover exceeding 30 billion KRW. The KFTC applies a substantive test of whether the merger would substantially lessen competition (경쟁을 실질적으로 제한하는 기업결합). Review periods are 30 days (Phase I), extendable to 90 days (Phase II) for complex cases.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="Korea Fair Trade Commission, which reviews mergers under the Fair Trade Act" loading="lazy" />
+<figcaption>Korea Fair Trade Commission, which reviews mergers under the Fair Trade Act<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Chaebol-Specific Restrictions
 
 Large business groups designated by the KFTC face enhanced M&A scrutiny. Intra-group mergers involving chaebol affiliates are subject to heightened disclosure requirements and fairness review to protect minority shareholders from value-extractive transactions designed to benefit the controlling family.
@@ -63,6 +69,11 @@ American M&A law reflects the interplay between permissive state corporate law a
 ### Delaware Fiduciary Duties in M&A
 
 **Revlon, Inc. v. MacAndrews & Forbes Holdings, Inc., 506 A.2d 173 (Del. 1986):** When a board decides to sell the company, its fiduciary duty shifts from preservation of the corporate entity to maximization of the sale price for shareholders. The board becomes an "auctioneer" with an obligation to seek the best available price.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/DelCourtChancery2022.jpg/1280px-DelCourtChancery2022.jpg" alt="Delaware Court of Chancery, Wilmington, the leading forum for M&amp;A fiduciary-duty cases" loading="lazy" />
+<figcaption>Delaware Court of Chancery, Wilmington, the leading forum for M&amp;A fiduciary-duty cases<span class="credit">Nolabob, <a href="https://commons.wikimedia.org/wiki/File:DelCourtChancery2022.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Weinberger v. UOP, Inc., 457 A.2d 701 (Del. 1983):** Established the entire fairness standard for evaluating interested mergers (cash-out mergers by controlling shareholders), requiring fair dealing and fair price.
 
@@ -98,6 +109,11 @@ The WpÜG, enacted in 2002, regulates public takeover bids for listed companies:
 
 The Bundeskartellamt reviews mergers where combined global turnover exceeds EUR 500 million, one party's German turnover exceeds EUR 50 million, and another party's German turnover exceeds EUR 17.5 million. The 10th Amendment to the GWB (2021) introduced a transaction value threshold of EUR 400 million for mergers involving parties with significant German operations, addressing acquisitions of high-value companies with low turnover (killer acquisitions).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Bundeskartellamt_Rheinseite%2C_Bonn.jpg/1280px-Bundeskartellamt_Rheinseite%2C_Bonn.jpg" alt="Bundeskartellamt (Federal Cartel Office), Bonn" loading="lazy" />
+<figcaption>Bundeskartellamt (Federal Cartel Office), Bonn<span class="credit">Atelier Ralf Majewska, <a href="https://commons.wikimedia.org/wiki/File:Bundeskartellamt_Rheinseite,_Bonn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### National Security Screening
 
 The Foreign Trade and Payments Act (Außenwirtschaftsgesetz, AWG) Section 55, as amended in 2020, empowers the Federal Ministry for Economic Affairs to review and prohibit foreign acquisitions of German companies in critical sectors. The screening threshold was lowered to 10% voting rights for companies in sensitive sectors (defense, critical infrastructure, media, healthcare).
@@ -107,6 +123,11 @@ The Foreign Trade and Payments Act (Außenwirtschaftsgesetz, AWG) Section 55, as
 ### EU Merger Regulation (139/2004)
 
 The EU Merger Regulation grants the European Commission exclusive jurisdiction over concentrations with a Community dimension (combined worldwide turnover > EUR 5 billion and EU-wide turnover of each of at least two parties > EUR 250 million, with exceptions). The Commission applies the "significant impediment to effective competition" (SIEC) test, which replaced the dominance test in 2004.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="Berlaymont building, headquarters of the European Commission, Brussels" loading="lazy" />
+<figcaption>Berlaymont building, headquarters of the European Commission, Brussels<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Notable Decisions:** The Commission prohibited the Siemens/Alstom rail merger (2019) and the Illumina/GRAIL acquisition (2022), while conditionally approving the Microsoft/Activision Blizzard acquisition (2023) with behavioral remedies. The Illumina/GRAIL case established that the Commission can review mergers below the turnover thresholds through Article 22 referrals from member states.
 

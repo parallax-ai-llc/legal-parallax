@@ -4,7 +4,8 @@ name: "遠隔医療：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "医療法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Werbehinweis_E-Rezept_20240117_114430.jpg/1280px-Werbehinweis_E-Rezept_20240117_114430.jpg"
+imageCredit: "PantheraLeo1359531, <a href=\"https://commons.wikimedia.org/wiki/File:Werbehinweis_E-Rezept_20240117_114430.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Telemedicine"
 lastUpdated: "2026-03-16"
@@ -170,6 +171,11 @@ lastUpdated: "2026-03-16"
 ECHRは遠隔医療を直接扱っていないが、遠隔医療サービスの提供に関連する権利を確立している：
 
 **第2条（生命に対する権利）：** 国家に対しテレメディスンの文脈を含め患者の生命を保護する規制枠組みを整備する積極的義務を課す。国家が遠隔医療を適切に規制せず、予防可能な死亡をもたらした場合、**Lopes de Sousa Fernandes v. Portugal**（Application No. 56080/13、大法廷、2017年12月19日）において確立されたとおり第2条の義務に抵触し得る。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="ストラスブールの欧州人権裁判所の建物" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の建物<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第3条（非人道的または品位を傷つける取扱いの禁止）：** 遠隔医療に対する不合理な制限を通じた必要な医療へのアクセスの拒否は、患者の苦痛が十分な水準に達する場合、第3条に抵触し得る。**D. v. United Kingdom**（Application No. 30240/96、1997年5月2日）において、裁判所は医療の拒否が非人道的取扱いを構成し得ることを認めた。
 

@@ -4,7 +4,8 @@ name: "提单：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "海事与运输法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/CARRIER_PIGEON_bill_of_lading%2C_%28clipper_ship%29_1853.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "Printers, <a href=\"https://commons.wikimedia.org/wiki/File:CARRIER_PIGEON_bill_of_lading,_(clipper_ship)_1853.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bill_of_lading"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 韩国的提单制度规定在《商法典》（상법）第五编海上商事（해상）中，经2007年重大修订以实现韩国海商法的现代化并与Hague-Visby Rules接轨。韩国批准了Hague-Visby Rules（1968年议定书），使该公约与国内法规定同时适用。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Busan_Container_Terminal_2006.jpg/1280px-Busan_Container_Terminal_2006.jpg" alt="釜山港集装箱码头" loading="lazy" />
+<figcaption>韩国最大港口釜山港的集装箱码头。海上货物运输和提单由《商法》调整。<span class="credit">Niels Johannes, <a href="https://commons.wikimedia.org/wiki/File:Busan_Container_Terminal_2006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **海上货物运输（第787-851条）：** 《商法典》对承运人施加适航义务（第794条，감항능력주의의무），要求承运人在航次开始前和开始时尽合理注意使船舶适航、适当配备船员、装备和供应船舶，并使货舱及船舶其他部分适宜且安全地接收、运输和保管货物。这一义务与Hague-Visby Rules第III条第(1)款一致。
 
@@ -96,6 +102,11 @@ lastUpdated: "2026-03-16"
 
 Pomerene Act (49 U.S.C. §§ 80101-80116)规制提单的权利凭证方面。可转让提单是指载明货物交指定人的指示（§ 80103）的提单。可转让提单可通过背书和交付转让，将转让人的全部权利转移给持有人（§ 80104）。承运人未经缴回未清偿的可转让提单即交付货物的，须对提单经合法转让的任何人承担责任（§ 80110）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Bill_of_lading%2C_steamer_Benton%2C_St._Louis%2C_July_28%2C_1890.jpg/1280px-Bill_of_lading%2C_steamer_Benton%2C_St._Louis%2C_July_28%2C_1890.jpg" alt="1890年圣路易斯“本顿号”轮船的提单" loading="lazy" />
+<figcaption>1890年在圣路易斯为“本顿号”轮船签发的提单，此类物权凭证后来受1916年《波默林提单法》调整。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Bill_of_lading,_steamer_Benton,_St._Louis,_July_28,_1890.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 美国的电子提单
 
 美国尚未制定关于电子提单的具体联邦立法。然而，已由49个州采纳的《统一电子交易法》（UETA）和联邦E-SIGN Act (15 U.S.C. §§ 7001-7031)为电子记录和签名提供了一般性框架。BOLERO、essDOCS和TradeLens（2022年停止运营）等行业平台通过合同规则手册和登记系统促进了电子提单的使用。
@@ -105,6 +116,11 @@ Pomerene Act (49 U.S.C. §§ 80101-80116)规制提单的权利凭证方面。可
 ### 法律框架
 
 德国通过2013年Seehandelsrechtsreform（海商法改革法）对其海商法进行了根本性改革，以HGB第476至619条的现代化规定取代了HGB第四编的陈旧条文。该改革借鉴了Rotterdam Rules框架，尽管德国尚未批准Rotterdam Rules，但由此建立了比德国已批准的Hague-Visby Rules更为现代的国内制度。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Container_Terminal_Burchardkai_-_Hamburg_%282007%29.jpg/1280px-Container_Terminal_Burchardkai_-_Hamburg_%282007%29.jpg" alt="汉堡港布尔夏德码头集装箱码头" loading="lazy" />
+<figcaption>汉堡布尔夏德码头集装箱码头。包括提单（Konnossement）在内的德国海运法规定于《商法典》第五编。<span class="credit">Leo Johannes, <a href="https://commons.wikimedia.org/wiki/File:Container_Terminal_Burchardkai_-_Hamburg_(2007).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **承运人责任（HGB § 498）：** 承运人对其责任期间（从收货到交付）内发生的货物灭失、损害以及迟延交付承担责任。如灭失、损害或迟延系因尽合理注意亦不能避免且其后果亦不能防止的情况所致，承运人免责（§ 498(2)）。该改革取消了此前德国法中可适用的航海过失免责。
 
@@ -141,6 +157,11 @@ Pomerene Act (49 U.S.C. §§ 80101-80116)规制提单的权利凭证方面。可
 ### Rotterdam Rules (2008)
 
 2008年通过的《联合国全部或部分海上国际货物运输合同公约》（Rotterdam Rules）代表了海上货物运输国际法现代化和统一化的最宏大尝试。欧盟鼓励成员国签署和批准该公约，多个欧盟成员国（包括荷兰、西班牙、丹麦和法国）已签署，但批准仍然有限。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Shipping_container_stacks_-_Port_of_Rotterdam_-_2014_-_4.jpg/1280px-Shipping_container_stacks_-_Port_of_Rotterdam_-_2014_-_4.jpg" alt="鹿特丹港堆放的集装箱" loading="lazy" />
+<figcaption>鹿特丹港的集装箱。2008年联合国海上货物运输公约（《鹿特丹规则》）即以该城市命名。<span class="credit">AgainErick, <a href="https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2014_-_4.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **适用范围（第1-7条）：** Rotterdam Rules适用于一国至另一国的运输合同，条件是装货港或卸货港位于缔约国。该公约的独特之处在于涵盖门到门运输，而非仅仅是港到港运输，以满足现代集装箱化多式联运的需要。
 

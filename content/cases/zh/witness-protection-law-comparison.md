@@ -4,7 +4,8 @@ name: "证人保护：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑事程序", "公共安全", "有组织犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f2/Badge-silver.jpg"
+imageCredit: "USMS Publishing &amp; Multimedia Services, <a href=\"https://commons.wikimedia.org/wiki/File:Badge-silver.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Witness_protection"
 lastUpdated: "2026-03-11"
@@ -139,6 +140,11 @@ lastUpdated: "2026-03-11"
 - 经济援助和就业援助
 - 心理支持
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/BKA-Wiesbaden-aeppelallee.JPG/1280px-BKA-Wiesbaden-aeppelallee.JPG" alt="威斯巴登德国联邦刑事警察局(BKA)" loading="lazy" />
+<figcaption>威斯巴登联邦刑事警察局(BKA)。德国的证人保护由BKA和各州警察的证人保护部门负责。<span class="credit">Wo st 01, <a href="https://commons.wikimedia.org/wiki/File:BKA-Wiesbaden-aeppelallee.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### 《刑事诉讼法》中的程序保护
 
 **《刑事诉讼法》第68(2)条：** 当有理由担心对证人或他人造成危险时，允许证人提供工作地址而非住所地址。
@@ -165,6 +171,11 @@ lastUpdated: "2026-03-11"
 
 **Schatschaschwili诉德国大法庭案，申诉号9154/10，2015年12月15日判决：** 大法庭进一步完善了Al-Khawaja测试，明确即使证词构成唯一或决定性证据，如果存在足够的反向平衡因素确保整体公正，采纳也可能不违反第6条。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡欧洲人权法院大楼" loading="lazy" />
+<figcaption>欧洲人权法院，在证人保护与被告依第6条享有的询问证人权利之间进行权衡。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 欧洲委员会建议CM/Rec(2005)9
 
 该关于保护证人和司法合作者的建议确立了全面标准：
@@ -181,6 +192,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲刑警组织和跨境合作
 
 欧洲刑警组织通过其证人保护网络促进跨境证人保护合作，使各国证人保护项目能够协调并分享最佳实践。在威胁可能源自多个司法管辖区的有组织犯罪案件中，跨境保护尤为重要。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg" alt="海牙欧洲刑警组织总部" loading="lazy" />
+<figcaption>海牙欧洲刑警组织，其证人保护网络负责协调各国证人保护项目的跨境合作。<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_931.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

@@ -4,7 +4,8 @@ name: "Smuggling: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Customs Law", "Trade Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Cigarette_smuggling_with_a_book.JPG/1280px-Cigarette_smuggling_with_a_book.JPG"
+imageCredit: "High Contrast, <a href=\"https://commons.wikimedia.org/wiki/File:Cigarette_smuggling_with_a_book.JPG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Smuggling"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Smuggling -- the clandestine movement of goods, contraband, or persons across na
 ### Legal Framework
 
 South Korea's smuggling law is anchored in the Customs Act (관세법), with the primary criminal provisions found in Articles 269 through 271. The Act distinguishes between smuggling of goods (Articles 269-270) and evasion of customs duties (Article 270), while drug smuggling falls under the substantially harsher Narcotics Control Act (마약류관리법).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/2025-10-22_06.09.10_Incheon_Airport_Regional_Customs.jpg/1280px-2025-10-22_06.09.10_Incheon_Airport_Regional_Customs.jpg" alt="The Incheon Airport Regional Customs office; smuggling is punished under the Customs Act." loading="lazy" />
+<figcaption>The Incheon Airport Regional Customs office; smuggling is punished under the Customs Act.<span class="credit">Choikwangmo25, <a href="https://commons.wikimedia.org/wiki/File:2025-10-22_06.09.10_Incheon_Airport_Regional_Customs.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 **Article 269 -- Smuggling of Goods:** Article 269(1) prohibits the import of goods without filing a customs declaration as required under Article 241 of the Customs Act. Article 269(2) provides that any person who imports goods without undergoing lawful customs clearance shall be punished by imprisonment for not more than five years, or by a fine equivalent to ten times the amount of customs duties or the cost of the relevant goods, whichever is lower.
 
@@ -67,6 +73,11 @@ For general goods smuggling under Article 269, Korean courts typically impose su
 ### Legal Framework
 
 The United States addresses smuggling through an interconnected web of federal statutes spanning customs law, criminal law, immigration law, and substance-specific legislation. The primary provisions include 18 U.S.C. Section 545 (smuggling goods), 18 U.S.C. Section 554 (smuggling goods from the United States), 19 U.S.C. Section 1595a (customs forfeiture), and 8 U.S.C. Section 1324 (alien smuggling).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Processing_at_the_San_Ysidro_Port_of_Entry_%2846030740341%29.jpg/1280px-Processing_at_the_San_Ysidro_Port_of_Entry_%2846030740341%29.jpg" alt="U.S. Customs and Border Protection officers at the San Ysidro Port of Entry on the Mexican border." loading="lazy" />
+<figcaption>U.S. Customs and Border Protection officers at the San Ysidro Port of Entry on the Mexican border.<span class="credit">CBP Photography, <a href="https://commons.wikimedia.org/wiki/File:Processing_at_the_San_Ysidro_Port_of_Entry_(46030740341).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **18 U.S.C. Section 545 -- Smuggling Goods into the United States:** This statute criminalizes knowingly and willfully smuggling or clandestinely introducing goods that should have been invoiced, importing merchandise contrary to law, and receiving, concealing, buying, selling, or facilitating the transportation of such merchandise after importation. Conviction carries a maximum of 20 years imprisonment and/or a fine, with forfeiture of recovered merchandise.
 
@@ -109,6 +120,11 @@ Federal courts impose widely varying sentences for smuggling based on the nature
 
 Germany's smuggling law is rooted in the Fiscal Code (Abgabenordnung, AO), which treats smuggling as a species of tax and customs offense. The key provisions are Sections 370 (tax/customs evasion), 372 (ban-breach), 373 (professional, violent, or organized smuggling), and 374 (customs evasion). Additional provisions in the Residence Act (Aufenthaltsgesetz, AufenthG) address human smuggling.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/81/Bundesarchiv_Bild_183-25607-0001%2C_Grenzkontrollpunkt_Marienborn%2C_Zollkontrolle.jpg" alt="A customs inspection at the Marienborn border checkpoint (Bundesarchiv photo)." loading="lazy" />
+<figcaption>A customs inspection at the Marienborn border checkpoint (Bundesarchiv photo).<span class="credit">Peter Heinz Junge, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-25607-0001,_Grenzkontrollpunkt_Marienborn,_Zollkontrolle.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **Section 370 AO -- Customs Evasion (Steuerhinterziehung):** The foundational offense in German customs criminal law, Section 370 criminalizes the evasion of customs duties by providing false information, failing to declare dutiable goods, or otherwise depriving the state of lawful customs revenue. The basic penalty is imprisonment of up to five years or a fine. In particularly serious cases -- such as evasion exceeding 50,000 euros or committed by a public official exploiting their position -- the penalty increases to six months to ten years imprisonment.
 
 **Section 372 AO -- Ban-Breach (Bannbruch):** This provision criminalizes the import or export of goods in violation of statutory prohibitions or restrictions, regardless of whether customs duties are evaded. It applies to goods subject to import/export bans, licensing requirements, or quota restrictions.
@@ -146,6 +162,11 @@ German courts impose fines or suspended sentences for the majority of basic cust
 ### Legal Framework
 
 The European Union's anti-smuggling legal architecture operates on two levels: EU legislation that harmonizes member state criminal law, and European Convention on Human Rights (ECHR) jurisprudence that constrains enforcement measures.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Frontex_HQ_Warsaw_Spire_office_complex_Warsaw.jpg/1280px-Frontex_HQ_Warsaw_Spire_office_complex_Warsaw.jpg" alt="Headquarters of Frontex, the European Border and Coast Guard Agency, in Warsaw." loading="lazy" />
+<figcaption>Headquarters of Frontex, the European Border and Coast Guard Agency, in Warsaw.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Frontex_HQ_Warsaw_Spire_office_complex_Warsaw.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Directive 2002/90/EC -- Defining the Facilitation of Unauthorised Entry, Transit, and Residence:** This directive requires all EU member states to criminalize the intentional facilitation of unauthorized entry into or transit through a member state in violation of immigration laws, as well as the facilitation of unauthorized residence for financial gain. Importantly, it permits -- but does not require -- member states to exempt humanitarian assistance from criminal liability when facilitating entry or transit (but not stay).
 

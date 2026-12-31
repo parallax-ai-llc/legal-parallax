@@ -4,7 +4,8 @@ name: "森林砍伐监管：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["环境法", "森林保护", "土地利用监管"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/DeforestationinBrazil2.jpg"
+imageCredit: "NASA LANCE FIRMS, <a href=\"https://commons.wikimedia.org/wiki/File:DeforestationinBrazil2.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deforestation"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-11"
 
 目前，韩国的森林覆盖率约为国土面积的63%（约630万公顷），这一显著恢复已被全球作为发展中国家的模范进行研究。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Korean_red_pine_forest_in_Hadong.JPG/1280px-Korean_red_pine_forest_in_Hadong.JPG" alt="河东郡的赤松林。韩国自20世纪60年代起使荒山重新绿化" loading="lazy" />
+<figcaption>河东郡的赤松林。韩国自20世纪60年代起使荒山重新绿化<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korean_red_pine_forest_in_Hadong.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 森林转换监管
 
 《山地管理法》（산지관리법）要求任何将林地转换为其他用途的行为均须获得许可（산지전용허가）。许可制度将森林分为以下类别：
@@ -71,6 +77,11 @@ NFMA规范由美国林务局管理的1.93亿英亩国家森林和草地：
 - 规定持续产出管理和生物多样性考量
 - 要求在五年内对采伐区域进行补植
 - 建立森林规划的公众参与机制
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Stott_Logging_-_Kisatchie_National_Forest_-_006_%2851718070198%29.jpg/1280px-Stott_Logging_-_Kisatchie_National_Forest_-_006_%2851718070198%29.jpg" alt="依《国家森林管理法》管理的路易斯安那州基萨奇国家森林的采伐作业" loading="lazy" />
+<figcaption>依《国家森林管理法》管理的路易斯安那州基萨奇国家森林的采伐作业<span class="credit">US Forest Service - Southern Region, <a href="https://commons.wikimedia.org/wiki/File:Stott_Logging_-_Kisatchie_National_Forest_-_006_(51718070198).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 《雷斯法案》（2008年修订）
 
@@ -109,6 +120,11 @@ NFMA规范由美国林务局管理的1.93亿英亩国家森林和草地：
 
 **认证：** 约75%的德国森林获得了PEFC（森林认证体系认可计划）或FSC（森林管理委员会）标准认证。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Lothar_Path_-_Black_Forest_National_Park_06.jpg/1280px-Lothar_Path_-_Black_Forest_National_Park_06.jpg" alt="德国黑森林国家公园“洛塔尔小径”上的森林自然更新区" loading="lazy" />
+<figcaption>德国黑森林国家公园“洛塔尔小径”上的森林自然更新区<span class="credit">H. Zell, <a href="https://commons.wikimedia.org/wiki/File:Lothar_Path_-_Black_Forest_National_Park_06.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### EUDR在德国的实施
 
 德国正通过指定主管部门（联邦农业与食品局，Bundesanstalt für Landwirtschaft und Ernährung, BLE）实施《欧盟无毁林法规》，并在前身《欧盟木材法规》的现有尽职调查基础设施上进行调整。在市场上投放相关商品的德国企业须进行尽职调查，包括：
@@ -144,6 +160,11 @@ NFMA规范由美国林务局管理的1.93亿英亩国家森林和草地：
 - 2024年12月30日：大型经营者适用日期（因实施困难推迟至2025年12月30日）
 - 2025年6月30日：中小企业适用日期（推迟至2026年6月30日）
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d2/Oil_palm_plantation_in_Cigudeg-02.jpg" alt="西爪哇的油棕种植园。棕榈油是《欧盟零毁林法规》（EUDR）涵盖的七类商品之一" loading="lazy" />
+<figcaption>西爪哇的油棕种植园。棕榈油是《欧盟零毁林法规》（EUDR）涵盖的七类商品之一<span class="credit">Achmad Rabin Taim from Jakarta, Indonesia, <a href="https://commons.wikimedia.org/wiki/File:Oil_palm_plantation_in_Cigudeg-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 《欧盟木材法规》（EUTR, Regulation 995/2010）
 
 EUDR的前身《欧盟木材法规》禁止将非法采伐的木材投放欧盟市场，并要求经营者履行尽职调查。EUTR已被EUDR取代，后者显著扩大了范围、加强了要求，并增加了无毁林标准。
@@ -175,6 +196,11 @@ EUDR的前身《欧盟木材法规》禁止将非法采伐的木材投放欧盟�
 ### 气候-森林关联
 
 所有司法管辖区都越来越多地从气候角度定位森林政策。欧盟的LULUCF法规使森林碳核算具有法律约束力。德国的Waldklimafonds应对森林气候适应问题。韩国在其国家自主贡献中将森林定位为气候减缓工具。美国的《通胀削减法案》包含与森林相关的气候条款，但没有强制性的森林碳核算要求。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Amazon_rainforest_%28Satellite_picture%29.jpg/1280px-Amazon_rainforest_%28Satellite_picture%29.jpg" alt="亚马孙热带雨林卫星图像" loading="lazy" />
+<figcaption>亚马孙热带雨林卫星图像<span class="credit">Alexander Gerst, <a href="https://commons.wikimedia.org/wiki/File:Amazon_rainforest_(Satellite_picture).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 执法挑战
 

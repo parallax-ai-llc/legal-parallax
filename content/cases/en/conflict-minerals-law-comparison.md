@@ -4,7 +4,8 @@ name: "Conflict Minerals Regulation: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Natural Resources Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Can10.jpg/1280px-Can10.jpg"
+imageCredit: "Dit33, <a href=\"https://commons.wikimedia.org/wiki/File:Can10.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Conflict_resource"
 lastUpdated: "2026-03-16"
@@ -36,6 +37,11 @@ South Korea lacks dedicated conflict minerals legislation but addresses the issu
 ### Exposure Through Global Supply Chains
 
 Korea is one of the world's largest consumers of 3TG minerals through its dominant electronics and semiconductor industries. Key Korean companies with significant conflict mineral supply chain exposure include:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Tantal-P1100196c.jpg" alt="Assorted tantalum electrolytic capacitors" loading="lazy" />
+<figcaption>Tantalum capacitors are a typical 3TG component in the electronics and semiconductor products that dominate Korea's exports.<span class="credit">Elcap, Jens Both, <a href="https://commons.wikimedia.org/wiki/File:Tantal-P1100196c.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | Company | Sector | 3TG Relevance |
 |---------|--------|---------------|
@@ -70,6 +76,11 @@ The United States established the first mandatory conflict minerals disclosure r
 ### Dodd-Frank Section 1502 (15 U.S.C. Section 78m(p))
 
 Section 1502 requires every SEC-reporting company (issuer) that manufactures or contracts to manufacture products for which conflict minerals are "necessary to the functionality or production" to:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg/1280px-Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg" alt="Glass facade of the U.S. Securities and Exchange Commission headquarters in Washington, D.C." loading="lazy" />
+<figcaption>Issuers report under Section 1502 to the Securities and Exchange Commission, which implemented it through Rule 13p-1 and Form SD in 2012.<span class="credit">David (Flickr user: dbking), <a href="https://commons.wikimedia.org/wiki/File:Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters,_Washington,_D.C.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 1. **Reasonable Country of Origin Inquiry (RCOI):** Conduct a reasonable inquiry to determine whether its conflict minerals originated in the DRC or an adjoining country, or are from recycled or scrap sources
 2. **Due Diligence:** If the RCOI does not establish that minerals are from recycled/scrap sources or did not originate in covered countries, conduct due diligence on the source and chain of custody conforming to a nationally or internationally recognized due diligence framework (effectively the OECD Guidance)
@@ -150,6 +161,11 @@ BGR's monitoring approach includes:
 ### BGR Analytical Fingerprinting
 
 Germany has made a unique contribution to conflict mineral traceability through BGR's Analytical Fingerprint (AFP) method, which uses geochemical and mineralogical analysis to determine the geographic origin of mineral samples. This scientific method provides forensic-level verification of mineral provenance, complementing documentary due diligence.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Geozentrum_Hannover.jpg/1280px-Geozentrum_Hannover.jpg" alt="Geozentrum Hannover, seat of the Federal Institute for Geosciences and Natural Resources" loading="lazy" />
+<figcaption>The BGR, based at the Geozentrum Hannover, is Germany's competent authority under Regulation 2017/821 and developed the Analytical Fingerprint method.<span class="credit">Gerd Fahrenhorst, <a href="https://commons.wikimedia.org/wiki/File:Geozentrum_Hannover.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Integration with LkSG
 
@@ -247,6 +263,11 @@ The limitation of current conflict mineral regulations to 3TG is increasingly an
 ### Technology and Traceability
 
 All jurisdictions are grappling with the technical challenge of mineral traceability through complex, multi-tier supply chains. Blockchain-based traceability systems, bag-and-tag programs at mine sites, analytical fingerprinting (BGR's AFP method), and consolidated industry databases (RMI's Responsible Minerals Assurance Process) are all being deployed, but no single technology provides end-to-end traceability with full certainty.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/SRSG_visits_coltan_mine_in_Rubaya_%2813406579753%29.jpg" alt="Luwowo coltan mine near Rubaya, North Kivu, 2014" loading="lazy" />
+<figcaption>The Luwowo coltan mine near Rubaya in North Kivu, one of the sites validated under regional certification standards, photographed during a UN visit in 2014.<span class="credit">MONUSCO Photos, <a href="https://commons.wikimedia.org/wiki/File:SRSG_visits_coltan_mine_in_Rubaya_(13406579753).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## Timeline
 

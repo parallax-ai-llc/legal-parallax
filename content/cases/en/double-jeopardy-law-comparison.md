@@ -4,7 +4,8 @@ name: "Double Jeopardy: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Procedure", "Constitutional Law", "Human Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_3.jpg/1280px-Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_3.jpg"
+imageCredit: "Killarnee, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_3.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Double_jeopardy"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ A case is only deemed "concluded" -- triggering double jeopardy protection -- wh
 
 - **Constitutional Court Decision 94Hun-Ka12 (1994):** Confirmed that the double jeopardy clause in Article 13(1) applies only after a judgment becomes final and that appellate proceedings constitute a continuation of the original trial, not a new prosecution.
 - **Supreme Court Decision 2009Do14407 (2010):** Clarified that a retrial (jaesim) after a final conviction on grounds of newly discovered evidence favoring the defendant does not violate *ne bis in idem*, as it operates to benefit the accused.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="The Constitutional Court of Korea in Jongno-gu, Seoul" loading="lazy" />
+<figcaption>The Constitutional Court of Korea in Jongno-gu, Seoul<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## United States
 
@@ -117,6 +123,11 @@ In **Denezpi v. United States, 596 U.S. 591 (2022)**, the Court extended the doc
 | *Gamble v. United States* | 2019 | Reaffirmed dual sovereignty doctrine (7-2) |
 | *Denezpi v. United States* | 2022 | Extended dual sovereignty to tribal court proceedings |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court, which reaffirmed the separate sovereigns doctrine in Gamble v. United States (2019)" loading="lazy" />
+<figcaption>The U.S. Supreme Court, which reaffirmed the separate sovereigns doctrine in Gamble v. United States (2019)<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -145,6 +156,11 @@ The Court held that:
 - The provision violated both the prohibition of double jeopardy and the principle of non-retroactivity
 
 This decision reaffirmed that Germany's *ne bis in idem* protection is among the most absolute in the world, permitting no exceptions even for the gravest offenses.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="The Federal Constitutional Court, which in 2023 struck down the law allowing retrial after an acquittal for murder" loading="lazy" />
+<figcaption>The Federal Constitutional Court, which in 2023 struck down the law allowing retrial after an acquittal for murder<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Reopening of Proceedings (Wiederaufnahme)
 
@@ -209,6 +225,11 @@ This decision significantly qualified the Zolotukhin standard by permitting para
 
 The Grand Chamber clarified the meaning of "final" decision, holding that a decision becomes final when it is irrevocable, meaning no further ordinary remedies are available.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="The courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The courtroom of the European Court of Human Rights in Strasbourg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### EU Charter of Fundamental Rights: Article 50
 
 **Article 50** of the EU Charter provides:
@@ -226,6 +247,11 @@ The Court of Justice of the European Union (CJEU) has developed its own body of 
 
 - **Menci (C-524/15, 2018):** Parallel criminal and administrative tax proceedings within the same Member State may be compatible with Article 50 of the Charter if the limitation on the right is proportionate and genuinely reflects complementary aims.
 - **Spasic (C-129/14, 2014):** The enforcement condition in Article 54 CISA (requiring the penalty to have been enforced or currently being enforced) is compatible with Article 50 of the Charter.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="The Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg<span class="credit">Cédric Puisney from Brussels, Belgium, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

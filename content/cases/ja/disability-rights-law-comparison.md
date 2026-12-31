@@ -4,7 +4,8 @@ name: "障害者の権利：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["憲法", "人権", "障害者法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/President_George_H._W._Bush_signs_into_law_the_Americans_with_Disabilities_Act_of_1990.jpg/1280px-President_George_H._W._Bush_signs_into_law_the_Americans_with_Disabilities_Act_of_1990.jpg"
+imageCredit: "George H. W. Bush Presidential Library, <a href=\"https://commons.wikimedia.org/wiki/File:President_George_H._W._Bush_signs_into_law_the_Americans_with_Disabilities_Act_of_1990.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Disability_rights"
 lastUpdated: "2026-03-11"
@@ -78,6 +79,11 @@ lastUpdated: "2026-03-11"
 
 **Tennessee v. Lane, 541 U.S. 509 (2004)：** 裁判所のアクセシビリティに関する事件において、ADA第II編は修正第14条第5節に基づく連邦議会の執行権限の有効な行使であると支持した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="Olmstead v. L.C.（1999年）で不当な施設隔離は障害差別に当たるとした合衆国最高裁判所" loading="lazy" />
+<figcaption>Olmstead v. L.C.（1999年）で不当な施設隔離は障害差別に当たるとした合衆国最高裁判所<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### ウェブアクセシビリティ
 
 ADA第III編はDOJおよび連邦裁判所によりウェブサイトのアクセシビリティを包含するものと解釈されているが、正式な規則は公布されていない。アクセシビリティの不十分なウェブサイトを有する事業者に対して多数の訴訟が提起されており、ウェブコンテンツアクセシビリティガイドライン（WCAG）2.1 AA基準がADAウェブ準拠の事実上の基準として確立されている。
@@ -108,6 +114,11 @@ SGB IXに基づく雇用割当制度は、従業員20人以上の事業主に対
 
 BFSGはEU欧州アクセシビリティ法（Directive 2019/882）をドイツ法に転換したものであり、民間部門が提供する製品（コンピューター、スマートフォン、ATM、発券機）およびサービス（電子商取引、銀行、電気通信）に対するアクセシビリティ要件を確立し、2025年6月28日から要件が適用される。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Wheelchair_Accessible_-_geograph.org.uk_-_3030071.jpg/1280px-Wheelchair_Accessible_-_geograph.org.uk_-_3030071.jpg" alt="車椅子で利用できる段差のない入口" loading="lazy" />
+<figcaption>車椅子で利用できる段差のない入口<span class="credit">Ross Watson, <a href="https://commons.wikimedia.org/wiki/File:Wheelchair_Accessible_-_geograph.org.uk_-_3030071.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## ECHR・EU
 
 ### 国連障害者権利条約（CRPD、2006年）
@@ -128,6 +139,11 @@ CRPDは2006年12月13日に国連総会で採択された障害者の権利に�
 **Alajos Kiss v. Hungary (Application No. 38832/06, 2010)：** 裁判所は、部分的後見下にある全ての者の自動的な選挙権剥奪が、第1議定書第3条（自由選挙の権利）に違反すると判示し、障害に基づく投票権の一律制限は不均衡であると確立した。
 
 **Çam v. Turkey (Application No. 51500/08, 2016)：** 裁判所は、可能な配慮を検討することなく視覚障害のある学生の音楽アカデミーへの入学をトルコが拒否したことは、第14条を第1議定書第2条（教育を受ける権利）と併せて読んだ場合に違反すると判示し、合理的配慮の不提供が差別を構成することを認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所「人権宮」" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所「人権宮」<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU アクセシビリティ法（Directive 2019/882）
 

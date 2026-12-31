@@ -4,7 +4,8 @@ name: "Warranty: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Contract Law", "Consumer Protection", "Commercial Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Federal_Trade_Commission_Building_3.jpg/1280px-Federal_Trade_Commission_Building_3.jpg"
+imageCredit: "Kurt Kaiser, <a href=\"https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_3.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Warranty"
 lastUpdated: "2026-03-11"
@@ -97,6 +98,11 @@ Germany's warranty law, comprehensively reformed during the 2002 Schuldrechtsmod
 
 **Conformity Standard (Section 434 BGB):** A good is free of material defects if, at the time risk passes, it has the agreed quality (subjective requirements), is suitable for both the ordinary use and the specific use contemplated by the contract, has been delivered with the agreed accessories and instructions, and corresponds to what the buyer may reasonably expect based on public statements by the seller or manufacturer (objective requirements). The 2022 reform implementing Directive (EU) 2019/771 added assembly requirements and requirements regarding continuous supply of updates for goods with digital elements.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Karlsruhe_BGH_2.jpg/1280px-Karlsruhe_BGH_2.jpg" alt="Federal Court of Justice (Bundesgerichtshof) in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Court of Justice (BGH) in Karlsruhe, whose rulings interpret the BGB’s warranty provisions for defective goods.<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_BGH_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### Remedy Hierarchy (Nacherfüllung Priority)
 
 German warranty law imposes a strict hierarchical remedy system:
@@ -150,6 +156,11 @@ The original Product Liability Directive 85/374/EEC established strict liability
 **Weber and Putz (Joined Cases C-65/09 and C-87/09, 2011):** The Court held that the seller's obligation to replace defective goods includes bearing the costs of removing the defective goods and installing replacement goods, even where the original contract did not include installation, provided that such costs are not disproportionate.
 
 **Faber v. Autobedrijf Hazet Ochten BV (Case C-497/13, 2015):** The Court clarified the scope of the burden of proof reversal under the then-applicable Directive 1999/44/EC, holding that the consumer need not prove the cause of the lack of conformity or attribute it to the seller.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg, whose rulings shape how member states apply EU consumer warranty rules.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

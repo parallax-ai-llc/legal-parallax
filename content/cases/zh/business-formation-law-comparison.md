@@ -4,7 +4,8 @@ name: "企业设立：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["公司法", "商法", "创业"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Handelsregister_Bremen_H_Schuette_Gieseken_Co_1891.jpg/1280px-Handelsregister_Bremen_H_Schuette_Gieseken_Co_1891.jpg"
+imageCredit: "SimSebB, <a href=\"https://commons.wikimedia.org/wiki/File:Handelsregister_Bremen_H_Schuette_Gieseken_Co_1891.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Types_of_business_entity"
 lastUpdated: "2026-03-11"
@@ -77,6 +78,11 @@ lastUpdated: "2026-03-11"
 
 特拉华州因其成熟的Delaware General Corporation Law、衡平法院（Delaware Court of Chancery）的专业知识、提供可预测治理标准的独立判例法体系以及高效的公司部门（24小时内完成设立，加急服务可当日完成），仍然是首选的注册地。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/The_Circle_Georgetown_2020f.jpg/1280px-The_Circle_Georgetown_2020f.jpg" alt="特拉华州乔治敦的特拉华衡平法院" loading="lazy" />
+<figcaption>乔治敦的特拉华衡平法院。其专业化的公司法判例是多数美国大公司在特拉华注册的主要原因。<span class="credit">Antony-22, <a href="https://commons.wikimedia.org/wiki/File:The_Circle_Georgetown_2020f.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 设立统计数据
 
 截至2025年，美国约有3320万家小型企业。在大多数州，LLC占新实体登记的70%以上。美国国税局的"勾选框"规则（Treasury Regulation Section 301.7701-3，1997年1月1日生效），允许非公司实体选择其税务分类，对LLC的崛起起到了关键推动作用。
@@ -90,6 +96,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国商业实体受《民法典》（Bürgerliches Gesetzbuch, BGB）管辖民法合伙、《商法典》（Handelsgesetzbuch, HGB）管辖商事合伙、《有限责任公司法》（GmbH-Gesetz, GmbHG）管辖有限责任公司，以及《股份公司法》（Aktiengesetz, AktG）管辖股份公司。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/86/Franz_Richter_G.m.b.H.%2C_Pelzhaus%2C_Dresden%2C_Neueintragung_1922.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" alt="1922年德累斯顿一家有限责任公司的商业登记" loading="lazy" />
+<figcaption>1922年德累斯顿商业登记簿新登记一家有限责任公司的公告。自1892年起，德国有限责任公司须经登记方告成立。<span class="credit">Der Rauchwarenmarkt, <a href="https://commons.wikimedia.org/wiki/File:Franz_Richter_G.m.b.H.,_Pelzhaus,_Dresden,_Neueintragung_1922.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 实体类型
 
@@ -135,6 +146,11 @@ lastUpdated: "2026-03-11"
 欧盟法院通过一系列里程碑式判决确立了在一个成员国设立的公司有权依据营业自由（TFEU第49条和第54条）在其他成员国经营：
 
 **Centros Ltd v. Erhvervs- og Selskabsstyrelsen (C-212/97, 1999年)：** 法院认定，丹麦不能拒绝为一家在英国注册成立的公司登记分支机构，即使该公司在英国设立的唯一目的是规避丹麦的最低资本要求。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="卢森堡的欧盟法院" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院，负责为所有成员国解释欧盟法。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Überseering BV v. Nordic Construction Company Baumanagement GmbH (C-208/00, 2002年)：** 法院认定，德国必须承认在荷兰注册成立的公司的法律行为能力，即使该公司的实际管理中心在德国。
 

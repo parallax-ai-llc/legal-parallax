@@ -4,7 +4,8 @@ name: "오판 보상: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["불법행위법", "형사사법", "인권"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Overview_of_the_Old_Seodaemun_Prison_%28%EA%B5%AC%EC%84%9C%EB%8C%80%EB%AC%B8%ED%98%95%EB%AC%B4%EC%86%8C%29.jpg/1280px-Overview_of_the_Old_Seodaemun_Prison_%28%EA%B5%AC%EC%84%9C%EB%8C%80%EB%AC%B8%ED%98%95%EB%AC%B4%EC%86%8C%29.jpg"
+imageCredit: "Noh Mun Duek, <a href=\"https://commons.wikimedia.org/wiki/File:Overview_of_the_Old_Seodaemun_Prison_(%EA%B5%AC%EC%84%9C%EB%8C%80%EB%AC%B8%ED%98%95%EB%AC%B4%EC%86%8C).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wrongful_conviction"
 lastUpdated: "2026-03-11"
@@ -52,6 +53,11 @@ lastUpdated: "2026-03-11"
 
 **삼청교육대:** 1980년 군사 쿠데타 이후 약 6만 명이 재판 없이 "순화교육대"에 강제 수용되었다. 생존자와 유족은 국가배상법과 특별법의 결합을 통해 보상을 받았다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Inside_View_ofThe_Old_Seodaemun_Prison%2C_April_2023.jpg/1280px-Inside_View_ofThe_Old_Seodaemun_Prison%2C_April_2023.jpg" alt="서대문형무소 옥사 내부" loading="lazy" />
+<figcaption>권위주의 정권 시기 정치범들이 수감되었던 서울 서대문형무소 내부. 이들의 유죄 판결 상당수는 이후 재심으로 뒤집혔다.<span class="credit">Dudva, <a href="https://commons.wikimedia.org/wiki/File:Inside_View_ofThe_Old_Seodaemun_Prison,_April_2023.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 진실·화해를 위한 과거사정리위원회
 
 2005년 설립되어 2020년 재구성된 진실·화해를 위한 과거사정리위원회는 역사적 오판을 조사하고 보상을 권고해 왔다. 위원회의 조사 결과는 다수의 재심 신청과 보상 청구를 뒷받침하였다.
@@ -90,11 +96,21 @@ Section 1983은 주법에 따라 행동하면서 개인의 헌법적 권리를 �
 
 1992년 배리 쉑과 피터 노이펠드가 벤자민 N. 카도조 법학대학원에서 설립한 이노센스 프로젝트는 DNA 검사를 통한 무죄 방면 확보에 중추적 역할을 해왔다. 전국무죄방면등록소는 1989년 이래 미국에서 3,500건 이상의 무죄 방면을 기록하였다. 오판의 주요 원인으로는 잘못된 목격자 식별(DNA 무죄 방면의 약 69%에 기여), 허위 자백(29%), 법과학 오류(24%), 교도소 정보원 증언 등이 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1d/Actual_innocence_book_from_...innocence_project_%2848591893406%29.jpg" alt="이노센스 프로젝트 행사에 놓인 책 『Actual Innocence』" loading="lazy" />
+<figcaption>이노센스 프로젝트 설립자 배리 셰크와 피터 뉴펠드의 책 『Actual Innocence』. 이들의 DNA 기반 활동은 수백 명의 무죄 입증에 기여했다.<span class="credit">John Mathew Smith &amp; www.celebrity-photos.com, <a href="https://commons.wikimedia.org/wiki/File:Actual_innocence_book_from_...innocence_project_(48591893406).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
 
 독일은 헌법적 법치국가 원칙에 기초한 StrEG를 통해 포괄적인 오판 보상을 제공한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(BGH)" loading="lazy" />
+<figcaption>형사 사건에서 독일 일반 법원의 최고 법원인 카를스루에의 연방대법원(BGH).<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### StrEG(형사소추 조치에 대한 보상법)
 
@@ -131,6 +147,11 @@ StrEG 제5조에 따라 피고인이 고의 또는 중과실로 형사소추 조
 ECHR 제7의정서 제3조는 다음과 같이 규정한다: "개인이 최종 결정에 의하여 범죄로 유죄 판결을 받고 이후 새로운 사실 또는 새로 발견된 사실이 오판이 있었음을 결정적으로 보여주는 근거로 그 유죄 판결이 번복되거나 사면된 경우, 그러한 유죄 판결의 결과로 형벌을 받은 자는 관련국의 법률 또는 관행에 따라 보상을 받아야 한다. 다만, 알려지지 않은 사실의 적시 비공개가 전적으로 또는 부분적으로 그에게 기인하는 것으로 입증된 경우에는 그러하지 아니하다."
 
 **Allen v. United Kingdom (Application No. 25424/09, 2013년 7월 12일 대재판부 판결):** 대재판부는 무죄추정(제6조 제2항)과 오판에 대한 보상 사이의 관계를 다루며, 보상을 거부할 때 법원이 한 진술이 무죄 판결을 받은 자의 무고에 대해 의문을 제기해서는 안 된다고 판시하였다. 보상절차에서의 판단은 신청인이 실제로 유죄였음을 시사해서는 안 된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>Allen v. United Kingdom(2013)에서 제7의정서 제3조에 따른 오판 보상을 해석한 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### ECHR 제5조 제5항 -- 위법한 구금
 

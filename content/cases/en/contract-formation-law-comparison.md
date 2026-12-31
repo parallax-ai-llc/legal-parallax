@@ -4,7 +4,8 @@ name: "Contract Formation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Contract Law", "Commercial Law", "Civil Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/1280px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg"
+imageCredit: "Blogtrepreneur, <a href=\"https://commons.wikimedia.org/wiki/File:Legal_Contract_%26_Signature_-_Warm_Tones.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Contract"
 lastUpdated: "2026-03-11"
@@ -133,6 +134,11 @@ The BGB generally follows a principle of freedom of form (Formfreiheit). However
 ### United Nations Convention on Contracts for the International Sale of Goods (CISG)
 
 The CISG, adopted in Vienna on April 11, 1980, provides a unified framework for international sales contracts. All four jurisdictions examined in this analysis are CISG contracting states (South Korea acceded in 2005). The CISG applies automatically to contracts for the sale of goods between parties in different contracting states (Article 1(1)(a)).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Vienna_International_Centre_20150829.jpg/1280px-Vienna_International_Centre_20150829.jpg" alt="Vienna International Centre, the UN complex in Vienna" loading="lazy" />
+<figcaption>The CISG was adopted in Vienna on April 11, 1980; all four jurisdictions compared here are contracting states.<span class="credit">Suicasmo, <a href="https://commons.wikimedia.org/wiki/File:Vienna_International_Centre_20150829.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Formation under CISG Part II:**
 - **Offer (Article 14):** A proposal addressed to specific persons is an offer if sufficiently definite (indicating goods, quantity, and price or means of determining them) and indicates the offeror's intention to be bound.

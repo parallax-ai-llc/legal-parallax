@@ -4,7 +4,8 @@ name: "Völkermord: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Völkerrecht", "Strafrecht", "Menschenrechte"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Raphael_Lemkin_02.jpg/500px-Raphael_Lemkin_02.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Raphael_Lemkin_02.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Genocide"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Völkermord -- die vorsätzliche Zerstörung einer nationalen, ethnischen, rassi
 ### Rechtsrahmen
 
 Südkorea ratifizierte das Römische Statut 2002 und erließ am 23. November 2007 das **Gesetz über die Bestrafung von Verbrechen unter der Gerichtsbarkeit des Internationalen Strafgerichtshofs** (IStGH-Verbrechensgesetz). Artikel 8 des Gesetzes definiert und kriminalisiert Völkermord und folgt eng der Definition in Artikel 6 des Römischen Statuts.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/International_Criminal_Court_building_%282019%29_in_The_Hague_01.jpg/1280px-International_Criminal_Court_building_%282019%29_in_The_Hague_01.jpg" alt="Der Internationale Strafgerichtshof in Den Haag; Korea setzte dessen Römisches Statut 2007 mit dem ICC-Verbrechensgesetz um." loading="lazy" />
+<figcaption>Der Internationale Strafgerichtshof in Den Haag; Korea setzte dessen Römisches Statut 2007 mit dem ICC-Verbrechensgesetz um.<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:International_Criminal_Court_building_(2019)_in_The_Hague_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 Das Gesetz stellt Handlungen unter Strafe, die mit der Absicht begangen werden, eine nationale, ethnische, rassische oder religiöse Gruppe ganz oder teilweise zu zerstören:
 
@@ -115,6 +121,11 @@ Deutschland übt gemäß § 1 VStGB **volle universelle Gerichtsbarkeit** über 
 
 **Nikola Jorgic (1997/2007):** Ein bosnischer Serbe, verurteilt vom Oberlandesgericht Düsseldorf wegen Völkermords während des Bosnienkriegs. Er leitete eine paramilitärische Gruppe, die muslimische Zivilisten in der Region Doboj terrorisierte. Seine Verurteilung wurde vom Bundesverfassungsgericht und in *Jorgic gegen Deutschland* (2007) vom Europäischen Gerichtshof für Menschenrechte bestätigt, der feststellte, dass die Ausübung universeller Gerichtsbarkeit durch Deutschland nicht gegen die Artikel 5, 6 oder 7 EMRK verstieß. Dieser Fall etablierte einen wichtigen Präzedenzfall für universelle Gerichtsbarkeit über Völkermord.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Das Bundesverfassungsgericht in Karlsruhe, das die Verurteilung von Nikola Jorgic wegen Völkermordes bestätigte." loading="lazy" />
+<figcaption>Das Bundesverfassungsgericht in Karlsruhe, das die Verurteilung von Nikola Jorgic wegen Völkermordes bestätigte.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Onesphore R. (2021):** Ein ruandischer Staatsangehöriger, verurteilt vom Oberlandesgericht Frankfurt als Mittäter des Völkermords, der im April 1994 an der Kirche von Kiziguro in Ruanda begangen wurde. Er wurde der Beihilfe zur Tötung von über 400 Tutsi-Zivilisten schuldig gesprochen, die in der Kirche Zuflucht gesucht hatten.
 
 **Taha Al-Jumailly (2021):** Ein irakischer Staatsangehöriger, verurteilt vom Oberlandesgericht Frankfurt wegen Völkermords am jesidischen Volk, Verbrechen gegen die Menschlichkeit, Kriegsverbrechen und Menschenhandel. Das Gericht sah ihn schuldig der Beteiligung an der Versklavung und Misshandlung jesidischer Frauen und Mädchen durch ISIS 2014-2015. Er wurde zu lebenslanger Freiheitsstrafe verurteilt und zur Zahlung von etwa 50.000 EUR Entschädigung verpflichtet. Dies war ein wegweisender Fall als **weltweit erste Verurteilung wegen Völkermords an den Jesiden**.
@@ -122,6 +133,11 @@ Deutschland übt gemäß § 1 VStGB **volle universelle Gerichtsbarkeit** über 
 ### Völkermordleugnung
 
 Nach **§ 130 Absatz 3 StGB** (Volksverhetzung) ist das öffentliche Billigen, Leugnen oder Verharmlosen des Völkermords, der Verbrechen gegen die Menschlichkeit oder der Kriegsverbrechen, die unter der nationalsozialistischen Herrschaft begangen wurden, mit Freiheitsstrafe bis zu 5 Jahren bedroht. Eine Änderung von 2022 erweiterte die Bestimmung auf die Leugnung oder grobe Verharmlosung anderer international anerkannter Völkermorde, sofern dies in einer Weise geschieht, die geeignet ist, zum Hass aufzustacheln oder den öffentlichen Frieden zu stören.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Holocaust-Mahnmal_Berlin_2006.jpg/1280px-Holocaust-Mahnmal_Berlin_2006.jpg" alt="Das Denkmal für die ermordeten Juden Europas in Berlin; Deutschland stellt die Holocaustleugnung nach § 130 Abs. 3 StGB unter Strafe." loading="lazy" />
+<figcaption>Das Denkmal für die ermordeten Juden Europas in Berlin; Deutschland stellt die Holocaustleugnung nach § 130 Abs. 3 StGB unter Strafe.<span class="credit">K. Weisser, <a href="https://commons.wikimedia.org/wiki/File:Holocaust-Mahnmal_Berlin_2006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/de/deed.en">CC BY-SA 2.0 de</a></span></figcaption>
+</figure>
 
 ### VStGB-Reform 2024
 
@@ -142,6 +158,11 @@ Die EMRK definiert oder kriminalisiert Völkermord selbst nicht -- sie ist ein M
 ### Wegweisende EMRK-Fälle
 
 **Jorgic gegen Deutschland (2007):** Das Gericht bestätigte Deutschlands Ausübung universeller Gerichtsbarkeit über den in Bosnien begangenen Völkermord und stellte keine Verletzung der Artikel 5, 6 oder 7 EMRK fest. Das Gericht bestätigte, dass die Erga-omnes-Verpflichtung zur Bestrafung von Völkermord es Staaten erlaubt, universelle Gerichtsbarkeit unabhängig von der Staatsangehörigkeit des Angeklagten auszuüben. Das Gericht befürwortete auch eine weitere Auslegung der "Zerstörungsabsicht" und akzeptierte, dass die Zerstörung einer Gruppe nicht ausschließlich physische oder biologische Zerstörung bedeuten muss.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Perincek gegen Schweiz (2015, Große Kammer):** Dogu Perincek, ein türkischer Politiker, wurde von Schweizer Gerichten wegen öffentlicher Leugnung des Völkermords an den Armeniern verurteilt. Die Große Kammer entschied mit 10 zu 7 Stimmen, dass die Schweiz Artikel 10 (Meinungsfreiheit) verletzt hatte, weil die Verurteilung "in einer demokratischen Gesellschaft nicht notwendig" war. Wichtige Argumentation: (a) Perinceks Äußerungen waren zwar anstößig, stellten aber keinen Aufruf zu Hass oder Gewalt dar; (b) es gab keine direkte Verbindung zwischen der Schweiz und den Ereignissen von 1915; (c) das Gericht unterschied die Holocaustleugnung -- die angesichts ihrer direkten Verbindung zu antidemokratischer Ideologie rechtmäßig kriminalisiert werden kann -- von der Leugnung anderer Völkermorde. Diese Entscheidung löste erhebliche Kontroversen wegen ihres wahrgenommenen doppelten Maßstabs zwischen Holocaust und anderen anerkannten Völkermorden aus.
 

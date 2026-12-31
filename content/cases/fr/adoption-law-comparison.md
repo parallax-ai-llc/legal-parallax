@@ -4,7 +4,8 @@ name: "Adoption : analyse juridique interjuridictionnelle"
 date: "2026-03-11"
 nationality: "Comparatif"
 occupation: ["Droit de la famille", "Droits de l'enfant", "Droit international"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg/1280px-Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg"
+imageCredit: "TgsVenom, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_the_United_States_(Washington_D.C.).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adoption"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ L'adoption -- le processus juridique par lequel une personne assume les droits e
 ### Cadre juridique
 
 Le droit coréen de l'adoption fonctionne sous deux régimes : l'adoption générale (일반입양) en vertu des articles 878-908 du Code civil (민법), qui fonctionne davantage comme un transfert de tutelle et ne rompt pas entièrement les liens avec la famille biologique, et l'adoption spéciale (입양특례법에 의한 입양) en vertu de la loi spéciale sur l'adoption, qui crée une relation parent-enfant complète équivalente à la filiation biologique.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="Le bâtiment de l’Assemblée nationale à Yeouido, Séoul." loading="lazy" />
+<figcaption>Le bâtiment de l’Assemblée nationale à Yeouido, Séoul.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Contexte historique : adoption internationale
 
@@ -117,6 +123,11 @@ L'Adoption and Safe Families Act de 1997 (ASFA, P.L. 105-89) a réformé le syst
 
 Le droit allemand de l'adoption est régi par les Sections 1741-1772 du BGB, la loi sur le placement en adoption (Adoptionsvermittlungsgesetz, AdVermiG) et la loi de 2021 sur l'aide à l'adoption (Adoptionshilfegesetz).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Bibliothèque et salle d’audience de la Cour constitutionnelle fédérale allemande à Karlsruhe." loading="lazy" />
+<figcaption>Bibliothèque et salle d’audience de la Cour constitutionnelle fédérale allemande à Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Types d'adoption
 
 **Adoption plénière de mineurs (Minderjährigenadoption, Volladoption) :** En vertu de la Section 1755 du BGB, l'adoption plénière rompt tous les liens juridiques entre l'enfant et la famille biologique. L'enfant devient juridiquement l'enfant des parents adoptifs avec tous les droits afférents (succession, entretien, nom). C'est la forme standard pour l'adoption de mineurs.
@@ -167,6 +178,11 @@ La Convention sur la protection des enfants et la coopération en matière d'ado
 - **Reconnaissance automatique :** Les adoptions certifiées par l'autorité compétente de l'État où l'adoption a été prononcée sont reconnues de plein droit dans tous les États contractants (article 23).
 
 En 2026, 104 États sont parties à la Convention.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Le Palais des droits de l’homme de la Cour européenne des droits de l’homme à Strasbourg." loading="lazy" />
+<figcaption>Le Palais des droits de l’homme de la Cour européenne des droits de l’homme à Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Convention européenne sur l'adoption des enfants (révisée en 2008)
 

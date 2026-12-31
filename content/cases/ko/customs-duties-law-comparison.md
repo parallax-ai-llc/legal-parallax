@@ -4,7 +4,8 @@ name: "관세: 다국적 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "통상법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Hamburg_Hafen_Containerterminal.jpg/1280px-Hamburg_Hafen_Containerterminal.jpg"
+imageCredit: "Raimond Spekking, <a href=\"https://commons.wikimedia.org/wiki/File:Hamburg_Hafen_Containerterminal.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Customs_duty"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 한국의 관세 제도는 관세법(법률 제19929호), 관세율표 및 다수의 하위 법규에 의해 규율된다. 기획재정부 산하 기관인 관세청이 관세 징수, 집행 및 국경 통제를 담당한다. 한국의 관세율표는 세계관세기구가 관리하는 통합상품분류체계(HS)를 따르며, 10자리 국가 코드(HSK)로 확장된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Busan_Port_%281%29.jpg/1280px-Busan_Port_%281%29.jpg" alt="부산항의 컨테이너 터미널" loading="lazy" />
+<figcaption>한국 최대 항만인 부산항은 관세청이 관세법에 따라 통관하는 화물의 주요 관문이다.<span class="credit">Busan Metropolitan city, <a href="https://commons.wikimedia.org/wiki/File:Busan_Port_(1).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 관세 구조
 
@@ -113,6 +119,11 @@ lastUpdated: "2026-03-16"
 
 **United States v. Mead Corp., 533 U.S. 218 (2001):** 연방대법원은 CBP의 관세 분류 결정이 Chevron 존중을 받지 못하지만 Skidmore 존중을 받을 수 있다고 판시하여, 관세 분류 결정에 대한 사법심사의 기준을 확립하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>미국 연방대법원은 United States v. Mead Corp.(2001) 판결에서 CBP의 관세 분류 결정에는 Chevron 존중이 아닌 Skidmore 존중이 적용된다고 판시했다.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Algoma Steel Corp. v. United States, 865 F.2d 240 (Fed. Cir. 1989):** 연방순회법원은 반덤핑 사건에서 ITC의 피해 판정을 심사하는 실질적 증거 기준을 확립하였다.
 
 **Nippon Steel Corp. v. United States, 337 F.3d 1373 (Fed. Cir. 2003):** 상무부의 덤핑 마진 산정을 심사하는 기준을 명확히 하며, 실질적 증거의 뒷받침을 요구하였다.
@@ -122,6 +133,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 EU 회원국으로서 독일은 독자적인 관세율을 유지하지 않는다. EU 기능조약(TFEU) 제207조에 따른 EU의 공동 통상정책은 관세 사안에 대한 배타적 권한을 EU에 부여한다. 연합관세법(UCC, Regulation 952/2013)은 2016년 5월 1일부터 공동체관세법(Regulation 2913/92)을 대체하여 포괄적 법체계를 제공한다. 독일의 국내 관세행정(Zoll)은 연방재무부 산하에 있으며 43개 주관세사무소(Hauptzollämter)를 운영한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩" loading="lazy" />
+<figcaption>유럽연합 기능조약 제207조에 따라 관세 문제는 EU의 배타적 권한이며, 2016년 5월 1일부터 연합관세법(UCC)이 규율한다.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### EU 공동대외관세
 
@@ -170,6 +186,11 @@ EU의 무역 구제 조사는 유럽위원회가 Regulation (EU) 2016/1036(반�
 
 WTO 체계는 관세를 규율하는 다자간 규범을 확립한다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Centre_William-Rappard_1.jpg/1280px-Centre_William-Rappard_1.jpg" alt="세계무역기구 본부인 제네바의 윌리엄 라파르 센터" loading="lazy" />
+<figcaption>제네바 윌리엄 라파르 센터에 본부를 둔 WTO는 GATT 1994와 관세평가협정을 관장한다.<span class="credit">Jérémy Toma, <a href="https://commons.wikimedia.org/wiki/File:Centre_William-Rappard_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **GATT 1994 제II조(양허표):** 각 WTO 회원국은 자국의 양허표에 관세율을 양허한다. 실행 세율은 양허 세율 이하일 수 있으나 제XXVIII조에 따른 보상 또는 재협상 없이 양허 세율을 초과할 수 없다.
 
 **WTO 관세평가협정:** 거래가격 방법론을 관세 평가의 주요 근거로 확립하며, 5가지 대안적 방법을 규정한다. 이 협정은 평가 결정에 있어 투명성, 통일성 및 불복의 권리를 요구한다.
@@ -189,6 +210,11 @@ WTO 체계는 관세를 규율하는 다자간 규범을 확립한다:
 ### ECHR와 관세 집행
 
 **Agosi v. United Kingdom (Application No. 9118/80, 1986):** 법원은 밀수된 금화의 압수 및 몰수가 의정서 제1호 제1조를 침해하지 않는다고 판시하였는데, 그 간섭이 법에 따른 것이고 수입 통제라는 정당한 목적에 비례하기 때문이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 재판소는 Agosi v. United Kingdom(1986) 판결에서 밀수된 금화의 몰수가 재산권에 대한 비례적 제한이라고 판단했다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Air Canada v. United Kingdom (Application No. 18465/91, 1995):** 마약 밀수에 사용된 항공기의 관세 압수가, 항공사가 범죄 활동에 직접 관여하지 않았음에도, 비례적인 것으로 판시되었다.
 

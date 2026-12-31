@@ -4,7 +4,8 @@ name: "장기 기증: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["보건의료법", "의료 윤리", "이식법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Kidney_donor_cards%2C_England%2C_1971-1981_Wellcome_L0060508.jpg/1280px-Kidney_donor_cards%2C_England%2C_1971-1981_Wellcome_L0060508.jpg"
+imageCredit: "Wellcome Collection, <a href=\"https://commons.wikimedia.org/wiki/File:Kidney_donor_cards,_England,_1971-1981_Wellcome_L0060508.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Organ_donation"
 lastUpdated: "2026-03-11"
@@ -101,6 +102,11 @@ NOTA 제274e조는 인체 장기를 "유가의 대가"로 이전하는 행위를
 
 **Eurotransplant:** 독일은 8개국(독일, 오스트리아, 벨기에, 크로아티아, 헝가리, 룩셈부르크, 네덜란드, 슬로베니아)에 서비스를 제공하는 다국적 장기 배분 기관인 Eurotransplant에 참여하고 있다. Eurotransplant는 공유 대기자 명단을 관리하고 의학적 긴급성, 적합성 및 대기 시간에 따라 장기를 배분한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/03/IntlOrgan.png" alt="유럽 장기 교환 기구의 관할 지도" loading="lazy" />
+<figcaption>유럽 장기 교환 기구의 관할 지역: 유로트랜스플란트(파랑), 스칸디아트랜스플란트(초록), 발트트랜스플란트(진한 빨강).<span class="credit">Gadren at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:IntlOrgan.png">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 생체 기증
 
 TPG 제8조는 엄격한 조건 하에서 생체 장기 기증을 허용한다:
@@ -131,11 +137,21 @@ TPG 제18조는 장기 밀매를 최대 5년 징역의 형사 범죄로 규정�
 
 2015년 3월 25일 서명을 위해 개방된 이 협약은 체약국에 유효한 동의 없는 장기 적출, 장기 밀매, 불법 적출 장기의 준비 또는 보존을 범죄화하도록 요구한다. 이는 장기 밀매를 독립된 형사 범죄로 특별히 대상으로 하는 최초의 국제 조약이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="스트라스부르의 유럽평의회 본부 팔레 드 뢰로프" loading="lazy" />
+<figcaption>인체장기 밀매 방지 협약을 채택한 유럽평의회의 본부, 스트라스부르의 팔레 드 뢰로프.<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 유럽인권재판소
 
 **Petrova v. Latvia(Application No. 4605/05, 2014년 6월 24일 판결):** 재판소는 라트비아의 추정 동의 제도 하에서 신청인의 사망한 아들로부터 신청인의 인지 또는 동의 없이 장기가 적출된 사안에서 제8조 위반을 인정하였다. 재판소는 추정 동의 제도가 협약과 본질적으로 양립할 수 없는 것은 아니지만, 제도에 대한 접근 가능한 정보와 개인이 반대 의사를 등록할 수 있는 효과적인 메커니즘을 포함한 적절한 안전장치를 포함해야 한다고 판시하였다.
 
 **Elberte v. Latvia(Application No. 61243/08, 2015년 1월 13일 판결):** 재판소는 신청인의 충분한 정보에 기반한 동의 없이 사망한 남편으로부터 조직이 적출된 사안에서 제3조 및 제8조 위반을 인정하였다. 재판소는 사망자로부터의 장기 또는 조직 적출이 가까운 친족의 권리와 관련되며 명확하고 접근 가능한 절차를 갖춘 법적 체계를 요구한다고 강조하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="유럽인권재판소 법정" loading="lazy" />
+<figcaption>Petrova v. Latvia와 Elberte v. Latvia에서 유족이 모르는 장기·조직 적출에 대해 판단한 유럽인권재판소의 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 장기 배분 윤리
 

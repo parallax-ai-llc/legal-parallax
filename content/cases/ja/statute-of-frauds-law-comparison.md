@@ -4,7 +4,8 @@ name: "詐欺防止法と書面要件：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "契約法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/King_Charles_II_by_John_Michael_Wright_or_studio.jpg/1280px-King_Charles_II_by_John_Michael_Wright_or_studio.jpg"
+imageCredit: "John Michael Wright, <a href=\"https://commons.wikimedia.org/wiki/File:King_Charles_II_by_John_Michael_Wright_or_studio.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Statute_of_frauds"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 韓国の契約法は、合意主義（의사주의）という大陸法の原則に従い、契約は書面に落とされるか否かにかかわらず意思の合致（합의）により完成する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草洞の韓国大法院。韓国法は原則として契約書の作成を求めないが、民法第428条の2により保証は書面で行わなければならない。" loading="lazy" />
+<figcaption>ソウル瑞草洞の韓国大法院。韓国法は原則として契約書の作成を求めないが、民法第428条の2により保証は書面で行わなければならない。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **民法（민법）：** 民法には詐欺防止法に相当する一般規定が存在しない。第105条は契約の自由を確立し、第527条以下は一般的な書面要件を課さずに契約の成立を規律する。不動産の売買に関する口頭契約を含む口頭契約は、当事者間では有効かつ執行可能である。
 
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 アメリカの詐欺防止法は、1677年のイングランドの詐欺防止法（29 Car. 2 c. 3）に直接由来し、特定の重要な契約の書面による証拠を要求することにより詐欺と偽証を防止するために制定された。すべての米国の州（およびコロンビア特別区）が詐欺防止法の何らかのバージョンを制定しているが、対象となる契約のカテゴリーおよび利用可能な例外は様々である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Uniform_Commercial_Code.jpg/1280px-Uniform_Commercial_Code.jpg" alt="統一商事法典(UCC)。第2-201条は500ドル以上の物品売買に書面を要求する。" loading="lazy" />
+<figcaption>統一商事法典(UCC)。第2-201条は500ドル以上の物品売買に書面を要求する。<span class="credit">Coolcaesar at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Uniform_Commercial_Code.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 伝統的なカテゴリー
 
@@ -103,6 +114,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 ドイツ法は、大陸法の伝統の法的形式に対する体系的アプローチを反映して、いかなる法制度においても最も包括的かつ差異化された方式要件制度のひとつを提供している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所(BGH)。BGB第311b条により、土地譲渡契約には公証(notarielle Beurkundung)が必要である。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所(BGH)。BGB第311b条により、土地譲渡契約には公証(notarielle Beurkundung)が必要である。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 方式のカテゴリー（BGB第125条〜第129条）
 

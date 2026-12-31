@@ -4,7 +4,8 @@ name: "Legal Certainty (Rechtssicherheit): Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Constitutional Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG"
+imageCredit: "Guido Radig at German Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legal_certainty"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ Legal certainty -- the principle that law must be sufficiently clear, stable, pr
 The Korean Constitutional Court derives the principle of legal certainty from the Rechtsstaatsprinzip, which it locates primarily in Article 1 (democratic republic), Article 10 (human dignity and pursuit of happiness), and the general structure of the Constitution:
 
 **Constitutional Court Decision 92Hun-Ka8 (1994):** The Court established that the Rechtsstaatsprinzip (법치국가원리) requires not merely formal legality (법률에 의한 행정) but substantive rule of law, including legal certainty, proportionality, and the protection of fundamental rights.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="The Constitutional Court of Korea in Seoul" loading="lazy" />
+<figcaption>The Constitutional Court of Korea in Seoul.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Components of Legal Certainty
 
@@ -71,6 +77,11 @@ The Korean Constitutional Court has been particularly active in applying legal c
 The primary American mechanism for ensuring statutory clarity is the vagueness doctrine, derived from the Due Process Clause:
 
 **Connally v. General Construction Co., 269 U.S. 385 (1926):** "A statute which either forbids or requires the doing of an act in terms so vague that men of common intelligence must necessarily guess at its meaning and differ as to its application violates the first essential of due process of law."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The Supreme Court of the United States in Washington, D.C" loading="lazy" />
+<figcaption>The Supreme Court of the United States in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 The vagueness doctrine serves two distinct functions:
 1. **Fair Notice:** Laws must give ordinary people fair warning of what conduct is prohibited.
@@ -118,6 +129,11 @@ The German Rechtssicherheit doctrine is the most developed and theoretically ela
 
 **1. Bestimmtheitsgebot (Requirement of Statutory Determinacy):**
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Kernwasser_Wunderland_-_Schneller_Br%C3%BCter_Kalkar_%280746%29.jpg/1280px-Kernwasser_Wunderland_-_Schneller_Br%C3%BCter_Kalkar_%280746%29.jpg" alt="The never-operated Kalkar fast-breeder reactor, subject of the Kalkar I decision on legislative determinacy" loading="lazy" />
+<figcaption>The never-operated Kalkar fast-breeder reactor, subject of the Kalkar I decision on legislative determinacy.<span class="credit">Raimond Spekking, <a href="https://commons.wikimedia.org/wiki/File:Kernwasser_Wunderland_-_Schneller_Br%C3%BCter_Kalkar_(0746).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 This component requires that statutes be sufficiently precise to enable citizens to understand their obligations:
 
 **BVerfGE 49, 168 (Kalkar I, 1978):** The Court addressed the specificity requirements for legislative delegations (Wesentlichkeitstheorie), holding that the legislature must itself decide all matters "essential" to the realization of fundamental rights and may not delegate these decisions to the executive without providing sufficient guidance.
@@ -164,6 +180,11 @@ The ECHR requires that interferences with qualified rights (Articles 8-11) be "p
 1. **Accessibility:** The law must be adequately accessible -- the citizen must be able to obtain an indication of the legal rules applicable to a given case.
 2. **Foreseeability:** The law must be formulated with sufficient precision to enable the citizen to regulate his conduct -- the citizen must be able to foresee, to a degree that is reasonable in the circumstances, the consequences which a given action may entail.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights" loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Malone v. United Kingdom (Application No. 8691/79, 1984):** The Court held that telephone surveillance by the UK police was not "in accordance with the law" because the legal framework governing interception was insufficiently clear and accessible, lacking adequate safeguards against arbitrary interference.
 
 **Rotaru v. Romania (Application No. 28341/95, Grand Chamber 2000):** The Court found that Romanian secret service data collection violated Article 8 because the governing law failed to meet foreseeability requirements, lacking clear limits on the scope of data that could be collected, stored, and used.
@@ -181,6 +202,11 @@ The ECtHR has progressively elevated the "quality of law" requirement:
 **General Principle:** The CJEU recognizes legal certainty as a general principle of EU law, requiring that EU legislation be clear, precise, and predictable in its application:
 
 **Amministrazione delle Finanze v. Salumi (Joined Cases 66, 127 and 128/79, 1980):** The Court affirmed that "the principle of legal certainty is part of the Community legal order" and that "in general, the principle of legal certainty precludes a Community measure from taking effect from a point in time before its publication."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="The Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg.<span class="credit">Cédric Puisney from Brussels, Belgium, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Plantanol GmbH (C-201/08, 2009):** The Court held that the principle of legal certainty requires that "rules imposing charges on the taxpayer must be clear and precise so that the taxpayer may know without ambiguity what are his rights and obligations and may take steps accordingly."
 

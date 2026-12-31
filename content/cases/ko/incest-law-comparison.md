@@ -4,7 +4,8 @@ name: "근친상간법: 초국가적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "가족법", "성범죄"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG"
+imageCredit: "Guido Radig at German Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legality_of_incest"
 lastUpdated: "2026-03-11"
@@ -49,6 +50,11 @@ lastUpdated: "2026-03-11"
 **족외혼과 동성동본 금혼 규정:** 2005년까지 민법 제809조 제1항은 동일한 성씨와 본관을 공유하는 사람 간의 혼인을 금지했다(동성동본 금혼, dongseonggonbon geumhon). 이는 유교적 부계 친족 원칙에서 유래한 규정이었다. 이 금지는 서양의 근친상간법보다 사실상 더 넓은 범위로, 여러 세대에 걸쳐 분리된 경우에도 부계 조상을 공유하는 원거리 친족 간의 혼인을 금지했다.
 
 **헌법재판소 결정 97헌가12 (1997년):** 법원은 동성동본 혼인 금지가 혼인의 권리와 평등권을 침해한다고 판시하며 위헌으로 결정했다. 이 조항은 2005년 개정으로 정식 폐지되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/South_Korean_Constitutional_Court_building.jpg/500px-South_Korean_Constitutional_Court_building.jpg" alt="헌법재판소" loading="lazy" />
+<figcaption>1997년 동성동본 금혼 규정에 대해 헌법불합치 결정을 내린 헌법재판소.<span class="credit">Wndeowjdqh, <a href="https://commons.wikimedia.org/wiki/File:South_Korean_Constitutional_Court_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 집행
 
@@ -149,6 +155,11 @@ lastUpdated: "2026-03-11"
 - 유럽적 합의의 부재를 고려할 때 국가들은 이 영역에서 넓은 판단 여지를 향유함 -- 일부 회원국(프랑스, 벨기에, 네덜란드, 스페인, 터키)이 합의한 성인 간 근친상간을 비범죄화한 반면 다수는 형사적 금지를 유지
 - 독일 입법부는 가족 구조의 보호, 유전적 해악 방지, 가족 내 권력 역학에서의 착취 방지를 고려할 권리가 있었음
 - **결론:** 제8조 위반 없음. 합의한 성인 간 근친상간의 범죄화는 독일의 판단 여지 내에 속함.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Strasbourg-_European_Court_of_Human_Rights.jpg/1280px-Strasbourg-_European_Court_of_Human_Rights.jpg" alt="유럽인권재판소 법정" loading="lazy" />
+<figcaption>Stübing v. Germany(2012)에서 독일의 형제자매 근친상간 처벌이 제8조 위반이 아니라고 판단한 유럽인권재판소.<span class="credit">CherryX, <a href="https://commons.wikimedia.org/wiki/File:Strasbourg-_European_Court_of_Human_Rights.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 유럽의 현황
 

@@ -4,7 +4,8 @@ name: "児童監護権：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["家族法", "児童の権利", "民法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg/1280px-Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg"
+imageCredit: "Jakub Hałun, <a href=\"https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations,_New_York_City,_20231001_1103_1006.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_custody"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国における児童監護権は、主に民法（민법）第837条（離婚時の監護権決定）、第909条（親権）、および第912条（親権の行使）によって規律される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの大法院庁舎" loading="lazy" />
+<figcaption>韓国の家庭法院は民法第837条・第909条・第912条に基づき監護を定め、大法院が最終審となる。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **第837条：** 離婚に際して、両親は合意により子の監護権者を決定する。合意に至れない場合、または合意が不可能な場合、家庭裁判所はいずれかの親の請求により監護権を決定する。裁判所は状況が必要とする場合、いつでも監護取決めを変更できる。
 
@@ -101,6 +107,11 @@ lastUpdated: "2026-03-11"
 
 最高裁判所は、第14修正条項適正手続条項の下で、子の養育と教育を指導する親の基本的権利を認めている（Troxel v. Granville, 530 U.S. 57 (2000)）。この権利は親の決定への国家介入を制限するが、二人の適格な親の間で監護権をどのように配分すべきかを指示するものではない。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>連邦最高裁判所は Troxel v. Granville（2000年）で、子の監護・養育を決定する親の権利を修正第14条上の基本的権利と認めた。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -110,6 +121,11 @@ lastUpdated: "2026-03-11"
 ### 共同親権（gemeinsames Sorgerecht）
 
 **婚姻夫婦：** 共同親権はいずれかの親が単独親権を申請しない限り、離婚後も自動的に継続する。裁判所は子の最善の利益に資する場合にのみ一方の親に単独親権を付与できる（BGB第1671条）。実務上、離婚の約95パーセントで共同親権が維持されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="カールスルーエの連邦憲法裁判所庁舎" loading="lazy" />
+<figcaption>連邦憲法裁判所は2010年（1 BvR 420/09）、非婚の父が母の同意なしには共同配慮権を得られないとする規定を違憲とした。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **非婚の夫婦：** 2013年以前は、婚外に生まれた子の母が単独親権を有し、父は母の同意がある場合にのみ共同親権を取得できた。これは以下を受けて改革された：
 
@@ -143,6 +159,11 @@ UNCRCは米国を除く全法域で批准されており、以下を確立する
 ### ECHR第8条の判例法
 
 ECHRは第8条の下で広範な監護関連判例法を展開してきた：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>大法廷は Neulinger and Shuruk v. Switzerland（2010年）で、監護および子の返還手続では子の最善の利益が最優先されなければならないと判示した。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Neulinger and Shuruk v. Switzerland (Application No. 41615/07, Grand Chamber, July 6, 2010)：** 裁判所は、監護および返還手続きにおいて、子の最善の利益が最も重要な考慮事項でなければならず、国内当局は家族状況全体の詳細な調査を実施しなければならないと判示した。
 

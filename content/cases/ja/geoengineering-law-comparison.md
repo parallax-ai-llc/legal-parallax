@@ -4,7 +4,8 @@ name: "ジオエンジニアリングのガバナンス：法域横断的法的�
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["環境法", "国際法", "気候政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Pinatubo91eruption_plume.jpg/1280px-Pinatubo91eruption_plume.jpg"
+imageCredit: "Dave Harlow, USGS, <a href=\"https://commons.wikimedia.org/wiki/File:Pinatubo91eruption_plume.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Climate_engineering"
 lastUpdated: "2026-03-11"
@@ -91,6 +92,11 @@ lastUpdated: "2026-03-11"
 
 TABはジオエンジニアリングのガバナンスに関して2つの影響力のある報告書を作成した：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bundestag_Plenarsaal_24.06.2023_1.jpg/1280px-Bundestag_Plenarsaal_24.06.2023_1.jpg" alt="気候工学について報告した技術評価局（TAB）を擁するドイツ連邦議会の本会議場。" loading="lazy" />
+<figcaption>気候工学について報告した技術評価局（TAB）を擁するドイツ連邦議会の本会議場。<span class="credit">Chaddy, <a href="https://commons.wikimedia.org/wiki/File:Bundestag_Plenarsaal_24.06.2023_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **TAB報告書第152号（2012年）――「ジオエンジニアリング」：** CDRおよびSRM技術の技術的実現可能性、リスクおよびガバナンスの課題を検討した包括的な評価。報告書は、SRM技術がその越境的影響と一方的展開の可能性により根本的なガバナンスの課題を提起すると結論付け、予防原則に基づく国際的ガバナンス枠組みを勧告した。
 
 **TAB報告書（2022年）――「気候工学再考」：** 2012年以降のジオエンジニアリング技術とガバナンスの進展を検証した更新版評価であり、排出削減の不十分な進展を踏まえたCDR展開の緊急性の高まりを指摘する一方、SRMのガバナンスギャップに関する懸念を再確認した。
@@ -117,6 +123,11 @@ TABはジオエンジニアリングのガバナンスに関して2つの影響�
 
 ロンドン議定書（廃棄物等の投棄による海洋汚染の防止に関する条約の1996年議定書）の2013年改正は、海洋ジオエンジニアリングを具体的に扱う第6条bisを追加した。この改正は海洋ベースの気候介入に対する規制枠組みを確立し、評価枠組みと許可制度を要求している。当初は海洋肥沃化に焦点を当てていたが、2023年にその他の海洋ジオエンジニアリング技術にも拡大された。同改正は批准数の不足により未だ発効していない。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/NASA_satellite_view_of_Southern_Ocean_phytoplankton_bloom.jpg/1280px-NASA_satellite_view_of_Southern_Ocean_phytoplankton_bloom.jpg" alt="南大洋の植物プランクトンの大増殖。海洋鉄散布はこのような増殖を起こそうとする手法で、2013年のロンドン議定書改正で規制される。" loading="lazy" />
+<figcaption>南大洋の植物プランクトンの大増殖。海洋鉄散布はこのような増殖を起こそうとする手法で、2013年のロンドン議定書改正で規制される。<span class="credit">NASA, <a href="https://commons.wikimedia.org/wiki/File:NASA_satellite_view_of_Southern_Ocean_phytoplankton_bloom.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### UNFCCCおよびパリ協定
 
 UNFCCC（1992年）もパリ協定（2015年）もジオエンジニアリングを明示的に扱っていない。しかし、いくつかの規定が関連している：
@@ -137,6 +148,11 @@ UNFCCC（1992年）もパリ協定（2015年）もジオエンジニアリング
 
 **KlimaSeniorinnen v. Switzerland（申請番号53600/20、大法廷2024年4月9日判決）：** 大法廷は欧州人権条約第8条の違反を認定し、スイスが温室効果ガス削減のための適切な定量的目標とタイムラインを設定しなかったことにより積極的義務を遵守しなかったと判示した。ジオエンジニアリングを直接扱うものではないが、この画期的な判決は各国が効果的な気候行動をとる執行可能な義務を負うことを確認しており、各国が気候対応の一環としてジオエンジニアリングを追求することを義務付けられるか、または許可されるかに関する将来の決定に影響を及ぼす可能性がある。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="KlimaSeniorinnen v. Switzerland（2024年）で国家の気候保護義務を認めた欧州人権裁判所。" loading="lazy" />
+<figcaption>KlimaSeniorinnen v. Switzerland（2024年）で国家の気候保護義務を認めた欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 比較分析
 
 ### ガバナンスの空白
@@ -146,6 +162,11 @@ UNFCCC（1992年）もパリ協定（2015年）もジオエンジニアリング
 ### CDRとSRMのガバナンスの乖離
 
 CDRとSRMに対するガバナンスアプローチの間に明確な乖離が生じている。CDR技術は既存の規制枠組みにますます統合されている：韓国の炭素中立法、米国の45Q税額控除、およびEU CCS指令はすべてCDR展開の法的経路を提供している。SRM技術は依然としてほとんど規制されておらず、CBDモラトリアムと萌芽的なOSTP研究計画のみが何らかの枠組みを提供している。この乖離は、CDRの相対的な政治的受容可能性と2つのアプローチの根本的に異なるリスクプロファイルの両方を反映している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Climeworks-Anlage.jpg/1280px-Climeworks-Anlage.jpg" alt="2015年にベルンで展示されたクライムワークスの直接空気回収装置。二酸化炭素除去（CDR）技術の一例。" loading="lazy" />
+<figcaption>2015年にベルンで展示されたクライムワークスの直接空気回収装置。二酸化炭素除去（CDR）技術の一例。<span class="credit">TRx340, <a href="https://commons.wikimedia.org/wiki/File:Climeworks-Anlage.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 予防原則とイノベーション重視のアプローチ
 

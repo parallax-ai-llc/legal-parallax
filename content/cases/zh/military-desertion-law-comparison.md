@@ -4,7 +4,8 @@ name: "军事脱逃：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "军事法", "人权法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/The_Pentagon_January_2008.jpg/1280px-The_Pentagon_January_2008.jpg"
+imageCredit: "David B. Gleason from Chicago, IL, <a href=\"https://commons.wikimedia.org/wiki/File:The_Pentagon_January_2008.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Desertion"
 lastUpdated: "2026-03-11"
@@ -91,9 +92,19 @@ lastUpdated: "2026-03-11"
 
 伯格达尔中士于2009年6月30日离开其在阿富汗帕克提卡省的岗位，被塔利班武装分子俘获，在囚禁中度过五年，于2014年5月在一次引发争议的囚犯交换中获释。伯格达尔被控脱逃（第85条）和临敌不当行为（第99条）。2017年10月，他认罪并被判处不名誉退伍、降为一等兵（E-1）和没收军饷，但未判处监禁——这一判决引发了重大政治争议。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/USA_PFC_BoweBergdahl_ACU_Cropped.png/500px-USA_PFC_BoweBergdahl_ACU_Cropped.png" alt="2009年在阿富汗失踪前担任一等兵的鲍·伯格达尔" loading="lazy" />
+<figcaption>2009年在阿富汗失踪前担任一等兵的鲍·伯格达尔<span class="credit">United States Army, <a href="https://commons.wikimedia.org/wiki/File:USA_PFC_BoweBergdahl_ACU_Cropped.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 埃迪·斯洛维克：最后一名被处决的脱逃者
 
 二等兵埃迪·斯洛维克是自南北战争以来唯一因脱逃被处决的美国士兵。斯洛维克于1944年10月在法国脱离部队，随后受到军事法庭审判、定罪，并于1945年1月31日被行刑队枪决。该案作为脱逃理论上可适用的极刑例证而具有历史意义，但此后80多年未被使用表明脱逃罪死刑实际上已废止。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Plot_%22E%22%2C_Oise-Aisne_American_Cemetery.jpg/500px-Plot_%22E%22%2C_Oise-Aisne_American_Cemetery.jpg" alt="埃迪·斯洛维克1987年前安葬于此的瓦兹-埃纳美军公墓E区" loading="lazy" />
+<figcaption>埃迪·斯洛维克1987年前安葬于此的瓦兹-埃纳美军公墓E区<span class="credit">Timothy O'Connor, <a href="https://commons.wikimedia.org/wiki/File:Plot_%22E%22,_Oise-Aisne_American_Cemetery.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 越战时期脱逃
 
@@ -137,6 +148,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院
 
 **Bayatyan v. Armenia [GC] (Application No. 23459/03, 2011)：** 大审判庭的里程碑式裁决确立了良心拒服兵役权受第9条（思想、良心和宗教自由）保护。法院推翻了此前认为第4(3)(b)条——将兵役排除在"强迫劳动"定义之外——隐含地将良心拒服兵役排除在公约保护之外的立场。法院裁定，在缺乏替代文职服务选项的情况下，起诉和监禁一名拒绝服兵役的耶和华见证人违反了第9条。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲人权法院<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Adyan and Others v. Armenia (Application No. 75604/11, 2017)：** 法院认定，即使存在替代服役，该服役也必须具有真正的文职性质。亚美尼亚的替代服役由军方监督并包含军事纪律要素，不符合Bayatyan案确立的要求。
 

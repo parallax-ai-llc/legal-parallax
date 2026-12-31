@@ -4,7 +4,8 @@ name: "القسوة على الحيوانات: تحليل قانوني مقار�
 date: "2026-03-11"
 nationality: "مقارن"
 occupation: ["القانون الجنائي", "رعاية الحيوان", "القانون البيئي"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Dog_in_animal_shelter_in_Washington%2C_Iowa.jpg/1280px-Dog_in_animal_shelter_in_Washington%2C_Iowa.jpg"
+imageCredit: "Nhandler, <a href=\"https://commons.wikimedia.org/wiki/File:Dog_in_animal_shelter_in_Washington%2C_Iowa.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.5\">CC BY 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cruelty_to_animals"
 lastUpdated: "2026-03-11"
@@ -29,6 +30,11 @@ lastUpdated: "2026-03-11"
 ### الإطار القانوني
 
 ترتكز قوانين القسوة على الحيوانات في كوريا الجنوبية على **قانون حماية الحيوان** (동물보호법، القانون رقم 14651)، الصادر أول مرة عام 1991 والمُعدّل جوهرياً عدة مرات، آخرها في 2024.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="مبنى الجمعية الوطنية في يويدو بسيول." loading="lazy" />
+<figcaption>مبنى الجمعية الوطنية في يويدو بسيول.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### العقوبات
 
@@ -56,6 +62,11 @@ lastUpdated: "2026-03-11"
 
 **United States v. Stevens, 559 U.S. 460 (2010):** أبطلت المحكمة العليا القانون الأصلي لعام 1999 الذي يجرم تصوير القسوة على الحيوانات باعتباره قيداً غير دستوري على حرية التعبير بموجب التعديل الأول. استجاب الكونغرس بسن قانون حظر فيديوهات سحق الحيوانات لعام 2010، الذي وُسّع لاحقاً ليصبح قانون PACT في 2019.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="مبنى الكابيتول مقر الكونغرس الأمريكي في واشنطن العاصمة." loading="lazy" />
+<figcaption>مبنى الكابيتول مقر الكونغرس الأمريكي في واشنطن العاصمة.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## ألمانيا
 
 ### الإطار القانوني
@@ -74,11 +85,21 @@ lastUpdated: "2026-03-11"
 
 يمكن للمحاكم أيضاً فرض **حظر حيازة الحيوانات** (Tierhalteverbot) لمدة سنة إلى خمس سنوات، أو إلى أجل غير مسمى.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="قاعة الجلسات العامة للبوندستاغ الألماني في مبنى الرايخستاغ." loading="lazy" />
+<figcaption>قاعة الجلسات العامة للبوندستاغ الألماني في مبنى الرايخستاغ.<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## المحكمة الأوروبية لحقوق الإنسان والاتحاد الأوروبي
 
 ### إطار الاتحاد الأوروبي القانوني
 
 **المادة 13 من معاهدة عمل الاتحاد الأوروبي (TFEU)**: تعترف بالحيوانات ككائنات واعية وتشترط مراعاة متطلبات رعاية الحيوان في صياغة وتنفيذ السياسات.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="قاعة الجلسات العامة للبرلمان الأوروبي في ستراسبورغ." loading="lazy" />
+<figcaption>قاعة الجلسات العامة للبرلمان الأوروبي في ستراسبورغ.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### اجتهادات المحكمة الأوروبية لحقوق الإنسان
 

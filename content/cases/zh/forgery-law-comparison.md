@@ -4,7 +4,8 @@ name: "伪造罪：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "文书欺诈", "财产犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/KOR_ePassport.jpg"
+imageCredit: "Globalpasser, <a href=\"https://commons.wikimedia.org/wiki/File:KOR_ePassport.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Forgery"
 lastUpdated: "2026-03-11"
@@ -64,6 +65,11 @@ lastUpdated: "2026-03-11"
 **最高法院判决2004Do5904（2005年）——"文书"的范围：** 韩国最高法院澄清，伪造罪条款中"文书"的概念延伸至任何体现事实陈述或意思表示且可归属于特定发出者的书面文件。该判决扩大了伪造法的适用范围，将某些电子打印输出物涵盖在内，当其在法律交易中作为证据使用时亦可构成伪造。
 
 **首尔中央地方法院——学历证书伪造网络（2010年代）：** 一次重大起诉针对一个大规模制造假冒大学文凭和职业资格证书的网络。组织者被以第225条（公文书伪造）定罪，因为韩国的大学文凭被视为公共机构的文书。量刑范围从三年到七年有期徒刑不等，反映了法院认为系统性的学历欺诈破坏了公众对资格认证体系的信任。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 美国
 
@@ -154,6 +160,11 @@ lastUpdated: "2026-03-11"
 
 **BGH 5 StR 318/19（2020年）——团伙身份证件伪造：** 法院将第267条第4款适用于一个跨越多个欧盟成员国制作和分发伪造身份证件的犯罪网络。量刑范围从三年到八年有期徒刑不等，反映了该犯罪活动的有组织性和营业性特征及其对申根区跨境法律交易安全的威胁。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国联邦最高法院(BGH)" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院(BGH)<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权公约与欧盟
 
 ### 《欧洲人权公约》框架
@@ -209,6 +220,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲刑警组织和欧洲司法合作署的协调
 
 欧洲刑警组织的欧洲严重和有组织犯罪中心（ESOCC）协调对文书伪造网络的跨境调查。欧洲司法合作署促进多管辖区伪造案件的司法合作，特别是涉及在申根区生产或分发伪造身份证件的案件。欧洲刑警组织发布的年度威胁评估一贯将文书伪造确定为欧盟内部有组织犯罪、恐怖主义和非法移民的关键推手。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/38/Europol_Headquarters%2C_The_Hague%2C_Netherlands_-_20100609.jpg" alt="位于海牙的欧洲刑警组织总部" loading="lazy" />
+<figcaption>位于海牙的欧洲刑警组织总部<span class="credit">Pikachu., <a href="https://commons.wikimedia.org/wiki/File:Europol_Headquarters,_The_Hague,_Netherlands_-_20100609.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

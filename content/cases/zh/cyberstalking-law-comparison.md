@@ -4,7 +4,8 @@ name: "网络跟踪骚扰：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "刑法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Photo by Mr. Kjetil Ree., <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cyberstalking"
 lastUpdated: "2026-03-16"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-16"
 ### 《跟踪骚扰犯罪处罚法》（스토킹범죄의 처벌 등에 관한 법률，2021年）
 
 该法于2021年4月20日颁布，全面界定和惩治跟踪骚扰行为：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg" alt="首尔汝矣岛的国会议事堂" loading="lazy" />
+<figcaption>经过数十年的倡导，国会于2021年制定《跟踪骚扰犯罪处罚法》，首次全面将跟踪骚扰入罪。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **第2条（定义）：**
 - **跟踪骚扰行为（스토킹행위）：** 针对特定人、违背其意愿、引起焦虑或恐惧的以下任何行为：
@@ -178,6 +184,11 @@ lastUpdated: "2026-03-16"
 
 **NetzDG** 对在德国拥有200万以上注册用户的社交媒体平台施加义务：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="联邦议院所在的柏林国会大厦" loading="lazy" />
+<figcaption>联邦议院于2017年通过NetzDG，对在德国注册用户超过200万的社交媒体平台施加义务。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 - 建立有效的违法内容投诉管理程序，包括构成Nachstellung的内容。
 - 在收到通知后24小时内删除"明显违法"内容。
 - 在收到通知后七天内删除其他违法内容。
@@ -216,6 +227,11 @@ lastUpdated: "2026-03-16"
 
 **第34条（跟踪骚扰）：** "各缔约方应采取必要的立法或其他措施，确保将有意反复实施针对他人的威胁行为、使其担心自身安全的行为定为犯罪。"解释性报告阐明跟踪骚扰包括"跟踪某人、通过任何可用的通信手段（包括现代通信工具）与某人进行不受欢迎的通信"以及"通过滥用个人数据监控某人的活动。"
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Council_of_Europe_Agora_building_in_Strasbourg.JPG/1280px-Council_of_Europe_Agora_building_in_Strasbourg.JPG" alt="斯特拉斯堡的欧洲委员会阿戈拉大楼" loading="lazy" />
+<figcaption>欧洲委员会《伊斯坦布尔公约》（2011年）第34条要求缔约国将跟踪骚扰入罪。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Agora_building_in_Strasbourg.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **第33条（心理暴力）：** 要求将"通过胁迫或威胁严重损害某人心理完整性"的行为定为犯罪。
 
 **第53条（禁止令或保护令）：** 要求各国确保"为所有形式暴力的受害者提供适当的禁止令或保护令"，包括跟踪骚扰，且此类命令应"立即生效"并"独立于其他法律程序或作为其他法律程序的补充。"
@@ -225,6 +241,11 @@ lastUpdated: "2026-03-16"
 ### 《欧盟数字服务法》（Regulation 2022/2065）
 
 **DSA** 自2024年2月17日起全面适用，对在线平台施加与网络跟踪骚扰相关的义务：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="布鲁塞尔欧盟委员会总部贝尔莱蒙大楼" loading="lazy" />
+<figcaption>自2024年2月17日起全面适用的《数字服务法》由欧盟委员会对超大型在线平台执行。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - **第16条：** 用户必须能够向平台举报违法内容，包括网络跟踪骚扰内容。
 - **第20条：** 平台必须说明内容审核决定的理由并提供内部投诉机制。

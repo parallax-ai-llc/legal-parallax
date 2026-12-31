@@ -4,7 +4,8 @@ name: "卖淫：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "性工作政策", "人权"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg"
+imageCredit: "Wei-Te Wong, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prostitution"
 lastUpdated: "2026-03-11"
@@ -171,6 +172,11 @@ ProstSchG的实施参差不齐。包括巴登-符腾堡州、柏林、汉堡、�
 #### M.A. and Others v. France（2024年）
 
 欧洲人权法院关于卖淫监管最重要的裁决是**M.A. and Others v. France**案（申请编号63664/19等），于2024年7月25日作出裁决。该案挑战法国2016年4月13日第2016-444号法律，该法将购买性服务行为入罪（处以1,500欧元罚款，再犯加至3,750欧元），同时将卖淫行为除罪化——即所谓的"北欧模式"或"打击需求"方法。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡人权宫。欧洲人权法院于2024年就M.A. and Others v. France案作出判决。" loading="lazy" />
+<figcaption>斯特拉斯堡人权宫。欧洲人权法院于2024年就M.A. and Others v. France案作出判决。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **申诉人：**261名不同国籍的男性和女性，在法国从事性工作。他们主张，2016年法律将其客户行为入罪侵犯了他们在《公约》第2条（生命权）、第3条（禁止不人道待遇）和第8条（尊重私人生活的权利）下的权利，认为该法将他们推入更危险的工作条件。
 

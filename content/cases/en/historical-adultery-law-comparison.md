@@ -4,7 +4,8 @@ name: "Adultery Law: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Family Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Statue-Augustus.jpg/1280px-Statue-Augustus.jpg"
+imageCredit: "Till Niermann, <a href=\"https://commons.wikimedia.org/wiki/File:Statue-Augustus.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adultery"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ Mesopotamian legal codes consistently treated adultery as an offense committed b
 - **Tablet A, Law 13:** If a wife goes to a man's house and he has intercourse with her knowing she is married, both the man and the woman shall be put to death.
 - **Tablet A, Law 15:** If a man catches another man with his wife, and the cuckolded husband kills both, he bears no guilt. If he brings them before the king or judges, and proves the case, the king may punish both as the husband sees fit -- if the husband puts his wife to death, he must also put the man to death; if he cuts off his wife's nose, he must castrate the man and have his face mutilated. This law gave the husband the power to determine the punishment, but required proportionality between the penalties imposed on the two offenders.
 - **Tablet A, Law 16:** Consent of the woman was irrelevant -- if a man had intercourse with another man's wife, even with her consent, he was liable as if it were against her will.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="The stele of the Code of Hammurabi, whose provisions punished adultery by a wife and her lover." loading="lazy" />
+<figcaption>The stele of the Code of Hammurabi, whose provisions punished adultery by a wife and her lover.<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### Egyptian Adultery Law
 
@@ -107,6 +113,11 @@ The Tang Code formalized the Confucian seven grounds on which a husband could di
 7. Theft (竊盗)
 
 However, the code also provided "Three Conditions for Non-Divorce" (三不去, san buqu): the wife could not be divorced if she had mourned her parents-in-law for three years, if the family had become wealthy after the marriage, or if she had no family to return to.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/54/Confucius_Tang_Dynasty.jpg" alt="Confucius teaching, after a portrait attributed to the Tang painter Wu Daozi." loading="lazy" />
+<figcaption>Confucius teaching, after a portrait attributed to the Tang painter Wu Daozi.<span class="credit">Wu Daozi, <a href="https://commons.wikimedia.org/wiki/File:Confucius_Tang_Dynasty.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Korean Legal Tradition
 
@@ -174,6 +185,11 @@ Secular courts retained jurisdiction over the violent aspects of adultery, parti
 - **Fuero Juzgo (Visigothic Code, 654 CE):** Title III, v permitted the husband who caught an adulterous wife in the act to kill both wife and paramour without penalty, provided he killed both and not just one.
 - **Beaumanoir, Coutumes de Beauvaisis (c. 1283):** Recorded that in the Beauvaisis region, the penalties for adultery included public shaming rituals: the guilty parties were paraded naked through the streets, sometimes tied together.
 - **The Constitutio Criminalis Carolina (1532):** Article 120 addressed adultery, prescribing corporal punishment and, for aggravated cases, death. However, enforcement was uneven, and by the 16th century, most jurisdictions had shifted toward fines and public penance.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Gratian.jpg" alt="Gratian, compiler of the Decretum (c. 1140), in a 13th-century manuscript." loading="lazy" />
+<figcaption>Gratian, compiler of the Decretum (c. 1140), in a 13th-century manuscript.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Gratian.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Punitive Spectacles
 

@@ -4,7 +4,8 @@ name: "コーポレートガバナンス：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["会社法", "証券規制", "取締役会運営"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Broad_Street_facade%2C_20231002_1720_1842.jpg/1280px-New_York_Stock_Exchange_Broad_Street_facade%2C_20231002_1720_1842.jpg"
+imageCredit: "Jakub Hałun, <a href=\"https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Broad_Street_facade,_20231002_1720_1842.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporate_governance"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 
 循環出資、家族支配、複雑なグループ内取引を特徴とするチェボルシステムは、ガバナンス改革の主要な対象であった：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="釜山の韓国取引所本社" loading="lazy" />
+<figcaption>財閥のガバナンス改革は、主に釜山に本社を置く韓国取引所に上場する大規模な同族支配グループを対象としている。<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **循環出資の禁止：** 独占規制および公正取引に関する法律（독점규제 및 공정거래에 관한 법률）は2014年に改正され、大企業集団（공시대상 기업집단）の関連会社間の新たな循環出資を禁止した。
 
 **開示の強化：** チェボル関連会社は、グループ内取引、所有構造、支配家族の事業活動に関する詳細な開示を公正取引委員会（공정거래위원회）に提出しなければならない。
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-11"
 ### デラウェア州会社法
 
 フォーチュン500企業の約68%および全上場企業の50%超がデラウェア州で設立されている。デラウェア州一般会社法（DGCL）およびデラウェア衡平法裁判所の判例が、支配的なガバナンス枠組みを提供している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Leonard_L._Williams_Justice_Center.jpg/1280px-Leonard_L._Williams_Justice_Center.jpg" alt="デラウェア州ウィルミントンのLeonard L. Williams司法センター" loading="lazy" />
+<figcaption>米国会社法を主導する信認義務の判例を築いてきたDelaware衡平法裁判所は、ウィルミントンのLeonard L. Williams司法センターに置かれている。<span class="credit">Farragutful, <a href="https://commons.wikimedia.org/wiki/File:Leonard_L._Williams_Justice_Center.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **経営判断原則：** 衡平法裁判所は、取締役の経営上の決定が十分な情報に基づき、誠実に、会社の最善の利益のためになされたとの推定を適用する（Aronson v. Lewis, 473 A.2d 805 (Del. 1984)）。この推定は、原告が取締役の利益相反、不誠実、または情報不足を証明した場合にのみ覆される。
 
@@ -96,6 +107,11 @@ lastUpdated: "2026-03-11"
 
 1976年の共同決定法（Mitbestimmungsgesetz, MitbestG）は、従業員2,000名超の企業に対し、Aufsichtsratに同数代表（対等共同決定）を設置することを義務付けている：メンバーの半数は株主により、半数は従業員により選出される。株主代表により選出されるAufsichtsrat議長は、可否同数の場合に決定票を有する。従業員500名から2,000名の企業は、3分の1参加法（Drittelbeteiligungsgesetz, DrittelbG）に基づく3分の1の共同決定に服する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Wolfsburg%2C_Volkswagenwerk_--_2009_--_0822.jpg/1280px-Wolfsburg%2C_Volkswagenwerk_--_2009_--_0822.jpg" alt="ドイツ・ヴォルフスブルクのフォルクスワーゲン工場の発電所" loading="lazy" />
+<figcaption>ヴォルフスブルクのフォルクスワーゲンのような大企業は1976年の共同決定法（MitbestG）による同数共同決定の対象となり、従業員が監査役会（Aufsichtsrat）の半数を選出する。<span class="credit">Dietmar Rabich, <a href="https://commons.wikimedia.org/wiki/File:Wolfsburg,_Volkswagenwerk_--_2009_--_0822.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### ドイツ・コーポレートガバナンス・コーデックス（DCGK）
 
 DCGKは2022年に最も直近の更新がなされ、AktG第161条に基づく「遵守するか説明する」原則で運用されている。上場企業は毎年、どの勧告に従っているかを宣言し、逸脱について説明しなければならない。主要な勧告には、Vorstand議長とAufsichtsrat議長の分離、監査委員会の構成と専門性、多様性目標、役員報酬の透明性が含まれる。
@@ -123,6 +139,11 @@ DCGKは2022年に最も直近の更新がなされ、AktG第161条に基づく�
 ### 企業サステナビリティ・デューデリジェンス指令（CSDDD）
 
 指令2024/1760（CSDDD）は2024年6月13日に採択され、大規模なEUおよび非EU企業に対し、その事業およびバリューチェーンにおける人権および環境への悪影響を特定、防止、軽減、説明することを義務付けている。企業はパリ協定に整合した気候移行計画を策定しなければならない。同指令は、企業がデューデリジェンス義務を遵守せず損害が生じた場合の民事責任を規定している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="ブリュッセルの欧州委員会本部ベルレモン・ビル" loading="lazy" />
+<figcaption>ブリュッセルの欧州委員会が提案したCSDDDは、2024年6月13日に指令2024/1760として採択された。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### EUタクソノミー規則
 

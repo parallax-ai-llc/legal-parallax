@@ -4,7 +4,8 @@ name: "징벌적 손해배상: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["불법행위법", "민사 구제수단", "기업 책임"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Exxon_Valdez_Aerial.jpg/1280px-Exxon_Valdez_Aerial.jpg"
+imageCredit: "Exxon Valdez Oil Spill Trustee Council, <a href=\"https://commons.wikimedia.org/wiki/File:Exxon_Valdez_Aerial.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Punitive_damages"
 lastUpdated: "2026-03-11"
@@ -52,6 +53,11 @@ lastUpdated: "2026-03-11"
 
 한국 법원은 징벌적 배상 배수 적용에 있어 비교적 보수적이다. 대법원은 최대 배수가 추정적 배상액이 아닌 상한을 나타낸다고 강조하며, 법원이 적절한 배수를 결정할 때 비난가능성의 정도, 피고의 재정능력, 손해의 심각성, 피고의 위반 후 행위를 고려해야 한다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원 청사." loading="lazy" />
+<figcaption>서울 서초동의 대법원 청사.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 법적 체계
@@ -61,6 +67,11 @@ lastUpdated: "2026-03-11"
 ### 헌법적 제한
 
 연방대법원은 일련의 획기적 판결을 통해 징벌적 손해배상에 대한 적법절차상 제약을 부과해왔다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="BMW v. Gore(1996)와 State Farm v. Campbell(2003)에서 적법절차로 징벌적 손해배상을 제한한 미국 연방대법원." loading="lazy" />
+<figcaption>BMW v. Gore(1996)와 State Farm v. Campbell(2003)에서 적법절차로 징벌적 손해배상을 제한한 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **BMW of North America, Inc. v. Gore, 517 U.S. 559 (1996):** 법원은 징벌적 손해배상 판정의 합헌성을 평가하기 위한 세 가지 "지표(guideposts)"를 제시하였다: (1) 피고 비위의 비난가능성 정도, (2) 실제 또는 잠재적 손해와 징벌적 배상 판정액 간의 격차, (3) 징벌적 배상과 비교 가능한 사건에서 인가 또는 부과된 민사 제재 간의 차이.
 
@@ -97,6 +108,11 @@ Clayton Act 제4조 (15 U.S.C. Section 15)는 "반독점법에서 금지하는 �
 
 연방대법원(Bundesgerichtshof)은 1992년 6월 4일 결정(IX ZR 149/91)에서 선도적 판례를 확립하며, 미국 징벌적 손해배상 판결은 민사소송법(ZPO) 제328조 제1항 제4호에 따른 공서양속(ordre public) 사유로 독일에서 집행할 수 없다고 판시하였다. 법원은 징벌적 손해배상이 민사 구제수단으로 위장한 형사 제재에 해당하며, 민사법과 형사법의 분리라는 독일 헌법 원칙(Trennungsprinzip)에 위반한다고 논증하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="1992년 미국 징벌적 손해배상 판결의 독일 내 집행을 거부한 연방대법원." loading="lazy" />
+<figcaption>1992년 미국 징벌적 손해배상 판결의 독일 내 집행을 거부한 연방대법원.<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### 위자료 (Schmerzensgeld)
 
 BGB 제253조 제2항은 신체, 건강, 자유 또는 성적 자기결정권 침해 사건에서 비재산적 손해에 대한 배상(Schmerzensgeld)을 허용한다. 독일 법원은 시간이 지남에 따라 위자료 배상액을 인상해왔으나, 이러한 배상은 본질적으로 보상적이다. 연방대법원은 위자료의 이중 기능 -- 보상과 만족(Genugtuungsfunktion) -- 을 인정하였으나, 현대 판례에서 만족 기능은 점차 경시되고 있다.
@@ -114,6 +130,11 @@ GDPR 제82조는 "본 규정의 위반으로 인해 재산적 또는 비재산�
 ### 유럽인권재판소
 
 유럽인권재판소는 국내법이 적절한 배상을 제공하지 않는 경우 제41조에 따라 피해 당사자에게 "공정한 만족(just satisfaction)"을 부여한다. 공정한 만족은 형식적으로 보상적이나, 여러 대재판부 결정에서 징벌적 또는 억제적 기능을 수행하는 것으로 보이는 금액이 포함되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Varnava and Others v. Turkey (Application No. 16064/90, 대재판부 판결, 2009년 9월 18일):** 북키프로스 실종자 운명 조사에 관한 터키의 의무 불이행 사건에서, 법원은 각 신청인에게 비재산적 손해로 12,000유로를 배상하였으며, 이 금액은 순수한 보상적 고려보다는 위반의 중대성을 반영하는 것으로 보였다.
 

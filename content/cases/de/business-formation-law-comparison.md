@@ -4,7 +4,8 @@ name: "Unternehmensgründung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Gesellschaftsrecht", "Handelsrecht", "Unternehmertum"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Handelsregister_Bremen_H_Schuette_Gieseken_Co_1891.jpg/1280px-Handelsregister_Bremen_H_Schuette_Gieseken_Co_1891.jpg"
+imageCredit: "SimSebB, <a href=\"https://commons.wikimedia.org/wiki/File:Handelsregister_Bremen_H_Schuette_Gieseken_Co_1891.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Types_of_business_entity"
 lastUpdated: "2026-03-11"
@@ -77,6 +78,11 @@ Die Unternehmensgründung in den Vereinigten Staaten unterliegt staatlichem Rech
 
 Delaware bleibt die bevorzugte Gerichtsbarkeit für Inkorporationen aufgrund des hochentwickelten Delaware General Corporation Law, der Expertise des Delaware Court of Chancery, eines separaten Rechtsprechungskorpus, der vorhersehbare Governance-Standards bietet, und der effizienten Division of Corporations (Gründung in 24 Stunden oder am selben Tag mit beschleunigtem Service).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/The_Circle_Georgetown_2020f.jpg/1280px-The_Circle_Georgetown_2020f.jpg" alt="Delaware Court of Chancery in Georgetown, Delaware" loading="lazy" />
+<figcaption>Der Delaware Court of Chancery in Georgetown; seine spezialisierte Gesellschaftsrechtsprechung ist ein Hauptgrund, warum die meisten großen US-Unternehmen in Delaware gegründet werden.<span class="credit">Antony-22, <a href="https://commons.wikimedia.org/wiki/File:The_Circle_Georgetown_2020f.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Gründungsstatistiken
 
 Stand 2025 haben die Vereinigten Staaten etwa 33,2 Millionen kleine Unternehmen. LLCs machen in den meisten Bundesstaaten über 70 % der neuen Entitätsanmeldungen aus. Die "Check-the-box"-Verordnungen der IRS (Treasury Regulation Section 301.7701-3), gültig ab dem 1. Januar 1997, die es nicht inkorporierten Entitäten erlaubten, ihre steuerliche Klassifizierung zu wählen, waren entscheidend für den Aufstieg der LLC zur Vorherrschaft.
@@ -90,6 +96,11 @@ Der Corporate Transparency Act (CTA, 2021), erlassen als Teil des National Defen
 ### Rechtlicher Rahmen
 
 Deutsche Geschäftseinheiten unterliegen dem Bürgerlichen Gesetzbuch (BGB) für zivilrechtliche Personengesellschaften, dem Handelsgesetzbuch (HGB) für Handelspersonengesellschaften, dem GmbH-Gesetz (GmbHG) für Gesellschaften mit beschränkter Haftung und dem Aktiengesetz (AktG) für Aktiengesellschaften.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/86/Franz_Richter_G.m.b.H.%2C_Pelzhaus%2C_Dresden%2C_Neueintragung_1922.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" alt="Handelsregister-Neueintragung einer Dresdner GmbH (1922)" loading="lazy" />
+<figcaption>Bekanntmachung der Neueintragung einer GmbH im Dresdner Handelsregister 1922; seit 1892 entsteht die GmbH erst mit der Eintragung.<span class="credit">Der Rauchwarenmarkt, <a href="https://commons.wikimedia.org/wiki/File:Franz_Richter_G.m.b.H.,_Pelzhaus,_Dresden,_Neueintragung_1922.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Entitätstypen
 
@@ -135,6 +146,11 @@ Die Verordnung 2157/2001 etabliert die Societas Europaea (SE) als europäische A
 Der EuGH hat durch eine Reihe wegweisender Entscheidungen festgestellt, dass in einem Mitgliedstaat gegründete Gesellschaften das Recht haben, in anderen Mitgliedstaaten unter der Niederlassungsfreiheit (Artikel 49 und 54 AEUV) tätig zu sein:
 
 **Centros Ltd gegen Erhvervs- og Selskabsstyrelsen (C-212/97, 1999):** Der Gerichtshof entschied, dass Dänemark sich nicht weigern konnte, eine Zweigniederlassung einer im Vereinigten Königreich inkorporierten Gesellschaft einzutragen, auch wenn die Gesellschaft im Vereinigten Königreich ausschließlich gegründet wurde, um die dänischen Mindestkapitalanforderungen zu umgehen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Gerichtshof der Europäischen Union in Luxemburg" loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg legt das Unionsrecht für alle Mitgliedstaaten verbindlich aus.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Überseering BV gegen Nordic Construction Company Baumanagement GmbH (C-208/00, 2002):** Der Gerichtshof entschied, dass Deutschland die Rechtsfähigkeit einer in den Niederlanden inkorporierten Gesellschaft anerkennen muss, auch wenn der tatsächliche Verwaltungsmittelpunkt der Gesellschaft in Deutschland liegt.
 

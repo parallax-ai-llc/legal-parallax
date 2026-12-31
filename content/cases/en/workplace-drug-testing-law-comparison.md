@@ -4,7 +4,8 @@ name: "Workplace Drug Testing: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Privacy Law", "Employment Law", "Public Health"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/US_Navy_010717-N-1350W-002_Drug_screening_lab_prepares_samples.jpg/1280px-US_Navy_010717-N-1350W-002_Drug_screening_lab_prepares_samples.jpg"
+imageCredit: "U.S. Navy photo by Photographer’s Mate 2nd Class Jim Watson, <a href=\"https://commons.wikimedia.org/wiki/File:US_Navy_010717-N-1350W-002_Drug_screening_lab_prepares_samples.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Drug_test"
 lastUpdated: "2026-03-11"
@@ -92,6 +93,11 @@ The United States has the most extensive and well-developed workplace drug testi
 
 **Chandler v. Miller, 520 U.S. 305 (1997):** The Court struck down Georgia's requirement that candidates for state office pass a drug test, finding no special need sufficient to justify suspicionless testing in this context.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="United States Supreme Court Building" loading="lazy" />
+<figcaption>The U.S. Supreme Court, which upheld drug testing of railroad and customs employees in Skinner and Von Raab (1989).<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### State-Level Regulation
 
 State laws vary significantly:
@@ -169,6 +175,11 @@ Drug test results constitute health data, a special category of personal data un
 - Such interference must be "in accordance with the law," pursue a legitimate aim, and be "necessary in a democratic society"
 - States enjoy a margin of appreciation in determining the appropriate scope of testing
 - Testing of safety-sensitive workers is generally permissible; testing of general workforce requires heightened justification
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>A courtroom of the European Court of Human Rights, which found drug testing of safety-critical workers compatible with Article 8 in Madsen v. Denmark and Wretlund v. Sweden.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### GDPR and Health Data
 

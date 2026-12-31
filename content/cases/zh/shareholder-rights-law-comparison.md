@@ -4,7 +4,8 @@ name: "股东权利：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["公司法", "证券监管", "投资者保护"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Broad_Street_facade%2C_20231002_1720_1842.jpg/1280px-New_York_Stock_Exchange_Broad_Street_facade%2C_20231002_1720_1842.jpg"
+imageCredit: "Jakub Hałun, <a href=\"https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Broad_Street_facade,_20231002_1720_1842.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shareholder"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 
 韩国逐步加强了少数股东权利，主要驱动力是需要制衡财阀控股股东的权力。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="首尔的韩国交易所。上市公司股东权利受《商法》和《资本市场法》规范。" loading="lazy" />
+<figcaption>首尔的韩国交易所。上市公司股东权利受《商法》和《资本市场法》规范。<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 派生诉讼（주주대표소송）
 
 《商法》第403条允许持有0.01%或以上已发行股份至少六个月的股东代表公司对违反义务的董事提起派生诉讼。这一门槛在全球范围内属于最低之列，反映了韩国赋能少数股东执法的政策优先事项。
@@ -57,6 +63,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 美国股东权利受州公司法和联邦证券监管的双重管辖，特拉华州法律事实上充当全国标准。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Leonard_L._Williams_Justice_Center.jpg/1280px-Leonard_L._Williams_Justice_Center.jpg" alt="位于威尔明顿的伦纳德·L·威廉斯司法中心,美国公司法核心法院特拉华州衡平法院所在地。" loading="lazy" />
+<figcaption>位于威尔明顿的伦纳德·L·威廉斯司法中心,美国公司法核心法院特拉华州衡平法院所在地。<span class="credit">Farragutful, <a href="https://commons.wikimedia.org/wiki/File:Leonard_L._Williams_Justice_Center.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 派生诉讼
 
@@ -84,6 +95,11 @@ DGCL第220条赋予股东出于任何"正当目的"查阅公司股东名册及�
 
 德国的股东权利反映了股东保护与双层董事会结构的制度稳定性之间的平衡。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国联邦最高法院(BGH)。其公司法审判庭审理依《股份公司法》(AktG)对股东大会决议提起的撤销之诉。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院(BGH)。其公司法审判庭审理依《股份公司法》(AktG)对股东大会决议提起的撤销之诉。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 股东大会权利
 
 德国股东主要在年度股东大会（Hauptversammlung）上行使权利。《股份法》赋予广泛的大会权利：
@@ -109,6 +125,11 @@ DGCL第220条赋予股东出于任何"正当目的"查阅公司股东名册及�
 ### 欧洲人权法院对股东权利的保护
 
 欧洲人权法院将股东权利确认为受《第一议定书》第1条保护的财产权。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="提出《股东权利指令》的欧盟委员会所在地——布鲁塞尔贝尔莱蒙大楼。" loading="lazy" />
+<figcaption>提出《股东权利指令》的欧盟委员会所在地——布鲁塞尔贝尔莱蒙大楼。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Sovtransavto Holding v. Ukraine（申请号48553/99，2002年7月25日判决）：**法院认定违反了《第一议定书》第1条，因为乌克兰当局通过不正当的股权转让登记干预了申请人的持股。该判决确立了股份构成《公约》意义上的"财产"。
 

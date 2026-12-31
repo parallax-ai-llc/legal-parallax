@@ -4,7 +4,8 @@ name: "埋葬及び火葬に関する法律：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["公衆衛生法", "宗教法", "環境法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Friedhof_ohlsdorf_november_2019_30.jpg/1280px-Friedhof_ohlsdorf_november_2019_30.jpg"
+imageCredit: "Dirtsc, <a href=\"https://commons.wikimedia.org/wiki/File:Friedhof_ohlsdorf_november_2019_30.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Burial"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国は、ほぼ普遍的な土葬から火葬への優位への移行を一世代の間に遂げた、世界で最も劇的な遺体処置の変容を経験した国の一つである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Seoul_National_Cemetery_01_%2818290569278%29.jpg/1280px-Seoul_National_Cemetery_01_%2818290569278%29.jpg" alt="ソウル銅雀区の国立ソウル顕忠院" loading="lazy" />
+<figcaption>国立ソウル顕忠院。韓国の埋葬・火葬・自然葬は葬事法が規律し、火葬率は90％を超えている。<span class="credit">Republic of Korea (Korea.net), <a href="https://commons.wikimedia.org/wiki/File:Seoul_National_Cemetery_01_(18290569278).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **葬事等に関する法律（장사 등에 관한 법률）：** この包括的な法律は2000年1月13日に制定され、2001年1月に施行された。それ以前の埋葬及び墓地等に関する法律（매장 및 묘지 등에 관한 법률）に代わるものである。同法は土地不足という実際的課題に動機づけられた。約5,200万人の人口が100,210平方キロメートルの山がちの半島に居住する中、伝統的な丘陵地への埋葬慣行は国土の約1パーセントを消費していた。
 
@@ -76,6 +82,11 @@ lastUpdated: "2026-03-11"
 
 アメリカ合衆国は、州間の大きな差異と連邦の消費者保護の上乗せを伴う分権的な規制アプローチを採用している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Spring_Time_at_Arlington_National_Cemetery%2C_Arlington%2C_Virginia_on_April_18%2C_2024_-_26.jpg/1280px-Spring_Time_at_Arlington_National_Cemetery%2C_Arlington%2C_Virginia_on_April_18%2C_2024_-_26.jpg" alt="バージニア州アーリントン国立墓地" loading="lazy" />
+<figcaption>アーリントン国立墓地。米国の埋葬・墓地法は主に州が定め、国立墓地には連邦の規則が適用される。<span class="credit">Arlington National Cemetery, <a href="https://commons.wikimedia.org/wiki/File:Spring_Time_at_Arlington_National_Cemetery,_Arlington,_Virginia_on_April_18,_2024_-_26.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **FTC葬儀規則（16 C.F.R. Part 453）：** 1984年に採択され1994年に改正された葬儀規則は、葬儀業者に対してすべての商品及びサービスを項目別に記載した一般価格表（GPL）を消費者に提供することを義務付け、防腐処理が法律で義務付けられているという虚偽の表示を禁止し（一般に義務ではない）、火葬のための棺の購入を義務付けることを禁止し（代替品の提供を義務付け）、消費者が望まない商品の購入をサービス提供の条件とすることを禁止している。違反には1件当たり最高50,120ドル（2024年調整額）の民事制裁金が科される。
 
 **州の埋葬法：** 州法は墓地の免許と運営、埋葬許可と死亡証明書、火葬の許可と手続き、自宅埋葬（大半の州でさまざまな制限付きで許可）、グリーン/自然埋葬のオプションを規律している。約30州がグリーン埋葬に関する特定の規定を制定するか、防腐処理や非生分解性の棺なしの自然埋葬の合法性を確認した。
@@ -116,6 +127,11 @@ lastUpdated: "2026-03-11"
 ### 改革の議論
 
 消費者権利団体、世俗主義者及び環境活動家からFriedhofszwangに対する批判が高まっている。ドイツ消費者連盟（Verbraucherzentrale Bundesverband）は自由化を求めており、いくつかの市民発議（Buergerinitiativen）が自宅での骨壺の保管又は自由な散骨の権利を提唱している。反論は、Friedhofszwangが故人の尊厳を保護し、環境基準を確保し、遺体の不適切な処分を防止するものであると強調している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Weg_im_Friedwald_Reinhardswald_%282018%29.jpg/1280px-Weg_im_Friedwald_Reinhardswald_%282018%29.jpg" alt="ラインハルツヴァルトの樹木葬林の小道" loading="lazy" />
+<figcaption>ラインハルツヴァルトの樹木葬林（FriedWald）。ドイツの厳格な墓地強制（Friedhofszwang）を巡る改革論議で、樹木葬は代替手段の一つとなっている。<span class="credit">Rehabeam, <a href="https://commons.wikimedia.org/wiki/File:Weg_im_Friedwald_Reinhardswald_(2018).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 憲法上の問題
 

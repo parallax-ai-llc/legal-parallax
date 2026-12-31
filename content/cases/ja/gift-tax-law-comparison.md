@@ -4,7 +4,8 @@ name: "贈与税：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "税法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/United_States_Treasury_Building.JPG/1280px-United_States_Treasury_Building.JPG"
+imageCredit: "Rchuon24, <a href=\"https://commons.wikimedia.org/wiki/File:United_States_Treasury_Building.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gift_tax"
 lastUpdated: "2026-03-16"
@@ -99,6 +100,11 @@ IRC第2601-2664条に基づくGST税は、祖父母から孫への贈与など�
 
 **Commissioner v. Duberstein, 363 U.S. 278 (1960)：** 贈与と報酬を区別する基準を確立し、重要な判断基準は受領者の期待ではなく、移転者の「無私の無関心な寛大さ」であると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Commissioner v. Duberstein（1960年）で税法上の贈与を定義した合衆国最高裁判所。" loading="lazy" />
+<figcaption>Commissioner v. Duberstein（1960年）で税法上の贈与を定義した合衆国最高裁判所。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Dickman v. Commissioner, 465 U.S. 330 (1984)：** 最高裁判所は家族間の無利息要求払貸付がその放棄された利息の課税贈与を構成すると判示し、経済的利益が財産権の移転を伴う必要がないという原則を確立した。
 
 **Estate of Strangi v. Commissioner, 417 F.3d 468 (5th Cir. 2005)：** IRSが死亡直前に設立されたファミリー・リミテッド・パートナーシップに第2036条(a)を適用して移転された資産を無視したことを支持し、被相続人が移転資産の享受を留保していたと認定した。
@@ -108,6 +114,11 @@ IRC第2601-2664条に基づくGST税は、祖父母から孫への贈与など�
 ### 法的枠組み
 
 ドイツの贈与税は相続税贈与税法（Erbschaftsteuer- und Schenkungsteuergesetz, ErbStG）に基づいており、2014年12月17日の連邦憲法裁判所の画期的な判決（1 BvL 21/12）を受けた2016年相続税改革により直近の大幅な改正が行われた。贈与税（Schenkungsteuer）と相続税（Erbschaftsteuer）は同一の税率と免税額を持つ単一の税として扱われ、差異は課税事由（生前移転か死亡時移転か）のみである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Bundesfinanzhof_M%C3%BCnchen_1.jpg/1280px-Bundesfinanzhof_M%C3%BCnchen_1.jpg" alt="ドイツの租税事件の最上級裁判所、ミュンヘンの連邦財政裁判所（Bundesfinanzhof）。" loading="lazy" />
+<figcaption>ドイツの租税事件の最上級裁判所、ミュンヘンの連邦財政裁判所（Bundesfinanzhof）。<span class="credit">Ricardalovesmonuments, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_M%C3%BCnchen_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 税区分と税率
 
@@ -159,6 +170,11 @@ ErbStG第7条第1項は課税贈与を他者の犠牲において一方を富ま
 
 ECHRは議定書第1号第1条に基づき贈与税の主張に対処してきた：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Jokela v. Finland（申請番号28856/95、2002年）：** 主として収用事件であるが、裁判所は不動産評価に基づく税の査定が実際の市場価値との合理的な関係を有していなければならず、恣意的な評価方法は財産権を侵害し得ることを確認した。
 
 **Burden v. United Kingdom（申請番号13378/05、2008年）：** 大法廷は、一方の死亡時に相続税に直面する同居の姉妹（免除される夫婦または市民パートナーとは異なる）が議定書第1号第1条と併せて第14条に基づく差別を受けていないと判示した。その関係が婚姻とは質的に異なるためである。この事件は相続税に関するものであったが、配偶者に対する贈与税免除にも同じ原則が適用される。
@@ -168,6 +184,11 @@ ECHRは議定書第1号第1条に基づき贈与税の主張に対処してき�
 ### EUの自由移動と贈与課税
 
 CJEUは居住地に基づいて差別する加盟国の贈与税規定を精査してきた：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Mattner事件（C-510/08）で贈与税の控除に資本移動の自由を適用した欧州連合司法裁判所。" loading="lazy" />
+<figcaption>Mattner事件（C-510/08）で贈与税の控除に資本移動の自由を適用した欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Mattner v. Finanzamt Velbert（C-510/08、2010年）：** 裁判所は、ドイツの規定が親から子への贈与についてドイツ居住者には40万ユーロの控除額を認めながら非居住者の受贈者には2,000ユーロのみとしていることがTFEU第63条に基づく資本の自由移動に違反すると判示した。これを受けてドイツはErbStG第2条第3項を改正し、非居住者が無制限納税義務を選択して完全な個人控除額を主張できるようにした。
 

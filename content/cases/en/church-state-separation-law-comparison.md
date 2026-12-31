@@ -4,7 +4,8 @@ name: "Church-State Separation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Religious Law", "Constitutional Law", "Human Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/National_Archives_of_the_United_States_-_Bill_of_Rights.jpg/1280px-National_Archives_of_the_United_States_-_Bill_of_Rights.jpg"
+imageCredit: "Runner1928, <a href=\"https://commons.wikimedia.org/wiki/File:National_Archives_of_the_United_States_-_Bill_of_Rights.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Separation_of_church_and_state"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Church-state separation -- the constitutional and legal principle governing the 
 
 South Korea's church-state separation framework is rooted in Article 20 of the Constitution (대한민국 헌법), which provides two fundamental guarantees:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Myeongdong_Cathedral_2.jpg/1280px-Myeongdong_Cathedral_2.jpg" alt="Myeongdong Cathedral in Seoul" loading="lazy" />
+<figcaption>Article 20 of the Korean Constitution guarantees freedom of religion and provides that no state religion may be recognized, governing a religiously plural society that includes Catholic, Protestant and Buddhist communities.<span class="credit">kallerna, <a href="https://commons.wikimedia.org/wiki/File:Myeongdong_Cathedral_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Article 20(1) (종교의 자유):** "All citizens shall enjoy freedom of religion." This provision encompasses the freedom to hold religious beliefs, to manifest religion through worship, observance, practice, and teaching, and the freedom not to hold or practice any religion.
 
 **Article 20(2) (정교분리):** "No state religion shall be recognized, and church and state shall be separated." (국교는 인정되지 아니하며, 종교와 정치는 분리된다.) This provision explicitly prohibits the establishment of a state religion and mandates the institutional separation of religious and governmental authority.
@@ -41,6 +47,11 @@ South Korea's church-state separation framework is rooted in Article 20 of the C
 ### Constitutional Court Jurisprudence
 
 **Constitutional Court Decision 2010Hun-Ba430 (2013) -- Buddhist Chaplaincy Case:** The Constitutional Court upheld the military chaplaincy system, including the appointment of Buddhist, Protestant, and Catholic chaplains as military officers, holding that the system served the legitimate purpose of protecting the religious freedom of military personnel who are restricted in their ability to access civilian religious institutions. The Court applied a proportionality analysis, finding that the system did not amount to state endorsement of particular religions because chaplains of multiple faiths were appointed.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="Constitutional Court of Korea building in Seoul" loading="lazy" />
+<figcaption>The Constitutional Court upheld the multi-faith military chaplaincy system in Decision 2010Hun-Ba430 (2013).<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Constitutional Court Decision 2001Hun-Ma687 (2007) -- Religious Education Case:** The Court addressed the constitutionality of mandatory religious education at private schools receiving government subsidies. The Court held that while private religious schools enjoy freedom of education (Article 31) and religious freedom (Article 20(1)), students' negative religious freedom -- the right not to be compelled to receive religious instruction -- must also be protected. The Court ruled that alternative classes must be provided for students who object to religious instruction.
 
@@ -89,6 +100,11 @@ The First Amendment to the United States Constitution provides: "Congress shall 
 | Kennedy v. Bremerton | 2022 | Replaces Lemon test with historical practices approach |
 | 303 Creative LLC v. Elenis | 2023 | Free speech right to refuse to create expression violating religious beliefs |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court building in Washington, D.C." loading="lazy" />
+<figcaption>From Everson v. Board of Education (1947) to Kennedy v. Bremerton School District (2022), the Supreme Court has repeatedly redefined the Establishment Clause.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Tax Exemption
 
 Religious organizations are exempt from federal income tax under IRC Section 501(c)(3). The Supreme Court upheld the constitutionality of this exemption in Walz v. Tax Commission, 397 U.S. 664 (1970), reasoning that taxation of churches would create greater entanglement than exemption. Religious organizations, unlike other 501(c)(3) entities, are not required to file annual Form 990 information returns with the IRS.
@@ -109,6 +125,11 @@ Germany's cooperative separation model is constitutionally anchored in multiple 
 
 The most distinctive feature of Germany's church-state model is the Kirchensteuer (church tax), a surcharge of 8 percent (in Bavaria and Baden-Württemberg) or 9 percent (in other states) on the income tax of registered members of tax-collecting religious communities. The tax is collected by the state tax authorities and transferred to the religious communities. In 2023, the church tax generated approximately EUR 13 billion for the Catholic and Protestant churches combined. Taxpayers may cease paying church tax by formally declaring their exit from their religious community (Kirchenaustritt) at a civil registry office or court, a process that has accelerated dramatically -- approximately 900,000 people left the two major churches in 2022 alone.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/K%C3%B6lner_Dom_nachts_2013.jpg/1280px-K%C3%B6lner_Dom_nachts_2013.jpg" alt="Cologne Cathedral at night" loading="lazy" />
+<figcaption>Registered members of tax-collecting churches, such as the Catholic Archdiocese of Cologne, pay a church tax of 8 or 9 percent of their income tax, collected by the state tax authorities.<span class="credit">Thomas Wolf, www.foto-tw.de, <a href="https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_nachts_2013.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### Public Law Corporation Status
 
 Major religious communities in Germany hold the status of corporations under public law (Körperschaften des öffentlichen Rechts), granting them privileges including the right to levy church tax, exemption from certain civil service regulations, special employment law provisions (the so-called "Third Way" in labor relations), and the right to provide religious instruction in public schools. The Federal Constitutional Court confirmed in BVerfGE 102, 370 (2000) that religious communities may obtain public law corporation status if they demonstrate permanence and organizational structure, regardless of their size or the extent of their public activity.
@@ -120,6 +141,11 @@ Major religious communities in Germany hold the status of corporations under pub
 ### Crucifix Decision
 
 **BVerfGE 93, 1 (1995) -- Kruzifix-Beschluss:** The Federal Constitutional Court ruled that a Bavarian ordinance requiring crucifixes in all public school classrooms violated the religious freedom of non-Christian students under Article 4 GG. The decision provoked enormous public controversy, particularly in Bavaria, and led to a compromise regulation allowing removal of crucifixes only upon specific objection.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Federal Constitutional Court building in Karlsruhe" loading="lazy" />
+<figcaption>In the 1995 Kruzifix-Beschluss (BVerfGE 93, 1), the Federal Constitutional Court struck down Bavaria's mandatory classroom crucifix rule.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Federal Constitutional Court Jurisprudence
 
@@ -134,6 +160,11 @@ Article 9 of the European Convention on Human Rights provides: "(1) Everyone has
 ### Margin of Appreciation
 
 The European Court of Human Rights has consistently recognized a wide margin of appreciation for states in determining their church-state arrangements, reflecting the diversity of European traditions.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights building in Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg grants states a wide margin of appreciation in organizing their relations with religious communities.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Lautsi v. Italy (Application No. 30814/06, Grand Chamber, March 18, 2011):** The Grand Chamber reversed the Chamber's finding and held that Italy's display of crucifixes in public school classrooms did not violate Article 2 of Protocol No. 1 (right to education) read with Article 9 ECHR. The Court held that the crucifix was an "essentially passive symbol" and that the decision whether to perpetuate such a tradition fell within the margin of appreciation.
 

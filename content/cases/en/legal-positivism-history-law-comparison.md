@@ -4,7 +4,8 @@ name: "Legal Positivism: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Legal Philosophy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Leviathan_frontispiece_cropped_British_Library.jpg/1280px-Leviathan_frontispiece_cropped_British_Library.jpg"
+imageCredit: "Abraham Bosse, <a href=\"https://commons.wikimedia.org/wiki/File:Leviathan_frontispiece_cropped_British_Library.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legal_positivism"
 lastUpdated: "2026-03-16"
@@ -84,6 +85,11 @@ Ibn Hazm (994-1064), the great Andalusian jurist of the Zahiri (literalist) scho
 
 The Ottoman *Mecelle* (*Majallat al-Ahkam al-'Adliyya*, 1869-1876), drafted under the direction of Ahmed Cevdet Pasha, represented a landmark positivist project within the Islamic legal tradition. For the first time, rules of Islamic commercial and civil law were extracted from the Hanafi school's juristic literature and codified into a systematic code of 1,851 articles organized along European lines. The Mecelle acknowledged its sources in traditional fiqh but its form was distinctly positivist: law as enacted text rather than living scholarly tradition.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Ahmed_Cevdet_Pasha.jpg" alt="Ahmed Cevdet Pasha, who chaired the commission that drafted the Ottoman Mecelle civil code" loading="lazy" />
+<figcaption>Ahmed Cevdet Pasha, who chaired the commission that drafted the Ottoman Mecelle civil code.<span class="credit">Osman Nuri, <a href="https://commons.wikimedia.org/wiki/File:Ahmed_Cevdet_Pasha.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## Medieval European Tradition
 
 ### Voluntarism versus Intellectualism
@@ -93,6 +99,11 @@ The medieval debate between voluntarism and intellectualism directly prefigured 
 ### Marsilius of Padua
 
 Marsilius of Padua (c. 1275-1342), in *Defensor Pacis* (1324), offered one of the most explicitly positivist theories of law in medieval thought. Marsilius defined law as a coercive command issued by the human legislator (the people or their representatives) and enforced by the ruler. He rejected the identification of law with justice or reason, arguing that what makes a rule a law is not its conformity to moral principles but its enactment by legitimate authority and its backing by coercive sanction. Marsilius's theory anticipates Austin's command theory by five centuries.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Marsilius%2C_Defensor_pacis%2C_Basel_1522.jpg/1280px-Marsilius%2C_Defensor_pacis%2C_Basel_1522.jpg" alt="Title page of the 1522 Basel edition of Marsilius of Padua's Defensor pacis" loading="lazy" />
+<figcaption>Title page of the 1522 Basel edition of Marsilius of Padua's Defensor pacis.<span class="credit">Marsilius of Padua, <a href="https://commons.wikimedia.org/wiki/File:Marsilius,_Defensor_pacis,_Basel_1522.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### The Euthyphro Dilemma in Medieval Dress
 
@@ -108,17 +119,37 @@ The post-glossator (commentator) tradition in medieval Roman law, represented by
 
 Thomas Hobbes (1588-1679) provides the crucial bridge between pre-modern voluntarism and modern legal positivism. In *Leviathan* (1651), Hobbes argued that in the state of nature there is no law, no justice, and no property -- only the war of all against all. Law comes into existence only through the sovereign's command, and its validity depends entirely on sovereign authority, not on its moral content. "Auctoritas, non veritas, facit legem" -- "Authority, not truth, makes law" (*Leviathan*, Chapter 26). While Hobbes retained a minimal natural law framework (the laws of nature as theorems of reason directing toward peace), his practical conclusion was thoroughly positivist: the sovereign's command is the measure of right and wrong within the commonwealth.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d8/Thomas_Hobbes_%28portrait%29.jpg" alt="Thomas Hobbes, portrait by John Michael Wright" loading="lazy" />
+<figcaption>Thomas Hobbes, portrait by John Michael Wright.<span class="credit">John Michael Wright, <a href="https://commons.wikimedia.org/wiki/File:Thomas_Hobbes_(portrait).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Bentham's Expositional Jurisprudence
 
 Jeremy Bentham (1748-1832) launched the modern positivist tradition with his withering critique of Blackstone's natural law assumptions. In *A Fragment on Government* (1776), Bentham attacked Blackstone's assertion that no human law contrary to natural law could be valid, arguing that this confused what law is with what law ought to be. In the posthumously published *Of Laws in General* (composed c. 1782), Bentham developed a systematic analysis of law as the expression of the sovereign's will, distinguishing between "expositional jurisprudence" (describing the law as it is) and "censorial jurisprudence" (evaluating the law as it ought to be by the standard of utility). Bentham's denunciation of natural rights as "nonsense upon stilts" (*Anarchical Fallacies*, 1796) remains the most memorable positivist salvo against the natural law tradition.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c8/Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg" alt="Jeremy Bentham, portrait by Henry William Pickersgill" loading="lazy" />
+<figcaption>Jeremy Bentham, portrait by Henry William Pickersgill.<span class="credit">Henry William Pickersgill, <a href="https://commons.wikimedia.org/wiki/File:Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Austin's Command Theory
 
 John Austin (1790-1859) systematized Bentham's insights into the first comprehensive positivist jurisprudence in *The Province of Jurisprudence Determined* (1832). Austin defined law (properly so called) as: (1) a command (2) issued by a sovereign (3) to a person or persons in a state of subjection (4) backed by the threat of a sanction. The sovereign is defined as a determinate human superior who receives habitual obedience from the bulk of a given society but does not habitually obey any other human superior. Austin sharply distinguished positive law from positive morality, divine law, and customary rules, arguing that only sovereign commands constitute law in the strict sense.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d9/John_Austin.jpg" alt="John Austin, author of The Province of Jurisprudence Determined (1832)" loading="lazy" />
+<figcaption>John Austin, author of The Province of Jurisprudence Determined (1832).<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:John_Austin.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Kelsen's Pure Theory
 
 Hans Kelsen (1881-1973) developed the most rigorous and systematic positivist legal theory in the twentieth century. In *Reine Rechtslehre* (Pure Theory of Law, 1934; 2nd ed. 1960), Kelsen sought to establish a science of law purified of all political, sociological, and moral considerations. For Kelsen, law is a system of norms (Sollen, "ought" propositions) hierarchically organized: each norm derives its validity from a higher norm that authorizes its creation, tracing upward to a hypothetical basic norm (Grundnorm) that is presupposed, not enacted. Kelsen rejected both natural law (as confusing law and morality) and Austin's command theory (as reducing law to facts of power), insisting that the normativity of law -- its "ought" character -- must be taken seriously as an irreducible category.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Hans_Kelsen.jpg" alt="Hans Kelsen, author of the Pure Theory of Law" loading="lazy" />
+<figcaption>Hans Kelsen, author of the Pure Theory of Law.<span class="credit">Georg Fayer, <a href="https://commons.wikimedia.org/wiki/File:Hans_Kelsen.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Hart's Rule-Based Positivism
 

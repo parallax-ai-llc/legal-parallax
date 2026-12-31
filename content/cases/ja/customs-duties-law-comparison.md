@@ -4,7 +4,8 @@ name: "関税：法域横断比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "通商法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Hamburg_Hafen_Containerterminal.jpg/1280px-Hamburg_Hafen_Containerterminal.jpg"
+imageCredit: "Raimond Spekking, <a href=\"https://commons.wikimedia.org/wiki/File:Hamburg_Hafen_Containerterminal.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Customs_duty"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 韓国の関税制度は、Customs Act（関税法、Act No. 19929）、Tariff Schedule Act（関税率表）、および多数の従属法令によって規律されている。Ministry of Economy and Finance傘下の機関であるKorea Customs Service（関税庁）が関税の徴収、執行、国境管理を管轄している。韓国の関税表はWorld Customs Organizationが維持するHarmonized Systemに準拠し、10桁の国内コード（HSK）に拡張されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Busan_Port_%281%29.jpg/1280px-Busan_Port_%281%29.jpg" alt="韓国・釜山港のコンテナターミナル" loading="lazy" />
+<figcaption>韓国最大の港である釜山港は、関税庁が関税法に基づき通関する貨物の主要な玄関口である。<span class="credit">Busan Metropolitan city, <a href="https://commons.wikimedia.org/wiki/File:Busan_Port_(1).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 関税構造
 
@@ -113,6 +119,11 @@ Department of CommerceのInternational Trade Administration（ITA）がダンピ
 
 **United States v. Mead Corp., 533 U.S. 218 (2001)：** 最高裁判所は、CBPの関税分類判定はChevron敬譲を受けないが、Skidmore尊重を受ける資格があると判示し、関税分類決定に対する司法審査の基準を確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>合衆国最高裁判所はUnited States v. Mead Corp.（2001年）で、CBPの関税分類決定にはChevron敬譲ではなくSkidmore尊重が適用されると判示した。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Algoma Steel Corp. v. United States, 865 F.2d 240 (Fed. Cir. 1989)：** Federal Circuitは、アンチダンピング事件におけるITCの損害認定の審査において実質的証拠基準を確立した。
 
 **Nippon Steel Corp. v. United States, 337 F.3d 1373 (Fed. Cir. 2003)：** Commerce Departmentのダンピングマージン算定の審査基準を明確化し、実質的証拠による裏付けを要求した。
@@ -122,6 +133,11 @@ Department of CommerceのInternational Trade Administration（ITA）がダンピ
 ### 法的枠組み
 
 EU加盟国として、ドイツは独自の関税表を維持していない。Article 207 TFEUに基づくEUの共通通商政策は、関税事項の排他的権限を欧州連合に与えている。Union Customs Code（UCC, Regulation 952/2013）は、2016年5月1日にCommunity Customs Code（Regulation 2913/92）に代わって全面適用され、包括的な法的枠組みを提供している。ドイツの国内関税行政（Zoll）はFederal Ministry of Financeの下にあり、43の主要税関事務所（Hauptzollämter）を運営している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="ブリュッセルの欧州委員会本部ベルレモン・ビル" loading="lazy" />
+<figcaption>EU運営条約第207条により関税事項はEUの排他的権限に属し、2016年5月1日からは連合関税法典（UCC）が規律している。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### EU共通対外関税
 
@@ -170,6 +186,11 @@ EU貿易救済調査はEuropean CommissionがRegulation (EU) 2016/1036（アン�
 
 WTOの枠組みは関税を規律する多国間規則を確立している：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Centre_William-Rappard_1.jpg/1280px-Centre_William-Rappard_1.jpg" alt="世界貿易機関本部であるジュネーブのウィリアム・ラパール・センター" loading="lazy" />
+<figcaption>ジュネーブのウィリアム・ラパール・センターに本部を置くWTOは、GATT 1994と関税評価協定を所管している。<span class="credit">Jérémy Toma, <a href="https://commons.wikimedia.org/wiki/File:Centre_William-Rappard_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **GATT 1994, Article II（譲許表）：** 各WTO加盟国は自国の譲許表において関税率を約束する。実行税率は約束税率を下回ることができるが、Article XXVIIIに基づく補償または再交渉なしにこれを超えることはできない。
 
 **WTO Customs Valuation Agreement：** 取引価格法を関税評価の主要な基準として確立し、5つの代替方法を伴う。同協定は評価決定における透明性、統一性、不服申立ての権利を要求している。
@@ -189,6 +210,11 @@ WTOの枠組みは関税を規律する多国間規則を確立している：
 ### ECHRと関税執行
 
 **Agosi v. United Kingdom (Application No. 9118/80, 1986)：** 裁判所は密輸された金貨の差押えおよび没収はProtocol 1, Article 1に違反しないと判示し、この介入は法律に従い、輸入規制という正当な目的に比例していると認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの裁判所はAgosi v. United Kingdom（1986年）で、密輸された金貨の没収は財産権に対する比例的な制限であると判断した。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Air Canada v. United Kingdom (Application No. 18465/91, 1995)：** 薬物密輸に使用された航空機の税関による差押えは、航空会社が犯罪活動に直接関与していなかったにもかかわらず、比例的と判断された。
 

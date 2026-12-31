@@ -4,7 +4,8 @@ name: "Bauvorschriften und Sicherheitsstandards: Rechtsvergleichende Analyse"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Baurecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Einsturz_historisches_Archiv_K%C3%B6ln-1.jpg/1280px-Einsturz_historisches_Archiv_K%C3%B6ln-1.jpg"
+imageCredit: "Superbass, <a href=\"https://commons.wikimedia.org/wiki/File:Einsturz_historisches_Archiv_K%C3%B6ln-1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Building_code"
 lastUpdated: "2026-03-16"
@@ -83,6 +84,11 @@ Die Durchsetzung von Bauvorschriften in den USA erfolgt hauptsächlich auf lokal
 - **Ghost Ship Warehouse Fire (Oakland, CA, 2. Dezember 2016, 36 Tote):** Ein Brand in einem illegal umgebauten Lagerhaus während eines Konzerts tötete 36 Menschen. Die Untersuchung enthüllte, dass das Gebäude ohne Genehmigungen zu einer Wohn- und Veranstaltungsstätte umgebaut worden war, kein Sprinklersystem hatte und nur zwei Ausgänge besaß. Strafanzeigen wurden gegen den Gebäudemanager (Derick Almena, verurteilt wegen 36 Anklagen wegen fahrlässiger Tötung) erstattet.
 - **Hotel New World Collapse (Singapur, 1986) und sein Einfluss auf US-Code-Reformen:** Obwohl ein ausländischer Vorfall, veranlasste er den ICC, die Bestimmungen zur Widerstandsfähigkeit gegen progressiven Einsturz im IBC zu stärken.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Champlain_Towers_South_%28Surfside%2C_Miami%2C_FL%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" alt="Champlain Towers South in Surfside, Florida, vor dem Einsturz" loading="lazy" />
+<figcaption>Champlain Towers South in Surfside, Florida, vor dem Teileinsturz im Juni 2021, nach dem Florida verpflichtende Strukturprüfungen für Eigentumswohnanlagen einführte.<span class="credit">Microsoft (via Mapillary), <a href="https://commons.wikimedia.org/wiki/File:Champlain_Towers_South_(Surfside,_Miami,_FL).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Deutschland
 
 ### Rechtlicher Rahmen
@@ -130,6 +136,11 @@ Die deutsche Brandschutzregulierung erfolgt durch die Landesbauordnungen und erg
 - **Oneryildiz gegen Türkei (EGMR Große Kammer, 2004, Beschwerde Nr. 48939/99):** Eine Methanexplosion an einer Mülldeponie neben einem Slum tötete 39 Bewohner. Der Gerichtshof stellte Verletzungen von Artikel 2 (Recht auf Leben) und Artikel 1 des Protokolls Nr. 1 (Eigentum) fest und etablierte, dass Staaten wirksame Regulierungsrahmen für gefährliche Tätigkeiten umsetzen und bestehende Bau- und Sicherheitsvorschriften durchsetzen müssen.
 - **Kolyadenko und andere gegen Russland (EGMR, 2012, Beschwerde Nr. 17423/05):** Überschwemmungen, die durch die Notentleerung eines Stausees verursacht wurden, zerstörten Häuser. Der Gerichtshof stellte eine Verletzung von Artikel 2 fest und betonte die Pflicht des Staates, Infrastruktur zu erhalten und angemessene Bauvorschriften für hochwassergefährdete Gebiete umzusetzen.
 - **Grenfell Tower Inquiry (UK, 2017-2024):** Obwohl kein EMRK-Fall, stellte die öffentliche Untersuchung des Grenfell-Tower-Brandes (Phase-2-Bericht, September 2024) systemische Versagen im britischen Bauregulierungssystem fest, einschließlich: unehrliches Verhalten von Verkleidungsherstellern, die Brandtestergebnisse manipulierten; unzureichende Bauvorschriften, die brennbare Verkleidungen an Hochhäusern erlaubten; Versagen von Bauaufsichtsstellen; und unzureichende staatliche Aufsicht. Die Erkenntnisse der Untersuchung haben Reformen der Gebäudesicherheit in ganz Europa beeinflusst, einschließlich verstärkter CPR-Durchsetzung und Forderungen nach unabhängigen Prüfregimen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte" loading="lazy" />
+<figcaption>Der große Sitzungssaal des EGMR in Straßburg, in dem die hier zitierte Konventionsrechtsprechung ergangen ist.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

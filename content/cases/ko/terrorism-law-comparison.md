@@ -4,7 +4,8 @@ name: "테러리즘: 국가 간 비교 분석"
 date: "2024-04-15"
 nationality: "글로벌"
 occupation: ["법률 분석", "형사법", "국가안보"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/National_September_11_Memorial,_World_Trade_Center,_Manhattan,_New_York.jpg/1280px-National_September_11_Memorial,_World_Trade_Center,_Manhattan,_New_York.jpg"
+imageCredit: "Christian David, <a href=\"https://commons.wikimedia.org/wiki/File:National_September_11_Memorial,_World_Trade_Center,_Manhattan,_New_York.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Terrorism"
 lastUpdated: "2026-03-11"
@@ -85,6 +86,11 @@ lastUpdated: "2026-03-11"
 - **2011년 PATRIOT 일몰 연장법:** 이동식 도청, 사업기록, 단독범 규정을 2015년 6월 1일까지 연장.
 - **2015년 USA FREEDOM법:** 애국자법의 여러 규정 만료 후 2015년 6월 2일 제정. 프리덤법은 제215조에 따른 NSA의 국내 전화 메타데이터 대량 수집을 종료하고 표적 조회 시스템으로 대체하였다. 이 법은 또한 FISA 법원이 중요한 사건에서 독립적 법률 분석을 제공하는 법정 조언자(amici curiae)를 임명하도록 요구하고 보고의 투명성을 강화하도록 의무화하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/Bush_signs_USA_PATRIOT_Improvement_and_Reauthorization_Act.jpg" alt="2006년 애국자법 개정·재승인법에 서명하는 조지 W. 부시 대통령" loading="lazy" />
+<figcaption>2006년 3월 9일 백악관에서 애국자법 개정·재승인법에 서명하는 조지 W. 부시 대통령.<span class="credit">White House photo by Kimberlee Hewitt, <a href="https://commons.wikimedia.org/wiki/File:Bush_signs_USA_PATRIOT_Improvement_and_Reauthorization_Act.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 물적 지원 법률
 
 물적 지원 규정은 테러에 대한 연방 정부의 주요 기소 수단이다:
@@ -153,11 +159,21 @@ lastUpdated: "2026-03-11"
 
 독일 법원은 적군파 구성원 및 지지자, 이슬람국가(ISIS) 귀환자, 극우 테러 조직 구성원에 대한 기소를 포함하여 제129a조 및 제129b조를 다수의 중요한 사건에 적용하였다. 2000년에서 2007년 사이 10건의 살인을 저지른 신나치 테러 조직인 국가사회주의 지하조직(NSU)의 재판은 정보기관과 경찰 간 협력의 중대한 실패를 드러내어 헌법보호청의 개혁으로 이어졌다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Aerial_image_of_the_Stuttgart_prison_(view_from_the_east).jpg/1280px-Aerial_image_of_the_Stuttgart_prison_(view_from_the_east).jpg" alt="슈투트가르트 슈탐하임 교도소" loading="lazy" />
+<figcaption>적군파(RAF) 지도부 재판이 전용 법정에서 열린 슈투트가르트 슈탐하임 교도소.<span class="credit">Carsten Steger, <a href="https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Stuttgart_prison_(view_from_the_east).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 유럽 체계
 
 ### 테러 대응에 관한 지침 2017/541
 
 유럽연합의 2017년 3월 15일자 유럽의회 및 이사회 지침(EU) 2017/541은 EU 차원에서 가장 포괄적인 대테러 형사법 조화를 대표한다. 이사회 기본결정 2002/475/JHA를 대체하였으며, 외국 테러 전투원에 관한 유엔안보리 결의 2178(2014)에서 비롯된 의무를 통합한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Berlaymont_building_(DSCF7542-DSCF7548).jpg/1280px-Berlaymont_building_(DSCF7542-DSCF7548).jpg" alt="브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩" loading="lazy" />
+<figcaption>브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩<span class="credit">Trougnouf (Benoit Brummer), <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 테러 목적
 

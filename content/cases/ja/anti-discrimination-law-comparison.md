@@ -4,7 +4,8 @@ name: "差別禁止法：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["憲法", "人権", "労働法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg/1280px-Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg"
+imageCredit: "Cecil Stoughton, White House Press Office (WHPO), <a href=\"https://commons.wikimedia.org/wiki/File:Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anti-discrimination_law"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ lastUpdated: "2026-03-11"
 
 憲法第11条は以下のように規定する。「（1）すべての国民は、法の前に平等であり、性別、宗教または社会的身分により政治的、経済的、社会的、文化的生活において差別を受けない。（2）いかなる形態においても特権的階級は認められず、またこれを創設することはできない。」
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/National_Human_Rights_Commission_of_Korea.jpg/1280px-National_Human_Rights_Commission_of_Korea.jpg" alt="ソウルの韓国国家人権委員会本部。" loading="lazy" />
+<figcaption>ソウルの韓国国家人権委員会本部。<span class="credit">EllalineSeoul, <a href="https://commons.wikimedia.org/wiki/File:National_Human_Rights_Commission_of_Korea.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0 1.0</a></span></figcaption>
+</figure>
+
 2001年に制定された国家人権委員会法（국가인권위원회법）は、差別に関する苦情を調査する権限を持つ独立機関として国家人権委員会（NHRC、국가인권위원회）を設立した。同法第2条第3項は、差別行為を、性別、宗教、障害、年齢、社会的地位、出身地域、出身国、民族、身体的条件、婚姻状況、妊娠、家族状態、人種、肌の色、思想または政治的意見、犯罪歴、性的指向、学歴、病歴を含む19の事由に基づく不利益な取扱いと定義している。
 
 ### 執行上の限界
@@ -59,6 +65,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 修正第14条（1868年）は以下のように規定する。「いかなる州も、その管轄内にあるいかなる者に対しても、法の下の平等な保護を否定してはならない。」連邦最高裁判所は段階的審査基準を適用する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の米国連邦最高裁判所庁舎。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所庁舎。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | 分類 | 審査基準の段階 | 基準 |
 |---------------|---------------|----------|
@@ -90,6 +101,11 @@ lastUpdated: "2026-03-11"
 
 基本法第3条は以下のように規定する。「（1）すべての人は、法の前に平等である。（2）男女は同権である。（3）何人も、性別、出自、人種、言語、故郷および出身地、信仰、宗教的または政治的意見のゆえに不利益を受け、または優遇されてはならない。何人も、障害のゆえに不利益を受けてはならない。」
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="ドイツ連邦議会が置かれるベルリンの国会議事堂（ライヒスターク）。" loading="lazy" />
+<figcaption>ドイツ連邦議会が置かれるベルリンの国会議事堂（ライヒスターク）。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 一般平等取扱法（Allgemeines Gleichbehandlungsgesetz, AGG, 2006年）
 
 AGGは2006年8月14日に制定され、4つのEU差別禁止指令をドイツ法に国内法化した。主要な規定は以下の通りである。
@@ -116,6 +132,11 @@ AGG第25条に基づき設立されたFADAは、差別の影響を受けた者�
 ### 欧州人権条約第14条および議定書第12号
 
 第14条は、条約上の権利および自由の享受における差別を禁止する。2000年に署名開放された議定書第12号は、条約上の権利に限定されない自立的な差別禁止を規定する。しかし、2026年現在、議定書第12号を批准したのは20か国にとどまり、その実際上の効果は限定的である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU平等指令
 

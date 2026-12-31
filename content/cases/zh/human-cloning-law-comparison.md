@@ -4,7 +4,8 @@ name: "人体克隆：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["医疗卫生法", "生命伦理学", "生物技术监管"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Dolly_face_closeup.jpg"
+imageCredit: "Toni Barros from São Paulo, Brasil, <a href=\"https://commons.wikimedia.org/wiki/File:Dolly_face_closeup.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Human_cloning"
 lastUpdated: "2026-03-11"
@@ -48,6 +49,11 @@ lastUpdated: "2026-03-11"
 ### 黄禹锡丑闻
 
 韩国克隆法律史上最重大的事件是2005年12月黄禹锡伪造研究的曝光，他曾在2004年和2005年发表于《科学》杂志的两篇里程碑式论文中声称通过SCNT成功创建了人类胚胎干细胞。首尔国立大学调查委员会于2006年1月确认两篇论文均含有伪造数据。黄禹锡于2009年被定罪，罪名包括贪污和违反生命伦理法，被判处两年有期徒刑缓刑执行。该丑闻促成了2008年对《生命伦理与安全法》的全面修订，加强了IRB监督要求、提高了刑罚标准，并建立了更严格的研究伦理规程。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Hwang_Woo-suk.jpg" alt="2004年2月出席回国记者会的黄禹锡，当时发表的克隆胚胎成果后来被证实造假。" loading="lazy" />
+<figcaption>2004年2月出席回国记者会的黄禹锡，当时发表的克隆胚胎成果后来被证实造假。<span class="credit">MBC PD수첩, <a href="https://commons.wikimedia.org/wiki/File:Hwang_Woo-suk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 国家生命伦理审议委员会
 
@@ -95,6 +101,11 @@ lastUpdated: "2026-03-11"
 
 《干细胞法》（StZG）于2002年6月28日颁布，规范人类胚胎干细胞的进口和用于研究。原始法律仅允许进口2002年1月1日之前衍生的干细胞系。经过2008年4月联邦议院的广泛辩论，截止日期被调整至2007年5月1日（StZG第一修正案，2008年11月14日生效）。Robert Koch研究所作为主管机构负责审批进口许可和维护已批准干细胞系登记册。干细胞研究中央伦理委员会（Zentrale Ethikkommission für Stammzellenforschung，ZES）就申请提供专家意见。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="2002年联邦议院在柏林国会大厦通过《干细胞法》。" loading="lazy" />
+<figcaption>2002年联邦议院在柏林国会大厦通过《干细胞法》。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 基本法保护
 
 《基本法》第1条第1款规定"人的尊严不可侵犯"，联邦宪法法院（Bundesverfassungsgericht）将这一保障解释为延伸至人类生命的早期形态，为严格的克隆禁令提供了宪法支持。《基本法》第5条第3款保护科研自由，但受到包括人的尊严在内的竞争性宪法价值的限制。
@@ -117,6 +128,11 @@ lastUpdated: "2026-03-11"
 **第1条：**"任何旨在创建与另一在世或已故个人基因相同的人类的干预均被禁止。"《解释报告》澄清，"基因相同"意指"与另一个体共享相同的核基因组"。
 
 截至2026年，该议定书已有24个缔约国。值得注意的是，包括英国、德国和俄罗斯在内的几个主要欧洲国家未批准《奥维多公约》本身，但已颁布了同等或更严格禁令的国内立法。韩国非缔约方。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="1998年通过禁止克隆人议定书的欧洲委员会总部——斯特拉斯堡欧洲宫。" loading="lazy" />
+<figcaption>1998年通过禁止克隆人议定书的欧洲委员会总部——斯特拉斯堡欧洲宫。<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 欧洲人权法院
 

@@ -4,7 +4,8 @@ name: "保釈・公判前拘禁：多法域間法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["刑事手続法", "憲法", "人権法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Bail_Bonds_-_Manhattan_%2848129008206%29.jpg/1280px-Bail_Bonds_-_Manhattan_%2848129008206%29.jpg"
+imageCredit: "Ajay Suresh from New York, NY, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Bail_Bonds_-_Manhattan_(48129008206).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bail"
 lastUpdated: "2026-03-11"
@@ -29,6 +30,11 @@ lastUpdated: "2026-03-11"
 
 **必要的保釈（第95条）：** 保釈申請があった場合、以下の場合を除き保釈を許可しなければならない：(1)死刑・無期懲役又は10年超の懲役に当たる罪、(2)累犯又は常習犯、(3)証拠隠滅の虞、(4)逃亡の虞、(5)住所不定。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの韓国大法院庁舎" loading="lazy" />
+<figcaption>ソウル瑞草区の韓国大法院（最高裁判所）庁舎。民事・刑事事件の最終審である。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **任意的保釈（第96条）：** 必要的保釈の除外事由に該当する場合でも、裁判所は釈放が適切と考える場合は保釈を許可する裁量を有する。
 
 ### 起訴前保釈改革
@@ -47,7 +53,17 @@ lastUpdated: "2026-03-11"
 
 **1984年保釈改革法（18 U.S.C. Sections 3141-3156）：** 危険性に基づく予防拘禁を導入した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の米国連邦最高裁判所" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。本稿で扱う憲法上の限界はその判決で示されてきた。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **United States v. Salerno, 481 U.S. 739 (1987)：** 最高裁は予防拘禁規定を合憲と判示し、修正第8条は保釈への絶対的権利を保障せず、危険性に基づく保釈の完全な否定を議会が行えると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Bail_Bonds.jpg/1280px-Bail_Bonds.jpg" alt="米国の商業保釈保証業者の店舗" loading="lazy" />
+<figcaption>手数料を取って保釈金を立て替える商業保釈保証業者は、米国の現金保釈制度に特有の存在である。<span class="credit">Daniel Schwen, <a href="https://commons.wikimedia.org/wiki/File:Bail_Bonds.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 保釈改革運動
 
@@ -60,6 +76,11 @@ lastUpdated: "2026-03-11"
 
 **StPO第112条第1項——拘禁の要件：** 公判前拘禁は以下の場合にのみ命じることができる：(1)被告人が犯罪を行った高度の嫌疑（dringender Tatverdacht）、(2)逮捕事由（Haftgrund）の存在、(3)事件の重要性と予想される刑罰に対する比例性。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg" alt="カールスルーエのドイツ連邦憲法裁判所" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所。法律が基本法に適合するかを審査する。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **6ヶ月規則（第121条～第122条）：** 6ヶ月を超える公判前拘禁は高等地方裁判所（OLG）の審査と承認を要する。
 
 ### 拘禁の代替措置（第116条）
@@ -71,6 +92,11 @@ lastUpdated: "2026-03-11"
 ### ECHR第5条
 
 **第5条第3項：** 合理的な期間内に裁判を受ける権利又は裁判までの釈放への権利を規定。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれるストラスブールの人権ビル。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Buzadji v. Moldova (2016年)：** 大法廷は、最初の拘禁命令の時点から、国内裁判所が拘禁の関連性のある十分な理由を提供し、代替措置を検討しなければならないと判示した。
 

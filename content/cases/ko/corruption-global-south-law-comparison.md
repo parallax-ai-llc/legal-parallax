@@ -4,7 +4,8 @@ name: "반부패법: 글로벌 사우스 법적 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "반부패"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Central_Commission_for_Discipline_Inspection_%2820230415142907%29.jpg/1280px-Central_Commission_for_Discipline_Inspection_%2820230415142907%29.jpg"
+imageCredit: "N509FZ, <a href=\"https://commons.wikimedia.org/wiki/File:Central_Commission_for_Discipline_Inspection_(20230415142907).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Political_corruption"
 lastUpdated: "2026-03-17"
@@ -86,6 +87,11 @@ lastUpdated: "2026-03-17"
 
 남아프리카공화국의 반부패 환경은 "국가 포획" 현상 -- 정치 권력과 연계된 사적 이익에 의한 국가 자원의 체계적 전용과 국가 기관의 훼손 -- 으로 정의된다. 국가 포획 의혹에 관한 사법조사위원회(존도 위원회)는 2018년 1월 대통령 포고에 의해 설립되어 당시 부대법원장 레이먼드 존도가 위원장을 맡았으며, 4년간 증언을 청취하고 전 야콥 주마 대통령과 고위 관리들의 공모 하에 구프타 가문이 에스콤, 트랜스넷, 데넬 등 국영기업을 포획한 내용을 기록한 6부작 보고서(2022)를 발간했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Zondo_Commission_2019.png/1280px-Zondo_Commission_2019.png" alt="2019년 국가포획 조사위원회를 주재하는 Raymond Zondo 부대법원장" loading="lazy" />
+<figcaption>당시 부대법원장이던 Raymond Zondo는 국가포획 의혹 사법조사위원회를 이끌었고, 위원회는 2022년 6부작 보고서를 발표했다.<span class="credit">eNCA (eNews Channel Africa), <a href="https://commons.wikimedia.org/wiki/File:Zondo_Commission_2019.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 2004년 부패활동방지및대응법 12호(PRECCA)는 공공 및 민간 부문 모두에서 부패를 범죄화하며, 최대 형벌은 무기징역이다. 제34조는 권한 있는 지위에 있는 자에게 10만 란드를 초과하는 부패를 남아프리카경찰청(SAPS)에 보고할 의무를 부과한다. 우선범죄수사국(DPCI, "호크스")은 스콜피온즈 해산 후 2008년 남아프리카경찰법 제57호 개정법에 따라 설립되어 중대한 부패를 수사한다. 헌법재판소는 Glenister v. President of the Republic of South Africa 2011 (3) SA 347 (CC)에서 헌법이 적절한 구조적 및 운영적 독립성을 갖춘 독립적 반부패 기관을 요구한다고 판시했다.
 
 헌법 제182조에 따라 설립된 공공보호관은 튤리 마돈셀라 변호사 하에서 존도 위원회를 촉발한 "국가 포획의 실태" 보고서(2016)를 통해 주목받았다. 그러나 마돈셀라의 후임인 부시시웨 므크웨바네는 비위와 무능을 이유로 2023년 9월 국회에서 탄핵되었다.
@@ -95,6 +101,11 @@ lastUpdated: "2026-03-17"
 ### 브라질: 라바 자투와 그 유산
 
 라바 자투 작전(세차 작전)은 2014년 3월 쿠리치바 제13연방형사법원의 세르지우 모루 판사 하에 시작되어 라틴 아메리카 역사상 최대의 반부패 수사가 되었다. 반조직범죄법(Law 12.850/2013)에 의해 승인된 협력적 보상 합의(colaboracao premiada)를 사용하여 검찰은 170명 이상의 협력 피고인으로부터 증언을 확보하고, 페트로브라스, 건설 대기업(오데브레히트, 현 노보네시스; 안드라데 구티에레스; 카마르구 코레아) 및 여러 정당에 걸친 수백 명의 정치인을 포함하는 수십억 달러 규모의 뇌물 계획을 밝혀냈다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/PF_na_Odebrecht%2C_14%C2%AA_fase_da_Lava_Jato.jpg/1280px-PF_na_Odebrecht%2C_14%C2%AA_fase_da_Lava_Jato.jpg" alt="2015년 라바 자투 수색 중 오데브레시트 본사에 있는 연방경찰" loading="lazy" />
+<figcaption>2015년 6월 라바 자투 작전 14단계에서 연방경찰이 오데브레시트 본사에 대한 압수수색 영장을 집행하고 있다.<span class="credit">Tânia Rêgo, <a href="https://commons.wikimedia.org/wiki/File:PF_na_Odebrecht,_14%C2%AA_fase_da_Lava_Jato.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/br/deed.en">CC BY 3.0 br</a></span></figcaption>
+</figure>
 
 이 작전은 전 대통령 루이스 이나시우 룰라 다 실바의 유죄 판결과 수감(2017년 유죄 판결, 2018년 4월-2019년 11월 수감)으로 이어졌으나, 연방대법원(STF)은 이후 관할권 근거로 2021년 3월 유죄 판결을 취소하고(HC 193.726), 2019년 The Intercept Brazil이 공개한 텔레그램 메시지 유출("Vaza Jato" 유출)에 기반하여 모루 판사의 편향성을 선언했다(habeas corpus 164.493). 이 메시지들은 모루 판사와 수석 검사 델탄 달라뇰 사이의 광범위한 조율을 드러내어 탄핵주의 체제의 기능 분리를 위반했다. 모루는 이후 보우소나루 대통령 하에서 법무장관(2019-2020)을 역임했으며, 2022년 파라나주 상원의원으로 당선되었다.
 
@@ -111,6 +122,11 @@ lastUpdated: "2026-03-17"
 ### 인도네시아: KPK의 부상과 쇠퇴
 
 부패척결위원회(KPK)는 2002년 법률 제30호에 의해 설립되어 경찰이나 검찰의 중개 없이 도청, 현장 체포 작전(operasi tangkap tangan, OTT), 기소를 할 수 있는 권한을 가진 독립적이고 강력한 반부패 위원회로 설계되었다. KPK는 첫 10년간 놀라운 100% 유죄 판결률을 달성하며 장관, 주지사, 판사, 의원, 경찰 장군을 기소했다. 주요 사건으로는 전 민주당 의장 아나스 우르바닝룸(2014년 유죄 판결), 전 하원 의장 세트야 노반토(2018년), 전 사회부장관 줄리아리 바투바라(2021년, COVID-19 사회 지원 부패)가 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Komisi_Pemberantasan_Korupsi_-_panoramio.jpg/1280px-Komisi_Pemberantasan_Korupsi_-_panoramio.jpg" alt="자카르타의 부패척결위원회(KPK) 건물" loading="lazy" />
+<figcaption>2002년 법률 제30호로 설립된 KPK는 장관, 주지사, 판사를 기소하며 첫 10년간 거의 완벽한 유죄율을 기록했다.<span class="credit">musnahterinjak, <a href="https://commons.wikimedia.org/wiki/File:Komisi_Pemberantasan_Korupsi_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 그러나 2019년 법률 제19호(KPK 개정법)는 다음과 같은 방법으로 기관을 크게 약화시켰다: KPK 수사관과 검사를 공무원으로 전환(정부 통제 대상), 도청 승인 권한을 가진 감독이사회(Dewan Pengawas) 설립(이전에는 내부 승인만 필요), 도청 기간 제한, KPK의 독립적 출국금지 권한 폐지. 헌법재판소는 판결 No. 70/PUU-XVII/2019에서 개정안의 합헌성을 인정했다. 이후의 "시민의식 시험"(tes wawasan kebangsaan)은 2021년 저명한 수사관을 포함한 75명의 KPK 직원을 해고하는 결과를 초래했으며, 이는 대규모 숙청으로 널리 인식되었다.
 

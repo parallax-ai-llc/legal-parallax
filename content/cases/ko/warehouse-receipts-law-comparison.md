@@ -4,7 +4,8 @@ name: "창고증권: 다국적 법률 비교 분석"
 date: "2026-03-16"
 nationality: "국제"
 occupation: ["법률 분석", "비교법", "상사법 및 상품법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Hamburg%2C_Speicherstadt%2C_Wasserschloss_--_2016_--_2971.jpg/1280px-Hamburg%2C_Speicherstadt%2C_Wasserschloss_--_2016_--_2971.jpg"
+imageCredit: "Dietmar Rabich, <a href=\"https://commons.wikimedia.org/wiki/File:Hamburg,_Speicherstadt,_Wasserschloss_--_2016_--_2971.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Warehouse_receipt"
 lastUpdated: "2026-03-16"
@@ -62,6 +63,11 @@ lastUpdated: "2026-03-16"
 | 수입 금융 | 보세 창고에 보관된 수입 물품; 통관 대기 중 은행이 창고증권을 담보로 취득 |
 | 담보 관리 | 창고증권 기반 금융을 보완하는 제3자 담보 관리 계약 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Hankkija_grain_storage_1960_%28JOKAMT2Pe98-2%29.tif/lossy-page1-1280px-Hankkija_grain_storage_1960_%28JOKAMT2Pe98-2%29.tif.jpg" alt="곡물 저장 창고" loading="lazy" />
+<figcaption>곡물 저장 창고. 곡물 같은 보관 상품에 대해 발행된 창고증권으로 임치인은 물건을 옮기지 않고도 이를 담보로 자금을 빌릴 수 있다.<span class="credit">Erkki Voutilainen, <a href="https://commons.wikimedia.org/wiki/File:Hankkija_grain_storage_1960_(JOKAMT2Pe98-2).tif">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 주요 한국 판례
 
 - **대법원 판결 98다26475 (2000년):** 유통성 창고증권을 회수하지 않고 물품을 인도한 창고업자는 정당한 증권 소지인에 대해 물품의 가액을 배상할 책임이 있다고 판시.
@@ -112,6 +118,11 @@ lastUpdated: "2026-03-16"
 창고증권은 UCC 제9편(담보거래)과 중요한 방식으로 상호작용한다. 유통성 창고증권에 의해 대표되는 물품에 대한 담보권은 증권 자체에 대한 담보권을 완성함으로써 완성될 수 있다(§ 9-312(c)). 담보권자가 유통성 증권의 점유 또는 지배를 유지하는 경우 금융명세서(financing statement) 등록이 필요하지 않다. 이를 통해 은행은 점유 또는 지배를 유지하는 한 등록 없이 창고증권을 담보로 취득할 수 있다.
 
 ## 독일
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Hamburg%2C_Speicherstadt%2C_Block_P_--_2016_--_3330-6.jpg/1280px-Hamburg%2C_Speicherstadt%2C_Block_P_--_2016_--_3330-6.jpg" alt="함부르크 슈파이허슈타트의 창고 건물" loading="lazy" />
+<figcaption>함부르크의 역사적 항만 창고 지구 슈파이허슈타트의 P동. 이곳의 상품 보관은 상법(HGB) 제467~475h조의 창고영업 규정을 따른다.<span class="credit">Dietmar Rabich, <a href="https://commons.wikimedia.org/wiki/File:Hamburg,_Speicherstadt,_Block_P_--_2016_--_3330-6.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 법적 체계
 

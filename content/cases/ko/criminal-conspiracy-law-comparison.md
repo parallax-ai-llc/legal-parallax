@@ -4,7 +4,8 @@ name: "범죄 공모: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "조직범죄", "미수범죄"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Photo by Mr. Kjetil Ree., <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Conspiracy_(criminal)"
 lastUpdated: "2026-03-11"
@@ -46,6 +47,11 @@ lastUpdated: "2026-03-11"
 ### 기능적 행위지배 이론 (기능적 행위지배)
 
 대한민국 대법원은 범죄의 모든 구성 요건을 직접 실행하지 않은 자가 제30조에 따라 공동정범으로 책임질 수 있는 시기를 결정하기 위해 "기능적 행위지배론"(기능적 행위지배론)을 발전시켰다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울의 대법원 청사" loading="lazy" />
+<figcaption>서울의 대법원은 형법 제30조에 따라 공동정범으로 처벌할 수 있는 경우를 판단하기 위해 기능적 행위지배론을 발전시켰다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **대법원 판결 2004도3212 (2004):** 법원은 공동정범 책임이 (1) 범죄를 실행하려는 공동의 의사(공동의 의사); (2) 공동 계획에 기반한 역할의 기능적 분담; (3) 범죄 실행에 있어 각 참여자의 본질적 역할 기여를 요구한다고 판시했다.
 
@@ -126,6 +132,11 @@ lastUpdated: "2026-03-11"
 
 연방헌법재판소(Bundesverfassungsgericht)는 범죄 조직 책임에 중요한 제한을 부과했다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="카를스루에의 연방헌법재판소(Bundesverfassungsgericht)" loading="lazy" />
+<figcaption>카를스루에의 연방헌법재판소는 기본법 제9조의 결사의 자유에 비추어 형법 제129조를 좁게 해석해야 한다고 판시했다.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **연방헌법재판소 1961년 7월 25일 판결 (2 BvR 585/59):** 재판소는 조직 가입의 범죄화가 기본법 제9조(결사의 자유)와 양립해야 한다고 판시했다. 조직에 대한 단순 소극적 가입은 형사 책임에 불충분하며; 검찰은 적극적 참여 또는 구체적 지원을 입증해야 한다.
 
 **연방헌법재판소 2003년 11월 12일 판결 (1 BvR 1316/99):** 재판소는 결사의 자유 및 표현의 자유(기본법 제5조)와의 충돌을 방지하기 위해 제129조의 범위가 좁게 해석되어야 한다고 강조했다.
@@ -142,6 +153,11 @@ lastUpdated: "2026-03-11"
 ### 유럽인권재판소
 
 ECHR는 주로 세 가지 협약 조항을 통해 공모와 조직 책임을 다루었다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 재판소는 Doorson v. Netherlands(1996) 판결에서 조직범죄 재판에서 익명 증인을 사용할 수 있는 제6조상의 요건을 제시했다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **제6조 -- 공정한 재판을 받을 권리:** 재판소는 공동 공모자 진술의 증거 채택과 공동 재판을 받는 피고인의 권리에 관해 특히 공모 기소의 공정한 재판 보장 준수를 검토했다.
 

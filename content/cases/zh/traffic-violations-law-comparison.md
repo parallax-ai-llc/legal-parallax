@@ -4,7 +4,8 @@ name: "交通违法：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["运输法", "刑法", "行政法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/South_Korea_Speed_camera.jpg/1280px-South_Korea_Speed_camera.jpg"
+imageCredit: "*Youngjin, <a href=\"https://commons.wikimedia.org/wiki/File:South_Korea_Speed_camera.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Traffic_violation"
 lastUpdated: "2026-03-11"
@@ -74,6 +75,11 @@ lastUpdated: "2026-03-11"
 
 所有州都已采用默示同意法，规定通过在公共道路上驾驶车辆，驾驶员同意在合法因酒驾被捕时接受化学测试（呼气、血液或尿液）以检测酒精或药物。然而，最高法院在Birchfield v. North Dakota, 579 U.S. 438 (2016)案的判决中认定，虽然各州可以将拒绝合法酒驾逮捕附带的呼气测试定为犯罪，但不得将未经搜查令拒绝血液测试定为犯罪，因为抽血构成第四修正案下的搜查。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Alkotester_Dr%C3%A4ger_7310.jpg" alt="呼气酒精检测仪" loading="lazy" />
+<figcaption>呼气检测。根据默示同意法,驾驶人被视为同意接受化学检测。<span class="credit">Benutzer:Stahlkocher, <a href="https://commons.wikimedia.org/wiki/File:Alkotester_Dr%C3%A4ger_7310.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 主要联邦规定
 
 | 规定 | 效果 |
@@ -92,6 +98,11 @@ lastUpdated: "2026-03-11"
 ### 驾驶适合性登记
 
 位于弗伦斯堡的联邦机动车运输管理局（KBA）维持中央化的驾驶适合性登记（前称交通中央登记），通常称为"弗伦斯堡积分制度"。该制度对交通违法行为分配1至3分：行政违法（Ordnungswidrigkeiten）1分，伴有驾驶禁令的行政违法或刑事犯罪2分，伴有吊销驾驶证的刑事犯罪3分。在4-5分时，发出书面警告；在6-7分时，强制参加驾驶适应性研讨会；在8分或以上时，吊销驾驶证（Entziehung der Fahrerlaubnis）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/KBA_Kraftfahrt-Bundesamt_in_Flensburg.jpg/1280px-KBA_Kraftfahrt-Bundesamt_in_Flensburg.jpg" alt="弗伦斯堡的德国联邦机动车管理局" loading="lazy" />
+<figcaption>在弗伦斯堡管理驾驶适格登记簿及扣分的联邦机动车管理局。<span class="credit">Fleno.de, <a href="https://commons.wikimedia.org/wiki/File:KBA_Kraftfahrt-Bundesamt_in_Flensburg.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 酒驾（Trunkenheit im Verkehr）
 

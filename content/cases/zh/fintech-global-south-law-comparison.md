@@ -4,7 +4,8 @@ name: "金融科技监管：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "金融科技法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Edif%C3%ADcio_%22Sede%22_do_Banco_Central_do_Brasil_em_Bras%C3%ADlia.jpg/1280px-Edif%C3%ADcio_%22Sede%22_do_Banco_Central_do_Brasil_em_Bras%C3%ADlia.jpg"
+imageCredit: "Banco Central do Brasil, <a href=\"https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_%22Sede%22_do_Banco_Central_do_Brasil_em_Bras%C3%ADlia.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Financial_technology"
 lastUpdated: "2026-03-17"
@@ -90,6 +91,11 @@ lastUpdated: "2026-03-17"
 - **尼日利亚SEC——数字资产监管（2022年）：** 证券交易委员会将数字资产归类为证券，并发布了《数字资产发行、提供平台和托管规则》，要求交易所注册为"数字资产提供平台"（DAOP）并实施KYC/AML措施。
 - **PSSD框架2020（CBN支付系统愿景2025）：** CBN的愿景文件，旨在通过移动货币许可、代理银行和分层KYC推动普惠金融。共享代理网络扩展设施（SANEF）已部署超过160万个代理接触点。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Central_Bank_of_Nigeria_headquarters%2C_Abuja.jpg/1280px-Central_Bank_of_Nigeria_headquarters%2C_Abuja.jpg" alt="位于阿布贾的尼日利亚中央银行总部" loading="lazy" />
+<figcaption>位于阿布贾的尼日利亚中央银行总部<span class="credit">Aty Jorbes, <a href="https://commons.wikimedia.org/wiki/File:Central_Bank_of_Nigeria_headquarters,_Abuja.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 南非
 
 #### 法律框架
@@ -105,6 +111,11 @@ lastUpdated: "2026-03-17"
 ### 法律框架
 
 拉丁美洲产生了世界上最具创新性的一些金融科技监管框架，这受到庞大的无银行账户人口和监管机构实验意愿的推动：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Brazilian_National_Congress.jpg/1280px-Brazilian_National_Congress.jpg" alt="位于巴西利亚的巴西国会大厦" loading="lazy" />
+<figcaption>位于巴西利亚的巴西国会大厦<span class="credit">Eurico Zimbres, <a href="https://commons.wikimedia.org/wiki/File:Brazilian_National_Congress.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
 
 - **巴西——PIX即时支付系统（2020年11月16日推出）：** 由巴西中央银行（BCB）开发和运营，PIX通过密钥（CPF/CNPJ、电话号码、电子邮件或随机密钥）实现全天候24小时免费的个人间即时转账。PIX到2024年月交易量超过40亿笔，超过1.5亿个人和1400万企业使用——使其成为仅次于UPI的全球第二大实时支付系统。PIX对拥有超过50万客户账户的所有银行和支付机构为强制性。BCB已将PIX功能扩展至PIX Parcelado（分期付款）、PIX Saque/Troco（商户现金提取）和PIX Automático（定期付款）。
 - **巴西——监管沙盒（Resolução BCB No. 29/2020）：** BCB的沙盒允许符合条件的实体在临时授权和修改后的审慎要求下测试创新金融产品。已进行三个批次，涵盖信贷操作、支付服务和保险。

@@ -4,7 +4,8 @@ name: "修理する権利：法域横断的比較"
 date: "2025-02-25"
 nationality: "世界"
 occupation: ["法的分析", "刑法", "比較法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/IFixit_Pro_Tech_Toolkit_%2843563950540%29.png/1280px-IFixit_Pro_Tech_Toolkit_%2843563950540%29.png"
+imageCredit: "Gareth Halfacree from Bradford, UK, <a href=\"https://commons.wikimedia.org/wiki/File:IFixit_Pro_Tech_Toolkit_(43563950540).png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_repair"
 lastUpdated: "2026-03-11"
@@ -62,6 +63,11 @@ lastUpdated: "2026-03-11"
 ### 連邦の枠組み
 
 米国は包括的な連邦の修理する権利に関する法律を有していないが、連邦機関および州議会が競争法、保証規制、および専用の修理法を通じて修理の制限にますます対処している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/DEF_CON_30_Right_to_Repair_-_Louis_Rossmann_and_Joe_Grand_24-2.png/1280px-DEF_CON_30_Right_to_Repair_-_Louis_Rossmann_and_Joe_Grand_24-2.png" alt="DEF CON 30で語る修理する権利の活動家ルイス・ロスマンとジョー・グランド。" loading="lazy" />
+<figcaption>DEF CON 30で語る修理する権利の活動家ルイス・ロスマンとジョー・グランド。<span class="credit">DEFCONConference, <a href="https://commons.wikimedia.org/wiki/File:DEF_CON_30_Right_to_Repair_-_Louis_Rossmann_and_Joe_Grand_24-2.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 | 連邦の機関・法令 | 修理との関連 |
 |----------------|-------------|
@@ -159,6 +165,11 @@ lastUpdated: "2026-03-11"
 ### 条約の規定
 
 ECHRは修理する権利を直接扱っていない。しかし、いくつかの条約上の権利が間接的な枠組みを提供する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/77/EU_smartphone_label.png" alt="修理しやすさのスコアを含むEUのスマートフォン用エネルギーラベル。" loading="lazy" />
+<figcaption>修理しやすさのスコアを含むEUのスマートフォン用エネルギーラベル。<span class="credit">European Union, <a href="https://commons.wikimedia.org/wiki/File:EU_smartphone_label.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 - **議定書第1条第1項（財産の保護）：** 財産の平穏な享有に対する権利は、自己の財産を使用し、維持し、修理する能力を含む。製造業者の制限が製品を使用不能またはか修理不能にする場合、極端な状況においては財産権上の懸念が生じ得る。
 - **第8条（私生活の尊重に対する権利）：** 消費者に対して機器を製造業者が管理する修理プロセスに提出することを求めるソフトウェア上の制限は、個人データの露出の可能性を伴い、プライバシー上の懸念を生じさせ得る。

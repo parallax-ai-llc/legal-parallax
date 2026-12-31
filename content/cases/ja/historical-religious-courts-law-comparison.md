@@ -4,7 +4,8 @@ name: "宗教裁判所と管轄権：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史"
 occupation: ["法制史", "比較法", "宗教法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Gratian.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Gratian.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Religious_court"
 lastUpdated: "2026-03-16"
@@ -101,6 +102,16 @@ lastUpdated: "2026-03-16"
 
 イングランドでは、大司教トマス・ベケットの殺害（1170年）が、犯罪を犯した聖職者を世俗的処罰に服させようとしたヘンリー2世の試み（Constitutions of Clarendon、1164年）に続く管轄権の衝突を劇的に示した。Constitutions of Clarendonの第3条は、犯罪で告発された聖職者は国王の裁判所で裁かれ、世俗の裁判官により有罪とされた後、処罰のために教会に引き渡されるべきであると規定した。ベケットはこれを聖職者を二重処罰に服させるものとして拒否した。ベケットの殉教後に成立した妥協は、原則としてprivlegium foriを維持しつつ、世俗裁判所が犯罪を犯した聖職者に対してますます実際的な権威を行使することを許容した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Martyrdom_of_Thomas_Becket_-_Psalter_%28c.1220%29%2C_f.32_-_BL_Harley_MS_5102_%28Cropped%29.jpg" alt="聖職者への世俗裁判権に抵抗して殺害されたトマス・ベケットの殉教（1170年）。1220年頃の詩編集。" loading="lazy" />
+<figcaption>聖職者への世俗裁判権に抵抗して殺害されたトマス・ベケットの殉教（1170年）。1220年頃の詩編集。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Martyrdom_of_Thomas_Becket_-_Psalter_(c.1220),_f.32_-_BL_Harley_MS_5102_(Cropped).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Canossa.jpg/1280px-Canossa.jpg" alt="1077年に皇帝ハインリヒ4世が教皇グレゴリウス7世に屈服したカノッサ城の遺構。" loading="lazy" />
+<figcaption>1077年に皇帝ハインリヒ4世が教皇グレゴリウス7世に屈服したカノッサ城の遺構。<span class="credit">Sebastian-Tinarelli, <a href="https://commons.wikimedia.org/wiki/File:Canossa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Praemunire法
 
 教皇の管轄権の主張に対するイングランド議会の対応は、Praemunire法（1353年、1365年、1393年）を生み出した。これは国王の裁判所の管轄に属する事項を教皇裁判所で訴追することを禁止した。Statute of Praemunire（1393年、16 Ric. II c. 5）は、国王の管轄に属する事項において教皇庁に訴えを起こした者は犯罪として有罪であり、土地と財産の没収および投獄の刑罰を受けると宣言した。これらの法令は、管轄権の境界の最終的な裁定者は教皇ではなく国王であるという原則を確立した――ヘンリー8世がイングランドの宗教改革において援用することになる原則である。
@@ -120,6 +131,11 @@ Caudrey's Case（1591年）は、国王が議会を通じて教会管轄権に�
 教会裁判所は宗教改革後も存続したが、管轄権は縮小した。Act of Supremacyの下で設立されたCourt of High Commissionは、宗教的適合性の強制を含む拡大された教会管轄権を行使したが、ex officio oath（被告に告訴内容を知らされることなく宣誓の下で質問に答えることを要求する）の使用が激しい反対を生んだ。長期議会によるCourt of High Commissionの廃止（1641年）は教会管轄権のさらなる後退を示した。
 
 18世紀までに、イングランドの教会裁判所の管轄権はその近代的範囲にまで縮小された。すなわち婚姻、検認（Court of Probate Act 1857により世俗裁判所に移管されるまで）、教会財産の一定の側面、および聖職者の規律である。ブラックストンは *Commentaries*（III.vii）において教会裁判所を「限定的で特別な管轄権の裁判所」と記述し、その権限は禁止令状を通じたコモン・ロー裁判所の統制的権威に服すると述べた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Henry_VIII_of_England%2C_by_Hans_Holbein_the_Younger.jpg/1280px-Henry_VIII_of_England%2C_by_Hans_Holbein_the_Younger.jpg" alt="ローマと決別し教会裁判所を国王至上権の下に置いたヘンリー8世。ハンス・ホルバイン（子）原作。" loading="lazy" />
+<figcaption>ローマと決別し教会裁判所を国王至上権の下に置いたヘンリー8世。ハンス・ホルバイン（子）原作。<span class="credit">Hans Holbein the Younger, <a href="https://commons.wikimedia.org/wiki/File:Henry_VIII_of_England,_by_Hans_Holbein_the_Younger.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 歴史的意義と現代への遺産
 

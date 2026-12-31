@@ -4,7 +4,8 @@ name: "パブリシティ権：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["メディア法", "知的財産法", "プライバシー法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/03/The-Blue-Angel-Dietrich.jpg"
+imageCredit: "Paramount Pictures, <a href=\"https://commons.wikimedia.org/wiki/File:The-Blue-Angel-Dietrich.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Personality_rights"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-11"
 
 韓国のK-pop及びエンターテインメント産業は、パブリシティ権を特に緊急の商業的問題としている。エンターテインメント事務所（例：HYBE、SMエンターテインメント、JYPエンターテインメント）はアーティスト契約にパブリシティ権条項を日常的に含めている。これらの契約上の権利の範囲——特に契約終了後に事務所がパブリシティ権を保持するかどうか——をめぐる紛争は、相当な訴訟を生み出してきた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/af/BTS_NOTHS_2_0205.jpg" alt="BTSのコンサート。K-POPの世界的人気は韓国のパブリシティ権論議を促した。" loading="lazy" />
+<figcaption>BTSのコンサート。K-POPの世界的人気は韓国のパブリシティ権論議を促した。<span class="credit">Alison Jackson, <a href="https://commons.wikimedia.org/wiki/File:BTS_NOTHS_2_0205.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### 法的枠組み
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-11"
 パブリシティ権と修正第1条の緊張関係は、いくつかの重要な法理論的アプローチを生み出してきた：
 
 **変容的使用テスト（カリフォルニア州）：** Comedy III Productions v. Gary Saderup, 25 Cal. 4th 387 (2001)において、カリフォルニア州最高裁判所は、被告の作品が著名人の肖像を単なる再現以上のものに変容させる「重要な創造的要素」を加えているかどうかを問うテストを採用した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ザッキーニ対スクリップス・ハワード事件（1977年）を判断した米国連邦最高裁判所。" loading="lazy" />
+<figcaption>ザッキーニ対スクリップス・ハワード事件（1977年）を判断した米国連邦最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Rogers v. Grimaldiテスト：** 元々は第二巡回区控訴裁判所のランハム法テスト（875 F.2d 994 (1989)）であり、一部の法域では表現作品に関するパブリシティ権請求に適用されている。
 
@@ -112,11 +123,21 @@ AI生成ディープフェイク及び合成メディアの出現が立法活動
 
 連邦通常裁判所の画期的判決は、一般的人格権が理念的（非商業的）要素と物質的（商業的）要素の両方を含むことを確立した。個人のアイデンティティの商業的側面が無断で利用された場合、被害者（またはその相続人）はライセンス類推（Lizenzanalogie）——許可された使用に対して支払われたであろう料金——により計算された損害賠償を請求することができる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b6/Gedenktafel_Marlene_Dietrich.jpg" alt="ベルリンのマレーネ・ディートリヒ記念銘板。" loading="lazy" />
+<figcaption>ベルリンのマレーネ・ディートリヒ記念銘板。<span class="credit">Axel Mauruszat, <a href="https://commons.wikimedia.org/wiki/File:Gedenktafel_Marlene_Dietrich.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/de/deed.en">CC BY 2.0 de</a></span></figcaption>
+</figure>
+
 **死後の保護：** 裁判所は、人格権の商業的側面が死後も存続し、KUG第22条の保護期間（死後10年）に対応する期間、相続人により行使できると判示した。これは画期的な拡張であり、人格権は伝統的に死亡により消滅すると考えられていた。
 
 ### ネーナ判決（BGH、2006年）
 
 連邦通常裁判所は、広告目的での歌手（ネーナ）の肖像の無断使用がKUG第22条及び人格権の両方に違反すると判示し、商業的価値が限定的な非著名人についてもライセンス類推法により損害賠償を算定できるとした。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Nena_live.jpg" alt="ステージ上の歌手ネーナ。" loading="lazy" />
+<figcaption>ステージ上の歌手ネーナ。<span class="credit">Michael-schilling, <a href="https://commons.wikimedia.org/wiki/File:Nena_live.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 憲法的側面
 
@@ -127,6 +148,11 @@ AI生成ディープフェイク及び合成メディアの出現が立法活動
 ### 欧州人権裁判所
 
 ECHRは主に第8条（私生活の尊重の権利）を通じ、第10条（表現の自由）との均衡においてパブリシティ権に取り組んでいる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Von Hannover v. Germany（第1号）（申立番号59320/00、2004年6月24日判決）：** モナコのカロリーヌ公女は、公共の場で撮影された写真の掲載に異議を申し立てた。裁判所はドイツが彼女の私生活を保護しなかったことで第8条に違反したと認定し、決定的要素は「掲載された写真及び記事が一般的利益に関する議論に寄与するかどうか」であると判示した。
 

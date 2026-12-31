@@ -4,7 +4,8 @@ name: "固定資産税：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "税法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Teheran-ro_Yeongdong-daero_crossing_7.jpg/1280px-Teheran-ro_Yeongdong-daero_crossing_7.jpg"
+imageCredit: "kallerna, <a href=\"https://commons.wikimedia.org/wiki/File:Teheran-ro_Yeongdong-daero_crossing_7.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Property_tax"
 lastUpdated: "2026-03-16"
@@ -75,6 +76,11 @@ CRETは2005年に盧武鉉（ノ・ムヒョン）政権下で不動産投機対
 
 韓国憲法裁判所（헌법재판소）は決定2006Hun-Ba112（2008年）においてCRETの合憲性を支持し、同税が憲法第23条の財産権および第11条の平等原則に違反するとの主張を棄却した。裁判所は、同税が住宅価格の安定化と富の集中の是正という正当な目的に資すると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="2008年に総合不動産税について決定を下した韓国憲法裁判所。" loading="lazy" />
+<figcaption>2008年に総合不動産税について決定を下した韓国憲法裁判所。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### 法的枠組み
@@ -114,6 +120,11 @@ CRETは2005年に盧武鉉（ノ・ムヒョン）政権下で不動産投機対
 
 **Allegheny Pittsburgh Coal Co. v. County Commission, 488 U.S. 336 (1989)：** 最高裁判所は、最近購入された不動産を取得価格で評価する一方、同等の不動産の評価を更新しなかった郡の課税評価官の慣行が平等保護条項に違反すると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所庁舎。" loading="lazy" />
+<figcaption>ワシントンD.C.の合衆国最高裁判所庁舎。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Nordlinger v. Hahn, 505 U.S. 1 (1992)：** 裁判所はカリフォルニア州のProposition 13による取得価格制度を平等保護への異議申立てに対して支持し、近隣の安定性の維持および住宅所有者を評価額上昇による退去から保護する州の利益に合理的根拠があると認定した。
 
 **Kelo v. City of New London, 545 U.S. 469 (2005)：** 主として収用事案であるが、同判決は固定資産税の歳入と地方政府の権限との関連を浮き彫りにした。問題となった経済開発計画は税収基盤の拡大に一部動機づけられていた。
@@ -127,6 +138,11 @@ CRETは2005年に盧武鉉（ノ・ムヒョン）政権下で不動産投機対
 ### Grundsteuer改革
 
 連邦憲法裁判所の2018年4月10日の判決（1 BvL 11/14 ほか）は、既存のGrundsteuerを違憲と宣言した。基礎となる不動産評価（Einheitswerte）が1964年1月1日（旧西独）および1935年1月1日（旧東独）の不動産価格に基づいていたためである。裁判所は、これら時代遅れの評価額と実際の不動産価格との巨大な乖離が基本法第3条第1項の平等原則に違反すると認定した。同等の価値の不動産が、最後に評価された時期によって大幅に異なる税負担に直面する可能性があったからである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="2018年に従来の不動産税評価を違憲とし、Grundsteuer改革をもたらした連邦憲法裁判所。" loading="lazy" />
+<figcaption>2018年に従来の不動産税評価を違憲とし、Grundsteuer改革をもたらした連邦憲法裁判所。<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 裁判所は立法府に2019年12月31日までの新法制定を命じ、2024年12月31日までの移行期間を設けた。新法は2025年1月1日に完全施行された。
 
@@ -164,6 +180,11 @@ CRETは2005年に盧武鉉（ノ・ムヒョン）政権下で不動産投機対
 ### ECHRの固定資産税に関する判例
 
 ECHRは、固定資産税が財産権への適法な干渉を構成するとの立場を一貫して維持している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Sporrong and Lönnroth v. Sweden (Application No. 7151/75, 1982)：** 収用に焦点を当てた事案であるが、この画期的判例は財産権への干渉を分析する枠組みを確立し、干渉が正当な目的に資しかつ公共の利益と個人の権利との間の「公正な均衡」を維持することを要求した。
 

@@ -4,7 +4,8 @@ name: "贈収賄および汚職：法域横断比較"
 date: "2025-02-14"
 nationality: "国際"
 occupation: ["法的分析", "刑法", "反汚職"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Korea_Candlelight_Protest_04.jpg/1280px-Korea_Candlelight_Protest_04.jpg"
+imageCredit: "Jirangmoon, <a href=\"https://commons.wikimedia.org/wiki/File:Korea_Candlelight_Protest_04.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bribery"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ lastUpdated: "2026-03-11"
 
 **朴槿恵大統領汚職スキャンダル（2016〜2021年）：** 朴槿恵大統領は、側近の崔順実とともにサムスンを含む主要財閥から政治的便宜と引き換えに約774億ウォンの利益を募り、受領していたことが暴露され、2016年12月に弾劾され、2017年3月に罷免された。サムスンの後継者である李在鎔は、企業合併への政府支援と引き換えに崔が支配する団体に賄賂を支払った罪で有罪判決を受けた。朴は贈賄、職権濫用、強要、国家機密漏洩などの罪で有罪判決を受け、当初24年の懲役刑を言い渡されたが、大法院により後に20年に調整された。2021年12月に文在寅大統領により恩赦された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="ソウルの韓国憲法裁判所庁舎" loading="lazy" />
+<figcaption>韓国憲法裁判所は2017年3月10日、裁判官全員一致で朴槿恵大統領の弾劾を認容した。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **李明博汚職事件（2018〜2022年）：** 前大統領の李明博は、2018年3月に贈賄、横領、脱税の容疑で逮捕された。彼はサムスンから約540万ドルの賄賂を受け取ったとして有罪判決を受けた。その中には、李が横領と脱税で有罪判決を受けたサムスン会長の李健熙に大統領恩赦を与えた見返りとしての支払いが含まれているとされた。李明博はまた、自動車部品会社DASの所有権を親族名義に偽装し、同社から240億ウォンを横領したことも認定された。当初15年の懲役刑を言い渡されたが、大法院が2020年10月の上訴審で17年に引き上げた。2022年12月に尹錫悦大統領により恩赦された。
 
 ## アメリカ合衆国
@@ -65,6 +71,11 @@ lastUpdated: "2026-03-11"
 - **Foreign Corrupt Practices Act (FCPA, 15 U.S.C. sections 78dd-1 et seq.)：** ウォーターゲート事件後のSECの調査により、米国企業が外国公務員に数億ドルの賄賂を支払っていたことが明らかになったことを受けて、1977年に制定された。FCPAは2つの主要な規定を含む：(1) 事業の獲得または維持を目的として外国公務員への支払いを禁止する贈賄防止規定、および(2) 上場企業に正確な帳簿・記録の維持と適切な内部会計統制を要求する会計規定。
 - **Honest Services Fraud（18 U.S.C. section 1346）：** 郵便詐欺および通信詐欺法に基づく「詐欺の計画または策略」を、誠実なサービスを受ける無形の権利を他者から奪う計画を含むものと定義する。最高裁判所のSkilling v. United States (2010)判決以降、この法律は賄賂またはキックバックを含む計画に限定されている。
 - **Foreign Extortion Prevention Act (FEPA, 2023年)：** 外国公務員がアメリカ合衆国に関連する事業体から賄賂を要求または受領することを連邦犯罪とすることにより、外国贈賄の需要側を犯罪化する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Robert_F._Kennedy_Department_of_Justice_Building%2C_Washington%2C_D.C.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building%2C_Washington%2C_D.C.jpg" alt="ワシントンの米国司法省庁舎" loading="lazy" />
+<figcaption>ワシントンの米国司法省。証券取引委員会（SEC）と共に海外腐敗行為防止法（FCPA）を執行する。<span class="credit">Pelajanela, <a href="https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building,_Washington,_D.C.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 犯罪の構成要件
 
@@ -98,6 +109,11 @@ section 1346に基づくhonest services fraudについて：
 **Siemens AG FCPA和解（2008年）：** ドイツの産業コングロマリットであるSiemens AGは、公共契約を確保するために世界中の政府公務員に総額約14億ドルの賄賂を支払うという数十年にわたるパターンを認め、米国および欧州の当局に対して合計16億ドルの罰金と利益吐き出しを支払った。これは史上最大のFCPA執行事例の一つである。
 
 **Odebrecht/Petrobrasスキャンダル（2016年）：** ブラジルの建設会社Odebrecht S.A.および石油化学会社Braskem S.A.は有罪を認め、DOJが史上最大の外国贈賄事件と表現した事件において、アメリカ合衆国、ブラジル、およびスイスの当局に対して合計35億ドルの制裁金の支払いに合意した。この計画は12カ国の政府公務員に約7億8800万ドルの賄賂を支払うことを含んでいた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Petrobras_Headquarters%2C_Rio_de_Janeiro.jpg/1280px-Petrobras_Headquarters%2C_Rio_de_Janeiro.jpg" alt="リオデジャネイロのペトロブラス本社" loading="lazy" />
+<figcaption>リオデジャネイロのペトロブラス本社。オデブレヒト・ペトロブラス贈賄事件は2016年に35億ドルという過去最大のFCPA和解に至った。<span class="credit">Edmund Nigel Gall, <a href="https://commons.wikimedia.org/wiki/File:Petrobras_Headquarters,_Rio_de_Janeiro.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **McDonnell v. United States (2016)：** 最高裁判所は、連邦贈賄目的の「公務行為」の定義を全員一致で限定し、バージニア州前知事ボブ・マクドネルの有罪判決を破棄した。裁判所は、面談の設定、他の公務員への電話、またはイベントの主催だけでは、それ自体として「公務行為」に該当せず、特定の問題に関する政府権限の正式な行使が必要であると判示した。
 
@@ -136,7 +152,17 @@ section 1346に基づくhonest services fraudについて：
 
 **Siemens汚職スキャンダル（2006〜2008年）：** Siemens贈賄スキャンダルはドイツで最も重大な反汚職事件である。調査により、Siemensが電気通信、発電、輸送、医療機器の契約を獲得するために外国公務員に賄賂を支払うという体系的で数十年にわたる慣行を維持していたことが明らかになった。ドイツにおいて、Siemensはミュンヘン検察庁が課した約3億9500万ユーロの罰金と利益吐き出しを支払った。後にSiemens CEOとなった元取締役のHeinrich von Piererを含む複数の元幹部が起訴され、von Piererは会社との間で500万ユーロで和解した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Siemens_AG_-_Corporate_Headquarters%2C_Munich_01.jpg/1280px-Siemens_AG_-_Corporate_Headquarters%2C_Munich_01.jpg" alt="ミュンヘンのシーメンス本社" loading="lazy" />
+<figcaption>ミュンヘンのシーメンス本社。2006〜2008年の贈賄スキャンダルで、同社はドイツで約3億9500万ユーロの罰金と利益剥奪を科された。<span class="credit">Álvaro de la Paz Franco, <a href="https://commons.wikimedia.org/wiki/File:Siemens_AG_-_Corporate_Headquarters,_Munich_01.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **Volkswagen労働協議会贈賄事件（2008年）：** Volkswagen元人事担当取締役のPeter Hartzは、VW労働協議会議長に対する約260万ユーロの不正な支払いを承認した罪で有罪判決を受けた。これには売春婦との旅行の資金提供やVWの給与台帳に載せた労働協議会議長のブラジル人愛人への水増し給与が含まれていた。Hartzは2年の執行猶予付き判決と57万6000ユーロの罰金を受けた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Wolfsburg%2C_Volkswagenwerk_--_2009_--_0822.jpg/1280px-Wolfsburg%2C_Volkswagenwerk_--_2009_--_0822.jpg" alt="ヴォルフスブルクのフォルクスワーゲン工場" loading="lazy" />
+<figcaption>ヴォルフスブルクのフォルクスワーゲン工場。2008年の事業所委員会事件は、同社が従業員代表に不正な支払いをしていた事件である。<span class="credit">Dietmar Rabich, <a href="https://commons.wikimedia.org/wiki/File:Wolfsburg,_Volkswagenwerk_--_2009_--_0822.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 欧州の枠組み
 

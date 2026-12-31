@@ -4,7 +4,8 @@ name: "이중과세: 관할권 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["세법", "국제법", "조약법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_002.jpg/1280px-Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_002.jpg"
+imageCredit: "MySociety, <a href=\"https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_20_March_2019_002.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Double_taxation"
 lastUpdated: "2026-03-11"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-11"
 | 고정사업장 기준 | 일반적으로 OECD 모델 준용; 일부 조약은 서비스 고정사업장 포함 |
 | 주식 양도차익 | 거주지국 과세; 부동산 보유 비율이 높은 법인 예외 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service%28NTS%29.jpg/1280px-South_Korea_National_Tax_Service%28NTS%29.jpg" alt="세종시의 국세청 본청" loading="lazy" />
+<figcaption>세종시의 국세청 본청<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 외국납부세액공제
 
 소득세법 제57조 및 법인세법 제57조에 따라, 거주자 납세자는 외국 소득에 귀속되는 한국 세액을 한도로 외국 소득세 납부액에 대해 공제를 청구할 수 있다(국가별 한도 방식 또는 납세자 선택에 의한 일괄 한도 방식). 초과 공제액은 5년간 이월될 수 있다.
@@ -58,6 +64,11 @@ lastUpdated: "2026-03-11"
 ### 법률 체계
 
 미국의 이중과세 구제는 양자 조세조약(2016년에 가장 최근 업데이트된 미국 모델조세협약에 따라 협상), 내국세법 제901조~제909조에 따른 외국납부세액공제, 제911조에 따른 해외근로소득공제에서 비롯된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Internal_Revenue_Service_Building.jpg" alt="워싱턴 D.C.의 미국 국세청(IRS) 청사" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 국세청(IRS) 청사<span class="credit">Wallstreethotrod at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Internal_Revenue_Service_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 시민권 기반 과세와 이중과세
 
@@ -109,6 +120,11 @@ lastUpdated: "2026-03-11"
 
 누진면제(Freistellung mit Progressionsvorbehalt)는 면제된 외국 소득이 독일 과세 기준에서는 제외되지만, 나머지 독일 원천 소득에 대한 적용 세율 결정 시 고려된다는 것을 의미한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesfinanzhof_Muenchen.jpg/1280px-Bundesfinanzhof_Muenchen.jpg" alt="뮌헨의 독일 연방재정법원" loading="lazy" />
+<figcaption>뮌헨의 독일 연방재정법원<span class="credit">Oliver Raupach, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_Muenchen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
+
 ### 일방적 구제 (EStG 제34c조)
 
 조약이 존재하지 않거나 조약이 이중과세를 완전히 제거하지 못하는 경우, EStG 제34c조는 외국 소득에 귀속되는 독일 세액을 한도로 일방적 외국납부세액공제를 제공한다. 대안적으로 납세자는 외국 세금을 사업 비용으로 공제하는 것을 선택할 수 있다.
@@ -144,6 +160,11 @@ CJEU는 수많은 사건에서 이중과세를 다루었으나, EU 기본적 자
 **Block (C-67/08, 2009):** 단일시장 내에서도 EU법이 회원국에 상속에 대한 이중과세를 제거할 것을 요구하지 않는다고 확인하였다.
 
 **Damseaux (C-128/08, 2009):** 조약 의무가 없는 한, 거주지국이 원천에서도 과세되는 외국원천소득을 EU법에 따라 공제하거나 면제할 필요가 없다고 재확인하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### ECHR과 이중과세
 

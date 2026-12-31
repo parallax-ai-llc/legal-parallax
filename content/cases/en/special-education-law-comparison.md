@@ -4,7 +4,8 @@ name: "Special Education: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Education Law", "Disability Rights", "Child Welfare"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Reading_Braille.jpg/1280px-Reading_Braille.jpg"
+imageCredit: "Stefan Malmesjö, <a href=\"https://commons.wikimedia.org/wiki/File:Reading_Braille.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Special_education"
 lastUpdated: "2026-03-11"
@@ -72,6 +73,11 @@ Students and parents may file complaints with the local education office or the 
 
 The United States provides the most comprehensive and most litigated special education framework in the world through a network of federal statutes.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="The U.S. Supreme Court building in Washington, D.C. Board of Education v. Rowley (1982) and Endrew F. v. Douglas County (2017) defined the IDEA's &quot;free appropriate public education.&quot;" loading="lazy" />
+<figcaption>The U.S. Supreme Court building in Washington, D.C. Board of Education v. Rowley (1982) and Endrew F. v. Douglas County (2017) defined the IDEA's "free appropriate public education."<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Individuals with Disabilities Education Act (IDEA, 20 U.S.C. §§1400-1482):** Originally enacted as the Education for All Handicapped Children Act of 1975 (P.L. 94-142), IDEA guarantees a free appropriate public education (FAPE) to all children with disabilities from birth through age 21.
 
 **Section 504 of the Rehabilitation Act (29 U.S.C. §794):** Prohibits disability discrimination in federally funded programs, including schools. Students who do not qualify under IDEA may receive accommodations under Section 504 plans.
@@ -117,6 +123,11 @@ IDEA Part B authorizes federal grants to states, originally intended to cover 40
 ### Legal Framework
 
 Special education in Germany is primarily a matter of Länder competence under the Basic Law's allocation of education to the states (Article 70 GG). The 16 Länder have their own school laws governing special education, creating significant variation in approach.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Mansfeld-F%C3%B6rderschule_Fassade.jpg/1280px-Mansfeld-F%C3%B6rderschule_Fassade.jpg" alt="A Förderschule (special school) in Germany, where many pupils with special needs are still educated separately." loading="lazy" />
+<figcaption>A Förderschule (special school) in Germany, where many pupils with special needs are still educated separately.<span class="credit">Nakonana, <a href="https://commons.wikimedia.org/wiki/File:Mansfeld-F%C3%B6rderschule_Fassade.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Pre-CRPD System: Förderschulen
 

@@ -4,7 +4,8 @@ name: "出生地主義市民権：法域横断法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["移民法", "憲法", "国籍法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/92/WongKimArk.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "Unknown photographer, <a href=\"https://commons.wikimedia.org/wiki/File:WongKimArk.gif\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jus_soli"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の国籍法は専らjus sanguinis（血統主義）に基づいており、民族的同質性と血統に基づく国民的アイデンティティの歴史的な重視を反映している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/59/Republic_of_Korea_passport_1994.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" alt="大韓民国の旅券" loading="lazy" />
+<figcaption>韓国の旅券。国籍法は出生地ではなく、韓国人の親からの血統主義によって国籍を付与する。<span class="credit">Ministry of Foreign Affairs (South Korea), <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_passport_1994.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **国籍法（국적법、1997年）：** 1948年の旧国籍法に代わり、現行法は1997年に国籍伝達における男女平等を達成するために改正された。
 
@@ -66,6 +72,11 @@ lastUpdated: "2026-03-11"
 
 米国は主要国の中で最も広範なjus soliを実践しており、修正第14条に基礎づけられている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の米国連邦最高裁判所" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。本稿で扱う憲法上の限界はその判決で示されてきた。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **修正第14条第1節（1868年）：** 「合衆国で出生しまたは帰化し、その管轄権に服するすべての者は、合衆国の市民であり、その居住する州の市民である。」
 
 **United States v. Wong Kim Ark, 169 U.S. 649 (1898)：** 連邦最高裁は、中国人排斥法に基づき帰化資格がなかった永住者である中国人の親からサンフランシスコで生まれた子どもは、修正第14条に基づく出生市民であると判示した。裁判所は「その管轄権に服する」を、外国の外交官の子どもおよび敵対的占領下にある敵軍の子どものみを除外するものと解釈し、通常の外国人居住者の子どもは除外されないと判断した。
@@ -98,6 +109,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツの純粋なjus sanguinisから混合制度への移行は、欧州史上最も重要な国籍法改革の一つである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bundestag_Plenarsaal_24.06.2023_1.jpg/1280px-Bundestag_Plenarsaal_24.06.2023_1.jpg" alt="ドイツ連邦議会の本会議場" loading="lazy" />
+<figcaption>ドイツ連邦議会の本会議場。2000年の国籍法改正で条件付き出生地主義を導入し、2024年に重国籍を全面的に認めた。<span class="credit">Chaddy, <a href="https://commons.wikimedia.org/wiki/File:Bundestag_Plenarsaal_24.06.2023_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **歴史的背景 — RuStAG（1913年）：** 1913年のReichs- und Staatsangehörigkeitsgesetzは厳格なjus sanguinisを確立し、ドイツ国籍の民族的概念を反映していた。この法律は改正を経て、2000年1月1日に施行されたStaatsangehörigkeitsgesetz（StAG）に置き換えられるまで有効であった。
 
@@ -155,6 +171,11 @@ ECNは21の欧州評議会加盟国により批准されている（フランス
 ### EU市民権と国籍
 
 **TFEU第20条：** 「加盟国の国籍を有するすべての者はEU市民である。EU市民権は国内市民権に追加的なものであり、これに代わるものではない。」
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。全加盟国に適用されるEU法を解釈する。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Rottmann v. Freistaat Bayern（Case C-135/08、CJEU、2010年3月2日）：** 裁判所は、国籍法は加盟国の権限に属するものの、EU市民権の喪失をもたらす国籍撤回の加盟国決定はEU法上の比例性原則に適合しなければならないと判示した。
 

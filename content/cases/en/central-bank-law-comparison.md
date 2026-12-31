@@ -4,7 +4,8 @@ name: "Central Bank Independence: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Banking Law", "Monetary Policy", "Constitutional Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg/1280px-European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg"
+imageCredit: "Norbert Nagel, <a href=\"https://commons.wikimedia.org/wiki/File:European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Central_bank"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ Central bank independence -- the degree to which a nation's monetary authority o
 ### Legal Framework
 
 The Bank of Korea (한국은행, BOK) was established on June 12, 1950, under the Bank of Korea Act (한국은행법), just weeks before the outbreak of the Korean War. The original legislation placed the central bank firmly under the control of the Ministry of Finance, with the Finance Minister serving as Chairman of the Monetary Policy Board (금융통화위원회). This arrangement reflected the post-colonial developmental state model, in which monetary policy was subordinated to government-directed industrialization.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/36/Bank_of_Korea_002.jpg" alt="Historic main building of the Bank of Korea in Seoul" loading="lazy" />
+<figcaption>The Bank of Korea, established under the Bank of Korea Act on June 12, 1950, has its historic main building in central Seoul.<span class="credit">ja:User:Otraff, <a href="https://commons.wikimedia.org/wiki/File:Bank_of_Korea_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 The Asian Financial Crisis of 1997 catalyzed a fundamental restructuring of the BOK's governance. The amended Bank of Korea Act of 1997, effective April 1, 1998, introduced several key reforms:
 
@@ -70,6 +76,11 @@ Despite these reforms, the BOK's independence remains circumscribed in several r
 
 The Federal Reserve System was created by the Federal Reserve Act of December 23, 1913, signed into law by President Woodrow Wilson. The System comprises the Board of Governors in Washington, D.C., twelve regional Federal Reserve Banks, and the Federal Open Market Committee (FOMC). The Fed's independence is not constitutionally guaranteed but rests on statutory provisions and historical practice.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg/1280px-Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg" alt="Marriner S. Eccles Federal Reserve Board Building in Washington, D.C." loading="lazy" />
+<figcaption>The Board of Governors of the Federal Reserve System, created under the Federal Reserve Act of 1913, sits in the Eccles Building in Washington, D.C.<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Board of Governors Appointment and Tenure:** The seven members of the Board of Governors are appointed by the President and confirmed by the Senate for staggered 14-year terms (12 U.S.C. § 241). This extended tenure -- the longest fixed term for any federal appointment -- is designed to insulate Board members from short-term political pressure. The Chair and Vice Chair are designated by the President from among sitting Governors for four-year terms (12 U.S.C. § 242).
 
 **Removal Protection:** The Federal Reserve Act provides that Board members may be removed by the President "for cause" (12 U.S.C. § 242). The Supreme Court's decision in Humphrey's Executor v. United States, 295 U.S. 602 (1935), established that Congress may limit the President's removal power over officers of independent agencies to removal "for cause," providing the constitutional foundation for Fed independence. However, the scope of this protection has been questioned following Seila Law LLC v. Consumer Financial Protection Bureau, 591 U.S. 197 (2020), which struck down single-director for-cause removal protections, though the multi-member structure of the Fed Board distinguishes it from the CFPB.
@@ -100,6 +111,11 @@ The political independence of the Federal Reserve has faced periodic challenges.
 
 The Deutsche Bundesbank, established by the Bundesbankgesetz (BBankG) of July 26, 1957, was designed as a deliberate counterweight to the hyperinflationary experiences of the Weimar Republic and the Nazi era's subordination of the Reichsbank to political authority.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Deutschebundesbank001.jpg/1280px-Deutschebundesbank001.jpg" alt="Headquarters of the Deutsche Bundesbank in Frankfurt am Main" loading="lazy" />
+<figcaption>The Deutsche Bundesbank in Frankfurt, established by the Bundesbankgesetz of 1957, was designed as a counterweight to the inflationary experiences of the Weimar and Nazi eras.<span class="credit">dontworry, <a href="https://commons.wikimedia.org/wiki/File:Deutschebundesbank001.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Section 12 BBankG -- Independence from Government:** "In exercising the powers granted to it under this Act, the Deutsche Bundesbank shall be independent of instructions from the Federal Government." This provision was unprecedented in postwar central banking legislation and established the template that would later be adopted by the ECB.
 
 **Section 3 BBankG -- Mandate:** The Bundesbank's primary obligation was to "safeguard the currency" (die Währung zu sichern), interpreted as maintaining price stability. This singular mandate contrasted sharply with the Federal Reserve's dual mandate.
@@ -113,6 +129,11 @@ With the establishment of the European Central Bank in 1998 and the introduction
 ### Constitutional Foundation
 
 The German Basic Law (Grundgesetz) did not originally contain specific provisions on central bank independence. However, Article 88 GG ("The Federation shall establish a note-issuing and currency bank as the Federal Bank") was amended in 1992 to add: "Its responsibilities and powers may be transferred to the European Central Bank, which is independent and committed to the overriding goal of ensuring price stability." This constitutional amendment provided explicit domestic legal grounding for both the ECB's independence and its price stability mandate.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Federal Constitutional Court building in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Constitutional Court reviews whether transfers of monetary powers under Article 88 GG stay within constitutional limits, as in its 2020 PSPP ruling (2 BvR 859/15).<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## ECHR / EU
 
@@ -137,6 +158,11 @@ The European Central Bank enjoys what is arguably the strongest legal protection
 ### CJEU Jurisprudence
 
 **Case C-11/00, Commission v. ECB (OLAF) [2003] ECR I-7147:** The Court held that the ECB is subject to EU fraud investigation regulations (OLAF), clarifying that independence relates to monetary policy functions and does not create a general exemption from the EU legal order. The judgment established that independence "does not have the consequence of separating [the ECB] entirely from the European Community and exempting it from every rule of Community law."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice upheld the ECB's bond-buying programmes in Gauweiler (2015) and Weiss (2018).<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Case C-62/14, Gauweiler and Others v. Deutscher Bundestag (OMT Case) [2015] ECLI:EU:C:2015:400:** The Court upheld the ECB's Outright Monetary Transactions (OMT) program, finding that it fell within the ECB's monetary policy mandate rather than constituting prohibited economic policy or monetary financing. The judgment affirmed the ECB's broad discretion in choosing monetary policy instruments.
 

@@ -4,7 +4,8 @@ name: "ホームレス：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "社会福祉法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Northeast_Portland_homeless_camp_tents.jpg/1280px-Northeast_Portland_homeless_camp_tents.jpg"
+imageCredit: "Graywalls, <a href=\"https://commons.wikimedia.org/wiki/File:Northeast_Portland_homeless_camp_tents.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Homelessness"
 lastUpdated: "2026-03-16"
@@ -83,6 +84,11 @@ lastUpdated: "2026-03-16"
 
 **McKinney-Vento教育規定（42 U.S.C. Section 11431 et seq.）：** 公立学校にホームレスを経験している児童への教育アクセスの提供を義務付けており、書類なしの入学、出身校への交通手段、および地域ホームレス教育連絡員の指定を含む。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Homeless_encampment_in_Downtown_Los_Angeles_over_the_freeway_DSF8315.jpg/1280px-Homeless_encampment_in_Downtown_Los_Angeles_over_the_freeway_DSF8315.jpg" alt="ロサンゼルス中心部の高速道路上にあるホームレスの野営地。" loading="lazy" />
+<figcaption>ロサンゼルス中心部の高速道路上にあるホームレスの野営地。<span class="credit">Levi Clancy, <a href="https://commons.wikimedia.org/wiki/File:Homeless_encampment_in_Downtown_Los_Angeles_over_the_freeway_DSF8315.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 犯罪化：Martin v. BoiseおよびCity of Grants Pass
 
 最も重要な最近の法的展開は、シェルターの空きがない場合に自治体が屋外での睡眠を犯罪化できるかという問題に関するものであった。
@@ -98,6 +104,11 @@ lastUpdated: "2026-03-16"
 ソトマイヨール裁判官は反対意見で、代替手段がないにもかかわらず屋外で眠ることに対して処罰することは残虐で異常な刑罰に該当すると主張した。
 
 Grants Pass判決以降、多数の都市が反キャンプ条例を制定または執行しており、キャンプ地の撤去も含まれる。ギャビン・ニューサム知事は行政命令N-1-24を発令し、カリフォルニア州の機関に州有地のキャンプ地の撤去を指示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Old_City_Hall_-_Grants_Pass_Oregon.jpg/1280px-Old_City_Hall_-_Grants_Pass_Oregon.jpg" alt="City of Grants Pass v. Johnson（2024年）で連邦最高裁が野営禁止条例を合憲とした、オレゴン州グランツパスの旧市庁舎。" loading="lazy" />
+<figcaption>City of Grants Pass v. Johnson（2024年）で連邦最高裁が野営禁止条例を合憲とした、オレゴン州グランツパスの旧市庁舎。<span class="credit">publichall at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Old_City_Hall_-_Grants_Pass_Oregon.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### シェルターの権利を有する法域
 
@@ -189,6 +200,11 @@ HUDはオバマ政権以来、ハウジング・ファーストをエビデン�
 **McCann v. United Kingdom（申立番号19009/04、2008年5月13日）：** 裁判所は、住居を失うリスクにある者は、独立した裁判所により立退きの比例性を審査される機会を持たなければならないと判示した。
 
 **Winterstein and Others v. France（申立番号27013/07、2013年10月17日）：** 数十年にわたって占有していた土地からのトラベラーの立退きは、当局が適切な代替住宅を提供しなかった場合、第8条に違反した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれるストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれるストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧州社会憲章
 

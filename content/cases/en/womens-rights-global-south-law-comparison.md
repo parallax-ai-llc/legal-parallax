@@ -4,7 +4,8 @@ name: "Women's Rights: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Gender Equality"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Maria_da_Penha_em_novembro_de_2018_%28cropped_2%29.jpg"
+imageCredit: "Cesar Itiberê, <a href=\"https://commons.wikimedia.org/wiki/File:Maria_da_Penha_em_novembro_de_2018_(cropped_2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Women%27s_rights"
 lastUpdated: "2026-03-17"
@@ -67,11 +68,21 @@ The Supreme Court's landmark decision in Vishakha v. State of Rajasthan (AIR 199
 
 The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 (PoSH Act), enacted sixteen years after Vishakha, established a statutory framework. Key provisions include: a broad definition of workplace covering both organized and unorganized sectors (Section 2(o)); requirement for Internal Complaints Committees (ICCs) in workplaces with 10 or more employees (Section 4); Local Complaints Committees for the unorganized sector and complaints against employers (Section 6); a 90-day filing deadline (Section 9); and penalties for employers who fail to constitute ICCs (Section 26).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="Supreme Court of India in New Delhi" loading="lazy" />
+<figcaption>The Supreme Court of India, whose Vishakha guidelines (1997) governed workplace sexual harassment until the 2013 Act.<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Criminal Law Reforms Post-2012
 
 The December 2012 gang rape and murder of Jyoti Singh (known as "Nirbhaya") on a bus in New Delhi provoked nationwide protests and led to the Justice J.S. Verma Committee report (January 2013), which recommended comprehensive criminal law reforms. The Criminal Law (Amendment) Act, 2013, expanded the definition of rape (Section 375 IPC), introduced new offenses including voyeurism (Section 354C), stalking (Section 354D), and acid attack (Section 326A/326B), increased minimum sentences, and introduced the death penalty for repeat offenders and for rape resulting in death or permanent vegetative state.
 
 Marital rape remains an unresolved issue. Section 375 of the IPC (now Section 63 of the BNS) contains Exception 2: "Sexual intercourse or sexual acts by a man with his own wife, the wife not being under eighteen years of age, is not rape." The Karnataka High Court in Hrishikesh Sahoo v. State of Karnataka (2022) and the Delhi High Court in RIT Foundation v. Union of India (2022) delivered split verdicts -- one judge holding the exception unconstitutional, the other upholding it -- and the matter remains before the Supreme Court.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Delhi_protests-India_Raped%2C_says_one_young_woman%27s_sign.jpg/1280px-Delhi_protests-India_Raped%2C_says_one_young_woman%27s_sign.jpg" alt="Protester in Delhi holding a sign after the December 2012 gang rape" loading="lazy" />
+<figcaption>A protest in Delhi after the December 2012 gang rape, which led to the Criminal Law (Amendment) Act 2013.<span class="credit">Nilroy (Nilanjana Roy), <a href="https://commons.wikimedia.org/wiki/File:Delhi_protests-India_Raped,_says_one_young_woman's_sign.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## Africa
 
@@ -106,6 +117,11 @@ Law No. 11,340/2006 (the Maria da Penha Law), named after Maria da Penha Maia Fe
 Key provisions include: definition of domestic and family violence encompassing physical, psychological, sexual, property, and moral violence (Article 7); creation of specialized domestic violence courts (Juizados de Violencia Domestica e Familiar contra a Mulher) (Article 14); emergency protective measures (medidas protetivas de urgencia) including removal from the home, no-contact orders, and maintenance orders (Articles 22-24); prohibition of alternative sentencing measures (cestas basicas or fines) for domestic violence (Article 17); and mandatory arrest in cases of flagrant domestic violence (Article 20).
 
 The STF in ADC 19 (2012) upheld the constitutionality of the Maria da Penha Law, rejecting arguments that it violated gender equality by providing special protections for women. In ADI 4424 (2012), the Court held that domestic violence crimes are subject to public criminal prosecution regardless of the victim's desire to proceed (acao penal publica incondicionada), removing the previous requirement that victims formally press charges.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/2013-10-30_7_anos_Lei_Maria_da_Penha%2C_05.jpg/1280px-2013-10-30_7_anos_Lei_Maria_da_Penha%2C_05.jpg" alt="Event marking seven years of the Maria da Penha Law" loading="lazy" />
+<figcaption>An October 2013 event in Brazil marking seven years of the Maria da Penha Law on domestic violence.<span class="credit">Neusa Cadore, <a href="https://commons.wikimedia.org/wiki/File:2013-10-30_7_anos_Lei_Maria_da_Penha,_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### Feminicidio Across Latin America
 

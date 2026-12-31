@@ -4,7 +4,8 @@ name: "逃税：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "金融犯罪", "税法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Al_Capone_in_1930.jpg/1280px-Al_Capone_in_1930.jpg"
+imageCredit: "Chicago Bureau (Federal Bureau of Investigation) - Wide World Photos., <a href=\"https://commons.wikimedia.org/wiki/File:Al_Capone_in_1930.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tax_evasion"
 lastUpdated: "2026-03-11"
@@ -65,6 +66,11 @@ lastUpdated: "2026-03-11"
 ### 标志性案例
 
 **财阀税务执法：** 韩国的大型家族经营企业集团（财阀）一直受到持续的税务执法运动。SK集团的崔泰源、现代的郑梦九、韩华的金升渊和乐天的辛东彬都因白领犯罪（包括逃税和挪用公款）而面临指控、定罪或监禁。这些起诉反映了韩国政府对企业不法行为的定期打击。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service(NTS).jpg/1280px-South_Korea_National_Tax_Service(NTS).jpg" alt="世宗市的韩国国税厅总部" loading="lazy" />
+<figcaption>负责对财阀和艺人开展税务调查的世宗市国税厅总部。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **车银优税务争议（2026）：** 2026年初，NTS对K-pop明星和演员车银优（本名Lee Dong-min）发出据报道超过200亿韩元（约1,370万美元）的额外税务评估。重新评估遵循对其母亲设立并置于该艺人与其管理机构Fantagio之间的"个人代理机构"的稽查。调查人员得出结论，该公司作为纸面实体运作，允许娱乐收入按较低的公司税率而不是较高的个人所得税率征税。该案是韩国历史上最大的名人税务评估，促使立法提案旨在通过单人娱乐机构遏制逃税。
 
@@ -163,6 +169,11 @@ AO第378条下的过失（leichtfertig）漏税被视为不太严重的行政犯
 
 **Uli Hoeness（2014）：** 拜仁慕尼黑主席Uli Hoeness的逃税审判成为德国法律史上最著名的白领刑事案件之一。Hoeness承认通过在瑞士银行账户中藏匿资金逃税约2,720万欧元（3,760万美元）。他提交了自愿披露（Selbstanzeige），但法院裁定该披露不完整，因此不符合AO第371条下的豁免要求。Hoeness被判处三年半监禁。该案震惊了德国公众，并促使数千名其他逃税者提交自愿披露。它还导致立法改革收紧了有效Selbstanzeige申请的条件。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Uli_Hoene%C3%9F_2019.jpg/1280px-Uli_Hoene%C3%9F_2019.jpg" alt="乌利·赫内斯" loading="lazy" />
+<figcaption>2014年因逃税被判处三年半监禁的拜仁慕尼黑前主席乌利·赫内斯。<span class="credit">Sven Mandel, <a href="https://commons.wikimedia.org/wiki/File:Uli_Hoene%C3%9F_2019.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **CumEx丑闻（2012年至今）：** CumEx文件代表德国和欧洲历史上最大的税务欺诈案。该计划涉及在分红日前后快速交易分红股票（cum/ex交易），制造多个所有者的假象，并使多次申请仅支付一次（或根本未支付）的股息预扣税退款成为可能。估计欧洲国库的总损失超过550亿欧元，德国是受影响最严重的国家，约362亿美元。德国当局通过定罪和和解收回了约34亿欧元。在一项里程碑式裁决中，前Freshfields Bruckhaus Deringer税务合伙人Ulf Johannemann被判协助严重逃税，被判处三年半监禁，该判决得到联邦最高法院（Bundesgerichtshof）的支持。该丑闻还牵涉到前总理奥拉夫·朔尔茨，他作为汉堡市长时面临议会调查，关于Warburg银行收到可疑的与CumEx相关的退税。
 
 ## 欧洲人权公约与欧盟
@@ -211,6 +222,11 @@ AO第378条下的过失（leichtfertig）漏税被视为不太严重的行政犯
 ### 欧盟标志性案例
 
 **Apple国家援助案（2016-2020）：** 2016年，欧盟委员会命令爱尔兰从Apple收回最高130亿欧元的未付税款，得出结论认为两项爱尔兰税务裁决授予Apple构成《欧洲联盟运作条约》第107条下非法国家援助的选择性优势。2020年，普通法院撤销了委员会的决定，认为它没有证明选择性优势的存在。然而，2024年，欧洲法院推翻了普通法院并恢复了委员会的决定，维持了130亿欧元的收回令。该案代表了欧盟历史上最大的税务国家援助收回，并塑造了欧盟国家援助法与国家税务主权之间的关系。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Berlaymont_building_(DSCF7542-DSCF7548).jpg/1280px-Berlaymont_building_(DSCF7542-DSCF7548).jpg" alt="布鲁塞尔的欧盟委员会总部贝尔莱蒙大楼" loading="lazy" />
+<figcaption>责令爱尔兰向苹果追缴130亿欧元的欧盟委员会布鲁塞尔总部。<span class="credit">Trougnouf (Benoit Brummer), <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Fiat和Starbucks转让定价案：** 委员会调查了Fiat Finance and Trade（卢森堡）和Starbucks（荷兰）的转让定价安排，发现优惠税务裁决构成非法国家援助。这些案件确立了即使符合国内税法，授予跨国企业选择性优势的转让定价裁决也可能违反欧盟国家援助规则。
 

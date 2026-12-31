@@ -4,7 +4,8 @@ name: "Ausgleich und Freistellung: Rechtsvergleichende Analyse"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Deliktsrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg"
+imageCredit: "Gerd Eichmann, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Contribution_(law)"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ Ausgleich und Freistellung – die rechtlichen Mechanismen, durch die Haftung zw
 ### Rechtsrahmen
 
 Südkoreas Ansatz zu Ausgleich und Freistellung beruht auf den Bestimmungen des Zivilgesetzbuchs zur gemeinschaftlichen deliktischen Haftung und zu Gesamtschulden, wobei richterliche Rechtsfortbildung Lücken im gesetzlichen Rahmen schließt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Gebäude des Obersten Gerichtshofs Koreas in Seoul" loading="lazy" />
+<figcaption>Der Innenausgleich in Korea beruht auf den Vorschriften des Zivilgesetzes über die gemeinschaftliche deliktische Haftung; Lücken schließt die Rechtsprechung des Obersten Gerichtshofs.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Zivilgesetzbuch Artikel 760 – Gemeinschaftliche unerlaubte Handlung (공동불법행위):** Artikel 760 Abs. 1 bestimmt: „Haben mehrere Personen gemeinschaftlich eine unerlaubte Handlung begangen, so haften sie gesamtschuldnerisch für den entstandenen Schaden." Artikel 760 Abs. 2 erstreckt die Gesamthaftung auf Anstifter und Gehilfen. Artikel 760 Abs. 3 begründet eine Vermutung der Gesamthaftung, wenn einer von mehreren gleichzeitigen Schädigern nicht als tatsächliche Ursache identifiziert werden kann.
 
@@ -80,6 +86,11 @@ Das US-Recht zu Ausgleich und Freistellung hat sich von der Common-Law-Regel, di
 
 **McDermott, Inc. v. AmClyde, 511 U.S. 202 (1994):** Der Supreme Court entschied, dass in Admiralty-Fällen mit sich vergleichenden und nicht vergleichenden Schädigern ein Pro-rata-Anteilsansatz bei Vergleichsgutschriften der Fairness am besten dient, und nicht vergleichende Beklagte nur für ihren anteiligen Urteilsanteil haften.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Gebäude des US Supreme Court in Washington, D.C." loading="lazy" />
+<figcaption>In McDermott, Inc. v. AmClyde (1994) wählte der US Supreme Court für die Anrechnung von Vergleichen in Seerechtsfällen den Ansatz der anteiligen Haftung.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Knabe v. National Supply Division, 592 F.2d 841 (5th Cir. 1979):** Wandte Grundsätze des vergleichenden Ausgleichs in der Produkthaftung an und entschied, dass Ausgleichsanteile auf relativem Verschulden und nicht auf gleicher Aufteilung beruhen sollten.
 
 **Weyerhaeuser Co. v. Commercial Union Insurance Co., 142 Wash. 2d 654 (2000):** Veranschaulicht den modernen Ansatz zur Auslegung vertraglicher Freistellung, der klare und eindeutige Formulierungen verlangt, um die Haftung für die eigene Fahrlässigkeit des Freigestellten zu verlagern.
@@ -87,6 +98,11 @@ Das US-Recht zu Ausgleich und Freistellung hat sich von der Common-Law-Regel, di
 ### Bundesgesetzlicher Ausgleich
 
 Mehrere Bundesgesetze schaffen spezifische Ausgleichsregime:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Wade_%28ABM%29_Superfund_Site.jpg/1280px-Wade_%28ABM%29_Superfund_Site.jpg" alt="Superfund-Standort Wade (ABM) in Chester, Pennsylvania" loading="lazy" />
+<figcaption>CERCLA Section 113(f) gewährt den für die Sanierung von Superfund-Standorten wie diesem in Chester, Pennsylvania, Verantwortlichen Ausgleichsansprüche, die nach Billigkeitskriterien verteilt werden.<span class="credit">Dwkaminski, <a href="https://commons.wikimedia.org/wiki/File:Wade_(ABM)_Superfund_Site.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **CERCLA § 113(f)(1) (42 U.S.C. § 9613(f)(1)):** Gewährt Ausgleichsrechte unter Parteien, die für die Beseitigung von Umweltkontaminationen haften, mit Verteilung nach gerechtem Ermessen.
 - **Securities Exchange Act § 11(f) (15 U.S.C. § 77k(f)):** Sieht Ausgleich unter Personen vor, die nach § 11 für wesentliche Falschdarstellungen in Wertpapierregistrierungserklärungen haften.

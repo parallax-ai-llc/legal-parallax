@@ -4,7 +4,8 @@ name: "농약 규제: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["농업법", "환경법", "공중보건"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Cropduster_spraying_pesticides.jpg"
+imageCredit: "Charles O'Rear (USDA), <a href=\"https://commons.wikimedia.org/wiki/File:Cropduster_spraying_pesticides.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pesticide_regulation"
 lastUpdated: "2026-03-11"
@@ -92,6 +93,11 @@ lastUpdated: "2026-03-11"
 
 독일은 2017년 및 2023년 글리포세이트 재승인 평가를 위한 EU 보고국으로서 활동하여 BfR을 유럽 역사상 가장 양극화된 규제 논쟁 중 하나의 중심에 위치시켰다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Glyphosate-3D-balls.png" alt="제초제 글리포세이트의 분자 구조 모형." loading="lazy" />
+<figcaption>제초제 글리포세이트의 분자 구조 모형.<span class="credit">Benjah-bmm27, <a href="https://commons.wikimedia.org/wiki/File:Glyphosate-3D-balls.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 - **2017년 재승인:** EFSA의 평가가 발암 가능성이 낮다고 결론지은 후 유럽위원회가 5년간 글리포세이트를 재승인하였으나, IARC의 2015년 "인체에 대한 발암 가능성이 있는" 물질(그룹 2A) 분류에도 불구하고였다. 독일은 최종 이사회 투표에서 기권하였다.
 - **2023년 재승인:** EFSA는 2023년에 업데이트된 평가를 완료하여 다시 우려의 중요 영역이 없다고 확인하였다. 위원회는 글리포세이트를 10년간(2033년 12월까지) 재승인하였다. 독일은 이사회에서 재승인에 반대 투표하였으나 이를 저지하기 위한 가중다수결은 달성되지 않았다.
 - **국내 규제:** 독일은 식물보호 적용령(Pflanzenschutz-Anwendungsverordnung) 개정을 통해 특정 맥락(공원, 개인 정원, 수확 전 적용)에서 글리포세이트 사용을 단계적으로 폐지하는 국가 계획을 채택하였으나 국가적 금지에는 이르지 않았다.
@@ -100,11 +106,21 @@ lastUpdated: "2026-03-11"
 
 EU는 EFSA의 꿀벌 및 기타 수분매개자에 대한 위험 평가에 기초하여 2018년 시행규정 2018/783, 2018/784 및 2018/785를 통해 3종의 네오니코티노이드 살충제(클로티아니딘, 이미다클로프리드, 티아메톡삼)의 옥외 사용을 금지하였다. 독일은 금지를 지지하고 국내 집행 조치를 통해 이를 시행하였다. 이 금지는 Bayer CropScience v. Commission (T-429/18, 2021)에서 일반재판소에 의해 지지되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/%28MHNT%29_Apis_mellifera_%28female%29_-_on_viburnum_tinus_flowers.jpg/1280px-%28MHNT%29_Apis_mellifera_%28female%29_-_on_viburnum_tinus_flowers.jpg" alt="서양꿀벌. 꽃가루 매개자 보호가 EU의 네오니코티노이드 규제를 이끌었다." loading="lazy" />
+<figcaption>서양꿀벌. 꽃가루 매개자 보호가 EU의 네오니코티노이드 규제를 이끌었다.<span class="credit">Didier Descouens, <a href="https://commons.wikimedia.org/wiki/File:(MHNT)_Apis_mellifera_(female)_-_on_viburnum_tinus_flowers.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU
 
 ### EU 규제 체계
 
 **잔류허용기준(규정 (EC) No 396/2005):** 식품 및 사료 중 농약 잔류에 대한 EU 전역의 조화된 MRL. 특정 MRL이 없는 모든 물질-농작물 조합에 대한 기본 MRL은 0.01 mg/kg이다. EFSA가 MRL 평가를 조정하며 유럽위원회가 위원회 절차를 통해 MRL을 채택한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/EFSA_Parma_Headquarters.jpeg/1280px-EFSA_Parma_Headquarters.jpeg" alt="이탈리아 파르마의 유럽식품안전청(EFSA) 본부." loading="lazy" />
+<figcaption>이탈리아 파르마의 유럽식품안전청(EFSA) 본부.<span class="credit">Carlo Dani, <a href="https://commons.wikimedia.org/wiki/File:EFSA_Parma_Headquarters.jpeg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **지속가능한 사용 지침 (2009/128/EC):** 회원국이 농약의 지속가능한 사용을 위한 국가행동계획을 채택하고, 종합적 해충관리(IPM)를 촉진하며, 수역 및 민감 지역을 농약 오염으로부터 보호하도록 요구한다.
 
@@ -119,6 +135,11 @@ EU는 EFSA의 꿀벌 및 기타 수분매개자에 대한 위험 평가에 기�
 ### ECHR과 농약 노출
 
 **Tatar v. Romania (사건번호 67021/01, 2009):** 농업 농약보다는 시안화나트륨을 이용한 금 채광을 다루었으나, 환경 건강 위험을 평가하고 완화할 국가 의무에 관한 재판소의 판시는 농약 규제에 직접 적용된다. 재판소는 제8조가 국가에 잠재적으로 위험한 활동을 허가하기 전에 적절한 환경 및 건강 영향 평가를 실시할 것을 요구한다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Fadeyeva v. Russia (사건번호 55723/00, 2005):** 재판소는 신청인의 주거지 인근에서 산업 오염(화학물질 노출 포함)이 안전 수준을 초과한 경우 제8조 위반을 인정하였다. 국가가 심각한 환경오염으로부터 개인을 보호할 적극적 의무를 가진다는 확립된 원칙은 특히 집약적 농업 영업 인근 지역사회에 대한 농업 농약 노출 시나리오에 적용된다.
 

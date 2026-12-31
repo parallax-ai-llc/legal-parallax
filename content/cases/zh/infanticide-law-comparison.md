@@ -4,7 +4,8 @@ name: "杀婴罪：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "杀人罪法", "妇女权利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Baby_hatch.jpg/1280px-Baby_hatch.jpg"
+imageCredit: "Tiia Monto, <a href=\"https://commons.wikimedia.org/wiki/File:Baby_hatch.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Infanticide"
 lastUpdated: "2026-03-11"
@@ -99,6 +100,11 @@ Andrea Yates案成为美国关于杀婴和产后精神疾病的标志性案件�
 
 全部50个州均颁布了"安全港"或"弃婴收容"法律，允许父母在指定地点（医院、消防站、警察局）合法地将新生儿交出而不受刑事追诉，前提是婴儿未受伤害。这些法律旨在通过提供弃置的替代方案来预防杀婴。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Safe_Surrender_Site_San_Francisco_Fire_Station14.jpg/1280px-Safe_Surrender_Site_San_Francisco_Fire_Station14.jpg" alt="旧金山消防站的安全交付点标志" loading="lazy" />
+<figcaption>旧金山消防站的&quot;安全交付点&quot;标志；美国全部50个州均允许在指定地点交付新生儿而不予追诉。<span class="credit">Alexander Klink, <a href="https://commons.wikimedia.org/wiki/File:Safe_Surrender_Site_San_Francisco_Fire_Station14.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架——历史与现状
@@ -138,6 +144,11 @@ Andrea Yates案成为美国关于杀婴和产后精神疾病的标志性案件�
 
 **弃婴箱（Babyklappe）：** 首个弃婴箱于2000年在汉堡设立，允许母亲将新生儿匿名放入安全、温暖、受监控的容器中。德国全境约有100个弃婴箱运营。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Route_to_baby_hatch.jpg/1280px-Route_to_baby_hatch.jpg" alt="奥格斯堡医院通往弃婴舱的指示牌" loading="lazy" />
+<figcaption>奥格斯堡医院弃婴舱（Babyklappe）的指示牌；德国约有100个弃婴舱，与2014年法律规定的保密分娩制度并行运作。<span class="credit">Tiia Monto, <a href="https://commons.wikimedia.org/wiki/File:Route_to_baby_hatch.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **保密分娩（Vertrauliche Geburt）：** 2014年颁布的《扩大孕妇援助和保密分娩规范法》（Gesetz zum Ausbau der Hilfen für Schwangere und zur Regelung der vertraulichen Geburt）允许妇女在医疗监督下分娩同时保持身份保密。儿童知晓其出身的权利通过密封记录予以保障，可在16岁时查阅。
 
 ## 欧洲人权法院与欧盟
@@ -149,6 +160,11 @@ Andrea Yates案成为美国关于杀婴和产后精神疾病的标志性案件�
 **Kontrová诉斯洛伐克案（申诉号7510/04，2007年5月31日判决）：** 虽然该案涉及家庭暴力而非直接涉及杀婴，法院确立了国家当局未能保护已知面临家庭成员暴力风险的儿童构成违反第2条。该原则延伸至当局知晓杀婴风险因素的情形。
 
 **第3条——禁止酷刑和不人道待遇：** 与婴儿在杀婴未遂中存活并遭受持久伤害的案件相关。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院" loading="lazy" />
+<figcaption>其第2条判例要求对包括新生儿在内的生命提供有效刑法保护的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧洲比较法景观
 

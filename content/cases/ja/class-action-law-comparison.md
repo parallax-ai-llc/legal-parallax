@@ -4,7 +4,8 @@ name: "集団訴訟：多法域間法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["不法行為法", "民事訴訟法", "消費者保護"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Class_action"
 lastUpdated: "2026-03-11"
@@ -36,6 +37,11 @@ lastUpdated: "2026-03-11"
 
 2004年1月に制定され2005年1月1日に施行されたこの法律は、韓国法における初の真のオプトアウト型集団訴訟メカニズムを導入した。この法律は、資本市場と金融投資業に関する法律（자본시장과 금융투자업에 관한 법률）に基づく有価証券届出書の虚偽又は誤解を招く記載、インサイダー取引、及び市場操作を含む証券詐欺について集団訴訟を許容している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="釜山の韓国取引所ビル" loading="lazy" />
+<figcaption>2005年に導入された韓国唯一のオプトアウト型集団訴訟は、韓国取引所の上場会社による虚偽開示などの証券関連不正を対象とする。<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **当事者適格の要件:** 集団は50名以上の構成員で構成されなければならず、代表原告は上場会社の発行済株式の0.01%以上を保有していなければならない。裁判所は、共通性、典型性、適切性、及び優越性を評価した上で集団訴訟としての進行を許可（허가）しなければならない。
 
 **主要事案 ― サムスン証券会計不正（2009年）:** 韓国初の重要な証券集団訴訟は、サムスン電子の子会社が会計不正を行ったとする主張に関するものであった。この事案は、集団認証の高い基準や長期にわたる司法手続きを含む手続上の課題を浮き彫りにし、最終的に数年にわたる訴訟の後に和解に至った。
@@ -64,6 +70,11 @@ lastUpdated: "2026-03-11"
 
 **Wal-Mart Stores, Inc. v. Dukes, 564 U.S. 338 (2011):** 連邦最高裁判所は、性差別を主張する150万人の女性従業員の集団の認証を取り消し、第23条(a)(2)に基づく共通性は、集団構成員の請求が「集団全体の解決が可能な性質の共通の争点」に依拠していることを要求すると判示した。これにより共通性の基準が大幅に引き上げられた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Walmart_store_front.jpg/1280px-Walmart_store_front.jpg" alt="ウィスコンシン州オナラスカのウォルマート店舗正面" loading="lazy" />
+<figcaption>連邦最高裁判所は Wal-Mart Stores, Inc. v. Dukes（2011年）で、規則23(a)(2)の共通性を欠くとして約150万人の女性従業員による全国規模のクラスの認証を取り消した。<span class="credit">Wikideas1, <a href="https://commons.wikimedia.org/wiki/File:Walmart_store_front.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **Epic Systems Corp. v. Lewis, 584 U.S. 497 (2018):** 裁判所は、個別手続きを要求する仲裁合意は、たとえ集団訴訟への参加を事実上妨げるものであっても、連邦仲裁法に基づき執行可能であると判示した。この判決は、雇用の文脈における集団訴訟の利用可能性を大幅に縮小した。
 
 **TransUnion LLC v. Ramirez, 594 U.S. 413 (2021):** 裁判所は、具体的な損害を被った集団構成員のみが合衆国憲法第3条の当事者適格を有すると判示し、認証された集団を8,185名から1,853名に縮小し、個別化された損害分析の要件を強化した。
@@ -86,11 +97,21 @@ CAFAは、(1) いずれかの集団構成員がいずれかの被告と異なる
 
 資本市場投資家モデル事案法（Kapitalanleger-Musterverfahrensgesetz, KapMuG）は2005年に制定され2012年に改正された。資本市場紛争のためのモデル事案手続きを規定している。10名以上の原告が同じ事実上又は法律上の問題を提起する個別請求を提出した場合、モデル請求者が選定され共通の問題について訴訟を行う。モデル事案の判決はすべての係属中の個別事案を拘束する。KapMuGは当初、時限立法として制定され、直近では2027年まで延長されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Deutsche_Telekom_Zentrale_Bonn.jpg/1280px-Deutsche_Telekom_Zentrale_Bonn.jpg" alt="ボンのドイツテレコム本社入口" loading="lazy" />
+<figcaption>ドイツテレコムの投資家約1万7千人が上場目論見書をめぐって提起した KapMuG モデル訴訟は、20年近くに及んだ。<span class="credit">Kalligraf, <a href="https://commons.wikimedia.org/wiki/File:Deutsche_Telekom_Zentrale_Bonn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **ドイツテレコム・モデル事案（2005-2024年）:** 最も注目されたKapMuG手続きは、ドイツテレコムAGのIPO目論見書が誤解を招くものであったと主張する約17,000名の投資家に関するものであった。約20年にわたる訴訟の後、連邦通常裁判所（Bundesgerichtshof）が目論見書責任の主要原則を確立する最終判決を下した。
 
 ### モデル確認訴訟（Musterfeststellungsklage）
 
 2018年11月1日に施行されたMusterfeststellungsklage（民事訴訟法（ZPO）第606条以下）は、適格消費者団体（qualifizierte Einrichtungen）が、公的請求登録簿に登録された少なくとも50名の消費者に影響を与える共通の事実上及び法律上の問題に関する確認判決を求めることを許容している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/OLG_Braunschweig.jpg/1280px-OLG_Braunschweig.jpg" alt="ブラウンシュヴァイク上級地方裁判所" loading="lazy" />
+<figcaption>ディーゼル不正をめぐりドイツ消費者団体連盟（vzbv）がフォルクスワーゲンを相手に提起した初の大型モデル確認訴訟は、ブラウンシュヴァイク上級地方裁判所で審理され、2020年に和解した。<span class="credit">User:Alkibiades, <a href="https://commons.wikimedia.org/wiki/File:OLG_Braunschweig.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **フォルクスワーゲン・ディーゼルゲート和解（2020年）:** 最初の重要なMusterfeststellungsklageは、ドイツ消費者団体連合会（Verbraucherzentrale Bundesverband, vzbv）がフォルクスワーゲンAGに対してディーゼル排出ガス不正に関して提起した。この事案は約8億3,000万ユーロの和解に至り、平均約3,000ユーロの個別支払いを受けた約26万人の登録消費者をカバーした。
 
@@ -111,6 +132,11 @@ ECHRは、第6条に基づく司法へのアクセス及び第13条に基づく�
 ### 代表訴訟に関するEU指令2020/1828
 
 2020年11月25日に採択され、2023年6月25日を国内法化期限とする（2023年6月25日から適用される）指令2020/1828は、最も重要なEUレベルの集合的救済手段を表している。この指令は、すべての加盟国に、消費者の集合的利益を保護するための差止的及び賠償的措置のための代表訴訟手続きの整備を義務付けている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="ストラスブールの欧州議会議場" loading="lazy" />
+<figcaption>2020年11月25日に採択された指令2020/1828は、すべての加盟国に消費者のための代表訴訟制度の整備を求めている。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **主要規定:**
 

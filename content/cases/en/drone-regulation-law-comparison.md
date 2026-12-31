@@ -4,7 +4,8 @@ name: "Drone Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Technology Law", "Aviation Law", "Privacy Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/DJI_Phantom_4K_drone_in_action.jpg/1280px-DJI_Phantom_4K_drone_in_action.jpg"
+imageCredit: "Suyash Dwivedi, <a href=\"https://commons.wikimedia.org/wiki/File:DJI_Phantom_4K_drone_in_action.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Regulation_of_drones"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ The United States has developed a comprehensive federal drone regulatory framewo
 - **Remote Pilot Certificate:** Commercial operators must obtain a Remote Pilot Certificate by passing an aeronautical knowledge test at an FAA-approved testing center. Certificate holders must pass recurrent knowledge tests every 24 months.
 - **Operational Limitations:** Visual line of sight (VLOS) operations; maximum altitude of 400 feet AGL; daylight operations (extended to civil twilight with anti-collision lighting); maximum groundspeed of 100 mph; no operations over people (with waiver or compliance with subcategories).
 - **Waivers:** The FAA may issue waivers for operations beyond Part 107 limitations, including nighttime operations, operations over people, and BVLOS flights.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Federal_Aviation_Administration_headquarters_and_sign.jpg/1280px-Federal_Aviation_Administration_headquarters_and_sign.jpg" alt="Headquarters of the Federal Aviation Administration in Washington, D.C." loading="lazy" />
+<figcaption>Headquarters of the Federal Aviation Administration in Washington, D.C.<span class="credit">Runner1928, <a href="https://commons.wikimedia.org/wiki/File:Federal_Aviation_Administration_headquarters_and_sign.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### FAA Reauthorization Act of 2024
 
@@ -132,6 +138,11 @@ The EU has established the most comprehensive supranational drone regulatory fra
 ### EASA (European Union Aviation Safety Agency)
 
 EASA serves as the central regulatory authority for EU drone policy, developing implementing rules, guidance material, and acceptable means of compliance. EASA conducts type certification for certified-category drones and approves standard scenarios for specific-category operations. The Agency published its "Drone Strategy 2.0" in 2023, outlining the pathway to routine BVLOS operations and urban air mobility by 2030.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/EASA_Headquarters_-_EASA_Direktion.jpg/1280px-EASA_Headquarters_-_EASA_Direktion.jpg" alt="Headquarters of the European Union Aviation Safety Agency (EASA) in Cologne" loading="lazy" />
+<figcaption>Headquarters of the European Union Aviation Safety Agency (EASA) in Cologne<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:EASA_Headquarters_-_EASA_Direktion.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### European Court of Human Rights
 

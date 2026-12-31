@@ -4,7 +4,8 @@ name: "Freedom of Movement: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Immigration Law", "Human Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Luxembourg-Schengen-Memorial_free_borders-01ESD.jpg/1280px-Luxembourg-Schengen-Memorial_free_borders-01ESD.jpg"
+imageCredit: "Rikki Mitterer, <a href=\"https://commons.wikimedia.org/wiki/File:Luxembourg-Schengen-Memorial_free_borders-01ESD.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_movement"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ Article 14 of the Constitution provides: "All citizens shall enjoy the freedom o
 
 The Passport Act (여권법) governs the issuance and revocation of passports. The Minister of Foreign Affairs may refuse to issue or may revoke a passport on national security grounds, when the applicant has unpaid taxes exceeding a certain threshold, or when the applicant is subject to criminal proceedings.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/KOR_ePassport.jpg" alt="A South Korean electronic passport" loading="lazy" />
+<figcaption>A South Korean electronic passport<span class="credit">Globalpasser, <a href="https://commons.wikimedia.org/wiki/File:KOR_ePassport.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 The Inter-Korean Exchange and Cooperation Act (남북교류협력에 관한 법률) prohibits South Korean citizens from traveling to North Korea without prior government approval. Unauthorized travel to North Korea is punishable by imprisonment. The Constitutional Court has upheld this restriction as a legitimate limitation on freedom of movement given the unique security situation on the Korean Peninsula.
 
 ### Resident Registration System (주민등록제도)
@@ -66,6 +72,11 @@ The Constitution does not contain an explicit right to travel, but the Supreme C
 **Kent v. Dulles, 357 U.S. 116 (1958):** The Court held that the right to travel abroad is a liberty interest protected by the Fifth Amendment Due Process Clause, limiting the Secretary of State's discretion to deny passports.
 
 The FAST Act (2015) requires the State Department to deny or revoke passports of individuals with seriously delinquent tax debt exceeding $62,000.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The United States Supreme Court Building in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### COVID-19 and Freedom of Movement
 
@@ -119,6 +130,11 @@ The Fachkräfteeinwanderungsgesetz, enacted in 2019 and substantially reformed i
 
 The Schengen Area, established by the 1985 Schengen Agreement and incorporated into EU law by the Treaty of Amsterdam (1997), creates a zone of passport-free travel currently comprising 29 states (25 EU members plus Iceland, Liechtenstein, Norway, and Switzerland). Bulgaria and Romania fully joined in 2024. The Schengen Borders Code (Regulation 2016/399) governs the external border and permits temporary reintroduction of internal border controls in exceptional circumstances.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b2/Bilingual_Schengen_border_sign%2C_Belgium.JPG" alt="An internal Schengen border sign in Belgium, where no passport checks take place" loading="lazy" />
+<figcaption>An internal Schengen border sign in Belgium, where no passport checks take place<span class="credit">Smiley.toerist (cropped by Kontrollstellekundl), <a href="https://commons.wikimedia.org/wiki/File:Bilingual_Schengen_border_sign,_Belgium.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### COVID-19 and EU Free Movement
 
 The COVID-19 pandemic prompted unprecedented restrictions on free movement within the EU. Member states unilaterally reintroduced internal border controls and imposed travel restrictions. The EU responded with coordination measures:
@@ -134,6 +150,11 @@ The COVID-19 pandemic prompted unprecedented restrictions on free movement withi
 **De Tommaso v. Italy (Application No. 43395/09, Grand Chamber, 2017):** The Grand Chamber held that preventive measures imposing residence obligations and movement restrictions on a person suspected of criminal activity violated Article 2 of Protocol 4 because the legal basis was insufficiently precise.
 
 **Khlyustov v. Russia (Application No. 28975/05, 2013):** Found that a travel ban imposed on a criminal defendant during investigation violated Article 2 of Protocol 4 due to its excessive duration and the failure to periodically review its necessity.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

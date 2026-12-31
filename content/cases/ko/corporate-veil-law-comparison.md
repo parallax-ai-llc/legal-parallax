@@ -4,7 +4,8 @@ name: "법인격 부인: 국제 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["기업법", "책임법", "채권자 보호"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Piercing_the_corporate_veil"
 lastUpdated: "2026-03-11"
@@ -95,6 +96,11 @@ Robert Thompson 교수의 획기적인 법인격 부인 사건 실증 연구(199
 
 독일 법원과 학자들은 법인격 부인의 좁게 정의된 유형만을 인정한다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="카를스루에의 연방대법원(Bundesgerichtshof)" loading="lazy" />
+<figcaption>카를스루에의 연방대법원(BGH)은 Bremer Vulkan(2001)과 Trihotel(2007) 판결의 존립파괴적 침해를 포함해 실체파악 책임(Durchgriffshaftung)의 좁은 유형을 확립했다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **재산혼동 (Vermögensvermischung):** 주주의 개인 자산이 법인 자산과 너무 철저하게 혼동되어 분리가 불가능한 경우, 법인의 독립적 정체성이 무시된다. BGH는 혼동이 의도적일 필요가 없으며, 분리를 불가능하게 만드는 부적절한 장부관리로 충분하다고 판시하였다.
 
 **존립기반 파괴적 침해 (Existenzvernichtender Eingriff):** BGH가 Trihotel 판결(BGH, 2007년 7월 16일, II ZR 3/04)에서 재구성한 이 원칙에 따르면, 고의로 회사로부터 자산을 인출하여 채권자에 대한 이행 능력을 파괴한 주주는 BGB 제826조(선량한 풍속에 반하는 고의적 가해)에 따라 개인적으로 책임을 진다. Trihotel 판결은 교리적 기초를 법인격 부인에서 직접 불법행위 책임으로 전환하여, 기술적으로 채권자의 직접 청구가 아닌 법인이 주주에 대해 갖는 내부적 책임 청구로 만들었다.
@@ -123,6 +129,11 @@ Robert Thompson 교수의 획기적인 법인격 부인 사건 실증 연구(199
 
 CJEU는 "단일 경제 단위" 개념을 통해 경쟁법에서 모회사 책임에 관한 견실한 원칙을 발전시켜 왔다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소는 Akzo Nobel v. Commission(2009) 판결에서 모회사가 완전자회사에 결정적 영향력을 행사한다고 추정했다.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Akzo Nobel NV v. Commission (C-97/08 P, 대재판부 판결 2009년 9월 10일):** 재판소는 모회사가 완전 소유 자회사에 대해 결정적 영향력을 행사한다는 반증 가능한 추정을 확립하여, 자회사의 경쟁법 위반에 대해 모회사에 연대책임을 부과하였다. 모회사는 자회사가 시장에서 자율적으로 행동했음을 입증함으로써만 이 추정을 번복할 수 있다.
 
 **Eni SpA v. Commission (C-508/11 P, 2013):** 재판소는 모회사가 자회사의 일상적 운영이나 반경쟁적 행위에 직접 관여하지 않은 지주회사인 경우에도 이 추정이 적용됨을 확인하였다.
@@ -132,6 +143,11 @@ CJEU는 "단일 경제 단위" 개념을 통해 경쟁법에서 모회사 책임
 ### ECHR 판례법
 
 ECHR은 재판청구권과 재산권의 맥락에서 법인격의 장막을 다루었다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 재판소는 Agrotexim v. Greece(1995) 판결에서 법인격을 회사에 대한 조치의 피해자라고 주장하는 주주에 대한 장벽으로 보았다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **CDI Holding Aktiengesellschaft and Others v. Slovakia (청구 번호 37398/97, 판결 2001년 10월 18일):** 재판소는 회사 재산과 관련하여 주주가 청구를 제기할 수 있는지 여부를 결정함에 있어, 법인격의 장막은 통상 존중되어야 하나 회사가 단지 주주 권리를 위한 수단에 불과한 예외적 상황에서는 무시될 수 있음을 인정하였다.
 

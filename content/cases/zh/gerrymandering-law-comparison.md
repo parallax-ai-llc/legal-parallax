@@ -4,7 +4,8 @@ name: "杰利蝾螈式划区：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较"
 occupation: ["选举法", "宪法", "民主理论"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/The_Gerry-Mander_Edit.png/1280px-The_Gerry-Mander_Edit.png"
+imageCredit: "Elkanah Tisdale (1771-1835), <a href=\"https://commons.wikimedia.org/wiki/File:The_Gerry-Mander_Edit.png\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gerrymandering"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-11"
 
 **2005HunMa224号裁决（1995年）：** 法院首次处理选区不均等问题，认定最大和最小选区人口比超过4:1违反了选举平等。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="逐步收紧选区间允许人口偏差的韩国宪法法院。" loading="lazy" />
+<figcaption>逐步收紧选区间允许人口偏差的韩国宪法法院。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **2001HunMa560号裁决（2001年）：** 法院确立了最大允许人口偏差为3:1（后来收紧），要求重划以实现更大的平等。
 
 **2012HunMa192号裁决（2014年）：** 这一里程碑裁决将最大允许人口偏差收紧至2:1（每个选区必须在全国平均选区人口的33.3%以内）。该裁决要求进行重大选区重划，取消了多个严重失衡的农村选区。
@@ -74,6 +80,11 @@ lastUpdated: "2026-03-11"
 
 美国拥有所有民主国家中最广泛和最具争议性的选区重划格局。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Elbridge-gerry-painting.jpg/960px-Elbridge-gerry-painting.jpg" alt="马萨诸塞州州长埃尔布里奇·格里，其1812年的选区划分使“格里蝾螈”一词由此得名。" loading="lazy" />
+<figcaption>马萨诸塞州州长埃尔布里奇·格里，其1812年的选区划分使“格里蝾螈”一词由此得名。<span class="credit">James Bogle, <a href="https://commons.wikimedia.org/wiki/File:Elbridge-gerry-painting.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **宪法框架：**
 - 第一条第2款：众议院议员按人口比例分配于各州（十年一次人口普查）
 - 第一条第4款（选举条款）："参议员和众议员选举的时间、地点和方式，由各州议会规定；但国会得随时以法律制定或变更此类规定"
@@ -82,6 +93,11 @@ lastUpdated: "2026-03-11"
 ### 最高法院判例法
 
 **Baker v. Carr, 369 U.S. 186 (1962)：** 选区不均等诉讼在平等保护条款下可诉，推翻了政治问题原则此前的适用。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="在Rucho诉Common Cause案（2019年）中裁定党派性选区划分不可诉的美国联邦最高法院。" loading="lazy" />
+<figcaption>在Rucho诉Common Cause案（2019年）中裁定党派性选区划分不可诉的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Reynolds v. Sims, 377 U.S. 533 (1964)：** "一人一票"——州议会两院都必须按人口基础分配。
 
@@ -144,6 +160,11 @@ lastUpdated: "2026-03-11"
 - 即使选区边界被划定以有利于某一政党，联邦议院总席位仍按比例分配
 - 超额席位（Überhangmandate）——当一个政党赢得的选区席位多于其比例份额所允许的——自2013年改革以来已通过额外的均衡席位（Ausgleichsmandate）完全补偿
 - 2023年改革（自2025年选举起生效）完全取消了超额和均衡席位，将联邦议院上限设为630个席位，通过"第二票覆盖"要求消除了基于选区的扭曲
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="柏林国会大厦，联邦议院所在地；其议席按混合比例代表制按比例分配。" loading="lazy" />
+<figcaption>柏林国会大厦，联邦议院所在地；其议席按混合比例代表制按比例分配。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **BVerfGE 130, 212（2012年，负投票权重）：** 法院废除了当时的选举法，因为该法造成了负投票权重（negatives Stimmgewicht），即一个政党在某一州获得更多选票反而可能在全国层面失去席位。法院要求选举制度产生与比例代表原则一致的结果。
 

@@ -4,7 +4,8 @@ name: "Regulierung algorithmischer Preisgestaltung: Rechtsvergleichende Analyse"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Wettbewerbsrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Store_Electronic_Systems_S-tag_Electronic_Shelf_Label.JPG/1280px-Store_Electronic_Systems_S-tag_Electronic_Shelf_Label.JPG"
+imageCredit: "Fdzevbez55, <a href=\"https://commons.wikimedia.org/wiki/File:Store_Electronic_Systems_S-tag_Electronic_Shelf_Label.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dynamic_pricing"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ Südkorea reguliert algorithmische Preisgestaltung durch sich überschneidende R
 
 Der Ansatz der KFTC zur algorithmischen Preisgestaltung hat sich in mehreren Phasen entwickelt. Zunächst betrachtete die Kommission dynamische Preisgestaltung als grundsätzlich wettbewerbsfördernd, da sie eine effiziente Preisfindung ermöglicht. Wachsende Hinweise auf algorithmische Koordination zwischen konkurrierenden Verkäufern auf Plattformen wie Coupang, 11st (11번가) und Gmarket veranlassten jedoch ab 2022 Untersuchungen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="Die koreanische Fair Trade Commission im Regierungskomplex Sejong." loading="lazy" />
+<figcaption>Die koreanische Fair Trade Commission im Regierungskomplex Sejong.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 Ein charakteristisches Merkmal des südkoreanischen Ansatzes ist der Fokus der KFTC auf "plattformvermittelte algorithmische Kollusion", bei der die empfohlenen Preisgestaltungsalgorithmen von Marktplatzplattformen die Preise unter konkurrierenden Verkäufern faktisch koordinieren. Die KFTC veröffentlichte 2023 ihre "Leitlinien zu Wettbewerbsfragen in der Plattformwirtschaft", die speziell das Risiko ansprechen, dass von Plattformen empfohlene oder vorgeschriebene Preisalgorithmen eine erleichterte Koordination im Sinne von Artikel 19 darstellen können.
 
 Südkorea reguliert auch Surge Pricing im Bereich der Fahrdienstvermittlung aggressiver als die meisten Rechtsordnungen. Das Passenger Transport Service Act (여객자동차 운수사업법) begrenzt Fahrpreiszuschläge für Mobilitätsplattformen und deckelt Surge-Multiplikatoren in Spitzenzeiten auf das 1,5-Fache, eine Bestimmung, die als direkte Antwort auf Beschwerden über die dynamischen Preispraktiken von Kakao Mobility erlassen wurde.
@@ -62,6 +68,11 @@ Südkorea reguliert auch Surge Pricing im Bereich der Fahrdienstvermittlung aggr
 ### Bundesrechtsrahmen
 
 Die Vereinigten Staaten stützen sich auf jahrhundertealte Kartellrechtsstatuten, um algorithmische Preisgestaltung zu adressieren, ergänzt durch die Verbraucherschutzbefugnisse der FTC:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg" alt="Das Robert F. Kennedy Department of Justice Building in Washington, D.C., Sitz der Kartellabteilung des Justizministeriums." loading="lazy" />
+<figcaption>Das Robert F. Kennedy Department of Justice Building in Washington, D.C., Sitz der Kartellabteilung des Justizministeriums.<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - **Sherman Antitrust Act § 1 (15 U.S.C. § 1):** Verbietet "jeden Vertrag, jede Verbindung... oder Verschwörung zur Beschränkung des Handels". Das DOJ vertritt die Auffassung, dass durch Preisalgorithmen umgesetzte Vereinbarungen nicht weniger illegal sind als per Handschlag umgesetzte Vereinbarungen. Die zentrale Rechtsfrage ist, ob algorithmischer Parallelismus -- bei dem konkurrierende Unternehmen ähnliche Preisalgorithmen verwenden, die zu überhöhten Preisen konvergieren -- eine "Vereinbarung" darstellt oder lediglich rechtmäßiges bewusstes paralleles Verhalten. Die Strafverfolgung von RealPage durch das DOJ im Jahr 2023 stellt die erste bedeutende bundesrechtliche Vollstreckungsmaßnahme dar, die sich direkt gegen algorithmische Kollusion richtet.
 
@@ -109,6 +120,11 @@ Deutschland hat einen der ausgereiftesten regulatorischen Ansätze für algorith
 
 Das Bundeskartellamt hat sich als globaler Vordenker in Fragen des algorithmischen Wettbewerbs positioniert. Seine Studie "Algorithmen und Wettbewerb" aus dem Jahr 2019 identifizierte vier Kategorien algorithmischen Kollusionsrisikos: (1) Algorithmen als Instrumente bestehender menschlicher Verschwörungen; (2) Hub-and-Spoke-Arrangements, bei denen ein gemeinsamer Algorithmus Wettbewerber koordiniert; (3) vorhersehbare Agentensituationen, in denen Algorithmen lernen, sich ohne ausdrücklichen Entwurf zu koordinieren; und (4) autonome Maschinenkollusion, bei der selbstlernende Algorithmen unabhängig koordinierte Strategien entwickeln.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Bundeskartellamt_in_Bonn_Haus_1.jpg/1280px-Bundeskartellamt_in_Bonn_Haus_1.jpg" alt="Das Bundeskartellamt in Bonn." loading="lazy" />
+<figcaption>Das Bundeskartellamt in Bonn.<span class="credit">Tefo, <a href="https://commons.wikimedia.org/wiki/File:Bundeskartellamt_in_Bonn_Haus_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 Der Durchsetzungsansatz Deutschlands erkennt an, dass traditionelle wettbewerbsrechtliche Konzepte wie "Vereinbarung" und "abgestimmte Verhaltensweise" einer Anpassung an den algorithmischen Kontext bedürfen. Das Bundeskartellamt vertritt die Position, dass selbst ohne ausdrückliche menschliche Koordination die Verwendung von Algorithmen, die inhärent stillschweigende Koordination erleichtern, eine "abgestimmte Verhaltensweise" nach § 1 GWB darstellen kann, insbesondere wenn das Design des Algorithmus paralleles Preisverhalten vorhersehbar und rational macht.
 
 Der Benennungsmechanismus nach § 19a GWB hat sich als besonders wirksam erwiesen: Das Bundeskartellamt benannte Meta (Januar 2023), Amazon (Juli 2023), Apple (April 2023), Alphabet/Google (Dezember 2023) und Microsoft (September 2024) als Unternehmen mit überragender marktübergreifender Bedeutung, was gezielte Eingriffe in deren Preisalgorithmen und Selbstbevorzugungspraktiken ermöglicht.
@@ -128,6 +144,11 @@ Der Benennungsmechanismus nach § 19a GWB hat sich als besonders wirksam erwiese
 ### Konventionsartikel
 
 - **Artikel 1 des Protokolls Nr. 1 -- Schutz des Eigentums:** Algorithmische Preispraktiken, die effektiv Verbraucherrente durch ausbeuterische oder diskriminierende Preisgestaltung enteignen, können den Schutz von Eigentumsrechten berühren und positive Verpflichtungen für Staaten zur Regulierung von Marktmissbrauch begründen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission." loading="lazy" />
+<figcaption>Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - **Artikel 14 -- Diskriminierungsverbot:** Personalisierte Preisgestaltung, die Verbrauchern auf Grundlage geschützter Merkmale (Rasse, ethnische Zugehörigkeit, nationale Herkunft, erkennbar durch Proxy-Daten) systematisch höhere Preise berechnet, berührt Artikel 14, wenn dies mit wirtschaftlichen Rechten verbunden ist.
 

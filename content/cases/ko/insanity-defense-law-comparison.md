@@ -4,7 +4,8 @@ name: "심신상실 항변: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["형사소송", "정신건강법", "법정신의학"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/53/Daniel_McNaughton_c_1856.jpg"
+imageCredit: "Henry Hering, photographer (1814-1893), <a href=\"https://commons.wikimedia.org/wiki/File:Daniel_McNaughton_c_1856.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Insanity_defense"
 lastUpdated: "2026-03-11"
@@ -75,6 +76,11 @@ lastUpdated: "2026-03-11"
 - 피고인의 심신상실 여부에 대한 궁극적 쟁점에 관한 전문가 증언 금지
 - 무죄 판결 후 필요적 수용 확립 (18 U.S.C. Section 4243)
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Photograph_of_chaos_outside_the_Washington_Hilton_Hotel_after_the_assassination_attempt_on_President_Reagan_%28white_border_removed%29.png/1280px-Photograph_of_chaos_outside_the_Washington_Hilton_Hotel_after_the_assassination_attempt_on_President_Reagan_%28white_border_removed%29.png" alt="1981년 레이건 대통령 암살 미수 직후 워싱턴 힐튼 호텔 앞" loading="lazy" />
+<figcaption>1981년 3월 30일 워싱턴 힐튼 호텔 앞. 이 사건의 존 힝클리 2세가 심신상실로 무죄 평결을 받은 것이 1984년 심신상실 항변 개혁법으로 이어졌다.<span class="credit">Michael Evans, <a href="https://commons.wikimedia.org/wiki/File:Photograph_of_chaos_outside_the_Washington_Hilton_Hotel_after_the_assassination_attempt_on_President_Reagan_(white_border_removed).png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 주별 차이
 
 2025년 현재 주별 현황은 다음과 같다:
@@ -128,6 +134,11 @@ StGB 제21조는 범행 당시 제20조에 기술된 능력이 "현저히 감소
 
 연방헌법재판소는 책임 원칙(Schuldprinzip)이 기본법 제1조 제1항(인간의 존엄)과 제20조 제3항(법치주의)에 따라 헌법적으로 요구된다고 판시하여, 책임 없는 형벌은 헌법적으로 허용되지 않음을 의미한다. 이는 Kahler v. Kansas 이후 일부 미국 주에서 허용된 접근과 달리, 사실상 독일에서 심신상실 항변의 폐지를 방지한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="카를스루에의 독일 연방헌법재판소" loading="lazy" />
+<figcaption>책임주의(Schuldprinzip)를 헌법상 요청으로 보아 심신상실 항변의 폐지를 허용하지 않는 카를스루에의 연방헌법재판소.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR 및 EU
 
 ### ECHR 제5조 제1항 (e)호 -- 정신이상자의 구금
@@ -135,6 +146,11 @@ StGB 제21조는 범행 당시 제20조에 기술된 능력이 "현저히 감소
 제5조 제1항 (e)호는 "정신이상자의 적법한 구금"을 허용하지만, ECHR은 엄격한 조건을 부과하였다:
 
 **Winterwerp v. the Netherlands, Application No. 6301/73, 1979년 10월 24일 판결:** 재판소는 정신이상자의 적법한 구금을 위한 세 가지 최소 조건을 확립하였다: (1) 개인이 객관적 의학적 전문 소견에 의하여 정신이상임이 신뢰성 있게 입증되어야 하고, (2) 정신장애가 강제적 구금을 정당화하는 종류 또는 정도여야 하며, (3) 계속 구금의 유효성은 해당 장애의 지속에 달려 있다. Winterwerp 기준은 유럽평의회 전역에서 기본 기준으로 유지되고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Courtroom_European_Court_of_Human_Rights_03.JPG/1280px-Courtroom_European_Court_of_Human_Rights_03.JPG" alt="유럽인권재판소 법정" loading="lazy" />
+<figcaption>제5조 제1항 (e)호 판례로 정신이상자 구금의 요건을 정해 온 유럽인권재판소.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_03.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Varbanov v. Bulgaria, Application No. 31365/96, 2000년 10월 5일 판결:** 재판소는 제5조 제1항 (e)호가 구금 이후가 아닌 구금 이전에 의학적 평가를 요구한다고 판시하여, 사전 의학적 평가 없이 정신과 시설에 수용된 신청인의 구금이 제5조를 위반한다고 판시하였다.
 

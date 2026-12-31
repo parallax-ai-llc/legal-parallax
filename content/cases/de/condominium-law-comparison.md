@@ -4,7 +4,8 @@ name: "Wohnungseigentumsrecht: Rechtsvergleichende Untersuchung"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsvergleichende Analyse", "Rechtsvergleichung", "Immobilienrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Wide_view_of_Nowon-gu_Apartment_buildings.jpg/1280px-Wide_view_of_Nowon-gu_Apartment_buildings.jpg"
+imageCredit: "Ox1997cow, <a href=\"https://commons.wikimedia.org/wiki/File:Wide_view_of_Nowon-gu_Apartment_buildings.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Condominium"
 lastUpdated: "2026-03-16"
@@ -39,6 +40,11 @@ Das südkoreanische Wohnungseigentumsrecht spiegelt die massive Urbanisierung de
 ### Teileigentum (구분소유)
 
 Teileigentum entsteht, wenn ein Gebäude strukturell in Einheiten unterteilt ist, die unabhängig genutzt werden können. Jeder Teileigentümer (구분소유자) besitzt:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Daechi_Dongbo_Centreville_Apartment_Complex_2.jpg/1280px-Daechi_Dongbo_Centreville_Apartment_Complex_2.jpg" alt="Apartmentanlage Daechi Dongbo Centreville in Seoul" loading="lazy" />
+<figcaption>In koreanischen Apartmentanlagen hält jeder Eigentümer Sondereigentum an seiner Einheit sowie einen Miteigentumsanteil an den Gemeinschaftsflächen und ein Grundstücksnutzungsrecht.<span class="credit">kallerna, <a href="https://commons.wikimedia.org/wiki/File:Daechi_Dongbo_Centreville_Apartment_Complex_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Sondereigentum (전유부분):** Das Recht, die eigene Einheit ausschließlich zu besitzen und zu nutzen, definiert durch die baulichen Grenzen der Einheit (typischerweise die Innenflächen von Wänden, Böden und Decken).
 
@@ -105,6 +111,11 @@ Die Haftung für Baumängel in Eigentumswohnungen wird durch ein komplexes Zusam
 ### Rücklagenstudien und Finanzierung
 
 Nach dem Einsturz des Champlain Towers South in Surfside, Florida (Juni 2021), bei dem 98 Menschen starben, haben viele Staaten ihre Anforderungen an Rücklagenstudien und Strukturinspektionen erheblich verschärft. Florida erließ SB 4-D (2022), das Meilenstein-Strukturinspektionen für Gebäude mit drei oder mehr Stockwerken vorschreibt, die 30 Jahre alt sind (25 Jahre innerhalb von drei Meilen zur Küste), und den Verzicht auf die Finanzierung struktureller Rücklagen verbietet. Ähnliche Gesetzgebung wurde in mehreren Staaten erlassen oder vorgeschlagen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Champlain_Towers_South_%28Surfside%2C_Miami%2C_FL%29.jpg" alt="Eigentumswohnanlage Champlain Towers South in Surfside, Florida, 2015" loading="lazy" />
+<figcaption>Champlain Towers South im Jahr 2015; nach dem Teileinsturz im Juni 2021 schrieben Florida und andere Bundesstaaten regelmäßige Bauwerksprüfungen und Instandhaltungsrücklagen vor.<span class="credit">Mapillary user &quot; Microsoft &quot;, <a href="https://commons.wikimedia.org/wiki/File:Champlain_Towers_South_(Surfside,_Miami,_FL).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Deutschland
 

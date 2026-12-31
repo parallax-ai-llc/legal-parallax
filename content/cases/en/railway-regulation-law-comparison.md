@@ -4,7 +4,8 @@ name: "Railway Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Transportation Law", "Infrastructure Regulation", "Safety Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/KTX-Sancheon.jpg/1280px-KTX-Sancheon.jpg"
+imageCredit: "Minseong Kim, <a href=\"https://commons.wikimedia.org/wiki/File:KTX-Sancheon.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rail_transport"
 lastUpdated: "2026-03-11"
@@ -40,6 +41,11 @@ The Korean railway system underwent a major restructuring in 2004-2005. The form
 
 The KTX high-speed rail system, which commenced operations on April 1, 2004, connects Seoul to Busan in approximately 2 hours 15 minutes at speeds up to 305 km/h. The system uses French TGV-based technology (KTX-I) and domestically developed trains (KTX-Sancheon, KTX-Eum). A second high-speed operator, SR Corporation, operates the SRT (Super Rapid Train) on the Suseo-Pyeongtaek High-Speed Line since 2016, introducing competition into Korean high-speed rail.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Korail_KTX-Cheongryong%2C_Guro_%2820241103a%29_%2854220770284%29.jpg/1280px-Korail_KTX-Cheongryong%2C_Guro_%2820241103a%29_%2854220770284%29.jpg" alt="A KTX-Cheongryong high-speed train operated by Korail." loading="lazy" />
+<figcaption>A KTX-Cheongryong high-speed train operated by Korail.<span class="credit">Takeshi Aida from Hong Kong, Hong Kong, <a href="https://commons.wikimedia.org/wiki/File:Korail_KTX-Cheongryong,_Guro_(20241103a)_(54220770284).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ### Safety Regulation
 
 The Aviation and Railway Accident Investigation Board (항공·철도사고조사위원회, ARAIB) conducts independent investigations of railway accidents. The Railroad Safety Act establishes mandatory safety management systems for railway operators, periodic safety inspections, and requirements for train operator certification.
@@ -67,6 +73,11 @@ US railroad regulation has a uniquely long history, beginning with the Interstat
 
 The National Railroad Passenger Corporation (Amtrak), created by the Rail Passenger Service Act of 1970 (Public Law 91-518), operates nearly all intercity passenger rail service in the United States. Amtrak is a government-supported corporation that operates over approximately 21,400 route miles. The Amtrak Reform and Accountability Act of 1997 and subsequent reauthorizations govern its structure and funding.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/48/Acela_old_saybrook_ct_summer2011.jpg" alt="An Amtrak Acela train on the Northeast Corridor." loading="lazy" />
+<figcaption>An Amtrak Acela train on the Northeast Corridor.<span class="credit">Michael Kurras (Shreder 9100 at English Wikipedia), <a href="https://commons.wikimedia.org/wiki/File:Acela_old_saybrook_ct_summer2011.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### Infrastructure Investment and Jobs Act (2021)
 
 The Infrastructure Investment and Jobs Act (IIJA, Public Law 117-58, November 15, 2021) provided $66 billion for rail investments -- the largest federal rail investment since the creation of Amtrak. Key programs include the Federal-State Partnership for Intercity Passenger Rail ($36 billion), the Consolidated Rail Infrastructure and Safety Improvements (CRISI) program, and funding for the Northeast Corridor.
@@ -74,6 +85,11 @@ The Infrastructure Investment and Jobs Act (IIJA, Public Law 117-58, November 15
 ### Positive Train Control
 
 PTC, mandated by the Rail Safety Improvement Act of 2008 (Public Law 110-432) following the Chatsworth, California collision that killed 25 people, is an automated system designed to prevent train-to-train collisions, over-speed derailments, and unauthorized movement into work zones. Full PTC implementation was achieved on all mandated routes by December 2020 after multiple deadline extensions.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/PTC%2C_Metrolink_891%2C_ARTIC%2C_night.jpg/1280px-PTC%2C_Metrolink_891%2C_ARTIC%2C_night.jpg" alt="A Metrolink locomotive equipped with Positive Train Control." loading="lazy" />
+<figcaption>A Metrolink locomotive equipped with Positive Train Control.<span class="credit">Xnatedawgx, <a href="https://commons.wikimedia.org/wiki/File:PTC,_Metrolink_891,_ARTIC,_night.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Key Regulatory Structure
 
@@ -101,9 +117,19 @@ Germany's railway regulatory framework was fundamentally restructured by the Bah
 
 DB AG operates as a holding company with subsidiaries including DB Fernverkehr (long-distance passenger), DB Regio (regional passenger), DB Cargo (freight), and DB Netz (infrastructure). The question of structural separation -- whether to fully separate DB Netz from the transport operations -- has been a persistent policy debate. The Deutschlandtakt (Germany-wide timetable) initiative, announced in 2019, aims to create a coordinated nationwide rail timetable with regular-interval scheduling.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/ICE_3_Oberhaider-Wald-Tunnel.jpg/1280px-ICE_3_Oberhaider-Wald-Tunnel.jpg" alt="A Deutsche Bahn ICE 3 high-speed train." loading="lazy" />
+<figcaption>A Deutsche Bahn ICE 3 high-speed train.<span class="credit">Sebastian Terfloth, <a href="https://commons.wikimedia.org/wiki/File:ICE_3_Oberhaider-Wald-Tunnel.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Deutschlandticket
 
 The Deutschlandticket (49-Euro-Ticket, later adjusted in price), introduced on May 1, 2023, as a monthly subscription pass valid on all local and regional public transport across Germany, was a landmark policy innovation. The ticket replaced the temporary 9-Euro-Ticket of summer 2022 and represents one of the most ambitious public transport pricing experiments in Europe.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/HVV_Deutschlandticket_230420_Front.jpg/1280px-HVV_Deutschlandticket_230420_Front.jpg" alt="A Deutschlandticket chip card." loading="lazy" />
+<figcaption>A Deutschlandticket chip card.<span class="credit">MissyWegner, <a href="https://commons.wikimedia.org/wiki/File:HVV_Deutschlandticket_230420_Front.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Safety and Accident Investigation
 

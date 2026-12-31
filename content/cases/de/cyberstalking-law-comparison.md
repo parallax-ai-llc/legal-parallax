@@ -4,7 +4,8 @@ name: "Cyberstalking: Rechtsvergleichende Analyse"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Strafrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Photo by Mr. Kjetil Ree., <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cyberstalking"
 lastUpdated: "2026-03-16"
@@ -35,6 +36,11 @@ Südkoreas umfassende Anti-Stalking-Gesetzgebung, erlassen 2021, war das Ergebni
 ### Stalking Punishment Act (스토킹범죄의 처벌 등에 관한 법률, 2021)
 
 Erlassen am 20. April 2021, definiert und kriminalisiert das Gesetz Stalking umfassend:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg" alt="Nationalversammlungsgebäude in Yeouido, Seoul" loading="lazy" />
+<figcaption>Nach jahrzehntelangem Einsatz von Betroffenen verabschiedete die Nationalversammlung 2021 das Stalking-Strafgesetz, das Nachstellung erstmals umfassend unter Strafe stellt.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Artikel 2 (Definitionen):**
 - **Stalking-Verhalten (스토킹행위):** Eine der folgenden Handlungen, die gegen eine bestimmte Person gegen deren Willen gerichtet ist und Angst oder Furcht hervorruft:
@@ -178,6 +184,11 @@ Das **GewSchG** sieht zivilrechtliche Schutzanordnungen für Stalking-Opfer vor:
 
 Das **NetzDG** legt sozialen Medien-Plattformen mit mehr als 2 Millionen registrierten Nutzern in Deutschland Pflichten auf:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstagsgebäude in Berlin, Sitz des Bundestages" loading="lazy" />
+<figcaption>Der Bundestag beschloss 2017 das NetzDG, das sozialen Netzwerken mit mehr als 2 Millionen registrierten Nutzern in Deutschland Pflichten auferlegt.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 - Wirksame Beschwerdemanagementverfahren für rechtswidrige Inhalte zu unterhalten, einschließlich Inhalten, die Nachstellung darstellen.
 - "Offensichtlich rechtswidrige" Inhalte innerhalb von 24 Stunden nach Meldung zu entfernen.
 - Andere rechtswidrige Inhalte innerhalb von sieben Tagen nach Meldung zu entfernen.
@@ -216,6 +227,11 @@ Schweres Cyberstalking kann Verpflichtungen aus Artikel 3 berühren. In **Volodi
 
 **Artikel 34 (Stalking):** "Die Parteien treffen die erforderlichen gesetzgeberischen oder sonstigen Maßnahmen, um sicherzustellen, dass das vorsätzliche, wiederholte bedrohende Verhalten gegen eine andere Person, das diese veranlasst, um ihre Sicherheit zu fürchten, unter Strafe gestellt wird." Der Erläuternde Bericht stellt klar, dass Stalking "die Verfolgung einer Person, das Eingehen unerwünschter Kommunikation mit einer Person über alle verfügbaren Kommunikationsmittel, einschließlich moderner Kommunikationsmittel" und "die Überwachung der Aktivitäten einer Person unter missbräuchlicher Verwendung ihrer personenbezogenen Daten" umfasst.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Council_of_Europe_Agora_building_in_Strasbourg.JPG/1280px-Council_of_Europe_Agora_building_in_Strasbourg.JPG" alt="Agora-Gebäude des Europarats in Straßburg" loading="lazy" />
+<figcaption>Art. 34 der Istanbul-Konvention des Europarats (2011) verpflichtet die Vertragsparteien, Nachstellung unter Strafe zu stellen.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Agora_building_in_Strasbourg.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Artikel 33 (Psychische Gewalt):** Erfordert die Kriminalisierung von Verhalten, "das die psychische Integrität einer Person durch Zwang oder Drohungen ernsthaft beeinträchtigt".
 
 **Artikel 53 (Anordnungen über das Verbot der Annäherung oder zum Schutz):** Verpflichtet die Staaten sicherzustellen, dass "geeignete Annäherungsverbote oder Schutzanordnungen für Opfer aller Formen von Gewalt verfügbar sind", einschließlich Stalking, und dass solche Anordnungen mit "sofortiger Wirkung" und "unabhängig von oder zusätzlich zu anderen Gerichtsverfahren" verfügbar sein müssen.
@@ -225,6 +241,11 @@ Stand 2025 wurde die Istanbul-Konvention von 38 Staaten ratifiziert und von weit
 ### EU Digital Services Act (Verordnung 2022/2065)
 
 Der **DSA**, der seit dem 17. Februar 2024 vollständig anwendbar ist, legt Online-Plattformen Verpflichtungen auf, die für Cyberstalking relevant sind:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Berlaymont-Gebäude, Sitz der Europäischen Kommission in Brüssel" loading="lazy" />
+<figcaption>Der seit 17. Februar 2024 vollständig anwendbare Digital Services Act wird gegenüber den größten Online-Plattformen von der Europäischen Kommission durchgesetzt.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - **Artikel 16:** Nutzer müssen Plattformen über rechtswidrige Inhalte informieren können, einschließlich Cyberstalking-Inhalten.
 - **Artikel 20:** Plattformen müssen Gründe für Inhaltsmoderationsentscheidungen angeben und interne Beschwerdemechanismen anbieten.

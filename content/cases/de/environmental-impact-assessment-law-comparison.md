@@ -4,7 +4,8 @@ name: "Umweltverträglichkeitsprüfung: Rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Umweltrecht", "Verwaltungsrecht", "Planungsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Saemangeum_seawall.JPG/1280px-Saemangeum_seawall.JPG"
+imageCredit: "Kussy, <a href=\"https://commons.wikimedia.org/wiki/File:Saemangeum_seawall.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en\">CC BY-SA 2.1 jp</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Environmental_impact_assessment"
 lastUpdated: "2026-03-11"
@@ -88,6 +89,11 @@ Die CEQ-Verordnung der Trump-Regierung von 2020 (85 Fed. Reg. 43304) überarbeit
 
 **Robertson v. Methow Valley Citizens Council, 490 U.S. 332 (1989):** Der Oberste Gerichtshof entschied, dass NEPA ein Verfahrensgesetz ist, das von Behörden nicht verlangt, umweltfreundlichere Alternativen anzunehmen -- es verlangt nur, dass Umweltfolgen im Entscheidungsprozess berücksichtigt werden.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Der Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Der Supreme Court der Vereinigten Staaten in Washington, D.C.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Calvert Cliffs' Coordinating Committee v. AEC, 449 F.2d 1109 (D.C. Cir. 1971):** Der wegweisende Fall, der etablierte, dass NEPA Behörden materielle Verpflichtungen auferlegt, Umweltauswirkungen zu berücksichtigen, nicht nur Dokumente zu erstellen.
 
 ## Deutschland
@@ -120,6 +126,11 @@ Das Umwelt-Rechtsbehelfsgesetz (UmwRG) gewährt anerkannten Umweltvereinigungen 
 
 Die EU-UVP-Richtlinie etabliert den grundlegenden Rahmen:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission." loading="lazy" />
+<figcaption>Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **Anhang-I-Projekte:** Obligatorische UVP für Großprojekte einschließlich Raffinerien, Kraftwerken über 300 MW thermisch, Autobahnen, Flughäfen, chemischen Anlagen und Abfallentsorgungsanlagen.
 
 **Anhang-II-Projekte:** Mitgliedstaaten müssen durch Screening unter Berücksichtigung der Kriterien in Anhang III (Merkmale des Projekts, Standortempfindlichkeit, Merkmale der potenziellen Auswirkungen) feststellen, ob eine UVP erforderlich ist.
@@ -148,6 +159,11 @@ Die EU ratifizierte das Übereinkommen 2005, und seine Bestimmungen spiegeln sic
 
 **Kraaijeveld (C-72/95, 1996):** Der Gerichtshof entschied, dass Mitgliedstaaten Screening-Schwellenwerte nicht so hoch ansetzen dürfen, dass ganze Projektklassen unabhängig von ihren potenziellen Umweltauswirkungen von der UVP ausgenommen werden.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Der Gerichtshof der Europäischen Union in Luxemburg." loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Wells (C-201/02, 2004):** Etablierte, dass das Versäumnis, eine erforderliche UVP durchzuführen, zur Aussetzung oder Aufhebung der Entwicklungsgenehmigung des Projekts führen kann.
 
 **Kommission gegen Irland (C-215/06, 2008):** Irland wurde wegen systematischer Versäumnisse, Windpark- und Torfabbauprojekte einer UVP-Vorprüfung zu unterziehen, im Verstoß befunden.
@@ -155,6 +171,11 @@ Die EU ratifizierte das Übereinkommen 2005, und seine Bestimmungen spiegeln sic
 ### EMRK und UVP
 
 **Hatton und andere gegen Vereinigtes Königreich (Beschwerde Nr. 36022/97, Große Kammer, 2003):** Während es um den Lärm der Nachtflüge am Flughafen Heathrow ging, entschied die Große Kammer, dass Artikel 8 von Staaten verlangt, Umweltauswirkungen bei der Entscheidungsfindung zu berücksichtigen, was implizit den Wert von UVP-Verfahren unterstützt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Der große Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Der große Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Taşkın und andere gegen die Türkei (Beschwerde Nr. 46117/99, 2004):** Der Gerichtshof stellte eine Verletzung von Artikel 8 fest, in dem die türkischen Behörden den Betrieb einer Goldmine genehmigten, obwohl ein UVP-Verfahren erhebliche Risiken identifiziert hatte, und etablierte, dass die Existenz eines UVP-Verfahrens berechtigte Erwartungen schafft.
 

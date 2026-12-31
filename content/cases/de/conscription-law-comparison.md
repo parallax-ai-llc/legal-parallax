@@ -4,7 +4,8 @@ name: "Wehrpflicht: Rechtsvergleichende Analyse"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Strafrecht", "Rechtsvergleichung"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/1951.1.4_%EB%8C%80%EA%B5%AC_%EC%8B%A0%EB%B3%91%ED%9B%88%EB%A0%A8%EC%86%8C_%EC%82%AC%EA%B2%A9%EC%88%A0_%EC%98%88%EB%B9%84%ED%9B%88%EB%A0%A8_%287445955118%29.jpg/1280px-1951.1.4_%EB%8C%80%EA%B5%AC_%EC%8B%A0%EB%B3%91%ED%9B%88%EB%A0%A8%EC%86%8C_%EC%82%AC%EA%B2%A9%EC%88%A0_%EC%98%88%EB%B9%84%ED%9B%88%EB%A0%A8_%287445955118%29.jpg"
+imageCredit: "대한민국 국군 Republic of Korea Armed Forces, <a href=\"https://commons.wikimedia.org/wiki/File:1951.1.4_%EB%8C%80%EA%B5%AC_%EC%8B%A0%EB%B3%91%ED%9B%88%EB%A0%A8%EC%86%8C_%EC%82%AC%EA%B2%A9%EC%88%A0_%EC%98%88%EB%B9%84%ED%9B%88%EB%A0%A8_(7445955118).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Conscription"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Die Wehrpflicht -- die zwangsweise Einberufung von Bürgern zum Wehrdienst -- bl
 ### Rechtsrahmen
 
 Südkoreas Wehrpflichtsystem gehört zu den umfassendsten weltweit und gründet auf Verfassungsauftrag und detaillierten gesetzlichen Bestimmungen. Die rechtliche Grundlage umfasst:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Military_Manpower_Administration%2C_Huam-dong%2C_Yongsan-gu%2C_Seoul%2C_1993.jpg/1280px-Military_Manpower_Administration%2C_Huam-dong%2C_Yongsan-gu%2C_Seoul%2C_1993.jpg" alt="Gebäude der Wehrverwaltung (Military Manpower Administration) in Huam-dong, Seoul, 1993" loading="lazy" />
+<figcaption>Die Military Manpower Administration vollzieht das Wehrdienstgesetz, das alle tauglichen männlichen Staatsbürger zum Wehrdienst verpflichtet.<span class="credit">Daehannews, <a href="https://commons.wikimedia.org/wiki/File:Military_Manpower_Administration,_Huam-dong,_Yongsan-gu,_Seoul,_1993.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Verfassung der Republik Korea:**
 
@@ -83,6 +89,11 @@ Im Anschluss an die Entscheidung des Verfassungsgerichts vom Juni 2018 (2011Hun-
 
 Die Vereinigten Staaten gingen am 27. Januar 1973, nach dem Ende des Vietnamkriegs, von der aktiven Wehrpflicht zu einer rein freiwilligen Streitmacht über. Die rechtliche Infrastruktur für die Wehrpflicht bleibt jedoch intakt:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/67/Draft_card_burning_NYC_1967.jpg" alt="Demonstranten verbrennen 1967 in New York ihre Einberufungskarten" loading="lazy" />
+<figcaption>Verbrennung von Einberufungskarten bei einem Protest gegen den Vietnamkrieg in New York im April 1967; die USA beendeten die Einberufungen 1973, halten aber an der Registrierungspflicht beim Selective Service fest.<span class="credit">Universal News, <a href="https://commons.wikimedia.org/wiki/File:Draft_card_burning_NYC_1967.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Military Selective Service Act (50 U.S.C. Chapter 49):**
 
 - **Section 3802 (Registrierung):** Verlangt von jedem männlichen Bürger und ansässigen Ausländer im Alter von 18-25 Jahren, sich innerhalb von 30 Tagen nach seinem 18. Geburtstag beim Selective Service System zu registrieren.
@@ -125,6 +136,11 @@ Während die Wehrpflicht eine Bundesangelegenheit ist, verhängen die Bundesstaa
 ### Rechtsrahmen
 
 Deutschland verfügt über einen komplexen verfassungsrechtlichen und gesetzlichen Rahmen für die Wehrpflicht, der trotz der Aussetzung des Pflichtdienstes formal weiterhin in Kraft bleibt:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Feierliches_Gel%C3%B6bnis.jpg/1280px-Feierliches_Gel%C3%B6bnis.jpg" alt="Verteidigungsminister Karl-Theodor zu Guttenberg und Bundeskanzlerin Angela Merkel beim Feierlichen Gelöbnis 2010" loading="lazy" />
+<figcaption>Verteidigungsminister Karl-Theodor zu Guttenberg, der 2011 die Aussetzung der Wehrpflicht anstieß, mit Bundeskanzlerin Angela Merkel beim Feierlichen Gelöbnis am 20. Juli 2010.<span class="credit">Bundeswehr/S.Wilke, <a href="https://commons.wikimedia.org/wiki/File:Feierliches_Gel%C3%B6bnis.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Grundgesetz:**
 
@@ -177,6 +193,11 @@ Die Europäische Menschenrechtskonvention behandelt den Wehrdienst in mehreren B
 ### Wesentliche Rechtsprechung
 
 **Bayatyan gegen Armenien, Beschwerde-Nr. 23459/03 (Große Kammer, 7. Juli 2011):** Diese wegweisende Entscheidung änderte den Ansatz der EMRK zur Kriegsdienstverweigerung grundlegend. Vahan Bayatyan, ein Zeuge Jehovas, wurde in Armenien wegen Verweigerung des Wehrdienstes inhaftiert. Die Große Kammer entschied mit 16 zu 1 Stimmen, dass das Recht auf Kriegsdienstverweigerung durch Artikel 9 geschützt ist, und kehrte damit die frühere Kammerentscheidung und jahrzehntelange Kommissionsrechtsprechung um. Das Gericht stellte fest, dass "die Ablehnung des Wehrdienstes, wenn sie durch einen ernsten und unüberwindlichen Konflikt zwischen der Pflicht zum Dienst in der Armee und dem Gewissen oder den tief und aufrichtig gehegten religiösen oder anderen Überzeugungen einer Person motiviert ist, eine Überzeugung von ausreichender Schlüssigkeit, Ernsthaftigkeit, Kohäsion und Bedeutung darstellt, um die Garantien des Artikels 9 auszulösen".
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Gebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>In Bayatyan v. Armenia (Große Kammer, 2011) entschied der Straßburger Gerichtshof erstmals, dass Artikel 9 EMRK die Kriegsdienstverweigerung aus Gewissensgründen schützt.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Bukharatyan gegen Armenien, Beschwerde-Nr. 37819/03 (2012):** Im Anschluss an *Bayatyan* stellte das Gericht eine Verletzung von Artikel 9 fest, als Armenien einen Zeugen Jehovas wegen Verweigerung des Wehrdienstes inhaftiert hatte, und bekräftigte, dass das Recht auch auf Situationen Anwendung findet, in denen kein Alternativdienst verfügbar war.
 

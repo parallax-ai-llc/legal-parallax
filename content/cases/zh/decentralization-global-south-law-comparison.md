@@ -4,7 +4,8 @@ name: "权力下放与地方治理：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "地方政府法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Maravanthe_Gram_Panchayat_Office.jpg/1280px-Maravanthe_Gram_Panchayat_Office.jpg"
+imageCredit: "Rohan Pinto, <a href=\"https://commons.wikimedia.org/wiki/File:Maravanthe_Gram_Panchayat_Office.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Decentralization"
 lastUpdated: "2026-03-17"
@@ -144,6 +145,11 @@ lastUpdated: "2026-03-17"
 
 **习惯村（Desa Adat）：** 《村庄法》第96条承认社区有权基于起源权（hak asal usul）建立习惯村，有权管理习惯规范、公有土地和按习惯法解决纠纷。截至2024年，习惯村的实施仍然有限，仅巴厘岛通过2019年第4号省级条例全面承认了习惯村，赋予巴厘岛约1,493个习惯村与正式行政村（desa dinas）并行的法律人格。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Balai_Desa_Pendarungan.jpg/1280px-Balai_Desa_Pendarungan.jpg" alt="印度尼西亚的村公所（balai desa）。2014年《村庄法》赋予每个村庄独立预算" loading="lazy" />
+<figcaption>印度尼西亚的村公所（balai desa）。2014年《村庄法》赋予每个村庄独立预算<span class="credit">Wafi immortality, <a href="https://commons.wikimedia.org/wiki/File:Balai_Desa_Pendarungan.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 菲律宾：《地方政府法典》与描笼涯治理
 
 《地方政府法典》（RA 7160，1991年）是亚洲最全面的权力下放法规之一，将权力下放至四级地方政府：省、市、镇和描笼涯。
@@ -159,6 +165,11 @@ lastUpdated: "2026-03-17"
 - **Mandanas v. Ochoa（G.R. No. 199802，2018年）：** 最高法院裁定IRA基数应包括所有国家税收，而非仅限于国内税务局征收的税款，自2022年起每年有效增加IRA约2,000亿比索。法院认定《地方政府法典》所称"国内税收"涵盖关税和其他国家税收。
 
 **人民组织与非政府组织参与：** 《地方政府法典》第34-36条要求地方政府单位促进人民组织和非政府组织的建立和运作，并为其在地方特别机构（地方发展委员会、学校委员会、卫生委员会、治安委员会）中的代表提供保障。地方发展委员会至少四分之一的成员须来自非政府组织和人民组织。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/West_Rembo_Barangay_Hall_in_Taguig_City.jpg/1280px-West_Rembo_Barangay_Hall_in_Taguig_City.jpg" alt="菲律宾达义市的描笼涯（最基层行政单位）会堂" loading="lazy" />
+<figcaption>菲律宾达义市的描笼涯（最基层行政单位）会堂<span class="credit">Typhoonseeker, <a href="https://commons.wikimedia.org/wiki/File:West_Rembo_Barangay_Hall_in_Taguig_City.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

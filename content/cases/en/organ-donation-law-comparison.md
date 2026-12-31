@@ -4,7 +4,8 @@ name: "Organ Donation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Healthcare Law", "Medical Ethics", "Transplantation Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Kidney_donor_cards%2C_England%2C_1971-1981_Wellcome_L0060508.jpg/1280px-Kidney_donor_cards%2C_England%2C_1971-1981_Wellcome_L0060508.jpg"
+imageCredit: "Wellcome Collection, <a href=\"https://commons.wikimedia.org/wiki/File:Kidney_donor_cards,_England,_1971-1981_Wellcome_L0060508.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Organ_donation"
 lastUpdated: "2026-03-11"
@@ -101,6 +102,11 @@ Germany's consent model underwent significant legislative debate in 2019-2020:
 
 **Eurotransplant:** Germany participates in Eurotransplant, the multi-national organ allocation organization serving eight countries (Germany, Austria, Belgium, Croatia, Hungary, Luxembourg, Netherlands, Slovenia). Eurotransplant manages the shared waiting list and allocates organs based on medical urgency, compatibility, and waiting time.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/03/IntlOrgan.png" alt="Map of European organ exchange organizations" loading="lazy" />
+<figcaption>Coverage of European organ exchange organizations: Eurotransplant (blue), Scandiatransplant (green) and Balttransplant (dark red).<span class="credit">Gadren at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:IntlOrgan.png">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Living Donation
 
 TPG Section 8 permits living organ donation under strict conditions:
@@ -131,11 +137,21 @@ The Directive intentionally does not harmonize consent systems, leaving the choi
 
 Opened for signature on March 25, 2015, this Convention requires states parties to criminalize the removal of organs without valid consent, organ trafficking, and preparation or preservation of unlawfully removed organs. It is the first international treaty specifically targeting organ trafficking as a distinct criminal offense.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="Palais de l&#x27;Europe, seat of the Council of Europe in Strasbourg" loading="lazy" />
+<figcaption>The Palais de l'Europe in Strasbourg, seat of the Council of Europe, which adopted the Convention against Trafficking in Human Organs.<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### European Court of Human Rights
 
 **Petrova v. Latvia (Application No. 4605/05, Judgment of June 24, 2014):** The Court found a violation of Article 8 where organs were removed from the applicant's deceased son without her knowledge or consent under Latvia's presumed consent system. The Court held that while presumed consent systems are not inherently incompatible with the Convention, they must include adequate safeguards, including accessible information about the system and effective mechanisms for individuals to register objections.
 
 **Elberte v. Latvia (Application No. 61243/08, Judgment of January 13, 2015):** The Court found violations of Articles 3 and 8 where tissue was removed from the applicant's deceased husband without her informed consent. The Court emphasized that the removal of organs or tissue from a deceased person engages the rights of close relatives and requires a legal framework with clear and accessible procedures.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>The courtroom of the European Court of Human Rights, which ruled in Petrova v. Latvia and Elberte v. Latvia on organ and tissue removal without relatives' knowledge.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### Organ Allocation Ethics
 

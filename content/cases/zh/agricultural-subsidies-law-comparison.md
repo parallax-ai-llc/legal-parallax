@@ -4,7 +4,8 @@ name: "农业补贴：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["农业法", "贸易法", "经济政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Rice_Paddy_in_Ganghwa_Island_2.jpg/1280px-Rice_Paddy_in_Ganghwa_Island_2.jpg"
+imageCredit: "Nt, <a href=\"https://commons.wikimedia.org/wiki/File:Rice_Paddy_in_Ganghwa_Island_2.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Agricultural_subsidy"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ lastUpdated: "2026-03-11"
 - **农业风险保障（ARC）：** 当县级或个人收入低于基准时提供基于收入的支付，在作物保险免赔额之上提供浅损失保障
 
 **联邦作物保险：** 由USDA风险管理局管理的联邦作物保险公司（FCIC）管理一项补贴作物保险计划，每年覆盖超过3亿英亩。联邦政府补贴约62%的作物保险保费，每年花费纳税人约100-120亿美元。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Iowa_harvest_2009.jpg/1280px-Iowa_harvest_2009.jpg" alt="艾奥瓦州的玉米收割；《农业法案》下的商品计划和作物保险为美国农户提供支持。" loading="lazy" />
+<figcaption>艾奥瓦州的玉米收割；《农业法案》下的商品计划和作物保险为美国农户提供支持。<span class="credit">Bill Whittaker, <a href="https://commons.wikimedia.org/wiki/File:Iowa_harvest_2009.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **保育计划：**
 - **保育储备计划（CRP）：** 向农民支付年租金以将环境敏感的耕地退耕10-15年
@@ -144,7 +150,17 @@ WTO《农业协定》将国内支持分为三类：
 - 棉花补贴（"棉花四国"非洲国家的要求）
 - 发展中国家的特殊产品（粮食安全豁免）
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧盟委员会总部——布鲁塞尔贝尔莱蒙大楼。" loading="lazy" />
+<figcaption>欧盟委员会总部——布鲁塞尔贝尔莱蒙大楼。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 谈判自2008年部长级会议失败以来实际上陷入停滞，但在后续部长级会议上取得了渐进进展（2013年巴厘：关于公共储备的粮食安全协议；2015年内罗毕：取消出口补贴）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Cwr_lake_facade2.jpg" alt="世界贸易组织总部——日内瓦威廉·拉帕德中心。" loading="lazy" />
+<figcaption>世界贸易组织总部——日内瓦威廉·拉帕德中心。<span class="credit">E. Murray, <a href="https://commons.wikimedia.org/wiki/File:Cwr_lake_facade2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 欧盟对外农业贸易
 

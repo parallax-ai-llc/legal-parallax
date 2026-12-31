@@ -4,7 +4,8 @@ name: "権力分立：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["憲法", "政治学", "統治機構"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Montesquieu_1.png"
+imageCredit: "After Jacques-Antoine Dassier, <a href=\"https://commons.wikimedia.org/wiki/File:Montesquieu_1.png\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Separation_of_powers"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ lastUpdated: "2026-03-11"
 
 1987年憲法は、権力分立を構造原理とする大統領制を確立している。権力分立を明示的に宣言する単一の条文はないが、第III章（국회、国会）が立法機関を、第IV章（정부、政府）が行政機関を、第V章（법원、裁判所）および第VI章（헌법재판소、憲法裁判所）が司法機関を設けるという憲法の構造から導かれる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="ソウルの韓国憲法裁判所。大統領の弾劾審判と国家機関間の権限争議を管轄する。" loading="lazy" />
+<figcaption>ソウルの韓国憲法裁判所。大統領の弾劾審判と国家機関間の権限争議を管轄する。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ### 行政府
 
 大統領（대통령）は5年の単任で直接選挙される（第70条）。大統領は国家元首と行政の長を兼ね、軍の統帥権を有し（第74条）、国会の同意を得て国務総理を任命し（第86条）、国務総理の推薦に基づき大臣を任命し（第87条）、国会の追認を条件として緊急権限を行使する（第76条）。
@@ -58,6 +64,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 憲法は政府の権力を3つの条文にわたって分配している：第I条は「すべての立法権」を連邦議会に付与し、第II条は「行政権」を大統領に付与し、第III条は「司法権」を最高裁判所および下級裁判所に付与する。モンテスキューの『法の精神』（1748年）および英国の行政権の越権に対する経験に影響を受けた起草者たちは、精緻な抑制と均衡のシステムを設計した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/Harry_S._Truman.jpg" alt="1952年の製鉄所接収がYoungstown Sheet &amp; Tube Co. v. Sawyerで違憲とされたハリー・S・トルーマン大統領。" loading="lazy" />
+<figcaption>1952年の製鉄所接収がYoungstown Sheet &amp; Tube Co. v. Sawyerで違憲とされたハリー・S・トルーマン大統領。<span class="credit">Frank Gatteri, United States Army Signal Corps, <a href="https://commons.wikimedia.org/wiki/File:Harry_S._Truman.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 抑制と均衡
 
@@ -87,6 +98,11 @@ lastUpdated: "2026-03-11"
 
 基本法は議院内閣制を確立しており、権力分立の原則（Gewaltenteilung）は憲法構造に内在し、第20条(2)に明示的に言及されている：「すべての国家権力は国民に由来する。国家権力は、国民により選挙その他の投票を通じて、および立法、行政、司法の特定の機関を通じて行使される。」
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg" alt="カールスルーエのドイツ連邦憲法裁判所。連邦議会・連邦政府・州の間の権力均衡を監督する。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所。連邦議会・連邦政府・州の間の権力均衡を監督する。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 議院内閣制モデル
 
 米国と韓国の厳格な分立と異なり、ドイツの議院内閣制は行政と立法の間の相当な交錯（Gewaltenverschränkung）を含む：
@@ -115,6 +131,11 @@ lastUpdated: "2026-03-11"
 ### EU制度間均衡
 
 EUは正式には「権力分立」という用語を用いていないが、制度間均衡の原則に基づいて機能しており、各EU機関は条約により付与された権限の範囲内で行動しなければならない（TEU第13条(2)）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Warszawa_-_Trybuna%C5%82_Konstytucyjny%2C_DSC_1460.JPG/1280px-Warszawa_-_Trybuna%C5%82_Konstytucyjny%2C_DSC_1460.JPG" alt="ワルシャワのポーランド憲法法廷。Xero Flor v. Poland(2021年)は同法廷が適法に構成されていないと判断した。" loading="lazy" />
+<figcaption>ワルシャワのポーランド憲法法廷。Xero Flor v. Poland(2021年)は同法廷が適法に構成されていないと判断した。<span class="credit">Wistula, <a href="https://commons.wikimedia.org/wiki/File:Warszawa_-_Trybuna%C5%82_Konstytucyjny,_DSC_1460.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | 機関 | 主要機能 | 条約上の根拠 |
 |------|----------|-------------|

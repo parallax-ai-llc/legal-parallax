@@ -4,7 +4,8 @@ name: "이주 및 강제이동: 글로벌 사우스 법적 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법적 분석", "비교법", "이주법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Frontera_San_Antonio_-_C%C3%BAcuta_%282018%29_01.jpg/1280px-Frontera_San_Antonio_-_C%C3%BAcuta_%282018%29_01.jpg"
+imageCredit: "Proveaong, <a href=\"https://commons.wikimedia.org/wiki/File:Frontera_San_Antonio_-_C%C3%BAcuta_(2018)_01.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Forced_displacement"
 lastUpdated: "2026-03-17"
@@ -29,6 +30,11 @@ lastUpdated: "2026-03-17"
 ### 호구 제도와 국내 이주
 
 중국의 국내 이주 체제는 1958년 1월 9일 전국인민대표대회 상무위원회에서 제정된 중화인민공화국 호구등기조례(中华人民共和国户口登记条例)에 기초한다. 이 기본 규정은 호구 제도를 수립하여 모든 시민이 지방 당국에 등록하도록 하고, 유형(농업/비농업) 및 지역에 따라 분류한다. 카스트 차별 문서에서 논의된 바와 같이, 호구 제도는 국내 이주민의 목적지 도시 통합에 구조적 장벽을 형성한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%B1%85%E6%B0%91%E6%88%B7%E5%8F%A3%E7%B0%BF.jpg/960px-%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%B1%85%E6%B0%91%E6%88%B7%E5%8F%A3%E7%B0%BF.jpg" alt="중화인민공화국 거민 호구부(후커우) 책자" loading="lazy" />
+<figcaption>중화인민공화국 거민 호구부(후커우) 책자<span class="credit">中华人民共和国政府, <a href="https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%B1%85%E6%B0%91%E6%88%B7%E5%8F%A3%E7%B0%BF.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 중국의 국내 이주 규모는 전 세계적으로 비교할 대상이 없다. 국가통계국(NBS)은 2023년 3억 7,600만 명의 국내 이주민(인구유동)을 보고하였으며, 그 중 약 1억 7,200만 명이 성간 이주민이었다. 이 유동인구(流动人口) -- 미국 전체 인구에 상당하는 규모 -- 는 호구 신분에 기초한 공공서비스에 대한 차별적 접근 체제에 직면한다.
 
@@ -78,6 +84,11 @@ lastUpdated: "2026-03-17"
 - **In Re: Problems and Miseries of Migrant Labourers (2020)** 에서 대법원은 이주민 위기에 대해 직권으로 인지하여, 주정부에 발이 묶인 근로자에게 식량, 주거 및 교통을 제공하도록 지시하였다. 법원은 이주노동자의 등록, 무상 교통 운영, 귀환 시 MGNREGA에 따른 고용 제공을 요구하는 명령을 내렸다.
 - **Alakh Alok Srivastava v. Union of India (2020)** 에서 법원은 철도선로 위를 걷는 이주민의 곤경을 다루며, 이주민에게 이동 요금을 부과하지 않도록 지시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Supreme_Court_of_India_-_Central_Wing.jpg" alt="뉴델리의 인도 대법원" loading="lazy" />
+<figcaption>뉴델리의 인도 대법원<span class="credit">MohitSingh, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_-_Central_Wing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 시민권과 국경 간 이주
 
 인도의 국경 간 이주 문제는 시민권법과 교차한다. **2019년 시민권개정법(CAA)**은 1955년 시민권법을 개정하여, 2014년 12월 31일 이전에 인도에 입국한 아프가니스탄, 방글라데시, 파키스탄의 박해받는 종교적 소수자(힌두교, 시크교, 불교, 자이나교, 파르시교, 기독교)에 대해 가속화된 시민권을 부여한다. 이 법의 무슬림 배제는 대규모 시위를 촉발하였고 제14조(평등권) 위반으로 이의 제기되었다. 대법원은 CAA의 합헌성에 대한 최종 결정을 내리지 않았으나, 시행 규칙은 2024년 3월에 공포되었다.
@@ -93,6 +104,11 @@ lastUpdated: "2026-03-17"
 - **제21조 제1항:** 모든 사람은 이동의 자유에 대한 권리를 가진다.
 - **제21조 제3항:** 모든 시민은 공화국의 어디든 입국, 체류 및 거주할 권리를 가진다.
 - **제22조:** 모든 시민은 직업, 업종 또는 전문직을 자유롭게 선택할 권리를 가진다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="요하네스버그의 남아프리카공화국 헌법재판소" loading="lazy" />
+<figcaption>요하네스버그의 남아프리카공화국 헌법재판소<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 남아공은 콩고민주공화국, 소말리아, 에티오피아, 짐바브웨 출신의 약 25만 명의 인정 난민 및 망명 신청자를 수용하고 있다. 난민법은 강제송환금지(제2조), 취업 및 수학 권리(제27조 (f)), 기본 서비스 접근을 규정한다. 그러나 망명 체계는 만성적 적체(2024년 기준 18만 건 이상의 미결 신청)에 직면하며, 2017년 개정은 입국 후 5일 이내에 망명 신청을 제출해야 하는 요건을 도입하는 등 제한을 강화하였다.
 
@@ -149,6 +165,11 @@ lastUpdated: "2026-03-17"
 
 - **Sentencia T-025/2004:** 콜롬비아 헌법재판소는 실향민의 권리 보호에 대한 정부의 실패와 관련하여 "위헌적 사태"(estado de cosas inconstitucional)를 선언하고, 특정 정부 조치를 지시하는 Auto 메커니즘을 통해 400건 이상의 후속 명령을 발부하였다.
 - **2011년 법률 제1448호(피해자 및 토지반환법):** 피해자 배상 및 토지반환을 위한 포괄적 체계를 수립하여, 전문 토지반환 판사를 설치하고 토지 포기에 관한 입증책임을 전환하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Venezuelans_on_C%C3%BAcuta_streets.jpg/1280px-Venezuelans_on_C%C3%BAcuta_streets.jpg" alt="콜롬비아 쿠쿠타 거리의 베네수엘라 이주민" loading="lazy" />
+<figcaption>콜롬비아 쿠쿠타 거리의 베네수엘라 이주민<span class="credit">PROVEA, <a href="https://commons.wikimedia.org/wiki/File:Venezuelans_on_C%C3%BAcuta_streets.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 동남아시아
 

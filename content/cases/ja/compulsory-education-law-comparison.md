@@ -4,7 +4,8 @@ name: "義務教育：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["教育法", "憲法", "児童の権利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Taylor_One-Room_Schoolhouse%2C_Kankakee%2C_IL.jpg/1280px-Taylor_One-Room_Schoolhouse%2C_Kankakee%2C_IL.jpg"
+imageCredit: "Nick Number, <a href=\"https://commons.wikimedia.org/wiki/File:Taylor_One-Room_Schoolhouse,_Kankakee,_IL.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Compulsory_education"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-11"
 
 韓国の義務教育制度は近代史上最も劇的な教育の成功物語のひとつである：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Seoul_Eunjin_elementary_school_2.jpg/1280px-Seoul_Eunjin_elementary_school_2.jpg" alt="ソウルの恩津初等学校の新校舎" loading="lazy" />
+<figcaption>韓国では1948年憲法以来初等教育が義務教育とされ、その後義務教育は中学校まで拡大された。<span class="credit">Wikiwater2020, <a href="https://commons.wikimedia.org/wiki/File:Seoul_Eunjin_elementary_school_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 | 年 | 重要事項 |
 |----|----------|
 | 1948 | 憲法が教育を受ける権利を確立；6年間の義務的初等教育 |
@@ -91,6 +97,11 @@ lastUpdated: "2026-03-11"
 ### 連邦最高裁判所の判例法
 
 **Pierce v. Society of Sisters, 268 U.S. 510 (1925)：** 連邦最高裁判所は、すべての児童に公立学校への就学を義務づけるオレゴン州法を違憲として無効にし、親は合衆国憲法修正第14条に基づきその子女の教育を指導する自由権益を有すると判示した。この判決は、州は教育を義務づけることはできるが公立学校への就学を義務づけることはできないことを確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>合衆国最高裁はPierce v. Society of Sisters判決（1925年）とWisconsin v. Yoder判決（1972年）で、州の就学義務法に憲法上の限界を設けた。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Wisconsin v. Yoder, 406 U.S. 205 (1972)：** 裁判所は、信教の自由条項がウィスコンシン州に対しアーミッシュの家族を第8学年以降（約14歳以降）の義務教育から免除することを要求すると判示した。裁判所は、追加の1～2年の正規教育が、アーミッシュ共同体の数百年にわたる宗教的実践に優越するやむにやまれぬ州の利益に資するものではないと認定した。
 
@@ -134,6 +145,11 @@ lastUpdated: "2026-03-11"
 
 ドイツはホームスクーリングを事実上禁止している欧州のごくわずかな国のひとつである（スウェーデンとともに）。この禁止は複数の理由により正当化されている：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Tharandt_Grundschule_22.jpg/1280px-Tharandt_Grundschule_22.jpg" alt="ザクセン州タラントの基礎学校の校舎" loading="lazy" />
+<figcaption>ドイツ法は認可された学校への出席義務（Schulbesuchspflicht）を課しているため、ホームスクーリングは事実上禁止されている。<span class="credit">J.-H. Janßen, <a href="https://commons.wikimedia.org/wiki/File:Tharandt_Grundschule_22.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 1. **社会的統合（soziale Integration）：** 国家は児童が多様な背景を持つ人々と交流し、社会的能力を発達させることを確保する正当な利益を有する
 2. **民主的市民権：** 学校は児童を民主社会への参加に備えさせる機能を果たす
 3. **並行社会の防止：** 義務的就学は社会的結束を損なう可能性のある孤立した宗教的またはイデオロギー的共同体の形成を防止する
@@ -167,6 +183,11 @@ lastUpdated: "2026-03-11"
 ### ECHR――教育を受ける権利
 
 **第1議定書第2条：** 「何人も教育を受ける権利を否定されない。国家は教育及び指導に関して引き受けるいかなる任務の遂行においても、親が自己の宗教的及び哲学的信念に沿った教育及び指導を確保する権利を尊重しなければならない。」
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所の建物" loading="lazy" />
+<figcaption>欧州人権裁判所はKonrad v. Germany（2006年）とWunderlich v. Germany（2019年）で、ドイツの就学義務制度は条約に適合すると判断した。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Konrad v. Germany (Application No. 35504/03, Inadmissibility Decision of September 11, 2006)：** 裁判所はホームスクーリングを求めたドイツの親の申立てを受理不能と宣言し、ドイツの義務的就学の要件は第1議定書第2条またはECHR第8条に違反しないと認定した。裁判所は義務的就学が社会的統合および並行社会の防止という正当な目的に資するとのドイツの主張を受け入れた。
 

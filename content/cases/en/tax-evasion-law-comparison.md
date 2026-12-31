@@ -4,7 +4,8 @@ name: "Tax Evasion: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Financial Crime", "Tax Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Al_Capone_in_1930.jpg/1280px-Al_Capone_in_1930.jpg"
+imageCredit: "Chicago Bureau (Federal Bureau of Investigation) - Wide World Photos., <a href=\"https://commons.wikimedia.org/wiki/File:Al_Capone_in_1930.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tax_evasion"
 lastUpdated: "2026-03-11"
@@ -65,6 +66,11 @@ For tax assessment purposes, the right to assess tax may be exercised for 10 yea
 ### Landmark Cases
 
 **Chaebol Tax Enforcement:** South Korea's large family-run conglomerates (chaebols) have been subject to sustained tax enforcement campaigns. Choi Tae-won of SK Group, Chung Mong-koo of Hyundai, Kim Seung-youn of Hanwha, and Shin Dong-bin of Lotte have all faced charges, convictions, or imprisonment for white-collar crimes including tax evasion and embezzlement. These prosecutions reflect the Korean government's periodic crackdowns on corporate malfeasance.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service(NTS).jpg/1280px-South_Korea_National_Tax_Service(NTS).jpg" alt="National Tax Service headquarters, Sejong" loading="lazy" />
+<figcaption>National Tax Service headquarters in Sejong, which leads tax investigations of chaebol groups and celebrities.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Cha Eun-woo Tax Dispute (2026):** In early 2026, the NTS issued an additional tax assessment reportedly exceeding 20 billion won (approximately US$13.7 million) against K-pop star and actor Cha Eun-woo (real name Lee Dong-min). The reassessment followed an audit into a "one-person agency" established by his mother and placed between the entertainer and his management agency Fantagio. Investigators concluded that the company functioned as a paper entity, allowing entertainment income to be taxed at the lower corporate rate rather than the higher personal income tax rate. The case, representing the largest celebrity tax assessment in Korean history, prompted legislative proposals to curb tax evasion through solo entertainment agencies.
 
@@ -163,6 +169,11 @@ For evaded amounts exceeding 25,000 euros, a surcharge of 10 to 20 percent on th
 
 **Uli Hoeness (2014):** The tax evasion trial of Bayern Munich president Uli Hoeness became one of the most prominent white-collar criminal cases in German legal history. Hoeness admitted to evading approximately 27.2 million euros ($37.6 million) in taxes by hiding funds in Swiss bank accounts. He had filed a voluntary disclosure (Selbstanzeige), but the court ruled that the disclosure was incomplete and therefore did not meet the requirements for immunity under Section 371 AO. Hoeness was sentenced to three and a half years imprisonment. The case shocked the German public and prompted thousands of other tax evaders to file voluntary disclosures. It also led to legislative reforms tightening the conditions for valid Selbstanzeige filings.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Uli_Hoene%C3%9F_2019.jpg/1280px-Uli_Hoene%C3%9F_2019.jpg" alt="Uli Hoeneß" loading="lazy" />
+<figcaption>Uli Hoeneß, former Bayern Munich president, sentenced in 2014 to three and a half years for tax evasion.<span class="credit">Sven Mandel, <a href="https://commons.wikimedia.org/wiki/File:Uli_Hoene%C3%9F_2019.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **CumEx Scandal (2012-present):** The CumEx-Files represent the largest tax fraud case in German and European history. The scheme involved the rapid trading of dividend-bearing shares around the dividend date (cum/ex trading), creating the appearance of multiple owners and enabling multiple refund claims for dividend withholding tax that was paid only once -- or not at all. The estimated total loss to European treasuries exceeds 55 billion euros, with Germany as the hardest-hit country at approximately $36.2 billion. German authorities have recovered approximately 3.4 billion euros through convictions and settlements. In a landmark ruling, former Freshfields Bruckhaus Deringer tax partner Ulf Johannemann was convicted of aiding serious tax evasion and sentenced to three and a half years imprisonment, a sentence upheld by the Federal Court of Justice (Bundesgerichtshof). The scandal also ensnared former Chancellor Olaf Scholz, who faced parliamentary inquiries regarding his role as mayor of Hamburg when Warburg Bank received questionable CumEx-related tax refunds.
 
 ## ECHR & EU
@@ -211,6 +222,11 @@ The ECtHR has recognized that taxation constitutes an interference with the righ
 ### Landmark EU Cases
 
 **Apple State Aid Case (2016-2020):** In 2016, the European Commission ordered Ireland to recover up to 13 billion euros in unpaid taxes from Apple, concluding that two Irish tax rulings had granted Apple selective advantages constituting illegal state aid under Article 107 TFEU. In 2020, the General Court annulled the Commission's decision, finding that it had not proven the existence of a selective advantage. However, in 2024, the Court of Justice of the European Union reversed the General Court and reinstated the Commission's decision, upholding the 13 billion euro recovery order. The case represents the largest tax state aid recovery in EU history and has shaped the relationship between EU state aid law and national tax sovereignty.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Berlaymont_building_(DSCF7542-DSCF7548).jpg/1280px-Berlaymont_building_(DSCF7542-DSCF7548).jpg" alt="Berlaymont building, headquarters of the European Commission, Brussels" loading="lazy" />
+<figcaption>The Berlaymont in Brussels, seat of the European Commission, which ordered Ireland to recover 13 billion euros from Apple.<span class="credit">Trougnouf (Benoit Brummer), <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Fiat and Starbucks Transfer Pricing Cases:** The Commission investigated the transfer pricing arrangements of Fiat Finance and Trade (Luxembourg) and Starbucks (Netherlands), finding that favorable tax rulings constituted illegal state aid. These cases established that transfer pricing rulings granting selective advantages to multinational enterprises may violate EU state aid rules, even if they comply with domestic tax law.
 

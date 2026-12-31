@@ -4,7 +4,8 @@ name: "唐律疏议：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "东亚法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/TangTaizong.jpg/1280px-TangTaizong.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:TangTaizong.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tang_Code"
 lastUpdated: "2026-03-16"
@@ -52,6 +53,11 @@ lastUpdated: "2026-03-16"
 
 相比之下，汉穆拉比的刑罚是临时的：死刑（多种形式——溺死、烧死、刺死）、致残（割手、耳、舌、乳房）、鞭笞、罚款和流放，没有连接它们的统一量表。同态复仇法条款（第196-205条）仅适用于地位平等者之间的特定攻击犯罪。唐律将刑罚从最轻（10下轻杖）到最严（斩首）的系统分级代表了一种根本不同的方法：将刑罚作为一种校准的工具，一致地应用于所有犯罪类别。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="卢浮宫的汉谟拉比法典石碑" loading="lazy" />
+<figcaption>刻有汉谟拉比法典的石碑(卢浮宫),其刑罚与唐律分级的五刑形成对比。<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## 罗马法
 
 ### 刑法：比较缺口
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-16"
 ### 唐律的"总则部分"与罗马法学
 
 唐律的总则（名例）篇代表了一个"总则部分"（allgemeiner Teil）——一套支配所有后续具体规定适用的抽象规则——预示了一千多年后德国《刑法典》（1871）和其他现代刑法典的总则部分。罗马法学发展了类似的一般原则（dolus、culpa、casus；未遂；共犯；正当防卫），但将它们分散在《学说汇纂》对特定犯罪的注释中，而不是将它们汇集在一个系统的初步部分。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Mosaic_of_Justinian_I_-_San_Vitale_-_Ravenna_2016.jpg/1280px-Mosaic_of_Justinian_I_-_San_Vitale_-_Ravenna_2016.jpg" alt="拉文纳圣维塔莱教堂的查士丁尼一世镶嵌画" loading="lazy" />
+<figcaption>拉文纳圣维塔莱教堂中的查士丁尼一世。他的《民法大全》是与唐律相当的欧洲法典。<span class="credit">José Luiz, <a href="https://commons.wikimedia.org/wiki/File:Mosaic_of_Justinian_I_-_San_Vitale_-_Ravenna_2016.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 唐律第50条尤其值得注意，它确立了类比原则（比附）——允许法官通过从类似规定的推理将法典适用于未具体规定的情况，并强制性地提交上级机关审查。罗马法通过法学解释和大法官的衡平管辖权发展了类似的原则，但唐律将类比推理作为一种司法方法的正式表述，并内置对司法自由裁量权的制约，代表了对法律技术的独特贡献。
 

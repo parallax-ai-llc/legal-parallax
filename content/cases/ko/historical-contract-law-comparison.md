@@ -4,7 +4,8 @@ name: "계약법: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사"
 occupation: ["법률 역사", "비교법", "계약법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Microcosm_of_London_Plate_022_-_Court_of_Chancery%2C_Lincoln%27s_Inn_Hall_edited.jpg"
+imageCredit: "Thomas Rowlandson and Augustus Charles Pugin, <a href=\"https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_022_-_Court_of_Chancery,_Lincoln%27s_Inn_Hall_edited.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/History_of_contract_law"
 lastUpdated: "2026-03-16"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-16"
 
 **임대 및 고용 계약**: 제42-65조(농업 임대), 제228-233조(건설 계약), 제257-274조(농업 노동자, 소 몰이꾼, 장인에 대한 고용 계약)는 상세한 규율을 제공한다. 소 몰이꾼은 연간 8구르의 곡물로 고용되었고(제258조); 장인은 하루 5게라의 은으로 고용되었다(제274조).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Cuneiform_tablet-_loan_of_silver_MET_ME86_11_224.jpg" alt="은 대여를 기록한 바빌로니아 쐐기문자 점토판(메트로폴리탄 미술관)." loading="lazy" />
+<figcaption>은 대여를 기록한 바빌로니아 쐐기문자 점토판(메트로폴리탄 미술관).<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_loan_of_silver_MET_ME86_11_224.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 이집트의 계약 관행
 
 주로 후기 왕조의 민중문자 파피루스를 통해 증명되는 이집트의 계약 관행은 독특한 형식을 사용하였다. "이전 문서"(sh n db3-hd)는 매매를 기록하였고, "철회 문서"(sh n wy)는 매도인의 청구권 포기를 기록하였다. 프톨레마이오스 시대(기원전 332-30년)에는 민중문자와 그리스어 계약 형식이 공존하였으며, 파이윰 지역의 파피루스에 기록된 정교한 등록 요건이 있었다. 헤르모폴리스 서쪽의 민중문자 법률 편람(기원전 3세기)은 이집트 계약법에 대한 체계적 논술을 제공한다.
@@ -59,6 +65,11 @@ lastUpdated: "2026-03-16"
 **요물 계약(re)**: 물건의 인도로부터 발생하는 채무로, 소비대차(mutuum, 차용자가 동종동량의 물건을 반환해야 하는 소비를 위한 대차), 사용대차(commodatum, 무상의 사용을 위한 대차), 기탁(depositum, 보관을 위한 위탁), 질권(pignus, 담보를 위한 인도)을 포함한다. 본질적 특징은 채무가 합의만으로 발생하는 것이 아니라 점유의 실제적 이전으로부터 발생한다는 것이었다.
 
 **합의 계약(consensu)**: 혁명적 범주 -- 형식이나 인도 없이 합의만(solo consensu)으로 이행 가능한 네 가지 계약: 매매(emptio venditio), 임대차(locatio conductio), 조합(societas), 위임(mandatum). 가이우스가 서술하듯(Inst. 3.136): "이러한 계약에서 채무는 당사자의 합의만으로 형성된다; 따라서 부재자 간에, 예컨대 서신이나 사자를 통해 체결될 수 있다." 합의만으로 이행 가능한 채무를 창설할 수 있다는 인정은 로마법의 법률 사상에 대한 가장 위대한 기여 중 하나였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Meister_von_San_Vitale_in_Ravenna_003.jpg/1280px-Meister_von_San_Vitale_in_Ravenna_003.jpg" alt="유스티니아누스 1세와 신하들. 라벤나 산 비탈레 성당 모자이크(547년경)." loading="lazy" />
+<figcaption>유스티니아누스 1세와 신하들. 라벤나 산 비탈레 성당 모자이크(547년경).<span class="credit">Meister von San Vitale in Ravenna, <a href="https://commons.wikimedia.org/wiki/File:Meister_von_San_Vitale_in_Ravenna_003.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 매매(Emptio Venditio)
 
@@ -138,6 +149,11 @@ lastUpdated: "2026-03-16"
 
 살라망카 학파의 스페인 스콜라 학자들, 특히 프란시스코 데 비토리아(1483-1546), 도밍고 데 소토(1494-1560), 루이스 데 몰리나(1535-1600)는 합의의 내재적 구속력에 대한 관념을 더 발전시켜, 현대 계약법을 떠받치는 후고 그로티우스와 사무엘 푸펜도르프의 자연법 이론에 직접 기여하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Gratian.jpg" alt="고전 교회법의 토대인 『교령집』(1140년경)을 편찬한 그라티아누스. 13세기 필사본." loading="lazy" />
+<figcaption>고전 교회법의 토대인 『교령집』(1140년경)을 편찬한 그라티아누스. 13세기 필사본.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Gratian.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 상인법(Lex Mercatoria)
 
 11~13세기 국제 교역의 급속한 확장은 지역 관습과 국경을 초월하는 상법 체계를 요구하였다. 상인법(lex mercatoria)은 샹파뉴의 정기시, 이탈리아 도시국가, 한자동맹에서 발전하였으며, 전문적인 상인 법원(영국의 먼지발 법원, piepowder courts, "pieds poudrés" -- 먼지투성이 발에서 유래)에서 관장되었다.
@@ -145,6 +161,11 @@ lastUpdated: "2026-03-16"
 주요 특징에는 다음이 포함되었다: 형식적 요건보다 신의에 기초한 비형식적 계약의 인정; 상업적 유가증권(환어음, 약속어음)의 유통성; 상업적 거래에서의 대리와 대표의 개념; 신속성과 상업 관습에 초점을 맞춘 약식 절차; 그리고 Consolato del Mare(바르셀로나, 14세기)와 올레론 법률(12세기) 등의 편찬에서 법전화된 해상법의 원칙.
 
 윈덤 앤스티스 뷰스의 *The Romance of the Law Merchant* (1923)와 레온 E. 트락만의 *The Law Merchant: The Evolution of Commercial Law* (1983)가 접근 가능한 논술을 제공한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bryggen_Bergen_the_German_Wharf.JPG/1280px-Bryggen_Bergen_the_German_Wharf.JPG" alt="노르웨이 베르겐에 있는 한자 동맹 상인들의 부두 브뤼겐." loading="lazy" />
+<figcaption>노르웨이 베르겐에 있는 한자 동맹 상인들의 부두 브뤼겐.<span class="credit">Svein-Magne Tunli, <a href="https://commons.wikimedia.org/wiki/File:Bryggen_Bergen_the_German_Wharf.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 보통법의 기원
 

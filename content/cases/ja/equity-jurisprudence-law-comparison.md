@@ -4,7 +4,8 @@ name: "衡平法理：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史的"
 occupation: ["法制史", "比較法", "法哲学"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Westminster_Hall_interior.jpg/1280px-Westminster_Hall_interior.jpg"
+imageCredit: "Tristan Surtel, <a href=\"https://commons.wikimedia.org/wiki/File:Westminster_Hall_interior.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Equity_(law)"
 lastUpdated: "2026-03-16"
@@ -29,6 +30,11 @@ lastUpdated: "2026-03-16"
 ### アリストテレスのエピエイケイア
 
 *ニコマコス倫理学*（V.10, 1137a31-1138a3）におけるアリストテレスの衡平（エピエイケイア、ἐπιείκεια）の論究は、このテーマに関する基礎的な哲学的テクストとして今なお位置づけられている。アリストテレスは、衡平は正義に対立するものではなく正義の一形態であり、実際にはより優れた形態であると論じた：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Aristotle_Altemps_Inv8575.jpg/1280px-Aristotle_Altemps_Inv8575.jpg" alt="リュシッポス作に基づくアリストテレス胸像のローマ時代の模刻(ローマ、アルテンプス宮)。" loading="lazy" />
+<figcaption>リュシッポス作に基づくアリストテレス胸像のローマ時代の模刻(ローマ、アルテンプス宮)。<span class="credit">After Lysippos, <a href="https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 「問題を生じさせるのは、衡平は正しいものであるが法的正義ではなく、法的正義の矯正であるということである。その理由は、すべての法は普遍的であるが、ある事柄について正しい普遍的命題を立てることは不可能だからである……したがって法が普遍的に語り、それについて普遍的命題では包摂できない事案が生じた場合、立法者が不在であり過度の単純化によって誤った箇所において、その欠缺を矯正すること――立法者自身がその場にいれば述べたであろうこと、もしその事案を知っていれば法に規定したであろうことを述べること――が正しい。」
 
@@ -55,6 +61,11 @@ lastUpdated: "2026-03-16"
 
 ユスティニアヌス帝（在位527-565年）は533年の*コルプス・ユリス・キウィリス*（Corpus Iuris Civilis）において市民法と法務官法を実質的に統一的な法体系に統合した。*学説彙纂*は厳格法と衡平的革新の双方を一つの編纂物に保存し、*法学提要*はこれらを統合的体系として提示した。ユスティニアヌスは自らの法は常に最も衡平な方法で解釈されるべきであると宣言し（aequissima interpretatio）、アエクイタスを独立した教義体系ではなく法解釈の一般原則として確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg/1280px-Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg" alt="ラヴェンナのサン・ヴィターレ聖堂のモザイクに描かれたユスティニアヌス1世。" loading="lazy" />
+<figcaption>ラヴェンナのサン・ヴィターレ聖堂のモザイクに描かれたユスティニアヌス1世。<span class="credit">Petar Milošević, <a href="https://commons.wikimedia.org/wiki/File:Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_(Ravenna).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 東アジアの法思想
 
 ### 儒教の情（qing 情）と裁判上の裁量
@@ -76,6 +87,11 @@ lastUpdated: "2026-03-16"
 ### 包青天（バオ・ゴン）の伝統
 
 伝説的な包拯（バオ・ジェン、999-1062年）は、歴史的な宋代の官僚であり民衆の英雄に祭り上げられた人物であるが、衡平な裁判という中国的理想を体現している。「包公」文学の伝統は、権力者の欺瞞を見破り、皇帝の親族に対してさえも弱者や貧者に正義を施す廉潔な裁判官を描いている。この伝統は衡平への深い文化的なコミットメント――正しい裁判は権力と脆弱性の現実への注意を要し、単なる規則の機械的適用ではないという信念――を反映している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Portrait_of_Bao_Zheng_%28998-1061%29.jpg/1280px-Portrait_of_Bao_Zheng_%28998-1061%29.jpg" alt="宋代の官僚、包公(包拯)の伝統的な肖像画。" loading="lazy" />
+<figcaption>宋代の官僚、包公(包拯)の伝統的な肖像画。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Bao_Zheng_(998-1061).jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ## イスラーム法学
 
@@ -121,6 +137,11 @@ lastUpdated: "2026-03-16"
 
 法制史上最も精緻な衡平の制度的表現であるイングランドの大法官裁判所（Court of Chancery）は14世紀から15世紀にかけて出現した。大法官は当初は上級聖職者、後には著名な法律家であり、「国王の良心の守護者」として、コモン・ロー裁判所で十分な救済を得られない臣民の請願を受理した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/06/Thomas_Egerton%2C_1st_Viscount_Brackley.jpg" alt="オックスフォード伯事件当時の大法官、エルズミア卿トマス・エジャトン。" loading="lazy" />
+<figcaption>オックスフォード伯事件当時の大法官、エルズミア卿トマス・エジャトン。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Thomas_Egerton,_1st_Viscount_Brackley.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 大法官の管轄は以下のいくつかの類型に拡大した：
 
 - **ユースおよび信託：** 大法官は「ユース」（近代的信託の前身）を執行した。これは土地がある者（ユースの受封者、feoffee to uses）に他者（受益権者、cestui que use）の利益のために譲渡されるものであった。コモン・ロー裁判所は厳格な法的権原を適用して受封者のみを認めたが、大法官は良心を適用して受封者に受益者のために土地を保持することを強制した。
@@ -131,6 +152,11 @@ lastUpdated: "2026-03-16"
 ### アール・オブ・オックスフォード事件（1615年）
 
 法と衡平の関係は*アール・オブ・オックスフォード事件*（1615年）において憲法上の危機に達した。大法官裁判所と国王座裁判所が直接矛盾する命令を発したのである。大法官エルズミアは、首席裁判官コークの裁判所で得られた判決の執行を差し止める差止命令を発した。ジェームズ1世はフランシス・ベーコンの助言を得て大法官に有利な裁定を下し、法と衡平が衝突する場合には衡平が優先するという原則を確立した。この原則は後に1873-1875年の裁判所法において法典化された。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Edward_coke.jpg" alt="1615年に大法官府と対立した王座裁判所首席裁判官エドワード・コーク卿。" loading="lazy" />
+<figcaption>1615年に大法官府と対立した王座裁判所首席裁判官エドワード・コーク卿。<span class="credit">attributed to Thomas Athow, after Unknown artist, after Cornelius Johnson, <a href="https://commons.wikimedia.org/wiki/File:Edward_coke.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 体系化と衡平法の「硬直化」
 

@@ -4,7 +4,8 @@ name: "Punitive Damages: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Tort Law", "Civil Remedies", "Corporate Accountability"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Exxon_Valdez_Aerial.jpg/1280px-Exxon_Valdez_Aerial.jpg"
+imageCredit: "Exxon Valdez Oil Spill Trustee Council, <a href=\"https://commons.wikimedia.org/wiki/File:Exxon_Valdez_Aerial.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Punitive_damages"
 lastUpdated: "2026-03-11"
@@ -52,6 +53,11 @@ The Constitutional Court of Korea (헌법재판소) has not declared punitive da
 
 Korean courts have been relatively conservative in applying punitive damage multipliers. The Supreme Court of Korea (대법원) has emphasized that the maximum multiplier represents an upper limit, not a presumptive award, and that courts should consider the degree of culpability, the financial capacity of the defendant, the severity of the damage, and the defendant's post-violation conduct in determining the appropriate multiplier.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho-dong, Seoul." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-dong, Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Legal Framework
@@ -61,6 +67,11 @@ The United States permits punitive damages in virtually all tort claims where th
 ### Constitutional Limitations
 
 The Supreme Court has imposed due process constraints on punitive damages through a series of landmark decisions:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court, which capped punitive damages through due process in BMW v. Gore (1996) and State Farm v. Campbell (2003)." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which capped punitive damages through due process in BMW v. Gore (1996) and State Farm v. Campbell (2003).<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **BMW of North America, Inc. v. Gore, 517 U.S. 559 (1996):** The Court identified three "guideposts" for evaluating the constitutionality of punitive damages awards: (1) the degree of reprehensibility of the defendant's misconduct, (2) the disparity between the actual or potential harm and the punitive damages award, and (3) the difference between the punitive damages and civil penalties authorized or imposed in comparable cases.
 
@@ -97,6 +108,11 @@ Germany categorically rejects punitive damages as incompatible with the fundamen
 
 The Bundesgerichtshof (Federal Court of Justice) established the leading precedent in its decision of June 4, 1992 (IX ZR 149/91), holding that American punitive damages judgments are unenforceable in Germany on public policy (ordre public) grounds under Section 328(1)(4) of the Zivilprozessordnung (ZPO). The Court reasoned that punitive damages constitute a penal sanction disguised as a civil remedy, violating the German constitutional principle of separation between civil and criminal law (Trennungsprinzip).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="The Federal Court of Justice, which refused in 1992 to enforce a U.S. punitive damages award in Germany." loading="lazy" />
+<figcaption>The Federal Court of Justice, which refused in 1992 to enforce a U.S. punitive damages award in Germany.<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### Pain and Suffering (Schmerzensgeld)
 
 BGB Section 253(2) permits compensation for non-material damage (Schmerzensgeld) in cases of injury to body, health, freedom, or sexual self-determination. While German courts have increased Schmerzensgeld awards over time, these awards remain compensatory in nature. The Bundesgerichtshof has recognized a dual function of Schmerzensgeld -- compensation and satisfaction (Genugtuungsfunktion) -- but the satisfaction function has been increasingly downplayed in modern jurisprudence.
@@ -114,6 +130,11 @@ Article 82 of the GDPR provides that "any person who has suffered material or no
 ### European Court of Human Rights
 
 The ECHR awards "just satisfaction" under Article 41 to injured parties when national law does not provide adequate reparation. While just satisfaction is formally compensatory, several Grand Chamber decisions have included amounts that appear to serve a punitive or deterrent function.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Varnava and Others v. Turkey (Application No. 16064/90, Grand Chamber Judgment of September 18, 2009):** In cases concerning Turkey's failure to investigate the fate of missing persons in Northern Cyprus, the Court awarded EUR 12,000 per applicant for non-pecuniary damage in circumstances where the amounts appeared to reflect the gravity of the violation rather than purely compensatory considerations.
 

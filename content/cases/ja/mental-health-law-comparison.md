@@ -4,7 +4,8 @@ name: "精神保健法：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "保健法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/AugustaME_RiverviewPsychiatricHospital.jpg/960px-AugustaME_RiverviewPsychiatricHospital.jpg"
+imageCredit: "Magicpiano, <a href=\"https://commons.wikimedia.org/wiki/File:AugustaME_RiverviewPsychiatricHospital.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mental_health_law"
 lastUpdated: "2026-03-16"
@@ -76,6 +77,11 @@ lastUpdated: "2026-03-16"
 - **手続的保護：** 弁護人の権利（多くの場合は選任弁護人）、司法官の前での審理を受ける権利、証拠提出と証人反対尋問の権利、明白かつ説得力のある証拠基準（Addingtonに基づく）、および定期審査を受ける権利。
 - **最も制限の少ない代替手段：** ほとんどの州は入院強制入院に対するより制限の少ない代替手段の検討を要求している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="O’Connor v. Donaldson(1975年)とAddington v. Texas(1979年)で強制入院を制限した米国連邦最高裁判所" loading="lazy" />
+<figcaption>O’Connor v. Donaldson(1975年)とAddington v. Texas(1979年)で強制入院を制限した米国連邦最高裁判所<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 外来民事強制入院（支援付き外来治療）
 
 1999年のニューヨーク州ケンドラ法（N.Y. Mental Hygiene Law Section 9.60）の制定を受け、47州およびコロンビア特別区が何らかの形態の外来民事強制入院または支援付き外来治療（AOT）を認めている。これらの法律は、重度の精神疾患を有し、治療不遵守と入院の履歴がある個人に対し、地域社会における治療計画の遵守を裁判所が命じることを認めている。基準は入院強制入院よりも緩やかであることが多く、差し迫った危険性よりも症状悪化と治療の必要性に焦点を当てている。
@@ -104,6 +110,11 @@ Bundesverfassungsgericht（連邦憲法裁判所）は2011年の2つの画期的
 
 **BVerfG, 2 BvR 882/09（2011年6月23日）：** 裁判所は、Rheinland-PfalzのPsychKGの非自発的治療を認める規定が、患者への事前通知、意思決定への患者の関与、および独立した司法許可を含む十分な手続的保障を欠いていたため違憲であると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="カールスルーエの連邦憲法裁判所" loading="lazy" />
+<figcaption>カールスルーエの連邦憲法裁判所<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **BVerfG, 2 BvR 633/11（2011年10月12日）：** 後見法に基づく非自発的治療を扱い、裁判所は、後見下にある者の強制的医療行為は、当該人が当該治療に同意する能力を欠いている場合、重大な健康上の危険を回避するために治療が必要な場合、より制限の少ない代替手段がない場合、潜在的利益が明らかにリスクを上回る場合、自発的同意を得るための真摯な試みがなされ文書化されている場合、および事前の司法許可が得られた場合にのみ許容されると確立した。
 
 ### PsychKGの手続
@@ -129,6 +140,11 @@ BGB第1901a条は法的拘束力のあるPatientenverfuegung（患者事前指�
 ### ECHR第5条第1項(e)――精神障害者の拘禁
 
 ECHRは第5条第1項(e)に基づく「精神障害者」の合法的拘禁を認めているが、裁判所の判例法で確立された手続的保障に従うことを条件としている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Winterwerp v. the Netherlands (Application No. 6301/73, Judgment of October 24, 1979)：** ECtHRの基礎的判決は、精神障害を有する者の合法的拘禁のための3つの最低条件を確立した：(1)客観的な医学的専門知識に基づき、当該人が真の精神障害を有することが信頼できる形で示されなければならない；(2)精神障害は強制収容を正当化する種類または程度のものでなければならない；(3)拘禁の継続的有効性は障害の持続にかかっている。これらの「Winterwerp基準」は現在も支配的基準である。
 

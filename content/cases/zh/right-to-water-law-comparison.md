@@ -4,7 +4,8 @@ name: "水权：跨法域比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "人权法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Communal_tap_for_drinking_water_%282941731238%29.jpg/1280px-Communal_tap_for_drinking_water_%282941731238%29.jpg"
+imageCredit: "SuSanA Secretariat, <a href=\"https://commons.wikimedia.org/wiki/File:Communal_tap_for_drinking_water_(2941731238).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Human_right_to_water_and_sanitation"
 lastUpdated: "2026-03-16"
@@ -81,6 +82,11 @@ lastUpdated: "2026-03-16"
 
 密歇根州弗林特市的水危机（2014年至2019年），该市水源被转换为弗林特河而未进行适当的防腐蚀处理，导致铅污染影响超过10万名居民，成为美国水权讨论的标志性事件。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Flint-water-treatment-plant-tower.jpg/1280px-Flint-water-treatment-plant-tower.jpg" alt="弗林特水处理厂的水塔。" loading="lazy" />
+<figcaption>弗林特水处理厂的水塔。<span class="credit">U.S. Environmental Protection Agency, <a href="https://commons.wikimedia.org/wiki/File:Flint-water-treatment-plant-tower.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Concerned Pastors for Social Action v. Khouri, No. 16-10277 (E.D. Mich. 2016)：** 原告声称弗林特受污染的水源侵犯了其在第十四修正案下的正当程序权和平等保护权。虽然法院允许部分诉求继续审理，但并未确立独立的宪法清洁用水权。第六巡回法院在相关案件的后续裁决中对部分政府官员承认了有限豁免权，同时允许部分诉求继续审理。
 
 **弗林特水案（In re Flint Water Cases, No. 5:16-cv-10444, E.D. Mich.）：** 一起合并集体诉讼，达成6.26亿美元和解协议（2021年批准），其中80%分配给受铅暴露影响的儿童。该和解虽为密歇根州历史上金额最高的和解，但基于州侵权法索赔而非宪法权利。
@@ -154,6 +160,11 @@ lastUpdated: "2026-03-16"
 
 2020年12月16日通过的修订版饮用水指令是首部明确引用水的人权概念的欧盟立法。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Drinking_water.jpg" alt="自来水饮用水。" loading="lazy" />
+<figcaption>自来水饮用水。<span class="credit">Alex Anlicker, <a href="https://commons.wikimedia.org/wiki/File:Drinking_water.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 - **序言第2段：**"欧洲议会呼吁委员会和成员国承认水和卫生设施的权利是一项人权。"
 - **第16条（面向人类消费的用水可及性）：** 成员国应采取必要措施改善或维持所有人的用水可及性，特别是弱势和边缘化群体。成员国应识别并采取措施改善未获供水或供水受限人群（包括弱势和边缘化群体）的用水可及性。
 - **第16条第2款：** 成员国应确保水务服务的价格可负担，不妨碍人们获得用水。
@@ -164,6 +175,11 @@ lastUpdated: "2026-03-16"
 欧洲人权公约不包含具体的水权条款，但法院已根据多项公约条款处理了供水问题：
 
 **第3条（禁止非人道待遇）：** 在Hristovi v. Bulgaria（Application No. 42697/05，2012年）案中，法院认定当局切断罗姆人定居点的供水构成违反第3条的行为，认为故意剥夺用水构成非人道待遇。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第8条（尊重私人和家庭生活的权利）：** 在Dubetska and Others v. Ukraine（Application No. 30499/03，2011年）案中，法院认定煤矿开采活动污染了申诉人的水源而国家未采取充分措施保护受影响社区，构成违反第8条的行为。法院认为严重的环境污染可能影响个人的福祉并妨碍其享用住所。
 

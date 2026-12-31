@@ -4,7 +4,8 @@ name: "검열과 표현 통제: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사"
 occupation: ["법률 역사", "비교법", "미디어법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Index_Librorum_Prohibitorum_1.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Index_Librorum_Prohibitorum_1.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Censorship"
 lastUpdated: "2026-03-16"
@@ -41,6 +42,11 @@ lastUpdated: "2026-03-16"
 
 이집트에서 damnatio memoriae의 신학적 중요성은 심원하였다. 이집트인들은 이름의 존속이 사후 세계에서의 지속적 존재에 필수적이라고 믿었으므로, 모든 기념물에서 한 사람의 이름을 지우는 것은 그들의 영원한 존재를 파괴하는 것과 같았다 -- 상상할 수 있는 가장 가혹한 처벌이었다. 호렘헤브의 칙령(기원전 1300년경)은 주로 관리의 부패를 다루었으나 기념물에서 이름이 지워질 관리의 처벌도 다루어 이 관행의 법적 공식화를 보여주었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Kairo_Museum_Statue_Echnaton_01.jpg/1280px-Kairo_Museum_Statue_Echnaton_01.jpg" alt="카이로 이집트 박물관의 아케나텐 조각상. 후대 왕들은 그의 이름을 기록에서 지우려 했다." loading="lazy" />
+<figcaption>카이로 이집트 박물관의 아케나텐 조각상. 후대 왕들은 그의 이름을 기록에서 지우려 했다.<span class="credit">Olaf Tausch, <a href="https://commons.wikimedia.org/wiki/File:Kairo_Museum_Statue_Echnaton_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## 로마법
 
 ### 감찰관과 Regimen Morum
@@ -65,6 +71,11 @@ lastUpdated: "2026-03-16"
 
 이 기록의 역사적 정확성은 학자들 사이에서 논쟁되어 왔지만(파괴의 규모는 진에 적대적인 한 왕조 역사가들에 의해 과장되었을 수 있다), 이 사건은 중국 법률·정치사상에서 정치적 검열의 전형적 사례가 되었다. 유교 학자들은 이후 "진의 분서"를 폭정에 대한 궁극적 경고로 삼았으며, 통치자의 표현 통제 욕구와 학자의 간쟁(諫) 의무 간의 긴장은 중국 정치법 사상의 중심 주제가 되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Qin_Shi_Huang.jpg" alt="기원전 213년 분서를 명한 진시황(후대 초상)." loading="lazy" />
+<figcaption>기원전 213년 분서를 명한 진시황(후대 초상).<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Qin_Shi_Huang.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 문자옥(文字獄)
 
 문자옥(文字獄, 문자 그대로 "문자의 감옥")은 선동적이거나 반왕조적이거나 통치 감수성을 해치는 것으로 간주되는 문헌 내용으로 인한 저자, 출판업자, 독자의 체계적 박해를 지칭한다. 문학적 기소는 모든 왕조에서 발생하였으나, 이 관행은 청 왕조(1644-1912) 하에서, 특히 강희(1661-1722), 옹정(1722-1735), 건륭(1735-1796) 황제의 치세에서 절정에 달하였다.
@@ -74,6 +85,11 @@ lastUpdated: "2026-03-16"
 건륭제의 문자옥(1772-1788)은 사고전서(四庫全書)의 편찬과 함께 수행된 것으로, 전근대 역사상 가장 체계적인 문헌 검열 운동이었다. 모든 중요한 저작을 수집하고 분류하는 대규모 서지학적 프로젝트라는 명목 하에, 황실 위원회는 반만주, 반청, 또는 기타 문제가 되는 내용을 담은 문헌을 체계적으로 식별하였다. 2,600개 이상의 서적이 파괴 명령을 받았으며, 추가 서적은 문헌 수정(불쾌한 구절의 삭제 또는 변경)의 대상이 되었다. 금지된 문헌을 소유한 학자는 기소되었으며, 형벌은 징역에서 처형에 이르렀다.
 
 문자옥의 법적 근거는 대청률례(大清律例)의 선동과 반역에 관한 조항에서 찾을 수 있었다. 대청률례는 "대역부도의 말"(大逆不道之言)에 대해 연좌처벌(族誅, 범죄자 일족의 다양한 정도의 처형)을 포함한 엄중한 형벌을 규정하였다. 이러한 조항의 광범위하고 모호한 문언은 당국에게 어떤 것이 금지된 표현을 구성하는지 판단하는 데 있어 넓은 재량을 부여하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/59/Portrait_of_the_Qianlong_Emperor_in_Court_Dress.jpg" alt="조복을 입은 건륭제. 그의 치세에 문자옥이 가장 가혹했다." loading="lazy" />
+<figcaption>조복을 입은 건륭제. 그의 치세에 문자옥이 가장 가혹했다.<span class="credit">Unidentified painter, <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_the_Qianlong_Emperor_in_Court_Dress.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 이슬람법
 
@@ -112,6 +128,11 @@ lastUpdated: "2026-03-16"
 영국 검열법은 모든 출판물이 인쇄 전 공식 승인을 받도록 요구하는 허가 제도를 통해 발전하였다. 최초의 체계적 허가는 모든 서적이 인쇄 전 캔터베리 대주교 또는 런던 주교의 승인을 받도록 요구한 1586년 성실청 법령에 의해 확립되었다. 1662년 출판 허가법(14 Car. II c. 33)은 이 체계를 공식화하여 모든 서적이 서적상 조합에 등록되고 지정 관리에 의해 허가받도록 요구하였다.
 
 허가 제도는 영어권에서 출판 자유의 가장 웅변적인 옹호 중 하나인 Areopagitica(1644)에서 존 밀턴에 의해 공격받았다: "나에게 양심에 따라 알고, 말하고, 자유롭게 논쟁할 자유를 주라, 이것이 모든 자유 중 으뜸이다." 밀턴은 사전 제한이 비효과적이며 진리 추구에 반한다고 주장하였다: "사람을 죽이는 자는 이성적 피조물, 신의 형상을 죽이지만, 좋은 책을 파괴하는 자는 이성 자체를 죽인다." 밀턴의 웅변에도 불구하고, 허가 제도는 허가법이 1695년 갱신 없이 만료될 때까지 존속하였다 -- 의회가 출판 자유의 원칙을 수용했기 때문이 아니라, 법의 실제적 운영이 번거롭고 비효과적이라고 판단되었기 때문이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Title_page_of_Areopagitica.png/1280px-Title_page_of_Areopagitica.png" alt="출판 사전허가제에 반대한 존 밀턴의 『아레오파기티카』(1644) 표지." loading="lazy" />
+<figcaption>출판 사전허가제에 반대한 존 밀턴의 『아레오파기티카』(1644) 표지.<span class="credit">John Milton, <a href="https://commons.wikimedia.org/wiki/File:Title_page_of_Areopagitica.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 선동적 명예훼손과 출판 자유
 

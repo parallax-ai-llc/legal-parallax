@@ -4,7 +4,8 @@ name: "社会契約論：歴史的法的比較"
 date: "2026-03-16"
 nationality: "歴史的"
 occupation: ["法制史", "比較法", "法哲学"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Leviathan_frontispiece_cropped_British_Museum.jpg/1280px-Leviathan_frontispiece_cropped_British_Museum.jpg"
+imageCredit: "Abraham Bosse, <a href=\"https://commons.wikimedia.org/wiki/File:Leviathan_frontispiece_cropped_British_Museum.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Social_contract"
 lastUpdated: "2026-03-16"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-16"
 
 西洋思想における社会契約論の最も初期の表明は、紀元前5世紀のギリシアのソフィストたちに由来する。プロタゴラスは、プラトンの同名の対話篇（『プロタゴラス』322a-323a）に描かれるところでは、ゼウスが人間に正義の感覚（dike）と恥の感覚（aidos）を与え、人間が政治的共同体を形成して生存できるようにしたという神話的説明を提示した。神話として枠組まれているが、この説明は政治的秩序が自然的所与ではなく相互利益のための人間的創造物であることを含意している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Politeia_beginning._Codex_Parisinus_graecus_1807.jpg/1280px-Politeia_beginning._Codex_Parisinus_graecus_1807.jpg" alt="中世写本(Codex Parisinus graecus 1807)に収められたプラトン『国家』の冒頭。" loading="lazy" />
+<figcaption>中世写本(Codex Parisinus graecus 1807)に収められたプラトン『国家』の冒頭。<span class="credit">Plato, <a href="https://commons.wikimedia.org/wiki/File:Politeia_beginning._Codex_Parisinus_graecus_1807.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 社会契約に関する最も有名な古代の言明は、プラトンの『国家』（II.358e-359b）に見られ、グラウコンが（悪魔の代弁者の立場として）正義は合意であるという理論を提示する：「人々は不正を行うことは生来善であり、不正を被ることは悪であるが、不正を被ることの悪さは不正を行うことの善さを上回ると言う。したがって……彼らは不正を行わず不正を被らないという相互の合意を結ぶことが有益であると考えた。そしてそこから法と契約を作り始め、法が命じるものを合法的かつ正義と呼んだ。」
 
 プラトン自身はこの契約主義的説明を否定し、『国家』において正義は単なる慣習ではなく魂の本性に根ざす客観的な徳であると主張した。しかし、彼が表明した契約主義的立場は数千年にわたる法哲学にこだまし続けることとなった。
@@ -49,6 +55,11 @@ lastUpdated: "2026-03-16"
 ### 天命（天命）
 
 中国の天命（tianming 天命）の概念は、政治的正統性の準契約的理論として機能している。周朝初期（紀元前約1046-256年）に殷の転覆を正当化するために最初に明確化されたこの教義は、天（Tian 天）が徳のある者に統治の命令を授与し、邪悪な者からはこれを取り消すと主張している。『書経』（Shujing 書經）は周公の征服の正当化を記録している：殷の王たちは道徳的失敗により天命を失い、天はこれを徳ある周の統治者に移したのである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Half_Portraits_of_the_Great_Sage_and_Virtuous_Men_of_Old_-_Meng_Ke_%28%E5%AD%9F%E8%BB%BB%29.jpg" alt="民心を失った君主は天命を失うと説いた孟子の肖像。" loading="lazy" />
+<figcaption>民心を失った君主は天命を失うと説いた孟子の肖像。<span class="credit">anonymous, <a href="https://commons.wikimedia.org/wiki/File:Half_Portraits_of_the_Great_Sage_and_Virtuous_Men_of_Old_-_Meng_Ke_(%E5%AD%9F%E8%BB%BB).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 天命は、「契約」が人民と統治者の間ではなく天と統治者の間で結ばれるという点で西洋の社会契約論と異なるが、その教義は深く契約主義的な含意を持つ：統治は絶対的ではなく条件的であり、不正に統治する統治者は正当に打倒され得る。
 
@@ -72,6 +83,11 @@ lastUpdated: "2026-03-16"
 
 イスラムのバイア（بيعة、忠誠の誓約）の概念は、イスラムの最初期に遡る政治的権威の契約理論を表している。バイアはイスラム以前のアラビアの部族慣習に起源を持ち、首長（sayyid）が部族の成員から忠誠の誓約を受けるものであった。預言者ムハンマドは二度のアカバの誓い（621年および622年）においてアンサール（メディナの支持者）のバイアを受け、この制度は最初の四人のカリフ（al-Khulafa' al-Rashidun、632-661年）の選出において制度化された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/03/Ibn_Khald%C5%ABn.jpg" alt="『歴史序説』でアサビーヤと政治権力の基盤を分析したイブン・ハルドゥーン。" loading="lazy" />
+<figcaption>『歴史序説』でアサビーヤと政治権力の基盤を分析したイブン・ハルドゥーン。<span class="credit">unknown, probably Muhammad Atiyya Al-Ibrashi (1897 –1981)., <a href="https://commons.wikimedia.org/wiki/File:Ibn_Khald%C5%ABn.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 アブー・バクル（在位632-634年）の最初のカリフとしてバイアを受けた際の受諾演説には注目すべき原契約的声明が含まれている：「おお人民よ、私はあなたがたの上に任命されたが、あなたがたの中で最善の者ではない。私が善をなせば支持せよ。私が過ちを犯せば正してほしい……私が神とその使徒に従う限り、私に従え。しかし私が神とその使徒に背くならば、あなたがたは私に服従する義務を負わない。」この条件付き誓約――統治者の神法への忠誠を条件とする服従――は、政治的義務は統治者が社会契約の条件を履行することに依存するという西洋の契約主義的原則と密接に並行している。
 
 ### アル＝マーワルディーと政治的義務
@@ -93,6 +109,11 @@ lastUpdated: "2026-03-16"
 ### 封建契約
 
 臣従礼と封授の儀式において制度化された封建関係は、領主と家臣の間の双務的契約を構成した。家臣は軍役、助言、および財政的援助を負い、領主は保護と封土の授与を負った。重要なことに、これは相互的義務として理解されていた：領主がその義務を果たさなければ、家臣は正当に忠誠を破棄することができた（diffidatio）。『封に関する勅令』（Constitutio de Feudis、1037年）および『封の書』（Libri Feudorum、12世紀）がこれらの契約原則を制度化した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/1280px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg" alt="王権を文書で制限した初期の例であるマグナ・カルタ(1215年)、大英図書館所蔵本。" loading="lazy" />
+<figcaption>王権を文書で制限した初期の例であるマグナ・カルタ(1215年)、大英図書館所蔵本。<span class="credit">Original authors were the barons and King John of England. Uploaded by Earthsound., <a href="https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 封建契約は国王と臣民の関係にまで拡張された。ジョン王にマグナ・カルタ（1215年）を受け入れさせたイングランドの男爵たちは、契約上の義務に違反する領主は合法的に制約され得るという封建原則を援用していた。1215年の原本の条項第61条は、国王が憲章の条件を遵守しない場合に国王を「差押えおよび圧迫する」権限を有する25名の男爵の委員会を設置した――契約違反に基づく制度化された抵抗権である。
 
@@ -116,6 +137,11 @@ lastUpdated: "2026-03-16"
 
 トマス・ホッブズ（1588-1679）は『リヴァイアサン』（1651年）において最初の包括的な近代社会契約論を著した。ホッブズの有名な自然状態――「万人の万人に対する闘争」（bellum omnium contra omnes）――は、共通の権威なしには人間の生活が「孤独で、貧しく、汚く、残忍で、短い」（第13章）ものとなることを示す思考実験である。この状態を脱するため、理性的な個人は自然的自由を主権者に移譲することに同意し、主権者のみが無制限の権力を保持する。ホッブズの契約は取消不能である：一度結ばれれば取り消すことができず、主権者はこれに違反できない（主権者は契約の当事者ではないため）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/de/Locke_treatises_of_government_page.jpg" alt="ジョン・ロック『統治二論』(1690年)の扉。" loading="lazy" />
+<figcaption>ジョン・ロック『統治二論』(1690年)の扉。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Locke_treatises_of_government_page.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### ロック：理性からの契約
 
 ジョン・ロック（1632-1704）は『統治二論』（1689年）において根本的に異なる社会契約を提示した。ロックの自然状態は万人の万人に対する闘争ではなく、自然法により統治された自然的自由の状態である。社会契約は、自然状態では不十分にしか確保されない既存の自然権――生命、自由、財産――を保護するために締結される。決定的に重要なのは、ロックの契約が限定的で委任された権力の政府を創設するということである：政府がそれに託された信託に違反する場合、人民はそれを解散し新たな政府を設立する権利を保持する。この革命の権利（第19章）は米国独立宣言（1776年）において直接援用された。
@@ -123,6 +149,11 @@ lastUpdated: "2026-03-16"
 ### ルソー：徳からの契約
 
 ジャン＝ジャック・ルソー（1712-1778）は『社会契約論』（Du Contrat Social、1762年）において最も急進的な啓蒙時代の契約主義を提示した。ルソーは「各人がすべての人と結合しながらも自分自身にのみ服従し、以前と同様に自由であり続ける」（I.6）政治的結合の形態を求めた。彼の解決策は一般意志（volonté générale）の概念であった――共同善に向けられた政治共同体の集合的理性的意志である。主権はルソーにとって不可譲、不可分、かつ絶対的であり、人民全体に帰属し代表者に委任することはできない。ルソーの理論はフランス革命および急進的民主的共和主義の伝統に深い影響を与えた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/db/Social_contract_rousseau_page.jpg" alt="ルソー『社会契約論』(1762年)の扉。" loading="lazy" />
+<figcaption>ルソー『社会契約論』(1762年)の扉。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Social_contract_rousseau_page.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### カント：仮説的契約
 
@@ -133,6 +164,11 @@ lastUpdated: "2026-03-16"
 ### 古来の国制
 
 イングランドのコモンローは「古来の国制」の教義を通じて独自の契約主義的伝統を発展させた。エドワード・コーク卿（1552-1634）および後のコモンロー法律家たちは、イングランドの国制がノルマン征服をも先立つ太古の慣習と国王と人民の間の合意を体現していると主張した。マグナ・カルタ（1215年）は新たな譲歩としてではなく、古来の自由の確認として――イングランドの人民とその君主の間の原初的合意の更新として解釈された。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Edward_coke.jpg" alt="マグナ・カルタとコモン・ローを根拠に国王大権に対抗したエドワード・コーク卿。" loading="lazy" />
+<figcaption>マグナ・カルタとコモン・ローを根拠に国王大権に対抗したエドワード・コーク卿。<span class="credit">attributed to Thomas Athow, after Unknown artist, after Cornelius Johnson, <a href="https://commons.wikimedia.org/wiki/File:Edward_coke.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 名誉革命
 

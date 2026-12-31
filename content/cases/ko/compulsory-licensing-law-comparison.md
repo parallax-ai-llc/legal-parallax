@@ -4,7 +4,8 @@ name: "특허 강제실시권: 국가 간 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "특허법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Remdesivir.jpg/1280px-Remdesivir.jpg"
+imageCredit: "Doc James, <a href=\"https://commons.wikimedia.org/wiki/File:Remdesivir.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Compulsory_license"
 lastUpdated: "2026-03-16"
@@ -91,6 +92,11 @@ Bayh-Dole Act(Patent and Trademark Law Amendments Act of 1980, Pub. L. 96-517)�
 
 COVID-19 팬데믹 기간 동안, 미국 정부는 공식적 강제실시보다는 주로 Defense Production Act(DPA, 50 U.S.C. Section 4501 et seq.)에 의존했다. DPA는 백신 생산 우선순위 지정, 희소 자원 배분, 제조 역량 확대를 위해 발동되었다. Operation Warp Speed 계약에는 결과 지적재산에 대한 정부 권리 조항이 포함되었고, 정부의 사전 구매 계약은 공식적 강제실시 없이 신속한 백신 개발을 장려하는 사실상의 시장 보장을 제공했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/COVID-19_vaccine_vial_%282024%29.jpg/1280px-COVID-19_vaccine_vial_%282024%29.jpg" alt="스파이크박스 코로나19 백신 바이알" loading="lazy" />
+<figcaption>미국 정부는 강제실시권을 발동하는 대신 국방물자생산법과 '초고속 작전(Operation Warp Speed)' 계약에 의존해 코로나19 백신 공급을 확보했다.<span class="credit">Whispyhistory, <a href="https://commons.wikimedia.org/wiki/File:COVID-19_vaccine_vial_(2024).jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -111,6 +117,11 @@ COVID-19 팬데믹 기간 동안, 미국 정부는 공식적 강제실시보다�
 
 **Grundgesetz(GG) 제14조:** 특허권은 제14조 제1항에 따라 재산(Eigentum)으로 보호되지만, 제14조 제2항은 재산은 의무를 수반하며 그 사용은 공익에 기여해야 한다(Sozialbindung des Eigentums)고 규정한다. 강제실시는 제14조 제1항 제2문에 따른 재산권의 내용 및 제한 결정(Inhalts- und Schrankenbestimmung)을 구성하며, 비례성 요건의 적용을 받는다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="카를스루에의 독일 연방헌법재판소 청사" loading="lazy" />
+<figcaption>연방헌법재판소는 2020년 5월 11일 렘데시비르 결정(1 BvR 776/20)에서 긴급구제는 거부했지만 필수 의약품 접근에 대한 공익을 인정했다.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BVerfG, 렘데시비르 결정(1 BvR 776/20, 2020년 5월 11일):** COVID-19 팬데믹 초기에 PatG 제24조에 따른 렘데시비르 긴급 강제실시를 구하는 헌법소원이 제기되었다. 연방헌법재판소는 긴급 구제를 거부했으나, 그 결정에서 중요한 지침을 제공했다: 법원은 팬데믹 기간 필수 의약품에 대한 접근에서의 공익이 강제실시를 정당화할 수 있음을 인정하면서도, 기존 법적 체계(PatG 제24조 및 IfSG 제5조 제2항 포함)가 적절한 메커니즘을 제공하고 있으며 신청인이 기존 공급 채널을 통한 렘데시비르의 이용 불가능성을 입증하지 못했다고 지적했다. 이 결정은 공중보건 비상시 강제실시가 GG 제14조 제2항에 따라 헌법적으로 허용됨을 확인했다.
 
 ### 감염보호법(IfSG)
@@ -120,6 +131,11 @@ COVID-19 팬데믹 기간 동안, 미국 정부는 공식적 강제실시보다�
 ### 독일 판례법
 
 **BGH, Raltegravir(X ZB 2/17, 2019):** Bundesgerichtshof는 의약품 맥락에서의 강제실시 부여 기준을 다루면서, PatG 제24조에 따른 강제실시는 신청인이 공익이 특허 발명에 대한 접근을 요구하고, 신청인이 자발적 실시허락을 얻기 위한 진정한 노력을 기울였으나 실패했으며, 강제실시의 조건(보상금 포함)이 비례적임을 입증하는 경우 부여될 수 있다고 판시했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/2012-07-18-Bundespatentgericht-23.jpg/1280px-2012-07-18-Bundespatentgericht-23.jpg" alt="뮌헨의 독일 연방특허법원 청사" loading="lazy" />
+<figcaption>뮌헨의 연방특허법원은 2017년 HIV 치료제 랄테그라비르(Isentress)에 대해 잠정 강제실시권을 부여했고, 연방대법원이 이를 확정했다.<span class="credit">Tobias Klenze Deutsch: Autorennennung bitte wie folgt: &quot;Wikipedia / Tobias Klenze&quot; (Link auf Benutzerseite ist optional). Die Lizenz muss..., <a href="https://commons.wikimedia.org/wiki/File:2012-07-18-Bundespatentgericht-23.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 **BPatG, Isentress/Raltegravir(3 LiQ 1/16, 2017):** 연방특허법원은 HIV 치료제 raltegravir의 제네릭 버전에 대한 잠정 강제실시(einstweilige Verfügung)를 부여하면서, 의약품에 대한 접근에서의 공익과 신청인의 사전 실시허락 협상 실패가 부여를 정당화한다고 판시했다. 이 결정은 현대 독일 특허법에서 실제로 발급된 최초의 강제실시 중 하나였다.
 
@@ -148,6 +164,11 @@ TRIPS Agreement(무역 관련 지적재산권에 관한 협정, 1994)는 강제�
 ### TRIPS와 공중보건에 관한 도하 선언(2001)
 
 2001년 11월 14일 WTO 각료회의에서 채택된 도하 선언은 다음을 확인했다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Centre_William-Rappard_1.jpg/1280px-Centre_William-Rappard_1.jpg" alt="제네바의 세계무역기구 본부 윌리엄 라파르 센터" loading="lazy" />
+<figcaption>제네바 윌리엄 라파르 센터에 본부를 둔 세계무역기구는 2001년 11월 14일 TRIPS 협정과 공중보건에 관한 도하 선언을 채택했다.<span class="credit">Jérémy Toma, <a href="https://commons.wikimedia.org/wiki/File:Centre_William-Rappard_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - TRIPS Agreement는 "회원국이 공중보건을 보호하기 위한 조치를 취하는 것을 방해하지 않으며 방해해서도 안 된다"
 - 이 협정은 "공중보건을 보호할 WTO 회원국의 권리, 특히 모든 사람의 의약품 접근을 촉진할 권리를 지지하는 방식으로 해석되고 이행되어야 한다"

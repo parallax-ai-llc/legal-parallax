@@ -4,7 +4,8 @@ name: "Data Protection: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Technology Law", "Privacy Law", "Information Governance"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg"
+imageCredit: "FrDr, <a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Information_privacy"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ The Personal Information Protection Commission (개인정보보호위원회), es
 
 Notable enforcement actions include fines against major technology companies for inadequate consent mechanisms and unauthorized data sharing.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Government_Complex_Seoul_Main_Building.jpg/1280px-Government_Complex_Seoul_Main_Building.jpg" alt="Government Complex Seoul, home of the Personal Information Protection Commission" loading="lazy" />
+<figcaption>Government Complex Seoul, home of the Personal Information Protection Commission<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Government_Complex_Seoul_Main_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### EU Adequacy Decision
 
 On December 17, 2021, the European Commission adopted an adequacy decision for South Korea under GDPR Article 45, recognizing that Korea provides an adequate level of protection for personal data. This decision facilitates EU-Korea data flows without additional safeguards. The adequacy finding was based on PIPA's comprehensive framework, PIPC's independence, and supplementary safeguards provided by Korean authorities.
@@ -102,6 +108,11 @@ The most promising federal comprehensive privacy bill, the American Privacy Righ
 
 The Federal Trade Commission exercises de facto data protection authority under Section 5 of the FTC Act (unfair or deceptive practices). Major enforcement actions include $5 billion fine against Facebook/Meta (2019) and significant actions against Google, Amazon, and other technology companies. The FTC has proposed a comprehensive privacy rulemaking (Advanced Notice of Proposed Rulemaking, 2022).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Federal_Trade_Commission_Building.jpg/1280px-Federal_Trade_Commission_Building.jpg" alt="The Federal Trade Commission Building in Washington, D.C." loading="lazy" />
+<figcaption>The Federal Trade Commission Building in Washington, D.C.<span class="credit">Carol M. Highsmith, <a href="https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -134,6 +145,11 @@ German DPAs have imposed substantial GDPR fines:
 
 The CJEU decisions in Schrems I (C-362/14, 2015) and Schrems II (C-311/18, 2020), both originating from complaints to the Irish DPA about Facebook's transfers of EU data to the United States, fundamentally reshaped transatlantic data flows. Schrems II invalidated the EU-U.S. Privacy Shield framework, finding that U.S. surveillance law (particularly Section 702 FISA and E.O. 12333) did not provide adequate protection. This led to the EU-U.S. Data Privacy Framework (adopted July 2023), based on Executive Order 14086 establishing a Data Protection Review Court.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/2015_Max_Schrems_%2817227117226%29_%28cropped%29.jpg/1280px-2015_Max_Schrems_%2817227117226%29_%28cropped%29.jpg" alt="Austrian privacy activist Max Schrems, whose complaints led the CJEU to strike down Safe Harbor (2015) and the Privacy Shield (2020)" loading="lazy" />
+<figcaption>Austrian privacy activist Max Schrems, whose complaints led the CJEU to strike down Safe Harbor (2015) and the Privacy Shield (2020)<span class="credit">Eleleleven from Bielefeld, Deutschland, <a href="https://commons.wikimedia.org/wiki/File:2015_Max_Schrems_(17227117226)_(cropped).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### GDPR (Regulation 2016/679)
@@ -157,6 +173,11 @@ The ECHR has developed extensive data protection jurisprudence:
 **Big Brother Watch and Others v. United Kingdom (Grand Chamber, 2021):** The Court found violations of Articles 8 and 10 in the UK's bulk interception regime (GCHQ/NSA programs revealed by Edward Snowden), establishing detailed requirements for the authorization, supervision, and safeguards of bulk surveillance programs.
 
 **Barbulescu v. Romania (Grand Chamber, 2017):** The Court found a violation of Article 8 where an employer monitored an employee's personal communications without adequate notice, establishing that Article 8 protects the privacy of communications in the workplace.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="The courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The courtroom of the European Court of Human Rights in Strasbourg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU-U.S. Data Privacy Framework
 

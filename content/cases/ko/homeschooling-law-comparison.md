@@ -4,7 +4,8 @@ name: "홈스쿨링: 국제 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["교육법", "부모의 권리", "헌법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg"
+imageCredit: "Asmodea Oaktree, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Homeschooling"
 lastUpdated: "2026-03-11"
@@ -83,6 +84,11 @@ lastUpdated: "2026-03-11"
 | 1993 | 미시시피주가 홈스쿨링을 합법화한 마지막 주 |
 | 2008 | 캘리포니아 항소법원, In re Rachel L.: 최초 교원자격 요구, 이후 번복 |
 | 2020 | 코로나19 팬데믹으로 홈스쿨링 급증 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Pierce v. Society of Sisters(1925)와 Wisconsin v. Yoder(1972)로 부모의 교육권을 형성한 미국 연방대법원." loading="lazy" />
+<figcaption>Pierce v. Society of Sisters(1925)와 Wisconsin v. Yoder(1972)로 부모의 교육권을 형성한 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 규제 범위
 
@@ -185,6 +191,11 @@ Home School Legal Defense Association은 주를 네 가지 규제 범주로 분�
 - 교육 문제에 관한 판단 여지는 넓다
 
 **Campbell and Cosans v. United Kingdom (Application No. 7511/76, 1982년 2월 25일 판결):** 체벌을 다루면서 재판소는 국가가 교육에서 부모의 철학적 신념을 존중해야 한다는 원칙을 확립하였으나, 이것이 의무교육 체제 자체로부터의 면제까지 확장되지는 않는다고 하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Konrad(2006)와 Wunderlich(2019) 사건에서 독일의 취학 의무를 인정한 유럽인권재판소 법정." loading="lazy" />
+<figcaption>Konrad(2006)와 Wunderlich(2019) 사건에서 독일의 취학 의무를 인정한 유럽인권재판소 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 유럽의 다양성
 

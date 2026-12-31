@@ -4,7 +4,8 @@ name: "플랫폼 책임: 국가 간 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["기술법", "인터넷법", "콘텐츠 규제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg"
+imageCredit: "EmDee, <a href=\"https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Section_230"
 lastUpdated: "2026-03-11"
@@ -51,6 +52,11 @@ KCSC는 한국 법률 또는 KCSC 기준을 위반하는 콘텐츠를 차단하�
 
 한국의 형사 명예훼손 제도는 플랫폼 책임에 중대한 영향을 미친다. 정보통신망법 제70조에 따르면, 명예훼손 목적으로 전기통신망을 통해 허위 정보를 유통하는 행위는 최대 7년의 징역에 처할 수 있다. 이 규정은 온라인 표현에 대한 위축 효과로 비판받아 왔으나, 헌법재판소는 2016년 합헌 결정을 내렸다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="서울 재동의 헌법재판소 청사." loading="lazy" />
+<figcaption>서울 재동의 헌법재판소 청사.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 법적 체계
@@ -67,6 +73,11 @@ KCSC는 한국 법률 또는 KCSC 기준을 위반하는 콘텐츠를 차단하�
 
 **Moody v. NetChoice, LLC(2024):** 대법원은 플랫폼의 콘텐츠 조정 능력을 제한하는 주(州) 법률(플로리다 및 텍사스)을 다루며, 플랫폼의 편집 결정이 수정헌법 제1조에 의해 보호됨을 확인하되 법률 범위에 관한 추가 분석을 위해 환송하였다. 이 판결은 플랫폼의 콘텐츠 큐레이션이 표현 활동임을 재확인하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="2023년 Gonzalez v. Google과 Twitter v. Taamneh 사건을 심리한 미국 연방대법원." loading="lazy" />
+<figcaption>2023년 Gonzalez v. Google과 Twitter v. Taamneh 사건을 심리한 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Gonzalez v. Google LLC(2023):** 대법원은 알고리즘 콘텐츠 추천이 플랫폼을 중립적 호스트에서 능동적 발행인으로 변환하는지 여부에 관한 문제에 도달하지 않고, 좁은 근거로 제9순회법원의 결정을 파기하면서 제230조의 범위를 해결하지 않았다.
 
 **Twitter, Inc. v. Taamneh(2023):** 대법원은 플랫폼이 테러 조직이 게시한 콘텐츠를 포함하여 이용자 생성 콘텐츠를 호스팅하는 것만으로는 더 구체적인 지원이 없는 한 테러를 "방조"하는 것이 아니라고 판시하였다.
@@ -80,6 +91,11 @@ KCSC는 한국 법률 또는 KCSC 기준을 위반하는 콘텐츠를 차단하�
 ### 법적 체계
 
 독일은 NetzDG를 통해 법정 플랫폼 콘텐츠 삭제 의무의 선구자가 되어 전 세계적으로 유사한 입법에 영향을 미쳤다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="독일 연방의회가 있는 베를린 국회의사당." loading="lazy" />
+<figcaption>독일 연방의회가 있는 베를린 국회의사당.<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **네트워크 집행법(Netzwerkdurchsetzungsgesetz, NetzDG, 2017):** 2017년 9월 1일 제정되고 2017년 10월 1일 시행된 NetzDG는 독일 내 200만 명 이상의 등록 이용자를 가진 소셜 네트워크 플랫폼에 적용된다. 주요 의무:
 
@@ -131,6 +147,11 @@ NetzDG는 과잉 차단(overblocking) -- 규제 위험을 피하기 위해 플�
 ### 유럽인권재판소
 
 **Delfi AS v. Estonia(신청 번호 64569/09, 대재판부 2015년 6월 16일 판결):** 대재판부는 에스토니아 법원이 명예훼손적 이용자 댓글에 대해 상업적 뉴스 포털에 책임을 부과한 것이 제10조를 위반하지 않는다고 판시하였다. 재판소는 포털이 경제적 이익을 위해 댓글 섹션을 운영하고, 자동 필터를 통해 일정 수준의 통제를 행사하였으며, 해당 댓글이 명백히 명예훼손적이었음을 인정하였다. 이 판결은 댓글 섹션을 운영하는 전문적, 상업적 뉴스 포털에 한정된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Magyar Tartalomszolgáltatók Egyesülete(MTE) v. Hungary(신청 번호 22947/13, 2016년 2월 2일 판결):** 재판소는 헝가리 법원이 비영리 인터넷 콘텐츠 제공자와 자율 규제 기구에 불쾌한(그러나 명예훼손적이지 않은) 이용자 댓글에 대한 책임을 부과한 것이 제10조 위반이라고 인정하였다. 재판소는 Delfi와 구별하며, 해당 댓글이 혐오 표현이나 선동이 아닌 단순히 불쾌한 것에 불과하고 피고가 이용자 참여에서 이익을 취하는 상업적 주체가 아님을 강조하였다.
 

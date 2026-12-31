@@ -4,7 +4,8 @@ name: "迁徙自由：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["宪法", "移民法", "人权法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Luxembourg-Schengen-Memorial_free_borders-01ESD.jpg/1280px-Luxembourg-Schengen-Memorial_free_borders-01ESD.jpg"
+imageCredit: "Rikki Mitterer, <a href=\"https://commons.wikimedia.org/wiki/File:Luxembourg-Schengen-Memorial_free_borders-01ESD.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_movement"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ lastUpdated: "2026-03-11"
 
 《护照法》（여권법）规范护照的签发和吊销。外交部长可基于国家安全理由、申请人有超过一定数额的未缴税款或申请人正面临刑事诉讼时拒绝签发或吊销护照。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/KOR_ePassport.jpg" alt="韩国电子护照" loading="lazy" />
+<figcaption>韩国电子护照<span class="credit">Globalpasser, <a href="https://commons.wikimedia.org/wiki/File:KOR_ePassport.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 《南北交流合作法》（남북교류협력에 관한 법률）禁止韩国公民未经政府事先批准前往朝鲜。未经授权前往朝鲜可处以有期徒刑。鉴于朝鲜半岛独特的安全形势，宪法法院维持了这一限制，认为其构成对迁徙自由的合法限制。
 
 ### 居民登记制度（주민등록제도）
@@ -66,6 +72,11 @@ lastUpdated: "2026-03-11"
 **Kent v. Dulles, 357 U.S. 116 (1958)：** 法院认定出国旅行的权利是受第五修正案正当程序条款保护的自由利益，限制了国务卿拒绝签发护照的自由裁量权。
 
 《FAST法案》（2015年）要求国务院拒绝签发或吊销严重拖欠税款（超过62,000美元）的个人的护照。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="位于华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>位于华盛顿特区的美国最高法院大楼<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 新冠与迁徙自由
 
@@ -119,6 +130,11 @@ lastUpdated: "2026-03-11"
 
 申根区由1985年《申根协定》建立，并通过《阿姆斯特丹条约》（1997年）纳入欧盟法律，创建了一个目前包含29个国家（25个欧盟成员国加上冰岛、列支敦士登、挪威和瑞士）的免护照旅行区域。保加利亚和罗马尼亚于2024年全面加入。《申根边境法典》（Regulation 2016/399）规范外部边界，并允许在特殊情况下临时恢复内部边境管控。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b2/Bilingual_Schengen_border_sign%2C_Belgium.JPG" alt="比利时境内无需护照检查的申根内部边界标志" loading="lazy" />
+<figcaption>比利时境内无需护照检查的申根内部边界标志<span class="credit">Smiley.toerist (cropped by Kontrollstellekundl), <a href="https://commons.wikimedia.org/wiki/File:Bilingual_Schengen_border_sign,_Belgium.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 新冠与欧盟自由流动
 
 新冠疫情引发了对欧盟境内自由流动的空前限制。成员国单方面恢复了内部边境管控并实施了旅行限制。欧盟以协调措施作为回应：
@@ -134,6 +150,11 @@ lastUpdated: "2026-03-11"
 **De Tommaso v. Italy（申诉号43395/09，大审判庭，2017年）：** 大审判庭认定对涉嫌犯罪活动的人施加居住义务和迁徙限制的预防措施因法律依据不够精确而违反了Protocol 4第2条。
 
 **Khlyustov v. Russia（申诉号28975/05，2013年）：** 认定在调查期间对刑事被告人施加的旅行禁令因期限过长且未定期审查其必要性而违反了Protocol 4第2条。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院大楼<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

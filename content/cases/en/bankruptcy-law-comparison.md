@@ -4,7 +4,8 @@ name: "Bankruptcy: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Corporate Law", "Insolvency Law", "Creditor Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Lehman_Brothers_Times_Square_by_David_Shankbone.jpg/1280px-Lehman_Brothers_Times_Square_by_David_Shankbone.jpg"
+imageCredit: "David Shankbone, <a href=\"https://commons.wikimedia.org/wiki/File:Lehman_Brothers_Times_Square_by_David_Shankbone.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bankruptcy"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ Individuals with regular income and debts below specified thresholds (currently 
 
 The United States Bankruptcy Code (Title 11 U.S.C.), enacted in 1978 and substantially amended by BAPCPA in 2005, provides the world's most debtor-friendly insolvency system.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/US_Bankruptcy_Courthouse_Mobile_Sept_2012.jpg/1280px-US_Bankruptcy_Courthouse_Mobile_Sept_2012.jpg" alt="United States Bankruptcy Courthouse in Mobile, Alabama" loading="lazy" />
+<figcaption>A U.S. Bankruptcy Court in Mobile, Alabama; bankruptcy cases under Title 11 are heard by specialised bankruptcy judges in every federal district.<span class="credit">Chris Pruitt, <a href="https://commons.wikimedia.org/wiki/File:US_Bankruptcy_Courthouse_Mobile_Sept_2012.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Chapter 7 -- Liquidation
 
 Chapter 7 provides for the appointment of a trustee who liquidates the debtor's non-exempt assets and distributes proceeds to creditors. Individual debtors receive a discharge of most debts upon completion. BAPCPA introduced a "means test" (Section 707(b)) requiring above-median-income filers to demonstrate inability to fund a Chapter 13 plan, diverting higher-income debtors from Chapter 7 liquidation to Chapter 13 repayment plans.
@@ -111,6 +117,11 @@ Sections 304-314 InsO provide a simplified procedure for consumer debtors. Follo
 
 **Wirecard AG (2020):** The insolvency of payment processor Wirecard AG following a massive accounting fraud (EUR 1.9 billion in fictitious bank balances) was Germany's largest corporate scandal. Insolvency proceedings were opened on August 25, 2020. The case prompted regulatory reforms, including strengthening the Federal Financial Supervisory Authority (BaFin) and amending auditing oversight rules.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg/1280px-Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg" alt="Former Wirecard headquarters in Aschheim near Munich" loading="lazy" />
+<figcaption>The former Wirecard headquarters in Aschheim; Wirecard AG filed for insolvency at the Munich local court in June 2020.<span class="credit">Leo Molatore, <a href="https://commons.wikimedia.org/wiki/File:Wirecard_headquarters,_Aschheim_(49556187461).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### EU Regulation on Insolvency Proceedings (2015/848)
@@ -118,6 +129,11 @@ Sections 304-314 InsO provide a simplified procedure for consumer debtors. Follo
 The Recast Regulation replaces Regulation 1346/2000 and coordinates cross-border insolvency proceedings within the EU:
 
 **COMI (Center of Main Interests):** Article 3(1) provides that courts of the member state where the debtor has its COMI have jurisdiction to open main insolvency proceedings. COMI is presumed to be the debtor's registered office unless proven otherwise.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg, which interprets EU law for all member states.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Universal Effect:** Main insolvency proceedings have universal scope, covering all of the debtor's assets across the EU. Secondary proceedings may be opened in member states where the debtor has an establishment.
 

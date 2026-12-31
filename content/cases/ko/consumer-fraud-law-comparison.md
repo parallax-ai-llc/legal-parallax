@@ -4,7 +4,8 @@ name: "소비자 사기: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["소비자 보호", "형법", "상법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Federal_Trade_Commission_Building_3.jpg/1280px-Federal_Trade_Commission_Building_3.jpg"
+imageCredit: "Kurt Kaiser, <a href=\"https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_3.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Consumer_fraud"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 ### 보이스피싱 (보이스피싱) 및 통신 사기
 
 대한민국은 보이스피싱과 통신 사기의 심각한 확산을 경험하였으며, 2023년 보고된 피해액은 7,000억 원(약 5억 2,500만 달러)을 초과하였다. 정부는 다음과 같이 대응하였다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Voice_Phishing_Caution_Sticker_20200215_141527.jpg/1280px-Voice_Phishing_Caution_Sticker_20200215_141527.jpg" alt="보이스피싱을 경고하는 서울 경찰의 스티커" loading="lazy" />
+<figcaption>서울 경찰의 보이스피싱 주의 스티커. 2023년 한국의 보이스피싱 피해 신고액은 7,000억 원을 넘었다.<span class="credit">H. Y. Shin 000, <a href="https://commons.wikimedia.org/wiki/File:Voice_Phishing_Caution_Sticker_20200215_141527.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 **전기통신금융사기 피해 방지 및 피해금 환급에 관한 특별법 (전기통신금융사기 피해 방지 및 피해금 환급에 관한 특별법):** 다음을 규정한다:
 - 사기 신고 시 신속한 계좌 동결
@@ -126,6 +132,11 @@ FTC는 점차 다음에 집중하고 있다:
 
 독일의 소비자 사기 집행 모델은 미국 모델과 근본적으로 다르다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Kirchenallee_-_Verbraucherzentrale_Hamburg.jpg" alt="함부르크 소비자센터(Verbraucherzentrale) 사무소" loading="lazy" />
+<figcaption>독일의 소비자 사기 규율은 공공기관보다 경쟁사업자와 소비자센터 및 그 연합체인 소비자단체연합(vzbv) 같은 적격 소비자단체에 의존한다.<span class="credit">Oxfordian Kissuth, <a href="https://commons.wikimedia.org/wiki/File:Kirchenallee_-_Verbraucherzentrale_Hamburg.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **경쟁자 집행:** UWG Section 8에 따라 경쟁자는 불공정 상업 관행에 대한 금지청구 소송을 제기할 당사자적격을 가진다. 이 "사적 법무장관" 모델은 시장 참여자들이 상호 간의 관행을 감시하게 한다.
 
 **소비자단체 소송:** 적격 소비자단체(qualifizierte Einrichtungen), 특히 독일소비자단체연합회(Verbraucherzentrale Bundesverband, vzbv)는 UWG Section 8(3)(3) 및 금지청구법(Unterlassungsklagengesetz, UKlaG)에 따라 금지청구 소송을 제기할 당사자적격을 가진다.
@@ -191,6 +202,11 @@ CPC 규정 (EU) 2017/2394는 국경 간 집행을 위한 국가 소비자 보호
 ### 디지털 소비자 사기
 
 모든 관할권이 디지털 소비자 사기에 급속히 적응하고 있으나, EU는 DSA의 플랫폼 의무, UCPD의 디지털 관행으로의 확장, 디지털 콘텐츠 계약에 대한 소비자 권리 지침의 적용을 통해 가장 포괄적인 규제적 접근을 취하였다. 미국은 특정 악질적 행위자에 대한 FTC 집행 조치에 더 크게 의존한다. 대한민국은 전문 입법을 통해 통신 사기에 집중하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/SMS_Phishing_Attack_Example.jpg/1280px-SMS_Phishing_Attack_Example.jpg" alt="피싱 문자메시지가 표시된 스마트폰" loading="lazy" />
+<figcaption>스마트폰에 수신된 스미싱 문자메시지. 네 법체계 모두 이러한 디지털 기망에 맞추어 소비자 사기 규율을 정비하고 있다.<span class="credit">Johnathan.g.freeman, <a href="https://commons.wikimedia.org/wiki/File:SMS_Phishing_Attack_Example.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 연표
 

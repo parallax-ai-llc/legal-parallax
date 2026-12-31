@@ -4,7 +4,8 @@ name: "교원 고용권: 다국적 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법적 분석", "비교법", "교육법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Orbe_-_Chantemerle_-_salle_de_classe_2.jpg/1280px-Orbe_-_Chantemerle_-_salle_de_classe_2.jpg"
+imageCredit: "Abaddon1337, <a href=\"https://commons.wikimedia.org/wiki/File:Orbe_-_Chantemerle_-_salle_de_classe_2.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Teachers%27_rights"
 lastUpdated: "2026-03-16"
@@ -98,11 +99,21 @@ lastUpdated: "2026-03-16"
 
 **위스콘신 Act 10 (2011):** 스콧 워커 주지사의 대표적 입법은 교사를 포함한 대부분의 공무원에 대한 단체교섭권을 사실상 폐지하여, 교섭을 기본급만으로 제한하고 노동조합의 연례 재인증을 요구했다. 위스콘신 대법원은 Madison Teachers, Inc. v. Walker (2014)에서 Act 10을 지지했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Walker_Protest_Madison_Wisconsin_Protest,_Capitol_Square_-IMG_2760-_(5487508116).jpg/1280px-Walker_Protest_Madison_Wisconsin_Protest,_Capitol_Square_-IMG_2760-_(5487508116).jpg" alt="2011년 매디슨 주의사당 광장의 스콧 워커 주지사 반대 시위" loading="lazy" />
+<figcaption>위스콘신 법률 제10호가 된 법안에 반대한 2011년 매디슨 주의사당 광장 시위의 팻말.<span class="credit">Lena from Madison, USA, <a href="https://commons.wikimedia.org/wiki/File:Walker_Protest_Madison_Wisconsin_Protest,_Capitol_Square_-IMG_2760-_(5487508116).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **Janus v. AFSCME, 585 U.S. 878 (2018):** 연방대법원은 비조합원 공무원에게 노동조합에 대리비를 납부하도록 요구하는 것이 수정헌법 제1조를 위반한다고 판시하여, 전국적으로 교원 노동조합의 재정 구조를 근본적으로 변경했다.
 
 ### 교원 발언권
 
 **Pickering v. Board of Education, 391 U.S. 563 (1968):** 법원은 공적 관심사에 대해 논평하는 교사의 이익과 공공 서비스의 효율적 운영에 대한 고용주의 이익을 비교 형량하는 공무원 발언 기준을 확립했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 건물" loading="lazy" />
+<figcaption>Pickering v. Board of Education(1968)에서 교사 표현의 자유에 대한 형량 기준을 세운 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Garcetti v. Ceballos, 547 U.S. 410 (2006):** 공적 직무에 따라 행한 발언은 보호되지 않는다. Garcetti와 교원 교실 발언 간의 상호작용은 미해결 상태로 남아 있으며, 교과과정 발언이 "공적 직무에 따른" 것인지에 대해 순회법원들이 분열되어 있다.
 
@@ -160,6 +171,11 @@ lastUpdated: "2026-03-16"
 ### ECHR 교원 권리 판례법
 
 **Vogt v. Germany (Application No. 17851/91, ECtHR 대재판부 1995):** 법원은 독일이 독일공산당(DKP) 당원이라는 이유로 학교 교사를 해고한 것이 ECHR 제10조(표현)와 제11조(결사)를 위반한다고 판시했다. 공무원의 충성을 보장하려는 독일의 정당한 이익을 인정하면서도, 법원은 해당 교사가 교실 내에서 반헌법적 활동에 결코 관여하지 않았다는 점에서 해고가 비례적이지 않다고 판단했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>Vogt v. Germany(1995)에서 정당 활동을 이유로 한 교사 해임을 협약 위반으로 판단한 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Fernandez Martinez v. Spain (Application No. 56030/07, ECtHR 대재판부 2014):** 법원은 사제 독신 선택제를 공개적으로 옹호한 후 가톨릭 종교 교사의 계약이 갱신되지 않은 것이 ECHR 제8조를 위반하지 않는다고 판시하며, 종교 교육 문제에서 국가에 부여된 평가의 여지와 종교 조직의 자율성을 고려했다.
 

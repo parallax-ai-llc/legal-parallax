@@ -4,7 +4,8 @@ name: "隐私权：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "数据保护"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Surveillance_camera_at_Tiananmen_Square%2C_2009.jpg"
+imageCredit: "Andrey Belenko, <a href=\"https://commons.wikimedia.org/wiki/File:Surveillance_camera_at_Tiananmen_Square,_2009.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_privacy"
 lastUpdated: "2026-03-17"
@@ -57,11 +58,21 @@ PIPL（个人信息保护法），2021年11月1日生效，为"个人信息处�
 
 Justice K.S. Puttaswamy (Retd.) v. Union of India ((2017) 10 SCC 1)堪称全球南方司法实践中最具影响力的隐私判决。最高法院九位法官全体一致裁定，隐私权是受宪法保护的基本权利，主要依据宪法第21条（生命权和人身自由权），同时也依据第19条（言论和表达自由权）。该判决推翻了M.P. Sharma v. Satish Chandra (1954)和Kharak Singh v. State of UP (1963)，后两案曾裁定印度宪法不保护隐私权。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Supreme_Court_of_India_-_Central_Wing.jpg" alt="在普塔斯瓦米案（2017年）中确认隐私为基本权利的印度最高法院。" loading="lazy" />
+<figcaption>在普塔斯瓦米案（2017年）中确认隐私为基本权利的印度最高法院。<span class="credit">en:User:MohitSingh, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_-_Central_Wing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 大法官D.Y. Chandrachud的主导意见将隐私阐述为涵盖三个领域：亲密区域（需要最高保护的最内层核心）、私人区域（家庭、婚姻、生育、住所）和公共区域（公共空间中的隐私、信息隐私）。法院确立了国家侵入隐私时必须满足的三重检验标准：合法性（法律规定）、正当目的（适当的国家目标）和比例原则（适当、必要和均衡）。
 
 ### Aadhaar：世界最大的生物识别系统
 
 Aadhaar系统由印度唯一身份识别管理局（UIDAI）管理，该机构依据Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016设立，已注册超过13.9亿人，使其成为世界上最大的生物识别身份系统。每位居民获得一个与生物识别数据（指纹、虹膜扫描和面部照片）及人口统计信息关联的唯一12位标识号。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/AADHAAR_SEVA_KENDRA.jpg/1280px-AADHAAR_SEVA_KENDRA.jpg" alt="Aadhaar服务登记中心（Aadhaar Seva Kendra）。" loading="lazy" />
+<figcaption>Aadhaar服务登记中心（Aadhaar Seva Kendra）。<span class="credit">Suyash.dwivedi, <a href="https://commons.wikimedia.org/wiki/File:AADHAAR_SEVA_KENDRA.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 在Justice K.S. Puttaswamy (Retd.) v. Union of India ((2019) 1 SCC 1)（"Aadhaar判决"）中，五位法官以4:1的多数维持了Aadhaar法案的合宪性。多数意见认为Aadhaar服务于防止补贴和福利分配中流失的正当目的，且其架构包含充分的数据保护保障措施。然而，法院废除了第57条（允许私人实体使用Aadhaar进行身份验证）和第33条第2款（允许在没有司法监督的情况下以国家安全利益为由披露身份信息）。大法官D.Y. Chandrachud的异议认为整个Aadhaar框架违反了比例原则并创造了一个"监控国家"。
 

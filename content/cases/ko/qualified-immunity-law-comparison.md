@@ -4,7 +4,8 @@ name: "제한적 면책: 다국적 법률 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "시민권법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Qualified_immunity"
 lastUpdated: "2026-03-16"
@@ -55,11 +56,21 @@ lastUpdated: "2026-03-16"
 
 **행정소송:** 행정소송법에 따라 개인은 행정법원을 통해 위법한 경찰 행위에 대해 다투어, 행정처분의 취소, 위법 확인 또는 가처분 구제를 구할 수 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Korean_National_Police_Agency_Building02.jpg/1280px-Korean_National_Police_Agency_Building02.jpg" alt="서울 서대문구의 경찰청 본청" loading="lazy" />
+<figcaption>서울의 경찰청 본청. 경찰의 위법행위로 인한 청구는 국가배상법에 따라 국가를 상대로 제기된다.<span class="credit">Gohsuke Takama, <a href="https://commons.wikimedia.org/wiki/File:Korean_National_Police_Agency_Building02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 사법적 해석
 
 대법원은 국가배상법을 비교적 청구인에게 유리한 기준으로 해석해왔다. 대법원 2001다53950 판결(2003년)에서 법원은 국가배상의 "위법성"이 구체적 법률 규정의 위반뿐만 아니라 공무원에게 기대되는 객관적 주의 기준에 반하는 행위도 포괄한다고 판시하였다. 또한 법원은 위자료도 동법에 따라 배상 가능하다고 판시하였다.
 
 대법원 2012다201041 판결(2014년)에서 법원은 보호의무 불이행에 대한 경찰 책임을 다루며, 특정하고 임박한 위협에 대한 인식이 있는 경찰관이 합리적인 보호 조치를 취하지 않은 경우 국가가 책임을 질 수 있다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초구의 대법원 청사" loading="lazy" />
+<figcaption>서울의 대법원 청사. 대법원은 공무원 개인 책임의 요건인 고의·중과실의 기준을 해석한다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 주요 판례
 
@@ -116,6 +127,11 @@ lastUpdated: "2026-03-16"
 - **주 차원 개혁:** 콜로라도 (SB 20-217, 2020), 뉴멕시코 (HB 4, 2021), 뉴욕시 (Intro. 2220, 2021)가 주법상 공무원에 대한 청구에서 제한적 면책을 폐지하거나 제한하는 법률을 제정하였다.
 - **학술적 비판:** 소니아 소토마요르 대법관이 제한적 면책 결정에 반복적으로 반대 의견을 내왔으며, 조앤나 슈워츠와 윌리엄 보드를 포함한 학자들은 이 법리가 역사적 기초가 없으며 책임성을 저해한다고 주장해왔다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/92/Sonia_Sotomayor_portrait.jpg" alt="2009년 소니아 소토마요르 공식 사진" loading="lazy" />
+<figcaption>2009년의 소니아 소토마요르 대법관. 제한적 면책을 인정한 판결에 여러 차례 반대의견을 냈다.<span class="credit">The Official White House Photostream, <a href="https://commons.wikimedia.org/wiki/File:Sonia_Sotomayor_portrait.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 독일
 
 ### 헌법적 체계
@@ -139,6 +155,11 @@ Amtshaftung 청구의 핵심 요소:
 4. **과실(Verschulden):** 공무원이 고의 또는 과실로 행위해야 한다. 객관적 주의 기준이 적용되며 -- 문제는 동일한 직위의 신중한 공무원이라면 달리 행위했을 것인지 여부이다.
 
 5. **보충성(Subsidiarität):** BGB § 839 제1항 제2문에 따라, 공무원이 단지 과실로 행위한 경우, 피해자가 다른 수단(예: 제3자 가해자)으로 배상을 받을 수 있으면 책임이 배제된다. 이 "보충성 조항"은 과실 사안에서 국가 책임을 상당히 제한한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="카를스루에의 독일 연방대법원(Bundesgerichtshof)" loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(Bundesgerichtshof). 민법 제839조와 기본법 제34조에 따른 직무책임 청구를 다루는 최고 민사법원이다.<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 ### 경찰 책임
 
@@ -172,6 +193,11 @@ BGB § 839 제2항은 판사에 대한 특별 면책을 규정한다: "공무원
 
 **Al-Adsani v. United Kingdom, App. No. 35763/97 (2001):** 대재판부는 영국 법원에서 제기된 고문 청구에서 쿠웨이트에 대한 주권면제의 부여가 제6조 제1항을 위반하지 않는다고 판시하였으며, 국가면제는 국제법 준수라는 정당한 목적을 추구하며 비례적이라고 하였다. 그러나 9:8의 근소한 다수와 강력한 반대 의견은 기본권과 관련된 면책 사안에 대한 법원의 진화하는 접근법을 시사하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소. 제6조(법원 접근권)와 제13조(실효적 구제)에 비추어 면책 규정을 심사한다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 국가의 조사 의무 (제2조 및 제3조)
 
 유럽인권재판소는 국가 요원에 의한 사망 및 심각한 상해에 대해 효과적인 조사를 수행할 것을 국가에 요구하는 강력한 절차적 의무를 확립하였다:
@@ -189,6 +215,11 @@ BGB § 839 제2항은 판사에 대한 특별 면책을 규정한다: "공무원
 **Giuliani and Gaggio v. Italy, App. No. 23458/02 (2011):** 대재판부는 경찰 작전을 규율하는 국내법과 규정이 무력 사용에 관한 명확한 지침, 효과적 훈련 및 사후 책임 메커니즘을 포함하여 생명의 자의적 박탈에 대한 적절한 보호를 제공해야 한다고 확립하였다.
 
 **Cestaro v. Italy, App. No. 6884/11 (2015):** 법원은 2001년 제노바 G8 정상회의 중 디아즈 학교에서의 잔인한 경찰 공격이 제3조에 따른 고문에 해당하며, 당시 이탈리아법에 고문에 관한 특정 범죄가 부재한 것을 포함하여 책임자를 처벌하기 위한 적절한 법적 메커니즘이 없다는 이탈리아의 실패가 체계적 위반을 구성한다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="유럽인권재판소 법정" loading="lazy" />
+<figcaption>유럽인권재판소 법정. Makaratzis v. Greece 등 경찰의 무력 사용에 관한 사건이 이곳에서 심리된다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU 공무원 책임 체계
 

@@ -4,7 +4,8 @@ name: "Domainnamen-Streitigkeiten: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Technologierecht", "Geistiges Eigentum", "Internet-Governance"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/WIPO_Headquarters_in_Autumn.jpg/1280px-WIPO_Headquarters_in_Autumn.jpg"
+imageCredit: "Emmanuel Berrod, <a href=\"https://commons.wikimedia.org/wiki/File:WIPO_Headquarters_in_Autumn.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Domain_name_dispute"
 lastUpdated: "2026-03-11"
@@ -111,9 +112,19 @@ Deutschland behandelt Domainnamen-Streitigkeiten durch eine Kombination aus Mark
 
 **ambiente.de (BGH, Urteil vom 19. Mai 2005, I ZR 269/02):** Der BGH befasste sich mit dem Konflikt zwischen einem Gattungsbegriff als Domainname und einer Marke für denselben Begriff und entschied, dass generische Domains Marken nicht inhärent verletzen, soweit die Domain für ihre generische Bedeutung verwendet wird.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Der Bundesgerichtshof, dessen shell.de-Urteil (2001) die Regeln für Domainkonflikte um Namen prägte" loading="lazy" />
+<figcaption>Der Bundesgerichtshof, dessen shell.de-Urteil (2001) die Regeln für Domainkonflikte um Namen prägte<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### DENIC und .de-Domains
 
 Die DENIC eG, die Registrierungsstelle für die länderspezifische Top-Level-Domain .de, betreibt ein Streitbeilegungsverfahren über ihre Allgemeinen Geschäftsbedingungen. Anders als die UDRP der ICANN ist das Verfahren der DENIC kein vollwertiges Verwaltungsverfahren; vielmehr setzt die DENIC einen Domainnamen aufgrund einer gerichtlichen Anordnung aus. Streitigkeiten über .de-Domains werden daher überwiegend vor deutschen Gerichten ausgetragen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Denic_Frankfurt.jpg/1280px-Denic_Frankfurt.jpg" alt="Die DENIC eG, Registrierungsstelle für .de-Domains, in Frankfurt am Main" loading="lazy" />
+<figcaption>Die DENIC eG, Registrierungsstelle für .de-Domains, in Frankfurt am Main<span class="credit">Joho345, <a href="https://commons.wikimedia.org/wiki/File:Denic_Frankfurt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## EMRK & EU
 
@@ -132,6 +143,11 @@ Die UDRP, am 26. August 1999 von der ICANN angenommen und am 1. Dezember 1999 in
 
 **Statistiken:** Bis 2025 wurden allein bei der WIPO über 65.000 UDRP-Verfahren mit über 120.000 Domainnamen eingeleitet. Beschwerdeführer obsiegen in etwa 85 Prozent der entschiedenen Fälle.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/ICANN_Headquarters.jpg/1280px-ICANN_Headquarters.jpg" alt="Der ICANN-Hauptsitz in Los Angeles; ICANN verabschiedete 1999 die Uniform Domain-Name Dispute-Resolution Policy" loading="lazy" />
+<figcaption>Der ICANN-Hauptsitz in Los Angeles; ICANN verabschiedete 1999 die Uniform Domain-Name Dispute-Resolution Policy<span class="credit">Coolcaesar, <a href="https://commons.wikimedia.org/wiki/File:ICANN_Headquarters.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### WIPO Second Internet Domain Name Process
 
 Der Second WIPO Internet Domain Name Process (2001) untersuchte Domainnamen-Themen jenseits des Markenrechts, einschließlich Personennamen, geographischer Angaben, internationaler Freinamen (INNs) für pharmazeutische Substanzen und Namen internationaler Organisationen. Obwohl seine Empfehlungen von der ICANN nicht vollständig umgesetzt wurden, haben sie die ccTLD-Streitbeilegungspolitik und nationale Gesetzgebung beeinflusst.
@@ -139,6 +155,11 @@ Der Second WIPO Internet Domain Name Process (2001) untersuchte Domainnamen-Them
 ### EU-Markenverordnung und Domainnamen
 
 Die Unionsmarkenverordnung (Verordnung (EU) 2017/1001) gewährt Inhabern von EU-Marken in allen Mitgliedstaaten durchsetzbare Rechte, auch gegen Domainregistrierungen. Die Top-Level-Domain .eu, verwaltet durch EURID gemäß Verordnung (EU) 2019/517, verfügt über ein eigenes alternatives Streitbeilegungsverfahren auf Grundlage des UDRP-Modells, das vom Czech Arbitration Court verwaltet wird.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg" alt="Der Gerichtshof der Europäischen Union in Luxemburg" loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Europäischer Gerichtshof für Menschenrechte
 

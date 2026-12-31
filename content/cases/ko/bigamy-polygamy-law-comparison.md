@@ -4,7 +4,8 @@ name: "중혼 및 일부다처: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "가족법", "종교의 자유"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Group_of_polygamists_in_the_Utah_Penitentiary_LCCN2002709525.jpg/1280px-Group_of_polygamists_in_the_Utah_Penitentiary_LCCN2002709525.jpg"
+imageCredit: "Library of Congress, <a href=\"https://commons.wikimedia.org/wiki/File:Group_of_polygamists_in_the_Utah_Penitentiary_LCCN2002709525.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bigamy"
 lastUpdated: "2026-03-11"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-11"
 
 **헌법재판소 결정 2009헌바17(2015년 2월 26일):** 7대 2의 획기적 결정으로, 헌법재판소는 제241조에 따른 간통의 범죄화(간통죄)가 성적 자기결정권과 사생활의 권리를 침해한다고 판시하여 위헌으로 결정하였다. 재판소는 특히 성평등과 사회적 태도의 변화를 감안하여 형사 처벌이 현대 사회에서 혼인의 정조를 보호하기 위한 비례적 수단이 아니라고 판단하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="서울 재동의 헌법재판소 청사" loading="lazy" />
+<figcaption>서울 종로구의 헌법재판소. 법률이 헌법에 맞는지를 심판한다.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **중혼에 대한 영향:** 재판소의 결정은 중혼 금지를 명시적으로 유지하면서, 일부일처 혼인 제도를 보호하려는 국가의 이익(형사 제재를 정당화함)과 혼인 내 성적 정조를 강제하려는 국가의 이익(정당화하지 못함) 사이를 구별하였다.
 
 ### 역사적 맥락
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-11"
 50개 주 모두 중혼을 범죄화하지만, 처벌과 집행은 크게 다르다:
 
 **Reynolds v. United States, 98 U.S. 145 (1878):** 대법원의 기초적 일부다처 판결은 예수 그리스도 후기 성도 교회의 회원인 George Reynolds의 종교행사의 자유 조항에 대한 도전에 대해 1862년 연방 중혼금지법(Morrill Act)을 합헌으로 판단하였다. Waite 대법원장의 판결문은 "신념-행위" 구별을 확립하였다: "법은 행위의 규율을 위해 만들어진 것이며, 단순한 종교적 신념과 의견에 간섭할 수는 없지만, 관행에는 간섭할 수 있다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/38/George_Reynolds_%28LDS%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" alt="조지 레이놀즈의 초상" loading="lazy" />
+<figcaption>브리검 영의 비서였던 조지 레이놀즈. 연방대법원은 Reynolds v. United States(1878)에서 종교의 자유 항변을 배척하고 그의 중혼 유죄를 확정했다.<span class="credit">Young Men's Mutual Improvement Association, <a href="https://commons.wikimedia.org/wiki/File:George_Reynolds_(LDS).JPG">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 현대적 발전
 
@@ -127,6 +138,11 @@ lastUpdated: "2026-03-11"
 ### 유럽인권재판소
 
 **제12조 -- 혼인할 권리:** "혼인 적령의 남녀는 이 권리의 행사를 규율하는 국내법에 따라 혼인하고 가정을 이룰 권리를 가진다." "국내법에 따라"라는 문구는 국가에 혼인을 정의하는 데 있어 넓은 재량의 여지를 부여한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권 건물.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Bibi v. United Kingdom (Application No. 19628/92, 유럽인권위원회 1992년 6월 29일 결정):** 유럽인권위원회는 일부다처 금지가 제12조 또는 제8조를 위반하지 않는다고 판시하였으며, 국내법이 이를 금지하는 경우 혼인할 권리에 일부다처 혼인을 체결할 권리는 포함되지 않는다고 하였다.
 

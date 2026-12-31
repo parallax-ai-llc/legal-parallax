@@ -4,7 +4,8 @@ name: "소년사법: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "청소년법", "인권"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Cook_County_Juvenile_Detention_Facility_and_Court.jpg/1280px-Cook_County_Juvenile_Detention_Facility_and_Court.jpg"
+imageCredit: "Zol87 from Chicago, Illinois, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Cook_County_Juvenile_Detention_Facility_and_Court.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Juvenile_delinquency"
 lastUpdated: "2026-03-11"
@@ -120,6 +121,11 @@ lastUpdated: "2026-03-11"
 
 **Montgomery v. Louisiana, 577 U.S. 190 (2016):** 법원은 소년에 대한 의무적 LWOP에 관한 Miller의 금지가 소급적으로 적용되어, 주가 소년 시절 저지른 범죄로 의무적 LWOP를 선고받은 모든 수형자에게 새로운 양형 심리를 제공하도록 요구한다고 판시하였다. 법원은 Miller가 양형자에게 청소년기 관련 감경 사유를 고려하도록 요구하며, LWOP는 범죄가 "일시적 미성숙"이 아닌 "불가역적 부패"를 반영하는 드문 소년범죄자에게만 유보되어야 한다고 명확히 하였다.[^9]
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Warren_Court_%281967_-_1969%29.jpg/1280px-Warren_Court_%281967_-_1969%29.jpg" alt="워런 법원 시기 미국 연방대법관 단체 사진(1967~1969)" loading="lazy" />
+<figcaption>워런 법원. Kent v. United States(1966)와 In re Gault(1967)에서 소년에게도 적법절차 보장을 확대했다.<span class="credit">Supreme Court Official Photo, <a href="https://commons.wikimedia.org/wiki/File:Warren_Court_(1967_-_1969).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 양형 체계
 
 | 범죄 유형 | 소년법원 | 성인법원 (이송된 소년) |
@@ -207,6 +213,11 @@ JGG는 최소개입 원칙(Subsidiaritat)에 따라 적용되는 3개 범주의 
 
 **제8조 (사생활에 대한 존중권):** 법원은 소년범죄자에 관한 식별정보의 공개가 제8조상의 권리를 침해할 수 있음을 인정하였다. 제6조 제1항 자체도 소년의 이익에 필요한 경우 절차에서 일반 공중의 배제를 허용한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 인권궁" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소. 소년사건 절차에 협약 제3·5·6·8조를 적용한다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### EU 지침 2016/800
 
 2016년 5월 11일자 유럽의회 및 이사회 지침(EU) 2016/800은 형사절차에서 피의자 또는 피고인인 아동에 대한 절차적 보호장치에 관하여 EU 회원국 전역에 최저 기준을 확립한다:
@@ -242,6 +253,11 @@ ECHR 체계는 형사책임 최저연령을 규정하지 않으나, 유엔 기�
 ### 형사책임 연령
 
 네 관할권은 적절한 MACR에 관한 국제적 합의의 부재를 반영한다. 한국과 독일은 모두 CRC의 권고에 부합하는 14세를 기준으로 설정하고 있다. 미국은 통일된 연방 MACR이 없으며, 일부 주는 최저연령을 전혀 설정하지 않는 반면, ECHR 체계는 국가적 결정에 맡기면서도 더 높은 기준을 장려한다. 한국에서의 MACR 인하 추세는 CRC 일반논평 제24호(2019)에 반영된 국제적 합의와 긴장 관계에 있으며, 이 논평은 국가에게 MACR을 14세 미만으로 낮추지 말 것을 명시적으로 권고한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Palais_Wilson_May_2023.jpg/1280px-Palais_Wilson_May_2023.jpg" alt="제네바의 윌슨 궁" loading="lazy" />
+<figcaption>제네바의 윌슨 궁. 유엔 아동권리위원회가 이곳에서 회의를 열며 형사책임 최저연령을 14세 이상으로 정하도록 권고한다.<span class="credit">Nick-D, <a href="https://commons.wikimedia.org/wiki/File:Palais_Wilson_May_2023.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 갱생 대 처벌
 

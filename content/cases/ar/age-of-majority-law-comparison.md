@@ -4,7 +4,8 @@ name: "سن الرشد: تحليل قانوني مقارن عبر الولايا
 date: "2026-03-11"
 nationality: "مقارن"
 occupation: ["القانون الدستوري", "الحقوق المدنية", "قانون الشباب"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Korean_ballots_box.jpg/1280px-Korean_ballots_box.jpg"
+imageCredit: "revi, <a href=\"https://commons.wikimedia.org/wiki/File:Korean_ballots_box.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/kr/deed.en\">CC BY 2.0 kr</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Age_of_majority"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ lastUpdated: "2026-03-11"
 
 لا تمتلك الولايات المتحدة سن رشد موحداً واحداً. يُرسي التعديل السادس والعشرون للدستور، المُصادق عليه في 1 يوليو 1971، أنه لا يجوز حرمان المواطنين الذين يبلغون 18 سنة أو أكثر من حق التصويت.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Notes_Related_to_Certification_of_the_26th_Amendment_to_the_U.S._Constitution_-_DPLA_-_14f12088e06a08180ab0a12ce01052c7_%28page_1%29.jpg/1280px-Notes_Related_to_Certification_of_the_26th_Amendment_to_the_U.S._Constitution_-_DPLA_-_14f12088e06a08180ab0a12ce01052c7_%28page_1%29.jpg" alt="ملاحظات الأرشيف الوطني حول التصديق على التعديل السادس والعشرين (1971) الذي خفّض سن التصويت في الولايات المتحدة إلى 18 عامًا." loading="lazy" />
+<figcaption>ملاحظات الأرشيف الوطني حول التصديق على التعديل السادس والعشرين (1971) الذي خفّض سن التصويت في الولايات المتحدة إلى 18 عامًا.<span class="credit">Office of the President (U.S. National Archives), <a href="https://commons.wikimedia.org/wiki/File:Notes_Related_to_Certification_of_the_26th_Amendment_to_the_U.S._Constitution_-_DPLA_-_14f12088e06a08180ab0a12ce01052c7_(page_1).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **تباين الولايات:** تحدد معظم الولايات سن الرشد العام عند 18، لكن ألاباما ونبراسكا تحددانه عند 19، وميسيسيبي عند 21.
 
 ### العتبات العمرية حسب المجال
@@ -77,6 +83,11 @@ lastUpdated: "2026-03-11"
 ### الإطار القانوني
 
 يُحدد سن الرشد (Volljährigkeit) في ألمانيا عند 18 بموجب المادة 2 من BGB. خُفض هذا الحد من 21 إلى 18 بموجب قانون إعادة تنظيم سن الرشد، النافذ في 1 يناير 1975.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="قاعة الجلسات العامة للبوندستاغ الألماني في مبنى الرايخستاغ." loading="lazy" />
+<figcaption>قاعة الجلسات العامة للبوندستاغ الألماني في مبنى الرايخستاغ.<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### نظام الأهلية المتدرج
 
@@ -101,6 +112,11 @@ lastUpdated: "2026-03-11"
 ### اتفاقية الأمم المتحدة لحقوق الطفل
 
 تُعرّف الاتفاقية الطفل بأنه "كل إنسان دون سن الثامنة عشرة ما لم يُحدد قانون الدولة المعنية سن الرشد قبل ذلك" (المادة 1).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="قاعة جلسات المحكمة الأوروبية لحقوق الإنسان في ستراسبورغ." loading="lazy" />
+<figcaption>قاعة جلسات المحكمة الأوروبية لحقوق الإنسان في ستراسبورغ.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### التباين عبر الدول الأعضاء في الاتحاد الأوروبي
 

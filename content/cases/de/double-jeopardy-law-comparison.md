@@ -4,7 +4,8 @@ name: "Doppelte Strafverfolgung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Strafprozessrecht", "Verfassungsrecht", "Menschenrechte"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_3.jpg/1280px-Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_3.jpg"
+imageCredit: "Killarnee, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_3.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Double_jeopardy"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ Ein Fall wird erst dann als "abgeschlossen" angesehen -- was den Schutz der dopp
 
 - **Verfassungsgerichtsentscheidung 94Hun-Ka12 (1994):** Bestätigte, dass die Doppelverfolgungsklausel in Artikel 13(1) erst nach Rechtskraft eines Urteils gilt und dass Berufungsverfahren eine Fortsetzung des ursprünglichen Verfahrens darstellen, nicht eine neue Anklage.
 - **Entscheidung des Obersten Gerichtshofs 2009Do14407 (2010):** Klarstellte, dass eine Wiederaufnahme (jaesim) nach einer rechtskräftigen Verurteilung aufgrund neu entdeckter Beweise zugunsten des Angeklagten nicht gegen *ne bis in idem* verstößt, da sie zum Vorteil des Angeklagten wirkt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="Das Verfassungsgericht der Republik Korea in Jongno-gu, Seoul" loading="lazy" />
+<figcaption>Das Verfassungsgericht der Republik Korea in Jongno-gu, Seoul<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## Vereinigte Staaten
 
@@ -117,6 +123,11 @@ In **Denezpi v. United States, 596 U.S. 591 (2022)** erweiterte das Gericht die 
 | *Gamble v. United States* | 2019 | Bekräftigt Doktrin der dualen Souveränität (7-2) |
 | *Denezpi v. United States* | 2022 | Erweitert duale Souveränität auf Stammesgerichtsverfahren |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Der U.S. Supreme Court, der in Gamble v. United States (2019) die Lehre der getrennten Souveräne bestätigte" loading="lazy" />
+<figcaption>Der U.S. Supreme Court, der in Gamble v. United States (2019) die Lehre der getrennten Souveräne bestätigte<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## Deutschland
 
 ### Rechtsrahmen
@@ -144,6 +155,11 @@ Das Gericht entschied:
 - Die Bestimmung verstieß sowohl gegen das Verbot der doppelten Strafverfolgung als auch gegen das Rückwirkungsverbot
 
 Diese Entscheidung bekräftigte, dass der deutsche *ne bis in idem*-Schutz zu den absolutesten der Welt gehört und keine Ausnahmen selbst für die schwersten Delikte zulässt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Das Bundesverfassungsgericht, das 2023 die Wiederaufnahme nach Freispruch wegen Mordes für verfassungswidrig erklärte" loading="lazy" />
+<figcaption>Das Bundesverfassungsgericht, das 2023 die Wiederaufnahme nach Freispruch wegen Mordes für verfassungswidrig erklärte<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Wiederaufnahme von Verfahren
 
@@ -208,6 +224,11 @@ Diese Entscheidung qualifizierte den Zolotukhin-Standard erheblich, indem sie pa
 
 Die Große Kammer klärte die Bedeutung der "endgültigen" Entscheidung und entschied, dass eine Entscheidung endgültig wird, wenn sie unwiderruflich ist, was bedeutet, dass keine weiteren ordentlichen Rechtsmittel verfügbar sind.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### EU-Charta der Grundrechte: Artikel 50
 
 **Artikel 50** der EU-Charta bestimmt:
@@ -225,6 +246,11 @@ Der Gerichtshof der Europäischen Union (EuGH) hat seine eigene Rechtsprechung z
 
 - **Menci (C-524/15, 2018):** Parallele Straf- und Verwaltungssteuerverfahren innerhalb desselben Mitgliedstaats können mit Artikel 50 der Charta vereinbar sein, wenn die Beschränkung des Rechts verhältnismäßig ist und tatsächlich komplementäre Ziele widerspiegelt.
 - **Spasic (C-129/14, 2014):** Die Vollstreckungsbedingung in Artikel 54 SDÜ (die verlangt, dass die Strafe vollstreckt wurde oder gerade vollstreckt wird) ist mit Artikel 50 der Charta vereinbar.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="Der Gerichtshof der Europäischen Union in Luxemburg" loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg<span class="credit">Cédric Puisney from Brussels, Belgium, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

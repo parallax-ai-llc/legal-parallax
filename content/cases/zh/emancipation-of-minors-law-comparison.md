@@ -4,7 +4,8 @@ name: "未成年人解除亲权：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["家庭法", "青少年法", "公民权利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg/1280px-B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg"
+imageCredit: "unknown graphic artist, <a href=\"https://commons.wikimedia.org/wiki/File:B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emancipation_of_minors"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-11"
 ### 宪法层面
 
 宪法法院在多项裁决中审议了未成年人权利的范围，包括关于投票年龄（2017헌마1264）和教育权利的裁决。虽然不直接涉及解除亲权，但这些裁决反映了对未成年人宪法主体性和自主决策能力的不断发展的认识。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="位于首尔斋洞的韩国宪法法院大楼。" loading="lazy" />
+<figcaption>位于首尔斋洞的韩国宪法法院大楼。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## 美国
 
@@ -174,6 +180,11 @@ lastUpdated: "2026-03-11"
 
 **第5条（发展能力）：** 缔约国应尊重父母的责任、权利和义务，按照儿童各项能力的发展，为儿童行使公约所确认的权利提供适当的指导和引导。这一原则支持渐进式自主权而非二元化的解除亲权。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Stamp_of_Kazakhstan_-_25_years_of_signing_the_Convention_of_the_Rights_of_the_Child_%282019%29.png" alt="纪念哈萨克斯坦签署《联合国儿童权利公约》25周年的邮票(2019年)。" loading="lazy" />
+<figcaption>纪念哈萨克斯坦签署《联合国儿童权利公约》25周年的邮票(2019年)。<span class="credit">Kazakh Post, <a href="https://commons.wikimedia.org/wiki/File:Stamp_of_Kazakhstan_-_25_years_of_signing_the_Convention_of_the_Rights_of_the_Child_(2019).png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **第12条（表达意见权）：** 能够形成自己意见的儿童有权在所有影响其本人的事项中自由表达这些意见，其意见应根据儿童的年龄和成熟程度给予适当重视。
 
 **第32条（经济剥削）：** 缔约国承认儿童有权受到保护，免遭经济剥削和从事任何可能有害的工作，并确定最低就业年龄。
@@ -181,6 +192,11 @@ lastUpdated: "2026-03-11"
 ### 《欧洲人权公约》第8条
 
 欧洲人权法院在多种情境中处理了未成年人的自主权问题：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权大楼。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Gillick v. West Norfolk and Wisbech Area Health Authority [1986] AC 112：** 虽然是英国案件而非欧洲人权法院案件，但Gillick行为能力原则（即具有充分理解力和智力的未成年人可以在未经父母同意的情况下同意医疗）已影响了欧洲人权法院的法理，并在欧洲委员会成员国中得到广泛认可。
 

@@ -4,7 +4,8 @@ name: "銀行規制：多法域間法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["銀行法", "金融規制", "行政法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg/1280px-Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg"
+imageCredit: "AgnosticPreachersKid, <a href=\"https://commons.wikimedia.org/wiki/File:Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bank_regulation"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 
 韓国の銀行規制枠組みは1997年のアジア通貨危機後に包括的に再構築された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/36/Bank_of_Korea_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" alt="ソウルの韓国銀行本店" loading="lazy" />
+<figcaption>ソウルの韓国銀行。韓国の銀行監督は金融委員会・金融監督院と分担されている。<span class="credit">Otraff, <a href="https://commons.wikimedia.org/wiki/File:Bank_of_Korea_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **銀行法：** 第8条はFSCの認可を銀行設立の要件とし、全国銀行に最低自己資本1,000億ウォン、地方銀行に250億ウォンを要求する。第15条は所有制限を課し、単一株主がFSCの承認なしに全国銀行の議決権株式の10％超を保有することを禁止する。
 
 ### 最近の発展
@@ -53,6 +59,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツの銀行セクターは3つの柱から成る独自の構造を有する：民間商業銀行、公的セクター銀行（貯蓄銀行と州銀行）、協同組合銀行。2014年以降、重要なドイツの銀行はSSMに基づきECBが直接監督している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Bafin_Frankfurt.jpg/1280px-Bafin_Frankfurt.jpg" alt="フランクフルトの連邦金融監督庁（BaFin）" loading="lazy" />
+<figcaption>フランクフルトの連邦金融監督庁（BaFin）。銀行法（KWG）に基づきブンデスバンクと共に銀行を監督する。<span class="credit">Asdrubal, <a href="https://commons.wikimedia.org/wiki/File:Bafin_Frankfurt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### ECHR判例法
 

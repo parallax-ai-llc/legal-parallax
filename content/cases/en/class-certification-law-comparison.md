@@ -4,7 +4,8 @@ name: "Class Certification: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Civil Procedure", "Consumer Protection", "Corporate Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Wolfsburg_Volkswagen_Plant.jpg/1280px-Wolfsburg_Volkswagen_Plant.jpg"
+imageCredit: "Jorge Franganillo, <a href=\"https://commons.wikimedia.org/wiki/File:Wolfsburg_Volkswagen_Plant.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Class_action"
 lastUpdated: "2026-03-11"
@@ -45,6 +46,11 @@ South Korea has adopted a limited, sector-specific approach to class actions rat
 
 **Seoul Central District Court Decision 2009Gahap116019 (2012) -- Samsung Securities Case:** One of the first significant securities class actions in Korea, involving allegations of false disclosure in Samsung C&T Corporation's financial statements. The court granted class action permission, establishing important precedent on the adequacy of representation and commonality requirements.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="Korea Exchange building in Busan" loading="lazy" />
+<figcaption>Certification under the Securities-Related Class Action Act, as in the Samsung Securities case (2012), is limited to securities claims such as those involving shares traded on the Korea Exchange.<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Supreme Court Decision 2015Da248342 (2018):** The Supreme Court clarified that the "superiority" requirement for class action permission requires comparison with alternative dispute resolution mechanisms and individual litigation, and that class actions are appropriate where individual claims are small relative to litigation costs, making individual actions economically impractical.
 
 ### Statistics
@@ -71,6 +77,11 @@ The United States has the most expansive and well-developed class action system 
 ### Key Supreme Court Decisions
 
 **Wal-Mart Stores, Inc. v. Dukes, 564 U.S. 338 (2011):** The Supreme Court decertified the largest employment discrimination class in history (1.5 million female employees), holding that commonality under Rule 23(a)(2) requires proof that the class members' claims "depend upon a common contention" that is "capable of classwide resolution" -- meaning "determination of its truth or falsity will resolve an issue that is central to the validity of each one of the claims in one stroke."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court building in Washington, D.C." loading="lazy" />
+<figcaption>In Wal-Mart Stores, Inc. v. Dukes (2011), the Supreme Court decertified the largest employment discrimination class in history and tightened the commonality requirement of Rule 23.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Comcast Corp. v. Behrend, 569 U.S. 27 (2013):** The Court held that at the class certification stage, plaintiffs must demonstrate that damages are capable of measurement on a classwide basis consistent with the theory of liability. The decision heightened the certification requirement for damages class actions.
 
@@ -111,6 +122,11 @@ Germany has historically resisted American-style class actions, viewing them as 
 
 The first and most significant Musterfeststellungsklage was filed by the Federation of German Consumer Organisations (Verbraucherzentrale Bundesverband, vzbv) against Volkswagen AG on November 1, 2018. Approximately 470,000 vehicle owners registered their claims. The case settled on February 28, 2020, with Volkswagen agreeing to pay a total of EUR 830 million, providing individual payments ranging from EUR 1,350 to EUR 6,257 depending on the vehicle model and age.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/OLG_Braunschweig.jpg/1280px-OLG_Braunschweig.jpg" alt="Higher Regional Court of Braunschweig" loading="lazy" />
+<figcaption>The vzbv model declaratory action against Volkswagen, with some 470,000 registered owners, was heard by the Higher Regional Court of Braunschweig and settled in February 2020.<span class="credit">User:Alkibiades, <a href="https://commons.wikimedia.org/wiki/File:OLG_Braunschweig.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### EU Representative Actions Directive Implementation
 
 Germany transposed Directive (EU) 2020/1828 through the Verbraucherrechtedurchsetzungsgesetz (Consumer Rights Enforcement Act), effective October 13, 2023. This Act introduced the Abhilfeklage (redress action), allowing qualified entities to seek not only declaratory relief but also direct damages, payment, and other redress on behalf of consumers. The Abhilfeklage represents a significant expansion beyond the Musterfeststellungsklage by enabling direct monetary recovery.
@@ -120,6 +136,11 @@ Germany transposed Directive (EU) 2020/1828 through the Verbraucherrechtedurchse
 ### EU Representative Actions Directive (EU) 2020/1828
 
 Adopted on November 25, 2020, the Directive requires all member states to establish representative action mechanisms for consumer protection:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Berlaymont building in Brussels, headquarters of the European Commission" loading="lazy" />
+<figcaption>The Representative Actions Directive, proposed by the European Commission, requires member states to designate qualified entities to bring collective consumer claims.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Article 3 (Qualified Entities):** Member states must designate qualified entities (consumer organizations, public bodies, or ad hoc entities) that may bring representative actions. Entities must demonstrate independence from third-party funding sources, have a legitimate interest in protecting consumer interests, and be nonprofit in character.
 

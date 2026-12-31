@@ -4,7 +4,8 @@ name: "替代责任：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["侵权法", "劳动法", "公司责任"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/The_Earl_Warren_Building_and_Courthouse.jpg/1280px-The_Earl_Warren_Building_and_Courthouse.jpg"
+imageCredit: "Marincyclist, <a href=\"https://commons.wikimedia.org/wiki/File:The_Earl_Warren_Building_and_Courthouse.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vicarious_liability"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的替代责任制度在《民法》（민법）第756条中编纂，该条规定："雇用他人执行某项任务的人对雇员在执行该任务中给第三方造成的损害承担赔偿责任"（타인을 사용하여 어느 사무에 종사하게 한 자는 피용자가 그 사무집행에 관하여 제3자에게 가한 손해를 배상할 책임이 있다）。雇主可通过证明在选择和监督雇员方面行使了应有注意，或证明即使行使应有注意损害也会发生，来逃避责任。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="首尔的韩国大法院大楼" loading="lazy" />
+<figcaption>韩国大法院,其判例使《民法》第756条规定的雇主免责抗辩几乎无法成立。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 实际严格责任
 
@@ -77,6 +83,11 @@ lastUpdated: "2026-03-11"
 
 由于《民法典》第831条的免责抗辩，德国的替代责任框架明显比韩国和美国的框架更具限制性，这导致了广泛的司法填补。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/BGH_-_Palais_1.JPG/1280px-BGH_-_Palais_1.JPG" alt="位于卡尔斯鲁厄的德国联邦最高法院(BGH)" loading="lazy" />
+<figcaption>卡尔斯鲁厄的联邦最高法院,发展出组织过失理论以弥补《德国民法典》第831条的漏洞。<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_1.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 《民法典》第831条——推定过错
 
 第831(1)条规定："任命他人执行任务的人，对他人在执行任务时非法给第三方造成的损害承担赔偿责任"（Wer einen anderen zu einer Verrichtung bestellt, ist zum Ersatz des Schadens verpflichtet, den der andere in Ausführung der Verrichtung einem Dritten widerrechtlich zufügt）。然而，第二句提供了免责抗辩：如果委托人证明其在选择和（如适用）监督雇员方面行使了应有注意，或损害即使行使应有注意也会发生，则排除责任。
@@ -109,6 +120,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院
 
 欧洲人权法院发展了关于国家替代责任的广泛判例，根据积极义务原则使各国对其代理人的行为承担责任。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的主审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **McCann and Others v. United Kingdom（申请编号18984/91，1995年9月27日大法庭判决）：** 法院根据第2条认定英国对SAS士兵在直布罗陀杀害三名IRA成员负责，确立了国家对其安全代理人使用致命武力承担替代责任。
 

@@ -4,7 +4,8 @@ name: "의료권: 관할권 간 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["헌법", "보건법", "사회권"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Obama_signs_health_care-20100323.jpg"
+imageCredit: "Pete Souza, <a href=\"https://commons.wikimedia.org/wiki/File:Obama_signs_health_care-20100323.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_health"
 lastUpdated: "2026-03-11"
@@ -103,6 +104,11 @@ lastUpdated: "2026-03-11"
 
 **의무 보장:** 2009년 이후 모든 거주자는 건강보험에 가입해야 한다. 연간 소득 기준(Versicherungspflichtgrenze, 2024년 기준 69,300유로) 이하의 근로자는 의무적으로 GKV에 등록된다. 이를 초과하는 소득자는 민간건강보험(PKV)을 선택할 수 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/2016_Charite_Hospital.jpg" alt="베를린의 샤리테 병원." loading="lazy" />
+<figcaption>베를린의 샤리테 병원.<span class="credit">INTERRAILS, <a href="https://commons.wikimedia.org/wiki/File:2016_Charite_Hospital.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **보험조합 (Krankenkassen):** 2024년 기준 약 96개의 건강보험조합이 가입자를 두고 경쟁한다. 모든 조합은 연방공동위원회(Gemeinsamer Bundesausschuss, G-BA)가 정한 표준 급여 패키지를 제공해야 한다. 가입자는 자유롭게 조합을 선택하고 변경할 수 있다.
 
 **보험료:** 총 보험료율은 총급여의 14.6%이며, 사용자와 근로자가 균등 분담한다(각 7.3%). 조합은 추가 보험료(Zusatzbeitrag)를 부과할 수 있으며, 2024년 기준 평균 약 1.7%이다.
@@ -119,6 +125,11 @@ lastUpdated: "2026-03-11"
 
 **최소생존권 (BVerfGE 125, 175, 2010):** 주로 복지급여를 다루었으나, Hartz IV 결정은 국가가 의료를 포함한 최소 생활수준(Existenzminimum)을 보장해야 하며 이 보장이 사법적으로 집행 가능하다고 확립하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="카를스루에의 연방헌법재판소." loading="lazy" />
+<figcaption>카를스루에의 연방헌법재판소.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **니콜라우스 결정 (BVerfGE 115, 25, 2005):** 재판소는 생명을 위협하거나 통상적으로 치명적인 질환에 대해 피보험자가 치료 성공의 완전히 희박하지 않은 가능성을 주장하는 경우, 해당 치료가 표준 급여 목록에 아직 포함되지 않았더라도 GKV가 보장을 거부할 수 없다고 판시하였다.
 
 ## ECHR 및 EU
@@ -128,6 +139,11 @@ lastUpdated: "2026-03-11"
 ECHR에는 명시적인 의료권이 포함되어 있지 않으나, 재판소는 제2조와 제3조에서 의료 의무를 도출하여 왔다:
 
 **Lopes de Sousa Fernandes v. Portugal (Application No. 56080/13, 대재판부, 2017):** 대재판부는 제2조에 따른 의료과실 사건의 체계를 명확히 하여, 개별 의료과실 사건(제2조가 적용되려면 체계적 실패 또는 치료 거부가 필요)과 병원 서비스의 체계적 또는 구조적 기능장애를 수반하는 사건을 구분하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소." loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Paposhvili v. Belgium (Application No. 41738/10, 대재판부, 2016):** 대재판부는 중증 질환자의 추방에 대한 제3조 보호 기준을 낮추어, 해당자가 수용국에서 적절한 치료 부재로 인해 건강의 심각하고 급속하며 돌이킬 수 없는 악화에 노출될 실질적 위험이 있는 경우 -- 그로 인해 극심한 고통이나 기대수명의 상당한 단축이 초래되는 경우 -- 추방이 제3조를 위반할 수 있다고 판시하였다.
 

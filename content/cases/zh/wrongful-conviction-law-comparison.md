@@ -4,7 +4,8 @@ name: "错误定罪赔偿：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["侵权法", "刑事司法", "人权"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Overview_of_the_Old_Seodaemun_Prison_%28%EA%B5%AC%EC%84%9C%EB%8C%80%EB%AC%B8%ED%98%95%EB%AC%B4%EC%86%8C%29.jpg/1280px-Overview_of_the_Old_Seodaemun_Prison_%28%EA%B5%AC%EC%84%9C%EB%8C%80%EB%AC%B8%ED%98%95%EB%AC%B4%EC%86%8C%29.jpg"
+imageCredit: "Noh Mun Duek, <a href=\"https://commons.wikimedia.org/wiki/File:Overview_of_the_Old_Seodaemun_Prison_(%EA%B5%AC%EC%84%9C%EB%8C%80%EB%AC%B8%ED%98%95%EB%AC%B4%EC%86%8C).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wrongful_conviction"
 lastUpdated: "2026-03-11"
@@ -52,6 +53,11 @@ lastUpdated: "2026-03-11"
 
 **三清教育队（삼청교육대）：** 1980年军事政变后，估计有60,000人被强制拘留在"净化营"中，未经审判。幸存者和家属通过《国家赔偿法》和特别立法的组合获得了赔偿。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Inside_View_ofThe_Old_Seodaemun_Prison%2C_April_2023.jpg/1280px-Inside_View_ofThe_Old_Seodaemun_Prison%2C_April_2023.jpg" alt="西大门刑务所旧址牢房内部" loading="lazy" />
+<figcaption>首尔西大门刑务所旧址内部，威权政府时期曾关押政治犯，其中许多人的定罪后来经再审被推翻。<span class="credit">Dudva, <a href="https://commons.wikimedia.org/wiki/File:Inside_View_ofThe_Old_Seodaemun_Prison,_April_2023.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 真相与和解委员会
 
 真相与和解委员会（진실·화해를 위한 과거사정리위원회）于2005年设立并于2020年重组，调查了历史性错误定罪并建议赔偿。该委员会的调查结果支持了大量重审申请和赔偿索赔。
@@ -90,11 +96,21 @@ lastUpdated: "2026-03-11"
 
 无辜计划由Barry Scheck和Peter Neufeld于1992年在Benjamin N. Cardozo法学院创立，在通过DNA检测获得平反方面发挥了重要作用。全国平反登记处自1989年以来记录了美国超过3,500起平反案件。错误定罪的主要原因包括错误的目击者识别（占DNA平反案件的约69%）、虚假供认（29%）、法医科学错误（24%）和狱友线人证词。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1d/Actual_innocence_book_from_...innocence_project_%2848591893406%29.jpg" alt="“无辜计划”活动上的《Actual Innocence》一书" loading="lazy" />
+<figcaption>“无辜计划”创始人巴里·谢克和彼得·纽菲尔德所著《Actual Innocence》，他们基于DNA的工作已帮助数百人洗清冤屈。<span class="credit">John Mathew Smith &amp; www.celebrity-photos.com, <a href="https://commons.wikimedia.org/wiki/File:Actual_innocence_book_from_...innocence_project_(48591893406).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
 
 德国通过StrEG提供全面的错误定罪赔偿，植根于宪法上的法治原则。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="卡尔斯鲁厄德国联邦最高法院(BGH)" loading="lazy" />
+<figcaption>卡尔斯鲁厄联邦最高法院(BGH)，德国普通法院系统中刑事案件的最高审级。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### StrEG（《刑事追诉措施赔偿法》）
 
@@ -131,6 +147,11 @@ StrEG为物质和非物质损害提供赔偿：
 《欧洲人权公约》第七议定书第3条规定："当一个人通过最终决定被判定刑事犯罪，而其后由于新的或新发现的事实最终表明发生了司法错误，其定罪被撤销或被赦免时，因该定罪而受到惩罚的人应根据有关国家的法律或惯例获得赔偿，除非证明未及时披露未知事实完全或部分归咎于他。"
 
 **Allen v. United Kingdom（申请号25424/09，2013年7月12日大审判庭判决）：** 大审判庭审议了无罪推定（第6(2)条）与错误定罪赔偿之间的关系，认为法院在拒绝赔偿时所作的陈述不得对被宣告无罪者的清白产生怀疑。赔偿程序中的推理不得暗示申请人事实上有罪。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡欧洲人权法院大楼" loading="lazy" />
+<figcaption>在Allen诉英国案(2013年)中解释第七议定书第3条错判赔偿的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧洲人权公约第5(5)条——非法拘留
 

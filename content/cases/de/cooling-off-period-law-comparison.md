@@ -4,7 +4,8 @@ name: "Widerrufsfrist: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Verbraucherschutz", "Vertragsrecht", "E-Commerce-Recht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Signing_for_a_parcel_delivery_on_a_phone.jpg/1280px-Signing_for_a_parcel_delivery_on_a_phone.jpg"
+imageCredit: "Meanwell Packaging, <a href=\"https://commons.wikimedia.org/wiki/File:Signing_for_a_parcel_delivery_on_a_phone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cooling-off_period"
 lastUpdated: "2026-03-11"
@@ -83,6 +84,11 @@ Die Vereinigten Staaten bieten im Vergleich zu den anderen Rechtsordnungen einen
 - **Anwendungsbereich:** Haustürverkäufe ab 25 USD im Haus des Käufers, am Arbeitsplatz oder an temporären Verkäuferstandorten (z.B. Hotelzimmer, Kongresszentren)
 - **Anforderungen:** Der Verkäufer muss den Käufer über das Stornierungsrecht informieren, zwei Kopien eines Stornierungsformulars bereitstellen und eine Quittung mit den Stornierungsinformationen ausstellen
 - **Ausschlüsse:** Verkäufe unter 25 USD; Verkäufe am dauerhaften Geschäftssitz des Verkäufers; Verkäufe von Immobilien, Versicherungen oder Wertpapieren; vom Käufer angeforderte Notfallreparaturen
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="Gebäude der Federal Trade Commission in Washington, D.C." loading="lazy" />
+<figcaption>Die Cooling-Off Rule der Federal Trade Commission gibt Käufern drei Werktage, um Haustürgeschäfte ab 25 Dollar zu Hause oder an vorübergehenden Verkaufsorten zu widerrufen.<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Aktualisierung der Regel 2023:** Die FTC modernisierte die Regel 2023 um (1) die Abdeckung auf Verkäufe über Videoanrufe und andere Fernmethoden auszudehnen, wenn sich der Verkäufer nicht an einem festen Geschäftssitz befindet, und (2) Verkäufer zu verpflichten, Stornierungsformulare elektronisch bereitzustellen, wenn der Verkauf elektronisch abgewickelt wurde.
 
@@ -169,6 +175,11 @@ Das Widerrufsrecht gilt nicht für Verträge über:
 
 Der BGH hat zahlreiche Fälle zum Widerrufsrecht entschieden:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Gebäude des Bundesgerichtshofs in Karlsruhe" loading="lazy" />
+<figcaption>Der Bundesgerichtshof hat zahlreiche Widerrufsfälle entschieden, etwa zur Reichweite der Hygieneausnahme in § 312g Abs. 2 BGB.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BGH, VIII ZR 249/14 (2016):** Der Käufer einer Matratze, der deren Schutzverpackung entfernt hatte, konnte das Widerrufsrecht weiterhin ausüben, da die Hygieneausnahme (§ 312g(2)(3) BGB) verlangt, dass das Produkt „versiegelt" ist und dass die Versiegelung für die Gesundheit oder Hygiene relevant ist -- eine normale Matratzenverpackung stellt keine solche Versiegelung dar.
 
 **BGH, I ZR 7/16 (2017):** Eine vom Verbraucher gesendete E-Mail mit der Aussage „Ich möchte das Produkt zurückgeben" stellt eine ausreichend eindeutige Widerrufserklärung dar, auch ohne Verwendung des Wortes „Widerruf".
@@ -200,6 +211,11 @@ Die VRR ist der Eckpfeiler des EU-Widerrufsrechts und schafft eine maximale Harm
 ### EuGH-Rechtsprechung
 
 **Messner gegen Firma Stefan Krüger (C-489/07, 2009):** Der Gerichtshof entschied, dass eine nationale Regelung, die den Verbraucher zur Zahlung einer Entschädigung für die Nutzung der Waren während der Widerrufsfrist verpflichtet, mit der (damals geltenden) Fernabsatzrichtlinie unvereinbar war, da sie Verbraucher davon abhalten würde, ihr Widerrufsrecht auszuüben.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Gerichtshof der Europäischen Union in Luxemburg" loading="lazy" />
+<figcaption>In Messner v. Firma Stefan Krüger (2009) entschied der Gerichtshof, dass Verbrauchern für die Nutzung der Ware während der Widerrufsfrist grundsätzlich kein Wertersatz auferlegt werden darf.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Walbusch Walter Busch (C-430/17, 2019):** Der Gerichtshof befasste sich mit den Informationsanforderungen für Kommunikationen mit begrenztem Raum (wie Werbebriefe) und entschied, dass Unternehmer immer Informationen über das Widerrufsrecht bereitstellen müssen, das Muster-Widerrufsformular jedoch über andere Mittel bereitstellen können, wenn der Raum begrenzt ist.
 

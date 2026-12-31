@@ -4,7 +4,8 @@ name: "Undersea Cable Regulation: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Maritime Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/CS_Decisive_departing_Charleston.jpg/1280px-CS_Decisive_departing_Charleston.jpg"
+imageCredit: "Pburka, <a href=\"https://commons.wikimedia.org/wiki/File:CS_Decisive_departing_Charleston.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Submarine_communications_cable"
 lastUpdated: "2026-03-16"
@@ -13,6 +14,11 @@ lastUpdated: "2026-03-16"
 ## Summary
 
 Submarine communications cables carry approximately 99% of intercontinental data traffic, making their legal regulation a matter of critical national security, economic infrastructure, and international cooperation. The regulatory framework for undersea cables spans international maritime law, telecommunications regulation, environmental protection, national security review, and criminal law provisions addressing sabotage. South Korea regulates submarine cables through its Telecommunications Business Act (전기통신사업법) and the Public Waters Management Act (공유수면 관리 및 매립에 관한 법률), with the Korea Communications Commission and the Ministry of Oceans and Fisheries exercising overlapping jurisdiction. The United States requires cable landing licenses under the Cable Landing License Act of 1921 (47 U.S.C. § 34-39) administered by the FCC, with Committee on Foreign Investment in the United States (CFIUS) review for national security concerns and the Department of State's "Team Telecom" (now the Committee for the Assessment of Foreign Participation in the United States Telecommunications Services Sector) evaluating foreign ownership. Germany regulates cable landing and operation through the TKG 2021, the Federal Mining Act (Bundesberggesetz, BBergG) for seabed activities, and the Federal Maritime and Hydrographic Agency (BSH) for environmental permitting. The international legal framework rests on the United Nations Convention on the Law of the Sea (UNCLOS, 1982) Articles 79, 112-115, and the International Convention for the Protection of Submarine Cables (Paris, 1884), supplemented by the International Cable Protection Committee's (ICPC) recommended practices.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/Submarine_cable_cross-section.svg" alt="Cross-section of a submarine communications cable, showing the armouring and insulation layers around the optical fibres." loading="lazy" />
+<figcaption>Cross-section of a submarine communications cable, showing the armouring and insulation layers around the optical fibres.<span class="credit">Mysid, <a href="https://commons.wikimedia.org/wiki/File:Submarine_cable_cross-section.svg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## Comparative Table
 
@@ -63,6 +69,11 @@ A distinctive feature of South Korea's approach is the close coordination betwee
 
 ## United States
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Verizon_Hillsboro_Cable_Landing_Station_-_Oregon.JPG/1280px-Verizon_Hillsboro_Cable_Landing_Station_-_Oregon.JPG" alt="A trans-Pacific cable landing station in Hillsboro, Oregon; landing such cables in the United States requires an FCC cable landing license." loading="lazy" />
+<figcaption>A trans-Pacific cable landing station in Hillsboro, Oregon; landing such cables in the United States requires an FCC cable landing license.<span class="credit">M.O. Stevens, <a href="https://commons.wikimedia.org/wiki/File:Verizon_Hillsboro_Cable_Landing_Station_-_Oregon.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Federal Framework
 
 The United States regulates submarine cables through a multi-agency framework reflecting the cables' intersection with telecommunications, national security, maritime, and environmental jurisdictions:
@@ -103,6 +114,11 @@ The Team Telecom review process has become the most consequential aspect of U.S.
 
 ## Germany
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/23/BSH_Hamburg_015.jpg" alt="Headquarters of the Federal Maritime and Hydrographic Agency (BSH) in Hamburg, which handles permitting for cables in Germany's offshore zone." loading="lazy" />
+<figcaption>Headquarters of the Federal Maritime and Hydrographic Agency (BSH) in Hamburg, which handles permitting for cables in Germany's offshore zone.<span class="credit">GeorgHH, <a href="https://commons.wikimedia.org/wiki/File:BSH_Hamburg_015.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Legal Framework
 
 Germany's submarine cable regulation reflects its position as a major North Sea and Baltic Sea coastal state with extensive cable infrastructure:
@@ -136,6 +152,11 @@ Germany's submarine cable regulatory environment has been dramatically reshaped 
 - **Baltic Sea Cable Damage Investigation (2023-2024):** In October 2023, the Balticconnector gas pipeline and a submarine telecommunications cable (C-Lion1, connecting Finland to Germany) were simultaneously damaged in the Baltic Sea. The investigation, coordinated between Finnish, Estonian, German, and Chinese authorities, concluded that a Chinese-flagged vessel (Newnew Polar Bear) dragged its anchor across the seabed, severing both the pipeline and the cable. The incident demonstrated the vulnerability of submarine infrastructure and prompted calls for enhanced international protection mechanisms. Germany's Federal Prosecutor (Generalbundesanwalt) opened an investigation under StGB § 317 and § 305a.
 
 - **Nord Stream Sabotage Investigation (2022-2025):** While primarily involving gas pipelines, the Nord Stream investigations established legal precedents relevant to submarine cable protection, including the scope of German criminal jurisdiction for damage to infrastructure on the continental shelf, the application of StGB sabotage provisions to undersea installations, and international cooperation mechanisms for investigating attacks on submarine infrastructure.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/Nord_Stream_gas_leaks_2022.svg" alt="Map of the September 2022 Nord Stream pipeline explosions in the Baltic Sea." loading="lazy" />
+<figcaption>Map of the September 2022 Nord Stream pipeline explosions in the Baltic Sea.<span class="credit">FactsWithoutBias1, <a href="https://commons.wikimedia.org/wiki/File:Nord_Stream_gas_leaks_2022.svg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **BSH v. Offshore Wind Developer (Cable Crossing Dispute, 2024):** The BSH mediated a dispute between a submarine telecommunications cable operator and an offshore wind developer whose export cable route crossed the existing telecommunications cable. The BSH established crossing design standards (minimum vertical separation of 1 meter, protective crossing structures) and cost-sharing principles for crossing installations.
 

@@ -4,7 +4,8 @@ name: "Joint & Several Liability: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Tort Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Bern_Lady_Justice.JPG/1280px-Bern_Lady_Justice.JPG"
+imageCredit: "Hans Gieng (statue); photo by Yannismarou, <a href=\"https://commons.wikimedia.org/wiki/File:Bern_Lady_Justice.JPG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joint_and_several_liability"
 lastUpdated: "2026-03-16"
@@ -56,6 +57,11 @@ South Korea maintains traditional joint and several liability without the reform
 
 **Supreme Court Decision 2009Da66549 (April 29, 2010):** Addressed joint and several liability in environmental pollution cases involving multiple emitters. The Court held that where the pollution damage is indivisible and caused by the combined emissions of multiple factories, all emitters are jointly and severally liable under Article 760(1), regardless of each emitter's individual contribution to the total pollution level.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea building in Seocho, Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho, Seoul, whose decisions under Civil Act Article 760 shape joint tort liability.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### State Compensation
 
 Under the State Compensation Act (국가배상법) Article 2, the State and the public official who committed the wrongful act bear joint and several liability to the injured party. Article 2(2) provides the State with a right of recourse against the public official who acted with intent or gross negligence.
@@ -91,6 +97,11 @@ Federal statutes create specific joint and several liability regimes:
 - **CERCLA Section 107(a) (42 U.S.C. Section 9607(a)):** Imposes joint and several liability on potentially responsible parties (PRPs) for environmental contamination cleanup costs, following Burlington Northern & Santa Fe Railway Co. v. United States, 556 U.S. 599 (2009), which recognized divisibility as a defense.
 - **Section 10(b)/Rule 10b-5 (Securities):** The Private Securities Litigation Reform Act of 1995 (PSLRA) replaced joint and several liability with proportionate liability for securities fraud defendants who did not act knowingly, retaining joint and several liability only for knowing violators.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court building in Washington, D.C." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which recognized divisibility as a defense to CERCLA joint and several liability in Burlington Northern (2009).<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -108,6 +119,11 @@ Germany's Gesamtschuld (solidary obligation/joint and several liability) is one 
 **BGB Section 426 -- Internal Relationship (Ausgleichspflicht, Forderungsuebergang):** The critical internal allocation provision. Section 426(1) establishes the principle of equal shares unless "otherwise determined" (ein anderes bestimmt ist), which in tort cases leads to proportionate fault allocation. Section 426(2) provides for statutory subrogation (cessio legis).
 
 **BGB Section 840 -- Liability of Multiple Tortfeasors:** "If several persons are liable side by side for damage arising from a tort, they are liable as joint and several debtors." This provision automatically triggers the Gesamtschuld regime for concurrent tortfeasors.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Federal Court of Justice (Bundesgerichtshof) in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe, Germany's highest civil court, which has developed the Gesamtschuld doctrine under BGB Sections 421-426.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Doctrinal Development
 
@@ -143,6 +159,11 @@ The BGH has held that the Section 426(1) independent contribution claim is subje
 **Alisic and Others v. Bosnia and Herzegovina, Croatia, Serbia, Slovenia, and the Former Yugoslav Republic of Macedonia (Application No. 60642/08, Grand Chamber, 2014):** The Grand Chamber held multiple successor states jointly responsible for ensuring the right of depositors to access their old foreign-currency savings, applying principles analogous to joint and several liability in the state responsibility context.
 
 **Varga and Others v. Hungary (Applications Nos. 14097/12 et al., 2015):** Addressed the systemic problem of prison overcrowding, holding Hungary responsible for violations of Article 3. While not a joint liability case per se, it illustrates the Court's willingness to impose comprehensive liability on a single responsible entity for systemic harm.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg, where the Grand Chamber held several successor states responsible in Ališić (2014).<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Choice of Law
 

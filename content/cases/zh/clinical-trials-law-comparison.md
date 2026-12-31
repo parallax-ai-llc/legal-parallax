@@ -4,7 +4,8 @@ name: "临床试验监管：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["医疗卫生法", "药品监管", "研究伦理"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Paul_Ehrlich_Institut_building_Langen_-_2022-05-16.jpg/1280px-Paul_Ehrlich_Institut_building_Langen_-_2022-05-16.jpg"
+imageCredit: "Wvdp, <a href=\"https://commons.wikimedia.org/wiki/File:Paul_Ehrlich_Institut_building_Langen_-_2022-05-16.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Clinical_trial"
 lastUpdated: "2026-03-11"
@@ -105,6 +106,11 @@ FDA的知情同意要求包括：披露研究的实验性质、研究目的和�
 
 根据欧盟CTR，临床试验申请通过CTIS提交，由报告成员国（负责科学/医学方面）和各相关成员国（负责国内方面，包括伦理和患者权利）联合评估。德国的流程为：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Bonn_BfArM_2010-09.JPG/1280px-Bonn_BfArM_2010-09.JPG" alt="波恩的联邦药品和医疗器械研究所（BfArM）大楼" loading="lazy" />
+<figcaption>位于波恩的 BfArM 负责药品临床试验申请的第一部分科学评估，生物制品和疫苗则由保罗·埃尔利希研究所负责。<span class="credit">Leit, <a href="https://commons.wikimedia.org/wiki/File:Bonn_BfArM_2010-09.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - **第一部分评估（科学方面）：** 由BfArM（药品）或PEI（包括疫苗在内的生物制品）进行。评估期限：45天（复杂情况可延长至91天）。
 - **第二部分评估（国内方面）：** 由负责的伦理委员会进行，审查知情同意、受试者招募、研究者资质和场所适宜性。评估期限：45天。
 
@@ -143,15 +149,30 @@ CTR代表了最全面的超国家临床试验框架：
 
 EMA协调欧盟范围内的临床试验监管，维护EudraCT数据库（现已整合入CTIS），进行GCP检查，并为申办者提供科学建议。EMA的人用药品委员会（CHMP）根据临床试验证据评估上市许可申请。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/2020_European_Medicines_Agency.jpg/1280px-2020_European_Medicines_Agency.jpg" alt="阿姆斯特丹欧洲药品管理局总部标牌" loading="lazy" />
+<figcaption>位于阿姆斯特丹的欧洲药品管理局（EMA）运营临床试验信息系统（CTIS），并协调全欧盟的 GCP 检查。<span class="credit">Ceescamel, <a href="https://commons.wikimedia.org/wiki/File:2020_European_Medicines_Agency.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 欧洲委员会——《奥维多公约》
 
 **第16条——对接受研究者的保护：** 仅在以下条件下方可对人进行研究：不存在具有同等有效性的替代方案；风险与潜在益处不成比例；研究项目已获得主管机构批准；受试者已给予专门的知情同意；随时可以退出研究。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="斯特拉斯堡欧洲委员会总部欧洲宫" loading="lazy" />
+<figcaption>欧洲委员会的《奥维耶多公约》及其2005年《生物医学研究附加议定书》为人体研究确立了全欧标准。<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **《生物医学研究附加议定书》（2005年）：** 该《奥维多公约》的议定书为研究伦理审查、知情同意和参与者保护确立了详细要求，提供了一个超越欧盟范围的欧洲委员会层面的框架。
 
 ### 欧洲人权法院
 
 **Hristozov and Others v. Bulgaria（申请号47039/11和358/12，2012年11月13日判决）：** 身患绝症的癌症患者对保加利亚拒绝允许获取未经授权的实验性药物提出质疑。法院认为不构成违反第2条或第8条，裁定各国在监管获取实验性治疗方面享有较大的自由裁量空间，且监管框架（包括临床试验要求）服务于保护健康的正当目的。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡法院在 Hristozov and Others v. Bulgaria（2012年）案中认定，保加利亚拒绝允许使用未经批准的试验性药物并不违反公约。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 法院承认个人自主权（绝症患者尝试实验性治疗的权利）与监管保护（通过对照临床试验进行循证评估的要求）之间的张力。这一张力仍然是关于同情用药、尝试权立法和适应性试验设计的持续争论的核心。
 

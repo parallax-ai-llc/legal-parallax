@@ -4,7 +4,8 @@ name: "Nahrungsmittelhilfeprogramme: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Sozialfürsorge", "Ernährungssicherheit", "Recht der öffentlichen Leistungen"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Deputy_Secretary_Kathleen_Merrigan_helps_launch_Wireless_EBT_at_Baltimore_Farmers%27_Market_and_Bazaar_%2820120708-OSEC-LSC-0040%29.jpg/1280px-Deputy_Secretary_Kathleen_Merrigan_helps_launch_Wireless_EBT_at_Baltimore_Farmers%27_Market_and_Bazaar_%2820120708-OSEC-LSC-0040%29.jpg"
+imageCredit: "USDAgov, <a href=\"https://commons.wikimedia.org/wiki/File:Deputy_Secretary_Kathleen_Merrigan_helps_launch_Wireless_EBT_at_Baltimore_Farmers%27_Market_and_Bazaar_(20120708-OSEC-LSC-0040).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Food_bank"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Nahrungsmittelhilfeprogramme -- staatlich verwaltete Systeme zur Bereitstellung 
 ### Rechtsrahmen
 
 Südkoreas Nahrungsmittelhilfesystem operiert innerhalb eines umfassenden sozialen Sicherheitsnetzes, das in der verfassungsrechtlichen Garantie eines würdevollen Mindestlebensstandards verankert ist. Artikel 34 der Verfassung der Republik Korea (대한민국 헌법 제34조) sieht vor, dass alle Bürger das Recht auf ein menschenwürdiges Leben haben und der Staat sich um die Förderung des sozialen Wohlergehens bemühen soll. Dieses verfassungsrechtliche Mandat wird durch mehrere miteinander verbundene Gesetze umgesetzt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/A_South_Korean_school_lunch.jpg/1280px-A_South_Korean_school_lunch.jpg" alt="Ein Schulessen in Südkorea, bereitgestellt nach dem Schulverpflegungsgesetz" loading="lazy" />
+<figcaption>Ein Schulessen in Südkorea, bereitgestellt nach dem Schulverpflegungsgesetz<span class="credit">570cjk, <a href="https://commons.wikimedia.org/wiki/File:A_South_Korean_school_lunch.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **National Basic Livelihood Security Act (국민기초생활보장법):** Erlassen am 7. September 1999 und in Kraft getreten am 1. Oktober 2000, ersetzte dieses Gesetz das Livelihood Protection Act von 1961 (생활보호법). Das Gesetz begründet ein rechtlich durchsetzbares Recht auf existenzsichernde Mindestunterstützung, einschließlich Nahrung, für Personen und Haushalte, deren Einkommen unter festgelegten Schwellenwerten liegt. Lebensunterhaltsleistungen (생계급여) werden Haushalten mit einem anerkannten Einkommen unterhalb von 30 Prozent des Medianeinkommens gewährt, wie es jährlich vom Zentralen Ausschuss für Lebensunterhaltssicherheit (중앙생활보장위원회) bestimmt wird. Im Jahr 2024 wurde die Schwelle für Lebensunterhaltsleistungen für einen Einpersonenhaushalt auf etwa 713.102 KRW pro Monat festgesetzt.
 
@@ -107,6 +113,11 @@ Der deutsche Rahmen für Nahrungsmittelhilfe leitet sich aus der verfassungsrech
 
 **BVerfG, Urteil vom 5. November 2019 (1 BvL 7/16) -- Sanktionsentscheidung:** Das Gericht entschied, dass Leistungssanktionen, die 30 Prozent des Regelbedarfs überschreiten, verfassungswidrig sind, da sie das Existenzminimum gefährden. Diese Entscheidung wirkte sich unmittelbar auf die Ernährungssicherheit aus, indem sie das Ausmaß begrenzte, in dem ernährungsbezogene Leistungen als Strafe für die Nichteinhaltung von Beschäftigungsanforderungen gekürzt werden konnten.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Das Bundesverfassungsgericht in Karlsruhe" loading="lazy" />
+<figcaption>Das Bundesverfassungsgericht in Karlsruhe<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Tafel-Netzwerk
 
 Das Netzwerk Deutsche Tafel e.V., 1993 gegründet und vom amerikanischen Tafelmodell inspiriert, umfasst über 970 Tafeln, die von etwa 60.000 Freiwilligen betrieben werden. Die Tafeln sammeln überschüssige Lebensmittel von Einzelhändlern, Produzenten und Restaurants und verteilen sie an etwa 2 Millionen Menschen zu nominellen Kosten (in der Regel 1-2 EUR pro Besuch). Die Tafeln operieren nach allgemeinem Gemeinnützigkeitsrecht und sind als steuerbefreite Organisationen nach § 52 der Abgabenordnung (AO) anerkannt. Es gibt kein spezifisches Bundesgesetz zur Regelung des Tafelbetriebs.
@@ -132,6 +143,11 @@ Verordnung (EU) 2016/791 etablierte das EU-Programm für Schulobst, -gemüse und
 ### Europäischer Gerichtshof für Menschenrechte
 
 Die EMRK enthält kein ausdrückliches Recht auf Nahrung. Der Gerichtshof hat sich jedoch indirekt über mehrere Konventionsbestimmungen mit der Ernährungssicherheit befasst:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Artikel 3 (Verbot unmenschlicher oder erniedrigender Behandlung):** In M.S.S. gegen Belgien und Griechenland (Beschwerde Nr. 30696/09, Urteil der Großen Kammer vom 21. Januar 2011) stellte der Gerichtshof fest, dass Griechenland Artikel 3 verletzt hatte, indem es einem Asylbewerber keine angemessenen Lebensbedingungen, einschließlich Zugang zu Nahrung, gewährte. Der Beschwerdeführer hatte monatelang in extremer Armut gelebt, ohne die Möglichkeit, für seine wesentlichen Bedürfnisse einschließlich Nahrung zu sorgen. Der Gerichtshof entschied, dass das Versäumnis der griechischen Behörden, für die Grundbedürfnisse des Beschwerdeführers zu sorgen, eine erniedrigende Behandlung darstellte.
 

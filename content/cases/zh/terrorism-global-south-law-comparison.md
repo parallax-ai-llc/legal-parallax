@@ -4,7 +4,8 @@ name: "反恐法：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "国家安全法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Bali_Bombing_Memorial_in_Kuta.jpg/1280px-Bali_Bombing_Memorial_in_Kuta.jpg"
+imageCredit: "Ken Eckert, <a href=\"https://commons.wikimedia.org/wiki/File:Bali_Bombing_Memorial_in_Kuta.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Counter-terrorism"
 lastUpdated: "2026-03-17"
@@ -51,6 +52,11 @@ lastUpdated: "2026-03-17"
 ### UAPA框架
 
 1967年《非法活动（预防）法》（UAPA），经2004、2008、2012和2019年广泛修订，是印度的主要反恐法规。第15条将"恐怖行为"广泛定义为任何以威胁或可能威胁印度的统一、完整、安全、经济安全或主权，或使人民产生恐怖为目的而实施的行为。第43D(5)条规定了几乎不可能的保释标准，要求法院在审查案件日志或报告后，如果有"合理理由相信对该人的指控表面上属实"，则拒绝保释。最高法院在NIA v. Zahoor Ahmad Shah Watali (2019) 5 SCC 1案中限制性地解释了这一条款，认为法院必须接受控方的案件而不进行详细的证据分析。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Sansad_Bhavan,_Delhi,_BNK.jpg/1280px-Sansad_Bhavan,_Delhi,_BNK.jpg" alt="新德里的印度议会大厦" loading="lazy" />
+<figcaption>多次修订《非法活动(防止)法》的新德里印度议会大厦。<span class="credit">Nikhilb239, <a href="https://commons.wikimedia.org/wiki/File:Sansad_Bhavan,_Delhi,_BNK.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 2019年修正案（2019年第28号法）引入了将个人指定为恐怖分子的权力（修订后的第35条），而不仅仅是组织。
 

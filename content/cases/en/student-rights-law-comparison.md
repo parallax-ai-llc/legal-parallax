@@ -4,7 +4,8 @@ name: "Student Rights: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Education Law", "Constitutional Law", "Youth Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Mary_and_John_Tinker_show_black_armbands.jpg/1280px-Mary_and_John_Tinker_show_black_armbands.jpg"
+imageCredit: "UPI, <a href=\"https://commons.wikimedia.org/wiki/File:Mary_and_John_Tinker_show_black_armbands.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Students%27_rights"
 lastUpdated: "2026-03-11"
@@ -73,6 +74,11 @@ South Korea prohibited direct physical corporal punishment in schools through th
 
 Student rights in the United States derive primarily from constitutional provisions as interpreted by the Supreme Court, supplemented by federal statutes.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Bong_Hits_for_Jesus.jpg/1280px-Bong_Hits_for_Jesus.jpg" alt="The &quot;Bong Hits 4 Jesus&quot; banner at issue in Morse v. Frederick (2007)." loading="lazy" />
+<figcaption>The "Bong Hits 4 Jesus" banner at issue in Morse v. Frederick (2007).<span class="credit">Mlschafer at en.wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bong_Hits_for_Jesus.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Landmark Supreme Court Decisions
 
 **Tinker v. Des Moines Independent Community School District, 393 U.S. 503 (1969):** Students wore black armbands to protest the Vietnam War and were suspended. The Court held that students retain First Amendment rights in school, protected unless the expression "materially and substantially interfere[s] with the requirements of appropriate discipline in the operation of the school." This case established the foundational principle that students are "persons" under the Constitution with rights that schools must respect.
@@ -108,6 +114,11 @@ The Supreme Court held in Ingraham v. Wright, 430 U.S. 651 (1977), that corporal
 ### Legal Framework
 
 Student rights in Germany are governed by the Grundgesetz (Basic Law) and the Schulgesetze (school laws) of the sixteen Länder. Article 7(1) GG places the entire school system under state supervision (Schulaufsicht), but this authority is limited by students' fundamental rights.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg" alt="The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe. It treats school rules as subject to students' fundamental rights and parliamentary reservation." loading="lazy" />
+<figcaption>The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe. It treats school rules as subject to students' fundamental rights and parliamentary reservation.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Constitutional Protections
 
@@ -149,6 +160,11 @@ All Länder school laws provide for student councils (Schülervertretungen) with
 ### Protocol 1, Article 2 -- Right to Education
 
 "No person shall be denied the right to education. In the exercise of any functions which it assumes in relation to education and to teaching, the State shall respect the right of parents to ensure such education and teaching in conformity with their own religious and philosophical convictions."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights. Campbell and Cosans v. UK (1982) recognised parents' convictions in school discipline." loading="lazy" />
+<figcaption>Courtroom of the European Court of Human Rights. Campbell and Cosans v. UK (1982) recognised parents' convictions in school discipline.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 The ECHR has interpreted this provision broadly:
 

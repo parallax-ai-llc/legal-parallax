@@ -4,7 +4,8 @@ name: "Workers' Compensation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Labor Law", "Insurance Law", "Social Security"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Wisconsin_State_Capitol_Building_6.jpg/1280px-Wisconsin_State_Capitol_Building_6.jpg"
+imageCredit: "Wikideas1, <a href=\"https://commons.wikimedia.org/wiki/File:Wisconsin_State_Capitol_Building_6.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Workers%27_compensation"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ The Industrial Accident Compensation Insurance Act (산업재해보상보험법)
 ### Administration
 
 The Korea Workers' Compensation and Welfare Service (근로복지공단, COMWEL), established under the Act, manages all aspects of the insurance system: premium collection, claims adjudication, medical treatment through its network of hospitals and rehabilitation centers, vocational rehabilitation, and return-to-work programs. The system is entirely employer-funded through experience-rated premiums; employees make no contribution.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG/1280px-Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG" alt="Ministry of Employment and Labor building in South Korea" loading="lazy" />
+<figcaption>The Ministry of Employment and Labor, which oversees the Korea Workers’ Compensation and Welfare Service (COMWEL) that administers industrial accident insurance.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Employment_&_Labor_(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Benefits Structure
 
@@ -85,6 +91,11 @@ Workers' compensation in the United States is governed primarily by state law, r
 | Black Lung Benefits Act | Coal miners with pneumoconiosis | DOL OWCP |
 | Energy Employees Occupational Illness Compensation Program | DOE workers exposed to radiation/toxins | DOL OWCP |
 | Defense Base Act | Contractors on overseas military bases | DOL OWCP |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_1.jpg/1280px-Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_1.jpg" alt="Frances Perkins Building of the U.S. Department of Labor" loading="lazy" />
+<figcaption>The U.S. Department of Labor, which runs federal programs such as compensation for federal employees under FECA.<span class="credit">US Department of Labor, <a href="https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington,_D.C._-_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### Contemporary Issues
 
@@ -154,9 +165,19 @@ Commission Recommendation 2003/670/EC establishes a European schedule of occupat
 
 ILO Convention No. 121 on Employment Injury Benefits (1964) establishes minimum standards for workers' compensation systems. Key requirements include coverage of all employees including public sector workers, compensation for workplace accidents and occupational diseases, medical treatment without limit, wage replacement of at least 60 percent during temporary incapacity, and periodic payments (rather than lump sums) for permanent disability and death. South Korea ratified Convention 121 in 1992; neither the United States nor Germany has ratified it, though both substantially exceed its minimum standards.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ILO_Geneva.JPG/1280px-ILO_Geneva.JPG" alt="International Labour Organization headquarters in Geneva" loading="lazy" />
+<figcaption>The International Labour Organization in Geneva, which adopted Convention No. 121 on Employment Injury Benefits in 1964.<span class="credit">BiiJii, <a href="https://commons.wikimedia.org/wiki/File:ILO_Geneva.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### European Court of Human Rights
 
 The ECHR has addressed workers' compensation-related issues through the lens of Article 1 of Protocol 1 (protection of property) and Article 6 (fair trial). In Moskal v. Poland (Application No. 10373/05, 2009), the Court held that social security benefits, including disability benefits, constitute "possessions" under Article 1 of Protocol 1, and that withdrawal of benefits must satisfy the proportionality test. The Court has also held that workers' compensation proceedings must comply with Article 6 fair trial guarantees, including reasonable duration and access to an independent tribunal.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>A courtroom of the European Court of Human Rights, which has addressed workers’ compensation under Article 1 of Protocol No. 1 (property) and Article 6 (fair trial).<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

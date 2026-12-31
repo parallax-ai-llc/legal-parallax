@@ -4,7 +4,8 @@ name: "远程工作：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "劳动法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/There_is_a_strong_feeling_that_most_of_us_will_be_working_from_home_in_20_years_to_help_save_the_planet.jpg/1280px-There_is_a_strong_feeling_that_most_of_us_will_be_working_from_home_in_20_years_to_help_save_the_planet.jpg"
+imageCredit: "European Investment Bank, <a href=\"https://commons.wikimedia.org/wiki/File:There_is_a_strong_feeling_that_most_of_us_will_be_working_from_home_in_20_years_to_help_save_the_planet.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en\">CC BY-SA 3.0 igo</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Telecommuting"
 lastUpdated: "2026-03-16"
@@ -73,6 +74,11 @@ lastUpdated: "2026-03-16"
 
 **《公平劳动标准法》（FLSA, 29 U.S.C. Section 201 et seq.）：** FLSA的最低工资、加班和记录保存要求不论工作地点均适用。劳动部已确认，雇主必须补偿非豁免远程工作者的所有工作时间，包括计划外加班，并必须保持准确的考勤记录。**第22号情况说明书**涉及FLSA下的居家工作者。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/USMC-100324-M-6847A-001.jpg/1280px-USMC-100324-M-6847A-001.jpg" alt="美国联邦雇员的远程办公。" loading="lazy" />
+<figcaption>美国联邦雇员的远程办公。<span class="credit">U.S. Marine Corps, <a href="https://commons.wikimedia.org/wiki/File:USMC-100324-M-6847A-001.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **《职业安全与健康法》（OSHA, 29 U.S.C. Section 651 et seq.）：** OSHA的一般义务条款（Section 5(a)(1)）在技术上适用于居家办公室。然而，在2000年2月的一封指导信中，OSHA澄清其不会对居家办公室进行检查，不会就居家办公条件追究雇主责任，也不要求雇主检查居家办公室。这一立场在疫情期间得到重申。实际结果是联邦对远程工作者的工作场所安全标准执法极为有限。
 
 **《美国残疾人法》（ADA, 42 U.S.C. Section 12101 et seq.）：** 远程工作可构成ADA项下的合理便利措施。EEOC的指南确认远程办公是雇主必须考虑的一种合理便利形式，但并非自动要求提供。疫情后，EEOC v. ISS Facility Services（2023年）及相关案件已就雇主何时可以撤销先前授予的远程工作便利措施进行了裁决。
@@ -128,6 +134,11 @@ lastUpdated: "2026-03-16"
 
 2020年10月，联邦劳动部长胡伯特·海尔（SPD）提出了**《移动工作法》**（Mobile-Arbeit-Gesetz），该法将赋予员工每年至少24天远程工作的法定权利，前提是工作性质允许。该提案被CDU/CSU联盟伙伴否决，最终2021年仅通过了较窄范围的企业委员会共同决定权条款。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="移动办公权立法提案搁浅的联邦议院全会厅。" loading="lazy" />
+<figcaption>移动办公权立法提案搁浅的联邦议院全会厅。<span class="credit">Photo: Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 2021年联合执政协议（SPD-绿党-FDP）包含"为移动工作创建法律框架"的承诺，但朔尔茨政府任期内未通过全面立法。截至2026年初，德国没有请求远程工作的法定权利。
 
 ### 工时法（Arbeitszeitgesetz, ArbZG）
@@ -176,6 +187,11 @@ ArbZG完全适用于远程工作者：
 - 工人应有权在工作时间之外拒绝与工作相关的电子通讯，且不承担不利后果。
 - 断联权应成为一项基本社会权利。
 - 成员国应确保有效的执行机制。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/European_Parliament_hemicycle.jpg/1280px-European_Parliament_hemicycle.jpg" alt="2021年呼吁确立欧盟离线权的欧洲议会。" loading="lazy" />
+<figcaption>2021年呼吁确立欧盟离线权的欧洲议会。<span class="credit">European Parliament, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_hemicycle.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 欧盟委员会尚未提出具有约束力的指令，但多个成员国已颁布了国内立法：
 

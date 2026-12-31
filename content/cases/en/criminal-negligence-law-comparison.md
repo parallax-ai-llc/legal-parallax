@@ -4,7 +4,8 @@ name: "Criminal Negligence: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Tort Law", "Occupational Safety"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg"
+imageCredit: "Gerd Eichmann, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Criminal_negligence"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ South Korea's Criminal Act establishes a tiered framework for criminal negligenc
 
 The concept of "occupational" (업무상) negligence extends liability to persons engaged in professional or occupational activities that require specialized knowledge or skill. The Supreme Court has defined "occupation" (업무) broadly:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea building in Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea defines occupational negligence broadly; in Decision 2014Do12789 (2015) it held that a ship captain's duty of care includes ordering an evacuation.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Supreme Court Decision 85도2433 (1986):** The Court held that "occupation" encompasses any activity that a person continuously or repeatedly engages in based on their social status, regardless of whether it constitutes their primary profession.
 
 **Supreme Court Decision 2014도12789 (2015):** In the aftermath of the Sewol disaster, the Court addressed the scope of occupational negligence for ship captains, holding that the captain's duty of care encompasses not only navigation but also passenger safety, including the duty to order evacuation.
@@ -51,6 +57,11 @@ The concept of "occupational" (업무상) negligence extends liability to person
 ### The Sewol Ferry Disaster (2014)
 
 The sinking of the MV Sewol on April 16, 2014, became the most significant criminal negligence case in modern Korean history:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e9/Ferry_Sewol_1.jpg" alt="The ferry MV Sewol moored at the Port of Incheon in March 2014" loading="lazy" />
+<figcaption>The MV Sewol at Incheon in March 2014, weeks before it capsized on April 16, 2014, in the most significant criminal negligence case in modern Korean history.<span class="credit">jinjoo2713 ( Naver User), <a href="https://commons.wikimedia.org/wiki/File:Ferry_Sewol_1.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Facts:** The 6,825-ton ferry capsized while sailing from Incheon to Jeju Island, killing 304 of 476 passengers, including 250 students from Danwon High School in Ansan. The disaster was attributed to a combination of factors: illegal overloading, inadequate ballast, a sharp turn in a strong current, and catastrophic failure in emergency response.
 
@@ -99,6 +110,11 @@ State criminal negligence law varies significantly:
 
 **United States v. Park, 421 U.S. 658 (1975):** The Supreme Court upheld the conviction of a corporate officer for negligent violations of the Federal Food, Drug, and Cosmetic Act under the "responsible corporate officer" doctrine, holding that persons with authority to prevent regulatory violations can be held criminally liable for their failure to do so.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>In United States v. Park (1975) the U.S. Supreme Court upheld a corporate officer's conviction under the responsible corporate officer doctrine.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **State v. Williams, 484 P.2d 1167 (Wash. App. 1971):** A widely discussed case in which parents were convicted of manslaughter for failing to seek medical treatment for their child's infected tooth, which led to the child's death. The court applied an ordinary negligence standard under Washington law.
 
 **People v. Hall, 999 P.2d 207 (Colo. 2000):** The Colorado Supreme Court held that a skier who caused the death of another skier through reckless skiing could be charged with reckless manslaughter, establishing that recreational activities are not exempt from criminal negligence standards.
@@ -146,6 +162,11 @@ Germany addresses regulatory negligence primarily through the Ordnungswidrigkeit
 ### European Court of Human Rights
 
 The ECHR addresses criminal negligence primarily through the positive obligations doctrine under Articles 2 (right to life) and 8 (respect for private life):
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>Under Article 2 the Strasbourg Court requires states to maintain an effective criminal law framework, including for negligent conduct causing death.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Article 2 -- Right to Life:** The Court has established that states must maintain an effective criminal law framework to deter offenses against the person, including negligent conduct causing death.
 

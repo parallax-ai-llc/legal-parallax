@@ -4,7 +4,8 @@ name: "合伙法：跨法域比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "商业组织法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg"
+imageCredit: "Sitacuisses, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Partnership"
 lastUpdated: "2026-03-16"
@@ -207,6 +208,11 @@ lastUpdated: "2026-03-16"
 
 **营业自由(TFEU第49-55条)：** 欧盟条约保障营业权，使在一个成员国法律下设立的合伙能够在整个欧盟范围内运营。然而，合伙法在欧盟层面未经协调，在一个成员国设立的合伙在其他成员国不会自动获得承认。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="位于卢森堡的欧盟法院。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **Centros、Uberseering和Inspire Art：** 欧盟法院关于营业自由的三部曲判决对合伙具有重要意义：
 
 - **Centros Ltd v. Erhvervs- og Selskabsstyrelsen (C-212/97, 1999)：** 在一个成员国有效设立的公司（或合伙）须获得其他成员国的承认
@@ -218,6 +224,11 @@ lastUpdated: "2026-03-16"
 ### 欧洲人权法院判例法
 
 **结社自由(ECHR第11条)：** 设立社团（包括商业合伙）的权利受ECHR第11条保护。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Sidiropoulos and Others v. Greece (Application No. 26695/95，欧洲人权法院1998年7月10日判决)：** 法院认定，结社自由包括设立合伙和其他商业组织的权利，对该权利的限制须由法律规定并在民主社会中属于必要。
 

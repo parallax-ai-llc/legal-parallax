@@ -4,7 +4,8 @@ name: "Digital Signatures: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Technology Law", "Contract Law", "Authentication"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Berlaymont_building_%28DSCF7542-DSCF7548%29.jpg/1280px-Berlaymont_building_%28DSCF7542-DSCF7548%29.jpg"
+imageCredit: "Trougnouf (Benoit Brummer), <a href=\"https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Digital_signature"
 lastUpdated: "2026-03-11"
@@ -46,6 +47,11 @@ The Electronic Signature Act was fundamentally reformed effective December 10, 2
 **Technology-Neutral Framework:** The reformed Act recognizes any electronic information attached to or logically associated with an electronic document as a valid electronic signature, regardless of the underlying technology. This enables blockchain-based signatures, biometric authentication, mobile-based signatures, and other emerging technologies to carry legal validity.
 
 **Recognized Electronic Signature Services:** A new category of "recognized electronic signature services" (인정 전자서명) was established, where providers undergo government evaluation of their operational and technical capabilities by the Korea Internet & Security Agency (KISA, 한국인터넷진흥원) but are not granted monopoly status.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="The National Assembly, which abolished the monopoly of the government-accredited certificate in the 2020 Electronic Signature Act reform" loading="lazy" />
+<figcaption>The National Assembly, which abolished the monopoly of the government-accredited certificate in the 2020 Electronic Signature Act reform<span class="credit">Alain Seguin at Flickr , from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Current Landscape
 
@@ -116,6 +122,11 @@ German law frequently requires written form (Schriftform) for legally significan
 
 The German identity card (Personalausweis) has incorporated an electronic identification function (eID-Funktion) since 2010, enabling secure online authentication for e-government services and private-sector applications. As of 2024, over 70 million German ID cards carry the eID function, though usage rates for online authentication remain comparatively low.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/45/Mustermann_Deutscher_Personalausweis_%282010%29_Vorderseite.jpg" alt="Specimen of the German identity card introduced in 2010, whose chip supports online identification (eID)" loading="lazy" />
+<figcaption>Specimen of the German identity card introduced in 2010, whose chip supports online identification (eID)<span class="credit">Bundesrepublik Deutschland, Bundesministerium des Innern., <a href="https://commons.wikimedia.org/wiki/File:Mustermann_Deutscher_Personalausweis_(2010)_Vorderseite.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### EU Electronic Signatures Directive 1999/93/EC
@@ -131,6 +142,11 @@ The electronic Identification, Authentication and Trust Services (eIDAS) Regulat
 **Trust Service Providers:** eIDAS establishes a regulatory framework for qualified trust service providers (QTSPs), which must meet stringent technical and organizational requirements, undergo regular conformity assessments, and be supervised by national supervisory bodies. The EU Trusted List publishes all QTSPs across member states.
 
 **Electronic Seals:** eIDAS introduces electronic seals for legal persons, analogous to electronic signatures for natural persons, enabling organizations to ensure the origin and integrity of documents.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="The hemicycle of the European Parliament in Strasbourg" loading="lazy" />
+<figcaption>The hemicycle of the European Parliament in Strasbourg<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### eIDAS 2.0 (Regulation (EU) 2024/1183)
 

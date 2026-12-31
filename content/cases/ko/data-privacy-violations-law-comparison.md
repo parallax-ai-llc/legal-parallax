@@ -4,7 +4,8 @@ name: "개인정보 침해: 다국적 관할권 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["프라이버시법", "데이터 보호", "디지털 권리"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg"
+imageCredit: "FrDr, <a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Information_privacy"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ lastUpdated: "2026-03-11"
 
 **카카오페이 및 애플(2025년):** 2025년 1월, 개인정보보호위원회는 알리페이와의 서비스 관계를 통한 이용자의 개인정보 국가 간 처리에 대해 이용자에게 통지하지 못한 카카오페이에 59억 원, Apple Distribution International Limited에 24억 원의 행정 과징금을 부과하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Government_Complex_Seoul_Main_Building.jpg/1280px-Government_Complex_Seoul_Main_Building.jpg" alt="개인정보보호위원회가 입주한 정부서울청사" loading="lazy" />
+<figcaption>개인정보보호위원회가 입주한 정부서울청사<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Government_Complex_Seoul_Main_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 법적 틀
@@ -119,6 +125,11 @@ FTC가 제5조의 불공정하거나 기만적인 관행 금지에 따라 주요
 **CPPA v. Tractor Supply Company (2025년):** CPPA의 역대 최대 집행 조치로, 비효과적인 "내 개인정보 판매 금지" 메커니즘 -- 옵트아웃 링크가 소비자를 실제로 제3자 추적 기술을 통한 개인정보의 판매 또는 공유를 중지시키지 않는 웹폼으로 안내 -- 을 포함한 위반에 대해 135만 달러의 합의금을 기록하였다.
 
 **CPPA v. Honda (2025년):** CPPA 위원회는 캘리포니아 주민이 프라이버시 권리를 행사하기 위해 본인 확인을 받고 과도한 개인정보를 제공하도록 요구한 Honda에 대해 결정을 내려, 프라이버시 권리가 불합리한 부담 없이 접근 가능해야 함을 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="2019년 페이스북에 사상 최대인 50억 달러의 제재금을 부과한 미국 연방거래위원회" loading="lazy" />
+<figcaption>2019년 페이스북에 사상 최대인 50억 달러의 제재금을 부과한 미국 연방거래위원회<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 독일
 
@@ -221,6 +232,11 @@ GDPR이 시행된 2018년 5월부터 2025년 8월까지, 유럽 전역의 규제
 **Big Brother Watch and Others v. United Kingdom (2021년):** 대재판부는 2000년 수사권한규제법 제8조 제4항에 따른 영국의 대량 도청 체계가 선별 단계에서의 불충분한 감독과 비밀 저널리즘 자료 보호를 위한 부적절한 보호 장치로 인해 제8조를 위반하였다고 판시하였다. 이 결정은 대량 감시 프로그램의 비례성을 평가하기 위한 상세한 기준을 확립하였다.
 
 **Craco v. Italy (2024년):** 유럽인권재판소는 신청인의 민감한 의료 데이터를 공개하는 사법 결정의 온라인 공개에서 만장일치로 제8조 위반을 인정하여, 이탈리아에 3개월 이내에 공공 데이터베이스에서 판결을 삭제하거나 수정된 버전으로 대체하도록 명하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 인권궁" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 인권궁<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 주요 EU 사법재판소 판례
 

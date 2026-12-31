@@ -4,7 +4,8 @@ name: "举报人保护：跨司法管辖区比较"
 date: "2025-02-25"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "比较法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9c/Edward-Snowden-FOPF-2014.jpg"
+imageCredit: "Freedom of the Press Foundation, <a href=\"https://commons.wikimedia.org/wiki/File:Edward-Snowden-FOPF-2014.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Whistleblower_protection"
 lastUpdated: "2026-03-11"
@@ -140,6 +141,11 @@ lastUpdated: "2026-03-11"
 
 **Frances Haugen——Facebook/Meta（2021）：** 前Facebook数据科学家Frances Haugen向SEC和国会披露了内部文件，揭示该公司意识到其平台造成的危害。她根据Dodd-Frank举报人条款提出投诉，并在参议院商务委员会作证，引发了关于社交媒体监管的立法讨论。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Frances_Haugen_2021.jpg/1280px-Frances_Haugen_2021.jpg" alt="2021年新闻发布会上的弗朗西丝·豪根" loading="lazy" />
+<figcaption>2021年向SEC和国会披露内部文件后的前Facebook数据科学家弗朗西丝·豪根。<span class="credit">Office of Senator Richard Blumenthal, <a href="https://commons.wikimedia.org/wiki/File:Frances_Haugen_2021.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -190,6 +196,11 @@ GeschGehG第5节规定，当获取、使用或披露商业秘密服务于合法�
 
 **Deutsche Bank——LIBOR操纵：** 举报人披露促成了对Deutsche Bank在LIBOR操纵丑闻中作用的调查。该银行向美国和欧洲监管机构支付了约25亿美元的罚款（2015）。该案表明了跨境举报人保护的重要性。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Wirecard-aschheim-2019.jpg/1280px-Wirecard-aschheim-2019.jpg" alt="阿施海姆的前Wirecard总部" loading="lazy" />
+<figcaption>慕尼黑附近阿施海姆的前Wirecard总部。这家DAX上市支付公司在2020年崩溃之前已有内部人士揭发。<span class="credit">Kaethe17, <a href="https://commons.wikimedia.org/wiki/File:Wirecard-aschheim-2019.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / 欧盟框架
 
 ### 《公约》条款
@@ -232,6 +243,11 @@ Raphael Halet，"LuxLeaks"举报人之一，披露了机密的普华永道税务
 **Bucur and Toma v. Romania, App. No. 40238/02 (2013)：**
 
 一名军事情报官员披露了罗马尼亚情报部门非法窃听的信息。法院认定违反第10条，指出与非法监视披露相关的压倒性公共利益。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡欧洲人权法院大楼" loading="lazy" />
+<figcaption>在Guja诉摩尔多瓦案和Heinisch诉德国案中依据第10条发展举报人保护法理的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 成员国义务
 

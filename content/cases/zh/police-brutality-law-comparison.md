@@ -4,7 +4,8 @@ name: "警察暴力与过度使用武力：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "公民权利", "宪法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/George_Perry_Floyd_Square_sign_May_25_2022.jpg/1280px-George_Perry_Floyd_Square_sign_May_25_2022.jpg"
+imageCredit: "Chad Davis, <a href=\"https://commons.wikimedia.org/wiki/File:George_Perry_Floyd_Square_sign_May_25_2022.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Police_brutality"
 lastUpdated: "2026-03-11"
@@ -121,6 +122,11 @@ lastUpdated: "2026-03-11"
 | Pearson v. Callahan | 2009 | 法院可以任意顺序处理有限豁免问题，无需先判断是否发生宪法权利侵害 |
 | Kingsley v. Hendrickson | 2015 | 审前被羁押人的过度使用武力主张仅要求客观不合理性，不要求伤害的主观意图 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="在Tennessee v. Garner案(1985年)和Graham v. Connor案(1989年)中划定警察使用武力宪法界限的美国联邦最高法院。" loading="lazy" />
+<figcaption>在Tennessee v. Garner案(1985年)和Graham v. Connor案(1989年)中划定警察使用武力宪法界限的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 宪法基础
@@ -216,6 +222,11 @@ StGB第340条是公诉犯罪(Offizialdelikt)，即由国家检察官(Staatsanwal
 | Rehbock v. Slovenia | 2000 | 逮捕中过度使用武力（打断下颚）违反第3条；当个人在警察羁押中受伤时，举证责任转移至政府提供合理解释 |
 | Bouyid v. Belgium | 2015 | 警察对被拘留者的一记耳光构成违反第3条的有辱人格待遇，无论身体影响多么有限 |
 | Makaratzis v. Greece | 2004 | 追车中不受规制的警察射击违反第2条；国家须有充分的法律和行政框架规制致命武力的使用 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 《欧盟基本权利宪章》
 

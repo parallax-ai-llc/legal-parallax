@@ -4,7 +4,8 @@ name: "森林砍伐与森林保护：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "环境法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/SOBREVVO_EM_RONDONIA_DIA_07-08-2020_%28FOTO_BRUNO_KELLY%29_%2862%29_%2850224604772%29.jpg/1280px-SOBREVVO_EM_RONDONIA_DIA_07-08-2020_%28FOTO_BRUNO_KELLY%29_%2862%29_%2850224604772%29.jpg"
+imageCredit: "Amazônia Real from Manaus AM, Brasil, <a href=\"https://commons.wikimedia.org/wiki/File:SOBREVVO_EM_RONDONIA_DIA_07-08-2020_(FOTO_BRUNO_KELLY)_(62)_(50224604772).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deforestation"
 lastUpdated: "2026-03-17"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-17"
 - **云南热带雨林侵占案（2021年）：** 西双版纳州中级人民法院对非法橡胶种植经营者判处监禁并责令对130公顷被转化为橡胶种植园的热带雨林进行生态修复，修复费用为470万元人民币。
 - **国家公园体制（国家公园体制）：** 2021年正式设立，首批指定五个试点国家公园（三江源、大熊猫、东北虎豹、海南热带雨林和武夷山），将23万平方公里纳入最高级别保护。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/20251225_Tropical_rainforest_in_the_Xishuangbanna_Tropical_Botanical_Garden%2C_Chinese_Academy_of_Sciences.jpg/1280px-20251225_Tropical_rainforest_in_the_Xishuangbanna_Tropical_Botanical_Garden%2C_Chinese_Academy_of_Sciences.jpg" alt="云南西双版纳的热带雨林" loading="lazy" />
+<figcaption>云南西双版纳的热带雨林<span class="credit">Yumeto, <a href="https://commons.wikimedia.org/wiki/File:20251225_Tropical_rainforest_in_the_Xishuangbanna_Tropical_Botanical_Garden,_Chinese_Academy_of_Sciences.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 印度（भारत）
 
 ### 法律框架
@@ -71,6 +77,11 @@ FRA体现了这样的原则：森林保护通过承认历来保护森林的社�
 - **Orissa Mining Corporation v. Ministry of Environment & Forest (Niyamgiri, 2013) 6 SCC 476：** 最高法院裁定Dongria Kondh部落社区的村民大会有权依据FRA和PESA决定是否允许在Niyamgiri山丘（Dongria Kondh族的圣山）进行采矿，有效否决了Vedanta Resources的铝土矿开采项目。
 - **Wildlife First & Ors. v. Ministry of Environment & Forests & Ors. (2019)：** 最高法院最初命令驱逐FRA权利主张被拒绝的数百万森林居民，引发全国恐慌，随后在核实权利主张拒绝程序是否符合正当程序之前中止了该命令。
 - **Godavarman v. Union of India（Forest Conservation Act修正案质疑，2023年）：** 相关请愿书质疑2023年修正案因排除视为森林而削弱了森林保护。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Supreme_Court_of_India.jpg/1280px-Supreme_Court_of_India.jpg" alt="自戈达瓦尔曼案（1996年）以来持续监督森林保护的印度最高法院" loading="lazy" />
+<figcaption>自戈达瓦尔曼案（1996年）以来持续监督森林保护的印度最高法院<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 非洲（尼日利亚和南非）
 
@@ -133,6 +144,11 @@ FRA体现了这样的原则：森林保护通过承认历来保护森林的社�
 - **哥伦比亚宪法法院T-622/2016（Atrato河）：** 虽然主要是一个水资源案件，该判决承认Atrato河为权利主体，对河岸森林具有重大影响，因为法院命令保护河流流域的森林作为河流权利的组成部分。
 - **大豆暂停令（Moratória da Soja, 2006至今）：** 一项自愿供应链协议，主要大豆贸易商承诺不购买在2006年7月之后亚马逊地区毁林开垦土地上种植的大豆。虽非法律，但被认为有效减少了大豆驱动的森林砍伐，并影响了EU Deforestation Regulation (EUDR, 2023/1115)。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c6/Fazenda_Colorada.jpg" alt="巴西亚马孙地区牧场旁被砍伐的热带雨林" loading="lazy" />
+<figcaption>巴西亚马孙地区牧场旁被砍伐的热带雨林<span class="credit">Sanna Saunaluoma, <a href="https://commons.wikimedia.org/wiki/File:Fazenda_Colorada.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 东南亚（印度尼西亚和菲律宾）
 
 ### 法律框架
@@ -160,6 +176,11 @@ FRA体现了这样的原则：森林保护通过承认历来保护森林的社�
 - **WALHI v. PT Surya Panen Subur (2022)：** WALHI成功挑战了北苏门答腊一家棕榈油公司违反暂停令进行泥炭地转化的环境许可。
 - **Oposa v. Factoran (G.R. No. 101083, 1993，菲律宾)：** 这一具有里程碑意义的最高法院判决确立了代际责任原则，裁定儿童有权代表后代起诉以保护森林。Davide大法官指出，"健康和平衡的生态权"具有自执行性，无需实施性立法。
 - **Province of Rizal v. Executive Secretary (G.R. No. 129546, 2000，菲律宾)：** 最高法院否决了将森林保留地转为矿业用地的总统公告，确认了森林保护优先于采矿利益。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Oil_palm_plantation_in_Indonesia.jpg/1280px-Oil_palm_plantation_in_Indonesia.jpg" alt="印度尼西亚的油棕种植园" loading="lazy" />
+<figcaption>印度尼西亚的油棕种植园<span class="credit">Rasyid Ridha, <a href="https://commons.wikimedia.org/wiki/File:Oil_palm_plantation_in_Indonesia.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

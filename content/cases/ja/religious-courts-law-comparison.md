@@ -4,7 +4,8 @@ name: "宗教裁判所：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["宗教法", "民事手続", "憲法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/dc/Roman_Rota.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Roman_Rota.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Religious_law"
 lastUpdated: "2026-03-11"
@@ -43,6 +44,11 @@ lastUpdated: "2026-03-11"
 
 **大法院判決 2006Da23312（2009年）――教会財産紛争：** 大法院は、民事裁判所が教会財産紛争について管轄権を有し、財産所有権の問題について宗教団体に従うのではなく「法の中立的原則」を適用すべきであると判示した。裁判所は、地方教会が教派から分離した場合、財産所有権は法人の定款、財産登記、適用される民法の原則によって決定されると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの韓国大法院。" loading="lazy" />
+<figcaption>ソウルの韓国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **大法院判決 2011Da48764（2013年）――聖職者の懲戒：** 裁判所は宗教自律の原則を認め、紛争が純粋に教会内部のものである場合、民事裁判所は一般に宗教団体の内部懲戒決定の審査を控えるべきであると判示した。ただし、裁判所は基本的な民事上の権利が問題となる場合、または宗教団体自身の手続きが遵守されなかった場合には介入する権限を留保した。
 
 **大法院判決 2014Da11888（2017年）――寺院ガバナンス：** 曹渓宗内の住職任命をめぐる紛争を扱い、裁判所は宗教団体の内部ガバナンス決定は財産権または基本権侵害を伴わない限り、民事裁判所で裁判適合性を有しないと判示した。
@@ -68,6 +74,11 @@ lastUpdated: "2026-03-11"
 宗教仲裁は、当事者が自発的に紛争を宗教裁判所に付託することに合意した場合、連邦仲裁法（FAA, 9 U.S.C. Section 1 et seq.）に基づき法的に執行可能である：
 
 **ベス・ディン（ユダヤ教）：** ユダヤ教の宗教裁判所（batei din）はハラハー（ユダヤ法）に基づく商事および家族法の紛争を定期的に仲裁している。決定はFAAに基づく仲裁裁定として執行可能である。Meshel v. Ohev Sholom Talmud Torahにおいて、コロンビア特別区巡回控訴裁判所はベス・ディンの裁定が標準的な仲裁法の原則に基づき執行可能であることを確認した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/Beth_Din_of_Benghazi.jpg" alt="ベンガジのかつてのラビ法廷（ベト・ディン）。" loading="lazy" />
+<figcaption>ベンガジのかつてのラビ法廷（ベト・ディン）。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Beth_Din_of_Benghazi.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **イスラム仲裁：** ムスリム仲裁裁判所は米国の様々なコミュニティで運営されており、イスラム法学（fiqh）に基づく家族および商事紛争を解決している。州裁判所は一般にそのような裁定がFAAの要件を満たし、公序良俗に反しない場合には執行してきた。
 
@@ -107,6 +118,11 @@ lastUpdated: "2026-03-11"
 
 **BVerfGE 137, 273（2014年）――主任医師決定（Chefarzt-Entscheidung）：** 連邦憲法裁判所は、教会法上の婚姻無効を得ずに離婚後に再婚したカトリック病院の主任医師の解雇を扱った。裁判所は、ワイマール憲法第137条(3)に基づく教会自律が教会の忠誠義務賦課の権利を保護する一方で、民事裁判所は教会の自律と被用者の基本権、特に私生活の権利（GG第2条(1)）および差別の禁止（GG第3条）とのバランスを取らなければならないと判示した。裁判所は雇用の性質、被用者の役割の教会の宗教的使命への近接性、結果の重大性を衡量する比例性分析を要求した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Bundesarbeitsgericht_DSC_3338_b.jpg/1280px-Bundesarbeitsgericht_DSC_3338_b.jpg" alt="エアフルトの連邦労働裁判所（Bundesarbeitsgericht）。" loading="lazy" />
+<figcaption>エアフルトの連邦労働裁判所（Bundesarbeitsgericht）。<span class="credit">Alupus, <a href="https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht_DSC_3338_b.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BAG（連邦労働裁判所）、2018年10月25日判決（8 AZR 501/14）――Egenberger：** CJEU事件 C-414/16（Egenberger v. Evangelisches Werk）の先決裁定を受けて、連邦労働裁判所は、求職者が当該教派の構成員であるという教会の要件が、真正で正当かつ合理的な職業上の要件を構成するかどうか司法審査に服すると判示した。この判決は教会が雇用要件を設定する上で従来有していた広範な裁量を大幅に制限した。
 
 ### 罰則
@@ -122,6 +138,11 @@ lastUpdated: "2026-03-11"
 ### ECHR第9条と宗教自律
 
 欧州人権裁判所は、宗教共同体の自律性と個人の権利のバランスをとる精緻な判例法を発展させてきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧州人権裁判所の法廷。" loading="lazy" />
+<figcaption>欧州人権裁判所の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Hasan and Chaush v. Bulgaria（Application No. 30985/96、大法廷、2000年10月26日）：** 大法廷は、宗教共同体の内部の指導者紛争に対する国家の介入が第9条に違反すると判示した。裁判所は「宗教共同体の自律的な存在は民主的社会における多元主義にとって不可欠であり、したがって第9条が付与する保護の核心に関わる問題である」と確立した。
 

@@ -4,7 +4,8 @@ name: "保险欺诈：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "保险法", "金融犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Verkehrsunfall1.jpg/500px-Verkehrsunfall1.jpg"
+imageCredit: "Stefan Lampert, <a href=\"https://commons.wikimedia.org/wiki/File:Verkehrsunfall1.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Insurance_fraud"
 lastUpdated: "2026-03-11"
@@ -117,6 +118,11 @@ lastUpdated: "2026-03-11"
 
 美国司法部、FBI和卫生与公共服务部监察长办公室联合执行联邦保险欺诈法律。年度医疗保健欺诈和滥用控制计划已追回数十亿美元——仅2023财年就超过22亿美元。州级执法由各州总检察长和专门的保险欺诈局进行。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1280px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg" alt="联邦调查局总部J·埃德加·胡佛大楼" loading="lazy" />
+<figcaption>华盛顿特区的联邦调查局总部；联邦调查局与司法部、卫生与公众服务部监察长办公室共同执行联邦保险及医疗欺诈法律。<span class="credit">ajay_suresh, <a href="https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -208,6 +214,11 @@ ECHR不直接针对保险欺诈，但其条款对欧洲委员会成员国调查�
 - **OLAF（欧洲反欺诈办公室）：**调查欧盟机构内的欺诈、腐败和严重不当行为，并就涉及欧盟预算的欺诈与各国当局协调。
 - **EPPO（欧洲检察官办公室）：**根据Regulation (EU) 2017/1939设立，EPPO有权在参与成员国内调查和追诉侵害欧盟财政利益的犯罪，包括欺诈。
 - **EIOPA（欧洲保险和职业养老金管理局）：**虽主要是监管机构而非刑事执法机构，但EIOPA协调成员国间的监管活动，可发布与保险行业诚信相关的警告、建议和指引。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg" alt="海牙的欧洲刑警组织总部" loading="lazy" />
+<figcaption>海牙的欧洲刑警组织总部，该机构是欧盟打击包括欺诈在内的严重和有组织犯罪的执法合作机构。<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_931.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 与欺诈追诉相关的ECHR标志性判例
 

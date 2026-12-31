@@ -4,7 +4,8 @@ name: "善きサマリア人の法：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["不法行為法", "緊急法", "公衆衛生"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Vincent_van_Gogh_-_The_Good_Samaritan%2C_1890_-_Google_Art_Project.jpg/1280px-Vincent_van_Gogh_-_The_Good_Samaritan%2C_1890_-_Google_Art_Project.jpg"
+imageCredit: "After Eugène Delacroix / Vincent van Gogh, <a href=\"https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Good_Samaritan,_1890_-_Google_Art_Project.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Good_Samaritan_law"
 lastUpdated: "2026-03-11"
@@ -124,11 +125,21 @@ BGB第680条は、事務管理に基づいて行動する緊急救助者に対�
 
 ドイツは西欧で最も低いバイスタンダーCPR率のひとつであり（2024年現在約40%、北欧諸国の70%以上と比較して）、これが立法的・教育的イニシアチブを促しており、「Prüfen - Rufen - Drücken」（確認-通報-圧迫）キャンペーンや公共アクセスAEDネットワークの拡大が含まれる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/AED_Wroclaw_main_station_2013_P01.JPG/1280px-AED_Wroclaw_main_station_2013_P01.JPG" alt="駅に設置された公共の自動体外式除細動器（AED）。" loading="lazy" />
+<figcaption>駅に設置された公共の自動体外式除細動器（AED）。<span class="credit">Pnapora, <a href="https://commons.wikimedia.org/wiki/File:AED_Wroclaw_main_station_2013_P01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR・EU
 
 ### 欧州人権裁判所
 
 ECHRは積極的義務の枠組みを通じて救助義務を扱ってきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Osman v. United Kingdom (Application No. 23452/94, Judgment of October 28, 1998)：** 裁判所は、第2条が、当局が生命に対する現実かつ切迫した危険を知っている、または知るべきである場合に、予防的な措置を講じて生命を保護する積極的義務を国家に課すことを確立した。
 
@@ -153,6 +164,11 @@ ECHRは積極的義務の枠組みを通じて救助義務を扱ってきた。
 ### 欧州蘇生評議会
 
 欧州蘇生評議会（ERC）は、全てのEU加盟国に対して以下を規定する法律の採択を勧告するガイドラインを公表している：(1) CPRを実施する一般救助者への法的免責、(2) 学校における応急処置とCPRの義務的訓練、(3) AEDへの公共アクセス。ERCの2021年ガイドラインは、法的帰結への恐れが多くの欧州諸国においてバイスタンダーCPRの重大な障壁であり続けていること、そして善きサマリア人の法がより高いバイスタンダー介入率と関連していることを指摘している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/CPR_training-04.jpg/1280px-CPR_training-04.jpg" alt="マネキンを使った心肺蘇生法（CPR）の訓練。" loading="lazy" />
+<figcaption>マネキンを使った心肺蘇生法（CPR）の訓練。<span class="credit">Rama, <a href="https://commons.wikimedia.org/wiki/File:CPR_training-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en">CC BY-SA 2.0 fr</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

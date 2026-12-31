@@ -4,7 +4,8 @@ name: "刑事过失：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "侵权法", "职业安全"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg"
+imageCredit: "Gerd Eichmann, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Criminal_negligence"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 
 "业务上"（업무상）过失的概念将责任扩展至从事需要专门知识或技能的专业或职业活动的人员。最高法院对"业务"（업무）作出了广义解释：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="首尔的韩国大法院大楼" loading="lazy" />
+<figcaption>韩国大法院对业务上过失作宽泛界定，并在2014Do12789号判决（2015年）中认定船长的注意义务包括下达撤离命令。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **大法院判决85도2433号（1986年）：** 法院认定，"业务"涵盖一个人基于其社会地位持续或反复从事的任何活动，无论其是否构成主要职业。
 
 **大法院判决2014도12789号（2015年）：** 在"世越号"灾难之后，法院就船长的业务过失范围作出裁判，认定船长的注意义务不仅包括航行安全，还包括乘客安全，包括下达疏散命令的义务。
@@ -51,6 +57,11 @@ lastUpdated: "2026-03-11"
 ### "世越号"渡轮灾难（2014年）
 
 2014年4月16日MV世越号的沉没成为韩国现代历史上最重大的刑事过失案件：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e9/Ferry_Sewol_1.jpg" alt="2014年3月停靠在仁川港的世越号渡轮" loading="lazy" />
+<figcaption>2014年3月停靠仁川港的世越号；数周后的2014年4月16日该船倾覆，成为韩国现代史上最重大的过失犯罪案件。<span class="credit">jinjoo2713 ( Naver User), <a href="https://commons.wikimedia.org/wiki/File:Ferry_Sewol_1.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **事实：** 这艘6,825吨的渡轮在从仁川驶往济州岛的途中倾覆，476名乘客中304人遇难，其中包括安山檀园高中的250名学生。灾难归因于多种因素的叠加：非法超载、压载水不足、在强流中急转弯，以及应急响应的灾难性失败。
 
@@ -99,6 +110,11 @@ lastUpdated: "2026-03-11"
 
 **United States v. Park, 421 U.S. 658 (1975)：** 最高法院维持了对一名公司高管因过失违反《联邦食品、药品和化妆品法》的定罪，确立了"负责任公司高管"原则，认定有权防止监管违规的人员可因未能采取行动而承担刑事责任。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>美国最高法院在United States v. Park案（1975年）中依据“负责任的公司高管”原则维持了对公司高管的定罪。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **State v. Williams, 484 P.2d 1167 (Wash. App. 1971)：** 一个广受讨论的案件，父母因未为孩子感染的牙齿寻求医疗而被判过失杀人罪，该感染导致孩子死亡。法院依据华盛顿州法律适用了普通过失标准。
 
 **People v. Hall, 999 P.2d 207 (Colo. 2000)：** 科罗拉多州最高法院认定，一名因鲁莽滑雪导致另一名滑雪者死亡的滑雪者可被以鲁莽过失杀人罪起诉，确立了休闲活动不豁免于刑事过失标准的原则。
@@ -146,6 +162,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院
 
 欧洲人权法院主要通过第2条（生命权）和第8条（私人生活受尊重的权利）下的积极义务学说处理刑事过失问题：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡法院依据第2条要求各国维持有效的刑法框架，包括针对过失致人死亡的行为。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **第2条——生命权：** 法院已确立各国必须维持有效的刑法框架，以遏制针对人身的犯罪，包括因过失导致死亡的行为。
 

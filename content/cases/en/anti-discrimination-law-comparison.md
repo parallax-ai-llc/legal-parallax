@@ -4,7 +4,8 @@ name: "Anti-Discrimination Law: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Human Rights", "Employment Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg/1280px-Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg"
+imageCredit: "Cecil Stoughton, White House Press Office (WHPO), <a href=\"https://commons.wikimedia.org/wiki/File:Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anti-discrimination_law"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Anti-discrimination law -- the body of rules prohibiting differential treatment 
 ### Legal Framework
 
 Article 11 of the Constitution provides: "(1) All citizens shall be equal before the law, and there shall be no discrimination in political, economic, social, or cultural life on account of sex, religion, or social status. (2) No privileged caste shall be recognized or ever established in any form."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/National_Human_Rights_Commission_of_Korea.jpg/1280px-National_Human_Rights_Commission_of_Korea.jpg" alt="The headquarters of the National Human Rights Commission of Korea in Seoul." loading="lazy" />
+<figcaption>The headquarters of the National Human Rights Commission of Korea in Seoul.<span class="credit">EllalineSeoul, <a href="https://commons.wikimedia.org/wiki/File:National_Human_Rights_Commission_of_Korea.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0 1.0</a></span></figcaption>
+</figure>
 
 The National Human Rights Commission Act (국가인권위원회법), enacted in 2001, established the National Human Rights Commission (NHRC, 국가인권위원회) as an independent institution with the mandate to investigate complaints of discrimination. Article 2(3) defines discriminatory acts as those involving unfavorable treatment based on 19 grounds including sex, religion, disability, age, social status, region of origin, national origin, ethnicity, physical condition, marital status, pregnancy, family status, race, skin color, ideology or political opinion, criminal record, sexual orientation, educational background, and medical history.
 
@@ -70,6 +76,11 @@ The Fourteenth Amendment (1868) provides: "No State shall... deny to any person 
 
 **Title VII of the Civil Rights Act of 1964 (42 U.S.C. Section 2000e):** Prohibits employment discrimination based on race, color, religion, sex, and national origin. The Supreme Court in Bostock v. Clayton County, 590 U.S. 644 (2020), held that Title VII's prohibition on sex discrimination encompasses discrimination based on sexual orientation and transgender status.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="The United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The United States Supreme Court Building in Washington, D.C.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Americans with Disabilities Act of 1990 (ADA, 42 U.S.C. Section 12101):** Prohibits disability discrimination in employment (Title I), public services (Title II), and public accommodations (Title III). Requires reasonable accommodations for qualified individuals with disabilities.
 
 **Age Discrimination in Employment Act of 1967 (ADEA, 29 U.S.C. Section 621):** Prohibits employment discrimination against individuals aged 40 and older.
@@ -89,6 +100,11 @@ The Fourteenth Amendment (1868) provides: "No State shall... deny to any person 
 ### Legal Framework
 
 Article 3 of the Basic Law provides: "(1) All persons shall be equal before the law. (2) Men and women shall have equal rights... (3) No person shall be favoured or disfavoured because of sex, parentage, race, language, homeland and origin, faith, or religious or political opinions. No person shall be disfavoured because of disability."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="The Reichstag building in Berlin, seat of the German Bundestag." loading="lazy" />
+<figcaption>The Reichstag building in Berlin, seat of the German Bundestag.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Allgemeines Gleichbehandlungsgesetz (AGG, 2006)
 
@@ -116,6 +132,11 @@ The FADA, established under Section 25 AGG, serves as the independent body respo
 ### ECHR Article 14 and Protocol 12
 
 Article 14 prohibits discrimination in the enjoyment of Convention rights and freedoms. Protocol 12, opened for signature in 2000, provides a freestanding prohibition of discrimination not limited to Convention rights. However, as of 2026, only 20 states have ratified Protocol 12, limiting its practical impact.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="The Court of Justice of the European Union in Luxembourg." loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU Equality Directives
 

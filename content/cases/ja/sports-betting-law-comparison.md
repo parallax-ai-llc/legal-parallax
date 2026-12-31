@@ -4,7 +4,8 @@ name: "スポーツ賭博：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["スポーツ法", "賭博規制", "消費者保護"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Las_Vegas_sportsbook.jpg/1280px-Las_Vegas_sportsbook.jpg"
+imageCredit: "Baishampayan Ghose, <a href=\"https://commons.wikimedia.org/wiki/File:Las_Vegas_sportsbook.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sports_betting"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-11"
 
 **Murphy v. National Collegiate Athletic Association (584 U.S. 453, 2018)：** 最高裁判所は、PASPAを修正第10条の反強制原則に違反するとして無効とした。PASPAは、ネバダ州および少数の既得権を有する州を除き、事実上全国的にスポーツ賭博を禁止していた。Alito判事が7対2の多数意見を執筆し、連邦議会は各州にスポーツ賭博の禁止を強制することはできないと判示した。この判決は州ごとの合法化の道を開いた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Chris_Christie_by_Gage_Skidmore_3.jpg/1280px-Chris_Christie_by_Gage_Skidmore_3.jpg" alt="ニュージャージー州がMurphy v. NCAA(2018年)で勝訴し連邦のスポーツ賭博禁止法が無効とされた当時の州知事クリス・クリスティー。" loading="lazy" />
+<figcaption>ニュージャージー州がMurphy v. NCAA(2018年)で勝訴し連邦のスポーツ賭博禁止法が無効とされた当時の州知事クリス・クリスティー。<span class="credit">Gage Skidmore, <a href="https://commons.wikimedia.org/wiki/File:Chris_Christie_by_Gage_Skidmore_3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Murphy判決後の合法化の波：**
 
 | カテゴリー | 州の数（2026年時点） |
@@ -66,6 +72,11 @@ lastUpdated: "2026-03-11"
 **連邦法（残存するもの）：**
 - **Wire Act (18 U.S.C. Section 1084)：** 州際または外国のスポーツ賭博のための通信手段の使用を禁止。Wire Actをスポーツ賭博のみに限定する司法省の2019年意見（2011年意見を覆すもの）は、第1巡回区控訴裁判所がNew Hampshire Lottery Commission v. Rosen (2021)において支持した。
 - **Indian Gaming Regulatory Act (IGRA, 25 U.S.C. Section 2701)：** 部族領地における賭博を規制し、クラスIII賭博（スポーツ賭博を含む）には部族と州の協定を義務付けている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Wynn_Sportsbook.JPG/1280px-Wynn_Sportsbook.JPG" alt="ラスベガスのウィン・ホテルのスポーツブック。" loading="lazy" />
+<figcaption>ラスベガスのウィン・ホテルのスポーツブック。<span class="credit">Pburka, <a href="https://commons.wikimedia.org/wiki/File:Wynn_Sportsbook.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **市場規模：** 米国の合法スポーツ賭博は2024年に約115億ドルの総賭博収入を計上し、ハンドル（総賭け金額）は1,200億ドルを超えた。オンライン賭博を提供する州では、オンライン・モバイルチャネルが総ハンドルの約85%を占めている。
 
@@ -117,6 +128,11 @@ lastUpdated: "2026-03-11"
 EUは賭博規制を調和させていないが、CJEUは加盟国の国境を越えた賭博サービスの制限に関する広範な判例法を発展させてきた：
 
 **Gambelli (C-243/01, 2003)：** 国境を越えたスポーツ賭博に対するイタリアの制限は、サービス提供の自由（TFEU第56条）に対する制限を構成した。このような制限は、公益上のやむを得ない理由（詐欺、犯罪、賭博依存症の防止）によって正当化される可能性があるが、比例的かつ一貫して適用されなければならない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所。Gambelli(2003年)からCarmen Media(2010年)までの賭博判例で、ドイツなどの国家賭博独占を審査した。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。Gambelli(2003年)からCarmen Media(2010年)までの賭博判例で、ドイツなどの国家賭博独占を審査した。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Placanica (C-338/04, 2007)：** CJEUは、免許制度自体が差別的であった場合、イタリアの免許手続きから排除された事業者を刑事制裁することはできないと判示した。国内の制限は非差別的かつ比例的に適用されなければならない。
 

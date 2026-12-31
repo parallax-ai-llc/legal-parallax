@@ -4,7 +4,8 @@ name: "塑料监管：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["环境法", "消费者保护", "废物管理"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Plastic_Pollution_in_Ghana.jpg/1280px-Plastic_Pollution_in_Ghana.jpg"
+imageCredit: "Muntaka Chasant, <a href=\"https://commons.wikimedia.org/wiki/File:Plastic_Pollution_in_Ghana.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Plastic_pollution"
 lastUpdated: "2026-03-11"
@@ -113,6 +114,11 @@ lastUpdated: "2026-03-11"
 
 德国运营着全球最广泛的押金退瓶制度之一：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Bottle_reverse_vending_machines_at_the_Lidl%2C_Bunde_%282019%29.jpg/1280px-Bottle_reverse_vending_machines_at_the_Lidl%2C_Bunde_%282019%29.jpg" alt="德国超市里的押金(Pfand)饮料瓶回收机。" loading="lazy" />
+<figcaption>德国超市里的押金(Pfand)饮料瓶回收机。<span class="credit">Donald Trung Quoc Don, <a href="https://commons.wikimedia.org/wiki/File:Bottle_reverse_vending_machines_at_the_Lidl,_Bunde_(2019).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 | 容器类型 | 押金金额 |
 |---------------|---------------|
 | 一次性PET瓶 | 0.25欧元 |
@@ -140,6 +146,11 @@ lastUpdated: "2026-03-11"
 ### 一次性塑料指令（2019/904）
 
 一次性塑料指令针对欧洲海滩上最常见的10种一次性塑料物品：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg" alt="欧盟委员会总部——布鲁塞尔贝尔莱蒙大楼。" loading="lazy" />
+<figcaption>欧盟委员会总部——布鲁塞尔贝尔莱蒙大楼。<span class="credit">EmDee, <a href="https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 | 措施 | 产品 |
 |---------|----------|

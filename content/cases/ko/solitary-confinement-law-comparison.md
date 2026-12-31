@@ -4,7 +4,8 @@ name: "독거구금: 관할권 간 법적 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["형사절차", "인권법", "교정정책"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/ESP-cell.jpg/1280px-ESP-cell.jpg"
+imageCredit: "Thesab, <a href=\"https://commons.wikimedia.org/wiki/File:ESP-cell.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Solitary_confinement"
 lastUpdated: "2026-03-11"
@@ -75,6 +76,11 @@ lastUpdated: "2026-03-11"
 
 미국은 다른 어떤 민주주의 국가보다 많은 개인을 독거구금에 처하고 있으며, 이 관행이 심리적 피해에 대한 증가하는 증거와 국내외적 비판에도 불구하고 교정 체계에 깊이 뿌리내려 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Aerial_shot_of_Pelican_Bay_State_Prison%2C_taken_27-July-2009.jpg/1280px-Aerial_shot_of_Pelican_Bay_State_Prison%2C_taken_27-July-2009.jpg" alt="캘리포니아의 펠리컨베이 주립교도소. Ashker v. Governor of California(2015) 화해로 보안수용동의 무기한 독방 수용이 종료되었다." loading="lazy" />
+<figcaption>캘리포니아의 펠리컨베이 주립교도소. Ashker v. Governor of California(2015) 화해로 보안수용동의 무기한 독방 수용이 종료되었다.<span class="credit">Jelson25, <a href="https://commons.wikimedia.org/wiki/File:Aerial_shot_of_Pelican_Bay_State_Prison,_taken_27-July-2009.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 규모
 
 법무통계국과 인권단체의 연구에 따르면:
@@ -120,6 +126,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일은 인간의 존엄과 재사회화에 대한 헌법적 약속에 부합하여 독거구금을 엄격히 제한한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Aerial_image_of_the_Stuttgart_prison_%28view_from_the_east%29.jpg/1280px-Aerial_image_of_the_Stuttgart_prison_%28view_from_the_east%29.jpg" alt="1970년대 적군파(RAF) 조직원들이 엄격한 격리 상태로 수감된 슈투트가르트 슈탐하임 교도소." loading="lazy" />
+<figcaption>1970년대 적군파(RAF) 조직원들이 엄격한 격리 상태로 수감된 슈투트가르트 슈탐하임 교도소.<span class="credit">Carsten Steger, <a href="https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Stuttgart_prison_(view_from_the_east).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 헌법적 기초
 
@@ -167,6 +178,11 @@ lastUpdated: "2026-03-11"
 ### ECHR 제3조 판례법
 
 **Ramirez Sanchez v. France [GC], Application No. 59450/00, 2006년 7월 4일 판결:** 대재판부는 "카를로스" 테러리스트의 장기 독거구금(8년 이상)을 평가하였다. 특정 상황(신청인이 텔레비전, 신문, 법률 상담 방문, 의료 서비스에 접근할 수 있었음을 고려하여)에서 제3조 위반을 인정하지 않았으나, 법원은 중요한 원칙을 수립하였다: 완전한 감각적·사회적 격리는 비인도적 대우에 해당하며; 장기간의 독거구금은 바람직하지 않으며; 수용자 자신의 행위에 대한 대응으로 부과되지 않는 모든 형태의 독거구금은 특히 면밀히 검토되어야 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Cellule_du_quartier_d%27isolement_de_la_prison_Jacques-Cartier%2C_%C3%A0_travers_le_judas%2C_Rennes%2C_France.jpg/1280px-Cellule_du_quartier_d%27isolement_de_la_prison_Jacques-Cartier%2C_%C3%A0_travers_le_judas%2C_Rennes%2C_France.jpg" alt="프랑스 교도소의 격리실. Ramirez Sanchez v. France(2006)에서 유럽인권재판소는 수년간의 독방 수용을 제3조에 비추어 심사했다." loading="lazy" />
+<figcaption>프랑스 교도소의 격리실. Ramirez Sanchez v. France(2006)에서 유럽인권재판소는 수년간의 독방 수용을 제3조에 비추어 심사했다.<span class="credit">Édouard Hue (User:EdouardHue), <a href="https://commons.wikimedia.org/wiki/File:Cellule_du_quartier_d%27isolement_de_la_prison_Jacques-Cartier,_%C3%A0_travers_le_judas,_Rennes,_France.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Ahmad v. Turkey, Application No. 9684/05, 2014년 12월 16일 판결:** 법원은 부적절한 환기, 조명, 위생 상태의 좁은 독방에서 약 5개월간의 독거구금과 실외 운동 및 통신 제한이 결합되어 제3조를 위반한다고 인정하였다.
 

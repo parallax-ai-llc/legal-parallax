@@ -4,7 +4,8 @@ name: "渔业权：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["能源法", "海事法", "环境监管"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Bundesarchiv_Bild_183-80805-0024%2C_Wismar%2C_Hafen%2C_Fischkutter.jpg"
+imageCredit: "Jürgen Sindermann, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-80805-0024,_Wismar,_Hafen,_Fischkutter.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fishing_rights"
 lastUpdated: "2026-03-11"
@@ -154,6 +155,11 @@ United Nations Convention on the Law of the Sea (1982)为渔业权确立了基�
 - **红牌：** 认定为不合作国家，触发进口禁令
 - **绿牌：** 在令人满意的改革后从警告名单中移除
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧盟委员会总部所在的布鲁塞尔贝尔莱蒙大楼" loading="lazy" />
+<figcaption>欧盟委员会总部所在的布鲁塞尔贝尔莱蒙大楼<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 收到黄牌的国家包括韩国（2013年，2015年解除）、泰国（2015年，2019年解除）、越南（2017年，截至2026年仍为黄牌）和喀麦隆（2021年）。
 
 ### ECHR财产权与渔业
@@ -163,6 +169,11 @@ United Nations Convention on the Law of the Sea (1982)为渔业权确立了基�
 **Alatulkkila v. Finland (Application No. 33538/96, 2005)：** 法院认定，通过历史特权或长期使用确立的渔业权作为财产受到保护，国家对这些权利的干预必须满足比例原则测试。
 
 **Brosset-Triboulet v. France (Grand Chamber, 2010)：** 虽然主要是关于海洋公共领域建筑物的财产案件，但该判决涉及沿海和海洋地区财产权的范围，对渔业社区的习惯权利具有影响。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院大楼<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

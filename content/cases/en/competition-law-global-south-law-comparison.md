@@ -4,7 +4,8 @@ name: "Competition and Antitrust Law: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Antitrust Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/SAMR_Madian_Office_%2820240112144945%29.jpg/1280px-SAMR_Madian_Office_%2820240112144945%29.jpg"
+imageCredit: "N509FZ, <a href=\"https://commons.wikimedia.org/wiki/File:SAMR_Madian_Office_(20240112144945).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Competition_law"
 lastUpdated: "2026-03-17"
@@ -41,6 +42,11 @@ The State Administration for Market Regulation (SAMR), established in 2018 throu
 ### Tech Sector Enforcement
 
 The period 2020-2022 witnessed an unprecedented antitrust enforcement campaign targeting China's platform economy giants:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Alibaba_group_Headquarters_%28cropped%29.jpg/1280px-Alibaba_group_Headquarters_%28cropped%29.jpg" alt="Alibaba Group headquarters in Hangzhou" loading="lazy" />
+<figcaption>In 2021 SAMR fined Alibaba a record RMB 18.228 billion for forcing merchants to &quot;choose one from two&quot; platforms.<span class="credit">Thomas LOMBARD, designed by HASSELL (architects) [ 1 ], <a href="https://commons.wikimedia.org/wiki/File:Alibaba_group_Headquarters_(cropped).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 - **Alibaba Group (2021)**: SAMR imposed a record RMB 18.228 billion fine (4% of 2019 domestic revenue) for abuse of market dominance through exclusive dealing arrangements ("二选一," choose one from two), compelling merchants to deal exclusively on Alibaba's platforms. The decision (State Administration for Market Regulation Administrative Penalty Decision [2021] No. 28) found that Alibaba held a dominant position in China's online retail platform market (market share exceeding 60%) and abused it through contractual restrictions, search traffic demotion, and technical interference against merchants who also sold on rival platforms (principally JD.com and Pinduoduo).
 - **Meituan (2022)**: SAMR fined Meituan RMB 3.442 billion (3% of 2020 domestic revenue) for similar "choose one from two" practices in the online food delivery market (Administrative Penalty Decision [2022] No. 11).
@@ -124,6 +130,11 @@ CADE (Conselho Administrativo de Defesa Econômica), restructured by Law 12,529/
 ### Mexico
 
 Mexico operates a unique dual-authority competition system: the Federal Economic Competition Commission (COFECE) has general competition jurisdiction, while the Federal Telecommunications Institute (IFT) exercises exclusive competition authority over the broadcasting and telecommunications sectors. This structure, established by the 2013 constitutional reform (Article 28 of the Mexican Constitution), was specifically designed to address the market dominance of América Móvil/Telmex (Carlos Slim) in telecommunications and Televisa in broadcasting.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Jornada_por_la_Competencia._Comisi%C3%B3n_Federal_de_Competencia_Econ%C3%B3mica_%28COFECE%29._%2821998901526%29.jpg/1280px-Jornada_por_la_Competencia._Comisi%C3%B3n_Federal_de_Competencia_Econ%C3%B3mica_%28COFECE%29._%2821998901526%29.jpg" alt="&quot;Jornada por la Competencia&quot; event of Mexico's Federal Economic Competition Commission, 2015" loading="lazy" />
+<figcaption>A 2015 &quot;Jornada por la Competencia&quot; event of the Federal Economic Competition Commission (COFECE), which holds general competition jurisdiction in Mexico.<span class="credit">Presidencia de la República Mexicana, <a href="https://commons.wikimedia.org/wiki/File:Jornada_por_la_Competencia._Comisi%C3%B3n_Federal_de_Competencia_Econ%C3%B3mica_(COFECE)._(21998901526).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 The IFT designated Telmex/Telcel as a "preponderant economic agent" (agente económico preponderante) in 2014, finding it held over 70% of the telecommunications market, and imposed asymmetric regulation including interconnection obligations, infrastructure sharing requirements, and advertising restrictions. COFECE separately investigated Walmart Mexico for abuse of buying power vis-à-vis suppliers, resulting in a MXN 158.8 million fine in 2023.
 

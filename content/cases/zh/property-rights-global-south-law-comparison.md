@@ -4,7 +4,8 @@ name: "财产所有权：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "财产法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Rocinha_rio_de_janeiro_panorama_2010.jpg/1280px-Rocinha_rio_de_janeiro_panorama_2010.jpg"
+imageCredit: "chensiyuan, <a href=\"https://commons.wikimedia.org/wiki/File:Rocinha_rio_de_janeiro_panorama_2010.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Property_law"
 lastUpdated: "2026-03-17"
@@ -98,6 +99,11 @@ Limitation Act 1963规定了取得时效：私人土地为12年（第65条），
 ### 尼日利亚：Land Use Act下的占用权
 
 Land Use Act将此前所有形式的土地保有权——完全所有权、租赁持有权、习惯法所有权——转变为占用权：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/5th_Avenue_Road%2C_Egbeda%2C_Lagos.jpg/1280px-5th_Avenue_Road%2C_Egbeda%2C_Lagos.jpg" alt="拉各斯埃格贝达的一条街道。尼日利亚土地以法定占用权形式持有。" loading="lazy" />
+<figcaption>拉各斯埃格贝达的一条街道。尼日利亚土地以法定占用权形式持有。<span class="credit">Fachab, <a href="https://commons.wikimedia.org/wiki/File:5th_Avenue_Road,_Egbeda,_Lagos.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **法定占用权（城市土地）：** 由州长授予城市土地。持有人获得一种类似租赁持有权的权利，但是：(a)该权利仅在获得州长同意后方可转让（第22条），(b)州长可因公共利益或违反条件而撤销该权利（第28条），(c)撤销时的补偿仅涵盖地上改良物，不包括土地本身。
 

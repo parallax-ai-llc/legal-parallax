@@ -4,7 +4,8 @@ name: "原子力エネルギー：法域横断的比較"
 date: "2025-02-25"
 nationality: "グローバル"
 occupation: ["法的分析", "刑法", "比較法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Kori_Nuclear_Power_Plant_%288505820845%29.jpg/1280px-Kori_Nuclear_Power_Plant_%288505820845%29.jpg"
+imageCredit: "IAEA Imagebank, <a href=\"https://commons.wikimedia.org/wiki/File:Kori_Nuclear_Power_Plant_(8505820845).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nuclear_power"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-11"
 
 **月城1号機早期閉鎖（2019年）：** 延長運転免許の満了前に月城1号機を恒久的に停止する決定は重大な法的・政治的論争を生じさせ、監査院はKHNPが原子炉の経済的実行可能性を過小評価していたと結論付け、継続的な訴訟につながった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Wolsong_%2804790183%29.jpg/1280px-Wolsong_%2804790183%29.jpg" alt="慶州の月城原子力発電所" loading="lazy" />
+<figcaption>2019年に1号機が早期閉鎖された慶州の月城原子力発電所。<span class="credit">IAEA Imagebank, <a href="https://commons.wikimedia.org/wiki/File:Wolsong_(04790183).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 米国
 
 ### 連邦の枠組み
@@ -76,6 +82,11 @@ lastUpdated: "2026-03-11"
 - **政府補償：** 第一層と第二層の合計が枯渇した場合、連邦議会は「特定の事故を徹底的に検討」し「必要と判断されるいかなる措置も講じる」ことが求められる。
 - **DOE請負業者の補償：** 連邦議会は米国外で発生する原子力事故に対するDOE請負業者の賠償責任補償を5億ドルから20億ドルに増額した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/11555_Rockville_Pike_-_U.S._Nuclear_Regulatory_Commission_Building_-_Rockville.jpg/1280px-11555_Rockville_Pike_-_U.S._Nuclear_Regulatory_Commission_Building_-_Rockville.jpg" alt="ロックビルの米国原子力規制委員会本部" loading="lazy" />
+<figcaption>メリーランド州ロックビルにある米国原子力規制委員会（NRC）本部。<span class="credit">Tony Webster, <a href="https://commons.wikimedia.org/wiki/File:11555_Rockville_Pike_-_U.S._Nuclear_Regulatory_Commission_Building_-_Rockville.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 州の差異
 
 NRCが放射線安全に関する排他的連邦管轄権を維持する一方、州は財務資格、料金設定、発電必要性の判断、放射線安全を超える環境問題に対する権限を保持している。カリフォルニア州のWarren-Alquist Actは、連邦政府が承認した廃棄物処分方法が確立されるまで新規原子力建設を承認できないことを求めることで、事実上モラトリアムを課した。バーモント州はVermont Yankee原子力発電所を州法により閉鎖しようとしたが、*Entergy Nuclear Vermont Yankee, LLC v. Shumlin* (733 F.3d 393, 2d Cir. 2013)において、裁判所は放射線安全上の懸念に動機付けられた州の措置は連邦法により先占されると判示した。
@@ -91,6 +102,11 @@ NRCが放射線安全に関する排他的連邦管轄権を維持する一方�
 **福島関連の米国規制対応：** 2011年の福島第一原発事故を受け、NRCはNear-Term Task Forceを設置し、12の安全勧告を発行した。これにより、使用済燃料プールの計器の強化、Mark IおよびMark II格納容器を有する沸騰水型原子炉への強化格納容器ベント系の設置、全ての運転中の原子炉の地震および洪水ハザード分析の更新を求める命令が出された。これらの福島後の要件はTMI後の改革以来の米国原子力安全規制の最も重大な拡大を表した。
 
 **NRC複合許可（COL）プロセス：** 新規原子炉建設を合理化するために開発された10 C.F.R. Part 52の複合許可プロセスは、燃料装荷前の検査、試験、分析、受入基準（ITAAC）の検証を条件として、建設と運転の両方を承認する単一の許可をNRCが発行することを可能にする。ジョージア州のVogtle 3号機および4号機は、世代ぶりの米国初の新規原子炉としてこのプロセスで許認可され、3号機は2023年7月に、4号機は2024年4月に商業運転を開始した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Three_Mile_Island_%28color%29.jpg/1280px-Three_Mile_Island_%28color%29.jpg" alt="スリーマイル島原子力発電所" loading="lazy" />
+<figcaption>1979年に2号機で炉心の部分溶融事故が起きたペンシルベニア州のスリーマイル島原子力発電所。<span class="credit">United States Department of Energy, <a href="https://commons.wikimedia.org/wiki/File:Three_Mile_Island_(color).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## ドイツ
 
@@ -128,6 +144,11 @@ NRCが放射線安全に関する排他的連邦管轄権を維持する一方�
 **E.ON、RWE、EnBW、Vattenfall憲法異議（2016年）：** 4大原子力事業者は、以前に付与された発電割当量の取消しが完全な補償を要する収用に該当すると主張し、加速的段階的廃止を連邦憲法裁判所に共同で異議申立てした。裁判所の精緻な判決は、事業者が2010年の寿命延長に基づく正当な期待を有していたことを認めたが、政府の方針転換の権限を支持し、2010年の改正に特に帰属し得る座礁投資に対する限定的な補償のみを求めた。
 
 **Asse II鉱山放射性廃棄物回収：** ニーダーザクセン州のAsse II岩塩鉱は、1967年から1978年の間に約126,000本の低・中レベル放射性廃棄物のドラム缶の貯蔵場として使用されたが、貯蔵室の健全性を脅かす塩水浸入により数十年にわたる法的・環境的論争の対象となっている。連邦核廃棄物安全管理局（BASE）は鉱山からの全廃棄物の回収を命じたが、このプロセスは数十年を要し数十億ユーロの費用がかかると見込まれており、事業者、連邦政府、ニーダーザクセン州の間の歴史的責任配分について複雑な問題を提起している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Isar_Nuclear_Power_Plant_Panorama.jpg/1280px-Isar_Nuclear_Power_Plant_Panorama.jpg" alt="バイエルン州のイザール原子力発電所" loading="lazy" />
+<figcaption>バイエルン州のイザール原子力発電所。イザール2号機は2023年4月15日に停止したドイツ最後の3基のひとつだった。<span class="credit">Captainmesh, <a href="https://commons.wikimedia.org/wiki/File:Isar_Nuclear_Power_Plant_Panorama.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## ECHR / EU枠組み
 
@@ -170,6 +191,11 @@ EU加盟国はTFEU第194条第2項に基づきエネルギーミックスに関�
 
 **Convention on Supplementary Compensation (CSC, 1997)：** CSCは全締約国の拠出金により資金供給される追加的な賠償層を確立し、国内責任制度の下で利用可能な額を補充する。米国は2008年にCSCを批准し、2015年の発効によりグローバルな補充基金が創設されたが、参加は依然として限定的である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Vienna_International_Centre_%28UNO%29.jpg/1280px-Vienna_International_Centre_%28UNO%29.jpg" alt="IAEA本部があるウィーン国際センター" loading="lazy" />
+<figcaption>国際原子力機関（IAEA）の本部が置かれているウィーン国際センター。<span class="credit">Erlingerl1, <a href="https://commons.wikimedia.org/wiki/File:Vienna_International_Centre_(UNO).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 比較分析
 
 | 側面 | 韓国 | 米国 | ドイツ | ECHR / EU |
@@ -200,6 +226,11 @@ EU加盟国はTFEU第194条第2項に基づきエネルギーミックスに関�
 **原子力推進船舶：** 原子力推進民間商船への関心の高まりは、原子力法と海事法にまたがる責任問題を提起している。INLEXは既存の原子力責任条約が移動式原子力施設に固有のリスクを適切に対処しているかどうかを検討しており、管轄裁判所の決定、準拠法、旗国と寄港国の責任を含む問題がある。
 
 **核融合エネルギー規制：** いくつかの法域が核融合エネルギーの規制方法を検討しているが、核融合は従来の核分裂に焦点を当てた原子力規制の枠組みには適合しない。米国はNRCの管轄ではなく州レベルで核融合炉を機械として規制することを提案している。英国も同様のアプローチを採用し、Nuclear Installations Actではなくthe Health and Safety at Work Actに基づき核融合を規制している。EUはEuratom条約の規定が核融合エネルギーに適用されるか、新たな立法手段が必要かを検討している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Fukushima_I_by_Digital_Globe.jpg/1280px-Fukushima_I_by_Digital_Globe.jpg" alt="2011年事故直後の福島第一原子力発電所" loading="lazy" />
+<figcaption>2011年3月の事故直後に衛星から撮影された福島第一原子力発電所。<span class="credit">Digital Globe, <a href="https://commons.wikimedia.org/wiki/File:Fukushima_I_by_Digital_Globe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 責任制度の比較詳細
 

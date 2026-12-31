@@ -4,7 +4,8 @@ name: "Treaty Enforcement: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["International Law", "Constitutional Law", "Diplomatic Relations"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Friedenspalast_Den_Haag_(100MP).jpg/1280px-Friedenspalast_Den_Haag_(100MP).jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:Friedenspalast_Den_Haag_(100MP).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treaty"
 lastUpdated: "2026-03-11"
@@ -65,6 +66,11 @@ The distinction between self-executing and non-self-executing treaties is the mo
 
 **Medellín v. Texas, 552 U.S. 491 (2008):** The Supreme Court held that neither the International Court of Justice's judgment in Avena (concerning consular notification rights under the VCCR) nor the President's executive memorandum directing state courts to comply with the ICJ judgment was directly enforceable federal law. The Court held that the ICJ judgment was not self-executing and that the President lacked authority to unilaterally convert a non-self-executing treaty obligation into binding domestic law.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="United States Supreme Court Building, Washington, D.C." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which held in Medellín v. Texas (2008) that the ICJ's Avena judgment was not directly enforceable.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Treaty Termination
 
 The question of which branch holds the power to terminate treaties remains constitutionally unsettled. In Goldwater v. Carter, 444 U.S. 996 (1979), the Supreme Court dismissed a challenge to President Carter's unilateral termination of the Mutual Defense Treaty with Taiwan, with a plurality holding the case presented a non-justiciable political question. Presidents have subsequently terminated treaties unilaterally (e.g., the US withdrawal from the INF Treaty in 2019 and the Open Skies Treaty in 2020).
@@ -90,6 +96,11 @@ Germany's Grundgesetz (Basic Law) addresses international law in several provisi
 
 The Bundesverfassungsgericht's landmark decision of October 14, 2004 (2 BvR 1481/04) -- the Görgülü case -- established that German courts are obligated to take the ECHR and the ECtHR's case law into account when interpreting domestic law. The Court held that while the ECHR has the rank of ordinary federal statute, the Völkerrechtsfreundlichkeit principle and the constitutional protection of fundamental rights require that ECHR standards be given interpretive weight. However, the BVerfG reserved the authority to depart from ECtHR judgments where their application would violate the Grundgesetz itself.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Federal Constitutional Court of Germany, Karlsruhe" loading="lazy" />
+<figcaption>The Federal Constitutional Court, whose Görgülü decision (2004) required German courts to take ECtHR judgments into account.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### EU Treaty Enforcement -- Lisbon Decision (2009)
 
 In the Lissabon-Urteil (Lisbon Treaty judgment) of June 30, 2009 (2 BvE 2/08), the BVerfG upheld the constitutionality of the Treaty of Lisbon but established limits on the transfer of sovereign powers to the EU. The Court articulated the concept of "constitutional identity" (Verfassungsidentität) that cannot be surrendered through European integration and asserted its authority to review EU acts for ultra vires or violations of constitutional identity.
@@ -109,6 +120,11 @@ In the Lissabon-Urteil (Lisbon Treaty judgment) of June 30, 2009 (2 BvE 2/08), t
 
 The EU represents the most developed supranational treaty enforcement system in the world, with treaties (TEU, TFEU) enforced through multiple mechanisms.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Court of Justice of the European Union, Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union, which established direct effect in Van Gend en Loos and supremacy in Costa v. ENEL.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Direct Effect -- Van Gend en Loos (Case 26/62, 1963):** The CJEU established that EU treaty provisions can create individual rights enforceable in national courts, provided the provision is clear, precise, unconditional, and requires no further legislative action.
 
 **Supremacy -- Costa v. ENEL (Case 6/64, 1964):** The CJEU held that EU law takes precedence over conflicting national law, including subsequent national legislation. This principle has been affirmed and expanded in subsequent case law, though national constitutional courts (including the BVerfG) have asserted limits.
@@ -118,6 +134,11 @@ The EU represents the most developed supranational treaty enforcement system in 
 ### ECHR Enforcement
 
 The ECHR enforcement system operates through the European Court of Human Rights, whose judgments are binding on the parties (Article 46(1) ECHR). The Committee of Ministers of the Council of Europe supervises the execution of judgments under Article 46(2).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="European Court of Human Rights building, Strasbourg" loading="lazy" />
+<figcaption>European Court of Human Rights building, Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Pilot Judgments:** The ECtHR has developed the "pilot judgment" procedure to address systemic or structural problems in member states that generate large numbers of similar applications. In pilot judgments such as Broniowski v. Poland (Application No. 31443/96, Grand Chamber, 2004), the Court identifies the systemic problem and requires the state to implement general remedial measures.
 

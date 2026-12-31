@@ -4,7 +4,8 @@ name: "污染规制：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "环境法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/Beijing_smog_comparison_August_2005.png"
+imageCredit: "Bobak, <a href=\"https://commons.wikimedia.org/wiki/File:Beijing_smog_comparison_August_2005.png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5\">CC BY-SA 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pollution"
 lastUpdated: "2026-03-17"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-17"
 
 印度的污染法律框架结合了殖民时期的滋扰原则、独立后的立法以及通过扩大宪法解释有效立法环境标准的极为活跃的司法机关：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Low_visibility_due_to_Smog_at_New_Delhi_Railway_station_31st_Dec_2017_after_9AM_DSCN8829_1.jpg/1280px-Low_visibility_due_to_Smog_at_New_Delhi_Railway_station_31st_Dec_2017_after_9AM_DSCN8829_1.jpg" alt="2017年12月雾霾笼罩下能见度极低的新德里火车站。" loading="lazy" />
+<figcaption>2017年12月雾霾笼罩下能见度极低的新德里火车站。<span class="credit">Sumita Roy Dutta, <a href="https://commons.wikimedia.org/wiki/File:Low_visibility_due_to_Smog_at_New_Delhi_Railway_station_31st_Dec_2017_after_9AM_DSCN8829_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - **《水（预防和控制污染）法》1974：** 印度首部专门的污染法规，设立了中央污染控制委员会(CPCB)和各邦污染控制委员会(SPCBs)，拥有制定排放标准、批准污染企业设立和运营许可以及采取包括关闭令在内的执法行动的权力。
 - **《空气（预防和控制污染）法》1981：** 将CPCB/SPCB体制扩展至空气质量，建立了环境空气质量标准和工业及车辆排放标准。
 - **《环境（保护）法》1986 (EPA)：** 博帕尔事件后制定的总括性立法，赋予中央政府广泛的规则制定权。主要附属立法包括《2016年危险废物管理规则》、《2006年环境影响评估通知》、《2019年沿海管理区通知》和《2009年国家环境空气质量标准》。
@@ -73,6 +79,11 @@ lastUpdated: "2026-03-17"
 - **M.C. Mehta v. Union of India（恒河污染案，1987-2017）：** 跨越三十年的一系列命令，指令关闭坎普尔的污染制革厂、建立污水处理厂以及清理恒河，最终在2014年的"Namami Gange"计划中达到高潮，拨款2万亿卢比（24亿美元）。
 - **M.C. Mehta v. Union of India（机动车污染案，1999）：** 最高法院强制要求德里的全部公共交通车队（公共汽车、三轮车、出租车）在规定期限内转换为压缩天然气(CNG)，改变了德里的空气质量并确立了司法机关强制推动技术转型的权力。
 - **《首都圈及邻近地区空气质量管理委员会法》2021：** 设立了一个法定委员会取代EPCA（环境污染（预防和控制）委员会）负责德里首都圈，拥有对违反空气质量规定者处以最高1千万卢比罚款和最高5年监禁的权力。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="位于新德里的印度最高法院。" loading="lazy" />
+<figcaption>位于新德里的印度最高法院。<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 非洲（尼日利亚和南非）
 
@@ -129,6 +140,11 @@ lastUpdated: "2026-03-17"
 
 2015年11月5日，位于米纳斯吉拉斯州马里亚纳的Fundao尾矿坝溃坝释放了4370万立方米铁矿尾矿，造成19人死亡并摧毁了里奥多西河系统680公里河段。该坝由Vale S.A.和BHP Billiton的合资企业Samarco运营。2016年根据Samarco、Vale、BHP与联邦和州政府之间的《行为调整协议》(TAC)设立了Renova基金会，承诺200亿雷亚尔（38亿美元）用于赔偿和修复。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Bento_Rodrigues%2C_Mariana%2C_Minas_Gerais_%2822828956680%29.jpg" alt="2015年丰当尾矿坝溃坝后被泥浆掩埋的米纳斯吉拉斯州马里亚纳本托罗德里格斯村。" loading="lazy" />
+<figcaption>2015年丰当尾矿坝溃坝后被泥浆掩埋的米纳斯吉拉斯州马里亚纳本托罗德里格斯村。<span class="credit">Rogério Alves/TV Senado, <a href="https://commons.wikimedia.org/wiki/File:Bento_Rodrigues,_Mariana,_Minas_Gerais_(22828956680).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 2019年1月25日，位于布鲁马迪尼奥的Corrego do Feijao尾矿坝溃坝造成270人死亡——巴西历史上最致命的矿业灾难。Vale S.A.于2021年2月与米纳斯吉拉斯州达成376.8亿雷亚尔（约70亿美元）的和解协议，系拉丁美洲历史上最大的环境赔偿协议。16名Vale和TUeV SueD员工被以加重杀人罪(homicidio qualificado)提起刑事指控。在英国，Municipio de Mariana v. BHP Group (2022) EWCA Civ 951案允许20万以上索赔人在英国法院对BHP提起诉讼。
 
 ### 重要案例
@@ -150,6 +166,11 @@ lastUpdated: "2026-03-17"
 ### 跨境烟霾
 
 2015年印度尼西亚烟霾危机是一系列因泥炭地和森林火灾造成的跨境污染事件中最严重的一次，主要由苏门答腊和加里曼丹的油棕和纸浆林种植园开发引起。该危机影响了新加坡、马来西亚、菲律宾和泰国，世界银行估计仅印度尼西亚的经济损失即达161亿美元，健康影响包括该地区估计100300例过早死亡(Koplitz et al., Environmental Research Letters, 2016)。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Satellite_image_of_2015_Southeast_Asian_haze_-_20150924.jpg/1280px-Satellite_image_of_2015_Southeast_Asian_haze_-_20150924.jpg" alt="2015年印度尼西亚火灾引发的东南亚烟霾卫星图像。" loading="lazy" />
+<figcaption>2015年印度尼西亚火灾引发的东南亚烟霾卫星图像。<span class="credit">NASA Earth Observatory, <a href="https://commons.wikimedia.org/wiki/File:Satellite_image_of_2015_Southeast_Asian_haze_-_20150924.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 《东盟跨境烟霾污染协定》(2002年签署，2003年生效)是主要的多边框架。印度尼西亚经数年拖延后于2014年批准。该协定建立了监测和通知系统、东盟跨境烟霾污染控制协调中心以及预防和减缓烟霾的义务，但不包含具有约束力的执行机制，依赖"东盟方式"的不干涉和协商一致。
 

@@ -4,7 +4,8 @@ name: "기후 이재민과 난민법: 다국적 법률 비교"
 date: "2026-03-16"
 nationality: "국제"
 occupation: ["법률 분석", "비교법", "인권법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Tarawa%2C_Kiribati_ESA22224800.jpeg/1280px-Tarawa%2C_Kiribati_ESA22224800.jpeg"
+imageCredit: "European Space Agency, <a href=\"https://commons.wikimedia.org/wiki/File:Tarawa,_Kiribati_ESA22224800.jpeg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en\">CC BY-SA 3.0 igo</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Climate_refugee"
 lastUpdated: "2026-03-16"
@@ -81,6 +82,11 @@ TPS는 환경적 이주에 대한 미국의 주요 대응이었다:
 - **In re S-E-G-, 24 I&N Dec. 579 (BIA 2008):** 기후 사건은 아니지만, 기후이주 집단이 사회적 구별 및 특수성을 입증하기 어려운 기준인 "특정사회집단" 분석의 체계를 확립하였다.
 - **Torres v. Barr (제9순회구 2020):** 과테말라 비호신청인이 가뭄으로 인한 농작물 실패가 농촌에서 도시로의 이주를 강제하여 박해의 한 형태를 구성한다고 주장하였다. 제9순회법원은 보호 사유와의 연관성이 없다고 판시하며 청구를 기각하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/South_Tarawa_from_the_air.jpg/1280px-South_Tarawa_from_the_air.jpg" alt="석호와 바다 사이의 좁은 땅인 키리바시 남타라와의 항공 사진" loading="lazy" />
+<figcaption>이오아네 테이티오타는 해수면 상승으로 남타라와 같은 키리바시의 저지대 환초에서의 삶이 생명을 위협한다고 주장했으며, 유엔 자유권위원회는 2020년 그의 사건을 결정했다.<span class="credit">Photo taken by Government of Kiribati employee in the course of their work, <a href="https://commons.wikimedia.org/wiki/File:South_Tarawa_from_the_air.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -105,11 +111,21 @@ TPS는 환경적 이주에 대한 미국의 주요 대응이었다:
 - **VG Düsseldorf, Urteil vom 22. November 2023, 6 K 5679/23.A:** 행정법원이 소말리아 국민에게 가뭄, 기근, 부족 기반 박해의 복합적 영향을 인용하여 AufenthG § 60(5)에 따른 추방금지를 승인하였으며, 이는 독일 판례에서 부상하는 "기후 플러스" 접근방식을 나타낸다.
 - **통합이주전문가위원회(Sachverständigenrat für Integration und Migration) 보고서 (2024):** 전문가위원회는 독일이 인도적 비자 프로그램 및 보충적 보호 기준 확대를 포함하여 기후이주를 위한 선제적 법적 체계를 개발할 것을 권고하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Federal_Administrative_Court_Leipzig_at_night_1_%28aka%29.jpg/1280px-Federal_Administrative_Court_Leipzig_at_night_1_%28aka%29.jpg" alt="밤의 라이프치히 연방행정법원 청사" loading="lazy" />
+<figcaption>라이프치히의 연방행정법원은 2010년 6월 29일 판결(10 C 10.09)에서 귀환국의 극심한 인도적 상황이 추방 금지 사유가 될 수 있다고 판단했다.<span class="credit">This file is licensed under the Creative Commons Attribution-Share Alike 2.5 Generic license. You are free: to share – to copy, distribut..., <a href="https://commons.wikimedia.org/wiki/File:Federal_Administrative_Court_Leipzig_at_night_1_(aka).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
+
 ## ECHR / EU 체계
 
 ### 협약 조항
 
 유럽인권협약은 기후이주에 적용 가능한 가장 발전된 지역 인권 체계를 제공한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 청사" loading="lazy" />
+<figcaption>Verein KlimaSeniorinnen Schweiz v. Switzerland(2024)를 포함한 스트라스부르 재판소의 제2조·제3조·제8조 판례는 기후 관련 위해가 있는 곳으로의 송환에 대한 보호의 틀을 이룬다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **제3조 -- 고문 및 비인도적이거나 굴욕적인 처우 또는 형벌의 금지:** 비인도적이거나 굴욕적인 처우에 해당하는 상황으로의 송환에 대한 절대적 금지는 ECHR 체계에서 가장 강력한 강제송환금지 보호이다. 유럽인권재판소는 제3조의 범위를 목적지 국가의 사회경제적 결핍(M.S.S. v. Belgium and Greece, 2011), 치료 접근이 없는 심각한 질병(Paposhvili v. Belgium, 대심원, 2016, App. No. 41738/10), 수용시설의 상황(Tarakhel v. Switzerland, 대심원, 2014, App. No. 29217/12)까지 점진적으로 확대하였다. 기후에 의한 극단적 결핍이 제3조를 관여시킬 수 있다.
 - **제2조 -- 생명권:** 국가는 환경적 위험을 포함한 예견 가능한 위험으로부터 생명을 보호할 적극적 의무를 진다. 환경재해(Budayeva v. Russia, 2008, App. No. 15339/02, 토사 유출 사망) 및 산업재해(Oneryildiz v. Turkey, 대심원, 2004, App. No. 48939/99, 폐기물 처리장 메탄 폭발)에 관한 유럽인권재판소의 판례는 알려진 환경적 위협에 대한 합리적 보호 조치의 미이행이 제2조를 위반함을 확립한다.

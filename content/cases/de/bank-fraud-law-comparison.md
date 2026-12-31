@@ -4,7 +4,8 @@ name: "Bankbetrug: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafrecht", "Finanzkriminalität", "Bankrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/U.S._Department_of_Justice_headquarters%2C_August_12%2C_2006.jpg/1280px-U.S._Department_of_Justice_headquarters%2C_August_12%2C_2006.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:U.S._Department_of_Justice_headquarters,_August_12,_2006.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bank_fraud"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ Das Gesetz über bestimmte Wirtschaftsstraftaten zielt auch auf Mitarbeiter von 
 
 **Woori-Bank-Unterschlagungsfall (2025):** Der Oberste Gerichtshof Koreas finalisierte strafrechtliche Urteile in einem Fall, der eine Unterschlagung von etwa 70 Mrd. Won bei der Woori Bank betraf. Die Hauptangeklagten wurden zu 15 bzw. 12 Jahren Freiheitsstrafe verurteilt, beide nach dem Gesetz über die verschärfte Bestrafung bestimmter Wirtschaftsstraftaten verurteilt.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/38/Woori_Bank-HQ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" alt="Zentrale der Woori Bank in Seoul" loading="lazy" />
+<figcaption>Die Zentrale der Woori Bank in Seoul; Unterschlagung durch Bankangestellte wird in Korea nach dem Gesetz über besondere Wirtschaftsstraftaten verschärft bestraft.<span class="credit">IRTC1015, <a href="https://commons.wikimedia.org/wiki/File:Woori_Bank-HQ.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Daewoo-Group-Bankkreditbetrug (1999-2006):** Daewoo-Gründer Kim Woo-choong wurde verurteilt, weil er Milliarden Dollar an betrügerischen Bankkrediten durch das Fälschen von Konten und die Verfälschung von etwa 43 Mrd. USD an Vermögenswerten erlangt hatte. Er wurde zu 10 Jahren Freiheitsstrafe verurteilt und musste 22 Mrd. USD verfallen lassen, was zur damaligen Zeit die größte Finanzbetrugsverfolgung in der koreanischen Geschichte darstellte.
 
 ### Verfahrensmerkmale
@@ -105,6 +111,11 @@ Darüber hinaus können Gerichte Wiedergutmachung nach dem Mandatory Victims Res
 ### Wegweisende Fälle
 
 **Loughrin v. United States, 573 U.S. 351 (2014):** Der Supreme Court entschied einstimmig, dass eine Verurteilung nach Section 1344(2) nicht den Nachweis durch die Regierung verlangt, dass der Angeklagte beabsichtigte, ein Finanzinstitut zu betrügen. Der Angeklagte hatte Schecks aus Briefkästen gestohlen, sie verändert und sie verwendet, um Einkäufe in Target-Geschäften zu tätigen, und dann die Artikel gegen Bargeld zurückgegeben. Das Gericht entschied, dass die Sprache "by means of" in Unterabsatz (2) die Reichweite des Statuts auf Fälle beschränkt, in denen die Falschdarstellung eine reale Verbindung zu einer bundesrechtlich versicherten Bank hat, was das Erfordernis des bundesrechtlichen Interesses erfüllt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Gebäude des US Supreme Court in Washington, D.C." loading="lazy" />
+<figcaption>Der US Supreme Court in Washington, D.C., dessen Entscheidungen die hier behandelten verfassungsrechtlichen Grenzen ziehen.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Shaw v. United States, 580 U.S. 63 (2016):** Der Supreme Court klärte, dass ein Schema zur Betrügung eines Bankkunden inhärent ein Schema zur Betrügung der Bank nach Section 1344(1) ist, weil die Bank ein Eigentumsinteresse an den Einlagen ihrer Kunden hat. Der Angeklagte hatte die Bankkontoinformationen eines Kunden erlangt und Gelder auf von ihm kontrollierte Konten transferiert. Das Gericht entschied, dass der Angeklagte nicht spezifisch beabsichtigt haben musste, die Bank zu schädigen, da das Eigentumsinteresse der Bank ausreichend war.
 
@@ -156,6 +167,11 @@ Geldstrafen werden in Deutschland nach dem Tagessatzsystem berechnet: Das Gerich
 
 **Wirecard-Skandal (2020-heute):** Der größte Finanzbetrugsfall der deutschen Nachkriegszeit betraf die Wirecard AG, ein Münchner Zahlungsabwicklungsunternehmen, das 1,9 Mrd. EUR an Vermögenswerten fingiert hatte. CEO Markus Braun wurde im Juni 2020 festgenommen und stand ab Dezember 2022 wegen Anklagepunkten einschließlich gewerbsmäßigen Betrugs, Bilanzfälschung, Marktmanipulation und Betrugs gegenüber Banken in Höhe von etwa 1,75 Mrd. EUR vor Gericht. Der frühere COO Jan Marsalek floh nach Belarus und steht weiterhin auf Europols Liste der meistgesuchten Personen mit einer Interpol-Red-Notice. Der Fall legte schwerwiegende regulatorische Versäumnisse bei der Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin) offen und löste umfassende Reformen der deutschen Finanzaufsicht aus.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg/1280px-Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg" alt="Ehemalige Wirecard-Zentrale in Aschheim bei München" loading="lazy" />
+<figcaption>Die frühere Wirecard-Zentrale in Aschheim; der Zusammenbruch 2020 wegen fehlender 1,9 Milliarden Euro wurde zum größten Bilanzbetrug der Nachkriegszeit.<span class="credit">Leo Molatore, <a href="https://commons.wikimedia.org/wiki/File:Wirecard_headquarters,_Aschheim_(49556187461).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **Flowtex-Skandal (1994-2000):** Flowtex Technologie mit Sitz in Ettlingen betrog deutsche Banken um etwa 1,5 Mrd. EUR durch ein Leasing-Schema mit fiktiven Horizontalbohrmaschinen. Firmengründer Manfred Schmider wurde wegen Betrugs verurteilt und zu über 11 Jahren Freiheitsstrafe verurteilt. Der Fall war vor Wirecard eine der größten Bankbetrugsverfolgungen in der deutschen Geschichte.
 
 ### Verfahrensmerkmale
@@ -172,6 +188,11 @@ Die Europäische Union behandelt Bankbetrug durch einen mehrschichtigen Rahmen v
 
 **Richtlinie (EU) 2017/1371 -- PIF-Richtlinie (Schutz der finanziellen Interessen der EU):**
 Am 5. Juli 2017 verabschiedet, harmonisiert diese Richtlinie Definitionen von Straftaten, die die finanziellen Interessen der EU beeinträchtigen, und legt Mindeststrafen fest. Sie umfasst Betrug (einschließlich grenzüberschreitenden Mehrwertsteuerbetrugs mit einem Gesamtschaden von mindestens 10 Mio. EUR), Korruption, Geldwäsche und Veruntreuung. Die Mitgliedstaaten müssen eine Höchststrafe von mindestens 4 Jahren Freiheitsstrafe vorsehen, wenn der finanzielle Schaden für den EU-Haushalt 100.000 EUR übersteigt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte" loading="lazy" />
+<figcaption>Der große Sitzungssaal des EGMR in Straßburg, in dem die hier zitierte Konventionsrechtsprechung ergangen ist.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Richtlinie (EU) 2019/713 -- Richtlinie über Betrug bei bargeldlosen Zahlungsmitteln:**
 Am 17. April 2019 verabschiedet, kriminalisiert diese Richtlinie Betrug und Fälschung bargeldloser Zahlungsmittel, einschließlich Bankkarten, elektronischer Überweisungen und virtueller Währungen. Sie verpflichtet die Mitgliedstaaten sicherzustellen, dass:

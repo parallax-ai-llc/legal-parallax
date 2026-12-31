@@ -4,7 +4,8 @@ name: "Metaverse Regulation: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Digital Governance"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Virtual_reality_headset.jpg/1280px-Virtual_reality_headset.jpg"
+imageCredit: "FloppaIngénieur, <a href=\"https://commons.wikimedia.org/wiki/File:Virtual_reality_headset.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Metaverse"
 lastUpdated: "2026-03-16"
@@ -125,6 +126,11 @@ The European Convention on Human Rights provides fundamental principles applicab
 - **Digital Markets Act (Regulation (EU) 2022/1925):** The DMA's gatekeeper obligations -- including interoperability requirements, prohibition of self-preferencing, and data portability -- could significantly reshape the metaverse ecosystem if immersive platforms are designated as gatekeepers. The European Commission's designation process for core platform services will determine the DMA's application to specific metaverse platforms.
 - **Data Act (Regulation (EU) 2023/2854):** The Data Act's provisions on data sharing and portability have direct implications for metaverse platforms, requiring that users be able to access and port their data (including user-generated content and virtual assets) between platforms.
 - **European Commission's Virtual Worlds Initiative (2023):** The Commission published a communication on "An EU initiative on Web 4.0 and virtual worlds: a head start in the next technological transition" (COM(2023) 442 final), outlining a strategy for European governance of virtual worlds based on openness, interoperability, and protection of fundamental rights. The initiative included a Citizens' Panel on Virtual Worlds (2023-2024) that produced recommendations on governance principles.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="Berlaymont building, headquarters of the European Commission, Brussels" loading="lazy" />
+<figcaption>Berlaymont building, headquarters of the European Commission, Brussels<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### Key Principles and Guidance
 

@@ -4,7 +4,8 @@ name: "Regulierung ausländischer Direktinvestitionen: Rechtsvergleichung im Glo
 date: "2026-03-17"
 nationality: "Globaler Süden"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Investitionsrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Makati_Skyline_August_2020.jpg/1280px-Makati_Skyline_August_2020.jpg"
+imageCredit: "PHCuber, <a href=\"https://commons.wikimedia.org/wiki/File:Makati_Skyline_August_2020.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_direct_investment"
 lastUpdated: "2026-03-17"
@@ -83,6 +84,11 @@ Nach der Kündigung von 58 bilateralen Investitionsabkommen ab 2016 verabschiede
 
 Nigerias Rahmen für Auslandsinvestitionen wird durch den Nigerian Investment Promotion Commission (NIPC) Act 1995 (Cap N117, LFN 2004), den Companies and Allied Matters Act 2020 (CAMA 2020) und den Foreign Exchange (Monitoring and Miscellaneous Provisions) Act 1995 geregelt. Der NIPC Act errichtete die Nigerian Investment Promotion Commission als zentrale Anlaufstelle für die Investitionsregistrierung und gewährt Garantien für die bedingungslose Rückführung von Kapital und Erträgen in frei konvertierbarer Währung (Abschnitt 24), Schutz vor Verstaatlichung und Enteignung, außer im nationalen Interesse mit angemessener Entschädigung (Abschnitt 25), sowie Zugang zu Streitbeilegung unter ICSID, UNCITRAL oder jeder bilateralen oder multilateralen Vereinbarung (Abschnitt 26).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Lagos_skyline_with_marina.jpg/1280px-Lagos_skyline_with_marina.jpg" alt="Die Skyline von Lagos, dem Wirtschaftszentrum Nigerias" loading="lazy" />
+<figcaption>Die Skyline von Lagos, dem Wirtschaftszentrum Nigerias<span class="credit">kopee15, <a href="https://commons.wikimedia.org/wiki/File:Lagos_skyline_with_marina.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 Allerdings erlegen Abschnitt 17 des NIPC Act und der Nigerian Oil and Gas Industry Content Development Act (NOGICD) 2010 Anforderungen an lokale Wertschöpfung auf. Der NOGICD verlangt, dass nigerianische Unternehmen in Öl- und Gasverträgen bevorzugt berücksichtigt werden, schreibt Mindestniveaus nigerianischen Inhalts vor (z. B. 80 % für Ingenieurdesign, 90 % für Fertigung und Schweißen) und errichtete das Nigerian Content Development and Monitoring Board (NCDMB).
 
 Der Petroleum Industry Act 2021 (PIA) reformierte den Upstream-, Midstream- und Downstream-Öl- und Gassektor, schuf die Nigerian Upstream Petroleum Regulatory Commission (NUPRC) und verlangt Host Community Development Trusts, die mit 3 % der Betriebsausgaben finanziert werden. Ausländische Beteiligung an der Upstream-Erdölförderung erfordert den Betrieb über eine in Nigeria eingetragene Gesellschaft.
@@ -131,6 +137,11 @@ Kolumbiens Auslandsinvestitionsregime, geregelt durch Dekret 2080 von 2000 (geä
 ### Indonesien
 
 Indonesiens Auslandsinvestitionsregime wurde durch das Omnibus-Gesetz zur Arbeitsplatzschaffung (Undang-Undang Cipta Kerja, Gesetz 11/2020, überarbeitet durch Regierungsverordnung anstelle eines Gesetzes 2/2022, ratifiziert durch Gesetz 6/2023) grundlegend umstrukturiert. Die traditionelle Daftar Negatif Investasi (DNI, Negativliste für Investitionen) wurde durch ein risikobasiertes Lizenzierungssystem nach Präsidialverordnung 10/2021 (Peraturan Presiden tentang Bidang Usaha Penanaman Modal, geändert durch PR 49/2021) ersetzt, das Wirtschaftszweige in die Kategorien Priorität, Offen und Geschlossen einteilt, mit spezifischen Bedingungen für ausländisches Eigentum.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Jakarta_skyline_2.jpg" alt="Die Skyline von Jakarta" loading="lazy" />
+<figcaption>Die Skyline von Jakarta<span class="credit">Stenly Lam, <a href="https://commons.wikimedia.org/wiki/File:Jakarta_skyline_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 Wesentliche Merkmale umfassen:
 

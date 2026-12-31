@@ -4,7 +4,8 @@ name: "Forderungsabtretung: Rechtsvergleichende Analyse"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Schuld- und Forderungsrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Promissory_Note_1774.jpg"
+imageCredit: "Broderick, Thomas, <a href=\"https://commons.wikimedia.org/wiki/File:Promissory_Note_1774.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Assignment_(law)"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ Die Abtretung von Forderungen (auch Zession oder Übertragung von Forderungen ge
 ### Rechtlicher Rahmen
 
 Das südkoreanische System der Forderungsabtretung ist im Koreanischen Zivilgesetzbuch (민법), Kapitel III, Abschnitt 1 zur Forderungsabtretung (채권양도, Artikel 449-459), kodifiziert. Der Rahmen balanciert das Recht des Zedenten zur Verfügung über Forderungen mit dem Interesse des Schuldners zu wissen, wem Leistung geschuldet ist, und dem Interesse Dritter an Transparenz aus.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Der Oberste Gerichtshof Koreas in Seocho-gu, Seoul." loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas in Seocho-gu, Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Abtretbarkeit (Artikel 449(1)):** Forderungen sind im Allgemeinen abtretbar (양도성). Der Zedent kann eine Forderung durch Vereinbarung zwischen Zedent und Zessionar an einen Dritten (den Zessionar) übertragen. Für die Wirksamkeit zwischen den Parteien ist keine Zustimmung oder Beteiligung des Schuldners erforderlich.
 
@@ -135,6 +141,11 @@ Bundesrecht beschränkt die Abtretung bestimmter Forderungen:
 
 Deutschland kodifiziert die Abtretung von Forderungen in den §§ 398-413 BGB und bietet einen Rahmen, der in seinen Formerfordernissen bemerkenswert einfach, in seiner praktischen Anwendung jedoch komplex ist, insbesondere im Kontext von Finanzierungstransaktionen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Der Bundesgerichtshof in Karlsruhe, Deutschlands oberstes Gericht in Zivil- und Strafsachen." loading="lazy" />
+<figcaption>Der Bundesgerichtshof in Karlsruhe, Deutschlands oberstes Gericht in Zivil- und Strafsachen.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **§ 398 BGB (Abtretung):** Eine Forderung kann vom Gläubiger (Zedent) durch Vereinbarung mit einem Dritten (Zessionar) auf diesen übertragen werden. Mit Abschluss des Vertrages tritt der Zessionar an die Stelle des bisherigen Gläubigers. Die Abtretung wird sofort mit der Vereinbarung wirksam; keine Übergabe, Eintragung, Benachrichtigung oder andere Formalität ist erforderlich.
 
 **§ 399 BGB (Nicht abtretbare Forderungen):** Eine Forderung kann nicht abgetreten werden, wenn die Leistung an einen anderen als den ursprünglichen Gläubiger ihren Inhalt verändern würde (z. B. Forderungen auf persönliche Dienste), oder wenn die Abtretung durch Vereinbarung zwischen Gläubiger und Schuldner ausgeschlossen ist (vertragliches Abtretungsverbot). Abtretungsverbote sind im deutschen Recht im Allgemeinen wirksam und schaffen eine erhebliche Beschränkung der Forderungsfinanzierung.
@@ -179,6 +190,11 @@ In der Insolvenz des Zedenten ist eine vor der Insolvenz abgeschlossene Abtretun
 Artikel 14 der Rom-I-Verordnung regelt das anwendbare Recht für freiwillige Forderungsabtretungen:
 
 **Artikel 14(1):** Das Verhältnis zwischen Zedent und Zessionar bei einer freiwilligen Abtretung einer Forderung gegen eine andere Person (den Schuldner) unterliegt dem Recht, das auf den Vertrag zwischen Zedent und Zessionar anwendbar ist. Dies umfasst die gegenseitigen Verpflichtungen von Zedent und Zessionar, die Bedingungen für die Wirksamkeit der Abtretung zwischen ihnen und ob die Abtretung ein Verkauf oder eine Sicherungsabtretung ist.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Der Gerichtshof der Europäischen Union in Luxemburg." loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Artikel 14(2):** Das auf die abgetretene Forderung anwendbare Recht bestimmt deren Abtretbarkeit, das Verhältnis zwischen Zessionar und Schuldner, die Bedingungen, unter denen die Abtretung dem Schuldner entgegengehalten werden kann, und ob die Verpflichtungen des Schuldners erloschen sind.
 

@@ -4,7 +4,8 @@ name: "暗黑模式监管：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "消费者保护"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Federal_Trade_Commission_Building.jpg/1280px-Federal_Trade_Commission_Building.jpg"
+imageCredit: "Carol M. Highsmith, <a href=\"https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dark_pattern"
 lastUpdated: "2026-03-16"
@@ -52,6 +53,11 @@ lastUpdated: "2026-03-16"
 - **KCC诉Naver案（2024年）：** KCC因其搜索门户网站上操纵性的cookie同意横幅对Naver发出整改令，该横幅使用不对称按钮设计（明亮的绿色"全部接受"按钮与小号灰色"管理设置"文字链接）并预选非必要cookie，违反了PIPA同意要求。
 
 - **PIPC对Kakao的行政处罚（2023年）：** PIPC因Kakao将定向广告同意与核心消息服务功能同意捆绑在一起，构成PIPA第15条下的"强制行为"暗黑模式，对其处以1.5亿韩元罚款。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="对欺骗性订阅和退订设计进行处罚的韩国公平交易委员会" loading="lazy" />
+<figcaption>对欺骗性订阅和退订设计进行处罚的韩国公平交易委员会<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 美国
 
@@ -119,6 +125,11 @@ lastUpdated: "2026-03-16"
 
 - **北莱茵-威斯特法伦州数据保护专员诉多家电商运营商案（2024年）：** 北莱茵-威斯特法伦州数据保护和信息自由专员对在德国运营的15家主要电商平台发出行政命令，针对使用暗黑模式的欺骗性cookie同意界面，包括不对称设计、偏向接受的情绪化语言以及故意混淆的切换状态。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/141019_Kammergericht_Berlin.jpg/1280px-141019_Kammergericht_Berlin.jpg" alt="审理德国消费者组织联合会（vzbv）诉谷歌同意界面设计案的柏林高等法院（Kammergericht）" loading="lazy" />
+<figcaption>审理德国消费者组织联合会（vzbv）诉谷歌同意界面设计案的柏林高等法院（Kammergericht）<span class="credit">Ansgar Koreng, <a href="https://commons.wikimedia.org/wiki/File:141019_Kammergericht_Berlin.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院/欧盟框架
 
 ### 公约条款
@@ -142,6 +153,11 @@ lastUpdated: "2026-03-16"
 - **《消费者权利指令》（2011/83/EU，经《综合指令》2019/2161修正）：** 第6a条禁止"双重品质"欺骗和隐藏收费。第22条要求对超出主要合同义务的任何额外付款获得明示同意（而非默认选择加入）。Directive (EU) 2019/2161（"综合指令"）的修正将跨境侵权的处罚加强至至少年营业额的4%。
 
 - **《不正当商业行为指令》（2005/29/EC, UCPD）：** 附件一包含31种在任何情况下均被视为不正当的商业行为"黑名单"，其中多项直接涉及暗黑模式：第7项（虚假限时优惠）、第20项（将产品描述为"免费"但实际并非如此）、第26项（持续和不受欢迎的招揽）。欧盟委员会2021年关于UCPD解释的指南专门涉及数字暗黑模式。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="通过包含禁止“黑暗模式”条款的《数字服务法》的斯特拉斯堡欧洲议会" loading="lazy" />
+<figcaption>通过包含禁止“黑暗模式”条款的《数字服务法》的斯特拉斯堡欧洲议会<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 关键判例法
 

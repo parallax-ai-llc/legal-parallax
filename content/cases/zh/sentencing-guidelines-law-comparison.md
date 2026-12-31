@@ -4,7 +4,8 @@ name: "量刑指南：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑事诉讼", "司法行政", "刑罚学"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Thurgood_Marshall_Federal_Judiciary_Building_photo_Don_Ramey_Logan.jpg/1280px-Thurgood_Marshall_Federal_Judiciary_Building_photo_Don_Ramey_Logan.jpg"
+imageCredit: "Don Ramey Logan, <a href=\"https://commons.wikimedia.org/wiki/File:Thurgood_Marshall_Federal_Judiciary_Building_photo_Don_Ramey_Logan.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sentencing_guidelines"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的量刑指南体系通过2007年对《法院组织法》（법원조직법）的修正案建立，在大法院下设量刑委员会（양형위원회）作为咨询机构。委员会于2009年发布了第一批指南，最初涵盖杀人（살인）、贿赂（뇌물）和性犯罪（성범죄）。该体系已逐步扩展到四十多个犯罪类别，包括诈骗（사기）、侵占（횡령）、毒品犯罪（마약）、家庭暴力（가정폭력）和致人死伤的交通事故（교통사고）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院。2007年在大法院下设立的量刑委员会负责制定量刑标准。" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院。2007年在大法院下设立的量刑委员会负责制定量刑标准。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 指南结构
 
@@ -76,6 +82,11 @@ lastUpdated: "2026-03-11"
 
 联邦量刑指南体系由1984年《量刑改革法》（28 U.S.C. Sections 991-998）建立，该法在司法部门内设立了美国量刑委员会作为独立机构。委员会制定了《联邦量刑指南手册》（USSG），于1987年11月1日生效。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="华盛顿特区的美国联邦最高法院大楼。United States v. Booker案(2005年)使联邦量刑指南成为参考性规定。" loading="lazy" />
+<figcaption>华盛顿特区的美国联邦最高法院大楼。United States v. Booker案(2005年)使联邦量刑指南成为参考性规定。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Booker案前的强制体系（1987-2005年）：**指南为强制性的，要求法官在计算的幅度内量刑，除非存在USSG Section 5K规定的特定偏离理由。偏离须书面说明并接受上诉审查。
 
 **Booker案后的建议体系（2005年至今）：**最高法院在United States v. Booker, 543 U.S. 220 (2005)案中裁定，指南的强制适用违反了第六修正案的陪审团审判权，因为法官被要求认定陪审团裁决所不支持的、导致加重量刑的事实。救济意见删除了强制性条款，使指南变为建议性的。法官仍须计算指南幅度并将其与18 U.S.C. Section 3553(a)规定的因素一并考虑。
@@ -117,6 +128,11 @@ lastUpdated: "2026-03-11"
 
 德国不采用委员会制的量刑指南体系。相反，量刑通过《刑法典》（StGB）——特别是第46至50条——建立的原则性框架运作，法官享有重大自由裁量权，并受联邦最高法院（Bundesgerichtshof, BGH）上诉判例的指导。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国联邦最高法院(BGH)。德国量刑基于《刑法典》第46条的法官裁量,并由该院审查。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院(BGH)。德国量刑基于《刑法典》第46条的法官裁量,并由该院审查。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **StGB第46条——量刑原则（Grundsätze der Strafzumessung）：**
 
 第46条第1款规定"犯罪人的罪责是量刑的基础"（Die Schuld des Täters ist Grundlage für die Zumessung der Strafe）。量刑还必须考虑刑罚对犯罪人未来社会生活可预期产生的影响（积极的特别预防）。
@@ -152,6 +168,11 @@ BGH发展了Spielraumtheorie（裁量幅度理论或边际理论）作为主导�
 ### ECHR第7条——法无明文规定不处罚
 
 第7条第1款规定："任何人不得因在行为时根据国内法或国际法不构成刑事犯罪的作为或不作为而被认定有罪。亦不得施加重于犯罪行为时所适用之刑罚。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧洲人权法院的审判庭。Vinter v. UK案(2013年)要求终身监禁须有复审可能。" loading="lazy" />
+<figcaption>欧洲人权法院的审判庭。Vinter v. UK案(2013年)要求终身监禁须有复审可能。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ECHR将第7条解释为要求刑事处罚具有充分的可预见性。在Kafkaris v. Cyprus (2008)案中，大审判庭裁定在减刑政策变更后施加的终身监禁不违反第7条，但强调了管辖量刑的法律必须足够明确和可预见。
 

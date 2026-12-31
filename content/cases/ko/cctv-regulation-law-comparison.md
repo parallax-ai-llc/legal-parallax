@@ -4,7 +4,8 @@ name: "CCTV 규제: 관할권 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["프라이버시법", "공공 안전", "기술법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/CCTV_dome_camera_subway_Rotterdam.jpg/1280px-CCTV_dome_camera_subway_Rotterdam.jpg"
+imageCredit: "Sanderflight, <a href=\"https://commons.wikimedia.org/wiki/File:CCTV_dome_camera_subway_Rotterdam.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Closed-circuit_television"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-11"
 ### 헌법재판소
 
 **헌법재판소 결정 2017헌마1356(2020):** 재판소는 공공 시위 지역에서의 경찰 CCTV 감시에 대한 이의를 다루며, 공공 집회에 대한 CCTV 감시 자체가 집회의 자유(제21조) 또는 프라이버시(제17조)를 침해하지 않으나, 합리적 의심 없이 시위 참가자를 구체적으로 대상으로 하는 체계적 감시는 헌법적 권리에 대한 위축 효과를 가질 수 있으며 비례성 평가가 필요하다고 판시했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="서울의 헌법재판소 청사" loading="lazy" />
+<figcaption>헌법재판소는 2017헌마1356 결정(2020)에서 집회 참가자를 겨냥한 체계적 CCTV 감시가 집회의 자유를 위축시킬 수 있다고 지적했다.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 미국
 
@@ -115,6 +121,11 @@ BfDI와 주 차원의 데이터보호 기관(Landesdatenschutzbeauftragte)은 CC
 
 독일 경찰은 주 경찰법에 따라 CCTV 시스템을 운영한다. 가장 논란이 된 적용은 자동화된 안면 인식이다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg/1280px-Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg" alt="얼굴인식 시범운영 당시의 베를린 쥐트크로이츠역" loading="lazy" />
+<figcaption>베를린 쥐트크로이츠역에서 연방경찰이 실시한 자동 얼굴인식 시범사업(2017-2018)은 이 기술에 대한 특별한 법적 근거가 필요한지에 관한 독일 내 논쟁을 촉발했다.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **연방헌법재판소(계류 중, 2025):** 연방헌법재판소는 여러 독일 도시의 시범 프로그램에 대한 이의 제기에 이어 공적 공간에서의 실시간 안면 인식의 합헌성에 대해 판결할 것으로 예상된다. 함부르크 행정법원은 2019년에 경찰의 공공 행사에서의 안면 인식 사용이 일반 경찰 권한을 넘어서는 특정 법적 근거를 요구한다고 판결했다.
 
 ## ECHR / EU
@@ -132,6 +143,11 @@ GDPR은 개인정보의 처리를 구성하는 영상 감시(식별 가능한 �
 
 2024년 6월 13일에 채택된 AI법은 공적 공간에서의 생체 인식에 중요한 제한을 도입한다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="스트라스부르 유럽의회 반원형 회의장" loading="lazy" />
+<figcaption>2024년 채택된 AI법은 공개적으로 접근 가능한 장소에서의 실시간 원격 생체인식을 엄격히 제한한다.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **제5조 제1항 (d)~(h)(금지되는 AI 관행):** 이 법은 법 집행 목적의 공중 접근 가능 공간에서의 실시간 원격 생체 인식 시스템 사용을 금지하되, 좁게 정의된 상황은 예외로 한다: 실종 아동을 포함한 특정 범죄 피해자 수색; 생명 또는 신체적 안전에 대한 특정적이고, 실질적이며, 급박한 위협 또는 진정한, 현존하는 또는 예측 가능한 테러 공격의 방지; 특정 중대 범죄의 용의자 식별. 허용되는 사용도 사법 기관 또는 독립적 행정 기관의 사전 승인을 요구한다.
 
 **제5조 제2항:** 법 집행을 위한 사후(소급) 생체 인식은 AI법 제3편에 따른 광범위한 요건의 준수를 요구하는 고위험 AI 시스템으로 분류된다.
@@ -139,6 +155,11 @@ GDPR은 개인정보의 처리를 구성하는 영상 감시(식별 가능한 �
 ### ECHR 제8조 판례
 
 **Peck v. United Kingdom(Application No. 44647/98, 2003년 1월 28일):** 법원은 지방의회가 공적 거리에서 신청인의 자살 시도 CCTV 영상을 언론에 공개한 사건에서 제8조 위반을 인정했다. 법원은 공적 장소에서의 촬영 자체가 제8조에 대한 간섭을 구성하지 않으나, 영상의 공개 및 게시는 그러한 간섭을 구성하며 "민주 사회에서 필요한" 것이 아니었다고 판시했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 재판소는 Peck v. United Kingdom(2003)에서 CCTV 영상을 언론에 공개한 것이 제8조 위반이라고 판단했다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Antovic and Mirkovic v. Montenegro(Application No. 70838/13, 2017년 11월 28일):** 법원은 대학이 교수의 수업을 감시하기 위해 강의실에 CCTV를 설치한 사건에서 제8조 위반을 인정했다. 법원은 "사생활"의 개념이 직업적 활동과 공적 맥락에서 타인과의 상호작용에까지 확장되므로, 이 감시가 신청인의 사생활에 대한 간섭을 구성한다고 판시했다.
 

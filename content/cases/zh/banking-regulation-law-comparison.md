@@ -4,7 +4,8 @@ name: "银行监管：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["银行法", "金融监管", "行政法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg/1280px-Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg"
+imageCredit: "AgnosticPreachersKid, <a href=\"https://commons.wikimedia.org/wiki/File:Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bank_regulation"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的银行监管框架在1997年亚洲金融危机后进行了全面重组。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/36/Bank_of_Korea_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" alt="首尔的韩国银行总部" loading="lazy" />
+<figcaption>首尔的韩国银行。韩国的银行监管由其与金融委员会、金融监督院分担。<span class="credit">Otraff, <a href="https://commons.wikimedia.org/wiki/File:Bank_of_Korea_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **银行法（은행법）：** 1991年最初颁布，管辖银行机构的设立、运营和管理。第8条要求FSC授权设立银行，全国性银行最低资本要求为1000亿韩元，地方银行为250亿韩元。第15条施加所有权限制：未经FSC批准，单一股东不得持有全国性银行10%以上的表决权股份，地方银行上限为15%。
 
@@ -72,6 +78,11 @@ lastUpdated: "2026-03-11"
 
 德国的银行监管由Kreditwesengesetz (KWG)管辖。自2014年11月起，重要的德国银行由ECB在Single Supervisory Mechanism下直接监管。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Bafin_Frankfurt.jpg/1280px-Bafin_Frankfurt.jpg" alt="法兰克福的德国联邦金融监管局（BaFin）大楼" loading="lazy" />
+<figcaption>位于法兰克福的联邦金融监管局（BaFin），依据《银行法》（KWG）与德国央行共同监管银行。<span class="credit">Asdrubal, <a href="https://commons.wikimedia.org/wiki/File:Bafin_Frankfurt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **三支柱银行体系：** 德国的银行部门独特地分为三大支柱：私人商业银行、公共部门银行（Sparkassen和Landesbanken）以及合作银行（Genossenschaftsbanken）。每个支柱都有自己的机构保障机制（Sicherungseinrichtung），提供超出法定最低限度的存款保护。
 
 **欧洲银行联盟整合：** 自2014年以来，重要的德国银行（资产超过300亿欧元或占国内GDP 20%以上的银行）由ECB在SSM下直接监管。截至2025年，ECB直接监管21个重要的德国银行集团。
@@ -81,6 +92,11 @@ lastUpdated: "2026-03-11"
 ### 欧盟银行联盟架构
 
 **支柱1——Single Supervisory Mechanism (SSM)：** Council Regulation (EU) No 1024/2013赋予ECB特定的监管任务。ECB直接监管欧元区约110家重要机构，覆盖约82%的银行资产。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Frankfurt_am_Main%2C_Seat_of_the_European_Central_Bank_%28Skytower_%28ECB%29%29.jpg/1280px-Frankfurt_am_Main%2C_Seat_of_the_European_Central_Bank_%28Skytower_%28ECB%29%29.jpg" alt="法兰克福的欧洲中央银行总部" loading="lazy" />
+<figcaption>位于法兰克福的欧洲中央银行，自2014年起通过单一监管机制直接监管欧元区重要银行。<span class="credit">Dr. Thomas Liptak, <a href="https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Seat_of_the_European_Central_Bank_(Skytower_(ECB)).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **支柱2——Single Resolution Mechanism (SRM)：** Regulation (EU) No 806/2014设立SRB，授权其处置破产银行。Single Resolution Fund由银行缴款建立，于2024年达到约800亿欧元的目标水平。
 

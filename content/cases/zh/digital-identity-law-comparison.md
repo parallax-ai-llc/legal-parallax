@@ -4,7 +4,8 @@ name: "数字身份监管：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "隐私与身份"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Neuer_deutscher_Personalausweis_ab_1._November_2010%2C_Vorderseite_%28Muster%29.jpg"
+imageCredit: "Bundesministerium des Innern (Berlin), <a href=\"https://commons.wikimedia.org/wiki/File:Neuer_deutscher_Personalausweis_ab_1._November_2010,_Vorderseite_(Muster).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Digital_identity"
 lastUpdated: "2026-03-16"
@@ -58,6 +59,11 @@ lastUpdated: "2026-03-16"
 - **宪法法院RRN判决（2015年，2011헌마731）：** 宪法法院裁定，政府未能为RRN系统建立充分保障措施，侵犯了信息自决权（정보자기결정권）这一宪法权利，命令国会制定限制私人实体收集RRN的立法。这一里程碑判决导致了2014年PIPA修正案，并从根本上重塑了韩国的数字身份政策。
 - **韩国国家警察厅面部识别调查（2024年）：** 个人信息保护委员会调查了韩国国家警察厅在公共活动中部署面部识别身份系统的行为，认定该系统处理生物特征数据缺乏PIPA第23条下的充分法律依据，命令暂停用于人群监控的实时面部识别。
 - **移动运营商身份验证数据泄露（2023年）：** 个人信息保护委员会对LG U+处以68亿韩元（约510万美元）罚款，原因是数据泄露暴露了1800万用户的身份验证记录，包括姓名、RRN和电话号码，这是当时韩国历史上最大的数据保护罚款。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="在2015年关于居民登记号码制度的裁定中援引个人信息自决权的韩国宪法法院" loading="lazy" />
+<figcaption>在2015年关于居民登记号码制度的裁定中援引个人信息自决权的韩国宪法法院<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 美国
 
@@ -125,6 +131,11 @@ lastUpdated: "2026-03-16"
 - **BSI Smart-eID安全评估（2024年）：** BSI对Smart-eID解决方案（将eID凭证存储在智能手机的安全元件上而非要求实体证件）进行了安全评估，根据eIDAS将其认证为"实质性"保证级别，并确定了达到"高"保证级别的条件。
 - **汉堡数据保护官视频身份识别裁决（2023年）：** 汉堡数据保护专员裁定，银行和电信提供商用于远程身份验证的视频身份识别程序（VideoIdent）必须符合GDPR的透明度和数据最小化要求，禁止在验证交易之外留存完整的视频录像。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="在人口普查案判决（1983年）中确立信息自决权的德国联邦宪法法院" loading="lazy" />
+<figcaption>在人口普查案判决（1983年）中确立信息自决权的德国联邦宪法法院<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / 欧盟框架
 
 ### 公约条款
@@ -151,12 +162,22 @@ lastUpdated: "2026-03-16"
   - **第25条——设计时数据保护：** 要求数字身份系统从设计阶段就实施数据保护原则（最小化、目的限制、存储限制）。
   - **第35条——数据保护影响评估：** 出于身份识别目的处理生物特征数据触发强制性DPIA要求。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Berlaymont_EU_Building-Brussels.jpg/1280px-Berlaymont_EU_Building-Brussels.jpg" alt="根据eIDAS 2.0提出欧洲数字身份钱包的布鲁塞尔欧盟委员会" loading="lazy" />
+<figcaption>根据eIDAS 2.0提出欧洲数字身份钱包的布鲁塞尔欧盟委员会<span class="credit">acediscovery, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_EU_Building-Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 主要判例法和决定
 
 - **S. and Marper v. United Kingdom（欧洲人权法院，大审判庭，2008年）：** 确立全面生物特征数据留存违反ECHR第8条的里程碑判决，对国家身份数据库的设计具有直接影响。
 - **CJEU, Joined Cases C-511/18, C-512/18 and C-520/18, La Quadrature du Net (2020)：** CJEU裁定，对与身份相关的元数据进行普遍和不加区分的留存违反欧盟基本权利，确立了适用于数字身份交易日志记录的原则。
 - **CJEU, Case C-205/21, Ministerstvo na vatreshnite raboti (2023)：** CJEU就警方使用生物特征身份数据库的条件作出裁决，要求访问限于真实且现存或可预见的严重威胁情形，具有比例性，并受司法或独立审查。
 - **EDPB关于EUDI钱包的意见（2024年）：** 欧洲数据保护委员会就EUDI钱包实施法案发表意见，强调需要强有力的不可关联性（防止钱包交易的关联），每次披露均需用户同意，并禁止钱包提供商进行集中化交易日志记录。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

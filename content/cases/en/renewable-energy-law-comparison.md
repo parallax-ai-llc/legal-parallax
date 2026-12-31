@@ -4,7 +4,8 @@ name: "Renewable Energy Mandates: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Energy Law", "Environmental Law", "Climate Policy"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Alpha_Ventus_Windmills.JPG/1280px-Alpha_Ventus_Windmills.JPG"
+imageCredit: "SteKrueBe, <a href=\"https://commons.wikimedia.org/wiki/File:Alpha_Ventus_Windmills.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Renewable_energy"
 lastUpdated: "2026-03-11"
@@ -61,6 +62,11 @@ South Korea's renewable energy transition faces distinctive structural challenge
 
 The United States lacks a comprehensive federal renewable energy mandate, resulting in a fragmented regulatory landscape driven primarily by state-level action and federal tax incentives.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/San_gorgonio_pass_wind_farm_california_pano.jpg/1280px-San_gorgonio_pass_wind_farm_california_pano.jpg" alt="The San Gorgonio Pass wind farm in California." loading="lazy" />
+<figcaption>The San Gorgonio Pass wind farm in California.<span class="credit">Matthew Field, <a href="https://commons.wikimedia.org/wiki/File:San_gorgonio_pass_wind_farm_california_pano.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **State Renewable Portfolio Standards:** As of 2026, thirty states plus the District of Columbia maintain mandatory RPS programs, and an additional seven states have voluntary renewable energy goals.
 
 | State | Target | Year | Key Features |
@@ -91,6 +97,11 @@ The Federal Energy Regulatory Commission (FERC) regulates interstate electricity
 
 Germany's Energiewende (energy transition) is anchored in the Renewable Energy Sources Act (EEG) and the Federal Climate Protection Act.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/SolarparkEggebek.jpg/1280px-SolarparkEggebek.jpg" alt="A solar park in Eggebek, Schleswig-Holstein." loading="lazy" />
+<figcaption>A solar park in Eggebek, Schleswig-Holstein.<span class="credit">Schirello, <a href="https://commons.wikimedia.org/wiki/File:SolarparkEggebek.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Erneuerbare-Energien-Gesetz (EEG):** First enacted on April 1, 2000, the EEG established the global model for feed-in tariff systems. The original law guaranteed renewable energy generators fixed prices for twenty years, with grid operators required to purchase all renewable electricity at above-market rates. The law has been comprehensively reformed multiple times:
 
 | Version | Key Changes |
@@ -109,6 +120,11 @@ Germany's Energiewende (energy transition) is anchored in the Renewable Energy S
 ### Neubauer Decision (BVerfG, 2021)
 
 The Federal Constitutional Court's Neubauer decision is one of the most significant climate law rulings globally. The Court held that the original KSG's 2030 reduction targets were constitutionally insufficient because they effectively shifted the burden of emissions reduction to future generations, violating the complainants' fundamental rights under Article 20a GG (state obligation to protect natural foundations of life) in conjunction with Article 2(1) GG (right to free development of personality). The Court found that insufficient near-term action would necessitate drastic restrictions on freedoms in later years, constituting a constitutionally impermissible "advance interference" (eingriffsähnliche Vorwirkung) with future liberties.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="The Federal Constitutional Court in Karlsruhe, which decided Neubauer in 2021." loading="lazy" />
+<figcaption>The Federal Constitutional Court in Karlsruhe, which decided Neubauer in 2021.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Permitting Reform
 
@@ -137,6 +153,11 @@ Regulation (EU) 2021/1119 (European Climate Law) established the EU's binding co
 
 In Verein KlimaSeniorinnen Schweiz and Others v. Switzerland (Application No. 53600/20, Grand Chamber Judgment of April 9, 2024), the European Court of Human Rights established for the first time that states have positive obligations under Article 8 (right to respect for private and family life) to protect individuals from the adverse effects of climate change. The Court found that Switzerland had violated Article 8 by failing to adopt sufficient measures to mitigate climate change, including by failing to quantify national greenhouse gas emission limits through a carbon budget or other means and by failing to meet past emission reduction targets. The judgment has significant implications for renewable energy mandates, as inadequate promotion of renewables may now constitute a Convention violation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="The Grand Chamber courtroom of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Grand Chamber courtroom of the European Court of Human Rights.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### EU Emissions Trading System
 
 The EU ETS, established by Directive 2003/87/EC and reformed by Directive (EU) 2023/959, is the world's largest carbon market. The ETS Phase IV (2021-2030) introduces a linear reduction factor of 4.3% annually, reducing the overall cap to achieve 62% emissions reduction in ETS sectors by 2030 relative to 2005. The carbon price, which exceeded 100 euros per tonne in 2023, creates economic incentives favoring renewable energy over fossil fuel generation.
@@ -158,6 +179,11 @@ Germany's Neubauer decision and the ECHR's KlimaSeniorinnen judgment have create
 ### Grid Integration Challenges
 
 All jurisdictions face the common challenge of integrating variable renewable energy into electricity grids designed for dispatchable fossil fuel and nuclear generation. Germany's curtailment of wind power in northern regions due to insufficient north-south transmission capacity, the U.S. interconnection queue backlog, and South Korea's energy island status all illustrate different facets of this technical challenge.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Dolwin_Beta_%2814823021740%29.jpg/1280px-Dolwin_Beta_%2814823021740%29.jpg" alt="The DolWin beta offshore converter platform linking North Sea wind farms to the grid." loading="lazy" />
+<figcaption>The DolWin beta offshore converter platform linking North Sea wind farms to the grid.<span class="credit">Sten Dueland from Haugesund and Stavanger, Norway, <a href="https://commons.wikimedia.org/wiki/File:Dolwin_Beta_(14823021740).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## Timeline
 

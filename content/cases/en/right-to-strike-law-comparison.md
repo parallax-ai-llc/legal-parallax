@@ -4,7 +4,8 @@ name: "Right to Strike: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Labor Law", "Constitutional Law", "Industrial Relations"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Munk%C3%A1csy_Sztr%C3%A1jk_1895.JPG/1280px-Munk%C3%A1csy_Sztr%C3%A1jk_1895.JPG"
+imageCredit: "Mihály Munkácsy, <a href=\"https://commons.wikimedia.org/wiki/File:Munk%C3%A1csy_Sztr%C3%A1jk_1895.JPG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Strike_action"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ Article 314 of the Criminal Act (형법) criminalizes "obstruction of business" 
 
 The 2022-2023 truckers' strike (화물연대 파업), led by the Cargo Truckers Solidarity Union, resulted in the government invoking its first-ever "start-work" order (업무개시명령) under the Trucking Transport Business Act, directing strikers to return to work under threat of license revocation. This executive intervention was criticized by labor organizations as undermining the constitutional right to strike.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/2013-12-28_KCTU_General_Strike_Flags.jpg" alt="Flags at the KCTU general strike rally in Seoul, December 2013." loading="lazy" />
+<figcaption>Flags at the KCTU general strike rally in Seoul, December 2013.<span class="credit">Salamander724, <a href="https://commons.wikimedia.org/wiki/File:2013-12-28_KCTU_General_Strike_Flags.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## United States
 
 ### Legal Framework
@@ -93,9 +99,19 @@ The Supreme Court's decision in NLRB v. Mackay Radio & Telegraph Co., 304 U.S. 3
 
 Federal employees are prohibited from striking under 5 U.S.C. Section 7311 and Executive Order 10988. President Ronald Reagan's firing of 11,345 striking air traffic controllers (PATCO strike) on August 5, 1981, remains the most significant enforcement action. Most states prohibit public employee strikes, with penalties ranging from fines to automatic termination. A handful of states (including Alaska, California, Hawaii, Illinois, Montana, Ohio, Oregon, Pennsylvania, and Vermont) permit some categories of public employees to strike, typically excluding law enforcement, firefighters, and essential service workers.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Reagan_speaks_on_air_traffic_controllers_strike_1981.jpg" alt="President Reagan announces the dismissal of striking PATCO controllers, 1981." loading="lazy" />
+<figcaption>President Reagan announces the dismissal of striking PATCO controllers, 1981.<span class="credit">White House Photo Office, <a href="https://commons.wikimedia.org/wiki/File:Reagan_speaks_on_air_traffic_controllers_strike_1981.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Cooling-Off Periods
 
 The Railway Labor Act (RLA) of 1926, governing railroads and airlines, imposes extensive pre-strike procedures including mediation by the National Mediation Board and a 30-day cooling-off period. The President may appoint a Presidential Emergency Board to investigate and recommend settlement terms. Under the Taft-Hartley Act Section 206, the President may obtain an 80-day injunction against strikes that "imperil the national health or safety."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/David_Dubinsky_gives_a_speech_against_the_Hartley-Taft_bill%2C_with_Luigi_Antonini_in_the_audience%2C_May_4%2C_1947._%285278798677%29.jpg/1280px-David_Dubinsky_gives_a_speech_against_the_Hartley-Taft_bill%2C_with_Luigi_Antonini_in_the_audience%2C_May_4%2C_1947._%285278798677%29.jpg" alt="Union leader David Dubinsky speaks against the Taft–Hartley bill, 1947." loading="lazy" />
+<figcaption>Union leader David Dubinsky speaks against the Taft–Hartley bill, 1947.<span class="credit">Kheel Center, <a href="https://commons.wikimedia.org/wiki/File:David_Dubinsky_gives_a_speech_against_the_Hartley-Taft_bill,_with_Luigi_Antonini_in_the_audience,_May_4,_1947._(5278798677).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## Germany
 
@@ -106,6 +122,11 @@ The right to strike in Germany is not codified in any statute. It is derived fro
 ### Judicially Developed Principles
 
 **Tarifbezug (Collective Agreement Nexus):** Strikes may only be called to achieve objectives that can be regulated in a collective agreement (Tarifvertrag). Political strikes -- strikes aimed at influencing government policy rather than achieving contractual terms -- are unlawful. This principle was established in the BAG's 1955 Schleswig-Holstein Metal Workers decision.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Bundesarbeitsgericht_DSC_3338_b.jpg/1280px-Bundesarbeitsgericht_DSC_3338_b.jpg" alt="The Federal Labour Court (Bundesarbeitsgericht), which developed German strike law." loading="lazy" />
+<figcaption>The Federal Labour Court (Bundesarbeitsgericht), which developed German strike law.<span class="credit">Alupus, <a href="https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht_DSC_3338_b.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Friedenspflicht (Peace Obligation):** During the term of a valid collective agreement, both parties are bound by a peace obligation (Friedenspflicht) prohibiting strikes and lockouts on matters covered by the agreement. Strikes may only occur after the agreement expires or regarding matters not covered by the agreement.
 
@@ -131,11 +152,21 @@ Civil servants (Beamte) are categorically prohibited from striking under the tra
 
 The 2023-2024 wave of strikes in Germany included unprecedented action by the Gewerkschaft Deutscher Lokomotivführer (GDL) against Deutsche Bahn, involving multiple rounds of strikes lasting up to five consecutive days -- testing the boundaries of proportionality. ver.di's 2023 public transport strike, coordinated with the climate movement's Fridays for Future protest, raised questions about the permissibility of "mixed" strikes combining trade-union and political objectives.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Berlin%2C_Mitte%2C_Paula-Thiede-Ufer%2C_Verdi-Bundesverwaltung_01.jpg/1280px-Berlin%2C_Mitte%2C_Paula-Thiede-Ufer%2C_Verdi-Bundesverwaltung_01.jpg" alt="ver.di headquarters in Berlin." loading="lazy" />
+<figcaption>ver.di headquarters in Berlin.<span class="credit">Jörg Zägel, <a href="https://commons.wikimedia.org/wiki/File:Berlin,_Mitte,_Paula-Thiede-Ufer,_Verdi-Bundesverwaltung_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### ECHR Article 11
 
 **Enerji Yapı-Yol Sen v. Turkey (Application No. 68959/01, Judgment of April 21, 2009):** The Court found that Turkey's blanket prohibition on public servants' participation in a one-day national strike violated Article 11. The judgment established that the right to strike is an essential element of freedom of association under Article 11, though it may be subject to restrictions that are "necessary in a democratic society."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Demir and Baykara v. Turkey (2008):** While primarily addressing collective bargaining rights, the Grand Chamber's expansive interpretation of Article 11 incorporated international labor standards, including ILO Conventions and the European Social Charter, into the assessment of Article 11 obligations.
 

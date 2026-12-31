@@ -4,7 +4,8 @@ name: "언론의 자유: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["헌법", "미디어법", "표현의 자유"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Double_Octuple_Newspaper_Press.jpg/1280px-Double_Octuple_Newspaper_Press.jpg"
+imageCredit: "Sue Clark, <a href=\"https://commons.wikimedia.org/wiki/File:Double_Octuple_Newspaper_Press.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_the_press"
 lastUpdated: "2026-03-11"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-11"
 
 대한민국의 형사적 명예훼손 제도는 언론의 자유에 대한 가장 중대한 법적 위협이 된다. 형법 제307조는 공연히 사실을 적시하여 명예를 훼손한 경우를 범죄로 규정하며, 진실한 사실에 대해 최대 2년, 허위 사실에 대해 최대 5년의 징역형을 규정한다. 제309조는 출판물에 의한 명예훼손에 가중처벌을 부과하여, 진실한 사실에 대해 최대 3년, 허위 사실에 대해 최대 7년의 징역형을 규정한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="서울의 헌법재판소 청사" loading="lazy" />
+<figcaption>서울의 헌법재판소 청사<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 대법원은 해당 진술이 공공의 이익에 관한 것이고 진술자가 진실이라고 믿을 만한 상당한 이유가 있는 경우 명예훼손이 처벌되지 않는 "공익" 항변을 발전시켜 왔다. 그러나 입증책임이 피고에게 있어 기자에 대한 비대칭적 압력을 야기한다.
 
 ### 최근 동향
@@ -56,6 +62,11 @@ lastUpdated: "2026-03-11"
 
 **Nebraska Press Association v. Stuart, 427 U.S. 539 (1976):** 대법원은 형사사건의 언론보도를 금지하는 보도금지 명령을 무효화하면서, 표현에 대한 사전억제는 "수정헌법 제1조 권리에 대한 가장 심각하고 가장 용인하기 어려운 침해"이며 위헌으로 추정된다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Affidavit_signed_by_Robert_Smith_in_the_Pentagon_Papers_Case.jpg/1280px-Affidavit_signed_by_Robert_Smith_in_the_Pentagon_Papers_Case.jpg" alt="펜타곤 페이퍼 사건(뉴욕타임스 대 미국, 1971)에서 제출된 진술서" loading="lazy" />
+<figcaption>펜타곤 페이퍼 사건(뉴욕타임스 대 미국, 1971)에서 제출된 진술서<span class="credit">RHDavis720, <a href="https://commons.wikimedia.org/wiki/File:Affidavit_signed_by_Robert_Smith_in_the_Pentagon_Papers_Case.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 취재원 보호
 
 대법원은 Branzburg v. Hayes, 408 U.S. 665 (1972)에서 5대 4로 기자가 대배심 앞에서 증언을 거부할 수 있는 수정헌법 제1조상의 특권이 없다고 판시하였다. 그러나 Powell 대법관의 보충의견은 하급심이 채택한 이익형량 기준을 제시하였다. 2026년 현재 49개 주와 컬럼비아 특별구가 기자에게 다양한 정도의 취재원 보호를 제공하는 보호법을 제정하였으나, 연방 차원의 보호법은 존재하지 않는다. PRESS 법안이 의회에 발의되었으나 제정되지 않았다.
@@ -73,6 +84,11 @@ lastUpdated: "2026-03-11"
 ### 슈피겔 결정(BVerfGE 20, 162(1966))
 
 연방헌법재판소의 슈피겔 결정은 독일 언론의 자유에 관한 기초적 판결이다. 1962년, 정부가 NATO 방어계획에 관한 기사에 국가기밀이 포함되어 있다고 주장하면서 슈피겔 잡지사가 압수수색되고 편집인 Rudolf Augstein이 체포되었다. 재판소는 자유로운 언론이 민주국가에서 불가결한 기능을 수행하며, 언론의 자유에 대한 제한은 좁게 맞춤되고 엄격히 비례적이어야 한다고 판시하였다. 이 결정은 민주적 거버넌스의 구조적 요소로서의 언론의 자유의 제도적 보장(institutionelle Garantie)을 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Spiegel_Building_Hamburg_1.jpg" alt="함부르크의 옛 슈피겔 사옥. 1962년 슈피겔 사건은 1966년 연방헌법재판소의 슈피겔 결정으로 이어졌다" loading="lazy" />
+<figcaption>함부르크의 옛 슈피겔 사옥. 1962년 슈피겔 사건은 1966년 연방헌법재판소의 슈피겔 결정으로 이어졌다<span class="credit">SKopp, <a href="https://commons.wikimedia.org/wiki/File:Spiegel_Building_Hamburg_1.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 취재원 보호(Zeugnisverweigerungsrecht)
 
@@ -99,6 +115,11 @@ lastUpdated: "2026-03-11"
 **Magyar Helsinki Bizottság v. Hungary (Application No. 18030/11, 대재판부, 2016):** 대재판부는 제10조 하에서 국가 보유 정보에 대한 접근권을 인정하면서, 공적 토론에 기여하기 위해 NGO가 요청한 정보의 제공을 거부하는 것이 제10조 권리에 대한 간섭을 구성할 수 있다고 판시하였다.
 
 **Sedletska v. Ukraine (Application No. 42634/18, 2021):** 재판소는 취재원을 확인하기 위해 기자의 전화기록에 대한 검찰의 접근을 허가한 우크라이나 법원의 명령이 제10조를 위반한다고 판단하면서, 취재원 보호의 본질적 성격을 재확인하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 청사" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 청사<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU 미디어자유법
 

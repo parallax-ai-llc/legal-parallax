@@ -4,7 +4,8 @@ name: "Tax Systems and Administration: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Tax Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/State_Taxation_Administration,_Yangfangdian_office_(20240314153831).jpg/1280px-State_Taxation_Administration,_Yangfangdian_office_(20240314153831).jpg"
+imageCredit: "N509FZ, <a href=\"https://commons.wikimedia.org/wiki/File:State_Taxation_Administration,_Yangfangdian_office_(20240314153831).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tax_policy"
 lastUpdated: "2026-03-17"

@@ -4,7 +4,8 @@ name: "Corporate Governance: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Gesellschaftsrecht", "Wertpapierregulierung", "Vorstandsmanagement"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Broad_Street_facade%2C_20231002_1720_1842.jpg/1280px-New_York_Stock_Exchange_Broad_Street_facade%2C_20231002_1720_1842.jpg"
+imageCredit: "Jakub Hałun, <a href=\"https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Broad_Street_facade,_20231002_1720_1842.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporate_governance"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ Der Commercial Code bildet den grundlegenden Rahmen für Unternehmensorganisatio
 
 Das Chaebol-System -- gekennzeichnet durch Kreuzbeteiligungen, Familienkontrolle und komplexe konzerninterne Transaktionen -- war das primäre Ziel der Governance-Reformen:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="Hauptsitz der Korea Exchange in Busan" loading="lazy" />
+<figcaption>Die Chaebol-Governance-Reformen zielen vor allem auf die großen familienkontrollierten Konzerne, die an der Korea Exchange mit Sitz in Busan notiert sind.<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Verbot zirkulärer Beteiligungen:** Das Monopoly Regulation and Fair Trade Act (독점규제 및 공정거래에 관한 법률) wurde 2014 geändert, um neue zirkuläre Beteiligungen zwischen Tochtergesellschaften großer Unternehmensgruppen (공시대상 기업집단) zu verbieten.
 
 **Erweiterte Offenlegung:** Chaebol-Tochtergesellschaften müssen detaillierte Offenlegungen zu konzerninternen Transaktionen, Eigentümerstrukturen und den Geschäftsaktivitäten kontrollierender Familienmitglieder bei der Korea Fair Trade Commission (공정거래위원회) einreichen.
@@ -63,6 +69,11 @@ Die amerikanische Corporate Governance funktioniert durch ein komplexes Zusammen
 ### Delaware Corporate Law
 
 Etwa 68 % der Fortune-500-Unternehmen und über 50 % aller börsennotierten Unternehmen sind in Delaware gegründet. Das Delaware General Corporation Law (DGCL) und die Rechtsprechung des Delaware Court of Chancery bieten den dominierenden Governance-Rahmen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Leonard_L._Williams_Justice_Center.jpg/1280px-Leonard_L._Williams_Justice_Center.jpg" alt="Leonard L. Williams Justice Center in Wilmington, Delaware" loading="lazy" />
+<figcaption>Der Delaware Court of Chancery, dessen Rechtsprechung zu Treuepflichten das US-Gesellschaftsrecht prägt, hat seinen Sitz im Leonard L. Williams Justice Center in Wilmington.<span class="credit">Farragutful, <a href="https://commons.wikimedia.org/wiki/File:Leonard_L._Williams_Justice_Center.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Business Judgment Rule:** Der Court of Chancery wendet eine Vermutung an, dass Geschäftsentscheidungen der Direktoren auf einer informierten Grundlage, in gutem Glauben und in der ehrlichen Überzeugung getroffen werden, dass die Handlung im besten Interesse des Unternehmens lag (Aronson v. Lewis, 473 A.2d 805 (Del. 1984)). Diese Vermutung wird nur widerlegt, wenn der Kläger nachweist, dass die Direktoren mit einem Interessenkonflikt, in böser Absicht oder ohne ausreichende Informationen gehandelt haben.
 
@@ -96,6 +107,11 @@ Das Aktiengesetz (AktG) verlangt, dass Aktiengesellschaften (AGs) zwei separate 
 
 Das Mitbestimmungsgesetz (MitbestG) von 1976 verlangt von Unternehmen mit mehr als 2.000 Arbeitnehmern eine paritätische Vertretung (paritätische Mitbestimmung) im Aufsichtsrat: die Hälfte der Mitglieder wird von den Aktionären gewählt und die Hälfte von den Arbeitnehmern. Der Aufsichtsratsvorsitzende, der von den Aktionärsvertretern gewählt wird, hat bei Stimmengleichheit eine entscheidende Stimme. Unternehmen mit 500-2.000 Arbeitnehmern unterliegen der Drittelbeteiligung nach dem Drittelbeteiligungsgesetz (DrittelbG).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Wolfsburg%2C_Volkswagenwerk_--_2009_--_0822.jpg/1280px-Wolfsburg%2C_Volkswagenwerk_--_2009_--_0822.jpg" alt="Heizkraftwerk des Volkswagenwerks in Wolfsburg" loading="lazy" />
+<figcaption>Große Arbeitgeber wie Volkswagen in Wolfsburg unterliegen der paritätischen Mitbestimmung nach dem MitbestG von 1976; die Beschäftigten wählen die Hälfte des Aufsichtsrats.<span class="credit">Dietmar Rabich, <a href="https://commons.wikimedia.org/wiki/File:Wolfsburg,_Volkswagenwerk_--_2009_--_0822.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Deutscher Corporate Governance Kodex (DCGK)
 
 Der DCGK, zuletzt aktualisiert im Jahr 2022, arbeitet auf einer „Comply or Explain"-Basis nach § 161 AktG. Börsennotierte Unternehmen müssen jährlich erklären, welche Empfehlungen sie befolgen, und Abweichungen erläutern. Wichtige Empfehlungen umfassen die Trennung des Vorstandsvorsitzes und des Aufsichtsratsvorsitzes, die Zusammensetzung und Expertise des Prüfungsausschusses, Diversitätsziele und Transparenz der Vorstandsvergütung.
@@ -123,6 +139,11 @@ Die Richtlinie 2022/2464 (CSRD), die die Richtlinie über die nichtfinanzielle B
 ### Corporate Sustainability Due Diligence Directive (CSDDD)
 
 Die Richtlinie 2024/1760 (CSDDD), angenommen am 13. Juni 2024, verpflichtet große EU- und Nicht-EU-Unternehmen, negative Auswirkungen auf Menschenrechte und Umwelt in ihren Geschäftstätigkeiten und Wertschöpfungsketten zu identifizieren, zu verhindern, zu mindern und Rechenschaft darüber abzulegen. Die Unternehmen müssen Klimaübergangspläne im Einklang mit dem Pariser Abkommen verabschieden. Die Richtlinie sieht eine zivilrechtliche Haftung vor, wenn Unternehmen den Sorgfaltspflichten nicht nachkommen und Schäden entstehen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Berlaymont-Gebäude, Sitz der Europäischen Kommission in Brüssel" loading="lazy" />
+<figcaption>Die Europäische Kommission in Brüssel schlug die CSDDD vor, die am 13. Juni 2024 als Richtlinie 2024/1760 angenommen wurde.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### EU-Taxonomieverordnung
 

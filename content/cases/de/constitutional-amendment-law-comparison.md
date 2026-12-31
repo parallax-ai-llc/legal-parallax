@@ -4,7 +4,8 @@ name: "Verfassungsänderungsverfahren: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Verfassungsrecht", "Politikwissenschaft", "Demokratische Regierungsführung"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/ArchivesRotunda.jpg"
+imageCredit: "Kelvin Kay, <a href=\"https://commons.wikimedia.org/wiki/File:ArchivesRotunda.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Constitutional_amendment"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ Die aktuelle Neunte Änderung wurde am 29. Oktober 1987 nach dem Juni-Demokratie
 
 Seit 1987 wurden mehrere Änderungsvorschläge debattiert, aber keiner war erfolgreich. Wesentliche Vorschläge umfassten:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg" alt="Plenargebäude der Nationalversammlung in Yeouido, Seoul" loading="lazy" />
+<figcaption>Änderungen der Verfassung von 1987 erfordern eine Zweidrittelmehrheit der Nationalversammlung und ein Referendum; seit 1987 ist kein Vorschlag erfolgreich gewesen.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 - **Vierjährige verlängerbare Präsidentschaftsamtszeit:** Mehrere Vorschläge zur Ersetzung der einmaligen fünfjährigen Amtszeit durch eine einmal verlängerbare vierjährige Amtszeit nach US-Modell.
 - **Dezentralisierung:** Vorschläge zur verfassungsrechtlichen Verankerung größerer lokaler Autonomie und fiskalischen Föderalismus.
 - **Erweiterung der Grundrechte:** Vorschläge zur Hinzufügung von Rechten auf eine saubere Umwelt, Informationsschutz und Geschlechtergleichheit.
@@ -93,6 +99,11 @@ Von den über 11.000 Verfassungsänderungen, die seit 1789 im Kongress vorgeschl
 
 Der Equal Rights Amendment (ERA), 1972 mit einer siebenjährigen Ratifizierungsfrist vorgeschlagen, die später bis 1982 verlängert wurde, veranschaulicht die Komplexität des Änderungsverfahrens. Drei weitere Staaten ratifizierten nach der ursprünglichen Frist (Nevada 2017, Illinois 2018, Virginia 2020), wodurch potenziell die Drei-Viertel-Schwelle erreicht wurde. Der Nationalarchivar hat die Änderung jedoch nicht zertifiziert, und Streitigkeiten in Equal Rights Amendment v. Archivist of the United States (D.C. Circuit, 2023) befassten sich mit der Frage, ob die abgelaufene Frist spätere Ratifizierungen ungültig machte.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/ERA_Rally%2C_Illinois_Capitol%2C_June_6%2C_1982.jpg/1280px-ERA_Rally%2C_Illinois_Capitol%2C_June_6%2C_1982.jpg" alt="Menschenmenge bei einer Kundgebung für das Equal Rights Amendment am Kapitol von Illinois, 1982" loading="lazy" />
+<figcaption>Kundgebung für das ERA am Kapitol von Illinois am 6. Juni 1982, wenige Wochen vor Ablauf der verlängerten Ratifikationsfrist; Illinois ratifizierte erst 2018.<span class="credit">Downtowngal, <a href="https://commons.wikimedia.org/wiki/File:ERA_Rally,_Illinois_Capitol,_June_6,_1982.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### Artikel-V-Konvent
 
 Obwohl noch nie einberufen, hat der Mechanismus des Artikel-V-Konvents erhebliche rechtswissenschaftliche Forschung und politische Aktivität hervorgerufen. Mit Stand 2026 sind mehrere Konventkampagnen aktiv, einschließlich Forderungen nach einer Haushaltsausgleichsänderung und Amtszeitbegrenzungen. Rechtliche Unsicherheit besteht hinsichtlich des Umfangs eines Artikel-V-Konvents -- ob er auf ein einzelnes Thema beschränkt werden könnte oder ein "ausuferner Konvent" mit Plenarbefugnis wäre.
@@ -102,6 +113,11 @@ Obwohl noch nie einberufen, hat der Mechanismus des Artikel-V-Konvents erheblich
 ### Rechtsrahmen
 
 Artikel 79 des Grundgesetzes regelt Verfassungsänderungen:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Bundesrat_Plenarsaal_1.jpg/1280px-Bundesrat_Plenarsaal_1.jpg" alt="Plenarsaal des Bundesrates in Berlin" loading="lazy" />
+<figcaption>Nach Art. 79 Abs. 2 GG bedarf eine Grundgesetzänderung einer Zweidrittelmehrheit in Bundestag und Bundesrat.<span class="credit">Photo: Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Bundesrat_Plenarsaal_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **Artikel 79 Absatz 1:** Das Grundgesetz kann nur durch ein Gesetz geändert werden, das den Wortlaut ausdrücklich ändert oder ergänzt. Bei völkerrechtlichen Verträgen kann ein zustimmendes Gesetz vorsehen, dass die Bestimmungen des Grundgesetzes nicht geändert werden.
 
@@ -129,6 +145,11 @@ Deutschland hat das Grundgesetz seit seiner Annahme 1949 mehr als 67 Mal geände
 ### Gerichtliche Prüfung von Änderungen
 
 Das Bundesverfassungsgericht übt nach Artikel 79 Absatz 3 eine Prüfungsbefugnis über Verfassungsänderungen aus. Im Südweststaatfall (BVerfGE 1, 14, 1951) stellte das Gericht fest, dass Verfassungsnormen verfassungswidrig sein können, wenn sie gegen die durch Artikel 79 Absatz 3 geschützten Grundsätze verstoßen. In der Lissabon-Urteilsentscheidung (BVerfGE 123, 267, 2009) prüfte das Gericht, ob der EU-Vertrag von Lissabon mit der durch die Ewigkeitsklausel geschützten Verfassungsidentität vereinbar war. Die Änderung von 2024 zur verfassungsrechtlichen Verankerung der Struktur des BVerfG war selbst teilweise durch Bedenken über demokratischen Rückschritt motiviert, im Anschluss an die polnischen und ungarischen Erfahrungen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Gebäude des Bundesverfassungsgerichts in Karlsruhe" loading="lazy" />
+<figcaption>Seit dem Südweststaat-Urteil (1951) prüft das Bundesverfassungsgericht Verfassungsänderungen am Maßstab der Ewigkeitsklausel des Art. 79 Abs. 3 GG.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## EMRK & EU
 

@@ -4,7 +4,8 @@ name: "ESG 공시 규제: 다국적 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "기업 지배구조"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg/1280px-Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg"
+imageCredit: "David (Flickr user: dbking), <a href=\"https://commons.wikimedia.org/wiki/File:Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters,_Washington,_D.C.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Environmental,_social,_and_corporate_governance"
 lastUpdated: "2026-03-16"
@@ -131,6 +132,11 @@ SEC 규칙은 업계 단체(SEC가 법정 권한을 초과했다고 주장)와 �
 
 CSRD(Directive 2022/2464)는 2022년 12월 14일 채택되어 EU 지속가능성 보고를 근본적으로 개편하였다. NFRD를 대체하고 확대하여 의무 보고 대상을 NFRD 하의 약 11,700개에서 약 50,000개 기업으로 확장하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩." loading="lazy" />
+<figcaption>브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 단계적 적용
 
 | 단계 | 시행일 | 적용 대상 기업 |
@@ -175,6 +181,11 @@ Regulation (EU) 2020/852는 환경적으로 지속가능한 경제 활동에 대
 ### ECHR 측면
 
 유럽인권재판소(ECtHR)는 ESG 공시를 직접 다루지 않았지만, 제8조(사생활 및 가정생활에 대한 권리) 및 제10조(정보를 수령할 권리를 포함한 표현의 자유)에 따른 환경 정보권에 관한 판례는 기업 환경 데이터에 대한 접근을 지지한다. Guerra v. Italy(1998) 사건에서 재판소는 국가가 영향받는 지역사회에 환경 정보를 제공할 적극적 의무가 있다고 판시하여 기업 지속가능성 공시까지 확장될 수 있는 원칙을 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/KlimaSeniorinnen_vor_dem_dem_Europ%C3%A4ischen_Gerichtshof_f%C3%BCr_Menschenrechte.jpg" alt="2024년 기후 의무에 관해 판결한 유럽인권재판소 앞의 클리마제니오리넨 회원들." loading="lazy" />
+<figcaption>2024년 기후 의무에 관해 판결한 유럽인권재판소 앞의 클리마제니오리넨 회원들.<span class="credit">Womenforwiki (wfw), <a href="https://commons.wikimedia.org/wiki/File:KlimaSeniorinnen_vor_dem_dem_Europ%C3%A4ischen_Gerichtshof_f%C3%BCr_Menschenrechte.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

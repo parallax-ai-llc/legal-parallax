@@ -4,7 +4,8 @@ name: "最低賃金：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["労働法", "経済政策", "社会福祉法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Protest_demanding_%2415-hr_minimum_wage_%2831289972956%29.jpg/1280px-Protest_demanding_%2415-hr_minimum_wage_%2831289972956%29.jpg"
+imageCredit: "Fibonacci Blue from Minnesota, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Protest_demanding_$15-hr_minimum_wage_(31289972956).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Minimum_wage"
 lastUpdated: "2026-03-11"
@@ -97,6 +98,11 @@ lastUpdated: "2026-03-11"
 | シアトル | 20.76ドル | CPI連動 |
 | デンバー | 18.29ドル | CPI連動 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Dinkytown_minimum_wage_march-Fight_for_15.jpg/1280px-Dinkytown_minimum_wage_march-Fight_for_15.jpg" alt="地域の最低賃金引き上げを求めるミネアポリスの「15ドルのための闘い」デモ行進" loading="lazy" />
+<figcaption>地域の最低賃金引き上げを求めるミネアポリスの「15ドルのための闘い」デモ行進<span class="credit">Fibonacci Blue, <a href="https://commons.wikimedia.org/wiki/File:Dinkytown_minimum_wage_march-Fight_for_15.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **チップ労働者の減額賃率：** FLSAは、チップにより合計報酬が標準最低賃金以上になることを条件に、チップ労働者に対して時給2.13ドルの減額賃率を認めている（「チップクレジット」制度）。8つの州がチップクレジットを廃止し、すべての使用者にチップにかかわらず州の全額最低賃金の支払いを義務付けている。
 
 ### 執行
@@ -112,6 +118,11 @@ lastUpdated: "2026-03-11"
 ### セクター別最低賃金から法定最低賃金への移行
 
 法定最低賃金の導入は、2013年のCDU/CSUとの連立交渉における社会民主党（SPD）の看板政策要求であった。当初の時給8.50ユーロは妥協として選ばれた。この政治的議論は、ドイツの伝統的に強いTarifautonomie（団体交渉の自律性）への依存を反映しており、使用者団体や一部のエコノミストは法定最低賃金が交渉を排除し雇用を削減すると警告する一方、労働者側の擁護者は団体交渉のカバー率の低下（1990年代半ばの約75%から2014年の50%未満へ）が法定の下限を必要としていると主張した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="連邦議会が置かれるベルリンの帝国議会議事堂" loading="lazy" />
+<figcaption>連邦議会が置かれるベルリンの帝国議会議事堂<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 最低賃金委員会（Mindestlohnkommission）
 
@@ -147,6 +158,11 @@ MiLoGの執行は、労働監督局ではなく、税関当局（Zollverwaltung�
 ### 適正最低賃金に関するEU指令2022/2041
 
 2022年10月19日に採択された指令(EU) 2022/2041は、最低賃金政策に関する初のEU全域の枠組みを確立している。同指令は欧州統一最低賃金を設定せず、加盟国に法定最低賃金の導入を義務付けるものでもない。代わりに、すべての加盟国に適用される手続的要件を定めている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="ブリュッセルの欧州委員会本部(ベルレモン・ビル)" loading="lazy" />
+<figcaption>ブリュッセルの欧州委員会本部(ベルレモン・ビル)<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **法定最低賃金を有する加盟国（27か国中21か国）に対して：** 指令は、購買力、賃金の一般的水準とその分布、賃金の上昇率、および長期的な国内生産性水準を含む、最低賃金の設定・更新のための明確かつ安定した基準を求めている。定期的かつ適時の更新（少なくとも2年ごと、または自動インデックスを使用する国は4年ごと）を義務付けている。加盟国は社会的パートナーの効果的な参加を伴う諮問機関を設立または強化しなければならない。指令は、加盟国がガイダンスとして使用し得る参考値――総中央値賃金の60%または総平均賃金の50%――を提供しているが、これらは拘束力のある閾値ではない。
 

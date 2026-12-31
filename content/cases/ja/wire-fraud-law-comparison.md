@@ -4,7 +4,8 @@ name: "電信詐欺：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "金融犯罪", "通信法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Bitcoin_on_Laptop_Keyboard.jpg/1280px-Bitcoin_on_Laptop_Keyboard.jpg"
+imageCredit: "Satheesh Sankaran, <a href=\"https://commons.wikimedia.org/wiki/File:Bitcoin_on_Laptop_Keyboard.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mail_and_wire_fraud"
 lastUpdated: "2026-03-11"
@@ -58,11 +59,21 @@ lastUpdated: "2026-03-11"
 - 2025年3月、韓国大法院は、薬物入り飲料と脅迫を使用して十代の若者とその保護者を標的としたボイスフィッシング共謀者に対する23年の懲役刑を支持した。
 - 電気通信事業法（전기통신사업법）は、ボイスフィッシング計画の主要ツールである変造された発信者番号および偽装電話番号の使用を犯罪化している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Voice_Phishing_Caution_Sticker_20200215_141527.jpg/1280px-Voice_Phishing_Caution_Sticker_20200215_141527.jpg" alt="ソウル警察のボイスフィッシング注意ステッカー" loading="lazy" />
+<figcaption>ソウル警察によるボイスフィッシング(電話詐欺)への注意を促すステッカー。ボイスフィッシングは韓国の電子詐欺事件の大きな割合を占める。<span class="credit">H. Y. Shin 000, <a href="https://commons.wikimedia.org/wiki/File:Voice_Phishing_Caution_Sticker_20200215_141527.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 主要判例
 
 **ボイスフィッシング恐喝に関する大法院判決（2025年）：** 大法院は、中国のボイスフィッシング犯罪グループと共謀した28歳の被告人に対する23年の懲役刑を支持した。被告人は学生にメタンフェタミンを混入した飲料を飲ませるよう仕向け、その後、薬物使用を警察に通報すると脅迫して保護者を恐喝した。この計画は13人の十代の若者と6人の保護者を標的としていた。この判決は、組織的ボイスフィッシングを暴力犯罪と同等の重大性をもって扱う司法の姿勢を示した。
 
 **ウリ銀行横領事件（2025年）：** 大法院は、ウリ銀行の行員が行内銀行システムを悪用して不正送金を行った700億ウォン（5,300万ドル）の横領事件の刑事判決を確定させた。この事件は第347条の2（コンピュータ詐欺）と特定経済犯罪加重処罰等に関する法律の両方に基づき起訴された。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの韓国大法院" loading="lazy" />
+<figcaption>2025年にボイスフィッシング恐喝事件で懲役23年を確定させた韓国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 米国
 
@@ -103,6 +114,11 @@ lastUpdated: "2026-03-11"
 **Ciminelli v. United States, 598 U.S. 306 (2023)：** 最高裁判所は全員一致で電信詐欺の「支配権」理論を否定し、第1343条は伝統的な財産利益を人々から奪う計画のみを犯罪化するものであり、資産の使用を管理する権利のような無形の権利を奪うことは対象としないと判示した。
 
 **Kousisis v. United States (2025)：** 最高裁判所は、金銭または財産を費やすことになる取引に被害者を誘引するために意図的に虚偽を述べた被告人は電信詐欺法に違反すると判示し、政府の「詐欺的誘引」理論が第1343条の文言と整合的であることを確認した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/George_Washington_Bridge_001.JPG/1280px-George_Washington_Bridge_001.JPG" alt="ハドソン川に架かるジョージ・ワシントン・ブリッジ" loading="lazy" />
+<figcaption>2013年の車線閉鎖が「ブリッジゲート」訴追につながったジョージ・ワシントン・ブリッジ。連邦最高裁はKelly対合衆国事件(2020年)で通信詐欺の有罪判決を破棄した。<span class="credit">Gryffindor, <a href="https://commons.wikimedia.org/wiki/File:George_Washington_Bridge_001.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 前提犯罪としての電信詐欺
 
@@ -157,6 +173,11 @@ lastUpdated: "2026-03-11"
 **BGH判決、4 StR 194/16 (2016)：** 連邦通常裁判所（Bundesgerichtshof）は第263a条に基づく「データの無権限使用」の範囲に取り組み、オンライン取引における決済カードデータの無権限使用は、物理的カードが提示されず店頭端末が操作されていない場合であってもコンピュータ詐欺を構成すると判示した。
 
 **LGデュイスブルク、33 KLs - 111 Js 32/16 (2017)：** デュイスブルク地方裁判所はコンピュータプログラムを操作して不正な金融取引を生成した事案に第263a条を適用し、単純なデータ入力詐欺を超える高度な技術的操作に対する同条の適用可能性を強化した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所(BGH)" loading="lazy" />
+<figcaption>刑法典(StGB)第263a条のコンピュータ詐欺における「データの無権限使用」要件を明確にしてきたカールスルーエの連邦通常裁判所(BGH)。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU法との関係
 
@@ -216,6 +237,11 @@ EU域内における電信型詐欺の国境を越えた法執行は以下によ
 - **Eurojust：** EU刑事司法協力機関は、電子通信を含む国境を越えた詐欺の共同捜査および訴追を調整する。
 - **Europolの欧州サイバー犯罪センター（EC3）：** サイバーを利用した詐欺に関する加盟国の捜査に対して、作戦支援、戦略分析、調整を提供する。
 - **欧州逮捕令（EAW）：** 最高刑が3年以上の詐欺犯罪について、双罰性の要件を排除し、EU加盟国間の迅速な引渡しを可能にする。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Europol_building%2C_The_Hague%2C_the_Netherlands_-_002.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_002.jpg" alt="ハーグのユーロポール本部" loading="lazy" />
+<figcaption>国境を越えた詐欺捜査を支援する欧州サイバー犯罪センター(EC3)を擁するハーグのユーロポール本部。<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

@@ -4,7 +4,8 @@ name: "種子特許と植物品種保護：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "知的財産"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Multicolor_soybeans_in_Hale_Township.jpg/1280px-Multicolor_soybeans_in_Hale_Township.jpg"
+imageCredit: "Nyttend, <a href=\"https://commons.wikimedia.org/wiki/File:Multicolor_soybeans_in_Hale_Township.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Plant_breeders%27_rights"
 lastUpdated: "2026-03-16"
@@ -60,6 +61,11 @@ lastUpdated: "2026-03-16"
 
 米国は、植物に対して世界で最も広範な知的財産保護を提供しており、植物特許、植物品種保護証書、およびユーティリティ特許の3つの重複する保護形態を提供している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/85/Pseudomonas_aeruginosa_01.jpg" alt="シュードモナス菌。Diamond v. Chakrabarty(1980年)は遺伝子操作されたシュードモナス株の特許を認めた。" loading="lazy" />
+<figcaption>シュードモナス菌。Diamond v. Chakrabarty(1980年)は遺伝子操作されたシュードモナス株の特許を認めた。<span class="credit">CDC, <a href="https://commons.wikimedia.org/wiki/File:Pseudomonas_aeruginosa_01.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 1930年植物特許法
 
 植物特許法（35 U.S.C. Sections 161-164）は、世界初の植物に対する特許保護を付与した法律である。区別性と新規性を有する無性繁殖植物（塊茎繁殖植物を除く）を対象とする。植物特許は、他者がその植物を無性繁殖すること、販売すること、または使用することを排除する権利を付与する。
@@ -92,6 +98,11 @@ PVPA（7 U.S.C. Sections 2321-2583）は、USDA内の植物品種保護事務局
 
 ドイツは、UPOV条約を施行する品種保護法（Sortenschutzgesetz, SortSchG）を通じて植物品種保護を提供し、特許保護は特許法（Patentgesetz, PatG）および欧州特許条約（EPC）によって規律されている。これらの制度間の相互作用は、生物素材に対する特許保護の境界に関する欧州全体の議論を反映している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Bundessortenamt%2C_Hannover.jpg/1280px-Bundessortenamt%2C_Hannover.jpg" alt="ドイツで品種保護権を付与するハノーファーの連邦品種庁(Bundessortenamt)。" loading="lazy" />
+<figcaption>ドイツで品種保護権を付与するハノーファーの連邦品種庁(Bundessortenamt)。<span class="credit">Gerd Fahrenhorst, <a href="https://commons.wikimedia.org/wiki/File:Bundessortenamt,_Hannover.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 品種保護法（Sortenschutzgesetz, SortSchG）
 
 連邦品種局（Bundessortenamt）が管理するドイツ植物品種保護法は、DUS基準および新規性を満たす保護品種に対し育種家に排他的権利を付与する。保護期間は25年（ホップ、ジャガイモ、ブドウ、樹木種は30年）である。
@@ -119,6 +130,11 @@ PVPA（7 U.S.C. Sections 2321-2583）は、USDA内の植物品種保護事務局
 ### UPOV条約の枠組み
 
 植物の新品種の保護に関する国際同盟（UPOV）は、植物品種保護の国際基準を確立している。78か国とEUが加盟する1991年改正法は、加盟国に対し、私的・非商業的使用および実験的使用に対する強制的な例外と、自家保存種に対する任意の例外を条件として、保護品種に対する育種家の排他的権利を付与することを義務付けている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0a/CPVO_%3Bqin_building.jpg" alt="EU全域の品種保護権を管理するアンジェの共同体植物品種庁(CPVO)。" loading="lazy" />
+<figcaption>EU全域の品種保護権を管理するアンジェの共同体植物品種庁(CPVO)。<span class="credit">CPVO communication, <a href="https://commons.wikimedia.org/wiki/File:CPVO_;qin_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **UPOV 1978年対1991年改正法：** 1978年改正法はより広範な農業者の特権（種子保存の自動的権利）を提供し、収穫物への保護を拡大しなかった。1991年改正法は農業者の特権を任意の例外に縮小し、収穫物および本質的派生品種への保護を拡大し、育種家の権利を強化した。
 
@@ -159,6 +175,11 @@ PVPA（7 U.S.C. Sections 2321-2583）は、USDA内の植物品種保護事務局
 ### 特許保護対PVP保護
 
 検討された法域間の最も根本的な相違は、植物が植物品種保護に加えてまたはその代わりに特許保護を受けうるかどうかに関するものである。米国は独自に植物品種に対するユーティリティ特許を許可しており、種子保存免除も育種家の免除もない最も強力な保護を提供している。EUとその加盟国は植物品種を特許保護から明示的に除外し、強制的な育種家の免除と任意の農業者の特権を有するPVP制度に植物品種の知的財産権を限定している。韓国は、植物品種の特許を除外しつつバイオテクノロジープロセスおよびトランスジェニック構築物に対する特許を許容する欧州のアプローチに従っている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/PercySchmeiser2.jpg" alt="Monsanto Canada v. Schmeiser(2004年)の被告、カナダの農家パーシー・シュマイザー。" loading="lazy" />
+<figcaption>Monsanto Canada v. Schmeiser(2004年)の被告、カナダの農家パーシー・シュマイザー。<span class="credit">José Lozano, European Photograpy Consultant for Roofnet Consulting, <a href="https://commons.wikimedia.org/wiki/File:PercySchmeiser2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 農業者の種子保存権
 

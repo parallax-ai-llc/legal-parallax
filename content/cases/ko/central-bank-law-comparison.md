@@ -4,7 +4,8 @@ name: "중앙은행 독립성: 다국가 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["은행법", "통화정책", "헌법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg/1280px-European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg"
+imageCredit: "Norbert Nagel, <a href=\"https://commons.wikimedia.org/wiki/File:European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Central_bank"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국은행(BOK)은 한국전쟁 발발 불과 수 주 전인 1950년 6월 12일 한국은행법에 따라 설립되었다. 원래 법률은 중앙은행을 재무부의 확고한 통제 하에 두었으며, 재무부 장관이 금융통화위원회 의장을 맡았다. 이 구조는 통화정책이 정부 주도의 산업화에 종속되는 탈식민지 발전국가 모델을 반영한 것이었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/36/Bank_of_Korea_002.jpg" alt="서울의 한국은행 본관(구관)" loading="lazy" />
+<figcaption>1950년 6월 12일 한국은행법에 따라 설립된 한국은행의 역사적 본관은 서울 도심에 있다.<span class="credit">ja:User:Otraff, <a href="https://commons.wikimedia.org/wiki/File:Bank_of_Korea_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 1997년 아시아 금융위기는 한국은행 거버넌스의 근본적 재구조화를 촉발하였다. 1998년 4월 1일 시행된 1997년 개정 한국은행법은 여러 핵심 개혁을 도입하였다:
 
@@ -70,6 +76,11 @@ lastUpdated: "2026-03-11"
 
 Federal Reserve System은 1913년 12월 23일 Woodrow Wilson 대통령이 서명한 Federal Reserve Act에 의해 설립되었다. 이 시스템은 워싱턴 D.C.의 Board of Governors, 12개 지역 Federal Reserve Bank, 그리고 Federal Open Market Committee(FOMC)로 구성된다. 연준의 독립성은 헌법으로 보장되지 않지만 법률 조항과 역사적 관행에 기반한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg/1280px-Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg" alt="워싱턴 D.C.의 매리너 S. 에클스 연방준비제도이사회 빌딩" loading="lazy" />
+<figcaption>1913년 연방준비법에 따라 설립된 연방준비제도 이사회는 워싱턴 D.C.의 에클스 빌딩에 있다.<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **이사회 임명 및 임기:** Board of Governors의 7인 위원은 대통령이 임명하고 상원이 인준하며, 14년의 시차 임기를 가진다(12 U.S.C. § 241). 이 장기 임기 -- 연방 직위 중 가장 긴 고정 임기 -- 는 이사회 위원을 단기적 정치적 압력으로부터 격리하기 위해 설계되었다. 의장과 부의장은 대통령이 현직 이사 중에서 4년 임기로 지명한다(12 U.S.C. § 242).
 
 **해임 보호:** Federal Reserve Act는 이사회 위원이 대통령에 의해 "정당한 사유로" 해임될 수 있다고 규정하고 있다(12 U.S.C. § 242). 대법원의 Humphrey's Executor v. United States, 295 U.S. 602 (1935) 판결은 의회가 독립 기관 임원에 대한 대통령의 해임 권한을 "정당한 사유"에 의한 해임으로 제한할 수 있음을 확립하여, 연준 독립의 헌법적 기반을 제공하였다. 그러나 이 보호의 범위는 Seila Law LLC v. Consumer Financial Protection Bureau, 591 U.S. 197 (2020)에서 단독 국장에 대한 정당한 사유 해임 보호를 위헌으로 판결한 이후 의문이 제기되었지만, 연준 이사회의 다인 구조가 CFPB와 구별된다.
@@ -100,6 +111,11 @@ Federal Reserve의 정치적 독립성은 주기적으로 도전을 받아왔다
 
 Deutsche Bundesbank는 1957년 7월 26일 Bundesbankgesetz(BBankG)에 의해 설립되었으며, 바이마르 공화국의 초인플레이션 경험과 나치 시대 Reichsbank의 정치권력 종속에 대한 의도적 대항 장치로 설계되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Deutschebundesbank001.jpg/1280px-Deutschebundesbank001.jpg" alt="프랑크푸르트의 독일연방은행 본점" loading="lazy" />
+<figcaption>1957년 연방은행법으로 설립된 프랑크푸르트의 독일연방은행은 바이마르와 나치 시대의 인플레이션 경험에 대한 견제 장치로 설계되었다.<span class="credit">dontworry, <a href="https://commons.wikimedia.org/wiki/File:Deutschebundesbank001.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BBankG 제12조 -- 정부로부터의 독립:** "Deutsche Bundesbank는 이 법에 따라 부여된 권한을 행사함에 있어 연방정부의 지시로부터 독립적이어야 한다." 이 조항은 전후 중앙은행 법률에서 전례 없는 것이었으며, 이후 ECB가 채택하게 되는 모델을 수립하였다.
 
 **BBankG 제3조 -- 임무:** Bundesbank의 주요 의무는 "통화를 보호하는 것"(die Wahrung zu sichern)으로, 이는 물가 안정 유지로 해석되었다. 이 단일 임무는 Federal Reserve의 이중 임무와 뚜렷하게 대조된다.
@@ -113,6 +129,11 @@ Deutsche Bundesbank는 1957년 7월 26일 Bundesbankgesetz(BBankG)에 의해 설
 ### 헌법적 기반
 
 독일 기본법(Grundgesetz)은 원래 중앙은행 독립에 관한 구체적 조항을 포함하지 않았다. 그러나 기본법 제88조("연방은 발권 및 통화은행으로서 연방은행을 설립한다")는 1992년 다음의 내용이 추가되어 개정되었다: "그 책임과 권한은 독립적이며 물가 안정 보장의 최우선 목표에 전념하는 유럽중앙은행에 이전될 수 있다." 이 헌법 개정은 ECB의 독립성과 물가 안정 임무 모두에 대한 명시적 국내 법적 근거를 제공하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="카를스루에의 연방헌법재판소 청사" loading="lazy" />
+<figcaption>연방헌법재판소는 2020년 PSPP 결정(2 BvR 859/15)에서처럼 기본법 제88조에 따른 통화 권한 이양이 헌법적 한계를 지키는지 심사한다.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## ECHR / EU
 
@@ -137,6 +158,11 @@ Deutsche Bundesbank는 1957년 7월 26일 Bundesbankgesetz(BBankG)에 의해 설
 ### CJEU 판례
 
 **Case C-11/00, Commission v. ECB (OLAF) [2003] ECR I-7147:** 법원은 ECB가 EU 사기 조사 규정(OLAF)의 적용을 받는다고 판결하며, 독립성은 통화정책 기능에 관한 것이고 EU 법질서로부터의 일반적 면제를 창출하지 않는다고 명확히 하였다. 이 판결은 독립성이 "[ECB를] 유럽공동체로부터 완전히 분리하고 공동체법의 모든 규칙으로부터 면제하는 결과를 가져오지 않는다"고 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>사법재판소는 Gauweiler(2015)와 Weiss(2018)에서 ECB의 국채 매입 프로그램을 적법하다고 판단했다.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Case C-62/14, Gauweiler and Others v. Deutscher Bundestag (OMT 사건) [2015] ECLI:EU:C:2015:400:** 법원은 ECB의 무제한 국채매입(OMT) 프로그램을 지지하며, 이것이 금지된 경제정책이나 통화 금융이 아닌 ECB의 통화정책 임무 범위 내에 해당한다고 판단하였다. 이 판결은 통화정책 수단 선택에 있어 ECB의 광범위한 재량을 확인하였다.
 

@@ -4,7 +4,8 @@ name: "Territorial Disputes: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["International Law", "Sovereignty", "Geopolitical Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/22/Dokdo_Island.jpg"
+imageCredit: "Morales9199, <a href=\"https://commons.wikimedia.org/wiki/File:Dokdo_Island.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Territorial_dispute"
 lastUpdated: "2026-03-11"
@@ -73,6 +74,11 @@ The Insular Cases (1901-1922), a series of Supreme Court decisions, established 
 
 **Puerto Rico:** The most significant ongoing territorial status question. Puerto Rico has held multiple status referendums (1967, 1993, 1998, 2012, 2017, 2020), with the 2020 referendum showing 52.5% support for statehood. The Puerto Rico Status Act was introduced in Congress in 2022 but not enacted.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Puerto_Rico_Capitol.JPG/1280px-Puerto_Rico_Capitol.JPG" alt="Capitol of Puerto Rico, San Juan" loading="lazy" />
+<figcaption>The Capitol of Puerto Rico in San Juan; the island's status as an unincorporated territory stems from the Insular Cases.<span class="credit">User:Mtmelendez, <a href="https://commons.wikimedia.org/wiki/File:Puerto_Rico_Capitol.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Maritime Boundaries
 
 The United States has not ratified UNCLOS but recognizes most provisions as reflective of customary international law. The US has resolved maritime boundary disputes with numerous states through bilateral treaties and has delineated maritime boundaries with Canada, Mexico, Cuba, Russia, and other states.
@@ -101,6 +107,11 @@ The Treaty on the Final Settlement with Respect to Germany (Vertrag über die ab
 
 The German-Polish Border Treaty (Deutsch-polnischer Grenzvertrag), signed on November 14, 1990, confirmed the Oder-Neisse line as the permanent border between Germany and Poland. This treaty resolved one of Europe's most contentious post-war territorial questions, with Germany definitively renouncing claims to territories east of the Oder-Neisse line (Silesia, Pomerania, East Prussia).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/79/Oder-Neisse_line_between_Germany_and_Poland.jpg" alt="The Oder river border between Germany and Poland" loading="lazy" />
+<figcaption>The Oder, part of the Oder-Neisse line confirmed as the German-Polish border by the 1990 treaty.<span class="credit">Christoph Lingg, <a href="https://commons.wikimedia.org/wiki/File:Oder-Neisse_line_between_Germany_and_Poland.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/de/">CC BY-SA 2.0 de</a></span></figcaption>
+</figure>
+
 ### Saar Question
 
 The Saar Protectorate, administered by France after World War II, was reintegrated into the Federal Republic on January 1, 1957, following a 1955 referendum in which Saar residents rejected an autonomous European status. This was the last territorial change involving Germany before reunification.
@@ -119,6 +130,11 @@ The Saar Protectorate, administered by France after World War II, was reintegrat
 ### International Court of Justice
 
 The ICJ has adjudicated numerous territorial disputes, establishing fundamental principles of international law.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Friedenspalast_Den_Haag_(100MP).jpg/1280px-Friedenspalast_Den_Haag_(100MP).jpg" alt="Peace Palace in The Hague, seat of the International Court of Justice" loading="lazy" />
+<figcaption>Peace Palace in The Hague, seat of the International Court of Justice<span class="credit">Thomas Wolf, www.foto-tw.de, <a href="https://commons.wikimedia.org/wiki/File:Friedenspalast_Den_Haag_(100MP).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 **Sovereignty over Pedra Branca/Pulau Batu Puteh (Malaysia/Singapore, 2008):** The Court applied principles of original title, effectivités (effective administration), and acquiescence to resolve competing claims.
 

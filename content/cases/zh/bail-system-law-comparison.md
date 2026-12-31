@@ -4,7 +4,8 @@ name: "保释与审前羁押：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑事诉讼", "宪法", "人权法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Bail_Bonds_-_Manhattan_%2848129008206%29.jpg/1280px-Bail_Bonds_-_Manhattan_%2848129008206%29.jpg"
+imageCredit: "Ajay Suresh from New York, NY, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Bail_Bonds_-_Manhattan_(48129008206).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bail"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ lastUpdated: "2026-03-11"
 
 韩国的审前羁押和保释制度由《刑事诉讼法》（형사소송법，1954年第341号法律，经修订）第69至107条管辖。宪法第12条保障人身自由，要求逮捕、拘留或搜查须凭法官签发的令状执行，但现行犯情形除外。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="首尔的韩国大法院大楼" loading="lazy" />
+<figcaption>位于首尔瑞草区的韩国大法院（最高法院）大楼，是韩国民事和刑事案件的终审法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **第95条——必要保释（필요적 보석）：** 提出保释申请后，法院应当准予保释，但以下情况除外：(1) 被告人被指控可处死刑、无期徒刑或十年以上有期徒刑的犯罪；(2) 被告人是累犯或惯犯；(3) 有合理理由怀疑被告人已经或可能毁灭证据；(4) 有合理理由怀疑被告人已经或可能逃跑；(5) 被告人无已知住址。
 
 **第96条——裁量保释（임의적 보석）：** 即使存在第95条的强制例外情形，法院仍保留裁量权在认为释放适当时准予保释。
@@ -51,7 +57,17 @@ lastUpdated: "2026-03-11"
 
 **联邦系统——Bail Reform Act of 1984 (18 U.S.C. Sections 3141-3156)：** 该法取代了1966年Bail Reform Act，通过引入预防性羁押——基于危险性完全拒绝保释的权力——从根本上重塑了联邦审前释放。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="华盛顿特区的美国联邦最高法院大楼" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦最高法院，本文讨论的宪法界限由其判决确立。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **United States v. Salerno, 481 U.S. 739 (1987)：** 现代美国保释法中最重要的案件。最高法院维持了Bail Reform Act of 1984预防性羁押条款的合宪性，裁定第八修正案不保障绝对的保释权——它仅在保释可用时禁止过高保释金。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Bail_Bonds.jpg/1280px-Bail_Bonds.jpg" alt="美国一家商业保释担保公司的门面" loading="lazy" />
+<figcaption>收取费用代为缴纳保释金的商业保释担保公司，是美国现金保释制度的独特现象。<span class="credit">Daniel Schwen, <a href="https://commons.wikimedia.org/wiki/File:Bail_Bonds.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **保释改革运动：** 新泽西（2017年）实施了Criminal Justice Reform Act，基本消除现金保释转向基于风险的决策。伊利诺伊州Pretrial Fairness Act（2023年）使伊利诺伊成为首个完全废除现金保释的州。
 
@@ -60,6 +76,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国不运行与英美模式相当的传统保释制度。审前羁押（Untersuchungshaft, U-Haft）由StPO第112至130条管辖。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg" alt="卡尔斯鲁厄的德国联邦宪法法院" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院，负责依据《基本法》审查法律。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第112条第1款StPO——羁押前提：** 审前羁押仅在满足以下条件时才可命令：(1) 有强烈嫌疑（dringender Tatverdacht）被告人实施了犯罪；(2) 存在逮捕理由（Haftgrund）；(3) 羁押与案件重要性和可能的刑罚不相称时不得命令。
 
@@ -76,6 +97,11 @@ lastUpdated: "2026-03-11"
 ### ECHR里程碑判例
 
 **Wemhoff v. Germany (1968)：** 法院在第5条第3款下首次审查审前羁押期限的合理性的案件，确立了分析框架——法院必须审查羁押理由在整个羁押期间是否保持"相关和充分"。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>位于斯特拉斯堡的人权大楼，欧洲人权法院所在地。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Neumeister v. Austria (1968)：** 法院在审前羁押案件中首次认定违反第5条第3款。确立了在评估逃跑风险时，当局必须考虑保释金或其他担保是否能充分减轻风险，而非默认继续羁押的原则。
 

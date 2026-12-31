@@ -4,7 +4,8 @@ name: "租税回避：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["税法", "租税回避防止規制", "財政政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/02/Ugland_House.jpg"
+imageCredit: "Legis, <a href=\"https://commons.wikimedia.org/wiki/File:Ugland_House.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tax_avoidance"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の租税回避防止枠組みは、国税基本法第14条に法典化された実質課税の原則（실질과세 원칙）を中心としている。この規定は、取引の名目上の形式がその経済的実質と異なる場合、形式ではなく実質に基づいて課税するものと定めている。韓国最高裁判所はこの規定を韓国のGAARとして解釈し、租税回避のために組成された取引を再性格付けするために適用してきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service(NTS).jpg/1280px-South_Korea_National_Tax_Service(NTS).jpg" alt="世宗市の韓国国税庁本庁" loading="lazy" />
+<figcaption>世宗市の韓国国税庁本庁<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 個別的租税回避防止措置
 
@@ -96,6 +102,11 @@ BFHはAO第42条の適用において以下のいくつかの主要な原則を�
 - アレンジメントの「異常さ」（ungewöhnlich）が濫用の主要な指標である。
 - 合法的な租税プランニングは引き続き許容される。「不適切」であり「意図されていない」税制上の利益を生じさせるアレンジメントのみが対象となる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Bundesfinanzhof_M%C3%BCnchen_1.jpg/1280px-Bundesfinanzhof_M%C3%BCnchen_1.jpg" alt="ミュンヘンのドイツ連邦財政裁判所" loading="lazy" />
+<figcaption>租税通則法42条の適用原則を形成してきたミュンヘンの連邦財政裁判所。<span class="credit">Ricardalovesmonuments, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_M%C3%BCnchen_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 個別的租税回避防止規定
 
 **CFC規則（Hinzurechnungsbesteuerung）：** AStG第7条〜第14条は、低税率法域（実効税率25%未満）の被支配外国法人の受動的所得をドイツの株主に帰属させる。2022年のAStG改正は、CFC基準を低税率の受動的所得が所得の3分の1を占める場合から、低税率の受動的所得が存在するすべての場合に引き下げた。
@@ -137,6 +148,11 @@ EUは理事会により定期的に更新される非協力的租税法域のリ
 ### CJEU権利濫用法理
 
 **Cadbury Schweppes（C-196/04、2006年）：** 裁判所は、CFC法制は経済的実態を反映しない「完全に人為的なアレンジメント」を対象とする場合にのみ設立の自由と両立すると判示した。税を動機とするものであっても真正な経済活動はEUの基本的自由により保護される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>キャドバリー・シュウェップス事件とデンマーク受益者事件を判断した欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **デンマーク受益所有者事件（併合事件C-116/16およびC-117/16、2019年）：** 裁判所は、権利濫用の禁止はEU法の一般原則であると判示し、加盟国が真正な経済的実質を持たない導管体である受取人について親子会社指令および利子・ロイヤルティ指令に基づく源泉徴収税の免除を否認することを認めた。
 

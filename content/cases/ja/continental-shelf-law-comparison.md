@@ -4,7 +4,8 @@ name: "大陸棚の境界画定：法域横断比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "海洋法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Nordsee_One_Offshore_Windpark.jpg/1280px-Nordsee_One_Offshore_Windpark.jpg"
+imageCredit: "Capmat007, <a href=\"https://commons.wikimedia.org/wiki/File:Nordsee_One_Offshore_Windpark.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Continental_shelf"
 lastUpdated: "2026-03-16"
@@ -38,11 +39,21 @@ lastUpdated: "2026-03-16"
 
 日本国と大韓民国との間の両国に隣接する大陸棚南部の共同開発に関する協定（한일대륙붕공동개발협정）は1974年1月30日に署名され、1978年6月22日に発効し、東シナ海の約82,000平方キロメートルをカバーする共同開発区域（JDZ）を設定した。同協定は2028年に満了する50年の初期期間を持ち、炭化水素資源の共同探査・開発を規定し、費用と収益の平等な分担を定めている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Japan_Korea_JDZ_K.png" alt="日韓共同開発区域の地図" loading="lazy" />
+<figcaption>1974年の日韓大陸棚共同開発協定（1978年6月22日発効）により設定された共同開発区域は、両国間の大陸棚の南部を対象とする。<span class="credit">Garam, <a href="https://commons.wikimedia.org/wiki/File:Japan_Korea_JDZ_K.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 中国はJDZが自身の大陸棚を侵害するものとして一貫して抗議しており、同協定は中国が自然延長に基づき主権的権利を主張する区域について中国の参加なく締結されたと主張している。2028年のJDZ協定の満了が迫る中、三ヶ国は同協定を延長、再交渉、または終了するかを決定しなければならず、重要な外交活動が展開されている。
 
 ### 独島/竹島と大陸棚の境界画定
 
 独島（독도、日本語名：竹島/竹島）の主権をめぐる紛争は東海/日本海における大陸棚の境界画定に直接影響する。韓国は独島を実効支配しており、UNCLOS第76条に基づきこれらの地物が完全な大陸棚の権原を生じさせると主張している。日本は韓国の主権を争い、仮に主権が認められるとしてもこれらの地物は限定的な海洋区域のみを生じさせると主張している。ICJはこの紛争を裁定しておらず、韓国は日本のICJ付託の提案を拒否している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Dokdo_Photo.jpg" alt="竹島／独島" loading="lazy" />
+<figcaption>竹島／独島をめぐる領有権紛争は、日本海／東海における大陸棚の境界画定に直接影響している。<span class="credit">Rachouette, teacher in Seoul, SOUTH KOREA at en:Windows Live, <a href="https://commons.wikimedia.org/wiki/File:Dokdo_Photo.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### CLCS申請
 
@@ -98,6 +109,11 @@ UNCLOSの未批准にもかかわらず、米国はNOAA、国務省、米国地�
 ### 北海大陸棚事件（ICJ、1969年）
 
 北海大陸棚事件（ドイツ連邦共和国/デンマーク；ドイツ連邦共和国/オランダ、ICJ Reports 1969, p. 3）は大陸棚境界画定に関する画期的な司法判断を代表するものである。これらの事件はドイツが1958年のジュネーヴ大陸棚条約第6条に規定された等距離方法に異議を申し立てたことに起因し、同方法はドイツの凹型海岸線の形状によりドイツに不利となるものであった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/La_haye_palais_paix_jardin_face.JPG/1280px-La_haye_palais_paix_jardin_face.JPG" alt="国際司法裁判所が置かれるハーグの平和宮" loading="lazy" />
+<figcaption>平和宮に置かれる国際司法裁判所は北海大陸棚事件（1969年）で、ドイツに等距離方式を受け入れる義務はないとし、衡平原則に基づく合意による境界画定を求めた。<span class="credit">Velvet, <a href="https://commons.wikimedia.org/wiki/File:La_haye_palais_paix_jardin_face.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ICJは11対6の票決により、1958年条約第6条の等距離・特別事情規則は慣習国際法の規則となっておらず、境界画定は「衡平原則に従い、すべての関連事情を考慮して合意により」行われなければならないと判示した。裁判所は衡平な結果を達成するために関連するいくつかの要因を特定した。海岸線の一般的な形状、棚域の物理的・地質的構造、および自然延長の原則を含む。
 

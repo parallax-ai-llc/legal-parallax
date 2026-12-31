@@ -4,7 +4,8 @@ name: "传统知识保护：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "原住民权利"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Neem_tree_with_neem_fruits.jpg/1280px-Neem_tree_with_neem_fruits.jpg"
+imageCredit: "Mukesh721, <a href=\"https://commons.wikimedia.org/wiki/File:Neem_tree_with_neem_fruits.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Traditional_knowledge"
 lastUpdated: "2026-03-16"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-16"
 ### 传统韩医学（한의학）
 
 传统韩医学作为正式制度化的传统知识形式占据独特地位。根据《医疗法》（의료법），传统韩医学医师（한의사）接受相当于西医医师的正规教育、执业许可和管理。《韩医药育成法》（한의약 육성법，2003）专门促进传统韩医学的研究、开发和产业化。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/77/Dongibogam.jpg" alt="东医宝鉴" loading="lazy" />
+<figcaption>列入联合国教科文组织世界记忆名录的韩医学经典《东医宝鉴》(1613年)。<span class="credit">en:Heo Jun, <a href="https://commons.wikimedia.org/wiki/File:Dongibogam.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **韩国传统知识数据库：** KIPO开发了一个仿照印度传统知识数字图书馆（TKDL）的传统知识数据库，记录了来自《东医宝鉴》（동의보감，1613）和《乡药集成方》（향약집성방，1433）等经典文献中的传统韩医学方剂（처방）。该数据库通过使传统知识作为现有技术供专利审查员使用，作为防止错误授予传统知识专利的防御工具。
 
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-16"
 
 德国是欧洲专利局（EPO）的所在地，该局已将传统知识数据库整合到其现有技术检索工具中。EPO的审查指南（G部分第IV章）涉及在新颖性和创造性评估中对传统知识的考虑，EPO已与世界知识产权组织和印度政府等机构合作，为审查员检索访问传统知识数据库。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/European_Patent_Office_Munich.jpg/1280px-European_Patent_Office_Munich.jpg" alt="慕尼黑的欧洲专利局" loading="lazy" />
+<figcaption>将传统知识数据库作为现有技术进行检索的慕尼黑欧洲专利局。<span class="credit">Kārlis Dambrāns, <a href="https://commons.wikimedia.org/wiki/File:European_Patent_Office_Munich.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 文化遗产与无形遗产
 
 德国的《文化财产保护法》（KGSG，2016）主要处理有形文化财产，但通过保护体现传统知识体系的物品和收藏与传统知识相交叉。德国是联合国教科文组织《保护非物质文化遗产公约》（2003）的缔约国，并已建立全国性的非物质文化遗产清单，包括传统工艺、农业实践和民间医药传统。
@@ -120,6 +131,11 @@ WIPO IGC于2000年成立，一直在进行基于文本的谈判，以制定一�
 
 **2024年WIPO遗传资源外交大会：** 2024年5月在日内瓦召开的外交大会通过了一项新条约，要求专利申请人在所主张的发明基于这些资源时披露遗传资源以及与遗传资源相关的传统知识的来源国或来源。这一里程碑式条约经过20多年的谈判，是首个直接将专利制度与遗传资源获取与惠益分享义务联系起来的国际文书。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/WIPO_Headquarters_in_Autumn.jpg/1280px-WIPO_Headquarters_in_Autumn.jpg" alt="日内瓦的世界知识产权组织总部" loading="lazy" />
+<figcaption>2024年外交会议在此通过遗传资源和传统知识条约的日内瓦WIPO总部。<span class="credit">Emmanuel Berrod, <a href="https://commons.wikimedia.org/wiki/File:WIPO_Headquarters_in_Autumn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 欧洲人权法院与原住民文化权利
 
 虽然《欧洲人权公约》未包含关于传统知识的具体规定，但欧洲人权法院已根据公约现有权利处理相关问题：
@@ -127,6 +143,11 @@ WIPO IGC于2000年成立，一直在进行基于文本的谈判，以制定一�
 **G. and E. v. Norway（申请号9278/81，1983年）：** 委员会承认萨米人的传统生活方式可能属于第8条（尊重私生活和家庭生活权）的范围。
 
 **Handolsdalen Sami Village v. Sweden（申请号39013/04，2010年）：** 法院处理了萨米人关于其传统驯鹿放牧实践的权利，认定在涉及体现土地管理传统知识的驯鹿放牧权的程序中违反了第6条（公平审判权）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Reindeer_herding.jpg/1280px-Reindeer_herding.jpg" alt="萨米人的驯鹿放牧" loading="lazy" />
+<figcaption>萨米人的传统生计驯鹿放牧,曾在涉及挪威和瑞典的斯特拉斯堡案件中被讨论。<span class="credit">Mats Andersson, <a href="https://commons.wikimedia.org/wiki/File:Reindeer_herding.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Muonio Sami Village v. Sweden（申请号28222/18）：** 近期案件进一步探索了原住民传统实践与公约权利的交叉，包括第8条和第1议定书第1条（财产保护）。
 

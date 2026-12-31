@@ -4,7 +4,8 @@ name: "历代税制：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "税法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/1280px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg"
+imageCredit: "Barons and King John of England, <a href=\"https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tax"
 lastUpdated: "2026-03-16"
@@ -41,6 +42,11 @@ lastUpdated: "2026-03-16"
 
 《圣经》中约瑟在埃及行政管理的记述（《创世记》47:13-26），虽然历史真实性不确定，但描述了法老征收农产品五分之一（20%）作为税收的制度——这一税率与埃及文献证据相符。塞提一世的纳乌里敕令（约公元前1290年）提供了一个税收豁免的范例：该敕令免除了阿拜多斯的奥西里斯神庙的所有世俗税收和徭役，并对违反这些豁免的任何官员规定了严厉惩罚。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/02/Saqqara%2C_Mereruka_1999_09.jpg" alt="萨卡拉梅雷鲁卡马斯塔巴墓中的书吏浮雕，书吏负责记录收成并核定赋税。" loading="lazy" />
+<figcaption>萨卡拉梅雷鲁卡马斯塔巴墓中的书吏浮雕，书吏负责记录收成并核定赋税。<span class="credit">LBM1948, <a href="https://commons.wikimedia.org/wiki/File:Saqqara,_Mereruka_1999_09.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 罗马法
 
 ### 共和时期的税收
@@ -72,6 +78,11 @@ lastUpdated: "2026-03-16"
 一条鞭法（一條鞭法，yitiaobian fa），从1530年代逐步实施，1581年在大学士张居正（張居正）主持下在全国编纂，将数十种不同的税收和劳役义务合并为按土地评估的单一白银支付。这项改革具有若干革命性意义：它使税制货币化（要求以白银而非谷物或纺织品缴纳），将负担从户转向地（减少了人头税的累退性影响），并通过消除复杂的劳役轮换制度简化了行政管理。
 
 清代丁税并入地税（攤丁入畝，tanding rumu），由康熙帝于1712年启动，到雍正帝时期的1724年完成，将一条鞭法的逻辑推向终点。通过将人头税配额冻结在1711年的水平并逐步将其并入地税，改革实际上废除了人头税，完成了向以土地为基础的财政制度的过渡。这一改革被认为通过消除登记新家庭成员的财政抑制因素，促成了18世纪的人口剧增。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/65/Zhang_Juzheng.jpg" alt="将一条鞭法推行全国的明代首辅张居正（1525–1582）。" loading="lazy" />
+<figcaption>将一条鞭法推行全国的明代首辅张居正（1525–1582）。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Zhang_Juzheng.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 伊斯兰法
 
@@ -113,11 +124,21 @@ Confirmatio Cartarum（1297年），由爱德华一世的贵族和教士所迫�
 
 国王方面主张，在国家紧急状态下，国王是必要性的唯一裁判者，可以未经议会同意征税。十二名法官中有七人裁定支持国王，但两份主要异议判决——由Sir George Croke和Sir Richard Hutton作出——阐明了未经议会同意不得征税的宪法原则。Croke宣布："英格兰普通法赋予臣民人身自由，赋予他们对其财物和财产的真正所有权，因此未经他们的同意（即他们的私人同意或在议会中的同意）不得被剥夺。"长期议会随后通过法令（1640年《船税法》）推翻了该判决并宣布船税为非法。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Statue_of_John_Hampden%2C_Aylesbury%2C_January_2025.jpg/1280px-Statue_of_John_Hampden%2C_Aylesbury%2C_January_2025.jpg" alt="艾尔斯伯里的约翰·汉普登雕像，他拒缴船税引发了 R v Hampden 案（1637年）。" loading="lazy" />
+<figcaption>艾尔斯伯里的约翰·汉普登雕像，他拒缴船税引发了 R v Hampden 案（1637年）。<span class="credit">No Swan So Fine, <a href="https://commons.wikimedia.org/wiki/File:Statue_of_John_Hampden,_Aylesbury,_January_2025.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 《权利法案》及其后
 
 1689年《权利法案》最终确定了财政宪法，宣布"以王权借口未经议会许可或以议会未许可的方式或超过议会许可的期限为国王征收或使用金钱是违法的"。这一原则被Blackstone称为"整个政府结构赖以建立的最基本格言"，确立了所有税收需要议会授权。
 
 年度议会拨款的实践——为特定目的和有限期限投票拨款——在17世纪和18世纪发展起来，创造了现代的议会财政控制体系。William Pitt于1799年引入所得税（作为战时措施，最初对超过200英镑的收入征收10%）代表了税基的革命性扩展，需要前所未有地侵入臣民的私人财务事务，并产生了后来成为英国税务海关总署的行政机构。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/English_Bill_of_Rights_of_1689.jpg" alt="将王室征税权与中止法律权置于议会之下的1689年《权利法案》。" loading="lazy" />
+<figcaption>将王室征税权与中止法律权置于议会之下的1689年《权利法案》。<span class="credit">Parliament of the United Kingdom, <a href="https://commons.wikimedia.org/wiki/File:English_Bill_of_Rights_of_1689.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 历史意义与现代遗产
 

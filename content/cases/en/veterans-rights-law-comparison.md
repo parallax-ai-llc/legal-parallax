@@ -4,7 +4,8 @@ name: "Veterans' Rights: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Military Law", "Social Welfare Law", "Administrative Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Seoul_National_Cemetery_06_%2818474081582%29.jpg/1280px-Seoul_National_Cemetery_06_%2818474081582%29.jpg"
+imageCredit: "Republic of Korea, <a href=\"https://commons.wikimedia.org/wiki/File:Seoul_National_Cemetery_06_(18474081582).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Veterans%27_benefits"
 lastUpdated: "2026-03-11"
@@ -63,6 +64,11 @@ South Korea deployed approximately 320,000 troops to the Vietnam War between 196
 
 The U.S. veterans' benefits system, administered by the Department of Veterans Affairs (VA), is the most extensive in the world. Title 38 of the United States Code provides the comprehensive statutory framework, supplemented by VA regulations in 38 C.F.R.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/VA_Headquarters_-_Department_of_Veterans_Affairs_-_Washington_D.C._%2853811785747%29.jpg/1280px-VA_Headquarters_-_Department_of_Veterans_Affairs_-_Washington_D.C._%2853811785747%29.jpg" alt="Headquarters of the U.S. Department of Veterans Affairs in Washington, D.C." loading="lazy" />
+<figcaption>Headquarters of the Department of Veterans Affairs, which administers benefits under Title 38 of the U.S. Code.<span class="credit">Tony Webster, <a href="https://commons.wikimedia.org/wiki/File:VA_Headquarters_-_Department_of_Veterans_Affairs_-_Washington_D.C._(53811785747).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### Healthcare
 
 The Veterans Health Administration (VHA) operates the largest integrated healthcare system in the United States:
@@ -82,6 +88,11 @@ The PACT Act of 2022 (Sergeant First Class Heath Robinson Honoring our Promise t
 | Montgomery GI Bill | 1984 | Active duty and reserves; contributory system |
 | Post-9/11 GI Bill | 2008 | Full tuition at most expensive public university; housing allowance; book stipend; transferable to dependents |
 | Harry W. Colmery Veterans Educational Assistance Act | 2017 | Eliminated 15-year usage deadline for Post-9/11 GI Bill |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/GI_Bill_signing.jpg/1280px-GI_Bill_signing.jpg" alt="President Franklin D. Roosevelt signing the G.I. Bill in 1944" loading="lazy" />
+<figcaption>President Roosevelt signs the Servicemen's Readjustment Act (the original G.I. Bill) in the Oval Office, June 22, 1944.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:GI_Bill_signing.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Disability Compensation
 

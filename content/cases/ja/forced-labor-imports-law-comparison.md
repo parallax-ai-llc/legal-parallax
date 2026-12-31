@@ -4,7 +4,8 @@ name: "強制労働輸入禁止：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "貿易法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/U_S_Customs_%26_Border_Protection_Port_of_New_York_-_Newark_Resumes_Vessel_and_Cargo_Container_Inspection_Following_Hurricane_Sandy_%288167655254%29.jpg/1280px-U_S_Customs_%26_Border_Protection_Port_of_New_York_-_Newark_Resumes_Vessel_and_Cargo_Container_Inspection_Following_Hurricane_Sandy_%288167655254%29.jpg"
+imageCredit: "CBP Photography, <a href=\"https://commons.wikimedia.org/wiki/File:U_S_Customs_%26_Border_Protection_Port_of_New_York_-_Newark_Resumes_Vessel_and_Cargo_Container_Inspection_Following_Hurricane_Sandy_(8167655254).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Forced_labour"
 lastUpdated: "2026-03-16"
@@ -114,6 +115,11 @@ CBPは第307条を2つの主要な手段により執行している：
 
 2022年6月21日施行のUFLPAは、世界で最も積極的な強制労働貿易措置を代表している：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="連邦議会が置かれる合衆国議会議事堂の西正面" loading="lazy" />
+<figcaption>連邦議会が置かれる合衆国議会議事堂の西正面<span class="credit">Architect of the Capitol (derivative work: O.J.), <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **反証可能な推定：** 中国新疆ウイグル自治区（XUAR）で全部または一部が採掘、生産、または製造されたすべての物品、またはUFLPAエンティティリストに掲載された事業体により生産されたすべての物品は、強制労働の産物と推定され、輸入が禁止される。
 
 **UFLPAエンティティリスト：** 国土安全保障省（DHS）が議長を務め、国務省、財務省、商務省、司法省、労働省、および米国通商代表部が参加するForced Labor Enforcement Task Force（FLETF）が管理している。2024年時点のエンティティリストは以下を含む：
@@ -195,6 +201,11 @@ BAFAは強制労働を優先リスク分野として特定しており、強制�
 
 2024年11月19日に採択されたEU市場における強制労働で製造された製品の禁止に関する規則は、強制労働物品を単一市場から排除するためのEU初の専用文書を確立する。同規則は企業デューディリジェンス義務を課すのではなく、製品を対象とした執行メカニズムを創設することで既存の文書（CSDDD、EU紛争鉱物規則）を補完する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧州委員会本部のベルレモン・ビル(ブリュッセル)" loading="lazy" />
+<figcaption>欧州委員会本部のベルレモン・ビル(ブリュッセル)<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 禁止
 
 第3条は包括的な禁止を確立している：事業者は強制労働で製造された製品をEU市場に投入もしくは流通させ、またはEUから輸出してはならない。禁止は以下を対象とする：
@@ -267,9 +278,19 @@ EU税関機関は国境を越えた執行を調整し、一加盟国で禁止さ
 
 規則はILO条約第29号およびその2014年議定書（P029）に基づくEUのコミットメントを実施する。同議定書は各国に強制労働の防止、被害者の保護、および救済へのアクセスの確保に関する効果的な措置を講じることを求め、国際的枠組みを強化した。議定書は2016年11月9日に発効し、すべてのEU加盟国が批准している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ILO_Geneva.JPG/1280px-ILO_Geneva.JPG" alt="ジュネーブの国際労働機関(ILO)本部" loading="lazy" />
+<figcaption>ジュネーブの国際労働機関(ILO)本部<span class="credit">BiiJii, <a href="https://commons.wikimedia.org/wiki/File:ILO_Geneva.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### ECHRの強制労働規定
 
 ECHR第4条は奴隷制および強制労働を禁止している。欧州人権裁判所は同条項を広く解釈している：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所(人権宮)" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所(人権宮)<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Siliadin v. France (2005)：** 欧州人権裁判所はフランスが家事奉公に対する適切な刑法上の保護を提供しなかったことで第4条に違反したと判示し、強制労働を犯罪化し効果的に訴追する積極的義務を確立した。
 

@@ -4,7 +4,8 @@ name: "教唆犯罪：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "未完成罪", "犯罪参与"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg"
+imageCredit: "APK, <a href=\"https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Solicitation"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国对教唆犯罪的处理通过教唆（교사）法理实施，该法理作为犯罪参与的一种形式而非独立的未完成罪。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院。依《刑法》第31条,教唆犯按正犯处罚。" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院。依《刑法》第31条,教唆犯按正犯处罚。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **第31条——教唆（교사범）：**
 - 第1款："教唆他人实施特定犯罪的人，应按正犯所规定的刑罚处罚。"该规定明确：成功的教唆人受与实际实施犯罪者相同的刑罚。
@@ -74,6 +80,11 @@ lastUpdated: "2026-03-11"
 
 美国将教唆作为独立的未完成罪处理，无论对方反应如何，提出请求时即构成既遂。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Omar_Abdel-Rahman_%283x4_cropped%29.jpg" alt="奥马尔·阿卜杜勒-拉赫曼,1995年被判煽动性阴谋罪及教唆暴力犯罪(United States v. Rahman)。" loading="lazy" />
+<figcaption>奥马尔·阿卜杜勒-拉赫曼,1995年被判煽动性阴谋罪及教唆暴力犯罪(United States v. Rahman)。<span class="credit">Unknown author., <a href="https://commons.wikimedia.org/wiki/File:Omar_Abdel-Rahman_(3x4_cropped).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **《模范刑法典》第5.02条——刑事教唆：** "(1) 教唆的定义。任何人以促进或便利犯罪实施为目的，命令、鼓励或请求他人实施构成此种犯罪、构成此种犯罪未遂或确立其在此种犯罪实施或未遂中共谋的特定行为，构成教唆罪。"
 
 **《美国法典》第18编第373条——教唆实施暴力犯罪：** "任何人，在意图使他人实施构成违反美国法律的、以使用、企图使用或威胁使用对财产或他人人身的物理力为要素的重罪的行为，并在情况强力佐证此意图的情况下，教唆、命令、诱使或以其他方式力图说服他人实施此种行为的，应被处以不超过被教唆罪所规定的最长监禁期一半的监禁，或（尽管有第3571条规定）不超过被教唆罪所规定最高罚金一半的罚金，或两者并处。"
@@ -115,6 +126,11 @@ lastUpdated: "2026-03-11"
 
 德国通过两项规定处理教唆问题：《刑法典》第26条（成功的教唆）和第30条（教唆未遂），后者是欧洲大陆法中最广泛的教唆条款之一。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国联邦最高法院(BGH)。该院适用德国《刑法典》第26条(教唆)和第30条(教唆未遂)。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院(BGH)。该院适用德国《刑法典》第26条(教唆)和第30条(教唆未遂)。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **《刑法典》第26条——教唆（Anstiftung）：** "故意教唆他人实施故意违法行为者，作为教唆人，按正犯相同的方式处罚。" 此规定适用于被教唆人实际实施或企图实施犯罪的情况。
 
 **《刑法典》第30条——参与未遂（Versuchte Beteiligung）：** 这一独特的德国规定处理几种形式的教唆未遂：
@@ -148,6 +164,11 @@ lastUpdated: "2026-03-11"
 欧洲人权法院通过其入罪诱惑判例法发展出关于教唆的最重要判例体系：
 
 **Teixeira de Castro v. Portugal（申请号25829/94，1998年6月9日判决）：** 法院认为卧底特工的使用必须受到限制和保障，其参与不得构成对犯罪的煽动。法院认定，警察实际上教唆申请人实施其原本不会实施的毒品犯罪的情况违反了第6条第（1）款。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧洲人权法院的审判庭。Ramanauskas v. Lithuania案(2008年)认定警方诱发犯罪(诱捕)侵犯公正审判权。" loading="lazy" />
+<figcaption>欧洲人权法院的审判庭。Ramanauskas v. Lithuania案(2008年)认定警方诱发犯罪(诱捕)侵犯公正审判权。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Ramanauskas v. Lithuania（申请号74420/01，大法庭2008年2月5日判决）：** 大法庭确立了警察煽动的明确标准："警察煽动发生于：所涉警员——无论是安全部队成员还是依其指示行事的人——并未将自己限于以本质上消极的方式调查犯罪活动，而是对当事人施加了如此影响以煽动实施一项原本不会实施的犯罪，以便能够确认该犯罪。"在确立此种煽动的情况下，无论根据国内法证据是否可采，第6条第（1）款均被违反。
 

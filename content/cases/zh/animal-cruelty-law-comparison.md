@@ -4,7 +4,8 @@ name: "虐待动物：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "动物福利", "环境法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Dog_in_animal_shelter_in_Washington%2C_Iowa.jpg/1280px-Dog_in_animal_shelter_in_Washington%2C_Iowa.jpg"
+imageCredit: "Nhandler, <a href=\"https://commons.wikimedia.org/wiki/File:Dog_in_animal_shelter_in_Washington%2C_Iowa.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.5\">CC BY 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cruelty_to_animals"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的虐待动物法律以**《动物保护法》**（동물보호법，第14651号法律）为核心，原1991年颁布，经多次实质性修订，最近一次为2024年。该法确立了动物应受到保护免于虐待、忽视和不必要痛苦的原则，并对动物所有者和饲养者施加积极的照护义务。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="首尔汝矣岛的韩国国会议事堂。" loading="lazy" />
+<figcaption>首尔汝矣岛的韩国国会议事堂。<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 主要法律文件包括：
 
@@ -73,6 +79,11 @@ lastUpdated: "2026-03-11"
 
 在州层面，全部50个州都有反虐待法律。截至2025年，46个州对涉及故意折磨、残害或杀害的严重虐待行为规定了重罪处罚。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="美国国会所在地——华盛顿特区的国会大厦。" loading="lazy" />
+<figcaption>美国国会所在地——华盛顿特区的国会大厦。<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 处罚
 
 | 法律/管辖区 | 违法类型 | 最高有期徒刑 | 最高罚款 |
@@ -95,6 +106,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国为动物提供了全球最强有力的法律保护之一，结合了宪法授权、全面的法律监管和刑事处罚。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="国会大厦内的德国联邦议院全体会议厅。" loading="lazy" />
+<figcaption>国会大厦内的德国联邦议院全体会议厅。<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 - **《基本法》第20a条（Grundgesetz）：** 2002年修订加入"和动物"（und die Tiere），该宪法条款规定："出于对后代的责任，国家应通过立法并依据法律和公正通过行政和司法行为保护自然生存基础和动物。"德国是世界上最早在宪法中写入动物福利的国家之一。
 - **《民法典》第90a条（BGB）：** 宣布"动物不是物品"（Tiere sind keine Sachen），它们受特别法律保护。在无具体规定的情况下，适用于物品的规定相应适用。
@@ -122,6 +138,11 @@ lastUpdated: "2026-03-11"
 ### 欧盟法律框架
 
 **TFEU第13条**，由《里斯本条约》（2007年）引入，规定："在制定和实施联盟的农业、渔业、交通、内部市场、研究与技术发展及空间政策时，由于动物是有感知能力的生物，联盟和成员国应充分考虑动物福利要求，同时尊重成员国关于宗教仪式、文化传统和地区遗产的法律或行政规定和习惯。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="斯特拉斯堡欧洲议会全体会议厅。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲议会全体会议厅。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 #### 主要立法
 

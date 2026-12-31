@@ -4,7 +4,8 @@ name: "ファクタリングおよび売掛金融資：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "商法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Onesimus_Ustonson_1772_invoice_and_receipt.jpg/1280px-Onesimus_Ustonson_1772_invoice_and_receipt.jpg"
+imageCredit: "Onesimus Ustonson, <a href=\"https://commons.wikimedia.org/wiki/File:Onesimus_Ustonson_1772_invoice_and_receipt.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Factoring_(finance)"
 lastUpdated: "2026-03-16"
@@ -110,6 +111,11 @@ lastUpdated: "2026-03-16"
 
 **BGB第407条：** 債務者が譲渡を知らずに譲渡人に弁済した場合、または債務者と譲渡人の間で法律行為（相殺を含む）が行われた場合、債務者は譲受人に対して保護される。この規定は通知の実務的重要性を生じさせている。すなわち、譲渡の有効性に法的に必要とされないものの、通知は債務者が譲渡人への支払いにより債務を消滅させることを防止する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所(BGH)" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所(BGH)<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### ファクタリング契約法
 
 ドイツ法は「echtes Factoring」（ノンリコース・ファクタリング、ファクターが信用リスクを引き受ける）と「unechtes Factoring」（リコース・ファクタリング、譲渡人が信用リスクを保持する）を区別している。この区別は会計処理、倒産法上の分類、および規制要件に重大な影響を及ぼす。
@@ -136,6 +142,11 @@ lastUpdated: "2026-03-16"
 
 オタワ条約は1988年5月28日に採択され、ファクタリングを特別に取り扱った最初の国際文書である。1995年5月1日に発効し、比較的少数の国（フランス、イタリア、ドイツ、ハンガリー、ラトビア、ナイジェリアを含むが、韓国、米国、英国は含まない）により批准されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Sede_UNIDROIT_Roma.jpeg/1280px-Sede_UNIDROIT_Roma.jpeg" alt="1988年の国際ファクタリングに関するオタワ条約を起草したUNIDROITの本部(ローマ、アルドブランディーニ荘)" loading="lazy" />
+<figcaption>1988年の国際ファクタリングに関するオタワ条約を起草したUNIDROITの本部(ローマ、アルドブランディーニ荘)<span class="credit">Carlo Dani, <a href="https://commons.wikimedia.org/wiki/File:Sede_UNIDROIT_Roma.jpeg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **第1条――適用範囲：** 条約は、ファクターが以下の機能のうち少なくとも2つを遂行するファクタリング契約に適用される。すなわち、供給者への融資、売掛債権に関する帳簿の管理、売掛債権の回収、および債務者の支払不履行に対する保護である。
 
 **第6条――譲渡禁止条項の無効化：** 供給者からファクターへの売掛債権の譲渡は、供給者と債務者の間の当該譲渡を禁止する合意にかかわらず効力を有する。この規定は採択当時画期的であり、その後の各国法の発展に影響を与えた。
@@ -153,6 +164,11 @@ lastUpdated: "2026-03-16"
 ### EU支払遅延指令2011/7/EU
 
 この指令は、最長支払期限（公的機関については30日、企業間取引については明示的に合意しない限り60日）を設定し、遅延支払いに対する自動的な利息を定めることにより、商取引における支払遅延に対処している。支払いの不確実性を減少させることにより、この指令は売掛債権をより予測可能かつ価値あるものとし、間接的にファクタリングを支援している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧州委員会本部のベルレモン・ビル(ブリュッセル)" loading="lazy" />
+<figcaption>欧州委員会本部のベルレモン・ビル(ブリュッセル)<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### EUマネーロンダリング防止の枠組み
 

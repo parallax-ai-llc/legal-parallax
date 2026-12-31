@@ -4,7 +4,8 @@ name: "Algorithmic Pricing Regulation: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Competition Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Store_Electronic_Systems_S-tag_Electronic_Shelf_Label.JPG/1280px-Store_Electronic_Systems_S-tag_Electronic_Shelf_Label.JPG"
+imageCredit: "Fdzevbez55, <a href=\"https://commons.wikimedia.org/wiki/File:Store_Electronic_Systems_S-tag_Electronic_Shelf_Label.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dynamic_pricing"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ South Korea regulates algorithmic pricing through overlapping competition, consu
 
 The KFTC's approach to algorithmic pricing has evolved through several phases. Initially, the Commission viewed dynamic pricing as generally pro-competitive, enabling efficient price discovery. However, growing evidence of algorithmic coordination among competing sellers on platforms like Coupang, 11st (11번가), and Gmarket prompted investigations beginning in 2022.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="The Korea Fair Trade Commission at the Government Complex Sejong." loading="lazy" />
+<figcaption>The Korea Fair Trade Commission at the Government Complex Sejong.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 A distinctive feature of South Korea's approach is the KFTC's focus on "platform-facilitated algorithmic collusion," where marketplace platforms' recommended pricing algorithms effectively coordinate prices among competing sellers. The KFTC published its "Guidelines on Competition Issues in the Platform Economy" in 2023, specifically addressing the risk that pricing algorithms recommended or mandated by platforms may constitute facilitated coordination under Article 19.
 
 South Korea also regulates surge pricing more aggressively than most jurisdictions in the ride-hailing sector. The Passenger Transport Service Act (여객자동차 운수사업법) limits fare surcharges for mobility platforms, capping surge multipliers at 1.5x during peak demand, a provision enacted in direct response to complaints about Kakao Mobility's dynamic pricing practices.
@@ -62,6 +68,11 @@ South Korea also regulates surge pricing more aggressively than most jurisdictio
 ### Federal Framework
 
 The United States relies on century-old antitrust statutes to address algorithmic pricing, supplemented by FTC consumer protection authority:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg" alt="The Robert F. Kennedy Department of Justice Building in Washington, D.C., home of the DOJ Antitrust Division." loading="lazy" />
+<figcaption>The Robert F. Kennedy Department of Justice Building in Washington, D.C., home of the DOJ Antitrust Division.<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - **Sherman Antitrust Act § 1 (15 U.S.C. § 1):** Prohibits "every contract, combination... or conspiracy, in restraint of trade." The DOJ has taken the position that agreements implemented through pricing algorithms are no less illegal than agreements implemented through handshakes. The core legal question is whether algorithmic parallelism -- where competing firms use similar pricing algorithms that converge on supracompetitive prices -- constitutes an "agreement" or merely lawful conscious parallelism. The DOJ's 2023 prosecution of RealPage represents the first major federal enforcement action directly targeting algorithmic collusion.
 
@@ -109,6 +120,11 @@ Germany has developed one of the most sophisticated regulatory approaches to alg
 
 The Bundeskartellamt has positioned itself as a global thought leader on algorithmic competition issues. Its 2019 study "Algorithms and Competition" (Algorithmen und Wettbewerb) identified four categories of algorithmic collusion risk: (1) algorithms as instruments of existing human conspiracies; (2) hub-and-spoke arrangements where a shared algorithm coordinates competitors; (3) predictable agent situations where algorithms learn to coordinate without explicit design; and (4) autonomous machine collusion where self-learning algorithms independently develop coordinated strategies.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Bundeskartellamt_in_Bonn_Haus_1.jpg/1280px-Bundeskartellamt_in_Bonn_Haus_1.jpg" alt="The Bundeskartellamt, Germany’s Federal Cartel Office, in Bonn." loading="lazy" />
+<figcaption>The Bundeskartellamt, Germany’s Federal Cartel Office, in Bonn.<span class="credit">Tefo, <a href="https://commons.wikimedia.org/wiki/File:Bundeskartellamt_in_Bonn_Haus_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 Germany's enforcement approach recognizes that traditional competition law concepts of "agreement" and "concerted practice" require adaptation for the algorithmic context. The Bundeskartellamt takes the position that even absent explicit human coordination, the use of algorithms that inherently facilitate tacit coordination can constitute a "concerted practice" under GWB § 1, particularly where the algorithm's design makes parallel pricing behavior foreseeable and rational.
 
 The GWB § 19a designation mechanism has proven particularly effective: the Bundeskartellamt designated Meta (January 2023), Amazon (July 2023), Apple (April 2023), Alphabet/Google (December 2023), and Microsoft (September 2024) as companies of paramount cross-market significance, enabling targeted intervention in their pricing algorithms and self-preferencing practices.
@@ -128,6 +144,11 @@ The GWB § 19a designation mechanism has proven particularly effective: the Bund
 ### Convention Articles
 
 - **Article 1 of Protocol No. 1 -- Protection of Property:** Algorithmic pricing practices that effectively expropriate consumer surplus through exploitative or discriminatory pricing may engage property rights protections, establishing positive obligations on states to regulate market abuses.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission." loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - **Article 14 -- Prohibition of Discrimination:** Personalized pricing that systematically charges higher prices to consumers based on protected characteristics (race, ethnicity, national origin, as detectable through proxy data) engages Article 14 when combined with economic rights.
 

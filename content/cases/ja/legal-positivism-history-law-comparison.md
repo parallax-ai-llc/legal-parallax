@@ -4,7 +4,8 @@ name: "法実証主義：歴史的法的比較"
 date: "2026-03-16"
 nationality: "歴史"
 occupation: ["法制史", "比較法", "法哲学"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Leviathan_frontispiece_cropped_British_Library.jpg/1280px-Leviathan_frontispiece_cropped_British_Library.jpg"
+imageCredit: "Abraham Bosse, <a href=\"https://commons.wikimedia.org/wiki/File:Leviathan_frontispiece_cropped_British_Library.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legal_positivism"
 lastUpdated: "2026-03-16"
@@ -84,6 +85,11 @@ lastUpdated: "2026-03-16"
 
 オスマン帝国の『メジェッレ』（*Majallat al-Ahkam al-'Adliyya*、1869〜1876年）は、アフメト・ジェヴデト・パシャの指導のもとに起草され、イスラム法の伝統内における画期的な法実証主義的プロジェクトであった。初めて、イスラム商事法および民事法の規則がハナフィー学派の法学文献から抽出され、ヨーロッパ方式に沿って編成された1,851条からなる体系的法典に法典化された。メジェッレはその源泉を伝統的フィクフに認めたが、その形式は明確に法実証主義的であった：生きた学問的伝統ではなく制定テキストとしての法である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Ahmed_Cevdet_Pasha.jpg" alt="オスマン民法典メジェッレを起草した委員会を率いたアフメト・ジェヴデト・パシャ" loading="lazy" />
+<figcaption>オスマン民法典メジェッレを起草した委員会を率いたアフメト・ジェヴデト・パシャ。<span class="credit">Osman Nuri, <a href="https://commons.wikimedia.org/wiki/File:Ahmed_Cevdet_Pasha.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 中世ヨーロッパの伝統
 
 ### 意志主義対知性主義
@@ -93,6 +99,11 @@ lastUpdated: "2026-03-16"
 ### パドヴァのマルシリウス
 
 パドヴァのマルシリウス（約1275〜1342年）は*Defensor Pacis*（1324年）において、中世思想における最も明示的に法実証主義的な法理論のひとつを提示した。マルシリウスは法を、人間の立法者（人民またはその代表者）により発せられ支配者により執行される強制的命令と定義した。彼は法と正義または理性との同一視を拒否し、規則を法にするのは道徳原則への適合ではなく正統な権威による制定と強制的制裁による裏づけであると主張した。マルシリウスの理論はオースティンの命令理論を5世紀先取りしている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Marsilius%2C_Defensor_pacis%2C_Basel_1522.jpg/1280px-Marsilius%2C_Defensor_pacis%2C_Basel_1522.jpg" alt="パドヴァのマルシリウス『平和の擁護者』1522年バーゼル版の扉" loading="lazy" />
+<figcaption>パドヴァのマルシリウス『平和の擁護者』1522年バーゼル版の扉。<span class="credit">Marsilius of Padua, <a href="https://commons.wikimedia.org/wiki/File:Marsilius,_Defensor_pacis,_Basel_1522.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### エウテュプロンのジレンマの中世版
 
@@ -108,17 +119,37 @@ lastUpdated: "2026-03-16"
 
 トマス・ホッブズ（1588〜1679年）は、前近代の意志主義と近代法実証主義の間の決定的な橋梁を提供する。『リヴァイアサン』（1651年）において、ホッブズは自然状態には法も正義も財産もなく、万人の万人に対する闘争のみがあると主張した。法は主権者の命令を通じてのみ存在し、その妥当性はその道徳的内容ではなく完全に主権者の権威に依存する。「Auctoritas, non veritas, facit legem」――「権威が、真理がではなく、法を作る」（『リヴァイアサン』第26章）。ホッブズは最小限の自然法枠組み（平和に向かう理性の定理としての自然法則）を保持したが、その実践的結論は徹底的に法実証主義的であった：コモンウェルス内における正不正の尺度は主権者の命令である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d8/Thomas_Hobbes_%28portrait%29.jpg" alt="ジョン・マイケル・ライトによるトマス・ホッブズの肖像" loading="lazy" />
+<figcaption>ジョン・マイケル・ライトによるトマス・ホッブズの肖像。<span class="credit">John Michael Wright, <a href="https://commons.wikimedia.org/wiki/File:Thomas_Hobbes_(portrait).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### ベンサムの解説的法学
 
 ジェレミー・ベンサム（1748〜1832年）は、ブラックストンの自然法的前提に対する辛辣な批判をもって近代法実証主義の伝統を開始した。『統治論断章』（1776年）において、ベンサムはブラックストンの自然法に反する人間法は無効であるとの主張を攻撃し、これはあるがままの法とあるべき法を混同していると主張した。死後出版された*Of Laws in General*（1782年頃執筆）において、ベンサムは主権者の意志の表現としての法の体系的分析を発展させ、「解説的法学」（法のあるがままの記述）と「批判的法学」（功利の基準による法のあるべき評価）を区別した。ベンサムが自然権を「高踏的な無意味」と断じた（『無政府的誤謬』1796年）ことは、自然法の伝統に対する最も記憶に残る法実証主義的攻撃である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c8/Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg" alt="ヘンリー・ウィリアム・ピカーズギルによるジェレミー・ベンサムの肖像" loading="lazy" />
+<figcaption>ヘンリー・ウィリアム・ピカーズギルによるジェレミー・ベンサムの肖像。<span class="credit">Henry William Pickersgill, <a href="https://commons.wikimedia.org/wiki/File:Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### オースティンの命令理論
 
 ジョン・オースティン（1790〜1859年）は*The Province of Jurisprudence Determined*（1832年）においてベンサムの洞察を最初の包括的な法実証主義的法学に体系化した。オースティンは（固有の意味での）法を以下のように定義した：(1)命令であって、(2)主権者により発せられ、(3)服従状態にある者に対して向けられ、(4)制裁の脅威に裏づけられたもの。主権者は、特定の社会の大多数から慣習的服従を受けるが、他のいかなる人間的上位者にも慣習的に服従しない確定的な人間的上位者と定義される。オースティンは実定法を実定道徳、神法、慣習的規則から鋭く区別し、厳格な意味で法を構成するのは主権者の命令のみであると主張した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d9/John_Austin.jpg" alt="『法理学の領域の確定』(1832年)の著者ジョン・オースティン" loading="lazy" />
+<figcaption>『法理学の領域の確定』(1832年)の著者ジョン・オースティン。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:John_Austin.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### ケルゼンの純粋法学
 
 ハンス・ケルゼン（1881〜1973年）は20世紀において最も厳密かつ体系的な法実証主義的法理論を発展させた。*Reine Rechtslehre*（純粋法学、1934年；第2版1960年）において、ケルゼンは全ての政治的、社会学的、道徳的考慮から浄化された法の科学を確立しようとした。ケルゼンにとって法は階層的に組織された規範（Sollen、「べし」命題）の体系である：各規範はその創設を授権するより上位の規範からその妥当性を導出し、前提されるが制定されたものではない仮定的根本規範（Grundnorm）へと遡る。ケルゼンは自然法（法と道徳を混同するものとして）もオースティンの命令理論（法を権力の事実に還元するものとして）も拒否し、法の規範性――その「べし」の性格――が還元不可能なカテゴリーとして真剣に受け止められなければならないと主張した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Hans_Kelsen.jpg" alt="純粋法学の創始者ハンス・ケルゼン" loading="lazy" />
+<figcaption>純粋法学の創始者ハンス・ケルゼン。<span class="credit">Georg Fayer, <a href="https://commons.wikimedia.org/wiki/File:Hans_Kelsen.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### ハートのルールに基づく法実証主義
 

@@ -4,7 +4,8 @@ name: "开源许可：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["技术法", "知识产权", "软件许可"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Stallman_GPLv3_launch_MIT_060116.jpg/1280px-Stallman_GPLv3_launch_MIT_060116.jpg"
+imageCredit: "Photographer: Pingswept, <a href=\"https://commons.wikimedia.org/wiki/File:Stallman_GPLv3_launch_MIT_060116.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5\">CC BY-SA 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Open-source_license"
 lastUpdated: "2026-03-11"
@@ -91,6 +92,11 @@ OSI成立于1998年，维护开源定义并批准符合其标准的许可证。�
 
 **McHardy诉多被告：**Linux内核贡献者Patrick McHardy对未遵守GPL的使用Linux的公司提起了多项执行诉讼，产生了大量判例法，但也因其激进的执行策略引发争议。法院处理了诉讼资格问题（合作作品的个别贡献者是否可以执行GPL），汉堡地方法院（LG Hamburg）通常承认贡献者的诉讼资格。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Harald_Welte_27C3.jpg/1280px-Harald_Welte_27C3.jpg" alt="在会议上演讲的哈拉尔德·韦尔特" loading="lazy" />
+<figcaption>gpl-violations.org创始人哈拉尔德·韦尔特，他在Welte v. Sitecom案(慕尼黑，2004年)中赢得全球首例法院执行GNU GPL的判决。<span class="credit">Alexander Klink, <a href="https://commons.wikimedia.org/wiki/File:Harald_Welte_27C3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### Copyleft与德国合同法
 
 德国法院始终裁定copyleft义务（要求以相同许可证分发衍生作品的要求）作为著作权许可授予的条件是可执行的。许可违规时权利的自动终止（Verfall der Nutzungsrechte）提供了有效的执行机制，因为终止后的继续使用构成著作权侵权，可获得所有相应的救济手段，包括禁令救济、损害赔偿和信息披露。
@@ -108,6 +114,11 @@ OSI成立于1998年，维护开源定义并批准符合其标准的许可证。�
 ### SAS Institute v. World Programming Ltd (CJEU, Case C-406/10, 2012)
 
 欧盟法院裁定计算机程序的功能及其使用的编程语言或数据文件格式均不受著作权保护。该裁定明确了整个欧盟的软件著作权保护范围，确立了开源许可不能限制对思想、接口或功能的使用——仅能限制软件代码本身的表达。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Sign_in_front_of_the_CJEU_complex_March_2023.png" alt="卢森堡欧盟法院前的标牌" loading="lazy" />
+<figcaption>在SAS Institute v. World Programming案中裁定程序功能不受版权保护的卢森堡欧盟法院。<span class="credit">Luxofluxo, <a href="https://commons.wikimedia.org/wiki/File:Sign_in_front_of_the_CJEU_complex_March_2023.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧盟公共许可证（EUPL）
 

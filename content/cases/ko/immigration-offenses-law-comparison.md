@@ -4,7 +4,8 @@ name: "출입국 범죄: 초국가적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "출입국관리법", "국경 통제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/US-Mexico_border_fence.jpg/1280px-US-Mexico_border_fence.jpg"
+imageCredit: "Office of Representative Phil Gingrey, <a href=\"https://commons.wikimedia.org/wiki/File:US-Mexico_border_fence.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Illegal_immigration"
 lastUpdated: "2026-03-11"
@@ -34,6 +35,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국은 출입국관리법(출입국관리법, 2025~2026년 시행 개정안으로 가장 최근에 개정)을 통해 출입국 범죄를 규율한다. 이 법은 외국인의 입국, 체류 및 출국에 관한 포괄적 체계를 수립하며, 형사 처벌은 제93조부터 제99조에 규정되어 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Korea_Immigration_Service_logo_at_the_Incheon_International_Airport.jpg/1280px-Korea_Immigration_Service_logo_at_the_Incheon_International_Airport.jpg" alt="인천국제공항의 출입국·외국인정책본부 표지" loading="lazy" />
+<figcaption>인천국제공항의 출입국·외국인정책본부 표지. 출입국관리법은 법무부 출입국 당국이 집행한다.<span class="credit">Vuong Tri Binh, <a href="https://commons.wikimedia.org/wiki/File:Korea_Immigration_Service_logo_at_the_Incheon_International_Airport.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **제93조의3 -- 불법 입국:** 제12조에 따른 입국 심사를 받지 않고 대한민국에 입국한 사람은 5년 이하의 징역 또는 3천만 원(약 22,000 미화) 이하의 벌금에 처한다. 이 조항은 은밀한 국경 횡단과 출입국 심사를 받지 않고 출입국항을 통한 입국 모두에 적용된다.
 
@@ -106,6 +112,11 @@ lastUpdated: "2026-03-11"
 
 출입국 범죄는 미국에서 단일 최대 범주의 연방 형사 기소를 구성한다. 2018년 12월까지 제1325조와 제1326조 위반을 합치면 전체 연방 형사 기소의 65퍼센트를 차지했다. 이 전례 없는 규모는 국경 지역 연방 법원에서 다수의 출입국 피고인을 집단 절차를 통해 처리하는 신속 재판 프로그램인 '스트림라인 작전(Operation Streamline)'의 창설을 이끌었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Border_Wall_at_Tijuana_and_San_Diego_Border.jpg/1280px-Border_Wall_at_Tijuana_and_San_Diego_Border.jpg" alt="티후아나와 샌디에이고 사이의 국경 장벽" loading="lazy" />
+<figcaption>티후아나와 샌디에이고 사이의 국경 장벽. 미국법전 제8편 제1325·1326조의 불법 입국·재입국은 연방 형사 기소에서 가장 큰 비중을 차지한다.<span class="credit">Tomascastelazo, <a href="https://commons.wikimedia.org/wiki/File:Border_Wall_at_Tijuana_and_San_Diego_Border.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 주요 판례
 
 **Arizona v. United States, 567 U.S. 387 (2012):** 대법원은 애리조나주의 SB 1070, 즉 지방 법집행기관의 출입국 집행 역할을 확대하려는 주법의 4개 조항 중 3개를 무효화했다. 케네디 대법관의 다수의견은 연방정부가 출입국법과 그 집행에 대해 선점적 권한을 보유한다고 판시했다. 법원은 비시민에게 항시 등록 서류 휴대를 요구하는 조항, 퇴거 가능한 출입국 지위 혐의로 주 관리가 체포하도록 허가하는 조항, 그리고 무허가 이민자의 취업을 금지하는 조항을 무효화했다. 이 결정은 출입국법과 그 집행이 근본적으로 주가 아닌 연방의 권한임을 확립했다.
@@ -123,6 +134,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일은 주로 체류법(Aufenthaltsgesetz, AufenthG)을 통해 출입국 범죄를 범죄화하며, 이 법은 2005년 이전의 외국인법(Auslaendergesetz)을 통합 대체했다. 형사 조항은 제95조부터 제98조에 집중되어 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Bundespolizei_sign_at_Frankfurt_Airport.jpg/1280px-Bundespolizei_sign_at_Frankfurt_Airport.jpg" alt="프랑크푸르트 공항의 독일 연방경찰 표지" loading="lazy" />
+<figcaption>프랑크푸르트 공항의 연방경찰(Bundespolizei). 연방경찰은 국경 통제를 맡고 체류법 제95조의 입국 관련 범죄를 단속한다.<span class="credit">Wiki.cullin, <a href="https://commons.wikimedia.org/wiki/File:Bundespolizei_sign_at_Frankfurt_Airport.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 **제95조 -- 형사범죄(Straftaten):** 이 핵심 조항은 두 단계의 출입국 범죄를 규정한다:
 
@@ -212,6 +228,11 @@ ECHR은 출입국 범죄를 직접 범죄화하거나 금지하지 않지만, �
 | 사법 심사 | 사법 기관 앞에서 귀환 결정에 대한 항소권 |
 
 **지침 2009/52/EC -- 고용주 제재:** 불법 체류 제3국 국민의 고용주에 대한 제재 및 조치의 최소 기준을 수립하여, 비정규 이주의 수요 측면 동인을 표적으로 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Frontex_HQ_Warsaw_Spire_office_complex_Warsaw.jpg/1280px-Frontex_HQ_Warsaw_Spire_office_complex_Warsaw.jpg" alt="바르샤바 스파이어의 프론텍스 본부" loading="lazy" />
+<figcaption>유럽 국경·해안경비청(Frontex)의 본부가 있는 바르샤바 스파이어.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Frontex_HQ_Warsaw_Spire_office_complex_Warsaw.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 인도적 예외 논쟁
 

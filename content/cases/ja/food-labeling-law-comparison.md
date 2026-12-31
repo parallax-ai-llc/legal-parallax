@@ -4,7 +4,8 @@ name: "食品表示：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["農業法", "消費者保護", "公衆衛生"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/FDA_Nutrition_Facts_Label_2016.png"
+imageCredit: "U.S. Food and Drug Administration, <a href=\"https://commons.wikimedia.org/wiki/File:FDA_Nutrition_Facts_Label_2016.png\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Food_labeling_regulations"
 lastUpdated: "2026-03-11"
@@ -77,6 +78,11 @@ lastUpdated: "2026-03-11"
 | 9 C.F.R. Part 317 | 肉製品表示（USDA FSIS） |
 | 9 C.F.R. Part 381 | 家禽製品表示（USDA FSIS） |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/FDA_Entrance_%2816792957331%29.jpg/1280px-FDA_Entrance_%2816792957331%29.jpg" alt="メリーランド州ホワイトオークの米国食品医薬品局(FDA)の入口" loading="lazy" />
+<figcaption>メリーランド州ホワイトオークの米国食品医薬品局(FDA)の入口<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:FDA_Entrance_(16792957331).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 画期的判例
 
 **POM Wonderful LLC v. Coca-Cola Co., 573 U.S. 102 (2014)：** 最高裁判所は、ラベルがFDA規制に適合している場合でも、誤解を招くとされる食品表示に異議を申し立てる訴訟を競合他社がLanham法に基づき提起できると判示した。この判決は、FDA規制遵守が連邦商標法に基づく不正競争の請求を排除しないことを確立した。
@@ -139,6 +145,11 @@ EU消費者食品情報規則（FIC）は、世界で最も包括的な義務的
 
 欧州委員会は2022年12月に、調和された義務的前面パック栄養表示（FOPNL）制度の提案を公表した。2026年時点で加盟国間の交渉が継続しており、Nutri-Scoreモデル（フランス、ドイツ、ベルギー、オランダ、スペイン、ルクセンブルク、スイスが支持）とNutrInform Batteryモデル（イタリア、チェコ共和国、および東欧数カ国が支持）との間で大きな議論がある。この提案は、現在の各国任意FOPNL制度のパッチワークを単一のEU全体の義務制度に置き換えることを目指している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/70/Nutrition_facts_label_and_Nutri-Score_on_oranges.jpg" alt="オレンジの包装に付いた栄養成分表示とニュートリスコア" loading="lazy" />
+<figcaption>オレンジの包装に付いた栄養成分表示とニュートリスコア<span class="credit">The RedBurn, <a href="https://commons.wikimedia.org/wiki/File:Nutrition_facts_label_and_Nutri-Score_on_oranges.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### ECHR判例――商業的表現
 
 **Markt Intern Verlag GmbH and Klaus Beermann v. Germany (Application No. 10572/83, ECHR, 1989年11月20日)：** 裁判所は商業的表現がECHR第10条（表現の自由）の範囲に含まれることを認め、義務的食品表示要件は表現の自由の権利との関連で評価されなければならないが、消費者および公衆衛生を保護するための商業的言論の規制において各国は広い評価の余地を享受すると判示した。
@@ -154,6 +165,11 @@ EU消費者食品情報規則（FIC）は、世界で最も包括的な義務的
 **Case C-609/12, Ehrmann (2014)：** CJEUは、食品の健康強調表示は、その表示が確立され一般的に使用されている場合であっても、Regulation 1924/2006に準拠しなければならないと判示し、EU健康強調表示承認制度の包括的な適用範囲を確認した。
 
 **Case C-195/14, Teekanne (2015)：** 裁判所は、食品表示は平均的消費者に与える全体的印象に基づいて評価されなければならず、正確な原材料リストはパッケージ上の画像が生み出す誤解を招く視覚的印象を治癒しないと判示した。本件はラズベリーおよびバニラの花の画像がありながら、ラズベリーもバニラの成分も含まないハーブティーに関するものであった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

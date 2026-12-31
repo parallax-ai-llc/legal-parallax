@@ -4,7 +4,8 @@ name: "Antidiskriminierungsrecht: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Verfassungsrecht", "Menschenrechte", "Arbeitsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg/1280px-Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg"
+imageCredit: "Cecil Stoughton, White House Press Office (WHPO), <a href=\"https://commons.wikimedia.org/wiki/File:Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anti-discrimination_law"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Das Antidiskriminierungsrecht – die Gesamtheit der Regeln, die unterschiedlich
 ### Rechtsrahmen
 
 Artikel 11 der Verfassung bestimmt: „(1) Alle Bürger sind vor dem Gesetz gleich, und es darf keine Diskriminierung im politischen, wirtschaftlichen, sozialen oder kulturellen Leben aufgrund von Geschlecht, Religion oder sozialem Status geben. (2) Keine privilegierte Kaste wird in irgendeiner Form anerkannt oder jemals etabliert."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/National_Human_Rights_Commission_of_Korea.jpg/1280px-National_Human_Rights_Commission_of_Korea.jpg" alt="Der Sitz der Nationalen Menschenrechtskommission Koreas in Seoul." loading="lazy" />
+<figcaption>Der Sitz der Nationalen Menschenrechtskommission Koreas in Seoul.<span class="credit">EllalineSeoul, <a href="https://commons.wikimedia.org/wiki/File:National_Human_Rights_Commission_of_Korea.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0 1.0</a></span></figcaption>
+</figure>
 
 Das Gesetz über die Nationale Menschenrechtskommission (국가인권위원회법), erlassen 2001, errichtete die Nationale Menschenrechtskommission (NHRC, 국가인권위원회) als unabhängige Institution mit dem Mandat, Diskriminierungsbeschwerden zu untersuchen. Artikel 2(3) definiert diskriminierende Handlungen als solche, die ungünstige Behandlung aufgrund von 19 Gründen umfassen, einschließlich Geschlecht, Religion, Behinderung, Alter, sozialem Status, Herkunftsregion, nationaler Herkunft, Ethnizität, körperlicher Verfassung, Familienstand, Schwangerschaft, Familienstand, Rasse, Hautfarbe, Ideologie oder politischer Meinung, Vorstrafen, sexueller Orientierung, Bildungsstand und Krankengeschichte.
 
@@ -70,6 +76,11 @@ Der Vierzehnte Verfassungszusatz (1868) bestimmt: „Kein Bundesstaat darf... ir
 
 **Title VII des Civil Rights Act von 1964 (42 U.S.C. Section 2000e):** Verbietet Beschäftigungsdiskriminierung aufgrund von Rasse, Hautfarbe, Religion, Geschlecht und nationaler Herkunft. Der Supreme Court entschied in Bostock v. Clayton County, 590 U.S. 644 (2020), dass das Verbot der Geschlechterdiskriminierung in Title VII auch Diskriminierung aufgrund sexueller Orientierung und Transgender-Status umfasst.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Americans with Disabilities Act von 1990 (ADA, 42 U.S.C. Section 12101):** Verbietet Diskriminierung aufgrund von Behinderung in der Beschäftigung (Title I), öffentlichen Dienstleistungen (Title II) und öffentlichen Einrichtungen (Title III). Erfordert angemessene Vorkehrungen für qualifizierte Personen mit Behinderungen.
 
 **Age Discrimination in Employment Act von 1967 (ADEA, 29 U.S.C. Section 621):** Verbietet Beschäftigungsdiskriminierung gegenüber Personen ab 40 Jahren.
@@ -89,6 +100,11 @@ Der Vierzehnte Verfassungszusatz (1868) bestimmt: „Kein Bundesstaat darf... ir
 ### Rechtsrahmen
 
 Artikel 3 des Grundgesetzes bestimmt: „(1) Alle Menschen sind vor dem Gesetz gleich. (2) Männer und Frauen sind gleichberechtigt... (3) Niemand darf wegen seines Geschlechtes, seiner Abstammung, seiner Rasse, seiner Sprache, seiner Heimat und Herkunft, seines Glaubens, seiner religiösen oder politischen Anschauungen benachteiligt oder bevorzugt werden. Niemand darf wegen seiner Behinderung benachteiligt werden."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Das Reichstagsgebäude in Berlin, Sitz des Deutschen Bundestages." loading="lazy" />
+<figcaption>Das Reichstagsgebäude in Berlin, Sitz des Deutschen Bundestages.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Allgemeines Gleichbehandlungsgesetz (AGG, 2006)
 
@@ -116,6 +132,11 @@ Die ADS, eingerichtet nach § 25 AGG, dient als unabhängiges Gremium, das für 
 ### EMRK Artikel 14 und Protokoll 12
 
 Artikel 14 verbietet Diskriminierung beim Genuss von Konventionsrechten und -freiheiten. Protokoll 12, das im Jahr 2000 zur Unterzeichnung aufgelegt wurde, sieht ein eigenständiges Diskriminierungsverbot vor, das nicht auf Konventionsrechte beschränkt ist. Bis 2026 haben jedoch nur 20 Staaten Protokoll 12 ratifiziert, was seine praktische Wirkung einschränkt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Der Gerichtshof der Europäischen Union in Luxemburg." loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU-Gleichstellungsrichtlinien
 

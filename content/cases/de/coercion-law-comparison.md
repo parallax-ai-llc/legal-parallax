@@ -4,7 +4,8 @@ name: "Nötigung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafrecht", "Persönliche Freiheit", "Menschenrechte"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg"
+imageCredit: "Eisensafran, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Coercion"
 lastUpdated: "2026-03-11"
@@ -49,6 +50,11 @@ Das koreanische Strafrecht unterscheidet die Nötigung (강요) von mehreren ben
 
 Der Oberste Gerichtshof Koreas hat eine weite Auslegung des Begriffs "Gewalt" (폭력) im Zusammenhang mit Nötigung entwickelt. In der Entscheidung des Obersten Gerichtshofs 2006Do734 entschied das Gericht, dass "Gewalt" nicht auf die körperliche Person des Opfers gerichtet sein muss, sondern jede Ausübung physischer Kraft umfasst, die die Willens- oder Handlungsfreiheit des Opfers einschränken kann. Dies umfasst das Versperren des Wegs einer Person, das Entreißen ihrer Habseligkeiten oder das Schaffen physischer Bedingungen, die freie Bewegung verhindern. Das Gericht hat auch entschieden, dass "Einschüchterung" (협박) im Nötigungskontext weiter ist als die eigenständige Bedrohungstat und jede Mitteilung umfasst, die ausreichende Furcht hervorrufen könnte, um den freien Willen des Opfers zu überwinden.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Gebäude des Obersten Gerichtshofs Koreas in Seoul" loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas legt den Gewaltbegriff des Nötigungstatbestands weit aus, etwa in der Entscheidung 2006Do734.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Nötigung am Arbeitsplatz
 
 Südkorea hat zunehmend Nötigung im Arbeitskontext angesprochen. Das geänderte Arbeitsstandardgesetz (근로기준법) und das Gesetz zur Bestrafung schwerer Unfälle (중대재해 처벌 등에 관한 법률) begründen Arbeitgeberhaftung für nötigende Arbeitspraktiken. Die Antikorruptions- und Bürgerrechtskommission (국민권익위원회) hat Leitlinien zu nötigendem Verhalten von Personen in Autoritätspositionen entwickelt, insbesondere nach öffentlichkeitswirksamen Fällen, in denen Chaebol-Familien Unternehmensautorität nutzten, um Mitarbeiter und Geschäftspartner zu nötigen.
@@ -87,6 +93,11 @@ Nötigung fungiert im US-Recht auch als strafrechtliche Verteidigung (duress). N
 
 Die Unterscheidung zwischen krimineller Nötigung und geschützter Überzeugungsarbeit hat erhebliche First-Amendment-Streitfälle hervorgebracht. In NAACP v. Claiborne Hardware Co., 458 U.S. 886 (1982), entschied der Supreme Court, dass politisch motivierte Boykotte mit Rede und friedlichem Streikposten verfassungsrechtlich geschützt sind, auch wenn sie mit starken Worten begleitet werden, die als nötigend wahrgenommen werden könnten. Das Gericht unterschied jedoch zwischen geschützter Befürwortung und "true threats" oder tatsächlicher Einschüchterung.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Gebäude des US Supreme Court in Washington, D.C." loading="lazy" />
+<figcaption>In NAACP v. Claiborne Hardware Co. (1982) entschied der US Supreme Court, dass politisch motivierte Boykotte und friedliche Streikposten geschützte Meinungsäußerung und keine strafbare Nötigung sind.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## Deutschland
 
 ### Rechtlicher Rahmen
@@ -107,6 +118,11 @@ Der Bundesgerichtshof hat eine umfangreiche Rechtsprechung zum Verwerflichkeitst
 
 Die Definition von "Gewalt" in § 240 war eines der umstrittensten Themen im deutschen Strafrecht. Das Bundesverfassungsgericht behandelte dies in der wegweisenden zweiten Sitzblockaden-Entscheidung (BVerfGE 92, 1, 1995), in der es entschied, dass die weite Auslegung von "Gewalt" als rein psychischen Zwang umfassend gegen den verfassungsrechtlichen Bestimmtheitsgrundsatz nach Artikel 103(2) des Grundgesetzes verstößt. Das Gericht entschied, dass passive Sitzblockaden keine "Gewalt" im Sinne von § 240 darstellen, nur weil sie psychologischen Druck auf blockierte Personen erzeugen, anzuhalten.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Blockade_leipzig_2004_10_03.jpg" alt="Menschenmenge blockiert 2004 eine Straße in Leipzig" loading="lazy" />
+<figcaption>Sitzblockade auf einer Leipziger Straße 2004; seit dem zweiten Sitzblockade-Beschluss des Bundesverfassungsgerichts (BVerfGE 92, 1, 1995) ist der rein psychische Zwang solcher passiven Blockaden keine Gewalt im Sinne von § 240 StGB.<span class="credit">Herder3, <a href="https://commons.wikimedia.org/wiki/File:Blockade_leipzig_2004_10_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Strafrahmen
 
 | Straftat | Vorschrift | Strafe |
@@ -125,6 +141,11 @@ Eine charakteristische Anwendung von § 240 im deutschen Recht betrifft nötigen
 ### Europäischer Gerichtshof für Menschenrechte
 
 Der EGMR hat sich mit Nötigung hauptsächlich durch drei Konventionsartikel befasst:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Im Fall Gäfgen v. Germany (2010) stellte die Große Kammer fest, dass die polizeiliche Androhung von Gewalt gegenüber einem Beschuldigten Artikel 3 EMRK verletzte.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Artikel 3 -- Verbot der Folter und unmenschlicher Behandlung:** Das Gericht hat entschieden, dass Nötigung durch staatliche Behörden unmenschlicher oder erniedrigender Behandlung gleichkommen kann. In Gäfgen ./. Deutschland [GK] (Beschwerde Nr. 22978/05, 2010) befand die Große Kammer, dass polizeiliche Drohungen mit körperlicher Gewalt zur Nötigung eines Entführungsverdächtigen, den Aufenthaltsort des Opfers preiszugeben, gegen Artikel 3 verstießen, auch wenn die Drohungen nie umgesetzt wurden und durch die dringende Notwendigkeit motiviert waren, das Leben des Kindes zu retten. Das Gericht entschied, dass das absolute Verbot unmenschlicher Behandlung keine Ausnahme zulässt, unabhängig von den Umständen oder dem Verhalten des Opfers.
 

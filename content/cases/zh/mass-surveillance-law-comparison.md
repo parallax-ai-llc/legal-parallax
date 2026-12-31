@@ -4,7 +4,8 @@ name: "大规模监控：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["隐私法", "国家安全", "宪法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg/1280px-National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg"
+imageCredit: "National Security Agency, <a href=\"https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mass_surveillance"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 
 **宪法法院第2018Hun-Ma68号裁决（2022年）——元数据留存：** 法院裁定电信运营商在缺乏充分保障措施的情况下长期强制留存通信元数据违反了隐私权（第17条）和通信秘密（第18条）。法院命令国会在2023年12月31日之前修正法律，建立成比例的留存期限和访问限制。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="首尔的韩国宪法法院" loading="lazy" />
+<figcaption>首尔的韩国宪法法院<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **宪法法院第2016Hun-Ma263号裁决（2018年）——数据包检查：** 法院审理了国家情报院对互联网通信进行深度数据包检查（DPI）的做法，裁定未经个别司法授权检查通信内容违反了《宪法》第18条。法院区分了元数据（适用较低标准）和内容（需要司法令状）。
 
 **宪法法院第2009Hun-Ga17号裁决（2010年）——国家安全监控：** 法院维持了《通信秘密保护法》下国家安全相关监控的基本框架，但要求加强程序保障，包括在调查结束后通知监控目标以及对持续监控的必要性进行司法审查。
@@ -77,6 +83,11 @@ lastUpdated: "2026-03-11"
 | 上游收集 | 第702条 | 从互联网骨干基础设施收集 |
 | XKeyscore | 第12333号行政命令/第702条 | NSA对已收集通信数据的分析工具 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Edward_Snowden-2.jpg" alt="2013年披露PRISM等大规模收集项目的爱德华·斯诺登" loading="lazy" />
+<figcaption>2013年披露PRISM等大规模收集项目的爱德华·斯诺登<span class="credit">Laura Poitras / Praxis Films, <a href="https://commons.wikimedia.org/wiki/File:Edward_Snowden-2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### RISA（《情报改革和美国安全法》，2024年）
 
 国会通过RISA将第702条重新授权至2026年4月，于2024年4月20日签署生效。主要条款：
@@ -100,6 +111,11 @@ lastUpdated: "2026-03-11"
 2020年5月19日，联邦宪法法院就BND的外国监控活动作出里程碑式裁决：
 
 1. **基本权利的域外适用：** 法院首次裁定《基本法》第10条（电信秘密）保护通信从德国领土被德国情报机构截获的海外外国公民。这代表了基本权利保护超越传统领土范围的重大扩展。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Bundesverfassungsgericht.jpg/1280px-Bundesverfassungsgericht.jpg" alt="卡尔斯鲁厄的联邦宪法法院" loading="lazy" />
+<figcaption>卡尔斯鲁厄的联邦宪法法院<span class="credit">Nicola Quarz, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 2. **保障措施不足：** 法院认定BND-Gesetz缺乏外对外监控的充分保障措施，包括：瞄准标准不够充分、对新闻通信保护不足、缺乏独立监督、对与外国合作伙伴情报共享的限制不足。
 
@@ -125,6 +141,11 @@ lastUpdated: "2026-03-11"
 - 向外国合作伙伴传递材料时的预防措施
 - 必须删除材料的情形
 - 具有有效权力的独立机构的监督
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Aerial_of_GCHQ%2C_Cheltenham%2C_Gloucestershire%2C_England_24May2017_arp.jpg/1280px-Aerial_of_GCHQ%2C_Cheltenham%2C_Gloucestershire%2C_England_24May2017_arp.jpg" alt="其批量截收制度在Big Brother Watch v. United Kingdom案中受审查的切尔滕纳姆GCHQ总部" loading="lazy" />
+<figcaption>其批量截收制度在Big Brother Watch v. United Kingdom案中受审查的切尔滕纳姆GCHQ总部<span class="credit">Adrian Pingstone, <a href="https://commons.wikimedia.org/wiki/File:Aerial_of_GCHQ,_Cheltenham,_Gloucestershire,_England_24May2017_arp.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Centrum för rättvisa v. Sweden（申请号35252/08，大审判庭，2021年5月25日）：** 与Big Brother Watch案同日发布，法院认定瑞典的批量截取制度也违反了第8条。法院适用了相同的"端到端保障"框架，但认定瑞典的制度虽在某些方面比英国的更健全，仍缺乏对选择器的充分独立授权以及对情报共享过程的充分监督。
 

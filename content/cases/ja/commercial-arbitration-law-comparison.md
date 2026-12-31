@@ -4,7 +4,8 @@ name: "国際商事仲裁：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["契約法", "国際取引", "紛争解決"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/2003-03-New-York-Headquarters-of-the-United-Nations.jpg/1280px-2003-03-New-York-Headquarters-of-the-United-Nations.jpg"
+imageCredit: "Gunnar Klack, <a href=\"https://commons.wikimedia.org/wiki/File:2003-03-New-York-Headquarters-of-the-United-Nations.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/International_arbitration"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-11"
 
 1966年に設立された大韓商事仲裁院（대한상사중재원）は、韓国における主要な仲裁機関である。2012年、KCABは国際仲裁向けに特別に設計された独自の規則を持つ別個の部門としてKCAB Internationalを設立した。2016年に最新の改訂が行われたKCAB International仲裁規則は、簡素化された選任手続き、緊急仲裁人規定、および少額紛争のための迅速手続きを規定している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/World_Trade_Center_Seoul.jpg/1280px-World_Trade_Center_Seoul.jpg" alt="ソウル・三成洞のワールドトレードセンター・ソウル" loading="lazy" />
+<figcaption>1966年に設立された大韓商事仲裁院は、ソウル三成洞のワールドトレードセンター内のトレードタワーに事務所を置いている。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:World_Trade_Center_Seoul.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **事件統計：** KCABは2024年に約580件の仲裁事件を管理し、そのうち約120件に少なくとも1名の外国当事者が関与していた。最も多い分野は建設、造船、国際取引、および技術ライセンスである。
 
 ### ソウル国際紛争解決センター（SIDRC）
@@ -48,6 +54,11 @@ lastUpdated: "2026-03-11"
 ### 司法的支援と審査
 
 韓国の裁判所は、モデル法の原則に沿った仲裁支持的な判例法を発展させてきた。大法院（대법원）は、管轄権についての決定権（仲裁廷が自らの管轄について判断することを許容する）の原則を確認し、仲裁合意を広く執行し、仲裁判断の司法的審査を仲裁法第36条（モデル法第34条およびニューヨーク条約第V条に対応）に規定された事由に限定してきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの韓国大法院庁舎" loading="lazy" />
+<figcaption>韓国大法院はモデル法の原則に沿って仲裁廷の自己管轄判断権を認め、仲裁合意を概ね尊重してきた。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 承認と執行
 
@@ -83,6 +94,11 @@ FAA第10条に基づく国内仲裁判断の取消事由は極めて限定的で
 ### 仲裁支持的連邦政策
 
 連邦最高裁判所は、Moses H. Cone Memorial Hospital v. Mercury Construction Corp., 460 U.S. 1 (1983)で確立され、Mitsubishi Motors Corp. v. Soler Chrysler-Plymouth, Inc., 473 U.S. 614 (1985)（独占禁止法上の請求は仲裁可能）、Scherk v. Alberto-Culver Co., 417 U.S. 506 (1974)（国際契約における証券法上の請求は仲裁可能）、およびBG Group plc v. Republic of Argentina, 572 U.S. 25 (2014)（仲裁の手続的前提条件は一般に仲裁人が判断すべき事項）などの判決を通じて拡大されてきた、仲裁を支持する強力な連邦政策を一貫して支持してきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="夕暮れの合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>合衆国最高裁はMoses H. Cone判決（1983年）やMitsubishi Motors v. Soler判決以来、仲裁を優先する強力な連邦政策を一貫して支持してきた。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## ドイツ
 
@@ -123,6 +139,11 @@ FAA第10条に基づく国内仲裁判断の取消事由は極めて限定的で
 ### UNCITRALモデル法
 
 1985年に採択され2006年に改正されたUNCITRAL国際商事仲裁モデル法は、85カ国以上により採用され、近代的な各国仲裁法の雛形として機能している。2006年の改正は暫定措置（第17条）に対応し、仲裁廷が命ずる暫定措置とその執行のための包括的な枠組みを提供するとともに、仲裁合意の方式要件を緩和した（第7条オプションI）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Vienna_International_Centre_20150829.jpg/1280px-Vienna_International_Centre_20150829.jpg" alt="ウィーン国際センター（国連ウィーン事務所）" loading="lazy" />
+<figcaption>1985年の国際商事仲裁モデル法を作成したUNCITRAL事務局は、ウィーン国際センターに置かれている。<span class="credit">Suicasmo, <a href="https://commons.wikimedia.org/wiki/File:Vienna_International_Centre_20150829.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### ICC国際仲裁裁判所
 

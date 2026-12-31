@@ -4,7 +4,8 @@ name: "Copyright Law: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Intellectual Property", "Cultural Law", "Digital Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Joseph_Ferdinand_Keppler_-_The_Pirate_Publisher_-_Puck_Magazine_-_Restoration_by_Adam_Cuerden.jpg/1280px-Joseph_Ferdinand_Keppler_-_The_Pirate_Publisher_-_Puck_Magazine_-_Restoration_by_Adam_Cuerden.jpg"
+imageCredit: "Original artist: Joseph Ferdinand Keppler (1838-1894) Restoration: Adam Cuerden, <a href=\"https://commons.wikimedia.org/wiki/File:Joseph_Ferdinand_Keppler_-_The_Pirate_Publisher_-_Puck_Magazine_-_Restoration_by_Adam_Cuerden.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Copyright"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Copyright law protects the exclusive rights of authors and creators in their lit
 ### Legal Framework
 
 South Korea's copyright system has undergone rapid development, driven by the country's emergence as a major content-producing nation through K-pop, K-drama, film, gaming, and digital content industries.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Korea_Copyright_Commission_Headquarters.jpg/1280px-Korea_Copyright_Commission_Headquarters.jpg" alt="Korea Copyright Commission headquarters in Jinju" loading="lazy" />
+<figcaption>The Korea Copyright Commission, headquartered in Jinju, handles copyright registration and dispute mediation under the Copyright Act.<span class="credit">최진영 - 한국저작권위원회 (Korea Copyright Commission), <a href="https://commons.wikimedia.org/wiki/File:Korea_Copyright_Commission_Headquarters.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Copyright Act (저작권법):** The Act, originally enacted in 1957 and comprehensively revised multiple times (most recently in 2023), protects literary, artistic, musical, dramatic, architectural, photographic, cinematographic, and graphic works, as well as computer programs (which were previously covered by a separate Computer Program Protection Act until 2009). Protection is automatic upon creation of a work in a fixed form, with no registration required.
 
@@ -81,6 +87,11 @@ The DMCA provides two critical frameworks: Section 512 safe harbors for online s
 ### AI and Copyright
 
 The U.S. Copyright Office has been actively engaged with AI-related copyright issues. In March 2023, the Office issued guidance stating that copyright protection requires human authorship, denying registration for AI-generated content that is not the product of human creative control. In the Thaler v. Perlmutter case (D.D.C. 2023), the court upheld this position, finding that human authorship is a prerequisite for copyright registration. The Copyright Office launched a study on AI and copyright in 2023, with a multi-part report expected to address AI training, AI-generated outputs, and the interaction between copyright and AI systems.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Madison_Building_by_Carol_M._Highsmith.jpg" alt="James Madison Memorial Building of the Library of Congress in Washington, D.C." loading="lazy" />
+<figcaption>The U.S. Copyright Office, housed in the Library of Congress's James Madison Memorial Building, stated in its March 2023 guidance that copyright requires human authorship.<span class="credit">Carol M. Highsmith, <a href="https://commons.wikimedia.org/wiki/File:Madison_Building_by_Carol_M._Highsmith.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## Germany
 
@@ -135,6 +146,11 @@ The EU has pursued progressive harmonization of copyright law through a series o
 ### CJEU Copyright Jurisprudence
 
 **Infopaq International A/S v. Danske Dagblades Forening (Case C-5/08, 2009):** The Court established the EU-autonomous standard of originality: a work is protected by copyright if it is the "author's own intellectual creation," reflecting the author's personality through free and creative choices.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/68/Kraftwerk_live_in_Stockholm.jpg" alt="Kraftwerk performing in Stockholm, 2004" loading="lazy" />
+<figcaption>Kraftwerk in concert; the band's &quot;Metall auf Metall&quot; sampling dispute led to the CJEU's Pelham v. Hütter judgment (2019) on very short samples.<span class="credit">Andréas Hagström, <a href="https://commons.wikimedia.org/wiki/File:Kraftwerk_live_in_Stockholm.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **GS Media BV v. Sanoma Media Netherlands (Case C-160/15, 2016):** The Court held that posting a hyperlink to freely available content on another website does not constitute "communication to the public" unless the person who posted the link knew or ought to have known that the work was published without the copyright holder's consent. For links posted for profit, knowledge of the unlawful nature is presumed.
 

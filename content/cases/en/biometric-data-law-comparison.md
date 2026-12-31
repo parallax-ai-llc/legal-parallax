@@ -4,7 +4,8 @@ name: "Biometric Data Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Technology Law", "Privacy Law", "Data Protection"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Fingerprint_scanner_identification.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "Rachmaninoff, <a href=\"https://commons.wikimedia.org/wiki/File:Fingerprint_scanner_identification.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Biometrics"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ In 2024, the PIPC conducted its first dedicated enforcement sweep targeting biom
 ### Legal Framework
 
 The United States relies on state-level biometric privacy laws, with no comprehensive federal statute, creating a patchwork of obligations varying dramatically by jurisdiction.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Illinois_State_Capitol_dome.jpg/1280px-Illinois_State_Capitol_dome.jpg" alt="Dome of the Illinois State Capitol in Springfield" loading="lazy" />
+<figcaption>The Illinois State Capitol, where the Biometric Information Privacy Act (BIPA) of 2008, the only U.S. biometric law with a private right of action, was enacted.<span class="credit">Daniel Schwen, <a href="https://commons.wikimedia.org/wiki/File:Illinois_State_Capitol_dome.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Illinois Biometric Information Privacy Act (BIPA, 740 ILCS 14, 2008):** BIPA remains the most consequential biometric privacy statute globally. Enacted in 2008 following the bankruptcy of Pay By Touch (a fingerprint-based payment company), BIPA was designed to prevent biometric data from entering the unregulated market. Key provisions:
 
@@ -125,6 +131,11 @@ The AI Act (Regulation (EU) 2024/1689) introduces additional restrictions:
 
 **Prohibited Practices (Article 5):** Real-time remote biometric identification in publicly accessible spaces is prohibited for law enforcement, with narrow exceptions requiring judicial authorization.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Live_Facial_Recognition_van.jpg/1280px-Live_Facial_Recognition_van.jpg" alt="Police van equipped with live facial recognition cameras" loading="lazy" />
+<figcaption>A police van fitted with live facial recognition cameras; the EU AI Act largely prohibits real-time remote biometric identification in publicly accessible spaces for law enforcement.<span class="credit">Secretlondon, <a href="https://commons.wikimedia.org/wiki/File:Live_Facial_Recognition_van.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **High-Risk Classification:** Biometric identification systems not covered by the prohibition are classified as high-risk (Annex III, Category 1), subject to conformity assessments, risk management, transparency, and accuracy requirements.
 
 ### Law Enforcement Directive (2016/680)
@@ -134,6 +145,11 @@ Directive 2016/680 governs the processing of personal data, including biometric 
 ### European Court of Human Rights
 
 **S. and Marper v. United Kingdom (Applications Nos. 30562/04 and 30566/04, Grand Chamber Judgment of December 4, 2008):** The seminal ECHR judgment on biometric data retention. The Grand Chamber unanimously found a violation of Article 8 where the UK retained fingerprints, cellular samples, and DNA profiles of persons who had been arrested but not convicted. The Court held that the blanket and indiscriminate retention of biometric data of unconvicted persons was disproportionate, regardless of the legitimate aim of crime prevention.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="Courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>The main courtroom of the European Court of Human Rights in Strasbourg, where the Convention case law cited here was decided.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Gaughran v. United Kingdom (Application No. 45245/15, Judgment of February 13, 2020):** The Court found a violation of Article 8 where police indefinitely retained biometric data (photographs, fingerprints, DNA) of all convicted persons without any mechanism for review. The Court emphasized that even convicted persons retain privacy rights in their biometric data and that retention must be proportionate and subject to periodic review.
 

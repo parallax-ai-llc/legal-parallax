@@ -4,7 +4,8 @@ name: "Auslieferung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Völkerrecht", "Strafverfahren", "Vertragsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/Julian_Assange_August_2014.jpg"
+imageCredit: "David G Silvers, <a href=\"https://commons.wikimedia.org/wiki/File:Julian_Assange_August_2014.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Extradition"
 lastUpdated: "2026-03-11"
@@ -112,6 +113,11 @@ Artikel 16 Absatz 2 des Grundgesetzes bestimmt: "Kein Deutscher darf an das Ausl
 
 **BVerfGE 113, 273 (2005) -- Fall zum Europäischen Haftbefehl:** Das Bundesverfassungsgericht hob Deutschlands erstes Umsetzungsgesetz zum Europäischen Haftbefehl (Europäisches Haftbefehlsgesetz) als verfassungswidrig auf. Das Gericht entschied, dass das Gesetz keinen ausreichenden Schutz für deutsche Staatsangehörige biete, insbesondere hinsichtlich des Rechts, nach Artikel 16 Absatz 2 GG nicht ausgeliefert zu werden. Das Gericht verlangte, dass das Umsetzungsgesetz zwingende Ablehnungsgründe enthalten müsse, wenn die Straftat ganz oder teilweise auf deutschem Hoheitsgebiet begangen wurde und wenn der übergebene deutsche Staatsangehörige eine verhängte Strafe nicht in Deutschland verbüßen könne. Ein revidiertes Umsetzungsgesetz wurde 2006 erlassen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Das Bundesverfassungsgericht in Karlsruhe." loading="lazy" />
+<figcaption>Das Bundesverfassungsgericht in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **BVerfG, 2 BvR 2735/14 (2015) -- Solange III / Identitätskontrolle:** Das Gericht stellte fest, dass es EHB-Übergabeanordnungen überprüfen würde, um sicherzustellen, dass sie nicht die Verfassungsidentität des Grundgesetzes verletzen, einschließlich der Garantie der Menschenwürde nach Artikel 1 Absatz 1. Diese Entscheidung etablierte eine ultimative verfassungsrechtliche Grenze der gegenseitigen Anerkennung innerhalb der EU.
 
 ### Materielle Voraussetzungen nach IRG
@@ -134,6 +140,11 @@ Auslieferungsverfahren umfassen zwei Phasen: eine gerichtliche Phase vor dem Obe
 
 Der Europäische Haftbefehl (EHB), etabliert durch den Rahmenbeschluss des Rates 2002/584/JI vom 13. Juni 2002 und seit dem 1. Januar 2004 in Betrieb, hat die Auslieferung innerhalb der EU grundlegend verändert:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Der Gerichtshof der Europäischen Union in Luxemburg." loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Grundsatz der gegenseitigen Anerkennung:** Der EHB basiert auf dem Grundsatz, dass gerichtliche Entscheidungen direkt zwischen Mitgliedstaaten anerkannt und vollstreckt werden sollen, ohne die traditionelle diplomatische Vermittlung der Exekutive.
 
 **Abschaffung wichtiger Hindernisse:** Der EHB schaffte die Ausnahme für politische Delikte ab, beseitigte die Staatsangehörigkeitsausnahme (obwohl Mitgliedstaaten eine Garantie verlangen können, dass der übergebene Staatsangehörige eine verhängte Strafe im Heimatstaat verbüßen kann) und hob die Doppelbestrafbarkeit für 32 aufgelistete Deliktkategorien auf, wenn sie im ausstellenden Staat mit mindestens drei Jahren Freiheitsstrafe bedroht sind.
@@ -143,6 +154,11 @@ Der Europäische Haftbefehl (EHB), etabliert durch den Rahmenbeschluss des Rates
 ### EMRK-Rechtsprechung zur Auslieferung
 
 **Soering gegen Vereinigtes Königreich, Beschwerde-Nr. 14038/88, Urteil vom 7. Juli 1989:** Der wegweisende Fall, der feststellte, dass die Auslieferung zum Risiko einer Behandlung entgegen Artikel 3 EMRK (Verbot der Folter und unmenschlicher oder erniedrigender Behandlung) die Verantwortung des ausliefernden Staates auslöst. Der Gerichtshof entschied, dass die Auslieferung von Jens Soering nach Virginia wegen Todesstrafenvorwürfen Artikel 3 verletzen würde, wegen des "Todeszellen-Phänomens" -- der verlängerten Periode der Ungewissheit und harten Bedingungen in den Todestrakten.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Der große Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Der große Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Trabelsi gegen Belgien, Beschwerde-Nr. 140/10, Urteil vom 4. September 2014:** Der Gerichtshof stellte fest, dass Belgiens Auslieferung des Beschwerdeführers in die Vereinigten Staaten wegen Terrorismusanklagen trotz einer einstweiligen Maßnahme des Gerichtshofs, die die Auslieferung untersagte, Artikel 3 (Risiko einer nicht reduzierbaren lebenslangen Strafe) und Artikel 34 (Nichteinhaltung einstweiliger Maßnahmen) verletzte.
 

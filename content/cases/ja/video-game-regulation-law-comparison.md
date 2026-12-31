@@ -4,7 +4,8 @@ name: "ビデオゲーム規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["エンターテインメント法", "消費者保護", "デジタル規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/2020-03-08_08.21.39_PC_bang_in_South_Korea.jpg/1280px-2020-03-08_08.21.39_PC_bang_in_South_Korea.jpg"
+imageCredit: "MatthieuRicard, <a href=\"https://commons.wikimedia.org/wiki/File:2020-03-08_08.21.39_PC_bang_in_South_Korea.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Video_game_regulation"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国は収益額で世界第4位のビデオゲーム市場であり、年間約80億ドルを生み出し、深く根付いたゲーム文化と広範な規制インフラを有している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/10/PC_bang_in_2001.jpg" alt="2001年の韓国のPCバン(ネットカフェ)" loading="lazy" />
+<figcaption>2001年のPCバン。ネットカフェはゲーム産業振興法に基づき登録・規制される。<span class="credit">Alex C, <a href="https://commons.wikimedia.org/wiki/File:PC_bang_in_2001.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **ゲーム産業振興に関する法律（게임산업진흥에 관한 법률）：** この法律は韓国のビデオゲーム産業のあらゆる側面を規律しており、以下が含まれる。
 - GRACによる義務的な発売前レーティング
@@ -66,6 +72,11 @@ GRACからレーティングを受けられないゲームは韓国国内で合�
 
 **Brown v. Entertainment Merchants Association (564 U.S. 786, 2011)：** 最高裁判所のこの画期的な判決は、ビデオゲームが合衆国憲法修正第1条に基づく保護された言論に該当することを確立し、暴力的なビデオゲームの未成年者への販売を制限するカリフォルニア州AB 1179を違憲とした。Scalia判事による多数意見は、ビデオゲームがなじみのある文学的手法を通じて思想を伝達するものであり、書籍、演劇および映画と同等の保護を受ける権利があると判示した。この判決は連邦または州によるビデオゲーム販売のコンテンツに基づく制限を事実上排除した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="夕暮れの米国連邦最高裁判所庁舎" loading="lazy" />
+<figcaption>米国連邦最高裁はBrown v. Entertainment Merchants Association(2011年)でビデオゲームが保護される表現であると判断した。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **ESRBレーティングシステム：** Entertainment Software Rating Boardは任意のレーティングシステムを運営している。
 
 | レーティング | 説明 |
@@ -94,6 +105,11 @@ GRACからレーティングを受けられないゲームは韓国国内で合�
 
 **青少年保護法（JuSchG）およびJMStV：** ドイツの青少年保護の枠組みは、2021年に包括的に改革され、ビデオゲームの主要な規制枠組みを提供している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Gamescom_2009_-_Koelnmesse_S%C3%BCdeingang_%285473%29.jpg/1280px-Gamescom_2009_-_Koelnmesse_S%C3%BCdeingang_%285473%29.jpg" alt="2009年ゲームズコム開催中のケルンメッセ南入口" loading="lazy" />
+<figcaption>ドイツ最大のゲーム見本市ケルンのゲームズコム。ドイツのゲームは青少年保護法に基づくUSK年齢区分を受ける。<span class="credit">Raimond Spekking, <a href="https://commons.wikimedia.org/wiki/File:Gamescom_2009_-_Koelnmesse_S%C3%BCdeingang_(5473).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **USK (Unterhaltungssoftware Selbstkontrolle)：** USKは法的拘束力のある年齢分類（0、6、12、16、18）を用いてビデオゲームをレーティングしている。2003年のJuSchG改革以降、USKレーティングのない小売流通は禁止されている。USKは暴力、恐怖、性的表現、差別、言語および薬物に関する表現を含むコンテンツを評価する。
 
 **2021年JuSchG改革――インタラクションリスク：** この改革は、従来のコンテンツに基づくリスクに加えて「インタラクションリスク」（Interaktionsrisiken）の評価を導入した。
@@ -118,6 +134,11 @@ BzKJ（連邦子ども・青少年メディア保護センター、Bundeszentral
 - コンテンツモデレーションおよびレコメンデーションアルゴリズムの透明性
 - 未成年者に対するリスクを含むシステミックリスクのリスク評価および軽減
 - 違法コンテンツの報告のための信頼できる通報者メカニズム
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="ブリュッセルの欧州委員会本部ベルレモン・ビル" loading="lazy" />
+<figcaption>欧州委員会が置かれるブリュッセルのベルレモン・ビル。<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **PEGI (Pan European Game Information)：** PEGIは38の欧州諸国にわたり任意の年齢レーティングを提供している。PEGIレーティングはほとんどの国で助言的であるが、一部の法域（英国、ポルトガル）では法的効力が与えられている。PEGIはまた、特定のコンテンツの種類（暴力、不適切な言語、差別、薬物、ギャンブル、性的表現、恐怖、ゲーム内課金）を示すコンテンツディスクリプターを提供している。
 

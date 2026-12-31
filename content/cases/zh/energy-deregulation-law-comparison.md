@@ -4,7 +4,8 @@ name: "能源放松管制：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["能源法", "监管政策", "市场竞争"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/KEPCO-Bldg-02.jpg/1280px-KEPCO-Bldg-02.jpg"
+imageCredit: "J o, <a href=\"https://commons.wikimedia.org/wiki/File:KEPCO-Bldg-02.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deregulation"
 lastUpdated: "2026-03-11"
@@ -77,6 +78,11 @@ lastUpdated: "2026-03-11"
 
 加州危机仍然是能源放松管制的标志性警示案例：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Enron_Complex.jpg/1280px-Enron_Complex.jpg" alt="位于休斯敦的安然公司旧总部；安然的市场操纵加剧了加州电力危机。" loading="lazy" />
+<figcaption>位于休斯敦的安然公司旧总部；安然的市场操纵加剧了加州电力危机。<span class="credit">Alex, <a href="https://commons.wikimedia.org/wiki/File:Enron_Complex.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 - 加州重组法（AB 1890，1996年）冻结零售费率同时放开批发市场
 - 2000-2001年期间批发价格从约30美元/MWh飙升至超过300美元/MWh
 - 安然及其他交易商通过"Fat Boy""Death Star"和"Get Shorty"等策略进行市场操纵加剧了价格飙升
@@ -89,6 +95,11 @@ lastUpdated: "2026-03-11"
 ### 德州冬季风暴尤里（2021年）
 
 2021年2月的冬季风暴暴露了德州放松管制的电力市场的关键脆弱性。ERCOT经历了级联式发电故障，因极端寒冷同时导致天然气、风力和核设施瘫痪。批发价格连续数天达到9,000美元/MWh的上限。该危机造成约246人死亡、约1,950亿美元损失，以及Brazos电力合作社和零售供应商Griddy的破产。德州随后颁布了SB 3（2021年），要求发电和天然气设施进行抗寒化改造。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Travis_County_Court_House_in_snow_during_the_2021_Texas_power_crisis.jpg/1280px-Travis_County_Court_House_in_snow_during_the_2021_Texas_power_crisis.jpg" alt="2021年2月得州电力危机期间被雪覆盖的奥斯汀特拉维斯县法院。" loading="lazy" />
+<figcaption>2021年2月得州电力危机期间被雪覆盖的奥斯汀特拉维斯县法院。<span class="credit">Jno.skinner, <a href="https://commons.wikimedia.org/wiki/File:Travis_County_Court_House_in_snow_during_the_2021_Texas_power_crisis.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 德国
 
@@ -105,6 +116,11 @@ lastUpdated: "2026-03-11"
 ### 市场结构
 
 德国电力零售市场有超过1,000家活跃供应商竞争约4,800万客户账户。转换率——每年更换电力供应商的客户比例——从2010年的约6%增长到2022年的约14%，但"四大"（E.ON、RWE、EnBW、Vattenfall）合计仍占约40%的零售市场份额。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Alpha_Ventus_Windmills.JPG/1280px-Alpha_Ventus_Windmills.JPG" alt="德国首个北海海上风电场alpha ventus的风机。" loading="lazy" />
+<figcaption>德国首个北海海上风电场alpha ventus的风机。<span class="credit">SteKrueBe, <a href="https://commons.wikimedia.org/wiki/File:Alpha_Ventus_Windmills.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 批发市场通过欧洲能源交易所（EEX，总部位于莱比锡）进行期货和衍生品交易，通过EPEX Spot（总部位于巴黎）进行日前和日内电力交易。德国批发价格通过欧盟单一日前耦合（SDAC）机制与邻国市场耦合。
 
@@ -123,6 +139,11 @@ lastUpdated: "2026-03-11"
 ### 三个能源自由化一揽子方案
 
 欧盟通过三个连续的立法一揽子方案推动了能源市场自由化：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="位于布鲁塞尔的欧盟委员会总部贝尔莱蒙大厦。" loading="lazy" />
+<figcaption>位于布鲁塞尔的欧盟委员会总部贝尔莱蒙大厦。<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **第一一揽子方案（1996/1998年）：** Directive 96/92/EC（电力）和Directive 98/30/EC（天然气）引入了有限的市场开放，要求成员国允许大型工业客户选择其电力和天然气供应商。
 

@@ -4,7 +4,8 @@ name: "公民投票：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["选举法", "宪法", "直接民主"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Swiss_voting_material.jpg/1280px-Swiss_voting_material.jpg"
+imageCredit: "Sandstein, <a href=\"https://commons.wikimedia.org/wiki/File:Swiss_voting_material.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Referendum"
 lastUpdated: "2026-03-11"
@@ -92,6 +93,11 @@ lastUpdated: "2026-03-11"
 
 德国《基本法》（Grundgesetz）在联邦层面对直接民主的规定特别严格，反映了制定者对魏玛共和国和纳粹时期公民投票被操纵的忧虑。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="联邦议院所在的国会大厦；除联邦领土重组外，《基本法》未规定联邦层面的全民公投。" loading="lazy" />
+<figcaption>联邦议院所在的国会大厦；除联邦领土重组外，《基本法》未规定联邦层面的全民公投。<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **基本法第29条——领土重组：** 唯一的联邦层面公投条款适用于联邦领土的重组。受影响地区的公民就合并、分割或重新划分各州的方案进行投票。最重要的适用案例是1996年关于柏林和勃兰登堡合并的公投，该方案虽获柏林选民批准，但被勃兰登堡选民否决。
 
 **基本法第146条——《基本法》的替代：** 该条规定，《基本法》应在德国人民自由通过的宪法生效之日起停止适用。虽然这隐含地要求全民投票，但第146条从未被援引，仍然是一项理论性条款。
@@ -169,6 +175,11 @@ ECHR在多项重要案件中处理了公投权利。
 ### 可用性和频率
 
 各司法管辖区对直接民主的态度差异巨大。瑞士——虽未在本文中审查但作为持续参照——每年平均举行四次公投日，每次涉及多个议题。相比之下，韩国自1987年以来未举行过全国公投，美国没有联邦机制，德国将联邦公投限制在领土重组范围。在地方层面，美国各州和德国各联邦州填补了这一空缺，仅加利福尼亚州每次选举周期就处理数十项投票提案。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Landsgemeinde_Glarus_2006.jpg/1280px-Landsgemeinde_Glarus_2006.jpg" alt="格拉鲁斯州的露天州民大会（Landsgemeinde），瑞士直接民主的传统形式。" loading="lazy" />
+<figcaption>格拉鲁斯州的露天州民大会（Landsgemeinde），瑞士直接民主的传统形式。<span class="credit">Adrian Sulc, <a href="https://commons.wikimedia.org/wiki/File:Landsgemeinde_Glarus_2006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 发起权
 

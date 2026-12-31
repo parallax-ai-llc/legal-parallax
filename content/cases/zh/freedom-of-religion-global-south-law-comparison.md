@@ -4,7 +4,8 @@ name: "宗教自由：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "宗教自由"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Jakarta_Cathedral_view_from_Istiqlal_Mosque_14.jpg/1280px-Jakarta_Cathedral_view_from_Istiqlal_Mosque_14.jpg"
+imageCredit: "Aisha Tanduk, <a href=\"https://commons.wikimedia.org/wiki/File:Jakarta_Cathedral_view_from_Istiqlal_Mosque_14.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_religion_by_country"
 lastUpdated: "2026-03-17"
@@ -76,6 +77,11 @@ lastUpdated: "2026-03-17"
 
 Indian Young Lawyers Association v. State of Kerala（2018年，最高法院），即萨巴里马拉案，以4:1多数裁定禁止月经年龄（10-50岁）妇女进入萨巴里马拉神庙违反了宪法第14条、第15条、第25条和第26条。法官D.Y. Chandrachud写道："不能允许宗教中的父权制凌驾于礼拜权之上。"法官Indu Malhotra在异议意见中主张不干预宗教基本实践。随后下令由九名法官组成的合议庭进行审查，但至今悬而未决。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Sabarimala_3.jpg/1280px-Sabarimala_3.jpg" alt="2018年最高法院就女性入寺作出裁决的喀拉拉邦萨巴里马拉神庙" loading="lazy" />
+<figcaption>2018年最高法院就女性入寺作出裁决的喀拉拉邦萨巴里马拉神庙<span class="credit">Dhinakar01, <a href="https://commons.wikimedia.org/wiki/File:Sabarimala_3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 在M. Siddiq (D) Thr. Lrs. v. Mahant Suresh Das（2019年）案中，最高法院一致将争议的阿约提亚地块（巴布里清真寺曾矗立于此直至1992年被拆毁）判归印度教方用于建造罗摩神庙，同时指示政府向穆斯林方提供五英亩替代用地。法院认定拆毁清真寺是"对法治的严重违反"，但依据考古和历史证据确定了地产权属。
 
 ## 非洲
@@ -83,6 +89,11 @@ Indian Young Lawyers Association v. State of Kerala（2018年，最高法院）�
 ### 尼日利亚：伊斯兰教法与宪法紧张关系
 
 尼日利亚1999年宪法第10条规定："联邦或州政府不得将任何宗教确立为国教。"第38条第1款保障"思想、良心和宗教自由，包括改变其宗教或信仰的自由。"然而，十二个北部州——赞法拉州（1999年，首个）、卡诺州、索科托州、卡齐纳州、包奇州、博尔诺州、吉加瓦州、凯比州、尼日尔州、贡贝州、约贝州和卡杜纳州（部分适用）——在1999年至2002年间扩大采用了伊斯兰教法刑事法典，适用包括偷窃截肢和通奸处以石刑在内的固定刑罚。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Abuja_National_Mosque.jpg/1280px-Abuja_National_Mosque.jpg" alt="尼日利亚阿布贾国家清真寺" loading="lazy" />
+<figcaption>尼日利亚阿布贾国家清真寺<span class="credit">Mark Fischer, <a href="https://commons.wikimedia.org/wiki/File:Abuja_National_Mosque.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 这些伊斯兰教法典的合宪性从未被最高法院明确裁定，尽管其适用在技术上仅限于穆斯林。阿米娜·拉瓦尔案——2002年被卡齐纳州伊斯兰教法法庭以通奸罪判处石刑死刑（2003年被伊斯兰教法上诉法院推翻）——引发了国际关注，揭示了联邦宪法权利与州伊斯兰教法管辖之间的紧张关系。宪法第275条在有需要的州设立伊斯兰教法上诉法院，第277条将其管辖权限制在伊斯兰属人法和适用于穆斯林的刑法问题范围内。
 
@@ -107,6 +118,11 @@ Indian Young Lawyers Association v. State of Kerala（2018年，最高法院）�
 ### 巴西宗教版图
 
 巴西1988年宪法（第5条第VI款）规定："良心和信仰自由不可侵犯，依法确保宗教活动的自由行使，并保障礼拜场所及其仪式。"第5条第VIII款规定："任何人不得因宗教信仰或哲学、政治信念而被剥夺权利。"第19条第I款禁止国家"设立宗教派别或教会、向其提供资助、妨碍其运作或与其及其代表建立依附或联盟关系"。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Christ_the_Redeemer_-_Cristo_Redentor.jpg/1280px-Christ_the_Redeemer_-_Cristo_Redentor.jpg" alt="里约热内卢的救世基督像" loading="lazy" />
+<figcaption>里约热内卢的救世基督像<span class="credit">Arne Müseler, <a href="https://commons.wikimedia.org/wiki/File:Christ_the_Redeemer_-_Cristo_Redentor.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 尽管实行世俗框架，非裔巴西宗教仍面临持续歧视。联邦公诉机关报告2015年至2023年间登记了500多起宗教不容忍案件，坎东布雷教和翁班达教信徒占受害者的大多数。里约热内卢州2000年第3,459号法律是最早的专门禁止宗教歧视的保护法之一。联邦最高法院在RE 494601（2019年）案中确认了宗教仪式中动物祭祀（与坎东布雷教实践相关）的合宪性，这一重要裁决承认非裔巴西宗教实践受宪法保护。
 

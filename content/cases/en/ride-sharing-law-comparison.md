@@ -4,7 +4,8 @@ name: "Ride-Sharing Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Transportation Law", "Digital Platform Regulation", "Labor Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Uber_offices%2C_Mission_Bay_%28July_2020%29_-2.jpg/1280px-Uber_offices%2C_Mission_Bay_%28July_2020%29_-2.jpg"
+imageCredit: "HaeB, <a href=\"https://commons.wikimedia.org/wiki/File:Uber_offices,_Mission_Bay_(July_2020)_-2.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ridesharing_company"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ The United States has adopted the most permissive approach to ride-sharing regul
 
 The classification of ride-sharing drivers as independent contractors or employees is the most contentious legal issue in US ride-sharing regulation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a8/LyftLA.jpg" alt="A Lyft-branded car in Los Angeles." loading="lazy" />
+<figcaption>A Lyft-branded car in Los Angeles.<span class="credit">Praiselightmedia, <a href="https://commons.wikimedia.org/wiki/File:LyftLA.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **California AB 5 (2019):** Codified the ABC test from Dynamex Operations West, Inc. v. Superior Court, 4 Cal.5th 903 (2018), presuming workers are employees unless the hiring entity proves the worker is (A) free from control and direction, (B) performing work outside the usual course of the hiring entity's business, and (C) customarily engaged in an independently established trade.
 
 **Proposition 22 (2020):** California voters approved Proposition 22 in November 2020, exempting app-based drivers from AB 5 by classifying them as independent contractors with certain benefits (minimum earnings guarantee, healthcare subsidy, accident insurance). In 2021, an Alameda County Superior Court ruled portions of Proposition 22 unconstitutional. In 2024, the California Court of Appeal largely upheld Proposition 22 but struck down the provision requiring a 7/8 supermajority to amend it.
@@ -120,11 +126,21 @@ Uber has faced persistent regulatory challenges in Germany. In 2014, a Frankfurt
 
 The CJEU's Grand Chamber judgment of December 20, 2017, was the most significant EU-level decision on ride-sharing regulation. The case was referred by a Barcelona commercial court in the context of a complaint by a taxi association against Uber's unlicensed operations in Barcelona.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Sign_in_front_of_the_CJEU_complex_March_2023.png" alt="The Court of Justice of the European Union, which decided Elite Taxi v. Uber (C-434/15)." loading="lazy" />
+<figcaption>The Court of Justice of the European Union, which decided Elite Taxi v. Uber (C-434/15).<span class="credit">Luxofluxo, <a href="https://commons.wikimedia.org/wiki/File:Sign_in_front_of_the_CJEU_complex_March_2023.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 The Court held that Uber's intermediation service "must be regarded as forming an integral part of an overall service whose main component is a transport service and, accordingly, must be classified not as 'an information society service' within the meaning of Article 1(2) of Directive 98/34, but as 'a service in the field of transport' within the meaning of Article 2(2)(d) of Directive 2006/123." This classification meant that Uber could not invoke the E-Commerce Directive or the Services Directive to challenge member state transport regulations.
 
 ### EU Platform Workers Directive
 
 The Directive on improving working conditions in platform work, politically agreed in March 2024 and formally adopted in October 2024, introduces a rebuttable presumption of employment for platform workers (including ride-sharing drivers) where certain indicators of control are present. Member states must transpose the directive by 2026. The directive requires platforms to: provide transparency on algorithmic management; allow human review of automated decisions; and inform workers and their representatives about automated monitoring and decision-making systems.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="The European Parliament in Strasbourg, which adopted the Platform Workers Directive." loading="lazy" />
+<figcaption>The European Parliament in Strasbourg, which adopted the Platform Workers Directive.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Digital Services Act (DSA)
 

@@ -4,7 +4,8 @@ name: "Airspace Sovereignty: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Air and Space Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/JADIZ_and_CADIZ_and_KADIZ_in_East_China_Sea.jpg/1280px-JADIZ_and_CADIZ_and_KADIZ_in_East_China_Sea.jpg"
+imageCredit: "Maximilian Dörrbecker ( Chumwa ), <a href=\"https://commons.wikimedia.org/wiki/File:JADIZ_and_CADIZ_and_KADIZ_in_East_China_Sea.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Airspace"
 lastUpdated: "2026-03-16"
@@ -64,6 +65,11 @@ The Aviation Safety Act, Chapter 10, establishes the regulatory framework for un
 
 The United States exercises sovereignty over its airspace pursuant to the Federal Aviation Act (49 U.S.C. Section 40103), which provides that "the United States Government has exclusive sovereignty of airspace of the United States." The FAA manages the National Airspace System (NAS), the world's largest and most complex air traffic management system, serving over 45,000 flights daily. Military airspace management is coordinated through the Department of Defense and the North American Aerospace Defense Command (NORAD), a binational U.S.-Canadian organization responsible for aerospace warning and control.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Mig-29s_intercepeted_by_F-15s_-_DF-ST-90-05759.jpg/1280px-Mig-29s_intercepeted_by_F-15s_-_DF-ST-90-05759.jpg" alt="U.S. Air Force F-15s escorting Soviet MiG-29s in 1990 — interception is the standard response to aircraft entering an identification zone." loading="lazy" />
+<figcaption>U.S. Air Force F-15s escorting Soviet MiG-29s in 1990 — interception is the standard response to aircraft entering an identification zone.<span class="credit">Staff Sgt. Kevin L. Bishop, <a href="https://commons.wikimedia.org/wiki/File:Mig-29s_intercepeted_by_F-15s_-_DF-ST-90-05759.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Air Defense Identification Zone (ADIZ)
 
 The United States established the first modern ADIZ system in 1950, during the Cold War, to provide early warning of potential hostile aircraft approaching U.S. territory. Currently codified in 14 C.F.R. Part 99, the U.S. ADIZ requires that all aircraft intending to enter U.S. territorial airspace from the ADIZ file a flight plan, report their position, and identify themselves. The Washington, D.C. Special Flight Rules Area (SFRA), established after the September 11 attacks, imposes heightened identification and authorization requirements within a 30-nautical-mile radius of Ronald Reagan Washington National Airport.
@@ -98,6 +104,11 @@ Counter-drone authority in the United States is legally constrained. The Prevent
 ### Legal Framework
 
 Germany's airspace sovereignty is exercised within the framework of EU aviation regulation and NATO integrated air defense. The Luftverkehrsgesetz (LuftVG, Aviation Act) provides the national statutory basis for airspace sovereignty and management. The Luftsicherheitsgesetz (LuftSiG, Aviation Security Act, 2005) addresses aviation security measures, including the controversial authority to use force against renegade aircraft.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Library and courtroom of the Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe." loading="lazy" />
+<figcaption>Library and courtroom of the Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 Air traffic control services in German airspace are provided by DFS Deutsche Flugsicherung GmbH, a federally owned company established in 1993 as part of the corporatization of German ATC. Military air traffic control is separate but coordinated through the NATO Air Command at Ramstein Air Base.
 
@@ -134,6 +145,11 @@ Germany implements the EU drone regulatory framework established by Commission D
 ### EU Single European Sky
 
 The Single European Sky (SES) initiative represents the most ambitious effort to harmonize airspace management across sovereign states. The SES framework comprises four basic regulations: the Framework Regulation (EC) 549/2004, the Service Provision Regulation (EC) 550/2004, the Airspace Regulation (EC) 551/2004, and the Interoperability Regulation (EC) 552/2004, as amended by SES II (Regulation (EC) 1070/2009). The SES ATM Research (SESAR) program develops the technological infrastructure for modernized European air traffic management.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Despite ambitious goals, the SES has been hindered by member states' reluctance to cede sovereignty over their airspace. The European Commission proposed SES2+ reforms in 2013 and revised proposals in 2020, aiming to strengthen Eurocontrol's role, establish an EU-level performance review body, and incentivize cross-border airspace management. Military airspace sovereignty remains a sensitive issue, with member states retaining full control over military aviation operations.
 

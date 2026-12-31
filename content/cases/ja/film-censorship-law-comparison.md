@@ -4,7 +4,8 @@ name: "映画等級分類と検閲：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "メディア法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Hollywood_Sign.jpg/1280px-Hollywood_Sign.jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:Hollywood_Sign.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Film_censorship"
 lastUpdated: "2026-03-16"
@@ -41,6 +42,11 @@ lastUpdated: "2026-03-16"
 
 憲法裁判所は韓国の映画等級分類制度の形成において決定的な役割を果たしてきた：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="ソウルにある韓国憲法裁判所の庁舎" loading="lazy" />
+<figcaption>ソウルにある韓国憲法裁判所の庁舎<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - **憲法裁判所決定 93 Hun-Ka 13（1996年10月4日）：** 義務的な事前審査（사전검열）制度を違憲の事前抑制として無効とした画期的な判決。裁判所は、憲法第21条第2項（「言論・出版に対する検閲は許されない」）が政府機関による事前検閲を絶対的に禁止していると判示した。裁判所は、許されない事前検閲（사전검열、表現の前に政府の承認が必要とされるもの）と許される等級分類（등급분류、内容が分類されるが禁止されないもの）を区別した。この決定により、公演倫理委員会（공연윤리위원회）がKMRBに置き換えられた。
 - **憲法裁判所決定 2006 Hun-Ka 20（2008年）：** 制限上映格付の合憲性を支持し、同カテゴリーは映画が完全に禁止されるものではなく上映制限の対象となるだけであるため、事前検閲には該当しないと判断した。ただし裁判所は、等級分類は公正な手続きを通じて実施され、司法審査の対象とならなければならないことを強調した。
 - **憲法裁判所決定 2013 Hun-Ma 619（2016年）：** 政府批判的なドキュメンタリー映画に対するKMRBの等級分類拒否について判断し、制限上映カテゴリーの適用における委員会の広範な裁量権は表現の自由と整合的な方法で行使されなければならないとした。
@@ -50,6 +56,11 @@ lastUpdated: "2026-03-16"
 - **「メビウス」格付論争（2013年）：** キム・ギドク監督の映画は、性的に露骨な内容を理由にKMRBから当初等級分類を拒否された。ソウル行政裁判所がこの決定を覆し、最終的に制限上映の格付が付与された。この事例は芸術的表現と等級分類制度の間の緊張を浮き彫りにした。
 - **「ザ・インタビュー」（2014年）：** 北朝鮮の指導者金正恩の暗殺計画を題材としたセス・ローゲン／ジェームズ・フランコのコメディ映画に対するKMRBの対応は、韓国における映画等級分類の地政学的側面に注目を集めた。
 - **「バーニング」（2018年）と国際映画祭作品：** 韓国の映画製作者たちは、等級分類制度が高い格付を受けるアート系映画に不利に働き、国際的に成功する一方で国内配給が制限されると不満を述べている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Busan_Cinema_Center.jpg/1280px-Busan_Cinema_Center.jpg" alt="釜山国際映画祭の会場、映画の殿堂(釜山シネマセンター)" loading="lazy" />
+<figcaption>釜山国際映画祭の会場、映画の殿堂(釜山シネマセンター)<span class="credit">399scout, <a href="https://commons.wikimedia.org/wiki/File:Busan_Cinema_Center.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 米国
 
@@ -87,6 +98,11 @@ NC-17格付は重大な商業的影響を伴う：多くの映画館チェーン
 
 ドイツの映画等級分類制度は、業界の自主規制と法定の青少年保護義務を組み合わせている：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Schloss_Biebrich%2C_Wiesbaden%2C_150726%2C_ako.jpg/1280px-Schloss_Biebrich%2C_Wiesbaden%2C_150726%2C_ako.jpg" alt="1949年にFSKが活動を始めたヴィースバーデンのビーブリッヒ宮殿" loading="lazy" />
+<figcaption>1949年にFSKが活動を始めたヴィースバーデンのビーブリッヒ宮殿<span class="credit">Ansgar Koreng, <a href="https://commons.wikimedia.org/wiki/File:Schloss_Biebrich,_Wiesbaden,_150726,_ako.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 - **基本法（Grundgesetz）第5条第1項：** 表現の自由、報道の自由、および芸術・学問の自由を保障する。第5条第1項第3文は「Eine Zensur findet nicht statt」（「検閲は行われない」）と規定する。連邦憲法裁判所はこれを政府当局による事前検閲（Vorzensur）の禁止と解釈しているが、青少年保護および個人の名誉のための事後的制限（第5条第2項）は許容されるとしている。
 - **青少年保護法（Jugendschutzgesetz、JuSchG）：** 有害なメディアコンテンツから未成年者を保護するための法的枠組みを定める。第11条は、年齢群に適切であると州の最高当局（Landesbehörde）または国が認定した機関により分類されていない映画の未成年者への上映を禁止している。第12条は同様の方法でビデオ録画物の未成年者への配給を制限している。第14条は年齢分類カテゴリーを定めている：FSK 0（年齢制限なし）、FSK 6、FSK 12、FSK 16、FSK 18。第15条はインデックス（Liste jugendgefährdender Medien）に含まれるメディアの未成年者への配給を禁止している。
 - **FSK（Freiwillige Selbstkontrolle der Filmwirtschaft）：** 1949年に映画産業頂上組織（Spitzenorganisation der Filmwirtschaft、SPIO）の監督の下で設立された。名称は任意性を示唆しているが、JuSchG第11条が未成年者への上映に年齢分類を要求しているため、FSKの等級分類は実質的に義務的である。FSKの決定は、業界代表者と政府任命の評価員（Ständige Vertreter der Obersten Landesjugendbehörden）の両方を含む委員会によって行われる。分類基準には暴力とその描写、性的内容、薬物・アルコールの使用、恐怖を与えるコンテンツ、反社会的行為が含まれる。
@@ -107,6 +123,11 @@ BzKJのインデックス登録手続（Indizierung）はドイツのメディ�
 - **「地獄の黙示録」インデックス登録論争（1983年～2003年）：** フランシス・フォード・コッポラの映画は暴力表現を理由に1983年にBPjMによりインデックス登録された。2003年に再評価を経て登録が解除され、インデックス制度の基準の変化と社会規範の変化への対応を示した。
 - **ビデオゲームのインデックス登録事例：** ドイツのインデックス制度はビデオゲームに関して特に活発であり、「Doom」、「Wolfenstein 3D」、「Dead Rising」などのタイトルがインデックス登録または没収された。2021年のJuSchG改正により、インタラクティブなコンテクストと年齢適切な設計機能を考慮するより精緻なアプローチが導入された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="カールスルーエのドイツ連邦憲法裁判所" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU枠組み
 
 ### 条約条文
@@ -120,6 +141,11 @@ BzKJのインデックス登録手続（Indizierung）はドイツのメディ�
 - **Vereinigung Bildender Künstler v. Austria（ECtHR、2007年、App. No. 68354/01）：** オーストリアの裁判所がオットー・ミュールによる公人を性的な体位で風刺的に描いた絵画の撤去を命じた事案で、裁判所は第10条違反を認定した。裁判所は芸術的風刺が第10条により保護される表現の一形態であり、差止命令は不均衡であると判示した。
 - **Akdas v. Turkey（ECtHR、2010年、App. No. 41056/04）：** トルコの裁判所がギヨーム・アポリネールの小説「若きドン・ファンの手柄」の出版者を有罪としたことについて、裁判所は第10条違反を認定した。裁判所は、ヨーロッパ文学の認められた作品を配給した出版者の有罪判決は不均衡であると判示した。
 - **Mouvement raëlien suisse v. Switzerland（ECtHR大法廷、2012年、App. No. 16354/06）：** 映画の事案ではないが、大法廷はコンテンツ規制における評価の余地を取り扱い、各国は道徳の保護に関してより広い裁量を有するが、それでもなお比例性を証明しなければならないと判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所(人権宮)" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所(人権宮)<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### AVMSD（視聴覚メディアサービス指令）
 

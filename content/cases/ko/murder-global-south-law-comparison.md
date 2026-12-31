@@ -4,7 +4,8 @@ name: "살인법: 글로벌 사우스 법률 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "형법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Supreme_Court_of_India.jpg/1280px-Supreme_Court_of_India.jpg"
+imageCredit: "Subhashish Panigrahi, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Murder_(law)"
 lastUpdated: "2026-03-17"
@@ -85,6 +86,11 @@ Administration of Criminal Justice Act 2015 (ACJA)가 연방 형사소송을 현
 
 남아프리카공화국은 새로 설립된 헌법재판소의 첫 번째 주요 결정인 S v. Makwanyane 1995 (3) SA 391 (CC)에서 사형을 폐지하였으며, 사형이 1996년 헌법 제9조(평등), 제10조(인간 존엄), 제11조(생명)와 양립 불가능하다고 판시하였다. 모살은 Criminal Law Amendment Act 105 of 1997 (최소형량법) 별표 6 제1부에 따라 예모살, 법집행관 살해, 또는 특정 가중 사유가 있는 모살에 대해 의무적 무기징역을 규정한다. "실질적이고 설득력 있는 사유"가 있는 경우 규정된 최소형을 벗어날 수 있다(S v. Malgas 2001 (1) SACR 469 (SCA)).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="요하네스버그의 남아프리카공화국 헌법재판소" loading="lazy" />
+<figcaption>요하네스버그의 남아프리카공화국 헌법재판소<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 남아프리카법상 정당방위는 비례성, 급박성, 필요성을 요구한다. Ex parte Minister of Safety and Security: In re S v. Walters 2002 (4) SA 613 (CC)에서 헌법재판소는 체포 시 치명적 무력의 사용을 제한하였다. Criminal Procedure Act 51 of 1977 제49조(Judicial Matters Second Amendment Act 122 of 1998에 의해 개정)는 Minister of Safety and Security v. Van Duivenboden 2002 (6) SA 431 (SCA)에서 더욱 정밀화되었다.
 
 자경 사법과 군중 살해는 지속적인 과제이다. 남아프리카 경찰서비스(SAPS) 연간 범죄 통계는 수백 건의 군중 사법 사건을 일관되게 보고하고 있다. South African Police Service Act 68 of 1995에 따라 설립된 지역사회 치안 포럼은 자경주의 감소에 제한적 성과를 거두었다. 성별 기반 폭력은 예외적으로 높은 페미사이드 비율을 초래한다 -- 남아프리카 의학연구위원회는 여성 10만 명당 8.9명의 페미사이드 비율을 추정하며, 이는 세계 최고 수준이다.
@@ -94,6 +100,11 @@ Administration of Criminal Justice Act 2015 (ACJA)가 연방 형사소송을 현
 ### 브라질
 
 브라질 살인법은 Codigo Penal 제121조에 따라 homicidio simples(단순 살인, 6~20년), homicidio qualificado(가중 살인, 12~30년), homicidio privilegiado(감경 살인, 감경 형량)를 구별한다. 획기적인 Lei do Feminicidio (Law 13.104/2015)는 제121조 제2항을 개정하여 페미니시드를 가중 사유로 추가하였다 -- 여성 조건을 이유로 한 여성에 대한 살인으로 정의되며, 가정/가족 폭력 또는 여성이라는 조건에 대한 경멸/차별을 포함한다. 이는 12~30년 징역형에 임신 중, 14세 미만 또는 60세 초과 미성년자/고령자에 대한 것, 또는 직계 비속이나 존속 앞에서의 범행 시 3분의 1 가중을 규정한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Supremo_Tribunal_Federal.jpg/1280px-Supremo_Tribunal_Federal.jpg" alt="브라질리아의 연방대법원(STF)" loading="lazy" />
+<figcaption>브라질리아의 연방대법원(STF)<span class="credit">Everton137, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 브라질의 살인율 -- 2022년 10만 명당 약 23.6명 (IPEA Atlas da Violencia) -- 과 고의살인 유죄율 약 5~8%는 심각한 구조적 과제를 반영한다. lei de execucao penal (Law 7.210/1984, 형집행법)이 형의 집행을 규율하며, Estatuto do Desarmamento (무장해제법, Law 10.826/2003)가 화기를 규제한다. 경찰 살인은 살인의 상당 부분을 차지한다: Anuario Brasileiro de Seguranca Publica 2023은 2022년 경찰 개입으로 인한 6,429명의 사망을 보고하였으며, 파벨라 지역사회의 흑인 및 혼혈(pardo) 남성에 불균형적으로 영향을 미친다. 연방대법원(STF)은 ADPF 635 (2020)에서 COVID-19 팬데믹 기간 리우데자네이루 파벨라에서의 경찰 작전에 제한을 부과하였다.
 

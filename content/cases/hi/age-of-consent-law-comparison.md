@@ -4,7 +4,8 @@ name: "सहमति की आयु: एक अंतर-न्यायक�
 date: "2026-03-11"
 nationality: "तुलनात्मक"
 occupation: ["आपराधिक कानून", "पारिवारिक कानून", "मानवाधिकार कानून"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG"
+imageCredit: "Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Age_of_consent"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### कानूनी ढांचा
 
 दक्षिण कोरिया का सहमति की आयु कानून 2020 में एक परिवर्तनकारी सुधार से गुजरा, सीमा 13 से 16 वर्ष तक बढ़ा दी गई -- एक परिवर्तन जो बाल संरक्षण अधिवक्ताओं, UN बाल अधिकार समिति, और अंतर्राष्ट्रीय मानवाधिकार संगठनों द्वारा दो दशकों से अधिक समय से मांगा गया था।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="सियोल के योइदो में नेशनल असेंबली भवन।" loading="lazy" />
+<figcaption>सियोल के योइदो में नेशनल असेंबली भवन।<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **दंड संहिता का अनुच्छेद 305 (형법 제305조 -- 의제강간·의제강제추행):** 2020 से पहले, यह प्रावधान 13 वर्ष से कम आयु के व्यक्ति के साथ सहमति की परवाह किए बिना यौन संभोग या यौन कृत्यों को अपराधीकृत करता था। सितंबर 2020 संशोधन ने इस आयु को 16 तक बढ़ा दिया।
 
@@ -78,6 +84,11 @@ Sex Offender Registration and Notification Act (SORNA), Adam Walsh Child Protect
 
 जर्मनी पश्चिमी लोकतंत्रों में 14 वर्ष की सबसे कम यौन सहमति की आयु में से एक बनाए रखता है, हालांकि यह आधार रेखा 14-17 आयु वर्ग के व्यक्तियों के लिए क्रमिक सुरक्षा की एक सूक्ष्म प्रणाली के साथ है।
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="बर्लिन में राइखस्टाग भवन, जर्मन बुंडेस्टाग का स्थान।" loading="lazy" />
+<figcaption>बर्लिन में राइखस्टाग भवन, जर्मन बुंडेस्टाग का स्थान।<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **धारा 176 StGB -- बच्चों का यौन शोषण:** 14 वर्ष से कम आयु के व्यक्ति के साथ या सामने यौन कृत्य 1 से 15 वर्ष के कारावास से दंडनीय हैं।
 
 **धारा 174 StGB -- सौंपे गए व्यक्तियों का यौन शोषण:** 18 वर्ष से कम आयु के व्यक्ति के साथ यौन कृत्य जो अपराधी को सौंपा गया है 3 महीने से 5 वर्ष के कारावास से दंडनीय है।
@@ -89,6 +100,11 @@ Sex Offender Registration and Notification Act (SORNA), Adam Walsh Child Protect
 ### Lanzarote Convention (2007)
 
 बाल यौन शोषण को संबोधित करने वाली सबसे व्यापक अंतर्राष्ट्रीय संधि। 2026 तक 49 राज्यों ने अनुसमर्थन किया है।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="स्ट्रासबर्ग में यूरोपीय मानवाधिकार न्यायालय का मानवाधिकार भवन।" loading="lazy" />
+<figcaption>स्ट्रासबर्ग में यूरोपीय मानवाधिकार न्यायालय का मानवाधिकार भवन।<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU Directive 2011/93/EU
 

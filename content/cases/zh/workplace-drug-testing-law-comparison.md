@@ -4,7 +4,8 @@ name: "职场药物检测：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["隐私法", "雇用法", "公共卫生"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/US_Navy_010717-N-1350W-002_Drug_screening_lab_prepares_samples.jpg/1280px-US_Navy_010717-N-1350W-002_Drug_screening_lab_prepares_samples.jpg"
+imageCredit: "U.S. Navy photo by Photographer’s Mate 2nd Class Jim Watson, <a href=\"https://commons.wikimedia.org/wiki/File:US_Navy_010717-N-1350W-002_Drug_screening_lab_prepares_samples.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Drug_test"
 lastUpdated: "2026-03-11"
@@ -92,6 +93,11 @@ lastUpdated: "2026-03-11"
 
 **Chandler诉Miller案，520 U.S. 305 (1997)：** 法院推翻了佐治亚州要求州官员候选人通过药物检测的规定，发现没有足够的特殊需要在此背景下证明无嫌疑检测的合理性。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="美国最高法院大楼" loading="lazy" />
+<figcaption>在Skinner案和Von Raab案(1989年)中支持对铁路和海关雇员进行药物检测的美国最高法院。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 州一级监管
 
 州法差异显著：
@@ -169,6 +175,11 @@ DOT监管的职位无论州合法化如何，仍受联邦大麻检测要求约�
 - 此类干涉必须"依照法律"、追求合法目的并"在民主社会中是必要的"
 - 国家在确定检测的适当范围方面享有评估余地
 - 对安全敏感工人的检测一般是允许的；对一般劳动力的检测需要更高的正当理由
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧洲人权法院审判庭" loading="lazy" />
+<figcaption>欧洲人权法院审判庭，该法院在Madsen诉丹麦案和Wretlund诉瑞典案中认定对安全关键岗位员工的药物检测符合第8条。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### GDPR和健康数据
 

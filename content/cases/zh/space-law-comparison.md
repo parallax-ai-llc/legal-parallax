@@ -4,7 +4,8 @@ name: "太空法：跨司法管辖区比较"
 date: "2025-02-25"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "比较法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Signing_Outer_Space_Treaty.jpg"
+imageCredit: "ITU, <a href=\"https://commons.wikimedia.org/wiki/File:Signing_Outer_Space_Treaty.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Space_law"
 lastUpdated: "2026-03-11"
@@ -19,6 +20,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 随着韩国开发自主发射能力并扩大商业太空领域，其太空法律框架迅速发展。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/KSLV-II_replica.jpg" alt="韩国航空宇宙研究院研制的“世界”号(KSLV-II)火箭模型。" loading="lazy" />
+<figcaption>韩国航空宇宙研究院研制的“世界”号(KSLV-II)火箭模型。<span class="credit">ImpMK, <a href="https://commons.wikimedia.org/wiki/File:KSLV-II_replica.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 | 法规 | 目的 | 主要条款 |
 |---------|---------|----------------|
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-11"
 ### 联邦框架
 
 美国拥有全球最全面和历史最悠久的商业太空监管框架，多个联邦机构共享管辖权。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Artemis_accords_with_Germany.jpg/1280px-Artemis_accords_with_Germany.jpg" alt="2023年德国签署美国主导的《阿尔忒弥斯协定》。" loading="lazy" />
+<figcaption>2023年德国签署美国主导的《阿尔忒弥斯协定》。<span class="credit">NASA, <a href="https://commons.wikimedia.org/wiki/File:Artemis_accords_with_Germany.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 | 法规/授权 | 引用 | 目的 |
 |---------------------|----------|---------|
@@ -112,6 +123,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国目前缺乏全面的国家太空法，但正在制定《太空法》（WRG）。太空活动通过现有立法拼凑和国际义务进行规范。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/DLR_01_Vorstandsgeb%C3%A4ude_CCBY4.0.jpg/1280px-DLR_01_Vorstandsgeb%C3%A4ude_CCBY4.0.jpg" alt="位于科隆的德国航空航天中心(DLR)总部。" loading="lazy" />
+<figcaption>位于科隆的德国航空航天中心(DLR)总部。<span class="credit">Own work, <a href="https://commons.wikimedia.org/wiki/File:DLR_01_Vorstandsgeb%C3%A4ude_CCBY4.0.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 | 法律来源 | 相关性 |
 |-------------|-----------|
@@ -187,6 +203,11 @@ lastUpdated: "2026-03-11"
 | **IRIS2** | 弹性、互联和安全卫星星座 | 2023年批准；安全连接基础设施 |
 
 **欧盟成员国的《外层空间条约》义务：** 全部27个欧盟成员国均为《外层空间条约》缔约国。第六条要求每个国家授权并持续监督其非政府实体的太空活动。若干成员国（包括德国，等待WRG）缺乏国家太空立法已被确认为合规差距。拥有全面国家太空法的国家包括法国（Loi relative aux operations spatiales，2008年）、英国（Space Industry Act，2018年）和荷兰（Space Activities Act，2007年）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/71/Ariane_6_on_pad.jpg" alt="矗立在发射台上的欧洲航天局阿丽亚娜6号火箭。" loading="lazy" />
+<figcaption>矗立在发射台上的欧洲航天局阿丽亚娜6号火箭。<span class="credit">ESA, <a href="https://commons.wikimedia.org/wiki/File:Ariane_6_on_pad.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en">CC BY-SA 3.0 igo</a></span></figcaption>
+</figure>
 
 **欧洲航天局（ESA）：** 虽然不是欧盟机构，但ESA根据《财务框架伙伴关系协议》（FFPA）与欧盟密切合作。ESA的22个成员国（并非全部是欧盟成员）基于地理回报原则参与可选项目。ESA的责任受ESA公约以及与发射服务提供商和合作国家的双边协议规范。
 

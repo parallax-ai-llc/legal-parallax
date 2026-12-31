@@ -4,7 +4,8 @@ name: "사용자 책임: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["불법행위법", "고용법", "기업 책임"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/The_Earl_Warren_Building_and_Courthouse.jpg/1280px-The_Earl_Warren_Building_and_Courthouse.jpg"
+imageCredit: "Marincyclist, <a href=\"https://commons.wikimedia.org/wiki/File:The_Earl_Warren_Building_and_Courthouse.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vicarious_liability"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 사용자 책임 제도는 민법 제756조에 규정되어 있으며, "타인을 사용하여 어느 사무에 종사하게 한 자는 피용자가 그 사무집행에 관하여 제3자에게 가한 손해를 배상할 책임이 있다"고 규정하고 있다. 사용자는 피용자의 선임 및 그 사무감독에 상당한 주의를 한 때 또는 상당한 주의를 하여도 손해가 있었을 경우에는 면책될 수 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원 청사" loading="lazy" />
+<figcaption>판례를 통해 민법 제756조의 사용자 면책 항변을 사실상 인정하지 않아 온 대법원.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 사실상의 엄격 책임
 
@@ -77,6 +83,11 @@ lastUpdated: "2026-03-11"
 
 독일의 사용자 책임 체계는 BGB 제831조의 면책 항변으로 인해 한국 및 미국보다 현저히 제한적이며, 이로 인해 광범위한 판례법적 공백 보충이 이루어졌다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/BGH_-_Palais_1.JPG/1280px-BGH_-_Palais_1.JPG" alt="카를스루에의 독일 연방대법원(BGH)" loading="lazy" />
+<figcaption>민법(BGB) 제831조의 공백을 메우기 위해 조직과실 법리를 발전시킨 카를스루에의 연방대법원.<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_1.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### BGB 제831조 -- 과실 추정
 
 제831조 제1항은 "타인에게 직무를 위탁한 자는 그 타인이 직무 수행 중 제3자에게 위법하게 가한 손해를 배상할 책임이 있다"(Wer einen anderen zu einer Verrichtung bestellt, ist zum Ersatz des Schadens verpflichtet, den der andere in Ausführung der Verrichtung einem Dritten widerrechtlich zufügt)고 규정한다. 그러나 제2문에서 면책 항변을 규정하고 있다: 위탁인이 피용자의 선임과 해당하는 경우 감독에 상당한 주의를 기울였거나 상당한 주의를 기울였더라도 손해가 발생하였을 것임을 증명하면 책임이 면제된다.
@@ -109,6 +120,11 @@ lastUpdated: "2026-03-11"
 ### 유럽인권재판소
 
 유럽인권재판소는 적극적 의무 법리에 따라 국가가 그 기관의 행위에 대해 책임을 지는 국가의 사용자 책임에 관한 광범위한 판례법을 발전시켜 왔다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 대법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **McCann and Others v. United Kingdom (Application No. 18984/91, Grand Chamber Judgment of September 27, 1995):** 재판소는 지브롤터에서 SAS 병사들에 의해 사망한 3명의 IRA 대원의 사망에 대해 영국이 제2조에 따라 책임을 진다고 판시하여, 국가가 보안 요원의 치명적 무력 사용에 대해 대위 책임을 진다는 원칙을 확립하였다.
 

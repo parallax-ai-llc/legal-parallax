@@ -4,7 +4,8 @@ name: "마약 밀매: 관할권 간 비교"
 date: "2024-12-01"
 nationality: "글로벌"
 occupation: ["법률 분석", "형법", "마약 정책"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Coast_Guard_offloads_%2444.2_million_of_cocaine_interdicted_in_the_Caribbean_Sea_151026-G-KA744-001.jpg/1280px-Coast_Guard_offloads_%2444.2_million_of_cocaine_interdicted_in_the_Caribbean_Sea_151026-G-KA744-001.jpg"
+imageCredit: "Ricardo Castrodad, <a href=\"https://commons.wikimedia.org/wiki/File:Coast_Guard_offloads_$44.2_million_of_cocaine_interdicted_in_the_Caribbean_Sea_151026-G-KA744-001.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Illegal_drug_trade"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 | 해외에서의 한국 국민 마약 사용 | 제59조 | 5년 이하 징역 |
 | 향정신성 물질 소지 | 제60조 | 5년 이하 징역 |
 | 대마초 소지 | 제61조 | 5년 이하 징역 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD_%EC%84%B8%EA%B4%80%EA%B2%80%EC%83%89%EB%8C%80_01.jpg/1280px-%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD_%EC%84%B8%EA%B4%80%EA%B2%80%EC%83%89%EB%8C%80_01.jpg" alt="인천국제공항의 세관 검색대" loading="lazy" />
+<figcaption>인천국제공항의 세관 검색대<span class="credit">revi, <a href="https://commons.wikimedia.org/wiki/File:%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD_%EC%84%B8%EA%B4%80%EA%B2%80%EC%83%89%EB%8C%80_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/kr/deed.en">CC BY 2.0 kr</a></span></figcaption>
+</figure>
 
 ### 핵심 원칙
 
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-11"
 
 **Alleyne v. United States, 570 U.S. 99 (2013):** 법원은 의무적 최저형을 가중시키는 모든 사실은 배심원에게 제출되어 합리적 의심을 넘어서는 수준으로 입증되어야 한다고 판시하여 마약 사건의 의무적 최저형에 수정헌법 제6조 보호를 적용하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="United States v. Booker(2005)에서 연방 양형기준을 권고적인 것으로 바꾼 미국 연방대법원" loading="lazy" />
+<figcaption>United States v. Booker(2005)에서 연방 양형기준을 권고적인 것으로 바꾼 미국 연방대법원<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -118,6 +129,11 @@ lastUpdated: "2026-03-11"
 
 독일 법원은 BtMG 제29조에 따른 기본 밀매로 유죄 판결을 받은 초범 마약 범죄자, 특히 수량이 적당하고 피고인이 치료 의지를 보이는 경우 집행유예(Bewaehrung)를 통상적으로 부과한다. 그러나 가중 및 조직 관련 밀매의 경우 3~8년의 형이 전형적이며, 15년의 법정 최대형은 가장 중대한 사건에 적용된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Bundeskriminalamt_-_panoramio.jpg/1280px-Bundeskriminalamt_-_panoramio.jpg" alt="독일의 조직적 마약 밀매 대응을 이끄는 연방범죄수사청(BKA)" loading="lazy" />
+<figcaption>독일의 조직적 마약 밀매 대응을 이끄는 연방범죄수사청(BKA)<span class="credit">Uli Herrmann, <a href="https://commons.wikimedia.org/wiki/File:Bundeskriminalamt_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 유럽 체계
 
 ### EU 마약 전략 2021~2025
@@ -131,6 +147,11 @@ lastUpdated: "2026-03-11"
 ### EU 마약 밀매 최소 기준
 
 이사회 기본결정 2004/757/JHA는 EU 회원국 전반에 걸친 마약 밀매 범죄의 정의와 처벌에 관한 최소 규칙을 확립하였다. 이 결정은 다음 행위가 허가 없이 행해진 경우 처벌 가능하도록 요구한다: 약물의 생산, 제조, 추출, 조제, 제공, 유통, 판매, 배달, 중개, 발송, 경유, 운송, 수입 및 수출. 기본 범죄에 대해 최소 최대형 1~3년, 조직범죄 또는 대량과 관련된 가중 범죄에 대해 5~10년이 설정되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg" alt="EU 역내 국경을 넘는 마약 밀매 수사를 조율하는 헤이그의 유로폴 본부" loading="lazy" />
+<figcaption>EU 역내 국경을 넘는 마약 밀매 수사를 조율하는 헤이그의 유로폴 본부<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_931.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### EU 내 국가별 차이
 
@@ -149,6 +170,11 @@ lastUpdated: "2026-03-11"
 ### 유럽인권재판소
 
 유럽인권재판소는 주로 유럽인권협약 제3조(고문 금지)와 제6조(공정한 재판을 받을 권리)를 통해 마약 밀매를 다루어 왔다. Jalloh v. Germany(2006)과 같은 사건에서 재판소는 마약 밀매 혐의자에게 삼킨 마약을 회수하기 위해 구토제를 강제로 투여하는 것이 제3조에 따른 비인도적이고 굴욕적인 대우에 해당한다고 판시하여, 밀매 사건에서도 집행 방법에 대한 한계를 설정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="스트라스부르 유럽인권재판소의 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

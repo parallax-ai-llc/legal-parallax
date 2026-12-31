@@ -4,7 +4,8 @@ name: "Children's Online Privacy: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Technology Law", "Privacy Law", "Child Protection"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Federal_Trade_Commission_Building_3.jpg/1280px-Federal_Trade_Commission_Building_3.jpg"
+imageCredit: "Kurt Kaiser, <a href=\"https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_3.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Children%27s_Online_Privacy_Protection_Act"
 lastUpdated: "2026-03-11"
@@ -50,11 +51,21 @@ The 2023 amendment introduced provisions specifically addressing children's data
 
 South Korea's historical approach to youth digital protection was significantly shaped by gaming regulation. The now-repealed "shutdown law" (Cinderella Act, 2011-2021) prohibited minors under 16 from accessing online games between midnight and 6 a.m. Its repeal reflected a shift toward parental choice models, with the Game Industry Promotion Act now providing for a parental consent-based "choice-based protection system" (선택적 보호제도).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/2020-03-08_10.25.33_PC_bang_in_South_Korea.jpg/1280px-2020-03-08_10.25.33_PC_bang_in_South_Korea.jpg" alt="Interior of a PC bang (internet gaming cafe) in South Korea" loading="lazy" />
+<figcaption>Korea's youth online protection policy was long shaped by gaming rules such as the shutdown law (2011-2021), which barred under-16s from online games between midnight and 6 a.m.<span class="credit">MatthieuRicard, <a href="https://commons.wikimedia.org/wiki/File:2020-03-08_10.25.33_PC_bang_in_South_Korea.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Legal Framework
 
 The United States pioneered children's online privacy protection through COPPA and has recently expanded protections through KOSA.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/1280px-US_Capitol_west_side.JPG" alt="West front of the United States Capitol in Washington, D.C." loading="lazy" />
+<figcaption>Congress enacted the Children's Online Privacy Protection Act (COPPA) in 1998, requiring verifiable parental consent before collecting data from children under 13.<span class="credit">Martin Falbisoner, <a href="https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Children's Online Privacy Protection Act (COPPA, 15 U.S.C. Sections 6501-6506, 1998):** COPPA applies to operators of commercial websites and online services directed to children under 13, or that have actual knowledge of collecting personal information from children under 13. The FTC enforces COPPA through the COPPA Rule (16 C.F.R. Part 312).
 
@@ -126,9 +137,19 @@ Germany has developed sophisticated age verification requirements. The KJM maint
 
 Article 8 establishes that where information society services are offered directly to a child, processing based on consent is lawful only where the child is at least 16 years old (or the lower age set by the member state, which may be no lower than 13). Where the child is below the applicable age, processing is lawful only if consent is given or authorized by the holder of parental responsibility. The controller must make reasonable efforts to verify parental consent, taking into account available technology.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Hemicycle of the European Parliament in Strasbourg" loading="lazy" />
+<figcaption>Article 8 GDPR sets a default digital age of consent of 16, which member states may lower to no less than 13.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Digital Services Act -- Minor Protection
 
 **Article 28 (Protection of Minors):** Online platforms accessible to minors must put in place appropriate and proportionate measures to ensure a high level of privacy, safety, and security for minors. Platforms may not present advertisements based on profiling using the personal data of minor users when they are aware with reasonable certainty that the recipient is a minor.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Berlaymont building in Brussels, headquarters of the European Commission" loading="lazy" />
+<figcaption>Under Article 28 of the Digital Services Act, supervised by the European Commission for the largest platforms, profiling-based advertising to minors is prohibited.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Article 34-35 (VLOP Risk Assessment):** Very large online platforms must assess systemic risks arising from their design, functioning, and use, including risks to children's physical and mental well-being. They must implement reasonable, proportionate, and effective mitigation measures.
 
@@ -143,6 +164,11 @@ The European Commission's 2022 proposal for a regulation to prevent and combat c
 ### European Court of Human Rights
 
 **K.U. v. Finland (Application No. 2872/02, Judgment of December 2, 2008):** The Court found a violation of Article 8 where Finnish law did not allow identification of a person who had posted a sexual advertisement about a 12-year-old boy on an internet dating site. The judgment established that states have a positive obligation under Article 8 to provide an effective mechanism for identifying perpetrators of online crimes against children, even where this requires limiting the anonymity of internet users.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>In K.U. v. Finland (2008), the Strasbourg Court held that Article 8 requires effective legal means to identify those who target children online.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Buturugă v. Romania (Application No. 56867/15, Judgment of February 11, 2020):** The Court addressed online violence affecting a minor, finding a violation of Article 8 where domestic authorities failed to adequately investigate cyberbullying targeting a child. The judgment reinforced states' positive obligations to protect children's digital privacy and security.
 

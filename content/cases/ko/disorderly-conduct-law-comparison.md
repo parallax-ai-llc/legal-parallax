@@ -4,7 +4,8 @@ name: "경범죄(공공질서 위반): 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "공공질서", "헌법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/24/Police_and_protesters_-_geograph.org.uk_-_6294984.jpg"
+imageCredit: "David Lally, <a href=\"https://commons.wikimedia.org/wiki/File:Police_and_protesters_-_geograph.org.uk_-_6294984.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Disorderly_conduct"
 lastUpdated: "2026-03-11"
@@ -73,6 +74,11 @@ lastUpdated: "2026-03-11"
 
 **헌법재판소 결정 2014헌가3 (2018):** 재판소는 국회의사당으로부터 100미터 이내에서의 집회에 대한 포괄적 금지를 집회권에 대한 위헌적 제한으로 결정하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Korea_Candlelight_Protest_05.jpg/1280px-Korea_Candlelight_Protest_05.jpg" alt="집회 및 시위에 관한 법률에 따라 열린 2016년 서울 도심의 촛불집회" loading="lazy" />
+<figcaption>집회 및 시위에 관한 법률에 따라 열린 2016년 서울 도심의 촛불집회<span class="credit">Jirangmoon, <a href="https://commons.wikimedia.org/wiki/File:Korea_Candlelight_Protest_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 법적 체계
@@ -94,6 +100,11 @@ lastUpdated: "2026-03-11"
 **Chaplinsky v. New Hampshire, 315 U.S. 568 (1942):** 대법원은 "그 발화 자체로 피해를 가하거나 즉각적인 평화 위반을 선동하는" "도발적 언사"는 수정헌법 제1조의 보호를 받지 않는다고 판시하였다. 그러나 이후 판례들은 이 예외를 극적으로 축소하였다.
 
 **Cohen v. California, 403 U.S. 15 (1971):** 대법원은 법원 건물에서 "Fuck the Draft"라고 적힌 재킷을 착용한 것에 대한 경범죄 유죄 판결을 파기하며, 정부는 임박한 불법 행위를 선동할 의도가 입증되지 않는 한 불쾌한 표현의 표시를 처벌할 수 없다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Coates(1971)와 Papachristou(1972)에서 모호한 배회·불쾌 행위 조례를 무효화한 미국 연방대법원" loading="lazy" />
+<figcaption>Coates(1971)와 Papachristou(1972)에서 모호한 배회·불쾌 행위 조례를 무효화한 미국 연방대법원<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 인종 간 격차
 
@@ -145,6 +156,11 @@ lastUpdated: "2026-03-11"
 - 당국은 시위자와의 협력 기반 접근법(kooperativer Ansatz)을 추구해야 한다
 - 시위 관련 행위에 대한 형사 제재는 최후의 수단이어야 한다
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Brokdorfdemo.jpg" alt="집회의 자유에 관한 독일 연방헌법재판소의 기념비적 브로크도르프 결정(1985)으로 이어진 1981년 브로크도르프 원전 반대 시위" loading="lazy" />
+<figcaption>집회의 자유에 관한 독일 연방헌법재판소의 기념비적 브로크도르프 결정(1985)으로 이어진 1981년 브로크도르프 원전 반대 시위<span class="credit">Leonce49 - Hans Weingartz, <a href="https://commons.wikimedia.org/wiki/File:Brokdorfdemo.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR 및 EU
 
 ### 유럽인권재판소
@@ -162,6 +178,11 @@ lastUpdated: "2026-03-11"
 **Kudrevičius and Others v. Lithuania (Application No. 37553/05, 2015년 10월 15일 대재판부 판결):** 대재판부는 공공도로를 차단한 농민 시위를 다루면서, 교란이 의도적이었으나 부과된 형사 제재가 비례적이지 않다고 판단하였다. 재판소는 "시위자가 폭력 행위에 관여하지 않는 경우에도, 국내 당국은 평화로운 집회에 대해 일정 정도의 관용을 보일 수 있다"고 판시하였다.
 
 **Navalnyy and Yashin v. Russia (Application No. 76204/11, 2014년 12월 4일 판결):** 재판소는 정치적 시위 참여로 경범죄 유죄 판결을 받은 야당 활동가 사건에서 제10조 및 제11조 위반을 확인하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 인권궁" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 인권궁<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU 프레임워크
 

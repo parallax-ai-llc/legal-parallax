@@ -4,7 +4,8 @@ name: "बहिष्कार-विरोधी कानून: एक अ�
 date: "2026-03-11"
 nationality: "तुलनात्मक"
 occupation: ["व्यापार कानून", "संवैधानिक कानून", "अंतर्राष्ट्रीय संबंध"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Lotte_Mart_Beijing.jpg/1280px-Lotte_Mart_Beijing.jpg"
+imageCredit: "Kelapstick, <a href=\"https://commons.wikimedia.org/wiki/File:Lotte_Mart_Beijing.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Boycott"
 lastUpdated: "2026-03-11"
@@ -28,6 +29,11 @@ lastUpdated: "2026-03-11"
 ### कानूनी ढांचा
 
 दक्षिण कोरिया के पास विशिष्ट बहिष्कार-विरोधी विधान नहीं है लेकिन प्रतिस्पर्धा कानून और कूटनीतिक प्रतिक्रियाओं के माध्यम से बहिष्कार-संबंधी आचरण को संबोधित करता है।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Thaad_missile_and_launcher.jpg/1280px-Thaad_missile_and_launcher.jpg" alt="THAAD इंटरसेप्टर का प्रक्षेपण; 2017 में दक्षिण कोरिया में इसकी तैनाती से कोरियाई वस्तुओं और पर्यटन का अनौपचारिक चीनी बहिष्कार शुरू हुआ।" loading="lazy" />
+<figcaption>THAAD इंटरसेप्टर का प्रक्षेपण; 2017 में दक्षिण कोरिया में इसकी तैनाती से कोरियाई वस्तुओं और पर्यटन का अनौपचारिक चीनी बहिष्कार शुरू हुआ।<span class="credit">National Missile Defense, <a href="https://commons.wikimedia.org/wiki/File:Thaad_missile_and_launcher.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **उपभोक्ता-संगठित बहिष्कार:** कोरियाई उपभोक्ता बहिष्कार (불매운동) नागरिक समाज सक्रियता की एक महत्वपूर्ण विशेषता रहे हैं। 2019 में जापानी उत्पादों का बहिष्कार (일본 불매운동, "No Japan" आंदोलन) कोरियाई इतिहास के सबसे व्यापक उपभोक्ता बहिष्कारों में से एक था, जिसमें जापानी बीयर की बिक्री 90% से अधिक गिर गई।
 
@@ -62,6 +68,11 @@ lastUpdated: "2026-03-11"
 
 बहिष्कारों के प्रति जर्मनी का दृष्टिकोण नाजी-युग के बहिष्कारों के ऐतिहासिक आघात और भेदभावपूर्ण आर्थिक बहिष्करण को रोकने की प्रतिबद्धता से आकार लेता है।
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/Bundesarchiv_Bild_102-14468%2C_Berlin%2C_NS-Boykott_gegen_j%C3%BCdische_Gesch%C3%A4fte.jpg" alt="1 अप्रैल 1933 को बर्लिन में यहूदी व्यवसायों के नाज़ी बहिष्कार को लागू करते SA सदस्य।" loading="lazy" />
+<figcaption>1 अप्रैल 1933 को बर्लिन में यहूदी व्यवसायों के नाज़ी बहिष्कार को लागू करते SA सदस्य।<span class="credit">Bundesarchiv, Bild 102-14468 / Georg Pahl / CC-BY-SA 3.0, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-14468%2C_Berlin%2C_NS-Boykott_gegen_j%C3%BCdische_Gesch%C3%A4fte.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **ऐतिहासिक संदर्भ -- 1933 बहिष्कार:** नाजी पार्टी द्वारा आयोजित 1 अप्रैल, 1933 का यहूदी व्यवसायों का बहिष्कार बहिष्कारों पर जर्मन कानूनी और राजनीतिक विमर्श में एक निर्णायक संदर्भ बिंदु बना हुआ है।
 
 **बुंडेस्टाग BDS प्रस्ताव (2019):** 17 मई, 2019 को बुंडेस्टाग ने एक गैर-बाध्यकारी प्रस्ताव अपनाया जो BDS आंदोलन को यहूदी-विरोधी घोषित करता है। कानूनी रूप से गैर-बाध्यकारी होते हुए भी, प्रस्ताव का महत्वपूर्ण व्यावहारिक प्रभाव रहा है।
@@ -71,6 +82,11 @@ lastUpdated: "2026-03-11"
 ### EU अवरोधन विधि -- विनियम (EC) संख्या 2271/96
 
 EU अवरोधन विधि EU व्यक्तियों को तीसरे देशों द्वारा लगाए गए कुछ निर्दिष्ट अतिरिक्त-क्षेत्रीय प्रतिबंधों का अनुपालन करने से प्रतिबंधित करती है।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="स्ट्रासबर्ग में यूरोपीय मानवाधिकार न्यायालय का मानवाधिकार भवन।" loading="lazy" />
+<figcaption>स्ट्रासबर्ग में यूरोपीय मानवाधिकार न्यायालय का मानवाधिकार भवन।<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Bank Melli Iran बनाम Telekom Deutschland (मामला C-124/20, CJEU, 21 दिसंबर 2021) में, CJEU ने निर्णय दिया कि अवरोधन विधि EU संचालकों को प्रतिबंधित संस्थाओं के साथ व्यापार संबंध बनाए रखने के लिए बाध्य नहीं करती लेकिन केवल अमेरिकी द्वितीयक प्रतिबंधों का अनुपालन करने के लिए अनुबंध समाप्ति पर प्रतिबंध लगाती है।
 

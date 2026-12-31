@@ -4,7 +4,8 @@ name: "叛教法：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["宗教法", "人权", "刑法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/K%C3%B6lner_Dom_nachts_2013.jpg/1280px-K%C3%B6lner_Dom_nachts_2013.jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_nachts_2013.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Apostasy"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 韩国在其宪法框架下充分保护脱离宗教的权利：
 
 **第20条第1款（종교의 자유）：**"全体国民享有宗教自由。"韩国宪法学说和宪法法院将此解释为一项综合性权利，涵盖信仰自由（신앙의 자유）、宗教行为自由（종교적 행위의 자유）以及不信仰或放弃信仰的自由（무신앙의 자유/종교이탈의 자유）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Shincheonji_Daegu_Church_6_20200302.jpg/1280px-Shincheonji_Daegu_Church_6_20200302.jpg" alt="大邱的新天地教会建筑；前信徒曾就捐款和传教方式对其提起诉讼。" loading="lazy" />
+<figcaption>大邱的新天地教会建筑；前信徒曾就捐款和传教方式对其提起诉讼。<span class="credit">Namoroka, <a href="https://commons.wikimedia.org/wiki/File:Shincheonji_Daegu_Church_6_20200302.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第20条第2款（정교분리）：**政教分离意味着政府不得对叛教施加惩罚或激励继续保持宗教会员身份。
 
@@ -61,6 +67,11 @@ lastUpdated: "2026-03-11"
 
 **第一修正案信教自由条款：**保护持有、改变或放弃宗教信仰而不受政府干预的权利。最高法院在Cantwell v. Connecticut, 310 U.S. 296 (1940)中确立，信教自由条款保护"信仰自由和行为自由"。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Church_of_Scientology_building_in_Hollywood%2C_Los_Angeles%2C_California.jpeg" alt="洛杉矶好莱坞的山达基教会大楼。" loading="lazy" />
+<figcaption>洛杉矶好莱坞的山达基教会大楼。<span class="credit">Evil saltine, <a href="https://commons.wikimedia.org/wiki/File:Church_of_Scientology_building_in_Hollywood%2C_Los_Angeles%2C_California.jpeg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **第一修正案政教分离条款：**禁止政府偏袒宗教而非无宗教。在Torcaso v. Watkins, 367 U.S. 488 (1961)中，最高法院推翻了马里兰州宪法中要求公职人员声明信仰上帝的条款，确立政府不得对不信仰施加惩罚。
 
 **禁止宗教测试条款（第六条第3款）：**"不得以宗教测试作为担任美国任何公职或公共信托职位的资格条件。"
@@ -86,6 +97,11 @@ lastUpdated: "2026-03-11"
 德国独特地将对叛教的宪法保护与正式的行政退出宗教机制相结合：
 
 **基本法第4条（Glaubensfreiheit）：**联邦宪法法院一贯将第4条解释为既保护积极宗教自由（信仰实践权）也保护消极宗教自由（不持有宗教信仰和脱离宗教社区的权利）。在BVerfGE 44, 37 (1977)中，法院确认国家不得基于个人的宗教信仰或缺乏信仰作出任何不利推断或施加任何后果。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Bescheinigung_%C3%BCber_den_Kirchenaustritt_von_1941.JPG/1280px-Bescheinigung_%C3%BCber_den_Kirchenaustritt_von_1941.JPG" alt="1941年在德国签发的退出教会（Kirchenaustritt）证明。" loading="lazy" />
+<figcaption>1941年在德国签发的退出教会（Kirchenaustritt）证明。<span class="credit">Wikimedia Commons contributor, <a href="https://commons.wikimedia.org/wiki/File:Bescheinigung_%C3%BCber_den_Kirchenaustritt_von_1941.JPG">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0 1.0</a></span></figcaption>
+</figure>
 
 ### Kirchenaustritt（退出教会）
 
@@ -135,6 +151,11 @@ lastUpdated: "2026-03-11"
 第9条第1款明确保护"改变其宗教或信仰的自由"，使叛教权成为公约的文本保障。
 
 **Kokkinakis v. Greece (Application No. 14307/88, May 25, 1993)：**法院首个重大第9条案件确立了宗教自由"原则上包括试图说服他人的权利，例如通过'教导'"，对传教——进而对宗教改变——的限制需要根据第9条第2款证明正当性。虽然该案涉及传教而非直接涉及叛教，但它确立了改变宗教自由受保护的原则。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Sinan Işık v. Turkey (Application No. 21924/05, January 2, 2010)：**法院认定土耳其在申请人改信阿列维派后拒绝从其身份证上删除"伊斯兰教"标识违反了第9条。法院裁定在身份证件上强制标注宗教信息违反第9条，因为这可能抑制改变宗教自由的行使。
 

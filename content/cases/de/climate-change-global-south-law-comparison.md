@@ -4,7 +4,8 @@ name: "Klimaschutzgesetzgebung: Rechtsvergleich des Globalen Südens"
 date: "2026-03-17"
 nationality: "Globaler Süden"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Umweltrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Ardeotis_nigriceps%2C_Desert_National_Park%2C_Rajasthan%2C_India_1.jpg"
+imageCredit: "Original: SVKMBFLY; this edit: MPF, <a href=\"https://commons.wikimedia.org/wiki/File:Ardeotis_nigriceps,_Desert_National_Park,_Rajasthan,_India_1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Climate_change_mitigation"
 lastUpdated: "2026-03-17"
@@ -77,6 +78,11 @@ Die Public-Trust-Doktrin, aus der amerikanischen Rechtsprechung übernommen, wur
 - **Council for Social Justice and Awareness Trust v. Union of India (NGT, 2023):** Das NGT wies die Zentralregierung an, einen umfassenden Rahmen zur Bekämpfung der Luftverschmutzung und des Klimawandels in der Indo-Gangetischen Ebene zu formulieren und verband Luftqualitätsgovernance mit Klimaverpflichtungen.
 - **Indian Council for Enviro-Legal Action v. Union of India (1996) 3 SCC 212:** Der "Bichhri-Fall" stellte fest, dass gefährliche Industrien, die Umweltschäden verursachen, unabhängig vom Verschulden absolut haftbar sind, in Anwendung des Prinzips aus M.C. Mehta v. Union of India (Oleum Gas Leak case, 1987).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="Mittelflügel des Obersten Gerichtshofs von Indien in Neu-Delhi" loading="lazy" />
+<figcaption>In M.K. Ranjitsinh v. Union of India (2024), einem Fall zur Indischen Trappe, erkannte der Oberste Gerichtshof nach Art. 14 und 21 ein Recht auf Schutz vor den nachteiligen Folgen des Klimawandels an.<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Afrika (Nigeria und Südafrika)
 
 ### Südafrika
@@ -113,6 +119,11 @@ Nigerias klimarechtlicher Rahmen spiegelt die Spannungen zwischen seiner födera
 - **Jonah Gbemre v. SPDC (Vollstreckung):** Trotz des wegweisenden Urteils war die Vollstreckung minimal. Das Abfackeln von Gas geht im Niger-Delta weiter, und Nigeria zählt weiterhin zu den sieben größten gasabfackelnden Ländern weltweit (World Bank Global Gas Flaring Tracker, 2024).
 - **SERAP v. Federal Republic of Nigeria (ECOWAS Court, ECW/CCJ/JUD/18/12):** Das ECOWAS Community Court of Justice befand Nigeria für haftbar, weil es die Umweltverschmutzung im Niger-Delta nicht verhindert hatte, und stellte Verletzungen des Rechts auf eine saubere Umwelt und des Rechts auf Gesundheit nach der Afrikanischen Charta fest.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/da/Niger_Delta_Gas-Flares.jpg" alt="Abfackeln von Gas im Nigerdelta" loading="lazy" />
+<figcaption>Das Abfackeln von Gas im Nigerdelta verletzt nach Gbemre v. Shell Petroleum Development Company (2005) das Recht auf Leben und Würde, hält aber bis heute an.<span class="credit">Chebyshev1983, <a href="https://commons.wikimedia.org/wiki/File:Niger_Delta_Gas-Flares.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## Lateinamerika (Brasilien, Mexiko und Kolumbien)
 
 ### Rechtsrahmen
@@ -140,6 +151,11 @@ Die lateinamerikanische klimarechtliche Tradition zeichnet sich durch mehrere Me
 - **Future Generations v. Ministry of Environment (Kolumbien, STC 4360-2018):** Die 25 jugendlichen Kläger argumentierten erfolgreich, dass die Entwaldung im kolumbianischen Amazonas ihre Rechte auf Leben, Gesundheit, Nahrung und Wasser verletze. Das Gericht ordnete eine Netto-Null-Entwaldung im Amazonas bis 2020 an, obwohl die Einhaltung nur teilweise erfolgte.
 - **Lhaka Honhat v. Argentinien (IACtHR, 2020):** Der Interamerikanische Gerichtshof für Menschenrechte erkannte das Recht auf eine gesunde Umwelt als autonomes Recht nach Artikel 26 der Amerikanischen Konvention an, was Klimaprozesse in der gesamten Region beeinflusst.
 - **Mexiko -- Greenpeace v. SEMARNAT (2020):** Umweltorganisationen fochten die Energiepolitik der Regierung an, die fossile Brennstoffe durch Exekutivdekrete priorisierte, welche die Ziele für erneuerbare Energien des LGCC untergruben, und erwirkten einstweilige Verfügungen von Bundesgerichten.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg/1280px-Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg" alt="Gebäude des Obersten Bundesgerichts in Brasília bei Nacht" loading="lazy" />
+<figcaption>Im Verfahren ADPF 708 (2022) erklärte Brasiliens Oberstes Bundesgericht die Lähmung des Amazonasfonds für verfassungswidrig und ordnete seine Reaktivierung an.<span class="credit">Falcão Alado, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_por_Henrique_Goldenstein_(01).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Südostasien (Indonesien und Philippinen)
 

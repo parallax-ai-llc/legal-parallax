@@ -4,7 +4,8 @@ name: "Unterlassene Anzeige von Straftaten: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Strafrecht", "Rechtsethik", "Öffentliche Sicherheit"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Misprision_of_felony"
 lastUpdated: "2026-03-11"
@@ -105,6 +106,11 @@ Der deutsche Ansatz zur unterlassenen Anzeige von Straftaten ist in seinem Fokus
 
 Nach Enthüllungen über weit verbreiteten institutionellen sexuellen Kindesmissbrauch in Deutschland erweiterte das Gesetz zur Bekämpfung sexualisierter Gewalt gegen Kinder vom Juni 2021 den § 138, um Straftaten des sexuellen Kindesmissbrauchs (§ 176 StGB) in die Liste der anzeigepflichtigen Straftaten aufzunehmen. Dies war eine bedeutende Ausweitung, da zuvor nur die schwersten Sexualdelikte die Anzeigepflicht auslösten.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Das Reichstagsgebäude in Berlin, Sitz des Bundestages" loading="lazy" />
+<figcaption>Das Reichstagsgebäude in Berlin, Sitz des Bundestages<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### § 139 -- Ausnahmen und Privilegien
 
 § 139 sieht wichtige Einschränkungen der Anzeigepflicht vor:
@@ -119,11 +125,21 @@ Nach Enthüllungen über weit verbreiteten institutionellen sexuellen Kindesmiss
 
 Deutschland stellt die bloße Nichtanzeige einer vergangenen Straftat nicht unter Strafe. § 138 gilt nur, wenn die Tat geplant ist oder ihre Begehung andauert und der Erfolg noch abgewendet werden kann. Dies spiegelt die deutsche Rechtstradition wider, die zwischen Verpflichtungen zur Gefahrenabwehr und Verpflichtungen zur Unterstützung der Strafverfolgung vergangener Ereignisse unterscheidet.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Der Bundesgerichtshof in Karlsruhe" loading="lazy" />
+<figcaption>Der Bundesgerichtshof in Karlsruhe<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## EMRK & EU
 
 ### Europäischer Gerichtshof für Menschenrechte
 
 Der EGMR hat Anzeigepflichten vorwiegend durch die Doktrin der positiven Verpflichtungen behandelt:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Z und andere gegen Vereinigtes Königreich (Beschwerde-Nr. 29392/95, 2001):** Das Gericht stellte einen Verstoß gegen Artikel 3 fest, als die britischen Sozialdienste Kinder trotz Kenntnis der Situation nicht vor schwerem Missbrauch und Vernachlässigung schützten. Das Gericht begründete, dass Staaten positive Verpflichtungen haben, angemessene Maßnahmen zu ergreifen, um unmenschliche Behandlung zu verhindern, von der sie wussten oder hätten wissen müssen.
 
@@ -132,6 +148,11 @@ Der EGMR hat Anzeigepflichten vorwiegend durch die Doktrin der positiven Verpfli
 ### EU-Hinweisgeberschutzrichtlinie 2019/1937
 
 Diese Richtlinie legt EU-weite Mindeststandards für den Schutz von Personen fest, die Verstöße gegen das Unionsrecht melden. Obwohl sie sich eher auf Unternehmens- und Regulierungsverstöße als auf klassische Straftaten konzentriert, spiegelt die Richtlinie die Anerkennung der EU wider, dass Meldepflichten von Schutz vor Vergeltung begleitet sein müssen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Der Plenarsaal des Europäischen Parlaments in Straßburg" loading="lazy" />
+<figcaption>Der Plenarsaal des Europäischen Parlaments in Straßburg<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### EU-Geldwäscherichtlinien
 

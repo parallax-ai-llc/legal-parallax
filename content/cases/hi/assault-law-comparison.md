@@ -4,7 +4,8 @@ name: "हमला और मारपीट: अंतर-न्यायि�
 date: "2024-06-20"
 nationality: "वैश्विक"
 occupation: ["कानूनी विश्लेषण", "आपराधिक कानून", "तुलनात्मक कानून"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG"
+imageCredit: "Adrian Grycuk, <a href=\"https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en\">CC BY-SA 3.0 pl</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Assault"
 lastUpdated: "2026-03-11"
@@ -20,6 +21,11 @@ Assault and battery — the unlawful application of force or the threat thereof 
 ### Legal Framework
 
 The Korean Criminal Act (hyeongbeop) addresses assault-related offenses in two distinct categories: crimes of violence (polkhaeng-ui joe) under Articles 260-262 and crimes of injury (sanghae-ui joe) under Articles 257-259.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="सियोल के सोचो-गु में स्थित कोरिया का सर्वोच्च न्यायालय।" loading="lazy" />
+<figcaption>सियोल के सोचो-गु में स्थित कोरिया का सर्वोच्च न्यायालय।<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Article 260 — Crime of Violence (Simple Assault):** A person who commits an act of violence against another shall be punished by imprisonment for not more than 2 years, a fine not exceeding 5 million won, detention, or a minor fine. Critically, this offense does not require physical contact — throwing an object near someone, approaching aggressively while waving fists, or spitting toward a person can all constitute violence under Korean law.
 
@@ -53,6 +59,11 @@ The Act on Special Cases Concerning the Punishment of Crimes of Domestic Violenc
 
 U.S. assault and battery law operates across federal, state, and local jurisdictions with significant variation. The common-law tradition distinguishes between assault (an intentional act placing another in reasonable apprehension of imminent harmful or offensive contact) and battery (the intentional infliction of harmful or offensive bodily contact). However, many modern state codes have merged these offenses.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="वाशिंगटन डी.सी. में अमेरिकी सर्वोच्च न्यायालय का भवन।" loading="lazy" />
+<figcaption>वाशिंगटन डी.सी. में अमेरिकी सर्वोच्च न्यायालय का भवन।<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Model Penal Code (Section 211.1):** The American Law Institute's Model Penal Code consolidates both crimes under "assault," defining simple assault as purposely, knowingly, or recklessly causing bodily injury, or negligently causing bodily injury with a deadly weapon. Simple assault is graded as a misdemeanor (or petty misdemeanor if arising from mutual combat). Aggravated assault — causing serious bodily injury or causing bodily injury with a deadly weapon — is graded as a felony of the second or third degree.
 
 **State Variations:**
@@ -84,6 +95,11 @@ Under 18 U.S.C. Section 111, assaulting a federal officer carries penalties of u
 The German Strafgesetzbuch (StGB) addresses assault under Chapter Seventeen, "Offences Against the Person," through a graduated system of bodily harm offenses (Koerperverletzungsdelikte):
 
 **Section 223 — Simple Bodily Harm (Koerperverletzung):** Whoever physically assaults another person or damages their health shall be punished by imprisonment for not more than 5 years or a fine. The attempt is punishable. Physical assault (koerperliche Misshandlung) is defined as any improper treatment that significantly impairs the victim's physical well-being or bodily integrity, and the impairment must exceed a trivial threshold.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="कार्ल्सरूहे में जर्मनी का सर्वोच्च दीवानी और फौजदारी न्यायालय, संघीय न्यायालय (BGH)।" loading="lazy" />
+<figcaption>कार्ल्सरूहे में जर्मनी का सर्वोच्च दीवानी और फौजदारी न्यायालय, संघीय न्यायालय (BGH)।<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Section 224 — Dangerous Bodily Harm (Gefaehrliche Koerperverletzung):** Imprisonment from 6 months to 10 years when bodily harm is caused:
 - By administering poison or other health-damaging substances
@@ -120,6 +136,11 @@ The German Strafgesetzbuch (StGB) addresses assault under Chapter Seventeen, "Of
 ### ECHR Article 3: Absolute Prohibition
 
 Article 3 of the European Convention on Human Rights provides: "No one shall be subjected to torture or to inhuman or degrading treatment or punishment." This prohibition is absolute and admits of no exceptions or derogations, even in times of war or public emergency (Article 15(2)).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="स्ट्रासबर्ग में यूरोपीय मानवाधिकार न्यायालय का मानवाधिकार भवन।" loading="lazy" />
+<figcaption>स्ट्रासबर्ग में यूरोपीय मानवाधिकार न्यायालय का मानवाधिकार भवन।<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 The European Court of Human Rights has developed a three-tier classification of prohibited treatment:
 

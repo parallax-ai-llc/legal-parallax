@@ -4,7 +4,8 @@ name: "트랜스젠더 권리: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["헌법", "인권법", "성별정체성법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Transgender_Pride_flag.svg/1280px-Transgender_Pride_flag.svg.png"
+imageCredit: "SVG file Dlloyd based on Monica Helms design, <a href=\"https://commons.wikimedia.org/wiki/File:Transgender_Pride_flag.svg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Transgender_rights"
 lastUpdated: "2026-03-11"
@@ -64,6 +65,11 @@ lastUpdated: "2026-03-11"
 
 가장 중요한 트랜스젠더 권리 판결에서, 대법원은 L.W. v. Skrmetti 사건에서 테네시주의 미성년자에 대한 사춘기 차단제 및 호르몬 금지법을 지지했다. 해당 법률이 트랜스젠더 지위 자체가 아닌 의료 절차를 규제하므로 강화된 심사를 적용하지 않는다고 판시하고, 합리적 기초 심사를 적용하여 해당 금지와 실험적 의료 절차로부터 미성년자를 보호하려는 주의 이익 간에 합리적 관련성이 있다고 판단했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 건물" loading="lazy" />
+<figcaption>L.W. v. Skrmetti(2025)에서 테네시주의 미성년자 성별 확정 치료 금지를 합헌으로 본 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 주 법률
 
 2021년 이후 트랜스젠더 권리에 영향을 미치는 주 법률 환경은 극적으로 변화했다:
@@ -98,6 +104,11 @@ lastUpdated: "2026-03-11"
 
 **선언 절차:** 법적 성별 및 이름 변경은 호적관청(Standesamt)에서의 선언을 통해 이루어진다. 법원 절차, 의학적 평가, 진단 또는 수술적 개입이 필요하지 않다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="베를린의 독일 연방의회 의사당(라이히스타크)" loading="lazy" />
+<figcaption>2024년 11월 1일 시행된 자기결정법(SBGG)을 통과시킨 독일 연방의회.<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **3개월 숙려 기간:** 신청자는 선언이 효력을 발생하기 최소 3개월 전에 의사를 등록해야 한다.
 
 **선택 가능한 성별:** 남성(männlich), 여성(weiblich), 다양(divers), 기재 없음(keine Angabe)의 성별 표기가 가능하다. 독일은 따라서 성별 표기에 대해 네 가지 선택지를 인정한다.
@@ -113,6 +124,11 @@ lastUpdated: "2026-03-11"
 ### ECHR 판례법
 
 **Goodwin v. United Kingdom (Application No. 28957/95, 대재판부, 2002):** 대재판부는 영국이 수술 후 트랜스젠더의 성별을 법적으로 인정하지 않은 것이 제8조 및 제12조를 위반했다고 판시하여, 국가가 법적 성별인정을 제공할 적극적 의무가 있음을 확립했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>Goodwin v. United Kingdom(2002)에서 법적 성별 인정을 요구한 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **A.P., Garçon and Nicot v. France (Application No. 79885/12, 2017):** 재판소는 프랑스가 법적 성별인정의 전제 조건으로 트랜스젠더에게 불임 시술 또는 불임을 야기할 가능성이 높은 의학적 치료를 받도록 요구한 것이 제8조를 위반했다고 판시했다. 이 판결은 유럽평의회 회원국 전체에서 수술 및 불임 요건을 사실상 금지하는 효력을 가졌다.
 

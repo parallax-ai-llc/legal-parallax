@@ -4,7 +4,8 @@ name: "鑑定人証言：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "証拠法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Kjetil Ree, <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Expert_witness"
 lastUpdated: "2026-03-16"
@@ -36,6 +37,11 @@ lastUpdated: "2026-03-16"
 ### 裁判所選任鑑定人（감정인）
 
 **民事訴訟法第333条〜第342条**が裁判所選任鑑定証拠の枠組みを定めている：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル・瑞草洞の韓国大法院庁舎。" loading="lazy" />
+<figcaption>ソウル・瑞草洞の韓国大法院庁舎。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - **第333条（選任）：** 裁判所は争点となる事実の認定に専門知識が必要な場合に鑑定人を選任する。裁判所が鑑定人を選定し、通常は裁判所が維持する有資格専門家の登録簿から選ぶ。
 - **第334条（資格）：** 必要な専門知識を有するすべての者が鑑定人として勤務できる。裁判所は専門職団体が維持する公式リストから選定するか、特定の個人を指定することができる。
@@ -145,6 +151,11 @@ Daubert枠組みは広範な訴訟を生み出してきた。裁判所は、鑑�
 
 **ZPO第402条〜第414条**が枠組みを定めている：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="連邦通常裁判所(BGH)が置かれるカールスルーエの大公世子宮殿。" loading="lazy" />
+<figcaption>連邦通常裁判所(BGH)が置かれるカールスルーエの大公世子宮殿。<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 - **第402条：** 証人に関する規定が、修正を加えて鑑定人に準用される。
 - **第404条（選任）：** 裁判所が鑑定人を選任し、通常は商工会議所（IHK）、専門家団体、および裁判所が維持する公式リスト（Sachverständigenlisten）から選ぶ。当事者は特定の鑑定人について合意することができ、裁判所はこれに拘束されないが一般的に尊重する。
 - **第404a条（鑑定人への指示）：** 裁判所が鑑定人の作業を指揮し、回答すべき質問事項と検査の範囲を特定する。裁判所は追加の指示を発し、中間報告を要求することができる。
@@ -200,6 +211,11 @@ BGHは、事実審裁判所が追加鑑定証拠のBeweisanträgeを不適切に
 
 ECHRは第6条の公正な裁判の保障を通じて鑑定証拠を扱っており、鑑定証拠に対して異議を申し立てる権利ならびに武器対等の原則および対審手続の原則に焦点を当てている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の大法廷。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の大法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Mantovanelli v. France、申立番号21497/93、1997年3月18日判決：** 裁判所は、裁判所選任鑑定人の報告書が裁判所の判断に支配的な影響を及ぼす可能性がある場合、当事者は鑑定人の調査に参加し、鑑定人の報告書にコメントし、鑑定人の結論に効果的に異議を申し立てる機会を有しなければならないと判示した。これらの機会を提供しないことは第6条第1項に違反する。
 
 **Sara Lind Eggertsdottir v. Iceland、申立番号31930/04、2007年7月5日判決：** 裁判所は、裁判所選任鑑定機関が申立人が訴訟している相手方と制度的つながりを有していた場合に第6条第1項の違反を認定し、鑑定人の独立性と公平性に関する懸念を提起した。
@@ -211,6 +227,11 @@ ECHRは第6条の公正な裁判の保障を通じて鑑定証拠を扱ってお
 ### EU統一特許裁判所
 
 統一特許裁判所協定（UPCA）および統一特許裁判所手続規則は鑑定証拠に関する特定の規定を含む：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Europe_Unified_Patent_Court_laea_location_map_%28configurable%29.svg/1280px-Europe_Unified_Patent_Court_laea_location_map_%28configurable%29.svg.png" alt="欧州統一特許裁判所の所在地と部の地図。" loading="lazy" />
+<figcaption>欧州統一特許裁判所の所在地と部の地図。<span class="credit">L.tak, <a href="https://commons.wikimedia.org/wiki/File:Europe_Unified_Patent_Court_laea_location_map_(configurable).svg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **第185条（裁判所鑑定人）：** 裁判所は特定の技術的問題について報告書を提供する鑑定人を選任することができる。当事者は鑑定人の職務範囲および資格についてコメントすることができる。
 - **第181条〜第184条（当事者鑑定人）：** 当事者は鑑定意見を提出することができる。裁判所は当事者鑑定人に質問のために出頭を命じることができる。

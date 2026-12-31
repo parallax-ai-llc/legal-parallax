@@ -4,7 +4,8 @@ name: "財産所有権：グローバル・サウス法的比較"
 date: "2026-03-17"
 nationality: "グローバル・サウス"
 occupation: ["法的分析", "比較法", "財産法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Rocinha_rio_de_janeiro_panorama_2010.jpg/1280px-Rocinha_rio_de_janeiro_panorama_2010.jpg"
+imageCredit: "chensiyuan, <a href=\"https://commons.wikimedia.org/wiki/File:Rocinha_rio_de_janeiro_panorama_2010.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Property_law"
 lastUpdated: "2026-03-17"
@@ -98,6 +99,11 @@ lastUpdated: "2026-03-17"
 ### ナイジェリア：土地使用法に基づく占有権
 
 土地使用法は、自由保有権、賃借権、慣習的所有権といった従来のすべての土地保有形態を占有権に転換した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/5th_Avenue_Road%2C_Egbeda%2C_Lagos.jpg/1280px-5th_Avenue_Road%2C_Egbeda%2C_Lagos.jpg" alt="ラゴス・エグベダの街路。ナイジェリアの土地は法定占有権によって保有される。" loading="lazy" />
+<figcaption>ラゴス・エグベダの街路。ナイジェリアの土地は法定占有権によって保有される。<span class="credit">Fachab, <a href="https://commons.wikimedia.org/wiki/File:5th_Avenue_Road,_Egbeda,_Lagos.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **法定占有権（都市部の土地）：** 知事により都市部の土地に対して付与される。保有者は賃借権に類似する権利を取得するが、（a）当該権利は知事の同意がなければ譲渡できず（第22条）、（b）知事は公益または条件違反を理由にこれを取り消すことができ（第28条）、（c）取消時の補償は改良部分のみに及び土地自体には及ばない。
 

@@ -4,7 +4,8 @@ name: "環境犯罪：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "環境法", "規制犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg/1280px-Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Environmental_crime"
 lastUpdated: "2026-03-11"
@@ -135,6 +136,11 @@ lastUpdated: "2026-03-11"
 
 EUは2024年4月11日に**環境の刑事法による保護に関する指令2024/1203**を採択し、2008年の環境犯罪指令（Directive 2008/99/EC）を置き換えた。新指令は2024年5月20日に発効し、全EU加盟国に対する国内法化期限は2026年5月21日である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="ブリュッセルの欧州委員会本部ベルレモン・ビル。" loading="lazy" />
+<figcaption>ブリュッセルの欧州委員会本部ベルレモン・ビル。<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 #### 拡大された犯罪類型
 
 指令は犯罪類型のリストを9から20に倍増させており、以下を含む：
@@ -185,6 +191,11 @@ EUは2024年4月11日に**環境の刑事法による保護に関する指令202
 ### ECHRの環境判例
 
 欧州人権条約は健全な環境に対する明示的な権利を含んでいないが、欧州人権裁判所（ECtHR）は既存の条約上の権利の解釈を通じて実質的な環境判例法を発展させてきた：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれるストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれるストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **第2条（生命に対する権利）：** 産業汚染や自然災害を含む環境上の危険から生命を保護する積極的義務を国に課す。
 - **第8条（私生活および家族生活の尊重を受ける権利）：** 深刻な健康リスクの証明がなくとも、住居、私生活および身体的幸福に影響を及ぼす重大な環境汚染から個人を保護。

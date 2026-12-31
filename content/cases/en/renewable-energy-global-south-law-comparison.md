@@ -4,7 +4,8 @@ name: "Renewable Energy Transition: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Energy Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Wind_power_plants_in_Xinjiang%2C_China.jpg/1280px-Wind_power_plants_in_Xinjiang%2C_China.jpg"
+imageCredit: "林 慕尧 / Chris Lim from East Coast (东海岸), Singapore (新加坡), <a href=\"https://commons.wikimedia.org/wiki/File:Wind_power_plants_in_Xinjiang,_China.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Renewable_energy_in_developing_countries"
 lastUpdated: "2026-03-17"
@@ -49,6 +50,11 @@ Provincial RE consumption quotas (可再生能源消纳责任权重), managed by
 - **World's Largest Renewable Energy Project:** The Kubuqi Desert Phase I wind-solar-hydrogen project in Inner Mongolia (16 GW, approved 2023) exemplifies the desert base strategy.
 - **EV-Solar Integration:** Government policies promoting vehicle-to-grid (V2G) integration and distributed solar on EV charging infrastructure, supported by the 2023 "Opinions on Further Strengthening New Energy Vehicle and Charging Infrastructure Construction."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Panda_Solar_Station_SkySat.jpg/1280px-Panda_Solar_Station_SkySat.jpg" alt="A panda-shaped solar station in China, seen by satellite." loading="lazy" />
+<figcaption>A panda-shaped solar station in China, seen by satellite.<span class="credit">Planet Labs, <a href="https://commons.wikimedia.org/wiki/File:Panda_Solar_Station_SkySat.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## India (भारत)
 
 ### Legal Framework
@@ -88,6 +94,11 @@ South Africa's energy transition is dominated by the crisis of Eskom, the state-
 - **Electricity Regulation Amendment Act (2024):** Amended the Electricity Regulation Act to raise the licensing exemption threshold for embedded generation from 1 MW to 100 MW, allowing commercial and industrial consumers to install large-scale solar without NERSA (National Energy Regulator of South Africa) licensing, and to establish a competitive electricity market operator.
 - **Just Energy Transition Partnership (JETP, 2021):** A USD 8.5 billion financing package from France, Germany, UK, US, and EU to support South Africa's transition from coal, announced at COP26. The JETP Investment Plan covers RE deployment, green hydrogen, EV manufacturing, and coal community transition.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Jeffreys_Bay_Windfarm-001.JPG/1280px-Jeffreys_Bay_Windfarm-001.JPG" alt="The Jeffreys Bay wind farm, procured under South Africa's REIPPPP." loading="lazy" />
+<figcaption>The Jeffreys Bay wind farm, procured under South Africa's REIPPPP.<span class="credit">NJR ZA, <a href="https://commons.wikimedia.org/wiki/File:Jeffreys_Bay_Windfarm-001.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 #### Key Challenges
 
 Eskom's financial and operational crisis (total debt of approximately ZAR 400 billion; 335 days of load-shedding in 2023) has been the primary driver of private RE adoption, as businesses and households install rooftop solar to mitigate blackouts. The unbundling of Eskom into three entities (generation, transmission, distribution) under the Electricity Regulation Amendment Act is intended to enable a competitive electricity market.
@@ -116,6 +127,11 @@ Latin America is the world's most renewable electricity region (over 60% of gene
 - **Mexico -- Energy Transition Law (Ley de Transición Energética, LTE, 2015):** Established Clean Energy Certificates (CELs) and a 35% clean energy target by 2024. The LTE was undermined by the López Obrador administration (2018-2024), which prioritized CFE (the state utility) and suspended clean energy auctions, leading to constitutional challenges.
 - **Mexico -- 2021 Electricity Industry Law Reform:** AMLO's reform prioritized CFE dispatch over private RE generators, violating existing PPAs and the LTE. The Supreme Court of Justice of the Nation (SCJN) struck down several provisions as unconstitutional in 2022, but the conflict between the executive and judiciary over energy policy persisted until the 2024 constitutional energy reform.
 - **Colombia -- Law 1715/2014:** Established the legal framework for non-conventional renewable energy sources (FNCER), providing tax incentives (50% income tax deduction for RE investments), VAT exemptions, accelerated depreciation, and customs duty exemptions. The law has driven a boom in solar and wind project development, particularly in La Guajira (wind) and the Caribbean coast (solar).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/81/Cachoeira_de_Paulo_Afonso.jpg" alt="Paulo Afonso falls on the São Francisco River, site of major Brazilian hydropower." loading="lazy" />
+<figcaption>Paulo Afonso falls on the São Francisco River, site of major Brazilian hydropower.<span class="credit">Maria Hsu, <a href="https://commons.wikimedia.org/wiki/File:Cachoeira_de_Paulo_Afonso.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### Notable Developments
 
@@ -146,6 +162,11 @@ Indonesia's energy governance is dominated by PLN (Perusahaan Listrik Negara), t
 - **Philippines -- Green Energy Auction Program Round 1 (2022):** The DOE auctioned 2,000 MW of RE capacity (solar, wind, biomass, run-of-river hydro), with solar winning the majority at record-low FIT-equivalent prices of PHP 3.3718/kWh (approximately USD 0.06/kWh). Round 2 (2023) auctioned an additional 3,500 MW.
 - **Indonesia -- First Utility-Scale Floating Solar:** The Cirata Floating Solar project (145 MW) in West Java, developed by Masdar (UAE) and PLN NP, became Southeast Asia's largest floating solar plant upon commissioning in 2023.
 - **Philippines -- RE Share:** RE reached approximately 22% of the Philippines' electricity generation mix by 2024, below the 35% target for 2030, driven by geothermal (10.7%), hydro (8.2%), solar (2.4%), and wind (1.2%).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f4/COLLECTIE_TROPENMUSEUM_Bij_de_exploitatie_van_de_energiebronnen_van_de_vulkaan_Kawah_Kamodjang_stijgt_de_uit_waterdamp_betaande_gaskolom_boven_de_boonkruinen_uit_Oost-Java_TMnr_10004505.jpg" alt="Early geothermal exploration at Kamojang volcano, Java." loading="lazy" />
+<figcaption>Early geothermal exploration at Kamojang volcano, Java.<span class="credit">Lux Fotostudio / Tropenmuseum, <a href="https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Bij_de_exploitatie_van_de_energiebronnen_van_de_vulkaan_Kawah_Kamodjang_stijgt_de_uit_waterdamp_betaande_gaskolom_boven_de_boonkruinen_uit_Oost-Java_TMnr_10004505.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

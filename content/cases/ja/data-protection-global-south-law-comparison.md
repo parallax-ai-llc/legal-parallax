@@ -4,7 +4,8 @@ name: "データ保護およびプライバシー法：グローバルサウス�
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "テクノロジー法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Aadhaar_enrollment_drive-10.jpg/1280px-Aadhaar_enrollment_drive-10.jpg"
+imageCredit: "Ravishyam Bangalore, <a href=\"https://commons.wikimedia.org/wiki/File:Aadhaar_enrollment_drive-10.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Information_privacy_law"
 lastUpdated: "2026-03-17"
@@ -82,6 +83,11 @@ DPDPAはGDPRおよび以前のインドの提案と比較して省略されて�
 - **WhatsAppプライバシーポリシー異議（2021年）：** デリー高等裁判所およびインド競争委員会（CCI）の双方が、Metaとのデータ共有を義務付けるWhatsAppの2021年プライバシーポリシー更新を精査した。CCIはプライバシーポリシーに関連する反競争的行為に対しWhatsAppに2億1,300万ルピーの制裁金を課した。
 - **Pegasusスパイウェア調査（2021-2022年）：** 最高裁は、ジャーナリスト、政治家、および活動家に対するPegasusスパイウェアの使用疑惑を調査するための技術委員会を設置し、監視権限とPuttaswamyで確立されたプライバシー権との間の緊張を浮き彫りにした。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="プッタスワミ判決（2017年）でプライバシーを基本権と認めたインド最高裁判所" loading="lazy" />
+<figcaption>プッタスワミ判決（2017年）でプライバシーを基本権と認めたインド最高裁判所<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## アフリカ（ナイジェリアおよび南アフリカ）
 
 ### 南アフリカ
@@ -100,6 +106,11 @@ DPDPAはGDPRおよび以前のインドの提案と比較して省略されて�
 - **法務・憲法整備省データ侵害（2021年）：** 遺産管理局システム（遺言、遺産、信託）におけるランサムウェア攻撃が個人情報を侵害した。情報規制官はPOPIA執行権限の最初の主要な行使として執行通知を発出した。
 - **TransUnion Africaデータ侵害（2022年）：** 情報規制官はN4ughtySec グループによるサイバー攻撃に続く5,400万件のレコードに影響するデータ侵害を調査した。規制官はTransUnionに対し、影響を受けたすべてのデータ主体に通知し、強化されたセキュリティ措置を実施することを要求する執行通知を発出した。
 - **情報規制官対内務省（2023年）：** 情報規制官はスマートIDカードシステムにおける生体データの処理に関するPOPIA不遵守について内務省に対し執行措置を講じた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="ヨハネスブルグ「憲法の丘」にある南アフリカ憲法裁判所" loading="lazy" />
+<figcaption>ヨハネスブルグ「憲法の丘」にある南アフリカ憲法裁判所<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### ナイジェリア
 

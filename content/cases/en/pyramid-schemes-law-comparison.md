@@ -4,7 +4,8 @@ name: "Pyramid Schemes: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Consumer Protection Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Ponzi1920.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Ponzi1920.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pyramid_scheme"
 lastUpdated: "2026-03-16"
@@ -115,6 +116,11 @@ These "Amway safeguards" became the de facto standard for MLM compliance, though
 
 **FTC v. Herbalife International of America, Inc. (Case No. 2:16-cv-05217, C.D. Cal., 2016):** The FTC settled its investigation of Herbalife -- one of the world's largest MLM companies -- for $200 million and a comprehensive business restructure. While the FTC did not formally designate Herbalife a pyramid scheme, the consent order required Herbalife to restructure its compensation plan to ensure rewards are based on retail sales rather than recruitment, and to track and verify retail sales to non-participant consumers.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/78/FTC_headquarters.jpg" alt="The Federal Trade Commission headquarters in Washington, D.C." loading="lazy" />
+<figcaption>The Federal Trade Commission headquarters in Washington, D.C.<span class="credit">Postdlf, <a href="https://commons.wikimedia.org/wiki/File:FTC_headquarters.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **FTC v. Vemma Nutrition Company (Case No. 2:15-cv-01578, D. Ariz., 2015):** The court found that Vemma was an illegal pyramid scheme where 73% of participants earned less than they paid, new recruit purchases constituted the majority of revenue, and participant income was primarily linked to recruitment volume rather than retail sales. The court ordered disgorgement of $238 million.
 
 **FTC v. AdvoCare International (2019):** AdvoCare agreed to pay $150 million and convert from MLM to single-level direct selling after the FTC alleged it operated as a pyramid scheme where 72% of distributors made no income.
@@ -171,6 +177,11 @@ Large-scale pyramid and Ponzi schemes are additionally (or alternatively) prosec
 
 **European Kings Club (1994):** One of Germany's largest pyramid schemes, collecting an estimated DM 1 billion (approximately EUR 500 million) from investors in Germany, Austria, and Switzerland. Founders Damara Bertges and Hans Guenter Spachtholz were convicted of fraud and sentenced to imprisonment. The case led to enhanced cross-border enforcement cooperation within the EU.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe.<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **S&K Group (2013):** Frankfurt-based real estate investment fraud collecting approximately EUR 240 million from 11,000 investors. Prosecuted as aggravated fraud (Section 263(3) StGB); founders sentenced to eight and a half years imprisonment. The Federal Court of Justice (BGH) upheld the conviction in **BGH 1 StR 508/16 (2018)**, confirming that Ponzi-structured investment schemes constitute criminal fraud.
 
 **OneCoin (2017-2023):** The cryptocurrency Ponzi scheme OneCoin, founded by Ruja Ignatova (the "Cryptoqueen"), had significant German operations. German prosecutors in Bielefeld convicted multiple OneCoin promoters under Section 263 StGB and Section 16(2) UWG. Total estimated global losses exceeded $4 billion.
@@ -196,6 +207,11 @@ Where pyramid or Ponzi schemes involve the acceptance of funds constituting bank
 ### European Convention on Human Rights
 
 The ECHR is primarily engaged in pyramid scheme contexts through the protection of property rights and the right to a fair trial:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 1 of Protocol No. 1 (Protection of Property):**
 States have a positive obligation to maintain a regulatory and enforcement framework that protects citizens' property from fraudulent schemes. In **Zolotas v. Greece (No. 2) (Application No. 66610/09, June 29, 2013)**, the Court recognized that the state's failure to adequately regulate financial institutions may engage property protection obligations.

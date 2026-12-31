@@ -4,7 +4,8 @@ name: "冒涜罪と宗教的侮辱：法域横断比較"
 date: "2025-02-25"
 nationality: "グローバル"
 occupation: ["法的分析", "刑法", "比較法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a5/AbnerKneeland_NYHistoricalSociety.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "Unknown artist, <a href=\"https://commons.wikimedia.org/wiki/File:AbnerKneeland_NYHistoricalSociety.png\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Blasphemy_law"
 lastUpdated: "2026-03-11"
@@ -95,6 +96,11 @@ lastUpdated: "2026-03-11"
 
 **The People v. Ruggles, 8 Johns. 290 (N.Y. 1811)：** 最も初期の米国の冒涜罪訴追の一つであり、被告は「イエス・キリストは私生児であり、その母は娼婦に違いない」と発言したとして有罪判決を受けた。ケント首席判事は、キリスト教がコモンローの一部であるとの理由で有罪判決を支持した。本判決は現在、現代の修正第1条の法理によって覆されたものと普遍的に認められている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の米国連邦最高裁判所" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。本稿で扱う憲法上の限界はその判決で示されてきた。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Commonwealth v. Kneeland, 37 Mass. 206 (1838)：** マサチューセッツ州最高裁は、ユニバーサリストの牧師から転じた自由思想家であるアブナー・ニーランドに対し、神の存在を否定する書簡を公表したことについて冒涜罪の有罪判決を支持した。これは米国における最後に成功した冒涜罪訴追の一つであり、冒涜罪法が歴史的に宗教的異論を抑圧するためにいかに使用されてきたかの例として広く引用されている。
 
 **Burstyn v. Wilson (1952)：** 米国における冒涜罪訴追を事実上終了させた画期的判決であり、宗教的検閲は憲法上の統治において居場所がないことを確立した。
@@ -118,6 +124,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツは刑法典に冒涜罪規定を維持しており、StGB第166条「Beschimpfung von Bekenntnissen, Religionsgesellschaften und Weltanschauungsvereinigungen」（信仰告白、宗教団体および世界観団体の侮辱）と題されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg" alt="カールスルーエのドイツ連邦憲法裁判所" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所。法律が基本法に適合するかを審査する。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **StGB第166条：**
 
@@ -176,6 +187,11 @@ StGB第166条と第130条の相互関係は特に重要である：反宗教的�
 ### 主要な判例
 
 **Otto-Preminger-Institut v. Austria, App. No. 13470/87 (1994)：** 裁判所は、神、イエス、および聖母マリアを挑発的なシナリオで描く風刺映画のオーストリアによる押収を支持した。裁判所は、各国は第9条に基づく権利の平和的享受を確保する義務を有し、宗教的感情に対して不必要に侵害的な表現は制限し得ると判示した。本件は冒涜罪規制に対する「評価の余地」アプローチを確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の大法廷。本稿で引用する条約判例はここで言い渡された。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Wingrove v. United Kingdom, App. No. 17419/90 (1996)：** 裁判所は、アビラの聖テレサの恍惚的幻視を露骨な性的態様で描くビデオに対する英国の等級認定証明書の拒否を支持した。裁判所は、道徳または宗教の領域において個人の内密な確信を害する可能性のある事項に関する広い評価の余地を再確認した。
 

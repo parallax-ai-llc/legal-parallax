@@ -4,7 +4,8 @@ name: "음악 라이선싱: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["엔터테인먼트법", "지적재산권", "저작권법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Berlin-_GEMA_17.8.2011.JPG/1280px-Berlin-_GEMA_17.8.2011.JPG"
+imageCredit: "Jivee Blau, <a href=\"https://commons.wikimedia.org/wiki/File:Berlin-_GEMA_17.8.2011.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Music_licensing"
 lastUpdated: "2026-03-11"
@@ -120,6 +121,11 @@ EU 음악 라이선싱의 가장 중요한 최근 개혁:
 
 **제17조 (온라인 콘텐츠 공유 서비스 제공자):** 대량의 이용자 업로드 저작권 보호 저작물을 저장하고 공중에 접근을 제공하는 플랫폼은 공중에 대한 전달 행위를 수행하는 것이며 권리자로부터 허가를 받아야 한다고 규정한다. 이 규정은 플랫폼이 의존하던 호스팅 세이프하버를 뒤집고 YouTube와 같은 플랫폼에서 음악 및 기타 저작권 보호 콘텐츠에 대한 새로운 라이선싱 의무를 창설하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부(베를레몽 빌딩)" loading="lazy" />
+<figcaption>브뤼셀의 유럽연합 집행위원회 본부(베를레몽 빌딩)<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **제18조 (공정 보상):** 저작자와 실연자는 저작물의 이용에 대해 적절하고 비례적인 보상을 받을 권리가 있으며, 회원국은 계약 메커니즘이 이 목표를 달성하도록 보장해야 한다.
 
 **제19조 (투명성):** 저작자와 실연자는 계약 상대방으로부터 저작물의 이용 및 지급되어야 할 보수에 관한 정기적이고 포괄적인 정보를 받을 권리를 가진다.
@@ -137,6 +143,11 @@ EU 음악 라이선싱의 가장 중요한 최근 개혁:
 ### ECHR 판례법
 
 **Ashby Donald and Others v. France (사건번호 36769/08, 2013):** 법원은 저작권 집행이 제10조에 따른 표현의 자유에 대한 간섭에 해당함을 인정하여 비례성 평가를 요구하였다. 법원은 패션 사진작가에 대한 프랑스 법원의 저작권 침해 판결을 유지하면서 간섭이 비례적이라고 결론지었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Peter_Sunde_during_TPB_trial.jpg/1280px-Peter_Sunde_during_TPB_trial.jpg" alt="Neij and Sunde Kolmisoppi v. Sweden 사건의 신청인인 파이럿 베이의 페테르 순데" loading="lazy" />
+<figcaption>Neij and Sunde Kolmisoppi v. Sweden 사건의 신청인인 파이럿 베이의 페테르 순데<span class="credit">xm7, <a href="https://commons.wikimedia.org/wiki/File:Peter_Sunde_during_TPB_trial.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Neij and Sunde Kolmisoppi v. Sweden (사건번호 40397/12, 2013, 허용결정):** 법원은 Pirate Bay 설립자들이 저작권 침해 방조에 대한 형사 유죄판결에 이의를 제기한 신청을 허용 불가로 선언하면서, 저작권 보호가 제10조 제2항에 따른 타인의 권리 보호라는 정당한 목적에 봉사한다고 판시하였다.
 

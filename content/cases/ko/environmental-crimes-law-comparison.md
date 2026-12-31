@@ -4,7 +4,8 @@ name: "환경범죄: 다국적 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "환경법", "규제범죄"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg/1280px-Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Environmental_crime"
 lastUpdated: "2026-03-11"
@@ -135,6 +136,11 @@ lastUpdated: "2026-03-11"
 
 유럽연합은 2024년 4월 11일 2008년 환경범죄 지침(지침 2008/99/EC)을 대체하는 **형사법을 통한 환경 보호에 관한 지침 2024/1203**을 채택하였다. 새 지침은 2024년 5월 20일 발효되었으며, 모든 EU 회원국의 전환 기한은 2026년 5월 21일이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩." loading="lazy" />
+<figcaption>브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 #### 범죄 목록 확대
 
 지침은 범죄 목록을 9개에서 20개로 두 배 확대하며, 다음을 포함한다:
@@ -185,6 +191,11 @@ lastUpdated: "2026-03-11"
 ### ECHR 환경 법리
 
 유럽인권협약에는 건강한 환경에 대한 명시적 권리가 포함되어 있지 않지만, 유럽인권재판소(ECtHR)는 기존 협약 권리의 해석을 통해 상당한 환경 판례를 발전시켰다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권 빌딩." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권 빌딩.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **제2조(생명권):** 산업 오염과 자연재해를 포함한 환경적 위험으로부터 생명을 보호할 국가의 적극적 의무를 부과한다.
 - **제8조(사생활 및 가정생활에 대한 존중의 권리):** 중대한 건강 위험을 입증하지 않더라도 가정, 사생활 및 신체적 안녕에 영향을 미치는 심각한 환경오염으로부터 개인을 보호한다.

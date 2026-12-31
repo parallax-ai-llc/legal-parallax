@@ -4,7 +4,8 @@ name: "Resisting Arrest: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Police Law", "Civil Liberties"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Kontrolle_der_Bundespolizei.JPG/1280px-Kontrolle_der_Bundespolizei.JPG"
+imageCredit: "Alexander Blecher, blecher.info, all 452 pictures, overview, <a href=\"https://commons.wikimedia.org/wiki/File:Kontrolle_der_Bundespolizei.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Resisting_arrest"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ Resisting arrest -- the act of opposing, obstructing, or impeding a law enforcem
 ### Legal Framework
 
 Article 136 of the Criminal Act (공무집행방해죄) is the primary provision: "A person who assaults or intimidates a public official in the execution of official duties shall be punished by imprisonment for not more than five years or by a fine not exceeding ten million won."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Korean_National_Police_Agency_Building02.jpg/1280px-Korean_National_Police_Agency_Building02.jpg" alt="Headquarters of the Korean National Police Agency in Seoul." loading="lazy" />
+<figcaption>Headquarters of the Korean National Police Agency in Seoul.<span class="credit">Gohsuke Takama, <a href="https://commons.wikimedia.org/wiki/File:Korean_National_Police_Agency_Building02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### Penalty Structure
 
@@ -117,6 +123,11 @@ The 2017 reform was prompted by increasing reports of assaults on police officer
 
 The Federal Constitutional Court has addressed Section 113 in the context of assembly rights. In its jurisprudence on the Brokdorf demonstration case (BVerfGE 69, 315), the court emphasized that the application of Section 113 in the context of political demonstrations must be tempered by the fundamental right of assembly. Police operations to disperse demonstrations must themselves be lawful; if they are not, resistance to such operations is protected by Section 113(3).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="The Federal Constitutional Court in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Constitutional Court in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### European Court of Human Rights
@@ -124,6 +135,11 @@ The Federal Constitutional Court has addressed Section 113 in the context of ass
 The ECHR has addressed resisting arrest through multiple Convention provisions:
 
 **Article 3 -- Prohibition of Inhuman Treatment During Arrest:**
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Rehbock v. Slovenia (Application No. 29462/95, 2000):** The Court found a violation of Article 3 where police officers inflicted severe injuries on a suspect during arrest. The Court established that even where a person is suspected of a serious offense and is resisting arrest, the use of force must be proportionate and must not exceed what is strictly necessary.
 

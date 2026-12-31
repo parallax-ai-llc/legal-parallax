@@ -4,7 +4,8 @@ name: "クラウドファンディング規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["銀行法", "証券法", "金融規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG"
+imageCredit: "AgnosticPreachersKid, <a href=\"https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Crowdfunding"
 lastUpdated: "2026-03-11"
@@ -111,6 +112,11 @@ lastUpdated: "2026-03-11"
 
 ドイツのクラウドファンディング規制は国内枠組みからEUの統一的制度への重要な移行を経てきた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg" alt="ボンの連邦金融監督庁（BaFin）の建物" loading="lazy" />
+<figcaption>ECSPRの移行期間が2023年11月10日に終了して以降、BaFinはEUの枠組みに基づきドイツのクラウドファンディング・サービス提供者を認可している。<span class="credit">Thomas Wolf ( Der Wolf im Wald ), <a href="https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **ECSPR以前の枠組み（2015-2023年）：** 2015年の小口投資家保護法（Kleinanlegerschutzgesetz）が資産投資法（VermAnlG、Vermögensanlagengesetz）を改正し、クラウドファンディングのための特定の枠組みを創設した。主な規定は以下を含んでいた：
 - EUR600万以下の募集に対する目論見書免除（VermAnlG第2a条）
 - 1募集あたりEUR10,000の個人投資上限
@@ -144,6 +150,11 @@ lastUpdated: "2026-03-11"
 ### 欧州クラウドファンディングサービスプロバイダー規則（ECSPR）
 
 2020年10月7日の欧州議会および理事会の規則(EU) 2020/1503は、EU全域でクラウドファンディングサービスプロバイダーに対する統一的枠組みを確立している：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="ストラスブールの欧州議会本会議場" loading="lazy" />
+<figcaption>欧州議会と理事会は2020年10月7日、ECSPR（規則(EU) 2020/1503）を採択した。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **対象範囲：** ECSPRは融資型クラウドファンディング（P2Pレンディング）および投資型クラウドファンディング（株式および債券）を対象としている。報酬型および寄付型クラウドファンディングはその対象範囲外にとどまる。
 

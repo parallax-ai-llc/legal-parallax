@@ -4,7 +4,8 @@ name: "Water Pollution: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Environmental Law", "Public Health", "Water Resource Management"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Blue_Plains_Advanced_Wastewater_Treatment_Plant_aerial_view%2C_2025.jpg/1280px-Blue_Plains_Advanced_Wastewater_Treatment_Plant_aerial_view%2C_2025.jpg"
+imageCredit: "Sdkb, <a href=\"https://commons.wikimedia.org/wiki/File:Blue_Plains_Advanced_Wastewater_Treatment_Plant_aerial_view,_2025.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Water_pollution"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ The polluter-pays principle is implemented through the effluent charge system (�
 
 The Four Major Rivers Restoration Project (4대강 살리기 사업), completed in 2012, involved the construction of 16 weirs and extensive dredging at a cost of approximately 22 trillion KRW. The project was highly controversial, criticized for disrupting aquatic ecosystems and causing algal blooms. Several weirs have been opened or demolished since 2017 as part of reassessment efforts.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/%EB%8B%AC%EC%84%B1%EB%B3%B4.jpg/1280px-%EB%8B%AC%EC%84%B1%EB%B3%B4.jpg" alt="Dalseong Weir on the Nakdong River" loading="lazy" />
+<figcaption>Dalseong Weir on the Nakdong River, one of the weirs built under the Four Major Rivers Restoration Project completed in 2012.<span class="credit">Sanggok0225, <a href="https://commons.wikimedia.org/wiki/File:%EB%8B%AC%EC%84%B1%EB%B3%B4.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Legal Framework
@@ -70,6 +76,11 @@ The NPDES permit program prohibits the "discharge of any pollutant" from a "poin
 ### Sackett v. EPA, 598 U.S. 651 (2023)
 
 The Supreme Court significantly narrowed the CWA's jurisdictional scope, holding that "waters of the United States" includes only those wetlands with a "continuous surface connection" to traditional navigable waters, such that there is "no clear demarcation between waters and wetlands." This decision rejected the "significant nexus" test previously used by the EPA and substantially reduced federal regulatory authority over isolated wetlands and intermittent waterways.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="United States Supreme Court Building" loading="lazy" />
+<figcaption>The U.S. Supreme Court, which narrowed Clean Water Act jurisdiction over wetlands in Sackett v. EPA (2023).<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Nonpoint Source Pollution
 
@@ -139,11 +150,21 @@ The UWWTD requires collection and treatment of urban waste water:
 
 A revised UWWTD was adopted in 2024, extending treatment requirements, introducing energy neutrality targets for treatment plants, and establishing extended producer responsibility for pharmaceutical and cosmetic micropollutants.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Daugavgr%C4%ABva_wastewater_treatment_plant%2C_2022.jpg/1280px-Daugavgr%C4%ABva_wastewater_treatment_plant%2C_2022.jpg" alt="Daugavgrīva wastewater treatment plant in Riga" loading="lazy" />
+<figcaption>The Daugavgrīva wastewater treatment plant in Riga, Latvia. The Urban Waste Water Treatment Directive requires EU cities to collect and treat municipal wastewater.<span class="credit">Mosbatho, <a href="https://commons.wikimedia.org/wiki/File:Daugavgr%C4%ABva_wastewater_treatment_plant,_2022.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### ECHR Environmental Rights
 
 **Budayeva and Others v. Russia (Application No. 15339/02, 2008):** The Court found violations of Articles 2 (right to life) and 13 relating to the state's failure to protect residents from a mudslide that contaminated water supplies, establishing positive obligations for environmental disaster prevention.
 
 **Tatar v. Romania (Application No. 67021/01, 2009):** Concerning the Baia Mare cyanide spill (2000), the Court found a violation of Article 8 (private life) due to the state's failure to regulate mining activities that led to severe water contamination.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights building in Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg, which has read environmental protection into the right to private life under Article 8.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

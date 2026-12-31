@@ -4,7 +4,8 @@ name: "Predatory Lending: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Consumer Protection", "Financial Regulation", "Banking Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/CFPB_Consumer_Financial_Protection_Bureau_entrance_Washington_DC_2025-02-10_11-14-45.jpg/1280px-CFPB_Consumer_Financial_Protection_Bureau_entrance_Washington_DC_2025-02-10_11-14-45.jpg"
+imageCredit: "G. Edward Johnson, <a href=\"https://commons.wikimedia.org/wiki/File:CFPB_Consumer_Financial_Protection_Bureau_entrance_Washington_DC_2025-02-10_11-14-45.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Predatory_lending"
 lastUpdated: "2026-03-11"
@@ -124,6 +125,11 @@ The ability of nationally chartered banks to "export" the interest rates of thei
 
 Germany's approach to predatory lending relies on a combination of civil law doctrines, consumer protection statutes, and banking supervision.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe.<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **BGB Section 138(2) -- Wucher (Usury):**
 "A legal transaction is void in which a person, by exploiting the predicament, inexperience, lack of judgment or considerable weakness of will of another, causes himself or a third party, in exchange for an act of performance, to be promised or granted pecuniary advantages which are clearly disproportionate to the performance."
 
@@ -143,6 +149,11 @@ The BGB's consumer credit provisions, implementing EU directives, provide:
 ### BaFin Supervision
 
 The Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin) supervises all credit institutions and financial services providers. Non-bank lenders require authorization under the Kreditwesengesetz (KWG) if they engage in banking business (accepting deposits or granting loans). This contrasts with the lighter registration requirements in some other jurisdictions and significantly limits the scope of unregulated lending.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg" alt="The Federal Financial Supervisory Authority (BaFin) in Germany." loading="lazy" />
+<figcaption>The Federal Financial Supervisory Authority (BaFin) in Germany.<span class="credit">Thomas Wolf, <a href="https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### Market Structure and Predatory Lending Risk
 
@@ -193,6 +204,11 @@ The EBA's Guidelines on Loan Origination and Monitoring (EBA/GL/2020/06) establi
 ### ECHR Jurisprudence
 
 **Zolotas v. Greece (Application No. 66610/09, 2013):** The Court addressed compound interest on bank loans, holding that the application of anatocism (interest on interest) at rates that effectively made repayment impossible raised issues under Article 1 of Protocol 1, though the case was decided on specific facts.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 The ECHR's general approach is that states have a wide margin of appreciation in regulating interest rates and lending practices, but must ensure that the regulatory framework provides effective protection against exploitative lending.
 

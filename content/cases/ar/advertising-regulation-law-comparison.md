@@ -4,7 +4,8 @@ name: "تنظيم الإعلان: تحليل قانوني مقارن عبر ال
 date: "2026-03-11"
 nationality: "مقارن"
 occupation: ["قانون الإعلام", "حماية المستهلك", "القانون التجاري"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Litfa%C3%9Fs%C3%A4ule_Oberfeldstra%C3%9Fe_Berlin-Biesdorf_01.jpg"
+imageCredit: "Singlespeedfahrer, <a href=\"https://commons.wikimedia.org/wiki/File:Litfa%C3%9Fs%C3%A4ule_Oberfeldstra%C3%9Fe_Berlin-Biesdorf_01.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Advertising_regulation"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### الإطار القانوني
 
 **قانون التوسيم والإعلان العادل (표시·광고의 공정화에 관한 법률):** التشريع الأساسي لحماية المستهلك الذي يحكم الإعلان، تنفذه KFTC. يحظر القانون الإعلان الكاذب أو المبالغ فيه والإعلان المخادع والإعلان المقارن غير العادل والإعلان الذي يُشوّه سمعة المنافسين. يجوز لـ KFTC إصدار أوامر تصحيحية وفرض غرامات إضافية (حتى 2% من الإيرادات ذات الصلة) وإحالة القضايا للملاحقة الجنائية.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="لجنة التجارة العادلة الكورية في المجمع الحكومي بسيجونغ." loading="lazy" />
+<figcaption>لجنة التجارة العادلة الكورية في المجمع الحكومي بسيجونغ.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **إرشادات لجنة التجارة العادلة الكورية:**
 
@@ -62,6 +68,11 @@ lastUpdated: "2026-03-11"
 ### الإطار القانوني
 
 **قانون FTC (15 U.S.C. Section 45):** تحظر المادة 5 "الأفعال أو الممارسات غير العادلة أو المخادعة في التجارة أو المؤثرة فيها." تفسر FTC الإعلان على أنه مخادع إذا تضمن تمثيلاً أو إغفالاً جوهرياً من المرجح أن يُضلل مستهلكاً معقولاً.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="مقر لجنة التجارة الفيدرالية (مبنى أبيكس) في واشنطن العاصمة." loading="lazy" />
+<figcaption>مقر لجنة التجارة الفيدرالية (مبنى أبيكس) في واشنطن العاصمة.<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **مبدأ الخطاب التجاري:**
 
@@ -137,6 +148,11 @@ lastUpdated: "2026-03-11"
 ### الخطاب التجاري في المحكمة الأوروبية
 
 **Markt Intern Verlag v. Germany (الطلب رقم 10572/83, 1989):** قضت المحكمة بأن التعبير التجاري يقع ضمن حماية المادة 10 لكن الدول تتمتع بهامش تقدير أوسع في تنظيمه مقارنةً بالتعبير السياسي أو الفني.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="مبنى بيرلايمونت في بروكسل، مقر المفوضية الأوروبية." loading="lazy" />
+<figcaption>مبنى بيرلايمونت في بروكسل، مقر المفوضية الأوروبية.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### تنظيم الغسل الأخضر
 

@@ -4,7 +4,8 @@ name: "选举制度：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "选举法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Polling_Station_Indonesia_2019.jpg/1280px-Polling_Station_Indonesia_2019.jpg"
+imageCredit: "Davidelit, <a href=\"https://commons.wikimedia.org/wiki/File:Polling_Station_Indonesia_2019.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Electoral_system"
 lastUpdated: "2026-03-17"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-17"
 ### 人民代表大会选举制度
 
 中国的选举制度基于民主集中制（民主集中制，minzhu jizhongzhi）原则运行，直接选举仅在县/区（县/区）和乡/镇（乡/镇）层级进行，所有较高层级的人民代表大会由下一级人民代表大会间接选举产生。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Great_Hall_of_the_People_Beijing_China.jpg/1280px-Great_Hall_of_the_People_Beijing_China.jpg" alt="全国人民代表大会开会地——北京人民大会堂。" loading="lazy" />
+<figcaption>全国人民代表大会开会地——北京人民大会堂。<span class="credit">Philip Nalangan, <a href="https://commons.wikimedia.org/wiki/File:Great_Hall_of_the_People_Beijing_China.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **《全国人民代表大会和地方各级人民代表大会选举法》（全国人民代表大会和地方各级人民代表大会选举法，1953年首次颁布，现行版本2020年）：**
 
@@ -98,6 +104,11 @@ lastUpdated: "2026-03-17"
 
 巴西是电子投票的全球先驱，于1996年在市政选举中引入电子投票箱（urna eletronica，直接记录电子系统DRE），并在2000年大选中实现全国部署。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Urna_eletr%C3%B4nica_brasileira_UE2020.jpg/1280px-Urna_eletr%C3%B4nica_brasileira_UE2020.jpg" alt="巴西电子投票机(urna eletrônica)2020年款。" loading="lazy" />
+<figcaption>巴西电子投票机(urna eletrônica)2020年款。<span class="credit">TSE - Tribunal Superior Eleitoral, <a href="https://commons.wikimedia.org/wiki/File:Urna_eletr%C3%B4nica_brasileira_UE2020.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **电子投票箱：** 由高等选举法院（TSE）与巴西科技公司合作开发，电子投票箱是一个独立的电子设备（不连接互联网），配有数字键盘。选民输入候选人号码，在屏幕上看到候选人照片和政党信息后确认投票。投票结束后，每台投票箱生成一份打印的结果汇总（Boletim de Urna, BU），该汇总公开张贴并传输至TSE的汇总系统。
 
 **选举司法：** 巴西的选举司法是宪法上独立的分支（第118-121条），由TSE（7名成员，包括3名联邦最高法院法官、2名高等司法法院法官和2名由总统任命的律师）、27个地区选举法院（TREs，每州一个）、选举法官和选举合议庭组成。这一一体化系统同时行使行政（组织选举）和司法（解决争议）职能。
@@ -109,6 +120,11 @@ lastUpdated: "2026-03-17"
 ### 墨西哥：INE与制度独立
 
 墨西哥的国家选举学院（INE，2014年由IFE更名）是一个自主的宪法机构（第41条），由11名公民委员组成的总理事会管理，委员任期九年交错进行，由众议院以三分之二多数选出。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Sede_central_del_Instituto_Nacional_Electoral.jpg/1280px-Sede_central_del_Instituto_Nacional_Electoral.jpg" alt="位于墨西哥城的墨西哥国家选举委员会(INE)总部。" loading="lazy" />
+<figcaption>位于墨西哥城的墨西哥国家选举委员会(INE)总部。<span class="credit">ProtoplasmaKid, <a href="https://commons.wikimedia.org/wiki/File:Sede_central_del_Instituto_Nacional_Electoral.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **混合选举制度：** 墨西哥众议院（500名议员）采用混合制度：300名议员在单席选区通过多数制选出，200名议员通过五个多席地区选区的封闭名单比例代表制选出。参议院（128名议员）采用多数制、第一少数派和比例代表制席位相结合的制度。
 
@@ -124,6 +140,11 @@ lastUpdated: "2026-03-17"
 
 印度尼西亚2024年选举涉及约2.04亿合格选民，在同一天使用纸质选票和人工计票方式同时为总统、580个DPR（国家立法机构）席位、136个DPD（地区代表理事会）席位以及数千个省级和区/市级立法机构席位投票。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/2019_Indonesian_legislative_ballot_-_size_comparison.jpg/1280px-2019_Indonesian_legislative_ballot_-_size_comparison.jpg" alt="2019年印尼同步选举选票尺寸对比。" loading="lazy" />
+<figcaption>2019年印尼同步选举选票尺寸对比。<span class="credit">Komisi Pemilihan Umum, <a href="https://commons.wikimedia.org/wiki/File:2019_Indonesian_legislative_ballot_-_size_comparison.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **开放名单比例代表制：** 在宪法法院第22-24/PUU-VI/2008号裁定（该裁定认定封闭名单制度侵犯了选民主权）之后，印度尼西亚对DPR采用开放名单比例代表制。选民可以选择政党或政党名单上的特定候选人。获得等于或超过BPP（Bilangan Pembagi Pemilih，席位配额，计算方式为该选区有效投票总数除以可用席位数）100%选票的候选人无论名单位置如何均当选。
 
 **总统提名门槛：** Law No. 7/2017第222条要求总统候选人须由拥有上次选举中至少20%DPR席位或25%有效选票的政党或政党联盟提名。宪法法院在第53/PUU-XV/2017号裁定中维持了这一门槛，认为其未违反参与政府的宪法权利。
@@ -133,6 +154,11 @@ lastUpdated: "2026-03-17"
 ### 菲律宾：自动化选举
 
 菲律宾通过RA 8436（1997年）和RA 9369（2007年）过渡到自动化选举。该系统使用光学标记阅读器（OMR）技术：选民在纸质选票上涂填椭圆，然后将选票送入选票计数机（VCM，原名PCOS——选区计票光学扫描机），该机器电子读取和统计选票。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/COMELEC_Smartmatic_VCM_Demo_SM_Marikina_subo_%28Marcos_Highway%2C_Marikina%3B_04-22-2022%29.jpg/1280px-COMELEC_Smartmatic_VCM_Demo_SM_Marikina_subo_%28Marcos_Highway%2C_Marikina%3B_04-22-2022%29.jpg" alt="2022年菲律宾选举前选举委员会(COMELEC)的计票机演示。" loading="lazy" />
+<figcaption>2022年菲律宾选举前选举委员会(COMELEC)的计票机演示。<span class="credit">Patrickroque01, <a href="https://commons.wikimedia.org/wiki/File:COMELEC_Smartmatic_VCM_Demo_SM_Marikina_subo_(Marcos_Highway,_Marikina;_04-22-2022).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **COMELEC：** 选举委员会由一名主席和六名委员组成，由总统从司法和律师委员会准备的名单中任命，任期七年不得连任。COMELEC拥有执行和管理所有选举相关法律的宪法权力，裁决选举案件（总统、副总统、参议员和众议员的选举争议除外，分别由总统选举法庭、参议院选举法庭和众议院选举法庭裁决）。
 

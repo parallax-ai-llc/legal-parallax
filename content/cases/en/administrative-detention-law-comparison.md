@@ -4,7 +4,8 @@ name: "Administrative Detention: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Immigration Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg/1280px-Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg"
+imageCredit: "E bailey, <a href=\"https://commons.wikimedia.org/wiki/File:Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Administrative_detention"
 lastUpdated: "2026-03-16"
@@ -35,6 +36,11 @@ Administrative detention -- the deprivation of liberty by executive or administr
 Article 12 of the Constitution of the Republic of Korea guarantees personal liberty and security:
 
 **Article 12(1):** "All citizens shall enjoy personal liberty. No person shall be arrested, detained, seized, searched, or interrogated except as provided by Act. No person shall be punished, placed under preventive restrictions, or subjected to involuntary labor except as provided by Act and through lawful procedures."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="The Constitutional Court of Korea in Jongno-gu, Seoul." loading="lazy" />
+<figcaption>The Constitutional Court of Korea in Jongno-gu, Seoul.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **Article 12(3):** "For arrest, detention, seizure, or search, a warrant issued by a judge through due procedures upon the request of a prosecutor shall be required." However, this warrant requirement has traditionally been interpreted to apply to criminal proceedings and not to immigration detention, a distinction the Constitutional Court addressed in its 2023 landmark decision.
 
@@ -82,6 +88,11 @@ South Korea's National Security Act (국가보안법) historically authorized pr
 
 The Fifth Amendment provides that no person shall "be deprived of life, liberty, or property, without due process of law." The Due Process Clause applies to all "persons" within the United States, including non-citizens. However, the extent of due process protections available to non-citizens -- particularly those at the border or seeking admission -- has been a subject of ongoing constitutional debate.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg/1280px-Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg" alt="The entrance to Camp Delta at the U.S. Naval Station Guantanamo Bay, where detainees have been held without trial since 2002." loading="lazy" />
+<figcaption>The entrance to Camp Delta at the U.S. Naval Station Guantanamo Bay, where detainees have been held without trial since 2002.<span class="credit">Kathleen T. Rhem, <a href="https://commons.wikimedia.org/wiki/File:Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Immigration Detention Statutory Framework
 
 The Immigration and Nationality Act (INA) establishes multiple detention categories with varying legal standards:
@@ -127,6 +138,11 @@ Immigration detention in the United States is administered by Immigration and Cu
 The Basic Law (Grundgesetz) provides robust protections against arbitrary detention:
 
 **Article 2(2):** "Every person shall have the right to life and physical integrity. Freedom of the person shall be inviolable."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Library and courtroom of the Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe." loading="lazy" />
+<figcaption>Library and courtroom of the Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Article 104 (Deprivation of Liberty):**
 - (1) "The liberty of the person may be restricted only pursuant to a formal law and only in compliance with the procedures prescribed therein."
@@ -184,6 +200,11 @@ Article 5 of the European Convention on Human Rights provides the foundational f
 **Article 5(1):** "Everyone has the right to liberty and security of person. No one shall be deprived of his liberty save in the following cases and in accordance with a procedure prescribed by law:" The exhaustive list of permissible grounds includes:
 - (c) Lawful arrest or detention for the purpose of bringing a person before a competent legal authority on reasonable suspicion of having committed an offence, or for the prevention of an offence or flight after commission.
 - (f) Lawful arrest or detention of a person to prevent his effecting an unauthorized entry into the country or of a person against whom action is being taken with a view to deportation or extradition.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="The courtroom of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Article 5(2):** Right to be promptly informed of the reasons for detention.
 

@@ -4,7 +4,8 @@ name: "移転価格税制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["税法", "国際取引", "企業規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Ch%C3%A2teau_de_la_Muette,_Paris_19_March_2019_001.jpg/1280px-Ch%C3%A2teau_de_la_Muette,_Paris_19_March_2019_001.jpg"
+imageCredit: "MySociety, <a href=\"https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_19_March_2019_001.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Transfer_pricing"
 lastUpdated: "2026-03-11"
@@ -82,6 +83,11 @@ Treas. Reg. 1.482-7は、関連当事者が無形資産の開発の費用とリ�
 
 **Altera Corp. v. Commissioner, 941 F.3d 1200 (9th Cir. 2019):** 第9巡回区控訴裁判所は、株式報酬費用を費用分担取決めにおいて分担することを要求する財務省規則を支持し、租税裁判所の規則無効判決を覆した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/United_States_Tax_Court_Building_02.jpg/1280px-United_States_Tax_Court_Building_02.jpg" alt="ワシントンD.C.の合衆国租税裁判所の建物" loading="lazy" />
+<figcaption>AlteraやMedtronicなどの事件が最初に争われた合衆国租税裁判所。<span class="credit">Carol Highsmith, <a href="https://commons.wikimedia.org/wiki/File:United_States_Tax_Court_Building_02.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Medtronic v. Commissioner, Tax Court Docket No. 6944-11（係属中）：** プエルトリコ子会社に移転された医療機器技術のグループ内ロイヤリティの価格設定に関する画期的な事件であり、IRSは14億ドルを超える調整を提案している。
 
 ## ドイツ
@@ -116,6 +122,11 @@ BFHは多数の判決で移転価格に取り組んできた：
 
 **BFH I R 4/17 (2021):** 機能移転に対する仮想独立企業間テストとOECDガイドラインに基づく標準的な比較可能性分析の相互関係を明確化した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Bundesfinanzhof_M%C3%BCnchen_1.jpg/1280px-Bundesfinanzhof_M%C3%BCnchen_1.jpg" alt="ミュンヘンのドイツ連邦財政裁判所" loading="lazy" />
+<figcaption>ミュンヘンのドイツ連邦財政裁判所<span class="credit">Ricardalovesmonuments, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_M%C3%BCnchen_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR及びEU
 
 ### OECD移転価格ガイドライン
@@ -132,6 +143,11 @@ BFHは多数の判決で移転価格に取り組んできた：
 欧州委員会は、独立企業間価格原則から逸脱した加盟国の移転価格裁定に異議を唱えるために国家補助規則を使用してきた：
 
 **Apple/アイルランド：** 欧州委員会は、アイルランドの税務裁定がAppleに従業員も物理的な存在もない「本社」にほぼすべての利益を配分することを許し、2014年の実効税率が0.005パーセントという結果をもたらしたと認定した。CJEUは2024年9月にこの決定を支持した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Berlaymont_building_(DSCF7542-DSCF7548).jpg/1280px-Berlaymont_building_(DSCF7542-DSCF7548).jpg" alt="ブリュッセルの欧州委員会本部ベルレモン・ビル" loading="lazy" />
+<figcaption>アップル、フィアット、アマゾンへの税務ルーリングに国家補助規則を適用した欧州委員会。<span class="credit">Trougnouf (Benoit Brummer), <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Fiat/ルクセンブルク：** 一般裁判所は、ルクセンブルクのFiatの金融子会社に対する移転価格裁定が報酬の計算に不適切に狭い自己資本基盤を適用することにより独立企業間価格原則から逸脱したとする欧州委員会の認定を支持した。
 

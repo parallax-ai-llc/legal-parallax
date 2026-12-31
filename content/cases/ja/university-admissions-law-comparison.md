@@ -4,7 +4,8 @@ name: "大学入学制度：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["教育法", "差別禁止法", "憲法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/SeoulNatlUnivMainGateAtNight.jpg"
+imageCredit: "Deuterium 001, <a href=\"https://commons.wikimedia.org/wiki/File:SeoulNatlUnivMainGateAtNight.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/University_and_college_admission"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-11"
 
 大学修学能力試験（대학수학능력시험、通称スヌン）は毎年11月に約50万人の受験生を対象に実施される。試験科目は国語、数学、英語、韓国史、探究科目（社会/科学）、第二外国語である。CSATは、試験当日の社会的動員の異常さで知られる。遅刻した受験生に警察がエスコートを提供し、英語リスニング試験中は飛行機の航路が変更され、株式市場は開場時間が繰り下げられる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/A_scantron_pen_and_a_mechanical_pencil_for_The_South_Korea_College_Scholastic_Ability_Test%2C_2018.jpg/1280px-A_scantron_pen_and_a_mechanical_pencil_for_The_South_Korea_College_Scholastic_Ability_Test%2C_2018.jpg" alt="2018年度大学修学能力試験（修能）の受験生に配られたマークシート用ペンとシャープペンシル。" loading="lazy" />
+<figcaption>2018年度大学修学能力試験（修能）の受験生に配られたマークシート用ペンとシャープペンシル。<span class="credit">고려, <a href="https://commons.wikimedia.org/wiki/File:A_scantron_pen_and_a_mechanical_pencil_for_The_South_Korea_College_Scholastic_Ability_Test,_2018.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### チョ・グク事件（2019年）
 
 チョ・グク（조국）事件は、韓国の大学入試の公正性に関する最も重大な危機であった。文在寅大統領により法務部長官に指名されたチョ・グクは、娘の高麗大学医学部入学のために学歴を不正に操作した疑いで捜査を受けた。容疑にはインターンシップ証明書の偽造、学術論文への不正な共著記載、課外活動の虚偽記載が含まれた。この事件は大規模な抗議を引き起こし、早期入学制度の根本的改革につながった。
@@ -74,6 +80,11 @@ lastUpdated: "2026-03-11"
 
 **Regents of the University of California v. Bakke, 438 U.S. 265 (1978)：** パウエル裁判官の主導的意見は、人種割当は平等保護条項に違反するが、総合的入学審査において人種を一つの要素として考慮することは認められると判示した。パウエル裁判官は学問の自由と多様性の教育的利益をやむにやまれない利益として援用した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所。Bakke、Grutter、SFFA事件の判決がここで下された。" loading="lazy" />
+<figcaption>ワシントンD.C.の合衆国最高裁判所。Bakke、Grutter、SFFA事件の判決がここで下された。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Grutter v. Bollinger, 543 U.S. 306 (2003)：** 裁判所はミシガン大学法科大学院の総合的な人種考慮型入学プログラムを支持し、学生の多様性がもたらす教育的利益がやむにやまれない国家的利益を構成すると判示した。オコナー裁判官の多数意見は、25年後には人種を考慮した入学選考がもはや不要となるとの期待を示した。
 
 **Gratz v. Bollinger, 539 U.S. 244 (2003)：** 裁判所はミシガン大学学部の入学選考におけるポイント制度を無効とした。同制度は少数人種に自動的に20ポイントを付与するものであり、限定的手段の要件を満たさないと判断された。
@@ -89,6 +100,11 @@ lastUpdated: "2026-03-11"
 - 出願者が人種が自身の人生にどのような影響を与えたかを論じることを可能にする「個人的経験」エッセイ（SFFAの下で許容）
 - 過少代表コミュニティの地域組織との連携
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Johnston_Gate_Harvard_Sep_2016.jpg/1280px-Johnston_Gate_Harvard_Sep_2016.jpg" alt="ハーバード・ヤードのジョンストン・ゲート。ハーバード大学の入学方針はSFFA v. Harvard（2023年）で争われた。" loading="lazy" />
+<figcaption>ハーバード・ヤードのジョンストン・ゲート。ハーバード大学の入学方針はSFFA v. Harvard（2023年）で争われた。<span class="credit">Asdfjrjjj, <a href="https://commons.wikimedia.org/wiki/File:Johnston_Gate_Harvard_Sep_2016.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### レガシー入学および寄付者優遇
 
 レガシー入学（卒業生の子供に対する優遇措置）および寄付者優遇は、SFFA判決後に一層厳しい精査を受けている。2023年の教育省によるハーバード大学のレガシー入学慣行の調査は、人種を考慮した入学選考を終了しながら、裕福な白人出願者に不均衡に有利な優遇措置を維持することの矛盾を浮き彫りにした。複数の州（コロラド州、バージニア州、メリーランド州）が公立大学でのレガシー優遇を制限する法律を制定または検討している。ジョンズ・ホプキンス大学およびアマースト大学はレガシー優遇を自発的に廃止し、卒業生のエンゲージメントに大きな低下はなかったと報告している。
@@ -102,6 +118,11 @@ lastUpdated: "2026-03-11"
 ### Numerus Clausus判決
 
 **BVerfGE 33, 303（1972年）――Numerus Clausus I：** この基礎的判決は、基本法第12条第1項が既存の大学定員への派生的参加権（derivatives Teilhaberecht）を保障すると判示した。需要が定員を超える場合、入学制限は正当化され、比例的であり、合理的な選考基準に基づくものでなければならない。裁判所は定員が完全に活用されることおよび選考基準が憲法上適切であることを要求した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg" alt="カールスルーエの連邦憲法裁判所。1972年と2017年の入学定員制限（Numerus Clausus）決定を下した。" loading="lazy" />
+<figcaption>カールスルーエの連邦憲法裁判所。1972年と2017年の入学定員制限（Numerus Clausus）決定を下した。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **BVerfGE 147, 253（2017年）――Numerus Clausus II（医学部入学）：** 裁判所は医学部の入学制度が部分的に違憲であると判示した。主要な判示事項は以下のとおりである。
 - アビトゥア成績に基づく割当枠（Abiturbestenquote）についてアビトゥア成績のみに依拠することは合憲であるが、各州間でアビトゥア成績が十分に比較可能である場合に限られる。
@@ -123,6 +144,11 @@ lastUpdated: "2026-03-11"
 ### 大学入学財団（Stiftung für Hochschulzulassung）
 
 大学入学財団（Stiftung für Hochschulzulassung、旧ZVS）は、対話型サービス手続（Dialogorientiertes Serviceverfahren, DoSV）プラットフォームを通じて、定員制限課程（現在は医学、歯学、獣医学、薬学）の中央集権的入学手続きを調整している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Geb%C3%A4ude_der_Stiftung_f%C3%BCr_Hochschulzulassung_in_Dortmund.jpg/1280px-Geb%C3%A4ude_der_Stiftung_f%C3%BCr_Hochschulzulassung_in_Dortmund.jpg" alt="ドルトムントの大学入学財団（Stiftung für Hochschulzulassung）の建物。" loading="lazy" />
+<figcaption>ドルトムントの大学入学財団（Stiftung für Hochschulzulassung）の建物。<span class="credit">Hochschulstart, <a href="https://commons.wikimedia.org/wiki/File:Geb%C3%A4ude_der_Stiftung_f%C3%BCr_Hochschulzulassung_in_Dortmund.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 医学研究試験（TMS）
 
@@ -149,6 +175,11 @@ CJEUは、越境的な大学入学制限について、EU自由移動原則お�
 ### ボローニャ・プロセス
 
 ボローニャ・プロセスは、学位構造（学士/修士）の調和および資格の相互認定を通じて大学入学に重大な影響を与えている。リスボン承認条約（1997年）は、ある署名国の資格を「実質的に異なる」場合を除き他の署名国で認定することを要求し、越境的な移動と入学を促進している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Archiginnasio_di_Bologna.jpg/1280px-Archiginnasio_di_Bologna.jpg" alt="ボローニャ大学のアルキジンナジオ。ボローニャ・プロセスの名はこの都市に由来する。" loading="lazy" />
+<figcaption>ボローニャ大学のアルキジンナジオ。ボローニャ・プロセスの名はこの都市に由来する。<span class="credit">Anita.malina, <a href="https://commons.wikimedia.org/wiki/File:Archiginnasio_di_Bologna.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU差別禁止枠組み
 

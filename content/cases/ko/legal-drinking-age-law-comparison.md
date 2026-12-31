@@ -4,7 +4,8 @@ name: "음주 허용 연령: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["공중보건법", "소비자 보호", "청소년법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Soju_in_korean_restaurant.JPG/1280px-Soju_in_korean_restaurant.JPG"
+imageCredit: "Clément Bucco-Lechat, <a href=\"https://commons.wikimedia.org/wiki/File:Soju_in_korean_restaurant.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legal_drinking_age"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 
 법적 금지에도 불구하고 한국에서 미성년자의 음주는 여전히 널리 퍼져 있다. 보건복지부의 2023년 조사에 따르면 청소년의 약 16.8퍼센트가 지난 1년간 음주 경험이 있다고 보고하였다. 정부는 특히 대학수학능력시험 기간과 졸업 시즌을 중심으로 강화된 단속 활동으로 대응하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Bottle_soju.jpg/1280px-Bottle_soju.jpg" alt="한국에서 가장 많이 소비되는 술인 소주는 19세 미만에게 판매할 수 없다" loading="lazy" />
+<figcaption>한국에서 가장 많이 소비되는 술인 소주는 19세 미만에게 판매할 수 없다.<span class="credit">gteddy (Pixabay), <a href="https://commons.wikimedia.org/wiki/File:Bottle_soju.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 한국은 OECD 국가 중 1인당 음주량이 가장 높은 나라 중 하나이며, 단체 음주(회식)의 강력한 문화적 전통을 가지고 있다. 정부는 2018년에 적절한 음주 습관을 촉진하고 직장 환경에서 음주에 대한 사회적 압력을 줄이는 "건전 음주문화 캠페인"(건전 음주문화 캠페인)을 도입하였다.
 
 ### 음주운전 개혁
@@ -55,6 +61,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 미국은 선진국 중 가장 높은 최소 음주 허용 연령(MLDA)인 21세를 유지하며, 이 기준은 역사적으로 최근에 확립되었고 헌법적으로 연방의회의 지출 권한에 근거한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="사우스다코타 대 돌(1987) 사건에서 연방 최저음주연령 보조금 조건을 합헌으로 본 미국 연방대법원" loading="lazy" />
+<figcaption>사우스다코타 대 돌(1987) 사건에서 연방 최저음주연령 보조금 조건을 합헌으로 본 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **1984년 전국최저음주연령법 (23 U.S.C. Section 158):** Ronald Reagan 대통령이 1984년 7월 17일에 서명한 이 법률은 21세의 음주 연령을 직접 의무화하지는 않지만, 각 주가 주류의 구매 및 공공장소 소지에 대한 최소 연령을 21세로 유지하는 것을 연방 고속도로 재원의 10퍼센트의 조건으로 한다. 1988년까지 50개 주 전부와 컬럼비아특별구가 음주 연령을 21세로 인상하였다(와이오밍이 마지막으로 이행).
 
@@ -104,6 +115,11 @@ lastUpdated: "2026-03-11"
 ### 문화적 맥락과 공중보건
 
 독일은 유럽에서 1인당 음주량이 가장 높은 국가 중 하나로, 연간 1인당 약 10.6리터의 순수 알코올을 소비한다. 퇴근 후 맥주(Feierabendbier) 개념과 맥주 정원(Biergärten), 와인 축제(Weinfeste)의 문화적 중요성은 독일 사회생활에 알코올이 깊이 통합되어 있음을 반영한다. 음식점영업법(Gaststättengesetz)은 대부분의 주(Länder)에서 주류를 제공하는 업소의 오전 5시까지 영업을 허용하며, 일부 관할권은 영업 종료 시간을 두지 않는다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Biergarten_at_Night_2.JPG/1280px-Biergarten_at_Night_2.JPG" alt="바이에른의 비어가르텐. 독일에서는 16세부터 맥주와 와인을 살 수 있다" loading="lazy" />
+<figcaption>바이에른의 비어가르텐. 독일에서는 16세부터 맥주와 와인을 살 수 있다.<span class="credit">Martin Falbisoner, <a href="https://commons.wikimedia.org/wiki/File:Biergarten_at_Night_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 개혁 제안
 

@@ -4,7 +4,8 @@ name: "Meinungsfreiheit: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Verfassungsrecht", "Menschenrechte", "Meinungsfreiheit"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_speech"
 lastUpdated: "2026-03-11"
@@ -42,6 +43,11 @@ Die umstrittenste Einschränkung der Meinungsfreiheit in Südkorea ist das Natio
 ### Strafrechtliche Verleumdung
 
 Südkorea unterhält ein robustes strafrechtliches Verleumdungsregime. Artikel 307 des Strafgesetzbuchs (형법 제307조) stellt die Verleumdung durch öffentliche Tatsachenbehauptung unter Strafe und verhängt bis zu zwei Jahre Freiheitsstrafe oder eine Geldstrafe von bis zu fünf Millionen KRW. Bemerkenswerterweise kriminalisiert Artikel 307 Abs. 1 die Verleumdung auch dann, wenn die behaupteten Tatsachen wahr sind, was Südkorea zu einer der wenigen Demokratien macht, in denen die Wahrheit keine absolute Verteidigung gegen Verleumdung ist. Artikel 309 sieht verschärfte Strafen für Verleumdung durch Veröffentlichungen vor, mit bis zu sieben Jahren Freiheitsstrafe.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="Das Gebäude des koreanischen Verfassungsgerichts in Seoul" loading="lazy" />
+<figcaption>Das Gebäude des koreanischen Verfassungsgerichts in Seoul<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Das Gesetz zur Förderung der Nutzung von Informations- und Kommunikationsnetzen und zum Informationsschutz (정보통신망 이용촉진 및 정보보호 등에 관한 법률), allgemein bekannt als Informations- und Kommunikationsnetzgesetz, enthielt zuvor Artikel 70, der verschärfte strafrechtliche Sanktionen für Online-Verleumdung vorsah. Das Verfassungsgericht bestätigte seine Verfassungsmäßigkeit 2016 (2013헌바105), betonte jedoch die Notwendigkeit einer engen Auslegung.
 
@@ -92,11 +98,21 @@ Das Bundesverfassungsgericht (BVerfG) hat Artikel 5 durch das Prisma der Lüth-E
 
 Das im Oktober 2017 erlassene Netzwerkdurchsetzungsgesetz (NetzDG) verpflichtet Social-Media-Plattformen mit mehr als zwei Millionen registrierten Nutzern in Deutschland, „offensichtlich rechtswidrige" Inhalte innerhalb von 24 Stunden nach Eingang einer Beschwerde und andere rechtswidrige Inhalte innerhalb von sieben Tagen zu entfernen. Nichteinhaltung kann zu Geldstrafen von bis zu 50 Millionen Euro führen. Das NetzDG wurde teilweise durch den EU Digital Services Act (Verordnung 2022/2065) ersetzt, der im Februar 2024 in Kraft trat.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Das Reichstagsgebäude in Berlin, Sitz des Bundestages" loading="lazy" />
+<figcaption>Das Reichstagsgebäude in Berlin, Sitz des Bundestages<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## EMRK & EU
 
 ### Artikel 10 EMRK
 
 Artikel 10 der Europäischen Menschenrechtskonvention sieht vor: „(1) Jede Person hat das Recht auf freie Meinungsäußerung. Dieses Recht schließt die Meinungsfreiheit und die Freiheit ein, Informationen und Ideen ohne behördliche Eingriffe und ohne Rücksicht auf Staatsgrenzen zu empfangen und weiterzugeben ... (2) Die Ausübung dieser Freiheiten ist mit Pflichten und Verantwortung verbunden; sie kann daher Formvorschriften, Bedingungen, Einschränkungen oder Strafandrohungen unterworfen werden, die gesetzlich vorgesehen und in einer demokratischen Gesellschaft notwendig sind für die nationale Sicherheit, die territoriale Unversehrtheit oder die öffentliche Sicherheit, zur Aufrechterhaltung der Ordnung oder zur Verhütung von Straftaten, zum Schutz der Gesundheit oder der Moral, zum Schutz des guten Rufes oder der Rechte anderer, zur Verhinderung der Verbreitung vertraulicher Informationen oder zur Wahrung der Autorität und Unparteilichkeit der Rechtsprechung."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Zentrale EMRK-Rechtsprechung
 
@@ -111,6 +127,11 @@ Artikel 10 der Europäischen Menschenrechtskonvention sieht vor: „(1) Jede Per
 ### EU-Charta und Digital Services Act
 
 Artikel 11 der EU-Charta der Grundrechte spiegelt Artikel 10 EMRK wider. Der Digital Services Act (DSA, Verordnung 2022/2065), der im Februar 2024 vollständig anwendbar wurde, schafft einen umfassenden Rahmen für die Inhaltsmoderation durch Online-Plattformen in der gesamten EU, verlangt Transparenz bei Inhaltsmoderationsentscheidungen, sieht Mechanismen zur Nutzerabhilfe vor und erlegt sehr großen Online-Plattformen und Suchmaschinen erweiterte Pflichten auf.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission" loading="lazy" />
+<figcaption>Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## Rechtsvergleichende Analyse
 

@@ -4,7 +4,8 @@ name: "外交豁免与保护：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "国际法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg/1280px-Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg"
+imageCredit: "Hans Holbein the Younger, <a href=\"https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Diplomatic_immunity"
 lastUpdated: "2026-03-16"
@@ -34,6 +35,11 @@ lastUpdated: "2026-03-16"
 EA 7（巴比伦的Burna-Buriash II致阿肯那顿）强烈抱怨巴比伦商人（部分充当外交代理人）在迦南（埃及管辖领土）被杀害一事："迦南是你的国土，其诸王是你的臣仆。在你的国土上我被抢劫了。追究他们的责任，赔偿他们抢走的财物。"将商人/使节的安全与主权者的荣誉和义务等同起来，说明了东道国对其领土内外国代表安全承担责任的原则。
 
 赫梯-埃及条约（约公元前1259年），由Hattusili III与Ramesses II缔结，包含了保护两国之间旅行者——包括信使和外交使节——的专门条款。条约的引渡条款涉及逃亡者的遣返，但附有被遣返人员不应受到惩罚的条件——这是一个了不起的早期跨国界人员保护的范例。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Amarna_Akkadian_letter.png" alt="以阿卡德楔形文字书写的阿马尔奈书信，属公元前14世纪埃及与近东诸王往来的外交文书。" loading="lazy" />
+<figcaption>以阿卡德楔形文字书写的阿马尔奈书信，属公元前14世纪埃及与近东诸王往来的外交文书。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Amarna_Akkadian_letter.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 埃及的外交礼仪
 
@@ -116,6 +122,11 @@ Emmerich de Vattel在Le Droit des Gens（1758年）中提供了前现代时期�
 英国政府的回应是Act for Preserving the Privileges of Ambassadors and other Public Ministers of Foreign Princes and States（7 Ann. c. 12，1708年），这是国际法历史上最重要的法律之一。该法案宣布针对大使及其仆从的"一切令状、程序和诉讼"均"完全无效"，并对任何起诉、逮捕或拘留大使或其随从成员的人规定了刑事处罚（罚款和监禁）。该法案的前言声明此类保护"符合万民法以及国与国之间一切商业和通信的基本规则"。
 
 安妮女王向莫斯科派遣了特别使团，向沙皇彼得递交正式道歉函和该法案的副本，显示了对此次违反行为的严肃态度。该法案的意义不仅在于它是一项国内立法，更在于它是对国际惯例法的表达，并成为其他普通法管辖区类似法律的范本，包括英国的Diplomatic Relations Act 1964和美国的Diplomatic Relations Act 1978。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6c/Andrey_Artamonovich_Matveev.jpg" alt="1708年在伦敦因债务被捕、促成《外交特权法》的俄国大使安德烈·马特维耶夫。" loading="lazy" />
+<figcaption>1708年在伦敦因债务被捕、促成《外交特权法》的俄国大使安德烈·马特维耶夫。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Andrey_Artamonovich_Matveev.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 司法发展
 

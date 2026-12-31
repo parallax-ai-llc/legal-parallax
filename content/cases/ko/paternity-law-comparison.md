@@ -4,7 +4,8 @@ name: "친자확인법: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["가족법", "민사법", "유전과학과 법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/DNA_Overview.png"
+imageCredit: "Michael Ströck, <a href=\"https://commons.wikimedia.org/wiki/File:DNA_Overview.png\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paternity_law"
 lastUpdated: "2026-03-11"
@@ -41,6 +42,11 @@ lastUpdated: "2026-03-11"
 ### 헌법재판소 개입 (2015년)
 
 헌법재판소는 2013헌마623 결정(2015)에서 남편이 자녀의 출생을 안 날부터 엄격한 2년의 제척기간을 부과하는 제847조 제1항의 합헌성을 심사하였다. 재판소는 2년 기간이 경과한 후 비친자관계를 발견한 사람에 대해 다툼을 봉쇄하는 한 해당 조항이 위헌이라고 선언하였다. 재판소는 절대적 제척기간이 헌법 제10조의 인간의 존엄성과 행복추구권 및 제36조 제1항의 가족생활의 권리를 침해한다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="서울 재동의 헌법재판소 청사." loading="lazy" />
+<figcaption>서울 재동의 헌법재판소 청사.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 이 결정에 따라 민법이 개정되어 다음과 같은 경우 2년 기간을 초과한 친생부인의 소가 허용되었다:
 - 남편이 원래의 제척기간 동안 자녀가 자신의 생물학적 자녀가 아님을 알지 못한 경우
@@ -87,6 +93,11 @@ lastUpdated: "2026-03-11"
 
 **Michael H. v. Gerald D., 491 U.S. 110 (1989):** 연방대법원은 생물학적 부친의 적법절차 이의에 대해 캘리포니아의 혼인 추정을 지지하였다. Scalia 대법관의 다수의견은, 어머니가 다른 남성과 혼인하고 있고 혼인 가족이 온전한 경우 추정 생물학적 부친은 친자관계 확립에 대한 헌법적으로 보호되는 자유 이익을 갖지 않는다고 판시하였다. 이 결정은 주가 생물학적 진실보다 혼인 가족 단위를 헌법적으로 우선시할 수 있음을 확립하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Michael H. v. Gerald D.(1989)에서 혼인 중 친생추정을 유지한 미국 연방대법원." loading="lazy" />
+<figcaption>Michael H. v. Gerald D.(1989)에서 혼인 중 친생추정을 유지한 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 자발적 친자확인(VAP)
 
 1996년 개인책임 및 근로기회조정법(PRWORA)은 모든 주에 자발적 친자확인 프로그램을 수립하도록 요구한다. 서명된 VAP가 주 호적등록기관에 제출되면 친자관계를 확립하는 법원 판결과 동일한 효력을 갖는다. 연방법은 60일의 철회 기간을 규정하며(42 U.S.C. Section 666(a)(5)(D)(ii)), 그 이후에는 사기, 강박 또는 사실의 중대한 착오를 근거로만 인지를 다툴 수 있다.
@@ -127,6 +138,11 @@ DNA 검사는 친자확인에 혁명적 변화를 가져왔다. 현대 유전자
 
 **BVerfG 결정 (1 BvR 1493/96, 2003년 4월 9일):** 연방헌법재판소는 생물학적 부친이 자녀와 법적 관계를 성립시킬 가능성을 완전히 배제하는 것이 기본법 제6조 제2항(부모의 권리) 및 제2조 제1항과 제1조 제1항(일반적 인격권)을 침해한다고 판시하였다. 이는 생물학적 부친이 기존의 친자관계를 다툴 수 있도록 허용하는 2004년 개정으로 이어졌으나, 자녀와 법적 부 사이에 사회적 가족관계(sozial-familiäre Beziehung)가 존재하지 않는 경우에만 가능하다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="카를스루에의 독일 연방헌법재판소." loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소.<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BVerfG 결정 (1 BvR 1154/10, 2015년 2월 25일):** 재판소는 생물학적 부친이 법적 친자관계 없이도, 접촉이 아동의 최선의 이익에 부합하는 경우 기본법 제6조 제2항에 따라 자녀와의 접촉권을 가진다고 확인하였다.
 
 ### 위장 인지의 방지
@@ -138,6 +154,11 @@ DNA 검사는 친자확인에 혁명적 변화를 가져왔다. 현대 유전자
 ### ECHR 제8조 판례법
 
 ECHR은 제8조에 따른 광범위한 친자관계 관련 판례법을 발전시켰다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Rasmussen v. Denmark (사건번호 8777/79, 1984년 11월 28일):** 재판소는 덴마크에서 모와 부에 대해 상이한 친자관계 다툼 제척기간을 둔 것에서 제14조 위반을 인정하지 않았으나, 근소한 차이(10대 8)는 발전하는 기준을 시사하였다.
 

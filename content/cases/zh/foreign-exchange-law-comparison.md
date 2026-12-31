@@ -4,7 +4,8 @@ name: "外汇管理：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["银行法", "国际贸易", "货币政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Bank_of_Korea_002.jpg"
+imageCredit: "Otraff, <a href=\"https://commons.wikimedia.org/wiki/File:Bank_of_Korea_002.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_exchange_controls"
 lastUpdated: "2026-03-11"
@@ -100,6 +101,11 @@ lastUpdated: "2026-03-11"
 
 美联储运营双边央行流动性互换协议网络，在市场紧张时期向外国央行提供美元流动性。与加拿大银行、英格兰银行、日本银行、欧洲央行和瑞士国家银行存在常设互换协议。临时互换协议在2008年金融危机和2020年新冠疫情期间被广泛激活。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/1280px-Eccles_Building_%2826088200676%29.jpg" alt="美联储理事会总部埃克尔斯大楼" loading="lazy" />
+<figcaption>美联储理事会总部埃克尔斯大楼<span class="credit">Federalreserve, <a href="https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -128,6 +134,11 @@ lastUpdated: "2026-03-11"
 
 德国于1999年采用欧元，消除了欧元区内的汇率风险，并将汇率政策移交给欧洲央行：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg/1280px-Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg" alt="欧洲中央银行与法兰克福天际线" loading="lazy" />
+<figcaption>欧洲中央银行与法兰克福天际线<span class="credit">DXR, <a href="https://commons.wikimedia.org/wiki/File:Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **TFEU第219条：** 理事会可就与非欧盟货币的正式汇率协议作出决定（根据欧洲央行或欧盟委员会建议），或就对非欧盟货币的汇率政策采纳一般指导方针。目前不存在正式的汇率协议。
 
 **ERM II：** 准备加入欧元的欧盟成员国可参加汇率机制II，将其货币维持在对欧元±15%的波动区间内。截至2026年，保加利亚和丹麦参与ERM II（丹麦根据特别安排采用更窄的±2.25%波动区间）。
@@ -155,6 +166,11 @@ lastUpdated: "2026-03-11"
 **Case C-483/99, Commission v. France (Golden Shares) (2002)：** 法院认定法国在私有化公司中的黄金股条款构成对资本自由流动的限制，认为政府批准外国收购的自由裁量权不符合比例原则。
 
 **Case C-212/09, Commission v. Portugal (Golden Shares II) (2011)：** 法院否决了葡萄牙的黄金股条款，认定其为对资本流动的不成比例限制，确立了即使是非歧视性限制也需要正当理由。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="位于卢森堡的欧盟法院" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧盟跨境现金管控
 

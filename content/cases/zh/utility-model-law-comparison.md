@@ -4,7 +4,8 @@ name: "实用新型保护：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "知识产权"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Deutsches_Patent-_und_Markenamt_Muenchen-1.jpg/1280px-Deutsches_Patent-_und_Markenamt_Muenchen-1.jpg"
+imageCredit: "Rufus46, <a href=\"https://commons.wikimedia.org/wiki/File:Deutsches_Patent-_und_Markenamt_Muenchen-1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Utility_model"
 lastUpdated: "2026-03-16"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-16"
 
 **2006 年改革：** 在 2006 年修订之前，韩国采用双轨制，实用新型注册不经实质审查，并有单独的技术评估（기술평가）程序。2006 年改革引入了实用新型申请的强制实质审查，使程序框架与专利审查制度保持一致，同时保持较低的创造性步骤门槛。这项改革的动机是对已注册实用新型质量的担忧以及未经审查权利对第三方造成的负担。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Daejeon_Government_Complex_-_panoramio_-_dokaspar.jpg/1280px-Daejeon_Government_Complex_-_panoramio_-_dokaspar.jpg" alt="韩国知识产权局（KIPO）所在的大田政府综合办公楼。" loading="lazy" />
+<figcaption>韩国知识产权局（KIPO）所在的大田政府综合办公楼。<span class="credit">dokaspar, <a href="https://commons.wikimedia.org/wiki/File:Daejeon_Government_Complex_-_panoramio_-_dokaspar.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **申请和审查程序：** 实用新型申请提交给 KIPO，并经过形式审查，然后对工业适用性、新颖性和创造性步骤进行实质审查。审查过程通常需要 12-18 个月，比专利审查时间表显著缩短。对于正在商业化、与绿色技术有关或属于侵权纠纷主题的实用新型，可申请加速审查。
 
 ### 保护范围
@@ -70,6 +76,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 美国是不提供实用新型保护的最显著的司法管辖区，完全依靠完整的专利制度来保护技术创新。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Interior_of_the_US_Patent_and_Trademark_Madison_Building.jpg/1280px-Interior_of_the_US_Patent_and_Trademark_Madison_Building.jpg" alt="位于弗吉尼亚州亚历山大市的美国专利商标局（USPTO）麦迪逊大楼内部。" loading="lazy" />
+<figcaption>位于弗吉尼亚州亚历山大市的美国专利商标局（USPTO）麦迪逊大楼内部。<span class="credit">Hamaxides, <a href="https://commons.wikimedia.org/wiki/File:Interior_of_the_US_Patent_and_Trademark_Madison_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **实用专利（35 U.S.C.）：** 美国专利制度要求发明具有新颖性（第 102 条）、非显而易见性（第 103 条）和有用性（第 101 条），其中非显而易见性标准代表了比其他司法管辖区的实用新型所需的创造性步骤显著更高的门槛。该标准由最高法院在 Graham v. John Deere Co., 383 U.S. 1 (1966) 中确立，并在 KSR International Co. v. Teleflex Inc., 550 U.S. 398 (2007) 中进行了完善，该案扩大了可使发明显而易见的现有技术组合的范围。
 
@@ -104,6 +115,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 德国的 Gebrauchsmuster（实用新型）制度由 1891 年的《实用新型法》（现行版本：经 2021 年修订的 GebrMG）建立，是世界上最古老和最具影响力的实用新型制度，曾作为包括韩国、日本和中国在内的众多司法管辖区实用新型立法的范本。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Aerial_image_of_the_German_Patent_and_Trademark_Office_%28Deutsches_Patent-_und_Markenamt_-_DPMA%29_in_central_Munich%2C_Germany.jpg/1280px-Aerial_image_of_the_German_Patent_and_Trademark_Office_%28Deutsches_Patent-_und_Markenamt_-_DPMA%29_in_central_Munich%2C_Germany.jpg" alt="慕尼黑德国专利商标局（DPMA）航拍图，该局负责实用新型（Gebrauchsmuster）登记。" loading="lazy" />
+<figcaption>慕尼黑德国专利商标局（DPMA）航拍图，该局负责实用新型（Gebrauchsmuster）登记。<span class="credit">Carsten Steger, <a href="https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_German_Patent_and_Trademark_Office_(Deutsches_Patent-_und_Markenamt_-_DPMA)_in_central_Munich,_Germany.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **《实用新型法》(GebrMG)：** 该法为新颖、涉及创造性步骤（erfinderischer Schritt）和具有商业适用性（gewerblich anwendbar）的技术发明提供保护。与专利法的关键区别是较低的创造性步骤门槛：虽然《专利法》(PatG) 要求一项对本领域技术人员而言不显而易见的发明（erfinderische Tätigkeit），但《实用新型法》仅要求超出单纯专业技能（handwerkliches Können）的创造性步骤。
 
@@ -144,6 +160,11 @@ Abzweigung 被广泛用作专利起诉中的战略工具，特别是在专利持
 ### 与统一专利法院的关系
 
 统一专利法院（UPC）于 2023 年 6 月 1 日开始运营，对实用新型没有管辖权。实用新型仍属国家法院的专属管辖范围，为持有欧洲专利（或单一专利）和涵盖类似客体的德国实用新型的权利持有人创造了平行的执行系统。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Entrance_to_the_UPC_Local_Division_in_Munich.jpg/1280px-Entrance_to_the_UPC_Local_Division_in_Munich.jpg" alt="统一专利法院（UPC）慕尼黑地方分庭入口。" loading="lazy" />
+<figcaption>统一专利法院（UPC）慕尼黑地方分庭入口。<span class="credit">Anton Porsche, <a href="https://commons.wikimedia.org/wiki/File:Entrance_to_the_UPC_Local_Division_in_Munich.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 欧洲人权公约与欧盟
 

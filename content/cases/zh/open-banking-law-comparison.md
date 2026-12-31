@@ -4,7 +4,8 @@ name: "开放银行监管：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "金融监管"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Euro_bank_notes_centered_%2850s%2C_100s%2C_500s%29%2C_maestro_card%2C_master_card_%E2%80%94_Mattes_2006-05-12.jpg"
+imageCredit: "User:Mattes, <a href=\"https://commons.wikimedia.org/wiki/File:Euro_bank_notes_centered_(50s,_100s,_500s),_maestro_card,_master_card_%E2%80%94_Mattes_2006-05-12.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Open_banking"
 lastUpdated: "2026-03-16"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-16"
 - **《电子金融交易法》（전자금융거래법）：**管理电子支付服务，建立支付发起和账户信息服务的法律框架，补充MyData制度。
 - **《金融创新支持特别法》（금융혁신지원 특별법，2019年）：**建立创新金融服务的监管沙箱，使金融科技公司能够在放宽的监管条件下测试开放银行应用，最长可达四年。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Government_Complex_Seoul_Main_Building.jpg/1280px-Government_Complex_Seoul_Main_Building.jpg" alt="政府首尔办公楼主楼" loading="lazy" />
+<figcaption>主管韩国开放银行制度的金融委员会所在的政府首尔办公楼。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Government_Complex_Seoul_Main_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 核心原则
 
 韩国的MyData系统于2021年12月1日正式启动，由金融委员会监督MyData运营商的许可和监管。截至2025年，已有超过60家实体持有MyData业务许可证，包括传统银行、金融科技初创企业和技术公司。该系统使用由韩国金融结算院（KFTC，금융결제원）运营的集中式API基础设施，为数据交换提供标准化接口。
@@ -74,6 +80,11 @@ MyData制度在数据范围上明显比欧洲或美国的同类制度更为广�
   - **实施时间表：**最大数据提供商（资产超过5000亿美元）必须在2026年4月前合规；中等机构在2027年前；较小机构在2028-2030年。
 - **《格雷姆-利奇-布利雷法》（GLBA, 15 U.S.C. §§ 6801-6809）：**建立了与开放银行数据共享相互关联的金融隐私和数据安全要求，要求金融机构通过行政、技术和物理保障措施保护消费者金融信息。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Consumer_Financial_Protection_Bureau_%2853844898134%29.jpg/1280px-Consumer_Financial_Protection_Bureau_%2853844898134%29.jpg" alt="华盛顿特区的消费者金融保护局(CFPB)总部" loading="lazy" />
+<figcaption>依据《多德-弗兰克法》第1033条规制消费者金融数据访问的消费者金融保护局(CFPB)总部。<span class="credit">ajay_suresh, <a href="https://commons.wikimedia.org/wiki/File:Consumer_Financial_Protection_Bureau_(53844898134).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 行业标准
 
 在缺乏单一强制API标准的情况下，美国开放银行生态系统依赖行业主导的标准化：
@@ -102,6 +113,11 @@ MyData制度在数据范围上明显比欧洲或美国的同类制度更为广�
 - **BGB第675c-676c条（支付服务条款）：**支付服务合同的民法框架，包括未授权交易的责任分配（第675u条：在无重大过失的情况下，支付服务提供商承担责任，消费者对未授权使用承担最高50欧元）以及信息义务。
 - **GDPR和BDSG：**开放银行下的数据共享必须符合GDPR要求，包括处理的合法依据（第6条）、目的限制（第5条第1款b项）和数据主体权利（第15-22条）。PSD2同意与GDPR同意的交叉是一个重大合规挑战。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg" alt="德国联邦金融监管局(BaFin)办公楼" loading="lazy" />
+<figcaption>负责在德国许可和监管提供开放银行服务之支付机构的联邦金融监管局(BaFin)。<span class="credit">Thomas Wolf (Der Wolf im Wald), <a href="https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 核心原则
 
 德国PSD2的实施受到以下几个独特因素的影响：
@@ -126,6 +142,11 @@ MyData制度在数据范围上明显比欧洲或美国的同类制度更为广�
 - **第8条——尊重私人和家庭生活的权利：**金融数据共享涉及第8条作为私人生活组成部分的个人数据保护。欧洲人权法院已承认金融信息构成受第8条保护的个人数据（M.N. and Others v. San Marino, 2015, App. No. 28005/12）。任何强制数据共享制度都必须满足第8条第2款的比例原则要求。
 - **第1议定书第1条——财产保护：**银行持有的金融数据可能构成银行（作为专有商业信息）和消费者（作为消费者拥有权利的个人数据）的"财产"。通过开放银行强制要求的此类数据的强制共享涉及第1议定书的保护，要求数据共享服务于合法目的并保持比例原则。
 - **第6条——公正审判权：**受开放银行框架下监管执法的消费者和金融机构有权获得公正的诉讼程序，包括对监管决定的司法审查权。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7c/Piece_of_Berlin_Wall_in_front_of_the_European_Court_of_Human_Rights%2C_Strasbourg.jpg" alt="斯特拉斯堡欧洲人权法院前的柏林墙残段" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲人权法院。《公约》第8条保护个人金融数据隐私。<span class="credit">francois from Strasbourg, france, <a href="https://commons.wikimedia.org/wiki/File:Piece_of_Berlin_Wall_in_front_of_the_European_Court_of_Human_Rights,_Strasbourg.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 欧盟立法框架
 

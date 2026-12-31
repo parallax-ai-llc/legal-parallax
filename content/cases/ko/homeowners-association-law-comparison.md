@@ -4,7 +4,8 @@ name: "주택소유자협회: 국제 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["재산법", "주택법", "커뮤니티 거버넌스"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/32/Jamsil_Apartment_Complex_Phase_5_%285460805782%29.jpg"
+imageCredit: "InSapphoWeTrust from Los Angeles, California, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Jamsil_Apartment_Complex_Phase_5_(5460805782).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Homeowner_association"
 lastUpdated: "2026-03-11"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-11"
 **입주자대표회의:** 대표회의는 단지 내 각 동 또는 구역에서 선출된 대표자(동별 대표자)로 구성된다. 대표회의는 관리회사 선정 및 감독, 연간 관리 예산 및 관리비 구조 승인, 장기수선충당금 감독, 관리규약 제정, 관리회사 및 외부 당사자와의 관계에서 입주자 대표 등 상당한 권한을 행사한다.
 
 **관리회사(관리사무소/위탁관리업체):** 300세대 이상의 단지는 허가받은 전문 관리회사(위탁관리) 또는 자격 있는 인력을 갖춘 자치관리를 통해 관리되어야 한다. 관리회사는 유지보수, 청소, 보안, 주차 관리, 재정 행정 등 일상적 운영을 담당한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Wide_view_of_Nowon-gu_Apartment_buildings.jpg/1280px-Wide_view_of_Nowon-gu_Apartment_buildings.jpg" alt="입주자대표회의가 운영하는 서울 노원구의 아파트 단지들." loading="lazy" />
+<figcaption>입주자대표회의가 운영하는 서울 노원구의 아파트 단지들.<span class="credit">Ox1997cow, <a href="https://commons.wikimedia.org/wiki/File:Wide_view_of_Nowon-gu_Apartment_buildings.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 재정 관리
 
@@ -95,6 +101,11 @@ HOA는 정기 부과금(월별 또는 연간 회비)과 이례적 비용을 위�
 
 2021년 6월 24일 플로리다주 서프사이드에서 샹플랭 타워 사우스가 붕괴하여 98명이 사망한 사건은 콘도미니엄 구조물 유지보수 및 적립금 자금 조달의 심각한 결함을 드러냈다. 이 참사로 플로리다주는 SB 4-D(2022) 및 후속 법률을 제정하여 30년 이상(해안 지역은 25년 이상) 콘도미니엄 건물에 대한 의무적 구조물 검사, 구조물 부분에 대한 의무적 적립금 자금 조달(소유자가 적립금 면제를 투표할 수 있는 이전 능력 폐지), 공개 보고 요건을 갖춘 기초 검사를 의무화하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Champlain_Towers_South_%28Surfside%2C_Miami%2C_FL%29.jpg" alt="2021년 6월 부분 붕괴 이전의 플로리다주 서프사이드 챔플레인 타워 사우스." loading="lazy" />
+<figcaption>2021년 6월 부분 붕괴 이전의 플로리다주 서프사이드 챔플레인 타워 사우스.<span class="credit">Mapillary user Microsoft, <a href="https://commons.wikimedia.org/wiki/File:Champlain_Towers_South_(Surfside,_Miami,_FL).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 틀
@@ -112,6 +123,11 @@ WEMoG에 의해 도입된 주요 변경 사항:
 **강화된 관리 권한:** 관리인(Verwalter)은 공용 재산을 관리하고 외부에서 공동체를 대표하는 확대된 권한을 부여받았다(WEG 제9b조). 관리인은 특정 소유자 승인 없이 통상적 관리 조치를 수행할 수 있다.
 
 **리노베이션 및 현대화:** 개정은 리노베이션 및 현대화 조치에 대한 의사결정 규칙을 크게 자유화하였다. 단순 과반수 결의(einfache Mehrheitsbeschlüsse)가 에너지 효율 건물 업그레이드, 전기차 충전소 설치, 배리어프리 개조, 광섬유 브로드밴드 연결 등 대부분의 리노베이션 및 현대화 조치에 충분하게 되었다. 이전에는 이러한 조치의 상당수가 특별 다수결 또는 만장일치를 필요로 했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="2020년 주택소유권법 개정(WEMoG)을 의결한 연방의회가 있는 베를린 제국의회 의사당." loading="lazy" />
+<figcaption>2020년 주택소유권법 개정(WEMoG)을 의결한 연방의회가 있는 베를린 제국의회 의사당.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 거버넌스 구조
 
@@ -138,6 +154,11 @@ EU는 HOA 또는 콘도미니엄법을 조화시키지 않았으나, EU 에너�
 **재생에너지지침 (EU) 2018/2001:** 이 지침은 다세대 주거 건물을 포함한 건물에 재생에너지 시스템의 설치를 촉진한다. 이는 HOA 및 콘도미니엄 거버넌스에 영향을 미치며, 공용 재산에 태양광 패널 또는 기타 재생에너지 시스템의 설치에는 통상 집단적 승인이 필요하기 때문이다.
 
 **전기차 인프라:** 대체연료인프라지침 2014/94/EU 및 규정 (EU) 2023/1804는 주거 건물을 포함한 전기차 충전 인프라의 구축을 요구한다. 독일의 WEG 개정은 개별 소유자가 공용 주차 구역에 충전소 설치를 요구할 수 있도록 함으로써 이를 구체적으로 다루었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Berlaymont.jpg" alt="유럽연합 집행위원회 본부인 브뤼셀의 베를레몽 건물." loading="lazy" />
+<figcaption>유럽연합 집행위원회 본부인 브뤼셀의 베를레몽 건물.<span class="credit">Stern, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### ECHR와 커뮤니티 협회 권리
 

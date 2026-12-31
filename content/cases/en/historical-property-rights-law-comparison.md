@@ -4,7 +4,8 @@ name: "Property Rights: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Property Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Babylonian_Kassite_Kudurru_Boundary_Stone_Louvre_Museum.jpg/1280px-Babylonian_Kassite_Kudurru_Boundary_Stone_Louvre_Museum.jpg"
+imageCredit: "Ywpark2003, <a href=\"https://commons.wikimedia.org/wiki/File:Babylonian_Kassite_Kudurru_Boundary_Stone_Louvre_Museum.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Property_law"
 lastUpdated: "2026-03-16"
@@ -47,6 +48,11 @@ The Code of Hammurabi (c. 1754 BCE), inscribed on the famous diorite stele now i
 
 **Royal and ilkum land**: A significant category of property in Hammurabi's code was land granted as ilkum (service tenure) to soldiers and officials (Sections 26-41). Such land could not be sold or transferred to wives or daughters, and reverted to the palace if the holder failed to perform his service obligations (Section 30). This created an early form of conditional tenure remarkably parallel to later feudal grants.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="The stele of the Code of Hammurabi (c. 1754 BCE), Louvre." loading="lazy" />
+<figcaption>The stele of the Code of Hammurabi (c. 1754 BCE), Louvre.<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### Egyptian Property Law
 
 Ancient Egyptian property law, attested in demotic papyri and hieratic legal documents, developed along different lines. The Pharaoh theoretically owned all land in Egypt, but in practice three categories of land tenure existed: royal estates, temple lands, and private holdings. The Wilbour Papyrus (c. 1143 BCE, Ramesses V) provides extensive evidence of land holdings along a sixty-mile stretch of Middle Egypt, documenting complex patterns of institutional and private tenure.
@@ -62,6 +68,11 @@ Roman property law constitutes the single most influential body of property juri
 The central Roman property concept was dominium (sometimes called dominium ex iure Quiritium), which Bartolus de Saxoferrato later defined as ius de re corporali perfecte disponendi nisi lege prohibeatur -- the right of perfect disposal over a corporeal thing unless prohibited by law. Unlike later feudal conceptions, Roman dominium was conceived as absolute and unitary: there was one owner who held all rights in the thing.
 
 The Institutes of Gaius (c. 161 CE) distinguish between res mancipi (land in Italy, slaves, beasts of burden, and rural servitudes) and res nec mancipi (all other things). This distinction determined the required mode of transfer: res mancipi required the solemn ceremony of mancipatio before five witnesses and a libripens (scale-holder), while res nec mancipi could be transferred by simple traditio (delivery). This distinction, dating to the earliest period of Roman law, was finally abolished by Justinian in the 6th century CE.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Meister_von_San_Vitale_in_Ravenna_003.jpg/1280px-Meister_von_San_Vitale_in_Ravenna_003.jpg" alt="Emperor Justinian I and his court, mosaic in the Basilica of San Vitale, Ravenna (c. 547)." loading="lazy" />
+<figcaption>Emperor Justinian I and his court, mosaic in the Basilica of San Vitale, Ravenna (c. 547).<span class="credit">Meister von San Vitale in Ravenna, <a href="https://commons.wikimedia.org/wiki/File:Meister_von_San_Vitale_in_Ravenna_003.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Modes of Acquisition
 
@@ -151,6 +162,11 @@ Gewere operated differently from Roman possessio: it was more closely tied to th
 
 Within the manor, land was divided into the lord's demesne (cultivated directly for the lord) and tenant holdings. Villeins (serfs) held their land by custom of the manor, recorded in manorial court rolls, and could not alienate it without the lord's consent. Free tenants held by various tenures including knight service, sergeanty, socage, and frankalmoign (tenure in free alms, granted to religious houses). The complexity of these arrangements is documented in treatises such as Bracton's *De Legibus et Consuetudinibus Angliae* (c. 1235) and the Sachsenspiegel.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg" alt="Peasants sowing and harrowing below the Louvre, October page of the Très Riches Heures du duc de Berry (c. 1412–1416)." loading="lazy" />
+<figcaption>Peasants sowing and harrowing below the Louvre, October page of the Très Riches Heures du duc de Berry (c. 1412–1416).<span class="credit">Limbourg brothers / Barthélemy d'Eyck, <a href="https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Mortmain and Church Property
 
 The accumulation of land by religious houses, which held property in perpetuity and paid no feudal incidents (relief, wardship, marriage), was a persistent concern. England's Statute of Mortmain (De Religiosis, 1279) prohibited alienation of land to religious corporations without royal license. Similar restrictions appeared across Europe, reflecting the tension between religious institutions' desire to accumulate property and the feudal system's dependence on incidents payable upon transfer and death.
@@ -169,6 +185,11 @@ After the Norman Conquest of 1066, William I imposed the fiction that all land i
 - **Villeinage**: unfree tenure, where the villein held at the lord's will by custom of the manor
 
 The Statute Quia Emptores (1290) prohibited subinfeudation (the creation of new mesne tenures), requiring instead that all transfers be by substitution, effectively freezing the feudal hierarchy. This statute remains in force in England today and was fundamental to simplifying land ownership.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Domesday-book-1804x972.jpg/1280px-Domesday-book-1804x972.jpg" alt="The Domesday Book (1086), the great survey of landholding ordered by William the Conqueror." loading="lazy" />
+<figcaption>The Domesday Book (1086), the great survey of landholding ordered by William the Conqueror.<span class="credit">Andrews, William, <a href="https://commons.wikimedia.org/wiki/File:Domesday-book-1804x972.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### The Doctrine of Estates
 

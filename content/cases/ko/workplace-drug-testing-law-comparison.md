@@ -4,7 +4,8 @@ name: "직장 내 약물 검사: 다국가 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["개인정보법", "고용법", "공중보건"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/US_Navy_010717-N-1350W-002_Drug_screening_lab_prepares_samples.jpg/1280px-US_Navy_010717-N-1350W-002_Drug_screening_lab_prepares_samples.jpg"
+imageCredit: "U.S. Navy photo by Photographer’s Mate 2nd Class Jim Watson, <a href=\"https://commons.wikimedia.org/wiki/File:US_Navy_010717-N-1350W-002_Drug_screening_lab_prepares_samples.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Drug_test"
 lastUpdated: "2026-03-11"
@@ -92,6 +93,11 @@ lastUpdated: "2026-03-11"
 
 **Chandler v. Miller, 520 U.S. 305 (1997):** 법원은 주 공직 후보자에게 약물 검사를 통과하도록 요구하는 조지아주의 요건을 무효화하며, 이 맥락에서 무혐의 검사를 정당화할 충분한 특별 필요가 없다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="미국 연방대법원 청사" loading="lazy" />
+<figcaption>Skinner 사건과 Von Raab 사건(1989)에서 철도·세관 직원의 약물검사를 합헌으로 본 미국 연방대법원.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 주별 규제
 
 주법은 상당히 다양하다:
@@ -169,6 +175,11 @@ DOT 규제 직위는 주의 합법화에 관계없이 연방 대마초 검사 �
 - 이러한 침해는 "법률에 의해야" 하고, 정당한 목적을 추구하며, "민주사회에서 필요한" 것이어야 한다
 - 국가는 검사의 적절한 범위를 결정하는 데 재량의 여지를 향유한다
 - 안전 민감 근로자에 대한 검사는 일반적으로 허용되며, 일반 근로자에 대한 검사는 강화된 정당화를 요구한다
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="유럽인권재판소 법정" loading="lazy" />
+<figcaption>Madsen v. Denmark, Wretlund v. Sweden 사건에서 안전 관련 직무 종사자의 약물검사가 제8조와 양립한다고 본 유럽인권재판소의 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### GDPR과 건강 데이터
 

@@ -4,7 +4,8 @@ name: "탄소 가격 책정 메커니즘: 관할권 간 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "환경법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Heinersbr%C3%BCck%2C_view_to_J%C3%A4nschwalde_Power_Station.jpg/1280px-Heinersbr%C3%BCck%2C_view_to_J%C3%A4nschwalde_Power_Station.jpg"
+imageCredit: "Dguendel, <a href=\"https://commons.wikimedia.org/wiki/File:Heinersbr%C3%BCck,_view_to_J%C3%A4nschwalde_Power_Station.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carbon_tax"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-16"
 ### 법적 프레임워크
 
 한국은 주요 산업 경제이자 상당한 배출국으로서, 기후 정책의 핵심으로 종합적인 배출권 거래 시스템을 개발해왔다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="부산의 한국거래소 건물" loading="lazy" />
+<figcaption>배출권거래제(K-ETS)의 할당배출권(KAU)은 부산에 본사를 둔 한국거래소(KRX)에서 거래된다.<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **탄소중립·녹색성장 기본법(2022):** 이 포괄적 법률은 한국의 2050 탄소 중립 목표와 2018년 대비 40% 감축이라는 2030 국가결정기여(NDC)를 설정한다. 이 법은 K-ETS를 포함한 기후 정책 수단의 법적 근거를 제공한다.
 
@@ -102,6 +108,11 @@ PROVE IT Act(S. 1863, 2023년 발의)는 DOE에 주요 상품의 국내외 생�
 
 BEHG의 수입은 기후 및 전환 기금(Klima- und Transformationsfonds, KTF)으로 투입되어 다음을 재원으로 한다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Detlev-Rohwedder-Haus_2015.jpg/1280px-Detlev-Rohwedder-Haus_2015.jpg" alt="연방재무부가 있는 베를린의 데틀레프 로베더 하우스" loading="lazy" />
+<figcaption>연료배출권거래법(BEHG) 수입은 베를린의 연방재무부가 관리하는 연방 기후·전환기금(KTF)으로 들어간다.<span class="credit">Perituss, <a href="https://commons.wikimedia.org/wiki/File:Detlev-Rohwedder-Haus_2015.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **건물 에너지 효율:** 에너지 효율적 건물 리모델링을 위한 연방 지원(Bundesförderung für effiziente Gebäude, BEG).
 
 **교통 탈탄소화:** 전기차 구매 지원(Umweltbonus, 2023년 폐지), 충전 인프라, 철도 투자.
@@ -119,6 +130,11 @@ EU ETS 비용(시설 대상)과 BEHG 비용(연료 대상)의 이중 노출은 �
 ### EU 배출권 거래 시스템(EU ETS)
 
 Directive 2003/87/EC에 의해 설립되고 여러 차례 개혁된 EU ETS는 세계 최대의 탄소 시장이다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="유럽연합 집행위원회 본부인 브뤼셀의 베를레몽 빌딩" loading="lazy" />
+<figcaption>브뤼셀의 유럽연합 집행위원회는 EU ETS의 역내 배출 총량을 정하고 배출권 경매를 감독한다.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **적용 범위 및 상한:** EU ETS는 모든 27개 EU 회원국과 아이슬란드, 리히텐슈타인, 노르웨이에 걸쳐 발전, 제조업, EU 역내 항공 부문의 약 10,000개 시설을 포괄한다. 상한은 2030년까지 2005년 수준 대비 62% 감축을 달성하기 위해 연간 4.3%의 선형 감축 계수(2024년부터, 기존 2.2%에서 상향)로 감소한다.
 
@@ -149,6 +165,11 @@ Fit for 55 패키지는 기존 EU ETS에 포함되지 않는 건물, 도로 교�
 ### ECHR와 기후 의무
 
 **KlimaSeniorinnen v. Switzerland (Application No. 53600/20, Grand Chamber, 2024):** 획기적인 대재판부 판결은 스위스가 기후변화에 대처하기 위한 적절한 조치를 채택하지 못하여 ECHR 제8조(사생활 및 가족생활을 존중받을 권리)를 위반했다고 판시했다. 법원은 협약이 국가에게 기후변화의 영향을 완화할 수 있는 규정과 조치를 채택하고 이행할 것을 요구한다고 확립하여, 탄소 가격 책정 메커니즘의 법적 기반을 강화하는 기후 행동의 인권적 근거를 제공했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 청사" loading="lazy" />
+<figcaption>스트라스부르의 대재판부는 KlimaSeniorinnen v. Switzerland(2024)에서 제8조가 실효적인 기후변화 완화 조치를 요구한다고 판단했다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

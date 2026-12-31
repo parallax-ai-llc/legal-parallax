@@ -4,7 +4,8 @@ name: "인권: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사"
 occupation: ["법제사", "비교법", "법철학"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg/1280px-Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg"
+imageCredit: "Jean-Jacques-François Le Barbier, <a href=\"https://commons.wikimedia.org/wiki/File:Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights"
 lastUpdated: "2026-03-16"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-16"
 
 키케로(기원전 106-43)는 보편적 인간 존엄에 관한 고대의 가장 영향력 있는 진술을 표명하였다. *De Legibus*(I.10.28-30)에서 키케로는 국적에 관계없이 모든 인간이 동일한 자연법에 복종하게 하는 공통의 이성적 본성을 공유한다고 주장하였다: "인간 사회를 함께 묶고 하나의 단일 법 -- 명령과 금지에 있어서의 올바른 이성인 그 법 -- 에 의해 수립되는 하나의 단일 정의가 있다." *De Officiis*(III.6.27)에서 키케로는 "인간과 인간 사이에 종류의 차이는 없다"고 선언하였는데, 이는 시민과 비시민, 자유인과 노예 사이의 통상적인 로마의 구분을 초월하는 보편주의적 진술이었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Bust_of_Cicero_%281st-cent._BC%29_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg/1280px-Bust_of_Cicero_%281st-cent._BC%29_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg" alt="로마 카피톨리니 박물관의 키케로 흉상." loading="lazy" />
+<figcaption>로마 카피톨리니 박물관의 키케로 흉상.<span class="credit">José Luiz, <a href="https://commons.wikimedia.org/wiki/File:Bust_of_Cicero_(1st-cent._BC)_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 로마법 개념
 
 로마법은 이후 인권 옹호에 원용될 여러 개념을 발전시켰다:
@@ -56,6 +62,11 @@ lastUpdated: "2026-03-16"
 ### 장펑춘과 세계인권선언
 
 현대 인권 체계에 대한 중국 철학의 기여는 유엔 인권위원회 중국 대표이자 UDHR의 주요 기초자 중 한 명인 장펑춘(張彭春, 1892-1957)에 의해 체현된다. 장펑춘은 선언이 서양의 자연법 및 계몽주의 사상뿐만 아니라 인(仁)의 유교적 개념과 도덕적 수양의 능력도 반영해야 한다고 주장하였다. 그는 UDHR의 철학적 기반을 순전히 서양적 틀을 넘어 확장하는 데 결정적 역할을 하였으며, 제1조에 이성과 함께 "양심"(양심, 良心)의 포함을 주장하였다: "모든 인간은 태어날 때부터 자유롭고 그 존엄과 권리에 있어 평등하다. 인간은 이성과 양심을 부여받았으며 서로 형제의 정신으로 행동하여야 한다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ec/%E5%BC%A0%E5%BD%AD%E6%98%A5.jpg" alt="세계인권선언 기초위원회 부위원장 장펑춘." loading="lazy" />
+<figcaption>세계인권선언 기초위원회 부위원장 장펑춘.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:%E5%BC%A0%E5%BD%AD%E6%98%A5.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 아시아적 가치 논쟁
 
@@ -97,17 +108,32 @@ lastUpdated: "2026-03-16"
 
 아메리카 대륙의 스페인 정복은 인권의 보편성에 관한 최초의 주요 유럽 논쟁을 촉발하였다. 도미니크 수도회 수사 바르톨로메 데 라스 카사스(1484-1566)는 아메리카 원주민이 유럽인과 동일한 자연권을 보유하며 스페인의 정복은 부당하다고 열정적으로 주장하였다. 그의 상대자인 후안 히네스 데 세풀베다(1494-1573)는 아리스토텔레스의 자연적 노예론을 원용하여 원주민이 스페인 통치로부터 이익을 얻는 자연적 노예라고 주장하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Fray_Bartolom%C3%A9_de_las_Casas.jpg" alt="바야돌리드 논쟁에서 원주민의 인간성을 옹호한 바르톨로메 데 라스 카사스." loading="lazy" />
+<figcaption>바야돌리드 논쟁에서 원주민의 인간성을 옹호한 바르톨로메 데 라스 카사스.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Fray_Bartolom%C3%A9_de_las_Casas.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 살라망카 대학에서 강의한 프란시스코 데 비토리아(1483-1546경)는 이미 *De Indis*(1532)에서 원주민이 자연법에 의한 자신들 토지의 진정한 소유자이며, 스페인은 종교적 차이에 근거한 정복권을 갖지 않는다고 주장하였다. 토미스트적 자연법에 근거한 비토리아의 논변은 -- 식민 지배에 대한 보편적 정의 원칙의 적용에서 -- 이정표를 대표하며, 국제법과 인권 양자의 기초로 종종 인용된다.
 
 ### 마그나 카르타와 중세적 자유
 
 영국의 마그나 카르타(1215)는 보편적 인권 문서와는 거리가 있으나(귀족과 자유인의 특권을 보호하였지 모든 사람의 권리를 보호한 것은 아니었다), 인권 전통에서 기초가 될 원칙들을 확립하였다: 자유인은 "동료의 합법적 판결이나 국법에 의하지 않고는" 투옥, 재산 박탈, 파괴되어서는 아니 된다(제39장); 정의는 매매, 부인, 지연되어서는 아니 된다(제40장). 본래 특정 계급에 국한되었던 이러한 적법 절차와 사법 접근의 원칙은 이후 수세기에 걸쳐 점진적으로 보편화될 것이었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/1280px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg" alt="대영도서관 소장 1215년 마그나 카르타 사본." loading="lazy" />
+<figcaption>대영도서관 소장 1215년 마그나 카르타 사본.<span class="credit">Barons and King John of England, <a href="https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 근대 초기 및 계몽주의의 발전
 
 ### 영국 권리장전(1689)
 
 명예혁명에 이어 제정된 영국 권리장전은 이후 선언들에 직접적으로 영향을 미친 핵심 시민적·정치적 권리를 확립하였다: 국왕의 법에 대한 간섭으로부터의 자유; 의회의 동의 없는 과세로부터의 자유; 국왕에 대한 청원의 자유; 잔인하고 이례적인 형벌로부터의 자유; 의회에서의 언론의 자유; 무기 소지의 권리(개신교도에 한하여). 범위는 제한적이었으나(주로 의회와 개신교도에 적용), 권리장전은 권리가 정부 권력에 대한 법적 제약이라는 원칙을 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/English_Bill_of_Rights_of_1689.jpg" alt="1689년 영국 권리장전." loading="lazy" />
+<figcaption>1689년 영국 권리장전.<span class="credit">Parliament of the United Kingdom, <a href="https://commons.wikimedia.org/wiki/File:English_Bill_of_Rights_of_1689.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 버지니아 권리선언(1776)
 
@@ -118,6 +144,11 @@ lastUpdated: "2026-03-16"
 ### 독립선언서(1776)
 
 토마스 제퍼슨의 독립선언서(1776년 7월 4일)는 로크적 자연권 철학을 가장 유명한 형태로 표현하였다: "우리는 이 진리가 자명하다고 본다. 모든 인간은 평등하게 창조되었으며, 조물주로부터 양도할 수 없는 일정한 권리를 부여받았으며, 이 권리에는 생명, 자유, 행복 추구가 포함된다. -- 이 권리를 보장하기 위하여 인간 사이에 정부가 수립되며, 정부는 피치자의 동의로부터 정당한 권력을 얻는다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg/1280px-Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg" alt="독립선언서 제출 장면을 그린 존 트럼벌의 그림." loading="lazy" />
+<figcaption>독립선언서 제출 장면을 그린 존 트럼벌의 그림.<span class="credit">John Trumbull, <a href="https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_(1819),_by_John_Trumbull.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 선언의 보편주의적 표현 -- "모든 인간" -- 은 노예 제도의 현실 그리고 여성과 원주민의 정치 공동체로부터의 배제와 극명한 긴장 속에 있었다. 보편적 열망과 특수적 배제 사이의 이 긴장은 이후 2세기에 걸쳐 권리 주장의 확장을 추동할 것이었다.
 
@@ -135,6 +166,11 @@ lastUpdated: "2026-03-16"
 ### 아이티 혁명과 선언(1804)
 
 아이티 혁명(1791-1804) -- 역사상 유일하게 성공한 노예 혁명 -- 은 계몽주의의 배타적 보편주의에 대한 가장 급진적인 도전을 낳았다. 생도맹그의 노예 인구는 프랑스 선언의 원칙에 고무되었으나 그 혜택에서는 배제되어, 선언의 보편주의적 수사를 액면 그대로 받아들이고 자유와 독립을 위한 13년간의 전쟁을 벌였다. 루이 펠릭스 부아롱-토네르가 기초한 아이티 독립선언(1804년 1월 1일)은 아이티를 이전 노예들이 세운 세계 최초의 국가로 선포하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/32/G%C3%A9n%C3%A9ral_Toussaint_Louverture.jpg" alt="아이티 혁명의 지도자 투생 루베르튀르." loading="lazy" />
+<figcaption>아이티 혁명의 지도자 투생 루베르튀르.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:G%C3%A9n%C3%A9ral_Toussaint_Louverture.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 1805년 아이티 헌법은 "모든 시민은 흑인이라는 총칭으로 알려진다"(제14조)고 선언하였는데, 이는 식민지 노예제를 규정하던 인종 범주의 급진적 전도였으며, 노예제를 영구적으로 폐지하였다. 아이티 혁명은 보편적 권리의 수사가 일단 발화되면 그 유럽인 저자들이 의도하였던 인종적 경계 내에 봉쇄될 수 없음을 증명하였다.
 
@@ -162,6 +198,11 @@ lastUpdated: "2026-03-16"
 ### 세계인권선언(1948)
 
 유엔 총회가 1948년 12월 10일 채택한 UDHR은 본 문서에서 추적한 긴 역사적 발전의 정점을 대표한다. 세계 주요 법적·철학적 전통을 대표하는 위원회가 기초한 UDHR은 인종, 성별, 언어, 종교, 국적의 구분 없이 "인류 가족의 모든 구성원"에게 귀속되는 포괄적인 권리 체계를 최초로 선포하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Eleanor_Roosevelt_UDHR.jpg/1280px-Eleanor_Roosevelt_UDHR.jpg" alt="세계인권선언을 들고 있는 엘리너 루스벨트." loading="lazy" />
+<figcaption>세계인권선언을 들고 있는 엘리너 루스벨트.<span class="credit">FDR Presidential Library &amp; Museum, <a href="https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt_UDHR.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 UDHR의 30개 조항은 시민적·정치적 권리(제1-21조: 존엄, 평등, 생명, 자유, 안전, 노예제 및 고문 금지, 적법 절차, 사생활, 이동의 자유, 망명, 국적, 혼인, 재산, 사상, 표현, 집회, 정치 참여)와 경제적·사회적·문화적 권리(제22-27조: 사회보장, 근로, 휴식, 적절한 생활 수준, 교육, 문화 참여, 지적재산 보호) 양쪽을 포괄한다.
 

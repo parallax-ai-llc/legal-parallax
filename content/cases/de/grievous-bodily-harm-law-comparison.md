@@ -4,7 +4,8 @@ name: "Schwere Körperverletzung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafrecht", "Gewaltdelikte", "Personenschadenrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg/1280px-Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg"
+imageCredit: "Joe Gratz, <a href=\"https://commons.wikimedia.org/wiki/File:Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Grievous_bodily_harm"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Schwere Körperverletzung -- die Zufügung erheblicher körperlicher Verletzunge
 ### Rechtlicher Rahmen
 
 Das südkoreanische Strafgesetz etabliert ein abgestuftes System von Körperverletzungsdelikten und unterscheidet zwischen einfacher Körperverletzung (상해, Artikel 257), schwerer Körperverletzung (중상해, Artikel 258) und Körperverletzung mit Todesfolge (상해치사, Artikel 259).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Der Oberste Gerichtshof Koreas in Seocho, Seoul." loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas in Seocho, Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Artikel 258(1) (중상해):** "Wer einem anderen schwere körperliche Verletzungen zufügt, wird mit Freiheitsstrafe von nicht weniger als einem Jahr und nicht mehr als zehn Jahren bestraft."
 
@@ -137,6 +143,11 @@ Das deutsche Strafrecht bietet einen besonders detaillierten und systematischen 
 
 **BGH 4 StR 441/13:** Das Gericht klärte die Definition der "dauerhaften erheblichen Entstellung" nach § 226(1) Nr. 6 und entschied, dass die Entstellung objektiv auffällig und beständig sein muss -- vorübergehende Schwellungen oder Blutergüsse erfüllen den Tatbestand nicht, wohl aber unter normalen Bedingungen sichtbare ausgeprägte Narben.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="Der Bundesgerichtshof in Karlsruhe, dessen Rechtsprechung die schweren Folgen im Sinne von § 226 StGB konkretisiert." loading="lazy" />
+<figcaption>Der Bundesgerichtshof in Karlsruhe, dessen Rechtsprechung die schweren Folgen im Sinne von § 226 StGB konkretisiert.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BGH 1 StR 354/16:** Das Gericht behandelte die Unterscheidung zwischen gefährlicher Körperverletzung (§ 224) und schwerer Körperverletzung (§ 226) und entschied, dass die Anwendung einer lebensgefährdenden Methode (§ 224(1) Nr. 5) nicht automatisch eine schwere Körperverletzung darstellt; die Folge muss unabhängig eine der in § 226 aufgezählten Kategorien erfüllen.
 
 ## EMRK & EU
@@ -144,6 +155,11 @@ Das deutsche Strafrecht bietet einen besonders detaillierten und systematischen 
 ### Europäischer Gerichtshof für Menschenrechte
 
 Der EGMR hat eine robuste Rechtsprechung zu staatlichen Verpflichtungen bei schweren Körperverletzungen entwickelt, hauptsächlich nach Artikeln 3 und 8:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Artikel 3 -- Verbot unmenschlicher oder erniedrigender Behandlung:**
 
@@ -163,6 +179,11 @@ Die Richtlinie legt Mindeststandards für die Rechte, Unterstützung und den Sch
 ### Istanbul-Konvention
 
 Die Istanbul-Konvention verpflichtet die Vertragsstaaten, körperliche Gewalt unter Strafe zu stellen (Artikel 35) und sicherzustellen, dass alle von der Konvention abgedeckten Formen der Gewalt, einschließlich schwerer Körperverletzung im häuslichen Kontext, ex officio verfolgbar sind.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="Der Europapalast in Straßburg, Sitz des Europarats, der 2011 die Istanbul-Konvention annahm." loading="lazy" />
+<figcaption>Der Europapalast in Straßburg, Sitz des Europarats, der 2011 die Istanbul-Konvention annahm.<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### EU-Rahmenbeschluss 2008/841/JI
 

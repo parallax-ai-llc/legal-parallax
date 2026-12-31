@@ -4,7 +4,8 @@ name: "水权与沿岸权利法：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "环境法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Horseshoe_Bend_13_February_2023.jpg/1280px-Horseshoe_Bend_13_February_2023.jpg"
+imageCredit: "Charles Wang, <a href=\"https://commons.wikimedia.org/wiki/File:Horseshoe_Bend_13_February_2023.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Riparian_water_rights"
 lastUpdated: "2026-03-16"
@@ -72,6 +73,11 @@ lastUpdated: "2026-03-16"
 
 **学说：** 先占用学说源自1849年加利福尼亚淘金热时期的矿营，根据占用的时间优先顺序和有益使用来分配水权。基本原则——"先到者优先"——意味着在缺水期间，先占者优先于后占者，无论用水地点与水源的相对位置如何。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Arizona_cap_canal.jpg" alt="输送科罗拉多河水的中亚利桑那工程运河。" loading="lazy" />
+<figcaption>输送科罗拉多河水的中亚利桑那工程运河。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Arizona_cap_canal.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **要素：** 有效的占用需要：（1）占用意图；（2）从自然水源实际引水（尽管许多州已放宽了河道内流量权利的这一要求）；（3）用于有益使用（包括家庭、农业、工业、市政、采矿以及日益增多的娱乐和环境用途）；以及（4）在大多数州，遵守州的法定占用程序（通常是向州工程师或水务委员会提交申请）。
 
 **有益使用：** 水权的衡量标准，界定了占用的数量和目的。未用于有益使用的水权可被没收或放弃。"用进废退"的原则因不鼓励节水而受到批评，多个州已颁布法规保护通过节水措施节省的水免受没收索赔。
@@ -81,6 +87,11 @@ lastUpdated: "2026-03-16"
 ### 联邦水法
 
 **Winters学说（联邦保留权利）：** 根据*Winters v. United States*, 207 U.S. 564 (1908)案，当联邦政府从公共领域保留土地（包括印第安人保留地、国家公园、军事保留地和国家森林）时，隐含保留了足以实现保留目的的用水量。保留权利一般优先于保留日期之后设立的所有占用权利。部落保留水权仍然是西部水法中最重要和最具争议的问题之一，已通过《亚利桑那水权和解法》（2004年）、《乌鸦部落水权和解法》（2010年）和其他国会立法达成了重大的量化和解。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/HooverDamFrontWater.jpg" alt="科罗拉多河上的胡佛水坝。" loading="lazy" />
+<figcaption>科罗拉多河上的胡佛水坝。<span class="credit">Bureau of Reclamation, <a href="https://commons.wikimedia.org/wiki/File:HooverDamFrontWater.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **《清洁水法》（33 U.S.C. § 1251 et seq.）：** 《清洁水法》通过国家污染物排放消除系统（NPDES）许可计划管理水质，但不直接分配水量。然而，《清洁水法》关于维持水质标准和指定用途的要求通过设定废水同化的最低流量要求间接影响水资源分配。
 
@@ -129,6 +140,11 @@ lastUpdated: "2026-03-16"
 ### 防洪保护
 
 2002年易北河洪水和2013年中欧洪水促成了重大的立法改革。《第二防洪保护法》（Hochwasserschutzgesetz II，2017年）通过划定洪水风险区域（Überschwemmungsgebiete，WHG第76条）、限制洪泛区建设、要求市政编制洪水风险管理计划以及授权为洪水滞留区强制征收财产来加强洪水风险管理。气候变化适应已成为德国水政策的核心要素。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Cologne_%28K%C3%B6ln%29_Rhine_River_view_b.jpg/1280px-Cologne_%28K%C3%B6ln%29_Rhine_River_view_b.jpg" alt="科隆的莱茵河。" loading="lazy" />
+<figcaption>科隆的莱茵河。<span class="credit">Neuwieser; derivative work: Georgfotoart, <a href="https://commons.wikimedia.org/wiki/File:Cologne_(K%C3%B6ln)_Rhine_River_view_b.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## 欧洲人权法院与欧盟
 

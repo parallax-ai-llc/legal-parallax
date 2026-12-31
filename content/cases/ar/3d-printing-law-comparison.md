@@ -4,7 +4,8 @@ name: "قانون الطباعة ثلاثية الأبعاد: مقارنة عب�
 date: "2026-03-16"
 nationality: "عالمي"
 occupation: ["تحليل قانوني", "قانون مقارن", "قانون التكنولوجيا"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Prusa_i3_3D_Printer_-_Reprap_-_Completed.jpg/1280px-Prusa_i3_3D_Printer_-_Reprap_-_Completed.jpg"
+imageCredit: "John Abella, <a href=\"https://commons.wikimedia.org/wiki/File:Prusa_i3_3D_Printer_-_Reprap_-_Completed.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/3D_printing"
 lastUpdated: "2026-03-16"
@@ -63,6 +64,11 @@ lastUpdated: "2026-03-16"
 
 لا تمتلك الولايات المتحدة تشريعاً مخصصاً للطباعة ثلاثية الأبعاد، وتطبق الأطر القانونية القائمة على التحديات المتعددة لهذه التقنية.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Liberator.3d.gun.vv.01.jpg/1280px-Liberator.3d.gun.vv.01.jpg" alt="مسدس «ليبريتور» أحادي الطلقة الذي صممته شركة Defense Distributed عام 2013 ويُطبع بالكامل تقريبًا من البلاستيك." loading="lazy" />
+<figcaption>مسدس «ليبريتور» أحادي الطلقة الذي صممته شركة Defense Distributed عام 2013 ويُطبع بالكامل تقريبًا من البلاستيك.<span class="credit">Vvzvlad, <a href="https://commons.wikimedia.org/wiki/File:Liberator.3d.gun.vv.01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **الملكية الفكرية:**
 
 - **قانون البراءات (35 U.S.C.):** يحدث الانتهاك المباشر بموجب المادة 271(a) عندما يقوم شخص بتصنيع أو استخدام أو بيع اختراع حاصل على براءة دون ترخيص. ويُشكّل تصنيع جسم مطبوع ثلاثياً يجسّد اختراعاً حاصلاً على براءة انتهاكاً مباشراً. وتنشأ أسئلة أكثر تعقيداً بشأن الانتهاك غير المباشر: قد تطال المادة 271(b) (التحريض) والمادة 271(c) (الانتهاك بالمساهمة) توزيع ملفات CAD التي تمكّن الآخرين من طباعة أجسام حاصلة على براءة ثلاثياً. وقد يكون موزع ملف CAD مسؤولاً عن التحريض إذا كان يقصد تحديداً تشجيع انتهاك البراءة، أو عن الانتهاك بالمساهمة إذا لم يكن لملف CAD استخدام جوهري غير منتهك.
@@ -72,6 +78,11 @@ lastUpdated: "2026-03-16"
 ### الأسلحة النارية المطبوعة ثلاثياً
 
 **قانون الأسلحة النارية غير القابلة للكشف (18 U.S.C. Section 922(p)):** يحظر تصنيع أو استيراد أو بيع أو شحن أو تسليم أو حيازة أو نقل أو استلام أي سلاح ناري غير قابل للكشف بواسطة أجهزة الكشف عن المعادن أو لا يولّد صورة قابلة للتمييز عن الأجسام الأخرى عند فحصه بأجهزة الأشعة السينية. صدر القانون عام 1988 وأُعيد تفويضه دورياً، وتطبيقه على الأسلحة النارية المطبوعة ثلاثياً (الكثير منها بلاستيكي) يُعد مصدر قلق رئيسي.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/3-D_Printing_at_FDA_%288215%29.jpg/1280px-3-D_Printing_at_FDA_%288215%29.jpg" alt="باحثون في إدارة الغذاء والدواء الأمريكية يفحصون مكونات أجهزة طبية مطبوعة بتقنية ثلاثية الأبعاد في مختبرها." loading="lazy" />
+<figcaption>باحثون في إدارة الغذاء والدواء الأمريكية يفحصون مكونات أجهزة طبية مطبوعة بتقنية ثلاثية الأبعاد في مختبرها.<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:3-D_Printing_at_FDA_(8215).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Defense Distributed v. U.S. Department of State:** سعت Defense Distributed، التي أسسها Cody Wilson، إلى نشر ملفات CAD لأسلحة نارية قابلة للطباعة ثلاثياً عبر الإنترنت. حظرت وزارة الخارجية الأمريكية النشر في البداية بموجب ITAR، بحجة أن الملفات تُشكّل مواد دفاعية يتطلب تصديرها ترخيصاً. في عام 2018، سوّت وزارة الخارجية القضية، مما سمح فعلياً بالنشر، لكن عدة ولايات (بقيادة واشنطن) حصلت على أوامر قضائية تمنع التوزيع. أثارت القضية أسئلة جوهرية حول التقاطع بين التعديل الأول وضوابط تصدير الأسلحة وتكنولوجيا التصنيع الرقمي.
 
@@ -96,6 +107,11 @@ lastUpdated: "2026-03-16"
 ### الإطار القانوني
 
 تنظم ألمانيا الطباعة ثلاثية الأبعاد ضمن الإطار التنظيمي للاتحاد الأوروبي، مع توفير القانون المحلي خصوصية إضافية في مجال الأسلحة النارية وسلامة المنتجات.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/3-D_Printed_Prosthetic_Hand_%285229%29_%2818306292659%29.jpg/1280px-3-D_Printed_Prosthetic_Hand_%285229%29_%2818306292659%29.jpg" alt="يد صناعية مطبوعة بتقنية ثلاثية الأبعاد؛ إذ تُعد الأجهزة الطبية المخصصة من أسرع استخدامات التصنيع بالإضافة نموًا." loading="lazy" />
+<figcaption>يد صناعية مطبوعة بتقنية ثلاثية الأبعاد؛ إذ تُعد الأجهزة الطبية المخصصة من أسرع استخدامات التصنيع بالإضافة نموًا.<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:3-D_Printed_Prosthetic_Hand_(5229)_(18306292659).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **الملكية الفكرية:**
 
@@ -138,6 +154,11 @@ lastUpdated: "2026-03-16"
 ### نظام الآلات الأوروبي (Regulation (EU) 2023/1230)
 
 يحل محل توجيه الآلات 2006/42/EC اعتباراً من يناير 2027، وينطبق نظام الآلات الجديد على الطابعات ثلاثية الأبعاد نفسها كآلات وعلى المنتجات المطبوعة ثلاثياً التي تُشكّل آلات أو مكونات آلات. يتطلب النظام تقييم المطابقة وعلامة CE، مع اهتمام خاص بعمليات التصنيع بالإضافة التي قد تؤثر على السلامة الهيكلية لقطع الآلات.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="قاعة الجلسات العامة للبرلمان الأوروبي في ستراسبورغ." loading="lazy" />
+<figcaption>قاعة الجلسات العامة للبرلمان الأوروبي في ستراسبورغ.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### الملكية الفكرية على المستوى الأوروبي
 

@@ -4,7 +4,8 @@ name: "Zölle: Rechtsvergleichende Analyse"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Handelsrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Hamburg_Hafen_Containerterminal.jpg/1280px-Hamburg_Hafen_Containerterminal.jpg"
+imageCredit: "Raimond Spekking, <a href=\"https://commons.wikimedia.org/wiki/File:Hamburg_Hafen_Containerterminal.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Customs_duty"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ Zölle -- Abgaben, die auf Waren beim Überschreiten nationaler Grenzen erhoben 
 ### Rechtsrahmen
 
 Südkoreas Zollregime wird durch das Zollgesetz (관세법, Gesetz Nr. 19929), das Zolltarifgesetz (관세율표) und zahlreiche untergeordnete Verordnungen geregelt. Der koreanische Zolldienst (관세청), eine Behörde des Ministeriums für Wirtschaft und Finanzen, verwaltet die Zollerhebung, Vollstreckung und Grenzkontrolle. Südkoreas Zolltarif folgt dem Harmonisierten System der Weltzollorganisation, erweitert auf einen 10-stelligen nationalen Code (HSK).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Busan_Port_%281%29.jpg/1280px-Busan_Port_%281%29.jpg" alt="Containerterminals im Hafen von Busan, Südkorea" loading="lazy" />
+<figcaption>Busan, Südkoreas größter Hafen, ist ein Haupttor für Waren, die der Korea Customs Service nach dem Zollgesetz abfertigt.<span class="credit">Busan Metropolitan city, <a href="https://commons.wikimedia.org/wiki/File:Busan_Port_(1).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Zollstruktur
 
@@ -113,6 +119,11 @@ Die International Trade Administration (ITA) des Handelsministeriums bestimmt di
 
 **United States v. Mead Corp., 533 U.S. 218 (2001):** Der Supreme Court entschied, dass die Tarifierungsentscheidungen der CBP keinen Chevron-Deference, sondern Skidmore-Respekt verdienen, und legte damit den Maßstab für die gerichtliche Überprüfung von Zolltarifierungsentscheidungen fest.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>In United States v. Mead Corp. (2001) entschied der U.S. Supreme Court, dass Tarifierungsentscheidungen der CBP nur Skidmore-Beachtung und keine Chevron-Deference genießen.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Algoma Steel Corp. v. United States, 865 F.2d 240 (Fed. Cir. 1989):** Der Federal Circuit etablierte den Substantial-Evidence-Maßstab zur Überprüfung von ITC-Schädigungsfeststellungen in Antidumpingfällen.
 
 **Nippon Steel Corp. v. United States, 337 F.3d 1373 (Fed. Cir. 2003):** Klärte den Maßstab für die Überprüfung der Dumpingmargenberechnungen des Handelsministeriums und verlangte die Stützung durch substanzielle Beweise.
@@ -122,6 +133,11 @@ Die International Trade Administration (ITA) des Handelsministeriums bestimmt di
 ### Rechtsrahmen
 
 Als EU-Mitgliedstaat unterhält Deutschland keinen eigenständigen Zolltarif. Die gemeinsame Handelspolitik der EU nach Artikel 207 AEUV überträgt die ausschließliche Zuständigkeit für Zollangelegenheiten der Europäischen Union. Der Unionszollkodex (UZK, Verordnung 952/2013), der den Zollkodex der Gemeinschaften (Verordnung 2913/92) am 1. Mai 2016 ersetzte, bildet den umfassenden Rechtsrahmen. Die nationale Zollverwaltung Deutschlands (Zoll) untersteht dem Bundesministerium der Finanzen und betreibt 43 Hauptzollämter.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Berlaymont-Gebäude, Sitz der Europäischen Kommission in Brüssel" loading="lazy" />
+<figcaption>Nach Art. 207 AEUV liegt die Zuständigkeit für Zollfragen ausschließlich bei der EU; seit dem 1. Mai 2016 gilt der Zollkodex der Union.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Gemeinsamer Außenzolltarif der EU
 
@@ -170,6 +186,11 @@ Die deutsche Zollverwaltung spielt eine bedeutende Vollstreckungsrolle über die
 
 Der WTO-Rahmen legt die multilateralen Regeln für Zölle fest:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Centre_William-Rappard_1.jpg/1280px-Centre_William-Rappard_1.jpg" alt="Centre William Rappard in Genf, Sitz der Welthandelsorganisation" loading="lazy" />
+<figcaption>Die WTO mit Sitz im Centre William Rappard in Genf verwaltet das GATT 1994 und das Zollwertübereinkommen.<span class="credit">Jérémy Toma, <a href="https://commons.wikimedia.org/wiki/File:Centre_William-Rappard_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **GATT 1994, Artikel II (Zugeständnislisten):** Jedes WTO-Mitglied bindet seine Zollsätze in seiner Liste. Die angewandten Sätze dürfen unter den gebundenen Sätzen liegen, sie aber nicht ohne Ausgleich oder Neuverhandlung nach Artikel XXVIII überschreiten.
 
 **WTO-Übereinkommen über die Zollwertermittlung:** Etabliert die Transaktionswertmethode als primäre Grundlage für die Zollwertermittlung mit fünf alternativen Methoden. Das Abkommen verlangt Transparenz, Einheitlichkeit und ein Recht auf Rechtsmittel bei Bewertungsentscheidungen.
@@ -189,6 +210,11 @@ Wichtige zollbezogene WTO-Streitfälle:
 ### EGMR und Zollvollstreckung
 
 **Agosi v. United Kingdom (Beschwerde Nr. 9118/80, 1986):** Der Gerichtshof entschied, dass die Beschlagnahme und Einziehung geschmuggelter Goldmünzen Protokoll 1 Artikel 1 nicht verletzte, da der Eingriff gesetzeskonform und verhältnismäßig zum legitimen Ziel der Einfuhrkontrolle war.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>In Agosi v. United Kingdom (1986) befand der Straßburger Gerichtshof die Einziehung geschmuggelter Goldmünzen als verhältnismäßigen Eingriff in das Eigentum.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Air Canada v. United Kingdom (Beschwerde Nr. 18465/91, 1995):** Die Beschlagnahme eines für Drogenschmuggel verwendeten Flugzeugs durch den Zoll wurde als verhältnismäßig erachtet, auch wenn die Fluggesellschaft nicht direkt an der kriminellen Handlung beteiligt war.
 

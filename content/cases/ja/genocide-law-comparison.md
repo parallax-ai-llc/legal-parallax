@@ -4,7 +4,8 @@ name: "ジェノサイド：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["国際法", "刑法", "人権"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Raphael_Lemkin_02.jpg/500px-Raphael_Lemkin_02.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Raphael_Lemkin_02.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Genocide"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国は2002年にローマ規程を批准し、2007年11月23日に**国際刑事裁判所管轄犯罪の処罰等に関する法律**（ICC犯罪処罰法）を制定した。同法第8条はジェノサイドを定義し犯罪化しており、ローマ規程第6条の定義に緊密に従っている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/International_Criminal_Court_building_%282019%29_in_The_Hague_01.jpg/1280px-International_Criminal_Court_building_%282019%29_in_The_Hague_01.jpg" alt="韓国が2007年のICC犯罪法でローマ規程を国内実施した国際刑事裁判所（ハーグ）。" loading="lazy" />
+<figcaption>韓国が2007年のICC犯罪法でローマ規程を国内実施した国際刑事裁判所（ハーグ）。<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:International_Criminal_Court_building_(2019)_in_The_Hague_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 同法は、国民的、民族的、人種的、または宗教的集団の全部または一部を破壊する意図をもって行われた行為を犯罪化している。
 
@@ -115,6 +121,11 @@ lastUpdated: "2026-03-11"
 
 **ニコラ・ヨルギッチ（1997年／2007年）：** デュッセルドルフ高等地方裁判所によりボスニア戦争中に行われたジェノサイドで有罪判決を受けたボスニア・セルビア人。彼はドボイ地域でムスリム市民を恐怖に陥れた準軍事グループを率いた。有罪判決は連邦憲法裁判所により支持され、*Jorgic v. Germany*（2007年）において欧州人権裁判所によっても支持された。裁判所は、ドイツの普遍的管轄権の行使がECHR第5条、第6条、第7条に違反しないことを確認した。この事件はジェノサイドに対する普遍的管轄権の重要な先例を確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="ニコラ・ヨルギッチのジェノサイド有罪判決を支持したカールスルーエの連邦憲法裁判所。" loading="lazy" />
+<figcaption>ニコラ・ヨルギッチのジェノサイド有罪判決を支持したカールスルーエの連邦憲法裁判所。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **オネスフォール・R.（2021年）：** 1994年4月にルワンダのキジグロ教会で行われたジェノサイドの共同正犯としてフランクフルト高等地方裁判所により有罪判決を受けたルワンダ国民。教会に避難していた400人以上のツチ族市民の殺害を幇助した罪で有罪とされた。
 
 **タハ・アル＝ジュマイリー（2021年）：** フランクフルト高等地方裁判所により、ヤジディ族に対するジェノサイド、人道に対する罪、戦争犯罪、人身売買で有罪判決を受けたイラク国民。2014～2015年のISISによるヤジディ族女性および少女の奴隷化と虐待への関与が認定された。終身刑を宣告され、約5万ユーロの賠償金の支払いを命じられた。この事件は**ヤジディ族に対するジェノサイドとして世界初の有罪判決**という画期的な事例である。
@@ -122,6 +133,11 @@ lastUpdated: "2026-03-11"
 ### ジェノサイド否定
 
 **StGB第130条第3項**（民衆扇動罪、Volksverhetzung）に基づき、ナチス支配下で行われたジェノサイド、人道に対する罪、または戦争犯罪を公に容認し、否定し、または矮小化することは5年以下の懲役に処する。2022年の改正はこの規定を拡大し、憎悪を扇動し、または公共の平穏を乱す態様で行われた場合に、その他の国際的に認定されたジェノサイドの否定または著しい矮小化も対象とした。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Holocaust-Mahnmal_Berlin_2006.jpg/1280px-Holocaust-Mahnmal_Berlin_2006.jpg" alt="ベルリンの虐殺されたヨーロッパのユダヤ人のための記念碑。ドイツは刑法第130条第3項でホロコースト否定を処罰する。" loading="lazy" />
+<figcaption>ベルリンの虐殺されたヨーロッパのユダヤ人のための記念碑。ドイツは刑法第130条第3項でホロコースト否定を処罰する。<span class="credit">K. Weisser, <a href="https://commons.wikimedia.org/wiki/File:Holocaust-Mahnmal_Berlin_2006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/de/deed.en">CC BY-SA 2.0 de</a></span></figcaption>
+</figure>
 
 ### 2024年VStGB改正
 
@@ -142,6 +158,11 @@ ECHRはジェノサイドを定義も犯罪化もしない。これは人権条�
 ### ECHR画期的判例
 
 **Jorgic v. Germany（2007年）：** 裁判所はボスニアで行われたジェノサイドに対するドイツの普遍的管轄権の行使を支持し、ECHR第5条、第6条、第7条の違反を認めなかった。裁判所は、ジェノサイドを処罰する対世的義務（erga omnes）が、被告人の国籍にかかわらず国家が普遍的管轄権を行使することを許容すると確認した。裁判所はまた、「破壊する意図」のより広い解釈を支持し、集団の破壊は物理的または生物学的な破壊のみを意味する必要はないと認めた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Perinçek v. Switzerland（2015年、大法廷）：** トルコの政治家ドゥー・ペリンチェクはアルメニア人ジェノサイドを公に否定したとしてスイスの裁判所により有罪判決を受けた。大法廷は10対7で、スイスが第10条（表現の自由）に違反したと判示し、有罪判決は「民主主義社会において必要」ではなかったと認定した。主要な論拠は以下の通りである。(a) ペリンチェクの発言は攻撃的ではあったが、憎悪や暴力の呼びかけには該当しなかった。(b) スイスと1915年の事件との間に直接的なつながりはなかった。(c) 裁判所はホロコースト否定――反民主主義的イデオロギーとの直接的関連を考慮すれば合法的に犯罪化し得る――を他の認定されたジェノサイドの否定と区別した。この判決はホロコーストと他の認定されたジェノサイドとの間の二重基準として論争を引き起こした。
 

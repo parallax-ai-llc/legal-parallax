@@ -4,7 +4,8 @@ name: "승부조작 및 스포츠 부패: 관할권간 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법적 분석", "비교법", "스포츠법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Betting_Shop%2C_Castlewellan%2C_December_2009.JPG/1280px-Betting_Shop%2C_Castlewellan%2C_December_2009.JPG"
+imageCredit: "Ardfern, <a href=\"https://commons.wikimedia.org/wiki/File:Betting_Shop,_Castlewellan,_December_2009.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Match_fixing"
 lastUpdated: "2026-03-16"
@@ -68,6 +69,11 @@ lastUpdated: "2026-03-16"
 ### Murphy v. NCAA 이후의 상황
 
 대법원의 Murphy v. National Collegiate Athletic Association, 584 U.S. 453 (2018) 판결은 수정헌법 제10조의 반지시원칙(anti-commandeering principle)을 위반한다며 Professional and Amateur Sports Protection Act (PASPA, 28 U.S.C. § 3701-3704)를 위헌으로 선언하였다. 이로써 각 주가 스포츠 도박을 합법화할 길이 열렸으며, 2025년까지 38개 이상의 주와 워싱턴 D.C.가 일정 형태의 합법적 스포츠 도박을 허가하였다. 합법적 스포츠 도박의 확대는 무결성 모니터링을 용이하게 하면서도(규제된 도박업자의 의심 활동 보고를 통해) 잠재적 부패의 표면적을 증가시켰다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Murphy v. NCAA(2018)에서 연방 스포츠 도박 금지법을 위헌으로 판단한 미국 연방대법원" loading="lazy" />
+<figcaption>Murphy v. NCAA(2018)에서 연방 스포츠 도박 금지법을 위헌으로 판단한 미국 연방대법원<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 주 차원의 무결성 조치는 다음을 포함한다:
 

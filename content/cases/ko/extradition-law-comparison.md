@@ -4,7 +4,8 @@ name: "범죄인 인도: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["국제법", "형사절차", "조약법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/Julian_Assange_August_2014.jpg"
+imageCredit: "David G Silvers, <a href=\"https://commons.wikimedia.org/wiki/File:Julian_Assange_August_2014.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Extradition"
 lastUpdated: "2026-03-11"
@@ -112,6 +113,11 @@ lastUpdated: "2026-03-11"
 
 **BVerfGE 113, 273 (2005) -- 유럽체포영장 사건:** 연방헌법재판소는 유럽체포영장에 관한 독일의 최초 이행법(Europäisches Haftbefehlsgesetz)을 위헌으로 결정하였다. 법원은 해당 법률이 독일 국민에 대한 적절한 보호를 제공하지 못하였다고 판시하였으며, 특히 기본법 제16조 제2항에 따른 인도 금지 권리와 관련하여 그러하였다. 법원은 이행법에 범죄가 전적으로 또는 부분적으로 독일 영토에서 행해진 경우와 인도된 독일 국민이 부과된 형을 독일에서 복역할 수 없는 경우에 대한 필수적 거부 사유를 포함할 것을 요구하였다. 수정된 이행법이 2006년에 제정되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="카를스루에의 독일 연방헌법재판소." loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **BVerfG, 2 BvR 2735/14 (2015) -- Solange III / 정체성 심사:** 법원은 EAW 인도 명령이 기본법 제1조 제1항의 인간 존엄성 보장을 포함한 기본법의 헌법적 정체성(Verfassungsidentität)을 침해하지 않는지 심사할 것임을 확립하였다. 이 결정은 EU 내 상호인정에 대한 궁극적 헌법적 한계를 확립하였다.
 
 ### IRG에 따른 실체적 요건
@@ -134,6 +140,11 @@ lastUpdated: "2026-03-11"
 
 2002년 6월 13일 EU 이사회 기본결정 2002/584/JHA에 의해 설립되고 2004년 1월 1일부터 시행된 유럽체포영장(EAW)은 EU 내 범죄인 인도를 근본적으로 변혁하였다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소." loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **상호인정 원칙:** EAW는 사법적 결정이 전통적인 행정부의 외교적 중개 없이 회원국 간에 직접 인정되고 집행되어야 한다는 원칙에 기초한다.
 
 **주요 장벽 폐지:** EAW는 정치범 불인도 원칙을 폐지하고, 자국민 인도 예외를 제거하였으며(다만 회원국은 인도된 자국민이 본국에서 형을 복역할 수 있다는 보장을 요구할 수 있음), 발부국에서 최소 3년 이상의 징역형으로 처벌 가능한 32개 범죄 유형에 대한 쌍방가벌성을 폐지하였다.
@@ -143,6 +154,11 @@ lastUpdated: "2026-03-11"
 ### ECHR 범죄인 인도 관련 판례
 
 **Soering v. United Kingdom, Application No. 14038/88, 1989년 7월 7일 판결:** ECHR 제3조(고문 및 비인도적 또는 굴욕적 처우 금지)에 반하는 처우를 받을 실질적 위험이 있는 국가로의 인도가 인도국의 책임을 발생시킨다는 것을 확립한 획기적 판례이다. 법원은 옌스 소어링을 버지니아주에서 사형 살인 혐의로 재판받게 하기 위한 인도가 사형수 현상 -- 사형수 수용동에서의 장기간의 불확실성과 가혹한 조건 -- 으로 인해 제3조를 위반할 것이라고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 대법정." loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 대법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Trabelsi v. Belgium, Application No. 140/10, 2014년 9월 4일 판결:** 법원은 인도를 금지하는 법원의 잠정 조치에도 불구하고 테러 혐의로 신청인을 미국에 인도한 벨기에가 제3조(환원 불가능한 종신형 위험) 및 제34조(잠정 조치 불이행)를 위반하였다고 판시하였다.
 

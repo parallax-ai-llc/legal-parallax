@@ -4,7 +4,8 @@ name: "공동주택/구분소유권법: 국가 간 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "부동산법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Wide_view_of_Nowon-gu_Apartment_buildings.jpg/1280px-Wide_view_of_Nowon-gu_Apartment_buildings.jpg"
+imageCredit: "Ox1997cow, <a href=\"https://commons.wikimedia.org/wiki/File:Wide_view_of_Nowon-gu_Apartment_buildings.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Condominium"
 lastUpdated: "2026-03-16"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-16"
 ### 구분소유
 
 구분소유는 건물이 독립적 사용이 가능한 세대로 구조적으로 분할될 때 발생한다. 각 구분소유자는 다음을 보유한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Daechi_Dongbo_Centreville_Apartment_Complex_2.jpg/1280px-Daechi_Dongbo_Centreville_Apartment_Complex_2.jpg" alt="서울 대치동의 동부센트레빌 아파트 단지" loading="lazy" />
+<figcaption>한국의 아파트 단지에서 각 구분소유자는 전유부분에 대한 구분소유권과 함께 공용부분의 공유지분 및 대지사용권을 가진다.<span class="credit">kallerna, <a href="https://commons.wikimedia.org/wiki/File:Daechi_Dongbo_Centreville_Apartment_Complex_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **전유부분:** 벽, 바닥, 천장의 안쪽 표면으로 정의되는 개별 세대를 배타적으로 소유하고 사용할 권리.
 
@@ -105,6 +111,11 @@ lastUpdated: "2026-03-16"
 ### 적립금 연구 및 재원
 
 2021년 6월 플로리다 서프사이드에서 98명이 사망한 Champlain Towers South 붕괴 사고 이후, 많은 주에서 적립금 연구 및 구조 점검 요건을 크게 강화했다. 플로리다는 SB 4-D(2022)를 제정하여 30년 된(해안에서 3마일 이내는 25년) 3층 이상 건물에 대해 주요 구조 점검을 의무화하고 구조적 적립금 재원의 면제를 금지했다. 유사한 입법이 여러 주에서 제정되었거나 제안되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Champlain_Towers_South_%28Surfside%2C_Miami%2C_FL%29.jpg" alt="2015년 플로리다주 서프사이드의 챔플레인 타워스 사우스 콘도미니엄" loading="lazy" />
+<figcaption>2015년의 챔플레인 타워스 사우스. 2021년 6월 이 건물의 부분 붕괴 이후 플로리다주 등은 정기 구조안전점검과 수선적립금 적립을 의무화했다.<span class="credit">Mapillary user &quot; Microsoft &quot;, <a href="https://commons.wikimedia.org/wiki/File:Champlain_Towers_South_(Surfside,_Miami,_FL).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 독일
 

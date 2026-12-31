@@ -4,7 +4,8 @@ name: "殺人法：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史"
 occupation: ["法制史", "比較法", "刑法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/17/Microcosm_of_London_Plate_058_-_Old_Bailey_edited.jpg"
+imageCredit: "Thomas Rowlandson and Augustus Pugin, <a href=\"https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_058_-_Old_Bailey_edited.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/History_of_criminal_law"
 lastUpdated: "2026-03-16"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-16"
 - **第153条：** 女性が他の男のために夫を殺害させた場合、彼女は串刺しにされる――配偶者殺害の重大性とメソポタミア社会の家父長制的構造の両方を反映している。
 
 **ヒッタイト法（紀元前1650年～1500年頃）：** ヒッタイトの殺人へのアプローチは、バビロニアよりも著しく賠償志向であった。ヒッタイト法は大多数の殺害に対して死刑ではなく人（奴隷）の支払いを規定した。第1条は「口論で男または女を殺した者は、彼（被害者）を埋葬のために運び、男女四人を差し出し、その家（被害者の遺産）をもってこれを償わなければならない」と規定した。第3条は被害者が奴隷であった場合、二人に減額した。ヒッタイト人はまた怒りによる殺害（口論中の殺害）と計画的殺害を区別したが、多くの場合両方とも死刑ではなく賠償的制裁で処理された。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="ハンムラビ法典碑（前1754年頃）、ルーヴル美術館。" loading="lazy" />
+<figcaption>ハンムラビ法典碑（前1754年頃）、ルーヴル美術館。<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### エジプト殺人法
 
@@ -86,6 +92,11 @@ lastUpdated: "2026-03-16"
 ### ユスティニアヌスの法典編纂
 
 Corpus Juris Civilis（529年～534年）はローマの殺人法を統合した。Digest 48.8はlex Corneliaに関する主要テキストを集めた。ユスティニアヌスのNovel 134（556年）は故意と偶発的な殺害の区別を強化し、Institutes（4.18.5）は学生のために殺人法を要約し、法令が殺害した者だけでなく殺意を持って武器を携帯した者も対象としていることを強調した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Meister_von_San_Vitale_in_Ravenna_003.jpg/1280px-Meister_von_San_Vitale_in_Ravenna_003.jpg" alt="ユスティニアヌス1世と廷臣たち。ラヴェンナのサン・ヴィターレ聖堂のモザイク（547年頃）。" loading="lazy" />
+<figcaption>ユスティニアヌス1世と廷臣たち。ラヴェンナのサン・ヴィターレ聖堂のモザイク（547年頃）。<span class="credit">Meister von San Vitale in Ravenna, <a href="https://commons.wikimedia.org/wiki/File:Meister_von_San_Vitale_in_Ravenna_003.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 東アジア法
 
@@ -172,6 +183,11 @@ Corpus Juris Civilis（529年～534年）はローマの殺人法を統合した
 
 **神の平和と神の休戦（10世紀～11世紀）：** 教会は神の平和運動（シャルー公会議、989年；ル・ピュイ公会議、990年）を通じて私戦を制限しようとした。この運動は聖職者、商人、女性、農民に対する暴力を禁止し、神の休戦は聖なる季節や週の特定の日の戦闘を禁止した。これらの運動は私的復讐から公的刑法への決定的な移行を示していた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Lex_Salica_%28MS_4404%29_01.jpg/1280px-Lex_Salica_%28MS_4404%29_01.jpg" alt="殺人に対する賠償金（ヴェールゲルト）を定めたサリカ法典の写本（フランス国立図書館）。" loading="lazy" />
+<figcaption>殺人に対する賠償金（ヴェールゲルト）を定めたサリカ法典の写本（フランス国立図書館）。<span class="credit">Bibliothèque nationale de France, <a href="https://commons.wikimedia.org/wiki/File:Lex_Salica_(MS_4404)_01.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 封建法と教会法
 
 **教会法と殺人：** 中世の教会は聖職者が関与する殺人事件に対する管轄権（benefit of clergy）を主張し、独自の贖罪制度を発展させた。グラティアヌスのDecretum（1140年頃）は殺人に関する教父および公会議の権威を編纂した。Causa 23は戦争における殺害が罪であるかどうかの問題を扱い、正当な権威によって命じられた正戦における殺害は許容されると結論づけた。第4回ラテラノ公会議（1215年）は聖職者が神明裁判および司法決闘に参加することを禁止し、殺人事件における合理的証拠への移行を加速させた。
@@ -198,6 +214,11 @@ Corpus Juris Civilis（529年～534年）はローマの殺人法を統合した
 - **犯罪的殺人：** Bractonによりさらに任意の（故意または予謀による）ものと不随意のものに細分された。
 
 Bractonはmens rea（「有責の精神」）の概念をイングランド法に導入し、ローマ法のvoluntas spectatuの原則を援用した。彼の格言「actus non facit reum nisi mens sit rea」（精神に有責性がなければ行為は人を有罪としない）はコモン・ロー刑法教義の基礎となった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b3/Bracton%2C_Henry_de_%E2%80%93_De_legibus_Angliae%2C_13th-century_%E2%80%93_BEIC_11560027.jpg" alt="ブラクトン『イングランドの法と慣習について』の13世紀写本。" loading="lazy" />
+<figcaption>ブラクトン『イングランドの法と慣習について』の13世紀写本。<span class="credit">Bracton, Henry de, <a href="https://commons.wikimedia.org/wiki/File:Bracton,_Henry_de_%E2%80%93_De_legibus_Angliae,_13th-century_%E2%80%93_BEIC_11560027.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### MurderとManslaughterの発展
 

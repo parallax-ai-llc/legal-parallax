@@ -4,7 +4,8 @@ name: "Verschlüsselung und Hintertüren: Rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Technologierecht", "Recht der nationalen Sicherheit", "Datenschutzrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Enigma_%28crittografia%29_-_Museo_scienza_e_tecnologia_Milano.jpg"
+imageCredit: "Alessandro Nassiri, <a href=\"https://commons.wikimedia.org/wiki/File:Enigma_(crittografia)_-_Museo_scienza_e_tecnologia_Milano.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Encryption"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ Die Vereinigten Staaten haben die längste und öffentlichste Debatte über Vers
 
 **Apple v. FBI (2016):** Der prominenteste Verschlüsselungsstreit entstand, als das FBI eine gerichtliche Anordnung nach dem All Writs Act (28 U.S.C. Section 1651) beantragte, die Apple verpflichten sollte, Software zu erstellen, die Sicherheitsfunktionen auf dem iPhone des San-Bernardino-Schützen Syed Rizwan Farook umgehen würde. Apple widersetzte sich und argumentierte, dass die Erstellung eines Hintertür-Tools die Sicherheit aller iPhone-Nutzer beeinträchtigen würde. Der Fall wurde gegenstandslos, als das FBI über ein Drittanbieter-Tool Zugang erhielt, doch die zugrunde liegenden rechtlichen und politischen Fragen bleiben ungelöst.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1280px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg" alt="Das J. Edgar Hoover Building, Zentrale des FBI in Washington, D.C." loading="lazy" />
+<figcaption>Das J. Edgar Hoover Building, Zentrale des FBI in Washington, D.C.<span class="credit">ajay_suresh, <a href="https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### Verfassungsrechtlicher Rahmen
 
 **Vierter Verfassungszusatz:** Der Schutz des Vierten Verfassungszusatzes vor unangemessenen Durchsuchungen und Beschlagnahmen schränkt den staatlichen Zugriff auf verschlüsselte Daten ein. In Riley v. California (573 U.S. 373, 2014) entschied der Oberste Gerichtshof einstimmig, dass die Polizei in der Regel einen Durchsuchungsbefehl benötigt, um die digitalen Inhalte eines Mobiltelefons zu durchsuchen. In Carpenter v. United States (585 U.S. 296, 2018) entschied der Gerichtshof, dass der Zugriff auf historische Mobilfunkstandortdaten eine durchsuchungsbefehlspflichtige Durchsuchung darstellt.
@@ -87,6 +93,11 @@ Deutschland hat eine prinzipielle Position zugunsten starker Verschlüsselung ei
 
 **Bundeskriminalamtgesetz (BKAG) und Strafprozessordnung (StPO):** Das deutsche Recht ermächtigt zur Quellen-Telekommunikationsüberwachung (Quellen-TKÜ) -- dem Einsatz staatlicher Überwachungssoftware (üblicherweise "Staatstrojaner" genannt) auf dem Gerät einer Zielperson, um Kommunikation vor der Verschlüsselung oder nach der Entschlüsselung abzufangen. Dieser Ansatz akzeptiert die Stärke der Ende-zu-Ende-Verschlüsselung, während er auf Informationen am Endpunkt zugreift.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Das Bundesverfassungsgericht in Karlsruhe." loading="lazy" />
+<figcaption>Das Bundesverfassungsgericht in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **StPO § 100a Abs. 1 Nr. 3:** Ermächtigt zur Quellen-TKÜ, wenn bestimmte Tatsachen den Verdacht einer im Gesetz aufgeführten besonders schweren Straftat begründen und die Erforschung der Straftat sonst wesentlich erschwert oder aussichtslos wäre.
 
 **BVerfG-Entscheidungen zu Online-Durchsuchungen:** Das Bundesverfassungsgericht hat sich in zwei wegweisenden Entscheidungen mit staatlichem Hacking befasst:
@@ -102,6 +113,11 @@ Das Bundesamt für Sicherheit in der Informationstechnik (BSI) entwickelt techni
 ### Europäischer Gerichtshof für Menschenrechte
 
 **Podchasov gegen Russland (Beschwerde Nr. 33696/19, Urteil vom 13. Februar 2024):** In einem wegweisenden Urteil befand der Gerichtshof, dass die russische Gesetzgebung, die Messaging-Dienste zur Entschlüsselung von Nachrichten für Geheimdienste verpflichtet, gegen Artikel 8 der Konvention verstößt. Der Gerichtshof entschied, dass die Forderung nach Schwächung der Verschlüsselung für alle Nutzer, um die Überwachung bestimmter Ziele zu ermöglichen, in einer demokratischen Gesellschaft nicht "notwendig" sei. Wesentliche Feststellungen:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte." loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - Verschlüsselung schützt die Privatsphäre der Korrespondenz und damit auch andere Konventionsrechte einschließlich der Meinungsfreiheit.
 - Die Forderung nach Entschlüsselungsfähigkeit kommt einer Schwächung der Verschlüsselung für alle Nutzer gleich, was unverhältnismäßig ist.
@@ -121,6 +137,11 @@ Die Position der EU zur Verschlüsselung hat sich durch Spannungen zwischen Sich
 ### Vorgeschlagene Verordnung gegen sexuellen Kindesmissbrauch (CSAR)
 
 Der CSAR-Vorschlag der Europäischen Kommission von 2022 würde Anbieter von Messaging-Diensten verpflichten, CSAM zu erkennen und zu melden, möglicherweise durch clientseitiges Scannen verschlüsselter Nachrichten vor der Verschlüsselung. Dieser Vorschlag stieß auf Widerstand von:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission." loading="lazy" />
+<figcaption>Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 - **Europäischer Datenschutzbeauftragter:** Kritisierte den Vorschlag als unvereinbar mit Grundrechten.
 - **Europäisches Parlament:** Modifizierte den Vorschlag erheblich und lehnte ein allgemeines Scannen verschlüsselter Kommunikation ab.

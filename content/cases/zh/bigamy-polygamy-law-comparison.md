@@ -4,7 +4,8 @@ name: "重婚与一夫多妻制：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "家庭法", "宗教自由"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Group_of_polygamists_in_the_Utah_Penitentiary_LCCN2002709525.jpg/1280px-Group_of_polygamists_in_the_Utah_Penitentiary_LCCN2002709525.jpg"
+imageCredit: "Library of Congress, <a href=\"https://commons.wikimedia.org/wiki/File:Group_of_polygamists_in_the_Utah_Penitentiary_LCCN2002709525.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bigamy"
 lastUpdated: "2026-03-11"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-11"
 
 **宪法法院2009헌바17号决定（2015年2月26日）：** 在一项里程碑式的7比2决定中，宪法法院以违反性自主决定权和隐私权为由，废除了第241条中通奸罪（간통죄）的入罪规定。法院认为，在现代社会中，特别是考虑到性别平等和社会态度的变化，刑事处罚是保护婚姻忠诚的不成比例手段。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="首尔的韩国宪法法院大楼" loading="lazy" />
+<figcaption>位于首尔钟路区的韩国宪法法院，负责审查法律是否符合宪法。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **对重婚的影响：** 法院的决定明确保留了重婚禁令，区分了国家保护一夫一妻制婚姻制度的利益（可以证明刑事制裁的正当性）和国家在婚姻中强制性忠诚的利益（不能证明正当性）。
 
 ### 历史背景
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-11"
 全部50个州将重婚入罪，但处罚和执法差异巨大：
 
 **Reynolds v. United States, 98 U.S. 145 (1878)：** 最高法院关于一夫多妻制的奠基性判决维持了1862年《联邦反重婚法》（Morrill Act）不违反宗教自由条款的裁定，该案由耶稣基督后期圣徒教会成员George Reynolds提起。首席大法官Waite的意见确立了"信仰-行为"区分："法律是为治理行为而制定的，虽然不能干涉纯粹的宗教信仰和观点，但可以干涉行为。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/38/George_Reynolds_%28LDS%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" alt="乔治·雷诺兹肖像" loading="lazy" />
+<figcaption>杨百翰的秘书乔治·雷诺兹。最高法院在雷诺兹诉美国案（1878年）中驳回宗教自由抗辩，维持其重婚罪判决。<span class="credit">Young Men's Mutual Improvement Association, <a href="https://commons.wikimedia.org/wiki/File:George_Reynolds_(LDS).JPG">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 现代发展
 
@@ -127,6 +138,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院
 
 **第12条——结婚权：** "达到法定婚龄的男女有权根据规范此项权利行使的国内法结婚并建立家庭。""根据国内法"这一措辞赋予各国在界定婚姻方面广泛的裁量余地。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>位于斯特拉斯堡的人权大楼，欧洲人权法院所在地。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Bibi v. United Kingdom（申请编号19628/92，委员会1992年6月29日决定）：** 欧洲人权委员会认定，禁止一夫多妻制不违反第12条或第8条，因为结婚权不包括在国内法禁止的情况下缔结一夫多妻制婚姻的权利。
 

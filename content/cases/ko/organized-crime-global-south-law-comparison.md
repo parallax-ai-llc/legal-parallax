@@ -4,7 +4,8 @@ name: "조직범죄법: 글로벌 사우스 법률 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "조직범죄"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Kowloon_Walled_City_-_1989_Aerial.jpg/1280px-Kowloon_Walled_City_-_1989_Aerial.jpg"
+imageCredit: "Ian Lambot, <a href=\"https://commons.wikimedia.org/wiki/File:Kowloon_Walled_City_-_1989_Aerial.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Organized_crime"
 lastUpdated: "2026-03-17"
@@ -86,6 +87,11 @@ lastUpdated: "2026-03-17"
 
 나이저 델타 지역의 석유 절도(불법 원유 밀수)는 나이지리아의 가장 심각한 조직범죄 과제 중 하나로, 하루 10만-40만 배럴이 도난되는 것으로 추정되며(이해관계자 민주주의 네트워크 및 NEITI 보고서), 지역 청년 단체, 지역 정치인, 군인, 국제 범죄 네트워크가 관여하는 복잡한 네트워크를 수반한다. 석유산업법 2021이 새로운 규제 체계를 수립하였으나 집행 과제를 해결하지 못하였다. 나이지리아해양관리안전청(NIMASA)과 나이지리아 해군은 서아프리카 및 중앙아프리카를 위한 야운데 행동 규범을 이행하면서 해적행위 억제 및 기타 해양 범죄법 2019에 따라 해적 퇴치 작전을 수행한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/02/Gates_of_oil_refinery_in_Port_Harcourt.jpg" alt="나이지리아 포트하커트 정유소 정문" loading="lazy" />
+<figcaption>리버스주의 포트하커트 정유소. 원유 절도와 불법 정제는 니제르 델타의 주요 조직범죄 문제다.<span class="credit">sixoone, <a href="https://commons.wikimedia.org/wiki/File:Gates_of_oil_refinery_in_Port_Harcourt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 남아프리카공화국
 
 남아프리카공화국의 1998년 조직범죄방지법(Prevention of Organised Crime Act 121 of 1998, POCA)은 부분적으로 미국 RICO법을 모델로 한 포괄적 체계를 도입하였다. 제2장은 부정행위 활동을 범죄화한다 -- "범죄적 부정행위의 패턴"(10년 이내 2건 이상의 범죄, 35개 예정 범죄 포함)에서 파생된 재산의 수령. 제4장은 범죄 갱단 활동을 다루며, "범죄 갱단"을 "그 활동 중 하나 이상이 범죄의 수행인 3인 이상의 공식적 또는 비공식적 지속적 조직, 단체 또는 집단"으로 정의한다. 제5장과 제6장은 각각 민사 및 형사 자산 몰수를 규정하며, 국가검찰청(NPA)의 자산몰수부(AFU)가 개연성의 균형 기준에 따라 민사 몰수 절차를 수행한다.
@@ -110,6 +116,11 @@ Law 12.850/2013(범죄조직법, Lei das Organizacoes Criminosas)은 범죄조�
 
 리우데자네이루의 민병대(milicia) 현상 -- 현직 및 퇴직 경찰관, 소방관, 군인으로 구성된 무장 단체가 공공요금, 교통, 건설에 대한 갈취를 통해 영역을 지배하는 -- 는 전용 조사의 대상이 되었다. 의회조사위원회(CPI das Milicias, 2008)는 민병대의 지역사회 지배를 기록하였고, 민병대에 대한 공개적 비판자였던 전 리우데자네이루 시의원 마리엘리 프랑코(Marielle Franco)는 2018년 3월에 암살되었으며, 전 경찰관 호니 레사(Ronnie Lessa)가 2024년 유죄 판결을 받았다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Casa_de_Deten%C3%A7%C3%A3o_de_S%C3%A3o_Paulo_%281975-1978%29.jpg/1280px-Casa_de_Deten%C3%A7%C3%A3o_de_S%C3%A3o_Paulo_%281975-1978%29.jpg" alt="상파울루 구치소(카란지루)의 마당과 수용동" loading="lazy" />
+<figcaption>1970년대 상파울루 구치소(카란지루). PCC는 카란지루 학살 이듬해인 1993년 상파울루 교도소 안에서 결성되었다.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Casa_de_Deten%C3%A7%C3%A3o_de_S%C3%A3o_Paulo_(1975-1978).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 멕시코: 카르텔과 국가 대응
 
 멕시코의 조직범죄 위기는 다수의 마약 밀매 조직(DTO)을 수반한다: 시날로아 카르텔(2023년 오비디오 구즈만 로페즈 체포와 2024년 이스마엘 "엘 마요" 잠바다 체포 이후 분열), 할리스코 신세대 카르텔(Cartel Jalisco Nueva Generacion, CJNG, 네메시오 오세게라 세르반테스 "엘 멘초" 지도), 로스 세타스의 잔당, 걸프 카르텔, 지역 조직 등이다. 이들 집단은 마약 밀매, 갈취(derecho de piso), 납치, 인신매매, 불법 광업, 아보카도 산업 지배(미초아칸), 석유 절도(huachicol)에 종사한다.
@@ -117,6 +128,11 @@ Law 12.850/2013(범죄조직법, Lei das Organizacoes Criminosas)은 범죄조�
 연방 조직범죄 대처법(Ley Federal contra la Delincuencia Organizada, 1996)은 조직범죄를 제2조에 열거된 범죄(테러, 마약 밀매, 무기 밀매, 인신매매, 납치, 차량 절도, 자금세탁 등) 중 하나를 수행하기 위해 3인 이상이 조직하거나 조직되기로 합의한 것으로 정의한다. 이 법은 잠복 수사관(제11조), 증인 보호(제34조), 아라이고(기소 전 구금, 최대 80일, 2008년 개혁에 의해 헌법 제16조에 헌법화되었으나 미주인권위원회가 반복적으로 비판함)를 포함한 특별 수사 기법을 허가한다.
 
 미초아칸과 게레로의 자위대(autodefensa) 현상 -- 지역사회가 카르텔 폭력, 특히 기사단 템플러(Caballeros Templarios)에 맞서 무장한 -- 는 복잡한 법적 질문을 제기하였다. 지속가능 안보 지역 개발을 위한 연방 위원은 2014년 자위대를 농촌방위대에 편입하려 하였으나 결과는 혼합적이었다. 일부 자위대 지도자는 체포되었으며(호세 마누엘 미렐레스 포함), 다른 지도자들은 카르텔 폭력으로 살해되었다(전 자위대 지도자 이폴리토 모라 등).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/29/El_Chapo_in_U.S._1.jpg" alt="인도 후 미국 요원들에게 호송되는 호아킨 구스만" loading="lazy" />
+<figcaption>2017년 1월 미국으로 인도된 시날로아 카르텔 두목 호아킨 '엘 차포' 구스만.<span class="credit">U.S. Immigration and Customs Enforcement, <a href="https://commons.wikimedia.org/wiki/File:El_Chapo_in_U.S._1.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 동남아시아
 
@@ -135,6 +151,11 @@ Law 12.850/2013(범죄조직법, Lei das Organizacoes Criminosas)은 범죄조�
 필리핀 오락도박공사(PAGCOR)와 역외 도박 면허 체제에 따라 규제되는 POGO 운영은 주요 조직범죄 경로가 되었다. POGO 시설 -- 특히 바뱀반, 타를락(전 시장 앨리스 궈와 연관, 시민권이 의문시됨)과 클라크 자유무역구역 -- 에서의 인신매매, 고문, 납치에 대한 보고가 마르코스 주니어 대통령으로 하여금 2024년 12월 31일부터 POGO 전면 금지를 명령하게 하였다(행정명령 제74호, 2024). 상원 여성·아동·가족관계·성평등 위원회는 2024년 POGO-조직범죄 연계를 폭로하는 광범위한 청문회를 개최하였다.
 
 자금세탁방지법(AMLA, RA 9160 of 2001, RA 10167, 10365, 11521에 의해 개정)과 테러자금 조달 방지 및 억제법(RA 10168 of 2012)이 금융범죄 체계를 제공한다. 자금세탁방지위원회(AMLC)는 의심스러운 거래를 수사하고 불법 활동과 관련된 자산의 민사 몰수를 청구할 수 있다. 필리핀은 행동 계획을 완료한 후 2025년 6월 FATF 회색 목록에서 제거되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Rodrigo_Duterte_showing_diagram_of_drug_trade_network_1_7.7.16.jpg" alt="기자회견에서 마약 거래망 도표를 제시하는 로드리고 두테르테" loading="lazy" />
+<figcaption>2016년 7월 기자회견에서 마약 거래망 도표를 제시하는 로드리고 두테르테 대통령.<span class="credit">King Rodriguez, <a href="https://commons.wikimedia.org/wiki/File:Rodrigo_Duterte_showing_diagram_of_drug_trade_network_1_7.7.16.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 비교 분석
 

@@ -4,7 +4,8 @@ name: "원자력 책임: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["에너지법", "불법행위법", "국제조약법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Fukushima_I_by_Digital_Globe.jpg/1280px-Fukushima_I_by_Digital_Globe.jpg"
+imageCredit: "Digital Globe, <a href=\"https://commons.wikimedia.org/wiki/File:Fukushima_I_by_Digital_Globe.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nuclear_liability"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ lastUpdated: "2026-03-11"
 
 2019년 경제적 사유를 명분으로 한 월성 1호기의 조기 폐쇄는 폐쇄를 정당화한 경제성 평가가 조작되었다는 의혹이 제기되면서 주요 정치적 논란이 되었다. 감사원은 2020년에 한국수력원자력이 원자로의 잔여 경제적 가치를 과소평가하였다고 밝혔다. 이 사건은 원자력 책임(해체 책임 배분), 에너지 정책, 규제 건전성의 교차점에서 중요한 문제를 제기하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Wolsong_%2804790183%29.jpg/1280px-Wolsong_%2804790183%29.jpg" alt="경주 월성원자력발전소" loading="lazy" />
+<figcaption>2019년 1호기가 조기 폐쇄된 경주 월성원자력발전소.<span class="credit">IAEA Imagebank, <a href="https://commons.wikimedia.org/wiki/File:Wolsong_(04790183).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 원자력 확대 정책
 
 독일과 달리, 윤석열 정부하의 한국은 원자력 에너지를 에너지 전환의 핵심으로 수용하여 2036년까지 원자력의 전력 생산 비중을 약 32-34%로 늘릴 계획이며 원자로 수출을 추진하고 있다. 이러한 정책 방향은 신규 원자로가 계획되고 기존 원자로의 수명이 연장됨에 따라 원자력 책임 체계의 중요성을 높인다.
@@ -84,6 +90,11 @@ lastUpdated: "2026-03-11"
 
 **재인가 이력:** Price-Anderson은 1957년 이후 5차례 재인가 및 개정되었다(1966년, 1975년, 1988년, 2005년, 2021년). 2021년 재인가는 인프라 투자 및 일자리 법(Pub. L. 117-58)에 포함되어 동법을 2045년까지 연장하였으며, 첨단 원자로 기술 및 소형모듈원자로(SMR)에 관한 조항을 포함하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Three_Mile_Island_%28color%29.jpg/1280px-Three_Mile_Island_%28color%29.jpg" alt="스리마일섬 원자력발전소" loading="lazy" />
+<figcaption>1979년 2호기에서 노심 부분 용융 사고가 일어난 펜실베이니아주 스리마일섬 원자력발전소.<span class="credit">United States Department of Energy, <a href="https://commons.wikimedia.org/wiki/File:Three_Mile_Island_(color).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -112,6 +123,11 @@ lastUpdated: "2026-03-11"
 
 독일의 최종 3기 원자로 -- Isar 2, Neckarwestheim 2, Emsland -- 는 2023년 4월 15일에 정지되었다. 원자력 책임 체계는 해체 활동과 핵폐기물 저장의 장기적 잔여 위험으로 인해 수십 년간 관련성을 유지한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Isar_Nuclear_Power_Plant_Panorama.jpg/1280px-Isar_Nuclear_Power_Plant_Panorama.jpg" alt="바이에른주 이자르 원자력발전소" loading="lazy" />
+<figcaption>바이에른주 이자르 원자력발전소. 이자르 2호기는 2023년 4월 15일 가동을 멈춘 독일의 마지막 원자로 3기 중 하나였다.<span class="credit">Captainmesh, <a href="https://commons.wikimedia.org/wiki/File:Isar_Nuclear_Power_Plant_Panorama.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU
 
 ### 국제 원자력 책임 협약
@@ -132,6 +148,11 @@ lastUpdated: "2026-03-11"
 
 **2004년 파리 의정서(2026년 기준 미발효):** 운영자 책임을 SDR 7억(약 8억 6,000만 유로)으로 인상하고, 핵손해의 정의를 환경 손해, 예방 조치, 경제적 손실을 포함하도록 확대하며, 인신 손해 시효 기간을 30년으로 연장할 예정이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Chernobyl_New_Safe_Confinement_August_2016.jpg/1280px-Chernobyl_New_Safe_Confinement_August_2016.jpg" alt="체르노빌 4호기를 덮은 신규 안전 격납 구조물" loading="lazy" />
+<figcaption>2016년 체르노빌 원전의 파괴된 4호기 위에 완공된 신규 안전 격납 구조물(New Safe Confinement).<span class="credit">Cls14, <a href="https://commons.wikimedia.org/wiki/File:Chernobyl_New_Safe_Confinement_August_2016.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 보상 계층
 
 브뤼셀 보충 협약은 3단계 보상 체계를 수립한다(2004년 개정, 미발효):
@@ -149,6 +170,11 @@ lastUpdated: "2026-03-11"
 **Tatar v. Romania (Application No. 67021/01, 2009년):** 이 사건은 원자력 사건은 아니었으나, 국가가 잠재적으로 위험한 산업 활동을 허가하기 전에 적절한 환경 및 건강 영향 평가를 실시하여야 한다는 재판소의 판결은 원자력 허가 결정에도 유추 적용되어 왔다.
 
 **L.C.B. v. United Kingdom (Application No. 23413/94, 1998년):** 크리스마스 섬 핵실험에 참석한 군인의 딸인 청구인은 영국이 자신에게 백혈병 발병 위험을 부모에게 경고하지 않음으로써 제2조(생명권)를 위반하였다고 주장하였다. 재판소는 사실관계상 위반을 인정하지 않았으나, 제2조가 국가에 알려진 방사선 위험으로부터 개인을 보호하기 위한 적극적 조치를 취하도록 요구할 수 있음을 확인하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 인권 건물" loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권 건물.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU 원자력안전지침
 

@@ -4,7 +4,8 @@ name: "Cryptocurrency & Digital Asset Regulation: Cross-Jurisdictional Compariso
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Comparative Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Upbit_Entrence.jpg/1280px-Upbit_Entrence.jpg"
+imageCredit: "Altostratus, <a href=\"https://commons.wikimedia.org/wiki/File:Upbit_Entrence.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cryptocurrency_regulation"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ The regulation of cryptocurrency and digital assets has rapidly evolved from a l
 ### Legal Framework
 
 South Korea has developed one of the most detailed cryptocurrency regulatory frameworks in Asia, driven by the country's exceptionally high rates of crypto adoption (estimated 13-15% of the population holds crypto-assets).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="National Assembly Building in Yeouido, Seoul" loading="lazy" />
+<figcaption>The National Assembly passed the Act on the Protection of Virtual Asset Users on June 30, 2023, South Korea's first comprehensive crypto-specific law, effective July 19, 2024.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Act on the Protection of Virtual Asset Users (VAUPA, 2023):**
 
@@ -73,6 +79,11 @@ Passed in June 2025, the DABA complements the VAUPA by establishing licensing, r
 ### Federal Framework
 
 The United States regulatory approach to cryptocurrency is characterized by jurisdictional fragmentation, with multiple federal agencies asserting overlapping authority:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg/1280px-Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg" alt="Facade of the U.S. Securities and Exchange Commission headquarters in Washington, D.C." loading="lazy" />
+<figcaption>The SEC is one of several federal agencies, alongside the CFTC and FinCEN, asserting overlapping authority over crypto-assets in the United States.<span class="credit">David (Flickr user: dbking), <a href="https://commons.wikimedia.org/wiki/File:Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters,_Washington,_D.C.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Securities and Exchange Commission (SEC):**
 
@@ -127,6 +138,11 @@ Signed into law in July 2025, the GENIUS Act established the first comprehensive
 
 Germany has positioned itself as one of Europe's most crypto-forward jurisdictions, integrating digital assets into its existing financial regulatory architecture before layering on EU-wide MiCA requirements.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg" alt="Federal Financial Supervisory Authority (BaFin) building in Bonn" loading="lazy" />
+<figcaption>BaFin supervises crypto businesses in Germany, first under the Kreditwesengesetz and now as the competent authority for MiCA licensing.<span class="credit">Thomas Wolf ( Der Wolf im Wald ), <a href="https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **Kreditwesengesetz (KWG -- German Banking Act):**
 
 Germany was the first EU member state to define crypto-custody (Kryptoverwahrgeschaft) as a regulated financial service. The Fourth EU Anti-Money Laundering Directive Implementation Act (2020) amended the KWG to include:
@@ -179,6 +195,11 @@ While the ECHR does not directly regulate financial markets, several Convention 
 ### Key Case Law
 
 **MiCA Regulation (EU) 2023/1114 -- Markets in Crypto-Assets:**
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Hemicycle of the European Parliament in Strasbourg" loading="lazy" />
+<figcaption>The European Parliament and the Council adopted MiCA, Regulation (EU) 2023/1114, the primary EU instrument for regulating crypto-assets.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 MiCA is the primary EU legislative instrument for crypto regulation. Its structure:
 

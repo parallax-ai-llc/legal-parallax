@@ -4,7 +4,8 @@ name: "Complicidad y Encubrimiento: Análisis Jurídico Comparado"
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Derecho Penal", "Complicidad", "Responsabilidad del Cómplice"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Statue_of_Lady_Justice%2C_Bangladesh.png"
+imageCredit: "AimanAbir18plus, <a href=\"https://commons.wikimedia.org/wiki/File:Statue_of_Lady_Justice%2C_Bangladesh.png\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aiding_and_abetting"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ La complicidad y el encubrimiento -- el acto de asistir, facilitar o alentar int
 ### Marco Legal
 
 El Código Penal de Corea del Sur distingue tres formas de participación criminal: coautores (공동정범, Artículo 30), instigadores (교사범, Artículo 31) y cómplices/auxiliares (종범, Artículo 32).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="La Corte Suprema de Corea en Seocho-gu, Seúl." loading="lazy" />
+<figcaption>La Corte Suprema de Corea en Seocho-gu, Seúl.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Artículo 32 -- Cómplice (종범):** Párrafo 1: "La persona que ayude y facilite al autor principal será castigada como cómplice." Párrafo 2: "La pena del cómplice será reducida respecto a la pena del delito principal." Esta reducción obligatoria distingue el derecho coreano del enfoque estadounidense de responsabilidad igualitaria.
 
@@ -65,6 +71,11 @@ La reducción obligatoria de la pena para los cómplices según el Artículo 32(
 
 **18 U.S.C. Section 2 -- Aiding and Abetting:** "(a) Quien cometa un delito contra Estados Unidos o ayude, facilite, aconseje, ordene, induzca o procure su comisión, será punible como autor principal. (b) Quien voluntariamente cause que se realice un acto que, si fuera realizado directamente por él u otra persona, constituiría un delito contra Estados Unidos, será punible como autor principal."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="El edificio de la Corte Suprema de los Estados Unidos en Washington D. C." loading="lazy" />
+<figcaption>El edificio de la Corte Suprema de los Estados Unidos en Washington D. C.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 Este estatuto elimina efectivamente la distinción del common law entre autores principales y cómplices antes del hecho, haciendo a todos los participantes igualmente responsables. Como declaró el Tribunal Supremo en Standefer v. United States, 447 U.S. 10 (1980), la Section 2 "elimina la distinción entre autores principales y cómplices y los convierte a todos en autores principales."
 
 **18 U.S.C. Section 3 -- Accessory After the Fact:** La persona que, sabiendo que se ha cometido un delito, recibe, alivia, consuela o asiste al delincuente para obstaculizar o prevenir su detención, juicio o castigo, enfrenta hasta la mitad de la pena máxima por el delito subyacente (o 15 años si el delito subyacente conlleva cadena perpetua o pena de muerte).
@@ -97,6 +108,11 @@ Muchos estados también han reconsiderado esta doctrina. El Tribunal Supremo de 
 ### Marco Legal
 
 El derecho penal alemán establece una jerarquía detallada de participación, distinguiendo entre autoría (Täterschaft) y participación (Teilnahme), subdividiéndose esta última en instigación (Anstiftung) y complicidad (Beihilfe).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="El Tribunal Federal de Justicia (BGH), máxima instancia civil y penal de Alemania, en Karlsruhe." loading="lazy" />
+<figcaption>El Tribunal Federal de Justicia (BGH), máxima instancia civil y penal de Alemania, en Karlsruhe.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Sección 27 StGB -- Complicidad (Beihilfe):** "(1) Como cómplice, quien asista intencionalmente a otra persona en la comisión intencional de un acto ilícito será castigado. (2) La pena del cómplice se determinará según el marco legal aplicable al autor. La pena será atenuada conforme a la Sección 49(1)."
 
@@ -141,6 +157,11 @@ Según la Sección 27(2), la pena del cómplice es atenuada obligatoriamente con
 El TEDH aborda la complicidad principalmente a través de la doctrina de obligaciones positivas y las garantías del juicio justo:
 
 **Artículo 3 -- Obligaciones Positivas:** Los Estados tienen la obligación positiva de establecer disposiciones penales efectivas, incluyendo marcos adecuados de complicidad, para proteger a las personas de tratos contrarios al Artículo 3. La jurisprudencia del Tribunal en casos como M.C. v. Bulgaria (Demanda Nº 39272/98, Sentencia del 4 de diciembre de 2003) ha requerido a los Estados garantizar que todas las formas de participación en delitos graves, incluida la complicidad, sean efectivamente criminalizadas y perseguidas.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="El Palacio de los Derechos Humanos del Tribunal Europeo de Derechos Humanos en Estrasburgo." loading="lazy" />
+<figcaption>El Palacio de los Derechos Humanos del Tribunal Europeo de Derechos Humanos en Estrasburgo.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Artículo 6 -- Juicio Justo en Casos de Complicidad:** El Tribunal ha abordado cuestiones específicas de juicio justo que surgen en las causas por complicidad:
 

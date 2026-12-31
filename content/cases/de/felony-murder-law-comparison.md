@@ -4,7 +4,8 @@ name: "Felony-Murder-Regel: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafrecht", "Tötungsdelikte", "Verfassungsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Central_Criminal_Court%2C_Old_Bailey_-_geograph.org.uk_-_2503473.jpg"
+imageCredit: "Stephen Richards, <a href=\"https://commons.wikimedia.org/wiki/File:Central_Criminal_Court,_Old_Bailey_-_geograph.org.uk_-_2503473.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Felony_murder_rule"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ Südkorea behandelt Todesfälle während Verbrechen durch erfolgsqualifizierte D
 | Artikel 301-2 (강간살인) | Vergewaltigung | Vorsätzliche Tötung | Todesstrafe oder lebenslange Freiheitsstrafe |
 | Artikel 259 (상해치사) | Körperverletzung mit Verletzungsfolge | Tod | 3+ Jahre Freiheitsstrafe |
 | Artikel 277 (중체포·중감금치사) | Unrechtmäßige Festnahme/Freiheitsberaubung (erschwert) | Tod | 3+ Jahre Freiheitsstrafe |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Der Oberste Gerichtshof Koreas in Seoul-Seocho" loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas in Seoul-Seocho<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Anforderungen an die Schuldform
 
@@ -98,6 +104,11 @@ Gerichte haben mehrere Doktrinen entwickelt, um die Reichweite der Felony-Murder
 
 Die bedeutendste Felony-Murder-Reform in der amerikanischen Geschichte fand in Kalifornien statt:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/California_State_Capitol%2C_June_2019.jpg/1280px-California_State_Capitol%2C_June_2019.jpg" alt="Das Kapitol von Kalifornien in Sacramento, wo SB 1437 (2018) die Felony-Murder-Regel einschränkte" loading="lazy" />
+<figcaption>Das Kapitol von Kalifornien in Sacramento, wo SB 1437 (2018) die Felony-Murder-Regel einschränkte<span class="credit">Frank Schulenburg, <a href="https://commons.wikimedia.org/wiki/File:California_State_Capitol,_June_2019.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **SB 1437 (2018):** Änderte die Abschnitte 188 und 189 des California Penal Code dahingehend, dass ein Felony-Murder-Angeklagter entweder: (1) der tatsächliche Mörder war; (2) nicht der tatsächliche Mörder war, aber mit Tötungsabsicht handelte, dem tatsächlichen Mörder Beihilfe leistete, ihn beriet, anwies, veranlasste, aufforderte oder unterstützte; oder (3) ein "Hauptbeteiligter" am zugrundeliegenden Verbrechen war und mit "rücksichtsloser Gleichgültigkeit gegenüber dem menschlichen Leben" handelte.
 
 **SB 775 (2021):** Erweiterte die Resentencing-Bestimmungen von SB 1437 auf Verurteilungen wegen versuchten Mordes, die auf der Lehre von den natürlichen und wahrscheinlichen Folgen beruhen.
@@ -113,6 +124,11 @@ Die bedeutendste Felony-Murder-Reform in der amerikanischen Geschichte fand in K
 | Enmund v. Florida, 458 U.S. 782 | 1982 | Todesstrafe verfassungswidrig bei Felony Murder ohne Tötungsabsicht oder Hauptbeteiligung |
 | Tison v. Arizona, 481 U.S. 137 | 1987 | Todesstrafe zulässig für Hauptbeteiligten mit rücksichtsloser Gleichgültigkeit |
 | People v. Banks, 61 Cal. 4th 788 | 2015 | Mehrdimensionaler Test für "Hauptbeteiligten" |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## Deutschland
 
@@ -146,6 +162,11 @@ Das deutsche Recht behandelt Todesfälle während Verbrechen durch spezifische e
 
 **BVerfG, Beschluss vom 14. März 1972 (2 BvR 41/71):** Das Bundesverfassungsgericht stellte fest, dass Strafen der persönlichen Schuld des Täters entsprechen müssen, abgeleitet aus dem Grundsatz der Menschenwürde (Artikel 1 GG) in Verbindung mit dem Rechtsstaatsprinzip (Artikel 20 GG). Dieser verfassungsrechtliche Rahmen schließt die Auferlegung einer Mordhaftung ohne Nachweis einer schuldhaften Einstellung zum Tod aus.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Das Bundesverfassungsgericht in Karlsruhe" loading="lazy" />
+<figcaption>Das Bundesverfassungsgericht in Karlsruhe<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Akademische Kritik
 
 Deutsche Rechtswissenschaftler haben die Felony-Murder-Regel besonders kritisiert. Professor Claus Roxin bezeichnete sie als "Relikt archaischer Erfolgshaftung", unvereinbar mit modernen Grundsätzen der Schuld. Professor Hans-Heinrich Jescheck charakterisierte die Doktrin in ähnlicher Weise als Verletzung des fundamentalen Erfordernisses, dass die Strafe der individuellen Schuld entsprechen müsse.
@@ -155,6 +176,11 @@ Deutsche Rechtswissenschaftler haben die Felony-Murder-Regel besonders kritisier
 ### Europäischer Gerichtshof für Menschenrechte
 
 Der EGMR hat sich nicht direkt zur Felony-Murder-Doktrin geäußert, aber mehrere Konventionsgrundsätze berühren unmittelbar ihre Vereinbarkeit:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Artikel 7 -- Legalitätsprinzip:** Die Rechtsprechung des Gerichtshofs zu Artikel 7 erfordert, dass Straftaten und Strafen klar definiert und vorhersehbar sind. Die Anrechnung der Mordabsicht der Felony-Murder-Regel aus einem unabhängigen Verbrechen wirft Fragen auf, ob die daraus resultierende Verurteilung wegen Mordes im Sinne von Artikel 7 "vorhersehbar" ist.
 

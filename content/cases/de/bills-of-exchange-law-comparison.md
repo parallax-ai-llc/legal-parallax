@@ -4,7 +4,8 @@ name: "Wechsel: Rechtsvergleichende Gegenüberstellung"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Wertpapierrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Promissory_Note_1774.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "Broderick, Thomas, <a href=\"https://commons.wikimedia.org/wiki/File:Promissory_Note_1774.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bill_of_exchange"
 lastUpdated: "2026-03-16"
@@ -13,6 +14,11 @@ lastUpdated: "2026-03-16"
 ## Zusammenfassung
 
 Wechsel und handelsfähige Wertpapiere -- schriftliche Anweisungen, durch die eine Partei (der Aussteller) eine andere Partei (der Bezogene) anweist, eine bestimmte Geldsumme an eine dritte Partei (den Begünstigten) oder an den Inhaber zu zahlen -- sind seit dem mittelalterlichen Kaufmannsbankwesen grundlegend für das Handelsrecht, und ihre Regulierung offenbart tiefgreifende strukturelle Unterschiede zwischen den Common-Law- und Civil-Law-Traditionen. Südkorea regelt Wechsel und Eigenwechsel durch das Wechselgesetz (어음법, Gesetz Nr. 1001, erlassen am 20. Januar 1962), das direkt nach dem Genfer Einheitlichen Wechselgesetz (Genfer Konventionen 1930) modelliert ist, ergänzt durch das Scheckgesetz (수표법) für Schecks und das Gesetz über elektronische Wechsel (전자어음의 발행 및 유통에 관한 법률, 2004) für elektronische Instrumente. Die Vereinigten Staaten regeln handelsfähige Wertpapiere durch Artikel 3 des Uniform Commercial Code (U.C.C. §§ 3-101 bis 3-605), in der 1990 überarbeiteten Fassung und in allen fünfzig Bundesstaaten übernommen, zusammen mit Artikel 4 (Bankeinlagen und Inkasso), und repräsentiert damit die anglo-amerikanische Common-Law-Tradition, die sich unabhängig vom Genfer System entwickelt hat. Deutschlands Wechselgesetz (WG, ursprünglich erlassen am 21. Juni 1933) setzt das Genfer Einheitliche Wechselgesetz unmittelbar um und bietet das kontinentaleuropäische Modell, das sowohl das koreanische als auch das japanische Wertpapierrecht beeinflusste, während das Scheckgesetz (ScheckG, 1933) Schecks nach dem Genfer Einheitlichen Scheckgesetz regelt. Die Europäische Union hat das Wertpapierrecht nicht harmonisiert und überlässt es den Mitgliedstaaten, entweder das System des Genfer Einheitlichen Gesetzes oder Common-Law-Prinzipien anzuwenden, obwohl der EGMR Rechte aus handelsfähigen Wertpapieren als Eigentum nach Artikel 1 des Zusatzprotokolls Nr. 1 schützt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg/1280px-Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg" alt="Palais des Nations in Genf" loading="lazy" />
+<figcaption>Der für den Völkerbund errichtete Palais des Nations in Genf; unter dessen Ägide entstanden die Genfer Abkommen über Wechsel (1930) und Schecks (1931).<span class="credit">MediaSociety, <a href="https://commons.wikimedia.org/wiki/File:Palais_des_Nations,_United_Nations,_Geneva.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Vergleichstabelle
 
@@ -178,6 +184,11 @@ Das deutsche Verfahrensrecht sieht ein beschleunigtes Vollstreckungsverfahren f�
 - Sieht vorläufige Vollstreckbarkeit ohne Sicherheitsleistung vor
 - Der Schuldner kann ein Nachverfahren betreiben, um zusätzliche Einreden vorzubringen
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="Bundesgerichtshof in Karlsruhe" loading="lazy" />
+<figcaption>Der Bundesgerichtshof in Karlsruhe, oberstes Gericht der ordentlichen Gerichtsbarkeit in Zivil- und Strafsachen.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Bedeutung:** Der Wechselprozess veranschaulicht den Grundsatz, dass handelsfähige Wertpapiere eine Umlauffunktion erfüllen, die eine schnelle und zuverlässige Vollstreckung erfordert.
 
 ### Rückgang der Wechsel in der Praxis
@@ -210,6 +221,11 @@ Die Europäische Union hat das Recht der handelsfähigen Wertpapiere nicht harmo
 **Rechte aus handelsfähigen Wertpapieren als "Eigentum":**
 
 Der EGMR hat handelsfähige Wertpapiere hauptsächlich durch die Linse des Artikels 1 des Zusatzprotokolls Nr. 1 (Eigentumsschutz) und Artikels 6(1) (Recht auf ein faires Verfahren) behandelt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte" loading="lazy" />
+<figcaption>Der große Sitzungssaal des EGMR in Straßburg, in dem die hier zitierte Konventionsrechtsprechung ergangen ist.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Stran Greek Refineries und Stratis Andreadis gegen Griechenland (Beschwerde Nr. 13427/87, EGMR-Urteil vom 9. Dezember 1994):** Während es sich um einen Schiedsspruch und nicht um ein handelsfähiges Wertpapier direkt handelte, stellte das Gericht fest, dass eine bestätigte Schuldforderung -- einschließlich Forderungen aus handelsfähigen Wertpapieren -- "Eigentum" im Sinne von Artikel 1 des Zusatzprotokolls Nr. 1 darstellt.
 

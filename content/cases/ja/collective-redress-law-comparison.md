@@ -4,7 +4,8 @@ name: "集団的救済と集団訴訟：法域横断比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "民事訴訟法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/38/Volkswagen_-_Dieselgate_Doppelganger_image.jpg"
+imageCredit: "Filip Frid, <a href=\"https://commons.wikimedia.org/wiki/File:Volkswagen_-_Dieselgate_Doppelganger_image.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Collective_redress"
 lastUpdated: "2026-03-16"
@@ -87,6 +88,11 @@ CAFAは以下を設定して連邦裁判所のクラスアクションに対す�
 
 **Wal-Mart Stores, Inc. v. Dukes, 564 U.S. 338 (2011)：** 裁判所は共通性の基準を引き上げ、クラスの請求がクラス全体で解決可能な「共通の争点」に依拠していることを要求した。裁判所は性差別を主張する150万人の女性ウォルマート従業員のクラスを認定取消しし、数千の店舗にまたがる裁量的雇用決定は十分な共通の問題を提示しないと判断した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="夕暮れの合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>合衆国最高裁はWal-Mart Stores, Inc. v. Dukes判決（2011年）で規則23の共通性要件を厳格化し、150万人の従業員からなるクラスの認証を取り消した。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Epic Systems Corp. v. Lewis, 584 U.S. 497 (2018)：** 裁判所は、個別手続を要求する仲裁合意が、実質的にクラスアクションへの参加を妨げる場合であっても連邦仲裁法に基づき強制力を有すると判示した。この判決は雇用および消費者の文脈におけるクラスアクションの利用可能性を大幅に縮小した。
 
 **TransUnion LLC v. Ramirez, 594 U.S. 413 (2021)：** 具体的な損害を被ったクラス構成員のみが合衆国憲法第3条に基づく当事者適格を有する。裁判所は認定されたクラスを8,185名から1,853名に縮小し、認定されたクラス内においても個別化された損害の分析が必要であることを確認した。
@@ -111,6 +117,11 @@ CAFAは以下を設定して連邦裁判所のクラスアクションに対す�
 
 Kapitalanleger-Musterverfahrensgesetz（KapMuG）は2005年に制定され、資本市場紛争に特化したモデル事件手続を提供する。同一の事実上または法律上の争点を提起する個別原告が少なくとも10名訴訟を提起した場合、裁判所は共通争点の初回判断のためのモデル事件（Musterverfahren）を選定することができる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Deutsche_Telekom_Zentrale_Bonn.jpg/1280px-Deutsche_Telekom_Zentrale_Bonn.jpg" alt="ボンのドイツテレコム本社の入口" loading="lazy" />
+<figcaption>資本市場モデル訴訟法（KapMuG）の手続は、2005年から2024年にかけて約1万7千件の請求が併合されたドイツテレコム投資家訴訟を契機に設けられた。<span class="credit">Kalligraf, <a href="https://commons.wikimedia.org/wiki/File:Deutsche_Telekom_Zentrale_Bonn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **手続：** 原告の中からモデル原告（Musterklager）が選定される。共通争点に関するモデル事件判決はすべての係属中の個別事件（Aussetzungsbeschlüsse）を拘束する。モデル事件判決の後、個別事件は個別争点（因果関係、損害額）の判断のために再開される。
 
 **Deutsche Telekomモデル事件（2005〜2024年）：** 約17,000件の個別投資家請求がKapMuGに基づき統合された。複数の裁判所レベルを通じた約20年にわたる訴訟を経て、本件はモデル事件アプローチの利点（共通争点の効率的解決）と欠点（極端な期間の長さ）の双方を例証した。
@@ -118,6 +129,11 @@ Kapitalanleger-Musterverfahrensgesetz（KapMuG）は2005年に制定され、資
 ### モデル確認訴訟（Musterfeststellungsklage）
 
 **ZPO第606条〜第614条：** 2018年11月1日に発効し、モデル確認訴訟は適格消費者団体（UKlaG登録簿に記載された適格団体）が、連邦司法局（Bundesamt für Justiz）が管理する公開の請求登録簿（Klageregister）に登録した少なくとも50名の消費者に影響する共通の事実上および法律上の争点についての確認判決を求めることを認める。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Geb%C3%A4ude_Oberlandesgericht_Braunschweig.jpg/1280px-Geb%C3%A4ude_Oberlandesgericht_Braunschweig.jpg" alt="ブラウンシュヴァイク上級地方裁判所の庁舎" loading="lazy" />
+<figcaption>2018年に消費者団体連合（vzbv）がフォルクスワーゲンを相手に提起した最初のモデル確認訴訟はブラウンシュヴァイク上級地方裁判所で審理され、2020年に約8億3千万ユーロで和解した。<span class="credit">UB.Esser, <a href="https://commons.wikimedia.org/wiki/File:Geb%C3%A4ude_Oberlandesgericht_Braunschweig.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **主要な特徴：**
 - **団体の当事者適格：** 適格消費者団体のみが訴訟を提起できる。個々の消費者は影響を受ける者として登録する。
@@ -145,6 +161,11 @@ Kapitalanleger-Musterverfahrensgesetz（KapMuG）は2005年に制定され、資
 ### EU代表訴訟指令2020/1828
 
 2020年11月25日に採択され、移行期限は2023年6月25日（2023年6月25日から適用）である本指令は、すべての加盟国にわたる集団的救済の最低基準を確立するためのEUの最も包括的な取組みを代表する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="ストラスブールの欧州議会本会議場" loading="lazy" />
+<figcaption>欧州議会と理事会は2020年11月25日に代表訴訟指令を採択し、同指令は2023年6月25日から適用されている。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **適用範囲（第2条）：** 本指令は消費者保護、データ保護（GDPR）、金融サービス、旅行・観光、エネルギー、電気通信、環境、健康、および旅客の権利を含む分野における消費者の集団的利益の保護のための代表訴訟を対象とする。適用範囲は附属書IにおけるEU法文書のリストへの参照により定義され、委員会によって更新され得る。
 

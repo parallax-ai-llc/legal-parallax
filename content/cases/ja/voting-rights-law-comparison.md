@@ -4,7 +4,8 @@ name: "選挙権：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["憲法", "選挙法", "民主的統治"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Korean_5th_local_election_ballot_paper_with_envelope_-_Muju_na.jpg/1280px-Korean_5th_local_election_ballot_paper_with_envelope_-_Muju_na.jpg"
+imageCredit: "Ha98574 (Min's), <a href=\"https://commons.wikimedia.org/wiki/File:Korean_5th_local_election_ballot_paper_with_envelope_-_Muju_na.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Suffrage"
 lastUpdated: "2026-03-11"
@@ -51,6 +52,11 @@ lastUpdated: "2026-03-11"
 
 **議席配分不均衡（2014헌마189、2014年）：** 憲法裁判所は、最大選挙区と最小選挙区の間の人口偏差が2対1（従来は3対1）を超えてはならないと判決し、2016年総選挙までに選挙区の再画定を要求した。この決定は都市部と農村部の代表性格差を大幅に縮小した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="韓国憲法裁判所の本館" loading="lazy" />
+<figcaption>選挙区の人口格差を繰り返し違憲とした韓国憲法裁判所。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **在外投票（2007헌마1083、2007年）：** 裁判所は在外韓国国民に対する不在者投票権の否定を違憲と宣言し、2009年の改正により2012年大統領選挙から在外投票が可能となった。
 
 ## 米国
@@ -71,6 +77,11 @@ lastUpdated: "2026-03-11"
 VRAはリンドン・B・ジョンソン大統領が1965年8月6日に署名した、米国史上最も重要な選挙権立法である。主要な規定は以下の通りである：
 
 **第2条：** 人種、肌の色、または言語的少数者集団への所属に基づいて差別する投票慣行または手続きを禁止する。全国的に適用される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Lyndon_Johnson_and_Martin_Luther_King%2C_Jr._-_Voting_Rights_Act.jpg/1280px-Lyndon_Johnson_and_Martin_Luther_King%2C_Jr._-_Voting_Rights_Act.jpg" alt="投票権法の署名式に臨むリンドン・B・ジョンソン大統領とマーティン・ルーサー・キング・ジュニア" loading="lazy" />
+<figcaption>1965年8月6日、投票権法の署名式でのジョンソン大統領とキング牧師。<span class="credit">Yoichi Okamoto, <a href="https://commons.wikimedia.org/wiki/File:Lyndon_Johnson_and_Martin_Luther_King,_Jr._-_Voting_Rights_Act.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **第5条（事前承認）：** 対象法域（主に南部）に対し、投票慣行の変更前に連邦の承認を得ることを要求した。最高裁判所のShelby County v. Holder, 570 U.S. 529 (2013)の判決により事実上無効化され、同判決は第4条(b)の適用範囲算定式が時代遅れのデータに基づくとして違憲とした。
 
@@ -94,6 +105,11 @@ VRAはリンドン・B・ジョンソン大統領が1965年8月6日に署名し�
 
 ドイツの混合比例代表制（MMP）は、小選挙区選挙（Erststimme、第一投票）と政党名簿による比例代表制（Zweitstimme、第二投票）を組み合わせている。この制度は、第一投票の選挙区連結を維持しつつ、第二投票における各政党の得票率を正確に反映する連邦議会を生み出すことを目的としている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1a/Stimmzettel_Bundestagswahl_2021_Wahlkreis_229_Passau.jpg" alt="2021年連邦議会選挙パッサウ選挙区の投票用紙" loading="lazy" />
+<figcaption>2021年連邦議会選挙の投票用紙。左の第1票は選挙区候補者、右の第2票は政党名簿に投じる。<span class="credit">Der rausch, <a href="https://commons.wikimedia.org/wiki/File:Stimmzettel_Bundestagswahl_2021_Wahlkreis_229_Passau.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 2023年選挙改革
 
 連邦選挙法（Bundeswahlgesetz）は2023年3月に包括的に改正され、Überhangmandate（超過議席）とAusgleichsmandate（調整議席）の問題に対処した。これらの議席により連邦議会は2021年に736議席（名目上の598議席を大きく超過）にまで膨張していた。改革は連邦議会の議席数を630に固定し、政党の比例配分を超える選挙区勝利を議席に反映しないことで超過議席を排除した。連邦憲法裁判所は2024年7月の判決で改革の核心部分を支持したが、基本議席条項（Grundmandatsklausel）の廃止については違憲と判断した。
@@ -115,6 +131,11 @@ VRAはリンドン・B・ジョンソン大統領が1965年8月6日に署名し�
 ### ECHRの主要判例
 
 **Mathieu-Mohin and Clerfayt v. Belgium (Application No. 9267/81, 1987)：** 裁判所は議定書第1号第3条が、国家に対する単なる制度的義務ではなく、投票権および被選挙権を含む個人の主観的権利を保障すると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>Hirst v. United Kingdom (No. 2)で受刑者の一律の選挙権剥奪を第1議定書第3条違反とした欧州人権裁判所。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Hirst v. United Kingdom (No. 2) (Application No. 74025/01, Grand Chamber, 2005)：** 大法廷は英国の受刑者投票権の一律禁止が議定書第1号第3条に違反すると判示し、極めて重要な条約上の権利に対する一般的、自動的かつ無差別的な制限は不均衡であるとした。英国のこの判決への長期にわたる不履行は、英国と欧州評議会の間の主要な争点となった。
 

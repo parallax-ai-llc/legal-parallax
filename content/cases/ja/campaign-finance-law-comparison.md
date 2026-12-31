@@ -4,7 +4,8 @@ name: "選挙資金：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["選挙法", "憲法", "腐敗防止法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Photo by Mr. Kjetil Ree., <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Campaign_finance"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の選挙資金制度は民主主義国家の中で最も制限的なものの一つであり、政治的腐敗スキャンダルの歴史と中央選挙管理委員会の強力な権限を反映している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Republic_of_Korea_National_Election_Commission_1.jpg/1280px-Republic_of_Korea_National_Election_Commission_1.jpg" alt="韓国・果川の中央選挙管理委員会庁舎" loading="lazy" />
+<figcaption>果川にある中央選挙管理委員会は政治資金法を執行し、違反を捜査機関に告発する。<span class="credit">최광모, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_National_Election_Commission_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **政治資金法（정치자금법）：**
 
@@ -131,6 +137,11 @@ lastUpdated: "2026-03-11"
 
 ドイツの政党資金制度は、公的資金、党費及び厳格な開示義務を伴う規制された民間寄付を重視している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="連邦議会が置かれるベルリンの帝国議会議事堂" loading="lazy" />
+<figcaption>ドイツの政党は年次会計報告書を、ベルリンの帝国議会議事堂に置かれる連邦議会議長に提出する。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **政党法（PartG、政治政党法、1967年）：**
 
 **公的資金（第18条～第22条PartG）：**
@@ -158,6 +169,11 @@ lastUpdated: "2026-03-11"
 
 **BVerfGE 20, 56 (1966, 政党財政 I)：** 裁判所は、政党の一般活動に対する直接的な国家資金提供は違憲であり、選挙運動費用の償還のみが許されるとした。この判決はドイツの政党財政の構造を根本的に形作った。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="カールスルーエの連邦憲法裁判所庁舎" loading="lazy" />
+<figcaption>カールスルーエの連邦憲法裁判所は、1966年以来の一連の判決でドイツの政党財政制度を形作ってきた。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BVerfGE 85, 264 (1992, 政党財政 II)：** 裁判所はその立場を修正し、政党への一般的な国家資金提供を認めたが、相対上限（国家資金は自主的収入を超えてはならない）及び絶対上限を確立し、政党が国家に依存するのではなく社会に根差した存在であり続けることを確保した。
 
 **BVerfGE 111, 54 (2004)：** 裁判所は政党財政法と平等な選挙参加の権利との相互作用を扱い、公的資金の受給資格の閾値（得票の0.5パーセント）は合憲であると判示した。
@@ -172,6 +188,11 @@ lastUpdated: "2026-03-11"
 
 **Bowman v. United Kingdom (Application No. 24839/94, 1998年2月19日)：** 裁判所は、イギリスの選挙法が選挙期間中に候補者を支持又は反対する第三者の支出に5ポンドの上限を課したことについて第10条（表現の自由）違反を認定した。裁判所は、候補者の資金力の均等化という目的は正当であるが、支出上限が極めて低く、政治的表現に対する不均衡な制限を構成すると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所庁舎" loading="lazy" />
+<figcaption>第三者の選挙支出上限を扱った Bowman v. United Kingdom（1998年）を判断したストラスブールの欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Parti nationaliste basque -- Organisation regionale d'Iparralde v. France (Application No. 71251/01, 2007年6月7日)：** 裁判所はフランスの政治政党に対する外国寄付の禁止を支持し、選挙への外国の干渉を防止するという目的が第11条（結社の自由）の下での制限を正当化すると認定した。
 
 **Animal Defenders International v. United Kingdom (Application No. 48876/08, 大法廷, 2013年4月22日)：** 裁判所はイギリスの放送メディアにおける政治広告の全面禁止を支持し、第10条違反を認定しなかった。判決は競争の場の均等化という論理を支持し、一般的措置は富裕な団体がメディアを通じて不当な政治的影響力を獲得することを防止するために民主社会において必要であると判示した。
@@ -181,6 +202,11 @@ lastUpdated: "2026-03-11"
 ### EU政治政党規制
 
 **規則(EU, Euratom) No 1141/2014：** 欧州政治政党及び欧州政治財団の機関（APPF）を設立し、以下を規律する：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="本会議中のストラスブール欧州議会の議場" loading="lazy" />
+<figcaption>欧州議会に議席を持つ欧州政党は、規則（EU, Euratom）No 1141/2014 に基づき資金助成と監督を受ける。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | 規定 | 要件 |
 |-----------|-------------|

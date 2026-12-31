@@ -4,7 +4,8 @@ name: "柠檬法：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["消费者保护", "汽车法", "商法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/BMW_F10_520d_Black_Sapphire_Metallic_%281%29.jpg/1280px-BMW_F10_520d_Black_Sapphire_Metallic_%281%29.jpg"
+imageCredit: "Damian B Oh, <a href=\"https://commons.wikimedia.org/wiki/File:BMW_F10_520d_Black_Sapphire_Metallic_(1).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lemon_law"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ lastUpdated: "2026-03-11"
 ### 里程碑案例：2018年宝马发动机起火危机
 
 2018年宝马发动机起火危机是韩国柠檬法改革的催化事件。超过40辆宝马汽车（主要为520d车型）因废气再循环（EGR）阀缺陷而起火。这些事件引起了广泛的公众恐慌，导致政府对未召回的宝马车辆禁止上路——这是一项前所未有的措施。宝马韩国公司被罚款112亿韩元，该危机加速了车辆换货和退款制度的实施。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/BMW_F10_520d_Black_Sapphire_Metallic_%284%29.jpg/1280px-BMW_F10_520d_Black_Sapphire_Metallic_%284%29.jpg" alt="2018年在韩国因EGR缺陷起火最多的宝马520d(F10)车型" loading="lazy" />
+<figcaption>2018年在韩国因EGR缺陷起火最多的宝马520d(F10)车型。<span class="credit">Damian B Oh, <a href="https://commons.wikimedia.org/wiki/File:BMW_F10_520d_Black_Sapphire_Metallic_(4).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 美国
 
@@ -138,6 +144,11 @@ lastUpdated: "2026-03-11"
 
 联邦最高法院（BGH）就车辆保修发展了广泛的判例法：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="设有审理车辆瑕疵案件的第八民事庭的卡尔斯鲁厄联邦最高法院(BGH)" loading="lazy" />
+<figcaption>设有审理车辆瑕疵案件的第八民事庭的卡尔斯鲁厄联邦最高法院(BGH)。<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **BGH, VIII ZR 94/13（2015年）：** 裁定柴油颗粒过滤器缺陷经两次维修仍无法修复的车辆，买方有权解除合同。
 
 **BGH, VIII ZR 234/15（2016年）：** 确立了在卖方欺诈性隐瞒缺陷的情况下，买方可在不设定额外履行期限的情况下立即解除合同。
@@ -169,6 +180,11 @@ BGB第477条（实施欧盟指令2019/771）规定，如果缺陷在交付后一
 ### 欧洲法院判例
 
 **Quelle AG v. Bundesverband der Verbraucherzentralen（C-404/06, 2008）：** 法院裁定，当消费品依据合格保证被更换时，卖方不得向消费者收取更换前使用原缺陷商品期间的使用费。这一判决对车辆保修意义重大，因为它消除了德国法律此前要求的使用补偿。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="位于卢森堡的欧盟法院" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。<span class="credit">Cédric Puisney from Brussels, Belgium, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Weber and Putz（合并案件C-65/09和C-87/09, 2011）：** 法院裁定，卖方必须承担更换的全部费用，包括拆除缺陷商品和安装替换品的费用。卖方不得仅因费用不相称而拒绝更换；相反，卖方可承担适当的金额。
 

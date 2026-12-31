@@ -4,7 +4,8 @@ name: "AI责任：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["科技法", "侵权法", "产品安全法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg"
+imageCredit: "BalticServers.com, <a href=\"https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Artificial_intelligence"
 lastUpdated: "2026-03-11"
@@ -62,6 +63,11 @@ AI责任——规范人工智能系统造成损害时责任归属的法律框架
 
 **过失：** AI开发者和部署者在设计、训练、测试、部署和监控AI系统方面负有合理注意义务。违反该义务导致可预见损害的构成过失责任。关键挑战包括定义AI开发的适用注意标准以及在损害源于复杂、不透明的AI决策时确立近因。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Tesla_Autopilot_cameras.jpg/1280px-Tesla_Autopilot_cameras.jpg" alt="特斯拉汽车上的Autopilot摄像头；涉及驾驶辅助系统的事故催生了美国最早的一批人工智能责任诉讼。" loading="lazy" />
+<figcaption>特斯拉汽车上的Autopilot摄像头；涉及驾驶辅助系统的事故催生了美国最早的一批人工智能责任诉讼。<span class="credit">Votpuske, <a href="https://commons.wikimedia.org/wiki/File:Tesla_Autopilot_cameras.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **《通信正当法》第230条（47 U.S.C. Section 230）：** 第230条为互联网计算机服务提供商就第三方创建的内容提供免责。第230条免责是否延伸到AI生成的内容正在积极诉讼中，法院和评论者对AI输出是否构成"第三方"内容还是可归因于平台的"第一方"内容存在分歧。
 
 ### 关键诉讼
@@ -106,6 +112,11 @@ AI责任——规范人工智能系统造成损害时责任归属的法律框架
 
 **《产品责任法》（ProdHaftG）：** 目前转化原始PLD 85/374/EEC，ProdHaftG将更新以反映修订后的指令。第1条确立制造商对造成死亡、人身伤害或财产损害的缺陷产品的严格责任。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国最高民事和刑事法院——联邦最高法院（BGH）。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国最高民事和刑事法院——联邦最高法院（BGH）。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **StVG第1a条——自动驾驶车辆责任：** 由2021年《自动驾驶法》（Gesetz zum autonomen Fahren）添加，StVG第1a条为SAE Level 4自动驾驶车辆运营确立责任，规定车辆运营者仍承担责任（StVG第7条下的危险责任Gefährdungshaftung），而制造商对系统缺陷承担责任。自动驾驶车辆的最高责任限额提高到人身伤害1,000万欧元和财产损害200万欧元。
 
 ## 欧洲人权法院与欧盟
@@ -115,6 +126,11 @@ AI责任——规范人工智能系统造成损害时责任归属的法律框架
 虽然AI法主要是监管而非责任法规，但其义务对民事责任产生重要影响：
 
 **合规作为注意标准：** AI提供者是否遵守AI法义务（风险管理、数据治理、透明度、人类监督）可能影响侵权责任认定。不遵守强制要求可能被视为过错的证据。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="斯特拉斯堡欧洲议会全体会议厅。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲议会全体会议厅。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **国家市场监督当局：** 每个成员国须指定市场监督当局（第70条），有权调查和制裁AI法违规行为。德国已指定联邦网络局（Bundesnetzagentur）作为协调机构。
 

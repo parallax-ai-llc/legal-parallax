@@ -4,7 +4,8 @@ name: "형사 과실: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["형법", "불법행위법", "산업안전"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg"
+imageCredit: "Gerd Eichmann, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Criminal_negligence"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 
 "업무상"(업무상) 과실 개념은 전문적 지식이나 기술을 요하는 직업적 또는 전문적 활동에 종사하는 자에게 책임을 확장한다. 대법원은 "업무"(업무)를 광범위하게 정의하였다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울의 대법원 청사" loading="lazy" />
+<figcaption>대법원은 업무상 과실을 넓게 정의하며, 2014도12789 판결(2015)에서 선장의 주의의무에는 퇴선 명령 의무가 포함된다고 판시했다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **대법원 판결 85도2433(1986):** 대법원은 "업무"가 주된 직업인지 여부에 관계없이 사회적 지위에 기반하여 계속적 또는 반복적으로 종사하는 모든 활동을 포괄한다고 판시하였다.
 
 **대법원 판결 2014도12789(2015):** 세월호 참사 이후 대법원은 선장의 업무상 과실 범위를 다루어, 선장의 주의의무가 항해뿐만 아니라 퇴선 명령 의무를 포함한 승객 안전까지 포괄한다고 판시하였다.
@@ -51,6 +57,11 @@ lastUpdated: "2026-03-11"
 ### 세월호 참사(2014)
 
 2014년 4월 16일 MV 세월호의 침몰은 현대 한국 역사상 가장 중요한 형사 과실 사건이 되었다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e9/Ferry_Sewol_1.jpg" alt="2014년 3월 인천항에 정박한 세월호" loading="lazy" />
+<figcaption>2014년 3월 인천항의 세월호. 몇 주 뒤인 2014년 4월 16일 침몰하여 한국 현대사에서 가장 중대한 업무상 과실 사건이 되었다.<span class="credit">jinjoo2713 ( Naver User), <a href="https://commons.wikimedia.org/wiki/File:Ferry_Sewol_1.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **사실관계:** 6,825톤 여객선이 인천에서 제주도로 항해 중 전복되어 476명의 승객 중 304명이 사망하였으며, 여기에는 안산 단원고등학교 학생 250명이 포함되었다. 참사는 불법 과적, 불충분한 평형수, 강한 조류에서의 급격한 선회, 비상 대응의 치명적 실패 등 복합적 요인에 기인하였다.
 
@@ -99,6 +110,11 @@ lastUpdated: "2026-03-11"
 
 **United States v. Park, 421 U.S. 658 (1975):** 대법원은 "책임 있는 기업 임원" 원칙에 따라 Federal Food, Drug, and Cosmetic Act의 과실 위반에 대한 기업 임원의 유죄판결을 인용하여, 규제 위반을 방지할 권한이 있는 자가 이를 이행하지 않은 경우 형사 책임을 질 수 있다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>미국 연방대법원은 United States v. Park(1975) 판결에서 책임 있는 기업 임원 원칙에 따라 기업 임원의 유죄를 확정했다.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **State v. Williams, 484 P.2d 1167 (Wash. App. 1971):** 부모가 자녀의 감염된 치아에 대한 의료 치료를 받지 않아 아이가 사망한 경우 살인죄로 유죄판결을 받은 널리 논의된 사건이다. 법원은 워싱턴주 법에 따른 보통과실 기준을 적용하였다.
 
 **People v. Hall, 999 P.2d 207 (Colo. 2000):** 콜로라도 대법원은 무모한 스키로 다른 스키어의 사망을 야기한 스키어가 무모한 살인으로 기소될 수 있다고 판시하여, 레크리에이션 활동이 형사 과실 기준에서 면제되지 않음을 확립하였다.
@@ -146,6 +162,11 @@ lastUpdated: "2026-03-11"
 ### 유럽인권재판소
 
 ECHR은 주로 제2조(생명권)와 제8조(사생활 존중권)에 따른 적극적 의무 원칙을 통해 형사 과실을 다룬다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 재판소는 제2조에 따라 국가가 과실치사를 포함한 효과적인 형사법 체계를 유지할 것을 요구한다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **제2조 -- 생명권:** 재판소는 국가가 과실적 행위에 의한 사망을 포함하여 대인 범죄를 억제하기 위한 효과적 형법 체계를 유지해야 한다고 확립하였다.
 

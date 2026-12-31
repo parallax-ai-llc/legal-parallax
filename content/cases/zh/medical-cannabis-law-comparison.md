@@ -4,7 +4,8 @@ name: "医用大麻：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["医疗卫生法", "药物政策", "公共卫生"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Cannabis_sativa_Koehler_drawing.jpg/1280px-Cannabis_sativa_Koehler_drawing.jpg"
+imageCredit: "Walther Otto Müller, <a href=\"https://commons.wikimedia.org/wiki/File:Cannabis_sativa_Koehler_drawing.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Medical_cannabis"
 lastUpdated: "2026-03-11"
@@ -79,6 +80,11 @@ lastUpdated: "2026-03-11"
 
 **Gonzales v. Raich案（545 U.S. 1，2005年）：** 最高法院裁定国会的商业条款权力延伸至对本地种植并完全在州内消费的大麻的管制。该裁决确认即使在合法化医用大麻的州，联邦执法权仍然存在，尽管实际上联邦执法力度很小。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="在Gonzales v. Raich案(2005年)中支持联邦对自种医用大麻管辖权的美国最高法院" loading="lazy" />
+<figcaption>在Gonzales v. Raich案(2005年)中支持联邦对自种医用大麻管辖权的美国最高法院<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Cole备忘录（2013年）及后续政策：** 司法部的指导意见通常将联邦对合法州大麻活动的执法降为非优先事项，但这一政策在不同行政机关之间有所波动。
 
 ### DEA重新分类（2024年）
@@ -123,6 +129,11 @@ FDA已批准数种大麻衍生或大麻相关药物：
 
 联邦药品和医疗器械研究所（BfArM）设立了大麻管理局（Cannabisagentur）以监督用于医疗目的的国内种植。德国向多家公司颁发了种植许可证，国内生产作为从荷兰、加拿大和其他国家进口的补充。截至2024年，德国是欧洲最大的医用大麻市场，每年约开出37万张处方。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Bonn_BfArM_2010-09.JPG/1280px-Bonn_BfArM_2010-09.JPG" alt="设有大麻管理局的波恩联邦药品和医疗器械研究所(BfArM)" loading="lazy" />
+<figcaption>设有大麻管理局的波恩联邦药品和医疗器械研究所(BfArM)<span class="credit">Leit, <a href="https://commons.wikimedia.org/wiki/File:Bonn_BfArM_2010-09.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 国际条约合规性
 
 德国在CanG下的部分娱乐性合法化引发了与联合国《麻醉品单一公约》合规性的问题。德国政府辩称CanG通过以健康为导向的监管方式与条约义务相容，但国际麻醉品管制局（INCB）对该立法表示了关切。
@@ -158,6 +169,11 @@ FDA已批准数种大麻衍生或大麻相关药物：
 欧洲人权法院尚未直接涉及获取医用大麻的权利。但相关原则包括：
 
 **Wenner v. Germany案（申诉号62303/13，2016年9月1日判决）：** 法院认定在一名患有严重阿片类药物依赖的囚犯被拒绝获取药物替代治疗的案件中违反了第3条。虽非大麻案件，但该判决确立了各国有义务提供充分的医疗保障，包括向其监管下人员提供药物治疗。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院审判庭<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 法院关于个人自主权和健康决策的第8条判例法（Pretty v. United Kingdom案，2002年；Haas v. Switzerland案，2011年）提供了一个可据以推进医用大麻获取主张的框架，但卫生政策事项中的裁量余地仍然很宽。
 

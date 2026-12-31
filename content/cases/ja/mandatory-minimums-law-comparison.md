@@ -4,7 +4,8 @@ name: "法定最低刑：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑事手続法", "量刑法", "刑事司法改革"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mandatory_minimum_sentence"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 | 強盗（第333条） | 3年以上の懲役 |
 | 現住建造物等放火（第164条） | 3年以上の懲役 |
 | 略取誘拐（第287条） | 1年以上の懲役 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの韓国大法院" loading="lazy" />
+<figcaption>ソウルの韓国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 特別刑事法
 
@@ -85,9 +91,19 @@ lastUpdated: "2026-03-11"
 | 100〜1,000 gのヘロイン | 5年 | 40年 |
 | 重大薬物前科あり | 適用される最低刑の2倍 | 該当なし |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/CocaineHydrochloridePowder.jpg/1280px-CocaineHydrochloridePowder.jpg" alt="粉末コカイン(塩酸コカイン)" loading="lazy" />
+<figcaption>粉末コカイン(塩酸コカイン)<span class="credit">An employee of the DEA, <a href="https://commons.wikimedia.org/wiki/File:CocaineHydrochloridePowder.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### クラック・粉末コカインの格差
 
 連邦法定最低刑の最も批判された側面は、1986年の薬物乱用防止法および1988年の包括的薬物乱用防止法によって確立されたクラック・コカインと粉末コカインの間の100対1の量刑格差であった。5グラムのクラック・コカインが500グラムの粉末コカインと同じ5年の法定最低刑を発動させた。クラック・コカインの使用が黒人コミュニティに不均衡に関連していたことから、この格差は連邦量刑における深刻な人種的格差を生み出した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Rocks_of_crack_cocaine.jpg/1280px-Rocks_of_crack_cocaine.jpg" alt="クラック・コカイン。粉末コカインとの100対1の比率は数十年にわたる量刑格差を生んだ" loading="lazy" />
+<figcaption>クラック・コカイン。粉末コカインとの100対1の比率は数十年にわたる量刑格差を生んだ<span class="credit">DEA, <a href="https://commons.wikimedia.org/wiki/File:Rocks_of_crack_cocaine.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **2010年公正量刑法：** 格差を100対1から18対1に縮小し、5年の最低刑の閾値をクラック5グラムから28グラムに引き上げた。
 
@@ -138,6 +154,11 @@ lastUpdated: "2026-03-11"
 - 犯罪の重大性および犯人の責任と合理的な関係を持たない刑罰は、基本法第1条第1項の人間の尊厳に違反する
 - 量刑における司法裁量を完全に排除する立法は、狭く限定されなければならず、なお比例的な結果を許容するものでなければならない
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="カールスルーエの連邦憲法裁判所" loading="lazy" />
+<figcaption>カールスルーエの連邦憲法裁判所<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### ドイツにおける法定最低刑への抵抗
 
 ドイツの法学および司法実務は、概して法定最低刑に対して敵対的である。支配的な見解は、法定最低刑は個別化された量刑を妨げることにより責任原則に違反し、非典型的事案において不正な結果をもたらし、権力分立の原則と矛盾する形で量刑権限を司法から立法に移転するとしている。
@@ -147,6 +168,11 @@ lastUpdated: "2026-03-11"
 ### ECHR第3条——著しく不均衡な量刑
 
 **Vinter and Others v. United Kingdom [GC], Applications Nos. 66069/09, 130/10, 3896/10, Judgment of July 9, 2013：** 大法廷は、審査の可能性のない終身刑（whole-life sentences）は第3条に違反すると判示した。裁判所は、第3条が終身刑に対する審査メカニズムを要求し、継続的な拘禁が刑罰学的根拠により正当化されるか否かの検討を可能にすべきであること、およびこの審査は量刑から25年以内に行われ、その後も定期的に行われなければならないことを確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Harkins and Edwards v. United Kingdom, Application No. 9146/07, Judgment of January 17, 2012：** 裁判所は、法定刑それ自体は第3条と両立しないものではなく、犯行と著しく不均衡でない限り許容されると判示した。裁判所は不均衡性の正確な閾値を設定することを拒否した。
 

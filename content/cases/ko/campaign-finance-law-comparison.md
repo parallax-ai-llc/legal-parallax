@@ -4,7 +4,8 @@ name: "선거자금: 비교법적 분석"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Election Law", "Constitutional Law", "Anti-Corruption Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Photo by Mr. Kjetil Ree., <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Campaign_finance"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 선거자금 제도는 민주주의 국가 중 가장 제한적인 편에 속하며, 이는 정치 부패 스캔들의 역사와 중앙선거관리위원회의 강력한 권한을 반영한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Republic_of_Korea_National_Election_Commission_1.jpg/1280px-Republic_of_Korea_National_Election_Commission_1.jpg" alt="경기도 과천의 중앙선거관리위원회 청사" loading="lazy" />
+<figcaption>과천의 중앙선거관리위원회는 정치자금법을 집행하고 위반 사항을 수사기관에 고발한다.<span class="credit">최광모, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_National_Election_Commission_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **정치자금법:**
 
@@ -131,6 +137,11 @@ lastUpdated: "2026-03-11"
 
 독일의 정당 재정 제도는 공적 자금, 당비 및 엄격한 공개 요건을 갖춘 규제된 사적 기부를 강조한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="연방의회가 있는 베를린 제국의회 의사당" loading="lazy" />
+<figcaption>독일 정당은 연간 회계보고서를 베를린 제국의회 의사당에 있는 연방의회 의장에게 제출한다.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Parteiengesetz (PartG, 정당법, 1967):**
 
 **공적 자금 지원 (PartG 제18-22조):**
@@ -158,6 +169,11 @@ lastUpdated: "2026-03-11"
 
 **BVerfGE 20, 56 (1966, 정당 재정 I):** 법원은 정당의 일반 활동에 대한 직접 국가 자금 지원이 위헌이며, 선거비용 보전만 허용된다고 판시했다. 이 결정은 독일 정당 재정의 구조를 근본적으로 형성했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="카를스루에의 연방헌법재판소 청사" loading="lazy" />
+<figcaption>카를스루에의 연방헌법재판소는 1966년 이후 일련의 결정으로 독일 정당 재정 제도를 형성해 왔다.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BVerfGE 85, 264 (1992, 정당 재정 II):** 법원은 입장을 수정하여 정당에 대한 일반 국가 자금 지원을 허용하되, 상대적 상한(국가 자금 지원이 자체 수입을 초과할 수 없음)과 절대 상한을 설정하여 정당이 국가에 종속되지 않고 사회에 뿌리를 둔 상태를 유지하도록 했다.
 
 **BVerfGE 111, 54 (2004):** 법원은 정당 재정법과 평등한 선거 참여권 간의 상호작용을 다루어, 공적 자금 지원 적격 기준(득표율 0.5%)이 합헌이라고 판시했다.
@@ -172,6 +188,11 @@ Alternative für Deutschland(AfD)는 스위스 출처의 불법 기부 혐의 �
 
 **Bowman v. United Kingdom (사건번호 24839/94, 1998년 2월 19일):** 법원은 영국 선거법이 선거 기간 동안 후보자를 지지하거나 반대하는 제3자 지출에 5파운드 한도를 부과한 것이 제10조(표현의 자유)를 위반한다고 판단했다. 법원은 후보자 간 재정적 수단의 균등화라는 목적은 정당하지만, 지출 한도가 너무 낮아 정치적 표현에 대한 불균형적 제한을 구성한다고 판시했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 청사" loading="lazy" />
+<figcaption>제3자 선거비용 상한을 다룬 Bowman v. United Kingdom(1998)을 선고한 스트라스부르의 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Parti nationaliste basque -- Organisation régionale d'Iparralde v. France (사건번호 71251/01, 2007년 6월 7일):** 법원은 프랑스의 정당에 대한 외국 기부 금지를 지지하며, 선거에 대한 외국 간섭 방지라는 목적이 제11조(결사의 자유)에 따른 제한을 정당화한다고 판단했다.
 
 **Animal Defenders International v. United Kingdom (사건번호 48876/08, 대재판부, 2013년 4월 22일):** 법원은 영국의 방송 매체에서의 정치 광고 전면 금지를 지지하며, 제10조 위반이 없다고 판단했다. 이 결정은 경쟁의 장 균등화 논리를 지지하여, 부유한 단체가 매체를 통해 과도한 정치적 영향력을 얻는 것을 방지하기 위해 일반적 조치가 민주주의 사회에서 필요하다고 판시했다.
@@ -181,6 +202,11 @@ Alternative für Deutschland(AfD)는 스위스 출처의 불법 기부 혐의 �
 ### EU 정당 규제
 
 **Regulation (EU, Euratom) No 1141/2014:** 유럽정당 및 유럽정치재단 관리기구(APPF)를 설립하여 다음을 규율한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="본회의 중인 스트라스부르 유럽의회 반원형 회의장" loading="lazy" />
+<figcaption>유럽의회에 진출한 유럽 정당은 규정 (EU, Euratom) No 1141/2014에 따라 자금을 지원받고 감독을 받는다.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | 조항 | 요건 |
 |------|------|

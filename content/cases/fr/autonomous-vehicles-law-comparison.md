@@ -4,7 +4,8 @@ name: "Vehicules autonomes : Comparaison internationale"
 date: "2025-02-25"
 nationality: "Mondial"
 occupation: ["Legal Analysis", "Criminal Law", "Comparative Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Waymo_self-driving_car_front_view.gk.jpg/1280px-Waymo_self-driving_car_front_view.gk.jpg"
+imageCredit: "Grendelkhan, <a href=\"https://commons.wikimedia.org/wiki/File:Waymo_self-driving_car_front_view.gk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Autonomous_vehicle"
 lastUpdated: "2026-03-11"
@@ -19,6 +20,11 @@ Autonomous vehicle (AV) regulation represents one of the most rapidly evolving a
 ### Cadre juridique
 
 South Korea's autonomous vehicle regulatory regime is built on several interconnected statutes. The primary legislation is the Act on the Promotion and Support of Autonomous Vehicle Commercialization (자율주행자동차 상용화 촉진 및 지원에 관한 법률), enacted in 2020 and subsequently amended. This is supplemented by the Motor Vehicle Management Act (자동차관리법), the Road Traffic Act (도로교통법), and the Guarantee of Automobile Accident Compensation Act (자동차손해배상 보장법).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/42dot_autonomous-DRT_Shuttle_%286%29.jpg/1280px-42dot_autonomous-DRT_Shuttle_%286%29.jpg" alt="Une navette autonome à la demande exploitée par 42dot à Séoul." loading="lazy" />
+<figcaption>Une navette autonome à la demande exploitée par 42dot à Séoul.<span class="credit">Damian B Oh, <a href="https://commons.wikimedia.org/wiki/File:42dot_autonomous-DRT_Shuttle_(6).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Key regulatory provisions include:
 
@@ -139,6 +145,11 @@ Key StVG provisions for autonomous driving:
 
 **German Federal Constitutional Court, Automated Driving Data Protection (2023):** The Federal Constitutional Court addressed the compatibility of mandatory AV data recording under section 1g StVG with the right to informational self-determination (Recht auf informationelle Selbstbestimmung). The Court upheld the provision, finding that the six-month data retention requirement was proportionate given the legitimate interest in accident investigation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Le Reichstag à Berlin, siège du Bundestag allemand." loading="lazy" />
+<figcaption>Le Reichstag à Berlin, siège du Bundestag allemand.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Munich Regional Court, Tesla Autopilot Misrepresentation (2020):** The Munich Regional Court (Landgericht Muenchen I) addressed claims that Tesla's marketing of its "Autopilot" system was misleading, as it suggested a higher level of automation than the system actually provided. The court found aspects of Tesla's advertising to be potentially misleading under German unfair competition law (UWG).
 
 **National Strategy for Autonomous Driving (December 2024):** Germany adopted a comprehensive national strategy with targets to initiate regular autonomous operations in public spaces from 2026, create the largest contiguous operational area in the world by 2028, and achieve full integration into a connected mobility system by 2030.
@@ -182,6 +193,11 @@ The European Commission proposed the AI Liability Directive (COM/2022/496) to co
 ### Key Case Law
 
 **CJEU, Case C-100/21, Mercedes-Benz Group AG (2023):** The Court of Justice of the European Union addressed the interpretation of type-approval requirements for vehicles with automated driving functions, clarifying the relationship between EU vehicle safety regulations and national liability rules.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Palais_des_nations.jpg/1280px-Palais_des_nations.jpg" alt="Le Palais des Nations à Genève, où se réunissent le forum WP.29 de la CEE-ONU et les négociations de la CCAC." loading="lazy" />
+<figcaption>Le Palais des Nations à Genève, où se réunissent le forum WP.29 de la CEE-ONU et les négociations de la CCAC.<span class="credit">Yann Forget, <a href="https://commons.wikimedia.org/wiki/File:Palais_des_nations.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Proposed AI Liability Directive (COM/2022/496):** Though not yet adopted, this proposed directive would introduce a presumption of causation for AI-related harm, easing the burden of proof for victims of AV accidents. Claimants would need only demonstrate that the AI system's non-compliance with a duty of care was "reasonably likely" to have caused the damage.
 

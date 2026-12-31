@@ -4,7 +4,8 @@ name: "자금세탁: 다국적 비교"
 date: "2024-10-22"
 nationality: "국제"
 occupation: ["법률 분석", "형법", "금융범죄"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Op_Krona_cash_1_%2826781461021%29.jpg/960px-Op_Krona_cash_1_%2826781461021%29.jpg"
+imageCredit: "HM Revenue &amp; Customs, <a href=\"https://commons.wikimedia.org/wiki/File:Op_Krona_cash_1_(26781461021).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Money_laundering"
 lastUpdated: "2026-03-11"
@@ -141,6 +142,11 @@ Section 1956은 네 가지 유형의 자금세탁을 범죄화한다:
 | 제4차 AMLD (2015/849) | 2015 | 중앙 실소유자 등록부; 강화된 PEP 심사 |
 | 제5차 AMLD (2018/843) | 2018 | 실소유자 등록부 공개 접근; 가상화폐 제공자 포함 |
 | 제6차 AMLD (2024/1640) | 2024 | 형법 통일; AMLA 설립; 포괄적 개혁 패키지 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부(베를레몽 빌딩)" loading="lazy" />
+<figcaption>브뤼셀의 유럽연합 집행위원회 본부(베를레몽 빌딩)<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 제6차 자금세탁방지지침(AMLD6)
 

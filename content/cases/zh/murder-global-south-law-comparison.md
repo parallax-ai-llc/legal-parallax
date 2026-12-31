@@ -4,7 +4,8 @@ name: "杀人罪法律：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "刑法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Supreme_Court_of_India.jpg/1280px-Supreme_Court_of_India.jpg"
+imageCredit: "Subhashish Panigrahi, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Murder_(law)"
 lastUpdated: "2026-03-17"
@@ -85,6 +86,11 @@ BNS第37条（原IPC第96-106条）规定的私力防卫权允许在列举的情
 
 南非在S v. Makwanyane 1995 (3) SA 391 (CC)案中废除了死刑，这是新成立的宪法法院的第一个重要判决，裁定死刑不符合1996年《宪法》第9条（平等）、第10条（人的尊严）和第11条（生命）。根据1997年《刑法修正法》（Criminal Law Amendment Act 105 of 1997）（最低量刑立法）附表6第一部分，预谋杀人、杀害执法人员或具有特定加重情节的谋杀罪处以强制性终身监禁。"实质性且具有说服力的情节"允许偏离规定的最低刑期（S v. Malgas 2001 (1) SACR 469 (SCA)）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="约翰内斯堡的南非宪法法院" loading="lazy" />
+<figcaption>约翰内斯堡的南非宪法法院<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 南非法律中的正当防卫要求比例原则、紧迫性和必要性。在Ex parte Minister of Safety and Security: In re S v. Walters 2002 (4) SA 613 (CC)案中，宪法法院限制了执行逮捕时使用致命武力的情形。《1977年刑事诉讼法》第51号第49条（经1998年《司法事务第二修正法》第122号修订）在Minister of Safety and Security v. Van Duivenboden 2002 (6) SA 431 (SCA)案中得到进一步细化。
 
 私刑和群体杀人是一个持续存在的挑战。南非警察服务（SAPS）年度犯罪统计持续报告数百起私刑事件。根据1995年《南非警察服务法》第68号设立的社区警务论坛在减少私刑方面成效有限。基于性别的暴力导致了极高的杀害女性率——南非医学研究委员会估计杀害女性率为每十万名女性8.9人，居世界最高水平之列。
@@ -94,6 +100,11 @@ BNS第37条（原IPC第96-106条）规定的私力防卫权允许在列举的情
 ### 巴西
 
 巴西《刑法典》第121条将杀人罪区分为单纯杀人（homicidio simples，6-20年）、加重杀人（homicidio qualificado，12-30年）和减轻杀人（homicidio privilegiado，减刑）。具有里程碑意义的《杀害女性罪法》（Lei do Feminicidio, Law 13.104/2015）修订了第121条第2款，将杀害女性罪（feminicidio）列为加重情节——定义为基于女性身份对女性实施的杀人，包括家庭/家族暴力或对女性身份的蔑视/歧视。此罪处12-30年监禁，如在怀孕期间、对14岁以下或60岁以上的人实施，或在晚辈或长辈在场的情况下实施，则加刑三分之一。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Supremo_Tribunal_Federal.jpg/1280px-Supremo_Tribunal_Federal.jpg" alt="巴西利亚的联邦最高法院(STF)" loading="lazy" />
+<figcaption>巴西利亚的联邦最高法院(STF)<span class="credit">Everton137, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 巴西杀人率——2022年约为每十万人23.6（IPEA暴力地图集）——以及故意杀人罪仅约5-8%的估计定罪率反映了深层的结构性挑战。《刑罚执行法》（Lei de execucao penal, Law 7.210/1984）规制量刑执行，《解除武装法》（Estatuto do Desarmamento, Law 10.826/2003）规制枪支。警察击毙占杀人案的相当比例：《2023年巴西公共安全年鉴》报告2022年警察干预致死6,429人，受害者不成比例地集中在贫民区社区的黑人和混血（pardo）男性。联邦最高法院（STF）在ADPF 635（2020年）中对新冠疫情期间里约热内卢贫民区的警察行动施加了限制。
 

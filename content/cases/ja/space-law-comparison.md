@@ -4,7 +4,8 @@ name: "宇宙法：法域横断的比較"
 date: "2025-02-25"
 nationality: "国際"
 occupation: ["法的分析", "刑法", "比較法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Signing_Outer_Space_Treaty.jpg"
+imageCredit: "ITU, <a href=\"https://commons.wikimedia.org/wiki/File:Signing_Outer_Space_Treaty.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Space_law"
 lastUpdated: "2026-03-11"
@@ -19,6 +20,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の宇宙法の枠組みは、同国が独自の打上げ能力を開発し、商業宇宙セクターを拡大するにつれて急速に進化してきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/KSLV-II_replica.jpg" alt="韓国航空宇宙研究院が開発したヌリ号(KSLV-II)の模型。" loading="lazy" />
+<figcaption>韓国航空宇宙研究院が開発したヌリ号(KSLV-II)の模型。<span class="credit">ImpMK, <a href="https://commons.wikimedia.org/wiki/File:KSLV-II_replica.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 | 法令 | 目的 | 主要規定 |
 |------|------|----------|
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-11"
 ### 連邦の枠組み
 
 米国は世界で最も包括的かつ最も長い歴史を持つ商業宇宙規制の枠組みを有しており、複数の連邦機関が管轄権を共有している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Artemis_accords_with_Germany.jpg/1280px-Artemis_accords_with_Germany.jpg" alt="2023年、米国主導のアルテミス合意に署名するドイツ。" loading="lazy" />
+<figcaption>2023年、米国主導のアルテミス合意に署名するドイツ。<span class="credit">NASA, <a href="https://commons.wikimedia.org/wiki/File:Artemis_accords_with_Germany.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 | 法令・権限 | 出典 | 目的 |
 |-----------|------|------|
@@ -112,6 +123,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツは現在、包括的な国内宇宙法を持たないが、宇宙法（WRG）の策定を進めている。宇宙活動は既存の法令と国際的義務の組み合わせにより規制されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/DLR_01_Vorstandsgeb%C3%A4ude_CCBY4.0.jpg/1280px-DLR_01_Vorstandsgeb%C3%A4ude_CCBY4.0.jpg" alt="ケルンのドイツ航空宇宙センター(DLR)本部。" loading="lazy" />
+<figcaption>ケルンのドイツ航空宇宙センター(DLR)本部。<span class="credit">Own work, <a href="https://commons.wikimedia.org/wiki/File:DLR_01_Vorstandsgeb%C3%A4ude_CCBY4.0.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 | 法源 | 関連性 |
 |------|--------|
@@ -187,6 +203,11 @@ ECHRの判例で宇宙法を直接扱ったものはないが、いくつかの�
 | **IRIS²** | 耐性のある相互接続された安全な衛星コンステレーション | 2023年承認；安全な接続インフラ |
 
 **EU加盟国の宇宙条約上の義務：** 全27のEU加盟国が宇宙条約の締約国である。第6条は各国に対し非政府主体の宇宙活動を認可し継続的に監督することを求めている。複数の加盟国（WRG策定前のドイツを含む）における国内宇宙法の不在は遵守上のギャップとして指摘されている。包括的な国内宇宙法を有する国には、フランス（Loi relative aux opérations spatiales, 2008年）、英国（Space Industry Act, 2018年）、およびオランダ（Space Activities Act, 2007年）が含まれる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/71/Ariane_6_on_pad.jpg" alt="発射台に立つ欧州宇宙機関(ESA)のアリアン6ロケット。" loading="lazy" />
+<figcaption>発射台に立つ欧州宇宙機関(ESA)のアリアン6ロケット。<span class="credit">ESA, <a href="https://commons.wikimedia.org/wiki/File:Ariane_6_on_pad.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en">CC BY-SA 3.0 igo</a></span></figcaption>
+</figure>
 
 **欧州宇宙機関（ESA）：** EU機関ではないが、ESAは金融枠組みパートナーシップ協定（FFPA）に基づきEUと緊密に協力している。ESAの22加盟国（全てがEU加盟国ではない）は地理的見返り原則に基づくオプションプログラムに参加している。ESAの損害賠償責任はESA条約および打上げサービス提供者や協力国との二国間協定により規律されている。
 

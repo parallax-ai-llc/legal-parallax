@@ -4,7 +4,8 @@ name: "猥亵暴露：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "公共风化", "性犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg"
+imageCredit: "Gzen92, <a href=\"https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Indecent_exposure"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-11"
 **《性犯罪特例法》第12条——利用通信媒体的猥亵行为（통신매체를 이용한 음란행위）：** "出于性欲或性趣，通过电话、邮件、计算机或其他通信媒体向对方传送猥亵的语言、声音、文字、图画、影像或物品，使对方感到性羞耻的人，处两年以下有期徒刑或一千万韩元以下罚款。"
 
 **《性犯罪特例法》第13条——在公共聚集场所的猥亵行为（공중 밀집 장소에서의 추행）：** 涉及在公共交通等拥挤公共场所中的猥亵触摸和其他性接触行为，处三年以下有期徒刑或三千万韩元以下罚款。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="首尔瑞草洞韩国大法院" loading="lazy" />
+<figcaption>将公然猥亵罪中的&quot;公然&quot;（공연히）解释为不特定或多数人可感知之状态的韩国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### "偷拍"危机与数字暴露
 
@@ -138,6 +144,11 @@ lastUpdated: "2026-03-11"
 - 各国在规制公共裸体方面享有广泛的裁量余地
 - 通过裸体表达个性的权利不是绝对的
 - 对持续暴露行为的反复起诉不构成不成比例
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Courtroom_European_Court_of_Human_Rights_03.JPG/1280px-Courtroom_European_Court_of_Human_Rights_03.JPG" alt="欧洲人权法院法庭" loading="lazy" />
+<figcaption>2014年裁定&quot;裸体漫步者&quot;案Gough诉英国不予受理的欧洲人权法院。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_03.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 欧盟框架
 

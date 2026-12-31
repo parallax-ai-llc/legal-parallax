@@ -4,7 +4,8 @@ name: "少年司法：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "青少年法", "人权"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Cook_County_Juvenile_Detention_Facility_and_Court.jpg/1280px-Cook_County_Juvenile_Detention_Facility_and_Court.jpg"
+imageCredit: "Zol87 from Chicago, Illinois, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Cook_County_Juvenile_Detention_Facility_and_Court.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Juvenile_delinquency"
 lastUpdated: "2026-03-11"
@@ -120,6 +121,11 @@ lastUpdated: "2026-03-11"
 
 **Montgomery v. Louisiana, 577 U.S. 190 (2016)：** 法院裁定，Miller案对少年强制性终身监禁不得假释的禁令具有溯及既往效力，要求各州为所有因少年时期犯罪而正在服强制性终身监禁不得假释刑期的被监禁者提供新的量刑听证。法院澄清，Miller案要求量刑者考虑与青少年相关的减轻因素，终身监禁不得假释应保留给犯罪反映"不可挽回的堕落"而非"短暂的不成熟"的罕见少年犯罪者。[^9]
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Warren_Court_%281967_-_1969%29.jpg/1280px-Warren_Court_%281967_-_1969%29.jpg" alt="沃伦法院时期美国最高法院大法官合影（1967-1969年）" loading="lazy" />
+<figcaption>沃伦法院在Kent v. United States案（1966年）和In re Gault案（1967年）中将正当程序保障扩展至未成年人。<span class="credit">Supreme Court Official Photo, <a href="https://commons.wikimedia.org/wiki/File:Warren_Court_(1967_-_1969).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 量刑框架
 
 | 犯罪类别 | 少年法院 | 成人法院（移送的少年） |
@@ -207,6 +213,11 @@ JGG规定了三类制裁，依最低干预原则（Subsidiaritat）适用：
 
 **第8条（尊重私生活和家庭生活的权利）：** 法院承认，公布少年犯罪者的身份信息可能侵犯其第8条权利。第6条第1款本身允许在需要保护少年利益时将公众排除在诉讼程序之外。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院人权大厦" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲人权法院，将《公约》第3、5、6、8条适用于少年司法程序。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 欧盟第2016/800号指令
 
 2016年5月11日欧洲议会和欧洲理事会第2016/800号指令（关于刑事诉讼中作为嫌疑人或被指控人的儿童的程序保障）在欧盟成员国之间确立了最低标准：
@@ -242,6 +253,11 @@ JGG规定了三类制裁，依最低干预原则（Subsidiaritat）适用：
 ### 刑事责任年龄
 
 四个司法管辖区反映了全球对适当MACR缺乏共识。韩国和德国均将门槛设在14岁，符合联合国儿童权利委员会的建议。美国没有统一的联邦MACR，部分州甚至不设最低年龄限制，而《欧洲人权公约》框架将其交由各国决定但鼓励提高门槛。韩国降低MACR的趋势与国际共识相矛盾，联合国儿童权利委员会第24号一般性意见（2019年）明确建议各国不要将MACR降至14岁以下。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Palais_Wilson_May_2023.jpg/1280px-Palais_Wilson_May_2023.jpg" alt="日内瓦的威尔逊宫" loading="lazy" />
+<figcaption>日内瓦的威尔逊宫。联合国儿童权利委员会在此开会，并敦促各国将最低刑事责任年龄定为14岁或以上。<span class="credit">Nick-D, <a href="https://commons.wikimedia.org/wiki/File:Palais_Wilson_May_2023.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 矫正与惩罚
 

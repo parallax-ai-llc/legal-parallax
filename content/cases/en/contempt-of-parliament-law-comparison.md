@@ -4,7 +4,8 @@ name: "Contempt of Parliament: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Parliamentary Law", "Legislative Procedure"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/United_States_Capitol%2C_east_front_%282014%29.jpg/1280px-United_States_Capitol%2C_east_front_%282014%29.jpg"
+imageCredit: "Michael Scialdone, <a href=\"https://commons.wikimedia.org/wiki/File:United_States_Capitol,_east_front_(2014).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Contempt_of_Parliament"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ Contempt of parliament -- conduct that obstructs, impedes, or undermines the aut
 ### Legal Framework
 
 South Korea's National Assembly possesses inspection and investigation powers under Article 61 of the Constitution: "The National Assembly may inspect affairs of state or investigate specific matters of state affairs, and may demand production of documents directly related thereto, the appearance of a witness, and the furnishing of testimony or statements of opinion."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg" alt="National Assembly Proceeding Hall in Yeouido, Seoul" loading="lazy" />
+<figcaption>Article 61 of the Korean Constitution empowers the National Assembly to inspect affairs of state and to compel documents and the appearance of witnesses.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Act on Testimony and Appraisal Before the National Assembly
 
@@ -69,6 +75,11 @@ Congress possesses three distinct contempt enforcement mechanisms:
 
 **Bannon v. United States (D.C. Cir. 2023):** Steve Bannon was convicted of two counts of criminal contempt of Congress for failing to comply with a subpoena from the House Select Committee investigating the January 6th attack. Bannon was sentenced to four months' imprisonment. The D.C. Circuit upheld the conviction, rejecting Bannon's claims of executive privilege and advice of counsel defenses.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Steve_Bannon_by_Gage_Skidmore.jpg/1280px-Steve_Bannon_by_Gage_Skidmore.jpg" alt="Steve Bannon speaking at CPAC in 2017" loading="lazy" />
+<figcaption>Steve Bannon was convicted of criminal contempt of Congress for defying a subpoena from the House January 6th committee; the D.C. Circuit upheld the conviction.<span class="credit">Gage Skidmore, <a href="https://commons.wikimedia.org/wiki/File:Steve_Bannon_by_Gage_Skidmore.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Peter Navarro (2023-2024):** Former White House trade advisor Peter Navarro was similarly convicted of contempt of Congress for defying a January 6th Committee subpoena, receiving a four-month sentence.
 
 **Eric Holder (2012):** Attorney General Eric Holder was held in contempt by the House of Representatives for refusing to produce documents related to the "Fast and Furious" gun-walking operation. The criminal contempt referral was not prosecuted by the Department of Justice, and the civil enforcement action was litigated for years.
@@ -97,6 +108,11 @@ Germany does not recognize a general parliamentary contempt power in the Anglo-A
 
 The Parliamentary Investigation Committee Act establishes the procedural framework:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Paul-L%C3%B6be-Haus%2C_Westseite%2C_Frontalansicht%2C_Berlin-Mitte%2C_151223%2C_ako.jpg/1280px-Paul-L%C3%B6be-Haus%2C_Westseite%2C_Frontalansicht%2C_Berlin-Mitte%2C_151223%2C_ako.jpg" alt="West facade of the Paul-Löbe-Haus in Berlin" loading="lazy" />
+<figcaption>Bundestag committees of inquiry, governed by the PUAG of 2001, meet in the committee rooms of the Paul-Löbe-Haus next to the Reichstag building.<span class="credit">Ansgar Koreng, <a href="https://commons.wikimedia.org/wiki/File:Paul-L%C3%B6be-Haus,_Westseite,_Frontalansicht,_Berlin-Mitte,_151223,_ako.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 | Power | Legal Basis | Enforcement |
 |-------|-------------|-------------|
 | Summoning witnesses | PUAG Section 20 | Court-enforced compliance |
@@ -119,11 +135,21 @@ The critical difference is that German parliamentary committees cannot independe
 
 The Federal Constitutional Court has established important principles regarding parliamentary investigation powers. In BVerfGE 67, 100 (Flick Committee Decision, 1984), the court held that the minority right to establish investigation committees is a fundamental element of parliamentary opposition rights, and that the majority cannot obstruct investigations through procedural manipulation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Federal Constitutional Court building in Karlsruhe" loading="lazy" />
+<figcaption>In the Flick Committee decision (BVerfGE 67, 100, 1984) the Bundesverfassungsgericht protected the parliamentary minority's right to set up and pursue committees of inquiry.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### European Parliament
 
 The European Parliament possesses limited investigative powers under Article 226 TFEU, which permits the establishment of temporary committees of inquiry "to investigate alleged contraventions or maladministration in the implementation of Union law."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Plenary chamber of the European Parliament in Strasbourg" loading="lazy" />
+<figcaption>Under Article 226 TFEU the European Parliament can set up temporary committees of inquiry, but its investigative powers remain limited.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Regulation (EU, Euratom) No 2020/2092:** The Rule of Law Conditionality Regulation, while not directly a contempt mechanism, allows the EU to withhold funds from member states that undermine the rule of law, including obstruction of legislative oversight.
 

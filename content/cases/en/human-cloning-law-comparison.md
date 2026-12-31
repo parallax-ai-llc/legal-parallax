@@ -4,7 +4,8 @@ name: "Human Cloning: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Healthcare Law", "Bioethics", "Biotechnology Regulation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Dolly_face_closeup.jpg"
+imageCredit: "Toni Barros from São Paulo, Brasil, <a href=\"https://commons.wikimedia.org/wiki/File:Dolly_face_closeup.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Human_cloning"
 lastUpdated: "2026-03-11"
@@ -48,6 +49,11 @@ Article 20 of the Bioethics and Safety Act explicitly prohibits the following ac
 ### The Hwang Woo-suk Scandal
 
 The most significant event in South Korean cloning law history was the exposure in December 2005 of fabricated research by Hwang Woo-suk, who had claimed in two landmark papers published in Science (2004 and 2005) to have successfully created human embryonic stem cells through SCNT. Seoul National University's investigation committee confirmed in January 2006 that both papers contained fabricated data. Hwang was convicted in 2009 of embezzlement and bioethics law violations, receiving a two-year suspended prison sentence. The scandal prompted the 2008 comprehensive revision of the Bioethics and Safety Act, strengthening IRB oversight requirements, increasing penalties, and establishing more rigorous research ethics protocols.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Hwang_Woo-suk.jpg" alt="Hwang Woo-suk at a press conference in February 2004, when his later-discredited cloned-embryo claims were first announced." loading="lazy" />
+<figcaption>Hwang Woo-suk at a press conference in February 2004, when his later-discredited cloned-embryo claims were first announced.<span class="credit">MBC PD수첩, <a href="https://commons.wikimedia.org/wiki/File:Hwang_Woo-suk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### National Bioethics Committee
 
@@ -95,6 +101,11 @@ Germany maintains among the most restrictive human cloning regulations in the wo
 
 The Stammzellgesetz (StZG), enacted on June 28, 2002, addresses the importation and use of human embryonic stem cells for research purposes. The original Act permitted importation only of stem cell lines derived before January 1, 2002. Following extensive Bundestag debate in April 2008, the cutoff date was moved to May 1, 2007 (First Amendment to StZG, effective November 14, 2008). The Robert Koch Institute serves as the competent authority for granting import permits and maintaining the registry of approved stem cell lines. The Central Ethics Commission for Stem Cell Research (Zentrale Ethikkommission für Stammzellenforschung, ZES) provides expert opinions on applications.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="The Reichstag building in Berlin, where the Bundestag passed the Stem Cell Act in 2002." loading="lazy" />
+<figcaption>The Reichstag building in Berlin, where the Bundestag passed the Stem Cell Act in 2002.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Grundgesetz Protections
 
 Article 1(1) of the Grundgesetz (Basic Law) provides that "Human dignity shall be inviolable," and the Federal Constitutional Court (Bundesverfassungsgericht) has interpreted this guarantee as extending to early forms of human life, providing constitutional support for strict cloning prohibitions. Article 5(3) GG protects freedom of research but is subject to limitation by competing constitutional values, including human dignity.
@@ -117,6 +128,11 @@ The Additional Protocol to the Convention on Human Rights and Biomedicine (Ovied
 **Article 1:** "Any intervention seeking to create a human being genetically identical to another human being, whether living or dead, is prohibited." The Explanatory Report clarifies that "genetically identical" means "sharing with another the same nuclear gene set."
 
 The Protocol has been ratified by 24 states as of 2026. Notably, several major European states -- including the United Kingdom, Germany, and Russia -- have not ratified the Oviedo Convention itself, though they have enacted domestic legislation achieving equivalent or stricter prohibitions. South Korea is not a party.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="The Palais de l'Europe in Strasbourg, seat of the Council of Europe, which adopted the 1998 protocol banning human cloning." loading="lazy" />
+<figcaption>The Palais de l'Europe in Strasbourg, seat of the Council of Europe, which adopted the 1998 protocol banning human cloning.<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### European Court of Human Rights
 

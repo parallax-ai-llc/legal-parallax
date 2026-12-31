@@ -4,7 +4,8 @@ name: "Aborto: Uma Analise Juridica Comparada entre Jurisdicoes"
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Direito Penal", "Direitos Reprodutivos", "Direito Constitucional"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Protests_in_front_of_SCOTUS_after_Dobbs_-_2022-06-24.jpg/1280px-Protests_in_front_of_SCOTUS_after_Dobbs_-_2022-06-24.jpg"
+imageCredit: "John Brighenti, <a href=\"https://commons.wikimedia.org/wiki/File:Protests_in_front_of_SCOTUS_after_Dobbs_-_2022-06-24.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abortion_law"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ A legislacao sobre aborto da Coreia do Sul passou por uma transformacao fundamen
 - **Artigo 270 (Aborto por Medico):** Um medico, parteira, farmaceutico ou profissional medico similar que realizasse um aborto com o consentimento da mulher enfrentava prisao de ate dois anos. Alem disso, a licenca do profissional medico poderia ser suspensa por ate sete anos.
 
 A **Lei de Saude Materno-Infantil** (모자보건법, 1973) previa excecoes estreitas permitindo o aborto em casos de: (1) doenca hereditaria ou transmissivel de qualquer dos pais; (2) estupro ou incesto; (3) ameaca grave a saude da mae; e (4) gravidez que seria juridica ou eticamente injustificavel. Na pratica, no entanto, essas excecoes eram interpretadas de forma restritiva, e abortos ilegais eram generalizados -- estimados em 169.000 anualmente segundo dados do governo (2011).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="O Tribunal Constitucional da Coreia em Jongno-gu, Seul." loading="lazy" />
+<figcaption>O Tribunal Constitucional da Coreia em Jongno-gu, Seul.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### Decisao do Tribunal Constitucional (2019)
 
@@ -73,6 +79,11 @@ A historia do aborto na Coreia do Sul esta entrelaçada com suas politicas de co
 ### Marco Juridico
 
 O panorama juridico do aborto nos Estados Unidos foi fundamentalmente reestruturado em **24 de junho de 2022**, quando a Suprema Corte emitiu sua decisao em **Dobbs v. Jackson Women's Health Organization** (597 U.S. 215). Escrevendo para a maioria de 6-3, o Juiz Samuel Alito sustentou que a Constituicao nao confere um direito ao aborto, revogando tanto **Roe v. Wade** (410 U.S. 113, 1973) quanto **Planned Parenthood of Southeastern Pennsylvania v. Casey** (505 U.S. 833, 1992). A decisao devolveu a regulamentacao do aborto inteiramente ao processo politico no nivel estadual.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Protest_against_Supreme_Court_overturning_Roe_v_Wade_%2852048893903%29.jpg/1280px-Protest_against_Supreme_Court_overturning_Roe_v_Wade_%2852048893903%29.jpg" alt="Protesto pelo direito ao aborto em St. Paul, Minnesota, após a Suprema Corte derrubar Roe v. Wade em 2022." loading="lazy" />
+<figcaption>Protesto pelo direito ao aborto em St. Paul, Minnesota, após a Suprema Corte derrubar Roe v. Wade em 2022.<span class="credit">Fibonacci Blue from Minnesota, USA, <a href="https://commons.wikimedia.org/wiki/File:Protest_against_Supreme_Court_overturning_Roe_v_Wade_(52048893903).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### Marco Pre-Dobbs
 
@@ -120,6 +131,11 @@ Pesquisas publicadas em 2025 documentaram consequencias significativas das proib
 ### Marco Juridico
 
 A Alemanha mantem uma das abordagens regulatorias mais distintas ao aborto no mundo: o aborto e formalmente uma ofensa criminal, mas e tornado nao punivel sob condicoes especificadas. Esse marco paradoxal -- descrito como "ilegal mas nao punivel" (rechtswidrig aber straffrei) -- emerge da interacao entre o Codigo Penal Alemao (Strafgesetzbuch, StGB) e a Lei de Conflito de Gravidez (Schwangerschaftskonfliktgesetz, SchKG).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Biblioteca e sala de audiências do Tribunal Constitucional Federal alemão em Karlsruhe." loading="lazy" />
+<figcaption>Biblioteca e sala de audiências do Tribunal Constitucional Federal alemão em Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Section 218 StGB (Aborto):** O Paragrafo 1 estabelece que quem interrompe uma gravidez e punivel com prisao de ate tres anos ou multa. Em casos particularmente graves, a penalidade aumenta para prisao de ate cinco anos. A propria mulher gravida enfrenta ate um ano de prisao ou multa.
 
@@ -174,6 +190,11 @@ Em novembro de 2024, **328 membros do Bundestag** apoiaram um projeto de lei int
 ### Convencao Europeia dos Direitos Humanos
 
 O Tribunal Europeu dos Direitos Humanos (TEDH) abordou o aborto por meio de uma serie de casos historicos, mas tem consistentemente se abstido de reconhecer um direito autonomo ao aborto sob a Convencao. A abordagem do Tribunal baseia-se na doutrina da **margem de apreciacao**, concedendo aos Estados membros ampla discricionariedade no equilibrio entre os direitos da mulher gravida e os interesses na protecao da vida potencial.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="O Palácio dos Direitos Humanos do Tribunal Europeu dos Direitos Humanos em Estrasburgo." loading="lazy" />
+<figcaption>O Palácio dos Direitos Humanos do Tribunal Europeu dos Direitos Humanos em Estrasburgo.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Casos Principais do TEDH
 

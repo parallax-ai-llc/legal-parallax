@@ -4,7 +4,8 @@ name: "Construction Contract Law: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Construction Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Construction_site_and_tower_cranes_near_the_West_40th_Street_%28NYC%29_May_2023.jpg/1280px-Construction_site_and_tower_cranes_near_the_West_40th_Street_%28NYC%29_May_2023.jpg"
+imageCredit: "Benoît Prieur, <a href=\"https://commons.wikimedia.org/wiki/File:Construction_site_and_tower_cranes_near_the_West_40th_Street_(NYC)_May_2023.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Construction_law"
 lastUpdated: "2026-03-16"
@@ -53,6 +54,11 @@ This act establishes the regulatory framework for the construction industry, inc
 ### Housing Act and Apartment Construction
 
 Given Korea's distinctive apartment-dominant housing market, the Housing Act (주택법) and the Act on Ownership and Management of Aggregate Buildings (집합건물의 소유 및 관리에 관한 법률) impose specific requirements for residential construction, including mandatory defect warranties, defect escrow deposits, and homeowner association rights to pursue defect claims against builders.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/32/Jamsil_Apartment_Complex_Phase_5_%285460805782%29.jpg" alt="High-rise apartment blocks of the Jamsil complex in Seoul" loading="lazy" />
+<figcaption>Korea's apartment-dominated housing market is governed by the Housing Act and the Aggregate Buildings Act, which impose mandatory defect warranties and defect escrow deposits.<span class="credit">InSapphoWeTrust from Los Angeles, California, USA, <a href="https://commons.wikimedia.org/wiki/File:Jamsil_Apartment_Complex_Phase_5_(5460805782).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **Defect Disputes in Apartment Complexes:** The Act on the Management of Apartment Complexes (공동주택관리법) establishes a specialized defect dispute resolution process, including mandatory defect inspections, repair request procedures, and the Apartment Complex Defect Dispute Mediation Committee.
 
@@ -132,6 +138,11 @@ The Honorarordnung für Architekten und Ingenieure (HOAI) establishes binding mi
 
 **BGH, VII ZR 269/20 (2022):** The BGH clarified the scope of the employer's variation right under the new Section 650b BGB, holding that the right extends to variations that change the agreed construction result, not merely the method of performance.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Federal Court of Justice building in Karlsruhe" loading="lazy" />
+<figcaption>In VII ZR 269/20 (2022) the Bundesgerichtshof held that the employer's variation right under Section 650b BGB extends to changes in the agreed construction result.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BGH, VII ZR 192/19 (2021):** The Court addressed the interaction between VOB/B and mandatory consumer protection provisions, holding that individual VOB/B clauses incorporated into consumer construction contracts are subject to the standard terms control of Sections 305-310 BGB.
 
 ## ECHR & EU
@@ -153,6 +164,11 @@ The Fédération Internationale des Ingénieurs-Conseils (FIDIC) publishes the m
 ### EU Public Procurement Directive 2014/24/EU
 
 The directive harmonizes procedures for the award of public works contracts above the threshold (currently EUR 5,382,000 for works). Member states must apply open, restricted, competitive dialogue, or negotiated procedures with prior publication. The directive addresses abnormally low tenders, subcontracting provisions, and contract modification rules.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Berlaymont building in Brussels, headquarters of the European Commission" loading="lazy" />
+<figcaption>Directive 2014/24/EU harmonizes award procedures for public works contracts above the EU threshold across member states.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Article 72 (Modification of Contracts):** Contracts may be modified without a new procurement procedure under specified conditions, including: variations below 15% of the original contract value (for works); variations necessitated by unforeseen circumstances; and non-substantial modifications. This provision addresses a key tension in construction procurement between the need for flexibility during execution and the integrity of the competitive procurement process.
 

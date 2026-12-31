@@ -4,7 +4,8 @@ name: "烟草和酒精监管：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["消费者保护", "公共卫生法", "税法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Cigarettes_plain_packaging_in_Australia,_2024_mi.jpg/1280px-Cigarettes_plain_packaging_in_Australia,_2024_mi.jpg"
+imageCredit: "Chris Olszewski, <a href=\"https://commons.wikimedia.org/wiki/File:Cigarettes_plain_packaging_in_Australia,_2024_mi.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tobacco_control"
 lastUpdated: "2026-03-11"
@@ -113,6 +114,11 @@ lastUpdated: "2026-03-11"
 
 **第二十一修正案（1933年）：** 废除了禁酒令，并将主要监管权授予各州。这一宪法授权创造了四个司法管辖区中最分散的酒精监管系统。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/New_York_City_Deputy_Police_Commissioner_John_A._Leach,_right,_watching_agents_pour_liquor_into_sewer_following_a_raid_during_the_height_of_prohibition_LCCN99405169.jpg/1280px-New_York_City_Deputy_Police_Commissioner_John_A._Leach,_right,_watching_agents_pour_liquor_into_sewer_following_a_raid_during_the_height_of_prohibition_LCCN99405169.jpg" alt="禁酒令执法人员将酒倒入下水道" loading="lazy" />
+<figcaption>禁酒令时期执法人员销毁酒类,该禁令于1933年被第二十一修正案废除。<span class="credit">Miscellaneous Items in High Demand, PPOC, Library of Congress, <a href="https://commons.wikimedia.org/wiki/File:New_York_City_Deputy_Police_Commissioner_John_A._Leach,_right,_watching_agents_pour_liquor_into_sewer_following_a_raid_during_the_height_of_prohibition_LCCN99405169.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **《国家最低饮酒年龄法》（1984年）：** 将联邦公路资金以各州维持21岁的最低购买年龄为条件。所有州都遵守，使21岁成为事实上的全国饮酒年龄——四个司法管辖区中最高的。
 
 **三级系统：** 大多数州要求三级分销系统，将生产商、批发商/分销商和零售商分开。这一禁酒令后框架防止了垂直整合，旨在减少市场力量集中，但被批评为减少了竞争并增加了消费者价格。
@@ -148,6 +154,11 @@ lastUpdated: "2026-03-11"
 - 由父母陪同：14-15岁的儿童可以饮用啤酒和葡萄酒
 
 **德国啤酒纯度法（Reinheitsgebot）：** 虽然主要是1516年的产品质量标准，但Reinheitsgebot（编纂在《德国啤酒临时法》中）反映了德国与啤酒的深厚文化关系，并影响了监管方法，倾向于监管产品质量而不是限制准入。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Reinheitsgebot_M%C3%BCnchen_Viktualienmarkt_wiki.JPG/1280px-Reinheitsgebot_M%C3%BCnchen_Viktualienmarkt_wiki.JPG" alt="慕尼黑谷物市场上的《啤酒纯酿法》纪念牌" loading="lazy" />
+<figcaption>慕尼黑谷物市场上纪念阿尔布雷希特四世公爵啤酒纯净法令的纪念牌,该法令是1516年巴伐利亚《啤酒纯酿法》的前身。<span class="credit">Evergreen68, <a href="https://commons.wikimedia.org/wiki/File:Reinheitsgebot_M%C3%BCnchen_Viktualienmarkt_wiki.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **酒精广告：** 德国对酒精广告几乎没有法定限制。UWG（《反不正当竞争法》）和JuSchG禁止向未成年人广告酒精，但对成年人的一般广告基本不受限制。德国广告委员会（Deutscher Werberat）为酒精广告运作一个自我监管守则。
 
@@ -193,6 +204,11 @@ FCTC于2003年5月21日通过，2005年2月27日生效，是世卫组织谈判�
 | 第11条 | 包装和标签（警告覆盖主要展示区域≥50%） |
 | 第13条 | 全面禁止烟草广告、促销和赞助 |
 | 第14条 | 通过戒烟项目减少需求 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/World_Health_Organisation_headquarters,_Geneva,_north_and_west_sides_2007.jpg/1280px-World_Health_Organisation_headquarters,_Geneva,_north_and_west_sides_2007.jpg" alt="日内瓦的世界卫生组织总部" loading="lazy" />
+<figcaption>日内瓦世卫组织总部,《烟草控制框架公约》是世卫组织主持谈判的首个条约。<span class="credit">Yann Forget, <a href="https://commons.wikimedia.org/wiki/File:World_Health_Organisation_headquarters,_Geneva,_north_and_west_sides_2007.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 欧盟酒精政策
 

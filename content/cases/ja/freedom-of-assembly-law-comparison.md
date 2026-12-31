@@ -4,7 +4,8 @@ name: "集会の自由：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["憲法", "人権", "公共秩序法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/View_of_Crowd_at_1963_March_on_Washington.jpg"
+imageCredit: "U.S. Information Agency, <a href=\"https://commons.wikimedia.org/wiki/File:View_of_Crowd_at_1963_March_on_Washington.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_assembly"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-11"
 
 憲法裁判所は集会の権利の境界を定める上で重要な役割を果たしてきた：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="ソウルにある韓国憲法裁判所の庁舎" loading="lazy" />
+<figcaption>ソウルにある韓国憲法裁判所の庁舎<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **夜間集会禁止（2009헌가17、2014年）：** 裁判所は、日没後日の出前の屋外集会を禁止する集会及びデモに関する法律第10条を、比例性の基準を満たさない集会の自由に対する過度の制限であるとして違憲と判断した。この判決は、2008年の米国産牛肉輸入に対するろうそく集会において、何千人もの市民が技術的に夜間禁止に違反していた状況が一因となった。
 
 **緩衝地帯（2003헌가18、2003年）：** 裁判所は、外国公館から100メートル以内での集会の絶対的禁止を、不均衡であるとして違憲と判断し、制限は集会が外交機能に対する具体的な脅威をもたらす場合にのみ適用されるべきであるとした。
@@ -48,6 +54,11 @@ lastUpdated: "2026-03-11"
 ### ろうそく革命（촛불혁명、2016年-2017年）
 
 2016年-2017年のろうそく集会は、韓国史上最も重要な集会の権利の行使を代表するものである。朴槿恵大統領の側近崔順実による利権行使の暴露を受けて、2016年10月から2017年3月にかけて毎週土曜日にソウル中心部で数百万人の市民が集会に参加した。累計推定約1,700万人が参加したおおむね平和的な抗議は、2016年12月9日の国会による大統領弾劾訴追の議決および2017年3月10日の憲法裁判所による弾劾の全員一致の認容決定をもたらした。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Korea_Candlelight_Protest_05.jpg/1280px-Korea_Candlelight_Protest_05.jpg" alt="2016年12月31日、ソウル光化門付近のろうそく集会" loading="lazy" />
+<figcaption>2016年12月31日、ソウル光化門付近のろうそく集会<span class="credit">Jirangmoon, <a href="https://commons.wikimedia.org/wiki/File:Korea_Candlelight_Protest_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 労働組合の集会
 
@@ -94,6 +105,11 @@ lastUpdated: "2026-03-11"
 
 連邦憲法裁判所のBrokdorf判決は、ドイツにおける集会の権利に関する基本的判決である。原子力発電所に対する抗議から生じたこの判決において、裁判所は集会の権利が民主的自治にとって不可欠であり、制度的な力を持たない個人が集団的な政治的影響力を行使するための手段として機能すると判示した。裁判所は以下の主要原則を確立した：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Brokdorfdemo.jpg" alt="ブロックドルフ原子力発電所への抗議デモ(1986年)。1985年のブロックドルフ決定は同じ場所での以前のデモに関するものである" loading="lazy" />
+<figcaption>ブロックドルフ原子力発電所への抗議デモ(1986年)。1985年のブロックドルフ決定は同じ場所での以前のデモに関するものである<span class="credit">Leonce49 - Hans Weingartz, <a href="https://commons.wikimedia.org/wiki/File:Brokdorfdemo.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 - 集会は推定的に許容される；制限は正当化を要する例外である
 - 国は平和的集会を単に許容するのではなく、促進する義務を負う
 - 届出要件は協力的目的（警察が集会を保護し公共秩序を維持することを可能にする）に資するものであり、許可目的のものではない
@@ -124,6 +140,11 @@ Versammlungsgesetz第17条aは、集会における覆面の着用または隠�
 **Kudrevičius and Others v. Lithuania（申立番号37553/05、大法廷、2015年）：** 大法廷は、農民による抗議中の道路封鎖による意図的な交通妨害は平和的集会に内在する「通常の」混乱を超えるものであり、比例的な制裁の対象となりうると判示しつつ、日常生活のある程度の混乱は許容されなければならないことを再確認した。
 
 **Navalnyy and Yashin v. Russia（申立番号76204/11、2014年）：** 裁判所は、無許可の集会への参加を理由とするロシアの反体制活動家の逮捕および有罪判決が第11条に違反すると認定し、平和的集会の解散および参加者の刑事訴追は差し迫った社会的必要性により正当化されなければならないことを強調した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所(人権宮)" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所(人権宮)<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### OSCE/ODIHRガイドライン
 

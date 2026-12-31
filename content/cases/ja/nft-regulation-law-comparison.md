@@ -4,7 +4,8 @@ name: "NFT規制：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "デジタル資産"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Meiji_avenue_from_Shibuya_Stream%2C_with_billboard_advertising_some_NFT_platform.jpg/1280px-Meiji_avenue_from_Shibuya_Stream%2C_with_billboard_advertising_some_NFT_platform.jpg"
+imageCredit: "Syced, <a href=\"https://commons.wikimedia.org/wiki/File:Meiji_avenue_from_Shibuya_Stream,_with_billboard_advertising_some_NFT_platform.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Non-fungible_token"
 lastUpdated: "2026-03-16"
@@ -64,6 +65,11 @@ Korea Blockchain Association（한국블록체인협회）は2024年にNFTプラ
 - **IRS税務上の取扱い：** IRS Notice 2023-27およびRevenue Ruling 2023-14は、NFTが「デジタル資産」として扱われ、連邦税目的上の財産を構成することを確認した。税務上の取扱いは、NFTがコレクティブル（IRC § 408(m)に基づき最大28％の高いキャピタルゲイン税率の対象）であるか、標準的な資本資産（0％、15％、または20％の長期キャピタルゲイン税率の対象）であるかによって異なる。IRSは「ルックスルー」分析を提案しており、NFTが基礎となるコレクティブル（美術品、骨董品、宝石）に対する権利を表す場合、コレクティブルとして課税される。
 - **著作権――ライセンスと所有権：** NFTの購入は通常、関連するデジタルコンテンツの表示ライセンスのみを付与し、スマートコントラクトまたは販売条件で著作権が明示的に移転されない限り著作権の所有権は移転しない。この原則はHermes International v. Rothschild (S.D.N.Y. 2023)で確認され、裁判所はNFTと商標権の交差点を分析した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg/1280px-Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg" alt="米国証券取引委員会本部" loading="lazy" />
+<figcaption>ワシントンD.C.の米国証券取引委員会（SEC）本部。<span class="credit">David (Flickr user: dbking), <a href="https://commons.wikimedia.org/wiki/File:Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters,_Washington,_D.C.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 州の差異
 
 - **Utah Digital Innovation Act (2023)：** ブロックチェーンおよびNFTイノベーションのための規制サンドボックスを創設し、対象プロジェクトを期間限定で州の証券登録要件から免除した。
@@ -99,6 +105,11 @@ BaFinは「機能的同等性」アプローチを採用しており、NFTがそ
 3. **分割NFT：** 分割単位の代替性により、MiCA/KWGに基づく暗号資産として扱われる。
 4. **ユーティリティNFT：** サービスまたはコンテンツへのアクセスを付与；消費者保護法の規制対象となり得るが、一般に金融規制の対象外。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Bafin_Frankfurt.jpg/1280px-Bafin_Frankfurt.jpg" alt="フランクフルトの連邦金融監督庁の建物" loading="lazy" />
+<figcaption>フランクフルト・アム・マインにあるドイツ連邦金融監督庁（BaFin）の建物。<span class="credit">Asdrubal, <a href="https://commons.wikimedia.org/wiki/File:Bafin_Frankfurt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 注目すべき事例
 
 - **BaFin NFT証券分類（2023年）：** BaFinは、高級腕時計のトークン化された分割所有権を提供するドイツ拠点のNFTプロジェクトが証券（具体的にはVermAnlGに基づくトークン化された投資商品）の募集に該当すると判断し、発行者に証券情報書（Wertpapier-Informationsblatt）の公表を求めた。これに従わなかった場合、業務停止命令が発出された。
@@ -124,6 +135,11 @@ BaFinは「機能的同等性」アプローチを採用しており、NFTがそ
 - **MiFID II（Directive 2014/65/EU）：** MiFID II第4条第1項第15号に基づく「金融商品」に該当するNFT――譲渡可能証券、金融市場商品、またはデリバティブを含む――は、投資会社の認可、最良執行、適合性評価、投資者保護を求めるMiFID II体制全体の対象となる。
 - **マネーロンダリング防止規則（AMLR、(EU) 2024/1624）：** 2026年から適用される新しいEUのAML枠組みは、取引額が1万ユーロを超えるNFTプラットフォームを含む暗号資産サービス提供者にマネーロンダリング防止義務を拡大する。
 - **消費者権利指令（2011/83/EU）：** 消費者によるNFTの購入は、同指令に基づく「デジタルコンテンツ」の「遠隔契約」に該当する可能性があり、契約前の情報提供義務、14日間の撤回権（消費者の明示的な同意および撤回権の喪失の承認を得て履行が開始された場合を除く）、および適合性保証が適用される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/European_Parliament_Hemicycle_-_Brussels_2024.jpg/1280px-European_Parliament_Hemicycle_-_Brussels_2024.jpg" alt="ブリュッセルの欧州議会" loading="lazy" />
+<figcaption>2023年に暗号資産市場規則（MiCA）を採択した欧州議会。<span class="credit">Profpcde, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Hemicycle_-_Brussels_2024.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### 主要原則およびガイダンス
 

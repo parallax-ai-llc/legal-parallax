@@ -4,7 +4,8 @@ name: "重傷害：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "暴力犯罪", "人身傷害法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg/1280px-Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg"
+imageCredit: "Joe Gratz, <a href=\"https://commons.wikimedia.org/wiki/File:Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Grievous_bodily_harm"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の刑法は、通常の傷害（상해、第257条）、重傷害（중상해、第258条）、および傷害致死（상해치사、第259条）を区別する段階的な傷害犯罪体系を確立している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草洞の韓国大法院。" loading="lazy" />
+<figcaption>ソウル瑞草洞の韓国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **第258条(1)（중상해）：**「人の身体に対して重傷を加えた者は、1年以上10年以下の懲役に処する。」
 
@@ -137,6 +143,11 @@ StGB第228条は、被害者の同意を得て行われた傷害は、その同�
 
 **BGH 4 StR 441/13：** 裁判所は第226条(1)第6号に基づく「永久的な著しい外貌の毀損」の定義を明確にし、外貌の毀損は客観的に目立ちかつ持続するものでなければならないとした――一時的な腫れや打撲は該当しないが、通常の条件下で視認可能な目立つ瘢痕は該当する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="刑法第226条の重い傷害の結果を判例で具体化してきたカールスルーエの連邦通常裁判所（BGH）。" loading="lazy" />
+<figcaption>刑法第226条の重い傷害の結果を判例で具体化してきたカールスルーエの連邦通常裁判所（BGH）。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BGH 1 StR 354/16：** 裁判所は危険傷害（第224条）と重傷害（第226条）の区別を扱い、生命を危険にさらす方法の使用（第224条(1)第5号）は自動的に重傷害を構成するものではなく、結果が独立して第226条の列挙されたカテゴリーのいずれかを充足しなければならないとした。
 
 ## ECHR・EU
@@ -144,6 +155,11 @@ StGB第228条は、被害者の同意を得て行われた傷害は、その同�
 ### 欧州人権裁判所
 
 ECHRは主にECHR第3条および第8条を通じて、重傷害に関する国家の義務について堅固な判例法を発展させてきた：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **第3条――非人道的または品位を傷つける取扱いの禁止：**
 
@@ -163,6 +179,11 @@ ECHRは主にECHR第3条および第8条を通じて、重傷害に関する国�
 ### イスタンブール条約
 
 イスタンブール条約は締約国に対して身体的暴力の犯罪化（第35条）を要求し、家庭内の重傷害を含む条約が対象とするあらゆる形態の暴力が職権で訴追可能であることを確保するよう求めている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="2011年にイスタンブール条約を採択した欧州評議会の本部、ストラスブールのパレ・ド・ルロップ。" loading="lazy" />
+<figcaption>2011年にイスタンブール条約を採択した欧州評議会の本部、ストラスブールのパレ・ド・ルロップ。<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### EU Framework Decision 2008/841/JHA
 

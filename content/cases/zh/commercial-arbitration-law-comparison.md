@@ -4,7 +4,8 @@ name: "国际商事仲裁：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["合同法", "国际贸易", "争议解决"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/2003-03-New-York-Headquarters-of-the-United-Nations.jpg/1280px-2003-03-New-York-Headquarters-of-the-United-Nations.jpg"
+imageCredit: "Gunnar Klack, <a href=\"https://commons.wikimedia.org/wiki/File:2003-03-New-York-Headquarters-of-the-United-Nations.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/International_arbitration"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-11"
 
 韩国商事仲裁院（대한상사중재원）于1966年成立，是韩国的主要仲裁机构。2012年，KCAB成立KCAB International作为独立部门，拥有专门为国际仲裁设计的规则。KCAB International仲裁规则最近一次修订于2016年，规定了简化的仲裁员指定程序、紧急仲裁员条款以及低价值争议的快速程序。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/World_Trade_Center_Seoul.jpg/1280px-World_Trade_Center_Seoul.jpg" alt="首尔三成洞的首尔世界贸易中心建筑群" loading="lazy" />
+<figcaption>成立于1966年的大韩商事仲裁院设在首尔世界贸易中心建筑群的贸易塔内。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:World_Trade_Center_Seoul.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **案件量统计：** KCAB在2024年管理了约580件仲裁案件，其中约120件涉及至少一方外国当事人。最常见的领域包括建设、造船、国际贸易和技术许可。
 
 ### 首尔国际争议解决中心（SIDRC）
@@ -48,6 +54,11 @@ lastUpdated: "2026-03-11"
 ### 司法支持与审查
 
 韩国法院已发展出与示范法原则一致的支持仲裁判例。韩国最高法院（대법원）确认了管辖权自裁原则（允许仲裁庭裁定自身管辖权），广泛执行仲裁协议，并将仲裁裁决的司法审查限于《仲裁法》第36条规定的事由（对应示范法第34条和《纽约公约》第V条）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔的韩国大法院大楼" loading="lazy" />
+<figcaption>韩国大法院依照示范法原则确认了仲裁庭的自裁管辖权，并普遍执行仲裁协议。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 承认与执行
 
@@ -83,6 +94,11 @@ American Arbitration Association的International Centre for Dispute Resolution�
 ### 支持仲裁的联邦政策
 
 最高法院一贯维护强有力的支持仲裁联邦政策，始于Moses H. Cone Memorial Hospital v. Mercury Construction Corp., 460 U.S. 1 (1983)，并通过一系列判决加以扩展，包括Mitsubishi Motors Corp. v. Soler Chrysler-Plymouth, Inc., 473 U.S. 614 (1985)（反垄断请求可仲裁）、Scherk v. Alberto-Culver Co., 417 U.S. 506 (1974)（国际合同中的证券请求可仲裁）以及BG Group plc v. Republic of Argentina, 572 U.S. 25 (2014)（仲裁的程序先决条件一般由仲裁员决定）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="黄昏时分的美国最高法院大楼" loading="lazy" />
+<figcaption>自Moses H. Cone案（1983年）和Mitsubishi Motors v. Soler案以来，美国最高法院始终坚持支持仲裁的强有力联邦政策。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 德国
 
@@ -123,6 +139,11 @@ Convention on the Recognition and Enforcement of Foreign Arbitral Awards于1958�
 ### UNCITRAL示范法
 
 UNCITRAL Model Law on International Commercial Arbitration于1985年通过，2006年修订，已被超过85个国家采纳，作为现代国家仲裁立法的模板。2006年修订涉及临时措施（第17条），提供了仲裁庭命令临时措施及其执行的全面框架，并放宽了仲裁协议的形式要求（第7条备选方案一）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Vienna_International_Centre_20150829.jpg/1280px-Vienna_International_Centre_20150829.jpg" alt="维也纳国际中心（联合国维也纳办事处）" loading="lazy" />
+<figcaption>起草1985年《国际商事仲裁示范法》的联合国国际贸易法委员会秘书处设在维也纳国际中心。<span class="credit">Suicasmo, <a href="https://commons.wikimedia.org/wiki/File:Vienna_International_Centre_20150829.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### ICC International Court of Arbitration
 

@@ -4,7 +4,8 @@ name: "용도지역제 및 토지이용: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["재산법", "도시계획", "행정법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Suburbia_by_David_Shankbone.jpg/1280px-Suburbia_by_David_Shankbone.jpg"
+imageCredit: "David Shankbone, <a href=\"https://commons.wikimedia.org/wiki/File:Suburbia_by_David_Shankbone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zoning"
 lastUpdated: "2026-03-11"
@@ -65,6 +66,11 @@ lastUpdated: "2026-03-11"
 
 **헌법적 기초 -- Village of Euclid v. Ambler Realty Co., 272 U.S. 365 (1926):** 대법원은 포괄적 용도지역제가 경찰권의 유효한 행사로서 합헌이라고 판시하며, 용도지역 규제가 공중보건, 안전, 도덕, 일반 복지와 합리적 관련이 있음을 확립하였다. 법원은 토지 이용을 구역으로 분리하는 것이 지역사회 복지를 증진하는 합리적 수단이라고 지지하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Euclid_%28Ohio%29_-_Old_City_Hall.jpg/1280px-Euclid_%28Ohio%29_-_Old_City_Hall.jpg" alt="오하이오주 유클리드 옛 시청" loading="lazy" />
+<figcaption>오하이오주 유클리드의 옛 시청. 연방대법원은 Euclid v. Ambler Realty(1926) 사건에서 이 마을의 1922년 용도지역 조례를 합헌으로 인정했다.<span class="credit">stu_spivack, <a href="https://commons.wikimedia.org/wiki/File:Euclid_(Ohio)_-_Old_City_Hall.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **표준 주 용도지역 수권법(1926):** 미국 상무부가 표준 주 용도지역 수권법을 발표하였으며, 이는 전국에 걸쳐 주 용도지역 수권 법률의 모델이 되었다. 대부분의 주가 이 모델에 기초한 수권법을 채택하여 지방자치단체에 용도지역 권한을 위임하였다.
 
 ### 용도지역 개혁 운동
@@ -99,6 +105,11 @@ lastUpdated: "2026-03-11"
 
 **구속적 토지이용계획(Bebauungsplan, BauGB 제8조~제10조):** 시·군 내 특정 구역에 대한 법적 구속력 있는 계획으로, 토지이용의 유형(Art der baulichen Nutzung), 이용의 강도(Maß der baulichen Nutzung), 건축선 및 건물 후퇴선, 기타 설계 요건을 포함한 상세 규정을 확립한다. 구속적 토지이용계획은 지방자치단체 조례(Satzung)로 제정되며, 토지소유자에게 직접 구속력이 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Bebauungsplan_Ermekeilkaserne%2C_Bonn.jpg/1280px-Bebauungsplan_Ermekeilkaserne%2C_Bonn.jpg" alt="본 에르메카일 병영 부지의 지구단위계획(Bebauungsplan)" loading="lazy" />
+<figcaption>본의 옛 에르메카일 병영 부지에 대한 구속적 토지이용계획(Bebauungsplan). 건축 가능 구역과 허용 용도가 표시되어 있다.<span class="credit">Lunabonn, <a href="https://commons.wikimedia.org/wiki/File:Bebauungsplan_Ermekeilkaserne,_Bonn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 연방토지이용령(Baunutzungsverordnung)
 
 BauNVO는 지방자치단체가 구속적 토지이용계획에서 사용해야 하는 표준 토지이용 범주를 정의한다:
@@ -121,6 +132,11 @@ BauNVO는 지방자치단체가 구속적 토지이용계획에서 사용해야 
 ### 주민 참여
 
 BauGB는 구속적 토지이용계획 수립을 위해 2단계 주민 참여 절차를 요구한다. 제3조 제1항은 조기 주민 참여(frühzeitige Öffentlichkeitsbeteiligung)를 규정하고, 제3조 제2항은 계획 초안의 최소 1개월간 공개 열람(öffentliche Auslegung)을 요구한다. 제4조는 공공 당국 및 기관(Behörden und Träger öffentlicher Belange)과의 협의를 요구한다. 환경 평가는 BauGB 제2조 제4항에 따라 계획 과정에 통합된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Bebauungsplan_Rosselen_Aushang.JPG/1280px-Bebauungsplan_Rosselen_Aushang.JPG" alt="미틀레레 로셀렌 지구단위계획을 게시한 공고판" loading="lazy" />
+<figcaption>현장에 게시되어 공중 열람에 제공된 지구단위계획(Bebauungsplan). BauGB가 요구하는 주민 참여 절차의 일부다.<span class="credit">Zwiegel, <a href="https://commons.wikimedia.org/wiki/File:Bebauungsplan_Rosselen_Aushang.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## ECHR 및 EU
 

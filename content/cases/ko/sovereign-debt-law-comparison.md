@@ -4,7 +4,8 @@ name: "국가 채무: 관할권별 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["은행법", "국제법", "공공재정"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Q2ARALibertad.jpg"
+imageCredit: "Martín Otero, <a href=\"https://commons.wikimedia.org/wiki/File:Q2ARALibertad.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.5\">CC BY 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Government_debt"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 국가 채무 체계는 수 주 만에 투자적격등급에서 투기등급으로 국가 신용이 추락했던 1997년 아시아 외환위기 이후 근본적으로 재구조화되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/%EA%B8%88_%EB%AA%A8%EC%9C%BC%EA%B8%B0_%EC%9A%B4%EB%8F%99_1.jpg/1280px-%EA%B8%88_%EB%AA%A8%EC%9C%BC%EA%B8%B0_%EC%9A%B4%EB%8F%99_1.jpg" alt="IMF 외환위기 당시 국민들이 금을 모아 외채 상환을 도운 1998년 금 모으기 운동." loading="lazy" />
+<figcaption>IMF 외환위기 당시 국민들이 금을 모아 외채 상환을 도운 1998년 금 모으기 운동.<span class="credit">IM Film, <a href="https://commons.wikimedia.org/wiki/File:%EA%B8%88_%EB%AA%A8%EC%9C%BC%EA%B8%B0_%EC%9A%B4%EB%8F%99_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **국가재정법 (2006):** 기존의 예산회계법을 대체한 포괄적 재정관리법으로, 다음을 규정한다:
 
@@ -74,6 +80,11 @@ lastUpdated: "2026-03-11"
 
 미국은 주요 민주주의 국가 중 유일하게 의회의 정기적 조치가 필요한 법정 채무한도를 운용하고 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Daniel_Patrick_Moynihan_United_States_Courthouse_%2855314001073%29.jpg/1280px-Daniel_Patrick_Moynihan_United_States_Courthouse_%2855314001073%29.jpg" alt="NML 캐피털이 아르헨티나를 상대로 소송을 벌인 뉴욕남부연방지방법원의 대니얼 패트릭 모이니핸 연방법원 청사." loading="lazy" />
+<figcaption>NML 캐피털이 아르헨티나를 상대로 소송을 벌인 뉴욕남부연방지방법원의 대니얼 패트릭 모이니핸 연방법원 청사.<span class="credit">83136374@N05, <a href="https://commons.wikimedia.org/wiki/File:Daniel_Patrick_Moynihan_United_States_Courthouse_(55314001073).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **헌법적 근거:** 헌법 제1조 제8항 제2호는 의회에 "합중국의 신용으로 차입할" 권한을 부여한다. 수정헌법 제14조 제4항은 "법률에 의해 인가된 합중국의 공공 부채의 유효성은... 의문시되어서는 안 된다"고 규정한다.
 
 **1917년 제2차 자유국채법 (Second Liberty Bond Act, 31 U.S.C. § 3101):** 원래 제1차 세계대전 자금 조달을 위해 각 채권 발행마다 의회 승인을 구하지 않고 재무부에 유연성을 부여하기 위해 제정된 이 법은 연방 채무에 대한 총한도를 설정했다. 채무한도는 1939년 이후 100회 이상 인상 또는 유예되었다.
@@ -110,6 +121,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일의 국가 채무 거버넌스는 헌법에 명시된 채무 제동장치(Schuldenbremse)와 EU의 초국가적 재정 규율을 특징으로 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Frankfurt_am_Main%2C_Seat_of_the_European_Central_Bank_%28Skytower_%28ECB%29%29.jpg/1280px-Frankfurt_am_Main%2C_Seat_of_the_European_Central_Bank_%28Skytower_%28ECB%29%29.jpg" alt="프랑크푸르트의 유럽중앙은행. 연방헌법재판소는 그 OMT·PSPP 국채 매입 프로그램을 심사했다." loading="lazy" />
+<figcaption>프랑크푸르트의 유럽중앙은행. 연방헌법재판소는 그 OMT·PSPP 국채 매입 프로그램을 심사했다.<span class="credit">Dr. Thomas Liptak, <a href="https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Seat_of_the_European_Central_Bank_(Skytower_(ECB)).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **기본법 제115조 (채무 제동장치):** 2009년 헌법 개정으로 도입되어 (연방정부에 대해 2016년부터 시행), 연방정부의 구조적 적자를 GDP의 0.35퍼센트로 제한한다:
 
@@ -160,6 +176,11 @@ EU의 국가 채무 거버넌스 체계는 마스트리히트 조약 이래 크�
 - 자동 시정 메커니즘
 - 균형예산 규칙을 국내법 (가급적 헌법)에 반영
 - 25개 EU 회원국이 비준
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/04/2011_Greece_Uprising.jpg" alt="그리스 재정위기 중이던 2011년 아테네의 시위. 긴축 조치는 이후 유럽인권재판소에서 다투어졌다." loading="lazy" />
+<figcaption>그리스 재정위기 중이던 2011년 아테네의 시위. 긴축 조치는 이후 유럽인권재판소에서 다투어졌다.<span class="credit">Kotsolis at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:2011_Greece_Uprising.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **TFEU 제123조 -- 통화 재정 금지:** ECB와 각국 중앙은행이 EU 기관, 각국 정부 또는 공공기관에 대부 또는 신용을 제공하는 것을 금지한다. 이 조항은 ECB의 자산매입 프로그램(SMP, OMT, PSPP, PEPP)에 의해 시험대에 올랐으며, EU사법재판소(CJEU)는 이들 프로그램을 금지된 통화 재정이 아닌 통화정책 조치로 인정했다.
 

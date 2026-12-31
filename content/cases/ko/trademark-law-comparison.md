@@ -4,7 +4,8 @@ name: "상표법: 다국가 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["지적재산권", "상법", "브랜드 보호"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Semelle_Louboutin.jpg"
+imageCredit: "Arroser, <a href=\"https://commons.wikimedia.org/wiki/File:Semelle_Louboutin.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trademark"
 lastUpdated: "2026-03-11"
@@ -93,6 +94,11 @@ Lanham Act는 혼동 가능성의 부존재 및 당사자 간 경쟁 여부와 �
 
 Trademark Counterfeiting Act of 1984 (18 U.S.C. Section 2320)는 위조 상품 거래에 대해 개인의 경우 최대 10년 징역 및 200만 달러 벌금(조직의 경우 500만 달러)의 형사 처벌을 규정한다. U.S. Customs and Border Protection(CBP)은 연간 25,000건 이상의 위조 상품을 압수한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/CBP_Officers_Seize_Counterfeit_Goods_(48536232982).jpg/1280px-CBP_Officers_Seize_Counterfeit_Goods_(48536232982).jpg" alt="미국 세관이 압수한 위조 상품" loading="lazy" />
+<figcaption>미국 관세국경보호청(CBP)이 압수한 위조 상품.<span class="credit">CBP Photography, <a href="https://commons.wikimedia.org/wiki/File:CBP_Officers_Seize_Counterfeit_Goods_(48536232982).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -141,9 +147,19 @@ MarkenG 제14조는 상표 침해를 세 단계로 정의한다:
 
 개정된 유럽연합 상표 규정은 EUIPO에의 등록을 통한 통일적 상표 보호를 제공한다. 주요 특징으로는 모든 27개 회원국을 포괄하는 단일 출원, 중앙집중식 이의신청 절차, 통합 취소 제도, EU 상표 법원으로 지정된 국내 법원을 통한 집행이 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/EUIPO,_Alicante_01.jpg/1280px-EUIPO,_Alicante_01.jpg" alt="알리칸테의 유럽연합 지식재산청(EUIPO)" loading="lazy" />
+<figcaption>규칙 2017/1001에 따라 유럽연합 상표를 등록하는 알리칸테의 EUIPO.<span class="credit">Varondán, <a href="https://commons.wikimedia.org/wiki/File:EUIPO,_Alicante_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### CJEU 주요 판결
 
 **SABEL BV v. Puma AG (Case C-251/95, 1997):** 법원은 혼동 가능성 판단 체계를 확립하여, 상표의 유사성, 상품의 유사성, 선행 상표의 식별력을 포함한 제반 사정을 고려하여 종합적으로 판단하여야 한다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>SABEL v. Puma, L'Oréal v. Bellure, Louboutin v. Van Haren 사건을 판단한 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **L'Oreal SA v. Bellure NV (Case C-487/07, 2009):** 법원은 명성이 있는 상표의 식별력 또는 명성에 부당한 이익을 취하는 유사 표지의 사용은 혼동 가능성 및 상표에 대한 손해가 없더라도 침해를 구성한다고 판시하였다.
 

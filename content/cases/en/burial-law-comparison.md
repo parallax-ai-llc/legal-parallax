@@ -4,7 +4,8 @@ name: "Burial and Cremation Laws: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Public Health Law", "Religious Law", "Environmental Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Friedhof_ohlsdorf_november_2019_30.jpg/1280px-Friedhof_ohlsdorf_november_2019_30.jpg"
+imageCredit: "Dirtsc, <a href=\"https://commons.wikimedia.org/wiki/File:Friedhof_ohlsdorf_november_2019_30.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Burial"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Burial and cremation laws -- the legal frameworks governing the disposition of h
 ### Legal Framework
 
 South Korea has undergone one of the most dramatic transformations in disposition practices among any nation, shifting from near-universal earth burial to predominant cremation within a single generation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Seoul_National_Cemetery_01_%2818290569278%29.jpg/1280px-Seoul_National_Cemetery_01_%2818290569278%29.jpg" alt="Seoul National Cemetery in Dongjak-gu" loading="lazy" />
+<figcaption>Seoul National Cemetery; burial, cremation and natural burial in Korea are regulated by the Act on Funeral Services, as the cremation rate has risen above 90 percent.<span class="credit">Republic of Korea (Korea.net), <a href="https://commons.wikimedia.org/wiki/File:Seoul_National_Cemetery_01_(18290569278).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **Act on Funeral Services (장사 등에 관한 법률):** This comprehensive statute, enacted on January 13, 2000, and effective January 2001, replaced the prior Burial and Graves Act (매장 및 묘지 등에 관한 법률). The Act was driven by the practical challenge of land scarcity: with a population of approximately 52 million occupying a mountainous peninsula of 100,210 square kilometers, traditional hillside burial practices were consuming approximately 1 percent of national territory.
 
@@ -76,6 +82,11 @@ The transformation reflects a dramatic shift from Confucian burial traditions (�
 
 The United States employs a decentralized regulatory approach with significant state variation and a federal consumer protection overlay.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Spring_Time_at_Arlington_National_Cemetery%2C_Arlington%2C_Virginia_on_April_18%2C_2024_-_26.jpg/1280px-Spring_Time_at_Arlington_National_Cemetery%2C_Arlington%2C_Virginia_on_April_18%2C_2024_-_26.jpg" alt="Arlington National Cemetery in Virginia" loading="lazy" />
+<figcaption>Arlington National Cemetery; in the United States, burial and cemetery law is set mainly by the states, with federal rules for national cemeteries.<span class="credit">Arlington National Cemetery, <a href="https://commons.wikimedia.org/wiki/File:Spring_Time_at_Arlington_National_Cemetery,_Arlington,_Virginia_on_April_18,_2024_-_26.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **FTC Funeral Rule (16 C.F.R. Part 453):** Adopted in 1984 and amended in 1994, the Funeral Rule requires funeral providers to provide consumers with a General Price List (GPL) itemizing all goods and services, prohibits misrepresentations that embalming is required by law (it generally is not), prohibits requiring the purchase of a casket for cremation (alternatives must be offered), and prohibits conditioning the provision of services on the purchase of items the consumer does not want. Violations carry civil penalties of up to $50,120 per violation (2024 adjustment).
 
 **State Burial Laws:** State laws govern cemetery licensing and operation, burial permits and death certificates, cremation authorization and procedures, home burial (permitted in most states with varying restrictions), and green/natural burial options. Approximately 30 states have enacted specific green burial provisions or confirmed the legality of natural burial without embalming or non-biodegradable caskets.
@@ -116,6 +127,11 @@ The average funeral cost in Germany ranges from EUR 3,500 to EUR 10,000. The Soz
 ### Reform Debate
 
 Growing criticism of the Friedhofszwang has emerged from consumer rights organizations, secularists, and environmental advocates. The Verbraucherzentrale Bundesverband (Federation of German Consumer Organizations) has called for liberalization, and several Bürgerinitiativen (citizens' initiatives) advocate for the right to keep urns at home or scatter ashes freely. The counter-argument emphasizes that the Friedhofszwang protects the dignity of the dead, ensures environmental standards, and prevents inappropriate disposal of human remains.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Weg_im_Friedwald_Reinhardswald_%282018%29.jpg/1280px-Weg_im_Friedwald_Reinhardswald_%282018%29.jpg" alt="Path in the Reinhardswald burial forest" loading="lazy" />
+<figcaption>A path in the Reinhardswald burial forest (FriedWald); tree burials are one of the alternatives the reform debate has opened up against Germany’s strict Friedhofszwang.<span class="credit">Rehabeam, <a href="https://commons.wikimedia.org/wiki/File:Weg_im_Friedwald_Reinhardswald_(2018).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Constitutional Dimensions
 

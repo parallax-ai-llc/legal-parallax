@@ -4,7 +4,8 @@ name: "식품 표시: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["농업법", "소비자 보호", "공중보건"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/FDA_Nutrition_Facts_Label_2016.png"
+imageCredit: "U.S. Food and Drug Administration, <a href=\"https://commons.wikimedia.org/wiki/File:FDA_Nutrition_Facts_Label_2016.png\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Food_labeling_regulations"
 lastUpdated: "2026-03-11"
@@ -77,6 +78,11 @@ lastUpdated: "2026-03-11"
 | 9 C.F.R. Part 317 | 육류 제품 표시(USDA FSIS) |
 | 9 C.F.R. Part 381 | 가금류 제품 표시(USDA FSIS) |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/FDA_Entrance_%2816792957331%29.jpg/1280px-FDA_Entrance_%2816792957331%29.jpg" alt="메릴랜드주 화이트오크의 미국 식품의약국(FDA) 청사 입구" loading="lazy" />
+<figcaption>메릴랜드주 화이트오크의 미국 식품의약국(FDA) 청사 입구<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:FDA_Entrance_(16792957331).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 주요 판례
 
 **POM Wonderful LLC v. Coca-Cola Co., 573 U.S. 102 (2014):** 연방대법원은 란햄법이 경쟁업체에게 표시가 FDA 규정을 준수하더라도 오해의 소지가 있다고 주장하는 식품 표시에 대한 소송을 제기할 수 있도록 허용한다고 판시했다. 이 판결은 FDA 규제 준수가 연방 상표법에 따른 불공정 경쟁 청구를 선점하지 않는다고 확립했다.
@@ -139,6 +145,11 @@ lastUpdated: "2026-03-11"
 
 유럽위원회는 2022년 12월 조화된 의무적 전면 영양 표시(FOPNL) 시스템에 대한 제안을 공표했다. 2026년 현재 회원국 간 협상이 계속되고 있으며, 뉴트리스코어 모델(프랑스, 독일, 벨기에, 네덜란드, 스페인, 룩셈부르크, 스위스 지지)과 영양정보 배터리(NutrInform Battery) 모델(이탈리아, 체코, 동유럽 일부 국가 지지) 간에 상당한 논쟁이 있다. 이 제안은 현재의 각국 자발적 전면 영양 표시 시스템의 혼재를 단일 유럽연합 전역의 의무적 시스템으로 대체하는 것을 목표로 한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/70/Nutrition_facts_label_and_Nutri-Score_on_oranges.jpg" alt="오렌지 포장에 붙은 영양성분표와 뉴트리스코어 등급" loading="lazy" />
+<figcaption>오렌지 포장에 붙은 영양성분표와 뉴트리스코어 등급<span class="credit">The RedBurn, <a href="https://commons.wikimedia.org/wiki/File:Nutrition_facts_label_and_Nutri-Score_on_oranges.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 유럽인권재판소 판례 -- 상업적 표현
 
 **Markt Intern Verlag GmbH and Klaus Beermann v. Germany (사건번호 10572/83, 유럽인권재판소, 1989년 11월 20일):** 재판소는 상업적 표현이 유럽인권협약 제10조(표현의 자유)의 범위에 포함된다고 인정하여, 의무적 식품 표시 요건이 표현의 자유권에 대한 평가 대상이 되어야 함을 확립했으나, 국가들이 소비자 및 공중보건을 보호하기 위해 상업적 표현을 규제하는 데 있어 넓은 재량의 여지를 향유한다고 판시했다.
@@ -154,6 +165,11 @@ lastUpdated: "2026-03-11"
 **사건 C-609/12, Ehrmann (2014):** 유럽연합 사법재판소는 식품에 대한 건강 강조 표시가 잘 알려져 있고 흔히 사용되는 표시이더라도 규정 1924/2006을 준수해야 한다고 판결하여, 유럽연합 건강 강조 표시 승인 시스템의 포괄적 범위를 확인했다.
 
 **사건 C-195/14, Teekanne (2015):** 재판소는 식품 표시가 평균적 소비자에게 생성되는 전체적인 인상에 기초하여 평가되어야 하며, 정확한 원재료 목록이 포장에 사용된 이미지에 의해 생성되는 오인을 유발하는 시각적 인상을 치유하지 못한다고 판시했다. 이 사건은 라즈베리 또는 바닐라 원재료가 포함되어 있지 않음에도 라즈베리와 바닐라 꽃 이미지가 있는 허브차에 관한 것이었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

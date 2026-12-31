@@ -4,7 +4,8 @@ name: "医療債務：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "医療法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Medical_bills._Wellcome_L0027558.jpg/1280px-Medical_bills._Wellcome_L0027558.jpg"
+imageCredit: "Wellcome Collection, <a href=\"https://commons.wikimedia.org/wiki/File:Medical_bills._Wellcome_L0027558.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Medical_debt"
 lastUpdated: "2026-03-16"
@@ -110,6 +111,11 @@ NHIAの第44条は、所得十分位別に調整された年間自己負担上�
 - **独立紛争解決（IDR, Section 2799A-1(c)）：** 提供者と保険者の間の支払い金額の紛争は、連邦仲裁手続きによって解決される。**Texas Medical Association v. HHS**（No. 6:22-cv-372, E.D. Tex., 2023年）において、裁判所は適格支払額（QPA）に有利な推定を生じさせるIDR規則の部分を無効とした。
 - **誠実な見積もり（Section 2799B-6）：** 無保険または自費の患者は、予定されたサービスを受ける前に料金の誠実な見積もりを受ける権利を有する。実際の料金が見積もりを400ドル以上超えた場合、患者は紛争解決手続きを開始できる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="ワシントンD.C.の合衆国議会議事堂" loading="lazy" />
+<figcaption>ワシントンD.C.の合衆国議会議事堂<span class="credit">Architect of the Capitol (derivative work: O.J.), <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 病院価格透明性規則（45 CFR Section 180）
 
 2021年1月1日に施行されたCMS規則は、すべての病院に対して以下の公開を義務付けている：
@@ -206,6 +212,11 @@ GKVの自己負担（Zuzahlungen）は厳格に制限されている：
 ECHRは医療への権利と尊厳を通じて医療債務を間接的に扱っている：
 
 **第2条（生命に対する権利）：** 生命を保護する積極的義務には、救急医療へのアクセスの確保が含まれる。**Cyprus v. Turkey**（Application No. 25781/94, Grand Chamber, May 10, 2001）において、裁判所は適切な医療の提供の不備に基づき第2条違反を認定した。救急治療を支払い能力に条件付ける医療制度は第2条に抵触する可能性がある。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第3条（非人道的または品位を傷つける取扱いの禁止）：** 重度の苦痛をもたらす必要な医療の拒否は条約違反を構成し得る。**N. v. United Kingdom**（Application No. 26565/05, Grand Chamber, May 27, 2008）において、裁判所は適切な医療のない国への送還が第3条に違反するかどうかを検討した。閾値は高いものの、重度の心理的苦痛をもたらす積極的な医療債務回収を許容する国家は第3条の審査に直面し得る。
 

@@ -4,7 +4,8 @@ name: "租金管制：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "住房法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/%E2%80%9CSave_and_Strengthen_Rent_Control%E2%80%9D_Brooklyn.jpg/1280px-%E2%80%9CSave_and_Strengthen_Rent_Control%E2%80%9D_Brooklyn.jpg"
+imageCredit: "Community Council on Housing, <a href=\"https://commons.wikimedia.org/wiki/File:%E2%80%9CSave_and_Strengthen_Rent_Control%E2%80%9D_Brooklyn.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rent_regulation"
 lastUpdated: "2026-03-16"
@@ -81,6 +82,11 @@ HLPA确立了几项基础性租户保护措施：
 ### 纽约市：最广泛的制度
 
 纽约市运营着美国历史最悠久、最全面的租金规制体系，覆盖约一百万套公寓——约占全市所有出租单位的一半。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Rent_Control_Protects_You_-_DPLA_-_b2c9346553b4cee79112df11c984111c.jpg/1280px-Rent_Control_Protects_You_-_DPLA_-_b2c9346553b4cee79112df11c984111c.jpg" alt="宣传租金管制的战时联邦政府海报。" loading="lazy" />
+<figcaption>宣传租金管制的战时联邦政府海报。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Rent_Control_Protects_You_-_DPLA_-_b2c9346553b4cee79112df11c984111c.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **租金管制（NYC Administrative Code, Title 26, Chapter 3）：** 适用于1947年2月1日之前建造的建筑中的公寓，且租户（或合法继承人）自1971年7月1日以来连续居住。截至2025年，约有16,400套公寓仍受租金管制。最高基准租金（MBR）制度设定允许租金，每两年调整一次。
 
@@ -159,6 +165,11 @@ Mietpreisbremse于2019年和2020年进行了加强：
 - **租金降低要求：** 从2020年11月起，房东须将超过上限20%以上的租金予以降低。
 - **处罚：** 违规者面临最高50万欧元的罚款。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2021年宣布柏林租金上限法无效的联邦宪法法院。" loading="lazy" />
+<figcaption>2021年宣布柏林租金上限法无效的联邦宪法法院。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **2021年4月15日**，联邦宪法法院在判决**2 BvF 1/20、2 BvL 4/20、2 BvL 5/20**中否决了Mietendeckel，裁定柏林州议会缺乏制定该法的权限。法院裁定，联邦的Mietpreisbremse对新租约租金水平构成了"终局性"（abschliessend）的联邦规制，根据《基本法》第72条第1款，各州议会被排除在同一领域制定平行法规之外。该判决未涉及租金上限的实质性问题。
 
 | 特征 | Mietpreisbremse（联邦） | Mietendeckel（柏林，已被否决） |
@@ -190,6 +201,11 @@ BVerfG在多项关键判决中涉及了租金规制：
 
 **Hutten-Czapska v. Poland（申请号35014/97，大审判庭，2006年6月19日）：**
 这一里程碑式案例涉及波兰的法定租金上限制度，该制度将租金维持在远低于市场水平和维护成本的水平。大审判庭认定违反了第一议定书第1条，裁定波兰制度对房东施加了"不成比例和过度的负担"，使其无法收取足以覆盖维护成本的租金。法院强调，虽然租金管制服务于合法的社会目标，但各国必须在社区一般利益与财产权保护之间取得"公正平衡"。法院发布了"示范判决"（首次在财产案件中），要求波兰采取系统性措施改革其租金管制制度。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Bittó and Others v. Slovakia（申请号30255/09，2014年1月28日）：**
 斯洛伐克的租金管制立法将某些租户的租金维持在约为市场租金4%的水平。法院认定违反了第一议定书第1条，裁定管制租金与市场租金之间的极端不成比例，加上限制的持续时间（超过20年），对房东施加了过度的个人负担。

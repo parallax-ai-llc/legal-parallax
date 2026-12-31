@@ -4,7 +4,8 @@ name: "Smoking Bans: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Public Health Law", "Environmental Law", "Regulatory Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Smoking_prohibition_sign%2C_The_queen_Victoria%2C_Llandudno_2023.jpg/1280px-Smoking_prohibition_sign%2C_The_queen_Victoria%2C_Llandudno_2023.jpg"
+imageCredit: "Melenn14, <a href=\"https://commons.wikimedia.org/wiki/File:Smoking_prohibition_sign,_The_queen_Victoria,_Llandudno_2023.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Smoking_ban"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Smoking bans -- legal prohibitions on tobacco smoking in designated public space
 ### Legal Framework
 
 South Korea has implemented one of the most comprehensive and progressively expanding smoking ban frameworks in Asia, driven primarily by the National Health Promotion Act (국민건강증진법).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Cigarette_butts_and_trash_in_South_Korea.jpg/1280px-Cigarette_butts_and_trash_in_South_Korea.jpg" alt="Cigarette butts on a Korean street; the National Health Promotion Act designates no-smoking areas and fines violators." loading="lazy" />
+<figcaption>Cigarette butts on a Korean street; the National Health Promotion Act designates no-smoking areas and fines violators.<span class="credit">Piotrus, <a href="https://commons.wikimedia.org/wiki/File:Cigarette_butts_and_trash_in_South_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **National Health Promotion Act (국민건강증진법) -- Article 9:** This central provision designates smoke-free zones (금연구역) and has been amended repeatedly to expand coverage:
 
@@ -63,6 +69,11 @@ The adult male smoking rate in South Korea has declined from approximately 66.3 
 ### Legal Framework
 
 The United States employs a decentralized regulatory model for smoking bans, with federal law addressing specific contexts and state/local governments implementing comprehensive workplace and public space restrictions.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Graphic_Warning_Labels_WH_Briefing.jpg/1280px-Graphic_Warning_Labels_WH_Briefing.jpg" alt="A White House briefing on the graphic cigarette warning labels mandated by the Family Smoking Prevention and Tobacco Control Act." loading="lazy" />
+<figcaption>A White House briefing on the graphic cigarette warning labels mandated by the Family Smoking Prevention and Tobacco Control Act.<span class="credit">HHSgov, <a href="https://commons.wikimedia.org/wiki/File:Graphic_Warning_Labels_WH_Briefing.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Federal Provisions:**
 
@@ -101,6 +112,11 @@ The FDA asserted jurisdiction over e-cigarettes through its 2016 Deeming Rule (8
 
 Germany's smoking ban framework reflects its federal structure, with a national baseline law supplemented by diverse Länder-level regulations.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Caf%C3%A9_Pause_Erbach_Odenwald_Bahnstr._22_smoking_bar.jpg/1280px-Caf%C3%A9_Pause_Erbach_Odenwald_Bahnstr._22_smoking_bar.jpg" alt="A designated smoking bar (Raucherkneipe) in Hesse; the BVerfG's 2008 ruling allowed exemptions for small one-room pubs." loading="lazy" />
+<figcaption>A designated smoking bar (Raucherkneipe) in Hesse; the BVerfG's 2008 ruling allowed exemptions for small one-room pubs.<span class="credit">Erbodw, <a href="https://commons.wikimedia.org/wiki/File:Caf%C3%A9_Pause_Erbach_Odenwald_Bahnstr._22_smoking_bar.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **Bundesnichtraucherschutzgesetz (BNichtrSchG) -- Federal Non-Smokers Protection Act (2007):** This federal statute, which entered into force on September 1, 2007, prohibits smoking in federal government buildings and on public transportation (trains, buses, trams, and stations). The Act does not extend to private workplaces, restaurants, or bars, leaving these to Länder regulation.
 
 **Länder Nichtraucherschutzgesetze (State Non-Smokers Protection Acts):** Each of the sixteen Länder has enacted its own non-smoker protection law, resulting in significant regulatory variation:
@@ -134,6 +150,11 @@ Germany's adult smoking rate was approximately 26.4 percent in 2023, one of the 
 The revised Tobacco Products Directive (TPD), adopted on April 3, 2014, and transposed by member states by May 20, 2016, establishes harmonized rules for tobacco product manufacture, presentation, and sale:
 
 **Health Warnings:** Articles 8-12 require combined (text and picture) health warnings covering 65 percent of both the front and back of cigarette and roll-your-own tobacco packages. Member states may require plain/standardized packaging under Article 24(2).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="The Berlaymont building in Brussels, seat of the European Commission, which drafted the Tobacco Products Directive (2014/40/EU)." loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, seat of the European Commission, which drafted the Tobacco Products Directive (2014/40/EU).<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **E-Cigarettes:** Articles 20 regulates electronic cigarettes, requiring notification to competent authorities, setting maximum nicotine concentration at 20 mg/mL, limiting e-liquid container size to 10 mL and tank capacity to 2 mL, and mandating health warnings and ingredient labeling.
 

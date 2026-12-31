@@ -4,7 +4,8 @@ name: "Prescripción Adquisitiva: Análisis Jurídico Comparado Interjurisdiccio
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Derecho de Propiedad", "Derecho Civil", "Derecho Inmobiliario"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Belchen_Boundary_Stone.jpg/1280px-Belchen_Boundary_Stone.jpg"
+imageCredit: "Prosthetic Head, <a href=\"https://commons.wikimedia.org/wiki/File:Belchen_Boundary_Stone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adverse_possession"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ La prescripción adquisitiva -- la doctrina jurídica por la cual una persona qu
 ### Marco Jurídico
 
 La doctrina de usucapión (취득시효) de Corea del Sur está codificada en el Código Civil, reflejando el enfoque sistemático de la tradición del derecho civil respecto a la prescripción.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="La Corte Suprema de Corea en Seocho-gu, Seúl." loading="lazy" />
+<figcaption>La Corte Suprema de Corea en Seocho-gu, Seúl.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Artículo 245 (Usucapión de Bienes Inmuebles):**
 
@@ -105,6 +111,11 @@ Bajo la doctrina del common law de nullum tempus occurrit regi (el tiempo no cor
 
 El enfoque de Alemania respecto a la prescripción adquisitiva está significativamente configurado por el sistema del Grundbuch (registro de la propiedad), que proporciona un registro altamente fiable de la propiedad inmueble y reduce sustancialmente la necesidad práctica de la prescripción adquisitiva para bienes inmuebles.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg/1280px-Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg" alt="El registro de la propiedad (Grundbuchamt) del juzgado de Tauberbischofsheim; en Alemania el registro inmobiliario desplaza en gran medida la adquisición por posesión." loading="lazy" />
+<figcaption>El registro de la propiedad (Grundbuchamt) del juzgado de Tauberbischofsheim; en Alemania el registro inmobiliario desplaza en gran medida la adquisición por posesión.<span class="credit">Triplec85, <a href="https://commons.wikimedia.org/wiki/File:Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Section 900 del BGB -- Prescripción Tabular (Tabularersitzung):** Una persona inscrita en el registro de la propiedad como propietaria de una finca sin ser realmente propietaria adquiere la propiedad si han transcurrido 30 años desde que se realizó la inscripción y la persona ha estado en posesión como propietario (Eigenbesitz) de la finca durante ese período. La pretensión del verdadero propietario a la rectificación del registro de la propiedad (Section 894 del BGB) se extingue entonces por prescripción.
 
 Esta disposición tiene varias características distintivas. Primero, requiere inscripción -- el poseedor debe estar realmente inscrito como propietario en el Grundbuch, lo que significa que la mera posesión factual sin inscripción no puede madurar en propiedad de bienes inmuebles. Segundo, requiere posesión como propietario (Eigenbesitz, Section 872 del BGB) -- el poseedor debe ejercer control real sobre la propiedad con la intención de poseer como propietario. Tercero, el período de 30 años está entre los más largos en el derecho comparado.
@@ -128,6 +139,11 @@ La reunificación alemana en 1990 creó desafíos únicos de prescripción adqui
 ### Análisis de Proporcionalidad del TEDH
 
 El Tribunal Europeo de Derechos Humanos ha examinado la prescripción adquisitiva bajo el Artículo 1 del Protocolo No. 1, evaluando si los regímenes nacionales de prescripción adquisitiva logran un equilibrio justo entre los intereses del poseedor y del propietario original.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="La sala de audiencias del Tribunal Europeo de Derechos Humanos en Estrasburgo." loading="lazy" />
+<figcaption>La sala de audiencias del Tribunal Europeo de Derechos Humanos en Estrasburgo.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **JA Pye (Oxford) Ltd v. United Kingdom (Demanda No. 44302/02, Gran Sala, 2007):** La decisión más significativa del TEDH sobre prescripción adquisitiva. Los demandantes, propietarios de 23 hectáreas de tierra agrícola cerca de Oxford, perdieron su propiedad mediante prescripción adquisitiva bajo la English Limitation Act 1980 después de que el poseedor (un agricultor) había ocupado la tierra sin permiso durante 12 años. La Gran Sala sostuvo, por un voto de 10 a 7, que el régimen inglés de prescripción adquisitiva no violaba el Artículo 1 del Protocolo No. 1. La mayoría razonó que la prescripción adquisitiva era un "control del uso" de la propiedad más que una privación, y que el período legal de 12 años, con la posibilidad de que el propietario interrumpiera la prescripción tomando acción, lograba un equilibrio justo entre los intereses en competencia. Sin embargo, siete jueces disidentes argumentaron que el régimen imponía una carga desproporcionada al propietario original.
 

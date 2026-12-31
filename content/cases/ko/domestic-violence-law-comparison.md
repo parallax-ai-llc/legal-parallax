@@ -4,7 +4,8 @@ name: "가정폭력: 관할권 간 비교 분석"
 date: "2024-11-05"
 nationality: "글로벌"
 occupation: ["법률 분석", "형법", "비교법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG"
+imageCredit: "Adrian Grycuk, <a href=\"https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en\">CC BY-SA 3.0 pl</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Domestic_violence"
 lastUpdated: "2026-03-11"
@@ -42,6 +43,11 @@ lastUpdated: "2026-03-11"
 **보호처분:** 가정법원 판사는 가해자의 피해자 또는 가족 구성원에 대한 접근을 대면 또는 통신수단을 통해 제한하거나, 친권을 제한하거나, 사회봉사 참여를 명하거나, 가해자를 보호관찰에 부치거나, 보호시설에 위탁하거나, 의료 또는 상담 기관에 위탁하도록 명할 수 있다. 이러한 처분은 최대 6개월 지속되며, 1회에 한해 6개월 연장이 가능하다.
 
 **피해자 보호명령:** 법원은 공동 주거지에서 가해자의 퇴거, 피해자의 주거지 또는 직장에서 100미터 이내 접근 금지, 통신수단을 통한 접촉 금지, 친권 행사 제한을 명할 수 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Korean_National_Police_Agency_Building02.jpg/1280px-Korean_National_Police_Agency_Building02.jpg" alt="서울의 경찰청 본청" loading="lazy" />
+<figcaption>서울의 경찰청 본청<span class="credit">Gohsuke Takama, <a href="https://commons.wikimedia.org/wiki/File:Korean_National_Police_Agency_Building02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 비판과 진행 중인 개혁
 
@@ -81,6 +87,11 @@ lastUpdated: "2026-03-11"
 ### 주요 판례: United States v. Rahimi (2024)
 
 2024년 연방대법원은 United States v. Rahimi 사건에서 8대 1로 가정폭력 접근금지명령 대상자의 총기 소지를 금지하는 18 U.S.C. Section 922(g)(8)의 합헌성을 인정하였다. 법원은 이러한 제한이 총기 규제의 역사적 전통과 일치하며, 타인의 신체적 안전에 대한 신뢰할 수 있는 위협을 가하는 개인의 무장을 해제할 정부의 권한을 확인하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="United States v. Rahimi(2024)에서 가정폭력 접근금지명령 대상자의 총기 소지 금지를 합헌으로 본 미국 연방대법원" loading="lazy" />
+<figcaption>United States v. Rahimi(2024)에서 가정폭력 접근금지명령 대상자의 총기 소지 금지를 합헌으로 본 미국 연방대법원<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 주별 차이
 
@@ -153,6 +164,11 @@ Gewaltschutzgesetz에 따른 법원 보호명령 위반은 동법 제4조에 따
 **감시 메커니즘 -- GREVIO:** 여성에 대한 폭력 및 가정폭력 전문가 그룹(GREVIO)은 독립적 전문가 기구로서 국가별 평가 보고서를 통해 이행 상황을 감시하고 준수 강화를 위한 권고를 발표한다.
 
 **비준 관련 과제:** 포괄적인 체계에도 불구하고 이스탄불 협약은 정치적 저항에 직면해 왔다. 최초 서명국 중 하나인 튀르키예는 2021년 7월 1일에 탈퇴하였다. 2025년 9월 라트비아 의회(Saeima)는 협약 탈퇴 절차 개시를 의결하였다. 불가리아, 체코, 헝가리, 리투아니아, 슬로바키아는 조약을 비준하지 않은 EU 회원국으로 남아 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/1202_withdrawal_Istanbul_Convention_Turkey_Protest_Leipzig.jpg/1280px-1202_withdrawal_Istanbul_Convention_Turkey_Protest_Leipzig.jpg" alt="2021년 튀르키예의 이스탄불 협약 탈퇴에 항의하는 라이프치히의 시위대" loading="lazy" />
+<figcaption>2021년 튀르키예의 이스탄불 협약 탈퇴에 항의하는 라이프치히의 시위대<span class="credit">C.Suthorn, <a href="https://commons.wikimedia.org/wiki/File:1202_withdrawal_Istanbul_Convention_Turkey_Protest_Leipzig.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 유럽인권재판소 가정폭력 판례법
 

@@ -4,7 +4,8 @@ name: "Urkundenfälschung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafrecht", "Urkundenbetrug", "Eigentumsdelikte"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/KOR_ePassport.jpg"
+imageCredit: "Globalpasser, <a href=\"https://commons.wikimedia.org/wiki/File:KOR_ePassport.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Forgery"
 lastUpdated: "2026-03-11"
@@ -64,6 +65,11 @@ Koreanische Staatsanwälte erreichen in Fälschungsfällen hohe Verurteilungsquo
 **Entscheidung des Obersten Gerichtshofs 2004Do5904 (2005) -- Umfang des "Dokuments":** Der koreanische Oberste Gerichtshof stellte klar, dass das Konzept einer "Urkunde" in Fälschungsbestimmungen sich auf jedes schriftliche Instrument erstreckt, das eine Tatsachenerklärung oder Willensäußerung verkörpert und einem bestimmten Aussteller zurechenbar ist. Diese Entscheidung erweiterte den Anwendungsbereich des Fälschungsrechts auf nicht-traditionelle schriftliche Instrumente, einschließlich bestimmter elektronischer Ausdrucke, wenn sie als Beweismittel im Rechtsverkehr dienen.
 
 **Seoul Zentrales Bezirksgericht -- Diplomfälscherring (2010er Jahre):** Eine große Strafverfolgung richtete sich gegen ein Netzwerk, das gefälschte Universitätsdiplome und Berufszertifikate in Massenproduktion herstellte. Die Organisatoren wurden nach Artikel 225 (Fälschung öffentlicher Urkunden) verurteilt, da koreanische Universitätsdiplome als Urkunden einer öffentlichen Einrichtung gelten. Die Strafen reichten von drei bis sieben Jahren Freiheitsstrafe, was die Auffassung des Gerichts widerspiegelt, dass systematischer Diplombetrug das öffentliche Vertrauen in das Zertifizierungssystem untergräbt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Der Oberste Gerichtshof Koreas in Seoul-Seocho" loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas in Seoul-Seocho<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## Vereinigte Staaten
 
@@ -154,6 +160,11 @@ Wird die Urkundenfälschung gewerbsmäßig als Mitglied einer Bande begangen, di
 
 **BGH 5 StR 318/19 (2020) -- Bandenmäßige Ausweisfälschung:** Das Gericht wandte § 267 Abs. 4 auf ein kriminelles Netzwerk an, das gefälschte Ausweispapiere in mehreren EU-Mitgliedstaaten herstellte und verteilte. Die Strafen reichten von drei bis acht Jahren Freiheitsstrafe und spiegelten den organisierten und gewerblichen Charakter der Operation sowie ihre Bedrohung für die Sicherheit des grenzüberschreitenden Rechtsverkehrs im Schengen-Raum wider.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Der Bundesgerichtshof in Karlsruhe" loading="lazy" />
+<figcaption>Der Bundesgerichtshof in Karlsruhe<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## EGMR & EU
 
 ### Rahmen der Europäischen Menschenrechtskonvention
@@ -209,6 +220,11 @@ Diese Verordnung legt Mindestsicherheitsstandards für von EU-Mitgliedstaaten au
 ### Koordinierung durch Europol und Eurojust
 
 Das European Serious and Organised Crime Centre (ESOCC) von Europol koordiniert grenzüberschreitende Ermittlungen gegen Urkundenfälschernetzwerke. Eurojust erleichtert die justizielle Zusammenarbeit in mehrstaatlichen Fälschungsfällen, insbesondere in solchen, die die Herstellung oder Verteilung gefälschter Ausweispapiere im Schengen-Raum betreffen. Jährliche Bedrohungsbewertungen von Europol identifizieren Urkundenfälschung durchweg als wichtigen Wegbereiter der organisierten Kriminalität, des Terrorismus und der illegalen Einwanderung innerhalb der EU.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/38/Europol_Headquarters%2C_The_Hague%2C_Netherlands_-_20100609.jpg" alt="Der Europol-Hauptsitz in Den Haag" loading="lazy" />
+<figcaption>Der Europol-Hauptsitz in Den Haag<span class="credit">Pikachu., <a href="https://commons.wikimedia.org/wiki/File:Europol_Headquarters,_The_Hague,_Netherlands_-_20100609.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## Rechtsvergleichende Analyse
 

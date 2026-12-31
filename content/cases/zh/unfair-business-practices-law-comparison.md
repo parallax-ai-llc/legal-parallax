@@ -4,7 +4,8 @@ name: "不公平商业行为：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["合同法", "消费者保护", "竞争法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Apex_Building%2C_headquarters_of_the_Federal_Trade_Commission%2C_on_Constitution_Avenue_and_7th_Streets_in_Washington%2C_D.C.jpg/1280px-The_Apex_Building%2C_headquarters_of_the_Federal_Trade_Commission%2C_on_Constitution_Avenue_and_7th_Streets_in_Washington%2C_D.C.jpg"
+imageCredit: "Harrison Keely, <a href=\"https://commons.wikimedia.org/wiki/File:The_Apex_Building,_headquarters_of_the_Federal_Trade_Commission,_on_Constitution_Avenue_and_7th_Streets_in_Washington,_D.C.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Unfair_business_practices"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ lastUpdated: "2026-03-11"
 ### KFTC执法
 
 韩国公平交易委员会有权依职权或根据投诉调查不公平商业行为，发布要求停止不公平行为和公布纠正措施的纠正令，征收违规相关收入高达10%的附加费（과징금），并移送案件进行刑事起诉。2024年，KFTC在所有竞争和公平交易执法行动中总共征收约1.2万亿韩元（约9亿美元）的附加费。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="位于世宗政府综合办公楼的韩国公平交易委员会（KFTC）。" loading="lazy" />
+<figcaption>位于世宗政府综合办公楼的韩国公平交易委员会（KFTC）。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 《表示及广告公平化法》
 
@@ -134,6 +140,11 @@ UWG第3条第3款附录（附第3条第3款）包含30项被认为本身不公�
 ### CJEU判例
 
 **Canal Digital Danmark A/S (Case C-611/14, 2016)：** 法院澄清了该指令下"购买邀请"的定义以及在呈现产品特征和价格的商业通讯中必须披露的信息。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Court_of_Justice_of_the_European_Union_Luxembourg_05.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_05.jpg" alt="位于卢森堡的欧盟法院（CJEU），其判例对《不公平商业行为指令》作出解释。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院（CJEU），其判例对《不公平商业行为指令》作出解释。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Verband Sozialer Wettbewerb eV v. TofuTown.com GmbH (Case C-422/16, 2017)：** 虽然主要是食品标签案件，但法院将不公平商业行为原则应用于误导消费者关于产品性质的产品名称。
 

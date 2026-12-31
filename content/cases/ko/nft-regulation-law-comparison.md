@@ -4,7 +4,8 @@ name: "NFT 규제: 다국적 비교"
 date: "2026-03-16"
 nationality: "국제"
 occupation: ["법률 분석", "비교법", "디지털 자산"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Meiji_avenue_from_Shibuya_Stream%2C_with_billboard_advertising_some_NFT_platform.jpg/1280px-Meiji_avenue_from_Shibuya_Stream%2C_with_billboard_advertising_some_NFT_platform.jpg"
+imageCredit: "Syced, <a href=\"https://commons.wikimedia.org/wiki/File:Meiji_avenue_from_Shibuya_Stream,_with_billboard_advertising_some_NFT_platform.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Non-fungible_token"
 lastUpdated: "2026-03-16"
@@ -64,6 +65,11 @@ lastUpdated: "2026-03-16"
 - **IRS 세금 처리:** IRS Notice 2023-27 및 Revenue Ruling 2023-14는 NFT가 "디지털 자산"으로 취급되며 연방 세법상 재산에 해당한다고 확립했다. 세금 처리는 NFT가 수집품(IRC § 408(m)에 따라 최대 28%의 높은 양도소득세율 적용)인지 또는 일반 자본자산(장기 양도소득세율 0%, 15% 또는 20% 적용)인지에 따라 달라진다. IRS는 "투과" 분석을 제안했다: NFT가 기초 수집품(예술작품, 골동품, 보석)에 대한 권리를 나타내는 경우 수집품으로 과세된다.
 - **저작권 -- 라이선스 대 소유권:** NFT 구매는 매매 계약이나 스마트 계약의 약관에서 명시적으로 저작권을 이전하지 않는 한 일반적으로 관련 디지털 콘텐츠를 표시할 라이선스만 전달한다. 이 원칙은 Hermes International v. Rothschild (S.D.N.Y. 2023)에서 법원이 NFT와 상표권의 교차점을 분석하면서 재확인되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg/1280px-Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg" alt="미국 증권거래위원회 본부" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 증권거래위원회(SEC) 본부.<span class="credit">David (Flickr user: dbking), <a href="https://commons.wikimedia.org/wiki/File:Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters,_Washington,_D.C.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 주별 차이
 
 - **Utah Digital Innovation Act (2023):** 블록체인 및 NFT 혁신을 위한 규제 샌드박스를 만들어 자격을 갖춘 프로젝트를 제한된 기간 동안 주 증권 등록 요건에서 면제했다.
@@ -99,6 +105,11 @@ BaFin은 기술적 형태에 관계없이 NFT가 전통적 금융 상품처럼 �
 3. **분할 NFT:** 분할 단위의 대체가능성으로 인해 MiCA/KWG에 따른 암호자산으로 취급.
 4. **유틸리티 NFT:** 서비스 또는 콘텐츠에 대한 접근권을 부여; 소비자 보호법에 따라 규제될 수 있으나 일반적으로 금융 규제 대상이 아님.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Bafin_Frankfurt.jpg/1280px-Bafin_Frankfurt.jpg" alt="프랑크푸르트의 연방금융감독청 건물" loading="lazy" />
+<figcaption>프랑크푸르트암마인에 있는 독일 연방금융감독청(BaFin) 건물.<span class="credit">Asdrubal, <a href="https://commons.wikimedia.org/wiki/File:Bafin_Frankfurt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 주요 판례
 
 - **BaFin NFT 증권 분류 (2023):** BaFin은 고급 시계의 토큰화된 분할 소유권을 제공하는 독일 기반 NFT 프로젝트가 증권(특히 VermAnlG에 따른 토큰화된 투자 상품)의 제공에 해당한다고 판단하고 발행인에게 증권정보문서(Wertpapier-Informationsblatt)를 발행하도록 요구했다. 미준수 시 중지 명령이 내려졌다.
@@ -124,6 +135,11 @@ BaFin은 기술적 형태에 관계없이 NFT가 전통적 금융 상품처럼 �
 - **MiFID II (Directive 2014/65/EU):** MiFID II 제4조 제1항 제15호에 따른 "금융상품" -- 양도가능증권, 단기금융상품 또는 파생상품 포함 -- 에 해당하는 NFT는 투자 회사 인가, 최선 집행, 적합성 평가, 투자자 보호를 요구하는 MiFID II 체계의 전면 적용을 받는다.
 - **자금세탁방지규정(AMLR, (EU) 2024/1624):** 2026년부터 적용되는 새로운 EU 자금세탁방지 체계는 거래액이 10,000유로를 초과하는 NFT 플랫폼을 포함하여 암호자산 서비스 제공자에게 자금세탁방지 의무를 확대한다.
 - **소비자 권리 지침(2011/83/EU):** 소비자의 NFT 구매는 이 지침에 따른 "디지털 콘텐츠"에 대한 "원격 계약"에 해당할 수 있으며, 사전 계약 정보 요건, 14일 철회권(소비자의 명시적 동의와 철회권 상실에 대한 인지 하에 이행이 시작되지 않는 한), 적합성 보증이 적용된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/European_Parliament_Hemicycle_-_Brussels_2024.jpg/1280px-European_Parliament_Hemicycle_-_Brussels_2024.jpg" alt="브뤼셀의 유럽의회" loading="lazy" />
+<figcaption>2023년 암호자산시장규정(MiCA)을 채택한 유럽의회.<span class="credit">Profpcde, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Hemicycle_-_Brussels_2024.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### 주요 원칙 및 지침
 

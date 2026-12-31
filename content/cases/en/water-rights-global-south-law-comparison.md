@@ -4,7 +4,8 @@ name: "Water Access and Rights: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Environmental Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/20230331_Central_Line_of_South%E2%80%93North_Water_Transfer_in_Jiaozuo.jpg/1280px-20230331_Central_Line_of_South%E2%80%93North_Water_Transfer_in_Jiaozuo.jpg"
+imageCredit: "Windmemories, <a href=\"https://commons.wikimedia.org/wiki/File:20230331_Central_Line_of_South%E2%80%93North_Water_Transfer_in_Jiaozuo.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Water_right"
 lastUpdated: "2026-03-17"
@@ -48,6 +49,11 @@ The Water Law of the People's Republic of China (中华人民共和国水法), o
 ### The South-North Water Transfer Project (南水北调工程)
 
 The South-North Water Transfer Project, conceived by Mao Zedong in 1952 and formally approved by the State Council in 2002, is the largest water infrastructure project in human history:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Map_of_the_South%E2%80%93North_Water_Transfer_Project_in_China_%28blank%29.png/1280px-Map_of_the_South%E2%80%93North_Water_Transfer_Project_in_China_%28blank%29.png" alt="Map of the South–North Water Transfer Project in China" loading="lazy" />
+<figcaption>The Eastern, Central and Western routes of China’s South–North Water Transfer Project.<span class="credit">Maximilian Dörrbecker (Chumwa), <a href="https://commons.wikimedia.org/wiki/File:Map_of_the_South%E2%80%93North_Water_Transfer_Project_in_China_(blank).png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **Eastern Route (东线):** Utilizes the ancient Grand Canal infrastructure, pumping water from the Yangtze River near Yangzhou northward through Jiangsu, Shandong, and Hebei to Tianjin. Operational since 2013. Capacity: approximately 14.8 billion cubic meters annually. Cost: approximately RMB 65 billion.
 
@@ -101,6 +107,11 @@ The Supreme Court has progressively recognized a right to clean water as part of
 - **Narmada Bachao Andolan v. Union of India (2000) 10 SCC 664:** While upholding the Sardar Sarovar Dam, the Court emphasized the obligation to ensure water supply to affected communities.
 
 The Jal Jeevan Mission (JJM), launched in 2019, aims to provide functional household tap connections to all rural households by 2024 (extended). As of 2025, over 75% of rural households have been connected, though water quality and supply regularity remain challenges.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="Supreme Court of India in New Delhi" loading="lazy" />
+<figcaption>The Supreme Court of India, which has derived a right to water from the right to life under Article 21 of the Constitution.<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Africa
 
@@ -168,6 +179,11 @@ Brazil's equivalent of the South-North Water Transfer, the São Francisco River 
 - Designed to serve 12 million people in 390 municipalities across four states (Pernambuco, Paraíba, Rio Grande do Norte, Ceará).
 - Criticized by environmental groups and communities along the São Francisco (particularly indigenous and ribeirinho communities) who argue the project diverts water from a river already under stress, with the São Francisco's flow having decreased significantly due to deforestation and upstream water use.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/River_diversion_North_Axle_at_Rio_S%C3%A3o_Francisco_em_Jati%2C_no_Cariri%2C_Cear%C3%A1.jpg/1280px-River_diversion_North_Axle_at_Rio_S%C3%A3o_Francisco_em_Jati%2C_no_Cariri%2C_Cear%C3%A1.jpg" alt="Satellite view of the São Francisco river transfer canal" loading="lazy" />
+<figcaption>Satellite view of the North Axis of the São Francisco River transfer at Jati, Ceará.<span class="credit">Coordenação-Geral de Observação da Terra/INPE, <a href="https://commons.wikimedia.org/wiki/File:River_diversion_North_Axle_at_Rio_S%C3%A3o_Francisco_em_Jati,_no_Cariri,_Cear%C3%A1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ### Sanitation Reform (Lei No. 14.026/2020)
 
 The New Legal Framework for Basic Sanitation updated Lei No. 11.445/2007, establishing:
@@ -205,6 +221,11 @@ The Court reverted water governance to the 1974 law pending new legislation.
 
 **Jakarta Water Concessions:** The privatization of Jakarta's water supply in 1997 (two 25-year concessions to Suez/Ondeo and Thames Water/Aetra) became a flashpoint. The Central Jakarta District Court in 2015 ruled the privatization unlawful (later overturned on appeal). The concessions expired in 2022-2023, and the Jakarta provincial government elected not to renew, bringing water services back under public operation through PAM Jaya.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/ConstitutionalCourtIndonesia.jpg" alt="Constitutional Court of Indonesia building in Jakarta" loading="lazy" />
+<figcaption>The Constitutional Court of Indonesia, which struck down Law 7/2004 on water resources for violating Article 33(3) of the Constitution.<span class="credit">Davidelit, <a href="https://commons.wikimedia.org/wiki/File:ConstitutionalCourtIndonesia.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Philippines: Water Code and the Manila Water Crisis
 
 **Presidential Decree No. 1067 (Water Code of the Philippines, 1976):** Declares all waters belonging to the state (Article 3, implementing the Regalian doctrine) and establishes a permit system for water appropriation:
@@ -222,6 +243,11 @@ The Court reverted water governance to the 1974 law pending new legislation.
 **Clean Water Act (Republic Act No. 9275, 2004):** Establishes the framework for water quality management, including: water quality standards, wastewater discharge permits, designation of water quality management areas, and the "polluter-pays" principle. The DENR (Department of Environment and Natural Resources) administers the Act through the Environmental Management Bureau.
 
 **Groundwater:** The National Integrated Water Resources Management Plan (2020) identifies groundwater depletion in Metro Manila and Central Luzon as critical. The NWRB requires well permits for groundwater extraction, but enforcement is weak -- an estimated 50% of wells in Metro Manila are unregistered.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Angat_Dam_reservoir_05-2010_-_Flickr.jpg/1280px-Angat_Dam_reservoir_05-2010_-_Flickr.jpg" alt="Angat Dam reservoir in Bulacan, Philippines" loading="lazy" />
+<figcaption>The Angat Dam reservoir, the main source of water for Metro Manila and its two private water concessionaires.<span class="credit">Albert Lozada from Bacolod City, Philippines, <a href="https://commons.wikimedia.org/wiki/File:Angat_Dam_reservoir_05-2010_-_Flickr.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

@@ -4,7 +4,8 @@ name: "Military Justice: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Military Law", "Criminal Justice", "Constitutional Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Court_of_Appeals_for_the_Armed_Forces_by_Matthew_Bisanz.JPG/1280px-Court_of_Appeals_for_the_Armed_Forces_by_Matthew_Bisanz.JPG"
+imageCredit: "MBisanz, <a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Appeals_for_the_Armed_Forces_by_Matthew_Bisanz.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Military_justice"
 lastUpdated: "2026-03-11"
@@ -62,6 +63,11 @@ The Constitutional Court of Korea (헌법재판소) has issued several landmark 
 - **2013Hun-Ka12 (2016):** Struck down the Military Criminal Act provision criminalizing consensual sexual conduct between same-sex service members (Article 92-6), though this decision was subsequently reversed in a narrow ruling in 2023 before the provision was finally struck down again in 2024.
 - **2008Hun-Ka22 (2009):** Found that the military court system's lack of adequate independence from commanding officers violated the right to a fair trial under Article 27 of the Constitution.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="Constitutional Court of Korea, Seoul" loading="lazy" />
+<figcaption>Constitutional Court of Korea, Seoul<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Legal Framework
@@ -113,6 +119,11 @@ The Wehrdisziplinarordnung (WDO -- Military Discipline Code) governs non-crimina
 
 The Wehrbeauftragte des Deutschen Bundestages (Parliamentary Commissioner for the Armed Forces), established under Article 45b GG, serves as an ombudsperson for service members, receiving and investigating complaints regarding violations of fundamental rights and principles of Innere Führung (leadership and civic education). The Commissioner submits an annual report to the Bundestag detailing systemic issues in military governance.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Berlin%2C_Mitte%2C_Neust%C3%A4dtische_Kirchstra%C3%9Fe_15%2C_B%C3%BCrogeb%C3%A4ude_Bundestag%2C_Dienstsitz_Wehrbeauftragter.jpg/1280px-Berlin%2C_Mitte%2C_Neust%C3%A4dtische_Kirchstra%C3%9Fe_15%2C_B%C3%BCrogeb%C3%A4ude_Bundestag%2C_Dienstsitz_Wehrbeauftragter.jpg" alt="Office of the Parliamentary Commissioner for the Armed Forces (Wehrbeauftragter), Berlin" loading="lazy" />
+<figcaption>Office of the Parliamentary Commissioner for the Armed Forces (Wehrbeauftragter), Berlin<span class="credit">Jörg Zägel, <a href="https://commons.wikimedia.org/wiki/File:Berlin,_Mitte,_Neust%C3%A4dtische_Kirchstra%C3%9Fe_15,_B%C3%BCrogeb%C3%A4ude_Bundestag,_Dienstsitz_Wehrbeauftragter.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Penalties under Wehrstrafgesetz
 
 | Offense | Penalty |
@@ -129,6 +140,11 @@ The Wehrbeauftragte des Deutschen Bundestages (Parliamentary Commissioner for th
 ### European Court of Human Rights Jurisprudence
 
 The ECtHR has developed extensive case law on military justice, consistently applying Article 6 (right to a fair trial) requirements to military tribunals.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights, Strasbourg" loading="lazy" />
+<figcaption>Courtroom of the European Court of Human Rights, Strasbourg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Findlay v. United Kingdom (Application No. 22107/93, Judgment of February 25, 1997):** The Court found that the UK court-martial system violated Article 6(1) because the convening officer -- who also served as the confirming officer and was the accused's superior -- played a central role in the prosecution, undermining the tribunal's independence and impartiality. The judgment catalyzed comprehensive reform of the British military justice system through the Armed Forces Act 2006.
 

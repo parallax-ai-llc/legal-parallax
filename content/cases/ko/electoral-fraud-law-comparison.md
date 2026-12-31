@@ -4,7 +4,8 @@ name: "선거 부정: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["형법", "선거법", "헌법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Election_MG_3455.JPG/1280px-Election_MG_3455.JPG"
+imageCredit: "Rama, <a href=\"https://commons.wikimedia.org/wiki/File:Election_MG_3455.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en\">CC BY-SA 2.0 fr</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Electoral_fraud"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ lastUpdated: "2026-03-11"
 
 중앙선거관리위원회는 준사법적 권한을 가진 독립적 헌법 기관으로 운영된다. 직원은 위반 행위를 중지시키고, 경고 또는 시정명령을 발부하며, 검찰에 형사고발을 접수할 수 있다. NEC는 중앙, 광역시/도, 구·시·군의 모든 단계에서 선거 감시팀을 유지하며 실시간 선거 감시 시스템을 운영한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Republic_of_Korea_National_Election_Commission_1.jpg/1280px-Republic_of_Korea_National_Election_Commission_1.jpg" alt="과천의 중앙선거관리위원회 청사." loading="lazy" />
+<figcaption>과천의 중앙선거관리위원회 청사.<span class="credit">최광모, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_National_Election_Commission_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 법적 체계
@@ -120,6 +126,11 @@ lastUpdated: "2026-03-11"
 
 독일은 형법전(StGB)의 전담 형사 조항 묶음과 연방선거법(Bundeswahlgesetz, BWahlG) 및 유럽선거법(Europawahlgesetz, EuWG)을 통해 선거 부정을 다룬다. 관련 형사 조항은 "헌법 기관 및 선거에 대한 범죄"(Straftaten gegen Verfassungsorgane sowie bei Wahlen und Abstimmungen) 장에 위치한 StGB 제107조부터 제108d조까지에서 발견된다. 이 조항은 연방, 주(Land), 지방 선거와 유럽의회 선거의 무결성을 보호한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="독일 연방의회가 있는 베를린 제국의회 의사당." loading="lazy" />
+<figcaption>독일 연방의회가 있는 베를린 제국의회 의사당.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 주요 범죄 및 처벌
 
 **선거 방해(StGB 제107조):** 폭력, 폭력의 위협 또는 기만(List)을 통해 불법적으로 선거 또는 그 결과 확정을 방해하거나 방해하는 자는 최대 5년 징역 또는 벌금에 처한다. 미수도 처벌된다.
@@ -167,6 +178,11 @@ lastUpdated: "2026-03-11"
 ### 주요 ECHR 사례
 
 **Mathieu-Mohin and Clerfayt v. Belgium (1987):** 재판소는 의정서 제1호 제3조 해석을 위한 기본 체계를 확립하며, 이 조항이 선거권과 피선거권을 포함한 개인의 권리를 보장하고, 제한은 정당한 목적에 비례해야 한다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권 빌딩." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권 빌딩.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Hirst v. United Kingdom (No. 2) [GC] (2005):** 대재판부는 영국의 수형자 투표 전면 금지가 의정서 제1호 제3조를 위반한다고 판시하였다. 재판소는 범죄의 성격이나 중대성에 관계없이 모든 유죄 판결을 받은 수형자에 대한 일반적, 자동적, 무차별적 참정권 박탈은 협약에 부합하지 않는다고 판시하였다. 이 사건은 선거권 제한이 비례적이고 개별화되어야 한다는 것을 확립하였다.
 

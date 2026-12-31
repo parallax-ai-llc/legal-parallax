@@ -4,7 +4,8 @@ name: "Häusliche Gewalt: Rechtsvergleichende Betrachtung"
 date: "2024-11-05"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Strafrecht", "Rechtsvergleichung"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG"
+imageCredit: "Adrian Grycuk, <a href=\"https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en\">CC BY-SA 3.0 pl</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Domestic_violence"
 lastUpdated: "2026-03-11"
@@ -42,6 +43,11 @@ Nach dem Sondergesetz kann ein Richter sowohl dringende einstweilige Maßnahmen 
 **Schutzanordnungen (보호처분):** Ein Familienrichter kann den Zugang des Täters zu Opfern oder Familienmitgliedern persönlich oder über Telekommunikation beschränken, die elterliche Sorge einschränken, sozialen Dienst anordnen, den Täter unter Bewährung stellen, eine Unterbringung in Schutzeinrichtungen anordnen oder den Täter an medizinische oder Beratungseinrichtungen verweisen. Diese Anordnungen können bis zu sechs Monate dauern, mit einer möglichen Verlängerung um weitere sechs Monate.
 
 **Opferschutzanordnungen:** Gerichte können die Wegweisung des Täters aus der gemeinsamen Wohnung, ein Annäherungsverbot von 100 Metern zum Wohn- oder Arbeitsplatz des Opfers, das Verbot telekommunikativer Kontaktaufnahme und die Einschränkung der elterlichen Rechte anordnen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Korean_National_Police_Agency_Building02.jpg/1280px-Korean_National_Police_Agency_Building02.jpg" alt="Der Sitz der koreanischen Nationalen Polizeibehörde in Seoul" loading="lazy" />
+<figcaption>Der Sitz der koreanischen Nationalen Polizeibehörde in Seoul<span class="credit">Gohsuke Takama, <a href="https://commons.wikimedia.org/wiki/File:Korean_National_Police_Agency_Building02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### Kritik und laufende Reform
 
@@ -81,6 +87,11 @@ Der VAWA Reauthorization Act von 2022 führte mehrere bedeutende Erweiterungen e
 ### Leitentscheidung: United States v. Rahimi (2024)
 
 Im Jahr 2024 entschied der Supreme Court mit 8:1 in United States v. Rahimi, die Verfassungsmäßigkeit von 18 U.S.C. § 922(g)(8) aufrechtzuerhalten, wonach Personen unter Schutzanordnung wegen häuslicher Gewalt keine Schusswaffen besitzen dürfen. Das Gericht entschied, dass diese Einschränkung mit der historischen Tradition der Schusswaffenregulierung vereinbar ist und die Befugnis der Regierung bestätigt, Personen zu entwaffnen, die eine glaubwürdige Gefahr für die körperliche Sicherheit anderer darstellen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="Der U.S. Supreme Court, der in United States v. Rahimi (2024) das Waffenverbot für Personen unter häuslichen Schutzanordnungen bestätigte" loading="lazy" />
+<figcaption>Der U.S. Supreme Court, der in United States v. Rahimi (2024) das Waffenverbot für Personen unter häuslichen Schutzanordnungen bestätigte<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Unterschiede auf einzelstaatlicher Ebene
 
@@ -153,6 +164,11 @@ Das Übereinkommen des Europarats zur Verhütung und Bekämpfung von Gewalt gege
 **Überwachungsmechanismus -- GREVIO:** Die Expertengruppe für Maßnahmen gegen Gewalt gegen Frauen und häusliche Gewalt (GREVIO), ein unabhängiges Expertengremium, überwacht die Umsetzung durch länderspezifische Evaluationsberichte und veröffentlicht Empfehlungen zur Stärkung der Einhaltung.
 
 **Herausforderungen bei der Ratifizierung:** Trotz ihres umfassenden Rahmens sieht sich die Istanbul-Konvention politischem Widerstand ausgesetzt. Die Türkei, eine der ersten Unterzeichnerinnen, trat am 1. Juli 2021 aus. Im September 2025 stimmte das lettische Parlament dafür, das Austrittsverfahren einzuleiten. Bulgarien, Tschechien, Ungarn, Litauen und die Slowakei sind EU-Mitgliedstaaten, die den Vertrag nicht ratifiziert haben.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/1202_withdrawal_Istanbul_Convention_Turkey_Protest_Leipzig.jpg/1280px-1202_withdrawal_Istanbul_Convention_Turkey_Protest_Leipzig.jpg" alt="Demonstrierende in Leipzig gegen den Austritt der Türkei aus der Istanbul-Konvention 2021" loading="lazy" />
+<figcaption>Demonstrierende in Leipzig gegen den Austritt der Türkei aus der Istanbul-Konvention 2021<span class="credit">C.Suthorn, <a href="https://commons.wikimedia.org/wiki/File:1202_withdrawal_Istanbul_Convention_Turkey_Protest_Leipzig.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EGMR-Rechtsprechung zu häuslicher Gewalt
 

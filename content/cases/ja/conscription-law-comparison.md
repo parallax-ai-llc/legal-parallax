@@ -4,7 +4,8 @@ name: "徴兵制：法域横断的比較"
 date: "2025-02-25"
 nationality: "グローバル"
 occupation: ["法的分析", "刑法", "比較法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/1951.1.4_%EB%8C%80%EA%B5%AC_%EC%8B%A0%EB%B3%91%ED%9B%88%EB%A0%A8%EC%86%8C_%EC%82%AC%EA%B2%A9%EC%88%A0_%EC%98%88%EB%B9%84%ED%9B%88%EB%A0%A8_%287445955118%29.jpg/1280px-1951.1.4_%EB%8C%80%EA%B5%AC_%EC%8B%A0%EB%B3%91%ED%9B%88%EB%A0%A8%EC%86%8C_%EC%82%AC%EA%B2%A9%EC%88%A0_%EC%98%88%EB%B9%84%ED%9B%88%EB%A0%A8_%287445955118%29.jpg"
+imageCredit: "대한민국 국군 Republic of Korea Armed Forces, <a href=\"https://commons.wikimedia.org/wiki/File:1951.1.4_%EB%8C%80%EA%B5%AC_%EC%8B%A0%EB%B3%91%ED%9B%88%EB%A0%A8%EC%86%8C_%EC%82%AC%EA%B2%A9%EC%88%A0_%EC%98%88%EB%B9%84%ED%9B%88%EB%A0%A8_(7445955118).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Conscription"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の徴兵制度は世界で最も包括的なものの一つであり、憲法上の義務と詳細な法律の規定に基礎を置いている。法的基盤は以下から構成される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Military_Manpower_Administration%2C_Huam-dong%2C_Yongsan-gu%2C_Seoul%2C_1993.jpg/1280px-Military_Manpower_Administration%2C_Huam-dong%2C_Yongsan-gu%2C_Seoul%2C_1993.jpg" alt="1993年、ソウル・龍山区厚岩洞の兵務庁庁舎" loading="lazy" />
+<figcaption>兵務庁は、健康なすべての男性国民に兵役義務を課す兵役法に基づき徴兵業務を執行している。<span class="credit">Daehannews, <a href="https://commons.wikimedia.org/wiki/File:Military_Manpower_Administration,_Huam-dong,_Yongsan-gu,_Seoul,_1993.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **大韓民国憲法：**
 
@@ -83,6 +89,11 @@ lastUpdated: "2026-03-11"
 
 米国は1973年1月27日、ベトナム戦争の徴兵終了後に現役の徴兵から志願制軍隊へ移行した。しかし、徴兵のための法的インフラは維持されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/67/Draft_card_burning_NYC_1967.jpg" alt="1967年、ニューヨークで徴兵カードを燃やす抗議者" loading="lazy" />
+<figcaption>1967年4月、ニューヨークのベトナム反戦デモで徴兵カードを燃やす人々。米国は1973年に実際の徴兵を終了したが、選抜徴兵登録制度は維持している。<span class="credit">Universal News, <a href="https://commons.wikimedia.org/wiki/File:Draft_card_burning_NYC_1967.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **兵役選抜法（50 U.S.C. Chapter 49）：**
 
 - **Section 3802（登録）：** 18歳から25歳のすべての男性市民および在留外国人に対し、18歳の誕生日から30日以内に選抜徴兵制度に登録することを要求する。
@@ -125,6 +136,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツは、義務的服務の停止にもかかわらず形式的には維持されている、徴兵に関する複雑な憲法的・法的枠組みを有している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Feierliches_Gel%C3%B6bnis.jpg/1280px-Feierliches_Gel%C3%B6bnis.jpg" alt="2010年、連邦軍の宣誓式に出席したグッテンベルク国防相とメルケル首相" loading="lazy" />
+<figcaption>2011年の徴兵制停止を主導したカール＝テオドール・ツー・グッテンベルク国防相と、アンゲラ・メルケル首相（2010年7月20日の新兵宣誓式）。<span class="credit">Bundeswehr/S.Wilke, <a href="https://commons.wikimedia.org/wiki/File:Feierliches_Gel%C3%B6bnis.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **基本法（Grundgesetz）：**
 
@@ -177,6 +193,11 @@ lastUpdated: "2026-03-11"
 ### 主要判例
 
 **Bayatyan v. Armenia, App. No. 23459/03 (大法廷、2011年7月7日)：** この画期的判決はECHRの良心的兵役拒否に対するアプローチを根本的に変えた。エホバの証人であるバハン・バヤティアンはアルメニアで兵役拒否により投獄された。大法廷は16対1の票決で、良心的兵役拒否の権利が第9条の下で保護されると判示し、先行する法廷判決および数十年にわたる委員会の判例法を覆した。裁判所は、「兵役に対する反対が、軍に服務する義務と個人の良心またはその深く真摯に保持された宗教的もしくはその他の信念との間の深刻かつ克服不能な対立により動機づけられている場合、第9条の保障を受けるに足る十分な説得力、深刻性、一貫性、および重要性を有する確信または信念を構成する」と認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所の建物" loading="lazy" />
+<figcaption>欧州人権裁判所大法廷はBayatyan v. Armenia判決（2011年）で、条約9条が兵役に対する良心的拒否を保護すると初めて判断した。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Bukharatyan v. Armenia, App. No. 37819/03 (2012)：** *Bayatyan*に続き、裁判所は代替役が利用できない状況でアルメニアがエホバの証人を兵役拒否により投獄したことにつき第9条の違反を認定し、この権利が代替役が利用できない状況にも及ぶことを再確認した。
 

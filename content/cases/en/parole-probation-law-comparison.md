@@ -4,7 +4,8 @@ name: "Parole and Probation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Procedure", "Sentencing Law", "Corrections Policy"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Ankle_monitor_for_electronic_tagging.jpg/1280px-Ankle_monitor_for_electronic_tagging.jpg"
+imageCredit: "Whoisjohngalt, <a href=\"https://commons.wikimedia.org/wiki/File:Ankle_monitor_for_electronic_tagging.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Parole"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ Under 18 U.S.C. Section 3583, federal courts impose a term of supervised release
 
 The Supreme Court established foundational procedural protections for parole and probation revocation in two landmark cases:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The United States Supreme Court Building in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Morrissey v. Brewer, 408 U.S. 471 (1972):** The Court held that parole revocation implicates a liberty interest protected by the Due Process Clause of the Fourteenth Amendment, requiring a two-stage process: a preliminary hearing to determine probable cause for revocation, and a final revocation hearing with written notice, disclosure of evidence, opportunity to be heard and present witnesses, a neutral hearing body, and a written statement of reasons for the decision.
 
 **Gagnon v. Scarpelli, 411 U.S. 778 (1973):** The Court extended Morrissey to probation revocation and held that the right to counsel at revocation hearings is determined on a case-by-case basis, considering the complexity of the issues and the probationer's capacity to speak effectively in their own behalf.
@@ -81,6 +87,11 @@ Under Section 56(1) StGB, a court may suspend the execution of a prison sentence
 
 Section 57(1) StGB provides that the court shall suspend the remainder of a prison sentence on probation after the prisoner has served two-thirds of the sentence, provided the prisoner consents, suspension is justified considering public security interests, and there is a favorable prognosis regarding future law-abiding conduct. Under Section 57(2) StGB, release after serving half the sentence is possible in exceptional cases where the offense and the offender's personality present particularly favorable circumstances. For life sentences, Section 57a StGB requires a minimum of fifteen years served before conditional release may be considered, in accordance with the Federal Constitutional Court's 1977 ruling in BVerfGE 45, 187 (the Life Imprisonment Case) establishing that the Basic Law requires the possibility of release for life-sentenced prisoners.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="The Federal Constitutional Court of Germany (Bundesverfassungsgericht) in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Constitutional Court of Germany (Bundesverfassungsgericht) in Karlsruhe.<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Probation Services
 
 Germany's probation system is administered at the state (Länder) level, with each of the sixteen federal states maintaining its own probation service (Bewährungshilfe). Probation officers are social workers or social pedagogues who supervise probationers and report to the Strafvollstreckungskammer. Average caseloads range from 60 to 80 cases per officer, significantly lower than U.S. averages.
@@ -102,6 +113,11 @@ The Council of Europe has established two principal soft-law instruments governi
 ### European Court of Human Rights
 
 The ECHR has developed extensive case law on the procedural requirements for parole and conditional release decisions, primarily under Article 5(4) (right to challenge lawfulness of detention):
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Stafford v. United Kingdom [GC], Application No. 46295/99, Judgment of May 28, 2002:** The Grand Chamber held that Article 5(4) requires that a mandatory life prisoner have access to a court-like body with the power to order release once the punitive component (tariff) of the sentence has expired. The decision effectively required the United Kingdom to reform its system for reviewing life sentence prisoners, transferring decision-making power from the Home Secretary to the Parole Board.
 

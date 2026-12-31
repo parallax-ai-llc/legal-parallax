@@ -4,7 +4,8 @@ name: "高利贷：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "金融监管", "消费者保护"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg/1280px-Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg"
+imageCredit: "Quinten Metsys, <a href=\"https://commons.wikimedia.org/wiki/File:Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Loan_shark"
 lastUpdated: "2026-03-11"
@@ -83,6 +84,11 @@ lastUpdated: "2026-03-11"
 
 《反敲诈勒索及腐败组织法》（18 U.S.C. § 1962）已被广泛用于打击有组织的高利贷活动。RICO要求存在敲诈勒索活动模式，暴利性信贷交易被纳入敲诈勒索活动的定义。RICO定罪的处罚为每项罪名最高20年监禁，加上收益的强制没收。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/57/Mafioso_Joseph_Valachi_%28cropped%29.jpg" alt="1963年约瑟夫·瓦拉奇在美国参议院就黑手党(包括高利贷勾当)作证" loading="lazy" />
+<figcaption>1963年约瑟夫·瓦拉奇在美国参议院就黑手党(包括高利贷勾当)作证。<span class="credit">Warren K. Leffler, <a href="https://commons.wikimedia.org/wiki/File:Mafioso_Joseph_Valachi_(cropped).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 各州高利贷法
 
 各州高利贷法差异巨大：
@@ -123,6 +129,11 @@ lastUpdated: "2026-03-11"
 
 《民法典》第138条第2款自始宣告暴利合同无效（nichtig）。借款人仅有义务偿还不计利息的本金。法院还可依据不当得利原则（《民法典》第812条）命令贷款人返还已收取的暴利利息。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="依《德国民法典》第138条认定高利贷款无效的联邦最高法院(BGH)" loading="lazy" />
+<figcaption>依《德国民法典》第138条认定高利贷款无效的联邦最高法院(BGH)。<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### 处罚结构
 
 | 罪名 | 法律依据 | 处罚 |
@@ -147,6 +158,11 @@ lastUpdated: "2026-03-11"
 ### ECHR判例法
 
 **Siliadin v. France (Application No. 73316/01, 2005)：** 虽然主要是一起强迫劳动案件，但法院对债务奴役——受害者因累积债务而陷入剥削性安排——的分析确立了适用于极端高利贷的原则。法院认定国家在第4条下有积极义务保护个人免受因剥削性经济关系而产生的奴役。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Chowdury and Others v. Greece (Application No. 21884/15, 2017)：** 法院审理了强迫劳动和人口贩卖案件，认定涉及债务奴役的经济剥削违反第4条。虽非传统高利贷案件，但该裁决强化了国家必须打击将个人贬低为奴役状态的经济剥削。
 

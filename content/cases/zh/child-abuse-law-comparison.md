@@ -4,7 +4,8 @@ name: "虐待儿童：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "家庭法", "儿童保护"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG"
+imageCredit: "Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_abuse"
 lastUpdated: "2026-03-11"
@@ -28,6 +29,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的虐待儿童法律框架通过《刑法》和过去十年间制定和修订的数部专门法律运作：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg" alt="首尔汝矣岛的国会议事堂" loading="lazy" />
+<figcaption>韩国国会自2014年《虐待儿童犯罪处罚特例法》起，多次强化了有关虐待儿童的法律。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **《刑法》（형법）：** 涉及虐待儿童的基础刑事条款包括：
 
@@ -96,6 +102,11 @@ lastUpdated: "2026-03-11"
 
 **DeShaney v. Winnebago County Department of Social Services, 489 U.S. 189 (1989)：** 约书亚·德夏尼（Joshua DeShaney）生于1979年，在威斯康星州尼纳（Neenah）被其父兰迪·德夏尼（Randy DeShaney）反复殴打。温纳贝戈县社会服务部门自1982年起收到多次虐待报告——包括1983年1月因全身多处淤青住院并导致临时保护令——但最终将约书亚交还其父监护。1984年3月，兰迪对约书亚的殴打严重到使儿童陷入昏迷并造成永久性脑损伤，导致其严重智力障碍。最高法院以6比3裁定，第十四修正案的正当程序条款不对国家施加保护个人免受私人暴力的肯定义务，即使国家知悉危险。首席大法官伦奎斯特代表多数意见认定，国家未能保护约书亚不构成对自由的剥夺，因为伤害是由私人行为者造成的。布莱克蒙大法官的异议中指出"可怜的约书亚！"，成为宪法中被引用最多的异议之一。[^4]
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>美国最高法院在 DeShaney v. Winnebago County（1989年）案中裁定，正当程序条款并未要求州承担保护儿童免受私人虐待的一般义务。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Prince v. Massachusetts, 321 U.S. 158 (1944)：** 最高法院维持了马萨诸塞州的童工法，驳回了一名耶和华见证人因让其9岁的被监护人在公共街道上销售宗教刊物而提出的第一修正案质疑。拉特利奇大法官代表5比4多数意见确立了基础性原则："家庭本身并非不受公共利益规制"，并且国家对儿童的待遇拥有广泛的监管权力，即使面对父母权利或宗教自由的主张。该判决宣称："国家对儿童活动的权力比对成人类似行为的权力更为广泛。"[^5]
 
 **Maryland v. Craig, 497 U.S. 836 (1990)：** 最高法院维持了马里兰州法规的合宪性，该法规允许虐待儿童案的受害儿童通过单向闭路电视作证，认定该程序不违反被告第六修正案的对质权。该判决承认了国家在保护儿童证人免受与施虐者面对面对质创伤方面的重大利益。[^6]
@@ -132,6 +143,11 @@ BGB第1631条第2款经2000年11月《禁止教养中暴力法》（Gesetz zur �
 
 为回应一系列引起广泛关注的虐待儿童丑闻，德国联邦议院于2021年6月颁布了《打击对儿童的性暴力法》（Gesetz zur Bekämpfung sexualisierter Gewalt gegen Kinder）。主要变更包括：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="联邦议院所在的柏林国会大厦" loading="lazy" />
+<figcaption>联邦议院于2021年6月通过《打击针对儿童的性暴力法》，将儿童性侵害升格为重罪。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 - 将对儿童的性虐待（StGB第176条）从轻罪（Vergehen）重新归类为重罪（Verbrechen），将最低刑期从6个月提高到1年监禁。
 - 将持有和散布儿童性虐待材料（StGB第184b条）升格为重罪，强制最低刑期1年监禁。
 - 引入刑事程序中为受害儿童强制指定诉讼监护人的制度。
@@ -166,6 +182,11 @@ BGB第1631条第2款经2000年11月《禁止教养中暴力法》（Gesetz zur �
 ### ECtHR标志性案件
 
 **A v. United Kingdom（1998年），Application No. 25599/94：** 一名9岁男孩被其继父用花园藤条反复殴打，造成严重淤伤。继父依据英国法律被起诉，但在成功援引"合理管教"抗辩后被宣告无罪。ECtHR一致裁定英国违反了第3条，未能通过其刑法为该儿童提供充分保护。法院确立，第1条和第3条共同对各国施加积极义务，要求为儿童提供有效的刑法保护以防止达到第3条门槛的待遇，合理管教的抗辩不足以满足这一义务。[^12]
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡法院在 A v. United Kingdom（1998年）和 Z and Others v. United Kingdom（2001年）案中认定，国家未能保护儿童免受虐待构成对第3条的违反。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Z and Others v. United Kingdom（2001年），Application No. 29392/95：** 四名儿童在数年间遭受其父母的严重和持续虐待和忽视。尽管地方当局了解情况——社会工作者记录了令人震惊的状况，包括儿童被锁在房间里、挨饿、在垃圾箱中翻找食物——但超过四年未采取有效行动。ECtHR一致裁定英国违反了第3条，认定忽视和虐待明显达到了不人道和有辱人格的待遇门槛，国家未能采取合理措施防止其已知的虐待行为。法院还认定违反了第13条，因为儿童们没有有效的国内救济。[^13]
 

@@ -4,7 +4,8 @@ name: "Theft and Larceny: Cross-Jurisdictional Comparison"
 date: "2024-05-15"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Comparative Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Pickpocket_warning_sign,_train_station,_Turin,_Italy_(17783621312)_(fixed).jpg/1280px-Pickpocket_warning_sign,_train_station,_Turin,_Italy_(17783621312)_(fixed).jpg"
+imageCredit: "Cory Doctorow from Beautiful Downtown Burbank, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Pickpocket_warning_sign,_train_station,_Turin,_Italy_(17783621312)_(fixed).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theft"
 lastUpdated: "2026-03-11"
@@ -43,6 +44,11 @@ Theft offenses in South Korea are governed by Chapter 38 of the Criminal Act (í˜
 ### Notable Cases
 
 **Supreme Court Decision 2017Do16249:** The court clarified the boundary between theft and fraud, holding that when a person obtains physical possession of an object through deception but the owner retains constructive possession, taking the object constitutes theft rather than fraud.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_(2020).jpg/1280px-Supreme_Court_of_Korea_(2020).jpg" alt="Supreme Court of Korea, Seoul" loading="lazy" />
+<figcaption>Supreme Court of Korea, Seoul<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Constitutional Court Decision 2020Hun-Ba3 (2024):** The court struck down the blanket family theft exemption in Article 344, ruling that it violated victims' right to property and equal protection by categorically barring prosecution regardless of circumstances.
 
@@ -128,6 +134,11 @@ Carries imprisonment of 1 to 10 years with no option for a fine. In less severe 
 ### Notable Cases
 
 **BGH 1 StR 525/18 (2019):** The Federal Court of Justice (Bundesgerichtshof) clarified that a pocket knife carried routinely and not related to the theft still qualifies the offense as armed theft under Section 244, if the perpetrator is aware of the knife and it is readily accessible. This strict interpretation has been criticized by criminal defense attorneys as disproportionate.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="Federal Court of Justice (Bundesgerichtshof), Karlsruhe" loading="lazy" />
+<figcaption>Federal Court of Justice (Bundesgerichtshof), Karlsruhe<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **BVerfG 2 BvR 1895/19 (2020):** The Federal Constitutional Court upheld the elevated minimum sentence of 1 year for residential burglary under Section 244(4), finding it proportionate given the severe psychological impact on victims of home invasion.
 

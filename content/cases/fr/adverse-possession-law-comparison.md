@@ -4,7 +4,8 @@ name: "Prescription acquisitive : analyse juridique interjuridictionnelle"
 date: "2026-03-11"
 nationality: "Comparatif"
 occupation: ["Droit des biens", "Droit civil", "Droit immobilier"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Belchen_Boundary_Stone.jpg/1280px-Belchen_Boundary_Stone.jpg"
+imageCredit: "Prosthetic Head, <a href=\"https://commons.wikimedia.org/wiki/File:Belchen_Boundary_Stone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adverse_possession"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ La prescription acquisitive -- la doctrine juridique par laquelle une personne q
 ### Cadre juridique
 
 La doctrine de prescription acquisitive (취득시효) de la Corée du Sud est codifiée dans le Code civil, reflétant l'approche systématique de la tradition de droit civil en matière de prescription.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="La Cour suprême de Corée à Seocho-gu, Séoul." loading="lazy" />
+<figcaption>La Cour suprême de Corée à Seocho-gu, Séoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Article 245 (Prescription acquisitive des biens immobiliers) :**
 
@@ -105,6 +111,11 @@ En vertu de la doctrine de common law nullum tempus occurrit regi (le temps ne c
 
 L'approche allemande de la prescription acquisitive est significativement influencée par le système du Grundbuch (registre foncier), qui fournit un registre de propriété très fiable et réduit substantiellement le besoin pratique de prescription acquisitive pour les biens immobiliers.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg/1280px-Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg" alt="Le service du livre foncier (Grundbuchamt) du tribunal de Tauberbischofsheim ; en Allemagne, le livre foncier écarte largement l’acquisition par la possession." loading="lazy" />
+<figcaption>Le service du livre foncier (Grundbuchamt) du tribunal de Tauberbischofsheim ; en Allemagne, le livre foncier écarte largement l’acquisition par la possession.<span class="credit">Triplec85, <a href="https://commons.wikimedia.org/wiki/File:Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BGB Section 900 -- Prescription tabulaire (Tabularersitzung) :** Une personne inscrite au registre foncier comme propriétaire d'un terrain sans être effectivement propriétaire acquiert la propriété si 30 ans se sont écoulés depuis l'inscription et que la personne a été en possession en qualité de propriétaire (Eigenbesitz) du terrain pendant cette période. La créance du véritable propriétaire en rectification du registre foncier (Section 894 BGB) est alors éteinte par prescription.
 
 Cette disposition présente plusieurs caractéristiques distinctives. Premièrement, elle exige l'inscription -- le possesseur doit effectivement être inscrit comme propriétaire au Grundbuch, ce qui signifie que la simple possession factuelle sans inscription ne peut pas mûrir en propriété immobilière. Deuxièmement, elle exige la possession en qualité de propriétaire (Eigenbesitz, Section 872 BGB) -- le possesseur doit exercer un contrôle effectif sur le bien avec l'intention de posséder en tant que propriétaire. Troisièmement, la période de 30 ans est parmi les plus longues en droit comparé.
@@ -128,6 +139,11 @@ La réunification allemande de 1990 a créé des défis uniques en matière de p
 ### Analyse de proportionnalité de la CEDH
 
 La Cour européenne des droits de l'homme a examiné la prescription acquisitive au titre de l'article 1 du Protocole n° 1, évaluant si les régimes nationaux de prescription acquisitive réalisent un juste équilibre entre les intérêts du possesseur et ceux du propriétaire initial.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="La salle d’audience de la Cour européenne des droits de l’homme à Strasbourg." loading="lazy" />
+<figcaption>La salle d’audience de la Cour européenne des droits de l’homme à Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **JA Pye (Oxford) Ltd c. Royaume-Uni (Requête n° 44302/02, Grande Chambre, 2007) :** La décision la plus significative de la CEDH sur la prescription acquisitive. Les requérants, qui possédaient 23 hectares de terrain agricole près d'Oxford, ont perdu leur propriété par prescription acquisitive en vertu de la loi anglaise de 1980 sur la prescription (Limitation Act 1980) après que le possesseur (un agriculteur) avait occupé le terrain sans autorisation pendant 12 ans. La Grande Chambre a estimé, par un vote de 10 contre 7, que le régime anglais de prescription acquisitive ne violait pas l'article 1 du Protocole n° 1. La majorité a raisonné que la prescription acquisitive était un « contrôle de l'usage » des biens plutôt qu'une privation, et que la période de prescription légale de 12 ans, avec la possibilité pour le propriétaire d'interrompre la prescription en agissant, réalisait un juste équilibre entre les intérêts concurrents. Cependant, sept juges dissidents ont soutenu que le régime imposait un fardeau disproportionné au propriétaire initial.
 

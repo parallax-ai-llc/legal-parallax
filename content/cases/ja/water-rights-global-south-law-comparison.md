@@ -4,7 +4,8 @@ name: "水へのアクセスと権利：グローバル・サウス法的比較"
 date: "2026-03-17"
 nationality: "グローバル・サウス"
 occupation: ["法的分析", "比較法", "環境法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/20230331_Central_Line_of_South%E2%80%93North_Water_Transfer_in_Jiaozuo.jpg/1280px-20230331_Central_Line_of_South%E2%80%93North_Water_Transfer_in_Jiaozuo.jpg"
+imageCredit: "Windmemories, <a href=\"https://commons.wikimedia.org/wiki/File:20230331_Central_Line_of_South%E2%80%93North_Water_Transfer_in_Jiaozuo.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Water_right"
 lastUpdated: "2026-03-17"
@@ -48,6 +49,11 @@ lastUpdated: "2026-03-17"
 ### 南水北調工程（南水北调工程）
 
 南水北調工程は、1952年に毛沢東により構想され、2002年に国務院により正式に承認された、人類史上最大の水インフラ事業である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Map_of_the_South%E2%80%93North_Water_Transfer_Project_in_China_%28blank%29.png/1280px-Map_of_the_South%E2%80%93North_Water_Transfer_Project_in_China_%28blank%29.png" alt="中国の南水北調プロジェクトの地図" loading="lazy" />
+<figcaption>中国の南水北調プロジェクトの東線・中線・西線。<span class="credit">Maximilian Dörrbecker (Chumwa), <a href="https://commons.wikimedia.org/wiki/File:Map_of_the_South%E2%80%93North_Water_Transfer_Project_in_China_(blank).png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **東線（东线）：** 古代の大運河のインフラを利用し、揚州付近の長江から江蘇省、山東省、河北省を経て天津まで北上して水を揚水する。2013年から運用開始。容量：年間約148億立方メートル。費用：約650億人民元。
 
@@ -101,6 +107,11 @@ Indian Easements Act 1882（第7条、例示（g））の下では、土地所�
 - **Narmada Bachao Andolan v. Union of India (2000) 10 SCC 664：** サルダール・サロヴァール・ダムを支持しつつ、裁判所は影響を受けるコミュニティへの水供給を確保する義務を強調した。
 
 2019年に開始されたJal Jeevan Mission（JJM）は、2024年までに（延長済み）すべての農村世帯に機能的な世帯水栓接続を提供することを目指している。2025年現在、農村世帯の75%以上が接続されているが、水質と供給の安定性には課題が残っている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="ニューデリーのインド最高裁判所" loading="lazy" />
+<figcaption>憲法第21条の生命権から水への権利を導いてきたインド最高裁判所。<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## アフリカ
 
@@ -168,6 +179,11 @@ Indian Easements Act 1882（第7条、例示（g））の下では、土地所�
 - 4州（ペルナンブーコ、パライバ、リオグランデ・ド・ノルテ、セアラー）の390自治体の1,200万人にサービスを提供するよう設計されている。
 - 環境団体やサンフランシスコ川沿いのコミュニティ（特に先住民族およびリベイリーニョのコミュニティ）から批判されており、彼らはこの事業がすでにストレス下にある河川から水を転用していると主張している。サンフランシスコ川の流量は森林破壊と上流の水利用により大幅に減少している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/River_diversion_North_Axle_at_Rio_S%C3%A3o_Francisco_em_Jati%2C_no_Cariri%2C_Cear%C3%A1.jpg/1280px-River_diversion_North_Axle_at_Rio_S%C3%A3o_Francisco_em_Jati%2C_no_Cariri%2C_Cear%C3%A1.jpg" alt="サンフランシスコ川導水路の衛星写真" loading="lazy" />
+<figcaption>セアラー州ジャチにおけるサンフランシスコ川導水事業北部導水路の衛星写真。<span class="credit">Coordenação-Geral de Observação da Terra/INPE, <a href="https://commons.wikimedia.org/wiki/File:River_diversion_North_Axle_at_Rio_S%C3%A3o_Francisco_em_Jati,_no_Cariri,_Cear%C3%A1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ### 衛生改革（Lei No. 14.026/2020）
 
 新たな基本衛生法的枠組みはLei No. 11.445/2007を更新し、以下を定めている。
@@ -205,6 +221,11 @@ Indian Easements Act 1882（第7条、例示（g））の下では、土地所�
 
 **ジャカルタの水コンセッション：** 1997年のジャカルタの水供給の民営化（Suez/OndeoおよびThames Water/Aetraとの25年間のコンセッション2件）は論争の焦点となった。2015年に中央ジャカルタ地方裁判所は民営化を違法と判断した（後に控訴審で覆された）。コンセッションは2022年から2023年に満了し、ジャカルタ州政府は更新しないことを選択し、PAM Jayaを通じて水サービスを公共運営に戻した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/ConstitutionalCourtIndonesia.jpg" alt="ジャカルタのインドネシア憲法裁判所" loading="lazy" />
+<figcaption>水資源法(法律2004年第7号)が憲法第33条3項に違反するとして無効としたインドネシア憲法裁判所。<span class="credit">Davidelit, <a href="https://commons.wikimedia.org/wiki/File:ConstitutionalCourtIndonesia.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### フィリピン：Water Codeとマニラの水危機
 
 **Presidential Decree No. 1067（フィリピンWater Code、1976年）：** すべての水が国家に属すると宣言し（レガリア主義を実施する第3条）、水利用のための許可制度を確立している。
@@ -222,6 +243,11 @@ Indian Easements Act 1882（第7条、例示（g））の下では、土地所�
 **Clean Water Act (Republic Act No. 9275, 2004)：** 水質管理の枠組みを確立し、水質基準、排水排出許可、水質管理区域の指定、および「汚染者負担」原則を含む。DENR（環境天然資源省）がEnvironmental Management Bureauを通じて同法を管理している。
 
 **地下水：** National Integrated Water Resources Management Plan（2020年）は、メトロマニラおよび中部ルソンにおける地下水枯渇を重大と特定している。NWRBは地下水揚水に井戸許可を要求しているが、執行が弱く、メトロマニラの井戸の推定50%が未登録である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Angat_Dam_reservoir_05-2010_-_Flickr.jpg/1280px-Angat_Dam_reservoir_05-2010_-_Flickr.jpg" alt="フィリピン・ブラカンのアンガット・ダム貯水池" loading="lazy" />
+<figcaption>マニラ首都圏と二つの民間水道事業者の主要水源であるアンガット・ダム貯水池。<span class="credit">Albert Lozada from Bacolod City, Philippines, <a href="https://commons.wikimedia.org/wiki/File:Angat_Dam_reservoir_05-2010_-_Flickr.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

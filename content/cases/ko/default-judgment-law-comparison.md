@@ -4,7 +4,8 @@ name: "궐석판결: 관할권 간 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "민사소송법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Legal_Gavel_%2827571702173%29.jpg/1280px-Legal_Gavel_%2827571702173%29.jpg"
+imageCredit: "Blogtrepreneur, <a href=\"https://commons.wikimedia.org/wiki/File:Legal_Gavel_(27571702173).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Default_judgment"
 lastUpdated: "2026-03-16"
@@ -56,6 +57,11 @@ lastUpdated: "2026-03-16"
 
 한국 대법원은 궐석판결에 관한 중요한 판례법을 발전시켜 왔다. 2008다45828 판결(2009)에서 대법원은, 원고가 피고의 실제 주소를 알고 있었음에도 하자 있는 공시송달에 기한 궐석판결이 내려진 경우, 이는 피고의 청문받을 권리를 침해한 것으로서 재심에 의해 취소될 수 있다고 판시하였다. 2015다238185 판결(2016)에서 대법원은, 궐석 상황에서도 법원이 원고의 청구가 법률적으로 충분한 근거가 있는지를 독자적으로 판단해야 하며, 피고가 출석하지 않았다는 이유만으로 법률적으로 흠결이 있는 청구에 대해 판결을 내려서는 안 된다고 강조하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초구 서초동의 대법원" loading="lazy" />
+<figcaption>서울 서초구 서초동의 대법원<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 헌법적 보호
 
 헌법재판소는 헌법 제27조 제1항이 보장하는 재판받을 권리에는 적절한 통지와 청문 기회의 권리가 포함된다고 판시하였다. 2010헌마610 결정(2012)에서 헌법재판소는 공시송달 조항이 피고의 헌법적 권리를 적절히 보호하는지를 심사하면서, 해당 조항이 합헌이나 피고를 찾기 위한 진정한 노력 이후 최후의 수단으로만 제한적으로 해석·적용되어야 한다고 판시하였다.
@@ -77,6 +83,11 @@ lastUpdated: "2026-03-16"
 **Mullane v. Central Hanover Bank & Trust Co., 339 U.S. 306 (1950):** 적법절차가 "모든 상황을 고려하여 이해관계인에게 소송의 계속을 알리고 이의를 제기할 기회를 제공하도록 합리적으로 계산된" 통지를 요구한다는 연방대법원의 기본적 판결이다. 이 기준은 모든 궐석판결에 적용되며, 의제적 송달 방법에 의존하기 전에 실제 통지를 위한 노력을 기울일 것을 요구한다.
 
 **Jones v. Flowers, 547 U.S. 220 (2006):** 법원은, 정부가 통지 시도가 실패하였음을 인지한 경우(예: 등기우편이 미수취로 반송된 경우), 적법절차에 따라 재산 소유자의 권리에 영향을 미치는 조치를 취하기 전에 실제 통지를 제공하기 위한 추가적이고 합리적인 조치를 취해야 한다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Interior_of_the_Supreme_Court_Building_during_a_session%2C_June_7%2C_1937.jpg/1280px-Interior_of_the_Supreme_Court_Building_during_a_session%2C_June_7%2C_1937.jpg" alt="1937년 미국 연방대법원의 개정 모습. Mullane(1950) 등 적법절차 판례는 피고에게 도달할 것으로 &quot;합리적으로 예상되는&quot; 통지를 요구한다" loading="lazy" />
+<figcaption>1937년 미국 연방대법원의 개정 모습. Mullane(1950) 등 적법절차 판례는 피고에게 도달할 것으로 &quot;합리적으로 예상되는&quot; 통지를 요구한다<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Interior_of_the_Supreme_Court_Building_during_a_session,_June_7,_1937.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 송달
 
@@ -111,6 +122,11 @@ lastUpdated: "2026-03-16"
 **원고에 대한 Versäumnisurteil (ZPO § 330):** 원고가 궐석하면, 피고는 청구 기각을 요청할 수 있다. 법원은 반소에 대해 피고에게 유리한 판결을 내리지 않고 단지 원고의 소를 기각한다.
 
 **제2차 Versäumnisurteil (ZPO § 345):** 제1차 Versäumnisurteil이 Einspruch에 의해 취소된 후 당사자가 다시 궐석한 경우, 법원은 더 이상 Einspruch의 대상이 되지 않는 제2차 Versäumnisurteil을 내릴 수 있으나, 항소(Berufung)를 통해 다툴 수 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Amtsgericht_V%C3%B6lklingen_01.jpg/1280px-Amtsgericht_V%C3%B6lklingen_01.jpg" alt="독일의 구법원(Amtsgericht). 당사자가 출석하지 않으면 궐석판결(Versäumnisurteil)이 내려질 수 있다" loading="lazy" />
+<figcaption>독일의 구법원(Amtsgericht). 당사자가 출석하지 않으면 궐석판결(Versäumnisurteil)이 내려질 수 있다<span class="credit">Flocci Nivis, <a href="https://commons.wikimedia.org/wiki/File:Amtsgericht_V%C3%B6lklingen_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 송달 요건 (Zustellung, ZPO §§ 166-213)
 
@@ -151,6 +167,11 @@ Einspruch는 독일 궐석판결 체계의 가장 독특한 특징이다. 이는
 **Miragall Escolano and Others v. Spain (Application No. 38366/97, 2000):** 재판소는 제6조 제1항에 따른 재판받을 권리는 절대적이지 않으나 그 본질이 훼손되어서는 안 된다고 판시하였다. 궐석판결로 이어지는 엄격한 절차적 기한은 정당한 목적에 부합하고 비례적이어야 한다.
 
 **Perez de Rada Cavanilles v. Spain (Application No. 28090/95, 1998):** 재판소는 신청인의 궐석판결에 대한 항소가 본안 심사 없이 형식적 이유로 기각된 사안에서 제6조 제1항 위반을 인정하면서, 절차 규정에 대한 지나치게 형식주의적 해석은 재판받을 권리를 침해할 수 있다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 인권궁" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 인권궁<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 청문받을 권리
 

@@ -4,7 +4,8 @@ name: "Alimony: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Family Law", "Civil Law", "Financial Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg/1280px-NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg"
+imageCredit: "Островский Александр, Киев, <a href=\"https://commons.wikimedia.org/wiki/File:NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alimony"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ Alimony -- the financial support paid by one former spouse to the other followin
 South Korea does not have a Western-style alimony (ongoing spousal maintenance) system. Instead, the financial consequences of divorce are addressed through two mechanisms:
 
 **Consolation Money (위자료, Article 843 Civil Act):** The at-fault spouse may be ordered to pay consolation money to the innocent spouse as compensation for emotional suffering caused by the marital breakdown. The amount is determined by considering the degree of fault, the duration of the marriage, the circumstances of the divorce, and the economic status of both parties. Typical awards range from 20 to 100 million KRW, though amounts vary significantly.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho-gu, Seoul." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-gu, Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Property Division (재산분할, Article 839-2 Civil Act):** Upon divorce, either party may claim division of marital property. The Supreme Court (대법원) has established that property division serves two functions:
 
@@ -99,6 +105,11 @@ A significant reform movement has sought to limit or eliminate permanent alimony
 - Marriage of 20 years or less: not to exceed 80%
 - Marriage exceeding 20 years: court may order indefinite alimony
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="The United States Capitol, seat of Congress, in Washington, D.C." loading="lazy" />
+<figcaption>The United States Capitol, seat of Congress, in Washington, D.C.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Florida:** After multiple failed attempts, Florida enacted alimony reform in 2023, eliminating permanent alimony prospectively and establishing a formula-based approach with durational caps.
 
 **Texas:** Limits spousal maintenance to a maximum of $5,000 per month or 20% of the obligor's average monthly gross income, whichever is less, with a maximum duration of 5-10 years depending on marriage length.
@@ -120,6 +131,11 @@ This change reduced the "tax subsidy" that had facilitated alimony agreements an
 ### Legal Framework
 
 Post-divorce spousal maintenance (nachehelicher Unterhalt) is governed by BGB Sections 1569-1586b. The 2008 Unterhaltsrechtsänderungsgesetz fundamentally reformed the system, shifting from a presumption of ongoing support to a presumption of self-responsibility.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="The Federal Court of Justice (Bundesgerichtshof), Germany’s highest civil and criminal court, in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof), Germany’s highest civil and criminal court, in Karlsruhe.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Principle of Self-Responsibility (Eigenverantwortung)
 
@@ -168,6 +184,11 @@ The EU Maintenance Regulation governs cross-border spousal maintenance claims wi
 ### ECHR Jurisprudence
 
 **Burden v. United Kingdom (Application No. 13378/05, Grand Chamber, April 29, 2008):** While primarily about tax benefits for cohabitants, the Grand Chamber distinguished married couples from other relationships in terms of financial obligations, noting that the legal consequences of marriage, including maintenance obligations, justify differential treatment.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Airey v. Ireland (1979):** The requirement of effective access to courts for family proceedings extends to claims for spousal maintenance, requiring legal aid where the complexity of proceedings demands it.
 

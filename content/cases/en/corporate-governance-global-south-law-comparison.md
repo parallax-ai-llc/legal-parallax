@@ -4,7 +4,8 @@ name: "Corporate Governance: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Corporate Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/31/Shanghai_Stock_Exchange_Building.jpg"
+imageCredit: "Baycrest, <a href=\"https://commons.wikimedia.org/wiki/File:Shanghai_Stock_Exchange_Building.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5\">CC BY-SA 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporate_governance"
 lastUpdated: "2026-03-17"
@@ -75,6 +76,11 @@ The Companies Act, 2013 (replacing the Companies Act, 1956) is one of the most c
 
 The Securities and Exchange Board of India (SEBI) LODR (Listing Obligations and Disclosure Requirements) Regulations, 2015 impose additional governance requirements on listed companies:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Phiroze_Jeejeebhoy_Towers_Bombay_Stock_Exchange.jpg" alt="Phiroze Jeejeebhoy Towers, home of the Bombay Stock Exchange in Mumbai" loading="lazy" />
+<figcaption>Companies listed on Indian exchanges such as the Bombay Stock Exchange must comply with SEBI's 2015 Listing Obligations and Disclosure Requirements Regulations.<span class="credit">Appaiah, <a href="https://commons.wikimedia.org/wiki/File:Phiroze_Jeejeebhoy_Towers_Bombay_Stock_Exchange.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 - **Regulation 17**: Board composition requirements, including at least six directors for the top 2,000 listed companies (by market capitalization), with not less than one-half being independent directors where the chairperson is a non-executive director, and two-thirds independent directors where the chairperson is an executive or promoter director.
 - **Regulation 17A**: Maximum number of directorships -- a person cannot serve as independent director in more than seven listed companies, or three listed companies if serving as whole-time director in any listed company.
 - **Regulation 18**: Audit committee with at least two-thirds independent directors, including members with financial literacy and at least one member with accounting or financial management expertise.
@@ -92,6 +98,11 @@ Indian corporate governance jurisprudence has been shaped by several significant
 ### South Africa
 
 South Africa's corporate governance framework operates on a dual-track system: the Companies Act 71 of 2008 (as amended) provides the statutory foundation, while the King Report on Corporate Governance supplies the soft-law principles and practices that have made South Africa a global leader in stakeholder governance.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/35/JSE_Lted_HQ_%28Crop%29.png" alt="Exchange Square in Sandton, home of the Johannesburg Stock Exchange" loading="lazy" />
+<figcaption>The JSE Listings Requirements make compliance with the King IV Report on Corporate Governance mandatory for listed companies on an &quot;apply and explain&quot; basis.<span class="credit">DEMETERE, <a href="https://commons.wikimedia.org/wiki/File:JSE_Lted_HQ_(Crop).png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **King IV Report on Corporate Governance (2016)**:
 
@@ -121,6 +132,11 @@ The Nigerian Code of Corporate Governance 2018, issued by the Financial Reportin
 ### Brazil
 
 Brazilian corporate governance is governed by the Corporation Law (Lei das Sociedades por Ações, Law 6,404/1976, as amended by Law 10,303/2001 and subsequent amendments) and the CVM (Comissão de Valores Mobiliários) regulations. The Corporation Law provides:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/S%C3%A3o_Paulo_Stock_Exchange_Building.jpg" alt="São Paulo stock exchange building" loading="lazy" />
+<figcaption>The São Paulo exchange, now B3, created the Novo Mercado listing segment in 2000, with one-share-one-vote and independent director requirements.<span class="credit">Rockmysock at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:S%C3%A3o_Paulo_Stock_Exchange_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 - **Article 116**: Defines controlling shareholder and imposes duties to exercise control power in the company's interest and social function, with liability for damages to minority shareholders (Article 117, abuse of control).
 - **Article 161-163**: Establishes the Fiscal Council (Conselho Fiscal) as a shareholder-elected body (distinct from the Board of Directors) with authority to oversee management activities, review financial statements, and report irregularities. The Fiscal Council is mandatory when requested by shareholders holding at least 10% of voting shares.
@@ -157,6 +173,11 @@ Indonesia's SOE sector (BUMN) includes significant enterprises such as Bank Mand
 ### Philippines
 
 The Revised Corporation Code (Republic Act No. 11232, 2019), replacing the 40-year-old Corporation Code (Batas Pambansa Blg. 68, 1980), modernized Philippine corporate governance:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Philippine_Stock_Exchange_Center_%28Tektite_Bldg.%29_-_Top_Shot_From_BSA_Twin_Towers_%28Ortigas_Center%2C_Pasig_City%3B_2015-05-26%29.jpg/1280px-Philippine_Stock_Exchange_Center_%28Tektite_Bldg.%29_-_Top_Shot_From_BSA_Twin_Towers_%28Ortigas_Center%2C_Pasig_City%3B_2015-05-26%29.jpg" alt="Philippine Stock Exchange Centre in Ortigas Center, Pasig City" loading="lazy" />
+<figcaption>The Revised Corporation Code of 2019 modernized governance rules for Philippine corporations, including those listed on the Philippine Stock Exchange.<span class="credit">Patrick Roque, <a href="https://commons.wikimedia.org/wiki/File:Philippine_Stock_Exchange_Center_(Tektite_Bldg.)_-_Top_Shot_From_BSA_Twin_Towers_(Ortigas_Center,_Pasig_City%3B_2015-05-26).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **Section 22**: Introduced the one-person corporation (OPC), allowing a single stockholder to incorporate.
 - **Section 23**: At least two independent directors for corporations vested with public interest (listed companies, banks, insurance companies, and other publicly held companies), with independence defined by the SEC.

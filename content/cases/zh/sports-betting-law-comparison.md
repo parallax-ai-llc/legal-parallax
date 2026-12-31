@@ -4,7 +4,8 @@ name: "体育博彩：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["体育法", "博彩监管", "消费者保护"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Las_Vegas_sportsbook.jpg/1280px-Las_Vegas_sportsbook.jpg"
+imageCredit: "Baishampayan Ghose, <a href=\"https://commons.wikimedia.org/wiki/File:Las_Vegas_sportsbook.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sports_betting"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-11"
 
 **Murphy v. National Collegiate Athletic Association（584 U.S. 453, 2018）：** 最高法院推翻了PASPA（该法实际上禁止了内华达州和少数获豁免州之外的全国体育博彩），认定其违反了第十修正案的反强制州立法原则。大法官阿利托代表7比2多数意见撰写判决，裁定国会不能强迫各州禁止体育赌博。该判决为各州逐一合法化打开了大门。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Chris_Christie_by_Gage_Skidmore_3.jpg/1280px-Chris_Christie_by_Gage_Skidmore_3.jpg" alt="新泽西州前州长克里斯·克里斯蒂。该州在Murphy v. NCAA案(2018年)中胜诉,联邦体育博彩禁令被判无效。" loading="lazy" />
+<figcaption>新泽西州前州长克里斯·克里斯蒂。该州在Murphy v. NCAA案(2018年)中胜诉,联邦体育博彩禁令被判无效。<span class="credit">Gage Skidmore, <a href="https://commons.wikimedia.org/wiki/File:Chris_Christie_by_Gage_Skidmore_3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Murphy案后的合法化浪潮：**
 
 | 类别 | 州数量（截至2026年） |
@@ -66,6 +72,11 @@ lastUpdated: "2026-03-11"
 **联邦法律（现存）：**
 - **Wire Act（18 U.S.C. Section 1084）：** 禁止利用电信通讯进行跨州或跨国体育博彩。美国司法部2019年将Wire Act限缩至仅适用于体育赌博的意见（推翻2011年意见）被第一巡回法院在New Hampshire Lottery Commission v. Rosen（2021年）案中维持。
 - **《印第安博彩监管法》（IGRA, 25 U.S.C. Section 2701）：** 规范部落土地上的博彩活动，第三类博彩（包括体育博彩）需要部落与州之间的协议。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Wynn_Sportsbook.JPG/1280px-Wynn_Sportsbook.JPG" alt="拉斯维加斯永利酒店的体育博彩厅。" loading="lazy" />
+<figcaption>拉斯维加斯永利酒店的体育博彩厅。<span class="credit">Pburka, <a href="https://commons.wikimedia.org/wiki/File:Wynn_Sportsbook.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **市场规模：** 美国合法体育博彩在2024年产生了约115亿美元的博彩总收入，投注额（下注总额）超过1,200亿美元。在提供在线博彩的州中，在线/移动渠道约占总投注额的85%。
 
@@ -117,6 +128,11 @@ lastUpdated: "2026-03-11"
 欧盟未统一博彩监管，但欧盟法院就成员国对跨境博彩服务的限制发展了大量判例法：
 
 **Gambelli（C-243/01, 2003）：** 意大利对跨境体育博彩的限制构成了对服务自由（《欧盟运作条约》第56条）的限制。此类限制可因重大公共利益（防止欺诈、犯罪、赌博成瘾）而获得正当化，但必须符合比例原则并得到一致适用。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="位于卢森堡的欧盟法院。其从Gambelli案(2003年)到Carmen Media案(2010年)的博彩判例审查了德国等国的博彩垄断。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。其从Gambelli案(2003年)到Carmen Media案(2010年)的博彩判例审查了德国等国的博彩垄断。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Placanica（C-338/04, 2007）：** 欧盟法院裁定，当许可制度本身存在歧视性时，意大利不能对被排除在许可程序之外的运营商施加刑事制裁。国家限制措施必须以非歧视性和符合比例原则的方式适用。
 

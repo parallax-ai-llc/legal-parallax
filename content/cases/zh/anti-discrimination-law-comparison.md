@@ -4,7 +4,8 @@ name: "反歧视法：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["宪法", "人权", "劳动法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg/1280px-Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg"
+imageCredit: "Cecil Stoughton, White House Press Office (WHPO), <a href=\"https://commons.wikimedia.org/wiki/File:Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anti-discrimination_law"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 宪法第11条规定："（1）全体国民在法律面前一律平等，在政治、经济、社会或文化生活的各领域，不因性别、宗教或社会地位而受差别对待。（2）不承认任何形式的特权阶级制度，且在任何情况下都不得创设特权阶级。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/National_Human_Rights_Commission_of_Korea.jpg/1280px-National_Human_Rights_Commission_of_Korea.jpg" alt="位于首尔的韩国国家人权委员会总部。" loading="lazy" />
+<figcaption>位于首尔的韩国国家人权委员会总部。<span class="credit">EllalineSeoul, <a href="https://commons.wikimedia.org/wiki/File:National_Human_Rights_Commission_of_Korea.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0 1.0</a></span></figcaption>
+</figure>
 
 2001年颁布的《国家人权委员会法》（국가인권위원회법）设立了国家人权委员会（NHRC，국가인권위원회），作为独立机构负责调查歧视投诉。该法第2条第3款将歧视行为定义为基于19项事由的不利待遇，包括性别、宗教、残疾、年龄、社会地位、出生地、国籍、民族、身体状况、婚姻状况、怀孕、家庭状况、种族、肤色、思想或政治见解、犯罪记录、性取向、教育背景和病史。
 
@@ -70,6 +76,11 @@ lastUpdated: "2026-03-11"
 
 **Civil Rights Act of 1964第VII篇（42 U.S.C. Section 2000e）：**禁止基于种族、肤色、宗教、性别和国籍的就业歧视。最高法院在Bostock v. Clayton County, 590 U.S. 644 (2020)中裁定，Title VII禁止性别歧视的规定涵盖基于性取向和跨性别身份的歧视。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国联邦最高法院大楼。" loading="lazy" />
+<figcaption>华盛顿特区的美国联邦最高法院大楼。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Americans with Disabilities Act of 1990（ADA, 42 U.S.C. Section 12101）：**禁止在就业（第一篇）、公共服务（第二篇）和公共场所（第三篇）中的残疾歧视。要求为符合条件的残疾人提供合理便利。
 
 **Age Discrimination in Employment Act of 1967（ADEA, 29 U.S.C. Section 621）：**禁止对40岁及以上个人的就业歧视。
@@ -89,6 +100,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 《基本法》第3条规定："（1）人人在法律面前一律平等。（2）男女享有平等权利……（3）任何人不得因性别、血统、种族、语言、家乡和出身、信仰或宗教或政治见解而受到优待或歧视。任何人不得因残疾而受到歧视。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="德国联邦议院所在地——柏林国会大厦。" loading="lazy" />
+<figcaption>德国联邦议院所在地——柏林国会大厦。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Allgemeines Gleichbehandlungsgesetz（AGG，2006）
 
@@ -116,6 +132,11 @@ AGG于2006年8月14日颁布，将四项欧盟反歧视指令转化为德国法�
 ### ECHR第14条和第12号议定书
 
 第14条禁止在享有公约权利和自由方面的歧视。2000年开放签署的第12号议定书提供了不限于公约权利的独立歧视禁止。然而，截至2026年，仅有20个国家批准了第12号议定书，限制了其实际影响。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="位于卢森堡的欧盟法院。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧盟平等指令
 

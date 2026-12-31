@@ -4,7 +4,8 @@ name: "해상구조: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["해사법", "해상법", "국제무역"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Costa_Concordia_parbuckling_11.jpg/1280px-Costa_Concordia_parbuckling_11.jpg"
+imageCredit: "Rvongher, <a href=\"https://commons.wikimedia.org/wiki/File:Costa_Concordia_parbuckling_11.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Law_of_salvage"
 lastUpdated: "2026-03-11"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-11"
 ### 한국 해사산업 맥락
 
 한국은 세계 최대 조선국 중 하나이자 주요 해양 무역국으로, 구조법이 상당한 경제적 중요성을 갖는다. HMM(구 현대상선) 및 SM라인 등 한국 해운회사들이 대규모 선대를 운영한다. 304명(대부분 고등학생)이 사망한 2014년 4월 16일 세월호 참사는 주로 해양안전 및 책임 사건이었으나, 2017년 상해구조공사(Shanghai Salvage Company)가 수행한 선체 인양 작업 과정에서 복잡한 구조 및 난파선 제거 문제를 제기하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Busan_Container_Terminal_2006.jpg/1280px-Busan_Container_Terminal_2006.jpg" alt="한국 최대 항구 부산의 컨테이너 터미널" loading="lazy" />
+<figcaption>한국 최대 항구 부산의 컨테이너 터미널<span class="credit">Niels Johannes, <a href="https://commons.wikimedia.org/wiki/File:Busan_Container_Terminal_2006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 구조 보수 요소
 
@@ -109,6 +115,11 @@ lastUpdated: "2026-03-11"
 
 독일 최대 항구이자 유럽에서 가장 바쁜 항구 중 하나인 함부르크는 해사중재 및 분쟁해결의 주요 중심지이다. 독일해사중재협회(Deutscher Verein fur internationales Seerecht) 및 함부르크 중재부는 상당한 양의 구조 분쟁을 처리한다. 많은 독일 구조 사건이 LOF 계약에 따라 런던 중재를 통해서도 해결된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Containerschiff_im_Hamburger_Hafen_mit_Kr%C3%A4nen.jpg/1280px-Containerschiff_im_Hamburger_Hafen_mit_Kr%C3%A4nen.jpg" alt="함부르크항의 컨테이너선" loading="lazy" />
+<figcaption>함부르크항의 컨테이너선<span class="credit">Uli Köhler, <a href="https://commons.wikimedia.org/wiki/File:Containerschiff_im_Hamburger_Hafen_mit_Kr%C3%A4nen.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 처벌
 
 | 위반 | 처벌 |
@@ -132,6 +143,11 @@ IMO가 소집한 외교회의에서 1989년 4월 28일 채택된 구조에 관�
 ### 2007년 난파선 제거에 관한 나이로비 국제협약
 
 2007년 5월 18일 채택되어 2015년 4월 14일 발효된 나이로비 협약은 구조법(재산 구조에 초점)과 난파선 제거(항행 및 환경 위험 제거에 초점) 간의 간극을 다룬다. 이 협약은 위험을 초래하는 난파선을 위치 파악, 표시 및 제거할 국가 권한을 확립하고, 선주에게 난파선 제거 보험의 유지를 요구한다. EU는 회원국의 비준을 장려하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Costa_Concordia_parbuckling_01.jpg/1280px-Costa_Concordia_parbuckling_01.jpg" alt="2013년 질리오섬 앞바다에서 좌초한 코스타 콘코르디아호를 바로 세우는 작업. 사상 최대 규모의 난파선 제거 작업 중 하나다" loading="lazy" />
+<figcaption>2013년 질리오섬 앞바다에서 좌초한 코스타 콘코르디아호를 바로 세우는 작업. 사상 최대 규모의 난파선 제거 작업 중 하나다<span class="credit">Rvongher, <a href="https://commons.wikimedia.org/wiki/File:Costa_Concordia_parbuckling_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### EU 환경책임
 

@@ -4,7 +4,8 @@ name: "战争罪：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["国际法", "刑法", "人道法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/International_Criminal_Court_building_%282019%29_in_The_Hague_01.jpg/1280px-International_Criminal_Court_building_%282019%29_in_The_Hague_01.jpg"
+imageCredit: "OSeveno, <a href=\"https://commons.wikimedia.org/wiki/File:International_Criminal_Court_building_(2019)_in_The_Hague_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/War_crime"
 lastUpdated: "2026-03-11"
@@ -13,6 +14,11 @@ lastUpdated: "2026-03-11"
 ## 摘要
 
 战争罪——严重违反武装冲突法律和习俗、使行为人承担个人刑事责任的行为——在国内刑法和国际公法的交叉处占据独特地位。起诉战争罪的法律义务源自1949年《日内瓦公约》，该公约对其196个缔约国施加了搜寻、起诉或引渡被指控犯有严重违反行为者的义务。1998年《国际刑事法院罗马规约》于2002年7月1日生效，在第8条中编纂了战争罪并确立了互补性原则：国际刑事法院仅在国内法院不愿或确实无法起诉时行使管辖权。这一框架将主要责任置于国内法律制度，而各国履行该责任的方式差异很大。韩国于2007年颁布了《关于惩罚国际刑事法院管辖范围内的犯罪等的法律》（국제형사재판소 관할 범죄의 처벌 등에 관한 법률），将《罗马规约》罪行纳入国内法，处罚包括死刑。美国不是《罗马规约》缔约国，主要依靠1996年《战争罪法》（18 U.S.C. § 2441）和《统一军事司法法典》（UCMJ）起诉战争罪，管辖权仅限于涉及美国公民或武装部队成员的罪行。德国的《国际刑法典》（VStGB, Code of Crimes Against International Law）于2002年颁布并于2024年大幅改革，对种族灭绝、危害人类罪和战争罪建立了纯粹的普遍管辖权，使德国成为国际刑法执行最积极的国家之一。《欧洲人权公约》（ECHR）本身并未将战争罪定为犯罪，但通过第7条（合法性原则）和第3条（禁止酷刑）影响其起诉，而欧盟的制度框架——包括理事会决定2003/335/JHA和由Eurojust协调的欧盟种族灭绝网络——便利了国际罪行调查和起诉的跨境合作。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Original_Geneva_Conventions.jpg/1280px-Original_Geneva_Conventions.jpg" alt="1864年《日内瓦公约》原件复制品" loading="lazy" />
+<figcaption>1864年第一部《日内瓦公约》的复制品，它是1949年四部日内瓦公约的前身，后者要求各国起诉或引渡严重违约行为的嫌疑人。<span class="credit">Kevin Quinn, Ohio, US, <a href="https://commons.wikimedia.org/wiki/File:Original_Geneva_Conventions.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 比较表
 
@@ -63,6 +69,11 @@ ICC罪行法被组织为处理种族灭绝（第8条）、危害人类罪（第9
 **越南战争行为：** 1964年至1973年间，韩国向南越部署了约35万名士兵。据称韩国部队在45起以上事件中实施了大屠杀，在Binh Tai、Binh An、Binh Hoa和Ha My等村庄造成约9,000名平民伤亡。2023年2月，韩国法院首次在国家层面承认韩国军队在越南战争期间屠杀了平民，命令政府向越南幸存者支付赔偿。韩国政府没有正式承认或就这些事件道歉。
 
 **人民法庭（2018年）：** 2018年，由公民社会组织在首尔召开了一个关于韩国军队在越南战争期间犯下战争罪的人民法庭，尽管它缺乏约束性法律权威。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Railroad_bridge_at_No_Gun_Ri%2C_South_Korea.jpg/1280px-Railroad_bridge_at_No_Gun_Ri%2C_South_Korea.jpg" alt="韩国老斤里铁路桥" loading="lazy" />
+<figcaption>老斤里铁路桥。1950年7月美军在此杀害韩国难民，此事直到1999年美联社报道后才得到调查。<span class="credit">Charles J. Hanley, <a href="https://commons.wikimedia.org/wiki/File:Railroad_bridge_at_No_Gun_Ri,_South_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 制度框架
 
@@ -194,6 +205,11 @@ UCMJ（10 U.S.C.第47章）提供了大多数美国战争罪起诉所通过的�
 
 联邦总检察长（GBA）对VStGB罪行拥有专属管辖权。在GBA内，专门部门处理国际刑法案件。德国联邦刑事警察局（Bundeskriminalamt, BKA）维持着一个专门单位——打击战争罪中央办公室（Zentralstelle für die Bekämpfung von Kriegsverbrechen, ZBKV）——负责进行调查。德国还积极参与欧盟种族灭绝网络，并与国际调查机制合作，包括叙利亚国际、公正和独立机制（IIIM）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Generalbundesanwaltschaft1.JPG/1280px-Generalbundesanwaltschaft1.JPG" alt="卡尔斯鲁厄的德国联邦总检察长办公室" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的联邦总检察长办公室(GBA)，对《国际刑法典》(VStGB)罪行拥有专属管辖权。<span class="credit">Voskos, <a href="https://commons.wikimedia.org/wiki/File:Generalbundesanwaltschaft1.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR与欧盟
 
 ### 欧洲人权公约
@@ -214,6 +230,11 @@ ECHR本身没有定义或将战争罪定为犯罪。它对战争罪审判的相�
 
 《公约》缔约国国内法院的战争罪被告人有权获得第6条的全部保护，包括无罪推定、询问证人的权利以及为准备辩护提供充足时间和便利的权利。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Interior_of_Courtroom_600_-_Palace_of_Justice_-_Where_Nuremberg_Trials_Were_Held_-_Nuremberg-Nurnberg_-_Germany_-_01.jpg/1280px-Interior_of_Courtroom_600_-_Palace_of_Justice_-_Where_Nuremberg_Trials_Were_Held_-_Nuremberg-Nurnberg_-_Germany_-_01.jpg" alt="纽伦堡司法宫600号法庭" loading="lazy" />
+<figcaption>纽伦堡司法宫600号法庭，1945—46年国际军事法庭在此审判纳粹首要人物。公约第7条第2款正是为保护此类追诉而设。<span class="credit">Adam Jones, Ph.D., <a href="https://commons.wikimedia.org/wiki/File:Interior_of_Courtroom_600_-_Palace_of_Justice_-_Where_Nuremberg_Trials_Were_Held_-_Nuremberg-Nurnberg_-_Germany_-_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 标志性ECHR案例
 
 **Kononov v. Latvia（大法庭，2010年）：** 前苏联红色游击队员Vassili Kononov因1944年犯下的战争罪被拉脱维亚法院定罪——具体而言，领导对Mazie Bati村的惩罚远征，其中9名村民（包括一名孕妇）被杀。他根据第7条对其定罪提出质疑，认为他的行为不构成1944年适用法律下的战争罪。分庭最初以四票对三票（2008年）认定违反第7条，但大法庭以14票对3票推翻，认为1944年适用的战争法律和习俗，包括1907年《海牙规则》和战斗员与平民区分原则，为定罪提供了足够清晰的法律基础。法院强调，被杀害的村民是平民，他们的处决在当时根据国际法构成战争罪。
@@ -223,6 +244,11 @@ ECHR本身没有定义或将战争罪定为犯罪。它对战争罪审判的相�
 **Streletz, Kessler and Krenz v. Germany（大法庭，2001年）：** 德意志民主共和国前高级官员因其在柏林墙"格杀勿论"政策中的角色而被定罪。法院认定不违反第7条，认为申请人本可以合理预见其行为根据国际法将被视为犯罪，即使GDR国内法似乎授权他们这样做。
 
 **Janowiec and Others v. Russia（大法庭，2013年）：** 关于1940年的卡廷大屠杀和俄罗斯的程序性义务，法院处理了调查潜在战争罪的义务，认定这些事件超出了法院的时间管辖范围，但探讨了有效调查原则。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡欧洲人权法院大楼" loading="lazy" />
+<figcaption>审理Kononov诉拉脱维亚案和Janowiec诉俄罗斯案的斯特拉斯堡欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧盟法律和制度框架
 

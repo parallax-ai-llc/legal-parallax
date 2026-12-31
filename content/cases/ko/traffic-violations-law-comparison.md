@@ -4,7 +4,8 @@ name: "교통위반: 다국가 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["교통법", "형법", "행정법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/South_Korea_Speed_camera.jpg/1280px-South_Korea_Speed_camera.jpg"
+imageCredit: "*Youngjin, <a href=\"https://commons.wikimedia.org/wiki/File:South_Korea_Speed_camera.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Traffic_violation"
 lastUpdated: "2026-03-11"
@@ -74,6 +75,11 @@ lastUpdated: "2026-03-11"
 
 모든 주가 묵시적 동의법을 채택하고 있으며, 이에 따라 공도에서 차량을 운행함으로써 운전자는 음주운전으로 적법하게 체포될 경우 화학적 검사(호흡, 혈액, 소변)에 동의한 것으로 간주된다. 그러나 대법원의 Birchfield v. North Dakota, 579 U.S. 438 (2016) 판결은 주가 적법한 음주운전 체포에 수반하는 호흡 검사 거부를 범죄로 규정할 수는 있으나, 영장 없이 혈액 검사 거부를 범죄로 규정할 수는 없다고 판시하였는데, 이는 채혈이 수정헌법 제4조에 따른 수색에 해당하기 때문이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Alkotester_Dr%C3%A4ger_7310.jpg" alt="음주 측정기" loading="lazy" />
+<figcaption>음주 측정. 묵시적 동의법에 따라 운전자는 화학적 검사에 동의한 것으로 간주된다.<span class="credit">Benutzer:Stahlkocher, <a href="https://commons.wikimedia.org/wiki/File:Alkotester_Dr%C3%A4ger_7310.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 주요 연방 조항
 
 | 조항 | 효과 |
@@ -92,6 +98,11 @@ lastUpdated: "2026-03-11"
 ### 운전적격등록부 (Fahreignungsregister)
 
 플렌스부르크 소재 연방차량청(KBA)이 관리하는 중앙집중식 운전적격등록부(이전 명칭: 교통중앙등록부)는 통칭 "플렌스부르크 벌점제도"로 불린다. 이 제도는 교통위반에 1~3점을 부과한다: 행정위반(Ordnungswidrigkeiten)에 1점, 운전금지를 수반하는 행정위반 또는 형사범죄에 2점, 면허 취소를 수반하는 형사범죄에 3점. 4-5점에서 서면 경고, 6-7점에서 의무적 운전적성세미나 참석, 8점 이상에서 면허 취소(Entziehung der Fahrerlaubnis)가 이루어진다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/KBA_Kraftfahrt-Bundesamt_in_Flensburg.jpg/1280px-KBA_Kraftfahrt-Bundesamt_in_Flensburg.jpg" alt="플렌스부르크의 독일 연방자동차청" loading="lazy" />
+<figcaption>운전적성 등록부와 벌점을 관리하는 플렌스부르크의 연방자동차청.<span class="credit">Fleno.de, <a href="https://commons.wikimedia.org/wiki/File:KBA_Kraftfahrt-Bundesamt_in_Flensburg.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 음주운전 (Trunkenheit im Verkehr)
 

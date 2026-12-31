@@ -4,7 +4,8 @@ name: "Insurance Fraud: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Insurance Law", "Financial Crime"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Verkehrsunfall1.jpg/500px-Verkehrsunfall1.jpg"
+imageCredit: "Stefan Lampert, <a href=\"https://commons.wikimedia.org/wiki/File:Verkehrsunfall1.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Insurance_fraud"
 lastUpdated: "2026-03-11"
@@ -117,6 +118,11 @@ Under 18 U.S.C. section 1347, the prosecution must prove beyond a reasonable dou
 
 The U.S. Department of Justice, the FBI, and the Department of Health and Human Services Office of Inspector General jointly enforce federal insurance fraud laws. The annual Health Care Fraud and Abuse Control Program has recovered billions of dollars -- over $2.2 billion in fiscal year 2023 alone. State-level enforcement is conducted by state attorneys general and dedicated insurance fraud bureaus.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1280px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg" alt="FBI headquarters, J. Edgar Hoover Building" loading="lazy" />
+<figcaption>FBI headquarters in Washington, D.C.; the FBI enforces federal insurance and health care fraud laws together with the Justice Department and HHS-OIG.<span class="credit">ajay_suresh, <a href="https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -208,6 +214,11 @@ Where insurance fraud proceedings involve asset seizure, confiscation, or forfei
 - **OLAF (European Anti-Fraud Office):** Investigates fraud, corruption, and serious misconduct within EU institutions and coordinates with national authorities on fraud affecting the EU budget.
 - **EPPO (European Public Prosecutor's Office):** Established by Regulation (EU) 2017/1939, the EPPO has the authority to investigate and prosecute crimes against the EU's financial interests, including fraud, in participating Member States.
 - **EIOPA (European Insurance and Occupational Pensions Authority):** While primarily a regulatory rather than criminal enforcement body, EIOPA coordinates supervisory activities across Member States and can issue warnings, recommendations, and guidelines related to insurance sector integrity.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg" alt="Europol headquarters in The Hague" loading="lazy" />
+<figcaption>Europol headquarters in The Hague, the EU agency for law enforcement cooperation against serious and organized crime, including fraud.<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_931.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Landmark ECHR Jurisprudence Relevant to Fraud Prosecution
 

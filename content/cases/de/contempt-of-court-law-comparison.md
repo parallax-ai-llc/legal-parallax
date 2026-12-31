@@ -4,7 +4,8 @@ name: "Missachtung des Gerichts: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafrecht", "Gerichtsverfahren", "Justizielle Autorität"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg/1280px-Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg"
+imageCredit: "Joe Gratz, <a href=\"https://commons.wikimedia.org/wiki/File:Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Contempt_of_court"
 lastUpdated: "2026-03-11"
@@ -57,6 +58,11 @@ Südkorea behandelt die Missachtung des Gerichts durch zwei wichtige Rechtsinstr
 
 **Entscheidung des Obersten Gerichtshofs 2007JeongMo3:** Der Oberste Gerichtshof klärte den Umfang der Polizeibefugnis des vorsitzenden Richters im Gerichtssaal nach Artikel 61 und stellte fest, dass diese Befugnis ein inhärentes Attribut der richterlichen Autorität ist, das für die faire und ordnungsgemäße Durchführung der Verfahren wesentlich ist, jedoch innerhalb gesetzlicher Grenzen ausgeübt werden muss.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Gebäude des Obersten Gerichtshofs Koreas in Seoul" loading="lazy" />
+<figcaption>In der Entscheidung 2007JeongMo3 sah der Oberste Gerichtshof Koreas die Sitzungspolizei des Vorsitzenden als der Rechtsprechung innewohnende, aber zurückhaltend auszuübende Befugnis an.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Verfassungsgerichtsentscheidung zu Artikel 61 (2014):** Das Verfassungsgericht überprüfte die Verfassungsmäßigkeit der summarischen Haftbefugnis und stellte fest, dass die Haft ohne formelle strafrechtliche Verfahren zwar Bedenken hinsichtlich der Unschuldsvermutung aufwirft, die Bestimmung jedoch verfassungsrechtlich durch die zwingende Notwendigkeit der Aufrechterhaltung der Gerichtssaalordnung gerechtfertigt ist, sofern angemessene verfahrensrechtliche Schutzmaßnahmen -- einschließlich des Rechts auf sofortige Berufung -- gewahrt werden.
 
 ## Vereinigte Staaten
@@ -89,6 +95,11 @@ Zivile Missachtungsbußen können kompensatorisch (an die geschädigte Partei zu
 
 **International Union, United Mine Workers v. Bagwell, 512 U.S. 821 (1994):** Ein Virginia-Gericht verhängte über 64 Millionen USD an angeblich coerzitiven Geldbußen gegen die United Mine Workers Gewerkschaft wegen Verstoßes gegen eine einstweilige Verfügung während eines Streiks. Der Supreme Court entschied, dass diese nicht-kompensatorischen Geldbußen strafrechtlicher Natur waren und strafrechtliche Verfahrensschutzmaßnahmen einschließlich eines Geschworenenverfahrens erforderten. Der Fall etablierte, dass die Verhängung großer, nicht-kompensatorischer Missachtungsbußen für Verstöße gegen komplexe einstweilige Verfügungen im Allgemeinen Strafverfahren erfordert.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Gebäude des US Supreme Court in der Abenddämmerung" loading="lazy" />
+<figcaption>In United Mine Workers v. Bagwell (1994) entschied der US Supreme Court, dass nominell als Beugemittel verhängte Geldstrafen von 64 Mio. Dollar strafrechtlicher Natur waren und ein Geschworenenverfahren erforderten.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Bloom v. Illinois, 391 U.S. 194 (1968):** Der Supreme Court entschied, dass strafrechtliche Missachtung in jeder grundlegenden Hinsicht ein Verbrechen ist und dass schwerwiegende Missachtungsanklagen (solche, die eine potenzielle Haft von mehr als sechs Monaten tragen) nach dem Sechsten Verfassungszusatz Anspruch auf ein Geschworenenverfahren haben.
 
 **Cooke v. United States, 267 U.S. 517 (1925):** Das Gericht entschied, dass summarische Adjudikation für indirekte Missachtungen -- solche, die außerhalb der unmittelbaren Anwesenheit des Gerichts auftreten -- ungeeignet ist. Ein Anwalt und sein Klient waren wegen Vorlegung eines Briefes, der die Unparteilichkeit des Richters in Frage stellte, inhaftiert worden. Das Gericht verwies zurück und etablierte, dass indirekte Missachtungen Mitteilung, eine Anhörung und vollständige strafrechtliche Verfahrensschutzmaßnahmen erfordern.
@@ -102,6 +113,11 @@ Zivile Missachtungsbußen können kompensatorisch (an die geschädigte Partei zu
 ### Rechtsrahmen
 
 Deutschland erkennt keine einheitliche Doktrin der "Missachtung des Gerichts" vergleichbar mit der angloamerikanischen Tradition an. Stattdessen behandelt das deutsche Recht Gerichtssaalmisskonduktion und Nichteinhaltung von Gerichtsbeschlüssen durch mehrere unterschiedliche gesetzliche Mechanismen, jeder mit seinen eigenen Verfahrensregeln und seiner Strafstruktur.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Berlin_Landgericht_courtroom.jpg/1280px-Berlin_Landgericht_courtroom.jpg" alt="Historischer Sitzungssaal des Landgerichts Berlin" loading="lazy" />
+<figcaption>Statt einer allgemeinen Contempt-Befugnis wahren deutsche Vorsitzende die Ordnung mit gesetzlichen Mitteln wie Ordnungsgeld und Ordnungshaft nach § 178 GVG.<span class="credit">PetrusSilesius, <a href="https://commons.wikimedia.org/wiki/File:Berlin_Landgericht_courtroom.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **GVG § 178 (Ungebühr):** § 178 des Gerichtsverfassungsgesetzes bietet den primären Mechanismus zur Aufrechterhaltung der Gerichtssaalordnung. Gegen Parteien, Beschuldigte, Zeugen, Sachverständige oder unbeteiligte Personen, die sich während einer Gerichtssitzung unangemessen verhalten ("Ungebühr"), kann das Gericht ein Ordnungsgeld bis zu 1.000 EUR oder Ordnungshaft bis zu einer Woche mit sofortiger Vollstreckung verhängen. Wenn ein Ordnungsgeld verhängt wird, muss das Gericht gleichzeitig festlegen, in welchem Umfang Haft an die Stelle treten kann, falls das Ordnungsgeld nicht beigetrieben werden kann. Die Entscheidung wird vom vorsitzenden Richter allein für unbeteiligte Personen und vom gesamten Gericht für Parteien und andere Beteiligte getroffen. Vor Verhängung von Sanktionen muss die betroffene Person angehört und ihr Gelegenheit zur Erklärung und Entschuldigung gegeben werden.
 
@@ -154,6 +170,11 @@ Die Europäische Menschenrechtskonvention schafft selbst keine Missachtungsdelik
 ### Wegweisende Fälle
 
 **Sunday Times gegen Vereinigtes Königreich (Nr. 1), Beschwerde-Nr. 6538/74 (1979):** Die Sunday Times veröffentlichte Artikel über Vergleichsverhandlungen in der Thalidomid-Katastrophe und wurde nach englischem Missachtungsrecht für die "Vorverurteilung" anhängiger Rechtsstreitigkeiten unter einstweilige Verfügung gestellt. Der Europäische Gerichtshof für Menschenrechte entschied, dass die einstweilige Verfügung zwar "gesetzlich vorgesehen" war und das legitime Ziel der Aufrechterhaltung der richterlichen Autorität verfolgte, sie aber "in einer demokratischen Gesellschaft nicht notwendig" war, weil die Öffentlichkeit ein vitales Interesse daran hatte, Informationen zu einer Angelegenheit von unbestrittenem öffentlichem Interesse zu erhalten. Das Urteil etablierte, dass Missachtungsgesetze, die die Pressberichterstattung einschränken, streng gerechtfertigt und eng zugeschnitten sein müssen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>In Sunday Times v. United Kingdom (1979) stellte der Straßburger Gerichtshof fest, dass eine auf englisches Contempt-Recht gestützte Unterlassungsverfügung gegen Berichte über den Thalidomid-Prozess Artikel 10 verletzte.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Kyprianou gegen Zypern, Beschwerde-Nr. 73797/01 (Große Kammer, 2005):** Ein zyprischer Anwalt wurde zu fünf Tagen Haft wegen Missachtung verurteilt, nachdem er bei einer Kreuzverhörung Aussagen gemacht hatte, die das Gericht als respektlos betrachtete. Die Große Kammer stellte Verletzungen sowohl des Artikels 10 (Meinungsfreiheit) als auch des Artikels 6 (faires Verfahren) fest. Das Gericht entschied, dass dieselben Richter, die sich von den Bemerkungen des Anwalts persönlich beleidigt fühlten, nicht unparteiisch über die Missachtungsanklage entscheiden konnten und dass die Inhaftierung eine unverhältnismäßige Sanktion war, die einen "Abschreckungseffekt nicht nur auf den betroffenen Anwalt, sondern auf den Anwaltsberuf als Ganzes" haben würde.
 

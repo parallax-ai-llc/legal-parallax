@@ -4,7 +4,8 @@ name: "消费税：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "税法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Tax_stamps_on_smuggled_cigarettes.jpg/1280px-Tax_stamps_on_smuggled_cigarettes.jpg"
+imageCredit: "H.M. Revenue &amp; Customs, <a href=\"https://commons.wikimedia.org/wiki/File:Tax_stamps_on_smuggled_cigarettes.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Excise"
 lastUpdated: "2026-03-16"
@@ -51,6 +52,11 @@ lastUpdated: "2026-03-16"
 ### 酒精税
 
 《酒税法》对制造商或进口商的出厂价征收从价税率：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Soju.jpg/1280px-Soju.jpg" alt="韩国消费最多、也是酒税主要税基的烧酒。" loading="lazy" />
+<figcaption>韩国消费最多、也是酒税主要税基的烧酒。<span class="credit">Graham Hills, <a href="https://commons.wikimedia.org/wiki/File:Soju.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 | 酒类 | 税率 |
 |--------------|----------|
@@ -123,6 +129,11 @@ lastUpdated: "2026-03-16"
 ### 里程碑案例
 
 **National Federation of Independent Business v. Sebelius, 567 U.S. 519 (2012)：** 最高法院将《平价医疗法案》个人强制令维持为税权的有效行使，将共同责任付款定性为消费税，同时拒绝了商业条款的权力基础。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="位于华盛顿特区的美国联邦最高法院。" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦最高法院。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Department of Revenue of Montana v. Kurth Ranch, 511 U.S. 767 (1994)：** 法院裁定蒙大拿州的"危险药物税"——本质上是在刑事追诉后对非法药物征收的消费税——违反了双重危险条款。
 
@@ -198,6 +209,11 @@ lastUpdated: "2026-03-16"
 
 欧盟通过数个关键指令实现了消费税的重大统一：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="位于布鲁塞尔的欧盟委员会总部贝尔莱蒙大厦。" loading="lazy" />
+<figcaption>位于布鲁塞尔的欧盟委员会总部贝尔莱蒙大厦。<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **理事会指令(EU) 2020/262（一般安排）：** 建立了酒精、烟草和能源产品消费税的共同框架，包括使用消费税流转与控制系统（EMCS）在成员国之间运输期间的暂缓纳税制度。
 
 **理事会指令2011/64/EU（烟草制品）：** 设定了烟草税的最低税率和结构要求。最低消费税收入须至少为每1000支卷烟90欧元，总税额（消费税+增值税）须至少占加权平均零售价的60%。
@@ -213,6 +229,11 @@ lastUpdated: "2026-03-16"
 ### 欧洲人权法院消费税判例
 
 **Ferrazzini诉意大利案（申请号44759/98，2001年）：** 大审判庭裁定，包括消费税事项在内的税务争议不涉及《欧洲人权公约》第6条下的"公民权利和义务"，这意味着第6条的公正审判保障不适用于实质性税务评估争议（但适用于构成"刑事指控"的处罚）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权大楼。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Bulves AD诉保加利亚案（申请号3991/03，2009年）：** 虽然该案聚焦于增值税而非消费税，但确立了因供应商未遵守税务义务而拒绝纳税人进项税抵扣的行为违反《第一议定书》第1条。该原则已被类推适用于消费税退税情形。
 

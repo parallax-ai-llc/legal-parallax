@@ -4,7 +4,8 @@ name: "水污染：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["环境法", "公共卫生", "水资源管理"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Blue_Plains_Advanced_Wastewater_Treatment_Plant_aerial_view%2C_2025.jpg/1280px-Blue_Plains_Advanced_Wastewater_Treatment_Plant_aerial_view%2C_2025.jpg"
+imageCredit: "Sdkb, <a href=\"https://commons.wikimedia.org/wiki/File:Blue_Plains_Advanced_Wastewater_Treatment_Plant_aerial_view,_2025.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Water_pollution"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ lastUpdated: "2026-03-11"
 
 四大江修复工程（4대강 살리기 사업）于2012年完成，建造了16座堰并进行了大规模疏浚，耗资约22万亿韩元。该项目极具争议，因其破坏水生生态系统并导致藻华而受到批评。自2017年以来，作为重新评估工作的一部分，多座堰已被开放或拆除。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/%EB%8B%AC%EC%84%B1%EB%B3%B4.jpg/1280px-%EB%8B%AC%EC%84%B1%EB%B3%B4.jpg" alt="洛东江达城洑" loading="lazy" />
+<figcaption>洛东江达城洑，2012年完工的四大江整治工程所建拦河坝之一。<span class="credit">Sanggok0225, <a href="https://commons.wikimedia.org/wiki/File:%EB%8B%AC%EC%84%B1%EB%B3%B4.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 法律框架
@@ -70,6 +76,11 @@ NPDES许可计划禁止在没有许可证的情况下从"点源"向"通航水域
 ### Sackett v. EPA, 598 U.S. 651 (2023)
 
 最高法院大幅缩小了CWA的管辖范围，认为"美国水域"仅包括与传统通航水域具有"连续地表连接"的湿地，使得"水域和湿地之间没有明确界限"。该判决拒绝了EPA此前使用的"重大联系"测试，并大幅减少了联邦对孤立湿地和间歇性水道的监管权。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="美国最高法院大楼" loading="lazy" />
+<figcaption>在Sackett诉EPA案(2023年)中缩小《清洁水法》对湿地管辖范围的美国最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 非点源污染
 
@@ -139,11 +150,21 @@ UWWTD要求收集和处理城市废水：
 
 修订后的UWWTD于2024年通过，扩展了处理要求，引入了处理厂的能源中和目标，并为药品和化妆品微污染物建立了延伸生产者责任。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Daugavgr%C4%ABva_wastewater_treatment_plant%2C_2022.jpg/1280px-Daugavgr%C4%ABva_wastewater_treatment_plant%2C_2022.jpg" alt="里加道加夫格里瓦污水处理厂" loading="lazy" />
+<figcaption>拉脱维亚里加的道加夫格里瓦污水处理厂。《城市污水处理指令》要求欧盟城市收集并处理城市污水。<span class="credit">Mosbatho, <a href="https://commons.wikimedia.org/wiki/File:Daugavgr%C4%ABva_wastewater_treatment_plant,_2022.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### ECHR环境权利
 
 **Budayeva and Others v. Russia (Application No. 15339/02, 2008)：** 法院认定违反第2条（生命权）和第13条，涉及国家未能保护居民免受污染水源的泥石流，确立了预防环境灾难的积极义务。
 
 **Tatar v. Romania (Application No. 67021/01, 2009)：** 关于Baia Mare氰化物泄漏（2000），法院因国家未能监管导致严重水污染的采矿活动而认定违反第8条（私生活）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡欧洲人权法院大楼" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院，曾从第8条私生活权中引申出环境保护义务。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

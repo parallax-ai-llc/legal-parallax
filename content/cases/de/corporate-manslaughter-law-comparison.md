@@ -4,7 +4,8 @@ name: "Fahrlässige Tötung durch Unternehmen: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafrecht", "Gesellschaftsrecht", "Arbeitsschutz"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Hwaseong_Battery_Factory_Fire_building_%2801%29.jpg/1280px-Hwaseong_Battery_Factory_Fire_building_%2801%29.jpg"
+imageCredit: "GTV경기도청방송국, <a href=\"https://commons.wikimedia.org/wiki/File:Hwaseong_Battery_Factory_Fire_building_(01).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporate_manslaughter"
 lastUpdated: "2026-03-11"
@@ -176,6 +177,11 @@ Deutschlands Arbeitsschutzregime funktioniert hauptsächlich durch das Arbeitssc
 
 **ICE-Unglück von Eschede (1998):** Am 3. Juni 1998 entgleiste ein ICE-Hochgeschwindigkeitszug bei Eschede und tötete 101 Menschen in Deutschlands schlimmster Eisenbahnkatastrophe. Der Unfall wurde durch einen gebrochenen Radreifen verursacht. Drei Ingenieure der Deutschen Bahn wurden wegen fahrlässiger Tötung (§ 222 StGB) und fahrlässiger Körperverletzung angeklagt, wurden jedoch 2003 freigesprochen, nachdem das Gericht unzureichende Beweise für individuelle Fahrlässigkeit fand. Die Deutsche Bahn als Unternehmen konnte nicht strafrechtlich belangt werden. Der Fall unterstrich die Grenzen des deutschen Ansatzes, nur individuelle Haftung bei Industriekatastrophen vorzusehen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Gedenkst%C3%A4tte_Eschede_B%C3%A4ume_ICE.jpg" alt="Gedenkstätte für das ICE-Unglück von Eschede" loading="lazy" />
+<figcaption>Die Gedenkstätte Eschede erinnert an die ICE-Entgleisung von 1998 mit 101 Toten; da die Deutsche Bahn als Unternehmen nicht angeklagt werden konnte, standen nur einzelne Ingenieure vor Gericht, die 2003 freigesprochen wurden.<span class="credit">Axel Hindemith, <a href="https://commons.wikimedia.org/wiki/File:Gedenkst%C3%A4tte_Eschede_B%C3%A4ume_ICE.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **ThyssenKrupp-Stahlwerksbrand (2010):** Eine Explosion und ein Brand in einem ThyssenKrupp-Stahlwerk in Turin, Italien (die italienische Tochtergesellschaft eines deutschen Konzerns), tötete sieben Arbeiter. Während der Fall nach italienischem Recht verfolgt wurde (das die Unternehmensstrafbarkeit kennt), löste er in Deutschland eine erneute Debatte über die Angemessenheit des rein verwaltungsrechtlichen Ansatzes bei unternehmerischem Fehlverhalten mit Todesfolge aus.
 
 **Loveparade-Massenunglück (2010):** Einundzwanzig Menschen starben bei einem Gedränge auf dem Loveparade-Musikfestival in Duisburg. Strafverfahren gegen Veranstalter und Stadtbeamte wegen fahrlässiger Tötung nach § 222 StGB wurden eingeleitet, 2020 jedoch wegen Verjährung und unzureichender Beweise für individuelle Schuld eingestellt -- was erneut die strukturellen Herausforderungen bei der Verfolgung organisatorischer Versagen allein durch individuelle Strafverfolgung verdeutlichte.
@@ -197,6 +203,11 @@ Der Gerichtshof hat drei Kategorien positiver Verpflichtungen nach Artikel 2 for
 ### Wegweisende EGMR-Fälle
 
 **Oneryildiz gegen Türkei (Große Kammer, 2004):** Dieser wegweisende Fall entstand aus einer Methanexplosion auf einer kommunalen Müllkippe in Istanbul, bei der 39 Menschen aus einer angrenzenden nicht genehmigten Siedlung starben. Die Große Kammer entschied, dass die Türkei Artikel 2 in seiner materiellen und verfahrensrechtlichen Dimension verletzt hatte. Materiell hatten die Behörden vom Risiko einer Methanexplosion gewusst (ein Expertenbericht von 1993 hatte vor der Gefahr gewarnt), aber keine praktischen Maßnahmen zum Schutz der Anwohner ergriffen. Verfahrensrechtlich hatten die Strafverfahren gegen die verantwortlichen Beamten zu unzureichenden Strafen geführt (eine Mindestbuße, später amnestiert). Der Gerichtshof stellte fest, dass bei gefährlichen industriellen Tätigkeiten Artikel 2 von den Staaten verlangt, einen Rahmen aus Gesetzen, Verwaltungsmaßnahmen und Durchsetzungsmechanismen zu schaffen, der das Recht auf Leben wirksam schützt. Dies war die erste erfolgreiche Klage nach Artikel 2 im Kontext industrieller Gefahren.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>In Oneryildiz v. Turkey (2004) stellte die Große Kammer in Straßburg einen Verstoß gegen Art. 2 fest, weil die Türkei auf die bekannte Gefahr einer Methanexplosion in einer Mülldeponie nicht reagiert hatte.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Budayeva und andere gegen Russland (2008):** Der Gerichtshof stellte Verletzungen von Artikel 2 fest, nachdem Schlammlawinen acht Menschen in der Stadt Tyrnauz getötet hatten. Die russischen Behörden waren sich des Risikos bewusst, hatten jedoch versäumt, die Schutzinfrastruktur zu erhalten oder einen Evakuierungsplan umzusetzen. Der Fall erweiterte die Oneryildiz-Grundsätze auf durch staatliches Nichthandeln verschärfte Naturgefahren.
 
@@ -228,6 +239,11 @@ Obwohl sie sich nicht speziell auf fahrlässige Tötung durch Unternehmen bezieh
 ### EU-Strategierahmen für Gesundheit und Sicherheit am Arbeitsplatz 2021-2027
 
 Der Strategierahmen der Europäischen Kommission für Gesundheit und Sicherheit am Arbeitsplatz 2021-2027 betont einen „Vision Zero"-Ansatz gegenüber arbeitsbedingten Todesfällen und fordert eine verbesserte Durchsetzung bestehender Richtlinien, aktualisierte Grenzwerte für die berufliche Exposition und eine verbesserte Vorbereitung auf künftige Gesundheitskrisen. Obwohl der Rahmen keine neuen strafrechtlichen Haftungsmechanismen einführt, signalisiert er die fortgesetzte Priorisierung des Arbeitsschutzes als politisches Ziel der EU.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Berlaymont-Gebäude, Sitz der Europäischen Kommission in Brüssel" loading="lazy" />
+<figcaption>Der Strategische Rahmen der Europäischen Kommission für Gesundheit und Sicherheit am Arbeitsplatz 2021-2027 verfolgt bei arbeitsbedingten Todesfällen einen Vision-Zero-Ansatz.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

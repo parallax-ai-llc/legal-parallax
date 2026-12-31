@@ -4,7 +4,8 @@ name: "Prenuptial Agreements: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Family Law", "Contract Law", "Property Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Weddingring.JPG/1280px-Weddingring.JPG"
+imageCredit: "CLW at English Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Weddingring.JPG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prenuptial_agreement"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ Prenuptial agreements remain extremely uncommon in South Korea. Cultural factors
 ### Judicial Treatment
 
 There is limited Korean case law on prenuptial agreements due to their rarity. The Supreme Court has addressed the broader principle that the property division right under Article 839-2 is an independent right arising from the marriage relationship that cannot be waived by prior agreement (대법원 2000므837, 2002). This significantly limits the utility of prenuptial agreements for wealthy individuals seeking to protect assets.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho-dong, Seoul." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-dong, Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## United States
 
@@ -143,6 +149,11 @@ The notarization requirement (Beurkundungspflicht) serves multiple protective fu
 ### Kernbereich (Core Area) Doctrine
 
 The BGH developed the Kernbereich doctrine through a series of decisions beginning with BGH XII ZR 265/99 (March 11, 2004). The doctrine establishes:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="The Federal Court of Justice in Karlsruhe, which set out the Kernbereich doctrine for marital agreements in 2004." loading="lazy" />
+<figcaption>The Federal Court of Justice in Karlsruhe, which set out the Kernbereich doctrine for marital agreements in 2004.<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 **Three-Tier Hierarchy of Protection:**
 

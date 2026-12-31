@@ -4,7 +4,8 @@ name: "Autonome Fahrzeuge: Rechtsvergleichende Analyse"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Strafrecht", "Rechtsvergleichung"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Waymo_self-driving_car_front_view.gk.jpg/1280px-Waymo_self-driving_car_front_view.gk.jpg"
+imageCredit: "Grendelkhan, <a href=\"https://commons.wikimedia.org/wiki/File:Waymo_self-driving_car_front_view.gk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Autonomous_vehicle"
 lastUpdated: "2026-03-11"
@@ -19,6 +20,11 @@ Die Regulierung autonomer Fahrzeuge (AV) stellt einen der sich am schnellsten en
 ### Rechtlicher Rahmen
 
 Südkoreas Regulierung autonomer Fahrzeuge stützt sich auf mehrere miteinander verflochtene Gesetze. Das Hauptgesetz ist das Gesetz zur Förderung und Unterstützung der Kommerzialisierung autonomer Fahrzeuge (자율주행자동차 상용화 촉진 및 지원에 관한 법률), 2020 erlassen und seither geändert. Es wird ergänzt durch das Kraftfahrzeugverwaltungsgesetz (자동차관리법), das Straßenverkehrsgesetz (도로교통법) und das Gesetz zur Garantie der Entschädigung bei Kraftfahrzeugunfällen (자동차손해배상 보장법).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/42dot_autonomous-DRT_Shuttle_%286%29.jpg/1280px-42dot_autonomous-DRT_Shuttle_%286%29.jpg" alt="Ein autonomer Rufbus-Shuttle von 42dot in Seoul." loading="lazy" />
+<figcaption>Ein autonomer Rufbus-Shuttle von 42dot in Seoul.<span class="credit">Damian B Oh, <a href="https://commons.wikimedia.org/wiki/File:42dot_autonomous-DRT_Shuttle_(6).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Wichtige regulatorische Bestimmungen umfassen:
 
@@ -139,6 +145,11 @@ Wichtige StVG-Bestimmungen für autonomes Fahren:
 
 **Bundesverfassungsgericht, Datenschutz beim automatisierten Fahren (2023):** Das Bundesverfassungsgericht befasste sich mit der Vereinbarkeit der pflichtigen AV-Datenaufzeichnung nach § 1g StVG mit dem Recht auf informationelle Selbstbestimmung. Das Gericht bestätigte die Bestimmung und stellte fest, dass die sechsmonatige Datenspeicherungspflicht angesichts des berechtigten Interesses an der Unfalluntersuchung verhältnismäßig sei.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Das Reichstagsgebäude in Berlin, Sitz des Deutschen Bundestages." loading="lazy" />
+<figcaption>Das Reichstagsgebäude in Berlin, Sitz des Deutschen Bundestages.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Landgericht München, Tesla Autopilot Falschdarstellung (2020):** Das Landgericht München I befasste sich mit Vorwürfen, dass Teslas Vermarktung seines "Autopilot"-Systems irreführend sei, da sie ein höheres Maß an Automatisierung suggeriere, als das System tatsächlich biete. Das Gericht befand Aspekte von Teslas Werbung nach deutschem Wettbewerbsrecht (UWG) als möglicherweise irreführend.
 
 **Nationale Strategie für autonomes Fahren (Dezember 2024):** Deutschland verabschiedete eine umfassende nationale Strategie mit den Zielen, ab 2026 regelmäßigen autonomen Betrieb im öffentlichen Raum aufzunehmen, bis 2028 das größte zusammenhängende Betriebsgebiet der Welt zu schaffen und bis 2030 die vollständige Integration in ein vernetztes Mobilitätssystem zu erreichen.
@@ -182,6 +193,11 @@ Die Europäische Kommission schlug die KI-Haftungsrichtlinie (COM/2022/496) vor,
 ### Wichtige Rechtsprechung
 
 **EuGH, Rechtssache C-100/21, Mercedes-Benz Group AG (2023):** Der Gerichtshof der Europäischen Union befasste sich mit der Auslegung der Typgenehmigungsanforderungen für Fahrzeuge mit automatisierten Fahrfunktionen und klärte das Verhältnis zwischen EU-Fahrzeugsicherheitsverordnungen und nationalen Haftungsregeln.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Palais_des_nations.jpg/1280px-Palais_des_nations.jpg" alt="Der Palais des Nations in Genf, Tagungsort des UNECE-Forums WP.29 und der Verhandlungen zum VN-Waffenübereinkommen (CCW)." loading="lazy" />
+<figcaption>Der Palais des Nations in Genf, Tagungsort des UNECE-Forums WP.29 und der Verhandlungen zum VN-Waffenübereinkommen (CCW).<span class="credit">Yann Forget, <a href="https://commons.wikimedia.org/wiki/File:Palais_des_nations.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Vorgeschlagene KI-Haftungsrichtlinie (COM/2022/496):** Obwohl noch nicht angenommen, würde diese vorgeschlagene Richtlinie eine Kausalitätsvermutung für KI-bezogene Schäden einführen, was die Beweislast für Opfer von AV-Unfällen erleichtern würde. Kläger müssten lediglich nachweisen, dass die Nichteinhaltung einer Sorgfaltspflicht durch das KI-System "vernünftigerweise wahrscheinlich" den Schaden verursacht hat.
 

@@ -4,7 +4,8 @@ name: "석유 및 가스 규제: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["에너지법", "천연자원", "환경 규제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Oil_platform_Norway.jpg"
+imageCredit: "Bluemoose at English Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Oil_platform_Norway.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Petroleum_industry"
 lastUpdated: "2026-03-11"
@@ -62,6 +63,11 @@ lastUpdated: "2026-03-11"
 
 **주 규제:** 주 및 사유지(미국 석유 생산의 약 76%를 차지)에서는 주 기관이 주요 규제 권한을 행사한다. 1891년에 설립된 가장 오래된 주 석유 및 가스 규제 기관인 텍사스 철도위원회(Texas Railroad Commission)는 미국 전체 원유의 약 43%를 생산하는 텍사스의 정공 간격, 생산 허가 및 폐공 요건을 규제한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Holstein_at_Dusk.jpg/1280px-Holstein_at_Dusk.jpg" alt="해 질 녘의 홀스타인 해상 석유 플랫폼" loading="lazy" />
+<figcaption>멕시코만의 홀스타인 플랫폼. 외대륙붕 해상 광구 임대는 외대륙붕토지법(OCSLA)이 규율한다.<span class="credit">GuavaTrain, <a href="https://commons.wikimedia.org/wiki/File:Holstein_at_Dusk.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 환경 규제
 
 **국가환경정책법(NEPA):** 연방 석유 및 가스 임대 판매를 포함한 주요 연방 조치에 대한 환경영향평가서를 요구한다. 바이든 행정부의 CEQ NEPA 2단계 규정(2024)은 환경 심사에서 온실가스 배출 및 기후변화 영향의 고려를 요구하였으나, 이 규정은 지속적인 법적 이의제기에 직면해 있다.
@@ -69,6 +75,11 @@ lastUpdated: "2026-03-11"
 **대기정화법 -- 메탄 규제:** EPA는 2023년 12월 석유 및 가스 부문에 대한 포괄적 메탄 배출 기준을 확정하여, 유정, 파이프라인 및 처리 시설에서의 메탄 배출에 대한 모니터링, 누출 탐지 및 수리를 요구하였다. IRA의 폐기물 배출 부과금(26 U.S.C. Section 136)은 온실가스 보고 프로그램에 따라 보고하는 시설에서 규정된 임계값을 초과하는 메탄 배출에 대해 메트릭톤당 $900의 수수료를 부과하며, 2026년까지 메트릭톤당 $1,500으로 인상된다.
 
 **청정수법 -- 수압파쇄:** 2005년 에너지정책법(이른바 "Halliburton 허점")은 안전음용수법의 지하 주입 통제 프로그램에서 수압파쇄 유체를 면제하였다. 수압파쇄 관련 수질 오염은 청정수법의 배출 허가 체계와 주 지하수 보호법에 의해 계속 규제된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg/1280px-Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg" alt="불타는 딥워터 호라이즌 시추선에 물을 뿌리는 소방선" loading="lazy" />
+<figcaption>2010년 4월 멕시코만에서 화재가 난 딥워터 호라이즌 시추선과 진화 중인 소방선.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 인플레이션감축법 -- 석유 및 가스 조항
 
@@ -97,6 +108,11 @@ IRA는 청정에너지 투자와 함께 중요한 석유 및 가스 조항을 �
 **가스저장법(Gasspeichergesetz, 2022년 4월):** EnWG를 개정하여 최소 가스 저장 수준을 의무화하였다: 매년 10월 1일까지 80%, 11월 1일까지 90%, 2월 1일까지 40%. 이 법은 또한 연방네트워크청에 핵심 가스 인프라의 운영 통제 권한을 부여하였다.
 
 **Nord Stream 이후:** 2022년 9월 Nord Stream 1 및 2 파이프라인의 파괴는 러시아 가스 수입을 위한 물리적 인프라를 제거하였다. 독일의 가스 수입 포트폴리오는 노르웨이 파이프라인 가스, 네덜란드 파이프라인 가스, 그리고 미국, 카타르 등으로부터의 LNG로 급속히 다변화되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Nord_Stream_pipe_in_Kotka.jpg/1280px-Nord_Stream_pipe_in_Kotka.jpg" alt="핀란드 코트카에 쌓인 노르트스트림 파이프" loading="lazy" />
+<figcaption>핀란드 코트카에 보관된 노르트스트림 파이프. 이 가스관은 2022년 9월 파괴되었다.<span class="credit">Vuo, <a href="https://commons.wikimedia.org/wiki/File:Nord_Stream_pipe_in_Kotka.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 상류 활동
 
@@ -134,6 +150,11 @@ IRA는 청정에너지 투자와 함께 중요한 석유 및 가스 조항을 �
 - 유럽위원회가 글로벌 메탄 모니터링 도구를 수립할 예정이다
 - 기준 미준수 수입품은 제재 또는 배제에 직면할 수 있다
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/North_Dakota_Flaring_of_Gas.JPG/1280px-North_Dakota_Flaring_of_Gas.JPG" alt="유정에서 천연가스를 태우는 플레어링" loading="lazy" />
+<figcaption>미국 노스다코타 유정의 가스 플레어링. EU 메탄 규정은 일상적인 배출(venting)과 플레어링을 제한한다.<span class="credit">Joshua Doubek, <a href="https://commons.wikimedia.org/wiki/File:North_Dakota_Flaring_of_Gas.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 에너지헌장조약 탈퇴
 
 에너지헌장조약(ECT, 1994)은 투자자-국가 분쟁 해결(ISDS) 메커니즘을 포함하여 에너지 부문 투자자에게 투자 보호를 제공하였다. 이탈리아(2016)를 시작으로, 프랑스, 독일, 스페인, 네덜란드 등이 2022-2023년에 잇따라 ECT에서 탈퇴하였으며, 화석연료 투자에 대한 보호가 기후 정책 및 유럽 그린딜과 양립할 수 없다고 주장하였다. 탈퇴는 ECT의 20년 "일몰 조항" 기간 이후 효력을 발생한다.
@@ -163,6 +184,11 @@ KlimaSeniorinnen v. Switzerland 판결(2024)은 ECHR 제8조에 따른 기후변
 ### 전략 비축
 
 한국, 미국 및 독일을 포함한 IEA 회원국은 순석유 수입 환산 90일분의 전략 비축을 유지할 의무가 있다. 에너지 위기에 대응하여 2022년에 실시된 IEA의 1억 8,000만 배럴 공동 방출은 비축 체계가 집단 보험 메커니즘으로서 기능함을 입증하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/62/Strategic_Petroleum_Reserves%2C_United_States.jpg" alt="미국 전략비축유 저장 시설 지도" loading="lazy" />
+<figcaption>멕시코만 연안에 있는 미국 전략비축유 저장 시설 지도.<span class="credit">United States Department of Energy, <a href="https://commons.wikimedia.org/wiki/File:Strategic_Petroleum_Reserves,_United_States.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 연표
 

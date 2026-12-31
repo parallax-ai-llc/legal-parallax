@@ -4,7 +4,8 @@ name: "أنظمة الثبات الوظيفي الأكاديمي: مقارنة �
 date: "2026-03-16"
 nationality: "عالمي"
 occupation: ["تحليل قانوني", "قانون مقارن", "قانون التعليم العالي"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Old_building_of_Heidelberg_University.JPG/1280px-Old_building_of_Heidelberg_University.JPG"
+imageCredit: "Avi1111 dr. avishai teicher, <a href=\"https://commons.wikimedia.org/wiki/File:Old_building_of_Heidelberg_University.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Academic_tenure"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-16"
 يعكس نظام الثبات الوظيفي الأكاديمي الكوري التقليد التعليمي الهرمي للبلاد والدور المركزي للدولة في حوكمة التعليم العالي:
 
 **قانون التعليم العالي (고등교육법):** تُنشئ المواد 14-17 فئات أعضاء هيئة التدريس الجامعية: أستاذ (교수)، أستاذ مشارك (부교수)، أستاذ مساعد (조교수)، ومحاضر (강사). يُفوّض القانون تفاصيل التعيين وأنظمة الثبات الوظيفي إلى المرسوم الرئاسي واللوائح المؤسسية.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Seoul_National_University_Main_Gate_at_Night.jpg" alt="البوابة الرئيسية لجامعة سيول الوطنية." loading="lazy" />
+<figcaption>البوابة الرئيسية لجامعة سيول الوطنية.<span class="credit">Lawlite, <a href="https://commons.wikimedia.org/wiki/File:Seoul_National_University_Main_Gate_at_Night.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **قانون المسؤولين التربويين (교육공무원법):** بالنسبة لأساتذة الجامعات الوطنية والعامة، يُنشئ هذا القانون وضع الموظف المدني مع ثبات وظيفي مضمون حتى سن التقاعد (حالياً 65 سنة). تنص المادة 47 على أن سن التقاعد للأساتذة هو 65، مما يُنشئ فترة ثبات وظيفي فعلية من التعيين حتى التقاعد الإلزامي.
 
@@ -72,6 +78,11 @@ lastUpdated: "2026-03-16"
 ### الإطار القانوني
 
 الثبات الوظيفي الأكاديمي الأمريكي هو بشكل أساسي ترتيب تعاقدي ومؤسسي بدلاً من حق قانوني، يستند إلى الإطار المعياري لـ AAUP ويُنفذ من خلال السياسات المؤسسية واتفاقيات المفاوضة الجماعية.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Harvard_Yard_im_Sommer.jpg/1280px-Harvard_Yard_im_Sommer.jpg" alt="ساحة هارفارد في جامعة هارفارد بمدينة كامبريدج في ولاية ماساتشوستس." loading="lazy" />
+<figcaption>ساحة هارفارد في جامعة هارفارد بمدينة كامبريدج في ولاية ماساتشوستس.<span class="credit">Marco Almbauer, <a href="https://commons.wikimedia.org/wiki/File:Harvard_Yard_im_Sommer.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### بيان مبادئ AAUP لعام 1940
 
@@ -121,6 +132,11 @@ lastUpdated: "2026-03-16"
 ### الإطار القانوني
 
 يوفر النظام الألماني للتعيين الأكاديمي أقوى حمايات التوظيف للأساتذة المثبتين بين جميع الولايات القضائية المدروسة، متجذراً في الضمانة الدستورية لنظام الخدمة المدنية المهني.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="مكتبة وقاعة المحكمة الدستورية الاتحادية الألمانية في كارلسروه." loading="lazy" />
+<figcaption>مكتبة وقاعة المحكمة الدستورية الاتحادية الألمانية في كارلسروه.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### تقليد التأهيل
 
@@ -174,6 +190,11 @@ lastUpdated: "2026-03-16"
 ### ميثاق الاتحاد الأوروبي للحقوق الأساسية
 
 **المادة 13:** "الفنون والبحث العلمي حرة من القيود. يجب احترام الحرية الأكاديمية." هذا الحكم، رغم أنه لا يُوجب مباشرةً أنظمة ثبات وظيفي، يُرسي توقعاً على المستوى الدستوري بأن تحافظ الدول الأعضاء على أطر مؤسسية كافية لحماية الحرية الأكاديمية، مما يتطلب عملياً حمايات توظيف ذات معنى للعلماء.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="محكمة العدل التابعة للاتحاد الأوروبي في لوكسمبورغ." loading="lazy" />
+<figcaption>محكمة العدل التابعة للاتحاد الأوروبي في لوكسمبورغ.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### التوجيه 1999/70/EC والتوظيف الأكاديمي
 

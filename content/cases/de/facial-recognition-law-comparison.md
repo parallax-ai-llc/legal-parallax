@@ -4,7 +4,8 @@ name: "Gesichtserkennungstechnologie: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Technologierecht", "Datenschutzrecht", "Biometrieregulierung"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg/1280px-Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg"
+imageCredit: "C.Suthorn, <a href=\"https://commons.wikimedia.org/wiki/File:Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Facial_recognition_system"
 lastUpdated: "2026-03-11"
@@ -48,6 +49,11 @@ Die PIPC hat sektorspezifische Leitlinien zur Nutzung der Gesichtserkennungstech
 
 Südkorea hat Gesichtserkennung in mehreren Pilotprogrammen eingesetzt, darunter das biometrische Boarding-System des Incheon International Airport und das experimentelle kontaktlose Zahlungssystem der Seoul Metro. Diese Einsätze unterliegen den Anforderungen des PIPA und werden regelmäßig von der PIPC überprüft. Das Smart City Act (스마트도시법) bietet einen ergänzenden Rahmen für Datenverwaltung in technologiegestützten städtischen Umgebungen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/20150209CCTV%EC%84%A4%EC%B9%98%EC%95%88%EB%82%B484.jpg/1280px-20150209CCTV%EC%84%A4%EC%B9%98%EC%95%88%EB%82%B484.jpg" alt="Ein CCTV-Hinweisschild in Korea; das PIPA verlangt bei installierten Kameras einen Hinweis" loading="lazy" />
+<figcaption>Ein CCTV-Hinweisschild in Korea; das PIPA verlangt bei installierten Kameras einen Hinweis<span class="credit">최광모, <a href="https://commons.wikimedia.org/wiki/File:20150209CCTV%EC%84%A4%EC%B9%98%EC%95%88%EB%82%B484.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Durchsetzung
 
 Im Jahr 2024 verhängte die PIPC ihre erste größere Durchsetzungsmaßnahme im Zusammenhang mit Gesichtserkennung und verhängte ein Bußgeld von 1,2 Milliarden KRW gegen eine Einzelhandelskette, die Gesichtserkennung in ihren Filialen ohne angemessene Kundeneinwilligung oder Hinweise eingesetzt hatte. Die Kommission ordnete die Löschung aller erhobenen Gesichtsschablonen sowie die Veröffentlichung des Verstoßes an.
@@ -74,6 +80,11 @@ In den Vereinigten Staaten fehlt ein umfassendes Bundesgesetz, das speziell die 
 ### Kommunale und bundesstaatliche Verbote
 
 Mehrere Jurisdiktionen haben vollständige Verbote oder Moratorien für die Gesichtserkennung erlassen:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/San_Francisco_City_Hall%2C_nighttime%2C_September_2016.jpg/1280px-San_Francisco_City_Hall%2C_nighttime%2C_September_2016.jpg" alt="Das Rathaus von San Francisco; 2019 verbot San Francisco als eine der ersten US-Städte den behördlichen Einsatz von Gesichtserkennung" loading="lazy" />
+<figcaption>Das Rathaus von San Francisco; 2019 verbot San Francisco als eine der ersten US-Städte den behördlichen Einsatz von Gesichtserkennung<span class="credit">Dllu, <a href="https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall,_nighttime,_September_2016.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **San Francisco** (2019): Erste Großstadt, die die staatliche Nutzung der Gesichtserkennung verbot (Stop Secret Surveillance Ordinance).
 - **Boston** (2020): Verbot der Nutzung der Gesichtserkennung durch Stadtverwaltung.
@@ -103,6 +114,11 @@ Die Hamburgische Beauftragte für Datenschutz und Informationsfreiheit erließ 2
 
 Der Einsatz der Gesichtserkennung am Berliner Bahnhof Südkreuz im Rahmen eines Pilotprojekts der Bundespolizei in den Jahren 2017-2018 zog erhebliche öffentliche Aufmerksamkeit und rechtliche Debatten auf sich. Das Pilotprojekt testete die Echtzeit-Identifizierung von Freiwilligen anhand einer Datenbank und meldete eine Erkennungsrate von etwa 80 Prozent mit Falsch-Positiv-Raten, die bürgerrechtliche Organisationen als inakzeptabel hoch einstuften. Die Berliner Beauftragte für Datenschutz und Informationsfreiheit äußerte Bedenken hinsichtlich der Rechtsgrundlage des Pilotprojekts und seiner möglichen Ausweitung.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Ueberwachungskamera.G01.Bahnhof.Berlin.Suedkreuz.jpg/1280px-Ueberwachungskamera.G01.Bahnhof.Berlin.Suedkreuz.jpg" alt="Überwachungskamera am Bahnhof Berlin Südkreuz, Schauplatz des Gesichtserkennungs-Pilotprojekts der Bundespolizei (2017–2018)" loading="lazy" />
+<figcaption>Überwachungskamera am Bahnhof Berlin Südkreuz, Schauplatz des Gesichtserkennungs-Pilotprojekts der Bundespolizei (2017–2018)<span class="credit">Membeth, <a href="https://commons.wikimedia.org/wiki/File:Ueberwachungskamera.G01.Bahnhof.Berlin.Suedkreuz.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### Umsetzung der KI-Verordnung
 
 Im Anschluss an die Verabschiedung der EU-KI-Verordnung im Jahr 2024 setzt Deutschland das Verbot der biometrischen Echtzeit-Fernidentifizierung in öffentlich zugänglichen Räumen um, wobei die engen Ausnahmen für die Strafverfolgung eine vorherige richterliche Genehmigung für bestimmte aufgeführte Straftaten erfordern.
@@ -112,6 +128,11 @@ Im Anschluss an die Verabschiedung der EU-KI-Verordnung im Jahr 2024 setzt Deuts
 ### EU-Verordnung über Künstliche Intelligenz (Verordnung (EU) 2024/1689)
 
 Die am 13. Juni 2024 verabschiedete KI-Verordnung schafft den umfassendsten rechtlichen Rahmen für Gesichtserkennungstechnologie weltweit:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Der Plenarsaal des Europäischen Parlaments in Straßburg" loading="lazy" />
+<figcaption>Der Plenarsaal des Europäischen Parlaments in Straßburg<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Verbotene Praktiken (Artikel 5):** Die KI-Verordnung verbietet biometrische Echtzeit-Fernidentifizierungssysteme in öffentlich zugänglichen Räumen für Strafverfolgungszwecke, vorbehaltlich dreier enger Ausnahmen: gezielte Suche nach bestimmten Opfern von Entführung, Menschenhandel oder sexueller Ausbeutung; Verhinderung einer konkreten, erheblichen und unmittelbaren Lebensgefahr oder eines vernünftigerweise vorhersehbaren Terroranschlags; und Identifizierung einer Person, die verdächtigt wird, eine bestimmte schwere, in der Verordnung aufgeführte Straftat begangen zu haben. Jede Ausnahme erfordert eine vorherige richterliche Genehmigung (oder, in dringenden Fällen, eine Genehmigung innerhalb von 24 Stunden).
 
@@ -132,6 +153,11 @@ Artikel 9 DSGVO enthält das grundlegende Verbot, biometrische Daten zur Identif
 **Gaughran v. Vereinigtes Königreich (Beschwerde Nr. 45245/15, Urteil vom 13. Februar 2020):** Der Gerichtshof stellte einen Verstoß gegen Artikel 8 fest, da die Polizei Fotos, Fingerabdrücke und DNA-Profile von Personen, die wegen einer eintragungspflichtigen Straftat verurteilt worden waren, unbefristet aufbewahrte, unabhängig vom Schweregrad. Der Gerichtshof betonte, dass die Aufbewahrung biometrischer Daten verhältnismäßig sein und sinnvollen Schutzmaßnahmen unterliegen muss, einschließlich Möglichkeiten zur Überprüfung und Löschung.
 
 **Glukhin v. Russland (Beschwerde Nr. 11519/20, Urteil vom 4. Juli 2023):** In einem bedeutenden Fall zur Gesichtserkennungsüberwachung stellte der Gerichtshof fest, dass die Nutzung der Gesichtserkennungstechnologie durch Russland zur Identifizierung und anschließenden Festnahme eines politischen Demonstranten gegen die Artikel 8 und 10 der Konvention verstieß. Der Gerichtshof entschied, dass das Fehlen angemessener rechtlicher Schutzmaßnahmen für die Nutzung der Gesichtserkennungstechnologie in Verbindung mit der abschreckenden Wirkung auf die Meinungsfreiheit die Überwachung unverhältnismäßig machte.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Initiativen des Europarats
 

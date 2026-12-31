@@ -4,7 +4,8 @@ name: "合资企业：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "公司与商事法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg"
+imageCredit: "Andersen Pecorone, <a href=\"https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joint_venture"
 lastUpdated: "2026-03-16"
@@ -77,6 +78,11 @@ lastUpdated: "2026-03-16"
 
 **大法院判决2013두24471（2015年）：** 法院维持了KFTC禁止两家主要钢铁生产商设立合资企业的决定，认定该合资将在特种钢市场创造支配地位并实质性减少竞争。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="世宗市的韩国公平交易委员会大楼" loading="lazy" />
+<figcaption>位于世宗市的韩国公平交易委员会，依据《垄断规制及公平交易法》将合资企业作为企业结合进行审查。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 合资企业治理
 
 韩国法律在构建合资企业治理方面提供了灵活性，但《商法》的某些条款具有强制性：
@@ -131,6 +137,11 @@ lastUpdated: "2026-03-16"
 - 出资各方各自的总资产或年净销售额达到2,390万美元以上（2025年门槛，每年调整）
 - 合资权益的价值超过1.195亿美元（2025年门槛）
 - 设立行为构成有表决权证券或资产的"收购"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Federal_Trade_Commission_Building_3.jpg/1280px-Federal_Trade_Commission_Building_3.jpg" alt="华盛顿特区的联邦贸易委员会总部（Apex Building）" loading="lazy" />
+<figcaption>位于华盛顿特区的联邦贸易委员会（FTC）总部Apex Building；FTC与司法部共同负责Hart-Scott-Rodino并购前审查。<span class="credit">Kurt Kaiser, <a href="https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></span></figcaption>
+</figure>
 
 ### CFIUS审查
 
@@ -209,6 +220,11 @@ lastUpdated: "2026-03-16"
 - **B4-39/21（汉莎航空/ITA航空合资，2022年）：** 依据合并控制和卡特尔禁止条款评估航空合资企业
 - **B2-96/14（Edeka/Tengelmann合资）：** 在联邦卡特尔局禁止后获得部长许可（Ministererlaubnis）
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Bundeskartellamt%2C_Adenauerallee%2C_Bonn.jpg/1280px-Bundeskartellamt%2C_Adenauerallee%2C_Bonn.jpg" alt="波恩的德国联邦卡特尔局（Bundeskartellamt）" loading="lazy" />
+<figcaption>位于波恩的德国联邦卡特尔局，依据《反限制竞争法》（GWB）的并购控制规定审查合资企业。<span class="credit">Atelier Ralf Majewska, <a href="https://commons.wikimedia.org/wiki/File:Bundeskartellamt,_Adenauerallee,_Bonn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 外国投资审查
 
 **《对外经济法》（AWG）和《对外经济条例》（AWV）：** 自2020年修订以来，德国大幅加强了外国投资审查制度：
@@ -285,6 +301,11 @@ lastUpdated: "2026-03-16"
 **OAO Neftyanaya Kompaniya Yukos v. Russia案（申请号14902/04，欧洲人权法院大审判庭2014年7月31日判决）：** 虽然涉及公司税务而非直接涉及合资企业，但大审判庭关于国家通过不成比例的执法措施干预公司财产权的分析对合资参与者具有直接影响。
 
 **Bosphorus Hava Yollari Turizm ve Ticaret Anonim Sirketi v. Ireland案（申请号45036/98，欧洲人权法院大审判庭2005年6月30日判决）：** 法院确立了遵守欧盟法律产生公约合规推定的原则（"Bosphorus推定"），当欧盟竞争法决定影响合资参与者的财产权时具有相关性。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

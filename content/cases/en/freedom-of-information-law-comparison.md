@@ -4,7 +4,8 @@ name: "Freedom of Information: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Media Law", "Administrative Law", "Transparency Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/US_National_Archives_Building.jpg/1280px-US_National_Archives_Building.jpg"
+imageCredit: "David Samuel, <a href=\"https://commons.wikimedia.org/wiki/File:US_National_Archives_Building.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_information"
 lastUpdated: "2026-03-11"
@@ -98,6 +99,11 @@ The FOIA Improvement Act of 2016 codified the "foreseeable harm" standard, requi
 
 **Milner v. Department of the Navy, 562 U.S. 562 (2011):** The Court narrowed Exemption 2 to cover only records related to internal personnel rules and practices, rejecting the broader "High 2" interpretation that had allowed withholding of information when disclosure would risk circumvention of law.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The United States Supreme Court Building in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Office of Government Information Services (OGIS)
 
 OGIS, established by the OPEN Government Act of 2007 within the National Archives and Records Administration, serves as the federal FOIA ombudsman. OGIS reviews agency compliance, mediates disputes between requesters and agencies, and recommends policy improvements. However, OGIS's determinations are advisory and non-binding.
@@ -163,9 +169,19 @@ Germany's federal structure means that separate Informationsfreiheitsgesetze exi
 
 **Társaság a Szabadságjogokért v. Hungary (Application No. 37374/05, Judgment of April 14, 2009):** The Court found a violation of Article 10 where Hungary refused an NGO's request for access to a constitutional complaint filed with the Constitutional Court, holding that the state had created an obstacle to the gathering of information on a matter of public interest.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### EU Regulation 1049/2001
 
 Regulation (EC) No 1049/2001 regarding public access to European Parliament, Council, and Commission documents provides:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission" loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - Any EU citizen or resident has the right to access documents of EU institutions
 - Three categories of exceptions: public interest (public security, defense, international relations, financial policy, court proceedings, investigations), privacy and commercial interests, and protection of decision-making processes

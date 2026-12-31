@@ -4,7 +4,8 @@ name: "外国直接投資規制：グローバルサウス法比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "投資法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Makati_Skyline_August_2020.jpg/1280px-Makati_Skyline_August_2020.jpg"
+imageCredit: "PHCuber, <a href=\"https://commons.wikimedia.org/wiki/File:Makati_Skyline_August_2020.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_direct_investment"
 lastUpdated: "2026-03-17"
@@ -83,6 +84,11 @@ WalmartによるFlipkartの77パーセント株式の160億米ドルでの取得
 
 ナイジェリアの外国投資枠組みは、ナイジェリア投資促進委員会（NIPC）法1995年（Cap N117, LFN 2004）、会社関連事項法2020年（CAMA 2020）、および外国為替（監視及び雑則）法1995年を通じて運用されている。NIPC法はナイジェリア投資促進委員会を投資登録のワンストップ機関として設立し、自由交換可能通貨での資本および利益の無条件の本国送金の保証（第24条）、公正な補償を伴う国益の場合を除く国有化および収用からの保護（第25条）、ならびにICSID、UNCITRAL、またはいかなる二国間もしくは多国間協定に基づく紛争解決へのアクセス（第26条）を提供している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Lagos_skyline_with_marina.jpg/1280px-Lagos_skyline_with_marina.jpg" alt="ナイジェリアの商業の中心地ラゴスの街並み" loading="lazy" />
+<figcaption>ナイジェリアの商業の中心地ラゴスの街並み<span class="credit">kopee15, <a href="https://commons.wikimedia.org/wiki/File:Lagos_skyline_with_marina.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 しかし、NIPC法第17条およびナイジェリア石油ガス産業現地調達法（NOGICD）2010年はローカルコンテンツ要件を課している。NOGICDは、石油ガス契約においてナイジェリア企業に優先的考慮を与えることを義務付け、最低ナイジェリアコンテンツ水準（例：エンジニアリング設計80パーセント、製造・溶接90パーセント）を要求し、ナイジェリアコンテンツ開発監視委員会（NCDMB）を設立した。
 
 石油産業法2021年（PIA）は上流、中流、および下流の石油ガスセクターを改革し、ナイジェリア上流石油規制委員会（NUPRC）を設立し、操業費用の3パーセントにより資金提供される受入地域開発信託の設置を義務付けた。上流石油への外国参加にはナイジェリアで設立された企業を通じた事業が必要である。
@@ -131,6 +137,11 @@ PIAは以下を規定している：
 ### インドネシア
 
 インドネシアの外国投資制度は、雇用創出に関するオムニバス法（Undang-Undang Cipta Kerja、法律11/2020号、2022年政府代行規則2号により改正、法律6/2023号により批准）により根本的に再構築された。従来のDaftar Negatif Investasi（DNI、ネガティブ投資リスト）は、大統領規則10/2021号（Peraturan Presiden tentang Bidang Usaha Penanaman Modal、大統領規則49/2021号により改正）に基づくリスクベース認可制度に置き換えられ、事業セクターを優先、開放、および閉鎖のカテゴリーに分類し、外国出資に対する具体的な条件を付している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Jakarta_skyline_2.jpg" alt="ジャカルタの街並み" loading="lazy" />
+<figcaption>ジャカルタの街並み<span class="credit">Stenly Lam, <a href="https://commons.wikimedia.org/wiki/File:Jakarta_skyline_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 主要な特徴は以下の通りである：
 

@@ -4,7 +4,8 @@ name: "Adoption: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Family Law", "Children's Rights", "International Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg/1280px-Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg"
+imageCredit: "TgsVenom, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_the_United_States_(Washington_D.C.).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adoption"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Adoption -- the legal process by which a person assumes the parenting rights and
 ### Legal Framework
 
 South Korean adoption law operates under two regimes: general adoption (일반입양) under Articles 878-908 of the Civil Act (민법), which functions more like a guardianship transfer and does not fully sever ties with the biological family, and special adoption (입양특례법에 의한 입양) under the Special Adoption Act, which creates a full parent-child relationship equivalent to biological parentage.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="The National Assembly Proceeding Hall in Yeouido, Seoul." loading="lazy" />
+<figcaption>The National Assembly Proceeding Hall in Yeouido, Seoul.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Historical Context: Intercountry Adoption
 
@@ -117,6 +123,11 @@ Following Obergefell v. Hodges, 576 U.S. 644 (2015), same-sex married couples ha
 
 German adoption law is governed by BGB Sections 1741-1772, the Adoption Placement Act (Adoptionsvermittlungsgesetz, AdVermiG), and the Adoptionshilfegesetz of 2021.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Library and courtroom of the Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe." loading="lazy" />
+<figcaption>Library and courtroom of the Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Types of Adoption
 
 **Full Adoption of Minors (Minderjährigenadoption, Volladoption):** Under BGB Section 1755, full adoption severs all legal relationships between the child and the biological family. The child becomes legally the child of the adoptive parents with all attendant rights (inheritance, maintenance, name). This is the standard form for minor adoption.
@@ -167,6 +178,11 @@ The Convention on Protection of Children and Co-operation in Respect of Intercou
 - **Automatic Recognition:** Adoptions certified by the competent authority of the state where the adoption was made are recognized by operation of law in all contracting states (Article 23).
 
 As of 2026, 104 states are parties to the Convention.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### European Convention on the Adoption of Children (Revised 2008)
 

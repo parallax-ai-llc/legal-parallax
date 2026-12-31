@@ -4,7 +4,8 @@ name: "차별금지법: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["헌법", "인권법", "노동법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg/1280px-Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg"
+imageCredit: "Cecil Stoughton, White House Press Office (WHPO), <a href=\"https://commons.wikimedia.org/wiki/File:Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anti-discrimination_law"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 헌법 제11조는 다음과 같이 규정한다: "(1) 모든 국민은 법 앞에 평등하다. 누구든지 성별·종교 또는 사회적 신분에 의하여 정치적·경제적·사회적·문화적 생활의 모든 영역에 있어서 차별을 받지 아니한다. (2) 사회적 특수계급의 제도는 인정되지 아니하며, 어떠한 형태로도 이를 창설할 수 없다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/National_Human_Rights_Commission_of_Korea.jpg/1280px-National_Human_Rights_Commission_of_Korea.jpg" alt="서울의 국가인권위원회 청사." loading="lazy" />
+<figcaption>서울의 국가인권위원회 청사.<span class="credit">EllalineSeoul, <a href="https://commons.wikimedia.org/wiki/File:National_Human_Rights_Commission_of_Korea.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0 1.0</a></span></figcaption>
+</figure>
 
 2001년 제정된 국가인권위원회법은 차별 관련 진정을 조사하는 독립기관으로서 국가인권위원회를 설립했다. 제2조 제3호는 성별, 종교, 장애, 연령, 사회적 신분, 출신 지역, 출신 국가, 민족, 신체 조건, 혼인 여부, 임신·출산, 가족 형태, 인종, 피부색, 사상 또는 정치적 의견, 전과, 성적 지향, 학력, 병력 등 19개 사유에 기한 불리한 대우를 차별행위로 정의한다.
 
@@ -70,6 +76,11 @@ lastUpdated: "2026-03-11"
 
 **Title VII of the Civil Rights Act of 1964 (42 U.S.C. Section 2000e):** 인종, 피부색, 종교, 성별, 출신국에 기한 고용차별을 금지한다. 연방대법원은 Bostock v. Clayton County, 590 U.S. 644 (2020)에서 Title VII의 성차별 금지가 성적 지향과 트랜스젠더 지위에 기한 차별을 포함한다고 판시했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 건물." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 건물.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Americans with Disabilities Act of 1990 (ADA, 42 U.S.C. Section 12101):** 고용(Title I), 공공서비스(Title II), 공공시설(Title III)에서의 장애차별을 금지한다. 자격을 갖춘 장애인에 대한 합리적 편의제공을 요구한다.
 
 **Age Discrimination in Employment Act of 1967 (ADEA, 29 U.S.C. Section 621):** 40세 이상 개인에 대한 고용차별을 금지한다.
@@ -89,6 +100,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 기본법 제3조는 다음과 같이 규정한다: "(1) 모든 사람은 법 앞에 평등하다. (2) 남성과 여성은 동등한 권리를 가진다... (3) 누구도 성별, 출생, 인종, 언어, 고향과 출신, 신앙, 종교적·정치적 의견을 이유로 우대 또는 차별받지 아니한다. 누구도 장애를 이유로 차별받지 아니한다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="독일 연방의회가 자리한 베를린의 라이히스탁 건물." loading="lazy" />
+<figcaption>독일 연방의회가 자리한 베를린의 라이히스탁 건물.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Allgemeines Gleichbehandlungsgesetz (AGG, 2006)
 
@@ -116,6 +132,11 @@ AGG 제25조에 따라 설립된 FADA는 차별 피해자를 지원하고, 연�
 ### ECHR 제14조 및 의정서 제12호
 
 제14조는 협약상 권리와 자유의 향유에 있어서의 차별을 금지한다. 2000년 서명이 개방된 의정서 제12호는 협약상 권리에 국한되지 않는 독립적인 차별 금지를 규정한다. 다만, 2026년 현재 의정서 제12호를 비준한 국가는 20개국에 불과하여 실질적 영향력이 제한적이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크에 있는 유럽연합 사법재판소." loading="lazy" />
+<figcaption>룩셈부르크에 있는 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU 평등 지침
 

@@ -4,7 +4,8 @@ name: "電子商取引規制：グローバルサウスの法的比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "デジタル商取引法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Alibaba_Center_in_Binjiang_Hangzhou2021.jpg/1280px-Alibaba_Center_in_Binjiang_Hangzhou2021.jpg"
+imageCredit: "Charlie fong, <a href=\"https://commons.wikimedia.org/wiki/File:Alibaba_Center_in_Binjiang_Hangzhou2021.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/E-commerce"
 lastUpdated: "2026-03-17"
@@ -68,6 +69,11 @@ lastUpdated: "2026-03-17"
 - **Amazon/フューチャーグループ紛争（2020-2022年）：** AmazonのFuture Coupons（Future Retailの持株会社）への投資、およびFuture GroupのReliance への売却を阻止するためのシンガポール国際仲裁センター（SIAC）での仲裁は、FDI遵守とプラットフォーム・小売業者関係に関する複雑な問題を伴った。最高裁判所はAmazon.com NV Investment Holdings LLC v. Future Retail Limited (2021)でSIACの緊急仲裁人の命令の執行可能性を支持した。
 - **CCI v. Google (Android) (2022)：** CCIはGoogleに対しAndroid OSに関連する反競争的慣行（Googleアプリの強制プリインストールを含む）を理由に13億3,776万ルピーの制裁金を科した。専ら電子商取引の事件ではないが、この判決はGoogle Playストアのアプリ配布およびアプリ内商取引における支配的地位に影響を与える。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Flipkart_minutes%2C_Banashakari_3rd_stage%2C_Bengaluru_%282026%29.jpg/1280px-Flipkart_minutes%2C_Banashakari_3rd_stage%2C_Bengaluru_%282026%29.jpg" alt="インド・ベンガルールのフリップカート・ミニッツのクイックコマース店舗。" loading="lazy" />
+<figcaption>インド・ベンガルールのフリップカート・ミニッツのクイックコマース店舗。<span class="credit">Gpkp, <a href="https://commons.wikimedia.org/wiki/File:Flipkart_minutes,_Banashakari_3rd_stage,_Bengaluru_(2026).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## アフリカ（ナイジェリアおよび南アフリカ）
 
 ### ナイジェリア
@@ -79,6 +85,11 @@ lastUpdated: "2026-03-17"
 - **ナイジェリアスタートアップ法2022年：** 電子商取引企業を含むテクノロジースタートアップのための規制枠組みを提供し、スタートアップ支援・連携ポータル、スタートアップ投資シードファンド、規制サンドボックス条項を設けている。
 - **重要な経済的プレゼンス（SEP）命令（2020年、2019年財政法第4条）：** デジタルプラットフォームを通じてナイジェリアにおいて「重要な経済的プレゼンス」を有する非居住企業が得る所得に対し、ストリーミング、ダウンロード、データ収集、仲介を含む6%の税を導入する。SEPの閾値はナイジェリアからの年間売上高2,500万ナイラに設定されている。
 - **電子商取引市場：** Jumia Technologies（2019年にNYSEに上場したアフリカ初のテクノロジー企業）とKongaが主要プラットフォームである。ナイジェリアの電子商取引市場は2024年に約80億米ドルと評価され、物流インフラ、決済システムの限界、信頼の欠如により成長が制約されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Jumia_Egypt_HQ.jpg/1280px-Jumia_Egypt_HQ.jpg" alt="汎アフリカEC プラットフォーム、ジュミアのエジプト本社。" loading="lazy" />
+<figcaption>汎アフリカEC プラットフォーム、ジュミアのエジプト本社。<span class="credit">Mohamed Ouda, <a href="https://commons.wikimedia.org/wiki/File:Jumia_Egypt_HQ.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 南アフリカ
 
@@ -111,6 +122,11 @@ lastUpdated: "2026-03-17"
 - **ブラジル――STF WhatsApp遮断事件（2015-2016年）：** 連邦最高裁判所はWhatsAppの全国的な遮断命令（1億人以上のユーザーに影響）の複数の事例を扱い、個々の裁判官がインターネット遮断を命じる権限は比例性により制限されると判示し、電子商取引プラットフォームの法執行に影響を与えた。
 - **メキシコ――PROFECO v. Uber (2023)：** PROFECOはUberの価格設定慣行とキャンセルポリシーを調査し、透明な価格設定と苦情処理に関するLFPCの消費者保護規定の違反に対して制裁金を科した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Mercadolibre_edificio_saavedra.jpg/1280px-Mercadolibre_edificio_saavedra.jpg" alt="ブエノスアイレス・サアベドラ地区のメルカドリブレ社屋。" loading="lazy" />
+<figcaption>ブエノスアイレス・サアベドラ地区のメルカドリブレ社屋。<span class="credit">Fernando Martello, <a href="https://commons.wikimedia.org/wiki/File:Mercadolibre_edificio_saavedra.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 東南アジア（インドネシアおよびフィリピン）
 
 ### 法的枠組み
@@ -137,6 +153,11 @@ lastUpdated: "2026-03-17"
 - **Shopeeの支配的地位：** Shopee（Sea Group、シンガポール）はインドネシアとフィリピンの両方で電子商取引を支配しており、両国で約40%の市場シェアを有する。規制上の注目はShopeeの価格設定慣行、販売者への補助金、データ取り扱いに集中している。
 - **フィリピン――デジタル経済：** フィリピンの電子商取引は2024年に約1.1兆フィリピンペソ（190億米ドル）に達し、GDPの約8%を占めている。インターネット取引法はオンライン販売者のフォーマル化を加速させると期待されており、その多くは現在DTI登録なしにソーシャルメディア（Facebook Marketplace、Instagram）を通じて事業を行っている。
 - **インドネシア――電子商取引市場：** インドネシアの電子商取引GMVは2024年に620億米ドルを超え、東南アジア最大となった。Tokopedia-TikTok Shopの組み合わせ、Shopee、Bukalapak、Blibliが市場シェアを競い合い、規制上の注目は販売者保護、税務コンプライアンス、越境の低価額商品が国内製造業者に与える影響に集中している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Shopee_Xpress_Delivery_04.jpg/1280px-Shopee_Xpress_Delivery_04.jpg" alt="東南アジアのショッピー・エクスプレスの配送車両。" loading="lazy" />
+<figcaption>東南アジアのショッピー・エクスプレスの配送車両。<span class="credit">FBenjr123, <a href="https://commons.wikimedia.org/wiki/File:Shopee_Xpress_Delivery_04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

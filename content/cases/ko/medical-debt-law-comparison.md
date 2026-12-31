@@ -4,7 +4,8 @@ name: "의료 부채: 국가 간 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법적 분석", "비교법", "보건의료법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Medical_bills._Wellcome_L0027558.jpg/1280px-Medical_bills._Wellcome_L0027558.jpg"
+imageCredit: "Wellcome Collection, <a href=\"https://commons.wikimedia.org/wiki/File:Medical_bills._Wellcome_L0027558.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Medical_debt"
 lastUpdated: "2026-03-16"
@@ -110,6 +111,11 @@ lastUpdated: "2026-03-16"
 - **독립적 분쟁 해결 (IDR, Section 2799A-1(c)):** 의료 제공자와 보험사 간의 분쟁 지불 금액은 연방 중재 절차를 통해 해결된다. **Texas Medical Association v. HHS** (No. 6:22-cv-372, E.D. Tex., 2023)에서 법원은 적격 지불 금액(QPA)에 유리한 추정을 설정한 IDR 규칙의 일부를 무효화하였다.
 - **성실한 비용 추정 (Section 2799B-6):** 미보험 또는 자비 부담 환자는 예정된 서비스를 받기 전에 비용의 성실한 추정치를 받을 권리가 있다. 실제 비용이 추정치를 $400 이상 초과하면, 환자는 분쟁 해결 절차를 개시할 수 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="워싱턴 D.C.의 미국 국회의사당" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 국회의사당<span class="credit">Architect of the Capitol (derivative work: O.J.), <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 병원 가격 투명성 규칙 (45 CFR Section 180)
 
 2021년 1월 1일 시행된 이 규칙에 따라, CMS는 모든 병원에 다음을 공개하도록 요구한다:
@@ -206,6 +212,11 @@ GKV 본인부담금(Zuzahlungen)은 엄격히 제한된다:
 유럽인권재판소는 의료 접근권 및 존엄성에 대한 권리를 통해 의료 부채를 간접적으로 다룬다:
 
 **제2조 (생명권):** 생명을 보호할 적극적 의무에는 응급 의료에 대한 접근 보장이 포함된다. **Cyprus v. Turkey** (Application No. 25781/94, 대재판부, 2001년 5월 10일)에서 재판소는 적절한 의료 제공 실패를 근거로 제2조 위반을 인정하였다. 응급 치료를 지불 능력에 조건부로 하는 의료 체계는 제2조에 저촉될 수 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **제3조 (비인도적 또는 굴욕적 처우의 금지):** 심각한 고통을 야기하는 필요한 의료 제공의 거부는 위반에 해당할 수 있다. **N. v. United Kingdom** (Application No. 26565/05, 대재판부, 2008년 5월 27일)에서 재판소는 적절한 의료가 없는 국가로의 추방이 제3조를 위반하는지 여부를 다루었다. 기준은 높지만, 심각한 심리적 고통을 야기하는 공격적 의료 부채 추심을 허용하는 국가는 제3조의 심사에 직면할 수 있다.
 

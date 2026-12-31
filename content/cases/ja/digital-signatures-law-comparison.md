@@ -4,7 +4,8 @@ name: "電子署名：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["技術法", "契約法", "認証"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Berlaymont_building_%28DSCF7542-DSCF7548%29.jpg/1280px-Berlaymont_building_%28DSCF7542-DSCF7548%29.jpg"
+imageCredit: "Trougnouf (Benoit Brummer), <a href=\"https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Digital_signature"
 lastUpdated: "2026-03-11"
@@ -46,6 +47,11 @@ lastUpdated: "2026-03-11"
 **技術中立的な枠組み：** 改革された法律は、基盤技術にかかわらず、電子文書に添付されまたは論理的に関連するあらゆる電子情報を有効な電子署名として承認する。これにより、ブロックチェーンベースの署名、生体認証、モバイルベースの署名、およびその他の新興技術が法的有効性を持つことが可能となった。
 
 **認定電子署名サービス：** 「認定電子署名サービス」（인정 전자서명）の新たなカテゴリーが設けられ、プロバイダーは韓国インターネット振興院（KISA、한국인터넷진흥원）による運用・技術能力の政府評価を受けるが、独占的地位は付与されない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="2020年の電子署名法改正で公認認証書の独占を廃止した韓国国会" loading="lazy" />
+<figcaption>2020年の電子署名法改正で公認認証書の独占を廃止した韓国国会<span class="credit">Alain Seguin at Flickr , from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 現在の状況
 
@@ -116,6 +122,11 @@ Government Paperwork Elimination Act（GPEA、1998年）は連邦機関に対し
 
 ドイツ身分証明書（Personalausweis）は2010年以来、電子識別機能（eID-Funktion）を搭載し、電子政府サービスおよび民間部門のアプリケーションに対する安全なオンライン認証を可能にしている。2024年時点で、7,000万枚以上のドイツIDカードがeID機能を搭載しているが、オンライン認証の利用率は比較的低い水準にとどまっている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/45/Mustermann_Deutscher_Personalausweis_%282010%29_Vorderseite.jpg" alt="2010年に導入されたドイツ身分証明書の見本。ICチップがオンライン本人確認（eID）に対応する" loading="lazy" />
+<figcaption>2010年に導入されたドイツ身分証明書の見本。ICチップがオンライン本人確認（eID）に対応する<span class="credit">Bundesrepublik Deutschland, Bundesministerium des Innern., <a href="https://commons.wikimedia.org/wiki/File:Mustermann_Deutscher_Personalausweis_(2010)_Vorderseite.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### EU電子署名指令1999/93/EC
@@ -131,6 +142,11 @@ EUは1999年12月13日に採択された指令1999/93/ECを通じて、電子署
 **信頼サービスプロバイダー：** eIDASは適格信頼サービスプロバイダー（QTSP）の規制枠組みを確立し、QTSPは厳格な技術的・組織的要件を満たし、定期的な適合性評価を受け、各国の監督機関による監督を受けなければならない。EU信頼リストがすべての加盟国のQTSPを公開している。
 
 **電子シール：** eIDASは法人のための電子シールを導入し、自然人の電子署名に類似するものとして、組織が文書の出所および完全性を確保することを可能にしている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="ストラスブールの欧州議会本会議場" loading="lazy" />
+<figcaption>ストラスブールの欧州議会本会議場<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### eIDAS 2.0（Regulation (EU) 2024/1183）
 

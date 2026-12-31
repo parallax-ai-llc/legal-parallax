@@ -4,7 +4,8 @@ name: "그린워싱 규제: 비교법적 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "소비자 보호"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Greenwashing_%284157080569%29.jpg/1280px-Greenwashing_%284157080569%29.jpg"
+imageCredit: "Johan Eklund, <a href=\"https://commons.wikimedia.org/wiki/File:Greenwashing_(4157080569).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Greenwashing"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 한국의 그린워싱 규제 체계는 소비자 보호, 환경, 금융 규제법의 조합으로 운영된다. 표시·광고의 공정화에 관한 법률이 주요 수단으로서, 모든 분야에 걸쳐 허위·과장 광고, 기만적 광고, 부당 비교 광고를 금지한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="정부세종청사에 있는 공정거래위원회." loading="lazy" />
+<figcaption>정부세종청사에 있는 공정거래위원회.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 공정거래위원회 집행
 
@@ -60,6 +66,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 미국은 전용 녹색 주장 법률이 아닌 일반 소비자 보호 및 광고법을 통해 그린워싱을 규제한다. Federal Trade Commission Act 제5조(15 U.S.C. Section 45)는 "상거래에 있어서 또는 이에 영향을 미치는 불공정하거나 기만적인 행위 또는 관행"을 광범위하게 금지하여, 오인 유발 환경 주장에 대한 FTC 집행의 법적 근거를 제공한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="워싱턴 D.C.의 미국 연방거래위원회(FTC) 본부(에이펙스 빌딩)." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방거래위원회(FTC) 본부(에이펙스 빌딩).<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### FTC Green Guides (16 C.F.R. Part 260)
 
@@ -98,6 +109,11 @@ Lanham Act 제43조(a)는 환경 주장을 포함한 허위 또는 오인 유발
 ### 법적 체계
 
 독일의 그린워싱 집행은 주로 오인 유발 상업적 행위를 금지하고(UWG 제5조) 경쟁자, 업종 단체, 소비자 단체가 금지명령 및 손해배상을 청구할 수 있는 강력한 민간 집행 메커니즘을 제공하는 부정경쟁방지법(UWG)을 통해 이루어진다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="카를스루에에 있는 독일 최고 민·형사 법원인 연방대법원(BGH)." loading="lazy" />
+<figcaption>카를스루에에 있는 독일 최고 민·형사 법원인 연방대법원(BGH).<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### UWG 그린워싱 판례
 
@@ -162,6 +178,11 @@ BaFin은 통합 금융감독기관으로서 독일 금융기관에 대한 SFDR �
 | **제재** | 연간 매출의 최소 4% 이상의 최대 과태료; 공공조달 배제; 수익 몰수 |
 
 이 지침은 삼자 협상을 완료하고 2025년 초에 정치적 합의에 이르렀으며, 2025년 정식 채택이 예상된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="스트라스부르의 유럽의회 본회의장." loading="lazy" />
+<figcaption>스트라스부르의 유럽의회 본회의장.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### SFDR 그린워싱 방지(금융상품)
 

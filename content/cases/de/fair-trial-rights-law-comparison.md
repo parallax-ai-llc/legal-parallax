@@ -4,7 +4,8 @@ name: "Rechte auf ein faires Verfahren: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Verfassungsrecht", "Strafprozessrecht", "Menschenrechte"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Gideon_petition_for_certiorari.jpg/1280px-Gideon_petition_for_certiorari.jpg"
+imageCredit: "Clarence Earl Gideon, <a href=\"https://commons.wikimedia.org/wiki/File:Gideon_petition_for_certiorari.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_a_fair_trial"
 lastUpdated: "2026-03-11"
@@ -49,6 +50,11 @@ Südkorea führte 2008 ein einzigartiges Bürgerbeteiligungssystem nach dem Gese
 
 Der Verfassungsgerichtshof hat mehrere wegweisende Entscheidungen zum fairen Verfahren erlassen:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="Das Gebäude des koreanischen Verfassungsgerichts in Seoul" loading="lazy" />
+<figcaption>Das Gebäude des koreanischen Verfassungsgerichts in Seoul<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Verfahren nach dem Nationalen Sicherheitsgesetz (2002헌바1):** Das Gericht entschied, dass das Recht auf ein faires Verfahren erfordert, dass Angeklagte in Fällen nach dem Nationalen Sicherheitsgesetz dieselben Verfahrensrechte erhalten wie Angeklagte in gewöhnlichen Strafverfahren.
 
 **Rechte zur Zeugenbefragung (2012헌바23):** Das Gericht entschied, dass die Einschränkung der Fähigkeit eines Angeklagten, Zeugen der Anklage ins Kreuzverhör zu nehmen, das Recht auf ein faires Verfahren verletzt, und stärkte damit kontradiktorische Elemente im koreanischen Strafverfahren.
@@ -58,6 +64,11 @@ Der Verfassungsgerichtshof hat mehrere wegweisende Entscheidungen zum fairen Ver
 ### Rechtlicher Rahmen
 
 Der Fünfte Zusatzartikel bestimmt: "Niemand soll wegen eines Kapitalverbrechens oder sonst schändlichen Verbrechens zur Verantwortung gezogen werden, außer aufgrund einer Anklage oder Anklageschrift einer Grand Jury... noch darf jemand wegen derselben Straftat zweimal in Lebens- oder Körpergefahr gebracht werden; noch darf er in einem Strafverfahren gezwungen werden, gegen sich selbst auszusagen, noch darf ihm Leben, Freiheit oder Eigentum ohne ordnungsgemäßes Verfahren entzogen werden."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 Der Sechste Zusatzartikel bestimmt: "In allen Strafverfolgungen soll der Angeklagte das Recht auf ein schnelles und öffentliches Verfahren durch eine unparteiische Jury des Staates und Bezirks genießen, in dem das Verbrechen begangen wurde... mit den Zeugen gegen ihn konfrontiert zu werden; Zwangsverfahren zur Ladung von Zeugen zu seinen Gunsten zu erhalten; und den Beistand eines Verteidigers für seine Verteidigung zu haben."
 
@@ -73,6 +84,11 @@ Der Sechste Zusatzartikel bestimmt: "In allen Strafverfolgungen soll der Angekla
 | Strickland v. Washington | 1984 | Zweistufiger Test für unzureichende Verteidigung |
 | Batson v. Kentucky | 1986 | Verbot rassenbasierter Ablehnung von Geschworenen ohne Angabe von Gründen |
 | Ramos v. Louisiana | 2020 | Einstimmige Geschworenenurteile in einzelstaatlichen Strafsachen erforderlich |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/Clarence_Earl_Gideon.jpg" alt="Clarence Earl Gideon, dessen handschriftlicher Antrag zu Gideon v. Wainwright (1963) und dem Recht auf einen Pflichtverteidiger führte" loading="lazy" />
+<figcaption>Clarence Earl Gideon, dessen handschriftlicher Antrag zu Gideon v. Wainwright (1963) und dem Recht auf einen Pflichtverteidiger führte<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Clarence_Earl_Gideon.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Plea Bargaining
 
@@ -98,6 +114,11 @@ Das Grundgesetz enthält mehrere spezifische Garantien des fairen Verfahrens:
 
 Deutschland operiert unter einem inquisitorischen System, in dem der Richter eine aktive Rolle bei der Wahrheitsfindung spielt. Der Vorsitzende Richter führt nach § 238 der Strafprozessordnung (StPO) die Hauptvernehmung der Zeugen und Beweismittel durch. Staatsanwaltschaft und Verteidigung können ergänzende Fragen stellen, der Richter ist jedoch der primäre Tatsachenermittler.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Der Bundesgerichtshof in Karlsruhe" loading="lazy" />
+<figcaption>Der Bundesgerichtshof in Karlsruhe<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Notwendige Verteidigung
 
 § 140 StPO begründet die notwendige Verteidigung in schweren Fällen, einschließlich: Straftaten vor dem Oberlandesgericht, Verbrechen, Verfahren, die zu einem Berufsverbot führen können, Untersuchungshaft und Fälle mit geistig behinderten Angeklagten. Das Gericht muss einen Pflichtverteidiger bestellen, wenn die notwendige Verteidigung vorliegt und der Angeklagte keinen Wahlverteidiger hat.
@@ -111,6 +132,11 @@ Das deutsche Recht kennt ein komplexes System von Beweisverboten, das sowohl die
 ### Artikel 6 EMRK
 
 Artikel 6 bietet die umfassendste internationale Kodifizierung der Rechte auf ein faires Verfahren:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Ein Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte" loading="lazy" />
+<figcaption>Ein Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 "(1) Jede Person hat ein Recht darauf, dass über Streitigkeiten in Bezug auf ihre zivilrechtlichen Ansprüche und Verpflichtungen oder über eine gegen sie erhobene strafrechtliche Anklage von einem unabhängigen und unparteiischen, auf Gesetz beruhenden Gericht in einem fairen Verfahren, öffentlich und innerhalb angemessener Frist verhandelt wird...
 

@@ -4,7 +4,8 @@ name: "犯罪人引渡し：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["国際法", "刑事訴訟法", "条約法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/Julian_Assange_August_2014.jpg"
+imageCredit: "David G Silvers, <a href=\"https://commons.wikimedia.org/wiki/File:Julian_Assange_August_2014.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Extradition"
 lastUpdated: "2026-03-11"
@@ -112,6 +113,11 @@ lastUpdated: "2026-03-11"
 
 **BVerfGE 113, 273（2005年）――欧州逮捕令状事件：** 連邦憲法裁判所はドイツ初の欧州逮捕令状実施法（Europäisches Haftbefehlsgesetz）を違憲と判断した。裁判所は、同法がドイツ国民に対する十分な保護を提供していないと判示し、特に基本法第16条第2項に基づく引渡されない権利に関してそうであった。裁判所は、犯罪が全部または一部がドイツ領域内で行われた場合の引渡しの義務的拒否事由、および引渡されたドイツ国民がドイツで科された刑に服しうることを実施法に含めることを要求した。改正実施法が2006年に制定された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="カールスルーエのドイツ連邦憲法裁判所。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **BVerfG, 2 BvR 2735/14（2015年）――いわゆるSolange III / 同一性審査：** 裁判所は、EAW引渡命令が基本法第1条第1項に基づく人間の尊厳の保障を含む基本法の憲法的同一性（Verfassungsidentität）を侵害しないことを確保するために審査を行うことを確立した。この判決はEU域内の相互承認に対する究極の憲法上の限界を確立した。
 
 ### IRGに基づく実体的要件
@@ -134,6 +140,11 @@ lastUpdated: "2026-03-11"
 
 欧州逮捕令状（EAW）は2002年6月13日の理事会枠組み決定2002/584/JHAにより設立され、2004年1月1日から運用されており、EU域内の犯罪人引渡しを根本的に変革した：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **相互承認の原則：** EAWは、行政府の伝統的な外交仲介なしに、司法判断が加盟国間で直接承認され執行されるべきであるとの原則に基づいている。
 
 **主要障壁の廃止：** EAWは政治犯罪の例外を廃止し、自国民の例外を廃止し（ただし加盟国は引渡された自国民が母国で刑に服しうるとの保障を要求できる）、発行国で3年以上の懲役に処しうる32の犯罪類型について双罰性を撤廃した。
@@ -143,6 +154,11 @@ lastUpdated: "2026-03-11"
 ### 犯罪人引渡しに関するECHRの判例
 
 **Soering v. United Kingdom、申立番号14038/88、1989年7月7日判決：** ECHR第3条（拷問ならびに非人道的または品位を傷つける取扱いの禁止）に反する処遇の現実のリスクに直面する犯罪人引渡しが引渡国の責任を生じさせることを確立した画期的判例。裁判所は、バージニア州で死刑相当の殺人罪に直面するイェンス・ゼーリングの引渡しは、「死刑囚監房現象」――死刑囚監房における長期にわたる不確実性と過酷な状況――により第3条に違反すると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の大法廷。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の大法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Trabelsi v. Belgium、申立番号140/10、2014年9月4日判決：** 裁判所は、引渡しを禁止する裁判所の暫定措置にもかかわらず、テロ容疑で申立人を米国に引き渡したベルギーが第3条（減縮不可能な終身刑のリスク）および第34条（暫定措置の不遵守）に違反したと認定した。
 

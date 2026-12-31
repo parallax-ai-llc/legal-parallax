@@ -4,7 +4,8 @@ name: "債務隷属と奴隷法：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史"
 occupation: ["法制史", "比較法", "労働法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/Marshalsea_prison%2C_London%2C_18th_century.jpg"
+imageCredit: "W. P., <a href=\"https://commons.wikimedia.org/wiki/File:Marshalsea_prison,_London,_18th_century.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Debt_bondage"
 lastUpdated: "2026-03-16"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-16"
 - **Amargi（シュメール語、「母のもとへの帰還」、すなわち自由）：** 「自由」を意味する語の最古の使用例であり、ラガシュのウルカギナの改革勅令（紀元前2350年頃）に見られる。ウルカギナは、債務と官僚的搾取に苦しむ市民のために「自由を確立した」（amargi）と宣言した。
 - **Mīšarum勅令（バビロニア語、「正義/衡平」）：** 古バビロニアの王は定期的にmīšarum勅令を発布し、消費者債務（ただし商業債務は除く）を取り消し、債務奴隷を解放し、質入れされた財産を返還した。Ammi-Saduqaの勅令（紀元前1646年頃）が最もよく保存された例であり、どのカテゴリーの債務が取り消され、どのカテゴリーが取り消されないかを詳細に規定している。Raymond Westbrookらの学者は、これらの勅令が恣意的な寛大さの行為ではなく、土地と労働力の債権者の手への過度の集中を防ぎ、それによって国家の税基盤と軍事力を保全するために設計された体系的な法的手段であったことを明らかにしている。
 - **聖書における並行関係：** ヨベルの年（レビ記25章）――50年ごとにヘブライ人奴隷の解放と疎外された土地の返還を定めた――と安息年（申命記15章）――7年ごとに債務免除を定めた――は、メソポタミアのmīšarum伝統がイスラエルの神学的・社会的枠組みに適応されたものとして広く理解されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="債務のために売られた者を3年の奉仕の後に解放すると定めたハンムラビ法典碑。" loading="lazy" />
+<figcaption>債務のために売られた者を3年の奉仕の後に解放すると定めたハンムラビ法典碑。<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### エジプトの債務隷属
 
@@ -204,6 +210,11 @@ lex Poetelia Papiriaは人身の自由の歴史における画期的転換点と
 - **黒死病（1348-1351年）：** 疫病による大規模な人口減少は、労働力不足を生み出し農民の交渉力を高めることで、農奴制を根本的に混乱させた。疫病以前の水準に賃金を凍結しようとしたStatute of Labourers（1351年）は大部分執行不能であった。
 - **農民反乱（1381年）：** イングランドの農民反乱は農奴制の廃止を要求した。反乱は鎮圧されたが、農奴制は経済変動、法的消耗、奴隷解放の組み合わせにより、15世紀と16世紀を通じて徐々に衰退した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg" alt="ルーヴル城の下で種をまき馬鍬をかける農民。『ベリー公のいとも豪華なる時祷書』10月の頁（1412–1416年頃）。" loading="lazy" />
+<figcaption>ルーヴル城の下で種をまき馬鍬をかける農民。『ベリー公のいとも豪華なる時祷書』10月の頁（1412–1416年頃）。<span class="credit">Limbourg brothers / Barthélemy d'Eyck, <a href="https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## コモン・ローの起源
 
 ### イングランド法における農奴制
@@ -266,6 +277,11 @@ lex Poetelia Papiriaは人身の自由の歴史における画期的転換点と
 - **1861年：** ロシアの農奴制が廃止（農奴解放改革）
 - **1869年：** Debtors Actがイングランドで債務者投獄を廃止
 - **1894年：** 甲午改革が韓国の奴婢制度を正式に廃止
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Liberation_of_the_serfs%2C_1861%2C_Russia%2C_by_F._P._Tolstoy_-_National_Museum_of_Finland_-_DSC04129.JPG/1280px-Liberation_of_the_serfs%2C_1861%2C_Russia%2C_by_F._P._Tolstoy_-_National_Museum_of_Finland_-_DSC04129.JPG" alt="1861年のロシア農奴解放を記念したフョードル・トルストイのメダル（フィンランド国立博物館）。" loading="lazy" />
+<figcaption>1861年のロシア農奴解放を記念したフョードル・トルストイのメダル（フィンランド国立博物館）。<span class="credit">Fyodor Petrovich Tolstoy, <a href="https://commons.wikimedia.org/wiki/File:Liberation_of_the_serfs,_1861,_Russia,_by_F._P._Tolstoy_-_National_Museum_of_Finland_-_DSC04129.JPG">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ## 参考文献
 

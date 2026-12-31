@@ -4,7 +4,8 @@ name: "무기 범죄: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "총기 규제", "공공 안전"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg"
+imageCredit: "颐园居, <a href=\"https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gun_control"
 lastUpdated: "2026-03-11"
@@ -69,6 +70,11 @@ lastUpdated: "2026-03-11"
 ### 주요 사건 및 집행
 
 민간 화기에 대한 거의 전면적 금지로 인해, 한국에서의 무기 사건은 비교적 드물며 통상 조직범죄, 탈북자 또는 군인과 관련된다. 경찰청은 허가된 화기 보유자에 대한 정기적 점검을 실시하고 포괄적 등록부를 유지하면서 엄격한 감독을 행사한다. 한국의 총기 살인율은 세계에서 가장 낮은 수준이며, 5,100만 명 이상의 인구에서 연간 화기 사망자가 10명 미만이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동 대법원" loading="lazy" />
+<figcaption>총포·도검·화약류 등의 안전관리에 관한 법률 위반 사건의 최종심을 맡는 대법원.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 미국
 
@@ -172,6 +178,11 @@ WaffG는 필요한 규제 정도에 따라 무기를 범주로 분류한다:
 
 **연방행정법원, BVerwG 6 C 24/06:** 연방행정법원은 무기법에 따른 신뢰성 요건의 범위를 다루어, 무기 당국이 신청자가 공공안전에 위험을 야기하는지 평가하는 데 있어 광범위한 재량을 가지며, 의문이 있는 경우 신청자에게 불리하게 해석해야 한다고 확립하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Bundesverwaltungsgericht_%28Deutschland%29.JPG/1280px-Bundesverwaltungsgericht_%28Deutschland%29.JPG" alt="라이프치히의 독일 연방행정법원" loading="lazy" />
+<figcaption>무기법상 총기 허가의 신뢰성 요건을 정립해 온 라이프치히의 연방행정법원(BVerwG).<span class="credit">Manecke, <a href="https://commons.wikimedia.org/wiki/File:Bundesverwaltungsgericht_(Deutschland).JPG">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR 및 EU
 
 ### EU 화기 지침 체계
@@ -221,6 +232,11 @@ WaffG는 필요한 규제 정도에 따라 무기를 범주로 분류한다:
 ### CJEU 화기 지침 판례
 
 **Czech Republic v. European Parliament and Council of the European Union(Case C-482/17, 2019):** 체코공화국은 EU가 제한을 부과할 권한이 없으며 조치가 비례적이지 않다고 주장하여 Directive 2017/853의 적법성에 이의를 제기하였다. EU 사법재판소는 이 소를 전부 기각하여, 이 지침이 TFEU 제114조에 따른 유효한 역내시장 조치임을 확인하였다. 법원은 EU 입법부가 무기의 불법 밀매 퇴치라는 목적을 추구하는 데 있어 광범위한 재량을 가지며, 민간 화기에 대한 제한이 공공안전 개선이라는 정당한 목적에 비례적이라고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>체코의 제소에 맞서 2017년 총기지침 개정을 유지한 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

@@ -4,7 +4,8 @@ name: "Religious Courts: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Religious Law", "Civil Procedure", "Constitutional Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/dc/Roman_Rota.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Roman_Rota.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Religious_law"
 lastUpdated: "2026-03-11"
@@ -43,6 +44,11 @@ However, religious organizations operate extensive internal dispute resolution m
 
 **Supreme Court Decision 2006Da23312 (2009) -- Church Property Dispute:** The Korean Supreme Court established that civil courts have jurisdiction over church property disputes and should apply "neutral principles of law" rather than deferring to religious bodies on property ownership questions. The Court held that where a local congregation separates from a denomination, property ownership is determined by the articles of incorporation, property registration, and applicable civil law principles.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seoul." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Supreme Court Decision 2011Da48764 (2013) -- Clergy Discipline:** The Court recognized the principle of religious autonomy, holding that civil courts should generally refrain from reviewing internal disciplinary decisions of religious organizations where the dispute is purely ecclesiastical. However, the Court reserved the right to intervene where fundamental civil rights are at stake or where the religious body's own procedures were not followed.
 
 **Supreme Court Decision 2014Da11888 (2017) -- Temple Governance:** Addressing a dispute within the Jogye Order over head monk appointments, the Court held that internal governance decisions of religious organizations are not justiciable in civil courts unless they involve property rights or fundamental rights violations.
@@ -68,6 +74,11 @@ The United States has no formal religious court system but has developed two sig
 Religious arbitration is legally enforceable under the Federal Arbitration Act (FAA, 9 U.S.C. Section 1 et seq.) when parties voluntarily agree to submit disputes to a religious tribunal:
 
 **Beth Din (Jewish):** Jewish religious courts (batei din) regularly arbitrate commercial and family law disputes under halakha (Jewish law). Decisions are enforceable as arbitration awards under the FAA. In Meshel v. Ohev Sholom Talmud Torah, the D.C. Circuit confirmed that beth din awards are enforceable under standard arbitration law principles.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/Beth_Din_of_Benghazi.jpg" alt="A historical beth din, a rabbinical court, in Benghazi." loading="lazy" />
+<figcaption>A historical beth din, a rabbinical court, in Benghazi.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Beth_Din_of_Benghazi.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Islamic Arbitration:** Muslim arbitration tribunals have operated in various U.S. communities, resolving family and commercial disputes under Islamic jurisprudence (fiqh). State courts have generally enforced such awards when they meet FAA requirements and do not violate public policy.
 
@@ -107,6 +118,11 @@ Germany's most significant parallel legal system involves church employment law.
 
 **BVerfGE 137, 273 (2014) -- Chefarzt-Entscheidung (Chief Physician Decision):** The Federal Constitutional Court addressed the dismissal of a Catholic hospital chief physician who remarried after divorce without obtaining a canonical annulment. The Court held that while church autonomy under Article 137(3) Weimar Constitution protects the church's right to impose loyalty obligations, the civil courts must balance church autonomy against the employee's fundamental rights, particularly the right to private life (Article 2(1) GG) and the prohibition of discrimination (Article 3 GG). The Court required a proportionality analysis weighing the nature of the employment, the proximity of the employee's role to the church's religious mission, and the severity of the consequences.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Bundesarbeitsgericht_DSC_3338_b.jpg/1280px-Bundesarbeitsgericht_DSC_3338_b.jpg" alt="The Federal Labour Court (Bundesarbeitsgericht) in Erfurt." loading="lazy" />
+<figcaption>The Federal Labour Court (Bundesarbeitsgericht) in Erfurt.<span class="credit">Alupus, <a href="https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht_DSC_3338_b.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BAG (Federal Labor Court), Decision of October 25, 2018 (8 AZR 501/14) -- Egenberger:** Following the CJEU's preliminary ruling in Case C-414/16 (Egenberger v. Evangelisches Werk), the Federal Labor Court held that a church's requirement that a job applicant be a member of the relevant denomination is subject to judicial review to determine whether it constitutes a genuine, legitimate, and justified occupational requirement. The decision significantly limited the churches' previously broad discretion in setting employment requirements.
 
 ### Penalties
@@ -122,6 +138,11 @@ Germany's most significant parallel legal system involves church employment law.
 ### ECHR Article 9 and Religious Autonomy
 
 The European Court of Human Rights has developed a nuanced jurisprudence balancing religious community autonomy against individual rights.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="A courtroom of the European Court of Human Rights." loading="lazy" />
+<figcaption>A courtroom of the European Court of Human Rights.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Hasan and Chaush v. Bulgaria (Application No. 30985/96, Grand Chamber, October 26, 2000):** The Grand Chamber held that state interference in the internal leadership disputes of a religious community violated Article 9. The Court established that "the autonomous existence of religious communities is indispensable for pluralism in a democratic society and is thus an issue at the very heart of the protection which Article 9 affords."
 

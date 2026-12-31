@@ -4,7 +4,8 @@ name: "棄教法：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["宗教法", "人権", "刑法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/K%C3%B6lner_Dom_nachts_2013.jpg/1280px-K%C3%B6lner_Dom_nachts_2013.jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_nachts_2013.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Apostasy"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 韓国はその憲法的枠組みの下で宗教を離脱する権利を完全に保護している。
 
 **第20条第1項（종교의 자유）：** 「すべての国民は、宗教の自由を有する。」韓国の憲法学および憲法裁判所はこれを、信仰の自由（신앙의 자유）、宗教的行為の自由（종교적 행위의 자유）、および信仰を持たない、または信仰を放棄する自由（무신앙의 자유 / 종교이탈의 자유）を包含する包括的な権利として解釈している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Shincheonji_Daegu_Church_6_20200302.jpg/1280px-Shincheonji_Daegu_Church_6_20200302.jpg" alt="大邱の新天地教会の建物。元信者らが献金や勧誘方法をめぐり訴訟を起こした。" loading="lazy" />
+<figcaption>大邱の新天地教会の建物。元信者らが献金や勧誘方法をめぐり訴訟を起こした。<span class="credit">Namoroka, <a href="https://commons.wikimedia.org/wiki/File:Shincheonji_Daegu_Church_6_20200302.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第20条第2項（정교分리）：** 政教分離は、政府が棄教を処罰したり、宗教団体への継続的な帰属を奨励したりすることはできないことを意味する。
 
@@ -61,6 +67,11 @@ lastUpdated: "2026-03-11"
 
 **修正第1条信教の自由条項：** 政府の干渉なく宗教的信念を持ち、変更し、または放棄する権利を保護する。連邦最高裁判所はCantwell v. Connecticut, 310 U.S. 296（1940）において、信教の自由条項が「信じる自由と行動する自由」を保護すると確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Church_of_Scientology_building_in_Hollywood%2C_Los_Angeles%2C_California.jpeg" alt="ロサンゼルス・ハリウッドのサイエントロジー教会の建物。" loading="lazy" />
+<figcaption>ロサンゼルス・ハリウッドのサイエントロジー教会の建物。<span class="credit">Evil saltine, <a href="https://commons.wikimedia.org/wiki/File:Church_of_Scientology_building_in_Hollywood%2C_Los_Angeles%2C_California.jpeg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **修正第1条国教禁止条項：** 政府が宗教を無宗教に対して優遇することを禁止する。Torcaso v. Watkins, 367 U.S. 488（1961）において、連邦最高裁判所は公職に就くために神への信仰の宣言を要求するメリーランド州憲法の規定を違憲とし、政府が無信仰を処罰することはできないと確立した。
 
 **宗教的テスト禁止条項（第6条第3項）：** 「米国のいかなる官職または公的信託の資格として、宗教上のテストを要求してはならない。」
@@ -84,6 +95,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツは棄教に対する憲法上の保護と宗教脱退のための正式な行政メカニズムを独自に組み合わせている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Bescheinigung_%C3%BCber_den_Kirchenaustritt_von_1941.JPG/1280px-Bescheinigung_%C3%BCber_den_Kirchenaustritt_von_1941.JPG" alt="1941年にドイツで発行された教会離脱（キルヒェンアウストリット）証明書。" loading="lazy" />
+<figcaption>1941年にドイツで発行された教会離脱（キルヒェンアウストリット）証明書。<span class="credit">Wikimedia Commons contributor, <a href="https://commons.wikimedia.org/wiki/File:Bescheinigung_%C3%BCber_den_Kirchenaustritt_von_1941.JPG">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0 1.0</a></span></figcaption>
+</figure>
 
 **基本法第4条（Glaubensfreiheit）：** 連邦憲法裁判所は一貫して第4条を、積極的宗教の自由（宗教を実践する権利）と消極的宗教の自由（宗教を持たない権利および宗教共同体を離脱する権利）の双方を保護するものと解釈してきた。BVerfGE 44, 37（1977年）において、裁判所は、国家が個人の宗教的所属またはその欠如に基づくいかなる不利な推論も引き出し、またはいかなる帰結も課してはならないことを確認した。
 
@@ -133,6 +149,11 @@ lastUpdated: "2026-03-11"
 ### 欧州人権条約第9条――宗教を変更する自由
 
 第9条第1項は明示的に「宗教又は信念を変更する自由」を保護しており、棄教する権利を条約の文言上の保障としている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Kokkinakis v. Greece（Application No. 14307/88, 1993年5月25日）：** 裁判所の最初の重要な第9条事件は、宗教の自由が「原則として、例えば『教えること』を通じて隣人を説得しようと試みる権利を含む」こと、および布教活動の制限――ひいては宗教の変更の制限――は第9条第2項に基づく正当化を要することを確立した。事件は直接的には棄教ではなく布教に関わるものであったが、宗教を変更する自由が保護されるという原則を確立した。
 

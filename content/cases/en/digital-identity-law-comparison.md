@@ -4,7 +4,8 @@ name: "Digital Identity Regulation: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Privacy and Identity"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Neuer_deutscher_Personalausweis_ab_1._November_2010%2C_Vorderseite_%28Muster%29.jpg"
+imageCredit: "Bundesministerium des Innern (Berlin), <a href=\"https://commons.wikimedia.org/wiki/File:Neuer_deutscher_Personalausweis_ab_1._November_2010,_Vorderseite_(Muster).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Digital_identity"
 lastUpdated: "2026-03-16"
@@ -58,6 +59,11 @@ South Korea's digital identity evolution has progressed through several phases:
 - **Constitutional Court RRN Decision (2015, 2011헌마731):** The Constitutional Court ruled that the government's failure to establish adequate safeguards for the RRN system violated the constitutional right to informational self-determination (정보자기결정권), ordering the National Assembly to enact legislation restricting RRN collection by private entities. This landmark decision led to the 2014 PIPA amendments and fundamentally reshaped Korean digital identity policy.
 - **Korean National Police Agency Facial Recognition Investigation (2024):** The PIPC investigated the Korean National Police Agency's deployment of a facial recognition identification system at public events, finding that the system's processing of biometric data lacked a sufficient legal basis under PIPA Article 23 and ordering the suspension of real-time facial recognition for crowd monitoring.
 - **Mobile Carrier Identity Verification Data Breach (2023):** The PIPC fined LG U+ KRW 6.8 billion (approximately USD 5.1 million) after a data breach exposed the identity verification records of 18 million subscribers, including names, RRNs, and phone numbers, constituting the largest data protection fine in Korean history at that time.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="The Constitutional Court of Korea, whose 2015 decision on the resident registration number system invoked the right to informational self-determination" loading="lazy" />
+<figcaption>The Constitutional Court of Korea, whose 2015 decision on the resident registration number system invoked the right to informational self-determination<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## United States
 
@@ -125,6 +131,11 @@ Germany's approach to digital identity is characterized by several distinctive f
 - **BSI Smart-eID Security Assessment (2024):** The BSI conducted a security assessment of the Smart-eID solution (which stores eID credentials on the smartphone's Secure Element rather than requiring the physical card), certifying it at the "substantial" assurance level under eIDAS and identifying conditions for achieving "high" assurance.
 - **Hamburg DPA Video Identification Decision (2023):** The Hamburg Commissioner for Data Protection ruled that video identification procedures (VideoIdent) used by banks and telecommunications providers for remote identity verification must comply with GDPR transparency and data minimization requirements, prohibiting the retention of full video recordings beyond the verification transaction.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="The Federal Constitutional Court, which created the right to informational self-determination in its Census decision (1983)" loading="lazy" />
+<figcaption>The Federal Constitutional Court, which created the right to informational self-determination in its Census decision (1983)<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU Framework
 
 ### Convention Articles
@@ -151,12 +162,22 @@ The European Convention on Human Rights provides critical protections applicable
   - **Article 25 -- Data Protection by Design:** Requires that digital identity systems implement data protection principles (minimization, purpose limitation, storage limitation) from the design stage.
   - **Article 35 -- Data Protection Impact Assessment:** Processing of biometric data for identification purposes triggers the mandatory DPIA requirement.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Berlaymont_EU_Building-Brussels.jpg/1280px-Berlaymont_EU_Building-Brussels.jpg" alt="The European Commission in Brussels, which proposed the European Digital Identity Wallet under eIDAS 2.0" loading="lazy" />
+<figcaption>The European Commission in Brussels, which proposed the European Digital Identity Wallet under eIDAS 2.0<span class="credit">acediscovery, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_EU_Building-Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Key Case Law and Decisions
 
 - **S. and Marper v. United Kingdom (ECtHR, Grand Chamber, 2008):** The landmark decision establishing that blanket biometric data retention violates Article 8 ECHR, with direct implications for the design of national identity databases.
 - **CJEU, Joined Cases C-511/18, C-512/18 and C-520/18, La Quadrature du Net (2020):** The CJEU ruled that generalized and indiscriminate retention of identity-linked metadata violates EU fundamental rights, establishing principles applicable to digital identity transaction logging.
 - **CJEU, Case C-205/21, Ministerstvo na vatreshnite raboti (2023):** The CJEU ruled on the conditions for police use of biometric identification databases, requiring that access be limited to cases of genuine and present or foreseeable serious threat, proportionate, and subject to judicial or independent review.
 - **EDPB Opinion on EUDI Wallet (2024):** The European Data Protection Board adopted an opinion on the implementing acts for the EUDI Wallet, emphasizing the need for strong unlinkability (preventing correlation of wallet transactions), user consent for each disclosure, and prohibition of centralized transaction logging by wallet providers.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="The courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The courtroom of the European Court of Human Rights in Strasbourg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

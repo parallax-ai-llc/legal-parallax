@@ -4,7 +4,8 @@ name: "電気自動車規制：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "環境法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg/1280px-Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg"
+imageCredit: "Alexander Migl, <a href=\"https://commons.wikimedia.org/wiki/File:Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Electric_vehicle"
 lastUpdated: "2026-03-16"
@@ -90,6 +91,11 @@ EU最大の自動車市場であり主要自動車メーカー（Volkswagen、BM
 
 ドイツのEV補助金の状況は劇的な変化を遂げてきた：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Car2Go_Charging_Station_Stuttgart_2013_01.jpg/1280px-Car2Go_Charging_Station_Stuttgart_2013_01.jpg" alt="シュトゥットガルトの公共充電所に並ぶ電気カーシェア車両。" loading="lazy" />
+<figcaption>シュトゥットガルトの公共充電所に並ぶ電気カーシェア車両。<span class="credit">Julian Herzog (Website), <a href="https://commons.wikimedia.org/wiki/File:Car2Go_Charging_Station_Stuttgart_2013_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 - **Umweltbonus（環境ボーナス、2016年-2023年）：** ドイツはバッテリー電気自動車に対し最大6,750ユーロの購入補助金（連邦4,500ユーロ＋メーカー負担2,250ユーロ）を提供していた。同プログラムは連邦憲法裁判所の判決（BVerfG, 2 BvF 1/22, 2023年11月15日）に従い2023年12月17日に突然終了した。同判決は政府によるパンデミック復興資金600億ユーロの再配分を違憲と判断し、補助金削減を必要とする財政危機を引き起こした。
 - **社用車税制優遇（所得税法第6条(1)第4号）：** 税込定価70,000ユーロ以下のEVは0.25%の軽減社用車税率の恩恵を受ける（ICE車の1%に対して）。ドイツでは新車登録の60%以上がフリート車両であるため、社用車の電動化は重要な政策手段となっている。
 - **KfW充電インフラプログラム：** 国営のKfW開発銀行は、民間住宅設置に対する充電ポイント1か所当たり最大9,600ユーロの補助を含む複数回の充電インフラ助成を管理してきた。
@@ -110,6 +116,11 @@ EU最大の自動車市場であり主要自動車メーカー（Volkswagen、BM
 ### EU規制枠組み
 
 EUのEV規制体系は複数の相互に関連する法令から構成される：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="ブリュッセルの欧州委員会本部ベルレモン・ビル。" loading="lazy" />
+<figcaption>ブリュッセルの欧州委員会本部ベルレモン・ビル。<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 - **Regulation (EU) 2023/851（CO2排出基準）：** Regulation (EU) 2019/631を改正し、車両全体の平均排出目標を確立：2025年までに新車について93.6 g CO2/km（2021年基準から15%削減）、2030年までに49.5 g CO2/km（55%削減）、2035年までに0 g CO2/km（100%削減）。第14a条は2026年にカーボンニュートラル燃料（eフューエル）の貢献度を評価する見直しを義務付けており、2035年以降にそのような燃料のみで走行する車両の登録を許可する実施法の可能性がある。
 - **Regulation (EU) 2023/1542（EUバッテリー規則）：** 指令2006/66/ECに代わり、バッテリーの包括的なライフサイクル要件を確立している。義務的なカーボンフットプリント宣言（2025年2月から）、最小リサイクル材料含有率閾値（2031年までにコバルト16%、リチウム6%、ニッケル6%、2036年までにコバルト26%、リチウム12%、ニッケル15%に引き上げ）、バッテリーサプライチェーンのデューデリジェンス義務、すべてのEVバッテリーに対するデジタルバッテリーパスポート（2027年2月から）、回収・リサイクル目標を含む。

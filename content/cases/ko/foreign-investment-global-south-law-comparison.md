@@ -4,7 +4,8 @@ name: "외국인직접투자 규제: 글로벌 남반구 법률 비교"
 date: "2026-03-17"
 nationality: "글로벌 남반구"
 occupation: ["법률 분석", "비교법", "투자법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Makati_Skyline_August_2020.jpg/1280px-Makati_Skyline_August_2020.jpg"
+imageCredit: "PHCuber, <a href=\"https://commons.wikimedia.org/wiki/File:Makati_Skyline_August_2020.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_direct_investment"
 lastUpdated: "2026-03-17"
@@ -83,6 +84,11 @@ FDI 정책은 두 가지 승인 경로를 지정한다:
 
 나이지리아의 외국인 투자 체계는 나이지리아투자촉진위원회(NIPC)법 1995(Cap N117, LFN 2004), 회사 및 관련 사항법 2020(CAMA 2020), 그리고 외국환(감시 및 기타 규정)법 1995를 통해 운영된다. NIPC법은 나이지리아투자촉진위원회를 투자 등록을 위한 원스톱 기관으로 설립하였으며, 자본 및 수익의 자유태환통화로의 무조건적 본국 송금 보장(제24조), 공정한 보상을 수반한 국익을 위한 경우를 제외한 국유화 및 수용으로부터의 보호(제25조), 그리고 ICSID, UNCITRAL 또는 양자 또는 다자 협정에 따른 분쟁 해결 접근(제26조)을 제공한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Lagos_skyline_with_marina.jpg/1280px-Lagos_skyline_with_marina.jpg" alt="나이지리아의 경제 중심지 라고스의 스카이라인" loading="lazy" />
+<figcaption>나이지리아의 경제 중심지 라고스의 스카이라인<span class="credit">kopee15, <a href="https://commons.wikimedia.org/wiki/File:Lagos_skyline_with_marina.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 그러나 NIPC법 제17조와 나이지리아 석유가스 산업 현지조달법(NOGICD, 2010)은 현지조달 요건을 부과한다. NOGICD는 석유가스 계약에서 나이지리아 기업에 우선적 고려를 부여하도록 의무화하고, 최소 나이지리아 콘텐츠 수준(예: 엔지니어링 설계 80%, 가공 및 용접 90%)을 요구하며, 나이지리아콘텐츠개발감시위원회(NCDMB)를 설립하였다.
 
 석유산업법 2021(PIA)은 상류, 중류 및 하류 석유가스 부문을 개혁하여 나이지리아상류석유규제위원회(NUPRC)를 설립하고, 운영비의 3%로 자금을 조달하는 지역사회개발신탁을 요구하였다. 상류 석유 부문에 대한 외국인 참여는 나이지리아에서 설립된 회사를 통해서만 가능하다.
@@ -131,6 +137,11 @@ CAMA 2020은 회사법을 현대화하여 1인 회사, 유한책임조합, 기�
 ### 인도네시아
 
 인도네시아의 외국인 투자 제도는 고용창출에 관한 옴니버스법(Undang-Undang Cipta Kerja, 법률 11/2020, 2022년 정부긴급대체법률 2호로 개정, 법률 6/2023으로 비준)에 의해 근본적으로 재편되었다. 전통적인 네거티브 투자 목록(Daftar Negatif Investasi, DNI)은 2021년 대통령령 10호(투자사업분야에 관한 대통령규정, 대통령령 49/2021로 개정)에 따른 위험 기반 인허가 체계로 대체되었으며, 사업 부문을 우선, 개방, 폐쇄 범주로 분류하고 외국인 지분에 대한 특정 조건을 부과한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Jakarta_skyline_2.jpg" alt="자카르타 스카이라인" loading="lazy" />
+<figcaption>자카르타 스카이라인<span class="credit">Stenly Lam, <a href="https://commons.wikimedia.org/wiki/File:Jakarta_skyline_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 주요 특징은 다음과 같다:
 

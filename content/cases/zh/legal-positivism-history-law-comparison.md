@@ -4,7 +4,8 @@ name: "法律实证主义：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "法哲学"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Leviathan_frontispiece_cropped_British_Library.jpg/1280px-Leviathan_frontispiece_cropped_British_Library.jpg"
+imageCredit: "Abraham Bosse, <a href=\"https://commons.wikimedia.org/wiki/File:Leviathan_frontispiece_cropped_British_Library.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legal_positivism"
 lastUpdated: "2026-03-16"
@@ -84,6 +85,11 @@ lastUpdated: "2026-03-16"
 
 奥斯曼帝国的《美杰勒》（*Majallat al-Ahkam al-'Adliyya*，1869-1876年），在艾哈迈德·杰夫代特帕夏的主持下编纂，代表了伊斯兰法律传统中一个里程碑式的实证主义项目。哈奈菲学派法学文献中的伊斯兰商法和民法规则首次被提取出来，编纂为按欧洲体例组织的1,851条系统法典。《美杰勒》承认其在传统教法学中的渊源，但其形式明显是实证主义的：法律作为制定文本，而非活的学术传统。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Ahmed_Cevdet_Pasha.jpg" alt="主持起草奥斯曼民法典《马雅拉》(Mecelle)委员会的艾哈迈德·杰夫代特帕夏" loading="lazy" />
+<figcaption>主持起草奥斯曼民法典《马雅拉》(Mecelle)委员会的艾哈迈德·杰夫代特帕夏。<span class="credit">Osman Nuri, <a href="https://commons.wikimedia.org/wiki/File:Ahmed_Cevdet_Pasha.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 中世纪欧洲传统
 
 ### 唯意志论与唯智论
@@ -93,6 +99,11 @@ lastUpdated: "2026-03-16"
 ### 帕多瓦的马尔西利奥
 
 帕多瓦的马尔西利奥（约1275-1342年）在《和平的卫士》（*Defensor Pacis*，1324年）中提出了中世纪思想中最明确的实证主义法律理论之一。马尔西利奥将法律定义为人类立法者（人民或其代表）发出的、由统治者执行的强制性命令。他拒绝将法律等同于正义或理性，主张使一项规则成为法律的不是其与道德原则的符合，而是其由合法权威制定并以强制制裁为后盾。马尔西利奥的理论比奥斯汀的命令论早了五个世纪。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Marsilius%2C_Defensor_pacis%2C_Basel_1522.jpg/1280px-Marsilius%2C_Defensor_pacis%2C_Basel_1522.jpg" alt="帕多瓦的马西略《和平的保卫者》1522年巴塞尔版扉页" loading="lazy" />
+<figcaption>帕多瓦的马西略《和平的保卫者》1522年巴塞尔版扉页。<span class="credit">Marsilius of Padua, <a href="https://commons.wikimedia.org/wiki/File:Marsilius,_Defensor_pacis,_Basel_1522.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 中世纪版的欧蒂弗伦困境
 
@@ -108,17 +119,37 @@ lastUpdated: "2026-03-16"
 
 托马斯·霍布斯（1588-1679年）是从前现代唯意志论到现代法律实证主义之间的关键桥梁。在《利维坦》（*Leviathan*，1651年）中，霍布斯主张在自然状态下没有法律、没有正义、没有财产——只有一切人对一切人的战争。法律只有通过主权者的命令才能存在，其效力完全取决于主权者的权威，而非其道德内容。"Auctoritas, non veritas, facit legem"——"权威而非真理创造法律"（《利维坦》第26章）。虽然霍布斯保留了最低限度的自然法框架（自然法作为导向和平的理性定理），但其实践结论是完全实证主义的：主权者的命令是联邦体内是非的衡量标准。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d8/Thomas_Hobbes_%28portrait%29.jpg" alt="约翰·迈克尔·赖特所绘托马斯·霍布斯像" loading="lazy" />
+<figcaption>约翰·迈克尔·赖特所绘托马斯·霍布斯像。<span class="credit">John Michael Wright, <a href="https://commons.wikimedia.org/wiki/File:Thomas_Hobbes_(portrait).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 边沁的阐述性法学
 
 杰里米·边沁（1748-1832年）以对布莱克斯通自然法假设的尖锐批判开创了现代实证主义传统。在《政府片论》（*A Fragment on Government*，1776年）中，边沁攻击了布莱克斯通关于违反自然法的人类法律不具效力的论断，认为这混淆了法律实然与法律应然。在其身后出版的《论一般法》（*Of Laws in General*，约1782年撰写）中，边沁将法律系统地分析为主权者意志的表达，区分了"阐述性法学"（描述法律的实然状态）和"评价性法学"（以功利标准评价法律的应然状态）。边沁对自然权利的谴责——"踩在高跷上的废话"（*Anarchical Fallacies*，1796年）——仍然是实证主义对自然法传统最令人难忘的抨击。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c8/Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg" alt="亨利·威廉·皮克斯吉尔所绘杰里米·边沁像" loading="lazy" />
+<figcaption>亨利·威廉·皮克斯吉尔所绘杰里米·边沁像。<span class="credit">Henry William Pickersgill, <a href="https://commons.wikimedia.org/wiki/File:Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 奥斯汀的命令论
 
 约翰·奥斯汀（1790-1859年）在《法理学的范围》（*The Province of Jurisprudence Determined*，1832年）中将边沁的洞见系统化为第一个全面的实证主义法学。奥斯汀将法律（严格意义上的）定义为：（1）一项命令（2）由主权者发出（3）对处于服从状态的个人或群体（4）以制裁威胁为后盾。主权者被定义为一个确定的人类上级，从特定社会的大多数成员那里获得习惯性服从，但自身不习惯性服从任何其他人类上级。奥斯汀严格区分了实在法与实在道德、神法和习惯规则，主张只有主权者的命令才构成严格意义上的法律。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d9/John_Austin.jpg" alt="《法理学范围之限定》(1832年)的作者约翰·奥斯丁" loading="lazy" />
+<figcaption>《法理学范围之限定》(1832年)的作者约翰·奥斯丁。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:John_Austin.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 凯尔森的纯粹法学
 
 汉斯·凯尔森（1881-1973年）在二十世纪发展了最严谨、最系统的实证主义法学理论。在《纯粹法学》（*Reine Rechtslehre*，1934年初版；1960年第二版）中，凯尔森寻求建立一门净化了所有政治、社会学和道德考量的法律科学。对凯尔森而言，法律是一个等级组织的规范体系（Sollen，"应然"命题）：每一规范从授权其创设的更高规范中获得效力，向上追溯至一个假设性的基本规范（Grundnorm），它是被预设的，而非被制定的。凯尔森既拒绝自然法（因其混淆法律与道德），也拒绝奥斯汀的命令论（因其将法律还原为权力事实），坚持认为法律的规范性——其"应然"特征——必须作为一个不可还原的范畴被认真对待。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Hans_Kelsen.jpg" alt="纯粹法学的创立者汉斯·凯尔森" loading="lazy" />
+<figcaption>纯粹法学的创立者汉斯·凯尔森。<span class="credit">Georg Fayer, <a href="https://commons.wikimedia.org/wiki/File:Hans_Kelsen.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 哈特的规则实证主义
 

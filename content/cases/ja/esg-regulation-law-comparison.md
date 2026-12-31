@@ -4,7 +4,8 @@ name: "ESG開示規制：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "コーポレートガバナンス"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg/1280px-Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg"
+imageCredit: "David (Flickr user: dbking), <a href=\"https://commons.wikimedia.org/wiki/File:Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters,_Washington,_D.C.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Environmental,_social,_and_corporate_governance"
 lastUpdated: "2026-03-16"
@@ -131,6 +132,11 @@ SEC規則は業界団体（SECが法定権限を超えたと主張）と環境�
 
 2022年12月14日に採択されたCSRD（Directive 2022/2464）はEUのサステナビリティ報告を根本的に改革した。CSRDはNFRDを置き換え・拡大し、義務的報告の対象をNFRDの約11,700社から約50,000社に拡大している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="ブリュッセルの欧州委員会本部ベルレモン・ビル。" loading="lazy" />
+<figcaption>ブリュッセルの欧州委員会本部ベルレモン・ビル。<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 段階的適用
 
 | 段階 | 適用日 | 対象企業 |
@@ -175,6 +181,11 @@ Regulation (EU) 2020/852は環境的にサステナブルな経済活動のた�
 ### ECHRの側面
 
 ECtHRはESG開示を直接扱っていないが、第8条（私生活および家族生活の権利）および第10条（情報を受ける権利を含む表現の自由）に基づく環境情報権に関する判例は、企業の環境データへのアクセスを支持している。Guerra v. Italy (1998)において、裁判所は国が影響を受ける地域社会に環境情報を提供する積極的義務を有すると判示し、この原則は企業のサステナビリティ開示にまで拡大され得るものである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/KlimaSeniorinnen_vor_dem_dem_Europ%C3%A4ischen_Gerichtshof_f%C3%BCr_Menschenrechte.jpg" alt="2024年に気候保護義務について判断した欧州人権裁判所前のクリマ・ゼニオリンネンのメンバー。" loading="lazy" />
+<figcaption>2024年に気候保護義務について判断した欧州人権裁判所前のクリマ・ゼニオリンネンのメンバー。<span class="credit">Womenforwiki (wfw), <a href="https://commons.wikimedia.org/wiki/File:KlimaSeniorinnen_vor_dem_dem_Europ%C3%A4ischen_Gerichtshof_f%C3%BCr_Menschenrechte.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

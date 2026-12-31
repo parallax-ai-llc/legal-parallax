@@ -4,7 +4,8 @@ name: "군민관계: 글로벌 사우스 법적 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법적 분석", "비교법", "안보법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Chinese_honor_guard_in_column_070322-F-0193C-014.JPEG/1280px-Chinese_honor_guard_in_column_070322-F-0193C-014.JPEG"
+imageCredit: "Staff Sgt. D. Myles Cullen (USAF), <a href=\"https://commons.wikimedia.org/wiki/File:Chinese_honor_guard_in_column_070322-F-0193C-014.JPEG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Civil%E2%80%93military_relations"
 lastUpdated: "2026-03-17"
@@ -107,6 +108,11 @@ PLA의 국내 안보 역할은 무장경찰(PAP, 中国人民武装警察部队)
 
 브라질의 군정(1964-1985)은 제도적 군사통치를 특징으로 하며 -- 결정은 단일 독재자가 아닌 군 고위지도부가 집단적으로 내렸고, 5명의 군 대통령 간의 통제된 승계를 통해 권력이 이양되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Deposi%C3%A7%C3%A3o_do_Governo_Jo%C3%A3o_Goulart_%E2%80%93_Golpe_de_1964_10.tif/lossy-page1-1280px-Deposi%C3%A7%C3%A3o_do_Governo_Jo%C3%A3o_Goulart_%E2%80%93_Golpe_de_1964_10.tif.jpg" alt="1964년 주앙 굴라르 대통령을 축출한 쿠데타 당시 거리에 배치된 군 병력" loading="lazy" />
+<figcaption>1964년 주앙 굴라르 대통령을 축출한 쿠데타 당시 거리에 배치된 군 병력<span class="credit">Milton, <a href="https://commons.wikimedia.org/wiki/File:Deposi%C3%A7%C3%A3o_do_Governo_Jo%C3%A3o_Goulart_%E2%80%93_Golpe_de_1964_10.tif">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **제142조와 "조정 권력" 논쟁:** 1988년 헌법 제142조는 다음과 같이 규정한다: "해군, 육군 및 공군으로 구성되는 군은 대통령의 최고 권위 하에 위계와 규율에 기초하여 조직되는 영구적이고 정규적인 국가기관이며, 조국 방위, 헌법적 권력기관의 보장(garantia dos poderes constitucionais), 그리고 이들 중 어느 하나의 주도로 법과 질서를 위한 것이다." "헌법적 권력기관의 보장"이라는 문구는 일부 군사적·보수적 행위자에 의해 헌법적 위기에서 군이 개입할 헌법적 위임으로 해석되었는데 -- 이는 제국 시대의 "조정 권력"(poder moderador)의 현대판이다. 연방대법원(STF)은 ADPF 519 (2020)에서 제142조가 "조정적" 군사개입을 허용하지 않으며 군은 민간 헌법 권위에 종속된다고 판시하였다.
 
 **국가진실위원회(Comissao Nacional da Verdade, CNV, 2012-2014):** 법률 12.528/2011에 의해 설립된 CNV는 1946-1988년 기간, 특히 군사독재(1964-1985) 기간의 인권침해를 조사하였다. CNV는 434건의 살해 및 실종을 기록하고, 377명의 가해자를 특정하며, 1979년 사면법(Lei de Anistia, Law 6.683/1979)의 폐지를 권고하였다. 그러나 STF는 이전에 ADPF 153 (2010)에서 사면법을 인용하였으며, 이는 브라질의 사면법이 미주인권협약을 위반한다고 판시한 미주인권재판소의 *Gomes Lund v. Brazil* (2010) 판결과 대비된다.
@@ -148,6 +154,11 @@ PLA의 국내 안보 역할은 무장경찰(PAP, 中国人民武装警察部队)
 필리핀 군부는 마르코스 시대 이래 성공적 쿠데타 없이 반복적으로 정치에 개입하였다:
 
 **마르코스 계엄령(1972-1981/1986):** 마르코스 대통령은 공산주의 및 무슬림 분리주의 위협을 원용하여 포고령 제1081호(1972년 9월 21일)로 계엄령을 선포하였다. 대법원은 *Aquino v. Enrile* (G.R. No. L-35546, 1972)에서 처음에 계엄령 선포에 대한 심사를 거부하였다. 계엄령은 1981년 명목상 해제되었으나 1973년 헌법 수정조항 6을 통해 대통령에게 입법권을 부여하여 권위주의 통치가 계속되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Spirit_of_EDSA_Monument%2C_Makati_City%2C_Jul_2024.jpg/1280px-The_Spirit_of_EDSA_Monument%2C_Makati_City%2C_Jul_2024.jpg" alt="1986년 피플 파워 혁명을 기리는 EDSA 정신 기념비" loading="lazy" />
+<figcaption>1986년 피플 파워 혁명을 기리는 EDSA 정신 기념비<span class="credit">Ralff Nestor Nacor, <a href="https://commons.wikimedia.org/wiki/File:The_Spirit_of_EDSA_Monument,_Makati_City,_Jul_2024.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **1986년 이후 쿠데타 시도:** 군부는 아키노 및 라모스 행정부(1986-1998)에 대해 최소 9차례의 쿠데타를 시도하였으며, 가장 심각한 것은 미 공군의 지원을 필요로 한 1989년 12월의 군개혁운동(RAM) 분파에 의한 시도였다. 2003년 오크우드 반란(안토니오 트릴라네스 해군 중위 주도)과 2007년 마닐라 페닌슐라 사건은 군의 정치적 성향을 추가로 보여주었다.
 

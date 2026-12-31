@@ -4,7 +4,8 @@ name: "人質事件：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "国際安全保障", "テロ対策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Iran_hostage_crisis_-_Iraninan_students_comes_up_U.S._embassy_in_Tehran.jpg/1280px-Iran_hostage_crisis_-_Iraninan_students_comes_up_U.S._embassy_in_Tehran.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Iran_hostage_crisis_-_Iraninan_students_comes_up_U.S._embassy_in_Tehran.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hostage"
 lastUpdated: "2026-03-11"
@@ -89,6 +90,11 @@ lastUpdated: "2026-03-11"
 
 米国は人質状況に関して公式に無譲歩政策を維持しており、大統領令12333に明記され、その後の政権により再確認されている。大統領政策指令PPD-30（2015年）はこの政策を正式化するとともに、人質回復のための省庁間の枠組みを確立した。この政策はテロ組織への身代金の支払いを禁止しているが、政府が外交的交渉や捕虜交換に従事することを妨げるものではない。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg/1280px-Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg" alt="人質問題担当大統領特使室を擁する米国務省本部、ハリー・S・トルーマン・ビル。" loading="lazy" />
+<figcaption>人質問題担当大統領特使室を擁する米国務省本部、ハリー・S・トルーマン・ビル。<span class="credit">U.S. Department of State, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building,_Washington,_D.C.,_spring_2024_-_15.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -114,6 +120,11 @@ lastUpdated: "2026-03-11"
 
 **ミュンヘンオリンピック事件（1972年）：** 第239b条より前の出来事であるが、1972年のミュンヘンオリンピックにおけるパレスチナの「黒い九月」組織によるイスラエル選手団11人の人質拘束と殺害は、ドイツのテロ対策法と政策に深い影響を与えた。フュルステンフェルトブルック空港での救出作戦の失敗は、ドイツのエリートテロ対策部隊GSG 9の創設に直接つながった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/D-ABCE_B737-230C_Lufthansa_MAN_24OCT75_%286141698947%29.jpg/1280px-D-ABCE_B737-230C_Lufthansa_MAN_24OCT75_%286141698947%29.jpg" alt="1975年のルフトハンザ機ボーイング737「ランツフート」。1977年10月に181便としてハイジャックされ、モガディシュでGSG 9に解放された。" loading="lazy" />
+<figcaption>1975年のルフトハンザ機ボーイング737「ランツフート」。1977年10月に181便としてハイジャックされ、モガディシュでGSG 9に解放された。<span class="credit">Ken Fielding, <a href="https://commons.wikimedia.org/wiki/File:D-ABCE_B737-230C_Lufthansa_MAN_24OCT75_(6141698947).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### テロ組織に関する規定
 
 StGB第129a条および第129b条（Bildung terroristischer Vereinigungen）は、テロ組織への加入および支援に対する追加的な罰則を規定している。テロ組織の活動の一環として行われた人質事件は、第239b条と第129a条の双方に基づく累積的な起訴となり、潜在的な量刑を大幅に引き上げる。
@@ -134,6 +145,11 @@ StGB第129a条および第129b条（Bildung terroristischer Vereinigungen）は�
 
 **第8条（引き渡すか訴追するか）：** 容疑者が所在する領域の締約国は、引き渡さない場合、訴追のために管轄当局に事件を付託しなければならない。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg/1280px-Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg" alt="1979年に人質行為防止条約が採択されたニューヨークの国連総会議場ビル。" loading="lazy" />
+<figcaption>1979年に人質行為防止条約が採択されたニューヨークの国連総会議場ビル。<span class="credit">Jakub Hałun, <a href="https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations,_New_York_City,_20231001_1103_1006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 欧州人権裁判所
 
 **Isayeva v. Russia（申立番号57950/00、2005年）：** 裁判所はチェチェン紛争中のロシア軍事作戦に関連して第2条違反を認定し、人質救出作戦における国家の武力行使は絶対的に必要かつ比例的でなければならないと確立した。人質がいる地域での軍事兵器の無差別使用は、生命を保護する積極的義務に違反した。
@@ -141,6 +157,11 @@ StGB第129a条および第129b条（Bildung terroristischer Vereinigungen）は�
 **Finogenov and Others v. Russia（申立番号18299/03、2011年）：** 2002年のモスクワ劇場人質事件に関する事案であり、ロシア特殊部隊がチェチェン武装勢力による包囲を終結させるために無力化化学剤を使用し、約130人の人質が死亡した。裁判所は第2条違反を認定したが、それはガスの使用の決定（これは国家の評価の余地の範囲内にあった）のためではなく、不十分な医療計画および不十分な救出後の医療支援のためであった。
 
 **Tagayeva and Others v. Russia（申立番号26562/07、2017年）：** 2004年のベスラン学校占拠事件に関する事案であり、裁判所はその実体的側面および手続的側面の双方において第2条違反を認定し、ロシア当局が救出作戦において不均衡な武力（戦車および気化爆弾ロケットを含む）を使用し、事件の適切な調査を行わなかったと判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の大法廷。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の大法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EUテロ対策指令2017/541
 

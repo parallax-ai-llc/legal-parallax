@@ -4,7 +4,8 @@ name: "十二铜表法：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "罗马法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/Twelve_Tables_Engraving.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Twelve_Tables_Engraving.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Twelve_Tables"
 lastUpdated: "2026-03-16"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-16"
 
 十二铜表法中最具争议的条款涉及债务奴役（nexum），与美索不达米亚的做法进行比较尤其具有启发性。汉谟拉比法典第115-119条规范了扣押债务人本人或其家庭成员作为担保的行为。第117条规定："如果一个人因债务被扣押并将其妻子、儿子或女儿出卖或送去服役，他们应在买主或债权人家中劳作三年；第四年应恢复其自由。"这种三年的债务劳役期限与十二铜表法的严酷形成鲜明对比，后者允许债权人在六十天的公开展示期（第三表第3-5条）后，将债务人卖到国外为奴（trans Tiberim），或者根据奥卢斯·格利乌斯（Noctes Atticae 20.1.47-52）报告的古代解释，在多个债权人之间分割债务人的身体——尽管这一条款（第三表第6条，"tertiis nundinis partis secanto"）是否曾被字面适用自古以来就有争论。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="卢浮宫的《汉谟拉比法典》石碑。" loading="lazy" />
+<figcaption>卢浮宫的《汉谟拉比法典》石碑。<span class="credit">anonymous, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 程序上的平行
 
 美索不达米亚的审判程序，正如古巴比伦时期的文献所描述的，与罗马法律诉讼制度有某些共同特征。两者都要求在指定权力机关（巴比伦法官或罗马裁判官）面前正式启动诉讼程序，两者都高度依赖宣誓作为证据程序，两者都对败诉方因提起虚假诉讼而施加惩罚。汉谟拉比法典第1条——"如果一个人指控另一个人犯有谋杀罪但不能证明，指控者将被处死"——确立了对虚假指控的责任原则，这一原则在第八表中引用的calumnia程序中找到了罗马的对应。
@@ -43,6 +49,11 @@ lastUpdated: "2026-03-16"
 ### 政治背景：等级冲突
 
 十二铜表法的创立必须在等级冲突（公元前494-287年）的背景下理解，这是罗马平民争取与贵族法律和政治平等的长期斗争。根据李维（Ab Urbe Condita 3.31-37）和狄奥尼修斯（Roman Antiquities 10.56-60）保存的传统记载，公元前462年，一位名叫盖乌斯·特伦提利乌斯·哈尔萨的保民官提议将法律写成文字，以限制贵族对法律解释的垄断。经过十年的政治斗争，公元前451年任命了一个十人委员会（decemviri），由阿庇乌斯·克劳狄乌斯·克拉苏斯领导。第一个委员会制定了十个表；公元前450年的第二个委员会又增加了两个表。第二个委员会变成了暴政并被推翻，但法律本身被恢复的执政官政府所确认。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Forum_romanum_6k_%285760x2097%29.jpg/1280px-Forum_romanum_6k_%285760x2097%29.jpg" alt="曾公布《十二铜表法》的古罗马广场。" loading="lazy" />
+<figcaption>曾公布《十二铜表法》的古罗马广场。<span class="credit">BeBo86, <a href="https://commons.wikimedia.org/wiki/File:Forum_romanum_6k_(5760x2097).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 现代学术研究，特别是艾伦·沃森的《十二铜表法时代的罗马》（1975年）和迈克尔·H·克劳福德的《罗马法规》（1996年），质疑了传统记载中许多细节的历史真实性，但接受了法典编纂的基本事实。关于罗马使团在起草铜表法前被派往雅典研究梭伦法律的传说（李维3.31.8）一般被认为是虚构的，尽管包括弗里茨·舒尔茨在内的一些学者在具体条款中发现了可能的希腊影响。
 
@@ -72,6 +83,11 @@ lastUpdated: "2026-03-16"
 
 唐律（公元653年）代表了法家之法与儒家之礼的成熟结合。其程序条款虽然在形式上与罗马的法律诉讼不同，但起着创造有序、可预测的司法程序的类似功能。例如，唐律第484条建立了正式的上诉等级制度：从县到州/府到刑部再到皇帝，对不当拒绝受理上诉的官员处以惩罚。罗马的向人民上诉（provocatio ad populum）以及后来在元首制下建立的上诉制度具有类似的结构目的。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Tang_l%C3%BC_shu_%E5%94%90_%E5%BE%8B_%E7%96%8F._-_btv1b100974994.jpg/1280px-Tang_l%C3%BC_shu_%E5%94%90_%E5%BE%8B_%E7%96%8F._-_btv1b100974994.jpg" alt="《唐律疏议》刻本。" loading="lazy" />
+<figcaption>《唐律疏议》刻本。<span class="credit">Bibliothèque nationale de France, <a href="https://commons.wikimedia.org/wiki/File:Tang_l%C3%BC_shu_%E5%94%90_%E5%BE%8B_%E7%96%8F._-_btv1b100974994.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 东亚的债务与奴役
 
 中国法律在债务奴役方面采取了与美索不达米亚或罗马法截然不同的方法。唐律本身不承认债务奴隶制，尽管"良民"（liangmin）和"贱民"（jianmin）的区分创造了事实上的阶层分化。人口买卖受到管理而非禁止：唐律第198条对强行将自由人卖为奴隶者处以惩罚，但在饥荒时期的自愿自卖在实践中虽未获正式认可却被容忍。
@@ -98,6 +114,11 @@ lastUpdated: "2026-03-16"
 
 后罗马时期出现的日耳曼法典作为习惯法转化为成文法的例子，提供了与十二铜表法最直接的欧洲对应。与十二铜表法类似，《萨利克法典》（Lex Salica，约507-511年）是通过社区审议过程产生的（尽管是在王室赞助下而非通过阶级冲突），而且与十二铜表法类似，它主要涉及程序、侵权和继承，而非试图全面规范所有社会关系。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/38/St._Gallen_Stiftsbibliothek%2C_Cod._Sang._731%2C_S._235.jpg" alt="圣加仑修道院图书馆藏《萨利克法典》抄本。" loading="lazy" />
+<figcaption>圣加仑修道院图书馆藏《萨利克法典》抄本。<span class="credit">Stiftsbibliothek St. Gallen, <a href="https://commons.wikimedia.org/wiki/File:St._Gallen_Stiftsbibliothek,_Cod._Sang._731,_S._235.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 赔偿制度与罗马侵权法
 
 日耳曼的赔偿金（bot/wergild）制度和第八表的罗马侵权罚则代表了同一问题的两种不同解决方案：如何用有规范的赔偿取代私人复仇。十二铜表法的固定罚金（自由人骨折300阿斯，奴隶150阿斯）在结构上与《萨利克法典》的赔偿清单完全相同：击打自由人头部致脑浆外露15索利迪（第十七章第5条），伤口露骨35索利迪（第十七章第7条）。两种制度都根据伤害严重程度和被害人身份分级赔偿，两者都保留了同态复仇（或血亲仇杀）作为赔偿失败时的备选方案。
@@ -111,6 +132,11 @@ lastUpdated: "2026-03-16"
 ### 盎格鲁-撒克逊法典与十二铜表法
 
 盎格鲁-撒克逊法典与十二铜表法有一种家族相似性，两者都是以口头法律文化为主的社会向文字化过渡的产物。《埃塞尔伯特法典》（约公元602年）与十二铜表法类似，主要是一份赔偿清单而非全面的法典。砍断拇指的赔偿金为20先令（第54条）；射箭指9先令（第56条）；小指6先令（第60条）。这种对身体各部位精确估价的做法让人回想起十二铜表法的分级伤害条款和美索不达米亚法典逐肢计价的方式。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Law_of_%C3%86thelberht.jpg" alt="《罗切斯特文本》中《埃塞尔伯特法典》的开篇。" loading="lazy" />
+<figcaption>《罗切斯特文本》中《埃塞尔伯特法典》的开篇。<span class="credit">Ernulf, bishop of Rochester, <a href="https://commons.wikimedia.org/wiki/File:Law_of_%C3%86thelberht.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 令状制度与程序形式主义
 

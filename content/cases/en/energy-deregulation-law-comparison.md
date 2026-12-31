@@ -4,7 +4,8 @@ name: "Energy Deregulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Energy Law", "Regulatory Policy", "Market Competition"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/KEPCO-Bldg-02.jpg/1280px-KEPCO-Bldg-02.jpg"
+imageCredit: "J o, <a href=\"https://commons.wikimedia.org/wiki/File:KEPCO-Bldg-02.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deregulation"
 lastUpdated: "2026-03-11"
@@ -77,6 +78,11 @@ The United States operates the world's most complex energy regulatory system, re
 
 The California crisis remains the defining cautionary tale of energy deregulation:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Enron_Complex.jpg/1280px-Enron_Complex.jpg" alt="The former Enron headquarters in Houston; Enron's market manipulation fueled the California crisis." loading="lazy" />
+<figcaption>The former Enron headquarters in Houston; Enron's market manipulation fueled the California crisis.<span class="credit">Alex, <a href="https://commons.wikimedia.org/wiki/File:Enron_Complex.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 - California's restructuring law (AB 1890, 1996) froze retail rates while deregulating wholesale markets
 - Wholesale prices surged from approximately $30/MWh to over $300/MWh during 2000-2001
 - Market manipulation by Enron and other traders exacerbated price spikes through strategies including "Fat Boy," "Death Star," and "Get Shorty"
@@ -89,6 +95,11 @@ The California crisis remains the defining cautionary tale of energy deregulatio
 ### Texas Winter Storm Uri (2021)
 
 The February 2021 winter storm exposed critical vulnerabilities in Texas's deregulated electricity market. ERCOT experienced a cascading generation failure as extreme cold disabled natural gas, wind, and nuclear facilities simultaneously. Wholesale prices reached the $9,000/MWh cap for several consecutive days. The crisis resulted in an estimated 246 deaths, approximately $195 billion in damages, and the bankruptcy of Brazos Electric Power Cooperative and retail provider Griddy. Texas subsequently enacted SB 3 (2021) mandating weatherization of generation and gas facilities.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Travis_County_Court_House_in_snow_during_the_2021_Texas_power_crisis.jpg/1280px-Travis_County_Court_House_in_snow_during_the_2021_Texas_power_crisis.jpg" alt="The Travis County Courthouse in Austin under snow during the February 2021 Texas power crisis." loading="lazy" />
+<figcaption>The Travis County Courthouse in Austin under snow during the February 2021 Texas power crisis.<span class="credit">Jno.skinner, <a href="https://commons.wikimedia.org/wiki/File:Travis_County_Court_House_in_snow_during_the_2021_Texas_power_crisis.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Germany
 
@@ -105,6 +116,11 @@ Germany implemented comprehensive energy market liberalization beginning in 1998
 ### Market Structure
 
 Germany's electricity retail market features over 1,000 active suppliers competing for approximately 48 million customer accounts. The switching rate -- the percentage of customers who change their electricity supplier annually -- has increased from approximately 6% in 2010 to approximately 14% in 2022, though the "Big Four" (E.ON, RWE, EnBW, Vattenfall) retain collectively approximately 40% of retail market share.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Alpha_Ventus_Windmills.JPG/1280px-Alpha_Ventus_Windmills.JPG" alt="Turbines of alpha ventus, Germany's first offshore wind farm in the North Sea." loading="lazy" />
+<figcaption>Turbines of alpha ventus, Germany's first offshore wind farm in the North Sea.<span class="credit">SteKrueBe, <a href="https://commons.wikimedia.org/wiki/File:Alpha_Ventus_Windmills.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 The wholesale market operates through the European Energy Exchange (EEX, based in Leipzig) for futures and derivatives, and EPEX Spot (based in Paris) for day-ahead and intraday electricity trading. German wholesale prices are coupled with neighboring markets through the EU's single day-ahead coupling (SDAC) mechanism.
 
@@ -123,6 +139,11 @@ The energy crisis triggered by the Russia-Ukraine conflict prompted unprecedente
 ### Three Energy Liberalization Packages
 
 The EU has driven energy market liberalization through three successive legislative packages:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission." loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **First Package (1996/1998):** Directive 96/92/EC (electricity) and Directive 98/30/EC (gas) introduced limited market opening, requiring member states to allow large industrial customers to choose their electricity and gas suppliers.
 

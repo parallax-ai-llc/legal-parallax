@@ -4,7 +4,8 @@ name: "데이터 유출 통지: 다국적 관할권 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["소비자 보호", "프라이버시법", "사이버보안"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg"
+imageCredit: "BalticServers.com, <a href=\"https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Data_breach"
 lastUpdated: "2026-03-11"
@@ -101,6 +102,11 @@ lastUpdated: "2026-03-11"
 - 사고의 성격, 범위, 시기 및 중대한 영향을 기술
 - 사이버보안 위험 관리 프로세스 및 거버넌스에 관한 연례 공시 제공
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="SEC 본부(워싱턴 D.C.). 2023년 규칙은 상장회사가 중대한 사이버보안 사고를 4영업일 안에 공시하도록 한다" loading="lazy" />
+<figcaption>SEC 본부(워싱턴 D.C.). 2023년 규칙은 상장회사가 중대한 사이버보안 사고를 4영업일 안에 공시하도록 한다<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 연방 입법 제정 실패
 
 수차례의 시도에도 불구하고 미국 의회는 포괄적인 연방 데이터 유출 통지법을 제정하지 못하였다. 미국 데이터 프라이버시 보호법(ADPPA)은 2022년 하원 에너지상업위원회를 통과하였으나 본회의 표결에 이르지 못하였다. 주요 장애물로는 주법에 대한 연방 우선적용에 관한 이견(산업계는 우선적용 지지; 소비자 단체는 더 강한 주 기준의 약화에 반대), 민사 소권의 범위, 그리고 더 넓은 보호를 제공하는 CCPA 같은 주법의 처우가 있다.
@@ -162,6 +168,11 @@ GDPR의 유출 통지 체계(제33-34조)는 전 세계적 참조 표준이 되�
 - **사고 통지:** 초기 평가와 함께 72시간
 - **최종 보고서:** 상세한 설명 및 국경 간 영향 평가와 함께 1개월 이내
 - **과태료:** 필수 기관에 대해 최대 1천만 유로 또는 전 세계 연간 총 매출의 2%
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="유럽연합 집행위원회 본부인 브뤼셀의 베를레몽 빌딩" loading="lazy" />
+<figcaption>유럽연합 집행위원회 본부인 브뤼셀의 베를레몽 빌딩<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### e프라이버시 지침 2002/58/EC
 

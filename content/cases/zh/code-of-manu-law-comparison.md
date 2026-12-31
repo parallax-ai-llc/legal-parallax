@@ -4,7 +4,8 @@ name: "《摩奴法典》（摩奴法论）：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "古代法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/1407_CE%2C_Manava-nyaya-sastra-tika_Hindu_law_text_and_commentary%2C_palm_leaf_manuscript%2C_Sanskrit%2C_Bhujimol_script%2C_Malla_kingdom.jpg/1280px-1407_CE%2C_Manava-nyaya-sastra-tika_Hindu_law_text_and_commentary%2C_palm_leaf_manuscript%2C_Sanskrit%2C_Bhujimol_script%2C_Malla_kingdom.jpg"
+imageCredit: "Ramadatta, <a href=\"https://commons.wikimedia.org/wiki/File:1407_CE,_Manava-nyaya-sastra-tika_Hindu_law_text_and_commentary,_palm_leaf_manuscript,_Sanskrit,_Bhujimol_script,_Malla_kingdom.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Manusmriti"
 lastUpdated: "2026-03-16"
@@ -34,6 +35,11 @@ lastUpdated: "2026-03-16"
 
 《摩奴法典》的宇宙论框架——将法律规则嵌入关于创世、宇宙循环和灵魂本质的叙述之中——使其有别于美索不达米亚法典。后者以王权意识形态而非宇宙论来框定法律。汉谟拉比的序言援引安努、恩利尔和马尔杜克等神祇选定他来统治并施行正义，但法典本身是一部实用的法律文件，而非神学论著。相比之下，《摩奴法典》以宇宙的创造开篇（第一章），以灵魂的轮回和解脱之道终篇（第十二章），将法律规则置于全面的形而上学视野之中。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Code_of_Hammurabi_%28Louvre_Sb_8%29-31434550325.jpg/1280px-Code_of_Hammurabi_%28Louvre_Sb_8%29-31434550325.jpg" alt="卢浮宫的《汉谟拉比法典》石碑" loading="lazy" />
+<figcaption>与《摩奴法论》不同，这块巴比伦石碑上的《汉谟拉比法典》将法律置于王权意识形态而非宇宙论之中。<span class="credit">anonymous, <a href="https://commons.wikimedia.org/wiki/File:Code_of_Hammurabi_(Louvre_Sb_8)-31434550325.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 埃及的玛阿特（Ma'at）概念——法老有义务维护的真理、正义与和谐的宇宙秩序——为《摩奴法典》的"法"（dharma）提供了更为接近的对应。与法一样，玛阿特同时包含宇宙秩序和社会秩序、道德义务和法律义务。《普塔霍特普训言》（约公元前2400年）和《阿门涅莫佩训言》（约公元前1100年）阐述了植根于宇宙原理的行为规范，正如《摩奴法典》从宇宙结构中推导社会规则。然而，埃及智慧文学未发展出《摩奴法典》关于王法的章节（第8-9章）中系统性的法典结构，后者涉及证据、程序、合同、财产、人身伤害、盗窃等标准法律主题。
 
 ### 社会分层：瓦尔纳与美索不达米亚阶层
@@ -51,6 +57,11 @@ lastUpdated: "2026-03-16"
 ### 法学方法论：学说汇纂与注释
 
 《摩奴法典》产生了大量注释传统，与保存在《学说汇纂》中的罗马法学传统相平行。最重要的注释家包括梅达蒂蒂（9世纪）、戈文达罗阇（12-13世纪）、库卢卡·巴塔（15世纪，最为广泛使用的注释）和罗格凡南达（17-18世纪）。这些注释家解释、调和和更新《摩奴法典》的条文，正如罗马法学家阐发《十二铜表法》和市民法，博洛尼亚的注释派和评释派解释《民法大全》。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Corpus_iuris_civilis.jpg/1280px-Corpus_iuris_civilis.jpg" alt="1583年刊印的《民法大全》" loading="lazy" />
+<figcaption>《摩奴法论》的注释传统与查士丁尼《学说汇纂》所保存的罗马法学家著述相类似，图为1583年版《民法大全》。<span class="credit">Corpus iuris civilis, <a href="https://commons.wikimedia.org/wiki/File:Corpus_iuris_civilis.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 这种平行延伸到解释方法论。两种传统都发展了调和表面矛盾文本的技术：罗马法学家使用区分（distinctio）、调和和渊源等级；法论注释家采用类似策略，以《摩奴法典》2.14条阐明的原则为指导，即"天启（shruti）与传承（smriti）冲突时，天启优先"。印度教弥曼沙学派的文本分析规则（特别是耆米尼的《弥曼沙经》，约公元前3-1世纪）被诸如Ludo Rocher等学者与罗马法的解释规则（regulae iuris）进行了比较。
 
@@ -116,6 +127,11 @@ lastUpdated: "2026-03-16"
 
 《摩奴法典》传统与普通法之间最直接的互动发生在英国殖民统治印度时期（1757-1947年）。沃伦·黑斯廷斯1772年的《司法计划》确立了印度教法适用于印度教徒、伊斯兰法适用于穆斯林的原则（在家庭、继承和宗教事务方面），而统一的刑法（最终编纂为1860年《印度刑法典》）适用于所有人。这一制度要求英国法官查明和适用"印度教法"——这一任务导致了法论文本的翻译和编纂，始于纳撒尼尔·布拉塞·哈尔赫德1776年的《印度法典》（A Code of Gentoo Laws，基于黑斯廷斯委托编写的梵文摘要的波斯语译本），最终在H.T.科尔布鲁克1810年对弥多伽罗和日遗产法的翻译中达到高潮。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Portrait_of_Warren_Hastings%2C_Esq._MET_DP835548.jpg/1280px-Portrait_of_Warren_Hastings%2C_Esq._MET_DP835548.jpg" alt="根据乔治·斯塔布斯原作制作的沃伦·黑斯廷斯版画肖像" loading="lazy" />
+<figcaption>沃伦·黑斯廷斯1772年的司法计划规定印度教徒的属人事项适用印度教法，从而提升了《摩奴法论》等文献在殖民地法院中的地位。<span class="credit">George Stubbs, <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Warren_Hastings,_Esq._MET_DP835548.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 殖民相遇将法论从一种多元的、基于注释的传统转变为一种固定的、基于先例的体系——学者们称之为通过普通法方法论适用法论文本的英国法院所产生的"盎格鲁-印度教法"。其结果是一种传统学者和英国律师都不会完全认同的混合法学：法论规则从其注释传统中被提取出来，通过普通法具有约束力的先例方法论加以适用。
 
 ### 自然法与法
@@ -127,6 +143,11 @@ lastUpdated: "2026-03-16"
 ## 历史意义与当代遗产
 
 《摩奴法典》在法律史上占有独特而备受争议的地位。作为法论传统最系统性的阐述，它影响了印度次大陆近两千年的治理，并通过殖民相遇塑造了印度、尼泊尔和东南亚印度教社群的现代法律体系。其关于家庭法、继承和社会义务的规定构成了"印度教个人法"的基础，这些法律以经修改和编纂的形式继续适用于数亿人。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Dr._B._R._Ambedkar.jpg/1280px-Dr._B._R._Ambedkar.jpg" alt="马哈拉施特拉邦马哈巴莱什瓦尔的 B. R. 安贝德卡尔半身像" loading="lazy" />
+<figcaption>印度宪法的主要设计者 B. R. 安贝德卡尔视《摩奴法论》为种姓压迫的意识形态基础。<span class="credit">Snehrashmi, <a href="https://commons.wikimedia.org/wiki/File:Dr._B._R._Ambedkar.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 与此同时，《摩奴法典》以瓦尔纳为基础的社会等级——特别是其对首陀罗和瓦尔纳制度之外的人（安提耶伽/达利特）的严酷对待——使其成为批评的焦点。安贝德卡尔（B.R. Ambedkar），印度宪法的主要起草人，本身也是达利特，视《摩奴法典》为种姓压迫的意识形态基础，并将其等级化的法与佛教的平等法（dhamma）相对照。1950年的印度宪法（在安贝德卡尔领导下起草）通过其平等条款（第14-18条）、禁止贱民制度（第17条）和表列种姓及部族的保留制度明确否定了瓦尔纳制度。
 

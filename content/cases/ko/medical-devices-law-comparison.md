@@ -4,7 +4,8 @@ name: "의료기기 규제: 국가 간 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법적 분석", "비교법", "보건의료 규제"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Pacemaker_GuidantMeridianSR.jpg/500px-Pacemaker_GuidantMeridianSR.jpg"
+imageCredit: "J. Heuser, <a href=\"https://commons.wikimedia.org/wiki/File:Pacemaker_GuidantMeridianSR.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Medical_device"
 lastUpdated: "2026-03-16"
@@ -67,6 +68,11 @@ MFDS는 중대한 이상 사례에 대한 의무적 보고(15일 이내), 비중
 ### 법적 체계
 
 미국은 FDA가 주요 규제 기관으로서 세계에서 가장 확립된 의료기기 규제 체계 중 하나를 운영한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/FDA_Building_66_-_CDRH_%285160772175%29.jpg/1280px-FDA_Building_66_-_CDRH_%285160772175%29.jpg" alt="메릴랜드주 화이트오크의 FDA 66동. 의료기기·방사선보건센터(CDRH)가 있다" loading="lazy" />
+<figcaption>메릴랜드주 화이트오크의 FDA 66동. 의료기기·방사선보건센터(CDRH)가 있다<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:FDA_Building_66_-_CDRH_(5160772175).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **연방 식품의약품화장품법(FDCA):** 1976년 의료기기 수정법(Public Law 94-295), 1990년 안전 의료기기법, 1997년 FDA 현대화법, 2016년 21세기 치유법으로 개정된 FDCA는 FDA의 의료기기 규제에 대한 법적 근거를 제공한다.
 
@@ -145,6 +151,11 @@ MDR 전환은 불충분한 인증기관 역량, 기존 의료기기의 재인증
 
 연방의약품·의료기기연구소(BfArM)는 독일의 의료기기 관할 당국으로서, 경계 체계를 운영하고, 독일 의료기기 데이터베이스(DMIDS)를 관리하며, 시장 감시를 수행하고, 임상시험 신청을 평가한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/2012-05-20_Bonn_Bundesinstitut_f%C3%BCr_Arzneimittel_und_Medizinprodukte.jpg/1280px-2012-05-20_Bonn_Bundesinstitut_f%C3%BCr_Arzneimittel_und_Medizinprodukte.jpg" alt="본의 연방의약품의료기기연구소(BfArM)" loading="lazy" />
+<figcaption>본의 연방의약품의료기기연구소(BfArM)<span class="credit">Sir James, <a href="https://commons.wikimedia.org/wiki/File:2012-05-20_Bonn_Bundesinstitut_f%C3%BCr_Arzneimittel_und_Medizinprodukte.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## 유럽인권재판소 및 유럽연합
 
 ### 유럽연합 의료기기규정 (MDR 2017/745)
@@ -152,6 +163,11 @@ MDR 전환은 불충분한 인증기관 역량, 기존 의료기기의 재인증
 MDR은 가장 포괄적인 초국가적 의료기기 규제 체계를 대표한다:
 
 **Eudamed (유럽 의료기기 데이터베이스):** MDR 제33조는 의료기기 등록, UDI/기기 식별, 인증기관 및 인증서 정보, 임상시험, 경계 데이터, 시장 감시를 위한 유럽연합 차원의 중앙 데이터베이스로서 Eudamed를 설립한다. Eudamed는 모듈별로 배포되었으며, 2026년까지 전체 기능 완료를 목표로 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부(베를레몽 빌딩)" loading="lazy" />
+<figcaption>브뤼셀의 유럽연합 집행위원회 본부(베를레몽 빌딩)<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **시판 후 감시(PMS) 체계:** 제83-86조는 제조업체가 의료기기의 위험 등급에 비례하여, 수명 전체에 걸친 의료기기 성능에 대한 능동적이고 체계적인 데이터 수집 및 분석, IIa, IIb, III등급 의료기기에 대해 최소 연간 주기적 안전 업데이트 보고서(PSUR), 관할 당국에 대한 추세 보고를 포함하는 시판 후 감시 체계를 수립하도록 요구한다.
 
@@ -170,6 +186,11 @@ MDR은 가장 포괄적인 초국가적 의료기기 규제 체계를 대표한�
 ### 유럽인권재판소 판례
 
 **Dupin v. France (Application No. 2282/17, 2024년 1월 18일 판결):** PIP 유방 임플란트 스캔들에서 발생한 사건에서, 유럽인권재판소는 프랑스의 규제 체계가 신청인의 제8조 권리를 적절히 보호하였는지 여부를 심리하였다. 재판소는 시판 전 통제의 적절성, 시판 후 감시의 실효성, 결함 있는 의료기기로 인해 피해를 입은 사람에 대한 국내 구제수단의 가용성을 분석하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소 법정<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 체외진단의료기기규정 (IVDR, Regulation (EU) 2017/746)
 

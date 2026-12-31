@@ -4,7 +4,8 @@ name: "外国直接投资监管：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "投资法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Makati_Skyline_August_2020.jpg/1280px-Makati_Skyline_August_2020.jpg"
+imageCredit: "PHCuber, <a href=\"https://commons.wikimedia.org/wiki/File:Makati_Skyline_August_2020.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_direct_investment"
 lastUpdated: "2026-03-17"
@@ -83,6 +84,11 @@ Press Note 3在Tik Tok Technology India Private Limited v. Union of India案中�
 
 尼日利亚的外国投资框架通过《尼日利亚投资促进委员会法》(NIPC Act 1995, Cap N117, LFN 2004)、《公司及相关事务法》(CAMA 2020)和《外汇（监测及杂项规定）法》(1995)运作。NIPC法设立了尼日利亚投资促进委员会作为投资登记的一站式机构，并提供以下保障：无条件以可自由兑换货币汇回资本和收益（第24条），除为国家利益并给予公平补偿外保护免受国有化和征收（第25条），以及根据ICSID、UNCITRAL或任何双边或多边协议进行争端解决（第26条）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Lagos_skyline_with_marina.jpg/1280px-Lagos_skyline_with_marina.jpg" alt="尼日利亚商业中心拉各斯的天际线" loading="lazy" />
+<figcaption>尼日利亚商业中心拉各斯的天际线<span class="credit">kopee15, <a href="https://commons.wikimedia.org/wiki/File:Lagos_skyline_with_marina.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 然而，NIPC法第17条和2010年《尼日利亚石油天然气行业本地含量发展法》(NOGICD)规定了本地含量要求。NOGICD要求优先考虑尼日利亚公司承接油气合同，规定最低尼日利亚含量水平（例如工程设计80%、制造和焊接90%），并设立了尼日利亚本地含量发展和监测委员会(NCDMB)。
 
 2021年《石油工业法》(PIA)改革了上游、中游和下游油气行业，设立了尼日利亚上游石油监管委员会(NUPRC)，并要求建立由运营支出3%资助的东道社区发展信托。外国参与上游石油需通过在尼日利亚注册的公司运营。
@@ -131,6 +137,11 @@ PIA规定：
 ### 印度尼西亚
 
 印度尼西亚的外国投资制度因《创造就业综合法》(Undang-Undang Cipta Kerja, Law 11/2020，经Government Regulation in Lieu of Law 2/2022修订，由Law 6/2023批准)而进行了根本性重组。传统的投资负面清单(Daftar Negatif Investasi, DNI)被2021年第10号总统条例(Peraturan Presiden tentang Bidang Usaha Penanaman Modal，经PR 49/2021修订)下的基于风险的许可制度取代，该制度将商业行业分为优先、开放和禁止三类，并对外资持股设有特定条件。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Jakarta_skyline_2.jpg" alt="雅加达天际线" loading="lazy" />
+<figcaption>雅加达天际线<span class="credit">Stenly Lam, <a href="https://commons.wikimedia.org/wiki/File:Jakarta_skyline_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 主要特征包括：
 

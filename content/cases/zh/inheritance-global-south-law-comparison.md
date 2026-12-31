@@ -4,7 +4,8 @@ name: "继承与遗嘱继承法：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "继承法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg"
+imageCredit: "Subhashish Panigrahi, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Inheritance"
 lastUpdated: "2026-03-17"
@@ -29,6 +30,11 @@ lastUpdated: "2026-03-17"
 ### 《民法典》继承框架
 
 中国的继承法编纂于《民法典》第六编（第1119-1163条），取代了1985年的《继承法》。该制度反映了性别平等和家庭扶养义务的社会主义原则，同时适应经济改革。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supreme_People%27s_Court_in_Beijing.jpg/1280px-Supreme_People%27s_Court_in_Beijing.jpg" alt="北京最高人民法院" loading="lazy" />
+<figcaption>就2021年《民法典》继承编发布司法解释的北京最高人民法院。<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Supreme_People%27s_Court_in_Beijing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **法定继承（第1127-1132条）：**
 - **第一顺序：** 配偶、子女（包括养子女和形成扶养关系的继子女）和父母（包括养父母和形成扶养关系的继父母）。
@@ -108,6 +114,11 @@ lastUpdated: "2026-03-17"
 
 **遗嘱自由：** 南非一般允许完全遗嘱自由——无强制继承。但1990年第27号《生存配偶扶养法》允许生存配偶从遗产中主张合理扶养，法院可变更未能充分提供扶养的遗嘱。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="约翰内斯堡的南非宪法法院" loading="lazy" />
+<figcaption>在Bhe诉Khayelitsha治安法官案（2004年）中废除习惯法男性长子继承规则的南非宪法法院。<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 拉丁美洲
 
 ### 巴西：Legítima与强制继承
@@ -115,6 +126,11 @@ lastUpdated: "2026-03-17"
 巴西的继承法（《民法典》2002年，第1784-1856条）确立了最具保护性的强制继承制度之一：
 
 **必要继承人（Herdeiros Necessários，第1845条）：** 直系卑亲属、直系尊亲属和生存配偶为享有legítima——遗产的50%（第1846条）——的"必要继承人"。遗嘱人仅可自由处分剩余的50%（可处分部分，porção disponível）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Supremo_Tribunal_Federal_em_Bras%C3%ADlia.JPG/1280px-Supremo_Tribunal_Federal_em_Bras%C3%ADlia.JPG" alt="巴西利亚的巴西联邦最高法院" loading="lazy" />
+<figcaption>2017年使配偶与稳定结合（união estável）伴侣继承权平等的巴西联邦最高法院。<span class="credit">Joehawkins, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_em_Bras%C3%ADlia.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **无遗嘱继承顺序（第1829条）：**
 1. 直系卑亲属与生存配偶并存继承（除非在完全共同财产制或无私人资产的部分共同财产制下结婚）
@@ -149,6 +165,11 @@ lastUpdated: "2026-03-17"
 - 遗嘱处分（wasiat）限于遗产的1/3
 - **强制遗赠（Wasiat Wajibah）：** 第209条规定根据伊斯兰法不继承的养子女和养父母可通过wasiat wajibah获得最多遗产的1/3——这是古典伊斯兰法学中不存在的创新，反映了印度尼西亚伊斯兰法律的发展。
 - 最高法院已将wasiat wajibah适用于穆斯林被继承人的非穆斯林继承人（第368 K/AG/1995号裁决及后续裁决），提供了纳入本来被排除的继承人的机制。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg/1280px-Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg" alt="茂物宗教法院（Pengadilan Agama）" loading="lazy" />
+<figcaption>茂物的宗教法院（Pengadilan Agama）；印尼宗教法院依据《伊斯兰法汇编》审理伊斯兰继承纠纷。<span class="credit">Nur Cholis, <a href="https://commons.wikimedia.org/wiki/File:Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **习惯法（Adat）继承：** 因民族差异巨大：
 - **爪哇族：** 双系继承；在许多社区中子女不论性别均平等继承。segendong sepikul的概念传统上给予儿子两倍于女儿的份额，但正日益被平等分配所取代。

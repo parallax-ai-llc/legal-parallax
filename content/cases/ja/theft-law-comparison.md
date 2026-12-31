@@ -4,7 +4,8 @@ name: "窃盗および横領：法域横断的比較"
 date: "2024-05-15"
 nationality: "グローバル"
 occupation: ["法的分析", "刑法", "比較法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Pickpocket_warning_sign,_train_station,_Turin,_Italy_(17783621312)_(fixed).jpg/1280px-Pickpocket_warning_sign,_train_station,_Turin,_Italy_(17783621312)_(fixed).jpg"
+imageCredit: "Cory Doctorow from Beautiful Downtown Burbank, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Pickpocket_warning_sign,_train_station,_Turin,_Italy_(17783621312)_(fixed).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theft"
 lastUpdated: "2026-03-11"
@@ -43,6 +44,11 @@ lastUpdated: "2026-03-11"
 ### 主要判例
 
 **大法院決定 2017Do16249：** 裁判所は窃盗と詐欺の境界を明確にし、人が欺罔により物の占有を取得したが所有者が依然として観念的占有を保持している場合、その物を持ち去る行為は詐欺ではなく窃盗を構成すると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_(2020).jpg/1280px-Supreme_Court_of_Korea_(2020).jpg" alt="ソウルの韓国大法院" loading="lazy" />
+<figcaption>ソウルの韓国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **憲法裁判所決定 2020Hun-Ba3（2024年）：** 裁判所は第344条の包括的な親族間窃盗免除を違憲と判断し、状況にかかわらず訴追を一律に阻害することにより、被害者の財産権と平等保護を侵害するとした。
 
@@ -128,6 +134,11 @@ lastUpdated: "2026-03-11"
 ### 主要判例
 
 **BGH 1 StR 525/18（2019年）：** 連邦通常裁判所（Bundesgerichtshof）は、日常的に携帯され窃盗と無関係なポケットナイフであっても、行為者がナイフの存在を認識しておりすぐに利用可能であれば、第244条に基づく武装窃盗に該当すると明確にした。この厳格な解釈は刑事弁護士から不均衡であると批判されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **BVerfG 2 BvR 1895/19（2020年）：** 連邦憲法裁判所は、第244条第4項に基づく住居侵入窃盗の最低刑1年を、住居侵入の被害者に対する深刻な心理的影響に鑑みて均衡のとれたものであると判断し、これを支持した。
 

@@ -4,7 +4,8 @@ name: "Verbraucherbetrug: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Verbraucherschutz", "Strafrecht", "Handelsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Federal_Trade_Commission_Building_3.jpg/1280px-Federal_Trade_Commission_Building_3.jpg"
+imageCredit: "Kurt Kaiser, <a href=\"https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_3.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Consumer_fraud"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ Südkoreas Verbraucherbetrugsrahmen funktioniert durch mehrere Gesetze, die von 
 ### Voice Phishing (보이스피싱) und Telekommunikationsbetrug
 
 Südkorea hat eine erhebliche Epidemie von Voice Phishing und Telekommunikationsbetrug erlebt, mit gemeldeten Schäden von über 700 Milliarden KRW (525 Millionen USD) im Jahr 2023. Die Regierung hat reagiert mit:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Voice_Phishing_Caution_Sticker_20200215_141527.jpg/1280px-Voice_Phishing_Caution_Sticker_20200215_141527.jpg" alt="Warnaufkleber der Seouler Polizei vor Voice-Phishing" loading="lazy" />
+<figcaption>Warnaufkleber der Seouler Polizei vor Voice-Phishing; die gemeldeten Schäden durch Voice-Phishing überstiegen in Südkorea 2023 700 Milliarden Won.<span class="credit">H. Y. Shin 000, <a href="https://commons.wikimedia.org/wiki/File:Voice_Phishing_Caution_Sticker_20200215_141527.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 **Sondergesetz zur Verhinderung von telekommunikationsbasiertem Finanzbetrug (전기통신금융사기 피해 방지 및 피해금 환급에 관한 특별법):** Sieht vor:
 - Schnelles Einfrieren von Konten bei Betrugsmeldung
@@ -126,6 +132,11 @@ Deutschland bekämpft Verbraucherbetrug durch eine Kombination aus Wettbewerbsre
 
 Deutschlands Verbraucherbetrugsdurchsetzungsmodell unterscheidet sich grundlegend vom amerikanischen Modell:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Kirchenallee_-_Verbraucherzentrale_Hamburg.jpg" alt="Sitz der Verbraucherzentrale Hamburg" loading="lazy" />
+<figcaption>Die Verfolgung von Verbraucherbetrug stützt sich in Deutschland nicht auf eine Behörde, sondern auf Mitbewerber und qualifizierte Einrichtungen wie die Verbraucherzentralen und ihren Bundesverband vzbv.<span class="credit">Oxfordian Kissuth, <a href="https://commons.wikimedia.org/wiki/File:Kirchenallee_-_Verbraucherzentrale_Hamburg.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Wettbewerberdurchsetzung:** Nach § 8 UWG sind Wettbewerber befugt, Unterlassungsklagen gegen unlautere geschäftliche Handlungen zu erheben. Dieses "Private-Attorney-General"-Modell bedeutet, dass Marktteilnehmer die Praktiken der jeweils anderen überwachen.
 
 **Klagen von Verbraucherorganisationen:** Qualifizierte Verbraucherorganisationen (qualifizierte Einrichtungen), insbesondere der Verbraucherzentrale Bundesverband (vzbv), haben nach § 8 Abs. 3 Nr. 3 UWG und dem Unterlassungsklagengesetz (UKlaG) das Recht, Unterlassungsklagen zu erheben.
@@ -191,6 +202,11 @@ Die Verfügbarkeit mehrfachen (dreifachen) Schadensersatzes und von Anwaltsgebü
 ### Digitaler Verbraucherbetrug
 
 Alle Rechtsordnungen passen sich rasch an digitalen Verbraucherbetrug an, aber die EU hat den umfassendsten regulatorischen Ansatz durch die Plattformverpflichtungen des DSA, die Erweiterung der UCPD auf digitale Praktiken und die Anwendung der Verbraucherrechterichtlinie auf Verträge über digitale Inhalte verfolgt. Die Vereinigten Staaten verlassen sich stärker auf FTC-Durchsetzungsmaßnahmen gegen bestimmte Übeltäter. Südkorea hat sich durch Spezialgesetzgebung auf Telekommunikationsbetrug konzentriert.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/SMS_Phishing_Attack_Example.jpg/1280px-SMS_Phishing_Attack_Example.jpg" alt="Smartphone mit einer Phishing-SMS" loading="lazy" />
+<figcaption>Eine Smishing-Nachricht auf einem Smartphone; alle vier Rechtsordnungen passen ihre Regeln gegen Verbraucherbetrug an solche digitalen Täuschungen an.<span class="credit">Johnathan.g.freeman, <a href="https://commons.wikimedia.org/wiki/File:SMS_Phishing_Attack_Example.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Zeitleiste
 

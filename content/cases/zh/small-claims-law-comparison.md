@@ -4,7 +4,8 @@ name: "小额诉讼法院：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["民事诉讼", "司法可及性", "消费者保护"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg/1280px-Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg"
+imageCredit: "Joe Gratz, <a href=\"https://commons.wikimedia.org/wiki/File:Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Small_claims_court"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的小额诉讼程序受《小额事件审判法》（소액사건심판법）规制，该法于1973年2月24日制定，最近一次修订于2017年提高管辖限额。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院。3000万韩元以下的案件在地方法院及市郡法院适用《小额案件审判法》的简易程序。" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院。3000万韩元以下的案件在地方法院及市郡法院适用《小额案件审判法》的简易程序。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **第2条（适用范围/적용범위）：** 该法适用于争议金额不超过最高法院规则所规定数额的民事案件。目前的限额由最高法院规则设定为3,000万韩元（约22,500美元）。
 
@@ -107,6 +113,11 @@ lastUpdated: "2026-03-11"
 
 德国不设独立的小额诉讼法院，而是通过普通初级法院（Amtsgerichte）依据简化程序规则处理低价值争议。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Amtsgericht_V%C3%B6lklingen_01.jpg/1280px-Amtsgericht_V%C3%B6lklingen_01.jpg" alt="弗尔克林根地方法院(Amtsgericht)。600欧元以下的请求可依《民事诉讼法》第495a条的简易程序处理。" loading="lazy" />
+<figcaption>弗尔克林根地方法院(Amtsgericht)。600欧元以下的请求可依《民事诉讼法》第495a条的简易程序处理。<span class="credit">Flocci Nivis, <a href="https://commons.wikimedia.org/wiki/File:Amtsgericht_V%C3%B6lklingen_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **GVG第23条（初级法院管辖）：** 初级法院对争议金额不超过5,000欧元的民事纠纷有管辖权。案件由独任法官（Einzelrichter）审理。
 
 **ZPO第495a条（简化程序/Vereinfachtes Verfahren）：** 对于争议金额不超过600欧元的纠纷，法院可通过其认为适当的任何程序裁定，包括不经口头审理的书面程序。如一方当事人请求，法院有权酌定安排口头审理。该条款于1991年引入，以促进小额争议的解决。
@@ -141,6 +152,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲小额诉讼程序（ESCP）
 
 Regulation (EC) No. 861/2007，经Regulation (EU) 2015/2421修订，建立了欧盟内跨境小额诉讼的统一程序。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="提出欧洲小额诉讼程序(第861/2007号条例)的欧盟委员会贝尔莱蒙大楼。" loading="lazy" />
+<figcaption>提出欧洲小额诉讼程序(第861/2007号条例)的欧盟委员会贝尔莱蒙大楼。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **适用范围（第2条）：** ESCP适用于诉讼标的额不超过5,000欧元（由2015年修正案从2,000欧元提高）的跨境民商事案件，不包括税收、海关或行政事务以及某些排除领域（自然人身份、婚姻财产、破产、社会保障、劳动、不动产租赁）。
 

@@ -4,7 +4,8 @@ name: "산업안전: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["노동법", "산업보건", "산업규제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Construction_worker_CT.jpg/1280px-Construction_worker_CT.jpg"
+imageCredit: "HelenOnline, <a href=\"https://commons.wikimedia.org/wiki/File:Construction_worker_CT.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Occupational_safety_and_health"
 lastUpdated: "2026-03-11"
@@ -63,11 +64,21 @@ lastUpdated: "2026-03-11"
 
 고용노동부는 지방노동관서를 통해 사업장 점검을 실시한다. 2023년에 점검관은 35,000건 이상의 점검을 실시하고 약 12,000건의 시정명령을 발부하였다. 중대재해처벌법에 따른 최초 유죄 판결은 2023년 11월에 이루어졌으며, 물류회사 대표이사가 근로자 사망사고 이후 집행유예 판결을 받았다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG/1280px-Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG" alt="고용노동부 청사" loading="lazy" />
+<figcaption>사업장을 감독하고 산업안전보건법과 중대재해처벌법을 집행하는 고용노동부.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Employment_&_Labor_(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 법적 체계
 
 1970년 산업안전보건법(OSH Act)은 리처드 닉슨 대통령이 1970년 12월 29일 서명하여 현대적 연방 산업안전 체계를 수립하였다. 이 법은 노동부 내에 OSHA를, 현재 질병통제예방센터 내에 국립산업안전보건연구원(NIOSH)을, 그리고 독립 판정기관인 산업안전보건심사위원회(OSHRC)를 설립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Nixon_signing_Occupational_Safety_and_Health_Act_of_1970.png" alt="1970년 산업안전보건법에 서명하는 닉슨 대통령" loading="lazy" />
+<figcaption>1970년 12월 29일 리처드 닉슨 대통령이 산업안전보건법(OSH Act)에 서명하고 있다. 이 법으로 노동부 산하에 OSHA가 설립되었다.<span class="credit">U.S. Department of Labor, <a href="https://commons.wikimedia.org/wiki/File:Nixon_signing_Occupational_Safety_and_Health_Act_of_1970.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 일반의무조항
 
@@ -103,6 +114,11 @@ OSH Act 제18조는 연방 프로그램과 "최소한 동등한 효과"를 갖�
 ### 한계 및 비판
 
 OSHA는 인력 부족에 대한 지속적인 비판에 직면해 왔다. 약 800만 개의 사업장을 담당하는 연방 점검관이 약 1,850명에 불과하여, 현재 인력 수준으로는 각 사업장을 약 165년에 한 번 점검할 수 있는 것으로 추산되었다. 사망을 초래한 고의적 위반에 대한 형사 처벌은 최대 6개월의 징역형 -- 경범죄 -- 으로 제한되어 있으며, 비판자들은 이것이 충분한 억제력이 되지 못한다고 주장한다. 형사 처벌을 중범죄 수준으로 상향하려는 미국 근로자 보호법(Protecting America's Workers Act)은 반복적으로 발의되었으나 한 번도 제정되지 못하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Triangle_Shirtwaist_Factory_fire_building.jpg/1280px-Triangle_Shirtwaist_Factory_fire_building.jpg" alt="1911년 트라이앵글 셔츠웨이스트 공장 화재가 일어난 뉴욕 브라운 빌딩" loading="lazy" />
+<figcaption>1911년 트라이앵글 셔츠웨이스트 공장 화재로 봉제 노동자 146명이 숨진 뉴욕 브라운 빌딩. 미국 산업안전 규제의 전환점이 된 사건이다.<span class="credit">Beyond My Ken, <a href="https://commons.wikimedia.org/wiki/File:Triangle_Shirtwaist_Factory_fire_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 독일
 
@@ -171,6 +187,11 @@ OSHA는 인력 부족에 대한 지속적인 비판에 직면해 왔다. 약 800
 ### 유럽인권재판소
 
 ECHR는 주로 제2조(생명권) 적극적 의무를 통해 산업안전 문제를 다루어 왔다. Öneryıldız v. Turkey (Application No. 48939/99, 2004년 11월 30일 대재판부 판결)에서 법원은 메탄가스 매립지에서 폭발을 일으켜 39명의 주민이 사망한 사건에서 국가가 안전 규정을 집행하지 못한 것이 제2조와 제13조를 위반한다고 판시하였다. 이 판결은 국가가 산업적 위험을 포함하여 생명권에 대한 위협을 억제하기 위한 적절한 입법적·행정적 체계를 수립해야 한다고 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>Öneryıldız v. Turkey 사건처럼 제2조 생명권에서 작업장 안전 의무를 도출해 온 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

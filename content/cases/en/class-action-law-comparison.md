@@ -4,7 +4,8 @@ name: "Class Action Lawsuits: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Tort Law", "Civil Procedure", "Consumer Protection"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Class_action"
 lastUpdated: "2026-03-11"
@@ -36,6 +37,11 @@ South Korea's collective litigation system reflects a cautious, incremental appr
 
 Enacted in January 2004 and effective January 1, 2005, this act introduced the first true opt-out class action mechanism in Korean law. The Act permits class actions for securities fraud, including false or misleading statements in securities filings, insider trading, and market manipulation under the Financial Investment Services and Capital Markets Act (자본시장과 금융투자업에 관한 법률).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="Korea Exchange building in Busan" loading="lazy" />
+<figcaption>Korea's only opt-out class action, introduced in 2005, covers securities fraud such as false disclosures by companies listed on the Korea Exchange.<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Standing Requirements:** A class must consist of 50 or more members, and the named plaintiffs must hold at least 0.01% of the outstanding shares of a listed company. The court must grant permission (허가) to proceed as a class action after evaluating commonality, typicality, adequacy, and superiority.
 
 **Key Case -- Samsung Securities Accounting Fraud (2009):** The first significant securities class action in Korea involved allegations that Samsung Electronics Co. subsidiaries engaged in accounting fraud. The case highlighted procedural challenges, including the high threshold for class certification and the lengthy judicial process, ultimately settling after years of litigation.
@@ -64,6 +70,11 @@ Rule 23(b) requires that one of three additional conditions be met: (b)(1) indiv
 
 **Wal-Mart Stores, Inc. v. Dukes, 564 U.S. 338 (2011):** The Supreme Court decertified a class of 1.5 million female employees alleging sex discrimination, holding that commonality under Rule 23(a)(2) requires that the class members' claims "depend upon a common contention" that is "of such a nature that it is capable of classwide resolution." This heightened the commonality standard significantly.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Walmart_store_front.jpg/1280px-Walmart_store_front.jpg" alt="Front of a Walmart store in Onalaska, Wisconsin" loading="lazy" />
+<figcaption>In Wal-Mart Stores, Inc. v. Dukes (2011), the Supreme Court decertified a nationwide class of about 1.5 million female employees for lack of commonality under Rule 23(a)(2).<span class="credit">Wikideas1, <a href="https://commons.wikimedia.org/wiki/File:Walmart_store_front.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **Epic Systems Corp. v. Lewis, 584 U.S. 497 (2018):** The Court held that arbitration agreements requiring individual proceedings are enforceable under the Federal Arbitration Act, even when they effectively prevent class action participation. This decision substantially reduced the availability of class actions in the employment context.
 
 **TransUnion LLC v. Ramirez, 594 U.S. 413 (2021):** The Court held that only class members who suffered concrete harm have Article III standing, reducing the certified class from 8,185 to 1,853 members and reinforcing the requirement for individualized injury analysis.
@@ -86,11 +97,21 @@ Germany has historically been skeptical of American-style class actions, viewing
 
 The Kapitalanleger-Musterverfahrensgesetz (KapMuG), enacted in 2005 and amended in 2012, provides a model case procedure for capital markets disputes. When at least ten plaintiffs file individual claims raising the same factual or legal issues, a model claimant is selected to litigate common questions. The model case decision binds all pending individual cases. The KapMuG was initially enacted as temporary legislation and has been extended multiple times, most recently through 2027.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Deutsche_Telekom_Zentrale_Bonn.jpg/1280px-Deutsche_Telekom_Zentrale_Bonn.jpg" alt="Entrance to the Deutsche Telekom headquarters in Bonn" loading="lazy" />
+<figcaption>The KapMuG model case brought by some 17,000 Deutsche Telekom investors over its IPO prospectus lasted nearly two decades.<span class="credit">Kalligraf, <a href="https://commons.wikimedia.org/wiki/File:Deutsche_Telekom_Zentrale_Bonn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Deutsche Telekom Model Case (2005-2024):** The most prominent KapMuG proceeding involved approximately 17,000 investors alleging that Deutsche Telekom AG's IPO prospectus was misleading. After nearly two decades of litigation, the Bundesgerichtshof (Federal Court of Justice) rendered final decisions establishing key principles of prospectus liability.
 
 ### Model Declaratory Action (Musterfeststellungsklage)
 
 Effective November 1, 2018, the Musterfeststellungsklage (Section 606 et seq. of the Zivilprozessordnung, ZPO) permits qualified consumer organizations (qualifizierte Einrichtungen) to seek a declaratory judgment on common factual and legal questions affecting at least 50 consumers who register in a public claims register.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/OLG_Braunschweig.jpg/1280px-OLG_Braunschweig.jpg" alt="Higher Regional Court of Braunschweig" loading="lazy" />
+<figcaption>The first major Musterfeststellungsklage, brought by the vzbv against Volkswagen over the diesel scandal, was heard by the Higher Regional Court of Braunschweig and settled in 2020.<span class="credit">User:Alkibiades, <a href="https://commons.wikimedia.org/wiki/File:OLG_Braunschweig.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Volkswagen Dieselgate Settlement (2020):** The first major Musterfeststellungsklage was brought by the Verbraucherzentrale Bundesverband (vzbv, Federation of German Consumer Organizations) against Volkswagen AG concerning the diesel emissions scandal. The case resulted in a settlement of approximately EUR 830 million, covering approximately 260,000 registered consumers who received individual payments averaging EUR 3,000.
 
@@ -111,6 +132,11 @@ The ECHR has addressed collective redress through the lens of access to justice 
 ### EU Directive 2020/1828 on Representative Actions
 
 Directive 2020/1828, adopted on November 25, 2020, with a transposition deadline of June 25, 2023 (applicable from June 25, 2023), represents the most significant EU-level collective redress instrument. The Directive requires all member states to establish representative action procedures for injunctive and redress measures protecting the collective interests of consumers.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Hemicycle of the European Parliament in Strasbourg" loading="lazy" />
+<figcaption>Directive 2020/1828, adopted on November 25, 2020, requires every member state to provide representative actions for consumers.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Key Provisions:**
 

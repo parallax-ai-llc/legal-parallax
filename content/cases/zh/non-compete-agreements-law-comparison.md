@@ -4,7 +4,8 @@ name: "竞业限制协议：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["劳动法", "合同法", "竞争法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Silicon_Valley%2C_facing_southward_towards_Downtown_San_Jose%2C_2014.jpg/1280px-Silicon_Valley%2C_facing_southward_towards_Downtown_San_Jose%2C_2014.jpg"
+imageCredit: "Coolcaesar, <a href=\"https://commons.wikimedia.org/wiki/File:Silicon_Valley,_facing_southward_towards_Downtown_San_Jose,_2014.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Non-compete_clause"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-11"
 | 补偿 | 是否提供了充分的补偿（전직금지 보상） |
 | 公共利益 | 对员工生计和市场竞争的影响 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="首尔瑞草洞的韩国大法院大楼" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院（最高法院）大楼。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 补偿要求
 
 虽然韩国早期判例法并未一致要求将补偿作为可执行性的条件，但自约2015年以来，明确的司法趋势使补偿的有无成为重要因素。法院越来越倾向于将没有充分经济对价（전직금지 보상）的竞业限制协议视为对员工职业选择自由（직업선택의 자유）——受宪法第15条（헌법 제15조）保护——的不成比例的限制。一些近期下级法院判决已将缺乏补偿视为推定无效的理由。
@@ -87,6 +93,11 @@ lastUpdated: "2026-03-11"
 
 2024年8月20日，联邦地区法院在Ryan LLC v. FTC (N.D. Tex.)案中在全国范围内搁置该规则，认定联邦贸易委员会无权发布实质性竞争规则，且该规则具有任意性和反复无常性。第五巡回上诉法院于2025年初维持了撤销裁定。联邦贸易委员会尚未表示是否将寻求最高法院审查。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Federal_Trade_Commission_Building_3.jpg/1280px-Federal_Trade_Commission_Building_3.jpg" alt="华盛顿特区的联邦贸易委员会大楼" loading="lazy" />
+<figcaption>位于华盛顿特区的联邦贸易委员会（FTC）大楼。FTC于2024年发布的禁止大多数竞业限制协议的规则已被联邦法院撤销。<span class="credit">Kurt Kaiser, <a href="https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_3.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 蓝铅笔原则
 
 多数美国州适用"蓝铅笔"原则，允许法院修改过于宽泛的竞业限制以使其可执行（修改期限、范围或地域）。少数州（包括弗吉尼亚州和威斯康星州）遵循"红铅笔"原则，据此过于宽泛的协议整体无效。
@@ -106,6 +117,11 @@ lastUpdated: "2026-03-11"
 **最长期限（§ 74a(1) HGB）：** 限制不得超过劳动关系终止之日起两年。
 
 **合法利益（§ 74a(1) HGB）：** 限制须服务于雇主的合理商业利益。对员工职业发展造成不合理困难（unbillige Erschwerung des Fortkommens）的限制可被宣告无效。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Bundesarbeitsgericht_DSC_3338_b.jpg/1280px-Bundesarbeitsgericht_DSC_3338_b.jpg" alt="爱尔福特的德国联邦劳动法院" loading="lazy" />
+<figcaption>对雇员竞业限制适用《商法典》第74条及以下补偿规则的爱尔福特联邦劳动法院（Bundesarbeitsgericht）。<span class="credit">Alupus, <a href="https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht_DSC_3338_b.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 不合规的后果
 
@@ -141,6 +157,11 @@ lastUpdated: "2026-03-11"
 ### 劳动者自由流动
 
 限制劳动者在其他欧盟成员国就业的竞业限制协议可能与TFEU第45条（劳动者自由流动）相冲突。虽然欧盟法院尚未在就业竞业限制的语境下直接处理此问题，但对自由流动的限制须符合比例原则并有合法利益支撑的一般原则将适用。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="卢森堡欧洲联盟法院" loading="lazy" />
+<figcaption>位于卢森堡基希贝格高原的欧洲联盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧盟委员会研究（2020年）
 

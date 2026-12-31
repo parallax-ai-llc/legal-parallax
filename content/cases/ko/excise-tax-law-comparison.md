@@ -4,7 +4,8 @@ name: "소비세: 다국적 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "세법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Tax_stamps_on_smuggled_cigarettes.jpg/1280px-Tax_stamps_on_smuggled_cigarettes.jpg"
+imageCredit: "H.M. Revenue &amp; Customs, <a href=\"https://commons.wikimedia.org/wiki/File:Tax_stamps_on_smuggled_cigarettes.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Excise"
 lastUpdated: "2026-03-16"
@@ -51,6 +52,11 @@ lastUpdated: "2026-03-16"
 ### 주류 과세
 
 주세법은 제조자 또는 수입자의 출고가격을 기준으로 종가세율을 부과한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Soju.jpg/1280px-Soju.jpg" alt="한국에서 가장 많이 소비되는 주류이자 주세의 주요 과세 대상인 소주." loading="lazy" />
+<figcaption>한국에서 가장 많이 소비되는 주류이자 주세의 주요 과세 대상인 소주.<span class="credit">Graham Hills, <a href="https://commons.wikimedia.org/wiki/File:Soju.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 | 음료 유형 | 세율 |
 |----------|------|
@@ -123,6 +129,11 @@ Craft Beverage Modernization and Tax Reform Act(2017년 제정, 2020년 영구�
 ### 주요 판례
 
 **National Federation of Independent Business v. Sebelius, 567 U.S. 519 (2012):** 연방대법원은 건강보험개혁법(ACA)의 개인 의무가입 조항을 과세권의 적법한 행사로 인정하여 공동책임 부담금을 소비세로 성격 규정하면서도, 통상조항(Commerce Clause)에 근거한 권한은 부인하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Department of Revenue of Montana v. Kurth Ranch, 511 U.S. 767 (1994):** 법원은 형사 기소 후 불법 약물에 부과된 몬태나주의 "위험약물세" -- 본질적으로 불법 약물에 대한 소비세 -- 가 이중처벌금지 조항(Double Jeopardy Clause)을 위반한다고 판시하였다.
 
@@ -198,6 +209,11 @@ Brennstoffemissionshandelsgesetz(BEHG, 2019)는 EU ETS가 적용되지 않는 �
 
 EU는 여러 핵심 지침을 통해 소비세의 상당한 조화를 달성하였다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩." loading="lazy" />
+<figcaption>브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **Council Directive (EU) 2020/262(일반 규정):** 주류, 담배, 에너지 제품에 대한 소비세의 공통 체계를 수립하며, 소비세 이동 통제 시스템(EMCS)을 활용한 회원국 간 이동 시 관세 유예 체계를 포함한다.
 
 **Council Directive 2011/64/EU(제조 담배):** 담배 과세의 최소 세율과 구조 요건을 설정한다. 최소 소비세 수익은 1,000개비당 최소 90유로여야 하며, 총 과세(소비세 + 부가가치세)는 가중평균 소매가의 최소 60%를 차지해야 한다.
@@ -213,6 +229,11 @@ Regulation (EU) 2023/956은 탄소국경조정메커니즘을 수립하여 2023�
 ### 소비세에 관한 ECHR 판례
 
 **Ferrazzini v. Italy (Application No. 44759/98, 2001):** 대재판부는 소비세 사안을 포함한 조세 분쟁이 ECHR 제6조의 "민사적 권리와 의무"에 해당하지 않는다고 판시하여, 실체적 조세 사정 분쟁에는 공정한 재판 보장이 적용되지 않음을 확인하였다(다만 "형사적 혐의"에 해당하는 처벌에는 적용된다).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권 빌딩." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권 빌딩.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Bulves AD v. Bulgaria (Application No. 3991/03, 2009):** 부가가치세에 초점을 맞추었지만, 이 사건은 공급자의 세법 의무 불이행을 이유로 납세자의 매입세액공제를 거부하는 것이 Protocol 1, Article 1을 위반한다고 확립하였다. 이 원칙은 소비세 환급 상황에도 유추 적용되었다.
 

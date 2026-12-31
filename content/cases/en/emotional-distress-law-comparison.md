@@ -4,7 +4,8 @@ name: "Emotional Distress: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Tort Law", "Mental Health Law", "Civil Remedies"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Kjetil Ree, <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Intentional_infliction_of_emotional_distress"
 lastUpdated: "2026-03-11"
@@ -66,6 +67,11 @@ The "extreme and outrageous" standard is the primary gatekeeper. Comment d provi
 
 **Hustler Magazine, Inc. v. Falwell, 485 U.S. 46 (1988):** The Supreme Court unanimously held that a public figure cannot recover for IIED based on a parody that could not reasonably be interpreted as stating actual facts. The decision established that the First Amendment requires public figure IIED plaintiffs to prove that the publication contained a false statement of fact made with "actual malice" (knowledge of falsity or reckless disregard for truth).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Jerry_Falwell_portrait.jpg/1280px-Jerry_Falwell_portrait.jpg" alt="Rev. Jerry Falwell, the plaintiff in Hustler Magazine v. Falwell (1988)." loading="lazy" />
+<figcaption>Rev. Jerry Falwell, the plaintiff in Hustler Magazine v. Falwell (1988).<span class="credit">Liberty University, <a href="https://commons.wikimedia.org/wiki/File:Jerry_Falwell_portrait.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Snyder v. Phelps, 562 U.S. 443 (2011):** The Court held that the Westboro Baptist Church's picketing near a military funeral was protected speech under the First Amendment, precluding an IIED claim by the deceased soldier's father. The decision reinforced that speech on matters of public concern is entitled to special protection against emotional distress claims.
 
 ### Negligent Infliction of Emotional Distress (NIED)
@@ -94,11 +100,21 @@ German law takes a restrictive approach to emotional distress compensation, limi
 
 Section 253(2) provides that reasonable compensation in money (eine billige Entschädigung in Geld) may be claimed for non-material damage in cases of injury to body, health, freedom, or sexual self-determination. Notably, this list does not include a general category of "emotional distress" -- recovery is available only when emotional suffering manifests as a recognized injury to health (Gesundheitsverletzung) or falls within one of the other enumerated categories.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b4/B%C3%BCrgerliches_Gesetzbuch_%282014%29.jpg" alt="A current edition of the German Civil Code (BGB)." loading="lazy" />
+<figcaption>A current edition of the German Civil Code (BGB).<span class="credit">Deutscher Taschenbuch Verlag, <a href="https://commons.wikimedia.org/wiki/File:B%C3%BCrgerliches_Gesetzbuch_(2014).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 The Bundesgerichtshof determines Schmerzensgeld amounts by reference to comparable cases, considering the severity and duration of the injury, the degree of pain and suffering, the impact on quality of life, and the defendant's degree of fault. Published Schmerzensgeld tables (Schmerzensgeldtabellen) provide guidance on typical awards.
 
 ### Schockschaden (Shock Damage)
 
 The Schockschaden doctrine permits bystander recovery for emotional harm suffered upon learning of or witnessing the death or serious injury of a close relative. The BGH requires:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="The Erbgroßherzogliches Palais in Karlsruhe, seat of the Federal Court of Justice (BGH)." loading="lazy" />
+<figcaption>The Erbgroßherzogliches Palais in Karlsruhe, seat of the Federal Court of Justice (BGH).<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Close Relationship:** The claimant must have a close personal relationship (nahestehende Person) with the primary victim -- typically family members, though the BGH has extended this to life partners.
 
@@ -120,6 +136,11 @@ The Allgemeines Gleichbehandlungsgesetz (AGG, General Equal Treatment Act), impl
 
 The ECHR awards non-pecuniary damages under Article 41 for psychological suffering caused by Convention violations.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Selmouni v. France (Application No. 25803/94, Grand Chamber Judgment of July 28, 1999):** The Court awarded FRF 500,000 in non-pecuniary damages for severe psychological harm resulting from police torture violating Article 3, recognizing that the emotional and psychological impact of torture warrants substantial monetary compensation independent of physical injury.
 
 **Varnava and Others v. Turkey (Application No. 16064/90, Grand Chamber Judgment of September 18, 2009):** The Court awarded non-pecuniary damages to family members of disappeared persons, recognizing the prolonged anguish and uncertainty suffered by relatives as a distinct form of emotional harm.
@@ -137,6 +158,11 @@ EU anti-discrimination directives require "effective, proportionate, and dissuas
 ### GDPR Non-Material Damages
 
 GDPR Article 82(1) explicitly covers "non-material damage," which has been interpreted to include emotional distress from privacy violations. The CJEU in Österreichische Post (C-300/21, 2023) confirmed that there is no minimum threshold of seriousness for non-material GDPR damages, opening the door to claims for anxiety, distress, and worry resulting from data breaches. German courts have been cautious, typically awarding between EUR 100 and EUR 5,000 for GDPR-related emotional distress.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="The Court of Justice of the European Union in Luxembourg." loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

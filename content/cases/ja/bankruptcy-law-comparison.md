@@ -4,7 +4,8 @@ name: "破産法：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["企業法", "倒産法", "債権者の権利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Lehman_Brothers_Times_Square_by_David_Shankbone.jpg/1280px-Lehman_Brothers_Times_Square_by_David_Shankbone.jpg"
+imageCredit: "David Shankbone, <a href=\"https://commons.wikimedia.org/wiki/File:Lehman_Brothers_Times_Square_by_David_Shankbone.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bankruptcy"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-11"
 
 United States Bankruptcy Code（Title 11 U.S.C.）は1978年に制定され、2005年のBAPCPAにより大幅に改正されたものであり、世界で最も債務者に有利な倒産制度を提供している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/US_Bankruptcy_Courthouse_Mobile_Sept_2012.jpg/1280px-US_Bankruptcy_Courthouse_Mobile_Sept_2012.jpg" alt="アラバマ州モービルの連邦破産裁判所" loading="lazy" />
+<figcaption>アラバマ州モービルの連邦破産裁判所。連邦破産法（Title 11）の事件は各連邦地区の専門の破産判事が担当する。<span class="credit">Chris Pruitt, <a href="https://commons.wikimedia.org/wiki/File:US_Bankruptcy_Courthouse_Mobile_Sept_2012.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Chapter 7 -- 清算
 
 Chapter 7は、管財人の任命を規定し、管財人が債務者の非免除資産を清算し、その収益を債権者に分配する。個人の債務者は手続完了時にほとんどの債務の免責を受ける。BAPCPAは「ミーンズテスト」（Section 707(b)）を導入し、中位所得以上の申立人にはChapter 13の計画を実行できないことを証明することを要求し、高所得の債務者をChapter 7の清算からChapter 13の弁済計画に振り向けた。
@@ -111,6 +117,11 @@ InsO Sections 304-314は、消費者債務者のための簡素化された手�
 
 **Wirecard AG（2020年）：** 決済処理会社Wirecard AGの倒産は、大規模な会計不正（19億ユーロの架空の銀行残高）に続くものであり、ドイツ最大の企業スキャンダルとなった。倒産手続は2020年8月25日に開始された。この事例は、連邦金融監督庁（BaFin）の強化及び監査監督規則の改正を含む規制改革を促した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg/1280px-Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg" alt="ミュンヘン近郊アッシュハイムの旧ワイヤーカード本社" loading="lazy" />
+<figcaption>アッシュハイムの旧ワイヤーカード本社。同社は2020年6月にミュンヘン区裁判所へ倒産を申し立てた。<span class="credit">Leo Molatore, <a href="https://commons.wikimedia.org/wiki/File:Wirecard_headquarters,_Aschheim_(49556187461).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### EU倒産手続規則（2015/848）
@@ -118,6 +129,11 @@ InsO Sections 304-314は、消費者債務者のための簡素化された手�
 改正規則はRegulation 1346/2000を置き換え、EU域内の越境倒産手続を調整する：
 
 **COMI（主たる利益の中心）：** Article 3(1)は、債務者のCOMIが所在する加盟国の裁判所が主たる倒産手続を開始する管轄権を有すると規定する。COMIは、反証がない限り、債務者の登録事務所の所在地と推定される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。全加盟国に適用されるEU法を解釈する。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **普遍的効力：** 主たる倒産手続は普遍的な範囲を有し、EU全域における債務者のすべての資産を対象とする。債務者が営業所を有する加盟国においては、従たる手続を開始することができる。
 

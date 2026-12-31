@@ -4,7 +4,8 @@ name: "畜牧业动物福利：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["农业法", "动物福利", "食品生产"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Free_Range_Chickens_-_geograph.org.uk_-_395034.jpg"
+imageCredit: "Martin Addison, <a href=\"https://commons.wikimedia.org/wiki/File:Free_Range_Chickens_-_geograph.org.uk_-_395034.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Animal_welfare"
 lastUpdated: "2026-03-11"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-11"
 
 美国在发达国家中独特地缺乏管辖农场动物在农场生活期间福利的全面联邦法律。AWA明确排除农场动物。HMSA仅覆盖屠宰，且不覆盖家禽（年屠宰超过90亿只）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Gestation_crates_3.jpg" alt="美国养猪场的母猪妊娠栏；加州第12号提案禁止销售以此类方式生产的猪肉。" loading="lazy" />
+<figcaption>美国养猪场的母猪妊娠栏；加州第12号提案禁止销售以此类方式生产的猪肉。<span class="credit">Humane Society of the United States, <a href="https://commons.wikimedia.org/wiki/File:Gestation_crates_3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **Proposition 12和最高法院确认：** 加利福尼亚州Proposition 12（2018年）确立了小牛、种猪和蛋鸡的最低空间要求，并关键性地禁止在加利福尼亚销售不符合这些标准的产品，无论动物在何处饲养。最高法院在National Pork Producers Council v. Ross (598 U.S. 356, 2023)中以5-4维持了Proposition 12，裁定该法律不歧视州际商业，州可以利用其市场力量设定实际上适用于全国的福利标准。截至2026年，14个州已颁布限制极端圈养的法律。
 
 ## 德国
@@ -46,11 +52,21 @@ lastUpdated: "2026-03-11"
 
 《基本法》第20a条确立动物福利为宪法价值。TierSchG要求适合物种的饲养（artgerechte Haltung）。TierSchNutztV确立了详细的物种专门的圈养和管理标准。2023年的《动物饲养标识法》建立了猪肉产品的强制性五级标签制度：Stall（栏舍）、Stall+Platz（栏舍+空间）、Frischluftstall（新鲜空气）、Auslauf/Freiland（户外/散养）、Bio（有机）。Borchert委员会2020年建议全面转型德国畜牧业，估计每年需约30-40亿欧元公共支持。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Schweinehochhaus_in_Maasdorf.jpg/1280px-Schweinehochhaus_in_Maasdorf.jpg" alt="萨克森-安哈尔特州马斯多夫的多层养猪楼（Schweinehochhaus），是德国集约化养殖争论的象征。" loading="lazy" />
+<figcaption>萨克森-安哈尔特州马斯多夫的多层养猪楼（Schweinehochhaus），是德国集约化养殖争论的象征。<span class="credit">Deutsches Tierschutzbüro, <a href="https://commons.wikimedia.org/wiki/File:Schweinehochhaus_in_Maasdorf.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院/欧盟
 
 ### 欧盟立法框架
 
 TFEU第13条要求"充分考虑动物福利要求"。Directive 98/58/EC确立农场动物的最低福利标准。物种专门立法包括：Directive 1999/74/EC（自2012年禁止笼养蛋鸡）、Directive 2008/120/EC（猪）、Directive 2008/119/EC（小牛）、Regulation (EC) No 1/2005（运输）、Regulation (EC) No 1099/2009（屠宰）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/Battery-farm.jpg" alt="传统层架式鸡笼中的蛋鸡；欧盟依据第1999/74/EC号指令自2012年起禁止此类鸡笼。" loading="lazy" />
+<figcaption>传统层架式鸡笼中的蛋鸡；欧盟依据第1999/74/EC号指令自2012年起禁止此类鸡笼。<span class="credit">Maqi, <a href="https://commons.wikimedia.org/wiki/File:Battery-farm.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 2023年拟议修订
 

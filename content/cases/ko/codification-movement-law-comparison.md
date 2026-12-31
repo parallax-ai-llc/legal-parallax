@@ -4,7 +4,8 @@ name: "법전화 운동: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사"
 occupation: ["법제사", "비교법", "법철학"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Code_civil_des_Fran%C3%A7ais_%281804%29.jpg/1280px-Code_civil_des_Fran%C3%A7ais_%281804%29.jpg"
+imageCredit: "De l'Imprimiere de la République, <a href=\"https://commons.wikimedia.org/wiki/File:Code_civil_des_Fran%C3%A7ais_(1804).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Codification_(law)"
 lastUpdated: "2026-03-16"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-16"
 
 법을 성문화하려는 충동은 문명 자체만큼 오래되었다. 가장 초기의 알려진 법전은 다음을 포함한다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="루브르 박물관의 함무라비 법전 현무암 비석" loading="lazy" />
+<figcaption>현재 루브르 박물관에 있는 이 바빌로니아 비석에 새겨진 함무라비 법전은 가장 오래된 법전 가운데 하나이다.<span class="credit">anonymous, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 - **Ur-Nammu 법전** (기원전 약 2100-2050년): 알려진 가장 오래된 법전으로, 우르 제3왕조의 Ur-Nammu 왕이 반포하였으며, 가족법, 노예제, 신체적 상해에 관한 규정을 포함하고 이전의 물리적 처벌을 금전적 벌칙으로 대체하였다.
 - **Lipit-Ishtar 법전** (기원전 약 1934-1924년): 이신 도시의 수메르 법전.
 - **Eshnunna 법률** (기원전 약 1930년): 함무라비 이전의 아카드어 법전.
@@ -44,6 +50,11 @@ lastUpdated: "2026-03-16"
 ### 로마의 법전화
 
 로마법의 법전화에 대한 관여는 복잡하였다. 십이표법(기원전 약 450년)은 법적 확실성에 대한 평민의 요구에 대응하여 산출된 로마 최초의 성문 입법이었다. 그러나 십이표법은 포괄적이라기보다 보충적이었으며, 로마법은 이후 체계적 법전화보다는 법학적 해석, 법무관의 고시, 원로원 및 황제의 입법을 통하여 주로 발전하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Corpus_juris_civilis_%281663%29.jpg/1280px-Corpus_juris_civilis_%281663%29.jpg" alt="1663년판 로마법대전(Corpus Juris Civilis) 표제지" loading="lazy" />
+<figcaption>1663년판으로 보이는 유스티니아누스의 로마법대전은 로마법을 보존해 중세와 근대 유럽에서 부활할 수 있게 했다.<span class="credit">Yale Law Library, <a href="https://commons.wikimedia.org/wiki/File:Corpus_juris_civilis_(1663).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 유스티니아누스의 *Corpus Iuris Civilis* (529-534년)는 가장 야심찬 고대 법전화 사업을 대표한다. *Codex*는 황제의 칙법을 편찬하였고, *Digest*는 법학자의 저술을 선집하였으며, *Institutes*는 체계적 입문서를 제공하였다. 그러나 유스티니아누스의 편찬도 근대적 의미의 새로운 입법적 창조라기보다는 기존 권위의 통합이었다.
 
@@ -74,6 +85,11 @@ lastUpdated: "2026-03-16"
 ### 한국의 법적 근대화
 
 한국의 법적 근대화는 보다 제한된 상황에서 이루어졌다. 조선 왕조의 *경국대전*(經國大典, 1485)과 *속대전*(續大典, 1746)은 중국 모델에 따른 전통적인 한국의 법전화를 대표한다. 한일병합조약(1910) 이후, 일본 식민 행정은 일본 민법, 형법, 상법을 포함한 일본 법체계를 이식하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Gyeongguk_daejeon_in_the_National_Museum_of_Korea_2016-11.jpg/1280px-Gyeongguk_daejeon_in_the_National_Museum_of_Korea_2016-11.jpg" alt="국립중앙박물관에 전시된 경국대전" loading="lazy" />
+<figcaption>조선의 종합 법전인 경국대전(1485)의 후대 간본으로, 국립중앙박물관에 전시되어 있다.<span class="credit">猫猫的日记本, <a href="https://commons.wikimedia.org/wiki/File:Gyeongguk_daejeon_in_the_National_Museum_of_Korea_2016-11.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 해방(1945)과 한국전쟁(1950-53) 이후, 한국은 일본(따라서 궁극적으로 독일)의 구조적 모델을 유지하면서 내용을 점진적으로 한국의 조건에 적응시키는 자체적인 근대 법전을 발전시켰다. 한국 민법(民法, 1958), 한국 형법(刑法, 1953), 한국 상법(商法, 1962) 모두 이 층위적 수용을 반영한다: 독일에 수용된 로마법이 일본에 수용되고 다시 한국에 수용된 것이다.
 
@@ -115,6 +131,11 @@ Mecelle은 진정으로 혁신적인 종합이었다: 실체에 있어서는 이
 ### 프로이센 Allgemeines Landrecht (1794)
 
 프로이센의 *Allgemeines Landrecht für die Preußischen Staaten* (ALR, 프로이센 제국 일반법)은 최초의 포괄적 근대 법전화였다. 프리드리히 대왕(전하는 바에 따르면 "나는 자연적 이성과 국민의 관용에 기초한 훌륭하고 평이한 독일 법전을 원한다"고 선언)에 의하여 시작되고 주로 Carl Gottlieb Svarez (1746-1798)에 의하여 Chancellor Johann Heinrich von Carmer의 감독 하에 기초된 ALR은 1794년 프리드리히 빌헬름 2세에 의하여 반포되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Allgemeines_Landrecht_%281792%29.jpg/1280px-Allgemeines_Landrecht_%281792%29.jpg" alt="1792년 프로이센 일반법전(Allgemeines Gesetzbuch) 표제지" loading="lazy" />
+<figcaption>1792년 프로이센 일반법전은 시행이 보류되었다가 1794년 최초의 근대적 포괄 법전인 프로이센 일반란트법으로 다시 공포되었다.<span class="credit">Yale Law Library, <a href="https://commons.wikimedia.org/wiki/File:Allgemeines_Landrecht_(1792).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ALR은 방대하여 -- 사법, 공법, 형사법의 전 범위를 포괄하는 19,000개 이상의 조문 -- 모든 상상 가능한 상황을 예견하고 규율하려는 시도에서 비롯된 극히 상세한 것이었다. 그 철학적 기초는 계몽적 절대주의의 온정적 이데올로기와 결합된 볼프학파 자연법이었다. ALR의 장황함 -- 사법적 재량에 아무것도 맡기지 않으려는 야심에서 비롯 -- 은 널리 비판받았으며 Code Napoléon의 우아한 간결함과 불리하게 대비되었다. 그럼에도 ALR은 1900년 BGB로 대체될 때까지 프로이센에서 시행되었으며 후속 법전화 사업에 상당한 영향을 미쳤다.
 

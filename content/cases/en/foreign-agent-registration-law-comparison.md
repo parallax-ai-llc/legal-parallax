@@ -4,7 +4,8 @@ name: "Foreign Agent Registration: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Election Law", "National Security", "Transparency Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg/1280px-2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg"
+imageCredit: "Gunnar Klack, <a href=\"https://commons.wikimedia.org/wiki/File:2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_Agents_Registration_Act"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ The Constitutional Court of Korea has upheld the NSA's constitutionality in mult
 
 Following the exposure of foreign influence operations targeting the 2022 presidential election, multiple bills proposing a comprehensive Foreign Agent Registration Act (외국대리인등록법) were introduced in the National Assembly. Proponents cite the need for transparency regarding lobbying by foreign governments and state-owned enterprises, particularly in the context of Korea's geopolitical position between the United States and China. Opponents raise concerns that such legislation could suppress legitimate academic and cultural exchange, disproportionately affect ethnic Korean diaspora communities, and replicate the authoritarian potential of Russia's foreign agents law.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg" alt="The National Assembly Building in Yeouido, Seoul" loading="lazy" />
+<figcaption>The National Assembly Building in Yeouido, Seoul<span class="credit">Alain Seguin, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Legal Framework
@@ -99,6 +105,11 @@ The Lobbying Disclosure Act of 1995 (LDA, 2 U.S.C. Sections 1601-1614) provides 
 
 Germany's regulation of foreign agent activity has undergone significant transformation, culminating in the 2024 Foreign Agent Transparency Act.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="The Reichstag building in Berlin, seat of the Bundestag" loading="lazy" />
+<figcaption>The Reichstag building in Berlin, seat of the Bundestag<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Section 99 StGB -- Agent Activity for a Foreign Power (Geheimdienstliche Agententätigkeit):** This criminal provision, part of the German Criminal Code's chapter on offenses against the state, criminalizes engaging in intelligence activity for a foreign power or one of its intermediaries directed against the Federal Republic of Germany. The offense carries a penalty of imprisonment up to five years or a fine. Section 99 focuses on covert intelligence gathering rather than open lobbying or advocacy.
 
 **Lobbying Register Act (Lobbyregistergesetz, 2022):** Effective January 1, 2022, this act established a mandatory public register of interest representatives seeking to influence the Bundestag and the Federal Government. While not specifically targeting foreign agents, the register captures organizations acting on behalf of foreign interests if they engage in lobbying activities directed at federal institutions. Registrants must disclose their clients, fields of interest, and financial resources.
@@ -124,6 +135,11 @@ The Political Parties Act (Parteiengesetz, PartG) Section 25(2) prohibits German
 ### Ecodefence v. Russia (Grand Chamber, 2022)
 
 The landmark Grand Chamber judgment in Ecodefence and Others v. Russia (Application No. 9988/13, Judgment of June 14, 2022) addressed Russia's 2012 Law on Non-Commercial Organizations Performing the Functions of a Foreign Agent (commonly known as the "Foreign Agents Law").
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Background:** The Russian law required non-commercial organizations that received foreign funding and engaged in broadly defined "political activity" to register as "foreign agents" -- a term carrying strong pejorative connotations from the Soviet era. Organizations designated as foreign agents were subject to enhanced reporting requirements, mandatory labeling of all published materials, and regular audits. Non-compliance carried significant financial penalties and potential forced dissolution.
 

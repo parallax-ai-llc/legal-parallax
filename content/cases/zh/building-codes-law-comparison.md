@@ -4,7 +4,8 @@ name: "建筑规范与安全标准：跨法域比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "建筑法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Einsturz_historisches_Archiv_K%C3%B6ln-1.jpg/1280px-Einsturz_historisches_Archiv_K%C3%B6ln-1.jpg"
+imageCredit: "Superbass, <a href=\"https://commons.wikimedia.org/wiki/File:Einsturz_historisches_Archiv_K%C3%B6ln-1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Building_code"
 lastUpdated: "2026-03-16"
@@ -83,6 +84,11 @@ lastUpdated: "2026-03-16"
 - **"幽灵船"仓库火灾（加利福尼亚州奥克兰，2016年12月2日，36人死亡）：** 一场非法改建仓库中举办的音乐会期间发生火灾，致36人死亡。调查揭示该建筑在未取得许可的情况下被改作住宅和活动用途，没有喷淋系统，且仅有两个出口。建筑管理人（Derick Almena，被判36项过失杀人罪）被提起刑事指控。
 - **新世界酒店坍塌（新加坡，1986年）及其对美国规范改革的影响：** 虽为境外事件，但促使ICC加强了IBC中的连续坍塌抵抗条款。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Champlain_Towers_South_%28Surfside%2C_Miami%2C_FL%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" alt="倒塌前的佛罗里达州瑟夫赛德尚普兰南塔公寓" loading="lazy" />
+<figcaption>2021年6月部分倒塌前的佛罗里达州瑟夫赛德尚普兰南塔。事故后佛罗里达州强制要求公寓定期进行结构检查。<span class="credit">Microsoft (via Mapillary), <a href="https://commons.wikimedia.org/wiki/File:Champlain_Towers_South_(Surfside,_Miami,_FL).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -130,6 +136,11 @@ lastUpdated: "2026-03-16"
 - **Oneryildiz v. Turkey（欧洲人权法院大审判庭，2004年，申请号48939/99）：** 紧邻棚户区的垃圾处置场发生甲烷爆炸，致39名居民死亡。法院认定违反了第2条（生命权）和第1议定书第1条（财产权），确立了国家须为危险活动实施有效监管框架并执行现有建筑和安全法规。
 - **Kolyadenko and Others v. Russia（欧洲人权法院，2012年，申请号17423/05）：** 水库紧急泄洪引发洪水摧毁了住宅。法院认定违反了第2条，强调了国家维护基础设施和为洪水易发区实施充分建筑规范的义务。
 - **格伦费尔塔调查（英国，2017-2024年）：** 虽非欧洲人权法院案件，但对格伦费尔塔火灾的公共调查（第二阶段报告，2024年9月）发现了英国建筑监管体系的系统性失败，包括：外墙制造商操纵消防安全测试结果的不诚实行为；允许在高层建筑上使用可燃外墙的不充分建筑法规；建筑管控机构的失职；以及政府监管不力。该调查的发现影响了整个欧洲的建筑安全改革，包括加强CPR执法和呼吁建立独立的检测制度。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的主审判庭，本文引用的公约判例即在此作出。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

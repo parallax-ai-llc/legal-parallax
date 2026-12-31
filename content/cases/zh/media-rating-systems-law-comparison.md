@@ -4,7 +4,8 @@ name: "媒体分级制度：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["娱乐法", "消费者保护", "表达自由"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Columbia_City_Cinema_main_hall.jpg/1280px-Columbia_City_Cinema_main_hall.jpg"
+imageCredit: "Joe Mabel, <a href=\"https://commons.wikimedia.org/wiki/File:Columbia_City_Cinema_main_hall.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Content_rating"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-11"
 
 **2006Hun-Ba109号裁决（2008年）：** 法院维持了电影分级制度的合宪性，认为要求发行前分类不构成《宪法》第21条第2款所禁止的违宪审查（검열），前提是分类机构独立、程序包含程序保障且对分级决定可进行司法审查。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="首尔的韩国宪法法院" loading="lazy" />
+<figcaption>首尔的韩国宪法法院<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **2011Hun-Ka25号裁决（2015年）：** 法院推翻了前《青少年保护法》中允许行政机关在缺乏充分程序保护的情况下将媒体指定为"对青少年有害的媒体"的条款，认定其构成违反第21条的事先审查。
 
 ### 在线内容监管
@@ -92,6 +98,11 @@ lastUpdated: "2026-03-11"
 
 德国实行混合模式，行业自律机构在政府监督下并在全面的法律框架内行使分级权力。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/FSK-Karte.jpg/1280px-FSK-Karte.jpg" alt="德国电影放映前显示的FSK年龄分级卡" loading="lazy" />
+<figcaption>德国电影放映前显示的FSK年龄分级卡<span class="credit">Gmhofmann, <a href="https://commons.wikimedia.org/wiki/File:FSK-Karte.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **《青少年保护法》（JuSchG）：** 这部联邦法律于2021年进行了全面改革，建立了保护未成年人免受有害媒体内容侵害的框架。JuSchG管辖电影和电子游戏的零售发行分类，并设立联邦儿童和青少年媒体保护中心（BzKJ，前身为BPjM），有权将被视为对未成年人有害的内容"编入索引"（列入危害青少年媒体名单）。
 
 **FSK（电影业自愿自律组织）：** FSK成立于1949年，对电影进行院线和家庭视频发行分类。尽管其名称为"自愿自律"，但根据JuSchG，FSK分级在商业发行中实际上是强制性的。FSK评级（0、6、12、16、18）经相关州政府采纳后具有法律约束力。
@@ -127,6 +138,11 @@ PEGI成立于2003年，为38个欧洲国家的电子游戏提供自愿性适龄�
 ### 欧洲人权法院判例
 
 **Handyside v. United Kingdom案（申诉号5493/72，1976年）：** 法院确立了第10条第2款允许以"保护道德"为由限制表达自由，包括保护未成年人。法院承认"裁量余地"，允许各国根据国内情况确定内容限制的必要性。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院审判庭<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Wingrove v. United Kingdom案（申诉号17419/90，1996年）：** 法院维持了英国电影分级委员会拒绝为一部描绘圣特蕾莎狂喜幻象的短片颁发证书的决定，认定该拒绝构成在国家裁量余地范围内为保护道德而对表达的适当限制。
 

@@ -4,7 +4,8 @@ name: "酒后驾驶：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "交通法", "公共安全"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Transportation_Systems_Center_Staff_Member_Demonstrates_Alcohol_Breath_Analyzer_-_NARA_-_6882631_%28cropped%29.jpg/1280px-Transportation_Systems_Center_Staff_Member_Demonstrates_Alcohol_Breath_Analyzer_-_NARA_-_6882631_%28cropped%29.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Transportation_Systems_Center_Staff_Member_Demonstrates_Alcohol_Breath_Analyzer_-_NARA_-_6882631_(cropped).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Driving_under_the_influence"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-11"
 
 **《交通事故特别法》（특정범죄가중처벌등에관한법률）：** 酒驾事故导致受伤的，驾驶人面临1至15年监禁或1000至3000万韩元罚款。酒驾事故致人死亡的，驾驶人面临无期徒刑或最低3年监禁。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Korean_National_Police_Agency_Building02.jpg/1280px-Korean_National_Police_Agency_Building02.jpg" alt="位于首尔的韩国警察厅总部" loading="lazy" />
+<figcaption>位于首尔的韩国警察厅总部<span class="credit">Gohsuke Takama, <a href="https://commons.wikimedia.org/wiki/File:Korean_National_Police_Agency_Building02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 尹昌浩法（2018-2019年）
 
 2018年9月25日，22岁的军人和大学生尹昌浩在釜山步行时被一名酒驾司机撞击。经过46天的生命维持治疗后，尹昌浩被宣布脑死亡并去世。随后的公众愤怒推动韩国国会颁布了该国历史上最重大的酒驾法律改革。
@@ -67,6 +73,11 @@ lastUpdated: "2026-03-11"
 ### 合宪性审查
 
 2025年12月，韩国宪法法院维持了第三次酒驾违法加重处罚的合宪性，驳回了强制最低刑违反比例性原则的论点。法院认为，处罚的严厉性因惯犯酒驾者造成的严重危险以及国家在道路安全方面的迫切利益而具有正当性。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="多次审查酒驾再犯加重处罚条款的韩国宪法法院" loading="lazy" />
+<figcaption>多次审查酒驾再犯加重处罚条款的韩国宪法法院<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 2026年立法变更
 
@@ -109,6 +120,11 @@ lastUpdated: "2026-03-11"
 
 **Missouri v. McNeely, 569 U.S. 141 (2013)：** 最高法院拒绝了血液中酒精的自然消散构成在每个酒驾案件中均可证成无令状抽血的当然紧急情形的论点。法院裁定，必须考虑所有情况来确定是否存在紧急情形。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="在Birchfield诉北达科他州案（2016年）中允许酒驾逮捕后无证呼气检测、但不允许无证验血的美国联邦最高法院" loading="lazy" />
+<figcaption>在Birchfield诉北达科他州案（2016年）中允许酒驾逮捕后无证呼气检测、但不允许无证验血的美国联邦最高法院<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 默示同意法
 
 所有50个州均颁布了默示同意法规，规定任何在公共道路上操作机动车辆的人均被视为已默示同意进行醉酒化学检测。但拒绝的后果差异显著：
@@ -120,6 +136,11 @@ lastUpdated: "2026-03-11"
 ### 酒精点火联锁装置
 
 截至2025年，34个州要求所有酒驾定罪（包括初犯）安装酒精点火联锁装置（IID）。IID要求驾驶人在车辆启动前提供低于预设BAC阈值的呼气样本。国家公路交通安全管理局（NHTSA）一直在DADSS（安全驾驶人酒精检测系统）项目下开发被动酒精检测技术，该技术可能在2026-2027年使所有新车的BAC检测自动化。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Draeger_Interlock_7000.jpg/1280px-Draeger_Interlock_7000.jpg" alt="驾驶人通过呼气检测后车辆才能启动的酒精点火联锁装置" loading="lazy" />
+<figcaption>驾驶人通过呼气检测后车辆才能启动的酒精点火联锁装置<span class="credit">Ninapayan, <a href="https://commons.wikimedia.org/wiki/File:Draeger_Interlock_7000.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 德国
 
@@ -169,6 +190,11 @@ MPU的未通过率约为35-40%，使驾照恢复成为实际上的重大障碍�
 
 **BGH关于0.3‰阈值的判决：** 联邦最高法院确认，即使在低至0.3‰的BAC水平下，如果存在驾驶能力受损的具体证据，驾驶人也可根据StGB第316条承担刑事责任。这确立了酒精驾驶损害潜在刑事责任的下限。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="1990年将绝对不能驾驶标准定为血液酒精浓度1.1‰的德国联邦最高法院" loading="lazy" />
+<figcaption>1990年将绝对不能驾驶标准定为血液酒精浓度1.1‰的德国联邦最高法院<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### 电动滑板车和自行车规则
 
 德国法院已将酒驾规则扩展至电动滑板车，在BAC限值和刑事责任方面将其与机动车辆等同对待。但自行车适用更高的绝对驾驶不适阈值0.16%（1.6‰），由BGH判例确立。
@@ -186,6 +212,11 @@ MPU的未通过率约为35-40%，使驾照恢复成为实际上的重大障碍�
 **第8条——私人生活权：** BAC强制血液检测可涉及第8条关于身体完整性和私人生活的保护。法院一般认为，此类干预在根据第8条第2款为民主社会中预防犯罪和保护公共安全所必需时是正当的，前提是依法进行且具有比例性。
 
 **第四号议定书第1条——禁止因债务监禁：** 该条款在各国对未缴纳酒驾相关罚款施加监禁时可能具有相关性，尽管法院一般区分了惩罚性罚款和民事债务。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院人权大厦" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院人权大厦<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧盟立法框架
 

@@ -4,7 +4,8 @@ name: "기자의 취재원 보호: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["언론법", "표현의 자유", "개인정보보호법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Spiegel-Aff%C3%A4re_Demonstranten_vor_Untersuchungsgef%C3%A4ngnis.jpg/1280px-Spiegel-Aff%C3%A4re_Demonstranten_vor_Untersuchungsgef%C3%A4ngnis.jpg"
+imageCredit: "Fritz Peyer, <a href=\"https://commons.wikimedia.org/wiki/File:Spiegel-Aff%C3%A4re_Demonstranten_vor_Untersuchungsgef%C3%A4ngnis.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Protection_of_sources"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 한국의 기자 취재원 보호는 명시적 법률 규정이 아닌 주로 헌법 해석에 의존한다. 헌법 제21조는 언론·출판의 자유를 보장하며, 대법원(대법원)이 이 규정으로부터 제한적인 취재 특권을 도출하였다.
 
 **대법원 결정 99모26 (1999):** 대법원은 기자가 비밀 취재원의 공개를 거부할 수 있는 제한적 권리를 인정하며, 강제 공개에는 구하는 정보의 공익성, 대체 취재원의 이용 가능성, 언론 자유에 대한 잠재적 위축 효과를 고려해야 한다고 판시하였다. 그러나 대법원은 절대적 특권의 확립에는 이르지 않았다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울의 대법원 청사" loading="lazy" />
+<figcaption>서울의 대법원 청사. 한국에는 기자의 취재원 보호에 관한 일반 법률상 특권이 없어 판례와 언론 관련 법률에 맡겨져 있다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 국가 안보에 의한 제약
 
@@ -65,6 +71,11 @@ lastUpdated: "2026-03-11"
 | 제한적 법률상 특권 | 대부분의 주 | 상대방이 불가피한 필요를 입증하지 않는 한 취재원 보호 |
 | 판례에 의한 인정만 | 일부 주 | 법원이 인정한 보통법상 제한적 특권 |
 | 보호 없음 | 와이오밍(2026년 기준) | 보호법 또는 인정된 특권 없음 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="미국 연방대법원 건물" loading="lazy" />
+<figcaption>미국 연방대법원. Branzburg v. Hayes 사건(1972)에서 수정헌법 제1조가 기자를 대배심 소환에서 면제하지 않는다고 판시했다.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 프라이버시 보호법(1980)
 
@@ -102,6 +113,11 @@ lastUpdated: "2026-03-11"
 
 대중의 분노는 엄청났으며 -- 연방공화국 역사상 최대의 언론 자유 위기였다. Strauß는 사임을 강요받았고, 연방헌법재판소는 이후 언론 자유 보호를 강화하였다. 이 사건은 독일에서 언론에 대한 정부 권력의 실질적 한계를 확립한 전환점으로 널리 평가된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/26/Augstein%2CRudolf_1985_Hamburg.jpg" alt="1985년의 슈피겔 발행인 루돌프 아우크슈타인" loading="lazy" />
+<figcaption>슈피겔 창간인이자 발행인 루돌프 아우크슈타인. 1962년 슈피겔 사건 때 석 달 넘게 구금되었다.<span class="credit">GFHund, <a href="https://commons.wikimedia.org/wiki/File:Augstein,Rudolf_1985_Hamburg.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### Cicero 판결(BVerfGE 117, 244 (2007))
 
 연방헌법재판소의 획기적 판결은 Cicero지에 연방형사경찰국(BKA)의 기밀 정보를 게재한 기자 Bruno Schirra의 사무실과 자택 수색에 관한 것이었다. 재판소는 다음과 같이 판시하였다:
@@ -110,6 +126,11 @@ lastUpdated: "2026-03-11"
 - 취재원 보호는 자유 언론의 기능에 필수적이며 따라서 강력한 헌법적 보호를 누린다
 - 취재 자료를 대상으로 한 수색은 기자가 유출 정보를 수령한 것만으로는 정당화되지 않으며, 기자 자신이 중대한 범죄의 혐의를 받는 경우에만 허용된다
 - 유출 수사가 기자의 취재원 보호에 관한 헌법적 권리를 능가하는 것을 정당화하지 않는다
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="카를스루에의 독일 연방헌법재판소" loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소. 키케로 결정(2007)에서 취재원을 찾기 위한 편집국 압수수색은 언론의 자유를 침해한다고 판단했다.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 취재원 보호 침해에 대한 처벌
 
@@ -130,6 +151,11 @@ lastUpdated: "2026-03-11"
 **Tillack v. Belgium (사건번호 20477/05, 판결 2007년 11월 27일):** 재판소는 유출된 EU 사기방지국(OLAF) 문서의 취재원을 특정하기 위해 벨기에 당국이 기자의 자택과 사무실을 수색한 것이 형사 수사 맥락에서 수행되었음에도 불구하고 제10조를 위반하였다고 판시하였다.
 
 **Big Brother Watch v. United Kingdom (사건번호 58170/13, 62322/14, 24960/15, 대재판부 판결 2021년 5월 25일):** 대재판부는 대량 감시 프로그램을 다루며, 영국의 대량 감청 체제가 통신 정보 수집 맥락에서 취재원 비밀 보호를 위한 충분한 안전장치를 결여하여 제10조를 위반하였다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>유럽인권재판소 법정. Goodwin v. United Kingdom 사건(1996)에서 취재원 보호를 언론 자유의 기본 조건으로 인정했다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 유럽평의회 권고
 

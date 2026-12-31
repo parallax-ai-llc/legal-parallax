@@ -4,7 +4,8 @@ name: "Online-Privatsphäre von Kindern: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Technologierecht", "Datenschutzrecht", "Kinderschutz"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Federal_Trade_Commission_Building_3.jpg/1280px-Federal_Trade_Commission_Building_3.jpg"
+imageCredit: "Kurt Kaiser, <a href=\"https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_3.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Children%27s_Online_Privacy_Protection_Act"
 lastUpdated: "2026-03-11"
@@ -50,11 +51,21 @@ Die Änderung 2023 führte Bestimmungen ein, die sich speziell mit Kinderdaten i
 
 Südkoreas historischer Ansatz zum digitalen Jugendschutz wurde maßgeblich durch die Gaming-Regulierung geprägt. Das mittlerweile aufgehobene „Shutdown-Gesetz" (Cinderella Act, 2011-2021) verbot Minderjährigen unter 16 den Zugang zu Online-Spielen zwischen Mitternacht und 6 Uhr. Seine Aufhebung spiegelte einen Wandel hin zu Modellen elterlicher Wahl wider, wobei das Gesetz zur Förderung der Spieleindustrie nun ein „wahlbasiertes Schutzsystem" (선택적 보호제도) auf Grundlage elterlicher Zustimmung vorsieht.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/2020-03-08_10.25.33_PC_bang_in_South_Korea.jpg/1280px-2020-03-08_10.25.33_PC_bang_in_South_Korea.jpg" alt="Innenraum eines PC-Bang (Internetcafé) in Südkorea" loading="lazy" />
+<figcaption>Koreas Jugendschutz im Netz war lange von Spielregeln geprägt, etwa dem Shutdown-Gesetz (2011-2021), das unter 16-Jährigen Onlinespiele zwischen Mitternacht und 6 Uhr untersagte.<span class="credit">MatthieuRicard, <a href="https://commons.wikimedia.org/wiki/File:2020-03-08_10.25.33_PC_bang_in_South_Korea.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ## Vereinigte Staaten
 
 ### Rechtlicher Rahmen
 
 Die Vereinigten Staaten waren mit COPPA Pioniere im Schutz der Online-Privatsphäre von Kindern und haben den Schutz kürzlich durch KOSA ausgeweitet.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/1280px-US_Capitol_west_side.JPG" alt="Westfront des Kapitols der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Der Kongress verabschiedete 1998 den Children's Online Privacy Protection Act (COPPA), der vor der Datenerhebung bei unter 13-Jährigen eine überprüfbare Einwilligung der Eltern verlangt.<span class="credit">Martin Falbisoner, <a href="https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Children's Online Privacy Protection Act (COPPA, 15 U.S.C. §§ 6501-6506, 1998):** COPPA gilt für Betreiber kommerzieller Websites und Online-Dienste, die sich an Kinder unter 13 richten oder tatsächliche Kenntnis von der Erhebung personenbezogener Daten von Kindern unter 13 haben. Die FTC setzt COPPA durch die COPPA-Regel (16 C.F.R. Teil 312) durch.
 
@@ -126,9 +137,19 @@ Deutschland hat anspruchsvolle Anforderungen an die Altersverifikation entwickel
 
 Artikel 8 legt fest, dass die Verarbeitung auf Grundlage einer Einwilligung dann rechtmäßig ist, wenn Dienste der Informationsgesellschaft einem Kind direkt angeboten werden und das Kind mindestens 16 Jahre alt ist (oder das niedrigere vom Mitgliedstaat festgelegte Alter, das nicht unter 13 liegen darf). Liegt das Kind unter dem geltenden Alter, ist die Verarbeitung nur rechtmäßig, wenn die Einwilligung vom Träger der elterlichen Verantwortung erteilt oder genehmigt wird. Der Verantwortliche muss unter Berücksichtigung verfügbarer Technologie angemessene Anstrengungen unternehmen, um die elterliche Einwilligung zu überprüfen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Plenarsaal des Europäischen Parlaments in Straßburg" loading="lazy" />
+<figcaption>Art. 8 DSGVO legt das digitale Einwilligungsalter grundsätzlich auf 16 Jahre fest; die Mitgliedstaaten können es auf bis zu 13 Jahre senken.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Digital Services Act -- Schutz Minderjähriger
 
 **Artikel 28 (Schutz Minderjähriger):** Online-Plattformen, die für Minderjährige zugänglich sind, müssen angemessene und verhältnismäßige Maßnahmen ergreifen, um ein hohes Maß an Privatsphäre, Sicherheit und Schutz für Minderjährige zu gewährleisten. Plattformen dürfen keine Werbung auf Grundlage von Profiling unter Verwendung personenbezogener Daten minderjähriger Nutzer präsentieren, wenn ihnen mit angemessener Sicherheit bekannt ist, dass der Empfänger ein Minderjähriger ist.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission" loading="lazy" />
+<figcaption>Nach Art. 28 des Digital Services Act ist profilingbasierte Werbung gegenüber Minderjährigen verboten; die größten Plattformen beaufsichtigt die Europäische Kommission.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Artikel 34-35 (VLOP-Risikobewertung):** Sehr große Online-Plattformen müssen systemische Risiken bewerten, die sich aus ihrem Design, ihrer Funktionsweise und ihrer Nutzung ergeben, einschließlich Risiken für das körperliche und geistige Wohlbefinden von Kindern. Sie müssen angemessene, verhältnismäßige und wirksame Minderungsmaßnahmen umsetzen.
 
@@ -143,6 +164,11 @@ Der Vorschlag der Europäischen Kommission von 2022 für eine Verordnung zur Ver
 ### Europäischer Gerichtshof für Menschenrechte
 
 **K.U. gegen Finnland (Beschwerde Nr. 2872/02, Urteil vom 2. Dezember 2008):** Der Gerichtshof stellte eine Verletzung von Artikel 8 fest, wo das finnische Recht die Identifizierung einer Person nicht erlaubte, die eine sexuelle Anzeige über einen 12-jährigen Jungen auf einer Internet-Dating-Site veröffentlicht hatte. Das Urteil stellte fest, dass Staaten eine positive Verpflichtung nach Artikel 8 haben, einen wirksamen Mechanismus zur Identifizierung der Täter von Online-Verbrechen gegen Kinder bereitzustellen, auch wenn dies eine Einschränkung der Anonymität von Internetnutzern erfordert.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Im Fall K.U. gegen Finnland (2008) entschied der Straßburger Gerichtshof, dass Artikel 8 wirksame rechtliche Mittel zur Identifizierung derjenigen verlangt, die online Kinder ins Visier nehmen.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Buturugă gegen Rumänien (Beschwerde Nr. 56867/15, Urteil vom 11. Februar 2020):** Der Gerichtshof befasste sich mit Online-Gewalt, die einen Minderjährigen betraf, und stellte eine Verletzung von Artikel 8 fest, wo die innerstaatlichen Behörden Cybermobbing gegen ein Kind nicht angemessen untersucht hatten. Das Urteil bekräftigte die positiven Verpflichtungen der Staaten zum Schutz der digitalen Privatsphäre und Sicherheit von Kindern.
 

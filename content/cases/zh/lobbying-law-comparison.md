@@ -4,7 +4,8 @@ name: "游说监管：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["选举法", "反腐败法", "行政法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/1500_block_of_K_Street.JPG/1280px-1500_block_of_K_Street.JPG"
+imageCredit: "AgnosticPreachersKid, <a href=\"https://commons.wikimedia.org/wiki/File:1500_block_of_K_Street.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lobbying"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国没有全面的游说登记法。其监管方式侧重于禁止腐败互动，而非为合法倡导活动建立透明度框架。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="位于首尔汝矣岛的国会议事堂" loading="lazy" />
+<figcaption>位于首尔汝矣岛的国会议事堂。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **《不正当请托及收受财物等禁止法》（부정청탁 및 금품등 수수의 금지에 관한 법률, 2015年）：**
 
@@ -94,6 +100,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 美国拥有全球最全面的游说监管框架。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="美国国会大厦;游说国会者须依《游说披露法》登记" loading="lazy" />
+<figcaption>美国国会大厦;游说国会者须依《游说披露法》登记。<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **1995年《游说披露法》（LDA, 2 U.S.C. §§ 1601-1614）：**
 
@@ -163,6 +174,11 @@ FARA于1938年颁布（最初旨在对抗纳粹宣传），要求外国委托人
 
 经过数十年的讨论，德国于2021年通过了首部全面的游说透明度法律。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bundestag_Plenarsaal_24.06.2023_1.jpg/1280px-Bundestag_Plenarsaal_24.06.2023_1.jpg" alt="柏林国会大厦内的联邦议院全会厅" loading="lazy" />
+<figcaption>柏林国会大厦内的联邦议院全会厅。<span class="credit">Chaddy, <a href="https://commons.wikimedia.org/wiki/File:Bundestag_Plenarsaal_24.06.2023_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **《游说登记法》（Lobbyregistergesetz, 2021年，2022年1月1日起生效）：**
 
 | 条款 | 要求 |
@@ -210,6 +226,11 @@ FARA于1938年颁布（最初旨在对抗纳粹宣传），要求外国委托人
 
 2021年《关于强制性透明度登记册的机构间协议》建立了涵盖欧洲议会、理事会和委员会的联合登记册：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="欧盟委员会总部——布鲁塞尔贝尔莱蒙大厦" loading="lazy" />
+<figcaption>欧盟委员会总部——布鲁塞尔贝尔莱蒙大厦。<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **登记要求：**
 
 | 要素 | 要求 |
@@ -240,6 +261,11 @@ FARA于1938年颁布（最初旨在对抗纳粹宣传），要求外国委托人
 - **第176条：** 欧洲议会认证要求在透明度登记册中登记
 - **跨组织：** 围绕特定利益组成的非正式欧洲议会议员团体必须披露支持
 - **冷却期：** 前欧洲议会议员在立即游说欧洲议会方面受到限制
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="斯特拉斯堡的欧洲议会全会厅" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲议会全会厅。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 欧洲人权法院判例法
 

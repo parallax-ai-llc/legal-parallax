@@ -4,7 +4,8 @@ name: "退役軍人の権利：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["軍事法", "社会福祉法", "行政法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Seoul_National_Cemetery_06_%2818474081582%29.jpg/1280px-Seoul_National_Cemetery_06_%2818474081582%29.jpg"
+imageCredit: "Republic of Korea, <a href=\"https://commons.wikimedia.org/wiki/File:Seoul_National_Cemetery_06_(18474081582).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Veterans%27_benefits"
 lastUpdated: "2026-03-11"
@@ -63,6 +64,11 @@ lastUpdated: "2026-03-11"
 
 退役軍人省（VA）が管理する米国の退役軍人給付制度は世界で最も広範である。合衆国法典第38編が包括的な法律上の枠組みを提供し、38 C.F.R.のVA規則により補完されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/VA_Headquarters_-_Department_of_Veterans_Affairs_-_Washington_D.C._%2853811785747%29.jpg/1280px-VA_Headquarters_-_Department_of_Veterans_Affairs_-_Washington_D.C._%2853811785747%29.jpg" alt="ワシントンD.C.の米国退役軍人省本部" loading="lazy" />
+<figcaption>合衆国法典第38編に基づく給付を所管する退役軍人省の本部。<span class="credit">Tony Webster, <a href="https://commons.wikimedia.org/wiki/File:VA_Headquarters_-_Department_of_Veterans_Affairs_-_Washington_D.C._(53811785747).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 医療
 
 退役軍人保健局（VHA）は米国最大の統合医療制度を運営している。
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-11"
 | Montgomery GI Bill | 1984 | 現役および予備役；拠出制度 |
 | Post-9/11 GI Bill | 2008 | 最も高額な州立大学の全額学費；住居手当；教材費補助；扶養家族への移転可能 |
 | Harry W. Colmery Veterans Educational Assistance Act | 2017 | Post-9/11 GI法の15年の利用期限を撤廃 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/GI_Bill_signing.jpg/1280px-GI_Bill_signing.jpg" alt="1944年にGIビルに署名するフランクリン・D・ルーズベルト大統領" loading="lazy" />
+<figcaption>1944年6月22日、大統領執務室で復員兵援護法(最初のGIビル)に署名するルーズベルト大統領。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:GI_Bill_signing.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 障害補償
 

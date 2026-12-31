@@ -4,7 +4,8 @@ name: "投票权：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["宪法", "选举法", "民主治理"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Korean_5th_local_election_ballot_paper_with_envelope_-_Muju_na.jpg/1280px-Korean_5th_local_election_ballot_paper_with_envelope_-_Muju_na.jpg"
+imageCredit: "Ha98574 (Min's), <a href=\"https://commons.wikimedia.org/wiki/File:Korean_5th_local_election_ballot_paper_with_envelope_-_Muju_na.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Suffrage"
 lastUpdated: "2026-03-11"
@@ -51,6 +52,11 @@ lastUpdated: "2026-03-11"
 
 **不平衡分配（2014헌마189, 2014）：** 宪法法院裁定，最大和最小选区之间的人口偏差不得超过2:1（此前为3:1），要求在2016年大选前重新划分选区。该判决显著减少了城乡代表性差距。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="韩国宪法法院主楼" loading="lazy" />
+<figcaption>韩国宪法法院,曾多次裁定选区人口失衡违宪。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **海外投票（2007헌마1083, 2007）：** 法院宣告剥夺海外韩国公民缺席投票权违宪，导致2009年修正案使海外投票从2012年总统选举开始得以实现。
 
 ## 美国
@@ -71,6 +77,11 @@ lastUpdated: "2026-03-11"
 1965年8月6日由林登·B·约翰逊总统签署的VRA是美国历史上最重要的投票权立法。主要条款包括：
 
 **第2节：** 禁止基于种族、肤色或语言少数群体成员资格的歧视性投票做法或程序。适用于全国。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Lyndon_Johnson_and_Martin_Luther_King%2C_Jr._-_Voting_Rights_Act.jpg/1280px-Lyndon_Johnson_and_Martin_Luther_King%2C_Jr._-_Voting_Rights_Act.jpg" alt="林登·B·约翰逊总统与马丁·路德·金在《投票权法》签署仪式上" loading="lazy" />
+<figcaption>1965年8月6日《投票权法》签署仪式上的约翰逊总统与马丁·路德·金。<span class="credit">Yoichi Okamoto, <a href="https://commons.wikimedia.org/wiki/File:Lyndon_Johnson_and_Martin_Luther_King,_Jr._-_Voting_Rights_Act.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **第5节（预先核准）：** 要求受覆盖的司法管辖区（主要在南部）在更改投票做法前获得联邦批准。最高法院在Shelby County v. Holder, 570 U.S. 529 (2013)案中实际上使其失效，该案以基于过时数据为由推翻了第4(b)节的覆盖公式。
 
@@ -94,6 +105,11 @@ lastUpdated: "2026-03-11"
 
 德国的混合成员比例代表制（MMP）将单一选区选举（Erststimme，第一票）与通过政党名单的比例代表制（Zweitstimme，第二票）相结合。该制度旨在产生一个准确反映各党在第二票中所占份额的联邦议院，同时保持第一票的选区联系。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1a/Stimmzettel_Bundestagswahl_2021_Wahlkreis_229_Passau.jpg" alt="2021年联邦议院选举帕绍选区选票" loading="lazy" />
+<figcaption>2021年联邦议院选举选票:左侧第一票投给选区候选人,右侧第二票投给政党名单。<span class="credit">Der rausch, <a href="https://commons.wikimedia.org/wiki/File:Stimmzettel_Bundestagswahl_2021_Wahlkreis_229_Passau.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 2023年选举改革
 
 《联邦选举法》（Bundeswahlgesetz）于2023年3月进行了全面改革，以解决已使联邦议院在2021年膨胀至736名议员（远超598名的名义规模）的悬挂议席（Überhangmandate）和补偿议席（Ausgleichsmandate）问题。改革将联邦议院规模固定为630席，并通过仅向各党授予不超过其比例应得的选区议席来取消悬挂议席，联邦宪法法院在其2024年7月的判决中维护了改革的核心，同时推翻了取消基本席位条款（Grundmandatsklausel）的部分。
@@ -115,6 +131,11 @@ lastUpdated: "2026-03-11"
 ### 主要ECHR判例
 
 **Mathieu-Mohin and Clerfayt v. Belgium（申请号9267/81, 1987）：** 法院确立第一议定书第3条保障个人主观权利，包括投票权和参选权，而不仅仅是对国家的制度义务。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧洲人权法院审判庭" loading="lazy" />
+<figcaption>欧洲人权法院在Hirst诉英国(第2号)案中认定一概剥夺囚犯投票权违反第一议定书第3条。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Hirst v. United Kingdom (No. 2)（申请号74025/01, 大法庭, 2005）：** 大法庭裁定，英国对囚犯投票的全面禁令违反第一议定书第3条，认定对至关重要的《公约》权利的一般、自动和不加区分的限制不符合比例原则。英国对该判决的长期不遵守成为英国与欧洲委员会之间的重大争议焦点。
 

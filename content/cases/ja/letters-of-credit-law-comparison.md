@@ -4,7 +4,8 @@ name: "信用状：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "貿易金融法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Busan_Container_Terminal_2006.jpg/1280px-Busan_Container_Terminal_2006.jpg"
+imageCredit: "Niels Johannes, <a href=\"https://commons.wikimedia.org/wiki/File:Busan_Container_Terminal_2006.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Letter_of_credit"
 lastUpdated: "2026-03-16"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-16"
 
 韓国の裁判所は独立性の原則（독립성의 원칙）を堅持し、信用状に基づく銀行の義務は基礎となる売買契約から独立していることを認めている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="信用状債務の独立性を繰り返し確認してきた韓国大法院" loading="lazy" />
+<figcaption>信用状債務の独立性を繰り返し確認してきた韓国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **大法院判決2003다60828（2003年）：** 裁判所は、確認銀行の信用状に基づく支払義務は、基礎となる売買契約に関する開設依頼人と受益者間の紛争から独立しており、銀行は商事当事者間で提起された主張に関わらず適合する提示に対して支払わなければならないと判示した。
 
 **大法院判決99다67602（2000年）：** 裁判所は、開設銀行が基礎となる取引から生じる抗弁に基づいて支払いを拒否できないことを再確認し、独立性の原則が韓国信用状法の基本的な特徴であることを確立した。
@@ -59,6 +65,11 @@ lastUpdated: "2026-03-16"
 ### 厳格一致の基準
 
 **大法院判決2001다67600（2002年）：** 裁判所は厳格一致の原則を採用し、銀行は書類が文面上適合する提示を構成するか否かを合理的な注意をもって審査しなければならないと判示した。真正な曖昧さを生じさせない書類の記載における軽微な不一致は不渡りを正当化しない場合があるが、基準は「機能的等価」のアプローチよりも実質的に厳格なものにとどまる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Bill_of_lading%2C_steamer_Benton%2C_St._Louis%2C_July_28%2C_1890.jpg/1280px-Bill_of_lading%2C_steamer_Benton%2C_St._Louis%2C_July_28%2C_1890.jpg" alt="19世紀の船荷証券。銀行はこうした船積書類を信用状条件と厳格に照合する" loading="lazy" />
+<figcaption>19世紀の船荷証券。銀行はこうした船積書類を信用状条件と厳格に照合する。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Bill_of_lading,_steamer_Benton,_St._Louis,_July_28,_1890.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 最近の動向
 
@@ -130,6 +141,11 @@ lastUpdated: "2026-03-16"
 ### 独立性の原則（Abstraktionsprinzip）
 
 ドイツのAbstraktionsprinzipは、信用状に基づく義務の独立性に強固な法理上の基盤を提供している。BGHは一貫して、確認された信用状に基づく銀行の支払義務は基礎となる商取引から抽象的（losgelöst）であると判示してきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="荷為替信用状事件を扱う第11民事部があるカールスルーエの連邦通常裁判所(BGH)" loading="lazy" />
+<figcaption>荷為替信用状事件を扱う第11民事部があるカールスルーエの連邦通常裁判所(BGH)。<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 **BGH、1998年11月10日（XI ZR 370/97）：** 裁判所は、確認銀行の適合する書類に対する支払義務は基礎となる売買契約から独立しており、買主と売主間の紛争により影響を受けないと判示した。
 

@@ -4,7 +4,8 @@ name: "Pesticide Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Agricultural Law", "Environmental Law", "Public Health"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Cropduster_spraying_pesticides.jpg"
+imageCredit: "Charles O'Rear (USDA), <a href=\"https://commons.wikimedia.org/wiki/File:Cropduster_spraying_pesticides.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pesticide_regulation"
 lastUpdated: "2026-03-11"
@@ -92,6 +93,11 @@ Germany regulates pesticides within the EU framework, which operates through a t
 
 Germany served as the EU Rapporteur Member State for the 2017 and 2023 glyphosate reauthorization assessments, placing the BfR at the center of one of the most polarized regulatory debates in European history:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Glyphosate-3D-balls.png" alt="A ball-and-stick model of the herbicide glyphosate." loading="lazy" />
+<figcaption>A ball-and-stick model of the herbicide glyphosate.<span class="credit">Benjah-bmm27, <a href="https://commons.wikimedia.org/wiki/File:Glyphosate-3D-balls.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 - **2017 reauthorization:** The European Commission reauthorized glyphosate for 5 years after EFSA's assessment concluded it was unlikely to be carcinogenic, despite IARC's 2015 classification as "probably carcinogenic to humans" (Group 2A). Germany abstained in the final Council vote.
 - **2023 reauthorization:** EFSA completed its updated assessment in 2023, again finding no critical areas of concern. The Commission reauthorized glyphosate for 10 years (until December 2033). Germany voted against reauthorization in the Council, but the required qualified majority to block was not achieved.
 - **National restrictions:** Germany adopted a national plan to phase out glyphosate use in specific contexts (parks, private gardens, pre-harvest applications) through the Plant Protection Application Ordinance (Pflanzenschutz-Anwendungsverordnung) amendments, while stopping short of a national ban.
@@ -100,11 +106,21 @@ Germany served as the EU Rapporteur Member State for the 2017 and 2023 glyphosat
 
 The EU banned the outdoor use of three neonicotinoid insecticides (clothianidin, imidacloprid, thiamethoxam) in 2018 through Commission Implementing Regulations 2018/783, 2018/784, and 2018/785, based on EFSA's assessment of risks to bees and other pollinators. Germany supported the ban and has implemented it through national enforcement measures. The ban was upheld by the General Court in Bayer CropScience v. Commission (T-429/18, 2021).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/%28MHNT%29_Apis_mellifera_%28female%29_-_on_viburnum_tinus_flowers.jpg/1280px-%28MHNT%29_Apis_mellifera_%28female%29_-_on_viburnum_tinus_flowers.jpg" alt="A western honey bee; protecting pollinators drove the EU restrictions on neonicotinoids." loading="lazy" />
+<figcaption>A western honey bee; protecting pollinators drove the EU restrictions on neonicotinoids.<span class="credit">Didier Descouens, <a href="https://commons.wikimedia.org/wiki/File:(MHNT)_Apis_mellifera_(female)_-_on_viburnum_tinus_flowers.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU
 
 ### EU Regulatory Framework
 
 **Maximum Residue Limits (Regulation (EC) No 396/2005):** Harmonized EU-wide MRLs for pesticide residues in food and feed. The default MRL for any substance-crop combination without a specific MRL is 0.01 mg/kg. EFSA coordinates MRL assessments, and the European Commission adopts MRLs through comitology procedures.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/EFSA_Parma_Headquarters.jpeg/1280px-EFSA_Parma_Headquarters.jpeg" alt="The European Food Safety Authority headquarters in Parma, Italy." loading="lazy" />
+<figcaption>The European Food Safety Authority headquarters in Parma, Italy.<span class="credit">Carlo Dani, <a href="https://commons.wikimedia.org/wiki/File:EFSA_Parma_Headquarters.jpeg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Sustainable Use Directive (2009/128/EC):** Requires member states to adopt National Action Plans for the sustainable use of pesticides, promote integrated pest management (IPM), and protect water bodies and sensitive areas from pesticide contamination.
 
@@ -119,6 +135,11 @@ The proposal was withdrawn in February 2024 following protests by European farme
 ### ECHR and Pesticide Exposure
 
 **Tatar v. Romania (Application No. 67021/01, 2009):** While addressing gold mining with sodium cyanide rather than agricultural pesticides, the Court's findings on state obligations to assess and mitigate environmental health risks apply directly to pesticide regulation. The Court held that Article 8 requires states to conduct adequate environmental and health impact assessments before authorizing potentially hazardous activities.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Fadeyeva v. Russia (Application No. 55723/00, 2005):** The Court found a violation of Article 8 where industrial pollution (including chemical exposure) near the applicant's home exceeded safe levels. The principles established -- that states have a positive obligation to protect individuals from serious environmental pollution -- apply to agricultural pesticide exposure scenarios, particularly for communities near intensive agricultural operations.
 

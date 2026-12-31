@@ -4,7 +4,8 @@ name: "普遍的管轄権：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["国際法", "刑法", "人権法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/The_Hague_International_Criminal_Court_building_seen_from_Maurits_Kiekpad.jpg/1280px-The_Hague_International_Criminal_Court_building_seen_from_Maurits_Kiekpad.jpg"
+imageCredit: "Ymblanter, <a href=\"https://commons.wikimedia.org/wiki/File:The_Hague_International_Criminal_Court_building_seen_from_Maurits_Kiekpad.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Universal_jurisdiction"
 lastUpdated: "2026-03-11"
@@ -126,6 +127,11 @@ ICC犯罪法はジェノサイド（第8-9条）、人道に対する犯罪（�
 
 ECtHRは主に公正な裁判を受ける権利（第6条）、刑事法の合法性（第7条）、および自由への権利（第5条）の観点から普遍的管轄権を扱ってきた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/European_Court_of_Human_Rights_%28ECtHR%29-_Court_room.jpg/1280px-European_Court_of_Human_Rights_%28ECtHR%29-_Court_room.jpg" alt="ストラスブールの欧州人権裁判所の法廷。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷。<span class="credit">CherryX, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights_(ECtHR)-_Court_room.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Jorgic v. Germany（申立番号74613/01号、2007年7月12日判決）：** 裁判所はドイツのジェノサイド訴追に対する普遍的管轄権の行使を支持した。ボスニア・セルビア人のニコラ・ヨルギッチがボスニアで行った行為について、ドイツの裁判所がジェノサイドとして有罪判決を下した事件である。裁判所は第6条第1項（管轄権の行使は国際法で認められた普遍的管轄権の原則に基づくものであった）にも第7条（申立人の有罪判決は予見し得ないものではなかった）にも違反はないと認定した。
 
 **Ould Dah v. France（申立番号13113/03号、2009年3月17日決定）：** 裁判所は、モーリタニアでの拷問行為についてフランスの裁判所が欠席裁判で有罪判決を下したモーリタニア軍の将校による申立を不受理とした。裁判所は、拷問禁止条約に基づくフランスの普遍的管轄権の行使は予見可能であり、訴追は第6条または第7条に違反しないと認定した。
@@ -139,6 +145,11 @@ ECtHRは主に公正な裁判を受ける権利（第6条）、刑事法の合�
 ### ベルギーの普遍的管轄権の経験
 
 ベルギーの経験は普遍的管轄権の政治的限界についての教訓的事例を提供している。国際人道法の重大な違反の処罰に関する法律（Loi relative à la répression des violations graves du droit international humanitaire、1993年制定、1999年改正）は世界で最も広範な普遍的管轄権の枠組みのひとつを確立し、ベルギーとの関連性を一切問わず国際犯罪の訴追を認めた。この法律は多数の世界的指導者に対する告訴の申立てにつながり、米国のドナルド・ラムズフェルド国防長官、イスラエルのアリエル・シャロン首相、およびコンゴのローラン＝デジレ・カビラ大統領が含まれた。2000年4月11日の逮捕状に関する事件（コンゴ民主共和国対ベルギー）において、ICJは2002年にベルギーがコンゴのエロディア・ンドンバシ外務大臣に対して発した国際逮捕状が現職外務大臣の主権免除に違反すると判示した。外交的圧力――特にNATO本部のブリュッセルからの移転を示唆した米国からの圧力――の下、ベルギーは2003年に同法を大幅に改正し、関連性の要件を導入した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Palais_de_Justice_in_Bruxelles.jpg/1280px-Palais_de_Justice_in_Bruxelles.jpg" alt="ブリュッセルの裁判所庁舎（Palais de Justice）。ベルギーの1993年普遍的管轄権法に基づく訴追をここの裁判所が審理した。" loading="lazy" />
+<figcaption>ブリュッセルの裁判所庁舎（Palais de Justice）。ベルギーの1993年普遍的管轄権法に基づく訴追をここの裁判所が審理した。<span class="credit">Franek Vetulani, <a href="https://commons.wikimedia.org/wiki/File:Palais_de_Justice_in_Bruxelles.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

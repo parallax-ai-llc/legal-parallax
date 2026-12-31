@@ -4,7 +4,8 @@ name: "专利强制许可：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "专利法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Remdesivir.jpg/1280px-Remdesivir.jpg"
+imageCredit: "Doc James, <a href=\"https://commons.wikimedia.org/wiki/File:Remdesivir.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Compulsory_license"
 lastUpdated: "2026-03-16"
@@ -91,6 +92,11 @@ lastUpdated: "2026-03-16"
 
 在新冠疫情期间，美国政府主要依赖《国防生产法》（DPA, 50 U.S.C. Section 4501 et seq.）而非正式的强制许可。DPA被援引以优先安排疫苗生产、分配稀缺材料和扩大产能。"曲速行动"合同包含了对相关知识产权的政府权利条款，政府的预购协议提供了事实上的市场保障，激励了快速的疫苗开发而无需正式的强制许可。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/COVID-19_vaccine_vial_%282024%29.jpg/1280px-COVID-19_vaccine_vial_%282024%29.jpg" alt="Spikevax新冠疫苗药瓶" loading="lazy" />
+<figcaption>美国政府没有颁发强制许可，而是依靠《国防生产法》和&quot;曲速行动&quot;合同来保障新冠疫苗供应。<span class="credit">Whispyhistory, <a href="https://commons.wikimedia.org/wiki/File:COVID-19_vaccine_vial_(2024).jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -111,6 +117,11 @@ lastUpdated: "2026-03-16"
 
 **《基本法》第14条：** 专利权作为财产（Eigentum）受第14条第1款保护，但第14条第2款规定财产附有义务，其使用应同时服务于公共利益（Sozialbindung des Eigentums）。强制许可构成根据第14条第1款第2句对财产权内容和限制的确定（Inhalts- und Schrankenbestimmung），须符合比例原则要求。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="卡尔斯鲁厄的德国联邦宪法法院大楼" loading="lazy" />
+<figcaption>联邦宪法法院在2020年5月11日的瑞德西韦裁定（1 BvR 776/20）中虽拒绝给予紧急救济，但承认了获取基本药物的公共利益。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **联邦宪法法院，瑞德西韦裁定（1 BvR 776/20，2020年5月11日）：** 在新冠疫情初期，有人提起宪法诉愿，寻求根据PatG第24条对瑞德西韦获得紧急强制许可。联邦宪法法院拒绝给予紧急救济，但其裁定提供了重要指导：法院认定疫情期间公众获取基本药物的公共利益可以为强制许可提供正当性，同时指出现有法律框架（包括PatG第24条和IfSG第5条第2款）提供了充分的机制，且申请人未能证明通过现有供应渠道无法获得瑞德西韦。该裁定确认了在公共卫生紧急状况下根据《基本法》第14条第2款实施强制许可在宪法上是允许的。
 
 ### 《感染保护法》（IfSG）
@@ -120,6 +131,11 @@ lastUpdated: "2026-03-16"
 ### 德国判例法
 
 **BGH, Raltegravir (X ZB 2/17, 2019)：** 联邦最高法院在药品领域的强制许可标准问题上作出裁定，认为当申请人证明公共利益要求获取专利发明、申请人已真诚但未成功地尝试获取自愿许可、且强制许可条款（包括报酬）相称时，可根据PatG第24条授予强制许可。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/2012-07-18-Bundespatentgericht-23.jpg/1280px-2012-07-18-Bundespatentgericht-23.jpg" alt="慕尼黑的德国联邦专利法院大楼" loading="lazy" />
+<figcaption>慕尼黑的联邦专利法院于2017年对艾滋病药物雷特格韦（Isentress）授予临时强制许可，随后获联邦最高法院确认。<span class="credit">Tobias Klenze Deutsch: Autorennennung bitte wie folgt: &quot;Wikipedia / Tobias Klenze&quot; (Link auf Benutzerseite ist optional). Die Lizenz muss..., <a href="https://commons.wikimedia.org/wiki/File:2012-07-18-Bundespatentgericht-23.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 **BPatG, Isentress/Raltegravir (3 LiQ 1/16, 2017)：** 联邦专利法院授予了HIV药物雷特格韦仿制药的临时强制许可（einstweilige Verfügung），认为获取该药物的公共利益和申请人此前未成功的许可谈判为授予提供了正当性。这一裁决是现代德国专利法中实际发布的首批强制许可之一。
 
@@ -148,6 +164,11 @@ TRIPS协定（《与贸易有关的知识产权协定》，1994年）为强制�
 ### 《关于TRIPS与公共卫生的多哈宣言》（2001年）
 
 《多哈宣言》于2001年11月14日在WTO部长级会议上通过，确认：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Centre_William-Rappard_1.jpg/1280px-Centre_William-Rappard_1.jpg" alt="日内瓦世界贸易组织总部威廉·拉帕德中心" loading="lazy" />
+<figcaption>总部位于日内瓦威廉·拉帕德中心的世界贸易组织于2001年11月14日通过了《TRIPS协定与公共健康多哈宣言》。<span class="credit">Jérémy Toma, <a href="https://commons.wikimedia.org/wiki/File:Centre_William-Rappard_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - TRIPS协定"并未且不应阻止成员采取保护公共卫生的措施"
 - 该协定"应以支持WTO成员保护公共卫生的权利，特别是促进所有人获得药品的方式予以解释和实施"

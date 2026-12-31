@@ -4,7 +4,8 @@ name: "自然权利：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较"
 occupation: ["环境法", "宪法", "法哲学"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Whanganui_River.jpg"
+imageCredit: "James Shook, <a href=\"https://commons.wikimedia.org/wiki/File:Whanganui_River.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.5\">CC BY 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rights_of_nature"
 lastUpdated: "2026-03-11"
@@ -105,6 +106,11 @@ lastUpdated: "2026-03-11"
 - 要求立法机关规定2030年以后的温室气体减排路径
 - 虽未为自然本身创设权利，但该判决赋予自然保护以宪法紧迫性，在实际效果上接近权利般的地位
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2021年作出诺伊鲍尔案裁定的卡尔斯鲁厄联邦宪法法院。" loading="lazy" />
+<figcaption>2021年作出诺伊鲍尔案裁定的卡尔斯鲁厄联邦宪法法院。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 动物权利与法律人格
 
 德国对动物的宪法保护及其健全的《动物保护法》（Tierschutzgesetz）代表了德国法律中最接近非人类权利的内容。虽然动物不是法律主体，但《民法典》第90a条规定"动物不是物"（Tiere sind keine Sachen），动物受特别法律保护。这代表了法律客体与法律主体之间的一种中间地位。
@@ -120,6 +126,11 @@ lastUpdated: "2026-03-11"
 虽然欧洲人权公约不包含明确的健康环境权，但法院已通过第2条和第8条发展了环境保护：
 
 **KlimaSeniorinnen v. Switzerland（大审判庭，2024年）：** 法院认定第8条要求国家采取充分措施应对气候变化，确立了环境保护的积极义务。虽未承认自然权利，但该判决显著加强了自然保护的法律框架。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Duarte Agostinho and Others v. Portugal and Others（大审判庭，2024年）：** 虽因程序原因被裁定不可受理，但该案（由葡萄牙青年对32个欧洲国家提起）提出了与自然权利理论相关的代际环境正义问题。
 
@@ -148,6 +159,11 @@ lastUpdated: "2026-03-11"
 | 哥伦比亚 | 2016年 | 宪法法院：阿特拉托河为权利主体（T-622/2016） |
 | 巴拿马 | 2022年 | 第287号法：自然权利（首个中美洲国家） |
 | 西班牙 | 2022年 | 小海（Mar Menor）泻湖被国家法律承认为法律主体 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Cartagena%2C_Mar_Menor%2C_i_Cap_de_Pals_%28foto_sat%C3%A8l%C2%B7lit%29.jpg/1280px-Cartagena%2C_Mar_Menor%2C_i_Cap_de_Pals_%28foto_sat%C3%A8l%C2%B7lit%29.jpg" alt="2022年被西班牙赋予法律人格的马尔梅诺尔潟湖卫星图。" loading="lazy" />
+<figcaption>2022年被西班牙赋予法律人格的马尔梅诺尔潟湖卫星图。<span class="credit">NASA Johnson Space Center, <a href="https://commons.wikimedia.org/wiki/File:Cartagena,_Mar_Menor,_i_Cap_de_Pals_(foto_sat%C3%A8l%C2%B7lit).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 欧盟学术和政策讨论
 

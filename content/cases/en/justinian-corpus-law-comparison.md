@@ -4,7 +4,8 @@ name: "Corpus Juris Civilis: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Roman Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Mosaic_of_Justinian_I_-_San_Vitale_-_Ravenna_2016.jpg/1280px-Mosaic_of_Justinian_I_-_San_Vitale_-_Ravenna_2016.jpg"
+imageCredit: "José Luiz Bernardes Ribeiro, <a href=\"https://commons.wikimedia.org/wiki/File:Mosaic_of_Justinian_I_-_San_Vitale_-_Ravenna_2016.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corpus_Juris_Civilis"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ The Corpus Juris Civilis, compiled between 529 and 534 AD under the direction of
 
 The Mesopotamian legal codes -- Ur-Nammu, Lipit-Ishtar, Eshnunna, Hammurabi -- were royal products, issued by individual monarchs as expressions of their justice and piety. They were not compilations of existing juristic opinion (as the Digest was) but rather royal pronouncements that may have served as idealized statements of the law rather than binding statutory codes in the modern sense. The scholarly debate initiated by Jean Bottero ("The 'Code' of Hammurabi," in Mesopotamia: Writing, Reasoning, and the Gods, 1992) and elaborated by Raymond Westbrook ("What Is the Covenant Code?," in Theory and Method in Biblical and Cuneiform Law, 1994) over whether these texts were "codes" in any meaningful sense continues. The Corpus Juris Civilis was different in kind: it was a deliberate, systematic compilation of existing legal materials -- imperial constitutions spanning centuries (the Codex), the accumulated wisdom of generations of professional jurists (the Digest), and a pedagogical synthesis (the Institutes) -- unified under imperial authority but drawing its substance from a rich juristic tradition.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Code_of_Hammurabi_%28Louvre_Sb_8%29-31434550325.jpg/1280px-Code_of_Hammurabi_%28Louvre_Sb_8%29-31434550325.jpg" alt="Stele of the Code of Hammurabi in the Louvre" loading="lazy" />
+<figcaption>The Code of Hammurabi stele in the Louvre, an early example of codification as a royal prerogative.<span class="credit">Fred Romero, <a href="https://commons.wikimedia.org/wiki/File:Code_of_Hammurabi_(Louvre_Sb_8)-31434550325.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### Legal Scholarship: Scribes and Jurists
 
 Mesopotamian legal culture produced a class of trained scribes (tupsharru) who copied, studied, and presumably applied legal texts, but it did not develop the kind of autonomous juristic tradition that characterized Roman law. The Babylonian scribal schools (edubba) trained their students in legal formulary, as evidenced by the thousands of surviving practice contracts and judicial records, but there is no Mesopotamian equivalent to the Roman juristic literature -- the responsa, commentaries, and systematic treatises -- that the Digest preserved. This difference reflects a fundamental structural distinction: Mesopotamian law was royal law, applied by judges (dayyanum) who were royal appointees, whereas Roman law developed through the interplay of magistrates, jurists, and (later) emperors, creating a multi-layered system that Justinian's codification sought to harmonize.
@@ -48,6 +54,11 @@ Justinian announced his codification project in the constitution Haec quae neces
 ### The Digest (Pandects)
 
 The Digest is the intellectual centerpiece of the Corpus Juris Civilis. It preserves fragments from 39 named jurists spanning roughly four centuries, from Quintus Mucius Scaevola (d. 82 BC) to Hermogenian (fl. ca. 295 AD), though the overwhelming bulk of the material comes from the five jurists given binding authority by the Law of Citations of 426 AD: Papinian (d. 212 AD), Paul (fl. ca. 200), Ulpian (d. 228 AD), Modestinus (fl. ca. 250), and Gaius (fl. ca. 160). Ulpian alone accounts for approximately one-third of the Digest's content. The commission was authorized to alter the original texts to eliminate contradictions and anachronisms (the so-called "interpolations"), a practice that has generated an enormous scholarly literature from the Humanist jurists of the 16th century through the systematic interpolation-hunting of the pandectist school to the more cautious approach of contemporary scholars like Tony Honore (Tribonian, 1978) and David Johnston (Roman Law in Context, 1999).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Florence%2C_Biblioteca_Medicea_Laurenziana_Ms_Littera_Florentina_%28Codex_Florentinus%29_fol._27r_Digest_quoting_Gaius_institutes_liber_I_on_free_men_and_slaves.jpg/1280px-Florence%2C_Biblioteca_Medicea_Laurenziana_Ms_Littera_Florentina_%28Codex_Florentinus%29_fol._27r_Digest_quoting_Gaius_institutes_liber_I_on_free_men_and_slaves.jpg" alt="Page of the Littera Florentina manuscript of the Digest" loading="lazy" />
+<figcaption>A page of the Littera Florentina (Codex Florentinus), the sixth-century manuscript of the Digest now in the Biblioteca Medicea Laurenziana, Florence.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Florence,_Biblioteca_Medicea_Laurenziana_Ms_Littera_Florentina_(Codex_Florentinus)_fol._27r_Digest_quoting_Gaius_institutes_liber_I_on_free_men_and_slaves.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### The Institutes
 
@@ -70,6 +81,11 @@ The Tang Code (Tanglü shuyi, 653 AD) is the closest East Asian counterpart to t
 ### Legal Education: Bologna and the Imperial Examination
 
 The reception of the Corpus Juris Civilis in medieval Europe created a professional legal education centered on the study of Justinian's texts. The glossators at Bologna (Irnerius, Accursius) and the commentators (Bartolus, Baldus) developed sophisticated methods of textual interpretation, cross-referencing, and systematic analysis that produced the ius commune -- the common law of learned jurists across Europe. In East Asia, legal knowledge was tested as part of the imperial examination system, but it was embedded within a broader Confucian curriculum rather than constituting an autonomous discipline. The Ming and Qing dynasties maintained specialist legal officials (xingming zhili), but the prestige of legal expertise in East Asia never matched the status of the European jurist, a difference traceable in part to the Confucian suspicion of law (fa) as inferior to moral governance (de/li).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Archiginnasio_di_Bologna.jpg/1280px-Archiginnasio_di_Bologna.jpg" alt="The Archiginnasio of Bologna" loading="lazy" />
+<figcaption>The Archiginnasio in Bologna, built in the sixteenth century to house the university whose law school revived the study of the Corpus Juris Civilis.<span class="credit">Anita.malina, <a href="https://commons.wikimedia.org/wiki/File:Archiginnasio_di_Bologna.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Comparison of Systematic Ambition
 
@@ -99,9 +115,19 @@ A notable parallel between Justinianic law and Islamic law is the functional sim
 
 The "rediscovery" of a complete manuscript of the Digest at Pisa or Amalfi in the late 11th century (the so-called Littera Florentina, now in Florence, Biblioteca Medicea Laurenziana, MS sine numero) and the beginning of systematic teaching at Bologna under Irnerius (fl. ca. 1088-1130) transformed European legal culture. The glossators (Irnerius, the "Four Doctors" -- Bulgarus, Martinus, Hugo, Jacobus -- and culminating in Accursius's Glossa Ordinaria, ca. 1230) and the commentators or post-glossators (Bartolus de Saxoferrato, d. 1357; Baldus de Ubaldis, d. 1400) created a pan-European legal science based on Justinian's texts. This ius commune -- the common law of the learned jurists -- supplemented and gradually displaced local customary law across much of continental Europe.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Luigi_Serra_-_Irnerio_che_glossa_le_antiche_leggi.jpg/1280px-Luigi_Serra_-_Irnerio_che_glossa_le_antiche_leggi.jpg" alt="Painting by Luigi Serra of Irnerius glossing the ancient laws" loading="lazy" />
+<figcaption>Irnerius glossing the ancient laws, by Luigi Serra (1886). Irnerius's teaching at Bologna began the medieval reception of Roman law.<span class="credit">Luigi Serra, <a href="https://commons.wikimedia.org/wiki/File:Luigi_Serra_-_Irnerio_che_glossa_le_antiche_leggi.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### The Process of Reception
 
 The reception of Roman law occurred differently in different regions. In the Holy Roman Empire, the formal reception is traditionally dated to the establishment of the Reichskammergericht (Imperial Chamber Court) in 1495, which required that half its members be trained in Roman law and that cases be decided according to "common law" (ius commune) where local custom did not apply. In France, the process was more gradual: the pays de droit ecrit (southern regions) had maintained Roman legal traditions since antiquity, while the pays de droit coutumier (northern regions) relied more on customary law, though jurists like Jacques Cujas (1522-1590) and Hugo Donellus (1527-1591) at Bourges developed humanist jurisprudence that profoundly influenced the eventual codification.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Corpus_Iuris_Civilis_%281663%29.jpg/1280px-Corpus_Iuris_Civilis_%281663%29.jpg" alt="Title page of a 1663 printed edition of the Corpus Juris Civilis" loading="lazy" />
+<figcaption>A 1663 printed edition of the Corpus Juris Civilis; printed glossed editions carried Roman law across early modern Europe.<span class="credit">Yale Law Library, <a href="https://commons.wikimedia.org/wiki/File:Corpus_Iuris_Civilis_(1663).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### Canon Law and Roman Law
 
@@ -120,6 +146,11 @@ Nevertheless, the Court of Chancery (equity jurisdiction), which developed from 
 ### Blackstone and the Institutes
 
 William Blackstone's Commentaries on the Laws of England (1765-1769), the most influential treatise in common law history, followed the organizational scheme of Justinian's Institutes: the law of persons, the law of things (including real and personal property), private wrongs (torts), and public wrongs (crimes). This structural debt to Justinian, mediated through centuries of European legal scholarship, demonstrates that even the common law, which prided itself on its independence from Roman law, could not entirely escape the gravitational pull of the Corpus Juris Civilis.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/bf/William_Blackstone_by_Thomas_Hamilton_Crawford_after_Joshua_Reynolds.jpg" alt="Portrait engraving of Sir William Blackstone after Joshua Reynolds" loading="lazy" />
+<figcaption>Sir William Blackstone, whose Commentaries on the Laws of England (1765-1769) followed the structure of Justinian's Institutes.<span class="credit">Thomas Hamilton Crawford, after Joshua Reynolds, <a href="https://commons.wikimedia.org/wiki/File:William_Blackstone_by_Thomas_Hamilton_Crawford_after_Joshua_Reynolds.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## Historical Significance and Modern Legacy
 

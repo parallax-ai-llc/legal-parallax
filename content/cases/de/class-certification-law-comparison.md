@@ -4,7 +4,8 @@ name: "Sammelklagezulassung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Zivilprozessrecht", "Verbraucherschutz", "Gesellschaftsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Wolfsburg_Volkswagen_Plant.jpg/1280px-Wolfsburg_Volkswagen_Plant.jpg"
+imageCredit: "Jorge Franganillo, <a href=\"https://commons.wikimedia.org/wiki/File:Wolfsburg_Volkswagen_Plant.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Class_action"
 lastUpdated: "2026-03-11"
@@ -45,6 +46,11 @@ Südkorea hat einen begrenzten, sektorspezifischen Ansatz für Sammelklagen gew�
 
 **Seoul Central District Court Decision 2009Gahap116019 (2012) -- Samsung Securities Case:** Eine der ersten bedeutenden Wertpapier-Sammelklagen in Korea, die Vorwürfe falscher Angaben in den Jahresabschlüssen der Samsung C&T Corporation betraf. Das Gericht erteilte die Sammelklagezulassung und etablierte wichtige Präzedenzfälle zu den Anforderungen an angemessene Vertretung und Gemeinsamkeit.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="Gebäude der Korea Exchange in Busan" loading="lazy" />
+<figcaption>Die Zulassung nach dem Gesetz über wertpapierbezogene Sammelklagen, wie im Samsung-Securities-Fall (2012), ist auf Wertpapieransprüche etwa zu an der Korea Exchange gehandelten Aktien beschränkt.<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Supreme Court Decision 2015Da248342 (2018):** Der Oberste Gerichtshof stellte klar, dass die "Überlegenheits"-Anforderung für die Zulassung einer Sammelklage einen Vergleich mit alternativen Streitbeilegungsmechanismen und Einzelklagen erfordert und dass Sammelklagen angemessen sind, wenn Einzelansprüche im Verhältnis zu den Prozesskosten gering sind, wodurch Einzelklagen wirtschaftlich unpraktikabel werden.
 
 ### Statistiken
@@ -71,6 +77,11 @@ Die Vereinigten Staaten verfügen über das weltweit umfangreichste und am beste
 ### Wichtige Entscheidungen des Supreme Court
 
 **Wal-Mart Stores, Inc. v. Dukes, 564 U.S. 338 (2011):** Der Supreme Court hob die Zulassung der größten Beschäftigungsdiskriminierungsklasse der Geschichte (1,5 Millionen weibliche Beschäftigte) auf und entschied, dass Gemeinsamkeit nach Rule 23(a)(2) den Nachweis erfordert, dass die Ansprüche der Klassenmitglieder "von einer gemeinsamen Behauptung abhängen", die "klassenweit lösbar" ist -- was bedeutet, dass "die Feststellung ihrer Wahrheit oder Falschheit eine zentrale Frage der Gültigkeit jedes einzelnen Anspruchs auf einen Schlag löst".
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>In Wal-Mart Stores, Inc. v. Dukes (2011) hob der Supreme Court die Zulassung der größten Diskriminierungsklasse der Geschichte auf und verschärfte das Gemeinsamkeitserfordernis der Rule 23.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Comcast Corp. v. Behrend, 569 U.S. 27 (2013):** Der Gerichtshof entschied, dass die Kläger im Stadium der Klassenzulassung nachweisen müssen, dass Schäden auf einer klassenweiten Grundlage messbar sind, die mit der Haftungstheorie übereinstimmt. Die Entscheidung erhöhte die Zulassungsanforderungen für Schadensersatz-Sammelklagen.
 
@@ -111,6 +122,11 @@ Deutschland hat sich historisch gegen Sammelklagen nach US-amerikanischem Vorbil
 
 Die erste und bedeutendste Musterfeststellungsklage wurde am 1. November 2018 vom Verbraucherzentrale Bundesverband (vzbv) gegen die Volkswagen AG erhoben. Etwa 470.000 Fahrzeugbesitzer meldeten ihre Ansprüche an. Das Verfahren wurde am 28. Februar 2020 durch einen Vergleich beendet, bei dem Volkswagen sich zur Zahlung von insgesamt 830 Millionen Euro verpflichtete und individuelle Zahlungen zwischen 1.350 und 6.257 Euro je nach Fahrzeugmodell und -alter leistete.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/OLG_Braunschweig.jpg/1280px-OLG_Braunschweig.jpg" alt="Oberlandesgericht Braunschweig" loading="lazy" />
+<figcaption>Die Musterfeststellungsklage des vzbv gegen Volkswagen mit rund 470.000 angemeldeten Haltern wurde vor dem Oberlandesgericht Braunschweig verhandelt und im Februar 2020 verglichen.<span class="credit">User:Alkibiades, <a href="https://commons.wikimedia.org/wiki/File:OLG_Braunschweig.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Umsetzung der EU-Verbandsklagenrichtlinie
 
 Deutschland setzte die Richtlinie (EU) 2020/1828 durch das Verbraucherrechtedurchsetzungsgesetz um, das am 13. Oktober 2023 in Kraft trat. Dieses Gesetz führte die Abhilfeklage ein, die qualifizierten Einrichtungen ermöglicht, nicht nur Feststellung, sondern auch direkten Schadensersatz, Zahlung und sonstige Abhilfe im Namen von Verbrauchern zu verlangen. Die Abhilfeklage stellt eine erhebliche Erweiterung über die Musterfeststellungsklage hinaus dar, indem sie eine direkte monetäre Wiedergutmachung ermöglicht.
@@ -120,6 +136,11 @@ Deutschland setzte die Richtlinie (EU) 2020/1828 durch das Verbraucherrechtedurc
 ### EU-Verbandsklagenrichtlinie (EU) 2020/1828
 
 Die am 25. November 2020 verabschiedete Richtlinie verpflichtet alle Mitgliedstaaten, Verbandsklagemechanismen zum Verbraucherschutz einzuführen:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission" loading="lazy" />
+<figcaption>Die von der Europäischen Kommission vorgeschlagene Verbandsklagenrichtlinie verpflichtet die Mitgliedstaaten, qualifizierte Einrichtungen für kollektive Verbraucherklagen zu benennen.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Artikel 3 (Qualifizierte Einrichtungen):** Die Mitgliedstaaten müssen qualifizierte Einrichtungen (Verbraucherorganisationen, öffentliche Stellen oder Ad-hoc-Einrichtungen) benennen, die Verbandsklagen erheben dürfen. Die Einrichtungen müssen Unabhängigkeit von Drittfinanzierungsquellen nachweisen, ein berechtigtes Interesse am Schutz der Verbraucherinteressen haben und gemeinnützig sein.
 

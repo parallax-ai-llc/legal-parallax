@@ -4,7 +4,8 @@ name: "Healthcare Fraud: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Healthcare Law", "Financial Crime"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg"
+imageCredit: "APK, <a href=\"https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Health_care_fraud"
 lastUpdated: "2026-03-11"
@@ -72,6 +73,11 @@ The United States maintains the most extensive and aggressive healthcare fraud e
 - **Anti-Kickback Statute (AKS, 42 U.S.C. section 1320a-7b(b)):** Prohibits the knowing and willful payment or receipt of remuneration to induce or reward patient referrals or the generation of business involving any item or service payable by a federal healthcare program. Violation is a felony carrying up to 10 years imprisonment and fines up to $100,000 per violation, plus civil monetary penalties of up to $50,000 per violation and treble the remuneration involved.
 - **Stark Law (Physician Self-Referral Law, 42 U.S.C. section 1395nn):** Prohibits physicians from referring Medicare or Medicaid patients for designated health services to entities with which the physician or an immediate family member has a financial relationship (unless a specific exception applies). Violations trigger civil penalties of up to $15,000 per improper service, up to $100,000 per circumvention scheme, treble damages, and exclusion from Medicare.
 - **Civil Monetary Penalties Law (CMPL, 42 U.S.C. section 1320a-7a):** Authorizes HHS to impose administrative penalties for various forms of healthcare fraud, including false claims and kickback violations.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Hubert_H._Humphrey_Building.jpg/1280px-Hubert_H._Humphrey_Building.jpg" alt="The Hubert H. Humphrey Building in Washington, D.C., headquarters of the Department of Health and Human Services, whose Inspector General polices Medicare and Medicaid fraud." loading="lazy" />
+<figcaption>The Hubert H. Humphrey Building in Washington, D.C., headquarters of the Department of Health and Human Services, whose Inspector General polices Medicare and Medicaid fraud.<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Hubert_H._Humphrey_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Elements of the Offense (18 U.S.C. section 1347)
 
@@ -183,6 +189,11 @@ The European Union addresses healthcare fraud through several interconnected ins
 - **European Public Prosecutor's Office (EPPO):** Established pursuant to the PIF Directive, the EPPO conducts investigations and prosecutions of crimes affecting the EU's financial interests, including healthcare fraud involving EU-funded programs. Proper transposition of the PIF Directive by member states is essential to enabling effective EPPO operations.
 - **European Healthcare Fraud and Corruption Network (EHFCN):** A network of European organizations active in healthcare and counter-fraud, supporting members in prevention, detection, investigation, and prosecution of healthcare fraud. The EHFCN held its 16th International Conference in Madrid in November 2025, with over 115 participants from 16 countries and 45 organizations.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Berlaymont.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission, to which the anti-fraud office OLAF belongs." loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission, to which the anti-fraud office OLAF belongs.<span class="credit">Stern, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Scale of Healthcare Fraud in Europe
 
 The EHFCN and related studies estimate that approximately 56 billion euros are lost to healthcare fraud annually across Europe -- nearly 80 million euros per day, representing more than 5% of all EU national health budgets combined. This figure underscores the magnitude of the challenge and the impetus behind coordinated enforcement efforts.
@@ -192,6 +203,11 @@ The EHFCN and related studies estimate that approximately 56 billion euros are l
 **Lopes de Sousa Fernandes v. Portugal (2017, Grand Chamber):** The Court established that Article 2 may be engaged in healthcare contexts where (a) the regulatory framework fails to protect patients' lives, or (b) the authorities knew or ought to have known of systemic risk to patients from dysfunction in hospital services. While primarily a medical negligence case, the principles apply to situations where healthcare fraud causes systemic resource deprivation.
 
 **Paposhvili v. Belgium (2016, Grand Chamber):** The Court refined the Article 3 threshold in medical cases, holding that removal of a seriously ill person could engage Article 3 where substantial grounds existed for believing it would result in a real risk of serious, rapid, and irreversible decline in health resulting in intense suffering or significant reduction in life expectancy.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="The main courtroom of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The main courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

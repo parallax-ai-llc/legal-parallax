@@ -4,7 +4,8 @@ name: "Corporate Governance: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Corporate Law", "Securities Regulation", "Board Management"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Broad_Street_facade%2C_20231002_1720_1842.jpg/1280px-New_York_Stock_Exchange_Broad_Street_facade%2C_20231002_1720_1842.jpg"
+imageCredit: "Jakub Hałun, <a href=\"https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Broad_Street_facade,_20231002_1720_1842.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporate_governance"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ The Commercial Code provides the basic framework for corporate organization, dir
 
 The chaebol system -- characterized by cross-shareholding, family control, and complex intra-group transactions -- has been the primary target of governance reform:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="Korea Exchange headquarters in Busan" loading="lazy" />
+<figcaption>Governance reforms aimed at the chaebol apply above all to the large family-controlled groups listed on the Korea Exchange, headquartered in Busan.<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Prohibition of Circular Shareholding:** The Monopoly Regulation and Fair Trade Act (독점규제 및 공정거래에 관한 법률) was amended in 2014 to prohibit new circular shareholding among affiliates of large business groups (공시대상 기업집단).
 
 **Enhanced Disclosure:** Chaebol affiliates must file detailed disclosures regarding intra-group transactions, ownership structures, and the business activities of controlling family members with the Korea Fair Trade Commission (공정거래위원회).
@@ -63,6 +69,11 @@ American corporate governance operates through a complex interaction of state la
 ### Delaware Corporate Law
 
 Approximately 68% of Fortune 500 companies and over 50% of all publicly traded companies are incorporated in Delaware. The Delaware General Corporation Law (DGCL) and the jurisprudence of the Delaware Court of Chancery provide the dominant governance framework.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Leonard_L._Williams_Justice_Center.jpg/1280px-Leonard_L._Williams_Justice_Center.jpg" alt="Leonard L. Williams Justice Center in Wilmington, Delaware" loading="lazy" />
+<figcaption>The Delaware Court of Chancery, whose fiduciary-duty jurisprudence dominates American corporate law, sits in the Leonard L. Williams Justice Center in Wilmington.<span class="credit">Farragutful, <a href="https://commons.wikimedia.org/wiki/File:Leonard_L._Williams_Justice_Center.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Business Judgment Rule:** The Court of Chancery applies a presumption that directors' business decisions are made on an informed basis, in good faith, and in the honest belief that the action was in the best interest of the company (Aronson v. Lewis, 473 A.2d 805 (Del. 1984)). This presumption is rebutted only if the plaintiff demonstrates that directors acted with a conflict of interest, in bad faith, or without adequate information.
 
@@ -96,6 +107,11 @@ The Aktiengesetz (AktG) requires Aktiengesellschaften (AGs) to maintain two sepa
 
 The Mitbestimmungsgesetz (MitbestG) of 1976 requires companies with more than 2,000 employees to have equal representation (parity codetermination) on the Aufsichtsrat: half of the members are elected by shareholders and half by employees. The Aufsichtsrat chair, elected by the shareholder representatives, has a casting vote in the event of a tie. Companies with 500-2,000 employees are subject to one-third codetermination under the Drittelbeteiligungsgesetz (DrittelbG).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Wolfsburg%2C_Volkswagenwerk_--_2009_--_0822.jpg/1280px-Wolfsburg%2C_Volkswagenwerk_--_2009_--_0822.jpg" alt="Volkswagen plant power station in Wolfsburg, Germany" loading="lazy" />
+<figcaption>Large employers such as Volkswagen in Wolfsburg are subject to parity codetermination under the 1976 MitbestG, with employees electing half of the Aufsichtsrat.<span class="credit">Dietmar Rabich, <a href="https://commons.wikimedia.org/wiki/File:Wolfsburg,_Volkswagenwerk_--_2009_--_0822.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### German Corporate Governance Code (DCGK)
 
 The DCGK, most recently updated in 2022, operates on a "comply or explain" basis under AktG Section 161. Listed companies must annually declare which recommendations they follow and explain any deviations. Key recommendations include separation of Vorstand chair and Aufsichtsrat chair, audit committee composition and expertise, diversity targets, and executive compensation transparency.
@@ -123,6 +139,11 @@ Directive 2022/2464 (CSRD), replacing the Non-Financial Reporting Directive, req
 ### Corporate Sustainability Due Diligence Directive (CSDDD)
 
 Directive 2024/1760 (CSDDD), adopted on June 13, 2024, requires large EU and non-EU companies to identify, prevent, mitigate, and account for adverse human rights and environmental impacts in their operations and value chains. Companies must adopt climate transition plans aligned with the Paris Agreement. The Directive provides for civil liability when companies fail to comply with due diligence obligations and damage results.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Berlaymont building, headquarters of the European Commission in Brussels" loading="lazy" />
+<figcaption>The European Commission in Brussels proposed the CSDDD, adopted as Directive 2024/1760 on June 13, 2024.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### EU Taxonomy Regulation
 

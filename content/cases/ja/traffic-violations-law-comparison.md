@@ -4,7 +4,8 @@ name: "交通違反：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["交通法", "刑法", "行政法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/South_Korea_Speed_camera.jpg/1280px-South_Korea_Speed_camera.jpg"
+imageCredit: "*Youngjin, <a href=\"https://commons.wikimedia.org/wiki/File:South_Korea_Speed_camera.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Traffic_violation"
 lastUpdated: "2026-03-11"
@@ -74,6 +75,11 @@ lastUpdated: "2026-03-11"
 
 すべての州が黙示的同意法を採用しており、公道で車両を運転することにより、ドライバーは飲酒運転で適法に逮捕された場合にアルコールまたは薬物の化学検査（呼気、血液、尿）に同意するものとされている。しかし、連邦最高裁判所のBirchfield v. North Dakota, 579 U.S. 438 (2016)判決は、州は適法な飲酒運転逮捕に付随する呼気検査の拒否を犯罪とすることはできるが、血液検査の拒否を令状なしに犯罪とすることはできないと判示した。採血は修正第4条に基づく捜索に該当するためである。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Alkotester_Dr%C3%A4ger_7310.jpg" alt="呼気アルコール検知器" loading="lazy" />
+<figcaption>呼気検査。黙示の同意法により運転者は化学的検査に同意したものとみなされる。<span class="credit">Benutzer:Stahlkocher, <a href="https://commons.wikimedia.org/wiki/File:Alkotester_Dr%C3%A4ger_7310.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 主要な連邦規定
 
 | 規定 | 効果 |
@@ -92,6 +98,11 @@ lastUpdated: "2026-03-11"
 ### 運転適性登録（Fahreignungsregister）
 
 フレンスブルクの連邦自動車交通庁（KBA）は集中的な運転適性登録（旧Verkehrszentralregister）を維持しており、一般に「フレンスブルク点数制度」として知られている。この制度は交通違反に1〜3点を付与する：行政犯罪（Ordnungswidrigkeiten）に1点、運転禁止を伴う行政犯罪または刑事犯罪に2点、免許取消を伴う刑事犯罪に3点。4〜5点で書面による警告が発せられ、6〜7点で運転適性セミナーへの強制参加が義務付けられ、8点以上で免許取消（Entziehung der Fahrerlaubnis）となる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/KBA_Kraftfahrt-Bundesamt_in_Flensburg.jpg/1280px-KBA_Kraftfahrt-Bundesamt_in_Flensburg.jpg" alt="フレンスブルクのドイツ連邦自動車局" loading="lazy" />
+<figcaption>運転適性登録簿と違反点数を管理するフレンスブルクの連邦自動車局。<span class="credit">Fleno.de, <a href="https://commons.wikimedia.org/wiki/File:KBA_Kraftfahrt-Bundesamt_in_Flensburg.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 飲酒運転（Trunkenheit im Verkehr）
 

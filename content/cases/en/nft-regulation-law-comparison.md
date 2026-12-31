@@ -4,7 +4,8 @@ name: "NFT Regulation: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Digital Assets"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Meiji_avenue_from_Shibuya_Stream%2C_with_billboard_advertising_some_NFT_platform.jpg/1280px-Meiji_avenue_from_Shibuya_Stream%2C_with_billboard_advertising_some_NFT_platform.jpg"
+imageCredit: "Syced, <a href=\"https://commons.wikimedia.org/wiki/File:Meiji_avenue_from_Shibuya_Stream,_with_billboard_advertising_some_NFT_platform.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Non-fungible_token"
 lastUpdated: "2026-03-16"
@@ -64,6 +65,11 @@ The United States lacks NFT-specific federal legislation, resulting in a complex
 - **IRS Tax Treatment:** IRS Notice 2023-27 and Revenue Ruling 2023-14 established that NFTs are treated as "digital assets" and constitute property for federal tax purposes. The tax treatment depends on whether the NFT is a collectible (subject to higher capital gains rates of up to 28% under IRC § 408(m)) or a standard capital asset (subject to long-term capital gains rates of 0%, 15%, or 20%). The IRS has proposed a "look-through" analysis: if the NFT represents a right to an underlying collectible (artwork, antiques, gems), it is taxed as a collectible.
 - **Copyright -- License vs. Ownership:** The purchase of an NFT typically conveys only a license to display the associated digital content, not copyright ownership, unless the smart contract or terms of sale explicitly transfer copyright. This principle was reinforced in Hermes International v. Rothschild (S.D.N.Y. 2023), where the court analyzed the intersection of NFTs and trademark rights.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg/1280px-Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg" alt="Headquarters of the U.S. Securities and Exchange Commission" loading="lazy" />
+<figcaption>Headquarters of the U.S. Securities and Exchange Commission (SEC) in Washington, D.C.<span class="credit">David (Flickr user: dbking), <a href="https://commons.wikimedia.org/wiki/File:Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters,_Washington,_D.C.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### State Variations
 
 - **Utah Digital Innovation Act (2023):** Created a regulatory sandbox for blockchain and NFT innovations, exempting qualifying projects from state securities registration requirements for a limited period.
@@ -99,6 +105,11 @@ BaFin has adopted a "functional equivalence" approach, assessing whether an NFT 
 3. **Fractionalized NFTs:** Treated as crypto-assets under MiCA/KWG due to fungibility of fractional units.
 4. **Utility NFTs:** Granting access to services or content; may be regulated under consumer protection law but generally not financial regulation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Bafin_Frankfurt.jpg/1280px-Bafin_Frankfurt.jpg" alt="BaFin office building in Frankfurt am Main" loading="lazy" />
+<figcaption>An office of BaFin, Germany's Federal Financial Supervisory Authority, in Frankfurt am Main.<span class="credit">Asdrubal, <a href="https://commons.wikimedia.org/wiki/File:Bafin_Frankfurt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Notable Cases
 
 - **BaFin NFT Securities Classification (2023):** BaFin determined that a German-based NFT project offering tokenized fractional ownership of luxury watches constituted the offering of securities (specifically, tokenized investment products under VermAnlG), and required the issuers to publish a securities information sheet (Wertpapier-Informationsblatt). Failure to comply resulted in a cease-and-desist order.
@@ -124,6 +135,11 @@ The European Convention on Human Rights provides a framework of principles appli
 - **MiFID II (Directive 2014/65/EU):** NFTs that qualify as "financial instruments" under MiFID II Article 4(1)(15) -- including transferable securities, money-market instruments, or derivatives -- fall under the full MiFID II regime, requiring investment firm authorization, best execution, suitability assessments, and investor protection.
 - **Anti-Money Laundering Regulation (AMLR, (EU) 2024/1624):** The new EU AML framework, applicable from 2026, extends anti-money laundering obligations to crypto-asset service providers, including NFT platforms where transactions exceed EUR 10,000.
 - **Consumer Rights Directive (2011/83/EU):** NFT purchases by consumers may constitute "distance contracts" for "digital content" under the Directive, triggering pre-contractual information requirements, a 14-day right of withdrawal (unless performance has begun with the consumer's express consent and acknowledgment of the loss of withdrawal rights), and conformity guarantees.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/European_Parliament_Hemicycle_-_Brussels_2024.jpg/1280px-European_Parliament_Hemicycle_-_Brussels_2024.jpg" alt="European Parliament in Brussels" loading="lazy" />
+<figcaption>The European Parliament, which adopted the Markets in Crypto-Assets Regulation (MiCA) in 2023.<span class="credit">Profpcde, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Hemicycle_-_Brussels_2024.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### Key Principles and Guidance
 

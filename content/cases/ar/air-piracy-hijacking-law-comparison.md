@@ -4,7 +4,8 @@ name: "القرصنة الجوية واختطاف الطائرات: تحليل �
 date: "2026-03-11"
 nationality: "مقارن"
 occupation: ["القانون الجنائي", "قانون الطيران", "الأمن الدولي"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/TSA_Security_Checkpoint_at_Airport.jpg/1280px-TSA_Security_Checkpoint_at_Airport.jpg"
+imageCredit: "Tony Webster, <a href=\"https://commons.wikimedia.org/wiki/File:TSA_Security_Checkpoint_at_Airport.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aircraft_hijacking"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### الإطار القانوني
 
 يعكس تشريع أمن الطيران في كوريا الجنوبية التجربة المباشرة للبلاد مع عمليات اختطاف الطائرات والتفجيرات، خاصة تلك التي نفذها عملاء كوريون شماليون خلال فترة الحرب الباردة.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Korean_Airlines_YS-11A_Cargo_type_%E5%A4%A7%E9%9F%93%E8%88%AA%E7%A9%BA.jpg/1280px-Korean_Airlines_YS-11A_Cargo_type_%E5%A4%A7%E9%9F%93%E8%88%AA%E7%A9%BA.jpg" alt="طائرة NAMC YS-11 تابعة للخطوط الجوية الكورية مصوّرة عام 1971؛ وفي ديسمبر 1969 اختُطفت طائرة YS-11 إلى كوريا الشمالية." loading="lazy" />
+<figcaption>طائرة NAMC YS-11 تابعة للخطوط الجوية الكورية مصوّرة عام 1971؛ وفي ديسمبر 1969 اختُطفت طائرة YS-11 إلى كوريا الشمالية.<span class="credit">Japangyro, <a href="https://commons.wikimedia.org/wiki/File:Korean_Airlines_YS-11A_Cargo_type_%E5%A4%A7%E9%9F%93%E8%88%AA%E7%A9%BA.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **قانون أمن الطيران (항공보안법):** يُنشئ هذا القانون الإطار الأساسي لأمن الطيران، ويجرم الاختطاف والجرائم ذات الصلة.
 
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-11"
 
 تعالج ألمانيا اختطاف الطائرات من خلال المادة 316c من قانون العقوبات (Angriffe auf den Luft- und Seeverkehr)، التي تغطي الهجمات على النقل الجوي والبحري.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="مكتبة وقاعة المحكمة الدستورية الاتحادية الألمانية في كارلسروه." loading="lazy" />
+<figcaption>مكتبة وقاعة المحكمة الدستورية الاتحادية الألمانية في كارلسروه.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **المادة 316c(1) StGB:** كل من يستولي على طائرة مدنية أو مركبة ملاحة مدنية أو يمارس السيطرة عليها باستخدام القوة أو التهديد بالقوة أو بأي ضرر جسيم آخر، أو بالخداع، يُعاقب بالسجن لمدة لا تقل عن خمس سنوات.
 
 ### قرار الاستهداف الجوي
@@ -95,6 +106,11 @@ lastUpdated: "2026-03-11"
 يرتكز الإطار القانوني الدولي لمكافحة اختطاف الطائرات على سلسلة من الاتفاقيات المعتمدة تحت رعاية منظمة الطيران المدني الدولي (ICAO):
 
 **اتفاقية طوكيو (1963):** تُنشئ اختصاص دولة التسجيل على الجرائم المرتكبة على متن الطائرة وتُخول قائد الطائرة اتخاذ تدابير معقولة لتقييد الأشخاص الذين يعرضون سلامة الطائرة للخطر.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="قاعة جلسات المحكمة الأوروبية لحقوق الإنسان في ستراسبورغ." loading="lazy" />
+<figcaption>قاعة جلسات المحكمة الأوروبية لحقوق الإنسان في ستراسبورغ.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **اتفاقية لاهاي (1970):** تشترط على الدول الأطراف جعل الاختطاف معاقباً بعقوبات صارمة وتُرسي التزام aut dedere aut judicare: يجب على الدول إما تسليم المتهم أو تقديم القضية للمحاكمة.
 

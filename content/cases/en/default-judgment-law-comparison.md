@@ -4,7 +4,8 @@ name: "Default Judgment: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Civil Procedure"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Legal_Gavel_%2827571702173%29.jpg/1280px-Legal_Gavel_%2827571702173%29.jpg"
+imageCredit: "Blogtrepreneur, <a href=\"https://commons.wikimedia.org/wiki/File:Legal_Gavel_(27571702173).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Default_judgment"
 lastUpdated: "2026-03-16"
@@ -56,6 +57,11 @@ Valid default judgment in Korea requires proof of proper service (송달). The C
 
 The Korean Supreme Court has developed significant case law on default judgments. In Decision 2008Da45828 (2009), the Court held that a default judgment rendered after defective service by publication, where the plaintiff knew the defendant's actual address, could be set aside on retrial as a violation of the defendant's right to be heard. In Decision 2015Da238185 (2016), the Court emphasized that even in default situations, the court must independently assess whether the plaintiff's claim is legally well-founded and may not enter judgment on legally deficient claims merely because the defendant failed to appear.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho-gu, Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-gu, Seoul<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Constitutional Protections
 
 The Constitutional Court of Korea has held that the right to trial guaranteed by Article 27(1) of the Constitution includes the right to adequate notice and an opportunity to be heard. In Decision 2010Hun-Ma610 (2012), the Court examined whether the service by publication provisions adequately protected defendants' constitutional rights, holding that the provisions were constitutional but must be interpreted narrowly and applied only as a last resort after genuine efforts to locate the defendant.
@@ -77,6 +83,11 @@ Default judgment in the United States is governed by Federal Rule of Civil Proce
 **Mullane v. Central Hanover Bank & Trust Co., 339 U.S. 306 (1950):** The foundational Supreme Court decision establishing that due process requires notice "reasonably calculated, under all the circumstances, to apprise interested parties of the pendency of the action and afford them an opportunity to present their objections." This standard applies to all default judgments and requires actual efforts to provide notice before resorting to constructive service methods.
 
 **Jones v. Flowers, 547 U.S. 220 (2006):** The Court held that when the government becomes aware that its attempt to provide notice has failed (e.g., certified mail is returned unclaimed), due process requires additional reasonable steps to attempt to provide actual notice before taking action affecting the property owner's rights.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Interior_of_the_Supreme_Court_Building_during_a_session%2C_June_7%2C_1937.jpg/1280px-Interior_of_the_Supreme_Court_Building_during_a_session%2C_June_7%2C_1937.jpg" alt="A session of the U.S. Supreme Court in 1937; its due-process cases such as Mullane (1950) require notice &quot;reasonably calculated&quot; to reach the defendant" loading="lazy" />
+<figcaption>A session of the U.S. Supreme Court in 1937; its due-process cases such as Mullane (1950) require notice &quot;reasonably calculated&quot; to reach the defendant<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Interior_of_the_Supreme_Court_Building_during_a_session,_June_7,_1937.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Service of Process
 
@@ -111,6 +122,11 @@ German civil procedure addresses default through the Versäumnisurteil (judgment
 **Against the Plaintiff (ZPO § 330):** When the plaintiff defaults, the defendant may request dismissal of the claim. The court does not enter judgment for the defendant on any counterclaim but merely dismisses the plaintiff's action.
 
 **Second Versäumnisurteil (ZPO § 345):** If a party defaults a second time after the first Versäumnisurteil has been set aside by Einspruch, the court may enter a second Versäumnisurteil that is not subject to further Einspruch, though it may be challenged by appeal (Berufung).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Amtsgericht_V%C3%B6lklingen_01.jpg/1280px-Amtsgericht_V%C3%B6lklingen_01.jpg" alt="A German local court (Amtsgericht); a default judgment (Versäumnisurteil) can be issued when a party fails to appear" loading="lazy" />
+<figcaption>A German local court (Amtsgericht); a default judgment (Versäumnisurteil) can be issued when a party fails to appear<span class="credit">Flocci Nivis, <a href="https://commons.wikimedia.org/wiki/File:Amtsgericht_V%C3%B6lklingen_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Service Requirements (Zustellung, ZPO §§ 166-213)
 
@@ -151,6 +167,11 @@ The European Court of Human Rights has examined default judgment procedures unde
 **Miragall Escolano and Others v. Spain (Application No. 38366/97, 2000):** The Court held that the right of access to court under Article 6(1) is not absolute but must not be impaired in its very essence. Strict procedural time limits that result in default judgment must serve a legitimate aim and be proportionate.
 
 **Perez de Rada Cavanilles v. Spain (Application No. 28090/95, 1998):** The Court found a violation of Article 6(1) where the applicant's appeal against a default judgment was dismissed on formal grounds without consideration of the merits, holding that excessively formalistic interpretation of procedural rules can violate the right of access to court.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Right to Be Heard
 

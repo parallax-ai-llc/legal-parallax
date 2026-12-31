@@ -4,7 +4,8 @@ name: "重罪谋杀规则：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "杀人犯罪法", "宪法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Central_Criminal_Court%2C_Old_Bailey_-_geograph.org.uk_-_2503473.jpg"
+imageCredit: "Stephen Richards, <a href=\"https://commons.wikimedia.org/wiki/File:Central_Criminal_Court,_Old_Bailey_-_geograph.org.uk_-_2503473.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Felony_murder_rule"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 | 第301-2条（강간살인） | 强奸 | 故意杀人 | 死刑或无期徒刑 |
 | 第259条（상해치사） | 伤害 | 死亡 | 三年以上有期徒刑 |
 | 第277条（중체포·중감금치사） | 非法逮捕/拘禁（加重） | 死亡 | 三年以上有期徒刑 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 主观要件要求
 
@@ -98,6 +104,11 @@ lastUpdated: "2026-03-11"
 
 美国历史上最重大的重罪谋杀改革发生在加利福尼亚：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/California_State_Capitol%2C_June_2019.jpg/1280px-California_State_Capitol%2C_June_2019.jpg" alt="2018年通过SB 1437、限缩重罪谋杀规则的萨克拉门托加州议会大厦" loading="lazy" />
+<figcaption>2018年通过SB 1437、限缩重罪谋杀规则的萨克拉门托加州议会大厦<span class="credit">Frank Schulenburg, <a href="https://commons.wikimedia.org/wiki/File:California_State_Capitol,_June_2019.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **SB 1437 (2018)：** 修改了《加利福尼亚刑法典》第188和189条，要求重罪谋杀被告必须：(1)是实际杀人者；(2)虽非实际杀人者，但以杀人意图行事，帮助、教唆、建议、指挥、引诱、教唆、请求或协助实际杀人者；或(3)是基础重罪的"主要参与者"并以"对人命漠不关心"的态度行事。
 
 **SB 775 (2021)：** 将SB 1437的重新量刑条款扩展至基于自然和可能后果原则的谋杀未遂定罪。
@@ -113,6 +124,11 @@ lastUpdated: "2026-03-11"
 | Enmund v. Florida, 458 U.S. 782 | 1982 | 无杀人意图或无主要参与的重罪谋杀不得判处死刑——违宪 |
 | Tison v. Arizona, 481 U.S. 137 | 1987 | 以对人命漠不关心态度行事的主要参与者可判处死刑 |
 | People v. Banks, 61 Cal. 4th 788 | 2015 | "主要参与者"多因素测试 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="位于华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>位于华盛顿特区的美国最高法院大楼<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 德国
 
@@ -146,6 +162,11 @@ lastUpdated: "2026-03-11"
 
 **联邦宪法法院1972年3月14日裁定 (2 BvR 41/71)：** 联邦宪法法院确立，刑事处罚必须与犯罪人的个人罪责相称，这源自人的尊严原则（《基本法》第1条）结合法治国原则（Rechtsstaatsprinzip，《基本法》第20条）。这一宪法框架排除了在未证明行为人对死亡具有有责主观状态的情况下施加谋杀责任。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 学术批评
 
 德国法学家对重罪谋杀规则持特别批判的态度。克劳斯·罗克辛教授将其描述为"古代严格责任的遗物"，与现代罪责原则不相容。汉斯-海因里希·耶塞克教授同样将该原则定性为违反了处罚必须与个人罪责相对应的基本要求。
@@ -155,6 +176,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院
 
 欧洲人权法院尚未直接裁决重罪谋杀原则，但公约的若干原则直接关系到其合规性：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院大楼<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第7条——合法性原则：** 法院的第7条判例法要求刑事犯罪和刑罚必须明确界定且可预见。重罪谋杀规则将谋杀意图从一个不相关的重罪中推定，引发了由此产生的谋杀定罪是否属于第7条含义内的"可预见"的问题。
 

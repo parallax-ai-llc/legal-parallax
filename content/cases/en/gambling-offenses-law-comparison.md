@@ -4,7 +4,8 @@ name: "Gambling Offenses: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Gambling Regulation", "Public Order"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Roulette_casino.JPG/1280px-Roulette_casino.JPG"
+imageCredit: "Oniff, <a href=\"https://commons.wikimedia.org/wiki/File:Roulette_casino.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gambling"
 lastUpdated: "2026-03-11"
@@ -97,6 +98,11 @@ Additional consequences may include forfeiture of assets, cancellation of teleco
 
 Following Murphy v. NCAA (2018), gambling regulation in the United States has become predominantly a state-level matter. As of early 2026, sports betting has been legalized in some form in approximately 39 states and the District of Columbia. State approaches range from:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Las_Vegas_Strip_at_night%2C_2012.jpg/1280px-Las_Vegas_Strip_at_night%2C_2012.jpg" alt="The Las Vegas Strip in Nevada, the best-known example of state-licensed casino gambling in the United States." loading="lazy" />
+<figcaption>The Las Vegas Strip in Nevada, the best-known example of state-licensed casino gambling in the United States.<span class="credit">Clément Bardot, <a href="https://commons.wikimedia.org/wiki/File:Las_Vegas_Strip_at_night,_2012.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 - **Highly permissive:** Nevada, New Jersey, and Pennsylvania permit comprehensive casino gambling, online gambling, and sports betting with well-developed regulatory frameworks.
 - **Sports betting only:** Many states have legalized sports betting while maintaining restrictions on casino gambling and online poker.
 - **Restrictive:** Utah and Hawaii maintain near-total prohibitions on gambling, with no casinos, no lottery, and no legal sports betting.
@@ -106,6 +112,11 @@ State penalties vary enormously: in some jurisdictions, simple gambling is a civ
 ### Landmark Cases
 
 **Murphy v. National Collegiate Athletic Association, 584 U.S. 453 (2018):** The Supreme Court, in a 6-3 decision authored by Justice Samuel Alito, struck down PASPA as unconstitutional under the anti-commandeering doctrine of the Tenth Amendment. The Court held that PASPA impermissibly "dictate[d] what a state legislature may and may not do" by prohibiting states from authorizing sports gambling. Justice Alito wrote: "Congress can regulate sports gambling directly, but if it elects not to do so, each state is free to act on its own." The decision triggered a wave of state-level legalization that transformed the American sports betting landscape.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="The U.S. Supreme Court, which struck down the federal ban on state sports betting in Murphy v. NCAA (2018)." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which struck down the federal ban on state sports betting in Murphy v. NCAA (2018).<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **United States v. Cohen, 260 F.3d 68 (2d Cir. 2001):** Jay Cohen, founder of the Antigua-based World Sports Exchange, was convicted under the Wire Act for accepting sports bets from U.S. customers via the internet. The Second Circuit upheld his conviction and 21-month prison sentence, establishing an important precedent that the Wire Act applies to internet-based gambling operations even when headquartered offshore.
 
@@ -118,6 +129,11 @@ State penalties vary enormously: in some jurisdictions, simple gambling is a civ
 ### Legal Framework
 
 Germany regulates gambling through a combination of federal criminal law and interstate treaty regulation:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Baden_Baden_-_Kurhaus_Casino.jpg/1280px-Baden_Baden_-_Kurhaus_Casino.jpg" alt="The casino in the Kurhaus of Baden-Baden, one of Germany's state-licensed Spielbanken." loading="lazy" />
+<figcaption>The casino in the Kurhaus of Baden-Baden, one of Germany's state-licensed Spielbanken.<span class="credit">Txllxt TxllxT, <a href="https://commons.wikimedia.org/wiki/File:Baden_Baden_-_Kurhaus_Casino.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **Glucksspielstaatsvertrag 2021 (GluStV 2021):** The Interstate Treaty on Gambling, effective July 1, 2021, is the central regulatory instrument governing all forms of gambling -- both land-based and online -- across Germany's sixteen federal states. It replaced the more restrictive 2012 treaty and introduced a licensing regime for online casinos, online poker, and virtual slot machines for the first time, while maintaining state monopolies on lotteries and sports betting through licensed operators.
 - **Section 284 StGB (Organizing Illegal Gambling):** Criminalizes the unauthorized organization, operation, management, or brokering of public gambling without an official license.
@@ -172,6 +188,11 @@ Gambling regulation at the European level is characterized by the absence of har
 ### CJEU Landmark Case Law
 
 The CJEU has delivered over 20 judgments on gambling regulation, establishing a body of case law that balances free movement principles against member state discretion:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="The Court of Justice of the European Union in Luxembourg, which shaped EU gambling law in cases such as Schindler and Gambelli." loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg, which shaped EU gambling law in cases such as Schindler and Gambelli.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Her Majesty's Customs and Excise v Schindler, Case C-275/92 (1994):** The foundational case in EU gambling law. German lottery operators challenged UK customs seizure of lottery advertisements sent to British citizens. The Court held that lotteries constitute economic activities falling within the scope of freedom to provide services under the Treaty, but that member states may restrict gambling services on grounds of consumer protection, crime prevention, and the preservation of public morality. The Court identified gambling's "peculiar nature" given its moral, religious, and cultural dimensions, the risk of crime and fraud, and the potential for damaging individual and social consequences.
 

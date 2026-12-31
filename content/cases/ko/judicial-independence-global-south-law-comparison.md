@@ -4,7 +4,8 @@ name: "사법부 독립: 글로벌 사우스 법률 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "사법 제도"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg"
+imageCredit: "Subhashish Panigrahi, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Judicial_independence"
 lastUpdated: "2026-03-17"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-17"
 **4중전회 및 5중전회 사법개혁 프로그램:** 제18기 CPC 중앙위원회 4중전회(2014)는 "법에 의한 국가 통치의 전면적 추진에 관한 중대 문제 결정"(中共中央关于全面推进依法治国若干重大问题的决定)을 채택하여, 최고인민법원 순회법정, 행정구역 횡단 법원, 판사 정원제, 사법 예산과 인사를 지방 정부로부터 분리하는 조치 등의 개혁을 도입하였다. 이러한 개혁은 당-국가-사법부의 근본적 관계를 변경하지 않으면서 재판에서의 지방보호주의(地方保护主义)를 줄이는 것을 목표로 한다.
 
 **국가감찰위원회(国家监察委员会, NSC):** 2018년 헌법 수정에 의해 설립되고 감찰법(监察法, 2018)에 의해 구체화된 NSC는 판사를 포함하여 공권력을 행사하는 모든 자에 대한 감찰 권한을 행사한다. NSC는 감찰부, 국가부패방지국, 검찰의 직무범죄 수사 기능을 통합하여 CPC 기율검사위원회의 지도 하에 운영되는 포괄적 반부패 감찰 기구를 창설하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supreme_People%27s_Court_in_Beijing.jpg/1280px-Supreme_People%27s_Court_in_Beijing.jpg" alt="베이징의 최고인민법원 청사" loading="lazy" />
+<figcaption>베이징의 최고인민법원. 중국 인민법원 체계의 정점이다.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Supreme_People's_Court_in_Beijing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 사법해석권
 
@@ -85,6 +91,11 @@ JSC 면접 절차는 공개되며, 특히 사법부의 인종적·성별적 대�
 - **S v. Makwanyane, 1995 (3) SA 391 (CC):** 재판소(Chaskalson 재판관)는 제11조(생명권)와 제12조(인간 존엄의 권리)를 적용하여 사형을 폐지하였으며, 각 재판관이 헌법적 가치로서의 우분투(ubuntu, 아프리카 공동체 철학)를 탐구하는 별도의 보충의견을 작성하였다.
 - **Glenister v. President of the Republic of South Africa, 2011 (3) SA 347 (CC):** 재판소는 헌법이 충분한 구조적·운영적 독립성을 가진 반부패 기관을 요구한다고 판시하며, 유엔 반부패협약에 따른 국제적 의무를 원용하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="요하네스버그 컨스티튜션 힐의 남아프리카공화국 헌법재판소" loading="lazy" />
+<figcaption>요하네스버그 컨스티튜션 힐의 남아프리카공화국 헌법재판소. 옛 교도소 부지에 세워졌다.<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 나이지리아: 압력 하의 사법부 독립
 
 1999년 헌법에 따라 운영되는 나이지리아 사법부는 행정부의 재정 지배, 지연된 임명 절차, 부패 혐의를 포함한 구조적 도전에 직면해 있다.
@@ -109,6 +120,11 @@ JSC 면접 절차는 공개되며, 특히 사법부의 인종적·성별적 대�
 
 **단독 결정(Decisoes Monocraticas):** STF 관행의 독특하고 논쟁적인 특징은 개별 재판관 결정의 광범위한 사용으로, 전체 재판부가 심리하기 전에 입법이나 정부 행위를 정지시킬 수 있는 단독 가처분을 포함한다. 비평가들은 이 관행이 합의제성과 예측 가능성을 훼손한다고 주장한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg/1280px-Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg" alt="브라질리아의 브라질 연방대법원(STF) 청사" loading="lazy" />
+<figcaption>브라질리아 삼권광장의 브라질 연방대법원(Supremo Tribunal Federal).<span class="credit">Falcão Alado, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_por_Henrique_Goldenstein_(01).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 콜롬비아: 헌법재판소(Corte Constitucional)
 
 1991년 헌법에 의해 설립된 헌법재판소는 비연임 8년 임기의 9인 재판관으로 구성되며, 대통령·대법원·참사원이 각각 제출한 삼중 후보(terna) 명부에서 상원이 선출한다.
@@ -117,9 +133,19 @@ JSC 면접 절차는 공개되며, 특히 사법부의 인종적·성별적 대�
 
 **투텔라 혁명:** 헌법재판소는 모든 법원의 투텔라(tutela, 헌법적 기본권 보호 소) 결정 중 일부를 선별하여 심사하며(2022년에만 약 270만 건의 투텔라가 제기됨), 개별 사건을 통해 헌법적 법리를 발전시킨다. Sentencia SU-559 de 1997에서 재판소는 "위헌적 상황"(estado de cosas inconstitucional, ECI) 원칙을 확립하여 체계적 권리 침해에 대한 구조적 구제를 가능하게 하였으며, 이후 국내 실향민(T-025 de 2004), 교도소 체계(T-153 de 1998), 보건 체계(T-760 de 2008)에 적용되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Palacio_de_Justicia_de_Colombia%2C_Bogot%C3%A1.jpg/1280px-Palacio_de_Justicia_de_Colombia%2C_Bogot%C3%A1.jpg" alt="보고타 볼리바르 광장의 사법궁(Palacio de Justicia)" loading="lazy" />
+<figcaption>보고타의 사법궁(Palacio de Justicia). 헌법재판소를 비롯한 콜롬비아 최고법원들이 자리한다.<span class="credit">Bernard Gagnon, <a href="https://commons.wikimedia.org/wiki/File:Palacio_de_Justicia_de_Colombia,_Bogot%C3%A1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 멕시코: SCJN과 2021년 개혁
 
 국가최고법원(SCJN)은 규모를 26인에서 11인으로 축소하고, 추상적 심사(위헌소송 acciones de inconstitucionalidad과 헌법적 분쟁 controversias constitucionales)를 도입하며, 사법부 독립을 강화한 1994년 헌법 개정을 통해 중대한 변혁을 거쳤다. 장관은 15년 임기를 수행한다. 2024년 Lopez Obrador 대통령 하의 논쟁적 사법 개혁은 연방 판사의 국민 선거를 제안하여, 민주적 책임성과 사법부 독립의 관계에 대해 상당한 국내외 논쟁을 야기하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/Suprema_Corte_de_Justicia_de_la_Naci%C3%B3n_-_M%C3%A9xico.jpg" alt="멕시코시티의 멕시코 연방대법원 청사" loading="lazy" />
+<figcaption>멕시코시티의 멕시코 연방대법원(Suprema Corte de Justicia de la Nación).<span class="credit">Fernando Braulio Del Prado Monroy, <a href="https://commons.wikimedia.org/wiki/File:Suprema_Corte_de_Justicia_de_la_Naci%C3%B3n_-_M%C3%A9xico.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ## 동남아시아(인도네시아와 필리핀)
 
@@ -130,6 +156,11 @@ JSC 면접 절차는 공개되며, 특히 사법부의 인종적·성별적 대�
 **제도적 독립성과 위기:** Jimly Asshiddiqie 초대 재판소장(2003-2008) 하의 MK 초기는 강력한 독립성 명성을 확립하였다. 그러나 2013년 10월 부패방지위원회(KPK)에 의한 Akil Mochtar 재판소장의 선거 분쟁 사건 뇌물 혐의 체포는 제도적 신뢰를 심각하게 훼손하였다. 이 사건은 MK 후보자를 검증하기 위한 사법윤리자문단을 설치하는 긴급 정부 규정(Perpu No. 1/2013, 후에 법률 No. 4/2014로 비준)으로 이어졌다.
 
 **사법 적극주의:** MK는 법률이 특정 방식으로 해석 또는 적용되는 경우에만 합헌이라고 선언하는 조건부 합헌 결정(putusan konstitusional bersyarat)과, 특정 조건이 충족되지 않으면 위헌이라고 선언하는 조건부 위헌 결정(putusan inkonstitusional bersyarat)을 포함하는 혁신적 구제 기법을 발전시켰다. 결정 No. 46/PUU-VIII/2010에서 MK는 혼인법(법률 No. 1/1974)의 조항이 혼인 외 출생 자녀와 생물학적 아버지 간의 민사적 관계를 인정하지 않는 한 조건부 위헌이라고 선언하여 자녀의 권리를 확대하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Mahkamah_Konstitusi.jpg" alt="자카르타의 인도네시아 헌법재판소 청사" loading="lazy" />
+<figcaption>자카르타의 인도네시아 헌법재판소(Mahkamah Konstitusi).<span class="credit">Dimas Ardian, <a href="https://commons.wikimedia.org/wiki/File:Mahkamah_Konstitusi.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 필리핀: 대법원
 
@@ -142,6 +173,11 @@ JSC 면접 절차는 공개되며, 특히 사법부의 인종적·성별적 대�
 - **Lagman v. Medialdea (G.R. No. 231658, 2017):** 대법원이 민다나오에 대한 Duterte 대통령의 계엄 선포를 심사하여 그 선포의 충분한 사실적 근거를 인정하면서도 법원의 심사 권한을 주장하였다.
 
 **독립성에 대한 도전:** 2012년 Renato Corona 대법원장의 탄핵 및 해임은 필리핀 역사상 최초의 성공적 탄핵으로, 일부에서는 사법부에 대한 의회의 책임성 확보로, 다른 일부에서는 Hacienda Luisita Inc. v. Presidential Agrarian Reform Council (G.R. No. 171101, 2011)에서 Cojuangco-Aquino 가문의 설탕 농장 분배를 명한 법원 결정에 대한 정치적 보복으로 간주되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Supreme_Court_-_close-up_%28Padre_Faura%2C_Ermita%2C_Manila%29%282018-04-26%29.jpg/1280px-Supreme_Court_-_close-up_%28Padre_Faura%2C_Ermita%2C_Manila%29%282018-04-26%29.jpg" alt="마닐라 파드레 파우라 거리의 필리핀 대법원" loading="lazy" />
+<figcaption>마닐라 파드레 파우라 거리의 필리핀 대법원.<span class="credit">Patrickroque01, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_-_close-up_(Padre_Faura,_Ermita,_Manila)(2018-04-26).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

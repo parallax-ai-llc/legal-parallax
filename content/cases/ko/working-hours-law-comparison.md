@@ -4,7 +4,8 @@ name: "근로시간 및 초과근무: 다국가 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["노동법", "고용 규제", "사회정책"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Seoul_Skyline_Night_2018.jpg/1280px-Seoul_Skyline_Night_2018.jpg"
+imageCredit: "mauveine.kim, <a href=\"https://commons.wikimedia.org/wiki/File:Seoul_Skyline_Night_2018.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Working_time"
 lastUpdated: "2026-03-11"
@@ -41,6 +42,11 @@ lastUpdated: "2026-03-11"
 
 **개혁된 제도:** 2018년 개정은 "1주"(1주)를 주말을 포함한 7일 연속으로 명시적으로 정의하여, 총 근로시간을 주 52시간(정규 40 + 초과근무 12)으로 상한을 설정하였다. 이는 기존 체제에서 주당 16시간의 실질적 감소를 나타냈다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG/1280px-Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG" alt="고용노동부 청사" loading="lazy" />
+<figcaption>주말을 근로시간 상한 계산의 ‘1주’에서 제외해 온 고용노동부. 2018년 개정으로 주 52시간 상한이 정해졌다.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Employment_&_Labor_(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 단계적 시행
 
 | 사업장 규모 | 시행일 |
@@ -67,11 +73,21 @@ lastUpdated: "2026-03-11"
 
 입법적 개혁에도 불구하고 한국의 연평균 근로시간은 2023년 약 1,872시간으로 OECD 평균 약 1,716시간에 비해 여전히 가장 높은 수준이다. "야근 문화"의 개념은 한국 직장 관행에 깊이 내재되어 있으며, 특히 중소기업에서 시행 격차가 지속되고 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Yeouido_Night_View_2010.jpg/1280px-Yeouido_Night_View_2010.jpg" alt="야경 속 서울 여의도 업무지구" loading="lazy" />
+<figcaption>야간의 서울 여의도 업무지구. 한국의 연간 근로시간은 여전히 OECD 최상위권이다.<span class="credit">Bryan Dorrough, <a href="https://commons.wikimedia.org/wiki/File:Yeouido_Night_View_2010.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 법적 체계
 
 1938년의 공정근로기준법(FLSA)은 근로시간 규제의 주요 연방 체계를 수립한다. 대부분의 다른 선진국과 달리 FLSA는 근로시간에 대한 절대적 최대치를 부과하지 않는다. 대신 재정적 유인 메커니즘을 사용한다: 사용자는 비적용면제 근로자에게 1근로주에 40시간을 초과하는 모든 시간에 대해 정규 임금의 1.5배("1.5배 수당")를 지급해야 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_1.jpg/1280px-Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_1.jpg" alt="미국 노동부 프랜시스 퍼킨스 빌딩" loading="lazy" />
+<figcaption>1938년 공정근로기준법(FLSA)의 초과근무수당 규정을 집행하는 임금근로시간국이 속한 미국 노동부.<span class="credit">US Department of Labor, <a href="https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington,_D.C._-_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 적용 면제
 
@@ -155,6 +171,11 @@ CJEU의 CCOO v. Deutsche Bank (C-55/18, 2019) 판결과 연방노동법원의 20
 **Jaeger v. Nordwestmecklenburg (Case C-151/02, 2003년 9월 9일 판결):** 법원은 직장에서의 대기 시간이 비활동 기간을 포함하여 전체적으로 지침상 근로시간을 구성한다고 판시하였다. 이 결정은 EU 전역의 의료 부문에 큰 영향을 미쳤다.
 
 **Federación de Servicios de CCOO v. Tyco (Case C-266/14, 2015년 9월 10일 판결):** 법원은 고정 근무지가 없는 이동 근로자의 하루 첫 번째/마지막 고객까지의 이동 시간이 지침상 근로시간을 구성한다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>CCOO v. Deutsche Bank(2019)에서 사용자에게 일일 근로시간 기록 의무를 인정한 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 유럽사회헌장
 

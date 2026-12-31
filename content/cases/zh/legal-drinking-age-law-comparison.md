@@ -4,7 +4,8 @@ name: "法定饮酒年龄：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["公共卫生法", "消费者保护", "青少年法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Soju_in_korean_restaurant.JPG/1280px-Soju_in_korean_restaurant.JPG"
+imageCredit: "Clément Bucco-Lechat, <a href=\"https://commons.wikimedia.org/wiki/File:Soju_in_korean_restaurant.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legal_drinking_age"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 
 尽管存在法律禁令，韩国的未成年人饮酒现象仍然普遍。保健福祉部2023年的一项调查发现，约16.8%的青少年报告在过去一年中曾饮酒。政府回应加强了执法行动，特别是在大学入学考试和学校毕业季期间。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Bottle_soju.jpg/1280px-Bottle_soju.jpg" alt="烧酒是韩国消费最多的酒类,不得向未满19岁者出售" loading="lazy" />
+<figcaption>烧酒是韩国消费最多的酒类,不得向未满19岁者出售。<span class="credit">gteddy (Pixabay), <a href="https://commons.wikimedia.org/wiki/File:Bottle_soju.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 韩国是经济合作与发展组织成员国中人均酒精消费量最高的国家之一，拥有浓厚的团体饮酒（회식）文化传统。政府于2018年推出了"健康饮酒文化运动"（건전 음주문화 캠페인），倡导适度饮酒行为，减少职场中饮酒的社会压力。
 
 ### 酒驾改革
@@ -55,6 +61,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 美国在发达国家中保持着最高的最低法定饮酒年龄（MLDA）——21岁。这一标准在历史上是较近期确立的，其宪法基础在于国会的支出权。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="美国联邦最高法院,其在南达科他州诉多尔案(1987年)中维持了联邦最低饮酒年龄的拨款条件" loading="lazy" />
+<figcaption>美国联邦最高法院,其在南达科他州诉多尔案(1987年)中维持了联邦最低饮酒年龄的拨款条件。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **1984年《国家最低饮酒年龄法》（23 U.S.C. Section 158）：** 由罗纳德·里根总统于1984年7月17日签署，该法并未直接规定21岁的饮酒年龄，而是以各州维持21岁最低酒精购买和公共持有年龄为条件，提供10%的联邦公路资金。到1988年，所有50个州和哥伦比亚特区均已将饮酒年龄提高至21岁（怀俄明州为最后一个合规的州）。
 
@@ -104,6 +115,11 @@ lastUpdated: "2026-03-11"
 ### 文化背景与公共卫生
 
 德国是欧洲人均酒精消费量最高的国家之一，每人每年约消费10.6升纯酒精。下班啤酒（Feierabendbier）的概念以及啤酒花园（Biergärten）和葡萄酒节（Weinfeste）的文化意义反映了酒精深度融入德国社会生活。《餐饮业法》允许大多数联邦州的酒类经营场所营业至凌晨5:00，部分司法管辖区不设营业时间限制。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Biergarten_at_Night_2.JPG/1280px-Biergarten_at_Night_2.JPG" alt="巴伐利亚的啤酒花园;在德国,16岁即可购买啤酒和葡萄酒" loading="lazy" />
+<figcaption>巴伐利亚的啤酒花园;在德国,16岁即可购买啤酒和葡萄酒。<span class="credit">Martin Falbisoner, <a href="https://commons.wikimedia.org/wiki/File:Biergarten_at_Night_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 改革提案
 

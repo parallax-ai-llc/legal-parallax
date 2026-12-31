@@ -4,7 +4,8 @@ name: "원고적격: 관할권 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["민사소송법", "헌법", "행정법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg"
+imageCredit: "Pauloleong2002, <a href=\"https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Standing_(law)"
 lastUpdated: "2026-03-11"
@@ -84,6 +85,11 @@ lastUpdated: "2026-03-11"
 | Spokeo v. Robins | 2016 | 구체적 손해 없는 단순 절차적 위반은 불충분 |
 | TransUnion v. Ramirez | 2021 | 구체적 손해에는 역사적 유사 판례가 필요 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 건물" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 건물.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 신중적 원고적격 제한
 
 제3조 요건 외에, 연방법원은 추가적인 신중적 원고적격 제한을 적용한다:
@@ -115,6 +121,11 @@ lastUpdated: "2026-03-11"
 - **현재관련(gegenwärtig betroffen):** 권리 침해가 현재적이어야 한다
 - **직접관련(unmittelbar betroffen):** 행위가 이행 조치의 필요 없이 청구인에게 직접 영향을 미쳐야 한다
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="개인의 헌법소원(Verfassungsbeschwerde)을 심판하는 카를스루에의 연방헌법재판소" loading="lazy" />
+<figcaption>개인의 헌법소원(Verfassungsbeschwerde)을 심판하는 카를스루에의 연방헌법재판소.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **BVerfGE 53, 30 (1979) -- 뮐하임-케를리히 원자력발전소:** 연방헌법재판소는 인근 주민이 원자력발전소 건설 허가에 이의를 제기할 원고적격을 인정하여, 생명과 신체적 완전성에 대한 권리(기본법 제2조 제2항)가 개인 안전에 위험을 초래하는 정부 행위에 이의를 제기할 원고적격을 창출한다고 판시했다.
 
 ### 환경적 원고적격 -- 단체소송(Verbandsklage)
@@ -129,6 +140,11 @@ lastUpdated: "2026-03-11"
 
 ECHR 제34조는 다음과 같이 규정한다: "재판소는 체약 당사국 중 하나에 의한 위반의 피해자라고 주장하는 모든 개인, 비정부 기구 또는 개인 단체의 신청을 접수할 수 있다."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **직접 피해자:** 주장된 위반에 직접 영향을 받은 자.
 
 **간접 피해자:** 재판소는 직접 피해자의 가까운 가족에 대해 간접 피해자 지위를 인정하며, 특히 생명권(제2조) 및 고문 금지(제3조)와 관련된 사건에서 그러하다. Centre for Legal Resources on Behalf of Valentin Câmpeanu v. Romania (Application No. 47848/08, 대재판부, 2014년 7월 17일)에서 재판소는 알려진 가족이 없는 사망자를 대리하여 비정부기구가 소를 제기할 원고적격을 예외적으로 인정했다.
@@ -140,6 +156,11 @@ ECHR 제34조는 다음과 같이 규정한다: "재판소는 체약 당사국 �
 ### EU TFEU 제263조 제4항 -- EU 행위에 대한 이의 제기 원고적격
 
 **Plaumann 심사(Case 25/62, Plaumann v. Commission, 1963):** 유럽사법재판소(CJEU)는 개인이 EU 행위에 이의를 제기할 원고적격을 가지려면 "그에게 고유한 특정 속성이나 그를 다른 모든 사람과 구별하는 상황"에 의해 영향을 받아야 한다는 매우 제한적인 심사를 확립했다. 이 심사는 과도하게 제한적이라는 비판을 반복적으로 받아왔다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소.<span class="credit">Cédric Puisney from Brussels, Belgium, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **리스본 조약 개정:** 리스본 조약(2009)에 의해 개정된 TFEU 제263조 제4항은 "[신청인에게] 직접적으로 관련되며 이행 조치를 수반하지 않는 규제적 행위"에 대한 이의 제기 원고적격을 추가하여, 이 범주의 행위에 대해 개별적 이해관계 요건을 제거했다. Inuit Tapiriit Kanatami v. Parliament and Council (Case C-583/11 P, 2013)에서 CJEU는 "규제적 행위"를 일반적 적용을 가지는 비입법적 행위로 정의하여, 이 자유화의 범위를 제한했다.
 

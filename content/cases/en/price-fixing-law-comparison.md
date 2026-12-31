@@ -4,7 +4,8 @@ name: "Price-Fixing and Cartel Regulation: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Competition Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg"
+imageCredit: "EmDee, <a href=\"https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Price_fixing"
 lastUpdated: "2026-03-16"
@@ -117,6 +118,11 @@ The United States uniquely treats price-fixing as a per se illegal criminal offe
 
 The DOJ Antitrust Division is the exclusive federal criminal enforcer of the antitrust laws:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg" alt="The Robert F. Kennedy Department of Justice Building in Washington, D.C." loading="lazy" />
+<figcaption>The Robert F. Kennedy Department of Justice Building in Washington, D.C.<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Investigation tools:**
 - Grand jury subpoenas
 - FBI search warrants
@@ -158,6 +164,11 @@ Key features of private cartel enforcement:
 ### Landmark Cases
 
 **United States v. Socony-Vacuum Oil Co., 310 U.S. 150 (1940):** The Supreme Court established the per se rule for horizontal price-fixing, holding that "a combination formed for the purpose and with the effect of raising, depressing, fixing, pegging, or stabilizing the price of a commodity in interstate or foreign commerce is illegal per se."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The United States Supreme Court Building in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **United States v. AU Optronics Corp., 785 F.3d 459 (9th Cir. 2015):** The Ninth Circuit upheld criminal convictions and $500 million fine against AU Optronics for participating in the global LCD panel price-fixing conspiracy.
 
@@ -241,6 +252,11 @@ Germany has significantly strengthened private cartel enforcement in recent year
 (c) share markets or sources of supply;
 (d) apply dissimilar conditions to equivalent transactions with other trading parties, thereby placing them at a competitive disadvantage;
 (e) make the conclusion of contracts subject to acceptance by the other parties of supplementary obligations which, by their nature or according to commercial usage, have no connection with the subject of such contracts."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="The Court of Justice of the European Union in Luxembourg." loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg.<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Restriction by Object:** The Court of Justice has consistently held that price-fixing, bid rigging, market sharing, and output limitation constitute restrictions by object, which are presumed harmful without the need for market analysis. In Expedia Inc. v. Autorité de la concurrence, Case C-226/11 (2012), the Court confirmed that agreements restricting competition by object are always capable of being caught by Article 101(1), regardless of the parties' market shares.
 

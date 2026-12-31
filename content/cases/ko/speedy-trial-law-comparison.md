@@ -4,7 +4,8 @@ name: "신속한 재판: 관할권별 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사절차", "헌법", "적법절차"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Hourglasses.jpg/1280px-Hourglasses.jpg"
+imageCredit: "Aaaatu, <a href=\"https://commons.wikimedia.org/wiki/File:Hourglasses.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Speedy_trial"
 lastUpdated: "2026-03-11"
@@ -64,6 +65,11 @@ lastUpdated: "2026-03-11"
 
 미국의 신속재판권은 두 차원에서 작동한다: 수정헌법 제6조에 따른 헌법적 권리와 신속재판법에 따른 법률적 권리.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사. Barker v. Wingo(1972)는 수정헌법 제6조 신속재판 주장에 대한 4요소 형량 기준을 제시했다." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사. Barker v. Wingo(1972)는 수정헌법 제6조 신속재판 주장에 대한 4요소 형량 기준을 제시했다.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 수정헌법 제6조 -- 헌법적 권리
 
 **Barker v. Wingo, 407 U.S. 514 (1972):** 연방대법원은 헌법상 신속재판 청구 평가를 위한 4요소 형량 기준을 확립했다:
@@ -111,6 +117,11 @@ lastUpdated: "2026-03-11"
 
 독일은 기본법 제20조(3)의 법치국가원칙(Rechtsstaatsprinzip)과 ECHR 제6조(1)항의 합리적 기간 보장에서 도출된 가속화원칙(Beschleunigungsgrundsatz)을 통해 합리적 기간 내 재판받을 권리를 보장하며, ECHR은 연방법률로서의 지위와 연방헌법재판소가 기본권 해석의 지침으로 활용하라는 지시를 통해 독일 국내법에 수용되어 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg" alt="카를스루에의 독일 연방헌법재판소. 형사절차의 과도한 지연을 법치국가 원칙 위반으로 보아 형 감경을 요구할 수 있다." loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소. 형사절차의 과도한 지연을 법치국가 원칙 위반으로 보아 형 감경을 요구할 수 있다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 구금사건의 가속 의무 (Beschleunigungsgebot in Haftsachen)
 
 공판 전 구금을 수반하는 사건에 대해 연방헌법재판소는 특히 엄격한 가속 요건을 부과했다. 법원은 해당 사건에 우선권을 부여하고 가능한 가장 빠른 기일에 공판을 편성해야 한다. 이를 준수하지 않을 경우 구금자의 석방이 초래될 수 있다:
@@ -136,6 +147,11 @@ lastUpdated: "2026-03-11"
 ### ECHR 제6조(1) -- "합리적 기간"
 
 제6조(1)은 "모든 사람은 독립적이고 공정한 법원에 의해 합리적 기간 내에 공정하고 공개적인 심리를 받을 권리를 가진다"고 규정한다. 이 규정은 사실상 모든 회원국에 걸쳐 수백 건의 위반 판결을 포함하여 어떤 협약상 권리보다 가장 많은 양의 ECHR 판례를 산출해왔다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="유럽인권재판소 법정. Rumpf v. Germany(2010)처럼 제6조 제1항의 절차 지연은 가장 빈번하게 인정되는 위반 중 하나다." loading="lazy" />
+<figcaption>유럽인권재판소 법정. Rumpf v. Germany(2010)처럼 제6조 제1항의 절차 지연은 가장 빈번하게 인정되는 위반 중 하나다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 판단 기준
 

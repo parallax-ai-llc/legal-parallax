@@ -4,7 +4,8 @@ name: "区划与土地利用：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["财产法", "城市规划", "行政法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Suburbia_by_David_Shankbone.jpg/1280px-Suburbia_by_David_Shankbone.jpg"
+imageCredit: "David Shankbone, <a href=\"https://commons.wikimedia.org/wiki/File:Suburbia_by_David_Shankbone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zoning"
 lastUpdated: "2026-03-11"
@@ -65,6 +66,11 @@ lastUpdated: "2026-03-11"
 
 **宪法基础——Village of Euclid v. Ambler Realty Co., 272 U.S. 365 (1926)：** 最高法院支持综合区划的合宪性，作为警察权的有效行使，确立区划法规与公共卫生、安全、道德和一般福利具有合理关系。法院支持将土地用途划分为区域作为促进社区福利的合理手段。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Euclid_%28Ohio%29_-_Old_City_Hall.jpg/1280px-Euclid_%28Ohio%29_-_Old_City_Hall.jpg" alt="俄亥俄州欧几里得旧市政厅" loading="lazy" />
+<figcaption>俄亥俄州欧几里得的旧市政厅。联邦最高法院在Euclid v. Ambler Realty案（1926年）中维持了该村1922年的区划条例。<span class="credit">stu_spivack, <a href="https://commons.wikimedia.org/wiki/File:Euclid_(Ohio)_-_Old_City_Hall.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **《标准州区划授权法》（1926）：** 美国商务部发布了《标准州区划授权法》，作为全国州区划授权立法的模板。大多数州采用基于该模板的授权立法，将区划权授权给市政当局。
 
 ### 区划改革运动
@@ -99,6 +105,11 @@ lastUpdated: "2026-03-11"
 
 **Bebauungsplan（约束性土地利用计划，BauGB第8-10条）：** 一项对市政内特定地区具有法律约束力的计划，确立详细法规，包括建筑使用类型（Art der baulichen Nutzung）、使用强度（Maß der baulichen Nutzung）、建筑线和退让，以及其他设计要求。Bebauungsplan作为市政条例（Satzung）颁布，对财产所有者直接具有约束力。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Bebauungsplan_Ermekeilkaserne%2C_Bonn.jpg/1280px-Bebauungsplan_Ermekeilkaserne%2C_Bonn.jpg" alt="波恩埃尔梅凯尔兵营地块的Bebauungsplan" loading="lazy" />
+<figcaption>波恩原埃尔梅凯尔兵营地块的Bebauungsplan（约束性土地利用计划），标明了建筑区域和许可用途。<span class="credit">Lunabonn, <a href="https://commons.wikimedia.org/wiki/File:Bebauungsplan_Ermekeilkaserne,_Bonn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 《建筑利用条例》（联邦土地利用条例）
 
 BauNVO定义了市政当局必须在其Bebauungspläne中使用的标准土地利用类别：
@@ -121,6 +132,11 @@ BauNVO定义了市政当局必须在其Bebauungspläne中使用的标准土地�
 ### 公众参与
 
 BauGB要求Bebauungspläne的准备采用两阶段公众参与过程。第3(1)条规定了早期公众参与（frühzeitige Öffentlichkeitsbeteiligung），第3(2)条要求将计划草案正式公开展示（öffentliche Auslegung）至少一个月。第4条要求与公共当局和机构（Behörden und Träger öffentlicher Belange）协商。根据BauGB第2(4)条，环境评估被纳入规划过程。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Bebauungsplan_Rosselen_Aushang.JPG/1280px-Bebauungsplan_Rosselen_Aushang.JPG" alt="张贴Mittlere Rosselen建设规划的公告栏" loading="lazy" />
+<figcaption>在现场张贴供公众查阅的Bebauungsplan，这是BauGB要求的公众参与程序的一部分。<span class="credit">Zwiegel, <a href="https://commons.wikimedia.org/wiki/File:Bebauungsplan_Rosselen_Aushang.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 欧洲人权法院与欧盟
 

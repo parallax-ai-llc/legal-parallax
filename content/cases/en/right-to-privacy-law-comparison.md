@@ -4,7 +4,8 @@ name: "Right to Privacy: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Data Protection", "Human Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/DigiGes_PRISM_Yes_we_scan_-_Demo_am_Checkpoint_Charlie_June_2013.jpg/1280px-DigiGes_PRISM_Yes_we_scan_-_Demo_am_Checkpoint_Charlie_June_2013.jpg"
+imageCredit: "Digitale Gesellschaft, <a href=\"https://commons.wikimedia.org/wiki/File:DigiGes_PRISM_Yes_we_scan_-_Demo_am_Checkpoint_Charlie_June_2013.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_privacy"
 lastUpdated: "2026-03-11"
@@ -38,6 +39,11 @@ Article 17 of the Constitution provides: "The privacy of no citizen shall be inf
 PIPA, enacted in March 2011, is one of the most comprehensive data protection statutes globally. Key provisions include:
 
 **Scope:** PIPA applies to all personal information processors (개인정보처리자), encompassing both public and private sector entities. Personal information is defined broadly as information pertaining to an identified or identifiable living individual.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Government_Complex_Seoul_Main_Building.jpg/1280px-Government_Complex_Seoul_Main_Building.jpg" alt="Government Complex Seoul, home of the Personal Information Protection Commission." loading="lazy" />
+<figcaption>Government Complex Seoul, home of the Personal Information Protection Commission.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Government_Complex_Seoul_Main_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Consent Framework:** PIPA requires informed, specific consent for the collection and use of personal information, with separate consent required for the provision of personal information to third parties, cross-border transfers, and the processing of sensitive information.
 
@@ -78,6 +84,11 @@ California has led state-level privacy regulation with the California Consumer P
 
 The Foreign Intelligence Surveillance Act (FISA, 1978) establishes a framework for intelligence surveillance, including the Foreign Intelligence Surveillance Court (FISC). Section 702 of FISA, enacted in 2008 and reauthorized in 2024, permits the collection of foreign intelligence information from non-U.S. persons located abroad through compelled assistance from electronic communication service providers. The Snowden disclosures of 2013 revealed the scope of NSA surveillance programs, leading to the USA FREEDOM Act of 2015, which ended bulk telephone metadata collection under Section 215.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Edward_Snowden_2013-10-9_%281%29_%28cropped%29.jpg" alt="Edward Snowden, whose 2013 disclosures revealed NSA mass surveillance." loading="lazy" />
+<figcaption>Edward Snowden, whose 2013 disclosures revealed NSA mass surveillance.<span class="credit">WikiLeaks, <a href="https://commons.wikimedia.org/wiki/File:Edward_Snowden_2013-10-9_(1)_(cropped).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -95,6 +106,11 @@ Germany's data protection supervisory structure comprises the Federal Commission
 The Federal Constitutional Court has issued landmark rulings constraining government surveillance:
 
 **Online Searches Decision (BVerfGE 120, 274 (2008)):** The Court recognized a new fundamental right to the confidentiality and integrity of information technology systems (Grundrecht auf Gewährleistung der Vertraulichkeit und Integrität informationstechnischer Systeme), requiring strict proportionality for government access to computers and digital devices.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="The Federal Constitutional Court in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Constitutional Court in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **BND Surveillance Decision (1 BvR 2835/17, 2020):** The Court held that the surveillance of foreign-to-foreign telecommunications by the Federal Intelligence Service (Bundesnachrichtendienst, BND) must comply with fundamental rights under the Basic Law, extending constitutional protections to non-German persons abroad.
 
@@ -126,6 +142,11 @@ Article 8 ECHR protects the right to respect for private and family life, home, 
 ### Schrems Decisions (CJEU)
 
 **Schrems I (C-362/14, 2015):** The CJEU invalidated the EU-U.S. Safe Harbor framework, holding that the Commission had not adequately assessed whether the United States provided an adequate level of protection for personal data.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Max_Schrems_2016_b.jpg/1280px-Max_Schrems_2016_b.jpg" alt="Max Schrems, whose complaints led to the Schrems I and II judgments." loading="lazy" />
+<figcaption>Max Schrems, whose complaints led to the Schrems I and II judgments.<span class="credit">Manfred Werner - Tsui, <a href="https://commons.wikimedia.org/wiki/File:Max_Schrems_2016_b.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Schrems II (C-311/18, 2020):** The CJEU invalidated the EU-U.S. Privacy Shield and imposed enhanced requirements for Standard Contractual Clauses, holding that U.S. surveillance laws, particularly Section 702 FISA and Executive Order 12333, did not provide EU citizens with adequate protection.
 

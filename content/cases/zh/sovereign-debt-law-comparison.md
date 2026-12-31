@@ -4,7 +4,8 @@ name: "主权债务：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["银行法", "国际法", "公共财政"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Q2ARALibertad.jpg"
+imageCredit: "Martín Otero, <a href=\"https://commons.wikimedia.org/wiki/File:Q2ARALibertad.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.5\">CC BY 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Government_debt"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的主权债务框架在1997年亚洲金融危机后进行了根本性重组，当时该国的主权信用在数周内从投资级暴跌至垃圾级。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/%EA%B8%88_%EB%AA%A8%EC%9C%BC%EA%B8%B0_%EC%9A%B4%EB%8F%99_1.jpg/1280px-%EA%B8%88_%EB%AA%A8%EC%9C%BC%EA%B8%B0_%EC%9A%B4%EB%8F%99_1.jpg" alt="1998年“献金运动”:韩国民众在IMF危机期间捐出黄金帮助偿还外债。" loading="lazy" />
+<figcaption>1998年“献金运动”:韩国民众在IMF危机期间捐出黄金帮助偿还外债。<span class="credit">IM Film, <a href="https://commons.wikimedia.org/wiki/File:%EA%B8%88_%EB%AA%A8%EC%9C%BC%EA%B8%B0_%EC%9A%B4%EB%8F%99_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **《国家财政法》（국가재정법，2006年）：** 取代此前的《预算与会计法》的综合财政管理法律，确立了：
 
@@ -74,6 +80,11 @@ lastUpdated: "2026-03-11"
 
 美国在主要民主国家中独树一帜，采用法定债务上限，需要国会定期采取行动提高或暂停。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Daniel_Patrick_Moynihan_United_States_Courthouse_%2855314001073%29.jpg/1280px-Daniel_Patrick_Moynihan_United_States_Courthouse_%2855314001073%29.jpg" alt="曼哈顿丹尼尔·帕特里克·莫伊尼汉联邦法院大楼,纽约南区联邦地区法院所在地,NML资本公司曾在此起诉阿根廷。" loading="lazy" />
+<figcaption>曼哈顿丹尼尔·帕特里克·莫伊尼汉联邦法院大楼,纽约南区联邦地区法院所在地,NML资本公司曾在此起诉阿根廷。<span class="credit">83136374@N05, <a href="https://commons.wikimedia.org/wiki/File:Daniel_Patrick_Moynihan_United_States_Courthouse_(55314001073).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **宪法基础：** 《宪法》第一条第八款第二项授予国会"以美国信用举债"的权力。第十四修正案第四款规定"经法律授权的美国公共债务的效力……不得受到质疑"。
 
 **《第二自由债券法》（1917年）（31 U.S.C. § 3101）：** 最初制定以赋予财政部在第一次世界大战期间无需逐次征求国会批准即可为每次债券发行提供资金的灵活性，该法确立了联邦债务的总额限制。自1939年以来，债务上限已被提高或暂停超过100次。
@@ -110,6 +121,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国的主权债务治理以其宪法化的债务刹车（Schuldenbremse）和欧盟的超国家财政规则为特征。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Frankfurt_am_Main%2C_Seat_of_the_European_Central_Bank_%28Skytower_%28ECB%29%29.jpg/1280px-Frankfurt_am_Main%2C_Seat_of_the_European_Central_Bank_%28Skytower_%28ECB%29%29.jpg" alt="法兰克福的欧洲中央银行。德国联邦宪法法院审查了其OMT和PSPP购债计划。" loading="lazy" />
+<figcaption>法兰克福的欧洲中央银行。德国联邦宪法法院审查了其OMT和PSPP购债计划。<span class="credit">Dr. Thomas Liptak, <a href="https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Seat_of_the_European_Central_Bank_(Skytower_(ECB)).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **《基本法》第115条（债务刹车）：** 通过2009年的宪法修正案引入（自2016年对联邦政府生效），Schuldenbremse将联邦政府的结构性赤字限制为GDP的0.35%：
 
@@ -160,6 +176,11 @@ lastUpdated: "2026-03-11"
 - 自动纠正机制
 - 平衡预算规则应纳入国内法（最好是宪法层面）
 - 由25个欧盟成员国批准
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/04/2011_Greece_Uprising.jpg" alt="2011年希腊债务危机期间雅典的抗议活动。紧缩措施后来在欧洲人权法院受到挑战。" loading="lazy" />
+<figcaption>2011年希腊债务危机期间雅典的抗议活动。紧缩措施后来在欧洲人权法院受到挑战。<span class="credit">Kotsolis at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:2011_Greece_Uprising.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **《欧盟运作条约》第123条——禁止货币融资：** 禁止欧洲央行和各国中央银行向欧盟机构、各国政府或公共机构提供透支便利或信贷。该规定受到欧洲央行资产购买计划（SMP、OMT、PSPP、PEPP）的考验，欧盟法院维持了这些计划属于货币政策措施而非被禁止的货币融资。
 

@@ -4,7 +4,8 @@ name: "Business Formation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Corporate Law", "Commercial Law", "Entrepreneurship"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Handelsregister_Bremen_H_Schuette_Gieseken_Co_1891.jpg/1280px-Handelsregister_Bremen_H_Schuette_Gieseken_Co_1891.jpg"
+imageCredit: "SimSebB, <a href=\"https://commons.wikimedia.org/wiki/File:Handelsregister_Bremen_H_Schuette_Gieseken_Co_1891.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Types_of_business_entity"
 lastUpdated: "2026-03-11"
@@ -77,6 +78,11 @@ Business formation in the United States is governed by state law, with each stat
 
 Delaware remains the preferred jurisdiction for incorporation due to the sophisticated Delaware General Corporation Law, the expertise of the Delaware Court of Chancery, a separate body of case law providing predictable governance standards, and the efficient Division of Corporations (formation in 24 hours, or same-day with expedited service).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/The_Circle_Georgetown_2020f.jpg/1280px-The_Circle_Georgetown_2020f.jpg" alt="Delaware Court of Chancery on The Circle in Georgetown, Delaware" loading="lazy" />
+<figcaption>The Delaware Court of Chancery in Georgetown; its specialised corporate case law is a main reason most large U.S. companies incorporate in Delaware.<span class="credit">Antony-22, <a href="https://commons.wikimedia.org/wiki/File:The_Circle_Georgetown_2020f.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Formation Statistics
 
 As of 2025, the United States has approximately 33.2 million small businesses. LLCs account for over 70% of new entity filings in most states. The IRS "check-the-box" regulations (Treasury Regulation Section 301.7701-3), effective January 1, 1997, which allowed unincorporated entities to elect their tax classification, were instrumental in the LLC's rise to dominance.
@@ -90,6 +96,11 @@ The Corporate Transparency Act (CTA, 2021), enacted as part of the National Defe
 ### Legal Framework
 
 German business entities are governed by the Bürgerliches Gesetzbuch (BGB) for civil law partnerships, the Handelsgesetzbuch (HGB) for commercial partnerships, the GmbH-Gesetz (GmbHG) for limited liability companies, and the Aktiengesetz (AktG) for stock corporations.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/86/Franz_Richter_G.m.b.H.%2C_Pelzhaus%2C_Dresden%2C_Neueintragung_1922.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" alt="1922 commercial register entry for a Dresden GmbH" loading="lazy" />
+<figcaption>A 1922 notice of a new GmbH entered in the Dresden commercial register; since 1892 a German GmbH comes into existence only on registration.<span class="credit">Der Rauchwarenmarkt, <a href="https://commons.wikimedia.org/wiki/File:Franz_Richter_G.m.b.H.,_Pelzhaus,_Dresden,_Neueintragung_1922.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Entity Types
 
@@ -135,6 +146,11 @@ Regulation 2157/2001 establishes the Societas Europaea (SE) as a European public
 The CJEU has established through a series of landmark decisions that companies formed in one member state have the right to operate in other member states under the freedom of establishment (Articles 49 and 54 TFEU):
 
 **Centros Ltd v. Erhvervs- og Selskabsstyrelsen (C-212/97, 1999):** The Court held that Denmark could not refuse to register a branch of a UK-incorporated company even though the company was formed in the UK solely to avoid Danish minimum capital requirements.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg, which interprets EU law for all member states.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Überseering BV v. Nordic Construction Company Baumanagement GmbH (C-208/00, 2002):** The Court held that Germany must recognize the legal capacity of a company incorporated in the Netherlands, even if the company's actual center of administration is in Germany.
 

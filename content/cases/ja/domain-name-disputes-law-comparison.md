@@ -4,7 +4,8 @@ name: "ドメイン名紛争：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["情報技術法", "知的財産", "インターネットガバナンス"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/WIPO_Headquarters_in_Autumn.jpg/1280px-WIPO_Headquarters_in_Autumn.jpg"
+imageCredit: "Emmanuel Berrod, <a href=\"https://commons.wikimedia.org/wiki/File:WIPO_Headquarters_in_Autumn.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Domain_name_dispute"
 lastUpdated: "2026-03-11"
@@ -111,9 +112,19 @@ UDRPは、gTLD紛争について連邦訴訟よりも迅速かつ安価な解決
 
 **ambiente.de（BGH、2005年5月19日判決、I ZR 269/02）：** BGHは、ドメイン名としての一般的語句と同一語句の商標との間の紛争を扱い、ドメインがその一般的意味で使用されている場合、一般的ドメインは本質的に商標を侵害しないと判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="氏名をめぐるドメイン紛争の基準を示したshell.de判決（2001年）のドイツ連邦通常裁判所" loading="lazy" />
+<figcaption>氏名をめぐるドメイン紛争の基準を示したshell.de判決（2001年）のドイツ連邦通常裁判所<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### DENICと.deドメイン
 
 DENIC eGは.de国別コードトップレベルドメインのレジストリであり、その約款を通じて紛争処理プロセスを運営している。ICANNのUDRPと異なり、DENICのプロセスは完全な行政裁定ではなく、DENICは裁判所命令の受領によりドメイン名を停止する。したがって、.deドメインに関する紛争は主にドイツの裁判所を通じて解決される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Denic_Frankfurt.jpg/1280px-Denic_Frankfurt.jpg" alt="フランクフルトの.deドメイン登録管理機関DENIC" loading="lazy" />
+<figcaption>フランクフルトの.deドメイン登録管理機関DENIC<span class="credit">Joho345, <a href="https://commons.wikimedia.org/wiki/File:Denic_Frankfurt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## ECHR・EU
 
@@ -132,6 +143,11 @@ UDRPは1999年8月26日にICANNにより採択され、1999年12月1日に実施
 
 **統計：** 2025年時点で、WIPOだけで65,000件以上のUDRP事案が申し立てられ、120,000件以上のドメイン名が関与している。申立人は判断された事案の約85パーセントで勝訴している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/ICANN_Headquarters.jpg/1280px-ICANN_Headquarters.jpg" alt="1999年に統一ドメイン名紛争処理方針（UDRP）を採択したICANNのロサンゼルス本部" loading="lazy" />
+<figcaption>1999年に統一ドメイン名紛争処理方針（UDRP）を採択したICANNのロサンゼルス本部<span class="credit">Coolcaesar, <a href="https://commons.wikimedia.org/wiki/File:ICANN_Headquarters.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 第2次WIPOインターネットドメイン名プロセス
 
 第2次WIPOインターネットドメイン名プロセス（2001年）は、商標を超えたドメイン名の問題を検討し、個人名、地理的表示、医薬品物質の国際一般名称（INN）、国際機関の名称を含んだ。その勧告はICANNにより完全には実施されていないが、ccTLD紛争処理方針および各国の法制に影響を与えている。
@@ -139,6 +155,11 @@ UDRPは1999年8月26日にICANNにより採択され、1999年12月1日に実施
 ### EU商標規則とドメイン名
 
 EU商標規則（Regulation (EU) 2017/1001）は、EU商標権者に全加盟国にわたり執行可能な権利を提供し、ドメイン名登録に対するものを含む。Regulation (EU) 2019/517に基づきEURIDが管理する.euトップレベルドメインは、UDRPモデルに基づく独自の代替的紛争処理手続きを有し、チェコ仲裁裁判所が管理している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧州人権裁判所
 

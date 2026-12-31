@@ -4,7 +4,8 @@ name: "Embezzlement: Cross-Jurisdictional Comparison"
 date: "2024-07-18"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "White-Collar Crime"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Enron_Complex.jpg/1280px-Enron_Complex.jpg"
+imageCredit: "Alex, <a href=\"https://commons.wikimedia.org/wiki/File:Enron_Complex.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Embezzlement"
 lastUpdated: "2026-03-11"
@@ -38,6 +39,11 @@ The Specific Economic Crimes Aggravated Punishment Act (특정경제범죄 가�
 ### Landmark Chaebol Cases
 
 South Korea's treatment of chaebol embezzlement cases has attracted sustained international criticism. The pattern is well documented: conviction, suspended sentence or early release, and presidential pardon -- a cycle critics describe as "too big to jail."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Lee_Kun-Hee.jpg" alt="Samsung chairman Lee Kun-hee, convicted in 2008 of breach of trust and later pardoned." loading="lazy" />
+<figcaption>Samsung chairman Lee Kun-hee, convicted in 2008 of breach of trust and later pardoned.<span class="credit">Republic of Korea, <a href="https://commons.wikimedia.org/wiki/File:Lee_Kun-Hee.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **Samsung -- Lee Kun-hee (2008):** Samsung Group chairman Lee Kun-hee was convicted of embezzlement and tax evasion in 2008 and sentenced to 3 years imprisonment, suspended for 5 years, along with a fine of 110 billion won. He received a presidential pardon from President Lee Myung-bak in 2009, justified publicly as necessary to allow Lee Kun-hee to participate in South Korea's bid to host the 2018 Winter Olympics. It was later revealed during Lee Myung-bak's own corruption trial that the pardon had been exchanged for bribes.
 
@@ -73,6 +79,11 @@ The United States addresses embezzlement through a network of overlapping federa
 ### Sarbanes-Oxley Act of 2002
 
 Enacted in the wake of the Enron and WorldCom scandals, the Sarbanes-Oxley Act (SOX) fundamentally restructured corporate financial accountability in the United States and introduced severe criminal penalties for corporate fraud and embezzlement:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="The United States Capitol, seat of Congress, in Washington, D.C." loading="lazy" />
+<figcaption>The United States Capitol, seat of Congress, in Washington, D.C.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 - **Section 802 (Criminal Penalties for Altering Documents):** Knowingly altering, destroying, mutilating, concealing, or falsifying records, documents, or tangible objects with intent to obstruct a federal investigation is punishable by up to 20 years imprisonment.
 - **Section 906 (Corporate Responsibility for Financial Reports):** CEOs and CFOs must personally certify that periodic financial reports fully comply with securities laws and fairly present the company's financial condition. Knowing violations carry up to $1 million in fines and 10 years imprisonment; willful violations carry up to $5 million in fines and 20 years imprisonment.
@@ -117,6 +128,11 @@ Under section 266, paragraph 2, in conjunction with section 263, paragraph 3 StG
 
 **Mannesmann Affair (2004-2006):** Deutsche Bank CEO Josef Ackermann and other supervisory board members of Mannesmann AG were charged with Untreue for approving approximately 57 million euros in bonuses and pension supplements to Mannesmann executives following the hostile takeover by Vodafone in 2000. The Dusseldorf Regional Court acquitted all defendants in 2004, but the Federal Court of Justice (Bundesgerichtshof) reversed the acquittals in 2005, finding that the bonuses constituted a breach of trust because they provided no benefit to the company. The case was ultimately settled in 2006 with the defendants paying fines without admission of guilt, and it remains a landmark ruling on the limits of executive compensation under German criminal law.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="The Erbgroßherzogliches Palais in Karlsruhe, seat of the Federal Court of Justice (BGH)." loading="lazy" />
+<figcaption>The Erbgroßherzogliches Palais in Karlsruhe, seat of the Federal Court of Justice (BGH).<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **HSH Nordbank (2013-2016):** Several former executives of HSH Nordbank were convicted of Untreue in connection with a complex derivatives transaction (Omega 55) that caused losses exceeding 150 million euros to the bank. The case illustrated the application of section 266 to risky financial transactions undertaken by bank executives.
 
 ### Academic Criticism
@@ -136,6 +152,11 @@ Prior to 2025, the European Union lacked a comprehensive criminal law instrument
 ### The EU Anti-Corruption Directive (2025-2026)
 
 On 2 December 2025, the European Parliament and Council reached political agreement on the EU's first comprehensive anti-corruption directive after more than two years of negotiation, beginning with the European Commission's proposal in May 2023.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission." loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 The directive establishes binding EU-wide minimum definitions for nine criminal offenses, including:
 

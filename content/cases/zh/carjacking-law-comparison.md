@@ -4,7 +4,8 @@ name: "劫车：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "暴力犯罪", "财产犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Hijacking_Hotspot%2C_R511_in_Gauteng_%28South_Africa%29.jpg/1280px-Hijacking_Hotspot%2C_R511_in_Gauteng_%28South_Africa%29.jpg"
+imageCredit: "Olga Ernst, <a href=\"https://commons.wikimedia.org/wiki/File:Hijacking_Hotspot,_R511_in_Gauteng_(South_Africa).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carjacking"
 lastUpdated: "2026-03-11"
@@ -98,6 +99,11 @@ lastUpdated: "2026-03-11"
 **Holloway v. United States, 526 U.S. 1 (1999)：**
 美国最高法院以7比2的判决处理了18 U.S.C. Section 2119的意图要素。法院裁定"附条件故意"满足该法规"造成死亡或严重身体伤害的意图"要求。仅在驾驶人拒绝交出车辆时才意图杀害或严重伤害的被告具有足以定罪的意图。法院认为，国会意图将通过蓄意暴力威胁实施的典型劫车行为入罪，而不仅仅是不论被害人反应如何都存在无条件伤害意图的罕见情形。Stevens大法官在多数意见中指出，当政府证明被告在索要车辆的那一刻具有在必要时严重伤害或杀害驾驶人以窃取车辆的意图时，该法规的意图要素即获满足。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>美国最高法院在 Holloway v. United States（1999年）案中裁定，附条件的故意即满足联邦劫车罪（18 U.S.C. § 2119）的故意要件。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **United States v. Randolph, 93 F.3d 656 (9th Cir. 1996)：**
 第九巡回法院依据商业条款维持了Section 2119的合宪性，认定车辆在州际间制造和运输即满足州际商业关联要求。
 
@@ -123,9 +129,19 @@ lastUpdated: "2026-03-11"
 
 第316a条有着非凡的立法历史。其前身"对驾驶人员抢劫攻击法"（Gesetz gegen Räuberischen Angriff auf Kraftfahrer）于1938年6月22日颁布。该法律的出台源于Götz兄弟Max和Walter使用路障和伏击在德国高速公路上抢劫驾驶人的臭名昭著的抢劫攻击事件。该法律最初被归类为重罪（Verbrechen），处以强制性死刑。纳粹政权垮台后，该条款在联邦共和国刑法典中得以保留，但刑罚结构进行了改革。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Bundesarchiv_Bild_183-2005-0217-500%2C_Reichsautobahn_Berlin-M%C3%BCnchen.jpg" alt="20世纪30年代柏林至慕尼黑的帝国高速公路" loading="lazy" />
+<figcaption>《刑法典》第316a条的前身——1938年《禁止抢劫袭击驾车人法》，是在帝国高速公路网使长途汽车出行普及之际颁布的。<span class="credit">Unknown author Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-2005-0217-500,_Reichsautobahn_Berlin-M%C3%BCnchen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### 关键要素
 
 **利用道路交通条件（Ausnutzung der besonderen Verhältnisse des Straßenverkehrs）：**该罪要求行为人利用道路交通产生的特定脆弱性——如驾驶人在操作车辆时自卫能力有限、能见度降低或在偏僻道路上的孤立状态。联邦最高法院（BGH）将此要素解释为要求攻击行为与交通状况之间存在功能性联系。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="卡尔斯鲁厄的联邦最高法院大楼" loading="lazy" />
+<figcaption>卡尔斯鲁厄的联邦最高法院通过判例界定了《刑法典》第316a条的构成要件，包括利用道路交通状况。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **攻击意思决定自由（Angriff auf die Entschlussfreiheit）：**联邦最高法院认定，攻击不必涉及身体暴力；对驾驶人意思决定自由的侵犯即可。这包括威胁、使驾驶人停车的欺骗或制造道路危险。
 

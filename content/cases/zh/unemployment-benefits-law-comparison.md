@@ -4,7 +4,8 @@ name: "失业救济金：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["劳动法", "社会保障", "福利政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Unemployed_men_queued_outside_a_depression_soup_kitchen_opened_in_Chicago_by_Al_Capone%2C_02-1931_-_NARA_-_541927_%28cropped%29.jpg/1280px-Unemployed_men_queued_outside_a_depression_soup_kitchen_opened_in_Chicago_by_Al_Capone%2C_02-1931_-_NARA_-_541927_%28cropped%29.jpg"
+imageCredit: "Unknown author (U.S. National Archives), <a href=\"https://commons.wikimedia.org/wiki/File:Unemployed_men_queued_outside_a_depression_soup_kitchen_opened_in_Chicago_by_Al_Capone,_02-1931_-_NARA_-_541927_(cropped).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Unemployment_benefits"
 lastUpdated: "2026-03-11"
@@ -78,6 +79,11 @@ lastUpdated: "2026-03-11"
 
 美国的失业保险制度是由1935年《社会保障法》建立并通过《联邦失业税法》（FUTA）资助的联邦-州合作制度。联邦政府设定广泛的参数并提供行政资金，而各州设计和管理自己的项目，差异很大。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Signing_Of_The_Social_Security_Act.jpg/1280px-Signing_Of_The_Social_Security_Act.jpg" alt="1935年8月14日，富兰克林·D·罗斯福总统签署《社会保障法》，由此建立联邦—州失业保险制度。" loading="lazy" />
+<figcaption>1935年8月14日，富兰克林·D·罗斯福总统签署《社会保障法》，由此建立联邦—州失业保险制度。<span class="credit">U.S. Social Security Administration, <a href="https://commons.wikimedia.org/wiki/File:Signing_Of_The_Social_Security_Act.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 联邦框架
 
 **FUTA (26 U.S.C. § 3301)：** 雇主对每位雇员年工资前7,000美元支付6.0%的联邦工资税。具有符合条件计划的州的雇主获得最多5.4%的抵免，使有效联邦税率为0.6%。州工资税根据经验评级，税率根据雇主的裁员历史而变化。
@@ -111,6 +117,11 @@ lastUpdated: "2026-03-11"
 美国制度因低领取率（实际获得福利的失业工人比例）而受到批评，2023年降至约28%——意味着约72%的失业工人不获得失业补偿。促成因素包括限制性资格标准、排除兼职和零工工人、等待期和行政负担。
 
 ## 德国
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Bundesagentur_f%C3%BCr_Arbeit%2C_Zentrale.jpg/1280px-Bundesagentur_f%C3%BCr_Arbeit%2C_Zentrale.jpg" alt="位于纽伦堡的德国联邦劳动局（Bundesagentur für Arbeit）总部，负责发放失业金和短时工作补贴。" loading="lazy" />
+<figcaption>位于纽伦堡的德国联邦劳动局（Bundesagentur für Arbeit）总部，负责发放失业金和短时工作补贴。<span class="credit">Zepraba, <a href="https://commons.wikimedia.org/wiki/File:Bundesagentur_f%C3%BCr_Arbeit,_Zentrale.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 法律框架
 
@@ -154,6 +165,11 @@ lastUpdated: "2026-03-11"
 
 在BVerfGE 152, 68 (2019年11月5日)中，联邦宪法法院认为Hartz IV下完全取消福利（100%制裁）违反了源于基本法第1条第1款（人的尊严）与社会国家原则（Sozialstaatsprinzip，基本法第20条第1款）相结合的有尊严的最低生存的宪法保障（menschenwürdiges Existenzminimum）。法院裁定超过30%的制裁在宪法上存疑，总体福利撤回在分类上违宪。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院，2019年裁定最严厉的哈茨IV福利制裁违宪。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院，2019年裁定最严厉的哈茨IV福利制裁违宪。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR与欧盟
 
 ### 社会保障协调（法规883/2004）
@@ -175,6 +191,11 @@ lastUpdated: "2026-03-11"
 ### ILO第168号公约
 
 ILO第168号《促进就业和失业保护公约》（1988）确立了最低标准，包括不少于85%的所有雇员的覆盖、初始期间至少50%先前收入的替代率、最低福利持续时间和积极劳动力市场政策整合。仅有8个国家批准了该公约；此处审查的三个司法管辖区均未批准。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ea/ILO_building_in_Geneva_with_Sunset_and_Sal%C3%A8ve.JPG" alt="位于日内瓦的国际劳工组织总部，1988年在此通过了关于促进就业和失业保护的第168号公约。" loading="lazy" />
+<figcaption>位于日内瓦的国际劳工组织总部，1988年在此通过了关于促进就业和失业保护的第168号公约。<span class="credit">Biosthmors, <a href="https://commons.wikimedia.org/wiki/File:ILO_building_in_Geneva_with_Sunset_and_Sal%C3%A8ve.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

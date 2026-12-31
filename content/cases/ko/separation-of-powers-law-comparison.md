@@ -4,7 +4,8 @@ name: "권력분립: 국가 간 법적 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["헌법", "정치학", "정부 구조"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Montesquieu_1.png"
+imageCredit: "After Jacques-Antoine Dassier, <a href=\"https://commons.wikimedia.org/wiki/File:Montesquieu_1.png\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Separation_of_powers"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ lastUpdated: "2026-03-11"
 
 1987년 헌법은 권력분립을 구조적 원칙으로 하는 대통령제를 확립한다. 권력분립을 명시적으로 선언하는 단일 조항은 없지만, 이는 헌법 구조에서 도출된다: 제3장(국회)이 입법부를, 제4장(정부)이 행정부를, 제5장(법원) 및 제6장(헌법재판소)이 사법부를 설립한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="서울 종로구의 헌법재판소. 대통령 탄핵 심판과 국가기관 간 권한쟁의를 관장한다." loading="lazy" />
+<figcaption>서울 종로구의 헌법재판소. 대통령 탄핵 심판과 국가기관 간 권한쟁의를 관장한다.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ### 행정부
 
 대통령은 5년 단임으로 직접 선거에 의해 선출된다(제70조). 대통령은 국가원수이자 정부 수반으로서, 국군을 통수하고(제74조), 국회 동의로 국무총리를 임명하며(제86조), 국무총리의 제청에 따라 국무위원을 임명하고(제87조), 국회 비준에 따르는 긴급권을 행사한다(제76조).
@@ -58,6 +64,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 헌법은 세 개의 조에 걸쳐 정부 권한을 분배한다: 제I조는 "모든 입법권"을 의회에 부여하고; 제II조는 "행정권"을 대통령에 부여하며; 제III조는 "사법권"을 대법원과 하급법원에 부여한다. 건국자들은 Montesquieu의 De l'Esprit des Lois (1748)의 영향과 영국 행정부 월권에 대한 경험을 바탕으로 정교한 견제와 균형 체계를 설계하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/Harry_S._Truman.jpg" alt="1952년 제철소 접수 조치가 Youngstown Sheet &amp; Tube Co. v. Sawyer에서 위헌으로 판단된 해리 S. 트루먼 대통령." loading="lazy" />
+<figcaption>1952년 제철소 접수 조치가 Youngstown Sheet &amp; Tube Co. v. Sawyer에서 위헌으로 판단된 해리 S. 트루먼 대통령.<span class="credit">Frank Gatteri, United States Army Signal Corps, <a href="https://commons.wikimedia.org/wiki/File:Harry_S._Truman.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 견제와 균형
 
@@ -87,6 +98,11 @@ lastUpdated: "2026-03-11"
 
 기본법은 권력분립 원칙(Gewaltenteilung)이 헌법 구조에 내재하고 제20조 제2항에서 명시적으로 언급되는 의원내각제를 확립한다: "모든 국가권력은 국민으로부터 나온다. 국가권력은 국민에 의해 선거와 투표를 통해 그리고 특정 입법, 행정, 사법 기관을 통해 행사된다."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg" alt="카를스루에의 독일 연방헌법재판소. 연방의회·연방정부·주(州) 사이의 권력 균형을 감독한다." loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소. 연방의회·연방정부·주(州) 사이의 권력 균형을 감독한다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 의원내각제 모델
 
 미국과 한국의 엄격한 분리와 달리, 독일의 의원내각제는 상당한 행정-입법 연결(Gewaltenverschränkung)을 수반한다:
@@ -115,6 +131,11 @@ lastUpdated: "2026-03-11"
 ### EU 제도적 균형
 
 EU는 공식적으로 "권력분립"이라는 용어를 사용하지 않지만, 각 EU 기관이 조약에 의해 부여된 권한의 범위 내에서 행동하여야 하는 제도적 균형의 원칙에 따라 운영된다(TEU 제13조 제2항).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Warszawa_-_Trybuna%C5%82_Konstytucyjny%2C_DSC_1460.JPG/1280px-Warszawa_-_Trybuna%C5%82_Konstytucyjny%2C_DSC_1460.JPG" alt="바르샤바의 폴란드 헌법재판소. Xero Flor v. Poland(2021)는 이 재판소가 적법하게 구성되지 않았다고 판단했다." loading="lazy" />
+<figcaption>바르샤바의 폴란드 헌법재판소. Xero Flor v. Poland(2021)는 이 재판소가 적법하게 구성되지 않았다고 판단했다.<span class="credit">Wistula, <a href="https://commons.wikimedia.org/wiki/File:Warszawa_-_Trybuna%C5%82_Konstytucyjny,_DSC_1460.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | 기관 | 주요 기능 | 조약 근거 |
 |------|-----------|-----------|

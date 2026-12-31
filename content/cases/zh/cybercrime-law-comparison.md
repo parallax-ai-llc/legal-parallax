@@ -4,7 +4,8 @@ name: "网络犯罪：跨法域比较"
 date: "2025-03-01"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "科技法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Telegram_app_icon_on_smartphone_screen_%28perspective_render%29_%2849896396508%29.jpg/1280px-Telegram_app_icon_on_smartphone_screen_%28perspective_render%29_%2849896396508%29.jpg"
+imageCredit: "Yuri Samoilov, <a href=\"https://commons.wikimedia.org/wiki/File:Telegram_app_icon_on_smartphone_screen_(perspective_render)_(49896396508).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cybercrime"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 深度伪造和人工智能相关犯罪
 
 韩国对深度伪造犯罪采取了积极立场。2024年9月，国会修订了《性犯罪处罚特别法》，专门针对人工智能生成的深度伪造色情内容：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="首尔汝矣岛的国会议事堂" loading="lazy" />
+<figcaption>国会于2024年9月修订《性暴力犯罪处罚特例法》，专门针对人工智能生成的深度伪造色情内容。<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **制作或传播**深度伪造性内容：最高七年有期徒刑。
 - **持有或观看**此类内容：最高三年有期徒刑或三千万韩元（约两万两千六百美元）以下罚金。
@@ -90,6 +96,11 @@ CFAA下的罚金每项罪名最高可达二十五万美元，或犯罪所得或�
 
 **United States v. Van Buren (2021)：** 最高法院以六比三裁定，CFAA的"超越授权访问"条款仅适用于访问其无权访问的计算机区域信息的人，而不适用于滥用其有权访问的信息的人。该判决缩小了CFAA的适用范围，解决了长期存在的巡回法院分歧。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>美国最高法院在Van Buren案（2021年）中以6比3的表决缩小了CFAA“超越授权访问”条款的适用范围。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **科洛尼尔管道公司勒索软件攻击（2021年）：** DarkSide勒索软件组织攻击了美国东部最大的燃料管道科洛尼尔管道公司，迫使其停运六天并造成大范围燃料短缺。科洛尼尔以比特币支付了四百四十万美元赎金；司法部随后追回了约二百三十万美元。该攻击加速了联邦勒索软件执法和政策制定。
 
 **United States v. Astamirov and Vasiliev（LockBit案，2023-2024年）：** 联邦当局瓦解了全球最活跃的勒索软件即服务组织之一LockBit的运作，并对多人提起指控。该行动涉及美国、英国和欧洲刑警组织的协调行动，展示了国际合作在打击勒索软件中的重要性。
@@ -132,6 +143,11 @@ CFAA下的罚金每项罪名最高可达二十五万美元，或犯罪所得或�
 
 **联邦议院黑客攻击（2015年）：** 德国联邦议院遭受了归因于俄罗斯APT28（Fancy Bear）组织的重大网络攻击。攻击者窃取了约十六吉字节数据，包括议员的电子邮件。德国于2020年对格鲁乌军官德米特里·巴丁发出逮捕令，但尚未将其逮捕。该案突显了对国家支持网络行动进行溯源和起诉的挑战。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="联邦议院所在的柏林国会大厦" loading="lazy" />
+<figcaption>在被归咎于俄罗斯APT28组织的2015年联邦议院黑客事件中，攻击者窃取了约16GB的议会数据。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **杜塞尔多夫大学医院攻击（2020年）：** 针对杜塞尔多夫大学医院的勒索软件攻击迫使急诊患者转移，一名患者在被转至三十公里外的医院后死亡。德国检察官最初将这一死亡作为与网络攻击相关的过失杀人罪进行调查，但后来因难以建立直接因果关系而结案。该案是全球首批提出勒索软件致死刑事责任前景的案件之一。
 
 ## 欧洲框架
@@ -139,6 +155,11 @@ CFAA下的罚金每项罪名最高可达二十五万美元，或犯罪所得或�
 ### 布达佩斯网络犯罪公约（2001年）
 
 《网络犯罪公约》于2001年11月23日在布达佩斯开放签署，2004年7月1日生效，是首部也是最广泛采纳的网络犯罪国际条约。截至2025年，八十一个国家已批准，另有两个国家已签署但未批准。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="斯特拉斯堡欧洲委员会总部欧洲宫" loading="lazy" />
+<figcaption>欧洲委员会的《布达佩斯公约》于2001年11月23日开放签署，是采纳最广泛的网络犯罪条约。<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **实体条款：** 公约要求缔约方将以下行为定为犯罪：
 

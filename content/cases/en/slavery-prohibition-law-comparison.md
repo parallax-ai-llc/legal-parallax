@@ -4,7 +4,8 @@ name: "Slavery and Forced Labor Prohibition: A Cross-Jurisdictional Legal Analys
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Human Rights", "Labor Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/13th_Amendment_Pg1of1_AC.jpg/1280px-13th_Amendment_Pg1of1_AC.jpg"
+imageCredit: "Nationalbdgf Archives of the Unites States, <a href=\"https://commons.wikimedia.org/wiki/File:13th_Amendment_Pg1of1_AC.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abolition_of_slavery"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ The prohibition of slavery and forced labor -- foundational to modern human righ
 ### Legal Framework
 
 South Korea's prohibition of slavery and forced labor is rooted in the Constitution of the Republic of Korea (대한민국 헌법). Article 12(1) guarantees personal liberty and provides that no citizen shall be subjected to physical restraint or punishment except as provided by law and through lawful procedures. Article 15 guarantees the freedom of occupation. Article 32(3) prohibits exploitative labor conditions. These constitutional provisions are supplemented by criminal and specialized statutes.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Taepyeong_Salt_Field_-_2_in_2011.jpg/1280px-Taepyeong_Salt_Field_-_2_in_2011.jpg" alt="Salt fields in Sinan County, where the 2014 discovery of forced labor on salt farms prompted prosecutions and reform." loading="lazy" />
+<figcaption>Salt fields in Sinan County, where the 2014 discovery of forced labor on salt farms prompted prosecutions and reform.<span class="credit">Government of the Republic of Korea, <a href="https://commons.wikimedia.org/wiki/File:Taepyeong_Salt_Field_-_2_in_2011.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### Criminal Act Provisions
 
@@ -68,6 +74,11 @@ Korea experienced forced labor under Japanese colonial rule (1910-1945), during 
 
 The Thirteenth Amendment to the United States Constitution, ratified on December 6, 1865, provides: "Neither slavery nor involuntary servitude, except as a punishment for crime whereof the party shall have been duly convicted, shall exist within the United States, or any place subject to their jurisdiction." Unlike other constitutional rights, the Thirteenth Amendment applies to private actors as well as government entities and contains no state action requirement.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2b/First_Reading_of_the_Emancipation_Proclamation_of_President_Lincoln_by_Francis_Bicknell_Carpenter.png" alt="Francis Bicknell Carpenter's painting of Lincoln's first reading of the Emancipation Proclamation (1862)." loading="lazy" />
+<figcaption>Francis Bicknell Carpenter's painting of Lincoln's first reading of the Emancipation Proclamation (1862).<span class="credit">Francis Bicknell Carpenter, <a href="https://commons.wikimedia.org/wiki/File:First_Reading_of_the_Emancipation_Proclamation_of_President_Lincoln_by_Francis_Bicknell_Carpenter.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Key Constitutional Jurisprudence
 
 **The Civil Rights Cases, 109 U.S. 3 (1883):** The Supreme Court held that the Thirteenth Amendment directly prohibits slavery and involuntary servitude by private individuals, confirming Congress's power to enact legislation reaching private conduct under Section 2 of the Amendment.
@@ -103,6 +114,11 @@ The Thirteenth Amendment's exception for "punishment for crime" permits compulso
 
 Article 12(2) of the Grundgesetz provides: "No person may be compelled to perform work of a particular kind except within the framework of a traditional compulsory public service obligation that applies generally and equally to all." Article 12(3) further provides that forced labor may be imposed only on persons deprived of their liberty by court sentence. These provisions, read together with Article 1 (human dignity) and Article 2 (personal freedom), establish a comprehensive constitutional prohibition of slavery and forced labor.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Dokumentationszentrum_NS-Zwangsarbeit_-_Baracken.jpg/1280px-Dokumentationszentrum_NS-Zwangsarbeit_-_Baracken.jpg" alt="Barracks of a former forced-labor camp in Berlin-Schöneweide, now the Nazi Forced Labour Documentation Centre." loading="lazy" />
+<figcaption>Barracks of a former forced-labor camp in Berlin-Schöneweide, now the Nazi Forced Labour Documentation Centre.<span class="credit">Tim Rademacher, <a href="https://commons.wikimedia.org/wiki/File:Dokumentationszentrum_NS-Zwangsarbeit_-_Baracken.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### Criminal Provisions (StGB Sections 232-233a)
 
 The criminal provisions on human trafficking were comprehensively reformed by the Act to Improve the Fight against Human Trafficking (Gesetz zur Verbesserung der Bekämpfung des Menschenhandels), effective July 15, 2016, implementing EU Directive 2011/36/EU.
@@ -128,6 +144,11 @@ Germany's engagement with forced labor is profoundly shaped by the Nazi regime's
 ### Article 4 ECHR
 
 Article 4 of the European Convention on Human Rights prohibits slavery, servitude, and forced or compulsory labor. It is one of the non-derogable rights under Article 15(2), meaning it cannot be suspended even in time of war or other public emergency.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg. Siliadin v. France (2005) and Rantsev v. Cyprus and Russia (2010) gave Article 4 its modern reach over servitude and trafficking." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg. Siliadin v. France (2005) and Rantsev v. Cyprus and Russia (2010) gave Article 4 its modern reach over servitude and trafficking.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Siliadin v. France (Application No. 73316/01, July 26, 2005):** A Togolese national, brought to France as a minor, was forced to work as an unpaid domestic servant for years. The Court found a violation of Article 4, holding that France's criminal legislation did not afford the applicant practical and effective protection against servitude. This was the first case in which the Court found a violation of Article 4.
 

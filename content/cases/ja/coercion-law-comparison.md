@@ -4,7 +4,8 @@ name: "強要罪：法域横断的法分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["刑法", "人身の自由", "人権法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg"
+imageCredit: "Eisensafran, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Coercion"
 lastUpdated: "2026-03-11"
@@ -49,6 +50,11 @@ lastUpdated: "2026-03-11"
 
 大法院は強要の文脈における「暴行」（폭력）を広く解釈してきた。大法院判決2006Do734において、裁判所は「暴行」は被害者の身体に向けられる必要はなく、被害者の自由意思または行動の自由を制限し得るいかなる有形力の行使も含むと判示した。これには、人の通路を塞ぐこと、所持品を奪うこと、または自由な移動を妨げる物理的状況を作出することが含まれる。裁判所はまた、強要の文脈における「脅迫」（협박）は独立した脅迫罪の脅迫よりも広く、被害者の自由意思を覆すに足る恐怖を引き起こし得るいかなる意思伝達も包含すると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの韓国大法院庁舎" loading="lazy" />
+<figcaption>韓国大法院は2006Do734判決などで、強要罪における「暴行」の概念を広く解釈してきた。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 職場における強要
 
 韓国は職場における強要に対しますます取り組んできた。改正された勤労基準法（근로기준법）および重大災害処罰等に関する法律（중대재해 처벌 등에 관한 법률）は、強要的労働慣行に対する使用者責任を定めている。国民権益委員会（국민권익위원회）は、特に企業権力を利用して従業員や取引先を強要した財閥一族に関する注目度の高い事件を受け、権限ある地位にある者による強要的行為に対処するガイドラインを策定した。
@@ -87,6 +93,11 @@ lastUpdated: "2026-03-11"
 
 刑事強要と保護された説得との区別は重要な修正第1条訴訟を生み出してきた。NAACP v. Claiborne Hardware Co., 458 U.S. 886 (1982)において、連邦最高裁は、言論および平和的ピケッティングを含む政治的動機によるボイコットは、強要的と受け取られ得る強い言葉を伴う場合であっても憲法上保護されると判示した。ただし裁判所は、保護された擁護活動と「真の脅迫」または実際の脅迫とを区別した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>合衆国最高裁はNAACP v. Claiborne Hardware Co.判決（1982年）で、政治的ボイコットや平和的ピケは刑事上の強要ではなく保護される言論であると判断した。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -107,6 +118,11 @@ lastUpdated: "2026-03-11"
 
 第240条における「暴力」（Gewalt）の定義はドイツ刑法において最も争われた問題の一つであった。連邦憲法裁判所（Bundesverfassungsgericht）は、画期的な第二座り込み判決（BVerfGE 92, 1, 1995年）においてこの問題を取り扱い、純粋に心理的な強制をも含む「暴力」の広義の解釈は基本法第103条第2項に基づく法的明確性の原則（Bestimmtheitsgrundsatz）に違反すると判示した。裁判所は、受動的な座り込みの封鎖は、封鎖された者に対する心理的圧力を生み出すという理由のみでは第240条の意味における「暴力」を構成しないと判断した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Blockade_leipzig_2004_10_03.jpg" alt="2004年、ライプツィヒで道路を封鎖する群衆" loading="lazy" />
+<figcaption>2004年のライプツィヒでの道路座り込み封鎖。連邦憲法裁判所の第2次座り込み決定（BVerfGE 92, 1, 1995年）以降、こうした受動的封鎖による純粋に心理的な圧力は刑法240条の「暴力」に当たらない。<span class="credit">Herder3, <a href="https://commons.wikimedia.org/wiki/File:Blockade_leipzig_2004_10_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 刑罰構造
 
 | 犯罪類型 | 規定 | 刑罰 |
@@ -125,6 +141,11 @@ lastUpdated: "2026-03-11"
 ### 欧州人権裁判所
 
 ECHRは主として三つの条約条項を通じて強要に取り組んできた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>欧州人権裁判所大法廷はGäfgen v. Germany判決（2010年）で、被疑者を強要するための警察による暴力の脅迫が条約3条に違反すると判断した。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **第3条――拷問および非人道的取扱いの禁止：** 裁判所は、国家当局による強要が非人道的または品位を傷つける取扱いに該当し得ると判示してきた。Gäfgen v. Germany [GC]（事件番号22978/05、2010年）において、大法廷は、誘拐犯の嫌疑者に被害者の所在を明かさせるために用いられた身体的暴力の脅迫が、脅迫が実行されず、子供の生命を救うという緊急の必要性に動機づけられていた場合であっても第3条に違反すると判断した。裁判所は、非人道的取扱いの絶対的禁止は状況や被害者の行為にかかわらず例外を認めないと判示した。
 

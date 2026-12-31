@@ -4,7 +4,8 @@ name: "수리권: 관할권별 비교"
 date: "2025-02-25"
 nationality: "글로벌"
 occupation: ["법적 분석", "형사법", "비교법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/IFixit_Pro_Tech_Toolkit_%2843563950540%29.png/1280px-IFixit_Pro_Tech_Toolkit_%2843563950540%29.png"
+imageCredit: "Gareth Halfacree from Bradford, UK, <a href=\"https://commons.wikimedia.org/wiki/File:IFixit_Pro_Tech_Toolkit_(43563950540).png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_repair"
 lastUpdated: "2026-03-11"
@@ -62,6 +63,11 @@ lastUpdated: "2026-03-11"
 ### 연방 체계
 
 미국은 포괄적인 연방 수리권 법률을 보유하고 있지 않으나, 연방기관과 주 의회가 경쟁법, 보증 규제, 전용 수리 입법을 통해 수리 제한 문제를 점점 더 다루고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/DEF_CON_30_Right_to_Repair_-_Louis_Rossmann_and_Joe_Grand_24-2.png/1280px-DEF_CON_30_Right_to_Repair_-_Louis_Rossmann_and_Joe_Grand_24-2.png" alt="DEF CON 30에서 발언하는 수리권 운동가 루이스 로스먼과 조 그랜드." loading="lazy" />
+<figcaption>DEF CON 30에서 발언하는 수리권 운동가 루이스 로스먼과 조 그랜드.<span class="credit">DEFCONConference, <a href="https://commons.wikimedia.org/wiki/File:DEF_CON_30_Right_to_Repair_-_Louis_Rossmann_and_Joe_Grand_24-2.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 | 연방 기관/법률 | 수리와의 관련성 |
 |---------------|----------------|
@@ -163,6 +169,11 @@ ECHR은 수리권을 직접적으로 다루지 않는다. 그러나 여러 협�
 - **제1의정서 제1조(재산권 보호):** 재산의 평화적 향유권에는 소유물을 사용, 유지, 수리할 능력이 포함된다. 제품을 사용할 수 없거나 수리할 수 없게 만드는 제조업체의 제한은 극단적인 상황에서 재산권 우려를 제기할 수 있다.
 - **제8조(사생활 및 가정생활 존중권):** 소비자가 기기를 제조업체 통제 수리 프로세스에 제출하도록 요구하는 소프트웨어 제한은 개인정보를 노출시킬 가능성이 있어 프라이버시 우려를 제기할 수 있다.
 - **제10조(표현의 자유):** 독립 수리 커뮤니티에 의한 수리 매뉴얼, 교육 콘텐츠, 진단 정보의 배포는 보호되는 표현이다. 이러한 정보를 억압하기 위한 제조업체의 저작권 또는 영업비밀법 사용은 표현의 자유 우려를 제기한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/77/EU_smartphone_label.png" alt="수리 용이성 점수를 포함한 EU 스마트폰 에너지 라벨." loading="lazy" />
+<figcaption>수리 용이성 점수를 포함한 EU 스마트폰 에너지 라벨.<span class="credit">European Union, <a href="https://commons.wikimedia.org/wiki/File:EU_smartphone_label.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 주요 판례
 

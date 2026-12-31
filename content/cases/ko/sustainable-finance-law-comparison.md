@@ -4,7 +4,8 @@ name: "지속가능금융 규제: 국가 간 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "금융 규제"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Nordsee_One_Offshore_Windpark.jpg/1280px-Nordsee_One_Offshore_Windpark.jpg"
+imageCredit: "Capmat007, <a href=\"https://commons.wikimedia.org/wiki/File:Nordsee_One_Offshore_Windpark.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sustainable_finance"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 한국의 지속가능금융 체계는 규제 가이드라인, K-Taxonomy, 그리고 지속가능성 요소의 금융 감독 통합의 조합을 기반으로 구축되어 있다. 이 접근 방식은 2050년 탄소중립에 대한 정부의 의지와 이 목표 달성을 위해 금융 시스템 전환이 필수적이라는 인식을 반영한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="상장사의 지속가능성 공시를 관리하는 서울의 한국거래소." loading="lazy" />
+<figcaption>상장사의 지속가능성 공시를 관리하는 서울의 한국거래소.<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 한국형 녹색분류체계(K-Taxonomy)
 
@@ -75,6 +81,11 @@ K-Taxonomy는 69개 녹색 활동을 포함하며, 배출을 실질적으로 감
 
 미국에는 포괄적인 연방 지속가능금융 법률이 없다. 규제 활동은 복수의 기관에 걸쳐 분산되어 있으며, 이 분야는 정치적으로 양극화되어, 바이든 행정부 하에서 채택된 지속가능금융 조항이 철회 압력에 직면하고 있고 주 차원의 반ESG 법률이 특정 관할권에서 독특하게 적대적인 규제 환경을 조성하고 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="워싱턴 D.C.의 SEC 본부. SEC는 2024년 기후 관련 공시 규칙을 채택했다." loading="lazy" />
+<figcaption>워싱턴 D.C.의 SEC 본부. SEC는 2024년 기후 관련 공시 규칙을 채택했다.<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### SEC ESG 펀드 감독
 
 SEC는 기존 규제 권한을 통해 ESG 투자 상품에 대응해 왔다:
@@ -114,6 +125,11 @@ SEC는 기존 규제 권한을 통해 ESG 투자 상품에 대응해 왔다:
 ### 법적 체계
 
 독일은 유로존 최대 경제국이자 선도적인 녹색채권 시장으로서, EU 지속가능금융 규정 전체를 이행하면서 국가 차원의 감독 지침과 시장 인프라를 추가하고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg" alt="독일 금융기관의 지속가능성 위험관리와 ESG 공시를 감독하는 연방금융감독청(BaFin)." loading="lazy" />
+<figcaption>독일 금융기관의 지속가능성 위험관리와 ESG 공시를 감독하는 연방금융감독청(BaFin).<span class="credit">Thomas Wolf (Der Wolf im Wald), <a href="https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### BaFin 지속가능금융 지침
 
@@ -164,6 +180,11 @@ EU 지속가능금융 규제의 초석인 Taxonomy는 6개 환경 목표를 기�
 6. 생물다양성 및 생태계 보호와 복원
 
 경제활동이 환경적으로 지속가능한 것으로 인정받으려면: (a) 하나 이상의 목표에 실질적으로 기여하고; (b) 다른 목표에 중대한 해를 끼치지 않으며; (c) 최소한의 사회적 안전장치를 준수하고; (d) 위임법에서 정한 기술적 심사 기준을 충족해야 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="EU 택소노미와 지속가능금융공시규정(SFDR)을 설계한 유럽연합 집행위원회의 베를레몽 빌딩." loading="lazy" />
+<figcaption>EU 택소노미와 지속가능금융공시규정(SFDR)을 설계한 유럽연합 집행위원회의 베를레몽 빌딩.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **논란:** 원자력 에너지와 천연가스를 특정 조건 하에서 전환 활동으로 포함시킨 보완적 위임법(2022/1214)은 상당한 논란을 야기하였으며, 오스트리아와 룩셈부르크가 EU 일반법원에서 포함에 이의를 제기하였으나(Case T-628/22) 2024년 기각되었다.
 

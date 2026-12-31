@@ -4,7 +4,8 @@ name: "CCTV-Regulierung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Datenschutzrecht", "Öffentliche Sicherheit", "Technologierecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/CCTV_dome_camera_subway_Rotterdam.jpg/1280px-CCTV_dome_camera_subway_Rotterdam.jpg"
+imageCredit: "Sanderflight, <a href=\"https://commons.wikimedia.org/wiki/File:CCTV_dome_camera_subway_Rotterdam.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Closed-circuit_television"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ Südkorea hat eine der höchsten CCTV-Dichten weltweit. Laut dem PIPC-Bericht 20
 ### Verfassungsgerichtshof
 
 **Verfassungsgerichtshof-Entscheidung 2017Hun-Ma1356 (2020):** Das Gericht befasste sich mit einer Anfechtung der polizeilichen CCTV-Überwachung in öffentlichen Protestbereichen und stellte fest, dass die CCTV-Überwachung öffentlicher Versammlungen das Versammlungsrecht (Artikel 21) oder die Privatsphäre (Artikel 17) zwar nicht per se verletzt, dass jedoch eine systematische Überwachung, die speziell auf Protestteilnehmer ohne begründeten Verdacht abzielt, eine abschreckende Wirkung auf verfassungsmäßige Rechte haben kann und eine Verhältnismäßigkeitsprüfung erfordert.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="Gebäude des Verfassungsgerichts der Republik Korea in Seoul" loading="lazy" />
+<figcaption>In der Entscheidung 2017Hun-Ma1356 (2020) warnte das Verfassungsgericht, dass eine systematische Videoüberwachung von Demonstrierenden die Versammlungsfreiheit einschüchtern kann.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Vereinigte Staaten
 
@@ -115,6 +121,11 @@ Die BfDI und die Landesdatenschutzbeauftragten setzen die CCTV-Vorschriften akti
 
 Deutsche Polizeikräfte betreiben CCTV-Systeme nach Landespolizeigesetzen. Die umstrittenste Anwendung ist die automatisierte Gesichtserkennung:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg/1280px-Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg" alt="Bahnhof Berlin Südkreuz während des Gesichtserkennungstests" loading="lazy" />
+<figcaption>Der Pilotversuch der Bundespolizei zur automatisierten Gesichtserkennung am Bahnhof Berlin Südkreuz (2017-2018) befeuerte die Debatte über eine spezifische Rechtsgrundlage.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BVerfG (anhängig, 2025):** Das Bundesverfassungsgericht wird voraussichtlich über die Verfassungsmäßigkeit der Echtzeit-Gesichtserkennung in öffentlichen Räumen entscheiden, nach Anfechtungen von Pilotprogrammen in mehreren deutschen Städten. Das Hamburger Verwaltungsgericht entschied 2019, dass die polizeiliche Nutzung der Gesichtserkennung bei öffentlichen Veranstaltungen eine spezifische Rechtsgrundlage über allgemeine Polizeibefugnisse hinaus erfordert.
 
 ## EGMR / EU
@@ -132,6 +143,11 @@ Die DSGVO gilt für Videoüberwachung, die eine Verarbeitung personenbezogener D
 
 Das KI-Gesetz, angenommen am 13. Juni 2024, führt erhebliche Beschränkungen für die biometrische Identifizierung in öffentlichen Räumen ein:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Plenarsaal des Europäischen Parlaments in Straßburg" loading="lazy" />
+<figcaption>Die 2024 verabschiedete KI-Verordnung schränkt die biometrische Echtzeit-Fernidentifizierung in öffentlich zugänglichen Räumen stark ein.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Artikel 5(1)(d-h) (Verbotene KI-Praktiken):** Das Gesetz verbietet die Nutzung von Echtzeit-Fernsystemen zur biometrischen Identifizierung in öffentlich zugänglichen Räumen für Strafverfolgungszwecke, außer in eng definierten Umständen: Suche nach bestimmten Opfern von Verbrechen (einschließlich vermisster Kinder); Verhinderung einer spezifischen, substanziellen und unmittelbar bevorstehenden Bedrohung für Leben oder körperliche Sicherheit oder eines echten, gegenwärtigen oder vorhersehbaren Terroranschlags; und Identifizierung von Verdächtigen bei spezifischen schweren Straftaten. Selbst zulässige Nutzungen erfordern eine vorherige Genehmigung durch eine Justizbehörde oder unabhängige Verwaltungsbehörde.
 
 **Artikel 5(2):** Die nachträgliche (retrospektive) biometrische Identifizierung für Strafverfolgungszwecke wird als Hochrisiko-KI-System klassifiziert, das die Einhaltung umfangreicher Anforderungen unter Titel III des KI-Gesetzes erfordert.
@@ -139,6 +155,11 @@ Das KI-Gesetz, angenommen am 13. Juni 2024, führt erhebliche Beschränkungen f�
 ### Rechtsprechung des EGMR zu Artikel 8
 
 **Peck v. United Kingdom (Beschwerde Nr. 44647/98, 28. Januar 2003):** Das Gericht stellte einen Verstoß gegen Artikel 8 fest, als ein Gemeinderat CCTV-Aufnahmen vom Selbstmordversuch des Beschwerdeführers auf einer öffentlichen Straße an die Medien weitergab. Das Gericht entschied, dass das Filmen an einem öffentlichen Ort an sich keinen Eingriff in Artikel 8 darstellt, dass aber die Offenlegung und Veröffentlichung der Aufnahmen einen solchen Eingriff darstellte und nicht "in einer demokratischen Gesellschaft notwendig" war.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Im Fall Peck gegen Vereinigtes Königreich (2003) sah der Straßburger Gerichtshof in der Weitergabe von Überwachungsaufnahmen an die Medien eine Verletzung von Artikel 8.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Antović und Mirković v. Montenegro (Beschwerde Nr. 70838/13, 28. November 2017):** Das Gericht stellte einen Verstoß gegen Artikel 8 fest, als eine Universität CCTV in Hörsälen installierte, um den Unterricht der Professoren zu überwachen. Das Gericht entschied, dass die Überwachung einen Eingriff in das Privatleben der Beschwerdeführer darstellte, da das Konzept des "Privatlebens" sich auf berufliche Tätigkeiten und Interaktionen mit anderen in einem öffentlichen Kontext erstreckt.
 

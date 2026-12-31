@@ -4,7 +4,8 @@ name: "Indigenous Rights: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Indigenous Peoples"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Acampamento_Terra_Livre_2019.jpg/1280px-Acampamento_Terra_Livre_2019.jpg"
+imageCredit: "Mídia Índia, <a href=\"https://commons.wikimedia.org/wiki/File:Acampamento_Terra_Livre_2019.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Indigenous_rights"
 lastUpdated: "2026-03-17"
@@ -40,6 +41,11 @@ The Regional Ethnic Autonomy Law (REAL, 1984, amended 2001) operationalizes this
 ### Autonomy in Practice
 
 The five autonomous regions -- Tibet (Xizang), Xinjiang Uyghur, Inner Mongolia (Nei Mongol), Guangxi Zhuang, and Ningxia Hui -- nominally exercise substantial self-governance powers. In practice, the CPC maintains control through several mechanisms: the Party secretary (invariably Han in Tibet and Xinjiang) holds greater authority than the government chairman; the "patriotic education" campaigns in Tibet require monks and nuns to denounce the Dalai Lama; and the "Strike Hard" (yanli daji) campaigns in Xinjiang target Uyghur cultural and religious practice.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Potala_Palace_in_Lhasa%2C_Tibet.jpg/1280px-Potala_Palace_in_Lhasa%2C_Tibet.jpg" alt="Potala Palace in Lhasa" loading="lazy" />
+<figcaption>The Potala Palace in Lhasa, capital of the Tibet Autonomous Region, one of China's five provincial-level ethnic autonomous regions.<span class="credit">Jan Kranendonk, <a href="https://commons.wikimedia.org/wiki/File:Potala_Palace_in_Lhasa,_Tibet.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 The 2010 and 2020 work conferences on Tibet and Xinjiang formalized policies of accelerated economic development combined with intensified political control. In Inner Mongolia, the 2020 policy requiring Mandarin-medium instruction in schools previously teaching in Mongolian provoked rare public protests and highlighted the tension between cultural autonomy and national language policy.
 
@@ -103,6 +109,11 @@ The African Commission's Working Group of Experts on Indigenous Populations/Comm
 
 Articles 231 and 232 of the Brazilian Constitution of 1988 provide the strongest textual protection for indigenous land rights in any Global South constitution. Article 231 recognizes indigenous peoples' "original rights over the lands they traditionally occupy, it being incumbent upon the Union to demarcate them, protect and ensure respect for all of their property." Article 231, para. 1 defines traditionally occupied lands as "those on which they live on a permanent basis, those used for their productive activities, those indispensable for the preservation of the environmental resources necessary for their well-being and for their physical and cultural reproduction, according to their uses, customs and traditions." Article 231, para. 2 provides that these lands "are intended for their permanent possession and they shall have the exclusive usufruct of the riches of the soil, the rivers and the lakes existing therein." Article 232 grants indigenous communities standing to sue in defense of their rights.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Supremo_Tribunal_Federal_%281%29.jpg/1280px-Supremo_Tribunal_Federal_%281%29.jpg" alt="Supremo Tribunal Federal in Brasília" loading="lazy" />
+<figcaption>Brazil's Supremo Tribunal Federal, which rejected the marco temporal thesis for indigenous land claims in 2023.<span class="credit">Jorge Luiz Castro, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_(1).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 The Fundacao Nacional dos Povos Indigenas (FUNAI, formerly FUNAI - Fundacao Nacional do Indio) is responsible for demarcation of indigenous territories. As of 2024, 736 indigenous territories had been demarcated or were in process, covering approximately 13.8% of Brazil's territory (117 million hectares), predominantly in the Amazon.
 
 The marco temporal (temporal framework) thesis -- the argument that indigenous peoples can only claim rights to lands they physically occupied or were actively contesting on October 5, 1988 (the date the Constitution was promulgated) -- was advanced by agribusiness interests and endorsed by the AGU (Advocacia-Geral da Uniao) under the Temer administration in Parecer 001/2017. The STF's decision in RE 1.017.365 (the Xokleng/Terra Indigena Ibirama-Laklano case, September 2023) rejected the marco temporal thesis by a 9-2 vote, holding that the Constitution's recognition of "original rights" (direitos originarios) was not subject to a temporal cutoff. However, Congress subsequently enacted Law No. 14,701/2023 reinstating elements of the temporal framework, which President Lula partially vetoed; the constitutionality of the remaining provisions was immediately challenged before the STF.
@@ -124,6 +135,11 @@ Oaxaca's Indigenous Rights Law (Ley de Derechos de los Pueblos y Comunidades Ind
 ### Indonesian Adat Rights
 
 Indonesia's recognition of adat (customary law) communities operates through Constitutional Article 18B(2): "The State recognizes and respects traditional communities along with their traditional customary rights as long as these remain in existence and are in accordance with the societal development and the principles of the Unitary State of the Republic of Indonesia, and are regulated by law."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Tana_Toraja%2C_Kete_Kesu%2C_tongkonan_%286823113962%29.jpg/1280px-Tana_Toraja%2C_Kete_Kesu%2C_tongkonan_%286823113962%29.jpg" alt="Tongkonan houses at Kete Kesu, Tana Toraja" loading="lazy" />
+<figcaption>Traditional tongkonan houses in Tana Toraja, Sulawesi, home of one of Indonesia's customary-law (adat) communities.<span class="credit">Arian Zwegers, <a href="https://commons.wikimedia.org/wiki/File:Tana_Toraja,_Kete_Kesu,_tongkonan_(6823113962).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 The landmark Constitutional Court Decision No. 35/PUU-X/2012 (MK 35) overturned the classification of adat forests (hutan adat) as state forests under the Forestry Law (Law No. 41 of 1999). The Court held that "adat forests are not state forests" and that customary forests belong to adat communities, not the state. This decision potentially affects millions of hectares but implementation has been slow; by early 2026, only approximately 130,000 hectares of adat forest had been formally recognized through the Ministry of Environment and Forestry's social forestry program.
 

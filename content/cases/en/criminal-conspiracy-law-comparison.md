@@ -4,7 +4,8 @@ name: "Criminal Conspiracy: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Organized Crime", "Inchoate Offenses"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Photo by Mr. Kjetil Ree., <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Conspiracy_(criminal)"
 lastUpdated: "2026-03-11"
@@ -46,6 +47,11 @@ South Korea's approach to conspiracy differs fundamentally from the Anglo-Americ
 ### Doctrine of Functional Control (기능적 행위지배)
 
 The Supreme Court of Korea has developed the doctrine of "functional control over the act" (기능적 행위지배론) to determine when a person who did not personally execute all elements of an offense may be held liable as a co-principal under Article 30.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea building in Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seoul developed the doctrine of functional control to decide when a participant is liable as a co-principal under Article 30 of the Criminal Act.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Supreme Court Decision 2004도3212 (2004):** The Court held that co-principal liability requires: (1) a joint intention (공동의 의사) to commit the crime; (2) functional division of roles based on a common plan; and (3) each participant's contribution of an essential role in the execution of the crime.
 
@@ -126,6 +132,11 @@ German law criminalizes conspiracy (Verabredung, literally "arrangement" or "agr
 
 The Federal Constitutional Court (Bundesverfassungsgericht) has imposed important limits on criminal organization liability:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe" loading="lazy" />
+<figcaption>The Bundesverfassungsgericht in Karlsruhe has required Section 129 StGB to be read narrowly in light of freedom of association under Article 9 of the Basic Law.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BVerfG Decision of July 25, 1961 (2 BvR 585/59):** The Court held that the criminalization of organizational membership must be compatible with Article 9 of the Basic Law (freedom of association). Mere passive membership in an organization is insufficient for criminal liability; the prosecution must prove active participation or concrete support.
 
 **BVerfG Decision of November 12, 2003 (1 BvR 1316/99):** The Court emphasized that the scope of Section 129 must be interpreted narrowly to prevent conflict with freedom of association and freedom of expression (Article 5 GG).
@@ -142,6 +153,11 @@ In 2017, Germany reformed Section 129 StGB to implement EU Framework Decision 20
 ### European Court of Human Rights
 
 The ECHR has addressed conspiracy and organizational liability primarily through three Convention articles:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>In Doorson v. Netherlands (1996) the Strasbourg Court set the conditions for using anonymous witnesses in organized crime trials under Article 6.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Article 6 -- Right to a Fair Trial:** The Court has scrutinized conspiracy prosecutions for compliance with fair trial guarantees, particularly regarding the admission of co-conspirator statements and the rights of defendants tried jointly.
 

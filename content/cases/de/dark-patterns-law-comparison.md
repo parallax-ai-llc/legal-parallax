@@ -4,7 +4,8 @@ name: "Regulierung von Dark Patterns: Rechtsvergleichende Analyse"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Verbraucherschutz"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Federal_Trade_Commission_Building.jpg/1280px-Federal_Trade_Commission_Building.jpg"
+imageCredit: "Carol M. Highsmith, <a href=\"https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dark_pattern"
 lastUpdated: "2026-03-16"
@@ -52,6 +53,11 @@ Ein charakteristisches Merkmal des südkoreanischen Rahmens ist die Betonung der
 - **KCC v. Naver (2024):** Die KCC verhängte korrigierende Anordnungen gegen Naver wegen manipulativer Cookie-Einwilligungsbanner auf seinem Suchportal, die asymmetrisches Buttondesign (heller grüner "Alle akzeptieren"-Button gegenüber kleinem grauem "Einstellungen verwalten"-Textlink) und vorausgewählte nicht-essenzielle Cookies verwendeten und damit gegen die PIPA-Einwilligungsanforderungen verstießen.
 
 - **PIPC-Verwaltungsmaßnahme gegen Kakao (2023):** Die PIPC verhängte gegen Kakao eine Geldbuße in Höhe von KRW 150 Mio. wegen der Bündelung der Einwilligung für gezielte Werbung mit der Einwilligung für die zentrale Messaging-Funktionalität, was ein "Forced Action"-Dark Pattern nach PIPA Artikel 15 darstellt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="Die koreanische Wettbewerbsbehörde (KFTC), die irreführende Abo- und Kündigungsgestaltungen sanktioniert hat" loading="lazy" />
+<figcaption>Die koreanische Wettbewerbsbehörde (KFTC), die irreführende Abo- und Kündigungsgestaltungen sanktioniert hat<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Vereinigte Staaten
 
@@ -119,6 +125,11 @@ Der deutsche Ansatz ist auch bemerkenswert für die Integration der Datenschutzd
 
 - **LDI NRW v. Verschiedene E-Commerce-Betreiber (2024):** Die Landesbeauftragte für Datenschutz und Informationsfreiheit Nordrhein-Westfalen erließ Verwaltungsanordnungen gegen 15 große in Deutschland tätige E-Commerce-Plattformen wegen täuschender Cookie-Einwilligungsschnittstellen, die Dark Patterns einschließlich asymmetrischen Designs, emotionaler die Akzeptanz begünstigender Sprache und vorsätzlich verwirrender Toggle-Zustände verwendeten.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/141019_Kammergericht_Berlin.jpg/1280px-141019_Kammergericht_Berlin.jpg" alt="Das Kammergericht in Berlin, das über Googles Einwilligungsgestaltung in einem Verfahren des Verbraucherzentrale Bundesverbands (vzbv) entschied" loading="lazy" />
+<figcaption>Das Kammergericht in Berlin, das über Googles Einwilligungsgestaltung in einem Verfahren des Verbraucherzentrale Bundesverbands (vzbv) entschied<span class="credit">Ansgar Koreng, <a href="https://commons.wikimedia.org/wiki/File:141019_Kammergericht_Berlin.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ## EMRK / EU-Rahmen
 
 ### Konventionsartikel
@@ -142,6 +153,11 @@ Die EU hat den weltweit umfassendsten regulatorischen Rahmen für Dark Patterns 
 - **Verbraucherrechterichtlinie (2011/83/EU, geändert durch Omnibus-Richtlinie 2019/2161):** Artikel 6a verbietet "Dual Quality"-Täuschung und versteckte Gebühren. Artikel 22 verlangt eine ausdrückliche Einwilligung (kein Standard-Opt-in) für jede zusätzliche Zahlung über die Hauptvertragspflicht hinaus. Die Änderung durch Richtlinie (EU) 2019/2161 (die "Omnibus-Richtlinie") verschärfte die Strafen für grenzüberschreitende Verstöße auf mindestens 4 % des Jahresumsatzes.
 
 - **Richtlinie über unlautere Geschäftspraktiken (2005/29/EG, UCPD):** Anhang I enthält eine "Schwarze Liste" von 31 geschäftlichen Praktiken, die unter allen Umständen als unlauter gelten, von denen mehrere direkt Dark Patterns adressieren: Nr. 7 (falsche zeitlich begrenzte Angebote), Nr. 20 (Bezeichnung eines Produkts als "kostenlos", wenn es dies nicht ist), Nr. 26 (anhaltende und unerwünschte Aufforderungen). Der Leitfaden der Europäischen Kommission von 2021 zur Auslegung der UCPD adressiert speziell digitale Dark Patterns.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Das Europäische Parlament in Straßburg, das den Digital Services Act mit seinem Verbot von Dark Patterns verabschiedete" loading="lazy" />
+<figcaption>Das Europäische Parlament in Straßburg, das den Digital Services Act mit seinem Verbot von Dark Patterns verabschiedete<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Wesentliche Rechtsprechung
 

@@ -4,7 +4,8 @@ name: "Pretrial Detention: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Procedure", "Constitutional Law", "Human Rights Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/RSM_%E2%80%94_Citt%C3%A0_di_San_Marino_%E2%80%94_Salita_Alla_Rocca%2C_61_%28prison_cell%29_%E2%80%94_2024-05-07_Mattes.jpg/1280px-RSM_%E2%80%94_Citt%C3%A0_di_San_Marino_%E2%80%94_Salita_Alla_Rocca%2C_61_%28prison_cell%29_%E2%80%94_2024-05-07_Mattes.jpg"
+imageCredit: "Mateus2019, <a href=\"https://commons.wikimedia.org/wiki/File:RSM_%E2%80%94_Citt%C3%A0_di_San_Marino_%E2%80%94_Salita_Alla_Rocca,_61_(prison_cell)_%E2%80%94_2024-05-07_Mattes.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Preventive_detention"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ South Korea's bail system operates through two mechanisms: bail with deposit (ë³
 
 The Constitutional Court has addressed pretrial detention on several occasions. In Decision 2015HeonBa77 (2016), the Court upheld the constitutionality of the maximum detention period during trial proceedings but emphasized that courts must exercise particular care in extending detention and that prolonged pretrial detention raises serious concerns under Articles 12 and 27 of the Constitution.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="The Constitutional Court of Korea in Jae-dong, Seoul." loading="lazy" />
+<figcaption>The Constitutional Court of Korea in Jae-dong, Seoul.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Legal Framework
@@ -77,6 +83,11 @@ The American cash bail system has faced intensifying criticism for effectively c
 ### Scale of Pretrial Detention
 
 Approximately 470,000 individuals are held in local jails pretrial on any given day in the United States, constituting roughly 74% of the total local jail population. This figure has increased substantially since the 1990s despite declining crime rates, driven largely by the expansion of pretrial detention practices and the inability of many defendants to post bail.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Rikers_Island.jpg/1280px-Rikers_Island.jpg" alt="Rikers Island, New York City's main jail complex, which mostly holds people awaiting trial." loading="lazy" />
+<figcaption>Rikers Island, New York City's main jail complex, which mostly holds people awaiting trial.<span class="credit">Sfoskett, <a href="https://commons.wikimedia.org/wiki/File:Rikers_Island.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## Germany
 
@@ -106,6 +117,11 @@ The accused must be brought before a judge (Haftrichter) without delay following
 
 Germany's pretrial detention rate is among the lowest in Europe, with approximately 20% of the prison population held pretrial, corresponding to roughly 13,000 individuals nationwide in 2024. The Federal Constitutional Court (Bundesverfassungsgericht) regularly reviews pretrial detention decisions, and has overturned detention orders in numerous cases for insufficient reasoning or disproportionate duration.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="The Federal Constitutional Court of Germany (Bundesverfassungsgericht) in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Constitutional Court of Germany (Bundesverfassungsgericht) in Karlsruhe.<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### European Convention on Human Rights -- Article 5
@@ -115,6 +131,11 @@ Article 5 of the ECHR provides the most developed supranational framework for th
 ### Landmark ECHR Jurisprudence
 
 **Wemhoff v. Germany, Application No. 2122/64, Judgment of June 27, 1968:** The Court's first major pretrial detention case established that the reasonable time guarantee in Article 5(3) runs from the date of arrest to the date of judgment at first instance (not the final judgment on appeal). The Court examined the complexity of the case, the accused's conduct, and the conduct of the authorities in assessing reasonableness.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Letellier v. France, Application No. 12369/86, Judgment of June 26, 1991:** The Court established that the persistence of reasonable suspicion is a necessary but not sufficient condition for continued detention. National authorities must give relevant and sufficient reasons for continued detention, examining each case individually, and must consider whether alternative less restrictive measures could adequately address the grounds for detention.
 

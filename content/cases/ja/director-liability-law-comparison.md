@@ -4,7 +4,8 @@ name: "取締役の責任：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["会社法", "受託者義務", "コーポレートガバナンス"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/DelCourtChancery2022.jpg/1280px-DelCourtChancery2022.jpg"
+imageCredit: "Nolabob, <a href=\"https://commons.wikimedia.org/wiki/File:DelCourtChancery2022.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Directors%27_duties"
 lastUpdated: "2026-03-11"
@@ -46,6 +47,11 @@ lastUpdated: "2026-03-11"
 ### 会社に対する責任（第399条）
 
 第399条は、法令もしくは定款または株主総会の決議に違反した取締役が、これによって生じた損害について会社に対して連帯して賠償する責任を負うと規定する。この規定は第403条に基づく株主代表訴訟の根拠となる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル・瑞草区にある韓国大法院" loading="lazy" />
+<figcaption>ソウル・瑞草区にある韓国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 第三者に対する責任（第401条）
 
@@ -97,6 +103,11 @@ McDonald's Corp. Stockholder Derivative Litigation (Del. Ch. 2023)において�
 
 第93条第2項第2文：**立証責任の転換：** 「勤勉かつ誠実な経営者の注意を適用したかどうかが争われる場合、取締役が立証責任を負う」（Ist streitig, ob sie die Sorgfalt eines ordentlichen und gewissenhaften Geschäftsleiters angewandt haben, so trifft sie die Beweislast）。この転換はドイツの取締役責任の最も厳格な特徴の一つである。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg/1280px-Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg" alt="ARAG/Garmenbeck判決（1997年）でドイツの経営判断原則の枠組みを作った連邦通常裁判所" loading="lazy" />
+<figcaption>ARAG/Garmenbeck判決（1997年）でドイツの経営判断原則の枠組みを作った連邦通常裁判所<span class="credit">Kucharek, <a href="https://commons.wikimedia.org/wiki/File:Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 経営判断の原則（第93条第1項第2文）
 
 2005年のUMAG改革により法典化された：「取締役が経営判断を行うにあたり、適切な情報に基づいて会社の利益のために行動していると合理的に想定し得た場合、義務違反は存在しない。」この規定は米国の経営判断の原則に着想を得て、誠実な経営判断に対するセーフハーバーを提供するが、法令遵守に関する立証責任を転換するものではない。
@@ -120,6 +131,11 @@ GmbHの業務執行取締役およびAGのVorstand構成員は、支払不能（
 Directive 2024/1760はサステナビリティに関連する取締役の義務を導入する。
 
 **第26条：** 適用対象企業の取締役は、サステナビリティデューデリジェンスを企業戦略に統合しなければならない。指令は独立した取締役責任制度を創設するものではないが、加盟国に対し取締役の既存の注意義務がサステナビリティへの配慮を包含することを確保するよう要求する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Hemicycle_of_the_European_Parliament%2C_Strasbourg_2023_003.jpg/1280px-Hemicycle_of_the_European_Parliament%2C_Strasbourg_2023_003.jpg" alt="2024年に企業持続可能性デューデリジェンス指令（CSDDD）を採択した欧州議会" loading="lazy" />
+<figcaption>2024年に企業持続可能性デューデリジェンス指令（CSDDD）を採択した欧州議会<span class="credit">Sebastian Wallroth, <a href="https://commons.wikimedia.org/wiki/File:Hemicycle_of_the_European_Parliament,_Strasbourg_2023_003.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 再建指令（2019/1023）
 

@@ -4,7 +4,8 @@ name: "묵비권: 관할권별 비교 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사소송법", "헌법", "인권법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Chief_Justice_Earl_Warren_-_Miranda_v._Arizona_%281966%29.jpg"
+imageCredit: "Chief Justice Earl Warren (1891–1974), <a href=\"https://commons.wikimedia.org/wiki/File:Chief_Justice_Earl_Warren_-_Miranda_v._Arizona_(1966).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_silence"
 lastUpdated: "2026-03-11"
@@ -76,6 +77,11 @@ lastUpdated: "2026-03-11"
 3. 변호인의 조력을 받을 권리가 있다.
 4. 변호인을 선임할 여력이 없는 경우, 변호인이 제공될 것이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Ernesto_Miranda_1967.jpg" alt="미란다 대 애리조나 사건의 청구인 에르네스토 미란다." loading="lazy" />
+<figcaption>미란다 대 애리조나 사건의 청구인 에르네스토 미란다.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Ernesto_Miranda_1967.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 주요 연방대법원 판결
 
 | 사건 | 연도 | 판시 |
@@ -123,6 +129,11 @@ lastUpdated: "2026-03-11"
 
 **BGH 5 StR 15/99 (1999):** 연방대법원은 피고인의 묵비권 행사로부터 유죄의 불이익 추론을 도출할 수 없다고 확립하였다. 법원은 묵비권이 단순한 절차적 형식이 아니라, 묵비가 피고인에게 불리하게 작용할 수 있다면 훼손될 근본적 보호라는 점을 강조하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="카를스루에의 독일 연방대법원(Bundesgerichtshof)." loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(Bundesgerichtshof).<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BGH 5 StR 73/06 (2007):** 법원은 재판 전 경찰 신문 맥락에서 묵비권의 범위를 다루었다. 법원은 비밀수사관에 의해 묵비권 고지 없이 신문된 피의자의 경우, 피의자가 신문 당시 공식적으로 구금 상태가 아니었더라도 얻어진 진술은 증거능력이 없다고 판시하였다.
 
 ### StPO 제136a조: 금지된 신문 방법
@@ -152,6 +163,11 @@ lastUpdated: "2026-03-11"
 ### ECHR 제6조
 
 묵비권은 제6조에 명시적으로 언급되어 있지 않으나, 공정한 재판 보장의 묵시적 구성요소로 인정된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소." loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Saunders v. United Kingdom (Application No. 19187/91, 1996):** 법원은 DTI 조사 중 신청인으로부터 강제로 얻어진 진술을 형사절차에서 사용한 것이 제6조를 위반한다고 판시하였다. 법원은 자기부죄 거부권이 "주로 피고인의 묵비 의사를 존중하는 것에 관한 것"이며 무죄추정과 밀접하게 연결되어 있다고 확립하였다.
 

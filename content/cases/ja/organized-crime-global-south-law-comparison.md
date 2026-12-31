@@ -4,7 +4,8 @@ name: "組織犯罪法：グローバルサウス法的比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "組織犯罪"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Kowloon_Walled_City_-_1989_Aerial.jpg/1280px-Kowloon_Walled_City_-_1989_Aerial.jpg"
+imageCredit: "Ian Lambot, <a href=\"https://commons.wikimedia.org/wiki/File:Kowloon_Walled_City_-_1989_Aerial.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Organized_crime"
 lastUpdated: "2026-03-17"
@@ -86,6 +87,11 @@ lastUpdated: "2026-03-17"
 
 ニジェールデルタにおける石油窃盗（違法原油バンカリング）はナイジェリアの最も深刻な組織犯罪の課題のひとつであり、1日あたり10万から40万バレルが盗取されていると推定されている（Stakeholder Democracy NetworkおよびNEITIの報告）。地域の若者グループ、地方政治家、軍関係者、国際犯罪ネットワークの複雑なネットワークが関与している。2021年石油産業法は新たな規制枠組みを確立したが、取締りの課題は解決されていない。ナイジェリア海事管理安全庁（NIMASA）およびナイジェリア海軍は、2019年海賊行為およびその他の海上犯罪抑止法に基づき、西・中央アフリカのヤウンデ行動規範を実施して海賊対策作戦を行っている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/02/Gates_of_oil_refinery_in_Port_Harcourt.jpg" alt="ナイジェリアのポートハーコート製油所の正門" loading="lazy" />
+<figcaption>リバーズ州のポートハーコート製油所。原油窃取と違法精製はニジェール・デルタの主要な組織犯罪問題である。<span class="credit">sixoone, <a href="https://commons.wikimedia.org/wiki/File:Gates_of_oil_refinery_in_Port_Harcourt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 南アフリカ
 
 南アフリカの1998年組織犯罪防止法121号（POCA）は、米国のRICO法を部分的にモデルとした包括的枠組みを導入した。第2章は恐喝活動を犯罪としている――「恐喝活動のパターン」（10年以内に35の指定犯罪を含む2件以上の犯罪）から得た財産の受領。第4章は犯罪的ギャング活動を対象とし、「犯罪的ギャング」を「その活動のひとつとして1件以上の犯罪の遂行を行う、3人以上の公式または非公式の継続的な組織、団体、またはグループ」と定義している。第5章および第6章はそれぞれ民事および刑事の資産没収を確立し、NPAの資産没収ユニット（AFU）が蓋然性の優越基準で民事没収手続きを実施している。
@@ -110,6 +116,11 @@ lastUpdated: "2026-03-17"
 
 リオデジャネイロのミリシア（民兵）現象――現職および退職警察官、消防士、軍人で構成され、公共料金サービス、交通、建設の恐喝を通じて地域を支配する武装グループ――は専門的な調査の対象となっている。議会調査委員会（CPI das Milicias、2008年）がミリシアの地域支配を記録し、元リオデジャネイロ市議会議員のMarielle Francoは声高なミリシア批判者であったが2018年3月に暗殺され、元警察官のRonnie Lessaが2024年に有罪判決を受けた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Casa_de_Deten%C3%A7%C3%A3o_de_S%C3%A3o_Paulo_%281975-1978%29.jpg/1280px-Casa_de_Deten%C3%A7%C3%A3o_de_S%C3%A3o_Paulo_%281975-1978%29.jpg" alt="サンパウロ拘置所(カランジル)の中庭と収容棟" loading="lazy" />
+<figcaption>1970年代のサンパウロ拘置所(カランジル)。PCCはカランジル虐殺の翌年、1993年にサンパウロの刑務所内で結成された。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Casa_de_Deten%C3%A7%C3%A3o_de_S%C3%A3o_Paulo_(1975-1978).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### メキシコ：カルテルと国家の対応
 
 メキシコの組織犯罪危機は、複数の麻薬密売組織（DTO）が関与している：シナロア・カルテル（2023年のOvidio Guzman Lopezの逮捕および2024年のIsmael "El Mayo" Zambadaの拘束により分裂）、Cartel Jalisco Nueva Generacion（CJNG、Nemesio Oseguera Cervantes "El Mencho"が率いる）、Los Zetasの残党、ガルフ・カルテル、および地域組織。これらのグループは薬物密売、恐喝（derecho de piso）、誘拐、人身売買、違法採掘、アボカド産業の支配（ミチョアカン州）、石油窃盗（huachicol）に従事している。
@@ -117,6 +128,11 @@ lastUpdated: "2026-03-17"
 連邦組織犯罪対策法（Ley Federal contra la Delincuencia Organizada、1996年）は、組織犯罪を第2条に列挙された犯罪（テロリズム、薬物密売、武器密売、人身売買、誘拐、車両窃盗、マネーロンダリング等）のいずれかを行うために組織するまたは組織される3人以上の合意と定義している。この法律は、潜入捜査官（第11条）、証人保護（第34条）、およびarraigo（起訴前拘禁、2008年改正により憲法第16条に明記され最大80日間、ただし米州人権委員会はこの規定を繰り返し批判している）を含む特別捜査手法を認可している。
 
 ミチョアカン州およびゲレロ州のautodefensa（自衛グループ）現象――カルテルの暴力、特にCaballeros Templarios（テンプル騎士団）に対してコミュニティが武装した――は複雑な法的問題を提起した。持続可能安全地帯開発連邦コミッショナーは2014年にautodefensasを農村防衛隊に組み入れようとしたが、結果はまちまちであった。Jose Manuel Mirelesを含むautodefensa指導者の一部はその後逮捕され、元autodefensa指導者のHipolito Moraなど他の者はカルテルの暴力で殺害された。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/29/El_Chapo_in_U.S._1.jpg" alt="身柄引き渡し後、米国捜査官に護送されるホアキン・グスマン" loading="lazy" />
+<figcaption>2017年1月に米国へ引き渡されたシナロア・カルテルの首領ホアキン・「エル・チャポ」・グスマン。<span class="credit">U.S. Immigration and Customs Enforcement, <a href="https://commons.wikimedia.org/wiki/File:El_Chapo_in_U.S._1.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 東南アジア
 
@@ -135,6 +151,11 @@ lastUpdated: "2026-03-17"
 フィリピン娯楽賭博公社（PAGCOR）およびオフショアゲームライセンス制度の下で規制されたPOGO事業は、重大な組織犯罪の経路となった。POGOの施設における人身売買、拷問、誘拐の報告――特にタルラック州バンバン（元市長Alice Guoと関連し、その市民権が疑問視された）およびクラーク・フリーポートゾーン――を受け、マルコスJr.大統領は2024年12月31日付でPOGOの全面禁止を命じた（2024年大統領令第74号）。上院女性・児童・家族関係・ジェンダー平等委員会は2024年にPOGO・組織犯罪の結びつきを暴露する広範な公聴会を実施した。
 
 マネーロンダリング防止法（AMLA、RA 9160/2001年、RA 10167、10365、11521により改正）およびテロ資金供与防止・抑止法（RA 10168/2012年）が金融犯罪の枠組みを提供している。マネーロンダリング防止評議会（AMLC）が疑わしい取引を調査し、不法活動に関連する資産の民事没収を裁判所に申し立てることができる。フィリピンは行動計画を完了した後、2025年6月にFATFのグレーリストから除外された。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Rodrigo_Duterte_showing_diagram_of_drug_trade_network_1_7.7.16.jpg" alt="記者会見で麻薬取引網の図を示すロドリゴ・ドゥテルテ" loading="lazy" />
+<figcaption>2016年7月の記者会見で麻薬取引網とされる図を示すロドリゴ・ドゥテルテ大統領。<span class="credit">King Rodriguez, <a href="https://commons.wikimedia.org/wiki/File:Rodrigo_Duterte_showing_diagram_of_drug_trade_network_1_7.7.16.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 比較分析
 

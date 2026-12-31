@@ -4,7 +4,8 @@ name: "加密货币与数字资产监管：跨司法管辖区比较"
 date: "2025-02-25"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "比较法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Upbit_Entrence.jpg/1280px-Upbit_Entrence.jpg"
+imageCredit: "Altostratus, <a href=\"https://commons.wikimedia.org/wiki/File:Upbit_Entrence.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cryptocurrency_regulation"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国已建立了亚洲最为详尽的加密货币监管框架之一，这主要受该国极高的加密货币采用率推动（估计13-15%的人口持有加密资产）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="首尔汝矣岛的国会议事堂" loading="lazy" />
+<figcaption>国会于2023年6月30日通过韩国首部综合性加密资产专门法律《虚拟资产用户保护法》，该法于2024年7月19日生效。<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **《虚拟资产用户保护法》（VAUPA，2023年）：**
 
@@ -73,6 +79,11 @@ lastUpdated: "2026-03-11"
 ### 联邦框架
 
 美国对加密货币的监管方法以管辖权碎片化为特征，多个联邦机构主张重叠的权力：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg/1280px-Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg" alt="华盛顿特区美国证券交易委员会总部正面" loading="lazy" />
+<figcaption>SEC与CFTC、FinCEN一样，是在美国对加密资产主张重叠管辖权的多个联邦机构之一。<span class="credit">David (Flickr user: dbking), <a href="https://commons.wikimedia.org/wiki/File:Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters,_Washington,_D.C.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **证券交易委员会（SEC）：**
 
@@ -127,6 +138,11 @@ lastUpdated: "2026-03-11"
 
 德国已将自身定位为欧洲最支持加密货币的司法管辖区之一，在叠加欧盟范围的MiCA要求之前，就将数字资产纳入其现有的金融监管架构。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg" alt="波恩的联邦金融监管局（BaFin）大楼" loading="lazy" />
+<figcaption>BaFin先是依据《银行法》（KWG），现作为MiCA许可主管机关，监管德国的加密资产业务。<span class="credit">Thomas Wolf ( Der Wolf im Wald ), <a href="https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **Kreditwesengesetz（KWG——德国银行法）：**
 
 德国是首个将加密托管（Kryptoverwahrgeschäft）定义为受监管金融服务的欧盟成员国。第四次欧盟反洗钱指令实施法（2020年）修订了KWG，纳入了：
@@ -179,6 +195,11 @@ lastUpdated: "2026-03-11"
 ### 关键判例法
 
 **MiCA条例（EU）2023/1114——加密资产市场：**
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="斯特拉斯堡欧洲议会全会厅" loading="lazy" />
+<figcaption>欧洲议会和理事会通过了欧盟监管加密资产的主要法律文书MiCA，即第(EU) 2023/1114号条例。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 MiCA是欧盟加密货币监管的主要立法工具。其结构：
 

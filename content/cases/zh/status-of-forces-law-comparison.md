@@ -4,7 +4,8 @@ name: "驻军地位协定：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["国际法", "军事法", "双边协定"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Brussels_NATO_Headquarters.jpg/1280px-Brussels_NATO_Headquarters.jpg"
+imageCredit: "Ad Meskens, <a href=\"https://commons.wikimedia.org/wiki/File:Brussels_NATO_Headquarters.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Status_of_forces_agreement"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩美驻军地位协定根据《大韩民国与美利坚合众国共同防御条约》（한미상호방위조약，1953年10月1日签署）第四条缔结。原始协定于1966年7月9日签署，1967年2月9日生效。2001年经过多年公众压力——由涉及美军人员的事件催化——后达成了重大修订。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/U_S_Army_Garrison_Humphreys_Change_of_Command_Ceremony_%289173924%29.jpg/1280px-U_S_Army_Garrison_Humphreys_Change_of_Command_Ceremony_%289173924%29.jpg" alt="平泽汉弗莱斯营的典礼。驻韩美军的法律地位由《韩美驻军地位协定》(SOFA)规范。" loading="lazy" />
+<figcaption>平泽汉弗莱斯营的典礼。驻韩美军的法律地位由《韩美驻军地位协定》(SOFA)规范。<span class="credit">U.S. Army USAG-H by [null Courtesy], <a href="https://commons.wikimedia.org/wiki/File:U_S_Army_Garrison_Humphreys_Change_of_Command_Ceremony_(9173924).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 刑事管辖权（第XXII条）
 
@@ -64,6 +70,11 @@ lastUpdated: "2026-03-11"
 
 美国与100多个国家签有驻军地位协定，运营着世界上最大的海外军事基地网络（约80个国家约750个基地）。主要的多边驻军地位协定是《北大西洋公约各缔约国关于其军队地位的协定》（北约驻军地位协定，1951年6月19日）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Aerial_photograph_of_the_Pentagon.jpg/1280px-Aerial_photograph_of_the_Pentagon.jpg" alt="与东道国谈判驻军地位协定的美国国防部总部五角大楼。" loading="lazy" />
+<figcaption>与东道国谈判驻军地位协定的美国国防部总部五角大楼。<span class="credit">David, <a href="https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_the_Pentagon.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **北约驻军地位协定第VII条（刑事管辖权）：**这一核心条款确立了有优先权的并行管辖：派遣国对因执行公务而产生的犯罪以及针对派遣国财产、安全或人员的犯罪享有优先管辖权；接受国在所有其他情况下享有优先管辖权。任何一国均可请求对方放弃其优先管辖权。
 
 **双边驻军地位协定：**美国根据具体关系谈判双边驻军地位协定。主要双边驻军地位协定包括韩美驻军地位协定、日美驻军地位协定（根据《共同合作与安全条约》第六条的协定，1960年）、菲律宾《来访军队协定》（VFA，1998年；《强化防务合作协定》，2014年）和《伊拉克-美国战略框架协定》（2008年）。
@@ -92,6 +103,11 @@ Military Claims Act (10 U.S.C. Section 2734)授权就美国军事人员在美国
 ### 法律框架
 
 德国驻有欧洲最大的美国军事力量，约35,000名美国人员驻扎在包括拉姆施泰因空军基地、兰德施图尔地区医疗中心和美国陆军斯图加特驻军在内的设施中。德国外国驻军的法律框架通过多个层面运作。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Europe_District_supported%2C_managed_construction_projects_around_U.S._air_base_%283985995069%29.jpg/1280px-Europe_District_supported%2C_managed_construction_projects_around_U.S._air_base_%283985995069%29.jpg" alt="莱茵兰-普法尔茨州的拉姆施泰因空军基地。驻德美军依《北约驻军地位协定》及其补充协定运作。" loading="lazy" />
+<figcaption>莱茵兰-普法尔茨州的拉姆施泰因空军基地。驻德美军依《北约驻军地位协定》及其补充协定运作。<span class="credit">U.S. Army Corps of Engineers Europe District from Wiesbaden, Germany, <a href="https://commons.wikimedia.org/wiki/File:Europe_District_supported,_managed_construction_projects_around_U.S._air_base_(3985995069).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **北约驻军地位协定（1951年）：**德国于1955年加入北约时加入该协定。该协定适用于所有驻德北约军队。
 
@@ -125,6 +141,11 @@ Military Claims Act (10 U.S.C. Section 2734)授权就美国军事人员在美国
 ### 北约驻军地位协定框架
 
 1951年6月19日的《北约驻军地位协定》为西方军事联盟提供了基础性的多边驻军地位协定框架。所有北约成员国均为缔约方。主要条款包括：第I条（"军队"、"文职人员"和"家属"的定义）；第VII条（刑事管辖权）；第VIII条（民事索赔和赔偿）；第IX条（关税和税收豁免）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。Al-Skeini v. UK案(2011年)将公约管辖扩展至驻外英军。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。Al-Skeini v. UK案(2011年)将公约管辖扩展至驻外英军。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧洲人权法院判例
 

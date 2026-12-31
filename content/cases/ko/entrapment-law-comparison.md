@@ -4,7 +4,8 @@ name: "함정수사: 다국적 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사소송법", "경찰권한", "헌법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1280px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg"
+imageCredit: "ajay_suresh, <a href=\"https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Entrapment"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ lastUpdated: "2026-03-11"
 
 **2005Do1247 판결(2005):** 대법원은 함정수사 주장을 평가하는 확정적 체계를 수립하여 두 가지 유형을 구분하였다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원 청사." loading="lazy" />
+<figcaption>서울 서초동의 대법원 청사.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **기회제공형 함정수사:** 피의자가 이미 범죄 의도 또는 성향을 가지고 있고 경찰이 단순히 계획된 범행의 실행 기회를 제공하거나 이를 촉진한 경우, 수사는 적법하며 수집된 증거는 증거능력이 인정된다. 이 형태의 함정수사는 합법적인 수사 기법으로 간주된다.
 
 **범의유발형 함정수사:** 경찰이 범죄를 저지를 성향이 없었던 사람에게 -- 집요한 권유, 취약성 이용, 또는 기만적 유인을 통해 -- 적극적으로 범의를 유발한 경우, 수사는 위법하다. 이러한 방법으로 수집된 증거는 형사소송법 제308조의2(위법수집증거 배제법칙)에 의해 배제되며, 피고인은 무죄를 선고받을 수 있다.
@@ -67,6 +73,11 @@ lastUpdated: "2026-03-11"
 ### 주관적 기준(연방 다수 입장)
 
 **Sorrells v. United States, 287 U.S. 435 (1932):** 대법원은 금주법 시대에 비밀수사관의 설득으로 위스키를 판매한 피고인의 사건에서 처음으로 함정수사 항변을 인정하였다. Hughes 대법관의 다수 의견은 항변의 핵심이 피고인의 범죄 성향에 있다고 판시하였다: "지배적 쟁점"은 "피고인이 달리 무고한 사람으로서 정부가 그 관리의 창의적 활동의 산물인 주장된 범죄에 대해 처벌하려고 하는 것인지 여부"이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Sherman v. United States, 356 U.S. 369 (1958):** 법원은 정부 정보원이 회복 중인 마약 중독자인 피고인에게 반복적으로 마약을 구해달라고 요청한 사건에서 주관적 기준을 재확인하였다. 법원은 정부의 행위가 "무고한 당사자의 약점을 이용하여 그가 달리 시도하지 않았을 범죄에 빠져들게 유혹했다"고 하여 유죄 판결을 파기하였다.
 
@@ -100,6 +111,11 @@ StPO 제110a조는 마약 밀매, 조직범죄, 테러리즘 및 국가안보 �
 
 연방대법원(Bundesgerichtshof)은 경찰의 범죄 유발이 기본법 제20조 제3항의 법치국가원칙(Rechtsstaatsprinzip)에서 도출되는 공정한 재판 원칙(faires Verfahren)을 침해한다고 판시하였다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="연방대법원(BGH)이 자리한 카를스루에의 대공세자궁." loading="lazy" />
+<figcaption>연방대법원(BGH)이 자리한 카를스루에의 대공세자궁.<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **BGH, 1 StR 148/84 (1984):** BGH는 경찰의 범죄 유발이 상당한 형량 감경을 요하는 양형 요소를 구성하지만, 무죄 판결이나 절차 중지를 강제하지는 않는다고 확립하였다.
 
 **BGH, 2 StR 97/14 (2015)(Furcht 이후):** ECHR의 Furcht v. Germany 판결에 이어, BGH는 국가 유발에 의한 함정수사의 구제수단으로 단순 형량 감경이 아니라 유발 결과로 수집된 증거의 배제 또는 예외적인 경우 절차 중지를 요구하도록 접근 방식을 수정하였다.
@@ -121,6 +137,11 @@ StPO 제110a조는 마약 밀매, 조직범죄, 테러리즘 및 국가안보 �
 ### ECHR 제6조 제1항 -- 공정한 재판을 받을 권리
 
 ECHR는 어떤 체계보다도 가장 보호적인 반함정수사 체계를 발전시켜, 경찰의 유인을 공정한 재판을 받을 권리의 근본적 침해로 다루고 있다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 대법정." loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 대법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Teixeira de Castro v. Portugal, Application No. 25829/94, 1998년 6월 9일 판결:** 두 명의 비밀경찰관이 법원의 허가 없이 중개인을 통해 신청인에게 접근하여 헤로인을 공급해 달라고 요청하였다. 전과가 없고 수사 대상도 아니었던 신청인은 제3자로부터 마약을 구해 배달 시 체포되었다. 법원은 만장일치로 제6조 제1항 위반을 인정하며, "두 경찰관은 Teixeira de Castro의 범죄 활동을 본질적으로 수동적 방식으로 수사하는 데 그치지 않고 범죄의 저지를 유인하는 영향력을 행사하였다"고 판시하였다. 이 판결은 경찰이 "본질적으로 수동적" 수사를 넘어서는 안 된다는 기본 원칙을 확립하였다.
 

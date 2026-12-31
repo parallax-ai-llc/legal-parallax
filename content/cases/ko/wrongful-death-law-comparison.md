@@ -4,7 +4,8 @@ name: "부당사망: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["민사법", "불법행위법", "인신손해"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Korea_Seoul_20140507_12_%2813941922320%29.jpg/1280px-Korea_Seoul_20140507_12_%2813941922320%29.jpg"
+imageCredit: "Republic of Korea from Seoul, Republic of Korea, <a href=\"https://commons.wikimedia.org/wiki/File:Korea_Seoul_20140507_12_(13941922320).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wrongful_death_claim"
 lastUpdated: "2026-03-11"
@@ -69,6 +70,11 @@ SAPA는 영국의 법인과실치사법(Corporate Manslaughter and Corporate Hom
 
 **삼성전자 반도체 근로자 사망 사건(2007~현재):** 2007년부터 삼성전자 반도체 공장 근로자들 사이에서 백혈병 및 기타 암 사망 사례가 이어지면서 장기간의 소송이 촉발되었다. 사망 근로자의 유족은 독성 화학물질 노출이 질병을 야기했다고 주장하며 부당사망 청구를 제기하였다. 2018년 삼성은 공식 사과하고 영향을 받은 근로자와 유족에게 조정 합의를 통해 보상하기로 하였으며, 개별 보상액은 건당 최대 1억 5,000만 원에 달하였다. 이 사건들은 직업병 부당사망 청구에서 인과관계 입증의 어려움을 부각시켰다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Memorial_for_the_victims_of_the_sinking_of_the_MV_Sewol_13.JPG/1280px-Memorial_for_the_victims_of_the_sinking_of_the_MV_Sewol_13.JPG" alt="단원고 인근의 세월호 희생자 추모 벽" loading="lazy" />
+<figcaption>2014년 세월호 참사 희생자를 기리는 안산 단원고 인근의 추모 벽. 참사 이후 국가와 기업을 상대로 한 대규모 손해배상 소송이 이어졌다.<span class="credit">Piotrus, <a href="https://commons.wikimedia.org/wiki/File:Memorial_for_the_victims_of_the_sinking_of_the_MV_Sewol_13.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 법적 체계
@@ -121,6 +127,11 @@ SAPA는 영국의 법인과실치사법(Corporate Manslaughter and Corporate Hom
 
 **BMW of North America, Inc. v. Gore, 517 U.S. 559 (1996):** 대법원은 적법절차조항에 따른 징벌적 손해배상의 헌법적 한계를 확립하며, 과도한 징벌적 손해배상이 수정헌법 제14조를 위반한다고 판시하였다. 그 자체로 부당사망 사건은 아니나, 이 결정은 전국적으로 부당사망 사건에서의 징벌적 손해배상 인정에 직접적인 영향을 미친다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="미국 연방대법원 청사" loading="lazy" />
+<figcaption>Moragne v. States Marine Lines(1970)에서 일반 해사법상 사망 손해배상 소권을 인정한 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 시효
 
 부당사망의 시효는 주에 따라 크게 달라 통상 1년에서 6년이다:
@@ -171,6 +182,16 @@ SAPA는 영국의 법인과실치사법(Corporate Manslaughter and Corporate Hom
 
 **러브파레이드 참사 소송(2010):** 2010년 7월 24일 뒤스부르크에서 열린 러브파레이드 음악 축제에서 군중 압사로 21명이 사망하고 500명 이상이 부상한 후, 유족은 행사 주최자와 뒤스부르크 시를 상대로 부당사망 청구를 제기하였다. 2017년 시작된 형사재판은 시효로 인해 2020년 판결 없이 종결되어, 민사 청구가 책임 추궁의 주요 수단으로 남았다. 이 사건은 대규모 인명 피해 사건에서의 기업 형사 책임에 관한 독일법의 한계를 부각시켰다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Loveparade_Gedenkst%C3%A4tte_%2827602951724%29.jpg/1280px-Loveparade_Gedenkst%C3%A4tte_%2827602951724%29.jpg" alt="뒤스부르크의 러브퍼레이드 추모 공간" loading="lazy" />
+<figcaption>2010년 러브퍼레이드 압사 사고로 숨진 21명을 기리는 뒤스부르크의 추모 공간.<span class="credit">RundschauDuisburg from Duisburg, Deutschland, <a href="https://commons.wikimedia.org/wiki/File:Loveparade_Gedenkst%C3%A4tte_(27602951724).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Gedenkst%C3%A4tte_in_Le_Vernet_f%C3%BCr_die_Absturz-Opfer_des_Germanwing-Fluges_4U_9525-9525_-_8322.jpg/1280px-Gedenkst%C3%A4tte_in_Le_Vernet_f%C3%BCr_die_Absturz-Opfer_des_Germanwing-Fluges_4U_9525-9525_-_8322.jpg" alt="르베르네의 저먼윙스 9525편 희생자 추모비" loading="lazy" />
+<figcaption>2015년 저먼윙스 9525편 추락으로 숨진 150명을 기리는 프랑스 르베르네의 추모비. 사고 이후 유족들은 독일 법원에 손해배상 소송을 제기했다.<span class="credit">Elke Wetzig, <a href="https://commons.wikimedia.org/wiki/File:Gedenkst%C3%A4tte_in_Le_Vernet_f%C3%BCr_die_Absturz-Opfer_des_Germanwing-Fluges_4U_9525-9525_-_8322.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR 및 EU
 
 ### 유럽인권협약 -- 제2조
@@ -209,6 +230,11 @@ Osman v. United Kingdom(1998)에서 ECtHR는 당국이 생명에 대한 알려�
 **Gongadze v. Ukraine (2005):** 기자 게오르기 공가제의 살해 이후, 법원은 우크라이나가 제2조를 실체적으로(위협을 인지하고도 기자의 생명을 보호하지 못함)와 절차적으로(부적절하고 고의적으로 방해받은 조사를 수행함) 모두 위반하였다고 인정하였다. 이 사건은 국가 요원의 공모가 관련된 사건에서 조사 의무를 강조하였다.
 
 **Oneryildiz v. Turkey (2004):** 시영 쓰레기 매립지에서 메탄 폭발로 인근 판자촌 주민 39명이 사망하였다. 대재판부는 생명을 보호할 적극적 의무가 공적이든 사적이든 위험한 활동에까지 확장되며, 국가가 생명권에 대한 위협에 효과적인 억제력을 제공하도록 설계된 입법적·행정적 체계를 이행할 것을 요구한다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>McCann 사건부터 Öneryıldız 사건까지 제2조 판례로 생명 보호에 관한 국가의 의무를 정립해 온 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU 제조물책임 체계
 

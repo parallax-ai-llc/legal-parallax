@@ -4,7 +4,8 @@ name: "遺伝的プライバシー：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["プライバシー法", "生命倫理", "医療法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/DNA_sequencing.jpg/1280px-DNA_sequencing.jpg"
+imageCredit: "Linda Bartlett (Photographer), <a href=\"https://commons.wikimedia.org/wiki/File:DNA_sequencing.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Genetic_privacy"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 米国は連邦法と州法の組み合わせを通じて遺伝的プライバシー保護を提供しているが、適用範囲に重大な空白がある。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/H.R._493_-_Genetic_Information_Nondiscrimination_Act_%28GINA%29_%2827946508696%29.jpg/1280px-H.R._493_-_Genetic_Information_Nondiscrimination_Act_%28GINA%29_%2827946508696%29.jpg" alt="2008年5月、遺伝情報差別禁止法（GINA）に署名するジョージ・W・ブッシュ大統領。" loading="lazy" />
+<figcaption>2008年5月、遺伝情報差別禁止法（GINA）に署名するジョージ・W・ブッシュ大統領。<span class="credit">National Human Genome Research Institute (NHGRI) from Bethesda, MD, USA, <a href="https://commons.wikimedia.org/wiki/File:H.R._493_-_Genetic_Information_Nondiscrimination_Act_(GINA)_(27946508696).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **遺伝情報差別禁止法（GINA、42 U.S.C. Section 2000ff、2008年）：** GINAは2つの領域で遺伝的差別を禁止している。
 
@@ -120,6 +126,11 @@ DNA身元確認法（DNA-Identitätsfeststellungsgesetz、1998年制定、改正
 
 S. and Marper v. United Kingdom（申立番号30562/04および30566/04、大法廷判決、2008年12月4日）において、欧州人権裁判所は画期的な遺伝的プライバシー保護を確立した。裁判所は全員一致で、逮捕されたが有罪判決を受けていない者のDNAプロファイル、細胞試料、指紋の一律かつ無差別な保持が、ECHR第8条に違反すると判断した。主要な判断は以下の通りである。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="S. and Marper v. United Kingdom（2008年）でDNAプロファイルの無期限保存が第8条違反とした欧州人権裁判所。" loading="lazy" />
+<figcaption>S. and Marper v. United Kingdom（2008年）でDNAプロファイルの無期限保存が第8条違反とした欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - DNAプロファイルは個人およびその民族的出身に関する重大な情報を含み、正当な第8条の利益を生じさせる。
 - 一律の保持制度は、有罪確定者と無罪者を区別しないため、その正当な目的（犯罪防止）に対して不均衡であった。
 - 無罪放免にもかかわらず容疑者として扱われることの烙印効果が不均衡性の認定を強化した。
@@ -129,6 +140,11 @@ S. and Marper v. United Kingdom（申立番号30562/04および30566/04、大法
 ### オビエド条約（1997年）
 
 人権及び生物医学に関する条約（CETS No. 164）はいくつかの規定において遺伝的プライバシーを扱っている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="1997年にオビエド条約を採択した欧州評議会の本部、ストラスブールのパレ・ド・ルロップ。" loading="lazy" />
+<figcaption>1997年にオビエド条約を採択した欧州評議会の本部、ストラスブールのパレ・ド・ルロップ。<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 - **第11条：** 遺伝的遺産を理由とする差別を禁止する。
 - **第12条：** 予測的遺伝子検査を健康目的または健康関連の科学研究に制限し、適切な遺伝カウンセリングに服せしめる。

@@ -4,7 +4,8 @@ name: "Gesundheitssysteme: Eine jurisdiktionsübergreifende rechtliche Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Sozialwesen", "Gesundheitsrecht", "Verfassungsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Obama_signs_health_care-20100323.jpg"
+imageCredit: "Pete Souza, <a href=\"https://commons.wikimedia.org/wiki/File:Obama_signs_health_care-20100323.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Health_care_system"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ Die Regierung von Präsident Moon Jae-in setzte ein großes Deckungserweiterungs
 
 **Entscheidung des Verfassungsgerichts 2003Hun-Ba71 (2005):** Das Gericht entschied, dass der obligatorische Charakter der nationalen Krankenversicherung, einschließlich obligatorischer Beitragspflichten, weder das Recht auf Eigentum (Artikel 23) noch die Vertragsfreiheit verletzt, da das System dem wesentlichen öffentlichen Interesse des universellen Zugangs zur Gesundheitsversorgung unter der staatlichen Verpflichtung zum Gesundheitsschutz (Artikel 36(3)) dient.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="Das Verfassungsgericht Koreas in Seoul." loading="lazy" />
+<figcaption>Das Verfassungsgericht Koreas in Seoul.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ### Herausforderungen
 
 Trotz universeller Deckung und schnellem Zugang steht Südkorea vor Herausforderungen, darunter: relativ hohe Kosten aus eigener Tasche im Vergleich zu anderen universellen Systemen, Konzentration der Ärzte in städtischen Gebieten, rapide alternde Bevölkerung (voraussichtlich bis 2050 40 % ältere Menschen) und die niedrigste Krankenhausbettenbelegungsrate unter OECD-Ländern neben der höchsten Anzahl von Krankenhausbetten pro Kopf.
@@ -82,6 +88,11 @@ Das Gesundheitssystem der Vereinigten Staaten kombiniert mehrere Deckungswege, o
 - Individuelles Mandat (Strafe durch Tax Cuts and Jobs Act von 2017 auf 0 USD reduziert)
 - Arbeitgebermandat für Firmen mit 50+ Vollzeitbeschäftigten
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Hubert_H._Humphrey_Building.jpg/1280px-Hubert_H._Humphrey_Building.jpg" alt="Das Hubert H. Humphrey Building in Washington, D.C., Sitz des US-Gesundheitsministeriums." loading="lazy" />
+<figcaption>Das Hubert H. Humphrey Building in Washington, D.C., Sitz des US-Gesundheitsministeriums.<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Hubert_H._Humphrey_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Wichtige Entscheidungen des Obersten Gerichtshofs
 
 | Fall | Jahr | Entscheidung |
@@ -89,6 +100,11 @@ Das Gesundheitssystem der Vereinigten Staaten kombiniert mehrere Deckungswege, o
 | NFIB v. Sebelius | 2012 | Individuelles ACA-Mandat als Steuer aufrechterhalten; Medicaid-Ausweitung kann nicht erzwungen werden |
 | King v. Burwell | 2015 | ACA-Zuschüsse sowohl an Bundes- als auch staatlichen Börsen verfügbar |
 | California v. Texas | 2021 | ACA-Kläger hatten keine Klagebefugnis, nachdem die Mandatsstrafe auf 0 USD reduziert wurde |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Der US Supreme Court, vor dem der Affordable Care Act in NFIB v. Sebelius (2012) und späteren Verfahren Bestand hatte." loading="lazy" />
+<figcaption>Der US Supreme Court, vor dem der Affordable Care Act in NFIB v. Sebelius (2012) und späteren Verfahren Bestand hatte.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Unversicherte Bevölkerung
 
@@ -132,6 +148,11 @@ Deutschland betreibt das älteste universelle Gesundheitssystem der Welt mit kon
 
 **BVerfGE 115, 25 (2005) -- Nikolaus-Entscheidung:** Das Gericht entschied, dass Artikel 2(2) GG (Recht auf körperliche Unversehrtheit) in Verbindung mit dem Sozialstaatsprinzip (Artikel 20(1) GG) verlangt, dass die gesetzliche Krankenversicherung Behandlungen für lebensbedrohliche Krankheiten auch dann abdeckt, wenn keine konventionell zugelassene Behandlung existiert, sofern eine nicht ganz fernliegende Aussicht auf therapeutischen Nutzen besteht. Diese Entscheidung etablierte eine verfassungsrechtliche Untergrenze für die Gesundheitsdeckung in lebensbedrohlichen Situationen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Das Bundesverfassungsgericht in Karlsruhe." loading="lazy" />
+<figcaption>Das Bundesverfassungsgericht in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## EMRK / EU
 
 ### EMRK-Rechtsprechung
@@ -143,6 +164,11 @@ Deutschland betreibt das älteste universelle Gesundheitssystem der Welt mit kon
 **N. v. Vereinigtes Königreich (Beschwerde Nr. 26565/05, Große Kammer, 27. Mai 2008):** Die Große Kammer entschied, dass die Abschiebung einer HIV-positiven Person nach Uganda, wo medizinische Behandlung weniger verfügbar war, Artikel 3 nicht verletzte, es sei denn, der Antragsteller war „kritisch krank" und die Abschiebung würde zu einem schwerwiegenden, schnellen und irreversiblen Niedergang führen. Dies etablierte eine hohe Schwelle für Artikel-3-Ansprüche auf der Grundlage des Zugangs zur Gesundheitsversorgung.
 
 **Paposhvili v. Belgien (Beschwerde Nr. 41738/10, Große Kammer, 13. Dezember 2016):** Die Große Kammer senkte die Schwelle von N. v. UK erheblich und entschied, dass Artikel 3 berührt werden kann, wenn erhebliche Gründe für die Annahme bestehen, dass die Abschiebung eine schwer kranke Person „einem schwerwiegenden, schnellen und irreversiblen Niedergang ihres Gesundheitszustands mit intensivem Leiden oder einer erheblichen Verkürzung der Lebenserwartung" aussetzen würde. Staaten müssen die Verfügbarkeit und Zugänglichkeit der Behandlung im Aufnahmeland bewerten.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU-Richtlinie 2011/24/EU über grenzüberschreitende Gesundheitsversorgung
 

@@ -4,7 +4,8 @@ name: "特殊教育：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["教育法", "残障权利", "儿童福利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Reading_Braille.jpg/1280px-Reading_Braille.jpg"
+imageCredit: "Stefan Malmesjö, <a href=\"https://commons.wikimedia.org/wiki/File:Reading_Braille.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Special_education"
 lastUpdated: "2026-03-11"
@@ -72,6 +73,11 @@ lastUpdated: "2026-03-11"
 
 美国通过联邦法律网络提供了世界上最全面和诉讼最为广泛的特殊教育框架。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="华盛顿特区的美国联邦最高法院大楼。Board of Education v. Rowley案(1982年)和Endrew F. v. Douglas County案(2017年)界定了IDEA中的“免费适当公共教育”。" loading="lazy" />
+<figcaption>华盛顿特区的美国联邦最高法院大楼。Board of Education v. Rowley案(1982年)和Endrew F. v. Douglas County案(2017年)界定了IDEA中的“免费适当公共教育”。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **《残障人教育法》（IDEA，20 U.S.C. §§1400-1482）：** 最初于1975年作为《残障儿童全面教育法》（P.L. 94-142）颁布，IDEA保障所有残障儿童从出生到21岁获得免费适当公共教育（FAPE）。
 
 **《康复法》第504条（29 U.S.C. §794）：** 禁止接受联邦资助的项目（包括学校）中的残障歧视。不符合IDEA资格的学生可根据第504条计划获得便利。
@@ -117,6 +123,11 @@ IDEA B部分授权向各州提供联邦拨款，最初旨在覆盖教育残障�
 ### 法律框架
 
 特殊教育在德国主要属于各州（Länder）权限范围，依据《基本法》将教育分配给各州的规定（第70条）。16个联邦州有各自规范特殊教育的学校法，在方法上造成了显著差异。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Mansfeld-F%C3%B6rderschule_Fassade.jpg/1280px-Mansfeld-F%C3%B6rderschule_Fassade.jpg" alt="德国的特殊学校(Förderschule),许多有特殊需要的学生仍在此接受隔离教育。" loading="lazy" />
+<figcaption>德国的特殊学校(Förderschule),许多有特殊需要的学生仍在此接受隔离教育。<span class="credit">Nakonana, <a href="https://commons.wikimedia.org/wiki/File:Mansfeld-F%C3%B6rderschule_Fassade.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### CRPD之前的制度：促进学校
 

@@ -4,7 +4,8 @@ name: "ग्रीनवॉशिंग-विरोधी विनियम�
 date: "2026-03-16"
 nationality: "वैश्विक"
 occupation: ["कानूनी विश्लेषण", "तुलनात्मक कानून", "उपभोक्ता संरक्षण"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Greenwashing_%284157080569%29.jpg/1280px-Greenwashing_%284157080569%29.jpg"
+imageCredit: "Johan Eklund, <a href=\"https://commons.wikimedia.org/wiki/File:Greenwashing_(4157080569).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Greenwashing"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ Anti-greenwashing regulation -- the body of law designed to prevent and penalize
 ### Legal Framework
 
 South Korea's anti-greenwashing regime operates through a combination of consumer protection, environmental, and financial regulatory laws. The Fair Labeling and Advertising Act (표시·광고의 공정화에 관한 법률) serves as the primary instrument, prohibiting false or exaggerated advertising, deceptive advertising, and unfairly comparative advertising across all sectors.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="सेजोंग सरकारी परिसर में कोरिया निष्पक्ष व्यापार आयोग।" loading="lazy" />
+<figcaption>सेजोंग सरकारी परिसर में कोरिया निष्पक्ष व्यापार आयोग।<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### KFTC Enforcement
 
@@ -61,6 +67,11 @@ The FSC and FSS have issued guidelines on ESG-related disclosures by financial i
 ### Legal Framework
 
 The United States addresses greenwashing through general consumer protection and advertising law rather than dedicated green claims legislation. The Federal Trade Commission Act Section 5 (15 U.S.C. Section 45) broadly prohibits "unfair or deceptive acts or practices in or affecting commerce," providing the legal basis for FTC enforcement against misleading environmental claims.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="वाशिंगटन डी.सी. में संघीय व्यापार आयोग (FTC) का मुख्यालय (एपेक्स बिल्डिंग)।" loading="lazy" />
+<figcaption>वाशिंगटन डी.सी. में संघीय व्यापार आयोग (FTC) का मुख्यालय (एपेक्स बिल्डिंग)।<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### FTC Green Guides (16 C.F.R. Part 260)
 
@@ -99,6 +110,11 @@ State attorneys general have become increasingly active in greenwashing enforcem
 ### Legal Framework
 
 Germany's anti-greenwashing enforcement operates primarily through the Gesetz gegen den unlauteren Wettbewerb (UWG, Act Against Unfair Competition), which prohibits misleading commercial practices (Section 5 UWG) and provides robust private enforcement mechanisms allowing competitors, trade associations, and consumer organizations to seek injunctions and damages.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="कार्ल्सरूहे में जर्मनी का सर्वोच्च दीवानी और फौजदारी न्यायालय, संघीय न्यायालय (BGH)।" loading="lazy" />
+<figcaption>कार्ल्सरूहे में जर्मनी का सर्वोच्च दीवानी और फौजदारी न्यायालय, संघीय न्यायालय (BGH)।<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### UWG Greenwashing Case Law
 
@@ -142,6 +158,11 @@ The Empowering Consumers for the Green Transition Directive (Directive 2024/825)
 - Making a generic environmental claim without recognized excellent environmental performance or compliance with environmental criteria
 - Making an environmental claim about the entire product when it actually concerns only a certain aspect
 - Claiming carbon neutral/reduced/positive environmental impact based on offsetting schemes
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="स्ट्रासबर्ग में यूरोपीय संसद का पूर्ण सत्र कक्ष।" loading="lazy" />
+<figcaption>स्ट्रासबर्ग में यूरोपीय संसद का पूर्ण सत्र कक्ष।<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Enhanced Misleading Actions (Article 6):**
 - Environmental or social claims that are unsubstantiated

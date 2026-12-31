@@ -4,7 +4,8 @@ name: "Luftpiraterie und Flugzeugentführung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafrecht", "Luftfahrtrecht", "Internationale Sicherheit"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/TSA_Security_Checkpoint_at_Airport.jpg/1280px-TSA_Security_Checkpoint_at_Airport.jpg"
+imageCredit: "Tony Webster, <a href=\"https://commons.wikimedia.org/wiki/File:TSA_Security_Checkpoint_at_Airport.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aircraft_hijacking"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Luftpiraterie und Flugzeugentführung -- die rechtswidrige Inbesitznahme oder Au
 ### Rechtsrahmen
 
 Die südkoreanische Luftsicherheitsgesetzgebung spiegelt die direkten Erfahrungen des Landes mit Flugzeugentführungen und Bombenanschlägen wider, insbesondere diejenigen, die während der Zeit des Kalten Krieges von nordkoreanischen Agenten verübt wurden.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Korean_Airlines_YS-11A_Cargo_type_%E5%A4%A7%E9%9F%93%E8%88%AA%E7%A9%BA.jpg/1280px-Korean_Airlines_YS-11A_Cargo_type_%E5%A4%A7%E9%9F%93%E8%88%AA%E7%A9%BA.jpg" alt="Eine NAMC YS-11 der Korean Air Lines, aufgenommen 1971; im Dezember 1969 wurde eine YS-11 nach Nordkorea entführt." loading="lazy" />
+<figcaption>Eine NAMC YS-11 der Korean Air Lines, aufgenommen 1971; im Dezember 1969 wurde eine YS-11 nach Nordkorea entführt.<span class="credit">Japangyro, <a href="https://commons.wikimedia.org/wiki/File:Korean_Airlines_YS-11A_Cargo_type_%E5%A4%A7%E9%9F%93%E8%88%AA%E7%A9%BA.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Luftsicherheitsgesetz (항공보안법):** Dieses Gesetz bildet den primären Rahmen für die Luftfahrtsicherheit und stellt Entführungen und verwandte Straftaten unter Strafe.
 
@@ -98,6 +104,11 @@ Das Aviation and Transportation Security Act (ATSA) vom 19. November 2001 schuf 
 
 Deutschland regelt Flugzeugentführungen durch Section 316c des Strafgesetzbuches (Angriffe auf den Luft- und Seeverkehr), der sowohl Angriffe auf den Luft- als auch auf den Seeverkehr erfasst.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Bibliothek und Sitzungssaal des Bundesverfassungsgerichts in Karlsruhe." loading="lazy" />
+<figcaption>Bibliothek und Sitzungssaal des Bundesverfassungsgerichts in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Section 316c(1) StGB:** Wer durch Gewalt, Drohung mit Gewalt oder einem anderen schweren Nachteil oder durch List ein ziviles Luftfahrzeug oder ein im zivilen Schiffsverkehr verwendetes Schiff in seine Gewalt bringt oder die Führung eines solchen Fahrzeugs beeinflusst, wird mit Freiheitsstrafe nicht unter fünf Jahren bestraft.
 
 ### Strafrahmen
@@ -130,6 +141,11 @@ Das Luftsicherheitsgesetz von 2005 enthielt umstrittenerweise eine Vorschrift (S
 Der internationale Rechtsrahmen zur Bekämpfung von Flugzeugentführungen stützt sich auf eine Reihe von Übereinkommen, die unter der Schirmherrschaft der Internationalen Zivilluftfahrtorganisation (ICAO) verabschiedet wurden:
 
 **Tokioter Abkommen (1963):** Das Abkommen über strafbare und bestimmte andere an Bord von Luftfahrzeugen begangene Handlungen begründet die Zuständigkeit des Registrierungsstaates für an Bord begangene Straftaten und ermächtigt den Flugzeugkommandanten, angemessene Maßnahmen zur Zurückhaltung von Personen zu ergreifen, die die Sicherheit des Luftfahrzeugs gefährden.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Haager Übereinkommen (1970):** Das Übereinkommen zur Bekämpfung der widerrechtlichen Inbesitznahme von Luftfahrzeugen (das Entführungsübereinkommen) verpflichtet die Vertragsstaaten, Entführungen mit schweren Strafen zu bedrohen, und begründet die aut-dedere-aut-judicare-Verpflichtung: Staaten müssen den mutmaßlichen Täter entweder ausliefern oder den Fall der Strafverfolgung zuführen.
 

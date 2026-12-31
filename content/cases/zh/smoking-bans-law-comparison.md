@@ -4,7 +4,8 @@ name: "禁烟令：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["公共卫生法", "环境法", "规制法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Smoking_prohibition_sign%2C_The_queen_Victoria%2C_Llandudno_2023.jpg/1280px-Smoking_prohibition_sign%2C_The_queen_Victoria%2C_Llandudno_2023.jpg"
+imageCredit: "Melenn14, <a href=\"https://commons.wikimedia.org/wiki/File:Smoking_prohibition_sign,_The_queen_Victoria,_Llandudno_2023.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Smoking_ban"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国实施了亚洲最全面且持续扩展的禁烟法律框架之一，主要由《国民健康促进法》（국민건강증진법）推动。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Cigarette_butts_and_trash_in_South_Korea.jpg/1280px-Cigarette_butts_and_trash_in_South_Korea.jpg" alt="韩国街头的烟蒂。《国民健康增进法》划定禁烟区并对违者处以罚款。" loading="lazy" />
+<figcaption>韩国街头的烟蒂。《国民健康增进法》划定禁烟区并对违者处以罚款。<span class="credit">Piotrus, <a href="https://commons.wikimedia.org/wiki/File:Cigarette_butts_and_trash_in_South_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **《国民健康促进法》（국민건강증진법）——第9条：** 该核心条款指定禁烟区域（금연구역），并经多次修订扩大覆盖范围：
 
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 美国采用分散化的禁烟令监管模式，联邦法律处理特定场景，州和地方政府实施全面的工作场所和公共空间限制。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Graphic_Warning_Labels_WH_Briefing.jpg/1280px-Graphic_Warning_Labels_WH_Briefing.jpg" alt="白宫关于《家庭吸烟预防与烟草控制法》规定的图形警示标签的简报会。" loading="lazy" />
+<figcaption>白宫关于《家庭吸烟预防与烟草控制法》规定的图形警示标签的简报会。<span class="credit">HHSgov, <a href="https://commons.wikimedia.org/wiki/File:Graphic_Warning_Labels_WH_Briefing.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **联邦条款：**
 
@@ -101,6 +112,11 @@ FDA通过2016年的纳入规则（81 Fed. Reg. 28974）对电子烟主张管辖�
 
 德国的禁烟令框架反映了其联邦制结构，以国家基准法律为基础，辅以多样化的各州法规。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Caf%C3%A9_Pause_Erbach_Odenwald_Bahnstr._22_smoking_bar.jpg/1280px-Caf%C3%A9_Pause_Erbach_Odenwald_Bahnstr._22_smoking_bar.jpg" alt="黑森州的吸烟酒馆(Raucherkneipe)。联邦宪法法院2008年的裁决允许小型单间酒馆享有豁免。" loading="lazy" />
+<figcaption>黑森州的吸烟酒馆(Raucherkneipe)。联邦宪法法院2008年的裁决允许小型单间酒馆享有豁免。<span class="credit">Erbodw, <a href="https://commons.wikimedia.org/wiki/File:Caf%C3%A9_Pause_Erbach_Odenwald_Bahnstr._22_smoking_bar.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **《联邦非吸烟者保护法》（Bundesnichtraucherschutzgesetz, BNichtrSchG，2007年）：** 该联邦法律于2007年9月1日生效，禁止在联邦政府建筑和公共交通工具（火车、公共汽车、有轨电车和车站）中吸烟。该法未延伸至私营工作场所、餐厅或酒吧，将这些留给各州规制。
 
 **各州非吸烟者保护法（Länder Nichtraucherschutzgesetze）：** 十六个联邦州各自颁布了非吸烟者保护法，导致显著的监管差异：
@@ -134,6 +150,11 @@ FDA通过2016年的纳入规则（81 Fed. Reg. 28974）对电子烟主张管辖�
 修订后的《烟草产品指令》（TPD）于2014年4月3日通过，各成员国于2016年5月20日前完成转化，为烟草产品的生产、展示和销售建立了统一规则：
 
 **健康警示：** 第8-12条要求在香烟和手卷烟草包装正面和背面各覆盖65%的文字和图片组合健康警示。成员国可依据第24条第2款要求统一（素面）包装。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="起草《烟草制品指令》(2014/40/EU)的欧盟委员会所在地——布鲁塞尔贝尔莱蒙大楼。" loading="lazy" />
+<figcaption>起草《烟草制品指令》(2014/40/EU)的欧盟委员会所在地——布鲁塞尔贝尔莱蒙大楼。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **电子烟：** 第20条规范电子烟，要求向主管机关通知，设定最高尼古丁浓度为20毫克/毫升，限制烟液容器容量为10毫升、烟缸容量为2毫升，并要求健康警示和成分标签。
 

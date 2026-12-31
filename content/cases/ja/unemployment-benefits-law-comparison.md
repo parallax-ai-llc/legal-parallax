@@ -4,7 +4,8 @@ name: "失業給付：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["労働法", "社会保障", "福祉政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Unemployed_men_queued_outside_a_depression_soup_kitchen_opened_in_Chicago_by_Al_Capone%2C_02-1931_-_NARA_-_541927_%28cropped%29.jpg/1280px-Unemployed_men_queued_outside_a_depression_soup_kitchen_opened_in_Chicago_by_Al_Capone%2C_02-1931_-_NARA_-_541927_%28cropped%29.jpg"
+imageCredit: "Unknown author (U.S. National Archives), <a href=\"https://commons.wikimedia.org/wiki/File:Unemployed_men_queued_outside_a_depression_soup_kitchen_opened_in_Chicago_by_Al_Capone,_02-1931_-_NARA_-_541927_(cropped).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Unemployment_benefits"
 lastUpdated: "2026-03-11"
@@ -78,6 +79,11 @@ lastUpdated: "2026-03-11"
 
 米国の失業保険制度は1935年社会保障法により確立され、連邦失業税法（FUTA）を通じて財源が確保される連邦・州の共同制度である。連邦政府は大まかなパラメータを設定し行政資金を提供する一方、各州が大きなばらつきをもって独自のプログラムを設計・管理している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Signing_Of_The_Social_Security_Act.jpg/1280px-Signing_Of_The_Social_Security_Act.jpg" alt="1935年8月14日、社会保障法に署名するフランクリン・D・ルーズベルト大統領。この法律で連邦・州の失業保険制度が創設された。" loading="lazy" />
+<figcaption>1935年8月14日、社会保障法に署名するフランクリン・D・ルーズベルト大統領。この法律で連邦・州の失業保険制度が創設された。<span class="credit">U.S. Social Security Administration, <a href="https://commons.wikimedia.org/wiki/File:Signing_Of_The_Social_Security_Act.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 連邦枠組み
 
 **FUTA（26 U.S.C. § 3301）：** 事業主は各従業員の年間賃金の最初の7,000ドルに対し6.0％の連邦給与税を支払う。適合するプログラムを有する州の事業主は最大5.4％のクレジットを受け、実効連邦税率は0.6％となる。州の給与税は経験料率制であり、事業主の解雇歴に基づいて料率が異なる。
@@ -111,6 +117,11 @@ lastUpdated: "2026-03-11"
 米国の制度は、低い受給率（失業者のうち実際に給付を受ける者の割合）について批判されてきた。受給率は2023年に約28％に低下しており、失業者の約72％が失業補償を受給していないことを意味する。その要因には、制限的な受給資格基準、パートタイムおよびギグワーカーの排除、待機期間、および行政上の負担が含まれる。
 
 ## ドイツ
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Bundesagentur_f%C3%BCr_Arbeit%2C_Zentrale.jpg/1280px-Bundesagentur_f%C3%BCr_Arbeit%2C_Zentrale.jpg" alt="ニュルンベルクの連邦雇用エージェンシー（Bundesagentur für Arbeit）本部。失業給付と操業短縮手当を所管する。" loading="lazy" />
+<figcaption>ニュルンベルクの連邦雇用エージェンシー（Bundesagentur für Arbeit）本部。失業給付と操業短縮手当を所管する。<span class="credit">Zepraba, <a href="https://commons.wikimedia.org/wiki/File:Bundesagentur_f%C3%BCr_Arbeit,_Zentrale.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 法的枠組み
 
@@ -154,6 +165,11 @@ lastUpdated: "2026-03-11"
 
 BVerfGE 152, 68（2019年11月5日）において、連邦憲法裁判所は、ハルツIV下の給付の全面的剥奪（100％制裁）が、基本法第1条第1項（人間の尊厳）と社会国家原則（Sozialstaatsprinzip、基本法第20条第1項）から導出される人間の尊厳にかなう最低限の生存保障（menschenwürdiges Existenzminimum）の憲法上の保障に違反すると判示した。裁判所は30％を超える制裁は合憲性に疑義があるとし、給付の全面的剥奪はカテゴリカルに違憲であるとした。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="カールスルーエの連邦憲法裁判所。2019年、ハルツIV給付の最も重い制裁を違憲と判断した。" loading="lazy" />
+<figcaption>カールスルーエの連邦憲法裁判所。2019年、ハルツIV給付の最も重い制裁を違憲と判断した。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR・EU
 
 ### 社会保障調整（規則883/2004）
@@ -175,6 +191,11 @@ EU規則883/2004は越境労働者の失業給付を調整している。主要�
 ### ILO条約第168号
 
 ILO第168号雇用の促進及び失業に対する保護に関する条約（1988年）は、全被用者の85％以上の適用、初期期間について従前所得の少なくとも50％の代替率、最低給付期間、および積極的労働市場政策の統合を含む最低基準を定めている。同条約を批准したのは8カ国のみであり、本稿で検討する3法域のいずれも批准していない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ea/ILO_building_in_Geneva_with_Sunset_and_Sal%C3%A8ve.JPG" alt="ジュネーブの国際労働機関（ILO）本部。1988年、雇用促進及び失業に対する保護に関する第168号条約がここで採択された。" loading="lazy" />
+<figcaption>ジュネーブの国際労働機関（ILO）本部。1988年、雇用促進及び失業に対する保護に関する第168号条約がここで採択された。<span class="credit">Biosthmors, <a href="https://commons.wikimedia.org/wiki/File:ILO_building_in_Geneva_with_Sunset_and_Sal%C3%A8ve.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

@@ -4,7 +4,8 @@ name: "租户权利：跨司法管辖区比较"
 date: "2025-02-25"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "比较法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/32/Jamsil_Apartment_Complex_Phase_5_(5460805782).jpg"
+imageCredit: "InSapphoWeTrust from Los Angeles, California, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Jamsil_Apartment_Complex_Phase_5_(5460805782).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Renting"
 lastUpdated: "2026-03-11"
@@ -103,6 +104,11 @@ lastUpdated: "2026-03-11"
 - **Lindsey v. Normet, 405 U.S. 56 (1972)：** 最高法院认为，没有联邦宪法住房权，"体面住所"的需要不要求俄勒冈州提供它。这仍然是限制对不充分住房的联邦宪法挑战的基础先例。
 - **Block v. Hirsh, 256 U.S. 135 (1921)：** 最高法院维持了租金管制的合宪性，作为警察权的合法行使，确立了租金监管不构成本身违宪征收的持久原则。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>2021年撤销疾控中心驱逐禁令、1921年在Block v. Hirsh案中支持租金管制的美国最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -141,6 +147,11 @@ Mietspiegel是当地比较租金的统计调查，由市政当局与房东和租
 - **BGH, VIII ZR 109/20 (2022年1月12日)：** 联邦最高法院裁定，房东必须披露Eigenbedarf（个人需要）终止的具体理由，且借口性的Eigenbedarf主张构成欺诈，使租户有权获得损害赔偿和恢复原状。
 - **BGH, VIII ZR 277/16 (2017年11月22日)：** 处理社会困难抗辩的范围（§ 574），认为高龄和长期租赁可以构成足以推翻房东终止合法利益的困难，即使是Eigenbedarf。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="卡尔斯鲁厄的德国联邦宪法法院" loading="lazy" />
+<figcaption>2021年宣布柏林租金上限法无效的联邦宪法法院。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR/欧盟框架
 
 ### 公约条款
@@ -156,6 +167,11 @@ Mietspiegel是当地比较租金的统计调查，由市政当局与房东和租
 - **Gladysheva v. Russia（2011，申请号7097/10）：** 法院发现违反第8条和议定书第1号第1条，因为一名租户因财产所有权链中先前的欺诈交易而被驱逐出她善意购买的公寓，确立了租户和占有人可能拥有可对国家强制执行的财产权。
 - **FH v. Sweden（2024，申请号69311/17，可受理性决定）：** 法院考虑了瑞典未能向无家可归家庭提供充分社会住房是否违反第8条，为住房积极义务的发展中判例法做出了贡献。
 - **Bitto and Others v. Slovakia（2014，申请号30255/09）：** 遵循Hutten-Czapska的试点判决方法，法院发现斯洛伐克的租金管制制度同样违反了房东财产权，通过维持人为低的受管制租金。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲人权法院大楼<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 成员国义务
 

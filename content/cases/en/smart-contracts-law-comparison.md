@@ -4,7 +4,8 @@ name: "Smart Contracts Legal Enforceability: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Contract Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Vitalik_Buterin_TechCrunch_London_2015_%283%C3%974_cropped%29.jpg/1280px-Vitalik_Buterin_TechCrunch_London_2015_%283%C3%974_cropped%29.jpg"
+imageCredit: "John Phillips, <a href=\"https://commons.wikimedia.org/wiki/File:Vitalik_Buterin_TechCrunch_London_2015_(3%C3%974_cropped).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Smart_contract"
 lastUpdated: "2026-03-16"
@@ -90,6 +91,11 @@ State legislatures have been actively legislating smart contract recognition:
 - **CFTC v. Ooki DAO (N.D. Cal. 2022):** The CFTC obtained a default judgment against the Ooki DAO for operating an illegal trading platform through smart contracts, establishing that regulatory obligations apply to DeFi protocols regardless of their decentralized governance structure.
 - **Commodity Futures Trading Commission v. Eisenberg (S.D.N.Y. 2023):** The CFTC charged Avraham Eisenberg with market manipulation through the exploitation of a DeFi smart contract (Mango Markets), establishing that manipulating price oracle inputs to trigger advantageous smart contract executions constitutes market manipulation under the Commodity Exchange Act.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Christoph_Jentzsch.jpg/1280px-Christoph_Jentzsch.jpg" alt="Christoph Jentzsch, creator of The DAO; the SEC's 2017 DAO Report treated its tokens as securities." loading="lazy" />
+<figcaption>Christoph Jentzsch, creator of The DAO; the SEC's 2017 DAO Report treated its tokens as securities.<span class="credit">Michael Foertsch, <a href="https://commons.wikimedia.org/wiki/File:Christoph_Jentzsch.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -130,6 +136,11 @@ German legal scholarship has produced extensive analysis of smart contract enfor
 - **Kammergericht (KG) Berlin -- DAO Governance as Partnership (2024):** The Berlin Court of Appeal held that a DAO with German-resident participants constituted a civil-law partnership (Gesellschaft bürgerlichen Rechts, GbR) under BGB § 705, with partners jointly and severally liable for DAO obligations. The court rejected the argument that smart contract-based governance precluded partnership classification.
 - **BaFin Guidance on DeFi Protocols (2024):** BaFin published administrative guidance classifying certain DeFi smart contracts as financial services subject to licensing requirements under the KWG, focusing on lending protocols (potentially constituting banking business, § 1(1) No. 2 KWG) and decentralized exchanges (potentially constituting financial services, § 1(1a) KWG).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg" alt="BaFin, the Federal Financial Supervisory Authority, which supervises crypto-asset services in Germany." loading="lazy" />
+<figcaption>BaFin, the Federal Financial Supervisory Authority, which supervises crypto-asset services in Germany.<span class="credit">Thomas Wolf (Der Wolf im Wald), <a href="https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU Framework
 
 ### Convention Articles
@@ -162,6 +173,11 @@ The European Convention on Human Rights provides foundational principles applica
 - **CJEU, Joined Cases C-274/99 and C-96/00, Connolly v. Commission (2001):** While not a smart contract case, the CJEU's principles on the interpretation of electronic communications are relevant to smart contract construction, establishing that the communicative intent of parties must be considered alongside the literal text (or code) of electronic communications.
 - **European Law Institute (ELI) Principles on Smart Contracts (2023):** While not binding, the ELI's model rules provide influential guidance on the interaction between smart contracts and European private law, addressing: formation of contract through code interaction, interpretation of smart contract terms, remedies for coding errors, and the applicability of consumer protection rules.
 - **European Commission Expert Group on Regulatory Obstacles to Financial Innovation (ROFIEG, 2019):** Recommended that EU law should be clarified to ensure that smart contracts can satisfy legal requirements for contracts in regulated financial services, including requirements for record-keeping, disclosure, and investor protection.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="The European Parliament hemicycle in Strasbourg, where the Markets in Crypto-Assets Regulation (MiCA) was adopted in 2023." loading="lazy" />
+<figcaption>The European Parliament hemicycle in Strasbourg, where the Markets in Crypto-Assets Regulation (MiCA) was adopted in 2023.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

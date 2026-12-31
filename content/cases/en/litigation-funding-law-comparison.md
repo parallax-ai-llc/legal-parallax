@@ -4,7 +4,8 @@ name: "Litigation Funding: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Civil Procedure", "Corporate Law", "Access to Justice"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg"
+imageCredit: "Sitacuisses, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legal_financing"
 lastUpdated: "2026-03-11"
@@ -153,17 +154,32 @@ On September 13, 2022, the European Parliament adopted a Resolution on responsib
 - Prohibition of funder control over litigation decisions
 - Ethical standards for funders
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="The European Parliament, which in 2022 called for EU rules on third-party litigation funding" loading="lazy" />
+<figcaption>The European Parliament, which in 2022 called for EU rules on third-party litigation funding.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### ECHR Access to Justice
 
 The ECHR's jurisprudence on access to justice under Article 6 supports the principle that litigation funding can enhance the right of access to court:
 
 **Kreuz v. Poland (Application No. 28249/95, June 19, 2001):** The Court held that the imposition of court fees that effectively prevent access to court may violate Article 6(1). By analogy, litigation funding that overcomes financial barriers to litigation serves the Article 6 objective of ensuring effective access to justice.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights" loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Stanev v. Bulgaria (Application No. 36760/06, Grand Chamber, January 17, 2012):** The Grand Chamber confirmed that the right of access to court must be practical and effective, not merely theoretical and illusory.
 
 ### CJEU Jurisprudence
 
 **Case C-279/09, DEB Deutsche Energiehandels- und Beratungsgesellschaft (2010):** The CJEU held that the right to effective judicial protection under Article 47 of the EU Charter of Fundamental Rights may require the provision of legal aid to legal persons (corporations) where the denial of aid would make it effectively impossible to exercise EU law rights. While not directly addressing private litigation funding, the decision underscores the EU's commitment to effective access to justice, a value that commercial litigation funding can serve.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="The Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg.<span class="credit">Cédric Puisney from Brussels, Belgium, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

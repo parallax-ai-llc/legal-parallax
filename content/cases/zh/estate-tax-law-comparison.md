@@ -4,7 +4,8 @@ name: "遗产税与赠与税：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["税法", "继承法", "财富转移监管"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/IRS_Building.jpg/1280px-IRS_Building.jpg"
+imageCredit: "Reynolds, <a href=\"https://commons.wikimedia.org/wiki/File:IRS_Building.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Estate_tax_in_the_United_States"
 lastUpdated: "2026-03-11"
@@ -58,6 +59,11 @@ lastUpdated: "2026-03-11"
 ### 三星继承案
 
 三星集团会长李健熙于2020年10月25日去世，其遗产估值超过26万亿韩元，产生了历史上最大的继承税评估。李氏家族——包括继承人李在镕——被评估约12万亿韩元（约100亿美元）的继承税，分五年分期缴纳。为筹集资金，家族向国家博物馆捐赠了大量艺术品收藏，并以三星股份作为抵押。该案重新引发了关于韩国继承税率是否过高、是否不利于企业传承规划的全国性辩论。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Lee_Kun-Hee.jpg" alt="2020年去世、引发韩国史上最大遗产税的三星会长李健熙。" loading="lazy" />
+<figcaption>2020年去世、引发韩国史上最大遗产税的三星会长李健熙。<span class="credit">Republic of Korea, <a href="https://commons.wikimedia.org/wiki/File:Lee_Kun-Hee.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 2024年改革提案
 
@@ -143,11 +149,21 @@ TCJA将免征额从约560万美元翻倍至1120万美元，并经通胀调整。
 
 联邦宪法法院（BVerfG）在其2014年12月17日的里程碑判决（1 BvL 21/12）中裁定，当时的企业财产免税形式因范围过广而违宪，导致了2016年的改革，引入了现行的工资和持有期要求制度。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院与欧盟
 
 ### 欧盟自由流动约束
 
 虽然欧盟尚未统一继承税或赠与税，但欧盟法院已发展了重要的判例法，限制成员国阻碍资本自由流动（《欧盟运行条约》第63条）的继承税条款：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="位于卢森堡的欧盟法院。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Mattner案（C-510/08，2010年）：** 德国对居民给予40万欧元免征额但对非居民仅给予2000欧元赠与税免征额的规定被裁定违反资本自由流动。
 
@@ -160,6 +176,11 @@ TCJA将免征额从约560万美元翻倍至1120万美元，并经通胀调整。
 ### 欧洲人权法院判例
 
 欧洲人权法院在继承税问题上通常根据《第一议定书》第1条给予各国较大的裁量余地：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权大楼。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Burden诉英国案（申请号13378/05，大审判庭，2008年）：** 两位年长姐妹质疑英国拒绝将配偶继承税免税适用于共同居住的兄弟姐妹。大审判庭以15票对2票裁定配偶和兄弟姐妹之间的差别待遇是合理的，因为婚姻构成了根本不同的法律关系。
 

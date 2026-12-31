@@ -4,7 +4,8 @@ name: "伪造货币：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "金融犯罪", "货币法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg/1280px-Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg"
+imageCredit: "DXR, <a href=\"https://commons.wikimedia.org/wiki/File:Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Counterfeit"
 lastUpdated: "2026-03-11"
@@ -98,6 +99,11 @@ lastUpdated: "2026-03-11"
 
 **Fox v. State of Ohio, 46 U.S. 410 (1847)：** 这是最高法院最早处理伪造货币的案件之一，Fox案确立了联邦和州政府均可就同一行为追诉伪造货币犯罪而不违反禁止双重追诉条款的原则。被告因传递伪造银元而被俄亥俄州法院定罪。最高法院裁定，州对个别受害者实施欺诈行为的追诉与联邦对危害国家货币体系犯罪的追诉是不同的，由此确立了伪造货币背景下的双重主权原则。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>美国最高法院在Fox v. State of Ohio案（1847年）中裁定，联邦和州政府均可惩处与伪造货币相关的行为。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **"冒烟之龙"行动和"皇家魅力"行动（2002-2005年）：** 这两项平行的卧底行动由联邦探员在新泽西州和加利福尼亚州进行，目标是贩运超级美元——据信来自朝鲜的质量极高的伪造100美元钞票——的华人三合会犯罪集团成员。行动导致至少87人被捕，约450万美元伪币被缴获。这些案件展示了伪造货币与有组织犯罪和国家安全关切的交汇。
 
 **Anatasios Arnaouti（2005年）：** 虽然在英格兰曼彻斯特被起诉，但此案涉及美国特勤局的重要合作。Arnaouti领导的伪造行动在18个月内制造了约3500万美元的伪造美国100美元钞票和250万英镑的伪造10英镑钞票。他被判处八年监禁。该案说明了美国伪造货币执法通过国际合作协议实现的域外效力。
@@ -142,6 +148,11 @@ lastUpdated: "2026-03-11"
 
 联邦刑事警察局（BKA——Bundeskriminalamt）是德国伪造货币调查的中央机构，并与欧洲刑警组织的欧洲伪造货币中心协调合作。根据欧盟第1338/2001号条例的要求，德意志联邦银行运营着国家分析中心，负责检验和分类伪造欧元纸币。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Bka-wiesbaden-w1.jpg/1280px-Bka-wiesbaden-w1.jpg" alt="威斯巴登联邦刑事警察局（Bundeskriminalamt）鸟瞰图" loading="lazy" />
+<figcaption>位于威斯巴登的联邦刑事警察局（BKA）是德国伪造货币侦查的中央机关，并与欧洲刑警组织欧洲伪钞中心合作。<span class="credit">Wo st 01 (There are 682 Pictures in my Category ) See also Toolserver, <a href="https://commons.wikimedia.org/wiki/File:Bka-wiesbaden-w1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 2024年上半年，德国检测到约38,600张伪造欧元纸币，面值约240万欧元——较2023年下半年增长29%，但相对于流通中真币的数量，这一数字仍处于历史低位。
 
 ### 标志性案件
@@ -184,6 +195,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲刑警组织与制度执法
 
 欧洲刑警组织运营着欧洲伪造货币中心，作为欧盟伪造欧元战略和行动分析的中心枢纽。2024年，欧洲中央银行报告伪造欧元纸币数量维持在历史低位，全欧盟范围内约有467,000张伪币被撤出流通——这一数字仅占流通中约300亿张真钞的极小比例。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/38/Europol_Headquarters%2C_The_Hague%2C_Netherlands_-_20100609.jpg" alt="海牙的欧洲刑警组织总部" loading="lazy" />
+<figcaption>位于海牙的欧洲刑警组织欧洲伪钞中心是欧盟分析欧元伪造的枢纽；2024年约有46.7万张伪造欧元纸币被收缴。<span class="credit">Pikachu., <a href="https://commons.wikimedia.org/wiki/File:Europol_Headquarters,_The_Hague,_Netherlands_-_20100609.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 标志性案件与发展
 

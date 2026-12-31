@@ -4,7 +4,8 @@ name: "先住民族の権利：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["憲法", "人権", "少数者の権利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Delegates_from_34_tribes_in_front_of_Creek_Council_House%2C_Indian_Territory%2C_1880_-_NARA_-_519141.jpg/1280px-Delegates_from_34_tribes_in_front_of_Creek_Council_House%2C_Indian_Territory%2C_1880_-_NARA_-_519141.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Delegates_from_34_tribes_in_front_of_Creek_Council_House,_Indian_Territory,_1880_-_NARA_-_519141.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Indigenous_rights"
 lastUpdated: "2026-03-11"
@@ -79,6 +80,11 @@ lastUpdated: "2026-03-11"
 
 最高裁判所は5対4でマスコギー（クリーク）族の居留地をオクラホマ州において連邦議会が解消したことはなかったと判示し、オクラホマ州東部の大部分が連邦刑法上の「インディアン・カントリー」のままであることを意味した。この判決は刑事管轄権、部族の権限、および条約に基づく権利の承認に重大な影響を及ぼした。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Muscogee_%28Creek%29_Nation_Council_House.jpg/1280px-Muscogee_%28Creek%29_Nation_Council_House.jpg" alt="オクラホマ州オクマルギーのクリーク議事堂" loading="lazy" />
+<figcaption>マスコギー（クリーク）・ネイションの歴史的議事堂であるオクマルギーのクリーク議事堂。McGirt v. Oklahoma（2020年）は同族の保留地が廃止されていないと判断した。<span class="credit">Rdlogan05, <a href="https://commons.wikimedia.org/wiki/File:Muscogee_(Creek)_Nation_Council_House.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 植民地時代の歴史と補償
@@ -97,6 +103,11 @@ lastUpdated: "2026-03-11"
 
 ドイツの博物館は、ベニン・ブロンズを含む植民地時代に取得された遺物の重要なコレクションを保有している。2022年、ドイツは1,100点以上のベニン・ブロンズの所有権をナイジェリアに移転し、植民地時代の遺物の最大規模の返還のひとつとなった。ドイツ博物館協会の植民地的文脈からのコレクションの取扱いに関するガイドライン（2018年、2021年改訂）は、植民地時代の収蔵品の特定、調査、および潜在的な返還のための枠組みを提供している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Benin_Bronzes%2C_Horniman_Museum.jpg/1280px-Benin_Bronzes%2C_Horniman_Museum.jpg" alt="展示されているベニン・ブロンズ" loading="lazy" />
+<figcaption>ロンドンで展示されているベニン・ブロンズ。ドイツは2022年に1,100点を超えるベニン・ブロンズの所有権をナイジェリアに移転した。<span class="credit">Mike Peel, <a href="https://commons.wikimedia.org/wiki/File:Benin_Bronzes,_Horniman_Museum.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR・EU / 国際
 
 ### 先住民族の権利に関する国連宣言（UNDRIP、2007年）
@@ -109,6 +120,11 @@ UNDRIPは、2007年9月13日に国連総会により144カ国の賛成で採択�
 - 伝統的な土地、領域、および資源に対する権利（第25条〜第27条）
 - 先住民族に影響を及ぼす法律または行政措置の採択前の自由意思に基づく事前の十分な情報に基づく同意（FPIC）（第19条）
 - 没収または奪取された土地、領域、および資源に対する救済の権利（第28条）
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/United_Nations_General_Assembly_Hall_%283%29.jpg/1280px-United_Nations_General_Assembly_Hall_%283%29.jpg" alt="国連総会議場" loading="lazy" />
+<figcaption>国連総会議場。総会は2007年9月13日、144か国の賛成で先住民族の権利に関する国連宣言（UNDRIP）を採択した。<span class="credit">Basil D Soufi, <a href="https://commons.wikimedia.org/wiki/File:United_Nations_General_Assembly_Hall_(3).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### ILO第169号条約（1989年）
 
@@ -149,6 +165,11 @@ EUは先住民族の権利を複数の政策分野に統合している：
 ### 真実と和解
 
 すべての法域が異なる方法で歴史的正義に取り組んでいる。韓国の済州4・3真実委員会、ドイツのヘレロ族およびナマ族の大量虐殺承認、ならびに米国の様々な和解法および真実究明の取り組みは、先住民族またはその他の疎外されたコミュニティに対する歴史的不正義に対処するための異なるアプローチを反映している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Jeju_4.3_Peace_Park_-_Memorial_Hall.jpg/1280px-Jeju_4.3_Peace_Park_-_Memorial_Hall.jpg" alt="済州4・3平和公園の慰霊施設" loading="lazy" />
+<figcaption>2000年に発足した済州4・3事件真相究明委員会の後に造成された済州4・3平和公園。<span class="credit">GtDX8NNO3Efn2oF6q0s3, <a href="https://commons.wikimedia.org/wiki/File:Jeju_4.3_Peace_Park_-_Memorial_Hall.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 年表
 

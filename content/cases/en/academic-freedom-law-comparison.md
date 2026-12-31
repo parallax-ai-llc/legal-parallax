@@ -4,7 +4,8 @@ name: "Academic Freedom: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Education Law", "Constitutional Law", "Labor Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Frontansicht_des_Hauptgeb%C3%A4udes_der_Humboldt-Universit%C3%A4t_in_Berlin.jpg/1280px-Frontansicht_des_Hauptgeb%C3%A4udes_der_Humboldt-Universit%C3%A4t_in_Berlin.jpg"
+imageCredit: "Christian Wolf ( www.c-w-design.de ), <a href=\"https://commons.wikimedia.org/wiki/File:Frontansicht_des_Hauptgeb%C3%A4udes_der_Humboldt-Universit%C3%A4t_in_Berlin.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Academic_freedom"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Academic freedom -- the right of scholars, researchers, and educational institut
 Academic freedom in South Korea is protected by multiple constitutional provisions:
 
 **Article 22(1) Constitution:** "All citizens shall enjoy the freedom of learning and the arts (모든 국민은 학문과 예술의 자유를 가진다)." The Constitutional Court of Korea has interpreted this provision to encompass freedom of research, freedom of teaching, and freedom to publish research findings.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Seoul_National_University_Main_Gate_at_Night.jpg" alt="The main gate of Seoul National University." loading="lazy" />
+<figcaption>The main gate of Seoul National University.<span class="credit">Lawlite, <a href="https://commons.wikimedia.org/wiki/File:Seoul_National_University_Main_Gate_at_Night.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 31(4) Constitution:** "The autonomy of institutions of higher education and the professionalism of education shall be guaranteed under the conditions as prescribed by Act (대학의 자율성은 법률이 정하는 바에 의하여 보장된다)." This provision establishes the constitutional basis for university autonomy.
 
@@ -61,6 +67,11 @@ A persistent challenge to academic freedom in South Korea arises from the govern
 ### Legal Framework
 
 Academic freedom in the United States is not explicitly mentioned in the Constitution but has been judicially derived from the First Amendment by the Supreme Court.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Harvard_Yard_im_Sommer.jpg/1280px-Harvard_Yard_im_Sommer.jpg" alt="Harvard Yard at Harvard University in Cambridge, Massachusetts." loading="lazy" />
+<figcaption>Harvard Yard at Harvard University in Cambridge, Massachusetts.<span class="credit">Marco Almbauer, <a href="https://commons.wikimedia.org/wiki/File:Harvard_Yard_im_Sommer.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Key Supreme Court Decisions
 
@@ -92,6 +103,11 @@ The American Association of University Professors' 1940 Statement of Principles 
 ### Legal Framework
 
 Germany provides the strongest constitutional protection for academic freedom among the jurisdictions examined.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Library and courtroom of the Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe." loading="lazy" />
+<figcaption>Library and courtroom of the Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Article 5(3) Grundgesetz:** "Kunst und Wissenschaft, Forschung und Lehre sind frei" (Art and scholarship, research and teaching shall be free). Unlike Articles 5(1) (expression) and 5(2) (press), Article 5(3) contains no express limitation clause (Gesetzesvorbehalt). The Federal Constitutional Court has held that this means academic freedom can only be limited by other constitutional values of equal or higher rank, not by ordinary legislation.
 
@@ -125,6 +141,11 @@ A growing concern in German academic freedom discourse is the influence of third
 ### EU Charter of Fundamental Rights
 
 **Article 13:** "The arts and scientific research shall be free of constraint. Academic freedom shall be respected." This is the only provision among the four jurisdictions that explicitly names "academic freedom" (akademische Freiheit) in a constitutional or quasi-constitutional text (alongside Germany's implicit protection through Wissenschaftsfreiheit).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/N%C3%A1dor_Street_9%2C_Central_European_University_Front.jpg" alt="The Central European University building on Nádor Street in Budapest; Hungary’s 2017 higher-education law forced CEU to move its U.S.-accredited programs to Vienna." loading="lazy" />
+<figcaption>The Central European University building on Nádor Street in Budapest; Hungary’s 2017 higher-education law forced CEU to move its U.S.-accredited programs to Vienna.<span class="credit">Ok2play, <a href="https://commons.wikimedia.org/wiki/File:N%C3%A1dor_Street_9%2C_Central_European_University_Front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### ECHR -- Article 10 (Freedom of Expression)
 

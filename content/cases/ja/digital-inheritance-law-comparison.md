@@ -4,7 +4,8 @@ name: "デジタル相続法：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "相続法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg/1280px-Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg"
+imageCredit: "mikemacmarketing, <a href=\"https://commons.wikimedia.org/wiki/File:Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Digital_inheritance"
 lastUpdated: "2026-03-16"
@@ -91,6 +92,11 @@ RUFADAが統一的な枠組みを提供するものの、州レベルでは重�
 
 - **Cardwell v. Borders (2024, Texas)：** テキサス州の遺産検認裁判所はRUFADAを適用し、暗号資産取引所に対して完全な取引履歴およびアクセス資格情報を遺産管理人に提供するよう命じ、RUFADAの受託者アクセス規定が中央集権型取引所だけでなく分散型金融（DeFi）ウォレットインターフェースにも適用されることを確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Yahoo_Headquarters.jpg" alt="サニーベールのYahoo!本社。マサチューセッツ州最高裁はAjemian v. Yahoo!（2016年）で、連邦法は死亡した利用者のメールを遺産管理人に提供することを妨げないとした" loading="lazy" />
+<figcaption>サニーベールのYahoo!本社。マサチューセッツ州最高裁はAjemian v. Yahoo!（2016年）で、連邦法は死亡した利用者のメールを遺産管理人に提供することを妨げないとした<span class="credit">photographer Coolcaesar, <a href="https://commons.wikimedia.org/wiki/File:Yahoo_Headquarters.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -127,6 +133,11 @@ RUFADAが統一的な枠組みを提供するものの、州レベルでは重�
 
 - **フランクフルト上級地方裁判所、暗号資産相続紛争（2024年）：** フランクフルト上級地方裁判所は、故人が秘密鍵を記録していなかったビットコインウォレットに関する共同相続人間の紛争を審理した。裁判所は、ビットコインが共同相続人間の均等分割を必要とする遺産財産を構成すると判示し、秘密鍵を探すための被相続人のデバイスのフォレンジックデジタル調査を命じ、調査費用を遺産に帰属させた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Karlsruhe-Bundesgerichtshof-04-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-04-2018-gje.jpg" alt="2018年にFacebookアカウントは手紙や日記と同様に相続人に承継されると判断したドイツ連邦通常裁判所" loading="lazy" />
+<figcaption>2018年にFacebookアカウントは手紙や日記と同様に相続人に承継されると判断したドイツ連邦通常裁判所<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-04-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU枠組み
 
 ### 条約の条文
@@ -156,6 +167,11 @@ EUはデジタル相続に特化した立法を制定していないが、いく
 - **Bărbulescu v. Romania（大法廷、2017年、App. No. 61496/08）：** デジタル相続事件ではないが、大法廷のデジタル通信におけるプライバシー期待に関する分析は、デジタル相続の文脈における相続人のアクセスと通信相手のプライバシーの衡量に示唆を与える。
 
 - **Delfi AS v. Estonia（大法廷、2015年、App. No. 64569/09）：** ユーザー生成コンテンツに関する仲介者の責任についての裁判所の分析は、死亡したユーザーのデジタルコンテンツを保存またはアクセスを提供するプラットフォームの義務に影響を及ぼす。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所「人権宮」" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所「人権宮」<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

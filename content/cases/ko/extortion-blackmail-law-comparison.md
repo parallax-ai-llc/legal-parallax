@@ -4,7 +4,8 @@ name: "공갈·협박: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "재산범죄", "강요"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1280px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg"
+imageCredit: "ajay_suresh, <a href=\"https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Extortion"
 lastUpdated: "2026-03-11"
@@ -101,6 +102,11 @@ Hobbs Act 공갈의 구성요소:
 
 **Evans v. United States, 504 U.S. 255(1992):** 대법원은 Hobbs Act의 "공직의 외관 하에서의" 공갈에 공직자의 적극적 유인 행위가 필요한 요소가 아니라고 판시하였다. 수동적으로 뇌물을 수령하는 공직자도 공갈로 유죄 판결을 받을 수 있다. 이 판결은 공직 부패 수단으로서 Hobbs Act의 적용 범위를 크게 확대하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Sekhar v. United States, 570 U.S. 729(2013):** 법원은 만장일치로 투자 추천을 강요하려는 시도가 Hobbs Act에 따른 공갈에 해당하지 않는다고 판시하였는데, 법률고문의 추천은 한 사람에서 다른 사람에게 이전될 수 있는 "획득 가능한 재산"이 아니기 때문이다. Scalia 대법관은 다수의견에서 보통법 전통을 원용하여 "재산 획득"의 의미를 제한하였다.
 
 **Scheidler v. National Organization for Women, Inc., 537 U.S. 393(2003):** 법원은 Hobbs Act가 피고인이 실제로 재산을 획득하였거나 획득하려 시도하였을 것을 요구하며, 단순히 타인의 재산권을 방해하거나 박탈하는 것만으로는 불충분하다고 판시하였다. 이로써 시위 관련 사건에서 Hobbs Act의 적용이 축소되었다.
@@ -141,6 +147,11 @@ Hobbs Act 공갈의 구성요소:
 
 BGH는 상사분쟁에서의 정당한 압력과 형사적 공갈의 경계를 다루어왔다. 채권자가 대금 지급이 이루어지지 않으면 채무자의 행위를 폭로하겠다고 위협하는 사안에서, 법원은 Verwerflichkeit 심사를 적용한다: 행위 폭로가 주장된 채무와 합리적 관련이 있는 경우 위협은 적법할 수 있다. 그러나 위협이 요구에 비해 비례성을 결여하거나 기저 분쟁과 무관한 경우 형사적 공갈에 해당한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="연방대법원(BGH)이 자리한 카를스루에의 대공세자궁." loading="lazy" />
+<figcaption>연방대법원(BGH)이 자리한 카를스루에의 대공세자궁.<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 독일 법원은 디지털 공갈도 광범위하게 다루어 제253조 StGB를 랜섬웨어 공격과 온라인 성착취 범죄에 적용하고 있다. 연방정보기술보안청(BSI)은 사이버 공갈 사건의 상당한 증가를 보고하였으며, 이는 Europol의 유럽사이버범죄센터(EC3)를 통한 강화된 수사 협력으로 이어졌다.
 
 ## ECHR 및 EU
@@ -148,6 +159,11 @@ BGH는 상사분쟁에서의 정당한 압력과 형사적 공갈의 경계를 �
 ### ECHR 체계
 
 유럽인권협약은 공갈이나 협박을 직접 범죄화하지 않으나, 피해자 보호와 피고인의 공정한 처우 모두에 관한 의무를 회원국에 부과하는 권리 체계를 수립한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권 빌딩." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권 빌딩.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **제3조 -- 고문 및 비인도적 처우의 금지:**
 국가는 비인도적 또는 굴욕적 처우의 기준에 달하는 강압적 범죄 행위로부터 개인을 보호할 적극적 의무를 진다. 공갈이 지속적 심리적 압박, 폭력 위협 또는 취약성의 착취를 수반하는 경우, 그러한 행위의 예방 또는 수사 실패는 제3조 책임을 발생시킬 수 있다.

@@ -4,7 +4,8 @@ name: "食品援助计划：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["社会福利", "粮食安全", "公共福利法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Deputy_Secretary_Kathleen_Merrigan_helps_launch_Wireless_EBT_at_Baltimore_Farmers%27_Market_and_Bazaar_%2820120708-OSEC-LSC-0040%29.jpg/1280px-Deputy_Secretary_Kathleen_Merrigan_helps_launch_Wireless_EBT_at_Baltimore_Farmers%27_Market_and_Bazaar_%2820120708-OSEC-LSC-0040%29.jpg"
+imageCredit: "USDAgov, <a href=\"https://commons.wikimedia.org/wiki/File:Deputy_Secretary_Kathleen_Merrigan_helps_launch_Wireless_EBT_at_Baltimore_Farmers%27_Market_and_Bazaar_(20120708-OSEC-LSC-0040).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Food_bank"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的食品援助体系在以宪法保障的有尊严最低生活标准为核心的综合社会安全网内运行。《大韩民国宪法》第34条（대한민국 헌법 제34조）规定所有公民享有人的尊严生活的权利，国家应努力促进社会福利。这一宪法使命通过若干相互关联的法律加以实施。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/A_South_Korean_school_lunch.jpg/1280px-A_South_Korean_school_lunch.jpg" alt="依据《学校供餐法》提供的韩国学校午餐" loading="lazy" />
+<figcaption>依据《学校供餐法》提供的韩国学校午餐<span class="credit">570cjk, <a href="https://commons.wikimedia.org/wiki/File:A_South_Korean_school_lunch.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **《国民基础生活保障法》（국민기초생활보장법）：** 于1999年9月7日颁布，2000年10月1日生效，该法取代了1961年的《生活保护法》（생활보호법）。该法确立了对收入低于规定门槛的个人和家庭的最低生存支持（包括食品）的法律上可执行的权利。生活补助（생계급여）提供给认定收入低于中位收入30%的家庭，由中央生活保障委员会（중앙생활보장위원회）每年确定。2024年，单人家庭的生活补助门槛设定为约713,102韩元/月。
 
@@ -107,6 +113,11 @@ Consolidated Appropriations Act, 2023将暑期EBT计划永久化，在学校餐�
 
 **BVerfG，2019年11月5日判决（1 BvL 7/16）——制裁判决：** 法院裁定超过标准需求金额30%的福利制裁违宪，因为这威胁到最低生存水平。该判决直接影响了食品安全，限制了因不遵守就业要求而可被削减的食品相关福利的程度。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Tafel（食品银行）网络
 
 Deutsche Tafel e.V.网络成立于1993年，受美国食品银行模式启发，由约60,000名志愿者运营的超过970个Tafeln（食品分发中心）组成。Tafeln从零售商、生产商和餐馆收集剩余食品，以名义费用（通常每次1-2欧元）分发给约200万人。Tafeln根据一般慈善法（Gemeinnützigkeitsrecht）运营，并根据Abgabenordnung (AO)第52条被认定为免税组织。没有专门的联邦法规管理食品银行运营。
@@ -132,6 +143,11 @@ Regulation (EU) 2016/791设立了欧盟学校水果、蔬菜和牛奶计划，�
 ### 欧洲人权法院
 
 ECHR不包含明确的食品权。然而，法院已通过若干公约条款间接涉及食品安全：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院大楼<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第3条（禁止不人道或有辱人格的待遇）：** 在M.S.S. v. Belgium and Greece (Application No. 30696/09, Grand Chamber Judgment of January 21, 2011)案中，法院认定希腊因未能为寻求庇护者提供充足的生活条件（包括获得食品的渠道）而违反了第3条。申请人在极端贫困中生活了数月，没有任何满足包括食品在内的基本需求的手段。法院认为希腊当局未能满足申请人的基本需求构成有辱人格的待遇。
 

@@ -4,7 +4,8 @@ name: "Droit de la non-discrimination : Analyse juridique comparée"
 date: "2026-03-11"
 nationality: "Comparatif"
 occupation: ["Droit constitutionnel", "Droits de l'homme", "Droit du travail"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg/1280px-Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg"
+imageCredit: "Cecil Stoughton, White House Press Office (WHPO), <a href=\"https://commons.wikimedia.org/wiki/File:Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anti-discrimination_law"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Le droit de la non-discrimination -- l'ensemble des règles interdisant le trait
 ### Cadre juridique
 
 L'article 11 de la Constitution dispose : « (1) Tous les citoyens sont égaux devant la loi et il n'y a pas de discrimination dans la vie politique, économique, sociale ou culturelle en raison du sexe, de la religion ou du statut social. (2) Aucune caste privilégiée ne sera reconnue ni établie sous quelque forme que ce soit. »
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/National_Human_Rights_Commission_of_Korea.jpg/1280px-National_Human_Rights_Commission_of_Korea.jpg" alt="Le siège de la Commission nationale des droits de l’homme de Corée à Séoul." loading="lazy" />
+<figcaption>Le siège de la Commission nationale des droits de l’homme de Corée à Séoul.<span class="credit">EllalineSeoul, <a href="https://commons.wikimedia.org/wiki/File:National_Human_Rights_Commission_of_Korea.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0 1.0</a></span></figcaption>
+</figure>
 
 La loi sur la Commission nationale des droits de l'homme (국가인권위원회법), promulguée en 2001, a créé la Commission nationale des droits de l'homme (CNDH, 국가인권위원회) en tant qu'institution indépendante chargée d'enquêter sur les plaintes pour discrimination. L'article 2(3) définit les actes discriminatoires comme ceux impliquant un traitement défavorable fondé sur 19 motifs, y compris le sexe, la religion, le handicap, l'âge, le statut social, la région d'origine, l'origine nationale, l'ethnie, la condition physique, l'état civil, la grossesse, le statut familial, la race, la couleur de peau, la pensée ou l'opinion politique, les antécédents judiciaires, l'orientation sexuelle, le niveau d'éducation et les antécédents médicaux.
 
@@ -70,6 +76,11 @@ Le Quatorzième Amendement (1868) dispose : « Aucun État ne pourra... refuser 
 
 **Title VII du Civil Rights Act of 1964 (42 U.S.C. Section 2000e) :** Interdit la discrimination dans l'emploi fondée sur la race, la couleur, la religion, le sexe et l'origine nationale. La Cour suprême dans Bostock v. Clayton County, 590 U.S. 644 (2020), a jugé que l'interdiction de la discrimination fondée sur le sexe du Title VII englobe la discrimination fondée sur l'orientation sexuelle et le statut transgenre.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Le bâtiment de la Cour suprême des États-Unis à Washington." loading="lazy" />
+<figcaption>Le bâtiment de la Cour suprême des États-Unis à Washington.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Americans with Disabilities Act of 1990 (ADA, 42 U.S.C. Section 12101) :** Interdit la discrimination fondée sur le handicap dans l'emploi (Titre I), les services publics (Titre II) et les lieux publics (Titre III). Exige des aménagements raisonnables pour les personnes qualifiées ayant un handicap.
 
 **Age Discrimination in Employment Act of 1967 (ADEA, 29 U.S.C. Section 621) :** Interdit la discrimination dans l'emploi contre les personnes âgées de 40 ans et plus.
@@ -89,6 +100,11 @@ Le Quatorzième Amendement (1868) dispose : « Aucun État ne pourra... refuser 
 ### Cadre juridique
 
 L'article 3 de la Loi fondamentale dispose : « (1) Toutes les personnes sont égales devant la loi. (2) Les hommes et les femmes ont des droits égaux... (3) Nul ne sera favorisé ou désavantagé en raison de son sexe, de sa filiation, de sa race, de sa langue, de sa patrie et de son origine, de sa foi ou de ses opinions religieuses ou politiques. Nul ne sera désavantagé en raison de son handicap. »
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Le Reichstag à Berlin, siège du Bundestag allemand." loading="lazy" />
+<figcaption>Le Reichstag à Berlin, siège du Bundestag allemand.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Allgemeines Gleichbehandlungsgesetz (AGG, 2006)
 
@@ -116,6 +132,11 @@ La FADA, créée en vertu de la section 25 de l'AGG, sert d'organe indépendant 
 ### Article 14 de la CEDH et Protocole 12
 
 L'article 14 interdit la discrimination dans la jouissance des droits et libertés reconnus par la Convention. Le Protocole 12, ouvert à la signature en 2000, prévoit une interdiction autonome de la discrimination non limitée aux droits de la Convention. Cependant, en 2026, seuls 20 États ont ratifié le Protocole 12, limitant son impact pratique.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="La Cour de justice de l’Union européenne à Luxembourg." loading="lazy" />
+<figcaption>La Cour de justice de l’Union européenne à Luxembourg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Directives égalité de l'UE
 

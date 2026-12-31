@@ -4,7 +4,8 @@ name: "生殖技術：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["医療法", "家族法", "生命倫理"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/93/InVitroFertilization.jpg"
+imageCredit: "US Government Owned Photo, <a href=\"https://commons.wikimedia.org/wiki/File:InVitroFertilization.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Assisted_reproductive_technology"
 lastUpdated: "2026-03-11"
@@ -116,6 +117,11 @@ SGB V第27a条は、女性が25歳から40歳、男性が25歳から50歳の既�
 ### 欧州人権裁判所
 
 ECtHRは第8条（私生活および家庭生活を尊重される権利）および第14条（差別の禁止）に基づき、ARTに関する広範な判例法を発展させてきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧州人権裁判所の法廷。" loading="lazy" />
+<figcaption>欧州人権裁判所の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Evans v. United Kingdom（Application No. 6339/05、大法廷判決、2007年4月10日）：** 大法廷は、胚の継続保管・使用に両方の配偶子提供者からの継続的同意を要求する英国の要件が第8条に違反しないと判示し、胚の地位という敏感な倫理的問題について国に広い評価の余地を付与した。元パートナーが凍結胚の使用への同意を撤回した申立人は、IVFにそれらを使用することを認められなかった。
 

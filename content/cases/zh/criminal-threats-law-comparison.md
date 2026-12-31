@@ -4,7 +4,8 @@ name: "刑事威胁：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "公共安全", "威胁评估"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Photo by Mr. Kjetil Ree., <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Intimidation"
 lastUpdated: "2026-03-11"
@@ -49,6 +50,11 @@ lastUpdated: "2026-03-11"
 ### 司法解释
 
 韩国大法院（대법원）在解释威胁犯罪方面确立了若干关键原则。在大法院判决2007Do606号（2007年）中，法院认定威胁不必是明确的口头表达，可以通过行为、手势或暗示伤害的情境来传达。法院还阐明，威胁应当从处于被害人立场的合理之人的视角来评估，需考虑当事人之间的关系、通信发出的背景以及所威胁伤害的具体程度。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="首尔的韩国大法院大楼" loading="lazy" />
+<figcaption>韩国大法院在2007Do606号判决中认定，胁迫可以通过行为或情境传达，并应以理性人的视角加以判断。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 与其他法律的交叉
 
@@ -100,6 +106,11 @@ lastUpdated: "2026-03-11"
 
 德国通过《刑法典》第241条（Bedrohung）规制刑事威胁，该条通过2021年3月30日的《打击右翼极端主义和仇恨犯罪法》（Gesetz zur Bekämpfung des Rechtsextremismus und der Hasskriminalität）进行了重大扩展。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="联邦议院所在的柏林国会大厦" loading="lazy" />
+<figcaption>联邦议院通过2021年3月30日的《打击右翼极端主义和仇恨犯罪法》扩大了《刑法典》第241条的适用范围。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **2021年前版本：** 第241条此前仅将威胁实施Verbrechen（最低刑期一年以上有期徒刑的严重刑事犯罪）的行为入刑。这一限制意味着威胁实施轻微殴打、性骚扰或财产损害的行为不在覆盖范围内，除非构成严重刑事犯罪的威胁。
 
 **2021年后版本：** 改革后的第241条大幅拓宽了刑事威胁的范围：
@@ -123,11 +134,21 @@ lastUpdated: "2026-03-11"
 
 联邦宪法法院（Bundesverfassungsgericht）在若干判决中处理了受保护表达与刑事威胁之间的界限。在里程碑性的Wunsiedel判决（BVerfGE 124, 300，2009年）中，法院认定《基本法》第5条第2款关于限制言论的一般框架要求限制措施服务于合法目的、适当且必要，并保持比例性。适用于刑事威胁，这意味着政治话语背景下的模糊或夸张言论享有更高的保护，而针对特定个人的具体且可信的威胁则不受宪法保护。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="卡尔斯鲁厄的联邦宪法法院（Bundesverfassungsgericht）" loading="lazy" />
+<figcaption>联邦宪法法院在Wunsiedel裁定（BVerfGE 124, 300，2009年）中确立了依《基本法》第5条第2款限制言论的比例原则框架。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院与欧盟
 
 ### 欧洲人权法院
 
 欧洲人权法院主要通过第10条（言论自由）和第8条（私人生活受尊重的权利）的视角发展了关于刑事威胁的大量判例法。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>大审判庭在Perinçek v. Switzerland案（2015年）中列出了判断言论是否危险到足以依第10条施加刑事制裁的因素。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Perinçek诉瑞士案 [大审判庭]（申诉号27510/08，2015年）：** 虽然主要涉及否认种族灭绝问题，但大审判庭的分析建立了评估言论何时构成足以证明刑事制裁合理的危险的综合框架。法院确定了六个因素：相关言论是否在紧张的政治或社会背景下发表、是否可被视为直接或间接的暴力煽动、发言人是否具有影响力地位，以及相关言论是否被广泛传播。
 

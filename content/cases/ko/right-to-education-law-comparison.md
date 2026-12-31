@@ -4,7 +4,8 @@ name: "교육받을 권리: 다국가 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["헌법", "인권", "교육법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Brown_V._Board_of_Education_Exhibit.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Brown_V._Board_of_Education_Exhibit.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_education"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ lastUpdated: "2026-03-11"
 
 사교육 산업(학원, 하원)은 대한민국 교육의 특징적 요소이다. 헌법재판소는 2000년 획기적 결정(98헌가16)에서 새벽 및 심야 학원 운영을 금지하는 법률이 교육받을 권리와 직업의 자유를 침해한다며 위헌으로 선언하였다. 이후 정부는 전면 금지 대신 학원 운영 시간 제한(대부분의 관할권에서 오후 10시 이후 운영 금지)을 시행하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Hakwon_street_1971-07-24.png/1280px-Hakwon_street_1971-07-24.png" alt="1971년 서울의 학원가." loading="lazy" />
+<figcaption>1971년 서울의 학원가.<span class="credit">대한민국역사박물관 (National Museum of Contemporary Korean History), <a href="https://commons.wikimedia.org/wiki/File:Hakwon_street_1971-07-24.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 보충교육의 높은 강도는 대학 입시의 핵심인 대학수학능력시험(수능)의 고부담적 성격을 반영한다. 2024년 사교육비 지출은 약 27조 원에 달하여 가계에 상당한 경제적 부담을 주고 있다.
 
 ### 특수교육
@@ -64,6 +70,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 미국 헌법은 교육에 대해 언급하지 않는다. San Antonio Independent School District v. Rodriguez, 411 U.S. 1 (1973)에서 연방대법원은 5대 4로 교육이 평등보호 조항에 따른 기본권이 아니며, 지방재산세에 기반한 학교 재정 격차가 수정헌법 제14조를 위반하지 않는다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Warren_Court_1953.jpg" alt="브라운 대 교육위원회 사건(1954)을 판결한 워런 대법원." loading="lazy" />
+<figcaption>브라운 대 교육위원회 사건(1954)을 판결한 워런 대법원.<span class="credit">United Press International telephoto, <a href="https://commons.wikimedia.org/wiki/File:Warren_Court_1953.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 그러나 모든 주 헌법에 교육 조항이 포함되어 있으며, 주 법원은 이러한 규정을 적절하고 공평한 재정 지원을 요구하는 것으로 해석하여 왔다. 학교 재정 소송 운동은 45개 이상의 주에서 획기적 주 법원 판결을 낳았으며, 많은 주의 법원이 의회에 재정 시스템 개혁을 명령하였다.
 
@@ -116,6 +127,11 @@ lastUpdated: "2026-03-11"
 
 독일은 2006년에서 2014년 사이에 공립대학의 등록금을 폐지하였으며, 현재 모든 주에서 내국인 및 EU 학생에게 학사 및 석사 과정의 무상교육을 제공한다. 비EU 학생은 바덴-뷔르템베르크주에서 학기당 1,500유로의 등록금을 부담한다. 연방직업교육촉진법(Bundesausbildungsförderungsgesetz, BAföG)은 학생에게 소득 기반 재정 지원을 제공한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Uni-Heidelberg_Aula.jpg/1280px-Uni-Heidelberg_Aula.jpg" alt="하이델베르크 대학교 대강당. 독일 공립대학은 등록금을 받지 않는다." loading="lazy" />
+<figcaption>하이델베르크 대학교 대강당. 독일 공립대학은 등록금을 받지 않는다.<span class="credit">Stefan Kühn, <a href="https://commons.wikimedia.org/wiki/File:Uni-Heidelberg_Aula.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 홈스쿨링 금지
 
 독일은 단순한 의무교육이 아닌 의무적 학교 출석(Schulpflicht)을 유지한다. 이는 아동이 공인된 학교에 출석해야 함을 의미하며, 홈스쿨링은 일반적으로 금지된다. 유럽인권재판소는 Konrad and Others v. Germany (사건번호 35504/03, 수리적격 결정, 2006)에서 이 금지가 독일의 재량의 여지 범위 내에 있다고 판단하여 이 접근법을 인정하였다.
@@ -129,6 +145,11 @@ lastUpdated: "2026-03-11"
 ### 주요 ECHR 판례
 
 **벨기에 언어 사건 (사건번호 1474/62 외, 1968):** 법원의 최초 교육 사건에서 제1의정서 제2조가 특정한 유형의 교육제도를 수립하도록 요구하지 않으나, 기존 교육기관에 대한 접근과 이수한 학업에 대한 공식 인정을 받을 권리를 보장한다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소." loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Campbell and Cosans v. United Kingdom (사건번호 7511/76, 1982):** 체벌에 관한 부모의 신념이 존중되어야 한다고 판시하여, "철학적 신념"의 범위를 종교적 신념 이상으로 확대하였다.
 

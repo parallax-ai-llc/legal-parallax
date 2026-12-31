@@ -4,7 +4,8 @@ name: "社会契约理论：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "法律哲学"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Leviathan_frontispiece_cropped_British_Museum.jpg/1280px-Leviathan_frontispiece_cropped_British_Museum.jpg"
+imageCredit: "Abraham Bosse, <a href=\"https://commons.wikimedia.org/wiki/File:Leviathan_frontispiece_cropped_British_Museum.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Social_contract"
 lastUpdated: "2026-03-16"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-16"
 
 西方思想中社会契约理论最早的表述来自公元前五世纪的希腊诡辩家。普罗泰戈拉在以其名字命名的柏拉图对话录（*Protagoras*, 322a-323a）中，提供了一个神话学的叙述：宙斯赐予人类正义感（dike）和羞耻感（aidos），使他们能够组成政治共同体并生存下来。虽然以神话形式呈现，但该叙述暗示政治秩序是为相互利益而创造的人类产物，而非天然既定的事物。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Politeia_beginning._Codex_Parisinus_graecus_1807.jpg/1280px-Politeia_beginning._Codex_Parisinus_graecus_1807.jpg" alt="中世纪抄本(Codex Parisinus graecus 1807)中柏拉图《理想国》的开篇。" loading="lazy" />
+<figcaption>中世纪抄本(Codex Parisinus graecus 1807)中柏拉图《理想国》的开篇。<span class="credit">Plato, <a href="https://commons.wikimedia.org/wiki/File:Politeia_beginning._Codex_Parisinus_graecus_1807.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 关于社会契约最著名的古代论述出现在柏拉图的《理想国》（II.358e-359b）中，格劳孔以魔鬼代言人的立场提出这样的理论：正义是一种契约："人们说，行不义之事在自然状态下是好的，遭受不义则是坏的，但遭受不义之坏超过行不义之好。因此……他们认为相互订立一个既不行不义也不遭受不义的契约是有利的。由此他们开始制定法律和盟约，法律所命令的就被称为合法和正义的。"
 
 柏拉图本人拒绝了这种契约主义的解释，在《理想国》中主张正义是根植于灵魂本性的客观德性，而非仅仅是一种惯例。然而，他所阐述的契约主义立场在此后数千年的法律哲学中回响不断。
@@ -49,6 +55,11 @@ lastUpdated: "2026-03-16"
 ### 天命（天命）
 
 中国的天命（天命）概念作为一种准契约性的政治正当性理论发挥着作用。该学说最早在西周早期（约前1046-256年）被阐述，用以证成周人推翻商朝的正当性，其核心主张是天（Tian 天）将统治的委托授予有德者，并从邪恶者手中收回。《尚书》（*Shujing* 書經）记载了周公为征服所做的辩护：商王因道德败坏而丧失了天命，天将其转授给了有德的周朝统治者。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Half_Portraits_of_the_Great_Sage_and_Virtuous_Men_of_Old_-_Meng_Ke_%28%E5%AD%9F%E8%BB%BB%29.jpg" alt="孟子像。孟子主张失去民心的君主将丧失天命。" loading="lazy" />
+<figcaption>孟子像。孟子主张失去民心的君主将丧失天命。<span class="credit">anonymous, <a href="https://commons.wikimedia.org/wiki/File:Half_Portraits_of_the_Great_Sage_and_Virtuous_Men_of_Old_-_Meng_Ke_(%E5%AD%9F%E8%BB%BB).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 虽然天命与西方社会契约理论的不同之处在于"契约"是天与统治者之间而非人民与统治者之间的关系，但该学说具有深刻的契约主义含义：统治权是有条件而非绝对的，不义统治的君主可以被合法推翻。
 
@@ -72,6 +83,11 @@ lastUpdated: "2026-03-16"
 
 伊斯兰的bay'ah（بيعة，效忠誓约）概念代表了一种政治权威的契约理论，其根源可追溯到伊斯兰最早期。Bay'ah起源于前伊斯兰时期阿拉伯部落习惯，部落首领（sayyid）接受部落成员的效忠承诺。先知穆罕默德在两次阿喀巴誓约（621年和622年）中接受了辅士（麦地那支持者）的bay'ah，这一制度在选举前四位哈里发（al-Khulafa' al-Rashidun，632-661年）时被正式化。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/03/Ibn_Khald%C5%ABn.jpg" alt="伊本·赫勒敦,其《历史绪论》分析了“群体凝聚力”(asabiyya)与政治权威的基础。" loading="lazy" />
+<figcaption>伊本·赫勒敦,其《历史绪论》分析了“群体凝聚力”(asabiyya)与政治权威的基础。<span class="credit">unknown, probably Muhammad Atiyya Al-Ibrashi (1897 –1981)., <a href="https://commons.wikimedia.org/wiki/File:Ibn_Khald%C5%ABn.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 阿布·伯克尔（在位632-634年）在接受作为第一任哈里发的bay'ah时的就职演说包含了一段值得注意的原始契约声明："人民啊，我已被委派管理你们，但我并非你们中最优秀的人。如果我做得好，请支持我；如果我做错了，请纠正我……只要我遵从安拉及其使者，你们就服从我。但如果我违背安拉及其使者，你们没有服从我的义务。"这种有条件的誓约——服从以统治者忠于神法为条件——与西方契约主义原则即政治义务取决于统治者履行社会契约条款高度平行。
 
 ### 马瓦尔迪与政治义务
@@ -93,6 +109,11 @@ lastUpdated: "2026-03-16"
 ### 封建契约
 
 封建关系，通过效忠和受封仪式正式化，构成了领主和附庸之间的双边契约。附庸承担军事服务、咨议和经济援助的义务；领主承担保护和授予采邑的义务。关键的是，这被理解为一种互惠义务：如果领主未能履行其义务，附庸可以合法地放弃效忠（diffidatio）。*Constitutio de Feudis*（1037年）和*Libri Feudorum*（12世纪）将这些契约原则正式化。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/1280px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg" alt="《大宪章》(1215年)大英图书馆藏本——以书面形式限制王权的早期范例。" loading="lazy" />
+<figcaption>《大宪章》(1215年)大英图书馆藏本——以书面形式限制王权的早期范例。<span class="credit">Original authors were the barons and King John of England. Uploaded by Earthsound., <a href="https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 封建契约被延伸到国王和臣民之间的关系。迫使英王约翰接受《大宪章》（1215年）的英格兰男爵们援引的正是封建原则：违反契约义务的领主可以被合法地约束。1215年原始宪章的第61条设立了一个由25名男爵组成的委员会，授权在国王未遵守宪章条款时对其进行"扣押和迫使"——这是一种基于契约违反的正式化抵抗权。
 
@@ -116,6 +137,11 @@ lastUpdated: "2026-03-16"
 
 托马斯·霍布斯（1588-1679），在《利维坦》（1651年）中，产出了第一部全面的现代社会契约理论。霍布斯著名的自然状态——"一切人对一切人的战争"（bellum omnium contra omnes）——是一个思想实验，论证没有共同权威的情况下，人类生活将是"孤独的、贫困的、肮脏的、残忍的和短暂的"（第13章）。为逃离这种状态，理性个体同意将其自然自由转让给一位主权者，后者独自保留无限的权力。霍布斯式契约是不可撤销的：一旦缔结，就不能撤销，主权者不可能违反它（因为主权者不是契约的一方）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/de/Locke_treatises_of_government_page.jpg" alt="约翰·洛克《政府论》(1690年)扉页。" loading="lazy" />
+<figcaption>约翰·洛克《政府论》(1690年)扉页。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Locke_treatises_of_government_page.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 洛克：源于理性的契约
 
 约翰·洛克（1632-1704），在《政府论下篇》（1689年）中，提出了一种根本不同的社会契约。洛克的自然状态不是一切人对一切人的战争，而是受自然法支配的自然自由状态。社会契约的缔结是为了保护自然状态下无法充分保障的先存自然权利——生命、自由和财产。关键的是，洛克的契约创建了一个权力有限和委托的政府：如果政府违背了寄托在它身上的信任，人民保留解散它并建立新政府的权利。这一革命权（第19章）被直接援引于美国《独立宣言》（1776年）。
@@ -123,6 +149,11 @@ lastUpdated: "2026-03-16"
 ### 卢梭：源于美德的契约
 
 让-雅克·卢梭（1712-1778），在*Du Contrat Social*（《社会契约论》，1762年）中，提出了最激进的启蒙契约主义。卢梭寻求一种政治结合形式，使"每个人在与所有人联合的同时，仍然只服从自己，并保持与以前一样的自由"（I.6）。他的解决方案是公意（volonté générale）的概念——政治共同体的集体理性意志，指向公共利益。对卢梭而言，主权是不可转让、不可分割和绝对的：它属于全体人民，不能委托给代表。卢梭的理论深刻影响了法国大革命和激进民主共和主义传统。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/db/Social_contract_rousseau_page.jpg" alt="卢梭《社会契约论》(1762年)扉页。" loading="lazy" />
+<figcaption>卢梭《社会契约论》(1762年)扉页。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Social_contract_rousseau_page.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 康德：假设的契约
 
@@ -133,6 +164,11 @@ lastUpdated: "2026-03-16"
 ### 古老宪法
 
 英格兰普通法通过"古老宪法"学说发展了其独特的契约主义传统。爱德华·科克爵士（1552-1634）和后来的普通法律师们主张，英格兰宪法体现了王权与人民之间自古以来的习惯和协议，甚至早于诺曼征服。《大宪章》（1215年）被解释为不是一种新的让步，而是对古老自由的确认——英格兰人民与其主权者之间原初契约的更新。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Edward_coke.jpg" alt="援引《大宪章》和普通法对抗王室特权的爱德华·柯克爵士。" loading="lazy" />
+<figcaption>援引《大宪章》和普通法对抗王室特权的爱德华·柯克爵士。<span class="credit">attributed to Thomas Athow, after Unknown artist, after Cornelius Johnson, <a href="https://commons.wikimedia.org/wiki/File:Edward_coke.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 光荣革命
 

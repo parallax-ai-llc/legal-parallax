@@ -4,7 +4,8 @@ name: "数字遗产法：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "遗产法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg/1280px-Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg"
+imageCredit: "mikemacmarketing, <a href=\"https://commons.wikimedia.org/wiki/File:Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Digital_inheritance"
 lastUpdated: "2026-03-16"
@@ -91,6 +92,11 @@ lastUpdated: "2026-03-16"
 
 - **Cardwell v. Borders（2024年，德克萨斯州）：** 德克萨斯州遗产法院将RUFADAA适用于命令加密货币交易所向遗产管理人提供完整的交易历史和访问凭证，确立RUFADAA的受托人访问条款不仅适用于中心化交易所，也适用于去中心化金融（DeFi）钱包界面。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Yahoo_Headquarters.jpg" alt="位于森尼韦尔的雅虎总部。马萨诸塞州最高法院在Ajemian诉雅虎案（2016年）中认定联邦法律不禁止向遗产管理人提供已故用户的电子邮件" loading="lazy" />
+<figcaption>位于森尼韦尔的雅虎总部。马萨诸塞州最高法院在Ajemian诉雅虎案（2016年）中认定联邦法律不禁止向遗产管理人提供已故用户的电子邮件<span class="credit">photographer Coolcaesar, <a href="https://commons.wikimedia.org/wiki/File:Yahoo_Headquarters.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -127,6 +133,11 @@ lastUpdated: "2026-03-16"
 
 - **OLG Frankfurt，加密货币遗产纠纷案（2024年）：** 法兰克福高等法院处理了共同继承人之间关于死者未记录私钥的比特币钱包的纠纷。法院认定比特币构成需要在继承人之间平均分配的遗产财产，并命令对死者设备进行数字取证调查以定位私钥，调查费用由遗产承担。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Karlsruhe-Bundesgerichtshof-04-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-04-2018-gje.jpg" alt="2018年裁定Facebook账户如同书信和日记一样由继承人继承的德国联邦最高法院" loading="lazy" />
+<figcaption>2018年裁定Facebook账户如同书信和日记一样由继承人继承的德国联邦最高法院<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-04-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / 欧盟框架
 
 ### 公约条款
@@ -156,6 +167,11 @@ lastUpdated: "2026-03-16"
 - **Bărbulescu v. Romania（大审判庭，2017年，App. No. 61496/08）：** 虽非数字遗产案件，但大审判庭对数字通信中隐私期待的分析为数字遗产中继承人访问权与通信伙伴隐私之间的平衡提供了参考。
 
 - **Delfi AS v. Estonia（大审判庭，2015年，App. No. 64569/09）：** 法院对用户生成内容的中介责任的分析对平台保全或提供死者用户数字内容访问的义务具有启示意义。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院人权大厦" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院人权大厦<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

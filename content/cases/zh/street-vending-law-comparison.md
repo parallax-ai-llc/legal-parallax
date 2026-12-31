@@ -4,7 +4,8 @@ name: "街头摊贩：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["城市法", "商法", "劳动法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Seoul_street_food_2011_march_28.jpg/1280px-Seoul_street_food_2011_march_28.jpg"
+imageCredit: "LinasD, <a href=\"https://commons.wikimedia.org/wiki/File:Seoul_street_food_2011_march_28.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Street_vendor"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 
 韩国的街头摊贩景观以大规模非正规部门在法律灰色地带经营为特征，监管分散在多部法规中。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Seoul-Myeongdong-03.jpg" alt="首尔明洞的路边摊。首尔市的街头摊位许可制度规范道路上的摊贩。" loading="lazy" />
+<figcaption>首尔明洞的路边摊。首尔市的街头摊位许可制度规范道路上的摊贩。<span class="credit">by thelearnr, <a href="https://commons.wikimedia.org/wiki/File:Seoul-Myeongdong-03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **《食品卫生法》（식품위생법）：** 第37条要求所有食品服务业者从地方政府获得许可（허가）、登记（등록）或申报（신고）。街头食品摊贩在技术上需要作为食品服务经营者进行申报，但绝大多数未经正式登记就在经营。第97条规定未经必要许可经营食品业务可处最高3年监禁或3,000万韩元罚款。
 
 **《道路法》（도로법）第61条：** 禁止未经授权占用公共道路进行商业活动。违反者面临行政罚款和移除令。第61条是对占用人行道和道路的街头摊贩执法的主要法律依据。
@@ -56,6 +62,11 @@ lastUpdated: "2026-03-11"
 
 美国的街头摊贩监管绝大部分属于市级事务，造成城市之间的巨大差异。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Halal_Food_Stand_at_Night_-_Manhattan_-_New_York_-_NY_-_USA_%2852498013071%29.jpg/1280px-Halal_Food_Stand_at_Night_-_Manhattan_-_New_York_-_NY_-_USA_%2852498013071%29.jpg" alt="曼哈顿的清真餐车。纽约市对流动食品摊贩许可证数量设有上限。" loading="lazy" />
+<figcaption>曼哈顿的清真餐车。纽约市对流动食品摊贩许可证数量设有上限。<span class="credit">Adam Jones from Kelowna, BC, Canada, <a href="https://commons.wikimedia.org/wiki/File:Halal_Food_Stand_at_Night_-_Manhattan_-_New_York_-_NY_-_USA_(52498013071).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **纽约市：** 该市运行高度限制性的许可制度。流动食品摊贩许可证限额约为5,100个，等候名单历史上超过10,000名申请者，等待时间为15-20年。街头摊贩项目的倡导推动了Int. 1116（2021年）的通过，该法案创建了400个新的食品摊贩许可证并成立了街头摊贩顾问委员会。无证摊贩的罚款从每次违规200美元到1,000美元不等。
 
 **洛杉矶/加利福尼亚SB 946（2018年）：** 加利福尼亚的《安全人行道摊贩法》由杰里·布朗州长于2018年9月17日签署，在全州范围内将人行道摊贩去刑化，禁止城市对摊贩施加刑事处罚。城市可以采用包括许可、食品安全要求和空间限制在内的监管框架，但不能将摆摊本身定为犯罪。洛杉矶于2022年实施了人行道摊贩计划，年许可费为541美元。
@@ -75,6 +86,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国的街头摊贩监管反映了其有序公共空间管理和高度商业正规化的传统。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Currywurst_Stand_Berlin.jpg/1280px-Currywurst_Stand_Berlin.jpg" alt="柏林的咖喱香肠摊。在公共道路上经营须取得特别使用许可(Sondernutzungserlaubnis)。" loading="lazy" />
+<figcaption>柏林的咖喱香肠摊。在公共道路上经营须取得特别使用许可(Sondernutzungserlaubnis)。<span class="credit">Geoprofi Lars, <a href="https://commons.wikimedia.org/wiki/File:Currywurst_Stand_Berlin.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **《营业条例》（GewO）第55条——流动营业（Reisegewerbe）：** 流动商业活动——包括街头摆摊、上门推销和集市交易——需要由秩序管理局（Ordnungsamt）签发的流动营业执照（Reisegewerbekarte）。许可证在申请并提供可靠性（Zuverlässigkeit）证明后发放。某些活动获豁免，包括自产农产品的销售和慈善销售。未持所需执照经营构成违反秩序行为，可处最高5,000欧元罚款（第145条GewO）。
 

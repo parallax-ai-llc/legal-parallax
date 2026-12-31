@@ -4,7 +4,8 @@ name: "Cultivated Meat Regulation: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Food Safety Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Cultivated_hamburger%2C_2013.jpg/1280px-Cultivated_hamburger%2C_2013.jpg"
+imageCredit: "Mosa Meat, <a href=\"https://commons.wikimedia.org/wiki/File:Cultivated_hamburger,_2013.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cultured_meat"
 lastUpdated: "2026-03-16"
@@ -59,6 +60,11 @@ The United States operates a unique dual regulatory framework for cultivated mea
 - **FDA Jurisdiction (Pre-Harvest):** The FDA oversees cell collection, cell banking, cell growth, and cell differentiation under its authority over food safety in the Federal Food, Drug, and Cosmetic Act (21 U.S.C. § 301 et seq.). The FDA conducts pre-market consultations evaluating the safety of cell lines, culture media, scaffolding materials, and the overall production process. The FDA issued a "no questions" letter to Upside Foods in November 2022 and to GOOD Meat in March 2023, confirming that the products were safe for human consumption.
 - **USDA-FSIS Jurisdiction (Post-Harvest):** Once cells have been harvested from bioreactors, the USDA-FSIS assumes regulatory authority under the Federal Meat Inspection Act (21 U.S.C. § 601 et seq.) and the Poultry Products Inspection Act (21 U.S.C. § 451 et seq.). USDA-FSIS grants establishment permits, conducts facility inspections, and approves product labels. In June 2023, USDA-FSIS granted the first commercial approvals, allowing Upside Foods and GOOD Meat to sell cultivated chicken products.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/UPSIDE_Foods_%E2%80%94_the_world%27s_first_FDA_Approval_of_Cultivated_Meat_%2852504910490%29.jpg" alt="UPSIDE Foods marking the first FDA pre-market consultation clearance for cultivated meat (2022)" loading="lazy" />
+<figcaption>UPSIDE Foods marking the first FDA pre-market consultation clearance for cultivated meat (2022).<span class="credit">Steve Jurvetson from Los Altos, USA, <a href="https://commons.wikimedia.org/wiki/File:UPSIDE_Foods_%E2%80%94_the_world%27s_first_FDA_Approval_of_Cultivated_Meat_(52504910490).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### Labeling Disputes
 
 Labeling has been the most contentious regulatory issue in the US. USDA-FSIS requires that cultivated meat labels include the term "cell-cultivated" and not use terms that could mislead consumers about the nature of the product. The National Cattlemen's Beef Association and other livestock industry groups have lobbied for more restrictive labeling, arguing that terms like "meat" and "chicken" should be reserved for conventionally raised animal products.
@@ -75,6 +81,11 @@ Several states have enacted laws restricting the labeling of cultivated meat:
 - **Upside Foods and GOOD Meat Approvals (June 2023):** The first commercial approvals of cultivated meat in the US, with initial sales limited to high-end restaurants. Upside Foods' cultivated chicken was served at Bar Crenn in San Francisco; GOOD Meat's product was offered at China Chilcano by Jose Andres in Washington, D.C.
 - **Turtle Island Foods v. Thompson (W.D. Mo. 2019):** Challenge to Missouri's meat labeling law by the plant-based food company Tofurky. The court rejected First Amendment arguments, finding that the state had a rational basis for preventing consumer confusion.
 - **Florida Cultivated Meat Ban Litigation (2024-2025):** Upside Foods and GOOD Meat filed suit challenging Florida's SB 1084 as a violation of the Dormant Commerce Clause, arguing that the ban impermissibly discriminated against interstate commerce.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Good_Meat_Cultivated_Chicken_pasta_dish.jpg/1280px-Good_Meat_Cultivated_Chicken_pasta_dish.jpg" alt="A dish made with GOOD Meat cultivated chicken, first approved for sale in Singapore in 2020" loading="lazy" />
+<figcaption>A dish made with GOOD Meat cultivated chicken, first approved for sale in Singapore in 2020.<span class="credit">Jpatokal, <a href="https://commons.wikimedia.org/wiki/File:Good_Meat_Cultivated_Chicken_pasta_dish.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Germany
 
@@ -100,6 +111,11 @@ Germany's position on cultivated meat is shaped by competing interests:
 - **BfR Risk Communication on Cultivated Meat (2023):** The Federal Institute for Risk Assessment published a comprehensive consumer communication report finding that 62% of German consumers were unaware of cultivated meat technology, and that acceptance correlated strongly with education level and environmental awareness.
 - **Aleph Farms Pre-Submission Meeting with BVL (2024):** Israeli cultivated meat company Aleph Farms held pre-submission meetings with the BVL in preparation for a novel food application under Regulation 2015/2283, representing one of the first formal regulatory engagements for cultivated meat in Germany.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Mark_Post_with_Maastricht_Burger.jpg/1280px-Mark_Post_with_Maastricht_Burger.jpg" alt="Mark Post of Maastricht University with the first cultivated beef burger, presented in London in 2013" loading="lazy" />
+<figcaption>Mark Post of Maastricht University with the first cultivated beef burger, presented in London in 2013.<span class="credit">Mosa Meat, <a href="https://commons.wikimedia.org/wiki/File:Mark_Post_with_Maastricht_Burger.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU Framework
 
 ### Convention Articles
@@ -117,6 +133,11 @@ The EU's approach to cultivated meat is defined by the precautionary principle (
 - **Regulation (EU) 2015/2283 (Novel Food Regulation):** The primary regulatory gateway. Article 10 requires applicants to submit a dossier demonstrating the safety of the novel food, including toxicological data, compositional analysis, and allergenicity assessment. EFSA evaluates the dossier and issues a scientific opinion. The European Commission then decides whether to authorize the product, with member states voting in the Standing Committee on Plants, Animals, Food and Feed (SCoPAFF).
 - **Regulation (EU) No 1829/2003 (GM Food and Feed):** Potentially applicable if genetically modified cell lines are used in cultivated meat production, triggering additional authorization requirements under the GMO framework.
 - **Regulation (EU) 2024/1781 (Ecodesign for Sustainable Products):** The broader EU sustainability framework may require life-cycle assessments for cultivated meat products, comparing their environmental footprint against conventional meat production.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Kultivierter_Fleischball_von_Mosa_Meat.jpg/1280px-Kultivierter_Fleischball_von_Mosa_Meat.jpg" alt="A cultivated meatball by Dutch producer Mosa Meat; cultivated meat needs Novel Food authorisation before sale in the EU" loading="lazy" />
+<figcaption>A cultivated meatball by Dutch producer Mosa Meat; cultivated meat needs Novel Food authorisation before sale in the EU.<span class="credit">Mosa Meat, <a href="https://commons.wikimedia.org/wiki/File:Kultivierter_Fleischball_von_Mosa_Meat.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Italy's Cultivated Meat Ban
 

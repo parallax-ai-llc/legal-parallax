@@ -4,7 +4,8 @@ name: "Employee Privacy: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Labor Law", "Data Protection", "Privacy Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg"
+imageCredit: "Gzen92, <a href=\"https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Employee_monitoring"
 lastUpdated: "2026-03-11"
@@ -122,6 +123,11 @@ Section 87(1)(6) BetrVG grants the works council a mandatory co-determination ri
 
 **Covert Video Surveillance:** The Bundesarbeitsgericht has held that covert video surveillance of employees is permissible only under very strict conditions: concrete suspicion of a criminal offense, no less intrusive investigative means available, surveillance limited in time and space, and proportionate to the suspected offense (BAG 2 AZR 153/11, 2012). Evidence obtained through disproportionate covert surveillance is inadmissible in dismissal proceedings.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/26/Bundesarbeitsgericht.jpg" alt="The Federal Labour Court (Bundesarbeitsgericht) in Erfurt." loading="lazy" />
+<figcaption>The Federal Labour Court (Bundesarbeitsgericht) in Erfurt.<span class="credit">TomKidd, <a href="https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Private Email Use:** If the employer permits private use of work email, the employer is treated as a telecommunications provider under the Telekommunikationsgesetz and is generally prohibited from accessing private emails. Many employers therefore either prohibit private use or regulate it through Betriebsvereinbarungen that specify the conditions of monitoring.
 
 ### Proposed Beschäftigtendatenschutzgesetz
@@ -134,6 +140,11 @@ Since 2010, proposals for a dedicated Beschäftigtendatenschutzgesetz (Employee 
 
 **Article 88 -- Processing in the Context of Employment:** Member states may provide more specific rules for the processing of employees' personal data, including for recruitment, performance monitoring, health and safety at work, and termination. Such rules must include suitable and specific measures to safeguard the data subject's human dignity, legitimate interests, and fundamental rights.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission." loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **Article 9 -- Special Categories of Data:** Processing of biometric data, health data, and other special categories requires explicit consent or one of the limited Article 9(2) exceptions (including employment law obligations under Article 9(2)(b)).
 
 **Article 22 -- Automated Individual Decision-Making:** Employees have the right not to be subject to decisions based solely on automated processing that produce legal effects or similarly significantly affect them. This provision applies to algorithmic performance evaluation, automated scheduling, and AI-driven hiring/termination decisions.
@@ -141,6 +152,11 @@ Since 2010, proposals for a dedicated Beschäftigtendatenschutzgesetz (Employee 
 ### ECHR Article 8 -- Workplace Privacy
 
 **Bărbulescu v. Romania (Application No. 61496/08, Grand Chamber Judgment of September 5, 2017):** The Grand Chamber established a detailed proportionality framework for assessing employer monitoring of employee communications, considering: whether the employee was notified of monitoring, the extent of monitoring and degree of intrusion into privacy, whether the employer had legitimate reasons, whether less intrusive methods were available, the consequences for the employee, and whether adequate procedural safeguards existed. The failure to consider these factors constituted a violation of Article 8.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="The main courtroom of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The main courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Antović and Mirković v. Montenegro (Application No. 70838/13, Judgment of November 28, 2017):** The Court held that video surveillance of university lecture halls constituted interference with the applicants' private life under Article 8. The judgment established that the concept of "private life" extends to professional activities and that surveillance of employees in their workplace falls within Article 8's scope.
 

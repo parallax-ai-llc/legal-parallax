@@ -4,7 +4,8 @@ name: "3D-Druck-Recht: Rechtsvergleichende Analyse"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Technologierecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Prusa_i3_3D_Printer_-_Reprap_-_Completed.jpg/1280px-Prusa_i3_3D_Printer_-_Reprap_-_Completed.jpg"
+imageCredit: "John Abella, <a href=\"https://commons.wikimedia.org/wiki/File:Prusa_i3_3D_Printer_-_Reprap_-_Completed.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/3D_printing"
 lastUpdated: "2026-03-16"
@@ -63,6 +64,11 @@ Südkorea zeichnet sich dadurch aus, dass es das weltweit erste spezielle Gesetz
 
 Die Vereinigten Staaten haben keine spezielle 3D-Druck-Gesetzgebung und wenden bestehende Rechtsrahmen auf die vielfältigen Herausforderungen der Technologie an.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Liberator.3d.gun.vv.01.jpg/1280px-Liberator.3d.gun.vv.01.jpg" alt="Der Liberator, eine 2013 von Defense Distributed entworfene Einzelschusspistole, die fast vollständig aus Kunststoff gedruckt wird." loading="lazy" />
+<figcaption>Der Liberator, eine 2013 von Defense Distributed entworfene Einzelschusspistole, die fast vollständig aus Kunststoff gedruckt wird.<span class="credit">Vvzvlad, <a href="https://commons.wikimedia.org/wiki/File:Liberator.3d.gun.vv.01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Geistiges Eigentum:**
 
 - **Patentrecht (35 U.S.C.):** Eine direkte Verletzung gemäß Section 271(a) liegt vor, wenn eine Person eine patentierte Erfindung ohne Genehmigung herstellt, verwendet oder verkauft. Die Herstellung eines 3D-gedruckten Objekts, das eine patentierte Erfindung verkörpert, stellt eine direkte Verletzung dar. Komplexere Fragen ergeben sich hinsichtlich mittelbarer Verletzungen: Section 271(b) (Anstiftung) und Section 271(c) (Beitrag) können die Verbreitung von CAD-Dateien erfassen, die es anderen ermöglichen, patentierte Objekte in 3D zu drucken. Der Vertreiber einer CAD-Datei kann für Anstiftung haftbar sein, wenn er ausdrücklich beabsichtigt, zur Patentverletzung zu ermutigen, oder für Beitrag, wenn die CAD-Datei keinen wesentlichen nicht verletzenden Verwendungszweck hat.
@@ -72,6 +78,11 @@ Die Vereinigten Staaten haben keine spezielle 3D-Druck-Gesetzgebung und wenden b
 ### 3D-gedruckte Schusswaffen
 
 **Undetectable Firearms Act (18 U.S.C. Section 922(p)):** Verbietet die Herstellung, Einfuhr, den Verkauf, Versand, die Lieferung, den Besitz, die Übertragung oder den Erhalt jeder Schusswaffe, die von Durchgangs-Metalldetektoren nicht erkannt werden kann oder die bei der Durchleuchtung durch Röntgengeräte kein von anderen Gegenständen unterscheidbares Bild erzeugt. Das Gesetz wurde 1988 erlassen und periodisch verlängert, wobei seine Anwendung auf 3D-gedruckte Schusswaffen (von denen viele aus Kunststoff bestehen) ein zentrales Anliegen ist.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/3-D_Printing_at_FDA_%288215%29.jpg/1280px-3-D_Printing_at_FDA_%288215%29.jpg" alt="Forscher der FDA untersuchen im Labor 3D-gedruckte Medizinproduktkomponenten." loading="lazy" />
+<figcaption>Forscher der FDA untersuchen im Labor 3D-gedruckte Medizinproduktkomponenten.<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:3-D_Printing_at_FDA_(8215).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Defense Distributed v. U.S. Department of State:** Defense Distributed, gegründet von Cody Wilson, versuchte, 3D-druckbare Schusswaffen-CAD-Dateien online zu veröffentlichen. Das U.S. Department of State blockierte die Veröffentlichung zunächst unter ITAR mit dem Argument, die Dateien stellten Verteidigungsgüter dar, deren Export eine Lizenz erfordere. 2018 einigte sich das State Department auf einen Vergleich, der die Veröffentlichung effektiv erlaubte, doch mehrere Bundesstaaten (angeführt von Washington) erwirkten einstweilige Verfügungen, die die Verbreitung blockierten. Der Fall warf grundlegende Fragen an der Schnittstelle von First Amendment, Rüstungsexportkontrollen und digitaler Fertigungstechnologie auf.
 
@@ -96,6 +107,11 @@ Die Vereinigten Staaten haben keine spezielle 3D-Druck-Gesetzgebung und wenden b
 ### Rechtsrahmen
 
 Deutschland reguliert den 3D-Druck im Rahmen des EU-Rechtsrahmens, wobei nationales Recht zusätzliche Spezifizierungen in den Bereichen Schusswaffen und Produktsicherheit vorsieht.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/3-D_Printed_Prosthetic_Hand_%285229%29_%2818306292659%29.jpg/1280px-3-D_Printed_Prosthetic_Hand_%285229%29_%2818306292659%29.jpg" alt="Eine 3D-gedruckte Handprothese – individuell gefertigte Medizinprodukte sind ein schnell wachsendes Einsatzfeld der additiven Fertigung." loading="lazy" />
+<figcaption>Eine 3D-gedruckte Handprothese – individuell gefertigte Medizinprodukte sind ein schnell wachsendes Einsatzfeld der additiven Fertigung.<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:3-D_Printed_Prosthetic_Hand_(5229)_(18306292659).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Geistiges Eigentum:**
 
@@ -138,6 +154,11 @@ Die überarbeitete PLD ist für den 3D-Druck besonders bedeutsam wegen ihres erw
 ### EU-Maschinenverordnung (Verordnung (EU) 2023/1230)
 
 Die neue Maschinenverordnung, die ab Januar 2027 die Maschinenrichtlinie 2006/42/EG ersetzt, gilt sowohl für 3D-Drucker selbst als Maschinen als auch für 3D-gedruckte Produkte, die Maschinen oder Maschinenkomponenten darstellen. Die Verordnung erfordert Konformitätsbewertung und CE-Kennzeichnung, mit besonderer Berücksichtigung additiver Fertigungsprozesse, die die strukturelle Integrität von Maschinenteilen beeinflussen können.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Der Plenarsaal des Europäischen Parlaments in Straßburg." loading="lazy" />
+<figcaption>Der Plenarsaal des Europäischen Parlaments in Straßburg.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Geistiges Eigentum auf EU-Ebene
 

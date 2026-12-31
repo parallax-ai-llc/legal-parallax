@@ -4,7 +4,8 @@ name: "Fair Trial Rights: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Criminal Procedure", "Human Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Gideon_petition_for_certiorari.jpg/1280px-Gideon_petition_for_certiorari.jpg"
+imageCredit: "Clarence Earl Gideon, <a href=\"https://commons.wikimedia.org/wiki/File:Gideon_petition_for_certiorari.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_a_fair_trial"
 lastUpdated: "2026-03-11"
@@ -49,6 +50,11 @@ South Korea introduced a unique citizen participation system in 2008 under the A
 
 The Constitutional Court has issued several landmark fair trial decisions:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="The Constitutional Court of Korea in Seoul" loading="lazy" />
+<figcaption>The Constitutional Court of Korea in Seoul<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **National Security Act Proceedings (2002헌바1):** The Court held that the right to fair trial requires that defendants in National Security Act cases receive the same procedural protections as defendants in ordinary criminal proceedings.
 
 **Witness Examination Rights (2012헌바23):** The Court held that restricting a defendant's ability to cross-examine prosecution witnesses violated the right to fair trial, strengthening adversarial elements in Korean criminal procedure.
@@ -58,6 +64,11 @@ The Constitutional Court has issued several landmark fair trial decisions:
 ### Legal Framework
 
 The Fifth Amendment provides: "No person shall be held to answer for a capital, or otherwise infamous crime, unless on a presentment or indictment of a Grand Jury... nor shall any person be subject for the same offence to be twice put in jeopardy of life or limb; nor shall be compelled in any criminal case to be a witness against himself, nor be deprived of life, liberty, or property, without due process of law."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The United States Supreme Court Building in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 The Sixth Amendment provides: "In all criminal prosecutions, the accused shall enjoy the right to a speedy and public trial, by an impartial jury of the State and district wherein the crime shall have been committed... to be confronted with the witnesses against him; to have compulsory process for obtaining witnesses in his favor, and to have the Assistance of Counsel for his defence."
 
@@ -73,6 +84,11 @@ The Sixth Amendment provides: "In all criminal prosecutions, the accused shall e
 | Strickland v. Washington | 1984 | Two-prong test for ineffective assistance of counsel |
 | Batson v. Kentucky | 1986 | Prohibition on race-based peremptory challenges |
 | Ramos v. Louisiana | 2020 | Unanimous jury verdicts required in state criminal cases |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/Clarence_Earl_Gideon.jpg" alt="Clarence Earl Gideon, whose handwritten petition led to Gideon v. Wainwright (1963) and the right to appointed counsel" loading="lazy" />
+<figcaption>Clarence Earl Gideon, whose handwritten petition led to Gideon v. Wainwright (1963) and the right to appointed counsel<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Clarence_Earl_Gideon.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Plea Bargaining
 
@@ -98,6 +114,11 @@ The Basic Law provides several specific fair trial guarantees:
 
 Germany operates under an inquisitorial system where the judge plays an active role in determining the truth. The presiding judge (Vorsitzender Richter) conducts the primary examination of witnesses and evidence under Section 238 of the Code of Criminal Procedure (Strafprozessordnung, StPO). The prosecution and defense may ask supplementary questions, but the judge is the primary fact-finder.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Mandatory Defense (Notwendige Verteidigung)
 
 Section 140 StPO establishes mandatory defense counsel in serious cases, including: offenses before the Higher Regional Court (Oberlandesgericht), felonies (Verbrechen), proceedings that may result in a professional ban, pre-trial detention, and cases involving defendants with mental disabilities. The court must appoint counsel (Pflichtverteidiger) when mandatory defense applies and the defendant has not retained private counsel.
@@ -111,6 +132,11 @@ German law recognizes a complex system of evidentiary prohibitions (Beweisverbot
 ### Article 6 ECHR
 
 Article 6 provides the most comprehensive international codification of fair trial rights:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="A courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>A courtroom of the European Court of Human Rights<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 "(1) In the determination of his civil rights and obligations or of any criminal charge against him, everyone is entitled to a fair and public hearing within a reasonable time by an independent and impartial tribunal established by law...
 

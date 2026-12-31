@@ -4,7 +4,8 @@ name: "労災補償：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["労働法", "保険法", "社会保障"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Wisconsin_State_Capitol_Building_6.jpg/1280px-Wisconsin_State_Capitol_Building_6.jpg"
+imageCredit: "Wikideas1, <a href=\"https://commons.wikimedia.org/wiki/File:Wisconsin_State_Capitol_Building_6.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Workers%27_compensation"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-11"
 ### 管理運営
 
 同法に基づいて設立された勤労福祉公団（근로복지공단、COMWEL）は、保険制度のすべての側面を管理している。保険料の徴収、請求の審査、傘下の病院およびリハビリテーション・センターを通じた医療、職業リハビリテーション、および職場復帰プログラムである。制度は全額雇用者負担の経験料率保険料によって賄われており、従業員の拠出はない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG/1280px-Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG" alt="韓国雇用労働部の庁舎" loading="lazy" />
+<figcaption>労災保険を運営する勤労福祉公団(COMWEL)を監督する韓国雇用労働部。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Employment_&_Labor_(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 給付体系
 
@@ -85,6 +91,11 @@ lastUpdated: "2026-03-11"
 | 黒肺給付法 | じん肺症の炭鉱労働者 | 労働省OWCP |
 | エネルギー従業員職業病補償プログラム | 放射線・毒物に暴露されたDOE労働者 | 労働省OWCP |
 | 国防基地法 | 海外軍事基地の請負業者 | 労働省OWCP |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_1.jpg/1280px-Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_1.jpg" alt="米国労働省フランシス・パーキンス・ビル" loading="lazy" />
+<figcaption>連邦職員災害補償法(FECA)に基づく連邦職員への補償など連邦プログラムを運営する米国労働省。<span class="credit">US Department of Labor, <a href="https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington,_D.C._-_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 現代の課題
 
@@ -154,9 +165,19 @@ SGB VII第104条は、法定保険制度の対象となる労災について、�
 
 ILO第121号条約（業務災害給付、1964年）は労災補償制度の最低基準を確立している。主な要件は、公的部門の労働者を含むすべての従業員の適用、労災事故および職業病に対する補償、無制限の医療、一時的労働不能時の少なくとも60%の賃金補填、ならびに永久障害および死亡に対する定期金（一時金ではなく）の支払いである。韓国は1992年に第121号条約を批准した。米国もドイツも批准していないが、両国とも最低基準を大幅に上回っている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ILO_Geneva.JPG/1280px-ILO_Geneva.JPG" alt="ジュネーヴの国際労働機関(ILO)本部" loading="lazy" />
+<figcaption>1964年に業務災害給付に関する第121号条約を採択したジュネーヴの国際労働機関(ILO)。<span class="credit">BiiJii, <a href="https://commons.wikimedia.org/wiki/File:ILO_Geneva.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 欧州人権裁判所
 
 ECHRは第1議定書第1条（財産の保護）および第6条（公正な裁判）のレンズを通じて労災補償関連の問題に対処してきた。Moskal v. Poland (Application No. 10373/05, 2009)において、裁判所は障害給付を含む社会保障給付が第1議定書第1条に基づく「財産」に該当すること、および給付の撤回は比例性の審査を満たさなければならないと判示した。裁判所はまた、労災補償手続が合理的な期間および独立した裁判所へのアクセスを含む第6条の公正な裁判の保障に適合しなければならないとも判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>第1議定書第1条(財産権)と第6条(公正な裁判)を通じて労災補償の問題を扱ってきた欧州人権裁判所の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

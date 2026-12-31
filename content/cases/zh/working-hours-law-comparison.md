@@ -4,7 +4,8 @@ name: "工时与加班：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["劳动法", "雇用监管", "社会政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Seoul_Skyline_Night_2018.jpg/1280px-Seoul_Skyline_Night_2018.jpg"
+imageCredit: "mauveine.kim, <a href=\"https://commons.wikimedia.org/wiki/File:Seoul_Skyline_Night_2018.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Working_time"
 lastUpdated: "2026-03-11"
@@ -41,6 +42,11 @@ lastUpdated: "2026-03-11"
 
 **改革后制度：** 2018年修订明确将"一周"（1주）定义为包括周末在内的七个连续日，将总工时上限设定为每周52小时（40正常+12加班）。这代表从先前制度有效减少每周16小时。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG/1280px-Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG" alt="韩国雇佣劳动部大楼" loading="lazy" />
+<figcaption>韩国雇佣劳动部长期将周末排除在工时上限计算的“一周”之外；2018年修法确立了每周52小时上限。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Employment_&_Labor_(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 分阶段实施
 
 | 雇主规模 | 实施日期 |
@@ -67,11 +73,21 @@ lastUpdated: "2026-03-11"
 
 尽管有立法改革，韩国的年平均工时仍是经合组织中最高的之一，2023年约为1,872小时，相比经合组织平均约1,716小时。"야근 문화"（加班文化）的概念在韩国职场规范中根深蒂固，执行差距持续存在，特别是在中小企业中。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Yeouido_Night_View_2010.jpg/1280px-Yeouido_Night_View_2010.jpg" alt="夜色中的首尔汝矣岛商务区" loading="lazy" />
+<figcaption>夜间的首尔汝矣岛写字楼区。韩国年工作时间仍居OECD前列。<span class="credit">Bryan Dorrough, <a href="https://commons.wikimedia.org/wiki/File:Yeouido_Night_View_2010.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 法律框架
 
 1938年《公平劳动标准法》（FLSA）确立了美国工时监管的主要联邦框架。与大多数其他发达国家不同，FLSA不对工时施加绝对上限。相反，它使用经济激励机制：雇主必须为非豁免雇员超过工作周40小时的所有工时支付正常工资率1.5倍的溢价（"一倍半"）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_1.jpg/1280px-Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_1.jpg" alt="美国劳工部弗朗西丝·珀金斯大楼" loading="lazy" />
+<figcaption>美国劳工部，其工资与工时司负责执行1938年《公平劳动标准法》(FLSA)的加班费规定。<span class="credit">US Department of Labor, <a href="https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington,_D.C._-_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 豁免
 
@@ -155,6 +171,11 @@ ArbZG不规定特定的加班溢价。加班补偿留给集体协议（Tarifvert
 **Jaeger诉Nordwestmecklenburg案（C-151/02，2003年9月9日判决）：** 法院判决，在工作场所度过的随叫随到时间根据指令完全构成工时，即使在不活动期间。该决定对整个欧盟的医疗保健部门有重大影响。
 
 **Federación de Servicios de CCOO诉Tyco案（C-266/14，2015年9月10日判决）：** 法院判决，对于没有固定工作场所的流动工人，从家到一天中第一个/最后一个客户之间的旅行时间根据指令构成工时。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg" alt="卢森堡欧盟法院" loading="lazy" />
+<figcaption>在CCOO诉德意志银行案(2019年)中要求雇主记录每日工作时间的欧盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧洲社会宪章
 

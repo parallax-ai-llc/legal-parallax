@@ -4,7 +4,8 @@ name: "メディアレーティング制度：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["エンターテインメント法", "消費者保護", "表現の自由"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Columbia_City_Cinema_main_hall.jpg/1280px-Columbia_City_Cinema_main_hall.jpg"
+imageCredit: "Joe Mabel, <a href=\"https://commons.wikimedia.org/wiki/File:Columbia_City_Cinema_main_hall.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Content_rating"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-11"
 
 **決定2006Hun-Ba109（2008年）：** 裁判所は映画レーティング制度の合憲性を支持し、流通前の分類義務が、分類機関が独立しており、手続きに手続的保護措置が含まれ、レーティング決定の司法審査が利用可能である限り、憲法第21条第2項が禁止する違憲の検閲（검열）を構成しないと判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="ソウルの韓国憲法裁判所" loading="lazy" />
+<figcaption>ソウルの韓国憲法裁判所<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **決定2011Hun-Ka25（2015年）：** 裁判所は、旧青少年保護法の、行政当局が適切な手続的保護なしに「青少年有害メディア」を指定することを認めた規定を、第21条に反する事前抑制を構成するとして無効とした。
 
 ### オンラインコンテンツ規制
@@ -92,6 +98,11 @@ lastUpdated: "2026-03-11"
 
 ドイツは、業界の自主規制機関が政府の監督の下で包括的な法的枠組みの中でレーティング権限を行使するハイブリッドモデルを運営している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/FSK-Karte.jpg/1280px-FSK-Karte.jpg" alt="ドイツで映画の上映前に示されるFSK年齢区分カード" loading="lazy" />
+<figcaption>ドイツで映画の上映前に示されるFSK年齢区分カード<span class="credit">Gmhofmann, <a href="https://commons.wikimedia.org/wiki/File:FSK-Karte.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **青少年保護法（Jugendschutzgesetz, JuSchG）：** この連邦法は2021年に包括的に改正され、未成年者を有害なメディアコンテンツから保護するための枠組みを確立している。JuSchGは小売流通向けの映画およびビデオゲームの分類を規律し、青少年に有害と判断されるコンテンツを「インデキシング」（青少年危険メディアリストに登載）する権限を有する連邦児童・青少年メディア保護庁（BzKJ、旧BPjM）を設立している。
 
 **FSK（Freiwillige Selbstkontrolle der Filmwirtschaft）：** 1949年に設立されたFSKは、劇場およびホームビデオ向け映画を分類する。その名称（「自主的自己規制」）にもかかわらず、JuSchGの下で商業流通にはFSKの分類が実質的に義務的である。FSKのレーティング（0、6、12、16、18）は、関係する州当局により採用された場合に法的拘束力を有する。
@@ -127,6 +138,11 @@ lastUpdated: "2026-03-11"
 ### ECHR判例法
 
 **Handyside v. United Kingdom (Application No. 5493/72, 1976年)：** 裁判所は、第10条第2項が「道徳の保護」（未成年者の保護を含む）のための表現の自由の制限を認めることを確立した。裁判所は、国内の状況に基づいてコンテンツ制限の必要性を決定することについて各国に「評価の余地」があることを認めた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Wingrove v. United Kingdom (Application No. 17419/90, 1996年)：** 裁判所は、聖テレサの法悦的幻視を描写した短編映画の認証を英国映画分類委員会が拒否したことを支持し、拒否が各国の評価の余地の範囲内で道徳の保護のための表現に対する比例的制限を構成すると判断した。
 

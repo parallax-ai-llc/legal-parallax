@@ -4,7 +4,8 @@ name: "종교의 자유: 글로벌 사우스 비교법적 분석"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법적 분석", "비교법", "종교의 자유"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Jakarta_Cathedral_view_from_Istiqlal_Mosque_14.jpg/1280px-Jakarta_Cathedral_view_from_Istiqlal_Mosque_14.jpg"
+imageCredit: "Aisha Tanduk, <a href=\"https://commons.wikimedia.org/wiki/File:Jakarta_Cathedral_view_from_Istiqlal_Mosque_14.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_religion_by_country"
 lastUpdated: "2026-03-17"
@@ -76,6 +77,11 @@ lastUpdated: "2026-03-17"
 
 Indian Young Lawyers Association v. State of Kerala(2018(대법원)), 사바리말라 사건에서 4대 1 다수는 월경 연령(10-50세) 여성의 사바리말라 사원 출입 금지가 제14조, 제15조, 제25조 및 제26조를 위반한다고 판시하였다. D.Y. Chandrachud 대법관은 "종교에서의 가부장제가 예배할 권리를 압도하는 것은 허용될 수 없다"고 기술하였다. Indu Malhotra 대법관의 반대의견은 본질적 종교 관행에 대한 불간섭을 주장하였다. 이후 9인 재판부의 재검토가 명령되었으나 아직 계류 중이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Sabarimala_3.jpg/1280px-Sabarimala_3.jpg" alt="2018년 여성 출입에 관한 대법원 판결의 대상이 된 케랄라주 사바리말라 사원" loading="lazy" />
+<figcaption>2018년 여성 출입에 관한 대법원 판결의 대상이 된 케랄라주 사바리말라 사원<span class="credit">Dhinakar01, <a href="https://commons.wikimedia.org/wiki/File:Sabarimala_3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 M. Siddiq (D) Thr. Lrs. v. Mahant Suresh Das(2019)에서 대법원은 만장일치로 분쟁 아요디아 부지(바브리 마스지드가 1992년 철거될 때까지 위치)를 힌두교 측에 람 사원 건설을 위해 수여하면서, 정부가 이슬람교 측에 대안적 5에이커 부지를 제공하도록 명하였다. 법원은 모스크 철거가 "법의 지배에 대한 중대한 위반"이라고 인정하면서도 고고학적 및 역사적 증거에 근거하여 재산 소유권을 결정하였다.
 
 ## 아프리카
@@ -83,6 +89,11 @@ M. Siddiq (D) Thr. Lrs. v. Mahant Suresh Das(2019)에서 대법원은 만장일�
 ### 나이지리아: 샤리아와 헌법적 긴장
 
 나이지리아 헌법(1999) 제10조는 "연방 또는 주의 정부는 어떠한 종교도 국교로 채택하여서는 아니 된다"고 규정한다. 제38조 제1항은 "사상, 양심 및 종교의 자유, 종교 또는 신앙을 변경할 자유를 포함"하여 보장한다. 그러나 12개 북부 주 -- 잠파라(1999, 최초), 카노, 소코토, 카치나, 바우치, 보르노, 지가와, 케비, 니제르, 곰베, 요베, 카두나(부분적) -- 는 1999년부터 2002년까지 절도에 대한 손절단과 간통에 대한 석형을 포함하는 하드 처벌을 적용하는 확대된 샤리아 형법을 채택하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Abuja_National_Mosque.jpg/1280px-Abuja_National_Mosque.jpg" alt="나이지리아 아부자의 국립 모스크" loading="lazy" />
+<figcaption>나이지리아 아부자의 국립 모스크<span class="credit">Mark Fischer, <a href="https://commons.wikimedia.org/wiki/File:Abuja_National_Mosque.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 이러한 샤리아 법전의 합헌성은 대법원에 의해 최종적으로 해결된 바 없으나, 기술적으로 무슬림에게만 적용된다. 2002년 카치나 주 샤리아 법원에서 간통죄로 석형을 선고받은(2003년 샤리아 항소법원에서 번복) 아미나 라왈 사건은 국제적 주목을 받으며 연방 헌법적 권리와 주 샤리아 관할권 간의 긴장을 드러냈다. 헌법 제275조는 필요한 주에 샤리아 항소법원을 설치하고, 제277조는 그 관할을 이슬람 인적법 및 무슬림에게 적용되는 형법 문제로 한정한다.
 
@@ -107,6 +118,11 @@ Christian Education South Africa v. Minister of Education(2000 (4) SA 757 (CC))�
 ### 브라질의 종교적 지형
 
 브라질 1988년 헌법 제5조 제6항은 다음과 같이 규정한다: "양심의 자유와 신앙의 자유는 불가침이며, 종교적 관행의 자유로운 행사가 보장되고, 법률에 따라 예배 장소와 그 의식의 보호가 보장된다." 제5조 제8항은 "종교적 신앙 또는 철학적, 정치적 확신을 이유로 권리를 박탈당하지 아니한다"고 규정한다. 제19조 제1항은 국가가 "종교 종파나 교회를 설립, 보조하거나 그 기능을 방해하거나 그들 또는 그 대표자와 종속 또는 동맹 관계를 유지하는 것"을 금지한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Christ_the_Redeemer_-_Cristo_Redentor.jpg/1280px-Christ_the_Redeemer_-_Cristo_Redentor.jpg" alt="리우데자네이루의 구원의 그리스도상" loading="lazy" />
+<figcaption>리우데자네이루의 구원의 그리스도상<span class="credit">Arne Müseler, <a href="https://commons.wikimedia.org/wiki/File:Christ_the_Redeemer_-_Cristo_Redentor.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 이러한 세속적 체계에도 불구하고, 아프리카-브라질 종교는 지속적인 차별에 직면하고 있다. 연방검찰은 2015년에서 2023년 사이에 500건 이상의 종교적 불관용 사례를 등록하였으며, 칸돔블레와 움반다 수행자가 피해자의 대다수를 차지하였다. 리우데자네이루 주법 제3,459/2000호는 종교적 차별을 금지하는 최초의 구체적 보호 중 하나였다. 연방대법원은 RE 494601(2019)에서 종교적 의식에서의 동물 희생(칸돔블레 관행과 관련)의 합헌성을 인정하여, 아프리카-브라질 종교 관행을 헌법적으로 보호되는 것으로 인정하는 중요한 판결을 내렸다.
 

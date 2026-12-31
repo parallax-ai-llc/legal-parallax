@@ -4,7 +4,8 @@ name: "집단소송: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["불법행위법", "민사소송법", "소비자보호"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Class_action"
 lastUpdated: "2026-03-11"
@@ -36,6 +37,11 @@ lastUpdated: "2026-03-11"
 
 2004년 1월 제정되어 2005년 1월 1일 시행된 이 법률은 한국법에서 최초의 진정한 탈퇴형 집단소송 메커니즘을 도입하였다. 동 법은 자본시장과 금융투자업에 관한 법률에 따른 증권신고서의 허위 또는 오도성 기재, 내부자 거래, 시장 조작을 포함한 증권 사기에 대한 집단소송을 허용한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="부산의 한국거래소 건물" loading="lazy" />
+<figcaption>2005년 도입된 한국 유일의 제외신고(opt-out)형 집단소송은 한국거래소 상장회사의 허위공시 등 증권 관련 불법행위를 대상으로 한다.<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **원고 적격 요건:** 구성원이 50인 이상이어야 하며, 지명 원고는 상장회사의 발행주식 총수의 최소 0.01%를 보유해야 한다. 법원은 공통성, 전형성, 적절성, 우월성을 평가한 후 집단소송으로 진행하기 위한 허가(허가)를 부여해야 한다.
 
 **주요 사건 -- 삼성증권 회계부정 사건 (2009):** 한국 최초의 중요한 증권 집단소송은 삼성전자 자회사가 회계부정을 저질렀다는 주장에 관한 것이었다. 이 사건은 집단소송 인가의 높은 기준과 긴 사법적 과정을 포함한 절차적 과제를 부각시켰으며, 수년간의 소송 끝에 화해로 종결되었다.
@@ -64,6 +70,11 @@ lastUpdated: "2026-03-11"
 
 **Wal-Mart Stores, Inc. v. Dukes, 564 U.S. 338 (2011):** 연방대법원은 성차별을 주장하는 150만 여성 직원의 집단 인가를 취소하여, 제23조(a)(2)의 공통성은 구성원의 청구가 "집단 전체적 해결이 가능한 성질의" "공통된 쟁점에 의존"해야 한다고 판시하였다. 이는 공통성 기준을 상당히 높였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Walmart_store_front.jpg/1280px-Walmart_store_front.jpg" alt="위스콘신주 오널래스카의 월마트 매장 정면" loading="lazy" />
+<figcaption>연방대법원은 Wal-Mart Stores, Inc. v. Dukes(2011)에서 규칙 23(a)(2)의 공통성 요건 불충족을 이유로 약 150만 명 여성 직원의 전국 집단에 대한 인가를 취소했다.<span class="credit">Wikideas1, <a href="https://commons.wikimedia.org/wiki/File:Walmart_store_front.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **Epic Systems Corp. v. Lewis, 584 U.S. 497 (2018):** 법원은 개별 절차를 요구하는 중재 합의가 집단소송 참여를 실질적으로 방지하더라도 연방중재법에 따라 유효하다고 판시하였다. 이 결정은 고용 분야에서 집단소송의 이용 가능성을 실질적으로 감소시켰다.
 
 **TransUnion LLC v. Ramirez, 594 U.S. 413 (2021):** 법원은 구체적 피해를 입은 구성원만이 헌법 제3조에 따른 원고 적격을 가진다고 판시하여, 인가된 집단을 8,185명에서 1,853명으로 줄이고 개별화된 피해 분석 요건을 강화하였다.
@@ -86,11 +97,21 @@ CAFA는 (1) 구성원 중 누구라도 피고와 시민권이 상이하고(최�
 
 Kapitalanleger-Musterverfahrensgesetz(KapMuG)는 2005년에 제정되고 2012년에 개정되어, 자본시장 분쟁을 위한 모범사건 절차를 규정한다. 10명 이상의 원고가 동일한 사실적 또는 법적 쟁점을 제기하는 개별 청구를 제기하면, 모범 청구인이 선정되어 공통 문제를 소송한다. 모범사건 결정은 계류 중인 모든 개별 사건을 구속한다. KapMuG는 처음에 한시적 법률로 제정되었으며 여러 차례 연장되어, 가장 최근에는 2027년까지 연장되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Deutsche_Telekom_Zentrale_Bonn.jpg/1280px-Deutsche_Telekom_Zentrale_Bonn.jpg" alt="본의 도이치텔레콤 본사 입구" loading="lazy" />
+<figcaption>도이치텔레콤 투자자 약 1만 7천 명이 상장 투자설명서를 문제 삼아 제기한 KapMuG 모델 소송은 20년 가까이 이어졌다.<span class="credit">Kalligraf, <a href="https://commons.wikimedia.org/wiki/File:Deutsche_Telekom_Zentrale_Bonn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **도이체텔레콤 모범사건 (2005-2024):** 가장 저명한 KapMuG 절차는 약 17,000명의 투자자가 도이체텔레콤의 IPO 투자설명서가 오도적이었다고 주장한 사건이었다. 거의 20년간의 소송 끝에 연방대법원(Bundesgerichtshof)이 투자설명서 책임의 핵심 원칙을 확립하는 최종 판결을 내렸다.
 
 ### 모범확인소송(Musterfeststellungsklage)
 
 2018년 11월 1일 시행된 Musterfeststellungsklage(민사소송법(ZPO) 제606조 이하)는 적격 소비자단체(qualifizierte Einrichtungen)가 공개 청구 등록부에 등록한 50명 이상의 소비자에게 영향을 미치는 공통된 사실적 및 법적 문제에 대한 확인판결을 구할 수 있도록 허용한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/OLG_Braunschweig.jpg/1280px-OLG_Braunschweig.jpg" alt="브라운슈바이크 고등법원" loading="lazy" />
+<figcaption>디젤 스캔들과 관련해 독일소비자단체연합(vzbv)이 폭스바겐을 상대로 제기한 첫 대형 모델확인소송은 브라운슈바이크 고등법원에서 심리되어 2020년 화해로 종결되었다.<span class="credit">User:Alkibiades, <a href="https://commons.wikimedia.org/wiki/File:OLG_Braunschweig.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **폭스바겐 디젤게이트 화해 (2020):** 최초의 주요 Musterfeststellungsklage는 독일소비자단체연합(Verbraucherzentrale Bundesverband, vzbv)이 디젤 배출가스 스캔들과 관련하여 폭스바겐에 대해 제기하였다. 이 사건은 약 260,000명의 등록 소비자에게 평균 약 3,000유로의 개별 지급금을 제공하는 약 8억 3,000만 유로의 화해로 종결되었다.
 
@@ -111,6 +132,11 @@ ECHR은 제6조에 따른 사법 접근성과 제13조에 따른 효과적 구�
 ### EU 지침 2020/1828(대표소송에 관한 지침)
 
 2020년 11월 25일 채택되고, 전환 기한이 2023년 6월 25일(2023년 6월 25일부터 적용)인 지침 2020/1828은 EU 차원에서 가장 중요한 집합적 구제 도구를 대표한다. 동 지침은 모든 회원국이 소비자의 집합적 이익을 보호하는 금지명령 및 배상 조치를 위한 대표소송 절차를 확립하도록 요구한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="스트라스부르 유럽의회 반원형 회의장" loading="lazy" />
+<figcaption>2020년 11월 25일 채택된 지침 2020/1828은 모든 회원국에 소비자를 위한 대표소송 제도를 마련하도록 요구한다.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **주요 규정:**
 

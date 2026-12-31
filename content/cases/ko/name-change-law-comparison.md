@@ -4,7 +4,8 @@ name: "개명: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["민법", "가족법", "신원법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Altes_Standesamt_Schwerin_Fassade_01.jpg"
+imageCredit: "Marlenska, <a href=\"https://commons.wikimedia.org/wiki/File:Altes_Standesamt_Schwerin_Fassade_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Name_change"
 lastUpdated: "2026-03-11"
@@ -154,6 +155,11 @@ ECHR은 제8조에 따른 사생활에 대한 존중의 권리의 구성 요소�
 
 **A.P., Garcon and Nicot v. France (사건번호 79885/12, 2017년 4월 6일 판결):** 법원은 법적 성별 인정(및 관련 개명)의 조건으로서 불임수술 요건이 제8조를 위반한다고 판시하여, 국가가 법적 성별 전환의 전제조건으로 비가역적 의료 시술을 부과할 수 없음을 확립하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 인권 건물" loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권 건물.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### EU Regulation 2016/1191 -- 공문서
 
 2019년 2월 16일부터 적용되는 특정 공문서의 제출 요건을 간소화하여 시민의 자유로운 이동을 촉진하는 Regulation (EU) 2016/1191은 개명 증명서를 포함한 특정 공문서에 대한 아포스티유 또는 공증 요건을 폐지한다. 이 규정은 또한 국경 간 인정을 촉진하기 위한 다국어 표준 양식을 제공한다.
@@ -161,6 +167,11 @@ ECHR은 제8조에 따른 사생활에 대한 존중의 권리의 구성 요소�
 ### CJEU -- Garcia Avello (Case C-148/02, 2003)
 
 사법재판소는 벨기에-스페인 이중국적 아동이 스페인식 이중성을 사용하는 것을 거부한 벨기에의 조치가 EC 조약 제18조(현 TFEU 제21조)에 따른 국적에 기초한 차별금지를 위반한다고 판시하였다. 이 판결은 EU 시민이 다른 EU 회원국에 등록된 이름의 인정에 대한 권리를 갖는다는 것을 확립하여, EU 내에서의 이름의 이동성에 관한 중요한 보호를 창설하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크 키르히베르크에 있는 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Grunkin-Paul (Case C-353/06, 2008)
 

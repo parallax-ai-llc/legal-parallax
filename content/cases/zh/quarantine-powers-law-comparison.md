@@ -4,7 +4,8 @@ name: "隔离权力：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["医疗卫生法", "公共卫生", "宪法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Venezia_-_Isola_del_Lazzaretto_Vecchio.JPG/1280px-Venezia_-_Isola_del_Lazzaretto_Vecchio.JPG"
+imageCredit: "Godromil, <a href=\"https://commons.wikimedia.org/wiki/File:Venezia_-_Isola_del_Lazzaretto_Vecchio.JPG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Quarantine"
 lastUpdated: "2026-03-11"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-11"
 
 **电子监控：** 在新冠疫情期间，韩国通过移动应用程序实施了强制自我隔离监控。接受隔离令的个人被要求安装"自家隔离安全保护"（자가격리 안전보호）应用程序，该程序使用GPS追踪验证隔离合规情况。2020年，政府为隔离违规者引入了电子手环，引发了与刑事监控技术的类比。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Incheon_International_Airport_COVID-19_Quarantine_station_20200324_162549.jpg/1280px-Incheon_International_Airport_COVID-19_Quarantine_station_20200324_162549.jpg" alt="2020年3月仁川国际机场特别检疫站的新冠检测亭" loading="lazy" />
+<figcaption>2020年3月仁川国际机场设立的新冠检测特别检疫站。<span class="credit">*Youngjin This photo was taken with iPhone XS, <a href="https://commons.wikimedia.org/wiki/File:Incheon_International_Airport_COVID-19_Quarantine_station_20200324_162549.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### MERS疫情应对与经验教训
 
 2015年的中东呼吸综合征（MERS）疫情在韩国造成186例确诊病例和38例死亡，暴露了隔离基础设施的关键薄弱环节，并推动了在新冠疫情中发挥关键作用的立法改革。MERS应对受到以下问题的阻碍：延迟公布受影响医院名称、接触追踪不充分以及行动限制法律授权不足。2015年和2016年MERS后的修订扩大了政府为流行病学调查收集个人数据的权力，并要求医疗机构实施感染控制措施。
@@ -67,6 +73,11 @@ lastUpdated: "2026-03-11"
 
 **州治安权：** 第十修正案将公共卫生的主要责任保留给各州，包括州内隔离。大多数州已颁布传染病控制法规，其中许多受到乔治城大学奥尼尔研究所Lawrence Gostin教授与约翰斯·霍普金斯卫生安全中心合作起草并于2001年12月发布的《州紧急卫生权力示范法》（MSEHPA）的影响。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Quarantine_notice_and_city_ordinance_restricting_landings_of_steamboats_or_other_water_craft_at_or_near_Cape_Girardeau%2C_October_8%2C_1878.jpg/1280px-Quarantine_notice_and_city_ordinance_restricting_landings_of_steamboats_or_other_water_craft_at_or_near_Cape_Girardeau%2C_October_8%2C_1878.jpg" alt="1878年密苏里州开普吉拉多限制汽船靠岸的检疫通告" loading="lazy" />
+<figcaption>1878年黄热病流行期间，密苏里州开普吉拉多限制汽船靠岸的检疫通告和市政条例，是州和地方行使检疫治安权的早期实例。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Quarantine_notice_and_city_ordinance_restricting_landings_of_steamboats_or_other_water_craft_at_or_near_Cape_Girardeau,_October_8,_1878.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 新冠疫情法律争议
 
 新冠疫情在联邦和州层面引发了大量关于隔离和行动限制权力的诉讼。
@@ -76,6 +87,11 @@ lastUpdated: "2026-03-11"
 **Biden v. Missouri（2022年）：** 最高法院维持了CMS要求参加Medicare和Medicaid认证机构的医疗工作者接种新冠疫苗的权力，认定这是卫生与公众服务部部长依据《社会保障法》施加参与条件的有效权力行使。
 
 **州级挑战：** 众多州法院裁决涉及州长紧急命令中实施的封锁、宵禁和集会限制的合法性。在Wisconsin Legislature v. Palm（2020年）案中，威斯康星州最高法院推翻了该州的"居家更安全"命令，认定州卫生部长未经遵循规则制定程序即发布该命令超越了其法定权限。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/CDC_Headquarters_PHIL_10693.tif/lossy-page1-1280px-CDC_Headquarters_PHIL_10693.tif.jpg" alt="佐治亚州亚特兰大CDC罗伊巴尔园区总部" loading="lazy" />
+<figcaption>位于亚特兰大的美国疾病控制与预防中心（CDC）总部。最高法院于2021年撤销了CDC的全国性驱逐禁令。<span class="credit">James Gathany, Centers for Disease Control and Prevention, <a href="https://commons.wikimedia.org/wiki/File:CDC_Headquarters_PHIL_10693.tif">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 处罚
 
@@ -101,6 +117,11 @@ lastUpdated: "2026-03-11"
 
 联邦宪法法院（Bundesverfassungsgericht，BVerfG）于2021年11月30日作出里程碑式裁决（1 BvR 781/21及其他案件），维持了"联邦紧急制动"措施的合宪性，包括夜间宵禁。法院认定宵禁干预了《基本法》第2条第2款（人身自由）、第6条（婚姻和家庭保护）和第8条（集会自由）下的基本权利，但作为保护《基本法》第2条第2款第一句（生命和健康权）的比例性回应是正当的。法院强调了立法机关在疫情期间评估不确定科学证据时享有的广泛裁量余地。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院，于2021年11月30日裁定“联邦紧急刹车”宵禁措施合宪。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Corona-Warn-App
 
 德国的数字接触追踪方式与韩国形成了鲜明对比。Corona-Warn-App由SAP和德国电信开发，于2020年6月16日上线，采用去中心化的蓝牙协议（Apple和Google开发的暴露通知框架），不收集GPS位置数据或个人身份信息。这种保护隐私的设计既反映了GDPR框架，也体现了德国对监控的高度敏感性，这种敏感性根源于国家安全部（Stasi）和纳粹时代监控的历史经验。该应用被下载超过4800万次，但于2023年6月1日停止运营。
@@ -124,6 +145,11 @@ lastUpdated: "2026-03-11"
 
 **Vavřička and Others v. Czech Republic（申请号47621/13，大法庭2021年4月8日判决）：** 虽然涉及强制儿童疫苗接种而非隔离，但大法庭的裁决确认了各国在公共卫生事务上享有广泛的裁量余地，认为强制疫苗接种政策可以是"在民主社会中为保护健康所必要的"（依据第8条第2款）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院，其对第5条第1款第（e）项关于为防止传染病传播而拘禁的规定作出了解释。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 新冠疫情相关申请
 
 欧洲人权法院收到了大量挑战新冠隔离和封锁措施的申请。在Communauté genevoise d'action syndicale (CGAS) v. Switzerland（申请号21881/20，大法庭2022年11月15日判决）案中，大法庭以十一票对六票裁定，第11条（集会和结社自由）适用于瑞士在疫情期间的公共集会禁令，但未认定违反公约，接受了政府以公共卫生为由的正当化理由。
@@ -131,6 +157,11 @@ lastUpdated: "2026-03-11"
 ### 欧盟数字新冠证书
 
 2021年6月14日第（EU）2021/953号条例建立了欧盟数字新冠证书（EUDCC）框架，提供了一个标准化、可互操作的系统，用于核验欧盟境内跨境旅行的疫苗接种、康复和检测状态。该条例于2021年7月1日生效，并于2023年6月30日到期。在运行期间，欧盟/欧洲经济区共签发了超过23亿份证书。世界卫生组织随后采用欧盟数字新冠证书的技术框架作为全球数字健康认证网络的基础。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/EU_Digital_COVID_Certificate_-_P051292-978859.jpg/1280px-EU_Digital_COVID_Certificate_-_P051292-978859.jpg" alt="欧盟数字新冠证书" loading="lazy" />
+<figcaption>依据第(EU) 2021/953号条例为欧盟境内跨境旅行设立的欧盟数字新冠证书。<span class="credit">European Commission, <a href="https://commons.wikimedia.org/wiki/File:EU_Digital_COVID_Certificate_-_P051292-978859.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 欧盟卫生安全框架
 

@@ -4,7 +4,8 @@ name: "Derecho Antidiscriminatorio: Un Análisis Jurídico Comparado"
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Derecho Constitucional", "Derechos Humanos", "Derecho Laboral"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg/1280px-Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg"
+imageCredit: "Cecil Stoughton, White House Press Office (WHPO), <a href=\"https://commons.wikimedia.org/wiki/File:Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anti-discrimination_law"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ El derecho antidiscriminatorio — el conjunto de normas que prohíben el trato 
 ### Marco jurídico
 
 El Artículo 11 de la Constitución establece: "(1) Todos los ciudadanos serán iguales ante la ley, y no habrá discriminación en la vida política, económica, social o cultural por razón de sexo, religión o estatus social. (2) No se reconocerá ni establecerá ninguna casta privilegiada en ninguna forma."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/National_Human_Rights_Commission_of_Korea.jpg/1280px-National_Human_Rights_Commission_of_Korea.jpg" alt="La sede de la Comisión Nacional de Derechos Humanos de Corea en Seúl." loading="lazy" />
+<figcaption>La sede de la Comisión Nacional de Derechos Humanos de Corea en Seúl.<span class="credit">EllalineSeoul, <a href="https://commons.wikimedia.org/wiki/File:National_Human_Rights_Commission_of_Korea.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0 1.0</a></span></figcaption>
+</figure>
 
 La Ley de la Comisión Nacional de Derechos Humanos (국가인권위원회법), promulgada en 2001, estableció la Comisión Nacional de Derechos Humanos (CNDH, 국가인권위원회) como institución independiente con el mandato de investigar quejas por discriminación. El Artículo 2(3) define los actos discriminatorios como aquellos que implican un trato desfavorable basado en 19 motivos, incluyendo sexo, religión, discapacidad, edad, estatus social, región de origen, origen nacional, etnia, condición física, estado civil, embarazo, estado familiar, raza, color de piel, pensamiento u opinión política, antecedentes penales, orientación sexual, formación educativa e historial médico.
 
@@ -70,6 +76,11 @@ La Decimocuarta Enmienda (1868) establece: "Ningún Estado podrá... negar a per
 
 **Title VII del Civil Rights Act of 1964 (42 U.S.C. Section 2000e):** Prohíbe la discriminación laboral basada en raza, color, religión, sexo y origen nacional. La Corte Suprema en Bostock v. Clayton County, 590 U.S. 644 (2020), sostuvo que la prohibición de discriminación por sexo del Title VII abarca la discriminación basada en orientación sexual y condición transgénero.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="El edificio de la Corte Suprema de los Estados Unidos en Washington D. C." loading="lazy" />
+<figcaption>El edificio de la Corte Suprema de los Estados Unidos en Washington D. C.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Americans with Disabilities Act of 1990 (ADA, 42 U.S.C. Section 12101):** Prohíbe la discriminación por discapacidad en el empleo (Título I), servicios públicos (Título II) y establecimientos públicos (Título III). Exige ajustes razonables para personas cualificadas con discapacidad.
 
 **Age Discrimination in Employment Act of 1967 (ADEA, 29 U.S.C. Section 621):** Prohíbe la discriminación laboral contra personas de 40 años o más.
@@ -89,6 +100,11 @@ La Decimocuarta Enmienda (1868) establece: "Ningún Estado podrá... negar a per
 ### Marco jurídico
 
 El Artículo 3 de la Ley Fundamental establece: "(1) Todas las personas serán iguales ante la ley. (2) Hombres y mujeres tendrán igualdad de derechos... (3) Nadie será favorecido o perjudicado por razón de sexo, filiación, raza, idioma, patria y origen, fe u opiniones religiosas o políticas. Nadie será perjudicado por razón de discapacidad."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="El edificio del Reichstag en Berlín, sede del Bundestag alemán." loading="lazy" />
+<figcaption>El edificio del Reichstag en Berlín, sede del Bundestag alemán.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Allgemeines Gleichbehandlungsgesetz (AGG, 2006)
 
@@ -116,6 +132,11 @@ La FADA, establecida conforme a la Sección 25 de la AGG, sirve como organismo i
 ### CEDH Artículo 14 y Protocolo 12
 
 El Artículo 14 prohíbe la discriminación en el disfrute de los derechos y libertades del Convenio. El Protocolo 12, abierto a la firma en 2000, establece una prohibición autónoma de discriminación no limitada a los derechos del Convenio. Sin embargo, a fecha de 2026, solo 20 estados han ratificado el Protocolo 12, limitando su impacto práctico.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="El Tribunal de Justicia de la Unión Europea en Luxemburgo." loading="lazy" />
+<figcaption>El Tribunal de Justicia de la Unión Europea en Luxemburgo.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Directivas de igualdad de la UE
 

@@ -4,7 +4,8 @@ name: "Zwangslizenzierung von Patenten: Rechtsvergleichende Untersuchung"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsvergleichende Analyse", "Rechtsvergleichung", "Patentrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Remdesivir.jpg/1280px-Remdesivir.jpg"
+imageCredit: "Doc James, <a href=\"https://commons.wikimedia.org/wiki/File:Remdesivir.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Compulsory_license"
 lastUpdated: "2026-03-16"
@@ -91,6 +92,11 @@ Gerichte können die Zwangslizenzierung von Patenten als kartellrechtliche Abhil
 
 Während der COVID-19-Pandemie stützte sich die US-Regierung hauptsächlich auf den Defense Production Act (DPA, 50 U.S.C. § 4501 ff.) statt auf formelle Zwangslizenzen. Der DPA wurde angewandt, um die Impfstoffproduktion zu priorisieren, knappe Materialien zuzuteilen und die Produktionskapazität zu erweitern. Verträge der Operation Warp Speed enthielten Bestimmungen über staatliche Rechte an resultierendem geistigem Eigentum, und die Vorabkaufverträge der Regierung boten faktische Marktgarantien, die eine schnelle Impfstoffentwicklung ohne formelle Zwangslizenzen anreizten.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/COVID-19_vaccine_vial_%282024%29.jpg/1280px-COVID-19_vaccine_vial_%282024%29.jpg" alt="Fläschchen des COVID-19-Impfstoffs Spikevax" loading="lazy" />
+<figcaption>Statt Zwangslizenzen zu erteilen, sicherte die US-Regierung die Versorgung mit COVID-19-Impfstoffen über den Defense Production Act und Verträge der Operation Warp Speed.<span class="credit">Whispyhistory, <a href="https://commons.wikimedia.org/wiki/File:COVID-19_vaccine_vial_(2024).jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ## Deutschland
 
 ### Rechtlicher Rahmen
@@ -111,6 +117,11 @@ Der deutsche Zwangslizenzrahmen kombiniert Patentgesetzbestimmungen mit Notfallg
 
 **Artikel 14 Grundgesetz (GG):** Patentrechte sind als Eigentum nach Art. 14(1) GG geschützt, aber Art. 14(2) bestimmt, dass Eigentum verpflichtet und sein Gebrauch dem Allgemeinwohl dienen soll (Sozialbindung des Eigentums). Die Zwangslizenzierung stellt eine Inhalts- und Schrankenbestimmung nach Art. 14(1)(2) GG dar, unterliegt dem Verhältnismäßigkeitsgrundsatz.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Gebäude des Bundesverfassungsgerichts in Karlsruhe" loading="lazy" />
+<figcaption>Im Remdesivir-Beschluss vom 11. Mai 2020 (1 BvR 776/20) lehnte das Bundesverfassungsgericht Eilrechtsschutz ab, erkannte aber das öffentliche Interesse am Zugang zu lebenswichtigen Arzneimitteln an.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BVerfG, Remdesivir-Beschluss (1 BvR 776/20, 11. Mai 2020):** Während der frühen COVID-19-Pandemie wurde eine Verfassungsbeschwerde eingereicht, mit der eine Eilzwangslizenz für Remdesivir nach § 24 PatG beantragt wurde. Das Bundesverfassungsgericht lehnte den Erlass einer einstweiligen Anordnung ab, aber sein Beschluss bot bedeutende Orientierung: Das Gericht erkannte an, dass das öffentliche Interesse am Zugang zu wesentlichen Arzneimitteln während einer Pandemie eine Zwangslizenz rechtfertigen könnte, wies aber darauf hin, dass der bestehende gesetzliche Rahmen (einschließlich § 24 PatG und § 5(2) IfSG) angemessene Mechanismen bereitstellt und der Antragsteller nicht nachgewiesen hatte, dass Remdesivir über bestehende Lieferkanäle nicht verfügbar war. Der Beschluss bestätigte, dass Zwangslizenzen während öffentlicher Gesundheitsnotlagen nach Art. 14(2) GG verfassungsrechtlich zulässig sind.
 
 ### Infektionsschutzgesetz (IfSG)
@@ -120,6 +131,11 @@ Der deutsche Zwangslizenzrahmen kombiniert Patentgesetzbestimmungen mit Notfallg
 ### Deutsche Rechtsprechung
 
 **BGH, Raltegravir (X ZB 2/17, 2019):** Der Bundesgerichtshof befasste sich mit dem Maßstab für die Erteilung von Zwangslizenzen im pharmazeutischen Kontext und entschied, dass eine Zwangslizenz nach § 24 PatG erteilt werden kann, wenn der Antragsteller nachweist, dass das öffentliche Interesse den Zugang zur patentierten Erfindung erfordert, der Antragsteller echte, aber erfolglose Bemühungen um eine freiwillige Lizenz unternommen hat und die Bedingungen der Zwangslizenz (einschließlich der Vergütung) verhältnismäßig sind.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/2012-07-18-Bundespatentgericht-23.jpg/1280px-2012-07-18-Bundespatentgericht-23.jpg" alt="Gebäude des Bundespatentgerichts in München" loading="lazy" />
+<figcaption>Das Bundespatentgericht in München erteilte 2017 eine vorläufige Zwangslizenz für das HIV-Medikament Raltegravir (Isentress), die der Bundesgerichtshof später bestätigte.<span class="credit">Tobias Klenze Deutsch: Autorennennung bitte wie folgt: &quot;Wikipedia / Tobias Klenze&quot; (Link auf Benutzerseite ist optional). Die Lizenz muss..., <a href="https://commons.wikimedia.org/wiki/File:2012-07-18-Bundespatentgericht-23.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 **BPatG, Isentress/Raltegravir (3 LiQ 1/16, 2017):** Das Bundespatentgericht erteilte eine vorläufige Zwangslizenz (einstweilige Verfügung) für eine generische Version des HIV-Medikaments Raltegravir und entschied, dass das öffentliche Interesse am Zugang zum Medikament und die vorherigen erfolglosen Lizenzverhandlungen des Antragstellers die Erteilung rechtfertigten. Diese Entscheidung gehörte zu den ersten im modernen deutschen Patentrecht tatsächlich erteilten Zwangslizenzen.
 
@@ -148,6 +164,11 @@ Das TRIPS-Übereinkommen (Agreement on Trade-Related Aspects of Intellectual Pro
 ### Doha-Erklärung zu TRIPS und öffentlicher Gesundheit (2001)
 
 Die Doha-Erklärung, verabschiedet auf der WTO-Ministerkonferenz am 14. November 2001, bekräftigte:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Centre_William-Rappard_1.jpg/1280px-Centre_William-Rappard_1.jpg" alt="Centre William Rappard, Sitz der WTO in Genf" loading="lazy" />
+<figcaption>Die Welthandelsorganisation mit Sitz im Genfer Centre William Rappard verabschiedete am 14. November 2001 die Doha-Erklärung zum TRIPS-Abkommen und zur öffentlichen Gesundheit.<span class="credit">Jérémy Toma, <a href="https://commons.wikimedia.org/wiki/File:Centre_William-Rappard_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - Das TRIPS-Übereinkommen "hindert und sollte Mitglieder nicht daran hindern, Maßnahmen zum Schutz der öffentlichen Gesundheit zu ergreifen"
 - Das Übereinkommen "sollte in einer Weise ausgelegt und umgesetzt werden, die das Recht der WTO-Mitglieder unterstützt, die öffentliche Gesundheit zu schützen und insbesondere den Zugang zu Arzneimitteln für alle zu fördern"

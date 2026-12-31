@@ -4,7 +4,8 @@ name: "Magna Carta: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Constitutional Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/1280px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg"
+imageCredit: "King John of England and the barons, <a href=\"https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Magna_Carta"
 lastUpdated: "2026-03-16"
@@ -29,6 +30,11 @@ Magna Carta, sealed by King John of England at Runnymede on June 15, 1215, under
 ### Royal Justice and Its Limits
 
 The Mesopotamian legal tradition offers an instructive counterpoint to Magna Carta because it illustrates a system in which sovereign power was constrained only by the sovereign's own self-understanding, not by external legal mechanisms. Hammurabi's prologue declares his purpose to "make justice prevail in the land," but this commitment to justice was a royal prerogative, not a right enforceable by subjects. The misharum edicts -- periodic royal decrees canceling certain debts and releasing debt slaves -- represented acts of royal grace rather than responses to popular demand. The Edict of Ammisaduqa (ca. 1646 BC) exemplifies this: it was a top-down exercise of mercy, not a concession extracted under duress.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Milkau_Oberer_Teil_der_Stele_mit_dem_Text_von_Hammurapis_Gesetzescode_369-2.jpg" alt="Upper part of the stele bearing the Code of Hammurabi (Louvre)" loading="lazy" />
+<figcaption>Upper part of the stele bearing the Code of Hammurabi (Louvre)<span class="credit">Luestling, <a href="https://commons.wikimedia.org/wiki/File:Milkau_Oberer_Teil_der_Stele_mit_dem_Text_von_Hammurapis_Gesetzescode_369-2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 Egyptian pharaonic ideology similarly placed the sovereign above legal constraint. The pharaoh was the living embodiment of Ma'at (justice and cosmic order); he dispensed justice but was not subject to it. The Instructions of Merikare (ca. 2050 BC) counseled the pharaoh to "do justice so that you may endure upon earth," but this was moral advice, not a legal obligation. The concept that a ruler could be bound by a written agreement with his own subjects -- the core innovation of Magna Carta -- finds no parallel in ancient Near Eastern political thought.
 
@@ -55,6 +61,11 @@ The Roman Senate's practice of issuing the senatus consultum ultimum ("final dec
 ### The Lex de Imperio Vespasiani
 
 The Lex de Imperio Vespasiani (69 AD), the surviving bronze tablet that records the formal grant of imperial power to Vespasian by the Senate and people, demonstrates that even in the imperial period, Roman constitutional thought preserved the fiction that imperial power derived from a delegated popular grant rather than inherent royal right. This principle -- that sovereign authority originates in the community and is held in trust -- is precisely the constitutional theory that underlay Magna Carta and its progeny. The 14th-century jurist Bartolus de Saxoferrato explicitly linked the lex de imperio to contemporary constitutional theory, arguing that the populus Romanus retained ultimate sovereignty even after delegating it to the emperor.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Lex_De_Imperio_Vespasiani_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg/1280px-Lex_De_Imperio_Vespasiani_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg" alt="Bronze tablet of the Lex de imperio Vespasiani, Capitoline Museums, Rome" loading="lazy" />
+<figcaption>Bronze tablet of the Lex de imperio Vespasiani, Capitoline Museums, Rome<span class="credit">José Luiz, <a href="https://commons.wikimedia.org/wiki/File:Lex_De_Imperio_Vespasiani_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## East Asian Law
 
@@ -96,6 +107,11 @@ Magna Carta emerged from and was shaped by the broader European feudal tradition
 
 The Golden Bull (Aranybulla) of Hungary, issued by King Andrew II in 1222 -- just seven years after Magna Carta -- is the closest continental European parallel. Like Magna Carta, it was extracted from the king by discontented nobles; like Magna Carta, it addressed taxation, judicial process, and the king's obligations to his subjects. Article 31 of the Golden Bull granted the nobility an explicit right of armed resistance (ius resistendi) against a king who violated its terms -- a provision more radical than Magna Carta's Clause 61 and one that remained formally in force until repealed in 1687. The parallels between the two documents suggest not direct influence but a common European feudal culture that generated similar constitutional solutions to similar political problems.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/II._Andr%C3%A1s_aranybull%C3%A1ja.jpg/500px-II._Andr%C3%A1s_aranybull%C3%A1ja.jpg" alt="The Golden Bull issued by King Andrew II of Hungary (1222)" loading="lazy" />
+<figcaption>The Golden Bull issued by King Andrew II of Hungary (1222)<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:II._Andr%C3%A1s_aranybull%C3%A1ja.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### The Aragonese Privilege of the Union (1287)
 
 The Privilege of the Union of Aragon, extracted from King Alfonso III in 1287, went even further than Magna Carta in constraining royal power. It authorized the Aragonese nobility to elect a new king if the existing one violated their liberties and established the Justicia de Aragon as an independent judicial officer to adjudicate disputes between the crown and the nobility. The famous (though probably apocryphal) Aragonese coronation oath -- "We, who are as good as you, swear to you, who are no better than we, to accept you as our king, provided you observe all our liberties and laws; but if not, not" -- captures the spirit of feudal constitutionalism that produced both Magna Carta and its continental counterparts.
@@ -110,13 +126,28 @@ The conciliarist movement within the Catholic Church -- the doctrine that a gene
 
 The transformation of Magna Carta from a feudal settlement into a constitutional icon is primarily the work of Edward Coke (1552-1634). In his Second Institutes (published posthumously, 1642), Coke reinterpreted Clause 39's "law of the land" (per legem terrae) as equivalent to "due process of law" and read the charter as a confirmation of ancient liberties predating the Norman Conquest. While Coke's historical claims were largely fictitious -- the "ancient constitution" he invoked was a retrospective construction -- his interpretation proved enormously influential.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Magna_Carta_Monument%2C_Runnymede%2C_Surrey_-_June_2021_-_01.jpg/1280px-Magna_Carta_Monument%2C_Runnymede%2C_Surrey_-_June_2021_-_01.jpg" alt="Magna Carta Memorial at Runnymede, Surrey, where the charter was sealed in 1215" loading="lazy" />
+<figcaption>Magna Carta Memorial at Runnymede, Surrey, where the charter was sealed in 1215<span class="credit">Mark, <a href="https://commons.wikimedia.org/wiki/File:Magna_Carta_Monument,_Runnymede,_Surrey_-_June_2021_-_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### Habeas Corpus
 
 The writ of habeas corpus, which Coke traced to Magna Carta, developed as a distinct legal remedy in the 14th and 15th centuries. The Habeas Corpus Act of 1679 formalized the procedure, requiring jailers to produce prisoners before the court and show legal cause for their detention. The writ was exported to the American colonies, where it was enshrined in the U.S. Constitution (Article I, Section 9, Clause 2) as a right suspendable only in cases of rebellion or invasion. The writ's lineage from Magna Carta through the common law to modern constitutional practice illustrates the document's extraordinary generative power.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Sir_Edward_Coke.jpg/500px-Sir_Edward_Coke.jpg" alt="Sir Edward Coke, who recast Magna Carta as a fundamental guarantee of liberty" loading="lazy" />
+<figcaption>Sir Edward Coke, who recast Magna Carta as a fundamental guarantee of liberty<span class="credit">John Payne, <a href="https://commons.wikimedia.org/wiki/File:Sir_Edward_Coke.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Transatlantic Influence
 
 Magna Carta's influence on American constitutionalism was mediated primarily through Coke's Institutes, John Locke's Two Treatises of Government (1689), and William Blackstone's Commentaries (1765-1769). The Fifth Amendment's due process clause ("No person shall be deprived of life, liberty, or property, without due process of law") directly echoes Clause 39. The Fourteenth Amendment (1868) extended this guarantee against state action, creating the constitutional framework for modern substantive due process jurisprudence. In this sense, Magna Carta's influence extends far beyond its original feudal context, having provided the textual foundation for principles that its 13th-century authors could not have imagined.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_%28page_1%29.jpg/1280px-Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_%28page_1%29.jpg" alt="The United States Bill of Rights (1789)" loading="lazy" />
+<figcaption>The United States Bill of Rights (1789)<span class="credit">U.S. National Archives and Records Administration, <a href="https://commons.wikimedia.org/wiki/File:Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_(page_1).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## Historical Significance and Modern Legacy
 

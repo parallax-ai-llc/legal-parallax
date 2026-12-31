@@ -4,7 +4,8 @@ name: "過失致死・故殺：法域横断的比較"
 date: "2025-01-15"
 nationality: "グローバル"
 occupation: ["法的分析", "刑法", "比較法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ferry_Sewol_1.jpg"
+imageCredit: "jinjoo2713, <a href=\"https://commons.wikimedia.org/wiki/File:Ferry_Sewol_1.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Manslaughter"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ lastUpdated: "2026-03-11"
 
 **Commonwealth v. Welansky (Massachusetts, 1944)：** ボストンのココナッツ・グローブ・ナイトクラブのオーナー、バーネット・ウェランスキーは、その店舗で発生した火災で492名が死亡した後、非任意的故殺で有罪判決を受けた。ウェランスキーは非常口が不十分であり建築基準法に違反していることを知っていた。マサチューセッツ州最高裁判所は、無謀行為の基準を「作為または不作為のいずれかの態様による故意の行為であって、行為義務がある場合において、他者に重大な損害が生じる高度の蓋然性を伴うもの」と定義した。この判例は、無謀な不作為に基づく非任意的故殺の基礎的先例であり続けている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Cocoanut_Grove_Memorial.jpg/1280px-Cocoanut_Grove_Memorial.jpg" alt="Commonwealth v. Welansky事件の背景となった1942年ボストンのココナッツ・グローブ火災の記念碑" loading="lazy" />
+<figcaption>Commonwealth v. Welansky事件の背景となった1942年ボストンのココナッツ・グローブ火災の記念碑<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Cocoanut_Grove_Memorial.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
+
 **People v. Berry (California, 1976)：** カリフォルニア州最高裁判所は、殺人の有罪判決を任意的故殺に減軽し、被害者による長期の挑発（不貞の口頭での告白）が、従来の「冷却期間」が経過した場合であっても激情の抗弁を維持しうると判示した。裁判所は、「長期にわたる挑発的行為の経過が……殺害の時点で最終的頂点に達した」と認定し、激情の法理の時間的範囲を拡大した。この判例は、挑発抗弁の論争的な拡大のためにアメリカのロースクールで広く教授されている。
 
 **State v. Williams (Washington, 1971)：** 先住民の夫婦が、17ヶ月の子供が膿瘍のある歯から致命的な感染症に発展して死亡した後、非任意的故殺で有罪判決を受けた。児童福祉当局に子供を取り上げられることを恐れた両親は、医療の受診を怠った。裁判所は、より一般的な重過失または無謀の基準ではなく、単純過失の基準を適用し、非任意的故殺に適切な故意の閾値について永続的な議論を引き起こした。
@@ -70,6 +76,11 @@ lastUpdated: "2026-03-11"
 **第212条——故殺（Totschlag）**
 - 標準刑：5年以上15年以下の懲役
 - 特に重大な事案（besonders schwerer Fall）：終身刑
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="カールスルーエの連邦通常裁判所(BGH)" loading="lazy" />
+<figcaption>カールスルーエの連邦通常裁判所(BGH)<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 **第213条——故殺の軽減類型（Minder schwerer Fall des Totschlags）**
 - 刑罰：1年以上10年以下の懲役
@@ -98,6 +109,11 @@ lastUpdated: "2026-03-11"
 ### 第2条：生命に対する権利と国家の義務
 
 欧州人権裁判所はそれ自体として過失致死を定義または訴追するものではないが、欧州人権条約第2条に基づくその判例法は、過失によるものを含む違法な殺害の防止、捜査、および処罰に関して、署名国に拘束力ある義務を課している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 第2条は3つのカテゴリーの義務を課す：
 

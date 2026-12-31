@@ -4,7 +4,8 @@ name: "スパイ活動：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "国家安全保障", "情報法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1280px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg"
+imageCredit: "ajay_suresh, <a href=\"https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Espionage"
 lastUpdated: "2026-03-11"
@@ -104,6 +105,11 @@ lastUpdated: "2026-03-11"
 
 **ジュリアス・ローゼンバーグおよびエセル・ローゼンバーグ（1951-1953年）：** ローゼンバーグ夫妻は原子爆弾の機密をソビエト連邦に渡す共謀でスパイ活動罪の有罪判決を受けた。彼らはスパイ活動法第2条に基づき死刑を宣告され、1953年6月19日に処刑された――平時にスパイ罪で処刑された最初のアメリカ市民であった。この事件は依然として深く論争的であり、その後の証拠はジュリアスの関与を確認したが、エセルの関与の程度については疑問が提起された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Julius_and_Ethel_Rosenberg_NYWTS.jpg/1280px-Julius_and_Ethel_Rosenberg_NYWTS.jpg" alt="1951年に防諜法違反で有罪となったジュリアスとエセル・ローゼンバーグ夫妻。" loading="lazy" />
+<figcaption>1951年に防諜法違反で有罪となったジュリアスとエセル・ローゼンバーグ夫妻。<span class="credit">Roger Higgins, photographer from "New York World-Telegram and the Sun", <a href="https://commons.wikimedia.org/wiki/File:Julius_and_Ethel_Rosenberg_NYWTS.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **ジョナサン・ポラード（1985-2015年）：** 元米海軍情報分析官のポラードは、18 U.S.C. Section 794(c)に基づき外国政府（イスラエル）への国防情報提供の共謀1件で有罪を認めた。司法取引にもかかわらず、1987年に無期懲役を宣告された。30年の服役後、2015年11月に仮釈放され、2020年にイスラエルに移住した。
 
 **オルドリッチ・エイムズ（1994年）：** CIAの防諜担当官であったエイムズは、1985年から1994年までソビエト連邦およびロシアのためにスパイ活動を行い、100件以上の情報活動を危険にさらし、少なくとも10名のCIA情報源の処刑を直接引き起こした。彼はスパイ活動の共謀で有罪を認め、仮釈放なしの終身刑を宣告された。
@@ -112,7 +118,17 @@ lastUpdated: "2026-03-11"
 
 **チェルシー・マニング（2010-2017年）：** 米陸軍情報分析官のマニングは、約75万件の軍事・外交機密文書をウィキリークスに送信したスパイ活動法違反（Section 793(e)に基づく）の複数の罪で2013年に有罪判決を受けた。マニングは35年の刑を宣告されたが、2017年1月にオバマ大統領により減刑され、約7年の服役で釈放された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Chelsea_Manning.jpg/1280px-Chelsea_Manning.jpg" alt="2013年に防諜法違反で有罪となったチェルシー・マニング。" loading="lazy" />
+<figcaption>2013年に防諜法違反で有罪となったチェルシー・マニング。<span class="credit">Mattia Luigi Nappi, <a href="https://commons.wikimedia.org/wiki/File:Chelsea_Manning.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **エドワード・スノーデン（2013年-現在）：** 元NSA契約業者のスノーデンは、NSAの監視プログラムをジャーナリストに開示したとして、2013年に18 U.S.C. Sections 793(d)および798(a)(3)に基づき起訴された。スノーデンは起訴前に米国を離れ、2022年にロシア国籍を取得した。この事件はスパイ活動法における公益防御の欠如についての議論を再燃させた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Edward_Snowden-2.jpg" alt="2013年に防諜法違反で訴追されたエドワード・スノーデン。" loading="lazy" />
+<figcaption>2013年に防諜法違反で訴追されたエドワード・スノーデン。<span class="credit">Laura Poitras / Praxis Films, <a href="https://commons.wikimedia.org/wiki/File:Edward_Snowden-2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 内部告発者保護の欠如
 
@@ -158,6 +174,11 @@ lastUpdated: "2026-03-11"
 
 **ハインツ・フェルフェ（1961年）：** 10年以上にわたりソビエトKGBの工作員として活動したBNDの上級職員で、鉄のカーテンの向こう側で活動する100名以上のCIA工作員の身元を危険にさらした。彼はStGB第94条に基づく反逆罪（Landesverrat）で有罪判決を受け、14年の懲役を宣告された。フェルフェは6年の服役後、1969年に捕虜交換で釈放された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="連邦通常裁判所(BGH)が置かれるカールスルーエの大公世子宮殿。" loading="lazy" />
+<figcaption>連邦通常裁判所(BGH)が置かれるカールスルーエの大公世子宮殿。<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **ガブリエーレ・ガスト（1990年）：** BNDの上級分析官であったガストは、ドイツ再統一後に東ドイツ情報機関（Hauptverwaltung Aufklärung, HVA）の長期工作員であったことが暴露された。StGB第99条に基づき有罪判決を受け、6年9月の執行猶予付き判決を受けた――この比較的軽い処罰は、再統一後の旧東ドイツ工作員との和解という政治的背景に部分的に起因するとされている。
 
 **カルステン・L事件（2022年-現在）：** 2022年12月にBND本部からロシア連邦保安庁（FSB）に機密文書を渡した疑いで逮捕されたBND職員。検察はカルステン・Lが情報と引き換えに約45万ユーロを受け取ったと主張した。ドイツ検察はStGB第94条に基づき8年の刑を求刑した。この事件は、ウクライナ戦争を背景としたドイツに対するロシアのスパイ活動の再活発化を浮き彫りにした。
@@ -189,6 +210,11 @@ StGB第97条第5項は、ジャーナリストに対する限定的な防御を�
 ### 画期的なECtHR判例
 
 **Roman Zakharov v. Russia（2015年）[Application No. 47143/06]：**
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれるストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれるストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 大法廷は全員一致で、ロシアの監視法制――特に保安機関による携帯電話通信の直接傍受を可能にするSORMシステム――が第8条に違反すると判示した。裁判所は以下を認定した：通信監視が過度に広範な犯罪に対して許容されていること；当局が「ほぼ無制限の裁量」を行使していること；監視の開始、範囲、および終了の基準が不十分に定義されていること；監視メカニズムおよび救済が効果的でないこと。この判決は、秘密監視体制が監視プロセスの各段階で「エンド・ツー・エンド」の保障を提供しなければならないことを確立した。
 

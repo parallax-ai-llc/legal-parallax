@@ -4,7 +4,8 @@ name: "走私：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "海关法", "贸易法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Cigarette_smuggling_with_a_book.JPG/1280px-Cigarette_smuggling_with_a_book.JPG"
+imageCredit: "High Contrast, <a href=\"https://commons.wikimedia.org/wiki/File:Cigarette_smuggling_with_a_book.JPG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Smuggling"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的走私法以《关税法》（관세법）为基础，主要刑事条款见于第269条至第271条。该法区分货物走私（第269-270条）和逃避关税（第270条），毒品走私则归入处罚明显更重的《毒品类管理法》（마약류관리법）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/2025-10-22_06.09.10_Incheon_Airport_Regional_Customs.jpg/1280px-2025-10-22_06.09.10_Incheon_Airport_Regional_Customs.jpg" alt="仁川机场海关。走私行为依《关税法》处罚。" loading="lazy" />
+<figcaption>仁川机场海关。走私行为依《关税法》处罚。<span class="credit">Choikwangmo25, <a href="https://commons.wikimedia.org/wiki/File:2025-10-22_06.09.10_Incheon_Airport_Regional_Customs.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 **第269条——货物走私：** 第269条第1款禁止未按《关税法》第241条要求申报即进口货物。第269条第2款规定，未经合法通关程序进口货物者，处五年以下有期徒刑，或处关税金额或相关货物价值10倍以下的罚金。
 
@@ -67,6 +73,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 美国通过涵盖海关法、刑法、移民法和特定物质立法的相互关联的联邦法律网络处理走私问题。主要条款包括18 U.S.C. Section 545（货物走私）、18 U.S.C. Section 554（从美国走私货物）、19 U.S.C. Section 1595a（海关没收）和8 U.S.C. Section 1324（偷渡人口）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Processing_at_the_San_Ysidro_Port_of_Entry_%2846030740341%29.jpg/1280px-Processing_at_the_San_Ysidro_Port_of_Entry_%2846030740341%29.jpg" alt="美墨边境圣伊西德罗口岸的美国海关与边境保护局(CBP)人员。" loading="lazy" />
+<figcaption>美墨边境圣伊西德罗口岸的美国海关与边境保护局(CBP)人员。<span class="credit">CBP Photography, <a href="https://commons.wikimedia.org/wiki/File:Processing_at_the_San_Ysidro_Port_of_Entry_(46030740341).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **18 U.S.C. Section 545——向美国走私货物：** 该法律将以下行为入罪：明知且故意走私或秘密引入应已开具发票的货物，违法进口商品，以及在进口后收受、隐匿、购买、销售或以任何方式协助运输此类商品。定罪最高处20年监禁和/或罚金，并没收已追回的商品。
 
@@ -109,6 +120,11 @@ lastUpdated: "2026-03-11"
 
 德国的走私法根植于《税法通则》（Abgabenordnung, AO），将走私视为税收和海关犯罪的一种。关键条款为第370条（税收/关税逃避）、第372条（违禁品进出口）、第373条（职业性、暴力性或有组织走私）和第374条（海关销赃）。《居留法》（Aufenthaltsgesetz, AufenthG）的附加条款处理人口走私问题。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/81/Bundesarchiv_Bild_183-25607-0001%2C_Grenzkontrollpunkt_Marienborn%2C_Zollkontrolle.jpg" alt="马林博恩边境检查站的海关检查(德国联邦档案馆照片)。" loading="lazy" />
+<figcaption>马林博恩边境检查站的海关检查(德国联邦档案馆照片)。<span class="credit">Peter Heinz Junge, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-25607-0001,_Grenzkontrollpunkt_Marienborn,_Zollkontrolle.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **第370条AO——逃避关税（Steuerhinterziehung）：** 德国海关刑法的基础性犯罪，第370条将通过提供虚假信息、未申报应纳税货物或以其他方式剥夺国家合法海关收入的逃税行为入罪。基本刑罚为五年以下有期徒刑或罚金。在特别严重情节——如逃税金额超过50,000欧元或由利用职务之便的公务人员实施——刑罚升至六个月至十年有期徒刑。
 
 **第372条AO——违禁品进出口（Bannbruch）：** 该条款将违反法定禁止或限制进出口货物的行为入罪，无论是否逃避了关税。适用于受进出口禁令、许可要求或配额限制的货物。
@@ -146,6 +162,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 欧盟反走私法律架构在两个层面运作：统一成员国刑法的欧盟立法，以及限制执法措施的《欧洲人权公约》判例法。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Frontex_HQ_Warsaw_Spire_office_complex_Warsaw.jpg/1280px-Frontex_HQ_Warsaw_Spire_office_complex_Warsaw.jpg" alt="位于华沙的欧洲边境与海岸警卫局(Frontex)总部。" loading="lazy" />
+<figcaption>位于华沙的欧洲边境与海岸警卫局(Frontex)总部。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Frontex_HQ_Warsaw_Spire_office_complex_Warsaw.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Directive 2002/90/EC——界定协助非法入境、过境和居留：** 该指令要求所有欧盟成员国将故意协助违反移民法律的非法入境或过境成员国的行为，以及为获取经济利益而协助非法居留的行为入罪。重要的是，该指令允许但不要求成员国在协助入境或过境（而非居留）时豁免人道主义援助的刑事责任。
 

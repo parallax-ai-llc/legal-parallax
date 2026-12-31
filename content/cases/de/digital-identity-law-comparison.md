@@ -4,7 +4,8 @@ name: "Regulierung der digitalen Identität: Rechtsvergleichende Analyse"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Datenschutz und Identität"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Neuer_deutscher_Personalausweis_ab_1._November_2010%2C_Vorderseite_%28Muster%29.jpg"
+imageCredit: "Bundesministerium des Innern (Berlin), <a href=\"https://commons.wikimedia.org/wiki/File:Neuer_deutscher_Personalausweis_ab_1._November_2010,_Vorderseite_(Muster).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Digital_identity"
 lastUpdated: "2026-03-16"
@@ -58,6 +59,11 @@ Die Entwicklung der digitalen Identität in Südkorea hat mehrere Phasen durchla
 - **Verfassungsgerichtliche RRN-Entscheidung (2015, 2011헌마731):** Das Verfassungsgericht entschied, dass das Versäumnis der Regierung, angemessene Schutzmaßnahmen für das RRN-System zu etablieren, das verfassungsrechtliche Recht auf informationelle Selbstbestimmung (정보자기결정권) verletzte, und ordnete der Nationalversammlung an, Gesetze zur Beschränkung der RRN-Erhebung durch private Stellen zu erlassen. Diese wegweisende Entscheidung führte zu den PIPA-Änderungen von 2014 und gestaltete die koreanische Politik der digitalen Identität grundlegend um.
 - **Untersuchung der Gesichtserkennung der koreanischen nationalen Polizeibehörde (2024):** Die PIPC untersuchte den Einsatz eines Gesichtserkennungs-Identifikationssystems der koreanischen nationalen Polizeibehörde bei öffentlichen Veranstaltungen und stellte fest, dass die Verarbeitung biometrischer Daten durch das System keine ausreichende Rechtsgrundlage nach PIPA Artikel 23 hatte, und ordnete die Aussetzung der Echtzeit-Gesichtserkennung zur Massenüberwachung an.
 - **Datenpanne bei der Identitätsprüfung des Mobilfunkanbieters (2023):** Die PIPC verhängte gegen LG U+ eine Geldstrafe von 6,8 Milliarden KRW (etwa 5,1 Millionen USD), nachdem eine Datenpanne die Identitätsprüfungsdaten von 18 Millionen Abonnenten, einschließlich Namen, RRNs und Telefonnummern, offengelegt hatte, was damals die größte Datenschutzstrafe in der koreanischen Geschichte darstellte.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="Das Verfassungsgericht Koreas, das sich 2015 in seiner Entscheidung zum Einwohnernummernsystem auf das Recht auf informationelle Selbstbestimmung stützte" loading="lazy" />
+<figcaption>Das Verfassungsgericht Koreas, das sich 2015 in seiner Entscheidung zum Einwohnernummernsystem auf das Recht auf informationelle Selbstbestimmung stützte<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Vereinigte Staaten
 
@@ -125,6 +131,11 @@ Der deutsche Ansatz für digitale Identität ist durch mehrere unterscheidende M
 - **BSI-Smart-eID-Sicherheitsbewertung (2024):** Das BSI führte eine Sicherheitsbewertung der Smart-eID-Lösung durch (die eID-Anmeldeinformationen im Secure Element des Smartphones speichert, anstatt die physische Karte zu erfordern), zertifizierte sie auf der Vertrauensstufe "substanziell" nach eIDAS und identifizierte Bedingungen für das Erreichen der Stufe "hoch".
 - **Hamburger DPA-Video-Identifizierungsentscheidung (2023):** Der Hamburger Beauftragte für Datenschutz entschied, dass Videoidentifizierungsverfahren (VideoIdent), die von Banken und Telekommunikationsanbietern für die Fern-Identitätsprüfung verwendet werden, den Anforderungen der DSGVO an Transparenz und Datenminimierung entsprechen müssen, und untersagte die Aufbewahrung vollständiger Videoaufzeichnungen über die Verifizierungstransaktion hinaus.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Das Bundesverfassungsgericht, das im Volkszählungsurteil (1983) das Recht auf informationelle Selbstbestimmung begründete" loading="lazy" />
+<figcaption>Das Bundesverfassungsgericht, das im Volkszählungsurteil (1983) das Recht auf informationelle Selbstbestimmung begründete<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## EGMR / EU-Rahmen
 
 ### Konventionsartikel
@@ -151,12 +162,22 @@ Die Europäische Menschenrechtskonvention bietet wesentliche Schutzbestimmungen,
   - **Artikel 25 -- Datenschutz durch Technikgestaltung:** Verlangt, dass digitale Identitätssysteme Datenschutzgrundsätze (Minimierung, Zweckbindung, Speicherbegrenzung) bereits in der Entwurfsphase umsetzen.
   - **Artikel 35 -- Datenschutz-Folgenabschätzung:** Die Verarbeitung biometrischer Daten zu Identifikationszwecken löst die obligatorische DSFA-Anforderung aus.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Berlaymont_EU_Building-Brussels.jpg/1280px-Berlaymont_EU_Building-Brussels.jpg" alt="Die Europäische Kommission in Brüssel, die mit eIDAS 2.0 die europäische digitale Identitätsbrieftasche vorschlug" loading="lazy" />
+<figcaption>Die Europäische Kommission in Brüssel, die mit eIDAS 2.0 die europäische digitale Identitätsbrieftasche vorschlug<span class="credit">acediscovery, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_EU_Building-Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Wesentliche Rechtsprechung und Entscheidungen
 
 - **S. und Marper gegen Vereinigtes Königreich (EGMR, Große Kammer, 2008):** Die wegweisende Entscheidung, die feststellt, dass die pauschale Aufbewahrung biometrischer Daten gegen Artikel 8 EMRK verstößt, mit direkten Auswirkungen auf die Gestaltung nationaler Identitätsdatenbanken.
 - **EuGH, Verbundene Rechtssachen C-511/18, C-512/18 und C-520/18, La Quadrature du Net (2020):** Der EuGH entschied, dass die generelle und unterschiedslose Aufbewahrung identitätsbezogener Metadaten gegen die EU-Grundrechte verstößt, und etablierte Grundsätze, die auf die Protokollierung digitaler Identitätstransaktionen anwendbar sind.
 - **EuGH, Rechtssache C-205/21, Ministerstvo na vatreshnite raboti (2023):** Der EuGH entschied über die Bedingungen für die polizeiliche Nutzung biometrischer Identifikationsdatenbanken und verlangte, dass der Zugriff auf Fälle einer echten und gegenwärtigen oder vorhersehbaren ernsthaften Bedrohung beschränkt, verhältnismäßig sowie einer gerichtlichen oder unabhängigen Überprüfung unterworfen sein muss.
 - **EDSA-Stellungnahme zum EUDI-Wallet (2024):** Der Europäische Datenschutzausschuss verabschiedete eine Stellungnahme zu den Durchführungsrechtsakten für das EUDI-Wallet und betonte die Notwendigkeit einer starken Unverknüpfbarkeit (Verhinderung der Korrelation von Wallet-Transaktionen), der Nutzereinwilligung für jede Offenlegung und des Verbots zentraler Transaktionsprotokollierung durch Wallet-Anbieter.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

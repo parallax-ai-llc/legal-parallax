@@ -4,7 +4,8 @@ name: "Food Assistance Programs: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Social Welfare", "Food Security", "Public Benefits Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Deputy_Secretary_Kathleen_Merrigan_helps_launch_Wireless_EBT_at_Baltimore_Farmers%27_Market_and_Bazaar_%2820120708-OSEC-LSC-0040%29.jpg/1280px-Deputy_Secretary_Kathleen_Merrigan_helps_launch_Wireless_EBT_at_Baltimore_Farmers%27_Market_and_Bazaar_%2820120708-OSEC-LSC-0040%29.jpg"
+imageCredit: "USDAgov, <a href=\"https://commons.wikimedia.org/wiki/File:Deputy_Secretary_Kathleen_Merrigan_helps_launch_Wireless_EBT_at_Baltimore_Farmers%27_Market_and_Bazaar_(20120708-OSEC-LSC-0040).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Food_bank"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Food assistance programs -- government-administered systems providing nutritiona
 ### Legal Framework
 
 South Korea's food assistance system operates within a comprehensive social safety net anchored by the constitutional guarantee of a dignified minimum standard of living. Article 34 of the Constitution of the Republic of Korea (대한민국 헌법 제34조) provides that all citizens have the right to a life worthy of human dignity and that the state shall endeavor to promote social welfare. This constitutional mandate is implemented through several interconnected statutes.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/A_South_Korean_school_lunch.jpg/1280px-A_South_Korean_school_lunch.jpg" alt="A school lunch in South Korea, provided under the School Meals Act" loading="lazy" />
+<figcaption>A school lunch in South Korea, provided under the School Meals Act<span class="credit">570cjk, <a href="https://commons.wikimedia.org/wiki/File:A_South_Korean_school_lunch.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **National Basic Livelihood Security Act (국민기초생활보장법):** Enacted on September 7, 1999, and effective October 1, 2000, this statute replaced the Livelihood Protection Act of 1961 (생활보호법). The Act establishes a legally enforceable right to minimum subsistence support, including food, for individuals and households whose income falls below defined thresholds. Livelihood benefits (생계급여) are provided to households with recognized income below 30 percent of the median income level, as determined annually by the Central Livelihood Security Committee (중앙생활보장위원회). In 2024, the livelihood benefit threshold for a single-person household was set at approximately KRW 713,102 per month.
 
@@ -107,6 +113,11 @@ Germany's food assistance framework derives from the constitutional guarantee of
 
 **BVerfG, Judgment of November 5, 2019 (1 BvL 7/16) -- Sanctions Decision:** The Court ruled that benefit sanctions exceeding 30 percent of the standard needs rate were unconstitutional, as they threatened the minimum subsistence level. This decision directly affected food security by limiting the extent to which food-related benefits could be reduced as punishment for non-compliance with employment requirements.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Tafel (Food Bank) Network
 
 The Deutsche Tafel e.V. network, founded in 1993 and inspired by the American food bank model, comprises over 970 Tafeln (food distribution centers) operated by approximately 60,000 volunteers. The Tafeln collect surplus food from retailers, producers, and restaurants and distribute it to approximately 2 million people at nominal cost (typically EUR 1-2 per visit). The Tafeln operate under general charitable law (Gemeinnützigkeitsrecht) and are recognized as tax-exempt organizations under Section 52 of the Abgabenordnung (AO). There is no specific federal statute governing food bank operations.
@@ -132,6 +143,11 @@ Regulation (EU) 2016/791 established the EU School Fruit, Vegetables, and Milk S
 ### European Court of Human Rights
 
 The ECHR does not contain an explicit right to food. However, the Court has addressed food security indirectly through several Convention provisions:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 3 (Prohibition of Inhuman or Degrading Treatment):** In M.S.S. v. Belgium and Greece (Application No. 30696/09, Grand Chamber Judgment of January 21, 2011), the Court found that Greece violated Article 3 by failing to provide an asylum seeker with adequate living conditions, including access to food. The applicant had lived for months in extreme poverty without any means of providing for essential needs including food. The Court held that the Greek authorities' failure to provide for the applicant's basic needs constituted degrading treatment.
 

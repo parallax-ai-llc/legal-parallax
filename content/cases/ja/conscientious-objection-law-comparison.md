@@ -4,7 +4,8 @@ name: "良心的兵役拒否：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["軍事法", "人権法", "憲法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Wehrdienst_Zivildienst.jpg"
+imageCredit: "Stefan Reitzner ( de:User:Xy01 ), <a href=\"https://commons.wikimedia.org/wiki/File:Wehrdienst_Zivildienst.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Conscientious_objector"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ lastUpdated: "2026-03-11"
 ### 憲法裁判所決定（2018年）
 
 2018年6月28日、憲法裁判所は決定2011헌바379 등において、代替役規定の欠如が違憲であると判示した。裁判所は、国家は国防に関する正当な利益を有するが、兵役に代わるいかなる選択肢も完全に否定することは、憲法第19条により保障される良心の自由（양심의 자유）を不均衡に侵害すると認定した。裁判所は国会に対し、2019年12月31日までに代替役に関する法律を制定するよう命じた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="ソウルの韓国憲法裁判所庁舎" loading="lazy" />
+<figcaption>韓国憲法裁判所は2018年6月28日、良心的兵役拒否者のための代替服務制度を設けていないことは違憲であると決定した。<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 決定の主要な要素：
 - 裁判所は、誠実な宗教的または個人的確信に基づく良心的兵役拒否が良心の自由の保護された行使を構成することを明示的に認めた
@@ -76,6 +82,11 @@ lastUpdated: "2026-03-11"
 ### 最高裁判所による拡大
 
 **United States v. Seeger, 380 U.S. 163 (1965)：** 最高裁判所は全員一致で「宗教的訓練および信仰」の法定定義を拡大し、基準は「与えられた信仰が誠実かつ有意義であり、明らかに免除の資格を有する者の正統的な神への信仰が占めるのと同等の位置をその保持者の生活において占めているか否か」であると判示した。裁判所は「神の存在に対する懐疑または不信」を表明したが戦争に対する深い良心的疑念を有していたダニエル・シーガーに良心的兵役拒否者の地位を認めた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="夕暮れの合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>合衆国最高裁はUnited States v. Seeger判決（1965年）とWelsh v. United States判決（1970年）で、良心的兵役拒否者の地位を伝統的な宗教的信念以外にも拡大した。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Welsh v. United States, 398 U.S. 333 (1970)：** 裁判所は良心的兵役拒否者の適格性をさらに拡大し、登録者の生活において宗教として機能する深く保持された道徳的、倫理的、または宗教的信念は、たとえ登録者が自身の信念を「宗教的」と特徴づけなくとも、免除の資格を有すると判示した。多数意見は事実上、戦争への反対が至高の存在への信仰に由来するという要件を排除した。
 
@@ -128,6 +139,11 @@ lastUpdated: "2026-03-11"
 ### 欧州人権裁判所
 
 **Bayatyan v. Armenia (Application No. 23459/03, 大法廷判決、2011年7月7日)：** 先行判例の歴史的転換において、大法廷は16対1の票決で、真の民間代替役がない状況でエホバの証人が兵役拒否により有罪判決を受け投獄されたことが、条約第9条（思想、良心、および宗教の自由）に違反すると判示した。裁判所は、Autio v. Finland（1991年）等の決定に例示される従来のアプローチ――第9条が良心的兵役拒否の権利を保障するものではないとしていた――を覆した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>欧州人権裁判所はBayatyan v. Armenia判決（2011年）以降、兵役に対する良心的拒否を条約9条の保護対象としている。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 主要な認定事項：
 - 兵役に対する反対が、服務義務と個人の良心または深く真摯に保持された信念との間の深刻かつ克服不能な対立により動機づけられている場合、第9条の保障を受けるに足る十分な説得力、深刻性、一貫性、および重要性を有する確信を構成する

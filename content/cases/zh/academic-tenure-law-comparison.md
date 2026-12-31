@@ -4,7 +4,8 @@ name: "学术终身职制度：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "高等教育法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Old_building_of_Heidelberg_University.JPG/1280px-Old_building_of_Heidelberg_University.JPG"
+imageCredit: "Avi1111 dr. avishai teicher, <a href=\"https://commons.wikimedia.org/wiki/File:Old_building_of_Heidelberg_University.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Academic_tenure"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-16"
 韩国的学术终身职制度反映了该国等级分明的教育传统和国家在高等教育治理中的核心角色：
 
 **《高等教育法》（고등교육법）：** 第14-17条确立了大学教职人员类别：教授（교수）、副教授（부교수）、助理教授（조교수）和讲师（강사）。该法将详细的任命和终身职规定委托给总统令和机构章程。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Seoul_National_University_Main_Gate_at_Night.jpg" alt="首尔大学正门。" loading="lazy" />
+<figcaption>首尔大学正门。<span class="credit">Lawlite, <a href="https://commons.wikimedia.org/wiki/File:Seoul_National_University_Main_Gate_at_Night.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **《教育公务员法》（교육공무원법）：** 对于国立和公立大学教授，该法确立了公务员身份，终身职保障至退休年龄（目前65岁）。第47条规定教授的退休年龄为65岁，创造了从任命到强制退休的事实上的终身职期间。
 
@@ -72,6 +78,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 美国的学术终身职主要是合同性和制度性安排，而非法定权利，以AAUP的规范性框架为基础，通过机构政策和集体谈判协议实施。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Harvard_Yard_im_Sommer.jpg/1280px-Harvard_Yard_im_Sommer.jpg" alt="马萨诸塞州剑桥哈佛大学的哈佛园。" loading="lazy" />
+<figcaption>马萨诸塞州剑桥哈佛大学的哈佛园。<span class="credit">Marco Almbauer, <a href="https://commons.wikimedia.org/wiki/File:Harvard_Yard_im_Sommer.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### AAUP 1940年原则声明
 
@@ -121,6 +132,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 德国的学术任命制度为终身制教授提供了所有考察的司法管辖区中最强的雇佣保护，植根于职业公务员制度的宪法保障。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院图书馆与审判庭。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院图书馆与审判庭。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 教授资格论文传统
 
@@ -174,6 +190,11 @@ lastUpdated: "2026-03-16"
 ### 《欧盟基本权利宪章》
 
 **第13条：** "艺术和科学研究不受限制。学术自由应受到尊重。"虽然该条款不直接强制要求终身职制度，但它确立了宪法级别的期望，即成员国维持足以保护学术自由的制度框架，这在实践中需要对学者提供有意义的雇佣保护。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="位于卢森堡的欧盟法院。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 指令1999/70/EC与学术雇佣
 

@@ -4,7 +4,8 @@ name: "후견: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["가족법", "고령자법", "장애인 권리"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg/1280px-Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg"
+imageCredit: "Jakub Hałun, <a href=\"https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations,_New_York_City,_20231001_1103_1006.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legal_guardian"
 lastUpdated: "2026-03-11"
@@ -97,6 +98,11 @@ UGCOPAA는 다음을 강조한다:
 
 브리트니 스피어스의 재산관리후견(2008-2021)은 후견 개혁에 전례 없는 공공의 관심을 불러일으켰다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Britney_Spears_2013.jpg/500px-Britney_Spears_2013.jpg" alt="2013년의 브리트니 스피어스. 13년에 걸친 그의 후견(conservatorship)은 후견 제도 개혁에 전국적 관심을 불러일으켰다." loading="lazy" />
+<figcaption>2013년의 브리트니 스피어스. 13년에 걸친 그의 후견(conservatorship)은 후견 제도 개혁에 전국적 관심을 불러일으켰다.<span class="credit">Glenn Francis, <a href="https://commons.wikimedia.org/wiki/File:Britney_Spears_2013.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - **설정:** 2008년 2월 로스앤젤레스 법원이 스피어스의 신상 및 재산에 대한 재산관리후견을 설정하였다.
 - **#FreeBritney 운동:** 2019년경부터 시작된 공공 옹호가 재산관리후견의 필요성과 관리인의 결정에 의문을 제기하였다.
 - **종결:** 2021년 11월 12일 Brenda Penny 판사가 재산관리후견을 종결하였다.
@@ -121,6 +127,11 @@ UGCOPAA는 다음을 강조한다:
 ### 2023년 개혁 (후견법 개혁법, Gesetz zur Reform des Betreuungsrechts)
 
 2023년 1월 1일부터 시행된 전면적 개혁은 민법(BGB) 제1814조-제1881조를 재구성하고 근본적 변화를 도입하였다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bundestag_Plenarsaal_24.06.2023_1.jpg/1280px-Bundestag_Plenarsaal_24.06.2023_1.jpg" alt="2023년 시행된 성년후견(Betreuung)법 개혁을 의결한 독일 연방의회의 본회의장." loading="lazy" />
+<figcaption>2023년 시행된 성년후견(Betreuung)법 개혁을 의결한 독일 연방의회의 본회의장.<span class="credit">Chaddy, <a href="https://commons.wikimedia.org/wiki/File:Bundestag_Plenarsaal_24.06.2023_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **지원 우선 대리 원칙 (Unterstuetzung vor Vertretung):**
 
@@ -168,6 +179,11 @@ CRPD 위원회의 일반논평 제1호(2014)는 제12조를 대리의사결정 �
 
 **Shtukaturov v. Russia (Application No. 44009/05, March 27, 2008):** 재판소는 출석 기회, 통지 없이, 정기적 심사 없이 법적 무능력자로 선고된 경우 제6조 및 제8조 위반을 인정하였다. 이 판결은 법적 능력의 박탈이 강력한 절차적 보장을 요구하는 사생활에 대한 중대한 간섭을 구성한다고 확립하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="프랑스 스트라스부르의 유럽인권재판소." loading="lazy" />
+<figcaption>프랑스 스트라스부르의 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Stanev v. Bulgaria (Application No. 36760/06, Grand Chamber, January 17, 2012):** 재판소는 한정후견 하의 사람이 동의 없이 사회복지시설에 배치되고 배치에 이의를 제기할 법원 접근권이 부여되지 않은 경우 제3조, 제5조 및 제6조 위반을 인정하였다.
 
 **A.N. v. Lithuania (Application No. 17280/08, March 31, 2016):** 재판소는 신청인의 완전한 법적 무능력 선고가 능력에 대한 개별화된 평가 없이 정신과적 진단에만 기초한 경우 제6조 위반을 인정하였다.
@@ -175,6 +191,11 @@ CRPD 위원회의 일반논평 제1호(2014)는 제12조를 대리의사결정 �
 ### 유럽평의회 권고 CM/Rec(2009)11
 
 이 권고는 지속적 위임장 및 사전의사지시에 관한 원칙을 수립하며, 다음을 포함한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="유럽평의회 본부인 스트라스부르의 유럽궁(Palais de l'Europe)." loading="lazy" />
+<figcaption>유럽평의회 본부인 스트라스부르의 유럽궁(Palais de l'Europe).<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 - 자기결정과 자율성의 최우선적 중요성
 - 보호 조치가 비례적이고 맞춤화되어야 한다는 원칙

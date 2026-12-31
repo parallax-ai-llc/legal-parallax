@@ -4,7 +4,8 @@ name: "Critical Infrastructure Protection: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Cybersecurity Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Colonial_Pipeline_Marker.jpg/1280px-Colonial_Pipeline_Marker.jpg"
+imageCredit: "Elliott R. Plack, <a href=\"https://commons.wikimedia.org/wiki/File:Colonial_Pipeline_Marker.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Critical_infrastructure_protection"
 lastUpdated: "2026-03-16"
@@ -130,6 +131,11 @@ The National Institute of Standards and Technology (NIST) Cybersecurity Framewor
 
 Germany has one of Europe's most developed critical infrastructure protection regimes, anchored in the BSI Act as progressively strengthened:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Bonn%2C_Bundesamt_f%C3%BCr_Sicherheit_in_der_Informationstechnik.jpg/1280px-Bonn%2C_Bundesamt_f%C3%BCr_Sicherheit_in_der_Informationstechnik.jpg" alt="Federal Office for Information Security (BSI) building on Godesberger Allee in Bonn" loading="lazy" />
+<figcaption>The Federal Office for Information Security (BSI) in Bonn supervises KRITIS operators under the BSI Act and the IT Security Act 2.0.<span class="credit">Wolkenkratzer, <a href="https://commons.wikimedia.org/wiki/File:Bonn,_Bundesamt_f%C3%BCr_Sicherheit_in_der_Informationstechnik.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BSI Act (BSI-Gesetz, BSIG):** Establishes the Federal Office for Information Security (Bundesamt für Sicherheit in der Informationstechnik -- BSI) as the central cybersecurity authority. The BSI Act, as amended by the IT Security Act 2.0 (2021), defines critical infrastructure operators' obligations and the BSI's supervisory powers.
 
 **IT Security Act 1.0 (IT-Sicherheitsgesetz, 2015):** Germany's first comprehensive cybersecurity statute, requiring operators of critical infrastructure (KRITIS-Betreiber) to implement appropriate organizational and technical measures to secure their IT systems and to report significant IT security incidents to the BSI.
@@ -195,6 +201,11 @@ Germany is transposing the NIS2 Directive through the NIS2 Implementation and Cy
 
 The NIS2 Directive, adopted on December 14, 2022, and requiring transposition by October 17, 2024, represents the most ambitious cybersecurity legislation in EU history. Key provisions include:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Berlaymont building, headquarters of the European Commission in Brussels" loading="lazy" />
+<figcaption>The NIS2 Directive, adopted on December 14, 2022, required member states to transpose it by October 17, 2024.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Expanded Scope:** NIS2 dramatically broadens the range of regulated entities compared to the original NIS Directive:
 
 - **Essential Entities (Annex I -- 11 sectors):** Energy (electricity, oil, gas, hydrogen, district heating); Transport (air, rail, water, road); Banking; Financial market infrastructures; Health; Drinking water; Waste water; Digital infrastructure; ICT service management (B2B); Public administration; Space.
@@ -241,6 +252,11 @@ The European Union Agency for Cybersecurity (ENISA) plays a central coordinating
 ### ECHR Dimensions
 
 While the ECHR does not directly regulate cybersecurity, the European Court of Human Rights has recognized relevant obligations:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>In Bărbulescu v. Romania (2017) the Grand Chamber addressed states' positive obligations under Article 8 to protect digital communications.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Article 8 (Right to Private Life):** States have positive obligations to protect individuals' personal data and digital communications from interference, including by ensuring adequate cybersecurity for systems processing personal data. In Bărbulescu v. Romania, App. No. 61496/08 (2017), the Grand Chamber emphasized the importance of safeguarding the confidentiality of electronic communications.
 

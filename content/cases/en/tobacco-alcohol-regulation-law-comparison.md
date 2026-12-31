@@ -4,7 +4,8 @@ name: "Tobacco and Alcohol Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Consumer Protection", "Public Health Law", "Tax Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Cigarettes_plain_packaging_in_Australia,_2024_mi.jpg/1280px-Cigarettes_plain_packaging_in_Australia,_2024_mi.jpg"
+imageCredit: "Chris Olszewski, <a href=\"https://commons.wikimedia.org/wiki/File:Cigarettes_plain_packaging_in_Australia,_2024_mi.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tobacco_control"
 lastUpdated: "2026-03-11"
@@ -113,6 +114,11 @@ Federal excise tax: $1.01 per pack (unchanged since 2009). State taxes range fro
 
 **Twenty-First Amendment (1933):** Repealed Prohibition and granted states primary authority over alcohol regulation. This constitutional delegation creates the most decentralized alcohol regulatory system among the four jurisdictions.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/New_York_City_Deputy_Police_Commissioner_John_A._Leach,_right,_watching_agents_pour_liquor_into_sewer_following_a_raid_during_the_height_of_prohibition_LCCN99405169.jpg/1280px-New_York_City_Deputy_Police_Commissioner_John_A._Leach,_right,_watching_agents_pour_liquor_into_sewer_following_a_raid_during_the_height_of_prohibition_LCCN99405169.jpg" alt="Prohibition agents pouring liquor into a sewer" loading="lazy" />
+<figcaption>Enforcement agents dispose of liquor during Prohibition, which the Twenty-First Amendment repealed in 1933.<span class="credit">Miscellaneous Items in High Demand, PPOC, Library of Congress, <a href="https://commons.wikimedia.org/wiki/File:New_York_City_Deputy_Police_Commissioner_John_A._Leach,_right,_watching_agents_pour_liquor_into_sewer_following_a_raid_during_the_height_of_prohibition_LCCN99405169.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **National Minimum Drinking Age Act (1984):** Conditions federal highway funding on states maintaining a minimum purchase age of 21. All states comply, making 21 the de facto national drinking age -- the highest among the four jurisdictions.
 
 **Three-Tier System:** Most states require a three-tier distribution system separating producers, wholesalers/distributors, and retailers. This post-Prohibition framework prevents vertical integration and is intended to reduce market power concentration but has been criticized as reducing competition and increasing consumer prices.
@@ -148,6 +154,11 @@ Federal excise tax: $1.01 per pack (unchanged since 2009). State taxes range fro
 - Accompanied by a parent: children aged 14-15 may consume beer and wine
 
 **German Beer Purity Law (Reinheitsgebot):** While primarily a product quality standard dating to 1516, the Reinheitsgebot (codified in the Provisional German Beer Act) reflects Germany's deep cultural relationship with beer and influences the regulatory approach, which tends to regulate product quality rather than restrict access.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Reinheitsgebot_M%C3%BCnchen_Viktualienmarkt_wiki.JPG/1280px-Reinheitsgebot_M%C3%BCnchen_Viktualienmarkt_wiki.JPG" alt="Plaque on the Reinheitsgebot at the Viktualienmarkt, Munich" loading="lazy" />
+<figcaption>Plaque at Munich's Viktualienmarkt recalling Duke Albrecht IV's beer purity decree, a forerunner of the 1516 Bavarian Reinheitsgebot.<span class="credit">Evergreen68, <a href="https://commons.wikimedia.org/wiki/File:Reinheitsgebot_M%C3%BCnchen_Viktualienmarkt_wiki.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Alcohol Advertising:** Germany has minimal statutory restrictions on alcohol advertising. The UWG (Unfair Competition Act) and JuSchG prohibit advertising alcohol to minors, but general advertising to adults is largely unrestricted. The German Advertising Council (Deutscher Werberat) operates a self-regulatory code for alcohol advertising.
 
@@ -193,6 +204,11 @@ The FCTC, adopted on May 21, 2003, and entered into force on February 27, 2005, 
 | Art. 11 | Packaging and labeling (warnings covering ≥50% of principal display areas) |
 | Art. 13 | Comprehensive ban on tobacco advertising, promotion, and sponsorship |
 | Art. 14 | Demand reduction through cessation programs |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/World_Health_Organisation_headquarters,_Geneva,_north_and_west_sides_2007.jpg/1280px-World_Health_Organisation_headquarters,_Geneva,_north_and_west_sides_2007.jpg" alt="World Health Organization headquarters, Geneva" loading="lazy" />
+<figcaption>WHO headquarters in Geneva; the Framework Convention on Tobacco Control was the first treaty negotiated under the WHO.<span class="credit">Yann Forget, <a href="https://commons.wikimedia.org/wiki/File:World_Health_Organisation_headquarters,_Geneva,_north_and_west_sides_2007.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### EU Alcohol Policy
 

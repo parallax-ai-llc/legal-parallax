@@ -4,7 +4,8 @@ name: "組合・合名会社法：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "企業組織法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg"
+imageCredit: "Sitacuisses, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Partnership"
 lastUpdated: "2026-03-16"
@@ -207,6 +208,11 @@ RUPAに統合されたLLP規定は、一般組合および有限責任組合がL
 
 **設立の自由（TFEU第49条-第55条）：** EU条約は設立の権利を保障しており、ある加盟国の法律の下で設立された組合が EU全域で活動することを可能にしている。しかし、組合法はEUレベルで調和化されておらず、ある加盟国で設立された組合が他の加盟国で自動的に承認されるわけではない。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="ルクセンブルクの欧州連合司法裁判所。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **Centros、Uberseering、Inspire Art：** 設立の自由に関するCJEUの三部作判決は、組合にとって重要な含意を有する。
 
 - **Centros Ltd v. Erhvervs- og Selskabsstyrelsen (C-212/97, 1999)：** ある加盟国で有効に設立された会社（又は組合）は他の加盟国により承認されなければならない
@@ -218,6 +224,11 @@ RUPAに統合されたLLP規定は、一般組合および有限責任組合がL
 ### ECHR判例法
 
 **結社の自由（ECHR第11条）：** 事業組合を含む結社を形成する権利はECHR第11条により保護されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Sidiropoulos and Others v. Greece (Application No. 26695/95, ECtHR Judgment of July 10, 1998)：** 裁判所は、結社を形成する権利には組合その他の事業組織を形成する権利が含まれ、この権利に対する制限は法律により規定され、民主的社会において必要なものでなければならないと判示した。
 

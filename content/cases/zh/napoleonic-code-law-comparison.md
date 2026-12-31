@@ -4,7 +4,8 @@ name: "《拿破仑法典》：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "大陆法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e7/Code_Civil_1804.png"
+imageCredit: "Imprimerie nationale, <a href=\"https://commons.wikimedia.org/wiki/File:Code_Civil_1804.png\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Napoleonic_Code"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-16"
 
 《拿破仑法典》代表着与古代近东将法律视为王室恩赐模式的根本断裂。汉谟拉比将其法典呈现为神选统治者对臣民的恩赐，而《拿破仑法典》体现了法律权威源自民族（人民）而非君主的革命原则。1789年《人权和公民权利宣言》第一条——"人人生而自由，在权利上平等"——为一部废除封建特权、确立法律平等、使家庭法世俗化的法典提供了哲学基础。从汉谟拉比的"我，汉谟拉比，崇高的王子，敬畏上帝，将正义带到这片土地上"到法典对公民权利和义务的客观、系统化表述，标志着法律目的和权威概念本身的转变。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="卢浮宫的汉谟拉比法典石碑" loading="lazy" />
+<figcaption>现藏于巴黎卢浮宫的汉谟拉比法典石碑（约公元前1754年）。<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 财产：从王室授予到个人权利
 
 汉谟拉比法典承认私有财产，但使其从属于王权；土地可由国王授予，也可因未履行兵役义务而被收回（法条26-41）。相比之下，《拿破仑法典》将私有财产提升至近乎神圣的地位。第544条将所有权定义为"以最绝对的方式享有和处分物的权利，但不得违反法律或法规禁止的方式使用"。这种绝对主义的财产观——有时被称为"最绝对的"条款——源自通过《民法大全》接受的罗马法所有权概念和洛克的自然法理论，但比两者都更为彻底地拥抱了个人财产权利。1789年8月4日至11日革命立法废除了封建土地保有制度，法典对此加以确认和系统化，摧毁了中世纪欧洲乃至美索不达米亚土地保有制度中复杂的重叠权利网络（领主税、禁酿权、徭役、什一税）。
@@ -48,6 +54,11 @@ lastUpdated: "2026-03-16"
 
 渗透于法典中的具体罗马法概念包括：动产与不动产的区分（res mobiles/immobiles，第516-525条）；用益权（usus fructus，第578-624条）；地役权（servitutes，第637-710条）；买卖合同（emptio venditio，第1582-1701条）；租赁合同（locatio conductio，第1708-1831条）；委托（mandatum，第1984-2010条）；以及一般债法（第1101-1386条），后者大量借鉴了罗贝尔-约瑟夫·波蒂埃的《债法论》（Traite des Obligations，1761年），该书本身即为法国习惯法传统中罗马债法的系统化阐述。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Meister_von_San_Vitale_in_Ravenna_003.jpg/1280px-Meister_von_San_Vitale_in_Ravenna_003.jpg" alt="拉文纳圣维塔莱教堂的查士丁尼一世镶嵌画" loading="lazy" />
+<figcaption>主持编纂《民法大全》（Corpus Juris Civilis）的查士丁尼一世，拉文纳圣维塔莱教堂镶嵌画（约547年）。<span class="credit">Meister von San Vitale in Ravenna, <a href="https://commons.wikimedia.org/wiki/File:Meister_von_San_Vitale_in_Ravenna_003.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 超越罗马法：法典的创新
 
 尽管以罗马法为基础，《拿破仑法典》在多个根本方面偏离了罗马法。法典废除了要式物和略式物的区分（需要不同转让手续的财产类别），消除了罗马法中复杂的转让形式（要式买卖mancipatio、法庭让与in iure cessio、交付traditio），建立了基于单纯合意的简化转让制度（第1138条："交付物的义务因当事人双方的单纯合意而完成"）。这种"合意转让"原则为罗马法所不知（罗马法要求交付才能转移所有权），代表了一种反映启蒙理性主义的重大简化。
@@ -59,6 +70,11 @@ lastUpdated: "2026-03-16"
 德国《民法典》（Burgerliches Gesetzbuch, BGB）于1900年1月1日生效，是罗马法传统中另一部伟大的法典编纂，常与《拿破仑法典》相比较。《拿破仑法典》以清晰易懂的文笔为公民而写（波塔利斯说"法律是为人而制定的，不是人为法律而存在"），而BGB则以技术性、系统性的语言为法学家而写。BGB的五编结构（总则、债法、物权法、家庭法、继承法）及其抽象的"总则"（Allgemeiner Teil）——包含适用于所有后续各编的定义和规则——反映了19世纪德国教授的学说汇纂法学（Pandektenwissenschaft），尤其是弗里德里希·卡尔·冯·萨维尼、伯恩哈德·温德沙伊德和格奥尔格·弗里德里希·普赫塔的学说。
 
 《拿破仑法典》和BGB成为全世界民法典编纂的两种主要范本。在两者之间做出选择的国家通常遵循政治和文化亲缘关系：拉丁美洲、中东（埃及、黎巴嫩、叙利亚）和非洲大部分地区遵循法国模式；东亚（1898年日本《民法典》、1929-1930年中华民国《民法典》、1958年韩国《民法典》）遵循德国模式，通常以日本为中介。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/BGB_von_1896.jpg/1280px-BGB_von_1896.jpg" alt="德国民法典（BGB）扉页" loading="lazy" />
+<figcaption>1896年通过、1900年施行的《德国民法典》（Bürgerliches Gesetzbuch）早期版本。<span class="credit">Elleff Groom, <a href="https://commons.wikimedia.org/wiki/File:BGB_von_1896.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 东亚法
 
@@ -83,6 +99,11 @@ lastUpdated: "2026-03-16"
 奥斯曼《梅杰勒》（Mecelle-i Ahkam-i Adliye，1869-1876年），由艾哈迈德·杰夫代特帕夏编纂，代表了伊斯兰世界与欧洲法典编纂模式的首次接触。在直接采纳《拿破仑法典》的提案（由阿里帕夏和现代化派系倡导）的辩论中，《梅杰勒》选择以现代法典形式编纂哈乃斐教法规则——1,851条条文组织为16编，涵盖民法（买卖、租赁、担保、转让、质押、信托、赠与、不当占有、合伙、代理、和解、债权让与、诉讼、证据、宣誓和法院管理）。《梅杰勒》因此代表了对全面西化的一种有意识的替代：欧洲形式，伊斯兰实质。
 
 《梅杰勒》的方法在多个方面与《拿破仑法典》不同。它仅涵盖民事债务和程序，将家庭法和继承法排除在外（这些仍受传统伊斯兰法规范）。它根据伊斯兰原则禁止利息（riba），而《拿破仑法典》则规范附息贷款（第1905-1914条）。其实体规则源自法学家意见（主要是马尔吉纳尼的《引导》和伊本·阿比丁的《惑者之回应》），而非罗马法渊源。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Ahmed_Cevdet_Pasha.jpg" alt="艾哈迈德·杰夫代特帕夏肖像" loading="lazy" />
+<figcaption>主持起草奥斯曼帝国民法典《马雅拉》（Mecelle，1869—1876年）的艾哈迈德·杰夫代特帕夏。<span class="credit">Osman Nuri, <a href="https://commons.wikimedia.org/wiki/File:Ahmed_Cevdet_Pasha.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 埃及对《拿破仑法典》的继受
 
@@ -112,6 +133,11 @@ lastUpdated: "2026-03-16"
 
 《拿破仑法典》代表了英格兰著名地未走的道路。尽管有定期的法典编纂提议——从弗朗西斯·培根17世纪初的建议到杰里米·边沁的系统性倡导（《完整法典总论》，1802年）再到《印度刑法典》（1860年）和各殖民地法典编纂——英格兰及后来的美国一直抵制全面的民法法典编纂。原因是多方面的：普通法的制度基础设施（律师界、司法界、律师学院）、其文化声望，以及萨维尼在其著名论战《论当代立法和法学的使命》（Vom Beruf unserer Zeit fur Gesetzgebung und Rechtswissenschaft，1814年）中阐述的哲学信念，即法典编纂可能在特定时刻冻结法律并阻止其有机发展。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c8/Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg" alt="杰里米·边沁肖像" loading="lazy" />
+<figcaption>创造&quot;法典化&quot;（codification）一词并力主英格兰编纂法典但未能如愿的杰里米·边沁。<span class="credit">Henry William Pickersgill, <a href="https://commons.wikimedia.org/wiki/File:Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 合同法：约因与原因
 
 《拿破仑法典》与普通法之间一个有启发性的比较涉及合同义务的理论基础。《拿破仑法典》遵循罗马法和教会法传统，要求有效合同须有"原因"（cause）（第1131条："无原因的义务，或基于虚假原因或非法原因的义务，不能产生任何效力"）。普通法则要求"约因"（consideration）——交换价值的对价交易。两种理论服务于区分可执行的承诺与无偿承诺的相同功能，但运作方式不同：原因着眼于义务的目的，约因着眼于交换要素。2016年法国合同法改革（第2016-131号法令Ordonnance No. 2016-131）废除了原因要求，使法国法更接近某些现代普通法立场，但底层的概念传统仍然不同。
@@ -123,6 +149,11 @@ lastUpdated: "2026-03-16"
 ## 历史意义与现代遗产
 
 《拿破仑法典》的意义是三方面的：法律的、政治的和智识的。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg/1280px-Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg" alt="雅克-路易·大卫《杜伊勒里宫书房中的拿破仑》" loading="lazy" />
+<figcaption>雅克-路易·大卫《杜伊勒里宫书房中的拿破仑皇帝》（1812年），桌上的文稿标有&quot;Code&quot;字样。<span class="credit">Jacques-Louis David, <a href="https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 在法律方面，它确立了现代民法典编纂的范本。其结构（人法、物法、债法）、原则（法律平等、法律世俗化、契约自由、绝对财产权）和风格（清晰、系统、易懂的文笔）被全世界效仿。"拿破仑法典家族"不仅包括法语国家的法典，还包括意大利（1865年，1942年修订）、西班牙（1889年）、葡萄牙（1867年，1966年修订）、罗马尼亚（1864年，2009年修订）等国的民法典及其全球后代。
 

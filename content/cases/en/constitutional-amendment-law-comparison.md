@@ -4,7 +4,8 @@ name: "Constitutional Amendment Process: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Political Science", "Democratic Governance"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/ArchivesRotunda.jpg"
+imageCredit: "Kelvin Kay, <a href=\"https://commons.wikimedia.org/wiki/File:ArchivesRotunda.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Constitutional_amendment"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ The current Ninth Amendment was adopted on October 29, 1987, following the June 
 
 Since 1987, multiple amendment proposals have been debated but none have succeeded. Major proposals have included:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg" alt="National Assembly Proceeding Hall in Yeouido, Seoul" loading="lazy" />
+<figcaption>Amendments to the 1987 Constitution require a two-thirds vote of the National Assembly followed by a national referendum; no proposal has succeeded since 1987.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 - **Four-year renewable presidential term:** Multiple proposals to replace the single five-year term with a four-year term renewable once, modeled on the U.S. system.
 - **Decentralization:** Proposals to constitutionalize greater local autonomy and fiscal federalism.
 - **Fundamental rights expansion:** Proposals to add rights to a clean environment, information privacy, and gender equality.
@@ -93,6 +99,11 @@ Of the more than 11,000 constitutional amendments proposed in Congress since 178
 
 The Equal Rights Amendment (ERA), proposed in 1972 with a seven-year ratification deadline later extended to 1982, illustrates the complexities of the amendment process. Three additional states ratified after the original deadline (Nevada in 2017, Illinois in 2018, Virginia in 2020), potentially reaching the three-fourths threshold. However, the National Archivist has not certified the amendment, and litigation in Equal Rights Amendment v. Archivist of the United States (D.C. Circuit, 2023) addressed whether the expired deadline invalidated later ratifications.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/ERA_Rally%2C_Illinois_Capitol%2C_June_6%2C_1982.jpg/1280px-ERA_Rally%2C_Illinois_Capitol%2C_June_6%2C_1982.jpg" alt="Crowd at a pro-Equal Rights Amendment rally at the Illinois State Capitol, 1982" loading="lazy" />
+<figcaption>A pro-ERA rally at the Illinois State Capitol on June 6, 1982, weeks before the extended ratification deadline; Illinois ratified only in 2018.<span class="credit">Downtowngal, <a href="https://commons.wikimedia.org/wiki/File:ERA_Rally,_Illinois_Capitol,_June_6,_1982.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### Article V Convention
 
 Despite never being convened, the Article V convention mechanism has generated significant legal scholarship and political activity. As of 2026, several convention campaigns remain active, including calls for a balanced budget amendment and term limits. Legal uncertainty surrounds the scope of an Article V convention -- whether it could be limited to a single topic or would be a "runaway convention" with plenary power.
@@ -102,6 +113,11 @@ Despite never being convened, the Article V convention mechanism has generated s
 ### Legal Framework
 
 Article 79 of the Grundgesetz governs constitutional amendments:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Bundesrat_Plenarsaal_1.jpg/1280px-Bundesrat_Plenarsaal_1.jpg" alt="Plenary chamber of the German Bundesrat in Berlin" loading="lazy" />
+<figcaption>Under Article 79(2) of the Grundgesetz an amendment needs a two-thirds majority in both the Bundestag and the Bundesrat.<span class="credit">Photo: Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Bundesrat_Plenarsaal_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **Article 79(1):** The Grundgesetz may be amended only by a law that expressly amends or supplements the text. In matters of international treaties, a law declaring consent may indicate that the provisions of the Grundgesetz are not being amended.
 
@@ -129,6 +145,11 @@ Germany has amended the Grundgesetz more than 67 times since its adoption in 194
 ### Judicial Review of Amendments
 
 The Federal Constitutional Court (Bundesverfassungsgericht) exercises review authority over constitutional amendments under Article 79(3). In the Southwest State Case (BVerfGE 1, 14, 1951), the Court established that constitutional norms may be unconstitutional if they violate fundamental principles protected by Article 79(3). In the Lisbon Treaty Decision (BVerfGE 123, 267, 2009), the Court reviewed whether the EU Treaty of Lisbon was compatible with the constitutional identity protected by the eternity clause. The 2024 amendment to constitutionally protect the BVerfG's structure was itself partly motivated by concerns about democratic backsliding, following the Polish and Hungarian experiences.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Federal Constitutional Court building in Karlsruhe" loading="lazy" />
+<figcaption>Since the Southwest State Case (1951) the Bundesverfassungsgericht has reviewed constitutional amendments against the eternity clause of Article 79(3).<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## ECHR & EU
 

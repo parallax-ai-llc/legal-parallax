@@ -4,7 +4,8 @@ name: "E-Commerce Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Technology Law", "Consumer Protection", "Digital Commerce"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Amazon_Fulfillment_Center_MSP1_%2848609899896%29.jpg/1280px-Amazon_Fulfillment_Center_MSP1_%2848609899896%29.jpg"
+imageCredit: "Tony Webster from Minneapolis, Minnesota, United States, <a href=\"https://commons.wikimedia.org/wiki/File:Amazon_Fulfillment_Center_MSP1_(48609899896).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Electronic_commerce"
 lastUpdated: "2026-03-11"
@@ -71,6 +72,11 @@ The United States lacks a single comprehensive e-commerce statute, instead relyi
 
 The FTC has pursued aggressive enforcement against e-commerce violations:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Federal_Trade_Commission_Building.jpg/1280px-Federal_Trade_Commission_Building.jpg" alt="The Federal Trade Commission building in Washington, D.C." loading="lazy" />
+<figcaption>The Federal Trade Commission building in Washington, D.C.<span class="credit">Carol M. Highsmith, <a href="https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 | Action | Year | Subject | Outcome |
 |--------|------|---------|---------|
 | FTC v. Amazon.com (Prime subscription) | 2023 | Dark patterns in Prime enrollment and cancellation | Ongoing litigation; alleged billions in consumer harm |
@@ -99,6 +105,11 @@ Germany's e-commerce regulation operates within the EU harmonization framework, 
 ### Withdrawal Right (Widerrufsrecht)
 
 German law, implementing EU Directive 2011/83/EU, grants consumers a 14-day right of withdrawal from distance contracts without needing to give any reason. The withdrawal period begins upon receipt of goods or, for service contracts, from the date of contract conclusion. The trader must provide a model withdrawal form. Failure to properly inform the consumer of the withdrawal right extends the period to 12 months and 14 days.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b4/B%C3%BCrgerliches_Gesetzbuch_%282014%29.jpg" alt="A current edition of the German Civil Code (BGB)." loading="lazy" />
+<figcaption>A current edition of the German Civil Code (BGB).<span class="credit">Deutscher Taschenbuch Verlag, <a href="https://commons.wikimedia.org/wiki/File:B%C3%BCrgerliches_Gesetzbuch_(2014).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Button Solution (Button-Lösung)
 
@@ -129,6 +140,11 @@ The foundational EU instrument for e-commerce, Directive 2000/31/EC on electroni
 ### Digital Services Act (Regulation (EU) 2022/2065)
 
 The DSA, which became fully applicable on February 17, 2024, substantially reformed the intermediary liability framework established by the E-Commerce Directive. It introduces tiered due diligence obligations based on the size and nature of the platform:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission." loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Very Large Online Platforms (VLOPs) and Very Large Online Search Engines (VLOSEs):** Platforms with more than 45 million monthly active users in the EU must conduct systemic risk assessments, undergo independent audits, provide data access to researchers, and appoint compliance officers. The Commission designated 19 VLOPs and 2 VLOSEs in April 2023.
 

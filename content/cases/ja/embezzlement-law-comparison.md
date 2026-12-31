@@ -4,7 +4,8 @@ name: "横領：法域横断比較"
 date: "2024-07-18"
 nationality: "グローバル"
 occupation: ["法的分析", "刑法", "ホワイトカラー犯罪"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Enron_Complex.jpg/1280px-Enron_Complex.jpg"
+imageCredit: "Alex, <a href=\"https://commons.wikimedia.org/wiki/File:Enron_Complex.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Embezzlement"
 lastUpdated: "2026-03-11"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-11"
 ### 財閥の主要事件
 
 韓国の財閥横領事件に対する処遇は、持続的な国際的批判を招いてきた。そのパターンは十分に記録されている：有罪判決、執行猶予付き判決または早期釈放、そして大統領恩赦――批判者が「大きすぎて収監できない」と表現するサイクルである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Lee_Kun-Hee.jpg" alt="2008年に背任などで有罪判決を受け、後に赦免されたサムスンの李健熙会長。" loading="lazy" />
+<figcaption>2008年に背任などで有罪判決を受け、後に赦免されたサムスンの李健熙会長。<span class="credit">Republic of Korea, <a href="https://commons.wikimedia.org/wiki/File:Lee_Kun-Hee.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **サムスン――李健熙（2008年）：** サムスングループ会長の李健熙は2008年に横領と脱税で有罪判決を受け、懲役3年・執行猶予5年および罰金1100億ウォンの判決を受けた。李明博大統領から2009年に大統領恩赦を受けたが、その正当化は韓国の2018年冬季オリンピック招致への李健熙の参加を可能にするためとされた。後に李明博自身の汚職裁判において、恩赦が賄賂と引き換えに行われたことが明らかになった。
 
@@ -73,6 +79,11 @@ lastUpdated: "2026-03-11"
 ### Sarbanes-Oxley Act of 2002
 
 エンロンおよびワールドコム事件を受けて制定されたSarbanes-Oxley Act (SOX)は、米国における企業の財務説明責任を根本的に再構築し、企業詐欺および横領に対する厳格な刑事罰を導入した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="米国議会が置かれるワシントンD.C.の連邦議会議事堂。" loading="lazy" />
+<figcaption>米国議会が置かれるワシントンD.C.の連邦議会議事堂。<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 - **Section 802（文書改変に対する刑事罰）：** 連邦捜査を妨害する意図をもって、記録、文書、または有形物を故意に改変、破壊、毀損、隠匿、または偽造した場合、最大20年の懲役に処する。
 - **Section 906（財務報告に対する企業の責任）：** CEOおよびCFOは、定期財務報告が証券法に完全に準拠し、会社の財務状態を公正に表示していることを個人的に認証しなければならない。故意の違反は最大100万ドルの罰金と10年の懲役、意図的な違反は最大500万ドルの罰金と20年の懲役に処する。
@@ -117,6 +128,11 @@ Section 266第2項がsection 263第3項StGBと結合して適用される場合�
 
 **マネスマン事件（2004-2006年）：** ドイツ銀行CEOのヨーゼフ・アッカーマンおよびマネスマンAGの監査役会メンバーは、2000年のボーダフォンによる敵対的買収後にマネスマン経営陣に約5700万ユーロの賞与および年金補助を承認したことについてUntreueで起訴された。デュッセルドルフ地方裁判所は2004年に全被告人を無罪としたが、連邦通常裁判所（Bundesgerichtshof）は2005年にこの無罪判決を破棄し、賞与は会社に利益をもたらさないため背任に該当すると認定した。事件は2006年に被告人が罪を認めることなく罰金を支払うことで最終的に和解し、ドイツ刑法における役員報酬の限界に関する画期的な判決として残っている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="連邦通常裁判所(BGH)が置かれるカールスルーエの大公世子宮殿。" loading="lazy" />
+<figcaption>連邦通常裁判所(BGH)が置かれるカールスルーエの大公世子宮殿。<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **HSHノルドバンク（2013-2016年）：** HSHノルドバンクの元幹部数名が、銀行に1億5000万ユーロを超える損失を与えた複合的なデリバティブ取引（Omega 55）に関連してUntreueで有罪判決を受けた。この事件は、銀行幹部が行ったリスクの高い金融取引へのsection 266の適用を例示した。
 
 ### 学術的批判
@@ -136,6 +152,11 @@ StGB Section 266は、ドイツの法学者から「ほとんど比類のない�
 ### EU反汚職指令（2025-2026年）
 
 2025年12月2日、欧州議会と理事会は、2023年5月の欧州委員会の提案に始まる2年以上の交渉を経て、EUの初の包括的な反汚職指令について政治的合意に達した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="ブリュッセルの欧州委員会本部ベルレモン・ビル。" loading="lazy" />
+<figcaption>ブリュッセルの欧州委員会本部ベルレモン・ビル。<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 同指令は、以下を含む9つの犯罪について拘束力のあるEU全体の最低限の定義を確立している。
 

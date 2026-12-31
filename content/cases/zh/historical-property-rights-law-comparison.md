@@ -4,7 +4,8 @@ name: "财产权：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "财产法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Babylonian_Kassite_Kudurru_Boundary_Stone_Louvre_Museum.jpg/1280px-Babylonian_Kassite_Kudurru_Boundary_Stone_Louvre_Museum.jpg"
+imageCredit: "Ywpark2003, <a href=\"https://commons.wikimedia.org/wiki/File:Babylonian_Kassite_Kudurru_Boundary_Stone_Louvre_Museum.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Property_law"
 lastUpdated: "2026-03-16"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-16"
 
 **王室和ilkum土地**：《汉谟拉比法典》中一个重要的财产类别是作为ilkum（服役保有）授予士兵和官员的土地（第26-41条）。此类土地不得出售或转让给妻女，若持有者未能履行服役义务则归还王宫（第30条）。这创造了一种早期的附条件保有形式，与后来的封建授予惊人地相似。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="《汉谟拉比法典》石碑（约公元前1754年），卢浮宫。" loading="lazy" />
+<figcaption>《汉谟拉比法典》石碑（约公元前1754年），卢浮宫。<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 埃及财产法
 
 古埃及财产法，见于通俗体纸草和僧侣体法律文件，沿着不同的路线发展。法老在理论上拥有埃及所有的土地，但实际上存在三类土地保有：王室领地、神庙土地和私人持有。威尔伯纸草（约公元前1143年，拉美西斯五世时期）提供了中埃及六十英里范围内土地持有的广泛证据，记录了复杂的机构和私人保有模式。
@@ -62,6 +68,11 @@ lastUpdated: "2026-03-16"
 罗马财产的核心概念是dominium（有时称为dominium ex iure Quiritium），Bartolus de Saxoferrato后来将其定义为ius de re corporali perfecte disponendi nisi lege prohibeatur——除法律禁止外，对有体物的完全处分权。不同于后来的封建概念，罗马法的dominium被视为绝对的和统一的：只有一个所有者拥有该物上的所有权利。
 
 盖尤斯《法学阶梯》（约公元161年）区分了res mancipi（意大利的土地、奴隶、驮畜和地役权）和res nec mancipi（所有其他物品）。这一区分决定了所需的转让方式：res mancipi需要在五名见证人和一名libripens（持秤人）面前举行庄严的mancipatio仪式，而res nec mancipi可以通过简单的traditio（交付）转让。这一区分可追溯到罗马法最早期，最终由优士丁尼在6世纪废除。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Meister_von_San_Vitale_in_Ravenna_003.jpg/1280px-Meister_von_San_Vitale_in_Ravenna_003.jpg" alt="查士丁尼一世及其朝臣，拉文纳圣维塔莱教堂马赛克（约547年）。" loading="lazy" />
+<figcaption>查士丁尼一世及其朝臣，拉文纳圣维塔莱教堂马赛克（约547年）。<span class="credit">Meister von San Vitale in Ravenna, <a href="https://commons.wikimedia.org/wiki/File:Meister_von_San_Vitale_in_Ravenna_003.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 取得方式
 
@@ -151,6 +162,11 @@ Gewere的运作不同于罗马法的possessio：它更紧密地与土地本身�
 
 在庄园内部，土地分为领主的自营地（直接为领主耕种）和佃户持有地。农奴（villeins）按庄园习惯持有土地，记录在庄园法庭卷宗中，未经领主同意不得转让。自由佃户按各种保有形式持有土地，包括骑士服役、仆役保有、自由保有（socage）和祈祷保有（frankalmoign，以自由施舍方式保有，授予宗教团体）。这些安排的复杂性在Bracton的*De Legibus et Consuetudinibus Angliae*（约1235年）和Sachsenspiegel等论著中有所记载。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg" alt="卢浮宫城堡下播种耙地的农民，《贝里公爵的豪华时祷书》十月页（约1412–1416年）。" loading="lazy" />
+<figcaption>卢浮宫城堡下播种耙地的农民，《贝里公爵的豪华时祷书》十月页（约1412–1416年）。<span class="credit">Limbourg brothers / Barthélemy d'Eyck, <a href="https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 永久持有与教会财产
 
 宗教团体积累土地（永久持有且不支付封建附随费用如继承税、监护权、婚姻权）是一个持续存在的问题。英格兰的《永久持有法》（De Religiosis，1279年）禁止未经王室许可向宗教法人转让土地。类似的限制在整个欧洲出现，反映了宗教机构积累财产的愿望与封建制度对转让和死亡时应付费用之依赖之间的紧张关系。
@@ -169,6 +185,11 @@ Gewere的运作不同于罗马法的possessio：它更紧密地与土地本身�
 - **农奴保有（Villeinage）**：不自由的保有，农奴按庄园习惯受领主意志支配
 
 Statute Quia Emptores（1290年）禁止分封（创建新的中间保有），而要求所有转让都以替代方式进行，实际上冻结了封建等级体系。该法律至今仍在英格兰有效，对简化土地所有权至关重要。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Domesday-book-1804x972.jpg/1280px-Domesday-book-1804x972.jpg" alt="征服者威廉下令编制的土地调查册《末日审判书》（1086年）。" loading="lazy" />
+<figcaption>征服者威廉下令编制的土地调查册《末日审判书》（1086年）。<span class="credit">Andrews, William, <a href="https://commons.wikimedia.org/wiki/File:Domesday-book-1804x972.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 地产制度
 

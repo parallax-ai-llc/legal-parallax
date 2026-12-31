@@ -4,7 +4,8 @@ name: "3D打印法律：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "科技法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Prusa_i3_3D_Printer_-_Reprap_-_Completed.jpg/1280px-Prusa_i3_3D_Printer_-_Reprap_-_Completed.jpg"
+imageCredit: "John Abella, <a href=\"https://commons.wikimedia.org/wiki/File:Prusa_i3_3D_Printer_-_Reprap_-_Completed.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/3D_printing"
 lastUpdated: "2026-03-16"
@@ -73,7 +74,17 @@ lastUpdated: "2026-03-16"
 
 **《不可探测枪支法》（18 U.S.C. Section 922(p)）：** 禁止制造、进口、销售、运输、交付、持有、转让或接收无法被步行式金属探测器探测到或在X射线机筛查时不能产生与其他物体可区分图像的任何枪支。该法于1988年制定并定期重新授权，其适用于3D打印枪支（其中许多为塑料材质）是一个核心关注点。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Liberator.3d.gun.vv.01.jpg/1280px-Liberator.3d.gun.vv.01.jpg" alt="Defense Distributed于2013年设计、几乎全部由塑料打印而成的单发手枪“解放者”（Liberator）。" loading="lazy" />
+<figcaption>Defense Distributed于2013年设计、几乎全部由塑料打印而成的单发手枪“解放者”（Liberator）。<span class="credit">Vvzvlad, <a href="https://commons.wikimedia.org/wiki/File:Liberator.3d.gun.vv.01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Defense Distributed v. U.S. Department of State案：** 由Cody Wilson创立的Defense Distributed试图在线发布3D可打印枪支CAD文件。美国国务院最初根据ITAR阻止发布，认为这些文件构成需要许可证才能出口的国防物品。2018年，国务院达成和解，实际上允许发布，但多个州（由华盛顿州领导）获得了禁止分发的禁令。该案引发了关于第一修正案、武器出口管制和数字制造技术交叉问题的根本性问题。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/3-D_Printing_at_FDA_%288215%29.jpg/1280px-3-D_Printing_at_FDA_%288215%29.jpg" alt="美国食品药品监督管理局（FDA）研究人员在实验室检查3D打印医疗器械部件。" loading="lazy" />
+<figcaption>美国食品药品监督管理局（FDA）研究人员在实验室检查3D打印医疗器械部件。<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:3-D_Printing_at_FDA_(8215).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **各州立法：** 多个州制定了专门针对3D打印枪支的法律，包括对自制枪支（"幽灵枪"）的序列号要求。加利福尼亚州AB 857（2016年）要求所有自制枪支（包括3D打印枪支）标注序列号。
 
@@ -96,6 +107,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 德国在欧盟监管框架内对3D打印进行监管，国内法在枪支和产品安全方面提供了额外的具体规定。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/3-D_Printed_Prosthetic_Hand_%285229%29_%2818306292659%29.jpg/1280px-3-D_Printed_Prosthetic_Hand_%285229%29_%2818306292659%29.jpg" alt="3D打印的假手——定制医疗器械是增材制造增长最快的应用之一。" loading="lazy" />
+<figcaption>3D打印的假手——定制医疗器械是增材制造增长最快的应用之一。<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:3-D_Printed_Prosthetic_Hand_(5229)_(18306292659).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **知识产权：**
 
@@ -138,6 +154,11 @@ lastUpdated: "2026-03-16"
 ### 《欧盟机械法规》（Regulation (EU) 2023/1230）
 
 该法规自2027年1月起取代《机械指令》2006/42/EC，适用于作为机械的3D打印机本身以及构成机械或机械部件的3D打印产品。该法规要求合格评定和CE标志，特别关注可能影响机械部件结构完整性的增材制造工艺。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="斯特拉斯堡欧洲议会全体会议厅。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲议会全体会议厅。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 欧盟层面的知识产权
 

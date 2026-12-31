@@ -4,7 +4,8 @@ name: "International Commercial Arbitration: A Cross-Jurisdictional Legal Analys
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Contract Law", "International Trade", "Dispute Resolution"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/2003-03-New-York-Headquarters-of-the-United-Nations.jpg/1280px-2003-03-New-York-Headquarters-of-the-United-Nations.jpg"
+imageCredit: "Gunnar Klack, <a href=\"https://commons.wikimedia.org/wiki/File:2003-03-New-York-Headquarters-of-the-United-Nations.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/International_arbitration"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ South Korea's arbitration law reflects a deliberate strategy to establish Seoul 
 
 The Korean Commercial Arbitration Board (대한상사중재원), established in 1966, is the principal arbitral institution in South Korea. In 2012, KCAB established KCAB International as a separate division with its own rules designed specifically for international arbitrations. The KCAB International Arbitration Rules, most recently revised in 2016, provide for a streamlined appointment process, emergency arbitrator provisions, and expedited procedures for low-value disputes.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/World_Trade_Center_Seoul.jpg/1280px-World_Trade_Center_Seoul.jpg" alt="World Trade Center Seoul complex in Samseong-dong" loading="lazy" />
+<figcaption>The Korean Commercial Arbitration Board, founded in 1966, has its offices in the Trade Tower of the World Trade Center Seoul complex.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:World_Trade_Center_Seoul.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Caseload Statistics:** KCAB administered approximately 580 arbitration cases in 2024, of which roughly 120 involved at least one foreign party. The most common sectors include construction, shipbuilding, international trade, and technology licensing.
 
 ### Seoul International Dispute Resolution Center (SIDRC)
@@ -48,6 +54,11 @@ The Seoul International Dispute Resolution Center, established in 2013 with gove
 ### Judicial Support and Review
 
 Korean courts have developed a pro-arbitration jurisprudence consistent with Model Law principles. The Supreme Court of Korea (대법원) has affirmed the principle of competence-competence (allowing arbitral tribunals to rule on their own jurisdiction), enforced arbitration agreements broadly, and limited judicial review of arbitral awards to the grounds specified in Article 36 of the Arbitration Act (corresponding to Model Law Article 34 and New York Convention Article V).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea building in Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea has affirmed competence-competence and generally enforces arbitration agreements in line with Model Law principles.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Recognition and Enforcement
 
@@ -83,6 +94,11 @@ The American Arbitration Association's International Centre for Dispute Resoluti
 ### Pro-Arbitration Federal Policy
 
 The Supreme Court has consistently upheld a strong federal policy favoring arbitration, as established in Moses H. Cone Memorial Hospital v. Mercury Construction Corp., 460 U.S. 1 (1983), and extended through decisions including Mitsubishi Motors Corp. v. Soler Chrysler-Plymouth, Inc., 473 U.S. 614 (1985) (antitrust claims arbitrable), Scherk v. Alberto-Culver Co., 417 U.S. 506 (1974) (securities claims in international contracts arbitrable), and BG Group plc v. Republic of Argentina, 572 U.S. 25 (2014) (procedural prerequisites to arbitration are generally for arbitrators to decide).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="United States Supreme Court building at dusk" loading="lazy" />
+<figcaption>Since Moses H. Cone (1983) and Mitsubishi Motors v. Soler, the U.S. Supreme Court has consistently upheld a strong federal policy favoring arbitration.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## Germany
 
@@ -123,6 +139,11 @@ The Convention on the Recognition and Enforcement of Foreign Arbitral Awards, ad
 ### UNCITRAL Model Law
 
 The UNCITRAL Model Law on International Commercial Arbitration, adopted in 1985 and revised in 2006, has been adopted by over 85 states and serves as the template for modern national arbitration legislation. The 2006 revisions addressed interim measures (Article 17), providing a comprehensive framework for tribunal-ordered interim measures and their enforcement, and liberalized the form requirements for arbitration agreements (Option I of Article 7).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Vienna_International_Centre_20150829.jpg/1280px-Vienna_International_Centre_20150829.jpg" alt="Vienna International Centre, the UN complex in Vienna" loading="lazy" />
+<figcaption>The UNCITRAL secretariat, which prepared the 1985 Model Law on International Commercial Arbitration, is based at the Vienna International Centre.<span class="credit">Suicasmo, <a href="https://commons.wikimedia.org/wiki/File:Vienna_International_Centre_20150829.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### ICC International Court of Arbitration
 

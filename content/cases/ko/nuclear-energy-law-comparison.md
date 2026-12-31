@@ -4,7 +4,8 @@ name: "원자력 에너지: 다국적 비교 분석"
 date: "2025-02-25"
 nationality: "글로벌"
 occupation: ["법률 분석", "형사법", "비교법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Kori_Nuclear_Power_Plant_%288505820845%29.jpg/1280px-Kori_Nuclear_Power_Plant_%288505820845%29.jpg"
+imageCredit: "IAEA Imagebank, <a href=\"https://commons.wikimedia.org/wiki/File:Kori_Nuclear_Power_Plant_(8505820845).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nuclear_power"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-11"
 
 **월성 1호기 조기 폐쇄(2019년):** 연장된 운영 허가 만료 전에 월성 1호기를 영구 정지하기로 한 결정은 상당한 법적·정치적 논란을 야기하였으며, 감사원은 이후 한국수력원자력이 원자로의 경제적 가치를 과소평가하였다고 결론지어 소송이 계속되고 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Wolsong_%2804790183%29.jpg/1280px-Wolsong_%2804790183%29.jpg" alt="경주 월성원자력발전소" loading="lazy" />
+<figcaption>2019년 1호기가 조기 폐쇄된 경주 월성원자력발전소.<span class="credit">IAEA Imagebank, <a href="https://commons.wikimedia.org/wiki/File:Wolsong_(04790183).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 미국
 
 ### 연방 체계
@@ -76,6 +82,11 @@ lastUpdated: "2026-03-11"
 - **정부 보상:** 1차 및 2차 계층이 소진되면 의회가 추가 구제 조치를 검토하여야 한다.
 - **DOE 계약자 보장:** 의회는 미국 외에서 발생한 핵사고에 대한 DOE 계약자의 책임 보장을 5억 달러에서 20억 달러로 인상하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/11555_Rockville_Pike_-_U.S._Nuclear_Regulatory_Commission_Building_-_Rockville.jpg/1280px-11555_Rockville_Pike_-_U.S._Nuclear_Regulatory_Commission_Building_-_Rockville.jpg" alt="록빌의 미국 원자력규제위원회 본부" loading="lazy" />
+<figcaption>메릴랜드주 록빌에 있는 미국 원자력규제위원회(NRC) 본부.<span class="credit">Tony Webster, <a href="https://commons.wikimedia.org/wiki/File:11555_Rockville_Pike_-_U.S._Nuclear_Regulatory_Commission_Building_-_Rockville.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 주(州) 간 차이
 
 NRC가 방사선 안전에 대한 배타적 연방 관할권을 유지하는 반면, 주는 재정 자격, 요율 설정, 전력 필요성 판단, 방사선 관련 이외의 환경 문제에 대한 권한을 보유한다. 캘리포니아의 Warren-Alquist법은 새로운 발전소 승인 전에 연방이 승인한 폐기물 처분 해결책을 요구함으로써 사실상 신규 원자력 건설에 대한 유예를 부과하였다. 버몬트는 주 법률을 통해 Vermont Yankee 원자력 발전소를 폐쇄하려 하였으나, *Entergy Nuclear Vermont Yankee, LLC v. Shumlin* (733 F.3d 393, 2d Cir. 2013)에서 법원은 방사선 안전 우려에 의해 동기부여된 주의 조치가 연방법에 의해 전점(preemption)된다고 판결하였다.
@@ -91,6 +102,11 @@ NRC가 방사선 안전에 대한 배타적 연방 관할권을 유지하는 반
 **후쿠시마 관련 미국 규제 대응:** 2011년 후쿠시마 제1원전 사고 이후, NRC는 12가지 안전 권고를 발표한 단기 태스크포스를 설립하였으며, 이를 통해 사용후핵연료 수조 계측 장비 강화, Mark I 및 Mark II 격납 시설을 갖춘 비등수형 원자로의 강화 격납 배기 시스템, 모든 운영 원자로의 지진 및 홍수 위험 분석 업데이트가 요구되었다. 이러한 후쿠시마 이후 요구 사항은 TMI 개혁 이후 미국 원자력 안전 규제의 가장 중대한 확대를 대표한다.
 
 **NRC 복합 허가(COL) 절차:** 신규 원자로 건설을 간소화하기 위해 개발된 10 C.F.R. Part 52 복합 허가 절차는 NRC가 연료 장전 전 검사, 시험, 분석 및 인수 기준(ITAAC) 검증을 조건으로 건설과 운영을 모두 허가하는 단일 허가를 발급할 수 있게 한다. 조지아주 Vogtle 3·4호기는 한 세대 만에 처음으로 건설된 미국 신규 원자로로서 이 절차에 따라 허가되었으며, 3호기는 2023년 7월, 4호기는 2024년 4월에 상업 운전을 시작하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Three_Mile_Island_%28color%29.jpg/1280px-Three_Mile_Island_%28color%29.jpg" alt="스리마일섬 원자력발전소" loading="lazy" />
+<figcaption>1979년 2호기에서 노심 부분 용융 사고가 일어난 펜실베이니아주 스리마일섬 원자력발전소.<span class="credit">United States Department of Energy, <a href="https://commons.wikimedia.org/wiki/File:Three_Mile_Island_(color).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 독일
 
@@ -128,6 +144,11 @@ NRC가 방사선 안전에 대한 배타적 연방 관할권을 유지하는 반
 **E.ON, RWE, EnBW, Vattenfall 헌법소원(2016년):** 4대 원자력 운영자는 이전에 부여된 전력 생산 할당량의 취소가 전액 보상을 요하는 수용에 해당한다고 주장하며 연방헌법재판소에 가속화된 폐기를 공동으로 이의제기하였다. 재판소의 정교한 판결은 운영자들이 2010년 수명 연장에 기반한 정당한 기대를 가지고 있었음을 인정하면서도 정부의 방침 전환 권한을 지지하여, 2010년 개정에 구체적으로 귀속되는 좌초 투자에 대한 목표화된 보상만을 요구하였다.
 
 **Asse II 광산 방사성 폐기물 회수:** 1967년에서 1978년 사이 약 126,000통의 중·저준위 방사성 폐기물의 저장소로 사용된 니더작센주의 Asse II 암염광은 저장실의 완전성을 위협하는 염수 침입으로 인해 수십 년간 법적·환경적 논란의 대상이 되어 왔다. 연방핵폐기물안전관리청(BASE)은 광산에서 모든 폐기물의 회수를 명하였으며, 이 과정은 수십 년이 소요되고 수십억 유로가 들 것으로 예상되어 운영자, 연방 정부, 니더작센주 간의 역사적 책임 배분에 관한 복잡한 문제를 제기하고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Isar_Nuclear_Power_Plant_Panorama.jpg/1280px-Isar_Nuclear_Power_Plant_Panorama.jpg" alt="바이에른주 이자르 원자력발전소" loading="lazy" />
+<figcaption>바이에른주 이자르 원자력발전소. 이자르 2호기는 2023년 4월 15일 가동을 멈춘 독일의 마지막 원자로 3기 중 하나였다.<span class="credit">Captainmesh, <a href="https://commons.wikimedia.org/wiki/File:Isar_Nuclear_Power_Plant_Panorama.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## ECHR / EU 체계
 
@@ -170,6 +191,11 @@ EU 회원국은 제194조 제2항 TFEU에 따라 에너지 믹스에 대한 주�
 
 **보충배상협약(CSC, 1997년):** CSC는 모든 체약당사국의 기여금으로 재원을 조달하는 추가 배상 계층을 수립하여 국내 책임 체계하에서 이용 가능한 금액을 보충한다. 미국은 2008년에 CSC를 비준하였고, 2015년에 발효되어 세계적 보충 기금을 조성하였으나 참여는 제한적이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Vienna_International_Centre_%28UNO%29.jpg/1280px-Vienna_International_Centre_%28UNO%29.jpg" alt="국제원자력기구 본부가 있는 비엔나 국제센터" loading="lazy" />
+<figcaption>국제원자력기구(IAEA) 본부가 있는 비엔나 국제센터.<span class="credit">Erlingerl1, <a href="https://commons.wikimedia.org/wiki/File:Vienna_International_Centre_(UNO).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 비교 분석
 
 | 측면 | 한국 | 미국 | 독일 | ECHR / EU |
@@ -200,6 +226,11 @@ EU 회원국은 제194조 제2항 TFEU에 따라 에너지 믹스에 대한 주�
 **원자력 추진 선박:** 원자력 추진 민간 상선에 대한 관심 증가는 원자력법과 해상법에 걸치는 책임 문제를 제기한다. INLEX는 이동식 원자력 시설이 제기하는 고유한 위험, 특히 관할 법원 결정, 준거법, 기국과 항구국의 책임 등에 대해 기존 원자력 책임 협약이 적절히 다루고 있는지를 검토하였다.
 
 **핵융합 에너지 규제:** 여러 관할권에서 전통적인 핵분열 중심 원자력 규제 체계에 맞지 않는 핵융합 에너지의 규제 방법을 검토하고 있다. 미국은 NRC 관할 대신 주 차원에서 핵융합 원자로를 기계류로 규제하는 방안을 제안하였다. 영국도 원자력시설법이 아닌 산업안전보건법에 따라 핵융합을 규제하는 유사한 접근법을 채택하였다. EU는 유라톰 조약의 조항이 핵융합 에너지에 적용되는지 또는 새로운 입법 수단이 필요한지를 검토하고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Fukushima_I_by_Digital_Globe.jpg/1280px-Fukushima_I_by_Digital_Globe.jpg" alt="2011년 사고 직후의 후쿠시마 제1원자력발전소" loading="lazy" />
+<figcaption>2011년 3월 사고 직후 위성에서 본 후쿠시마 제1원자력발전소.<span class="credit">Digital Globe, <a href="https://commons.wikimedia.org/wiki/File:Fukushima_I_by_Digital_Globe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 책임 체계 비교 상세
 

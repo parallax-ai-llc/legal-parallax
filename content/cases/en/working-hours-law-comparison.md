@@ -4,7 +4,8 @@ name: "Working Hours and Overtime: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Labor Law", "Employment Regulation", "Social Policy"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Seoul_Skyline_Night_2018.jpg/1280px-Seoul_Skyline_Night_2018.jpg"
+imageCredit: "mauveine.kim, <a href=\"https://commons.wikimedia.org/wiki/File:Seoul_Skyline_Night_2018.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Working_time"
 lastUpdated: "2026-03-11"
@@ -41,6 +42,11 @@ The most consequential reform came through the amendment of July 1, 2018, which 
 
 **Reformed System:** The 2018 amendment explicitly defined "one week" (1주) as seven consecutive days including weekends, capping total working hours at 52 per week (40 regular + 12 overtime). This represented an effective reduction of 16 hours per week from the prior regime.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG/1280px-Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG" alt="Ministry of Employment and Labor building in South Korea" loading="lazy" />
+<figcaption>The Ministry of Employment and Labor, which had long treated weekends as outside the “one week” used to cap working hours; the 2018 amendment set a 52-hour weekly cap.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Employment_&_Labor_(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Phased Implementation
 
 | Employer Size | Implementation Date |
@@ -67,11 +73,21 @@ In March 2023, the Yoon Suk-yeol administration proposed the Working Hours Flexi
 
 Despite legislative reforms, South Korea's average annual working hours remain among the highest in the OECD at approximately 1,872 hours in 2023, compared to the OECD average of approximately 1,716 hours. The concept of "야근 문화" (overtime culture) remains deeply embedded in Korean workplace norms, and enforcement gaps persist, particularly in small and medium enterprises.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Yeouido_Night_View_2010.jpg/1280px-Yeouido_Night_View_2010.jpg" alt="Yeouido office district in Seoul at night" loading="lazy" />
+<figcaption>Office towers in Seoul’s Yeouido district at night. Korea’s annual working hours remain among the highest in the OECD.<span class="credit">Bryan Dorrough, <a href="https://commons.wikimedia.org/wiki/File:Yeouido_Night_View_2010.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Legal Framework
 
 The Fair Labor Standards Act (FLSA) of 1938 establishes the primary federal framework for working hours regulation. Unlike most other developed nations, the FLSA does not impose an absolute maximum on working hours. Instead, it uses a financial incentive mechanism: employers must pay non-exempt employees a premium of 1.5 times the regular rate ("time-and-a-half") for all hours worked beyond 40 in a workweek.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_1.jpg/1280px-Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_1.jpg" alt="Frances Perkins Building of the U.S. Department of Labor" loading="lazy" />
+<figcaption>The U.S. Department of Labor, whose Wage and Hour Division enforces the overtime pay rules of the Fair Labor Standards Act of 1938.<span class="credit">US Department of Labor, <a href="https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington,_D.C._-_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### Exemptions
 
@@ -155,6 +171,11 @@ The Working Time Directive, adopted on November 4, 2003, consolidating earlier D
 **Jaeger v. Nordwestmecklenburg (Case C-151/02, Judgment of September 9, 2003):** The Court held that on-call time spent at the workplace constitutes working time in its entirety under the Directive, even during periods of inactivity. This decision had major implications for healthcare sectors across the EU.
 
 **Federación de Servicios de CCOO v. Tyco (Case C-266/14, Judgment of September 10, 2015):** The Court held that travel time between home and the first/last customer of the day for mobile workers without a fixed workplace constitutes working time under the Directive.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union, which in CCOO v. Deutsche Bank (2019) required employers to record daily working time.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### European Social Charter
 

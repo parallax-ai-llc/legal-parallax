@@ -4,7 +4,8 @@ name: "薬物非犯罪化：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "公衆衛生法", "薬物政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/EMCDDA_building_in_Lisbon_%281%29.JPG/1280px-EMCDDA_building_in_Lisbon_%281%29.JPG"
+imageCredit: "Carcharoth (Commons), <a href=\"https://commons.wikimedia.org/wiki/File:EMCDDA_building_in_Lisbon_(1).JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Decriminalization"
 lastUpdated: "2026-03-11"
@@ -72,6 +73,11 @@ lastUpdated: "2026-03-11"
 
 ハームリダクションの法的環境は大幅に拡大した。2025年時点で42州がオピオイド過量摂取回復薬であるナロキソンの配布・投与の障壁を除去するナロキソンアクセス法を制定している。注射器サービスプログラム（注射器交換）は43州で運営されている。管理消費施設（SCS）は法的に議論の余地がある：ニューヨーク市は2021年11月に米国初の公認SCS（OnPoint NYC）を開設したが、明示的な法的認可ではなく検察の不執行合意に基づいて運営されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ec/Naloxone_kit.jpg" alt="オピオイド過剰摂取の救命に使うナロキソンキット" loading="lazy" />
+<figcaption>オピオイド過剰摂取の救命に使うナロキソンキット<span class="credit">MohammedLombardia, <a href="https://commons.wikimedia.org/wiki/File:Naloxone_kit.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -102,6 +108,11 @@ lastUpdated: "2026-03-11"
 
 ドイツはフランクフルト、ハンブルク、ベルリン、デュッセルドルフを含む都市で約30か所の薬物消費室（Drogenkonsumräume）を運営しており、BtMG第10a条（2000年の改正により導入）に基づいて認可されている。これらの施設は薬物使用のための監督付きスペース、無菌器具、過量摂取予防、および治療サービスへの紹介を提供している。1990年代初頭に遡るフランクフルト・モデルは、先駆的なハームリダクションアプローチとして国際的に認知されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/21/SCMR_Argos_Strasbourg_novembre_2016-4.jpg" alt="ストラスブールの監視付き薬物使用施設" loading="lazy" />
+<figcaption>ストラスブールの監視付き薬物使用施設<span class="credit">Photo Claude TRUONG-NGOC, <a href="https://commons.wikimedia.org/wiki/File:SCMR_Argos_Strasbourg_novembre_2016-4.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### EU薬物政策枠組み
@@ -124,6 +135,11 @@ EMCDDAはRegulation (EEC) No 302/93により設立され、Regulation (EU) 2023/
 
 **Pham v. Italy（Application No. 5765/04、決定2007年6月17日）：** 裁判所は、条約に基づき各国には薬物所持を非犯罪化する義務はなく、薬物政策における懲罰的アプローチと治療的アプローチの選択は国家の評価の余地に属することを再確認した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### ポルトガル・モデル
 
 4つの中核的法域には含まれないが、ポルトガルの非犯罪化枠組み（Law 30/2000、2001年7月1日発効）は欧州薬物政策において最も影響力のあるモデルとして言及に値する。ポルトガルは全薬物の個人所持（10日分の個人供給量を超えない量と定義）を非犯罪化し、刑事罰を薬物依存抑止委員会（Comissões para a Dissuasão da Toxicodependência）での行政手続きに置き換えた。このモデルは薬物関連死亡、薬物使用者間のHIV感染、および収監率の低下と関連付けられており、ドイツおよび他のEU加盟国における改革議論に影響を与えている。
@@ -145,6 +161,11 @@ EMCDDAはRegulation (EEC) No 302/93により設立され、Regulation (EU) 2023/
 ### 域外管轄権
 
 韓国の域外薬物管轄権（第4条）は4つの法域の中で独自であり、韓国の反薬物姿勢の強さを反映している。海外旅行する韓国国民は薬物を消費した場合、帰国後に訴追に直面する。この規定は空港での薬物検査を通じて積極的に執行されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/2018_Signalisation_fronti%C3%A8re_cannabis_04.jpg/1280px-2018_Signalisation_fronti%C3%A8re_cannabis_04.jpg" alt="国内で合法化されても大麻の持ち込みは違法だと警告するカナダ・米国国境の標識" loading="lazy" />
+<figcaption>国内で合法化されても大麻の持ち込みは違法だと警告するカナダ・米国国境の標識<span class="credit">Pierre5018, <a href="https://commons.wikimedia.org/wiki/File:2018_Signalisation_fronti%C3%A8re_cannabis_04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 年表
 

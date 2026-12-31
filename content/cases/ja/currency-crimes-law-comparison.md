@@ -4,7 +4,8 @@ name: "通貨犯罪：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "金融犯罪", "金融政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/The_Bureau_of_Engraving_and_Printing_%28BEP%29_in_Washington%2C_D.C.jpg/1280px-The_Bureau_of_Engraving_and_Printing_%28BEP%29_in_Washington%2C_D.C.jpg"
+imageCredit: "Harrison Keely, <a href=\"https://commons.wikimedia.org/wiki/File:The_Bureau_of_Engraving_and_Printing_(BEP)_in_Washington,_D.C.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Counterfeit_money"
 lastUpdated: "2026-03-11"
@@ -130,6 +131,11 @@ lastUpdated: "2026-03-11"
 
 ユーロ圏の構成国として、ドイツはECBの偽造対策枠組みに参加している：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg/1280px-European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg" alt="フランクフルトの欧州中央銀行本店" loading="lazy" />
+<figcaption>フランクフルトの欧州中央銀行はユーロ紙幣の製造と偽造防止技術を調整し、偽造分析センターを運営している。<span class="credit">Norbert Nagel, <a href="https://commons.wikimedia.org/wiki/File:European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **欧州中央銀行：** ECBはユーロ圏の各国中央銀行間でのユーロ紙幣の製造を調整し、技術的セキュリティ機能を維持している。ECBの偽造分析センター（CAC）および偽造通貨データベース（CCDB）が法執行機関を支援している。
 
 **ドイツ連邦銀行の役割：** ドイツ連邦銀行はドイツの国立分析センター（NAC）を運営し、回収された偽造物を分析し、ECBおよびEuropolと調整している。
@@ -140,6 +146,11 @@ lastUpdated: "2026-03-11"
 - ドイツでは年間約55,000〜60,000枚の偽造ユーロ紙幣が回収されている
 - 最も多く偽造される額面は20ユーロおよび50ユーロ紙幣である
 - ドイツにおける偽造による総被害額：年間約300万〜400万ユーロ
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Deutsche_Bundesbank_by_Matthew_Bisanz.jpg" alt="フランクフルトのドイツ連邦銀行本店" loading="lazy" />
+<figcaption>ドイツ連邦銀行（Deutsche Bundesbank）はドイツの国家分析センターを運営し、偽造通貨に関する年次報告書を公表している。<span class="credit">MBisanz, <a href="https://commons.wikimedia.org/wiki/File:Deutsche_Bundesbank_by_Matthew_Bisanz.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## ECHR・EU
 
@@ -176,6 +187,11 @@ Europolは欧州偽造通貨プログラムを運営している：
 - Europolの分析ファイル「通貨」が偽造動向を追跡
 - 合同捜査チーム（JIT）が国境を越えた捜査を調整
 - Europolの欧州金融経済犯罪センター（EFECC）が加盟国の捜査を支援
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg" alt="ハーグのユーロポール本部" loading="lazy" />
+<figcaption>ハーグのユーロポールは通貨偽造の動向を追跡し、国境を越えた共同捜査チームを支援している。<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_931.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

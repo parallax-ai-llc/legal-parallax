@@ -4,7 +4,8 @@ name: "可再生能源政策：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["能源法", "环境法", "气候政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Alpha_Ventus_Windmills.JPG/1280px-Alpha_Ventus_Windmills.JPG"
+imageCredit: "SteKrueBe, <a href=\"https://commons.wikimedia.org/wiki/File:Alpha_Ventus_Windmills.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Renewable_energy"
 lastUpdated: "2026-03-11"
@@ -61,6 +62,11 @@ K-ETS于2015年1月1日启动，是东亚首个全国性碳排放交易体系。
 
 美国缺乏全面的联邦可再生能源政策，形成了主要由州级行动和联邦税收激励驱动的碎片化监管格局。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/San_gorgonio_pass_wind_farm_california_pano.jpg/1280px-San_gorgonio_pass_wind_farm_california_pano.jpg" alt="加利福尼亚州圣戈戈尼奥山口风电场。" loading="lazy" />
+<figcaption>加利福尼亚州圣戈戈尼奥山口风电场。<span class="credit">Matthew Field, <a href="https://commons.wikimedia.org/wiki/File:San_gorgonio_pass_wind_farm_california_pano.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **各州可再生能源配额标准：** 截至2026年，30个州加上哥伦比亚特区维持强制性RPS计划，另有7个州设定了自愿性可再生能源目标。
 
 | 州 | 目标 | 年份 | 主要特征 |
@@ -91,6 +97,11 @@ K-ETS于2015年1月1日启动，是东亚首个全国性碳排放交易体系。
 
 德国的能源转型（Energiewende）以《可再生能源法》（EEG）和《联邦气候保护法》为基石。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/SolarparkEggebek.jpg/1280px-SolarparkEggebek.jpg" alt="石勒苏益格-荷尔斯泰因州埃格贝克的太阳能园区。" loading="lazy" />
+<figcaption>石勒苏益格-荷尔斯泰因州埃格贝克的太阳能园区。<span class="credit">Schirello, <a href="https://commons.wikimedia.org/wiki/File:SolarparkEggebek.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **《可再生能源法》（Erneuerbare-Energien-Gesetz, EEG）：** 2000年4月1日首次颁布，EEG建立了上网电价制度的全球典范。原始法律保证可再生能源发电商二十年的固定价格，电网运营商须以高于市场的价格收购所有可再生电力。该法经历了多次全面改革：
 
 | 版本 | 主要变化 |
@@ -109,6 +120,11 @@ K-ETS于2015年1月1日启动，是东亚首个全国性碳排放交易体系。
 ### Neubauer判决（BVerfG, 2021年）
 
 联邦宪法法院的Neubauer判决是全球最重要的气候法裁决之一。法院裁定，原始KSG的2030年减排目标在宪法上不充分，因为它实际上将减排负担转嫁给了后代，侵犯了申诉人依据《基本法》第20a条（国家保护自然生活基础的义务）结合第2条第1款（人格自由发展权）的基本权利。法院认定，近期行动不足将导致未来必须对自由进行剧烈限制，构成宪法上不允许的对未来自由的"预先干预"（eingriffsähnliche Vorwirkung）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2021年作出诺伊鲍尔案裁定的卡尔斯鲁厄联邦宪法法院。" loading="lazy" />
+<figcaption>2021年作出诺伊鲍尔案裁定的卡尔斯鲁厄联邦宪法法院。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 许可改革
 
@@ -137,6 +153,11 @@ Regulation (EU) 2021/1119（《欧洲气候法》）确立了欧盟到2050年实
 
 在Verein KlimaSeniorinnen Schweiz and Others v. Switzerland（申请号53600/20，大审判庭2024年4月9日判决）案中，欧洲人权法院首次确立各国根据第8条（尊重私人和家庭生活的权利）有积极义务保护个人免受气候变化的不利影响。法院认定瑞士违反了第8条，未能采取充分措施缓解气候变化，包括未能通过碳预算或其他方式量化国家温室气体排放限额，以及未能实现过去的减排目标。该判决对可再生能源政策具有重大意义，因为可再生能源推广不力现在可能构成对《公约》的违反。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="欧洲人权法院大审判庭。" loading="lazy" />
+<figcaption>欧洲人权法院大审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### 欧盟碳排放交易体系
 
 由Directive 2003/87/EC建立并经Directive (EU) 2023/959改革的EU ETS是全球最大的碳市场。ETS第四阶段（2021-2030年）引入4.3%的年线性递减因子，到2030年将ETS行业排放相对于2005年减少62%。碳价在2023年超过每吨100欧元，为可再生能源相对于化石燃料发电创造了经济激励。
@@ -158,6 +179,11 @@ Regulation (EU) 2021/1119（《欧洲气候法》）确立了欧盟到2050年实
 ### 并网整合挑战
 
 所有司法管辖区都面临将可变可再生能源整合到为可调度化石燃料和核能发电设计的电网中的共同挑战。德国北部风电因南北输电能力不足而被弃电，美国的并网队列积压，以及韩国的能源孤岛地位，都说明了这一技术挑战的不同方面。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Dolwin_Beta_%2814823021740%29.jpg/1280px-Dolwin_Beta_%2814823021740%29.jpg" alt="将北海风电场接入电网的DolWin beta海上换流平台。" loading="lazy" />
+<figcaption>将北海风电场接入电网的DolWin beta海上换流平台。<span class="credit">Sten Dueland from Haugesund and Stavanger, Norway, <a href="https://commons.wikimedia.org/wiki/File:Dolwin_Beta_(14823021740).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## 时间线
 

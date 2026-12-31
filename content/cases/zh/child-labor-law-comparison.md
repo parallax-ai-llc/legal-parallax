@@ -4,7 +4,8 @@ name: "童工：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["劳动法", "儿童权利", "国际人权"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/ILO_Geneva_%28cropped_to_16by9%29.JPG/1280px-ILO_Geneva_%28cropped_to_16by9%29.JPG"
+imageCredit: "BiiJii, <a href=\"https://commons.wikimedia.org/wiki/File:ILO_Geneva_(cropped_to_16by9).JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_labour"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的童工规制由《劳动基准法》（근로기준법）第五章规范，辅以《劳动基准法施行令》，后者明确了禁止未成年人从事的危险职业。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG/1280px-Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG" alt="政府世宗大楼内的韩国雇佣劳动部" loading="lazy" />
+<figcaption>雇佣劳动部负责执行《劳动基准法》中关于最低就业年龄、就业许可和未成年人工时的规定。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Employment_%26_Labor_(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 年龄要求和工作许可
 
@@ -62,6 +68,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 美国的童工由1938年《公平劳动标准法》（FLSA）规范，各州法律提供额外保护。FLSA对农业和非农业就业适用不同标准，造成了对农业童工的重大保护缺口。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_5.jpg/1280px-Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_5.jpg" alt="华盛顿特区美国劳工部总部弗朗西丝·珀金斯大楼" loading="lazy" />
+<figcaption>美国劳工部工资与工时司负责执行1938年《公平劳动标准法》中的童工条款。<span class="credit">US Department of Labor, <a href="https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington,_D.C._-_5.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 非农业就业
 
@@ -114,6 +125,11 @@ FLSA为农业就业提供了显著放宽的标准：
 
 德国的《青年劳动保护法》（JArbSchG），于1976年4月12日制定，为年轻工人提供了全面保护。JArbSchG区分Kinder（15岁以下或仍在接受义务教育的儿童）和Jugendliche（15-17岁且已完成义务教育的青少年）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="联邦议院所在的柏林国会大厦" loading="lazy" />
+<figcaption>《青少年劳动保护法》由联邦议院于1976年制定，至今仍规范儿童和青少年的劳动。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 对儿童（15岁以下）的禁止和例外
 
 **一般禁止（JArbSchG第5(1)条）：** 禁止雇用儿童。
@@ -152,6 +168,11 @@ FLSA为农业就业提供了显著放宽的标准：
 ### EU指令94/33/EC
 
 1994年6月22日通过的关于保护工作中的年轻人的指令94/33/EC确立了欧盟范围内的最低标准：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="斯特拉斯堡欧洲议会半圆形会议厅" loading="lazy" />
+<figcaption>关于保护青少年劳动者的第94/33/EC号指令规定了所有欧盟成员国必须转化为国内法的最低标准。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **最低年龄（第4条）：** 成员国须禁止雇用儿童（15岁以下或义务教育年龄）。13岁起可允许从事轻微工作（12岁起可在严格条件下从事文化、艺术、体育或广告活动）。
 

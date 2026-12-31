@@ -4,7 +4,8 @@ name: "Kannibalismus-Gesetze: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafrecht", "Recht der Menschenwürde", "Bioethik"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/The_Raft_of_the_Medusa_-_Louvre.jpg/1280px-The_Raft_of_the_Medusa_-_Louvre.jpg"
+imageCredit: "Théodore Géricault, <a href=\"https://commons.wikimedia.org/wiki/File:The_Raft_of_the_Medusa_-_Louvre.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cannibalism"
 lastUpdated: "2026-03-11"
@@ -77,6 +78,11 @@ In Ermangelung spezifischer Kannibalismus-Gesetze stützen sich US-Jurisdiktione
 
 **R v. Dudley and Stephens (1884):** Obwohl ein britischer Fall, beeinflusste diese Entscheidung das amerikanische Recht zum Überlebenskannibalismus tiefgreifend. Nachdem ihre Yacht gesunken war, töteten und aßen die Seeleute Thomas Dudley und Edwin Stephens den Schiffsjungen Richard Parker nach 20 Tagen auf See. Die Queen's Bench Division wies die Notstandsverteidigung zurück und stellte fest, dass die Tötung eines unschuldigen Lebens niemals durch Notstand gerechtfertigt werden kann. Dieses Prinzip wurde von amerikanischen Gerichten übernommen und bleibt die vorherrschende Auffassung.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/50/RichardParkerTombstone.jpg" alt="Gedenkstein für Richard Parker an der Jesus Chapel, Peartree Green, Southampton" loading="lazy" />
+<figcaption>Der Gedenkstein für den Schiffsjungen Richard Parker in Southampton, dessen Tötung auf See zu R v. Dudley and Stephens (1884) führte.<span class="credit">Hethurs ( talk ) 18:11, 22 May 2008 (UTC), <a href="https://commons.wikimedia.org/wiki/File:RichardParkerTombstone.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Jeffrey Dahmer (Wisconsin, 1992):** Vielleicht der berüchtigtste amerikanische Kannibalismus-Fall: Jeffrey Dahmer ermordete zwischen 1978 und 1991 17 Männer und Jungen und verzehrte Teile mehrerer Opfer. Dahmer wurde wegen Mordes, nicht wegen Kannibalismus, verfolgt, da Wisconsin kein spezielles Kannibalismus-Gesetz hat. Er wurde wegen 15 Morden verurteilt und zu fünfzehn aufeinanderfolgenden lebenslangen Haftstrafen verurteilt.
 
 **Albert Fish (New York, 1935):** Fish wurde wegen Mordes verurteilt und hingerichtet für die Entführung und Tötung der 10-jährigen Grace Budd, deren Überreste er teilweise verzehrte. Sein Prozess warf erhebliche Fragen zur Schuldunfähigkeit in Fällen mit kannibalischem Verhalten auf.
@@ -95,6 +101,11 @@ Deutschland hat kein spezielles Gesetz, das Kannibalismus unter Strafe stellt. D
 
 Der Fall Armin Meiwes ist der rechtlich bedeutendste Kannibalismus-Fall in der modernen europäischen Rechtsprechung. Im Jahr 2001 schaltete Meiwes eine Anzeige im Internet, in der er ein williges Opfer suchte, um es zu töten und zu verzehren. Bernd Jürgen Brandes antwortete und reiste am 9. März 2001 zu Meiwes' Haus in Rotenburg, wo Meiwes ihn mit dessen Einwilligung tötete und in den folgenden Monaten Teile seines Körpers verzehrte.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Landgericht_Kassel.jpg/1280px-Landgericht_Kassel.jpg" alt="Gebäude des Landgerichts Kassel" loading="lazy" />
+<figcaption>Das Landgericht Kassel verurteilte Armin Meiwes 2004 zunächst wegen Totschlags, bevor das Urteil in der Revision aufgehoben wurde.<span class="credit">Gerd Fahrenhorst, <a href="https://commons.wikimedia.org/wiki/File:Landgericht_Kassel.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **Erster Prozess (LG Kassel, 2004):** Das Landgericht Kassel verurteilte Meiwes wegen Totschlags (§ 212 StGB) anstelle von Mord (§ 211 StGB) zu acht Jahren und sechs Monaten Haft. Das Gericht argumentierte, dass die Einwilligung des Opfers, obwohl keine Verteidigung, das Element der "niedrigen Beweggründe" gemäß § 211 negierte.
 
 **BGH-Berufung (BGH 2 StR 35/05, 2005):** Der Bundesgerichtshof hob die Totschlagsverurteilung auf und verwies die Sache zur erneuten Verhandlung zurück, da das Untergericht bei der Analyse der Mordmerkmale geirrt habe. Der BGH stellte fest, dass die Tötung zur sexuellen Befriedigung (das Gericht stellte fest, dass Meiwes sexuell motiviert war) eine Tötung "zur Befriedigung des Geschlechtstriebs" darstellt, was ein aufgezähltes Mordmerkmal nach § 211 ist.
@@ -109,6 +120,11 @@ Der Fall Armin Meiwes ist der rechtlich bedeutendste Kannibalismus-Fall in der m
 | Sexuelle Motivation | Tötung zur Befriedigung des Geschlechtstriebs ist Mord nach § 211 |
 | Kannibalismus als Motiv | Nicht gesondert analysiert; in sexueller Motivation enthalten |
 | § 216 (Tötung auf Verlangen) | Gericht lehnte Anwendung ab; "Verlangen" des Opfers reduziert nicht zur Tötung auf Verlangen |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Gebäude des Bundesgerichtshofs in Karlsruhe" loading="lazy" />
+<figcaption>Der Bundesgerichtshof in Karlsruhe entschied 2005 (2 StR 35/05), dass die Tötung durch Meiwes die Mordmerkmale des § 211 StGB erfüllte.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Tötung auf Verlangen
 
@@ -127,6 +143,11 @@ Zusätzlich zu Tötungsanklagen ist die Schändung oder der Missbrauch einer Lei
 ### Europäischer Gerichtshof für Menschenrechte
 
 Obwohl kein EGMR-Fall sich direkt mit Kannibalismus befasst hat, etabliert die Rechtsprechung des Gerichts mehrere für die rechtliche Behandlung von Kannibalismus relevante Prinzipien:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Mit Pretty gegen Vereinigtes Königreich und Laskey, Jaggard und Brown gegen Vereinigtes Königreich begrenzte der Straßburger Gerichtshof die Bedeutung der Einwilligung bei schweren Körperverletzungen.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Artikel 2 -- Recht auf Leben:** Das Recht auf Leben nach Artikel 2 erlegt sowohl negative Verpflichtungen (Staaten dürfen Leben nicht willkürlich nehmen) als auch positive Verpflichtungen (Staaten müssen Leben schützen) auf. In Pretty v. United Kingdom (Beschwerde Nr. 2346/02, 2002) entschied der Gerichtshof, dass Artikel 2 nicht so ausgelegt werden kann, dass er ein Recht auf Tod verleiht, und dass Staaten nicht verpflichtet sind, Beihilfe zum Suizid zu erlauben. Daraus folgt, dass die Einwilligung in eine Tötung zum Zwecke des Kannibalismus kein Recht nach Artikel 2 schaffen würde, das die Staaten respektieren müssten.
 

@@ -4,7 +4,8 @@ name: "Staatshaftung für rechtswidrige Handlungen: Rechtsvergleichende Analyse"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Öffentliches Recht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg"
+imageCredit: "Gerd Eichmann, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sovereign_immunity"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ Staatshaftung -- die rechtliche Verantwortlichkeit des Staates und seiner Organe
 ### Rechtsrahmen
 
 Südkoreas Staatshaftungsregime spiegelt das verfassungsrechtliche Bekenntnis zur Rechtsstaatlichkeit und zum Schutz individueller Rechte gegen Staatsmacht wider, mit Wurzeln sowohl in der zivilrechtlichen Tradition als auch in der koreanischen Verfassungsrechtsprechung.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Der Oberste Gerichtshof Koreas, letzte Instanz für Staatshaftungsklagen nach dem Staatshaftungsgesetz." loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas, letzte Instanz für Staatshaftungsklagen nach dem Staatshaftungsgesetz.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Verfassungsgrundlage:** Artikel 29 Absatz 1 der Verfassung der Republik Korea (대한민국 헌법) bestimmt: „Hat eine Person durch eine rechtswidrige Handlung eines öffentlichen Bediensteten in Ausübung seiner Amtspflichten Schaden erlitten, kann sie unter den gesetzlich bestimmten Voraussetzungen vom Staat oder einer öffentlichen Körperschaft gerechte Entschädigung verlangen." Diese verfassungsrechtliche Garantie bildet die Grundlage des State Compensation Act.
 
@@ -77,6 +83,11 @@ Das Verfassungsgericht (헌법재판소) hat den Anwendungsbereich der Staatshaf
 
 Das Staatshaftungsregime der Vereinigten Staaten spiegelt die historische Entwicklung von absoluter Staatsimmunität zu einem System begrenzter Verzichte wider und schafft ein komplexes Geflecht bundes- und bundesstaatlicher Haftungsregeln.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="Das US-Kapitol; der Kongress verzichtete mit dem Federal Tort Claims Act von 1946 für viele unerlaubte Handlungen auf die bundesstaatliche Immunität." loading="lazy" />
+<figcaption>Das US-Kapitol; der Kongress verzichtete mit dem Federal Tort Claims Act von 1946 für viele unerlaubte Handlungen auf die bundesstaatliche Immunität.<span class="credit">Architect of the Capitol (derivative work: O.J.), <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Doktrin der Staatsimmunität:** Die Lehre, dass „der Souverän kein Unrecht tun kann", wurde aus dem englischen Common Law übernommen und als bundesrechtlicher Grundsatz in Cohens v. Virginia, 19 U.S. (6 Wheat.) 264 (1821), etabliert. Der Elfte Verfassungszusatz erstreckt die Staatsimmunität auf die Bundesstaaten und verbietet Klagen gegen Bundesstaaten vor Bundesgerichten durch ihre eigenen Bürger oder Bürger anderer Bundesstaaten (Hans v. Louisiana, 134 U.S. 1 (1890)).
 
 **Federal Tort Claims Act (FTCA, 28 U.S.C. Sections 1346(b), 2671-2680):** Der 1946 erlassene FTCA verzichtet auf die Staatsimmunität des Bundes für deliktische Ansprüche aus fahrlässigen oder rechtswidrigen Handlungen oder Unterlassungen von Regierungsangestellten im Rahmen ihrer Beschäftigung unter Umständen, unter denen die Vereinigten Staaten, wäre sie eine Privatperson, nach dem Recht des Tatorts haften würden.
@@ -94,6 +105,11 @@ Der FTCA enthält erhebliche Ausnahmen, die die Staatsimmunität bewahren:
 ### Section 1983 und qualifizierte Immunität
 
 **42 U.S.C. Section 1983:** Als Teil des Civil Rights Act von 1871 (Ku-Klux-Klan-Gesetz) erlassen, bietet Section 1983 einen Klagegrund gegen jede Person, die unter dem Anschein bundesstaatlichen Rechts eine andere Person ihrer durch die Verfassung und die Gesetze der Vereinigten Staaten gesicherten Rechte beraubt. Section 1983 ist das primäre Vehikel für verfassungsrechtliche Deliktsansprüche gegen Bundesstaats- und Kommunalbedienstete.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Der U.S. Supreme Court, der die Doktrin der qualified immunity für Klagen nach Section 1983 entwickelte." loading="lazy" />
+<figcaption>Der U.S. Supreme Court, der die Doktrin der qualified immunity für Klagen nach Section 1983 entwickelte.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Qualifizierte Immunität:** Der Supreme Court hat die Doktrin der qualifizierten Immunität als primäre Verteidigung für nach Section 1983 verklagte Regierungsbedienstete entwickelt. Nach dieser Doktrin haften Bedienstete nicht zivilrechtlich, es sei denn, sie haben „eindeutig etablierte" gesetzliche oder verfassungsmäßige Rechte verletzt, die einer vernünftigen Person bekannt gewesen wären (Harlow v. Fitzgerald, 457 U.S. 800 (1982)). Das „eindeutig etablierte" Erfordernis wurde streng ausgelegt, wobei der Gerichtshof einen hohen Grad an sachlicher Spezifität in der bestehenden Rechtsprechung verlangt (Ashcroft v. al-Kidd, 563 U.S. 731 (2011)). Die qualifizierte Immunität wurde von Wissenschaftlern, Befürwortern und einigen Richtern weitgehend kritisiert, übermäßige Gewaltanwendung und anderes schweres Fehlverhalten zu schützen, obwohl gesetzgeberische Vorschläge zur Modifizierung oder Abschaffung der Doktrin (wie das George Floyd Justice in Policing Act) nicht erlassen wurden.
 
@@ -155,6 +171,11 @@ Amtshaftungsansprüche werden vor den ordentlichen Zivilgerichten geltend gemach
 
 Artikel 41 der Europäischen Menschenrechtskonvention bestimmt: „Stellt der Gerichtshof fest, dass diese Konvention oder die Protokolle dazu verletzt worden sind, und gestattet das innerstaatliche Recht der Hohen Vertragspartei nur eine unvollkommene Wiedergutmachung für die Folgen dieser Verletzung, so spricht der Gerichtshof der verletzten Partei eine gerechte Entschädigung zu, wenn dies notwendig ist."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Umfang der gerechten Entschädigung:** Der EGMR kann zusprechen: (1) Vermögensschäden (materieller Verlust, der unmittelbar durch die Verletzung verursacht wurde); (2) immaterielle Schäden (seelisches Leid, Kummer, Frustration, Unannehmlichkeiten); und (3) Kosten und Auslagen (Anwaltskosten und andere im innerstaatlichen und Konventionsverfahren entstandene Kosten). Der Gerichtshof übt bei der Festsetzung der Beträge ein weites Ermessen nach Billigkeit und nicht nach strengen Kausalitätsgrundsätzen aus.
 
 **Wichtige Rechtsprechung:**
@@ -172,6 +193,11 @@ Artikel 13 verlangt, dass „jede Person, die in ihren in dieser Konvention aner
 ### EU-Recht -- Francovich-Grundsatz (Staatshaftung für Verstöße gegen EU-Recht)
 
 Die Entwicklung des Grundsatzes der Mitgliedstaatenhaftung für Verstöße gegen EU-Recht durch den EuGH stellt einen der bedeutendsten Beiträge zur Staatshaftungsdogmatik dar:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Der Gerichtshof der Europäischen Union, der in Francovich (1991) die Staatshaftung für Verstöße gegen das Unionsrecht begründete." loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union, der in Francovich (1991) die Staatshaftung für Verstöße gegen das Unionsrecht begründete.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Francovich gegen Italien (verbundene Rechtssachen C-6/90 und C-9/90, 1991):** Der Gerichtshof begründete, dass Mitgliedstaaten Einzelpersonen für Schäden entschädigen müssen, die durch das Versäumnis des Staates verursacht wurden, EU-Richtlinien umzusetzen. Der Gerichtshof entschied, dass Staatshaftung „dem System des Vertrages inhärent" und zur Gewährleistung der vollen Wirksamkeit des EU-Rechts erforderlich sei.
 

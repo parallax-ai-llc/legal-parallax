@@ -4,7 +4,8 @@ name: "Tenant Rights: Cross-Jurisdictional Comparison"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Comparative Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/32/Jamsil_Apartment_Complex_Phase_5_(5460805782).jpg"
+imageCredit: "InSapphoWeTrust from Los Angeles, California, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Jamsil_Apartment_Complex_Phase_5_(5460805782).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Renting"
 lastUpdated: "2026-03-11"
@@ -103,6 +104,11 @@ The United States has no comprehensive federal tenant protection statute. Federa
 - **Lindsey v. Normet, 405 U.S. 56 (1972):** The Supreme Court held that there is no federal constitutional right to housing and that the need for "decent shelter" does not require Oregon to provide it. This remains the foundational precedent limiting federal constitutional challenges to inadequate housing.
 - **Block v. Hirsh, 256 U.S. 135 (1921):** The Supreme Court upheld the constitutionality of rent control as a legitimate exercise of the police power, establishing the enduring principle that rent regulation does not per se constitute an unconstitutional taking.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="United States Supreme Court Building, Washington, D.C." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which vacated the CDC eviction moratorium in 2021 and upheld rent control in Block v. Hirsh (1921).<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -141,6 +147,11 @@ Notice periods for landlord terminations are among the longest in the world: thr
 - **BGH, VIII ZR 109/20 (12 January 2022):** The Federal Court of Justice ruled that landlords must disclose specific grounds for Eigenbedarf (personal need) terminations and that pretextual Eigenbedarf claims constitute fraud entitling the tenant to damages and reinstatement.
 - **BGH, VIII ZR 277/16 (22 November 2017):** Addressed the scope of the social hardship defense (§ 574), holding that advanced age and long duration of tenancy can constitute sufficient hardship to override a landlord's legitimate interest in termination, even for Eigenbedarf.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Federal Constitutional Court of Germany, Karlsruhe" loading="lazy" />
+<figcaption>The Federal Constitutional Court, which struck down Berlin's rent cap (Mietendeckel) in 2021.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU Framework
 
 ### Convention Articles
@@ -156,6 +167,11 @@ Notice periods for landlord terminations are among the longest in the world: thr
 - **Gladysheva v. Russia (2011, App. No. 7097/10):** The Court found a violation of Article 8 and Article 1 of Protocol No. 1 where a tenant was evicted from a flat she had purchased in good faith because of a prior fraudulent transaction in the property's chain of title, establishing that tenants and occupiers may have property rights enforceable against the state.
 - **FH v. Sweden (2024, App. No. 69311/17, admissibility decision):** The Court considered whether Sweden's failure to provide adequate social housing to a homeless family violated Article 8, contributing to the developing jurisprudence on positive obligations in housing.
 - **Bitto and Others v. Slovakia (2014, App. No. 30255/09):** Following the pilot judgment approach of Hutten-Czapska, the Court found that Slovakia's rent control system similarly violated landlord property rights by maintaining artificially low regulated rents.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="European Court of Human Rights building, Strasbourg" loading="lazy" />
+<figcaption>European Court of Human Rights building, Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Member State Obligations
 

@@ -4,7 +4,8 @@ name: "Lemon Laws: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Consumer Protection", "Automotive Law", "Commercial Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/BMW_F10_520d_Black_Sapphire_Metallic_%281%29.jpg/1280px-BMW_F10_520d_Black_Sapphire_Metallic_%281%29.jpg"
+imageCredit: "Damian B Oh, <a href=\"https://commons.wikimedia.org/wiki/File:BMW_F10_520d_Black_Sapphire_Metallic_(1).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lemon_law"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ The Ministry of Land, Infrastructure and Transport (국토교통부) administers
 ### Landmark Case: BMW Engine Fire Crisis (2018)
 
 The 2018 BMW engine fire crisis was a catalyzing event for Korean lemon law reform. Over 40 BMW vehicles (primarily the 520d model) caught fire due to defective EGR (exhaust gas recirculation) valves. The incidents caused widespread public alarm and led to a government ban on unrecalled BMW vehicles from road use -- an unprecedented measure. BMW Korea was fined 11.2 billion KRW, and the crisis accelerated implementation of the vehicle exchange and refund system.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/BMW_F10_520d_Black_Sapphire_Metallic_%284%29.jpg/1280px-BMW_F10_520d_Black_Sapphire_Metallic_%284%29.jpg" alt="A BMW 520d (F10), the model most affected by the 2018 EGR-related engine fires in Korea" loading="lazy" />
+<figcaption>A BMW 520d (F10), the model most affected by the 2018 EGR-related engine fires in Korea.<span class="credit">Damian B Oh, <a href="https://commons.wikimedia.org/wiki/File:BMW_F10_520d_Black_Sapphire_Metallic_(4).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## United States
 
@@ -140,6 +146,11 @@ The Bundesgerichtshof (BGH) has developed extensive case law on vehicle warranty
 
 **BGH, VIII ZR 94/13 (2015):** Held that a vehicle with a defective diesel particulate filter that cannot be repaired after two attempts entitles the buyer to withdraw from the contract.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="The Federal Court of Justice (BGH) in Karlsruhe, whose VIII Civil Senate decides vehicle-defect cases" loading="lazy" />
+<figcaption>The Federal Court of Justice (BGH) in Karlsruhe, whose VIII Civil Senate decides vehicle-defect cases.<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **BGH, VIII ZR 234/15 (2016):** Established that in cases of fraudulent concealment of defects by the seller, the buyer may withdraw immediately without granting a Nachfrist.
 
 **Diesel Emissions Scandal Cases:** The VW Dieselgate scandal (2015) generated thousands of German court cases. The BGH held in VIII ZR 225/17 (2020) that VW's use of illegal defeat devices constituted deliberate unethical conduct (sittenwidrige vorsätzliche Schädigung) under Section 826 BGB, entitling buyers to damages without the usual Gewährleistung framework.
@@ -169,6 +180,11 @@ Directive (EU) 2019/771 on certain aspects concerning contracts for the sale of 
 ### CJEU Jurisprudence
 
 **Quelle AG v. Bundesverband der Verbraucherzentralen (C-404/06, 2008):** The Court held that where a consumer good is replaced under the conformity guarantee, the seller cannot charge the consumer for use of the original defective good during the period before replacement. This decision was significant for vehicle warranty because it eliminated the usage compensation that German law previously required.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="The Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg.<span class="credit">Cédric Puisney from Brussels, Belgium, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Weber and Putz (Joined Cases C-65/09 and C-87/09, 2011):** The Court held that the seller must bear all costs of replacement, including the costs of removing the defective good and installing the replacement. The seller cannot refuse replacement solely because of disproportionate cost; instead, the seller may contribute an appropriate amount.
 

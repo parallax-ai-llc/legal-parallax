@@ -4,7 +4,8 @@ name: "수리권: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["재산법", "환경법", "천연자원법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Soyang_River_Dam_231207.jpg/1280px-Soyang_River_Dam_231207.jpg"
+imageCredit: "Youngjin, <a href=\"https://commons.wikimedia.org/wiki/File:Soyang_River_Dam_231207.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Water_right"
 lastUpdated: "2026-03-11"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-11"
 ### 지표수(하천법)
 
 하천법은 하천을 국가하천과 지방하천으로 분류한다. 모든 하천은 공공 재산으로 분류되며, 기본적 생활 용수를 넘어서는 하천수 이용은 관할 하천관리청의 허가를 필요로 한다. 이 법률은 가용 수량, 하류 사용자에 대한 영향, 환경 유량 요건, 신청자의 의도된 용도를 기준으로 평가되는 취수, 전환, 이용에 대한 허가 제도를 수립하고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7f/Han_River_aerial_view.jpg" alt="서울 한강 항공사진" loading="lazy" />
+<figcaption>서울을 가로지르는 한강. 하천법상 하천은 공물이며 물을 사용하려면 허가가 필요하다.<span class="credit">Brit in Seoul, <a href="https://commons.wikimedia.org/wiki/File:Han_River_aerial_view.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 지하수(지하수법)
 
@@ -89,6 +95,11 @@ lastUpdated: "2026-03-11"
 
 콜로라도강 유역에서 진행 중인 물 위기는 기후변화 하에서 선취권의 도전을 잘 보여준다. 1922년 콜로라도강 협약은 상류 유역(와이오밍, 콜로라도, 유타, 뉴멕시코)과 하류 유역(애리조나, 네바다, 캘리포니아) 주 사이에 강의 물을 분배하여, 연간 총 1,500만 에이커-피트를 배분하였으나 이는 강의 역사에서 비정상적으로 습윤했던 시기에 기초한 것이었다. 만성적 과다 배분, 장기 가뭄, 기후변화로 미드호와 파웰호가 역사적 최저 수위로 하락하여, 긴급 삭감 조치, 2023년 하류유역 보충환경영향평가서, 2026년 이후 운영 지침에 대한 지속적 협상이 진행되고 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Glen_Canyon_Dam%2C_Arizona.jpg/1280px-Glen_Canyon_Dam%2C_Arizona.jpg" alt="콜로라도강의 글렌캐니언 댐과 파월호" loading="lazy" />
+<figcaption>콜로라도강의 글렌캐니언 댐과 파월호. 파월호와 미드호의 수위 하락이 콜로라도강 위기의 핵심이다.<span class="credit">YosemiteYamper, <a href="https://commons.wikimedia.org/wiki/File:Glen_Canyon_Dam,_Arizona.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 연방 수자원법
 
 연방 수자원법은 Clean Water Act(33 U.S.C. Sections 1251-1387), Safe Drinking Water Act(42 U.S.C. Sections 300f-300j), Endangered Species Act(보호종에 대한 최소 유량 유지를 요구할 수 있음), 연방 유보 수리권(Winters 법리, 연방 보호구역 설정이 보호구역의 목적에 충분한 물을 묵시적으로 유보한다고 확립)을 통해 주 수리권에 중첩된다.
@@ -100,6 +111,11 @@ lastUpdated: "2026-03-11"
 독일은 모든 수자원을 국가 관리가 필요한 공공재로 취급하며, 이는 공공 수자원 거버넌스의 대륙 유럽 전통을 반영한다.
 
 **Wasserhaushaltsgesetz(WHG, 연방수자원법):** WHG는 1957년에 최초 제정되고 EU Water Framework Directive를 이행하기 위해 2009년에 포괄적으로 개정되어 수자원 관리의 연방 체계를 수립하였다. Grundgesetz 제72조 제3항은 연방정부에 수자원 관리에 대한 경합적 입법 권한을 부여하며, 각 주(Lander)는 각각의 주수법(Landeswassergesetze)을 통해 연방법을 이행하고 보충한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Bislicher_Insel_Niederrhein_%2849779269688%29.jpg/1280px-Bislicher_Insel_Niederrhein_%2849779269688%29.jpg" alt="라인강 하류 비슬리허 섬의 범람원" loading="lazy" />
+<figcaption>독일에 몇 남지 않은 자연 범람원 가운데 하나인 라인강 하류 비슬리허 섬.<span class="credit">Federal Waterways Engineering and Research Institute, <a href="https://commons.wikimedia.org/wiki/File:Bislicher_Insel_Niederrhein_(49779269688).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 수자원 이용 허가
 
@@ -141,6 +157,11 @@ Water Framework Directive(WFD)는 2000년 10월 23일에 채택되었으며, 모
 
 **Commission v. Germany (Nitrates)(Case C-543/16, 2018):** 법원은 독일이 농업 오염원으로부터의 질산염 수질 오염을 방지하기 위한 충분한 조치를 취하지 않아 Nitrates Directive 91/676/EEC에 따른 의무를 이행하지 못하였다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>베저강 사건(C-461/13)에서 물관리기본지침(WFD)상 수역 악화 금지 의무를 엄격하게 확립한 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Groundwater Directive(2006/118/EC)
 
 Groundwater Directive는 양호한 지하수 화학적 상태를 평가하기 위한 기준, 오염물질 농도의 상당한 상승 추세를 파악하기 위한 기준, 지하수로의 오염물질 유입을 방지하거나 제한하기 위한 조치를 수립한다. 회원국은 지하수 오염물질에 대한 기준치를 설정하고 지하수 수질 추세를 모니터링해야 한다.
@@ -156,6 +177,11 @@ ECHR는 여러 협약 조항에 따라 수자원 관련 문제를 다루었다:
 **Dubetska and Others v. Ukraine(Application No. 30499/03, 2011):** 법원은 국가가 산업 수질 오염으로부터 신청인의 주거 환경을 보호하지 못한 경우 제8조 위반을 인정하여, 제8조에 따른 국가의 적극적 의무가 삶의 질과 주거의 향유에 영향을 미치는 환경 오염에 대한 효과적 보호를 보장하는 것으로 확대된다고 판시하였다.
 
 **Hudorovic and Others v. Slovenia(Application Nos. 24816/14 and 25140/14, 2020):** 법원은 제8조에 따른 식수 및 위생 접근 문제를 다루어, 협약에 따른 명시적 물에 대한 권리는 없으나, 안전한 식수 및 위생에 대한 접근 부족은 사생활 및 가정생활의 향유에 영향을 미치는 경우 제8조에 해당할 수 있다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>물 접근권 청구가 협약 제8조를 근거로 제기되는 스트라스부르의 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

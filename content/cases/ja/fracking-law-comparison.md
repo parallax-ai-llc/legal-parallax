@@ -4,7 +4,8 @@ name: "水圧破砕：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["エネルギー法", "環境法", "天然資源"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Marcellus_Shale_Gas_Drilling_Tower_1.jpg/1280px-Marcellus_Shale_Gas_Drilling_Tower_1.jpg"
+imageCredit: "Ruhrfisch, <a href=\"https://commons.wikimedia.org/wiki/File:Marcellus_Shale_Gas_Drilling_Tower_1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hydraulic_fracturing"
 lastUpdated: "2026-03-11"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-11"
 ### 浦項地震と誘発地震
 
 水圧破砕とは直接関係ないが、2017年の浦項地震（マグニチュード5.4）――韓国で記録された2番目に強い地震――はフラッキングと類似の高圧流体注入技術を使用した高温岩体地熱発電（EGS）プロジェクトにより引き起こされた。政府調査は2019年に因果関係を確認し、浦項EGSプロジェクトの停止および地下流体注入に伴う誘発地震リスクに対する国民の認識の向上をもたらした。この事件は高圧地下流体注入を伴うあらゆる技術に対する国民の重大な懐疑を生み出した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Pohang_Heunghae_building-4.jpg/1280px-Pohang_Heunghae_building-4.jpg" alt="政府調査団が近くの地熱発電所との関連を認めた2017年の地震で被害を受けた浦項市興海邑の建物" loading="lazy" />
+<figcaption>政府調査団が近くの地熱発電所との関連を認めた2017年の地震で被害を受けた浦項市興海邑の建物<span class="credit">Sim1992, <a href="https://commons.wikimedia.org/wiki/File:Pohang_Heunghae_building-4.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 誘発地震に対する法的責任
 
@@ -119,6 +125,11 @@ lastUpdated: "2026-03-11"
 
 2014年1月、欧州委員会は大容量水圧破砕を用いた炭化水素（シェールガスなど）の探査・生産に関する最低原則についての非拘束的勧告を発出した。主要原則は以下のとおり：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧州委員会本部のベルレモン・ビル(ブリュッセル)" loading="lazy" />
+<figcaption>欧州委員会本部のベルレモン・ビル(ブリュッセル)<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 - 探査または生産のためのライセンス付与前の戦略的環境評価
 - 各プロジェクトの環境影響評価
 - 操業開始前の地下水、大気質、地震、生物多様性のベースラインモニタリング
@@ -147,6 +158,11 @@ lastUpdated: "2026-03-11"
 ### ECHRの環境権とフラッキング
 
 ECHRは水圧破砕を直接扱った事件を判決していないが、その環境権の判例法は適用可能な枠組みを提供している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所(人権宮)" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所(人権宮)<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Tatar v. Romania (Application No. 67021/01, 2009年)：** 裁判所は、ルーマニア当局が申請者の居住地付近でシアン化ナトリウムを使用する金鉱操業の環境リスクを適切に評価・軽減しなかったとして第8条違反を認定した。裁判所は、当局は潜在的に有害な活動を許可する前に環境リスクを評価し、関連する環境情報への公衆のアクセスを提供する義務があると判示した。
 

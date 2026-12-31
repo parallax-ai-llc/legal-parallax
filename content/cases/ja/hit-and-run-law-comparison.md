@@ -4,7 +4,8 @@ name: "ひき逃げ：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "交通法", "道路安全"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Gunpo_City_Hosu-ro_School_Zone_20240722.jpg/1280px-Gunpo_City_Hosu-ro_School_Zone_20240722.jpg"
+imageCredit: "LandAndTree, <a href=\"https://commons.wikimedia.org/wiki/File:Gunpo_City_Hosu-ro_School_Zone_20240722.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hit_and_run"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ lastUpdated: "2026-03-11"
 **大法院判決2012Do6141：** 裁判所は、現場に留まり救護を行う義務は事故が発生したことを認識した時点で直ちに生じ、運転者の傷害の重大性に関する主観的判断にかかわらないと判示した。歩行者がはねられたことを目撃した運転者は、傷害が軽微に見えたと主張しても責任を免れることはできない。
 
 **大法院判決2018Do10112：** 裁判所は、「逃走」（도주）は単に現場からの物理的離脱のみならず、身元の提示と救護という法的義務を回避する意図を要すると明確にした。近くの場所から救急サービスを呼ぶために一時的に現場を離れ、戻る意思がある運転者は、ひき逃げ犯罪を構成しない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの韓国大法院。" loading="lazy" />
+<figcaption>ソウルの韓国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 尹昌鎬法（2018年）
 
@@ -121,6 +127,11 @@ lastUpdated: "2026-03-11"
 
 **BGH 4 StR 230/17：** 裁判所は「関与」の範囲を明確にし、その位置が事故の原因となった駐車車両は、運転者が事故時に不在であったとしても「関与」しており、事故を知った時点で事後的な届出義務が生じると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="旧大公世子宮殿に置かれたカールスルーエのドイツ連邦通常裁判所（Bundesgerichtshof）。" loading="lazy" />
+<figcaption>旧大公世子宮殿に置かれたカールスルーエのドイツ連邦通常裁判所（Bundesgerichtshof）。<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### Verkehrsopferhilfe e.V.
 
 ドイツの交通被害者援助協会（Verkehrsopferhilfe e.V.）は、身元不明または無保険の運転者の被害者のための保証基金として機能している。ドイツで営業するすべての自動車保険会社からの拠出金で運営され、ひき逃げ事件で責任ある運転者を特定できない場合に、人身傷害および限定的な状況下での物的損害について被害者に補償を行う。
@@ -134,6 +145,11 @@ ECHRは、ひき逃げ事件を主に第2条（生命に対する権利）に基
 **Anna Todorova v. Bulgaria（申立番号23302/03、2009年）：** 裁判所は、ブルガリア当局が死亡ひき逃げ事件の効果的な捜査を行わなかった場合に第2条の手続的違反を認定した。捜査は重大な遅延、現場における法医学的証拠の確保の不備を特徴とし、最終的に加害者の不処罰という結果に至った。裁判所は、第2条に基づく手続的義務として、国家が事実を確定し、責任者の説明責任を果たし、適切な救済を提供できる効果的な司法制度を整備することを要求すると強調した。
 
 **Smiljanić v. Croatia（申立番号35983/14、2021年）：** 裁判所は手続的側面における第2条違反を認定し、クロアチア当局の死亡ひき逃げ事件の捜査が、証拠の収集・保全の不備、過度の遅延、および手続への被害者家族の実質的な参加の欠如により無効であったと判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の大法廷。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の大法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 道路交通に関するウィーン条約（1968年）
 

@@ -4,7 +4,8 @@ name: "器官捐献：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["医疗卫生法", "医学伦理", "移植法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Kidney_donor_cards%2C_England%2C_1971-1981_Wellcome_L0060508.jpg/1280px-Kidney_donor_cards%2C_England%2C_1971-1981_Wellcome_L0060508.jpg"
+imageCredit: "Wellcome Collection, <a href=\"https://commons.wikimedia.org/wiki/File:Kidney_donor_cards,_England,_1971-1981_Wellcome_L0060508.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Organ_donation"
 lastUpdated: "2026-03-11"
@@ -101,6 +102,11 @@ NOTA第274e条将人体器官"有偿转让"定为刑事犯罪，最高处5年监
 
 **Eurotransplant：** 德国参与Eurotransplant，这是一个为八个国家（德国、奥地利、比利时、克罗地亚、匈牙利、卢森堡、荷兰、斯洛文尼亚）服务的多国器官分配组织。Eurotransplant管理共享等待名单，根据医疗紧急程度、兼容性和等待时间分配器官。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/03/IntlOrgan.png" alt="欧洲器官交换组织覆盖范围地图" loading="lazy" />
+<figcaption>欧洲器官交换组织的覆盖范围：Eurotransplant(蓝)、Scandiatransplant(绿)、Balttransplant(深红)。<span class="credit">Gadren at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:IntlOrgan.png">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 活体捐献
 
 TPG第8条在严格条件下允许活体器官捐献：
@@ -131,11 +137,21 @@ Directive 2010/53/EU关于用于移植的人体器官质量和安全标准的指
 
 该公约于2015年3月25日开放签署，要求缔约国将未经有效同意的器官摘取、器官贩运以及对非法摘取器官的准备或保存定为犯罪。这是第一个专门针对器官贩运作为独立刑事犯罪的国际条约。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="斯特拉斯堡欧洲委员会总部欧洲宫" loading="lazy" />
+<figcaption>通过《打击人体器官贩运公约》的欧洲委员会总部——斯特拉斯堡欧洲宫。<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 欧洲人权法院
 
 **Petrova v. Latvia案（申请号4605/05，2014年6月24日判决）：** 法院认定违反了第8条，在拉脱维亚的推定同意制度下，未经申请人知悉或同意即从其已故儿子身上摘取了器官。法院裁定，虽然推定同意制度本身并不与公约不兼容，但必须包含充分的保障措施，包括关于该制度的可获取信息以及个人登记反对的有效机制。
 
 **Elberte v. Latvia案（申请号61243/08，2015年1月13日判决）：** 法院认定违反了第3条和第8条，未经申请人知情同意即从其已故丈夫身上摘取了组织。法院强调，从已故者身上摘取器官或组织涉及近亲属的权利，需要具有明确且可获取程序的法律框架。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧洲人权法院审判庭" loading="lazy" />
+<figcaption>欧洲人权法院审判庭，该院在Petrova v. Latvia和Elberte v. Latvia案中就未经亲属知情摘取器官和组织作出裁决。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 器官分配伦理
 

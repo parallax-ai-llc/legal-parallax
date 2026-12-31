@@ -4,7 +4,8 @@ name: "부당이득과 원상회복: 다국가 비교"
 date: "2026-03-16"
 nationality: "세계"
 occupation: ["법적 분석", "비교법", "채권법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/BGB_von_1896.jpg/1280px-BGB_von_1896.jpg"
+imageCredit: "Elleff Groom, <a href=\"https://commons.wikimedia.org/wiki/File:BGB_von_1896.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Unjust_enrichment"
 lastUpdated: "2026-03-16"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-16"
 
 **무효 계약과 쌍방 원상회복:** 계약이 무효이거나 취소된 경우, 대법원은 양 당사자가 각자의 급부의 반환에 대한 부당이득 청구권을 가진다고 판시했다. 법원은 유형적 재산의 인도가 아닌 용역을 제공한 당사자가 그 용역의 객관적 가치를 회수할 수 있는지 또는 상대방이 실제로 받은 이익만 회수할 수 있는지의 복잡한 쟁점을 다루었다(대법원 2003다24215 판결).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원." loading="lazy" />
+<figcaption>서울 서초동의 대법원.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **부당이득과 부동산 등기:** 한국 부당이득법의 상당 부분은 부동산이 진정한 소유자가 아닌 자의 명의로 등기된 상황에 관한 것이다. 대법원은 진정한 소유자가 아닌 등기 명의인이 등기된 명의를 부당이득으로 보유한다고 일관되게 판시했으며, 진정한 소유자는 물권적 청구와 함께 또는 이에 갈음하여 등기이전청구로서 부당이득 청구를 할 수 있다.
 
 **삼각관계:** 이득이 3자간에 관련되는 경우(예: A가 C의 지시로 B에게 지급하거나, A의 재산이 C의 불법행위를 통해 B에게 이전되는 경우), 대법원은 어떤 당사자가 어떤 상대방에 대해 부당이득 청구권을 가지는지를 결정하는 규칙을 발전시켜, 독일의 Dreipersonenverhältnis 이론을 참고하면서 한국의 상황에 맞게 적용했다.
@@ -89,6 +95,11 @@ lastUpdated: "2026-03-16"
 ### 부당이득 환수
 
 미국법은 이득 환수 -- 원고의 손실이 아닌 피고의 이익으로 원상회복을 측정하는 것 -- 를 독자적으로 제공한다. *Snepp v. United States*, 444 U.S. 507 (1980)에서 대법원은 비밀유지 계약을 위반하여 출판한 전직 CIA 요원의 책 수익에 의제신탁을 부과했으며, 이는 정부의 손실이 아닌 요원의 인세로 측정되었다. 이득 환수는 고의적 불법행위, 수탁의무 위반, 특정 지적재산권 침해에 이용 가능하다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="미국 연방대법원. Snepp v. United States(1980)에서 전직 CIA 요원의 저서 수익에 의제신탁을 인정했다." loading="lazy" />
+<figcaption>미국 연방대법원. Snepp v. United States(1980)에서 전직 CIA 요원의 저서 수익에 의제신탁을 인정했다.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 독일
 
@@ -126,6 +137,11 @@ BGB 제812조부터 제822조에 따른 독일 부당이득법(Bereicherungsrech
 
 연방대법원은 Leistungskondiktion의 우선성과 이득 청구가 급여 연쇄를 따라야 한다는 원칙에 의해 안내받으며, 3자간 이득 상황에 대한 정교한 규칙을 발전시켰다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="카를스루에의 연방대법원(Bundesgerichtshof). 3자 간 부당이득 관계의 법리를 판례로 발전시켜 왔다." loading="lazy" />
+<figcaption>카를스루에의 연방대법원(Bundesgerichtshof). 3자 간 부당이득 관계의 법리를 판례로 발전시켜 왔다.<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **지시 사안(Anweisungsfälle):** A가 B에게 C에 대한 지급을 지시한 경우, 연방대법원은 이를 두 가지 급여를 수반하는 것으로 취급한다: "대가관계"(Deckungsverhältnis)에서 A의 C에 대한 급여(B를 통한), "출연관계"(Valutaverhältnis)에서 A의 B에 대한 급여. 지시에 하자가 있으면 C는 A에게(B가 아닌) 이득을 반환해야 하고; 출연관계에 하자가 있으면 B는 A에 대해 청구해야 한다.
 
 **이중 하자 사안(Doppelmangel):** 지시와 기초 채무 모두에 하자가 있는 경우, 연방대법원은 일반적으로 Leistungskondiktion이 급여 연쇄를 따른다는 원칙을 유지하지만, 부당한 결과를 피하기 위해 직접청구(Durchgriffskondiktion)가 필요한 경우에는 예외가 적용된다.
@@ -136,6 +152,11 @@ BGB 제812조부터 제822조에 따른 독일 부당이득법(Bereicherungsrech
 
 유럽인권재판소는 주로 국가 행위와 재산 반환의 맥락에서 부당이득 원칙을 다루어 왔다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Strasbourg-_European_Court_of_Human_Rights.jpg/1280px-Strasbourg-_European_Court_of_Human_Rights.jpg" alt="스트라스부르 유럽인권재판소의 법정." loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정.<span class="credit">CherryX, <a href="https://commons.wikimedia.org/wiki/File:Strasbourg-_European_Court_of_Human_Rights.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **국가 이득과 재산:** *Stran Greek Refineries and Stratis Andreadis v. Greece* (신청 번호 13427/87, 1994)에서, 법원은 그리스가 국가에 신청인에 대한 보상금 지급을 요구했을 중재 판정을 소급적으로 무효화한 것이 제1의정서 제1조 위반을 구성한다고 판시하여, 계약상 합의된 보상을 지급하지 않으면서 국가가 이익을 보유하는 것이 비례적이지 않다는 것을 사실상 인정했다.
 
 **전환기 국가에서의 재산 반환:** 법원은 구 공산주의 정권 하에서 몰수된 재산의 반환을 광범위하게 다루면서, 국가가 반환 제도를 설계하는 데 넓은 재량 여지를 가지지만 그 제도가 비례적으로 운용되어야 하며 개인에게 과도한 부담을 지워서는 안 된다고 판시했다. *Broniowski v. Poland* (신청 번호 31443/96, 대재판부, 2004)에서, 법원은 부크강 너머 영토에서 이주한 사람들에 대한 보상적 재산에 대한 법률상 권리를 이행하지 못한 폴란드의 체계적 위반을 확인했다.
@@ -143,6 +164,11 @@ BGB 제812조부터 제822조에 따른 독일 부당이득법(Bereicherungsrech
 ### EU 부당이득 체계
 
 **Rome II Regulation (EC) No. 864/2007, 제10조:** 부당이득에서 발생하는 비계약적 채무에 대한 준거법 규칙을 확립한다. 채무가 계약 등 기존 관계와 관련하여 발생하는 경우, 그 관계를 규율하는 법이 적용된다. 그렇지 않은 경우, 적용법은 (1) 당사자의 공통 상거소지법; 또는 (2) 이득이 발생한 국가의 법에 의해 결정되며; 명백히 더 밀접한 관련이 있는 예외 조항이 적용된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg" alt="룩셈부르크의 유럽사법재판소(CJEU)." loading="lazy" />
+<figcaption>룩셈부르크의 유럽사법재판소(CJEU).<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **소비자 보호 원상회복:** 불공정계약조항지침(93/13/EEC)에 따라 불공정 계약 조항이 무효화된 후, 유럽사법재판소는 소비자가 불공정 조항에 따라 지급한 금액의 원상회복을 받을 권리가 있다고 판시했다. *Banco Español de Crédito* (Case C-618/10, 2012) 및 후속 사건에서, 유럽사법재판소는 국내 법원이 불공정 조항이 존재하지 않았더라면 소비자가 처했을 법적 및 사실적 상황의 회복을 포함하여 효과적인 원상회복을 보장해야 한다는 원칙을 발전시켰다.
 

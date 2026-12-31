@@ -4,7 +4,8 @@ name: "Bills of Exchange: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Negotiable Instruments Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Promissory_Note_1774.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "Broderick, Thomas, <a href=\"https://commons.wikimedia.org/wiki/File:Promissory_Note_1774.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bill_of_exchange"
 lastUpdated: "2026-03-16"
@@ -13,6 +14,11 @@ lastUpdated: "2026-03-16"
 ## Summary
 
 Bills of exchange and negotiable instruments -- written orders by which one party (the drawer) directs another party (the drawee) to pay a specified sum to a third party (the payee) or to the bearer -- have been fundamental to commercial law since medieval merchant banking, and their regulation reveals deep structural differences between common law and civil law traditions. South Korea governs bills of exchange and promissory notes through the Bills of Exchange and Promissory Notes Act (어음법, Act No. 1001, enacted January 20, 1962), which is directly modeled on the Geneva Uniform Law on Bills of Exchange and Promissory Notes (1930 Geneva Conventions), supplemented by the Cheque Act (수표법) for cheques and the Electronic Bills of Exchange Act (전자어음의 발행 및 유통에 관한 법률, 2004) for electronic instruments. The United States governs negotiable instruments through Article 3 of the Uniform Commercial Code (U.C.C. §§ 3-101 to 3-605), as revised in 1990 and adopted in all fifty states, together with Article 4 (Bank Deposits and Collections), representing the Anglo-American common law tradition that developed independently from the Geneva system. Germany's Wechselgesetz (WG, Act on Bills of Exchange, originally enacted June 21, 1933) implements the Geneva Uniform Law directly, providing the continental European model that influenced both Korean and Japanese negotiable instruments law, while the Scheckgesetz (ScheckG, 1933) governs cheques under the Geneva Uniform Law on Cheques. The European Union has not harmonized negotiable instruments law, leaving member states to apply either the Geneva Uniform Law system or common law principles, though the ECHR protects rights arising from negotiable instruments as possessions under Article 1 of Protocol No. 1.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg/1280px-Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg" alt="Palais des Nations in Geneva" loading="lazy" />
+<figcaption>The Palais des Nations in Geneva, built for the League of Nations, under whose auspices the 1930 and 1931 Geneva Conventions on bills of exchange and cheques were concluded.<span class="credit">MediaSociety, <a href="https://commons.wikimedia.org/wiki/File:Palais_des_Nations,_United_Nations,_Geneva.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Table
 
@@ -178,6 +184,11 @@ German procedural law provides an expedited enforcement procedure for bills of e
 - Provides for provisional enforcement (vorläufige Vollstreckbarkeit) without security
 - The debtor may pursue a Nachverfahren (subsequent proceedings) to raise additional defenses
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="Federal Court of Justice of Germany in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe, Germany's highest court in civil and criminal matters.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Significance:** The Wechselprozess exemplifies the principle that negotiable instruments serve a circulation function (Umlaufsfunktion) that requires rapid and reliable enforcement.
 
 ### Decline of Bills of Exchange in Practice
@@ -210,6 +221,11 @@ The European Union has not harmonized the law of negotiable instruments, reflect
 **Rights Under Negotiable Instruments as "Possessions":**
 
 The ECHR has addressed negotiable instruments primarily through the lens of Article 1 of Protocol No. 1 (protection of property) and Article 6(1) (right to a fair hearing).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="Courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>The main courtroom of the European Court of Human Rights in Strasbourg, where the Convention case law cited here was decided.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Stran Greek Refineries and Stratis Andreadis v. Greece (Application No. 13427/87, ECtHR Judgment of December 9, 1994):** While concerning an arbitral award rather than a negotiable instrument directly, the Court established that a confirmed debt claim -- including claims arising from negotiable instruments -- constitutes a "possession" within the meaning of Article 1 of Protocol No. 1.
 

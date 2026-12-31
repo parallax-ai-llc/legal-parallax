@@ -4,7 +4,8 @@ name: "所得税：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["税法", "財政政策", "歳入法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Form_1040%2C_1941.jpg/1280px-Form_1040%2C_1941.jpg"
+imageCredit: "U.S. Internal Revenue Service, <a href=\"https://commons.wikimedia.org/wiki/File:Form_1040,_1941.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Income_tax"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の所得税制度は主に所得税法（소득세법、法律第14389号）により規律され、1949年の最初の制定以来多数回改正されている。同法は所得を8つのカテゴリーに分類している：利子、配当、事業、給与、年金、およびその他の所得を包含する総合所得（종합소득）、退職所得（퇴직소득）、および譲渡所得（양도소득）。国税基本法（국세기본법）は所得税を含むすべての国税に適用される一般的な手続および行政上の規則を定めている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service%28NTS%29.jpg/1280px-South_Korea_National_Tax_Service%28NTS%29.jpg" alt="韓国国税庁" loading="lazy" />
+<figcaption>所得税法に基づく所得税を執行する韓国国税庁。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 累進税率表
 
@@ -61,6 +67,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 米国の連邦所得税は、1913年2月3日に批准された合衆国憲法修正第16条により授権されている。同条は「連邦議会は、いかなる源泉から生じた所得に対しても、各州間の配分によらず、税を賦課徴収する権限を有する」と定める。1986年の内国歳入法典（26 U.S.C.）が継続的に改正されつつ法律上の根拠を提供し、財務省内の内国歳入庁（IRS）が管理する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Internal_Revenue_Service_Building.jpg" alt="ワシントンD.C.の内国歳入庁（IRS）ビル" loading="lazy" />
+<figcaption>内国歳入法典に基づく連邦所得税を執行するワシントンD.C.の内国歳入庁（IRS）本部。<span class="credit">Wallstreethotrod at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Internal_Revenue_Service_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 連邦税率表（2017年減税・雇用法）
 
@@ -96,6 +107,11 @@ lastUpdated: "2026-03-11"
 
 ドイツは所得税法（Einkommensteuergesetz, EStG）に基づき所得税を課しており、同法はドイツに居住する（無制限納税義務、unbeschränkt steuerpflichtig）またはドイツ源泉所得を有する（制限納税義務、beschränkt steuerpflichtig）個人（natürliche Personen）に適用される。同法は7つの所得カテゴリー（Einkunftsarten）を区別している：農林業所得（Land- und Forstwirtschaft）、営業所得（Gewerbebetrieb）、自由職業所得（selbständige Arbeit）、給与所得（nichtselbständige Arbeit）、資本所得（Kapitalvermögen）、賃貸料・ロイヤルティ所得（Vermietung und Verpachtung）、およびその他の所得（sonstige Einkünfte）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Bundesfinanzhof_M%C3%BCnchen_2.jpg/1280px-Bundesfinanzhof_M%C3%BCnchen_2.jpg" alt="ミュンヘンの連邦財政裁判所" loading="lazy" />
+<figcaption>ドイツの租税事件の最上級裁判所であるミュンヘンの連邦財政裁判所（Bundesfinanzhof）。<span class="credit">Ricardalovesmonuments, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_M%C3%BCnchen_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 税率構造
 
 ドイツは離散的な税率区分ではなく、独自の累進税率計算式を用いている。税率は基礎控除額（Grundfreibetrag）11,604ユーロ（2024年）を超える課税所得に対して14パーセント（Eingangssteuersatz）から始まり、2つのゾーンを通じて線形的に増加し、約66,761ユーロで42パーセントの最高税率に達する。277,826ユーロを超える課税所得には45パーセントの付加税率（Reichensteuersatz、いわゆる「富裕税」）が適用される。所得税額の5.5パーセントの連帯付加税（Solidaritätszuschlag）は2021年1月1日から約90パーセントの納税者について実質的に廃止されたが、高所得者には引き続き適用される。
@@ -108,6 +124,11 @@ lastUpdated: "2026-03-11"
 
 被用者は賃金税制度を通じて源泉徴収される。被用者は婚姻状況およびその他の要素に基づき6つの税率区分（Steuerklassen I～VI）のいずれかに割り当てられる。雇用主は公表された税率表に基づき賃金税を天引きし、税務署（Finanzamt）に納付する。賃金税は独立した税ではなく、年間所得税額の前払いである。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Bamberg_Finanzamt_9151752.jpg/1280px-Bamberg_Finanzamt_9151752.jpg" alt="バンベルクの税務署（Finanzamt）" loading="lazy" />
+<figcaption>バンベルクの税務署（Finanzamt）。ドイツの税務署が所得税を賦課し、賃金税（Lohnsteuer）は雇用主が源泉徴収する。<span class="credit">Ermell, <a href="https://commons.wikimedia.org/wiki/File:Bamberg_Finanzamt_9151752.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR・EU
 
 ### 直接課税に関するEU枠組み
@@ -115,6 +136,11 @@ lastUpdated: "2026-03-11"
 直接課税は補完性の原則に基づき主として加盟国の主権の範囲内にあるが、EUはいくつかのメカニズムを通じて重大な影響力を行使している：
 
 **自由移動による制約：** CJEUは四つの基本的自由を妨げる加盟国の所得税規定を制限する広範な判例法を発展させてきた。Schumacker事件（C-279/93、1995年）では、裁判所はドイツが同国で勤務するベルギー居住者に対し、その所得の実質的にすべてがドイツで得られているにもかかわらず、ドイツ居住者に認められる人的控除を否定したことが労働者の自由移動に違反すると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>基本的自由に関する判例で加盟国の直接税課税を制約してきた欧州連合司法裁判所（CJEU）。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **租税回避防止指令（ATAD I）――指令 2016/1164：** 2016年7月12日採択。ATAD Iは加盟国に5つの租税回避防止措置の実施を義務付けている：利子制限規則、出国課税、一般的租税回避防止規則（GAAR）、外国子会社合算税制（CFC規則）、およびハイブリッド・ミスマッチに対処する規則。
 

@@ -4,7 +4,8 @@ name: "간통법: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사"
 occupation: ["법제사", "비교법", "가족법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Statue-Augustus.jpg/1280px-Statue-Augustus.jpg"
+imageCredit: "Till Niermann, <a href=\"https://commons.wikimedia.org/wiki/File:Statue-Augustus.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adultery"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-16"
 - **석판 A, 법률 13:** 아내가 남자의 집에 가서 그가 그녀가 기혼임을 알면서 성교한 경우, 남자와 여자 모두 사형에 처해야 한다.
 - **석판 A, 법률 15:** 남자가 다른 남자를 자신의 아내와 함께 발견하고, 침해된 남편이 둘 다 죽이면 죄가 없다. 그가 그들을 왕이나 판관 앞에 데려가 사건을 증명하면, 왕은 남편이 적절하다고 판단하는 대로 둘 다 처벌할 수 있다 -- 남편이 아내를 사형에 처하면 남자도 사형에 처해야 하고; 아내의 코를 자르면 남자를 거세하고 얼굴을 훼손해야 한다. 이 법은 남편에게 처벌을 결정할 권한을 부여했으나, 두 범죄자에게 부과되는 처벌 사이에 비례성을 요구했다.
 - **석판 A, 법률 16:** 여자의 동의는 무관했다 -- 남자가 그녀의 동의 하에 다른 남자의 아내와 성교한 경우에도, 그녀의 의사에 반하여 한 것처럼 책임을 졌다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="아내와 그 정부의 간통을 처벌한 조항을 담은 함무라비 법전 비석." loading="lazy" />
+<figcaption>아내와 그 정부의 간통을 처벌한 조항을 담은 함무라비 법전 비석.<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 이집트 간통법
 
@@ -107,6 +113,11 @@ lastUpdated: "2026-03-16"
 7. 절도(竊盗)
 
 다만, 법전은 "삼불거"(三不去, san buqu) 조건도 규정했다: 시부모를 위해 3년상을 치른 경우, 결혼 후 집안이 부유해진 경우, 또는 돌아갈 가족이 없는 경우에는 아내를 이혼할 수 없었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/54/Confucius_Tang_Dynasty.jpg" alt="당나라 화가 오도자의 작품으로 전하는 공자 강학도." loading="lazy" />
+<figcaption>당나라 화가 오도자의 작품으로 전하는 공자 강학도.<span class="credit">Wu Daozi, <a href="https://commons.wikimedia.org/wiki/File:Confucius_Tang_Dynasty.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 한국 법적 전통
 
@@ -174,6 +185,11 @@ lastUpdated: "2026-03-16"
 - **서고트 법전 (Fuero Juzgo, 654년):** Title III, v는 현행범으로 간통한 아내를 발견한 남편이 둘 다 죽이면(한 명만이 아닌) 처벌 없이 아내와 상간자를 모두 죽일 수 있도록 허용했다.
 - **보마누아르, Coutumes de Beauvaisis (약 1283년):** 보베지(Beauvaisis) 지역에서 간통에 대한 처벌에 공개적 모욕 의식이 포함되었음을 기록했다: 유죄 당사자들이 때때로 함께 묶인 채 벌거벗고 거리를 행진했다.
 - **카롤리나 형사법전 (Constitutio Criminalis Carolina, 1532):** 제120조가 간통을 다루어, 체형과 가중된 경우 사형을 규정했다. 다만, 집행은 불균등했으며, 16세기까지 대부분의 관할권이 벌금과 공개 참회로 전환했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Gratian.jpg" alt="13세기 필사본에 그려진 『그라티아누스 교령집』(1140년경)의 편찬자 그라티아누스." loading="lazy" />
+<figcaption>13세기 필사본에 그려진 『그라티아누스 교령집』(1140년경)의 편찬자 그라티아누스.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Gratian.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 처벌적 구경거리
 

@@ -4,7 +4,8 @@ name: "婚姻财产：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["家庭法", "财产法", "民法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Community_property"
 lastUpdated: "2026-03-11"
@@ -125,6 +126,11 @@ UPMAA（2012年）取代了《统一婚前协议法》（UPAA，1983年），为
 
 **《民法典》第1363条：** 如果配偶未通过婚姻协议约定不同的制度，则适用增益共同体。尽管其名称为"增益共同体"，但这在婚姻期间并非共同财产制度。每位配偶保留各自财产的独立所有权和管理权。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="卡尔斯鲁厄的联邦最高法院(BGH)" loading="lazy" />
+<figcaption>卡尔斯鲁厄的联邦最高法院(BGH)<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **增益均等化（Zugewinnausgleich）：** 在制度终止时（离婚、死亡或约定终止），计算每位配偶在婚姻期间的增益（Zugewinn）：
 
 | 步骤 | 计算 |
@@ -172,6 +178,11 @@ UPMAA（2012年）取代了《统一婚前协议法》（UPAA，1983年），为
 ### 欧洲人权法院判例法
 
 **Pla和Puncernau诉安道尔案（申请号69498/01，2004年7月13日）：** 法院认定在区分婚生子女和非婚生子女的继承规则的歧视性适用中，违反了第14条与第8条。虽然主要是继承案件，但对子女的婚姻财产权利有影响。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院审判庭<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Belli和Arquier-Martinez诉瑞士案（申请号65550/13，2018年12月11日）：** 法院处理了婚姻财产清算不公平的主张，但宣布不予受理，确认《议定书第1号》第1条可适用于财产分割请求，但各国在设计其财产制度方面享有广泛的裁量余地。
 

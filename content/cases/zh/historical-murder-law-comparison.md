@@ -4,7 +4,8 @@ name: "杀人法：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "刑法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/17/Microcosm_of_London_Plate_058_-_Old_Bailey_edited.jpg"
+imageCredit: "Thomas Rowlandson and Augustus Pugin, <a href=\"https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_058_-_Old_Bailey_edited.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/History_of_criminal_law"
 lastUpdated: "2026-03-16"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-16"
 - **法条153**：若一妇女为了另一男人而致使其丈夫死亡，她应被刺刑处死——反映了对配偶杀人的严惩以及美索不达米亚社会的父权结构。
 
 **赫梯法（约公元前1650-1500年）**：赫梯处理杀人的方式比巴比伦更倾向赔偿。赫梯法对大多数杀人规定支付人口（奴隶）而非死刑。法条一规定："若任何人在争吵中杀死一男人或一女人，他应将死者送葬并给予四口人，不论男女，并须负责其家产。"法条三将此减为如果被害人是奴隶则给予两口人。赫梯人也区分愤怒中的杀人（争吵中的杀人）和预谋杀人，但在许多情况下两者均以赔偿而非死刑处理。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="《汉谟拉比法典》石碑（约公元前1754年），卢浮宫。" loading="lazy" />
+<figcaption>《汉谟拉比法典》石碑（约公元前1754年），卢浮宫。<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 埃及杀人法
 
@@ -86,6 +92,11 @@ lastUpdated: "2026-03-16"
 ### 优士丁尼的法典化
 
 《国法大全》（Corpus Juris Civilis，公元529-534年）整合了罗马杀人法。《学说汇纂》48.8汇集了Lex Cornelia的主要文本。优士丁尼的Novel 134（公元556年）加强了故意和意外杀人的区分，《法学阶梯》（4.18.5）为学生概述了杀人法，强调该法规不仅涵盖杀人者，也涵盖以杀人意图携带武器者。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Meister_von_San_Vitale_in_Ravenna_003.jpg/1280px-Meister_von_San_Vitale_in_Ravenna_003.jpg" alt="查士丁尼一世及其朝臣，拉文纳圣维塔莱教堂马赛克（约547年）。" loading="lazy" />
+<figcaption>查士丁尼一世及其朝臣，拉文纳圣维塔莱教堂马赛克（约547年）。<span class="credit">Meister von San Vitale in Ravenna, <a href="https://commons.wikimedia.org/wiki/File:Meister_von_San_Vitale_in_Ravenna_003.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 东亚法
 
@@ -172,6 +183,11 @@ lastUpdated: "2026-03-16"
 
 **上帝和平与上帝休战运动（十至十一世纪）**：教会通过上帝和平运动（989年沙鲁宗教会议、990年勒皮宗教会议，禁止对神职人员、商人、妇女和农民施暴）和上帝休战运动（禁止在圣季和每周指定日期作战）寻求限制私人战争。这些运动代表了从私人复仇到公共刑法的关键过渡。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Lex_Salica_%28MS_4404%29_01.jpg/1280px-Lex_Salica_%28MS_4404%29_01.jpg" alt="规定杀人赔偿金（偿命金）的《萨利克法》抄本（法国国家图书馆）。" loading="lazy" />
+<figcaption>规定杀人赔偿金（偿命金）的《萨利克法》抄本（法国国家图书馆）。<span class="credit">Bibliothèque nationale de France, <a href="https://commons.wikimedia.org/wiki/File:Lex_Salica_(MS_4404)_01.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 封建法和教会法
 
 **教会法与杀人**：中世纪教会对涉及神职人员的杀人案主张管辖权（神职特权），并发展出自己的忏悔制度。格拉提安《教令集》（约1140年）汇编了教父和教规关于杀人的权威文献。第二十三案讨论了战争中的杀人是否有罪，结论是在合法权威命令下的正义战争中的杀人是允许的。第四次拉特兰公会议（1215年）禁止神职人员参与神判和司法决斗，加速了杀人案件中向理性证据的转变。
@@ -198,6 +214,11 @@ lastUpdated: "2026-03-16"
 - **犯罪杀人**：布拉克顿进一步细分为故意（出于意图或预谋）和非故意。
 
 布拉克顿将犯意（mens rea，"有罪的心灵"）概念引入英格兰法律，借鉴了罗马法的voluntas spectatur原则。他的格言"actus non facit reum nisi mens sit rea"（行为不使人有罪，除非心灵有罪）成为普通法刑事原则的基石。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b3/Bracton%2C_Henry_de_%E2%80%93_De_legibus_Angliae%2C_13th-century_%E2%80%93_BEIC_11560027.jpg" alt="13世纪布拉克顿《论英格兰的法律与习惯》抄本。" loading="lazy" />
+<figcaption>13世纪布拉克顿《论英格兰的法律与习惯》抄本。<span class="credit">Bracton, Henry de, <a href="https://commons.wikimedia.org/wiki/File:Bracton,_Henry_de_%E2%80%93_De_legibus_Angliae,_13th-century_%E2%80%93_BEIC_11560027.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 谋杀与非预谋杀人的发展
 

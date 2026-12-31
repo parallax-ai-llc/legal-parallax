@@ -4,7 +4,8 @@ name: "Kodifikationsbewegung: Ein historischer Rechtsvergleich"
 date: "2026-03-16"
 nationality: "Historisch"
 occupation: ["Rechtsgeschichte", "Rechtsvergleichung", "Rechtsphilosophie"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Code_civil_des_Fran%C3%A7ais_%281804%29.jpg/1280px-Code_civil_des_Fran%C3%A7ais_%281804%29.jpg"
+imageCredit: "De l'Imprimiere de la République, <a href=\"https://commons.wikimedia.org/wiki/File:Code_civil_des_Fran%C3%A7ais_(1804).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Codification_(law)"
 lastUpdated: "2026-03-16"
@@ -30,6 +31,11 @@ Die Kodifikationsbewegung -- das systematische Bestreben, das Recht eines bestim
 
 Der Drang, das Recht schriftlich niederzulegen, ist so alt wie die Zivilisation selbst. Zu den frühesten bekannten Gesetzbüchern gehören:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="Basaltstele mit dem Codex Hammurapi im Louvre" loading="lazy" />
+<figcaption>Der Codex Hammurapi auf dieser babylonischen Stele im Louvre gehört zu den ältesten bekannten Gesetzessammlungen.<span class="credit">anonymous, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 - **Codex Ur-Nammu** (ca. 2100-2050 v. Chr.): Das älteste bekannte Gesetzbuch, von Ur-Nammu, König der Dritten Dynastie von Ur, verkündet, enthält Bestimmungen zum Familienrecht, zur Sklaverei und zu Körperverletzungen, wobei Geldstrafen frühere körperliche Strafen ersetzten.
 - **Codex Lipit-Ischtar** (ca. 1934-1924 v. Chr.): Ein sumerisches Gesetzbuch aus der Stadt Isin.
 - **Gesetze von Eschnunna** (ca. 1930 v. Chr.): Ein akkadisches Gesetzbuch, das Hammurapi vorausging.
@@ -44,6 +50,11 @@ Die antike griechische Gesetzgebung (nomothesia) brachte bemerkenswerte gesetzge
 ### Römische Kodifikation
 
 Die Auseinandersetzung des römischen Rechts mit der Kodifikation war komplex. Die Zwölftafelgesetze (ca. 450 v. Chr.) stellten Roms erste schriftliche Gesetzgebung dar, die als Reaktion auf plebejische Forderungen nach Rechtssicherheit entstand. Allerdings waren die Zwölftafeln eher ergänzend als umfassend, und das römische Recht entwickelte sich anschließend hauptsächlich durch juristische Interpretation, magistratische Edikte sowie senatorische und kaiserliche Gesetzgebung statt durch systematische Kodifikation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Corpus_juris_civilis_%281663%29.jpg/1280px-Corpus_juris_civilis_%281663%29.jpg" alt="Titelblatt einer Ausgabe des Corpus Juris Civilis von 1663" loading="lazy" />
+<figcaption>Justinians Corpus Juris Civilis, hier in einer Ausgabe von 1663, bewahrte das römische Recht für seine Wiederentdeckung im mittelalterlichen und neuzeitlichen Europa.<span class="credit">Yale Law Library, <a href="https://commons.wikimedia.org/wiki/File:Corpus_juris_civilis_(1663).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 Justinians *Corpus Iuris Civilis* (529-534 n. Chr.) stellte das ehrgeizigste antike Kodifikationsprojekt dar. Der *Codex* fasste kaiserliche Konstitutionen zusammen; die *Digesten* sammelten juristische Schriften; die *Institutionen* boten eine systematische Einführung. Doch selbst Justinians Kompilation war eher eine Konsolidierung bestehender Autoritäten als eine frische gesetzgeberische Schöpfung im modernen Sinne.
 
@@ -74,6 +85,11 @@ Japans Rechtsmodernisierung in der Meiji-Ära (1868-1912) stellt das dramatischs
 ### Koreanische Rechtsmodernisierung
 
 Koreas Rechtsmodernisierung erfolgte unter eingeschränkteren Umständen. Der *Gyeongguk Daejeon* (經國大典, 1485) und der *Sok Daejeon* (續大典, 1746) der Joseon-Dynastie repräsentierten die traditionelle koreanische Kodifikation nach chinesischem Vorbild. Nach dem Annexionsvertrag zwischen Japan und Korea (1910) zwang die japanische Kolonialverwaltung das japanische Rechtssystem auf, einschließlich der japanischen Zivil-, Straf- und Handelsgesetzbücher.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Gyeongguk_daejeon_in_the_National_Museum_of_Korea_2016-11.jpg/1280px-Gyeongguk_daejeon_in_the_National_Museum_of_Korea_2016-11.jpg" alt="Exemplar des Gyeongguk Daejeon im Koreanischen Nationalmuseum" loading="lazy" />
+<figcaption>Das Gyeongguk Daejeon (1485), das umfassende Gesetzbuch der Joseon-Dynastie, in einem späteren Druck im Koreanischen Nationalmuseum.<span class="credit">猫猫的日记本, <a href="https://commons.wikimedia.org/wiki/File:Gyeongguk_daejeon_in_the_National_Museum_of_Korea_2016-11.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Nach der Unabhängigkeit (1945) und dem Koreakrieg (1950-53) entwickelte Südkorea seine eigenen modernen Gesetzbücher, behielt das japanische (und damit letztlich deutsche) Strukturmodell bei und passte den Inhalt schrittweise an koreanische Verhältnisse an. Das koreanische Zivilgesetzbuch (민법, 1958), das koreanische Strafgesetzbuch (형법, 1953) und das koreanische Handelsgesetzbuch (상법, 1962) spiegeln alle diese geschichtete Rezeption wider: römisches Recht, rezipiert von Deutschland, rezipiert von Japan und rezipiert von Korea.
 
@@ -115,6 +131,11 @@ Mehrere vormoderne Konsolidierungsbemühungen nahmen die moderne Kodifikationsbe
 ### Das preußische Allgemeine Landrecht (1794)
 
 Das *Allgemeine Landrecht für die Preußischen Staaten* (ALR) war die erste umfassende moderne Kodifikation. Initiiert von Friedrich dem Großen (der angeblich erklärte: "Ich will ein gutes, einfaches deutsches Gesetzbuch, das auf der natürlichen Vernunft und dem Gebrauch der Nationen beruht") und hauptsächlich von Carl Gottlieb Svarez (1746-1798) unter der Leitung des Großkanzlers Johann Heinrich von Carmer verfasst, wurde das ALR 1794 von Friedrich Wilhelm II. verkündet.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Allgemeines_Landrecht_%281792%29.jpg/1280px-Allgemeines_Landrecht_%281792%29.jpg" alt="Titelblatt des Allgemeinen Gesetzbuchs für die Preussischen Staaten von 1792" loading="lazy" />
+<figcaption>Das Allgemeine Gesetzbuch für die Preußischen Staaten von 1792 wurde suspendiert und 1794 als Allgemeines Landrecht, die erste umfassende moderne Kodifikation, neu erlassen.<span class="credit">Yale Law Library, <a href="https://commons.wikimedia.org/wiki/File:Allgemeines_Landrecht_(1792).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 Das ALR war enorm -- über 19.000 Artikel, die das gesamte Spektrum des Privat-, öffentlichen und Strafrechts abdeckten -- und außerordentlich detailliert, da es versuchte, jede vorstellbare Situation zu antizipieren und zu regeln. Seine philosophische Grundlage war Wolffsches Naturrecht, kombiniert mit der paternalistischen Ideologie des aufgeklärten Absolutismus. Die Weitschweifigkeit des ALR -- entstanden aus dem Ehrgeiz, nichts dem richterlichen Ermessen zu überlassen -- wurde weithin kritisiert und ungünstig mit der eleganten Knappheit des Code Napoléon kontrastiert. Dennoch blieb das ALR in Preußen bis zur Ablösung durch das BGB im Jahr 1900 in Kraft und übte erheblichen Einfluss auf nachfolgende Kodifikationsprojekte aus.
 

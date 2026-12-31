@@ -4,7 +4,8 @@ name: "戦争犯罪：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["国際法", "刑法", "人道法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/International_Criminal_Court_building_%282019%29_in_The_Hague_01.jpg/1280px-International_Criminal_Court_building_%282019%29_in_The_Hague_01.jpg"
+imageCredit: "OSeveno, <a href=\"https://commons.wikimedia.org/wiki/File:International_Criminal_Court_building_(2019)_in_The_Hague_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/War_crime"
 lastUpdated: "2026-03-11"
@@ -13,6 +14,11 @@ lastUpdated: "2026-03-11"
 ## 概要
 
 戦争犯罪――個人の刑事責任を伴う武力紛争の法規慣例の重大な違反――は国内刑法と国際公法の交差点に独自の位置を占めている。戦争犯罪を訴追する法的義務は1949年のジュネーヴ諸条約に由来し、同条約は196の締約国に対し重大な違反行為を行ったとされる者を捜索し、訴追または引き渡す義務を課している。1998年の国際刑事裁判所ローマ規程は2002年7月1日に発効し、第8条に戦争犯罪を成文化し、補完性の原則を確立した：ICCは国内裁判所が訴追する意思がないか真に訴追できない場合にのみ管轄権を行使する。この枠組みは国内法体系に第一義的な責任を課しており、各国がその責任をどのように果たしてきたかは大きく異なる。韓国は2007年に国際刑事裁判所管轄犯罪の処罰等に関する法律（국제형사재판소 관할 범죄의 처벌 등에 관한 법률）を制定し、ローマ規程上の犯罪を死刑を含む罰則付きで国内法に取り込んだ。米国はローマ規程の締約国ではなく、主に1996年戦争犯罪法（18 U.S.C. Section 2441）および統一軍事裁判法典（UCMJ）に依拠して戦争犯罪を訴追しており、管轄権は米国国民または軍隊構成員が関与する犯罪に限定されている。ドイツの国際刑法典（Völkerstrafgesetzbuch, VStGB）は2002年に制定され2024年に大幅に改正され、ジェノサイド、人道に対する犯罪、戦争犯罪に対する純粋な普遍的管轄権を確立しており、ドイツを国際刑法の執行において最も活発な国家のひとつとしている。欧州人権条約（ECHR）自体は戦争犯罪を犯罪化していないが、第7条（罪刑法定主義）および第3条（拷問の禁止）を通じてその訴追に影響を与えており、EUの制度的枠組み――Council Decision 2003/335/JHAおよびEurojustが調整するEUジェノサイド・ネットワークを含む――が国際犯罪の捜査・訴追における越境協力を促進している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Original_Geneva_Conventions.jpg/1280px-Original_Geneva_Conventions.jpg" alt="1864年ジュネーヴ条約原本の複製" loading="lazy" />
+<figcaption>1864年の第1回ジュネーヴ条約の複製。重大な違反の容疑者を訴追または引き渡す義務を定めた1949年のジュネーヴ4条約の前身である。<span class="credit">Kevin Quinn, Ohio, US, <a href="https://commons.wikimedia.org/wiki/File:Original_Geneva_Conventions.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 比較表
 
@@ -63,6 +69,11 @@ ICC犯罪法はジェノサイド（第8条）、人道に対する犯罪（第9
 **ベトナム戦争での行為：** 1964年から1973年にかけて、韓国は約35万人の兵力を南ベトナムに派遣した。韓国軍は45以上の事件で虐殺を行ったとされており、Binh Tai、Binh An、Binh Hoa、Ha Myを含む村落で推定9,000人の民間人が犠牲となった。2023年2月、韓国の裁判所は国家レベルで初めて韓国軍がベトナム戦争中に民間人を虐殺したことを認定し、政府にベトナム人生存者への賠償金支払いを命じた。韓国政府はこれらの事件を公式に認知または謝罪していない。
 
 **民衆法廷（2018年）：** 2018年、ベトナム戦争における韓国軍の戦争犯罪に関する民衆法廷が市民社会団体によりソウルで開催されたが、法的拘束力はなかった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Railroad_bridge_at_No_Gun_Ri%2C_South_Korea.jpg/1280px-Railroad_bridge_at_No_Gun_Ri%2C_South_Korea.jpg" alt="韓国・老斤里の鉄道橋" loading="lazy" />
+<figcaption>1950年7月に米軍が避難民を殺害した老斤里の鉄道橋。事件は1999年のAP通信の報道後に初めて調査された。<span class="credit">Charles J. Hanley, <a href="https://commons.wikimedia.org/wiki/File:Railroad_bridge_at_No_Gun_Ri,_South_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 制度的枠組み
 
@@ -194,6 +205,11 @@ UCMJ（10 U.S.C. Chapter 47）は、米国の戦争犯罪訴追の大多数が�
 
 連邦検事総長（GBA）はVStGB犯罪に対する専属管轄権を有する。GBA内には国際刑法事件を担当する専門部門がある。ドイツ連邦刑事警察局（Bundeskriminalamt, BKA）は戦争犯罪撲滅中央局（Zentralstelle für die Bekämpfung von Kriegsverbrechen, ZBKV）という専任部門を維持し、捜査を実施している。ドイツはまたEUジェノサイド・ネットワークに積極的に参加し、シリアに関する国際的・公正・独立メカニズム（IIIM）を含む国際的捜査メカニズムと協力している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Generalbundesanwaltschaft1.JPG/1280px-Generalbundesanwaltschaft1.JPG" alt="カールスルーエのドイツ連邦検事総長庁" loading="lazy" />
+<figcaption>国際刑法典(VStGB)上の犯罪について専属管轄を持つカールスルーエの連邦検事総長庁(GBA)。<span class="credit">Voskos, <a href="https://commons.wikimedia.org/wiki/File:Generalbundesanwaltschaft1.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### 欧州人権条約
@@ -214,6 +230,11 @@ ECHRは戦争犯罪自体を定義または犯罪化していない。戦争犯�
 
 条約締約国の国内裁判所における戦争犯罪被告人は、無罪推定、証人尋問権、弁護の準備のための十分な時間と便宜を受ける権利を含む第6条の完全な保護を受ける権利を有する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Interior_of_Courtroom_600_-_Palace_of_Justice_-_Where_Nuremberg_Trials_Were_Held_-_Nuremberg-Nurnberg_-_Germany_-_01.jpg/1280px-Interior_of_Courtroom_600_-_Palace_of_Justice_-_Where_Nuremberg_Trials_Were_Held_-_Nuremberg-Nurnberg_-_Germany_-_01.jpg" alt="ニュルンベルク司法宮殿の600号法廷" loading="lazy" />
+<figcaption>1945～46年に国際軍事裁判所がナチス指導者を裁いたニュルンベルク司法宮殿の600号法廷。条約第7条2項はこうした訴追を保護するために設けられた。<span class="credit">Adam Jones, Ph.D., <a href="https://commons.wikimedia.org/wiki/File:Interior_of_Courtroom_600_-_Palace_of_Justice_-_Where_Nuremberg_Trials_Were_Held_-_Nuremberg-Nurnberg_-_Germany_-_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### ECHRの画期的判例
 
 **Kononov v. Latvia (Grand Chamber, 2010)：** 元ソ連赤色パルチザンのヴァシリー・コノノフは1944年に犯された戦争犯罪――具体的にはマジェ・バティ村に対する妊婦を含む9人の村民が殺害された懲罰遠征の指揮――でラトビアの裁判所により有罪判決を受けた。彼は第7条に基づきその行為が1944年の適用法の下で戦争犯罪を構成しなかったと主張して有罪判決に異議を唱えた。小法廷は当初4対3で第7条違反を認定したが（2008年）、大法廷は14対3でこれを覆し、1944年に適用された戦争の法規慣例（1907年ハーグ規則および戦闘員と民間人の区別の原則を含む）が有罪判決の十分に明確な法的根拠を提供していたと判示した。裁判所は殺害された村民が民間人であり、その処刑が当時の国際法上の戦争犯罪を構成したことを強調した。
@@ -223,6 +244,11 @@ ECHRは戦争犯罪自体を定義または犯罪化していない。戦争犯�
 **Streletz, Kessler and Krenz v. Germany (Grand Chamber, 2001)：** ドイツ民主共和国の元高官がベルリンの壁における「射殺命令」政策への関与で有罪判決を受けた。裁判所は第7条違反を認定せず、申立人がその行為が国際法上犯罪と見なされることを合理的に予見できたと判示した。たとえ東ドイツ国内法がそれを認可しているように見えたとしてもである。
 
 **Janowiec and Others v. Russia (Grand Chamber, 2013)：** 1940年のカティンの森事件およびロシアの手続的義務に関し、裁判所は潜在的な戦争犯罪の捜査義務に言及したが、事件は裁判所の時的管轄権外にあると認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>Kononov対ラトビア事件やJanowiec対ロシア事件を判断したストラスブールの欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EUの法的・制度的枠組み
 

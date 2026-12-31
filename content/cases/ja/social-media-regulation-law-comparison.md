@@ -4,7 +4,8 @@ name: "ソーシャルメディア規制：法域横断的比較"
 date: "2025-02-25"
 nationality: "グローバル"
 occupation: ["法的分析", "刑法", "比較法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg/1280px-Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg"
+imageCredit: "mikemacmarketing, <a href=\"https://commons.wikimedia.org/wiki/File:Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Social_media"
 lastUpdated: "2026-03-11"
@@ -19,6 +20,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国のソーシャルメディア規制は、複数の連動する法律と活発な行政執行機関に基づいている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Government_Complex_Sejong_20190611_Main_Entrance.jpg/1280px-Government_Complex_Sejong_20190611_Main_Entrance.jpg" alt="オンラインプラットフォーム政策に関わる省庁が入る政府世宗庁舎。" loading="lazy" />
+<figcaption>オンラインプラットフォーム政策に関わる省庁が入る政府世宗庁舎。<span class="credit">*Youngjin, <a href="https://commons.wikimedia.org/wiki/File:Government_Complex_Sejong_20190611_Main_Entrance.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | 法令・機関 | 目的 |
 |------------|------|
@@ -80,6 +86,11 @@ lastUpdated: "2026-03-11"
 
 米国は、強力な合衆国憲法修正第1条の保護および仲介者に対する法定免責に基づく、主として寛容なプラットフォーム規制のアプローチを維持している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/President_Trump_Signs_an_Executive_Order_on_Preventing_Online_Censorship_%2849948964852%29.jpg/1280px-President_Trump_Signs_an_Executive_Order_on_Preventing_Online_Censorship_%2849948964852%29.jpg" alt="通信品位法230条を標的とした2020年の「オンライン検閲防止」大統領令に署名するトランプ大統領。" loading="lazy" />
+<figcaption>通信品位法230条を標的とした2020年の「オンライン検閲防止」大統領令に署名するトランプ大統領。<span class="credit">The White House from Washington, DC, <a href="https://commons.wikimedia.org/wiki/File:President_Trump_Signs_an_Executive_Order_on_Preventing_Online_Censorship_(49948964852).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 | 法令・規定 | 引用 | 目的 |
 |------------|------|------|
 | Communications Decency Act第230条 | 47 U.S.C. section 230 | ユーザー生成コンテンツに対するプラットフォームの広範な免責；善意のコンテンツモデレーションに対するセーフハーバー |
@@ -125,6 +136,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツのプラットフォーム規制の枠組みは、NetzDG、EUデジタルサービス法の義務、および国内刑法・競争法で構成されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/51/2017-03-26_Heiko_Maas_by_Sandro_Halank.jpg" alt="2017年にネットワーク執行法(NetzDG)を導入したハイコ・マース連邦法務大臣(当時)。" loading="lazy" />
+<figcaption>2017年にネットワーク執行法(NetzDG)を導入したハイコ・マース連邦法務大臣(当時)。<span class="credit">Sandro Halank, Wikimedia Commons, <a href="https://commons.wikimedia.org/wiki/File:2017-03-26_Heiko_Maas_by_Sandro_Halank.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | 法源 | 目的 |
 |------|------|
@@ -202,6 +218,11 @@ lastUpdated: "2026-03-11"
 | **超大規模オンライン検索エンジン（VLOSE）** | EU月間アクティブユーザー4,500万人以上 | VLOPと同様 |
 
 **リスク評価および緩和（VLOP/VLOSE）：** DSA第34条および第35条は、超大規模オンラインプラットフォームおよび検索エンジンに対して、公共の言論、選挙プロセス、ジェンダーに基づく暴力、および未成年者の保護に対するリスクを含む、サービスから生じるシステミックリスクの年次評価を実施することを要求している。これらの評価に基づき、プラットフォームは合理的、比例的、かつ効果的な緩和策を実施しなければならず、これらは第37条に基づく独立した年次監査の対象となる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="超大規模オンラインプラットフォームにデジタルサービス法(DSA)を執行する欧州委員会のベルレモン・ビル。" loading="lazy" />
+<figcaption>超大規模オンラインプラットフォームにデジタルサービス法(DSA)を執行する欧州委員会のベルレモン・ビル。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **信頼されたフラッガー（第22条）：** DSAは「信頼されたフラッガー」制度を確立している。これは違法コンテンツの検出に実績のある専門組織であり、その通知はプラットフォームにより優先的に処理されなければならない。各国のデジタルサービスコーディネーターが信頼されたフラッガーの地位を付与し、プラットフォームは信頼されたフラッガーの通知の処理状況について報告しなければならない。
 

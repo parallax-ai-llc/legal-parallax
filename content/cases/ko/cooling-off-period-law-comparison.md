@@ -4,7 +4,8 @@ name: "청약철회 기간: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["소비자 보호", "계약법", "전자상거래법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Signing_for_a_parcel_delivery_on_a_phone.jpg/1280px-Signing_for_a_parcel_delivery_on_a_phone.jpg"
+imageCredit: "Meanwell Packaging, <a href=\"https://commons.wikimedia.org/wiki/File:Signing_for_a_parcel_delivery_on_a_phone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cooling-off_period"
 lastUpdated: "2026-03-11"
@@ -83,6 +84,11 @@ lastUpdated: "2026-03-11"
 - **범위:** 구매자의 자택, 직장 또는 사업자의 임시 영업장소(예: 호텔 객실, 컨벤션 센터)에서 이루어진 25달러 이상의 방문판매
 - **요건:** 판매자는 구매자에게 취소권을 고지하고, 취소 양식 2부를 제공하며, 취소 정보가 포함된 영수증을 제공해야 함
 - **적용제외:** 25달러 미만의 판매; 판매자의 정규 영업장소에서의 판매; 부동산, 보험 또는 증권 판매; 구매자가 요청한 긴급 주택수리 판매
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="워싱턴 D.C.의 연방거래위원회 건물" loading="lazy" />
+<figcaption>연방거래위원회(FTC)의 냉각기간 규칙은 가정이나 임시 판매장소에서 이루어진 25달러 이상의 방문판매에 대해 구매자에게 3영업일의 취소권을 부여한다.<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **2023년 규칙 개정:** FTC는 2023년에 규칙을 현대화하여 (1) 판매자가 고정 사업장에 있지 않은 경우 화상 통화 및 기타 원격 방법으로 수행된 판매로 적용 범위를 확대하고, (2) 판매가 전자적으로 수행된 경우 판매자가 취소 양식을 전자적으로 제공하도록 요구했다.
 
@@ -169,6 +175,11 @@ FTC의 "Click-to-Cancel" 규칙은 2024년 10월에 확정되었으며, 사업�
 
 BGH는 철회권에 관한 다수의 사건을 판결했다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="카를스루에의 독일 연방대법원 청사" loading="lazy" />
+<figcaption>독일 연방대법원은 민법 제312g조 제2항의 위생 예외의 범위 등 철회권에 관한 수많은 사건을 판단해 왔다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BGH, VIII ZR 249/14 (2016):** 매트리스의 보호 포장을 제거한 구매자도 여전히 철회권을 행사할 수 있다고 판시했는데, 위생 예외(BGB 제312g조 제2항 제3호)는 제품이 "봉인"되어 있고 그 봉인이 건강 또는 위생과 관련되어야 하며 -- 일반 매트리스 포장은 그러한 봉인에 해당하지 않기 때문이다.
 
 **BGH, I ZR 7/16 (2017):** 소비자가 보낸 "제품을 반환하고 싶습니다"라는 이메일은 "Widerruf"(철회)라는 단어를 사용하지 않더라도 충분히 명확한 철회 의사표시에 해당한다고 판시했다.
@@ -200,6 +211,11 @@ CRD는 원거리 및 영업장 외 계약에 대해 최대 조화를 확립하�
 ### CJEU 판례법
 
 **Messner v. Firma Stefan Krüger (C-489/07, 2009):** 법원은 철회 기간 중 상품 사용에 대해 소비자에게 보상금 지급을 요구하는 국내 규칙이 (당시 적용 중인) 원거리 판매 지침과 양립 불가능하다고 판시했는데, 이는 소비자가 철회권을 행사하는 것을 저해하기 때문이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>유럽연합 사법재판소는 Messner v. Firma Stefan Krüger 판결(2009)에서 철회기간 중 상품 사용에 대한 보상을 소비자에게 일반적으로 청구할 수 없다고 판시했다.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Walbusch Walter Busch (C-430/17, 2019):** 법원은 제한된 공간의 통신(마케팅 서신 등)에 대한 정보 요건을 다루며, 사업자는 철회권에 관한 정보를 항상 제공해야 하지만 공간이 제한된 경우 모델 철회 양식은 다른 수단을 통해 제공할 수 있다고 판시했다.
 

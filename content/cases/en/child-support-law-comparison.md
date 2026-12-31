@@ -4,7 +4,8 @@ name: "Child Support: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Family Law", "Children's Rights", "Welfare Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg/1280px-NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg"
+imageCredit: "Островский Александр, Киев, <a href=\"https://commons.wikimedia.org/wiki/File:NRW,_D%C3%BCsseldorf_-_Oberlandesgericht.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_support"
 lastUpdated: "2026-03-11"
@@ -101,6 +102,11 @@ The federal child support system operates under Title IV-D of the Social Securit
 
 In Turner v. Rogers, 564 U.S. 431 (2011), the Supreme Court held that the Due Process Clause does not automatically require appointed counsel for indigent defendants in civil contempt proceedings for child support non-payment. However, the Court required alternative procedural safeguards, including notice that ability to pay is a critical issue, a form to report financial information, and an express judicial finding of ability to pay.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court building in Washington, D.C." loading="lazy" />
+<figcaption>In Turner v. Rogers (2011), the Supreme Court held that indigent parents facing civil contempt for unpaid support are not automatically entitled to counsel but must receive alternative procedural safeguards.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Collection Statistics
 
 The federal child support program collected approximately $34.8 billion in fiscal year 2023, serving approximately 13.2 million children. However, total arrears exceeded $113 billion, reflecting a longstanding gap between ordered and collected amounts. The cost-effectiveness ratio (collections per dollar of expenditure) has improved from approximately $4.68 in 2008 to approximately $5.72 in 2023.
@@ -154,6 +160,11 @@ Unlike many jurisdictions that terminate child support at the age of majority, G
 
 Council Regulation (EC) No 4/2009 on jurisdiction, applicable law, recognition and enforcement of decisions relating to maintenance obligations provides a comprehensive framework for cross-border maintenance cases within the EU.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice in Luxembourg interprets the jurisdiction and recognition rules of the Maintenance Regulation for cross-border cases.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Jurisdiction:** The regulation establishes jurisdiction based on the defendant's habitual residence, the creditor's habitual residence, or the court with jurisdiction over status proceedings (e.g., divorce) (Article 3).
 
 **Applicable Law:** For member states bound by the 2007 Hague Protocol, the law of the creditor's habitual residence generally applies (Article 3 of the Protocol). Parties may also agree on the applicable law in certain circumstances.
@@ -172,6 +183,11 @@ The Hague Convention on the International Recovery of Child Support and Other Fo
 ### ECHR Jurisprudence
 
 **Airey v. Ireland (1979):** The Court established that Article 6 requires effective access to family court proceedings, including legal aid where necessary, which encompasses child support claims.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights reviews child support enforcement under the right to respect for family life and the right to a fair trial.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Iosub Caras v. Romania (Application No. 7198/04, July 27, 2006):** The Court emphasized the positive obligation of states under Article 8 to ensure that child maintenance orders are effectively enforced, finding that unreasonable delay in enforcement violated the applicant's rights.
 

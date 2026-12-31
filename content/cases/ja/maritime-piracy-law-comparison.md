@@ -4,7 +4,8 @@ name: "海賊行為：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["国際法", "刑法", "海事法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/27/Suspected_pirate_skiff_near_Somalia.jpg"
+imageCredit: "U.S. Navy (Exact photographer unknown/not stated), <a href=\"https://commons.wikimedia.org/wiki/File:Suspected_pirate_skiff_near_Somalia.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Piracy"
 lastUpdated: "2026-03-11"
@@ -80,6 +81,11 @@ MV サムホ・ジュエリー号のハイジャックに起因する訴追は�
 
 **United States v. Smith, 18 U.S. 153 (1820)：** 米国法における海賊行為の定義に関する基礎的最高裁判決。ジョセフ・ストーリー裁判官が多数意見を執筆し、連邦議会の「万国公法により定義される海賊行為」への言及は十分に明確であり、公海上の強盗が海賊行為を構成すると判示した。この判決は、米国海賊法が国際法上の定義を取り込むという原則を確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b3/Joseph_Story.jpg" alt="United States v. Smith(1820年)の法廷意見を執筆したジョセフ・ストーリー判事" loading="lazy" />
+<figcaption>United States v. Smith(1820年)の法廷意見を執筆したジョセフ・ストーリー判事<span class="credit">George Peter Alexander Healy, <a href="https://commons.wikimedia.org/wiki/File:Joseph_Story.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **United States v. Dire, 680 F.3d 446 (4th Cir. 2012)：** 米国法学において最も重要な現代の海賊行為判決である。2010年4月1日、ロケット推進擲弾およびAK-47突撃銃で武装した5名のソマリア国民が、アデン湾で活動中の米海軍フリゲート艦USSニコラスを攻撃した。被告人らは18 U.S.C. § 1651に基づき有罪とされ、終身刑に加え80年の懲役を言い渡された。控訴審において、第4巡回区控訴裁判所は重要な問題に取り組んだ。すなわち、「万国公法」に基づく海賊行為に強盗行為が必要か、あるいはUNCLOS第101条に見られるより広範な定義を包含するか、という問題である。裁判所は、海賊行為の定義は慣習国際法とともに発展し、UNCLOSおよび公海条約に反映される現在の国際的合意に基づき、海賊行為には単なる強盗だけでなく、公海上で私的目的のために行われるあらゆる違法な暴力行為または拘禁行為が含まれると判示した。裁判所は、*United States v. Said*で地方裁判所が採用した狭い解釈――被告人の行為（強盗を行わずに船舶を攻撃したこと）は海賊行為を構成しないとして海賊行為の訴追を却下したもの――を明示的に否定した。
 
 **United States v. SaidおよびUnited States v. Hasan：** バージニア東部地区からのこれらの併行事件は、審級レベルで海賊行為の相反する解釈を提示した。*Said*事件では、レイモンド・A・ジャクソン裁判官が被告人の却下申立てを認め、1820年の*Smith*判決の固定的解釈に基づき海賊行為には強盗が必要と判断した。*Hasan*事件では、マーク・S・デイヴィス裁判官が反対の結論に達し、万国公法の定義は時代とともに発展すると認定した。第4巡回区の*Dire*判決がこの矛盾を発展的定義の支持で解決し、拘束力ある先例を確立した。
@@ -87,6 +93,11 @@ MV サムホ・ジュエリー号のハイジャックに起因する訴追は�
 ### 管轄権および作戦枠組み
 
 米国は複数の根拠を通じて海賊行為に対する管轄権を行使している。慣習国際法に基づく普遍的管轄権（§ 1651に法典化）、米国旗船に対する旗国管轄権、米国国民が被害者である場合の保護管轄権、および被疑者が米国内で発見された場合の属地的管轄権である。米海軍および沿岸警備隊は、アデン湾および広域インド洋地域で活動する第151連合任務部隊の一環として対海賊作戦を実施している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/US_Navy_100221-N-7088A-113_Sailors_signal_a_Somali_skiff_with_suspected_pirates_to_raise_their_hands_before_boarding.jpg/1280px-US_Navy_100221-N-7088A-113_Sailors_signal_a_Somali_skiff_with_suspected_pirates_to_raise_their_hands_before_boarding.jpg" alt="米海軍の水兵が臨検の前に海賊の疑いがあるソマリアの小型船に手を上げるよう合図している(2010年)" loading="lazy" />
+<figcaption>米海軍の水兵が臨検の前に海賊の疑いがあるソマリアの小型船に手を上げるよう合図している(2010年)<span class="credit">U.S. Navy photo by Mass Communication Specialist 1st Class Elizabeth Allen, <a href="https://commons.wikimedia.org/wiki/File:US_Navy_100221-N-7088A-113_Sailors_signal_a_Somali_skiff_with_suspected_pirates_to_raise_their_hands_before_boarding.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## ドイツ
 
@@ -135,6 +146,11 @@ MV サムホ・ジュエリー号のハイジャックに起因する訴追は�
 ### ECHRの対海賊作戦に対する制約
 
 欧州人権条約は、ECHR署名国による海賊容疑者の拘禁および訴追に重大な手続上の制約を課している。これらの制約を確立した先導的判例は、ソマリア沿岸でのフランスの対海賊作戦から生じたものである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Ali Samatar and Others v. France（申立番号17110/10、2014年12月4日判決）：** この画期的なECHR判決は、2008年4月4日にAK-47およびロケットランチャーで武装したソマリア人海賊によるフランスの豪華ヨット「ル・ポナン号」のハイジャックから生じた。30名の乗組員が人質に取られた。身代金の支払いと人質の解放後、フランスの特殊部隊がソマリア領土で6名の海賊を捕縛した。捕縛された者たちはフランスへの移送中にフランス海軍艦上に約48時間拘束された後、警察の拘禁下に置かれ、予審判事の前に出頭させられた。
 

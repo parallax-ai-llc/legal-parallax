@@ -134,6 +134,11 @@ SGB V（法定健康保険）およびSGB X（社会行政手続きおよび社�
 
 ECtHRはECHR第8条（私生活および家族生活を尊重される権利）の下で診療記録のプライバシーに関する重要な判例法を発展させてきた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Z v. Finland (Application No. 22009/93, Judgment of February 25, 1997)：** 裁判所は、個人データ、特に診療データの保護が私生活を尊重される権利の享受にとって根本的に重要であると判示した。刑事裁判の判決文における申請者のHIV陽性の地位と身元の開示は第8条違反を構成した。裁判所は「健康データの秘密性を尊重することは、条約の締約国すべての法制度における不可欠な原則である」と確立した。
 
 **I v. Finland (Application No. 20511/03, Judgment of July 17, 2008)：** 裁判所は、病院が病院スタッフによる申請者の診療記録への無許可のアクセスを防止する適切な安全措置を実施しなかったことにおいて第8条違反を認定した。この判例は、各国が医療環境において適切なデータセキュリティ措置を確保する積極的義務を有することを確立した。

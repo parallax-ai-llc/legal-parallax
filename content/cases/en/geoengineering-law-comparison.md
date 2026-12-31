@@ -4,7 +4,8 @@ name: "Geoengineering Governance: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Environmental Law", "International Law", "Climate Policy"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Pinatubo91eruption_plume.jpg/1280px-Pinatubo91eruption_plume.jpg"
+imageCredit: "Dave Harlow, USGS, <a href=\"https://commons.wikimedia.org/wiki/File:Pinatubo91eruption_plume.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Climate_engineering"
 lastUpdated: "2026-03-11"
@@ -91,6 +92,11 @@ Germany addresses geoengineering through general environmental law frameworks an
 
 The TAB has produced two influential reports on geoengineering governance:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bundestag_Plenarsaal_24.06.2023_1.jpg/1280px-Bundestag_Plenarsaal_24.06.2023_1.jpg" alt="The plenary chamber of the German Bundestag, whose Office of Technology Assessment (TAB) has reported on geoengineering." loading="lazy" />
+<figcaption>The plenary chamber of the German Bundestag, whose Office of Technology Assessment (TAB) has reported on geoengineering.<span class="credit">Chaddy, <a href="https://commons.wikimedia.org/wiki/File:Bundestag_Plenarsaal_24.06.2023_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **TAB Report No. 152 (2012) -- "Geoengineering":** This comprehensive assessment examined the technical feasibility, risks, and governance challenges of CDR and SRM technologies. The report concluded that SRM techniques raise fundamental governance challenges due to their transboundary effects and potential for unilateral deployment, and recommended international governance frameworks based on the precautionary principle.
 
 **TAB Report (2022) -- "Climate Engineering Revisited":** Updated assessment examining the evolution of geoengineering technologies and governance since 2012, noting the increasing urgency of CDR deployment given insufficient emissions reduction progress, while reaffirming concerns about SRM governance gaps.
@@ -117,6 +123,11 @@ This language creates a presumption against large-scale geoengineering deploymen
 
 The 2013 amendment to the London Protocol (1996 Protocol to the Convention on the Prevention of Marine Pollution by Dumping of Wastes) added Article 6bis, specifically addressing marine geoengineering. The amendment establishes a regulatory framework for marine-based climate interventions, requiring an assessment framework and permitting system. Initially focused on ocean fertilization, the framework was expanded in 2023 to cover other marine geoengineering techniques. The amendment has not yet entered into force due to insufficient ratifications.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/NASA_satellite_view_of_Southern_Ocean_phytoplankton_bloom.jpg/1280px-NASA_satellite_view_of_Southern_Ocean_phytoplankton_bloom.jpg" alt="A phytoplankton bloom in the Southern Ocean; ocean iron fertilization tries to trigger such blooms and is regulated by the 2013 London Protocol amendment." loading="lazy" />
+<figcaption>A phytoplankton bloom in the Southern Ocean; ocean iron fertilization tries to trigger such blooms and is regulated by the 2013 London Protocol amendment.<span class="credit">NASA, <a href="https://commons.wikimedia.org/wiki/File:NASA_satellite_view_of_Southern_Ocean_phytoplankton_bloom.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### UNFCCC and Paris Agreement
 
 Neither the UNFCCC (1992) nor the Paris Agreement (2015) explicitly addresses geoengineering. However, several provisions are relevant:
@@ -137,6 +148,11 @@ Neither the UNFCCC (1992) nor the Paris Agreement (2015) explicitly addresses ge
 
 **KlimaSeniorinnen v. Switzerland (Application No. 53600/20, Grand Chamber Judgment of April 9, 2024):** The Grand Chamber found a violation of Article 8 ECHR, holding that Switzerland had failed to comply with its positive obligations by not establishing adequate quantifiable targets and timelines for greenhouse gas reduction. While not directly addressing geoengineering, this landmark ruling establishes that states bear enforceable obligations to take effective climate action, which may influence future decisions about whether states are required or permitted to pursue geoengineering as part of their climate response.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights, which recognized state duties on climate protection in KlimaSeniorinnen v. Switzerland (2024)." loading="lazy" />
+<figcaption>The European Court of Human Rights, which recognized state duties on climate protection in KlimaSeniorinnen v. Switzerland (2024).<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Comparative Analysis
 
 ### Governance Gaps
@@ -146,6 +162,11 @@ All four jurisdictions exhibit significant governance gaps for geoengineering. N
 ### CDR vs. SRM Governance Divergence
 
 A clear divergence is emerging between governance approaches to CDR and SRM. CDR technologies are increasingly integrated into existing regulatory frameworks: South Korea's Carbon Neutrality Act, the U.S. 45Q tax credit, and the EU CCS Directive all provide legal pathways for CDR deployment. SRM technologies remain largely ungoverned, with only the CBD moratorium and the nascent OSTP research plan providing any framework. This divergence reflects both the relative political acceptability of CDR and the fundamentally different risk profiles of the two approaches.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Climeworks-Anlage.jpg/1280px-Climeworks-Anlage.jpg" alt="A Climeworks direct air capture unit displayed in Bern in 2015, an example of carbon dioxide removal (CDR) technology." loading="lazy" />
+<figcaption>A Climeworks direct air capture unit displayed in Bern in 2015, an example of carbon dioxide removal (CDR) technology.<span class="credit">TRx340, <a href="https://commons.wikimedia.org/wiki/File:Climeworks-Anlage.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Precautionary vs. Innovation Approaches
 

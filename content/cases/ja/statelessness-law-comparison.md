@@ -4,7 +4,8 @@ name: "無国籍：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["入管法", "人権法", "国際法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Reiseausweis_Staatenlose1.jpg"
+imageCredit: "German government, <a href=\"https://commons.wikimedia.org/wiki/File:Reiseausweis_Staatenlose1.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Statelessness"
 lastUpdated: "2026-03-11"
@@ -142,6 +143,11 @@ lastUpdated: "2026-03-11"
 - 最低限の権利：身分関係（第12条）、動産および不動産（第13条）、有給雇用（第17条〜第19条）、福祉（第20条〜第24条）、身分証明書（第27条）、旅行証明書（第28条）
 - 2025年時点で96か国が締約
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。Kurić and Others v. Slovenia(2012年)は独立後にスロベニアの住民登録から抹消された「消された人々」に関する事件である。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。Kurić and Others v. Slovenia(2012年)は独立後にスロベニアの住民登録から抹消された「消された人々」に関する事件である。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **1961年の無国籍の削減に関する条約：**
 - 領域内出生：国家は、そうでなければ無国籍となる自国領域内で出生した者に国籍を付与しなければならない（第1条）
 - 捨て子：領域内での出生の推定（第2条）
@@ -185,6 +191,11 @@ lastUpdated: "2026-03-11"
 
 最も効果的な防止メカニズムは無条件出生地主義（米国）であり、領域内で出生したすべての人について出生時の無国籍を排除する。ドイツの複合的アプローチ（憲法上の剥奪禁止＋無国籍となるはずの子のための限定的出生地主義）が次に包括的である。韓国の限定的な規定には重大な空白が残る。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Kutupalong_Refugee_Camp_%28John_Owens-VOA%29.jpg/1280px-Kutupalong_Refugee_Camp_%28John_Owens-VOA%29.jpg" alt="ミャンマー出身の無国籍のロヒンギャが暮らすバングラデシュのクトゥパロン難民キャンプ。" loading="lazy" />
+<figcaption>ミャンマー出身の無国籍のロヒンギャが暮らすバングラデシュのクトゥパロン難民キャンプ。<span class="credit">John Owens (VOA), <a href="https://commons.wikimedia.org/wiki/File:Kutupalong_Refugee_Camp_(John_Owens-VOA).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 認定手続
 
 - **ドイツ：** 2024年以降の正式なSDP（4つの法域の中で最も発展）
@@ -199,6 +210,11 @@ lastUpdated: "2026-03-11"
 - **米国：** 限定的；無国籍者のための特定の在留資格なし
 - **韓国：** 最小限；一般入管法に基づく扱い
 - **EU・ECHR：** 条約および憲章上の義務を通じた超国家的な権利の下限
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/UNHCR-geneveNov2013.jpg/1280px-UNHCR-geneveNov2013.jpg" alt="無国籍の解消を目指す#IBelongキャンペーンを主導するジュネーブの国連難民高等弁務官事務所(UNHCR)本部。" loading="lazy" />
+<figcaption>無国籍の解消を目指す#IBelongキャンペーンを主導するジュネーブの国連難民高等弁務官事務所(UNHCR)本部。<span class="credit">Milliped, <a href="https://commons.wikimedia.org/wiki/File:UNHCR-geneveNov2013.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 根本原因
 

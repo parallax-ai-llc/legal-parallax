@@ -4,7 +4,8 @@ name: "안락사 및 조력자살: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "의료윤리", "인권"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Severance_Hospital.jpg/1280px-Severance_Hospital.jpg"
+imageCredit: "Integral, <a href=\"https://commons.wikimedia.org/wiki/File:Severance_Hospital.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en\">CC BY-SA 2.0 kr</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Euthanasia"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ lastUpdated: "2026-03-11"
 **보라매병원 사건(1997-2004):** 1997년 서울 보라매병원에서 두 명의 의사가 인공호흡기를 부착한 58세 뇌손상 환자를 병원 방침에 반하여 아내의 요청에 따라 퇴원시켰다. 환자는 퇴원 직후 사망하였다. 1998년 두 의사 모두 살인방조죄로 유죄 판결을 받아 집행유예 징역형이 선고되었다. 대법원은 2004년 6월 이 유죄 판결을 확정하였다(대법원 2004도611). 이 사건은 의사들이 형사 기소에 대한 두려움으로 어떠한 연명의료 중단도 꺼리게 되는 위축 효과를 한국의 임종기 의료 결정에 미쳤다.
 
 **세브란스병원 "김 할머니" 사건(2008-2009):** 77세 여성인 "김 할머니"는 세브란스병원에서 폐생검 후 지속적 식물인간 상태에 빠졌다. 가족은 인공호흡기 제거를 요청하였다. 2009년 5월 21일, 대법원(2009다17417)은 말기 환자가 그러한 중단을 원했을 것이라는 환자의 추정적 의사에 기초하여 연명의료 중단이 허용될 수 있다고 판시하였다. 대법원은 헌법상 인간의 존엄성 권리와 행복추구권(헌법 제10조 및 제37조)에 근거를 두었다. 이 판결은 2018년 연명의료결정법을 산출한 입법 과정을 직접 촉발하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원 청사." loading="lazy" />
+<figcaption>서울 서초동의 대법원 청사.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 입법안
 
@@ -114,6 +120,11 @@ lastUpdated: "2026-03-11"
 
 **Cruzan v. Director, Missouri Department of Health, 497 U.S. 261(1990):** 연방대법원은 최초로 능력 있는 성인이 연명의료를 포함한 원치 않는 의료 치료를 거부할 헌법적으로 보호되는 자유 이익을 가진다고 인정하였다. 다만, 대법원은 환자의 의사에 대한 명확하고 확신할 만한 증거를 요구하는 미주리 주의 요건을 인정하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Gonzales v. Oregon, 546 U.S. 243(2006):** 연방대법원은 미국 법무장관이 오리건 주법에 따른 조력자살을 위한 약물 처방을 금지하기 위해 규제약물법을 사용할 수 없다고 판시하여 의료행위에 대한 주의 권한을 보존하였다.
 
 ## 독일
@@ -131,6 +142,11 @@ lastUpdated: "2026-03-11"
 ### BVerfG 획기적 판결(2020년 2월 26일)
 
 2020년 2월 26일 판결(BVerfG, 2 BvR 2347/15)에서, 연방헌법재판소는 만장일치로 StGB 제217조가 위헌이며 무효라고 선언하였다. 재판소는 다음과 같이 판시하였다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="카를스루에의 독일 연방헌법재판소." loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - 기본법 제2조 제1항과 제1조 제1항에 따른 일반적 인격권(allgemeines Personlichkeitsrecht)은 **자기결정적 죽음에 대한 권리**(Recht auf selbstbestimmtes Sterben)를 포함한다.
 - 이 권리에는 자신의 생명을 끝낼 자유와 제3자의 자발적 도움을 구할 자유가 포함된다.
@@ -171,6 +187,11 @@ BVerfG 판결 이후, 연방하원(Bundestag)은 대체 입법을 통과시키�
 ### ECHR 주요 판례
 
 **Pretty v. United Kingdom(Application No. 2346/02, 2002):** 다이앤 프리티는 운동신경세포 질환을 앓고 있었으며, 남편이 1961년 영국 자살법(Suicide Act) 제2조 제1항에 따라 자살을 조력하더라도 기소되지 않을 것이라는 보장을 구하였다. 재판소는 다음과 같이 판시하였다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 대법정." loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 대법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 - 제2조는 죽을 권리를 부여하지 않는다: "생명권은...언어의 왜곡 없이는 정반대의 권리, 즉 죽을 권리를 부여하는 것으로 해석될 수 없다."
 - 금지가 자신의 신체와 생명에 관한 선택을 할 능력에 영향을 미쳤으므로 제8조가 관여되었다. 다만, 그 간섭은 제8조 제2항에 따라 취약한 사람들의 권리 보호를 위해 필요한 것으로 정당화되었다.

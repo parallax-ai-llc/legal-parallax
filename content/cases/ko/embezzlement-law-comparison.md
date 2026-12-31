@@ -4,7 +4,8 @@ name: "횡령: 관할권간 비교 분석"
 date: "2024-07-18"
 nationality: "글로벌"
 occupation: ["법률 분석", "형사법", "화이트칼라 범죄"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Enron_Complex.jpg/1280px-Enron_Complex.jpg"
+imageCredit: "Alex, <a href=\"https://commons.wikimedia.org/wiki/File:Enron_Complex.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Embezzlement"
 lastUpdated: "2026-03-11"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-11"
 ### 주요 재벌 사건
 
 한국의 재벌 횡령 사건 처리는 지속적인 국제적 비판을 받아왔다. 그 패턴은 잘 알려져 있다: 유죄 판결, 집행유예 또는 조기 석방, 그리고 대통령 사면 -- 비평가들이 "대마불사"로 묘사하는 순환이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Lee_Kun-Hee.jpg" alt="2008년 배임 등으로 유죄 판결을 받은 뒤 사면된 이건희 삼성 회장." loading="lazy" />
+<figcaption>2008년 배임 등으로 유죄 판결을 받은 뒤 사면된 이건희 삼성 회장.<span class="credit">Republic of Korea, <a href="https://commons.wikimedia.org/wiki/File:Lee_Kun-Hee.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **삼성 -- 이건희(2008년):** 삼성그룹 회장 이건희는 2008년 횡령 및 탈세로 유죄 판결을 받아 징역 3년에 집행유예 5년과 벌금 1,100억 원을 선고받았다. 이건희는 2009년 이명박 대통령으로부터 특별사면을 받았으며, 공식적으로는 한국의 2018 동계올림픽 유치 참여를 위해 필요하다는 이유가 제시되었다. 이명박 전 대통령의 부패 재판에서 사면이 뇌물과 교환되었음이 나중에 밝혀졌다.
 
@@ -73,6 +79,11 @@ lastUpdated: "2026-03-11"
 ### 2002년 Sarbanes-Oxley법
 
 엔론 및 월드컴 스캔들의 여파로 제정된 Sarbanes-Oxley법(SOX)은 미국의 기업 재무 책임 구조를 근본적으로 재편하고 기업 사기 및 횡령에 대한 가혹한 형사처벌을 도입하였다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="미국 의회가 자리한 워싱턴 D.C.의 국회의사당." loading="lazy" />
+<figcaption>미국 의회가 자리한 워싱턴 D.C.의 국회의사당.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 - **Section 802(문서 변조에 대한 형사처벌):** 연방 수사를 방해할 의도로 기록, 문서 또는 유형물을 고의로 변조, 파괴, 훼손, 은닉 또는 위조하는 행위에 최대 20년 징역을 부과한다.
 - **Section 906(재무보고에 대한 기업 책임):** 최고경영자(CEO) 및 최고재무책임자(CFO)는 정기 재무보고서가 증권법을 완전히 준수하고 회사의 재무 상태를 공정하게 표시함을 개인적으로 인증해야 한다. 인지 위반은 최대 100만 달러 벌금 및 10년 징역, 고의 위반은 최대 500만 달러 벌금 및 20년 징역에 처한다.
@@ -117,6 +128,11 @@ lastUpdated: "2026-03-11"
 
 **만네스만 사건(2004~2006년):** 도이체방크 CEO 요제프 아커만과 만네스만 AG의 기타 감사위원회 위원들은 2000년 보다폰의 적대적 인수 이후 만네스만 임원들에게 약 5,700만 유로의 상여금과 연금 보충금을 승인한 혐의로 Untreue로 기소되었다. 뒤셀도르프 지방법원은 2004년 전원 무죄를 선고하였으나, 연방대법원(Bundesgerichtshof)은 2005년 이 무죄 판결을 파기하면서 해당 상여금이 회사에 아무런 이익을 제공하지 않았으므로 배임에 해당한다고 판단하였다. 사건은 2006년 피고인들이 유죄를 인정하지 않고 벌금을 납부하는 것으로 최종 합의되었으며, 독일 형법상 임원 보상의 한계에 관한 기념비적 판결로 남아 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="연방대법원(BGH)이 자리한 카를스루에의 대공세자궁." loading="lazy" />
+<figcaption>연방대법원(BGH)이 자리한 카를스루에의 대공세자궁.<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **HSH 노르드방크(2013~2016년):** HSH 노르드방크의 여러 전직 임원이 은행에 1억 5,000만 유로 이상의 손실을 초래한 복잡한 파생상품 거래(Omega 55)와 관련하여 Untreue로 유죄 판결을 받았다. 이 사건은 은행 임원이 수행한 위험한 금융 거래에 대한 제266조 적용을 보여주었다.
 
 ### 학술적 비판
@@ -136,6 +152,11 @@ lastUpdated: "2026-03-11"
 ### EU 반부패 지침(2025~2026년)
 
 2025년 12월 2일, 유럽의회와 이사회는 2023년 5월 유럽위원회의 제안으로 시작된 2년 이상의 협상 끝에 EU 최초의 포괄적 반부패 지침에 대한 정치적 합의에 도달하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩." loading="lazy" />
+<figcaption>브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 이 지침은 다음을 포함한 9개 범죄에 대한 구속력 있는 EU 차원의 최소 정의를 확립한다:
 

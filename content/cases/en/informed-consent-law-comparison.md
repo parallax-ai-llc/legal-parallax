@@ -4,7 +4,8 @@ name: "Informed Consent: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Healthcare Law", "Medical Ethics", "Patient Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/Doctors%27_trial%2C_Nuremberg%2C_1946%E2%80%931947.jpg"
+imageCredit: "US Army photographers, <a href=\"https://commons.wikimedia.org/wiki/File:Doctors%27_trial,_Nuremberg,_1946%E2%80%931947.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Informed_consent"
 lastUpdated: "2026-03-11"
@@ -120,6 +121,11 @@ German law imposes specific requirements that distinguish it from other jurisdic
 
 Section 630h(2) BGB places the burden of proof for proper informed consent on the treating person (physician/hospital). If the physician cannot prove that informed consent was properly obtained, consent is presumed absent, and the treatment constitutes a battery (Körperverletzung) regardless of whether it was medically indicated and properly performed. This burden allocation is among the most patient-favorable globally.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Bundesgerichtshof in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Court of Justice (BGH) in Karlsruhe, whose medical liability case law places the burden of proving proper disclosure on the physician.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Hypothetical Consent (Hypothetische Einwilligung)
 
 The BGH has developed the doctrine of hypothetical consent (hypothetische Einwilligung) as a defense. Where informed consent was deficient, the physician may argue that the patient would have consented even with complete disclosure. However, the patient need only establish a "genuine decisional conflict" (echter Entscheidungskonflikt) -- plausible reasons for potentially declining -- to defeat this defense, a deliberately low threshold.
@@ -131,6 +137,11 @@ The BGH has developed the doctrine of hypothetical consent (hypothetische Einwil
 The Convention on Human Rights and Biomedicine (Oviedo Convention), opened for signature on April 4, 1997, establishes informed consent as a fundamental principle of biomedical law:
 
 **Article 5 -- General Rule:** "An intervention in the health field may only be carried out after the person concerned has given free and informed consent to it. This person shall beforehand be given appropriate information as to the purpose and nature of the intervention as well as on its consequences and risks. The person concerned may freely withdraw consent at any time."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="Palais de l'Europe in Strasbourg" loading="lazy" />
+<figcaption>The Palais de l'Europe, seat of the Council of Europe, which adopted the Oviedo Convention on Human Rights and Biomedicine in 1997.<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **Article 6 -- Protection of Persons Not Able to Consent:** Provides safeguards for minors and adults with incapacity, requiring authorization by a representative, body, or authority provided for by law, with the individual's participation in the authorization procedure to the greatest extent possible.
 
@@ -147,6 +158,11 @@ The Oviedo Convention has been ratified by 29 states (notably not by Germany, th
 **Y.F. v. Turkey (Application No. 24209/94, Judgment of July 22, 2003):** The Court held that a gynecological examination performed on a detained person without her consent violated Article 8. The judgment confirmed that medical interventions without consent constitute interference with physical integrity protected by Article 8.
 
 **Csoma v. Romania (Application No. 8759/05, Judgment of January 15, 2013):** The Court found an Article 8 violation where a pregnant woman was subjected to an invasive procedure without adequate informed consent. The judgment emphasized that pregnant women retain full informed consent rights regarding medical interventions during pregnancy.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="Courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>The European Court of Human Rights, which treats medical treatment without informed consent as an interference with private life under Article 8.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

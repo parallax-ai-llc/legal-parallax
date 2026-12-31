@@ -4,7 +4,8 @@ name: "举证责任：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑事诉讼", "证据法", "宪法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Frankfurt_am_Main%2C_Gerechtigkeitsbrunnen_--_2015_--_6733.jpg/1280px-Frankfurt_am_Main%2C_Gerechtigkeitsbrunnen_--_2015_--_6733.jpg"
+imageCredit: "Dietmar Rabich, <a href=\"https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Gerechtigkeitsbrunnen_--_2015_--_6733.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Burden_of_proof_(law)"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的举证责任框架建立在《宪法》第27条第4款的无罪推定之上，通过《刑事诉讼法》实施并经大法院和宪法法院判例法发展。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="首尔的韩国大法院大楼" loading="lazy" />
+<figcaption>位于首尔瑞草区的韩国大法院（最高法院）大楼，是韩国民事和刑事案件的终审法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 宪法上的无罪推定
 
@@ -69,6 +75,11 @@ lastUpdated: "2026-03-11"
 - 将合理怀疑标准宪法化
 - 将其适用于犯罪的每一构成要件
 - 将该要求扩展至少年司法程序
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="华盛顿特区的美国联邦最高法院大楼" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦最高法院，本文讨论的宪法界限由其判决确立。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 构成要件与积极抗辩事由
 
@@ -110,6 +121,11 @@ Winship/Mullaney与Patterson之间的张力仍然是美国刑法的核心问题�
 
 存疑时有利于被告原则未在《刑事诉讼法》中明确规定，但被视为源自《基本法》第20条第3款法治国原则（Rechtsstaatsprinzip）的宪法要求。该原则要求在全面证据评价后存留的所有疑点须作有利于被告的解释。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="卡尔斯鲁厄的德国联邦最高法院" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院（BGH），是民事和刑事案件的最高审级。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 控方的举证责任
 
 在德国刑事诉讼中，控方承担以下举证责任：
@@ -137,6 +153,11 @@ Winship/Mullaney与Patterson之间的张力仍然是美国刑法的核心问题�
 ### 欧洲人权法院关键判例
 
 **Salabiaku v. France，申请号10519/83，1988年10月7日判决：** 法院确立，事实或法律推定存在于每一法律体系中，第6条第2款并未完全禁止推定。但是，"缔约国被要求将其限制在考虑利害关系的重要性并维护辩护权的合理范围内"。控方须保有最终举证责任。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的主审判庭，本文引用的公约判例即在此作出。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Telfner v. Austria，申请号33501/96，2001年3月20日判决：** 法院在申请人主要因其为涉事车辆的主要使用者而被奥地利法院判定交通肇事罪成立、缺乏充分独立证据的情况下认定违反了第6条第2款。法院认定控方不得依赖被告未提供解释来确立有罪。
 

@@ -4,7 +4,8 @@ name: "Decentralization and Local Governance: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Local Government Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Maravanthe_Gram_Panchayat_Office.jpg/1280px-Maravanthe_Gram_Panchayat_Office.jpg"
+imageCredit: "Rohan Pinto, <a href=\"https://commons.wikimedia.org/wiki/File:Maravanthe_Gram_Panchayat_Office.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Decentralization"
 lastUpdated: "2026-03-17"
@@ -144,6 +145,11 @@ Indonesia's village governance has been transformed by the Village Law (Undang-U
 
 **Desa Adat (Customary Villages):** Article 96 of the Village Law recognizes the right of communities to establish desa adat based on origin rights (hak asal usul), with authority over customary norms, communal land management, and dispute resolution according to customary law. As of 2024, the implementation of desa adat has been limited, with only Bali comprehensively recognizing desa adat through Provincial Regulation No. 4/2019 on Desa Adat, which grants legal personality to Bali's approximately 1,493 desa adat alongside the formal administrative desa dinas.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Balai_Desa_Pendarungan.jpg/1280px-Balai_Desa_Pendarungan.jpg" alt="A village hall (balai desa) in Indonesia; the 2014 Village Law gives each desa its own budget" loading="lazy" />
+<figcaption>A village hall (balai desa) in Indonesia; the 2014 Village Law gives each desa its own budget<span class="credit">Wafi immortality, <a href="https://commons.wikimedia.org/wiki/File:Balai_Desa_Pendarungan.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Philippines: The Local Government Code and Barangay Governance
 
 The Local Government Code (RA 7160, 1991) is one of the most comprehensive decentralization statutes in Asia, devolving powers to four levels of local government: provinces, cities, municipalities, and barangays.
@@ -159,6 +165,11 @@ The Local Government Code (RA 7160, 1991) is one of the most comprehensive decen
 - **Mandanas v. Ochoa (G.R. No. 199802, 2018):** The Supreme Court ruled that the IRA base should include all national taxes, not just Bureau of Internal Revenue collections, effectively increasing the IRA by approximately P200 billion annually beginning in 2022. The Court held that the Local Government Code's reference to "national internal revenue taxes" encompasses customs duties and other national tax collections.
 
 **People's Organizations and NGO Participation:** Sections 34-36 of the Local Government Code require local government units to promote the establishment and operation of people's organizations and NGOs, and to provide for their representation in local special bodies (local development councils, school boards, health boards, peace and order councils). At least one-fourth of the members of local development councils must come from NGOs and people's organizations.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/West_Rembo_Barangay_Hall_in_Taguig_City.jpg/1280px-West_Rembo_Barangay_Hall_in_Taguig_City.jpg" alt="A barangay hall in Taguig City, the Philippines" loading="lazy" />
+<figcaption>A barangay hall in Taguig City, the Philippines<span class="credit">Typhoonseeker, <a href="https://commons.wikimedia.org/wiki/File:West_Rembo_Barangay_Hall_in_Taguig_City.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

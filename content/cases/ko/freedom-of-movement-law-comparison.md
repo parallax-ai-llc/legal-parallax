@@ -4,7 +4,8 @@ name: "이동의 자유: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["헌법", "이민법", "인권"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Luxembourg-Schengen-Memorial_free_borders-01ESD.jpg/1280px-Luxembourg-Schengen-Memorial_free_borders-01ESD.jpg"
+imageCredit: "Rikki Mitterer, <a href=\"https://commons.wikimedia.org/wiki/File:Luxembourg-Schengen-Memorial_free_borders-01ESD.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_movement"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ lastUpdated: "2026-03-11"
 
 여권법은 여권의 발급과 취소를 규율한다. 외교부장관은 국가안보를 이유로, 일정 한도를 초과하는 미납 세금이 있는 경우, 또는 형사소추 중인 경우 여권 발급을 거부하거나 취소할 수 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/KOR_ePassport.jpg" alt="대한민국 전자여권" loading="lazy" />
+<figcaption>대한민국 전자여권<span class="credit">Globalpasser, <a href="https://commons.wikimedia.org/wiki/File:KOR_ePassport.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 남북교류협력에 관한 법률은 사전 정부 승인 없이 대한민국 국민이 북한을 방문하는 것을 금지한다. 무단 북한 방문은 징역형에 처해진다. 헌법재판소는 한반도의 특수한 안보 상황을 감안하여 이 제한을 이동의 자유에 대한 정당한 제한으로 인정하였다.
 
 ### 주민등록제도
@@ -66,6 +72,11 @@ lastUpdated: "2026-03-11"
 **Kent v. Dulles, 357 U.S. 116 (1958):** 대법원은 해외 여행의 권리가 수정헌법 제5조 적법절차 조항에 의해 보호되는 자유 이익이라고 판시하여, 여권 거부에 관한 국무장관의 재량을 제한하였다.
 
 FAST 법(2015)은 62,000달러를 초과하는 심각한 체납 세금이 있는 개인의 여권 거부 또는 취소를 국무부에 의무화한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 코로나19와 이동의 자유
 
@@ -119,6 +130,11 @@ FAST 법(2015)은 62,000달러를 초과하는 심각한 체납 세금이 있는
 
 1985년 솅겐 협정에 의해 설립되고 암스테르담 조약(1997)에 의해 EU법에 편입된 솅겐 지역은 현재 29개국(EU 회원국 25개국 및 아이슬란드, 리히텐슈타인, 노르웨이, 스위스)으로 구성된 무여권 여행 지대를 형성한다. 불가리아와 루마니아는 2024년 완전 가입하였다. 솅겐 국경법(Regulation 2016/399)은 외부 국경을 규율하며 예외적 상황에서 내부 국경 통제의 일시적 재도입을 허용한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b2/Bilingual_Schengen_border_sign%2C_Belgium.JPG" alt="여권 심사가 없는 벨기에의 솅겐 역내 국경 표지판" loading="lazy" />
+<figcaption>여권 심사가 없는 벨기에의 솅겐 역내 국경 표지판<span class="credit">Smiley.toerist (cropped by Kontrollstellekundl), <a href="https://commons.wikimedia.org/wiki/File:Bilingual_Schengen_border_sign,_Belgium.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 코로나19와 EU 이동의 자유
 
 코로나19 팬데믹은 EU 내 이동의 자유에 대한 전례 없는 제한을 촉발하였다. 회원국들은 일방적으로 내부 국경 통제를 재도입하고 여행 제한을 부과하였다. EU는 조정 조치로 대응하였다:
@@ -134,6 +150,11 @@ FAST 법(2015)은 62,000달러를 초과하는 심각한 체납 세금이 있는
 **De Tommaso v. Italy (Application No. 43395/09, 대재판부, 2017):** 대재판부는 범죄 활동 혐의가 있는 자에게 거주 의무와 이동 제한을 부과하는 예방 조치가 법적 근거의 불충분한 정밀성으로 인해 제4의정서 제2조를 위반한다고 판시하였다.
 
 **Khlyustov v. Russia (Application No. 28975/05, 2013):** 수사 중 피고인에게 부과된 여행 금지가 과도한 기간과 필요성의 정기적 검토 결여로 인해 제4의정서 제2조를 위반한다고 판단하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 청사" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 청사<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

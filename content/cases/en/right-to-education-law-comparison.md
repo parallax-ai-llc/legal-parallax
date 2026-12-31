@@ -4,7 +4,8 @@ name: "Right to Education: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Human Rights", "Education Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Brown_V._Board_of_Education_Exhibit.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Brown_V._Board_of_Education_Exhibit.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_education"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ Free high school education (고교 무상교육) was implemented nationwide begi
 
 The private tutoring industry (학원, hagwon) is a distinctive feature of South Korean education. The Constitutional Court addressed this in its landmark 2000 decision (98헌가16), striking down a law that prohibited pre-dawn and late-night tutoring operations, holding it violated the right to education and freedom of occupation. The government has since implemented time restrictions (prohibiting hagwon operations after 10 PM in most jurisdictions) rather than outright bans.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Hakwon_street_1971-07-24.png/1280px-Hakwon_street_1971-07-24.png" alt="A street of private cram schools (hagwon) in Seoul, 1971." loading="lazy" />
+<figcaption>A street of private cram schools (hagwon) in Seoul, 1971.<span class="credit">대한민국역사박물관 (National Museum of Contemporary Korean History), <a href="https://commons.wikimedia.org/wiki/File:Hakwon_street_1971-07-24.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 The intensity of supplementary education reflects the high-stakes nature of the College Scholastic Ability Test (대학수학능력시험, Suneung), which serves as the primary university admissions examination. Household spending on private education reached approximately 27 trillion KRW in 2024, placing significant financial burden on families.
 
 ### Special Education
@@ -64,6 +70,11 @@ The Act on Special Education for Persons with Disabilities (장애인 등에 대
 ### Legal Framework
 
 The U.S. Constitution does not mention education. In San Antonio Independent School District v. Rodriguez, 411 U.S. 1 (1973), the Supreme Court held 5-4 that education is not a fundamental right under the Equal Protection Clause and that school funding disparities based on local property taxes do not violate the Fourteenth Amendment.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Warren_Court_1953.jpg" alt="The Warren Court, which decided Brown v. Board of Education (1954)." loading="lazy" />
+<figcaption>The Warren Court, which decided Brown v. Board of Education (1954).<span class="credit">United Press International telephoto, <a href="https://commons.wikimedia.org/wiki/File:Warren_Court_1953.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 However, every state constitution contains an education clause, and state courts have interpreted these provisions to require adequate and equitable funding. The school finance litigation movement has produced landmark state court decisions in over 45 states, with courts in many states ordering legislatures to reform funding systems.
 
@@ -116,6 +127,11 @@ The tracking decision, traditionally made at age 10, has been criticized for per
 
 Germany eliminated tuition fees at public universities between 2006 and 2014, with all Länder now providing tuition-free bachelor's and master's programs for domestic and EU students. Non-EU students face tuition fees in Baden-Württemberg (1,500 euros per semester). The Federal Training Assistance Act (Bundesausbildungsförderungsgesetz, BAföG) provides needs-based financial support for students.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Uni-Heidelberg_Aula.jpg/1280px-Uni-Heidelberg_Aula.jpg" alt="The Aula of Heidelberg University; German public universities charge no tuition." loading="lazy" />
+<figcaption>The Aula of Heidelberg University; German public universities charge no tuition.<span class="credit">Stefan Kühn, <a href="https://commons.wikimedia.org/wiki/File:Uni-Heidelberg_Aula.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Homeschooling Prohibition
 
 Germany maintains compulsory school attendance (Schulpflicht), not merely compulsory education. This means that children must attend a recognized school; homeschooling is generally prohibited. The European Court of Human Rights upheld this approach in Konrad and Others v. Germany (Application No. 35504/03, admissibility, 2006), finding the prohibition within Germany's margin of appreciation.
@@ -129,6 +145,11 @@ Germany maintains compulsory school attendance (Schulpflicht), not merely compul
 ### Key ECHR Jurisprudence
 
 **Belgian Linguistic Case (Application Nos. 1474/62 et al., 1968):** The Court's first education case held that Article 2 of Protocol 1 does not require states to establish any particular type of educational system but guarantees access to existing educational institutions and the right to obtain official recognition of completed studies.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Campbell and Cosans v. United Kingdom (Application No. 7511/76, 1982):** Held that parental convictions regarding corporal punishment must be respected, extending the scope of "philosophical convictions" beyond religious beliefs.
 

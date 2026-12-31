@@ -4,7 +4,8 @@ name: "独占禁止法違反：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["刑法", "競争法", "経済規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Standard_oil_octopus_loc_color.jpg/1280px-Standard_oil_octopus_loc_color.jpg"
+imageCredit: "Udo J. Keppler, <a href=\"https://commons.wikimedia.org/wiki/File:Standard_oil_octopus_loc_color.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Antitrust"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の競争法制度は、1980年に初めて制定され、直近では2024年後半に施行された大幅改正を含め複数回にわたり包括的に改正された独占規制及び公正取引に関する法律（MRFTA、公正取引法とも称される）により規律されている。MRFTAは4つの主要な禁止カテゴリーを設けている。（1）不当な共同行為（カルテルおよび反競争的合意）、（2）市場支配的地位の濫用、（3）不公正取引慣行、（4）競争を実質的に制限する合併・買収。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="政府世宗庁舎にある韓国公正取引委員会。" loading="lazy" />
+<figcaption>政府世宗庁舎にある韓国公正取引委員会。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 公正取引委員会（KFTC）は、国務総理の下にある閣僚級の中央行政機関であり、競争政策の策定・運営、違反の可能性に対する調査、独占禁止事件の審決を行う。KFTCは独占禁止事件の刑事告発について専属的な権限を有しており、KFTCの告発なしに民間人や検察が独自に刑事独占禁止手続を開始することはできない。
 
@@ -74,6 +80,11 @@ KFTCはデジタル市場への執行範囲を積極的に拡大してきた。2
 ### 法的枠組み
 
 米国は、3つの基本的な連邦法に基づく世界最古かつ最も発展した独占禁止法制度を有している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg" alt="司法省反トラスト局が置かれるワシントンD.C.のロバート・F・ケネディ司法省ビル。" loading="lazy" />
+<figcaption>司法省反トラスト局が置かれるワシントンD.C.のロバート・F・ケネディ司法省ビル。<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **シャーマン反トラスト法（1890年）：** 米国独占禁止法の要石。第1条（15 U.S.C. § 1）は「取引または商取引を制限するすべての契約、トラストその他の形態による結合、または共謀」を禁止する。第2条（15 U.S.C. § 2）は「各州間の取引または商取引の一部を独占すること、または独占しようと企てること、あるいは他の者と結合または共謀して独占すること」を違法とする。シャーマン法違反は重罪（フェロニー）である。
 
@@ -121,6 +132,11 @@ KFTCはデジタル市場への執行範囲を積極的に拡大してきた。2
 
 ドイツの競争法制度は、主に1958年1月1日に施行された競争制限禁止法（GWB――Gesetz gegen Wettbewerbsbeschränkungen）により規律されている。GWBは11回の大改正を経ており、第10次改正（2021年）はデジタル市場に関する規定を大幅に拡大し、第11次改正（2023年）は新たなセクター調査権限を導入した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Bundeskartellamt_in_Bonn_Haus_1.jpg/1280px-Bundeskartellamt_in_Bonn_Haus_1.jpg" alt="ボンにあるドイツ連邦カルテル庁。" loading="lazy" />
+<figcaption>ボンにあるドイツ連邦カルテル庁。<span class="credit">Tefo, <a href="https://commons.wikimedia.org/wiki/File:Bundeskartellamt_in_Bonn_Haus_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 GWBはEU競争法と密接に整合しており、4つの主要分野をカバーする。
 
 1. **反競争的合意**（GWB §§ 1-3）：TFEU第101条を反映し、競争の防止、制限、または歪曲を目的または効果とする事業者間の合意、事業者団体の決定、協調行為を禁止する。
@@ -165,6 +181,11 @@ GWB第33a条は、独占禁止法違反により損害を受けたすべての�
 EUの競争法制度はEU機能条約（TFEU）に基礎を置いている。
 
 **TFEU第101条**は、加盟国間の取引に影響を与える可能性があり、域内市場における競争の防止、制限、または歪曲を目的または効果とする事業者間の合意、事業者団体の決定、協調行為を禁止する。第101条第2項はかかる合意を自動的に無効とする。第101条第3項は、生産の改善、技術的・経済的発展の促進、または消費者への利益に寄与する合意について、制限が不可欠であり、当該製品の実質的部分に関して競争を排除しないことを条件に、適用免除を規定する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Margrethe_Vestager%2C_2019.jpg/1280px-Margrethe_Vestager%2C_2019.jpg" alt="グーグル・ショッピング、アンドロイド、アップル事件を主導したマルグレーテ・ヴェスタエアーEU競争担当委員（2014〜2024年）。" loading="lazy" />
+<figcaption>グーグル・ショッピング、アンドロイド、アップル事件を主導したマルグレーテ・ヴェスタエアーEU競争担当委員（2014〜2024年）。<span class="credit">© European Union, <a href="https://commons.wikimedia.org/wiki/File:Margrethe_Vestager%2C_2019.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **TFEU第102条**は、加盟国間の取引に影響を与える限りにおいて、1つまたは複数の事業者による域内市場における市場支配的地位の濫用を禁止する。禁止される行為の例には、不公正な購入・販売価格の賦課、生産の制限、同等の取引に対する不平等な条件の適用、抱き合わせが含まれる。
 

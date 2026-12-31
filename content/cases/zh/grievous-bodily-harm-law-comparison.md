@@ -4,7 +4,8 @@ name: "严重人身伤害：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "暴力犯罪", "人身伤害法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg/1280px-Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg"
+imageCredit: "Joe Gratz, <a href=\"https://commons.wikimedia.org/wiki/File:Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Grievous_bodily_harm"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国《刑法》建立了分级的人身伤害犯罪体系，区分普通伤害（상해，第257条）、严重伤害（중상해，第258条）和伤害致死（상해치사，第259条）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院。" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **第258条第(1)款（중상해）：** "对他人的身体造成严重伤害者，处一年以上十年以下有期徒刑。"
 
@@ -137,6 +143,11 @@ StGB第228条规定，经受害人同意实施的人身伤害不构成违法，�
 
 **BGH 4 StR 441/13：** 法院澄清了第226条第(1)款第6项"永久性重大毁容"的定义，认定该毁容必须在客观上显而易见且持久——暂时性肿胀或瘀伤不符合条件，但在正常条件下可见的明显瘢痕则符合。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="通过判例界定《刑法典》第226条重伤害结果的卡尔斯鲁厄联邦最高法院（BGH）。" loading="lazy" />
+<figcaption>通过判例界定《刑法典》第226条重伤害结果的卡尔斯鲁厄联邦最高法院（BGH）。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BGH 1 StR 354/16：** 法院处理了危险人身伤害（第224条）与严重人身伤害（第226条）之间的区别，认定使用危及生命的方式（第224条第(1)款第5项）并不自动构成严重人身伤害；其结果必须独立满足第226条列举的类别之一。
 
 ## 欧洲人权公约与欧盟
@@ -144,6 +155,11 @@ StGB第228条规定，经受害人同意实施的人身伤害不构成违法，�
 ### 欧洲人权法院
 
 欧洲人权法院主要通过第3条和第8条发展了关于国家在严重人身伤害方面义务的有力判例法：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **第3条——禁止不人道或有辱人格的待遇：**
 
@@ -163,6 +179,11 @@ StGB第228条规定，经受害人同意实施的人身伤害不构成违法，�
 ### 伊斯坦布尔公约
 
 《伊斯坦布尔公约》要求缔约国将身体暴力行为列为犯罪（第35条），并确保该公约所涵盖的所有形式暴力——包括家庭背景下的严重人身伤害——均可依职权予以追诉。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="2011年通过《伊斯坦布尔公约》的欧洲委员会总部——斯特拉斯堡欧洲宫。" loading="lazy" />
+<figcaption>2011年通过《伊斯坦布尔公约》的欧洲委员会总部——斯特拉斯堡欧洲宫。<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 欧盟2008/841/JHA号框架决定
 

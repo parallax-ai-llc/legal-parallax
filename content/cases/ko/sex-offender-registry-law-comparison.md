@@ -4,7 +4,8 @@ name: "성범죄자 등록제도: 다국가 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사소송법", "공공안전", "프라이버시법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Bonn_Bundesamt_f%C3%BCr_Justiz.jpg/1280px-Bonn_Bundesamt_f%C3%BCr_Justiz.jpg"
+imageCredit: "Leit, <a href=\"https://commons.wikimedia.org/wiki/File:Bonn_Bundesamt_f%C3%BCr_Justiz.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sex_offender_registry"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 성범죄자 등록 제도는 설립 이후 점진적으로 강화되어 왔으며, 이는 강력한 책임 규명과 투명성에 대한 국민적 요구를 촉발한 사회적으로 주목받는 성폭력 사건들에 의해 추동되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="서울 종로구의 헌법재판소. 성범죄자 신상정보 등록·공개 제도의 범위를 여러 차례 심사했다." loading="lazy" />
+<figcaption>서울 종로구의 헌법재판소. 성범죄자 신상정보 등록·공개 제도의 범위를 여러 차례 심사했다.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 등록 및 고지 제도
 
@@ -80,6 +86,11 @@ lastUpdated: "2026-03-11"
 
 미국은 연방, 주, 지방 차원에서 운영되는 세계에서 가장 포괄적이고 광범위한 성범죄자 등록 제도를 유지하고 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사. Smith v. Doe(2003)는 알래스카의 등록제도가 소급처벌 금지 판단에서 형벌이 아닌 민사적 조치라고 판시했다." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사. Smith v. Doe(2003)는 알래스카의 등록제도가 소급처벌 금지 판단에서 형벌이 아닌 민사적 조치라고 판시했다.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 연방 입법 연혁
 
 **Jacob Wetterling Crimes Against Children and Sexually Violent Offender Registration Act(1994년):** 최초의 연방 성범죄자 등록법으로, 각 주에 성범죄자 등록 프로그램 수립을 요구하였다. 1989년 미네소타에서 납치된 11세 Jacob Wetterling의 이름을 따서 명명되었다.
@@ -121,6 +132,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일은 공개 성범죄자 등록부를 유지하지 않으며, 이는 공개 고지보다 재활과 프라이버시를 우선시하는 근본적으로 다른 접근법을 반영한다. 독일의 체계는 성범죄자 위험 관리를 위한 여러 대안적 메커니즘에 의존한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Bundesamt_f%C3%BCr_Justiz%2C_Adenauerallee_99_-_103%2C_001.jpg/1280px-Bundesamt_f%C3%BCr_Justiz%2C_Adenauerallee_99_-_103%2C_001.jpg" alt="연방중앙범죄기록부를 관리하는 본의 연방법무청. 독일에는 공개 성범죄자 등록부가 없다." loading="lazy" />
+<figcaption>연방중앙범죄기록부를 관리하는 본의 연방법무청. 독일에는 공개 성범죄자 등록부가 없다.<span class="credit">Wolkenkratzer, <a href="https://commons.wikimedia.org/wiki/File:Bundesamt_f%C3%BCr_Justiz,_Adenauerallee_99_-_103,_001.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 확대 품행증명서(Erweitertes Führungszeugnis) -- Section 30a BZRG
 
@@ -166,6 +182,11 @@ Führungsaufsicht는 성범죄자의 출소 시 법원이 부과할 수 있는 �
 유럽인권재판소는 사생활권에 근거하여 성범죄자 등록 요건을 다루어 왔다:
 
 **Gardel v. France, Application No. 16428/05, 2009년 12월 17일 판결:** 법원은 프랑스의 성범죄자 등록부(FIJAISV -- Fichier judiciaire automatisé des auteurs d'infractions sexuelles ou violentes)를 제8조에 대한 비례적 간섭으로 인정하였다. 법원은 성범죄 예방이라는 정당한 목적, 저장된 데이터의 제한적 성격, 등록부에 대한 제한된 접근, 30년(미성년자의 경우 20년) 후 삭제 가능성을 고려하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="유럽인권재판소 법정. Gardel v. France(2009)는 비공개 성범죄자 데이터베이스 등록이 제8조에 위반되지 않는다고 보았다." loading="lazy" />
+<figcaption>유럽인권재판소 법정. Gardel v. France(2009)는 비공개 성범죄자 데이터베이스 등록이 제8조에 위반되지 않는다고 보았다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Bouchacourt v. France, Application No. 5335/06, 2009년 12월 17일 판결:** Gardel 사건의 병행 사건으로, 등록 제도에 적절한 안전장치가 수반되는 경우 마찬가지로 위반이 없다고 판단하였다.
 

@@ -4,7 +4,8 @@ name: "知识产权犯罪：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "知识产权", "著作权法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/CBP_Officers_Seize_Counterfeit_Goods_%2848536232982%29.jpg/1280px-CBP_Officers_Seize_Counterfeit_Goods_%2848536232982%29.jpg"
+imageCredit: "CBP Photography, <a href=\"https://commons.wikimedia.org/wiki/File:CBP_Officers_Seize_Counterfeit_Goods_(48536232982).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Intellectual_property"
 lastUpdated: "2026-03-11"
@@ -129,6 +130,11 @@ lastUpdated: "2026-03-11"
 
 **United States v. Hanjuan Jin案（2014年）：** 前摩托罗拉软件工程师因窃取与电信技术相关的商业秘密并意图惠及中国军方和一家中国国有控股电信公司，被依据《经济间谍法》判处四年监禁。该案凸显了商业秘密盗窃与国家安全之间的交叉问题。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/MegaUpload_FBI-Banner.jpg/500px-MegaUpload_FBI-Banner.jpg" alt="Megaupload网站上的联邦调查局查封公告" loading="lazy" />
+<figcaption>2012年以刑事侵犯版权和敲诈勒索罪起诉后，Megaupload域名上显示的联邦调查局查封横幅。<span class="credit">FBI Anti-Piracy, <a href="https://commons.wikimedia.org/wiki/File:MegaUpload_FBI-Banner.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -182,6 +188,11 @@ lastUpdated: "2026-03-11"
 ### 欧盟法律框架
 
 欧盟的知识产权执法方法主要是民事性质而非刑事性质，体现了辅助性原则以及在成员国间协调刑法的政治困难。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/EUIPO%2C_Alicante_01.jpg/1280px-EUIPO%2C_Alicante_01.jpg" alt="阿利坎特的欧盟知识产权局（EUIPO）" loading="lazy" />
+<figcaption>欧盟知识产权局总部（阿利坎特），欧洲知识产权侵权观察站设于此处。<span class="credit">Varondán, <a href="https://commons.wikimedia.org/wiki/File:EUIPO,_Alicante_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第2004/48/EC号指令（IPRED——知识产权执法指令）：**
 

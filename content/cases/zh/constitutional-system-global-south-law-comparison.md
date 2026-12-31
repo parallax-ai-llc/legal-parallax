@@ -4,7 +4,8 @@ name: "宪法框架：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "宪法学"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Supreme_Court_of_India_front_view_06.jpg/1280px-Supreme_Court_of_India_front_view_06.jpg"
+imageCredit: "Pinakpani, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_front_view_06.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Comparative_constitutional_law"
 lastUpdated: "2026-03-17"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-17"
 ### 宪法框架
 
 中国的宪法制度在与自由主义宪政根本不同的范式内运作，蒋世功和强世功等学者将其称为"党国宪政"（党国宪政），其中中国共产党的领导地位不仅仅是政治惯例，而是宪法规范，体现在2018年修正的第1条第2款中："中国特色社会主义最本质的特征是中国共产党领导。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Great_Hall_of_the_People_%2854135740967%29.jpg/1280px-Great_Hall_of_the_People_%2854135740967%29.jpg" alt="北京人民大会堂" loading="lazy" />
+<figcaption>全国人民代表大会在人民大会堂举行会议；合宪性审查权由全国人大常委会而非法院行使。<span class="credit">xiquinhosilva, <a href="https://commons.wikimedia.org/wiki/File:Great_Hall_of_the_People_(54135740967).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **《中华人民共和国宪法》（中华人民共和国宪法，1982年）：** 现行宪法是1949年以来的第四部，于1982年12月4日通过，经过五次修正（1988、1993、1999、2004、2018年）。主要结构特征包括：
 
@@ -66,6 +72,11 @@ lastUpdated: "2026-03-17"
 
 最高法院在Kesavananda Bharati v. State of Kerala案（AIR 1973 SC 1461）中的裁决（由13名法官组成的合议庭以7比6多数作出）确立了：议会在第368条下的修宪权受到隐含限制——修正案不得破坏宪法的"基本结构"。这一学说——在宪法文本中没有文字依据——被Sudhir Krishnaswamy等学者描述为"后殖民法律史上最重要的宪法发展"。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="新德里印度最高法院中央楼" loading="lazy" />
+<figcaption>印度最高法院在由13名法官组成的合议庭审理的Kesavananda Bharati v. State of Kerala案（1973年）中裁定，宪法修正不得破坏宪法的基本结构。<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 基本结构包括（如后续案例所阐述）：宪法至上、共和与民主政体、世俗性质、权力分立、联邦性质、国家主权和领土完整、个人尊严（Minerva Mills v. Union of India, AIR 1980 SC 1789）、国家统一和完整、司法审查（L. Chandra Kumar v. Union of India, AIR 1997 SC 1125）以及法治。
 
 ### 公益诉讼（PIL）
@@ -81,6 +92,11 @@ lastUpdated: "2026-03-17"
 ### 南非：变革性宪政主义
 
 南非共和国宪法（1996年，Act 108 of 1996）体现了Karl Klare在其1998年开创性论文中所描述的"变革性宪政主义"——一项宪法制定、解释和执行的长期工程，致力于将一个国家的政治和社会制度及权力关系朝着民主、参与和平等的方向加以变革。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="约翰内斯堡宪法山上的南非宪法法院" loading="lazy" />
+<figcaption>建于宪法山昔日监狱旧址上的南非宪法法院负责实施1996年宪法及其可诉的社会经济权利。<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **《权利法案》（第二章）：** 第7-39条列举了广泛的权利，以包含可诉的社会经济权利而著称：
 
@@ -104,6 +120,11 @@ lastUpdated: "2026-03-17"
 ### 巴西：公民宪法
 
 1988年10月5日颁布的《联邦宪法》是经过大量民众参与的制宪会议程序后产生的，超过60,000项修正案由民间社会提交。制宪会议主席Ulysses Guimaraes将其称为"公民宪法"（Constituicao Cidada）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg/1280px-Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg" alt="巴西利亚联邦最高法院夜景" loading="lazy" />
+<figcaption>位于巴西利亚的联邦最高法院（Supremo Tribunal Federal）是1988年&quot;公民宪法&quot;的守护者。<span class="credit">Falcão Alado, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_por_Henrique_Goldenstein_(01).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **主要特征：**
 
@@ -141,6 +162,11 @@ lastUpdated: "2026-03-17"
 ### 菲律宾：后马科斯宪政主义
 
 菲律宾共和国1987年宪法于1987年2月2日经公民投票批准，此前1986年2月的人民力量革命结束了马科斯独裁统治。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/EDSA_People_Power_historical_marker.jpg" alt="题为&quot;EDSA人民力量&quot;的历史标志牌" loading="lazy" />
+<figcaption>纪念1986年2月人民力量革命的历史标志牌；这场革命结束了马科斯独裁统治，并催生了1987年宪法。<span class="credit">Kej Andrés (Ryomaandres), <a href="https://commons.wikimedia.org/wiki/File:EDSA_People_Power_historical_marker.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **主要特征：**
 

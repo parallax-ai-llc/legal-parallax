@@ -4,7 +4,8 @@ name: "Water Rights and Riparian Law: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Environmental Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Horseshoe_Bend_13_February_2023.jpg/1280px-Horseshoe_Bend_13_February_2023.jpg"
+imageCredit: "Charles Wang, <a href=\"https://commons.wikimedia.org/wiki/File:Horseshoe_Bend_13_February_2023.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Riparian_water_rights"
 lastUpdated: "2026-03-16"
@@ -72,6 +73,11 @@ The United States employs two fundamentally different water rights systems, with
 
 **Doctrine:** The prior appropriation doctrine, originating in the mining camps of the 1849 California Gold Rush, awards water rights based on temporal priority of appropriation and beneficial use. The fundamental principle -- "first in time, first in right" -- means that senior appropriators have priority over junior appropriators during periods of shortage, regardless of the location of use relative to the water source.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Arizona_cap_canal.jpg" alt="The Central Arizona Project canal, which carries Colorado River water." loading="lazy" />
+<figcaption>The Central Arizona Project canal, which carries Colorado River water.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Arizona_cap_canal.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Elements:** A valid appropriation requires: (1) intent to appropriate; (2) actual diversion of water from its natural source (though many states have relaxed this requirement for instream flow rights); (3) application to a beneficial use (including domestic, agricultural, industrial, municipal, mining, and increasingly recreational and environmental uses); and (4) in most states, compliance with the state's statutory appropriation procedure (typically filing an application with the state engineer or water board).
 
 **Beneficial Use:** The measure of a water right, defining both the quantity and purpose of the appropriation. Water not applied to beneficial use is subject to forfeiture or abandonment. The doctrine of "use it or lose it" has been criticized for discouraging conservation, and several states have enacted statutes protecting water saved through conservation measures from forfeiture claims.
@@ -81,6 +87,11 @@ The United States employs two fundamentally different water rights systems, with
 ### Federal Water Law
 
 **Winters Doctrine (Federal Reserved Rights):** Under *Winters v. United States*, 207 U.S. 564 (1908), when the federal government reserves land from the public domain (including Indian reservations, national parks, military reservations, and national forests), it implicitly reserves sufficient water to fulfill the purposes of the reservation. Reserved rights are generally senior to all appropriative rights established after the reservation date. Tribal reserved water rights remain among the most significant and contested issues in western water law, with major quantification settlements concluded through the Arizona Water Settlements Act (2004), the Crow Tribe Water Rights Settlement Act (2010), and other congressional legislation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/HooverDamFrontWater.jpg" alt="Hoover Dam on the Colorado River." loading="lazy" />
+<figcaption>Hoover Dam on the Colorado River.<span class="credit">Bureau of Reclamation, <a href="https://commons.wikimedia.org/wiki/File:HooverDamFrontWater.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Clean Water Act (33 U.S.C. § 1251 et seq.):** The CWA regulates water quality through the National Pollutant Discharge Elimination System (NPDES) permit program but does not directly allocate water quantity. However, CWA requirements for maintaining water quality standards and designated uses indirectly affect water allocation by establishing minimum flow requirements for waste assimilation.
 
@@ -129,6 +140,11 @@ Groundwater is treated as a public resource under the WHG, with extraction requi
 ### Flood Protection
 
 The 2002 Elbe flood and the 2013 Central European floods prompted major legislative reforms. The Hochwasserschutzgesetz II (2017) strengthened flood risk management by designating flood risk areas (Überschwemmungsgebiete, WHG § 76), restricting construction in flood plains, requiring municipal flood risk management plans, and authorizing compulsory property acquisition for flood retention areas. Climate change adaptation has become a central element of German water policy.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Cologne_%28K%C3%B6ln%29_Rhine_River_view_b.jpg/1280px-Cologne_%28K%C3%B6ln%29_Rhine_River_view_b.jpg" alt="The Rhine at Cologne." loading="lazy" />
+<figcaption>The Rhine at Cologne.<span class="credit">Neuwieser; derivative work: Georgfotoart, <a href="https://commons.wikimedia.org/wiki/File:Cologne_(K%C3%B6ln)_Rhine_River_view_b.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## ECHR & EU
 

@@ -4,7 +4,8 @@ name: "Wettbewerbs- und Antitrust-Recht: Rechtsvergleich des Globalen Südens"
 date: "2026-03-17"
 nationality: "Globaler Süden"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Antitrust-Recht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/SAMR_Madian_Office_%2820240112144945%29.jpg/1280px-SAMR_Madian_Office_%2820240112144945%29.jpg"
+imageCredit: "N509FZ, <a href=\"https://commons.wikimedia.org/wiki/File:SAMR_Madian_Office_(20240112144945).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Competition_law"
 lastUpdated: "2026-03-17"
@@ -41,6 +42,11 @@ Die State Administration for Market Regulation (SAMR), 2018 durch eine Fusion de
 ### Durchsetzung im Tech-Sektor
 
 Der Zeitraum 2020-2022 war Zeuge einer beispiellosen Antitrust-Durchsetzungskampagne gegen Chinas Plattformwirtschaftsgiganten:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Alibaba_group_Headquarters_%28cropped%29.jpg/1280px-Alibaba_group_Headquarters_%28cropped%29.jpg" alt="Konzernzentrale der Alibaba Group in Hangzhou" loading="lazy" />
+<figcaption>2021 verhängte die SAMR gegen Alibaba ein Rekordbußgeld von 18,228 Mrd. Yuan, weil der Konzern Händler zur Entscheidung &quot;einer von zwei&quot; Plattformen zwang.<span class="credit">Thomas LOMBARD, designed by HASSELL (architects) [ 1 ], <a href="https://commons.wikimedia.org/wiki/File:Alibaba_group_Headquarters_(cropped).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 - **Alibaba Group (2021)**: Die SAMR verhängte eine Rekordstrafe von 18,228 Mrd. RMB (4 % des inländischen Umsatzes 2019) wegen Missbrauchs der Marktbeherrschung durch Exklusivvereinbarungen ("二选一", wähle eins von zwei), die Händler zwangen, ausschließlich auf Alibabas Plattformen zu handeln. Die Entscheidung (Verwaltungsstrafentscheidung der State Administration for Market Regulation [2021] Nr. 28) befand, dass Alibaba eine beherrschende Stellung im chinesischen Online-Einzelhandelsplattformmarkt (Marktanteil über 60 %) innehatte und diese durch vertragliche Beschränkungen, Suchverkehrsherabstufungen und technische Eingriffe gegen Händler missbrauchte, die auch auf konkurrierenden Plattformen (hauptsächlich JD.com und Pinduoduo) verkauften.
 - **Meituan (2022)**: Die SAMR belegte Meituan mit einer Geldstrafe von 3,442 Mrd. RMB (3 % des inländischen Umsatzes 2020) wegen ähnlicher "wähle eins von zwei"-Praktiken im Online-Lebensmittellieferungsmarkt (Verwaltungsstrafentscheidung [2022] Nr. 11).
@@ -124,6 +130,11 @@ CADE (Conselho Administrativo de Defesa Econômica), umstrukturiert durch Gesetz
 ### Mexiko
 
 Mexiko betreibt ein einzigartiges duales Wettbewerbssystem mit zwei Behörden: Die Federal Economic Competition Commission (COFECE) hat allgemeine Wettbewerbszuständigkeit, während das Federal Telecommunications Institute (IFT) ausschließliche Wettbewerbsbefugnis über die Rundfunk- und Telekommunikationssektoren ausübt. Diese Struktur, die durch die Verfassungsreform 2013 (Artikel 28 der mexikanischen Verfassung) etabliert wurde, war speziell darauf ausgelegt, die Marktdominanz von América Móvil/Telmex (Carlos Slim) in Telekommunikation und Televisa im Rundfunk anzugehen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Jornada_por_la_Competencia._Comisi%C3%B3n_Federal_de_Competencia_Econ%C3%B3mica_%28COFECE%29._%2821998901526%29.jpg/1280px-Jornada_por_la_Competencia._Comisi%C3%B3n_Federal_de_Competencia_Econ%C3%B3mica_%28COFECE%29._%2821998901526%29.jpg" alt="Veranstaltung &quot;Jornada por la Competencia&quot; der mexikanischen Wettbewerbskommission, 2015" loading="lazy" />
+<figcaption>Veranstaltung &quot;Jornada por la Competencia&quot; der Bundeskommission für wirtschaftlichen Wettbewerb (COFECE), die in Mexiko die allgemeine Wettbewerbszuständigkeit hat, 2015.<span class="credit">Presidencia de la República Mexicana, <a href="https://commons.wikimedia.org/wiki/File:Jornada_por_la_Competencia._Comisi%C3%B3n_Federal_de_Competencia_Econ%C3%B3mica_(COFECE)._(21998901526).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 Das IFT designierte Telmex/Telcel als "vorherrschendes Wirtschaftsunternehmen" (agente económico preponderante) im Jahr 2014, befand, dass es über 70 % des Telekommunikationsmarktes hielt, und verhängte asymmetrische Regulierung einschließlich Zusammenschaltungsverpflichtungen, Infrastrukturteilungsanforderungen und Werbebeschränkungen. COFECE untersuchte separat Walmart Mexico wegen Missbrauchs der Kaufkraft gegenüber Lieferanten, was 2023 zu einer Strafe von 158,8 Mio. MXN führte.
 

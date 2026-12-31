@@ -4,7 +4,8 @@ name: "刑事共謀：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "組織犯罪", "未遂犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Photo by Mr. Kjetil Ree., <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Conspiracy_(criminal)"
 lastUpdated: "2026-03-11"
@@ -46,6 +47,11 @@ lastUpdated: "2026-03-11"
 ### 機能的行為支配の法理（기능적 행위지배）
 
 大法院は「機能的行為支配論」（기능적 행위지배론）を発展させ、犯罪のすべての構成要件を自ら実行していない者が第30条に基づく共同正犯として責任を負い得る場合を判断している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの韓国大法院庁舎" loading="lazy" />
+<figcaption>ソウルの大法院は、刑法第30条の共同正犯として責任を負う場合を判断するため、機能的行為支配論を発展させた。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **大法院判決2004도3212（2004年）：** 裁判所は、共同正犯の責任には以下が必要であると判示した：(1) 犯罪を行うための共同の意思（공동의 의사）、(2) 共通の計画に基づく機能的な役割分担、および(3) 犯罪の遂行における各参加者の不可欠な役割の寄与。
 
@@ -126,6 +132,11 @@ lastUpdated: "2026-03-11"
 
 連邦憲法裁判所（Bundesverfassungsgericht）は犯罪組織の責任に重要な制限を課してきた：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="カールスルーエの連邦憲法裁判所（Bundesverfassungsgericht）" loading="lazy" />
+<figcaption>カールスルーエの連邦憲法裁判所は、基本法第9条の結社の自由に照らし、刑法典第129条を限定的に解釈するよう求めてきた。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BVerfG 1961年7月25日決定（2 BvR 585/59）：** 裁判所は、組織の会員であることの犯罪化は基本法第9条（結社の自由）と両立しなければならないと判示した。組織への単なる消極的な会員資格は刑事責任に不十分であり、検察は積極的な参加または具体的な支援を証明しなければならない。
 
 **BVerfG 2003年11月12日決定（1 BvR 1316/99）：** 裁判所は、第129条の範囲は結社の自由および表現の自由（基本法第5条）との抵触を防止するために限定的に解釈されなければならないと強調した。
@@ -142,6 +153,11 @@ lastUpdated: "2026-03-11"
 ### 欧州人権裁判所
 
 ECHRは、主に条約の3つの条文を通じて共謀および組織的責任に対処してきた：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの裁判所はDoorson v. Netherlands（1996年）で、組織犯罪の裁判で匿名証人を用いるための第6条上の条件を示した。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **第6条――公正な裁判を受ける権利：** 裁判所は、特に共同共謀者の供述の採用および共同で裁かれる被告人の権利に関して、共謀訴追の公正な裁判保障への適合性を審査してきた。
 

@@ -4,7 +4,8 @@ name: "Tax Treaties: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "International Tax Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Ch%C3%A2teau_de_la_Muette,_Paris_19_March_2019_001.jpg/1280px-Ch%C3%A2teau_de_la_Muette,_Paris_19_March_2019_001.jpg"
+imageCredit: "MySociety, <a href=\"https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_19_March_2019_001.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tax_treaty"
 lastUpdated: "2026-03-16"
@@ -109,6 +110,11 @@ The United States is notably absent from the Multilateral Instrument. The Treasu
 
 **Boulez v. Commissioner, 83 T.C. 584 (1984):** The Tax Court examined whether payments to conductor Pierre Boulez constituted royalties or personal service income under the U.S.-Germany tax treaty, illustrating the importance of treaty characterization for determining withholding rates.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Pierre_Boulez_1968.jpg/1280px-Pierre_Boulez_1968.jpg" alt="Pierre Boulez" loading="lazy" />
+<figcaption>Conductor Pierre Boulez, whose U.S. recording fees were treated as personal service income rather than treaty-exempt royalties in Boulez v. Commissioner (1984).<span class="credit">Joost Evers (ANEFO), <a href="https://commons.wikimedia.org/wiki/File:Pierre_Boulez_1968.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></span></figcaption>
+</figure>
+
 **National Westminster Bank, PLC v. United States, 512 F.3d 1347 (Fed. Cir. 2008):** The Federal Circuit addressed the interaction between treaty benefits and domestic provisions regarding branch profits tax, clarifying the relationship between the non-discrimination article and domestic anti-abuse rules.
 
 ## Germany
@@ -139,6 +145,11 @@ Germany adheres closely to the OECD PE definition in Article 5. The BFH has deve
 **BFH Decision I R 75/09 (2013):** The court held that a foreign company's use of server infrastructure in Germany could constitute a PE if the company had effective control over the servers, applying the OECD Commentary's guidance on electronic commerce.
 
 **BFH Decision I R 54/14 (2016):** Addressed the independent agent exception, holding that an agent with broad authority to negotiate and execute contracts in Germany constituted a dependent agent PE even though the agent also represented other principals.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Bundesfinanzhof_M%C3%BCnchen_1.jpg/1280px-Bundesfinanzhof_M%C3%BCnchen_1.jpg" alt="Federal Fiscal Court (Bundesfinanzhof), Munich" loading="lazy" />
+<figcaption>Federal Fiscal Court (Bundesfinanzhof), Munich<span class="credit">Ricardalovesmonuments, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_M%C3%BCnchen_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Treaty Abuse Prevention
 
@@ -205,6 +216,11 @@ Key MLI provisions adopted most broadly:
 ### ECHR and Tax Treaty Disputes
 
 **Stec v. United Kingdom (Application No. 65731/01, 2006):** While not directly a tax treaty case, the Grand Chamber's discussion of fiscal policy margin of appreciation has been applied to treaty benefit disputes.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="European Court of Human Rights building, Strasbourg" loading="lazy" />
+<figcaption>European Court of Human Rights building, Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **National & Provincial Building Society v. United Kingdom (Application No. 21319/93, 1997):** The Court upheld retroactive tax legislation enacted to close an unintended tax loophole, establishing that states have wide latitude in designing tax systems, relevant to treaty override situations.
 

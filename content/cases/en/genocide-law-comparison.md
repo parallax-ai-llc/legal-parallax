@@ -4,7 +4,8 @@ name: "Genocide: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["International Law", "Criminal Law", "Human Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Raphael_Lemkin_02.jpg/500px-Raphael_Lemkin_02.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Raphael_Lemkin_02.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Genocide"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Genocide -- the deliberate destruction of a national, ethnic, racial, or religio
 ### Legal Framework
 
 South Korea ratified the Rome Statute in 2002 and enacted the **Act on Punishment of Crimes Under the Jurisdiction of the International Criminal Court** (ICC Crimes Act) on November 23, 2007. Article 8 of the Act defines and criminalizes genocide, closely mirroring the Rome Statute's definition under Article 6.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/International_Criminal_Court_building_%282019%29_in_The_Hague_01.jpg/1280px-International_Criminal_Court_building_%282019%29_in_The_Hague_01.jpg" alt="The International Criminal Court in The Hague, whose Rome Statute Korea implemented through its 2007 ICC Crimes Act." loading="lazy" />
+<figcaption>The International Criminal Court in The Hague, whose Rome Statute Korea implemented through its 2007 ICC Crimes Act.<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:International_Criminal_Court_building_(2019)_in_The_Hague_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 The Act criminalizes acts committed with the intent to destroy, in whole or in part, a national, ethnical, racial, or religious group:
 
@@ -115,6 +121,11 @@ Germany exercises **full universal jurisdiction** over genocide under Section 1 
 
 **Nikola Jorgic (1997/2007):** A Bosnian Serb convicted by the Dusseldorf Higher Regional Court of genocide committed during the Bosnian War. He led a paramilitary group that terrorized Muslim civilians in the Doboj region. His conviction was upheld by the Federal Constitutional Court and, in *Jorgic v. Germany* (2007), by the European Court of Human Rights, which confirmed that Germany's exercise of universal jurisdiction did not violate Articles 5, 6, or 7 of the ECHR. This case established an important precedent for universal jurisdiction over genocide.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="The Federal Constitutional Court in Karlsruhe, which upheld the genocide conviction of Nikola Jorgic." loading="lazy" />
+<figcaption>The Federal Constitutional Court in Karlsruhe, which upheld the genocide conviction of Nikola Jorgic.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Onesphore R. (2021):** A Rwandan national convicted by the Frankfurt Higher Regional Court as a co-perpetrator of genocide committed at the church of Kiziguro, Rwanda, in April 1994. He was found guilty of aiding in the killing of over 400 Tutsi civilians who had sought refuge in the church.
 
 **Taha Al-Jumailly (2021):** An Iraqi national convicted by the Frankfurt Higher Regional Court of genocide against the Yazidi people, crimes against humanity, war crimes, and human trafficking. The court found him guilty of involvement in the enslavement and abuse of Yazidi women and girls by ISIS in 2014-2015. He was sentenced to life imprisonment and ordered to pay approximately EUR 50,000 in compensation. This was a landmark case as the **first-ever conviction worldwide for genocide against the Yazidis**.
@@ -122,6 +133,11 @@ Germany exercises **full universal jurisdiction** over genocide under Section 1 
 ### Genocide Denial
 
 Under **Section 130(3) StGB** (Volksverhetzung / incitement to hatred), publicly approving, denying, or downplaying genocide, crimes against humanity, or war crimes committed under National Socialist rule is punishable by up to 5 years' imprisonment. A 2022 amendment broadened the provision to cover denial or gross trivialization of other internationally recognized genocides when done in a manner likely to incite hatred or disturb public peace.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Holocaust-Mahnmal_Berlin_2006.jpg/1280px-Holocaust-Mahnmal_Berlin_2006.jpg" alt="The Memorial to the Murdered Jews of Europe in Berlin; Germany criminalizes denial of the Holocaust under Section 130(3) StGB." loading="lazy" />
+<figcaption>The Memorial to the Murdered Jews of Europe in Berlin; Germany criminalizes denial of the Holocaust under Section 130(3) StGB.<span class="credit">K. Weisser, <a href="https://commons.wikimedia.org/wiki/File:Holocaust-Mahnmal_Berlin_2006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/de/deed.en">CC BY-SA 2.0 de</a></span></figcaption>
+</figure>
 
 ### 2024 VStGB Reform
 
@@ -142,6 +158,11 @@ The ECHR does not itself define or criminalize genocide -- it is a human rights 
 ### Landmark ECHR Cases
 
 **Jorgic v. Germany (2007):** The Court upheld Germany's exercise of universal jurisdiction over genocide committed in Bosnia, finding no violation of Articles 5, 6, or 7 ECHR. The Court confirmed that the erga omnes obligation to punish genocide permitted states to exercise universal jurisdiction regardless of the nationality of the accused. The Court also endorsed a broader interpretation of "intent to destroy," accepting that destruction of a group need not mean exclusively physical or biological destruction.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="The courtroom of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Perincek v. Switzerland (2015, Grand Chamber):** Dogu Perincek, a Turkish politician, was convicted by Swiss courts for publicly denying the Armenian genocide. The Grand Chamber ruled 10-7 that Switzerland violated Article 10 (freedom of expression), finding the conviction was not "necessary in a democratic society." Key reasoning included: (a) Perincek's statements, while offensive, did not constitute a call to hatred or violence; (b) there was no direct link between Switzerland and the events of 1915; (c) the Court distinguished Holocaust denial -- which may be lawfully criminalized given its direct connection to anti-democratic ideology -- from denial of other genocides. This decision created significant controversy for its perceived double standard between the Holocaust and other recognized genocides.
 

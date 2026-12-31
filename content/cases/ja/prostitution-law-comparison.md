@@ -4,7 +4,8 @@ name: "売春：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "性労働政策", "人権"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg"
+imageCredit: "Wei-Te Wong, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prostitution"
 lastUpdated: "2026-03-11"
@@ -171,6 +172,11 @@ ECHRは売春に対する特定の規制モデルを義務付けていない。�
 #### M.A. and Others v. France (2024)
 
 売春規制に関する最も重要なECHRの判断は**M.A. and Others v. France**（Application Nos. 63664/19 et al.）であり、2024年7月25日に判決が下された。この事件はフランスの2016年4月13日法律第2016-444号に異議を唱えるものであった。同法は性的サービスの購入を犯罪化し（1,500ユーロの罰金、再犯は3,750ユーロに引き上げ）、性の売却を非犯罪化した――いわゆる「北欧モデル」または「需要終了」アプローチである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの人権宮。欧州人権裁判所は2024年にM.A. and Others v. Franceを判決した。" loading="lazy" />
+<figcaption>ストラスブールの人権宮。欧州人権裁判所は2024年にM.A. and Others v. Franceを判決した。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **申請者：** フランスで性労働に従事する様々な国籍の男女261名。彼らは2016年法による顧客の犯罪化がECHR第2条（生命権）、第3条（非人道的な取扱いの禁止）、および第8条（私生活の尊重の権利）に基づく権利を侵害し、同法がより危険な労働条件に追いやったと主張した。
 

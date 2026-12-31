@@ -4,7 +4,8 @@ name: "Right to Education: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Education Rights"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/National_Higher_Education_Entrance_Examination_NK.JPG/1280px-National_Higher_Education_Entrance_Examination_NK.JPG"
+imageCredit: "Honeyhuyue, <a href=\"https://commons.wikimedia.org/wiki/File:National_Higher_Education_Entrance_Examination_NK.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_education"
 lastUpdated: "2026-03-17"
@@ -40,6 +41,11 @@ The Education Law of the People's Republic of China (jiaoyu fa, 1995, revised 20
 
 The National College Entrance Examination (gaokao, literally "high examination"), administered annually over two to four days in June, is the primary gateway to higher education and one of the most consequential examinations in the world, taken by approximately 12.91 million students in 2024. The gaokao operates on a provincial quota system, with each university allocating admission slots to different provinces, creating significant regional disparities. Students in Beijing and Shanghai, where elite universities are concentrated, face lower admission thresholds than students from populous provinces like Henan or Shandong.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Vertical_banners_about_NCEE_at_Beijing_No._14_High_School_%2820230608144119%29.jpg/1280px-Vertical_banners_about_NCEE_at_Beijing_No._14_High_School_%2820230608144119%29.jpg" alt="Banners about the gaokao at a Beijing high school." loading="lazy" />
+<figcaption>Banners about the gaokao at a Beijing high school.<span class="credit">N509FZ, <a href="https://commons.wikimedia.org/wiki/File:Vertical_banners_about_NCEE_at_Beijing_No._14_High_School_(20230608144119).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 Gaokao reform has been ongoing since 2014, when the State Council issued the Opinions on Deepening Reform of the Examination and Enrollment System. The "3+3" model (adopted in Shanghai and Zhejiang from 2017, subsequently in other provinces) allows students to choose three subjects beyond the mandatory Chinese, mathematics, and English, replacing the traditional arts/science track division. The "3+1+2" model (adopted in Guangdong, Hebei, and other provinces from 2021) requires physics or history as one mandatory choice.
 
 The gaokao's role in social mobility is contested. Research by Peking University's China Institute for Educational Finance Research found that students from rural areas constituted only 16.3% of admissions at elite (C9 League) universities in 2022, despite comprising approximately 36% of the population. The "special admission plans" (zhuanxiang jihua), including the National Special Plan for Rural and Impoverished Areas (guojia zhuanxiang jihua) introduced in 2012, have allocated approximately 100,000 additional elite university places annually for students from designated counties, partially addressing but not resolving the rural-urban gap.
@@ -63,6 +69,11 @@ The "rural teacher support plan" (xiangcun jiaoshi zhichi jihua, 2015) attempted
 ### From Directive Principle to Fundamental Right
 
 India's journey toward recognizing education as a fundamental right spans five decades. The original Constitution (1950) placed education in the Directive Principles of State Policy: Article 45 directed the state to "endeavour to provide, within a period of ten years from the commencement of this Constitution, for free and compulsory education for all children until they complete the age of fourteen years." Article 41 directed the state to make "effective provision for securing the right to work, to education and to public assistance in cases of unemployment, old age, sickness and disablement."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Supreme_Court_of_India_-_Central_Wing.jpg" alt="The Supreme Court of India, which read the right to education into Article 21." loading="lazy" />
+<figcaption>The Supreme Court of India, which read the right to education into Article 21.<span class="credit">en:User:MohitSingh, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_-_Central_Wing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 The Supreme Court's evolution on education rights began with Mohini Jain v. State of Karnataka (1992 (3) SCC 666), where Justice Kuldip Singh held that "the right to education flows directly from the right to life" under Article 21. In Unni Krishnan v. State of Andhra Pradesh ((1993) 1 SCC 645), the Court affirmed that the right to education was a fundamental right for children up to age 14, derived from Article 21 read with Article 45, though not unlimited beyond that age.
 
@@ -127,6 +138,11 @@ Mexico's Article 3 of the Constitution -- one of the most amended provisions in 
 ### Indonesian Education Budget Mandate
 
 Article 31(4) of the Indonesian Constitution (as amended in 2002) provides: "The state shall give priority to the education budget allocation of a minimum 20 percent of the state budget as well as of the regional budgets to fulfill the needs of the implementation of national education." This provision -- one of the few constitutionally mandated education spending floors globally -- was the subject of Constitutional Court Decision No. 012/PUU-III/2005, where the Court found that the government's failure to meet the 20% threshold violated the Constitution.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Sekolah_Santa_Ursula_Jakarta.jpg/1280px-Sekolah_Santa_Ursula_Jakarta.jpg" alt="A school in Jakarta, Indonesia." loading="lazy" />
+<figcaption>A school in Jakarta, Indonesia.<span class="credit">Rantemario, <a href="https://commons.wikimedia.org/wiki/File:Sekolah_Santa_Ursula_Jakarta.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 The National Education System Law (UU Sisdiknas, Law No. 20 of 2003) establishes: nine years of compulsory education (Article 6, extended to 12 years by Ministerial Regulation in 2015); the right of every citizen to quality education (Article 5); the obligation of the central and regional governments to guarantee the availability of funds for national education (Article 46); and the national curriculum framework (Article 36-38).
 

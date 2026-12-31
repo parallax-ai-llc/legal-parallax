@@ -4,7 +4,8 @@ name: "Nuclear Weapons Policy: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Military Law", "International Law", "Disarmament Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Trinity_Detonation_T%26B.jpg/1280px-Trinity_Detonation_T%26B.jpg"
+imageCredit: "United States Department of Energy, <a href=\"https://commons.wikimedia.org/wiki/File:Trinity_Detonation_T%26B.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nuclear_weapons_and_the_United_States"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ On April 26, 2023, President Yoon Suk-yeol and President Biden issued the Washin
 - Enhanced information sharing on nuclear planning and strategy
 - South Korean conventional support for U.S. nuclear operations in contingency
 - Reaffirmation of U.S. extended deterrence commitment
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/President_Joe_Biden_and_President_of_the_Republic_of_Korea_Yoon_Suk_Yeol_hold_a_joint_press_conference_on_Wednesday%2C_April_26%2C_2023_in_the_Rose_Garden_at_the_White_House.jpg/1280px-thumbnail.jpg" alt="Presidents Joe Biden and Yoon Suk-yeol at a joint press conference, 26 April 2023" loading="lazy" />
+<figcaption>Presidents Joe Biden and Yoon Suk-yeol at their joint press conference in the White House Rose Garden on 26 April 2023, where the Washington Declaration was announced.<span class="credit">The White House, <a href="https://commons.wikimedia.org/wiki/File:President_Joe_Biden_and_President_of_the_Republic_of_Korea_Yoon_Suk_Yeol_hold_a_joint_press_conference_on_Wednesday,_April_26,_2023_in_the_Rose_Garden_at_the_White_House.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Domestic Nuclear Debate
 
@@ -113,6 +119,11 @@ Germany participates in NATO's nuclear sharing arrangements, hosting approximate
 
 **Legal Controversy:** Critics argue that NATO nuclear sharing violates Articles I and II of the NPT, which prohibit nuclear-weapon states from transferring nuclear weapons to non-nuclear-weapon states and vice versa. NATO and participating states maintain that nuclear sharing was an existing practice when the NPT was negotiated and that transfer of control occurs only in wartime, when the NPT would no longer apply. This interpretation remains contested by non-aligned states and disarmament advocates.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/B%C3%BCchel_Fliegerhorst.jpg/1280px-B%C3%BCchel_Fliegerhorst.jpg" alt="Büchel Air Base in Rhineland-Palatinate" loading="lazy" />
+<figcaption>Büchel Air Base in Rhineland-Palatinate, where U.S. B61 bombs are stored under NATO nuclear sharing.<span class="credit">Stahlkocher, <a href="https://commons.wikimedia.org/wiki/File:B%C3%BCchel_Fliegerhorst.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Policy Debate
 
 Germany's nuclear policy debate has intensified since Russia's invasion of Ukraine:
@@ -134,11 +145,21 @@ On July 8, 1996, the International Court of Justice delivered its Advisory Opini
 
 The split decision (7-7 with President Bedjaoui's casting vote on the self-defense exception) remains the most significant and debated international judicial pronouncement on nuclear weapons.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Peace_Palace_The_Hague.jpg/1280px-Peace_Palace_The_Hague.jpg" alt="Peace Palace in The Hague, seat of the International Court of Justice" loading="lazy" />
+<figcaption>The Peace Palace in The Hague, seat of the International Court of Justice, which gave its nuclear weapons advisory opinion in 1996.<span class="credit">Iamthestig, <a href="https://commons.wikimedia.org/wiki/File:Peace_Palace_The_Hague.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Treaty on the Prohibition of Nuclear Weapons (TPNW)
 
 The TPNW, adopted on July 7, 2017, and entering into force on January 22, 2021, is the first multilateral treaty to comprehensively prohibit nuclear weapons. Article 1 prohibits states parties from developing, testing, producing, manufacturing, acquiring, possessing, stockpiling, using, or threatening to use nuclear weapons.
 
 As of 2026, 94 states have ratified the TPNW. No nuclear-weapon state, NATO member (including Germany), or U.S. ally under a nuclear umbrella (including South Korea and Japan) has signed or ratified the treaty. The absence of nuclear-armed and nuclear-dependent states limits the TPNW's practical disarmament impact but proponents argue it establishes a normative framework that will progressively delegitimize nuclear weapons.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/United_Nations_Headquarters%2C_seen_from_an_NYC_Ferry_on_the_East_River.jpg/1280px-United_Nations_Headquarters%2C_seen_from_an_NYC_Ferry_on_the_East_River.jpg" alt="United Nations Headquarters in New York" loading="lazy" />
+<figcaption>United Nations Headquarters in New York, where the Treaty on the Prohibition of Nuclear Weapons was adopted in 2017.<span class="credit">Jdforrester, <a href="https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters,_seen_from_an_NYC_Ferry_on_the_East_River.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Nuclear-Weapon-Free Zones
 
@@ -198,6 +219,11 @@ South Korea and Germany rely on U.S. nuclear weapons for their ultimate security
 ### Disarmament Versus Deterrence
 
 The fundamental tension in nuclear weapons law is between the disarmament obligation (NPT Article VI, ICJ Advisory Opinion) and the continued reliance on nuclear deterrence. The TPNW represents the most ambitious attempt to resolve this tension through comprehensive prohibition, but its effectiveness is limited by the non-participation of nuclear-armed states and their allies. The ICJ's inability to rule definitively on the legality of nuclear weapons use in extreme self-defense continues to provide legal ambiguity that nuclear-armed states exploit to justify their arsenals.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Genbaku_Dome04-r.JPG/1280px-Genbaku_Dome04-r.JPG" alt="Hiroshima Peace Memorial (Genbaku Dome)" loading="lazy" />
+<figcaption>The Hiroshima Peace Memorial (Genbaku Dome), preserved as it stood after the atomic bombing of 6 August 1945.<span class="credit">Oilstreet, <a href="https://commons.wikimedia.org/wiki/File:Genbaku_Dome04-r.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.5">CC BY 2.5</a></span></figcaption>
+</figure>
 
 ## Timeline
 

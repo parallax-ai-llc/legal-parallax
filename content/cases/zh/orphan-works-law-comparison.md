@@ -4,7 +4,8 @@ name: "孤儿作品许可：跨法域比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "版权法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Library_of_Congress%2C_showing_three_levels_crowded_with_stacks_of_books_and_newspapers_LCCN2017646700.jpg"
+imageCredit: "Library of Congress, <a href=\"https://commons.wikimedia.org/wiki/File:Library_of_Congress,_showing_three_levels_crowded_with_stacks_of_books_and_newspapers_LCCN2017646700.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Orphan_work"
 lastUpdated: "2026-03-16"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-16"
 
 **韩国学数字档案馆：** 韩国学中央研究院(한국학중앙연구원)运营一个历史和文化资料数字档案馆，对20世纪无法找到权利人的资料使用法定许可制度。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/190902_%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%8F%84%EC%84%9C%EA%B4%80_%EB%B3%B8%EA%B4%80_%EC%A0%84%EA%B2%BD002.jpg/1280px-190902_%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%8F%84%EC%84%9C%EA%B4%80_%EB%B3%B8%EA%B4%80_%EC%A0%84%EA%B2%BD002.jpg" alt="首尔的韩国国立中央图书馆主楼" loading="lazy" />
+<figcaption>引领韩国文化遗产数字化的首尔国立中央图书馆。<span class="credit">Kso19840627, <a href="https://commons.wikimedia.org/wiki/File:190902_%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%8F%84%EC%84%9C%EA%B4%80_%EB%B3%B8%EA%B4%80_%EC%A0%84%EA%B2%BD002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 法律框架
@@ -85,9 +91,19 @@ lastUpdated: "2026-03-16"
 
 **Google Books和解方案（被驳回）：** 提议的Google Books和解方案（2009年），本将创建一个使用孤儿作品的综合框架，包括图书权利登记处和收入分享机制，但被Chin法官在Authors Guild v. Google (770 F. Supp. 2d 666 (S.D.N.Y. 2011))中以该方案实质上改写了版权法并引发反垄断问题为由驳回。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Google_Book_Search_-_notice_board_at_michigan_university_library.jpg/1280px-Google_Book_Search_-_notice_board_at_michigan_university_library.jpg" alt="密歇根大学图书馆的谷歌图书搜索告示牌" loading="lazy" />
+<figcaption>密歇根大学图书馆的谷歌图书搜索告示牌，该馆是谷歌数字化馆藏的图书馆之一。<span class="credit">Andrew Turner, <a href="https://commons.wikimedia.org/wiki/File:Google_Book_Search_-_notice_board_at_michigan_university_library.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 第108条图书馆例外
 
 17 U.S.C. Section 108为图书馆和档案馆提供了有限的例外，允许为保存、替换损坏副本和馆际互借而复制和分发副本。然而，第108条未专门涉及孤儿作品或大规模数字化，其范围比大多数文化机构综合数字化项目所需的要窄。版权局正在进行的第108条研究小组已建议对该条款进行现代化改造，但国会尚未采取行动。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/LOC_Main_Reading_Room_Highsmith.jpg/1280px-LOC_Main_Reading_Room_Highsmith.jpg" alt="美国国会图书馆主阅览室" loading="lazy" />
+<figcaption>华盛顿特区美国国会图书馆主阅览室。<span class="credit">Carol M. Highsmith, <a href="https://commons.wikimedia.org/wiki/File:LOC_Main_Reading_Room_Highsmith.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 风险导向方法
 
@@ -167,6 +183,11 @@ lastUpdated: "2026-03-16"
 
 根据指令第3条第6款建立的欧盟知识产权局孤儿作品数据库，维护着欧盟各文化遗产机构识别的孤儿作品公共登记册。截至2025年，该数据库包含超过14,000件孤儿作品的记录，最大贡献来自英国（脱欧前登记）、德国、法国和荷兰的机构。该数据库促进了相互承认，并提供了特定作品孤儿作品地位的透明度。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/EUIPO_building_garden.jpg/1280px-EUIPO_building_garden.jpg" alt="阿利坎特的欧盟知识产权局总部大楼与花园" loading="lazy" />
+<figcaption>负责维护欧盟孤儿作品数据库的西班牙阿利坎特欧盟知识产权局(EUIPO)总部。<span class="credit">Kristof Roomp, <a href="https://commons.wikimedia.org/wiki/File:EUIPO_building_garden.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 欧洲人权法院相关考量
 
 **《第一议定书》第1条（财产权）：** 未经权利人明确同意使用孤儿作品引发了欧洲人权公约财产权保护下的潜在问题。《孤儿作品指令》通过勤勉搜索要求和权利人终止孤儿作品地位并要求合理补偿的能力来解决这一问题，这些机制旨在实现文化获取与财产权之间的适当平衡。
@@ -194,6 +215,11 @@ lastUpdated: "2026-03-16"
 ### 大规模数字化：尚未解决的挑战
 
 尽管所有法域都取得了进展，文化遗产馆藏的大规模数字化仍是一个基本未解决的挑战。问题的规模——图书馆和档案馆藏中数千万件无法找到权利人的作品——超出了即使是简化的勤勉搜索程序的处理能力。欧盟将孤儿作品认定、绝版作品延伸集体许可和备用例外相结合，代表了解决大规模数字化问题最全面的尝试，但在各成员国的实施情况参差不齐。美国对合理使用的依赖，虽然得到了Google Books和HathiTrust的验证，但对许多机构来说仍缺乏足够的确定性。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Scribe_Machine_Acquisition_3.jpg/1280px-Scribe_Machine_Acquisition_3.jpg" alt="互联网档案馆的Scribe图书扫描设备" loading="lazy" />
+<figcaption>用于大规模数字化的互联网档案馆Scribe图书扫描设备。<span class="credit">Jason "Textfiles" Scott, <a href="https://commons.wikimedia.org/wiki/File:Scribe_Machine_Acquisition_3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 时间线
 

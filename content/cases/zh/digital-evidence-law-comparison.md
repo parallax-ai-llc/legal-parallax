@@ -4,7 +4,8 @@ name: "数字证据：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑事诉讼", "数字取证", "隐私法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Google_Nexus_S_smartphone.jpg"
+imageCredit: "Beth Kanter, <a href=\"https://commons.wikimedia.org/wiki/File:Google_Nexus_S_smartphone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Digital_evidence"
 lastUpdated: "2026-03-11"
@@ -51,6 +52,11 @@ lastUpdated: "2026-03-11"
 
 **关联性与比例原则：** 搜查必须限于与调查相关的数据，与最小侵害原则保持一致。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草区的韩国大法院" loading="lazy" />
+<figcaption>位于首尔瑞草区的韩国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 数字取证标准
 
 大检察厅（대검찰청）下设国家数字取证中心（국가디지털포렌식센터），于2008年成立，提供标准化的鉴定检查服务，并制定了《数字取证指南》（디지털 포렌식 가이드라인），确立证据收集、保全和分析的程序。
@@ -72,6 +78,11 @@ lastUpdated: "2026-03-11"
 **Carpenter v. United States, 585 U.S. 296 (2018)：** 法院以5比4裁定，获取历史基站位置信息（CSLI）构成需要搜查令的第四修正案搜查。该判决具有开创性意义，将第四修正案保护扩展至第三方持有的数字记录，限制了Smith v. Maryland (1979)确立的第三方原则。
 
 **United States v. Jones, 565 U.S. 400 (2012)：** 法院裁定，在车辆上安装GPS追踪设备构成第四修正案下的"搜查"。Sotomayor大法官的协同意见预示着数字时代第四修正案理论的更广泛重新审视。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="在Riley诉加利福尼亚州案（2014年）中裁定搜查手机需要搜查令的美国联邦最高法院" loading="lazy" />
+<figcaption>在Riley诉加利福尼亚州案（2014年）中裁定搜查手机需要搜查令的美国联邦最高法院<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Stored Communications Act (SCA)——18 U.S.C. Sections 2701-2712
 
@@ -111,6 +122,11 @@ Clarifying Lawful Overseas Use of Data (CLOUD) Act (Pub. L. 115-141, Title V)解
 - 对个人全部数字生活的访问
 
 该权利仅可在存在对特别重要法律利益（生命、自由或国家基础）的具体危险的事实迹象时加以限制，且访问必须经法官授权。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20200909090945.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20200909090945.jpg" alt="2008年确认信息技术系统机密性与完整性基本权利的德国联邦宪法法院" loading="lazy" />
+<figcaption>2008年确认信息技术系统机密性与完整性基本权利的德国联邦宪法法院<span class="credit">DrHackbert, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20200909090945.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### StPO规定
 

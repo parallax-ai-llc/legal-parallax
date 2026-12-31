@@ -4,7 +4,8 @@ name: "스토킹: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "신변 안전", "괴롭힘법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Council_of_Europe_Palais_de_l%27Europe_aerial_view.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe_aerial_view.JPG"
+imageCredit: "Architect: Henry Bernard Photo: Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe_aerial_view.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stalking"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 스토킹 방지 입법은 20년 이상의 옹호 활동과 실패한 법안 끝에 2021년 10월 21일 시행되었다. 스토킹범죄의 처벌 등에 관한 법률은 스토킹을 특정인 또는 그 가족, 동거인, 관련인에 대해 의사에 반하여 반복적으로 행하는 행위로 정의하며, 이에는 접근하거나 따라가는 행위, 주거, 직장, 학교 또는 기타 자주 방문하는 장소에서 감시하거나 대기하는 행위, 편지, 이메일 또는 기타 통신을 보내는 행위, 주거나 직장에 물건을 놓는 행위 등이 포함된다. 부속 법률인 스토킹 방지 및 피해자 보호에 관한 법률은 피해자 지원 기반 시설을 확립한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="서울 여의도의 국회의사당. 스토킹범죄의 처벌 등에 관한 법률은 오랜 논의 끝에 2021년 제정되었다." loading="lazy" />
+<figcaption>서울 여의도의 국회의사당. 스토킹범죄의 처벌 등에 관한 법률은 오랜 논의 끝에 2021년 제정되었다.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 형량
 
@@ -64,6 +70,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 미국은 스토킹을 독립적 범죄로 최초 범죄화한 국가이다. 법적 체계는 주 형법과 연방법의 두 수준에서 작동한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="미국 의사당. 의회는 주간(州間) 스토킹을 연방범죄(18 U.S.C. § 2261A)로 정하고 여성폭력방지법(VAWA)으로 확대했다." loading="lazy" />
+<figcaption>미국 의사당. 의회는 주간(州間) 스토킹을 연방범죄(18 U.S.C. § 2261A)로 정하고 여성폭력방지법(VAWA)으로 확대했다.<span class="credit">United_States_Capitol_-_west_front.jpg: Architect of the Capitol derivative work: O.J., <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **기원 -- California Penal Code Section 646.9 (1990):** 세계 최초의 스토킹 방지법은 오렌지 카운티 시법원 판사 존 왓슨이 개발하여 에드 로이스 연방 하원의원과 함께 1990년에 도입하였다. 이 법은 두 건의 유명 사건 -- 1982년 여배우 테레사 살다나 흉기 공격 사건과 집착광 팬에 의한 1989년 여배우 레베카 쉐퍼 살인 사건 -- 에 대한 직접적 대응이었다. 이 법률은 개별적인 폭행이나 위협 행위를 별도로 기소하는 대신 행동 패턴 자체를 범죄화했다는 점에서 혁명적이었다. 캘리포니아 제정 후 3년 이내에 50개 주 전체가 형사상 괴롭힘, 형사상 위협 등 다양한 명칭으로 스토킹 방지법을 채택하였다.
 
@@ -100,6 +111,11 @@ lastUpdated: "2026-03-11"
 
 독일은 2007년 3월 Section 238 StGB(Nachstellung)를 도입하여 스토킹을 범죄화하였다. 이 조항은 2017년과 2021년에 두 차례 중요한 개정을 거쳤으며, 각각 형사 책임의 문턱을 낮추고 유죄판결률을 개선하는 것을 목표로 하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="연방하원(분데스타크)이 있는 베를린 제국의회 의사당. 스토킹(Nachstellung)은 2007년 형법 제238조로 범죄화되었고 2021년 확대되었다." loading="lazy" />
+<figcaption>연방하원(분데스타크)이 있는 베를린 제국의회 의사당. 스토킹(Nachstellung)은 2007년 형법 제238조로 범죄화되었고 2021년 확대되었다.<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Section 238 StGB -- Nachstellung:** 이 법률은 타인에 대해 권한 없이 행하는 특정 스토킹 행위를 열거하며, 이에는 물리적 근접성 추구, 통신 또는 기타 수단을 통한 접촉 시도, 타인의 개인정보를 남용하여 상품이나 서비스를 주문하거나 제3자가 접촉하도록 하는 행위, 본인 또는 가까운 사람에 대한 생명, 신체, 건강 또는 자유에 대한 침해 위협, 유사한 행위가 포함된다.
 
 ### 법적 기준의 발전
@@ -131,6 +147,11 @@ Section 238 StGB에 따른 형사 기소 외에도, 피해자는 2002년에 제�
 ### 유럽평의회 -- 이스탄불 협약(2011)
 
 여성에 대한 폭력 및 가정 폭력의 예방과 근절에 관한 유럽평의회 협약(이스탄불 협약)은 2011년 5월 11일 서명을 위해 개방되었으며, 스토킹을 다루는 가장 포괄적인 국제 법적 프레임워크를 제공한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="프랑스 스트라스부르의 유럽인권재판소. Volodina v. Russia (No. 2)(2021)는 사이버스토킹으로부터 여성을 보호하지 못한 국가 책임을 인정했다." loading="lazy" />
+<figcaption>프랑스 스트라스부르의 유럽인권재판소. Volodina v. Russia (No. 2)(2021)는 사이버스토킹으로부터 여성을 보호하지 못한 국가 책임을 인정했다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **제34조 -- 스토킹:** "당사국은 타인에 대해 위협적 행위에 반복적으로 관여하여 그의 안전에 대한 공포를 야기하는 의도적 행위가 범죄화되도록 보장하는 데 필요한 입법적 또는 기타 조치를 취해야 한다." 이 협약은 당사국에 일반적인 괴롭힘이나 위협 법률에만 의존하지 않고 스토킹을 특정 범죄로 확립할 것을 요구한다.
 

@@ -4,7 +4,8 @@ name: "Judicial Review: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Judicial Systems", "Democratic Governance"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg"
+imageCredit: "Wei-Te Wong, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Judicial_review"
 lastUpdated: "2026-03-11"
@@ -73,9 +74,19 @@ A distinctive feature of the Korean Constitutional Court is its frequent use of 
 
 Judicial review in the United States is not explicitly enumerated in the Constitution but was established as a constitutional principle by Chief Justice John Marshall in Marbury v. Madison, 5 U.S. (1 Cranch) 137 (1803). The American system employs diffuse judicial review: all courts -- federal and state, trial and appellate -- may determine the constitutionality of laws within the context of cases and controversies before them, with the Supreme Court serving as the final arbiter.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court building in Washington, D.C." loading="lazy" />
+<figcaption>The U.S. Supreme Court building in Washington, D.C. American judicial review is diffuse: any court may decline to apply an unconstitutional law.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Marbury v. Madison (1803)
 
 Chief Justice Marshall's opinion established several foundational principles: the Constitution is the supreme law; an act of the legislature repugnant to the Constitution is void; and it is emphatically the province and duty of the judicial department to say what the law is. The case arose when William Marbury sought a writ of mandamus compelling Secretary of State James Madison to deliver his judicial commission. Marshall held that while Marbury had a right to the commission, the Judiciary Act of 1789's grant of original jurisdiction to the Supreme Court for writs of mandamus exceeded the Constitution's definition of the Court's original jurisdiction, thus establishing the power of judicial review by invalidating a portion of a federal statute.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/John_Marshall_by_Henry_Inman%2C_1832.jpg" alt="Portrait of Chief Justice John Marshall by Henry Inman, 1832" loading="lazy" />
+<figcaption>Chief Justice John Marshall, author of Marbury v. Madison (1803), in an 1832 portrait by Henry Inman.<span class="credit">Henry Inman, <a href="https://commons.wikimedia.org/wiki/File:John_Marshall_by_Henry_Inman,_1832.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Standing and Justiciability
 
@@ -105,6 +116,11 @@ The Supreme Court's exercise of judicial review has generated significant contro
 ### Legal Framework
 
 The Bundesverfassungsgericht (Federal Constitutional Court) was established in 1951 under Articles 93 and 94 of the Grundgesetz. It is organized into two Senates of eight justices each, with justices serving twelve-year non-renewable terms. Half are elected by the Bundestag and half by the Bundesrat, each requiring a two-thirds majority.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg" alt="Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Constitutional Court in Karlsruhe, Germany's specialized constitutional court since 1951.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Procedures
 
@@ -143,6 +159,11 @@ The ECtHR exercises a form of supranational judicial review, examining whether m
 - **Living Instrument Doctrine:** The Convention is interpreted as a living instrument in light of present-day conditions (Tyrer v. United Kingdom, 1978).
 - **Pilot Judgment Procedure:** For systemic or structural problems, the Court may issue a pilot judgment identifying the underlying deficiency and requiring general remedial measures (Broniowski v. Poland, 2004).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Court of Justice of the European Union
 
 The CJEU ensures the uniform interpretation and application of EU law through several procedures:
@@ -159,6 +180,11 @@ The CJEU ensures the uniform interpretation and application of EU law through se
 - **Direct Effect:** EU law creates rights enforceable by individuals in national courts (Van Gend en Loos, Case 26/62, 1963).
 - **Supremacy:** EU law takes precedence over conflicting national law (Costa v. ENEL, Case 6/64, 1964).
 - **State Liability:** Member states may be liable in damages for breaches of EU law (Francovich, Joined Cases C-6/90 and C-9/90, 1991).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg, which reviews the validity of EU acts and established the primacy of EU law.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Tension Between Courts
 

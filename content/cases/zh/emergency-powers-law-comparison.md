@@ -4,7 +4,8 @@ name: "紧急权力：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["宪法", "国家安全", "公民自由"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg"
+imageCredit: "Alain Seguin at Flickr, from Ottawa, Canada, <a href=\"https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/State_of_emergency"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ lastUpdated: "2026-03-11"
 
 2024年12月3日，尹锡悦总统以"反国家势力"威胁为由宣布紧急戒严。军事人员被部署至国民议会和中央选举管理委员会。然而，国民议会召开会议并以190票对0票要求解除戒严，行使了宪法第77条第5款赋予的权力。尹锡悦总统在戒严令发布约六小时后予以解除。该事件导致国民议会于2024年12月14日弹劾尹锡悦总统，随后尹锡悦被逮捕。截至2026年初，宪法法院正在审理该弹劾案。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/2024%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EA%B3%84%EC%97%84_%EB%B0%98%EB%8C%80_%EC%8B%9C%EC%9C%84%EB%8C%80_%EA%B9%83%EB%B0%9C.jpg/1280px-2024%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EA%B3%84%EC%97%84_%EB%B0%98%EB%8C%80_%EC%8B%9C%EC%9C%84%EB%8C%80_%EA%B9%83%EB%B0%9C.jpg" alt="首尔反对2024年12月紧急戒严宣布的集会旗帜。" loading="lazy" />
+<figcaption>首尔反对2024年12月紧急戒严宣布的集会旗帜。<span class="credit">Hashflu, <a href="https://commons.wikimedia.org/wiki/File:2024%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EA%B3%84%EC%97%84_%EB%B0%98%EB%8C%80_%EC%8B%9C%EC%9C%84%EB%8C%80_%EA%B9%83%EB%B0%9C.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 法律框架
@@ -68,6 +74,11 @@ lastUpdated: "2026-03-11"
 ### Youngstown框架
 
 **Youngstown Sheet & Tube Co. v. Sawyer, 343 U.S. 579 (1952)：**杜鲁门总统在朝鲜战争期间征用钢铁厂的行为被推翻。杰克逊大法官的协同意见确立了三级框架：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="位于华盛顿特区的美国联邦最高法院。" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | 类别 | 情形 | 总统权力 |
 |----------|-----------|-------------------|
@@ -110,6 +121,11 @@ lastUpdated: "2026-03-11"
 
 基本法对紧急权力的限制性方法直接回应了魏玛宪法第48条的滥用。该条授权帝国总统采取恢复公共安全和秩序所必要的措施，包括中止基本权利。兴登堡总统在1919年至1933年间约250次援引第48条，该条被用于绕过帝国议会并为1933年3月23日的纳粹《授权法》铺平道路。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Offizielle_Postkarte_Weimarer_Nationalversammlung.jpg" alt="通过含第48条宪法的1919年魏玛国民议会官方明信片。" loading="lazy" />
+<figcaption>通过含第48条宪法的1919年魏玛国民议会官方明信片。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Offizielle_Postkarte_Weimarer_Nationalversammlung.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 新冠疫情紧急措施
 
 德国应对新冠疫情的方式在新的背景下考验了紧急状态框架。政府没有根据基本法宣布正式的紧急状态，而是依靠《传染病防治法》（Infektionsschutzgesetz, IfSG），该法被多次修订以为疫情限制措施提供法律依据。联邦宪法法院在2021年11月的裁决（1 BvR 781/21）中维持了联邦紧急刹车（Bundesnotbremse）措施的合宪性，包括宵禁和接触限制。
@@ -125,6 +141,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院判例
 
 **Lawless v. Ireland (No. 3)（申诉号332/57，1961年）：**法院首次审理的克减案件维持了爱尔兰对爱尔兰共和军成员不经审判即予拘留的做法，确立了"威胁国家生存的公共紧急状态"要求存在影响全体人民并构成对社会有组织生活威胁的实际或迫在眉睫的特殊危机。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权大楼。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Ireland v. United Kingdom（申诉号5310/71，1978年）：**审查了英国在北爱尔兰冲突期间的克减，认定"五种审讯技术"构成不人道和有辱人格的待遇（第3条）但不构成酷刑。至关重要的是，法院确认第3条不可克减。
 

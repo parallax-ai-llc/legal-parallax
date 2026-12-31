@@ -4,7 +4,8 @@ name: "欺诈罪：跨司法管辖区比较"
 date: "2025-01-20"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "白领犯罪"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/BernardMadoff.jpg"
+imageCredit: "U.S. Department of Justice, <a href=\"https://commons.wikimedia.org/wiki/File:BernardMadoff.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fraud"
 lastUpdated: "2026-03-11"
@@ -43,6 +44,11 @@ lastUpdated: "2026-03-11"
 **大宇集团会计欺诈案（1999-2006年）：** 大宇创始人金宇中因非法获取银行贷款、伪造账目虚报约430亿美元资产以及侵吞集团资金而被定罪。他被判处10年有期徒刑，并被要求没收220亿美元，使该案成为当时韩国历史上最大的金融欺诈案。
 
 **股价操纵案（2023-2025年）：** 首尔法院在韩国最大的股价操纵案中判处25人有罪，该案涉及利用差价合约（CFDs）人为推高股价的约7300亿韩元（5亿美元）的操纵计划。该计划的主谋罗德妍因市场操纵和逃税被判处25年有期徒刑。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/%EC%84%9C%EC%9A%B8%EC%97%AD_%EC%95%9E_%EB%8C%80%EC%9A%B0%EB%B9%8C%EB%94%A9_%EC%A0%84%EA%B2%BD.jpg/1280px-%EC%84%9C%EC%9A%B8%EC%97%AD_%EC%95%9E_%EB%8C%80%EC%9A%B0%EB%B9%8C%EB%94%A9_%EC%A0%84%EA%B2%BD.jpg" alt="首尔站对面的原大宇大厦，曾是大宇集团总部" loading="lazy" />
+<figcaption>首尔站对面的原大宇大厦，曾是大宇集团总部<span class="credit">대한민국 정부, <a href="https://commons.wikimedia.org/wiki/File:%EC%84%9C%EC%9A%B8%EC%97%AD_%EC%95%9E_%EB%8C%80%EC%9A%B0%EB%B9%8C%EB%94%A9_%EC%A0%84%EA%B2%BD.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 美国
 
@@ -85,6 +91,11 @@ lastUpdated: "2026-03-11"
 
 **Ciminelli v. United States (2023)案：** 最高法院一致否定了欺诈罪中的"控制权"理论，认定用于自由裁量经济决策所需的有价值经济信息权不构成足以支持邮件或电信欺诈定罪的传统财产利益。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Enron_Complex.jpg/1280px-Enron_Complex.jpg" alt="休斯敦的原安然公司总部大楼" loading="lazy" />
+<figcaption>休斯敦的原安然公司总部大楼<span class="credit">Alex, <a href="https://commons.wikimedia.org/wiki/File:Enron_Complex.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -121,6 +132,11 @@ lastUpdated: "2026-03-11"
 
 **赫斯塔特银行倒闭（1974年）：** 赫斯塔特银行因未经授权的外汇投机而倒闭，引发了刑事欺诈诉讼，并从根本上重塑了国际银行监管体系，促成了巴塞尔银行监管委员会的成立。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Koeln_ehem_Bankhaus_Herstatt_GS.JPG/1280px-Koeln_ehem_Bankhaus_Herstatt_GS.JPG" alt="1974年倒闭的赫斯塔特银行位于科隆的旧址" loading="lazy" />
+<figcaption>1974年倒闭的赫斯塔特银行位于科隆的旧址<span class="credit">Georg Schelbert, <a href="https://commons.wikimedia.org/wiki/File:Koeln_ehem_Bankhaus_Herstatt_GS.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 欧洲框架
 
 ### PIF指令
@@ -150,6 +166,11 @@ PIF指令界定了四类刑事犯罪（"PIF罪行"）：
 **EPPO（欧洲检察官办公室）：** 自2021年6月起运作，EPPO是一个独立的欧盟机构，有权调查和起诉损害欧盟财政利益的犯罪行为。与OLAF不同，EPPO拥有完整的起诉权，可以指挥国家执法机关执行搜查、扣押和逮捕。截至2025年，22个欧盟成员国参加了EPPO。值得注意的非参与国包括匈牙利、波兰、瑞典、丹麦和爱尔兰。
 
 **OLAF与EPPO之间的合作：** OLAF将属于EPPO管辖范围内的任何犯罪行为报告给欧洲检察官。EPPO可在刑事调查期间请求OLAF的支持，OLAF可在EPPO的刑事诉讼程序之外开展补充性行政调查，以确保同时实现资金追回和刑事问责。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/EPPO_Luxembourg_01.jpg/1280px-EPPO_Luxembourg_01.jpg" alt="位于卢森堡的欧洲检察院(EPPO)" loading="lazy" />
+<figcaption>位于卢森堡的欧洲检察院(EPPO)<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:EPPO_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

@@ -4,7 +4,8 @@ name: "Bigamie und Polygamie: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafrecht", "Familienrecht", "Religionsfreiheit"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Group_of_polygamists_in_the_Utah_Penitentiary_LCCN2002709525.jpg/1280px-Group_of_polygamists_in_the_Utah_Penitentiary_LCCN2002709525.jpg"
+imageCredit: "Library of Congress, <a href=\"https://commons.wikimedia.org/wiki/File:Group_of_polygamists_in_the_Utah_Penitentiary_LCCN2002709525.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bigamy"
 lastUpdated: "2026-03-11"
@@ -40,6 +41,11 @@ Die Bestimmung kriminalisiert: (1) eine verheiratete Person, die eine weitere Eh
 
 **Entscheidung des Verfassungsgerichts 2009헌바17 (26. Februar 2015):** In einer wegweisenden 7-2-Entscheidung hob das Verfassungsgericht die Kriminalisierung des Ehebruchs (간통죄) nach Artikel 241 auf und entschied, dass diese das Recht auf sexuelle Selbstbestimmung und das Recht auf Privatsphäre verletzte. Das Gericht begründete, dass strafrechtliche Sanktionen ein unverhältnismäßiges Mittel zum Schutz der ehelichen Treue in der modernen Gesellschaft darstellten, insbesondere angesichts der Veränderungen im Bereich der Geschlechtergleichheit und der gesellschaftlichen Einstellungen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="Gebäude des Verfassungsgerichts Koreas in Seoul" loading="lazy" />
+<figcaption>Das Verfassungsgericht Koreas in Jongno-gu, Seoul, prüft die Verfassungsmäßigkeit von Gesetzen.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **Auswirkungen auf Bigamie:** Die Entscheidung des Gerichts bewahrte ausdrücklich das Bigamieverbot und unterschied zwischen dem Interesse des Staates am Schutz der Institution der monogamen Ehe (das strafrechtliche Sanktionen rechtfertigt) und dem Interesse des Staates an der Durchsetzung sexueller Treue innerhalb der Ehe (das dies nicht tut).
 
 ### Historischer Kontext
@@ -63,6 +69,11 @@ Koreas Monogamieerfordernis hat Wurzeln sowohl im traditionellen Recht als auch 
 Alle 50 Bundesstaaten kriminalisieren Bigamie, obwohl Strafen und Durchsetzung enorm variieren:
 
 **Reynolds v. United States, 98 U.S. 145 (1878):** Die grundlegende Polygamieentscheidung des Obersten Gerichtshofs bestätigte das Bundesgesetz Anti-Bigamy Act von 1862 (Morrill Act) gegen eine Anfechtung wegen der Free Exercise Clause durch George Reynolds, ein Mitglied der Kirche Jesu Christi der Heiligen der Letzten Tage. Die Stellungnahme von Chief Justice Waite etablierte die Unterscheidung "Glaube-Handlung": "Gesetze werden für die Regelung von Handlungen geschaffen, und während sie nicht in den bloßen religiösen Glauben und die Meinungen eingreifen können, können sie es bei Praktiken tun."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/38/George_Reynolds_%28LDS%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" alt="Porträt von George Reynolds" loading="lazy" />
+<figcaption>George Reynolds, Sekretär Brigham Youngs; der Supreme Court bestätigte in Reynolds v. United States (1878) seine Verurteilung wegen Bigamie und verwarf die Berufung auf die Religionsfreiheit.<span class="credit">Young Men's Mutual Improvement Association, <a href="https://commons.wikimedia.org/wiki/File:George_Reynolds_(LDS).JPG">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Moderne Entwicklungen
 
@@ -127,6 +138,11 @@ Im Jahr 2018 schlug die CDU/CSU-Bundestagsfraktion Gesetzgebung vor, die die Ane
 ### Europäischer Gerichtshof für Menschenrechte
 
 **Artikel 12 -- Recht auf Eheschließung:** "Männer und Frauen im heiratsfähigen Alter haben das Recht, nach den nationalen Gesetzen, welche die Ausübung dieses Rechts regeln, eine Ehe einzugehen und eine Familie zu gründen." Die Wendung "nach den nationalen Gesetzen" gewährt den Staaten einen weiten Beurteilungsspielraum bei der Definition der Ehe.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Gebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Bibi gegen Vereinigtes Königreich (Beschwerde Nr. 19628/92, Kommissionsentscheidung vom 29. Juni 1992):** Die Europäische Kommission für Menschenrechte entschied, dass das Verbot der Polygamie weder Artikel 12 noch Artikel 8 verletzte, da das Recht auf Eheschließung nicht das Recht umfasse, eine polygame Ehe zu schließen, wenn das innerstaatliche Recht dies verbietet.
 

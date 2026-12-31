@@ -4,7 +4,8 @@ name: "Constitutional Frameworks: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Constitutional Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Supreme_Court_of_India_front_view_06.jpg/1280px-Supreme_Court_of_India_front_view_06.jpg"
+imageCredit: "Pinakpani, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_front_view_06.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Comparative_constitutional_law"
 lastUpdated: "2026-03-17"
@@ -30,6 +31,11 @@ Constitutional frameworks in the Global South represent radically different phil
 ### Constitutional Framework
 
 China's constitutional system operates within a fundamentally different paradigm from liberal constitutionalism, one that scholars such as Jiang Shigong and Qiang Shigong have termed "Party-State constitutionalism" (党国宪政), where the CPC's leadership role is not merely political convention but a constitutional norm enshrined in Article 1, paragraph 2 (as amended in 2018): "The defining feature of socialism with Chinese characteristics is the leadership of the Communist Party of China."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Great_Hall_of_the_People_%2854135740967%29.jpg/1280px-Great_Hall_of_the_People_%2854135740967%29.jpg" alt="Great Hall of the People in Beijing" loading="lazy" />
+<figcaption>The National People's Congress meets in the Great Hall of the People; constitutional review rests with its Standing Committee rather than with the courts.<span class="credit">xiquinhosilva, <a href="https://commons.wikimedia.org/wiki/File:Great_Hall_of_the_People_(54135740967).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Constitution of the People's Republic of China (中华人民共和国宪法, 1982):** The current constitution, the fourth since 1949, was adopted on December 4, 1982, and has been amended five times (1988, 1993, 1999, 2004, 2018). Key structural features include:
 
@@ -66,6 +72,11 @@ India's Constitution, which came into effect on January 26, 1950, is the product
 
 The Supreme Court's decision in Kesavananda Bharati v. State of Kerala, AIR 1973 SC 1461 (decided by a 13-judge bench, 7-6 majority), established that Parliament's amendment power under Article 368 is subject to an implied limitation: amendments cannot destroy the "basic structure" of the Constitution. This doctrine -- which has no textual basis in the Constitution itself -- has been described by scholars such as Sudhir Krishnaswamy as the "most important constitutional development in postcolonial legal history."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="Central wing of the Supreme Court of India in New Delhi" loading="lazy" />
+<figcaption>In Kesavananda Bharati v. State of Kerala (1973) a 13-judge bench of the Supreme Court of India held that constitutional amendments cannot destroy the Constitution's basic structure.<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 The basic structure includes (as elaborated in subsequent cases): supremacy of the Constitution, republican and democratic form of government, secular character, separation of powers, federal character, sovereignty and integrity of India, dignity of the individual (Minerva Mills v. Union of India, AIR 1980 SC 1789), unity and integrity of the nation, judicial review (L. Chandra Kumar v. Union of India, AIR 1997 SC 1125), and rule of law.
 
 ### Public Interest Litigation (PIL)
@@ -81,6 +92,11 @@ The coexistence of constitutionally guaranteed equality (Articles 14-15) with re
 ### South Africa: Transformative Constitutionalism
 
 The Constitution of the Republic of South Africa, 1996 (Act 108 of 1996), represents what Karl Klare described in his seminal 1998 article as "transformative constitutionalism" -- a long-term project of constitutional enactment, interpretation, and enforcement committed to transforming a country's political and social institutions and power relationships in a democratic, participatory, and egalitarian direction.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="Constitutional Court of South Africa on Constitution Hill, Johannesburg" loading="lazy" />
+<figcaption>The Constitutional Court of South Africa, built on the site of a former prison on Constitution Hill, enforces the 1996 Constitution and its justiciable socio-economic rights.<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Bill of Rights (Chapter 2):** Sections 7-39 enumerate extensive rights, notable for including justiciable socio-economic rights:
 
@@ -104,6 +120,11 @@ The Constitution of the Federal Republic of Nigeria, 1999 (as amended) establish
 ### Brazil: The Citizen Constitution
 
 The Constituicao Federal of October 5, 1988, was promulgated after a constituent assembly process involving significant popular participation, with over 60,000 proposed amendments submitted by civil society. Ulysses Guimaraes, president of the Constituent Assembly, called it the "Citizen Constitution" (Constituicao Cidada).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg/1280px-Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg" alt="Supremo Tribunal Federal building in Brasília at night" loading="lazy" />
+<figcaption>The Supremo Tribunal Federal in Brasília is the guardian of the 1988 &quot;Citizen Constitution&quot;.<span class="credit">Falcão Alado, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_por_Henrique_Goldenstein_(01).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Key Features:**
 
@@ -141,6 +162,11 @@ The Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 (UUD 1945) was orig
 ### Philippines: Post-Marcos Constitutionalism
 
 The 1987 Constitution of the Republic of the Philippines was ratified by plebiscite on February 2, 1987, following the People Power Revolution of February 1986 that ended the Marcos dictatorship.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/EDSA_People_Power_historical_marker.jpg" alt="Historical marker titled &quot;EDSA People Power&quot;" loading="lazy" />
+<figcaption>A historical marker commemorating the February 1986 People Power Revolution, which ended the Marcos dictatorship and led to the 1987 Constitution.<span class="credit">Kej Andrés (Ryomaandres), <a href="https://commons.wikimedia.org/wiki/File:EDSA_People_Power_historical_marker.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Key Features:**
 

@@ -4,7 +4,8 @@ name: "혼인법: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["법률사", "비교법", "가족법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Van_Eyck_-_Arnolfini_Portrait.jpg/1280px-Van_Eyck_-_Arnolfini_Portrait.jpg"
+imageCredit: "Jan van Eyck, <a href=\"https://commons.wikimedia.org/wiki/File:Van_Eyck_-_Arnolfini_Portrait.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marriage_law"
 lastUpdated: "2026-03-16"
@@ -65,6 +66,11 @@ Cum manu 혼인 하에서 아내는 친가와의 유대를 상실하고 남편 �
 
 **재산**: Sine manu 혼인에서 배우자의 재산은 분리된 채 유지되었다. 아내의 dos(지참금)는 아내 측 가족이 제공하고 남편이 혼인 중 관리했으나 이혼 시 반환해야 했다(actio rei uxoriae, 이후 유스티니아누스가 actio ex stipulatu로 개혁). 남편은 아내에게 donatio propter nuptias(혼인에 따른 증여)를 할 수 있었으며, 이는 지참금에 상응했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Lato_breve_di_sarcofago_con_scena_di_Dextrarum_Iunctio_%28Inv._8648%29._Palazzo_Altemps_-FG.jpg/1280px-Lato_breve_di_sarcofago_con_scena_di_Dextrarum_Iunctio_%28Inv._8648%29._Palazzo_Altemps_-FG.jpg" alt="혼인의 오른손 맞잡기(dextrarum iunctio)를 새긴 로마 석관 측면(로마 알템프스 궁)." loading="lazy" />
+<figcaption>혼인의 오른손 맞잡기(dextrarum iunctio)를 새긴 로마 석관 측면(로마 알템프스 궁).<span class="credit">Fabrizio Garrisi, <a href="https://commons.wikimedia.org/wiki/File:Lato_breve_di_sarcofago_con_scena_di_Dextrarum_Iunctio_(Inv._8648)._Palazzo_Altemps_-FG.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 이혼
 
 로마의 이혼은 놀라울 정도로 자유로웠다. 양쪽 배우자 모두 repudium(이혼 통지)에 의해 일방적으로 혼인을 해소할 수 있었으며, 사유 없이, 사법 절차 없이 가능했다. 아우구스투스의 Lex Iulia de Adulteriis(기원전 18년)가 일부 절차적 요건(7인의 증인 앞에서 통지)을 부과했고, 콘스탄티누스 이후의 기독교 황제들이 이혼을 제한하려 시도했으나, 고전 시기 내내 비교적 접근 가능하게 유지되었다. 중세 기독교의 혼인 불가해소성과의 대비가 뚜렷하다.
@@ -74,6 +80,11 @@ Cum manu 혼인 하에서 아내는 친가와의 유대를 상실하고 남편 �
 Lex Iulia de Maritandis Ordinibus(기원전 18년)와 Lex Papia Poppaea(기원후 9년)는 미혼자와 무자녀자에 대한 불이익(상속 능력 제한 포함)과 자녀가 있는 기혼자에 대한 혜택(ius trium liberorum, 3명의 자녀가 있는 자에게 각종 특권 부여)을 부과했다. 시민 출생률 감소에 대한 아우구스투스의 우려로 동기 부여된 이 법률은 사적 혼인 결정에 대한 비범한 국가 개입이었으며, 타키투스가 보고하듯(Annales 3.25) 많은 원망을 받았다.
 
 Susan Treggiari의 *Roman Marriage: Iusti Coniuges from the Time of Cicero to the Time of Ulpian* (1991)이 현대의 표준적 논저이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Statue-Augustus.jpg/1280px-Statue-Augustus.jpg" alt="로마 초대 황제 아우구스투스의 프리마 포르타 조각상(바티칸 박물관)." loading="lazy" />
+<figcaption>로마 초대 황제 아우구스투스의 프리마 포르타 조각상(바티칸 박물관).<span class="credit">Till Niermann, <a href="https://commons.wikimedia.org/wiki/File:Statue-Augustus.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 동아시아법
 
@@ -163,6 +174,11 @@ Coverture는 형평법에 의해 부분적으로 완화되었다: 형평법원(C
 ### 하드위크 경의 법(1753)
 
 1753년 혼인법(26 Geo. II, c. 33)은 흔히 하드위크 경의 법으로 알려져 있으며, 잉글랜드에서 모든 혼인(유대교와 퀘이커교 의식 제외)이 혼인 공고 후 또는 허가에 의해, 본당 교회에서, 증인의 입회 하에 성공회 성직자에 의해 거행되어야 하며, 이를 위반하면 무효라고 규정하여 교회법적 비밀 혼인 교리를 종결시켰다. 이것은 유효한 혼인을 위해 특정 의식을 요구한 최초의 영국 법률이었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Philip_Yorke%2C_1st_Earl_of_Hardwicke_by_Michael_Dahl.jpg/1280px-Philip_Yorke%2C_1st_Earl_of_Hardwicke_by_Michael_Dahl.jpg" alt="1753년 혼인법을 주도한 대법관 하드윅 백작 필립 요크." loading="lazy" />
+<figcaption>1753년 혼인법을 주도한 대법관 하드윅 백작 필립 요크.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Philip_Yorke,_1st_Earl_of_Hardwicke_by_Michael_Dahl.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 개혁
 

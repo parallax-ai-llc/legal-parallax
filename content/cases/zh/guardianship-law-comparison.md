@@ -4,7 +4,8 @@ name: "监护制度：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["家庭法", "老年人法", "残障权利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg/1280px-Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg"
+imageCredit: "Jakub Hałun, <a href=\"https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations,_New_York_City,_20231001_1103_1006.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legal_guardian"
 lastUpdated: "2026-03-11"
@@ -97,6 +98,11 @@ UGCOPAA强调：
 
 Britney Spears保佐案（2008-2021年）使监护制度改革获得了前所未有的公众关注：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Britney_Spears_2013.jpg/500px-Britney_Spears_2013.jpg" alt="2013年的布兰妮·斯皮尔斯。她长达13年的监护（conservatorship）引发全美对监护制度改革的关注。" loading="lazy" />
+<figcaption>2013年的布兰妮·斯皮尔斯。她长达13年的监护（conservatorship）引发全美对监护制度改革的关注。<span class="credit">Glenn Francis, <a href="https://commons.wikimedia.org/wiki/File:Britney_Spears_2013.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - **设立：** 2008年2月，洛杉矶法院对Spears的人身和财产设立了保佐。
 - **#FreeBritney运动：** 自2019年左右开始，公众倡导质疑该保佐的必要性和保佐人的决定。
 - **终止：** 2021年11月12日，法官Brenda Penny终止了该保佐。
@@ -121,6 +127,11 @@ Britney Spears保佐案（2008-2021年）使监护制度改革获得了前所未
 ### 2023年改革（照管法改革法）
 
 2023年1月1日生效的全面改革重构了BGB第1814-1881条，引入了根本性变化：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bundestag_Plenarsaal_24.06.2023_1.jpg/1280px-Bundestag_Plenarsaal_24.06.2023_1.jpg" alt="德国联邦议院全体会议厅；联邦议院通过了2023年生效的照管法改革。" loading="lazy" />
+<figcaption>德国联邦议院全体会议厅；联邦议院通过了2023年生效的照管法改革。<span class="credit">Chaddy, <a href="https://commons.wikimedia.org/wiki/File:Bundestag_Plenarsaal_24.06.2023_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **协助优先于代理原则（Unterstützung vor Vertretung）：**
 
@@ -168,6 +179,11 @@ CRPD委员会2014年第1号一般性意见将第12条解释为要求废除替代
 
 **Shtukaturov v. Russia（申诉号44009/05，2008年3月27日）：** 法院认定在未经听取当事人意见、未予通知且未进行定期审查的情况下宣告一人为无行为能力构成违反第6条和第8条。该判决确立了剥夺法律行为能力构成对私人生活的严重干预，须附有有力的程序保障。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Stanev v. Bulgaria（申诉号36760/06，大审判庭，2012年1月17日）：** 法院认定在未经当事人同意且无法向法院提出质疑的情况下，将部分监护下的人安置在社会福利机构中构成违反第3、5和6条。
 
 **A.N. v. Lithuania（申诉号17280/08，2016年3月31日）：** 法院认定仅凭精神科诊断而未进行个别化行为能力评估即宣告申请人完全无行为能力，构成违反第6条。
@@ -175,6 +191,11 @@ CRPD委员会2014年第1号一般性意见将第12条解释为要求废除替代
 ### 欧洲委员会CM/Rec(2009)11号建议
 
 该建议为持续委托书和预先指示确立了原则，包括：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="欧洲委员会总部——斯特拉斯堡欧洲宫。" loading="lazy" />
+<figcaption>欧洲委员会总部——斯特拉斯堡欧洲宫。<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 - 自我决定和自主权的首要重要性
 - 保护措施应符合比例并量身定制的原则

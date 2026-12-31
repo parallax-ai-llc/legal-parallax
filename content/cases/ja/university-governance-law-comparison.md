@@ -4,7 +4,8 @@ name: "大学ガバナンス構造：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "高等教育法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Seoul_National_University_Main_Gate_at_Night.jpg"
+imageCredit: "Lawlite, <a href=\"https://commons.wikimedia.org/wiki/File:Seoul_National_University_Main_Gate_at_Night.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/University_governance"
 lastUpdated: "2026-03-16"
@@ -112,6 +113,11 @@ lastUpdated: "2026-03-16"
 - ガバナンス変更に紐付けられた資金条件
 - DEI（多様性・公平性・包摂性）オフィスおよび職員の廃止
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Johnston_Gate%2C_Harvard%2C_Cambridge_MA.jpg/1280px-Johnston_Gate%2C_Harvard%2C_Cambridge_MA.jpg" alt="ハーバード大学のジョンストン・ゲート。2024年、学長がガバナンスをめぐる論争の中で辞任した。" loading="lazy" />
+<figcaption>ハーバード大学のジョンストン・ゲート。2024年、学長がガバナンスをめぐる論争の中で辞任した。<span class="credit">John Phelan, <a href="https://commons.wikimedia.org/wiki/File:Johnston_Gate,_Harvard,_Cambridge_MA.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **学長の権限と教員の関係：** 注目を集めたガバナンス危機が、理事会の権限、学長のリーダーシップ、教員によるガバナンスの間の緊張を浮き彫りにしている。
 - **ノースカロライナ大学（2021年）：** ジャーナリストのニコール・ハナ=ジョーンズへのテニュア付与を当初拒否した理事会の決定が、学術的任命決定への政治的介入をめぐる全国的論争を引き起こした。
 - **ハーバード大学（2024年）：** 反ユダヤ主義に関する議会証言後のクローディン・ゲイ学長の辞任は、大学指導部に対する外部の政治的圧力の問題を提起した。
@@ -135,6 +141,11 @@ lastUpdated: "2026-03-16"
 - 基本法第5条第3項は個人の学問の自由のみならず、その行使のための制度的枠組みも保障する。
 - 研究と教育に直接影響する事項において、「大学教員のグループ」（Hochschullehrergruppe）は関連する意思決定機関で少なくとも半数の投票権を有しなければならない。
 - 研究または教育にとって決定的に重要な事項（教授職の任命など）においては、教授が過半数を有しなければならない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_1.jpg/1280px-Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_1.jpg" alt="カールスルーエの連邦憲法裁判所。基本法5条3項に基づく大学ガバナンスの限界を判例で示してきた。" loading="lazy" />
+<figcaption>カールスルーエの連邦憲法裁判所。基本法5条3項に基づく大学ガバナンスの限界を判例で示してきた。<span class="credit">Killarnee, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **BVerfGE 136, 338（2014年）：** 裁判所は、ブランデンブルク高等教育法の学長に教員任命決定に対する拒否権を付与する規定を無効とし、学術事項における十分な教員参加（hinreichende Teilhabe）の要件に違反すると判示した。
 
@@ -176,6 +187,11 @@ lastUpdated: "2026-03-16"
 - 「研究と教育における自由は大学生活の根本原則である。」
 - 「大学はすべての政治的権力および経済的権力から知的・道徳的に独立していなければならない。」
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Magna_Charta_Universitatum.jpg/1280px-Magna_Charta_Universitatum.jpg" alt="1988年にボローニャで大学学長らが署名した大学大憲章（Magna Charta Universitatum）。" loading="lazy" />
+<figcaption>1988年にボローニャで大学学長らが署名した大学大憲章（Magna Charta Universitatum）。<span class="credit">Mattia Barci, <a href="https://commons.wikimedia.org/wiki/File:Magna_Charta_Universitatum.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 大学憲章2020（更新版）は、自治と学問の自由を再確認しつつ、持続可能性、社会的責任、市民的関与への重点を加えた。
 
 ### ボローニャ・プロセスとガバナンス
@@ -202,6 +218,11 @@ CJEU大法廷の画期的な判決は、ハンガリーの2017年高等教育法
 - ハンガリーは外国認定大学に対し、本国でキャンパスを運営し、ハンガリーと本国間の国際協定を締結することを義務付けた。
 - 裁判所はこれらの要件がGATSの約束、指令2006/123/EC、EU基本権憲章第13条（学問の自由）、および第14条（教育を受ける権利）に違反すると判示した。
 - この判決は、加盟国が大学自治と学問の自由を損なう不均衡な大学運営制限を課すことはできないことを確認した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/N%C3%A1dor_Street_9%2C_Central_European_University_Front.jpg" alt="ブダペスト・ナードル通りの中央ヨーロッパ大学（CEU）の建物。CEUを狙ったハンガリーの2017年高等教育法改正はCommission v. Hungary判決でEU法違反とされた。" loading="lazy" />
+<figcaption>ブダペスト・ナードル通りの中央ヨーロッパ大学（CEU）の建物。CEUを狙ったハンガリーの2017年高等教育法改正はCommission v. Hungary判決でEU法違反とされた。<span class="credit">Ok2play, <a href="https://commons.wikimedia.org/wiki/File:N%C3%A1dor_Street_9,_Central_European_University_Front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### EUの法の支配メカニズムと大学ガバナンス
 

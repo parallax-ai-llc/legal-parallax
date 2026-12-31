@@ -4,7 +4,8 @@ name: "代孕法律：跨司法管辖区比较"
 date: "2025-02-25"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "比较法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Diagram_showing_human_embryo_grades_for_in_vitro_fertilisation_%28IVF%29.jpg/1280px-Diagram_showing_human_embryo_grades_for_in_vitro_fertilisation_%28IVF%29.jpg"
+imageCredit: "K. Hardy, <a href=\"https://commons.wikimedia.org/wiki/File:Diagram_showing_human_embryo_grades_for_in_vitro_fertilisation_(IVF).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Surrogacy_laws_by_country"
 lastUpdated: "2026-03-11"
@@ -126,6 +127,11 @@ lastUpdated: "2026-03-11"
 
 德国维持欧洲最严格的代孕制度之一，根植于分娩母亲和孩子的尊严排除生殖能力商品化的原则。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国联邦最高法院(BGH)。2014年(XII ZB 463/13)承认了将委托父母确定为法定父母的加州判决。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院(BGH)。2014年(XII ZB 463/13)承认了将委托父母确定为法定父母的加州判决。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **《胚胎保护法》（ESchG，1990）：**
 
 - **第1(1)(7)条：** 将向准备在出生后永久放弃孩子的妇女（"替代母亲"）进行胚胎移植的行为入罪。处罚：最高三年监禁或罚款。
@@ -181,6 +187,11 @@ lastUpdated: "2026-03-11"
 - 在预期父母与孩子之间存在基因联系的情况下，国家必须为该关系的法律承认提供机制
 
 **Labassee v. France, 申请号65941/11 (2014)：** 与Mennesson同日决定，理由相同——法国拒绝承认通过明尼苏达州代孕确立的亲子关系违反第8条。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。Mennesson v. France案(2014年)要求承认通过境外代孕出生子女的法律亲子关系。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。Mennesson v. France案(2014年)要求承认通过境外代孕出生子女的法律亲子关系。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Paradiso and Campanelli v. Italy, 申请号25358/12（大法庭，2017年1月24日）：**
 

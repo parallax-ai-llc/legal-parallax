@@ -4,7 +4,8 @@ name: "Körperschaftsteuer: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Steuerrecht", "Gesellschaftsrecht", "Wirtschaftsregulierung"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service%28NTS%29.jpg/1280px-South_Korea_National_Tax_Service%28NTS%29.jpg"
+imageCredit: "Minseong Kim, <a href=\"https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporate_tax"
 lastUpdated: "2026-03-11"
@@ -58,6 +59,11 @@ Der Restriction of Special Taxation Act (조세특례제한법) sieht verschiede
 
 Die US-Körperschaftsteuer wird nach dem Internal Revenue Code, Subtitle A, Chapter 1, Subchapter C erhoben. Der Tax Cuts and Jobs Act von 2017 (Pub. L. 115-97) stellte die bedeutendste Reform der Körperschaftsbesteuerung seit dem Tax Reform Act von 1986 dar und veränderte die Tarifstruktur und die internationalen Bestimmungen grundlegend.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Internal_Revenue_Service_Building.jpg" alt="Gebäude des Internal Revenue Service in Washington, D.C." loading="lazy" />
+<figcaption>Der Internal Revenue Service vollzieht die Bundeskörperschaftsteuer nach Subchapter C des Internal Revenue Code, die durch den Tax Cuts and Jobs Act von 2017 neu gestaltet wurde.<span class="credit">Wallstreethotrod at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Internal_Revenue_Service_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### TCJA-Körperschaftsbestimmungen
 
 **Einheitlicher Satz von 21 Prozent:** Der TCJA ersetzte die vorherige progressive Tarifstruktur (15%-35%) durch einen einheitlichen Satz von 21 Prozent, gültig ab 1. Januar 2018. Im Gegensatz zu den individuellen Bestimmungen ist die Körperschaftssatzsenkung dauerhaft und läuft nicht aus.
@@ -80,6 +86,11 @@ Der Inflation Reduction Act von 2022 führte eine neue 15-prozentige Corporate A
 
 **Gregory v. Helvering, 293 U.S. 465 (1935):** Der Supreme Court etablierte die Doktrin des „Geschäftszwecks", die besagt, dass eine Transaktion eine wirtschaftliche Substanz über die bloße Steuervermeidung hinaus haben muss, um steuerlich anerkannt zu werden.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>In Gregory v. Helvering (1935) begründete der U.S. Supreme Court die Business-Purpose-Doktrin für steuerlich motivierte Gestaltungen.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Wayfair v. South Dakota, 585 U.S. 162 (2018):** Während es hauptsächlich um Umsatzsteuer ging, hatte die Entscheidung des Gerichtshofs zur Aufhebung der Anforderung an die physische Präsenz für die staatliche Steuerverknüpfung erhebliche Auswirkungen auf die Körperschaftsteuerverpflichtung der Bundesstaaten.
 
 ## Deutschland
@@ -87,6 +98,11 @@ Der Inflation Reduction Act von 2022 führte eine neue 15-prozentige Corporate A
 ### Rechtsrahmen
 
 Deutschlands Körperschaftsteuersystem umfasst zwei primäre Steuern: die Körperschaftsteuer, geregelt durch das Körperschaftsteuergesetz (KStG), und die Gewerbesteuer, geregelt durch das Gewerbesteuergesetz (GewStG). Die kombinierte Belastung ergibt einen effektiven Körperschaftsteuersatz von etwa 30 Prozent, der je nach Gemeinde variiert.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Detlev-Rohwedder-Haus_2015.jpg/1280px-Detlev-Rohwedder-Haus_2015.jpg" alt="Detlev-Rohwedder-Haus in Berlin, Sitz des Bundesministeriums der Finanzen" loading="lazy" />
+<figcaption>Das Bundesministerium der Finanzen im Berliner Detlev-Rohwedder-Haus verantwortet die Bundessteuergesetzgebung wie das Körperschaftsteuergesetz, während die Gewerbesteuer je nach Gemeinde variiert.<span class="credit">Perituss, <a href="https://commons.wikimedia.org/wiki/File:Detlev-Rohwedder-Haus_2015.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### Tarifkomponenten
 
@@ -123,6 +139,11 @@ Während die EU keine vollständige Harmonisierung der Körperschaftsteuersätze
 
 Die Richtlinie (EU) 2022/2523 des Rates, angenommen am 14. Dezember 2022, setzt die Säule-Zwei-Regeln des OECD/G20 Inclusive Framework um. Die Richtlinie etabliert:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_002.jpg/1280px-Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_002.jpg" alt="Château de la Muette in Paris, Sitz der OECD" loading="lazy" />
+<figcaption>Die globale Mindeststeuer der Säule Zwei wurde vom Inclusive Framework von OECD und G20 mit Sitz im Pariser Château de la Muette entwickelt und in der EU durch die Richtlinie 2022/2523 umgesetzt.<span class="credit">MySociety, <a href="https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_20_March_2019_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 - Eine Income Inclusion Rule (IIR), die Muttergesellschaften verpflichtet, eine Aufstockungssteuer zu zahlen, wenn ihre Tochtergesellschaften in einer Rechtsordnung unterhalb der Mindestbesteuerung von 15 Prozent besteuert werden.
 - Eine Undertaxed Profits Rule (UTPR), die einen Backstop-Mechanismus bereitstellt, wenn die IIR nicht anwendbar ist.
 - Eine Qualified Domestic Minimum Top-up Tax (QDMTT)-Option, die es Rechtsordnungen erlaubt, die Aufstockungssteuer im Inland zu erheben.
@@ -134,6 +155,11 @@ Die Europäische Kommission schlug im September 2023 die Verordnung Business in 
 ### Beihilfedurchsetzung
 
 Die Europäische Kommission hat aktiv Beihilferegeln (Artikel 107-108 AEUV) genutzt, um bevorzugte Körperschaftsteuervereinbarungen anzufechten:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Gerichtshof der Europäischen Union in Luxemburg" loading="lazy" />
+<figcaption>Im September 2024 bestätigte der Gerichtshof in Luxemburg die Anordnung der Kommission, dass Irland 13 Milliarden Euro von Apple zurückfordern muss.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **Starbucks/Niederlande:** Die Kommission stellte fest, dass ein Verrechnungspreisruling einen selektiven Vorteil bot.
 - **Amazon/Luxemburg:** Die Kommission ordnete die Rückforderung von etwa 250 Mio. EUR an.

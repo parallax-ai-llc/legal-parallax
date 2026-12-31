@@ -4,7 +4,8 @@ name: "Transgender Rights: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Human Rights", "Gender Identity Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Transgender_Pride_flag.svg/1280px-Transgender_Pride_flag.svg.png"
+imageCredit: "SVG file Dlloyd based on Monica Helms design, <a href=\"https://commons.wikimedia.org/wiki/File:Transgender_Pride_flag.svg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Transgender_rights"
 lastUpdated: "2026-03-11"
@@ -64,6 +65,11 @@ Gender-affirming healthcare is not covered by the National Health Insurance Serv
 
 In its most significant transgender rights decision, the Supreme Court upheld Tennessee's ban on puberty blockers and hormones for transgender minors in L.W. v. Skrmetti, holding that the law did not trigger heightened scrutiny because it regulated medical procedures rather than classifying by transgender status per se. The decision applied rational basis review, finding a rational relationship between the ban and the state's interest in protecting minors from experimental medical procedures.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="United States Supreme Court Building, Washington, D.C." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which upheld Tennessee's ban on gender-affirming care for minors in L.W. v. Skrmetti (2025).<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### State Legislation
 
 The landscape of state legislation affecting transgender rights has shifted dramatically since 2021:
@@ -98,6 +104,11 @@ The Self-Determination Act replaced the TSG effective November 1, 2024. Key prov
 
 **Declaration Procedure:** Legal gender and first name changes are accomplished through a declaration at the Standesamt (civil registry office). No court proceedings, medical assessments, diagnoses, or surgical interventions are required.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="Reichstag building, seat of the German Bundestag, Berlin" loading="lazy" />
+<figcaption>The Bundestag, which passed the Self-Determination Act (SBGG) that took effect on 1 November 2024.<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Three-Month Reflection Period:** Applicants must register their intention at least three months before the declaration takes effect.
 
 **Options:** Available gender markers are male (männlich), female (weiblich), diverse (divers), and no entry (keine Angabe). Germany thus recognizes four options for gender markers.
@@ -113,6 +124,11 @@ The Self-Determination Act replaced the TSG effective November 1, 2024. Key prov
 ### ECHR Jurisprudence
 
 **Goodwin v. United Kingdom (Application No. 28957/95, Grand Chamber, 2002):** The Grand Chamber held that the UK's failure to legally recognize the post-operative gender of a transgender person violated Articles 8 and 12, establishing that states have a positive obligation to provide legal gender recognition.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="European Court of Human Rights building, Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights, which required legal gender recognition in Goodwin v. United Kingdom (2002).<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **A.P., Garçon and Nicot v. France (Application No. 79885/12, 2017):** The Court held that France's requirement that transgender individuals undergo sterilization or medical treatment likely to cause sterilization as a precondition for legal gender recognition violated Article 8. This decision effectively prohibited surgery and sterilization requirements across Council of Europe member states.
 

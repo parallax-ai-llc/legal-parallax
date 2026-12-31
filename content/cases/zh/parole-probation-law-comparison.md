@@ -4,7 +4,8 @@ name: "假释与缓刑：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑事诉讼", "量刑法", "矫正政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Ankle_monitor_for_electronic_tagging.jpg/1280px-Ankle_monitor_for_electronic_tagging.jpg"
+imageCredit: "Whoisjohngalt, <a href=\"https://commons.wikimedia.org/wiki/File:Ankle_monitor_for_electronic_tagging.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Parole"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-11"
 
 最高法院在两个里程碑式案件中确立了假释和缓刑撤销的基本程序保护：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="位于华盛顿特区的美国联邦最高法院大楼。" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦最高法院大楼。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Morrissey v. Brewer, 408 U.S. 471 (1972)：** 法院认定，假释撤销涉及第十四修正案正当程序条款保护的自由利益，要求两阶段程序：确定撤销是否有合理根据的初步听证，以及包含书面通知、证据披露、陈述和举证机会、中立听证机构以及书面理由说明的最终撤销听证。
 
 **Gagnon v. Scarpelli, 411 U.S. 778 (1973)：** 法院将Morrissey原则扩展至缓刑撤销，并认定撤销听证中的律师代理权须逐案确定，考虑问题的复杂性和缓刑人员自行有效陈述的能力。
@@ -81,6 +87,11 @@ lastUpdated: "2026-03-11"
 
 StGB第57条第1款规定，在囚犯服完刑期的三分之二后，如果囚犯同意、考虑公共安全利益后暂缓执行属于正当且未来守法行为的预测良好，法院应暂缓执行余刑。根据StGB第57条第2款，在犯罪和犯罪人人格呈现特别有利情形的例外情况下，可在服完二分之一刑期后释放。对于无期徒刑，StGB第57a条要求至少服刑十五年后方可考虑附条件释放，这符合联邦宪法法院1977年在BVerfGE 45, 187（无期徒刑案）中确立的《基本法》要求对无期徒刑囚犯提供释放可能性的裁定。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院。<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 缓刑服务
 
 德国的缓刑制度在州(Länder)层面管理，16个联邦州各自维持其缓刑服务机构(Bewährungshilfe)。缓刑官员为社会工作者或社会教育工作者，负责监督缓刑人员并向刑罚执行庭报告。每位官员的平均案件量为60至80件，显著低于美国的平均水平。
@@ -102,6 +113,11 @@ StGB第57条第1款规定，在囚犯服完刑期的三分之二后，如果囚�
 ### 欧洲人权法院
 
 欧洲人权法院主要根据第5条第4款（质疑拘禁合法性的权利）就假释和附条件释放决定的程序要求发展了广泛的判例法：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Stafford v. United Kingdom [GC], Application No. 46295/99，2002年5月28日判决：** 大审判庭认定，第5条第4款要求终身监禁囚犯在刑罚的惩罚部分（刑期）届满后有权向具有下令释放权力的类法院机构提出申请。该判决实质上要求英国改革其审查终身监禁囚犯的制度，将决策权从内政大臣转移至假释委员会。
 

@@ -4,7 +4,8 @@ name: "Scheidung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Familienrecht", "Zivilrecht", "Personenstand"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Divorce"
 lastUpdated: "2026-03-11"
@@ -88,6 +89,11 @@ Kalifornien wurde 1970 der erste Bundesstaat, der die reine verschuldensunabhän
 | 1980 | Die meisten Bundesstaaten haben verschuldensunabhängige Optionen eingeführt |
 | 1985 | South Dakota wird letzter Bundesstaat, der verschuldensunabhängige Gründe einführt |
 | 2010 | New York führt verschuldensunabhängige Scheidung ein (letzter Bundesstaat) |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Portrait_of_President_Reagan_1981.jpg/1280px-Official_Portrait_of_President_Reagan_1981.jpg" alt="Ronald Reagan, der als Gouverneur von Kalifornien den Family Law Act unterzeichnete, mit dem Kalifornien als erster Bundesstaat die verschuldensunabhängige Scheidung einführte" loading="lazy" />
+<figcaption>Ronald Reagan, der als Gouverneur von Kalifornien den Family Law Act unterzeichnete, mit dem Kalifornien als erster Bundesstaat die verschuldensunabhängige Scheidung einführte<span class="credit">Michael Evans, <a href="https://commons.wikimedia.org/wiki/File:Official_Portrait_of_President_Reagan_1981.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Verschuldensgründe
 
@@ -174,6 +180,11 @@ Diese Verordnung regelt die Zuständigkeit, Anerkennung und Vollstreckung von En
 **Airey gegen Irland (Beschwerde Nr. 6289/73, 9. Oktober 1979):** Das Gericht stellte einen Verstoß gegen Artikel 6 fest, als die Antragstellerin aufgrund des Fehlens von Prozesskostenhilfe keinen Zugang zu gerichtlichen Trennungsverfahren erhielt, und etablierte, dass Staaten effektiven Zugang zu Familienverfahren bieten müssen.
 
 **Babiarz gegen Polen (Beschwerde Nr. 1955/10, 10. Januar 2017):** Das Gericht stellte keinen Verstoß gegen Artikel 8 oder Artikel 12 in der Weigerung Polens fest, dem "allein schuldigen" Ehegatten die Scheidung zu gewähren, und entschied, dass Staaten einen weiten Ermessensspielraum bei der Regelung der Scheidung genießen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Der Europäische Gerichtshof für Menschenrechte, der in Johnston v. Irland (1986) feststellte, dass die Konvention kein Recht auf Scheidung garantiert" loading="lazy" />
+<figcaption>Der Europäische Gerichtshof für Menschenrechte, der in Johnston v. Irland (1986) feststellte, dass die Konvention kein Recht auf Scheidung garantiert<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU-Grundrechte
 

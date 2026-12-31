@@ -4,7 +4,8 @@ name: "제척기간: 관할권별 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "시효법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Sand_clock_Enschede.jpg/1280px-Sand_clock_Enschede.jpg"
+imageCredit: "Gianluca Miscione, <a href=\"https://commons.wikimedia.org/wiki/File:Sand_clock_Enschede.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Statute_of_repose"
 lastUpdated: "2026-03-16"
@@ -67,6 +68,11 @@ lastUpdated: "2026-03-16"
 
 미국은 가장 명시적이고 광범위한 제척기간 법체계를 발전시켜 왔으며, 이 개념은 소멸시효와 명확히 구별되는 것으로 확립되어 있다. 이 개념적 구분은 First United Methodist Church v. U.S. Gypsum Co., 882 F.2d 862 (4th Cir. 1989)에서 명확히 되었는데, 이 판결은 "소멸시효는 이미 발생한 소송 원인의 기소권을 차단하고, 제척기간은 달리 소송 원인이 될 수 있었을 것을 애초에 발생하지 못하게 한다"고 설명하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사. CTS Corp. v. Waldburger(2014)는 CERCLA가 주(州)의 제척기간 법률을 선점하지 않는다고 판시했다." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사. CTS Corp. v. Waldburger(2014)는 CERCLA가 주(州)의 제척기간 법률을 선점하지 않는다고 판시했다.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 헌법적 기초
 
 **CTS Corp. v. Dynamics Corp. of America, 481 U.S. 69 (1987):** 주로 통상조항 사건이었으나 제척기간의 절대적 성격을 다루었다.
@@ -119,6 +125,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 독일법은 청구권의 시간적 제한에 대해 체계적 접근을 취하며, 시효(Verjährung), 실권 기간(Ausschlussfrist), 실효(Verwirkung, 지연과 신뢰에 기반한 형평법상의 실효)를 구분한다. 2002년 시효법 개혁(Schuldrechtsmodernisierungsgesetz)은 이러한 시간적 제한을 근본적으로 재구성하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(BGH). BGB 제199조의 10년·30년 최장기간과 같은 절대적 기간이 이 법원의 판례에서 적용된다." loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH). BGB 제199조의 10년·30년 최장기간과 같은 절대적 기간이 이 법원의 판례에서 적용된다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 일반 시효 기간 (Regelverjährung)
 
@@ -176,6 +187,11 @@ Ausschlussfrist(실권 기간)와 Verjährung(시효)의 구별은 독일법에�
 ### ECHR 비례성 분석
 
 유럽인권재판소는 제6조 제1항(재판받을 권리)과 제1의정서 제1조(소송 원인이 재산을 구성하는 한도에서의 재산권 보호) 모두에 따라 절대적 기간 제한을 검토하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소. O'Byrne v. Sanofi Pasteur(2009)는 제조물책임지침의 10년 소멸 기간을 해석했다." loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소. O'Byrne v. Sanofi Pasteur(2009)는 제조물책임지침의 10년 소멸 기간을 해석했다.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Stubbings v. United Kingdom (사건번호 22083/93, 1996):** 법원은 아동 성학대 피해자가 성년으로부터 6년의 절대적 시효 기간에 의해 민사 소송 제기가 차단된 사건을 검토하였다. 법원은 시효 기간이 법적 안정성과 피고 보호의 정당한 목적에 기여한다고 판시하며, 영국의 절대적 제한이 불비례적이지 않다고 판단하였다. 다만, 이 판결은 널리 비판을 받았으며 후속 판례에서 그 논리가 구별되었다.
 

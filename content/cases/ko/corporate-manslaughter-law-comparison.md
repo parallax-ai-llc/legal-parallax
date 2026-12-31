@@ -4,7 +4,8 @@ name: "기업과실치사: 국제 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "기업법", "산업안전"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Hwaseong_Battery_Factory_Fire_building_%2801%29.jpg/1280px-Hwaseong_Battery_Factory_Fire_building_%2801%29.jpg"
+imageCredit: "GTV경기도청방송국, <a href=\"https://commons.wikimedia.org/wiki/File:Hwaseong_Battery_Factory_Fire_building_(01).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporate_manslaughter"
 lastUpdated: "2026-03-11"
@@ -176,6 +177,11 @@ lastUpdated: "2026-03-11"
 
 **에셰데 열차 참사 (1998):** 1998년 6월 3일, ICE 고속열차가 에셰데 인근에서 탈선하여 101명이 사망하였다 -- 독일 최악의 철도 참사이다. 사고 원인은 차륜 타이어 파손이었다. Deutsche Bahn의 3명의 엔지니어가 과실치사(StGB 제222조) 및 과실상해로 기소되었으나, 2003년 개인 과실의 증거가 불충분하다는 이유로 무죄 판결을 받았다. Deutsche Bahn은 기업으로서 형사 기소될 수 없었다. 이 사건은 산업재해에 대한 독일의 개인책임 전용 접근법의 한계를 부각시켰다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Gedenkst%C3%A4tte_Eschede_B%C3%A4ume_ICE.jpg" alt="에셰데 ICE 열차 참사 추모 공원" loading="lazy" />
+<figcaption>에셰데 추모 공원은 101명이 사망한 1998년 ICE 탈선 사고를 기리는 곳으로, 법인인 독일철도(Deutsche Bahn)는 기소될 수 없어 기술자 개인만 재판을 받았고 2003년 무죄가 선고되었다.<span class="credit">Axel Hindemith, <a href="https://commons.wikimedia.org/wiki/File:Gedenkst%C3%A4tte_Eschede_B%C3%A4ume_ICE.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **ThyssenKrupp 제철소 화재 (2010):** 이탈리아 토리노에 있는 ThyssenKrupp 제철소(독일 본사 기업의 이탈리아 자회사)에서 폭발과 화재가 발생하여 7명의 근로자가 사망하였다. 이탈리아법(기업형사책임을 인정)에 따라 기소되었지만, 이 사건은 독일 내에서 사망을 야기한 기업 비위에 대한 과태료 전용 접근법의 적절성에 관한 논의를 재점화하였다.
 
 **러브퍼레이드 압사 사고 (2010):** 뒤스부르크에서 열린 러브퍼레이드 음악축제에서 21명이 압사로 사망하였다. 행사 주최자와 시 공무원에 대해 StGB 제222조에 따른 과실치사 형사절차가 개시되었으나, 2020년 공소시효 만료와 개인 책임의 증거 불충분으로 최종 종결되었다 -- 이는 다시 한번 개인 형사책임만으로 조직적 실패를 기소하는 데 따른 구조적 어려움을 부각시켰다.
@@ -197,6 +203,11 @@ lastUpdated: "2026-03-11"
 ### ECHR 주요 판례
 
 **Oneryildiz v. Turkey (대재판부, 2004):** 이 기념비적 사건은 이스탄불의 시영 쓰레기 매립지에서 메탄 폭발이 발생하여 인접 무허가 정착지에 거주하던 39명이 사망한 사건에서 비롯되었다. 대재판부는 터키가 실체적 및 절차적 차원 모두에서 제2조를 위반하였다고 판시하였다. 실체적으로, 당국은 메탄 폭발의 위험을 알고 있었으나(1993년 전문가 보고서가 위험을 경고하였다) 주민을 보호하기 위한 실질적 조치를 취하지 않았다. 절차적으로, 책임 공무원에 대한 형사절차가 부적절한 처벌(최소 벌금 후 사면)로 귀결되었다. 재판소는 위험한 산업활동이 문제되는 경우, 제2조가 국가에 생명권을 효과적으로 보호하는 법률, 행정조치, 집행 메커니즘의 체계를 수립할 것을 요구한다고 확립하였다. 이것은 산업 위험 맥락에서 최초의 성공적 제2조 청구였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르의 대재판부는 Oneryildiz v. Turkey(2004) 판결에서 쓰레기 매립지의 메탄 폭발 위험을 알고도 조치하지 않은 터키가 제2조를 위반했다고 판단했다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Budayeva and Others v. Russia (2008):** 재판소는 티르나우즈 마을에서 산사태로 8명이 사망한 후 제2조 위반을 인정하였다. 러시아 당국은 위험을 인지하고 있었으나 보호 기반시설을 유지하거나 대피 계획을 시행하지 않았다. 이 사건은 Oneryildiz 원칙을 국가의 부작위로 악화된 자연재해로 확장하였다.
 
@@ -228,6 +239,11 @@ lastUpdated: "2026-03-11"
 ### 산업안전보건에 관한 EU 전략 프레임워크 2021-2027
 
 유럽집행위원회의 산업안전보건에 관한 전략 프레임워크 2021-2027은 업무 관련 사망에 대한 "비전 제로" 접근법을 강조하며, 기존 지침의 집행 개선, 직업적 노출 한도 갱신, 미래 보건 위기에 대한 대비 강화를 촉구한다. 이 프레임워크는 새로운 형사책임 메커니즘을 도입하지 않으나, 산업안전을 정책 목표로서 EU가 지속적으로 우선시하고 있음을 나타낸다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩" loading="lazy" />
+<figcaption>유럽연합 집행위원회의 2021-2027 산업안전보건 전략 프레임워크는 업무 관련 사망에 대해 '비전 제로' 접근을 추구한다.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

@@ -4,7 +4,8 @@ name: "Insurance Contract Law: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Insurance Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/London_-_The_Lloyd%27s_building_%2832443440187%29.jpg/1280px-London_-_The_Lloyd%27s_building_%2832443440187%29.jpg"
+imageCredit: "Fred Romero from Paris, France, <a href=\"https://commons.wikimedia.org/wiki/File:London_-_The_Lloyd%27s_building_(32443440187).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Insurance_law"
 lastUpdated: "2026-03-16"
@@ -59,6 +60,11 @@ The Insurance Business Act provides the regulatory framework for insurance compa
 **Supreme Court Decision 2015Da243347 (2018):** The Court clarified the burden of proof in insurance fraud cases, holding that while the insurer bears the ultimate burden of proving intentional causation under Article 659, circumstantial evidence including the timing, circumstances, and financial motivation of the insured may establish a prima facie case shifting the evidential burden.
 
 **Supreme Court Decision 2019Da292530 (2021):** The Court addressed subrogation rights in automobile insurance, holding that the insurer's subrogation right under Article 682 includes the right to pursue claims under the Guarantee of Automobile Accident Compensation Act (자동차손해배상 보장법) against uninsured drivers.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea in Seocho, Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea, whose case law defines the scope of the insurer's duty to explain policy terms.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Consumer Protection
 
@@ -133,6 +139,11 @@ For life insurance (Lebensversicherung) and personal accident insurance (Unfallv
 ### Regulatory Framework (VAG and Solvency II)
 
 The Insurance Supervision Act (Versicherungsaufsichtsgesetz, VAG) implements the Solvency II Directive (2009/138/EC) in German law. The Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin) exercises prudential supervision, including authorization, ongoing solvency monitoring, governance requirements, and own risk and solvency assessment (ORSA).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Frankfurt%2C_Bafin.JPG/1280px-Frankfurt%2C_Bafin.JPG" alt="BaFin office in Frankfurt" loading="lazy" />
+<figcaption>BaFin, which exercises prudential supervision of German insurers under the VAG and Solvency II.<span class="credit">Karsten11, <a href="https://commons.wikimedia.org/wiki/File:Frankfurt,_Bafin.JPG">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Solvency II Three-Pillar System:** Pillar 1 (quantitative requirements: Solvency Capital Requirement (SCR) and Minimum Capital Requirement (MCR)); Pillar 2 (qualitative requirements: governance, risk management, ORSA); Pillar 3 (reporting and disclosure requirements).
 

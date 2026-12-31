@@ -4,7 +4,8 @@ name: "Lois anti-SLAPP : Analyse juridique comparée"
 date: "2026-03-11"
 nationality: "Comparatif"
 occupation: ["Procédure civile", "Liberté d'expression", "Droit constitutionnel"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Malta_-_Sliema_-_Tower_Road_-_monument_for_Daphne_Caruana_Galizia_20220516.jpg/1280px-Malta_-_Sliema_-_Tower_Road_-_monument_for_Daphne_Caruana_Galizia_20220516.jpg"
+imageCredit: "Otter, <a href=\"https://commons.wikimedia.org/wiki/File:Malta_-_Sliema_-_Tower_Road_-_monument_for_Daphne_Caruana_Galizia_20220516.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Strategic_lawsuit_against_public_participation"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Les lois anti-SLAPP -- législation conçue pour permettre le rejet anticipé de
 ### Cadre juridique
 
 La Corée du Sud ne dispose pas de législation anti-SLAPP dédiée, créant une lacune significative dans la protection de la participation publique. Le paysage juridique est défini par l'interaction entre le droit de la diffamation, les protections constitutionnelles de la libre expression et les règles générales de procédure civile.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="La Cour constitutionnelle de Corée à Jongno-gu, Séoul." loading="lazy" />
+<figcaption>La Cour constitutionnelle de Corée à Jongno-gu, Séoul.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **Diffamation pénale (형법 articles 307-312) :** Les dispositions sud-coréennes sur la diffamation pénale sont fréquemment identifiées comme le principal facteur structurel favorisant les comportements de type SLAPP :
 
@@ -136,6 +142,11 @@ Le ministère fédéral de la Justice a lancé une consultation publique sur les
 ### Article 10 de la CEDH et poursuites SLAPP
 
 **Steel and Morris c. Royaume-Uni (Requête n° 68416/01, 15 février 2005) :** L'affaire « McLibel » est la décision fondatrice de la CEDH en matière anti-SLAPP. Deux militants écologistes avaient distribué des tracts critiquant McDonald's Corporation, qui les avait poursuivis en diffamation. La procédure a duré plus de 10 ans. La Cour a constaté une violation de l'article 10 (liberté d'expression) et de l'article 6 (procès équitable/accès à la justice en raison du refus de l'aide juridictionnelle). La Cour a jugé que la nature disproportionnée de la procédure de diffamation -- intentée par une multinationale contre deux individus de moyens modestes -- violait le droit des militants à la libre expression, car la disparité des ressources entre les parties et la durée de la procédure avaient un effet dissuasif sur la participation publique.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="L’hémicycle du Parlement européen à Strasbourg." loading="lazy" />
+<figcaption>L’hémicycle du Parlement européen à Strasbourg.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Margulev c. Russie (Requête n° 15449/09, 8 octobre 2019) :** La Cour a constaté une violation de l'article 10 lorsqu'un tribunal russe avait accordé des dommages-intérêts disproportionnés dans une affaire de diffamation intentée par un agent public contre un journaliste, jugeant que l'effet dissuasif des dommages-intérêts excessifs sur la liberté de la presse viole la Convention.
 

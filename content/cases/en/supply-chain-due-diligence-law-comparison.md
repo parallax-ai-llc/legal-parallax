@@ -4,7 +4,8 @@ name: "Supply Chain Due Diligence: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Corporate Accountability"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Steam_shovel_loading_copper_and_cobalt_ore_to_be_processed_at_Musonoi_Mine.jpg/1280px-Steam_shovel_loading_copper_and_cobalt_ore_to_be_processed_at_Musonoi_Mine.jpg"
+imageCredit: "Gécamines (Zairian company), <a href=\"https://commons.wikimedia.org/wiki/File:Steam_shovel_loading_copper_and_cobalt_ore_to_be_processed_at_Musonoi_Mine.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Supply_chain_due_diligence"
 lastUpdated: "2026-03-16"
@@ -75,6 +76,11 @@ Korea has sector-specific supply chain requirements including the Occupational S
 
 The United States has adopted a targeted, issue-specific approach to supply chain due diligence rather than a comprehensive framework. The most significant laws address forced labor in supply chains, with no federal legislation requiring general human rights or environmental due diligence.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/President_Joe_Biden_signs_HR_6256.jpg/1280px-President_Joe_Biden_signs_HR_6256.jpg" alt="President Biden signing the Uyghur Forced Labor Prevention Act (H.R. 6256) in December 2021." loading="lazy" />
+<figcaption>President Biden signing the Uyghur Forced Labor Prevention Act (H.R. 6256) in December 2021.<span class="credit">The White House, <a href="https://commons.wikimedia.org/wiki/File:President_Joe_Biden_signs_HR_6256.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Uyghur Forced Labor Prevention Act (UFLPA)
 
 The UFLPA, signed into law on December 23, 2021, and effective June 21, 2022, establishes a rebuttable presumption that goods mined, produced, or manufactured wholly or in part in the Xinjiang Uyghur Autonomous Region (XUAR) of China are produced with forced labor and are therefore prohibited from entry into the United States under Section 307 of the Tariff Act:
@@ -114,6 +120,11 @@ California's TISCA (Cal. Civ. Code Section 1714.43) requires retail sellers and 
 ### Legal Framework
 
 Germany enacted the Lieferkettensorgfaltspflichtengesetz (LkSG, Act on Corporate Due Diligence Obligations in Supply Chains) on July 16, 2021, making it the first major EU member state to adopt comprehensive supply chain due diligence legislation. The LkSG reflects Germany's implementation of the UN Guiding Principles on Business and Human Rights and the OECD Guidelines for Multinational Enterprises.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="The Reichstag building in Berlin, seat of the Bundestag. In 2021 it passed the Supply Chain Due Diligence Act (Lieferkettengesetz), in force since 2023." loading="lazy" />
+<figcaption>The Reichstag building in Berlin, seat of the Bundestag. In 2021 it passed the Supply Chain Due Diligence Act (Lieferkettengesetz), in force since 2023.<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Scope and Application
 
@@ -178,6 +189,11 @@ Section 3(3) of the LkSG explicitly provides that a breach of the due diligence 
 ### Corporate Sustainability Due Diligence Directive (CSDDD)
 
 The CSDDD (Directive 2024/1760), adopted on July 5, 2024, after contentious negotiations that nearly collapsed in February 2024 when several member states (including Germany, which abstained) threatened to block the proposal, establishes mandatory human rights and environmental due diligence across the EU.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="The European Parliament hemicycle, where the Corporate Sustainability Due Diligence Directive was adopted in 2024." loading="lazy" />
+<figcaption>The European Parliament hemicycle, where the Corporate Sustainability Due Diligence Directive was adopted in 2024.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Scope
 

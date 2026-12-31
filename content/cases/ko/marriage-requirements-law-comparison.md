@@ -4,7 +4,8 @@ name: "혼인 요건: 관할권간 법적 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["가족법", "민사등록", "헌법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marriage"
 lastUpdated: "2026-03-11"
@@ -50,6 +51,11 @@ lastUpdated: "2026-03-11"
 
 **호주제도 폐지 (2005):** 2005년 2월 3일 결정(2001헌가9-15)에서 헌법재판소는 최장남을 가장으로 지정하는 호주제도가 양성평등을 위반하여 위헌이라고 선언하였다. 이는 2007년 가족관계의 등록 등에 관한 법률(가족관계의 등록 등에 관한 법률)로 이어져, 부계 가족등록부를 개인 중심 등록제도로 대체하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="서울의 헌법재판소" loading="lazy" />
+<figcaption>서울의 헌법재판소<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **동성동본 혼인 금지 (1997):** 헌법재판소는 동성동본 간의 혼인 금지가 현대 사회에서 합리적 정당성이 결여된 혼인권에 대한 부당한 제한이라고 판시하며 위헌을 선언하였다.
 
 ### 동성혼
@@ -67,6 +73,11 @@ lastUpdated: "2026-03-11"
 **Loving v. Virginia, 388 U.S. 1 (1967):** 대법원은 버지니아 주의 이인종 혼인 금지를 위헌으로 판시하며, 혼인의 자유가 수정헌법 제14조의 적법절차 조항 및 평등보호 조항에 의해 보호되는 기본권이라고 판시하였다.
 
 **Obergefell v. Hodges, 576 U.S. 644 (2015):** 법원은 수정헌법 제14조가 모든 주에 동성혼을 허가하고 인정할 것을 요구한다고 판시하며, 혼인권은 동성 커플에게 거부될 수 없는 기본적 자유라고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Jim_Obergefell.jpg" alt="Obergefell v. Hodges(2015) 사건의 대표 원고 짐 오버거펠" loading="lazy" />
+<figcaption>Obergefell v. Hodges(2015) 사건의 대표 원고 짐 오버거펠<span class="credit">Elvert Barnes, <a href="https://commons.wikimedia.org/wiki/File:Jim_Obergefell.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **Respect for Marriage Act (2022):** 2022년 12월 13일에 제정된 이 연방 법률은 연방 정부가 혼인이 거행된 주에서 유효한 모든 혼인을 인정하도록 요구하고, 각 주가 성별, 인종, 민족, 출신 국가에 관계없이 타주 혼인에 대해 충분한 신의와 신용을 부여하도록 규정하며, 1996년의 Defense of Marriage Act (DOMA)를 폐지하였다.
 
@@ -112,6 +123,11 @@ lastUpdated: "2026-03-11"
 
 2017년 6월 30일, 연방의회(Bundestag)는 Gesetz zur Einführung des Rechts auf Eheschließung für Personen gleichen Geschlechts (동성 간 혼인권 도입에 관한 법률)를 통과시켰으며, 2017년 10월 1일 시행되었다. 이 법률은 BGB 제1353조를 "혼인은 다른 성 또는 같은 성의 두 사람에 의해 종신적으로 체결된다"로 개정하였다. 2001년 Lebenspartnerschaftsgesetz에 따른 기존의 등록된 생활동반자관계(Lebenspartnerschaften)는 신청에 의해 혼인으로 전환할 수 있게 되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Deutscher_Bundestag_Plenarsaal_Seitenansicht.jpg/1280px-Deutscher_Bundestag_Plenarsaal_Seitenansicht.jpg" alt="2017년 6월 30일 동성혼 법안을 통과시킨 연방의회 본회의장" loading="lazy" />
+<figcaption>2017년 6월 30일 동성혼 법안을 통과시킨 연방의회 본회의장<span class="credit">Times, <a href="https://commons.wikimedia.org/wiki/File:Deutscher_Bundestag_Plenarsaal_Seitenansicht.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 형식적 요건
 
 | 단계 | 요건 |
@@ -126,11 +142,21 @@ lastUpdated: "2026-03-11"
 
 연방헌법재판소는 여러 중요한 결정에서 혼인 요건을 다루었다. BVerfGE 105, 313 (2002)에서 법원은 Lebenspartnerschaftsgesetz를 합헌으로 판시하며, 동성 커플에게 동반자 관계 권리를 확대하는 것이 기본법 제6조 제1항에 따른 혼인의 헌법적 보호를 위반하지 않는다고 판시하였다. 2013년 결정(1 BvR 1164/07)에서 법원은 동성 생활동반자를 소득분할세제 혜택(Ehegattensplitting)에서 배제하는 것이 기본법 제3조 제1항의 평등 원칙을 위반한다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="카를스루에의 연방헌법재판소" loading="lazy" />
+<figcaption>카를스루에의 연방헌법재판소<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### ECHR 제12조 -- 혼인의 권리
 
 유럽인권협약 제12조는 다음과 같이 규정한다: "혼인적령의 남녀는 이 권리의 행사를 규율하는 국내법에 따라 혼인하고 가정을 이룰 권리를 가진다." 유럽인권재판소는 이 조항을 해석하여 혼인의 조건과 제한에 관해 각국에 넓은 판단 여지(margin of appreciation)를 부여하고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Schalk and Kopf v. Austria (사건번호 30141/04, 2010년 6월 24일 판결):** 법원은 제12조가 각국에 동성 커플에 대한 혼인 접근권을 부여할 의무를 부과하지 않는다고 판시하였다. 그러나 법원은 혼인권이 더 이상 이성 간 혼인에만 배타적으로 한정되는 것으로 간주될 수 없음을 인정하며, 진화하는 유럽 및 국제적 합의를 언급하였다. 법원은 또한 제8조와 결합한 제14조의 위반도 발견하지 않았다.
 

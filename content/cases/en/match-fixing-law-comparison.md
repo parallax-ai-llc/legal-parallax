@@ -4,7 +4,8 @@ name: "Match-Fixing and Sports Corruption: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Sports Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Betting_Shop%2C_Castlewellan%2C_December_2009.JPG/1280px-Betting_Shop%2C_Castlewellan%2C_December_2009.JPG"
+imageCredit: "Ardfern, <a href=\"https://commons.wikimedia.org/wiki/File:Betting_Shop,_Castlewellan,_December_2009.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Match_fixing"
 lastUpdated: "2026-03-16"
@@ -68,6 +69,11 @@ The United States relies on general federal criminal statutes rather than sport-
 ### Post-Murphy v. NCAA Landscape
 
 The Supreme Court's decision in Murphy v. National Collegiate Athletic Association, 584 U.S. 453 (2018) struck down the Professional and Amateur Sports Protection Act (PASPA, 28 U.S.C. § 3701-3704) as violating the Tenth Amendment's anti-commandeering principle. This opened the door for states to legalize sports betting, with over 38 states and the District of Columbia authorizing some form of legal sports wagering by 2025. The expansion of legal sports betting has both facilitated integrity monitoring (through regulated betting operators' suspicious activity reporting) and increased the surface area for potential corruption.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="U.S. Supreme Court, which struck down the federal sports-betting ban in Murphy v. NCAA (2018)" loading="lazy" />
+<figcaption>U.S. Supreme Court, which struck down the federal sports-betting ban in Murphy v. NCAA (2018)<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 State-level integrity measures include:
 

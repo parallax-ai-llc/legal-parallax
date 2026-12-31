@@ -4,7 +4,8 @@ name: "汉谟拉比法典：历史法律比较"
 date: "2026-03-16"
 nationality: "历史研究"
 occupation: ["法律史", "比较法", "古代法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG"
+imageCredit: "Mbzt, <a href=\"https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Code_of_Hammurabi"
 lastUpdated: "2026-03-16"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-16"
 
 《利比特-伊什塔尔法典》（约公元前1934-1924年），伊辛国王所颁，存留于尼普尔出土的泥板上。其约38条可辨识的规定涵盖财产租赁、果园管理、继承和奴隶制。与乌尔纳姆法典一样，利比特-伊什塔尔更倾向于金钱赔偿而非肉体报复。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/11/Ur_Nammu_code_Istanbul_cropped.jpg" alt="现存最古老的法典《乌尔纳姆法典》泥板（约公元前2100年），藏于伊斯坦布尔考古博物馆。" loading="lazy" />
+<figcaption>现存最古老的法典《乌尔纳姆法典》泥板（约公元前2100年），藏于伊斯坦布尔考古博物馆。<span class="credit">Ur-Nammu, <a href="https://commons.wikimedia.org/wiki/File:Ur_Nammu_code_Istanbul_cropped.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 汉谟拉比法典的结构与内容
 
 汉谟拉比法典按主题而非现代意义上的法律类别组织。282条规定（其中第13条、第66-99条因石碑上的磨损或损坏而大部分缺失）大致可分为以下几组：
@@ -56,6 +62,11 @@ lastUpdated: "2026-03-16"
 
 序言将汉谟拉比描述为被安努和恩利尔所选，"使正义在地上盛行，消灭邪恶之人，使强者不压迫弱者。"这种对神圣正义使命的援引在埃及的玛阿特概念（宇宙秩序和正义）以及后来中国的天命思想中都有相似之处。跋文诅咒任何篡改法律的未来统治者，并邀请受压迫者阅读石碑以寻求指导——这是法律应公开可及和可知这一原则的早期表达。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG/1280px-P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG" alt="汉谟拉比法典石碑顶部浮雕：国王站在象征正义的太阳神沙玛什面前。" loading="lazy" />
+<figcaption>汉谟拉比法典石碑顶部浮雕：国王站在象征正义的太阳神沙玛什面前。<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## 罗马法
 
 ### 十二铜表法与早期罗马法律发展
@@ -70,6 +81,11 @@ lastUpdated: "2026-03-16"
 
 《民法大全》（Corpus Juris Civilis，529-534年），由查士丁尼皇帝委托、特里博尼安主持编纂，是自汉谟拉比以来最宏大的法律法典化工程。其四个组成部分——《法典》（皇帝敕令）、《学说汇纂》或《潘德克吞》（50卷法学家著作）、《法学阶梯》（教学手册）和《新律》（新法律）——系统化了近一千年的罗马法律发展。仅《学说汇纂》就保存了跨越数个世纪的39位法学家的著作摘录，按50卷432个题目编排。这部划时代之作将在11世纪于博洛尼亚被西欧"重新发现"，引发了改变欧洲法律体系的罗马法继受运动。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Meister_von_San_Vitale_in_Ravenna_003.jpg/1280px-Meister_von_San_Vitale_in_Ravenna_003.jpg" alt="查士丁尼一世及其朝臣，拉文纳圣维塔莱教堂马赛克（约547年）。" loading="lazy" />
+<figcaption>查士丁尼一世及其朝臣，拉文纳圣维塔莱教堂马赛克（约547年）。<span class="credit">Meister von San Vitale in Ravenna, <a href="https://commons.wikimedia.org/wiki/File:Meister_von_San_Vitale_in_Ravenna_003.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 与汉谟拉比法典的相似之处
 
 两部法典都涉及类似的关注：虚假指控（汉谟拉比第1-4条；十二铜表法第八表第23条关于诬告）、财产界限（汉谟拉比第59-66条；十二铜表法第七表关于土地纠纷）、专业责任（汉谟拉比第215-223条关于外科医生；《学说汇纂》9.2关于阿奎利亚法中的不法损害）以及家庭权力（汉谟拉比对父权的规范；罗马的patria potestas）。然而，罗马法的独特成就在于发展了超越决疑式表述的抽象法律原则——善意（bona fides）、衡平（aequitas）、自然法（ius naturale）。
@@ -79,6 +95,11 @@ lastUpdated: "2026-03-16"
 ### 中国法家传统
 
 最早的中国法典源于法家学派，特别是商鞅在秦国的改革（约公元前350年）和韩非子的理论著作（约公元前280-233年）。《商君书》倡导一种清晰、公开颁布的法律制度，辅以严厉而确定的处罚，这种哲学与汉谟拉比严厉处罚背后的威慑理念产生了回响。秦律部分从睡虎地竹简（1975年发现，年代为公元前217年）中恢复，揭示了一个详细的行政和刑罚制度，包括徭役劳动规定、农业管理和分等处罚。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Qin_Shi_Huang.jpg" alt="以法家之法治国的中国第一位皇帝秦始皇（后世画像）。" loading="lazy" />
+<figcaption>以法家之法治国的中国第一位皇帝秦始皇（后世画像）。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Qin_Shi_Huang.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 唐律及其遗产
 
@@ -114,9 +135,19 @@ lastUpdated: "2026-03-16"
 
 赔命金（wergild）制度——为杀害或伤害不同社会等级的人而支付的赔偿金表——与汉谟拉比的分等处罚提供了最直接的对应。《萨利克法》第四十二编将一名自由法兰克人的赔命金定为200索利多，而生活在法兰克统治下的罗马人仅值100索利多。杀害伯爵或王室官员的赔命金为600索利多（第五十四编）。这种基于地位的赔偿以惊人的精确度反映了汉谟拉比对阿维鲁、穆什凯努和瓦尔杜的差别对待，尽管它源于近两千年后一个完全独立的文化传统。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Lex_Salica_Wandalgarius_03.jpg/1280px-Lex_Salica_Wandalgarius_03.jpg" alt="萨利克法兰克人的法典《萨利克法》，旺达尔加里乌斯抄本（793年）中的一页。" loading="lazy" />
+<figcaption>萨利克法兰克人的法典《萨利克法》，旺达尔加里乌斯抄本（793年）中的一页。<span class="credit">Abbey library of St. Gallen, <a href="https://commons.wikimedia.org/wiki/File:Lex_Salica_Wandalgarius_03.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 教会法与教皇法律制度
 
 通过格拉提安的《教会法汇要》（约1140年）及后续汇编（1234年的《教令补编》、1298年的《第六书》和1317年的《克莱门丁集》，统称为《教会法大全》），教会法发展为一个平行的法律体系，管辖婚姻、合法性、遗嘱、宣誓和教会管辖权。教会法对罗马法文本的运用（12世纪起在博洛尼亚，《民法大全》与《教会法汇要》一同研习）产生了一种将罗马法律推理与基督教神学融合的精密法学。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Gratian.jpg" alt="13世纪手抄本中的《格拉提安教令集》（约1140年）编者格拉提安。" loading="lazy" />
+<figcaption>13世纪手抄本中的《格拉提安教令集》（约1140年）编者格拉提安。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Gratian.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 封建法与土地保有
 
@@ -131,6 +162,11 @@ lastUpdated: "2026-03-16"
 ### 诺曼征服的变革与王室法院
 
 1066年的诺曼征服通过集中司法权力改变了英格兰法律。亨利二世的法律改革（1154-1189年）建立了巡回王室法官制度和标准化的令状制度，在整个英格兰创造了统一的"普通"法律。《克拉伦登法令》（1166年）和《北安普顿法令》（1176年）建立了大陪审团制度并使刑事程序规范化。拉努尔夫·格兰维尔的《论英格兰王国的法律与习惯》（约1187年）是英国普通法的第一部系统论述。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Domesday-book-1804x972.jpg/1280px-Domesday-book-1804x972.jpg" alt="征服者威廉下令编制的土地调查册《末日审判书》（1086年）。" loading="lazy" />
+<figcaption>征服者威廉下令编制的土地调查册《末日审判书》（1086年）。<span class="credit">Andrews, William, <a href="https://commons.wikimedia.org/wiki/File:Domesday-book-1804x972.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 比较观察
 

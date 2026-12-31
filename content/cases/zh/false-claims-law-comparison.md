@@ -4,7 +4,8 @@ name: "虚假申报与政府欺诈：跨法域比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "政府欺诈法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Abraham_Lincoln_O-74_by_A_Gardner%2C_1863.jpg/1280px-Abraham_Lincoln_O-74_by_A_Gardner%2C_1863.jpg"
+imageCredit: "Alexander Gardner, <a href=\"https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-74_by_A_Gardner,_1863.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/False_Claims_Act"
 lastUpdated: "2026-03-16"
@@ -73,6 +74,11 @@ lastUpdated: "2026-03-16"
 
 **国民健康保险欺诈案件（持续中）：**国民健康保险服务（NHIS）定期起诉提交虚假报销申请的医疗服务提供者，包括对未提供的服务计费、编码升级和虚假患者。国民健康保险服务设有专门的欺诈调查部门。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 《虚假申报法》(31 U.S.C. §§ 3729-3733)
@@ -101,6 +107,11 @@ lastUpdated: "2026-03-16"
 ### 公民代位诉讼机制（§ 3730）
 
 FCA的公民代位诉讼条款是其最独特的特征，授权私人公民（举报人）代表美国政府提起民事诉讼：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg/1280px-2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg" alt="位于华盛顿特区的美国司法部大楼" loading="lazy" />
+<figcaption>位于华盛顿特区的美国司法部大楼<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **提起程序（§ 3730(b)）：**
 1. 举报人在联邦法院密封提起诉讼。
@@ -202,6 +213,11 @@ FCA的公民代位诉讼条款是其最独特的特征，授权私人公民（�
 
 联邦审计署是德国的最高审计机构，依据《基本法》第114条和第117条审计联邦政府的支出和收入。虽然联邦审计署不能直接起诉欺诈，但其审计结果经常导致向检察机关移送和立法改革。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Bonn_Bundesrechnungshof_2011.jpg/1280px-Bonn_Bundesrechnungshof_2011.jpg" alt="位于波恩的德国联邦审计院" loading="lazy" />
+<figcaption>位于波恩的德国联邦审计院<span class="credit">Qualle, <a href="https://commons.wikimedia.org/wiki/File:Bonn_Bundesrechnungshof_2011.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 里程碑式案件
 
 **Toll Collect GmbH（2018年）：**经过多年诉讼，联邦政府与德国高速公路收费系统运营商达成了32亿欧元的重大欺诈和损害赔偿和解，起因于收费系统实施的延误和缺陷。该案涉及对项目就绪状态的故意虚假陈述指控。
@@ -241,6 +257,11 @@ OLAF无权起诉——它将调查结果和建议转交给各国检察机关或E
 ### 欧洲检察官办公室（EPPO）
 
 EPPO依据理事会条例(EU) 2017/1939在加强合作框架下设立（目前有24个参与成员国），代表了欧盟刑事执法的范式转变：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/EPPO_Luxembourg_01.jpg/1280px-EPPO_Luxembourg_01.jpg" alt="位于卢森堡的欧洲检察院(EPPO)" loading="lazy" />
+<figcaption>位于卢森堡的欧洲检察院(EPPO)<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:EPPO_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **管辖权：**对调查和起诉影响欧盟财政利益的犯罪（PIF犯罪）和不可分割的关联犯罪具有专属管辖权。
 - **组织结构：**卢森堡的中央办公室和各参与成员国的欧洲派驻检察官（EDP），在各国司法系统内运作。

@@ -4,7 +4,8 @@ name: "법의 지배(Rechtsstaat): 관할권 간 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "헌법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/A_mosaic_LAW_by_Frederick_Dielman%2C_1847-1935.JPG"
+imageCredit: "Frederick Dielman, <a href=\"https://commons.wikimedia.org/wiki/File:A_mosaic_LAW_by_Frederick_Dielman,_1847-1935.JPG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rule_of_law"
 lastUpdated: "2026-03-16"
@@ -61,6 +62,11 @@ lastUpdated: "2026-03-16"
 
 **노무현 대통령 탄핵 (2004):** 국회는 선거법 위반을 이유로 노무현 대통령을 탄핵하였다. 헌법재판소는 만장일치 결정(2004헌나1)으로 탄핵을 기각하며, 대통령이 선거 중립성 규정을 위반하였으나 그 위반이 파면에 필요한 중대성의 수준에 이르지 않았다고 판시하여, 탄핵에는 법적 위반과 충분한 중대성이 모두 요구된다는 점을 확립하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="2017년 박근혜 대통령 탄핵을 인용한 헌법재판소." loading="lazy" />
+<figcaption>2017년 박근혜 대통령 탄핵을 인용한 헌법재판소.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **박근혜 대통령 탄핵 (2016-2017):** 헌법재판소는 만장일치로 탄핵을 인용(2016헌나1)하며, 박근혜 대통령이 비선출 민간인(최순실)에게 국정에 개입하도록 허용하고, 기업들에게 최순실이 지배하는 재단에 출연하도록 압력을 가하고, 이러한 행위를 은폐함으로써 헌법과 법률을 위반하였다고 인정하였다. 이 결정은 헌법재판소가 헌법 질서의 궁극적 수호자로서의 역할을 확인하였으며, 한국 민주주의에서 법치주의 메커니즘의 효과적 기능을 입증하였다.
 
 ### 검찰 독립
@@ -84,6 +90,11 @@ lastUpdated: "2026-03-16"
 ### 사법심사
 
 **Marbury v. Madison, 5 U.S. (1 Cranch) 137 (1803):** 마셜 대법원장은 사법심사의 권한을 확립하며, "법이 무엇인지를 말하는 것은 명백히 사법부의 영역이자 의무이다"라고 판시하였다. 이 판결은 법의 지배가 정치 부문에 대해 집행되는 제도적 메커니즘을 창설하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/John_Marshall_by_Henry_Inman%2C_1832.jpg" alt="마버리 대 매디슨 판결(1803)을 쓴 존 마셜 대법원장." loading="lazy" />
+<figcaption>마버리 대 매디슨 판결(1803)을 쓴 존 마셜 대법원장.<span class="credit">Henry Inman, <a href="https://commons.wikimedia.org/wiki/File:John_Marshall_by_Henry_Inman,_1832.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 사법 독립
 
@@ -117,6 +128,11 @@ lastUpdated: "2026-03-16"
 ### 헌법적 체계
 
 **기본법 제20조 제3항:** "입법은 헌법적 질서에, 행정과 사법은 법률과 정의에 기속된다(Die Gesetzgebung ist an die verfassungsmäßige Ordnung, die vollziehende Gewalt und die Rechtsprechung sind an Gesetz und Recht gebunden)."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="카를스루에의 연방헌법재판소." loading="lazy" />
+<figcaption>카를스루에의 연방헌법재판소.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **기본법 제28조 제1항:** "주의 헌법적 질서는 이 기본법의 의미에서의 공화적, 민주적, 사회적 법치국가의 원칙에 부합하여야 한다(Die verfassungsmäßige Ordnung in den Ländern muß den Grundsätzen des republikanischen, demokratischen und sozialen Rechtsstaates im Sinne dieses Grundgesetzes entsprechen)."
 
@@ -170,6 +186,11 @@ lastUpdated: "2026-03-16"
 
 **전문:** "세계의 정의와 평화의 기초인 기본적 자유에 대한 깊은 신념을 재확인하며, 이러한 자유는 한편으로 효과적 정치적 민주주의에 의해, 다른 한편으로 그것이 의존하는 인권에 대한 공동의 이해와 존중에 의해 가장 잘 유지된다... 동일한 사고를 가지고 정치적 전통, 이상, 자유, 법의 지배의 공동 유산을 가진 유럽 국가의 정부로서, 세계인권선언에 명시된 특정 권리의 집단적 집행을 위한 첫걸음을 내디디기로 결의하며."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소." loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **제6조 (공정한 재판을 받을 권리):** 법률에 의하여 설립된 독립적이고 공평한 법원에 의한 합리적 기간 내의 공정하고 공개적인 심리를 받을 권리는 유럽인권협약상 법의 지배의 절차적 핵심을 구성한다.
 
 **제13조 (효과적 구제를 받을 권리):** "이 협약에 규정된 권리와 자유를 침해당한 모든 사람은 국내 기관 앞에서 효과적인 구제를 받을 수 있어야 한다."
@@ -183,6 +204,11 @@ lastUpdated: "2026-03-16"
 EU사법재판소는 EU조약 제19조 제1항에 따른 강력한 사법 독립 법리를 발전시켜 왔다:
 
 **Associacao Sindical dos Juizes Portugueses (ASJP) (C-64/16, 2018):** 법원은 EU조약 제19조 제1항이 회원국에게 "EU법이 적용되는 분야에서 효과적인 법적 보호를 보장하기에 충분한 구제를 제공할" 것을 요구하며, 회원국에게 사법 독립을 보장할 일반적 의무를 부과한다고 판시하였다. 이 획기적 판결은 제19조 제1항을 절차적 규정에서 실체적 법치주의 집행 메커니즘으로 전환시켰다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Sign_in_front_of_the_CJEU_complex_March_2023.png" alt="EU조약 제19조에 따른 사법 독립의 수호자인 유럽연합 사법재판소." loading="lazy" />
+<figcaption>EU조약 제19조에 따른 사법 독립의 수호자인 유럽연합 사법재판소.<span class="credit">Luxofluxo, <a href="https://commons.wikimedia.org/wiki/File:Sign_in_front_of_the_CJEU_complex_March_2023.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Commission v. Poland (징계재판부) (C-791/19, 2021):** 법원은 집권 법과정의당의 사법 개혁에 의해 설립된 폴란드 대법원의 징계재판부가 EU조약 제19조 제1항과 EU기본권헌장 제47조가 요구하는 독립성과 공정성의 요건을 충족하지 못한다고 판시하였다. 법원은 불이행에 대해 일일 100만 유로의 벌금을 부과하였다.
 

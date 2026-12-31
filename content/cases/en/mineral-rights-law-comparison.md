@@ -4,7 +4,8 @@ name: "Mineral Rights: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Property Law", "Natural Resources Law", "Energy Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Oil_pumpjack_in_the_Permian_Basin.jpg/1280px-Oil_pumpjack_in_the_Permian_Basin.jpg"
+imageCredit: "Quintin Soloviev, <a href=\"https://commons.wikimedia.org/wiki/File:Oil_pumpjack_in_the_Permian_Basin.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mineral_rights"
 lastUpdated: "2026-03-11"
@@ -88,6 +89,11 @@ The common law rule of capture, applicable to oil and gas in most states, provid
 
 Germany's mining law follows the continental European tradition of state mineral sovereignty (Berghoheit), which has roots in medieval regalian rights (Bergregal) first formalized in German-speaking lands during the Middle Ages.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Tagebau_Garzweiler.jpg/1280px-Tagebau_Garzweiler.jpg" alt="Garzweiler open-pit lignite mine in North Rhine-Westphalia" loading="lazy" />
+<figcaption>Garzweiler open-pit lignite mine in North Rhine-Westphalia<span class="credit">Maya -s-fotografie, <a href="https://commons.wikimedia.org/wiki/File:Tagebau_Garzweiler.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Bundesberggesetz (BBergG, Federal Mining Act of 1980):** The BBergG replaced the prior patchwork of state mining laws with a unified federal framework. The Act classifies minerals into two categories:
 
 | Category | Ownership | Examples | Regulatory Regime |
@@ -136,6 +142,11 @@ The Environmental Impact Assessment Directive 2011/92/EU (as amended by 2014/52/
 The ECHR has addressed mining-related issues under several Convention provisions:
 
 **Taşkın and Others v. Turkey (Application No. 46117/99, 2004):** The Court found violations of Article 8 where gold mining activities using cyanide leaching threatened the health and environment of nearby residents, and the domestic authorities failed to implement court decisions ordering the cessation of mining operations.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights, Strasbourg" loading="lazy" />
+<figcaption>European Court of Human Rights, Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Fadeyeva v. Russia (Application No. 55723/00, 2005):** While concerning a steel plant rather than mining specifically, the Court established important principles regarding the state's positive obligation to protect residents from industrial pollution, principles directly applicable to mining operations.
 

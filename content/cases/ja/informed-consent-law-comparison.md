@@ -4,7 +4,8 @@ name: "インフォームド・コンセント：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["医療法", "医療倫理", "患者の権利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/Doctors%27_trial%2C_Nuremberg%2C_1946%E2%80%931947.jpg"
+imageCredit: "US Army photographers, <a href=\"https://commons.wikimedia.org/wiki/File:Doctors%27_trial,_Nuremberg,_1946%E2%80%931947.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Informed_consent"
 lastUpdated: "2026-03-11"
@@ -120,6 +121,11 @@ lastUpdated: "2026-03-11"
 
 BGB第630h条(2)は適切なインフォームド・コンセントの立証責任を治療者（医師/病院）に課している。医師がインフォームド・コンセントが適切に取得されたことを立証できない場合、同意は存在しないと推定され、その治療は医学的に適応があり適切に実施されたか否かにかかわらず傷害（Körperverletzung）を構成する。この立証責任の配分は世界的に最も患者有利なもののひとつである。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="カールスルーエの連邦通常裁判所" loading="lazy" />
+<figcaption>適切な説明の立証責任を医師に負わせる医療責任判例を形成したカールスルーエの連邦通常裁判所（BGH）。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 仮定的同意（Hypothetische Einwilligung）
 
 連邦通常裁判所は抗弁として仮定的同意（hypothetische Einwilligung）の法理を発展させてきた。インフォームド・コンセントが不十分であった場合、医師は完全な開示がなされていたとしても患者は同意していたであろうと主張し得る。しかし、患者は「真の決断上の葛藤」（echter Entscheidungskonflikt）――拒否する可能性のある合理的な理由――を立証すればこの抗弁を打破するのに十分であり、これは意図的に低い閾値である。
@@ -131,6 +137,11 @@ BGB第630h条(2)は適切なインフォームド・コンセントの立証責�
 人権及び生物医学に関する条約（オビエド条約）は1997年4月4日に署名のために開放され、生物医学法の基本原則としてインフォームド・コンセントを確立している：
 
 **第5条――一般原則：**「保健分野における介入は、関係する者がそれに対する自由な、かつ十分な情報に基づく同意を与えた後にのみ行うことができる。当該者には、介入の目的及び性質並びにその結果及びリスクに関する適切な情報が事前に与えられなければならない。関係する者はいつでも自由に同意を撤回することができる。」
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="ストラスブールの欧州評議会本部（Palais de l'Europe）" loading="lazy" />
+<figcaption>1997年に人権と生物医学に関するオビエド条約を採択した欧州評議会の本部（Palais de l'Europe）。<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **第6条――同意能力を有しない者の保護：**未成年者および行為能力を有しない成人に対する保護を規定し、法により定められた代理人、機関、または当局の許可を要件とし、許可手続きへの当該個人の可能な限り最大限の参加を求めている。
 
@@ -147,6 +158,11 @@ BGB第630h条(2)は適切なインフォームド・コンセントの立証責�
 **Y.F. v. Turkey（申立番号24209/94、2003年7月22日判決）：**裁判所は、拘禁された者に対して同意なしに行われた婦人科検査が第8条に違反すると判示した。この判決は、同意なしの医療的介入が第8条により保護される身体的統合性への干渉を構成することを確認した。
 
 **Csoma v. Romania（申立番号8759/05、2013年1月15日判決）：**裁判所は、妊婦が十分なインフォームド・コンセントなしに侵襲的処置を受けた場合に第8条の違反を認定した。この判決は、妊婦が妊娠中の医療的介入に関して完全なインフォームド・コンセントの権利を保持することを強調した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>インフォームド・コンセントのない医療行為を第8条の私生活への干渉とみなす欧州人権裁判所。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

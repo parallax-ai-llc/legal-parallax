@@ -4,7 +4,8 @@ name: "债务催收：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["消费者保护", "金融监管", "民事诉讼"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Consumer_Financial_Protection_Bureau_%2853844898134%29.jpg/1280px-Consumer_Financial_Protection_Bureau_%2853844898134%29.jpg"
+imageCredit: "ajay_suresh, <a href=\"https://commons.wikimedia.org/wiki/File:Consumer_Financial_Protection_Bureau_(53844898134).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Debt_collection"
 lastUpdated: "2026-03-11"
@@ -168,6 +169,11 @@ FDCPA是美国诉讼量最大的消费者保护法之一，每年约有10,000-12
 
 德国金钱判决的执行主要由法院执达吏（Gerichtsvollzieher）实施，他们是有权扣押财产、扣发工资和进行资产调查的国家公职人员。扣押免除限额（Pfändungsfreigrenzen）每年调整，保护债务人的最低生活收入免于扣押（截至2024年，无受抚养人的单身人士约为每月1,409欧元）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Gerichtsvollzieher_Amtsgericht_Tirschenreuth.jpg/1280px-Gerichtsvollzieher_Amtsgericht_Tirschenreuth.jpg" alt="蒂尔申罗伊特地方法院的执行员（Gerichtsvollzieher）指示牌" loading="lazy" />
+<figcaption>蒂尔申罗伊特地方法院的执行员（Gerichtsvollzieher）指示牌<span class="credit">Richard Huber, <a href="https://commons.wikimedia.org/wiki/File:Gerichtsvollzieher_Amtsgericht_Tirschenreuth.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 剩余债务免除（Restschuldbefreiung）
 
 《破产法》（Insolvenzordnung，InsO）规定在良好行为期（Wohlverhaltensperiode）三年后免除剩余债务（Restschuldbefreiung）（根据实施欧盟指令2019/1023的2020年改革从六年缩短）。这项改革显著改善了过度负债消费者的状况。
@@ -201,6 +207,11 @@ FDCPA是美国诉讼量最大的消费者保护法之一，每年约有10,000-12
 **Zehentner诉奥地利（申请号20082/02，2009年）：** 法院认定在未对精神无行为能力的债务人提供充分保障的情况下，通过强制拍卖出售其公寓违反了第8条。该案确立了强制债务追收措施必须尊重债务人的私人和家庭生活。
 
 **Rousk诉瑞典（申请号27183/04，2013年）：** 法院认定因税款欠款而出售债务人住宅不成比例，因为欠款金额相对较小且有侵入性较小的追收手段可用。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 欧洲账户保全令
 

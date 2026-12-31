@@ -4,7 +4,8 @@ name: "Cybercrime: Cross-Jurisdictional Comparison"
 date: "2025-03-01"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Technology Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Telegram_app_icon_on_smartphone_screen_%28perspective_render%29_%2849896396508%29.jpg/1280px-Telegram_app_icon_on_smartphone_screen_%28perspective_render%29_%2849896396508%29.jpg"
+imageCredit: "Yuri Samoilov, <a href=\"https://commons.wikimedia.org/wiki/File:Telegram_app_icon_on_smartphone_screen_(perspective_render)_(49896396508).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cybercrime"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ Key provisions of the Network Act include:
 ### Deepfake and AI-Related Crime
 
 South Korea has taken an aggressive stance on deepfake crime. In September 2024, the National Assembly amended the Act on Special Cases Concerning the Punishment of Sexual Crimes to specifically address AI-generated deepfake pornography:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="National Assembly Building in Yeouido, Seoul" loading="lazy" />
+<figcaption>In September 2024 the National Assembly amended the sexual crimes special act to target AI-generated deepfake pornography.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **Creation or dissemination** of deepfake sexual content: up to seven years imprisonment.
 - **Possession or viewing** of such content: up to three years imprisonment or a fine of up to 30 million won (approximately $22,600).
@@ -90,6 +96,11 @@ The United States lacks a comprehensive federal AI-cybercrime statute, though se
 
 **United States v. Van Buren (2021):** The Supreme Court held in a 6-3 decision that the CFAA's "exceeds authorized access" provision applies only to those who access information in areas of a computer to which their access does not extend, not to those who misuse information they are otherwise entitled to access. The decision narrowed the scope of the CFAA and resolved a longstanding circuit split.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>In Van Buren v. United States (2021) the U.S. Supreme Court narrowed the CFAA's exceeds authorized access provision by a 6-3 vote.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Colonial Pipeline Ransomware Attack (2021):** The DarkSide ransomware group attacked Colonial Pipeline, the largest fuel pipeline in the eastern United States, forcing a six-day shutdown and causing widespread fuel shortages. Colonial paid a $4.4 million ransom in Bitcoin; the DOJ subsequently recovered approximately $2.3 million of the payment. The attack accelerated federal ransomware enforcement and policy development.
 
 **United States v. Astamirov and Vasiliev (Lockbit, 2023-2024):** Federal authorities disrupted the LockBit ransomware operation, one of the most prolific ransomware-as-a-service groups globally, and charged multiple individuals. The operation involved coordinated action across the US, UK, and Europol, demonstrating the importance of international cooperation in combating ransomware.
@@ -132,6 +143,11 @@ In 2024, the German government drafted legislation to protect security researche
 
 **Bundestag Hack (2015):** The German federal parliament suffered a major cyberattack attributed to the Russian APT28 (Fancy Bear) group. Attackers exfiltrated approximately 16 gigabytes of data, including emails from members of parliament. Germany issued an arrest warrant for Dmitri Badin, a GRU officer, in 2020, though he has not been apprehended. The case underscored the challenge of attributing and prosecuting state-sponsored cyber operations.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstag building in Berlin, seat of the Bundestag" loading="lazy" />
+<figcaption>In the 2015 Bundestag hack, attributed to the Russian group APT28, attackers exfiltrated about 16 gigabytes of parliamentary data.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Düsseldorf University Hospital Attack (2020):** A ransomware attack on the Düsseldorf University Hospital forced the diversion of emergency patients, and a patient died after being redirected to a hospital 30 kilometers away. German prosecutors initially investigated the death as negligent homicide linked to the cyberattack, though the investigation was later closed due to difficulty establishing direct causation. The case was one of the first globally to raise the prospect of criminal liability for death caused by ransomware.
 
 ## European Framework
@@ -139,6 +155,11 @@ In 2024, the German government drafted legislation to protect security researche
 ### Budapest Convention on Cybercrime (2001)
 
 The Convention on Cybercrime, opened for signature in Budapest on November 23, 2001, and entering into force on July 1, 2004, is the first and most widely adopted international treaty addressing cybercrime. As of 2025, 81 states have ratified it and an additional two have signed without ratification.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="Palais de l'Europe, seat of the Council of Europe in Strasbourg" loading="lazy" />
+<figcaption>The Council of Europe's Budapest Convention, opened for signature on November 23, 2001, is the most widely adopted cybercrime treaty.<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **Substantive Provisions:** The Convention requires parties to criminalize:
 

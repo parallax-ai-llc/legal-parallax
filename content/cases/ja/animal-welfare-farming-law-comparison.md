@@ -4,7 +4,8 @@ name: "畜産における動物福祉：各法域間の法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["農業法", "動物福祉", "食料生産"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Free_Range_Chickens_-_geograph.org.uk_-_395034.jpg"
+imageCredit: "Martin Addison, <a href=\"https://commons.wikimedia.org/wiki/File:Free_Range_Chickens_-_geograph.org.uk_-_395034.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Animal_welfare"
 lastUpdated: "2026-03-11"
@@ -42,6 +43,11 @@ lastUpdated: "2026-03-11"
 
 **連邦農場動物福祉法の不在：** 米国は農場での動物の生涯にわたる福祉を規律する包括的な連邦法を持たない先進国として独自の位置にある。AWAは「農場動物」を明示的に除外。HMSAは屠殺のみを対象とし、年間90億羽以上の鶏と七面鳥を除外。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Gestation_crates_3.jpg" alt="米国の養豚場の妊娠ストール。カリフォルニア州提案12号はこうした方式で生産された豚肉の販売を禁じる。" loading="lazy" />
+<figcaption>米国の養豚場の妊娠ストール。カリフォルニア州提案12号はこうした方式で生産された豚肉の販売を禁じる。<span class="credit">Humane Society of the United States, <a href="https://commons.wikimedia.org/wiki/File:Gestation_crates_3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **Proposition 12と最高裁判決：** カリフォルニア州Proposition 12（2018年）は子牛、繁殖豚、産卵鶏の最低スペース要件を確立し、これらの基準を満たさない動物からの製品のカリフォルニア州内での販売を禁止した。National Pork Producers Council v. Ross (598 U.S. 356, 2023)において最高裁は5対4でProp 12を支持し、州がその市場力を用いて事実上全国に適用される福祉基準を設定しうることを確認した。
 
 ## ドイツ
@@ -62,11 +68,21 @@ lastUpdated: "2026-03-11"
 
 Borchert委員会（2020年）はドイツの畜産業のより高い福祉基準への包括的転換を勧告し、年間約30～40億ユーロの公的支援が必要と見積もった。表示制度は採用されたが資金メカニズムは完全には確立されていない。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Schweinehochhaus_in_Maasdorf.jpg/1280px-Schweinehochhaus_in_Maasdorf.jpg" alt="ザクセン＝アンハルト州マースドルフの多層式養豚施設（シュヴァイネホッホハウス）。ドイツの集約的畜産をめぐる議論の象徴。" loading="lazy" />
+<figcaption>ザクセン＝アンハルト州マースドルフの多層式養豚施設（シュヴァイネホッホハウス）。ドイツの集約的畜産をめぐる議論の象徴。<span class="credit">Deutsches Tierschutzbüro, <a href="https://commons.wikimedia.org/wiki/File:Schweinehochhaus_in_Maasdorf.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU
 
 ### EU条約上の基盤
 
 **TFEU第13条：** 動物が感覚を持つ存在であることを認識し、すべての関連するEU政策分野にわたって動物福祉を考慮する法的義務を創出。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/Battery-farm.jpg" alt="従来型バタリーケージの採卵鶏。EUは指令1999/74/ECにより2012年からこれを禁止した。" loading="lazy" />
+<figcaption>従来型バタリーケージの採卵鶏。EUは指令1999/74/ECにより2012年からこれを禁止した。<span class="credit">Maqi, <a href="https://commons.wikimedia.org/wiki/File:Battery-farm.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 提案されたEU動物福祉法改正（2023年）
 

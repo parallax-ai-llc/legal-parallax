@@ -4,7 +4,8 @@ name: "美容外科規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["医療法", "消費者保護", "医療規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Ministry_of_Health_and_Welfare%28South_Korea%29.JPG/1280px-Ministry_of_Health_and_Welfare%28South_Korea%29.JPG"
+imageCredit: "Minseong Kim, <a href=\"https://commons.wikimedia.org/wiki/File:Ministry_of_Health_and_Welfare(South_Korea).JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cosmetic_surgery"
 lastUpdated: "2026-03-11"
@@ -58,6 +59,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 米国は美容外科に関する統一的な連邦規制枠組みを有していない。規制は州の医療免許委員会、FDA（機器および注射製品に関して）、およびFTC（広告に関して）に分散している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Apex_Building%2C_headquarters_of_the_Federal_Trade_Commission%2C_on_Constitution_Avenue_and_7th_Streets_in_Washington%2C_D.C.jpg/1280px-The_Apex_Building%2C_headquarters_of_the_Federal_Trade_Commission%2C_on_Constitution_Avenue_and_7th_Streets_in_Washington%2C_D.C.jpg" alt="ワシントンD.C.の連邦取引委員会本部アペックス・ビル" loading="lazy" />
+<figcaption>統一的な連邦制度がない中、連邦取引委員会（FTC）は欺瞞的な美容外科広告を取り締まり、FDAは医療機器と注入剤を規制している。<span class="credit">Harrison Keely, <a href="https://commons.wikimedia.org/wiki/File:The_Apex_Building,_headquarters_of_the_Federal_Trade_Commission,_on_Constitution_Avenue_and_7th_Streets_in_Washington,_D.C.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **州医業法：** 各州は医業法を通じて、外科手術を行い得る専門家および許可される業務範囲を定義している。認定形成外科医、皮膚科医、顔面形成外科医、眼形成外科医が美容処置を一般に行っている。ナースプラクティショナーやフィジシャンアシスタントを含む非医師の施術者への美容処置の拡大に関して論争が生じており、各州は異なる方針を採用している。
 
@@ -117,11 +123,21 @@ Heilmittelwerbegesetz（HWG、医療分野の広告に関する法律）は、�
 
 2017年4月5日の欧州議会および理事会の医療機器に関する規則（EU）2017/745は、乳房インプラント、皮膚充填剤、脂肪吸引機器を含む埋込み型美容機器に適用される。MDRは2021年5月26日に完全施行され（COVID-19パンデミックによる延長後）、指令93/42/EECおよび90/385/EECに取って代わった。主要規定には、強化された市販前臨床評価、トレーサビリティのための義務的固有機器識別（UDI）、強化された認証機関の指定および監督、ならびに市販後調査および安全性監視要件が含まれる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="ストラスブールの欧州議会本会議場" loading="lazy" />
+<figcaption>欧州議会と理事会が採択した医療機器規則2017/745は豊胸インプラントや皮膚充填剤を対象とし、2021年5月26日から全面適用されている。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **附属書XVI――非医療目的機器：** 注目すべきことに、MDRは医療目的のない特定の製品にもその適用範囲を拡大しており、コンタクトレンズ、脂肪吸引機器、および皮膚再表面化、刺青除去、または脱毛のためのレーザーまたは強パルス光治療機器を含む。これは患者安全の懸念に促された重要な拡大であった。
 
 ### 欧州人権裁判所
 
 **Csoma v. Romania（申立番号8759/05、2013年1月15日判決）：** 裁判所は、無免許施術者による違法な中絶手術後に重篤な合併症を被った女性の事案を取り扱った。美容外科の事案ではないが、この判決は医療処置の規制、患者安全の保護、および無免許医療行為に対する責任の確保に関する国の義務に関する原則を確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの裁判所はCsoma v. Romania（2013年）で、医療行為を規制し、患者の安全を守り、無資格の施術者の責任を問う国家の義務を示した。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Codarcea v. Romania（申立番号31675/04、2009年6月2日判決）：** 裁判所は、美容外科処置により重大な外観の毀損を被った患者に対し、国内法制が効果的な救済手段を提供していなかった事案において第8条違反を認定した。この事件は、国が美容外科に関する適切な規制および説明責任のメカニズムを確保する積極的義務を有することを強調した。
 

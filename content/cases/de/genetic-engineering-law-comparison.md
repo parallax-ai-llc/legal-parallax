@@ -4,7 +4,8 @@ name: "Gentechnik: Rechtsvergleichende Analyse"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Strafrecht", "Rechtsvergleichung"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/DNA_Overview.png/500px-DNA_Overview.png"
+imageCredit: "Michael Ströck (mstroeck), <a href=\"https://commons.wikimedia.org/wiki/File:DNA_Overview.png\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Regulation_of_genetic_engineering"
 lastUpdated: "2026-03-11"
@@ -19,6 +20,11 @@ Das Gentechnikrecht -- das die Regulierung gentechnisch veränderter Organismen 
 ### Rechtlicher Rahmen
 
 Südkoreas Gentechnikregulierungsregime umfasst mehrere Behörden und Gesetze:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Dolly_the_Sheep_National_Museum_of_Scotland.jpg/1280px-Dolly_the_Sheep_National_Museum_of_Scotland.jpg" alt="Das Schaf Dolly, 1996 als erstes Säugetier aus einer adulten Zelle geklont, heute im National Museum of Scotland." loading="lazy" />
+<figcaption>Das Schaf Dolly, 1996 als erstes Säugetier aus einer adulten Zelle geklont, heute im National Museum of Scotland.<span class="credit">Sgerbic, <a href="https://commons.wikimedia.org/wiki/File:Dolly_the_Sheep_National_Museum_of_Scotland.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 | Gesetzgebung | Anwendungsbereich | Durchsetzungsbehörde |
 |--------------|-------------------|----------------------|
@@ -46,6 +52,11 @@ Wesentliche Bestimmungen des Bioethik- und Biosicherheitsgesetzes:
 ### Bedeutende Fälle
 
 **Hwang Woo-suk Stammzellenbetrug (2004-2006):** Professor Hwang Woo-suk von der Seoul National University veröffentlichte zwei wegweisende Artikel in Science, in denen er behauptete, menschliche embryonale Stammzellen durch Kerntransfer somatischer Zellen erzeugt zu haben. Beide Artikel stellten sich als gefälscht heraus. Hwang wurde 2009 wegen Unterschlagung und Verstößen gegen die Bioethik verurteilt und zu zwei Jahren Freiheitsstrafe auf Bewährung verurteilt. Der Skandal führte zu einer erheblichen Verschärfung des Bioethik- und Biosicherheitsgesetzes und zur Einführung strengerer Aufsichtsmechanismen für die Forschung.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Hwang_Woo-suk.jpg/960px-Hwang_Woo-suk.jpg" alt="Hwang Woo-suk im Jahr 2004, bevor seine Stammzellforschung als Fälschung entlarvt wurde." loading="lazy" />
+<figcaption>Hwang Woo-suk im Jahr 2004, bevor seine Stammzellforschung als Fälschung entlarvt wurde.<span class="credit">MBC PD수첩, <a href="https://commons.wikimedia.org/wiki/File:Hwang_Woo-suk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **Kontroverse um GM-Reis-Feldversuche (2011-2014):** Feldversuche mit gentechnisch veränderten Reissorten, die von der Rural Development Administration (RDA) entwickelt wurden, stießen auf starken Widerstand von Umweltgruppen und ökologischen Landwirten. Die Kontroverse trug zu Südkoreas vorsichtigem Ansatz beim Anbau von GM-Pflanzen bei -- bis 2025 werden in Südkorea keine GM-Pflanzen kommerziell angebaut, obwohl das Land zu den weltweit größten Importeuren von GM-Sojabohnen, -Mais und -Raps für Lebens- und Futtermittel gehört.
 
@@ -80,6 +91,11 @@ Die Vereinigten Staaten regulieren die Gentechnik durch den Coordinated Framewor
 ### Bedeutende Fälle
 
 **Diamond v. Chakrabarty, 447 U.S. 303 (1980):** Der Supreme Court entschied mit 5-4 Stimmen, dass ein gentechnisch verändertes Bakterium, das Rohöl abbauen kann, nach 35 U.S.C. § 101 patentfähig ist. Chief Justice Burger schrieb, der Kongress habe beabsichtigt, dass patentfähiger Gegenstand "alles unter der Sonne, was von Menschen gemacht wird" umfasse. Diese wegweisende Entscheidung öffnete die Tür für die Patentierung gentechnisch veränderter Organismen und war grundlegend für die kommerzielle Biotechnologieindustrie.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="Der U.S. Supreme Court, der in Diamond v. Chakrabarty (1980) und Myriad Genetics (2013) über die Patentierbarkeit von Lebewesen und Genen entschied." loading="lazy" />
+<figcaption>Der U.S. Supreme Court, der in Diamond v. Chakrabarty (1980) und Myriad Genetics (2013) über die Patentierbarkeit von Lebewesen und Genen entschied.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Association of Molecular Pathology v. Myriad Genetics, 569 U.S. 576 (2013):** Der Supreme Court entschied einstimmig, dass natürlich vorkommende DNA-Segmente Produkte der Natur sind und nicht allein deshalb patentfähig werden, weil sie isoliert wurden. Komplementäre DNA (cDNA), die synthetisch erzeugt wird, bleibt jedoch patentfähig. Die Entscheidung setzte wichtige Grenzen für das geistige Eigentum im Bereich der Gentechnik.
 
@@ -131,6 +147,11 @@ Zentrale Bestimmungen des GenTG:
 
 **BVerfG, 1 BvF 2/05 (24. November 2010):** Das Bundesverfassungsgericht bestätigte die Verfassungsmäßigkeit des GenTG, einschließlich der Koexistenzbestimmungen (§§ 16a-16d) und des Regimes der Gefährdungshaftung (§§ 32, 36a-36c). Der Antragsteller (das Land Sachsen-Anhalt) hatte argumentiert, die Haftungsvorschriften schränkten die Freiheit der landwirtschaftlichen Praxis unverhältnismäßig ein. Das Gericht sah die Bestimmungen durch das legitime Ziel des Gesetzgebers, ökologische und konventionelle Landwirtschaft vor GVO-Kontamination zu schützen, gerechtfertigt und mit dem Vorsorgeprinzip vereinbar.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Das Bundesverfassungsgericht in Karlsruhe, das 2010 das Gentechnikgesetz bestätigte (1 BvF 2/05)." loading="lazy" />
+<figcaption>Das Bundesverfassungsgericht in Karlsruhe, das 2010 das Gentechnikgesetz bestätigte (1 BvF 2/05).<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BVL-Aussetzung von MON 810 (2009):** Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit (BVL) berief sich auf die Schutzklausel der Richtlinie 2001/18/EG, um den Anbau von MON 810-Mais in Deutschland auszusetzen, und verwies auf neue wissenschaftliche Erkenntnisse zu potenziellen Umweltrisiken für bestimmte Schmetterlingsarten und Wasserorganismen. Die Entscheidung wurde vom Europäischen Gericht bestätigt.
 
 **Strafverfolgung bei unerlaubter GVO-Freisetzung:** Deutsche Behörden haben mehrere Fälle von unerlaubten GVO-Freisetzungen verfolgt. Die Sanktionen umfassten Geldstrafen und in schwerwiegenderen Fällen, in denen die Umgehung der Sicherheitsanforderungen vorsätzlich erfolgte, strafrechtliche Verfolgung nach § 39 GenTG mit Freiheitsstrafen von bis zu drei Jahren.
@@ -174,6 +195,11 @@ Legt Rückverfolgbarkeitsanforderungen in der gesamten Lebens- und Futtermittelk
 ### Wesentliche Rechtsprechung
 
 **EuGH, Rechtssache C-528/16, Confédération paysanne gegen Premier ministre (25. Juli 2018):** Das wegweisende Urteil, mit dem festgestellt wurde, dass Organismen, die durch neue Mutagenese-Techniken (einschließlich CRISPR-Cas9) gewonnen werden, GVO im Sinne der Richtlinie 2001/18/EG sind. Der Gerichtshof entschied, dass die Mutagenese-Ausnahme in Anhang I B nur für Techniken gilt, die eine "lange Sicherheitsbilanz" aufweisen und "in einer Reihe von Anwendungen herkömmlich verwendet" werden. Neue Genom-Editing-Techniken erfüllen diese Kriterien nicht und unterliegen daher der vollen GVO-Regulierung.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Der Gerichtshof der Europäischen Union, der 2018 entschied, dass genomeditierte Organismen GVO sind (Rs. C-528/16)." loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union, der 2018 entschied, dass genomeditierte Organismen GVO sind (Rs. C-528/16).<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **EuGH, Rechtssache C-442/09, Bablok gegen Freistaat Bayern (6. September 2011):** Der Gerichtshof entschied, dass Honig, der Pollen von GM-Mais MON 810 enthält, ein "aus GVO hergestelltes" Lebensmittel im Sinne der Verordnung (EG) Nr. 1829/2003 darstellt und daher vor dem Inverkehrbringen zugelassen werden muss. Diese Entscheidung hatte erhebliche Auswirkungen auf Imker in der Nähe von GM-Anbauflächen und stärkte die Argumente für strenge Koexistenzmaßnahmen.
 
@@ -267,6 +293,11 @@ Die synthetische Biologie -- Gestaltung und Konstruktion neuer biologischer Teil
 ### Agrarbiotechnologie und Welthandel
 
 Divergierende regulatorische Ansätze gegenüber GVO und genomeditieren Organismen erzeugen erhebliche internationale Handelsfriktionen:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Golden_Rice.jpg/1280px-Golden_Rice.jpg" alt="Goldener Reis (links) neben gewöhnlichem weißem Reis; die mit Beta-Carotin angereicherte Pflanze ist ein Prüfstein für die Regulierung der Agrar-Biotechnologie." loading="lazy" />
+<figcaption>Goldener Reis (links) neben gewöhnlichem weißem Reis; die mit Beta-Carotin angereicherte Pflanze ist ein Prüfstein für die Regulierung der Agrar-Biotechnologie.<span class="credit">International Rice Research Institute (IRRI), <a href="https://commons.wikimedia.org/wiki/File:Golden_Rice.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 - Die strenge EU-Regulierung genomeditierer Organismen (nach Rechtssache C-528/16) steht im Widerspruch zu wichtigen Agrarexporteuren, darunter die Vereinigten Staaten, Kanada, Argentinien, Brasilien und Australien, die alle permissivere Ansätze für genomeditiere Organismen ohne Fremd-DNA angenommen haben.
 - Südkorea steht als wichtiger Lebensmittelimporteur vor praktischen Herausforderungen bei der Unterscheidung zwischen genomeditieren und konventionell gezüchteten Produkten in importierten Waren, insbesondere da genomeditiere Organismen molekular nicht von natürlich vorkommenden Varianten zu unterscheiden sein können.

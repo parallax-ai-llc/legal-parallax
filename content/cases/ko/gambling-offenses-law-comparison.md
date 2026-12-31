@@ -4,7 +4,8 @@ name: "도박 범죄: 관할권 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "도박 규제", "공공 질서"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Roulette_casino.JPG/1280px-Roulette_casino.JPG"
+imageCredit: "Oniff, <a href=\"https://commons.wikimedia.org/wiki/File:Roulette_casino.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gambling"
 lastUpdated: "2026-03-11"
@@ -97,6 +98,11 @@ lastUpdated: "2026-03-11"
 
 Murphy v. NCAA (2018) 이후, 미국의 도박 규제는 주로 주 차원의 문제가 되었다. 2026년 초 기준, 스포츠 베팅은 약 39개 주와 워싱턴 D.C.에서 어떤 형태로든 합법화되었다. 주의 접근 방식은 다음과 같다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Las_Vegas_Strip_at_night%2C_2012.jpg/1280px-Las_Vegas_Strip_at_night%2C_2012.jpg" alt="미국 주 면허 카지노의 대표 사례인 네바다주 라스베이거스 스트립." loading="lazy" />
+<figcaption>미국 주 면허 카지노의 대표 사례인 네바다주 라스베이거스 스트립.<span class="credit">Clément Bardot, <a href="https://commons.wikimedia.org/wiki/File:Las_Vegas_Strip_at_night,_2012.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 - **매우 허용적:** 네바다, 뉴저지 및 펜실베이니아는 잘 발달된 규제 체계와 함께 포괄적 카지노 도박, 온라인 도박, 스포츠 베팅을 허용한다.
 - **스포츠 베팅만:** 많은 주가 카지노 도박과 온라인 포커에 대한 제한을 유지하면서 스포츠 베팅을 합법화했다.
 - **제한적:** 유타와 하와이는 카지노, 복권, 합법 스포츠 베팅이 없는 거의 전면적인 도박 금지를 유지한다.
@@ -106,6 +112,11 @@ Murphy v. NCAA (2018) 이후, 미국의 도박 규제는 주로 주 차원의 �
 ### 주요 판례
 
 **Murphy v. National Collegiate Athletic Association, 584 U.S. 453 (2018):** Samuel Alito 대법관이 집필한 6대 3 결정으로, 대법원은 PASPA를 수정 제10조의 반지시 원칙에 따라 위헌으로 결정했다. 법원은 PASPA가 주 의회에 스포츠 도박 허가를 금지함으로써 "주 의회가 무엇을 하고 하지 못하는지를 허용할 수 없게 지시했다"고 판시했다. Alito 대법관은 다음과 같이 기술했다: "연방 의회는 스포츠 도박을 직접 규제할 수 있지만, 그렇게 하지 않기로 선택한다면 각 주는 자유롭게 독자적으로 행동할 수 있다." 이 결정은 미국 스포츠 베팅 환경을 변화시킨 주 차원 합법화의 물결을 촉발했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Murphy v. NCAA(2018)에서 주의 스포츠 베팅을 막던 연방법을 위헌으로 본 미국 연방대법원." loading="lazy" />
+<figcaption>Murphy v. NCAA(2018)에서 주의 스포츠 베팅을 막던 연방법을 위헌으로 본 미국 연방대법원.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **United States v. Cohen, 260 F.3d 68 (제2순회, 2001):** 앤티가에 기반한 World Sports Exchange의 창립자 Jay Cohen은 인터넷을 통해 미국 고객의 스포츠 베팅을 수용한 혐의로 통신법에 따라 유죄 판결을 받았다. 제2순회법원은 그의 유죄 판결과 21개월 징역형을 유지하며, 통신법이 해외에 본사를 둔 인터넷 기반 도박 운영에도 적용된다는 중요한 선례를 확립했다.
 
@@ -118,6 +129,11 @@ Murphy v. NCAA (2018) 이후, 미국의 도박 규제는 주로 주 차원의 �
 ### 법적 체계
 
 독일은 연방 형법과 주간 조약 규제의 조합을 통해 도박을 규제한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Baden_Baden_-_Kurhaus_Casino.jpg/1280px-Baden_Baden_-_Kurhaus_Casino.jpg" alt="독일의 국가 허가 카지노(Spielbank) 가운데 하나인 바덴바덴 쿠어하우스 카지노." loading="lazy" />
+<figcaption>독일의 국가 허가 카지노(Spielbank) 가운데 하나인 바덴바덴 쿠어하우스 카지노.<span class="credit">Txllxt TxllxT, <a href="https://commons.wikimedia.org/wiki/File:Baden_Baden_-_Kurhaus_Casino.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **2021년 도박에 관한 주간 조약(GluStV 2021):** 2021년 7월 1일 발효된 도박에 관한 주간 조약은 독일 16개 연방주 전역에서 지상 및 온라인 도박의 모든 형태를 규율하는 중심 규제 수단이다. 보다 제한적인 2012년 조약을 대체하며, 처음으로 온라인 카지노, 온라인 포커 및 가상 슬롯머신에 대한 면허 제도를 도입했다. 동시에 면허 사업자를 통한 복권 및 스포츠 베팅에 대한 주 독점을 유지했다.
 - **형법 제284조(불법 도박 주최):** 공식 면허 없이 공개 도박을 무허가로 조직, 운영, 관리 또는 중개하는 것을 범죄화한다.
@@ -172,6 +188,11 @@ GluStV 2021에 따라, 규제 요건 위반 시 건당 최대 500,000유로의 �
 ### CJEU 획기적 판례법
 
 CJEU는 도박 규제에 관하여 20건 이상의 판결을 내렸으며, 서비스의 자유 이동 원칙과 회원국 재량 사이의 균형을 맞추는 판례법 체계를 확립했다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Schindler, Gambelli 등 판결로 EU 도박법의 틀을 만든 룩셈부르크의 유럽연합 사법재판소." loading="lazy" />
+<figcaption>Schindler, Gambelli 등 판결로 EU 도박법의 틀을 만든 룩셈부르크의 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Her Majesty's Customs and Excise v Schindler, Case C-275/92 (1994):** EU 도박법의 기초적 사건이다. 독일 복권 운영자들이 영국 시민에게 발송된 복권 광고에 대한 영국 세관의 압수에 이의를 제기했다. 법원은 복권이 조약에 따른 서비스 제공의 자유 범위 내의 경제 활동에 해당하지만, 회원국이 소비자 보호, 범죄 예방 및 공중 도덕 유지를 근거로 도박 서비스를 제한할 수 있다고 판시했다. 법원은 도덕적, 종교적, 문화적 차원, 범죄 및 사기의 위험, 잠재적으로 해로운 개인적 및 사회적 결과를 고려하여 도박의 "특수한 성격"을 확인했다.
 

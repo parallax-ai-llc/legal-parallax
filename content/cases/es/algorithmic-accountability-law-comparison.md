@@ -4,7 +4,8 @@ name: "Responsabilidad Algorítmica: Análisis Jurídico Comparado"
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Derecho Tecnológico", "Derechos Civiles", "Gobernanza de IA"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Code_on_computer_monitor_%28Unsplash%29.jpg/1280px-Code_on_computer_monitor_%28Unsplash%29.jpg"
+imageCredit: "Markus Spiske markusspiske, <a href=\"https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Algorithmic_accountability"
 lastUpdated: "2026-03-11"
@@ -52,6 +53,11 @@ La Comisión de Servicios Financieros (금융위원회) ha sido el organismo de 
 
 Estados Unidos carece de un estatuto federal integral de responsabilidad algorítmica, pero aborda la equidad algorítmica a través de una combinación de leyes de derechos civiles existentes, regulaciones sectoriales específicas y legislación estatal y local emergente.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/New_York_City_Hall.jpg/1280px-New_York_City_Hall.jpg" alt="El Ayuntamiento de Nueva York; la Local Law 144 exige auditorías de sesgo a las herramientas automatizadas de decisión en el empleo." loading="lazy" />
+<figcaption>El Ayuntamiento de Nueva York; la Local Law 144 exige auditorías de sesgo a las herramientas automatizadas de decisión en el empleo.<span class="credit">Momos, <a href="https://commons.wikimedia.org/wiki/File:New_York_City_Hall.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Leyes Federales Existentes Aplicadas a Algoritmos:**
 
 | Estatuto | Aplicación a Algoritmos |
@@ -77,6 +83,11 @@ La SB 21-169 de Colorado (Ley de Gobernanza de IA, firmada 2024) requiere que lo
 ### Marco Legal
 
 El marco de responsabilidad algorítmica de Alemania está conformado principalmente por la Ley de IA de la UE, complementada por la legislación nacional antidiscriminación y de protección de datos.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/68/Walter-Richters_Schiersteiner-Bilderbogen_SCHUFA.jpg" alt="La sede de SCHUFA en Wiesbaden; en 2023 el TJUE declaró que su puntuación crediticia automatizada puede ser una decisión del artículo 22 del RGPD." loading="lazy" />
+<figcaption>La sede de SCHUFA en Wiesbaden; en 2023 el TJUE declaró que su puntuación crediticia automatizada puede ser una decisión del artículo 22 del RGPD.<span class="credit">Walter Richters, <a href="https://commons.wikimedia.org/wiki/File:Walter-Richters_Schiersteiner-Bilderbogen_SCHUFA.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Implementación de la Ley de IA de la UE:** Como reglamento de la UE directamente aplicable, la Ley de IA no requiere transposición nacional pero necesita la designación de autoridades nacionales competentes y mecanismos de vigilancia del mercado. Alemania está estableciendo su infraestructura de supervisión de IA a través de la Bundesnetzagentur (Agencia Federal de Redes) como la autoridad líder de vigilancia del mercado, con autoridades sectoriales (por ejemplo, BaFin para servicios financieros, Bundesinstitut für Arzneimittel para dispositivos médicos) manteniendo la supervisión en sus respectivos ámbitos.
 
@@ -107,6 +118,11 @@ La Ley de IA establece el marco de responsabilidad algorítmica obligatorio más
 - **Alto Riesgo (Artículo 6, Anexo III):** IA en infraestructura crítica, educación, empleo, servicios esenciales, aplicación de la ley, migración y administración de justicia. Sujetos a evaluaciones de conformidad obligatorias, gestión de riesgos, gobernanza de datos, transparencia, supervisión humana y requisitos de precisión.
 - **Riesgo Limitado (Artículo 50):** Sistemas de IA con obligaciones específicas de transparencia, incluyendo chatbots, reconocimiento de emociones, generadores de deepfake.
 - **Riesgo Mínimo:** Todos los demás sistemas de IA; se fomentan códigos de conducta voluntarios.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="El Tribunal de Justicia de la Unión Europea en Luxemburgo." loading="lazy" />
+<figcaption>El Tribunal de Justicia de la Unión Europea en Luxemburgo.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Evaluación de Impacto sobre Derechos Fundamentales (Artículo 27):** Los usuarios de sistemas de IA de alto riesgo que sean autoridades públicas, o entidades privadas que presten servicios públicos, deben realizar una evaluación de impacto sobre derechos fundamentales antes del despliegue, evaluando riesgos para la igualdad, no discriminación, privacidad y otros derechos fundamentales.
 

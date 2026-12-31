@@ -4,7 +4,8 @@ name: "司法妨害：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "司法手続", "裁判手続"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Watergate_complex.jpg/1280px-Watergate_complex.jpg"
+imageCredit: "U.S. District Court for the District of Columbia, <a href=\"https://commons.wikimedia.org/wiki/File:Watergate_complex.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Obstruction_of_justice"
 lastUpdated: "2026-03-11"
@@ -85,6 +86,11 @@ lastUpdated: "2026-03-11"
 
 **国家情報院（NIS）証拠隠滅事件（2017年）：** 元国家情報院長らは、2012年大統領選挙中の民間人に対する違法監視と政治介入に関する文書およびデジタル記録の組織的破棄を命じたとして第155条に基づき起訴された。この事件は、司法の監視を遮断しようとした高官情報当局者に対する証拠隠滅規定の適用を浮き彫りにした。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="ソウルの韓国憲法裁判所庁舎" loading="lazy" />
+<figcaption>2017年3月に朴槿恵大統領の弾劾を認容した韓国憲法裁判所。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### 法的枠組み
@@ -102,6 +108,11 @@ lastUpdated: "2026-03-11"
 - **18 U.S.C. section 1519――連邦捜査における記録の破棄、変造または偽造：** 2002年のサーベインズ・オクスリー法の一部として制定されたこの規定は、連邦捜査または手続を妨害、影響または阻害する意図で、記録、文書または有体物を故意に破棄または隠匿することを広範に犯罪化する。当該手続が当時係属中であるか否かを問わない。
 
 - **18 U.S.C. section 1001――虚偽の供述：** 厳密には第73章の外にあるが、連邦捜査官に対し、または連邦手続において、重要な虚偽の供述を故意に行うことを犯罪化する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Enron_Complex.jpg/1280px-Enron_Complex.jpg" alt="ヒューストンの旧エンロン本社ビル" loading="lazy" />
+<figcaption>ヒューストンの旧エンロン本社。エンロン・アーサー・アンダーセン事件を受け、議会は2002年のサーベンス・オクスリー法で18 U.S.C. 第1519条を新設した。<span class="credit">Alex, <a href="https://commons.wikimedia.org/wiki/File:Enron_Complex.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 犯罪の構成要件
 
@@ -147,6 +158,11 @@ lastUpdated: "2026-03-11"
 **United States v. Stewart (2004)：** マーサ・スチュワートは、ImClone Systems株式の売却に関連して連邦捜査官に対する共謀、司法妨害および虚偽の供述で有罪判決を受けた。インサイダー取引そのもので起訴されることはなかった。スチュワートは5カ月の懲役と5カ月の自宅監禁を宣告され、捜査の妨害が捜査対象の行為よりも重い結果をもたらし得るという原則を実証した。
 
 **Fischer v. United States, 603 U.S. ___ (2024)：** 連邦最高裁判所は18 U.S.C. section 1512(c)(2)の適用範囲を限定し、同規定の適用には被告人の行為が証拠または記録と何らかの関連性を有することが必要であり、公式手続を妨害するあらゆる行為の包括条項として機能するものではないと判示した。この判決は2021年1月6日の連邦議会議事堂侵入事件の参加者の訴追に重大な影響を及ぼした。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Martha_Stewart_David_Shankbone_2010.jpg/1280px-Martha_Stewart_David_Shankbone_2010.jpg" alt="2010年のマーサ・スチュワート" loading="lazy" />
+<figcaption>2004年に司法妨害と連邦捜査官への虚偽供述で有罪判決を受けたマーサ・スチュワート。<span class="credit">David Shankbone, <a href="https://commons.wikimedia.org/wiki/File:Martha_Stewart_David_Shankbone_2010.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ## ドイツ
 
@@ -197,6 +213,11 @@ lastUpdated: "2026-03-11"
 
 **フォルクスワーゲン排出ガス不正事件――証拠隠滅手続（2015年～継続中）：** 「ディーゼルゲート」排出ガス不正に関連して、ドイツの検察官はフォルクスワーゲンの従業員が係属中の捜査に関連する文書および通信を破棄または隠匿したとの申立てを捜査した。複数の従業員が、差し迫った規制当局の捜査を知った後に携帯電話やサーバーからデータを削除したとして刑罰妨害に関する罪に直面し、現代の規制の文脈における企業の妨害に対する第258条の適用を示している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="カールスルーエの連邦通常裁判所(BGH)庁舎" loading="lazy" />
+<figcaption>ドイツの刑事事件の最上級審であるカールスルーエの連邦通常裁判所(Bundesgerichtshof)。<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR・EU
 
 ### 法的枠組み
@@ -239,6 +260,11 @@ EUは歴史的に分野別の文書を通じて司法妨害に対処してきた
 **Kress v. France (2001)：** 裁判所は司法手続における公正性の外観に対処し、政府弁務官の国務院（Conseil d'État）の評議への参加が投票権のない形であっても第6条に違反すると認定し、公正な手続に対する構造的障害に関する基準を確立した。
 
 **Navalnyy v. Russia (2018)：** 大法廷は野党指導者アレクセイ・ナワリヌイの繰り返しの逮捕、拘禁および訴追が政治的動機に基づくものであり、条約で規定されていない目的のための権利制限を構成する（第5条と連結した第18条）と認定し、政治的目的のための司法制度の道具化が複数の条約規定に同時に違反する体制的妨害の一形態を構成すると確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU指令の実施
 

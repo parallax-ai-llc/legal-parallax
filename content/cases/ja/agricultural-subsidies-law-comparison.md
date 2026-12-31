@@ -4,7 +4,8 @@ name: "農業補助金：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["農業法", "貿易法", "経済政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Rice_Paddy_in_Ganghwa_Island_2.jpg/1280px-Rice_Paddy_in_Ganghwa_Island_2.jpg"
+imageCredit: "Nt, <a href=\"https://commons.wikimedia.org/wiki/File:Rice_Paddy_in_Ganghwa_Island_2.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Agricultural_subsidy"
 lastUpdated: "2026-03-11"
@@ -46,6 +47,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 **ファームビルの構造：** ファームビルは12の章を含む包括法である。最大の支出はSNAP（栄養補助プログラム）で約80%を占める。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Iowa_harvest_2009.jpg/1280px-Iowa_harvest_2009.jpg" alt="アイオワ州のトウモロコシ収穫。農業法（ファームビル）の品目プログラムと作物保険が米国の生産者を支える。" loading="lazy" />
+<figcaption>アイオワ州のトウモロコシ収穫。農業法（ファームビル）の品目プログラムと作物保険が米国の生産者を支える。<span class="credit">Bill Whittaker, <a href="https://commons.wikimedia.org/wiki/File:Iowa_harvest_2009.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **農産物プログラム：**
 - **価格損失補填（PLC）：** 市場価格が法定基準価格を下回った場合の反循環的支払。
@@ -97,9 +103,19 @@ WTO農業協定は国内支持を3つのカテゴリーに分類する：
 
 **ドーハ・ラウンド農業交渉：** 2001年に開始され、農業貿易歪曲の大幅な削減を目指した。交渉は2008年の閣僚会合の崩壊以降事実上停滞しているが、その後の閣僚会合で漸進的進展が達成された（バリ2013：食料安全保障のための公的備蓄に関する合意；ナイロビ2015：輸出補助金の撤廃）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧州委員会本部が置かれるブリュッセルのベルレモン・ビル。" loading="lazy" />
+<figcaption>欧州委員会本部が置かれるブリュッセルのベルレモン・ビル。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### ECHRと農業財産
 
 **Chassagnou v. France（大法廷、申立番号25088/94、1999年）：** 裁判所はフランスの法律が土地所有者に市町村狩猟協会への狩猟権の譲渡を強制すること（倫理的理由で狩猟に反対する土地所有者を含む）が第11条（結社の自由）および第1議定書第1条に違反すると認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Cwr_lake_facade2.jpg" alt="世界貿易機関（WTO）本部であるジュネーブのウィリアム・ラパード・センター。" loading="lazy" />
+<figcaption>世界貿易機関（WTO）本部であるジュネーブのウィリアム・ラパード・センター。<span class="credit">E. Murray, <a href="https://commons.wikimedia.org/wiki/File:Cwr_lake_facade2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

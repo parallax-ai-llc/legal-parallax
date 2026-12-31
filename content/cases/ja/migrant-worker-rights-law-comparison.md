@@ -4,7 +4,8 @@ name: "移民労働者の権利：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["入管法", "労働法", "人権法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Migrant_Farm_Workers-California_Agriculture_in_the_United_States.jpg/1280px-Migrant_Farm_Workers-California_Agriculture_in_the_United_States.jpg"
+imageCredit: "USDAgov, <a href=\"https://commons.wikimedia.org/wiki/File:Migrant_Farm_Workers-California_Agriculture_in_the_United_States.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Migrant_worker"
 lastUpdated: "2026-03-11"
@@ -112,6 +113,11 @@ H-2A一時的農業労働者プログラムは季節農業労働の主要な合�
 | 労働者災害補償 | ほとんどの州で義務 |
 | 契約 | 書面；DOL承認済み |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Mexican_Migrant_Workers_in_the_Imperial_Valley.jpg/1280px-Mexican_Migrant_Workers_in_the_Imperial_Valley.jpg" alt="カリフォルニア州インペリアル・バレーのメキシコ人農業労働者" loading="lazy" />
+<figcaption>カリフォルニア州インペリアル・バレーのメキシコ人農業労働者<span class="credit">Dorothea Lange, <a href="https://commons.wikimedia.org/wiki/File:Mexican_Migrant_Workers_in_the_Imperial_Valley.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### H-2B非農業労働者
 
 一時的非農業労働（接客業、造園業、水産加工業）のためのH-2Bプログラムは年間66,000人（追加割当あり）を上限としている。労働者はH-2A労働者と同様の雇用主依存の問題に直面している。
@@ -171,6 +177,11 @@ EU季節労働者指令（2014/36/EU）はドイツ法に転置され、以下�
 ECHRは移民労働者の労働搾取に関する重要な判例法を展開してきた：
 
 **Siliadin v. France (Application No. 73316/01, July 26, 2005)：** 裁判所は、トーゴの未成年者が家事使用人として隷属的条件に置かれた事案において第4条の違反を認定した。裁判所は、国は第4条に基づき強制労働および隷属を犯罪化し効果的に捜査する積極的義務を負うと確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Rantsev v. Cyprus and Russia (Application No. 25965/04, January 7, 2010)：** 裁判所は、人身取引が第4条の適用範囲に含まれると判示した。国は以下の積極的義務を負う：(1)人身取引を禁止し処罰する法的・行政的枠組みを確立すること；(2)人身取引の信頼できる疑いを生じさせる状況を当局が知っている、または知るべきであった場合に被害者を保護すること；(3)潜在的な人身取引を捜査すること。
 

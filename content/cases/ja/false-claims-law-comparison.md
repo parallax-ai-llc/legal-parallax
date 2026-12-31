@@ -4,7 +4,8 @@ name: "虚偽請求と政府詐欺：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "政府詐欺法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Abraham_Lincoln_O-74_by_A_Gardner%2C_1863.jpg/1280px-Abraham_Lincoln_O-74_by_A_Gardner%2C_1863.jpg"
+imageCredit: "Alexander Gardner, <a href=\"https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-74_by_A_Gardner,_1863.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/False_Claims_Act"
 lastUpdated: "2026-03-16"
@@ -73,6 +74,11 @@ lastUpdated: "2026-03-16"
 
 **国民健康保険詐欺事件（継続中）：**国民健康保険公団（NHIS）は、提供していないサービスの請求、アップコーディング、架空患者を含む虚偽の償還請求を提出した医療機関を定期的に訴追している。NHISは専門の詐欺調査部門を運営している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草洞にある韓国大法院" loading="lazy" />
+<figcaption>ソウル瑞草洞にある韓国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### False Claims Act (31 U.S.C. §§ 3729-3733)
@@ -101,6 +107,11 @@ False Claims Actは、南北戦争中の1863年に防衛請負業者の詐欺に
 ### Qui Tam制度（§ 3730）
 
 FCAのqui tam規定はその最も特徴的な制度であり、市民（告発者）が米国を代理して民事訴訟を提起する権限を与えている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg/1280px-2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg" alt="ワシントンD.C.の米国司法省庁舎" loading="lazy" />
+<figcaption>ワシントンD.C.の米国司法省庁舎<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **提訴手続（§ 3730(b)）：**
 1. 告発者が連邦裁判所に封印の下で訴状を提出する。
@@ -202,6 +213,11 @@ FCAのqui tam規定はその最も特徴的な制度であり、市民（告発�
 
 Bundesrechnungshofは、基本法第114条および第117条に基づき連邦政府の歳出および歳入を監査するドイツの最高監査機関である。Bundesrechnungshofは直接詐欺を訴追する権限を有しないが、その監査結果は頻繁に検察当局への送致および立法改革につながっている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Bonn_Bundesrechnungshof_2011.jpg/1280px-Bonn_Bundesrechnungshof_2011.jpg" alt="ボンのドイツ連邦会計検査院" loading="lazy" />
+<figcaption>ボンのドイツ連邦会計検査院<span class="credit">Qualle, <a href="https://commons.wikimedia.org/wiki/File:Bonn_Bundesrechnungshof_2011.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 重要判例
 
 **Toll Collect GmbH（2018年）：**数年にわたる訴訟の末、連邦政府はドイツ高速道路通行料制度の運営者に対する主要な詐欺および損害賠償請求を32億ユーロで和解した。この事件は通行料徴収システムの遅延と欠陥のある実施に起因し、プロジェクトの準備状況に関する故意の虚偽表示の申し立てが含まれていた。
@@ -241,6 +257,11 @@ OLAFは訴追する権限を有しておらず、その調査結果および勧�
 ### 欧州検察庁（EPPO）
 
 EPPOは、強化された協力の枠組みの下でCouncil Regulation (EU) 2017/1939により設立され（現在24の参加加盟国）、EU刑事執行におけるパラダイムシフトを代表している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/EPPO_Luxembourg_01.jpg/1280px-EPPO_Luxembourg_01.jpg" alt="ルクセンブルクの欧州検察庁(EPPO)" loading="lazy" />
+<figcaption>ルクセンブルクの欧州検察庁(EPPO)<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:EPPO_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **管轄権：**EUの財政的利益に影響を与える犯罪（PIF犯罪）および不可分に結びついた犯罪の捜査および訴追に関する専属的管轄権。
 - **組織構造：**ルクセンブルクの中央局と、各参加加盟国における欧州委任検察官（EDP）が、各国の司法制度内で活動する。

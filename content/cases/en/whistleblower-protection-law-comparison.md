@@ -4,7 +4,8 @@ name: "Whistleblower Protection: Cross-Jurisdictional Comparison"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Comparative Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9c/Edward-Snowden-FOPF-2014.jpg"
+imageCredit: "Freedom of the Press Foundation, <a href=\"https://commons.wikimedia.org/wiki/File:Edward-Snowden-FOPF-2014.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Whistleblower_protection"
 lastUpdated: "2026-03-11"
@@ -140,6 +141,11 @@ Many states have enacted supplementary whistleblower protections:
 
 **Frances Haugen -- Facebook/Meta (2021):** Former Facebook data scientist Frances Haugen disclosed internal documents to the SEC and Congress, revealing that the company was aware of harms caused by its platforms. She filed complaints under the Dodd-Frank whistleblower provisions and testified before the Senate Commerce Committee, prompting legislative discussions on social media regulation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Frances_Haugen_2021.jpg/1280px-Frances_Haugen_2021.jpg" alt="Frances Haugen at a 2021 press conference" loading="lazy" />
+<figcaption>Former Facebook data scientist Frances Haugen in 2021, after she disclosed internal documents to the SEC and Congress.<span class="credit">Office of Senator Richard Blumenthal, <a href="https://commons.wikimedia.org/wiki/File:Frances_Haugen_2021.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -190,6 +196,11 @@ Section 5 of the GeschGehG provides that the acquisition, use, or disclosure of 
 
 **Deutsche Bank -- LIBOR Manipulation:** Whistleblower disclosures contributed to the investigation of Deutsche Bank's role in the LIBOR manipulation scandal. The bank paid approximately $2.5 billion in fines to U.S. and European regulators (2015). The case demonstrated the importance of cross-border whistleblower protections.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Wirecard-aschheim-2019.jpg/1280px-Wirecard-aschheim-2019.jpg" alt="Former Wirecard headquarters in Aschheim" loading="lazy" />
+<figcaption>Wirecard’s former headquarters in Aschheim near Munich. Insider disclosures preceded the 2020 collapse of the DAX-listed payment processor.<span class="credit">Kaethe17, <a href="https://commons.wikimedia.org/wiki/File:Wirecard-aschheim-2019.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU Framework
 
 ### Convention Articles
@@ -232,6 +243,11 @@ Raphael Halet, one of the "LuxLeaks" whistleblowers, disclosed confidential Pric
 **Bucur and Toma v. Romania, App. No. 40238/02 (2013):**
 
 A military intelligence officer disclosed information about illegal wiretapping by Romanian intelligence services. The Court found a violation of Article 10, noting the overriding public interest in disclosures relating to illegal surveillance.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights building in Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights, which developed whistleblower protection under Article 10 in Guja v. Moldova and Heinisch v. Germany.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Member State Obligations
 

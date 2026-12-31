@@ -4,7 +4,8 @@ name: "Right to Be Forgotten: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Technology Law", "Privacy Law", "Digital Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Sign_in_front_of_the_CJEU_complex_March_2023.png"
+imageCredit: "Luxofluxo, <a href=\"https://commons.wikimedia.org/wiki/File:Sign_in_front_of_the_CJEU_complex_March_2023.png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_be_forgotten"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ The Supreme Court of Korea (대법원) issued a landmark decision in 2016 (Case 
 - The individual's privacy interest outweighs the public interest in continued accessibility.
 - The information causes ongoing harm disproportionate to its informational value.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seoul." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 The Court adopted a balancing test considering the nature of the information, the individual's public role, the passage of time, and the severity of harm. This framework parallels the CJEU's Google Spain approach but is grounded in Korean constitutional and statutory law.
 
 ### PIPC Enforcement
@@ -79,6 +85,11 @@ The United States has not recognized a general right to be forgotten, reflecting
 
 U.S. courts have consistently rejected attempts to establish a right to be forgotten. In Garcia v. Google (786 F.3d 733, 9th Cir. 2015, en banc), the Ninth Circuit held that a court order requiring Google to remove a video from YouTube constituted an impermissible prior restraint on speech. In Martin v. Hearst Corporation (2021, 2d Cir.), the court rejected a defamation-based claim seeking removal of an online news article about a later-dismissed criminal charge, holding that truthful reporting of public records is protected.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court in Washington, D.C." loading="lazy" />
+<figcaption>The U.S. Supreme Court in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### State-Level Developments
 
 Several states have enacted limited versions of the deletion right through comprehensive privacy laws, including Virginia (VCDPA), Colorado (CPA), Connecticut (CTDPA), and others. These laws provide data deletion rights but are narrower in scope than the EU's right to erasure and do not include de-indexing obligations.
@@ -96,6 +107,11 @@ Germany's application of the right to be forgotten benefits from both the direct
 ### Bundesverfassungsgericht (Federal Constitutional Court) Decisions
 
 **"Right to Be Forgotten I" (BVerfG, Order of November 6, 2019, 1 BvR 16/13):** The Court held that where EU law (GDPR) fully harmonizes the field, the relevant fundamental rights standard is the EU Charter of Fundamental Rights, not the German Basic Law. The case concerned a request for de-indexing of search results linking to a 1982 murder conviction, and the Court referred the matter back for re-examination under EU fundamental rights standards.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="The Federal Constitutional Court, which issued the Right to Be Forgotten I and II decisions in 2019." loading="lazy" />
+<figcaption>The Federal Constitutional Court, which issued the Right to Be Forgotten I and II decisions in 2019.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **"Right to Be Forgotten II" (BVerfG, Order of November 6, 2019, 1 BvR 276/17):** Where EU law does not fully harmonize (here, an online news archive of a public broadcaster), the German Basic Law applies. The Court held that the general personality right requires media outlets to consider requests for de-indexing from their own search functions after a significant passage of time, balancing the severity of the reported events, the person's role, and the degree to which the information remains relevant.
 
@@ -144,6 +160,11 @@ The CJEU addressed the territorial scope of the right to de-indexing, holding th
 ### European Court of Human Rights
 
 **Hurbain v. Belgium (Application No. 57292/16, Grand Chamber Judgment of July 4, 2023):** The Grand Chamber held that a Belgian court order requiring a newspaper to anonymize an online archive article about a fatal traffic accident did not violate Article 10 (freedom of expression). The Court established detailed criteria for balancing privacy (Article 8) and expression (Article 10) in the context of online news archives, including the nature and severity of the reported events, the time elapsed, the person's contemporary notoriety, and the impact of continued accessibility.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **M.L. and W.W. v. Germany (Applications Nos. 60798/10 and 65599/10, Judgment of June 28, 2018):** The Court found no violation of Article 8 where German courts refused to order media outlets to anonymize online archive articles about the applicants' criminal convictions. The Court acknowledged that online news archives serve an important function in preserving the historical record and contributing to public debate.
 

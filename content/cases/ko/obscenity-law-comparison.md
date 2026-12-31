@@ -4,7 +4,8 @@ name: "음란물 관련법: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["형사법", "표현의 자유", "검열법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Index_Librorum_Prohibitorum_1.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Index_Librorum_Prohibitorum_1.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Obscenity"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-11"
 **제243조 -- 음란물 반포:** "음란한 문서, 도화, 필름 기타 물건을 반포, 판매 또는 임대하거나 공연히 전시 또는 상영한 자는 1년 이하의 징역 또는 500만 원 이하의 벌금에 처한다."
 
 **제244조 -- 음란물 제조:** "반포, 판매, 임대 또는 공연히 전시 또는 상영할 목적으로 음란한 물건을 제조, 소지, 수입 또는 수출한 자는 전조의 예에 의한다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="서울의 헌법재판소 청사" loading="lazy" />
+<figcaption>2009년 음란물 반포 처벌 조항의 합헌성을 인정한 서울의 헌법재판소.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 음란의 정의
 
@@ -74,6 +80,11 @@ lastUpdated: "2026-03-11"
 2. **노골적 불쾌성:** "해당 저작물이 적용 가능한 주법에 의해 구체적으로 정의된 성적 행위를 노골적으로 불쾌한 방식으로 묘사하거나 기술하는지"
 3. **진지한 가치의 결여:** "해당 저작물이 전체적으로 보아 진지한 문학적, 예술적, 정치적 또는 과학적 가치가 결여되었는지"
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="해 질 녘의 미국 연방대법원 건물" loading="lazy" />
+<figcaption>Miller v. California(1973) 판결에서 음란성 3단계 기준을 제시한 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 역사적 발전
 
 **Roth v. United States, 354 U.S. 476 (1957):** 대법원이 처음으로 음란물은 수정헌법 제1조에 의해 보호되지 않는다고 판결하며, 이를 "구제적 사회적 중요성이 완전히 결여된" 자료로 정의하였다.
@@ -83,6 +94,11 @@ lastUpdated: "2026-03-11"
 **Miller v. California, 413 U.S. 15 (1973):** "완전히 결여" 기준을 "진지한 가치 결여"로 대체하여 음란물 기소를 더욱 실행 가능하게 하였다. "동시대 지역사회 기준" 개념을 도입하여 지역적 차이를 허용하였다.
 
 **Ashcroft v. Free Speech Coalition, 535 U.S. 234 (2002):** 대법원은 "가상" 아동 포르노(컴퓨터 생성 이미지)를 범죄화한 아동 포르노 방지법(CPPA) 규정을 위헌으로 결정하며, 실제 아동을 보호하려는 정부의 이익이 헌법적으로 보호되는 표현을 범죄화하는 것을 정당화하지 못한다고 판결하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Anthony_Comstock.jpg/1280px-Anthony_Comstock.jpg" alt="앤서니 콤스톡의 초상 사진" loading="lazy" />
+<figcaption>1873년 음란물 우편 발송을 금지한 연방 콤스톡법 제정을 이끈 반(反)악덕 운동가 앤서니 콤스톡.<span class="credit">Unknown photographer, <a href="https://commons.wikimedia.org/wiki/File:Anthony_Comstock.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 연방 음란물 법률
 
@@ -119,6 +135,11 @@ lastUpdated: "2026-03-11"
 
 **StGB 제184c조 -- 청소년 포르노(Jugendpornographie):** 14-17세 사이의 사람이 관련된 성적 콘텐츠를 다룬다. 형벌은 아동 학대물보다 낮으나 여전히 상당하다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Beate_Uhse_Hamburger_Stra%C3%9Fe2.jpg/1280px-Beate_Uhse_Hamburger_Stra%C3%9Fe2.jpg" alt="독일의 베아테 우제 성인용품점 외관" loading="lazy" />
+<figcaption>독일의 베아테 우제 성인용품점. 독일에서 단순 포르노는 성인에게 판매할 수 있지만 미성년자의 접근은 차단해야 한다.<span class="credit">GeorgHH, <a href="https://commons.wikimedia.org/wiki/File:Beate_Uhse_Hamburger_Stra%C3%9Fe2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 포르노의 정의
 
 독일 법원은 "성의 우위" 기준을 통해 포르노 콘텐츠를 정의한다:
@@ -149,6 +170,11 @@ lastUpdated: "2026-03-11"
 **Müller and Others v. Switzerland (Application No. 10737/84, 1988년 5월 24일 판결):** 재판소는 성행위를 묘사한 명시적 그림의 압수를 지지하며 제10조 위반이 없다고 판결하였다. 재판소는 예술적 표현이 강한 보호를 받음을 인정하면서도 국가의 재량 여지를 강조하였다.
 
 **Perrin v. United Kingdom (Application No. 5446/03, 2005년 10월 18일 결정):** 재판소는 자유 접근 가능한 웹사이트에 음란물을 게시한 혐의에 대한 유죄 판결에 관한 청구를 부적법하다고 선언하며, 웹사이트 방문자의 연령을 확인하여야 한다는 요건이 제10조 권리에 대한 비례적 제한이라고 판결하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7c/Piece_of_Berlin_Wall_in_front_of_the_European_Court_of_Human_Rights%2C_Strasbourg.jpg" alt="스트라스부르 유럽인권재판소 앞의 베를린 장벽 조각" loading="lazy" />
+<figcaption>Handyside v. United Kingdom(1976)에서 표현의 자유가 불쾌감·충격·불안을 주는 사상에도 미친다고 판시한 스트라스부르의 유럽인권재판소.<span class="credit">francois from Strasbourg, france, <a href="https://commons.wikimedia.org/wiki/File:Piece_of_Berlin_Wall_in_front_of_the_European_Court_of_Human_Rights,_Strasbourg.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### EU 체계
 

@@ -4,7 +4,8 @@ name: "비밀유지계약: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["계약법", "지식재산권", "노동법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Can_You_Hear_Me_Now%3F_-MeToo_%2839787332552%29.jpg/1280px-Can_You_Hear_Me_Now%3F_-MeToo_%2839787332552%29.jpg"
+imageCredit: "Alec Perkins from Hoboken, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Can_You_Hear_Me_Now%3F_-MeToo_(39787332552).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Non-disclosure_agreement"
 lastUpdated: "2026-03-11"
@@ -112,6 +113,11 @@ EU 지침 2019/1937을 전환하여 2023년 7월 2일 시행된 내부고발자�
 
 **예외(제5조):** 영업비밀 보호는 다음의 경우에 적용되지 않는다: EU 기본권 헌장에 규정된 표현 및 정보의 자유를 행사하는 경우; 일반 공익 보호 목적으로 비위, 부정행위, 불법 행위를 폭로하는 경우; 근로자가 그 기능의 정당한 수행 중에 대표에게 공개하는 경우; 또는 EU 또는 국내법에 의해 인정된 기타 정당한 이익이 있는 경우.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크 키르히베르크에 있는 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### ECHR 판례법
 
 유럽인권재판소는 NDA 관련 쟁점을 제10조(표현의 자유) 판례법을 통해 다루었다:
@@ -119,6 +125,11 @@ EU 지침 2019/1937을 전환하여 2023년 7월 2일 시행된 내부고발자�
 **Heinisch v. Germany (사건번호 28274/08, 2011년 7월 21일 판결):** 법원은 내부 불만이 실패한 후 검찰에 요양 시설의 결함을 신고한 노인 간호사의 해고가 제10조에 따른 표현의 자유를 침해하였다고 판시하였다. 법원은 사용자에 대한 비밀유지 의무가 심각한 부정행위에 관한 정보 공개의 공익에 양보해야 하며, 피용자가 선의로 행동하고 외부 공개가 비례적 대응인 경우에 한한다고 확립하였다.
 
 **Guja v. Moldova (사건번호 14277/04, 대재판부 판결 2008년 2월 12일):** 대재판부는 공무원의 비밀 정보 공개가 제10조에 의해 보호되는지를 평가하기 위한 여섯 가지 기준을 확립하였다: 대안적 채널의 이용 가능 여부; 공개된 정보의 공적 이익; 정보의 진정성; 당국에 대한 손해; 공개자의 선의; 부과된 제재의 엄격성.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 인권 건물" loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권 건물.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU 내부고발자 지침(2019/1937)
 

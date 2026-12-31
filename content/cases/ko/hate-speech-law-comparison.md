@@ -4,7 +4,8 @@ name: "혐오 표현: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["미디어법", "인권법", "형법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg"
+imageCredit: "Gzen92, <a href=\"https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hate_speech"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-11"
 
 주된 반대는 성적 지향을 포괄하는 혐오 표현 금지가 종교적 표현을 제한하고 "동성애 정상화" 의제를 촉진할 것이라고 주장하는 보수적 기독교 단체로부터 나왔다. 정당들은 종교적 투표 집단의 이탈을 꺼려 입법 추진을 반복적으로 거부하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="포괄적 차별금지법안이 거듭 무산된 서울 여의도의 국회의사당." loading="lazy" />
+<figcaption>포괄적 차별금지법안이 거듭 무산된 서울 여의도의 국회의사당.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 기존 보호
 
 포괄적 입법의 부재에도 불구하고 제한적 보호가 존재한다:
@@ -73,6 +79,11 @@ lastUpdated: "2026-03-11"
 **Virginia v. Black, 538 U.S. 343 (2003):** 법원은 버지니아주의 십자가 태우기 법률이 위협 의도로 수행되는 십자가 태우기를 금지하는 한 합헌이라고 판시하며, 진정한 위협을 비보호 표현으로 인정하였다. 그러나 십자가 태우기를 위협 의도의 표면적 증거로 취급하는 법률 조항은 위헌으로 판시하였다.
 
 **Matal v. Tam, 582 U.S. 218 (2017):** 법원은 만장일치로 개인을 비하하는 상표의 등록을 금지하는 랜함법의 "비하 조항"을 위헌으로 판시하며, "표현은 불쾌한 사상을 표현한다는 이유로 금지될 수 없다"고 확인하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="대부분의 혐오표현을 보호하는 선동 기준을 세운 Brandenburg v. Ohio(1969)의 미국 연방대법원." loading="lazy" />
+<figcaption>대부분의 혐오표현을 보호하는 선동 기준을 세운 Brandenburg v. Ohio(1969)의 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 증오범죄 대 혐오 표현
 
@@ -106,6 +117,11 @@ lastUpdated: "2026-03-11"
 
 형법 제130조 제3항은 국제형사법전(Völkerstrafgesetzbuch) 제6조의 의미에서 대량학살에 해당하는 국가사회주의 지배 하에서 자행된 행위의 부정 또는 중대한 경시를 특별히 범죄화한다. 연방헌법재판소는 이 조항을 반복적으로 합헌으로 확인하였으며, BVerfGE 90, 241(1994)에서 홀로코스트의 역사적 사실로서의 주장은 보호되는 의견이 아니라 입증 가능하게 허위인 사실 주장이며, 그 부정은 홀로코스트 피해자의 존엄성에 대한 공격에 해당한다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg/1280px-Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg" alt="베를린의 학살된 유럽 유대인을 위한 기념비. 독일 형법 제130조 제3항은 홀로코스트 부정을 처벌한다." loading="lazy" />
+<figcaption>베를린의 학살된 유럽 유대인을 위한 기념비. 독일 형법 제130조 제3항은 홀로코스트 부정을 처벌한다.<span class="credit">Nize Nicolai Schäfer, <a href="https://commons.wikimedia.org/wiki/File:Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### NetzDG(네트워크집행법, 2017)
 
 2017년 10월 1일 시행된 NetzDG는 독일 내 200만 명 이상의 사용자를 보유한 소셜 미디어 플랫폼에 다음을 요구하였다:
@@ -117,6 +133,11 @@ lastUpdated: "2026-03-11"
 - 국내 송달 대리인 지정
 
 위반 시 최대 5,000만 유로의 벌금이 부과되었다. NetzDG는 2024년 이후 EU 디지털서비스법에 의해 대체로 대체되었으나, 전 세계적으로 플랫폼 콘텐츠 규제의 영향력 있는 모델로 기능하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="2017년 연방의회가 네트워크집행법(NetzDG)을 통과시킨 베를린 제국의회 의사당." loading="lazy" />
+<figcaption>2017년 연방의회가 네트워크집행법(NetzDG)을 통과시킨 베를린 제국의회 의사당.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 집행 통계
 
@@ -148,6 +169,11 @@ ECHR은 혐오 표현에 두 가지 접근법을 적용한다:
 - **Jersild v. Denmark(신청번호 15890/89, 1994년 9월 23일 판결):** 재판소는 인종주의적 발언의 유포를 방조한 혐의로 기자에 대한 덴마크의 유죄 판결이 제10조를 위반하였다고 판시하였다. 기자는 인종주의자들이 출연하는 뉴스 프로그램을 방영하였으나 그들의 견해를 지지하지 않았다.
 - **Féret v. Belgium(신청번호 15615/07, 2009년 7월 16일 판결):** 재판소는 선거운동 중 인종주의적 전단을 배포한 정당 지도자에 대한 벨기에의 유죄 판결을 지지하며, 제10조 위반이 없다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 대법정." loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 대법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### EU 불법 온라인 혐오 표현 행동강령(2016)
 
 유럽위원회와 주요 기술 기업(Facebook, Microsoft, Twitter, YouTube)은 2016년 5월 자발적 행동강령에 합의하여, 기업이 통지된 혐오 표현의 대다수를 24시간 이내에 검토하고 위법한 것으로 판단된 콘텐츠를 삭제하거나 접근을 차단하도록 약속하였다. 2023년까지 참여 플랫폼은 통지의 90% 이상을 24시간 이내에 검토하였으며, 삭제율은 평균 약 63%를 기록하였다.
@@ -155,6 +181,11 @@ ECHR은 혐오 표현에 두 가지 접근법을 적용한다:
 ### 디지털서비스법
 
 DSA(규정 2022/2065)는 혐오 표현을 포함한 불법 콘텐츠를 온라인에서 다루기 위한 포괄적 체계를 제공한다. DSA는 불법 혐오 표현의 정의를 규정하지 않으며(이는 기본결정에 따른 국내법의 문제로 남음), 플랫폼이 불법 콘텐츠 통지에 조치를 취하고, 투명한 콘텐츠 조절 정책을 유지하며, 효과적 민원 메커니즘을 제공하도록 하는 의무를 수립한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="스트라스부르의 유럽의회 본회의장." loading="lazy" />
+<figcaption>스트라스부르의 유럽의회 본회의장.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 성별 기반 혐오 표현
 

@@ -4,7 +4,8 @@ name: "犯罪未遂（未完成犯罪）：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "未完成犯罪", "量刑法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Statue_of_Lady_Justice%2C_Bangladesh.png"
+imageCredit: "AimanAbir18plus, <a href=\"https://commons.wikimedia.org/wiki/File:Statue_of_Lady_Justice%2C_Bangladesh.png\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Attempt_(crime)"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国刑法（형법，1953年第293号法律，经修订）在第四章第25至29条处理犯罪未遂。韩国方法反映了大陆法系传统，仔细区分预备（예비）、未遂（미수）和既遂（기수）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草区的韩国大法院。" loading="lazy" />
+<figcaption>位于首尔瑞草区的韩国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **第25条（미수범——未遂犯）：** 第1款规定"犯罪的实行已着手但未完成，或预期结果未发生的，以未遂犯处罚。"第2款规定"未遂犯的处罚可以减轻。"这确立了裁量性而非强制性的未遂量刑减轻。
 
@@ -68,6 +74,11 @@ lastUpdated: "2026-03-11"
 
 **Model Penal Code Section 5.01 (1962)：** American Law Institute的MPC引入了"实质性步骤"标准，已被大多数联邦巡回法院和约三分之二的州法域采纳。根据Section 5.01(1)(c)，如果一个人有目的地从事构成"计划以实施犯罪为终结的行为过程中的实质性步骤"的行为，则犯未遂罪。Section 5.01(2)提供了可构成实质性步骤的行为的非穷尽列表，包括埋伏等候、引诱受害者、侦察预谋犯罪现场、非法进入以及持有将用于犯罪的材料。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="华盛顿特区的美国联邦最高法院大楼。" loading="lazy" />
+<figcaption>华盛顿特区的美国联邦最高法院大楼。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 普通法标准
 
 | 标准 | 起源 | 内容 | 现状 |
@@ -90,6 +101,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国刑法在Strafgesetzbuch (StGB)第22至24条下处理未遂（Versuch）。德国方法在精细框架中结合了主观和客观要素，影响了整个大陆欧洲的刑法。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国最高民事和刑事法院——联邦最高法院（BGH）。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国最高民事和刑事法院——联邦最高法院（BGH）。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第22条StGB——未遂定义（Begriffsbestimmung）：** "根据其对行为的认知，立即着手实现犯罪构成要件的人，构成犯罪行为的未遂"（Eine Straftat versucht, wer nach seiner Vorstellung von der Tat zur Verwirklichung des Tatbestandes unmittelbar ansetzt）。该定义结合了主观要素（行为人对行为的认知——Vorstellung von der Tat）和客观要素（立即着手——unmittelbares Ansetzen）。
 
@@ -117,6 +133,11 @@ BGH区分"未完成的未遂"（unbeendeter Versuch）和"完成的未遂"（bee
 ECHR不直接规制未遂责任，但通过数项基本原则加以处理：
 
 **第7条——法无明文规定不为罪（Nulla Poena Sine Lege）：** 合法性原则要求包括未遂在内的刑事犯罪必须由法律明确界定。欧洲人权法院强调未遂的定义必须足够精确，使个人能够预见其行为的后果。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院人权大楼。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧盟未遂框架
 

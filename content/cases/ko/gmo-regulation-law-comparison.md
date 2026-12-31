@@ -4,7 +4,8 @@ name: "유전자변형생물체 규제: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["농업법", "환경법", "식품안전"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Corn_field.jpg/1280px-Corn_field.jpg"
+imageCredit: "Hyena, <a href=\"https://commons.wikimedia.org/wiki/File:Corn_field.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Regulation_of_genetically_modified_organisms"
 lastUpdated: "2026-03-11"
@@ -78,6 +79,11 @@ lastUpdated: "2026-03-11"
 
 미국은 세계에서 가장 높은 GM 작물 보급률을 보인다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Multicolor_soybeans_in_Hale_Township.jpg/1280px-Multicolor_soybeans_in_Hale_Township.jpg" alt="미국 농장의 콩. 미국 콩 재배 면적의 대부분이 유전자변형 품종이다." loading="lazy" />
+<figcaption>미국 농장의 콩. 미국 콩 재배 면적의 대부분이 유전자변형 품종이다.<span class="credit">Nyttend, <a href="https://commons.wikimedia.org/wiki/File:Multicolor_soybeans_in_Hale_Township.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 | 작물 | GM 보급률 (2024) |
 |------|------------------------|
 | 대두 | 95% |
@@ -115,6 +121,11 @@ lastUpdated: "2026-03-11"
 
 유럽연합사법재판소의 Confédération paysanne 등 판결(C-528/16, 2018년 7월 25일)은 유도 돌연변이 기술(CRISPR-Cas9 유전자 편집 포함)에 의해 얻어진 생물체가 Directive 2001/18/EC의 의미에서 "유전자변형생물체"를 구성하며 따라서 완전한 GMO 승인, 표시 및 추적성 요건의 적용을 받는다고 판시하였다. 이 판결은 유전자 편집이 전통적 돌연변이 유발(지침에서 면제됨)로 취급되어야 한다는 주장을 기각하였다. 이 결정은 유럽 농업 생명공학에 심대한 영향을 미쳐, 유전자 편집 작물을 전이유전자 GMO와 동일한 길고 비용이 많이 드는 승인 절차에 사실상 종속시켰다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="2018년 Confédération paysanne 판결로 유전자 편집 작물을 GMO 규제 아래 둔 유럽연합 사법재판소." loading="lazy" />
+<figcaption>2018년 Confédération paysanne 판결로 유전자 편집 작물을 GMO 규제 아래 둔 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 여론
 
 GMO에 대한 독일의 대중적 반대는 유럽에서 가장 강력하다. 유로바로미터 조사는 일관되게 독일 소비자의 70% 이상이 GM 식품에 대해 우려를 표명함을 보여준다. 독일의 반GMO 운동은 더 넓은 환경 의식, 유기농업 전통, 농업 기업에 대한 불신에 기반한다.
@@ -130,6 +141,11 @@ Regulation (EC) No 1829/2003에 따른 EU GMO 승인 절차는 다음과 같다:
 4. 식물, 동물, 식품 및 사료 상임위원회에서의 투표 (가중다수결)
 5. 가중다수결이 성립하지 않는 경우: 항소위원회에 회부
 6. 여전히 가중다수결이 성립하지 않는 경우: 유럽위원회가 승인을 채택할 수 있음
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="EFSA 평가를 거쳐 GMO를 승인하는 유럽연합 집행위원회의 본부, 브뤼셀 베를레몽 빌딩." loading="lazy" />
+<figcaption>EFSA 평가를 거쳐 GMO를 승인하는 유럽연합 집행위원회의 본부, 브뤼셀 베를레몽 빌딩.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 실무상 회원국은 대부분의 GMO 승인에 대해 찬성이든 반대이든 가중다수결을 형성하지 못해왔으며, 유럽위원회가 정치적 교착 상태에도 불구하고 긍정적 EFSA 과학적 의견에 기초하여 궁극적으로 승인을 부여하고 있다. 이 절차적 역학은 친GMO 및 반GMO 양 진영으로부터 지속적인 비판을 야기하였다.
 

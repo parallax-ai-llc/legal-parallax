@@ -4,7 +4,8 @@ name: "Conscientious Objection: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Military Law", "Human Rights Law", "Constitutional Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Wehrdienst_Zivildienst.jpg"
+imageCredit: "Stefan Reitzner ( de:User:Xy01 ), <a href=\"https://commons.wikimedia.org/wiki/File:Wehrdienst_Zivildienst.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Conscientious_objector"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ Between the 1950s and 2018, an estimated 19,000 conscientious objectors were imp
 ### Constitutional Court Decision (2018)
 
 On June 28, 2018, the Constitutional Court ruled in Decision 2011헌바379 등 that the absence of an alternative service provision was unconstitutional. The Court found that while the state has a legitimate interest in national defense, the complete denial of any alternative to military service disproportionately infringed upon the freedom of conscience guaranteed by Article 19 of the Constitution (양심의 자유). The Court ordered the National Assembly to enact alternative service legislation by December 31, 2019.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="Constitutional Court of Korea building in Seoul" loading="lazy" />
+<figcaption>On June 28, 2018, the Constitutional Court of Korea held that the absence of an alternative service option for conscientious objectors was unconstitutional.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Key elements of the decision:
 - The Court explicitly recognized that conscientious objection based on sincere religious or personal conviction constitutes a protected exercise of freedom of conscience
@@ -76,6 +82,11 @@ The statute defines "religious training and belief" as "an individual's belief i
 ### Supreme Court Expansion
 
 **United States v. Seeger, 380 U.S. 163 (1965):** The Supreme Court unanimously broadened the statutory definition of "religious training and belief," holding that the test is "whether a given belief that is sincere and meaningful occupies a place in the life of its possessor parallel to that filled by the orthodox belief in God of one who clearly qualifies for the exemption." The Court granted CO status to Daniel Seeger, who expressed a "skepticism or disbelief in the existence of God" but held deep conscientious scruples against war.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="United States Supreme Court building at dusk" loading="lazy" />
+<figcaption>In United States v. Seeger (1965) and Welsh v. United States (1970) the U.S. Supreme Court extended conscientious objector status beyond traditional religious belief.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Welsh v. United States, 398 U.S. 333 (1970):** The Court extended CO eligibility further, holding that deeply held moral, ethical, or religious beliefs that function as religion in the registrant's life qualify for exemption, even if the registrant does not characterize his beliefs as "religious." The plurality opinion effectively eliminated the requirement that opposition to war derive from a belief in a Supreme Being.
 
@@ -128,6 +139,11 @@ On March 24, 2011, the Bundestag voted to suspend compulsory military service (A
 ### European Court of Human Rights
 
 **Bayatyan v. Armenia (Application No. 23459/03, Grand Chamber Judgment of July 7, 2011):** In a historic reversal of prior jurisprudence, the Grand Chamber held by 16 votes to 1 that Armenia's conviction and imprisonment of a Jehovah's Witness for refusing military service, in the absence of genuine alternative civilian service, violated Article 9 of the Convention (freedom of thought, conscience, and religion). The Court overruled its previous approach, exemplified by decisions such as Autio v. Finland (1991), which had held that Article 9 did not guarantee a right to conscientious objection.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>Since Bayatyan v. Armenia (2011), the European Court of Human Rights has treated conscientious objection to military service as protected by Article 9.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 Key findings:
 - Opposition to military service, where motivated by a serious and insurmountable conflict between the obligation to serve and a person's conscience or deeply held beliefs, constitutes a conviction of sufficient cogency, seriousness, cohesion, and importance to attract the guarantees of Article 9

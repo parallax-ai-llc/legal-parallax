@@ -4,7 +4,8 @@ name: "恢复性司法：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑事诉讼", "替代性纠纷解决", "被害人-加害人调解"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/61/T%C3%A4ter-Opfer-Ausgleich_-_Cover.jpg"
+imageCredit: "Jonas E., <a href=\"https://commons.wikimedia.org/wiki/File:T%C3%A4ter-Opfer-Ausgleich_-_Cover.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Restorative_justice"
 lastUpdated: "2026-03-11"
@@ -178,6 +179,11 @@ Kerner、Marks和Schreckling的研究发现，TOA参与者的再犯率显著低�
 - 第6条（公正审判）：恢复性司法程序不得损害公正审判权
 - 第13条（有效救济）：恢复性司法不得剥夺被害人获得有效救济的权利
 - 法院根据第2条、第3条和第8条发展的被害人保护判例支持赋予被害人权能的恢复性方法
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧洲人权法院的审判庭。" loading="lazy" />
+<figcaption>欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

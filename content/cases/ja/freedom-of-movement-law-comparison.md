@@ -4,7 +4,8 @@ name: "移動の自由：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["憲法", "入管法", "人権"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Luxembourg-Schengen-Memorial_free_borders-01ESD.jpg/1280px-Luxembourg-Schengen-Memorial_free_borders-01ESD.jpg"
+imageCredit: "Rikki Mitterer, <a href=\"https://commons.wikimedia.org/wiki/File:Luxembourg-Schengen-Memorial_free_borders-01ESD.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_movement"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ lastUpdated: "2026-03-11"
 
 旅券法（여권법）はパスポートの発給および取消しを規律している。外務大臣は、国家安全保障上の理由がある場合、申請者に一定額を超える未納税がある場合、または申請者が刑事手続の対象である場合に、パスポートの発給を拒否しまたは取り消すことができる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/KOR_ePassport.jpg" alt="韓国の電子パスポート" loading="lazy" />
+<figcaption>韓国の電子パスポート<span class="credit">Globalpasser, <a href="https://commons.wikimedia.org/wiki/File:KOR_ePassport.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 南北交流協力に関する法律（남북교류협력에 관한 법률）は、事前の政府承認なしに韓国国民が北朝鮮に渡航することを禁止している。無許可の北朝鮮への渡航は懲役刑に処せられる。憲法裁判所は、朝鮮半島の固有の安全保障状況に鑑み、移動の自由に対する正当な制限としてこの制限を合憲と判断している。
 
 ### 住民登録制度（주민등록제도）
@@ -66,6 +72,11 @@ lastUpdated: "2026-03-11"
 **Kent v. Dulles, 357 U.S. 116 (1958)：** 裁判所は、海外渡航の権利が修正第5条の適正手続条項によって保護される自由の利益であると判示し、パスポートを拒否する国務長官の裁量を制限した。
 
 FAST法（2015年）は、62,000ドルを超える重大な滞納税がある個人のパスポートの拒否または取消しを国務省に義務付けている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>ワシントンD.C.の合衆国最高裁判所庁舎<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### COVID-19と移動の自由
 
@@ -119,6 +130,11 @@ COVID-19パンデミックは移動制限をめぐる広範な訴訟を引き起
 
 1985年のシェンゲン協定によって設立されアムステルダム条約（1997年）によってEU法に編入されたシェンゲン圏は、現在29か国（EU加盟国25か国とアイスランド、リヒテンシュタイン、ノルウェー、スイス）で構成されるパスポートなしの移動圏域を創出している。ブルガリアとルーマニアは2024年に完全加盟した。シェンゲン国境法典（Regulation 2016/399）は域外国境を規律し、例外的な状況における域内国境管理の一時的な再導入を認めている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b2/Bilingual_Schengen_border_sign%2C_Belgium.JPG" alt="旅券審査のないベルギーのシェンゲン域内国境標識" loading="lazy" />
+<figcaption>旅券審査のないベルギーのシェンゲン域内国境標識<span class="credit">Smiley.toerist (cropped by Kontrollstellekundl), <a href="https://commons.wikimedia.org/wiki/File:Bilingual_Schengen_border_sign,_Belgium.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### COVID-19とEUの自由移動
 
 COVID-19パンデミックはEU内の自由移動に対する前例のない制限を引き起こした。加盟国は一方的に域内国境管理を再導入し渡航制限を課した。EUは調整措置で対応した：
@@ -134,6 +150,11 @@ COVID-19パンデミックはEU内の自由移動に対する前例のない制�
 **De Tommaso v. Italy（申立番号43395/09、大法廷、2017年）：** 大法廷は、犯罪活動が疑われる者に対する居住義務および移動制限を課す予防措置が、法的根拠が十分に正確でなかったため議定書第4号第2条に違反すると判示した。
 
 **Khlyustov v. Russia（申立番号28975/05、2013年）：** 捜査中の被告人に対する渡航禁止がその過度な期間および必要性の定期的見直しの欠如のため議定書第4号第2条に違反すると認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所(人権宮)" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所(人権宮)<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

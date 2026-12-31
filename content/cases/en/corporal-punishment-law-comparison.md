@@ -4,7 +4,8 @@ name: "Corporal Punishment: Cross-Jurisdictional Comparison"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Comparative Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG"
+imageCredit: "Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporal_punishment"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ South Korea's regulation of corporal punishment has undergone significant reform
 ### Notable Cases
 
 **Constitutional Court Decision on School Corporal Punishment (2006):** The Constitutional Court of Korea addressed the constitutionality of corporal punishment in schools in the context of a teacher who struck a student. While the Court acknowledged the potential for abuse, it stopped short of declaring all school corporal punishment unconstitutional, instead emphasizing the need for clear guidelines and proportionality. This decision preceded the 2011 legislative ban.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="Constitutional Court of Korea building in Seoul" loading="lazy" />
+<figcaption>In 2006 the Constitutional Court of Korea declined to declare all school corporal punishment unconstitutional, instead stressing the need for clear limits.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Seoul Family Court, Art. 915 Interpretation (2019):** Prior to the 2021 deletion of Article 915, the Seoul Family Court increasingly narrowed the scope of permissible "disciplinary action," holding that any physical contact intended to cause pain exceeded the bounds of legitimate discipline. This line of jurisprudence helped build the case for legislative abolition.
 
@@ -97,6 +103,11 @@ Corporal punishment by parents is legal in all 50 states under the common law do
 
 **Ingraham v. Wright, 430 U.S. 651 (1977):** James Ingraham, a 14-year-old student in Dade County, Florida, was paddled so severely that he required medical attention and missed several days of school. The Supreme Court's 5-4 decision that the Eighth Amendment does not apply to school corporal punishment remains the controlling federal precedent, though it has been criticized by the American Academy of Pediatrics, the American Medical Association, and numerous international human rights bodies.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court building in Washington, D.C." loading="lazy" />
+<figcaption>In Ingraham v. Wright (1977) the U.S. Supreme Court held 5-4 that the Eighth Amendment does not apply to corporal punishment in public schools.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Jackson v. Bishop, 404 F.2d 571 (8th Cir. 1968):** The Eighth Circuit Court of Appeals, in an opinion by Judge (later Justice) Harry Blackmun, held that corporal punishment in prisons violated the Eighth Amendment. While this case applies to the penal context rather than schools, it established an important precedent distinguishing institutional from parental discipline.
 
 **Gonzalez v. Mailliard (N.D. Cal. 1971):** A federal district court struck down California's corporal punishment statute as unconstitutionally vague, though the case was vacated on procedural grounds and did not establish binding precedent.
@@ -108,6 +119,11 @@ Corporal punishment by parents is legal in all 50 states under the common law do
 ### Legal Framework
 
 Germany enacted one of the most comprehensive corporal punishment bans in the world through the Act on the Outlawing of Violence in Upbringing (Gesetz zur Aechtung von Gewalt in der Erziehung), which took effect on November 8, 2000. The key provision is:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstag building in Berlin, seat of the Bundestag" loading="lazy" />
+<figcaption>The Bundestag's Act on the Outlawing of Violence in Upbringing, in force since November 8, 2000, gave children a right to a violence-free upbringing in Section 1631(2) BGB.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Section 1631(2) BGB (Buergerliches Gesetzbuch -- Civil Code):**
 
@@ -168,6 +184,11 @@ The European Convention on Human Rights addresses corporal punishment primarily 
 ### Key Case Law
 
 **Tyrer v. United Kingdom (1978), Application No. 5856/72:** The foundational case on corporal punishment under the ECHR. Anthony Tyrer, aged 15, was sentenced to three strokes of the birch by a juvenile court in the Isle of Man. The Court held by 6 votes to 1 that the birching constituted "degrading punishment" contrary to Article 3, even though it was administered in private and by a police officer rather than in public. The Court famously declared that "the Convention is a living instrument which must be interpreted in the light of present-day conditions."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>In Tyrer v. United Kingdom (1978) the European Court of Human Rights held that judicial birching of a juvenile was degrading punishment contrary to Article 3.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Campbell and Cosans v. United Kingdom (1982), Application Nos. 7511/76 and 7743/76:** Two Scottish mothers challenged the use of corporal punishment (the "tawse" -- a leather strap) in state schools. The Court found a violation of Article 2 of Protocol No. 1, holding that the mothers' philosophical opposition to corporal punishment must be respected. However, as neither child had actually been struck, the Court found no violation of Article 3.
 

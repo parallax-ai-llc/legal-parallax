@@ -4,7 +4,8 @@ name: "Universal Jurisdiction: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["International Law", "Criminal Law", "Human Rights Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/The_Hague_International_Criminal_Court_building_seen_from_Maurits_Kiekpad.jpg/1280px-The_Hague_International_Criminal_Court_building_seen_from_Maurits_Kiekpad.jpg"
+imageCredit: "Ymblanter, <a href=\"https://commons.wikimedia.org/wiki/File:The_Hague_International_Criminal_Court_building_seen_from_Maurits_Kiekpad.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Universal_jurisdiction"
 lastUpdated: "2026-03-11"
@@ -126,6 +127,11 @@ The Zentralstelle für die Bekämpfung von Kriegsverbrechen und weiterer Strafta
 
 The ECtHR has addressed universal jurisdiction primarily through the lens of fair trial rights (Article 6), legality of criminal law (Article 7), and the right to liberty (Article 5).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/European_Court_of_Human_Rights_%28ECtHR%29-_Court_room.jpg/1280px-European_Court_of_Human_Rights_%28ECtHR%29-_Court_room.jpg" alt="Courtroom of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>Courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">CherryX, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights_(ECtHR)-_Court_room.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Jorgic v. Germany (Application No. 74613/01, Judgment of July 12, 2007):** The Court upheld Germany's exercise of universal jurisdiction over the genocide prosecution of Nikola Jorgić, a Bosnian Serb convicted by a German court for acts of genocide committed in Bosnia. The Court found no violation of Article 6(1) (the exercise of jurisdiction was based on the principle of universal jurisdiction recognized in international law) or Article 7 (the applicant's conviction was not unforeseeable).
 
 **Ould Dah v. France (Application No. 13113/03, Decision of March 17, 2009):** The Court declared inadmissible a complaint by a Mauritanian army officer convicted in absentia by a French court for acts of torture in Mauritania. The Court found that France's exercise of universal jurisdiction under the Convention against Torture was foreseeable and that the prosecution did not violate Articles 6 or 7.
@@ -139,6 +145,11 @@ The ECtHR has addressed universal jurisdiction primarily through the lens of fai
 ### Belgium's Universal Jurisdiction Experience
 
 Belgium's experience provides a cautionary tale about the political limits of universal jurisdiction. The Loi relative à la répression des violations graves du droit international humanitaire (1993, amended 1999) established one of the broadest universal jurisdiction frameworks in the world, permitting prosecution of international crimes regardless of any nexus to Belgium. The law led to complaints filed against numerous world leaders, including US Secretary of Defense Donald Rumsfeld, Israeli Prime Minister Ariel Sharon, and Congolese President Laurent-Désiré Kabila. In the Case Concerning the Arrest Warrant of 11 April 2000 (Democratic Republic of the Congo v. Belgium), the ICJ ruled in 2002 that an international arrest warrant issued by Belgium against Congolese Foreign Minister Yerodia Ndombasi violated the sovereign immunity of the incumbent foreign minister. Under diplomatic pressure -- particularly from the United States, which threatened to move NATO headquarters from Brussels -- Belgium substantially amended the law in 2003, introducing nexus requirements.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Palais_de_Justice_in_Bruxelles.jpg/1280px-Palais_de_Justice_in_Bruxelles.jpg" alt="The Palais de Justice in Brussels, seat of the Belgian courts that heard prosecutions under Belgium's 1993 universal jurisdiction law." loading="lazy" />
+<figcaption>The Palais de Justice in Brussels, seat of the Belgian courts that heard prosecutions under Belgium's 1993 universal jurisdiction law.<span class="credit">Franek Vetulani, <a href="https://commons.wikimedia.org/wiki/File:Palais_de_Justice_in_Bruxelles.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

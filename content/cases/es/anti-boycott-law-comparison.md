@@ -4,7 +4,8 @@ name: "Leyes Anti-Boicot: Análisis Jurídico Comparado"
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Derecho Comercial", "Derecho Constitucional", "Relaciones Internacionales"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Lotte_Mart_Beijing.jpg/1280px-Lotte_Mart_Beijing.jpg"
+imageCredit: "Kelapstick, <a href=\"https://commons.wikimedia.org/wiki/File:Lotte_Mart_Beijing.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Boycott"
 lastUpdated: "2026-03-11"
@@ -28,6 +29,11 @@ Las leyes anti-boicot -- disposiciones legales que prohíben o restringen la par
 
 La cuestión jurídica y económica relacionada con boicots más significativa en la historia de Corea del Sur fue la represalia económica no oficial de China por el despliegue del sistema de defensa antimisiles THAAD. Las medidas chinas incluyeron: prohibir grupos turísticos organizados a Corea del Sur, restringir la distribución de contenido cultural coreano (한류, Hallyu), forzar el cierre de los 87 supermercados del Grupo Lotte en China, y restringir importaciones de cosméticos y electrónicos coreanos. Corea del Sur estimó pérdidas económicas de aproximadamente 8,5 billones de KRW (7.500 millones de USD).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Thaad_missile_and_launcher.jpg/1280px-Thaad_missile_and_launcher.jpg" alt="Lanzamiento de un interceptor THAAD; su despliegue en Corea del Sur en 2017 provocó un boicot informal chino a productos y turismo coreanos." loading="lazy" />
+<figcaption>Lanzamiento de un interceptor THAAD; su despliegue en Corea del Sur en 2017 provocó un boicot informal chino a productos y turismo coreanos.<span class="credit">National Missile Defense, <a href="https://commons.wikimedia.org/wiki/File:Thaad_missile_and_launcher.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Boicots Organizados por Consumidores
 
 El boicot de 2019 a productos japoneses (일본 불매운동, movimiento "No Japan") fue uno de los boicots de consumo más extendidos en la historia coreana, con ventas de cerveza japonesa cayendo más del 90 por ciento y ventas de automóviles japoneses cayendo un 60 por ciento.
@@ -48,11 +54,21 @@ El boicot de 2019 a productos japoneses (일본 불매운동, movimiento "No Jap
 
 El 17 de mayo de 2019, el Bundestag adoptó una resolución no vinculante declarando al movimiento BDS antisemita y comparando sus tácticas de boicot con la campaña de la era nazi "No compres a judíos." La resolución instó al gobierno federal y a los Länder a negar financiación pública e instalaciones a organizaciones que apoyen el BDS.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/Bundesarchiv_Bild_102-14468%2C_Berlin%2C_NS-Boykott_gegen_j%C3%BCdische_Gesch%C3%A4fte.jpg" alt="Miembros de las SA imponen en Berlín el boicot nazi a los comercios judíos el 1 de abril de 1933." loading="lazy" />
+<figcaption>Miembros de las SA imponen en Berlín el boicot nazi a los comercios judíos el 1 de abril de 1933.<span class="credit">Bundesarchiv, Bild 102-14468 / Georg Pahl / CC-BY-SA 3.0, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-14468%2C_Berlin%2C_NS-Boykott_gegen_j%C3%BCdische_Gesch%C3%A4fte.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ## TEDH y UE
 
 ### Estatuto de Bloqueo de la UE -- Reglamento (CE) Nº 2271/96
 
 El Artículo 5 prohíbe a las personas de la UE cumplir con los requisitos de sanciones extraterritoriales listadas. En Bank Melli Iran v. Telekom Deutschland (Asunto C-124/20, TJUE, 21 de diciembre de 2021), el TJUE sostuvo que el Estatuto de Bloqueo no requiere que los operadores de la UE mantengan relaciones comerciales con entidades sancionadas pero prohíbe la terminación de contratos únicamente para cumplir con sanciones secundarias de EE. UU.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="El Palacio de los Derechos Humanos del Tribunal Europeo de Derechos Humanos en Estrasburgo." loading="lazy" />
+<figcaption>El Palacio de los Derechos Humanos del Tribunal Europeo de Derechos Humanos en Estrasburgo.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Tribunal Europeo de Derechos Humanos
 

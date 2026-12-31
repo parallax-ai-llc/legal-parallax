@@ -4,7 +4,8 @@ name: "중상해: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "폭력범죄", "인신피해법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg/1280px-Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg"
+imageCredit: "Joe Gratz, <a href=\"https://commons.wikimedia.org/wiki/File:Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Grievous_bodily_harm"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 대한민국 형법은 일반 상해(상해, 제257조), 중상해(중상해, 제258조), 상해치사(제259조)를 구별하는 단계적 상해 범죄 체계를 수립하고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원." loading="lazy" />
+<figcaption>서울 서초동의 대법원.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **제258조 제1항 (중상해):** "사람의 신체에 대하여 중대한 상해를 가한 자는 1년 이상 10년 이하의 징역에 처한다."
 
@@ -137,6 +143,11 @@ lastUpdated: "2026-03-11"
 
 **BGH 4 StR 441/13:** 법원은 형법 제226조 제1항 제6호에 따른 "영구적이고 현저한 외모 훼손"의 정의를 명확히 하여, 훼손은 객관적으로 눈에 띄고 지속적이어야 하며 -- 일시적 부종이나 타박상은 해당하지 않지만, 통상적 조건에서 눈에 보이는 눈에 띄는 흉터는 해당한다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="형법 제226조의 중상해 결과를 판례로 구체화해 온 카를스루에의 연방대법원(BGH)." loading="lazy" />
+<figcaption>형법 제226조의 중상해 결과를 판례로 구체화해 온 카를스루에의 연방대법원(BGH).<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BGH 1 StR 354/16:** 법원은 위험 상해(제224조)와 중상해(제226조)의 구별을 다루어, 생명을 위태롭게 하는 방법의 사용(제224조 제1항 제5호)이 자동적으로 중상해를 구성하지는 않으며, 그 결과가 제226조의 열거된 범주 중 하나를 독립적으로 충족해야 한다고 판시하였다.
 
 ## 유럽인권협약 및 EU
@@ -144,6 +155,11 @@ lastUpdated: "2026-03-11"
 ### 유럽인권재판소
 
 유럽인권재판소는 주로 제3조 및 제8조를 통해 중상해에 관한 국가의 의무에 대한 견고한 판례법을 발전시켜 왔다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 법정." loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **제3조 -- 비인도적 또는 모욕적 처우의 금지:**
 
@@ -163,6 +179,11 @@ lastUpdated: "2026-03-11"
 ### 이스탄불 협약
 
 이스탄불 협약은 당사국에 신체적 폭력을 범죄화하도록 요구하며(제35조), 가정 내 중상해를 포함하여 협약이 적용하는 모든 형태의 폭력이 직권으로 기소될 수 있도록 보장하도록 요구한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="2011년 이스탄불 협약을 채택한 유럽평의회의 본부, 스트라스부르 유럽궁." loading="lazy" />
+<figcaption>2011년 이스탄불 협약을 채택한 유럽평의회의 본부, 스트라스부르 유럽궁.<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### EU 기본결정 2008/841/JHA
 

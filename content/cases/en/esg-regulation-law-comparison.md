@@ -4,7 +4,8 @@ name: "ESG Disclosure Regulation: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Corporate Governance"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg/1280px-Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg"
+imageCredit: "David (Flickr user: dbking), <a href=\"https://commons.wikimedia.org/wiki/File:Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters,_Washington,_D.C.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Environmental,_social,_and_corporate_governance"
 lastUpdated: "2026-03-16"
@@ -131,6 +132,11 @@ German law creates multiple enforcement pathways: the Federal Office of Justice 
 
 The CSRD (Directive 2022/2464), adopted on December 14, 2022, fundamentally overhauls EU sustainability reporting. It replaces and expands the NFRD, extending mandatory reporting to approximately 50,000 companies from approximately 11,700 under the NFRD.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission." loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### Phased Application
 
 | Phase | Effective Date | Companies Covered |
@@ -175,6 +181,11 @@ Regulation (EU) 2020/852 establishes a classification system for environmentally
 ### ECHR Dimensions
 
 The ECtHR has not directly addressed ESG disclosure, but its jurisprudence on environmental information rights under Article 8 (right to private and family life) and Article 10 (freedom of expression, including the right to receive information) supports access to corporate environmental data. In Guerra v. Italy (1998), the Court held that states have positive obligations to provide environmental information to affected communities, establishing a principle that could extend to corporate sustainability disclosures.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/KlimaSeniorinnen_vor_dem_dem_Europ%C3%A4ischen_Gerichtshof_f%C3%BCr_Menschenrechte.jpg" alt="Members of KlimaSeniorinnen at the European Court of Human Rights, which ruled on climate obligations in 2024." loading="lazy" />
+<figcaption>Members of KlimaSeniorinnen at the European Court of Human Rights, which ruled on climate obligations in 2024.<span class="credit">Womenforwiki (wfw), <a href="https://commons.wikimedia.org/wiki/File:KlimaSeniorinnen_vor_dem_dem_Europ%C3%A4ischen_Gerichtshof_f%C3%BCr_Menschenrechte.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

@@ -4,7 +4,8 @@ name: "التنظيم المصرفي والمالي: مقارنة قانونية
 date: "2026-03-17"
 nationality: "الجنوب العالمي"
 occupation: ["تحليل قانوني", "قانون مقارن", "التنظيم المالي"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/People%27s_Bank_of_China_Headquarter%2C_Beijing.jpg/1280px-People%27s_Bank_of_China_Headquarter%2C_Beijing.jpg"
+imageCredit: "Max12Max, <a href=\"https://commons.wikimedia.org/wiki/File:People%27s_Bank_of_China_Headquarter,_Beijing.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Banking_regulation"
 lastUpdated: "2026-03-17"
@@ -62,6 +63,11 @@ The PBOC's digital currency, e-CNY (数字人民币), has been in pilot operatio
 
 India's banking regulatory framework is anchored in the Reserve Bank of India Act, 1934 (as amended) and the Banking Regulation Act, 1949 (as amended). The RBI serves simultaneously as the monetary authority, banking regulator, payments system regulator (under the Payment and Settlement Systems Act, 2007), and foreign exchange regulator (under FEMA, 1999). This concentration of functions is supplemented by the Securities and Exchange Board of India (SEBI) for capital markets, the Insurance Regulatory and Development Authority (IRDAI) for insurance, and the Pension Fund Regulatory and Development Authority (PFRDA) for pensions.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Reserve_Bank_of_India%2C_Delhi_01.jpg/1280px-Reserve_Bank_of_India%2C_Delhi_01.jpg" alt="مكتب بنك الاحتياطي الهندي في نيودلهي" loading="lazy" />
+<figcaption>ينظم بنك الاحتياطي الهندي المصارف والمقرضين غير المصرفيين بموجب قانون تنظيم المصارف وقانون البنك.<span class="credit">Pinakpani, <a href="https://commons.wikimedia.org/wiki/File:Reserve_Bank_of_India,_Delhi_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 Key regulatory developments include:
 
 - **Section 35A, Banking Regulation Act**: Grants the RBI power to issue directions to banking companies "in the public interest" or "in the interest of depositors" -- an expansive authority upheld by the Supreme Court in Reserve Bank of India v. Peerless General Finance and Investment Co. Ltd. (1987) 1 SCC 424.
@@ -92,6 +98,11 @@ The RBI's Account Aggregator (AA) framework, implemented through the Master Dire
 
 The Central Bank of Nigeria (CBN) exercises comprehensive regulatory authority under the CBN Act 2007 and the Banks and Other Financial Institutions Act (BOFIA) 2020, which replaced the repealed BOFIA 1991. BOFIA 2020 expanded the CBN's supervisory perimeter to include fintech companies and introduced enhanced penalties for regulatory violations (Section 60: fines up to NGN 5 million per day for continuing offenses; imprisonment up to 10 years for directors).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Central_Bank_of_Nigeria_headquarters%2C_Abuja.jpg/1280px-Central_Bank_of_Nigeria_headquarters%2C_Abuja.jpg" alt="مقر البنك المركزي النيجيري في أبوجا" loading="lazy" />
+<figcaption>البنك المركزي النيجيري في أبوجا، الذي يرخص المصارف وأصدر «إي نايرا»، أول عملة رقمية لبنك مركزي في أفريقيا.<span class="credit">Aty Jorbes, <a href="https://commons.wikimedia.org/wiki/File:Central_Bank_of_Nigeria_headquarters,_Abuja.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 Nigeria's banking sector comprises 24 deposit money banks (DMBs) following the 2005 consolidation exercise that reduced banks from 89 to 25 through a minimum capital requirement increase from NGN 2 billion to NGN 25 billion. The CBN subsequently classified banks into international (NGN 50 billion minimum capital), national (NGN 25 billion), and regional (NGN 10 billion) tiers. A 2024 recapitalization exercise further increased minimum capital requirements to NGN 500 billion for international banks, NGN 200 billion for national banks, and NGN 50 billion for regional banks, with a March 2026 compliance deadline.
 
 Key regulatory innovations include:
@@ -103,6 +114,11 @@ Key regulatory innovations include:
 ### South Africa
 
 The South African Reserve Bank (SARB) regulates banks under the SARB Act 90 of 1989 and the Banks Act 94 of 1990, supplemented by the Financial Sector Regulation Act 9 of 2017 (FSRA), which introduced the Twin Peaks regulatory model. The Prudential Authority (PA), housed within the SARB, is responsible for safety and soundness supervision, while the Financial Sector Conduct Authority (FSCA) oversees market conduct.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/South_African_Reserve_Bank_Building_in_Pretoria.jpg/1280px-South_African_Reserve_Bank_Building_in_Pretoria.jpg" alt="مبنى بنك الاحتياطي لجنوب أفريقيا في بريتوريا" loading="lazy" />
+<figcaption>بنك الاحتياطي لجنوب أفريقيا في بريتوريا، مقر هيئة الرقابة الاحترازية التي أنشأها إصلاح «القمتين» عام 2017.<span class="credit">Raw stuff, <a href="https://commons.wikimedia.org/wiki/File:South_African_Reserve_Bank_Building_in_Pretoria.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 South Africa's banking sector is highly concentrated, with the "Big Five" (Standard Bank, FirstRand, Absa, Nedbank, and Capitec) controlling approximately 90% of banking assets. The Dedicated Banks Bill (2018, not yet enacted) would create a framework for lower-cost retail banking, while mutual banks operate under the Mutual Banks Act 124 of 1993.
 
@@ -118,6 +134,11 @@ Brazil's Central Bank (BCB), established by Law 4,595/1964 and granted formal au
 - **Open Finance**: Brazil's Open Finance framework, one of the most comprehensive globally, operates under Joint Resolution 1/2020 (CMN and BCB) with four phases mandating the sharing of product information, customer data, payment initiation, and insurance/investment/pension data. As of 2025, over 800 participating institutions share data covering over 30 million consenting customers through standardized APIs.
 - **Regulatory Sandbox**: BCB's sandbox framework (Resolution 29/2020) has run multiple cohorts testing innovations including tokenized assets, fractional real estate investment, and decentralized finance applications.
 - **Digital Real (Drex)**: The BCB's wholesale CBDC pilot, branded Drex, utilizes Hyperledger Besu (Ethereum-based) technology for tokenized asset settlement. The pilot involves 16 consortium groups and focuses on use cases including tokenized government bonds, trade finance, and interbank settlement.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_%2816607833736%29.jpg/1280px-Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_%2816607833736%29.jpg" alt="مقر البنك المركزي البرازيلي في برازيليا" loading="lazy" />
+<figcaption>البنك المركزي البرازيلي في برازيليا، الذي أطلق نظام الدفع الفوري «بيكس» عام 2020.<span class="credit">Senado Federal, <a href="https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_(16607833736).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### Mexico
 

@@ -4,7 +4,8 @@ name: "Endangered Species Protection: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Environmental Law", "Biodiversity Conservation", "Wildlife Protection"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Northern_Spotted_Owl.USFWS.jpg/1280px-Northern_Spotted_Owl.USFWS.jpg"
+imageCredit: "Hollingsworth, John and Karen; photo by USFS Region 5 (Pacific Southwest), <a href=\"https://commons.wikimedia.org/wiki/File:Northern_Spotted_Owl.USFWS.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Endangered_species"
 lastUpdated: "2026-03-11"
@@ -70,6 +71,11 @@ Species are listed as either "endangered" (in danger of extinction throughout al
 
 Federal agencies must consult with FWS/NMFS to ensure that any action they authorize, fund, or carry out is not likely to "jeopardize the continued existence" of a listed species or result in "destruction or adverse modification" of critical habitat. The consultation produces a Biological Opinion (BiOp) that may include an Incidental Take Statement authorizing limited take that is incidental to otherwise lawful activity.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Tellico_Dam.jpg/1280px-Tellico_Dam.jpg" alt="The Tellico Dam on the Little Tennessee River, halted in TVA v. Hill (1978)." loading="lazy" />
+<figcaption>The Tellico Dam on the Little Tennessee River, halted in TVA v. Hill (1978).<span class="credit">Tennessee Valley Authority, <a href="https://commons.wikimedia.org/wiki/File:Tellico_Dam.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Section 9 -- Take Prohibition
 
 The ESA defines "take" broadly to include "harass, harm, pursue, hunt, shoot, wound, kill, trap, capture, or collect, or to attempt to engage in any such conduct." The FWS regulation further defines "harm" to include significant habitat modification that kills or injures wildlife (50 C.F.R. 17.3).
@@ -77,6 +83,11 @@ The ESA defines "take" broadly to include "harass, harm, pursue, hunt, shoot, wo
 ### Landmark Cases
 
 **Tennessee Valley Authority v. Hill, 437 U.S. 153 (1978):** The Supreme Court halted construction of the nearly completed Tellico Dam to protect the snail darter, holding that the ESA's language was "the most comprehensive legislation for the preservation of endangered species ever enacted" and that courts had no discretion to balance economic costs against species preservation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8d/Percina_tanasi.jpg" alt="The snail darter (Percina tanasi), the endangered fish at the center of TVA v. Hill." loading="lazy" />
+<figcaption>The snail darter (Percina tanasi), the endangered fish at the center of TVA v. Hill.<span class="credit">US Fish and Wildlife Service, <a href="https://commons.wikimedia.org/wiki/File:Percina_tanasi.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Babbitt v. Sweet Home Chapter of Communities for a Great Oregon, 515 U.S. 687 (1995):** The Court upheld the FWS definition of "harm" as including significant habitat modification, affirming the broad scope of the take prohibition.
 
@@ -136,6 +147,11 @@ The Birds Directive protects all wild bird species naturally occurring in the EU
 ### CJEU Enforcement
 
 The CJEU has actively enforced the nature directives:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="The Court of Justice of the European Union in Luxembourg." loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Commission v. Ireland (C-418/04, 2007):** Ireland found in breach of the Habitats Directive for systematic failure to designate sufficient SACs and implement appropriate assessment requirements.
 

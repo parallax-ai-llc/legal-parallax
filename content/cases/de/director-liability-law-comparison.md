@@ -4,7 +4,8 @@ name: "Organhaftung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Gesellschaftsrecht", "Treuepflicht", "Corporate Governance"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/DelCourtChancery2022.jpg/1280px-DelCourtChancery2022.jpg"
+imageCredit: "Nolabob, <a href=\"https://commons.wikimedia.org/wiki/File:DelCourtChancery2022.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Directors%27_duties"
 lastUpdated: "2026-03-11"
@@ -46,6 +47,11 @@ Obwohl nicht kodifiziert, hat der Oberste Gerichtshof eine Business Judgment Rul
 ### Haftung gegenüber der Gesellschaft (Artikel 399)
 
 Artikel 399 bestimmt, dass Direktoren, die Gesetze oder Verordnungen, die Satzung oder Beschlüsse der Hauptversammlung verletzen, der Gesellschaft für die daraus entstehenden Schäden gesamtschuldnerisch haften. Diese Bestimmung ist die Grundlage für Aktionärsklagen nach Artikel 403.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Der Oberste Gerichtshof Südkoreas in Seocho-gu, Seoul" loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Südkoreas in Seocho-gu, Seoul<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Haftung gegenüber Dritten (Artikel 401)
 
@@ -97,6 +103,11 @@ Die deutsche Organhaftung ist bemerkenswert strenger als ihr amerikanisches Pend
 
 § 93 Abs. 2 Satz 2: **Beweislastumkehr:** "Ist streitig, ob sie die Sorgfalt eines ordentlichen und gewissenhaften Geschäftsleiters angewandt haben, so trifft sie die Beweislast." Diese Umkehr ist eines der strengsten Merkmale der deutschen Organhaftung.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg/1280px-Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg" alt="Der Bundesgerichtshof, dessen ARAG/Garmenbeck-Urteil (1997) die deutsche Business Judgment Rule prägte" loading="lazy" />
+<figcaption>Der Bundesgerichtshof, dessen ARAG/Garmenbeck-Urteil (1997) die deutsche Business Judgment Rule prägte<span class="credit">Kucharek, <a href="https://commons.wikimedia.org/wiki/File:Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Business Judgment Rule (§ 93 Abs. 1 Satz 2)
 
 Durch die UMAG-Reform von 2005 kodifiziert: "Eine Pflichtverletzung liegt nicht vor, wenn das Vorstandsmitglied bei einer unternehmerischen Entscheidung vernünftigerweise annehmen durfte, auf der Grundlage angemessener Information zum Wohle der Gesellschaft zu handeln." Diese Bestimmung, die von der amerikanischen Business Judgment Rule inspiriert ist, schafft einen sicheren Hafen für ehrliche Geschäftsentscheidungen, kehrt aber die Beweislast in Bezug auf die Einhaltung des Gesetzes nicht um.
@@ -120,6 +131,11 @@ Geschäftsführer von GmbHs und Vorstandsmitglieder von AGs müssen binnen drei 
 Die Richtlinie 2024/1760 führt Pflichten der Geschäftsleiter im Bereich der Nachhaltigkeit ein:
 
 **Artikel 26:** Geschäftsleiter von erfassten Unternehmen müssen die Nachhaltigkeits-Sorgfaltspflicht in ihre Unternehmensstrategie integrieren. Die Richtlinie schafft kein eigenständiges Haftungsregime für Geschäftsleiter, sondern verpflichtet die Mitgliedstaaten sicherzustellen, dass die bestehenden Sorgfaltspflichten der Geschäftsleiter Nachhaltigkeitserwägungen umfassen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Hemicycle_of_the_European_Parliament%2C_Strasbourg_2023_003.jpg/1280px-Hemicycle_of_the_European_Parliament%2C_Strasbourg_2023_003.jpg" alt="Das Europäische Parlament, das 2024 die Lieferketten-Richtlinie (CSDDD) verabschiedete" loading="lazy" />
+<figcaption>Das Europäische Parlament, das 2024 die Lieferketten-Richtlinie (CSDDD) verabschiedete<span class="credit">Sebastian Wallroth, <a href="https://commons.wikimedia.org/wiki/File:Hemicycle_of_the_European_Parliament,_Strasbourg_2023_003.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Restrukturierungsrichtlinie (2019/1023)
 

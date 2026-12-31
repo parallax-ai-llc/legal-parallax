@@ -4,7 +4,8 @@ name: "회복적 사법: 관할권별 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사소송", "대체적 분쟁해결", "피해자-가해자 조정"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/61/T%C3%A4ter-Opfer-Ausgleich_-_Cover.jpg"
+imageCredit: "Jonas E., <a href=\"https://commons.wikimedia.org/wiki/File:T%C3%A4ter-Opfer-Ausgleich_-_Cover.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Restorative_justice"
 lastUpdated: "2026-03-11"
@@ -178,6 +179,11 @@ Kerner, Marks, Schreckling의 연구에 따르면 TOA 참여자는 비교 집단
 - 제6조 (공정한 재판): 회복적 사법 과정이 공정한 재판을 받을 권리를 훼손해서는 안 된다
 - 제13조 (효과적 구제): 회복적 사법이 피해자의 효과적 구제에 대한 접근을 박탈해서는 안 된다
 - 제2조, 제3조 및 제8조에 따른 재판소의 피해자 보호 판례는 피해자의 역량을 강화하는 회복적 접근을 지지한다
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="유럽인권재판소 법정." loading="lazy" />
+<figcaption>유럽인권재판소 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

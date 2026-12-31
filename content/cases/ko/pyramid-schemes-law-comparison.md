@@ -4,7 +4,8 @@ name: "다단계 사기: 다국적 법률 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "소비자 보호법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Ponzi1920.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Ponzi1920.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pyramid_scheme"
 lastUpdated: "2026-03-16"
@@ -115,6 +116,11 @@ lastUpdated: "2026-03-16"
 
 **FTC v. Herbalife International of America, Inc. (Case No. 2:16-cv-05217, C.D. Cal., 2016):** FTC는 세계 최대 MLM 회사 중 하나인 허벌라이프에 대한 조사를 2억 달러 합의와 포괄적 사업 구조조정으로 종결하였다. FTC는 허벌라이프를 공식적으로 피라미드 사기로 지정하지 않았으나, 동의 명령은 허벌라이프가 모집이 아닌 소매 판매에 기초하여 보상하도록 보상 계획을 구조조정하고, 비참가자 소비자에 대한 소매 판매를 추적 및 검증하도록 요구하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/78/FTC_headquarters.jpg" alt="워싱턴 D.C.의 미국 연방거래위원회(FTC) 본부." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방거래위원회(FTC) 본부.<span class="credit">Postdlf, <a href="https://commons.wikimedia.org/wiki/File:FTC_headquarters.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **FTC v. Vemma Nutrition Company (Case No. 2:15-cv-01578, D. Ariz., 2015):** 법원은 Vemma가 참가자의 73%가 지불액 미만을 벌었고, 신규 모집자 구매가 수입의 대부분을 차지했으며, 참가자 소득이 소매 판매보다 주로 모집 규모와 연동된 불법 피라미드 사기라고 판단하였다. 법원은 2억 3,800만 달러의 환수를 명령하였다.
 
 **FTC v. AdvoCare International (2019):** AdvoCare는 FTC가 판매원의 72%가 소득이 없는 피라미드 사기로 운영되었다고 주장한 후 1억 5천만 달러를 지불하고 MLM에서 단일 단계 직접 판매로 전환하기로 합의하였다.
@@ -171,6 +177,11 @@ lastUpdated: "2026-03-16"
 
 **European Kings Club (1994년):** 독일 최대 피라미드 사기 중 하나로, 독일, 오스트리아, 스위스의 투자자들로부터 약 10억 독일마르크(약 5억 유로)를 모집하였다. 설립자 다마라 베르트게스와 한스 귄터 슈파히톨츠가 사기죄로 유죄판결을 받아 징역형을 선고받았다. 이 사건은 EU 내 국경 간 집행 협력의 강화로 이어졌다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="카를스루에의 독일 연방대법원(BGH)." loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH).<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **S&K 그룹 (2013년):** 프랑크푸르트에 본거지를 둔 부동산 투자 사기로 11,000명의 투자자로부터 약 2억 4천만 유로를 모집하였다. 가중 사기(StGB 제263조 제3항)로 기소되어 설립자들은 8년 6개월의 징역형을 선고받았다. 연방대법원(BGH)은 **BGH 1 StR 508/16 (2018)**에서 유죄판결을 확인하며, 폰지 구조의 투자 사기가 형사 사기를 구성한다고 판시하였다.
 
 **OneCoin (2017-2023년):** 루자 이그나토바("암호화폐 여왕")가 설립한 암호화폐 폰지 사기 OneCoin은 독일에서 상당한 규모의 운영을 하였다. 빌레펠트의 독일 검찰이 StGB 제263조와 UWG 제16조 제2항에 따라 다수의 OneCoin 홍보자를 유죄판결하였다. 전 세계 추정 총 손실액은 40억 달러를 초과하였다.
@@ -196,6 +207,11 @@ lastUpdated: "2026-03-16"
 ### 유럽인권협약
 
 유럽인권재판소는 주로 재산권 보호와 공정한 재판을 받을 권리를 통해 피라미드 사기 맥락에 관여한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **제1의정서 제1조 (재산 보호):**
 국가는 시민의 재산을 사기적 구조로부터 보호하는 규제 및 집행 체계를 유지할 적극적 의무가 있다. **Zolotas v. Greece (No. 2) (Application No. 66610/09, 2013년 6월 29일)**에서 법원은 국가가 금융기관을 적절히 규제하지 못한 것이 재산 보호 의무와 관련될 수 있음을 인정하였다.

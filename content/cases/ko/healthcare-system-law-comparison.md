@@ -4,7 +4,8 @@ name: "의료 시스템: 관할권 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["사회복지", "의료법", "헌법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Obama_signs_health_care-20100323.jpg"
+imageCredit: "Pete Souza, <a href=\"https://commons.wikimedia.org/wiki/File:Obama_signs_health_care-20100323.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Health_care_system"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-11"
 
 **헌법재판소 결정 2003헌바71 (2005):** 법원은 의무적 보험료 요건을 포함한 국민건강보험의 강제 가입 성격이 재산권(제23조)이나 계약의 자유를 침해하지 않는다고 판결했으며, 이 시스템이 국가의 건강 보호 의무(제36조제3항)에 따른 보편적 의료 접근이라는 필수적 공익에 기여한다고 했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="서울 재동의 헌법재판소." loading="lazy" />
+<figcaption>서울 재동의 헌법재판소.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ### 과제
 
 보편적 보장과 신속한 접근에도 불구하고, 한국은 다른 보편적 시스템에 비해 상대적으로 높은 자부담 비용, 도시 지역에 의사 집중, 급속한 고령화(2050년까지 고령자 40% 전망), OECD 국가 중 가장 낮은 병상 점유율과 동시에 1인당 가장 높은 병상 수 등의 과제에 직면해 있다.
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-11"
 - 개인 가입 의무(2017년 세제개혁법에 의해 위반 벌금 0달러로 감소)
 - 50인 이상 정규직 기업의 고용주 의무
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Hubert_H._Humphrey_Building.jpg/1280px-Hubert_H._Humphrey_Building.jpg" alt="워싱턴 D.C.의 미국 보건복지부 본부, 휴버트 H. 험프리 빌딩." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 보건복지부 본부, 휴버트 H. 험프리 빌딩.<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Hubert_H._Humphrey_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 주요 대법원 판결
 
 | 판례 | 연도 | 판결 |
@@ -89,6 +100,11 @@ lastUpdated: "2026-03-11"
 | NFIB v. Sebelius | 2012 | ACA 개인 의무 세금으로서 합헌; Medicaid 확대 강제 불가 |
 | King v. Burwell | 2015 | ACA 보조금 연방 및 주(州) 거래소 모두에서 이용 가능 |
 | California v. Texas | 2021 | 의무 위반 벌금 0달러 이후 ACA 이의제기자 원고적격 부족 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="NFIB v. Sebelius(2012) 등에서 건강보험개혁법(ACA)을 유지한 미국 연방대법원." loading="lazy" />
+<figcaption>NFIB v. Sebelius(2012) 등에서 건강보험개혁법(ACA)을 유지한 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 무보험 인구
 
@@ -132,6 +148,11 @@ ACA의 보장 확대에도 불구하고, 약 2,500만 명이 무보험 상태이
 
 **BVerfGE 115, 25 (2005) -- 니콜라우스 판결:** 법원은 기본법 제2조(2)(신체적 완전성에 대한 권리)가 사회국가 원칙(제20조(1))과 함께 법정 건강보험이 전통적으로 승인된 치료가 없는 경우에도 치료적 효과의 상당한 가능성이 있다면 생명을 위협하는 질환에 대한 치료를 보장하도록 요구한다고 판결했다. 이 판결은 생명을 위협하는 상황에서 의료 보장의 헌법적 최저 기준을 확립했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="카를스루에의 독일 연방헌법재판소(Bundesverfassungsgericht)." loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소(Bundesverfassungsgericht).<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU
 
 ### ECHR 판례
@@ -143,6 +164,11 @@ ACA의 보장 확대에도 불구하고, 약 2,500만 명이 무보험 상태이
 **N. v. United Kingdom (신청 번호 26565/05, 대재판부, 2008년 5월 27일):** 대재판부는 HIV 양성인 개인을 의료 치료가 덜 이용 가능한 우간다로 추방하는 것이, 신청인이 "위독한 상태"이고 추방이 심각하고 급격하며 돌이킬 수 없는 악화를 초래하지 않는 한, 제3조를 위반하지 않는다고 판결했다. 이는 의료 접근에 기반한 제3조 청구에 높은 한도를 확립했다.
 
 **Paposhvili v. Belgium (신청 번호 41738/10, 대재판부, 2016년 12월 13일):** 대재판부는 N. v. UK의 한도를 상당히 낮추어, 중병 환자의 퇴거가 "건강 상태의 심각하고 급격하며 돌이킬 수 없는 악화로 인한 극심한 고통 또는 기대수명의 현저한 감소"에 노출시킬 것이라고 믿을 실질적 근거가 존재하는 경우 제3조가 관여할 수 있다고 판결했다. 국가는 수용국에서의 치료 이용 가능성과 접근성을 평가해야 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 대법정." loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 대법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU 국경 간 의료 지침 2011/24/EU
 

@@ -4,7 +4,8 @@ name: "충분한 설명에 입각한 동의: 다관할권 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["의료법", "의료윤리", "환자 권리"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/Doctors%27_trial%2C_Nuremberg%2C_1946%E2%80%931947.jpg"
+imageCredit: "US Army photographers, <a href=\"https://commons.wikimedia.org/wiki/File:Doctors%27_trial,_Nuremberg,_1946%E2%80%931947.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Informed_consent"
 lastUpdated: "2026-03-11"
@@ -120,6 +121,11 @@ lastUpdated: "2026-03-11"
 
 민법 제630h조(2)는 적절한 충분한 설명에 입각한 동의에 대한 입증책임을 치료자(의사/병원)에게 부과한다. 의사가 충분한 설명에 입각한 동의가 적절히 취득되었음을 입증할 수 없는 경우, 동의가 부재한 것으로 추정되며, 치료가 의학적으로 적합하고 적절히 수행되었는지 여부와 관계없이 상해(Korperverletzung)를 구성한다. 이 입증책임 배분은 전 세계적으로 가장 환자에게 유리한 것 중 하나이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="카를스루에의 독일 연방대법원" loading="lazy" />
+<figcaption>적법한 설명의 입증책임을 의사에게 지우는 의료책임 판례를 형성한 카를스루에의 연방대법원(BGH).<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 가정적 동의(Hypothetische Einwilligung)
 
 연방대법원은 항변으로서의 가정적 동의(hypothetische Einwilligung) 원칙을 발전시켰다. 충분한 설명에 입각한 동의가 흠결된 경우, 의사는 완전한 공개가 이루어졌더라도 환자가 동의하였을 것이라고 주장할 수 있다. 그러나 환자는 이 항변을 배척하기 위해 "진정한 결정적 갈등"(echter Entscheidungskonflikt) -- 잠재적으로 거부할 수 있는 그럴듯한 이유 -- 만을 제시하면 되며, 이는 의도적으로 낮은 기준이다.
@@ -131,6 +137,11 @@ lastUpdated: "2026-03-11"
 1997년 4월 4일 서명을 위해 개방된 인권 및 생의학 협약(오비에도 협약)은 충분한 설명에 입각한 동의를 생의학법의 기본 원칙으로 확립한다:
 
 **제5조 -- 일반 규칙:** "보건 분야의 개입은 관련 당사자가 자유롭고 충분한 정보에 입각한 동의를 한 후에만 수행할 수 있다. 이 사람에게는 개입의 목적과 성격, 그 결과와 위험에 관한 적절한 정보가 사전에 제공되어야 한다. 관련 당사자는 언제든지 자유롭게 동의를 철회할 수 있다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="스트라스부르의 유럽평의회 본부(Palais de l'Europe)" loading="lazy" />
+<figcaption>1997년 인권과 생물의학에 관한 오비에도 협약을 채택한 유럽평의회의 본부(Palais de l'Europe).<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **제6조 -- 동의능력이 없는 자의 보호:** 미성년자와 능력이 없는 성인에 대한 보호 장치를 규정하며, 법률이 정하는 대리인, 기관 또는 당국의 인가를 요구하고, 개인이 인가 절차에 가능한 최대한 참여할 것을 규정한다.
 
@@ -147,6 +158,11 @@ lastUpdated: "2026-03-11"
 **Y.F. 대 터키(신청 번호 24209/94, 2003년 7월 22일 판결):** 법원은 구금자에 대해 동의 없이 시행된 부인과 검사가 제8조를 위반한다고 판시하였다. 이 판결은 동의 없는 의료적 개입이 제8조로 보호되는 신체적 완전성에 대한 침해를 구성함을 확인하였다.
 
 **Csoma 대 루마니아(신청 번호 8759/05, 2013년 1월 15일 판결):** 법원은 임산부가 적절한 충분한 설명에 입각한 동의 없이 침습적 시술을 받은 경우 제8조 위반을 인정하였다. 이 판결은 임산부가 임신 중 의료적 개입에 관한 완전한 충분한 설명에 입각한 동의 권리를 보유함을 강조하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="유럽인권재판소 법정" loading="lazy" />
+<figcaption>충분한 설명에 근거한 동의 없는 의료행위를 제8조의 사생활 간섭으로 보는 유럽인권재판소.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

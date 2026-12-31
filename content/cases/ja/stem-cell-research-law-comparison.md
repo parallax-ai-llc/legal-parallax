@@ -4,7 +4,8 @@ name: "幹細胞研究：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["医療法", "生命倫理", "研究規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Human_embryonic_stem_cell_colony_phase.jpg"
+imageCredit: "Id711 at English Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Human_embryonic_stem_cell_colony_phase.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stem_cell_laws"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の幹細胞研究規制は、2004年に最初に制定され、2005年の黄禹錫スキャンダルを受けて包括的に改正され、2008年および2012年にさらなる大幅改正が行われた生命倫理および安全に関する法律（생명윤리 및 안전에 관한 법률）によって規律されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Hwang_Woo-suk_%283%C3%974_cropped%29.jpg" alt="2005年の幹細胞研究捏造事件で韓国の生命倫理法強化のきっかけとなった黄禹錫(ファン・ウソク)。" loading="lazy" />
+<figcaption>2005年の幹細胞研究捏造事件で韓国の生命倫理法強化のきっかけとなった黄禹錫(ファン・ウソク)。<span class="credit">MBC PD수첩, <a href="https://commons.wikimedia.org/wiki/File:Hwang_Woo-suk_(3%C3%974_cropped).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **主要な禁止事項：**
 - 生殖目的のヒトクローニング（第11条）：体細胞核移植によるヒト個体の作成は禁止されている。
@@ -67,6 +73,11 @@ lastUpdated: "2026-03-11"
 
 米国には幹細胞研究を規律する包括的な連邦法が存在しない。規制は行政政策、歳出法案の附帯条項、連邦機関のガイドラインおよび州法の組み合わせを通じて行われている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/62/President_Barack_Obama_signs_Executive_Order_on_Stem_Cell_Research.jpg" alt="2009年、ブッシュ政権期の幹細胞研究への連邦助成制限を解除する大統領令13505号に署名するオバマ大統領。" loading="lazy" />
+<figcaption>2009年、ブッシュ政権期の幹細胞研究への連邦助成制限を解除する大統領令13505号に署名するオバマ大統領。<span class="credit">Chuck Kennedy, White House photographer, <a href="https://commons.wikimedia.org/wiki/File:President_Barack_Obama_signs_Executive_Order_on_Stem_Cell_Research.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Dickey-Wicker修正条項（1996年）：** 1996年以来、保健福祉省歳出法案に毎年附帯されているこの条項は、「(1)研究目的でのヒト胚の作成、または(2)ヒト胚が破壊、廃棄、または子宮内の胎児に対する研究で許容されるものを超える損傷もしくは死亡のリスクに故意にさらされる研究」への連邦資金助成を禁止している。この規定は胚性幹細胞研究を禁止するものではないが、胚の破壊への連邦資金の使用を禁止している。
 
 **大統領政策の変遷：**
@@ -98,6 +109,11 @@ FDAは幹細胞を基盤とする製品を公衆衛生サービス法および�
 ### 法的枠組み
 
 ドイツは西側諸国で最も制限的な幹細胞研究体制のひとつを維持しており、これはナチス時代の医学実験の歴史的経験に根ざした生命倫理問題に対する同国の特別な感受性を反映している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Wedding_Nordufer_Robert_Koch_Institut.jpg/1280px-Wedding_Nordufer_Robert_Koch_Institut.jpg" alt="幹細胞法(Stammzellgesetz)に基づきES細胞株の輸入を許可するベルリンのロベルト・コッホ研究所。" loading="lazy" />
+<figcaption>幹細胞法(Stammzellgesetz)に基づきES細胞株の輸入を許可するベルリンのロベルト・コッホ研究所。<span class="credit">Fridolin freudenfett (Peter Kuley), <a href="https://commons.wikimedia.org/wiki/File:Wedding_Nordufer_Robert_Koch_Institut.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **胚保護法（Embryonenschutzgesetz、ESchG、1990年）：**
 
@@ -133,6 +149,11 @@ RKIは幹細胞法のライセンス手続を管理している。研究者はES
 ### EU基本権憲章
 
 EU憲章第3条第2項は「医学および生物学の分野において、特に以下が尊重されなければならない：…(d)ヒトの生殖目的のクローニングの禁止」と規定している。この規定は生殖目的のクローニングに対する最低限のEU全体の禁止を定めているが、治療的クローニングまたは胚性幹細胞研究には言及していない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所。Brüstle v. Greenpeace(2011年)はヒト胚の破壊を要する発明を特許の対象から除外した。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。Brüstle v. Greenpeace(2011年)はヒト胚の破壊を要する発明を特許の対象から除外した。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Horizon Europe研究資金助成
 

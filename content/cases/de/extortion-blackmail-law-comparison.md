@@ -4,7 +4,8 @@ name: "Erpressung & Nötigung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Strafrecht", "Eigentumsdelikte", "Nötigung"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1280px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg"
+imageCredit: "ajay_suresh, <a href=\"https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Extortion"
 lastUpdated: "2026-03-11"
@@ -101,6 +102,11 @@ Die Erpressungs- und Blackmail-Gesetze der Staaten variieren erheblich:
 
 **Evans v. United States, 504 U.S. 255 (1992):** Der Supreme Court entschied, dass eine affirmative Handlung der Veranlassung durch einen öffentlichen Bediensteten kein erforderliches Element der Erpressung "unter dem Deckmantel offizieller Rechte" nach dem Hobbs Act ist. Ein öffentlicher Bediensteter, der passiv ein Bestechungsgeld annimmt, kann wegen Erpressung verurteilt werden. Diese Entscheidung erweiterte die Reichweite des Hobbs Act als Instrument gegen öffentliche Korruption erheblich.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Der Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Der Supreme Court der Vereinigten Staaten in Washington, D.C.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Sekhar v. United States, 570 U.S. 729 (2013):** Das Gericht entschied einstimmig, dass der Versuch, eine Person zur Empfehlung einer Investition zu zwingen, keine Erpressung nach dem Hobbs Act darstellt, weil die Empfehlung des General Counsel kein "erlangbares Eigentum" war, das von einer Person auf eine andere übertragen werden konnte. Richter Scalia, der für die Mehrheit schrieb, stützte sich auf die Common-Law-Tradition, um die Bedeutung von "Eigentum erlangen" einzuschränken.
 
 **Scheidler v. National Organization for Women, Inc., 537 U.S. 393 (2003):** Das Gericht entschied, dass der Hobbs Act erfordert, dass der Angeklagte tatsächlich Eigentum erlangt oder zu erlangen versucht, und dass die bloße Beeinträchtigung oder Entziehung von Eigentumsrechten nicht ausreicht. Dies schränkte die Anwendung des Hobbs Act in protestbezogenen Fällen ein.
@@ -141,6 +147,11 @@ Wer die Erpressung durch Gewalt gegen eine Person oder unter Anwendung von Drohu
 
 Der BGH hat sich mit der Grenze zwischen legitimem Druck in Handelsstreitigkeiten und krimineller Erpressung befasst. In Fällen, in denen Gläubiger drohen, das Verhalten von Schuldnern aufzudecken, sofern keine Zahlung erfolgt, wendet das Gericht den Verwerflichkeitstest an: Wenn die Aufdeckung des Verhaltens in einem vernünftigen Verhältnis zur geltend gemachten Schuld steht, kann die Drohung rechtmäßig sein. Wenn die Drohung jedoch im Verhältnis zur Forderung unverhältnismäßig ist oder mit dem zugrunde liegenden Streit nichts zu tun hat, stellt sie kriminelle Erpressung dar.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="Das Erbgroßherzogliche Palais in Karlsruhe, Sitz des Bundesgerichtshofs." loading="lazy" />
+<figcaption>Das Erbgroßherzogliche Palais in Karlsruhe, Sitz des Bundesgerichtshofs.<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 Deutsche Gerichte haben sich auch umfassend mit digitaler Erpressung befasst und § 253 auf Ransomware-Angriffe und Online-Sextortion-Schemata angewandt. Das Bundesamt für Sicherheit in der Informationstechnik (BSI) hat erhebliche Zunahmen bei Cybererpressungsfällen gemeldet, was zu verstärkter Ermittlungszusammenarbeit unter dem Europäischen Zentrum zur Bekämpfung der Cyberkriminalität (EC3) von Europol führte.
 
 ## EMRK & EU
@@ -148,6 +159,11 @@ Deutsche Gerichte haben sich auch umfassend mit digitaler Erpressung befasst und
 ### EMRK-Rahmen
 
 Die Europäische Menschenrechtskonvention kriminalisiert Erpressung oder Nötigung nicht direkt, aber etabliert einen Rechterahmen, der den Mitgliedstaaten sowohl beim Schutz der Opfer als auch bei der Gewährleistung der fairen Behandlung der Angeklagten Verpflichtungen auferlegt:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte." loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Artikel 3 — Verbot der Folter und unmenschlicher Behandlung:**
 Staaten tragen positive Verpflichtungen, Einzelpersonen vor zwanghaftem kriminellem Verhalten zu schützen, das die Schwelle der unmenschlichen oder erniedrigenden Behandlung erreicht. Wenn Erpressung anhaltenden psychologischen Druck, Drohungen mit Gewalt oder Ausnutzung der Verwundbarkeit beinhaltet, kann das Versäumnis des Staates, solches Verhalten zu verhindern oder zu untersuchen, die Haftung nach Artikel 3 auslösen.

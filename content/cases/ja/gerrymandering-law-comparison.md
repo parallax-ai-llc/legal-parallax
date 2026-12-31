@@ -4,7 +4,8 @@ name: "ゲリマンダリング：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["選挙法", "憲法", "民主主義理論"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/The_Gerry-Mander_Edit.png/1280px-The_Gerry-Mander_Edit.png"
+imageCredit: "Elkanah Tisdale (1771-1835), <a href=\"https://commons.wikimedia.org/wiki/File:The_Gerry-Mander_Edit.png\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gerrymandering"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-11"
 
 **決定95HunMa224（1995年）：** 裁判所は初めて議席配分の不均衡に対処し、最大・最小選挙区間の人口比が4:1を超えた場合に選挙の平等の違反を認定した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="選挙区間の許容人口偏差を段階的に厳しくしてきた韓国憲法裁判所。" loading="lazy" />
+<figcaption>選挙区間の許容人口偏差を段階的に厳しくしてきた韓国憲法裁判所。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **決定2001HunMa560（2001年）：** 裁判所は許容される最大人口偏差を3:1と設定し（後に厳格化）、より高い平等を達成するための再画定を要求した。
 
 **決定2012HunMa192（2014年）：** 許容される最大人口偏差を2:1に厳格化した画期的な決定（各選挙区は全国平均選挙区人口の33.3パーセント以内でなければならない）。この決定は大幅な再画定を要求し、著しく不均衡な農村選挙区を複数消滅させた。
@@ -74,6 +80,11 @@ lastUpdated: "2026-03-11"
 
 米国はあらゆる民主主義国家の中で最も広範かつ争われている選挙区画定の状況を有する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Elbridge-gerry-painting.jpg/960px-Elbridge-gerry-painting.jpg" alt="1812年の区割りで「ゲリマンダー」の語源となったマサチューセッツ州知事エルブリッジ・ゲリー。" loading="lazy" />
+<figcaption>1812年の区割りで「ゲリマンダー」の語源となったマサチューセッツ州知事エルブリッジ・ゲリー。<span class="credit">James Bogle, <a href="https://commons.wikimedia.org/wiki/File:Elbridge-gerry-painting.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **憲法上の枠組み：**
 - 第1条第2節：下院議員は人口に基づいて各州に配分される（10年国勢調査）
 - 第1条第4節（選挙条項）：「上院議員及び下院議員の選挙を行う時、場所及び方法は、各州の立法府がこれを定める。但し、連邦議会は、上院議員の選挙の場所に関する場合を除き、何時でも法律をもってこれらの規定を制定し又は変更することができる」
@@ -82,6 +93,11 @@ lastUpdated: "2026-03-11"
 ### 最高裁判所判例
 
 **Baker v. Carr, 369 U.S. 186 (1962)：** 議席配分の不均衡に関する申立ては平等保護条項の下で司法判断適合であるとし、政治的問題の法理の従前の適用を覆した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Rucho v. Common Cause（2019年）で党派的ゲリマンダーは司法判断になじまないとした合衆国最高裁判所。" loading="lazy" />
+<figcaption>Rucho v. Common Cause（2019年）で党派的ゲリマンダーは司法判断になじまないとした合衆国最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Reynolds v. Sims, 377 U.S. 533 (1964)：** 「一人一票」――州議会の両院は人口に基づいて議席配分されなければならない。
 
@@ -144,6 +160,11 @@ lastUpdated: "2026-03-11"
 - 選挙区の境界が一方の政党に有利に画定されたとしても、連邦議会の総議席は比例配分される
 - 超過議席（Überhangmandate）――政党が比例配分の持分を超えて選挙区議席を獲得した場合――は2013年の改革以降、追加の調整議席（Ausgleichsmandate）を通じて完全に補正されるようになった
 - 2023年の改革（2025年選挙から適用）は超過議席と調整議席を完全に廃止し、連邦議会を630議席に上限設定し、「第2票カバー」要件を通じて選挙区に基づく歪みを排除した
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="小選挙区比例代表併用制で議席が比例配分される連邦議会が置かれたベルリンの帝国議会議事堂。" loading="lazy" />
+<figcaption>小選挙区比例代表併用制で議席が比例配分される連邦議会が置かれたベルリンの帝国議会議事堂。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **BVerfGE 130, 212（2012年、負の投票価値）：** 裁判所は、当時の選挙法がある州でより多くの票を得た政党が逆説的に全国レベルで議席を失う負の投票価値（negatives Stimmgewicht）を生み出すとして、これを違憲と判断した。裁判所は選挙制度が比例代表の原則に合致した結果を生み出すことを要求した。
 

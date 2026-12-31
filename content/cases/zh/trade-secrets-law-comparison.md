@@ -4,7 +4,8 @@ name: "商业秘密：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["知识产权", "商法", "劳动法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Waymo_self-driving_car_front_view.gk.jpg/1280px-Waymo_self-driving_car_front_view.gk.jpg"
+imageCredit: "Grendelkhan, <a href=\"https://commons.wikimedia.org/wiki/File:Waymo_self-driving_car_front_view.gk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trade_secret"
 lastUpdated: "2026-03-11"
@@ -145,6 +146,11 @@ GeschGehG要求德国雇主重新评估其对员工保密的方法。该法的�
 ### CJEU商业秘密判例法
 
 CJEU已开始根据该指令制定商业秘密判例法。在Roquette Frères SA (Case C-694/20, 2022)中，法院处理了商业秘密保护与法庭文件访问之间的关系，认为国家法院在决定是否披露法庭文件中包含的商业秘密时，必须在商业秘密保护与有效司法保护权之间取得平衡。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="卢森堡的欧盟法院" loading="lazy" />
+<figcaption>卢森堡的欧盟法院<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 与举报人指令的关系
 

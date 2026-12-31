@@ -4,7 +4,8 @@ name: "种族歧视：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["宪法", "人权", "平等法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg/1280px-Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg"
+imageCredit: "Cecil Stoughton, White House Press Office (WHPO), <a href=\"https://commons.wikimedia.org/wiki/File:Lyndon_Johnson_signing_Civil_Rights_Act,_July_2,_1964.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Racial_discrimination"
 lastUpdated: "2026-03-11"
@@ -78,11 +79,21 @@ lastUpdated: "2026-03-11"
 | Fair Housing Act (Title VIII) | 1968 | 基于种族、肤色、国籍的住房歧视 |
 | Section 1983 (42 U.S.C.) | 1871 | 以州法名义剥夺权利的民事诉讼 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/March_on_Washington_edit.jpg" alt="1963年华盛顿大游行，为1964年《民权法案》的通过积聚了压力。" loading="lazy" />
+<figcaption>1963年华盛顿大游行，为1964年《民权法案》的通过积聚了压力。<span class="credit">Warren K. Leffler, <a href="https://commons.wikimedia.org/wiki/File:March_on_Washington_edit.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 最高法院判例
 
 最高法院对种族问题的处理方式经历了重大演变：
 
 **Brown v. Board of Education, 347 U.S. 483 (1954)：** 推翻了公立学校中的种族隔离，否定了Plessy v. Ferguson（1896年）案及"隔离但平等"原则。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Warren_Court_1953.jpg" alt="作出布朗诉教育委员会案（1954年）判决的沃伦法院。" loading="lazy" />
+<figcaption>作出布朗诉教育委员会案（1954年）判决的沃伦法院。<span class="credit">United Press International telephoto, <a href="https://commons.wikimedia.org/wiki/File:Warren_Court_1953.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Griggs v. Duke Power Co., 401 U.S. 424 (1971)：** 确立了Title VII下的差别影响理论，裁定表面上中立但对少数族裔产生不成比例影响的雇佣行为，在缺乏商业必要性的情况下属于违法。
 
@@ -131,6 +142,11 @@ lastUpdated: "2026-03-11"
 
 德国的罗姆人和辛提人社区在住房、教育和就业方面面临持续歧视。德国辛提人和罗姆人中央理事会（Zentralrat Deutscher Sinti und Roma）为社区权利进行倡导。德国于1982年正式承认对纳粹时代罗姆人种族灭绝（Porajmos）负有责任。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Berlin_Sinta_and_Roma_memorial_2014-2.jpg/1280px-Berlin_Sinta_and_Roma_memorial_2014-2.jpg" alt="柏林纳粹时期遇害辛提人和罗姆人纪念碑。" loading="lazy" />
+<figcaption>柏林纳粹时期遇害辛提人和罗姆人纪念碑。<span class="credit">Mike Peel, <a href="https://commons.wikimedia.org/wiki/File:Berlin_Sinta_and_Roma_memorial_2014-2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权公约与欧盟
 
 ### 欧盟种族平等指令（2000/43/EC）
@@ -146,6 +162,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院关键判例
 
 **Nachova and Others v. Bulgaria（申请号43577/98和43579/98，大法庭，2005年）：** 大法庭裁定，当一人被国家工作人员杀害且有证据表明存在种族动机时，国家承担证明其使用武力并非出于种族动机的举证责任。该案涉及两名罗姆族男子被军事警察杀害。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **D.H. and Others v. Czech Republic（申请号57325/00，大法庭，2007年）：** 裁定将罗姆族儿童不成比例地安置到特殊学校构成间接种族歧视，确立了统计证据足以建立间接歧视的初步证据案件。
 

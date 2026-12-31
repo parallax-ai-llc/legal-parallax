@@ -4,7 +4,8 @@ name: "伝統的知識の保護：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "先住民族の権利"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Neem_tree_with_neem_fruits.jpg/1280px-Neem_tree_with_neem_fruits.jpg"
+imageCredit: "Mukesh721, <a href=\"https://commons.wikimedia.org/wiki/File:Neem_tree_with_neem_fruits.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Traditional_knowledge"
 lastUpdated: "2026-03-16"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-16"
 ### 韓国伝統医学（한의학）
 
 韓国伝統医学は、正式に制度化された伝統的知識の形態として独自の地位を占めている。医療法（의료법）に基づき、韓医師（한의사）は西洋医学の実践者と同等の正規の教育、免許付与、規制を受ける。韓方薬育成法（한의약 육성법、2003年）は韓国伝統医学の研究、開発、産業化を特に推進している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/77/Dongibogam.jpg" alt="東医宝鑑" loading="lazy" />
+<figcaption>ユネスコ記憶遺産に登録された韓医学の古典『東医宝鑑』(1613年)。<span class="credit">en:Heo Jun, <a href="https://commons.wikimedia.org/wiki/File:Dongibogam.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **韓国伝統的知識データベース：** KIPOはインドの伝統的知識デジタルライブラリ（TKDL）をモデルとした伝統的知識データベースを開発し、東医宝鑑（동의보감、1613年）や郷薬集成方（향약집성방、1433年）などの古典的文献からの韓国伝統医学の処方（처방）を文書化している。このデータベースは、TKを特許審査官にとってアクセス可能な先行技術とすることにより、伝統的知識に対する誤った特許付与を防止するための防御的手段として機能している。
 
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-16"
 
 ドイツは欧州特許庁（EPO）を受け入れており、EPOは伝統的知識データベースをその先行技術調査ツールに統合してきた。EPOの審査ガイドライン（パートG、第IV章）は、新規性および進歩性の評価における伝統的知識の考慮に取り組んでおり、EPOは世界知的所有権機関やインド政府を含む機関と連携し、審査官の調査のためのTKデータベースへのアクセスを提供している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/European_Patent_Office_Munich.jpg/1280px-European_Patent_Office_Munich.jpg" alt="ミュンヘンの欧州特許庁" loading="lazy" />
+<figcaption>伝統的知識データベースを先行技術として調査するミュンヘンの欧州特許庁。<span class="credit">Kārlis Dambrāns, <a href="https://commons.wikimedia.org/wiki/File:European_Patent_Office_Munich.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 文化遺産と無形遺産
 
 ドイツのKulturgutschutzgesetz（KGSG、文化財保護法、2016年）は主に有形の文化財に取り組んでいるが、伝統的知識体系を体現する物品やコレクションの保護を通じて伝統的知識と交差している。ドイツはユネスコ無形文化遺産保護条約（2003年）の締約国であり、伝統工芸、農業慣行、民間医療の伝統を含む無形文化遺産の全国的な目録を作成している。
@@ -120,6 +131,11 @@ EUバイオテクノロジー指令はバイオテクノロジーに関する発
 
 **2024年WIPO遺伝資源に関する外交会議：** 2024年5月のジュネーブでの外交会議は、請求された発明がこれらの資源に基づく場合に特許出願人が遺伝資源および遺伝資源に関連する伝統的知識の原産国または出所を開示することを要求する新条約を採択した。20年以上にわたって交渉されたこの画期的な条約は、特許制度を遺伝資源のアクセスと利益配分の義務に直接関連付ける最初の国際文書である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/WIPO_Headquarters_in_Autumn.jpg/1280px-WIPO_Headquarters_in_Autumn.jpg" alt="ジュネーヴの世界知的所有権機関本部" loading="lazy" />
+<figcaption>2024年の外交会議で遺伝資源・伝統的知識条約を採択したジュネーヴのWIPO本部。<span class="credit">Emmanuel Berrod, <a href="https://commons.wikimedia.org/wiki/File:WIPO_Headquarters_in_Autumn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### ECHRと先住民の文化的権利
 
 ECHRは伝統的知識に関する特定の規定を含んでいないが、欧州人権裁判所は既存の条約上の権利に基づき関連する問題に取り組んできた：
@@ -127,6 +143,11 @@ ECHRは伝統的知識に関する特定の規定を含んでいないが、欧�
 **G. and E. v. Norway (Application No. 9278/81, 1983):** 委員会は、サーミ人の伝統的な生活様式が第8条（私的生活および家族生活の尊重の権利）の適用範囲に該当し得ることを認めた。
 
 **Handolsdalen Sami Village v. Sweden (Application No. 39013/04, 2010):** 裁判所は、トナカイ放牧の権利に関する手続において、土地管理の伝統的知識を体現するトナカイ放牧権に関するサーミ人の権利に取り組み、第6条（公正な裁判を受ける権利）の違反を認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Reindeer_herding.jpg/1280px-Reindeer_herding.jpg" alt="サーミのトナカイ放牧" loading="lazy" />
+<figcaption>ノルウェー・スウェーデンに関するストラスブールの事件で扱われたサーミの伝統的生業、トナカイ放牧。<span class="credit">Mats Andersson, <a href="https://commons.wikimedia.org/wiki/File:Reindeer_herding.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Muonio Sami Village v. Sweden (Application No. 28222/18):** 近年の事件は、第8条および議定書第1条第1条（財産の保護）を含め、先住民の伝統的慣行と条約上の権利の交差をさらに探求してきた。
 

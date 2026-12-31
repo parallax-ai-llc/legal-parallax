@@ -4,7 +4,8 @@ name: "条约执行：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["国际法", "宪法", "外交关系"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Friedenspalast_Den_Haag_(100MP).jpg/1280px-Friedenspalast_Den_Haag_(100MP).jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:Friedenspalast_Den_Haag_(100MP).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treaty"
 lastUpdated: "2026-03-11"
@@ -65,6 +66,11 @@ lastUpdated: "2026-03-11"
 
 **Medellín v. Texas, 552 U.S. 491 (2008)：** 最高法院判决，国际法院在Avena案（涉及《维也纳领事关系公约》下的领事通知权利）的判决以及总统指示州法院遵守国际法院判决的行政备忘录均不可作为可直接执行的联邦法律。法院认定，国际法院的判决不可自动执行，且总统无权单方面将非自动执行的条约义务转化为有约束力的国内法。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>在Medellín v. Texas(2008)案中认定国际法院Avena判决不能直接执行的美国最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 条约终止
 
 哪一部门拥有终止条约权力的问题在宪法上仍未解决。在Goldwater v. Carter, 444 U.S. 996 (1979)案中，最高法院驳回了对卡特总统单方面终止与台湾的《共同防御条约》的挑战，多数意见认为该案构成不可裁决的政治问题。此后，总统们已多次单方面终止条约（例如，2019年美国退出《中导条约》和2020年退出《开放天空条约》）。
@@ -90,6 +96,11 @@ lastUpdated: "2026-03-11"
 
 联邦宪法法院2004年10月14日的标志性判决（2 BvR 1481/04）——Görgülü案——确立了德国法院在解释国内法时有义务考虑《欧洲人权公约》和欧洲人权法院的判例法。法院认为，虽然《欧洲人权公约》具有普通联邦法律的位阶，但国际法友好原则和宪法对基本权利的保护要求《欧洲人权公约》的标准应被赋予解释权重。然而，联邦宪法法院保留了在适用欧洲人权法院判决会违反《基本法》本身的情况下偏离判决的权力。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="卡尔斯鲁厄的德国联邦宪法法院" loading="lazy" />
+<figcaption>在Görgülü裁定(2004)中要求德国法院考虑欧洲人权法院判决的联邦宪法法院。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 欧盟条约执行——里斯本判决（2009）
 
 在2009年6月30日的里斯本判决（Lissabon-Urteil，2 BvE 2/08）中，联邦宪法法院维持了《里斯本条约》的合宪性，但对向欧盟转让主权权力设定了限制。法院阐述了"宪法身份"（Verfassungsidentität）的概念，该身份不能通过欧洲一体化让渡，并主张其有权审查欧盟行为是否越权或违反宪法身份。
@@ -109,6 +120,11 @@ lastUpdated: "2026-03-11"
 
 欧盟代表了世界上最发达的超国家条约执行制度，条约（TEU、TFEU）通过多种机制执行。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="卢森堡的欧盟法院" loading="lazy" />
+<figcaption>在Van Gend en Loos案中确立直接效力、在Costa v. ENEL案中确立优先原则的欧盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **直接效力——Van Gend en Loos（案号26/62，1963）：** 欧盟法院确立了欧盟条约条款可在国家法院创设可执行的个人权利的原则，前提是该条款清晰、精确、无条件且无需进一步立法行动。
 
 **最高性——Costa v. ENEL（案号6/64，1964）：** 欧盟法院判决欧盟法律优先于相冲突的国家法律，包括后续的国家立法。该原则在后续判例法中得到确认和扩展，尽管国家宪法法院（包括联邦宪法法院）已主张限制。
@@ -118,6 +134,11 @@ lastUpdated: "2026-03-11"
 ### ECHR执行
 
 《欧洲人权公约》执行制度通过欧洲人权法院运作，其判决对当事方具有约束力（《欧洲人权公约》第46条第1款）。欧洲委员会部长委员会根据第46条第2款监督判决的执行。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲人权法院大楼<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **试点判决：** 欧洲人权法院制定了"试点判决"程序，以解决成员国中产生大量类似申请的系统性或结构性问题。在试点判决如Broniowski v. Poland（申请号31443/96，大法庭，2004）中，法院识别系统性问题并要求国家实施一般补救措施。
 

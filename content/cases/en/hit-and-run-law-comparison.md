@@ -4,7 +4,8 @@ name: "Hit and Run: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Traffic Law", "Road Safety"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Gunpo_City_Hosu-ro_School_Zone_20240722.jpg/1280px-Gunpo_City_Hosu-ro_School_Zone_20240722.jpg"
+imageCredit: "LandAndTree, <a href=\"https://commons.wikimedia.org/wiki/File:Gunpo_City_Hosu-ro_School_Zone_20240722.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hit_and_run"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ The Supreme Court of Korea (대법원) has established important principles for 
 **Supreme Court Decision 2012Do6141:** The court held that the duty to remain at the scene and render aid arises immediately upon awareness that an accident has occurred, regardless of the driver's subjective assessment of the severity of injuries. A driver who observes that a pedestrian has been struck cannot escape liability by claiming the injuries appeared minor.
 
 **Supreme Court Decision 2018Do10112:** The court clarified that "fleeing" (도주) requires not merely physical departure from the scene but the intent to evade the legal obligations of identification and aid. A driver who leaves briefly to call emergency services from a nearby location, with the intention of returning, does not commit a hit-and-run offense.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seoul." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### The Yoon Chang-ho Act (2018)
 
@@ -121,6 +127,11 @@ The BGH has addressed numerous interpretive questions:
 
 **BGH 4 StR 230/17:** The court clarified the scope of "involvement," holding that a parked vehicle whose position contributed to an accident is "involved" even if the driver was not present at the time, creating a subsequent obligation to report upon learning of the accident.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe, housed in the former Hereditary Grand Duke's Palace." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe, housed in the former Hereditary Grand Duke's Palace.<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### Verkehrsopferhilfe e.V.
 
 Germany's Traffic Victims' Aid Association (Verkehrsopferhilfe e.V.) serves as the guarantee fund for victims of unidentified or uninsured drivers. Funded by contributions from all motor vehicle insurers operating in Germany, the association compensates victims for personal injuries and, in limited circumstances, property damage when the responsible driver cannot be identified following a hit-and-run incident.
@@ -134,6 +145,11 @@ The ECHR has addressed hit-and-run incidents primarily through the positive obli
 **Anna Todorova v. Bulgaria (Application No. 23302/03, 2009):** The Court found a procedural violation of Article 2 where Bulgarian authorities failed to conduct an effective investigation into a fatal hit-and-run incident. The investigation was characterized by significant delays, failure to secure forensic evidence at the scene, and ultimately resulted in the perpetrator's impunity. The Court emphasized that the procedural obligation under Article 2 requires states to put in place an effective judicial system capable of establishing the facts, holding accountable those at fault, and providing appropriate redress.
 
 **Smiljanić v. Croatia (Application No. 35983/14, 2021):** The Court found a violation of Article 2 in its procedural aspect, holding that Croatian authorities' investigation into a fatal hit-and-run was ineffective due to failures to collect and preserve evidence, excessive delays, and the absence of meaningful participation by the victim's family in the proceedings.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="The main courtroom of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The main courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### Vienna Convention on Road Traffic (1968)
 

@@ -4,7 +4,8 @@ name: "サイバーストーキング：法域横断比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "刑法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Photo by Mr. Kjetil Ree., <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cyberstalking"
 lastUpdated: "2026-03-16"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-16"
 ### Stalking Punishment Act（ストーキング犯罪の処罰等に関する法律、2021年）
 
 2021年4月20日に制定された同法は、ストーキングを包括的に定義し犯罪化している：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg" alt="ソウル・汝矣島の国会議事堂" loading="lazy" />
+<figcaption>国会は数十年にわたる働きかけを経て2021年にストーキング処罰法を制定し、初めてストーキングを包括的に犯罪化した。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **第2条（定義）：**
 - **ストーキング行為（스토킹행위）：** 特定の者に向けた以下の行為であって、その者の意思に反し、不安感または恐怖心を引き起こすもの：
@@ -178,6 +184,11 @@ Section 238(1)はいくつかの規定を通じてデジタル行為を明示的
 
 **NetzDG**はドイツで200万人以上の登録ユーザーを有するソーシャルメディアプラットフォームに以下の義務を課している：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="連邦議会が置かれるベルリンの帝国議会議事堂" loading="lazy" />
+<figcaption>連邦議会は2017年にNetzDGを可決し、ドイツ国内の登録利用者が200万人を超えるソーシャルメディア・プラットフォームに義務を課した。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 - Nachstellungを構成するコンテンツを含む違法コンテンツに対する効果的な苦情管理手続きの維持。
 - 通知後24時間以内の「明白に違法な」コンテンツの削除。
 - 通知後7日以内のその他の違法コンテンツの削除。
@@ -216,6 +227,11 @@ Section 238(1)はいくつかの規定を通じてデジタル行為を明示的
 
 **Article 34（ストーキング）：** 「締約国は、他の者に向けて脅迫的行為を繰り返し行い、その者にその安全を恐れさせる意図的な行為が犯罪化されることを確保するために必要な立法その他の措置を講ずるものとする。」解説報告書は、ストーキングが「利用可能なあらゆる通信手段、現代の通信ツールを含む、を通じた人物の追跡、不要な通信の実行」および「個人データの悪用による人物の活動の監視」を含むことを明確にしている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Council_of_Europe_Agora_building_in_Strasbourg.JPG/1280px-Council_of_Europe_Agora_building_in_Strasbourg.JPG" alt="ストラスブールの欧州評議会アゴラ・ビル" loading="lazy" />
+<figcaption>欧州評議会のイスタンブール条約（2011年）第34条は、締約国にストーキングの犯罪化を求めている。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Agora_building_in_Strasbourg.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Article 33（心理的暴力）：** 「強制または脅迫を通じて他者の心理的完全性を著しく損なう」行為の犯罪化を要求。
 
 **Article 53（接近禁止または保護命令）：** 「ストーキングを含むあらゆる形態の暴力の被害者が適切な接近禁止または保護命令を利用できること」を確保し、そのような命令が「即時の効力」を有し、「他の法的手続きとは独立して、またはこれに追加して」利用可能であることを締約国に要求している。
@@ -225,6 +241,11 @@ Section 238(1)はいくつかの規定を通じてデジタル行為を明示的
 ### EU Digital Services Act (Regulation 2022/2065)
 
 2024年2月17日から全面適用される**DSA**は、サイバーストーキングに関連するオンラインプラットフォームへの義務を課している：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="ブリュッセルの欧州委員会本部ベルレモン・ビル" loading="lazy" />
+<figcaption>2024年2月17日に全面適用されたデジタルサービス法は、最大規模のオンライン・プラットフォームに対して欧州委員会が執行する。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - **Article 16：** ユーザーはサイバーストーキングコンテンツを含む違法コンテンツをプラットフォームに通知できなければならない。
 - **Article 20：** プラットフォームはコンテンツモデレーション決定の理由を提供し、内部苦情メカニズムを提供しなければならない。

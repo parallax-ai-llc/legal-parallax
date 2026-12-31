@@ -4,7 +4,8 @@ name: "禁止溯及既往立法：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "宪法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Berlin_Wall_death_strip%2C_1977.jpg/1280px-Berlin_Wall_death_strip%2C_1977.jpg"
+imageCredit: "George Garrigues (GeorgeLouis), <a href=\"https://commons.wikimedia.org/wiki/File:Berlin_Wall_death_strip,_1977.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ex_post_facto_law"
 lastUpdated: "2026-03-16"
@@ -51,6 +52,11 @@ lastUpdated: "2026-03-16"
 
 **宪法法院96Hun-Ka2号决定（1998年）（税法溯及既往）：** 法院撤销了一项将提高的税率适用于法律制定前已赚取所得的溯及既往税法条款。法院认为这构成真正溯及既往立法，违反了法律确定性原则和信赖保护原则。法院确立了溯及既往税法受到特别严格审查的原则，因为纳税人根据现行税法安排其事务。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="位于首尔的韩国宪法法院。" loading="lazy" />
+<figcaption>位于首尔的韩国宪法法院。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **宪法法院2001Hun-Ba36号决定（2004年）（养老金改革）：** 法院维持了减少已进入养老金体系人员未来福利的养老金改革立法，将其定性为影响持续法律关系的不真正溯及既往立法。法院适用比例原则分析，认为财政可持续性的公共利益大于维持预期养老金水平的个人利益，但须包含充分的过渡性条款。
 
 **宪法法院2013Hun-Ba168号决定（2015年）（刑事量刑）：** 法院涉及加重刑事量刑指南的溯及适用问题，认为第13条第1款不仅禁止创设新的刑事犯罪，还禁止溯及增加现有犯罪的刑罚。该禁止是绝对的，不承认任何例外。
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-16"
 ### 事后法条款判例
 
 **Stogner v. California, 539 U.S. 607 (2003)：** 法院以5比4裁定，加利福尼亚州恢复先前已过时效的儿童性侵犯刑事追诉的法律违反了事后法条款，因为将其适用于诉讼时效已届满的案件构成溯及既往的刑事立法。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="位于华盛顿特区的美国联邦最高法院。" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Smith v. Doe, 538 U.S. 84 (2003)：** 法院认为阿拉斯加州的性犯罪者登记法本质上不具有惩罚性，因此溯及适用于法律颁布前被定罪的犯罪者不违反事后法条款。法院适用了Kennedy v. Mendoza-Martinez (1963)案的多因素测试来区分管制性措施和惩罚性措施。
 
@@ -154,6 +165,11 @@ lastUpdated: "2026-03-16"
 
 **BVerfGE 95, 96 (1996)（射墙者案/Mauerschützen）：** 法院维持了对东德边境卫兵因射杀试图越过柏林墙者而被定罪的判决，认为该等杀戮违反了经正确解释的东德法律和国际人权义务，即使东德政权在实践中鼓励此类射击。法院认为，禁止溯及既往原则不保护基于本身违法的国家实践而形成的信赖。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/East_Berlin_Death_Strip_seen_from_Axel_Springer_Building_1984.jpg/1280px-East_Berlin_Death_Strip_seen_from_Axel_Springer_Building_1984.jpg" alt="1984年的柏林墙边境地带；柏林墙枪击事件在统一后被追诉。" loading="lazy" />
+<figcaption>1984年的柏林墙边境地带；柏林墙枪击事件在统一后被追诉。<span class="credit">GeorgeLouis, <a href="https://commons.wikimedia.org/wiki/File:East_Berlin_Death_Strip_seen_from_Axel_Springer_Building_1984.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院与欧盟
 
 ### 《欧洲人权公约》第7条
@@ -167,6 +183,11 @@ lastUpdated: "2026-03-16"
 ### 欧洲人权法院判例
 
 **S.W. v. United Kingdom和C.R. v. United Kingdom (Applications Nos. 20166/92和20190/92, 1995)：** 法院认为第7条不禁止刑法的渐进性司法发展，包括废除婚内强奸豁免。法院承认刑法可通过司法解释逐步予以明确，但前提是该发展与犯罪的实质一致且可合理预见。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7c/Piece_of_Berlin_Wall_in_front_of_the_European_Court_of_Human_Rights%2C_Strasbourg.jpg" alt="欧洲人权法院门前的柏林墙残段，该院审理了施特雷莱茨、凯斯勒和克伦茨诉德国案。" loading="lazy" />
+<figcaption>欧洲人权法院门前的柏林墙残段，该院审理了施特雷莱茨、凯斯勒和克伦茨诉德国案。<span class="credit">francois from Strasbourg, france, <a href="https://commons.wikimedia.org/wiki/File:Piece_of_Berlin_Wall_in_front_of_the_European_Court_of_Human_Rights,_Strasbourg.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Streletz, Kessler and Krenz v. Germany (Applications Nos. 34044/96, 35532/97, 44801/98, Grand Chamber 2001)：** 法院维持了对前东德官员因边境射杀制度被定罪的判决，适用第7条第2款，认定该行为依国际法和经正确解释的东德法律构成犯罪。该判决与联邦宪法法院的射墙者判例相呼应。
 

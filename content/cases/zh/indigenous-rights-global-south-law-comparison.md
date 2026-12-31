@@ -4,7 +4,8 @@ name: "原住民权利：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "原住民"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Acampamento_Terra_Livre_2019.jpg/1280px-Acampamento_Terra_Livre_2019.jpg"
+imageCredit: "Mídia Índia, <a href=\"https://commons.wikimedia.org/wiki/File:Acampamento_Terra_Livre_2019.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Indigenous_rights"
 lastUpdated: "2026-03-17"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-17"
 ### 自治的实践
 
 五个自治区——西藏（Xizang）、新疆维吾尔、内蒙古（Nei Mongol）、广西壮族和宁夏回族——名义上行使实质性自治权。实际上，中国共产党通过若干机制维持控制：党委书记（在西藏和新疆一律为汉族）拥有比政府主席更大的权力；西藏的"爱国主义教育"运动要求僧尼谴责达赖喇嘛；新疆的"严厉打击"运动针对维吾尔族文化和宗教实践。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Potala_Palace_in_Lhasa%2C_Tibet.jpg/1280px-Potala_Palace_in_Lhasa%2C_Tibet.jpg" alt="拉萨布达拉宫" loading="lazy" />
+<figcaption>中国五个省级民族自治区之一——西藏自治区首府拉萨的布达拉宫。<span class="credit">Jan Kranendonk, <a href="https://commons.wikimedia.org/wiki/File:Potala_Palace_in_Lhasa,_Tibet.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 2010年和2020年西藏及新疆工作座谈会正式确立了加速经济发展与加强政治管控相结合的政策。在内蒙古，2020年要求此前以蒙古语教学的学校改用普通话教学的政策引发了罕见的公众抗议，凸显了文化自治与国家语言政策之间的紧张关系。
 
@@ -103,6 +109,11 @@ Ingonyama信托由《夸祖鲁-纳塔尔省Ingonyama信托法》（1994年第3KZ
 
 巴西1988年宪法第231条和第232条为全球南方宪法中原住民土地权利提供了最强有力的文本保护。第231条承认原住民对其"传统占有土地的原始权利，联邦有义务对其进行划界、保护并确保尊重其所有财产"。第231条第1款将传统占有土地定义为"他们永久居住的土地、用于生产活动的土地、维护其福祉及身体和文化再生所必需的环境资源所在的不可或缺的土地，依据其用途、习俗和传统"。第231条第2款规定这些土地"旨在供其永久占有，并享有对其中土壤、河流和湖泊所有财富的专属用益权"。第232条赋予原住民社区为捍卫其权利而提起诉讼的资格。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Supremo_Tribunal_Federal_%281%29.jpg/1280px-Supremo_Tribunal_Federal_%281%29.jpg" alt="巴西利亚的巴西联邦最高法院" loading="lazy" />
+<figcaption>2023年驳回原住民土地主张&quot;时间界线&quot;（marco temporal）理论的巴西联邦最高法院。<span class="credit">Jorge Luiz Castro, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_(1).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 全国原住民基金会（FUNAI，前身为FUNAI - Fundacao Nacional do Indio）负责原住民领地的划界工作。截至2024年，已有736个原住民领地完成划界或处于划界过程中，覆盖约巴西领土的13.8%（1.17亿公顷），主要集中在亚马逊地区。
 
 时间框架（marco temporal）论点——即原住民只能主张其在1988年10月5日（宪法颁布之日）实际占有或积极争夺的土地权利——由农业企业利益集团提出，并在特梅尔政府时期得到联邦总检察长办公室（AGU）的认可（Parecer 001/2017）。联邦最高法院在RE 1.017.365案（Xokleng/Terra Indigena Ibirama-Laklano案，2023年9月）中以9比2的票数驳回了时间框架论点，裁定宪法对"原始权利"（direitos originarios）的承认不受时间截止的限制。然而，国会随后颁布了第14,701/2023号法律，恢复了时间框架的部分要素，卢拉总统对其进行了部分否决；剩余条款的合宪性随即在联邦最高法院受到质疑。
@@ -124,6 +135,11 @@ Ingonyama信托由《夸祖鲁-纳塔尔省Ingonyama信托法》（1994年第3KZ
 ### 印度尼西亚的习惯法权利
 
 印度尼西亚对习惯法（adat）社区的承认通过宪法第18B(2)条实现："国家承认和尊重传统社区及其传统习惯权利，只要其仍然存在并符合社会发展和印度尼西亚共和国统一国家的原则，且由法律加以规范。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Tana_Toraja%2C_Kete_Kesu%2C_tongkonan_%286823113962%29.jpg/1280px-Tana_Toraja%2C_Kete_Kesu%2C_tongkonan_%286823113962%29.jpg" alt="塔纳托拉查凯特凯苏的通科南传统屋" loading="lazy" />
+<figcaption>苏拉威西塔纳托拉查的传统通科南屋，当地是印尼习惯法（adat）社群之一。<span class="credit">Arian Zwegers, <a href="https://commons.wikimedia.org/wiki/File:Tana_Toraja,_Kete_Kesu,_tongkonan_(6823113962).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 具有里程碑意义的宪法法院第35/PUU-X/2012号裁决（MK 35）推翻了《林业法》（1999年第41号法律）将习惯法森林（hutan adat）归类为国有森林的做法。法院裁定"习惯法森林不是国有森林"，习惯法森林属于习惯法社区而非国家。该裁决可能影响数百万公顷土地，但实施缓慢；截至2026年初，仅有约13万公顷习惯法森林通过环境和林业部的社会林业项目获得正式承认。
 

@@ -4,7 +4,8 @@ name: "Mandatory Minimum Sentencing: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Procedure", "Sentencing Law", "Criminal Justice Reform"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mandatory_minimum_sentence"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ The Criminal Act prescribes minimum sentences for specified offenses:
 | Robbery (Art. 333) | 3 years or more imprisonment |
 | Arson of occupied building (Art. 164) | 3 years or more imprisonment |
 | Kidnapping (Art. 287) | 1 year or more imprisonment |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea, Seoul" loading="lazy" />
+<figcaption>Supreme Court of Korea, Seoul<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Special Criminal Statutes
 
@@ -85,9 +91,19 @@ The Anti-Drug Abuse Act of 1986 established the cornerstone of the federal manda
 | 100-1,000 g heroin | 5 years | 40 years |
 | Prior serious drug felony | Double the applicable minimum | N/A |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/CocaineHydrochloridePowder.jpg/1280px-CocaineHydrochloridePowder.jpg" alt="Powder cocaine (cocaine hydrochloride)" loading="lazy" />
+<figcaption>Powder cocaine (cocaine hydrochloride)<span class="credit">An employee of the DEA, <a href="https://commons.wikimedia.org/wiki/File:CocaineHydrochloridePowder.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Crack-Powder Cocaine Disparity
 
 The most criticized aspect of federal mandatory minimums was the 100:1 sentencing disparity between crack and powder cocaine, established by the Anti-Drug Abuse Act of 1986 and the Omnibus Anti-Drug Abuse Act of 1988. Five grams of crack cocaine triggered the same five-year mandatory minimum as 500 grams of powder cocaine. Given that crack cocaine use was disproportionately associated with Black communities, the disparity produced severe racial disparities in federal sentencing.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Rocks_of_crack_cocaine.jpg/1280px-Rocks_of_crack_cocaine.jpg" alt="Crack cocaine rocks; the 100:1 crack-to-powder ratio produced decades of sentencing disparity" loading="lazy" />
+<figcaption>Crack cocaine rocks; the 100:1 crack-to-powder ratio produced decades of sentencing disparity<span class="credit">DEA, <a href="https://commons.wikimedia.org/wiki/File:Rocks_of_crack_cocaine.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Fair Sentencing Act of 2010:** Reduced the disparity from 100:1 to 18:1, raising the quantity threshold for the five-year minimum from 5 grams to 28 grams of crack.
 
@@ -138,6 +154,11 @@ The Federal Constitutional Court has held that:
 - Sentences that bear no reasonable relationship to the gravity of the offense and the guilt of the offender violate human dignity under Article 1(1) GG
 - Legislation that entirely eliminates judicial discretion in sentencing must be narrowly limited and must still permit proportionate outcomes
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Federal Constitutional Court (Bundesverfassungsgericht), Karlsruhe" loading="lazy" />
+<figcaption>Federal Constitutional Court (Bundesverfassungsgericht), Karlsruhe<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### German Resistance to Mandatory Minimums
 
 German legal scholarship and judicial practice are generally hostile to mandatory minimum sentences. The prevailing view holds that mandatory minimums violate the Schuldprinzip by preventing individualized sentencing, lead to unjust outcomes in atypical cases, and transfer sentencing power from the judiciary to the legislature in a manner inconsistent with the separation of powers.
@@ -147,6 +168,11 @@ German legal scholarship and judicial practice are generally hostile to mandator
 ### ECHR Article 3 -- Grossly Disproportionate Sentences
 
 **Vinter and Others v. United Kingdom [GC], Applications Nos. 66069/09, 130/10, 3896/10, Judgment of July 9, 2013:** The Grand Chamber held that whole-life sentences without the possibility of review violate Article 3. The Court established that Article 3 requires a review mechanism for life sentences, enabling consideration of whether continued detention is justified on penological grounds, and that this review must take place no later than 25 years after the imposition of the sentence, with further periodic reviews thereafter.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights, Strasbourg" loading="lazy" />
+<figcaption>European Court of Human Rights, Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Harkins and Edwards v. United Kingdom, Application No. 9146/07, Judgment of January 17, 2012:** The Court held that a mandatory sentence is not in itself incompatible with Article 3, provided it is not grossly disproportionate to the offense committed. The Court declined to establish a precise threshold of disproportionality.
 

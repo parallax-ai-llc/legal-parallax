@@ -4,7 +4,8 @@ name: "증오범죄: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["형법", "시민권", "차별금지법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg/1280px-Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg"
+imageCredit: "Nize Nicolai Schäfer, <a href=\"https://commons.wikimedia.org/wiki/File:Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hate_crime"
 lastUpdated: "2026-03-11"
@@ -127,6 +128,11 @@ lastUpdated: "2026-03-11"
 
 **United States v. Cannon (2011):** Matthew Shepard Act에 따른 최초의 성공적 기소 중 하나. 피고인들은 켄터키에서 한 남성의 성적 지향을 이유로 폭행한 혐의로 유죄 판결을 받아 연방 교도소형을 선고받았다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Wisconsin v. Mitchell(1993)에서 증오 동기 범죄의 가중처벌을 합헌으로 본 미국 연방대법원." loading="lazy" />
+<figcaption>Wisconsin v. Mitchell(1993)에서 증오 동기 범죄의 가중처벌을 합헌으로 본 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 증오범죄 통계
 
 UCR 체계에 따라 운영되는 FBI의 증오범죄통계 프로그램은 편견 동기 범죄 사건에 대해 매년 보고한다. 보고 체계는 현재 6개 범주의 편견 동기와 34개의 구체적 편견 유형을 포괄한다. 일관된 과소 보고가 중대한 방법론적 우려로 남아 있다; 법무부 범죄통계국은 많은 피해자가 법집행 기관에 신고하지 않고 많은 법집행 기관이 보고 프로그램에 완전히 참여하지 않기 때문에 실제 증오범죄 건수가 보고된 수치를 상당히 초과한다고 추정한다.
@@ -180,6 +186,11 @@ NetzDG는 2024년 2월 전면 시행된 EU 디지털서비스법(규정 2022/206
 
 **연방헌법재판소 -- BVerfG, 1 BvR 673/18(2018):** 연방헌법재판소는 홀로코스트 부정에 대한 유죄 판결에 대한 헌법소원을 기각하여, § 130(3)이 기본법 제5조(표현의 자유)를 위반하지 않음을 확인하였다. 재판소는 홀로코스트 부정이 확정적으로 반증된 사실 주장에 해당하며, 그 전파가 본질적으로 피해자의 존엄성을 공격하므로 보호되는 표현이 아니라고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2018년 홀로코스트 부정 처벌 조항을 합헌으로 본 카를스루에의 연방헌법재판소." loading="lazy" />
+<figcaption>2018년 홀로코스트 부정 처벌 조항을 합헌으로 본 카를스루에의 연방헌법재판소.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 집행 통계
 
 2024년 독일 당국은 5,097건의 민중선동 사건을 기록하였으며, 이는 모든 정치적 동기 범죄(politisch motivierte Kriminalität, PMK)의 약 10.84%를 차지한다. 연방형사경찰청(BKA)은 대부분의 민중선동 범죄를 우익 극단주의로 분류한다. 온라인 혐오 표현의 증가, 2015-2016년 난민 위기, 2023년 10월 7일 하마스의 이스라엘 공격 이후 증가한 반유대주의 사건에 의해 2010년대 이후 집행이 강화되었다.
@@ -209,6 +220,11 @@ NetzDG는 2024년 2월 전면 시행된 EU 디지털서비스법(규정 2022/206
 **Lehideux and Isorni v. France, 신청번호 24662/94(1998):** 대재판부는 "홀로코스트와 같이 명백히 확립된 역사적 사실"의 부정 또는 수정은 제17조에 의해 제10조의 보호에서 제외된다는 원칙을 확립하였다. 재판소는 이 사건을 구별하여, 신청인들의 출판물이 페탱 원수에 대한 호의적 시각을 제시하였으나 홀로코스트 사실을 부정하거나 수정하지는 않았으므로 제10조 위반을 인정하였다.
 
 **Identoba and Others v. Georgia, 신청번호 73235/12(2015):** 재판소는 국제 반동성애혐오의 날 시위 중 LGBTQ+ 시위자들을 폭력적 공격으로부터 보호하지 못한 조지아가 제3조(고문 및 비인도적 대우 금지), 제8조(사생활에 대한 권리), 제14조(차별금지)를 위반하였다고 판시하였다. 이 사건은 편견 동기 폭력을 조사하고 기소할 국가의 적극적 의무를 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 대법정." loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 대법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU 기본결정 2008/913/JHA
 
@@ -242,6 +258,11 @@ NetzDG는 2024년 2월 전면 시행된 EU 디지털서비스법(규정 2022/206
 ### 디지털서비스법(규정 2022/2065)
 
 2024년 2월 17일 전면 시행된 EU 디지털서비스법은 혐오 표현 관련 의무를 포함하여 온라인 플랫폼의 콘텐츠 조절에 대한 포괄적 체계를 수립한다. 초대형 온라인 플랫폼(VLOP)과 초대형 온라인 검색엔진(VLOSE)은 혐오 표현과 같은 불법 콘텐츠의 유포와 관련된 위험을 포함한 체계적 위험 평가를 수행하고, 비례적 완화 조치를 채택해야 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="2022년 디지털서비스법이 채택된 스트라스부르 유럽의회 본회의장." loading="lazy" />
+<figcaption>2022년 디지털서비스법이 채택된 스트라스부르 유럽의회 본회의장.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

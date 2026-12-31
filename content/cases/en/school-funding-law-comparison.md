@@ -4,7 +4,8 @@ name: "Education Funding Systems: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Education Finance Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/South_High_School%2C_Cleveland%2C_Ohio_-_DPLA_-_21127c66aef47327a5a0d971ba345ee9_%28page_1%29.jpg/1280px-South_High_School%2C_Cleveland%2C_Ohio_-_DPLA_-_21127c66aef47327a5a0d971ba345ee9_%28page_1%29.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:South_High_School,_Cleveland,_Ohio_-_DPLA_-_21127c66aef47327a5a0d971ba345ee9_(page_1).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Education_finance"
 lastUpdated: "2026-03-16"
@@ -38,6 +39,11 @@ The Korean Constitution provides the most detailed education provisions among th
 4. "The autonomy, professionalism, and political neutrality of education and the autonomy of institutions of higher learning shall be guaranteed."
 5. "The State shall promote lifelong education."
 6. "Fundamental matters pertaining to the educational system, including in-school education and lifelong education, administration of education, finance of education, and the status of teachers shall be determined by Act."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Seoul_Seobu_Office_of_Education.jpg/1280px-Seoul_Seobu_Office_of_Education.jpg" alt="A district office of the Seoul Metropolitan Office of Education; provincial education offices distribute central education grants to schools." loading="lazy" />
+<figcaption>A district office of the Seoul Metropolitan Office of Education; provincial education offices distribute central education grants to schools.<span class="credit">95016maphack, <a href="https://commons.wikimedia.org/wiki/File:Seoul_Seobu_Office_of_Education.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### Public Funding Architecture
 
@@ -73,6 +79,11 @@ South Korea's most distinctive education funding challenge is the enormous priva
 ### Constitutional Framework
 
 The United States presents the most complex and contested education funding landscape, characterized by the absence of a federal constitutional right to education and extraordinary interstate variation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="The U.S. Supreme Court building in Washington, D.C. In San Antonio Independent School District v. Rodriguez (1973) it held that education is not a fundamental right under the federal Constitution." loading="lazy" />
+<figcaption>The U.S. Supreme Court building in Washington, D.C. In San Antonio Independent School District v. Rodriguez (1973) it held that education is not a fundamental right under the federal Constitution.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### San Antonio v. Rodriguez and Federal Constitutional Law
 
@@ -119,6 +130,11 @@ The Elementary and Secondary Education Act (ESEA), originally enacted in 1965 an
 German education funding is shaped by the federal structure and the Kulturhoheit (cultural sovereignty) of the Länder:
 
 **Article 7(1) Grundgesetz:** "The entire school system shall be under the supervision of the state." This provision establishes comprehensive state responsibility for education but does not specify funding mechanisms.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/2015-02-28_Bonn_Graurheindorfer_Str_157_Vorderansicht.JPG/1280px-2015-02-28_Bonn_Graurheindorfer_Str_157_Vorderansicht.JPG" alt="The Bonn office of the Standing Conference of Education Ministers (Kultusministerkonferenz), which coordinates the Länder that fund and run schools." loading="lazy" />
+<figcaption>The Bonn office of the Standing Conference of Education Ministers (Kultusministerkonferenz), which coordinates the Länder that fund and run schools.<span class="credit">Sir James, <a href="https://commons.wikimedia.org/wiki/File:2015-02-28_Bonn_Graurheindorfer_Str_157_Vorderansicht.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Article 104c Grundgesetz (2017 amendment):** "The Federation may grant the Länder financial assistance for significant investments by the Länder and municipalities in the municipal educational infrastructure in financially weak municipalities." This amendment, adopted as part of the Investitionsoffensive Bildung, represented a significant expansion of federal competence in education funding, overcoming the traditional Kooperationsverbot (cooperation prohibition) that had limited federal involvement in education.
 
@@ -170,6 +186,11 @@ Article 7(4) Grundgesetz guarantees the right to establish private schools (Priv
 ### Right to Education
 
 **ECHR Protocol 1, Article 2:** "No person shall be denied the right to education." This provision establishes a negative obligation on states not to deny access to existing educational institutions but has been interpreted to also impose limited positive obligations regarding the quality and accessibility of education.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg. Article 2 of Protocol No. 1 guarantees the right to education." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg. Article 2 of Protocol No. 1 guarantees the right to education.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Belgian Linguistics Case (Application No. 1474/62, ECtHR 1968):** The foundational case on the right to education established that Article 2 of Protocol 1 does not require states to establish or subsidize any particular type of education but guarantees a right of access to existing educational institutions. The Court held that while no obligation exists to fund education in any particular language, the manner in which existing institutions are funded must not be discriminatory.
 

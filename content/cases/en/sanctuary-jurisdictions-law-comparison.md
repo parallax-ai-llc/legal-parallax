@@ -4,7 +4,8 @@ name: "Sanctuary Jurisdictions: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Immigration Law", "Constitutional Law", "Federalism"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Immigration_enforcement_prohibition_sign%2C_SAP_Center_Parking_Lot_A%2C_San_Jose%2C_California.jpg/1280px-Immigration_enforcement_prohibition_sign%2C_SAP_Center_Parking_Lot_A%2C_San_Jose%2C_California.jpg"
+imageCredit: "Mxn, <a href=\"https://commons.wikimedia.org/wiki/File:Immigration_enforcement_prohibition_sign,_SAP_Center_Parking_Lot_A,_San_Jose,_California.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sanctuary_city"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Sanctuary jurisdictions -- subnational government entities that limit their coop
 ### Legal Framework
 
 South Korea's unitary government structure does not provide for subnational autonomy in immigration enforcement. All immigration authority is vested in the central government under the Immigration Act (출입국관리법), and local governments have no independent immigration enforcement power.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Korea_Immigration_Service_logo_at_the_Incheon_International_Airport.jpg/1280px-Korea_Immigration_Service_logo_at_the_Incheon_International_Airport.jpg" alt="Korea Immigration Service signage at Incheon International Airport." loading="lazy" />
+<figcaption>Korea Immigration Service signage at Incheon International Airport.<span class="credit">Vuong Tri Binh, <a href="https://commons.wikimedia.org/wiki/File:Korea_Immigration_Service_logo_at_the_Incheon_International_Airport.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Multicultural Family Support Act (다문화가족지원법, 2008):** While not a sanctuary policy, this Act represents the closest Korean analogue. It requires local governments to provide support services to multicultural families (다문화가정), defined as families with at least one member who obtained Korean nationality through marriage or naturalization:
 
@@ -64,6 +70,11 @@ Under the Korean Constitution and the Local Autonomy Act (지방자치법), loca
 ### Legal Framework
 
 The sanctuary jurisdiction movement in the United States is rooted in constitutional federalism principles and has generated extensive litigation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/U.S._Immigration_and_Customs_Enforcement_%28ICE%29_Enforcement_and_Removal_Operations%27_%28ERO%29_officers_in_West_Palm_Beach%2C_Florida_on_February_14%2C_2025_-_22.jpg/1280px-U.S._Immigration_and_Customs_Enforcement_%28ICE%29_Enforcement_and_Removal_Operations%27_%28ERO%29_officers_in_West_Palm_Beach%2C_Florida_on_February_14%2C_2025_-_22.jpg" alt="ICE Enforcement and Removal Operations officers in Florida, 2025 — the federal enforcement that sanctuary policies decline to assist." loading="lazy" />
+<figcaption>ICE Enforcement and Removal Operations officers in Florida, 2025 — the federal enforcement that sanctuary policies decline to assist.<span class="credit">usicegov, <a href="https://commons.wikimedia.org/wiki/File:U.S._Immigration_and_Customs_Enforcement_(ICE)_Enforcement_and_Removal_Operations%27_(ERO)_officers_in_West_Palm_Beach,_Florida_on_February_14,_2025_-_22.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Anti-Commandeering Doctrine:**
 
@@ -126,6 +137,11 @@ The Trump administration (2025) has escalated federal enforcement in sanctuary j
 
 Germany's federal structure assigns immigration enforcement to the Länder (states) as a matter of concurrent legislation (Article 74(1)(4) GG), with the federal government setting the legal framework and the Länder implementing it through local Ausländerbehörden (foreigners' authorities).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Kirchenasyl_Deutschland_%2833947824668%29.jpg/1280px-Kirchenasyl_Deutschland_%2833947824668%29.jpg" alt="A banner on church asylum (Kirchenasyl), Germany's tradition of parishes sheltering migrants facing removal." loading="lazy" />
+<figcaption>A banner on church asylum (Kirchenasyl), Germany's tradition of parishes sheltering migrants facing removal.<span class="credit">dronepicr, <a href="https://commons.wikimedia.org/wiki/File:Kirchenasyl_Deutschland_(33947824668).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **Seebrücke (Sea Bridge) Movement:** Launched in 2018 in response to the Mediterranean refugee crisis, the Seebrücke movement has seen over 250 German municipalities declare themselves "safe harbors" (sichere Häfen) willing to accept additional refugees beyond their allocation quotas:
 
 | City | Declaration Year | Key Commitments |
@@ -163,6 +179,11 @@ The tension between federal deportation policy and local implementation has inte
 ### EU Framework
 
 The EU does not have a direct equivalent of the U.S. sanctuary city phenomenon, but analogous tensions exist between EU-level immigration policy and member state implementation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg. Its judgment in M.S.S. v. Belgium and Greece (2011) shaped asylum transfers within the EU." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg. Its judgment in M.S.S. v. Belgium and Greece (2011) shaped asylum transfers within the EU.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **New Pact on Migration and Asylum (2024):**
 The comprehensive reform package includes mandatory solidarity mechanisms:

@@ -4,7 +4,8 @@ name: "企业所得税：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["税法", "公司法", "商业监管"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service%28NTS%29.jpg/1280px-South_Korea_National_Tax_Service%28NTS%29.jpg"
+imageCredit: "Minseong Kim, <a href=\"https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporate_tax"
 lastUpdated: "2026-03-11"
@@ -58,6 +59,11 @@ lastUpdated: "2026-03-11"
 
 美国企业所得税根据Internal Revenue Code, Subtitle A, Chapter 1, Subchapter C征收。2017年《减税与就业法案》（Tax Cuts and Jobs Act, Pub. L. 115-97）代表了自1986年《税收改革法》以来企业税制最重大的改革，从根本上改变了税率结构和国际条款。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Internal_Revenue_Service_Building.jpg" alt="华盛顿特区的美国国税局大楼" loading="lazy" />
+<figcaption>美国国税局（IRS）负责执行《国内税收法典》C分章规定的联邦公司所得税，该制度经2017年《减税与就业法》重塑。<span class="credit">Wallstreethotrod at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Internal_Revenue_Service_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### TCJA企业条款
 
 **21%统一税率：** TCJA以21%的单一统一税率取代了此前的累进税率结构（15%-35%），自2018年1月1日起生效。与个人条款不同，企业税率降低是永久性的，不会到期。
@@ -80,6 +86,11 @@ lastUpdated: "2026-03-11"
 
 **Gregory v. Helvering, 293 U.S. 465 (1935)：** 最高法院确立了"商业目的"原则，裁定交易必须具有超越单纯避税的经济实质才能获得税务上的认可。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>美国最高法院在Gregory v. Helvering案（1935年）中针对以避税为目的的交易确立了“商业目的”原则。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Wayfair v. South Dakota, 585 U.S. 162 (2018)：** 虽然主要涉及销售税，但法院推翻州税收管辖权实际存在要求的判决对企业州税责任产生了重大影响。
 
 ## 德国
@@ -87,6 +98,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国的企业税制由两种主要税收组成：由《企业所得税法》（Körperschaftsteuergesetz, KStG）规制的企业所得税（Körperschaftsteuer）和由《营业税法》（Gewerbesteuergesetz, GewStG）规制的营业税（Gewerbesteuer）。两者合计形成约30%的企业有效税率，因市镇而异。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Detlev-Rohwedder-Haus_2015.jpg/1280px-Detlev-Rohwedder-Haus_2015.jpg" alt="联邦财政部所在的柏林德特勒夫·罗韦德大楼" loading="lazy" />
+<figcaption>位于柏林德特勒夫·罗韦德大楼的联邦财政部负责《公司所得税法》（KStG）等联邦税收立法，而营业税（Gewerbesteuer）则因市镇而异。<span class="credit">Perituss, <a href="https://commons.wikimedia.org/wiki/File:Detlev-Rohwedder-Haus_2015.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### 税率组成
 
@@ -123,6 +139,11 @@ Gewerbesteuer的Hebesatz差异显著：慕尼黑适用490%，汉堡470%，柏林
 
 理事会指令(EU) 2022/2523于2022年12月14日通过，实施OECD/G20包容性框架的第二支柱规则。该指令确立了：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_002.jpg/1280px-Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_002.jpg" alt="经合组织总部所在的巴黎拉米埃特城堡" loading="lazy" />
+<figcaption>支柱二全球最低税由总部设在巴黎拉米埃特城堡的经合组织/二十国集团包容性框架制定，并在欧盟通过第2022/2523号指令实施。<span class="credit">MySociety, <a href="https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_20_March_2019_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 - 收入纳入规则（IIR），要求母实体在其子公司在任何辖区的税率低于15%最低税率时缴纳补足税。
 - 低税利润规则（UTPR），在IIR不适用时提供兜底机制。
 - 合格国内最低补足税（QDMTT）选项，允许各辖区在国内征收补足税。
@@ -134,6 +155,11 @@ Gewerbesteuer的Hebesatz差异显著：慕尼黑适用490%，汉堡470%，柏林
 ### 国家援助执法
 
 欧盟委员会积极运用国家援助规则（TFEU第107-108条）来挑战优惠性企业税收安排：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="卢森堡的欧盟法院" loading="lazy" />
+<figcaption>2024年9月，卢森堡的欧盟法院维持了欧盟委员会要求爱尔兰向Apple追回130亿欧元的决定。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **星巴克/荷兰：** 委员会认定一项转让定价裁定提供了选择性优势。
 - **亚马逊/卢森堡：** 委员会要求追回约2.5亿欧元。

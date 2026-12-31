@@ -4,7 +4,8 @@ name: "ニューロテクノロジー規制：法域横断的法的分析"
 date: "2026-03-24"
 nationality: "比較法"
 occupation: ["テクノロジー法", "生命倫理", "人権法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/EEG_cap.jpg"
+imageCredit: "Thuglas at English Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:EEG_cap.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Neurotechnology"
 lastUpdated: "2026-03-24"
@@ -77,6 +78,11 @@ lastUpdated: "2026-03-24"
 | ミネソタ | HF 1370（2024年） | 提出済；包括的ニューロデータ保護 |
 | バーモント | S 203（2024年） | 委員会審査中 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ac/Brain-computer_interface_%28schematic%29.jpg" alt="ブレイン・コンピュータ・インターフェースの模式図" loading="lazy" />
+<figcaption>ブレイン・コンピュータ・インターフェース（BCI）の模式図。神経信号を記録・解読して外部機器を操作する。<span class="credit">Carmena et al., PLoS Biology, <a href="https://commons.wikimedia.org/wiki/File:Brain-computer_interface_(schematic).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.5">CC BY 2.5</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -124,6 +130,11 @@ Deutscher Ethikratは、2023年11月14日にその意見「Mensch und Maschine -
 
 本勧告は拘束力を持たないが、韓国、米国、およびドイツを含むOECD加盟国に対する規範的期待を確立している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_002.jpg/1280px-Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_002.jpg" alt="パリ、ラ・ミュエット城のOECD本部" loading="lazy" />
+<figcaption>パリのラ・ミュエット城にあるOECD本部。OECD理事会は2019年にニューロテクノロジーに関する勧告を採択した。<span class="credit">MySociety, <a href="https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_20_March_2019_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 欧州評議会戦略的行動計画（2023年）
 
 欧州評議会の生命倫理委員会（DH-BIO）は、2023年にニューロテクノロジーと人権に関する戦略的行動計画を開始し、既存の人権文書――特に欧州人権条約および人権と生物医学に関するオビエド条約（1997年）――が精神的プライバシー、認知的自由、および個人のアイデンティティに対するニューロテクノロジー関連の脅威から十分に保護しているかどうかを検討している。
@@ -142,9 +153,19 @@ Deutscher Ethikratは、2023年11月14日にその意見「Mensch und Maschine -
 
 IBCは2021年12月にその報告書「ニューロテクノロジーの倫理」を公表し、国がニューロテクノロジーガバナンスに特化した法的枠組みを策定することを勧告した。対象分野は精神的プライバシー、認知的自由（自己の精神状態を変更する権利）、精神的完全性の権利（不正な操作からの保護）、および心理的連続性（個人のアイデンティティの保存）である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Paris_-_UNESCO_%2829775501630%29.jpg/1280px-Paris_-_UNESCO_%2829775501630%29.jpg" alt="パリのユネスコ本部" loading="lazy" />
+<figcaption>パリのユネスコ本部。ユネスコはニューロテクノロジーに関する国際的な倫理基準づくりを主導してきた。<span class="credit">Fred Romero from Paris, France, <a href="https://commons.wikimedia.org/wiki/File:Paris_-_UNESCO_(29775501630).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### チリ――憲法上のニューロライツ
 
 4つの主要法域の外ではあるが、チリの先駆的なニューロライツ法制は言及に値する。2021年10月25日、チリはチリ憲法第19条第1号の改正を通じてニューロライツを憲法上保護した最初の国となり、「科学的および技術的発展は人々への奉仕を旨とし、生命並びに身体的および精神的完全性の尊重のもとに行われなければならない」と定めた。実施法（Ley 21.383/2024）は脳データの販売、商業化、および不正使用を禁止し、精神的プライバシーの保護を確立している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Edificio_del_Congreso_Nacional_de_Chile_%28Valpara%C3%ADso%29.jpg/1280px-Edificio_del_Congreso_Nacional_de_Chile_%28Valpara%C3%ADso%29.jpg" alt="バルパライソのチリ国民議会議事堂" loading="lazy" />
+<figcaption>2021年に神経の権利（ニューロライツ）を保護するため憲法を改正したバルパライソのチリ国民議会議事堂。<span class="credit">ShootingStarMax, <a href="https://commons.wikimedia.org/wiki/File:Edificio_del_Congreso_Nacional_de_Chile_(Valpara%C3%ADso).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

@@ -4,7 +4,8 @@ name: "Consumer Fraud: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Consumer Protection", "Criminal Law", "Commercial Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Federal_Trade_Commission_Building_3.jpg/1280px-Federal_Trade_Commission_Building_3.jpg"
+imageCredit: "Kurt Kaiser, <a href=\"https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_3.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Consumer_fraud"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ South Korea's consumer fraud framework operates through multiple statutes enforc
 ### Voice Phishing (보이스피싱) and Telecommunications Fraud
 
 South Korea has experienced a significant epidemic of voice phishing and telecommunications fraud, with reported damages exceeding 700 billion KRW ($525 million) in 2023. The government has responded with:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Voice_Phishing_Caution_Sticker_20200215_141527.jpg/1280px-Voice_Phishing_Caution_Sticker_20200215_141527.jpg" alt="Seoul police sticker warning against voice phishing" loading="lazy" />
+<figcaption>A Seoul police warning sticker against voice phishing; reported voice phishing losses in South Korea exceeded 700 billion KRW in 2023.<span class="credit">H. Y. Shin 000, <a href="https://commons.wikimedia.org/wiki/File:Voice_Phishing_Caution_Sticker_20200215_141527.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 **Special Act on Prevention of Telecommunications-Based Financial Fraud (전기통신금융사기 피해 방지 및 피해금 환급에 관한 특별법):** Provides for:
 - Rapid account freezing upon fraud report
@@ -126,6 +132,11 @@ Germany addresses consumer fraud through a combination of competition law, civil
 
 Germany's consumer fraud enforcement model differs fundamentally from the American model:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Kirchenallee_-_Verbraucherzentrale_Hamburg.jpg" alt="Office of the Verbraucherzentrale Hamburg consumer advice centre" loading="lazy" />
+<figcaption>German consumer fraud enforcement relies on competitors and qualified consumer organizations such as the Verbraucherzentralen and their federation, the vzbv, rather than on a public agency.<span class="credit">Oxfordian Kissuth, <a href="https://commons.wikimedia.org/wiki/File:Kirchenallee_-_Verbraucherzentrale_Hamburg.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Competitor Enforcement:** Under UWG Section 8, competitors have standing to bring injunction actions against unfair commercial practices. This "private attorney general" model means that market participants police each other's practices.
 
 **Consumer Organization Actions:** Qualified consumer organizations (qualifizierte Einrichtungen), most notably the Verbraucherzentrale Bundesverband (vzbv, Federation of German Consumer Organizations), have standing to bring injunction actions under UWG Section 8(3)(3) and the Unterlassungsklagengesetz (UKlaG, Injunctions Act).
@@ -191,6 +202,11 @@ The availability of multiple (treble) damages and attorney's fees in American UD
 ### Digital Consumer Fraud
 
 All jurisdictions are rapidly adapting to digital consumer fraud, but the EU has taken the most comprehensive regulatory approach through the DSA's platform obligations, the UCPD's extension to digital practices, and the Consumer Rights Directive's application to digital content contracts. The United States relies more heavily on FTC enforcement actions against specific bad actors. South Korea has focused on telecommunications fraud through specialized legislation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/SMS_Phishing_Attack_Example.jpg/1280px-SMS_Phishing_Attack_Example.jpg" alt="Smartphone showing a phishing text message" loading="lazy" />
+<figcaption>A smishing text message on a smartphone; all four systems are adapting their consumer fraud rules to digital deception of this kind.<span class="credit">Johnathan.g.freeman, <a href="https://commons.wikimedia.org/wiki/File:SMS_Phishing_Attack_Example.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Timeline
 

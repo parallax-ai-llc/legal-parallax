@@ -4,7 +4,8 @@ name: "Joint Ventures: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Corporate and Commercial Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg"
+imageCredit: "Andersen Pecorone, <a href=\"https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joint_venture"
 lastUpdated: "2026-03-16"
@@ -77,6 +78,11 @@ South Korea does not have a dedicated joint venture statute. Joint ventures are 
 
 **Supreme Court Decision 2013두24471 (2015):** The Court upheld the KFTC's prohibition of a joint venture between two major steel producers, finding that the venture would create a dominant position in the specialty steel market and substantially reduce competition.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="Korea Fair Trade Commission building in Sejong" loading="lazy" />
+<figcaption>The Korea Fair Trade Commission in Sejong, which reviews joint ventures as business combinations under the Monopoly Regulation and Fair Trade Act.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Joint Venture Governance
 
 Korean law provides flexibility in structuring joint venture governance, but certain Commercial Code provisions are mandatory:
@@ -131,6 +137,11 @@ The United States treats joint ventures as a category of business collaboration 
 - The contributing parties each have total assets or annual net sales of $23.9 million or more (2025 threshold, adjusted annually)
 - The value of the joint venture interest exceeds $119.5 million (2025 threshold)
 - The formation constitutes an "acquisition" of voting securities or assets
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Federal_Trade_Commission_Building_3.jpg/1280px-Federal_Trade_Commission_Building_3.jpg" alt="Federal Trade Commission headquarters (Apex Building) in Washington, D.C." loading="lazy" />
+<figcaption>The Federal Trade Commission's Apex Building in Washington, D.C.; the FTC and the Justice Department share Hart-Scott-Rodino premerger review.<span class="credit">Kurt Kaiser, <a href="https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></span></figcaption>
+</figure>
 
 ### CFIUS Review
 
@@ -209,6 +220,11 @@ The formation of a joint venture may constitute a "concentration" (Zusammenschlu
 - **B4-39/21 (Lufthansa / ITA Airways JV, 2022):** Assessment of an airline joint venture under merger control and cartel prohibition provisions
 - **B2-96/14 (Edeka / Tengelmann JV):** Ministererlaubnis (ministerial authorization) granted after Bundeskartellamt prohibition
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Bundeskartellamt%2C_Adenauerallee%2C_Bonn.jpg/1280px-Bundeskartellamt%2C_Adenauerallee%2C_Bonn.jpg" alt="Bundeskartellamt (Federal Cartel Office) in Bonn" loading="lazy" />
+<figcaption>The Bundeskartellamt in Bonn, which reviews joint ventures under the merger control provisions of the GWB.<span class="credit">Atelier Ralf Majewska, <a href="https://commons.wikimedia.org/wiki/File:Bundeskartellamt,_Adenauerallee,_Bonn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### Foreign Investment Screening
 
 **Außenwirtschaftsgesetz (AWG) and Außenwirtschaftsverordnung (AWV):** Since the 2020 amendments, Germany has significantly strengthened its foreign investment screening regime:
@@ -285,6 +301,11 @@ Joint ventures that do not qualify as concentrations under the EUMR are assessed
 **OAO Neftyanaya Kompaniya Yukos v. Russia (Application No. 14902/04, ECtHR Grand Chamber Judgment of July 31, 2014):** While concerning corporate taxation rather than a joint venture directly, the Grand Chamber's analysis of state interference with corporate property rights through disproportionate enforcement measures has direct implications for joint venture participants.
 
 **Bosphorus Hava Yollari Turizm ve Ticaret Anonim Sirketi v. Ireland (Application No. 45036/98, ECtHR Grand Chamber Judgment of June 30, 2005):** The Court established that EU law compliance creates a rebuttable presumption of Convention compliance ("Bosphorus presumption"), relevant where EU competition law decisions affect joint venture participants' property rights.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>A courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

@@ -4,7 +4,8 @@ name: "清洁空气权：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "环境法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Seoul_with_lots_of_fine_dust.jpg/1280px-Seoul_with_lots_of_fine_dust.jpg"
+imageCredit: "Hyeonyoung Lee 21, <a href=\"https://commons.wikimedia.org/wiki/File:Seoul_with_lots_of_fine_dust.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_a_healthy_environment"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-16"
 
 该特别法于2019年在公众对严重微尘事件的强烈抗议下颁布，建立了国家微尘信息中心，规定了季节性微尘管理措施（12月至3月），授权采取包括限制车辆运行和建筑活动在内的紧急减排措施，并制定了微尘管理综合计划。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Pollution_in_South-Korea.jpg/1280px-Pollution_in_South-Korea.jpg" alt="雾霾天里笼罩韩国城市的细颗粒物。" loading="lazy" />
+<figcaption>雾霾天里笼罩韩国城市的细颗粒物。<span class="credit">ElisaRoxanna, <a href="https://commons.wikimedia.org/wiki/File:Pollution_in_South-Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **关键措施：** 在高污染时段对首尔都市圈（수도권）的5级排放车辆实施运行限制；学校和公共设施强制安装空气质量监测设备；燃煤发电厂季节性停运；以及国家排放清单制度。
 
 ### 首尔都市圈空气质量改善
@@ -65,6 +71,11 @@ lastUpdated: "2026-03-16"
 
 **国家环境空气质量标准（NAAQS）：** EPA设定初级标准（以充分的安全边际保护公众健康）和次级标准（保护公共福利，包括能见度、农作物和建筑物）针对六种标准污染物：PM2.5和PM10、臭氧、NO2、SO2、CO和铅。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/President_Richard_Nixon_Signing_the_Clean_Air_Act_of_1970_-_DPLA_-_ac3a845d229fd20c924ced98545a1f71.jpg/1280px-President_Richard_Nixon_Signing_the_Clean_Air_Act_of_1970_-_DPLA_-_ac3a845d229fd20c924ced98545a1f71.jpg" alt="尼克松总统签署1970年《清洁空气法》修正案。" loading="lazy" />
+<figcaption>尼克松总统签署1970年《清洁空气法》修正案。<span class="credit">White House Photo Office, <a href="https://commons.wikimedia.org/wiki/File:President_Richard_Nixon_Signing_the_Clean_Air_Act_of_1970_-_DPLA_-_ac3a845d229fd20c924ced98545a1f71.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **2024年PM2.5标准修订：** 2024年2月，EPA最终确定将PM2.5年均标准从12 μg/m³收紧至9 μg/m³，这是十多年来最重大的收紧，使美国标准更接近世卫组织建议。
 
 **州实施计划（SIP）：** 各州必须制定并实施实现NAAQS的计划，EPA保留在州计划不充分时实施联邦实施计划（FIP）的权限。
@@ -74,6 +85,11 @@ lastUpdated: "2026-03-16"
 ### 关键诉讼
 
 **Massachusetts v. EPA, 549 U.S. 497 (2007)：** 最高法院认定温室气体属于《清洁空气法》下的"空气污染物"，EPA有权且有义务对其进行监管。这一里程碑式判决确立了各州有资格挑战联邦机构在气候相关空气污染方面的不作为。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/EPA_HQ_-_WJ_Clinton_Building_-_Main_entrance_-_2018a.jpg/1280px-EPA_HQ_-_WJ_Clinton_Building_-_Main_entrance_-_2018a.jpg" alt="位于华盛顿特区的美国环境保护署（EPA）总部。" loading="lazy" />
+<figcaption>位于华盛顿特区的美国环境保护署（EPA）总部。<span class="credit">Moreau1, <a href="https://commons.wikimedia.org/wiki/File:EPA_HQ_-_WJ_Clinton_Building_-_Main_entrance_-_2018a.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **West Virginia v. EPA, 597 U.S. 697 (2022)：** 最高法院援引"重大问题原则"，认定EPA不能使用《清洁空气法》第111(d)条来实施"清洁电力计划"通过发电转移方法减少电力行业排放的做法。这一判决大大限制了EPA利用现有法定授权应对气候变化的权限。
 
@@ -115,6 +131,11 @@ lastUpdated: "2026-03-16"
 
 联邦宪法法院在这一具有里程碑意义的气候案件中认定，德国《联邦气候保护法》（Bundes-Klimaschutzgesetz, KSG）部分违宪，因为其对2030年后减排目标的规定不够具体，实质上将过度的减排负担推迟给了未来几代人。法院认为，基本法第20a条（保护自然生存基础的国家义务）与基本权利相结合，创造了一种"跨代自由保障"（intertemporale Freiheitssicherung），禁止国家过快消耗剩余碳预算以至于未来几代人将面临对其自由的不成比例的限制。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2021年作出诺伊鲍尔案裁定的卡尔斯鲁厄联邦宪法法院。" loading="lazy" />
+<figcaption>2021年作出诺伊鲍尔案裁定的卡尔斯鲁厄联邦宪法法院。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **影响：** 该判决促使德国政府在数月内修改了KSG，将气候中和目标从2050年提前至2045年，并收紧了中期目标。
 
 ### 清洁空气计划与城市出行
@@ -140,6 +161,11 @@ lastUpdated: "2026-03-16"
 ### 欧洲人权法院判例法
 
 **Fadeyeva v. Russia（申请号55723/00，2005年6月9日判决）：** 法院认定国家未能将居住在严重污染钢铁厂附近的居民搬迁违反了第8条。法院确立了即使没有直接的身体伤害，当环境污染达到一定严重程度时，也可构成对私人和家庭生活的干涉。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="欧洲人权法院大审判庭。" loading="lazy" />
+<figcaption>欧洲人权法院大审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Tatar v. Romania（申请号67021/01，2009年1月27日判决）：** 一家金矿发生氰化钠泄漏事件后，法院认定国家未能保护申请人免受环境伤害违反了第8条，强调了预防原则和国家监管危险活动的积极义务。
 

@@ -4,7 +4,8 @@ name: "グリーンウォッシング規制：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "消費者保護"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Greenwashing_%284157080569%29.jpg/1280px-Greenwashing_%284157080569%29.jpg"
+imageCredit: "Johan Eklund, <a href=\"https://commons.wikimedia.org/wiki/File:Greenwashing_(4157080569).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Greenwashing"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 韓国のグリーンウォッシング規制体制は、消費者保護法、環境法、金融規制法の組み合わせにより運営されている。表示・広告の公正化に関する法律（표시·광고의 공정화에 관한 법률）が主要な手段として機能し、すべての分野にわたり虚偽または誇大な広告、欺瞞的な広告、不当な比較広告を禁止している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="政府世宗庁舎にある韓国公正取引委員会。" loading="lazy" />
+<figcaption>政府世宗庁舎にある韓国公正取引委員会。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### KFTC執行
 
@@ -60,6 +66,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 米国は、専用のグリーン表示法ではなく、一般的な消費者保護・広告法を通じてグリーンウォッシングに対処している。連邦取引委員会法第5条（15 U.S.C. Section 45）は、「商取引における、または商取引に影響を与える不公正または欺瞞的な行為もしくは慣行」を広く禁止しており、誤解を招く環境表示に対するFTC執行の法的根拠を提供している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="ワシントンD.C.の米連邦取引委員会（FTC）本部（エイペックス・ビル）。" loading="lazy" />
+<figcaption>ワシントンD.C.の米連邦取引委員会（FTC）本部（エイペックス・ビル）。<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### FTCグリーンガイド（16 C.F.R. Part 260）
 
@@ -99,6 +110,11 @@ Lanham Act第43条(a)は、環境表示を含む虚偽または誤解を招く�
 
 ドイツのグリーンウォッシング執行は、主に誤解を招く商業慣行を禁止する不正競争防止法（UWG、Gesetz gegen den unlauteren Wettbewerb）第5条を通じて運営されており、競合他社、業界団体、消費者団体が差止命令および損害賠償を求めることを可能にする強力な私的執行メカニズムを提供している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="カールスルーエにあるドイツの民事・刑事の最上級裁判所、連邦通常裁判所（BGH）。" loading="lazy" />
+<figcaption>カールスルーエにあるドイツの民事・刑事の最上級裁判所、連邦通常裁判所（BGH）。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### UWGグリーンウォッシング判例法
 
 ドイツの裁判所は、UWGに基づく訴訟を通じて広範なグリーンウォッシング判例法を発展させてきた。
@@ -135,6 +151,11 @@ Lanham Act第43条(a)は、環境表示を含む虚偽または誤解を招く�
 ### 不公正商業慣行指令（UCPD）改正
 
 グリーン移行のための消費者エンパワーメント指令（Directive 2024/825）は、2024年2月28日に採択され、グリーンウォッシングを特にターゲットとするようUCPD（2005/29/EC）を改正する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="ストラスブールの欧州議会本会議場。" loading="lazy" />
+<figcaption>ストラスブールの欧州議会本会議場。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **新たに禁止される慣行（附属書I「ブラックリスト」に追加）：**
 - 認証スキームまたは公的機関によって設立されたものに基づかないサステナビリティラベルの表示

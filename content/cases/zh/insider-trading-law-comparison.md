@@ -4,7 +4,8 @@ name: "内幕交易：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "证券法", "金融犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/No_Known_Restrictions_Trading_Floor%2C_New_York_Stock_Exchange_%28Highsmith_LOC%29_%286718386525%29.jpg/1280px-No_Known_Restrictions_Trading_Floor%2C_New_York_Stock_Exchange_%28Highsmith_LOC%29_%286718386525%29.jpg"
+imageCredit: "Carol M. Highsmith, <a href=\"https://commons.wikimedia.org/wiki/File:No_Known_Restrictions_Trading_Floor,_New_York_Stock_Exchange_(Highsmith_LOC)_(6718386525).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Insider_trading"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的内幕交易制度由《金融投资服务与资本市场法》（FSCMA，亦称《资本市场法》）规定，该法于2009年作为该国证券监管的全面改革而颁布。FSCMA第174条禁止在韩国交易所上市的公司的特定内部人员——包括高管、员工、大股东（持股10%以上）及行使监管权力的人——在持有未公开重大信息期间交易该公司证券。该禁令延伸至直接从内部人处获得此类信息的任何人（第一代受领人）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="釜山的韩国交易所总部" loading="lazy" />
+<figcaption>釜山的韩国交易所总部；在韩国交易所市场的内幕交易受《资本市场法》第174条禁止。<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 重大信息被定义为与发行人的业务或管理相关的、未向公众公开的、可能对投资者的投资决策或证券价格产生重大影响的信息。
 
@@ -71,6 +77,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 美国没有明确定义或禁止内幕交易的独立联邦法规。相反，内幕交易责任是通过对Securities Exchange Act of 1934第10(b)条和SEC Rule 10b-5的司法解释发展而来的，这些条款禁止任何人在证券买卖中使用"任何欺诈手段、计谋或诡计"或实施"构成或将构成对任何人的欺诈或欺骗的任何行为、做法或商业行为"。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="华盛顿特区的美国证券交易委员会（SEC）总部" loading="lazy" />
+<figcaption>依据《证券交易法》第10(b)条和10b-5规则提起内幕交易民事诉讼的美国证券交易委员会总部。<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 其他法律依据包括：
 
@@ -161,6 +172,11 @@ BaFin可对过失或较轻违法行为处以行政罚款：
 
 联邦金融监管局（Bundesanstalt für Finanzdienstleistungsaufsicht, BaFin）是主要执法机构。BaFin监控证券市场、调查涉嫌内幕交易，并可将案件移交检察机关进行刑事追诉。Wirecard丑闻后，2021年《金融市场完整性加强法》（FISG）扩大了BaFin的权力，赋予其对上市公司财务报表进行法证审计的权限。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Bafin_Frankfurt.jpg/1280px-Bafin_Frankfurt.jpg" alt="法兰克福的德国联邦金融监管局（BaFin）" loading="lazy" />
+<figcaption>德国内幕交易的主要执法机构——联邦金融监管局（BaFin）位于法兰克福的证券监管办公楼。<span class="credit">Asdrubal, <a href="https://commons.wikimedia.org/wiki/File:Bafin_Frankfurt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 标志性案件
 
 **保时捷-大众收购案（2008-2015年）：**在德国最引人瞩目的市场操纵和内幕交易调查之一中，BaFin调查了前保时捷首席执行官Wendelin Wiedeking和首席财务官Holger Härter在企图收购大众汽车中的角色。保时捷秘密积累了大众43%的股份，并持有未披露的额外32%的期权，引发了一场逼空行情，使大众一度成为全球市值最高的公司。2016年，斯图加特地方法院以证据不足以证明二人有意操纵市场为由宣告Wiedeking和Härter无罪。
@@ -194,6 +210,11 @@ BaFin可对过失或较轻违法行为处以行政罚款：
 ### Spector推定
 
 在Spector Photo Group NV v. CBFA (Case C-45/08, 2009)中，欧盟法院确立了一项可反驳的推定：持有内幕信息并交易相关金融工具的人被推定"使用"了该信息。CJEU裁定该推定不违反ECHR第6条第2款规定的无罪推定，因为被告保留反驳推定的权利且辩护权得到保障。这种客观方法——持有加交易等于推定使用——与美国的主观故意要求相比，显著降低了监管机构的举证负担。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg" alt="卢森堡的欧盟法院" loading="lazy" />
+<figcaption>在Spector Photo Group案（2009年）中确立内幕信息&quot;使用&quot;可反驳推定的欧盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### ECHR判例法
 

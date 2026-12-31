@@ -4,7 +4,8 @@ name: "妨碍司法公正：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "司法程序", "诉讼程序"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Watergate_complex.jpg/1280px-Watergate_complex.jpg"
+imageCredit: "U.S. District Court for the District of Columbia, <a href=\"https://commons.wikimedia.org/wiki/File:Watergate_complex.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Obstruction_of_justice"
 lastUpdated: "2026-03-11"
@@ -85,6 +86,11 @@ lastUpdated: "2026-03-11"
 
 **国家情报院（NIS）毁灭证据案（2017年）：**前国家情报院院长被依据第155条指控下令系统性销毁与该机构在2012年总统选举期间对平民进行非法监控和政治干预相关的文件和数字记录。该案凸显了将毁灭证据条款适用于试图使其机构免受司法审查的高级情报官员的做法。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="首尔的韩国宪法法院大楼" loading="lazy" />
+<figcaption>2017年3月裁定弹劾朴槿惠总统成立的韩国宪法法院。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 法律框架
@@ -102,6 +108,11 @@ lastUpdated: "2026-03-11"
 - **18 U.S.C. 第1519条——在联邦调查中销毁、篡改或伪造记录：**作为2002年《萨班斯-奥克斯利法》的一部分制定，本条广泛地将明知故犯地销毁或隐藏任何记录、文件或有形物品且意图妨碍、影响或阻碍任何联邦调查或诉讼程序的行为定为犯罪，无论该诉讼程序当时是否正在进行。
 
 - **18 U.S.C. 第1001条——虚假陈述：**虽然在技术上不属于第73章，但本条将明知在联邦机关或联邦诉讼程序中作出实质性虚假陈述的行为定为犯罪。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Enron_Complex.jpg/1280px-Enron_Complex.jpg" alt="休斯敦的前安然公司总部大楼" loading="lazy" />
+<figcaption>休斯敦的前安然公司总部。安然与安达信丑闻促使国会在2002年《萨班斯-奥克斯利法案》中增设18 U.S.C.第1519条。<span class="credit">Alex, <a href="https://commons.wikimedia.org/wiki/File:Enron_Complex.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 犯罪构成要件
 
@@ -147,6 +158,11 @@ lastUpdated: "2026-03-11"
 **United States v. Stewart（2004年）：**玛莎·斯图尔特在与其出售ImClone Systems股票相关的案件中被判共谋罪、妨碍司法公正罪和向联邦调查人员作虚假陈述罪。她从未被指控内幕交易本身。斯图尔特被判处五个月监禁和五个月居家监禁，说明妨碍调查的行为可能比被调查的行为本身承担更严重的后果。
 
 **Fischer v. United States, 603 U.S. ___ (2024)：**最高法院缩小了18 U.S.C. 第1512(c)(2)条的适用范围，裁定该条款的适用要求被告的行为必须与证据或记录存在某种关联，而不能作为对任何妨碍正式诉讼程序行为的兜底条款。这一裁定对起诉2021年1月6日国会大厦冲击事件参与者产生了重大影响。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Martha_Stewart_David_Shankbone_2010.jpg/1280px-Martha_Stewart_David_Shankbone_2010.jpg" alt="2010年的玛莎·斯图尔特" loading="lazy" />
+<figcaption>2004年因妨碍司法和向联邦调查人员作虚假陈述被定罪的玛莎·斯图尔特。<span class="credit">David Shankbone, <a href="https://commons.wikimedia.org/wiki/File:Martha_Stewart_David_Shankbone_2010.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ## 德国
 
@@ -197,6 +213,11 @@ lastUpdated: "2026-03-11"
 
 **大众汽车排放丑闻——毁灭证据诉讼程序（2015年至今）：**在"柴油门"排放欺诈案中，德国检察官调查了大众汽车员工销毁或隐藏与未决调查相关文件和通信的指控。多名员工面临妨碍刑事处罚（Strafvereitelung）相关指控，被指在得知监管调查即将来临后从手机和服务器中删除数据，展示了第258条在现代监管环境下对企业妨碍司法公正行为的适用。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="卡尔斯鲁厄的德国联邦最高法院(BGH)大楼" loading="lazy" />
+<figcaption>德国刑事案件最高审级——位于卡尔斯鲁厄的联邦最高法院(Bundesgerichtshof)。<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权公约与欧盟
 
 ### 法律框架
@@ -239,6 +260,11 @@ lastUpdated: "2026-03-11"
 **Kress v. France（2001年）：**法院处理了司法诉讼中公正性的外观问题，认定政府专员参与最高行政法院的审议，即使以非投票身份参与，也违反了第6条，从而确立了反对对公正诉讼程序的结构性阻碍的标准。
 
 **Navalnyy v. Russia（2018年）：**大审判庭认定对反对派领导人阿列克谢·纳瓦尔尼的反复逮捕、拘留和起诉具有政治动机，构成对其权利的非公约规定目的的限制（第18条结合第5条），确认将司法系统工具化以达到政治目的构成同时违反多项公约条款的系统性妨碍行为。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 欧盟指令实施
 

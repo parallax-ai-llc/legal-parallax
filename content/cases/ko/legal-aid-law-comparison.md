@@ -4,7 +4,8 @@ name: "법률구조: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["민사소송", "사법 접근성", "인권"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Clarence_Earl_Gideon.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Clarence_Earl_Gideon.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legal_aid"
 lastUpdated: "2026-03-11"
@@ -69,6 +70,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 미국은 헌법적 권리(형사만), 연방 재원, 주 프로그램, 민간 자선 제공을 결합한 복잡하고 분절된 법률구조 환경을 가지고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Gideon_petition_for_certiorari.jpg/1280px-Gideon_petition_for_certiorari.jpg" alt="기디언 대 웨인라이트(1963) 판결로 이어진 클래런스 얼 기디언의 자필 상고허가 신청서" loading="lazy" />
+<figcaption>기디언 대 웨인라이트(1963) 판결로 이어진 클래런스 얼 기디언의 자필 상고허가 신청서.<span class="credit">Clarence Earl Gideon, <a href="https://commons.wikimedia.org/wiki/File:Gideon_petition_for_certiorari.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **수정헌법 제6조 -- 형사사건에서의 변호인 선임권:** "모든 형사소추에서 피고인은...자신의 변호를 위한 변호인의 조력을 받을 권리를 향유한다." Gideon v. Wainwright, 372 U.S. 335 (1963)에서 대법원은 수정헌법 제14조를 통해 주에 적용되는 수정헌법 제6조가 변호사를 선임할 경제적 능력이 없는 형사사건 피고인에게 변호인을 제공할 것을 주 법원에 요구한다고 판시하였다. 이 권리는 Argersinger v. Hamlin, 407 U.S. 25 (1972)에서 실제 구금에 이르는 경범죄 사건으로 확대되었다.
 
@@ -154,6 +160,11 @@ StPO 제140조에 따라 법원은 다음의 경우 변호인(Pflichtverteidiger
 ### ECHR 제6조 제3항 (c)호 -- 형사 법률구조
 
 제6조 제3항 (c)호는 형사 범죄로 기소된 모든 사람이 "직접 변호하거나, 자신이 선택한 변호인의 조력을 받거나, 변호인 선임을 위한 충분한 자력이 없고 사법의 이익이 요구하는 경우 무료로 제공받을" 권리를 규정한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Salduz v. Turkey (사건번호 36391/02, 대재판부, 2008년 11월 27일):** 대재판부는 제6조 제3항 (c)호가 경찰의 최초 심문 시부터 변호인 접근을 요구한다고 판시하여, 법률 지원에 대한 권리가 형사절차의 가장 초기 단계에서 부착됨을 확립하였다.
 

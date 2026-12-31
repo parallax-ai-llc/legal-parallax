@@ -4,7 +4,8 @@ name: "Material über sexuellen Kindesmissbrauch: Eine rechtsvergleichende Analy
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Strafrecht", "Kinderschutz", "Digitale Kriminalität"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Le_Palais_de_l%27Europe_%C3%A0_Strasbourg.jpg/1280px-Le_Palais_de_l%27Europe_%C3%A0_Strasbourg.jpg"
+imageCredit: "Le Commissaire, <a href=\"https://commons.wikimedia.org/wiki/File:Le_Palais_de_l'Europe_%C3%A0_Strasbourg.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_sexual_abuse_material"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ Der Fall veranlasste die Nationalversammlung, die Strafen für digitale Sexualst
 
 Im September 2024 änderte Südkorea das Act on Special Cases Relating to Punishments for Sexual Offences, um die Verbreitung von Deepfake-Pornografie zu adressieren. Die Änderungen sehen eine Höchststrafe von sieben Jahren Haft für die Erstellung oder Verbreitung von Deepfake-Sexualinhalten vor und bis zu drei Jahre Haft oder eine Geldstrafe von bis zu 30 Mio. KRW für den Besitz oder das Anschauen solchen Materials. Diese Bestimmungen gelten unabhängig davon, ob die dargestellte Person minderjährig ist, wobei die Strafen verschärft werden, wenn die Opfer Kinder oder Jugendliche sind.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg" alt="Nationalversammlungsgebäude in Yeouido, Seoul" loading="lazy" />
+<figcaption>Im September 2024 änderte die Nationalversammlung das Sondergesetz über die Bestrafung von Sexualdelikten und stellte bereits Besitz und Betrachten sexueller Deepfakes unter Strafe.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## Vereinigte Staaten
 
 ### Rechtlicher Rahmen
@@ -85,6 +91,11 @@ Die Vereinigten Staaten unterhalten einen der weltweit umfassendsten föderalen 
 ### Wegweisende Fälle
 
 **New York v. Ferber, 458 U.S. 747 (1982):** Der Supreme Court entschied einstimmig, dass Kinderpornografie keine geschützte Rede unter dem First Amendment ist, und etablierte eine neue Kategorie ungeschützter Äußerung, die sich von Obszönität unterscheidet. Das Gericht identifizierte fünf Gründe, die diesen Ausschluss rechtfertigen: das zwingende Interesse des Staates an der Verhinderung der Ausbeutung von Kindern; die intrinsische Verbindung zwischen Verbreitung und Missbrauch; den wirtschaftlichen Anreiz, den die Verbreitung für die Produktion schafft; den vernachlässigbaren Wert solchen Materials; und die Vereinbarkeit dieser Kategorisierung mit früheren First-Amendment-Grundsätzen. Paul Ferber, ein Buchhandlungsbesitzer in Manhattan, war nach New Yorker Strafrecht wegen des Verkaufs von Filmen verurteilt worden, die junge Jungen bei sexuellem Verhalten zeigten.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>In New York v. Ferber (1982) entschied der U.S. Supreme Court einstimmig, dass Darstellungen sexuellen Kindesmissbrauchs nicht unter den Schutz des First Amendment fallen.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Osborne v. Ohio, 495 U.S. 103 (1990):** Das Gericht erweiterte Ferber, um die Verfassungsmäßigkeit der Kriminalisierung des bloßen Besitzes von Kinderpornografie zu bestätigen, mit der Begründung, dass das Interesse des Staates am Schutz von Opfern Kindes die Regulierung auf jeder Stufe der Verteilungskette rechtfertige. Das Gericht entschied, dass das Verbot des Besitzes dazu dient, "den Markt auszutrocknen" für ausbeuterisches Material und die dauerhafte Aufzeichnung des Missbrauchs aus dem Verkehr zu ziehen.
 
@@ -118,6 +129,11 @@ Deutschland kriminalisiert CSAM-Straftaten unter § 184b des Strafgesetzbuches (
 
 Die bedeutsamste jüngste Entwicklung im deutschen CSAM-Recht ist die am 28. Juni 2024 in Kraft getretene Änderung, die Besitz- und Verbreitungsdelikte nach § 184b von Verbrechen (mit einer Mindeststrafe von einem Jahr) zurück zu Vergehen umqualifizierte. Diese Umkehrung einer Reform von 2021 erzeugte erhebliche öffentliche und politische Kontroversen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstagsgebäude in Berlin, Sitz des Bundestages" loading="lazy" />
+<figcaption>Mit der seit 28. Juni 2024 geltenden Änderung stufte der Bundestag Besitz und Verbreitung nach § 184b StGB vom Verbrechen wieder zum Vergehen herab.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Hintergrund der Reform von 2021:** Im Juni 2021 erhob der deutsche Gesetzgeber alle Straftaten nach § 184b in den Verbrechensstatus mit einer obligatorischen Mindeststrafe von einem Jahr Freiheitsstrafe. Während die Reform die Schwere dieser Straftaten signalisieren sollte, hatte sie unbeabsichtigte Folgen: Staatsanwälte verloren das Ermessen, geringfügige oder Grenzfälle einzustellen (etwa Eltern, die Material an die Polizei weiterleiten, oder Jugendliche, die Bilder in Peer-Beziehungen teilen), Richter konnten bei Ersttätern keine Bewährungsstrafen mehr verhängen, und eine Verurteilung führte automatisch zur Eintragung im Bundeszentralregister mit schwerwiegenden Nebenfolgen einschließlich des Verlusts öffentlicher Beschäftigung.
 
 **Verfassungsrechtliche Bedenken:** Das Bundesverfassungsgericht befasste sich mit diesen Fragen in einer Entscheidung vom September 2024 (2 BvR 618/24) und stellte fest, dass § 184b Abs. 3 Alt. 3 StGB in seiner vor der Änderung geltenden Fassung -- mit einer obligatorischen Mindeststrafe von einem Jahr und ohne Vorkehrung für minder schwere Fälle -- mit dem Verhältnismäßigkeitsgrundsatz und dem Übermaßverbot unvereinbar war. Diese verfassungsgerichtliche Entscheidung bestätigte die Entscheidung des Gesetzgebers, die Straftat umzuqualifizieren.
@@ -127,6 +143,11 @@ Die bedeutsamste jüngste Entwicklung im deutschen CSAM-Recht ist die am 28. Jun
 ### Durchsetzung
 
 Das deutsche Bundeskriminalamt (BKA) betreibt spezialisierte Einheiten zur Bekämpfung der sexuellen Online-Ausbeutung von Kindern. Das BKA arbeitet mit dem European Cybercrime Centre (EC3) von Europol zusammen und nimmt an internationalen Operationen teil. Das Netzwerkdurchsetzungsgesetz (NetzDG) und der EU Digital Services Act (DSA) erlegen in Deutschland tätigen Plattformen Pflichten zur Inhaltsmoderation und Berichterstattung auf.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/BKA-Wiesbaden-aeppelallee.JPG/1280px-BKA-Wiesbaden-aeppelallee.JPG" alt="Gebäude des Bundeskriminalamts in Wiesbaden" loading="lazy" />
+<figcaption>Das Bundeskriminalamt in Wiesbaden unterhält Spezialeinheiten gegen sexuelle Ausbeutung von Kindern im Netz und arbeitet mit dem Europäischen Zentrum zur Bekämpfung der Cyberkriminalität bei Europol zusammen.<span class="credit">Wo st 01 (There are 682 Pictures in my Category ) See also Toolserver, <a href="https://commons.wikimedia.org/wiki/File:BKA-Wiesbaden-aeppelallee.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 ## EGMR- und EU-Rahmen
 
@@ -169,6 +190,11 @@ Dies sind Mindestharmonisierungsstandards -- die Mitgliedstaaten müssen mindest
 ### EGMR-Rechtsprechung
 
 **K.U./Finnland (Beschw.-Nr. 2872/02, 2008):** Der Europäische Gerichtshof für Menschenrechte entschied, dass Finnland Artikel 8 (Recht auf Achtung des Privat- und Familienlebens) der Europäischen Konvention verletzt habe, indem es keinen rechtlichen Rahmen geschaffen habe, der die Identifizierung einer Person ermöglicht, die eine sexuelle Anzeige über einen 12-jährigen Jungen auf einer Internet-Datingseite veröffentlicht hatte. Der Gerichtshof betonte, dass Staaten eine positive Verpflichtung tragen, einen wirksamen strafrechtlichen Schutz vor sexueller Ausbeutung zu gewährleisten, und stellte fest, dass "der praktische und wirksame Schutz des Beschwerdeführers wirksame Schritte zur Identifizierung und Verfolgung des Täters erforderte". Dieses Urteil stellte fest, dass Datenschutzschutz für Internetnutzer nicht absolut sein kann, wenn sie die Untersuchung von Sexualstraftaten gegen Kinder behindern.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>In K.U. v. Finland (2008) entschied der Straßburger Gerichtshof, dass Staaten einen Rechtsrahmen zur Identifizierung von Personen schaffen müssen, die Kinder online ins Visier nehmen.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **M.C./Bulgarien (Beschw.-Nr. 39272/98, 2003):** Während es sich primär um einen Fall sexueller Übergriffe handelte, wurde die Argumentation des Gerichtshofs -- dass Staaten jede einvernehmlich nicht erfolgte sexuelle Handlung bestrafen und wirksam verfolgen müssen, einschließlich solcher, bei denen das Opfer keinen körperlichen Widerstand geleistet hat -- im breiteren Kontext der sexuellen Ausbeutung von Kindern angewandt, um den Grundsatz positiver staatlicher Verpflichtungen zum Schutz Minderjähriger zu bekräftigen.
 

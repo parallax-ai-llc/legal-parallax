@@ -4,7 +4,8 @@ name: "Incest Laws: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Family Law", "Sexual Offenses"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG"
+imageCredit: "Guido Radig at German Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legality_of_incest"
 lastUpdated: "2026-03-11"
@@ -49,6 +50,11 @@ South Korea does not have a standalone incest offense in the Criminal Act (형�
 **Clan Exogamy and the Same-Surname, Same-Origin Rule:** Until 2005, Article 809(1) of the Civil Act prohibited marriage between persons sharing the same surname and ancestral seat (동성동본 금혼, dongseonggonbon geumhon), a rule derived from Confucian patrilineal kinship principles. This prohibition was effectively broader than Western incest laws, preventing marriage between distantly related persons who shared a patrilineal ancestor, even those separated by many generations.
 
 **Constitutional Court Decision 97헌가12 (1997):** The Court ruled the same-surname, same-origin marriage ban unconstitutional, finding it violated the right to marry and the right to equality. The provision was formally abolished by amendment in 2005.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/South_Korean_Constitutional_Court_building.jpg/500px-South_Korean_Constitutional_Court_building.jpg" alt="Constitutional Court of Korea" loading="lazy" />
+<figcaption>The Constitutional Court of Korea, which in 1997 held the ban on marriage between persons of the same surname and ancestral seat unconstitutional.<span class="credit">Wndeowjdqh, <a href="https://commons.wikimedia.org/wiki/File:South_Korean_Constitutional_Court_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Enforcement
 
@@ -149,6 +155,11 @@ The Court held:
 - States enjoy a wide margin of appreciation in this area, given the lack of European consensus -- while some member states have decriminalized consensual adult incest (France, Belgium, Netherlands, Spain, Turkey), many others maintain criminal prohibitions
 - The German legislature was entitled to consider the protection of family structures, the prevention of genetic harm, and the protection against exploitation within familial power dynamics
 - **Conclusion:** No violation of Article 8. The criminalization of consensual adult incest falls within Germany's margin of appreciation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Strasbourg-_European_Court_of_Human_Rights.jpg/1280px-Strasbourg-_European_Court_of_Human_Rights.jpg" alt="Courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>The European Court of Human Rights, which in Stübing v. Germany (2012) found no violation of Article 8 in Germany's criminal ban on sibling incest.<span class="credit">CherryX, <a href="https://commons.wikimedia.org/wiki/File:Strasbourg-_European_Court_of_Human_Rights.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### European Landscape
 

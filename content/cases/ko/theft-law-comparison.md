@@ -4,7 +4,8 @@ name: "절도 및 재산범죄: 다국적 비교 분석"
 date: "2024-05-15"
 nationality: "Global"
 occupation: ["법률 분석", "형법", "비교법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Pickpocket_warning_sign,_train_station,_Turin,_Italy_(17783621312)_(fixed).jpg/1280px-Pickpocket_warning_sign,_train_station,_Turin,_Italy_(17783621312)_(fixed).jpg"
+imageCredit: "Cory Doctorow from Beautiful Downtown Burbank, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Pickpocket_warning_sign,_train_station,_Turin,_Italy_(17783621312)_(fixed).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theft"
 lastUpdated: "2026-03-11"
@@ -43,6 +44,11 @@ lastUpdated: "2026-03-11"
 ### 주요 판례
 
 **대법원 2017도16249 판결:** 법원은 절도와 사기의 경계를 명확히 하여, 기망에 의해 물건의 물리적 점유를 얻었으나 소유자가 구성적 점유를 유지하고 있는 경우, 그 물건을 가져가는 것은 사기가 아닌 절도에 해당한다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_(2020).jpg/1280px-Supreme_Court_of_Korea_(2020).jpg" alt="서울 서초동의 대법원" loading="lazy" />
+<figcaption>서울 서초동의 대법원<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **헌법재판소 2020헌바3 결정(2024년):** 재판소는 제344조의 포괄적 친족 절도 면제 조항을 위헌으로 결정하였으며, 상황에 관계없이 일률적으로 기소를 차단함으로써 피해자의 재산권과 평등권을 침해한다고 판시하였다.
 
@@ -128,6 +134,11 @@ lastUpdated: "2026-03-11"
 ### 주요 판례
 
 **BGH 1 StR 525/18 (2019):** 연방대법원(Bundesgerichtshof)은 일상적으로 소지하고 절도와 무관한 주머니칼이라도, 범인이 칼의 존재를 인식하고 쉽게 접근할 수 있다면 제244조에 따른 무기 절도에 해당한다고 판시하였다. 이 엄격한 해석은 형사변호사들로부터 비례성에 반한다는 비판을 받았다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(BGH)" loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH)<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **BVerfG 2 BvR 1895/19 (2020):** 연방헌법재판소는 제244조 제4항에 따른 주거침입절도의 1년 최소 형벌이 가택침입 피해자에 대한 심각한 심리적 영향을 고려하여 비례적이라고 판단하여 이를 합헌으로 결정하였다.
 

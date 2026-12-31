@@ -4,7 +4,8 @@ name: "Wahlbetrug: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Strafrecht", "Wahlrecht", "Verfassungsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Election_MG_3455.JPG/1280px-Election_MG_3455.JPG"
+imageCredit: "Rama, <a href=\"https://commons.wikimedia.org/wiki/File:Election_MG_3455.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en\">CC BY-SA 2.0 fr</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Electoral_fraud"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ Eine Verurteilung wegen einer Wahlstraftat hat schwere Nebenfolgen über die Str
 
 Die Nationale Wahlkommission operiert als unabhängiges verfassungsmäßiges Organ mit quasi-judikativer Befugnis. Ihr Personal kann Verstöße stoppen, Warnungen oder Korrekturanordnungen ausstellen und Strafanzeigen bei Strafverfolgungsbehörden einreichen. Die NEC unterhält Wahlüberwachungsteams auf allen Ebenen -- zentral, metropol/provinziell und Bezirk -- und betreibt ein Echtzeit-Wahlüberwachungssystem.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Republic_of_Korea_National_Election_Commission_1.jpg/1280px-Republic_of_Korea_National_Election_Commission_1.jpg" alt="Die Nationale Wahlkommission der Republik Korea in Gwacheon." loading="lazy" />
+<figcaption>Die Nationale Wahlkommission der Republik Korea in Gwacheon.<span class="credit">최광모, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_National_Election_Commission_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Vereinigte Staaten
 
 ### Rechtlicher Rahmen
@@ -120,6 +126,11 @@ Die Public Integrity Section des Justizministeriums und die Election Crimes Bran
 
 Deutschland adressiert Wahlbetrug durch eine eigene Gruppe strafrechtlicher Bestimmungen im Strafgesetzbuch (StGB), ergänzt durch das Bundeswahlgesetz (BWahlG) und das Europawahlgesetz (EuWG). Die einschlägigen strafrechtlichen Bestimmungen finden sich in den §§ 107 bis 108d des StGB, die im Kapitel über "Straftaten gegen Verfassungsorgane sowie bei Wahlen und Abstimmungen" angesiedelt sind. Diese Bestimmungen schützen die Integrität von Bundes-, Land- und Kommunalwahlen sowie der Wahlen zum Europäischen Parlament.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Das Reichstagsgebäude in Berlin, Sitz des Deutschen Bundestages." loading="lazy" />
+<figcaption>Das Reichstagsgebäude in Berlin, Sitz des Deutschen Bundestages.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Wesentliche Straftaten und Strafen
 
 **Störung einer Wahl (§ 107 StGB):** Wer eine Wahl oder die Feststellung ihres Ergebnisses durch Gewalt, Drohung mit Gewalt oder durch List unrechtmäßig verhindert oder stört, wird mit Freiheitsstrafe bis zu 5 Jahren oder mit Geldstrafe bestraft. Der Versuch ist strafbar.
@@ -167,6 +178,11 @@ Der Gerichtshof wendet einen Verhältnismäßigkeitstest auf Beschränkungen der
 ### Wegweisende EGMR-Fälle
 
 **Mathieu-Mohin und Clerfayt v. Belgien (1987):** Der Gerichtshof etablierte den grundlegenden Rahmen für die Auslegung von Artikel 3 des Protokolls Nr. 1 und entschied, dass die Bestimmung individuelle Rechte garantiert -- einschließlich des Wahlrechts und des Rechts, sich zur Wahl zu stellen -- und dass Beschränkungen verhältnismäßig zu einem legitimen Ziel sein müssen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte." loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Hirst v. Vereinigtes Königreich (Nr. 2) [GC] (2005):** Die Große Kammer entschied, dass das pauschale Verbot der Stimmabgabe für Gefangene durch das Vereinigte Königreich Artikel 3 des Protokolls Nr. 1 verletzte. Der Gerichtshof entschied, dass eine allgemeine, automatische und undifferenzierte Entrechtung aller verurteilten Gefangenen, unabhängig von der Art oder Schwere ihres Vergehens, mit der Konvention unvereinbar war. Dieser Fall etablierte, dass Beschränkungen des Wahlrechts verhältnismäßig und individualisiert sein müssen.
 

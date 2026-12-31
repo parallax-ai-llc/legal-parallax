@@ -4,7 +4,8 @@ name: "气候流离失所与难民法：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "人权法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Tarawa%2C_Kiribati_ESA22224800.jpeg/1280px-Tarawa%2C_Kiribati_ESA22224800.jpeg"
+imageCredit: "European Space Agency, <a href=\"https://commons.wikimedia.org/wiki/File:Tarawa,_Kiribati_ESA22224800.jpeg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en\">CC BY-SA 3.0 igo</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Climate_refugee"
 lastUpdated: "2026-03-16"
@@ -81,6 +82,11 @@ TPS对气候流离失所的关键局限包括：(1) 指定要求一个具体、�
 - **In re S-E-G-, 24 I&N Dec. 579 (BIA 2008)：** 虽非气候案件，但确立了"特定社会群体"分析框架，气候流离失所群体需在该框架下证明社会区分度和特殊性——这一标准对气候相关群体而言一直难以满足。
 - **Torres v. Barr（第九巡回法院, 2020年）：** 危地马拉庇护申请人主张干旱导致的作物歉收迫使其从农村迁移到城市构成一种迫害形式。第九巡回法院驳回了该诉求，认为与受保护理由之间缺乏关联。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/South_Tarawa_from_the_air.jpg/1280px-South_Tarawa_from_the_air.jpg" alt="基里巴斯南塔拉瓦的航拍图，一条夹在潟湖与海洋之间的狭长陆地" loading="lazy" />
+<figcaption>约阿内·泰蒂奥塔主张海平面上升使南塔拉瓦等基里巴斯低洼环礁上的生活危及生命，联合国人权事务委员会于2020年对其案件作出决定。<span class="credit">Photo taken by Government of Kiribati employee in the course of their work, <a href="https://commons.wikimedia.org/wiki/File:South_Tarawa_from_the_air.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -105,11 +111,21 @@ TPS对气候流离失所的关键局限包括：(1) 指定要求一个具体、�
 - **VG Düsseldorf, Urteil vom 22. November 2023, 6 K 5679/23.A：** 一家行政法院基于干旱、饥荒和氏族迫害的综合效应，授予一名索马里国民AufenthG第60(5)条下的驱逐禁止，代表了德国法学中新兴的"气候叠加"方式。
 - **融合与移民专家委员会（Sachverständigenrat für Integration und Migration）报告（2024年）：** 专家委员会建议德国制定积极的气候流离失所法律框架，包括考虑人道主义签证计划和扩大辅助保护标准。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Federal_Administrative_Court_Leipzig_at_night_1_%28aka%29.jpg/1280px-Federal_Administrative_Court_Leipzig_at_night_1_%28aka%29.jpg" alt="夜色中的莱比锡联邦行政法院大楼" loading="lazy" />
+<figcaption>莱比锡联邦行政法院在2010年6月29日的判决（10 C 10.09）中认定，目的国极端恶劣的人道状况可构成禁止遣返的理由。<span class="credit">This file is licensed under the Creative Commons Attribution-Share Alike 2.5 Generic license. You are free: to share – to copy, distribut..., <a href="https://commons.wikimedia.org/wiki/File:Federal_Administrative_Court_Leipzig_at_night_1_(aka).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院/欧盟框架
 
 ### 公约条款
 
 《欧洲人权公约》提供了适用于气候流离失所的最发达的区域人权框架：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>斯特拉斯堡法院关于第2、3、8条的判例，包括 Verein KlimaSeniorinnen Schweiz v. Switzerland（2024年）案，塑造了防止被遣返至气候相关危害之地的保护框架。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **第3条——禁止酷刑和不人道或有辱人格的待遇：** 禁止将人遣返至构成不人道或有辱人格待遇条件的绝对禁令是欧洲人权法院体系中最强有力的不驱回保护。欧洲人权法院已逐步将第3条的范围扩展至目的地国的社会经济匮乏（M.S.S. v. Belgium and Greece, 2011年）、无法获得医疗治疗的严重疾病（Paposhvili v. Belgium, 大法庭, 2016年, App. No. 41738/10）以及接收设施条件（Tarakhel v. Switzerland, 大法庭, 2014年, App. No. 29217/12）。气候引发的极端匮乏可能触发第3条。
 - **第2条——生命权：** 各国对保护生命免受可预见风险（包括环境风险）负有积极义务。欧洲人权法院关于环境灾害的判例（Budayeva v. Russia, 2008年, App. No. 15339/02，泥石流死亡）和工业危害（Oneryildiz v. Turkey, 大法庭, 2004年, App. No. 48939/99，废物场甲烷爆炸）确立了未能采取合理保护措施应对已知环境威胁违反第2条。

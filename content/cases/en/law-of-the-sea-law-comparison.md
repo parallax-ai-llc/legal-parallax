@@ -4,7 +4,8 @@ name: "Law of the Sea: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["International Law", "Maritime Law", "Environmental Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/07/Hamburg.IntSeegerichtshof.Elbseite.wmt.jpg"
+imageCredit: "Wmeinhart, <a href=\"https://commons.wikimedia.org/wiki/File:Hamburg.IntSeegerichtshof.Elbseite.wmt.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/United_Nations_Convention_on_the_Law_of_the_Sea"
 lastUpdated: "2026-03-11"
@@ -65,6 +66,11 @@ Despite non-ratification, the US recognizes most UNCLOS provisions as reflective
 
 **Outer Continental Shelf Lands Act (OCSLA, 43 U.S.C. Section 1331 et seq.):** Establishes federal jurisdiction over submerged lands beyond state waters and governs mineral resource development on the outer continental shelf.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Exxon_Valdez_Cleanup.jpg/1280px-Exxon_Valdez_Cleanup.jpg" alt="Cleanup after the 1989 Exxon Valdez spill, which prompted the Oil Pollution Act of 1990" loading="lazy" />
+<figcaption>Cleanup after the 1989 Exxon Valdez spill, which prompted the Oil Pollution Act of 1990.<span class="credit">PH2 POCHE, <a href="https://commons.wikimedia.org/wiki/File:Exxon_Valdez_Cleanup.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Magnuson-Stevens Fishery Conservation and Management Act (16 U.S.C. Section 1801 et seq.):** Establishes the framework for fisheries management within the US EEZ, administered by NOAA through regional fishery management councils.
 
 **Oil Pollution Act of 1990 (OPA, 33 U.S.C. Section 2701 et seq.):** Enacted following the Exxon Valdez spill, establishes liability, compensation, and prevention requirements for oil pollution.
@@ -91,6 +97,11 @@ The ICJ's judgment in the North Sea Continental Shelf Cases (Federal Republic of
 ### Offshore Renewable Energy
 
 Germany has become a world leader in offshore wind energy regulation, with significant implications for the law of the sea. The Seeanlagengesetz (Marine Facilities Act) and the Windenergie-auf-See-Gesetz (Offshore Wind Energy Act, WindSeeG, 2017) govern the construction and operation of offshore wind farms in the German EEZ. Germany's 2023 offshore wind energy strategy targets 30 GW of installed capacity by 2030 and 70 GW by 2045, requiring extensive spatial planning of maritime zones.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Nordsee_One_Offshore_Windpark.jpg/1280px-Nordsee_One_Offshore_Windpark.jpg" alt="The Nordsee One offshore wind farm in the German exclusive economic zone" loading="lazy" />
+<figcaption>The Nordsee One offshore wind farm in the German exclusive economic zone.<span class="credit">Capmat007, <a href="https://commons.wikimedia.org/wiki/File:Nordsee_One_Offshore_Windpark.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Environmental Protection
 
@@ -124,6 +135,11 @@ The International Tribunal for the Law of the Sea, established under UNCLOS Part
 ### Philippines v. China (2016)
 
 The Annex VII Arbitral Tribunal's award in the South China Sea Arbitration (Philippines v. China, PCA Case No. 2013-19, Award of July 12, 2016) was one of the most significant law of the sea decisions. The Tribunal found that China's claim to historic rights within the nine-dash line was without legal foundation under UNCLOS, that certain features in the Spratly Islands were not entitled to EEZ or continental shelf under Article 121(3), and that China had violated Philippines' sovereign rights within its EEZ.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Peace_Palace_The_Hague.jpg/1280px-Peace_Palace_The_Hague.jpg" alt="The Peace Palace in The Hague, seat of the Permanent Court of Arbitration that heard the South China Sea arbitration" loading="lazy" />
+<figcaption>The Peace Palace in The Hague, seat of the Permanent Court of Arbitration that heard the South China Sea arbitration.<span class="credit">Iamthestig, <a href="https://commons.wikimedia.org/wiki/File:Peace_Palace_The_Hague.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### EU Marine Strategy Framework Directive
 

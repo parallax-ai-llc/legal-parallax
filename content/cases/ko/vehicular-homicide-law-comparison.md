@@ -4,7 +4,8 @@ name: "차량 과실치사: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "교통법", "살인"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Kurf%C3%BCrstendamm.jpg/1280px-Kurf%C3%BCrstendamm.jpg"
+imageCredit: "Emmeff, <a href=\"https://commons.wikimedia.org/wiki/File:Kurf%C3%BCrstendamm.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vehicular_homicide"
 lastUpdated: "2026-03-11"
@@ -84,6 +85,11 @@ lastUpdated: "2026-03-11"
 
 획기적인 캘리포니아 대법원 판례인 People v. Watson (1981)은 사람을 사망에 이르게 한 음주운전자가 단순한 차량 과실치사가 아닌 2급 살인으로 기소될 수 있음을 확립했다. 1979년, Robert Watson은 법적 기준을 훨씬 초과하는 혈중알코올농도로 극도로 만취한 상태에서 시속 35마일 구간에서 약 시속 85마일로 운전하고 적색 신호를 무시하여 다른 차량과 충돌, 탑승자 2명을 사망에 이르게 했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Supreme_Court_of_California.jpg/1280px-Supreme_Court_of_California.jpg" alt="샌프란시스코의 캘리포니아주 대법원 건물" loading="lazy" />
+<figcaption>1981년 People v. Watson 사건을 선고한 캘리포니아주 대법원.<span class="credit">Marincyclist, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_California.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 법원은 Watson의 행위가 묵시적 악의(implied malice)의 인정을 뒷받침하기에 충분한 "생명에 대한 무분별한 무시"를 보여주었다고 판시했다 -- 피고인은 자신의 행위가 타인의 생명을 위태롭게 한다는 것을 알면서도 생명에 대한 의식적 무시로 행동했다. 이로 인해 범죄는 캘리포니아 형법 제187조에 따른 차량 과실치사에서 2급 살인으로 격상되었다.
 
 Watson 이후, 캘리포니아 법원은 "Watson 경고" -- 음주운전으로 유죄 판결을 받은 모든 사람에게 음주운전이 본질적으로 인간의 생명에 위험하며 미래의 음주운전 치사가 살인 혐의로 이어질 수 있다는 공식 경고 -- 를 발전시켰다. 이전 Watson 경고의 존재는 위험에 대한 주관적 인식의 강력한 증거가 되어, 이후의 살인 혐의를 입증하기가 실질적으로 용이해진다.
@@ -145,6 +151,11 @@ Watson 살인 유죄 판결은 주 교도소에서 15년 이상 무기징역을 
 
 2016년 2월 1일, 두 명의 젊은 남성이 고성능 차량으로 베를린 중심부의 쿠어퓌르스텐담 대로에서 즉석 도로경주를 벌였으며, 시속 50km 구간에서 시속 170km(시속 106마일)에 도달하고 여러 차례 적색 신호를 무시했다. 운전자 중 한 명이 교차로에 적법하게 진입한 지프와 충돌하여 69세 운전자를 즉사시켰다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="카를스루에의 독일 연방대법원(BGH)" loading="lazy" />
+<figcaption>쿠담 레이싱 사건의 살인 유죄 판결을 심사한 카를스루에의 연방대법원.<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 베를린 지방법원(Landgericht Berlin)은 두 피고인 모두를 StGB 제211조에 따른 모살(Mord)로 유죄 판결했다 -- 독일 교통사고 사건에서 역사상 처음이었다. 이전 법원은 가장 극악한 교통사고 사망도 과실치사(제222조)로 취급하여 종종 집행유예 형을 선고했다. 법원은 피고인들이 미필적 고의(bedingter Vorsatz / dolus eventualis)를 가지고 행동했다고 인정했다: 그들은 경주가 누군가를 사망에 이르게 할 가능성을 인식하고 그 결과를 감수했다.
 
 연방대법원(Bundesgerichtshof)은 처음에 미필적 고의가 충분히 입증되었는지 의문을 제기하며 유죄 판결을 파기하고 재심을 명했다. 환송심에서 베를린 지방법원은 주운전자를 다시 모살로, 두 번째 운전자를 모살 미수로 유죄 판결했다. 이 사건은 독일에서 치명적 교통사고에 관한 법적 담론을 근본적으로 전환시켜, 운전대 뒤에서의 극단적 무모함이 단순한 과실이 아닌 모살에 해당할 수 있음을 확립했다.
@@ -166,6 +177,11 @@ Watson 살인 유죄 판결은 주 교도소에서 15년 이상 무기징역을 
 1. **소극적 의무:** 국가는 불법적인 생명 박탈을 삼가야 한다.
 2. **적극적 실체적 의무:** 국가는 효과적인 도로안전법의 제정 및 집행을 포함하여, 관할 내 사람들의 생명을 보호하기 위한 적절한 조치를 취해야 한다.
 3. **적극적 절차적 의무:** 국가는 도로교통 사고를 포함하여 개인이 사망한 경우 효과적인 공식 수사를 실시해야 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>도로 사망 사고에 관한 국가의 의무에 제2조를 적용하는 스트라스부르의 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### ECHR 주요 판례
 

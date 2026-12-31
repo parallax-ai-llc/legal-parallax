@@ -4,7 +4,8 @@ name: "의료 사기: 관할권 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["형법", "의료법", "금융 범죄"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg"
+imageCredit: "APK, <a href=\"https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Health_care_fraud"
 lastUpdated: "2026-03-11"
@@ -72,6 +73,11 @@ lastUpdated: "2026-03-11"
 - **Anti-Kickback Statute (AKS, 42 U.S.C. section 1320a-7b(b)):** 연방 의료 프로그램에서 지불 가능한 항목 또는 서비스와 관련하여 환자 의뢰 또는 사업 창출을 유도하거나 보상하기 위한 보수의 알면서 고의적인 지급 또는 수령을 금지한다. 위반은 중범죄로 최대 10년 징역 및 위반당 최대 10만 달러 벌금, 위반당 최대 5만 달러의 민사 벌금 및 관련 보수의 3배에 해당하는 배상을 수반한다.
 - **Stark Law (의사 자기의뢰법, 42 U.S.C. section 1395nn):** 의사가 자신 또는 직계 가족이 재정적 관계를 가진 기관에 Medicare 또는 Medicaid 환자를 지정 의료 서비스를 위해 의뢰하는 것을 금지한다(특정 예외가 적용되지 않는 한). 위반 시 부적절한 서비스 건당 최대 15,000달러, 우회 계획당 최대 100,000달러의 민사 벌금, 3배 배상, Medicare 제외가 적용된다.
 - **민사 벌금법 (CMPL, 42 U.S.C. section 1320a-7a):** HHS가 허위 청구 및 리베이트 위반을 포함한 다양한 형태의 의료 사기에 대해 행정 벌금을 부과할 수 있도록 허용한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Hubert_H._Humphrey_Building.jpg/1280px-Hubert_H._Humphrey_Building.jpg" alt="메디케어·메디케이드 사기를 감시하는 감찰관실을 둔 보건복지부 본부, 워싱턴 D.C.의 휴버트 H. 험프리 빌딩." loading="lazy" />
+<figcaption>메디케어·메디케이드 사기를 감시하는 감찰관실을 둔 보건복지부 본부, 워싱턴 D.C.의 휴버트 H. 험프리 빌딩.<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Hubert_H._Humphrey_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 범죄 구성요건 (18 U.S.C. section 1347)
 
@@ -183,6 +189,11 @@ ECHR은 의료 사기를 다루는 특정 조항을 포함하지 않는다. 그�
 - **유럽검찰청 (EPPO):** PIF 지침에 따라 설립된 EPPO는 EU 기금이 투입된 의료 프로그램을 포함하여 EU의 재정적 이익에 영향을 미치는 범죄에 대한 수사 및 기소를 수행한다. 회원국이 PIF 지침을 적절히 전환하는 것은 효과적인 EPPO 운영에 필수적이다.
 - **유럽의료사기부패네트워크 (EHFCN):** 의료 및 사기 대응 분야에서 활동하는 유럽 기관들의 네트워크로, 의료 사기의 예방, 탐지, 조사 및 기소에 있어 회원들을 지원한다. EHFCN은 2025년 11월 마드리드에서 16개국 45개 기관의 115명 이상이 참가한 제16회 국제 컨퍼런스를 개최했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Berlaymont.jpg" alt="유럽부패방지청(OLAF)이 속한 유럽연합 집행위원회 본부, 브뤼셀 베를레몽 건물." loading="lazy" />
+<figcaption>유럽부패방지청(OLAF)이 속한 유럽연합 집행위원회 본부, 브뤼셀 베를레몽 건물.<span class="credit">Stern, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 유럽 의료 사기의 규모
 
 EHFCN 및 관련 연구는 유럽 전역에서 연간 약 560억 유로가 의료 사기로 손실되는 것으로 추산하고 있으며 -- 이는 하루 거의 8천만 유로로, EU 전체 국가 보건 예산의 5% 이상에 해당한다. 이 수치는 문제의 규모와 조직적 집행 노력의 추진력을 보여준다.
@@ -192,6 +203,11 @@ EHFCN 및 관련 연구는 유럽 전역에서 연간 약 560억 유로가 의�
 **Lopes de Sousa Fernandes v. Portugal (2017, 대재판부):** 재판소는 (a) 규제 체계가 환자의 생명을 보호하지 못하거나, (b) 당국이 병원 서비스의 체계적 기능 장애로 인한 환자에 대한 체계적 위험을 알았거나 알았어야 하는 경우 의료 맥락에서 제2조가 관여할 수 있다고 확립했다. 주로 의료 과실 사건이나, 의료 사기가 체계적 자원 박탈을 야기하는 상황에도 이 원칙이 적용된다.
 
 **Paposhvili v. Belgium (2016, 대재판부):** 재판소는 의료 사건에서 제3조의 한도를 정제하여, 중병 환자의 퇴거가 "건강 상태의 심각하고 급격하며 돌이킬 수 없는 악화로 인한 극심한 고통 또는 기대수명의 현저한 감소"에 대한 실질적 위험에 처하게 될 것이라고 믿을 실질적 근거가 있는 경우 제3조가 관여할 수 있다고 판결했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 대법정." loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 대법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

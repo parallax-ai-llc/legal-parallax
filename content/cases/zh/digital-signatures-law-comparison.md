@@ -4,7 +4,8 @@ name: "电子签名：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["技术法", "合同法", "认证"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Berlaymont_building_%28DSCF7542-DSCF7548%29.jpg/1280px-Berlaymont_building_%28DSCF7542-DSCF7548%29.jpg"
+imageCredit: "Trougnouf (Benoit Brummer), <a href=\"https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Digital_signature"
 lastUpdated: "2026-03-11"
@@ -46,6 +47,11 @@ lastUpdated: "2026-03-11"
 **技术中立框架：** 改革后的法律将附着于或在逻辑上与电子文件相关联的任何电子信息认定为有效的电子签名，无论底层技术如何。这使基于区块链的签名、生物特征认证、基于移动设备的签名和其他新兴技术具有法律效力。
 
 **认可电子签名服务：** 建立了"认可电子签名服务"（인정 전자서명）的新类别，提供商由韩国互联网振兴院（KISA，한국인터넷진흥원）对其运营和技术能力进行政府评估，但不被授予垄断地位。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="通过2020年《电子签名法》修订废除“公认认证书”垄断地位的韩国国会" loading="lazy" />
+<figcaption>通过2020年《电子签名法》修订废除“公认认证书”垄断地位的韩国国会<span class="credit">Alain Seguin at Flickr , from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 当前状况
 
@@ -116,6 +122,11 @@ Government Paperwork Elimination Act (GPEA, 1998)要求联邦机构提供电子�
 
 德国身份证（Personalausweis）自2010年起纳入了电子身份识别功能（eID-Funktion），使电子政务服务和私营部门应用能够进行安全的在线认证。截至2024年，超过7000万张德国身份证携带eID功能，但在线认证的使用率仍然相对较低。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/45/Mustermann_Deutscher_Personalausweis_%282010%29_Vorderseite.jpg" alt="2010年启用的德国身份证样本，其芯片支持在线身份认证（eID）" loading="lazy" />
+<figcaption>2010年启用的德国身份证样本，其芯片支持在线身份认证（eID）<span class="credit">Bundesrepublik Deutschland, Bundesministerium des Innern., <a href="https://commons.wikimedia.org/wiki/File:Mustermann_Deutscher_Personalausweis_(2010)_Vorderseite.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## ECHR与欧盟
 
 ### 欧盟电子签名指令1999/93/EC
@@ -131,6 +142,11 @@ Government Paperwork Elimination Act (GPEA, 1998)要求联邦机构提供电子�
 **信任服务提供商：** eIDAS为合格信任服务提供商（QTSPs）建立了监管框架，这些提供商必须满足严格的技术和组织要求，接受定期合规评估，并受国家监管机构的监督。欧盟可信列表公布所有成员国的QTSPs。
 
 **电子印章：** eIDAS为法人引入了电子印章，类似于自然人的电子签名，使组织能够确保文件的来源和完整性。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="斯特拉斯堡欧洲议会的半圆形会议厅" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲议会的半圆形会议厅<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### eIDAS 2.0 (Regulation (EU) 2024/1183)
 

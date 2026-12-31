@@ -4,7 +4,8 @@ name: "제품 리콜: 관할권별 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["소비자 보호", "제품 안전", "규제법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg"
+imageCredit: "EmDee, <a href=\"https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Product_recall"
 lastUpdated: "2026-03-11"
@@ -185,6 +186,11 @@ GPSR은 낮은 리콜 이행률(소비자 제품의 경우 종종 30% 미만)이
 ### ECHR 차원
 
 ECHR은 제품 리콜을 직접 다루지 않으나, 제2조(생명권) 및 제8조(사생활)에 따른 적극적 의무 법리는 국가가 위험한 제품의 알려진 위험으로부터 보호하는 규제 체계를 유지할 것을 요구한다. Oeneryildiz v. Turkey (2004)에서 대재판부는 국가가 제2조에 따라 제품 안전 규제로 확장되는 생명권에 대한 위협에 대한 효과적 억지를 제공하도록 설계된 입법적·행정적 체계를 수립하고 적용할 적극적 의무가 있다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

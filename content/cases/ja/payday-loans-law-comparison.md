@@ -4,7 +4,8 @@ name: "ペイデイローン規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["銀行法", "消費者保護", "社会政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/CFPB_Consumer_Financial_Protection_Bureau_entrance_Washington_DC_2025-02-10_11-14-45.jpg/1280px-CFPB_Consumer_Financial_Protection_Bureau_entrance_Washington_DC_2025-02-10_11-14-45.jpg"
+imageCredit: "G. Edward Johnson, <a href=\"https://commons.wikimedia.org/wiki/File:CFPB_Consumer_Financial_Protection_Bureau_entrance_Washington_DC_2025-02-10_11-14-45.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Payday_loan"
 lastUpdated: "2026-03-11"
@@ -172,6 +173,11 @@ CCD IIは金利上限を課す加盟国の権限を明確に肯定している�
 ### ECHR判例法
 
 **Vaskrsić v. Slovenia（申立番号31371/12、ECtHR、2017年4月25日）：** 裁判所は、少額の債務を回収するために不均衡な強制措置（申立人の住居の売却）が用いられた場合に、第1議定書第1条の違反を認定した。この事件は、国が均衡のとれた債務執行手続きを確保する積極的義務を有することを確立し、攻撃的なペイデイローンの回収慣行に関連している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Zolotas v. Greece (No. 2)（申立番号66610/09、ECtHR、2013年6月29日）：** 裁判所は休眠口座への利息賦課を扱い、第1議定書第1条の違反を認定した。不均衡な金融費用に関する判決の原則は、ペイデイローンの借換の累積コストに関連する。
 

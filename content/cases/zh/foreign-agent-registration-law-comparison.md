@@ -4,7 +4,8 @@ name: "外国代理人登记：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["选举法", "国家安全", "透明度法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg/1280px-2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg"
+imageCredit: "Gunnar Klack, <a href=\"https://commons.wikimedia.org/wiki/File:2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_Agents_Registration_Act"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-11"
 
 在针对2022年总统选举的外国影响行动被曝光后，国会提出了多项提案，旨在制定全面的《外国代理人登记法》（외국대리인등록법）。支持者指出需要提高外国政府和国有企业游说活动的透明度，特别是在韩国处于美中之间地缘政治位置的背景下。反对者则担忧此类立法可能压制合法的学术和文化交流，不成比例地影响海外韩裔社区，以及复制俄罗斯外国代理人法的威权主义潜力。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg" alt="首尔汝矣岛的韩国国会议事堂" loading="lazy" />
+<figcaption>首尔汝矣岛的韩国国会议事堂<span class="credit">Alain Seguin, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 法律框架
@@ -99,6 +105,11 @@ FARA执法历史上一直较少，司法部更倾向于通过非正式合规函�
 
 德国对外国代理人活动的监管经历了重大转变，最终以2024年《外国代理人透明度法》为高潮。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="联邦议院所在地柏林国会大厦" loading="lazy" />
+<figcaption>联邦议院所在地柏林国会大厦<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **StGB第99条——为外国势力从事情报活动（Geheimdienstliche Agententätigkeit）：** 这一刑事条款属于德国《刑法典》中危害国家罪章节，将为外国势力或其中间人从事针对联邦德国的情报活动定为犯罪。该罪可处五年以下有期徒刑或罚款。第99条关注秘密情报搜集而非公开游说或倡导。
 
 **《游说登记法》（Lobbyregistergesetz, 2022年）：** 该法于2022年1月1日生效，建立了寻求影响联邦议院和联邦政府的利益代表的强制性公共登记。虽然非专门针对外国代理人，但如果代表外国利益的组织从事针对联邦机构的游说活动，登记册将覆盖这些组织。登记人须披露其客户、利益领域和财务资源。
@@ -124,6 +135,11 @@ FARA执法历史上一直较少，司法部更倾向于通过非正式合规函�
 ### Ecodefence v. Russia（大审判庭，2022年）
 
 大审判庭在Ecodefence and Others v. Russia（申请编号9988/13，2022年6月14日判决）中的里程碑式判决审理了俄罗斯2012年《关于履行外国代理人职能的非营利组织法》（通常称为"外国代理人法"）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院大楼<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **背景：** 俄罗斯法律要求接受外国资助并从事广义"政治活动"的非营利组织登记为"外国代理人"——一个在苏联时代具有强烈贬义的术语。被指定为外国代理人的组织须接受强化报告要求、所有出版材料的强制标注以及定期审计。不遵守可导致重大经济处罚和强制解散。
 

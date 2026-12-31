@@ -4,7 +4,8 @@ name: "生物识别数据监管：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["科技法", "隐私法", "数据保护"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/67/Fingerprint_scanner_identification.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "Rachmaninoff, <a href=\"https://commons.wikimedia.org/wiki/File:Fingerprint_scanner_identification.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Biometrics"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 美国依赖州级生物识别隐私法，缺乏联邦综合性法规，造成各司法管辖区之间义务的显著差异。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Illinois_State_Capitol_dome.jpg/1280px-Illinois_State_Capitol_dome.jpg" alt="斯普林菲尔德的伊利诺伊州议会大厦穹顶" loading="lazy" />
+<figcaption>伊利诺伊州议会大厦，美国唯一赋予私人诉权的生物识别法律——2008年《生物识别信息隐私法》（BIPA）在此制定。<span class="credit">Daniel Schwen, <a href="https://commons.wikimedia.org/wiki/File:Illinois_State_Capitol_dome.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **伊利诺伊州Biometric Information Privacy Act (BIPA, 740 ILCS 14, 2008)：** BIPA仍然是全球最具影响力的生物识别隐私法规。2008年在Pay By Touch（一家基于指纹的支付公司）破产后颁布，BIPA旨在防止生物识别数据进入不受监管的市场。主要规定：
 
@@ -125,6 +131,11 @@ AI Act (Regulation (EU) 2024/1689)引入了额外限制：
 
 **禁止行为（第5条）：** 在公共可进入空间中为执法目的进行的实时远程生物识别被禁止，仅有需要司法授权的狭窄例外。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Live_Facial_Recognition_van.jpg/1280px-Live_Facial_Recognition_van.jpg" alt="装有实时人脸识别摄像头的警车" loading="lazy" />
+<figcaption>装有实时人脸识别摄像头的警车。欧盟《人工智能法》原则上禁止执法机关在公共场所进行实时远程生物识别。<span class="credit">Secretlondon, <a href="https://commons.wikimedia.org/wiki/File:Live_Facial_Recognition_van.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **高风险分类：** 不在禁止范围内的生物识别系统被归类为高风险（附件III，第1类），须接受合规评估、风险管理、透明度和准确性要求。
 
 ### 执法指令 (2016/680)
@@ -134,6 +145,11 @@ Directive 2016/680规制主管机关为执法目的处理包括生物识别数�
 ### 欧洲人权法院
 
 **S. and Marper v. United Kingdom (Applications Nos. 30562/04 and 30566/04, Grand Chamber Judgment of December 4, 2008)：** 关于生物识别数据保留的开创性ECHR判决。大审判庭一致认定，英国保留被逮捕但未被定罪者的指纹、细胞样本和DNA档案构成违反第8条。法院判定，无差别地、全面保留未定罪者的生物识别数据不符合比例原则，无论犯罪预防的合法目的如何。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的主审判庭，本文引用的公约判例即在此作出。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Gaughran v. United Kingdom (Application No. 45245/15, Judgment of February 13, 2020)：** 法院认定，警方无限期保留所有已定罪者的生物识别数据（照片、指纹、DNA）且无任何审查机制构成违反第8条。法院强调，即使已定罪者也保留对其生物识别数据的隐私权，保留必须合乎比例原则并定期接受审查。
 

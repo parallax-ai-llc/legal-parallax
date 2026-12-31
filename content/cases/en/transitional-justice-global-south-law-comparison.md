@@ -4,7 +4,8 @@ name: "Transitional Justice: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Transitional Justice"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Desmond_Tutu_(47327456801)_(cropped_and_adjusted).jpg"
+imageCredit: "John Mathew Smith &amp; www.celebrity-photos.com from Laurel, <a href=\"https://commons.wikimedia.org/wiki/File:Desmond_Tutu_(47327456801)_(cropped_and_adjusted).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Transitional_justice"
 lastUpdated: "2026-03-17"
@@ -133,6 +134,11 @@ The National Truth Commission (Comissao Nacional da Verdade, CNV), established b
 The Philippines' engagement with the Marcos dictatorship (September 21, 1972 martial law declaration to February 25, 1986 People Power Revolution) has produced significant but incomplete accountability:
 
 **Presidential Commission on Good Government (PCGG):** Established by President Corazon Aquino through Executive Order No. 1 (February 28, 1986) to recover the estimated USD 5-10 billion in ill-gotten wealth accumulated by the Marcos family and their cronies. The PCGG has filed cases before the Sandiganbayan (anti-graft court) and recovered approximately USD 3.3 billion, including the 2003 forfeiture of USD 658 million in Marcos Swiss bank deposits.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/People_Power_Monument_Marker.jpg/1280px-People_Power_Monument_Marker.jpg" alt="Historical marker at the People Power Monument, Quezon City" loading="lazy" />
+<figcaption>National Historical Commission marker at the People Power Monument, which commemorates the 1986 revolution that ended the Marcos regime.<span class="credit">Markoolio97, <a href="https://commons.wikimedia.org/wiki/File:People_Power_Monument_Marker.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></span></figcaption>
+</figure>
 
 **Republic Act No. 10368 (Human Rights Victims Reparation and Recognition Act of 2013):** The Act established the Human Rights Victims' Claims Board (HRVCB) to receive and evaluate claims of human rights violations during the Marcos regime (September 21, 1972 to February 25, 1986). The law drew upon the USD 10 billion (PHP 10 billion) recovered through the Marcos ill-gotten wealth cases. The HRVCB accepted 75,749 applications and approved 11,103 claims (as of the Board's final report). Compensation was classified into:
 - Victims of killing: PHP 250,000

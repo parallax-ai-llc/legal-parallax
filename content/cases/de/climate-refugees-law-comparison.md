@@ -4,7 +4,8 @@ name: "Klimavertreibung und Flüchtlingsrecht: Rechtsvergleich zwischen den Rech
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Menschenrechte"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Tarawa%2C_Kiribati_ESA22224800.jpeg/1280px-Tarawa%2C_Kiribati_ESA22224800.jpeg"
+imageCredit: "European Space Agency, <a href=\"https://commons.wikimedia.org/wiki/File:Tarawa,_Kiribati_ESA22224800.jpeg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en\">CC BY-SA 3.0 igo</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Climate_refugee"
 lastUpdated: "2026-03-16"
@@ -81,6 +82,11 @@ Kritische Einschränkungen von TPS für Klimavertreibung umfassen: (1) die Besti
 - **In re S-E-G-, 24 I&N Dec. 579 (BIA 2008):** Obwohl kein Klimafall, etablierte er den Rahmen für die Analyse "besonderer sozialer Gruppen", nach dem klimavertriebene Gruppen soziale Unterscheidung und Spezifität nachweisen müssten -- ein Standard, den klimabasierte Gruppen kaum erfüllen konnten.
 - **Torres v. Barr (9th Cir. 2020):** Ein guatemaltekischer Asylsuchender argumentierte, dass dürrebedingte Ernteausfälle, die ländlich-urbane Migration erzwangen, eine Form der Verfolgung darstellten. Das Ninth Circuit wies den Anspruch zurück und stellte keinen Bezug zu einem geschützten Grund fest.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/South_Tarawa_from_the_air.jpg/1280px-South_Tarawa_from_the_air.jpg" alt="Luftaufnahme von South Tarawa, einem schmalen Landstreifen zwischen Lagune und Ozean in Kiribati" loading="lazy" />
+<figcaption>Ioane Teitiota machte geltend, der Meeresspiegelanstieg mache das Leben auf flachen Atollen Kiribatis wie South Tarawa lebensgefährlich; der UN-Menschenrechtsausschuss entschied 2020 über seinen Fall.<span class="credit">Photo taken by Government of Kiribati employee in the course of their work, <a href="https://commons.wikimedia.org/wiki/File:South_Tarawa_from_the_air.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## Deutschland
 
 ### Rechtsrahmen
@@ -105,11 +111,21 @@ Das Bundesamt für Migration und Flüchtlinge (BAMF) bearbeitet Asylanträge in 
 - **VG Düsseldorf, Urteil vom 22. November 2023, 6 K 5679/23.A:** Ein Verwaltungsgericht gewährte einem somalischen Staatsangehörigen ein Abschiebungsverbot nach § 60(5) AufenthG unter Berufung auf die kombinierten Auswirkungen von Dürre, Hungersnot und clanbasierter Verfolgung, was einen aufkommenden "Klima-Plus"-Ansatz in der deutschen Rechtsprechung darstellt.
 - **Bericht des Sachverständigenrats für Integration und Migration (2024):** Der Sachverständigenrat empfahl Deutschland, einen proaktiven Rechtsrahmen für Klimavertreibung zu entwickeln, einschließlich der Erwägung humanitärer Visaprogramme und erweiterter Kriterien für subsidiären Schutz.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Federal_Administrative_Court_Leipzig_at_night_1_%28aka%29.jpg/1280px-Federal_Administrative_Court_Leipzig_at_night_1_%28aka%29.jpg" alt="Gebäude des Bundesverwaltungsgerichts in Leipzig bei Nacht" loading="lazy" />
+<figcaption>Mit Urteil vom 29. Juni 2010 (10 C 10.09) entschied das Bundesverwaltungsgericht in Leipzig, dass extreme humanitäre Verhältnisse im Zielstaat ein Abschiebungsverbot begründen können.<span class="credit">This file is licensed under the Creative Commons Attribution-Share Alike 2.5 Generic license. You are free: to share – to copy, distribut..., <a href="https://commons.wikimedia.org/wiki/File:Federal_Administrative_Court_Leipzig_at_night_1_(aka).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
+
 ## EMRK / EU-Rahmen
 
 ### Konventionsartikel
 
 Die Europäische Menschenrechtskonvention bietet den am weitesten entwickelten regionalen menschenrechtlichen Rahmen, der auf Klimavertreibung anwendbar ist:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Gebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Die Straßburger Rechtsprechung zu den Artikeln 2, 3 und 8, darunter Verein KlimaSeniorinnen Schweiz gegen Schweiz (2024), prägt den Schutz vor Rückführung in klimabedingte Gefahren.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **Artikel 3 -- Verbot der Folter und der unmenschlichen oder erniedrigenden Behandlung:** Das absolute Verbot der Rückführung in Bedingungen, die einer unmenschlichen oder erniedrigenden Behandlung gleichkommen, ist der robusteste Non-Refoulement-Schutz im EMRK-System. Der EGMR hat den Anwendungsbereich von Artikel 3 progressiv erweitert, um sozioökonomische Entbehrung im Zielland (M.S.S. gegen Belgien und Griechenland, 2011), schwere Krankheit ohne Zugang zu medizinischer Behandlung (Paposhvili gegen Belgien, Große Kammer, 2016, Beschwerde Nr. 41738/10) und Bedingungen in Aufnahmeeinrichtungen (Tarakhel gegen Schweiz, Große Kammer, 2014, Beschwerde Nr. 29217/12) abzudecken. Klimabedingte extreme Entbehrung könnte Artikel 3 auslösen.
 - **Artikel 2 -- Recht auf Leben:** Staaten haben positive Pflichten zum Schutz des Lebens vor vorhersehbaren Risiken, einschließlich Umweltrisiken. Die Rechtsprechung des EGMR zu Umweltkatastrophen (Budayeva gegen Russland, 2008, Beschwerde Nr. 15339/02, Schlammlawinen-Tote) und industriellen Gefahren (Oneryildiz gegen Türkei, Große Kammer, 2004, Beschwerde Nr. 48939/99, Methanexplosion an Mülldeponie) etabliert, dass das Versäumnis, vernünftige Schutzmaßnahmen gegen bekannte Umweltbedrohungen zu ergreifen, Artikel 2 verletzt.

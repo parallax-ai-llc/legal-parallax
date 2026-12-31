@@ -4,7 +4,8 @@ name: "粮食主权：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "农业法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Korea-Damyang-Rice_paddy_field-01.jpg"
+imageCredit: "yong chern lee from seoul, korea, <a href=\"https://commons.wikimedia.org/wiki/File:Korea-Damyang-Rice_paddy_field-01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Food_sovereignty"
 lastUpdated: "2026-03-16"
@@ -69,6 +70,11 @@ lastUpdated: "2026-03-16"
 
 《农业法》（农业法案）大约每五年重新授权一次，是管辖联邦食品和农业政策的综合性立法。最近的授权是2018年《农业改善法》（P.L. 115-334），涵盖商品项目、保护、贸易、营养援助（SNAP）、作物保险、研究和农村发展。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="美国国会所在地国会大厦西立面" loading="lazy" />
+<figcaption>美国国会所在地国会大厦西立面<span class="credit">Architect of the Capitol (derivative work: O.J.), <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **第一章——商品：** 价格损失保障（PLC）和农业风险保障（ARC）为受保商品（小麦、玉米、大豆、大米、花生和其他作物）的生产者提供反周期支持。这些补贴在世贸组织争端解决中受到挑战，最著名的是"美国——陆地棉补贴案"（DS267），巴西成功挑战了美国的棉花补贴。
 
 **贸易促进：** 农业法案第三章授权市场准入计划（MAP）和海外市场开发（FMD）计划，为出口促进活动提供资金。美国历史上一直是世界最大的农产品出口国，并利用贸易谈判向美国农产品开放外国市场，往往以牺牲进口国的粮食主权诉求为代价。
@@ -122,6 +128,11 @@ lastUpdated: "2026-03-16"
 ### 欧盟共同农业政策
 
 CAP由《欧盟运作条约》（TFEU）第38-44条确立，已从以生产为重点的政策演变为日益关注环境可持续性、食品质量和农村发展的政策。2023-2027年CAP框架引入了强化的条件性（前身为交叉合规）、将支付与环境实践挂钩的生态方案，以及CAP战略计划的要求。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧盟委员会总部所在的布鲁塞尔贝尔莱蒙大楼" loading="lazy" />
+<figcaption>欧盟委员会总部所在的布鲁塞尔贝尔莱蒙大楼<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### "从农场到餐桌"战略
 

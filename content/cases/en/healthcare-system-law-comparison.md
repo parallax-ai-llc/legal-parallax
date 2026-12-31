@@ -4,7 +4,8 @@ name: "Healthcare Systems: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Social Welfare", "Healthcare Law", "Constitutional Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Obama_signs_health_care-20100323.jpg"
+imageCredit: "Pete Souza, <a href=\"https://commons.wikimedia.org/wiki/File:Obama_signs_health_care-20100323.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Health_care_system"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ President Moon Jae-in's administration implemented a major coverage expansion pr
 
 **Constitutional Court Decision 2003Hun-Ba71 (2005):** The Court held that the mandatory nature of national health insurance, including compulsory contribution requirements, does not violate the right to property (Article 23) or freedom of contract, as the system serves the essential public interest of universal healthcare access under the state's health protection obligation (Article 36(3)).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="The Constitutional Court of Korea in Seoul." loading="lazy" />
+<figcaption>The Constitutional Court of Korea in Seoul.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ### Challenges
 
 Despite universal coverage and rapid access, South Korea faces challenges including: relatively high out-of-pocket costs compared to other universal systems, physician concentration in urban areas, rapidly aging population (projected to reach 40% elderly by 2050), and the lowest hospital bed occupancy rates among OECD countries alongside the highest number of hospital beds per capita.
@@ -82,6 +88,11 @@ The United States healthcare system combines multiple coverage pathways without 
 - Individual mandate (penalty reduced to $0 by Tax Cuts and Jobs Act of 2017)
 - Employer mandate for firms with 50+ full-time employees
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Hubert_H._Humphrey_Building.jpg/1280px-Hubert_H._Humphrey_Building.jpg" alt="The Hubert H. Humphrey Building in Washington, D.C., headquarters of the Department of Health and Human Services." loading="lazy" />
+<figcaption>The Hubert H. Humphrey Building in Washington, D.C., headquarters of the Department of Health and Human Services.<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Hubert_H._Humphrey_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Key Supreme Court Decisions
 
 | Case | Year | Holding |
@@ -89,6 +100,11 @@ The United States healthcare system combines multiple coverage pathways without 
 | NFIB v. Sebelius | 2012 | ACA individual mandate upheld as tax; Medicaid expansion cannot be coerced |
 | King v. Burwell | 2015 | ACA subsidies available on both federal and state exchanges |
 | California v. Texas | 2021 | ACA challengers lacked standing after mandate penalty reduced to $0 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court Building, where the Affordable Care Act survived challenges in NFIB v. Sebelius (2012) and later cases." loading="lazy" />
+<figcaption>The U.S. Supreme Court Building, where the Affordable Care Act survived challenges in NFIB v. Sebelius (2012) and later cases.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Uninsured Population
 
@@ -132,6 +148,11 @@ Germany operates the world's oldest universal healthcare system, with continuous
 
 **BVerfGE 115, 25 (2005) -- Nikolaus Decision:** The Court held that Article 2(2) GG (right to physical integrity) in conjunction with the social state principle (Article 20(1) GG) requires statutory health insurance to cover treatments for life-threatening illnesses even when no conventionally approved treatment exists, if there is a non-negligible chance of therapeutic benefit. This decision established a constitutional floor for healthcare coverage in life-threatening situations.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU
 
 ### ECHR Jurisprudence
@@ -143,6 +164,11 @@ Germany operates the world's oldest universal healthcare system, with continuous
 **N. v. United Kingdom (Application No. 26565/05, Grand Chamber, May 27, 2008):** The Grand Chamber held that the deportation of an HIV-positive individual to Uganda, where medical treatment was less available, did not violate Article 3 unless the applicant was "critically ill" and removal would result in serious, rapid, and irreversible decline. This established a high threshold for Article 3 claims based on healthcare access.
 
 **Paposhvili v. Belgium (Application No. 41738/10, Grand Chamber, December 13, 2016):** The Grand Chamber significantly lowered the N. v. UK threshold, holding that Article 3 may be engaged where substantial grounds exist for believing that removal would expose a seriously ill person to "a serious, rapid and irreversible decline in his or her state of health resulting in intense suffering or to a significant reduction in life expectancy." States must assess the availability and accessibility of treatment in the receiving country.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="The main courtroom of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The main courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU Cross-Border Healthcare Directive 2011/24/EU
 

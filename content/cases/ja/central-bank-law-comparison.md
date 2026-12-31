@@ -4,7 +4,8 @@ name: "中央銀行の独立性：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["銀行法", "金融政策", "憲法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg/1280px-European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg"
+imageCredit: "Norbert Nagel, <a href=\"https://commons.wikimedia.org/wiki/File:European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Central_bank"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国銀行（한국은행、BOK）は、朝鮮戦争勃発のわずか数週間前の1950年6月12日に韓国銀行法（한국은행법）に基づき設立された。原法は中央銀行を財務部の確固たる統制下に置き、財務大臣が金融通貨委員会（금융통화위원회）の議長を務めた。この仕組みは、金融政策が政府主導の工業化に従属する戦後の開発国家モデルを反映していた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/36/Bank_of_Korea_002.jpg" alt="ソウルの韓国銀行旧本館" loading="lazy" />
+<figcaption>1950年6月12日に韓国銀行法に基づき設立された韓国銀行の歴史的な本館は、ソウル中心部にある。<span class="credit">ja:User:Otraff, <a href="https://commons.wikimedia.org/wiki/File:Bank_of_Korea_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 1997年のアジア通貨危機がBOKのガバナンスの根本的な改組を促進した。1998年4月1日施行の1997年改正韓国銀行法は、いくつかの重要な改革を導入した：
 
@@ -70,6 +76,11 @@ lastUpdated: "2026-03-11"
 
 連邦準備制度は、ウッドロウ・ウィルソン大統領が署名した1913年12月23日の連邦準備法により創設された。同制度はワシントンD.C.の理事会、12の地区連邦準備銀行及び連邦公開市場委員会（FOMC）から構成される。連邦準備制度の独立性は憲法上保障されていないが、法律の規定及び歴史的慣行に基づいている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg/1280px-Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg" alt="ワシントンD.C.のマリナー・S・エクルズ連邦準備制度理事会ビル" loading="lazy" />
+<figcaption>1913年連邦準備法に基づき設置された連邦準備制度理事会は、ワシントンD.C.のエクルズ・ビルに置かれている。<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **理事会の任命及び任期：** 理事会の7名のメンバーは大統領が任命し上院が承認する。任期は交互の14年間である（12 U.S.C. § 241）。この延長された任期――連邦政府のいかなる任命職の中でも最長の固定任期――は、理事会メンバーを短期的な政治的圧力から遮蔽するよう設計されている。議長及び副議長は、現職の理事の中から大統領が4年任期で指名する（12 U.S.C. § 242）。
 
 **解任保護：** 連邦準備法は、理事会メンバーは大統領により「正当な理由」に基づいてのみ解任できると規定している（12 U.S.C. § 242）。Humphrey's Executor v. United States, 295 U.S. 602 (1935) における連邦最高裁判所の判決は、議会が独立機関の役員に対する大統領の解任権を「正当な理由」による解任に限定し得ることを確立し、連邦準備制度の独立性の憲法上の基盤を提供した。しかし、この保護の範囲は、単独長官の正当理由解任保護を違憲としたSeila Law LLC v. Consumer Financial Protection Bureau, 591 U.S. 197 (2020) を受けて疑問視されているが、連邦準備制度理事会の合議体構造はCFPBとは区別される。
@@ -100,6 +111,11 @@ lastUpdated: "2026-03-11"
 
 ドイツ連邦銀行（Deutsche Bundesbank）は、ワイマール共和国のハイパーインフレ体験及びナチス時代のライヒスバンクの政治的権力への従属に対する意図的な対抗策として、1957年7月26日のブンデスバンク法（BBankG）に基づき設立された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Deutschebundesbank001.jpg/1280px-Deutschebundesbank001.jpg" alt="フランクフルト・アム・マインのドイツ連邦銀行本店" loading="lazy" />
+<figcaption>1957年の連邦銀行法で設立されたフランクフルトのドイツ連邦銀行は、ワイマール期とナチス期のインフレ経験への歯止めとして設計された。<span class="credit">dontworry, <a href="https://commons.wikimedia.org/wiki/File:Deutschebundesbank001.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BBankG第12条――政府からの独立性：**「この法律に基づき付与された権限の行使において、ドイツ連邦銀行は連邦政府の指示から独立する。」この規定は戦後の中央銀行法において前例のないものであり、後にECBが採用するテンプレートを確立した。
 
 **BBankG第3条――使命：** ブンデスバンクの第一の義務は「通貨を保全する」（die Währung zu sichern）ことであり、物価安定の維持と解釈された。この単一の使命は、連邦準備制度の二重の使命と鮮明に対照をなした。
@@ -113,6 +129,11 @@ lastUpdated: "2026-03-11"
 ### 憲法上の基盤
 
 ドイツ基本法（Grundgesetz）は当初、中央銀行の独立性に関する具体的な規定を含んでいなかった。しかし、基本法第88条（「連邦は通貨発行及び通貨銀行として連邦銀行を設立する」）は、1992年に「その責任及び権限は、独立し物価安定の確保という最優先の目標に尽力する欧州中央銀行に移譲することができる」という追加をもって改正された。この憲法改正は、ECBの独立性及びその物価安定の使命の双方に明示的な国内法上の根拠を提供した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="カールスルーエの連邦憲法裁判所庁舎" loading="lazy" />
+<figcaption>連邦憲法裁判所は、2020年の PSPP 判決（2 BvR 859/15）のように、基本法第88条に基づく通貨権限の移譲が憲法上の限界内にあるかを審査する。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## ECHR / EU
 
@@ -137,6 +158,11 @@ lastUpdated: "2026-03-11"
 ### CJEUの判例法
 
 **Case C-11/00, Commission v. ECB (OLAF) [2003] ECR I-7147：** 裁判所は、ECBがEUの不正調査規則（OLAF）の対象となると判示し、独立性は金融政策機能に関するものであり、EU法秩序からの一般的な免除を創設するものではないことを明確にした。判決は、独立性は「ECBを欧州共同体から完全に分離し、共同体法のすべての規則から免除する帰結をもたらすものではない」と確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>司法裁判所は Gauweiler（2015年）と Weiss（2018年）で、ECB の国債買入れプログラムを適法と判断した。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Case C-62/14, Gauweiler and Others v. Deutscher Bundestag (OMT Case) [2015] ECLI:EU:C:2015:400：** 裁判所は、ECBのアウトライト・マネタリー・トランザクション（OMT）プログラムを合法と判示し、それが禁止される経済政策又は財政ファイナンスではなく、ECBの金融政策の権限の範囲内であると認定した。判決は、金融政策手段の選択におけるECBの広範な裁量を確認した。
 

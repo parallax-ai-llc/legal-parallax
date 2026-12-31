@@ -4,7 +4,8 @@ name: "毒品制造：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "麻醉品法", "公共卫生"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/2_milligrams_of_fentanyl_on_pencil_tip._A_lethal_dose_for_most_people._US_Drug_Enforcement_Administration.jpg/1280px-2_milligrams_of_fentanyl_on_pencil_tip._A_lethal_dose_for_most_people._US_Drug_Enforcement_Administration.jpg"
+imageCredit: "United States Drug Enforcement Administration (DEA)., <a href=\"https://commons.wikimedia.org/wiki/File:2_milligrams_of_fentanyl_on_pencil_tip._A_lethal_dose_for_most_people._US_Drug_Enforcement_Administration.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Illegal_drug_trade"
 lastUpdated: "2026-03-11"
@@ -91,6 +92,11 @@ First Step Act改革了毒品犯罪（包括制造）的联邦量刑，扩大了
 
 非法制造的芬太尼及其类似物作为美国毒品过量死亡的首要原因，已促使了包括FENTANYL Results Act和芬太尼相关物质临时附表一分类在内的立法应对。DEA已确认墨西哥贩毒集团是使用中国来源前体化学品的非法芬太尼主要制造者。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Rainbow_Fentanyl_M30.jpg/1280px-Rainbow_Fentanyl_M30.jpg" alt="美国缉毒局（DEA）查获的含非法制造芬太尼的假冒“M30”药片" loading="lazy" />
+<figcaption>美国缉毒局（DEA）查获的含非法制造芬太尼的假冒“M30”药片<span class="credit">Drug Enforcement Administration (DEA), <a href="https://commons.wikimedia.org/wiki/File:Rainbow_Fentanyl_M30.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -123,6 +129,11 @@ Gesetz zum kontrollierten Umgang mit Cannabis (CanG)于2024年4月1日生效，�
 
 在1994年的里程碑式裁决中，联邦宪法法院维持了大麻禁令的合宪性，但确立了对少量个人使用的持有的起诉必须根据比例原则予以撤销。该裁决未直接涉及制造问题，但建立了最终支撑2024年合法化的比例原则框架。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG" alt="在1994年裁定中维持大麻刑事禁令、同时要求对少量持有从宽处理的德国联邦宪法法院" loading="lazy" />
+<figcaption>在1994年裁定中维持大麻刑事禁令、同时要求对少量持有从宽处理的德国联邦宪法法院<span class="credit">Guido Radig at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 治疗代替惩罚（Therapie statt Strafe）
 
 BtMG第35条允许法院对接受治疗的药物依赖犯罪者推迟或暂缓执行监禁，前提是犯罪与犯罪者自身的药物依赖有关。该条款适用于被告人为个人消费而生产物质的制造犯罪。
@@ -138,6 +149,11 @@ BtMG第35条允许法院对接受治疗的药物依赖犯罪者推迟或暂缓�
 **Convention on Psychotropic Substances (1971)：** 将管制框架扩展到合成毒品，包括安非他命、巴比妥酸盐和致幻剂。
 
 **Convention Against Illicit Traffic (1988)：** 专门针对毒品贩运和制造，要求将管制物质和前体化学品的生产行为定为犯罪，并建立了国际合作、引渡和资产没收的框架。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Vienna_International_Centre_20150829.jpg/1280px-Vienna_International_Centre_20150829.jpg" alt="联合国毒品和犯罪问题办公室（UNODC）与麻醉药品委员会所在的维也纳国际中心" loading="lazy" />
+<figcaption>联合国毒品和犯罪问题办公室（UNODC）与麻醉药品委员会所在的维也纳国际中心<span class="credit">Suicasmo, <a href="https://commons.wikimedia.org/wiki/File:Vienna_International_Centre_20150829.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU Framework Decision 2004/757/JHA
 

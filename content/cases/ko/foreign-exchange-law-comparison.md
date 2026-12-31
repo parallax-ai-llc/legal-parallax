@@ -4,7 +4,8 @@ name: "외국환 규제: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["은행법", "국제무역", "통화정책"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Bank_of_Korea_002.jpg"
+imageCredit: "Otraff, <a href=\"https://commons.wikimedia.org/wiki/File:Bank_of_Korea_002.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_exchange_controls"
 lastUpdated: "2026-03-11"
@@ -100,6 +101,11 @@ lastUpdated: "2026-03-11"
 
 연방준비제도이사회는 시장 스트레스 기간에 외국 중앙은행에 달러 유동성을 제공하는 양자 간 중앙은행 유동성 스왑 라인 네트워크를 운영하고 있다. 캐나다은행, 영란은행, 일본은행, 유럽중앙은행 및 스위스 국립은행과 상설 스왑 라인이 존재한다. 2008년 금융위기와 2020년 코로나19 대유행 기간에 임시 라인이 광범위하게 활성화되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/1280px-Eccles_Building_%2826088200676%29.jpg" alt="연방준비제도 이사회 본부인 에클스 빌딩" loading="lazy" />
+<figcaption>연방준비제도 이사회 본부인 에클스 빌딩<span class="credit">Federalreserve, <a href="https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -128,6 +134,11 @@ lastUpdated: "2026-03-11"
 
 1999년 독일의 유로 도입은 유로존 내 환율 위험을 제거하고 환율 정책을 유럽중앙은행에 이전하였다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg/1280px-Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg" alt="유럽중앙은행과 프랑크푸르트 스카이라인" loading="lazy" />
+<figcaption>유럽중앙은행과 프랑크푸르트 스카이라인<span class="credit">DXR, <a href="https://commons.wikimedia.org/wiki/File:Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **TFEU 제219조:** 이사회는 비유럽연합 통화와의 공식 환율 협정을 체결하거나(유럽중앙은행 또는 위원회의 권고에 기반), 비유럽연합 통화에 대한 환율 정책의 일반적 방향을 채택할 수 있다. 현재 공식 환율 협정은 존재하지 않는다.
 
 **ERM II:** 유로 도입을 준비하는 유럽연합 회원국은 유로 대비 ±15%의 변동 범위 내에서 자국 통화를 유지하는 환율메커니즘 II에 참여할 수 있다. 2026년 현재 불가리아와 덴마크가 ERM II에 참여하고 있다(덴마크는 특별 약정에 따른 보다 좁은 ±2.25% 범위 적용).
@@ -155,6 +166,11 @@ lastUpdated: "2026-03-11"
 **Case C-483/99, Commission v. France(황금주)(2002):** 재판소는 민영화된 기업에 대한 프랑스의 황금주 규정이 자본 이동의 자유에 대한 제한을 구성한다고 판시하였으며, 외국인 인수를 승인할 수 있는 정부 권한의 재량적 성격이 비례에 어긋난다고 판단하였다.
 
 **Case C-212/09, Commission v. Portugal(황금주 II)(2011):** 재판소는 포르투갈의 황금주 규정을 자본 이동에 대한 비례에 어긋나는 제한으로 무효화하였으며, 비차별적 제한도 정당화가 필요하다는 점을 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 유럽연합 국경 간 현금 통제
 

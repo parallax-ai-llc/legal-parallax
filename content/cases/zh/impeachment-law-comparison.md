@@ -4,7 +4,8 @@ name: "弹劾：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["选举法", "宪法", "刑法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/The_Senate_as_a_Court_of_Impeachment_for_the_Trial_of_Andrew_Johnson.jpg/500px-The_Senate_as_a_Court_of_Impeachment_for_the_Trial_of_Andrew_Johnson.jpg"
+imageCredit: "Theodore Russel Davis, <a href=\"https://commons.wikimedia.org/wiki/File:The_Senate_as_a_Court_of_Impeachment_for_the_Trial_of_Andrew_Johnson.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Impeachment"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的弹劾机制的独特之处在于将裁判权赋予宪法法院而非立法机关本身。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="韩国宪法法院大楼" loading="lazy" />
+<figcaption>负责审理国会通过的弹劾案的首尔宪法法院。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **宪法第65条（弹劾）：**
 
@@ -78,9 +84,19 @@ lastUpdated: "2026-03-11"
 - 朴槿惠随后被判贿赂罪、滥用权力罪和胁迫罪，判处20年（后上诉加刑至25年；2021年12月31日获赦免）
 - 崔顺实被判处20年（上诉减刑至18年）
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Korea_Candlelight_Protest_05.jpg/1280px-Korea_Candlelight_Protest_05.jpg" alt="2016年首尔烛光集会" loading="lazy" />
+<figcaption>2016年底国会通过弹劾案前，首尔民众举行烛光集会要求朴槿惠总统下台。<span class="credit">Jirangmoon, <a href="https://commons.wikimedia.org/wiki/File:Korea_Candlelight_Protest_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 尹锡悦弹劾案（2024年）
 
 尹锡悦总统于2024年12月14日被国会弹劾，此前他于2024年12月3日短暂宣布戒严。截至2026年初，宪法法院的审理程序仍在进行中，总统停止行使职权，由国务总理代行总统职责。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg" alt="首尔汝矣岛国会议事堂" loading="lazy" />
+<figcaption>弹劾动议提出和表决的汝矣岛国会议事堂。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 美国
 
@@ -126,6 +142,11 @@ lastUpdated: "2026-03-11"
 - 7名共和党参议员投票定罪
 - 意义：首位被弹劾两次的总统；提出了前总统是否可以受审的问题（参议院以56票对44票裁定可以）
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Clinton_impeachment_trial_February_12%2C_1999_%2801%29.png/1280px-Clinton_impeachment_trial_February_12%2C_1999_%2801%29.png" alt="1999年参议院对比尔·克林顿的弹劾审判" loading="lazy" />
+<figcaption>1999年2月，美国参议院作为弹劾法庭审理比尔·克林顿总统案。<span class="credit">C-SPAN, <a href="https://commons.wikimedia.org/wiki/File:Clinton_impeachment_trial_February_12,_1999_(01).png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### "重罪和轻罪"
 
 "重罪和轻罪"的含义仍有争议：
@@ -142,6 +163,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国的总统弹劾机制（Präsidentenanklage）从未被使用过，反映了德国总统主要为礼仪性角色的特点。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Berlin_Schloss_Bellevue_%28S07_1695%29.jpg/1280px-Berlin_Schloss_Bellevue_%28S07_1695%29.jpg" alt="柏林美景宫" loading="lazy" />
+<figcaption>柏林美景宫，德国联邦总统官邸；联邦总统是《基本法》第61条总统弹劾（Präsidentenanklage）的唯一对象。<span class="credit">Michael.F.H.Barth, <a href="https://commons.wikimedia.org/wiki/File:Berlin_Schloss_Bellevue_(S07_1695).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **《基本法》第61条：**
 

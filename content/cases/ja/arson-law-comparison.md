@@ -4,7 +4,8 @@ name: "放火：多法域間法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["刑法", "財産犯罪", "公共安全"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Sungnyemun_restored.jpg/1280px-Sungnyemun_restored.jpg"
+imageCredit: "Mark Froelich, <a href=\"https://commons.wikimedia.org/wiki/File:Sungnyemun_restored.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arson"
 lastUpdated: "2026-03-11"
@@ -28,6 +29,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 放火は刑法第13章（「放火及び失火の罪」）、第164条～第176条により規定されている。刑罰の軽重は主に放火された財産の類型と居住状況によって決定される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Namdaemun_2008_fire-01.jpg/1280px-Namdaemun_2008_fire-01.jpg" alt="2008年2月10日の放火で木造の楼閣の大半が焼け落ちた翌朝の崇礼門。" loading="lazy" />
+<figcaption>2008年2月10日の放火で木造の楼閣の大半が焼け落ちた翌朝の崇礼門。<span class="credit">hojusaram, <a href="https://commons.wikimedia.org/wiki/File:Namdaemun_2008_fire-01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 | 条文 | 犯罪 | 刑罰 |
 |------|------|------|
@@ -71,9 +77,19 @@ lastUpdated: "2026-03-11"
 
 **ゾーリンゲン放火事件（1993年）：** 1993年5月29日、4人の若者がノルトライン＝ヴェストファーレン州ゾーリンゲンのトルコ人移民家族の住居にモロトフ・カクテルを投げ入れた。5人の家族（4歳、9歳、12歳、18歳、27歳）が死亡し、14人が負傷した。極右スキンヘッドネットワークに関連する犯人は5件の殺人と放火で有罪判決を受けた。この事件はドイツの極右暴力に関する議論における決定的瞬間となった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="カールスルーエにあるドイツの民事・刑事の最上級裁判所、連邦通常裁判所（BGH）。" loading="lazy" />
+<figcaption>カールスルーエにあるドイツの民事・刑事の最上級裁判所、連邦通常裁判所（BGH）。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU枠組み
 
 ECHRは放火を犯罪化する特定の規定を含まない。代わりに、裁判所は実体的条約上の権利から導出される積極的義務のレンズを通じて放火に対処する。第2条（生命の権利）に基づき、国家は予見可能な脅威から生命を保護する積極的義務を負い、これには火災関連の危険も含まれる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Oneryildiz v. Turkey (Grand Chamber, 2004年)：** 第2条は特に危険な産業活動に関連して、生命を保護するための適切な措置を講じる積極的義務を国家に課すことを確立した。
 

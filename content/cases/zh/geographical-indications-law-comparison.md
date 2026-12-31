@@ -4,7 +4,8 @@ name: "地理标志保护：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "知识产权"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Blick_von_Ch%C3%A2tillon-sur-Marne_%C3%BCber_die_Weinberge_der_Champagne_01.jpg/1280px-Blick_von_Ch%C3%A2tillon-sur-Marne_%C3%BCber_die_Weinberge_der_Champagne_01.jpg"
+imageCredit: "JensKunstfreund, <a href=\"https://commons.wikimedia.org/wiki/File:Blick_von_Ch%C3%A2tillon-sur-Marne_%C3%BCber_die_Weinberge_der_Champagne_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Geographical_indication"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-16"
 ### 受保护产品
 
 韩国的著名地理标志包括：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Boseong_Green_Tea_Field.jpg/1280px-Boseong_Green_Tea_Field.jpg" alt="宝城茶园。宝城绿茶于2002年成为韩国首个注册地理标志。" loading="lazy" />
+<figcaption>宝城茶园。宝城绿茶于2002年成为韩国首个注册地理标志。<span class="credit">Jakob Reichmann, <a href="https://commons.wikimedia.org/wiki/File:Boseong_Green_Tea_Field.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | 产品 | 地区 | 保护类型 |
 |------|------|----------|
@@ -121,6 +127,11 @@ lastUpdated: "2026-03-16"
 
 巴伐利亚啤酒纯度法（Bayerisches Reinheitsgebot，1516年巴伐利亚纯度法）和全国性的《临时啤酒法》（Vorläufiges Biergesetz）与德国啤酒的地理标志保护相互作用。Bayerisches Bier PGI注册要求遵守纯度法的配料限制（水、麦芽、啤酒花和酵母），在传统质量监管与地理标志保护之间创造了协同效应。PGI规范还要求啤酒必须完全在巴伐利亚酿造。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Reinheitsgebot.jpg/330px-Reinheitsgebot.jpg" alt="1516年巴伐利亚《啤酒纯度法》（Reinheitsgebot）。" loading="lazy" />
+<figcaption>1516年巴伐利亚《啤酒纯度法》（Reinheitsgebot）。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Reinheitsgebot.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 欧洲人权法院与欧盟
 
 ### 欧盟地理标志条例框架
@@ -148,7 +159,17 @@ lastUpdated: "2026-03-16"
 
 **Consorzio del Prosciutto di Parma v. Asda Stores案（Case C-108/01，2003年）：** 法院裁定，如果产品规范中有规定且为保持质量和确保可追溯性所必要，PDO名称可要求产品在产区内切片和包装。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Prosciutto_di_Parma%2C_Italia.jpg/1280px-Prosciutto_di_Parma%2C_Italia.jpg" alt="原产地名称保护（PDO）产品帕尔马火腿，其规则要求在原产地切片和包装（C-108/01案）。" loading="lazy" />
+<figcaption>原产地名称保护（PDO）产品帕尔马火腿，其规则要求在原产地切片和包装（C-108/01案）。<span class="credit">Naturpuur, <a href="https://commons.wikimedia.org/wiki/File:Prosciutto_di_Parma,_Italia.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Feta案——欧盟委员会诉德国和丹麦（Joined Cases C-465/02和C-466/02，2005年）：** 这一里程碑案件中，欧盟法院维持了将"Feta"注册为希腊奶酪PDO的决定，驳回了德国和丹麦关于"feta"已成为通用术语的论点。法院尊重了欧盟委员会基于消费模式、标签实践以及"Feta"与希腊产地之间关联强度的评估。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Feta_Cheese.jpg/1280px-Feta_Cheese.jpg" alt="被欧盟法院确认为希腊原产地名称的菲达奶酪（C-465/02和C-466/02案）。" loading="lazy" />
+<figcaption>被欧盟法院确认为希腊原产地名称的菲达奶酪（C-465/02和C-466/02案）。<span class="credit">JJ Harrison, <a href="https://commons.wikimedia.org/wiki/File:Feta_Cheese.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
 
 **Scotch Whisky Association v. Klotz案（Case C-44/17——Queso Manchego案，2019年）：** 实际裁定为Queso Manchego案（Case C-614/17），法院裁定对PDO的联想可通过使用图形标志（图像）而非仅通过文字引用发生，前提是该图像能够在合理审慎的欧洲消费者心中引发与带有PDO的产品的直接联系。
 

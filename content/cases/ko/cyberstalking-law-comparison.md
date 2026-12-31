@@ -4,7 +4,8 @@ name: "사이버 스토킹: 다국적 관할권 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "형사법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Photo by Mr. Kjetil Ree., <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cyberstalking"
 lastUpdated: "2026-03-16"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-16"
 ### 스토킹범죄의 처벌 등에 관한 법률(2021년)
 
 2021년 4월 20일 시행된 이 법률은 스토킹을 포괄적으로 정의하고 형사처벌한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg" alt="서울 여의도의 국회의사당" loading="lazy" />
+<figcaption>국회는 수십 년에 걸친 요구 끝에 2021년 스토킹범죄의 처벌 등에 관한 법률을 제정하여 처음으로 스토킹을 포괄적으로 범죄화했다.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **제2조(정의):**
 - **스토킹행위:** 특정인에게 그 의사에 반하여 불안감 또는 공포심을 일으키는 다음 각 호의 행위:
@@ -178,6 +184,11 @@ lastUpdated: "2026-03-16"
 
 **NetzDG**는 독일에서 등록 사용자 200만 명 이상인 소셜 미디어 플랫폼에 다음 의무를 부과한다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="연방의회가 있는 베를린 제국의회 의사당" loading="lazy" />
+<figcaption>연방의회는 2017년 NetzDG를 통과시켜 독일 내 등록 이용자가 200만 명을 넘는 소셜미디어 플랫폼에 의무를 부과했다.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 - Nachstellung에 해당하는 콘텐츠를 포함한 불법 콘텐츠에 대한 효과적인 불만 처리 절차 유지.
 - 통보 후 24시간 이내에 "명백히 위법한" 콘텐츠 삭제.
 - 통보 후 7일 이내에 기타 위법한 콘텐츠 삭제.
@@ -216,6 +227,11 @@ lastUpdated: "2026-03-16"
 
 **제34조(스토킹):** "당사국은 타인에게 그 안전에 대한 공포를 느끼게 하는 위협적 행위에 의도적으로 반복적으로 관여하는 행위가 형사처벌되도록 하기 위한 필요한 입법적 또는 기타 조치를 취하여야 한다." 설명보고서는 스토킹이 "대상자를 따라다니는 것, 이용 가능한 모든 통신 수단을 포함한 현대적 통신 도구를 통해 대상자와 원치 않는 통신에 관여하는 것" 및 "대상자의 개인 데이터를 악용하여 대상자의 활동을 감시하는 것"을 포함함을 명확히 한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Council_of_Europe_Agora_building_in_Strasbourg.JPG/1280px-Council_of_Europe_Agora_building_in_Strasbourg.JPG" alt="스트라스부르의 유럽평의회 아고라 빌딩" loading="lazy" />
+<figcaption>유럽평의회 이스탄불 협약(2011) 제34조는 당사국에 스토킹을 범죄화할 것을 요구한다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Agora_building_in_Strasbourg.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **제33조(심리적 폭력):** "강압 또는 위협을 통해 타인의 심리적 온전성을 심각하게 손상시키는" 행위의 형사처벌을 요구한다.
 
 **제53조(접근금지 또는 보호 명령):** 각국이 스토킹을 포함한 "모든 형태의 폭력 피해자에게 적절한 접근금지 또는 보호 명령이 이용 가능"하도록 보장하고, 그러한 명령이 "즉시 효력"을 가지며 "다른 법적 절차와 독립적이거나 이에 추가적으로" 이용 가능하도록 할 것을 요구한다.
@@ -225,6 +241,11 @@ lastUpdated: "2026-03-16"
 ### EU 디지털 서비스법(Regulation 2022/2065)
 
 2024년 2월 17일부터 전면 적용되는 **DSA**는 사이버 스토킹과 관련된 온라인 플랫폼에 의무를 부과한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩" loading="lazy" />
+<figcaption>2024년 2월 17일부터 전면 적용된 디지털서비스법은 초대형 온라인 플랫폼에 대해 유럽연합 집행위원회가 직접 집행한다.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - **제16조:** 이용자는 사이버 스토킹 콘텐츠를 포함한 불법 콘텐츠를 플랫폼에 신고할 수 있어야 한다.
 - **제20조:** 플랫폼은 콘텐츠 조정 결정의 이유를 제공하고 내부 불만 메커니즘을 제공해야 한다.

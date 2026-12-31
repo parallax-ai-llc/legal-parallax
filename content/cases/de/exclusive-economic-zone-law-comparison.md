@@ -4,7 +4,8 @@ name: "Ausschließliche Wirtschaftszone: Rechtsvergleich zwischen Rechtsordnunge
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Seerecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Zonmar-en.svg/1280px-Zonmar-en.svg.png"
+imageCredit: "historicair, <a href=\"https://commons.wikimedia.org/wiki/File:Zonmar-en.svg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Exclusive_economic_zone"
 lastUpdated: "2026-03-16"
@@ -43,6 +44,11 @@ Im Ostmeer/Japanischen Meer (동해/일본해) wird die Abgrenzung zwischen Kore
 ### Ieodo/Suyangjiao-Streit
 
 Ieodo (이어도, chinesisch: Suyangjiao/苏岩礁, auch bekannt als Socotra Rock) ist ein untergetauchter Felsen im Ostchinesischen Meer etwa 149 Kilometer südwestlich von Marado, der südlichsten Insel Koreas, und 287 Kilometer von der nächsten chinesischen Küste entfernt. Korea errichtete 2003 die Ieodo Ocean Research Station (이어도 해양과학기지) auf dem Merkmal. Da Ieodo untergetaucht ist, erzeugt er nach Artikel 121(3) und Artikel 60 SRÜ keine Meereszonen, aber seine Lage innerhalb der überlappenden AWZ-Ansprüche Koreas und Chinas macht ihn zu einem Brennpunkt des Abgrenzungsstreits. China hat wiederholt gegen Koreas Konstruktion auf dem Merkmal protestiert.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Ieodo_Ocean_Research_Station_in_2021.jpg/1280px-Ieodo_Ocean_Research_Station_in_2021.jpg" alt="Die Ieodo-Meeresforschungsstation, von Korea auf dem unterseeischen Felsen Ieodo errichtet." loading="lazy" />
+<figcaption>Die Ieodo-Meeresforschungsstation, von Korea auf dem unterseeischen Felsen Ieodo errichtet.<span class="credit">해양과학기지_Korea Ocean Research Station, <a href="https://commons.wikimedia.org/wiki/File:Ieodo_Ocean_Research_Station_in_2021.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### Durchsetzung gegen illegale Fischerei
 
@@ -109,6 +115,11 @@ Als EU-Mitgliedstaat wird das Fischereimanagement Deutschlands in der AWZ durch 
 
 Die deutsche AWZ ist zu einem der weltweit intensivsten Gebiete für die Offshore-Windenergieentwicklung geworden. Das Windenergie-auf-See-Gesetz (WindSeeG) in seiner geänderten Fassung bildet den Regelungsrahmen. Die installierte Offshore-Windkapazität Deutschlands überschritt bis 2023 8 GW, mit einem Ziel von 30 GW bis 2030 und 70 GW bis 2045 nach der Änderung des WindSeeG von 2023. Der vom BSH 2021 verabschiedete Maritime Raumordnungsplan weist Zonen innerhalb der AWZ für Offshore-Wind, Schifffahrt, Pipeline-Korridore und Naturschutz zu.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Alpha_Ventus_Windmills.JPG/1280px-Alpha_Ventus_Windmills.JPG" alt="alpha ventus, der erste Offshore-Windpark in der deutschen AWZ der Nordsee." loading="lazy" />
+<figcaption>alpha ventus, der erste Offshore-Windpark in der deutschen AWZ der Nordsee.<span class="credit">SteKrueBe, <a href="https://commons.wikimedia.org/wiki/File:Alpha_Ventus_Windmills.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Umweltschutz in der AWZ
 
 Deutschland hat innerhalb seiner AWZ Natura-2000-Schutzgebiete nach der EU-Habitatrichtlinie (92/43/EWG) und der Vogelschutzrichtlinie (2009/147/EG) ausgewiesen, darunter mehrere Gebiete in der Nordsee (z. B. Doggerbank, Sylter Außenriff) und in der Ostsee (z. B. Fehmarnbelt, Pommersche Bucht). Die Ausweisung von Meeresschutzgebieten hat Spannungen mit Fischereiinteressen und Schifffahrtsaktivitäten geschaffen.
@@ -128,6 +139,11 @@ Deutschland hat innerhalb seiner AWZ Natura-2000-Schutzgebiete nach der EU-Habit
 ### Gemeinsame Fischereipolitik
 
 Die Gemeinsame Fischereipolitik (GFP), die durch die Verordnung (EU) Nr. 1380/2013 geregelt wird, ist das wichtigste Instrument der EU zur Bewirtschaftung der Fischerei innerhalb der AWZ der Mitgliedstaaten. Die GFP legt den Grundsatz des gleichen Zugangs zu EU-Gewässern fest (mit begrenzten Ausnahmen für die 0-12-Seemeilen-Zone), Ziele des maximalen nachhaltigen Ertrags (MSY), die Anlandepflicht (Rückwurfverbot) und strukturelle Finanzierung durch den Europäischen Meeres-, Fischerei- und Aquakulturfonds (EMFAF).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission." loading="lazy" />
+<figcaption>Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 Die GFP-Reform von 2013 führte die rechtsverbindliche Verpflichtung ein, bis 2020 für alle bewirtschafteten Bestände Fischerei beim MSY zu erreichen (für bestimmte datenarme Bestände verlängert), die zwischen 2015 und 2019 schrittweise eingeführte Anlandepflicht, die Regionalisierung des Managements durch Beiräte und mehrjährige Bewirtschaftungspläne. Der EuGH hat sich in zahlreichen Fällen mit GFP-Fragen befasst, darunter Spanien ./. Rat (Rechtssache C-36/98, 2001) betreffend die Quotenzuteilung und Associazione Italia Nostra Onlus (Rechtssache C-444/15, 2016) zur Umweltverträglichkeitsprüfung von Fischereitätigkeiten.
 

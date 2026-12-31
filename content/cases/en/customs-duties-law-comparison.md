@@ -4,7 +4,8 @@ name: "Customs Duties: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Trade Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Hamburg_Hafen_Containerterminal.jpg/1280px-Hamburg_Hafen_Containerterminal.jpg"
+imageCredit: "Raimond Spekking, <a href=\"https://commons.wikimedia.org/wiki/File:Hamburg_Hafen_Containerterminal.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Customs_duty"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ Customs duties -- taxes levied on goods as they cross national borders -- repres
 ### Legal Framework
 
 South Korea's customs regime is governed by the Customs Act (관세법, Act No. 19929), the Tariff Schedule Act (관세율표), and numerous subordinate regulations. The Korea Customs Service (관세청), an agency under the Ministry of Economy and Finance, administers customs collection, enforcement, and border control. South Korea's tariff schedule follows the Harmonized System maintained by the World Customs Organization, expanded to a 10-digit national code (HSK).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Busan_Port_%281%29.jpg/1280px-Busan_Port_%281%29.jpg" alt="Container terminals at the Port of Busan, South Korea" loading="lazy" />
+<figcaption>Busan, South Korea's largest port, is a main gateway for goods cleared by the Korea Customs Service under the Customs Act.<span class="credit">Busan Metropolitan city, <a href="https://commons.wikimedia.org/wiki/File:Busan_Port_(1).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Tariff Structure
 
@@ -113,6 +119,11 @@ The Department of Commerce's International Trade Administration (ITA) determines
 
 **United States v. Mead Corp., 533 U.S. 218 (2001):** The Supreme Court held that CBP's tariff classification rulings do not receive Chevron deference but are entitled to Skidmore respect, establishing the standard of judicial review for customs classification decisions.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>In United States v. Mead Corp. (2001) the U.S. Supreme Court held that CBP tariff classification rulings receive Skidmore respect rather than Chevron deference.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Algoma Steel Corp. v. United States, 865 F.2d 240 (Fed. Cir. 1989):** The Federal Circuit established the substantial evidence standard for reviewing ITC injury determinations in anti-dumping cases.
 
 **Nippon Steel Corp. v. United States, 337 F.3d 1373 (Fed. Cir. 2003):** Clarified the standard for reviewing Commerce Department dumping margin calculations, requiring substantial evidence support.
@@ -122,6 +133,11 @@ The Department of Commerce's International Trade Administration (ITA) determines
 ### Legal Framework
 
 As an EU member state, Germany does not maintain an independent customs tariff. The EU's common commercial policy under Article 207 TFEU places exclusive competence for customs matters with the European Union. The Union Customs Code (UCC, Regulation 952/2013), which replaced the Community Customs Code (Regulation 2913/92) on May 1, 2016, provides the comprehensive legal framework. Germany's domestic customs administration (Zoll) falls under the Federal Ministry of Finance and operates 43 principal customs offices (Hauptzollämter).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Berlaymont building, headquarters of the European Commission in Brussels" loading="lazy" />
+<figcaption>Under Article 207 TFEU customs matters are an exclusive EU competence, governed since May 1, 2016, by the Union Customs Code.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### EU Common External Tariff
 
@@ -170,6 +186,11 @@ The German customs administration (Zollverwaltung) plays a significant enforceme
 
 The WTO framework establishes the multilateral rules governing customs duties:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Centre_William-Rappard_1.jpg/1280px-Centre_William-Rappard_1.jpg" alt="Centre William Rappard in Geneva, headquarters of the World Trade Organization" loading="lazy" />
+<figcaption>The WTO, headquartered at the Centre William Rappard in Geneva, administers GATT 1994 and the Agreement on Customs Valuation.<span class="credit">Jérémy Toma, <a href="https://commons.wikimedia.org/wiki/File:Centre_William-Rappard_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **GATT 1994, Article II (Schedules of Concessions):** Each WTO member binds its tariff rates in its schedule. Applied rates may be below bound rates but cannot exceed them without compensation or renegotiation under Article XXVIII.
 
 **WTO Agreement on Customs Valuation:** Establishes the transaction value methodology as the primary basis for customs valuation, with five alternative methods. The Agreement requires transparency, uniformity, and right of appeal in valuation decisions.
@@ -189,6 +210,11 @@ Major customs-related WTO disputes:
 ### ECHR and Customs Enforcement
 
 **Agosi v. United Kingdom (Application No. 9118/80, 1986):** The Court held that the seizure and forfeiture of smuggled gold coins did not violate Protocol 1, Article 1, as the interference was in accordance with law and proportionate to the legitimate aim of controlling imports.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>In Agosi v. United Kingdom (1986) the Strasbourg Court found that forfeiting smuggled gold coins was a proportionate interference with property.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Air Canada v. United Kingdom (Application No. 18465/91, 1995):** Customs seizure of an aircraft used for drug smuggling was held proportionate, even though the airline was not directly involved in the criminal activity.
 

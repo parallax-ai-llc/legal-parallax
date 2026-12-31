@@ -4,7 +4,8 @@ name: "采矿监管：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["环境法", "自然资源法", "产业监管"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Bingham_Canyon_April_2005.jpg/1280px-Bingham_Canyon_April_2005.jpg"
+imageCredit: "Tim Jarrett, <a href=\"https://commons.wikimedia.org/wiki/File:Bingham_Canyon_April_2005.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mining_law"
 lastUpdated: "2026-03-11"
@@ -120,6 +121,11 @@ lastUpdated: "2026-03-11"
 
 德国的褐煤(Braunkohle)开采一直是最具争议的环境问题之一。通过《终止煤电法》(Kohleverstromungsbeendungsgesetz，2020年)立法的煤炭退出(Kohleausstieg)最初将结束煤电的最后期限定为2038年，2022年的联合执政协议将北莱茵-威斯特法伦州的退出时间提前至2030年。尽管如此，吕策拉特(Lützerath)村于2023年1月被拆除，以便加茨韦勒II号(Garzweiler II)露天褐煤矿扩建，引发了大规模抗议。联邦宪法法院拒绝发布阻止拆除的临时禁令。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Garzweiler_surface_mine%2C_October_2018%2C_-01.jpg/1280px-Garzweiler_surface_mine%2C_October_2018%2C_-01.jpg" alt="其扩建导致吕策拉特村被清拆的加尔茨魏勒褐煤露天矿" loading="lazy" />
+<figcaption>其扩建导致吕策拉特村被清拆的加尔茨魏勒褐煤露天矿<span class="credit">Martin Falbisoner, <a href="https://commons.wikimedia.org/wiki/File:Garzweiler_surface_mine,_October_2018,_-01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 矿山安全
 
 BBergG包含全面的矿山安全条款，辅以《一般联邦矿业条例》(Allgemeine Bundesbergverordnung, ABBergV)和针对不同采矿方法的专项条例。州矿业管理机关(Bergämter)负责进行检查和执行安全要求。
@@ -136,6 +142,11 @@ BBergG包含全面的矿山安全条款，辅以《一般联邦矿业条例》(A
 | 国内加工 | 至少占欧盟年消费量的40% |
 | 国内回收 | 至少占欧盟年消费量的25% |
 | 单一国家依赖 | 任何关键材料来自单一第三国的比例不超过65% |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="布鲁塞尔的欧盟委员会总部(贝尔莱蒙大楼)" loading="lazy" />
+<figcaption>布鲁塞尔的欧盟委员会总部(贝尔莱蒙大楼)<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 战略项目享受加快许可（开采24个月；加工12个月）和简化的环境评估。
 
@@ -154,6 +165,11 @@ BBergG包含全面的矿山安全条款，辅以《一般联邦矿业条例》(A
 ### 欧洲人权法院与采矿
 
 **Tatar v. Romania (申请号67021/01，2009年)：** 在巴亚马雷金矿氰化物泄漏事故后，法院认定违反第8条，裁定罗马尼亚未能保护居民免受采矿作业造成的环境污染。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院审判庭<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Brincat and Others v. Malta (申请号60908/11，2014年)：** 虽然涉及的是船厂石棉暴露，法院关于国家有义务保护工人免受已知环境健康危害的原则同样适用于采矿作业。
 

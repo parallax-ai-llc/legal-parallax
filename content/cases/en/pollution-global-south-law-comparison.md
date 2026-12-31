@@ -4,7 +4,8 @@ name: "Pollution Regulation: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Environmental Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/Beijing_smog_comparison_August_2005.png"
+imageCredit: "Bobak, <a href=\"https://commons.wikimedia.org/wiki/File:Beijing_smog_comparison_August_2005.png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5\">CC BY-SA 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pollution"
 lastUpdated: "2026-03-17"
@@ -55,6 +56,11 @@ The Central Environmental Inspection (中央生态环境保护督察) system, la
 
 India's pollution law framework combines colonial-era nuisance principles, post-independence legislation, and an extraordinarily active judiciary that has effectively legislated environmental standards through expansive constitutional interpretation:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Low_visibility_due_to_Smog_at_New_Delhi_Railway_station_31st_Dec_2017_after_9AM_DSCN8829_1.jpg/1280px-Low_visibility_due_to_Smog_at_New_Delhi_Railway_station_31st_Dec_2017_after_9AM_DSCN8829_1.jpg" alt="Smog reducing visibility at New Delhi railway station, December 2017." loading="lazy" />
+<figcaption>Smog reducing visibility at New Delhi railway station, December 2017.<span class="credit">Sumita Roy Dutta, <a href="https://commons.wikimedia.org/wiki/File:Low_visibility_due_to_Smog_at_New_Delhi_Railway_station_31st_Dec_2017_after_9AM_DSCN8829_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - **Water (Prevention and Control of Pollution) Act, 1974:** India's first pollution-specific statute, establishing the Central Pollution Control Board (CPCB) and State Pollution Control Boards (SPCBs) with powers to set effluent standards, grant consent to establish and operate polluting industries, and take enforcement action including closure orders.
 - **Air (Prevention and Control of Pollution) Act, 1981:** Extended the CPCB/SPCB system to air quality, establishing ambient air quality standards and emission standards for industries and vehicles.
 - **Environment (Protection) Act, 1986 (EPA):** The umbrella legislation enacted following Bhopal, granting the Central Government broad rule-making power. Key subordinate legislation includes the Hazardous Waste Management Rules 2016, the Environmental Impact Assessment Notification 2006, Coastal Regulation Zone Notification 2019, and National Ambient Air Quality Standards 2009.
@@ -73,6 +79,11 @@ The "polluter pays" principle was incorporated into Indian law through Indian Co
 - **M.C. Mehta v. Union of India (Ganga Pollution, 1987-2017):** A series of orders spanning three decades directing the closure of polluting tanneries in Kanpur, establishment of effluent treatment plants, and cleanup of the Ganga, culminating in the Namami Gange Programme (2014) with INR 20,000 crore (USD 2.4 billion) allocation.
 - **M.C. Mehta v. Union of India (Vehicular Pollution, 1999):** The Supreme Court mandated the conversion of Delhi's entire public transport fleet (buses, three-wheelers, taxis) to compressed natural gas (CNG) by a fixed deadline, transforming Delhi's air quality and establishing the judiciary's power to mandate technological transitions.
 - **Commission for Air Quality Management in NCR and Adjoining Areas Act, 2021:** Established a statutory commission replacing the EPCA (Environment Pollution (Prevention and Control) Authority) for the Delhi-NCR region, with powers to impose fines up to INR 1 crore and imprisonment up to 5 years for air quality violations.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="The Supreme Court of India in New Delhi." loading="lazy" />
+<figcaption>The Supreme Court of India in New Delhi.<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Africa (Nigeria and South Africa)
 
@@ -129,6 +140,11 @@ Latin American pollution governance is characterized by comprehensive legislatio
 
 The collapse of the Fundão tailings dam in Mariana, Minas Gerais, on 5 November 2015 released 43.7 million cubic meters of iron ore tailings, killing 19 people and devastating 680 km of the Rio Doce river system. The dam was operated by Samarco, a joint venture between Vale S.A. and BHP Billiton. The Renova Foundation was established in 2016 under a Conduct Adjustment Agreement (TAC) between Samarco, Vale, BHP, and federal and state governments, with BRL 20 billion (USD 3.8 billion) committed for reparation and restoration.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Bento_Rodrigues%2C_Mariana%2C_Minas_Gerais_%2822828956680%29.jpg" alt="Bento Rodrigues in Mariana, Minas Gerais, buried by mud after the 2015 Fundão dam collapse." loading="lazy" />
+<figcaption>Bento Rodrigues in Mariana, Minas Gerais, buried by mud after the 2015 Fundão dam collapse.<span class="credit">Rogério Alves/TV Senado, <a href="https://commons.wikimedia.org/wiki/File:Bento_Rodrigues,_Mariana,_Minas_Gerais_(22828956680).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 On 25 January 2019, the Córrego do Feijão tailings dam in Brumadinho collapsed, killing 270 people -- the deadliest mining disaster in Brazilian history. Vale S.A. agreed to a BRL 37.68 billion (approximately USD 7 billion) settlement with the state of Minas Gerais in February 2021, the largest environmental reparation agreement in Latin American history. Criminal charges were filed against 16 Vale and TÜV SÜD employees for qualified homicide (homicídio qualificado). In the UK, proceedings in Municipio de Mariana v. BHP Group (2022) EWCA Civ 951 allowed 200,000+ claimants to pursue BHP in English courts.
 
 ### Notable Cases
@@ -150,6 +166,11 @@ On 25 January 2019, the Córrego do Feijão tailings dam in Brumadinho collapsed
 ### Transboundary Haze
 
 The 2015 Indonesian haze crisis was the worst in a series of transboundary pollution events caused by peatland and forest fires, primarily for oil palm and pulpwood plantation development in Sumatra and Kalimantan. The crisis affected Singapore, Malaysia, the Philippines, and Thailand, with the World Bank estimating economic losses of USD 16.1 billion for Indonesia alone and health impacts including an estimated 100,300 premature deaths across the region (Koplitz et al., Environmental Research Letters, 2016).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Satellite_image_of_2015_Southeast_Asian_haze_-_20150924.jpg/1280px-Satellite_image_of_2015_Southeast_Asian_haze_-_20150924.jpg" alt="Satellite image of the 2015 Southeast Asian haze spreading from fires in Indonesia." loading="lazy" />
+<figcaption>Satellite image of the 2015 Southeast Asian haze spreading from fires in Indonesia.<span class="credit">NASA Earth Observatory, <a href="https://commons.wikimedia.org/wiki/File:Satellite_image_of_2015_Southeast_Asian_haze_-_20150924.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 The ASEAN Agreement on Transboundary Haze Pollution (2002, entered into force 2003) is the primary multilateral framework. Indonesia ratified in 2014 after years of delay. The Agreement establishes a monitoring and notification system, an ASEAN Coordinating Centre for Transboundary Haze Pollution Control, and obligations to prevent and mitigate haze, but contains no binding enforcement mechanism, relying on the "ASEAN Way" of non-interference and consensus.
 

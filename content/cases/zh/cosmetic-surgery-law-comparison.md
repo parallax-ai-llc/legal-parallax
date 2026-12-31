@@ -4,7 +4,8 @@ name: "美容手术监管：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["医疗卫生法", "消费者保护", "医疗监管"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Ministry_of_Health_and_Welfare%28South_Korea%29.JPG/1280px-Ministry_of_Health_and_Welfare%28South_Korea%29.JPG"
+imageCredit: "Minseong Kim, <a href=\"https://commons.wikimedia.org/wiki/File:Ministry_of_Health_and_Welfare(South_Korea).JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cosmetic_surgery"
 lastUpdated: "2026-03-11"
@@ -58,6 +59,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 美国缺乏统一的联邦美容手术监管框架。监管分散于各州医疗许可委员会、FDA（对器械和注射产品）和FTC（对广告）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Apex_Building%2C_headquarters_of_the_Federal_Trade_Commission%2C_on_Constitution_Avenue_and_7th_Streets_in_Washington%2C_D.C.jpg/1280px-The_Apex_Building%2C_headquarters_of_the_Federal_Trade_Commission%2C_on_Constitution_Avenue_and_7th_Streets_in_Washington%2C_D.C.jpg" alt="华盛顿特区联邦贸易委员会总部顶点大楼" loading="lazy" />
+<figcaption>在缺乏统一联邦框架的情况下，联邦贸易委员会（FTC）负责查处欺骗性整形美容广告，FDA则监管医疗器械和注射类产品。<span class="credit">Harrison Keely, <a href="https://commons.wikimedia.org/wiki/File:The_Apex_Building,_headquarters_of_the_Federal_Trade_Commission,_on_Constitution_Avenue_and_7th_Streets_in_Washington,_D.C.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **各州医疗执业法：** 每个州通过其医疗执业法界定哪些专业人员可以实施外科手术及其允许的执业范围。经认证的整形外科医生、皮肤科医生、面部整形外科医生和眼整形外科医生通常执行美容手术。关于美容手术扩展至非医师执业者（包括执业护士和医师助理）的争议已经产生，各州采取了不同的政策。
 
@@ -117,11 +123,21 @@ lastUpdated: "2026-03-11"
 
 2017年4月5日欧洲议会和理事会第(EU) 2017/745号法规适用于植入式美容器械，包括乳房植入物、皮肤填充剂和抽脂设备。MDR于2021年5月26日完全生效（因COVID-19疫情而延期），取代了第93/42/EEC号和第90/385/EEC号指令。关键条款包括加强上市前临床评估、强制唯一器械标识（UDI）以实现追溯、加强公告机构的指定和监管，以及上市后监督和警戒要求。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="斯特拉斯堡欧洲议会全会厅" loading="lazy" />
+<figcaption>欧洲议会和理事会通过的《医疗器械条例》2017/745涵盖乳房植入物和皮肤填充剂，自2021年5月26日起全面适用。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **附件XVI——非医疗用途器械：** 值得注意的是，MDR将其范围扩展至某些不具有医疗用途的产品，包括隐形眼镜、抽脂设备以及用于皮肤表面修复、纹身去除或脱毛的激光或强脉冲光设备。这是出于患者安全考虑而进行的重大扩展。
 
 ### 欧洲人权法院
 
 **Csoma诉罗马尼亚案（申请号8759/05，2013年1月15日判决）：** 法院审理了一名妇女因由无照执业者进行的非法堕胎手术而遭受严重并发症的案件。虽然该案并非直接涉及美容手术，但判决确立了关于国家监管医疗行为、保护患者安全以及确保对无照行医追责的义务原则。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡法院在Csoma v. Romania案（2013年）中阐明了国家规范医疗程序、保护患者安全并追究无证行医者责任的义务。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Codarcea诉罗马尼亚案（申请号31675/04，2009年6月2日判决）：** 法院认定违反第8条，因为一名患者因美容手术而遭受严重毁容，而国内法律体系未能提供有效救济。该案强调各国负有积极义务，确保对美容手术建立充分的监管和问责机制。
 

@@ -4,7 +4,8 @@ name: "암호화폐 과세: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["세법", "디지털 자산", "금융 규제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png/1280px-Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png"
+imageCredit: "Tiberiandusk, <a href=\"https://commons.wikimedia.org/wiki/File:Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cryptocurrency_and_taxation"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-11"
 
 시행 일정은 비상한 정치적 민감성을 반영한다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg" alt="서울 여의도의 국회의사당" loading="lazy" />
+<figcaption>국회는 가상자산 소득 과세를 세 차례 유예했으며, 가장 최근에는 2024년 세법 개정으로 2027년 1월까지 미뤘다.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 | 연도 | 예정 시행일 | 결과 |
 |------|-----------|------|
 | 2020 | 원래 2022년 1월 예정 | 2023년 1월로 연기 |
@@ -64,6 +70,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 IRS는 Notice 2014-21을 통해 암호화폐의 기본적인 과세 처리를 수립하여, 가상화폐를 연방세 목적상 "재산"으로 분류하였다. 이는 재산 거래에 적용되는 일반 세법 원칙이 적용됨을 의미한다: 처분 시 이익과 손실이 인식되며, 성격(자본이득 또는 통상소득)은 납세자가 보유하는 자산의 성질에 따라 결정되고, 취득가액 및 보유기간 규칙이 적용된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Internal_Revenue_Service_Building.jpg" alt="워싱턴 D.C.의 국세청(IRS) 건물" loading="lazy" />
+<figcaption>IRS는 Notice 2014-21에서 가상화폐를 연방 세법상 재산(property)으로 분류했다.<span class="credit">Wallstreethotrod at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Internal_Revenue_Service_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 양도소득 과세
 
@@ -98,6 +109,11 @@ IRS는 Notice 2014-21을 통해 암호화폐의 기본적인 과세 처리를 �
 ### 법적 체계
 
 독일은 암호화폐 이익을 EStG 제23조 제1항 제2호의 사적 처분 거래(privates Veräußerungsgeschäft) 규정에 따라 취급한다. 연방재정부(BMF)는 2022년 5월 10일 가상화폐 및 기타 토큰의 과세 처리에 관한 포괄적 지침(BMF-Schreiben IV C 1 - S 2256/19/10003 :001)을 발표하여, 분류, 소득 인식 및 보고에 관한 상세한 규칙을 제공하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Detlev-Rohwedder-Haus_front.jpg/1280px-Detlev-Rohwedder-Haus_front.jpg" alt="연방재무부가 있는 베를린의 데틀레프 로베더 하우스" loading="lazy" />
+<figcaption>연방재무부(BMF)는 2022년 5월 10일 가상화폐와 토큰 과세에 관한 포괄적 지침을 발표했다.<span class="credit">JorgeDV97, <a href="https://commons.wikimedia.org/wiki/File:Detlev-Rohwedder-Haus_front.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 보유기간 면제
 
@@ -152,6 +168,11 @@ OECD는 2022년 8월 CARF를 발표하여, 암호자산 거래 보고를 위한 
 ### CJEU -- 부가가치세 처리
 
 CJEU는 **Hedqvist (C-264/14, 2015)** 사건에서 암호화폐의 부가가치세 처리를 다루어, 비트코인과 법정화폐의 교환이 VAT Directive 제135조 제1항 (e)호(법정통화로 사용되는 통화, 지폐 및 동전에 관한 거래의 면제)에 따라 VAT가 면제되는 용역의 공급에 해당한다고 판결하였다. 이 결정은 비트코인이 VAT 목적상 "지급수단"으로 기능함을 확인하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>유럽연합 사법재판소는 Hedqvist(C-264/14, 2015) 판결에서 비트코인과 법정화폐의 교환은 부가가치세가 면제되는 용역 공급이라고 판시했다.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

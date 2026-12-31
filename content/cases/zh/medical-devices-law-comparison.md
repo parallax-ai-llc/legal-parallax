@@ -4,7 +4,8 @@ name: "医疗器械监管：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "医疗保健监管"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Pacemaker_GuidantMeridianSR.jpg/500px-Pacemaker_GuidantMeridianSR.jpg"
+imageCredit: "J. Heuser, <a href=\"https://commons.wikimedia.org/wiki/File:Pacemaker_GuidantMeridianSR.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Medical_device"
 lastUpdated: "2026-03-16"
@@ -67,6 +68,11 @@ MFDS运行全面的上市后监测体系，包括强制不良事件报告（严�
 ### 法律框架
 
 美国运行着全球最成熟的医疗器械监管体系之一，FDA是主要监管机构。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/FDA_Building_66_-_CDRH_%285160772175%29.jpg/1280px-FDA_Building_66_-_CDRH_%285160772175%29.jpg" alt="马里兰州白橡园区的FDA第66号楼,器械与放射健康中心(CDRH)所在地" loading="lazy" />
+<figcaption>马里兰州白橡园区的FDA第66号楼,器械与放射健康中心(CDRH)所在地<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:FDA_Building_66_-_CDRH_(5160772175).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **《联邦食品、药品和化妆品法》（FDCA）：** 经1976年《医疗器械修正案》（Public Law 94-295）、1990年《安全医疗器械法》、1997年《FDA现代化法》和2016年《21世纪治愈法》修订的FDCA，为FDA监管医疗器械提供了法律基础。
 
@@ -145,6 +151,11 @@ MDR的过渡面临重大实施困难，包括公告机构产能不足、传统�
 
 联邦药品和医疗器械研究所（Bundesinstitut fuer Arzneimittel und Medizinprodukte，BfArM）作为德国医疗器械主管当局，负责运行警戒系统、维护德国医疗器械数据库（DMIDS）、开展市场监督以及评估临床调查申请。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/2012-05-20_Bonn_Bundesinstitut_f%C3%BCr_Arzneimittel_und_Medizinprodukte.jpg/1280px-2012-05-20_Bonn_Bundesinstitut_f%C3%BCr_Arzneimittel_und_Medizinprodukte.jpg" alt="波恩的联邦药品和医疗器械研究所(BfArM)" loading="lazy" />
+<figcaption>波恩的联邦药品和医疗器械研究所(BfArM)<span class="credit">Sir James, <a href="https://commons.wikimedia.org/wiki/File:2012-05-20_Bonn_Bundesinstitut_f%C3%BCr_Arzneimittel_und_Medizinprodukte.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院与欧盟
 
 ### 欧盟医疗器械法规（MDR 2017/745）
@@ -152,6 +163,11 @@ MDR的过渡面临重大实施困难，包括公告机构产能不足、传统�
 MDR代表了最全面的超国家医疗器械监管框架：
 
 **Eudamed（欧洲医疗器械数据库）：** MDR第33条将Eudamed确立为欧盟层面的集中数据库，用于医疗器械注册、UDI/器械识别、公告机构和证书信息、临床调查、警戒数据和市场监督。Eudamed已分模块部署，完整功能预计于2026年完成。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="布鲁塞尔的欧盟委员会总部(贝尔莱蒙大楼)" loading="lazy" />
+<figcaption>布鲁塞尔的欧盟委员会总部(贝尔莱蒙大楼)<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **上市后监测（PMS）体系：** 第83-86条要求生产商建立与器械风险等级相称的PMS体系，包括在器械整个生命周期内主动、系统地收集和分析器械性能数据，IIa、IIb和III类器械至少每年一次的定期安全更新报告（PSUR），以及向主管当局的趋势报告。
 
@@ -170,6 +186,11 @@ Poly Implant Prothese（PIP）丑闻中，法国制造商在销往全球数十�
 ### 欧洲人权法院判例法
 
 **Dupin v. France（申请号2282/17，2024年1月18日判决）：** 在PIP乳房假体丑闻引发的案件中，欧洲人权法院审查了法国的监管框架是否充分保护了申请人的第8条权利。法院分析了上市前控制的充分性、上市后监测的有效性以及受缺陷医疗器械伤害者可获得的国内救济。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院审判庭<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 体外诊断医疗器械法规（IVDR，Regulation (EU) 2017/746）
 

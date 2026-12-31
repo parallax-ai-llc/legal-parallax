@@ -4,7 +4,8 @@ name: "赌博犯罪：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "赌博监管", "公共秩序"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Roulette_casino.JPG/1280px-Roulette_casino.JPG"
+imageCredit: "Oniff, <a href=\"https://commons.wikimedia.org/wiki/File:Roulette_casino.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gambling"
 lastUpdated: "2026-03-11"
@@ -97,6 +98,11 @@ lastUpdated: "2026-03-11"
 
 在Murphy v. NCAA案（2018年）之后，美国的赌博监管主要成为州级事务。截至2026年初，约39个州和哥伦比亚特区已在某种形式上将体育博彩合法化。各州方式从以下几类不等：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Las_Vegas_Strip_at_night%2C_2012.jpg/1280px-Las_Vegas_Strip_at_night%2C_2012.jpg" alt="内华达州拉斯维加斯大道，美国州级许可赌场的代表。" loading="lazy" />
+<figcaption>内华达州拉斯维加斯大道，美国州级许可赌场的代表。<span class="credit">Clément Bardot, <a href="https://commons.wikimedia.org/wiki/File:Las_Vegas_Strip_at_night,_2012.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 - **高度宽松型：**内华达州、新泽西州和宾夕法尼亚州允许综合性赌场赌博、在线赌博和体育博彩，拥有完善的监管框架。
 - **仅限体育博彩型：**许多州已将体育博彩合法化，同时对赌场赌博和在线扑克保持限制。
 - **限制型：**犹他州和夏威夷州保持几乎完全禁止赌博，无赌场、无彩票、无合法体育博彩。
@@ -106,6 +112,11 @@ lastUpdated: "2026-03-11"
 ### 标志性案例
 
 **Murphy v. National Collegiate Athletic Association, 584 U.S. 453 (2018)：**最高法院以6比3的多数意见（Samuel Alito大法官撰写），宣布PASPA因违反第十修正案的"反强制"原则而违宪。法院认定PASPA不可允许地"规定了州立法机构可以做什么和不可以做什么"，因为它禁止各州授权体育博彩。Alito大法官写道："国会可以直接监管体育博彩，但如果它选择不这样做，各州可以自由地自行行动。"该判决引发了一波州级合法化浪潮，改变了美国体育博彩格局。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="在Murphy诉NCAA案（2018年）中推翻联邦体育博彩禁令的美国联邦最高法院。" loading="lazy" />
+<figcaption>在Murphy诉NCAA案（2018年）中推翻联邦体育博彩禁令的美国联邦最高法院。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **United States v. Cohen, 260 F.3d 68 (2d Cir. 2001)：**总部位于安提瓜的World Sports Exchange创始人Jay Cohen因通过互联网接受美国客户的体育投注而依据Wire Act被定罪。第二巡回上诉法院维持了其定罪和21个月的监禁判决，确立了一个重要先例：Wire Act适用于基于互联网的赌博运营，即使其总部设在海外。
 
@@ -118,6 +129,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国通过联邦刑法和州际条约监管相结合的方式监管赌博：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Baden_Baden_-_Kurhaus_Casino.jpg/1280px-Baden_Baden_-_Kurhaus_Casino.jpg" alt="巴登-巴登疗养宫赌场，德国国家许可的赌场（Spielbank）之一。" loading="lazy" />
+<figcaption>巴登-巴登疗养宫赌场，德国国家许可的赌场（Spielbank）之一。<span class="credit">Txllxt TxllxT, <a href="https://commons.wikimedia.org/wiki/File:Baden_Baden_-_Kurhaus_Casino.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **Glücksspielstaatsvertrag 2021（GlüStV 2021）：**《州际博彩条约》于2021年7月1日生效，是管辖德国16个联邦州所有陆基和在线赌博形式的核心监管工具。它取代了更为严格的2012年条约，首次引入了在线赌场、在线扑克和虚拟老虎机的许可制度，同时维持了彩票和通过持牌运营商进行的体育博彩的国家垄断。
 - **StGB第284条（组织非法赌博）：**将未经官方许可而组织、运营、管理或经纪公共赌博活动的行为定为犯罪。
@@ -172,6 +188,11 @@ lastUpdated: "2026-03-11"
 ### CJEU标志性判例法
 
 CJEU就赌博监管作出了超过20项判决，建立了在自由流通原则与成员国裁量权之间取得平衡的判例法体系：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="通过Schindler案、Gambelli案等塑造欧盟博彩法的卢森堡欧盟法院。" loading="lazy" />
+<figcaption>通过Schindler案、Gambelli案等塑造欧盟博彩法的卢森堡欧盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Her Majesty's Customs and Excise v Schindler, Case C-275/92 (1994)：**欧盟赌博法的奠基性案例。德国彩票运营商对英国海关扣押寄给英国公民的彩票广告提出质疑。法院认定彩票构成属于条约规定的服务提供自由范围内的经济活动，但成员国可以基于消费者保护、犯罪预防和维护公共道德的理由限制赌博服务。法院指出赌博具有"特殊性质"，涉及道德、宗教和文化层面、犯罪和欺诈风险，以及对个人和社会的潜在有害后果。
 

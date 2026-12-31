@@ -4,7 +4,8 @@ name: "분쟁 광물 규제: 국가 간 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "천연자원법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Can10.jpg/1280px-Can10.jpg"
+imageCredit: "Dit33, <a href=\"https://commons.wikimedia.org/wiki/File:Can10.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Conflict_resource"
 lastUpdated: "2026-03-16"
@@ -36,6 +37,11 @@ lastUpdated: "2026-03-16"
 ### 글로벌 공급망을 통한 노출
 
 한국은 지배적인 전자 및 반도체 산업을 통해 세계 최대의 3TG 광물 소비국 중 하나이다. 분쟁 광물 공급망 노출이 상당한 주요 한국 기업은 다음과 같다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Tantal-P1100196c.jpg" alt="다양한 형태의 탄탈 전해 콘덴서" loading="lazy" />
+<figcaption>탄탈 콘덴서는 한국 수출을 주도하는 전자·반도체 제품에 쓰이는 대표적인 3TG 부품이다.<span class="credit">Elcap, Jens Both, <a href="https://commons.wikimedia.org/wiki/File:Tantal-P1100196c.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | 기업 | 분야 | 3TG 관련성 |
 |------|------|-----------|
@@ -70,6 +76,11 @@ KRX는 상장 규칙에 지속가능성 공시 요건을 통합했으며, 분쟁
 ### Dodd-Frank Section 1502(15 U.S.C. Section 78m(p))
 
 Section 1502는 분쟁 광물이 "기능성 또는 생산에 필수적인" 제품을 제조하거나 제조를 위탁하는 모든 SEC 보고 기업(발행인)에 다음을 요구한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg/1280px-Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg" alt="워싱턴 D.C. 미국 증권거래위원회 본부의 유리 외벽" loading="lazy" />
+<figcaption>상장회사는 제1502조에 따라 증권거래위원회(SEC)에 보고하며, SEC는 2012년 규칙 13p-1과 Form SD로 이를 시행했다.<span class="credit">David (Flickr user: dbking), <a href="https://commons.wikimedia.org/wiki/File:Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters,_Washington,_D.C.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 1. **합리적 원산지 조사(RCOI):** 분쟁 광물이 DRC 또는 인접국에서 기원했는지, 또는 재활용 또는 스크랩 출처인지를 판단하기 위한 합리적 조사 실시
 2. **실사:** RCOI가 광물이 재활용/스크랩 출처이거나 대상 국가에서 기원하지 않았음을 확인하지 못하는 경우, 국가적 또는 국제적으로 인정된 실사 체계(사실상 OECD 지침)에 부합하는 출처 및 관리 연쇄에 대한 실사 실시
@@ -150,6 +161,11 @@ BGR의 모니터링 접근방식은 다음을 포함한다:
 ### BGR 분석적 지문법
 
 독일은 BGR의 분석적 지문법(AFP)을 통해 분쟁 광물 추적성에 독자적 기여를 했으며, 이 방법은 지구화학적 및 광물학적 분석을 사용하여 광물 시료의 지리적 기원을 결정한다. 이 과학적 방법은 문서 기반 실사를 보완하는 법의학 수준의 광물 출처 검증을 제공한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Geozentrum_Hannover.jpg/1280px-Geozentrum_Hannover.jpg" alt="연방지질자원연구소(BGR)가 있는 하노버 지오첸트룸" loading="lazy" />
+<figcaption>하노버 지오첸트룸에 자리한 연방지질자원연구소(BGR)는 규칙 2017/821에 따른 독일의 관할 당국으로서 분석적 지문(AFP) 기법을 개발했다.<span class="credit">Gerd Fahrenhorst, <a href="https://commons.wikimedia.org/wiki/File:Geozentrum_Hannover.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### LkSG와의 통합
 
@@ -247,6 +263,11 @@ EU의 전 세계 CAHRA 접근은 다른 지역의 분쟁 광물을 다루지 못
 ### 기술과 추적성
 
 모든 관할권은 복잡하고 다층적인 공급망을 통한 광물 추적성의 기술적 과제에 씨름하고 있다. 블록체인 기반 추적성 시스템, 광산 현장의 가방-태그 프로그램, 분석적 지문법(BGR의 AFP 방법), 통합 산업 데이터베이스(RMI의 Responsible Minerals Assurance Process)가 모두 배치되고 있지만, 어떤 단일 기술도 완전한 확실성으로 종단 간 추적성을 제공하지 못한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/SRSG_visits_coltan_mine_in_Rubaya_%2813406579753%29.jpg" alt="2014년 북키부주 루바야 인근의 루워워 콜탄 광산" loading="lazy" />
+<figcaption>지역 인증 기준에 따라 검증된 광산 중 하나인 북키부주 루바야 인근 루워워 콜탄 광산(2014년 유엔 방문 당시).<span class="credit">MONUSCO Photos, <a href="https://commons.wikimedia.org/wiki/File:SRSG_visits_coltan_mine_in_Rubaya_(13406579753).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## 연표
 

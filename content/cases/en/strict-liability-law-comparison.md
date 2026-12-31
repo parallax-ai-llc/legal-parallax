@@ -4,7 +4,8 @@ name: "Strict Liability: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Tort Law", "Product Safety", "Environmental Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Mill_reservoir_at_Breightmet_Fold_-_geograph.org.uk_-_3040040.jpg/1280px-Mill_reservoir_at_Breightmet_Fold_-_geograph.org.uk_-_3040040.jpg"
+imageCredit: "Bill Boaden, <a href=\"https://commons.wikimedia.org/wiki/File:Mill_reservoir_at_Breightmet_Fold_-_geograph.org.uk_-_3040040.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Strict_liability"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Strict liability -- the imposition of legal responsibility for harm without requ
 ### Legal Framework
 
 South Korea's strict liability regime operates through several specialized statutes layered over the general fault-based tort framework of Civil Act (민법) Article 750. The most significant strict liability statute is the Product Liability Act (제조물 책임법), enacted in 2002 and substantially amended in 2017.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho, Seoul. The Product Liability Act (2002) imposes liability on manufacturers without proof of negligence." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho, Seoul. The Product Liability Act (2002) imposes liability on manufacturers without proof of negligence.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Product Liability Act (제조물 책임법)
 
@@ -86,6 +92,11 @@ The Price-Anderson Nuclear Industries Indemnity Act (42 U.S.C. Section 2210) imp
 
 German strict liability (Gefährdungshaftung) is based on the principle that those who create a source of particular danger through an activity that is socially tolerated because of its general utility should bear the resulting costs, regardless of fault. Strict liability is exclusively statutory; the BGB itself does not contain a general strict liability clause, and German courts have consistently refused to create strict liability through judicial development.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe. Strict liability (Gefährdungshaftung) under the Produkthaftungsgesetz and § 833 BGB is developed in its case law." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe. Strict liability (Gefährdungshaftung) under the Produkthaftungsgesetz and § 833 BGB is developed in its case law.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Road Traffic Act (StVG Section 7)
 
 Section 7 of the Straßenverkehrsgesetz establishes strict liability for the keeper (Halter) of a motor vehicle for damage caused during the operation of the vehicle. The keeper is liable for death, bodily injury, or property damage unless the damage was caused by unavoidable events (höhere Gewalt). Liability is capped at EUR 5 million for personal injury per accident and EUR 1 million for property damage.
@@ -111,6 +122,11 @@ The Atomic Energy Act (Atomgesetz, AtomG) Section 25 imposes absolute liability 
 ### European Court of Human Rights
 
 The ECHR has addressed strict liability principles through the positive obligations doctrine under Article 2 (right to life).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="The Berlaymont building, seat of the European Commission, which proposed the Product Liability Directive of 1985 and its 2024 revision." loading="lazy" />
+<figcaption>The Berlaymont building, seat of the European Commission, which proposed the Product Liability Directive of 1985 and its 2024 revision.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Öneryıldız v. Turkey (Application No. 48939/99, Grand Chamber Judgment of November 30, 2004):** The Court held that the state's positive obligation under Article 2 extends to industrial and other dangerous activities, requiring effective deterrence against threats to life through adequate regulation, licensing, and enforcement -- regardless of whether the activity is operated by state or private entities. The failure to regulate a waste dump that exploded, killing 39 people, constituted a violation even without proof of intentional state action.
 

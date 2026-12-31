@@ -4,7 +4,8 @@ name: "离婚法：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "家庭法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Supreme_Court_of_India_front_view_03.jpg/1280px-Supreme_Court_of_India_front_view_03.jpg"
+imageCredit: "Pinakpani, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_front_view_03.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Divorce_law_by_country"
 lastUpdated: "2026-03-17"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-17"
 - 法院须首先进行调解（调解）。调解无效且感情确已破裂的，法院应准予离婚。
 - 构成感情破裂的具体情形包括：重婚或与他人同居、实施家庭暴力或虐待、有赌博或吸毒等恶习、分居满两年。
 - **"首次驳回"问题：**中国法院经常驳回首次离婚申请，特别是在未提出离婚的一方反对时。申请被驳回后，提出方须等待六个月方可再次提出（2021年新增的第1079条第5款规定，法院驳回离婚申请后，双方又分居满一年的，再次起诉离婚，法院应当准予离婚——解决了广受诟病的"三次起诉"离婚问题）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Marriage_Registration_Office_of_Beijing_Haidian_Civil_Affairs_Bureau_%2820260101152942%29.jpg/1280px-Marriage_Registration_Office_of_Beijing_Haidian_Civil_Affairs_Bureau_%2820260101152942%29.jpg" alt="办理协议离婚登记的北京市海淀区民政局婚姻登记处" loading="lazy" />
+<figcaption>办理协议离婚登记的北京市海淀区民政局婚姻登记处<span class="credit">N509FZ, <a href="https://commons.wikimedia.org/wiki/File:Marriage_Registration_Office_of_Beijing_Haidian_Civil_Affairs_Bureau_(20260101152942).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 财产分割
 
@@ -108,6 +114,11 @@ lastUpdated: "2026-03-17"
 
 **赡养费：**1998年第99号《赡养法》（Maintenance Act 99 of 1998）提供了申请赡养费的机制，而《离婚法》第7(2)条允许法院在非共同财产制婚姻离婚时命令重新分配资产，考虑双方的贡献和未来需求。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Constitutional_Court_South_Africa.jpg" alt="在Mayelane诉Ngwenyama案（2013年）中处理习惯法婚姻问题的南非宪法法院" loading="lazy" />
+<figcaption>在Mayelane诉Ngwenyama案（2013年）中处理习惯法婚姻问题的南非宪法法院<span class="credit">Ashraf Hendricks, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 拉丁美洲
 
 ### 巴西：无过错革命
@@ -146,6 +157,11 @@ lastUpdated: "2026-03-17"
 **非穆斯林离婚（地方法院）：**受《民法典》（BW/Burgerlijk Wetboek）和1975年第9号政府条例规范。事由包括通奸、恶意遗弃、判处五年以上监禁、严重殴打、残疾和持续纠纷。
 
 **财产分割：**婚姻期间取得的共同婚姻财产（harta bersama）在离婚时平均分割（《婚姻法》第37条；KHI第97条）。婚前财产（harta bawaan）归原所有人。宗教法院适用这些原则，但当地的习惯法（adat）可能影响财产的性质认定。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg/1280px-Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg" alt="审理印尼穆斯林离婚案件的茂物宗教法院（Pengadilan Agama）" loading="lazy" />
+<figcaption>审理印尼穆斯林离婚案件的茂物宗教法院（Pengadilan Agama）<span class="credit">Nur Cholis, <a href="https://commons.wikimedia.org/wiki/File:Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 菲律宾：没有离婚的生活
 

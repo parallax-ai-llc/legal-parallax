@@ -4,7 +4,8 @@ name: "並行輸入とIP権利の消尽：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "知的財産"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Busan_Container_Terminal_2006.jpg/1280px-Busan_Container_Terminal_2006.jpg"
+imageCredit: "Niels Johannes, <a href=\"https://commons.wikimedia.org/wiki/File:Busan_Container_Terminal_2006.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Parallel_import"
 lastUpdated: "2026-03-16"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-16"
 
 米国は、比較対象法域の中で判例法上最も発展した並行輸入の枠組みを有しており、知的財産の各カテゴリーについて異なるルールが存在する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Kirtsaeng v. John Wiley &amp; Sons(2013年)で著作権の国際消尽を採用した合衆国最高裁判所。" loading="lazy" />
+<figcaption>Kirtsaeng v. John Wiley &amp; Sons(2013年)で著作権の国際消尽を採用した合衆国最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **特許の消尽――Impression Products v. Lexmark (2017)：** 最高裁はImpression Products, Inc. v. Lexmark International, Inc., 581 U.S. 1 (2017)の画期的判決において、特許について国際消尽を確立した。Roberts首席裁判官は多数意見を執筆し、「米国外での許諾された販売は、米国内での販売と同様に、Patent Actに基づくすべての権利を消尽させる」と判示した。裁判所は、販売後の制限および条件付販売契約が特許権を保全しうるというLexmarkの主張を退け、Jazz Photo Corp. v. International Trade Commission, 264 F.3d 1094 (Fed. Cir. 2001)における連邦巡回区控訴裁判所の反対判決を覆した。この判決は長年にわたる巡回区間の対立を解消し、特許消尽を著作権のファーストセールドクトリンと一致させた。
 
 **著作権の消尽――Kirtsaeng v. John Wiley & Sons (2013)：** Kirtsaeng v. John Wiley & Sons, Inc., 568 U.S. 519 (2013)において、最高裁は17 U.S.C. Section 109(a)のファーストセールドクトリンが海外で適法に作成された著作物の複製物に適用され、国際消尽を確立すると判示した。Breyer裁判官の多数意見は、Section 109(a)における「本編に基づき適法に作成された」という文言が地理的制限を課さないと判断し、海外でより低価格で購入した正規著作物の輸入および転売を許容した。
@@ -88,6 +94,11 @@ lastUpdated: "2026-03-16"
 
 ドイツの裁判所は、CJEUの判例法に従い、並行輸入品、特に医薬品のリパッケージングについて広範に取り扱ってきた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="カールスルーエのドイツ連邦通常裁判所(BGH)。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所(BGH)。<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **Bristol-Myers Squibb条件（BMS v. Paranova, Joined Cases C-427/93, C-429/93, C-436/93, 1996）：** CJEUは、並行輸入業者が商標付き医薬品をリパッケージングできる5つの累積的条件を確立した。(1)輸入先加盟国で製品を販売するためにリパッケージングが客観的に必要であること、(2)リパッケージングが製品の元の状態に影響を与えないこと、(3)新しいパッケージが製造者および並行輸入業者を明確に表示すること、(4)リパッケージングされた製品の外観が商標の信用を損なわないこと、(5)輸入業者が商標権者に事前通知を行い、要求に応じてサンプルを提供すること。
 
 連邦通常裁判所（Bundesgerichtshof）は、BGH I ZR 135/18（2021年）を含む多数の判決においてこれらの条件を適用し、「客観的必要性」要件および信用毀損の評価基準を精緻化してきた。
@@ -105,6 +116,11 @@ lastUpdated: "2026-03-16"
 ### 商品の自由移動とIPの消尽
 
 EU地域的消尽制度は、TFEU第34条-第36条に基づく商品の自由移動と知的財産権の保護のバランスを取る単一市場の基盤である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="ルクセンブルクの欧州連合司法裁判所。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Silhouette International Schmied v. Hartlauer (Case C-355/96, 1998)：** CJEUの基盤的判決は、Trade Mark Directiveが地域的（EEA）消尽を義務付けており、加盟国は商標権の国際消尽を規定してはならないと確立した。裁判所は、同指令が消尽問題を網羅的に調和化しており、国際消尽への国内的逸脱を排除すると判示した。
 

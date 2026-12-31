@@ -4,7 +4,8 @@ name: "Eingetragene Partnerschaft: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Familienrecht", "Bürgerrechte", "LGBTQ+-Rechte"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Rainbow_flag_in_San_Francisco.jpg/1280px-Rainbow_flag_in_San_Francisco.jpg"
+imageCredit: "Burkhard Mücke, <a href=\"https://commons.wikimedia.org/wiki/File:Rainbow_flag_in_San_Francisco.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Civil_union"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ Südkorea hat keine Gesetzgebung, die Civil Unions, Lebenspartnerschaften oder d
 ### Entscheidung des Obersten Gerichtshofs 2023
 
 **Entscheidung des Obersten Gerichtshofs 2022두36728 (21. Juli 2023):** In einer wegweisenden Entscheidung entschied der Oberste Gerichtshof, dass ein gleichgeschlechtlicher Partner Anspruch auf abhängige Versicherung nach dem National Health Insurance Act (국민건강보험법) hat. Der Fall betraf So Seong-uk und Kim Yong-min, ein gleichgeschlechtliches Paar, das 2019 eine öffentliche Hochzeitszeremonie abgehalten hatte. Als So Kim als Angehörigen für Krankenversicherungszwecke registrierte, akzeptierte der National Health Insurance Service (NHIS) die Registrierung zunächst, widerrief sie jedoch später mit der Begründung, gleichgeschlechtliche Partner qualifizierten sich nicht als Angehörige. Der Oberste Gerichtshof hob den Widerruf auf und entschied, dass die Auslegung des NHIS zu eng war und der Verweis des Gesetzes auf „Ehegatten" (배우자) so ausgelegt werden sollte, dass er gleichgeschlechtliche Partner für Krankenversicherungszwecke einschließt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Gebäude des Obersten Gerichtshofs der Republik Korea in Seoul" loading="lazy" />
+<figcaption>In der Entscheidung 2022Du36728 (21. Juli 2023) erkannte der Oberste Gerichtshof einem gleichgeschlechtlichen Partner die Mitversicherung nach dem Nationalen Krankenversicherungsgesetz zu.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 Diese Entscheidung legalisierte weder die gleichgeschlechtliche Ehe noch schuf sie einen Civil-Union-Rahmen, markierte jedoch die erste richterliche Anerkennung von Rechten gleichgeschlechtlicher Paare im südkoreanischen Recht.
 
@@ -81,6 +87,11 @@ Die Erfahrung der Vereinigten Staaten mit Civil Unions veranschaulicht eine rasc
 
 **United States v. Windsor, 570 U.S. 744 (2013):** Der Supreme Court hob Section 3 des Defense of Marriage Act (DOMA) auf, der die Ehe für Bundeszwecke als zwischen einem Mann und einer Frau definiert hatte. Die Mehrheitsmeinung von Richter Kennedy stellte fest, dass DOMA die Due-Process- und Equal-Protection-Grundsätze des Fünften Verfassungszusatzes verletzte, indem es legal verheiratete gleichgeschlechtliche Paare in über 1.000 Bundesgesetzen und -programmen anders behandelte als verschiedengeschlechtliche Paare.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Der Supreme Court kippte in United States v. Windsor (2013) Section 3 des DOMA und verpflichtete die Bundesstaaten in Obergefell v. Hodges (2015) zur Eheschließung gleichgeschlechtlicher Paare.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Obergefell v. Hodges, 576 U.S. 644 (2015):** Der Supreme Court entschied, dass der Vierzehnte Verfassungszusatz die Bundesstaaten verpflichtet, gleichgeschlechtliche Ehen zu lizenzieren und anzuerkennen. Die Mehrheitsmeinung von Richter Kennedy verankerte das Recht sowohl in der Due-Process-Klausel (grundlegendes Recht zu heiraten) als auch in der Equal-Protection-Klausel (Diskriminierung aufgrund sexueller Orientierung).
 
 ### Respect for Marriage Act (2022)
@@ -118,6 +129,11 @@ Das am 16. Februar 2001 erlassene und am 1. August 2001 in Kraft getretene Leben
 
 Das Bundesverfassungsgericht beseitigte systematisch die Unterschiede zwischen Lebenspartnerschaften und Ehe durch eine Reihe von Entscheidungen:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Gebäude des Bundesverfassungsgerichts in Karlsruhe" loading="lazy" />
+<figcaption>Beginnend mit 1 BvF 1/01 (2002) hat das Bundesverfassungsgericht die Unterschiede zwischen eingetragener Lebenspartnerschaft und Ehe schrittweise beseitigt.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BVerfG 1 BvF 1/01 (2002):** Das Gericht bestätigte die Verfassungsmäßigkeit des LPartG und entschied, dass die Schaffung einer eingetragenen Partnerschaft für gleichgeschlechtliche Paare nicht gegen Artikel 6 Abs. 1 GG (Schutz von Ehe und Familie) verstieß, da die Lebenspartnerschaft die Ehe nicht beeinträchtigte.
 
 **BVerfG 1 BvR 1164/07 (2009):** Das Gericht hob den Ausschluss eingetragener Partner von Hinterbliebenenrentenleistungen im öffentlichen Dienstrentensystem auf und stellte eine Verletzung von Artikel 3 Abs. 1 (Gleichheit) fest.
@@ -129,6 +145,11 @@ Das Bundesverfassungsgericht beseitigte systematisch die Unterschiede zwischen L
 ### Ehe für alle (2017)
 
 Am 30. Juni 2017 stimmte der Bundestag mit 393 zu 226 Stimmen für die Öffnung der Ehe für gleichgeschlechtliche Paare. Bundeskanzlerin Angela Merkel stimmte dagegen, ließ jedoch eine freie Abstimmung zu. Das Gesetz trat am 1. Oktober 2017 in Kraft. Wesentliche Bestimmungen:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstagsgebäude in Berlin, Sitz des Bundestages" loading="lazy" />
+<figcaption>Am 30. Juni 2017 stimmte der Bundestag mit 393 zu 226 Stimmen für die Öffnung der Ehe für gleichgeschlechtliche Paare; das Gesetz trat am 1. Oktober 2017 in Kraft.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 - Gleichgeschlechtliche Paare können mit allen Rechten und Pflichten der Ehe heiraten
 - Bestehende Lebenspartnerschaften können auf Antrag in Ehen umgewandelt werden
@@ -143,6 +164,11 @@ Stand 2024 hatten etwa 65.000 gleichgeschlechtliche Paare in Deutschland geheira
 
 **Schalk und Kopf gegen Österreich (Beschwerde Nr. 30141/04, 24. Juni 2010):** Die Große Kammer entschied, dass Artikel 12 EMRK die Staaten nicht verpflichtet, die Ehe für gleichgeschlechtliche Paare zu öffnen. Der Gerichtshof erkannte jedoch erstmals an, dass gleichgeschlechtliche Paare, die in einer stabilen Beziehung leben, in den Begriff des „Familienlebens" nach Artikel 8 fallen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Von Schalk und Kopf gegen Österreich (2010) bis Fedotova u. a. gegen Russland hat sich der Straßburger Gerichtshof hin zu einer Pflicht zur rechtlichen Anerkennung gleichgeschlechtlicher Paare bewegt.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Oliari und andere gegen Italien (Beschwerde Nr. 18766/11, 21. Juli 2015):** Der Gerichtshof stellte eine Verletzung von Artikel 8 fest und entschied, dass Italiens Versäumnis, irgendeine Form rechtlicher Anerkennung für gleichgeschlechtliche Paare bereitzustellen (weder Ehe noch Civil Union), das Recht auf Achtung des Privat- und Familienlebens verletzte. Das Gericht stellte fest, dass Italien es versäumt hatte, einen fairen Ausgleich zwischen den konkurrierenden Interessen herzustellen, und merkte an, dass eine Mehrheit der Mitgliedstaaten des Europarats bereits irgendeine Form der Anerkennung biete.
 
 **Fedotova und andere gegen Russland (Beschwerde Nr. 40792/10, Große Kammer, 17. Januar 2023):** Die Große Kammer stellte eine Verletzung von Artikel 8 fest und entschied, dass Russlands pauschale Weigerung, irgendeine Form rechtlicher Anerkennung für gleichgeschlechtliche Paare bereitzustellen, einschließlich Civil Unions oder eingetragener Partnerschaften, das Recht auf Achtung des Privat- und Familienlebens verletzte.
@@ -150,6 +176,11 @@ Stand 2024 hatten etwa 65.000 gleichgeschlechtliche Paare in Deutschland geheira
 ### EU-Freizügigkeit
 
 **Coman gegen Rumänien (Rechtssache C-673/16, EuGH, 5. Juni 2018):** Der EuGH entschied, dass ein Mitgliedstaat eine in einem anderen Mitgliedstaat geschlossene gleichgeschlechtliche Ehe für die Zwecke der Gewährung eines abgeleiteten Aufenthaltsrechts nach der Richtlinie 2004/38/EG anerkennen muss, auch wenn der Mitgliedstaat die gleichgeschlechtliche Ehe national nicht erlaubt. Der Begriff „Ehegatte" in der Richtlinie ist geschlechtsneutral und schließt gleichgeschlechtliche Ehegatten ein.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Gerichtshof der Europäischen Union in Luxemburg" loading="lazy" />
+<figcaption>In der Rechtssache Coman (2018) verpflichtete der Gerichtshof die Mitgliedstaaten, in anderen EU-Staaten geschlossene gleichgeschlechtliche Ehen für das Aufenthaltsrecht anzuerkennen.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Richtlinie 2004/38/EG (Freizügigkeitsrichtlinie):** Artikel 2 Abs. 2 lit. b schließt den eingetragenen Partner als Familienangehörigen ein, wenn die Gesetzgebung des Aufnahmemitgliedstaats eingetragene Partnerschaften als der Ehe gleichwertig behandelt.
 

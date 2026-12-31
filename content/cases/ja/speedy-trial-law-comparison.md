@@ -4,7 +4,8 @@ name: "迅速な裁判：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑事訴訟法", "憲法", "適正手続き"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Hourglasses.jpg/1280px-Hourglasses.jpg"
+imageCredit: "Aaaatu, <a href=\"https://commons.wikimedia.org/wiki/File:Hourglasses.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Speedy_trial"
 lastUpdated: "2026-03-11"
@@ -64,6 +65,11 @@ lastUpdated: "2026-03-11"
 
 米国の迅速裁判の権利は二つのレベルで機能している：修正第6条に基づく憲法上の権利と迅速裁判法に基づく法定の権利である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="ワシントンD.C.の米国連邦最高裁判所。Barker v. Wingo(1972年)は修正第6条の迅速な裁判の主張に関する4要素の比較衡量基準を示した。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。Barker v. Wingo(1972年)は修正第6条の迅速な裁判の主張に関する4要素の比較衡量基準を示した。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 修正第6条――憲法上の権利
 
 **Barker v. Wingo, 407 U.S. 514 (1972)：** 最高裁判所は、憲法上の迅速裁判請求を評価するための4要素衡量テストを確立した：
@@ -111,6 +117,11 @@ lastUpdated: "2026-03-11"
 
 ドイツは、基本法第20条第3項の法治国家原則（Rechtsstaatsprinzip）およびECHR第6条第1項の合理的期間の保障に由来する迅速化原則（Beschleunigungsgrundsatz）を通じて、合理的期間内に裁判を受ける権利を保障している。ECHRは連邦法律としてのECHRの地位および基本権の解釈指針としてECHRを使用するとの連邦憲法裁判所の指令を通じてドイツ国内法に取り込まれている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg" alt="カールスルーエのドイツ連邦憲法裁判所。刑事手続の過度の遅延を法治国家原則違反とし、刑の減軽を要しうるとする。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所。刑事手続の過度の遅延を法治国家原則違反とし、刑の減軽を要しうるとする。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 勾留事件における迅速化要請（Beschleunigungsgebot in Haftsachen）
 
 公判前勾留を伴う事件については、連邦憲法裁判所は特に厳格な迅速化要請を課している。裁判所は事件に優先的取扱いを付与し、可能な限り早い日程で公判期日を設定しなければならない。遵守を怠った場合、勾留中の者の釈放が認められ得る：
@@ -136,6 +147,11 @@ lastUpdated: "2026-03-11"
 ### ECHR第6条第1項――「合理的期間」
 
 第6条第1項は、「すべての者は、……合理的な期間内に、独立かつ公平な裁判所による公正かつ公開の審理を受ける権利を有する」と規定する。この規定は、条約上のいかなる権利よりも最大量のECHR判例法を生み出しており、ほぼすべての加盟国にわたる数百の判決で違反が認定されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧州人権裁判所の法廷。Rumpf v. Germany(2010年)のように、第6条1項の手続遅延は最も頻繁に認定される違反の一つである。" loading="lazy" />
+<figcaption>欧州人権裁判所の法廷。Rumpf v. Germany(2010年)のように、第6条1項の手続遅延は最も頻繁に認定される違反の一つである。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 評価基準
 

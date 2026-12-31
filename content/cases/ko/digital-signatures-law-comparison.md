@@ -4,7 +4,8 @@ name: "전자서명: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["기술법", "계약법", "인증"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Berlaymont_building_%28DSCF7542-DSCF7548%29.jpg/1280px-Berlaymont_building_%28DSCF7542-DSCF7548%29.jpg"
+imageCredit: "Trougnouf (Benoit Brummer), <a href=\"https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Digital_signature"
 lastUpdated: "2026-03-11"
@@ -46,6 +47,11 @@ lastUpdated: "2026-03-11"
 **기술 중립적 프레임워크:** 개혁된 법은 기반 기술에 관계없이 전자 문서에 첨부되거나 논리적으로 연결된 모든 전자 정보를 유효한 전자서명으로 인정한다. 이를 통해 블록체인 기반 서명, 생체인식 인증, 모바일 기반 서명 및 기타 신기술이 법적 유효성을 가질 수 있게 되었다.
 
 **인정 전자서명 서비스:** "인정 전자서명" 서비스(인정 전자서명)의 새로운 범주가 신설되었으며, 제공자는 한국인터넷진흥원(KISA, 한국인터넷진흥원)의 운영 및 기술 역량 평가를 거치되 독점적 지위는 부여받지 않는다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="2020년 전자서명법 개정으로 공인인증서 독점을 폐지한 국회" loading="lazy" />
+<figcaption>2020년 전자서명법 개정으로 공인인증서 독점을 폐지한 국회<span class="credit">Alain Seguin at Flickr , from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 현재 동향
 
@@ -116,6 +122,11 @@ lastUpdated: "2026-03-11"
 
 독일 신분증(Personalausweis)은 2010년부터 전자 식별 기능(eID-Funktion)을 탑재하여 전자정부 서비스 및 민간 부문 애플리케이션의 안전한 온라인 인증을 가능하게 하고 있다. 2024년 현재 7,000만 장 이상의 독일 신분증이 eID 기능을 탑재하고 있으나, 온라인 인증을 위한 활용률은 비교적 낮은 상태이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/45/Mustermann_Deutscher_Personalausweis_%282010%29_Vorderseite.jpg" alt="2010년 도입된 독일 신분증 견본. 칩에 온라인 신원확인(eID) 기능이 있다" loading="lazy" />
+<figcaption>2010년 도입된 독일 신분증 견본. 칩에 온라인 신원확인(eID) 기능이 있다<span class="credit">Bundesrepublik Deutschland, Bundesministerium des Innern., <a href="https://commons.wikimedia.org/wiki/File:Mustermann_Deutscher_Personalausweis_(2010)_Vorderseite.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 유럽인권재판소 및 EU
 
 ### EU 전자서명 지침 1999/93/EC
@@ -131,6 +142,11 @@ EU는 1999년 12월 13일에 채택된 지침 1999/93/EC를 통해 처음으로 
 **신뢰 서비스 제공자:** eIDAS는 적격 신뢰 서비스 제공자(QTSP)에 대한 규제 프레임워크를 확립하며, QTSP는 엄격한 기술적 및 조직적 요건을 충족하고 정기적인 적합성 평가를 거치며 국가 감독 기관의 감독을 받아야 한다. EU 신뢰 목록(EU Trusted List)은 모든 회원국의 QTSP를 공개한다.
 
 **전자 봉인:** eIDAS는 자연인을 위한 전자서명에 유사한, 법인을 위한 전자 봉인을 도입하여 조직이 문서의 출처와 무결성을 보장할 수 있도록 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="스트라스부르의 유럽의회 본회의장" loading="lazy" />
+<figcaption>스트라스부르의 유럽의회 본회의장<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### eIDAS 2.0 (Regulation (EU) 2024/1183)
 

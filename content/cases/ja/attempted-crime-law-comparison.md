@@ -4,7 +4,8 @@ name: "未遂犯（不完全犯罪）：多法域間法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["刑法", "不完全犯罪", "量刑法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Statue_of_Lady_Justice%2C_Bangladesh.png"
+imageCredit: "AimanAbir18plus, <a href=\"https://commons.wikimedia.org/wiki/File:Statue_of_Lady_Justice%2C_Bangladesh.png\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Attempt_(crime)"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 
 **第25条（미수범）：** 犯罪の実行に着手してこれを遂げなかった場合、又は結果が発生しなかった場合、未遂犯として処罰する。未遂犯の刑は既遂犯に比して減軽することができる（裁量的減軽）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草区にある韓国大法院。" loading="lazy" />
+<figcaption>ソウル瑞草区にある韓国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **第26条（중지범）：** 実行の着手後に自意により中止し又は結果の発生を防止した場合、その刑を減軽し又は免除する（義務的減軽又は免除）。
 
 **第27条（불능범）：** 犯罪の手段又は対象の不能により結果を発生させることが不可能であった場合でも、危険性があるときは刑を減軽し又は免除することができる。
@@ -44,6 +50,11 @@ lastUpdated: "2026-03-11"
 
 **Model Penal Code Section 5.01（1962年）：** 「実質的行為」テストは連邦巡回区の多数と州法域の約3分の2で採用されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="ワシントンD.C.の米国連邦最高裁判所庁舎。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所庁舎。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 連邦法は一般的未遂規定ではなく犯罪別の法令を通じて未遂を犯罪化する（例：18 U.S.C. Section 1349、21 U.S.C. Section 846）。
 
 連邦法および多くの州法は未遂に対して既遂と同一の最高刑を科す。
@@ -54,11 +65,21 @@ lastUpdated: "2026-03-11"
 
 **StGB第22条：** 犯行に関する自己の認識に従い、構成要件の実現に直ちに着手した者は犯罪の未遂を行ったとされる。主観的要素（犯行の認識）と客観的要素（直接的着手）の両方を組み込んでいる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="カールスルーエにあるドイツの民事・刑事の最上級裁判所、連邦通常裁判所（BGH）。" loading="lazy" />
+<figcaption>カールスルーエにあるドイツの民事・刑事の最上級裁判所、連邦通常裁判所（BGH）。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **StGB第24条（Rücktritt / 中止犯）：** 自発的に犯行の継続を放棄し又は自発的にその完成を阻止した者は未遂について処罰されない。ドイツの中止犯規定は比較法上最も寛大なものの一つであり、単なる軽減ではなく完全な処罰免除を提供する。
 
 ## ECHR & EU
 
 ECHRは第7条（法律なくして刑罰なし）と合法性の原則を通じて未遂に対処する。EUはDirective (EU) 2017/541（テロ対策）等のセクター別指令を通じて特定犯罪カテゴリーの未遂の犯罪化を義務付けている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所（人権宮）。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所（人権宮）。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

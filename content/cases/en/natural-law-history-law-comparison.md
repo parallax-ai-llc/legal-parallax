@@ -4,7 +4,8 @@ name: "Natural Law: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Legal Philosophy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Carlo_Crivelli_007.jpg/1280px-Carlo_Crivelli_007.jpg"
+imageCredit: "Carlo Crivelli, <a href=\"https://commons.wikimedia.org/wiki/File:Carlo_Crivelli_007.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Natural_law"
 lastUpdated: "2026-03-16"
@@ -39,11 +40,21 @@ Plato (c. 428-348 BCE) responded to the Sophists by grounding law in the transce
 
 Aristotle (384-322 BCE) provided the most systematic ancient treatment of natural justice in *Nicomachean Ethics* (V.7, 1134b-1135a), distinguishing between natural justice (physikon dikaion) and conventional justice (nomikon dikaion). Natural justice, Aristotle argued, "has the same validity everywhere and does not depend on our accepting it or not." In his *Rhetoric* (I.13, 1373b), Aristotle invoked Sophocles' Antigone as illustrating the existence of an "unwritten and unchangeable law" superior to human decree. Aristotle's teleological framework -- his understanding that things have natural ends (telos) toward which they are directed -- became foundational for later natural law theory, particularly in the Thomistic tradition.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg/1280px-%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg" alt="The School of Athens by Raphael" loading="lazy" />
+<figcaption>Raphael, The School of Athens (1509-1511). Plato and Aristotle stand at the centre.<span class="credit">Raphael, <a href="https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Stoic Philosophy and Cicero
 
 The Stoics transformed natural law from an Aristotelian distinction into a comprehensive cosmological doctrine. Zeno of Citium (c. 334-262 BCE), Cleanthes, and especially Chrysippus developed the idea of a universal logos pervading the cosmos, of which human reason was a fragment. To live according to nature (kata physin) was the supreme ethical imperative, and law was properly understood as "right reason in agreement with nature" (recta ratio naturae congruens).
 
 Marcus Tullius Cicero (106-43 BCE) transmitted Stoic natural law theory into the Roman legal tradition with unmatched eloquence. In *De Re Publica* (III.22.33), Cicero articulated the classic formulation: "True law is right reason in agreement with nature; it is of universal application, unchanging and everlasting; it summons to duty by its commands, and averts from wrongdoing by its prohibitions... It is a sin to try to alter this law, nor is it allowable to attempt to repeal any part of it, and it is impossible to abolish it entirely." In *De Legibus* (I.6.18-19), Cicero grounded natural law in the rational nature shared by gods and humans, arguing that justice is not merely conventional but rooted in nature itself.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/M._Tullius_Cicero%2C_Capitoline_Museum%2C_Rome.jpg/1280px-M._Tullius_Cicero%2C_Capitoline_Museum%2C_Rome.jpg" alt="Bust of Cicero in the Capitoline Museums" loading="lazy" />
+<figcaption>Bust of Marcus Tullius Cicero, Capitoline Museums, Rome.<span class="credit">Wilfredor, <a href="https://commons.wikimedia.org/wiki/File:M._Tullius_Cicero,_Capitoline_Museum,_Rome.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### Roman Jurisprudence
 
@@ -58,6 +69,11 @@ The *Institutes* of Justinian (533 CE) preserved and systematized these distinct
 Confucius (孔子, 551-479 BCE) articulated a vision of social and moral order centered on li (禮), a concept that encompasses ritual propriety, customary norms, and the natural ordering of human relationships. While not identical to Western natural law, li functions analogously: it represents a normative order that exists independently of the ruler's command and against which positive legislation (fa 法) must be measured. In the *Analerta* (*Lunyu* 論語, 2.3), Confucius famously contrasted governance through fa and punishment with governance through virtue (de 德) and li, arguing that only the latter produces genuine moral transformation.
 
 Mencius (孟子, c. 372-289 BCE) provided the strongest Confucian parallel to natural law by arguing for the innate goodness of human nature (xing shan 性善). In *Mencius* (2A.6), he argued that all humans possess four innate moral beginnings (si duan 四端): the sense of compassion (ren 仁), the sense of shame (yi 義), the sense of deference (li 禮), and the sense of right and wrong (zhi 智). These innate dispositions, like seeds that naturally grow if not obstructed, constitute a natural moral law written in human nature itself -- a remarkable parallel to the Western and Islamic concepts of natural law and fitrah.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Konfuzius-1770.jpg" alt="Traditional portrait of Confucius" loading="lazy" />
+<figcaption>A traditional portrait of Confucius, whose teaching on li (禮) framed East Asian ideas of natural order.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Konfuzius-1770.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Neo-Confucian Synthesis
 
@@ -122,6 +138,11 @@ The School of Salamanca -- Francisco de Vitoria (c. 1483-1546), Domingo de Soto 
 
 Hugo Grotius (1583-1645) is traditionally credited with secularizing natural law, famously stating in *De Iure Belli ac Pacis* (1625) that natural law would retain its validity "even if we should concede -- which cannot be conceded without the utmost wickedness -- that there is no God" (etiamsi daremus non esse Deum). While this hypothetical was not original to Grotius (Suárez and Gregory of Rimini had advanced similar arguments), Grotius's systematic application of natural law to international relations -- the rights of war and peace, freedom of the seas, treaty obligations -- established natural law as the foundation of the emerging international legal order.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/80/Michiel_Jansz_van_Mierevelt_-_Hugo_Grotius.jpg" alt="Portrait of Hugo Grotius by Michiel van Mierevelt" loading="lazy" />
+<figcaption>Hugo Grotius, painted by Michiel Jansz. van Mierevelt.<span class="credit">Michiel Jansz. van Mierevelt, <a href="https://commons.wikimedia.org/wiki/File:Michiel_Jansz_van_Mierevelt_-_Hugo_Grotius.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Pufendorf, Thomasius, and Wolff
 
 Samuel von Pufendorf (1632-1694), in *De Iure Naturae et Gentium* (1672), developed a comprehensive natural law system that combined Grotian rationalism with a voluntarist emphasis on God as the source of moral obligation. His work was enormously influential in shaping legal education throughout Protestant Europe.
@@ -133,6 +154,11 @@ Christian Wolff (1679-1754) systematized natural law into a comprehensive ration
 ### Locke and Natural Rights
 
 John Locke (1632-1704) transformed natural law into a theory of natural rights in his *Two Treatises of Government* (1689). In the Second Treatise (Chapter II), Locke posited a state of nature governed by natural law, in which all persons possessed natural rights to life, liberty, and property. Government exists only by consent of the governed and is limited by the natural rights it was instituted to protect. Locke's formulation was revolutionary in shifting the emphasis from natural duties (the dominant pre-modern framing) to natural rights, and it directly shaped the American Declaration of Independence, the Virginia Declaration of Rights, and the broader tradition of liberal constitutionalism.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Godfrey_Kneller_-_Portrait_of_John_Locke_%28Hermitage%29.jpg/1280px-Godfrey_Kneller_-_Portrait_of_John_Locke_%28Hermitage%29.jpg" alt="Portrait of John Locke by Godfrey Kneller" loading="lazy" />
+<figcaption>John Locke, painted by Godfrey Kneller (1697).<span class="credit">Godfrey Kneller, <a href="https://commons.wikimedia.org/wiki/File:Godfrey_Kneller_-_Portrait_of_John_Locke_(Hermitage).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### The Natural Law-Positivism Debate
 
@@ -149,6 +175,11 @@ The English common law tradition has maintained an ambivalent but persistent rel
 Sir Edward Coke (1552-1634) invoked natural law in his famous dictum in *Dr. Bonham's Case* (1610, 8 Co. Rep. 114a) that "when an act of Parliament is against common right and reason, or repugnant, or impossible to be performed, the common law will control it, and adjudge such act to be void." While the constitutional significance of this statement remains debated, it influenced the American doctrine of judicial review.
 
 Sir William Blackstone (1723-1780), in his *Commentaries on the Laws of England* (1765-69, Introduction, Section II), articulated the classic common law natural law position: "This law of nature, being coeval with mankind and dictated by God himself, is of course superior in obligation to any other. It is binding over all the globe, in all countries, and at all times: no human laws are of any validity if contrary to this."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Sir_William_Blackstone_from_NPG.jpg/1280px-Sir_William_Blackstone_from_NPG.jpg" alt="Portrait of Sir William Blackstone" loading="lazy" />
+<figcaption>Sir William Blackstone, author of the Commentaries on the Laws of England (1765-1769).<span class="credit">Unidentified painter, <a href="https://commons.wikimedia.org/wiki/File:Sir_William_Blackstone_from_NPG.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### The Twentieth-Century Revival
 

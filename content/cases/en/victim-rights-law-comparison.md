@@ -4,7 +4,8 @@ name: "Victim Rights: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Procedure", "Human Rights Law", "Victim Advocacy"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ae/Statue_of_Justice.jpg"
+imageCredit: "Ibrahimmusa4, <a href=\"https://commons.wikimedia.org/wiki/File:Statue_of_Justice.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Victim%27s_rights"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Victim rights -- the legal entitlements of persons harmed by criminal conduct to
 ### Legal Framework
 
 South Korea's victim rights framework rests on three pillars: constitutional protection, statutory rights, and institutional support services. Article 27(5) of the Constitution provides that "crime victims shall be entitled to make a statement during the course of the trial under the conditions as prescribed by Act," establishing victim participation as a constitutional right rather than merely a statutory privilege.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="Court building of the Constitutional Court of Korea" loading="lazy" />
+<figcaption>The Constitutional Court of Korea; Article 27(5) of the Constitution guarantees victims the right to make statements in criminal proceedings.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Crime Victim Protection Act (범죄피해자 보호법)
 
@@ -144,6 +150,11 @@ Adopted on October 25, 2012, and required to be transposed by November 16, 2015,
 
 **Right to Information (Articles 4-6):** Victims must be provided with information about their rights, available support services, how to access legal advice, and how to participate in proceedings from first contact with a competent authority.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Hemicycle of the European Parliament in Strasbourg" loading="lazy" />
+<figcaption>The European Parliament, which adopted the Victims' Rights Directive with the Council in 2012.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Right to Understand and Be Understood (Article 3):** All communications with victims must be in simple and accessible language, taking into account personal characteristics including disability, age, and maturity.
 
 **Right to Be Heard (Article 10):** Victims must have the right to be heard during criminal proceedings and to provide evidence, though the procedural rules are determined by national law.
@@ -157,6 +168,11 @@ Adopted on October 25, 2012, and required to be transposed by November 16, 2015,
 The European Court of Human Rights has developed extensive jurisprudence requiring states to protect victims through effective investigation and prosecution:
 
 **Osman v. United Kingdom, Application No. 23452/94, Judgment of October 28, 1998:** The Court established that Article 2 imposes a positive obligation on states to take preventive operational measures to protect an individual whose life is at risk from the criminal acts of another, provided the authorities knew or ought to have known of a real and immediate risk.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>The European Court of Human Rights, which requires states to protect victims through effective investigation and prosecution.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **M.C. v. Bulgaria, Application No. 39272/98, Judgment of December 4, 2003:** The Court held that Article 3 requires states to penalize and effectively prosecute any non-consensual sexual act, and that the investigation and prosecution of sexual offenses must not be dependent on proof of physical resistance by the victim.
 

@@ -4,7 +4,8 @@ name: "工会：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["劳动法", "宪法", "集体谈判"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Witten_-_IG_Metall_Warnstreik_2012_07_ies.JPG/1280px-Witten_-_IG_Metall_Warnstreik_2012_07_ies.JPG"
+imageCredit: "Frank Vincentz, <a href=\"https://commons.wikimedia.org/wiki/File:Witten_-_IG_Metall_Warnstreik_2012_07_ies.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trade_union"
 lastUpdated: "2026-03-11"
@@ -36,6 +37,11 @@ lastUpdated: "2026-03-11"
 ### 历史背景
 
 韩国的劳工运动受到该国威权主义过去和民主转型的塑造。在朴正熙和全斗焕军政府时期（1961-1987年），独立工会受到严重压制。1987年7月至9月的劳动者大斗争（노동자 대투쟁），见证了3,000多起劳动争议，是与民主化同步的分水岭时刻。KCTU于1995年成立，但直到1999年才获得合法承认。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/%EC%A0%84%ED%83%9C%EC%9D%BC_%ED%9D%89%EC%83%81.jpg/1280px-%EC%A0%84%ED%83%9C%EC%9D%BC_%ED%9D%89%EC%83%81.jpg" alt="全泰壹胸像" loading="lazy" />
+<figcaption>劳工活动家全泰壹的胸像,他1970年的自焚成为韩国劳工运动的象征。<span class="credit">Dalgial, <a href="https://commons.wikimedia.org/wiki/File:%EC%A0%84%ED%83%9C%EC%9D%BC_%ED%9D%89%EC%83%81.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 主要改革
 
@@ -153,6 +159,11 @@ TULRAA第81-86条定义了雇主不公平劳动行为，包括对工会成员的
 ### Viking和Laval案例
 
 **International Transport Workers' Federation v. Viking Line (Case C-438/05, CJEU, 2007年12月11日)：** 法院认为，采取集体行动的权利，包括罢工权，是欧盟法律下的基本权利，但必须与设立自由（《欧盟运作条约》第49条）平衡。限制自由流动的集体行动必须与所追求的目标相称。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Rosella_Mariehamn_20221201.jpg/1280px-Rosella_Mariehamn_20221201.jpg" alt="“罗塞拉”号渡轮" loading="lazy" />
+<figcaption>计划将船籍从芬兰改为爱沙尼亚、引发维京航运案的“罗塞拉”号渡轮。<span class="credit">AleWi, <a href="https://commons.wikimedia.org/wiki/File:Rosella_Mariehamn_20221201.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Laval un Partneri v. Svenska Byggnadsarbetareförbundet (Case C-341/05, CJEU, 2007年12月18日)：** 法院认为，瑞典工会封锁拉脱维亚建筑公司以迫使其签署瑞典集体协议违反了服务的自由提供（《欧盟运作条约》第56条），因为瑞典法律没有规定可以对派遣工人要求的最低条款。
 

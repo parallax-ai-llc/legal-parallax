@@ -4,7 +4,8 @@ name: "बैंकिंग विनियमन: एक अंतर-न्�
 date: "2026-03-11"
 nationality: "तुलनात्मक"
 occupation: ["बैंकिंग कानून", "वित्तीय विनियमन", "प्रशासनिक कानून"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg/1280px-Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg"
+imageCredit: "AgnosticPreachersKid, <a href=\"https://commons.wikimedia.org/wiki/File:Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bank_regulation"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Banking regulation -- the framework of laws, rules, and supervisory practices go
 ### Legal Framework
 
 South Korea's banking regulatory framework was comprehensively restructured following the 1997 Asian Financial Crisis, which exposed fundamental weaknesses in supervision and corporate governance.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/36/Bank_of_Korea_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" alt="सियोल में बैंक ऑफ कोरिया का मुख्यालय" loading="lazy" />
+<figcaption>सियोल में बैंक ऑफ कोरिया; कोरिया में बैंकिंग पर्यवेक्षण वित्तीय सेवा आयोग और वित्तीय पर्यवेक्षण सेवा के साथ साझा है।<span class="credit">Otraff, <a href="https://commons.wikimedia.org/wiki/File:Bank_of_Korea_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Banking Act (은행법):** Originally enacted in 1991, the Banking Act governs the establishment, operation, and management of banking institutions. Article 8 requires FSC authorization for establishing a bank, with minimum capital requirements set at 100 billion KRW for nationwide banks and 25 billion KRW for regional banks. Article 15 imposes ownership restrictions: no single shareholder may hold more than 10 percent of a nationwide bank's voting shares without FSC approval, and the cap is 15 percent for regional banks.
 
@@ -104,6 +110,11 @@ The Federal Reserve, OCC, and FDIC jointly implemented Basel III through 12 C.F.
 
 Germany's banking regulation is governed by the Kreditwesengesetz (KWG), enacted on July 10, 1961, and extensively amended. Since November 2014, significant German banks have been directly supervised by the ECB under the Single Supervisory Mechanism.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Bafin_Frankfurt.jpg/1280px-Bafin_Frankfurt.jpg" alt="फ्रैंकफर्ट में बाफ़िन (BaFin) का भवन" loading="lazy" />
+<figcaption>फ्रैंकफर्ट में संघीय वित्तीय पर्यवेक्षण प्राधिकरण (BaFin), जो बुंडेसबैंक के साथ बैंकिंग अधिनियम (KWG) के तहत जर्मन बैंकों की निगरानी करता है।<span class="credit">Asdrubal, <a href="https://commons.wikimedia.org/wiki/File:Bafin_Frankfurt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BaFin Authority:** The Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin), established in 2002 through the merger of three predecessor agencies under the Finanzdienstleistungsaufsichtsgesetz (FinDAG), supervises approximately 2,400 banks, 800 financial services institutions, and 700 insurance companies in Germany.
 
 **KWG Key Provisions:**
@@ -131,6 +142,11 @@ Since 2014, significant German banks (those with assets exceeding €30 billion 
 The EU Banking Union, established in response to the European sovereign debt crisis, rests on three pillars:
 
 **Pillar 1 -- Single Supervisory Mechanism (SSM):** Council Regulation (EU) No 1024/2013 of October 15, 2013, confers specific supervisory tasks on the ECB. The ECB directly supervises approximately 110 significant institutions across the eurozone, covering roughly 82 percent of banking assets.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Frankfurt_am_Main%2C_Seat_of_the_European_Central_Bank_%28Skytower_%28ECB%29%29.jpg/1280px-Frankfurt_am_Main%2C_Seat_of_the_European_Central_Bank_%28Skytower_%28ECB%29%29.jpg" alt="फ्रैंकफर्ट में यूरोपीय केंद्रीय बैंक का मुख्यालय" loading="lazy" />
+<figcaption>फ्रैंकफर्ट में यूरोपीय केंद्रीय बैंक, जो 2014 से एकल पर्यवेक्षी तंत्र के तहत यूरो क्षेत्र के प्रमुख बैंकों की सीधी निगरानी करता है।<span class="credit">Dr. Thomas Liptak, <a href="https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Seat_of_the_European_Central_Bank_(Skytower_(ECB)).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Pillar 2 -- Single Resolution Mechanism (SRM):** Regulation (EU) No 806/2014 establishes the Single Resolution Board (SRB) with authority to resolve failing banks. The Single Resolution Fund, built from bank contributions, reached its target level of approximately €80 billion in 2024.
 

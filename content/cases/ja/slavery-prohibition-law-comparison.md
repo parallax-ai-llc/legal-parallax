@@ -4,7 +4,8 @@ name: "奴隷制度および強制労働の禁止：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["憲法", "人権", "労働法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/13th_Amendment_Pg1of1_AC.jpg/1280px-13th_Amendment_Pg1of1_AC.jpg"
+imageCredit: "Nationalbdgf Archives of the Unites States, <a href=\"https://commons.wikimedia.org/wiki/File:13th_Amendment_Pg1of1_AC.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abolition_of_slavery"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国における奴隷制度および強制労働の禁止は、大韓民国憲法（대한민국 헌법）に根拠を有する。第12条第1項は身体の自由を保障し、何人も法律によらずかつ適法な手続によらなければ身体的拘束又は処罰を受けないと規定している。第15条は職業の自由を保障している。第32条第3項は搾取的労働条件を禁止している。これらの憲法規定は刑事法および特別法によって補完されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Taepyeong_Salt_Field_-_2_in_2011.jpg/1280px-Taepyeong_Salt_Field_-_2_in_2011.jpg" alt="全羅南道新安郡の塩田。2014年に塩田での強制労働が発覚し、処罰と制度改善につながった。" loading="lazy" />
+<figcaption>全羅南道新安郡の塩田。2014年に塩田での強制労働が発覚し、処罰と制度改善につながった。<span class="credit">Government of the Republic of Korea, <a href="https://commons.wikimedia.org/wiki/File:Taepyeong_Salt_Field_-_2_in_2011.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 刑法の規定
 
@@ -68,6 +74,11 @@ lastUpdated: "2026-03-11"
 
 合衆国憲法修正第13条は1865年12月6日に批准され、「奴隷制度又は強制的労役は、正当な手続により有罪判決を受けた者の刑罰としてでなければ、合衆国内又は合衆国の管轄に服する場所に存在してはならない」と規定している。他の憲法上の権利とは異なり、修正第13条は政府のみならず私人にも適用され、国家行為の要件を含まない。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2b/First_Reading_of_the_Emancipation_Proclamation_of_President_Lincoln_by_Francis_Bicknell_Carpenter.png" alt="リンカーンが奴隷解放宣言を初めて閣議で読み上げる場面を描いたフランシス・ビックネル・カーペンターの絵画(1862年)。" loading="lazy" />
+<figcaption>リンカーンが奴隷解放宣言を初めて閣議で読み上げる場面を描いたフランシス・ビックネル・カーペンターの絵画(1862年)。<span class="credit">Francis Bicknell Carpenter, <a href="https://commons.wikimedia.org/wiki/File:First_Reading_of_the_Emancipation_Proclamation_of_President_Lincoln_by_Francis_Bicknell_Carpenter.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 主要な憲法判例
 
 **The Civil Rights Cases, 109 U.S. 3 (1883)：** 連邦最高裁は、修正第13条が私人による奴隷制度および強制的労役を直接禁止しており、修正第13条第2節に基づき連邦議会が私人の行為に及ぶ立法を制定する権限を有することを確認した。
@@ -103,6 +114,11 @@ TVPA（22 U.S.C. Section 7101 et seq.）は人身売買と闘うための包括�
 
 基本法第12条第2項は「何人も、すべての者に一般的かつ平等に適用される伝統的な強制的公共奉仕義務の枠組み内を除き、特定の種類の労働を強制されてはならない」と規定している。第12条第3項はさらに、強制労働は裁判所の判決により自由を剥奪された者にのみ課されうると規定している。これらの規定は、第1条（人間の尊厳）および第2条（人格の自由）と併せて読まれ、奴隷制度および強制労働の包括的な憲法上の禁止を確立している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Dokumentationszentrum_NS-Zwangsarbeit_-_Baracken.jpg/1280px-Dokumentationszentrum_NS-Zwangsarbeit_-_Baracken.jpg" alt="ナチス強制労働記録センターとなったベルリン・シェーネヴァイデの旧強制労働収容所のバラック。" loading="lazy" />
+<figcaption>ナチス強制労働記録センターとなったベルリン・シェーネヴァイデの旧強制労働収容所のバラック。<span class="credit">Tim Rademacher, <a href="https://commons.wikimedia.org/wiki/File:Dokumentationszentrum_NS-Zwangsarbeit_-_Baracken.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 刑事規定（StGB第232条-第233a条）
 
 人身売買に関する刑事規定は、EU指令2011/36/EUを実施する人身売買対策改善法（Gesetz zur Verbesserung der Bekämpfung des Menschenhandels）により2016年7月15日から施行される形で包括的に改正された。
@@ -128,6 +144,11 @@ TVPA（22 U.S.C. Section 7101 et seq.）は人身売買と闘うための包括�
 ### ECHR第4条
 
 欧州人権条約第4条は奴隷制度、隷属状態、および強制的又は義務的な労働を禁止している。これは第15条第2項に基づく非逸脱可能な権利のひとつであり、戦時又はその他の公共の緊急事態においても停止することができない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。Siliadin v. France(2005年)とRantsev v. Cyprus and Russia(2010年)は第4条を隷属状態と人身取引にまで及ぼした。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。Siliadin v. France(2005年)とRantsev v. Cyprus and Russia(2010年)は第4条を隷属状態と人身取引にまで及ぼした。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Siliadin v. France (Application No. 73316/01, July 26, 2005)：** 未成年としてフランスに連れてこられたトーゴ国民が、長年にわたり無報酬の家事使用人として働くことを強制された事件。裁判所は第4条の違反を認定し、フランスの刑事法が申立人に対する隷属状態からの実際的かつ効果的な保護を提供していなかったと判示した。これは裁判所が第4条の違反を認定した最初の事件であった。
 

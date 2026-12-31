@@ -4,7 +4,8 @@ name: "集体认证：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["民事诉讼", "消费者保护", "公司法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Wolfsburg_Volkswagen_Plant.jpg/1280px-Wolfsburg_Volkswagen_Plant.jpg"
+imageCredit: "Jorge Franganillo, <a href=\"https://commons.wikimedia.org/wiki/File:Wolfsburg_Volkswagen_Plant.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Class_action"
 lastUpdated: "2026-03-11"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-11"
 
 **首尔中央地方法院判决2009Gahap116019（2012年）——三星证券案：** 韩国首批重大证券集体诉讼之一，涉及三星物产公司财务报表中虚假披露的指控。法院授予了集体诉讼许可，在代表充分性和共同性要求方面确立了重要先例。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="釜山的韩国交易所大楼" loading="lazy" />
+<figcaption>如 Samsung Securities 案（2012年）所示，依据《证券相关集团诉讼法》的诉讼许可仅限于在韩国交易所交易的股票等证券相关请求。<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **大法院判决2015Da248342（2018年）：** 大法院澄清，集体诉讼许可的"优越性"要求需与替代性争议解决机制和个别诉讼进行比较，当个别诉求相对于诉讼成本较小而使个别诉讼在经济上不可行时，集体诉讼是适当的。
 
 ### 统计数据
@@ -71,6 +77,11 @@ lastUpdated: "2026-03-11"
 ### 最高法院关键判决
 
 **Wal-Mart Stores, Inc. v. Dukes, 564 U.S. 338 (2011)：** 最高法院否认了历史上最大规模的就业歧视集体认证（150万名女性员工），裁定第23(a)(2)条下的共同性要求证明集体成员的诉求"取决于一个共同争点"，该争点"能够通过全体裁决加以解决"——意即"对其真伪的确定将一举解决每一项诉求的核心问题"。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>美国最高法院在 Wal-Mart Stores, Inc. v. Dukes（2011年）案中撤销了史上最大规模的就业歧视集团认证，并收紧了规则23的共同性要求。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Comcast Corp. v. Behrend, 569 U.S. 27 (2013)：** 法院裁定，在集体认证阶段，原告必须证明损害赔偿能够以与责任理论一致的方式在全体范围内计量。该判决提高了损害赔偿集体诉讼的认证要求。
 
@@ -111,6 +122,11 @@ CAFA（28 U.S.C. Section 1332(d)）通过建立最低多样性管辖权扩大了
 
 首起也是最重要的示范确认之诉由德国消费者组织联合会（Verbraucherzentrale Bundesverband, vzbv）于2018年11月1日对大众汽车公司提起。约470,000名车主登记了其诉求。该案于2020年2月28日达成和解，大众同意支付总计8.3亿欧元，根据车型和车龄提供1,350至6,257欧元不等的个别赔偿。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/OLG_Braunschweig.jpg/1280px-OLG_Braunschweig.jpg" alt="不伦瑞克州高等法院" loading="lazy" />
+<figcaption>约47万名车主登记参加的 vzbv 诉大众汽车示范确认之诉由不伦瑞克州高等法院审理，并于2020年2月和解。<span class="credit">User:Alkibiades, <a href="https://commons.wikimedia.org/wiki/File:OLG_Braunschweig.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 欧盟代表诉讼指令实施
 
 德国通过《消费者权利执行法》（Verbraucherrechtedurchsetzungsgesetz）转化了指令（EU）2020/1828，于2023年10月13日生效。该法引入了补救之诉（Abhilfeklage），允许合格实体不仅寻求确认救济，还可代表消费者直接寻求损害赔偿、付款和其他补救措施。补救之诉通过允许直接获得货币赔偿，代表了对示范确认之诉的重大扩展。
@@ -120,6 +136,11 @@ CAFA（28 U.S.C. Section 1332(d)）通过建立最低多样性管辖权扩大了
 ### 欧盟代表诉讼指令（EU）2020/1828
 
 该指令于2020年11月25日通过，要求所有成员国建立消费者保护代表诉讼机制：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧盟委员会总部所在的布鲁塞尔贝尔莱蒙大楼" loading="lazy" />
+<figcaption>由欧盟委员会提出的《代表人诉讼指令》要求成员国指定可提起消费者集体请求的合格实体。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **第3条（合格实体）：** 成员国必须指定可提起代表诉讼的合格实体（消费者组织、公共机构或特设实体）。实体必须证明独立于第三方资助来源、在保护消费者利益方面具有合法利益，且具有非营利性质。
 

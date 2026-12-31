@@ -4,7 +4,8 @@ name: "反腐败机构：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "反腐败法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Komisi_Pemberantasan_Korupsi_-_panoramio.jpg/1280px-Komisi_Pemberantasan_Korupsi_-_panoramio.jpg"
+imageCredit: "musnahterinjak, <a href=\"https://commons.wikimedia.org/wiki/File:Komisi_Pemberantasan_Korupsi_-_panoramio.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anti-corruption"
 lastUpdated: "2026-03-17"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-17"
 
 中国的反腐败架构是党纪检查和国家监察职能合并的产物。CCDI行使对约9900万中共党员的监督权力。CCDI书记是政治局常委会成员（目前为李希，自2022年起）。NSC根据2018年宪法修正案设立为与国务院、最高人民法院和最高人民检察院同级的国家机关，对所有行使公权力的人员（约9000万人）行使监察权。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Central_Commission_for_Discipline_Inspection_%2820230415142907%29.jpg/1280px-Central_Commission_for_Discipline_Inspection_%2820230415142907%29.jpg" alt="位于北京的中央纪律检查委员会和国家监察委员会办公楼。" loading="lazy" />
+<figcaption>位于北京的中央纪律检查委员会和国家监察委员会办公楼。<span class="credit">N509FZ, <a href="https://commons.wikimedia.org/wiki/File:Central_Commission_for_Discipline_Inspection_(20230415142907).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **《监察法》（监察法，2018年）：** 第22条规定监察委员会可对涉嫌人员采取留置措施，初始期限三个月，可延长至六个月。留置取代了法外的"双规"制度，将拘留纳入法定框架。
 
 2012年11月至2024年12月，CCDI/NSC体系调查和处分了超过470万名官员，包括超过500名省部级及以上官员。高调案件包括：
@@ -53,11 +59,21 @@ lastUpdated: "2026-03-17"
 
 **Glenister判例：** 宪法法院在*Glenister v. President* (2011)中裁定宪法要求存在充分独立的反腐实体。**Zondo委员会（2018-2022年）：** 听取了300多名证人在430个听证日的证词，产出了六部分报告，记录了Zuma总统任期内Eskom、Transnet、Denel、南非税务局和多个政府部门的国家俘获现象。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Zondo_Commission_2019.png/1280px-Zondo_Commission_2019.png" alt="2019年副首席大法官雷蒙德·宗多主持“国家俘获”司法调查委员会。" loading="lazy" />
+<figcaption>2019年副首席大法官雷蒙德·宗多主持“国家俘获”司法调查委员会。<span class="credit">eNCA (eNews Channel Africa), <a href="https://commons.wikimedia.org/wiki/File:Zondo_Commission_2019.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 拉丁美洲（巴西、墨西哥、哥伦比亚）
 
 ### 巴西：MPF和洗车行动
 
 **洗车行动（Lava Jato，2014-2021年）：** 巴西历史上最大的反腐调查，揭示了以国有石油公司Petrobras为中心的大规模腐败方案。产出超过270件刑事案件，170多项定罪，通过认罪协议追回超过40亿雷亚尔。最高法院后来认定Moro法官存在偏见（HC 193.726, 2021），撤销了前总统Lula的定罪。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Entrega_de_malotes_na_31%C2%AA_fase_da_Opera%C3%A7%C3%A3o_Lava_Jato.jpg/1280px-Entrega_de_malotes_na_31%C2%AA_fase_da_Opera%C3%A7%C3%A3o_Lava_Jato.jpg" alt="2016年巴西“洗车行动”（Lava Jato）第31阶段中，联邦警察运送扣押物品。" loading="lazy" />
+<figcaption>2016年巴西“洗车行动”（Lava Jato）第31阶段中，联邦警察运送扣押物品。<span class="credit">Rovena Rosa/Agência Brasil, <a href="https://commons.wikimedia.org/wiki/File:Entrega_de_malotes_na_31%C2%AA_fase_da_Opera%C3%A7%C3%A3o_Lava_Jato.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/br/deed.en">CC BY 3.0 br</a></span></figcaption>
+</figure>
 
 ### 哥伦比亚
 

@@ -4,7 +4,8 @@ name: "Sodomiegesetze: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafrecht", "Tierschutzrecht", "Sexualstraftaten"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bundestag_Plenarsaal_24.06.2023_1.jpg/1280px-Bundestag_Plenarsaal_24.06.2023_1.jpg"
+imageCredit: "Chaddy, <a href=\"https://commons.wikimedia.org/wiki/File:Bundestag_Plenarsaal_24.06.2023_1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legality_of_bestiality_by_country"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ Südkoreas Ansatz zur Sodomie hat sich von effektiver Nichtregulierung zu einem 
 Das Gesetz erfuhr 2017, 2020 und 2024 wesentliche Änderungen:
 
 **Artikel 8 -- Verbot der Tierquälerei (동물학대의 금지):** Verbietet Handlungen der Grausamkeit gegenüber Tieren, einschließlich Handlungen, die unnötigen Schmerz oder Leiden verursachen. Die Änderung von 2024 fügte den sexuellen Missbrauch von Tieren ausdrücklich zur aufgeführten Liste verbotener grausamer Handlungen hinzu.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="Gebäude der Nationalversammlung in Yeouido, Seoul" loading="lazy" />
+<figcaption>Das Parlamentsgebäude der Nationalversammlung in Yeouido, Seoul, wo Koreas Gesetze beschlossen werden.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Wesentliche Bestimmungen der Änderung 2024:**
 - Sexueller Missbrauch von Tieren (동물 성학대) ausdrücklich als eine Form der Tierquälerei definiert
@@ -114,6 +120,11 @@ Während kein Gericht ein verfassungsrechtliches Recht zur Ausübung von Sodomie
 
 **Lawrence v. Texas, 539 U.S. 558 (2003):** Der Oberste Gerichtshof beschränkte seine Entscheidung ausdrücklich auf einvernehmliche Beziehungen zwischen Erwachsenen. Tiere können nicht zustimmen, was die Privatsphärenanalyse aus der Betrachtung entfernt.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Gebäude des US Supreme Court in Washington, D.C." loading="lazy" />
+<figcaption>Der US Supreme Court in Washington, D.C., dessen Entscheidungen die hier behandelten verfassungsrechtlichen Grenzen ziehen.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Probleme des Ersten Verfassungszusatzes:** Der Oberste Gerichtshof in United States v. Stevens, 559 U.S. 460 (2010), erklärte das ursprüngliche Bundesgesetz zu Animal Crush Videos als überbreit für ungültig. Der Kongress reagierte mit dem Erlass eines engeren Gesetzes im Jahr 2010.
 
 ## Deutschland
@@ -155,6 +166,11 @@ Vor der Neukriminalisierung war Deutschland Heimat organisierter zoophiler Inter
 Der EGMR hat sich nicht direkt mit Sodomie befasst. Mehrere Grundsätze aus der bestehenden Rechtsprechung sind jedoch relevant:
 
 **Artikel 8 -- Privatleben:** Während Artikel 8 das private Sexualverhalten zwischen einvernehmlich handelnden Erwachsenen schützt, können Tiere nicht zustimmen. Die Analyse des Gerichts in Fällen wie Dudgeon gegen Vereinigtes Königreich (1981) und Lustig-Prean und Beckett gegen Vereinigtes Königreich (1999) zur Entkriminalisierung homosexuellen Verhaltens erstreckt sich nicht auf Handlungen mit Tieren.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Gebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Beurteilungsspielraum:** Angesichts des Fehlens eines europäischen Konsenses über den genauen Umfang der Sodomieverbote (die meisten, aber nicht alle Mitgliedstaaten kriminalisieren sie) genießen die Staaten einen Beurteilungsspielraum bei der Festlegung des angemessenen rechtlichen Rahmens.
 

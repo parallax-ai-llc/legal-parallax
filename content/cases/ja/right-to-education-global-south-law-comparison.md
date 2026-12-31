@@ -4,7 +4,8 @@ name: "教育を受ける権利：グローバル・サウス法的比較"
 date: "2026-03-17"
 nationality: "グローバル・サウス"
 occupation: ["法的分析", "比較法", "教育権"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/National_Higher_Education_Entrance_Examination_NK.JPG/1280px-National_Higher_Education_Entrance_Examination_NK.JPG"
+imageCredit: "Honeyhuyue, <a href=\"https://commons.wikimedia.org/wiki/File:National_Higher_Education_Entrance_Examination_NK.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_education"
 lastUpdated: "2026-03-17"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-17"
 
 全国大学統一入学試験（高考、文字通り「高い試験」）は、毎年6月に2日から4日間にわたり実施される高等教育への主要な入口であり、世界で最も影響力のある試験のひとつであり、2024年には約1,291万人の学生が受験した。高考は省別定員制度で運営されており、各大学が異なる省に入学枠を割り当てるため、著しい地域格差が生じている。エリート大学が集中する北京や上海の学生は、河南省や山東省のような人口の多い省の学生よりも低い合格基準に直面している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Vertical_banners_about_NCEE_at_Beijing_No._14_High_School_%2820230608144119%29.jpg/1280px-Vertical_banners_about_NCEE_at_Beijing_No._14_High_School_%2820230608144119%29.jpg" alt="北京の高校に掲げられた高考の横断幕。" loading="lazy" />
+<figcaption>北京の高校に掲げられた高考の横断幕。<span class="credit">N509FZ, <a href="https://commons.wikimedia.org/wiki/File:Vertical_banners_about_NCEE_at_Beijing_No._14_High_School_(20230608144119).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 高考改革は2014年以来進行中であり、国務院が試験・入学制度改革の深化に関する意見を発出した。「3+3」モデル（2017年から上海と浙江で採用、その後他の省でも）は、学生が必修の国語、数学、英語に加えて3科目を選択できるようにし、従来の文系/理系のトラック分けを廃止した。「3+1+2」モデル（2021年から広東、河北およびその他の省で採用）は、物理または歴史をひとつの必修選択として求めている。
 
 高考の社会的流動性における役割は議論の的である。北京大学中国教育財政研究所の研究によると、農村部の学生はエリート大学（C9連盟）の2022年入学者のわずか16.3パーセントを占めるに過ぎず、人口の約36パーセントを占めるにもかかわらずである。2012年に導入された「専項計画」（zhuanxiang jihua）、特に農村・貧困地域のための国家専項計画（guojia zhuanxiang jihua）は、指定された県の学生に年間約100,000のエリート大学の追加枠を割り当てており、農村・都市間格差を部分的に是正しているが解消には至っていない。
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-17"
 ### 国家指導原則から基本的権利へ
 
 教育を基本的権利として認める中国の歩みは50年にわたる。原初の憲法（1950年）は教育を国家政策の指導原則に位置づけていた：第45条は「国は、憲法施行から10年以内に、14歳に達するまでのすべての児童に対し無償義務教育を提供するよう努める」と定めていた。第41条は「労働、教育、および失業、老齢、疾病、障害の場合の公的支援を受ける権利を確保するための効果的な措置を講じる」よう国に指示していた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Supreme_Court_of_India_-_Central_Wing.jpg" alt="教育を受ける権利を憲法21条から導いたインド最高裁判所。" loading="lazy" />
+<figcaption>教育を受ける権利を憲法21条から導いたインド最高裁判所。<span class="credit">en:User:MohitSingh, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_-_Central_Wing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 教育権に関する最高裁判所の展開は、Mohini Jain v. State of Karnataka（1992 (3) SCC 666）に始まり、Kuldip Singh裁判官は「教育を受ける権利は第21条に基づく生命に対する権利から直接導かれる」と判示した。Unni Krishnan v. State of Andhra Pradesh（(1993) 1 SCC 645）において、裁判所は教育を受ける権利が第21条と第45条の併読により14歳までの児童について基本的権利であることを確認したが、それ以上の年齢では無制限ではないとした。
 
@@ -127,6 +138,11 @@ FUNDEB（基礎教育維持発展及び教育専門家処遇向上基金）は�
 ### インドネシアの教育予算義務
 
 インドネシア憲法第31条第4項（2002年改正）は「国は、国民教育の実施の必要を満たすために、国家予算および地方予算の最低20パーセントの教育予算配分を優先する」と規定している。この規定――世界的にも数少ない憲法上義務付けられた教育支出の下限のひとつ――は、憲法裁判所決定No. 012/PUU-III/2005の対象となり、裁判所は政府が20パーセントの基準を満たしていないことが憲法に違反すると認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Sekolah_Santa_Ursula_Jakarta.jpg/1280px-Sekolah_Santa_Ursula_Jakarta.jpg" alt="インドネシア・ジャカルタの学校。" loading="lazy" />
+<figcaption>インドネシア・ジャカルタの学校。<span class="credit">Rantemario, <a href="https://commons.wikimedia.org/wiki/File:Sekolah_Santa_Ursula_Jakarta.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 国民教育制度法（UU Sisdiknas、Law No. 20/2003）は以下を確立している：9年間の義務教育（第6条、2015年に省令により12年間に延長）；すべての市民の質の高い教育を受ける権利（第5条）；国民教育のための資金確保を保障する中央政府および地方政府の義務（第46条）；ならびに国家カリキュラムの枠組み（第36-38条）。
 

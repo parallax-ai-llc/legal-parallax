@@ -4,7 +4,8 @@ name: "Carbon Emissions Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Environmental Law", "Climate Policy", "Emissions Trading"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Kraftwerk_Neurath_-_Bestandskraftwerk_03.JPG/1280px-Kraftwerk_Neurath_-_Bestandskraftwerk_03.JPG"
+imageCredit: "Tetris L, <a href=\"https://commons.wikimedia.org/wiki/File:Kraftwerk_Neurath_-_Bestandskraftwerk_03.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carbon_emission_trading"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Carbon emissions regulation -- the legal framework governing the release of gree
 ### Legal Framework
 
 South Korea's carbon emissions regulation operates through two primary statutes: the Framework Act on Carbon Neutrality and Green Growth (탄소중립·녹색성장 기본법, the "Carbon Neutrality Act"), enacted in September 2021 and effective March 2022, establishing the overarching climate policy framework and 2050 net zero target; and the Act on the Allocation and Trading of Greenhouse Gas Emission Permits (온실가스 배출권의 할당 및 거래에 관한 법률), governing the K-ETS since 2015.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/2025.11-555-411ap1_Korea_East-West_Power_Dangjin_Thermal_Power_Plant%40Dangjin%28South_Chungcheong_Prv%29%2CKR_tue11nov2025-1101h_UTC%2B9%28KST%29.jpg/1280px-2025.11-555-411ap1_Korea_East-West_Power_Dangjin_Thermal_Power_Plant%40Dangjin%28South_Chungcheong_Prv%29%2CKR_tue11nov2025-1101h_UTC%2B9%28KST%29.jpg" alt="Dangjin coal-fired thermal power plant in South Chungcheong Province, South Korea" loading="lazy" />
+<figcaption>Large coal-fired plants such as Dangjin are among the installations covered by the K-ETS and the 2050 net zero target of the Carbon Neutrality Act.<span class="credit">Rik Schuiling / TropCrop-TCS, <a href="https://commons.wikimedia.org/wiki/File:2025.11-555-411ap1_Korea_East-West_Power_Dangjin_Thermal_Power_Plant%40Dangjin(South_Chungcheong_Prv),KR_tue11nov2025-1101h_UTC%2B9(KST).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### K-ETS Structure
 
@@ -59,6 +65,11 @@ The United States addresses carbon emissions primarily through regulatory action
 ### Massachusetts v. EPA, 549 U.S. 497 (2007)
 
 The Supreme Court held 5-4 that greenhouse gases including CO2 are "air pollutants" under the Clean Air Act and that the EPA has authority -- and, indeed, an obligation -- to regulate them if it finds they endanger public health or welfare. The EPA subsequently issued an endangerment finding in 2009, establishing the legal foundation for GHG regulation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="United States Supreme Court building at dusk" loading="lazy" />
+<figcaption>The Supreme Court held in Massachusetts v. EPA (2007) that greenhouse gases are air pollutants, then narrowed the EPA's power-sector authority in West Virginia v. EPA (2022).<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### West Virginia v. EPA, 597 U.S. 697 (2022)
 
@@ -111,11 +122,21 @@ Originally enacted on December 12, 2019, the Klimaschutzgesetz (KSG) established
 
 The BVerfG ruling of March 24, 2021, established that Article 20a of the Basic Law (Grundgesetz) -- the state's obligation to protect natural resources -- generates an "intertemporal guarantee of freedom" (intertemporale Freiheitssicherung). Insufficient near-term climate action violates future generations' fundamental rights by necessitating more drastic restrictions later. This decision has been cited internationally as a landmark in climate litigation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Federal Constitutional Court building in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Constitutional Court in Karlsruhe ruled on March 24, 2021 that the Climate Protection Act insufficiently safeguarded the freedoms of future generations.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### EU Emissions Trading System (EU ETS)
 
 The EU ETS, established by Directive 2003/87/EC, is the world's first and largest international emissions trading system:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Wind_turbines_and_lignite_power_plants_Germany_2019-09-10.jpg/1280px-Wind_turbines_and_lignite_power_plants_Germany_2019-09-10.jpg" alt="Wind turbines in front of lignite power plants in western Germany" loading="lazy" />
+<figcaption>Power stations such as these lignite plants in the Rhineland must surrender EU ETS allowances for every tonne of CO2 they emit under Directive 2003/87/EC.<span class="credit">GeroO / erftstadtwiki.de, <a href="https://commons.wikimedia.org/wiki/File:Wind_turbines_and_lignite_power_plants_Germany_2019-09-10.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Phase 4 (2021-2030):** Following the "Fit for 55" reform package, the EU ETS cap is being reduced at an annual linear reduction factor of 4.3 percent (increased from 2.2 percent), targeting a 62 percent reduction in covered emissions by 2030 compared to 2005 levels. Free allocation is being phased out for sectors covered by CBAM.
 
@@ -141,6 +162,11 @@ The European Climate Law establishes a legally binding target of net-zero GHG em
 ### ECHR Climate Litigation
 
 **KlimaSeniorinnen v. Switzerland (Application No. 53600/20, Grand Chamber, 2024):** In a landmark ruling on April 9, 2024, the ECtHR Grand Chamber found that Switzerland violated Article 8 (right to private and family life) by failing to adopt adequate measures to combat climate change. The Court established that states have positive obligations under Article 8 to adopt and implement regulations and measures capable of mitigating existing and potentially irreversible future effects of climate change.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>In KlimaSeniorinnen v. Switzerland, the Grand Chamber in Strasbourg found on April 9, 2024 that inadequate climate action violated Article 8.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

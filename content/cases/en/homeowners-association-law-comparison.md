@@ -4,7 +4,8 @@ name: "Homeowners Association: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Property Law", "Housing Law", "Community Governance"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/32/Jamsil_Apartment_Complex_Phase_5_%285460805782%29.jpg"
+imageCredit: "InSapphoWeTrust from Los Angeles, California, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Jamsil_Apartment_Complex_Phase_5_(5460805782).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Homeowner_association"
 lastUpdated: "2026-03-11"
@@ -40,6 +41,11 @@ South Korea's apartment management law reflects the country's distinctive housin
 **Residents' Representative Council (입주자대표회의):** The council consists of elected representatives (동별 대표자) from each building or section of the complex. The council exercises significant powers including selecting and supervising the management company, approving the annual management budget and fee structure, overseeing the long-term repair reserve fund, establishing community rules (관리규약), and representing residents in dealings with the management company and external parties.
 
 **Management Company (관리사무소/위탁관리업체):** Complexes of 300+ units must be managed either by a licensed professional management company (위탁관리) or through self-management (자치관리) with qualified personnel. The management company is responsible for daily operations including maintenance, cleaning, security, parking management, and financial administration.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Wide_view_of_Nowon-gu_Apartment_buildings.jpg/1280px-Wide_view_of_Nowon-gu_Apartment_buildings.jpg" alt="Apartment complexes in Nowon-gu, Seoul, each run by an elected residents' representative council." loading="lazy" />
+<figcaption>Apartment complexes in Nowon-gu, Seoul, each run by an elected residents' representative council.<span class="credit">Ox1997cow, <a href="https://commons.wikimedia.org/wiki/File:Wide_view_of_Nowon-gu_Apartment_buildings.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Financial Management
 
@@ -95,6 +101,11 @@ HOAs derive revenue through regular assessments (monthly or annual dues) and spe
 
 The collapse of Champlain Towers South in Surfside, Florida, on June 24, 2021, killing 98 people, exposed critical failures in condominium structural maintenance and reserve funding. The tragedy prompted Florida to enact SB 4-D (2022) and subsequent legislation requiring mandatory structural inspections for condominium buildings 30 years or older (25 years in coastal areas), mandatory reserve funding for structural components (eliminating the previous ability of owners to vote to waive reserves), and milestone inspections with public reporting requirements.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Champlain_Towers_South_%28Surfside%2C_Miami%2C_FL%29.jpg" alt="Champlain Towers South in Surfside, Florida, before its partial collapse in June 2021." loading="lazy" />
+<figcaption>Champlain Towers South in Surfside, Florida, before its partial collapse in June 2021.<span class="credit">Mapillary user Microsoft, <a href="https://commons.wikimedia.org/wiki/File:Champlain_Towers_South_(Surfside,_Miami,_FL).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -112,6 +123,11 @@ Key changes introduced by the WEMoG:
 **Enhanced Management Authority:** The administrator (Verwalter) received expanded powers to manage the common property and represent the community externally (Section 9b WEG). The administrator may undertake measures of ordinary administration without specific owner authorization.
 
 **Renovation and Modernization:** The reform significantly liberalized the decision-making rules for renovation and modernization measures. Simple majority decisions (einfache Mehrheitsbeschlüsse) now suffice for most renovation and modernization measures, including energy-efficient building upgrades, installation of charging stations for electric vehicles, barrier-free modifications, and fiber-optic broadband connections. Previously, many such measures required qualified majority or even unanimous consent.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="The Reichstag building in Berlin, where the Bundestag passed the 2020 condominium law reform (WEMoG)." loading="lazy" />
+<figcaption>The Reichstag building in Berlin, where the Bundestag passed the 2020 condominium law reform (WEMoG).<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Governance Structure
 
@@ -138,6 +154,11 @@ While the EU has not harmonized HOA or condominium law, EU energy policy increas
 **Renewable Energy Directive (EU) 2018/2001:** The Directive promotes the installation of renewable energy systems in buildings, including multi-unit residential buildings. This has implications for HOA and condominium governance, as the installation of solar panels or other renewable energy systems on common property typically requires collective approval.
 
 **Electric Vehicle Infrastructure:** Directive 2014/94/EU on alternative fuel infrastructure and Regulation (EU) 2023/1804 require the deployment of electric vehicle charging infrastructure, including in residential buildings. Germany's WEG reform specifically addressed this by allowing individual owners to demand the installation of charging stations in common parking areas.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Berlaymont.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission." loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission.<span class="credit">Stern, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### ECHR and Community Association Rights
 

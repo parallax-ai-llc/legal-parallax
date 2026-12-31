@@ -4,7 +4,8 @@ name: "诉讼资助：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["民事诉讼", "公司法", "司法救济权"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg"
+imageCredit: "Sitacuisses, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legal_financing"
 lastUpdated: "2026-03-11"
@@ -153,9 +154,19 @@ lastUpdated: "2026-03-11"
 - 禁止资助方控制诉讼决定
 - 资助方的道德标准
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="欧洲议会于2022年呼吁就第三方诉讼融资制定欧盟规则" loading="lazy" />
+<figcaption>欧洲议会于2022年呼吁就第三方诉讼融资制定欧盟规则。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### ECHR司法救济权
 
 ECHR关于第6条司法救济权的判例法支持诉讼资助可增强法院诉讼权的原则：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Kreuz v. Poland (Application No. 28249/95, June 19, 2001)：** 法院裁定，施加的法院费用如果实际上阻止当事人接近法院，可能违反第6条第1款。类推而言，克服诉讼经济障碍的诉讼资助服务于第6条确保有效司法救济权的目标。
 
@@ -164,6 +175,11 @@ ECHR关于第6条司法救济权的判例法支持诉讼资助可增强法院诉
 ### CJEU判例法
 
 **Case C-279/09, DEB Deutsche Energiehandels- und Beratungsgesellschaft (2010)：** 欧盟法院裁定，《欧盟基本权利宪章》第47条规定的有效司法保护权可能要求向法人（公司）提供法律援助，如果拒绝援助将使其实际上不可能行使欧盟法律权利。虽然未直接涉及私人诉讼资助，但该裁决强调了欧盟对有效司法救济权的承诺——这一价值是商业诉讼资助所能服务的。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="位于卢森堡的欧盟法院" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。<span class="credit">Cédric Puisney from Brussels, Belgium, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

@@ -4,7 +4,8 @@ name: "Harassment: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Employment Law", "Civil Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/ILO_building_in_Geneva_with_Sunset_and_Sal%C3%A8ve.JPG"
+imageCredit: "Biosthmors, <a href=\"https://commons.wikimedia.org/wiki/File:ILO_building_in_Geneva_with_Sunset_and_Sal%C3%A8ve.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Harassment"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ The Korean concept of "gapjil" -- the abuse of power in hierarchical relationshi
 
 **Yang Jin-ho Case (2018):** The chairman of a web hosting company was arrested for systematically abusing employees, including physical assault and forced degradation. The case further demonstrated the need for workplace harassment legislation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Boeing_747-8I_Korean_Air.jpg/1280px-Boeing_747-8I_Korean_Air.jpg" alt="A Korean Air jet. The airline's 2014 &quot;nut rage&quot; incident made gapjil a national issue in Korea." loading="lazy" />
+<figcaption>A Korean Air jet. The airline's 2014 &quot;nut rage&quot; incident made gapjil a national issue in Korea.<span class="credit">Ziongarage, <a href="https://commons.wikimedia.org/wiki/File:Boeing_747-8I_Korean_Air.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### Online Harassment
 
 South Korea has addressed online harassment through:
@@ -93,6 +99,11 @@ South Korea has addressed online harassment through:
 **Burlington Industries v. Ellerth, 524 U.S. 742 (1998) and Faragher v. City of Boca Raton, 524 U.S. 775 (1998):** The Court established a two-pronged test for employer liability:
 - When harassment results in a tangible employment action: employer is strictly liable
 - When no tangible action: employer liable unless it proves (1) it exercised reasonable care to prevent and correct harassment, and (2) the employee unreasonably failed to take advantage of preventive or corrective opportunities
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg/1280px-Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg" alt="President Lyndon B. Johnson signs the Civil Rights Act of 1964, whose Title VII underpins U.S. workplace harassment law." loading="lazy" />
+<figcaption>President Lyndon B. Johnson signs the Civil Rights Act of 1964, whose Title VII underpins U.S. workplace harassment law.<span class="credit">Cecil Stoughton, White House Press Office (WHPO), <a href="https://commons.wikimedia.org/wiki/File:Lyndon_Johnson_signing_Civil_Rights_Act,_July_2,_1964.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Criminal Harassment
 
@@ -129,6 +140,11 @@ State criminal harassment statutes typically require:
 
 **Section 12 -- Employer's Duties:** Employers must take measures to protect employees from harassment, including preventive measures, training, and complaint mechanisms. Failure to act may result in liability for damages under Section 15 AGG.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="The Reichstag building in Berlin, seat of the Bundestag, which passed the General Equal Treatment Act in 2006." loading="lazy" />
+<figcaption>The Reichstag building in Berlin, seat of the Bundestag, which passed the General Equal Treatment Act in 2006.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Criminal Provisions
 
 **Section 185 StGB -- Insult (Beleidigung):** "Insult shall be punished with imprisonment for a term not exceeding two years or a fine." This provision covers verbal abuse, obscene gestures, and other conduct targeting individual dignity.
@@ -164,6 +180,11 @@ The Netzwerkdurchsetzungsgesetz (NetzDG, Network Enforcement Act, 2017) requires
 **Article 8 -- Private Life:** Harassment that affects a person's psychological integrity engages Article 8.
 
 **Söderman v. Sweden (Application No. 5786/08, Grand Chamber Judgment of November 12, 2013):** The Grand Chamber held that states have positive obligations under Article 8 to protect individuals from intrusions by private parties, including through effective criminal law remedies for harassment.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="The main courtroom of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The main courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU Anti-Harassment Framework
 

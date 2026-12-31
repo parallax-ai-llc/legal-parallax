@@ -4,7 +4,8 @@ name: "Mediation Regulation: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Dispute Resolution"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mediation"
 lastUpdated: "2026-03-16"
@@ -196,6 +197,11 @@ The EU Mediation Directive, adopted on May 21, 2008, applies to cross-border dis
 - **Article 7 (Confidentiality):** Mediators and those involved in mediation administration shall not be compelled to give evidence in civil or commercial proceedings regarding information arising from mediation, except to protect the best interests of children, prevent harm to physical or psychological integrity, or where disclosure is necessary for public policy reasons.
 - **Article 8 (Limitation Periods):** Member states shall ensure that limitation and prescription periods do not expire during the mediation process.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="Berlaymont building, headquarters of the European Commission, Brussels" loading="lazy" />
+<figcaption>Berlaymont building, headquarters of the European Commission, Brussels<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### CJEU Jurisprudence on Mandatory Mediation
 
 **Menini and Rampanelli v. Banco Popolare (C-75/16, 2017):** The CJEU held that Article 1 of Directive 2013/11/EU (Consumer ADR Directive) does not preclude national legislation that makes mediation a mandatory prerequisite for filing court proceedings in consumer disputes, provided that:
@@ -218,6 +224,11 @@ The United Nations Convention on International Settlement Agreements Resulting f
 ### ECHR and Mandatory Mediation
 
 **Momcilovic v. Croatia, Application No. 11839/15, Decision of October 29, 2015:** The Court held that mandatory mediation before court proceedings does not per se violate Article 6(1) ECHR, provided that: (a) the mediation requirement is proportionate to the legitimate aim pursued; (b) the parties retain access to the court system if mediation fails; and (c) the mediation process does not cause unreasonable delay.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights, Strasbourg" loading="lazy" />
+<figcaption>European Court of Human Rights, Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Siginur v. Iceland, Application No. 48283/17, Judgment of May 7, 2020:** The Court reiterated that ADR mechanisms, including mandatory mediation, are compatible with the right of access to court provided they do not impose disproportionate restrictions and leave the substance of the right to a judicial determination intact.
 

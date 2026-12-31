@@ -4,7 +4,8 @@ name: "Besteuerung von Kryptowährungen: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Steuerrecht", "Digitale Vermögenswerte", "Finanzregulierung"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png/1280px-Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png"
+imageCredit: "Tiberiandusk, <a href=\"https://commons.wikimedia.org/wiki/File:Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cryptocurrency_and_taxation"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ Südkoreas Rahmen für die Besteuerung von Kryptowährungen wurde durch die Änd
 
 Der Umsetzungszeitplan spiegelt eine außergewöhnliche politische Sensibilität wider:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg" alt="Nationalversammlungsgebäude in Yeouido, Seoul" loading="lazy" />
+<figcaption>Die Nationalversammlung hat die Besteuerung von Kryptogewinnen dreimal verschoben, zuletzt mit dem Steueränderungsgesetz 2024 auf Januar 2027.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 | Jahr | Geplante Umsetzung | Ergebnis |
 |------|-------------------|----------|
 | 2020 | Januar 2022 ursprünglich geplant | Verschoben auf Januar 2023 |
@@ -64,6 +70,11 @@ Alle Anbieter virtueller Vermögensdienstleistungen (VASPs), die in Südkorea t�
 ### Rechtlicher Rahmen
 
 Der IRS hat die grundlegende Behandlung von Kryptowährungen in Notice 2014-21 festgelegt, die virtuelle Währungen für Bundessteuerzwecke als "Eigentum" einstufte. Das bedeutet, dass die allgemeinen Steuergrundsätze für Eigentumstransaktionen gelten: Gewinne und Verluste werden bei der Veräußerung erfasst, der Charakter (Kapital oder ordentlich) hängt von der Art des Vermögenswerts in den Händen des Steuerpflichtigen ab, und die Regeln zur Bemessungsgrundlage und Haltefrist gelten.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Internal_Revenue_Service_Building.jpg" alt="Gebäude des Internal Revenue Service in Washington, D.C." loading="lazy" />
+<figcaption>Mit Notice 2014-21 stufte der IRS virtuelle Währungen für Zwecke der Bundessteuern als Vermögensgegenstand (property) ein.<span class="credit">Wallstreethotrod at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Internal_Revenue_Service_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Behandlung von Kapitalgewinnen
 
@@ -98,6 +109,11 @@ Stand 2025 gilt die Wash-Sale-Regel nach § 1091 (die Verlustabzüge bei innerha
 ### Rechtlicher Rahmen
 
 Deutschland behandelt Kryptowährungsgewinne nach den Bestimmungen über private Veräußerungsgeschäfte gemäß § 23 Abs. 1 Nr. 2 EStG. Das Bundesministerium der Finanzen (BMF) erließ am 10. Mai 2022 ein umfassendes Schreiben zur steuerlichen Behandlung virtueller Währungen und sonstiger Token (BMF-Schreiben IV C 1 - S 2256/19/10003 :001), das detaillierte Regeln zur Klassifizierung, Einkünfteerfassung und Berichterstattung enthält.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Detlev-Rohwedder-Haus_front.jpg/1280px-Detlev-Rohwedder-Haus_front.jpg" alt="Detlev-Rohwedder-Haus in Berlin, Sitz des Bundesministeriums der Finanzen" loading="lazy" />
+<figcaption>Das Bundesministerium der Finanzen veröffentlichte am 10. Mai 2022 sein umfassendes Schreiben zur ertragsteuerlichen Behandlung virtueller Währungen und Token.<span class="credit">JorgeDV97, <a href="https://commons.wikimedia.org/wiki/File:Detlev-Rohwedder-Haus_front.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Haltefristbefreiung
 
@@ -152,6 +168,11 @@ Die OECD veröffentlichte den CARF im August 2022 und stellte einen standardisie
 ### EuGH -- Mehrwertsteuerbehandlung
 
 Der EuGH befasste sich mit der mehrwertsteuerlichen Behandlung von Kryptowährungen in **Hedqvist (C-264/14, 2015)** und entschied, dass der Tausch von Bitcoin gegen Fiat-Währung eine von der Mehrwertsteuer befreite Dienstleistung nach Artikel 135 Abs. 1 Buchst. e der Mehrwertsteuerrichtlinie darstellt (Befreiung für Umsätze, die sich auf Devisen, Banknoten und Münzen beziehen, die gesetzliches Zahlungsmittel sind). Diese Entscheidung bestätigte, dass Bitcoin für Mehrwertsteuerzwecke als "Zahlungsmittel" fungiert.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Gerichtshof der Europäischen Union in Luxemburg" loading="lazy" />
+<figcaption>In der Rechtssache Hedqvist (C-264/14, 2015) entschied der Gerichtshof, dass der Umtausch von Bitcoin in gesetzliche Zahlungsmittel eine von der Mehrwertsteuer befreite Dienstleistung ist.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

@@ -4,7 +4,8 @@ name: "노숙: 다법역 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "사회복지법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Northeast_Portland_homeless_camp_tents.jpg/1280px-Northeast_Portland_homeless_camp_tents.jpg"
+imageCredit: "Graywalls, <a href=\"https://commons.wikimedia.org/wiki/File:Northeast_Portland_homeless_camp_tents.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Homelessness"
 lastUpdated: "2026-03-16"
@@ -83,6 +84,11 @@ lastUpdated: "2026-03-16"
 
 **McKinney-Vento 교육 조항 (42 U.S.C. Section 11431 이하):** 공립학교에 노숙을 경험하는 아동에 대한 교육적 접근을 제공하도록 요구하며, 서류 없이 등록, 출신 학교까지의 교통편, 지역 노숙 교육 연락관 지정을 포함한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Homeless_encampment_in_Downtown_Los_Angeles_over_the_freeway_DSF8315.jpg/1280px-Homeless_encampment_in_Downtown_Los_Angeles_over_the_freeway_DSF8315.jpg" alt="로스앤젤레스 도심 고속도로 위의 노숙인 텐트촌." loading="lazy" />
+<figcaption>로스앤젤레스 도심 고속도로 위의 노숙인 텐트촌.<span class="credit">Levi Clancy, <a href="https://commons.wikimedia.org/wiki/File:Homeless_encampment_in_Downtown_Los_Angeles_over_the_freeway_DSF8315.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 범죄화: Martin v. Boise와 City of Grants Pass
 
 가장 중요한 최근 법적 발전은 이용 가능한 쉼터 침대가 없을 때 시가 노상 취침을 범죄화할 수 있는지에 관한 것이었다:
@@ -98,6 +104,11 @@ lastUpdated: "2026-03-16"
 소토마요르 대법관은 반대의견에서 대안이 없는 사람을 노상 취침으로 처벌하는 것은 잔혹하고 이례적인 형벌에 해당한다고 주장하였다.
 
 Grants Pass 판결 이후, 다수의 도시가 텐트촌 철거를 포함한 노영금지 조례를 제정하거나 시행하였다. 개빈 뉴섬 주지사는 캘리포니아 주 기관에 주 소유지의 텐트촌을 철거하도록 지시하는 행정명령 N-1-24를 발령하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Old_City_Hall_-_Grants_Pass_Oregon.jpg/1280px-Old_City_Hall_-_Grants_Pass_Oregon.jpg" alt="City of Grants Pass v. Johnson(2024)에서 연방대법원이 야영 금지 조례를 합헌으로 본 오리건주 그랜츠패스의 옛 시청." loading="lazy" />
+<figcaption>City of Grants Pass v. Johnson(2024)에서 연방대법원이 야영 금지 조례를 합헌으로 본 오리건주 그랜츠패스의 옛 시청.<span class="credit">publichall at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Old_City_Hall_-_Grants_Pass_Oregon.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 쉼터 권리 법역
 
@@ -189,6 +200,11 @@ HUD는 오바마 행정부 이래 증거 기반 모델로서 주거 우선을 �
 **McCann v. United Kingdom (사건번호 19009/04, 2008년 5월 13일):** 재판소는 제8조가 주거 상실 위험에 처한 모든 사람이 독립적 재판소에 의한 퇴거의 비례성 심사를 받을 수 있도록 요구한다고 판시하였다.
 
 **Winterstein and Others v. France (사건번호 27013/07, 2013년 10월 17일):** 수십 년간 점유한 토지에서의 여행자 퇴거가 당국이 적절한 대안 주거를 제공하지 못한 경우 제8조를 위반하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 유럽사회헌장
 

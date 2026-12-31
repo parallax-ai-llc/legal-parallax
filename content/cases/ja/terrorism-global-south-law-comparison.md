@@ -4,7 +4,8 @@ name: "テロ対策法：グローバル・サウス法的比較"
 date: "2026-03-17"
 nationality: "グローバル・サウス"
 occupation: ["法的分析", "比較法", "国家安全保障法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Bali_Bombing_Memorial_in_Kuta.jpg/1280px-Bali_Bombing_Memorial_in_Kuta.jpg"
+imageCredit: "Ken Eckert, <a href=\"https://commons.wikimedia.org/wiki/File:Bali_Bombing_Memorial_in_Kuta.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Counter-terrorism"
 lastUpdated: "2026-03-17"
@@ -51,6 +52,11 @@ lastUpdated: "2026-03-17"
 ### UAPAの枠組み
 
 非合法活動（防止）法1967年（UAPA）は、2004年、2008年、2012年、2019年に大幅に改正されたインドの主要なテロ対策法である。第15条は「テロ行為」をインドの統一、完全性、安全、経済的安全、または主権を脅かすまたは脅かす可能性のある意図で行われた行為、または国民に恐怖を与える行為と広く定義している。第43D条第5項はほぼ不可能な保釈基準を課しており、事件記録または報告書の検討において「当該人に対する告発が一応真実であると信じる合理的な根拠」がある場合、裁判所は保釈を拒否しなければならないとしている。最高裁判所はNIA v. Zahoor Ahmad Shah Watali (2019) 5 SCC 1において、この規定を制限的に解釈し、裁判所は証拠の詳細な分析を行うことなく検察の主張を額面通りに受け入れなければならないと判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Sansad_Bhavan,_Delhi,_BNK.jpg/1280px-Sansad_Bhavan,_Delhi,_BNK.jpg" alt="ニューデリーのインド国会議事堂" loading="lazy" />
+<figcaption>不法活動防止法(UAPA)を繰り返し改正してきたニューデリーのインド国会議事堂。<span class="credit">Nikhilb239, <a href="https://commons.wikimedia.org/wiki/File:Sansad_Bhavan,_Delhi,_BNK.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 2019年改正（2019年法律第28号）は、組織だけでなく個人をテロリストとして指定する権限を導入した（改正第35条）。
 

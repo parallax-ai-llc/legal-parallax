@@ -4,7 +4,8 @@ name: "Cruauté envers les animaux : analyse juridique comparée"
 date: "2026-03-11"
 nationality: "Comparatif"
 occupation: ["Droit pénal", "Bien-être animal", "Droit de l'environnement"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Dog_in_animal_shelter_in_Washington%2C_Iowa.jpg/1280px-Dog_in_animal_shelter_in_Washington%2C_Iowa.jpg"
+imageCredit: "Nhandler, <a href=\"https://commons.wikimedia.org/wiki/File:Dog_in_animal_shelter_in_Washington%2C_Iowa.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.5\">CC BY 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cruelty_to_animals"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ La cruauté envers les animaux -- l'infliction intentionnelle de souffrances, de
 ### Cadre juridique
 
 Les lois sur la cruauté envers les animaux en Corée du Sud sont ancrées dans la **Loi sur la protection des animaux** (동물보호법, Loi n° 14651), adoptée pour la première fois en 1991 et substantiellement révisée à plusieurs reprises, plus récemment en 2024.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="Le bâtiment de l’Assemblée nationale à Yeouido, Séoul." loading="lazy" />
+<figcaption>Le bâtiment de l’Assemblée nationale à Yeouido, Séoul.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Principaux instruments législatifs :
 
@@ -79,11 +85,21 @@ Les États-Unis traitent la cruauté envers les animaux à travers un système d
 
 **United States v. Stevens, 559 U.S. 460 (2010) :** La Cour suprême a invalidé le 18 U.S.C. section 48 (le texte original de 1999 criminalisant les représentations de cruauté envers les animaux) comme une restriction inconstitutionnelle du contenu de la parole en vertu du Premier Amendement. Le Congrès a répondu en adoptant l'Animal Crush Video Prohibition Act de 2010, plus étroitement ciblé, ultérieurement élargi dans le PACT Act en 2019.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="Le Capitole des États-Unis, siège du Congrès, à Washington." loading="lazy" />
+<figcaption>Le Capitole des États-Unis, siège du Congrès, à Washington.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## Allemagne
 
 ### Cadre juridique
 
 L'Allemagne offre parmi les protections juridiques les plus fortes pour les animaux au monde, combinant mandat constitutionnel, réglementation législative complète et sanctions pénales.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="L’hémicycle du Bundestag allemand dans le bâtiment du Reichstag." loading="lazy" />
+<figcaption>L’hémicycle du Bundestag allemand dans le bâtiment du Reichstag.<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 - **Article 20a de la Loi fondamentale (Grundgesetz) :** Modifié en 2002 pour inclure les mots « et les animaux » (und die Tiere), cette disposition constitutionnelle se lit : « Conscient également de sa responsabilité envers les générations futures, l'État protège les fondements naturels de la vie et les animaux par la législation et, conformément au droit et à la justice, par l'action exécutive et judiciaire. »
 - **Article 90a du Code civil (BGB) :** Déclare que « les animaux ne sont pas des choses » (Tiere sind keine Sachen) et qu'ils sont protégés par des lois spéciales.
@@ -113,6 +129,11 @@ Au-delà de l'emprisonnement et des amendes, les tribunaux peuvent imposer une *
 #### Base conventionnelle
 
 **Article 13 du Traité sur le fonctionnement de l'Union européenne (TFUE)**, introduit par le Traité de Lisbonne (2007) : « Lorsqu'ils formulent et mettent en œuvre la politique de l'Union dans les domaines de l'agriculture, de la pêche, des transports, du marché intérieur, de la recherche et développement technologique et de l'espace, l'Union et les États membres tiennent pleinement compte des exigences du bien-être des animaux en tant qu'êtres sensibles, tout en respectant les dispositions législatives ou administratives et les usages des États membres en matière notamment de rites religieux, de traditions culturelles et de patrimoines régionaux. »
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="L’hémicycle du Parlement européen à Strasbourg." loading="lazy" />
+<figcaption>L’hémicycle du Parlement européen à Strasbourg.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 #### Législation principale
 

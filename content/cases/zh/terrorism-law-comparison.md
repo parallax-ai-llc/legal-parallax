@@ -4,7 +4,8 @@ name: "恐怖主义：跨司法管辖区比较"
 date: "2024-04-15"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "国家安全"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/National_September_11_Memorial,_World_Trade_Center,_Manhattan,_New_York.jpg/1280px-National_September_11_Memorial,_World_Trade_Center,_Manhattan,_New_York.jpg"
+imageCredit: "Christian David, <a href=\"https://commons.wikimedia.org/wiki/File:National_September_11_Memorial,_World_Trade_Center,_Manhattan,_New_York.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Terrorism"
 lastUpdated: "2026-03-11"
@@ -85,6 +86,11 @@ lastUpdated: "2026-03-11"
 - **2011年爱国者法日落延长法：** 将巡回窃听、商业记录和"独狼"条款延长至2015年6月1日。
 - **2015年美国自由法：** 于2015年6月2日颁布，是在爱国者法几项条款到期后通过的。自由法终止了NSA根据第215条对国内电话元数据的大规模收集，代之以有针对性的查询系统。该法还要求FISA法院在重大案件中任命法庭之友（amici curiae）以提供独立的法律分析，并要求在报告中提高透明度。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/Bush_signs_USA_PATRIOT_Improvement_and_Reauthorization_Act.jpg" alt="2006年乔治·W·布什总统签署《爱国者法案改进与再授权法》" loading="lazy" />
+<figcaption>2006年3月9日,乔治·W·布什总统在白宫签署《爱国者法案改进与再授权法》。<span class="credit">White House photo by Kimberlee Hewitt, <a href="https://commons.wikimedia.org/wiki/File:Bush_signs_USA_PATRIOT_Improvement_and_Reauthorization_Act.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 实质性支持法规
 
 实质性支持条款代表了联邦政府打击恐怖主义的主要起诉工具：
@@ -153,11 +159,21 @@ lastUpdated: "2026-03-11"
 
 德国法院在众多重大案件中适用了第129a条和第129b条，包括对红军派成员和支持者、伊斯兰国（ISIS）归国人员以及极右恐怖组织成员的起诉。国家社会主义地下组织（NSU）的审判——这是一个新纳粹恐怖组织，对2000年至2007年间的十起谋杀案负有责任——揭露了情报部门和警察之间合作的重大失败，并导致宪法保卫局的改革。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Aerial_image_of_the_Stuttgart_prison_(view_from_the_east).jpg/1280px-Aerial_image_of_the_Stuttgart_prison_(view_from_the_east).jpg" alt="斯图加特施塔姆海姆监狱" loading="lazy" />
+<figcaption>红军派领导层在专门建造的法庭受审的斯图加特施塔姆海姆监狱。<span class="credit">Carsten Steger, <a href="https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Stuttgart_prison_(view_from_the_east).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 欧洲框架
 
 ### 2017/541号打击恐怖主义指令
 
 欧洲议会和理事会2017年3月15日打击恐怖主义的(欧盟)2017/541号指令代表了反恐刑法在欧盟层面最全面的协调。它取代了理事会2002/475/JHA号框架决定，并纳入了联合国安理会第2178号决议(2014年)关于外国恐怖战士的义务。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Berlaymont_building_(DSCF7542-DSCF7548).jpg/1280px-Berlaymont_building_(DSCF7542-DSCF7548).jpg" alt="布鲁塞尔的欧盟委员会总部贝尔莱蒙大楼" loading="lazy" />
+<figcaption>布鲁塞尔的欧盟委员会总部贝尔莱蒙大楼<span class="credit">Trougnouf (Benoit Brummer), <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 恐怖主义目的
 

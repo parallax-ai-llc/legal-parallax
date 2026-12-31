@@ -4,7 +4,8 @@ name: "성적 동의 연령: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["형법", "가족법", "인권법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG"
+imageCredit: "Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Age_of_consent"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 동의 연령법은 2020년에 변혁적 개혁을 겪어, 문턱을 13세에서 16세로 상향했다 -- 아동 보호 옹호자, UN 아동권리위원회, 국제 인권 단체가 20년 이상 요구해온 변화.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="서울 여의도의 국회의사당." loading="lazy" />
+<figcaption>서울 여의도의 국회의사당.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **형법 제305조(의제강간·의제강제추행):** 2020년 이전에 이 조항은 동의에 관계없이 13세 미만의 자와의 성교 또는 성적 행위를 범죄화했다. 2020년 9월 개정은 이 연령을 16세로 상향하여, 16세 미만의 자와의 성교가 3년 이상의 징역에 해당하는 의제강간에 해당하고, 16세 미만의 자에 대한 성추행이 10년 이하의 징역 또는 5,000만 원 이하의 벌금에 해당하는 의제강제추행에 해당한다.
 
@@ -94,6 +100,11 @@ lastUpdated: "2026-03-11"
 
 독일은 서방 민주주의 국가 중 가장 낮은 성적 동의 연령 14세를 유지하지만, 이 기본선은 14-17세에 대한 단계적 보호의 정교한 체계를 동반한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="독일 연방의회가 자리한 베를린의 라이히스탁 건물." loading="lazy" />
+<figcaption>독일 연방의회가 자리한 베를린의 라이히스탁 건물.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Section 176 StGB -- 아동에 대한 성적 학대(Sexueller Missbrauch von Kindern):** 14세 미만의 자와의 또는 그 앞에서의 성적 행위는 1년 이상 15년 이하의 징역에 해당한다. 2021년 6월의 아동에 대한 성폭력 방지법(Gesetz zur Bekampfung sexualisierter Gewalt gegen Kinder)에 따라 14세 미만 아동에 대한 모든 성적 학대가 경범죄(Vergehen)에서 중범죄(Verbrechen)로 재분류되어 의무적 최소 형벌이 1년으로 상향되었다.
 
 **Section 174 StGB -- 위탁인에 대한 성적 학대(Sexueller Missbrauch von Schutzbefohlenen):** 양육, 교육, 훈련 또는 돌봄을 위해 가해자에게 위탁된 18세 미만의 자와의 성적 행위는 3개월 이상 5년 이하의 징역에 해당한다. 이 규정은 신뢰 관계에서의 실질적 동의 연령을 18세로 확장한다.
@@ -120,6 +131,11 @@ lastUpdated: "2026-03-11"
 ### 란자로테 협약(2007)
 
 아동에 대한 성적 착취 및 성적 학대 방지에 관한 유럽평의회 협약(CETS No. 201, 2007년 10월 25일 스페인 란자로테에서 서명 개방)은 아동 성적 착취를 다루는 가장 포괄적인 국제 조약이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르에 있는 유럽인권재판소 인권궁." loading="lazy" />
+<figcaption>스트라스부르에 있는 유럽인권재판소 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 18 -- 성적 학대:** 당사국은 관련 국내법에 따라 성적 활동에 대한 법적 연령에 도달하지 않은 아동과의 성적 활동 참여를 범죄화해야 한다. Article 18(2)는 당사국이 아동과의 성적 활동이 금지되는 연령 이하를 결정하도록 요구한다. Article 18(3)은 중요하게도 범죄화 규정이 "미성년자 간의 합의된 성적 활동을 규율하기 위한 것이 아니다"라고 규정한다.
 

@@ -4,7 +4,8 @@ name: "신경기술 규제: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["기술법", "생명윤리", "인권법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/EEG_cap.jpg"
+imageCredit: "Thuglas at English Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:EEG_cap.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Neurotechnology"
 lastUpdated: "2026-03-11"
@@ -77,6 +78,11 @@ lastUpdated: "2026-03-11"
 | Minnesota | HF 1370 (2024) | 도입; 포괄적 신경데이터 보호 |
 | Vermont | S 203 (2024) | 위원회 검토 중 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ac/Brain-computer_interface_%28schematic%29.jpg" alt="뇌-컴퓨터 인터페이스 구성도" loading="lazy" />
+<figcaption>뇌-컴퓨터 인터페이스(BCI) 구성도. 신경 신호를 기록·해독해 외부 기기를 조작한다.<span class="credit">Carmena et al., PLoS Biology, <a href="https://commons.wikimedia.org/wiki/File:Brain-computer_interface_(schematic).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.5">CC BY 2.5</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -124,6 +130,11 @@ lastUpdated: "2026-03-11"
 
 이 권고는 구속력이 없으나 한국, 미국, 독일을 포함한 OECD 회원국에 대한 규범적 기대를 확립한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_002.jpg/1280px-Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_002.jpg" alt="파리 라 뮈에트 성의 OECD 본부" loading="lazy" />
+<figcaption>파리 라 뮈에트 성에 있는 OECD 본부. OECD 이사회는 2019년 뉴로테크놀로지 권고를 채택했다.<span class="credit">MySociety, <a href="https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_20_March_2019_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 유럽평의회 전략적 실행 계획 (2023)
 
 유럽평의회의 생명윤리위원회(DH-BIO)는 2023년 신경기술과 인권에 관한 전략적 실행 계획을 시작하여, 기존 인권 문서 -- 특히 유럽인권협약과 인권과 생의학에 관한 오비에도 협약(1997) -- 가 정신적 프라이버시, 인지적 자유 및 개인 정체성에 대한 신경기술 관련 위협으로부터 적절히 보호하는지 검토하고 있다.
@@ -142,9 +153,19 @@ lastUpdated: "2026-03-11"
 
 IBC는 2021년 12월 "신경기술의 윤리" 보고서를 발표하여 각국이 정신적 프라이버시, 인지적 자유(자신의 정신 상태를 변경할 권리), 정신적 무결성에 대한 권리(무단 조작으로부터의 보호), 심리적 연속성(개인 정체성의 보존)을 다루는 신경기술 거버넌스를 위한 특정 법적 체계를 개발할 것을 권고했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Paris_-_UNESCO_%2829775501630%29.jpg/1280px-Paris_-_UNESCO_%2829775501630%29.jpg" alt="파리 유네스코 본부" loading="lazy" />
+<figcaption>파리의 유네스코 본부. 유네스코는 뉴로테크놀로지에 관한 국제 윤리 기준 작업을 이끌어 왔다.<span class="credit">Fred Romero from Paris, France, <a href="https://commons.wikimedia.org/wiki/File:Paris_-_UNESCO_(29775501630).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 칠레 -- 헌법적 신경권
 
 네 가지 핵심 관할권에 속하지 않지만, 칠레의 선구적인 신경권 입법은 언급할 가치가 있다. 2021년 10월 25일, 칠레는 칠레 헌법 제19조 제1호 개정을 통해 "과학적 및 기술적 발전은 인간을 위한 것이어야 하며 생명과 신체적, 정신적 무결성을 존중하며 수행되어야 한다"고 확립하여 신경권을 헌법적으로 보호한 최초의 국가가 되었다. 이행법(Ley 21.383/2024)은 뇌 데이터의 판매, 상업화 및 무단 사용을 금지하고 정신적 프라이버시에 대한 보호를 확립한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Edificio_del_Congreso_Nacional_de_Chile_%28Valpara%C3%ADso%29.jpg/1280px-Edificio_del_Congreso_Nacional_de_Chile_%28Valpara%C3%ADso%29.jpg" alt="발파라이소의 칠레 국회의사당" loading="lazy" />
+<figcaption>2021년 신경권 보호를 위해 헌법을 개정한 발파라이소의 칠레 국회의사당.<span class="credit">ShootingStarMax, <a href="https://commons.wikimedia.org/wiki/File:Edificio_del_Congreso_Nacional_de_Chile_(Valpara%C3%ADso).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

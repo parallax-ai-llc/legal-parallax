@@ -4,7 +4,8 @@ name: "水に対する権利：法域横断的比較"
 date: "2026-03-16"
 nationality: "世界"
 occupation: ["法的分析", "比較法", "人権法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Communal_tap_for_drinking_water_%282941731238%29.jpg/1280px-Communal_tap_for_drinking_water_%282941731238%29.jpg"
+imageCredit: "SuSanA Secretariat, <a href=\"https://commons.wikimedia.org/wiki/File:Communal_tap_for_drinking_water_(2941731238).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Human_right_to_water_and_sanitation"
 lastUpdated: "2026-03-16"
@@ -81,6 +82,11 @@ lastUpdated: "2026-03-16"
 
 ミシガン州フリントの水危機（2014〜2019年）では、適切な腐食防止処理なしに市の水源がフリント川に切り替えられたことにより、10万人以上の住民に影響を及ぼす鉛汚染が発生し、米国における水の権利に関する議論の転換点となった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Flint-water-treatment-plant-tower.jpg/1280px-Flint-water-treatment-plant-tower.jpg" alt="フリント浄水場の給水塔。" loading="lazy" />
+<figcaption>フリント浄水場の給水塔。<span class="credit">U.S. Environmental Protection Agency, <a href="https://commons.wikimedia.org/wiki/File:Flint-water-treatment-plant-tower.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Concerned Pastors for Social Action v. Khouri, No. 16-10277 (E.D. Mich. 2016)：** 原告はフリントの汚染水が修正第14条に基づくデュープロセスおよび平等保護の権利を侵害したと主張した。裁判所は一部の請求の進行を許可したが、独立した憲法上の清浄な水に対する権利を確立するには至らなかった。第六巡回控訴裁判所の関連事件における後続の判決は、一部の政府職員について限定的免責を認めつつ、一部の請求の進行を許可した。
 
 **フリント水事件（In re Flint Water Cases, No. 5:16-cv-10444, E.D. Mich.）：** 6億2,600万ドルの和解（2021年承認）に至った集団訴訟の統合であり、その80パーセントが鉛暴露の影響を受けた児童に配分された。ミシガン州史上最大の和解であったが、憲法上の権利ではなく州の不法行為請求に基づくものであった。
@@ -154,6 +160,11 @@ lastUpdated: "2026-03-16"
 
 2020年12月16日に採択された改正飲料水指令は、水に対する人権に明示的に言及した最初のEU法令である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Drinking_water.jpg" alt="水道水の飲料水。" loading="lazy" />
+<figcaption>水道水の飲料水。<span class="credit">Alex Anlicker, <a href="https://commons.wikimedia.org/wiki/File:Drinking_water.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 - **前文2：** 「欧州議会は欧州委員会および加盟国に対し、水および衛生に対する権利を人権として承認することを求めた。」
 - **第16条（人の消費のための水へのアクセス）：** 加盟国はすべての者、特に脆弱な集団および周縁化された集団の水へのアクセスを改善または維持するために必要な措置を講じなければならない。加盟国はアクセスのない者またはアクセスが限定されている者（脆弱な集団および周縁化された集団を含む）のアクセス改善のための措置を特定し実施しなければならない。
 - **第16条(2)：** 加盟国は水道サービスの価格が手頃であり、水へのアクセスを妨げないことを保障しなければならない。
@@ -162,6 +173,11 @@ lastUpdated: "2026-03-16"
 ### ECHRの判例法
 
 ECHRは水に対する特定の権利を含まないが、裁判所はいくつかの条約規定に基づき水へのアクセスを扱ってきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第3条（非人道的取扱いの禁止）：** Hristovi v. Bulgaria (Application No. 42697/05, 2012)において、裁判所はロマの居住地域への水の供給を遮断した当局の行為が第3条に違反すると認定し、意図的な水へのアクセスの剥奪が非人道的取扱いに該当すると判示した。
 

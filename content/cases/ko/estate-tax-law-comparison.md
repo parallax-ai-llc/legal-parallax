@@ -4,7 +4,8 @@ name: "상속세 및 증여세: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["세법", "상속법", "부의 이전 규제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/IRS_Building.jpg/1280px-IRS_Building.jpg"
+imageCredit: "Reynolds, <a href=\"https://commons.wikimedia.org/wiki/File:IRS_Building.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Estate_tax_in_the_United_States"
 lastUpdated: "2026-03-11"
@@ -58,6 +59,11 @@ lastUpdated: "2026-03-11"
 ### 삼성 경영권 승계 사례
 
 2020년 10월 25일 이건희 삼성그룹 회장의 사망으로 26조 원 이상으로 추정되는 유산에 대해 역사상 최대 규모의 상속세가 부과되었다. 후계자 이재용을 포함한 이씨 일가에 약 12조 원(약 100억 달러)의 상속세가 부과되어 5년간 분할 납부하게 되었다. 납부 재원 마련을 위해 일가는 국립미술관에 상당한 미술품 컬렉션을 기증하고 삼성 주식을 담보로 제공하였다. 이 사례는 한국의 상속세율이 과도하게 높아 사업 승계 계획을 저해하는지에 대한 국가적 논쟁을 재점화시켰다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Lee_Kun-Hee.jpg" alt="2020년 별세로 한국 사상 최대 상속세를 낳은 이건희 삼성 회장." loading="lazy" />
+<figcaption>2020년 별세로 한국 사상 최대 상속세를 낳은 이건희 삼성 회장.<span class="credit">Republic of Korea, <a href="https://commons.wikimedia.org/wiki/File:Lee_Kun-Hee.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 2024년 개혁안
 
@@ -143,11 +149,21 @@ GST 세는 세대를 건너뛰는 이전(예: 조부모에서 손자녀)에 40%�
 
 연방헌법재판소(BVerfG)는 2014년 12월 17일의 획기적 판결(1 BvL 21/12)에서 당시 형태의 사업용 자산 면제가 과도하게 광범위하여 위헌이라고 판시하였으며, 이는 급여 및 보유 기간 요건을 도입한 2016년 개혁으로 이어졌다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="카를스루에의 독일 연방헌법재판소." loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR 및 EU
 
 ### EU 자유 이동 제약
 
 EU가 상속세 또는 증여세를 조화시키지는 않았지만, CJEU는 자본의 자유 이동(TFEU 제63조)을 저해하는 회원국의 상속세 조항을 제약하는 중요한 판례를 발전시켜왔다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소." loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Mattner(C-510/08, 2010):** 거주자에게 40만 유로, 비거주자에게 2,000유로만의 증여세 면제를 부여하는 독일의 조항이 자본의 자유 이동을 위반한다고 판시되었다.
 
@@ -160,6 +176,11 @@ EU가 상속세 또는 증여세를 조화시키지는 않았지만, CJEU는 자
 ### ECHR 판례
 
 유럽인권재판소는 일반적으로 Protocol 1 제1조에 따라 상속세에 대해 국가에 넓은 재량여지를 부여해왔다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권 빌딩." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권 빌딩.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Burden v. United Kingdom(Application No. 13378/05, 대재판부, 2008):** 두 명의 고령 자매가 영국이 형제자매 동거인에게 배우자 상속세 면제를 적용하지 않는 것에 이의를 제기하였다. 대재판부는 15 대 2로 배우자와 형제자매 간의 차별적 대우가 정당화된다고 판시하였는데, 이는 결혼이 근본적으로 다른 법적 관계를 구성하기 때문이다.
 

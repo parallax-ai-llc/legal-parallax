@@ -4,7 +4,8 @@ name: "Deforestation and Forest Protection: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Environmental Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/SOBREVVO_EM_RONDONIA_DIA_07-08-2020_%28FOTO_BRUNO_KELLY%29_%2862%29_%2850224604772%29.jpg/1280px-SOBREVVO_EM_RONDONIA_DIA_07-08-2020_%28FOTO_BRUNO_KELLY%29_%2862%29_%2850224604772%29.jpg"
+imageCredit: "Amazônia Real from Manaus AM, Brasil, <a href=\"https://commons.wikimedia.org/wiki/File:SOBREVVO_EM_RONDONIA_DIA_07-08-2020_(FOTO_BRUNO_KELLY)_(62)_(50224604772).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deforestation"
 lastUpdated: "2026-03-17"
@@ -47,6 +48,11 @@ China's forest governance is built on the principle that all forest and woodland
 - **Yunnan Tropical Rainforest Encroachment Case (2021):** The Xishuangbanna Intermediate People's Court sentenced illegal rubber plantation operators to prison terms and ordered ecological restoration of 130 hectares of tropical rainforest converted to rubber cultivation, with restoration costs of RMB 4.7 million.
 - **National Park System (国家公园体制):** Established formally in 2021 with the designation of five pilot national parks (Sanjiangyuan, Giant Panda, Amur Tiger and Leopard, Hainan Tropical Rainforest, and Wuyishan), placing 230,000 km² under the highest level of protection.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/20251225_Tropical_rainforest_in_the_Xishuangbanna_Tropical_Botanical_Garden%2C_Chinese_Academy_of_Sciences.jpg/1280px-20251225_Tropical_rainforest_in_the_Xishuangbanna_Tropical_Botanical_Garden%2C_Chinese_Academy_of_Sciences.jpg" alt="Tropical rainforest in Xishuangbanna, Yunnan" loading="lazy" />
+<figcaption>Tropical rainforest in Xishuangbanna, Yunnan<span class="credit">Yumeto, <a href="https://commons.wikimedia.org/wiki/File:20251225_Tropical_rainforest_in_the_Xishuangbanna_Tropical_Botanical_Garden,_Chinese_Academy_of_Sciences.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## India (भारत)
 
 ### Legal Framework
@@ -71,6 +77,11 @@ The FRA embodies the principle that forest conservation is best achieved through
 - **Orissa Mining Corporation v. Ministry of Environment & Forest (Niyamgiri, 2013) 6 SCC 476:** The Supreme Court held that the gram sabhas of Dongria Kondh tribal communities had the right under the FRA and PESA to determine whether mining should be permitted in the Niyamgiri hills (sacred to the Dongria Kondh), effectively vetoing Vedanta Resources' bauxite mining project.
 - **Wildlife First & Ors. v. Ministry of Environment & Forests & Ors. (2019):** The Supreme Court initially ordered the eviction of millions of forest dwellers whose FRA claims had been rejected, creating nationwide panic, before staying the order pending verification of due process in claim rejection.
 - **Godavarman v. Union of India (Forest Conservation Act Amendment challenge, 2023):** Petitions challenged the 2023 amendment for weakening forest protection by excluding deemed forests.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Supreme_Court_of_India.jpg/1280px-Supreme_Court_of_India.jpg" alt="The Supreme Court of India, which has supervised forest protection since the Godavarman case (1996)" loading="lazy" />
+<figcaption>The Supreme Court of India, which has supervised forest protection since the Godavarman case (1996)<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Africa (Nigeria and South Africa)
 
@@ -133,6 +144,11 @@ The Latin American forest law tradition is characterized by: (1) the social func
 - **Constitutional Court of Colombia, T-622/2016 (Atrato River):** While primarily a water case, this decision recognizing the Atrato River as a subject of rights has implications for riparian forests, as the Court ordered the protection of the river basin's forests as integral to the river's rights.
 - **Soy Moratorium (Moratória da Soja, 2006-present):** A voluntary supply chain agreement where major soy traders committed not to purchase soybeans grown on land deforested in the Amazon after July 2006. While not law, it has been credited with reducing soy-driven deforestation and influenced the EU Deforestation Regulation (EUDR, 2023/1115).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c6/Fazenda_Colorada.jpg" alt="Cleared rainforest beside a cattle ranch in the Brazilian Amazon" loading="lazy" />
+<figcaption>Cleared rainforest beside a cattle ranch in the Brazilian Amazon<span class="credit">Sanna Saunaluoma, <a href="https://commons.wikimedia.org/wiki/File:Fazenda_Colorada.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## Southeast Asia (Indonesia and Philippines)
 
 ### Legal Framework
@@ -160,6 +176,11 @@ Philippine forest law reflects the Regalian doctrine inherited from Spanish colo
 - **WALHI v. PT Surya Panen Subur (2022):** WALHI successfully challenged the environmental permit of a palm oil company in North Sumatra for peatland conversion in violation of the moratorium.
 - **Oposa v. Factoran (G.R. No. 101083, 1993, Philippines):** This landmark Supreme Court decision established the principle of intergenerational responsibility, holding that children have standing to sue on behalf of future generations to protect forests. Justice Davide wrote that "the right to a balanced and healthful ecology" is self-executory and does not require implementing legislation.
 - **Province of Rizal v. Executive Secretary (G.R. No. 129546, 2000, Philippines):** The Supreme Court invalidated a presidential proclamation converting forest reserves to mineral land, affirming the primacy of forest conservation over mining interests.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Oil_palm_plantation_in_Indonesia.jpg/1280px-Oil_palm_plantation_in_Indonesia.jpg" alt="An oil palm plantation in Indonesia" loading="lazy" />
+<figcaption>An oil palm plantation in Indonesia<span class="credit">Rasyid Ridha, <a href="https://commons.wikimedia.org/wiki/File:Oil_palm_plantation_in_Indonesia.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

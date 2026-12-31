@@ -4,7 +4,8 @@ name: "诉讼时效：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑事诉讼法", "民事诉讼法", "宪法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/70/Wooden_hourglass_3.jpg"
+imageCredit: "User:S Sepp, <a href=\"https://commons.wikimedia.org/wiki/File:Wooden_hourglass_3.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Statute_of_limitations"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-11"
 
 一项关键的附加规则规定，起诉后超过25年方才进行审判的犯罪被视为已超过诉讼时效。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="位于首尔汝矣岛的韩国国会议事堂。韩国国会于2015年废除了可判死刑的杀人罪的追诉时效。" loading="lazy" />
+<figcaption>位于首尔汝矣岛的韩国国会议事堂。韩国国会于2015年废除了可判死刑的杀人罪的追诉时效。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 2015年谋杀罪时效的废除
 
 国会于2015年7月24日以近乎全票通过修正案，废除了一级谋杀罪25年的诉讼时效。此前，2007年12月已将时效从15年延长至25年。该修正案受到了持续的公众呼声推动，尤其与华城连环杀人案（화성 연쇄 살인 사건）有关——1986年至1991年间至少10名女性遭到强奸和杀害。最后一起案件的诉讼时效于2006年4月届满。
@@ -77,6 +83,11 @@ lastUpdated: "2026-03-11"
 ### 联邦刑事诉讼时效
 
 根据18 U.S.C. § 3282，联邦一般诉讼时效为非死刑犯罪五年。根据18 U.S.C. § 3281，死刑犯罪无时效限制。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="华盛顿特区的美国联邦最高法院大楼。Stogner v. California案(2003年)禁止对时效已届满的犯罪恢复追诉。" loading="lazy" />
+<figcaption>华盛顿特区的美国联邦最高法院大楼。Stogner v. California案(2003年)禁止对时效已届满的犯罪恢复追诉。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 | 犯罪类别 | 时效期限 | 法律依据 |
 |---------|---------|---------|
@@ -140,6 +151,11 @@ lastUpdated: "2026-03-11"
 
 这一废除仅适用于谋杀罪（Mord），不适用于故意杀人罪（Totschlag）或其他犯罪。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Bundesarchiv_B_145_Bild-F091457-0002%2C_Bundestag%2C_Plenarsaal_w%C3%A4hrend_Sitzung.jpg" alt="在波恩开会的联邦议院。1979年它废除了谋杀罪的追诉时效,使纳粹罪行得以继续追诉。" loading="lazy" />
+<figcaption>在波恩开会的联邦议院。1979年它废除了谋杀罪的追诉时效,使纳粹罪行得以继续追诉。<span class="credit">Munker, Georg, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F091457-0002,_Bundestag,_Plenarsaal_w%C3%A4hrend_Sitzung.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### 绝对时效期限（Absolute Verjährung）
 
 对于谋杀以外的犯罪，StGB第78c条第3款规定了绝对最长时效期限，等于标准时效期限的两倍。一旦该绝对期限届满，无论有任何中断或中止，起诉均被禁止。例如，5年时效期限的犯罪有10年的绝对上限。
@@ -177,6 +193,11 @@ lastUpdated: "2026-03-11"
 《欧洲人权公约》不设定具体的时效期限。相反，欧洲人权法院根据《公约》的基本权利保障评估各国诉讼时效，特别是：
 
 **第6条第1款——诉诸法院的权利：** 法院承认诉讼时效服务于正当目的（法律确定性、保护被告、保全证据），但裁定时效期限不得损害诉诸法院权利的实质。不成比例地过短的时效期限，或在当事人合理知悉其诉因之前即开始计算的时效期限，可能违反第6条。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧洲人权法院的审判庭。Stubbings v. UK案(1996年)认可诉讼时效是对诉诸法院权利的正当限制。" loading="lazy" />
+<figcaption>欧洲人权法院的审判庭。Stubbings v. UK案(1996年)认可诉讼时效是对诉诸法院权利的正当限制。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **第2条——生命权（程序义务）：** 各国负有有效调查死亡事件的程序义务。法院裁定，当调查不充分时，国内诉讼时效不能免除各国的这一义务。
 

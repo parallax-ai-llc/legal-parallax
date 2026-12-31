@@ -4,7 +4,8 @@ name: "土地収用：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["財産法", "憲法", "行政法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eminent_domain"
 lastUpdated: "2026-03-11"
@@ -117,6 +118,11 @@ Kelo判決は前例のない立法的反応を引き起こした。
 
 連邦憲法裁判所の画期的なNassauskiesung（砂利採取）判決は、内容・制限の決定（Article 14(1)-(2)に基づき補償を要しない）と収用（Article 14(3)に基づき補償を要する）との基本的な区別を確立した。裁判所は、ある措置が収用に該当するかの判断は立法レベルで行われなければならず、個別事例ごとではないと判示し、以前の個別行為理論（Einzelaktstheorie）を退けて境界理論（Schwellentheorie）を採用した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="カールスルーエのドイツ連邦憲法裁判所。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 補償基準
 
 Article 14(3)は「完全な補償」や「正当な補償」ではなく「適切な補償」（angemessene Entschädigung）を要求している。連邦憲法裁判所は、適切な補償は収用に対する公共の利益と財産保持に対する所有者の利益との間の衡平な均衡（gerechte Abwägung）を反映しなければならないと判示している。補償は通常市場価格に基づくが、衡平な均衡の原則は状況に応じて上下いずれの方向への逸脱も許容する。
@@ -134,6 +140,11 @@ Article 14(3)は「完全な補償」や「正当な補償」ではなく「適�
 ### ECHR議定書第1号Article 1
 
 欧州人権条約議定書第1号Article 1は財産保護の超国家的枠組みを提供している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれるストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれるストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 「全ての自然人または法人は、その財産の平穏な享有に対する権利を有する。何人も、公共の利益のためにかつ法律により定められた条件に従いおよび国際法の一般原則に従って行われる場合を除き、その財産を奪われない。もっとも、前述の規定は、公共の利益に従って財産の利用を統制するため、または租税その他の寄与金もしくは罰金の支払いを確保するために必要と認める法律を執行する国家の権利を害するものではない。」
 

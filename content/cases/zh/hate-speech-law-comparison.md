@@ -4,7 +4,8 @@ name: "仇恨言论：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["媒体法", "人权法", "刑法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg"
+imageCredit: "Gzen92, <a href=\"https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hate_speech"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-11"
 
 主要反对来自保守基督教组织，他们认为涵盖性取向的仇恨言论禁令将限制宗教表达并推进"同性恋正常化"议程。政党不愿疏远宗教选民群体，多次拒绝推进该立法。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="全面反歧视法案屡次搁浅的首尔汝矣岛国会议事堂。" loading="lazy" />
+<figcaption>全面反歧视法案屡次搁浅的首尔汝矣岛国会议事堂。<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 现有保护
 
 尽管缺乏全面立法，仍存在有限的保护措施：
@@ -73,6 +79,11 @@ lastUpdated: "2026-03-11"
 **Virginia v. Black, 538 U.S. 343 (2003)：** 法院维持了弗吉尼亚州的烧十字架法规，在该法规禁止以恐吓意图烧十字架的范围内，承认真实威胁为不受保护的言论。但法院推翻了将烧十字架视为恐吓意图的初步证据的法定条款。
 
 **Matal v. Tam, 582 U.S. 218 (2017)：** 法院一致推翻了《兰纳姆法》中禁止注册贬损他人商标的"贬损条款"，确认"言论不得因其表达令人反感的思想而被禁止"。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="在 Brandenburg v. Ohio（1969年）案中确立保护大多数仇恨言论的煽动标准的美国联邦最高法院。" loading="lazy" />
+<figcaption>在 Brandenburg v. Ohio（1969年）案中确立保护大多数仇恨言论的煽动标准的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 仇恨犯罪与仇恨言论
 
@@ -106,6 +117,11 @@ lastUpdated: "2026-03-11"
 
 StGB第130条第3款专门将否认或严重淡化纳粹统治期间构成《国际刑法典》（Volkerstrafgesetzbuch）第6条意义上的种族灭绝行为定为犯罪。联邦宪法法院在BVerfGE 90, 241 (1994)判决中多次维持该条款，认为大屠杀作为历史事实的主张不是受保护的意见而是可证伪的虚假事实声明，否认大屠杀构成对大屠杀受害者尊严的攻击。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg/1280px-Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg" alt="柏林欧洲被害犹太人纪念碑。德国刑法典第130条第3款将否认大屠杀定为犯罪。" loading="lazy" />
+<figcaption>柏林欧洲被害犹太人纪念碑。德国刑法典第130条第3款将否认大屠杀定为犯罪。<span class="credit">Nize Nicolai Schäfer, <a href="https://commons.wikimedia.org/wiki/File:Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### NetzDG（《网络执行法》，2017年）
 
 NetzDG于2017年10月1日生效，要求拥有超过200万德国用户的社交媒体平台：
@@ -117,6 +133,11 @@ NetzDG于2017年10月1日生效，要求拥有超过200万德国用户的社交�
 - 指定国内法律送达代理人
 
 违规者可被处以最高5000万欧元的罚款。自2024年以来，NetzDG在很大程度上已被欧盟《数字服务法》取代，但它作为全球平台内容监管的有影响力的范本。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="2017年联邦议院通过《网络执行法》（NetzDG）的柏林国会大厦。" loading="lazy" />
+<figcaption>2017年联邦议院通过《网络执行法》（NetzDG）的柏林国会大厦。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 执法统计
 
@@ -148,6 +169,11 @@ NetzDG于2017年10月1日生效，要求拥有超过200万德国用户的社交�
 - **Jersild v. Denmark (申诉号15890/89，1994年9月23日判决)：** 法院认定丹麦以协助和教唆传播种族主义言论为由对一名记者的定罪违反了第10条。该记者播出了一档采访种族主义者的新闻节目，且未对其观点表示认同。
 - **Feret v. Belgium (申诉号15615/07，2009年7月16日判决)：** 法院维持了比利时以在竞选活动中散发种族主义传单为由对一名政党领导人的定罪，认定不违反第10条。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### 欧盟网络违法仇恨言论行为准则（2016年）
 
 欧盟委员会和主要科技公司（Facebook、Microsoft、Twitter、YouTube）于2016年5月达成了一项自愿行为准则，承诺公司在24小时内审查大部分被举报的仇恨言论，并删除或禁止访问被确定为违法的内容。到2023年，参与平台报告在24小时内审查了超过90%的举报，删除率平均约为63%。
@@ -155,6 +181,11 @@ NetzDG于2017年10月1日生效，要求拥有超过200万德国用户的社交�
 ### 数字服务法
 
 DSA（第2022/2065号条例）为处理包括仇恨言论在内的网络违法内容提供了全面框架。DSA并未定义何为违法仇恨言论（这仍由框架决定下的国内法确定），但为平台设定了对违法内容通知采取行动、维护透明的内容审核政策以及提供有效投诉机制的义务。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="斯特拉斯堡的欧洲议会全体会议厅。" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲议会全体会议厅。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 基于性别的仇恨言论
 

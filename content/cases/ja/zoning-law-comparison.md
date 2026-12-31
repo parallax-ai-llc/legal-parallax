@@ -4,7 +4,8 @@ name: "ゾーニングと土地利用：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["財産法", "都市計画", "行政法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Suburbia_by_David_Shankbone.jpg/1280px-Suburbia_by_David_Shankbone.jpg"
+imageCredit: "David Shankbone, <a href=\"https://commons.wikimedia.org/wiki/File:Suburbia_by_David_Shankbone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zoning"
 lastUpdated: "2026-03-11"
@@ -65,6 +66,11 @@ lastUpdated: "2026-03-11"
 
 **憲法上の基盤――Village of Euclid v. Ambler Realty Co., 272 U.S. 365 (1926)：** 最高裁判所は、包括的ゾーニングの合憲性を警察権の正当な行使として認め、ゾーニング規制が公衆の健康、安全、道徳、一般的福祉と合理的関連性を有することを確立した。裁判所は、土地利用のゾーンへの区分が地域の福祉を促進する合理的手段であることを承認した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Euclid_%28Ohio%29_-_Old_City_Hall.jpg/1280px-Euclid_%28Ohio%29_-_Old_City_Hall.jpg" alt="オハイオ州ユークリッドの旧市庁舎" loading="lazy" />
+<figcaption>オハイオ州ユークリッドの旧市庁舎。連邦最高裁はEuclid v. Ambler Realty（1926年）でこの村の1922年ゾーニング条例を合憲とした。<span class="credit">stu_spivack, <a href="https://commons.wikimedia.org/wiki/File:Euclid_(Ohio)_-_Old_City_Hall.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **標準州ゾーニング授権法（1926年）：** 米国商務省が標準州ゾーニング授権法を公表し、これが全国の州のゾーニング授権法のモデルとなった。大部分の州がこのモデルに基づく授権法を採用し、ゾーニング権限を市町村に委任した。
 
 ### ゾーニング改革運動
@@ -99,6 +105,11 @@ lastUpdated: "2026-03-11"
 
 **Bプラン（拘束的土地利用計画、BauGB第8条～第10条）：** 市町村内の特定の地域に対する法的拘束力のある計画であり、土地利用の種類（Art der baulichen Nutzung）、利用の強度（Maß der baulichen Nutzung）、建築線と後退距離、その他の設計要件を含む詳細な規制を定める。Bプランは市町村の条例（Satzung）として制定され、不動産所有者に直接拘束力を有する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Bebauungsplan_Ermekeilkaserne%2C_Bonn.jpg/1280px-Bebauungsplan_Ermekeilkaserne%2C_Bonn.jpg" alt="ボンのエルメカイル兵舎跡地のBプラン" loading="lazy" />
+<figcaption>ボンの旧エルメカイル兵舎跡地に関するBプラン（拘束的土地利用計画）。建築可能区域と許容用途が示されている。<span class="credit">Lunabonn, <a href="https://commons.wikimedia.org/wiki/File:Bebauungsplan_Ermekeilkaserne,_Bonn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 建築利用令（Baunutzungsverordnung）
 
 BauNVOは、市町村がBプランで使用しなければならない標準的な土地利用カテゴリーを定めている。
@@ -121,6 +132,11 @@ Bプランのない既成市街地については、BauGB第34条により、用
 ### 住民参加
 
 BauGBは、Bプランの策定に際して二段階の住民参加手続きを要求している。第3条(1)は早期の住民参加（frühzeitige Öffentlichkeitsbeteiligung）を、第3条(2)は計画案の少なくとも1ヶ月の正式な公告・縦覧（öffentliche Auslegung）を要求している。第4条は公的機関および公共機関の担い手（Behörden und Träger öffentlicher Belange）との協議を要求している。環境評価はBauGB第2条(4)に基づき計画プロセスに統合されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Bebauungsplan_Rosselen_Aushang.JPG/1280px-Bebauungsplan_Rosselen_Aushang.JPG" alt="ミットレレ・ロセレンのBプランを掲示した告知板" loading="lazy" />
+<figcaption>現地に掲示され公衆の縦覧に供されたBプラン。BauGBが求める住民参加手続の一部である。<span class="credit">Zwiegel, <a href="https://commons.wikimedia.org/wiki/File:Bebauungsplan_Rosselen_Aushang.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## ECHR・EU
 

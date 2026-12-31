@@ -4,7 +4,8 @@ name: "환어음: 비교법적 분석"
 date: "2026-03-16"
 nationality: "국제비교"
 occupation: ["법적 분석", "비교법", "유가증권법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Promissory_Note_1774.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "Broderick, Thomas, <a href=\"https://commons.wikimedia.org/wiki/File:Promissory_Note_1774.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bill_of_exchange"
 lastUpdated: "2026-03-16"
@@ -13,6 +14,11 @@ lastUpdated: "2026-03-16"
 ## 요약
 
 환어음과 유가증권 -- 일방 당사자(발행인)가 타방 당사자(지급인)에게 제3자(수취인) 또는 소지인에게 특정 금액을 지급하도록 지시하는 서면 지시서 -- 는 중세 상인 금융 이래 상법의 근간이 되어 왔으며, 그 규제는 영미법계와 대륙법계 전통 사이의 깊은 구조적 차이를 드러낸다. 한국은 어음법(법률 제1001호, 1962년 1월 20일 제정)을 통해 환어음과 약속어음을 규율하며, 이 법률은 제네바 통일 환어음 및 약속어음에 관한 법률(1930년 제네바 협약)을 직접 모델로 하였고, 수표에 관한 수표법과 전자 증권에 관한 전자어음의 발행 및 유통에 관한 법률(2004)이 이를 보완한다. 미국은 통일상법전(U.C.C.) 제3편(§§ 3-101 내지 3-605)을 통해 유가증권을 규율하며, 1990년 개정되어 전 50개 주에서 채택되었고, 제4편(은행 예금 및 추심)과 함께 제네바 체계와 독립적으로 발전한 영미 보통법 전통을 대표한다. 독일의 Wechselgesetz(WG, 환어음법, 1933년 6월 21일 제정)는 제네바 통일법을 직접 이행하며, 한국과 일본의 유가증권법에 영향을 미친 대륙 유럽 모델을 제공하고, Scheckgesetz(ScheckG, 1933)가 제네바 수표 통일법에 따라 수표를 규율한다. 유럽연합은 유가증권법을 조화시키지 않았으며, 회원국이 제네바 통일법 체계 또는 보통법 원칙을 적용하도록 남겨 두었으나, ECHR은 유가증권에서 발생하는 권리를 제1의정서 제1조에 따른 재산으로 보호한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg/1280px-Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg" alt="제네바의 팔레 데 나시옹" loading="lazy" />
+<figcaption>국제연맹을 위해 지어진 제네바의 팔레 데 나시옹. 1930·1931년 어음·수표에 관한 제네바 협약이 국제연맹 주도로 체결되었다.<span class="credit">MediaSociety, <a href="https://commons.wikimedia.org/wiki/File:Palais_des_Nations,_United_Nations,_Geneva.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교표
 
@@ -178,6 +184,11 @@ Check Clearing for the 21st Century Act(Check 21, Pub. L. 108-100, 2003)는 "대
 - 담보 없이 가집행(vorläufige Vollstreckbarkeit) 제공
 - 채무자는 추가 항변을 제기하기 위해 후속 절차(Nachverfahren)를 진행할 수 있음
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(BGH)" loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH). 민사·형사 사건의 최고 법원이다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **의의:** Wechselprozess는 유가증권이 신속하고 확실한 집행을 요하는 유통 기능(Umlaufsfunktion)에 봉사한다는 원칙을 예시한다.
 
 ### 환어음의 실무상 감소
@@ -210,6 +221,11 @@ Check Clearing for the 21st Century Act(Check 21, Pub. L. 108-100, 2003)는 "대
 **"재산"으로서의 유가증권상 권리:**
 
 ECHR은 주로 제1의정서 제1조(재산의 보호) 및 제6조 제1항(공정한 재판을 받을 권리)의 관점에서 유가증권을 다루었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="유럽인권재판소 대법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 대법정. 이 글에서 인용한 협약 판례가 이곳에서 선고되었다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Stran Greek Refineries and Stratis Andreadis v. Greece (Application No. 13427/87, ECtHR 1994년 12월 9일 판결):** 유가증권이 아닌 중재 판정에 관한 것이었으나, 재판소는 유가증권에서 발생하는 청구권을 포함하여 확인된 채권이 제1의정서 제1조의 의미 내에서 "재산"을 구성한다고 확립하였다.
 

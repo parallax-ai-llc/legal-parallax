@@ -4,7 +4,8 @@ name: "ライドシェア規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["交通法", "デジタルプラットフォーム規制", "労働法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Uber_offices%2C_Mission_Bay_%28July_2020%29_-2.jpg/1280px-Uber_offices%2C_Mission_Bay_%28July_2020%29_-2.jpg"
+imageCredit: "HaeB, <a href=\"https://commons.wikimedia.org/wiki/File:Uber_offices,_Mission_Bay_(July_2020)_-2.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ridesharing_company"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ VCNC（Socarの子会社）は2018年10月にタダ・モビリティプラッ�
 
 ライドシェアドライバーの独立契約者か被用者かの分類は、米国のライドシェア規制における最も争われている法的問題である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a8/LyftLA.jpg" alt="ロサンゼルスのLyft車両。" loading="lazy" />
+<figcaption>ロサンゼルスのLyft車両。<span class="credit">Praiselightmedia, <a href="https://commons.wikimedia.org/wiki/File:LyftLA.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **カリフォルニア州AB 5（2019年）：** Dynamex Operations West, Inc. v. Superior Court, 4 Cal.5th 903 (2018)のABCテストを法制化し、雇用主体が労働者が（A）支配及び指揮から自由であり、（B）雇用主体の通常の事業過程外の業務を行い、（C）独立して確立された職業に慣例的に従事していることを証明しない限り、労働者は被用者と推定する。
 
 **Proposition 22（2020年）：** カリフォルニア州の有権者は2020年11月にProposition 22を承認し、アプリベースのドライバーを一定の給付（最低収入保証、医療費補助、事故保険）を伴う独立契約者として分類することでAB 5から免除した。2021年、アラメダ郡上級裁判所はProposition 22の一部を違憲と判断した。2024年、カリフォルニア州控訴裁判所はProposition 22を概ね支持したが、改正に7/8の絶対多数を要する条項は無効とした。
@@ -120,11 +126,21 @@ Uberはドイツで継続的な規制上の課題に直面してきた。2014年
 
 2017年12月20日のCJEU大法廷判決は、ライドシェア規制に関するEUレベルで最も重要な判決であった。この事件は、バルセロナのタクシー協会がバルセロナにおけるUberの無許可運営に対して申し立てたことに関連して、バルセロナの商事裁判所から付託されたものであった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Sign_in_front_of_the_CJEU_complex_March_2023.png" alt="エリート・タクシー対ウーバー事件（C-434/15）を判断した欧州連合司法裁判所。" loading="lazy" />
+<figcaption>エリート・タクシー対ウーバー事件（C-434/15）を判断した欧州連合司法裁判所。<span class="credit">Luxofluxo, <a href="https://commons.wikimedia.org/wiki/File:Sign_in_front_of_the_CJEU_complex_March_2023.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 裁判所は、Uberの仲介サービスは「主たる構成要素が運送サービスである包括的サービスの不可欠な一部を構成するものと見なされなければならず、したがって、Directive 98/34の第1条(2)の意味における『情報社会サービス』ではなく、Directive 2006/123の第2条(2)(d)の意味における『運送分野のサービス』として分類されなければならない」と判示した。この分類は、Uberが加盟国の運送規制に異議を唱えるために電子商取引指令やサービス指令を援用することができないことを意味した。
 
 ### EUプラットフォーム労働者指令
 
 プラットフォーム労働における労働条件の改善に関する指令は、2024年3月に政治的合意に達し、2024年10月に正式に採択された。この指令は、一定の管理指標が存在する場合にプラットフォーム労働者（ライドシェアドライバーを含む）の雇用の反証可能な推定を導入する。加盟国は2026年までに指令を国内法化しなければならない。この指令は、プラットフォームに対して以下を義務づけている：アルゴリズムによる管理の透明性の提供、自動化された意思決定に対する人的審査の許可、及び自動化された監視及び意思決定システムについて労働者及びその代表者への通知。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="プラットフォーム労働者指令を採択したストラスブールの欧州議会。" loading="lazy" />
+<figcaption>プラットフォーム労働者指令を採択したストラスブールの欧州議会。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### デジタルサービス法（DSA）
 

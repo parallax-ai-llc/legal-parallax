@@ -4,7 +4,8 @@ name: "Right to Healthcare: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Health Law", "Social Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Obama_signs_health_care-20100323.jpg"
+imageCredit: "Pete Souza, <a href=\"https://commons.wikimedia.org/wiki/File:Obama_signs_health_care-20100323.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_health"
 lastUpdated: "2026-03-11"
@@ -103,6 +104,11 @@ Germany's GKV system, the world's oldest social health insurance system, covers 
 
 **Mandatory Coverage:** Since 2009, all residents must have health insurance. Employees earning below the annual income threshold (Versicherungspflichtgrenze, EUR 69,300 in 2024) are mandatorily enrolled in GKV. Those earning above may opt for private health insurance (PKV).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/2016_Charite_Hospital.jpg" alt="Charité hospital in Berlin." loading="lazy" />
+<figcaption>Charité hospital in Berlin.<span class="credit">INTERRAILS, <a href="https://commons.wikimedia.org/wiki/File:2016_Charite_Hospital.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Insurance Funds (Krankenkassen):** As of 2024, approximately 96 Krankenkassen compete for members. All must offer a standardized benefits package determined by the Federal Joint Committee (Gemeinsamer Bundesausschuss, G-BA). Members may freely choose and switch among funds.
 
 **Contributions:** Total contribution rate is 14.6 percent of gross salary, split equally between employer and employee (7.3 percent each). Funds may levy supplementary contributions (Zusatzbeitrag), averaging approximately 1.7 percent in 2024.
@@ -119,6 +125,11 @@ The Federal Constitutional Court has addressed healthcare through the Sozialstaa
 
 **Existenzminimum (BVerfGE 125, 175, 2010):** While primarily addressing welfare benefits, the Hartz IV decision established that the state must guarantee a minimum subsistence level (Existenzminimum) including healthcare, and that this guarantee is judicially enforceable.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="The Federal Constitutional Court in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Constitutional Court in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Nikolaus Decision (BVerfGE 115, 25, 2005):** The Court held that the GKV may not deny coverage for a life-threatening or typically fatal condition where the insured person claims a not entirely remote prospect of treatment success, even if the treatment is not yet included in the standard benefits catalog.
 
 ## ECHR & EU
@@ -128,6 +139,11 @@ The Federal Constitutional Court has addressed healthcare through the Sozialstaa
 The ECHR does not contain an explicit right to healthcare, but the Court has derived healthcare obligations from Articles 2 and 3:
 
 **Lopes de Sousa Fernandes v. Portugal (Application No. 56080/13, Grand Chamber, 2017):** The Grand Chamber clarified the framework for medical negligence cases under Article 2, distinguishing between individual cases of medical negligence (requiring systemic failures or denial of treatment to engage Article 2) and cases involving systemic or structural dysfunction in hospital services.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Paposhvili v. Belgium (Application No. 41738/10, Grand Chamber, 2016):** The Grand Chamber lowered the threshold for Article 3 protection against removal of seriously ill persons, holding that removal may violate Article 3 where the person would face a real risk of being exposed to a serious, rapid, and irreversible decline in health resulting in intense suffering or a significant reduction in life expectancy, due to the absence of appropriate treatment in the receiving country.
 

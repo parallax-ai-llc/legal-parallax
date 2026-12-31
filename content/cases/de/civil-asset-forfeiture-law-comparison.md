@@ -4,7 +4,8 @@ name: "Zivilrechtliche Vermögensabschöpfung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Strafverfahrensrecht", "Eigentumsrecht", "Verfassungsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg/1280px-2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg"
+imageCredit: "Gunnar Klack, <a href=\"https://commons.wikimedia.org/wiki/File:2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Civil_forfeiture_in_the_United_States"
 lastUpdated: "2026-03-11"
@@ -101,6 +102,11 @@ Das DOJ Equitable Sharing Program erlaubt staatlichen und lokalen Strafverfolgun
 
 **Timbs v. Indiana, 586 U.S. 149 (2019):** Der Supreme Court entschied einstimmig, dass die Excessive-Fines-Klausel des Achten Verfassungszusatzes durch den Vierzehnten Verfassungszusatz auf die Bundesstaaten anwendbar ist und auf zivilrechtliche Einziehungsverfahren Anwendung findet. Der Fall betraf die Beschlagnahme des 42.000-USD-Land-Rover von Tyson Timbs nach einer Drogenverurteilung mit einer Höchststrafe von 10.000 USD.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>In Timbs v. Indiana (2019) entschied der Supreme Court einstimmig, dass das Verbot übermäßiger Geldstrafen des 8. Zusatzartikels auch für die Bundesstaaten und die zivilrechtliche Einziehung gilt.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Austin v. United States, 509 U.S. 602 (1993):** Das Gericht entschied, dass die zivilrechtliche In-rem-Einziehung „Strafe" im Sinne der Excessive-Fines-Klausel darstellt und somit einer Verhältnismäßigkeitsprüfung unterliegt.
 
 **United States v. Bajakajian, 524 U.S. 321 (1998):** Das Gericht stellte fest, dass eine Einziehung „grob unverhältnismäßig" zur Schwere der Straftat ist, wenn der eingezogene Betrag in keinem Verhältnis zum verursachten Schaden steht.
@@ -117,6 +123,11 @@ Wachsende Kritik an der zivilrechtlichen Einziehung hat Reformen auf Bundesstaat
 ### Rechtlicher Rahmen
 
 Deutschlands Einziehungssystem unterzog sich einer umfassenden Reform durch das Gesetz zur Reform der strafrechtlichen Vermögensabschöpfung, das am 1. Juli 2017 in Kraft trat. Die Reform strukturierte die §§ 73-76b StGB neu und ersetzte die frühere Unterscheidung zwischen Verfall (Verfall der Erlöse) und Einziehung (Einziehung der Tatmittel) durch ein einheitliches System der Einziehung, das beide Kategorien abdeckt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstagsgebäude in Berlin, Sitz des Bundestages" loading="lazy" />
+<figcaption>Das vom Bundestag beschlossene Gesetz zur Reform der strafrechtlichen Vermögensabschöpfung ordnete zum 1. Juli 2017 die §§ 73-76b StGB neu und führte die selbständige Einziehung ein.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Einziehung von Taterträgen -- § 73 StGB
 
@@ -142,6 +153,11 @@ Das Bundesverfassungsgericht hat konsequent entschieden, dass die Einziehung dem
 
 Die Richtlinie 2014/42/EU des Europäischen Parlaments und des Rates vom 3. April 2014 über die Sicherstellung und Einziehung von Tatwerkzeugen und Erträgen aus Straftaten in der Europäischen Union legt Mindestregeln fest:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Plenarsaal des Europäischen Parlaments in Straßburg" loading="lazy" />
+<figcaption>Die von Europäischem Parlament und Rat erlassene Richtlinie 2014/42/EU legt Mindestvorschriften für die Sicherstellung und Einziehung von Erträgen aus Straftaten fest.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Artikel 4 -- Einziehung:** Verpflichtet die Mitgliedstaaten, Maßnahmen zu ergreifen, die die Einziehung von Tatwerkzeugen und Erträgen oder Vermögen entsprechenden Wertes nach einer rechtskräftigen Verurteilung ermöglichen.
 
 **Artikel 5 -- Erweiterte Einziehung:** Verpflichtet die Mitgliedstaaten, die Einziehung von Vermögen einer wegen einer Straftat verurteilten Person zu ermöglichen, das mittelbar oder unmittelbar zu wirtschaftlichem Vorteil führen kann, wenn das Gericht überzeugt ist, dass das Vermögen aus krimineller Tätigkeit stammt.
@@ -151,6 +167,11 @@ Die Richtlinie 2014/42/EU des Europäischen Parlaments und des Rates vom 3. Apri
 ### EMRK -- Artikel 1 des Protokolls Nr. 1
 
 Der EGMR hat sich mit der Einziehung im Rahmen der Eigentumsgarantie befasst:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Gebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Im Fall Raimondo gegen Italien (1994) erkannte der Straßburger Gerichtshof an, dass die vorbeugende Einziehung mutmaßlich krimineller Vermögenswerte mit dem Eigentumsrecht vereinbar sein kann.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Raimondo gegen Italien, Beschwerde Nr. 12954/87, Urteil vom 22. Februar 1994:** Der Gerichtshof akzeptierte, dass die Einziehung von Vermögen, das im Verdacht steht, krimineller Herkunft zu sein, ein legitimes Ziel im Allgemeininteresse verfolgt und nicht per se unverhältnismäßig ist, selbst wenn sie präventiv ohne Verurteilung angewandt wird.
 

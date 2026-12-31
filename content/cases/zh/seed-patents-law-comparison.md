@@ -4,7 +4,8 @@ name: "种子专利与植物品种保护：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "知识产权"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Multicolor_soybeans_in_Hale_Township.jpg/1280px-Multicolor_soybeans_in_Hale_Township.jpg"
+imageCredit: "Nyttend, <a href=\"https://commons.wikimedia.org/wiki/File:Multicolor_soybeans_in_Hale_Township.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Plant_breeders%27_rights"
 lastUpdated: "2026-03-16"
@@ -60,6 +61,11 @@ lastUpdated: "2026-03-16"
 
 美国为植物提供了世界上最广泛的知识产权保护，提供三种重叠的保护形式：植物专利、植物品种保护证书和实用新型专利。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/85/Pseudomonas_aeruginosa_01.jpg" alt="假单胞菌。Diamond v. Chakrabarty案(1980年)允许对基因改造的假单胞菌株授予专利。" loading="lazy" />
+<figcaption>假单胞菌。Diamond v. Chakrabarty案(1980年)允许对基因改造的假单胞菌株授予专利。<span class="credit">CDC, <a href="https://commons.wikimedia.org/wiki/File:Pseudomonas_aeruginosa_01.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 1930年《植物专利法》
 
 《植物专利法》（35 U.S.C. Sections 161-164）是全球首部授予植物专利保护的法律。它涵盖具有特异性和新颖性的无性繁殖植物（不包括块茎繁殖植物）。植物专利授予排他权，禁止他人对该植物进行无性繁殖、销售或使用。
@@ -92,6 +98,11 @@ PVPA（7 U.S.C. Sections 2321-2583）为满足DUS标准的有性繁殖和块茎�
 
 德国通过实施UPOV公约的《植物品种保护法》（Sortenschutzgesetz, SortSchG）提供植物品种保护，而专利保护则由《专利法》（Patentgesetz, PatG）和《欧洲专利公约》（EPC）管辖。这些制度之间的互动反映了欧洲范围内关于生物材料专利保护边界的更广泛辩论。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Bundessortenamt%2C_Hannover.jpg/1280px-Bundessortenamt%2C_Hannover.jpg" alt="在德国授予植物品种权的汉诺威联邦品种局(Bundessortenamt)。" loading="lazy" />
+<figcaption>在德国授予植物品种权的汉诺威联邦品种局(Bundessortenamt)。<span class="credit">Gerd Fahrenhorst, <a href="https://commons.wikimedia.org/wiki/File:Bundessortenamt,_Hannover.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 《植物品种保护法》（Sortenschutzgesetz, SortSchG）
 
 由联邦品种局（Bundessortenamt）管理的德国《植物品种保护法》授予育种者对满足DUS标准加新颖性的受保护品种的专有权。保护期为25年（啤酒花、马铃薯、葡萄和树木品种为30年）。
@@ -119,6 +130,11 @@ PVPA（7 U.S.C. Sections 2321-2583）为满足DUS标准的有性繁殖和块茎�
 ### UPOV公约框架
 
 国际植物新品种保护联盟（UPOV）确立了植物品种保护的国际标准。1991年法案有78个国家和欧盟为缔约方，要求成员为育种者提供对受保护品种的专有权，但须设有私人/非商业使用和实验用途的强制性例外，以及农场留种的可选例外。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0a/CPVO_%3Bqin_building.jpg" alt="负责管理欧盟范围植物品种权的昂热欧盟植物品种局(CPVO)。" loading="lazy" />
+<figcaption>负责管理欧盟范围植物品种权的昂热欧盟植物品种局(CPVO)。<span class="credit">CPVO communication, <a href="https://commons.wikimedia.org/wiki/File:CPVO_;qin_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **UPOV 1978年法案与1991年法案：**1978年法案提供了更广泛的农民特权（自动留种权）且保护不延伸至收获材料。1991年法案将农民特权缩小为可选例外，将保护扩展至收获材料和实质性派生品种，并加强了育种者权利。
 
@@ -159,6 +175,11 @@ PVPA（7 U.S.C. Sections 2321-2583）为满足DUS标准的有性繁殖和块茎�
 ### 专利保护与PVP保护
 
 所考察司法管辖区之间最根本的分歧在于植物是否可以在植物品种保护之外或作为替代获得专利保护。美国独特地允许对植物品种授予实用新型专利，提供了最强的保护，没有留种豁免和育种者豁免。欧盟及其成员国明确将植物品种排除在专利保护之外，将植物品种的知识产权限于具有强制性育种者豁免和可选农民特权的PVP制度。韩国遵循欧洲路径，将植物品种排除在专利之外，同时允许对生物技术方法和转基因构建体授予专利。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/PercySchmeiser2.jpg" alt="Monsanto Canada v. Schmeiser案(2004年)的被告、加拿大农民珀西·施迈瑟。" loading="lazy" />
+<figcaption>Monsanto Canada v. Schmeiser案(2004年)的被告、加拿大农民珀西·施迈瑟。<span class="credit">José Lozano, European Photograpy Consultant for Roofnet Consulting, <a href="https://commons.wikimedia.org/wiki/File:PercySchmeiser2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 农民留种权利
 

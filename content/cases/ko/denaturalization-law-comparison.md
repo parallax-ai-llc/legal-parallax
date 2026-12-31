@@ -4,7 +4,8 @@ name: "귀화 취소: 관할권 간 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["이민법", "헌법", "인권법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Meeting_Room_Faneuil_Hall_Naturalization_Ceremony_Oath.jpg/1280px-Meeting_Room_Faneuil_Hall_Naturalization_Ceremony_Oath.jpg"
+imageCredit: "EgorovaSvetlana, <a href=\"https://commons.wikimedia.org/wiki/File:Meeting_Room_Faneuil_Hall_Naturalization_Ceremony_Oath.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Denaturalization"
 lastUpdated: "2026-03-11"
@@ -61,6 +62,11 @@ lastUpdated: "2026-03-11"
 
 한국 국적의 남성이 병역을 회피하기 위해 외국 국적을 취득하는 경우, 병역법에 따라 특별한 제재를 받는다. 병역법 제70조는 병역 의무 기간 중 한국 국적을 포기한 전 한국 국적자에 대해 한국 입국 제한, 공무원 채용 및 재산 소유에 대한 제한을 포함하는 제한을 부과한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Military_Manpower_Administration%2C_Huam-dong%2C_Yongsan-gu%2C_Seoul%2C_1993.jpg/1280px-Military_Manpower_Administration%2C_Huam-dong%2C_Yongsan-gu%2C_Seoul%2C_1993.jpg" alt="국적 규정과 연결된 병역 의무를 담당하는 병무청(서울, 1993년)" loading="lazy" />
+<figcaption>국적 규정과 연결된 병역 의무를 담당하는 병무청(서울, 1993년)<span class="credit">Daehannews, <a href="https://commons.wikimedia.org/wiki/File:Military_Manpower_Administration,_Huam-dong,_Yongsan-gu,_Seoul,_1993.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 법적 체계
@@ -91,11 +97,21 @@ lastUpdated: "2026-03-11"
 
 **Fedorenko v. United States, 449 U.S. 490 (1981):** 전시 복무를 은폐한 전 나치 수용소 경비원의 귀화 취소 사건. 법원은 비자 신청 과정에서 중요한 사실의 고의적 허위 진술이 귀화 취소 사유가 된다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="Afroyim v. Rusk(1967)에서 의회가 본인의 동의 없이 시민권을 박탈할 수 없다고 판시한 미국 연방대법원" loading="lazy" />
+<figcaption>Afroyim v. Rusk(1967)에서 의회가 본인의 동의 없이 시민권을 박탈할 수 없다고 판시한 미국 연방대법원<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 주요 귀화 취소 프로그램
 
 **야누스 작전 (2016-현재):** 국토안보부는 이전 추방 명령의 지문 기록이 귀화 신원조사에 사용되는 디지털 데이터베이스에 누락된 약 315,000건의 사례를 확인하였다. 2024년 현재 미해결 이전 신원이나 은폐된 추방 명령에 기초하여 잠재적 귀화 취소 대상으로 1,000명 이상의 귀화 시민이 확인되었다.
 
 **나치 전범 귀화 취소:** 법무부 특별수사실(현 인권특별소추과)은 나치 박해자 혐의가 있는 약 130건의 귀화 취소 소송을 추진하여, 1979년부터 2020년 사이에 100건 이상에서 귀화 취소를 확보하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Trial_of_John_Demjanjuk_in_Jerusalem%2C_1986_Dan_Hadani_Archive.jpg/1280px-Trial_of_John_Demjanjuk_in_Jerusalem%2C_1986_Dan_Hadani_Archive.jpg" alt="1986년 예루살렘에서 재판을 받는 존 뎀야뉴크. 미국은 나치 수용소 경비병이었던 그의 시민권을 두 차례 박탈했다" loading="lazy" />
+<figcaption>1986년 예루살렘에서 재판을 받는 존 뎀야뉴크. 미국은 나치 수용소 경비병이었던 그의 시민권을 두 차례 박탈했다<span class="credit">Efi Sharir, <a href="https://commons.wikimedia.org/wiki/File:Trial_of_John_Demjanjuk_in_Jerusalem,_1986_Dan_Hadani_Archive.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 헌법적 한계
 
@@ -140,6 +156,11 @@ lastUpdated: "2026-03-11"
 
 **BVerfG, 2023년 11월 14일 결정 (2 BvL 7/19):** 법원은 StAG 제28조(테러리즘 관련 국적 상실)의 합헌성을 심사하면서, 이중국적자에게만 적용되어 무국적을 초래하지 않으므로 기본법 제16조 제1항에 합치한다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG" alt="카를스루에의 독일 연방헌법재판소" loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소<span class="credit">Guido Radig at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 유럽인권재판소 / EU
 
 ### 유럽인권재판소 판례법
@@ -152,6 +173,11 @@ lastUpdated: "2026-03-11"
 **Ramadan v. Malta (Application No. 76136/12, 2016년 6월 21일):** 재판소는 국적 철회로 인해 신청인이 무국적이 된 사안에서 제8조 위반을 인정하였다. 이 판결은 무국적이라는 결과가 귀화 취소의 비례성에 대한 강화된 심사를 요구한다는 점을 확립하였다.
 
 **Ghoumid and Others v. France (Application Nos. 52273/16, 52285/16, 52290/16, 52294/16, 52302/16, 2020년 6월 25일):** 재판소는 테러 관련 범죄로 유죄 판결을 받은 5인의 귀화 취소에서 제8조 위반이 없다고 판시하면서, 국가안보 사항에 대한 넓은 재량 여지, 범죄의 중대성, 신청인들이 원래 국적을 유지하고 있다는 점을 강조하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 인권궁" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 인권궁<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 유럽사법재판소(CJEU) 비례성 심사 체계
 

@@ -4,7 +4,8 @@ name: "学校懲戒：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "教育法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Hallway_of_school.JPG/1280px-Hallway_of_school.JPG"
+imageCredit: "ChadPerez49, <a href=\"https://commons.wikimedia.org/wiki/File:Hallway_of_school.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/School_discipline"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 韓国の学校懲戒の枠組みは過去20年間で大きく変化し、体罰の広範な容認から包括的な生徒の権利枠組みへと移行した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Seoul_Seobu_Office_of_Education.jpg/1280px-Seoul_Seobu_Office_of_Education.jpg" alt="ソウルの学校の生徒指導方針を担うソウル特別市教育庁の西部教育支援庁。" loading="lazy" />
+<figcaption>ソウルの学校の生徒指導方針を担うソウル特別市教育庁の西部教育支援庁。<span class="credit">95016maphack, <a href="https://commons.wikimedia.org/wiki/File:Seoul_Seobu_Office_of_Education.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### 初等中等教育法（초·중등교육법、ESEA）
 
@@ -89,6 +95,11 @@ ESEAは基本的な枠組みを提供する：
 ### 法的枠組み
 
 米国における学校懲戒は、最高裁判所が確立した憲法的枠組みの中で運用され、連邦法（主としてIDEA）および広範な州教育法典によって補完されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Mary_and_John_Tinker_show_black_armbands.jpg/1280px-Mary_and_John_Tinker_show_black_armbands.jpg" alt="Tinker v. Des Moines(1969年)の発端となった黒い腕章を示すメアリー・ベスとジョン・ティンカー。" loading="lazy" />
+<figcaption>Tinker v. Des Moines(1969年)の発端となった黒い腕章を示すメアリー・ベスとジョン・ティンカー。<span class="credit">UPI, <a href="https://commons.wikimedia.org/wiki/File:Mary_and_John_Tinker_show_black_armbands.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 憲法的枠組み
 
@@ -200,6 +211,11 @@ ESEAは基本的な枠組みを提供する：
 
 **第1議定書第2条（教育を受ける権利）：**
 「何人も教育を受ける権利を否定されない。」この規定は、排除的措置（停学、退学）が比例的であり、教育を受ける権利を実質的に否定しないことを求めることにより、学校懲戒を制約する。この権利は絶対的ではなく、国家は合理的な懲戒規則を含む教育を規制できるが、代替的な教育提供なしの恒久的な排除はこの条文に違反する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧州人権裁判所の法廷。Campbell and Cosans v. UK(1982年)などで学校の体罰を扱った。" loading="lazy" />
+<figcaption>欧州人権裁判所の法廷。Campbell and Cosans v. UK(1982年)などで学校の体罰を扱った。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **第3条（拷問および品位を傷つける取扱いの禁止）：**
 

@@ -4,7 +4,8 @@ name: "扶养费：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["家庭法", "民法", "金融法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg/1280px-NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg"
+imageCredit: "Островский Александр, Киев, <a href=\"https://commons.wikimedia.org/wiki/File:NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alimony"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ lastUpdated: "2026-03-11"
 韩国没有西方式的扶养费（持续性配偶扶养）制度。相反，离婚的经济后果通过两种机制处理：
 
 **慰藉金（위자료，《民法》第843条）：** 有过错配偶可被命令向无辜配偶支付慰藉金，作为对因婚姻破裂而遭受的精神痛苦的补偿。金额根据过错程度、婚姻持续时间、离婚情况和双方经济状况确定。典型裁定金额为2000万至1亿韩元，但金额差异显著。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草区的韩国大法院。" loading="lazy" />
+<figcaption>位于首尔瑞草区的韩国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **财产分割（재산분할，《民法》第839-2条）：** 离婚时，任何一方均可请求分割婚姻财产。大法院（대법원）已确定财产分割具有两种功能：
 
@@ -101,6 +107,11 @@ lastUpdated: "2026-03-11"
 
 **佛罗里达州：** 在多次失败尝试后，佛罗里达州于2023年颁布扶养费改革法，前瞻性地取消永久性扶养费，并确立基于公式的方法和期限上限。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="美国国会所在地——华盛顿特区的国会大厦。" loading="lazy" />
+<figcaption>美国国会所在地——华盛顿特区的国会大厦。<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **得克萨斯州：** 将配偶扶养限制为每月最高5,000美元或义务人月平均总收入的20%（以较低者为准），最长期限为五至十年，取决于婚姻持续时间。
 
 ### 《减税与就业法》（2017年）
@@ -120,6 +131,11 @@ TCJA从根本上改变了2018年12月31日后终结的离婚中的扶养费经�
 ### 法律框架
 
 离婚后配偶扶养（nachehelicher Unterhalt）由《民法典》第1569-1586b条管辖。2008年《扶养法修改法》从根本上改革了该制度，从推定持续扶养转向推定自我责任。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国最高民事和刑事法院——联邦最高法院（BGH）。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国最高民事和刑事法院——联邦最高法院（BGH）。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 自我责任原则（Eigenverantwortung）
 
@@ -168,6 +184,11 @@ TCJA从根本上改变了2018年12月31日后终结的离婚中的扶养费经�
 ### 欧洲人权法院判例
 
 **Burden v. United Kingdom（申请号13378/05，大审判庭，2008年4月29日）：** 虽然主要涉及同居者的税收优惠，大审判庭在婚姻与其他关系的经济义务方面进行了区分，指出婚姻的法律后果（包括扶养义务）证明了差别待遇的合理性。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院人权大楼。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Airey v. Ireland（1979年）：** 对家庭诉讼程序的有效诉诸法院的要求延伸至配偶扶养请求，在诉讼程序的复杂性需要时要求提供法律援助。
 

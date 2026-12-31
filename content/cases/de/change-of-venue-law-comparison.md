@@ -4,7 +4,8 @@ name: "Gerichtsstandsverlegung: Rechtsvergleichende Analyse"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Zuständigkeitsrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Change_of_venue"
 lastUpdated: "2026-03-16"
@@ -30,6 +31,11 @@ Die Gerichtsstandsverlegung -- die Übertragung von Gerichtsverfahren von einem 
 ### Rechtsrahmen
 
 Das koreanische Gerichtsstandsrecht ist hauptsächlich in der Zivilprozessordnung (민사소송법) kodifiziert, ergänzt durch das Gerichtsverfassungsgesetz (법원조직법) für die sachliche Zuständigkeit und durch die Rechtsprechung des Obersten Gerichtshofs für die internationale Zuständigkeit.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Gebäude des Obersten Gerichtshofs der Republik Korea in Seoul" loading="lazy" />
+<figcaption>Neben der Zivilprozessordnung bestimmt die Rechtsprechung des Obersten Gerichtshofs die internationale Zuständigkeit koreanischer Gerichte.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Allgemeine Gerichtsstandsregeln
 
@@ -155,6 +161,11 @@ Stellt ein Gericht fest, dass ihm die örtliche oder sachliche Zuständigkeit fe
 
 Das deutsche Recht erkennt die Doktrin des forum non conveniens nicht an. Der Bundesgerichtshof (BGH) hat konsequent entschieden, dass ein deutsches Gericht, wenn es nach geltenden Regeln zuständig ist, diese Zuständigkeit ausüben muss und sie nicht aus Gründen der Bequemlichkeit ablehnen darf. Diese Position wurde in der BGH-Entscheidung XII ZR 99/06 (2007) bestätigt, in der das Gericht das Argument zurückwies, deutsche Gerichte sollten die Zuständigkeit über einen internationalen familienrechtlichen Streit zugunsten von Gerichten in einem anderen Land ablehnen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Gebäude des Bundesgerichtshofs in Karlsruhe" loading="lazy" />
+<figcaption>Nach ständiger Rechtsprechung des Bundesgerichtshofs muss ein zuständiges deutsches Gericht seine Zuständigkeit ausüben und darf sie nicht aus Zweckmäßigkeitsgründen ablehnen.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 Die theoretische Rechtfertigung für diese Position ist, dass die Zuständigkeit im deutschen System eine Frage des Rechts und nicht des Ermessens ist. Gerichtsstandsregeln spiegeln objektive Kriterien wider, die vom Gesetzgeber festgelegt wurden, und eine richterliche Weigerung, die Zuständigkeit auszuüben, würde inakzeptable Rechtsunsicherheit einführen.
 
 ### Internationale Zuständigkeit
@@ -176,6 +187,11 @@ Der Europäische Gerichtshof für Menschenrechte hat Gerichtsstandsregeln im Lic
 ### EU-Verordnung 1215/2012 (Brüssel Ia)
 
 Brüssel Ia ist der Eckpfeiler des EU-Zuständigkeits- und Vollstreckungsrechts in Zivil- und Handelssachen. Ihre Gerichtsstandsbestimmungen sind in allen EU-Mitgliedstaaten zwingend und unmittelbar anwendbar (außer Dänemark, das durch ein paralleles Abkommen teilnimmt).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Gerichtshof der Europäischen Union in Luxemburg" loading="lazy" />
+<figcaption>Der Gerichtshof in Luxemburg legt die zwingenden Zuständigkeitsregeln der Brüssel-Ia-Verordnung verbindlich aus.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Artikel 4 (Allgemeine Zuständigkeit):** Personen, die in einem Mitgliedstaat ihren Wohnsitz haben, müssen vor den Gerichten dieses Mitgliedstaats verklagt werden, ungeachtet der Staatsangehörigkeit. Dies kodifiziert das Prinzip actor sequitur forum rei.
 

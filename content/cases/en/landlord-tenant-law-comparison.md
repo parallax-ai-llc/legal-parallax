@@ -4,7 +4,8 @@ name: "Landlord-Tenant Law: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Property Law", "Housing Law", "Civil Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/32/Jamsil_Apartment_Complex_Phase_5_%285460805782%29.jpg"
+imageCredit: "InSapphoWeTrust from Los Angeles, California, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Jamsil_Apartment_Complex_Phase_5_(5460805782).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Landlord%E2%80%93tenant_law"
 lastUpdated: "2026-03-11"
@@ -48,6 +49,11 @@ The most significant reform in recent Korean tenancy law occurred through a pack
 
 The jeonse system is a uniquely Korean tenancy arrangement in which the tenant provides a large lump-sum deposit (typically 50-80 percent of the property's market value) to the landlord instead of paying monthly rent. The landlord invests the deposit and earns returns, returning the full deposit at the end of the lease. This system has been in decline as a proportion of total leases but remains prevalent, particularly for apartments in Seoul. The jeonse system creates specific legal risks, including the potential for the landlord's insolvency or inability to return the deposit, which has led to the enactment of the Housing Deposit Guarantee Act and the establishment of the Housing & Urban Guarantee Corporation (주택도시보증공사, HUG) to provide deposit insurance.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg/1280px-Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg" alt="An apartment complex in Daechi-dong, Seoul, where jeonse deposits often reach most of the purchase price" loading="lazy" />
+<figcaption>An apartment complex in Daechi-dong, Seoul, where jeonse deposits often reach most of the purchase price.<span class="credit">kallerna, <a href="https://commons.wikimedia.org/wiki/File:Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Jeonse Fraud Crisis (2022-2023)
 
 A major crisis erupted in 2022-2023 when a surge in so-called "gap investment" (갭투자) -- the practice of purchasing rental properties by borrowing against the difference between the purchase price and jeonse deposit -- led to widespread landlord defaults as property prices fell. Thousands of tenants were unable to recover their jeonse deposits, prompting emergency legislative responses including enhanced criminal penalties for jeonse fraud, expanded deposit guarantee coverage, and a special prosecution unit dedicated to jeonse-related crimes.
@@ -82,6 +88,11 @@ Eviction procedures vary significantly by state but generally follow a pattern o
 
 The federal Fair Housing Act (42 U.S.C. Sections 3601-3619) prohibits discrimination in housing, including rental housing, on the basis of race, color, national origin, religion, sex, familial status, and disability. Many states and localities add protected categories including sexual orientation, gender identity, source of income, and immigration status.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/LBJ_signing_Civil_Rights_Act_of_1968_ppmsca.03196.jpg/1280px-LBJ_signing_Civil_Rights_Act_of_1968_ppmsca.03196.jpg" alt="President Lyndon B. Johnson signs the Civil Rights Act of 1968, whose Title VIII is the Fair Housing Act" loading="lazy" />
+<figcaption>President Lyndon B. Johnson signs the Civil Rights Act of 1968, whose Title VIII is the Fair Housing Act.<span class="credit">Warren K. Leffler, U.S. News &amp; World Report, <a href="https://commons.wikimedia.org/wiki/File:LBJ_signing_Civil_Rights_Act_of_1968_ppmsca.03196.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -108,11 +119,21 @@ The Mietpreisbremse, introduced by the Mietrechtsnovellierungsgesetz of 2015 and
 
 **New Leases:** In designated areas, the rent for a new lease may not exceed 10 percent above the local reference rent (ortsübliche Vergleichsmiete), with exceptions for new construction (first use after October 1, 2014), comprehensive modernization, and cases where the previous tenant's rent was already above the cap.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Front_of_the_Mietenwahnsinn_demonstration_in_Berlin_06-04-2019_17.jpg/1280px-Front_of_the_Mietenwahnsinn_demonstration_in_Berlin_06-04-2019_17.jpg" alt="The &quot;Mietenwahnsinn&quot; demonstration against rising rents in Berlin, April 2019" loading="lazy" />
+<figcaption>The &quot;Mietenwahnsinn&quot; demonstration against rising rents in Berlin, April 2019.<span class="credit">Leonhard Lenz, <a href="https://commons.wikimedia.org/wiki/File:Front_of_the_Mietenwahnsinn_demonstration_in_Berlin_06-04-2019_17.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **Existing Leases:** Rent increases during an existing tenancy are governed by Section 558 BGB, which permits increases to the local reference rent level with a cap of 20 percent over three years (reduced to 15 percent in tight housing markets).
 
 ### Berlin Mietendeckel (2020-2021)
 
 The Berlin state legislature enacted the Gesetz zur Mietenbegrenzung im Wohnungswesen (Mietendeckel, rent cap law) on February 23, 2020, imposing a five-year rent freeze and mandatory rent reductions for rents exceeding defined thresholds. On April 15, 2021, the Bundesverfassungsgericht struck down the Mietendeckel as unconstitutional (2 BvF 1/20 and 2 BvL 5/20), holding that the federal government had exhaustively regulated rent law through the BGB, precluding state-level rent regulation under Article 72(1) GG (concurrent legislative competence).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="The Federal Constitutional Court in Karlsruhe, which voided the Berlin rent cap in April 2021" loading="lazy" />
+<figcaption>The Federal Constitutional Court in Karlsruhe, which voided the Berlin rent cap in April 2021.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Mietspiegel (Rent Index)
 
@@ -123,6 +144,11 @@ A distinctive feature of German tenancy law is the Mietspiegel (rent index) syst
 ### ECHR Article 8 and Housing Rights
 
 The European Court of Human Rights has developed significant housing-related jurisprudence under Article 8 ECHR (right to respect for private and family life and home).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="A courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>A courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **McCann v. United Kingdom (Application No. 19009/04, 2008):** The Court held that any person at risk of losing their home must be able to have the proportionality of the eviction determined by an independent tribunal, regardless of the legal basis for the occupancy. This decision established that even occupants without formal tenancy rights are entitled to a proportionality review before eviction.
 

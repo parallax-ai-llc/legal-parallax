@@ -4,7 +4,8 @@ name: "양도소득세: 비교법적 분석"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Tax Law", "Investment Regulation", "Financial Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/New_York_Stock_Exchange_August_2017_02.jpg/1280px-New_York_Stock_Exchange_August_2017_02.jpg"
+imageCredit: "Arild Vågen, <a href=\"https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Capital_gains_tax"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ lastUpdated: "2026-03-11"
 
 한국의 양도소득세 규정은 주로 소득세법 제5장 양도소득세에 규정되어 있다. 양도소득은 종합소득과 별도로 과세되며, 자체적인 세율 구조와 공제 규정을 갖는다. 이 제도는 주요 도시 지역의 극심한 가격 변동성으로 특징지어지는 시장에서 투기적 부동산 거래를 억제하기 위한 수십 년간의 정책을 반영하여 부동산 양도차익에 특히 중점을 둔다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service%28NTS%29.jpg/1280px-South_Korea_National_Tax_Service%28NTS%29.jpg" alt="세종시의 국세청 청사" loading="lazy" />
+<figcaption>세종시의 국세청은 소득세법 제5장에 따른 양도소득세를 부과·징수한다.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 부동산 양도소득
 
 | 보유기간 / 분류 | 세율 |
@@ -42,6 +48,11 @@ lastUpdated: "2026-03-11"
 | 2년 초과 | 기본 누진세율 (6-45%) |
 | 다주택자 중과 (2주택) | 추가 20% (지정지역) |
 | 다주택자 중과 (3주택 이상) | 추가 30% (지정지역) |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg/1280px-Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg" alt="서울 강남구 대치동의 고층 아파트 단지" loading="lazy" />
+<figcaption>서울 강남 지역의 아파트는 오랫동안 다주택자 양도차익을 겨냥한 양도소득세 정책의 주요 대상이었다.<span class="credit">kallerna, <a href="https://commons.wikimedia.org/wiki/File:Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 투기과열지구 및 조정대상지역의 지정이 높은 세율을 적용하는 기준이 된다. 서울과 주변 경기도 지역이 지속적으로 지정되어 왔으나, 2022-2023년 주택 시장 냉각에 따라 일부 지역이 해제되었다.
 
@@ -85,6 +96,11 @@ TCJA는 적격 기회지역(Qualified Opportunity Zones, 26 U.S.C. Section 1400Z
 
 **Cottage Savings Association v. Commissioner, 499 U.S. 554 (1991):** 연방대법원은 경제적으로 유사한 모기지 포트폴리오의 교환이 양도소득 목적상 "실현" 사건에 해당한다고 판시했는데, 교환된 자산이 법적 권리에서 "실질적으로 다르기"(materially different) 때문이며, 이로써 실현에 대한 실질성 기준을 확립했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>연방대법원은 Cottage Savings Association v. Commissioner(1991)에서 양도소득 과세상 실현의 의미를 정립했다.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Helvering v. Horst, 311 U.S. 112 (1940):** 양도소득 맥락에서 소득귀속 원칙(assignment of income doctrine)을 확립하여, 납세자가 소득 발생 재산권을 관계자에게 양도함으로써 양도소득을 회피하는 것을 방지했다.
 
 ## 독일
@@ -96,6 +112,11 @@ TCJA는 적격 기회지역(Qualified Opportunity Zones, 26 U.S.C. Section 1400Z
 ### 금융자산 -- Abgeltungsteuer
 
 2009년 1월 1일 이후, 개인 포트폴리오에 보유한 금융자산(주식, 채권, 투자펀드 지분, 파생상품)의 처분 차익은 25%의 정액 원천징수세(Abgeltungsteuer)에 세액의 5.5% 연대부가세(실효세율 약 26.375%)가 적용되며, 해당되는 경우 교회세가 추가된다. 이는 1년 이상 보유한 유가증권의 개인 양도차익이 완전히 면세되던 이전의 투기기간(Spekulationsfrist) 제도를 대체했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Frankfurt_Stock_Exchange_%28Ank_Kumar%29_03.jpg/1280px-Frankfurt_Stock_Exchange_%28Ank_Kumar%29_03.jpg" alt="프랑크푸르트 증권거래소 건물" loading="lazy" />
+<figcaption>2009년부터 프랑크푸르트 등 거래소에서 거래되는 주식의 개인 양도차익에는 25%의 원천분리과세(Abgeltungsteuer)가 적용된다.<span class="credit">Ank Kumar, <a href="https://commons.wikimedia.org/wiki/File:Frankfurt_Stock_Exchange_(Ank_Kumar)_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 부동산 -- 투기기간 (Spekulationsfrist)
 
@@ -118,6 +139,11 @@ TCJA는 적격 기회지역(Qualified Opportunity Zones, 26 U.S.C. Section 1400Z
 ### CJEU 이탈과세 판례법
 
 CJEU는 미실현 양도차익에 대한 회원국 이탈과세를 제한하는 상당한 판례법을 발전시켰다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크의 사법재판소는 National Grid Indus(C-371/10, 2011)에서 미실현 이득에 대한 출국세의 즉시 징수가 비례원칙에 반한다고 판단했다.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **National Grid Indus (C-371/10, 2011):** 법원은 회사가 등록 사무소를 영국으로 이전할 때 미실현 이익에 대한 네덜란드의 즉시 세금 징수가 설립의 자유를 위반한다고 판시했다. 이전 시점의 세금 산정은 허용되지만, 즉시 징수는 비례성에 반한다. 회원국은 납부 유예 옵션을 제공해야 한다.
 

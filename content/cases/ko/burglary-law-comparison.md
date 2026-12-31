@@ -4,7 +4,8 @@ name: "주거침입죄: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "재산범죄", "주거침입"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/George_Cruikshank_-_The_Burglary_-_B1998.14.134_-_Yale_Center_for_British_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "George Cruikshank, <a href=\"https://commons.wikimedia.org/wiki/File:George_Cruikshank_-_The_Burglary_-_B1998.14.134_-_Yale_Center_for_British_Art.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Burglary"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ lastUpdated: "2026-03-11"
 
 대법원은 2009도14376 판결에서 제319조의 "주거"의 범위를 다루며, 이 개념이 위요지(울타리가 쳐진 마당) 및 주거의 기능적 일부를 구성하는 부속 구역에까지 확장된다고 판시하였다. 2021도15507 판결에서 법원은 잠기지 않은 문을 통한 진입이 침입에 해당하는지를 다루며, 물리적 장벽의 부재가 진입이 무단이고 점유자의 추정적 의사에 반하는 경우 범죄를 부정하지 않는다고 확인하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동 대법원 청사" loading="lazy" />
+<figcaption>서울 서초구의 대법원 청사. 한국 민사·형사 사건의 최종심 법원이다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 커먼로 기원과 현대적 발전
@@ -109,6 +115,11 @@ American Law Institute의 Model Penal Code는 주거침입을 건물 또는 점�
 ### 주요 판례
 
 **Taylor v. United States, 495 U.S. 575 (1990):** 연방대법원은 연방 양형 목적의 주거침입에 대한 "포괄적" 정의를 확립하였다: 범죄를 범할 의도로 건물 또는 기타 구조물에 불법적 또는 무권한으로 진입하거나 체류하는 것. 법원은 기저 사실을 검토하기보다 전과의 구성요소를 이 포괄적 정의와 비교하는 범주적 접근(categorical approach)을 채택하였다. 이 판결은 전과 주거침입과 관련된 연방 양형에 있어 기초적 판례로 남아 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원. 이 글에서 다루는 헌법적 한계가 이곳의 판결로 정해졌다.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **United States v. Taylor, 596 U.S. 845 (2022):** 연방대법원은 Hobbs Act 강도 미수가 18 U.S.C. Section 924(c)(3)(A)에 의한 "폭력범죄"에 해당하지 않는다고 판시하여, 연방 강도 및 주거침입 관련 기소에서 의무적 연속 총기 가산형의 범위를 축소하였다.
 
@@ -156,6 +167,11 @@ American Law Institute의 Model Penal Code는 주거침입을 건물 또는 점�
 
 연방대법원(BGH)은 제244조를 해석하는 광범위한 판례를 발전시켜 왔다. BGH 2 StR 78/17에서 법원은 "기어오름"(Einsteigen)의 범위를 다루며, 이것이 정규 출입을 위해 지정되지 않은 개구부를 통한 진입을 요구한다고 판시하였다 -- 창문을 통한 등반은 해당되나 열린 현관문을 통한 보행은 해당되지 않는다. BGH 4 StR 300/18에서 법원은 문을 강제로 열기 위해 사용된 드라이버가 제244조 제1항 제3호에 의한 "정당한 개방을 위해 의도되지 않은 도구"에 해당한다고 명확히 하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(BGH)" loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH). 민사·형사 사건의 최고 법원이다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR 및 EU
 
 ### 유럽인권협약
@@ -193,6 +209,11 @@ American Law Institute의 Model Penal Code는 주거침입을 건물 또는 점�
 ### 관련 ECHR 판례법
 
 **Osman v. United Kingdom(1998):** 예견 가능한 범죄적 폭력으로부터 개인을 보호할 국가의 적극적 의무를 확립하여, 주거침입 예방 및 수사의 체계적 실패에 적용 가능한 체계를 창설하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권 건물.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Vinter v. United Kingdom(2013):** 대재판부는 어떠한 심사 전망도 없는 종신형이 제3조를 위반한다고 판시하여, 가중 주거침입 또는 관련 범죄에 대해 종신형을 부과하는 회원국을 제약하였다.
 

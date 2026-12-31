@@ -4,7 +4,8 @@ name: "Shipping Liability: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Maritime Law", "International Trade", "Liability Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/HMM_Garam_container_ship_at_Port_de_Barcelona%2C_Barcelona%2C_Catalonia%2C_Spain%2C_2024_January.jpg/1280px-HMM_Garam_container_ship_at_Port_de_Barcelona%2C_Barcelona%2C_Catalonia%2C_Spain%2C_2024_January.jpg"
+imageCredit: "Ximonic (Simo Räsänen), <a href=\"https://commons.wikimedia.org/wiki/File:HMM_Garam_container_ship_at_Port_de_Barcelona,_Barcelona,_Catalonia,_Spain,_2024_January.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Admiralty_law"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Shipping liability -- the legal framework governing the responsibility of carrie
 ### Legal Framework
 
 South Korea's shipping liability regime is primarily codified in Part 5 of the Commercial Act (상법 제5편 해상편), which was comprehensively revised in 2007 to modernize Korean maritime law and incorporate principles from the Hague-Visby Rules and other international conventions. The revision replaced the former system that was largely based on the Hague Rules.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Busan_Container_Terminal_2006.jpg/1280px-Busan_Container_Terminal_2006.jpg" alt="A container terminal in Busan, Korea's main port; carriage of goods by sea is governed by Book V of the Commercial Act." loading="lazy" />
+<figcaption>A container terminal in Busan, Korea's main port; carriage of goods by sea is governed by Book V of the Commercial Act.<span class="credit">Niels Johannes, <a href="https://commons.wikimedia.org/wiki/File:Busan_Container_Terminal_2006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Cargo Liability
 
@@ -62,6 +68,11 @@ The Oil Pollution Damage Compensation Guarantee Act (유류오염손해배상보
 
 The United States applies a distinctive maritime liability regime reflecting its long admiralty law tradition. The Carriage of Goods by Sea Act (COGSA, 46 U.S.C. Section 30701 note), enacted in 1936, incorporates the Hague Rules (1924) with modifications. COGSA applies mandatorily to the carriage of goods by sea in foreign trade to or from the United States.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Exxon_Valdez_Aerial.jpg/1280px-Exxon_Valdez_Aerial.jpg" alt="The grounded Exxon Valdez in 1989; the spill led to the Oil Pollution Act of 1990." loading="lazy" />
+<figcaption>The grounded Exxon Valdez in 1989; the spill led to the Oil Pollution Act of 1990.<span class="credit">Exxon Valdez Oil Spill Trustee Council, <a href="https://commons.wikimedia.org/wiki/File:Exxon_Valdez_Aerial.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **COGSA Section 4(5) -- Package Limitation:** COGSA limits the carrier's liability to $500 per package or customary freight unit, unless the shipper declares a higher value. This limit, unchanged since 1936, is significantly lower than the Hague-Visby Rules limit (666.67 SDR, approximately $900). Courts have extensively litigated the definition of "package" in containerized shipping, with the leading case being Mitsui & Co. v. American Export Lines, 636 F.2d 807 (2d Cir. 1981).
 
 **Limitation of Liability Act (1851):** The Limitation of Liability Act (46 U.S.C. Sections 30501-30512), one of the oldest US maritime statutes, permits a vessel owner to limit liability to the value of the vessel and its pending freight after the voyage. The Act applies broadly to all maritime claims. The US has not ratified the LLMC Convention.
@@ -90,6 +101,11 @@ The United States applies a distinctive maritime liability regime reflecting its
 ### Legal Framework
 
 Germany's shipping liability regime was comprehensively reformed by the Gesetz zur Reform des Seehandelsrechts (Maritime Trade Law Reform Act) of 2013, which restructured the maritime commerce provisions of the Handelsgesetzbuch (HGB). Sections 498-525 HGB now govern the carrier's liability for cargo, replacing the former provisions that had not been substantially updated since the 19th century.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Container_Terminal_Burchardkai_-_Hamburg_%282007%29.jpg/1280px-Container_Terminal_Burchardkai_-_Hamburg_%282007%29.jpg" alt="The Burchardkai container terminal in Hamburg; maritime carriage is governed by Book Five of the HGB." loading="lazy" />
+<figcaption>The Burchardkai container terminal in Hamburg; maritime carriage is governed by Book Five of the HGB.<span class="credit">Leo Johannes, <a href="https://commons.wikimedia.org/wiki/File:Container_Terminal_Burchardkai_-_Hamburg_(2007).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Cargo Liability (HGB §§ 498-525)
 
@@ -121,6 +137,11 @@ EU Regulation 392/2009 on the liability of carriers of passengers by sea impleme
 The international shipping liability regime consists of multiple interconnected conventions:
 
 **Hague-Visby Rules:** The International Convention for the Unification of Certain Rules of Law Relating to Bills of Lading (Brussels, 1924), as amended by the Visby Protocol (1968) and the SDR Protocol (1979), remains the dominant cargo liability regime. Approximately 90% of world trade by volume is carried under bills of lading governed by the Hague or Hague-Visby Rules.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Maasvlakte_-_luchtfoto_20191024-02.jpg/1280px-Maasvlakte_-_luchtfoto_20191024-02.jpg" alt="The Maasvlakte area of the Port of Rotterdam, Europe's largest port." loading="lazy" />
+<figcaption>The Maasvlakte area of the Port of Rotterdam, Europe's largest port.<span class="credit">Pymouss, <a href="https://commons.wikimedia.org/wiki/File:Maasvlakte_-_luchtfoto_20191024-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Hamburg Rules (1978):** The United Nations Convention on the Carriage of Goods by Sea (Hamburg, 1978) adopted a fault-based liability system more favorable to cargo interests, with higher liability limits. The Rules have been ratified by approximately 35 states but not by the major maritime nations.
 

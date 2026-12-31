@@ -4,7 +4,8 @@ name: "미용 수술 규제: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["의료법", "소비자 보호", "의료 규제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Ministry_of_Health_and_Welfare%28South_Korea%29.JPG/1280px-Ministry_of_Health_and_Welfare%28South_Korea%29.JPG"
+imageCredit: "Minseong Kim, <a href=\"https://commons.wikimedia.org/wiki/File:Ministry_of_Health_and_Welfare(South_Korea).JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cosmetic_surgery"
 lastUpdated: "2026-03-11"
@@ -58,6 +59,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 미국은 미용 수술에 대한 통합된 연방 규제 체계가 없다. 규제는 주 의료면허위원회, FDA(기기 및 주사 제품), FTC(광고)에 분산되어 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Apex_Building%2C_headquarters_of_the_Federal_Trade_Commission%2C_on_Constitution_Avenue_and_7th_Streets_in_Washington%2C_D.C.jpg/1280px-The_Apex_Building%2C_headquarters_of_the_Federal_Trade_Commission%2C_on_Constitution_Avenue_and_7th_Streets_in_Washington%2C_D.C.jpg" alt="워싱턴 D.C.의 연방거래위원회 본부 에이펙스 빌딩" loading="lazy" />
+<figcaption>통일된 연방 체계가 없는 가운데 연방거래위원회(FTC)는 기만적인 미용성형 광고를 단속하고, FDA는 의료기기와 주사제를 규제한다.<span class="credit">Harrison Keely, <a href="https://commons.wikimedia.org/wiki/File:The_Apex_Building,_headquarters_of_the_Federal_Trade_Commission,_on_Constitution_Avenue_and_7th_Streets_in_Washington,_D.C.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **주 의료법:** 각 주는 의료법을 통해 어떤 전문가가 외과 시술을 수행할 수 있는지와 허용된 업무 범위를 정의한다. 보드 인증 성형외과의, 피부과의, 안면성형외과의, 안과성형외과의가 일반적으로 미용 시술을 수행한다. 전문간호사와 의사보조사를 포함한 비의사 시술자로의 미용 시술 확대에 대한 논란이 발생했으며, 주마다 다양한 정책을 채택하고 있다.
 
@@ -117,11 +123,21 @@ lastUpdated: "2026-03-11"
 
 2017년 4월 5일 유럽의회 및 이사회 규정(EU) 2017/745는 유방 보형물, 피부 충전제, 지방 흡입 장비를 포함하는 이식형 미용 기기에 적용된다. MDR은 2021년 5월 26일부터 완전히 적용되며(COVID-19 팬데믹으로 인한 연장 후), 지침 93/42/EEC 및 90/385/EEC를 대체했다. 주요 규정에는 강화된 시판 전 임상 평가, 추적성을 위한 의무적 고유기기식별(UDI), 강화된 인증기관 지정 및 감독, 시판 후 감시 및 경계 요건이 포함된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="스트라스부르 유럽의회 본회의장" loading="lazy" />
+<figcaption>유럽의회와 이사회가 채택한 의료기기규정 2017/745는 유방 보형물과 필러를 포괄하며 2021년 5월 26일부터 전면 적용되고 있다.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **부속서 XVI -- 비의료 목적 기기:** 주목할 점은 MDR이 의료 목적이 없는 특정 제품, 즉 콘택트렌즈, 지방 흡입용 장비, 피부 재생, 문신 제거 또는 제모를 위한 레이저 또는 강력 펄스광 치료 장비로 범위를 확대했다는 것이다. 이는 환자 안전 우려에 의해 촉발된 중요한 확장이었다.
 
 ### 유럽인권재판소
 
 **Csoma v. Romania (사건번호 8759/05, 2013년 1월 15일 판결):** 재판소는 무면허 시술자가 시행한 불법 낙태 후 심각한 합병증을 겪은 여성의 사건을 다루었다. 직접적인 미용 수술 사건은 아니지만, 이 판결은 의료 시술 규제, 환자 안전 보호, 무면허 의료 행위에 대한 책임 보장에 관한 국가 의무의 원칙을 확립했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 재판소는 Csoma v. Romania(2013) 판결에서 의료 시술을 규제하고 환자 안전을 보호하며 무면허 시술자에게 책임을 물을 국가의 의무를 제시했다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Codarcea v. Romania (사건번호 31675/04, 2009년 6월 2일 판결):** 재판소는 환자가 미용 수술로 심각한 외형 손상을 입었고 국내 법 체계가 효과적인 구제 수단을 제공하지 못한 경우에 제8조 위반을 인정했다. 이 사건은 국가가 미용 수술에 대한 적절한 규제 및 책임 메커니즘을 보장할 적극적 의무가 있음을 강조했다.
 

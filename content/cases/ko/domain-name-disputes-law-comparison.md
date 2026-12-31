@@ -4,7 +4,8 @@ name: "도메인 이름 분쟁: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["기술법", "지식재산", "인터넷 거버넌스"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/WIPO_Headquarters_in_Autumn.jpg/1280px-WIPO_Headquarters_in_Autumn.jpg"
+imageCredit: "Emmanuel Berrod, <a href=\"https://commons.wikimedia.org/wiki/File:WIPO_Headquarters_in_Autumn.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Domain_name_dispute"
 lastUpdated: "2026-03-11"
@@ -111,9 +112,19 @@ UDRP는 gTLD 분쟁에 대해 연방 소송보다 빠르고 저렴한 해결을 
 
 **ambiente.de (BGH, 2005년 5월 19일 판결, I ZR 269/02):** BGH는 도메인 이름으로서의 보통명사와 동일한 단어에 대한 상표 사이의 충돌을 다루며, 도메인이 보통명사의 의미로 사용되는 경우 보통명사 도메인이 본질적으로 상표를 침해하지 않는다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="이름을 둘러싼 도메인 분쟁의 기준을 세운 shell.de 판결(2001)의 독일 연방대법원" loading="lazy" />
+<figcaption>이름을 둘러싼 도메인 분쟁의 기준을 세운 shell.de 판결(2001)의 독일 연방대법원<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### DENIC과 .de 도메인
 
 .de 국가코드 최상위 도메인의 레지스트리인 DENIC eG는 이용약관을 통해 분쟁해결 절차를 운영한다. ICANN의 UDRP와 달리, DENIC의 절차는 완전한 행정적 재결이 아니며, 오히려 DENIC은 법원 명령을 수령하면 도메인 이름을 정지한다. 따라서 .de 도메인에 관한 분쟁은 주로 독일 법원을 통해 해결된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Denic_Frankfurt.jpg/1280px-Denic_Frankfurt.jpg" alt="프랑크푸르트의 .de 도메인 등록 관리기관 DENIC" loading="lazy" />
+<figcaption>프랑크푸르트의 .de 도메인 등록 관리기관 DENIC<span class="credit">Joho345, <a href="https://commons.wikimedia.org/wiki/File:Denic_Frankfurt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## ECHR 및 EU
 
@@ -132,6 +143,11 @@ UDRP는 gTLD 분쟁에 대해 연방 소송보다 빠르고 저렴한 해결을 
 
 **통계:** 2025년 현재 WIPO에만 65,000건 이상의 UDRP 사건이 제기되었으며, 120,000개 이상의 도메인 이름이 관련되었다. 판정된 사건 중 약 85%에서 신청인이 승소한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/ICANN_Headquarters.jpg/1280px-ICANN_Headquarters.jpg" alt="1999년 통일 도메인이름 분쟁해결정책(UDRP)을 채택한 ICANN의 로스앤젤레스 본부" loading="lazy" />
+<figcaption>1999년 통일 도메인이름 분쟁해결정책(UDRP)을 채택한 ICANN의 로스앤젤레스 본부<span class="credit">Coolcaesar, <a href="https://commons.wikimedia.org/wiki/File:ICANN_Headquarters.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### WIPO 제2차 인터넷 도메인 이름 절차
 
 제2차 WIPO 인터넷 도메인 이름 절차(2001)는 상표를 넘어 개인 성명, 지리적 표시, 의약 물질의 국제일반명칭(INN), 국제기구의 명칭 등 도메인 이름 문제를 검토하였다. 그 권고는 ICANN에 의해 완전히 이행되지는 않았으나, ccTLD 분쟁해결 정책과 국내 입법에 영향을 미쳤다.
@@ -139,6 +155,11 @@ UDRP는 gTLD 분쟁에 대해 연방 소송보다 빠르고 저렴한 해결을 
 ### EU 상표 규정과 도메인 이름
 
 EU 상표 규정(Regulation (EU) 2017/1001)은 EU 상표 보유자에게 도메인 이름 등록에 대한 것을 포함하여 모든 회원국에서 집행 가능한 권리를 부여한다. Regulation (EU) 2019/517에 따라 EURID가 관리하는 .eu 최상위 도메인은 체코중재법원이 관리하는 UDRP 모델에 기반한 독자적 대안적 분쟁해결 절차를 갖추고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 유럽인권재판소
 

@@ -4,7 +4,8 @@ name: "문서위조: 관할권 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "문서사기", "재산범죄"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/KOR_ePassport.jpg"
+imageCredit: "Globalpasser, <a href=\"https://commons.wikimedia.org/wiki/File:KOR_ePassport.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Forgery"
 lastUpdated: "2026-03-11"
@@ -64,6 +65,11 @@ lastUpdated: "2026-03-11"
 **대법원 2004도5904 판결 (2005) -- "문서"의 범위:** 대법원은 문서위조 규정에서의 "문서" 개념이 사실의 진술 또는 의사의 표시를 구체화하고 특정 작성자에게 귀속될 수 있는 모든 서면 증서로 확장된다고 명확히 하였다. 이 판결은 특정 전자 출력물을 포함하여 법적 거래에서 증거로 기능하는 비전통적 서면 증서까지 문서위조법의 범위를 확대하였다.
 
 **서울중앙지방법원 -- 학위 위조 조직 (2010년대):** 대규모 기소가 위조된 대학 졸업증서와 전문 자격증을 대량 생산한 조직을 대상으로 하였다. 한국의 대학 졸업증서는 공공기관의 문서로 간주되므로, 조직자들은 제225조(공문서 위조)에 따라 유죄 판결을 받았다. 형량은 3년에서 7년의 징역으로, 체계적인 학위 사기가 자격인증 제도에 대한 공적 신뢰를 훼손한다는 법원의 견해를 반영하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원 청사" loading="lazy" />
+<figcaption>서울 서초동의 대법원 청사<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 미국
 
@@ -154,6 +160,11 @@ lastUpdated: "2026-03-11"
 
 **BGH 5 StR 318/19 (2020) -- 조직적 신분증 위조:** 법원은 다수의 EU 회원국에 걸쳐 위조 신분증을 제작하고 배포한 범죄 조직에 제267조 제4항을 적용하였다. 형량은 3년에서 8년의 징역으로, 범죄의 조직적이고 업무적 성격 및 솅겐 지역 내 국경 간 법적 거래의 안전에 대한 위협을 반영하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(BGH)" loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH)<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR 및 EU
 
 ### 유럽인권협약 체계
@@ -209,6 +220,11 @@ lastUpdated: "2026-03-11"
 ### 유로폴 및 유로저스트 조정
 
 유로폴의 유럽중대조직범죄센터(ESOCC)는 문서위조 조직에 대한 국경 간 수사를 조정한다. 유로저스트는 다수의 관할권에 걸친 문서위조 사건, 특히 솅겐 지역 내에서의 위조 신분증 제작 또는 배포에 관한 사건에서 사법 협력을 촉진한다. 유로폴이 발행하는 연례 위협 평가는 문서위조를 EU 내 조직범죄, 테러리즘 및 불법 이민의 핵심 조력자로 일관되게 지목한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/38/Europol_Headquarters%2C_The_Hague%2C_Netherlands_-_20100609.jpg" alt="헤이그의 유로폴 본부" loading="lazy" />
+<figcaption>헤이그의 유로폴 본부<span class="credit">Pikachu., <a href="https://commons.wikimedia.org/wiki/File:Europol_Headquarters,_The_Hague,_Netherlands_-_20100609.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

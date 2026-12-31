@@ -4,7 +4,8 @@ name: "刑事共谋：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "有组织犯罪", "未完成犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Photo by Mr. Kjetil Ree., <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Conspiracy_(criminal)"
 lastUpdated: "2026-03-11"
@@ -46,6 +47,11 @@ lastUpdated: "2026-03-11"
 ### 功能性支配理论（기능적 행위지배）
 
 韩国大法院发展了"功能性行为支配"（기능적 행위지배론）理论，以确定未亲自实施犯罪所有构成要件的人在何种情况下可依据第30条承担共同正犯责任。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="首尔的韩国大法院大楼" loading="lazy" />
+<figcaption>位于首尔的韩国大法院发展出功能性行为支配理论，用以判断参与者何时依《刑法》第30条承担共同正犯责任。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **大法院2004도3212号判决（2004年）：** 法院裁定共同正犯责任要求：(1) 实施犯罪的共同意思（공동의 의사）；(2) 基于共同计划的功能性角色分工；(3) 每个参与者在犯罪执行中作出不可或缺的贡献。
 
@@ -126,6 +132,11 @@ Pinkerton原则受到了包括哥伦比亚大学George Fletcher教授在内的�
 
 联邦宪法法院（Bundesverfassungsgericht）对犯罪组织责任施加了重要限制：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="卡尔斯鲁厄的联邦宪法法院（Bundesverfassungsgericht）" loading="lazy" />
+<figcaption>卡尔斯鲁厄的联邦宪法法院要求根据《基本法》第9条的结社自由，对《刑法典》第129条作狭义解释。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **1961年7月25日联邦宪法法院判决（2 BvR 585/59）：** 法院裁定将组织成员身份定为犯罪必须与《基本法》第9条（结社自由）相容。仅为组织的消极成员不足以构成刑事责任；控方必须证明积极参与或具体支持。
 
 **2003年11月12日联邦宪法法院判决（1 BvR 1316/99）：** 法院强调第129条的范围必须作限缩解释，以避免与结社自由和言论自由（《基本法》第5条）产生冲突。
@@ -142,6 +153,11 @@ Pinkerton原则受到了包括哥伦比亚大学George Fletcher教授在内的�
 ### 欧洲人权法院
 
 欧洲人权法院主要通过三个公约条款处理共谋和组织责任：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡法院在Doorson v. Netherlands案（1996年）中确立了依第6条在有组织犯罪审判中使用匿名证人的条件。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **第6条——公正审判权：** 法院已审查共谋追诉是否符合公正审判保障，特别是关于共谋者陈述的采纳和共同被告的权利。
 

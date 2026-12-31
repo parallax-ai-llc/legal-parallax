@@ -4,7 +4,8 @@ name: "Laws of War: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["International Law", "Military Law", "Humanitarian Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/1864_Geneva_Convention.jpg/1280px-1864_Geneva_Convention.jpg"
+imageCredit: "ICRC, <a href=\"https://commons.wikimedia.org/wiki/File:1864_Geneva_Convention.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Law_of_war"
 lastUpdated: "2026-03-11"
@@ -36,6 +37,11 @@ South Korea acceded to the four Geneva Conventions of 1949 on August 16, 1966, a
 
 The Korean Armistice Agreement, signed on July 27, 1953, suspended active hostilities between the United Nations Command (representing the Republic of Korea and allied forces) and the Korean People's Army and Chinese People's Volunteer Army. The armistice is not a peace treaty, leaving the two Koreas technically in a state of armed conflict. This legal status has implications for the application of IHL: the Geneva Conventions and Additional Protocols theoretically continue to apply to the inter-Korean relationship, and the Demilitarized Zone (비무장지대, DMZ) is governed by the armistice terms. The inter-Korean Basic Agreement of 1991 and subsequent agreements, including the Panmunjom Declaration of 2018, have sought to establish a peace regime but lack the legal character of a formal peace treaty.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b3/General_Clark_signs_the_Korean_Armistice_Agreement.jpg" alt="General Mark W. Clark signs the Korean Armistice Agreement, 27 July 1953" loading="lazy" />
+<figcaption>General Mark W. Clark signs the Korean Armistice Agreement, 27 July 1953.<span class="credit">U.S. Navy, <a href="https://commons.wikimedia.org/wiki/File:General_Clark_signs_the_Korean_Armistice_Agreement.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Vietnam War Responsibility
 
 South Korea deployed approximately 320,000 troops to Vietnam between 1964 and 1973. Allegations of civilian massacres committed by Korean forces, particularly in Phong Nhi and Phong Nhat (1968) and Ha My (1968), have been the subject of Vietnamese civilian claims in Korean courts. In February 2023, a Seoul Central District Court awarded 30 million KRW to a Vietnamese civilian plaintiff, marking the first successful war crimes damages claim against the Korean government for Vietnam War conduct.
@@ -66,6 +72,11 @@ The United States ratified the four Geneva Conventions on August 2, 1955, but ha
 
 In Hamdan v. Rumsfeld, 548 U.S. 557 (2006), the Supreme Court held that the military commissions established by the Bush administration to try detainees at Guantánamo Bay were not properly constituted under the UCMJ or the Geneva Conventions. Critically, the Court held that Common Article 3 of the Geneva Conventions -- which provides minimum humanitarian protections in armed conflicts "not of an international character" -- applied to the conflict with al-Qaeda, rejecting the government's argument that the War on Terror fell entirely outside the Geneva framework.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg/1280px-Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg" alt="Camp Delta at Guantánamo Bay, where detainees faced the military commissions at issue in Hamdan" loading="lazy" />
+<figcaption>Camp Delta at Guantánamo Bay, where detainees faced the military commissions at issue in Hamdan.<span class="credit">Kathleen T. Rhem, <a href="https://commons.wikimedia.org/wiki/File:Camp_Delta,_Guantanamo_Bay,_Cuba.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Key Incidents and Accountability
 
 | Incident | Response |
@@ -89,6 +100,11 @@ Germany ratified the Geneva Conventions on September 3, 1954, and Additional Pro
 
 The September 4, 2009 airstrike near Kunduz, Afghanistan, ordered by German Colonel Georg Klein during the ISAF mission, targeted two fuel tankers captured by Taliban forces. The airstrike killed approximately 142 people, including civilians. The case generated extensive legal proceedings: the Generalbundesanwalt (Federal Prosecutor General) declined to prosecute Klein, finding that he acted within the framework of IHL; parliamentary investigation committees examined the decision-making process; and civil claims were brought in German courts. The BGH ruled in 2016 (III ZR 140/15) that the Amtshaftung framework applied but found no breach of IHL obligations on the facts.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Wrecks_of_the_fuel_tankers_in_the_Kunduz_River_1.jpg/1280px-Wrecks_of_the_fuel_tankers_in_the_Kunduz_River_1.jpg" alt="Wrecks of the fuel tankers in the Kunduz River after the September 2009 airstrike ordered by a German colonel" loading="lazy" />
+<figcaption>Wrecks of the fuel tankers in the Kunduz River after the September 2009 airstrike ordered by a German colonel.<span class="credit">BRFBlake, <a href="https://commons.wikimedia.org/wiki/File:Wrecks_of_the_fuel_tankers_in_the_Kunduz_River_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### German Military Manual
 
 The Humanitäres Völkerrecht in bewaffneten Konflikten -- Handbuch (ZDv 15/2, later renamed to A-2141/1) serves as Germany's IHL military manual. It provides binding rules of engagement and IHL guidance for Bundeswehr personnel deployed in armed conflicts.
@@ -110,6 +126,11 @@ The Humanitäres Völkerrecht in bewaffneten Konflikten -- Handbuch (ZDv 15/2, l
 
 The ECtHR has developed critical jurisprudence on the relationship between international humanitarian law and the European Convention on Human Rights during armed conflict.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights" loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Bankovic and Others v. Belgium and Others (Application No. 52207/99, Grand Chamber Decision of December 12, 2001):** The Grand Chamber declared inadmissible a claim arising from the NATO bombing of the Radio Televizija Srbije building in Belgrade, holding that the ECHR does not apply extraterritorially to military operations unless the state exercises effective control over the area. The decision established a restrictive approach to extraterritorial jurisdiction.
 
 **Al-Skeini and Others v. United Kingdom (Application No. 55721/07, Grand Chamber Judgment of July 7, 2011):** The Grand Chamber expanded the extraterritorial application of the ECHR, holding that the UK was bound by Article 2 (right to life) obligations during its military occupation of southern Iraq. The judgment established that state jurisdiction under Article 1 ECHR could arise from the exercise of physical power and control over individuals (personal model of jurisdiction) or from effective control over territory.
@@ -126,11 +147,21 @@ The EU has adopted guidelines and common positions supporting IHL compliance: th
 
 The International Committee of the Red Cross published its landmark study on Customary International Humanitarian Law in 2005, identifying 161 rules of customary IHL applicable in international and non-international armed conflicts. The study has been influential in domestic and international court proceedings, though some states, including the United States, have contested specific findings.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Red_Cross_headquarters.JPG/1280px-Red_Cross_headquarters.JPG" alt="Headquarters of the International Committee of the Red Cross in Geneva" loading="lazy" />
+<figcaption>Headquarters of the International Committee of the Red Cross in Geneva.<span class="credit">Ypsilon from Finland, <a href="https://commons.wikimedia.org/wiki/File:Red_Cross_headquarters.JPG">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ## Comparative Analysis
 
 ### Treaty Ratification
 
 A significant divergence exists in treaty ratification. Germany and South Korea have ratified both Additional Protocols, while the United States has not, relying instead on the position that many AP I and AP II provisions reflect customary international law binding on all states. The US non-ratification of AP I is primarily related to disagreements over the treatment of guerrilla fighters and national liberation movements.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Original_Geneva_Conventions.jpg/1280px-Original_Geneva_Conventions.jpg" alt="Original documents of the Geneva Conventions on display" loading="lazy" />
+<figcaption>Original documents of the Geneva Conventions on display.<span class="credit">Kevin Quinn, Ohio, US, <a href="https://commons.wikimedia.org/wiki/File:Original_Geneva_Conventions.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### Prosecution Frameworks
 

@@ -4,7 +4,8 @@ name: "음주운전: 관할권 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "교통법", "공공안전"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Transportation_Systems_Center_Staff_Member_Demonstrates_Alcohol_Breath_Analyzer_-_NARA_-_6882631_%28cropped%29.jpg/1280px-Transportation_Systems_Center_Staff_Member_Demonstrates_Alcohol_Breath_Analyzer_-_NARA_-_6882631_%28cropped%29.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Transportation_Systems_Center_Staff_Member_Demonstrates_Alcohol_Breath_Analyzer_-_NARA_-_6882631_(cropped).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Driving_under_the_influence"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-11"
 
 **교통사고처리특례법(특정범죄가중처벌등에관한법률):** 음주운전 사고로 상해가 발생한 경우 운전자는 1~15년 징역 또는 1,000만~3,000만 원 벌금에 처해진다. 음주운전 사고로 사망이 발생한 경우 운전자는 무기징역 또는 최소 3년의 징역에 처해진다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Korean_National_Police_Agency_Building02.jpg/1280px-Korean_National_Police_Agency_Building02.jpg" alt="서울의 경찰청 본청" loading="lazy" />
+<figcaption>서울의 경찰청 본청<span class="credit">Gohsuke Takama, <a href="https://commons.wikimedia.org/wiki/File:Korean_National_Police_Agency_Building02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 윤창호법(2018~2019)
 
 2018년 9월 25일, 22세의 군 복무 중이던 대학생 윤창호가 부산에서 음주운전자에게 보행 중 치여졌다. 46일간 생명유지장치에 의존한 후 윤창호는 뇌사 판정을 받고 사망하였다. 뒤따른 국민적 분노가 한국 국회를 움직여 국가 역사상 가장 중대한 음주운전법 개혁을 시행하게 하였다.
@@ -67,6 +73,11 @@ lastUpdated: "2026-03-11"
 ### 위헌 심사
 
 2025년 12월, 헌법재판소는 3범 음주운전에 대한 가중 처벌의 합헌성을 인정하며, 의무적 최저형이 비례성 원칙을 위반한다는 주장을 기각하였다. 재판소는 처벌의 엄격성이 상습 음주운전자가 야기하는 중대한 위험과 도로 안전에 대한 국가의 절실한 이익에 의해 정당화된다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="음주운전 재범 가중처벌 조항을 여러 차례 심사해 온 헌법재판소" loading="lazy" />
+<figcaption>음주운전 재범 가중처벌 조항을 여러 차례 심사해 온 헌법재판소<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 2026년 입법 변경
 
@@ -109,6 +120,11 @@ lastUpdated: "2026-03-11"
 
 **Missouri v. McNeely, 569 U.S. 141 (2013):** 대법원은 혈중 알코올의 자연적 소멸이 모든 음주운전 사건에서 영장 없는 채혈을 정당화하는 법정 긴급 상황을 구성한다는 주장을 기각하였다. 법원은 긴급 상황의 존재 여부를 판단하기 위해 전체 상황을 고려해야 한다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="Birchfield v. North Dakota(2016)에서 음주운전 체포 후 영장 없는 호흡 측정은 허용하되 혈액 검사는 허용하지 않은 미국 연방대법원" loading="lazy" />
+<figcaption>Birchfield v. North Dakota(2016)에서 음주운전 체포 후 영장 없는 호흡 측정은 허용하되 혈액 검사는 허용하지 않은 미국 연방대법원<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 묵시적 동의법
 
 50개 주 모두 공공 도로에서 자동차를 운행하는 사람은 음주 화학 검사에 묵시적으로 동의한 것이라는 묵시적 동의법을 제정하였다. 그러나 거부에 대한 결과는 상당히 다르다:
@@ -120,6 +136,11 @@ lastUpdated: "2026-03-11"
 ### 시동 잠금 장치
 
 2025년 현재 34개 주가 초범을 포함한 모든 음주운전 유죄 판결에 대해 시동 잠금 장치(IID)를 요구한다. IID는 운전자가 차량 시동 전에 사전 설정된 BAC 기준 이하의 호흡 샘플을 제공하도록 요구한다. 미국도로교통안전국(NHTSA)은 DADSS(안전을 위한 운전자 알코올 감지 시스템) 프로그램을 통해 수동적 알코올 감지 기술을 개발하고 있으며, 이는 2026~2027년까지 모든 신차에서 BAC 검사를 자동화할 수 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Draeger_Interlock_7000.jpg/1280px-Draeger_Interlock_7000.jpg" alt="운전자가 호흡 측정을 통과해야 시동이 걸리게 하는 음주운전 방지장치(시동 잠금장치)" loading="lazy" />
+<figcaption>운전자가 호흡 측정을 통과해야 시동이 걸리게 하는 음주운전 방지장치(시동 잠금장치)<span class="credit">Ninapayan, <a href="https://commons.wikimedia.org/wiki/File:Draeger_Interlock_7000.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 독일
 
@@ -169,6 +190,11 @@ MPU의 불합격률은 약 35~40%로, 면허 회복을 상당한 실질적 장�
 
 **BGH 0.3퍼밀 기준 결정:** 연방대법원은 BAC 0.3퍼밀의 낮은 수준에서도 운전 능력 장애의 구체적 증거가 존재하면 StGB 제316조에 따라 형사 책임이 성립할 수 있다고 확인하였다. 이는 알코올 장애 운전에 대한 잠재적 형사 책임의 하한선을 확립하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="1990년 절대적 운전 불능 기준을 혈중알코올 1.1‰로 정한 독일 연방대법원" loading="lazy" />
+<figcaption>1990년 절대적 운전 불능 기준을 혈중알코올 1.1‰로 정한 독일 연방대법원<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### 전동킥보드 및 자전거 규정
 
 독일 법원은 음주운전 규칙을 전동킥보드에 확장 적용하여 BAC 한도 및 형사 책임 목적상 자동차와 동일하게 취급하였다. 그러나 자전거는 BGH 판례에 의해 확립된 0.16%(1.6퍼밀)의 더 높은 절대적 부적격 기준에 적용된다.
@@ -186,6 +212,11 @@ MPU의 불합격률은 약 35~40%로, 면허 회복을 상당한 실질적 장�
 **제8조 -- 사생활 존중 권리:** BAC에 대한 의무적 혈액 검사는 신체적 완전성과 사생활에 관한 제8조의 보호를 적용할 수 있다. 재판소는 일반적으로 이러한 간섭이 법에 따라 시행되고 비례적인 한, 범죄 예방과 공공 안전 보호를 위해 민주 사회에서 필요한 것으로서 제8조 제2항에 따라 정당화된다고 판시하였다.
 
 **제4의정서 제1조 -- 채무에 대한 구금 금지:** 이 규정은 국가가 음주운전 관련 벌금 미납에 대해 구금형을 부과하는 경우 잠재적으로 관련되나, 재판소는 일반적으로 형사 벌금과 민사 채무를 구분하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 인권궁" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 인권궁<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU 입법 체계
 

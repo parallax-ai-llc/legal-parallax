@@ -4,7 +4,8 @@ name: "Martial Law: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Military Law", "Constitutional Law", "Emergency Powers"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Seoul-National.Assembly-01.jpg/960px-Seoul-National.Assembly-01.jpg"
+imageCredit: "frakorea, <a href=\"https://commons.wikimedia.org/wiki/File:Seoul-National.Assembly-01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Martial_law"
 lastUpdated: "2026-03-11"
@@ -51,6 +52,11 @@ Martial law in South Korea is governed by Articles 77 of the Constitution and th
 
 The declaration of nationwide extraordinary martial law on May 17, 1980, by General Chun Doo-hwan led directly to the Gwangju Democratization Movement (광주민주화운동) of May 18-27, 1980. Military special forces deployed to suppress pro-democracy demonstrations in Gwangju killed an officially acknowledged 163 civilians (with estimates ranging to over 600). The Gwangju massacre became the defining event of South Korea's democratization movement.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/May_18th_Memorial_Monument.jpg" alt="May 18th Memorial Monument in Gwangju" loading="lazy" />
+<figcaption>May 18th Memorial Monument in Gwangju<span class="credit">Salamander724, <a href="https://commons.wikimedia.org/wiki/File:May_18th_Memorial_Monument.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 In 1996, former presidents Chun Doo-hwan and Roh Tae-woo were convicted under the Special Act on the May 18th Democratization Movement (5·18민주화운동 등에 관한 특별법) for their roles in the coup and massacre. Chun was sentenced to death (commuted to life imprisonment) and Roh to 22.5 years imprisonment.
 
 ### December 2024 Martial Law Declaration
@@ -79,6 +85,11 @@ The Supreme Court's most important martial law decision arose from the military 
 - The Constitution operates "equally in war and in peace" and protects "all classes of men, at all times, and under all circumstances"
 - Military tribunals have no jurisdiction over civilians in areas where civil courts are operational
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Lambdin_P._Milligan_-_Men_arraigned_at_Indianapolis_for_treason_-_DPLA_-_e902b917c1e1fb2921a3c2bd597cebe8_%28cropped%29.jpg/960px-Lambdin_P._Milligan_-_Men_arraigned_at_Indianapolis_for_treason_-_DPLA_-_e902b917c1e1fb2921a3c2bd597cebe8_%28cropped%29.jpg" alt="Lambdin P. Milligan, the Indiana civilian at the center of Ex parte Milligan (1866)" loading="lazy" />
+<figcaption>Lambdin P. Milligan, the Indiana civilian at the center of Ex parte Milligan (1866)<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Lambdin_P._Milligan_-_Men_arraigned_at_Indianapolis_for_treason_-_DPLA_-_e902b917c1e1fb2921a3c2bd597cebe8_(cropped).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 Justice Davis, writing for the majority, declared: "Martial law can never exist where the courts are open, and in the proper and unobstructed exercise of their jurisdiction."
 
 ### Historical Applications
@@ -98,6 +109,11 @@ The Posse Comitatus Act (18 U.S.C. Section 1385), enacted in 1878, prohibits the
 ### Legal Framework
 
 Germany's approach to emergency governance was fundamentally shaped by the Weimar Republic's experience, where Article 48 of the Weimar Constitution allowed presidential emergency powers that were instrumentalized by the Nazi regime to establish dictatorship. The Grundgesetz drafters initially omitted emergency provisions entirely, preferring a potential governance gap to the risk of authorizing emergency powers.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstag building in Berlin, seat of the Bundestag" loading="lazy" />
+<figcaption>Reichstag building in Berlin, seat of the Bundestag<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 The Notstandsgesetze (Emergency Acts) were enacted on June 28, 1968, amending the Grundgesetz to add Articles 80a, 87a, 91, and 115a-115l, following intense parliamentary and public debate. The amendments established a graduated system that deliberately avoids the concept of martial law:
 
@@ -131,6 +147,11 @@ Article 15 of the European Convention on Human Rights permits states to derogate
 - Measures must not be inconsistent with other obligations under international law
 - No derogation is permitted from Articles 2 (right to life, except lawful acts of war), 3 (prohibition of torture), 4(1) (prohibition of slavery), and 7 (no punishment without law)
 - The state must inform the Secretary General of the Council of Europe of measures taken and reasons
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights, Strasbourg" loading="lazy" />
+<figcaption>European Court of Human Rights, Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Key ECHR Jurisprudence
 

@@ -4,7 +4,8 @@ name: "罗马法的继受：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法制史", "比较法", "法哲学"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Corpus_Iuris_Civilis_-_Dion%C3%ADsio_Godofredo_-_1583.jpg/1280px-Corpus_Iuris_Civilis_-_Dion%C3%ADsio_Godofredo_-_1583.jpg"
+imageCredit: "IusRomanum, <a href=\"https://commons.wikimedia.org/wiki/File:Corpus_Iuris_Civilis_-_Dion%C3%ADsio_Godofredo_-_1583.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Reception_of_Roman_law"
 lastUpdated: "2026-03-16"
@@ -41,6 +42,11 @@ lastUpdated: "2026-03-16"
 2. **《学说汇纂》（Digesta/Pandectae）**（533年）：从古典法学家著作中摘编的文选，编为50卷——最重要和最有影响力的部分。
 3. **《法学阶梯》**（533年）：以盖尤斯二世纪《法学阶梯》为基础编写的入门教科书，面向法学生。
 4. **《新律》**（534-565年）：优士丁尼在法典编纂后颁布的新法律（constitutiones）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg/1280px-Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg" alt="拉文纳圣维塔莱教堂马赛克中的查士丁尼一世。" loading="lazy" />
+<figcaption>拉文纳圣维塔莱教堂马赛克中的查士丁尼一世。<span class="credit">Petar Milošević, <a href="https://commons.wikimedia.org/wiki/File:Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_(Ravenna).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 仅《学说汇纂》就包含了约9,000段来自39位法学家、跨越五个世纪的摘录——这一知识成就在世界历史上的范围和影响力方面可与任何汇编媲美。
 
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-16"
 
 奥斯曼帝国与欧洲（最终源自罗马的）法律的交流代表了一种独特的法律继受形式。《美杰勒法典》（*Majallat al-Ahkam al-'Adliyya*，1869-1876年），由Ahmed Cevdet Pasha起草，以欧洲式法典的形式将哈纳菲学派的商法和民法编纂为1,851条。虽然实体内容取自伊斯兰法学，但其形式——编号条文的系统化法典编纂——借鉴了欧洲（特别是法国）的模式，而这些模式本身就是罗马法传统的产物。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Ahmed_Cevdet_Pasha.jpg" alt="主持编纂奥斯曼《马雅拉》法典的艾哈迈德·杰夫代特帕夏。" loading="lazy" />
+<figcaption>主持编纂奥斯曼《马雅拉》法典的艾哈迈德·杰夫代特帕夏。<span class="credit">Osman Nuri, <a href="https://commons.wikimedia.org/wiki/File:Ahmed_Cevdet_Pasha.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 奥斯曼帝国继承国家随后采用欧洲式法典——《土耳其民法典》（1926年，以瑞士ZGB为蓝本）、《埃及民法典》（1948年，由'Abd al-Razzaq al-Sanhuri起草，结合了伊斯兰法和法国的影响）以及《伊拉克民法典》（1951年，同样是Sanhuri的作品）——代表了源自罗马法的法律概念向伊斯兰法律体系的直接继受。
 
 ## 中世纪欧洲传统
@@ -90,11 +101,21 @@ lastUpdated: "2026-03-16"
 
 十一世纪末在博洛尼亚重新发现和系统研究《学说汇纂》是欧洲历史上最重要的知识事件之一。传统的创始人物是伊尔内留斯（约1050年-1125年之后），据说他通过开始对优士丁尼文本进行系统讲授"点亮了法律之灯"（lucerna iuris）。博洛尼亚大学——欧洲第一所大学——直接起源于罗马法的研究，法学院始终是其知识中心。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Luigi_Serra_-_Irnerio_che_glossa_le_antiche_leggi.jpg/1280px-Luigi_Serra_-_Irnerio_che_glossa_le_antiche_leggi.jpg" alt="在博洛尼亚为古代法律作注的伊尔内留斯（路易吉·塞拉绘）。" loading="lazy" />
+<figcaption>在博洛尼亚为古代法律作注的伊尔内留斯（路易吉·塞拉绘）。<span class="credit">Luigi Serra, <a href="https://commons.wikimedia.org/wiki/File:Luigi_Serra_-_Irnerio_che_glossa_le_antiche_leggi.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 注释法学派发展了一种独特的文本分析方法：注释（glossa），即在优士丁尼文本中解释某个词、短语或段落的边注或行间注释。经过一个多世纪积累的注释工作，博洛尼亚学者们产出了大量的评注著作。阿库修斯（约1182-1263年）在其《普通注释》（约1230年）中编纂了权威综合，汇集和调和了所有主要前辈的注释，形成了标准评注。《普通注释》变得如此权威，以至于产生了这样的原则："注释不承认的，法院也不承认"（quidquid non agnoscit glossa, non agnoscit curia）。
 
 ### 评注法学派与共同法
 
 评注法学派（后注释法学派），主要活跃于十三世纪末至十五世纪，将罗马法从学术研究对象转变为适用于当代争议的现行法律体系。决定性人物是巴尔多禄（Bartolus de Saxoferrato，1313-1357年），他的影响如此之大，以至于产生了这样的格言："不是巴尔多禄学派的人就不是法学家"（nemo jurista nisi Bartolista）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Bildnis_des_Accursius.jpg/1280px-Bildnis_des_Accursius.jpg" alt="《标准注释》（Glossa ordinaria）的作者阿库修斯。" loading="lazy" />
+<figcaption>《标准注释》（Glossa ordinaria）的作者阿库修斯。<span class="credit">Cristofano dell'Altissimo, <a href="https://commons.wikimedia.org/wiki/File:Bildnis_des_Accursius.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 巴尔多禄的方法不是单纯的文本释义，而是从罗马法原则到当代问题的系统推理。他将罗马法适用于罗马人所不知的问题——法人（universitates）的法律人格、法律冲突（他实际上创立了这一领域）、意大利城邦的法律地位以及暴政的正当性。巴尔杜斯（Baldus de Ubaldis，1327-1400年），巴尔多禄最杰出的学生，进一步扩展了这一工作，产出了涵盖当代公法和私法几乎所有方面的综合评注著作。
 
@@ -121,6 +142,11 @@ lastUpdated: "2026-03-16"
 ### 学说汇纂学
 
 十九世纪德国的学说汇纂学（Pandektenwissenschaft）代表了继受的最后也是最精密的阶段。弗里德里希·卡尔·冯·萨维尼（1779-1861年），历史法学派的创始人，在《论当代立法和法学的使命》（*Vom Beruf unserer Zeit für Gesetzgebung und Rechtswissenschaft*，1814年）中主张法律是民族精神（Volksgeist）的有机产物，而非立法意志的产物。萨维尼反对过早的法典编纂，主张通过对继受的罗马法传统的学术分析来继续发展法律。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Friedrich_Carl_von_Savigny_02.jpg" alt="历史法学派的创始人弗里德里希·卡尔·冯·萨维尼。" loading="lazy" />
+<figcaption>历史法学派的创始人弗里德里希·卡尔·冯·萨维尼。<span class="credit">Franz Krüger, <a href="https://commons.wikimedia.org/wiki/File:Friedrich_Carl_von_Savigny_02.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 格奥尔格·弗里德里希·普赫塔（1798-1846年）将萨维尼的方法发展为正式的"概念谱系学"（Begriffsgenealogie），将罗马法系统化为抽象法律概念的层级体系。贝恩哈德·温德沙伊德（1817-1892年）在其宏伟的《学说汇纂法教科书》（*Lehrbuch des Pandektenrechts*，1862-70年）中，对作为活态抽象原则体系的罗马私法进行了权威的系统化论述。温德沙伊德的著作直接影响了《德国民法典》（BGB，1900年）的起草，BGB的五编结构（总则、债法、物权法、亲属法、继承法）反映了学说汇纂学的体系。
 
@@ -156,6 +182,11 @@ lastUpdated: "2026-03-16"
 罗马法的继受以根本性的方式塑造了现代法律世界：
 
 **大陆法系传统**：大陆欧洲、拉丁美洲、非洲和亚洲大部分地区以及魁北克和路易斯安那的民法体系都直接或间接地是罗马法继受的产物。现代民法的概念框架——物权和债权的区分、合同类型学、法律人格概念、私法按人、物和诉讼的系统化编排——源自继受的罗马法传统。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Speyer%2C_Historical_Museum_of_the_Palatinate_-_Code_civil_des_Fran%C3%A7ais.jpg/1280px-Speyer%2C_Historical_Museum_of_the_Palatinate_-_Code_civil_des_Fran%C3%A7ais.jpg" alt="1804年《法国民法典》的早期版本。" loading="lazy" />
+<figcaption>1804年《法国民法典》的早期版本。<span class="credit">DerHexer, <a href="https://commons.wikimedia.org/wiki/File:Speyer,_Historical_Museum_of_the_Palatinate_-_Code_civil_des_Fran%C3%A7ais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **法学教育**：现代法学院及其按抽象法律范畴组织的系统化课程，是中世纪大学研究罗马法的产物。克里斯托弗·哥伦布斯·兰德尔于1870年代在哈佛大学发展的案例教学法，虽然具有鲜明的普通法风格，但与经院学派从分析特定权威中推导一般原则的抱负一脉相承。
 

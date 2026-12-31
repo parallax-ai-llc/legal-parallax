@@ -4,7 +4,8 @@ name: "Réglementation contre l'écoblanchiment : Comparaison internationale"
 date: "2026-03-16"
 nationality: "Mondial"
 occupation: ["Analyse juridique", "Droit comparé", "Protection des consommateurs"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Greenwashing_%284157080569%29.jpg/1280px-Greenwashing_%284157080569%29.jpg"
+imageCredit: "Johan Eklund, <a href=\"https://commons.wikimedia.org/wiki/File:Greenwashing_(4157080569).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Greenwashing"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ La réglementation contre l'écoblanchiment -- l'ensemble du droit visant à pr�
 ### Cadre juridique
 
 Le régime anti-écoblanchiment de la Corée du Sud fonctionne à travers une combinaison de lois de protection des consommateurs, environnementales et de régulation financière. La loi sur l'étiquetage et la publicité loyaux (표시·광고의 공정화에 관한 법률) constitue l'instrument principal, interdisant la publicité fausse ou exagérée, la publicité trompeuse et la publicité comparative déloyale dans tous les secteurs.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="La Commission coréenne de la concurrence (KFTC) au complexe gouvernemental de Sejong." loading="lazy" />
+<figcaption>La Commission coréenne de la concurrence (KFTC) au complexe gouvernemental de Sejong.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Application par la KFTC
 
@@ -60,6 +66,11 @@ La FSC et la FSS ont publié des lignes directrices sur les divulgations liées 
 ### Cadre juridique
 
 Les États-Unis traitent l'écoblanchiment par le droit général de la protection des consommateurs et de la publicité plutôt que par une législation dédiée aux allégations écologiques. La Section 5 du Federal Trade Commission Act (15 U.S.C. Section 45) interdit de manière large les « actes ou pratiques déloyaux ou trompeurs dans ou affectant le commerce », fournissant la base juridique de l'application par la FTC contre les allégations environnementales trompeuses.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="Le siège de la Federal Trade Commission (Apex Building) à Washington." loading="lazy" />
+<figcaption>Le siège de la Federal Trade Commission (Apex Building) à Washington.<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### FTC Green Guides (16 C.F.R. Part 260)
 
@@ -98,6 +109,11 @@ Les procureurs généraux des États sont devenus de plus en plus actifs dans l'
 ### Cadre juridique
 
 L'application anti-écoblanchiment de l'Allemagne fonctionne principalement par le Gesetz gegen den unlauteren Wettbewerb (UWG, loi contre la concurrence déloyale), qui interdit les pratiques commerciales trompeuses (Section 5 UWG) et fournit des mécanismes robustes d'application privée permettant aux concurrents, associations professionnelles et organisations de consommateurs de demander des injonctions et des dommages-intérêts.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="La Cour fédérale de justice (BGH), plus haute juridiction civile et pénale d’Allemagne, à Karlsruhe." loading="lazy" />
+<figcaption>La Cour fédérale de justice (BGH), plus haute juridiction civile et pénale d’Allemagne, à Karlsruhe.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Jurisprudence UWG en matière d'écoblanchiment
 
@@ -141,6 +157,11 @@ La directive d'autonomisation des consommateurs pour la transition écologique (
 - Formuler une allégation environnementale générique sans performance environnementale excellente reconnue ou conformité à des critères environnementaux
 - Formuler une allégation environnementale portant sur l'ensemble du produit alors qu'elle ne concerne en réalité qu'un certain aspect
 - Alléguer un impact environnemental neutre/réduit/positif en carbone fondé sur des mécanismes de compensation
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="L’hémicycle du Parlement européen à Strasbourg." loading="lazy" />
+<figcaption>L’hémicycle du Parlement européen à Strasbourg.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Actions trompeuses renforcées (Article 6) :**
 - Allégations environnementales ou sociales non étayées

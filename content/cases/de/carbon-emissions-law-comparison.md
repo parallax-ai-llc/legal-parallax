@@ -4,7 +4,8 @@ name: "Regulierung von CO2-Emissionen: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Umweltrecht", "Klimapolitik", "Emissionshandel"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Kraftwerk_Neurath_-_Bestandskraftwerk_03.JPG/1280px-Kraftwerk_Neurath_-_Bestandskraftwerk_03.JPG"
+imageCredit: "Tetris L, <a href=\"https://commons.wikimedia.org/wiki/File:Kraftwerk_Neurath_-_Bestandskraftwerk_03.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carbon_emission_trading"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Die Regulierung von CO2-Emissionen -- der rechtliche Rahmen für die Freisetzung
 ### Rechtsrahmen
 
 Südkoreas CO2-Emissionsregulierung operiert über zwei primäre Gesetze: das Rahmengesetz über Klimaneutralität und grünes Wachstum (탄소중립·녹색성장 기본법, das "Klimaneutralitätsgesetz"), erlassen im September 2021 und gültig ab März 2022, das den übergreifenden klimapolitischen Rahmen und das Netto-Null-Ziel 2050 festlegt; und das Gesetz über die Zuteilung und den Handel mit Treibhausgasemissionsrechten (온실가스 배출권의 할당 및 거래에 관한 법률), das das K-ETS seit 2015 regelt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/2025.11-555-411ap1_Korea_East-West_Power_Dangjin_Thermal_Power_Plant%40Dangjin%28South_Chungcheong_Prv%29%2CKR_tue11nov2025-1101h_UTC%2B9%28KST%29.jpg/1280px-2025.11-555-411ap1_Korea_East-West_Power_Dangjin_Thermal_Power_Plant%40Dangjin%28South_Chungcheong_Prv%29%2CKR_tue11nov2025-1101h_UTC%2B9%28KST%29.jpg" alt="Kohlekraftwerk Dangjin in der Provinz Süd-Chungcheong, Südkorea" loading="lazy" />
+<figcaption>Große Kohlekraftwerke wie Dangjin gehören zu den Anlagen, die unter das K-ETS und das Netto-Null-Ziel 2050 des Kohlenstoffneutralitätsgesetzes fallen.<span class="credit">Rik Schuiling / TropCrop-TCS, <a href="https://commons.wikimedia.org/wiki/File:2025.11-555-411ap1_Korea_East-West_Power_Dangjin_Thermal_Power_Plant%40Dangjin(South_Chungcheong_Prv),KR_tue11nov2025-1101h_UTC%2B9(KST).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### K-ETS-Struktur
 
@@ -59,6 +65,11 @@ Die Vereinigten Staaten behandeln CO2-Emissionen primär durch regulatorische Ma
 ### Massachusetts v. EPA, 549 U.S. 497 (2007)
 
 Der Supreme Court entschied 5-4, dass Treibhausgase, einschließlich CO2, "Luftschadstoffe" nach dem Clean Air Act sind und dass die EPA die Befugnis -- und tatsächlich die Verpflichtung -- hat, sie zu regulieren, wenn sie feststellt, dass sie die öffentliche Gesundheit oder das Wohlergehen gefährden. Die EPA gab daraufhin 2009 eine Gefährdungsfeststellung heraus, die die rechtliche Grundlage für die THG-Regulierung schuf.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Gebäude des Supreme Court der Vereinigten Staaten in der Abenddämmerung" loading="lazy" />
+<figcaption>Der Supreme Court stufte Treibhausgase in Massachusetts v. EPA (2007) als Luftschadstoffe ein und begrenzte in West Virginia v. EPA (2022) die Befugnisse der EPA im Stromsektor.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### West Virginia v. EPA, 597 U.S. 697 (2022)
 
@@ -111,11 +122,21 @@ Ursprünglich am 12. Dezember 2019 erlassen, legte das Klimaschutzgesetz (KSG) r
 
 Das BVerfG-Urteil vom 24. März 2021 stellte fest, dass Artikel 20a des Grundgesetzes -- die Verpflichtung des Staates zum Schutz der natürlichen Lebensgrundlagen -- eine "intertemporale Freiheitssicherung" generiert. Unzureichendes kurzfristiges Klimahandeln verletzt die Grundrechte künftiger Generationen, indem es spätere drastischere Beschränkungen erforderlich macht. Diese Entscheidung wurde international als Meilenstein in der Klimalitigation zitiert.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Gebäude des Bundesverfassungsgerichts in Karlsruhe" loading="lazy" />
+<figcaption>Das Bundesverfassungsgericht in Karlsruhe entschied am 24. März 2021, dass das Klimaschutzgesetz die Freiheitsrechte künftiger Generationen nicht ausreichend sicherte.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## EGMR & EU
 
 ### EU-Emissionshandelssystem (EU-EHS)
 
 Das EU-EHS, eingerichtet durch die Richtlinie 2003/87/EG, ist das weltweit erste und größte internationale Emissionshandelssystem:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Wind_turbines_and_lignite_power_plants_Germany_2019-09-10.jpg/1280px-Wind_turbines_and_lignite_power_plants_Germany_2019-09-10.jpg" alt="Windräder vor Braunkohlekraftwerken im Westen Deutschlands" loading="lazy" />
+<figcaption>Kraftwerke wie diese Braunkohleanlagen im Rheinland müssen nach der Richtlinie 2003/87/EG für jede ausgestoßene Tonne CO2 EU-ETS-Zertifikate abgeben.<span class="credit">GeroO / erftstadtwiki.de, <a href="https://commons.wikimedia.org/wiki/File:Wind_turbines_and_lignite_power_plants_Germany_2019-09-10.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Phase 4 (2021-2030):** Nach dem Reformpaket "Fit for 55" wird die EU-EHS-Obergrenze mit einem jährlichen linearen Reduktionsfaktor von 4,3 Prozent (erhöht von 2,2 Prozent) reduziert, mit dem Ziel einer 62-prozentigen Reduktion der erfassten Emissionen bis 2030 gegenüber dem Stand von 2005. Die kostenlose Zuteilung wird für CBAM-erfasste Sektoren ausgelaufen.
 
@@ -141,6 +162,11 @@ Das Europäische Klimagesetz legt ein rechtlich verbindliches Ziel der Netto-Nul
 ### EGMR-Klimalitigation
 
 **KlimaSeniorinnen v. Schweiz (Beschwerde Nr. 53600/20, Große Kammer, 2024):** In einem wegweisenden Urteil vom 9. April 2024 stellte die Große Kammer des EGMR fest, dass die Schweiz Artikel 8 (Recht auf Privat- und Familienleben) verletzt hatte, indem sie keine angemessenen Maßnahmen zur Bekämpfung des Klimawandels ergriffen hatte. Das Gericht stellte fest, dass die Staaten positive Verpflichtungen nach Artikel 8 haben, Vorschriften und Maßnahmen zu erlassen und umzusetzen, die in der Lage sind, bestehende und potenziell irreversible künftige Auswirkungen des Klimawandels zu mildern.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Im Fall KlimaSeniorinnen gegen Schweiz stellte die Große Kammer in Straßburg am 9. April 2024 fest, dass unzureichender Klimaschutz Artikel 8 verletzt.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

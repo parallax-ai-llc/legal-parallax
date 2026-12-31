@@ -4,7 +4,8 @@ name: "गर्भपात: एक अंतर-न्यायक्षेत
 date: "2026-03-11"
 nationality: "तुलनात्मक"
 occupation: ["आपराधिक कानून", "प्रजनन अधिकार", "संवैधानिक कानून"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Protests_in_front_of_SCOTUS_after_Dobbs_-_2022-06-24.jpg/1280px-Protests_in_front_of_SCOTUS_after_Dobbs_-_2022-06-24.jpg"
+imageCredit: "John Brighenti, <a href=\"https://commons.wikimedia.org/wiki/File:Protests_in_front_of_SCOTUS_after_Dobbs_-_2022-06-24.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abortion_law"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ lastUpdated: "2026-03-11"
 - **अनुच्छेद 270 (चिकित्सक द्वारा गर्भपात):** महिला की सहमति से गर्भपात करने वाले चिकित्सक, दाई, फार्मासिस्ट, या समान चिकित्सा पेशेवर को दो वर्ष तक के कारावास का सामना करना पड़ता था। इसके अतिरिक्त, चिकित्सा पेशेवर का लाइसेंस सात वर्ष तक निलंबित किया जा सकता था।
 
 **मातृ एवं शिशु स्वास्थ्य अधिनियम** (모자보건법, 1973) ने गर्भपात की अनुमति देने वाले संकीर्ण अपवाद प्रदान किए: (1) माता-पिता की वंशानुगत या संक्रामक बीमारी; (2) बलात्कार या अनाचार; (3) माता के स्वास्थ्य के लिए गंभीर खतरा; और (4) गर्भावस्था जो कानूनी या नैतिक रूप से अन्यायोचित होगी। हालांकि, व्यवहार में, इन अपवादों की संकीर्ण व्याख्या की गई, और अवैध गर्भपात व्यापक थे -- सरकारी आंकड़ों (2011) के अनुसार वार्षिक अनुमानित 169,000।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="सियोल के जोंगनो-गु में स्थित कोरिया का संवैधानिक न्यायालय।" loading="lazy" />
+<figcaption>सियोल के जोंगनो-गु में स्थित कोरिया का संवैधानिक न्यायालय।<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### संवैधानिक न्यायालय निर्णय (2019)
 
@@ -73,6 +79,11 @@ Human Rights Watch ने जून 2024 में रिपोर्ट कि�
 ### कानूनी ढांचा
 
 संयुक्त राज्य अमेरिका में गर्भपात का कानूनी परिदृश्य **24 जून, 2022** को मौलिक रूप से पुनर्गठित हुआ, जब सर्वोच्च न्यायालय ने **Dobbs v. Jackson Women's Health Organization** (597 U.S. 215) में अपना निर्णय जारी किया। 6-3 बहुमत के लिए लिखते हुए, न्यायमूर्ति Samuel Alito ने माना कि संविधान गर्भपात का अधिकार प्रदान नहीं करता है, **Roe v. Wade** (410 U.S. 113, 1973) और **Planned Parenthood of Southeastern Pennsylvania v. Casey** (505 U.S. 833, 1992) दोनों को पलटते हुए। निर्णय ने गर्भपात विनियमन को पूरी तरह से राज्य स्तर पर राजनीतिक प्रक्रिया को लौटा दिया।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Protest_against_Supreme_Court_overturning_Roe_v_Wade_%2852048893903%29.jpg/1280px-Protest_against_Supreme_Court_overturning_Roe_v_Wade_%2852048893903%29.jpg" alt="2022 में सर्वोच्च न्यायालय द्वारा रो बनाम वेड पलटे जाने के बाद मिनेसोटा के सेंट पॉल में गर्भपात-अधिकार विरोध प्रदर्शन।" loading="lazy" />
+<figcaption>2022 में सर्वोच्च न्यायालय द्वारा रो बनाम वेड पलटे जाने के बाद मिनेसोटा के सेंट पॉल में गर्भपात-अधिकार विरोध प्रदर्शन।<span class="credit">Fibonacci Blue from Minnesota, USA, <a href="https://commons.wikimedia.org/wiki/File:Protest_against_Supreme_Court_overturning_Roe_v_Wade_(52048893903).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### Dobbs-पूर्व ढांचा
 
@@ -120,6 +131,11 @@ Florida (6 सप्ताह), Georgia (6 सप्ताह, मुकदम�
 ### कानूनी ढांचा
 
 जर्मनी गर्भपात के लिए विश्व के सबसे विशिष्ट विनियामक दृष्टिकोणों में से एक बनाए रखता है: गर्भपात औपचारिक रूप से एक आपराधिक अपराध है, लेकिन निर्दिष्ट शर्तों के तहत गैर-दंडनीय बनाया गया है। यह विरोधाभासी ढांचा -- "अवैध लेकिन दंडनीय नहीं" (rechtswidrig aber straffrei) -- जर्मन दंड संहिता (Strafgesetzbuch, StGB) और गर्भावस्था संघर्ष अधिनियम (Schwangerschaftskonfliktgesetz, SchKG) के परस्पर प्रभाव से उभरता है।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="कार्ल्सरूहे में जर्मनी के संघीय संवैधानिक न्यायालय का पुस्तकालय और न्यायकक्ष।" loading="lazy" />
+<figcaption>कार्ल्सरूहे में जर्मनी के संघीय संवैधानिक न्यायालय का पुस्तकालय और न्यायकक्ष।<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **धारा 218 StGB (गर्भपात):** पैराग्राफ 1 प्रावधान करता है कि जो कोई गर्भावस्था समाप्त करता है वह तीन वर्ष तक के कारावास या जुर्माने से दंडनीय है। विशेष रूप से गंभीर मामलों में, दंड पांच वर्ष तक के कारावास तक बढ़ जाता है। गर्भवती महिला को स्वयं एक वर्ष तक के कारावास या जुर्माने का सामना करना पड़ता है।
 
@@ -174,6 +190,11 @@ Florida (6 सप्ताह), Georgia (6 सप्ताह, मुकदम�
 ### यूरोपीय मानवाधिकार कन्वेंशन
 
 यूरोपीय मानवाधिकार न्यायालय (ECtHR) ने ऐतिहासिक मामलों की एक श्रृंखला के माध्यम से गर्भपात को संबोधित किया है लेकिन कन्वेंशन के तहत गर्भपात के स्वायत्त अधिकार को मान्यता देने से लगातार परहेज किया है। न्यायालय का दृष्टिकोण **प्रशंसा के मार्जिन** के सिद्धांत पर आधारित है, जो सदस्य राज्यों को गर्भवती महिला के अधिकारों को संभावित जीवन की रक्षा में हितों के विरुद्ध संतुलित करने में व्यापक विवेकाधिकार प्रदान करता है।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="स्ट्रासबर्ग में यूरोपीय मानवाधिकार न्यायालय का मानवाधिकार भवन।" loading="lazy" />
+<figcaption>स्ट्रासबर्ग में यूरोपीय मानवाधिकार न्यायालय का मानवाधिकार भवन।<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### प्रमुख ECHR मामले
 

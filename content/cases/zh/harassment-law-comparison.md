@@ -4,7 +4,8 @@ name: "骚扰：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "劳动法", "民权"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/ILO_building_in_Geneva_with_Sunset_and_Sal%C3%A8ve.JPG"
+imageCredit: "Biosthmors, <a href=\"https://commons.wikimedia.org/wiki/File:ILO_building_in_Geneva_with_Sunset_and_Sal%C3%A8ve.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Harassment"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ lastUpdated: "2026-03-11"
 
 **梁镇虎案（2018年）：**一家网络托管公司董事长因系统性虐待员工（包括人身攻击和强迫侮辱）而被逮捕。该案进一步证明了职场骚扰立法的必要性。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Boeing_747-8I_Korean_Air.jpg/1280px-Boeing_747-8I_Korean_Air.jpg" alt="大韩航空客机。2014年的“坚果返航”事件使“甲质”成为韩国社会焦点。" loading="lazy" />
+<figcaption>大韩航空客机。2014年的“坚果返航”事件使“甲质”成为韩国社会焦点。<span class="credit">Ziongarage, <a href="https://commons.wikimedia.org/wiki/File:Boeing_747-8I_Korean_Air.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 网络骚扰
 
 韩国通过以下途径处理网络骚扰：
@@ -93,6 +99,11 @@ lastUpdated: "2026-03-11"
 **Burlington Industries v. Ellerth, 524 U.S. 742（1998年）和Faragher v. City of Boca Raton, 524 U.S. 775（1998年）：**法院确立了雇主责任的双重标准：
 - 骚扰导致实质性就业行为时：雇主承担严格责任
 - 无实质性行为时：雇主承担责任，除非其证明（1）已采取合理注意以防止和纠正骚扰，且（2）雇员未合理利用预防或纠正机会
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg/1280px-Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg" alt="林登·约翰逊总统签署1964年《民权法案》，其第七章是美国职场骚扰法的基础。" loading="lazy" />
+<figcaption>林登·约翰逊总统签署1964年《民权法案》，其第七章是美国职场骚扰法的基础。<span class="credit">Cecil Stoughton, White House Press Office (WHPO), <a href="https://commons.wikimedia.org/wiki/File:Lyndon_Johnson_signing_Civil_Rights_Act,_July_2,_1964.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 刑事骚扰
 
@@ -129,6 +140,11 @@ lastUpdated: "2026-03-11"
 
 **第12条——雇主义务：**雇主须采取措施保护雇员免受骚扰，包括预防措施、培训和投诉机制。不作为可导致根据AGG第15条承担损害赔偿责任。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="2006年通过《一般平等待遇法》的联邦议院所在地——柏林国会大厦。" loading="lazy" />
+<figcaption>2006年通过《一般平等待遇法》的联邦议院所在地——柏林国会大厦。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 刑事条款
 
 **《刑法典》第185条——侮辱（Beleidigung）：**"侮辱应处两年以下有期徒刑或罚金。"该条涵盖言语辱骂、猥亵手势和其他针对个人尊严的行为。
@@ -164,6 +180,11 @@ lastUpdated: "2026-03-11"
 **第8条——私人生活：**影响个人心理完整性的骚扰触及第8条。
 
 **Söderman v. Sweden（申诉号5786/08，大审判庭2013年11月12日判决）：**大审判庭裁定国家在第8条下负有积极义务保护个人免受私人方的侵害，包括通过有效的刑法骚扰救济。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 欧盟反骚扰框架
 

@@ -4,7 +4,8 @@ name: "Divine Right and Sacred Kingship: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Constitutional Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Louis_XIV_of_France.jpg/1280px-Louis_XIV_of_France.jpg"
+imageCredit: "Hyacinthe Rigaud, <a href=\"https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Divine_right_of_kings"
 lastUpdated: "2026-03-16"
@@ -36,6 +37,11 @@ The legal implications of this divine commission were profound. The prologue to 
 
 The distinction between the Sumerian ensi (city governor, literally "lord of the plow") and lugal ("great man," king) carried significant constitutional implications. The ensi governed a single city as steward of its patron deity, holding the city's lands in trust for the god. The lugal exercised broader sovereign authority, often over multiple cities. The transition from ensi to lugal governance, documented in the reforms of Urukagina of Lagash (ca. 2350 BCE), involved an expansion of royal legal authority that Urukagina justified by claiming a direct commission from Ningirsu to "restore the ordinances of former times" -- an early example of divine authorization for legal reform.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG/1280px-P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG" alt="The relief atop the Hammurabi stele shows the king receiving authority from the sun god Shamash." loading="lazy" />
+<figcaption>The relief atop the Hammurabi stele shows the king receiving authority from the sun god Shamash.<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### Egyptian Pharaonic Divinity
 
 Egypt developed the most absolute form of divine kingship in the ancient world. Unlike Mesopotamian rulers, who served as stewards of the gods, the pharaoh was himself divine -- the living embodiment of Horus, son of Ra, and upon death identified with Osiris. This theology was not metaphorical but constituted the foundational constitutional principle of Egyptian law and governance. The Pyramid Texts (ca. 2400-2300 BCE), the oldest surviving body of Egyptian religious literature, articulate the king's divine nature in explicit juridical terms: the pharaoh is "the Great God" (ntr aa), whose word is law because it is the utterance of divinity itself.
@@ -59,6 +65,11 @@ The transformation of Roman political theology under the Principate created a ne
 The legal doctrine that crystallized imperial sovereignty was the lex regia, referred to by Ulpian (Digest 1.4.1): "What the emperor has decided has the force of law, since by the lex regia, which was enacted concerning his imperium, the people transferred to him and upon him all their power and authority" (Quod principi placuit legis habet vigorem, cum lege regia, quae de imperio eius lata est, populus ei et in eum omne suum imperium et potestatem concessit). This formulation simultaneously grounded imperial authority in popular delegation and rendered it absolute in practice.
 
 The post-Constantinian transformation fused imperial authority with Christian theology. Eusebius of Caesarea's Vita Constantini (ca. 337 CE) presented the Christian emperor as God's vicegerent on earth, ruling the earthly empire as a mirror of God's heavenly kingdom. Justinian I (r. 527-565 CE) carried this synthesis to its logical conclusion in the Corpus Juris Civilis. Novel 6 (535 CE) declared the priesthood and the empire to be "the two greatest gifts of God to men," while the Institutes (I.2.6) affirmed that the emperor's legislative will carried the force of law because the people had transferred all authority to him through the lex regia. The Digest's compilation preserved and systematized these doctrines, creating the textual foundation upon which medieval and early modern theories of sovereignty would be constructed.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Statue-Augustus.jpg/1280px-Statue-Augustus.jpg" alt="The Augustus of Prima Porta, statue of Rome's first emperor (Vatican Museums)." loading="lazy" />
+<figcaption>The Augustus of Prima Porta, statue of Rome's first emperor (Vatican Museums).<span class="credit">Till Niermann, <a href="https://commons.wikimedia.org/wiki/File:Statue-Augustus.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## East Asian Law
 
@@ -106,6 +117,11 @@ The full-blown doctrine of divine right emerged in the sixteenth and seventeenth
 
 The French theorist Jacques-Bénigne Bossuet articulated the most systematic statement of divine right in Politique tirée des propres paroles de l'Écriture Sainte (Politics Drawn from the Very Words of Holy Scripture, published posthumously in 1709). Bossuet argued from Scripture that royal authority was sacred (the king is "the minister of God"), paternal (modeled on the authority of the father), absolute (not subject to any earthly tribunal), and subject to reason (the king must govern according to law and justice). The apparent contradiction between absolute authority and rational constraint was resolved by Bossuet's distinction between arbitrary government (which is illegitimate) and absolute government (which is unlimited in jurisdiction but governed by reason and divine law).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/James_I_of_England_by_Daniel_Mytens.jpg/1280px-James_I_of_England_by_Daniel_Mytens.jpg" alt="James I of England, author of The True Law of Free Monarchies (1598), by Daniel Mytens (1621)." loading="lazy" />
+<figcaption>James I of England, author of The True Law of Free Monarchies (1598), by Daniel Mytens (1621).<span class="credit">Daniël Mijtens, <a href="https://commons.wikimedia.org/wiki/File:James_I_of_England_by_Daniel_Mytens.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## Common Law Origins
 
 ### Anglo-Saxon Sacred Kingship
@@ -123,6 +139,11 @@ Sir John Fortescue, in De Laudibus Legum Angliae (ca. 1470) and The Governance o
 ### The Constitutional Settlement
 
 The Bill of Rights 1689 and the Act of Settlement 1701 completed the transformation of English divine right theory into constitutional monarchy. The Act of Settlement, by regulating the succession according to parliamentary statute and religious qualification (excluding Catholics and those married to Catholics), definitively established the principle that the Crown was held under law rather than by unqualified divine right. William Blackstone, in the Commentaries on the Laws of England (1765-69), summarized the resulting constitutional position: "The king, moreover, is not only incapable of doing wrong, but even of thinking wrong; he can never mean to do an improper thing; in him is no folly or weakness" (I.iii) -- a formulation that preserved the fiction of royal perfection while locating real authority in ministers accountable to Parliament.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/English_Bill_of_Rights_of_1689.jpg" alt="The Bill of Rights 1689, which subjected royal taxing and suspending powers to Parliament." loading="lazy" />
+<figcaption>The Bill of Rights 1689, which subjected royal taxing and suspending powers to Parliament.<span class="credit">Parliament of the United Kingdom, <a href="https://commons.wikimedia.org/wiki/File:English_Bill_of_Rights_of_1689.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## Historical Significance and Modern Legacy
 

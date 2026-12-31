@@ -4,7 +4,8 @@ name: "Vormundschaft und Betreuung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Familienrecht", "Altersrecht", "Behindertenrechte"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg/1280px-Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg"
+imageCredit: "Jakub Hałun, <a href=\"https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations,_New_York_City,_20231001_1103_1006.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legal_guardian"
 lastUpdated: "2026-03-11"
@@ -97,6 +98,11 @@ Der UGCOPAA betont:
 
 Die Konservatorschaft von Britney Spears (2008-2021) lenkte beispiellose öffentliche Aufmerksamkeit auf die Vormundschaftsreform:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Britney_Spears_2013.jpg/500px-Britney_Spears_2013.jpg" alt="Britney Spears im Jahr 2013; ihre 13-jährige Vormundschaft (conservatorship) lenkte landesweite Aufmerksamkeit auf die Reform des Betreuungsrechts." loading="lazy" />
+<figcaption>Britney Spears im Jahr 2013; ihre 13-jährige Vormundschaft (conservatorship) lenkte landesweite Aufmerksamkeit auf die Reform des Betreuungsrechts.<span class="credit">Glenn Francis, <a href="https://commons.wikimedia.org/wiki/File:Britney_Spears_2013.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - **Errichtung:** Im Februar 2008 errichtete ein Gericht in Los Angeles eine Konservatorschaft über die Person und das Vermögen von Spears.
 - **#FreeBritney-Bewegung:** Ab etwa 2019 hinterfragte die öffentliche Interessenvertretung die Notwendigkeit der Konservatorschaft und die Entscheidungen des Konservators.
 - **Beendigung:** Am 12. November 2021 beendete Richterin Brenda Penny die Konservatorschaft.
@@ -121,6 +127,11 @@ Deutschland leistete mit dem Betreuungsgesetz von 1992 Pionierarbeit in der mode
 ### Reform 2023 (Gesetz zur Reform des Betreuungsrechts)
 
 Die umfassende Reform, in Kraft seit 1. Januar 2023, restrukturierte die §§ 1814-1881 BGB und führte grundlegende Änderungen ein:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bundestag_Plenarsaal_24.06.2023_1.jpg/1280px-Bundestag_Plenarsaal_24.06.2023_1.jpg" alt="Der Plenarsaal des Deutschen Bundestages, der die 2023 in Kraft getretene Reform des Betreuungsrechts beschloss." loading="lazy" />
+<figcaption>Der Plenarsaal des Deutschen Bundestages, der die 2023 in Kraft getretene Reform des Betreuungsrechts beschloss.<span class="credit">Chaddy, <a href="https://commons.wikimedia.org/wiki/File:Bundestag_Plenarsaal_24.06.2023_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Grundsatz Unterstützung vor Vertretung:**
 
@@ -168,6 +179,11 @@ Die Allgemeine Bemerkung Nr. 1 (2014) des BRK-Ausschusses interpretiert Artikel 
 
 **Shtukaturov gegen Russland (Beschwerde Nr. 44009/05, 27. März 2008):** Das Gericht stellte Verletzungen der Artikel 6 und 8 fest, weil eine Person ohne Anhörung, ohne Mitteilung und ohne regelmäßige Überprüfung für rechtlich unfähig erklärt wurde. Das Urteil etablierte, dass die Entziehung der Rechtsfähigkeit einen schweren Eingriff in das Privatleben darstellt, der robuste Verfahrensgarantien erfordert.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Der Europäische Gerichtshof für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Der Europäische Gerichtshof für Menschenrechte in Straßburg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Stanev gegen Bulgarien (Beschwerde Nr. 36760/06, Große Kammer, 17. Januar 2012):** Das Gericht stellte Verletzungen der Artikel 3, 5 und 6 fest bei der Unterbringung einer unter Teilvormundschaft stehenden Person in einer sozialen Einrichtung ohne ihre Zustimmung und ohne Zugang zu einem Gericht zur Anfechtung der Unterbringung.
 
 **A.N. gegen Litauen (Beschwerde Nr. 17280/08, 31. März 2016):** Das Gericht stellte eine Verletzung von Artikel 6 fest, wo die volle rechtliche Entmündigung des Beschwerdeführers ausschließlich auf einer psychiatrischen Diagnose ohne individualisierte Bewertung der Geschäftsfähigkeit beruhte.
@@ -175,6 +191,11 @@ Die Allgemeine Bemerkung Nr. 1 (2014) des BRK-Ausschusses interpretiert Artikel 
 ### Empfehlung CM/Rec(2009)11 des Europarats
 
 Diese Empfehlung legt Grundsätze für fortbestehende Vollmachten und Patientenverfügungen fest, einschließlich:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="Der Europapalast in Straßburg, Sitz des Europarats." loading="lazy" />
+<figcaption>Der Europapalast in Straßburg, Sitz des Europarats.<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 - Die vorrangige Bedeutung von Selbstbestimmung und Autonomie
 - Der Grundsatz, dass Schutzmaßnahmen verhältnismäßig und maßgeschneidert sein sollten

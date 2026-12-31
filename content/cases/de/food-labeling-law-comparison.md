@@ -4,7 +4,8 @@ name: "Lebensmittelkennzeichnung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Agrarrecht", "Verbraucherschutz", "Öffentliche Gesundheit"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/FDA_Nutrition_Facts_Label_2016.png"
+imageCredit: "U.S. Food and Drug Administration, <a href=\"https://commons.wikimedia.org/wiki/File:FDA_Nutrition_Facts_Label_2016.png\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Food_labeling_regulations"
 lastUpdated: "2026-03-11"
@@ -77,6 +78,11 @@ Die Vereinigten Staaten regulieren die Lebensmittelkennzeichnung durch mehrere s
 | 9 C.F.R. Part 317 | Fleischproduktkennzeichnung (USDA FSIS) |
 | 9 C.F.R. Part 381 | Geflügelproduktkennzeichnung (USDA FSIS) |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/FDA_Entrance_%2816792957331%29.jpg/1280px-FDA_Entrance_%2816792957331%29.jpg" alt="Eingang zum Gelände der US-Lebensmittel- und Arzneimittelbehörde FDA in White Oak, Maryland" loading="lazy" />
+<figcaption>Eingang zum Gelände der US-Lebensmittel- und Arzneimittelbehörde FDA in White Oak, Maryland<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:FDA_Entrance_(16792957331).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Wegweisende Fälle
 
 **POM Wonderful LLC v. Coca-Cola Co., 573 U.S. 102 (2014):** Der Supreme Court entschied, dass der Lanham Act es Wettbewerbern erlaubt, Klage gegen Lebensmittelkennzeichnungen zu erheben, die angeblich irreführend sind, selbst wenn die Etiketten den FDA-Vorschriften entsprechen. Das Urteil stellte klar, dass die Einhaltung der FDA-Vorschriften Ansprüche wegen unlauteren Wettbewerbs nach dem Bundesmarkenrecht nicht ausschließt.
@@ -139,6 +145,11 @@ Die EU-Verordnung über die Information der Verbraucher über Lebensmittel (LMIV
 
 Die Europäische Kommission veröffentlichte im Dezember 2022 einen Vorschlag für ein harmonisiertes verpflichtendes System der Nährwertkennzeichnung auf der Verpackungsvorderseite (FOPNL). Stand 2026 dauern die Verhandlungen zwischen den Mitgliedstaaten an, mit erheblicher Debatte zwischen dem Nutri-Score-Modell (unterstützt von Frankreich, Deutschland, Belgien, Niederlande, Spanien, Luxemburg und der Schweiz) und dem NutrInform Battery-Modell (unterstützt von Italien, der Tschechischen Republik und mehreren osteuropäischen Staaten). Der Vorschlag zielt darauf ab, den derzeitigen Flickenteppich nationaler freiwilliger FOPNL-Systeme durch ein einheitliches EU-weites verpflichtendes System zu ersetzen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/70/Nutrition_facts_label_and_Nutri-Score_on_oranges.jpg" alt="Nährwertangaben mit Nutri-Score auf einer Orangenverpackung" loading="lazy" />
+<figcaption>Nährwertangaben mit Nutri-Score auf einer Orangenverpackung<span class="credit">The RedBurn, <a href="https://commons.wikimedia.org/wiki/File:Nutrition_facts_label_and_Nutri-Score_on_oranges.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### EMRK-Rechtsprechung -- Kommerzielle Meinungsäußerung
 
 **Markt Intern Verlag GmbH und Klaus Beermann gegen Deutschland (Beschwerde Nr. 10572/83, EGMR, 20. November 1989):** Der Gerichtshof erkannte an, dass kommerzielle Meinungsäußerungen in den Anwendungsbereich von Artikel 10 (Meinungsfreiheit) der EMRK fallen und stellte fest, dass verpflichtende Lebensmittelkennzeichnungsanforderungen am Recht auf freie Meinungsäußerung zu messen sind, wobei die Staaten bei der Regulierung kommerzieller Äußerungen zum Schutz der Verbraucher und der öffentlichen Gesundheit einen weiten Beurteilungsspielraum genießen.
@@ -154,6 +165,11 @@ Diese Verordnung legt EU-weite Regeln für gesundheits- und nährwertbezogene An
 **Rechtssache C-609/12, Ehrmann (2014):** Der EuGH entschied, dass gesundheitsbezogene Angaben auf Lebensmittelprodukten der Verordnung 1924/2006 entsprechen müssen, selbst wenn die Angabe gut etabliert und allgemein verwendet ist, und bestätigte damit den umfassenden Geltungsbereich des EU-Zulassungssystems für gesundheitsbezogene Angaben.
 
 **Rechtssache C-195/14, Teekanne (2015):** Der Gerichtshof entschied, dass die Lebensmittelkennzeichnung nach dem Gesamteindruck beurteilt werden muss, den sie beim Durchschnittsverbraucher hinterlässt, und dass zutreffende Zutatenlisten irreführende visuelle Eindrücke, die durch Bilder auf der Verpackung entstehen, nicht heilen. Der Fall betraf einen Kräutertee mit Bildern von Himbeeren und Vanilleblüten, obwohl er weder Himbeer- noch Vanillezutaten enthielt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Der Gerichtshof der Europäischen Union in Luxemburg" loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

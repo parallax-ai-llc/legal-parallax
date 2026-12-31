@@ -4,7 +4,8 @@ name: "교육 재정 시스템: 다국적 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "교육재정법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/South_High_School%2C_Cleveland%2C_Ohio_-_DPLA_-_21127c66aef47327a5a0d971ba345ee9_%28page_1%29.jpg/1280px-South_High_School%2C_Cleveland%2C_Ohio_-_DPLA_-_21127c66aef47327a5a0d971ba345ee9_%28page_1%29.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:South_High_School,_Cleveland,_Ohio_-_DPLA_-_21127c66aef47327a5a0d971ba345ee9_(page_1).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Education_finance"
 lastUpdated: "2026-03-16"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-16"
 4. "교육의 자주성·전문성·정치적 중립성 및 대학의 자율성은 법률이 정하는 바에 의하여 보장된다."
 5. "국가는 평생교육을 진흥하여야 한다."
 6. "학교교육 및 평생교육을 포함한 교육제도와 그 운영, 교육재정 및 교원의 지위에 관한 기본적인 사항은 법률로 정한다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Seoul_Seobu_Office_of_Education.jpg/1280px-Seoul_Seobu_Office_of_Education.jpg" alt="서울특별시교육청 산하 서부교육지원청. 시·도 교육청은 지방교육재정교부금을 학교에 배분한다." loading="lazy" />
+<figcaption>서울특별시교육청 산하 서부교육지원청. 시·도 교육청은 지방교육재정교부금을 학교에 배분한다.<span class="credit">95016maphack, <a href="https://commons.wikimedia.org/wiki/File:Seoul_Seobu_Office_of_Education.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### 공교육 재정 구조
 
@@ -73,6 +79,11 @@ lastUpdated: "2026-03-16"
 ### 헌법적 체계
 
 미국은 연방 헌법적 교육권의 부재와 주 간 극심한 차이가 특징인 가장 복잡하고 논쟁적인 교육 재정 환경을 나타낸다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사. San Antonio Independent School District v. Rodriguez(1973)에서 교육은 연방헌법상 기본권이 아니라고 판시했다." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사. San Antonio Independent School District v. Rodriguez(1973)에서 교육은 연방헌법상 기본권이 아니라고 판시했다.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### San Antonio v. Rodriguez와 연방 헌법법
 
@@ -119,6 +130,11 @@ Marshall 대법관의 반대의견은 교육을 기본권으로 선언하지 않
 독일의 교육 재정은 연방 구조와 주의 문화주권(Kulturhoheit)에 의해 형성된다:
 
 **기본법 제7조(1):** "전체 학교 제도는 국가의 감독 하에 있다." 이 조항은 교육에 대한 포괄적 국가 책임을 수립하지만 재정 메커니즘을 구체적으로 규정하지는 않는다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/2015-02-28_Bonn_Graurheindorfer_Str_157_Vorderansicht.JPG/1280px-2015-02-28_Bonn_Graurheindorfer_Str_157_Vorderansicht.JPG" alt="학교 재정과 운영을 맡는 주(州)들을 조정하는 상설 교육장관회의(KMK)의 본 사무소." loading="lazy" />
+<figcaption>학교 재정과 운영을 맡는 주(州)들을 조정하는 상설 교육장관회의(KMK)의 본 사무소.<span class="credit">Sir James, <a href="https://commons.wikimedia.org/wiki/File:2015-02-28_Bonn_Graurheindorfer_Str_157_Vorderansicht.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **기본법 제104c조(2017년 개정):** "연방은 재정적으로 취약한 지방자치단체의 교육 인프라에 대한 주 및 지방자치단체의 중요한 투자를 위해 재정 지원을 제공할 수 있다." 교육투자공세(Investitionsoffensive Bildung)의 일환으로 채택된 이 개정안은 교육에 대한 연방의 관여를 제한하던 전통적인 협력금지(Kooperationsverbot)를 극복하면서 교육 재정에서의 연방 권한의 상당한 확대를 나타냈다.
 
@@ -170,6 +186,11 @@ Marshall 대법관의 반대의견은 교육을 기본권으로 선언하지 않
 ### 교육권
 
 **ECHR 제1의정서 제2조:** "누구도 교육의 권리를 부정당하지 아니한다." 이 조항은 기존 교육기관에 대한 접근을 거부하지 않을 소극적 의무를 국가에 부과하며, 교육의 질과 접근성에 관한 제한적 적극적 의무를 부과하는 것으로도 해석되어 왔다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="프랑스 스트라스부르의 유럽인권재판소. 제1의정서 제2조는 교육받을 권리를 보장한다." loading="lazy" />
+<figcaption>프랑스 스트라스부르의 유럽인권재판소. 제1의정서 제2조는 교육받을 권리를 보장한다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **벨기에 언어학 사건(Application No. 1474/62, ECtHR 1968):** 교육권에 관한 기초적 사건으로, 제1의정서 제2조는 국가가 특정 유형의 교육을 설립하거나 보조할 것을 요구하지 않지만 기존 교육기관에 대한 접근권을 보장한다고 확립하였다. 법원은 특정 언어로 교육을 재정 지원할 의무는 없지만, 기존 기관에 대한 재정 지원 방식이 차별적이어서는 안 된다고 판시하였다.
 

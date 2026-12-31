@@ -4,7 +4,8 @@ name: "税務行政：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "税法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/The_Internal_Revenue_Service_Building,_located_in_the_center_of_the_Federal_Triangle_complex_in_Washington,_D.C_LCCN2013634122.tif/lossy-page1-1280px-The_Internal_Revenue_Service_Building,_located_in_the_center_of_the_Federal_Triangle_complex_in_Washington,_D.C_LCCN2013634122.tif.jpg"
+imageCredit: "Carol M. Highsmith, <a href=\"https://commons.wikimedia.org/wiki/File:The_Internal_Revenue_Service_Building,_located_in_the_center_of_the_Federal_Triangle_complex_in_Washington,_D.C_LCCN2013634122.tif\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tax_administration"
 lastUpdated: "2026-03-16"
@@ -34,6 +35,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 韓国の税務行政は包括的な法的枠組みの下で運営されている。国税基本法（국세기본법、法律第19931号）が査定、徴収、および紛争解決に関する一般的手続規則を定めている。国税徴収法（국세징수법）が強制徴収手続を規律する。1966年に設立されたNTSは世宗市に本部を置き、7つの地方国税庁、133の税務署、およびソウル地方国税庁の大規模納税者担当部門を含む専門部署を通じて運営されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service(NTS).jpg/1280px-South_Korea_National_Tax_Service(NTS).jpg" alt="世宗市の韓国国税庁本庁" loading="lazy" />
+<figcaption>世宗市の韓国国税庁本庁<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 消滅時効
 
@@ -137,6 +143,11 @@ IRSは2014年に納税者権利章典（TBOR）を採択し、IRC Section 7803(a
 
 追加の所得税、遺産税、または贈与税を査定する前に、IRSはIRC Section 6212に基づき法定の不足税額通知書（90日レター）を発行しなければならない。納税者はIRC Section 6213に基づき90日以内（米国外宛ての場合は150日）に米国租税裁判所に申立てを提出できる。租税裁判所は所得税紛争における唯一の納税前の司法フォーラムであり、納税者が税を支払うことなく査定に異議を申し立てることを可能にする。納税後の代替的フォーラムとして、米国地方裁判所および米国連邦請求裁判所（28 U.S.C. § 1346(a)(1)に基づく還付訴訟）がある。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/United_States_Tax_Court_Building_02.jpg/1280px-United_States_Tax_Court_Building_02.jpg" alt="ワシントンD.C.の合衆国租税裁判所の建物" loading="lazy" />
+<figcaption>合衆国租税裁判所。納税者は納付前に更正通知を争うことができる。<span class="credit">Carol Highsmith, <a href="https://commons.wikimedia.org/wiki/File:United_States_Tax_Court_Building_02.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 制裁
 
 | 違反 | 制裁 |
@@ -205,6 +216,11 @@ AO第347条に基づくEinspruch（異議申立て）は、司法審査前の義
 
 財政裁判所（Finanzgericht）が税務紛争の第一審の専属管轄権を有する。各ラントに1つ以上の財政裁判所があり（ドイツ全体で15）、財政裁判所は事実と法律の双方について完全な覆審を行う。法律問題に関する上訴はミュンヘンに所在するドイツの最高税務裁判所である連邦財政裁判所（BFH）に行く。BFHは手続上の瑕疵に基づく上告（Revision）も審理する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Bundesfinanzhof_M%C3%BCnchen_1.jpg/1280px-Bundesfinanzhof_M%C3%BCnchen_1.jpg" alt="ミュンヘンのドイツ連邦財政裁判所" loading="lazy" />
+<figcaption>ミュンヘンの連邦財政裁判所。ドイツの租税事件の最高裁判所である。<span class="credit">Ricardalovesmonuments, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_M%C3%BCnchen_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 制裁および刑事処分
 
 | 違反 | 処分 |
@@ -248,6 +264,11 @@ AO第347条に基づくEinspruch（異議申立て）は、司法審査前の義
 税務手続における納税者保護に対するECHRの第6条（公正な裁判を受ける権利）に基づくアプローチは大きく進展してきた。
 
 **Ferrazzini v. Italy（申立番号44759/98、2001年）：** 大法廷は、査定される税額に関する税務紛争は「民事上の権利および義務」に関係しないため、第6条の保護は適用されないと判示した。この画期的だが論争的な判決は、通常の税務査定手続が条約に基づく公正な裁判の要件を満たす必要がないことを意味する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="ストラスブールの欧州人権裁判所の建物" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の建物<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Jussila v. Finland（申立番号73053/01、2006年）：** 大法廷はFerrazziniを精緻化し、懲罰的性質の税務加算金は第6条の保護を発動する「刑事上の罪」に該当すると判示した。分類は犯罪の性質、潜在的制裁の重大性、および国内法における性格付け（Engel基準）に依拠する。補償的機能を超える税務加算税は通常、刑事に分類される。
 

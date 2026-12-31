@@ -4,7 +4,8 @@ name: "Ausländische Urteile: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichung"
 occupation: ["Zivilprozessrecht", "Internationales Recht", "Handelsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg"
+imageCredit: "Gzen92, <a href=\"https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Enforcement_of_foreign_judgments"
 lastUpdated: "2026-03-11"
@@ -52,6 +53,11 @@ Die koreanische Regelung zur Anerkennung ausländischer Urteile wird durch Artik
 
 **Entscheidung des Obersten Gerichtshofs 2016Da237624 (2019) -- Anerkennung eines chinesischen Urteils:** Das Gericht lehnte die Anerkennung eines chinesischen Urteils aus Gegenseitigkeitsgründen ab und stellte fest, dass Chinas Bedingungen für die Anerkennung koreanischer Urteile wesentlich belastender seien als Koreas Bedingungen für die Anerkennung chinesischer Urteile.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Der Oberste Gerichtshof Koreas in Seoul-Seocho" loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas in Seoul-Seocho<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Sanktionen bei Nichteinhaltung
 
 Es gibt keine Sanktionen für die freiwillige Nichteinhaltung eines ausländischen Urteils. Der Urteilsgläubiger muss die Anerkennung und Vollstreckung über die koreanischen Gerichte verfolgen. Nach Erlangung eines Vollstreckungsurteils gelten die üblichen Zivilvollstreckungsverfahren (Vermögensbeschlagnahme, Lohnpfändung usw.).
@@ -61,6 +67,11 @@ Es gibt keine Sanktionen für die freiwillige Nichteinhaltung eines ausländisch
 ### Rechtsrahmen
 
 Die Vereinigten Staaten haben kein Bundesgesetz zur Anerkennung ausländischer Urteile. Die Anerkennung ist primär eine Angelegenheit des Rechts der Bundesstaaten.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Uniform Foreign-Country Money Judgments Recognition Act (UFCMJRA, 2005):** Von rund 30 Bundesstaaten und dem District of Columbia übernommen, stellt der UFCMJRA einen systematischen Rahmen für die Anerkennung ausländischer Geldurteile bereit. Zentrale Bestimmungen:
 
@@ -115,6 +126,11 @@ Innerhalb der EU wendet Deutschland den umfassenden Rahmen der Brüssel-Ia-Veror
 
 Deutsche Gerichte haben durchgängig entschieden, dass ausländische Strafschadensersatzurteile teilweise dem deutschen ordre public widersprechen. In der BGH-Entscheidung IX ZB 2/97 (2001) stellte der Bundesgerichtshof fest, dass die Anerkennung eines US-amerikanischen Strafschadensersatzurteils ausgeschlossen ist, soweit der Schadensersatz den tatsächlich erlittenen Schaden übersteigt. Kompensatorische Elemente, die in einem "Strafschadensersatz"-Etikett enthalten sind, können jedoch anerkannt werden. Dieser Ansatz entspricht der späteren Behandlung durch den koreanischen Obersten Gerichtshof.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Der Bundesgerichtshof in Karlsruhe" loading="lazy" />
+<figcaption>Der Bundesgerichtshof in Karlsruhe<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Lugano-Übereinkommen
 
 Deutschland ist (als EU-Mitgliedstaat) Vertragspartei des Lugano-Übereinkommens über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen (2007), das das Brüsseler Regime auf die Schweiz, Norwegen und Island ausdehnt.
@@ -150,6 +166,11 @@ Das Übereinkommen, abgeschlossen am 2. Juli 2019 auf der Zweiundzwanzigsten Sit
 **Rechtssache C-559/14, Meroni/Recoletos (2016):** Der EuGH befasste sich mit dem Verhältnis zwischen Brüssel Ia und dem ordre public und entschied, dass der Ordre-public-Vorbehalt eng auszulegen und nur anzuwenden ist, wenn die Anerkennung oder Vollstreckung offensichtlich mit der Rechtsordnung des ersuchten Staates unvereinbar wäre und einen fundamentalen Grundsatz berührt.
 
 **Rechtssache C-681/13, Diageo Brands/Simiramida (2015):** Der EuGH entschied, dass ein Rechtsfehler des Ursprungsgerichts, auch in Bezug auf EU-Recht, für sich genommen keinen Grund für die Versagung der Anerkennung nach dem Ordre-public-Vorbehalt darstellt. Der Gerichtshof betonte den Grundsatz des gegenseitigen Vertrauens zwischen EU-Mitgliedstaaten.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Der Gerichtshof der Europäischen Union in Luxemburg" loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

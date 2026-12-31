@@ -4,7 +4,8 @@ name: "주주 권리: 다국가 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["회사법", "증권 규제", "투자자 보호"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Broad_Street_facade%2C_20231002_1720_1842.jpg/1280px-New_York_Stock_Exchange_Broad_Street_facade%2C_20231002_1720_1842.jpg"
+imageCredit: "Jakub Hałun, <a href=\"https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Broad_Street_facade,_20231002_1720_1842.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shareholder"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 
 한국은 재벌 지배주주의 권한에 대한 균형추로서 소수주주 권리를 점진적으로 강화하여 왔다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="서울의 한국거래소. 상장회사 주주권은 상법과 자본시장법이 규율한다." loading="lazy" />
+<figcaption>서울의 한국거래소. 상장회사 주주권은 상법과 자본시장법이 규율한다.<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 주주대표소송(주주대표소송)
 
 상법 제403조는 발행주식 총수의 0.01% 이상을 6개월 이상 보유한 주주가 임무를 위반한 이사에 대하여 회사를 위해 대표소송을 제기할 수 있도록 허용한다. 이 기준은 세계적으로 가장 낮은 수준에 속하며, 소수주주의 집행을 가능하게 하려는 한국의 정책적 우선순위를 반영한다.
@@ -57,6 +63,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 미국의 주주 권리는 주 회사법과 연방 증권 규제에 의해 규율되며, 델라웨어법이 사실상의 전국적 기준으로 기능한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Leonard_L._Williams_Justice_Center.jpg/1280px-Leonard_L._Williams_Justice_Center.jpg" alt="미국 회사법 분야의 중심 법원인 델라웨어 형평법원이 있는 윌밍턴의 레너드 L. 윌리엄스 사법센터." loading="lazy" />
+<figcaption>미국 회사법 분야의 중심 법원인 델라웨어 형평법원이 있는 윌밍턴의 레너드 L. 윌리엄스 사법센터.<span class="credit">Farragutful, <a href="https://commons.wikimedia.org/wiki/File:Leonard_L._Williams_Justice_Center.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 대표소송
 
@@ -84,6 +95,11 @@ Securities Exchange Act Section 10(b) 및 SEC Rule 10b-5는 위임장 권유에�
 
 독일의 주주 권리는 주주 보호와 이원적 이사회 구조의 제도적 안정성 간의 균형을 반영한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(BGH). 회사법 전담부가 주식법(AktG)에 따른 주주총회 결의 취소 소송을 판단한다." loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH). 회사법 전담부가 주식법(AktG)에 따른 주주총회 결의 취소 소송을 판단한다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 주주총회 권리
 
 독일 주주들은 주로 연례 주주총회(Hauptversammlung)에서 권리를 행사한다. AktG는 광범위한 총회 권리를 부여한다:
@@ -109,6 +125,11 @@ Section 127a AktG는 주주가 전자 연방관보(Bundesanzeiger)에서 제안,
 ### ECHR의 주주 권리 보호
 
 유럽인권재판소는 주주 권리를 제1의정서 제1조에 의해 보호되는 재산권으로 인정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="주주권리지침을 제안한 유럽연합 집행위원회가 있는 브뤼셀의 베를레몽 빌딩." loading="lazy" />
+<figcaption>주주권리지침을 제안한 유럽연합 집행위원회가 있는 브뤼셀의 베를레몽 빌딩.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Sovtransavto Holding v. Ukraine (Application No. 48553/99, 2002년 7월 25일 판결):** 법원은 우크라이나 당국이 비정상적인 주식 양도 등록을 통해 신청인의 주식 보유에 간섭한 경우 제1의정서 제1조 위반을 인정하였다. 이 판결은 주식이 협약의 의미에서 "재산"에 해당한다고 확립하였다.
 

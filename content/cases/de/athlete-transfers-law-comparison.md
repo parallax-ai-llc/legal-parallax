@@ -4,7 +4,8 @@ name: "Athletentransfers: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Sportrecht", "Arbeitsrecht", "Vertragsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/FIFA-Headquarter.jpg/1280px-FIFA-Headquarter.jpg"
+imageCredit: "MCaviglia digimen.ch, <a href=\"https://commons.wikimedia.org/wiki/File:FIFA-Headquarter.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Transfer_(association_football)"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ Das koreanische Arbeitsrecht, insbesondere das Labor Standards Act (근로기준
 
 Die Vereinigten Staaten betreiben ein grundlegend anderes Athletentransfersystem als der Rest der Welt, das auf kollektiver Verhandlung statt auf Verbandsregeln aufbaut.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1a/Curt_Flood_1957.png" alt="Curt Flood im Jahr 1957; seine Klage gegen die Reserveklausel im Baseball gelangte als Flood v. Kuhn (1972) vor den Supreme Court." loading="lazy" />
+<figcaption>Curt Flood im Jahr 1957; seine Klage gegen die Reserveklausel im Baseball gelangte als Flood v. Kuhn (1972) vor den Supreme Court.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Curt_Flood_1957.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Tarifverträge (Collective Bargaining Agreements, CBAs):** Spielerbewegungsregeln in allen vier großen Ligen werden zwischen der Liga (Management) und der Spielergewerkschaft (Arbeit) durch Tarifverhandlungen ausgehandelt:
 
 | Liga | Wesentliche Bewegungsbestimmungen |
@@ -90,6 +96,11 @@ Im Gegensatz zum Transferentschädigungssystem des internationalen Fußballs ver
 ### Rechtlicher Rahmen
 
 Der deutsche Profifußball operiert innerhalb des regulatorischen FIFA/UEFA-Rahmens, der durch das EU-Recht nach dem Bosman-Urteil wesentlich geprägt wurde.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Signal_iduna_park_stadium_dortmund_2.jpg/1280px-Signal_iduna_park_stadium_dortmund_2.jpg" alt="Der Signal Iduna Park in Dortmund; nach der 50+1-Regel der Bundesliga behalten die Vereine die Stimmenmehrheit an ihren Profiabteilungen." loading="lazy" />
+<figcaption>Der Signal Iduna Park in Dortmund; nach der 50+1-Regel der Bundesliga behalten die Vereine die Stimmenmehrheit an ihren Profiabteilungen.<span class="credit">Arne Müseler / www.arne-mueseler.com, <a href="https://commons.wikimedia.org/wiki/File:Signal_iduna_park_stadium_dortmund_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 **DFB-Regelungen (Deutscher Fußball-Bund):** Die Spielordnung und die Lizenzierungsordnung des DFB setzen die FIFA- und UEFA-Regeln auf nationaler Ebene um und regeln die Spielerregistrierung, Transferverfahren und Zulassungsanforderungen.
 
@@ -123,6 +134,11 @@ Die FIFA RSTP etablieren den globalen Rahmen für Fußballtransfers:
 - **Trainingsentschädigung:** Artikel 20-21 etablieren Entschädigung für Jugendentwicklung
 - **International Transfer Certificate (ITC):** Für alle internationalen Transfers erforderlich
 - **FIFA Football Tribunal:** Reformiertes Streitbeilegungsorgan, das die DRC und PSC ersetzt
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Der Gerichtshof der Europäischen Union in Luxemburg." loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Wegweisende EuGH-Fälle
 

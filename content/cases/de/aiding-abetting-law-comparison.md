@@ -4,7 +4,8 @@ name: "Beihilfe und Anstiftung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafrecht", "Teilnahme", "Gehilfenhaftung"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Statue_of_Lady_Justice%2C_Bangladesh.png"
+imageCredit: "AimanAbir18plus, <a href=\"https://commons.wikimedia.org/wiki/File:Statue_of_Lady_Justice%2C_Bangladesh.png\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aiding_and_abetting"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Beihilfe und Anstiftung -- die vorsätzliche Unterstützung, Erleichterung oder 
 ### Rechtsrahmen
 
 Das südkoreanische Strafgesetz unterscheidet drei Formen der strafrechtlichen Beteiligung: Mittäter (공동정범, Artikel 30), Anstifter (교사범, Artikel 31) und Gehilfen (종범, Artikel 32).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Der Oberste Gerichtshof Koreas in Seocho-gu, Seoul." loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas in Seocho-gu, Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Artikel 32 -- Gehilfe (종범):** Absatz 1: „Wer einem Haupttäter Beihilfe leistet, wird als Gehilfe bestraft." Absatz 2: „Die Strafe des Gehilfen wird gegenüber der Strafe für die Haupttat gemildert." Diese obligatorische Milderung unterscheidet das koreanische Recht vom amerikanischen Ansatz der gleichen Haftung.
 
@@ -65,6 +71,11 @@ Die obligatorische Strafmilderung für Gehilfen gemäß Artikel 32(2) erfolgt ü
 
 **18 U.S.C. Section 2 -- Aiding and Abetting:** „(a) Whoever commits an offense against the United States or aids, abets, counsels, commands, induces or procures its commission, is punishable as a principal. (b) Whoever willfully causes an act to be done which if directly performed by him or another would be an offense against the United States, is punishable as a principal."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 Dieses Gesetz schafft faktisch die Common-Law-Unterscheidung zwischen Haupttätern und Gehilfen ab und macht alle Beteiligten gleichermaßen haftbar. Wie der Supreme Court in Standefer v. United States, 447 U.S. 10 (1980) feststellte, „abolishes the distinction between principals and accessories and makes them all principals."
 
 **18 U.S.C. Section 3 -- Accessory After the Fact:** Eine Person, die in Kenntnis der Begehung einer Straftat den Täter aufnimmt, entlastet, tröstet oder unterstützt, um dessen Ergreifung, Verurteilung oder Bestrafung zu verhindern, wird mit bis zur Hälfte der Höchststrafe für die zugrundeliegende Straftat bestraft (oder 15 Jahren, wenn die zugrundeliegende Straftat lebenslange Freiheitsstrafe oder die Todesstrafe vorsieht).
@@ -97,6 +108,11 @@ Viele Bundesstaaten haben diese Doktrin ebenfalls überdacht. Der Supreme Court 
 ### Rechtsrahmen
 
 Das deutsche Strafrecht sieht eine detaillierte Hierarchie der Beteiligung vor, die zwischen Täterschaft und Teilnahme unterscheidet, wobei letztere in Anstiftung und Beihilfe unterteilt wird.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Der Bundesgerichtshof in Karlsruhe, Deutschlands oberstes Gericht in Zivil- und Strafsachen." loading="lazy" />
+<figcaption>Der Bundesgerichtshof in Karlsruhe, Deutschlands oberstes Gericht in Zivil- und Strafsachen.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Section 27 StGB -- Beihilfe:** „(1) Als Gehilfe wird bestraft, wer vorsätzlich einem anderen zu dessen vorsätzlich begangener rechtswidriger Tat Hilfe geleistet hat. (2) Die Strafe für den Gehilfen richtet sich nach der Strafdrohung für den Täter. Sie ist nach § 49 Abs. 1 zu mildern."
 
@@ -141,6 +157,11 @@ Gemäß Section 27(2) wird die Strafe des Gehilfen obligatorisch nach Section 49
 Der EGMR befasst sich mit Teilnahme hauptsächlich durch die Doktrin der positiven Verpflichtungen und Garantien des fairen Verfahrens:
 
 **Artikel 3 -- Positive Verpflichtungen:** Staaten haben eine positive Verpflichtung, wirksame strafrechtliche Vorschriften zu schaffen, einschließlich angemessener Teilnahme-Regelungen, um Personen vor einer Behandlung entgegen Artikel 3 zu schützen. Die Rechtsprechung des Gerichts in Fällen wie M.C. v. Bulgaria (Beschwerde Nr. 39272/98, Urteil vom 4. Dezember 2003) hat von den Staaten verlangt, dass alle Formen der Beteiligung an schweren Straftaten, einschließlich Beihilfe, wirksam unter Strafe gestellt und verfolgt werden.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Artikel 6 -- Faires Verfahren in Teilnahme-Fällen:** Das Gericht hat spezifische Fragen des fairen Verfahrens behandelt, die sich in Teilnahme-Verfahren ergeben:
 

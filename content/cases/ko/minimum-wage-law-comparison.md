@@ -4,7 +4,8 @@ name: "최저임금: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["노동법", "경제정책", "사회복지법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Protest_demanding_%2415-hr_minimum_wage_%2831289972956%29.jpg/1280px-Protest_demanding_%2415-hr_minimum_wage_%2831289972956%29.jpg"
+imageCredit: "Fibonacci Blue from Minnesota, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Protest_demanding_$15-hr_minimum_wage_(31289972956).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Minimum_wage"
 lastUpdated: "2026-03-11"
@@ -97,6 +98,11 @@ Fair Labor Standards Act (FLSA) of 1938은 29 U.S.C. Section 201 et seq.로 법�
 | 시애틀 | 20.76달러 | CPI 연동 |
 | 덴버 | 18.29달러 | CPI 연동 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Dinkytown_minimum_wage_march-Fight_for_15.jpg/1280px-Dinkytown_minimum_wage_march-Fight_for_15.jpg" alt="지역 최저임금 인상을 요구하는 미니애폴리스의 ‘15달러를 위한 투쟁’ 행진" loading="lazy" />
+<figcaption>지역 최저임금 인상을 요구하는 미니애폴리스의 ‘15달러를 위한 투쟁’ 행진<span class="credit">Fibonacci Blue, <a href="https://commons.wikimedia.org/wiki/File:Dinkytown_minimum_wage_march-Fight_for_15.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **팁 근로자 감액:** FLSA는 팁이 총 보수를 기본 최저임금 이상으로 만드는 경우("팁 크레딧" 제도), 팁 근로자에 대해 시간당 2.13달러의 감액된 최저임금을 허용한다. 8개 주에서는 팁 크레딧을 폐지하여, 모든 사용자가 팁과 관계없이 주 최저임금 전액을 지급하도록 요구한다.
 
 ### 집행
@@ -112,6 +118,11 @@ Fair Labor Standards Act (FLSA) of 1938은 29 U.S.C. Section 201 et seq.로 법�
 ### 부문별에서 법정 최저임금으로의 전환
 
 법정 최저임금의 도입은 2013년 CDU/CSU와의 연립 협상에서 사회민주당(SPD)의 핵심 정책 요구였다. 최초 시간당 8.50유로의 금액은 타협의 산물이었다. 이 정치적 논쟁은 독일의 전통적으로 강한 Tarifautonomie(단체교섭 자율성)에 대한 의존을 반영하였는데, 사용자 단체와 일부 경제학자들은 법정 최저임금이 교섭을 대체하고 고용을 감소시킬 것이라고 경고한 반면, 노동 옹호자들은 단체교섭 적용률의 하락(1990년대 중반 약 75%에서 2014년 50% 미만으로)이 법정 하한선을 필요로 한다고 주장하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="연방의회가 자리한 베를린 제국의회 의사당" loading="lazy" />
+<figcaption>연방의회가 자리한 베를린 제국의회 의사당<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Mindestlohnkommission
 
@@ -147,6 +158,11 @@ MiLoG의 집행은 노동감독기관이 아닌 관세 당국(Zollverwaltung) �
 ### 적정 최저임금에 관한 EU Directive 2022/2041
 
 2022년 10월 19일 채택된 Directive (EU) 2022/2041은 최저임금 정책에 관한 최초의 EU 차원 체계를 수립한다. 이 지침은 유럽 최저임금을 설정하거나 회원국에 법정 최저임금 도입을 요구하지 않는다. 대신 모든 회원국에 적용되는 절차적 요건을 수립한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부(베를레몽 빌딩)" loading="lazy" />
+<figcaption>브뤼셀의 유럽연합 집행위원회 본부(베를레몽 빌딩)<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **법정 최저임금을 둔 회원국(27개국 중 21개국)에 대해:** 이 지침은 구매력, 일반 임금 수준 및 그 분포, 임금 성장률, 장기 국가 생산성 수준을 포함한 최저임금 설정·조정을 위한 명확하고 안정적인 기준을 요구한다. 최소 2년마다(자동 연동을 사용하는 국가는 4년마다) 정기적이고 적시의 조정을 의무화한다. 회원국은 사회적 파트너의 실효적 참여를 보장하는 자문 기구를 설치하거나 강화하여야 한다. 이 지침은 회원국이 지침으로 활용할 수 있는 참고 지표 -- 중위 총임금의 60% 또는 평균 총임금의 50% -- 를 제공하나, 이는 구속력 있는 기준치가 아니다.
 

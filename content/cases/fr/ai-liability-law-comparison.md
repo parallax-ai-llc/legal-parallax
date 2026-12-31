@@ -4,7 +4,8 @@ name: "Responsabilité de l'IA : analyse juridique interjuridictionnelle"
 date: "2026-03-11"
 nationality: "Comparatif"
 occupation: ["Droit des technologies", "Droit de la responsabilité", "Droit de la sécurité des produits"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg"
+imageCredit: "BalticServers.com, <a href=\"https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Artificial_intelligence"
 lastUpdated: "2026-03-11"
@@ -51,6 +52,11 @@ La Corée du Sud s'est engagée à établir un cadre de gouvernance de l'IA mais
 
 Les États-Unis s'appuient sur les cadres existants de droit de la responsabilité délictuelle pour la responsabilité de l'IA, sans loi fédérale complète sur la responsabilité de l'IA.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Tesla_Autopilot_cameras.jpg/1280px-Tesla_Autopilot_cameras.jpg" alt="Caméras de l’Autopilot sur un véhicule Tesla ; des accidents impliquant des aides à la conduite ont donné lieu à certains des premiers procès en responsabilité liée à l’IA aux États-Unis." loading="lazy" />
+<figcaption>Caméras de l’Autopilot sur un véhicule Tesla ; des accidents impliquant des aides à la conduite ont donné lieu à certains des premiers procès en responsabilité liée à l’IA aux États-Unis.<span class="credit">Votpuske, <a href="https://commons.wikimedia.org/wiki/File:Tesla_Autopilot_cameras.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Responsabilité du fait des produits :** Les systèmes d'IA peuvent être soumis à la responsabilité stricte du fait des produits en vertu du Restatement (Third) of Torts: Products Liability (1998). La Section 2 établit trois catégories de défaut de produit : défaut de fabrication, défaut de conception et instructions ou avertissements inadéquats. L'application aux logiciels a été débattue :
 
 - **Logiciel comme produit :** Dans Saloomey v. Jeppesen & Co., 707 F.2d 671 (2d Cir. 1983), le tribunal a appliqué la responsabilité du fait des produits aux cartes aéronautiques, suggérant que les produits d'information peuvent être traités comme des produits aux fins de la responsabilité.
@@ -79,6 +85,11 @@ Le SB 24-205 du Colorado (2024) a adopté la première réglementation étatique
 ### Cadre juridique
 
 Le cadre de responsabilité de l'IA de l'Allemagne fonctionne dans l'architecture réglementaire complète de l'UE tout en maintenant des dispositions nationales de responsabilité.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="La Cour fédérale de justice (BGH), plus haute juridiction civile et pénale d’Allemagne, à Karlsruhe." loading="lazy" />
+<figcaption>La Cour fédérale de justice (BGH), plus haute juridiction civile et pénale d’Allemagne, à Karlsruhe.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Règlement IA de l'UE (Règlement (UE) 2024/1689) :** Le règlement IA, entré en vigueur le 1er août 2024, avec des dates d'application échelonnées jusqu'en août 2027, établit le premier cadre réglementaire complet de l'IA fondé sur les risques au monde. Bien qu'il ne crée pas directement un régime de responsabilité, le règlement IA établit des obligations dont la violation peut soutenir des réclamations en responsabilité :
 
@@ -111,6 +122,11 @@ Le cadre de responsabilité de l'IA de l'Allemagne fonctionne dans l'architectur
 Bien que le règlement IA soit principalement un texte réglementaire plutôt que de responsabilité, ses obligations créent des implications importantes pour la responsabilité civile :
 
 **Conformité comme norme de diligence :** La conformité ou non-conformité d'un fournisseur d'IA avec les obligations du règlement IA (gestion des risques, gouvernance des données, transparence, supervision humaine) peut influencer les déterminations de responsabilité délictuelle. La non-conformité aux exigences obligatoires sera probablement traitée comme une preuve de faute.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="L’hémicycle du Parlement européen à Strasbourg." loading="lazy" />
+<figcaption>L’hémicycle du Parlement européen à Strasbourg.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Autorités nationales de surveillance du marché :** Chaque État membre doit désigner des autorités de surveillance du marché (article 70) avec des pouvoirs d'enquête et de sanction des violations du règlement IA. L'Allemagne a désigné la Bundesnetzagentur (Agence fédérale des réseaux) comme autorité de coordination.
 

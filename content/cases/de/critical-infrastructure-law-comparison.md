@@ -4,7 +4,8 @@ name: "Schutz kritischer Infrastrukturen: Rechtsvergleichende Analyse"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Cybersicherheitsrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Colonial_Pipeline_Marker.jpg/1280px-Colonial_Pipeline_Marker.jpg"
+imageCredit: "Elliott R. Plack, <a href=\"https://commons.wikimedia.org/wiki/File:Colonial_Pipeline_Marker.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Critical_infrastructure_protection"
 lastUpdated: "2026-03-16"
@@ -130,6 +131,11 @@ Das National Institute of Standards and Technology (NIST) Cybersecurity Framewor
 
 Deutschland verfügt über eines der am weitesten entwickelten Schutzregime für kritische Infrastrukturen in Europa, verankert im BSI-Gesetz in seiner schrittweise verstärkten Form:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Bonn%2C_Bundesamt_f%C3%BCr_Sicherheit_in_der_Informationstechnik.jpg/1280px-Bonn%2C_Bundesamt_f%C3%BCr_Sicherheit_in_der_Informationstechnik.jpg" alt="Gebäude des Bundesamts für Sicherheit in der Informationstechnik an der Godesberger Allee in Bonn" loading="lazy" />
+<figcaption>Das Bundesamt für Sicherheit in der Informationstechnik (BSI) in Bonn beaufsichtigt KRITIS-Betreiber nach dem BSI-Gesetz und dem IT-Sicherheitsgesetz 2.0.<span class="credit">Wolkenkratzer, <a href="https://commons.wikimedia.org/wiki/File:Bonn,_Bundesamt_f%C3%BCr_Sicherheit_in_der_Informationstechnik.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BSI-Gesetz (BSIG):** Errichtet das Bundesamt für Sicherheit in der Informationstechnik (BSI) als zentrale Cybersicherheitsbehörde. Das BSI-Gesetz in der durch das IT-Sicherheitsgesetz 2.0 (2021) geänderten Fassung definiert die Pflichten von Betreibern kritischer Infrastrukturen und die Aufsichtsbefugnisse des BSI.
 
 **IT-Sicherheitsgesetz 1.0 (2015):** Deutschlands erstes umfassendes Cybersicherheitsgesetz, das Betreiber kritischer Infrastrukturen (KRITIS-Betreiber) verpflichtet, geeignete organisatorische und technische Maßnahmen zur Sicherung ihrer IT-Systeme umzusetzen und erhebliche IT-Sicherheitsvorfälle dem BSI zu melden.
@@ -195,6 +201,11 @@ Deutschland setzt die NIS2-Richtlinie durch das NIS2-Umsetzungs- und Cybersicher
 
 Die am 14. Dezember 2022 verabschiedete NIS2-Richtlinie, die bis zum 17. Oktober 2024 umgesetzt werden musste, stellt die ehrgeizigste Cybersicherheitsgesetzgebung in der Geschichte der EU dar. Wesentliche Bestimmungen umfassen:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Berlaymont-Gebäude, Sitz der Europäischen Kommission in Brüssel" loading="lazy" />
+<figcaption>Die am 14. Dezember 2022 angenommene NIS2-Richtlinie war von den Mitgliedstaaten bis zum 17. Oktober 2024 umzusetzen.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Erweiterter Anwendungsbereich:** NIS2 erweitert das Spektrum der regulierten Einrichtungen gegenüber der ursprünglichen NIS-Richtlinie drastisch:
 
 - **Wesentliche Einrichtungen (Anhang I -- 11 Sektoren):** Energie (Strom, Öl, Gas, Wasserstoff, Fernwärme); Verkehr (Luft, Schiene, Wasser, Straße); Bankwesen; Finanzmarktinfrastrukturen; Gesundheit; Trinkwasser; Abwasser; Digitale Infrastruktur; IKT-Dienstleistungsmanagement (B2B); Öffentliche Verwaltung; Weltraum.
@@ -241,6 +252,11 @@ Die Agentur der Europäischen Union für Cybersicherheit (ENISA) spielt unter NI
 ### EGMR-Dimensionen
 
 Obwohl die EMRK Cybersicherheit nicht direkt regelt, hat der Europäische Gerichtshof für Menschenrechte einschlägige Verpflichtungen anerkannt:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>In Bărbulescu v. Romania (2017) befasste sich die Große Kammer mit den positiven Pflichten der Staaten aus Art. 8 zum Schutz digitaler Kommunikation.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Artikel 8 (Recht auf Privatleben):** Staaten haben positive Verpflichtungen, personenbezogene Daten und digitale Kommunikation Einzelner vor Eingriffen zu schützen, einschließlich der Sicherstellung angemessener Cybersicherheit für Systeme, die personenbezogene Daten verarbeiten. In Bărbulescu/Rumänien, Beschw.-Nr. 61496/08 (2017), betonte die Große Kammer die Bedeutung des Schutzes der Vertraulichkeit elektronischer Kommunikation.
 

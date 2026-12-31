@@ -4,7 +4,8 @@ name: "대학 입학: 다국가 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["교육법", "차별금지법", "헌법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/SeoulNatlUnivMainGateAtNight.jpg"
+imageCredit: "Deuterium 001, <a href=\"https://commons.wikimedia.org/wiki/File:SeoulNatlUnivMainGateAtNight.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/University_and_college_admission"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-11"
 
 대학수학능력시험(통상 수능이라 칭함)은 매년 11월에 약 50만 명의 수험생을 대상으로 한 번 시행된다. 시험은 국어, 수학, 영어, 한국사, 탐구과목(사회탐구/과학탐구), 제2외국어를 포함한다. 수능은 이를 둘러싼 비범한 사회적 동원으로 유명하다: 경찰이 지각 수험생에게 호송을 제공하고, 영어 듣기 평가 시간에는 항공기 비행 경로가 변경되며, 시험 당일 증시 개장이 늦어진다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/A_scantron_pen_and_a_mechanical_pencil_for_The_South_Korea_College_Scholastic_Ability_Test%2C_2018.jpg/1280px-A_scantron_pen_and_a_mechanical_pencil_for_The_South_Korea_College_Scholastic_Ability_Test%2C_2018.jpg" alt="2018학년도 대학수학능력시험 수험생에게 지급된 컴퓨터용 사인펜과 샤프펜슬." loading="lazy" />
+<figcaption>2018학년도 대학수학능력시험 수험생에게 지급된 컴퓨터용 사인펜과 샤프펜슬.<span class="credit">고려, <a href="https://commons.wikimedia.org/wiki/File:A_scantron_pen_and_a_mechanical_pencil_for_The_South_Korea_College_Scholastic_Ability_Test,_2018.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 조국 사태(2019년)
 
 조국 사태는 한국 대학 입학 공정성에 있어 가장 중대한 위기였다. 문재인 대통령이 법무부 장관으로 지명한 조국은 그의 딸의 고려대학교 의과대학 입학을 위해 학력을 조작한 혐의로 수사를 받았다. 혐의에는 위조된 인턴십 증명서, 학술 논문의 부적절한 공저, 허위 비교과 활동이 포함되었다. 이 사건은 대규모 시위를 촉발하고 수시 입학 과정에 대한 근본적 개혁으로 이어졌다.
@@ -74,6 +80,11 @@ lastUpdated: "2026-03-11"
 
 **Regents of the University of California v. Bakke, 438 U.S. 265 (1978):** 파월 대법관의 결정적 의견은 인종 할당이 평등보호조항을 위반하지만 인종이 종합적 입학 과정에서 하나의 요소로 고려될 수 있다고 판시했다. 파월은 학문의 자유와 다양성의 교육적 이점을 강력한 이익으로 원용했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사. Bakke, Grutter, SFFA 사건이 이곳에서 판결되었다." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사. Bakke, Grutter, SFFA 사건이 이곳에서 판결되었다.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Grutter v. Bollinger, 543 U.S. 306 (2003):** 법원은 미시간 대학교 법학대학원의 종합적 인종 고려 입학 프로그램을 지지하면서, 학생 구성의 다양성이 가져오는 교육적 이점이 강력한 국가 이익을 구성한다고 판시했다. 오코너 대법관의 다수 의견은 25년 후에는 인종 고려 입학이 더 이상 필요하지 않을 것이라는 기대를 표명했다.
 
 **Gratz v. Bollinger, 539 U.S. 244 (2003):** 법원은 소수 인종에 대해 자동으로 20점을 부여하는 미시간 대학교의 학부 입학 점수 제도가 좁게 맞춤화되지 않았다며 위헌으로 판결했다.
@@ -89,6 +100,11 @@ lastUpdated: "2026-03-11"
 - 인종이 자신의 삶에 어떤 영향을 미쳤는지 논의할 수 있는 "개인 경험" 에세이(SFFA에 따라 허용)
 - 과소대표 커뮤니티 내 지역사회 조직과의 파트너십
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Johnston_Gate_Harvard_Sep_2016.jpg/1280px-Johnston_Gate_Harvard_Sep_2016.jpg" alt="하버드 야드의 존스턴 게이트. 하버드대 입학 정책은 SFFA v. Harvard(2023) 사건의 대상이었다." loading="lazy" />
+<figcaption>하버드 야드의 존스턴 게이트. 하버드대 입학 정책은 SFFA v. Harvard(2023) 사건의 대상이었다.<span class="credit">Asdfjrjjj, <a href="https://commons.wikimedia.org/wiki/File:Johnston_Gate_Harvard_Sep_2016.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 레거시 및 기부자 선호
 
 레거시 입학(동문 자녀에 대한 우대)과 기부자 선호는 SFFA 이후 점증하는 비판에 직면해 왔다. 하버드의 레거시 입학 관행에 대한 2023년 교육부 조사는 인종 고려 입학을 종식시키면서도 부유한 백인 지원자에게 불균형적으로 혜택을 주는 선호를 유지하는 것 사이의 긴장을 부각시켰다. 여러 주(콜로라도, 버지니아, 메릴랜드)가 공립대학에서의 레거시 선호를 제한하는 법안을 제정하거나 검토했다. 존스홉킨스와 앰허스트 칼리지는 자발적으로 레거시 선호를 폐지했으며, 동문 참여에 유의미한 감소가 없었다고 보고했다.
@@ -102,6 +118,11 @@ lastUpdated: "2026-03-11"
 ### Numerus Clausus 판결
 
 **BVerfGE 33, 303 (1972) -- Numerus Clausus I:** 이 기초적 판결은 기본법 제12조 제1항이 기존 대학 정원에 대한 파생적 참여권(derivatives Teilhaberecht)을 보장한다고 판시했다. 수요가 정원을 초과하는 경우, 입학 제한은 정당화되고 비례적이며 합리적 선발 기준에 기반해야 한다. 법원은 정원이 완전히 활용되어야 하며 선발 기준이 헌법적으로 적절해야 한다고 요구했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg" alt="카를스루에의 연방헌법재판소. 1972년과 2017년 정원제한(Numerus Clausus) 결정을 내렸다." loading="lazy" />
+<figcaption>카를스루에의 연방헌법재판소. 1972년과 2017년 정원제한(Numerus Clausus) 결정을 내렸다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **BVerfGE 147, 253 (2017) -- Numerus Clausus II (의대 입학):** 법원은 의대 입학 제도가 부분적으로 위헌이라고 판시했다. 주요 판시 내용:
 - 일정 비율의 정원에 대해 아비투어 성적에만 배타적으로 의존하는 것(Abiturbestenquote)은 합헌이지만, 아비투어 성적이 주 간에 충분히 비교 가능한 경우에만 그러하다.
@@ -123,6 +144,11 @@ lastUpdated: "2026-03-11"
 ### Stiftung für Hochschulzulassung
 
 Stiftung für Hochschulzulassung(대학입학재단, 구 ZVS)는 Dialogorientiertes Serviceverfahren(DoSV) 플랫폼을 통해 정원 제한 프로그램(현재 의학, 치의학, 수의학, 약학)의 중앙집중식 입학을 조정한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Geb%C3%A4ude_der_Stiftung_f%C3%BCr_Hochschulzulassung_in_Dortmund.jpg/1280px-Geb%C3%A4ude_der_Stiftung_f%C3%BCr_Hochschulzulassung_in_Dortmund.jpg" alt="도르트문트의 대학입학재단(Stiftung für Hochschulzulassung) 건물." loading="lazy" />
+<figcaption>도르트문트의 대학입학재단(Stiftung für Hochschulzulassung) 건물.<span class="credit">Hochschulstart, <a href="https://commons.wikimedia.org/wiki/File:Geb%C3%A4ude_der_Stiftung_f%C3%BCr_Hochschulzulassung_in_Dortmund.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 의학 학업 적성시험(TMS)
 
@@ -149,6 +175,11 @@ Test für Medizinische Studiengänge(TMS)는 의대를 위한 전공별 적성�
 ### 볼로냐 프로세스
 
 볼로냐 프로세스는 학위 구조(학사/석사)의 조화와 자격 인정을 통해 대학 입학에 중요한 함의를 가진다. 리스본 인정 협약(1997)은 한 서명국의 자격이 "실질적으로 상이한" 경우가 아닌 한 다른 서명국에서 인정되어야 한다고 요구하여, 국경간 이동과 입학을 촉진한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Archiginnasio_di_Bologna.jpg/1280px-Archiginnasio_di_Bologna.jpg" alt="볼로냐 대학의 아르키진나시오. 볼로냐 프로세스는 이 도시의 이름을 땄다." loading="lazy" />
+<figcaption>볼로냐 대학의 아르키진나시오. 볼로냐 프로세스는 이 도시의 이름을 땄다.<span class="credit">Anita.malina, <a href="https://commons.wikimedia.org/wiki/File:Archiginnasio_di_Bologna.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU 차별금지 체계
 

@@ -4,7 +4,8 @@ name: "赠与税：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "税法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/United_States_Treasury_Building.JPG/1280px-United_States_Treasury_Building.JPG"
+imageCredit: "Rchuon24, <a href=\"https://commons.wikimedia.org/wiki/File:United_States_Treasury_Building.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gift_tax"
 lastUpdated: "2026-03-16"
@@ -99,6 +100,11 @@ IRC第2601-2664条下的隔代转移税（GST税）对跳过一代的转移（�
 
 **Commissioner v. Duberstein, 363 U.S. 278 (1960)：** 确立了区分赠与和报酬的标准，裁定关键判定因素是转让人"超脱和无私的慷慨"，而非接收人的期望。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="在Commissioner诉Duberstein案（1960年）中界定税法上赠与含义的美国联邦最高法院。" loading="lazy" />
+<figcaption>在Commissioner诉Duberstein案（1960年）中界定税法上赠与含义的美国联邦最高法院。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Dickman v. Commissioner, 465 U.S. 330 (1984)：** 最高法院裁定家庭成员之间的无息活期贷款构成放弃利息的应税赠与，确立了经济利益无需涉及财产所有权转让的原则。
 
 **Estate of Strangi v. Commissioner, 417 F.3d 468 (5th Cir. 2005)：** 维持了国税局适用第2036(a)条无视在死亡前不久成立的家族有限合伙企业的做法，认定被继承人保留了对所转让资产的享用。
@@ -108,6 +114,11 @@ IRC第2601-2664条下的隔代转移税（GST税）对跳过一代的转移（�
 ### 法律框架
 
 德国的赠与税由《继承税和赠与税法》（Erbschaftsteuer- und Schenkungsteuergesetz, ErbStG）规定，在联邦宪法法院2014年12月17日里程碑裁决（1 BvL 21/12）后于2016年进行了重大修改。赠与税（Schenkungsteuer）和继承税（Erbschaftsteuer）被视为具有相同税率和免税额的同一税种，区别仅在于触发事件（生前转让与死后转让）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Bundesfinanzhof_M%C3%BCnchen_1.jpg/1280px-Bundesfinanzhof_M%C3%BCnchen_1.jpg" alt="德国税务案件最高法院——慕尼黑联邦财政法院（Bundesfinanzhof）。" loading="lazy" />
+<figcaption>德国税务案件最高法院——慕尼黑联邦财政法院（Bundesfinanzhof）。<span class="credit">Ricardalovesmonuments, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_M%C3%BCnchen_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 税级与税率
 
@@ -159,6 +170,11 @@ ErbStG第7(1)条广泛定义应税赠与为一人以另一人为代价获得的�
 
 欧洲人权法院根据《第1号议定书》第1条处理了赠与税诉讼：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Jokela v. Finland案（申诉号28856/95，2002年）：** 虽然主要是征收案，但法院确认基于财产估值的税务评估必须与实际市场价值有合理关系，武断的估值方法可能违反财产权。
 
 **Burden v. United Kingdom案（申诉号13378/05，2008年）：** 大审判庭裁定，同住的姐妹在一方去世时将面临继承税（不同于免税的已婚夫妇或民事伴侣）不构成《第14条》与《第1号议定书》第1条下的歧视，因为她们的关系与婚姻在性质上不同。虽然该案涉及继承税，但同一原则适用于配偶赠与税免税。
@@ -168,6 +184,11 @@ ErbStG第7(1)条广泛定义应税赠与为一人以另一人为代价获得的�
 ### 欧盟自由流通与赠与税
 
 欧盟法院已审查了基于居住地歧视的成员国赠与税条款：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="在Mattner案（C-510/08）中将资本自由流动原则适用于赠与税免税额的欧盟法院。" loading="lazy" />
+<figcaption>在Mattner案（C-510/08）中将资本自由流动原则适用于赠与税免税额的欧盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Mattner v. Finanzamt Velbert案（C-510/08，2010年）：** 法院裁定，德国对居住在德国的父母向子女赠与给予40万欧元免税额、但对非居民受赠人仅给予2,000欧元免税额的规定违反了TFEU第63条下的资本自由流通。这导致德国修改了ErbStG第2(3)条，允许非居民选择无限制纳税义务并享受全额个人免税额。
 

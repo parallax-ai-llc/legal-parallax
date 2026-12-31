@@ -4,7 +4,8 @@ name: "주둔군지위협정: 관할권 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["국제법", "군사법", "양자 협정"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Brussels_NATO_Headquarters.jpg/1280px-Brussels_NATO_Headquarters.jpg"
+imageCredit: "Ad Meskens, <a href=\"https://commons.wikimedia.org/wiki/File:Brussels_NATO_Headquarters.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Status_of_forces_agreement"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한미 SOFA는 대한민국과 미합중국 간의 상호방위조약(한미상호방위조약, 1953년 10월 1일 서명) 제4조에 따라 체결되었다. 원래의 SOFA는 1966년 7월 9일에 서명되어 1967년 2월 9일에 발효되었다. 미군 인력 관련 사건을 계기로 수년간의 공공 압력에 이어 2001년에 대폭적인 개정이 합의되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/U_S_Army_Garrison_Humphreys_Change_of_Command_Ceremony_%289173924%29.jpg/1280px-U_S_Army_Garrison_Humphreys_Change_of_Command_Ceremony_%289173924%29.jpg" alt="평택 캠프 험프리스의 행사. 주한미군의 법적 지위는 한미 주둔군지위협정(SOFA)이 규율한다." loading="lazy" />
+<figcaption>평택 캠프 험프리스의 행사. 주한미군의 법적 지위는 한미 주둔군지위협정(SOFA)이 규율한다.<span class="credit">U.S. Army USAG-H by [null Courtesy], <a href="https://commons.wikimedia.org/wiki/File:U_S_Army_Garrison_Humphreys_Change_of_Command_Ceremony_(9173924).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 형사 관할권 (제22조)
 
@@ -64,6 +70,11 @@ lastUpdated: "2026-03-11"
 
 미국은 100개 이상의 국가와 SOFA를 유지하며 세계 최대의 해외 군사시설 네트워크(약 80개국에 약 750개 기지)를 운영하고 있다. 주요 다자 SOFA는 NATO 주둔군지위협정(북대서양조약 당사국 간의 군대의 지위에 관한 협정, 1951년 6월 19일)이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Aerial_photograph_of_the_Pentagon.jpg/1280px-Aerial_photograph_of_the_Pentagon.jpg" alt="주둔국과 SOFA를 협상하는 미국 국방부 본부 펜타곤." loading="lazy" />
+<figcaption>주둔국과 SOFA를 협상하는 미국 국방부 본부 펜타곤.<span class="credit">David, <a href="https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_the_Pentagon.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **NATO SOFA 제7조 (형사 관할권):** 이 핵심 조항은 우선순위를 가진 동시적 관할권을 수립한다: 파견국은 공무로 인한 범죄와 파견국의 재산, 안보 또는 인력에 대한 범죄에 대해 우선 관할권을 가지며; 주둔국은 기타 모든 경우에 우선 관할권을 가진다. 어느 국가든 자국의 우선 관할권을 포기하도록 요청할 수 있다.
 
 **양자 SOFA:** 미국은 특정 관계에 맞춘 양자 SOFA를 협상한다. 주요 양자 SOFA에는 한미 SOFA, 미일 SOFA (안보협력조약 제6조에 따른 협정, 1960), 필리핀 방문군 협정(VFA, 1998; 방위협력강화협정, 2014), 그리고 이라크-미국 전략적 체계 협정(2008)이 포함된다.
@@ -92,6 +103,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일은 유럽에서 최대 규모의 미군을 주둔시키고 있으며, 약 35,000명의 미군 인력이 람슈타인 공군기지(Ramstein Air Base), 란트슈툴 지역의료센터(Landstuhl Regional Medical Center), 미 육군 슈투트가르트 주둔지를 포함한 시설에 배치되어 있다. 독일 내 외국군의 법적 체계는 여러 층의 구조를 통해 운영된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Europe_District_supported%2C_managed_construction_projects_around_U.S._air_base_%283985995069%29.jpg/1280px-Europe_District_supported%2C_managed_construction_projects_around_U.S._air_base_%283985995069%29.jpg" alt="라인란트팔츠주의 람슈타인 공군기지. 독일 주둔 미군은 NATO SOFA와 그 보충협정에 따라 운영된다." loading="lazy" />
+<figcaption>라인란트팔츠주의 람슈타인 공군기지. 독일 주둔 미군은 NATO SOFA와 그 보충협정에 따라 운영된다.<span class="credit">U.S. Army Corps of Engineers Europe District from Wiesbaden, Germany, <a href="https://commons.wikimedia.org/wiki/File:Europe_District_supported,_managed_construction_projects_around_U.S._air_base_(3985995069).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **NATO SOFA (1951):** 독일은 1955년 NATO 가입 시 NATO SOFA에 가입하였다. 이 협정은 독일에 주둔하는 모든 NATO 군에 적용된다.
 
@@ -125,6 +141,11 @@ lastUpdated: "2026-03-11"
 ### NATO SOFA 체계
 
 1951년 6월 19일의 NATO SOFA는 서방 군사 동맹을 위한 기본적인 다자 SOFA 체계를 제공한다. 모든 NATO 회원국이 당사국이다. 주요 조항에는 제1조(「군대」, 「민간 구성원」 및 「부양가족」의 정의), 제7조(형사 관할권), 제8조(민사 청구 및 손해배상), 제9조(관세 및 세금 면제)가 포함된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="프랑스 스트라스부르의 유럽인권재판소. Al-Skeini v. UK(2011)는 해외 주둔 영국군에도 협약상 관할권이 미친다고 보았다." loading="lazy" />
+<figcaption>프랑스 스트라스부르의 유럽인권재판소. Al-Skeini v. UK(2011)는 해외 주둔 영국군에도 협약상 관할권이 미친다고 보았다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 유럽인권재판소 판례법
 

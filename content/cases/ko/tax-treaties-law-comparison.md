@@ -4,7 +4,8 @@ name: "조세조약: 다국적 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법적 분석", "비교법", "국제조세법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Ch%C3%A2teau_de_la_Muette,_Paris_19_March_2019_001.jpg/1280px-Ch%C3%A2teau_de_la_Muette,_Paris_19_March_2019_001.jpg"
+imageCredit: "MySociety, <a href=\"https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_19_March_2019_001.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tax_treaty"
 lastUpdated: "2026-03-16"
@@ -109,6 +110,11 @@ IRC Section 871(h) 및 881(c)에 따라 미국은 조약 조항과 관계없이 
 
 **Boulez v. Commissioner, 83 T.C. 584 (1984):** 조세법원은 지휘자 피에르 불레즈에 대한 지급이 미독 조세조약상 사용료에 해당하는지 인적 용역 소득에 해당하는지를 검토하며, 원천징수세율 결정에서 조약상 소득 성격분류의 중요성을 예시했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Pierre_Boulez_1968.jpg/1280px-Pierre_Boulez_1968.jpg" alt="피에르 불레즈" loading="lazy" />
+<figcaption>지휘자 피에르 불레즈. Boulez v. Commissioner(1984)에서 미국 녹음 보수는 조약상 면세 사용료가 아닌 인적용역소득으로 판단되었다.<span class="credit">Joost Evers (ANEFO), <a href="https://commons.wikimedia.org/wiki/File:Pierre_Boulez_1968.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></span></figcaption>
+</figure>
+
 **National Westminster Bank, PLC v. United States, 512 F.3d 1347 (Fed. Cir. 2008):** 연방순회법원은 지점이익세와 관련된 조약 혜택과 국내 규정 간의 상호작용을 다루며, 비차별 조항과 국내 남용방지 규칙 간의 관계를 명확히 했다.
 
 ## 독일
@@ -139,6 +145,11 @@ IRC Section 871(h) 및 881(c)에 따라 미국은 조약 조항과 관계없이 
 **BFH 결정 I R 75/09 (2013):** 법원은 외국 기업이 서버에 대한 실효적 지배력을 가진 경우 독일 내 서버 인프라의 사용이 고정사업장을 구성할 수 있다고 판시하며, 전자상거래에 대한 OECD 주석의 지침을 적용했다.
 
 **BFH 결정 I R 54/14 (2016):** 독립대리인 예외를 다루며, 대리인이 다른 본인도 대리하고 있었음에도 불구하고 독일 내에서 계약을 협상하고 체결하는 광범위한 권한을 가진 대리인이 종속대리인 고정사업장을 구성한다고 판시했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Bundesfinanzhof_M%C3%BCnchen_1.jpg/1280px-Bundesfinanzhof_M%C3%BCnchen_1.jpg" alt="뮌헨의 독일 연방재정법원(BFH)" loading="lazy" />
+<figcaption>뮌헨의 독일 연방재정법원(BFH)<span class="credit">Ricardalovesmonuments, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_M%C3%BCnchen_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 조약 남용 방지
 
@@ -205,6 +216,11 @@ MLI(2017년 6월 7일 서명 개방; 2018년 7월 1일 발효)는 관할권이 �
 ### ECHR과 조세조약 분쟁
 
 **Stec v. United Kingdom (Application No. 65731/01, 2006):** 직접적인 조세조약 사건은 아니나, 재정 정책에 대한 평가의 여지에 관한 대재판부의 논의가 조약 혜택 분쟁에 적용되어 왔다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 건물<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **National & Provincial Building Society v. United Kingdom (Application No. 21319/93, 1997):** 법원은 의도하지 않은 세금 허점을 차단하기 위해 제정된 소급 세금 입법을 지지하며, 국가가 세금 제도를 설계하는 데 있어 넓은 재량을 가진다고 확립했으며, 이는 조약 무효화 상황에 관련된다.
 

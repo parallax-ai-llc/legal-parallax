@@ -4,7 +4,8 @@ name: "Gesetze zum barmherzigen Samariter: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Deliktsrecht", "Notfallrecht", "Öffentliche Gesundheit"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Vincent_van_Gogh_-_The_Good_Samaritan%2C_1890_-_Google_Art_Project.jpg/1280px-Vincent_van_Gogh_-_The_Good_Samaritan%2C_1890_-_Google_Art_Project.jpg"
+imageCredit: "After Eugène Delacroix / Vincent van Gogh, <a href=\"https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Good_Samaritan,_1890_-_Google_Art_Project.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Good_Samaritan_law"
 lastUpdated: "2026-03-11"
@@ -125,11 +126,21 @@ Personen, die bei der Nothilfeleistung verletzt werden, sind durch die gesetzlic
 
 Deutschland weist eine der niedrigsten Laienreanimationsraten in Westeuropa auf (etwa 40 % im Jahr 2024, verglichen mit über 70 % in skandinavischen Ländern). Dies hat gesetzgeberische und Bildungsinitiativen veranlasst, einschließlich der Kampagne „Prüfen - Rufen - Drücken" und der Ausweitung öffentlicher AED-Netzwerke.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/AED_Wroclaw_main_station_2013_P01.JPG/1280px-AED_Wroclaw_main_station_2013_P01.JPG" alt="Ein öffentlich zugänglicher automatisierter externer Defibrillator (AED) in einem Bahnhof." loading="lazy" />
+<figcaption>Ein öffentlich zugänglicher automatisierter externer Defibrillator (AED) in einem Bahnhof.<span class="credit">Pnapora, <a href="https://commons.wikimedia.org/wiki/File:AED_Wroclaw_main_station_2013_P01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## EGMR & EU
 
 ### Europäischer Gerichtshof für Menschenrechte
 
 Der EGMR hat sich mit Rettungspflichten über den Rahmen positiver Verpflichtungen befasst.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Der Europäische Gerichtshof für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Der Europäische Gerichtshof für Menschenrechte in Straßburg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Osman gegen Vereinigtes Königreich (Beschwerde Nr. 23452/94, Urteil vom 28. Oktober 1998):** Der Gerichtshof stellte fest, dass Artikel 2 eine positive Verpflichtung der Staaten begründet, operative Präventivmaßnahmen zum Schutz des Lebens zu ergreifen, wenn die Behörden von einer realen und unmittelbaren Lebensgefahr wussten oder hätten wissen müssen.
 
@@ -154,6 +165,11 @@ Common-Law-Rechtsordnungen (Irland, Vereinigtes Königreich vor dem Brexit) erle
 ### European Resuscitation Council
 
 Der European Resuscitation Council (ERC) hat Leitlinien veröffentlicht, die allen EU-Mitgliedstaaten empfehlen, Gesetze zu erlassen, die Folgendes vorsehen: (1) rechtliche Immunität für Laienhelfer, die HLW durchführen, (2) verpflichtende Erste-Hilfe- und HLW-Ausbildung in Schulen sowie (3) öffentlichen Zugang zu AEDs. Die ERC-Leitlinien 2021 stellen fest, dass die Angst vor rechtlichen Konsequenzen in vielen europäischen Ländern eine erhebliche Barriere für Laienreanimation bleibt und dass Good-Samaritan-Gesetze mit höheren Laienhelferraten verbunden sind.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/CPR_training-04.jpg/1280px-CPR_training-04.jpg" alt="Training der Herz-Lungen-Wiederbelebung (HLW) an einer Übungspuppe." loading="lazy" />
+<figcaption>Training der Herz-Lungen-Wiederbelebung (HLW) an einer Übungspuppe.<span class="credit">Rama, <a href="https://commons.wikimedia.org/wiki/File:CPR_training-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en">CC BY-SA 2.0 fr</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

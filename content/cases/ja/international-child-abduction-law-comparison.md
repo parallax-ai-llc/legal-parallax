@@ -4,7 +4,8 @@ name: "国際的な子の奪取：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["家族法", "国際法", "子どもの権利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Friedenspalast_Den_Haag.jpg/1280px-Friedenspalast_Den_Haag.jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:Friedenspalast_Den_Haag.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/International_child_abduction"
 lastUpdated: "2026-03-11"
@@ -90,9 +91,19 @@ lastUpdated: "2026-03-11"
 
 **Golan v. Saada, 596 U.S. 666 (2022)：** 裁判所は、第13条(b)の重大な危険の例外を検討する裁判所は、返還を拒否する前に改善措置（要請国における約束や保護命令など）を考慮することを義務付けられていないと判示した。この判決は、改善措置の考慮を義務付ける一部の巡回裁判所が適用していた一律的なルールを否定した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="米国連邦最高裁判所の建物" loading="lazy" />
+<figcaption>Abbott v. Abbott（2010年）、Chafin v. Chafin（2013年）、Lozano v. Montoya Alvarez（2014年）でハーグ条約を解釈した米国連邦最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### ゴールドマン法（2014年）
 
 母親によりブラジルに連れ去られたSean Goldmanの事件にちなんで名付けられたゴールドマン法は、条約の不遵守のパターンを示す国に対処するための強化されたメカニズムを確立した。同法は、奪取事件を解決しない国に対して、デマルシュ、二国間プログラムの停止、ビザ制限を含む措置をとることを国務長官に認可している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg/1280px-Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg" alt="米国国務省ハリー・S・トルーマン・ビル" loading="lazy" />
+<figcaption>条約上の米国中央当局として、ゴールドマン法に基づき条約不履行国を報告する米国国務省。<span class="credit">U.S. Department of State, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building,_Washington,_D.C.,_spring_2024_-_15.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 法執行
 
@@ -163,6 +174,11 @@ StGB第235条（Entziehung Minderjähriger――未成年者の引き離し）�
 **X v. Latvia (Application No. 27853/09, Grand Chamber, November 26, 2013)：** 大法廷は条約と第8条の関係の明確化を図り、子の最善の利益は考慮されなければならないが、この評価は条約の特定の枠組みの中で行われると判示した。裁判所は条約上の例外を真摯に考慮しなければならないが、完全な監護権評価を行う必要はない。
 
 **K.J. v. Poland (Application No. 30813/14, March 1, 2016)：** 裁判所は、ポーランド当局がハーグ条約の返還命令を執行するための適切な措置を講じなかったことについて第8条違反を認定し、返還を容易にする国家の積極的義務を強調した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>X v. Latvia（2013年）などでハーグ条約上の返還手続を第8条に照らして審査した欧州人権裁判所。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### ブリュッセルII terの強化された手続
 

@@ -4,7 +4,8 @@ name: "Capital Gains Tax: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Tax Law", "Investment Regulation", "Financial Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/New_York_Stock_Exchange_August_2017_02.jpg/1280px-New_York_Stock_Exchange_August_2017_02.jpg"
+imageCredit: "Arild Vågen, <a href=\"https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Capital_gains_tax"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ Capital gains tax -- levied on the profit realized from the sale or disposition 
 
 South Korea's capital gains tax provisions are found primarily in Chapter V of the Income Tax Act (소득세법 제5장 양도소득세). Capital gains are taxed separately from global income (종합소득), with their own rate structure and deduction rules. The system places particular emphasis on real estate gains, reflecting decades of policy aimed at curbing speculative property transactions in a market characterized by extreme price volatility in major metropolitan areas.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service%28NTS%29.jpg/1280px-South_Korea_National_Tax_Service%28NTS%29.jpg" alt="National Tax Service headquarters in Sejong, South Korea" loading="lazy" />
+<figcaption>The National Tax Service in Sejong administers capital gains tax under Chapter V of the Income Tax Act.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Real Estate Capital Gains
 
 | Holding Period / Classification | Rate |
@@ -42,6 +48,11 @@ South Korea's capital gains tax provisions are found primarily in Chapter V of t
 | Over 2 years | Basic progressive rates (6-45%) |
 | Multi-homeowner surcharge (2+ homes) | Additional 20% (designated areas) |
 | Multi-homeowner surcharge (3+ homes) | Additional 30% (designated areas) |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg/1280px-Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg" alt="High-rise apartment complex in Daechi-dong, Gangnam, Seoul" loading="lazy" />
+<figcaption>Apartments in Seoul's Gangnam district, where gains on multi-home ownership have long been the main target of Korea's capital gains tax policy.<span class="credit">kallerna, <a href="https://commons.wikimedia.org/wiki/File:Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 The designation of 투기과열지구 (speculative overheated districts) and 조정대상지역 (adjustment target areas) triggers the higher rates. Seoul and surrounding Gyeonggi Province have been consistently designated, though some areas were de-designated in 2022-2023 as the housing market cooled.
 
@@ -85,6 +96,11 @@ The TCJA created Qualified Opportunity Zones (26 U.S.C. Section 1400Z-2), provid
 
 **Cottage Savings Association v. Commissioner, 499 U.S. 554 (1991):** The Supreme Court held that an exchange of economically similar mortgage portfolios constituted a "realization" event for capital gains purposes because the properties exchanged were "materially different" in their legal entitlements, establishing the materiality standard for realization.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court building in Washington, D.C." loading="lazy" />
+<figcaption>The Supreme Court defined realization for capital gains purposes in Cottage Savings Association v. Commissioner (1991).<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Helvering v. Horst, 311 U.S. 112 (1940):** Established the assignment of income doctrine in the capital gains context, preventing taxpayers from avoiding capital gains by assigning income-producing property rights to related parties.
 
 ## Germany
@@ -96,6 +112,11 @@ Germany's capital gains tax treatment differs significantly depending on the typ
 ### Financial Assets -- Abgeltungsteuer
 
 Since January 1, 2009, gains from the disposition of financial assets (stocks, bonds, investment fund shares, derivatives) held in private portfolios are subject to the Abgeltungsteuer (flat withholding tax) at a rate of 25 percent, plus 5.5 percent solidarity surcharge on the tax amount (effective rate approximately 26.375 percent), plus church tax if applicable. This replaced the previous system under which private capital gains on securities held for more than one year (the former Spekulationsfrist) were completely tax-free.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Frankfurt_Stock_Exchange_%28Ank_Kumar%29_03.jpg/1280px-Frankfurt_Stock_Exchange_%28Ank_Kumar%29_03.jpg" alt="Frankfurt Stock Exchange building" loading="lazy" />
+<figcaption>Since 2009, private gains on shares traded on exchanges such as Frankfurt are subject to the 25 percent Abgeltungsteuer.<span class="credit">Ank Kumar, <a href="https://commons.wikimedia.org/wiki/File:Frankfurt_Stock_Exchange_(Ank_Kumar)_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Real Estate -- Spekulationsfrist
 
@@ -118,6 +139,11 @@ Germany imposes strict loss offset limitations (Verlustverrechnungsbeschränkung
 ### CJEU Exit Taxation Case Law
 
 The CJEU has developed a significant body of case law constraining member state exit taxes on unrealized capital gains:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice in Luxembourg held in National Grid Indus (C-371/10, 2011) that immediate collection of exit taxes on unrealized gains is disproportionate.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **National Grid Indus (C-371/10, 2011):** The Court held that the Netherlands' immediate collection of tax on unrealized gains when a company transferred its seat to the United Kingdom violated the freedom of establishment. While assessment of the tax at the time of transfer was permissible, immediate collection was disproportionate. Member states must offer the option of deferred payment.
 

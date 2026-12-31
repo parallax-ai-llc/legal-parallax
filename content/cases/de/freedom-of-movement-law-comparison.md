@@ -4,7 +4,8 @@ name: "Freizügigkeit: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Verfassungsrecht", "Einwanderungsrecht", "Menschenrechte"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Luxembourg-Schengen-Memorial_free_borders-01ESD.jpg/1280px-Luxembourg-Schengen-Memorial_free_borders-01ESD.jpg"
+imageCredit: "Rikki Mitterer, <a href=\"https://commons.wikimedia.org/wiki/File:Luxembourg-Schengen-Memorial_free_borders-01ESD.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_movement"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ Artikel 14 der Verfassung lautet: „Alle Bürger genießen die Freiheit des Woh
 
 Das Passgesetz (여권법) regelt die Ausstellung und den Entzug von Pässen. Der Außenminister kann die Ausstellung eines Passes verweigern oder einen Pass entziehen, wenn Gründe der nationalen Sicherheit vorliegen, der Antragsteller Steuerrückstände oberhalb einer bestimmten Schwelle aufweist oder gegen ihn ein Strafverfahren anhängig ist.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/KOR_ePassport.jpg" alt="Ein südkoreanischer elektronischer Reisepass" loading="lazy" />
+<figcaption>Ein südkoreanischer elektronischer Reisepass<span class="credit">Globalpasser, <a href="https://commons.wikimedia.org/wiki/File:KOR_ePassport.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 Das Gesetz über den innerkoreanischen Austausch und die Zusammenarbeit (남북교류협력에 관한 법률) verbietet südkoreanischen Bürgern Reisen nach Nordkorea ohne vorherige Genehmigung der Regierung. Unerlaubte Reisen nach Nordkorea werden mit Freiheitsstrafe geahndet. Das Verfassungsgericht hat diese Beschränkung angesichts der besonderen Sicherheitslage auf der koreanischen Halbinsel als legitime Einschränkung der Freizügigkeit aufrechterhalten.
 
 ### Meldesystem (주민등록제도)
@@ -66,6 +72,11 @@ Die Verfassung enthält kein ausdrückliches Recht auf Bewegungsfreiheit, doch d
 **Kent v. Dulles, 357 U.S. 116 (1958):** Der Gerichtshof entschied, dass das Recht auf Auslandsreisen ein durch die Due Process Clause des Fünften Zusatzartikels geschütztes Freiheitsinteresse darstellt und das Ermessen des Außenministers zur Verweigerung von Pässen begrenzt.
 
 Der FAST Act (2015) verpflichtet das Außenministerium, Pässen von Personen mit erheblichen Steuerrückständen über 62.000 US-Dollar zu verweigern oder zu entziehen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### COVID-19 und Freizügigkeit
 
@@ -119,6 +130,11 @@ Das 2019 erlassene und 2023 grundlegend reformierte Fachkräfteeinwanderungsgese
 
 Der Schengen-Raum, durch das Schengener Abkommen von 1985 errichtet und durch den Vertrag von Amsterdam (1997) in das EU-Recht überführt, schafft eine Zone passfreien Reisens, die derzeit 29 Staaten umfasst (25 EU-Mitglieder sowie Island, Liechtenstein, Norwegen und die Schweiz). Bulgarien und Rumänien sind 2024 vollständig beigetreten. Der Schengener Grenzkodex (Verordnung 2016/399) regelt die Außengrenze und erlaubt die vorübergehende Wiedereinführung interner Grenzkontrollen unter außergewöhnlichen Umständen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b2/Bilingual_Schengen_border_sign%2C_Belgium.JPG" alt="Ein Schild an einer Schengen-Binnengrenze in Belgien, an der keine Passkontrollen stattfinden" loading="lazy" />
+<figcaption>Ein Schild an einer Schengen-Binnengrenze in Belgien, an der keine Passkontrollen stattfinden<span class="credit">Smiley.toerist (cropped by Kontrollstellekundl), <a href="https://commons.wikimedia.org/wiki/File:Bilingual_Schengen_border_sign,_Belgium.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### COVID-19 und EU-Freizügigkeit
 
 Die COVID-19-Pandemie löste beispiellose Einschränkungen der Freizügigkeit innerhalb der EU aus. Mitgliedstaaten führten einseitig interne Grenzkontrollen wieder ein und verhängten Reisebeschränkungen. Die EU reagierte mit Koordinierungsmaßnahmen:
@@ -134,6 +150,11 @@ Die COVID-19-Pandemie löste beispiellose Einschränkungen der Freizügigkeit in
 **De Tommaso ./. Italien (Beschwerde-Nr. 43395/09, Große Kammer, 2017):** Die Große Kammer entschied, dass präventive Maßnahmen, die einer einer Straftat verdächtigen Person Aufenthaltspflichten und Bewegungsbeschränkungen auferlegten, Artikel 2 des 4. Zusatzprotokolls verletzten, da die gesetzliche Grundlage nicht hinreichend präzise war.
 
 **Khlyustov ./. Russland (Beschwerde-Nr. 28975/05, 2013):** Das Gericht stellte fest, dass ein während der Ermittlungen gegen einen Angeklagten verhängtes Ausreiseverbot aufgrund seiner übermäßigen Dauer und des Fehlens einer regelmäßigen Überprüfung seiner Notwendigkeit Artikel 2 des 4. Zusatzprotokolls verletzte.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Rechtsvergleichende Analyse
 

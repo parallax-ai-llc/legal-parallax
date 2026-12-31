@@ -4,7 +4,8 @@ name: "Franchise-Recht: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Vertragsrecht", "Handelsrecht", "Wirtschaftsregulierung"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/7-Eleven_store_Ahyeon_shop_20180915_134614.jpg/1280px-7-Eleven_store_Ahyeon_shop_20180915_134614.jpg"
+imageCredit: "LERK, <a href=\"https://commons.wikimedia.org/wiki/File:7-Eleven_store_Ahyeon_shop_20180915_134614.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Franchising"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ Südkorea ist bemerkenswert für seine starke Franchisenehmer-Vereinigungsbewegu
 ### Rechtsrahmen
 
 Die Vereinigten Staaten verfolgen einen dualen bundesstaatlich-einzelstaatlichen Regulierungsansatz im Franchise-Recht.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="Das Gebäude der Federal Trade Commission in Washington, D.C." loading="lazy" />
+<figcaption>Das Gebäude der Federal Trade Commission in Washington, D.C.<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **FTC Franchise Rule (16 CFR Part 436):** Die Franchise Rule der Federal Trade Commission, ursprünglich 1978 erlassen und mit Wirkung zum 1. Juli 2007 umfassend überarbeitet, verpflichtet Franchisegeber, potenziellen Franchisenehmern ein Franchise Disclosure Document (FDD) mit 23 spezifizierten Informationspunkten mindestens 14 Kalendertage vor Unterzeichnung einer verbindlichen Vereinbarung oder Zahlung einer Gegenleistung zur Verfügung zu stellen. Die 23 Punkte umfassen den geschäftlichen Hintergrund des Franchisegebers, seine Rechtsstreitgeschichte, Insolvenzgeschichte, anfänglichen und laufenden Gebühren, Pflichten des Franchisenehmers, Gebiet, Angaben zur finanziellen Leistung und geprüfte Jahresabschlüsse.
 
@@ -111,6 +117,11 @@ Deutsche Gerichte haben gelegentlich die Vorschriften des HGB-Handelsvertreterre
 ### EU-Wettbewerbsrahmen
 
 Der primäre Einfluss der Europäischen Union auf das Franchise-Recht ergibt sich aus ihren Wettbewerbsregeln für vertikale Vereinbarungen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Der Gerichtshof der Europäischen Union in Luxemburg" loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Vertikal-Gruppenfreistellungsverordnung (EU) 2022/720:** Diese Verordnung, die die Verordnung (EU) 330/2010 ersetzte und am 1. Juni 2022 in Kraft trat, bietet einen Safe Harbor für vertikale Vereinbarungen -- einschließlich Franchise-Verträge -- wenn die Marktanteile sowohl des Franchisegebers als auch des Franchisenehmers 30 Prozent nicht überschreiten. Die Verordnung erlaubt bestimmte Gebiets- und Kundenbeschränkungen, die für den Betrieb eines Franchisesystems notwendig sind, einschließlich der Verpflichtung des Franchisenehmers, nicht an bestimmte Kundenkategorien oder außerhalb eines zugewiesenen Gebiets zu verkaufen, und der Verpflichtung, das geistige Eigentum des Franchisegebers nur für die Zwecke des Franchise zu nutzen.
 

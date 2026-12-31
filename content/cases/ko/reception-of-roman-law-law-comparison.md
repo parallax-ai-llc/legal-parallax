@@ -4,7 +4,8 @@ name: "로마법의 계수: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사"
 occupation: ["법제사", "비교법", "법철학"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Corpus_Iuris_Civilis_-_Dion%C3%ADsio_Godofredo_-_1583.jpg/1280px-Corpus_Iuris_Civilis_-_Dion%C3%ADsio_Godofredo_-_1583.jpg"
+imageCredit: "IusRomanum, <a href=\"https://commons.wikimedia.org/wiki/File:Corpus_Iuris_Civilis_-_Dion%C3%ADsio_Godofredo_-_1583.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Reception_of_Roman_law"
 lastUpdated: "2026-03-16"
@@ -41,6 +42,11 @@ lastUpdated: "2026-03-16"
 2. **학설휘찬(Digesta, Pandectae)** (533): 50권으로 조직된 고전기 법학자 저술 발췌 모음집 -- 가장 중요하고 영향력 있는 부분.
 3. **법학제요(Institutiones)** (533): 2세기 가이우스의 *Institutes*에 기초한 법학생용 입문 교과서.
 4. **신칙법(Novellae)** (534-565): 법전화 이후 유스티니아누스가 공포한 새로운 법률(constitutiones).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg/1280px-Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg" alt="라벤나 산 비탈레 성당 모자이크 속 유스티니아누스 1세." loading="lazy" />
+<figcaption>라벤나 산 비탈레 성당 모자이크 속 유스티니아누스 1세.<span class="credit">Petar Milošević, <a href="https://commons.wikimedia.org/wiki/File:Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_(Ravenna).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 *학설휘찬*만으로도 5세기에 걸친 39명의 법학자의 약 9,000개 발췌문을 담고 있었으며 -- 세계사에서 어떤 편찬과도 비교할 수 있는 규모와 영향력의 지적 업적이었다.
 
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-16"
 
 오스만 제국의 유럽(궁극적으로 로마에서 파생된) 법과의 교류는 독특한 형태의 법적 계수를 대표한다. *메젤레*(*Majallat al-Ahkam al-'Adliyya*, 1869-1876)는 아흐메드 제브데트 파샤(Ahmed Cevdet Pasha)가 기초하여 한나피 상법 및 민법을 유럽 방식의 1,851개 조문 법전으로 법전화하였다. 실체적 내용은 이슬람 법학에서 도출하였으나, 형식 -- 번호가 매겨진 조문의 체계적 법전화 -- 은 그 자체가 로마법 전통의 산물인 유럽(특히 프랑스) 모델에서 차용하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Ahmed_Cevdet_Pasha.jpg" alt="오스만 메젤레 편찬을 이끈 아흐메트 제브데트 파샤." loading="lazy" />
+<figcaption>오스만 메젤레 편찬을 이끈 아흐메트 제브데트 파샤.<span class="credit">Osman Nuri, <a href="https://commons.wikimedia.org/wiki/File:Ahmed_Cevdet_Pasha.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 오스만 후계국가들에서 유럽식 법전의 후속 채택 -- 터키 민법전(1926, 스위스 ZGB를 모델로), 이집트 민법전(1948, 압드 알라작 알산후리가 이슬람과 프랑스의 영향을 결합하여 기초), 이라크 민법전(1951, 역시 알산후리의 작업) -- 은 이슬람 법체계에 대한 로마에서 파생된 법적 개념의 직접적 계수를 대표한다.
 
 ## 중세 유럽 전통
@@ -90,11 +101,21 @@ lastUpdated: "2026-03-16"
 
 11세기 말 볼로냐에서 *학설휘찬*의 재발견과 체계적 연구는 유럽 지성사에서 가장 중요한 사건 중 하나이다. 전통적 창시자는 이르네리우스(Irnerius, c. 1050-1125 이후)로, 그가 유스티니아누스 텍스트에 대한 체계적 강의를 시작함으로써 "법의 등불을 밝혔다"(lucerna iuris)고 전해진다. 유럽 최초의 대학인 볼로냐 대학은 로마법 연구에서 직접 성장하였으며, 법학부가 그 지적 중심으로 남았다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Luigi_Serra_-_Irnerio_che_glossa_le_antiche_leggi.jpg/1280px-Luigi_Serra_-_Irnerio_che_glossa_le_antiche_leggi.jpg" alt="볼로냐에서 옛 법에 주석을 다는 이르네리우스(루이지 세라 그림)." loading="lazy" />
+<figcaption>볼로냐에서 옛 법에 주석을 다는 이르네리우스(루이지 세라 그림).<span class="credit">Luigi Serra, <a href="https://commons.wikimedia.org/wiki/File:Luigi_Serra_-_Irnerio_che_glossa_le_antiche_leggi.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 주석학파는 독특한 문헌 분석 방법을 발전시켰다: 글로사(glossa, 주석)는 유스티니아누스 텍스트의 단어, 구절 또는 문장을 설명하는 난외 또는 행간 주해였다. 1세기 이상에 걸친 축적된 주석 작업을 통해 볼로냐 학자들은 방대한 주석 체계를 생산하였다. 아쿠르시우스(Accursius, c. 1182-1263)는 모든 주요 선행자의 주석을 하나의 표준적 주석으로 집대성하고 조화시킨 *Glossa Ordinaria*(c. 1230)를 편찬하여 결정적 종합을 이루었다. *Glossa Ordinaria*는 "주석이 인정하지 않는 것은 법정도 인정하지 않는다"(quidquid non agnoscit glossa, non agnoscit curia)라는 원칙이 형성될 만큼 권위 있게 되었다.
 
 ### 주해학파와 보통법(Ius Commune)
 
 주해학파(후기 주석학파)는 주로 13세기 후반에서 15세기에 걸쳐 활동하며, 로마법을 학문적 연구의 대상에서 동시대 분쟁에 적용 가능한 살아있는 법체계로 변환하였다. 결정적 인물은 바르톨루스 데 삭소페라토(Bartolus de Saxoferrato, 1313-1357)로, 그의 영향력은 "바르톨루스주의자가 아니면 법학자가 아니다"(nemo jurista nisi Bartolista)라는 격언이 생길 정도로 컸다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Bildnis_des_Accursius.jpg/1280px-Bildnis_des_Accursius.jpg" alt="표준 주석(Glossa ordinaria)의 저자 아쿠르시우스." loading="lazy" />
+<figcaption>표준 주석(Glossa ordinaria)의 저자 아쿠르시우스.<span class="credit">Cristofano dell'Altissimo, <a href="https://commons.wikimedia.org/wiki/File:Bildnis_des_Accursius.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 바르톨루스의 방법은 단순한 문헌학적 주해가 아니라 로마 원칙에서 동시대 문제로의 체계적 추론이었다. 그는 로마인이 알지 못했던 문제들 -- 법인(universitates)의 법적 인격, 국제사법(그가 사실상 창시한 분야), 이탈리아 도시국가의 법적 지위, 폭정의 정당성 -- 에 로마법을 적용하였다. 바르톨루스의 가장 뛰어난 제자인 발두스 데 우발디스(Baldus de Ubaldis, 1327-1400)는 이 작업을 더욱 확장하여, 동시대 공법과 사법의 거의 모든 측면을 다루는 포괄적 주해를 생산하였다.
 
@@ -121,6 +142,11 @@ lastUpdated: "2026-03-16"
 ### 판덱텐법학(Pandektenwissenschaft)
 
 19세기 독일의 판덱텐법학은 계수의 최후이자 가장 정교한 단계를 대표한다. 역사법학파의 창시자 프리드리히 카를 폰 사비니(Friedrich Carl von Savigny, 1779-1861)는 *입법과 법학을 위한 우리 시대의 소명에 관하여*(Vom Beruf unserer Zeit für Gesetzgebung und Rechtswissenschaft, 1814)에서 법은 민족정신(Volksgeist)의 유기적 산물이지 입법 의지의 산물이 아니라고 주장하였다. 사비니는 성급한 법전화에 반대하며, 수용된 로마 전통의 학문적 분석을 통한 법의 계속적 발전을 옹호하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Friedrich_Carl_von_Savigny_02.jpg" alt="역사법학파의 창시자 프리드리히 카를 폰 사비니." loading="lazy" />
+<figcaption>역사법학파의 창시자 프리드리히 카를 폰 사비니.<span class="credit">Franz Krüger, <a href="https://commons.wikimedia.org/wiki/File:Friedrich_Carl_von_Savigny_02.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 게오르크 프리드리히 푸흐타(Georg Friedrich Puchta, 1798-1846)는 사비니의 접근방식을 형식적 "개념의 계보"(Begriffsgenealogie)로 발전시켜, 로마법을 추상적 법적 개념의 위계로 체계화하였다. 베른하르트 빈트샤이트(Bernhard Windscheid, 1817-1892)는 기념비적 저작 *판덱텐법 교과서*(Lehrbuch des Pandektenrechts, 1862-70)에서 로마 사법을 추상적 원칙의 살아있는 체계로 결정적으로 정리하였다. 빈트샤이트의 저작은 독일 민법전(BGB, 1900)의 기초에 직접 영향을 미쳤으며, 그 5편 구조(총칙, 채권법, 물권법, 가족법, 상속법)는 판덱텐 체계를 반영한다.
 
@@ -156,6 +182,11 @@ lastUpdated: "2026-03-16"
 로마법의 계수는 현대 법세계를 근본적으로 형성하였다:
 
 **대륙법 전통**: 대륙 유럽, 라틴아메리카, 아프리카와 아시아의 상당 부분, 퀘벡과 루이지애나의 대륙법 체계는 모두 직접적 또는 간접적으로 로마법 계수의 산물이다. 현대 대륙법의 개념적 틀 -- 물권과 채권의 구별, 계약의 유형론, 법적 인격의 개념, 사법의 인(人)·물(物)·소(訴)에 의한 체계적 조직 -- 은 수용된 로마 전통에서 파생된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Speyer%2C_Historical_Museum_of_the_Palatinate_-_Code_civil_des_Fran%C3%A7ais.jpg/1280px-Speyer%2C_Historical_Museum_of_the_Palatinate_-_Code_civil_des_Fran%C3%A7ais.jpg" alt="1804년 프랑스 민법전 초기 판본." loading="lazy" />
+<figcaption>1804년 프랑스 민법전 초기 판본.<span class="credit">DerHexer, <a href="https://commons.wikimedia.org/wiki/File:Speyer,_Historical_Museum_of_the_Palatinate_-_Code_civil_des_Fran%C3%A7ais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **법학 교육**: 추상적 법적 범주에 따라 조직된 체계적 교육과정을 갖춘 현대 법과대학은 중세 대학의 로마법과의 교류의 산물이다. 하버드에서 크리스토퍼 콜럼버스 랭델(Christopher Columbus Langdell)이 개발한 사례교수법(1870년대)은 보통법적 특색을 가지지만, 특정 권위의 분석에서 일반 원칙을 도출하려는 스콜라적 열망을 공유한다.
 

@@ -4,7 +4,8 @@ name: "Abgrenzung des Festlandsockels: Rechtsvergleichende Analyse"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Seerecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Nordsee_One_Offshore_Windpark.jpg/1280px-Nordsee_One_Offshore_Windpark.jpg"
+imageCredit: "Capmat007, <a href=\"https://commons.wikimedia.org/wiki/File:Nordsee_One_Offshore_Windpark.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Continental_shelf"
 lastUpdated: "2026-03-16"
@@ -38,11 +39,21 @@ Die Festlandsockelsituation Koreas wird durch die geographische Lage als halbges
 
 Das Abkommen zwischen Japan und der Republik Korea über die gemeinsame Erschließung des südlichen Teils des Festlandsockels in der Nähe der beiden Länder (한일대륙붕공동개발협정), unterzeichnet am 30. Januar 1974 und in Kraft getreten am 22. Juni 1978, errichtete eine Joint Development Zone (JDZ) im Ostchinesischen Meer, die etwa 82.000 Quadratkilometer umfasst. Das Abkommen, mit einer anfänglichen Laufzeit von 50 Jahren, die 2028 ausläuft, sieht die gemeinsame Exploration und Ausbeutung von Kohlenwasserstoffressourcen mit gleichmäßiger Aufteilung von Kosten und Einnahmen vor.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Japan_Korea_JDZ_K.png" alt="Karte der koreanisch-japanischen gemeinsamen Erschließungszone" loading="lazy" />
+<figcaption>Die durch das koreanisch-japanische Abkommen von 1974 (in Kraft seit dem 22. Juni 1978) geschaffene gemeinsame Erschließungszone umfasst den südlichen Teil des Festlandsockels zwischen beiden Staaten.<span class="credit">Garam, <a href="https://commons.wikimedia.org/wiki/File:Japan_Korea_JDZ_K.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 China hat die JDZ konsequent als Eingriff in seinen Festlandsockel protestiert und argumentiert, dass das Abkommen ohne chinesische Beteiligung in Bezug auf Gebiete geschlossen wurde, über die China souveräne Rechte auf der Grundlage der natürlichen Verlängerung beansprucht. Das bevorstehende Auslaufen des JDZ-Abkommens im Jahr 2028 hat erhebliche diplomatische Aktivitäten ausgelöst, da die drei Staaten entscheiden müssen, ob sie die Vereinbarung verlängern, neu verhandeln oder beenden wollen.
 
 ### Dokdo/Takeshima und Festlandsockelabgrenzung
 
 Der Souveränitätsstreit um Dokdo (독도, japanisch: Takeshima/竹島) wirkt sich direkt auf die Festlandsockelabgrenzung im Ostmeer/Japanmeer aus. Korea behält die effektive Kontrolle über Dokdo und macht geltend, dass die Erhebungen einen vollen Festlandsockelanspruch nach Artikel 76 SRÜ erzeugen. Japan bestreitet die koreanische Souveränität und argumentiert, dass die Erhebungen, selbst wenn souverän, begrenzte Meereszonen erzeugen würden. Der IGH hat den Streit nicht entschieden, und Korea lehnt Japans Vorschläge zur Verweisung an den Gerichtshof ab.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Dokdo_Photo.jpg" alt="Die Inselgruppe Dokdo/Takeshima" loading="lazy" />
+<figcaption>Der Souveränitätsstreit um Dokdo/Takeshima wirkt sich unmittelbar auf die Abgrenzung des Festlandsockels im Ostmeer/Japanischen Meer aus.<span class="credit">Rachouette, teacher in Seoul, SOUTH KOREA at en:Windows Live, <a href="https://commons.wikimedia.org/wiki/File:Dokdo_Photo.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### CLCS-Eingaben
 
@@ -98,6 +109,11 @@ Deutschlands Festlandsockelregime wird durch das SRÜ (ratifiziert am 14. Novemb
 ### Nordsee-Festlandsockel-Fälle (IGH, 1969)
 
 Die Nordsee-Festlandsockel-Fälle (Bundesrepublik Deutschland/Dänemark; Bundesrepublik Deutschland/Niederlande, ICJ Reports 1969, S. 3) stellen die wegweisende richterliche Aussage zur Festlandsockelabgrenzung dar. Die Fälle entstanden aus dem Einspruch Deutschlands gegen die in Artikel 6 des Genfer Übereinkommens über den Festlandsockel von 1958 vorgeschriebene Äquidistanzmethode, die Deutschland aufgrund seiner konkaven Küstenkonfiguration benachteiligt hätte.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/La_haye_palais_paix_jardin_face.JPG/1280px-La_haye_palais_paix_jardin_face.JPG" alt="Friedenspalast in Den Haag, Sitz des Internationalen Gerichtshofs" loading="lazy" />
+<figcaption>In den Nordsee-Festlandsockel-Fällen (1969) verneinte der im Friedenspalast tagende Internationale Gerichtshof eine Pflicht Deutschlands zur Äquidistanzmethode und verlangte eine Abgrenzung durch Vereinbarung nach Billigkeitsgrundsätzen.<span class="credit">Velvet, <a href="https://commons.wikimedia.org/wiki/File:La_haye_palais_paix_jardin_face.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Der IGH stellte mit 11 zu 6 Stimmen fest, dass die Äquidistanz-Sonderumstände-Regel in Artikel 6 des Übereinkommens von 1958 nicht zu einer Regel des Völkergewohnheitsrechts geworden war und dass die Abgrenzung „durch Vereinbarung in Übereinstimmung mit Billigkeitsgrundsätzen und unter Berücksichtigung aller relevanten Umstände" zu erfolgen hat. Der Gerichtshof identifizierte mehrere Faktoren, die für ein gerechtes Ergebnis relevant sind, darunter die allgemeine Konfiguration der Küsten, die physische und geologische Struktur der Sockelgebiete und das Prinzip der natürlichen Verlängerung.
 

@@ -4,7 +4,8 @@ name: "Deportation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Immigration Law", "Human Rights Law", "Administrative Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/A_United_States_Immigration_and_Customs_Enforcement_%28ICE%29_Enforcement_and_Removal_Operations_%28ERO%29_officer_patrols_a_removal_flight_%2850044711591%29.jpg/1280px-A_United_States_Immigration_and_Customs_Enforcement_%28ICE%29_Enforcement_and_Removal_Operations_%28ERO%29_officer_patrols_a_removal_flight_%2850044711591%29.jpg"
+imageCredit: "U.S. Immigration and Customs Enforcement from Washington, D.C., <a href=\"https://commons.wikimedia.org/wiki/File:A_United_States_Immigration_and_Customs_Enforcement_(ICE)_Enforcement_and_Removal_Operations_(ERO)_officer_patrols_a_removal_flight_(50044711591).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deportation"
 lastUpdated: "2026-03-11"
@@ -116,6 +117,11 @@ ICE detains approximately 30,000-40,000 individuals daily in a network of federa
 - **Jennings v. Rodriguez, 583 U.S. 281 (2018):** No statutory right to periodic bond hearings during prolonged detention
 - **Johnson v. Arteaga-Martinez, 596 U.S. 573 (2022):** INA does not require bond hearings for individuals detained under withholding-only proceedings
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="The U.S. Supreme Court, which read a presumptive six-month limit into post-removal-order detention in Zadvydas v. Davis (2001)" loading="lazy" />
+<figcaption>The U.S. Supreme Court, which read a presumptive six-month limit into post-removal-order detention in Zadvydas v. Davis (2001)<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -197,6 +203,11 @@ The European Court of Human Rights has developed the most comprehensive body of 
 
 **Maslov v. Austria (Application No. 1638/03, Grand Chamber, June 23, 2008):** The Court held that deportation of a long-term resident who committed offenses as a juvenile required particularly strong justification. "Settled migrants" who have spent most of their lives in the host country enjoy enhanced protection.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="The European Court of Human Rights, which held in Soering v. United Kingdom (1989) that extradition can violate Article 3" loading="lazy" />
+<figcaption>The European Court of Human Rights, which held in Soering v. United Kingdom (1989) that extradition can violate Article 3<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### EU Return Directive 2008/115/EC
 
 The Return Directive establishes common standards for the return of illegally staying third-country nationals:
@@ -216,6 +227,11 @@ The Return Directive establishes common standards for the return of illegally st
 **Case C-61/11 PPU, El Dridi (2011):** The Court held that member states may not impose criminal penalties for illegal stay that are liable to jeopardize the attainment of the Return Directive's objectives. The criminalization of illegal stay through imprisonment is incompatible with the Directive's graduated approach.
 
 **Case C-357/09 PPU, Kadzoev (2009):** The Court held that the 18-month maximum detention period under Article 15 cannot be circumvented by re-detaining individuals after release. Once the maximum period is reached, the person must be released immediately.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="The Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

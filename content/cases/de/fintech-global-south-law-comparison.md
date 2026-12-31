@@ -4,7 +4,8 @@ name: "Fintech-Regulierung: Rechtsvergleich des Globalen Südens"
 date: "2026-03-17"
 nationality: "Globaler Süden"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Finanztechnologierecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Edif%C3%ADcio_%22Sede%22_do_Banco_Central_do_Brasil_em_Bras%C3%ADlia.jpg/1280px-Edif%C3%ADcio_%22Sede%22_do_Banco_Central_do_Brasil_em_Bras%C3%ADlia.jpg"
+imageCredit: "Banco Central do Brasil, <a href=\"https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_%22Sede%22_do_Banco_Central_do_Brasil_em_Bras%C3%ADlia.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Financial_technology"
 lastUpdated: "2026-03-17"
@@ -90,6 +91,11 @@ Indiens Fintech-Governance baut auf dem Grundsatz "gleiche Tätigkeit, gleiche R
 - **SEC Nigeria -- Regulierung digitaler Vermögenswerte (2022):** Die Securities and Exchange Commission klassifizierte digitale Vermögenswerte als Wertpapiere und erließ die Rules on Issuance, Offering Platforms, and Custody of Digital Assets, die Börsen verpflichten, sich als "Digital Asset Offering Platforms" (DAOPs) zu registrieren und KYC/AML-Maßnahmen umzusetzen.
 - **PSSD Framework 2020 (CBN Payment System Vision 2025):** Das Visionsdokument der CBN, das auf finanzielle Inklusion durch Lizenzierung mobilen Geldes, Agentenbanken und gestuftes KYC abzielt. Die Shared Agent Network Expansion Facility (SANEF) hat über 1,6 Millionen Agenturkontaktpunkte eingerichtet.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Central_Bank_of_Nigeria_headquarters%2C_Abuja.jpg/1280px-Central_Bank_of_Nigeria_headquarters%2C_Abuja.jpg" alt="Die Zentrale der Central Bank of Nigeria in Abuja" loading="lazy" />
+<figcaption>Die Zentrale der Central Bank of Nigeria in Abuja<span class="credit">Aty Jorbes, <a href="https://commons.wikimedia.org/wiki/File:Central_Bank_of_Nigeria_headquarters,_Abuja.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Südafrika
 
 #### Rechtlicher Rahmen
@@ -105,6 +111,11 @@ Indiens Fintech-Governance baut auf dem Grundsatz "gleiche Tätigkeit, gleiche R
 ### Rechtlicher Rahmen
 
 Lateinamerika hat einige der weltweit innovativsten Fintech-Regulierungsrahmen hervorgebracht, angetrieben von großen unbanked Bevölkerungen und der Bereitschaft der Regulierer zum Experimentieren:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Brazilian_National_Congress.jpg/1280px-Brazilian_National_Congress.jpg" alt="Der Nationalkongress Brasiliens in Brasília" loading="lazy" />
+<figcaption>Der Nationalkongress Brasiliens in Brasília<span class="credit">Eurico Zimbres, <a href="https://commons.wikimedia.org/wiki/File:Brazilian_National_Congress.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
 
 - **Brasilien -- PIX Instant-Payment-System (gestartet am 16. November 2020):** Entwickelt und betrieben von der Zentralbank Brasiliens (BCB), ermöglicht PIX sofortige, 24x7, kostenlose Person-zu-Person-Überweisungen mithilfe von Schlüsseln (CPF/CNPJ, Telefonnummer, E-Mail oder Zufallsschlüssel). PIX überschritt bis 2024 4 Milliarden monatliche Transaktionen und wird von über 150 Millionen Privatpersonen und 14 Millionen Unternehmen genutzt -- was es zum weltweit am zweithäufigsten genutzten Echtzeit-Zahlungssystem nach UPI macht. PIX ist für alle Banken und Zahlungsinstitute mit über 500.000 Kundenkonten obligatorisch. Die BCB hat die PIX-Funktionalität um PIX Parcelado (Ratenzahlungen), PIX Saque/Troco (Bargeldabhebung bei Händlern) und PIX Automático (wiederkehrende Zahlungen) erweitert.
 - **Brasilien -- Regulatorischer Sandkasten (Resolução BCB Nr. 29/2020):** Der Sandkasten der BCB erlaubt qualifizierten Einheiten, innovative Finanzprodukte unter vorübergehender Genehmigung mit modifizierten Aufsichtsanforderungen zu testen. Drei Kohorten wurden durchgeführt, die Kreditgeschäfte, Zahlungsdienste und Versicherungen abdecken.

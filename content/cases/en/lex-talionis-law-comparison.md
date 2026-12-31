@@ -4,7 +4,8 @@ name: "Lex Talionis: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Legal Philosophy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG"
+imageCredit: "Mbzt, <a href=\"https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eye_for_an_eye"
 lastUpdated: "2026-03-16"
@@ -13,6 +14,11 @@ lastUpdated: "2026-03-16"
 ## Summary
 
 Lex talionis -- the principle of retaliatory justice whereby the punishment corresponds in kind and degree to the injury inflicted -- is among the most ancient and widespread legal principles in human history. The phrase "an eye for an eye, a tooth for a tooth" appears independently in the Code of Hammurabi (c. 1754 BCE, particularly sections 196-199), the Hebrew Bible (Exodus 21:23-25, Leviticus 24:19-20, Deuteronomy 19:21), and in various forms across virtually every ancient legal tradition. Yet the principle's apparent simplicity masks profound complexity: was lex talionis ever applied literally, or did it function primarily as a measure of proportionality for monetary compensation? How did different civilizations balance the impulse toward retribution with the practical demands of social peace? The Mesopotamian codes reveal a sophisticated system in which talion applied literally between social equals but graduated to monetary compensation for injuries inflicted across class lines. Biblical law has been interpreted by the rabbinic tradition (Talmud, Bava Kamma 83b-84a) as always having been intended metaphorically -- requiring monetary compensation (mammon) rather than physical retaliation. Islamic jurisprudence developed the intricate system of qisas (قصاص, retribution) and diyah (دية, blood money), giving the victim's family the choice between equivalent retaliation, monetary compensation, or forgiveness. Roman law largely rejected literal talion in favor of fixed monetary penalties (poena), with the Twelve Tables (450 BCE) representing an early transitional stage. The common law tradition developed its own trajectory from violent self-help and blood feud through the Anglo-Saxon system of wergild (man-price) to the royal monopolization of criminal justice. East Asian legal traditions, shaped by Confucian emphasis on social harmony and Legalist emphasis on deterrence, developed distinctive approaches to proportional punishment. The history of lex talionis is ultimately the history of criminal justice itself: the long, uneven, and still-incomplete transition from private vengeance to public prosecution, from physical retribution to monetary compensation, and from retributive to rehabilitative and restorative models of justice.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Milkau_Oberer_Teil_der_Stele_mit_dem_Text_von_Hammurapis_Gesetzescode_369-2.jpg" alt="Top of the Code of Hammurabi stele: the king before the god Shamash; §§196–199 set out &quot;eye for an eye&quot;" loading="lazy" />
+<figcaption>Top of the Code of Hammurabi stele: the king before the god Shamash; §§196–199 set out &quot;eye for an eye&quot;.<span class="credit">Luestling, <a href="https://commons.wikimedia.org/wiki/File:Milkau_Oberer_Teil_der_Stele_mit_dem_Text_von_Hammurapis_Gesetzescode_369-2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## Comparative Table
 
@@ -42,6 +48,11 @@ Roman law provides the clearest documented transition from literal talion to mon
 - **VIII.2**: "If a person has maimed another's limb, let there be retaliation in kind (talio esto), unless they make a settlement" (si membrum rupsit, ni cum eo pacit, talio esto).
 - **VIII.3**: "If a person breaks a bone of a freeman with hand or club, let him pay 300 asses; if of a slave, 150."
 - **VIII.4**: "If a person commits a simple assault, let him pay 25 asses."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/37/Loix_des_Douze_Tables.jpg" alt="An 18th-century engraving of the Twelve Tables, Rome's earliest codified law (c. 450 BCE)" loading="lazy" />
+<figcaption>An 18th-century engraving of the Twelve Tables, Rome's earliest codified law (c. 450 BCE).<span class="credit">Drawing by Silvestre David Mirys (1742-1810). Engraved by Claude-Nicolas Malapeau (1755…, <a href="https://commons.wikimedia.org/wiki/File:Loix_des_Douze_Tables.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 This schema reveals several important features: talion applied only to the most serious injuries (membrum ruptum, maiming); less serious injuries (os fractum, bone-breaking; iniuria, simple assault) attracted fixed monetary penalties; and even in talion cases, the parties could settle by agreement (pacit), suggesting that monetary composition was the normal outcome.
 
@@ -113,6 +124,11 @@ Qisas remains part of the positive law in several Muslim-majority states, includ
 
 The Germanic legal traditions that shaped medieval European law were deeply rooted in talionic and compensatory principles. The blood feud (Fehde) was an accepted institution: a killing or serious injury entitled the victim's kin group to retaliate against the offender or the offender's kin. However, the Germanic codes (leges barbarorum) developed elaborate systems of monetary compensation to contain the destructive potential of the feud.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Lex_Salica_Wandalgarius_03.jpg/1280px-Lex_Salica_Wandalgarius_03.jpg" alt="A page of the Lex Salica (Wandalgarius codex, 793), which fixed wergild payments in place of blood feud" loading="lazy" />
+<figcaption>A page of the Lex Salica (Wandalgarius codex, 793), which fixed wergild payments in place of blood feud.<span class="credit">Abbey library of St. Gallen, <a href="https://commons.wikimedia.org/wiki/File:Lex_Salica_Wandalgarius_03.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 The Anglo-Saxon wergild (wer-geld, "man-price") system assigned a monetary value to every person based on social rank:
 
 - King: 30,000 thrymsas (gold coins)
@@ -140,6 +156,11 @@ Thomas Aquinas (1225-1274) provided the theological framework for this transitio
 
 The Enlightenment transformed lex talionis from a literal principle of retribution into an abstract principle of proportionality. Cesare Beccaria (1738-1794), in *Dei Delitti e delle Pene* (On Crimes and Punishments, 1764), argued that punishments should be proportional to the social harm caused by the crime, certain in application, and no more severe than necessary for deterrence. Beccaria explicitly rejected both literal talion and the disproportionate cruelty of existing penal practices, advocating instead for graduated, predictable penalties.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Cesare_Beccaria.jpg" alt="Cesare Beccaria, whose On Crimes and Punishments (1764) argued for proportionate penalties" loading="lazy" />
+<figcaption>Cesare Beccaria, whose On Crimes and Punishments (1764) argued for proportionate penalties.<span class="credit">Eliseo Sala, <a href="https://commons.wikimedia.org/wiki/File:Cesare_Beccaria.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 Immanuel Kant (1724-1804), by contrast, defended a sophisticated version of talion in *The Metaphysics of Morals* (1797). For Kant, the principle of retribution (ius talionis) is the only principle that determines punishment "both in quality and in quantity" according to justice. The murderer must die, Kant argued, because only death is proportionate to the crime of murder -- anything less would fail to treat the crime with the seriousness it deserves. However, Kant understood talion not as crude physical matching but as a principle of moral equivalence: the punishment must inflict on the offender a harm equivalent in moral weight to the harm he inflicted on the victim.
 
 ### Abolition of Cruel Punishments
@@ -149,6 +170,11 @@ The eighteenth and nineteenth centuries saw the systematic abolition of talionic
 ### Jeremy Bentham's Utilitarian Critique
 
 Jeremy Bentham (1748-1832) subjected lex talionis to devastating utilitarian critique. In *The Rationale of Punishment* (1830) and *An Introduction to the Principles of Morals and Legislation* (1789), Bentham argued that punishment is justified only insofar as it prevents greater suffering than it inflicts. Literal talion fails this test: it inflicts suffering without regard to whether it actually prevents future crime. Bentham advocated instead for punishments calibrated to their deterrent effect, measured by the "felicific calculus" of pleasure and pain.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c8/Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg" alt="Jeremy Bentham, portrait by Henry William Pickersgill" loading="lazy" />
+<figcaption>Jeremy Bentham, portrait by Henry William Pickersgill.<span class="credit">Henry William Pickersgill, <a href="https://commons.wikimedia.org/wiki/File:Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## Common Law Tradition
 

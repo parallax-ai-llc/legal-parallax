@@ -4,7 +4,8 @@ name: "학자금 대출 규제: 관할권별 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["교육법", "소비자 보호", "금융 규제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/03/Elizabeth_Warren_speaks_during_student_debt_cancellation_protest_outside_of_the_Supreme_Court_FqE6nxYXsAALKcq.jpg"
+imageCredit: "Office of U.S. Senator Elizabeth Warren, <a href=\"https://commons.wikimedia.org/wiki/File:Elizabeth_Warren_speaks_during_student_debt_cancellation_protest_outside_of_the_Supreme_Court_FqE6nxYXsAALKcq.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Student_debt"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ lastUpdated: "2026-03-11"
 
 미국의 학자금 대출 제도는 주로 1965년 고등교육법(20 U.S.C. §§1070-1099e) Title IV에 의해 규율되며 교육부의 연방학자금지원실(Federal Student Aid)을 통해 운영된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사. Biden v. Nebraska(2023)는 행정부의 대규모 학자금 대출 탕감 계획을 무효화했다." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사. Biden v. Nebraska(2023)는 행정부의 대규모 학자금 대출 탕감 계획을 무효화했다.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 연방 대출 프로그램
 
 | 프로그램 | 설명 | 연간 한도(피부양 학부생) | 이자율(2024-25) |
@@ -108,6 +114,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일의 학생 재정 지원 접근 방식은 미국과 한국 모델과 근본적으로 다르며, 재정 상태에 관계없이 고등교육이 접근 가능해야 한다는 원칙을 반영한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Beratungszentrum-Studienfinanzierung-Baf%C3%B6g-Amt-Studentenwerk-Universitaet-Hamburg.jpg/1280px-Beratungszentrum-Studienfinanzierung-Baf%C3%B6g-Amt-Studentenwerk-Universitaet-Hamburg.jpg" alt="함부르크 학생지원기관의 BAföG 사무소. BAföG 지원의 절반은 무상 지원이며 대출 부분은 상환 상한이 있다." loading="lazy" />
+<figcaption>함부르크 학생지원기관의 BAföG 사무소. BAföG 지원의 절반은 무상 지원이며 대출 부분은 상환 상한이 있다.<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:Beratungszentrum-Studienfinanzierung-Baf%C3%B6g-Amt-Studentenwerk-Universitaet-Hamburg.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **연방교육촉진법(Bundesausbildungsförderungsgesetz, BAföG):** 1971년 제정된 BAföG는 학생에게 필요 기반 재정 지원을 제공한다. 핵심 특징은 50% 보조금, 50% 무이자 대출의 구조이며, 대출 부분은 수령한 BAföG 금액과 관계없이 10,010유로로 상한이 설정된다.
 

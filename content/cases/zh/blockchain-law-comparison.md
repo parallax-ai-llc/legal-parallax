@@ -4,7 +4,8 @@ name: "区块链与智能合约：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["科技法", "金融监管", "合同法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Physical_bitcoin_statistic_coin.JPG/1280px-Physical_bitcoin_statistic_coin.JPG"
+imageCredit: "AntanaCoins, <a href=\"https://commons.wikimedia.org/wiki/File:Physical_bitcoin_statistic_coin.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Smart_contract"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 
 韩国从2017年近乎禁止首次代币发行（ICO）逐步演变为亚洲最为成熟的虚拟资产监管框架之一。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Upbit_Entrence.jpg/1280px-Upbit_Entrence.jpg" alt="首尔加密货币交易所Upbit入口" loading="lazy" />
+<figcaption>韩国最大的虚拟资产交易所Upbit入口。交易所须依《特定金融交易信息法》申报，并遵守2024年《虚拟资产用户保护法》。<span class="credit">Altostratus, <a href="https://commons.wikimedia.org/wiki/File:Upbit_Entrence.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **《虚拟资产用户保护法》（가상자산 이용자 보호법）：** 该法由国会于2023年7月通过，2024年7月19日生效，为虚拟资产交易建立了全面的投资者保护制度：
 
 - **禁止市场操纵：** 该法禁止不公平交易行为，包括市场操纵、内幕交易和虚拟资产价格操纵，与证券法禁令相对应。对于获利超过50亿韩元的违规者，可判处最高无期徒刑。
@@ -54,6 +60,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 美国对区块链和加密资产的监管方式以重叠的机构管辖权和持续的立法努力建立综合框架为特征。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="美国证券交易委员会总部" loading="lazy" />
+<figcaption>位于华盛顿的美国证券交易委员会总部。SEC依据Howey测试将许多代币视为证券，SEC诉Ripple Labs案即为典型。<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **SEC管辖权——证券分类：** SEC适用Howey测试（SEC v. W.J. Howey Co., 328 U.S. 293, 1946）来确定数字资产是否构成"投资合同"（从而构成证券）。该测试审查是否存在向共同企业的资金投入，且预期利润主要来源于他人的努力。
 
@@ -83,6 +94,11 @@ lastUpdated: "2026-03-11"
 
 德国在欧盟框架内采取了积极主动、对区块链友好的监管方式。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Bafin_Frankfurt.jpg/1280px-Bafin_Frankfurt.jpg" alt="法兰克福的德国联邦金融监管局（BaFin）大楼" loading="lazy" />
+<figcaption>法兰克福的联邦金融监管局（BaFin）依《银行法》许可加密资产托管业务，并是MiCA下的德国主管机关。<span class="credit">Asdrubal, <a href="https://commons.wikimedia.org/wiki/File:Bafin_Frankfurt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **《电子证券法》（Gesetz über elektronische Wertpapiere, eWpG，2021年）：** 该法于2021年6月10日颁布，允许以在分布式账本上维护的加密证券登记簿（Kryptowertpapierregister）中注册的电子证券（elektronische Wertpapiere）形式发行无记名债券和基金份额。这消除了对实体证券凭证（Wertpapierurkunde）的要求，实现了完全数字化的证券发行。eWpG是首部允许基于DLT证券发行的欧洲重要立法。
 
 **BaFin加密许可：** 德国是最早为加密相关活动建立专门许可制度的欧盟司法管辖区之一。《银行法》（Kreditwesengesetz, KWG）于2020年修订，将加密托管（Kryptoverwahrgeschäft）纳入需要BaFin授权的受监管金融服务。截至2025年，BaFin已授予超过30个加密相关许可。
@@ -104,6 +120,11 @@ lastUpdated: "2026-03-11"
 MiCA于2023年6月9日通过，自2024年12月30日全面适用，创建了全球首个加密资产综合监管框架：
 
 **适用范围：** MiCA涵盖尚未作为金融工具受到监管的加密资产，包括实用型代币、资产参考代币（ART）和电子货币代币（EMT）。不涵盖NFT（除非其符合加密资产定义）、DeFi协议（将在未来法规中处理）或根据MiFID II构成金融工具的加密资产。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Hemicycle_of_the_European_Parliament%2C_Strasbourg_2023_002.jpg/1280px-Hemicycle_of_the_European_Parliament%2C_Strasbourg_2023_002.jpg" alt="斯特拉斯堡欧洲议会全体会议厅" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲议会，于2023年4月通过《加密资产市场条例》（MiCA）。<span class="credit">Sebastian Wallroth, <a href="https://commons.wikimedia.org/wiki/File:Hemicycle_of_the_European_Parliament,_Strasbourg_2023_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **加密资产服务提供商（CASP）授权：** CASP必须从其所在成员国的主管机构获得授权。授权要求包括治理安排、审慎保障措施、托管义务、投诉处理程序和利益冲突管理。
 

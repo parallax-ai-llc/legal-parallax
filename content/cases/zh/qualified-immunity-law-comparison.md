@@ -4,7 +4,8 @@ name: "有限豁免权：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "公民权利法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Qualified_immunity"
 lastUpdated: "2026-03-16"
@@ -55,11 +56,21 @@ lastUpdated: "2026-03-16"
 
 **行政诉讼：** 根据《行政诉讼法》（행정소송법），个人可通过行政法院质疑违法的警察行为，请求撤销行政处分、确认违法或禁令救济。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Korean_National_Police_Agency_Building02.jpg/1280px-Korean_National_Police_Agency_Building02.jpg" alt="位于首尔西大门区的韩国警察厅总部" loading="lazy" />
+<figcaption>位于首尔的韩国警察厅总部。因警察不法行为产生的请求依据《国家赔偿法》向国家提出。<span class="credit">Gohsuke Takama, <a href="https://commons.wikimedia.org/wiki/File:Korean_National_Police_Agency_Building02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 司法解释
 
 大法院对《国家赔偿法》的解释采取了相对有利于请求人的标准。在大法院判决2001Da53950 (2003)中，法院认定，国家赔偿意义上的"违法性"不仅包括违反具体法律规定，还包括违反公务员应遵守的客观注意义务标准的行为。法院还认定精神损害赔偿（위자료）在该法下可获赔偿。
 
 在大法院判决2012Da201041 (2014)中，法院审理了警察未能保护的责任问题，认定当知悉对特定个人存在具体而紧迫威胁的警察未能采取合理保护措施时，国家可能承担责任。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草区的韩国大法院大楼" loading="lazy" />
+<figcaption>位于首尔的韩国大法院，负责解释公务员个人责任的故意与重大过失标准。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 里程碑式案件
 
@@ -116,6 +127,11 @@ lastUpdated: "2026-03-16"
 - **州级改革：** 科罗拉多州（SB 20-217, 2020年）、新墨西哥州（HB 4, 2021年）和纽约市（Intro. 2220, 2021年）已颁布法律，消除或限制对公务员州法索赔的有限豁免权。
 - **学术批评：** 大法官Sonia Sotomayor多次在有限豁免权判决中发表异议意见，学者Joanna Schwartz和William Baude等人主张该制度缺乏历史基础且阻碍了问责。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/92/Sonia_Sotomayor_portrait.jpg" alt="2009年索尼娅·索托马约尔官方照片" loading="lazy" />
+<figcaption>2009年的索尼娅·索托马约尔大法官，她多次对适用有限豁免的判决发表异议。<span class="credit">The Official White House Photostream, <a href="https://commons.wikimedia.org/wiki/File:Sonia_Sotomayor_portrait.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 德国
 
 ### 宪法框架
@@ -139,6 +155,11 @@ lastUpdated: "2026-03-16"
 4. **过错（Verschulden）：** 公务员必须系故意或过失行事。适用客观注意标准——问题在于处于相同位置的勤勉公务员是否会采取不同行动。
 
 5. **补充性（Subsidiarität）：** 根据BGB第839条第1款第2句，如公务员仅系过失行为，且受害方可通过其他途径获得赔偿（如从第三方侵权人处），则国家责任被排除。该"补充性条款"在过失案件中显著限制了国家责任。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="位于卡尔斯鲁厄的德国联邦最高法院（Bundesgerichtshof）" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院（Bundesgerichtshof），是审理依《民法典》第839条和《基本法》第34条提出的公务责任请求的最高民事法院。<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 ### 警察责任
 
@@ -172,6 +193,11 @@ BGB第839条第2款为法官提供了特别豁免："公务员在法律事项的
 
 **Al-Adsani v. United Kingdom，申请号35763/97 (2001)：** 大审判庭认定，在英国法院提起的酷刑索赔中给予科威特主权豁免不违反第6条第1款，因为国家豁免追求遵守国际法的正当目的且具有比例性。然而，9-8的微弱多数和激烈的异议意见表明法院在涉及基本权利的豁免案件中方法的演进。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院，依据第6条（诉诸法院的权利）和第13条（有效救济）审查豁免规则。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 国家调查义务（第2和第3条）
 
 ECHR确立了强有力的程序义务，要求各国对国家工作人员造成的死亡和严重伤害进行有效调查：
@@ -189,6 +215,11 @@ ECHR确立了强有力的程序义务，要求各国对国家工作人员造成�
 **Giuliani and Gaggio v. Italy，申请号23458/02 (2011)：** 大审判庭确立了规范警察行动的国内法律法规必须对任意剥夺生命提供充分保护，包括关于使用武力的明确指南、有效培训和事后问责机制。
 
 **Cestaro v. Italy，申请号6884/11 (2015)：** 法院认定，2001年热那亚G8峰会期间警察对Diaz学校的暴力突击构成第3条下的酷刑，而意大利缺乏惩罚责任人的充分法律机制——包括当时意大利法律中没有酷刑专门罪名——构成系统性违反。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧洲人权法院审判庭" loading="lazy" />
+<figcaption>欧洲人权法院审判庭，Makaratzis v. Greece 等涉及警察使用武力的案件在此审理。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 欧盟公务责任框架
 

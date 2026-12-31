@@ -4,7 +4,8 @@ name: "Unterschlagung: Jurisdiktionsübergreifender Vergleich"
 date: "2024-07-18"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Strafrecht", "Wirtschaftskriminalität"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Enron_Complex.jpg/1280px-Enron_Complex.jpg"
+imageCredit: "Alex, <a href=\"https://commons.wikimedia.org/wiki/File:Enron_Complex.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Embezzlement"
 lastUpdated: "2026-03-11"
@@ -38,6 +39,11 @@ Das Gesetz über die verschärfte Bestrafung besonderer Wirtschaftsstraftaten (�
 ### Wegweisende Chaebol-Fälle
 
 Südkoreas Behandlung von Chaebol-Unterschlagungsfällen hat anhaltende internationale Kritik auf sich gezogen. Das Muster ist gut dokumentiert: Verurteilung, Bewährungsstrafe oder vorzeitige Entlassung und präsidiale Begnadigung -- ein Zyklus, den Kritiker als "zu groß, um inhaftiert zu werden" beschreiben.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Lee_Kun-Hee.jpg" alt="Samsung-Chef Lee Kun-hee, 2008 wegen Untreue verurteilt und später begnadigt." loading="lazy" />
+<figcaption>Samsung-Chef Lee Kun-hee, 2008 wegen Untreue verurteilt und später begnadigt.<span class="credit">Republic of Korea, <a href="https://commons.wikimedia.org/wiki/File:Lee_Kun-Hee.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **Samsung -- Lee Kun-hee (2008):** Der Vorsitzende der Samsung-Gruppe Lee Kun-hee wurde 2008 wegen Unterschlagung und Steuerhinterziehung verurteilt und zu 3 Jahren Haft, ausgesetzt für 5 Jahre, sowie zu einer Geldstrafe von 110 Milliarden Won verurteilt. Er erhielt 2009 eine präsidiale Begnadigung von Präsident Lee Myung-bak, die öffentlich damit begründet wurde, dass es notwendig sei, Lee Kun-hee die Teilnahme an Südkoreas Bewerbung um die Olympischen Winterspiele 2018 zu ermöglichen. Später wurde während Lee Myung-baks eigenem Korruptionsprozess offenbart, dass die Begnadigung gegen Bestechungsgelder eingetauscht worden war.
 
@@ -73,6 +79,11 @@ Die Vereinigten Staaten behandeln Unterschlagung durch ein Netz sich überschnei
 ### Sarbanes-Oxley Act von 2002
 
 Erlassen im Nachgang der Enron- und WorldCom-Skandale, hat der Sarbanes-Oxley Act (SOX) die finanzielle Rechenschaftspflicht von Unternehmen in den Vereinigten Staaten grundlegend umgestaltet und schwere strafrechtliche Sanktionen für Unternehmensbetrug und Unterschlagung eingeführt:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="Das Kapitol in Washington, D.C., Sitz des US-Kongresses." loading="lazy" />
+<figcaption>Das Kapitol in Washington, D.C., Sitz des US-Kongresses.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 - **§ 802 (Strafrechtliche Sanktionen für die Veränderung von Dokumenten):** Das wissentliche Verändern, Zerstören, Verstümmeln, Verbergen oder Fälschen von Aufzeichnungen, Dokumenten oder materiellen Gegenständen mit der Absicht, eine Bundesuntersuchung zu behindern, ist mit Freiheitsstrafe bis zu 20 Jahren strafbar.
 - **§ 906 (Unternehmensverantwortlichkeit für Finanzberichte):** CEOs und CFOs müssen persönlich bescheinigen, dass periodische Finanzberichte vollständig den Wertpapiergesetzen entsprechen und die finanzielle Lage des Unternehmens fair darstellen. Wissentliche Verstöße werden mit Geldstrafen bis zu 1 Million USD und 10 Jahren Haft belegt; vorsätzliche Verstöße mit Geldstrafen bis zu 5 Millionen USD und 20 Jahren Haft.
@@ -117,6 +128,11 @@ Nach § 266 Abs. 2 i. V. m. § 263 Abs. 3 StGB sind besonders schwere Fälle von
 
 **Mannesmann-Affäre (2004-2006):** Deutsche-Bank-CEO Josef Ackermann und andere Aufsichtsratsmitglieder der Mannesmann AG wurden der Untreue beschuldigt, weil sie etwa 57 Millionen Euro an Boni und Pensionszuschlägen an Mannesmann-Manager nach der feindlichen Übernahme durch Vodafone im Jahr 2000 genehmigt hatten. Das Landgericht Düsseldorf sprach 2004 alle Angeklagten frei, doch der Bundesgerichtshof hob die Freisprüche 2005 auf und stellte fest, dass die Boni einen Vertrauensbruch darstellten, weil sie keinen Nutzen für das Unternehmen brachten. Der Fall wurde schließlich 2006 mit der Zahlung von Geldstrafen ohne Schuldeingeständnis beigelegt und bleibt ein wegweisendes Urteil zu den Grenzen der Vorstandsvergütung im deutschen Strafrecht.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="Das Erbgroßherzogliche Palais in Karlsruhe, Sitz des Bundesgerichtshofs." loading="lazy" />
+<figcaption>Das Erbgroßherzogliche Palais in Karlsruhe, Sitz des Bundesgerichtshofs.<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **HSH Nordbank (2013-2016):** Mehrere ehemalige Führungskräfte der HSH Nordbank wurden wegen Untreue im Zusammenhang mit einer komplexen Derivattransaktion (Omega 55) verurteilt, die der Bank Verluste von über 150 Millionen Euro verursachte. Der Fall illustrierte die Anwendung von § 266 auf riskante Finanztransaktionen von Bankmanagern.
 
 ### Wissenschaftliche Kritik
@@ -136,6 +152,11 @@ Vor 2025 fehlte der Europäischen Union ein umfassendes strafrechtliches Instrum
 ### Die EU-Antikorruptionsrichtlinie (2025-2026)
 
 Am 2. Dezember 2025 erzielten das Europäische Parlament und der Rat eine politische Einigung über die erste umfassende Antikorruptionsrichtlinie der EU nach mehr als zwei Jahren Verhandlung, beginnend mit dem Vorschlag der Europäischen Kommission im Mai 2023.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission." loading="lazy" />
+<figcaption>Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 Die Richtlinie legt verbindliche EU-weite Mindestdefinitionen für neun Straftaten fest, darunter:
 

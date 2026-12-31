@@ -4,7 +4,8 @@ name: "الحيازة المعاكسة: تحليل قانوني مقارن عب�
 date: "2026-03-11"
 nationality: "مقارن"
 occupation: ["قانون الملكية", "القانون المدني", "قانون العقارات"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Belchen_Boundary_Stone.jpg/1280px-Belchen_Boundary_Stone.jpg"
+imageCredit: "Prosthetic Head, <a href=\"https://commons.wikimedia.org/wiki/File:Belchen_Boundary_Stone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adverse_possession"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### الإطار القانوني
 
 يُقنن مبدأ التقادم المكتسب (취득시효) في كوريا الجنوبية في القانون المدني، مُعبراً عن نهج تقليد القانون المدني المنهجي تجاه التقادم.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="المحكمة العليا الكورية في حي سوتشو بسيول." loading="lazy" />
+<figcaption>المحكمة العليا الكورية في حي سوتشو بسيول.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **المادة 245 (التقادم المكتسب للعقارات):**
 
@@ -101,6 +107,11 @@ lastUpdated: "2026-03-11"
 
 يتشكل نهج ألمانيا تجاه الحيازة المعاكسة بشكل كبير بنظام السجل العقاري (Grundbuch)، الذي يوفر سجلاً موثوقاً للغاية لملكية العقارات ويُقلل بشكل جوهري من الحاجة العملية للحيازة المعاكسة للعقارات.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg/1280px-Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg" alt="قسم السجل العقاري (غروندبوخ) في محكمة تاوبربيشوفسهايم المحلية؛ إذ يحل السجل العقاري الألماني إلى حد كبير محل التملك بالحيازة." loading="lazy" />
+<figcaption>قسم السجل العقاري (غروندبوخ) في محكمة تاوبربيشوفسهايم المحلية؛ إذ يحل السجل العقاري الألماني إلى حد كبير محل التملك بالحيازة.<span class="credit">Triplec85, <a href="https://commons.wikimedia.org/wiki/File:Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **المادة 900 من BGB -- التقادم الجدولي (Tabularersitzung):** الشخص المسجل في السجل العقاري كمالك لقطعة أرض دون أن يكون المالك الفعلي يكتسب الملكية إذا مضت 30 سنة منذ التسجيل وكان الشخص في حيازة ملكية (Eigenbesitz) لقطعة الأرض خلال هذه الفترة. وتسقط عندئذ مطالبة المالك الحقيقي بتصحيح السجل العقاري (المادة 894 BGB) بالتقادم.
 
 **المادة 937 من BGB -- التقادم المكتسب للمنقولات (Ersitzung):** الشخص الذي كان لديه منقول في حيازة ملكية لمدة 10 سنوات يكتسب الملكية. يُستبعد التقادم المكتسب إذا لم يكن الحائز بحسن نية وقت الاكتساب أو علم لاحقاً أن الملكية لا تعود له.
@@ -118,6 +129,11 @@ lastUpdated: "2026-03-11"
 ### تحليل التناسب لدى المحكمة الأوروبية
 
 فحصت المحكمة الأوروبية لحقوق الإنسان الحيازة المعاكسة بموجب المادة 1 من البروتوكول رقم 1، مُقيّمةً ما إذا كانت أنظمة الحيازة المعاكسة المحلية تحقق توازناً عادلاً بين مصالح الحائز والمالك الأصلي.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="قاعة جلسات المحكمة الأوروبية لحقوق الإنسان في ستراسبورغ." loading="lazy" />
+<figcaption>قاعة جلسات المحكمة الأوروبية لحقوق الإنسان في ستراسبورغ.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **JA Pye (Oxford) Ltd v. United Kingdom (الطلب رقم 44302/02، الدائرة الكبرى، 2007):** أهم قرار للمحكمة الأوروبية بشأن الحيازة المعاكسة. فقد المُدعون، الذين كانوا يملكون 23 هكتاراً من الأراضي الزراعية قرب أكسفورد، ملكيتهم من خلال الحيازة المعاكسة بموجب قانون التقادم الإنجليزي لعام 1980 بعد أن شغل الحائز (مزارع) الأرض دون إذن لمدة 12 سنة. قضت الدائرة الكبرى بأغلبية 10 مقابل 7 بأن نظام الحيازة المعاكسة الإنجليزي لم ينتهك المادة 1 من البروتوكول رقم 1.
 

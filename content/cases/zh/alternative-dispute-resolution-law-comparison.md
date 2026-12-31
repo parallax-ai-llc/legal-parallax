@@ -4,7 +4,8 @@ name: "替代性争议解决机制：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["民事诉讼", "商法", "司法救济"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/25/Peace_Palace_The_Hague_west_and_rear_fa%C3%A7ade.jpg"
+imageCredit: "Anonymous (photographer), <a href=\"https://commons.wikimedia.org/wiki/File:Peace_Palace_The_Hague_west_and_rear_fa%C3%A7ade.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alternative_dispute_resolution"
 lastUpdated: "2026-03-11"
@@ -65,6 +66,11 @@ lastUpdated: "2026-03-11"
 
 **《联邦仲裁法》（FAA，9 U.S.C. Section 1 et seq.，1925年）：** FAA确立了支持仲裁协议的强有力的联邦政策。第2条规定仲裁协议"应有效、不可撤销且可执行，除非存在法律上或衡平法上撤销任何合同的事由。"最高法院在数十年间对FAA进行了扩大解释，将其适用于消费者、劳动和法定权利请求。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="华盛顿特区的美国联邦最高法院大楼。" loading="lazy" />
+<figcaption>华盛顿特区的美国联邦最高法院大楼。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **最高法院仲裁重要判例：**
 
 | 案件 | 年份 | 裁判要旨 |
@@ -93,6 +99,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国的ADR框架结合了基于UNCITRAL示范法的仲裁、符合欧盟指令的调解以及独特的强制和解传统。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国最高民事和刑事法院——联邦最高法院（BGH）。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国最高民事和刑事法院——联邦最高法院（BGH）。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **仲裁（ZPO第1025-1066条）：** 德国于1998年采纳UNCITRAL国际商事仲裁示范法，将其纳入《民事诉讼法典》第十编。德国仲裁协会（Deutsche Institution fur Schiedsgerichtsbarkeit, DIS）是德国领先的仲裁机构，根据DIS仲裁规则（最近2018年修订）管理仲裁。DIS在2023年管理了约150件案件。
 
@@ -133,6 +144,11 @@ lastUpdated: "2026-03-11"
 ### 消费者ADR指令 2013/11/EU
 
 该指令要求所有欧盟成员国建立覆盖所有经济活动行业的质量保证ADR机构。ADR机构须公正、透明、有效且公平。商家须向消费者告知可用的ADR程序。《在线争议解决（ODR）条例》（EU No. 524/2013）建立了用于电子化解决跨境消费者争议的欧盟范围在线平台，尽管该平台因使用率低于2025年停止运营。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg/1280px-Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg" alt="纽约联合国总部；1958年《承认及执行外国仲裁裁决公约》（纽约公约）在此缔结。" loading="lazy" />
+<figcaption>纽约联合国总部；1958年《承认及执行外国仲裁裁决公约》（纽约公约）在此缔结。<span class="credit">Jakub Hałun, <a href="https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 欧洲人权公约第6条——公正审判权
 

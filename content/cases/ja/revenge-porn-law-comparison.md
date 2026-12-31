@@ -4,7 +4,8 @@ name: "非同意親密画像：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "プライバシー法", "デジタル犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Main_conference_room_of_South_korean_national_assembly_building.JPG/1280px-Main_conference_room_of_South_korean_national_assembly_building.JPG"
+imageCredit: "Dmthoth, <a href=\"https://commons.wikimedia.org/wiki/File:Main_conference_room_of_South_korean_national_assembly_building.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Revenge_porn"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ n番部屋事件は韓国史上最も悪名高いデジタル性犯罪事件の�
 
 米国は州の刑事法の寄せ集めと、2025年以降は連邦立法によりNCIIに対処してきた。歴史的に、非同意親密画像の配布を具体的に標的とする連邦刑事法は存在せず、検察官はサイバーストーキング（18 U.S.C. Section 2261A）、恐喝、または児童搾取に関する一般的な法律に時折依拠していた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG" alt="TAKE IT DOWN法を可決した米国連邦議会議事堂。" loading="lazy" />
+<figcaption>TAKE IT DOWN法を可決した米国連邦議会議事堂。<span class="credit">Martin Falbisoner, <a href="https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **TAKE IT DOWN法（2025年5月19日署名）：** この画期的な連邦法――連邦レベルでNCIIを直接犯罪化する最初のもの――は、非同意の成人又は未成年の親密な視覚的描写（危害を与える意図で作成されたAI生成ディープフェイクを含む）を、同意なく故意に公開することを禁止している。同法はまた、対象プラットフォーム（公開ウェブサイトおよびモバイルアプリケーション）に対し、通知・削除手続を確立し、有効な報告を受領してから48時間以内にフラグ付けされた素材を調査・削除することを義務付けている。不遵守は連邦取引委員会法第18条(a)(1)(B)に基づく不公正または欺瞞的行為として扱われ、プラットフォームはFTCの執行に服する。
 
 **SHIELD法（2025年2月再提出、審議中）：** 有害画像搾取・配布の阻止法（Stopping Harmful Image Exploitation and Limiting Distribution Act）は、Klobuchar上院議員およびCornyn上院議員が主導し、私的な親密画像の配布又は配布脅迫に対するより広範な連邦刑事責任を確立し、未成年に関する犯罪には加重刑を設けるものである。法案は2024年に上院を通過したが下院で成立せず、第119議会で再提出された。
@@ -124,6 +130,11 @@ StGB第201a条は「最も私的な生活領域」（hoechstpersoenlicher Lebens
 - **盗撮（アップスカーティング）：** 2020年の法改正に続き、衣服の下の非同意撮影（アップスカーティング）はStGB第184k条の下で2年以下の懲役をもって明示的に犯罪化された。
 - **ディープフェイク：** StGB第201a条は、親密なプライバシーを侵害する録画にその作成方法を問わず適用されるため、AI生成の親密な描写を含む加工画像に適用される。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="カールスルーエのドイツ連邦通常裁判所（Bundesgerichtshof）。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所（Bundesgerichtshof）。<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 民事救済
 
 刑事訴追に加えて、ドイツの被害者は民法典（BGB）に基づく民事救済を追求し得る。BGB第823条は人格権の侵害に対する一般的な不法行為責任の請求を規定し、BGB第1004条（類推適用）はさらなる配布を防止する差止救済を可能にする。著作権法（KunstUrhG）第22条から第23条に基づく自己の肖像に対する権利（Recht am eigenen Bild）は追加的な民事保護を提供し、人の肖像のあらゆる公開に同意を要求する。
@@ -138,6 +149,11 @@ StGB第201a条は「最も私的な生活領域」（hoechstpersoenlicher Lebens
 
 欧州人権裁判所は、私生活および家族生活の尊重に対する権利を保障する条約第8条のもとで非同意親密画像を扱ってきた。裁判所は、各国が私生活への不干渉にとどまらず、民間の行為者による画像に基づく性的虐待から個人を保護するための積極的な措置を講じる積極的義務を負うことを段階的に認めてきた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **K.U. v. Finland（2008年）：** 厳密にはリベンジポルノ事件ではないが、この基盤的判決（申立番号2872/02）は、第8条がデジタル手段による人的完全性の侵害から個人を保護するための効果的な刑法メカニズムを各国に確保することを要求するとの原則を確立した。裁判所は、児童の身元が性的に示唆的なオンライン広告に使用された際に、フィンランドが十分な保護を提供しなかったと判示した。
 
 **Buturuga v. Romania（2020年）：** この画期的判決（申立番号56867/15）において、裁判所はルーマニア当局が元パートナーによる親密写真の頒布に関する被害者のオンラインハラスメントからの保護に関する第8条の積極的義務を果たしたかどうかを検討した。裁判所は、第8条の保護がデジタル領域における画像に基づく性的虐待に及ぶこと、および各国がそのような行為の効果的な捜査と訴追を確保しなければならないことを確認した。
@@ -147,6 +163,11 @@ StGB第201a条は「最も私的な生活領域」（hoechstpersoenlicher Lebens
 ### EU指令2024/1385――女性に対する暴力およびドメスティック・バイオレンス
 
 2024年5月14日に採択された指令（EU）2024/1385は、画像に基づく性的虐待を刑事犯罪として扱う最初の拘束力のあるEU全体の法律である。この指令はEU刑法における画期的な瞬間を示し、すべての加盟国にわたる最低基準を確立している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/European_Parliament_hemicycle.jpg/1280px-European_Parliament_hemicycle.jpg" alt="指令2024/1385を採択した欧州議会。" loading="lazy" />
+<figcaption>指令2024/1385を採択した欧州議会。<span class="credit">European Parliament, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_hemicycle.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **NCIIに関する主要規定：**
 

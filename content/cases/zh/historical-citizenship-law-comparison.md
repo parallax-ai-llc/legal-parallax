@@ -4,7 +4,8 @@ name: "公民权与臣民身份：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "宪法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/Caracalla.jpg"
+imageCredit: "The Metropolitan Museum of Art, <a href=\"https://commons.wikimedia.org/wiki/File:Caracalla.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Citizenship"
 lastUpdated: "2026-03-16"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-16"
 
 卡拉卡拉的Constitutio Antoniniana（212年），残篇保存于P.Giessen 40中，将罗马公民权扩展至帝国境内几乎所有自由居民。该敕令的动机自卡西乌斯·迪奥（78.9）将其归因于财政目的（扩大遗产税的纳税基础以纳入所有公民）以来一直备受争议。无论其动机如何，法律效果是革命性的：历史上首次，一个横跨三大洲、拥有数千万人口的政体共享了共同的法律地位。这对私法的影响是深远的——适用法律问题（罗马市民法与地方习惯法的共存）产生了由古典法学家处理并最终在查士丁尼法典编纂中解决的复杂法理问题。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Gie%C3%9Fen%2C_MS_Papyrus_Gissensis_40_Constitutio_Antoniniana_crop.jpg/1280px-Gie%C3%9Fen%2C_MS_Papyrus_Gissensis_40_Constitutio_Antoniniana_crop.jpg" alt="保存《安东尼努斯敕令》（212年）残片的吉森纸草40号，该敕令将公民权授予帝国几乎所有自由居民。" loading="lazy" />
+<figcaption>保存《安东尼努斯敕令》（212年）残片的吉森纸草40号，该敕令将公民权授予帝国几乎所有自由居民。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Gie%C3%9Fen,_MS_Papyrus_Gissensis_40_Constitutio_Antoniniana_crop.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 被释奴与包容的限度
 
 罗马法对被释奴隶（libertini）的处理既说明了公民权制度的包容性，也说明了其局限性。由罗马公民按照适当法律形式（vindicta、census或testament）释放的奴隶成为罗马公民，但带有奴役出身的污名。被释奴不能担任行政官职或在军团服役，且对其前主人（现为保护人，patroni）负有持续义务（operae）。然而，其在自由中出生的子女（ingenui）不受任何法律障碍，创造了一代之内完全融合的机制。Lex Iunia Norbana（公元19年）为非正式释放的奴隶创设了Latini Iuniani的中间地位，授予拉丁权但不能立遗嘱——这一障碍仅通过随后的正式释放或特别授予才能消除。
@@ -72,6 +78,11 @@ lastUpdated: "2026-03-16"
 中国科举制度（科舉, keju），以雏形建立于隋朝（605年），在唐宋时期充分发展，创造了一种独特的功能性公民权形式。虽然所有注册的良民男性在理论上都有资格参加考试，但成功赋予了法律和社会地位的根本性改变。进士（進士，"呈献的学者"）学位持有者获得免除徭役、免受体罚、担任官职资格以及可比拟于欧洲贵族的社会声望。
 
 朝鲜王朝（1392-1897年）对此制度的调适说明了科举精英制度与世袭身份的交叉。两班（兩班，"两列"——文武官僚）构成世袭贵族阶层，通过教育优势和法律限制垄断了科举考试的参加。常民（常民，平民）、中人（中人，技术专家）和贱民（賤民，包括奴隶、屠夫和艺人的贱籍人群）在法律等级中依次递降。《经国大典》（經國大典，1485年）将这些身份区分及其法律后果法典化，包括差别化的刑罚、婚姻限制和担任公职的资格。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Xu_Yang_-_Examination_hall.jpg/1280px-Xu_Yang_-_Examination_hall.jpg" alt="18世纪宫廷画家徐扬画卷中的苏州科举考场（局部）。" loading="lazy" />
+<figcaption>18世纪宫廷画家徐扬画卷中的苏州科举考场（局部）。<span class="credit">Xu Yang, <a href="https://commons.wikimedia.org/wiki/File:Xu_Yang_-_Examination_hall.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 伊斯兰法
 
@@ -110,6 +121,11 @@ lastUpdated: "2026-03-16"
 英国公民权法的奠基性案例是Calvin's Case（1608年，7 Co. Rep. 1a），财政法院全院庭在此案中裁定：罗伯特·加尔文，在苏格兰国王詹姆斯六世以詹姆斯一世身份继承英格兰王位后出生于苏格兰，是英格兰国王的天生臣民，因此有权在英格兰拥有土地。大法官埃尔斯米尔和爱德华·柯克爵士在报告此案时确立了若干持久的原则。第一，臣民身份由出生于国王领地内（属地主义, ius soli）而非血统（属人主义, ius sanguinis）决定。第二，效忠义务归于国王自然人，而非政治体或王国。第三，臣民与君主之间的关系是"自然"关系，源于自然法而非实定法。
 
 此案还确立了外国人的法律地位。外国出生者（alienigenus）不能在英格兰拥有自由保有土地，不能继承遗产，不能提起不动产诉讼，并须缴纳额外税款。友好外国人（其君主与英格兰处于和平状态）可以提起个人诉讼和从事贸易，而敌国外国人则完全没有法律诉讼地位。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b6/Edward_Coke.jpg" alt="爱德华·柯克爵士在卡尔文案（1608年）判例报告中，将英国臣民身份建立在于国王效忠范围内出生之上。" loading="lazy" />
+<figcaption>爱德华·柯克爵士在卡尔文案（1608年）判例报告中，将英国臣民身份建立在于国王效忠范围内出生之上。<span class="credit">Gilbert Jackson, <a href="https://commons.wikimedia.org/wiki/File:Edward_Coke.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 归化许可与入籍
 

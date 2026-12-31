@@ -4,7 +4,8 @@ name: "外国主権免除：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["国際法", "民事訴訟法", "主権免除"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Peace_Palace_The_Hague.jpg/1280px-Peace_Palace_The_Hague.jpg"
+imageCredit: "Iamthestig, <a href=\"https://commons.wikimedia.org/wiki/File:Peace_Palace_The_Hague.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_Sovereign_Immunities_Act"
 lastUpdated: "2026-03-11"
@@ -36,9 +37,19 @@ lastUpdated: "2026-03-11"
 
 大法院の1998年12月17日判決（대법원 1998. 12. 17. 선고 97다39216 판결）は、韓国が制限的主権免除理論を正式に採用したことを示した。裁判所は、外国は主権的性質の行為（주권적 행위）については韓国の管轄権からの免除を享受するが、私法的または商業的性質の行為（사법적/상업적 행위）については免除を享受しないと判示した。この事件は外国政府機関との契約紛争に関するものであり、裁判所は国際的趨勢に沿ってacta jure imperiiとacta jure gestionisの区別を適用した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草洞にある韓国大法院" loading="lazy" />
+<figcaption>ソウル瑞草洞にある韓国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 慰安婦判決（2021年）
 
 ソウル中央地方法院の2021年1月8日の判決は、日本政府に対し存命の元慰安婦12名にそれぞれ1億ウォンの支払いを命じたものであり、近年の国際法史上最も議論を呼んだ主権免除判決のひとつであった。裁判所は、問題の行為――組織的な性奴隷――が主権免除により保護されえない強行規範（jus cogens、国際法の強行規範）の違反に該当するため、日本は主権免除を享受しないと判示した。裁判所はイタリアのFerrini判決の系列を先例として引用した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Japanese_Embassy_in_Seoul_and_watched_from_behind_a_bronze_statue_of_comfort_women.JPG/1280px-Japanese_Embassy_in_Seoul_and_watched_from_behind_a_bronze_statue_of_comfort_women.JPG" alt="ソウルの旧日本大使館前に置かれた平和の少女像(2012年)" loading="lazy" />
+<figcaption>ソウルの旧日本大使館前に置かれた平和の少女像(2012年)<span class="credit">Sakaori, <a href="https://commons.wikimedia.org/wiki/File:Japanese_Embassy_in_Seoul_and_watched_from_behind_a_bronze_statue_of_comfort_women.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 しかし、同じ裁判所がその後の事件（2021年4月21日）において反対の結論に達し、主権免除が他の慰安婦原告による同様の請求を排除すると判示したことで、内部的な判例の矛盾が生じた。日本は手続への参加を拒否し、2021年1月の判決を認めなかった。
 
@@ -85,6 +96,11 @@ FSIAは主権免除に対するいくつかの列挙された例外を規定し�
 | Bolivarian Republic of Venezuela v. Helmerich & Payne | 2017年 | 収用の例外には軽率でない請求が必要 |
 | Rubin v. Islamic Republic of Iran | 2018年 | 差押免除の例外の厳格な解釈 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>ワシントンD.C.の合衆国最高裁判所庁舎<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -101,6 +117,11 @@ ICJは12対3でイタリアがドイツの主権免除を侵害したと判示�
 
 ICJ判決に続き、イタリアの憲法裁判所（Corte Costituzionale、判決第238/2014号）は、ICJ判決を国内法化するイタリア法を違憲と宣言し、第二次世界大戦に関するドイツへの請求についてイタリア裁判所の管轄権を再び主張した。これにより、ICJの権威とイタリア憲法法との間に直接的な緊張が生じた。ドイツはICJ判決のさらなる執行を求めておらず、状況は未解決のままである。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="カールスルーエのドイツ連邦憲法裁判所" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 国内適用
 
 | 原則 | ドイツにおける適用 |
@@ -116,6 +137,11 @@ ICJ判決に続き、イタリアの憲法裁判所（Corte Costituzionale、判
 ### 欧州人権裁判所の判例法
 
 欧州人権裁判所は、主権免除とECHR第6条第1項（裁判を受ける権利）との間の緊張を複数の画期的判決において扱ってきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所(人権宮)" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所(人権宮)<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Al-Adsani v. United Kingdom (Application No. 35763/97、大法廷2001年11月21日判決)：** 大法廷は9対8で、拷問に関する民事請求においてクウェートに主権免除を認めた英国の措置は第6条第1項に違反しないと判示した。裁判所は、裁判を受ける権利は主権免除により課されるものを含む制限に服しうることを認めつつ、制限が正当な目的を追求し比例的であることを条件とした。僅差の多数決と強力な反対意見（強行規範が免除に優越すべきとの主張）により、本件はECHR判決の中で最も議論を呼んだもののひとつとなった。
 

@@ -4,7 +4,8 @@ name: "土地改革：グローバル・サウス法的比較"
 date: "2026-03-17"
 nationality: "グローバル・サウス"
 occupation: ["法的分析", "比較法", "財産法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/MST02May2005_man_with_flag.jpg/1280px-MST02May2005_man_with_flag.jpg"
+imageCredit: "Valter Campanato/ABr, <a href=\"https://commons.wikimedia.org/wiki/File:MST02May2005_man_with_flag.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/br/deed.en\">CC BY 3.0 br</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Land_reform"
 lastUpdated: "2026-03-17"
@@ -142,6 +143,11 @@ lastUpdated: "2026-03-17"
 - **第185条：** 以下は収用の対象とならない：小規模および中規模の農村財産（所有者が他に財産を持たない場合）および生産的な財産。
 - **第186条：** 農村財産が以下を同時に満たす場合、社会的機能が果たされる：(1)合理的かつ適切な利用、(2)天然資源の適切な利用および環境保全、(3)労働規制の遵守、(4)所有者と労働者の福祉に資する利用。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/MST_in_Brasilia_May05.jpeg/1280px-MST_in_Brasilia_May05.jpeg" alt="2005年5月、ブラジリアを行進する土地なし農民運動(MST)" loading="lazy" />
+<figcaption>2005年5月、ブラジリアを行進する土地なし農民運動(MST)。<span class="credit">Valter Campanato/ABr, <a href="https://commons.wikimedia.org/wiki/File:MST_in_Brasilia_May05.jpeg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/br/deed.en">CC BY 3.0 br</a></span></figcaption>
+</figure>
+
 **Land Statute（Estatuto da Terra, Lei No. 4.504/1964）：** 基礎的な農地改革法であり、ラティフンディオ（大規模非生産的農地）、ミニフンディオ（経済的に実行可能な規模以下の分割）、および農村モジュール（modulos rurais）の概念を定義している。INCRA（国立植民・農地改革院）がプログラムを管理している。
 
 **MST（Movimento dos Trabalhadores Rurais Sem Terra）：** 1984年に設立されたMSTは、ラテンアメリカ最大の社会運動と言える。その戦略は、収用を促すための非生産的土地の組織的占拠（ocupacao）を中心としている。MSTは約750万ヘクタールに37万家族以上を入植させた。占拠の憲法上および法的地位は争われている：
@@ -152,6 +158,11 @@ lastUpdated: "2026-03-17"
 ### メキシコ：エヒード制度
 
 **憲法第27条（1917年）：** 国がすべての土地と水の原始的所有権を有し、公共の利益によって要請される条件を私有財産に課す権利を有するという革命的原則を確立した。エヒード制度は農民コミュニティに共有土地権を付与した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/99/Emiliano_Zapata4.jpg" alt="「土地と自由」を掲げ、1917年憲法のエヒード土地改革に影響を与えたエミリアーノ・サパタ" loading="lazy" />
+<figcaption>「土地と自由」を掲げ、1917年憲法のエヒード土地改革に影響を与えたエミリアーノ・サパタ。<span class="credit">Agustín Casasola, <a href="https://commons.wikimedia.org/wiki/File:Emiliano_Zapata4.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **1992年改革（Ley Agraria）：** 第27条を改正しエヒード用地の私有化を許可した——エヒード構成員はエヒードの解散と個人の権利証書の取得を投票で決定できるようになった。NAFTAおよび新自由主義的再編と結びついた同改革は、農業の近代化を目的としたが、先住民および農民コミュニティの土地集中と追放を加速したとして批判されている。
 
@@ -184,6 +195,11 @@ lastUpdated: "2026-03-17"
 ### フィリピン：CARP
 
 **Republic Act No. 6657（Comprehensive Agrarian Reform Law、1988年）：** マルコス後の民主改革の要石として、コラソン・アキノ大統領の下で制定された。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Plowing_land_for_cane_planting_on_Hacienda_Luisita%2C_Central_Tarlac%2C_P.I.jpg/1280px-Plowing_land_for_cane_planting_on_Hacienda_Luisita%2C_Central_Tarlac%2C_P.I.jpg" alt="後にCARP農地改革の焦点となったタルラック州アシエンダ・ルイシタのサトウキビ畑の耕作" loading="lazy" />
+<figcaption>後にCARP農地改革の焦点となったタルラック州アシエンダ・ルイシタのサトウキビ畑の耕作。<span class="credit">USDA-ARS Sugarcane Field Station, <a href="https://commons.wikimedia.org/wiki/File:Plowing_land_for_cane_planting_on_Hacienda_Luisita,_Central_Tarlac,_P.I.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **適用範囲：** 保有権の取り決めおよび生産される商品を問わず、すべての公有および私有の農地を対象とする。同法は以下に適用される：小作制のコメおよびトウモロコシ用地、その他すべての譲渡可能かつ処分可能な公有地、すべての私有農地（保有限度に服する）、およびその他の農業に適した土地。
 

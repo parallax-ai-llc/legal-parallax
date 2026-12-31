@@ -4,7 +4,8 @@ name: "Arbeitnehmerdatenschutz: Rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Arbeitsrecht", "Datenschutz", "Persönlichkeitsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg"
+imageCredit: "Gzen92, <a href=\"https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Employee_monitoring"
 lastUpdated: "2026-03-11"
@@ -122,6 +123,11 @@ Deutschland bietet von den drei Rechtsordnungen den umfassendsten Arbeitnehmerda
 
 **Verdeckte Videoüberwachung:** Das Bundesarbeitsgericht hat entschieden, dass eine verdeckte Videoüberwachung von Arbeitnehmern nur unter sehr strengen Voraussetzungen zulässig ist: konkreter Verdacht einer Straftat, keine weniger eingriffsintensiven Ermittlungsmittel verfügbar, zeitlich und räumlich begrenzte Überwachung und Verhältnismäßigkeit zur vermuteten Straftat (BAG 2 AZR 153/11, 2012). Beweise, die durch unverhältnismäßige verdeckte Überwachung gewonnen wurden, sind in Kündigungsverfahren unverwertbar.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/26/Bundesarbeitsgericht.jpg" alt="Das Bundesarbeitsgericht in Erfurt." loading="lazy" />
+<figcaption>Das Bundesarbeitsgericht in Erfurt.<span class="credit">TomKidd, <a href="https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Private E-Mail-Nutzung:** Erlaubt der Arbeitgeber die private Nutzung der Dienst-E-Mail, gilt der Arbeitgeber als Telekommunikationsanbieter im Sinne des Telekommunikationsgesetzes und ist grundsätzlich daran gehindert, auf private E-Mails zuzugreifen. Viele Arbeitgeber verbieten daher entweder die private Nutzung oder regeln sie durch Betriebsvereinbarungen, die die Bedingungen der Überwachung festlegen.
 
 ### Vorgeschlagenes Beschäftigtendatenschutzgesetz
@@ -134,6 +140,11 @@ Seit 2010 werden Vorschläge für ein eigenständiges Beschäftigtendatenschutzg
 
 **Artikel 88 -- Datenverarbeitung im Beschäftigungskontext:** Die Mitgliedstaaten können spezifischere Vorschriften zur Verarbeitung personenbezogener Daten von Beschäftigten erlassen, einschließlich für Einstellung, Leistungsüberwachung, Gesundheit und Sicherheit am Arbeitsplatz und Beendigung. Solche Vorschriften müssen geeignete und besondere Maßnahmen zum Schutz der menschlichen Würde, der berechtigten Interessen und Grundrechte der betroffenen Person enthalten.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission." loading="lazy" />
+<figcaption>Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **Artikel 9 -- Besondere Kategorien personenbezogener Daten:** Die Verarbeitung biometrischer Daten, Gesundheitsdaten und anderer besonderer Kategorien erfordert eine ausdrückliche Einwilligung oder eine der begrenzten Ausnahmen nach Artikel 9 Abs. 2 (einschließlich arbeitsrechtlicher Verpflichtungen nach Artikel 9 Abs. 2 lit. b).
 
 **Artikel 22 -- Automatisierte Entscheidungen im Einzelfall:** Beschäftigte haben das Recht, nicht einer ausschließlich auf einer automatisierten Verarbeitung beruhenden Entscheidung unterworfen zu werden, die ihnen gegenüber rechtliche Wirkung entfaltet oder sie in ähnlicher Weise erheblich beeinträchtigt. Diese Bestimmung gilt für algorithmische Leistungsbewertung, automatisierte Dienstplanung und KI-gestützte Einstellungs-/Kündigungsentscheidungen.
@@ -141,6 +152,11 @@ Seit 2010 werden Vorschläge für ein eigenständiges Beschäftigtendatenschutzg
 ### EMRK Artikel 8 -- Privatsphäre am Arbeitsplatz
 
 **Bărbulescu gegen Rumänien (Beschwerde Nr. 61496/08, Urteil der Großen Kammer vom 5. September 2017):** Die Große Kammer etablierte einen detaillierten Verhältnismäßigkeitsrahmen zur Beurteilung der Überwachung von Arbeitnehmerkommunikation durch Arbeitgeber, unter Berücksichtigung folgender Faktoren: ob der Arbeitnehmer über die Überwachung informiert wurde, des Umfangs der Überwachung und des Grades des Eingriffs in die Privatsphäre, ob der Arbeitgeber legitime Gründe hatte, ob weniger eingriffsintensive Methoden verfügbar waren, der Folgen für den Arbeitnehmer und ob angemessene Verfahrensgarantien bestanden. Die Nichtberücksichtigung dieser Faktoren stellte eine Verletzung von Artikel 8 dar.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Der große Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Der große Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Antović und Mirković gegen Montenegro (Beschwerde Nr. 70838/13, Urteil vom 28. November 2017):** Der Gerichtshof entschied, dass die Videoüberwachung von Hörsälen einer Universität einen Eingriff in das Privatleben der Beschwerdeführer nach Artikel 8 darstellte. Das Urteil etablierte, dass der Begriff "Privatleben" sich auf berufliche Aktivitäten erstreckt und dass die Überwachung von Arbeitnehmern an ihrem Arbeitsplatz in den Anwendungsbereich von Artikel 8 fällt.
 

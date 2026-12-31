@@ -4,7 +4,8 @@ name: "Cumplimiento de la Normativa contra el Lavado de Dinero: Análisis Juríd
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Derecho Bancario", "Derecho Penal", "Regulación Financiera"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/United_States_Treasury_building_2023.jpg/1280px-United_States_Treasury_building_2023.jpg"
+imageCredit: "Wisneyykarin, <a href=\"https://commons.wikimedia.org/wiki/File:United_States_Treasury_building_2023.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Money_laundering"
 lastUpdated: "2026-03-11"
@@ -52,13 +53,28 @@ Las principales acciones de aplicación ALD de EE. UU. han impuesto miles de mil
 
 **Geldwäschegesetz (GwG):** Revisada integralmente en 2017. La reforma de 2021 del § 261 StGB expandió fundamentalmente el delito de lavado de dinero al eliminar el requisito de que los delitos predicados fueran de un catálogo cerrado; todos los delitos penales ahora califican como predicados potenciales (Allkriminalitätsansatz). Pena máxima: 10 años de prisión para casos agravados.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg/1280px-Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg" alt="La antigua sede de Wirecard en Aschheim, cerca de Múnich; el colapso de la empresa en 2020 reveló fallos de la supervisión financiera alemana." loading="lazy" />
+<figcaption>La antigua sede de Wirecard en Aschheim, cerca de Múnich; el colapso de la empresa en 2020 reveló fallos de la supervisión financiera alemana.<span class="credit">Leo Molatore, <a href="https://commons.wikimedia.org/wiki/File:Wirecard_headquarters%2C_Aschheim_(49556187461).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **Transparenzregister:** Alemania transitó a un registro completo de transparencia (Vollregister) efectivo desde el 1 de agosto de 2021. Todas las entidades jurídicas deben reportar activamente sus beneficiarios finales. Tras la sentencia del TJUE en los Asuntos acumulados C-37/20 y C-601/20 (WM y Sovim, 22 de noviembre de 2022), el registro ya no es accesible al público en general.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Bafin_Frankfurt.jpg/1280px-Bafin_Frankfurt.jpg" alt="La BaFin, autoridad federal alemana de supervisión financiera, en Fráncfort del Meno." loading="lazy" />
+<figcaption>La BaFin, autoridad federal alemana de supervisión financiera, en Fráncfort del Meno.<span class="credit">Asdrubal, <a href="https://commons.wikimedia.org/wiki/File:Bafin_Frankfurt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## TEDH / UE
 
 ### Paquete ALD 2024
 
 **Reglamento (UE) 2024/1624 (AMLR):** Un código normativo único directamente aplicable en todos los Estados miembros. Disposiciones clave: límite de pago en efectivo a nivel de la UE de €10.000; normas armonizadas de DDC; cobertura integral de proveedores de servicios de criptoactivos (CASPs).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="El edificio Berlaymont en Bruselas, sede de la Comisión Europea." loading="lazy" />
+<figcaption>El edificio Berlaymont en Bruselas, sede de la Comisión Europea.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Reglamento (UE) 2024/1620 (AMLA):** Establece la Autoridad Anti-Lavado de Dinero con sede en Fráncfort, Alemania. AMLA supervisará directamente las entidades obligadas transfronterizas de mayor riesgo.
 

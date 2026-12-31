@@ -4,7 +4,8 @@ name: "차량 강탈: 관할권 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "폭력 범죄", "재산 범죄"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Hijacking_Hotspot%2C_R511_in_Gauteng_%28South_Africa%29.jpg/1280px-Hijacking_Hotspot%2C_R511_in_Gauteng_%28South_Africa%29.jpg"
+imageCredit: "Olga Ernst, <a href=\"https://commons.wikimedia.org/wiki/File:Hijacking_Hotspot,_R511_in_Gauteng_(South_Africa).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carjacking"
 lastUpdated: "2026-03-11"
@@ -98,6 +99,11 @@ lastUpdated: "2026-03-11"
 **Holloway v. United States, 526 U.S. 1 (1999):**
 미국 연방 대법원은 7대 2의 판결로 18 U.S.C. Section 2119의 고의 요소를 다루었다. 법원은 "조건부 고의" -- 운전자가 차량 인도를 거부할 경우에만 살해하거나 중상해를 가할 의도 -- 가 법률의 "사망 또는 중상해를 야기할 의도" 요건을 충족한다고 판시했다. 법원은 의회가 피해자의 대응과 무관한 무조건적 가해 의도의 드문 사례만이 아니라 의도적인 폭력 위협으로 수행되는 전형적인 차량 강탈을 범죄화하려 했다고 판단했다. 다수의견을 작성한 Stevens 대법관은 피고인이 차량을 요구한 순간에 차량을 절취하기 위해 필요한 경우 운전자를 중상해하거나 살해할 의도를 보유한 것이 정부에 의해 입증될 때 법률의 고의 요소가 충족된다고 설시했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>연방대법원은 Holloway v. United States(1999)에서 조건부 고의로도 연방 차량강탈죄(18 U.S.C. § 2119)의 고의 요건이 충족된다고 판시했다.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **United States v. Randolph, 93 F.3d 656 (9th Cir. 1996):**
 제9순회항소법원은 차량이 주 경계를 넘어 제조 및 운송된 사실로 주간 통상 연관성 요건이 충족된다고 판시하여, 통상 조항에 따른 Section 2119의 합헌성을 확인했다.
 
@@ -123,9 +129,19 @@ lastUpdated: "2026-03-11"
 
 Section 316a는 주목할 만한 입법 경위를 가지고 있다. 그 전신인 "Gesetz gegen Raeuberischen Angriff auf Kraftfahrer"(운전자에 대한 강도적 공격 방지법)는 1938년 6월 22일에 제정되었다. 이 법률은 Max와 Walter Goetze 형제가 도로 함정과 매복을 이용하여 독일 고속도로에서 운전자를 강탈한 악명 높은 강도 공격에 의해 촉발되었다. 이 법은 당초 Verbrechen(중범죄)으로 분류되어 의무적 사형을 부과했다. 나치 정권 몰락 후, 이 규정은 연방공화국의 형법에 유지되었으나 현재의 형벌 구조로 개혁되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Bundesarchiv_Bild_183-2005-0217-500%2C_Reichsautobahn_Berlin-M%C3%BCnchen.jpg" alt="1930년대 베를린-뮌헨 간 제국 아우토반" loading="lazy" />
+<figcaption>형법 제316a조의 전신인 1938년 「자동차 운전자에 대한 강도 공격 방지법」은 새 제국 아우토반망으로 장거리 자동차 여행이 확산되던 시기에 제정되었다.<span class="credit">Unknown author Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-2005-0217-500,_Reichsautobahn_Berlin-M%C3%BCnchen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### 핵심 요소
 
 **도로 교통 상황의 이용(Ausnutzung der besonderen Verhaeltnisse des Strassenverkehrs):** 이 범죄는 범인이 도로 교통에서 발생하는 특수한 취약성 -- 차량 운행 중 운전자의 제한된 자기 방어 능력, 감소된 시야, 외진 도로에서의 고립 등 -- 을 이용할 것을 요구한다. 연방대법원(BGH)은 이 요소를 공격과 교통 상황 사이의 기능적 연관성을 요구하는 것으로 해석해왔다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="카를스루에의 연방대법원 청사" loading="lazy" />
+<figcaption>카를스루에의 연방대법원은 도로교통 상황의 이용 등 형법 제316a조의 구성요건을 판례로 구체화해 왔다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **의사결정의 자유에 대한 공격(Angriff auf die Entschlussfreiheit):** BGH는 공격이 물리적 폭력을 수반할 필요가 없으며 운전자의 의사결정의 자유에 대한 침해로 충분하다고 판시했다. 여기에는 위협, 운전자를 정차하게 만드는 기망, 또는 도로 위험의 조성이 포함된다.
 

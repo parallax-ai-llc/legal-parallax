@@ -4,7 +4,8 @@ name: "婚前协议：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["家庭法", "合同法", "财产法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Weddingring.JPG/1280px-Weddingring.JPG"
+imageCredit: "CLW at English Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Weddingring.JPG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prenuptial_agreement"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ lastUpdated: "2026-03-11"
 ### 司法处理
 
 由于婚前协议的罕见性，韩国相关判例有限。最高法院就更广泛的原则作出判决：第839条之2项下的财产分割权是源于婚姻关系的独立权利，不能通过事先协议放弃（대법원 2000므837, 2002年）。这一判决大大限制了富裕人士通过婚前协议保护资产的实用性。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院大楼。" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院大楼。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 美国
 
@@ -143,6 +149,11 @@ UPMAA更新了UPAA并将适用范围扩展至婚后协议。主要变化：
 ### 核心领域原则（Kernbereich）
 
 联邦最高法院从 BGH XII ZR 265/99 (2004年3月11日) 案的一系列判决开始发展了核心领域原则。该原则确立了：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="2004年确立婚姻协议“核心领域”(Kernbereich)理论的卡尔斯鲁厄联邦最高法院。" loading="lazy" />
+<figcaption>2004年确立婚姻协议“核心领域”(Kernbereich)理论的卡尔斯鲁厄联邦最高法院。<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 **三层保护体系：**
 

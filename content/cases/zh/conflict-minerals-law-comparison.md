@@ -4,7 +4,8 @@ name: "冲突矿产监管：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "自然资源法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Can10.jpg/1280px-Can10.jpg"
+imageCredit: "Dit33, <a href=\"https://commons.wikimedia.org/wiki/File:Can10.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Conflict_resource"
 lastUpdated: "2026-03-16"
@@ -36,6 +37,11 @@ lastUpdated: "2026-03-16"
 ### 全球供应链风险敞口
 
 韩国是通过其主导的电子和半导体产业消耗3TG矿产的全球最大国家之一。面临重大冲突矿产供应链风险的主要韩国企业包括：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Tantal-P1100196c.jpg" alt="各种型号的钽电解电容器" loading="lazy" />
+<figcaption>钽电容器是韩国主要出口的电子和半导体产品中典型的3TG部件。<span class="credit">Elcap, Jens Both, <a href="https://commons.wikimedia.org/wiki/File:Tantal-P1100196c.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | 公司 | 行业 | 3TG相关性 |
 |---------|--------|---------------|
@@ -70,6 +76,11 @@ KRX已将可持续性披露要求纳入其上市规则，冲突矿产尽职调�
 ### Dodd-Frank第1502条（15 U.S.C. Section 78m(p)）
 
 第1502条要求每家制造或委托制造产品且冲突矿产对其产品"功能或生产具有必要性"的SEC报告公司（发行人）：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg/1280px-Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg" alt="华盛顿特区美国证券交易委员会总部的玻璃外墙" loading="lazy" />
+<figcaption>发行人依据第1502条向证券交易委员会报告，该委员会于2012年通过第13p-1条规则和SD表格予以实施。<span class="credit">David (Flickr user: dbking), <a href="https://commons.wikimedia.org/wiki/File:Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters,_Washington,_D.C.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 1. **合理的原产国调查（RCOI）：** 进行合理调查以确定其冲突矿产是否来源于DRC或邻国，或是否来自回收或废料来源
 2. **尽职调查：** 如果RCOI未能确定矿产来自回收/废料来源或并非来源于涵盖国家，则对来源和监管链进行符合国家或国际认可的尽职调查框架（实际上为OECD指南）的尽职调查
@@ -150,6 +161,11 @@ BGR的监督方法包括：
 ### BGR分析指纹技术
 
 德国通过BGR的分析指纹（AFP）方法为冲突矿产可追溯性做出了独特贡献，该方法使用地球化学和矿物学分析来确定矿产样品的地理来源。这种科学方法提供了法证级别的矿产来源验证，补充了文件尽职调查。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Geozentrum_Hannover.jpg/1280px-Geozentrum_Hannover.jpg" alt="联邦地球科学与自然资源研究所所在的汉诺威地学中心" loading="lazy" />
+<figcaption>位于汉诺威地学中心的联邦地球科学与自然资源研究所（BGR）是德国依第2017/821号条例指定的主管机关，并开发了分析指纹（AFP）方法。<span class="credit">Gerd Fahrenhorst, <a href="https://commons.wikimedia.org/wiki/File:Geozentrum_Hannover.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 与LkSG的整合
 
@@ -247,6 +263,11 @@ BGR的监督方法包括：
 ### 技术与可追溯性
 
 所有司法管辖区都在应对通过复杂的多层供应链实现矿产可追溯性的技术挑战。基于区块链的可追溯系统、矿山现场的装袋标记程序、分析指纹技术（BGR的AFP方法）和整合的行业数据库（RMI的负责任矿产保证程序）都在部署中，但没有任何单一技术能够以完全确定性提供端到端可追溯性。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/SRSG_visits_coltan_mine_in_Rubaya_%2813406579753%29.jpg" alt="2014年北基伍省鲁巴亚附近的卢沃沃钶钽铁矿" loading="lazy" />
+<figcaption>北基伍省鲁巴亚附近的卢沃沃钶钽铁矿是按区域认证标准获得验证的矿场之一，摄于2014年联合国人员访问期间。<span class="credit">MONUSCO Photos, <a href="https://commons.wikimedia.org/wiki/File:SRSG_visits_coltan_mine_in_Rubaya_(13406579753).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## 时间线
 

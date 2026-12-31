@@ -4,7 +4,8 @@ name: "劳动权利：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "劳动法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Indonesia_omnibus_law_protests_Okt_2020_in_Padang.jpg/1280px-Indonesia_omnibus_law_protests_Okt_2020_in_Padang.jpg"
+imageCredit: "Rhmtdns, <a href=\"https://commons.wikimedia.org/wiki/File:Indonesia_omnibus_law_protests_Okt_2020_in_Padang.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Labour_law"
 lastUpdated: "2026-03-17"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-17"
 ### 工会：全总的垄断
 
 中华全国总工会（ACFTU，中华全国总工会）是《工会法》（工会法，2001年）第10条规定的唯一合法工会组织："企业、事业单位、机关中有会员二十五人以上的，应当建立基层工会委员会，报上一级工会批准。"独立工会被禁止。全总声称拥有约3.02亿会员，覆盖280万个基层工会（2022年数据），使其成为按会员数计算的世界上最大的劳动组织，但由于其结构性地从属于中国共产党，工人代表能力有限。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/All-China_Federation_of_Trade_Unions_Bldg_%2820170629205712%29.jpg/1280px-All-China_Federation_of_Trade_Unions_Bldg_%2820170629205712%29.jpg" alt="位于北京的中华全国总工会总部" loading="lazy" />
+<figcaption>位于北京的中华全国总工会总部。<span class="credit">N509FZ, <a href="https://commons.wikimedia.org/wiki/File:All-China_Federation_of_Trade_Unions_Bldg_(20170629205712).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 非法罢工（严格来说处于法律灰色地带——中国法律既未明确允许也未禁止罢工）时有发生——中国劳工通讯的罢工地图在2010年代中期记录了每年超过1000次集体行动，在2015年起加大对劳动NGO的打压后有所减少。劳动权益倡导者被逮捕和定罪，包括深圳佳士工人声援团（2018年），展示了容许劳动行动主义的限度。
 
@@ -114,6 +120,11 @@ BBBEE合规通过采购要求（政府和国有企业在招标评估中必须考
 
 《劳动法律大全》（CLT），由Decree-Law No. 5,452于1943年5月1日在格图利奥·瓦尔加斯的新国家时期颁布，仍是巴西劳动法的基础框架。以意大利法团主义劳动法为蓝本，CLT建立了个人就业权利、通过工会单一制（unicidade sindical）结构进行集体谈判以及专门劳动法院（Justica do Trabalho）的综合体系。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/50/Getulio_Vargas_%281930%29.jpg" alt="热图利奥·瓦加斯,其“新国家”政府于1943年颁布了《劳动法汇编》(CLT)" loading="lazy" />
+<figcaption>热图利奥·瓦加斯,其“新国家”政府于1943年颁布了《劳动法汇编》(CLT)。<span class="credit">Governo do Brasil, <a href="https://commons.wikimedia.org/wiki/File:Getulio_Vargas_(1930).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 2017年劳动改革（Reforma Trabalhista，Law No. 13,467/2017），在特梅尔总统任期内颁布，对CLT引入了100多项修正，代表了自CLT创立以来巴西劳动法最重大的放松管制。关键变更包括：允许谈判达成的协议在特定领域优先于法律规定（第611-A条，"谈判优先于立法"）；将核心活动外包合法化（第4-A条，Law No. 6,019/1974修订）；创建"间歇性工作"合同类别（CLT第443条第3款）；取消强制性工会会费（contribuicao sindical，此前相当于一天工资）；限制劳动诉讼中的免费法律援助（justica gratuita）；以及规定终止时的协议（第484-A条）构成对所有索赔的完全释放。
 
 联邦最高法院在ADI 5794（2018年）等案件中维护了改革的关键条款（取消强制工会会费），而最高劳动法院（TST）已就改革后的条款制定了广泛的判例法。批评者，包括统一工人中央（CUT，巴西最大的工会联合会），认为改革增加了就业不稳定性，降低了实际工资，并削弱了集体谈判。PNAD Continua（IBGE）数据显示，非正规就业从2017年的40.8%增加到2019年的43.4%，之后疫情打断了这一趋势。
@@ -131,6 +142,11 @@ USMCA快速响应劳动机制，美国用于解决个别设施的特定劳动权
 ### 印度尼西亚的综合法争议
 
 印度尼西亚的《创造就业法》（UU Cipta Kerja，Law No. 11 of 2020）——通常称为"综合法"——修订了大约79部现行法律，涵盖11个监管领域，其中劳动条款最具争议性。关键劳动变更包括：修改遣散费计算方式，将最高遣散费从32个月工资降至19个月工资（修订《人力法》No. 13/2003第156条）；取消固定期限合同期限上限（此前根据《人力法》限制为3年）；将最低工资公式修改为基于经济增长和通货膨胀（取消了基于"体面生活需求"调查的组成部分）；以及扩大此前受限活动的外包。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Indonesia_omnibus_bill_protests_in_Jakarta_8_October_2020.jpg/1280px-Indonesia_omnibus_bill_protests_in_Jakarta_8_October_2020.jpg" alt="2020年10月8日雅加达反对《创造就业法》(综合法)的抗议" loading="lazy" />
+<figcaption>2020年10月8日雅加达反对《创造就业法》(综合法)的抗议。<span class="credit">Germartin1, <a href="https://commons.wikimedia.org/wiki/File:Indonesia_omnibus_bill_protests_in_Jakarta_8_October_2020.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 宪法法院在Decision No. 91/PUU-XVIII/2020（2021年11月25日）中宣布该法"有条件违宪"，原因是立法过程存在缺陷，包括公众参与和透明度不足。法院命令政府在两年内纠正这些缺陷，否则该法将"永久违宪"。佐科维总统并未遵循立法程序，而是在2022年12月30日发布了《政府替代法律条例》（Perppu）No. 2 of 2022，随后被国会批准为Law No. 6 of 2023。这一有争议的做法在宪法法院受到质疑，法院在Decision No. 54/PUU-XXI/2023中维护了该Perppu/法律的合宪性。
 

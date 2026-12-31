@@ -4,7 +4,8 @@ name: "Schutz gefährdeter Arten: Rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Umweltrecht", "Biodiversitätsschutz", "Wildtierschutz"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Northern_Spotted_Owl.USFWS.jpg/1280px-Northern_Spotted_Owl.USFWS.jpg"
+imageCredit: "Hollingsworth, John and Karen; photo by USFS Region 5 (Pacific Southwest), <a href=\"https://commons.wikimedia.org/wiki/File:Northern_Spotted_Owl.USFWS.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Endangered_species"
 lastUpdated: "2026-03-11"
@@ -70,6 +71,11 @@ Arten werden entweder als "endangered" (vom Aussterben bedroht im gesamten oder 
 
 Bundesbehörden müssen mit FWS/NMFS konsultieren, um sicherzustellen, dass jede von ihnen genehmigte, finanzierte oder durchgeführte Maßnahme nicht "die fortgesetzte Existenz" einer gelisteten Art "gefährden" oder zu einer "Zerstörung oder nachteiligen Veränderung" des kritischen Lebensraums führen kann. Die Konsultation führt zu einer Biological Opinion (BiOp), die eine Incidental Take Statement enthalten kann, die ein begrenztes Take erlaubt, das nebenbei zu einer ansonsten rechtmäßigen Tätigkeit erfolgt.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Tellico_Dam.jpg/1280px-Tellico_Dam.jpg" alt="Der Tellico-Damm am Little Tennessee River, dessen Bau in TVA v. Hill (1978) gestoppt wurde." loading="lazy" />
+<figcaption>Der Tellico-Damm am Little Tennessee River, dessen Bau in TVA v. Hill (1978) gestoppt wurde.<span class="credit">Tennessee Valley Authority, <a href="https://commons.wikimedia.org/wiki/File:Tellico_Dam.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Section 9 -- Take-Verbot
 
 Der ESA definiert "Take" weit, einschließlich "Belästigung, Schädigung, Verfolgung, Jagd, Erschießung, Verwundung, Tötung, Fallenstellung, Fang oder Sammeln oder Versuche, ein solches Verhalten zu zeigen". Die FWS-Verordnung definiert "Schädigung" weiter, einschließlich erheblicher Habitatveränderungen, die Wildtiere töten oder verletzen (50 C.F.R. 17.3).
@@ -77,6 +83,11 @@ Der ESA definiert "Take" weit, einschließlich "Belästigung, Schädigung, Verfo
 ### Wegweisende Fälle
 
 **Tennessee Valley Authority v. Hill, 437 U.S. 153 (1978):** Der Oberste Gerichtshof stoppte den Bau des fast fertiggestellten Tellico-Damms, um den Schneckendarter zu schützen, und entschied, dass die Sprache des ESA "die umfassendste Gesetzgebung zum Schutz gefährdeter Arten, die jemals erlassen wurde" sei und dass Gerichte keine Befugnis hätten, wirtschaftliche Kosten gegen die Erhaltung von Arten abzuwägen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8d/Percina_tanasi.jpg" alt="Der Schneckenbarsch (Percina tanasi), der gefährdete Fisch im Mittelpunkt von TVA v. Hill." loading="lazy" />
+<figcaption>Der Schneckenbarsch (Percina tanasi), der gefährdete Fisch im Mittelpunkt von TVA v. Hill.<span class="credit">US Fish and Wildlife Service, <a href="https://commons.wikimedia.org/wiki/File:Percina_tanasi.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Babbitt v. Sweet Home Chapter of Communities for a Great Oregon, 515 U.S. 687 (1995):** Das Gericht bestätigte die FWS-Definition von "Schädigung" als Einschluss erheblicher Habitatveränderungen und bestätigte den weiten Anwendungsbereich des Take-Verbots.
 
@@ -136,6 +147,11 @@ Die Vogelschutzrichtlinie schützt alle in der EU natürlich vorkommenden wild l
 ### EuGH-Durchsetzung
 
 Der EuGH hat die Naturschutzrichtlinien aktiv durchgesetzt:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Der Gerichtshof der Europäischen Union in Luxemburg." loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Kommission gegen Irland (C-418/04, 2007):** Irland wurde wegen systematischer Versäumnisse bei der Ausweisung ausreichender SACs und der Umsetzung der Verträglichkeitsprüfungspflichten als Verstoß gegen die Habitatrichtlinie befunden.
 

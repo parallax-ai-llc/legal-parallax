@@ -4,7 +4,8 @@ name: "로비 규제: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["선거법", "반부패법", "행정법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/1500_block_of_K_Street.JPG/1280px-1500_block_of_K_Street.JPG"
+imageCredit: "AgnosticPreachersKid, <a href=\"https://commons.wikimedia.org/wiki/File:1500_block_of_K_Street.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lobbying"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 대한민국은 포괄적 로비 등록법을 보유하고 있지 않다. 규제적 접근 방식은 합법적 옹호 활동을 위한 투명성 체계를 구축하기보다 부패한 상호작용을 금지하는 데 초점을 맞추고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="서울 여의도의 국회의사당" loading="lazy" />
+<figcaption>서울 여의도의 국회의사당.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **부정청탁 및 금품등 수수의 금지에 관한 법률(2015):**
 
@@ -94,6 +100,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 미국은 세계에서 가장 포괄적인 로비 규제 체계를 보유하고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="미국 국회의사당. 의회를 상대로 로비하는 사람은 로비공개법에 따라 등록해야 한다" loading="lazy" />
+<figcaption>미국 국회의사당. 의회를 상대로 로비하는 사람은 로비공개법에 따라 등록해야 한다.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **로비공개법(LDA, 2 U.S.C. §§ 1601-1614, 1995):**
 
@@ -163,6 +174,11 @@ lastUpdated: "2026-03-11"
 
 독일은 수십 년간의 논의 끝에 2021년 최초의 포괄적 로비 투명성법을 채택하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bundestag_Plenarsaal_24.06.2023_1.jpg/1280px-Bundestag_Plenarsaal_24.06.2023_1.jpg" alt="베를린 라이히스타크 건물의 연방의회 본회의장" loading="lazy" />
+<figcaption>베를린 라이히스타크 건물의 연방의회 본회의장.<span class="credit">Chaddy, <a href="https://commons.wikimedia.org/wiki/File:Bundestag_Plenarsaal_24.06.2023_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **로비등록법 (Lobbyregistergesetz, 2021, 2022년 1월 1일 시행):**
 
 | 조항 | 요건 |
@@ -212,6 +228,11 @@ lastUpdated: "2026-03-11"
 
 **등록 요건:**
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="유럽연합 집행위원회 본부인 브뤼셀의 베를레몽 빌딩" loading="lazy" />
+<figcaption>유럽연합 집행위원회 본부인 브뤼셀의 베를레몽 빌딩.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 | 요소 | 요건 |
 |---------|-------------|
 | 의무 대상 | 등록 단체와의 위원회 회의; 유럽의회 인가 |
@@ -240,6 +261,11 @@ lastUpdated: "2026-03-11"
 - **규칙 176:** 유럽의회 인가에 투명성 등록부 등록 필요
 - **비공식 그룹:** 특정 이해관계를 중심으로 한 비공식 의원 그룹은 지원을 공개해야 함
 - **냉각기:** 전직 유럽의회 의원은 즉각적인 유럽의회 로비에 제한을 받음
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="스트라스부르의 유럽의회 본회의장" loading="lazy" />
+<figcaption>스트라스부르의 유럽의회 본회의장.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 유럽인권재판소 판례법
 

@@ -4,7 +4,8 @@ name: "군사사법: 다국적 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["군사법", "형사사법", "헌법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Court_of_Appeals_for_the_Armed_Forces_by_Matthew_Bisanz.JPG/1280px-Court_of_Appeals_for_the_Armed_Forces_by_Matthew_Bisanz.JPG"
+imageCredit: "MBisanz, <a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Appeals_for_the_Armed_Forces_by_Matthew_Bisanz.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Military_justice"
 lastUpdated: "2026-03-11"
@@ -62,6 +63,11 @@ lastUpdated: "2026-03-11"
 - **2013헌가12 (2016):** 군형법상 동성 군인 간 합의에 의한 성적 행위를 범죄화하는 규정(제92조의6)을 위헌 결정하였으나, 이 결정은 2023년 근소한 차이의 판결에서 번복되었다가 2024년 다시 위헌 결정됨.
 - **2008헌가22 (2009):** 군사법원 체계가 지휘관으로부터의 적절한 독립성을 결여하여 헌법 제27조의 공정한 재판을 받을 권리를 침해한다고 결정.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="서울의 헌법재판소" loading="lazy" />
+<figcaption>서울의 헌법재판소<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 법적 체계
@@ -113,6 +119,11 @@ UCMJ 제정 이래 가장 중대한 개혁인 MJIPA는 2022 회계연도 국방�
 
 기본법 제45b조에 따라 설치된 연방의회 군사옴부즈만(Wehrbeauftragte des Deutschen Bundestages)은 군인의 옴부즈퍼슨으로서, 기본권 및 내적지도(Innere Führung) 원칙 위반에 관한 민원을 접수하고 조사한다. 옴부즈만은 연방의회에 군 거버넌스의 체계적 문제를 상세히 기술하는 연례보고서를 제출한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Berlin%2C_Mitte%2C_Neust%C3%A4dtische_Kirchstra%C3%9Fe_15%2C_B%C3%BCrogeb%C3%A4ude_Bundestag%2C_Dienstsitz_Wehrbeauftragter.jpg/1280px-Berlin%2C_Mitte%2C_Neust%C3%A4dtische_Kirchstra%C3%9Fe_15%2C_B%C3%BCrogeb%C3%A4ude_Bundestag%2C_Dienstsitz_Wehrbeauftragter.jpg" alt="베를린의 연방의회 국방감독관(Wehrbeauftragter) 집무 건물" loading="lazy" />
+<figcaption>베를린의 연방의회 국방감독관(Wehrbeauftragter) 집무 건물<span class="credit">Jörg Zägel, <a href="https://commons.wikimedia.org/wiki/File:Berlin,_Mitte,_Neust%C3%A4dtische_Kirchstra%C3%9Fe_15,_B%C3%BCrogeb%C3%A4ude_Bundestag,_Dienstsitz_Wehrbeauftragter.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 군형법상 형벌
 
 | 범죄 | 형벌 |
@@ -129,6 +140,11 @@ UCMJ 제정 이래 가장 중대한 개혁인 MJIPA는 2022 회계연도 국방�
 ### 유럽인권재판소 판례
 
 유럽인권재판소는 군사재판소에 제6조(공정한 재판을 받을 권리) 요건을 일관되게 적용하며 군사사법에 관한 광범위한 판례를 발전시켜 왔다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소 법정<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Findlay v. United Kingdom (Application No. 22107/93, 1997년 2월 25일 판결):** 재판소는 소집관 -- 확인관이자 피고인의 상관이기도 한 자 -- 이 기소에 핵심적 역할을 하여 재판부의 독립성과 공정성을 훼손함으로써 영국 군법회의 체계가 제6조 제1항을 위반한다고 인정하였다. 이 판결은 2006년 군대법을 통한 영국 군사사법제도의 포괄적 개혁을 촉발하였다.
 

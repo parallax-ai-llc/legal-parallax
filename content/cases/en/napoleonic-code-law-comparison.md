@@ -4,7 +4,8 @@ name: "Code Napoléon: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Civil Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e7/Code_Civil_1804.png"
+imageCredit: "Imprimerie nationale, <a href=\"https://commons.wikimedia.org/wiki/File:Code_Civil_1804.png\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Napoleonic_Code"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ The Code Civil des Francais, promulgated on March 21, 1804 (30 Ventose Year XII)
 
 The Code Napoleon represents a fundamental break with the ancient Near Eastern model of law as royal gift. Where Hammurabi presented his code as a benefaction from a divinely chosen ruler to his subjects, the Code Napoleon embodied the revolutionary principle that law derives its authority from the nation (the people) rather than the sovereign. Article 1 of the Declaration of the Rights of Man and of the Citizen (1789) -- "Men are born and remain free and equal in rights" -- provided the philosophical foundation for a code that abolished feudal privilege, established legal equality, and secularized family law. The transition from Hammurabi's "I, Hammurabi, the exalted prince, who feared God, to bring about the rule of righteousness in the land" to the Code's impersonal, systematic articulation of civil rights and obligations marks a transformation in the very conception of law's purpose and authority.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="Stele of the Code of Hammurabi in the Louvre" loading="lazy" />
+<figcaption>The stele of the Code of Hammurabi (c. 1754 BC), now in the Louvre, Paris.<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### Property: From Royal Grant to Individual Right
 
 Hammurabi's code recognized private property but subordinated it to royal authority; land could be granted by the king and revoked for failure to perform military service (Laws 26-41). The Code Napoleon, by contrast, elevated private property to a near-sacred status. Article 544 defined property as "the right to enjoy and dispose of things in the most absolute manner, provided that they are not used in a way prohibited by law or regulation." This absolutist conception of property -- sometimes called the "most absolute" article -- drew on Roman dominium as received through the Corpus Juris Civilis and on Lockean natural law theory, but went further than either in its unqualified embrace of individual property rights. The abolition of feudal land tenure by the revolutionary legislation of August 4-11, 1789, which the Code confirmed and systematized, destroyed the complex web of overlapping rights (seigneurial dues, banalities, corvees, tithes) that had characterized both medieval European and, in modified form, Mesopotamian land tenure.
@@ -48,6 +54,11 @@ The Code Napoleon's debt to Roman law is pervasive and foundational. Portalis, i
 
 Specific Roman law concepts pervading the Code include: the distinction between movable and immovable property (res mobiles/immobiles, Art. 516-525); usufruct (usus fructus, Art. 578-624); servitudes (servitutes, Art. 637-710); the contract of sale (emptio venditio, Art. 1582-1701); the contract of lease (locatio conductio, Art. 1708-1831); the mandate (mandatum, Art. 1984-2010); and the law of obligations generally (Art. 1101-1386), which draws heavily on Robert-Joseph Pothier's Traite des Obligations (1761), itself a systematic restatement of Roman obligation law as received in the French customary tradition.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Meister_von_San_Vitale_in_Ravenna_003.jpg/1280px-Meister_von_San_Vitale_in_Ravenna_003.jpg" alt="Mosaic of Emperor Justinian I in San Vitale, Ravenna" loading="lazy" />
+<figcaption>Emperor Justinian I, under whom the Corpus Juris Civilis was compiled, in the mosaic of the Basilica of San Vitale in Ravenna (c. 547).<span class="credit">Meister von San Vitale in Ravenna, <a href="https://commons.wikimedia.org/wiki/File:Meister_von_San_Vitale_in_Ravenna_003.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Beyond Roman Law: The Code's Innovations
 
 Despite its Roman foundations, the Code Napoleon departed from Roman law in several fundamental respects. The Code abolished the distinction between res mancipi and res nec mancipi (categories of property requiring different conveyance formalities), eliminated the complex Roman rules on forms of conveyance (mancipatio, in iure cessio, traditio), and established a simplified transfer regime based on mere consent (Art. 1138: "The obligation to deliver the thing is perfected by the mere consent of the contracting parties"). This "consensual transfer" principle, unknown to Roman law (which required delivery for transfer of ownership), represented a significant simplification that reflected Enlightenment rationalism.
@@ -59,6 +70,11 @@ The Code also rejected the Roman patria potestas in its classical form. While th
 The German Burgerliches Gesetzbuch (BGB), which entered into force on January 1, 1900, represents the other great codification in the Roman law tradition and is often compared with the Code Napoleon. Where the Code Napoleon was written in clear, accessible prose intended for the citizen (Portalis stated that "laws are made for men, not men for laws"), the BGB was written in technical, systematic language intended for the jurist. The BGB's five-book structure (General Part, Obligations, Property, Family Law, Succession) and its abstract "general part" (Allgemeiner Teil) -- containing definitions and rules applicable to all subsequent books -- reflect the Pandectist legal science (Pandektenwissenschaft) of the 19th-century German professors, particularly Friedrich Carl von Savigny, Bernhard Windscheid, and Georg Friedrich Puchta.
 
 The Code Napoleon and the BGB became the two principal models for civil codification worldwide. Countries choosing between them generally followed political and cultural affinities: Latin America, the Middle East (Egypt, Lebanon, Syria), and much of Africa followed the French model; East Asia (Japan's Civil Code of 1898, the ROC Civil Code of 1929-1930, South Korea's Civil Code of 1958) followed the German model, typically mediated through Japan.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/BGB_von_1896.jpg/1280px-BGB_von_1896.jpg" alt="Title page of the German Civil Code (BGB)" loading="lazy" />
+<figcaption>An early edition of the German Civil Code (Bürgerliches Gesetzbuch), adopted in 1896 and in force from 1900.<span class="credit">Elleff Groom, <a href="https://commons.wikimedia.org/wiki/File:BGB_von_1896.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## East Asian Law
 
@@ -83,6 +99,11 @@ The Code Napoleon's family law, while patriarchal by modern standards, was radic
 The Ottoman Mecelle (Mecelle-i Ahkam-i Adliye, 1869-1876), compiled under Ahmed Cevdet Pasha, represents the Islamic world's first encounter with the European codification model. Debated alongside a proposal to simply adopt the Code Napoleon (advocated by Ali Pasha and the modernizing faction), the Mecelle chose instead to codify Hanafi fiqh rules in a modern code format -- 1,851 articles organized into 16 books covering civil law (sales, hire, guarantee, transfer, pledge, trust, gift, wrongful appropriation, partnership, agency, compromise, assignment, litigation, evidence, oaths, and administration by the court). The Mecelle thus represented a conscious alternative to wholesale Westernization: European form, Islamic substance.
 
 The Mecelle's approach differed from the Code Napoleon in several respects. It covered only civil obligations and procedure, excluding family law and succession (which remained under traditional Sharia regulation). It prohibited interest (riba) in accordance with Islamic principles, whereas the Code Napoleon regulated interest-bearing loans (Art. 1905-1914). And it derived its substantive rules from juristic opinion (primarily al-Marghinani's Hidaya and Ibn Abidin's Radd al-Muhtar) rather than from Roman law sources.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Ahmed_Cevdet_Pasha.jpg" alt="Portrait of Ahmed Cevdet Pasha" loading="lazy" />
+<figcaption>Ahmed Cevdet Pasha, who chaired the commission that drafted the Ottoman Mecelle (1869-1876).<span class="credit">Osman Nuri, <a href="https://commons.wikimedia.org/wiki/File:Ahmed_Cevdet_Pasha.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Egypt's Reception of the Code Napoleon
 
@@ -112,6 +133,11 @@ The Code Napoleon's absolute property right (Art. 544) was the product of a cent
 
 The Code Napoleon represents the path that England famously did not take. Despite periodic proposals for codification -- from Francis Bacon's early 17th-century suggestions through Jeremy Bentham's systematic advocacy (A General View of a Complete Code of Laws, 1802) to the Indian Penal Code (1860) and the various colonial codifications -- England and, later, the United States have resisted comprehensive civil codification. The reasons are multiple: the common law's institutional infrastructure (the bar, the judiciary, the Inns of Court), its cultural prestige, and the philosophical conviction articulated by Savigny in his famous polemic Vom Beruf unserer Zeit fur Gesetzgebung und Rechtswissenschaft (On the Vocation of Our Age for Legislation and Legal Science, 1814) that codification can freeze law at a particular moment and prevent its organic development.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c8/Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg" alt="Portrait of Jeremy Bentham" loading="lazy" />
+<figcaption>Jeremy Bentham, who coined the word &quot;codification&quot; and urged England to adopt a code, without success.<span class="credit">Henry William Pickersgill, <a href="https://commons.wikimedia.org/wiki/File:Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Contract Law: Consideration versus Cause
 
 A telling comparison between the Code Napoleon and the common law concerns the doctrinal basis of contractual obligation. The Code Napoleon, following the Roman and canonical tradition, requires a "cause" (cause) for a valid contract (Art. 1131: "An obligation without cause, or based on a false cause, or on an unlawful cause, can have no effect"). The common law requires "consideration" -- a bargained-for exchange of value. Both doctrines serve the same function of distinguishing enforceable promises from gratuitous ones, but they operate differently: cause focuses on the purpose of the obligation, consideration on the exchange element. The 2016 reform of French contract law (Ordonnance No. 2016-131) abolished the cause requirement, bringing French law closer to some modern common law positions, though the underlying conceptual traditions remain distinct.
@@ -123,6 +149,11 @@ Despite the common law's resistance to codification, the Code Napoleon influence
 ## Historical Significance and Modern Legacy
 
 The Code Napoleon's significance is threefold: legal, political, and intellectual.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg/1280px-Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg" alt="Napoleon in his study at the Tuileries by Jacques-Louis David" loading="lazy" />
+<figcaption>Jacques-Louis David, The Emperor Napoleon in His Study at the Tuileries (1812). The rolled papers on the desk are marked &quot;Code&quot;.<span class="credit">Jacques-Louis David, <a href="https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 Legally, it established the model for modern civil codification. Its structure (persons, property, obligations), its principles (legal equality, secular law, freedom of contract, absolute property), and its style (clear, systematic, accessible prose) have been imitated worldwide. The "Code Napoleon family" includes not only the codes of French-speaking countries but also the civil codes of Italy (1865, revised 1942), Spain (1889), Portugal (1867, revised 1966), Romania (1864, revised 2009), and their global descendants.
 

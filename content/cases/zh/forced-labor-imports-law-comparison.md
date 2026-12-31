@@ -4,7 +4,8 @@ name: "强迫劳动进口禁令：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "贸易法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/U_S_Customs_%26_Border_Protection_Port_of_New_York_-_Newark_Resumes_Vessel_and_Cargo_Container_Inspection_Following_Hurricane_Sandy_%288167655254%29.jpg/1280px-U_S_Customs_%26_Border_Protection_Port_of_New_York_-_Newark_Resumes_Vessel_and_Cargo_Container_Inspection_Following_Hurricane_Sandy_%288167655254%29.jpg"
+imageCredit: "CBP Photography, <a href=\"https://commons.wikimedia.org/wiki/File:U_S_Customs_%26_Border_Protection_Port_of_New_York_-_Newark_Resumes_Vessel_and_Cargo_Container_Inspection_Following_Hurricane_Sandy_(8167655254).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Forced_labour"
 lastUpdated: "2026-03-16"
@@ -114,6 +115,11 @@ CBP通过两个主要工具执行第307条：
 
 UFLPA于2022年6月21日生效，是全球最激进的强迫劳动贸易措施：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="美国国会所在地国会大厦西立面" loading="lazy" />
+<figcaption>美国国会所在地国会大厦西立面<span class="credit">Architect of the Capitol (derivative work: O.J.), <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **可反驳推定：** 在中国新疆维吾尔自治区（XUAR）全部或部分开采、生产或制造的所有商品，或由UFLPA实体清单上的实体生产的商品，均被推定为强迫劳动产品，禁止进口。
 
 **UFLPA实体清单：** 由强迫劳动执法工作组（FLETF）维护，由国土安全部主持，包括国务院、财政部、商务部、司法部、劳工部和美国贸易代表办公室。截至2024年，实体清单包括：
@@ -195,6 +201,11 @@ UFLPA于2022年6月21日生效，是全球最激进的强迫劳动贸易措施�
 
 该法规于2024年11月19日通过，禁止强迫劳动生产的产品进入欧盟市场，是欧盟首部专门禁止强迫劳动商品进入单一市场的文件。该法规通过创建专门针对产品而非施加企业尽职调查义务的执法机制，补充了现有文件（CSDDD、欧盟冲突矿物法规）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧盟委员会总部所在的布鲁塞尔贝尔莱蒙大楼" loading="lazy" />
+<figcaption>欧盟委员会总部所在的布鲁塞尔贝尔莱蒙大楼<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 禁令
 
 第3条建立了全面禁令：经济经营者不得在欧盟市场投放或供应，或从欧盟出口由强迫劳动生产的产品。禁令涵盖：
@@ -267,9 +278,19 @@ UFLPA于2022年6月21日生效，是全球最激进的强迫劳动贸易措施�
 
 该法规落实了欧盟根据国际劳工组织第29号公约及其2014年议定书（P029）的承诺，该议定书通过要求各国采取有效措施预防强迫劳动、保护受害者并确保获得救济渠道来加强了国际框架。该议定书于2016年11月9日生效，已被所有欧盟成员国批准。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ILO_Geneva.JPG/1280px-ILO_Geneva.JPG" alt="位于日内瓦的国际劳工组织总部" loading="lazy" />
+<figcaption>位于日内瓦的国际劳工组织总部<span class="credit">BiiJii, <a href="https://commons.wikimedia.org/wiki/File:ILO_Geneva.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 《欧洲人权公约》强迫劳动条款
 
 《欧洲人权公约》第4条禁止奴隶制和强迫劳动。欧洲人权法院对这一条款作了广泛解释：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院大楼<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Siliadin v. France (2005)：** 欧洲人权法院认定法国违反了第4条，因为未能提供充分的刑法保护以防止家庭奴役，确立了将强迫劳动定为犯罪并有效起诉的积极义务。
 

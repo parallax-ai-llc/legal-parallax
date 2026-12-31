@@ -4,7 +4,8 @@ name: "国家责任：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["国际法", "公法", "侵权法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Friedenspalast_Den_Haag_%28100MP%29.jpg/1280px-Friedenspalast_Den_Haag_%28100MP%29.jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:Friedenspalast_Den_Haag_(100MP).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/State_responsibility"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国国家责任的国内法律框架以宪法（헌법）第29条为基础，该条规定："因公务员在执行公务过程中的违法行为而遭受损害的，可依法向国家或公共团体请求正当赔偿。"实施立法为1967年首次颁布的《国家赔偿法》（국가배상법）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Japanese_Embassy_in_Seoul_and_watched_from_behind_a_bronze_statue_of_comfort_women.JPG/1280px-Japanese_Embassy_in_Seoul_and_watched_from_behind_a_bronze_statue_of_comfort_women.JPG" alt="面向首尔原日本大使馆的和平少女像,是“慰安妇”索赔问题的象征性地点。" loading="lazy" />
+<figcaption>面向首尔原日本大使馆的和平少女像,是“慰安妇”索赔问题的象征性地点。<span class="credit">Sakaori, <a href="https://commons.wikimedia.org/wiki/File:Japanese_Embassy_in_Seoul_and_watched_from_behind_a_bronze_statue_of_comfort_women.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 《国家赔偿法》（국가배상법）
 
@@ -61,6 +67,11 @@ lastUpdated: "2026-03-11"
 
 美国通过多重法律框架处理国家责任问题。在国内层面，《联邦侵权索赔法》（FTCA, 28 U.S.C. Sections 1346(b), 2671-2680）放弃了联邦政府对侵权索赔的主权豁免，但受众多例外限制。《外国主权豁免法》（FSIA, 28 U.S.C. Sections 1602-1611）规范了在美国法院对外国国家提起的诉讼。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/be/Contra_commandas_1987.jpg" alt="1987年尼加拉瓜的反政府武装(Contras)。国际法院Nicaragua v. United States案(1986年)确立了将其行为归于美国的“有效控制”标准。" loading="lazy" />
+<figcaption>1987年尼加拉瓜的反政府武装(Contras)。国际法院Nicaragua v. United States案(1986年)确立了将其行为归于美国的“有效控制”标准。<span class="credit">Tiomono, <a href="https://commons.wikimedia.org/wiki/File:Contra_commandas_1987.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **FSIA国家资助恐怖主义例外：**2008年修正案增加的第1605A条，为被指定为恐怖主义国家赞助者实施的酷刑、法外处决、航空器破坏或劫持人质行为引起的索赔创设了外国主权豁免的例外。该条款已被用于获得对伊朗、叙利亚和苏丹的数十亿美元缺席判决。
 
 **伊美索赔仲裁庭：**1981年因伊朗人质危机后通过《阿尔及尔协议》在海牙设立，该仲裁庭审理了伊朗和美国国民之间以及两国政府之间的数千起索赔，发展了关于国家责任、归因和赔偿标准的重要判例。
@@ -85,6 +96,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国的国家责任框架在多个层面运作。在国内层面，国家赔偿（Staatshaftung）受《基本法》第34条规定，该条规定："任何人在行使受委托的公职时，违反其对第三人的职务义务，责任原则上由其所属的国家或公共团体承担。"该宪法条款通过BGB第839条（公务员责任，Amtshaftung）予以实施。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Distomo_Gedenkst%C3%A4tte_Relief_Ausschnitt.jpg/1280px-Distomo_Gedenkst%C3%A4tte_Relief_Ausschnitt.jpg" alt="1944年迪斯托莫屠杀纪念碑浮雕局部。遇难者亲属的索赔最终引发了Germany v. Italy案(国际法院,2012年)。" loading="lazy" />
+<figcaption>1944年迪斯托莫屠杀纪念碑浮雕局部。遇难者亲属的索赔最终引发了Germany v. Italy案(国际法院,2012年)。<span class="credit">AlMare, <a href="https://commons.wikimedia.org/wiki/File:Distomo_Gedenkst%C3%A4tte_Relief_Ausschnitt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 战后赔偿
 
@@ -112,6 +128,11 @@ Distomo屠杀案源于1944年6月10日武装党卫军在Distomo村屠杀218名�
 ### ECHR国家责任
 
 ECHR提供了最发达的追究国家人权侵犯责任的区域性制度。根据第34条，任何声称自己是违约行为受害者的个人、非政府组织或个人团体均可对缔约国提起申诉。第41条规定，法院在认定存在违约时，应给予受害方"公正赔偿"。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。该院在Georgia v. Russia (I)案(2014年)等国家间案件中适用了国家责任法。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。该院在Georgia v. Russia (I)案(2014年)等国家间案件中适用了国家责任法。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **国家间申诉（第33条）：**缔约国可就其他国家的涉嫌违约行为向法院提出申诉。近期重要的国家间案件包括Ukraine v. Russia（涉及乌克兰东部和克里米亚冲突的申诉）以及Netherlands and Ukraine v. Russia（关于马来西亚航空MH17航班被击落事件）。
 

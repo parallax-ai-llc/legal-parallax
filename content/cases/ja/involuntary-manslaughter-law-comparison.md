@@ -4,7 +4,8 @@ name: "過失致死：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "殺人法", "量刑法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg"
+imageCredit: "Gerd Eichmann, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Involuntary_manslaughter"
 lastUpdated: "2026-03-11"
@@ -43,6 +44,11 @@ lastUpdated: "2026-03-11"
 韓国の裁判所は、不作為が過失致死を不作為による故意殺人（부작위에 의한 살인）に転換する場合に関する判例法を発展させてきた：
 
 **最高裁判所判決2015도6809（2015年）――セウォル号事件（船長）：** 光州高等裁判所は、李俊錫船長を過失致死ではなく遺棄による殺人で有罪とし、乗客が溺死することを知りながら退避命令を出さなかった意図的な不作為は不作為による故意殺人を構成すると判示した。最高裁判所はこの分析を支持し、注意義務を有する行為者が致命的な結果の確実な認識にもかかわらず意識的に行動しないことを決定した場合、犯行は過失から故意へと移行することを確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e9/Ferry_Sewol_1.jpg" alt="旅客船セウォル号" loading="lazy" />
+<figcaption>2014年の沈没前のセウォル号。船長は業務上過失致死ではなく不作為による殺人で有罪が確定した。<span class="credit">jinjoo2713 (Naver User), <a href="https://commons.wikimedia.org/wiki/File:Ferry_Sewol_1.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **最高裁判所判決2002도995（2002年）：** 裁判所は、医師が患者が治療なしでは死亡することを知りながら救急治療を提供しなかった事案を扱った。裁判所は、死亡のほぼ確実性の認識を伴う意図的な不作為は、過失致死ではなく不作為による殺人を構成すると判示した。
 
@@ -116,6 +122,11 @@ lastUpdated: "2026-03-11"
 
 **認識ある過失：** 行為者は死亡のリスクを認識するが、それが現実化しないことを信頼する。これは第222条（過失致死、最大5年）に該当する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Berlin%2C_Verkehr_am_Kurf%C3%BCrstendamm_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._001529.jpg/1280px-Berlin%2C_Verkehr_am_Kurf%C3%BCrstendamm_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._001529.jpg" alt="ベルリン・クーアフュルステンダムの交通" loading="lazy" />
+<figcaption>ベルリン・クーアフュルステンダムの交通（古い写真）。この通りは2016年の「ベルリン暴走族」事件で違法レースが行われた場所である。BGHは未必の故意に基づく殺人罪の有罪を維持した。<span class="credit">Staatsarchiv Freiburg, Landesarchiv Baden-Württemberg, <a href="https://commons.wikimedia.org/wiki/File:Berlin,_Verkehr_am_Kurf%C3%BCrstendamm_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._001529.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **未必の故意（Dolus Eventualis）：** 行為者は死亡のリスクを認識し、自らの行為の可能な結果としてこれを受容する。これは第212条（故殺、Totschlag、5〜15年）に基づく故意殺人、または潜在的には第211条（謀殺、Mord、終身自由刑）を構成する。
 
 **BGH、2018年3月1日判決（4 StR 399/17――ベルリン暴走事件）：** BGHは、違法なストリートレース中に歩行者を殺害したドライバーの謀殺有罪判決を支持し、ドライバーの致命的リスクの受容に基づく未必の故意を認定した。この画期的な判決は、従来は過失致死に分類されていたであろう無謀運転事案について、故意殺人の適用範囲を大幅に拡大した。
@@ -149,6 +160,11 @@ lastUpdated: "2026-03-11"
 欧州人権裁判所は第2条（生命に対する権利）を通じて過失致死に関する重要な義務を確立した：
 
 **実体的義務：** 国家は、特に国家機関が責任を負う場合において、過失致死を適切に抑止し処罰する刑法の枠組みを確立しなければならない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>一定の場合に過失による死亡に対し実効的な刑事法上の対応を求める第2条の判例を形成した欧州人権裁判所。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **手続的義務：** 国家は過失に起因する死亡について実効的な調査を実施し、適切な責任追及メカニズムを確保しなければならない。
 

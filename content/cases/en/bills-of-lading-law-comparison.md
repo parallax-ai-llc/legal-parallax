@@ -4,7 +4,8 @@ name: "Bills of Lading: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Maritime and Transport Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/CARRIER_PIGEON_bill_of_lading%2C_%28clipper_ship%29_1853.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "Printers, <a href=\"https://commons.wikimedia.org/wiki/File:CARRIER_PIGEON_bill_of_lading,_(clipper_ship)_1853.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bill_of_lading"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ Bills of lading are foundational documents in international trade, serving the t
 ### Legal Framework
 
 South Korea's bills of lading regime is codified in the Korean Commercial Code (상법), Part V on Maritime Commerce (해상), as substantially amended in 2007 to modernize Korean maritime law and align it with the Hague-Visby Rules. Korea ratified the Hague-Visby Rules (1968 Protocol), making the Convention directly applicable alongside domestic provisions.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Busan_Container_Terminal_2006.jpg/1280px-Busan_Container_Terminal_2006.jpg" alt="Container terminal at the Port of Busan" loading="lazy" />
+<figcaption>A container terminal at the Port of Busan, Korea’s largest port; carriage of goods by sea and bills of lading are governed by the Commercial Act.<span class="credit">Niels Johannes, <a href="https://commons.wikimedia.org/wiki/File:Busan_Container_Terminal_2006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Carriage of Goods by Sea (Articles 787-851):** The Commercial Code imposes on the carrier a duty of seaworthiness (Article 794, 감항능력주의의무) requiring the carrier to exercise due diligence before and at the beginning of the voyage to make the ship seaworthy, properly man, equip, and supply the ship, and make the holds and other parts of the ship fit and safe for reception, carriage, and preservation of goods. This obligation mirrors Article III(1) of the Hague-Visby Rules.
 
@@ -96,6 +102,11 @@ American courts have developed the "fair opportunity" doctrine, requiring that t
 
 The Pomerene Act (49 U.S.C. §§ 80101-80116) governs the document of title aspects of bills of lading. A negotiable bill of lading is one that states that goods are consigned to the order of a named person (§ 80103). A negotiable bill may be negotiated by endorsement and delivery, transferring to the holder all rights of the transferor (§ 80104). A carrier delivering goods without surrender of an outstanding negotiable bill is liable to any person to whom the bill has been duly negotiated (§ 80110).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Bill_of_lading%2C_steamer_Benton%2C_St._Louis%2C_July_28%2C_1890.jpg/1280px-Bill_of_lading%2C_steamer_Benton%2C_St._Louis%2C_July_28%2C_1890.jpg" alt="Bill of lading for the steamer Benton, St. Louis, 1890" loading="lazy" />
+<figcaption>An 1890 bill of lading issued in St. Louis for the steamer Benton; such documents of title later came under the Pomerene Bills of Lading Act of 1916.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Bill_of_lading,_steamer_Benton,_St._Louis,_July_28,_1890.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Electronic Bills of Lading in the United States
 
 The United States has not enacted specific federal legislation on electronic bills of lading. However, the Uniform Electronic Transactions Act (UETA), adopted by 49 states, and the federal E-SIGN Act (15 U.S.C. §§ 7001-7031) provide general frameworks for electronic records and signatures. Industry platforms such as BOLERO, essDOCS, and TradeLens (discontinued 2022) have facilitated electronic bill of lading usage through contractual rulebooks and registry systems.
@@ -105,6 +116,11 @@ The United States has not enacted specific federal legislation on electronic bil
 ### Legal Framework
 
 Germany fundamentally reformed its maritime commercial law through the Seehandelsrechtsreform (Maritime Commercial Law Reform Act) of 2013, replacing the antiquated Fourth Book of the HGB with modernized provisions in HGB Sections 476-619. The reform drew on the Rotterdam Rules framework, even though Germany has not yet ratified the Rotterdam Rules, creating a domestic regime more modern than the Hague-Visby Rules that Germany has ratified.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Container_Terminal_Burchardkai_-_Hamburg_%282007%29.jpg/1280px-Container_Terminal_Burchardkai_-_Hamburg_%282007%29.jpg" alt="Container Terminal Burchardkai in the Port of Hamburg" loading="lazy" />
+<figcaption>Container Terminal Burchardkai in Hamburg; German maritime transport law, including the Konnossement, is codified in Book Five of the Commercial Code (HGB).<span class="credit">Leo Johannes, <a href="https://commons.wikimedia.org/wiki/File:Container_Terminal_Burchardkai_-_Hamburg_(2007).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Carrier Liability (HGB § 498):** The carrier is liable for loss of or damage to goods occurring during the carrier's period of responsibility (from receipt to delivery), as well as for delay in delivery. The carrier is exonerated if the loss, damage, or delay was caused by circumstances that could not be avoided by the exercise of due diligence and whose consequences could not be prevented (§ 498(2)). The reform eliminated the nautical fault defense that had previously been available under German law.
 
@@ -141,6 +157,11 @@ Under HGB § 504, the carrier's liability is limited to 666.67 SDR per package o
 ### Rotterdam Rules (2008)
 
 The United Nations Convention on Contracts for the International Carriage of Goods Wholly or Partly by Sea (Rotterdam Rules), adopted in 2008, represents the most ambitious attempt to modernize and unify the international law of carriage of goods by sea. The EU has encouraged member states to sign and ratify the Convention, and several EU member states (including the Netherlands, Spain, Denmark, and France) have signed, though ratification remains limited.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Shipping_container_stacks_-_Port_of_Rotterdam_-_2014_-_4.jpg/1280px-Shipping_container_stacks_-_Port_of_Rotterdam_-_2014_-_4.jpg" alt="Stacked shipping containers in the Port of Rotterdam" loading="lazy" />
+<figcaption>Container stacks in the Port of Rotterdam, the city that gave its name to the 2008 UN Convention on contracts for the carriage of goods wholly or partly by sea (the Rotterdam Rules).<span class="credit">AgainErick, <a href="https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2014_-_4.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Scope (Articles 1-7):** The Rotterdam Rules apply to contracts of carriage from one state to another where the port of loading or port of discharge is in a contracting state. Uniquely, the Convention covers door-to-door carriage, not merely port-to-port, addressing the needs of modern containerized multimodal transport.
 

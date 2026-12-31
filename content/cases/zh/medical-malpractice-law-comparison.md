@@ -4,7 +4,8 @@ name: "医疗过失：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["医疗法", "侵权法", "刑事过失"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2e/Cardiac_surgery_operating_room.jpg"
+imageCredit: "Pfree2014, <a href=\"https://commons.wikimedia.org/wiki/File:Cardiac_surgery_operating_room.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Medical_malpractice"
 lastUpdated: "2026-03-11"
@@ -57,6 +58,11 @@ lastUpdated: "2026-03-11"
 ### 关键案例与发展
 
 **刑事追诉改革辩论（2023-2024年）：** 政府提出了名为"医疗过失安全网"的改革方案，旨在豁免参加国民健康保险的医疗专业人员在执行基本医疗程序中发生的医疗过失的刑事处罚。该提案是更广泛的医疗改革的一部分，加上扩大医学院招生配额的推动，促成了2024年住院医师和实习医师的大规模罢工，造成了全国性的医疗危机。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="首尔的韩国大法院" loading="lazy" />
+<figcaption>首尔的韩国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **2024年医疗危机：** 自2024年2月起，数千名住院医师和实习医师集体辞职以抗议政府的医疗改革。医生们的诉求之一是进行有实质意义的刑事追诉改革，反映了长期以来对惩罚性法律环境的愤怒。这场持续八个多月的危机暴露了医疗过失法与医疗体系稳定性之间的深层联系。
 
@@ -174,6 +180,11 @@ lastUpdated: "2026-03-11"
 
 **BGH VI ZR 204/09（2012年）：** 联邦最高法院（Bundesgerichtshof）确认，在重大治疗过错案件中，因果关系的举证责任转移至医师。法院认为，这种倒置符合正义利益，因为重大治疗过错从根本上损害了患者证明因果关系的能力。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="卡尔斯鲁厄的联邦最高法院(BGH)" loading="lazy" />
+<figcaption>卡尔斯鲁厄的联邦最高法院(BGH)<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **BGH VI ZR 281/13（2016年）：** 联邦最高法院裁定，医院未能妥善保存记录的，推定未记录的措施未被实施，强化了后来在第630f条中法典化的记录义务。
 
 ### 替代争议解决
@@ -205,6 +216,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院里程碑案例
 
 **Calvelli and Ciglio v. Italy（2002年）：** 大审判庭确立，第2条要求国家建立有效的独立司法制度，能够确定医疗专业人员照护下患者的死因并追究责任人。法院接受了该义务可通过民事程序（包括和解）来满足，这些程序既提供赔偿又确保问责，而不要求在每个案件中都进行刑事追诉。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院审判庭<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Powell v. United Kingdom（2000年）：** 欧洲人权委员会界定了国家在医疗保健中保护生命权的义务范围，确立第2条要求有充分的法律保护框架，包括有效的独立调查和接近法院的途径。
 

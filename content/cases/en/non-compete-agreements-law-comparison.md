@@ -4,7 +4,8 @@ name: "Non-Compete Agreements: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Labor Law", "Contract Law", "Competition Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Silicon_Valley%2C_facing_southward_towards_Downtown_San_Jose%2C_2014.jpg/1280px-Silicon_Valley%2C_facing_southward_towards_Downtown_San_Jose%2C_2014.jpg"
+imageCredit: "Coolcaesar, <a href=\"https://commons.wikimedia.org/wiki/File:Silicon_Valley,_facing_southward_towards_Downtown_San_Jose,_2014.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Non-compete_clause"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ The Supreme Court established the governing standard in its 2010 decision (2010�
 | Compensation | Whether adequate compensation (전직금지 보상) was provided |
 | Public interest | Impact on employee's livelihood and market competition |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea building in Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-dong, Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Compensation Requirement
 
 While earlier Korean case law did not consistently require compensation as a condition of enforceability, a clear judicial trend since approximately 2015 has made the presence or absence of compensation a significant factor. Courts increasingly view non-compete agreements without adequate financial consideration (전직금지 보상) as disproportionate restrictions on the employee's right to choose their occupation (직업선택의 자유), protected by Article 15 of the Constitution (헌법 제15조). Some recent lower court decisions have treated the absence of compensation as presumptive grounds for invalidation.
@@ -87,6 +93,11 @@ On April 23, 2024, the FTC issued a final rule (16 CFR Part 910) that would have
 
 On August 20, 2024, a federal district court in Ryan LLC v. FTC (N.D. Tex.) set aside the rule nationwide, holding that the FTC lacked authority to issue substantive competition rules and that the rule was arbitrary and capricious. The Fifth Circuit upheld the vacatur in early 2025. The FTC has not indicated whether it will seek Supreme Court review.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Federal_Trade_Commission_Building_3.jpg/1280px-Federal_Trade_Commission_Building_3.jpg" alt="Federal Trade Commission Building in Washington, D.C." loading="lazy" />
+<figcaption>The Federal Trade Commission Building in Washington, D.C. The FTC's 2024 rule banning most non-competes was set aside by a federal court.<span class="credit">Kurt Kaiser, <a href="https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_3.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Blue-Pencil Doctrine
 
 A majority of U.S. states apply the "blue-pencil" doctrine, permitting courts to modify overbroad non-competes to render them enforceable (reforming duration, scope, or geographic area). A minority of states (including Virginia and Wisconsin) follow the "red-pencil" doctrine, under which overbroad agreements are void in their entirety.
@@ -106,6 +117,11 @@ Germany provides the most detailed statutory framework for post-employment non-c
 **Maximum Duration (§ 74a(1) HGB):** The restriction may not exceed two years from the date of employment termination.
 
 **Legitimate Interest (§ 74a(1) HGB):** The restriction must serve a justified commercial interest of the employer. Restrictions that impose an unreasonable hardship on the employee's professional advancement (unbillige Erschwerung des Fortkommens) may be voided.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Bundesarbeitsgericht_DSC_3338_b.jpg/1280px-Bundesarbeitsgericht_DSC_3338_b.jpg" alt="Federal Labour Court of Germany in Erfurt" loading="lazy" />
+<figcaption>The Federal Labour Court (Bundesarbeitsgericht) in Erfurt, which applies the compensation rules of sections 74 et seq. of the Commercial Code to employee non-competes.<span class="credit">Alupus, <a href="https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht_DSC_3338_b.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Consequences of Non-Compliance
 
@@ -141,6 +157,11 @@ While not directly regulating non-competes, the EU Trade Secrets Directive (Dire
 ### Free Movement of Workers
 
 Non-compete agreements that restrict workers from taking employment in other EU member states may conflict with Article 45 TFEU (free movement of workers). While the CJEU has not directly addressed this issue in the employment non-compete context, the general principle that restrictions on free movement must be proportionate and justified by legitimate interests would apply.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union on the Kirchberg plateau in Luxembourg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### European Commission Study (2020)
 

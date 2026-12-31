@@ -4,7 +4,8 @@ name: "पशु क्रूरता: एक अंतर-क्षेत्�
 date: "2026-03-11"
 nationality: "तुलनात्मक"
 occupation: ["आपराधिक कानून", "पशु कल्याण", "पर्यावरण कानून"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Dog_in_animal_shelter_in_Washington%2C_Iowa.jpg/1280px-Dog_in_animal_shelter_in_Washington%2C_Iowa.jpg"
+imageCredit: "Nhandler, <a href=\"https://commons.wikimedia.org/wiki/File:Dog_in_animal_shelter_in_Washington%2C_Iowa.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.5\">CC BY 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cruelty_to_animals"
 lastUpdated: "2026-03-11"
@@ -28,6 +29,11 @@ lastUpdated: "2026-03-11"
 ### कानूनी ढांचा
 
 दक्षिण कोरिया के पशु क्रूरता कानून **पशु संरक्षण अधिनियम** (동물보호법, अधिनियम संख्या 14651) पर आधारित हैं, जो पहली बार 1991 में अधिनियमित हुआ और कई बार पर्याप्त रूप से संशोधित किया गया, सबसे हाल ही में 2024 में।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="सियोल के योइदो में नेशनल असेंबली भवन।" loading="lazy" />
+<figcaption>सियोल के योइदो में नेशनल असेंबली भवन।<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### दंड
 
@@ -57,6 +63,11 @@ lastUpdated: "2026-03-11"
 
 **United States v. Stevens, 559 U.S. 460 (2010):** सर्वोच्च न्यायालय ने 18 U.S.C. section 48 (1999 का मूल क़ानून जो पशु क्रूरता के चित्रण को अपराध बनाता था) को प्रथम संशोधन के तहत असंवैधानिक सामग्री-आधारित भाषण प्रतिबंध के रूप में अमान्य कर दिया। कांग्रेस ने 2010 के अधिक संकीर्ण रूप से तैयार किए गए Animal Crush Video Prohibition Act को अधिनियमित करके प्रतिक्रिया दी, जिसे बाद में 2019 में PACT Act में विस्तारित किया गया।
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="वाशिंगटन डी.सी. में अमेरिकी कांग्रेस का भवन, यूनाइटेड स्टेट्स कैपिटल।" loading="lazy" />
+<figcaption>वाशिंगटन डी.सी. में अमेरिकी कांग्रेस का भवन, यूनाइटेड स्टेट्स कैपिटल।<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## जर्मनी
 
 ### कानूनी ढांचा
@@ -75,11 +86,21 @@ lastUpdated: "2026-03-11"
 
 न्यायालय **पशु रखने पर प्रतिबंध** (Tierhalteverbot) एक से पांच वर्ष के लिए, या पुनरावृत्ति के खतरे पर अनिश्चित काल के लिए लगा सकते हैं।
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="राइखस्टाग भवन में जर्मन बुंडेस्टाग का पूर्ण सत्र कक्ष।" loading="lazy" />
+<figcaption>राइखस्टाग भवन में जर्मन बुंडेस्टाग का पूर्ण सत्र कक्ष।<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR और EU
 
 ### EU कानूनी ढांचा
 
 **TFEU का अनुच्छेद 13**, लिस्बन संधि (2007) द्वारा प्रस्तुत: "कृषि, मत्स्य पालन, परिवहन, आंतरिक बाजार, अनुसंधान और तकनीकी विकास और अंतरिक्ष नीतियों को तैयार और कार्यान्वित करते समय, संघ और सदस्य राज्य, चूंकि जानवर संवेदनशील प्राणी हैं, पशु कल्याण आवश्यकताओं का पूरा ध्यान रखेंगे।"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="स्ट्रासबर्ग में यूरोपीय संसद का पूर्ण सत्र कक्ष।" loading="lazy" />
+<figcaption>स्ट्रासबर्ग में यूरोपीय संसद का पूर्ण सत्र कक्ष।<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### ECHR न्यायशास्त्र
 

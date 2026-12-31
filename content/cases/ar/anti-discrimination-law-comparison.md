@@ -4,7 +4,8 @@ name: "قانون مكافحة التمييز: تحليل قانوني مقار�
 date: "2026-03-11"
 nationality: "مقارن"
 occupation: ["القانون الدستوري", "حقوق الإنسان", "قانون العمل"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg/1280px-Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg"
+imageCredit: "Cecil Stoughton, White House Press Office (WHPO), <a href=\"https://commons.wikimedia.org/wiki/File:Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anti-discrimination_law"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### الإطار القانوني
 
 تنص المادة 11 من الدستور على: "(1) جميع المواطنين متساوون أمام القانون، ولا يجوز التمييز في الحياة السياسية أو الاقتصادية أو الاجتماعية أو الثقافية على أساس الجنس أو الدين أو المكانة الاجتماعية. (2) لا يجوز الاعتراف بأي طبقة مميزة أو إنشاؤها بأي شكل من الأشكال."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/National_Human_Rights_Commission_of_Korea.jpg/1280px-National_Human_Rights_Commission_of_Korea.jpg" alt="مقر اللجنة الوطنية لحقوق الإنسان في كوريا بسيول." loading="lazy" />
+<figcaption>مقر اللجنة الوطنية لحقوق الإنسان في كوريا بسيول.<span class="credit">EllalineSeoul, <a href="https://commons.wikimedia.org/wiki/File:National_Human_Rights_Commission_of_Korea.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0 1.0</a></span></figcaption>
+</figure>
 
 أنشأ قانون اللجنة الوطنية لحقوق الإنسان (국가인권위원회법)، الصادر عام 2001، اللجنة الوطنية لحقوق الإنسان (NHRC, 국가인권위원회) كمؤسسة مستقلة مكلفة بالتحقيق في شكاوى التمييز. تعرّف المادة 2(3) الأفعال التمييزية بأنها تلك التي تنطوي على معاملة غير مواتية على أساس 19 سبباً تشمل الجنس والدين والإعاقة والسن والمكانة الاجتماعية ومنطقة الأصل والأصل القومي والعرق والحالة البدنية والحالة الاجتماعية والحمل والوضع العائلي والعرق ولون البشرة والأيديولوجيا أو الرأي السياسي والسجل الجنائي والتوجه الجنسي والخلفية التعليمية والتاريخ الطبي.
 
@@ -70,6 +76,11 @@ lastUpdated: "2026-03-11"
 
 **Title VII من قانون الحقوق المدنية لعام 1964 (42 U.S.C. Section 2000e):** يحظر التمييز في التوظيف على أساس العرق واللون والدين والجنس والأصل القومي. قررت المحكمة العليا في Bostock v. Clayton County, 590 U.S. 644 (2020) أن حظر Title VII للتمييز على أساس الجنس يشمل التمييز على أساس التوجه الجنسي والوضع المتحول جنسياً.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="مبنى المحكمة العليا الأمريكية في واشنطن العاصمة." loading="lazy" />
+<figcaption>مبنى المحكمة العليا الأمريكية في واشنطن العاصمة.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **قانون الأمريكيين ذوي الإعاقة لعام 1990 (ADA, 42 U.S.C. Section 12101):** يحظر التمييز على أساس الإعاقة في التوظيف (Title I) والخدمات العامة (Title II) والمرافق العامة (Title III). يتطلب تكييفات معقولة للأفراد المؤهلين ذوي الإعاقة.
 
 **قانون التمييز على أساس السن في التوظيف لعام 1967 (ADEA, 29 U.S.C. Section 621):** يحظر التمييز في التوظيف ضد الأفراد الذين يبلغون 40 عاماً فأكثر.
@@ -89,6 +100,11 @@ lastUpdated: "2026-03-11"
 ### الإطار القانوني
 
 تنص المادة 3 من القانون الأساسي على: "(1) جميع الأشخاص متساوون أمام القانون. (2) للرجال والنساء حقوق متساوية... (3) لا يجوز تفضيل أو تمييز أي شخص بسبب الجنس أو النسب أو العرق أو اللغة أو الوطن والأصل أو العقيدة أو الآراء الدينية أو السياسية. لا يجوز تمييز أي شخص بسبب الإعاقة."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="مبنى الرايخستاغ في برلين، مقر البوندستاغ الألماني." loading="lazy" />
+<figcaption>مبنى الرايخستاغ في برلين، مقر البوندستاغ الألماني.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Allgemeines Gleichbehandlungsgesetz (AGG, 2006)
 
@@ -116,6 +132,11 @@ lastUpdated: "2026-03-11"
 ### المادة 14 من الاتفاقية الأوروبية والبروتوكول 12
 
 تحظر المادة 14 التمييز في التمتع بالحقوق والحريات المنصوص عليها في الاتفاقية. يوفر البروتوكول 12، المفتوح للتوقيع عام 2000، حظراً مستقلاً للتمييز غير مقيد بحقوق الاتفاقية. ومع ذلك، حتى عام 2026، صادقت 20 دولة فقط على البروتوكول 12، مما يحد من أثره العملي.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="محكمة العدل التابعة للاتحاد الأوروبي في لوكسمبورغ." loading="lazy" />
+<figcaption>محكمة العدل التابعة للاتحاد الأوروبي في لوكسمبورغ.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### توجيهات المساواة في الاتحاد الأوروبي
 

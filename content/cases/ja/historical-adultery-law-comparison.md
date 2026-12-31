@@ -4,7 +4,8 @@ name: "姦通法：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史"
 occupation: ["法制史", "比較法", "家族法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Statue-Augustus.jpg/1280px-Statue-Augustus.jpg"
+imageCredit: "Till Niermann, <a href=\"https://commons.wikimedia.org/wiki/File:Statue-Augustus.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adultery"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-16"
 - **石板A、第13条：** 妻がある男の家に行き、その男がその女が既婚であることを知りながら性交した場合、男と女の双方が死刑に処される。
 - **石板A、第15条：** ある者が他の男と自分の妻との間を捕え、寝取られた夫が両者を殺した場合、その夫に罪はない。夫が両者を王または裁判官の前に連れていき、事件を証明した場合、王は夫の望むとおりに両者を罰することができる――夫がその妻を死に処する場合、男も死に処さなければならない；妻の鼻を削ぐ場合、男を去勢し顔を毀損しなければならない。この法律は夫に処罰の決定権を与えたが、両犯罪者に課される刑罰間の均衡性を要求した。
 - **石板A、第16条：** 女性の同意は無関係であった――ある者が他の男の妻と、彼女の同意を得て性交した場合でも、彼女の意に反した場合と同様に責任を負った。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="妻とその相手の姦通を罰する条文を刻んだハンムラビ法典碑。" loading="lazy" />
+<figcaption>妻とその相手の姦通を罰する条文を刻んだハンムラビ法典碑。<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### エジプトの姦通法
 
@@ -107,6 +113,11 @@ lastUpdated: "2026-03-16"
 7. 窃盗（竊盗）
 
 ただし、法典は「三不去」（san buqu）も規定していた：妻が舅姑のために三年間喪に服した場合、婚姻後に家が裕福になった場合、または帰る実家がない場合には、妻を離婚することができなかった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/54/Confucius_Tang_Dynasty.jpg" alt="唐の画家・呉道子の作と伝わる孔子行教像。" loading="lazy" />
+<figcaption>唐の画家・呉道子の作と伝わる孔子行教像。<span class="credit">Wu Daozi, <a href="https://commons.wikimedia.org/wiki/File:Confucius_Tang_Dynasty.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 朝鮮の法的伝統
 
@@ -174,6 +185,11 @@ zinaを証明するための証拠要件の厳格さから、多くの学者は�
 - **西ゴート法典（Fuero Juzgo、654年）：** 第III編第v章は、現行犯で姦通した妻を捕えた夫が、両者を殺し一方のみでなければ、処罰なく妻と相手方の男の双方を殺すことを許可した。
 - **ボーマノワール『ボーヴェジの慣習法』（1283年頃）：** ボーヴェジ地方では姦通の刑罰に公的恥辱の儀式が含まれることを記録した：有罪者は時に互いに縛られ、裸で街中を行進させられた。
 - **カロリーナ刑事法典（Constitutio Criminalis Carolina、1532年）：** 第120条は姦通を扱い、身体刑を規定し、加重された場合には死刑を規定した。しかし、執行は不均一であり、16世紀までにはほとんどの法域が罰金と公的懺悔に移行していた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Gratian.jpg" alt="13世紀の写本に描かれた『グラティアヌス教令集』（1140年頃）の編者グラティアヌス。" loading="lazy" />
+<figcaption>13世紀の写本に描かれた『グラティアヌス教令集』（1140年頃）の編者グラティアヌス。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Gratian.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 制裁的見世物
 

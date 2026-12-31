@@ -4,7 +4,8 @@ name: "航空法：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["运输法", "国际法", "安全监管"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/HL7487_Boeing_747_Korean_Air_%287364658600%29.jpg/1280px-HL7487_Boeing_747_Korean_Air_%287364658600%29.jpg"
+imageCredit: "aeroprints.com, <a href=\"https://commons.wikimedia.org/wiki/File:HL7487_Boeing_747_Korean_Air_(7364658600).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aviation_law"
 lastUpdated: "2026-03-11"
@@ -43,6 +44,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 Federal Aviation Act of 1958确立了FAA，1978年的Airline Deregulation Act消除了联邦政府对票价、航线和市场进入的控制。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Grounded_Boeing_737_MAX_airplanes_at_Paine_Field%2C_2019_-_01.jpg/1280px-Grounded_Boeing_737_MAX_airplanes_at_Paine_Field%2C_2019_-_01.jpg" alt="2019年两起致命空难导致全球监管机构停飞后，停放在华盛顿州佩恩机场的波音737 MAX。" loading="lazy" />
+<figcaption>2019年两起致命空难导致全球监管机构停飞后，停放在华盛顿州佩恩机场的波音737 MAX。<span class="credit">SounderBruce, <a href="https://commons.wikimedia.org/wiki/File:Grounded_Boeing_737_MAX_airplanes_at_Paine_Field%2C_2019_-_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Boeing 737 MAX危机
 

@@ -4,7 +4,8 @@ name: "教員の雇用上の権利：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "教育法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Orbe_-_Chantemerle_-_salle_de_classe_2.jpg/1280px-Orbe_-_Chantemerle_-_salle_de_classe_2.jpg"
+imageCredit: "Abaddon1337, <a href=\"https://commons.wikimedia.org/wiki/File:Orbe_-_Chantemerle_-_salle_de_classe_2.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Teachers%27_rights"
 lastUpdated: "2026-03-16"
@@ -98,11 +99,21 @@ lastUpdated: "2026-03-16"
 
 **Wisconsin Act 10 (2011):** スコット・ウォーカー知事の象徴的法律は、教員を含むほとんどの公務員の団体交渉権を実質的に廃止し、交渉を基本給のみに限定し、組合の年次再認証を義務付けた。ウィスコンシン州最高裁判所はMadison Teachers, Inc. v. Walker (2014)においてAct 10を合憲と判断した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Walker_Protest_Madison_Wisconsin_Protest,_Capitol_Square_-IMG_2760-_(5487508116).jpg/1280px-Walker_Protest_Madison_Wisconsin_Protest,_Capitol_Square_-IMG_2760-_(5487508116).jpg" alt="2011年、マディソンの州議会議事堂前広場でのスコット・ウォーカー知事への抗議" loading="lazy" />
+<figcaption>ウィスコンシン州法第10号となった法案に反対する2011年のマディソン州議会議事堂前広場でのデモのプラカード。<span class="credit">Lena from Madison, USA, <a href="https://commons.wikimedia.org/wiki/File:Walker_Protest_Madison_Wisconsin_Protest,_Capitol_Square_-IMG_2760-_(5487508116).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **Janus v. AFSCME, 585 U.S. 878 (2018):** 最高裁判所は、組合非加入の公務員にエージェンシーフィーの支払いを義務付けることは修正第1条に違反すると判示し、全国の教員組合の財政構造を根本的に変えた。
 
 ### 教員の言論の権利
 
 **Pickering v. Board of Education, 391 U.S. 563 (1968):** 裁判所は公務員の言論に関する衡量テストを確立し、公的関心事項についてコメントする教員の利益と、公的サービスの効率的運営における雇用主の利益を衡量するものとした。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所の建物" loading="lazy" />
+<figcaption>Pickering v. Board of Education(1968)で教員の表現に関する比較衡量基準を示した合衆国最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Garcetti v. Ceballos, 547 U.S. 410 (2006):** 公務上の職務に従って行われた言論は保護されない。Garcettiと教員の教室内言論との相互関係は未解決のままであり、教科課程上の言論が「公務上の職務に従って」行われたものに該当するかについて巡回裁判所間で見解が分かれている。
 
@@ -160,6 +171,11 @@ Beamteの忠誠義務（Treuepflicht）は教員に対し自由で民主的な�
 ### ECHRの教員の権利に関する判例法
 
 **Vogt v. Germany (Application No. 17851/91, ECtHR大法廷 1995):** 裁判所はドイツ共産党（DKP）の党員であることを理由とする学校教員の解雇がECHR第10条（表現）および第11条（結社）に違反すると判示した。裁判所は公務員の忠誠を確保するドイツの正当な利益を認めつつも、教員が教室内で反憲法的活動に従事したことがないことに鑑み、解雇は不均衡であると認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="ストラスブールの欧州人権裁判所の建物" loading="lazy" />
+<figcaption>Vogt v. Germany(1995)で政党活動を理由とする教員解雇を条約違反とした欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Fernandez Martinez v. Spain (Application No. 56030/07, ECtHR大法廷 2014):** 裁判所は、カトリック宗教教育の教員が公に司祭の独身制の任意化を唱えた後にその契約が非更新とされたことがECHR第8条に違反しないと判示した。これは、宗教教育の事項における国家に認められる評価の余地と宗教団体の自律性を考慮したものであった。
 

@@ -4,7 +4,8 @@ name: "结婚要件：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["家庭法", "民事登记", "宪法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marriage"
 lastUpdated: "2026-03-11"
@@ -50,6 +51,11 @@ lastUpdated: "2026-03-11"
 
 **废除户主制度（2005年）：** 宪法法院在2005年2月3日的判决（2001헌가9-15）中宣布户主制度——指定最年长男性为家长——因违反性别平等而违宪。这导致了2007年《家庭关系登记法》（가족관계의 등록 등에 관한 법률）的制定，以个人为中心的登记制度取代了父系家庭登记制度。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="首尔的韩国宪法法院" loading="lazy" />
+<figcaption>首尔的韩国宪法法院<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **同姓婚姻禁令（1997年）：** 宪法法院宣布禁止同姓同本者结婚的规定违宪，认为该规定是对结婚权的不合理限制，在现代社会中缺乏合理的正当理由。
 
 ### 同性婚姻
@@ -67,6 +73,11 @@ lastUpdated: "2026-03-11"
 **Loving v. Virginia, 388 U.S. 1 (1967)：** 最高法院推翻了弗吉尼亚州的跨种族婚姻禁令，裁定结婚自由是受第十四修正案正当程序条款和平等保护条款保护的基本权利。
 
 **Obergefell v. Hodges, 576 U.S. 644 (2015)：** 法院裁定第十四修正案要求所有州批准和承认同性婚姻，认为结婚权是一项不能对同性伴侣拒绝的基本自由。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Jim_Obergefell.jpg" alt="Obergefell v. Hodges案(2015年)首席原告吉姆·奥贝格费尔" loading="lazy" />
+<figcaption>Obergefell v. Hodges案(2015年)首席原告吉姆·奥贝格费尔<span class="credit">Elvert Barnes, <a href="https://commons.wikimedia.org/wiki/File:Jim_Obergefell.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **《尊重婚姻法》（2022年）：** 于2022年12月13日颁布，该联邦法规要求联邦政府承认在婚姻缔结州有效的任何婚姻，规定各州必须完全信任和尊重州外婚姻，无论性别、种族、民族或国籍，并废除了1996年的《婚姻保护法》（DOMA）。
 
@@ -112,6 +123,11 @@ lastUpdated: "2026-03-11"
 
 2017年6月30日，联邦议院通过了《关于引入同性婚姻权的法律》（Gesetz zur Einführung des Rechts auf Eheschließung für Personen gleichen Geschlechts），于2017年10月1日生效。该法修改了BGB第1353条，使其表述为："婚姻由两个不同性别或相同性别的人终身缔结。"根据2001年《生活伴侣关系法》（Lebenspartnerschaftsgesetz）现存的登记生活伴侣关系（Lebenspartnerschaften）可在申请后转换为婚姻。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Deutscher_Bundestag_Plenarsaal_Seitenansicht.jpg/1280px-Deutscher_Bundestag_Plenarsaal_Seitenansicht.jpg" alt="2017年6月30日通过同性婚姻法的联邦议院全体会议厅" loading="lazy" />
+<figcaption>2017年6月30日通过同性婚姻法的联邦议院全体会议厅<span class="credit">Times, <a href="https://commons.wikimedia.org/wiki/File:Deutscher_Bundestag_Plenarsaal_Seitenansicht.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 形式要件
 
 | 步骤 | 要求 |
@@ -126,11 +142,21 @@ lastUpdated: "2026-03-11"
 
 联邦宪法法院在多项重要判决中审理了结婚要件问题。在BVerfGE 105, 313（2002年）判决中，法院维持了《生活伴侣关系法》，裁定将伴侣关系权利扩展到同性伴侣并不违反《基本法》第6条第1款对婚姻的宪法保护。在2013年判决（1 BvR 1164/07）中，法院裁定将同性生活伴侣排除在所得税分割优惠（Ehegattensplitting）之外违反了《基本法》第3条第1款的平等原则。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="卡尔斯鲁厄的联邦宪法法院" loading="lazy" />
+<figcaption>卡尔斯鲁厄的联邦宪法法院<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院与欧盟
 
 ### 《欧洲人权公约》第12条——结婚权
 
 《欧洲人权公约》第12条规定："达到结婚年龄的男女有权按照管辖此权利行使的国内法律结婚和建立家庭。"欧洲人权法院将该条款解释为赋予各国在婚姻的条件和限制方面广泛的裁量余地。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲人权法院<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Schalk and Kopf v. Austria（申请号30141/04，2010年6月24日判决）：** 法院裁定第12条不对各国施加向同性伴侣开放婚姻的义务。然而，法院承认不能再将结婚权视为仅限于异性之间的婚姻，注意到不断演变的欧洲和国际共识。法院还认定未违反结合第8条解读的第14条。
 

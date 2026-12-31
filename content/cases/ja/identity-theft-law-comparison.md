@@ -4,7 +4,8 @@ name: "個人情報窃盗：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "サイバー犯罪", "プライバシー法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Extra_stukje_op_beveiligde_pinautomaat_tegen_skimmen.jpg/1280px-Extra_stukje_op_beveiligde_pinautomaat_tegen_skimmen.jpg"
+imageCredit: "Brbbl, <a href=\"https://commons.wikimedia.org/wiki/File:Extra_stukje_op_beveiligde_pinautomaat_tegen_skimmen.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Identity_theft"
 lastUpdated: "2026-03-11"
@@ -75,6 +76,11 @@ lastUpdated: "2026-03-11"
 
 これは主要な連邦個人情報窃盗法であり、偽造身分証明書類および窃取された個人情報の作成、移転、保有、および使用を犯罪化している。同法は「識別手段」を、氏名、社会保障番号、生年月日、運転免許証番号、銀行口座番号、クレジットカード番号、生体認証データ、固有の電子識別番号、および通信アクセスデバイスを含むものとして広く定義している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Social_Security_card_%2809-61%29.jpg/1280px-Social_Security_card_%2809-61%29.jpg" alt="米国の社会保障カード" loading="lazy" />
+<figcaption>社会保障カード。社会保障番号（SSN）は連邦なりすまし処罰法が保護する「身元確認手段」に含まれる。<span class="credit">N Giovannucci, <a href="https://commons.wikimedia.org/wiki/File:Social_Security_card_(09-61).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 第1028条に基づく刑罰は状況により異なる：
 
 | 犯罪類型 | 最高刑 |
@@ -102,6 +108,11 @@ lastUpdated: "2026-03-11"
 **公正かつ正確な信用取引法（FACTA、2003年）：** FCRAに個人情報窃盗規定を追加し、金融機関に個人情報窃盗防止プログラム（「レッドフラッグ規則」）の策定を求める要件、レシートへのクレジットカード番号の省略表示、および個人情報窃盗に起因する情報を消費者報告からブロックする手続を含んでいる。
 
 **FTCの執行：** 連邦取引委員会（FTC）はIdentityTheft.govプラットフォームを運営し、被害者が事件を報告しパーソナライズされた回復計画を受け取れるようにしている。FTCはまた、不十分なデータセキュリティ慣行が個人情報窃盗に寄与した企業に対する執行措置を講じている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Federal_Trade_Commission_Building_3.jpg/1280px-Federal_Trade_Commission_Building_3.jpg" alt="ワシントンD.C.の連邦取引委員会（FTC）ビル" loading="lazy" />
+<figcaption>IdentityTheft.govの被害回復プランを運営し、企業のデータセキュリティ義務違反を執行する連邦取引委員会（FTC）。<span class="credit">Kurt Kaiser, <a href="https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_3.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 #### 州法
 
@@ -139,6 +150,11 @@ lastUpdated: "2026-03-11"
 
 - **基本犯：** 5年以下の懲役または罰金。
 - **特に重大な事案（第263条(3)）：** 6月以上10年以下の懲役。特に重大な事案には、業として行った場合、大規模な財産損害を惹起した場合、または信頼関係を悪用した場合が含まれる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Skimmer_card_reader.jpg/330px-Skimmer_card_reader.jpg" alt="カードスキマー装置" loading="lazy" />
+<figcaption>カードスキマー（再現品）。ドイツではスキミングによるなりすましはデータ探知罪（刑法第202a条）やコンピュータ詐欺罪（第263a条）として処罰される。<span class="credit">Intruder1319, <a href="https://commons.wikimedia.org/wiki/File:Skimmer_card_reader.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **第263a条――コンピュータ詐欺（Computerbetrug）：**
 
@@ -228,6 +244,11 @@ EU司法裁判所（CJEU）は複数の判決において、個人データへ�
 **S. and Marper v. United Kingdom（申立番号30562/04及び30566/04、2008年）：** 大法廷は、いかなる犯罪でも有罪判決を受けていない者の指紋、細胞サンプル、およびDNAプロファイルの無期限保管は第8条に違反すると判示した。同判決は、生体認証識別子を含む個人データは同一性と根本的に結びついており、不正使用から保護されなければならないことを強調した。
 
 **CJEU――Natsionalna agentsia za prihodite（Case C-340/21、2023年）：** CJEUは、データ侵害に続く個人データの潜在的不正使用への恐怖それ自体が、実際の個人情報窃盗がなくともGDPR第82条に基づく非物質的損害を構成し得ることを明確にした。ただし、侵害の単なる発生は不十分なセキュリティ措置の反駁不能な推定を生じさせない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Strasbourg-_European_Court_of_Human_Rights.jpg/1280px-Strasbourg-_European_Court_of_Human_Rights.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>K.U. v. Finland（2008年）でオンラインで他人の身元を悪用した者を国家が特定できなければならないと判断した欧州人権裁判所。<span class="credit">CherryX, <a href="https://commons.wikimedia.org/wiki/File:Strasbourg-_European_Court_of_Human_Rights.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

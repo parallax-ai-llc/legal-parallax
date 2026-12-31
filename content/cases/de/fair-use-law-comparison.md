@@ -4,7 +4,8 @@ name: "Fair Use und Fair Dealing im Urheberrecht: Rechtsvergleichende Analyse"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Geistiges Eigentum"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg"
+imageCredit: "FrDr, <a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fair_use"
 lastUpdated: "2026-03-16"
@@ -64,6 +65,11 @@ Die Vorschrift gestattet die Nutzung urheberrechtlich geschützter Werke in Fäl
 
 Die koreanischen Gerichte haben Artikel 35-5 in einer wachsenden Zahl von Entscheidungen angewandt:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Der Oberste Gerichtshof Koreas in Seoul-Seocho" loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas in Seoul-Seocho<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Bezirksgericht Seoul Zentral, 2014GaHap567810:** Das Gericht wandte die Fair-Use-Faktoren an, um die Verwendung von Thumbnail-Bildern durch eine Internet-Suchmaschine zu bewerten, und bejahte Fair Use aufgrund des transformativen Zwecks der Informationsabrufhilfe und der minimalen Marktauswirkungen auf die Originalwerke.
 
 **Oberster Gerichtshof Koreas (대법원), 2018Do13945 (2021):** Der Oberste Gerichtshof befasste sich mit dem Umfang der Zitatausnahme nach Artikel 28 und entschied, dass ein Zitat zu Kritik oder Kommentar erfordert, dass das zitierte Werk dem neuen Werk untergeordnet und das Zitat durch seinen Zweck gerechtfertigt ist. Das Gericht wies darauf hin, dass Artikel 35-5 zusätzliche Flexibilität bietet, wo die aufgezählten Ausnahmen möglicherweise nicht gelten.
@@ -92,6 +98,11 @@ Die US-amerikanische Fair-Use-Doktrin ist die flexibelste und am umfassendsten p
 **Campbell v. Acuff-Rose Music, Inc., 510 U.S. 569 (1994):** Der Supreme Court entschied, dass 2 Live Crews Parodie von Roy Orbisons "Oh, Pretty Woman" als Fair Use qualifiziert sein könnte, und begründete, dass die zentrale Frage im ersten Faktor ist, ob das neue Werk "transformativ" ist -- ob es etwas Neues mit einem anderen Zweck oder Charakter hinzufügt und das Original mit neuem Ausdruck, neuer Bedeutung oder Botschaft verändert.
 
 **Andy Warhol Foundation for the Visual Arts v. Goldsmith, 598 U.S. 508 (2023):** Der Supreme Court hat die Doktrin der transformativen Nutzung erheblich neu kalibriert. Die Mehrheitsmeinung von Justice Sotomayor entschied, dass die Lizenzierung von Warhols Orange-Prince-Siebdruck für ein Zeitschriftencover kein Fair Use war, weil die Nutzung denselben kommerziellen Lizenzzweck hatte wie das Originalfoto. Das Gericht betonte, dass der erste Faktor die Prüfung erfordert, ob die neue Nutzung einen "eigenen Zweck oder Charakter" gegenüber dem Original hat und dass der Grad der Transformation gegen die kommerzielle Natur der Nutzung abzuwägen ist. Die Entscheidung richtete die Fair-Use-Analyse neu auf den Zweck der konkreten streitgegenständlichen Nutzung aus, statt auf die künstlerische Transformation des Werks selbst.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Bildungs-Fair-Use
 
@@ -122,6 +133,11 @@ Der deutsche Ansatz zu urheberrechtlichen Beschränkungen spiegelt die kontinent
 ### Zitatrecht (§ 51 UrhG)
 
 § 51 gestattet die Vervielfältigung, Verbreitung und öffentliche Wiedergabe eines veröffentlichten Werks zum Zwecke des Zitats, sofern der Umfang des Zitats durch den besonderen Zweck gerechtfertigt ist. Das Zitat muss im neuen Werk einen eigenständigen Zweck (Belegfunktion oder Zitatzweck) verfolgen -- es muss eine Argumentation stützen, veranschaulichen oder kritisch mit ihr in Auseinandersetzung treten:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Der Bundesgerichtshof in Karlsruhe" loading="lazy" />
+<figcaption>Der Bundesgerichtshof in Karlsruhe<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Bundesgerichtshof (BGH), Metall auf Metall (I ZR 112/06, 2008):** Der BGH entschied zunächst, dass selbst minimales Sampling von Tonträgern eine Verletzung darstelle, was jedoch nach der Pelham-Entscheidung des EuGH anschließend modifiziert wurde. Der enge Ansatz des BGH zum Zitat veranschaulicht die restriktive deutsche Tradition.
 
@@ -186,6 +202,11 @@ Die DSM-Richtlinie führte neue verpflichtende Ausnahmen ein:
 ### EMRK und Meinungsfreiheit
 
 **Ashby Donald und andere gegen Frankreich (Beschwerde-Nr. 36769/08, 2013):** Der EGMR entschied, dass die Durchsetzung des Urheberrechts einen Eingriff in die Meinungsfreiheit nach Artikel 10 EMRK darstellen kann, vorbehaltlich der Verhältnismäßigkeitsprüfung. Während das Gericht den Eingriff im konkreten Fall (unbefugte Veröffentlichung von Modenschaufotos) für gerechtfertigt hielt, begründete die Entscheidung den Grundsatz, dass urheberrechtliche Beschränkungen an den Anforderungen des Artikels 10 zu messen sind.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

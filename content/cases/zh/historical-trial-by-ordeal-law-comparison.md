@@ -4,7 +4,8 @@ name: "神判与决斗审判：历史法律比较"
 date: "2026-03-16"
 nationality: "历史研究"
 occupation: ["法律史", "比较法", "程序法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Matthew_Paris_Chronica_Maiora_Fourth_Lateran_Council.jpg/1280px-Matthew_Paris_Chronica_Maiora_Fourth_Lateran_Council.jpg"
+imageCredit: "Matthew Paris, <a href=\"https://commons.wikimedia.org/wiki/File:Matthew_Paris_Chronica_Maiora_Fourth_Lateran_Council.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trial_by_ordeal"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-16"
 **神学基础：** 河流神判祈求河神的裁判，该神在苏美尔语中称为Id，在阿卡德语中称为Naru。美索不达米亚占卜文献记录了河流具有区分真伪能力的信仰。河流被理解为不是一种任意的自然力量，而是一个有意识的、能够做出公正裁决的神圣执行者。
 
 **衰落：** 至新亚述时期（约公元前900-612年），对河流神判的提及变得稀少，表明它逐渐被其他证据方法所取代，包括司法宣誓、证人证言和文书证据。衰落的原因存在争议，但可能包括更精密的官僚法律程序的发展以及关于神介入人类事务的神学假设的变化。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="第二条规定将被控行巫者交由河水神判的《汉谟拉比法典》石碑。" loading="lazy" />
+<figcaption>第二条规定将被控行巫者交由河水神判的《汉谟拉比法典》石碑。<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 埃及神意裁判
 
@@ -221,6 +227,11 @@ lastUpdated: "2026-03-16"
 - **一致裁决：** 到14世纪，一致裁决的要求已经确立。未能达成一致的陪审团可以被剥夺食物、饮水和取暖直到达成一致（这一做法持续到17世纪）。
 - **证据规则：** 普通法逐渐发展了管理陪审团可以接收何种信息的证据规则：传闻规则、品格证据排除规则和反对自证其罪的特权都源于陪审团审判的背景。
 - **布歇尔案（1670年）：** 陪审员爱德华·布歇尔拒绝对威廉·佩恩的非法集会指控定罪，因其裁决而被罚款和监禁。普通诉讼法院在首席法官沃恩的主持下裁定，陪审员不得因其裁决而受到惩罚，确立了陪审团独立的原则。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Microcosm_of_London_Plate_024_-_Court_of_King%27s_Bench%2C_Westminster_Hall_%28colour%29.jpg/1280px-Microcosm_of_London_Plate_024_-_Court_of_King%27s_Bench%2C_Westminster_Hall_%28colour%29.jpg" alt="威斯敏斯特大厅的王座法院（《伦敦缩影》，1808年）。" loading="lazy" />
+<figcaption>威斯敏斯特大厅的王座法院（《伦敦缩影》，1808年）。<span class="credit">Thomas Rowlandson and Augustus Charles Pugin, <a href="https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_024_-_Court_of_King%27s_Bench,_Westminster_Hall_(colour).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 历史意义与现代遗产
 

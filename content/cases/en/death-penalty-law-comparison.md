@@ -4,7 +4,8 @@ name: "Death Penalty & Capital Punishment: A Cross-Jurisdictional Legal Analysis
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Constitutional Law", "Human Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Overview_of_the_Old_Seodaemun_Prison_%28%EA%B5%AC%EC%84%9C%EB%8C%80%EB%AC%B8%ED%98%95%EB%AC%B4%EC%86%8C%29.jpg/1280px-Overview_of_the_Old_Seodaemun_Prison_%28%EA%B5%AC%EC%84%9C%EB%8C%80%EB%AC%B8%ED%98%95%EB%AC%B4%EC%86%8C%29.jpg"
+imageCredit: "Noh Mun Duek, <a href=\"https://commons.wikimedia.org/wiki/File:Overview_of_the_Old_Seodaemun_Prison_(%EA%B5%AC%EC%84%9C%EB%8C%80%EB%AC%B8%ED%98%95%EB%AC%B4%EC%86%8C).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Capital_punishment"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ On February 25, 2010, the Constitutional Court of Korea ruled in a 5-4 decision 
 
 This narrow margin -- one vote -- has fueled ongoing debate about whether a future challenge could tip the balance toward unconstitutionality.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="The Constitutional Court of Korea, which upheld the death penalty by a 5-4 vote in 2010" loading="lazy" />
+<figcaption>The Constitutional Court of Korea, which upheld the death penalty by a 5-4 vote in 2010<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ### Legislative Efforts
 
 Multiple bills to abolish the death penalty have been introduced in the National Assembly since 1999. In 2004, 175 members of the National Assembly (out of 299) co-sponsored an abolition bill, but it expired without a vote. Subsequent abolition bills were introduced in 2008, 2012, 2016, and 2020, none reaching a floor vote.
@@ -106,6 +112,11 @@ States employ various methods, often with alternatives if lethal injection is un
 
 Idaho enacted HB 37 on March 12, 2025, making the firing squad its primary execution method. South Carolina conducted the first U.S. firing squad execution in 15 years on March 7, 2025, with the execution of Brad Sigmon.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d6/SQ_old_execution_room.jpg" alt="The former execution chamber at San Quentin State Prison, California" loading="lazy" />
+<figcaption>The former execution chamber at San Quentin State Prison, California<span class="credit">California Department of Corrections and Rehabilitation, <a href="https://commons.wikimedia.org/wiki/File:SQ_old_execution_room.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 2025 Execution Surge
 
 After years of declining execution numbers, 2025 saw a dramatic increase. Florida led the nation with 15 executions, followed by Alabama and Texas with 5 each. The vast majority occurred in Southern states, with only five taking place elsewhere (two in Arizona, two in Indiana, one in Missouri).
@@ -123,6 +134,11 @@ After years of declining execution numbers, 2025 saw a dramatic increase. Florid
 | **Glossip v. Gross**, 576 U.S. 863 | 2015 | Lethal injection using midazolam does not constitute cruel and unusual punishment; challengers must identify a known and available alternative method |
 | **Glossip v. Oklahoma**, 604 U.S. ___ | 2025 | Reversed conviction and death sentence for prosecutorial misconduct; suppression of material psychiatric evidence of key witness |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="The U.S. Supreme Court, which suspended (Furman, 1972) and then reinstated (Gregg, 1976) capital punishment" loading="lazy" />
+<figcaption>The U.S. Supreme Court, which suspended (Furman, 1972) and then reinstated (Gregg, 1976) capital punishment<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Defiance of Kennedy v. Louisiana
 
 In a notable trend, Florida (2023), Tennessee (2024), Idaho (2025), and Alabama (2025) have enacted laws imposing the death penalty for child rape, directly challenging the Supreme Court's 2008 holding in Kennedy v. Louisiana. These laws are expected to face constitutional challenges.
@@ -137,6 +153,11 @@ Article 102 of the Basic Law for the Federal Republic of Germany (Grundgesetz) p
 > ("The death penalty is abolished.")
 
 This provision took effect on May 23, 1949, making Germany one of the earliest nations to constitutionally abolish capital punishment. Article 102 is protected by the "eternity clause" (Ewigkeitsklausel) of Article 79(3), which prohibits constitutional amendments affecting the principles laid down in Articles 1 and 20 -- and by extension, legal scholars widely argue, Article 102 as an expression of human dignity under Article 1(1).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Pr%C3%A4ambel_Grundgesetz_1949.jpeg/1280px-Pr%C3%A4ambel_Grundgesetz_1949.jpeg" alt="The 1949 Basic Law, whose Article 102 states: &quot;Capital punishment is abolished&quot;" loading="lazy" />
+<figcaption>The 1949 Basic Law, whose Article 102 states: &quot;Capital punishment is abolished&quot;<span class="credit">Parlamentarischer Rat, <a href="https://commons.wikimedia.org/wiki/File:Pr%C3%A4ambel_Grundgesetz_1949.jpeg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Historical Context
 
@@ -204,6 +225,11 @@ The Grand Chamber ruled that Turkey violated Articles 3, 5, and 6 by sentencing 
 **Al-Saadoon and Mufdhi v. United Kingdom (2010), Application No. 61498/08:**
 The Court found that transferring two Iraqi detainees held by British forces to Iraqi authorities, where they faced the death penalty, violated Article 3. Significantly, the Court stated that Article 2 of the Convention had been "amended so as to prohibit the death penalty in all circumstances" through the consistent practice of member states and the adoption of Protocols 6 and 13, confirming that the death penalty prohibition had become part of the baseline Convention right to life.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="The courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The courtroom of the European Court of Human Rights in Strasbourg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### Council of Europe Membership Conditions
 
 Since 1994, the Council of Europe has required all new member states to impose an immediate moratorium on executions and commit to ratifying Protocol No. 6 within a specified timeframe as conditions of accession. Russia, which joined in 1996 with such commitments but never ratified Protocol No. 6, was expelled from the Council of Europe in March 2022 following its invasion of Ukraine. Belarus remains the only European state actively carrying out executions and has never been admitted to the Council.
@@ -221,6 +247,11 @@ The four jurisdictions illustrate distinct pathways toward or away from abolitio
 3. **De facto moratorium (South Korea):** Executive restraint without legislative change, creating legal uncertainty. The death penalty remains available in statute, death row inmates remain in limbo, and the moratorium could theoretically be reversed by executive decision.
 
 4. **Active retention with internal fragmentation (United States):** A federalist patchwork where abolition and retention coexist, with a recent trend toward divergence -- some states abolishing while others expand eligible offenses and execution methods.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Capital_punishment_in_the_world.png/1280px-Capital_punishment_in_the_world.png" alt="World map of the legal status of capital punishment" loading="lazy" />
+<figcaption>World map of the legal status of capital punishment<span class="credit">Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Capital_punishment_in_the_world.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Human Dignity as Legal Doctrine
 

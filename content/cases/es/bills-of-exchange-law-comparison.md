@@ -4,7 +4,8 @@ name: "Letras de Cambio: Comparación Jurisdiccional"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Análisis Jurídico", "Derecho Comparado", "Derecho de Instrumentos Negociables"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Promissory_Note_1774.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "Broderick, Thomas, <a href=\"https://commons.wikimedia.org/wiki/File:Promissory_Note_1774.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bill_of_exchange"
 lastUpdated: "2026-03-16"
@@ -13,6 +14,11 @@ lastUpdated: "2026-03-16"
 ## Resumen
 
 Las letras de cambio e instrumentos negociables -- órdenes escritas mediante las cuales una parte (el librador) ordena a otra parte (el librado) pagar una suma determinada a una tercera parte (el beneficiario) o al portador -- han sido fundamentales para el derecho comercial desde la banca mercantil medieval, y su regulación revela profundas diferencias estructurales entre las tradiciones del common law y el derecho civil. Corea del Sur regula las letras de cambio y los pagarés a través de la Bills of Exchange and Promissory Notes Act (어음법, Act No. 1001, promulgada el 20 de enero de 1962), que está directamente modelada según la Geneva Uniform Law on Bills of Exchange and Promissory Notes (Convenciones de Ginebra de 1930), complementada por la Cheque Act (수표법) para cheques y la Electronic Bills of Exchange Act (전자어음의 발행 및 유통에 관한 법률, 2004) para instrumentos electrónicos. Estados Unidos regula los instrumentos negociables a través del Article 3 del Uniform Commercial Code (U.C.C. §§ 3-101 a 3-605), revisado en 1990 y adoptado en los cincuenta estados, junto con el Article 4 (Depósitos y Cobros Bancarios), representando la tradición del common law angloamericano que se desarrolló independientemente del sistema de Ginebra. La Wechselgesetz (WG, Ley de Letras de Cambio, promulgada originalmente el 21 de junio de 1933) de Alemania implementa directamente la Geneva Uniform Law, proporcionando el modelo europeo continental que influyó en el derecho de instrumentos negociables tanto coreano como japonés, mientras que la Scheckgesetz (ScheckG, 1933) regula los cheques bajo la Geneva Uniform Law on Cheques. La Unión Europea no ha armonizado el derecho de instrumentos negociables, dejando a los estados miembros aplicar el sistema de la Geneva Uniform Law o los principios del common law, aunque el TEDH protege los derechos derivados de instrumentos negociables como posesiones bajo el Article 1 del Protocol No. 1.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg/1280px-Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg" alt="Palacio de las Naciones en Ginebra" loading="lazy" />
+<figcaption>El Palacio de las Naciones en Ginebra, construido para la Sociedad de Naciones, bajo cuyos auspicios se celebraron los Convenios de Ginebra de 1930 y 1931 sobre letras de cambio y cheques.<span class="credit">MediaSociety, <a href="https://commons.wikimedia.org/wiki/File:Palais_des_Nations,_United_Nations,_Geneva.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Tabla Comparativa
 
@@ -178,6 +184,11 @@ El derecho procesal alemán proporciona un procedimiento de ejecución acelerado
 - Prevé la ejecución provisional (vorläufige Vollstreckbarkeit) sin caución
 - El deudor puede iniciar un Nachverfahren (procedimiento posterior) para plantear defensas adicionales
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="Tribunal Federal de Justicia de Alemania en Karlsruhe" loading="lazy" />
+<figcaption>El Tribunal Federal de Justicia (BGH) en Karlsruhe, máxima instancia alemana en materia civil y penal.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Significado:** El Wechselprozess ejemplifica el principio de que los instrumentos negociables cumplen una función circulatoria (Umlaufsfunktion) que requiere una ejecución rápida y fiable.
 
 ### Declive de las Letras de Cambio en la Práctica
@@ -210,6 +221,11 @@ La Unión Europea no ha armonizado el derecho de instrumentos negociables, refle
 **Derechos Derivados de Instrumentos Negociables como "Posesiones":**
 
 El TEDH ha abordado los instrumentos negociables principalmente a través del prisma del Article 1 del Protocol No. 1 (protección de la propiedad) y el Article 6(1) (derecho a un juicio justo).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="Sala de audiencias del Tribunal Europeo de Derechos Humanos" loading="lazy" />
+<figcaption>La sala principal del Tribunal Europeo de Derechos Humanos en Estrasburgo, donde se dictó la jurisprudencia del Convenio aquí citada.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Stran Greek Refineries and Stratis Andreadis v. Greece (Application No. 13427/87, Sentencia del TEDH de 9 de diciembre de 1994):** Si bien se refería a un laudo arbitral más que directamente a un instrumento negociable, el Tribunal estableció que un crédito confirmado -- incluyendo créditos derivados de instrumentos negociables -- constituye una "posesión" en el sentido del Article 1 del Protocol No. 1.
 

@@ -4,7 +4,8 @@ name: "労働時間と時間外労働：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["労働法", "雇用規制", "社会政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Seoul_Skyline_Night_2018.jpg/1280px-Seoul_Skyline_Night_2018.jpg"
+imageCredit: "mauveine.kim, <a href=\"https://commons.wikimedia.org/wiki/File:Seoul_Skyline_Night_2018.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Working_time"
 lastUpdated: "2026-03-11"
@@ -41,6 +42,11 @@ lastUpdated: "2026-03-11"
 
 **改正後の制度：** 2018年の改正は「1週間」（1주）を週末を含む連続する7日間と明示的に定義し、総労働時間を週52時間（所定40＋時間外12）に上限を設けた。これは旧制度から実質的に週16時間の削減を意味した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG/1280px-Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG" alt="韓国雇用労働部の庁舎" loading="lazy" />
+<figcaption>週末を労働時間上限計算の「1週」から除外してきた韓国雇用労働部。2018年の改正で週52時間の上限が定められた。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Employment_&_Labor_(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 段階的実施
 
 | 使用者規模 | 実施日 |
@@ -67,11 +73,21 @@ lastUpdated: "2026-03-11"
 
 立法改革にもかかわらず、韓国の年間平均労働時間は2023年時点で約1,872時間とOECD諸国の中で最も高い水準にとどまっており、OECD平均の約1,716時間と比較される。「야근 문화」（残業文化）の概念は韓国の職場規範に深く根付いており、特に中小企業では執行の空白が持続している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Yeouido_Night_View_2010.jpg/1280px-Yeouido_Night_View_2010.jpg" alt="夜のソウル汝矣島オフィス街" loading="lazy" />
+<figcaption>夜のソウル汝矣島のオフィス街。韓国の年間労働時間は依然としてOECDで最も長い水準にある。<span class="credit">Bryan Dorrough, <a href="https://commons.wikimedia.org/wiki/File:Yeouido_Night_View_2010.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### 法的枠組み
 
 1938年の公正労働基準法（FLSA）は労働時間規制に関する主要な連邦の枠組みを確立している。ほとんどの先進国と異なり、FLSAは労働時間の絶対的な上限を課していない。代わりに、経済的インセンティブの仕組みを用いている。雇用者は非適用除外の従業員に対し、1週間に40時間を超えるすべての労働時間に対して通常賃金の1.5倍（「time-and-a-half」）の割増を支払わなければならない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_1.jpg/1280px-Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_1.jpg" alt="米国労働省フランシス・パーキンス・ビル" loading="lazy" />
+<figcaption>1938年公正労働基準法(FLSA)の時間外手当規定を執行する賃金時間部を擁する米国労働省。<span class="credit">US Department of Labor, <a href="https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington,_D.C._-_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 適用除外
 
@@ -155,6 +171,11 @@ CJEU（EU司法裁判所）のCCOO v. Deutsche Bank (C-55/18, 2019)判決およ�
 **Jaeger v. Nordwestmecklenburg (Case C-151/02、2003年9月9日判決)：** 裁判所は、職場で待機する当直時間は、不活動の時間であっても指令のもとでその全体が労働時間に該当すると判示した。この判決はEU全域の医療部門に重大な影響を与えた。
 
 **Federación de Servicios de CCOO v. Tyco (Case C-266/14、2015年9月10日判決)：** 裁判所は、固定の職場を持たない移動労働者が自宅と当日の最初および最後の顧客との間を移動する時間は、指令のもとで労働時間に該当すると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>CCOO対ドイツ銀行事件(2019年)で使用者に1日の労働時間の記録を義務づけた欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧州社会憲章
 

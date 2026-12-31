@@ -4,7 +4,8 @@ name: "外来劳工权利：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["移民法", "劳动法", "人权法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Migrant_Farm_Workers-California_Agriculture_in_the_United_States.jpg/1280px-Migrant_Farm_Workers-California_Agriculture_in_the_United_States.jpg"
+imageCredit: "USDAgov, <a href=\"https://commons.wikimedia.org/wiki/File:Migrant_Farm_Workers-California_Agriculture_in_the_United_States.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Migrant_worker"
 lastUpdated: "2026-03-11"
@@ -112,6 +113,11 @@ H-2A临时农业劳工项目是季节性农业劳动的主要合法途径：
 | 工伤赔偿 | 大多数州要求 |
 | 合同 | 书面；经劳工部批准 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Mexican_Migrant_Workers_in_the_Imperial_Valley.jpg/1280px-Mexican_Migrant_Workers_in_the_Imperial_Valley.jpg" alt="加利福尼亚州帝王谷的墨西哥农业工人" loading="lazy" />
+<figcaption>加利福尼亚州帝王谷的墨西哥农业工人<span class="credit">Dorothea Lange, <a href="https://commons.wikimedia.org/wiki/File:Mexican_Migrant_Workers_in_the_Imperial_Valley.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### H-2B非农业劳工
 
 H-2B项目用于临时非农业劳动（酒店业、园艺、海产加工），年度上限为66,000人（另有补充分配）。劳工面临与H-2A劳工类似的雇主依赖问题。
@@ -171,6 +177,11 @@ H-2B项目用于临时非农业劳动（酒店业、园艺、海产加工），�
 欧洲人权法院在外来劳工劳动剥削方面发展了重要判例：
 
 **Siliadin v. France (Application No. 73316/01, 2005年7月26日)：** 法院认定违反第4条，一名多哥未成年人被置于家庭奴役条件下。法院确立了各国根据第4条负有将强迫劳动和奴役入罪并有效调查的积极义务。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院审判庭<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Rantsev v. Cyprus and Russia (Application No. 25965/04, 2010年1月7日)：** 法院裁定人口贩运属于第4条的范围。各国负有积极义务：（1）建立禁止和惩罚贩运的法律和行政框架；（2）当当局知道或应当知道存在可信贩运嫌疑的情况时保护被害人；（3）调查潜在的贩运行为。
 

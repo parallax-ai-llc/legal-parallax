@@ -4,7 +4,8 @@ name: "육아휴직: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["노동법", "가족 정책", "성평등"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/President_Joe_Biden_and_former_President_Bill_Clinton_attend_an_event_marking_the_30th_anniversary_of_the_Family_and_Medical_Leave_Act%2C_Thursday%2C_February_2%2C_2023%2C_in_the_East_Room_of_the_White_House.jpg/1280px-thumbnail.jpg"
+imageCredit: "The White House, <a href=\"https://commons.wikimedia.org/wiki/File:President_Joe_Biden_and_former_President_Bill_Clinton_attend_an_event_marking_the_30th_anniversary_of_the_Family_and_Medical_Leave_Act,_Thursday,_February_2,_2023,_in_the_East_Room_of_the_White_House.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Parental_leave"
 lastUpdated: "2026-03-11"
@@ -165,6 +166,11 @@ BEEG 제18조는 근로자가 육아휴직을 신청한 날(다만 휴직 시작
 
 **Roca Álvarez v. Sesa Start (Case C-104/09, 2010):** 법원은 스페인 법률이 모유 수유 휴가를 취업 중인 어머니에게만 부여하는 것이 성차별에 해당한다고 판시했는데, 이는 남녀 간의 전통적 역할 분담을 영속화하기 때문이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="룩셈부르크의 유럽연합 사법재판소." loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소.<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **Maïstrellis v. Ypourgos Dikaiosynis (Case C-222/14, 2015):** 법원은 배우자가 취업하지 않았다는 이유로 남성 공무원에게 육아휴직을 거부하는 것이 성별에 따른 직접 차별에 해당한다고 판시했다.
 
 **Lyreco Belgium v. Rogiers (Case C-588/12, 2014):** 법원은 육아휴직 기간 중 해고 보호가 휴직 개시 시점뿐만 아니라 근로자가 사업주에게 휴직 의사를 통보한 날부터 적용된다고 판시했다.
@@ -172,6 +178,11 @@ BEEG 제18조는 근로자가 육아휴직을 신청한 날(다만 휴직 시작
 ### ECHR
 
 유럽인권재판소는 제14조와 제8조(사생활 및 가족생활)의 결합 하에 육아휴직 차별 문제를 다루어 왔다. Konstantin Markin v. Russia (Application No. 30078/06, 대재판부 판결, 2012년 3월 22일)에서 법원은 러시아가 군인 남성에게는 육아휴직을 거부하면서 여성 군인에게는 이를 부여한 것이 제8조와 결합된 제14조를 위반한다고 판단했다. 대재판부는 이러한 차별적 처우가 전통적 성역할이나 군 복무의 특수한 성격을 이유로 정당화될 수 없다고 판시했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### ILO 기준
 

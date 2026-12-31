@@ -4,7 +4,8 @@ name: "退伍军人权利：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["军事法", "社会福利法", "行政法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Seoul_National_Cemetery_06_%2818474081582%29.jpg/1280px-Seoul_National_Cemetery_06_%2818474081582%29.jpg"
+imageCredit: "Republic of Korea, <a href=\"https://commons.wikimedia.org/wiki/File:Seoul_National_Cemetery_06_(18474081582).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Veterans%27_benefits"
 lastUpdated: "2026-03-11"
@@ -63,6 +64,11 @@ lastUpdated: "2026-03-11"
 
 由退伍军人事务部（VA）管理的美国退伍军人福利制度是世界上最广泛的。美国法典第38篇提供了全面的法定框架，并由VA法规补充，详见38 C.F.R.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/VA_Headquarters_-_Department_of_Veterans_Affairs_-_Washington_D.C._%2853811785747%29.jpg/1280px-VA_Headquarters_-_Department_of_Veterans_Affairs_-_Washington_D.C._%2853811785747%29.jpg" alt="位于华盛顿特区的美国退伍军人事务部总部" loading="lazy" />
+<figcaption>退伍军人事务部总部,负责实施《美国法典》第38编规定的福利。<span class="credit">Tony Webster, <a href="https://commons.wikimedia.org/wiki/File:VA_Headquarters_-_Department_of_Veterans_Affairs_-_Washington_D.C._(53811785747).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 医疗保健
 
 退伍军人健康管理局（VHA）运营美国最大的综合医疗保健系统：
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-11"
 | 《蒙哥马利退伍军人权利法案》 | 1984 | 现役和预备役；缴费制度 |
 | 9·11后《退伍军人权利法案》 | 2008 | 最昂贵公立大学的全额学费；住房津贴；图书津贴；可转让给家属 |
 | 《Harry W. Colmery退伍军人教育援助法》 | 2017 | 取消9·11后《退伍军人权利法案》15年使用截止日期 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/GI_Bill_signing.jpg/1280px-GI_Bill_signing.jpg" alt="1944年富兰克林·D·罗斯福总统签署《军人权利法案》" loading="lazy" />
+<figcaption>1944年6月22日,罗斯福总统在椭圆形办公室签署《军人再调整法》(最初的《军人权利法案》)。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:GI_Bill_signing.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 伤残补偿
 

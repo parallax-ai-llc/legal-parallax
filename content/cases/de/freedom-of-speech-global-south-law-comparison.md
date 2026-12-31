@@ -4,7 +4,8 @@ name: "Meinungsfreiheit: Rechtsvergleich des Globalen Südens"
 date: "2026-03-17"
 nationality: "Globaler Süden"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Verfassungsrechte"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Supreme_Court_of_India_front_view_05.jpg/1280px-Supreme_Court_of_India_front_view_05.jpg"
+imageCredit: "Pinakpani, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_front_view_05.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_speech_by_country"
 lastUpdated: "2026-03-17"
@@ -81,6 +82,11 @@ Indien führt die Welt bei Internetabschaltungen an. Das Software Freedom Law Ce
 
 § 16(1) der Verfassung der Republik Südafrika (1996) garantiert das Recht auf Meinungsfreiheit, einschließlich "Presse- und Medienfreiheit", "Freiheit, Informationen oder Ideen zu empfangen oder zu vermitteln", "Freiheit künstlerischer Kreativität" und "akademische Freiheit und Freiheit der wissenschaftlichen Forschung". § 16(2) nimmt ausdrücklich Ausnahmen vor: Kriegspropaganda, Anstiftung zu unmittelbarer Gewalt und "Eintreten für Hass auf der Grundlage von Rasse, Ethnie, Geschlecht oder Religion, das eine Anstiftung zum Anrichten von Schaden darstellt".
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="Das Verfassungsgericht Südafrikas auf dem Constitution Hill in Johannesburg" loading="lazy" />
+<figcaption>Das Verfassungsgericht Südafrikas auf dem Constitution Hill in Johannesburg<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 Die Entscheidung des Verfassungsgerichts in Islamic Unity Convention v. Independent Broadcasting Authority (2002 (4) SA 294 (CC)) stellte fest, dass die Regulierung von Hassrede eng auszulegen ist, um legitime Meinungsäußerung nicht abzuschrecken. In Laugh It Off Promotions CC v. SAB International (2006 (1) SA 144 (CC)) entschied das Gericht, dass der Markenschutz das Recht auf Parodie als Ausübung der freien Meinungsäußerung nicht überstimmen kann.
 
 Der wegweisende Fall Qwelane v. South African Human Rights Commission (2021 (6) SA 579 (CC)) befasste sich mit § 10 des Promotion of Equality and Prevention of Unfair Discrimination Act (PEPUDA) von 2000 (Gleichheitsgesetz). Jon Qwelane, ein Journalist, hatte 2008 eine homophobe Kolumne veröffentlicht. Das Verfassungsgericht fand den ursprünglichen § 10 überbreit und verfassungswidrig, erließ jedoch eine "Reading-in"-Entscheidung, die Rede verbot, die "vernünftigerweise dahingehend ausgelegt werden kann, dass sie eine klare Absicht zeigt, verletzend zu sein, zu Schaden anzustiften oder Hass zu fördern oder zu verbreiten". Das Gericht entwickelte einen vierteiligen Test, der den Kontext, die Identität von Sprecher und Publikum, den Inhalt der Äußerung und ihre wahrscheinlichen Auswirkungen einschließt.
@@ -102,6 +108,11 @@ Artikel 9 der Afrikanischen Charta der Menschenrechte und Rechte der Völker (Ba
 ### Brasilianischer Verfassungsrahmen
 
 Die brasilianische Verfassung von 1988 (Constituicao Federal, CF) sieht umfassenden Schutz der Meinungsfreiheit vor. Artikel 5(IV) garantiert "die freie Meinungsäußerung, wobei Anonymität verboten ist"; Artikel 5(IX) gewährleistet "die freie Ausübung intellektueller, künstlerischer, wissenschaftlicher und kommunikativer Tätigkeiten, unabhängig von Zensur oder Lizenz"; Artikel 5(XIV) garantiert "Zugang zu Informationen". Artikel 220 bestimmt, dass "die Ausübung des Denkens, der Schöpfung, des Ausdrucks und der Information in jeder Form, jedem Verfahren oder jedem Medium keiner Beschränkung unterliegt", vorbehaltlich nur verfassungsrechtlicher Bestimmungen zum Jugendschutz (Artikel 220, § 3) und zur Werberegulierung (Artikel 220, § 4).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Supremo_Tribunal_Federal_em_Bras%C3%ADlia.JPG/1280px-Supremo_Tribunal_Federal_em_Bras%C3%ADlia.JPG" alt="Der Oberste Bundesgerichtshof Brasiliens (STF) in Brasília" loading="lazy" />
+<figcaption>Der Oberste Bundesgerichtshof Brasiliens (STF) in Brasília<span class="credit">Joehawkins, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_em_Bras%C3%ADlia.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Das Supremo Tribunal Federal (STF) hob in ADPF 130 (2009) das gesamte Pressegesetz von 1967 (Lei de Imprensa, Gesetz Nr. 5.250/1967) auf, ein militärisches Gesetz, und stellte fest, dass es mit dem Bekenntnis der Verfassung von 1988 zur freien Meinungsäußerung unvereinbar sei. In ADI 4815 (2015) entschied das STF, dass eine vorherige Genehmigung durch das biografische Subjekt für die Veröffentlichung von Biografien nicht erforderlich sei, und stellte fest, dass eine solche Anforderung eine verfassungswidrige Form der Vorzensur darstelle.
 

@@ -4,7 +4,8 @@ name: "選手移籍：多法域間法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["スポーツ法", "労働法", "契約法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/FIFA-Headquarter.jpg/1280px-FIFA-Headquarter.jpg"
+imageCredit: "MCaviglia digimen.ch, <a href=\"https://commons.wikimedia.org/wiki/File:FIFA-Headquarter.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Transfer_(association_football)"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-11"
 
 米国は世界の他の地域とは根本的に異なる選手移籍制度を運営しており、統括団体規則ではなく団体交渉に基づいている。4大リーグ（NFL、NBA、MLB、NHL）の選手移動規則はリーグ（経営側）と選手組合（労働側）の間の団体交渉を通じて交渉される。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1a/Curt_Flood_1957.png" alt="1957年のカート・フラッド。野球の保留条項に対する彼の訴えはフラッド対クーン事件（1972年）として連邦最高裁に至った。" loading="lazy" />
+<figcaption>1957年のカート・フラッド。野球の保留条項に対する彼の訴えはフラッド対クーン事件（1972年）として連邦最高裁に至った。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Curt_Flood_1957.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **American Needle, Inc. v. NFL (560 U.S. 183, 2010)：** 最高裁はNFLチームがSherman Act第1条に基づく共謀が可能な別個の経済的実体であると判示した。
 
 ## ドイツ
@@ -47,6 +53,11 @@ lastUpdated: "2026-03-11"
 
 ドイツのプロサッカーはBosman判決によって変革を受けたFIFA/UEFAの規制枠組み内で運営されている。Bosman判決は契約満了のEU選手に対する移籍金を廃止し、EU市民に対する国籍割当てを撤廃した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Signal_iduna_park_stadium_dortmund_2.jpg/1280px-Signal_iduna_park_stadium_dortmund_2.jpg" alt="ドルトムントのジグナル・イドゥナ・パルク。ブンデスリーガの50+1ルールにより、会員組織がクラブの議決権の過半を保持する。" loading="lazy" />
+<figcaption>ドルトムントのジグナル・イドゥナ・パルク。ブンデスリーガの50+1ルールにより、会員組織がクラブの議決権の過半を保持する。<span class="credit">Arne Müseler / www.arne-mueseler.com, <a href="https://commons.wikimedia.org/wiki/File:Signal_iduna_park_stadium_dortmund_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **50+1規則：** DFLの規則は、親クラブが商業法人における過半数の議決権を保持することを要求し、完全な外部所有を防止している。
 
 ## ECHR / EU
@@ -54,6 +65,11 @@ lastUpdated: "2026-03-11"
 ### CJEU画期的判例
 
 **Bosman (C-415/93, 1995年)：** TFEU第45条（労働者の自由移動）に違反する契約満了のEU選手に対する移籍金とクラブ競技における国籍割当てを廃止した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Diarra (C-650/22, 2024年)：** 選手による一方的な契約解除の結果に関するFIFA RSTPの特定の規定がEUの自由移動法および競争法と両立しないと判示した。
 

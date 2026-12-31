@@ -4,7 +4,8 @@ name: "租赁法：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "商业金融法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lease"
 lastUpdated: "2026-03-16"
@@ -201,6 +202,11 @@ lastUpdated: "2026-03-16"
 
 **风险分配：** 德国融资租赁的决定性特征是投资风险从出租人向承租人的全部或部分转移。联邦最高法院已确立，在融资租赁中：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="设有塑造德国融资租赁法理的第八民事庭的卡尔斯鲁厄联邦最高法院(BGH)" loading="lazy" />
+<figcaption>设有塑造德国融资租赁法理的第八民事庭的卡尔斯鲁厄联邦最高法院(BGH)。<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 - 出租人维护租赁物的义务（Instandhaltungspflicht，§ 535 Abs. 1 S. 2 BGB）通常被排除
 - 承租人承担租赁资产意外毁损或灭失的风险（Sachgefahr）
 - 承租人负责维护、修理和保险
@@ -292,6 +298,11 @@ lastUpdated: "2026-03-16"
 ### 欧洲人权法院判例法
 
 **第一议定书第1条（财产保护）：** 租赁权益——包括出租人对租赁资产的物权和承租人使用和享有资产的合同权利——构成受公约保护的"财产"。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Hutten-Czapska v. Poland案（申请号35014/97，欧洲人权法院大审判庭2006年6月19日判决）：** 大审判庭认定波兰的租金管制立法构成对第一议定书第1条的系统性违反。法院裁定，虽然国家在为公共利益规范租赁关系方面享有广泛的裁量余地，但所施加的限制必须在公共利益与出租人财产权保护之间维持公平平衡。
 

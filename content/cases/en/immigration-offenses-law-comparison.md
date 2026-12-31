@@ -4,7 +4,8 @@ name: "Immigration Offenses: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Immigration Law", "Border Control"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/US-Mexico_border_fence.jpg/1280px-US-Mexico_border_fence.jpg"
+imageCredit: "Office of Representative Phil Gingrey, <a href=\"https://commons.wikimedia.org/wiki/File:US-Mexico_border_fence.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Illegal_immigration"
 lastUpdated: "2026-03-11"
@@ -34,6 +35,11 @@ Immigration offenses — encompassing illegal entry, unauthorized residence, vis
 ### Legal Framework
 
 South Korea regulates immigration offenses through the Immigration Control Act (출입국관리법, revised most recently through amendments effective in 2025-2026). The Act establishes a comprehensive regime governing entry, stay, and departure of foreign nationals, with criminal penalties set out in Articles 93 through 99.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Korea_Immigration_Service_logo_at_the_Incheon_International_Airport.jpg/1280px-Korea_Immigration_Service_logo_at_the_Incheon_International_Airport.jpg" alt="Korea Immigration Service sign at Incheon International Airport" loading="lazy" />
+<figcaption>Korea Immigration Service signage at Incheon International Airport; the Immigration Act is enforced by the Ministry of Justice's immigration authorities.<span class="credit">Vuong Tri Binh, <a href="https://commons.wikimedia.org/wiki/File:Korea_Immigration_Service_logo_at_the_Incheon_International_Airport.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 93-3 — Illegal Entry:** Any person who enters the Republic of Korea without undergoing the required entry inspection under Article 12 is subject to imprisonment with labor for up to five years or a fine not exceeding KRW 30,000,000 (approximately USD 22,000). This provision applies to both clandestine border crossings and entry through ports of entry without submitting to immigration inspection.
 
@@ -106,6 +112,11 @@ Civil penalties also apply: aliens apprehended while entering at improper times 
 
 Immigration offenses constitute the single largest category of federal criminal prosecutions in the United States. By December 2018, violations of Sections 1325 and 1326 combined accounted for 65 percent of all federal criminal prosecutions. This unprecedented volume has driven the creation of expedited adjudication programs such as Operation Streamline, which processes large numbers of immigration defendants through group proceedings in border district courts.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Border_Wall_at_Tijuana_and_San_Diego_Border.jpg/1280px-Border_Wall_at_Tijuana_and_San_Diego_Border.jpg" alt="Border barrier between Tijuana and San Diego" loading="lazy" />
+<figcaption>The border barrier between Tijuana and San Diego; illegal entry and reentry under 8 U.S.C. §§ 1325-1326 form the single largest category of federal criminal prosecutions.<span class="credit">Tomascastelazo, <a href="https://commons.wikimedia.org/wiki/File:Border_Wall_at_Tijuana_and_San_Diego_Border.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Landmark Cases
 
 **Arizona v. United States, 567 U.S. 387 (2012):** The Supreme Court struck down three of four provisions of Arizona's SB 1070, a state law that sought to expand local law enforcement's role in immigration enforcement. Justice Kennedy's majority opinion held that the federal government possesses preemptive authority over immigration law and enforcement. The Court invalidated provisions requiring non-citizens to carry registration documents at all times, authorizing state officers to arrest individuals on suspicion of removable immigration status, and prohibiting unauthorized immigrants from seeking employment. The decision established that immigration law and its enforcement remain fundamentally a federal, not state, power.
@@ -123,6 +134,11 @@ A distinctive feature of the U.S. system is the parallel operation of civil and 
 ### Legal Framework
 
 Germany criminalizes immigration offenses primarily through the Residence Act (Aufenthaltsgesetz, AufenthG), which consolidated and replaced the former Aliens Act (Auslaendergesetz) in 2005. The penal provisions are concentrated in Sections 95 through 98.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Bundespolizei_sign_at_Frankfurt_Airport.jpg/1280px-Bundespolizei_sign_at_Frankfurt_Airport.jpg" alt="Federal Police sign at Frankfurt Airport" loading="lazy" />
+<figcaption>The Bundespolizei at Frankfurt Airport; the Federal Police carry out border controls and enforce the entry offenses of Section 95 of the Residence Act.<span class="credit">Wiki.cullin, <a href="https://commons.wikimedia.org/wiki/File:Bundespolizei_sign_at_Frankfurt_Airport.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 **Section 95 — Criminal Offenses (Straftaten):** This central provision defines two tiers of immigration offenses:
 
@@ -212,6 +228,11 @@ The ECHR does not directly criminalize or prohibit immigration offenses, but it 
 | Judicial review | Right to appeal return decisions before a judicial authority |
 
 **Directive 2009/52/EC — Employer Sanctions:** Establishes minimum standards for sanctions and measures against employers of illegally staying third-country nationals, targeting demand-side drivers of irregular migration.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Frontex_HQ_Warsaw_Spire_office_complex_Warsaw.jpg/1280px-Frontex_HQ_Warsaw_Spire_office_complex_Warsaw.jpg" alt="Frontex headquarters in the Warsaw Spire" loading="lazy" />
+<figcaption>The Warsaw Spire, headquarters of Frontex, the European Border and Coast Guard Agency.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Frontex_HQ_Warsaw_Spire_office_complex_Warsaw.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### Humanitarian Exception Debate
 

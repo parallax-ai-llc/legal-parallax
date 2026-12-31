@@ -4,7 +4,8 @@ name: "航空法：多法域間法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["運輸法", "国際法", "安全規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/HL7487_Boeing_747_Korean_Air_%287364658600%29.jpg/1280px-HL7487_Boeing_747_Korean_Air_%287364658600%29.jpg"
+imageCredit: "aeroprints.com, <a href=\"https://commons.wikimedia.org/wiki/File:HL7487_Boeing_747_Korean_Air_(7364658600).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aviation_law"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-11"
 ### Boeing 737 MAX危機
 
 Lion Air 610便（2018年10月）とEthiopian Airlines 302便（2019年3月）の墜落で346人が死亡し、FAA認証プロセスの根本的な欠陥が露呈した。Aircraft Certification, Safety, and Accountability Act（2020年）がFAA認証プロセスを改革した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Grounded_Boeing_737_MAX_airplanes_at_Paine_Field%2C_2019_-_01.jpg/1280px-Grounded_Boeing_737_MAX_airplanes_at_Paine_Field%2C_2019_-_01.jpg" alt="2019年、2件の墜落事故を受け世界の規制当局が運航を停止させた後、ワシントン州ペインフィールドに留め置かれたボーイング737 MAX。" loading="lazy" />
+<figcaption>2019年、2件の墜落事故を受け世界の規制当局が運航を停止させた後、ワシントン州ペインフィールドに留め置かれたボーイング737 MAX。<span class="credit">SounderBruce, <a href="https://commons.wikimedia.org/wiki/File:Grounded_Boeing_737_MAX_airplanes_at_Paine_Field%2C_2019_-_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 旅客の権利
 

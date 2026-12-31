@@ -4,7 +4,8 @@ name: "Workplace Discrimination: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Labor Law", "Civil Rights", "Equal Protection"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/National_Human_Rights_Commission_of_Korea.jpg/1280px-National_Human_Rights_Commission_of_Korea.jpg"
+imageCredit: "EllalineSeoul, <a href=\"https://commons.wikimedia.org/wiki/File:National_Human_Rights_Commission_of_Korea.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Employment_discrimination"
 lastUpdated: "2026-03-11"
@@ -73,6 +74,11 @@ The United States has developed the most extensively litigated employment discri
 
 The Supreme Court's 6-3 decision in Bostock v. Clayton County, 590 U.S. 644, held that Title VII's prohibition of discrimination "because of sex" encompasses discrimination based on sexual orientation and gender identity. Justice Gorsuch, writing for the majority, reasoned that it is impossible to discriminate against a person for being homosexual or transgender without discriminating against that individual based on sex. The decision extended federal employment discrimination protection to an estimated 7.1 million LGBTQ+ workers.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="United States Supreme Court Building" loading="lazy" />
+<figcaption>The U.S. Supreme Court, which held in Bostock v. Clayton County (2020) that Title VII bars discrimination based on sexual orientation and gender identity.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Analytical Frameworks
 
 Courts apply different analytical frameworks depending on the type of discrimination alleged:
@@ -88,6 +94,11 @@ Title VII caps compensatory and punitive damages based on employer size: $50,000
 ### EEOC Enforcement
 
 The EEOC received approximately 81,055 charges of employment discrimination in fiscal year 2023, recovering $665 million in monetary relief. The charge process requires administrative exhaustion before filing suit, with the EEOC conducting investigation and attempting conciliation. The EEOC may file suit on behalf of complainants or issue a "right to sue" letter permitting private litigation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b2/Seal_of_the_United_States_Equal_Employment_Opportunity_Commission.svg" alt="Seal of the U.S. Equal Employment Opportunity Commission" loading="lazy" />
+<figcaption>Seal of the Equal Employment Opportunity Commission, which received about 81,000 discrimination charges in fiscal year 2023.<span class="credit">U.S. Government, <a href="https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Equal_Employment_Opportunity_Commission.svg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## Germany
 
@@ -149,11 +160,21 @@ A 2023 reform proposal by the Federal Anti-Discrimination Commissioner sought to
 
 **Achbita v. G4S (Case C-157/15, 2017) and Bougnaoui v. Micropole (Case C-188/15, 2017):** These companion cases addressed employer policies prohibiting visible religious symbols. In Achbita, the Court held that a neutral dress code prohibiting all visible religious, political, and philosophical signs does not constitute direct discrimination. In Bougnaoui, the Court held that a customer's wish not to have services provided by a worker wearing an Islamic headscarf does not constitute a genuine occupational requirement.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Court_of_Justice_of_the_European_Union_Luxembourg_05.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_05.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union, whose rulings from P v. S (1996) to Achbita (2017) define the reach of EU anti-discrimination law.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### ECHR
 
 **Article 14:** Prohibits discrimination in the enjoyment of Convention rights. It is not a freestanding equality provision -- it must be invoked in conjunction with another Convention right. Protocol 12 (2000) provides a freestanding discrimination prohibition but has been ratified by only 20 states.
 
 **Eweida and Others v. United Kingdom (Application No. 48420/10, Judgment of January 15, 2013):** Four joined cases addressing religious discrimination in the workplace. The Court found a violation of Article 9 (freedom of religion) for a British Airways employee prohibited from wearing a visible cross, but found no violation for a nurse subject to a jewelry ban, a marriage registrar who refused to perform same-sex civil partnerships, or a counselor who refused to provide services to same-sex couples.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights building in Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights, which applies the non-discrimination guarantee of Article 14 in employment cases.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

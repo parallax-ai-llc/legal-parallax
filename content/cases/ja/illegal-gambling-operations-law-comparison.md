@@ -4,7 +4,8 @@ name: "違法賭博運営：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "規制法", "消費者保護"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Slot_Machines_at_the_Rio_Casino_in_Las_Vegas_1.jpg/1280px-Slot_Machines_at_the_Rio_Casino_in_Las_Vegas_1.jpg"
+imageCredit: "Lchung9779, <a href=\"https://commons.wikimedia.org/wiki/File:Slot_Machines_at_the_Rio_Casino_in_Las_Vegas_1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Illegal_gambling"
 lastUpdated: "2026-03-11"
@@ -58,6 +59,11 @@ lastUpdated: "2026-03-11"
 
 江原ランド（강원랜드）は2000年に開業し、韓国国民が賭博可能な唯一のカジノである。江原道旌善郡に位置し、廃鉱地域開発支援に関する特別法（폐광지역 개발 지원에 관한 특별법）に基づき、経済的に疲弊した旧炭鉱地域を支援するために設立された。カジノは月15回までの入場制限および1回の訪問あたり18万ウォンの損失上限を含む入場制限を設けているが、その執行は不十分であると批判されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Kangwon_Land_Resort_and_Magical_Box.jpg/1280px-Kangwon_Land_Resort_and_Magical_Box.jpg" alt="旌善の江原ランド・リゾート" loading="lazy" />
+<figcaption>江原道旌善の江原ランド。韓国人が合法的に入場できる韓国唯一のカジノ。<span class="credit">Laserland, <a href="https://commons.wikimedia.org/wiki/File:Kangwon_Land_Resort_and_Magical_Box.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### オンライン賭博の取締り
 
 韓国当局はオンライン賭博運営を積極的に追及してきた。放送通信審議委員会（방송통신심의위원회）は賭博ウェブサイトのブラックリストを維持しており、インターネットサービスプロバイダにはアクセスの遮断が義務付けられている。警察庁のサイバー犯罪部門は違法オンライン賭博組織に対する多数の摘発作戦を実施しており、近年は年間10,000人を超える逮捕者を出している。違法オンライン賭博サイトの運営に対する刑罰は、常習的な賭博場運営規定に基づき最高10年の懲役に達し得る。
@@ -84,9 +90,19 @@ lastUpdated: "2026-03-11"
 
 Murphy v. NCAA, 584 U.S. 453 (2018)における最高裁判決は、事実上各州がスポーツ賭博を認可することを禁止していた1992年のProfessional and Amateur Sports Protection Act（PASPA）を違憲と判断した。裁判所はPASPAがスポーツ賭博を許可するための自州法の改正を州に禁止することにより反命令主義の原則に違反すると判示した。この判決後、38州以上およびコロンビア特別区が何らかの形態のスポーツ賭博を合法化し、数十億ドルの税収を生み出している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="米国連邦最高裁判所の建物" loading="lazy" />
+<figcaption>Murphy v. NCAA（2018年）で州公認のスポーツ賭博に対する連邦の禁止を無効とした米国連邦最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 部族カジノ
 
 1988年のIndian Gaming Regulatory Act（IGRA）（25 U.S.C. Section 2701）は、ネイティブ・アメリカンの土地における部族カジノ運営の枠組みを確立した。部族と州政府間で交渉されたコンパクトに基づいて運営される部族カジノは、年間400億ドル以上を生み出す巨大産業となっている。IGRAは3つの賭博クラスを設定しており、クラスIII（カジノ型）賭博には部族・州間のコンパクトおよびNational Indian Gaming Commissionの監督が必要である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Foxwoods_Resort_Casino.jpg/500px-Foxwoods_Resort_Casino.jpg" alt="コネチカット州のフォックスウッズ・リゾート・カジノ" loading="lazy" />
+<figcaption>インディアン賭博規制法（IGRA）の枠組みの下でマシャンタケット・ピクォート族が運営するフォックスウッズ・リゾート・カジノ。<span class="credit">Stilfehler, <a href="https://commons.wikimedia.org/wiki/File:Foxwoods_Resort_Casino.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### ワイヤー法の再解釈
 
@@ -97,6 +113,11 @@ Murphy v. NCAA, 584 U.S. 453 (2018)における最高裁判決は、事実上各
 ### 法的枠組み
 
 ドイツの賭博規制は、2021年7月1日に発効したGlücksspielstaatsvertrag 2021（GlüStV 2021）により根本的な変革を遂げた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Spielbank_Baden-Baden_-_panoramio.jpg/1280px-Spielbank_Baden-Baden_-_panoramio.jpg" alt="バーデン＝バーデンのカジノ（Spielbank）" loading="lazy" />
+<figcaption>バーデン＝バーデンのクアハウスにある州公認カジノ（Spielbank）。ドイツで最も有名な陸上カジノの一つ。<span class="credit">Baden de, <a href="https://commons.wikimedia.org/wiki/File:Spielbank_Baden-Baden_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **StGB第284条（Unerlaubte Veranstaltung eines Glücksspiels、無許可の賭博開催）：** 「行政上の許可なく、公に賭博を組織し、もしくは維持し、またはそのための設備を提供した者は、2年以下の懲役または罰金に処する。」
 

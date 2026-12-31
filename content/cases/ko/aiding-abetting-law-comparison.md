@@ -4,7 +4,8 @@ name: "방조 및 교사: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "공범론", "종범 책임"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Statue_of_Lady_Justice%2C_Bangladesh.png"
+imageCredit: "AimanAbir18plus, <a href=\"https://commons.wikimedia.org/wiki/File:Statue_of_Lady_Justice%2C_Bangladesh.png\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aiding_and_abetting"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 대한민국 형법은 범죄 참가의 세 가지 형태를 구별한다: 공동정범(제30조), 교사범(제31조), 종범/방조범(제32조).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초구에 있는 대법원." loading="lazy" />
+<figcaption>서울 서초구에 있는 대법원.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **제32조 -- 종범:** 제1항: "정범을 방조한 자는 종범으로 처벌한다." 제2항: "종범의 형은 정범의 형보다 감경한다." 이러한 의무적 감경은 한국법을 미국의 동일 책임 접근방식과 구별한다.
 
@@ -65,6 +71,11 @@ lastUpdated: "2026-03-11"
 
 **18 U.S.C. Section 2 -- 방조:** "(a) 미국에 대한 범죄를 실행하거나 그 실행을 방조, 교사, 상담, 지시, 유도 또는 알선한 자는 정범으로 처벌한다. (b) 직접 수행하였다면 미국에 대한 범죄가 되는 행위를 고의로 야기한 자는 정범으로 처벌한다."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 건물." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 건물.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 이 규정은 사실상 보통법상의 정범과 종범의 구별을 폐지하여 모든 참여자에게 동등한 책임을 부여한다. 연방대법원이 Standefer v. United States, 447 U.S. 10 (1980)에서 밝혔듯이, Section 2는 "정범과 종범의 구별을 폐지하고 모두를 정범으로 만든다."
 
 **18 U.S.C. Section 3 -- 사후종범:** 범죄가 실행되었음을 알면서 범인을 수용, 구호, 위안 또는 지원하여 체포, 재판 또는 처벌을 방해하거나 방지한 자는 기본 범죄 최고형의 절반까지(기본 범죄가 무기징역 또는 사형인 경우 15년) 처벌받는다.
@@ -97,6 +108,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일 형법은 정범(Taeterschaft)과 공범(Teilnahme)의 상세한 위계를 규정하며, 후자는 교사(Anstiftung)와 방조(Beihilfe)로 세분된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="카를스루에에 있는 독일 최고 민·형사 법원인 연방대법원(BGH)." loading="lazy" />
+<figcaption>카를스루에에 있는 독일 최고 민·형사 법원인 연방대법원(BGH).<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **StGB 제27조 -- 방조 (Beihilfe):** "(1) 타인의 고의적 위법 행위의 실행을 고의로 방조한 자는 방조범으로 처벌한다. (2) 방조범의 형은 정범에게 적용되는 법정형에 따라 결정한다. 형은 제49조 제1항에 따라 감경한다."
 
@@ -141,6 +157,11 @@ lastUpdated: "2026-03-11"
 ECHR는 주로 적극적 의무 이론과 공정한 재판 보장을 통해 공범 문제를 다룬다:
 
 **제3조 -- 적극적 의무:** 국가는 공범 체계를 포함한 효과적인 형사법 규정을 수립할 적극적 의무가 있으며, 제3조에 반하는 대우로부터 개인을 보호해야 한다. M.C. v. Bulgaria (사건번호 39272/98, 2003년 12월 4일 판결) 등의 판례법에서 법원은 국가가 방조를 포함한 중대 범죄의 모든 형태의 참가를 효과적으로 범죄화하고 기소할 것을 요구하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르에 있는 유럽인권재판소 인권궁." loading="lazy" />
+<figcaption>스트라스부르에 있는 유럽인권재판소 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **제6조 -- 공범 사건에서의 공정한 재판:** 법원은 공범 기소에서 발생하는 특정 공정한 재판 문제를 다루었다:
 

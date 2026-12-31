@@ -4,7 +4,8 @@ name: "Alternative Streitbeilegung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Zivilprozessrecht", "Handelsrecht", "Zugang zur Justiz"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/25/Peace_Palace_The_Hague_west_and_rear_fa%C3%A7ade.jpg"
+imageCredit: "Anonymous (photographer), <a href=\"https://commons.wikimedia.org/wiki/File:Peace_Palace_The_Hague_west_and_rear_fa%C3%A7ade.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alternative_dispute_resolution"
 lastUpdated: "2026-03-11"
@@ -63,6 +64,11 @@ Das Family Litigation Act (가사소송법) schreibt eine Mediation in Familiens
 
 Die Vereinigten Staaten haben das weltweit umfangreichste ADR-Ökosystem, das auf föderaler, einzelstaatlicher und privater institutioneller Ebene operiert.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Federal Arbitration Act (FAA, 9 U.S.C. § 1 ff., 1925):** Der FAA etabliert eine starke bundesrechtliche Politik zugunsten von Schiedsvereinbarungen. § 2 sieht vor, dass Schiedsvereinbarungen "gültig, unwiderruflich und durchsetzbar sind, außer aus Gründen, die im Recht oder in der Billigkeit für den Widerruf eines Vertrages bestehen". Der Supreme Court hat den FAA über mehrere Jahrzehnte expansiv ausgelegt und ihn auf Verbraucher-, Arbeits- und gesetzliche Ansprüche angewendet.
 
 **Wichtige Schiedsentscheidungen des Supreme Court:**
@@ -93,6 +99,11 @@ Die weit verbreitete Verwendung verpflichtender vorvertraglicher Schiedsklauseln
 ### Rechtsrahmen
 
 Deutschlands ADR-Rahmen verbindet Schiedsgerichtsbarkeit auf Basis des UNCITRAL-Modellgesetzes, EU-richtlinienkonforme Mediation und eine besondere Tradition obligatorischer Schlichtung.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Der Bundesgerichtshof in Karlsruhe, Deutschlands oberstes Gericht in Zivil- und Strafsachen." loading="lazy" />
+<figcaption>Der Bundesgerichtshof in Karlsruhe, Deutschlands oberstes Gericht in Zivil- und Strafsachen.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Schiedsgerichtsbarkeit (ZPO §§ 1025-1066):** Deutschland übernahm 1998 das UNCITRAL-Modellgesetz über die internationale Handelsschiedsgerichtsbarkeit und integrierte es in das Zehnte Buch der Zivilprozessordnung. Die Deutsche Institution für Schiedsgerichtsbarkeit (DIS) ist Deutschlands führende Schiedsinstitution und verwaltet Schiedsverfahren nach den DIS-Schiedsregeln (zuletzt 2018 überarbeitet). Die DIS verwaltete im Jahr 2023 etwa 150 Fälle.
 
@@ -133,6 +144,11 @@ Angenommen am 21. Mai 2008, fördert die Richtlinie die Nutzung der Mediation in
 ### Verbraucher-ADR-Richtlinie 2013/11/EU
 
 Diese Richtlinie verlangt von allen EU-Mitgliedstaaten, qualitätsgesicherte ADR-Stellen einzurichten, die alle Wirtschaftssektoren abdecken. ADR-Stellen müssen unparteiisch, transparent, effektiv und fair sein. Händler müssen Verbraucher über verfügbare ADR-Verfahren informieren. Die Verordnung über Online-Streitbeilegung (ODR) (EU) Nr. 524/2013 etablierte eine EU-weite Online-Plattform zur elektronischen Lösung grenzüberschreitender Verbraucherstreitigkeiten, obwohl diese Plattform 2025 wegen geringer Nutzungsraten eingestellt wurde.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg/1280px-Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg" alt="Der UN-Hauptsitz in New York; dort wurde 1958 das New Yorker Übereinkommen über ausländische Schiedssprüche geschlossen." loading="lazy" />
+<figcaption>Der UN-Hauptsitz in New York; dort wurde 1958 das New Yorker Übereinkommen über ausländische Schiedssprüche geschlossen.<span class="credit">Jakub Hałun, <a href="https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### EMRK Artikel 6 -- Recht auf ein faires Verfahren
 

@@ -4,7 +4,8 @@ name: "E-Commerce-Regulierung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Technologierecht", "Verbraucherschutz", "Digitaler Handel"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Amazon_Fulfillment_Center_MSP1_%2848609899896%29.jpg/1280px-Amazon_Fulfillment_Center_MSP1_%2848609899896%29.jpg"
+imageCredit: "Tony Webster from Minneapolis, Minnesota, United States, <a href=\"https://commons.wikimedia.org/wiki/File:Amazon_Fulfillment_Center_MSP1_(48609899896).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Electronic_commerce"
 lastUpdated: "2026-03-11"
@@ -71,6 +72,11 @@ Den Vereinigten Staaten fehlt ein einziges umfassendes E-Commerce-Statut; sie st
 
 Die FTC hat aggressive Durchsetzung gegen E-Commerce-Verstöße verfolgt:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Federal_Trade_Commission_Building.jpg/1280px-Federal_Trade_Commission_Building.jpg" alt="Das Gebäude der Federal Trade Commission in Washington, D.C." loading="lazy" />
+<figcaption>Das Gebäude der Federal Trade Commission in Washington, D.C.<span class="credit">Carol M. Highsmith, <a href="https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 | Maßnahme | Jahr | Gegenstand | Ergebnis |
 |--------|------|---------|---------|
 | FTC v. Amazon.com (Prime-Abonnement) | 2023 | Dark Patterns bei Prime-Anmeldung und -Kündigung | Laufender Rechtsstreit; angeblich Milliardenschaden für Verbraucher |
@@ -99,6 +105,11 @@ Die deutsche E-Commerce-Regulierung operiert innerhalb des EU-Harmonisierungsrah
 ### Widerrufsrecht
 
 Das deutsche Recht, das die EU-Richtlinie 2011/83/EU umsetzt, gewährt Verbrauchern ein 14-tägiges Widerrufsrecht von Fernabsatzverträgen, ohne einen Grund angeben zu müssen. Die Widerrufsfrist beginnt mit dem Erhalt der Ware oder, bei Dienstleistungsverträgen, mit dem Datum des Vertragsschlusses. Der Unternehmer muss ein Muster-Widerrufsformular bereitstellen. Versäumt es der Unternehmer, den Verbraucher ordnungsgemäß über das Widerrufsrecht zu informieren, verlängert sich die Frist auf 12 Monate und 14 Tage.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b4/B%C3%BCrgerliches_Gesetzbuch_%282014%29.jpg" alt="Eine aktuelle Ausgabe des Bürgerlichen Gesetzbuchs." loading="lazy" />
+<figcaption>Eine aktuelle Ausgabe des Bürgerlichen Gesetzbuchs.<span class="credit">Deutscher Taschenbuch Verlag, <a href="https://commons.wikimedia.org/wiki/File:B%C3%BCrgerliches_Gesetzbuch_(2014).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Button-Lösung
 
@@ -129,6 +140,11 @@ Das grundlegende EU-Instrument für E-Commerce, die Richtlinie 2000/31/EG über 
 ### Gesetz über digitale Dienste (Verordnung (EU) 2022/2065)
 
 Der DSA, der am 17. Februar 2024 vollständig anwendbar wurde, reformierte den durch die E-Commerce-Richtlinie etablierten Vermittlerhaftungsrahmen grundlegend. Er führt gestaffelte Sorgfaltspflichten ein, die auf der Größe und Art der Plattform basieren:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission." loading="lazy" />
+<figcaption>Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Sehr große Online-Plattformen (VLOPs) und sehr große Online-Suchmaschinen (VLOSEs):** Plattformen mit mehr als 45 Millionen monatlich aktiven Nutzern in der EU müssen systemische Risikobewertungen durchführen, sich unabhängigen Audits unterziehen, Forschern Datenzugang gewähren und Compliance-Beauftragte ernennen. Die Kommission benannte im April 2023 19 VLOPs und 2 VLOSEs.
 

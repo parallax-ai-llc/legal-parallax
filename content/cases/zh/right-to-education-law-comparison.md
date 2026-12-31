@@ -4,7 +4,8 @@ name: "受教育权：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["宪法", "人权", "教育法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Brown_V._Board_of_Education_Exhibit.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Brown_V._Board_of_Education_Exhibit.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_education"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ lastUpdated: "2026-03-11"
 
 私人补习产业（학원, hagwon）是韩国教育的一大特色。宪法法院在2000年的里程碑式裁决（98헌가16）中推翻了禁止凌晨和深夜补习运营的法律，裁定其侵犯了受教育权和职业自由权。政府此后实行了时间限制（在大多数地区禁止补习班在晚上10点后运营）而非全面禁令。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Hakwon_street_1971-07-24.png/1280px-Hakwon_street_1971-07-24.png" alt="1971年首尔的补习班（学院）街。" loading="lazy" />
+<figcaption>1971年首尔的补习班（学院）街。<span class="credit">대한민국역사박물관 (National Museum of Contemporary Korean History), <a href="https://commons.wikimedia.org/wiki/File:Hakwon_street_1971-07-24.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 课外补习的高强度反映了大学修学能力考试（대학수학능력시험，即"高考"）的高利害性质，该考试是大学入学的主要考试。2024年家庭在私人教育上的支出约达27万亿韩元，给家庭造成了巨大的经济负担。
 
 ### 特殊教育
@@ -64,6 +70,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 美国《宪法》未提及教育。在San Antonio Independent School District v. Rodriguez, 411 U.S. 1 (1973)中，联邦最高法院以5:4裁定教育不是平等保护条款下的基本权利，基于地方财产税的学校经费差距不违反《第十四修正案》。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Warren_Court_1953.jpg" alt="作出布朗诉教育委员会案（1954年）判决的沃伦法院。" loading="lazy" />
+<figcaption>作出布朗诉教育委员会案（1954年）判决的沃伦法院。<span class="credit">United Press International telephoto, <a href="https://commons.wikimedia.org/wiki/File:Warren_Court_1953.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 然而，每个州的宪法都包含教育条款，州法院对这些条款的解释要求提供充分和公平的教育经费。学校经费诉讼运动在超过45个州产生了里程碑式的州法院判决，许多州的法院命令立法机关改革经费制度。
 
@@ -116,6 +127,11 @@ lastUpdated: "2026-03-11"
 
 德国在2006至2014年间取消了公立大学的学费，目前所有州都为国内和欧盟学生提供免学费的学士和硕士学位课程。非欧盟学生在巴登-符腾堡州须缴纳每学期1,500欧元的学费。《联邦培训资助法》（Bundesausbildungsförderungsgesetz, BAföG）为学生提供基于经济需要的财政支持。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Uni-Heidelberg_Aula.jpg/1280px-Uni-Heidelberg_Aula.jpg" alt="海德堡大学礼堂；德国公立大学不收取学费。" loading="lazy" />
+<figcaption>海德堡大学礼堂；德国公立大学不收取学费。<span class="credit">Stefan Kühn, <a href="https://commons.wikimedia.org/wiki/File:Uni-Heidelberg_Aula.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 在家教育禁令
 
 德国实行强制到校上学义务（Schulpflicht），而非仅仅是强制教育义务。这意味着儿童必须就读于经认可的学校；在家教育一般被禁止。欧洲人权法院在Konrad and Others v. Germany（案件编号35504/03, 可受理性裁定, 2006年）中维持了这一做法，认定该禁令属于德国的裁量余地范围。
@@ -129,6 +145,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院关键判例法
 
 **比利时语言案（案件编号1474/62等, 1968年）：** 法院审理的首起教育案件裁定，第一议定书第2条不要求各国建立任何特定类型的教育制度，但保障进入现有教育机构的权利以及获得对已完成学业的官方承认的权利。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Campbell and Cosans v. United Kingdom（案件编号7511/76, 1982年）：** 裁定必须尊重父母关于体罚的信念，将"哲学信念"的范围扩展到宗教信仰之外。
 

@@ -4,7 +4,8 @@ name: "医疗债务：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "医疗卫生法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Medical_bills._Wellcome_L0027558.jpg/1280px-Medical_bills._Wellcome_L0027558.jpg"
+imageCredit: "Wellcome Collection, <a href=\"https://commons.wikimedia.org/wiki/File:Medical_bills._Wellcome_L0027558.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Medical_debt"
 lastUpdated: "2026-03-16"
@@ -110,6 +111,11 @@ NHIA第44条建立了按收入十分位调整的年度自付费用上限：
 - **独立争议解决（IDR，第2799A-1条(c)款）：** 提供者与保险公司之间的争议付款金额通过联邦仲裁程序解决。在**Texas Medical Association v. HHS案**（No. 6:22-cv-372，E.D. Tex.，2023年）中，法院推翻了IDR规则中创设有利于合格支付金额（QPA）推定的部分条款。
 - **善意估价（第2799B-6条）：** 未参保或自费患者有权在接受预约服务前获得收费的善意估价。如果实际收费超过估价400美元以上，患者可启动争议解决程序。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="华盛顿特区的美国国会大厦" loading="lazy" />
+<figcaption>华盛顿特区的美国国会大厦<span class="credit">Architect of the Capitol (derivative work: O.J.), <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 医院价格透明规则（45 CFR Section 180）
 
 自2021年1月1日起生效，CMS要求所有医院公开：
@@ -206,6 +212,11 @@ GKV的自付费用（Zuzahlungen）受到严格限制：
 欧洲人权公约通过医疗权和尊严权间接处理医疗债务问题：
 
 **第2条（生命权）：** 保护生命的积极义务包括确保紧急医疗救护的获取。在**Cyprus v. Turkey案**（申诉号25781/94，大审判庭，2001年5月10日）中，法院基于未能提供充分医疗而认定违反了第2条。以支付能力为条件限制急救治疗的医疗体系可能触发第2条。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲人权法院<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第3条（禁止不人道或有辱人格的待遇）：** 拒绝提供造成严重痛苦的必要医疗可能构成违反。在**N. v. United Kingdom案**（申诉号26565/05，大审判庭，2008年5月27日）中，法院审理了将人驱逐到缺乏充分医疗的国家是否违反第3条。虽然门槛很高，但允许侵略性医疗债务催收造成严重心理困扰的国家可能面临第3条审查。
 

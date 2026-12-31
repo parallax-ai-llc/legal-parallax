@@ -4,7 +4,8 @@ name: "相殺：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "債務法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Microcosm_of_London_Plate_022_-_Court_of_Chancery%2C_Lincoln%27s_Inn_Hall_edited.jpg"
+imageCredit: "Thomas Rowlandson (1756–1827) and Augustus Charles Pugin (1762–1832) (after) John…, <a href=\"https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_022_-_Court_of_Chancery,_Lincoln%27s_Inn_Hall_edited.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Set-off_(law)"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 韓国の相殺法（상계）は民法第492条から第499条に法典化されており、ドイツBGBから継受した体系的アプローチを反映している。相殺は一方的法律行為（단독행위）として分類され、一方の当事者の意思表示のみを必要とし、相手方の同意を要しない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草洞の韓国大法院。相殺は民法第492条から第499条までが規律する。" loading="lazy" />
+<figcaption>ソウル瑞草洞の韓国大法院。相殺は民法第492条から第499条までが規律する。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 相殺の要件（第492条）
 
@@ -79,6 +85,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 米国の相殺法は大陸法のそれよりも断片的であり、コモンロー、衡平法、統一商事法典、破産法、および連邦銀行規制を含む複数の法源に由来する。用語自体も様々であり、「set-off」（または「setoff」）は一般に当事者間の相互の債務の消滅を指し、「recoupment」は同一取引から生じた被告の請求による原告の請求の減額を指す。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="ワシントンD.C.の米国連邦最高裁判所。Citizens Bank of Maryland v. Strumpf(1995年)は破産手続で銀行が相殺権保全のため口座を凍結した問題を扱った。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。Citizens Bank of Maryland v. Strumpf(1995年)は破産手続で銀行が相殺権保全のため口座を凍結した問題を扱った。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 法律上の相殺
 
@@ -129,6 +140,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 ドイツのAufrechnung（相殺）はBGB第387条から第396条に法典化されており、比較法において最も体系的に発展した相殺制度のひとつを代表する。相殺はGestaltungsrecht（形成権）――当事者間の法律関係を一方的に変更する権利――として分類される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所(BGH)。BGB第387条~第396条の相殺(Aufrechnung)は意思表示により効力を生じ、同裁判所の判例で具体化されてきた。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所(BGH)。BGB第387条~第396条の相殺(Aufrechnung)は意思表示により効力を生じ、同裁判所の判例で具体化されてきた。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 要件（BGB第387条）
 

@@ -4,7 +4,8 @@ name: "Partnership Law: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Business Organization Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg"
+imageCredit: "Sitacuisses, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Partnership"
 lastUpdated: "2026-03-16"
@@ -207,6 +208,11 @@ German partnership law imposes a comprehensive Treuepflicht (duty of loyalty) on
 
 **Freedom of Establishment (Articles 49-55 TFEU):** The EU Treaty guarantees the right of establishment, enabling partnerships formed under the law of one member state to operate across the EU. However, partnership law has not been harmonized at the EU level, and partnerships formed in one member state are not automatically recognized in others.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="The Court of Justice of the European Union in Luxembourg." loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg.<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **Centros, Uberseering, and Inspire Art:** The CJEU trilogy of decisions on freedom of establishment has significant implications for partnerships:
 
 - **Centros Ltd v. Erhvervs- og Selskabsstyrelsen (C-212/97, 1999):** A company (or partnership) validly formed in one member state must be recognized by other member states
@@ -218,6 +224,11 @@ German partnership law imposes a comprehensive Treuepflicht (duty of loyalty) on
 ### ECHR Jurisprudence
 
 **Freedom of Association (Article 11 ECHR):** The right to form associations, including business partnerships, is protected under Article 11 ECHR.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Sidiropoulos and Others v. Greece (Application No. 26695/95, ECtHR Judgment of July 10, 1998):** The Court held that the right to form associations includes the right to form partnerships and other business organizations, and that restrictions on this right must be prescribed by law and necessary in a democratic society.
 

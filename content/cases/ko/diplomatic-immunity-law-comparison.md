@@ -4,7 +4,8 @@ name: "외교 면책특권: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["국제법", "외교 관계", "주권 면제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/CD_diplomatic_license_plate_on_a_car.jpg/1280px-CD_diplomatic_license_plate_on_a_car.jpg"
+imageCredit: "Ivan Radic, <a href=\"https://commons.wikimedia.org/wiki/File:CD_diplomatic_license_plate_on_a_car.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Diplomatic_immunity"
 lastUpdated: "2026-03-11"
@@ -94,6 +95,11 @@ lastUpdated: "2026-03-11"
 
 **리비아 대사관 포위 유사 사례:** 독일은 외교 공관 관련 사건을 처리하면서 VCDR 제22조에 따른 공관 불가침 원칙을 적용해 왔다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Kleiner_Tiergarten_von_oben.jpg" alt="2019년 티어가르텐 살인 사건이 일어난 베를린 모아비트의 클라이너 티어가르텐 공원" loading="lazy" />
+<figcaption>2019년 티어가르텐 살인 사건이 일어난 베를린 모아비트의 클라이너 티어가르텐 공원<span class="credit">Maria Krüger, <a href="https://commons.wikimedia.org/wiki/File:Kleiner_Tiergarten_von_oben.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
+
 ### 고용 분쟁과 ECHR
 
 독일 노동법원(Arbeitsgerichte)은 외국 대사관 현지 직원이 제기한 고용 분쟁에서 외교 면책특권 문제와 씨름해 왔다. 유럽인권재판소의 Cudak v. Lithuania 및 Sabeh El Leil v. France 판결에 따라, 독일 법원은 고용 문제에서의 일괄적 면제가 ECHR 제6조와 불합치할 수 있음을 점차 인정하고 있다. 연방노동법원(Bundesarbeitsgericht)은 비외교적 기능과 관련된 고용 사건에서 면제를 제한적으로 해석하여 왔다.
@@ -113,6 +119,11 @@ lastUpdated: "2026-03-11"
 
 VCDR(1961년)과 VCCR(1963년)은 외교 면책특권의 주요 국제 법적 프레임워크를 형성한다. 주요 VCDR 조항으로는 제22조(공관의 불가침), 제29조(외교관 신체의 불가침), 제31조(형사, 민사, 행정 관할권으로부터의 면제), 제32조(파견국에 의한 면제 포기), 제41조(외교관의 주재국 법률 준수 의무)가 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Vienna_Convention_on_Diplomatic_Relations.png/1280px-Vienna_Convention_on_Diplomatic_Relations.png" alt="외교관계에 관한 비엔나 협약(1961) 당사국 지도" loading="lazy" />
+<figcaption>외교관계에 관한 비엔나 협약(1961) 당사국 지도<span class="credit">Alinor ( talk ), <a href="https://commons.wikimedia.org/wiki/File:Vienna_Convention_on_Diplomatic_Relations.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 유럽인권재판소
 
 유럽인권재판소는 ECHR 제6조에 따른 사법 접근권과 외교 면책특권의 관계에 관한 중요한 판례법을 발전시켜 왔다.
@@ -122,6 +133,11 @@ VCDR(1961년)과 VCCR(1963년)은 외교 면책특권의 주요 국제 법적 �
 **Sabeh El Leil v. France (Application No. 34869/05, Grand Chamber Judgment of June 29, 2011):** 대재판부는 파리 소재 쿠웨이트 대사관의 전 수석 회계사가 제기한 고용 청구에 대해 프랑스 법원이 관할권을 거부한 사건에서 제6조 제1항의 위반을 인정하였다. 재판소는 비외교적 기능을 수행하는 현지 채용 대사관 직원의 고용 분쟁이 일반적으로 면제에 의해 배제되어서는 안 된다고 재확인하였다.
 
 **Radunovic and Others v. Montenegro (Applications Nos. 45197/13, 53000/13, and 73404/13, Judgment of October 25, 2016):** 재판소는 Cudak 및 Sabeh El Leil 접근법을 확인하며, 몬테네그로 법원이 대사관 현지 직원의 고용 청구를 면제를 이유로 기각한 사건에서 위반을 인정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU 특권 및 면제
 

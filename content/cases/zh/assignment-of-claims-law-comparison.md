@@ -4,7 +4,8 @@ name: "债权转让：跨法域比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "债权法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Promissory_Note_1774.jpg"
+imageCredit: "Broderick, Thomas, <a href=\"https://commons.wikimedia.org/wiki/File:Promissory_Note_1774.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Assignment_(law)"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 韩国的债权转让制度编纂于韩国民法典（민법）第三章第一节债权转让（채권양도，第449-459条）。该框架平衡了转让人处分债权的权利、债务人知晓应向谁履行的利益以及第三方对透明度的利益。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草区的韩国大法院。" loading="lazy" />
+<figcaption>位于首尔瑞草区的韩国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **可转让性（第449条第1款）：** 债权一般可转让（양도성）。转让人可通过与受让人之间的协议将债权转让给第三方（受让人）。转让在当事方之间生效无需债务人的同意或参与。
 
@@ -101,6 +107,11 @@ lastUpdated: "2026-03-16"
 
 德国在BGB §§ 398-413中编纂了债权转让（Abtretung），提供了一个在形式要求上显著简单但在实际应用中复杂的框架，特别是在融资交易语境中。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国最高民事和刑事法院——联邦最高法院（BGH）。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国最高民事和刑事法院——联邦最高法院（BGH）。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BGB § 398 (Abtretung)：** 债权（Forderung）可由债权人（Zedent, 转让人）通过与第三方（Zessionar, 受让人）之间的协议转让。协议达成后受让人即取代原债权人的地位。转让在协议达成时立即生效；无需交付、登记、通知或其他形式要求。
 
 **BGB § 399（不可转让债权）：** 债权在以下情况下不可转让：向原债权人以外的人履行将改变其内容（如个人服务债权），或转让被债权人与债务人之间的协议排除（vertragliches Abtretungsverbot, 禁止转让条款）。禁止转让条款在德国法中一般有效，对应收账款融资构成重大限制。
@@ -131,6 +142,11 @@ lastUpdated: "2026-03-16"
 Rome I Regulation第14条规范自愿债权转让的适用法律：
 
 **第14条第1款：** 自愿转让债权中转让人和受让人之间的关系受适用于转让人与受让人之间合同的法律管辖。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="位于卢森堡的欧盟法院。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第14条第2款：** 被转让债权的准据法确定其可转让性、受让人与债务人之间的关系、转让可对债务人主张的条件以及债务人的义务是否已被解除。
 

@@ -4,7 +4,8 @@ name: "Inheritance Law: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Succession Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Wax_writing_tablet_with_part_of_a_Roman_will.jpg/1280px-Wax_writing_tablet_with_part_of_a_Roman_will.jpg"
+imageCredit: "Mx. Granger, <a href=\"https://commons.wikimedia.org/wiki/File:Wax_writing_tablet_with_part_of_a_Roman_will.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Inheritance"
 lastUpdated: "2026-03-16"
@@ -40,6 +41,11 @@ The Code of Hammurabi contains the most comprehensive ancient succession code (S
 **Widows' protection**: The widow did not inherit from her husband's estate directly but retained her dowry (nudunnu) and marriage gift (terhatu). Section 171 provides that if the husband had not given his wife a marriage gift, she received a son's share from the estate. She could remain in the marital home during her lifetime (Section 172), a right resembling later dower.
 
 **Children of slave mothers**: Sections 170-171 address the inheritance rights of children born to a free man and a slave woman. If the father had acknowledged them during his lifetime ("My children"), they shared equally with the legitimate sons. If not acknowledged, they received their freedom but no inheritance share.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="The Code of Hammurabi stele, whose provisions governed shares among sons and dowries for daughters." loading="lazy" />
+<figcaption>The Code of Hammurabi stele, whose provisions governed shares among sons and dowries for daughters.<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### Adoption and Inheritance Planning
 
@@ -171,6 +177,11 @@ Primogeniture applied to fee simple and fee tail estates but not to gavelkind te
 ### The Statute of Wills (1540)
 
 Prior to 1540, freehold land could not be devised by will under English common law (though uses, enforced in equity, had provided a workaround). Henry VIII's Statute of Wills (32 Hen. VIII, c. 1) permitted the devise of land held in socage tenure and two-thirds of land held by knight service, finally granting testamentary power over real property. The Tenures Abolition Act 1660, converting knight service into free and common socage, completed the process by making all land devisable.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Henry_VIII_of_England%2C_by_Hans_Holbein_the_Younger.jpg/1280px-Henry_VIII_of_England%2C_by_Hans_Holbein_the_Younger.jpg" alt="Henry VIII, in whose reign the Statute of Wills (1540) first allowed land to be devised by will, after Hans Holbein the Younger." loading="lazy" />
+<figcaption>Henry VIII, in whose reign the Statute of Wills (1540) first allowed land to be devised by will, after Hans Holbein the Younger.<span class="credit">Hans Holbein the Younger, <a href="https://commons.wikimedia.org/wiki/File:Henry_VIII_of_England,_by_Hans_Holbein_the_Younger.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### The Statute of Distributions (1670)
 

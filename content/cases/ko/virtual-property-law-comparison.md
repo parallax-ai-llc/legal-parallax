@@ -4,7 +4,8 @@ name: "가상 재산: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["디지털법", "재산법", "기술 규제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png/1280px-Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png"
+imageCredit: "Tiberiandusk, <a href=\"https://commons.wikimedia.org/wiki/File:Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Virtual_property"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 법체계는 세계에서 가장 적극적으로 가상 재산을 인정하고 규제해 왔으며, 이는 세계 최대 온라인 게임 시장 중 하나로서의 한국의 지위에 기인한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원 청사" loading="lazy" />
+<figcaption>2010년 온라인 게임 아이템을 재물로 본 판결(2008도5200)을 내린 대법원.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **형법 -- 가상 아이템 절도:** 대법원은 2010년 2월 11일 획기적 판결(사건번호 2008도5200)에서 온라인 게임 아이템의 형사상 재산 지위를 확립하였다. 법원은 온라인 게임 아이템이 비록 무형의 디지털 데이터이지만, 형법 제329조(절도) 및 제346조(절도 및 사기 목적의 재산 정의)의 의미에서 "재물"에 해당한다고 판시하였다. 법원은 게임 아이템이 독립적인 경제적 가치를 보유하고, 계정 보유자의 배타적 지배에 놓여 있으며, 양도 가능하다고 판단하여 -- 이러한 특성이 형사상 재산 보호의 범위 안에 포함되기에 충분하다고 하였다.
 
@@ -108,6 +114,11 @@ lastUpdated: "2026-03-11"
 - **제V편 (제59-83조):** 암호자산 서비스 제공자(CASP)의 인가 및 감독으로, 고객 자산 분리, 지배구조 및 소비자 보호 요건을 포함한다.
 - **제4조 제3항:** "고유하고 다른 암호자산과 대체 불가능한" NFT는 MiCA의 적용 범위에서 제외되나, 유럽위원회가 기준을 명시하는 위임법률을 채택할 수 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="스트라스부르 유럽의회 본회의장" loading="lazy" />
+<figcaption>2023년 MiCA가 채택된 유럽의회 본회의장.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 디지털 콘텐츠 지침 2019/770
 
 회원국이 2021년 7월 1일까지 국내법으로 전환하도록 요구된 이 지침은 디지털 콘텐츠 또는 디지털 서비스를 구매하거나 제공받는 소비자의 권리를 확립한다. 이 지침은 게임 내 아이템, 가상 상품 및 디지털 콘텐츠 구독에 적용된다:
@@ -127,6 +138,11 @@ lastUpdated: "2026-03-11"
 ### 유럽사법재판소 -- UsedSoft와 디지털 소진
 
 UsedSoft GmbH v. Oracle International Corp. (Case C-128/11, CJEU Judgment of July 3, 2012)에서, 유럽사법재판소는 소진 원칙이 온라인으로 다운로드된 소프트웨어에 적용되어, 구매자가 합법적으로 취득한 소프트웨어 라이선스를 재판매할 수 있다고 판시하였다. 그러나 Tom Kabinet (Case C-263/18, 2019)에서, 재판소는 소진이 전자책에는 적용되지 않는다고 판시하여, UsedSoft 원칙을 제한하였다. 디지털 소진이 가상 아이템에 적용되는 범위는 아직 해결되지 않은 상태이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>2012년 UsedSoft v. Oracle 사건을 선고한 룩셈부르크의 유럽연합 사법재판소.<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

@@ -4,7 +4,8 @@ name: "밀수: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "관세법", "무역법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Cigarette_smuggling_with_a_book.JPG/1280px-Cigarette_smuggling_with_a_book.JPG"
+imageCredit: "High Contrast, <a href=\"https://commons.wikimedia.org/wiki/File:Cigarette_smuggling_with_a_book.JPG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Smuggling"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 대한민국의 밀수 관련 법률은 관세법에 기반하며, 주요 형사 조항은 제269조부터 제271조에 규정되어 있다. 이 법은 물품 밀수(제269~270조)와 관세 포탈(제270조)을 구분하며, 마약 밀수는 실질적으로 더 가혹한 마약류관리법의 적용을 받는다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/2025-10-22_06.09.10_Incheon_Airport_Regional_Customs.jpg/1280px-2025-10-22_06.09.10_Incheon_Airport_Regional_Customs.jpg" alt="인천공항세관. 밀수는 관세법에 따라 처벌된다." loading="lazy" />
+<figcaption>인천공항세관. 밀수는 관세법에 따라 처벌된다.<span class="credit">Choikwangmo25, <a href="https://commons.wikimedia.org/wiki/File:2025-10-22_06.09.10_Incheon_Airport_Regional_Customs.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 **제269조 -- 물품 밀수:** 제269조 제1항은 관세법 제241조에 따른 수입신고를 하지 않고 물품을 수입하는 행위를 금지한다. 제269조 제2항은 적법한 통관 절차를 거치지 않고 물품을 수입한 자에 대해 5년 이하의 징역 또는 관세액 또는 해당 물품 원가의 10배 이하의 벌금(둘 중 낮은 금액)에 처한다고 규정한다.
 
@@ -67,6 +73,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 미국은 관세법, 형법, 이민법 및 물질별 특별법에 걸친 상호 연결된 연방 법률 체계를 통해 밀수를 다룬다. 주요 조항에는 18 U.S.C. Section 545(물품 밀수), 18 U.S.C. Section 554(미국으로부터의 물품 밀수), 19 U.S.C. Section 1595a(관세 몰수), 8 U.S.C. Section 1324(외국인 밀수)가 포함된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Processing_at_the_San_Ysidro_Port_of_Entry_%2846030740341%29.jpg/1280px-Processing_at_the_San_Ysidro_Port_of_Entry_%2846030740341%29.jpg" alt="멕시코 국경 샌이시드로 입국항의 미국 세관국경보호청(CBP) 요원들." loading="lazy" />
+<figcaption>멕시코 국경 샌이시드로 입국항의 미국 세관국경보호청(CBP) 요원들.<span class="credit">CBP Photography, <a href="https://commons.wikimedia.org/wiki/File:Processing_at_the_San_Ysidro_Port_of_Entry_(46030740341).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **18 U.S.C. Section 545 -- 미국으로의 물품 밀수:** 이 법률은 신고되었어야 할 물품을 고의로 밀수하거나 은밀히 반입하는 행위, 법률에 반하여 상품을 수입하는 행위, 수입 후 그러한 상품을 수령, 은닉, 구매, 판매 또는 운송, 은닉 또는 판매를 용이하게 하는 행위를 범죄화한다. 유죄 판결 시 최대 20년의 징역 및/또는 벌금이 부과되며, 회수된 상품의 몰수가 수반된다.
 
@@ -109,6 +120,11 @@ lastUpdated: "2026-03-11"
 
 독일의 밀수 관련 법률은 조세기본법(Abgabenordnung, AO)에 기반하며, 밀수를 세금 및 관세 범죄의 일종으로 다룬다. 주요 조항은 제370조(세금/관세 포탈), 제372조(금지 위반), 제373조(직업적, 폭력적 또는 조직적 밀수) 및 제374조(관세 장물)이다. 체류법(Aufenthaltsgesetz, AufenthG)의 추가 조항이 인신 밀수를 다룬다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/81/Bundesarchiv_Bild_183-25607-0001%2C_Grenzkontrollpunkt_Marienborn%2C_Zollkontrolle.jpg" alt="마리엔보른 국경 검문소의 세관 검사 장면(독일 연방기록원 사진)." loading="lazy" />
+<figcaption>마리엔보른 국경 검문소의 세관 검사 장면(독일 연방기록원 사진).<span class="credit">Peter Heinz Junge, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-25607-0001,_Grenzkontrollpunkt_Marienborn,_Zollkontrolle.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **제370조 AO -- 관세 포탈(Steuerhinterziehung):** 독일 관세 형법의 기초 범죄인 제370조는 허위 정보 제공, 관세 대상 물품의 미신고 또는 그 밖의 방법으로 국가의 적법한 관세 수입을 탈루하는 행위를 범죄화한다. 기본 형량은 5년 이하의 징역 또는 벌금이다. 특히 중대한 경우 -- 5만 유로를 초과하는 포탈 또는 공무원이 그 직위를 이용한 경우 등 -- 형량은 6개월에서 10년의 징역으로 가중된다.
 
 **제372조 AO -- 금지 위반(Bannbruch):** 이 조항은 관세가 포탈되었는지 여부와 관계없이 법적 금지 또는 제한을 위반하여 물품을 수출입하는 행위를 범죄화한다. 수출입 금지, 허가 요건 또는 쿼터 제한의 대상이 되는 물품에 적용된다.
@@ -146,6 +162,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 EU의 밀수 방지 법적 구조는 두 가지 차원에서 운영된다: 회원국 형법을 조화시키는 EU 입법과 집행 조치를 제약하는 유럽인권협약(ECHR) 판례법이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Frontex_HQ_Warsaw_Spire_office_complex_Warsaw.jpg/1280px-Frontex_HQ_Warsaw_Spire_office_complex_Warsaw.jpg" alt="바르샤바의 유럽국경해안경비청(Frontex) 본부." loading="lazy" />
+<figcaption>바르샤바의 유럽국경해안경비청(Frontex) 본부.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Frontex_HQ_Warsaw_Spire_office_complex_Warsaw.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Directive 2002/90/EC -- 비인가 입국, 경유 및 체류 조력의 정의:** 이 지침은 모든 EU 회원국에 이민법을 위반하여 회원국으로의 비인가 입국 또는 경유를 의도적으로 조력하는 행위와 재정적 이득을 위한 비인가 체류의 조력을 범죄화할 것을 요구한다. 중요하게도, 입국 또는 경유(체류는 아님)의 조력 시 인도주의적 지원을 형사책임에서 면제하는 것을 허용하되 요구하지는 않는다.
 

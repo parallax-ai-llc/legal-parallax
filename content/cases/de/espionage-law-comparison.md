@@ -4,7 +4,8 @@ name: "Spionage: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Strafrecht", "Nationale Sicherheit", "Nachrichtendienstrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1280px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg"
+imageCredit: "ajay_suresh, <a href=\"https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Espionage"
 lastUpdated: "2026-03-11"
@@ -104,6 +105,11 @@ Die Vereinigten Staaten verfolgen Spionage hauptsächlich nach dem Espionage Act
 
 **Julius und Ethel Rosenberg (1951-1953):** Die Rosenbergs wurden wegen Verschwörung zur Spionage verurteilt, weil sie Geheimnisse zur Atombombe an die Sowjetunion weitergaben. Sie wurden gemäß Section 2 des Espionage Act zum Tode verurteilt und am 19. Juni 1953 hingerichtet -- die ersten amerikanischen Zivilisten, die in Friedenszeiten wegen Spionage hingerichtet wurden. Der Fall bleibt höchst umstritten; spätere Beweise bestätigten Julius' Beteiligung, warfen jedoch Zweifel am Ausmaß von Ethels Rolle auf.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Julius_and_Ethel_Rosenberg_NYWTS.jpg/1280px-Julius_and_Ethel_Rosenberg_NYWTS.jpg" alt="Julius und Ethel Rosenberg nach ihrer Verurteilung nach dem Espionage Act 1951." loading="lazy" />
+<figcaption>Julius und Ethel Rosenberg nach ihrer Verurteilung nach dem Espionage Act 1951.<span class="credit">Roger Higgins, photographer from "New York World-Telegram and the Sun", <a href="https://commons.wikimedia.org/wiki/File:Julius_and_Ethel_Rosenberg_NYWTS.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Jonathan Pollard (1985-2015):** Ein ehemaliger Geheimdienstanalyst der US Navy, bekannte sich Pollard zu einem Anklagepunkt der Verschwörung zur Übergabe von Verteidigungsinformationen an eine fremde Regierung (Israel) gemäß 18 U.S.C. Section 794(c) schuldig. Trotz der Verständigungsvereinbarung wurde er 1987 zu lebenslanger Haft verurteilt. Nach 30 Jahren wurde Pollard im November 2015 auf Bewährung freigelassen und zog 2020 nach Israel.
 
 **Aldrich Ames (1994):** Ein langjähriger CIA-Spionageabwehroffizier, spionierte Ames von 1985 bis 1994 für die Sowjetunion und Russland und kompromittierte mehr als 100 Geheimdienstoperationen und verursachte direkt die Hinrichtung von mindestens zehn CIA-Quellen. Er bekannte sich der Verschwörung zur Spionage schuldig und wurde zu lebenslanger Haft ohne Möglichkeit der Bewährung verurteilt.
@@ -112,7 +118,17 @@ Die Vereinigten Staaten verfolgen Spionage hauptsächlich nach dem Espionage Act
 
 **Chelsea Manning (2010-2017):** Eine US-Army-Geheimdienstanalystin, wurde Manning 2013 mehrerer Verstöße gegen den Espionage Act (Section 793(e)) verurteilt, weil sie etwa 750.000 geheime militärische und diplomatische Dokumente an WikiLeaks übermittelt hatte. Manning wurde zu 35 Jahren verurteilt, erhielt jedoch im Januar 2017 von Präsident Obama eine Begnadigung, nachdem sie etwa sieben Jahre verbüßt hatte.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Chelsea_Manning.jpg/1280px-Chelsea_Manning.jpg" alt="Chelsea Manning, 2013 nach dem Espionage Act verurteilt." loading="lazy" />
+<figcaption>Chelsea Manning, 2013 nach dem Espionage Act verurteilt.<span class="credit">Mattia Luigi Nappi, <a href="https://commons.wikimedia.org/wiki/File:Chelsea_Manning.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Edward Snowden (2013-heute):** Ein ehemaliger NSA-Auftragnehmer, wurde Snowden 2013 nach 18 U.S.C. Sections 793(d) und 798(a)(3) angeklagt, weil er geheime NSA-Überwachungsprogramme an Journalisten preisgab. Snowden verließ die Vereinigten Staaten vor Erhebung der Anklage und erhielt 2022 die russische Staatsbürgerschaft. Sein Fall entfachte erneut die Debatte über das Fehlen einer Verteidigung im öffentlichen Interesse nach dem Espionage Act.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Edward_Snowden-2.jpg" alt="Edward Snowden, 2013 nach dem Espionage Act angeklagt." loading="lazy" />
+<figcaption>Edward Snowden, 2013 nach dem Espionage Act angeklagt.<span class="credit">Laura Poitras / Praxis Films, <a href="https://commons.wikimedia.org/wiki/File:Edward_Snowden-2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### Lücke bei der Whistleblower-Verteidigung
 
@@ -158,6 +174,11 @@ Das Bundesamt für Verfassungsschutz (BfV) ist für die innerdeutsche Spionageab
 
 **Heinz Felfe (1961):** Ein hochrangiger BND-Offizier, der über ein Jahrzehnt als sowjetischer KGB-Agent diente, kompromittierte Felfe die Identitäten von mehr als 100 CIA-Agenten, die hinter dem Eisernen Vorhang operierten. Er wurde wegen Landesverrats nach § 94 StGB verurteilt und zu 14 Jahren Haft verurteilt. Felfe wurde nach sechs Jahren in einem Gefangenenaustausch 1969 freigelassen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="Das Erbgroßherzogliche Palais in Karlsruhe, Sitz des Bundesgerichtshofs." loading="lazy" />
+<figcaption>Das Erbgroßherzogliche Palais in Karlsruhe, Sitz des Bundesgerichtshofs.<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **Gabriele Gast (1990):** Eine leitende BND-Analystin, wurde Gast nach der Wiedervereinigung als langjährige Agentin der ostdeutschen Hauptverwaltung Aufklärung (HVA) enttarnt. Verurteilt nach § 99 StGB, erhielt sie eine Bewährungsstrafe von sechs Jahren und neun Monaten -- ein relativ mildes Ergebnis, das teilweise dem politischen Kontext der Versöhnung mit ehemaligen ostdeutschen Agenten nach der Wiedervereinigung zugeschrieben wird.
 
 **Carsten L. (2022-heute):** Ein BND-Mitarbeiter, der im Dezember 2022 unter dem Verdacht festgenommen wurde, geheime Dokumente aus dem BND-Hauptquartier an den russischen Föderalen Sicherheitsdienst (FSB) weitergegeben zu haben. Die Staatsanwaltschaft warf Carsten L. vor, etwa 450.000 Euro im Austausch für die Geheimdienstinformationen erhalten zu haben. Die deutsche Staatsanwaltschaft forderte eine achtjährige Haftstrafe nach § 94 StGB. Der Fall unterstrich die erneute russische Spionagetätigkeit gegen Deutschland im Kontext des Krieges in der Ukraine.
@@ -189,6 +210,11 @@ Die Schnittstelle zwischen Spionagerecht und Meinungsfreiheit entsteht, wenn Per
 ### Wegweisende EGMR-Rechtsprechung
 
 **Roman Sacharow gegen Russland (2015) [Beschwerde-Nr. 47143/06]:**
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte." loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Die Große Kammer entschied einstimmig, dass die russische Überwachungsgesetzgebung -- insbesondere das SORM-System, das die direkte Abhörung mobiler Kommunikation durch Sicherheitsdienste ermöglicht -- gegen Artikel 8 verstößt. Der Gerichtshof stellte fest: Die Kommunikationsüberwachung war für eine übermäßig breite Palette von Straftaten zulässig; die Behörden übten "ein nahezu unbegrenztes Maß an Ermessen" aus; Kriterien für die Einleitung, Begrenzung und Beendigung der Überwachung waren unzureichend definiert; und Aufsichtsmechanismen und Rechtsbehelfe waren wirkungslos. Die Entscheidung legte fest, dass geheime Überwachungsregime "End-to-End"-Schutzmechanismen in jeder Phase des Überwachungsprozesses bieten müssen.
 

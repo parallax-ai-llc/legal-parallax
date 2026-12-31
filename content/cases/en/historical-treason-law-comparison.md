@@ -4,7 +4,8 @@ name: "Treason and Lèse-Majesté: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Constitutional Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Gunpowder_Plot_conspirators.jpg/1280px-Gunpowder_Plot_conspirators.jpg"
+imageCredit: "Crispijn van de Passe the Elder, <a href=\"https://commons.wikimedia.org/wiki/File:Gunpowder_Plot_conspirators.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treason"
 lastUpdated: "2026-03-16"
@@ -76,6 +77,11 @@ Under the Principate and Dominate, maiestas was progressively expanded to cover 
 - Disabilities on the condemned's children -- children of those convicted of maiestas were barred from holding office or receiving inheritances (Theodosius, C. 9.14)
 
 **Post-Mortem Prosecution:** Uniquely, maiestas could be prosecuted even after the accused's death. The estate could be confiscated and the memory of the deceased condemned. This feature made maiestas a particularly dangerous charge, as it could be leveled against political rivals at any time.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Tarragona_Museum_Bust_Tiberius.jpg/1280px-Tarragona_Museum_Bust_Tiberius.jpg" alt="Bust of Emperor Tiberius, under whom maiestas prosecutions multiplied (National Archaeological Museum of Tarragona)." loading="lazy" />
+<figcaption>Bust of Emperor Tiberius, under whom maiestas prosecutions multiplied (National Archaeological Museum of Tarragona).<span class="credit">Ad Meskens, <a href="https://commons.wikimedia.org/wiki/File:Tarragona_Museum_Bust_Tiberius.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## East Asian Law
 
@@ -172,6 +178,11 @@ The Statute of 25 Edward III, stat. 5, c. 2 (the Statute of Treasons) is one of 
 7. **Killing the chancellor, treasurer, or any justice while in their places doing their offices.**
 
 **Petit Treason:** The statute also defined petit treason: killing one's lord (a servant killing his master), a wife killing her husband, or a clergyman killing his prelate. The penalty for women convicted of petit treason was burning at stake (abolished 1790).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/London%2C_Tower_of_London%2C_Traitors%27_Gate_--_2016_--_4652.jpg/1280px-London%2C_Tower_of_London%2C_Traitors%27_Gate_--_2016_--_4652.jpg" alt="Traitors' Gate at the Tower of London, through which many accused of treason were brought." loading="lazy" />
+<figcaption>Traitors' Gate at the Tower of London, through which many accused of treason were brought.<span class="credit">Dietmar Rabich, <a href="https://commons.wikimedia.org/wiki/File:London,_Tower_of_London,_Traitors%27_Gate_--_2016_--_4652.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Subsequent Development
 

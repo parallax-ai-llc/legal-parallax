@@ -4,7 +4,8 @@ name: "Journalist Source Protection: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Media Law", "Freedom of Expression", "Privacy Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Spiegel-Aff%C3%A4re_Demonstranten_vor_Untersuchungsgef%C3%A4ngnis.jpg/1280px-Spiegel-Aff%C3%A4re_Demonstranten_vor_Untersuchungsgef%C3%A4ngnis.jpg"
+imageCredit: "Fritz Peyer, <a href=\"https://commons.wikimedia.org/wiki/File:Spiegel-Aff%C3%A4re_Demonstranten_vor_Untersuchungsgef%C3%A4ngnis.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Protection_of_sources"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Journalist source protection -- the legal privilege or right of journalists to r
 South Korea's journalist source protection rests primarily on constitutional interpretation rather than explicit statutory provision. Article 21 of the Constitution guarantees freedom of speech and press, and the Supreme Court (대법원) has derived a limited journalistic privilege from this provision.
 
 **Supreme Court Decision 99Mo26 (1999):** The Supreme Court recognized that journalists have a qualified right to refuse disclosure of confidential sources, holding that compelled disclosure requires consideration of the public interest in the information sought, the availability of alternative sources, and the potential chilling effect on press freedom. However, the Court stopped short of establishing an absolute privilege.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea building in Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seoul. Korean law has no general statutory journalist's privilege, leaving source protection to case law and the press statutes.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### National Security Constraints
 
@@ -65,6 +71,11 @@ The Korean Journalists Association (한국기자협회) and Reporters Without Bo
 | Qualified statutory privilege | Most states | Source protected unless party demonstrates compelling need |
 | Judicial recognition only | Several states | Common law qualified privilege recognized by courts |
 | No protection | Wyoming (as of 2026) | No shield law or recognized privilege |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="United States Supreme Court building" loading="lazy" />
+<figcaption>The U.S. Supreme Court, which held in Branzburg v. Hayes (1972) that the First Amendment does not exempt reporters from grand jury subpoenas.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Privacy Protection Act (1980)
 
@@ -102,6 +113,11 @@ The Spiegel Affair (Spiegel-Affäre) of October 1962 was the defining event for 
 
 The public outcry was massive -- the largest press freedom crisis in the Federal Republic's history. Strauß was forced to resign, and the Federal Constitutional Court subsequently reinforced press freedom protections. The affair is widely regarded as a turning point that established the practical limits of government power over the press in Germany.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/26/Augstein%2CRudolf_1985_Hamburg.jpg" alt="Rudolf Augstein, publisher of Der Spiegel, in 1985" loading="lazy" />
+<figcaption>Rudolf Augstein, founder and publisher of Der Spiegel, who was jailed for over three months during the 1962 Spiegel Affair.<span class="credit">GFHund, <a href="https://commons.wikimedia.org/wiki/File:Augstein,Rudolf_1985_Hamburg.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### Cicero Decision (BVerfGE 117, 244 (2007))
 
 The Federal Constitutional Court's landmark decision concerned the search of the offices and home of journalist Bruno Schirra, who had published classified information from the Federal Criminal Police Office (BKA) in Cicero magazine. The Court held:
@@ -110,6 +126,11 @@ The Federal Constitutional Court's landmark decision concerned the search of the
 - Source protection is essential to the functioning of a free press and therefore enjoys strong constitutional protection
 - Searches targeting journalistic materials are permissible only if the journalist is personally suspected of a serious criminal offense, not merely because they received leaked information
 - The investigation of a leak does not justify overriding the journalist's constitutional right to protect sources
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Constitutional Court in Karlsruhe, which ruled in the Cicero decision (2007) that searches of newsrooms aimed at identifying sources violate press freedom.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Penalties for Violating Source Protection
 
@@ -130,6 +151,11 @@ There is no specific criminal penalty for violating journalist source protection
 **Tillack v. Belgium (Application No. 20477/05, Judgment of November 27, 2007):** The Court found that Belgian authorities' search of a journalist's home and office to identify the source of leaked EU anti-fraud office (OLAF) documents violated Article 10, even though the search was conducted in the context of a criminal investigation.
 
 **Big Brother Watch v. United Kingdom (Application Nos. 58170/13, 62322/14, 24960/15, Grand Chamber Judgment of May 25, 2021):** The Grand Chamber addressed mass surveillance programs and found that the UK's bulk interception regime violated Article 10 because it lacked sufficient safeguards to protect journalistic source confidentiality in the context of signals intelligence.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>A courtroom of the European Court of Human Rights, which recognized source protection as a basic condition of press freedom in Goodwin v. United Kingdom (1996).<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### Council of Europe Recommendation
 

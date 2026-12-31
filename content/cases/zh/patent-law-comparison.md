@@ -4,7 +4,8 @@ name: "专利法：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["知识产权", "技术法", "创新政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Drawing_of_the_Incandescent_Light_Bulb_by_Thomas_Edison%2C_01-27-1880_%28Page_1_of_2%29_%285286032634%29.jpg/1280px-Drawing_of_the_Incandescent_Light_Bulb_by_Thomas_Edison%2C_01-27-1880_%28Page_1_of_2%29_%285286032634%29.jpg"
+imageCredit: "The U.S. National Archives, <a href=\"https://commons.wikimedia.org/wiki/File:Drawing_of_the_Incandescent_Light_Bulb_by_Thomas_Edison,_01-27-1880_(Page_1_of_2)_(5286032634).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Patent"
 lastUpdated: "2026-03-11"
@@ -62,11 +63,21 @@ KIPO对专利申请进行实质审查，从请求审查到首次审查意见通�
 
 美国专利制度由宪法第一条第八款第八项授权（"促进科学和实用艺术的进步"），提供了世界上最广泛、诉讼最频繁的专利框架之一。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Usptojamesmadisonbuildingsouthside.jpg/1280px-Usptojamesmadisonbuildingsouthside.jpg" alt="美国专利商标局(USPTO)总部——弗吉尼亚州亚历山德里亚的詹姆斯·麦迪逊大楼。" loading="lazy" />
+<figcaption>美国专利商标局(USPTO)总部——弗吉尼亚州亚历山德里亚的詹姆斯·麦迪逊大楼。<span class="credit">Coolcaesar, <a href="https://commons.wikimedia.org/wiki/File:Usptojamesmadisonbuildingsouthside.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **35 U.S.C.——《专利法》：** 该专利法规定了可专利性要求、审查程序、专利权和执行机制。America Invents Act（AIA, Pub. L. 112-29，2011年9月16日签署）是自1952年《专利法》以来最重大的改革，将先发明制转变为先发明人申请制，创设了双方复审（IPR）等行政有效性质疑程序，并取消了冲突程序。
 
 ### 主题适格性（Section 101）
 
 最高法院在Alice Corp. v. CLS Bank International, 573 U.S. 208 (2014)一案中确立了Section 101下专利适格性的两步测试法：（1）确定专利权利要求是否指向不可专利的概念（抽象概念、自然法则或自然现象）；（2）如是，确定权利要求的各要素，单独或作为有序组合，是否将权利要求的性质转化为可专利的应用。Alice案大幅限制了软件和商业方法专利，导致持续的不确定性和大量诉讼。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="位于华盛顿特区的美国联邦最高法院大楼。" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦最高法院大楼。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 双方复审（IPR）
 
@@ -90,6 +101,11 @@ AIA创设了专利审判和上诉委员会（PTAB）以进行双方复审程序�
 
 德国独特的分离制度将侵权诉讼和有效性诉讼分开进行：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/2012-07-18-Bundespatentgericht-24.jpg/1280px-2012-07-18-Bundespatentgericht-24.jpg" alt="负责专利无效诉讼的慕尼黑德国联邦专利法院。" loading="lazy" />
+<figcaption>负责专利无效诉讼的慕尼黑德国联邦专利法院。<span class="credit">Tobias Klenze, <a href="https://commons.wikimedia.org/wiki/File:2012-07-18-Bundespatentgericht-24.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **侵权法院（Verletzungsgerichte）：** 民事法院——主要是曼海姆、杜塞尔多夫和慕尼黑的地方法院（Landgerichte）——审理专利侵权案件。这些法院不能宣告专利无效，但可以在等待并行有效性质疑结果的期间中止侵权诉讼。曼海姆和杜塞尔多夫法院已发展出特别的专业能力，吸引了不成比例的欧洲专利诉讼份额。
 
 **联邦专利法院（Bundespatentgericht）：** 位于慕尼黑的联邦专利法院对专利有效性质疑（Nichtigkeitsklagen）拥有专属管辖权。该法院拥有具有技术资质的法官（包括具有科学或工程背景的法官），对有效性问题进行深入审查。裁决可上诉至联邦最高法院（Bundesgerichtshof）。
@@ -111,6 +127,11 @@ AIA创设了专利审判和上诉委员会（PTAB）以进行双方复审程序�
 ### 《欧洲专利公约》（EPC）
 
 《欧洲专利公约》于1973年10月5日签署，2000年进行了实质性修订（EPC 2000），设立了欧洲专利组织和欧洲专利局（EPO）。EPC规定通过向EPO提交单一申请进行集中式专利审查和授权，授权后在指定缔约国产生一组国家专利。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/20230410_European_Patent_Office_Munich.jpg/1280px-20230410_European_Patent_Office_Munich.jpg" alt="位于慕尼黑的欧洲专利局总部。" loading="lazy" />
+<figcaption>位于慕尼黑的欧洲专利局总部。<span class="credit">Flocci Nivis, <a href="https://commons.wikimedia.org/wiki/File:20230410_European_Patent_Office_Munich.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **可专利性（第52-57条）：** 第52条第1款规定，欧洲专利应授予所有技术领域中具有新颖性、包含创造性步骤且具有工业实用性的发明。第52条第2-3款将发现、科学理论、数学方法、美学创作、计算机程序和信息展示排除在可专利性之外（以其仅涉及"本身"为限）。
 

@@ -4,7 +4,8 @@ name: "領土紛争：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["国際法", "主権", "地政学法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/22/Dokdo_Island.jpg"
+imageCredit: "Morales9199, <a href=\"https://commons.wikimedia.org/wiki/File:Dokdo_Island.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Territorial_dispute"
 lastUpdated: "2026-03-11"
@@ -73,6 +74,11 @@ lastUpdated: "2026-03-11"
 
 **プエルトリコ：** 最も重要な現在進行中の領土の地位の問題。プエルトリコは複数回の地位住民投票（1967年、1993年、1998年、2012年、2017年、2020年）を実施しており、2020年の住民投票では52.5％が州昇格を支持した。プエルトリコ地位法案は2022年に連邦議会に提出されたが、成立しなかった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Puerto_Rico_Capitol.JPG/1280px-Puerto_Rico_Capitol.JPG" alt="サンフアンのプエルトリコ議会議事堂" loading="lazy" />
+<figcaption>サンフアンのプエルトリコ議会議事堂。未編入領域という地位は島嶼事件判決に由来する。<span class="credit">User:Mtmelendez, <a href="https://commons.wikimedia.org/wiki/File:Puerto_Rico_Capitol.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 海洋境界
 
 米国はUNCLOSを批准していないが、大部分の規定を慣習国際法を反映するものとして承認している。米国は多くの国との海洋境界紛争を二国間条約を通じて解決し、カナダ、メキシコ、キューバ、ロシア、その他の国との海洋境界を画定してきた。
@@ -101,6 +107,11 @@ lastUpdated: "2026-03-11"
 
 ドイツ・ポーランド国境条約（Deutsch-polnischer Grenzvertrag）は1990年11月14日に署名され、オーデル＝ナイセ線をドイツとポーランドの間の恒久的国境として確認した。この条約は欧州の戦後で最も論争の多い領土問題の一つを解決し、ドイツはオーデル＝ナイセ線以東の領土（シレジア、ポメラニア、東プロイセン）に対する主張を最終的に放棄した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/79/Oder-Neisse_line_between_Germany_and_Poland.jpg" alt="ドイツとポーランドの国境オーデル川" loading="lazy" />
+<figcaption>1990年の条約で独ポ国境として確定したオーデル・ナイセ線のオーデル川。<span class="credit">Christoph Lingg, <a href="https://commons.wikimedia.org/wiki/File:Oder-Neisse_line_between_Germany_and_Poland.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/de/">CC BY-SA 2.0 de</a></span></figcaption>
+</figure>
+
 ### ザール問題
 
 第二次世界大戦後にフランスが統治していたザール保護領は、1955年の住民投票でザール住民が自律的な欧州の地位を否決した後、1957年1月1日に連邦共和国に再編入された。これが再統一前のドイツに関する最後の領土変更であった。
@@ -119,6 +130,11 @@ lastUpdated: "2026-03-11"
 ### 国際司法裁判所
 
 ICJは多数の領土紛争を裁定し、国際法の基本原則を確立してきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Friedenspalast_Den_Haag_(100MP).jpg/1280px-Friedenspalast_Den_Haag_(100MP).jpg" alt="国際司法裁判所が置かれるハーグの平和宮" loading="lazy" />
+<figcaption>国際司法裁判所が置かれるハーグの平和宮<span class="credit">Thomas Wolf, www.foto-tw.de, <a href="https://commons.wikimedia.org/wiki/File:Friedenspalast_Den_Haag_(100MP).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 **Sovereignty over Pedra Branca/Pulau Batu Puteh（マレーシア/シンガポール、2008年）：** 裁判所は元来の権原、実効的支配（effectivités）、および黙認の原則を適用して競合する主張を解決した。
 

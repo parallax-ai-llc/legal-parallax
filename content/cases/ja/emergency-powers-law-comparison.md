@@ -4,7 +4,8 @@ name: "緊急権限：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["憲法", "国家安全保障", "市民的自由"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg"
+imageCredit: "Alain Seguin at Flickr, from Ottawa, Canada, <a href=\"https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/State_of_emergency"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ Article 77(3)は非常戒厳（비상계엄）と警備戒厳（경비계엄）�
 
 2024年12月3日、尹錫悦大統領は「反国家勢力」の脅威を理由に非常戒厳を宣布した。軍隊が国会および中央選挙管理委員会に展開された。しかし、国会は招集され、Article 77(5)に基づく憲法上の権限を行使して190対0で戒厳の解除を要求する決議を可決した。尹大統領は宣布から約6時間後に戒厳を解除した。この事件は2024年12月14日の国会による尹大統領の弾劾訴追、およびその後の逮捕につながった。憲法裁判所は2026年初頭の時点で弾劾を審理中である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/2024%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EA%B3%84%EC%97%84_%EB%B0%98%EB%8C%80_%EC%8B%9C%EC%9C%84%EB%8C%80_%EA%B9%83%EB%B0%9C.jpg/1280px-2024%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EA%B3%84%EC%97%84_%EB%B0%98%EB%8C%80_%EC%8B%9C%EC%9C%84%EB%8C%80_%EA%B9%83%EB%B0%9C.jpg" alt="2024年12月の非常戒厳宣布に反対するソウルの集会の旗。" loading="lazy" />
+<figcaption>2024年12月の非常戒厳宣布に反対するソウルの集会の旗。<span class="credit">Hashflu, <a href="https://commons.wikimedia.org/wiki/File:2024%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EA%B3%84%EC%97%84_%EB%B0%98%EB%8C%80_%EC%8B%9C%EC%9C%84%EB%8C%80_%EA%B9%83%EB%B0%9C.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### 法的枠組み
@@ -68,6 +74,11 @@ Article 77(3)は非常戒厳（비상계엄）と警備戒厳（경비계엄）�
 ### ヤングスタウン判決の枠組み
 
 **Youngstown Sheet & Tube Co. v. Sawyer, 343 U.S. 579 (1952)：** 朝鮮戦争中のトルーマン大統領による鉄鋼工場の接収が違憲と判断された。ジャクソン裁判官の補足意見が三層構造を確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の米国連邦最高裁判所。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | カテゴリー | 状況 | 大統領権限 |
 |----------|------|-----------|
@@ -110,6 +121,11 @@ Insurrection Actは、州議会または州知事の要請がある場合、連�
 
 基本法の緊急権限に対する抑制的なアプローチは、ワイマール憲法Article 48の濫用への直接的な対応であった。同条はライヒ大統領に、基本的権利の停止を含む、公の安全と秩序を回復するために必要な措置を講じることを認めていた。ヒンデンブルク大統領は1919年から1933年の間にArticle 48を約250回発動し、ライヒスタークを迂回して1933年3月23日のナチスの全権委任法への道を開くために使用された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Offizielle_Postkarte_Weimarer_Nationalversammlung.jpg" alt="第48条を含む憲法を採択した1919年ヴァイマル国民議会の公式絵葉書。" loading="lazy" />
+<figcaption>第48条を含む憲法を採択した1919年ヴァイマル国民議会の公式絵葉書。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Offizielle_Postkarte_Weimarer_Nationalversammlung.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### COVID-19緊急措置
 
 ドイツのCOVID-19への対応は、新たな文脈で緊急権限の枠組みを試した。基本法に基づく正式な非常事態を宣言する代わりに、政府は感染症予防法（Infektionsschutzgesetz, IfSG）に依拠し、同法はパンデミック制限の法的根拠を提供するため複数回改正された。連邦憲法裁判所は2021年11月の決定（1 BvR 781/21）において、夜間外出禁止令および接触制限を含む連邦緊急ブレーキ（Bundesnotbremse）措置を支持した。
@@ -125,6 +141,11 @@ Article 15(2)は以下からの逸脱を禁止している：Article 2（生命�
 ### ECHRの判例法
 
 **Lawless v. Ireland (No. 3) (Application No. 332/57, 1961)：** 裁判所の最初の逸脱事件であり、IRAメンバーの裁判なき拘束に対するアイルランドの逸脱を支持し、「国民の生存を脅かす公の緊急事態」は全人口に影響する現実のまたは差し迫った例外的危機であり、共同体の組織化された生活に対する脅威を構成する必要があると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれるストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれるストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Ireland v. United Kingdom (Application No. 5310/71, 1978)：** 北アイルランド紛争中の英国の逸脱を扱い、尋問の「5つの技法」は非人道的かつ品位を傷つける取扱い（Article 3）に該当するが拷問には該当しないと認定した。重要なことに、裁判所はArticle 3が非逸脱的であることを確認した。
 

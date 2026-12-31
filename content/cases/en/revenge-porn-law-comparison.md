@@ -4,7 +4,8 @@ name: "Non-Consensual Intimate Images: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Privacy Law", "Digital Crime"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Main_conference_room_of_South_korean_national_assembly_building.JPG/1280px-Main_conference_room_of_South_korean_national_assembly_building.JPG"
+imageCredit: "Dmthoth, <a href=\"https://commons.wikimedia.org/wiki/File:Main_conference_room_of_South_korean_national_assembly_building.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Revenge_porn"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ Despite robust statutory provisions, enforcement remains a persistent challenge.
 
 The United States has addressed NCII through a patchwork of state criminal statutes and, as of 2025, federal legislation. Historically, there was no federal criminal law specifically targeting the non-consensual distribution of intimate images, though prosecutors occasionally relied on general statutes relating to cyberstalking (18 U.S.C. Section 2261A), extortion, or child exploitation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG" alt="The U.S. Capitol, where Congress passed the TAKE IT DOWN Act." loading="lazy" />
+<figcaption>The U.S. Capitol, where Congress passed the TAKE IT DOWN Act.<span class="credit">Martin Falbisoner, <a href="https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **TAKE IT DOWN Act (Signed May 19, 2025):** This landmark federal law -- the first to directly criminalize NCII at the federal level -- prohibits any person from knowingly publishing, without consent, intimate visual depictions of non-consenting adults or minors, including AI-generated deepfakes intended to cause harm. The Act also mandates that covered platforms (public websites and mobile applications) establish notice-and-takedown procedures, with a 48-hour window to investigate and remove flagged material after receiving a valid report. Failure to comply is treated as an unfair or deceptive practice under Section 18(a)(1)(B) of the Federal Trade Commission Act, subjecting platforms to FTC enforcement.
 
 **SHIELD Act (Reintroduced February 2025, Pending):** The Stopping Harmful Image Exploitation and Limiting Distribution Act, championed by Senator Amy Klobuchar and Senator John Cornyn, would establish broader federal criminal liability for distributing or threatening to distribute private intimate images, with enhanced penalties for offenses involving minors. The bill passed the Senate in 2024 but failed in the House; it was reintroduced in the 119th Congress.
@@ -124,6 +130,11 @@ Section 201a StGB protects the "most personal sphere of life" (hoechstpersoenlic
 - **Upskirting:** Following a 2020 legislative amendment, non-consensual photographing under clothing (upskirting) was explicitly criminalized under Section 184k StGB with penalties of up to two years' imprisonment.
 - **Deepfakes:** Section 201a StGB applies to manipulated images, including AI-generated intimate depictions, as the provision covers any recording that invades intimate privacy regardless of its method of creation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe.<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Civil Remedies
 
 Beyond criminal prosecution, victims in Germany may pursue civil remedies under the Buergerliches Gesetzbuch (BGB). Section 823 BGB provides a general tortious liability claim for violation of personal rights, while Section 1004 BGB (applied by analogy) enables injunctive relief to prevent further distribution. The right to one's own image (Recht am eigenen Bild), established under Sections 22-23 of the Kunsturhebergesetz (KunstUrhG), provides additional civil protection, requiring consent for any publication of a person's likeness.
@@ -138,6 +149,11 @@ German legal scholars and advocacy organizations have criticized the relatively 
 
 The European Court of Human Rights has addressed non-consensual intimate images under Article 8 of the Convention, which guarantees the right to respect for private and family life. The Court has progressively recognized that states bear positive obligations not only to refrain from interference with private life but also to take active measures to protect individuals from image-based sexual abuse by private actors.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **K.U. v. Finland (2008):** While not a revenge porn case per se, this foundational decision (Application no. 2872/02) established the principle that Article 8 requires states to ensure effective criminal law mechanisms to protect individuals against violations of personal integrity through digital means. The Court held that Finland had failed to provide adequate protection when a child's identity was used in a sexually suggestive online advertisement.
 
 **Buturuga v. Romania (2020):** In this landmark case (Application no. 56867/15), the Court examined whether Romanian authorities had fulfilled their positive obligations under Article 8 to protect a victim from online harassment involving the dissemination of intimate photographs by a former partner. The Court affirmed that the protection of Article 8 extended to image-based sexual abuse in the digital domain and that states must ensure effective investigation and prosecution of such conduct.
@@ -147,6 +163,11 @@ The European Court of Human Rights has addressed non-consensual intimate images 
 ### EU Directive 2024/1385 -- Violence Against Women and Domestic Violence
 
 Adopted on May 14, 2024, Directive (EU) 2024/1385 is the first binding EU-wide legislation to address image-based sexual abuse as a criminal offense. The Directive marks a watershed moment in EU criminal law, establishing minimum standards across all member states.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/European_Parliament_hemicycle.jpg/1280px-European_Parliament_hemicycle.jpg" alt="The European Parliament, which adopted Directive 2024/1385." loading="lazy" />
+<figcaption>The European Parliament, which adopted Directive 2024/1385.<span class="credit">European Parliament, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_hemicycle.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Key Provisions on NCII:**
 

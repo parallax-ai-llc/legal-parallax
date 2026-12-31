@@ -4,7 +4,8 @@ name: "Sports Doping: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Sports Law", "Criminal Law", "Public Health"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Berlinger_Bereg_Kit_doping_sampling_bottles_by_Augustas_Didzgalvis.jpg/1280px-Berlinger_Bereg_Kit_doping_sampling_bottles_by_Augustas_Didzgalvis.jpg"
+imageCredit: "Augustas Didžgalvis, <a href=\"https://commons.wikimedia.org/wiki/File:Berlinger_Bereg_Kit_doping_sampling_bottles_by_Augustas_Didzgalvis.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Doping_in_sport"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ Anti-doping regulation operates at the intersection of sports governance, crimin
 - Results management and sanctions
 - Education and prevention programs
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Park_Tae-hwan.jpg" alt="Swimmer Park Tae-hwan, who received an 18-month suspension in 2015 after a positive test." loading="lazy" />
+<figcaption>Swimmer Park Tae-hwan, who received an 18-month suspension in 2015 after a positive test.<span class="credit">LGEPR, <a href="https://commons.wikimedia.org/wiki/File:Park_Tae-hwan.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 The Act does not criminalize self-doping by athletes. Anti-doping rule violations result in administrative sanctions -- primarily competition bans -- imposed by sports federations in accordance with the WADA Code.
 
 **KADA (한국도핑방지위원회):** Established in 2006, KADA serves as South Korea's national anti-doping organization, conducting approximately 5,000-6,000 doping tests annually (in-competition and out-of-competition). KADA operates a WADA-accredited laboratory at the Korea Institute of Science and Technology (KIST) in Seoul.
@@ -56,6 +62,11 @@ KADA manages the therapeutic use exemption (TUE) process for Korean athletes, wh
 ### Legal Framework
 
 **USADA and Olympic Sports:** The United States Anti-Doping Agency, established in 2000, administers the anti-doping program for all Olympic and Paralympic sports in the United States under authority delegated by the U.S. Olympic & Paralympic Committee pursuant to the Ted Stevens Olympic and Amateur Sports Act (36 U.S.C. Sections 220501-220529). USADA conducts approximately 8,000-10,000 tests annually and operates one of the world's most aggressive out-of-competition testing programs.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Lance_Armstrong%2C_Tour_de_France_2009_n2.jpg/1280px-Lance_Armstrong%2C_Tour_de_France_2009_n2.jpg" alt="Lance Armstrong at the 2009 Tour de France; USADA stripped his titles in 2012." loading="lazy" />
+<figcaption>Lance Armstrong at the 2009 Tour de France; USADA stripped his titles in 2012.<span class="credit">Josh Hallett, <a href="https://commons.wikimedia.org/wiki/File:Lance_Armstrong,_Tour_de_France_2009_n2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **Rodchenkov Anti-Doping Act (21 U.S.C. Section 2401 et seq., 2020):** Named after Dr. Grigory Rodchenkov, the former director of Russia's WADA-accredited anti-doping laboratory who became a whistleblower exposing Russia's state-sponsored doping program, this federal criminal statute:
 - Criminalizes participation in a scheme involving the use of prohibited substances or methods "in connection with a major international sport competition" in which U.S. athletes, sponsors, or broadcasters participate
@@ -85,6 +96,11 @@ KADA manages the therapeutic use exemption (TUE) process for Korean athletes, wh
 ### Legal Framework
 
 **Anti-Doping Act (Anti-Doping-Gesetz, AntiDopG, 2015):** Germany's anti-doping statute is among the world's most comprehensive, uniquely criminalizing self-doping by elite athletes.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Claudia_Pechstein_%2808-12-2007%29.jpg/1280px-Claudia_Pechstein_%2808-12-2007%29.jpg" alt="Speed skater Claudia Pechstein, whose challenge to her doping ban reached the BGH and the BVerfG." loading="lazy" />
+<figcaption>Speed skater Claudia Pechstein, whose challenge to her doping ban reached the BGH and the BVerfG.<span class="credit">McSmit, <a href="https://commons.wikimedia.org/wiki/File:Claudia_Pechstein_(08-12-2007).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Key Provisions:**
 
@@ -126,6 +142,11 @@ The WADA Code (most recent version effective January 1, 2021) establishes harmon
 9. Complicity
 10. Prohibited association
 11. Acts by athletes or other persons to discourage reporting
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Court_of_Arbitration_for_Sport_-_Lausanne.jpg/1280px-Court_of_Arbitration_for_Sport_-_Lausanne.jpg" alt="The Court of Arbitration for Sport in Lausanne; Mutu and Pechstein v. Switzerland (2018) applied Article 6 to CAS proceedings." loading="lazy" />
+<figcaption>The Court of Arbitration for Sport in Lausanne; Mutu and Pechstein v. Switzerland (2018) applied Article 6 to CAS proceedings.<span class="credit">Fanny Schertzer, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Arbitration_for_Sport_-_Lausanne.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **Standard Sanctions:** First violation for presence/use: 4-year ban (if intentional) or 2-year ban (if not intentional). Specified substances (lower risk): reprimand to 2-year ban. Trafficking/administration: 4-year to lifetime ban.
 

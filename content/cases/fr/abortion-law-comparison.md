@@ -4,7 +4,8 @@ name: "Avortement : analyse juridique interjuridictionnelle"
 date: "2026-03-11"
 nationality: "Comparatif"
 occupation: ["Droit pénal", "Droits reproductifs", "Droit constitutionnel"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Protests_in_front_of_SCOTUS_after_Dobbs_-_2022-06-24.jpg/1280px-Protests_in_front_of_SCOTUS_after_Dobbs_-_2022-06-24.jpg"
+imageCredit: "John Brighenti, <a href=\"https://commons.wikimedia.org/wiki/File:Protests_in_front_of_SCOTUS_after_Dobbs_-_2022-06-24.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abortion_law"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ Le droit de l'avortement en Corée du Sud a connu une transformation fondamental
 - **Article 270 (Avortement par un médecin) :** Un médecin, une sage-femme, un pharmacien ou un professionnel médical similaire qui pratiquait un avortement avec le consentement de la femme encourrait un emprisonnement pouvant aller jusqu'à deux ans. De plus, la licence du professionnel médical pouvait être suspendue jusqu'à sept ans.
 
 La **Loi sur la santé maternelle et infantile** (모자보건법, 1973) prévoyait des exceptions limitées permettant l'avortement en cas de : (1) maladie héréditaire ou transmissible de l'un des parents ; (2) viol ou inceste ; (3) menace grave pour la santé de la mère ; et (4) grossesse juridiquement ou éthiquement injustifiable. En pratique, cependant, ces exceptions étaient interprétées de manière restrictive, et les avortements illégaux étaient répandus -- environ 169 000 par an selon les données gouvernementales (2011).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="La Cour constitutionnelle de Corée à Jongno-gu, Séoul." loading="lazy" />
+<figcaption>La Cour constitutionnelle de Corée à Jongno-gu, Séoul.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### Décision de la Cour constitutionnelle (2019)
 
@@ -73,6 +79,11 @@ L'histoire de l'avortement en Corée du Sud est étroitement liée à ses politi
 ### Cadre juridique
 
 Le paysage juridique de l'avortement aux États-Unis a été fondamentalement restructuré le **24 juin 2022**, lorsque la Cour suprême a rendu sa décision dans **Dobbs v. Jackson Women's Health Organization** (597 U.S. 215). Écrivant pour la majorité de 6 contre 3, le juge Samuel Alito a estimé que la Constitution ne confère pas de droit à l'avortement, annulant à la fois **Roe v. Wade** (410 U.S. 113, 1973) et **Planned Parenthood of Southeastern Pennsylvania v. Casey** (505 U.S. 833, 1992). La décision a renvoyé entièrement la réglementation de l'avortement au processus politique au niveau des États.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Protest_against_Supreme_Court_overturning_Roe_v_Wade_%2852048893903%29.jpg/1280px-Protest_against_Supreme_Court_overturning_Roe_v_Wade_%2852048893903%29.jpg" alt="Manifestation pour le droit à l’avortement à St. Paul (Minnesota) après l’annulation de Roe v. Wade par la Cour suprême en 2022." loading="lazy" />
+<figcaption>Manifestation pour le droit à l’avortement à St. Paul (Minnesota) après l’annulation de Roe v. Wade par la Cour suprême en 2022.<span class="credit">Fibonacci Blue from Minnesota, USA, <a href="https://commons.wikimedia.org/wiki/File:Protest_against_Supreme_Court_overturning_Roe_v_Wade_(52048893903).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### Cadre pré-Dobbs
 
@@ -120,6 +131,11 @@ Des recherches publiées en 2025 ont documenté des conséquences significatives
 ### Cadre juridique
 
 L'Allemagne maintient l'une des approches réglementaires les plus distinctives au monde concernant l'avortement : l'avortement est formellement une infraction pénale, mais est rendu non punissable dans des conditions spécifiées. Ce cadre paradoxal -- décrit comme « illégal mais non punissable » (rechtswidrig aber straffrei) -- résulte de l'interaction entre le Code pénal allemand (Strafgesetzbuch, StGB) et la loi sur les conflits de grossesse (Schwangerschaftskonfliktgesetz, SchKG).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Bibliothèque et salle d’audience de la Cour constitutionnelle fédérale allemande à Karlsruhe." loading="lazy" />
+<figcaption>Bibliothèque et salle d’audience de la Cour constitutionnelle fédérale allemande à Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Section 218 StGB (Avortement) :** Le paragraphe 1 prévoit que quiconque interrompt une grossesse est passible d'un emprisonnement pouvant aller jusqu'à trois ans ou d'une amende. Dans les cas particulièrement graves, la peine passe à un emprisonnement pouvant aller jusqu'à cinq ans. La femme enceinte elle-même encourt jusqu'à un an d'emprisonnement ou une amende.
 
@@ -174,6 +190,11 @@ En novembre 2024, **328 membres du Bundestag** ont soutenu un projet de loi tran
 ### Convention européenne des droits de l'homme
 
 La Cour européenne des droits de l'homme (CrEDH) a traité de l'avortement à travers une série d'affaires historiques mais a constamment refusé de reconnaître un droit autonome à l'avortement au titre de la Convention. L'approche de la Cour repose sur la doctrine de la **marge d'appréciation**, accordant aux États membres une large discrétion pour équilibrer les droits de la femme enceinte avec les intérêts de protection de la vie potentielle.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Le Palais des droits de l’homme de la Cour européenne des droits de l’homme à Strasbourg." loading="lazy" />
+<figcaption>Le Palais des droits de l’homme de la Cour européenne des droits de l’homme à Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Affaires clés de la CEDH
 

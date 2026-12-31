@@ -4,7 +4,8 @@ name: "药品责任：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "产品责任"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Aachen_Gr%C3%BCnenthal.jpg"
+imageCredit: "Norbert Schnitzler, <a href=\"https://commons.wikimedia.org/wiki/File:Aachen_Gr%C3%BCnenthal.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pharmaceutical_drug"
 lastUpdated: "2026-03-16"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-16"
 
 **大法院2008Da17517判决（2011年）：** 在一起乙肝疫苗损害案件中，大法院承认在以下情况下可以放宽对药理因果关系的严格证明要求：(1)原告在接受药品前是健康个体，(2)损害在给药后医学上合理的时间范围内发生，(3)未发现损害的其他原因。这种流行病学推断方法大大减轻了原告在药品案件中的举证负担。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院大楼。" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院大楼。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **大法院2011Da22092判决（2013年）：** 法院审理了警告义务的范围，认定药品制造商必须提供对医疗专业人士充分的警告，且需反映当前科学知识水平，包括通过上市后监测发现的风险。
 
 ### 药品损害救济计划
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-16"
 ### 联邦优先
 
 联邦FDA监管与州侵权责任之间的互动产生了复杂的优先适用格局：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="就药品标签优先适用问题作出Wyeth v. Levine(2009年)和PLIVA v. Mensing(2011年)判决的美国联邦最高法院。" loading="lazy" />
+<figcaption>就药品标签优先适用问题作出Wyeth v. Levine(2009年)和PLIVA v. Mensing(2011年)判决的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | 案例 | 判决 | 影响 |
 |------|---------|--------|
@@ -137,6 +148,11 @@ NCVIA (42 U.S.C. Section 300aa-1 et seq.)创建了国家疫苗伤害赔偿计划
 ### 欧洲人权法院判例法
 
 **Tatar v. Romania（Application No. 67021/01, 2009年1月27日判决）：** 虽然不直接涉及药品案件，但法院确立了《欧洲人权公约》第8条对国家施加积极义务，要求保护个人免受严重环境和健康风险，包括工业活动产生的风险。该原则延伸至药品监管义务。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Vasileva v. Bulgaria（Application No. 23796/10, 2016年3月17日判决）：** 法院在国家监管框架未能确保充分的药物警戒以及未能及时响应严重不良药物反应报告的情况下，认定违反了第2条（生命权）。
 

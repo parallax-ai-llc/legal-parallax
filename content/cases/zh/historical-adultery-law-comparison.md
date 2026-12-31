@@ -4,7 +4,8 @@ name: "通奸法：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "家庭法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Statue-Augustus.jpg/1280px-Statue-Augustus.jpg"
+imageCredit: "Till Niermann, <a href=\"https://commons.wikimedia.org/wiki/File:Statue-Augustus.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adultery"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-16"
 - **石板A，第13条：** 若一名妻子去一名男子家中且该男子明知她已婚而与之发生性关系，男女双方均处以死刑。
 - **石板A，第15条：** 若一名男子当场抓获另一男子与其妻同卧，被戴绿帽的丈夫杀死两人的，不承担罪责。若他将两人带到国王或法官面前并证实案件，国王可按丈夫意愿惩罚两人——若丈夫将其妻处死，也必须将该男子处死；若他割掉其妻的鼻子，也必须阉割该男子并毁其面容。此法律赋予丈夫决定刑罚的权力，但要求对两名犯罪者施加的惩罚具有对称性。
 - **石板A，第16条：** 女方的同意无关紧要——若一名男子与另一名男子的妻子发生性关系，即使经其同意，也与违背其意愿同等论处。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="刻有惩罚妻子及其奸夫通奸条款的《汉谟拉比法典》石碑。" loading="lazy" />
+<figcaption>刻有惩罚妻子及其奸夫通奸条款的《汉谟拉比法典》石碑。<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 埃及通奸法
 
@@ -107,6 +113,11 @@ lastUpdated: "2026-03-16"
 7. 竊盗（盗窃）
 
 但法典同时规定了"三不去"（san buqu）：若妻子已为公婆守孝三年、婚后家庭变得富裕、或妻子无娘家可归，则不得休妻。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/54/Confucius_Tang_Dynasty.jpg" alt="传为唐代画家吴道子所绘的孔子行教像。" loading="lazy" />
+<figcaption>传为唐代画家吴道子所绘的孔子行教像。<span class="credit">Wu Daozi, <a href="https://commons.wikimedia.org/wiki/File:Confucius_Tang_Dynasty.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 朝鲜法律传统
 
@@ -174,6 +185,11 @@ lastUpdated: "2026-03-16"
 - **《西哥特法典》（Fuero Juzgo，654年）：** 第三卷第五章允许当场捉获通奸妻子的丈夫将妻子和奸夫一并杀死而不受惩罚，前提是必须杀死两人而非仅一人。
 - **博马诺瓦《博韦地区习惯法》（约1283年）：** 记载博韦地区对通奸的刑罚包括公开羞辱仪式：罪犯被裸体游街示众，有时被捆绑在一起。
 - **《卡罗琳娜刑法典》（Constitutio Criminalis Carolina，1532年）：** 第120条处理通奸，规定体罚，加重情形处以死刑。然而，执行并不统一，到16世纪，大多数辖区已转向罚款和公开忏悔。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Gratian.jpg" alt="13世纪手抄本中的《格拉提安教令集》（约1140年）编者格拉提安。" loading="lazy" />
+<figcaption>13世纪手抄本中的《格拉提安教令集》（约1140年）编者格拉提安。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Gratian.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 惩罚性景观
 

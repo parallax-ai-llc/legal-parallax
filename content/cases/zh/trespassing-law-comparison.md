@@ -4,7 +4,8 @@ name: "非法侵入：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "财产法", "公共秩序"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/No_Trespassing_sign.jpg/1280px-No_Trespassing_sign.jpg"
+imageCredit: "Downtowngal, <a href=\"https://commons.wikimedia.org/wiki/File:No_Trespassing_sign.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trespass"
 lastUpdated: "2026-03-11"
@@ -105,6 +106,11 @@ lastUpdated: "2026-03-11"
 
 **Florida v. Jardines, 569 U.S. 1 (2013)：** 最高法院以5-4的裁决认为，警察在私人住宅前廊使用受过训练的缉毒犬构成第四修正案下的"搜查"。Scalia大法官代表多数意见适用了基于财产的侵入测试：警察实物侵入了受宪法保护的财产（住宅的紧邻地）以收集证据，这种实物侵入加上寻找证据的企图，构成非法搜查。该案强化了第四修正案的保护在财产法和普通法侵入法中有深厚根源。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>在Florida v. Jardines(2013)案中认定在住宅门前使用缉毒犬属于搜查的美国最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Caniglia v. Strom, 593 U.S. ___ (2021)：** 法院一致认为第四修正案令状要求的"社区看护"例外不适用于住宅。警察在福利检查期间未经搜查令进入了Edward Caniglia的家并扣押了他的枪支。法院强调，第四修正案的核心是退避到家中并免受不合理政府侵入的权利，拒绝以社区看护为名授予无证入户的开放许可。
 
 **State v. Shack, 58 N.J. 297 (1971)：** 新泽西最高法院认为，对进入农场主财产协助移民农场工人的法律援助律师和卫生服务工作者的侵入定罪不能成立。法院裁定财产权不是绝对的，必须让位于向居住在该财产上的弱势人士提供基本服务的更高利益。该案确立了在与基本人类需求冲突时对侵入法的重要限制。
@@ -142,6 +148,11 @@ lastUpdated: "2026-03-11"
 
 **Brokdorf判决，BVerfGE 69, 315 (1985)：** 虽然不是狭义上的侵入案件，但这一关于集会权（基本法第8条）的标志性判决确立了示威即使涉及进入或接近争议地点也享有强大的宪法保护。法院认为当局必须采用"合作模式"而不是反射性地适用刑事制裁，影响了在抗议背景下评估侵入指控的方式。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/2020-12-29-Kernkraftwerk-Brokdorf-Schleswig-Holstein-1.jpg/1280px-2020-12-29-Kernkraftwerk-Brokdorf-Schleswig-Holstein-1.jpg" alt="布罗克多夫核电站" loading="lazy" />
+<figcaption>其抗议活动促成1985年联邦宪法法院关于集会自由里程碑式裁决的布罗克多夫核电站。<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2020-12-29-Kernkraftwerk-Brokdorf-Schleswig-Holstein-1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **商业经营者的居住权：** 德国法院一贯支持商业经营者（超市、购物中心、体育场馆）发布Hausverbote（场所禁令）的权利。在收到有效Hausverbot后进入场所的人构成第123条下的Hausfriedensbruch。然而，反歧视法（Allgemeines Gleichbehandlungsgesetz, AGG）限制了这一权力——基于种族、民族或其他受保护特征的Hausverbot可能是非法的。
 
 ### 民事救济
@@ -174,6 +185,11 @@ lastUpdated: "2026-03-11"
 ### 标志性案件
 
 **Yordanova及其他人诉保加利亚（申请号25446/06，2012）：** 在这一标志性判决中，欧洲人权法院一致裁定保加利亚试图驱逐在市政土地上非法建造的住宅中的罗姆家庭违反了公约第8条。尽管驱逐令在国内法下是合法的并追求合法目的（保护公共财产和城市规划），法院认为它在民主社会中"非必要"，因为决策过程缺乏防止不成比例干涉的充分保障。法院认为，当局在下令驱逐之前必须考虑居住者的脆弱性、占有时间长度、替代住房的可获得性和受影响人员的个人情况。该案确立了即使是非法居住者也不能在没有个别比例性评估的情况下被驱逐。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲人权法院大楼<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **McCann诉英国（申请号19009/04，2008）：** 法院发现违反了第8条，地方当局在没有任何独立审查驱逐比例性可能性的情况下获得了对租户的占有令。该判决确立了任何面临失去家的风险的人都必须能够在独立法庭面前质疑措施的比例性，无论其占有是否在国内法下有依据。
 

@@ -4,7 +4,8 @@ name: "制裁違反：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "国際貿易", "外交政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/United_States_Treasury_Building.JPG/1280px-United_States_Treasury_Building.JPG"
+imageCredit: "Rchuon24, <a href=\"https://commons.wikimedia.org/wiki/File:United_States_Treasury_Building.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/International_sanctions"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の制裁体制は、相互に連動する3つの主要法律に基づいている。対外貿易法（대외무역법）は、大量破壊兵器およびその運搬手段に関連する戦略物資およびデュアルユース品目の輸出入規制を定めている。外国為替取引法（외국환거래법）は、資産凍結および資本移動制限を含む金融制裁実施の法的根拠を提供している。テロリズムの資金調達等の禁止に関する法律（공중 등 협박목적 및 대량살상무기확산을 위한 자금조달행위의 금지에 관한 법률）は、制裁執行の資金調達側面に対処している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Korea_Coast_Guard_1005.jpg/1280px-Korea_Coast_Guard_1005.jpg" alt="韓国海洋警察の警備艦。海上での阻止は対北朝鮮制裁の執行の要である。" loading="lazy" />
+<figcaption>韓国海洋警察の警備艦。海上での阻止は対北朝鮮制裁の執行の要である。<span class="credit">95016maphack, <a href="https://commons.wikimedia.org/wiki/File:Korea_Coast_Guard_1005.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 **戦略物資および輸出管理：** 対外貿易法の下では、大量破壊兵器または通常兵器の用途に使用される可能性があるとして大統領令で指定された品目・技術・ソフトウェアである「戦略物資」の輸出、輸入、通過、仲介または積替えには、産業通商資源部長官の事前許可が必要である。戦略物資管理制度は、韓国戦略物資管理院（KOSTI）を通じて運用されており、ワッセナー・アレンジメント、原子力供給国グループ（NSG）、オーストラリア・グループ、およびミサイル技術管理レジーム（MTCR）を含む国際管理レジームに整合した国内戦略物資リストを維持している。
 
@@ -71,6 +77,11 @@ lastUpdated: "2026-03-11"
 米国は、国際金融における米ドルの優位性および米国金融機関のグローバル商取引における中心性を活用し、世界で最も広範かつ積極的に執行される制裁体制を有している。その法的基盤はいくつかの相互連関する法律に基づいている：
 
 **国際緊急経済権限法（IEEPA）、50 U.S.C. §§ 1701–1706：** IEEPAは、米国外を完全にまたは相当程度起源とする国家安全保障、外交政策または経済に対する「異常かつ特別な脅威」に対応して大統領が経済制裁を課すための主要な法的権限である。大統領はIEEPA権限を行使する前に、国家緊急事態法（50 U.S.C. §§ 1601–1651）に基づき国家緊急事態を宣言しなければならない。国家緊急事態が宣言されると、IEEPAは外国の国家または国民が利害関係を有する財産に関する取引を規制、禁止、または凍結する広範な権限を大統領に付与する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg" alt="IEEPAに基づく故意の制裁違反を訴追するワシントンD.C.の司法省本部。" loading="lazy" />
+<figcaption>IEEPAに基づく故意の制裁違反を訴追するワシントンD.C.の司法省本部。<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **対敵通商法（TWEA）、50 U.S.C. App. §§ 1–44：** 1917年に当初制定されたTWEAは、現在では主としてIEEPA以前に始まったキューバに対する包括的禁輸措置に適用される。
 
@@ -164,6 +175,11 @@ lastUpdated: "2026-03-11"
 ### EU法的枠組み
 
 欧州連合は二段階のプロセスを通じて制裁（EUの用語では「制限措置」と呼ばれる）を課す。EU理事会が政治的枠組みを確立する共通外交・安全保障政策（CFSP）決定を採択し、続いて理事会規則がすべての加盟国に対して法的拘束力をもってこれらの措置を実施する。EU制裁は国連安全保障理事会決議を実施するものである場合もあれば、EUの独自措置を構成する場合もある。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧州人権裁判所の法廷。Nada v. Switzerland(2012年)で国連制裁実施のための渡航禁止を審査した。" loading="lazy" />
+<figcaption>欧州人権裁判所の法廷。Nada v. Switzerland(2012年)で国連制裁実施のための渡航禁止を審査した。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **EU制限措置の種類：**
 - 資産凍結および経済的資源の制限

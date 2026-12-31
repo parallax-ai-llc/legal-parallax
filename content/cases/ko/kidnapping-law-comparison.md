@@ -4,7 +4,8 @@ name: "약취·유인 및 납치: 비교법적 분석"
 date: "2024-08-12"
 nationality: "국제"
 occupation: ["법률 분석", "형법", "비교법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Hunterdon_County_Courthouse.jpg"
+imageCredit: "Daniel Case, <a href=\"https://commons.wikimedia.org/wiki/File:Hunterdon_County_Courthouse.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kidnapping"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 | 제291조 | 약취·유인 후 살해 | 사형/무기/10년 이상 |
 
 제288-292조의 범죄에 대해 징역형과 함께 최고 5천만원(약 38,000달러)의 벌금이 병과될 수 있다. 제295조의2에 따라 피해자를 안전한 장소에 자발적으로 석방하는 것은 형을 감경할 수 있는 법정 감경사유이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 대법원 청사" loading="lazy" />
+<figcaption>서울 서초동의 대법원 청사. 형법 제31장의 약취·유인 사건은 최종적으로 대법원에서 판단된다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 주요 원칙
 
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-11"
 
 **Gooch v. United States, 297 U.S. 124 (1936):** 아서 구치는 텍사스에서 경찰관 2명을 납치하여 오클라호마로 이송한 후 생존한 상태로 석방하였다. 연방대법원은 연방납치법에 따른 사형 선고를 유지하였으며, 구치는 피해자가 생존한 연방 납치 유죄판결로 처형된 미국 역사상 유일한 인물이 되었다. 이 사건은 이 법에 따른 "신체적 해악"이 피해자의 사망을 요구하지 않는다는 것을 확립하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg/1280px-Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg" alt="워싱턴 D.C.의 미국 연방대법원 건물" loading="lazy" />
+<figcaption>미국 연방대법원. Gooch v. United States(1936) 사건에서 연방납치법에 따른 사형 선고를 유지했다.<span class="credit">TgsVenom, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_the_United_States_(Washington_D.C.).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Chatman v. State (조지아, 2019):** 조지아 항소법원은 납치를 불법감금과 구별하는 유죄판결을 유지하며, 피해자의 이동이 기저 범죄에 단순히 부수적인 것 이상이어야 한다고 판시하였다. "이동"(asportation) 요소 -- 피해자가 의미 있는 거리를 이동되었는지 여부 -- 는 전국의 주 납치 기소에서 여전히 핵심적 법률 쟁점이다.
 
 **제이시 듀가드 사건 (2009):** 필립과 낸시 가리도는 1991년 캘리포니아 사우스레이크타호에서 11세의 제이시 듀가드를 납치하여 18년간 감금하였다. 필립 가리도는 431년 이상 종신형을, 낸시 가리도는 36년 이상 종신형을 선고받았다. 이 사건은 캘리포니아 가석방 감독 체계의 참담한 실패를 폭로하고, 성범죄자 감시에 대한 전면적 개혁으로 이어졌다.
@@ -120,6 +131,11 @@ lastUpdated: "2026-03-11"
 
 **독립적 "납치" 범죄의 부재:** 보통법 체계와 달리 독일은 "납치"라는 단일 법률을 두고 있지 않다. 대신 그 행위는 상황과 목적에 따라 제239조, 제239a조, 제239b조에 걸쳐 포괄되며, 미성년자를 부모의 보호에서 빼앗는 행위를 규율하는 형법 제235조(Entziehung Minderjähriger, 최고 5년 징역)로 보완된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(Bundesgerichtshof)" loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(Bundesgerichtshof). 형사 사건의 최고 법원으로, 그 판례가 형법 제239조~제239b조의 적용 범위를 형성한다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 주요 사건
 
 **나타샤 캄푸시 사건 (오스트리아, 2006):** 오스트리아 사건이지만, 이 사건은 독일 법학 담론에 심대한 영향을 미쳤다. 볼프강 프리클로필은 1998년 10세의 캄푸시를 납치하여 은밀한 지하실에 8년 이상 감금하였다. 이 사건은 오스트리아와 독일 입법자 모두에게 장기 자유 박탈에 대한 양형의 적절성 검토를 촉구하였다.
@@ -131,6 +147,11 @@ lastUpdated: "2026-03-11"
 ### ECHR 제5조: 자유와 안전에 대한 권리
 
 유럽인권협약 제5조는 유럽에서 납치와 불법 구금이 다루어지는 초국가적 체계를 제공한다. 이 조항은 "모든 사람은 신체의 자유와 안전에 대한 권리를 가진다"와 "누구도 자유를 박탈당하지 아니한다"고 보장하되, 열거적으로 규정된 경우에 한하며, "법률이 정하는 절차에 따라"서만 가능하다고 규정한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>스트라스부르의 인권 빌딩(Human Rights Building). 유럽인권협약 제5조의 자유와 안전에 대한 권리를 집행하는 유럽인권재판소가 있다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 허용되는 자유의 박탈
 
@@ -156,6 +177,11 @@ ECHR은 자의적 구금을 단순히 삼가는 것을 넘어 국가에 적극�
 ### 주요 판례
 
 **El-Masri v. the Former Yugoslav Republic of Macedonia, 사건번호 39630/09 (2012):** 대재판부는 마케도니아가 독일 국적자 칼레드 엘-마스리를 스콥스키 메라크 호텔에서 23일간 기소 없이 구금한 뒤, 특별인도 프로그램에 따라 아프가니스탄의 비밀 교도소로 이송한 CIA 요원에게 인계한 것이 제3조, 제5조, 제8조, 제13조를 위반하였다고 판시하였다. 법원은 구금이 어떠한 법적 체계 밖에서도 완전히 이루어졌다는 점에서 제5조 위반을 인정하였다 -- 엘-마스리는 판사 앞에 출석한 적도, 기소된 적도 없었으며, 그의 구금은 제5조 제1항에 의해 인정되는 어떤 목적에도 부합하지 않았다. 이 사건은 외국 정보기관의 납치 작전에 대한 국가의 공모가 제5조의 직접적 위반을 구성한다는 것을 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="유럽인권재판소 법정" loading="lazy" />
+<figcaption>유럽인권재판소 법정. 대재판부가 El-Masri v. the Former Yugoslav Republic of Macedonia 사건을 판결한 곳이다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Rantsev v. Cyprus and Russia, 사건번호 25965/04 (2010):** 카바레에서 일하기 위해 "예술가 비자"로 키프로스에 온 러시아 여성 옥사나 란체바의 사망 이후, 법원은 키프로스가 인신매매의 명확한 징후에도 불구하고 경찰이 그녀를 고용주의 아파트로 돌려보냄으로써 그녀의 자유를 보호하지 못하여 제5조를 위반하였다고 판시하였다. 법원은 또한 제4조(노예 및 강제노동의 금지)가 인신매매를 포괄한다고 판시하며, 국가에게 인신매매 피해자를 식별, 보호 및 수사할 적극적 의무를 부과하였다. 이 사건은 사인이 노동 또는 성적 착취를 목적으로 피해자를 실질적으로 납치하고 감금하는 상황으로 제5조의 의무를 확대하였다.
 

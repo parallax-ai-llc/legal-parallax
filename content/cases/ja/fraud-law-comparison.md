@@ -4,7 +4,8 @@ name: "詐欺：法域横断的比較"
 date: "2025-01-20"
 nationality: "グローバル"
 occupation: ["法的分析", "刑法", "ホワイトカラー犯罪"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/BernardMadoff.jpg"
+imageCredit: "U.S. Department of Justice, <a href=\"https://commons.wikimedia.org/wiki/File:BernardMadoff.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fraud"
 lastUpdated: "2026-03-11"
@@ -43,6 +44,11 @@ lastUpdated: "2026-03-11"
 **大宇グループ会計詐欺（1999年-2006年）：** 大宇グループ創業者の金宇中は、違法な銀行融資の獲得、約430億ドルの資産を粉飾するための会計操作、およびコングロマリットからの資金横領の罪で有罪判決を受けた。同氏は懲役10年の判決を受け、220億ドルの没収を命じられ、当時韓国史上最大の金融詐欺訴追となった。
 
 **株式操作事件（2023年-2025年）：** ソウルの裁判所は、差金決済取引（CFD）を利用して株価を人為的に吊り上げる約7,300億ウォン（5億ドル）規模のスキームに関与した25名を、韓国史上最大の株式操作事件として有罪とした。スキームの首謀者である羅德淵は、市場操作および脱税の罪で懲役25年の判決を受けた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/%EC%84%9C%EC%9A%B8%EC%97%AD_%EC%95%9E_%EB%8C%80%EC%9A%B0%EB%B9%8C%EB%94%A9_%EC%A0%84%EA%B2%BD.jpg/1280px-%EC%84%9C%EC%9A%B8%EC%97%AD_%EC%95%9E_%EB%8C%80%EC%9A%B0%EB%B9%8C%EB%94%A9_%EC%A0%84%EA%B2%BD.jpg" alt="大宇グループ本社だったソウル駅前の大宇ビル" loading="lazy" />
+<figcaption>大宇グループ本社だったソウル駅前の大宇ビル<span class="credit">대한민국 정부, <a href="https://commons.wikimedia.org/wiki/File:%EC%84%9C%EC%9A%B8%EC%97%AD_%EC%95%9E_%EB%8C%80%EC%9A%B0%EB%B9%8C%EB%94%A9_%EC%A0%84%EA%B2%BD.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 米国
 
@@ -85,6 +91,11 @@ lastUpdated: "2026-03-11"
 
 **Ciminelli v. United States (2023)：** 最高裁判所は全員一致で詐欺の「管理権」理論を否定し、裁量的な経済的決定に必要な有価な経済情報に対する権利は、郵便詐欺または通信詐欺の有罪判決を支えるのに十分な伝統的財産権ではないと判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Enron_Complex.jpg/1280px-Enron_Complex.jpg" alt="ヒューストンの旧エンロン本社ビル群" loading="lazy" />
+<figcaption>ヒューストンの旧エンロン本社ビル群<span class="credit">Alex, <a href="https://commons.wikimedia.org/wiki/File:Enron_Complex.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -121,6 +132,11 @@ lastUpdated: "2026-03-11"
 
 **ヘルシュタット銀行破綻（1974年）：** 無許可の外国為替投機によるヘルシュタット銀行の破綻は、刑事詐欺訴追につながり、国際銀行規制を根本的に変革し、バーゼル銀行監督委員会の設立に貢献した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Koeln_ehem_Bankhaus_Herstatt_GS.JPG/1280px-Koeln_ehem_Bankhaus_Herstatt_GS.JPG" alt="1974年に破綻したヘルシュタット銀行のケルンの旧社屋" loading="lazy" />
+<figcaption>1974年に破綻したヘルシュタット銀行のケルンの旧社屋<span class="credit">Georg Schelbert, <a href="https://commons.wikimedia.org/wiki/File:Koeln_ehem_Bankhaus_Herstatt_GS.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 欧州の枠組み
 
 ### PIF指令
@@ -150,6 +166,11 @@ PIF指令は4つのカテゴリーの犯罪（「PIF犯罪」）を定義して�
 **EPPO（欧州検察庁）：** 2021年6月に業務を開始したEPPOは、EUの財政的利益に対する犯罪を捜査し訴追する権限を持つ独立したEU機関である。OLAFとは異なり、EPPOは完全な訴追権限を有し、各国の法執行当局に捜索、押収、および逮捕の実施を指示することができる。2025年時点で22のEU加盟国がEPPOに参加している。注目すべき非参加国には、ハンガリー、ポーランド、スウェーデン、デンマーク、およびアイルランドが含まれる。
 
 **OLAFとEPPOの協力：** OLAFはEPPOの管轄範囲内のあらゆる犯罪行為を欧州検察官に報告する。EPPOは刑事捜査中にOLAFの支援を要請することができ、OLAFはEPPOの刑事手続と並行して補完的な行政調査を実施し、財政的回復と刑事的説明責任の双方を確保することができる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/EPPO_Luxembourg_01.jpg/1280px-EPPO_Luxembourg_01.jpg" alt="ルクセンブルクの欧州検察庁(EPPO)" loading="lazy" />
+<figcaption>ルクセンブルクの欧州検察庁(EPPO)<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:EPPO_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

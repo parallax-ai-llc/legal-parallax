@@ -4,7 +4,8 @@ name: "영토 분쟁: 국가 간 법적 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["국제법", "주권", "지정학적 법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/22/Dokdo_Island.jpg"
+imageCredit: "Morales9199, <a href=\"https://commons.wikimedia.org/wiki/File:Dokdo_Island.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Territorial_dispute"
 lastUpdated: "2026-03-11"
@@ -73,6 +74,11 @@ lastUpdated: "2026-03-11"
 
 **푸에르토리코:** 가장 중요한 진행 중인 영토 지위 문제. 푸에르토리코는 다수의 지위 국민투표(1967, 1993, 1998, 2012, 2017, 2020)를 실시하였으며, 2020년 국민투표에서 52.5%가 주 승격을 지지하였다. 푸에르토리코 지위법이 2022년 의회에 발의되었으나 제정되지 않았다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Puerto_Rico_Capitol.JPG/1280px-Puerto_Rico_Capitol.JPG" alt="산후안의 푸에르토리코 의사당" loading="lazy" />
+<figcaption>산후안의 푸에르토리코 의사당. 비편입 영토라는 지위는 도서 판례(Insular Cases)에서 비롯되었다.<span class="credit">User:Mtmelendez, <a href="https://commons.wikimedia.org/wiki/File:Puerto_Rico_Capitol.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 해양 경계
 
 미국은 UNCLOS를 비준하지 않았으나 대부분의 규정을 관습국제법의 반영으로 인정한다. 미국은 다수 국가와 양자 조약을 통해 해양 경계 분쟁을 해결하였으며, 캐나다, 멕시코, 쿠바, 러시아 등과 해양 경계를 획정하였다.
@@ -101,6 +107,11 @@ lastUpdated: "2026-03-11"
 
 독일-폴란드 국경조약(Deutsch-polnischer Grenzvertrag)은 1990년 11월 14일 서명되어 오데르-나이세 선을 독일과 폴란드 간의 영구적 국경으로 확인하였다. 이 조약은 유럽에서 가장 논쟁적이었던 전후 영토 문제 중 하나를 해결하였으며, 독일은 오데르-나이세 선 동쪽 영토(실레지아, 포메라니아, 동프로이센)에 대한 영유권을 확정적으로 포기하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/79/Oder-Neisse_line_between_Germany_and_Poland.jpg" alt="독일과 폴란드의 국경인 오데르강" loading="lazy" />
+<figcaption>1990년 조약으로 독일-폴란드 국경으로 확정된 오데르-나이세선의 오데르강.<span class="credit">Christoph Lingg, <a href="https://commons.wikimedia.org/wiki/File:Oder-Neisse_line_between_Germany_and_Poland.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/de/">CC BY-SA 2.0 de</a></span></figcaption>
+</figure>
+
 ### 자르 문제
 
 프랑스가 제2차 세계대전 후 관리한 자르 보호령은 1955년 국민투표에서 자르 주민이 자치적 유럽 지위를 거부한 후 1957년 1월 1일 연방공화국에 재통합되었다. 이것이 통일 전 독일에 관한 마지막 영토 변경이었다.
@@ -119,6 +130,11 @@ lastUpdated: "2026-03-11"
 ### 국제사법재판소
 
 ICJ는 국제법의 근본 원칙을 확립하면서 수많은 영토 분쟁을 재판하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Friedenspalast_Den_Haag_(100MP).jpg/1280px-Friedenspalast_Den_Haag_(100MP).jpg" alt="국제사법재판소가 있는 헤이그 평화궁" loading="lazy" />
+<figcaption>국제사법재판소가 있는 헤이그 평화궁<span class="credit">Thomas Wolf, www.foto-tw.de, <a href="https://commons.wikimedia.org/wiki/File:Friedenspalast_Den_Haag_(100MP).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 **Pedra Branca/Pulau Batu Puteh에 대한 주권 (말레이시아/싱가포르, 2008):** 법원은 원래의 권원, 실효적 행정(effectivités), 묵인 원칙을 적용하여 경합하는 주장을 해결하였다.
 

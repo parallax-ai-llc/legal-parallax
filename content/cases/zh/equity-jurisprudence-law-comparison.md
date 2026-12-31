@@ -4,7 +4,8 @@ name: "衡平法学：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "法哲学"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Westminster_Hall_interior.jpg/1280px-Westminster_Hall_interior.jpg"
+imageCredit: "Tristan Surtel, <a href=\"https://commons.wikimedia.org/wiki/File:Westminster_Hall_interior.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Equity_(law)"
 lastUpdated: "2026-03-16"
@@ -29,6 +30,11 @@ lastUpdated: "2026-03-16"
 ### 亚里士多德的衡平概念
 
 亚里士多德在《尼各马可伦理学》（第五卷第十章，1137a31-1138a3）中对衡平（epieikeia, ἐπιείκεια）的论述仍然是该主题的基础性哲学文本。亚里士多德认为衡平并非与正义对立，而是正义的一种形式——实际上是一种更高级的形式：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Aristotle_Altemps_Inv8575.jpg/1280px-Aristotle_Altemps_Inv8575.jpg" alt="仿留西波斯原作的亚里士多德胸像罗马复制品(罗马阿尔腾普斯宫)。" loading="lazy" />
+<figcaption>仿留西波斯原作的亚里士多德胸像罗马复制品(罗马阿尔腾普斯宫)。<span class="credit">After Lysippos, <a href="https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 "造成问题的是，衡平虽然是正义的，但不是法律正义，而是对法律正义的纠正。原因在于所有法律都是普遍的，但关于某些事物，不可能作出一个普遍而正确的陈述……因此，当法律作出普遍规定而出现一个不在普遍陈述涵盖范围内的案件时，立法者未能预见而因过于简化而有所疏漏，此时纠正这一遗漏是正确的——即说出立法者本人若在场会说的话，以及他若知道此种情况会写入法律的内容。"
 
@@ -55,6 +61,11 @@ lastUpdated: "2026-03-16"
 
 查士丁尼皇帝（在位527-565年）在《民法大全》（Corpus Iuris Civilis，533年）中有效地将市民法和裁判官法合并为统一的法律体系。《学说汇纂》将严格法律和衡平创新保存在同一汇编中，而《法学阶梯》将它们作为一个整合的体系加以呈现。查士丁尼宣布他的法律应始终以最公平的方式加以解释（aequissima interpretatio），将衡平确立为法律解释的一般原则，而非一套独立的学说体系。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg/1280px-Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg" alt="拉文纳圣维塔莱大教堂镶嵌画中的查士丁尼一世皇帝。" loading="lazy" />
+<figcaption>拉文纳圣维塔莱大教堂镶嵌画中的查士丁尼一世皇帝。<span class="credit">Petar Milošević, <a href="https://commons.wikimedia.org/wiki/File:Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_(Ravenna).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 东亚法律思想
 
 ### 儒家"情"与司法裁量
@@ -76,6 +87,11 @@ lastUpdated: "2026-03-16"
 ### 包公传统
 
 传奇人物包公（包拯，999-1062年），一位被提升为民间英雄的历史上的宋代官员，体现了中国对衡平正义的理想。"包公"文学传统描绘了一位廉洁的法官，他洞察权势诉讼当事人的欺骗，为弱者和穷人伸张正义，即使对象是皇亲国戚。这一传统反映了对衡平的深层文化承诺——相信公正的裁判需要关注权力和弱势的实际状况，而不仅仅是机械地适用规则。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Portrait_of_Bao_Zheng_%28998-1061%29.jpg/1280px-Portrait_of_Bao_Zheng_%28998-1061%29.jpg" alt="宋代官员包公(包拯)的传统画像。" loading="lazy" />
+<figcaption>宋代官员包公(包拯)的传统画像。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Bao_Zheng_(998-1061).jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ## 伊斯兰法学
 
@@ -121,6 +137,11 @@ Istihsan最著名的批评者是沙菲仪（767-820年），沙菲仪学派的�
 
 英国大法官法院是法律史上最精密的衡平制度表达，于十四世纪和十五世纪兴起。大法官最初是一位高级教会官员，后来成为著名律师，他作为"国王良知的守护者"接受在普通法法院无法获得充分救济的臣民的请愿。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/06/Thomas_Egerton%2C_1st_Viscount_Brackley.jpg" alt="牛津伯爵案时任大法官的埃尔斯米尔勋爵托马斯·埃杰顿。" loading="lazy" />
+<figcaption>牛津伯爵案时任大法官的埃尔斯米尔勋爵托马斯·埃杰顿。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Thomas_Egerton,_1st_Viscount_Brackley.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 大法官的管辖权扩展到涵盖若干类别：
 
 - **用益权和信托**：大法官执行"用益权"（现代信托的前身），即土地被转让给一人（用益权受让人feoffee to uses）而为他人利益（用益权受益人cestui que use）。普通法法院适用严格的法律所有权，只承认受让人；大法官适用良知，强制受让人为受益人持有土地。
@@ -131,6 +152,11 @@ Istihsan最著名的批评者是沙菲仪（767-820年），沙菲仪学派的�
 ### 牛津伯爵案（1615年）
 
 法律与衡平法的关系在《牛津伯爵案》（1615年）中达到了宪法危机，大法官法院和王座法院发布了直接冲突的命令。大法官埃尔斯米尔发布禁令，阻止执行在首席法官柯克法院获得的判决。国王詹姆斯一世在弗朗西斯·培根的建议下裁决支持大法官，确立了法律与衡平法冲突时衡平法优先的原则。这一原则后来被1873-1875年的《司法法》编入法典。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Edward_coke.jpg" alt="1615年与衡平法院对立的王座法院首席大法官爱德华·柯克爵士。" loading="lazy" />
+<figcaption>1615年与衡平法院对立的王座法院首席大法官爱德华·柯克爵士。<span class="credit">attributed to Thomas Athow, after Unknown artist, after Cornelius Johnson, <a href="https://commons.wikimedia.org/wiki/File:Edward_coke.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 系统化与衡平法的"固化"
 

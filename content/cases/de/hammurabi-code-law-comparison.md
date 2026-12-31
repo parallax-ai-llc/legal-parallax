@@ -4,7 +4,8 @@ name: "Codex Hammurabi: Ein historischer Rechtsvergleich"
 date: "2026-03-16"
 nationality: "Historisch"
 occupation: ["Rechtsgeschichte", "Rechtsvergleichung", "Antikes Recht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG"
+imageCredit: "Mbzt, <a href=\"https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Code_of_Hammurabi"
 lastUpdated: "2026-03-16"
@@ -35,6 +36,11 @@ Die Gesetze von Eschnunna (ca. 1930 v. Chr.), entdeckt in Tell Abu Harmal bei Ba
 
 Der Codex Lipit-Ischtar (ca. 1934-1924 v. Chr.), des Königs von Isin, ist auf in Nippur ausgegrabenen Tafeln erhalten. Seine etwa 38 lesbaren Bestimmungen umfassen Grundstückspacht, Gartenbewirtschaftung, Erbschaft und Sklaverei. Wie Ur-Nammu bevorzugte Lipit-Ischtar die Geldkompensation gegenüber der körperlichen Vergeltung.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/11/Ur_Nammu_code_Istanbul_cropped.jpg" alt="Eine Tafel des Codex Ur-Nammu (um 2100 v. Chr.), der ältesten erhaltenen Rechtssammlung, im Archäologischen Museum Istanbul." loading="lazy" />
+<figcaption>Eine Tafel des Codex Ur-Nammu (um 2100 v. Chr.), der ältesten erhaltenen Rechtssammlung, im Archäologischen Museum Istanbul.<span class="credit">Ur-Nammu, <a href="https://commons.wikimedia.org/wiki/File:Ur_Nammu_code_Istanbul_cropped.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### Struktur und Inhalt von Hammurabis Codex
 
 Hammurabis Codex ist thematisch und nicht nach Rechtskategorien im modernen Sinne gegliedert. Die 282 Bestimmungen (wobei die Gesetze 13, 66-99 aufgrund von Auslöschung oder Beschädigung weitgehend von der Stele fehlen) lassen sich grob wie folgt gruppieren:
@@ -56,6 +62,11 @@ Die lex-talionis-Bestimmungen sind klassenabhängig. Gesetz 196 bestimmt: "Wenn 
 
 Der Prolog präsentiert Hammurabi als von Anu und Enlil erwählt, "die Gerechtigkeit im Lande walten zu lassen, die Bösen und Übeltäter zu vernichten, damit der Starke den Schwachen nicht unterdrücke". Diese Anrufung göttlichen Auftrags für die Gerechtigkeit findet Parallelen in ägyptischen Vorstellungen von Ma'at (kosmische Ordnung und Gerechtigkeit) und, viel später, im chinesischen Mandat des Himmels (tianming). Der Epilog verflucht jeden zukünftigen Herrscher, der die Gesetze ändert, und lädt die Unterdrückten ein, die Stele zur Orientierung zu lesen -- eine frühe Artikulation des Prinzips, dass das Recht öffentlich zugänglich und erkennbar sein sollte.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG/1280px-P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG" alt="Das Relief auf der Hammurapi-Stele zeigt den König vor dem Sonnengott Schamasch, dem göttlichen Quell der Gerechtigkeit." loading="lazy" />
+<figcaption>Das Relief auf der Hammurapi-Stele zeigt den König vor dem Sonnengott Schamasch, dem göttlichen Quell der Gerechtigkeit.<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## Römisches Recht
 
 ### Die Zwölftafelgesetze und die frühe römische Rechtsentwicklung
@@ -70,6 +81,11 @@ Anders als die mesopotamische Tradition entwickelte sich das römische Recht hau
 
 Der Corpus Iuris Civilis (529-534 n. Chr.), von Kaiser Justinian in Auftrag gegeben und unter der Leitung von Tribonianus zusammengestellt, stellte die ehrgeizigste Rechtskodifizierung seit Hammurabi dar. Seine vier Bestandteile -- der Codex (kaiserliche Konstitutionen), die Digesten oder Pandekten (50 Bücher juristischer Schriften), die Institutionen (ein Lehrhandbuch) und die Novellen (neue Gesetze) -- systematisierten fast ein Jahrtausend römischer Rechtsentwicklung. Allein die Digesten bewahrten Auszüge von 39 Juristen aus mehreren Jahrhunderten, organisiert in 432 Titel über 50 Bücher. Dieses monumentale Werk sollte im 11. Jahrhundert in Bologna in Westeuropa "wiederentdeckt" werden, was die Rezeption des römischen Rechts auslöste, die die europäischen Rechtssysteme transformierte.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Meister_von_San_Vitale_in_Ravenna_003.jpg/1280px-Meister_von_San_Vitale_in_Ravenna_003.jpg" alt="Kaiser Justinian I. mit seinem Hof, Mosaik in San Vitale, Ravenna (um 547)." loading="lazy" />
+<figcaption>Kaiser Justinian I. mit seinem Hof, Mosaik in San Vitale, Ravenna (um 547).<span class="credit">Meister von San Vitale in Ravenna, <a href="https://commons.wikimedia.org/wiki/File:Meister_von_San_Vitale_in_Ravenna_003.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Parallelen zu Hammurabi
 
 Beide Kodizes behandelten ähnliche Anliegen: falsche Anschuldigung (Hammurabi Gesetz 1-4; Zwölftafelgesetze VIII.23 zur calumnia), Grundstücksgrenzen (Hammurabi Gesetz 59-66; Zwölftafelgesetze VII zu Landstreitigkeiten), Berufshaftung (Hammurabi Gesetze 215-223 zu Chirurgen; Digesten 9.2 zur lex Aquilia bei widerrechtlicher Beschädigung) und väterliche Autorität (Hammurabis Regelung der väterlichen Gewalt; die römische patria potestas). Die besondere Leistung des römischen Rechts war jedoch die Entwicklung abstrakter Rechtsprinzipien -- bona fides, aequitas, ius naturale -- die die kasuistische Formulierung transzendierten.
@@ -79,6 +95,11 @@ Beide Kodizes behandelten ähnliche Anliegen: falsche Anschuldigung (Hammurabi G
 ### Die chinesische legalistische Tradition
 
 Die frühesten chinesischen Rechtskodizes gingen aus der legalistischen (fajia) Schule hervor, insbesondere aus den Reformen von Shang Yang im Staat Qin (ca. 350 v. Chr.) und den theoretischen Schriften des Han Feizi (ca. 280-233 v. Chr.). Das Buch des Herrn Shang (Shangjunshu) befürwortete ein System klarer, öffentlich verkündeter Gesetze mit strengen und sicheren Strafen, eine Philosophie, die Anklänge an die der hammurabischen harten Strafen zugrunde liegende Abschreckungsrationale findet. Der Qin-Kodex, teilweise aus den Shuihudi-Bambusstreifen rekonstruiert (entdeckt 1975, datiert auf 217 v. Chr.), offenbart ein detailliertes Verwaltungs- und Strafsystem, einschließlich Vorschriften zur Fronarbeit, zur landwirtschaftlichen Bewirtschaftung und zu abgestuften Bestrafungen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Qin_Shi_Huang.jpg" alt="Qin Shi Huang, der erste Kaiser Chinas, dessen Staat auf legalistischem Recht beruhte (spätere Darstellung)." loading="lazy" />
+<figcaption>Qin Shi Huang, der erste Kaiser Chinas, dessen Staat auf legalistischem Recht beruhte (spätere Darstellung).<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Qin_Shi_Huang.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Der Tang-Kodex und sein Vermächtnis
 
@@ -114,9 +135,19 @@ Die germanischen Völker der Völkerwanderungszeit schufen zwischen dem 5. und 9
 
 Das Wergild-System (Mannpreis) -- eine Staffel kompensatorischer Zahlungen für die Tötung oder Verletzung von Personen unterschiedlichen sozialen Ranges -- bietet die direkteste Parallele zu Hammurabis abgestuften Strafen. Die Lex Salica, Titel XLII, setzte das Wergild eines freien Franken auf 200 solidi fest, während ein Römer unter fränkischer Herrschaft nur auf 100 solidi geschätzt wurde. Die Tötung eines Grafen oder königlichen Beamten zog ein Wergild von 600 solidi nach sich (Titel LIV). Diese statusabhängige Kompensation spiegelt Hammurabis differenzierte Behandlung von awilum, mushkenum und wardum mit bemerkenswerter Präzision wider, obwohl sie aus einer völlig unabhängigen kulturellen Tradition fast zwei Jahrtausende später hervorging.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Lex_Salica_Wandalgarius_03.jpg/1280px-Lex_Salica_Wandalgarius_03.jpg" alt="Eine Seite der Lex Salica, des Rechts der salischen Franken, im Wandalgarius-Codex (793)." loading="lazy" />
+<figcaption>Eine Seite der Lex Salica, des Rechts der salischen Franken, im Wandalgarius-Codex (793).<span class="credit">Abbey library of St. Gallen, <a href="https://commons.wikimedia.org/wiki/File:Lex_Salica_Wandalgarius_03.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Kirchenrecht und das päpstliche Rechtssystem
 
 Die Entwicklung des Kirchenrechts durch Gratians Decretum (ca. 1140) und die nachfolgenden Sammlungen (der Liber Extra von 1234, der Liber Sextus von 1298 und die Clementinae von 1317, zusammen bekannt als Corpus Iuris Canonici) schuf ein paralleles Rechtssystem, das Ehe, Legitimität, Testamente, Eide und kirchliche Gerichtsbarkeit regelte. Die Auseinandersetzung des Kirchenrechts mit römischrechtlichen Texten (der Corpus Iuris Civilis wurde ab dem 12. Jahrhundert in Bologna neben dem Decretum studiert) brachte eine anspruchsvolle Jurisprudenz hervor, die römisches rechtliches Denken mit christlicher Theologie verband.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Gratian.jpg" alt="Gratian, Verfasser des Decretum (um 1140), in einer Handschrift des 13. Jahrhunderts." loading="lazy" />
+<figcaption>Gratian, Verfasser des Decretum (um 1140), in einer Handschrift des 13. Jahrhunderts.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Gratian.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Feudalrecht und Landnutzung
 
@@ -131,6 +162,11 @@ Das englische Common Law führt seine Ursprünge auf die angelsächsischen Recht
 ### Die normannische Transformation und die königlichen Gerichte
 
 Die normannische Eroberung von 1066 transformierte das englische Recht durch die Zentralisierung der richterlichen Gewalt. Heinrichs II. Rechtsreformen (1154-1189) etablierten das System der wandernden königlichen Richter und standardisierter writs, das ein einheitliches "Common" Law in ganz England schuf. Die Assize of Clarendon (1166) und die Assize of Northampton (1176) etablierten das Grand-Jury-System und regulierten das Strafverfahren. Ranulf de Glanvills Tractatus de Legibus et Consuetudinibus Regni Angliae (ca. 1187) war die erste systematische Behandlung des englischen Common Law.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Domesday-book-1804x972.jpg/1280px-Domesday-book-1804x972.jpg" alt="Das Domesday Book (1086), die von Wilhelm dem Eroberer angeordnete Landesaufnahme." loading="lazy" />
+<figcaption>Das Domesday Book (1086), die von Wilhelm dem Eroberer angeordnete Landesaufnahme.<span class="credit">Andrews, William, <a href="https://commons.wikimedia.org/wiki/File:Domesday-book-1804x972.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Vergleichende Beobachtungen
 

@@ -4,7 +4,8 @@ name: "投票制度：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["選挙法", "憲法", "民主的制度"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Stimmzettel_Bundestagswahl_2021_Wahlkreis_217.jpg/1280px-Stimmzettel_Bundestagswahl_2021_Wahlkreis_217.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Stimmzettel_Bundestagswahl_2021_Wahlkreis_217.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Electoral_system"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の選挙制度は主に公職選挙法（공직선거법）、政党法（정당법）、および政治資金法（정치자금법）によって規律されており、憲法上の基盤は第41条（国会の構成）および第67条（大統領選挙）にある。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg" alt="ソウル汝矣島の国会議事堂" loading="lazy" />
+<figcaption>混合型選挙制度で300人の議員を選出するソウル汝矣島の国会。<span class="credit">Alain Seguin, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **国会議員選挙：** 国会は300名の議員で構成され、うち253名は小選挙区から小選挙区相対多数制で選出され、46名は拘束名簿式比例代表制により選出される。2020年の改革は準連動型混合比例代表制（준연동형 비례대표제）を導入し、選挙区結果から生じる不均衡を補正する補償的方法で比例議席の一部を配分するよう設計された。
 
@@ -73,6 +79,11 @@ lastUpdated: "2026-03-11"
 | ニューヨーク市 | 2019年（住民投票） | 市の予備選挙および特別選挙 | 即時決選投票 |
 | 50以上の都市 | 各種 | 市の選挙 | 即時決選投票 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Maine_Ranked_Choice_Ballot.PNG" alt="メイン州の順位選択投票用紙の見本" loading="lazy" />
+<figcaption>有権者が候補者に選好順位を付けるメイン州の順位選択投票用紙。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Maine_Ranked_Choice_Ballot.PNG">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **アラスカ州の上位4名方式：** アラスカ州の2020年住民投票第2号は独自の組み合わせを導入した：政党に関係なくすべての候補者が1枚の投票用紙に載り上位4名が進出するオープン上位4名予備選挙と、それに続く順位選択の本選挙である。この制度は2022年に注目すべき結果を生み出し、民主党のメアリー・ペルトラがアラスカ州全州区の下院議席を獲得し、元州知事サラ・ペイリンを破った。
 
 **合憲性への異議：** Baber v. Dunlap (D. Me. 2018)において、連邦地方裁判所はメイン州のRCV制度を合衆国憲法第2条に基づく異議に対して支持し、憲法は多数決投票を義務付けていないと認定した。第1巡回区控訴裁判所は差止命令の発令を拒否した。
@@ -87,6 +98,11 @@ lastUpdated: "2026-03-11"
 
 ドイツの混合比例代表制（personalisierte Verhältniswahl）は世界的に影響力を持ち、ニュージーランド、スコットランドなどの法域における選挙制度のモデルとなっている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="連邦議会が置かれるベルリンの帝国議会議事堂" loading="lazy" />
+<figcaption>連邦選挙法に基づき選出される連邦議会が置かれるベルリンの帝国議会議事堂。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **連邦選挙法（Bundeswahlgesetz, BWahlG）：** 各有権者は2票を投じる：選挙区候補者を多数決で選出するための第一投票（Erststimme）と、比例代表制を決定するために使用される政党名簿のための第二投票（Zweitstimme）である。第二投票が各政党の連邦議会における総議席数の主要な決定要因である。
 
 **5％阻止条項（Sperrklausel）：** 政党が比例代表配分の資格を得るためには、全国で有効な第二投票の少なくとも5％を獲得するか、少なくとも3つの選挙区議席を獲得しなければならない。連邦憲法裁判所は議会の断片化を防ぐために5％阻止条項が憲法上許容されると判示しており、直近ではBVerfGE 82, 322 (1990)においてである。
@@ -94,6 +110,11 @@ lastUpdated: "2026-03-11"
 ### 2023年選挙改革（Wahlrechtsreform）
 
 2023年の改革は連邦議会の規模縮小法（Gesetz zur Verkleinerung des Bundestages）として制定され、数十年で最も重要なドイツ選挙法の改正となった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="帝国議会議事堂内の連邦議会本会議場" loading="lazy" />
+<figcaption>連邦議会本会議場。2023年の改革で議席数は630に固定された。<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **問題：** 連邦議会は超過議席（Überhangmandate）――政党が比例配分を超える選挙区議席を獲得した場合に付与される議席――および他の政党の比例性を回復するために追加された調整議席（Ausgleichsmandate）により、名目上の598議席から2021年には736議席に膨張していた。
 
@@ -108,6 +129,11 @@ lastUpdated: "2026-03-11"
 ### 欧州議会選挙
 
 ドイツは96名の欧州議会議員を拘束名簿式比例代表制で選出している。BVerfGの2014年判決（BVerfGE 135, 259）が欧州議会選挙の3％阻止条項を違憲として無効化した後、EUの2018年の直接選挙法改正が35議席以上を選出する加盟国に2％から5％の最低阻止条項を義務付けるまで、ドイツには欧州議会選挙の阻止条項がなかった。ドイツはその後、欧州議会選挙に2％の阻止条項を制定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="ストラスブールの欧州議会本会議場" loading="lazy" />
+<figcaption>ストラスブールの欧州議会。ドイツは96人の議員を拘束名簿式比例代表制で選出する。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## ECHR / EU
 

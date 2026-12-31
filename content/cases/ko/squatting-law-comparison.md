@@ -4,7 +4,8 @@ name: "불법 점거법: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["재산법", "형법", "주거법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Barcelona_okupa_Can_Vies.jpg/1280px-Barcelona_okupa_Can_Vies.jpg"
+imageCredit: "Otto Normalverbraucher, <a href=\"https://commons.wikimedia.org/wiki/File:Barcelona_okupa_Can_Vies.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Squatting"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 불법 점거에 대한 접근은 민사상 점유법과 형사상 주거침입 규정의 상호작용을 통해 운영된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원. 민법 제245조에 따른 20년 점유취득시효는 대법원 판례로 구체화되었다." loading="lazy" />
+<figcaption>서울 서초동의 대법원. 민법 제245조에 따른 20년 점유취득시효는 대법원 판례로 구체화되었다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **민법 -- 취득시효:**
 
@@ -92,7 +98,17 @@ lastUpdated: "2026-03-11"
 
 독일의 불법 점거에 대한 법적 취급은 등기된 재산권에 거의 절대적인 보호를 제공하는 토지등기부(Grundbuch) 시스템에 의해 근본적으로 형성된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Hafenstrassen_H%C3%A4user_-_panoramio.jpg/1280px-Hafenstrassen_H%C3%A4user_-_panoramio.jpg" alt="1981년 점거된 뒤 협동조합을 통해 합법화된 함부르크 장크트파울리의 하펜슈트라세 주택들." loading="lazy" />
+<figcaption>1981년 점거된 뒤 협동조합을 통해 합법화된 함부르크 장크트파울리의 하펜슈트라세 주택들.<span class="credit">hh oldman, <a href="https://commons.wikimedia.org/wiki/File:Hafenstrassen_H%C3%A4user_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **등기된 토지에 대한 시효취득 불인정:** 보통법 체계와 달리, 독일법은 등기된 부동산에 대한 시효취득(Ersitzung)을 인정하지 않는다. BGB Section 937은 시효취득을 동산에 한정한다(10년간의 선의 점유 필요). 토지등기부령(GBO)에 의해 확립된 토지등기부 시스템은 점유 기간에 관계없이 단순한 물리적 점유로는 극복할 수 없는 정확성의 추정(Section 891 BGB)을 생성한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Rigaer_Stra%C3%9Fe_94_in_Berlin-Friedrichshain.jpg/1280px-Rigaer_Stra%C3%9Fe_94_in_Berlin-Friedrichshain.jpg" alt="오랜 분쟁의 대상이 된 베를린 프리드리히스하인의 점거 건물 리가어 슈트라세 94." loading="lazy" />
+<figcaption>오랜 분쟁의 대상이 된 베를린 프리드리히스하인의 점거 건물 리가어 슈트라세 94.<span class="credit">Singlespeedfahrer, <a href="https://commons.wikimedia.org/wiki/File:Rigaer_Stra%C3%9Fe_94_in_Berlin-Friedrichshain.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 **BGB Section 985 -- 반환청구권(Herausgabeanspruch):** 등기된 소유자는 언제든지 점유자에게 재산의 반환을 요구할 수 있다. 이 권리는 시간의 경과로 소멸하지 않는다(보통법에서 시효취득이 소유자의 권원을 소멸시키는 것과 대조적이다).
 
@@ -115,6 +131,11 @@ lastUpdated: "2026-03-11"
 ### ECHR -- 제1의정서 제1조(재산)
 
 **J.A. Pye (Oxford) Ltd v. United Kingdom (Application No. 44302/02, 대재판부 판결, 2007년 8월 30일):** 대재판부는 10대 7의 표결로 1980년 소멸시효법에 따른 영국의 시효취득 제도가 제1의정서 제1조를 위반하지 않는다고 판시하였다. 신청인들은 12년간의 시효취득을 통해 23헥타르의 농지에 대한 권원을 상실하였다. 대재판부는 시효취득 제도가 공익(법적 확실성, 권리 실효 방지, 토지 거래 촉진)에 부합하는 정당한 목적에 기여하며, 재산권 규제에 있어 국가의 넓은 판단의 여지 내에 있다고 인정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="프랑스 스트라스부르의 유럽인권재판소. Yordanova v. Bulgaria(2012)는 오래된 로마인 거주지를 철거하기 전 비례성 심사가 필요하다고 판시했다." loading="lazy" />
+<figcaption>프랑스 스트라스부르의 유럽인권재판소. Yordanova v. Bulgaria(2012)는 오래된 로마인 거주지를 철거하기 전 비례성 심사가 필요하다고 판시했다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Depalle v. France (Application No. 34044/02, 대재판부 판결, 2010년 3월 29일):** 대재판부는 공유 해양 영역에 건축된 주택의 철거 문제를 다루면서, 공식적 재산권이 없더라도 신청인의 장기 점유가 제1의정서 의미 내에서 "재산"을 형성하였으나 침해는 정당화된다고 판시하였다.
 

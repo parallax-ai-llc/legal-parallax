@@ -4,7 +4,8 @@ name: "제재법: 관할권 간 법적 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["국제법", "통상법", "외교정책"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/UN_Security_Council_Nov_16_2023.jpg/1280px-UN_Security_Council_Nov_16_2023.jpg"
+imageCredit: "Wikiweeki, <a href=\"https://commons.wikimedia.org/wiki/File:UN_Security_Council_Nov_16_2023.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/International_sanctions"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 
 대한민국의 제재 체계는 한반도 분단과 북한과의 지속적인 정전 상태에 의해 독특하게 형성되어 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/24/Kaesong_model_complex.jpg" alt="대북 제재 강화 속에 2016년 가동이 중단된 개성공업지구의 모형." loading="lazy" />
+<figcaption>대북 제재 강화 속에 2016년 가동이 중단된 개성공업지구의 모형.<span class="credit">Kaesong_model_complex1.jpg: User:Mimura derivative work: Hic et nunc, <a href="https://commons.wikimedia.org/wiki/File:Kaesong_model_complex.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **대외무역법:** 이 법률은 유엔 안전보장이사회 제재를 포함한 무역 제재 이행을 위한 일반적 체계를 제공한다. 제53조는 산업통상자원부장관이 국가안보, 국제의무 이행, 국제 평화 유지를 위해 필요한 경우 특정 국가나 단체와의 무역을 제한 또는 금지할 수 있도록 권한을 부여한다. 무역 제한 위반 시 최대 7년의 징역 또는 제한 물품 가치의 2배까지의 벌금이 부과된다(제69조).
 
 **남북교류협력에 관한 법률:** 이 법률은 남한과 북한 간의 모든 경제적, 문화적, 인도적 교류를 규율한다. 제9조에 따라 북한과의 교역이나 협력에 종사하고자 하는 모든 사람은 통일부장관의 승인을 받아야 한다. 북한의 핵실험과 미사일 발사에 이어 정부는 남북경제활동을 점진적으로 제한하여, 2016년 2월 개성공단의 포괄적 가동 중단으로 귀결되었다.
@@ -49,6 +55,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 미국은 세계에서 가장 광범위한 제재 체제를 운영하며, 주요 법적 권한은 비상 권한 법률을 통해 대통령에게 부여되어 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Treasury_Annex.JPG" alt="해외자산통제실(OFAC)이 들어선 워싱턴 D.C.의 재무부 별관." loading="lazy" />
+<figcaption>해외자산통제실(OFAC)이 들어선 워싱턴 D.C.의 재무부 별관.<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Treasury_Annex.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **국제비상경제권한법(IEEPA, 50 U.S.C. Section 1701 et seq.):** IEEPA는 대통령이 국가비상사태를 선포한 후 외국, 단체 또는 개인과의 경제적 거래를 규제하거나 금지할 수 있도록 권한을 부여한다. IEEPA는 대부분의 미국 제재 프로그램의 법적 근거이다. Dames & Moore v. Regan, 453 U.S. 654 (1981)에서 대법원은 알제 협정에 따라 이란 정부 자산에 대한 압류를 무효화하고 이란에 대한 청구를 정지시킨 대통령의 권한을 지지하였다.
 
@@ -94,6 +105,11 @@ lastUpdated: "2026-03-11"
 ### EU 제재 체계
 
 **법적 근거:** EU 제한적 조치는 2단계 절차를 통해 채택된다: (1) EU조약 제29조에 따른 이사회 결정이 정치적 체계를 수립하고, (2) EU기능조약 제215조에 따른 이사회 규정이 조치에 구속력 있는 법적 효력을 부여한다. 유럽위원회가 이행과 준수 감시를 담당한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소. Kadi 판결(2008)에서 유엔 제재를 이행하는 EU 조치도 기본권을 존중해야 한다고 판시했다." loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소. Kadi 판결(2008)에서 유엔 제재를 이행하는 EU 조치도 기본권을 존중해야 한다고 판시했다.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **러시아 제재 패키지 (2022-2025):** EU는 EU 역사상 가장 포괄적인 제재 체제를 구성하는 14차례 이상의 러시아 제재 패키지를 채택하였다:
 

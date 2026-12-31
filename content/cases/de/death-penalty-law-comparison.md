@@ -4,7 +4,8 @@ name: "Todesstrafe & Kapitalstrafe: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Strafrecht", "Verfassungsrecht", "Menschenrechte"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Overview_of_the_Old_Seodaemun_Prison_%28%EA%B5%AC%EC%84%9C%EB%8C%80%EB%AC%B8%ED%98%95%EB%AC%B4%EC%86%8C%29.jpg/1280px-Overview_of_the_Old_Seodaemun_Prison_%28%EA%B5%AC%EC%84%9C%EB%8C%80%EB%AC%B8%ED%98%95%EB%AC%B4%EC%86%8C%29.jpg"
+imageCredit: "Noh Mun Duek, <a href=\"https://commons.wikimedia.org/wiki/File:Overview_of_the_Old_Seodaemun_Prison_(%EA%B5%AC%EC%84%9C%EB%8C%80%EB%AC%B8%ED%98%95%EB%AC%B4%EC%86%8C).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Capital_punishment"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ Am 25. Februar 2010 entschied das Verfassungsgericht Koreas in einer 5-4-Entsche
 
 Diese knappe Mehrheit -- eine Stimme -- hat die anhaltende Debatte darüber befeuert, ob eine künftige Anfechtung das Gleichgewicht zur Verfassungswidrigkeit kippen könnte.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="Das Verfassungsgericht Koreas, das die Todesstrafe 2010 mit 5 zu 4 Stimmen bestätigte" loading="lazy" />
+<figcaption>Das Verfassungsgericht Koreas, das die Todesstrafe 2010 mit 5 zu 4 Stimmen bestätigte<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ### Gesetzgebungsversuche
 
 Seit 1999 wurden mehrere Gesetzesentwürfe zur Abschaffung der Todesstrafe in die Nationalversammlung eingebracht. Im Jahr 2004 unterstützten 175 Mitglieder der Nationalversammlung (von 299) einen Abschaffungsentwurf, der jedoch ohne Abstimmung verfiel. Weitere Abschaffungsentwürfe wurden 2008, 2012, 2016 und 2020 eingebracht, keiner erreichte eine Plenarabstimmung.
@@ -106,6 +112,11 @@ Staaten verwenden verschiedene Methoden, oft mit Alternativen, falls die Giftspr
 
 Idaho erließ am 12. März 2025 HB 37 und machte das Erschießungskommando zur primären Hinrichtungsmethode. South Carolina führte am 7. März 2025 die erste Hinrichtung durch ein Erschießungskommando in den USA seit 15 Jahren mit der Hinrichtung von Brad Sigmon durch.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d6/SQ_old_execution_room.jpg" alt="Die ehemalige Hinrichtungskammer des Staatsgefängnisses San Quentin in Kalifornien" loading="lazy" />
+<figcaption>Die ehemalige Hinrichtungskammer des Staatsgefängnisses San Quentin in Kalifornien<span class="credit">California Department of Corrections and Rehabilitation, <a href="https://commons.wikimedia.org/wiki/File:SQ_old_execution_room.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Anstieg der Hinrichtungen 2025
 
 Nach Jahren rückläufiger Hinrichtungszahlen kam es 2025 zu einem dramatischen Anstieg. Florida führte das Land mit 15 Hinrichtungen an, gefolgt von Alabama und Texas mit jeweils 5. Die überwiegende Mehrheit fand in Südstaaten statt, mit nur fünf an anderen Orten (zwei in Arizona, zwei in Indiana, eine in Missouri).
@@ -123,6 +134,11 @@ Nach Jahren rückläufiger Hinrichtungszahlen kam es 2025 zu einem dramatischen 
 | **Glossip v. Gross**, 576 U.S. 863 | 2015 | Giftspritze mit Midazolam stellt keine grausame und ungewöhnliche Strafe dar; Beschwerdeführer müssen eine bekannte und verfügbare Alternative benennen |
 | **Glossip v. Oklahoma**, 604 U.S. ___ | 2025 | Verurteilung und Todesurteil wegen staatsanwaltschaftlichen Fehlverhaltens aufgehoben; Unterdrückung wesentlicher psychiatrischer Beweise eines Hauptzeugen |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="Der U.S. Supreme Court, der die Todesstrafe aussetzte (Furman, 1972) und dann wieder zuließ (Gregg, 1976)" loading="lazy" />
+<figcaption>Der U.S. Supreme Court, der die Todesstrafe aussetzte (Furman, 1972) und dann wieder zuließ (Gregg, 1976)<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Trotzhandlung gegen Kennedy v. Louisiana
 
 In einer bemerkenswerten Tendenz haben Florida (2023), Tennessee (2024), Idaho (2025) und Alabama (2025) Gesetze zur Verhängung der Todesstrafe für Kindesvergewaltigung erlassen, die direkt der Entscheidung des Supreme Court von 2008 in Kennedy v. Louisiana widersprechen. Diese Gesetze werden voraussichtlich verfassungsrechtlich angefochten werden.
@@ -136,6 +152,11 @@ Artikel 102 des Grundgesetzes für die Bundesrepublik Deutschland bestimmt in se
 > *"Die Todesstrafe ist abgeschafft."*
 
 Diese Vorschrift trat am 23. Mai 1949 in Kraft und machte Deutschland zu einer der frühesten Nationen, die die Kapitalstrafe verfassungsmäßig abschafften. Artikel 102 ist durch die "Ewigkeitsklausel" des Artikels 79 Abs. 3 geschützt, die Verfassungsänderungen verbietet, die die in den Artikeln 1 und 20 niedergelegten Grundsätze berühren -- und damit im weiteren Sinne, wie Rechtsgelehrte weithin argumentieren, auch Artikel 102 als Ausdruck der Menschenwürde nach Artikel 1 Abs. 1.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Pr%C3%A4ambel_Grundgesetz_1949.jpeg/1280px-Pr%C3%A4ambel_Grundgesetz_1949.jpeg" alt="Das Grundgesetz von 1949, dessen Artikel 102 lautet: „Die Todesstrafe ist abgeschafft.“" loading="lazy" />
+<figcaption>Das Grundgesetz von 1949, dessen Artikel 102 lautet: „Die Todesstrafe ist abgeschafft.“<span class="credit">Parlamentarischer Rat, <a href="https://commons.wikimedia.org/wiki/File:Pr%C3%A4ambel_Grundgesetz_1949.jpeg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Historischer Kontext
 
@@ -203,6 +224,11 @@ Die Große Kammer entschied, dass die Türkei gegen die Artikel 3, 5 und 6 verst
 **Al-Saadoon und Mufdhi v. Vereinigtes Königreich (2010), Beschwerde Nr. 61498/08:**
 Der Gerichtshof stellte fest, dass die Übergabe von zwei irakischen Häftlingen, die von britischen Streitkräften festgehalten wurden, an irakische Behörden, wo ihnen die Todesstrafe drohte, gegen Artikel 3 verstieß. Bedeutsamerweise stellte der Gerichtshof fest, dass Artikel 2 der Konvention durch die konsistente Praxis der Mitgliedstaaten und die Annahme der Protokolle 6 und 13 "dahingehend geändert wurde, dass die Todesstrafe unter allen Umständen verboten ist", und bestätigte damit, dass das Verbot der Todesstrafe Teil des Grundrechts auf Leben gemäß der Konvention geworden ist.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### Mitgliedschaftsbedingungen des Europarats
 
 Seit 1994 verlangt der Europarat von allen neuen Mitgliedstaaten als Beitrittsbedingung, ein sofortiges Hinrichtungsmoratorium zu verhängen und sich zu verpflichten, das Protokoll Nr. 6 innerhalb eines bestimmten Zeitrahmens zu ratifizieren. Russland, das 1996 mit solchen Verpflichtungen beitrat, aber das Protokoll Nr. 6 nie ratifizierte, wurde im März 2022 nach seiner Invasion der Ukraine aus dem Europarat ausgeschlossen. Belarus bleibt der einzige europäische Staat, der aktiv Hinrichtungen vollstreckt, und wurde nie in den Rat aufgenommen.
@@ -220,6 +246,11 @@ Die vier Rechtsordnungen veranschaulichen unterschiedliche Wege zur oder weg von
 3. **Faktisches Moratorium (Südkorea):** Exekutive Zurückhaltung ohne Gesetzesänderung, die rechtliche Unsicherheit schafft. Die Todesstrafe bleibt im Gesetz verfügbar, Todestraktinsassen verbleiben in der Schwebe, und das Moratorium könnte theoretisch durch exekutive Entscheidung umgekehrt werden.
 
 4. **Aktive Beibehaltung mit interner Fragmentierung (Vereinigte Staaten):** Ein föderales Flickwerk, in dem Abschaffung und Beibehaltung koexistieren, mit einem jüngsten Trend zur Divergenz -- einige Staaten schaffen ab, während andere die erfassten Straftaten und Hinrichtungsmethoden ausweiten.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Capital_punishment_in_the_world.png/1280px-Capital_punishment_in_the_world.png" alt="Weltkarte zum Rechtsstatus der Todesstrafe" loading="lazy" />
+<figcaption>Weltkarte zum Rechtsstatus der Todesstrafe<span class="credit">Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Capital_punishment_in_the_world.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Menschenwürde als Rechtsdoktrin
 

@@ -4,7 +4,8 @@ name: "드론 규제: 관할권 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["기술법", "항공법", "프라이버시법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/DJI_Phantom_4K_drone_in_action.jpg/1280px-DJI_Phantom_4K_drone_in_action.jpg"
+imageCredit: "Suyash Dwivedi, <a href=\"https://commons.wikimedia.org/wiki/File:DJI_Phantom_4K_drone_in_action.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Regulation_of_drones"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ lastUpdated: "2026-03-11"
 - **원격조종사 자격증:** 상업 운영자는 FAA 승인 시험센터에서 항공학 지식 시험을 통과하여 원격조종사 자격증을 취득해야 한다. 자격증 보유자는 24개월마다 갱신 지식 시험을 통과해야 한다.
 - **운영 제한:** 가시권 내(VLOS) 운영; 지표면 위 최대 400피트; 주간 운영(충돌방지 조명이 있으면 시민 박명까지 연장); 최대 지상속도 시속 100마일; 사람 위 비행 금지(면제 또는 하위범주 준수 시 가능).
 - **면제:** FAA는 야간 운영, 사람 위 비행, BVLOS 비행 등 Part 107 제한을 초과하는 운영에 대한 면제를 발부할 수 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Federal_Aviation_Administration_headquarters_and_sign.jpg/1280px-Federal_Aviation_Administration_headquarters_and_sign.jpg" alt="워싱턴 D.C.의 미국 연방항공청(FAA) 본부" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방항공청(FAA) 본부<span class="credit">Runner1928, <a href="https://commons.wikimedia.org/wiki/File:Federal_Aviation_Administration_headquarters_and_sign.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### FAA 재승인법 2024
 
@@ -132,6 +138,11 @@ EU는 가장 포괄적인 초국가적 드론 규제 체계를 수립하였다.
 ### EASA (유럽연합항공안전청)
 
 EASA는 EU 드론 정책의 중앙 규제 기관으로서, 이행 규칙, 지침 자료, 허용 가능한 준수 수단을 개발한다. EASA는 인증 범주 드론에 대한 형식인증을 수행하고 특정 범주 운영을 위한 표준 시나리오를 승인한다. EASA는 2023년에 "드론 전략 2.0"을 발표하여 2030년까지 일상적 BVLOS 운영과 도심항공교통으로 가는 경로를 제시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/EASA_Headquarters_-_EASA_Direktion.jpg/1280px-EASA_Headquarters_-_EASA_Direktion.jpg" alt="쾰른의 유럽연합 항공안전청(EASA) 본부" loading="lazy" />
+<figcaption>쾰른의 유럽연합 항공안전청(EASA) 본부<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:EASA_Headquarters_-_EASA_Direktion.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 유럽인권재판소
 

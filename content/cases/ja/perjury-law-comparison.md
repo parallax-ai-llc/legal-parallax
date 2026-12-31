@@ -4,7 +4,8 @@ name: "偽証：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "裁判手続", "司法の公正"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Statua_Iustitiae.jpg"
+imageCredit: "Deval Kulshrestha, <a href=\"https://commons.wikimedia.org/wiki/File:Statua_Iustitiae.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Perjury"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ lastUpdated: "2026-03-11"
 
 **南山3億ウォン事件：** 元新韓銀行会長の辛相勲（シン・サンフン）と元総裁の李柏淳（イ・ベクスン）は偽証の罪で無罪となった。控訴審裁判所は最高裁判例に依拠し、被告人が手続上証人として証言する資格がある場合でも、被告人としての地位が優先し、自己の犯罪に関連する虚偽の証言について偽証罪に問うことはできないと判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル・瑞草洞にある韓国大法院の庁舎。" loading="lazy" />
+<figcaption>ソウル・瑞草洞にある韓国大法院の庁舎。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **李在明偽証教唆事件（2024年）：** この政治色の強い事件は偽証教唆法の境界を試した。検察は野党党首に対し3年の懲役を求刑し、李が証人に自身の過去の前科について嘘をつくよう指示したと主張した。無罪判決は、教唆を立証するために必要な高い立証基準を浮き彫りにした。
 
 ## 米国
@@ -90,6 +96,11 @@ lastUpdated: "2026-03-11"
 ### 画期的判例
 
 **Bronston v. United States, 409 U.S. 352 (1973)：** 最高裁判所は全員一致で、宣誓の下での文字通り真実であるが誤解を招く回答は偽証に該当しないと判示した。映画プロデューサーのサミュエル・ブロンストンは破産手続きにおいて、スイスの銀行口座を持ったことがあるかと問われ、「会社は約6ヶ月間そこに口座を持っていた」と回答した。この陳述は真実であったが、5年間保有していた個人のスイス口座を隠していた。裁判所は、偽証法は故意の虚偽を対象とするものであり、誤解を招く含意ではないとし、正確なフォローアップの質問をする責任は尋問する弁護士にあると判断した。この判例は「文字通りの真実」の抗弁に関する主要な先例であり続けている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Bronston v. United States(1973年)で連邦偽証罪を文字どおり虚偽の答えに限定した合衆国最高裁判所。" loading="lazy" />
+<figcaption>Bronston v. United States(1973年)で連邦偽証罪を文字どおり虚偽の答えに限定した合衆国最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **United States v. Dunnigan, 507 U.S. 87 (1993)：** 最高裁判所は公判証言中に犯された偽証に対する量刑加重を支持した。シャロン・ダニガンはコカイン共謀事件の裁判で自ら証言し、他の証人の有罪立証的陳述を否認した。地方裁判所は彼女が偽証を犯したと認定し、量刑ガイドラインの第3C1.1条に基づいて量刑を加重した。裁判所は、地方裁判所が被告人が重要事項について故意に虚偽の証言を行ったとの具体的な認定を行うことを条件に、この慣行が自己弁護のための証言権を違憲的に負担するものではないと判示した。
 
@@ -140,6 +151,11 @@ lastUpdated: "2026-03-11"
 ### ECHRの画期的判例
 
 **Vidal v. Belgium（1992年）：** 欧州裁判所は、ブリュッセル控訴院がいかなる弁護側証人の尋問も拒否し、脱獄を幇助した罪で告発された刑務官である申立人を4年の懲役に処した場合に、第6条の違反を認定した。裁判所は、第6条第3項(d)がすべての要請された証人の尋問を要求するものではないが、理由なくいかなる弁護側証人の尋問をも拒否することは、公正な裁判と両立しない程度に弁護の権利を制限すると判示した。この事件は、信頼できない証拠または虚偽の証拠に対する防護策としての対審的な証言検証の重要性を強調している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Doorson v. The Netherlands（1996年）：** 裁判所は匿名証人の証言の使用を認めたが、有罪判決が「もっぱらまたは決定的に」そのような証言に基づくべきではないと判示した。この原則は後に「唯一のまたは決定的な規則」として法典化され、異議を唱えられていない――そして潜在的に虚偽の――証言が有罪判決の基礎となるリスクを制限している。
 

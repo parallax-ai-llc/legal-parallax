@@ -4,7 +4,8 @@ name: "肇事逃逸：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "交通法", "道路安全"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Gunpo_City_Hosu-ro_School_Zone_20240722.jpg/1280px-Gunpo_City_Hosu-ro_School_Zone_20240722.jpg"
+imageCredit: "LandAndTree, <a href=\"https://commons.wikimedia.org/wiki/File:Gunpo_City_Hosu-ro_School_Zone_20240722.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hit_and_run"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ lastUpdated: "2026-03-11"
 **大法院判决2012Do6141：** 法院认为，留在现场并提供救助的义务在意识到事故发生时即刻产生，无论驾驶人对伤害严重程度的主观判断如何。观察到行人被撞的驾驶人不能以伤势看起来轻微为由逃避责任。
 
 **大法院判决2018Do10112：** 法院澄清，"逃逸"（도주）不仅需要身体上离开现场，还需要具有逃避身份确认和救助法律义务的意图。短暂离开现场到附近拨打急救电话并有意返回的驾驶人不构成肇事逃逸。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔的韩国大法院。" loading="lazy" />
+<figcaption>位于首尔的韩国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 尹昌浩法（2018年）
 
@@ -121,6 +127,11 @@ lastUpdated: "2026-03-11"
 
 **BGH 4 StR 230/17：** 法院澄清了"参与"的范围，认为位置对事故有贡献的停放车辆的驾驶人即使在事故发生时不在场也是"参与者"，在得知事故后产生随后的报告义务。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="位于原大公储君宫的卡尔斯鲁厄德国联邦最高法院（Bundesgerichtshof）。" loading="lazy" />
+<figcaption>位于原大公储君宫的卡尔斯鲁厄德国联邦最高法院（Bundesgerichtshof）。<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### 交通事故受害者救助协会（Verkehrsopferhilfe e.V.）
 
 德国的交通事故受害者救助协会作为无法确认身份或未投保驾驶人的受害人保障基金。该协会由在德国运营的所有机动车保险公司的缴款提供资金，在肇事逃逸事件中无法确认责任驾驶人身份时，赔偿受害人的人身伤害，并在有限情况下赔偿财产损失。
@@ -134,6 +145,11 @@ lastUpdated: "2026-03-11"
 **Anna Todorova v. Bulgaria案（申请号23302/03，2009年）：** 法院认定保加利亚当局在一起致命肇事逃逸事件中未能进行有效调查，构成程序性违反第2条。调查的特征是严重的延误、未能保全现场法医证据，最终导致肇事者逍遥法外。法院强调，第2条下的程序性义务要求各国建立能够查明事实、追究过错方责任并提供适当救济的有效司法制度。
 
 **Smiljanić v. Croatia案（申请号35983/14，2021年）：** 法院认定在程序层面违反第2条，认为克罗地亚当局对一起致命肇事逃逸的调查因未能收集和保全证据、过度延误以及受害者家属未能有实质性地参与诉讼程序而属无效。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 《1968年维也纳道路交通公约》
 

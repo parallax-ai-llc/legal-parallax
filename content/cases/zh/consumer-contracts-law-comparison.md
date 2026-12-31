@@ -4,7 +4,8 @@ name: "消费者合同：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["合同法", "消费者保护", "商法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Kirchenallee_-_Verbraucherzentrale_Hamburg.jpg"
+imageCredit: "Oxfordian Kissuth, <a href=\"https://commons.wikimedia.org/wiki/File:Kirchenallee_-_Verbraucherzentrale_Hamburg.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Consumer_protection"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ lastUpdated: "2026-03-11"
 
 韩国制度的一个显著特征是公平交易委员会有权主动审查和批准指定行业使用的格式合同条款。根据《约款规制法》第19-2条，公平交易委员会为电信、保险、房地产经纪和公寓管理等行业发布示范格式条款。在这些行业中实质性偏离示范条款的企业面临监管审查和可能的纠正令。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Fair_Trade_Commission_%28South_Korea%29.jpg/1280px-Fair_Trade_Commission_%28South_Korea%29.jpg" alt="韩国公平交易委员会大楼" loading="lazy" />
+<figcaption>韩国公平交易委员会可依据《格式条款规制法》审查和批准标准合同条款，并责令纠正不公平条款。<span class="credit">user:altostratus, <a href="https://commons.wikimedia.org/wiki/File:Fair_Trade_Commission_(South_Korea).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 消费者纠纷解决
 
 韩国消费者院（한국소비자원）运营消费者纠纷调解委员会，提供低成本的诉讼替代方案。2024年，消费者院收到约58,000件消费者投诉，通过调解或和解解决了约75%。公平交易委员会发布的《消费者纠纷解决基准》（소비자분쟁해결기준）为各类消费者纠纷的赔偿确立了详细指南。
@@ -84,6 +90,11 @@ lastUpdated: "2026-03-11"
 ### 仲裁与集体诉讼豁免
 
 美国消费者合同法的一个显著特征是强制性争议前仲裁条款和集体诉讼豁免条款的广泛可执行性。继最高法院在AT&T Mobility LLC v. Concepcion案（563 U.S. 333 (2011)）和Epic Systems Corp. v. Lewis案（584 U.S. 497 (2018)）的裁决之后，《联邦仲裁法》（9 U.S.C. Sections 1-16）优先适用于会使仲裁协议无效的州法律。这一框架遭到消费者权益倡导者的大量批评，他们认为它实质上消除了小额消费者索赔获得集体救济的途径。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>美国最高法院在AT&amp;T Mobility LLC v. Concepcion案（2011年）中认定，《联邦仲裁法》优先于使消费者合同中集团诉讼放弃条款无效的州法规则。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 州消费者保护
 
@@ -136,6 +147,11 @@ lastUpdated: "2026-03-11"
 ### 欧盟法院标志性裁决
 
 欧盟法院在发展消费者合同法方面发挥了变革性作用：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="卢森堡的欧盟法院" loading="lazy" />
+<figcaption>自Océano Grupo案（2000年）以来，欧盟法院要求成员国法院依职权审查消费者合同条款是否不公平。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Océano Grupo Editorial SA v. Roció Murciano Quintero案（合并案件C-240/98至C-244/98, 2000年）：** 法院裁定国内法院可以依职权认定合同条款是否不公平，确立了已成为欧盟消费者保护基石的依职权司法审查原则。
 

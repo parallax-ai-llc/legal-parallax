@@ -4,7 +4,8 @@ name: "中央银行独立性：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["银行法", "货币政策", "宪法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg/1280px-European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg"
+imageCredit: "Norbert Nagel, <a href=\"https://commons.wikimedia.org/wiki/File:European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Central_bank"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国银行（한국은행，BOK）于1950年6月12日依据《韩国银行法》（한국은행법）成立，仅在朝鲜战争爆发前数周。原始立法将中央银行牢牢置于财政部控制之下，财政部长担任金融货币委员会（금융통화위원회）主席。这一安排反映了后殖民发展型国家模式，货币政策从属于政府主导的工业化。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/36/Bank_of_Korea_002.jpg" alt="首尔的韩国银行旧本馆" loading="lazy" />
+<figcaption>依据《韩国银行法》于1950年6月12日成立的韩国银行，其历史性本馆位于首尔市中心。<span class="credit">ja:User:Otraff, <a href="https://commons.wikimedia.org/wiki/File:Bank_of_Korea_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 1997年亚洲金融危机催生了BOK治理结构的根本性重组。1997年修订的《韩国银行法》于1998年4月1日生效，引入了若干关键改革：
 
@@ -70,6 +76,11 @@ lastUpdated: "2026-03-11"
 
 联邦储备系统依据1913年12月23日伍德罗·威尔逊总统签署的《联邦储备法》创建。该系统由位于华盛顿特区的理事会、十二家地区联邦储备银行和联邦公开市场委员会（FOMC）组成。美联储的独立性不受宪法保障，而是建立在法定条款和历史惯例之上。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg/1280px-Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg" alt="华盛顿特区的马里纳·S·埃克尔斯联邦储备委员会大楼" loading="lazy" />
+<figcaption>依据1913年《联邦储备法》设立的联邦储备系统理事会位于华盛顿特区的埃克尔斯大楼。<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **理事会任命与任期：** 理事会的七名成员由总统任命、参议院确认，任期为交错排列的14年（12 U.S.C. § 241）。这一延长的任期——联邦任命中最长的固定任期——旨在使理事会成员免受短期政治压力。主席和副主席由总统从现任理事中指定，任期四年（12 U.S.C. § 242）。
 
 **免职保护：** 《联邦储备法》规定理事会成员可由总统"因故"免职（12 U.S.C. § 242）。最高法院在Humphrey's Executor v. United States, 295 U.S. 602 (1935)案中确立，国会可将总统对独立机构官员的免职权限制为"因故"免职，为美联储独立性提供了宪法基础。然而，在Seila Law LLC v. Consumer Financial Protection Bureau, 591 U.S. 197 (2020)案推翻了单一局长的因故免职保护后，这一保护的范围受到质疑，但美联储理事会的多成员结构使其有别于消费者金融保护局。
@@ -100,6 +111,11 @@ lastUpdated: "2026-03-11"
 
 德国联邦银行（Deutsche Bundesbank）依据1957年7月26日的《联邦银行法》（BBankG）成立，旨在有意识地对抗魏玛共和国的恶性通胀经历以及纳粹时代将帝国银行从属于政治权力的做法。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Deutschebundesbank001.jpg/1280px-Deutschebundesbank001.jpg" alt="美因河畔法兰克福的德意志联邦银行总部" loading="lazy" />
+<figcaption>依据1957年《联邦银行法》设立的法兰克福德意志联邦银行，被设计为对魏玛和纳粹时期通货膨胀经历的制衡。<span class="credit">dontworry, <a href="https://commons.wikimedia.org/wiki/File:Deutschebundesbank001.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BBankG第12条——不受政府指令：** "德意志联邦银行在行使本法授予的权力时，不受联邦政府指令的约束。"这一条款在战后中央银行立法中史无前例，为后来ECB所采用的模板奠定了基础。
 
 **BBankG第3条——使命：** 联邦银行的首要义务是"保障货币"（die Währung zu sichern），被解释为维持物价稳定。这一单一使命与联邦储备的双重使命形成鲜明对比。
@@ -113,6 +129,11 @@ lastUpdated: "2026-03-11"
 ### 宪法基础
 
 德国《基本法》（Grundgesetz）最初不包含有关中央银行独立性的具体条款。然而，1992年修订的《基本法》第88条（"联邦应设立一家以发行货币和通货为职能的联邦银行"）增加了："其职责和权力可移交给独立的、以确保物价稳定为首要目标的欧洲中央银行。"这一宪法修正案为ECB的独立性及其物价稳定使命提供了明确的国内法律依据。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="卡尔斯鲁厄的联邦宪法法院大楼" loading="lazy" />
+<figcaption>联邦宪法法院审查依据《基本法》第88条移交货币权力是否不逾宪法界限，2020年 PSPP 判决（2 BvR 859/15）即为一例。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 欧洲人权法院/欧盟
 
@@ -137,6 +158,11 @@ lastUpdated: "2026-03-11"
 ### 欧盟法院判例法
 
 **Case C-11/00, Commission v. ECB (OLAF) [2003] ECR I-7147：** 法院裁定ECB受欧盟反欺诈调查条例（OLAF）约束，澄清独立性涉及货币政策职能，并不构成对欧盟法律秩序的一般豁免。判决确立，独立性"不产生将[ECB]完全脱离欧洲共同体并使其免于共同体法律一切规则约束的后果"。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="卢森堡的欧盟法院" loading="lazy" />
+<figcaption>欧盟法院在 Gauweiler（2015年）和 Weiss（2018年）案中认可了欧洲央行的债券购买计划。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Case C-62/14, Gauweiler and Others v. Deutscher Bundestag（OMT案）[2015] ECLI:EU:C:2015:400：** 法院维持了ECB的直接货币交易（OMT）计划，认定其属于ECB的货币政策使命范围而非构成被禁止的经济政策或货币融资。该判决确认了ECB在选择货币政策工具方面的广泛裁量权。
 

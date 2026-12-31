@@ -4,7 +4,8 @@ name: "Contribution & Indemnity: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Tort Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg"
+imageCredit: "Gerd Eichmann, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Contribution_(law)"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ Contribution and indemnity -- the legal mechanisms by which liability is allocat
 ### Legal Framework
 
 South Korea's approach to contribution and indemnity is grounded in the Civil Act's provisions on joint tort liability and joint obligations, with judicial development filling gaps in the statutory framework.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea building in Seoul" loading="lazy" />
+<figcaption>Korean contribution law rests on the Civil Act's rules on joint tort liability, with the Supreme Court of Korea filling statutory gaps.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Civil Act Article 760 -- Joint Tort Liability (공동불법행위):** Article 760(1) provides: "Where several persons have jointly committed a tortious act, they shall be jointly and severally liable for the resulting damage." Article 760(2) extends joint liability to instigators and accessories. Article 760(3) establishes a presumption of joint liability where one of several concurrent tortfeasors cannot be identified as the actual cause.
 
@@ -80,6 +86,11 @@ U.S. contribution and indemnity law has undergone dramatic transformation from t
 
 **McDermott, Inc. v. AmClyde, 511 U.S. 202 (1994):** The Supreme Court held that in admiralty cases with settling and non-settling tortfeasors, a proportionate-share approach to settlement credits best serves the interests of fairness, and non-settling defendants are liable only for their proportionate share of the judgment.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court building in Washington, D.C." loading="lazy" />
+<figcaption>In McDermott, Inc. v. AmClyde (1994) the U.S. Supreme Court adopted a proportionate-share approach to settlement credits in admiralty cases.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Knabe v. National Supply Division, 592 F.2d 841 (5th Cir. 1979):** Applied comparative contribution principles in product liability, holding that contribution shares should be based on relative fault rather than equal division.
 
 **Weyerhaeuser Co. v. Commercial Union Insurance Co., 142 Wash. 2d 654 (2000):** Illustrative of the modern approach to contractual indemnity interpretation, requiring clear and unequivocal language to shift liability for the indemnitee's own negligence.
@@ -87,6 +98,11 @@ U.S. contribution and indemnity law has undergone dramatic transformation from t
 ### Federal Statutory Contribution
 
 Several federal statutes create specific contribution regimes:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Wade_%28ABM%29_Superfund_Site.jpg/1280px-Wade_%28ABM%29_Superfund_Site.jpg" alt="Wade (ABM) Superfund site in Chester, Pennsylvania" loading="lazy" />
+<figcaption>CERCLA Section 113(f) gives parties liable for cleaning up Superfund sites, such as this one in Chester, Pennsylvania, contribution claims allocated on equitable factors.<span class="credit">Dwkaminski, <a href="https://commons.wikimedia.org/wiki/File:Wade_(ABM)_Superfund_Site.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **CERCLA Section 113(f)(1) (42 U.S.C. Section 9613(f)(1)):** Provides contribution rights among parties liable for environmental contamination cleanup costs, with allocation based on equitable factors.
 - **Securities Exchange Act Section 11(f) (15 U.S.C. Section 77k(f)):** Provides for contribution among persons liable under Section 11 for material misstatements in securities registration statements.

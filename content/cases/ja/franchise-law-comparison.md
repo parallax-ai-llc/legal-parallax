@@ -4,7 +4,8 @@ name: "フランチャイズ法：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["契約法", "商法", "事業規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/7-Eleven_store_Ahyeon_shop_20180915_134614.jpg/1280px-7-Eleven_store_Ahyeon_shop_20180915_134614.jpg"
+imageCredit: "LERK, <a href=\"https://commons.wikimedia.org/wiki/File:7-Eleven_store_Ahyeon_shop_20180915_134614.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Franchising"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ KFTCはフランチャイズ規制の積極的な執行を追求してきた。�
 ### 法的枠組み
 
 米国はフランチャイズ法に対して連邦と州の二重の規制アプローチを採用している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="ワシントンD.C.の連邦取引委員会(FTC)庁舎" loading="lazy" />
+<figcaption>ワシントンD.C.の連邦取引委員会(FTC)庁舎<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **FTCフランチャイズ・ルール（16 CFR Part 436）：** 連邦取引委員会のフランチャイズ・ルールは、1978年に最初に公布され、2007年7月1日付で包括的に改定されたものであり、フランチャイザーに対して、フランチャイジー候補者が拘束力のある契約に署名したり、対価を支払ったりする少なくとも14暦日前に、23の指定項目の情報を含むフランチャイズ情報開示文書（FDD）を提供することを義務付けている。23項目には、フランチャイザーの事業経歴、訴訟履歴、破産履歴、初期およびに継続的な料金、フランチャイジーの義務、営業地域、財務実績表示、および監査済み財務諸表が含まれる。
 
@@ -111,6 +117,11 @@ FDDの第19項は、フランチャイザーが財務実績表示（収益主張
 ### EU競争法の枠組み
 
 欧州連合がフランチャイズ法に与える主な影響は、垂直的合意を規律する競争法規則を通じたものである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **垂直的一括免除規則（EU）2022/720：** （EU）330/2010規則に代わり2022年6月1日に発効した本規則は、フランチャイザーとフランチャイジーの双方の市場シェアが30パーセントを超えない場合に、フランチャイズ契約を含む垂直的合意に対するセーフハーバーを提供する。本規則は、フランチャイジーに対して特定のカテゴリーの顧客への販売や割り当てられた営業地域外での販売を禁止する義務、およびフランチャイザーの知的財産をフランチャイズの目的にのみ使用する義務を含む、フランチャイズシステムの運営に必要な一定の地域的および顧客制限を認めている。
 

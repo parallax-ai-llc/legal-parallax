@@ -4,7 +4,8 @@ name: "Organic Certification: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Agricultural Law", "Consumer Protection", "Food Safety"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Organic-vegetable-cultivation.jpeg/1280px-Organic-vegetable-cultivation.jpeg"
+imageCredit: "Hajhouse, <a href=\"https://commons.wikimedia.org/wiki/File:Organic-vegetable-cultivation.jpeg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Organic_certification"
 lastUpdated: "2026-03-11"
@@ -70,6 +71,11 @@ The United States established its organic regulatory framework through the Organ
 
 **Accredited Certifying Agents:** The NOP accredits public and private entities as certifying agents. As of 2025, approximately 80 certifying agents are accredited, including domestic organizations such as Oregon Tilth, California Certified Organic Farmers (CCOF), and Quality Assurance International, as well as foreign certifying agents operating in more than 120 countries.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/bc/National_Organic_Program.jpg" alt="USDA Organic seal" loading="lazy" />
+<figcaption>The USDA Organic seal, administered by the National Organic Program.<span class="credit">U.S. Department of Agriculture, <a href="https://commons.wikimedia.org/wiki/File:National_Organic_Program.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Labeling Categories
 
 | Category | Organic Content | Label Permitted |
@@ -79,6 +85,11 @@ The United States established its organic regulatory framework through the Organ
 | "Made with Organic [Ingredients]" | 70-95% organic ingredients | May list up to 3 organic ingredients; no USDA seal |
 | Less than 70% organic | Below 70% organic ingredients | May list organic ingredients in information panel only |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Organic_Apples_Pateros_WA_cropped.jpg" alt="Organic apples on a tree in Pateros, Washington" loading="lazy" />
+<figcaption>Organic apples grown in Pateros, Washington.<span class="credit">Christopher Thomas, <a href="https://commons.wikimedia.org/wiki/File:Organic_Apples_Pateros_WA_cropped.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Strengthening Organic Enforcement Rule (2024)
 
 The USDA published the Strengthening Organic Enforcement (SOE) final rule on January 19, 2023, with full compliance required by March 19, 2024. This rule represents the most significant update to organic regulations since the NOP's inception and addresses fraud vulnerabilities identified in the organic supply chain:
@@ -87,6 +98,11 @@ The USDA published the Strengthening Organic Enforcement (SOE) final rule on Jan
 - **Supply Chain Traceability:** All certified operations in the supply chain must maintain records sufficient to verify organic integrity from farm to final sale.
 - **Unannounced Inspections:** Certifying agents must conduct unannounced inspections of at least 5 percent of their certified operations annually.
 - **Fraud Investigation Authority:** The NOP's authority to investigate and take enforcement action against uncertified entities making fraudulent organic claims was strengthened.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/06/Organic_cattle_in_Ohio%2C_United_States.jpg" alt="Organic cattle grazing on a farm in Ohio" loading="lazy" />
+<figcaption>Organic cattle on a certified farm in Ohio; USDA organic certification covers livestock as well as crops.<span class="credit">U.S. Department of Agriculture, <a href="https://commons.wikimedia.org/wiki/File:Organic_cattle_in_Ohio,_United_States.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### Penalties
 
@@ -135,6 +151,11 @@ Organic control in Germany is performed by approximately 20 state-approved priva
 ### Market Context
 
 Germany has the largest organic market in Europe, with retail sales exceeding EUR 15 billion in 2023. The German federal government's agricultural policy strategy targets 30 percent organic farming by 2030, up from approximately 14 percent of agricultural land in 2024. This target is supported through the CAP strategic plan, which provides area-based payments for organic conversion and maintenance.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Share_of_arable_land_which_is_organic%2C_2022.png/1280px-Share_of_arable_land_which_is_organic%2C_2022.png" alt="World map of the share of arable land under organic farming in 2022" loading="lazy" />
+<figcaption>Share of arable land under organic farming, 2022 (Our World in Data).<span class="credit">Our World in Data, <a href="https://commons.wikimedia.org/wiki/File:Share_of_arable_land_which_is_organic,_2022.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## ECHR / EU
 

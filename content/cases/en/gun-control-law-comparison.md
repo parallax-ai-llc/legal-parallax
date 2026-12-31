@@ -4,7 +4,8 @@ name: "Gun Control: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Public Safety", "Firearms Regulation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Glock_17_%28transparent_background%29.jpg/1280px-Glock_17_%28transparent_background%29.jpg"
+imageCredit: "U.S. Bureau of Alcohol, Tobacco, Firearms and Explosives, <a href=\"https://commons.wikimedia.org/wiki/File:Glock_17_(transparent_background).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gun_control"
 lastUpdated: "2026-03-11"
@@ -62,6 +63,11 @@ The Second Amendment provides: "A well regulated Militia, being necessary to the
 
 **District of Columbia v. Heller, 554 U.S. 570 (2008):** The Supreme Court held 5-4 that the Second Amendment protects an individual right to possess firearms unconnected with service in a militia, and struck down the District of Columbia's handgun ban and trigger-lock requirement.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Antonin_Scalia_Official_SCOTUS_Portrait_crop.jpg/1280px-Antonin_Scalia_Official_SCOTUS_Portrait_crop.jpg" alt="Justice Antonin Scalia, author of the majority opinion in District of Columbia v. Heller (2008)." loading="lazy" />
+<figcaption>Justice Antonin Scalia, author of the majority opinion in District of Columbia v. Heller (2008).<span class="credit">Steve Petteway, photographer, Supreme Court of the United States, <a href="https://commons.wikimedia.org/wiki/File:Antonin_Scalia_Official_SCOTUS_Portrait_crop.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **McDonald v. City of Chicago, 561 U.S. 742 (2010):** The Court incorporated the Second Amendment against state and local governments through the Fourteenth Amendment.
 
 **New York State Rifle & Pistol Association v. Bruen, 597 U.S. 1 (2022):** The Court held 6-3 that the Second and Fourteenth Amendments protect an individual's right to carry a handgun for self-defense outside the home and that firearms regulations must be "consistent with this Nation's historical tradition of firearm regulation." The decision replaced the means-end scrutiny framework with a text, history, and tradition test.
@@ -105,6 +111,11 @@ Section 4 WaffG requires any person seeking to acquire, possess, or carry a fire
 
 **Winnenden Shooting (March 11, 2009):** A 17-year-old killed 15 people at the Albertville-Realschule in Winnenden, Baden-Württemberg, using his father's legally owned pistol, which had been stored improperly. The 2009 amendments introduced unannounced inspections of firearms storage, a national firearms register, and prohibited certain large-caliber firearms for sport shooting.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bundestag_Plenarsaal_24.06.2023_1.jpg/1280px-Bundestag_Plenarsaal_24.06.2023_1.jpg" alt="The plenary chamber of the German Bundestag, which tightened the Weapons Act after the Erfurt and Winnenden school shootings." loading="lazy" />
+<figcaption>The plenary chamber of the German Bundestag, which tightened the Weapons Act after the Erfurt and Winnenden school shootings.<span class="credit">Chaddy, <a href="https://commons.wikimedia.org/wiki/File:Bundestag_Plenarsaal_24.06.2023_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **2020 Amendments:** Following the Halle synagogue attack (2019) and the Hanau attack (2020), the WaffG was further amended to strengthen background checks, including queries to domestic intelligence agencies (Verfassungsschutz) before license issuance.
 
 ## ECHR & EU
@@ -112,6 +123,11 @@ Section 4 WaffG requires any person seeking to acquire, possess, or carry a fire
 ### EU Firearms Directive
 
 The European Firearms Directive (Directive 91/477/EEC), originally enacted in 1991 and substantially amended by Directive 2008/51/EC and Directive (EU) 2017/853, establishes minimum harmonized standards for the acquisition, possession, and transfer of firearms within the EU. The Directive classifies firearms into four categories:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="The plenary chamber of the European Parliament, co-legislator of the EU Firearms Directive." loading="lazy" />
+<figcaption>The plenary chamber of the European Parliament, co-legislator of the EU Firearms Directive.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | Category | Description | Regulatory Approach |
 |----------|-------------|-------------------|
@@ -126,11 +142,21 @@ Directive 2017/853 was enacted following the November 2015 Paris attacks and str
 
 The European Court of Human Rights has not recognized an individual right to bear arms under the Convention. However, the Court has addressed firearms-related issues through the lens of Article 2 (right to life) and Article 8 (private life):
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="The courtroom of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Kotilainen and Others v. Finland (Application No. 62439/12, 2020):** The Court examined Finland's firearms licensing regime following the Jokela school shooting (2007) and Kauhajoki school shooting (2008), holding that Article 2 imposes positive obligations on states to establish and enforce adequate firearms licensing procedures to prevent foreseeable threats to life.
 
 ### Arms Trade Treaty (ATT)
 
 The Arms Trade Treaty (ATT), adopted by the UN General Assembly on April 2, 2013, and entered into force on December 24, 2014, establishes international standards for the cross-border trade in conventional arms. The Treaty requires states parties to assess the risk that exported arms could be used to commit serious international humanitarian law violations, and to deny export authorization where an overriding risk exists. As of 2026, 113 states are party to the ATT. The United States signed but has not ratified the Treaty.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg/1280px-Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg" alt="United Nations Headquarters in New York; the UN General Assembly adopted the Arms Trade Treaty in 2013." loading="lazy" />
+<figcaption>United Nations Headquarters in New York; the UN General Assembly adopted the Arms Trade Treaty in 2013.<span class="credit">Jakub Hałun, <a href="https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations,_New_York_City,_20231001_1103_1006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

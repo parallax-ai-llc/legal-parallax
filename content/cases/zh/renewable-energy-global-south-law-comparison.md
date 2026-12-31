@@ -4,7 +4,8 @@ name: "可再生能源转型：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "能源法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Wind_power_plants_in_Xinjiang%2C_China.jpg/1280px-Wind_power_plants_in_Xinjiang%2C_China.jpg"
+imageCredit: "林 慕尧 / Chris Lim from East Coast (东海岸), Singapore (新加坡), <a href=\"https://commons.wikimedia.org/wiki/File:Wind_power_plants_in_Xinjiang,_China.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Renewable_energy_in_developing_countries"
 lastUpdated: "2026-03-17"
@@ -49,6 +50,11 @@ lastUpdated: "2026-03-17"
 - **世界最大可再生能源项目：** 内蒙古库布其沙漠一期风光氢一体化项目（16吉瓦，2023年获批）体现了沙漠基地战略。
 - **电动汽车-太阳能整合：** 推动车网互动（V2G）整合和电动汽车充电基础设施上分布式太阳能的政府政策，依托2023年《关于进一步加强新能源汽车和充电基础设施建设的意见》。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Panda_Solar_Station_SkySat.jpg/1280px-Panda_Solar_Station_SkySat.jpg" alt="卫星拍摄的中国熊猫造型光伏电站。" loading="lazy" />
+<figcaption>卫星拍摄的中国熊猫造型光伏电站。<span class="credit">Planet Labs, <a href="https://commons.wikimedia.org/wiki/File:Panda_Solar_Station_SkySat.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 印度（भारत）
 
 ### 法律框架
@@ -88,6 +94,11 @@ RPOs是创造可再生能源需求的主要监管机制。配电公司（DISCOMs
 - **《电力监管修正法》（2024年）：** 修订了《电力监管法》，将嵌入式发电的许可豁免门槛从1兆瓦提高到100兆瓦，允许工商业消费者安装大型太阳能而无需NERSA（南非国家能源监管机构）许可，并建立竞争性电力市场运营商。
 - **公正能源转型伙伴关系（JETP，2021年）：** 来自法国、德国、英国、美国和欧盟的85亿美元融资方案，支持南非从煤炭转型，在COP26上宣布。JETP投资计划涵盖可再生能源部署、绿色氢能、电动汽车制造和煤炭社区转型。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Jeffreys_Bay_Windfarm-001.JPG/1280px-Jeffreys_Bay_Windfarm-001.JPG" alt="通过南非REIPPPP采购的杰弗里斯湾风电场。" loading="lazy" />
+<figcaption>通过南非REIPPPP采购的杰弗里斯湾风电场。<span class="credit">NJR ZA, <a href="https://commons.wikimedia.org/wiki/File:Jeffreys_Bay_Windfarm-001.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 #### 主要挑战
 
 Eskom的财务和运营危机（总债务约4,000亿兰特；2023年335天轮流限电）已成为私人可再生能源采用的主要推动力，企业和家庭安装屋顶太阳能以缓解停电影响。根据《电力监管修正法》将Eskom拆分为三个实体（发电、输电、配电）旨在实现竞争性电力市场。
@@ -116,6 +127,11 @@ Eskom的财务和运营危机（总债务约4,000亿兰特；2023年335天轮流
 - **墨西哥——《能源转型法》（Ley de Transición Energética, LTE, 2015）：** 建立了清洁能源证书（CELs）和2024年35%清洁能源目标。LTE受到洛佩斯·奥布拉多尔政府（2018-2024年）的削弱，该政府优先考虑CFE（国家电力公司）并暂停了清洁能源拍卖，引发宪法挑战。
 - **墨西哥——2021年《电力行业法》改革：** AMLO的改革优先调度CFE发电而非私人可再生能源发电商，违反了现有购电协议和LTE。最高法院（SCJN）于2022年裁定多项条款违宪，但行政部门与司法部门之间关于能源政策的冲突持续到2024年宪法能源改革。
 - **哥伦比亚——Law 1715/2014：** 建立了非常规可再生能源（FNCER）的法律框架，提供税收激励（可再生能源投资的50%所得税抵扣）、增值税豁免、加速折旧和关税豁免。该法推动了太阳能和风电项目开发的繁荣，特别是在拉瓜希拉（风电）和加勒比海岸（太阳能）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/81/Cachoeira_de_Paulo_Afonso.jpg" alt="圣弗朗西斯科河上的保罗阿方索瀑布，巴西大型水电基地。" loading="lazy" />
+<figcaption>圣弗朗西斯科河上的保罗阿方索瀑布，巴西大型水电基地。<span class="credit">Maria Hsu, <a href="https://commons.wikimedia.org/wiki/File:Cachoeira_de_Paulo_Afonso.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 重要进展
 
@@ -146,6 +162,11 @@ Eskom的财务和运营危机（总债务约4,000亿兰特；2023年335天轮流
 - **菲律宾——绿色能源拍卖计划第一轮（2022年）：** 能源部拍卖了2,000兆瓦的可再生能源装机（太阳能、风电、生物质能、径流式水电），太阳能以3.3718菲律宾比索/千瓦时（约0.06美元/千瓦时）的创纪录低FIT等效价格赢得了大部分份额。第二轮（2023年）拍卖了额外的3,500兆瓦。
 - **印度尼西亚——首个公用事业规模浮动太阳能：** 西爪哇奇拉塔浮动太阳能项目（145兆瓦），由Masdar（阿联酋）和PLN NP开发，于2023年投运时成为东南亚最大的浮动太阳能电站。
 - **菲律宾——可再生能源份额：** 到2024年，可再生能源约占菲律宾发电组合的22%，低于2030年35%的目标，由地热（10.7%）、水电（8.2%）、太阳能（2.4%）和风电（1.2%）驱动。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f4/COLLECTIE_TROPENMUSEUM_Bij_de_exploitatie_van_de_energiebronnen_van_de_vulkaan_Kawah_Kamodjang_stijgt_de_uit_waterdamp_betaande_gaskolom_boven_de_boonkruinen_uit_Oost-Java_TMnr_10004505.jpg" alt="爪哇岛卡莫江火山早期的地热开发。" loading="lazy" />
+<figcaption>爪哇岛卡莫江火山早期的地热开发。<span class="credit">Lux Fotostudio / Tropenmuseum, <a href="https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Bij_de_exploitatie_van_de_energiebronnen_van_de_vulkaan_Kawah_Kamodjang_stijgt_de_uit_waterdamp_betaande_gaskolom_boven_de_boonkruinen_uit_Oost-Java_TMnr_10004505.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

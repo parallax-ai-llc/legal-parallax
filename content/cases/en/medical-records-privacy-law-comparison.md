@@ -134,6 +134,11 @@ The European Health Data Space Regulation, proposed by the Commission on May 3, 
 
 The ECtHR has developed significant jurisprudence on medical records privacy under Article 8 ECHR (right to respect for private and family life).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights, Strasbourg" loading="lazy" />
+<figcaption>European Court of Human Rights, Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Z v. Finland (Application No. 22009/93, Judgment of February 25, 1997):** The Court held that the protection of personal data, particularly medical data, is of fundamental importance to a person's enjoyment of the right to respect for private and family life. The disclosure of the applicant's HIV-positive status and identity in a criminal court judgment constituted a violation of Article 8. The Court established that "respecting the confidentiality of health data is a vital principle in the legal systems of all the Contracting Parties to the Convention."
 
 **I v. Finland (Application No. 20511/03, Judgment of July 17, 2008):** The Court found a violation of Article 8 where a hospital failed to implement adequate safeguards to prevent unauthorized access to the applicant's medical records by hospital staff. The case established that states have positive obligations to ensure that adequate data security measures are in place in healthcare settings.

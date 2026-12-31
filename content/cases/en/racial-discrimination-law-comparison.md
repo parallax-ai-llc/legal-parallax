@@ -4,7 +4,8 @@ name: "Racial Discrimination: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Human Rights", "Equality Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg/1280px-Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg"
+imageCredit: "Cecil Stoughton, White House Press Office (WHPO), <a href=\"https://commons.wikimedia.org/wiki/File:Lyndon_Johnson_signing_Civil_Rights_Act,_July_2,_1964.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Racial_discrimination"
 lastUpdated: "2026-03-11"
@@ -78,11 +79,21 @@ The United States has the most extensive body of racial discrimination law, deve
 | Fair Housing Act (Title VIII) | 1968 | Housing discrimination based on race, color, national origin |
 | Section 1983 (42 U.S.C.) | 1871 | Civil action for deprivation of rights under color of state law |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/March_on_Washington_edit.jpg" alt="The 1963 March on Washington, which built pressure for the Civil Rights Act of 1964." loading="lazy" />
+<figcaption>The 1963 March on Washington, which built pressure for the Civil Rights Act of 1964.<span class="credit">Warren K. Leffler, <a href="https://commons.wikimedia.org/wiki/File:March_on_Washington_edit.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Supreme Court Jurisprudence
 
 The Supreme Court's approach to race has evolved significantly:
 
 **Brown v. Board of Education, 347 U.S. 483 (1954):** Struck down racial segregation in public schools, overruling Plessy v. Ferguson (1896) and the "separate but equal" doctrine.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Warren_Court_1953.jpg" alt="The Warren Court, which decided Brown v. Board of Education (1954)." loading="lazy" />
+<figcaption>The Warren Court, which decided Brown v. Board of Education (1954).<span class="credit">United Press International telephoto, <a href="https://commons.wikimedia.org/wiki/File:Warren_Court_1953.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Griggs v. Duke Power Co., 401 U.S. 424 (1971):** Established disparate impact theory under Title VII, holding that facially neutral employment practices that disproportionately affect racial minorities are unlawful absent business necessity.
 
@@ -131,6 +142,11 @@ Germany maintains a uniquely intensive focus on combating anti-Semitism, reflect
 
 Roma and Sinti communities in Germany face persistent discrimination in housing, education, and employment. The Central Council of German Sinti and Roma (Zentralrat Deutscher Sinti und Roma) advocates for the community's rights. Germany formally recognized its responsibility for the Porajmos (Roma genocide during the Nazi era) in 1982.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Berlin_Sinta_and_Roma_memorial_2014-2.jpg/1280px-Berlin_Sinta_and_Roma_memorial_2014-2.jpg" alt="Memorial to the Sinti and Roma murdered under National Socialism, Berlin." loading="lazy" />
+<figcaption>Memorial to the Sinti and Roma murdered under National Socialism, Berlin.<span class="credit">Mike Peel, <a href="https://commons.wikimedia.org/wiki/File:Berlin_Sinta_and_Roma_memorial_2014-2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### EU Racial Equality Directive (2000/43/EC)
@@ -146,6 +162,11 @@ Directive 2000/43/EC, adopted on June 29, 2000, provides the most comprehensive 
 ### Key ECHR Jurisprudence
 
 **Nachova and Others v. Bulgaria (Application Nos. 43577/98 and 43579/98, Grand Chamber, 2005):** The Grand Chamber held that when a person is killed by a state agent and there is evidence suggesting racial motivation, the state bears the burden of establishing that the use of force was not racially motivated. The case involved the killing of two Roma men by military police.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **D.H. and Others v. Czech Republic (Application No. 57325/00, Grand Chamber, 2007):** Found that the disproportionate placement of Roma children in special schools constituted indirect racial discrimination, establishing that statistical evidence is sufficient to establish a prima facie case of indirect discrimination.
 

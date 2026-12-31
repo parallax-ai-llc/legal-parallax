@@ -4,7 +4,8 @@ name: "相続・承継法：グローバルサウス法的比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "相続法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg"
+imageCredit: "Subhashish Panigrahi, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Inheritance"
 lastUpdated: "2026-03-17"
@@ -29,6 +30,11 @@ lastUpdated: "2026-03-17"
 ### 民法典相続枠組み
 
 中国の相続法は民法典第六編（第1119条～第1163条）に法典化されており、1985年の相続法に代わるものである。この制度はジェンダー平等と家族扶養義務に関する社会主義の原則を反映しつつ、経済改革にも対応している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supreme_People%27s_Court_in_Beijing.jpg/1280px-Supreme_People%27s_Court_in_Beijing.jpg" alt="北京の最高人民法院" loading="lazy" />
+<figcaption>2021年民法典相続編に関する司法解釈を出す北京の最高人民法院。<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Supreme_People%27s_Court_in_Beijing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **法定相続（法定继承、第1127条～第1132条）：**
 - **第一順位：** 配偶者、子（養子および扶養関係を維持した連れ子を含む）、親（養親および扶養関係を維持した継親を含む）。
@@ -108,6 +114,11 @@ lastUpdated: "2026-03-17"
 
 **遺言の自由：** 南アフリカは一般に完全な遺言の自由を認めている。強制相続はない。ただし、1990年生存配偶者扶養法27号により、生存配偶者は遺産から合理的な扶養を請求することが認められ、裁判所は十分な配慮を欠く遺言を変更できる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="ヨハネスブルグの南アフリカ憲法裁判所" loading="lazy" />
+<figcaption>Bhe v. Magistrate, Khayelitsha（2004年）で慣習法上の男子長子相続を違憲無効とした南アフリカ憲法裁判所。<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ラテンアメリカ
 
 ### ブラジル：Legítimaと強制相続
@@ -115,6 +126,11 @@ lastUpdated: "2026-03-17"
 ブラジルの相続法（民法典2002年、第1784条～第1856条）は最も保護的な強制相続制度の一つを確立している：
 
 **必要相続人（Herdeiros Necessários、第1845条）：** 卑属、尊属および生存配偶者は、legítima――遺産の50%（第1846条）を受ける「必要相続人」である。遺言者は残りの50%（自由処分分、porção disponível）のみを自由に処分できる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Supremo_Tribunal_Federal_em_Bras%C3%ADlia.JPG/1280px-Supremo_Tribunal_Federal_em_Bras%C3%ADlia.JPG" alt="ブラジリアのブラジル連邦最高裁判所" loading="lazy" />
+<figcaption>2017年に配偶者と安定的結合（união estável）パートナーの相続権を同等とした連邦最高裁判所。<span class="credit">Joehawkins, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_em_Bras%C3%ADlia.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **法定相続の順位（第1829条）：**
 1. 卑属と生存配偶者の並行相続（全部共同財産制で婚姻した場合、または私有財産のない一部共同財産制の場合を除く）
@@ -149,6 +165,11 @@ lastUpdated: "2026-03-17"
 - 遺言処分（wasiat）は遺産の1/3に限定
 - **義務的遺贈（Wasiat Wajibah）：** 第209条は、イスラーム法の下で相続権を持たない養子および養親が、wasiat wajibahを通じて遺産の最大1/3を受け取り得ると規定している。これは古典的フィクフにはない革新であり、インドネシアのイスラーム法発展を反映している。
 - 最高裁判所はwasiat wajibahをムスリム被相続人の非ムスリム相続人に適用している（Decision No. 368 K/AG/1995およびその後の判決）。これは本来排除される相続人を含める仕組みを提供している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg/1280px-Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg" alt="ボゴールの宗教裁判所（Pengadilan Agama）" loading="lazy" />
+<figcaption>ボゴールの宗教裁判所（Pengadilan Agama）。インドネシアの宗教裁判所はイスラーム法集成（KHI）に基づくイスラーム相続紛争を審理する。<span class="credit">Nur Cholis, <a href="https://commons.wikimedia.org/wiki/File:Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **アダット（慣習）相続：** 民族集団により劇的に異なる：
 - **ジャワ：** 双系相続；多くの共同体で性別を問わず子が平等に相続する。segendong sepikulの概念は伝統的に息子に娘の2倍の持分を与えたが、均等分配にますます置き換えられている。

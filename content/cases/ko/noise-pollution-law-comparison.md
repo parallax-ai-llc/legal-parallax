@@ -4,7 +4,8 @@ name: "소음 공해: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["환경법", "공중보건", "도시계획"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Qantas_b747_over_houses_arp.jpg/1280px-Qantas_b747_over_houses_arp.jpg"
+imageCredit: "Adrian Pingstone, <a href=\"https://commons.wikimedia.org/wiki/File:Qantas_b747_over_houses_arp.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Noise_regulation"
 lastUpdated: "2026-03-11"
@@ -49,6 +50,11 @@ lastUpdated: "2026-03-11"
 - 주택법은 층간소음 기준을 확립한다: 충격소음은 경량 충격의 경우 43 dB(A), 중량 충격의 경우 50 dB(A)를 초과해서는 안 된다
 - 한국환경공단은 무료 중재 및 측정 서비스를 제공하는 층간소음 이웃사이센터를 운영한다
 - 신고 건수는 연간 40,000건을 초과하며 소음 분쟁으로 촉발된 폭력과 관련된 여러 주목할 만한 형사 사건이 있었다
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Wide_view_of_Nowon-gu_Apartment_buildings.jpg/1280px-Wide_view_of_Nowon-gu_Apartment_buildings.jpg" alt="한국의 고층 아파트 단지" loading="lazy" />
+<figcaption>대부분의 가구가 이웃과 바닥·벽을 공유해 층간소음 분쟁이 흔한 한국의 고층 아파트 단지.<span class="credit">Ox1997cow, <a href="https://commons.wikimedia.org/wiki/File:Wide_view_of_Nowon-gu_Apartment_buildings.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 환경분쟁 조정
 
@@ -124,9 +130,19 @@ TA Lärm은 산업 및 상업 시설에 대한 구속력 있는 소음 영향 �
 
 한도를 초과하는 경우, 도로/철도 당국의 비용으로 수동적 소음 보호(방음 설비) 또는 능동적 조치(방음벽)를 시행해야 한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Wuppertal%2C_Juliusstr._13%2C_BAB-L%C3%A4rmschutzwand.jpg/1280px-Wuppertal%2C_Juliusstr._13%2C_BAB-L%C3%A4rmschutzwand.jpg" alt="독일 고속도로변의 방음벽" loading="lazy" />
+<figcaption>제16차 연방임미시온방지법 시행령(16. BImSchV)의 교통소음 기준에 따라 설치된 독일 고속도로변 방음벽(Lärmschutzwand).<span class="credit">Im Fokus, <a href="https://commons.wikimedia.org/wiki/File:Wuppertal,_Juliusstr._13,_BAB-L%C3%A4rmschutzwand.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 항공기 소음 (항공기소음방지법)
 
 2007년 개정된 항공기소음방지법(FlugLärmG)은 공항 주변에 건축 제한과 방음 요건이 있는 소음 보호 구역을 확립한다. 이 법률은 등가 연속 음압 수준에 기반한 주간 및 야간 기준으로 두 개의 보호 구역을 정의한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/L%C3%A4rmkarte_Flughafen_Frankfurt_am_Main.png" alt="프랑크푸르트 공항 소음 지도" loading="lazy" />
+<figcaption>프랑크푸르트 공항의 소음 지도. 항공기소음방지법(Fluglärmschutzgesetz)의 보호구역은 이런 소음 등고선을 바탕으로 정해진다.<span class="credit">Alexrk2, <a href="https://commons.wikimedia.org/wiki/File:L%C3%A4rmkarte_Flughafen_Frankfurt_am_Main.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 소음 지도
 

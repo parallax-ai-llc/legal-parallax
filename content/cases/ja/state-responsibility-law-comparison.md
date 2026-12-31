@@ -4,7 +4,8 @@ name: "国家責任：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["国際法", "公法", "不法行為法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Friedenspalast_Den_Haag_%28100MP%29.jpg/1280px-Friedenspalast_Den_Haag_%28100MP%29.jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:Friedenspalast_Den_Haag_(100MP).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/State_responsibility"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国における国家責任の国内的枠組みは憲法（헌법）第29条に基づいている。同条は「公務員の職務上の不法行為により損害を受けた国民は、法律が定めるところにより、国または公共団体に正当な賠償を請求することができる」と規定している。実施法令は1967年に初めて制定された国家賠償法（국가배상법）である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Japanese_Embassy_in_Seoul_and_watched_from_behind_a_bronze_statue_of_comfort_women.JPG/1280px-Japanese_Embassy_in_Seoul_and_watched_from_behind_a_bronze_statue_of_comfort_women.JPG" alt="旧在韓日本大使館に向かい合う「平和の少女像」。日本軍「慰安婦」問題をめぐる請求の象徴的な場所である。" loading="lazy" />
+<figcaption>旧在韓日本大使館に向かい合う「平和の少女像」。日本軍「慰安婦」問題をめぐる請求の象徴的な場所である。<span class="credit">Sakaori, <a href="https://commons.wikimedia.org/wiki/File:Japanese_Embassy_in_Seoul_and_watched_from_behind_a_bronze_statue_of_comfort_women.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 国家賠償法（국가배상법）
 
@@ -61,6 +67,11 @@ lastUpdated: "2026-03-11"
 
 米国は複数の法的枠組みを通じて国家責任に対処している。国内的には、Federal Tort Claims Act (FTCA, 28 U.S.C. Sections 1346(b), 2671-2680)が、多数の例外を条件として連邦政府に対する不法行為請求について主権免除を放棄している。Foreign Sovereign Immunities Act (FSIA, 28 U.S.C. Sections 1602-1611)が米国の裁判所における外国に対する訴訟を規律している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/be/Contra_commandas_1987.jpg" alt="1987年のニカラグアのコントラ。国際司法裁判所のNicaragua v. United States(1986年)は、その行為を米国に帰属させるための「実効的支配」基準を示した。" loading="lazy" />
+<figcaption>1987年のニカラグアのコントラ。国際司法裁判所のNicaragua v. United States(1986年)は、その行為を米国に帰属させるための「実効的支配」基準を示した。<span class="credit">Tiomono, <a href="https://commons.wikimedia.org/wiki/File:Contra_commandas_1987.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **FSIAの国家支援テロリズムの例外：** 2008年改正により追加された第1605A条は、指定されたテロ支援国家による拷問、超法規的殺害、航空機破壊工作、人質奪取から生じる請求に対して外国主権免除の例外を創設している。この規定はイラン、シリア、スーダンに対する数十億ドル規模の欠席判決の取得に使用されてきた。
 
 **イラン・米国請求権裁判所：** イラン人質危機を受けて1981年にアルジェ合意を通じて設立されたハーグの同裁判所は、イランおよび米国の国民と両政府の間の数千件の請求を裁定し、国家責任、帰属、賠償基準に関する重要な判例法を発展させてきた。
@@ -85,6 +96,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツの国家責任の枠組みは複数のレベルで運用されている。国内的には、国家賠償（Staatshaftung）は基本法第34条により規律されており、同条は「何人もその者に委任された公務の遂行において第三者に対する職務上の義務に違反した場合、責任は原則としてその者を雇用する国または公共団体が負う」と規定している。この憲法規定はBGB第839条（官吏賠償、Amtshaftung）を通じて実施されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Distomo_Gedenkst%C3%A4tte_Relief_Ausschnitt.jpg/1280px-Distomo_Gedenkst%C3%A4tte_Relief_Ausschnitt.jpg" alt="1944年のディストモ虐殺の追悼碑のレリーフ。遺族の請求はGermany v. Italy(国際司法裁判所、2012年)につながった。" loading="lazy" />
+<figcaption>1944年のディストモ虐殺の追悼碑のレリーフ。遺族の請求はGermany v. Italy(国際司法裁判所、2012年)につながった。<span class="credit">AlMare, <a href="https://commons.wikimedia.org/wiki/File:Distomo_Gedenkst%C3%A4tte_Relief_Ausschnitt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 戦後賠償
 
@@ -112,6 +128,11 @@ Distomo虐殺事件は、1944年6月10日にDistomo村で武装親衛隊の部�
 ### ECHRの国家責任
 
 ECHRは人権侵害について国家に責任を負わせる最も発展した地域的制度を提供する。第34条に基づき、権利侵害の被害者であると主張する個人、非政府組織、または個人の団体は締約国に対して申立てを行うことができる。第41条は、裁判所が違反を認定した場合に被害者に「公正な満足」を付与することを規定している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。Georgia v. Russia (I)(2014年)などの国家間事件で国家責任法を適用した。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。Georgia v. Russia (I)(2014年)などの国家間事件で国家責任法を適用した。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **国家間申立て（第33条）：** 締約国は他の締約国による違反の疑いを裁判所に付託することができる。最近の注目すべき国家間事件にはUkraine v. Russia（ウクライナ東部紛争およびクリミアに関する申立て）およびNetherlands and Ukraine v. Russia（マレーシア航空MH17便撃墜に関する申立て）がある。
 

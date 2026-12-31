@@ -4,7 +4,8 @@ name: "刑事過失：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "不法行為法", "労働安全"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg"
+imageCredit: "Gerd Eichmann, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Criminal_negligence"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 
 「業務上」（업무상）の過失の概念は、専門的な知識または技能を要する職業活動に従事する者に対し責任を拡張するものである。大法院は「業務」（업무）を広く定義してきた：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの韓国大法院庁舎" loading="lazy" />
+<figcaption>大法院は業務上過失を広く定義しており、2014ド12789判決（2015年）では船長の注意義務に退船命令の義務が含まれると判示した。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **大法院判決 85도2433（1986年）：** 裁判所は、「業務」が主たる職業であるか否かにかかわらず、その社会的地位に基づき継続的または反復的に従事する活動を包含すると判示した。
 
 **大法院判決 2014도12789（2015年）：** セウォル号惨事の事後処理において、裁判所は船長の業務上過失の範囲を扱い、船長の注意義務が航行のみならず旅客の安全にも及び、退船命令を下す義務を含むと判示した。
@@ -51,6 +57,11 @@ lastUpdated: "2026-03-11"
 ### セウォル号沈没事故（2014年）
 
 2014年4月16日のセウォル号沈没は、現代韓国史において最も重要な刑事過失事件となった：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e9/Ferry_Sewol_1.jpg" alt="2014年3月に仁川港に停泊するセウォル号" loading="lazy" />
+<figcaption>2014年3月、仁川港のセウォル号。その数週間後の2014年4月16日に転覆し、韓国現代史で最も重大な過失犯事件となった。<span class="credit">jinjoo2713 ( Naver User), <a href="https://commons.wikimedia.org/wiki/File:Ferry_Sewol_1.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **事実：** 6,825トンのフェリーが仁川から済州島へ航行中に転覆し、乗客476名中304名が死亡した。その中には安山市檀園高等学校の生徒250名が含まれていた。事故は複合的要因に起因するとされた：違法な過積載、不十分なバラスト水、強い潮流中での急旋回、および緊急対応の壊滅的な失敗。
 
@@ -99,6 +110,11 @@ lastUpdated: "2026-03-11"
 
 **United States v. Park, 421 U.S. 658 (1975)：** 連邦最高裁判所は、連邦食品・医薬品・化粧品法の過失違反について「責任ある企業役員」の法理に基づく企業役員の有罪判決を支持し、規制違反を防止する権限を有する者はそれを怠った場合に刑事責任を負い得ると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>合衆国最高裁判所はUnited States v. Park（1975年）で、責任ある企業役員の法理に基づき企業役員の有罪を支持した。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **State v. Williams, 484 P.2d 1167 (Wash. App. 1971)：** 両親が子どもの感染した歯の治療を求めなかったために子どもが死亡した事件で、過失致死罪で有罪とされた広く議論される判例である。裁判所はワシントン州法に基づき通常過失の基準を適用した。
 
 **People v. Hall, 999 P.2d 207 (Colo. 2000)：** コロラド州最高裁判所は、無謀なスキーにより他のスキーヤーの死亡を引き起こしたスキーヤーに対し無謀致死罪で起訴し得ると判示し、レクリエーション活動が刑事過失基準の適用から除外されないことを確立した。
@@ -146,6 +162,11 @@ lastUpdated: "2026-03-11"
 ### 欧州人権裁判所
 
 ECHRは主に第2条（生命に対する権利）および第8条（私生活の尊重）に基づく積極的義務の法理を通じて刑事過失に対処している：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの裁判所は第2条に基づき、過失による死亡を含め、実効的な刑事法の枠組みを維持するよう国家に求めている。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **第2条――生命に対する権利：** 裁判所は、各国が過失による死亡を含む個人に対する犯罪を抑止するための効果的な刑法の枠組みを維持しなければならないことを確立した。
 

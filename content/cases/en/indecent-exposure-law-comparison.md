@@ -4,7 +4,8 @@ name: "Indecent Exposure: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Public Decency", "Sexual Offenses"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg"
+imageCredit: "Gzen92, <a href=\"https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Indecent_exposure"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ Indecent exposure -- the deliberate display of one's body, typically the genital
 **Sexual Crimes Special Act, Article 12 -- Obscene Acts Using Telecommunications (통신매체를 이용한 음란행위):** "A person who makes the other party feel sexual shame by reaching the other party through telephone, mail, computer, or other communication media with sexual desire or interest, using obscene language, sounds, writings, pictures, images, or objects, shall be punished by imprisonment for not more than 2 years or a fine not exceeding 10 million KRW."
 
 **Sexual Crimes Special Act, Article 13 -- Obscene Acts in Public Places (공중 밀집 장소에서의 추행):** Addresses groping and other sexual touching in crowded public places such as public transportation, punishable by up to 3 years imprisonment or 30 million KRW fine.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea in Seocho, Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea, which interprets &quot;publicly&quot; (공연히) in the public indecency offense as a setting where many unspecified persons could perceive the act.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### The "Molka" Crisis and Digital Exposure
 
@@ -138,6 +144,11 @@ A distinctive feature of German law is Section 183(4)'s emphasis on treatment:
 - States enjoy a wide margin of appreciation in regulating public nudity
 - The right to express one's personality through nudity is not absolute
 - Repeated prosecution for persistent exhibitionist conduct is not disproportionate
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Courtroom_European_Court_of_Human_Rights_03.JPG/1280px-Courtroom_European_Court_of_Human_Rights_03.JPG" alt="Courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>The European Court of Human Rights, which declared the &quot;Naked Rambler&quot; case, Gough v. United Kingdom, inadmissible in 2014.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_03.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU Framework
 

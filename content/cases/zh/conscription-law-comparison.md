@@ -4,7 +4,8 @@ name: "兵役征召：跨法域比较"
 date: "2025-02-25"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "比较法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/1951.1.4_%EB%8C%80%EA%B5%AC_%EC%8B%A0%EB%B3%91%ED%9B%88%EB%A0%A8%EC%86%8C_%EC%82%AC%EA%B2%A9%EC%88%A0_%EC%98%88%EB%B9%84%ED%9B%88%EB%A0%A8_%287445955118%29.jpg/1280px-1951.1.4_%EB%8C%80%EA%B5%AC_%EC%8B%A0%EB%B3%91%ED%9B%88%EB%A0%A8%EC%86%8C_%EC%82%AC%EA%B2%A9%EC%88%A0_%EC%98%88%EB%B9%84%ED%9B%88%EB%A0%A8_%287445955118%29.jpg"
+imageCredit: "대한민국 국군 Republic of Korea Armed Forces, <a href=\"https://commons.wikimedia.org/wiki/File:1951.1.4_%EB%8C%80%EA%B5%AC_%EC%8B%A0%EB%B3%91%ED%9B%88%EB%A0%A8%EC%86%8C_%EC%82%AC%EA%B2%A9%EC%88%A0_%EC%98%88%EB%B9%84%ED%9B%88%EB%A0%A8_(7445955118).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Conscription"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的征兵制度是世界上最全面的制度之一，以宪法授权和详细的法律条款为基础。法律基础包括：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Military_Manpower_Administration%2C_Huam-dong%2C_Yongsan-gu%2C_Seoul%2C_1993.jpg/1280px-Military_Manpower_Administration%2C_Huam-dong%2C_Yongsan-gu%2C_Seoul%2C_1993.jpg" alt="1993年首尔龙山区厚岩洞的兵务厅大楼" loading="lazy" />
+<figcaption>兵务厅依据《兵役法》执行征兵事务，该法规定所有身体健全的男性公民均负有服兵役义务。<span class="credit">Daehannews, <a href="https://commons.wikimedia.org/wiki/File:Military_Manpower_Administration,_Huam-dong,_Yongsan-gu,_Seoul,_1993.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **大韩民国宪法：**
 
@@ -83,6 +89,11 @@ lastUpdated: "2026-03-11"
 
 美国于1973年1月27日（越战征兵结束后）从现役征兵过渡到全志愿兵制。但征兵的法律基础设施保持完好：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/67/Draft_card_burning_NYC_1967.jpg" alt="1967年纽约焚烧征兵卡的抗议者" loading="lazy" />
+<figcaption>1967年4月纽约反越战抗议中焚烧征兵卡的场景；美国于1973年停止实际征兵，但仍保留义务兵役登记制度。<span class="credit">Universal News, <a href="https://commons.wikimedia.org/wiki/File:Draft_card_burning_NYC_1967.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **《兵役登记法》（Military Selective Service Act, 50 U.S.C. Chapter 49）：**
 
 - **第3802条（登记）：** 要求每位18-25岁男性公民和常住外国人在年满18岁后30天内在选择性服役系统登记。
@@ -125,6 +136,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国拥有复杂的关于征兵的宪法和法律框架，尽管义务兵役已中止，但该框架在形式上仍然有效：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Feierliches_Gel%C3%B6bnis.jpg/1280px-Feierliches_Gel%C3%B6bnis.jpg" alt="2010年出席联邦国防军宣誓仪式的国防部长古滕贝格与总理默克尔" loading="lazy" />
+<figcaption>推动2011年暂停义务兵役的国防部长卡尔-特奥多尔·楚·古滕贝格与总理安格拉·默克尔出席2010年7月20日的新兵宣誓仪式。<span class="credit">Bundeswehr/S.Wilke, <a href="https://commons.wikimedia.org/wiki/File:Feierliches_Gel%C3%B6bnis.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **《基本法》（Grundgesetz）：**
 
@@ -177,6 +193,11 @@ lastUpdated: "2026-03-11"
 ### 关键判例
 
 **Bayatyan v. Armenia，申诉号23459/03（大审判庭，2011年7月7日）：** 这一里程碑式判决从根本上改变了欧洲人权法院对良心拒服的立场。Vahan Bayatyan是一名耶和华见证人，因拒绝服兵役在亚美尼亚被监禁。大审判庭以16比1的投票认定，良心拒服权受第9条保护，推翻了此前的分庭判决和数十年的委员会判例法。法院认定，"对兵役的反对，如果出于服兵役义务与个人的良心或其深刻真诚持有的宗教或其他信仰之间严重且不可克服的冲突，构成一种具有足够说服力、严肃性、连贯性和重要性的确信或信念，足以获得第9条的保障。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>欧洲人权法院大审判庭在Bayatyan v. Armenia案（2011年）中首次认定公约第9条保护对兵役的良心拒绝。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Bukharatyan v. Armenia，申诉号37819/03（2012年）：** 继*Bayatyan*案之后，法院认定亚美尼亚因监禁一名拒绝服兵役的耶和华见证人而违反了第9条，重申该权利延伸至无替代服役可供选择的情形。
 

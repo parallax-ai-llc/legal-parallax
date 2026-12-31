@@ -4,7 +4,8 @@ name: "간첩행위: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "국가안보", "정보법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1280px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg"
+imageCredit: "ajay_suresh, <a href=\"https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Espionage"
 lastUpdated: "2026-03-11"
@@ -104,6 +105,11 @@ lastUpdated: "2026-03-11"
 
 **줄리어스 및 에셀 로젠버그(1951-1953):** 로젠버그 부부는 소련에 원자폭탄 기밀을 전달한 간첩 공모 혐의로 유죄 판결을 받았다. Espionage Act 제2조에 따라 사형을 선고받고 1953년 6월 19일 처형되었다 -- 평시에 간첩 혐의로 처형된 최초의 미국 민간인이었다. 이 사건은 여전히 깊은 논란의 대상이다; 후속 증거는 줄리어스의 관여를 확인하였지만 에셀의 역할 범위에 대해서는 의문을 제기하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Julius_and_Ethel_Rosenberg_NYWTS.jpg/1280px-Julius_and_Ethel_Rosenberg_NYWTS.jpg" alt="1951년 간첩법 위반으로 유죄 판결을 받은 줄리어스·에설 로젠버그 부부." loading="lazy" />
+<figcaption>1951년 간첩법 위반으로 유죄 판결을 받은 줄리어스·에설 로젠버그 부부.<span class="credit">Roger Higgins, photographer from "New York World-Telegram and the Sun", <a href="https://commons.wikimedia.org/wiki/File:Julius_and_Ethel_Rosenberg_NYWTS.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **조나단 폴라드(1985-2015):** 전 미 해군 정보분석관인 폴라드는 18 U.S.C. Section 794(c)에 따라 외국 정부(이스라엘)에 국방 정보를 전달하기 위한 공모 1건에 대해 유죄를 인정하였다. 유죄 합의에도 불구하고 1987년 종신형을 선고받았다. 30년 복역 후 2015년 11월 가석방되었으며 2020년 이스라엘로 이주하였다.
 
 **올드리치 에임스(1994):** CIA 방첩담당관으로 근무하던 에임스는 1985년부터 1994년까지 소련과 러시아를 위해 간첩 활동을 하여 100건 이상의 정보 작전을 침해하고 최소 10명의 CIA 정보원의 처형을 직접 야기하였다. 간첩 공모죄에 대해 유죄를 인정하고 가석방 가능성 없는 종신형을 선고받았다.
@@ -112,7 +118,17 @@ lastUpdated: "2026-03-11"
 
 **첼시 매닝(2010-2017):** 미 육군 정보분석관인 매닝은 약 750,000건의 기밀 군사 및 외교 문서를 WikiLeaks에 전달한 혐의로 2013년 Espionage Act(Section 793(e))의 복수 위반으로 유죄 판결을 받았다. 매닝은 35년 징역을 선고받았으나 약 7년 복역 후 2017년 1월 오바마 대통령에 의해 사면을 받았다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Chelsea_Manning.jpg/1280px-Chelsea_Manning.jpg" alt="2013년 간첩법 위반으로 유죄 판결을 받은 첼시 매닝." loading="lazy" />
+<figcaption>2013년 간첩법 위반으로 유죄 판결을 받은 첼시 매닝.<span class="credit">Mattia Luigi Nappi, <a href="https://commons.wikimedia.org/wiki/File:Chelsea_Manning.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **에드워드 스노든(2013-현재):** 전 NSA 계약업체 직원인 스노든은 2013년 18 U.S.C. Sections 793(d) 및 798(a)(3)에 따라 기밀 NSA 감시 프로그램을 기자들에게 공개한 혐의로 기소되었다. 스노든은 기소 전 미국을 떠났으며 2022년 러시아 시민권을 취득하였다. 그의 사건은 Espionage Act에 공익 항변이 부재하다는 논쟁을 재점화시켰다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Edward_Snowden-2.jpg" alt="2013년 간첩법 위반으로 기소된 에드워드 스노든." loading="lazy" />
+<figcaption>2013년 간첩법 위반으로 기소된 에드워드 스노든.<span class="credit">Laura Poitras / Praxis Films, <a href="https://commons.wikimedia.org/wiki/File:Edward_Snowden-2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 내부고발자 항변의 공백
 
@@ -158,6 +174,11 @@ Espionage Act에 대한 지속적인 비판은 공익 또는 내부고발자 항
 
 **하인츠 펠페(1961):** 10년 이상 소련 KGB 공작원으로 활동한 BND 고위 직원 펠페는 철의 장막 뒤에서 활동하던 100명 이상의 CIA 요원의 신원을 침해하였다. StGB 제94조에 따라 반역(Landesverrat)죄로 유죄 판결을 받아 14년 징역을 선고받았다. 펠페는 6년 복역 후 1969년 포로 교환으로 석방되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="연방대법원(BGH)이 자리한 카를스루에의 대공세자궁." loading="lazy" />
+<figcaption>연방대법원(BGH)이 자리한 카를스루에의 대공세자궁.<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **가브리엘레 가스트(1990):** BND 수석 분석관이었던 가스트는 독일 통일 후 동독 Hauptverwaltung Aufklarung(HVA)의 장기 공작원이었음이 밝혀졌다. StGB 제99조에 따라 유죄 판결을 받아 6년 9개월의 집행유예가 선고되었다 -- 이는 통일 후 전 동독 공작원들과의 화해라는 정치적 맥락에 부분적으로 기인한 비교적 관대한 결과였다.
 
 **카르스텐 L.(2022-현재):** BND 본부에서 러시아 연방보안국(FSB)에 기밀 문서를 전달한 혐의로 2022년 12월 체포된 BND 직원이다. 검찰은 카르스텐 L.이 정보 대가로 약 45만 유로를 받았다고 주장하였다. 독일 검찰은 StGB 제94조에 따라 8년형을 구형하였다. 이 사건은 우크라이나 전쟁 맥락에서 독일을 대상으로 한 러시아의 간첩 활동 재개를 부각시켰다.
@@ -189,6 +210,11 @@ StGB 제97조 제5항은 언론인에 대한 제한적 항변을 제공하여, �
 ### ECtHR 주요 판례
 
 **Roman Zakharov v. Russia(2015)[Application No. 47143/06]:**
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권 빌딩." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권 빌딩.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 대재판부는 러시아의 감시 법률 -- 특히 보안기관이 모바일 통신을 직접 감청할 수 있게 하는 SORM 시스템 -- 이 제8조를 위반한다고 만장일치로 판시하였다. 재판소는 다음을 확인하였다: 통신 감시가 과도하게 광범위한 범죄에 대해 허용되었고, 당국이 "거의 무제한적인 재량"을 행사하였으며, 감시의 개시, 범위 설정 및 종료 기준이 부적절하게 정의되었고, 감독 메커니즘과 구제수단이 비효과적이었다. 이 판결은 비밀 감시 체제가 감시 프로세스의 각 단계에서 "종단 간" 안전장치를 제공해야 한다고 확립하였다.
 

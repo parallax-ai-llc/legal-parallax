@@ -4,7 +4,8 @@ name: "移行期正義：グローバルサウス法比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "移行期正義"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Desmond_Tutu_(47327456801)_(cropped_and_adjusted).jpg"
+imageCredit: "John Mathew Smith &amp; www.celebrity-photos.com from Laurel, <a href=\"https://commons.wikimedia.org/wiki/File:Desmond_Tutu_(47327456801)_(cropped_and_adjusted).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Transitional_justice"
 lastUpdated: "2026-03-17"
@@ -133,6 +134,11 @@ TRCの最終報告書（1998年、恩赦委員会の巻は2003年に完成）は
 フィリピンのマルコス独裁政権（1972年9月21日の戒厳令宣言から1986年2月25日のピープルパワー革命まで）に対する取り組みは、重要だが不完全な説明責任を生み出している：
 
 **善政委員会（PCGG）：** コラソン・アキノ大統領が行政命令第1号（1986年2月28日）により設立し、マルコス一族とその取り巻きが蓄積した推定50億〜100億米ドルの不正蓄財を回収することを目的とした。PCGGはSandiganbayan（反汚職裁判所）に事件を提起し、2003年のマルコスのスイス銀行預金6億5,800万米ドルの没収を含め、約33億米ドルを回収した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/People_Power_Monument_Marker.jpg/1280px-People_Power_Monument_Marker.jpg" alt="ケソン市のピープルパワー記念碑の歴史標識" loading="lazy" />
+<figcaption>マルコス政権を終わらせた1986年の革命を記念するピープルパワー記念碑の国家歴史委員会標識。<span class="credit">Markoolio97, <a href="https://commons.wikimedia.org/wiki/File:People_Power_Monument_Marker.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></span></figcaption>
+</figure>
 
 **共和国法第10368号（人権被害者賠償・認知法、2013年）：** 同法はマルコス政権下（1972年9月21日から1986年2月25日まで）の人権侵害の請求を受理し評価するための人権被害者請求委員会（HRVCB）を設立した。同法はマルコスの不正蓄財事件を通じて回収された100億フィリピンペソの資金を活用した。HRVCBは75,749件の申請を受理し、11,103件の請求を承認した（委員会最終報告書時点）。補償は以下のように分類された：
 - 殺害の被害者：25万フィリピンペソ

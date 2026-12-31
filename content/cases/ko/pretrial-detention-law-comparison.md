@@ -4,7 +4,8 @@ name: "미결구금: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["형사소송법", "헌법", "인권법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/RSM_%E2%80%94_Citt%C3%A0_di_San_Marino_%E2%80%94_Salita_Alla_Rocca%2C_61_%28prison_cell%29_%E2%80%94_2024-05-07_Mattes.jpg/1280px-RSM_%E2%80%94_Citt%C3%A0_di_San_Marino_%E2%80%94_Salita_Alla_Rocca%2C_61_%28prison_cell%29_%E2%80%94_2024-05-07_Mattes.jpg"
+imageCredit: "Mateus2019, <a href=\"https://commons.wikimedia.org/wiki/File:RSM_%E2%80%94_Citt%C3%A0_di_San_Marino_%E2%80%94_Salita_Alla_Rocca,_61_(prison_cell)_%E2%80%94_2024-05-07_Mattes.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Preventive_detention"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-11"
 
 헌법재판소는 여러 차례 미결구금을 다루었다. 2015헌바77 결정(2016)에서 재판소는 재판 기간 중 최대 구금 기간의 합헌성을 인정하였으나, 법원이 구금 연장에 특히 신중을 기해야 하며 장기간의 미결구금은 헌법 제12조 및 제27조에 따라 심각한 우려를 제기한다고 강조하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="서울 재동의 헌법재판소 청사." loading="lazy" />
+<figcaption>서울 재동의 헌법재판소 청사.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 법적 체계
@@ -77,6 +83,11 @@ lastUpdated: "2026-03-11"
 ### 미결구금의 규모
 
 미국에서는 어떤 날이든 약 470,000명의 개인이 미결 상태로 지역 교도소에 수감되어 있으며, 이는 전체 지역 교도소 수용자의 약 74%에 해당한다. 이 수치는 범죄율 감소에도 불구하고 1990년대 이후 크게 증가하였으며, 이는 주로 미결구금 관행의 확대와 많은 피고인의 보석금 납부 불능에 기인한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Rikers_Island.jpg/1280px-Rikers_Island.jpg" alt="재판을 기다리는 사람들이 주로 수용되는 뉴욕시 구치 시설 라이커스섬." loading="lazy" />
+<figcaption>재판을 기다리는 사람들이 주로 수용되는 뉴욕시 구치 시설 라이커스섬.<span class="credit">Sfoskett, <a href="https://commons.wikimedia.org/wiki/File:Rikers_Island.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 독일
 
@@ -106,6 +117,11 @@ StPO 제112조 제1항 제2문은 구금이 비례적이어야 함을 명시적�
 
 독일의 미결구금률은 유럽에서 가장 낮은 수준으로, 교정시설 수용자의 약 20%가 미결 상태로 구금되어 있으며, 이는 2024년 기준 전국적으로 약 13,000명에 해당한다. 연방헌법재판소(Bundesverfassungsgericht)는 미결구금 결정을 정기적으로 심사하며, 불충분한 이유 설시나 불비례한 기간을 이유로 다수의 구금 명령을 취소하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="카를스루에의 독일 연방헌법재판소." loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소.<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR 및 EU
 
 ### 유럽인권협약 -- 제5조
@@ -115,6 +131,11 @@ ECHR 제5조는 미결구금 규율을 위한 가장 발전된 초국가적 체�
 ### 주요 ECHR 판례
 
 **Wemhoff v. Germany, Application No. 2122/64, 1968년 6월 27일 판결:** 재판소의 최초 주요 미결구금 사건으로, 제5조 제3항의 합리적 기간 보장은 체포일부터 1심 판결일까지(최종 상소심 판결이 아닌) 적용된다고 확립하였다. 재판소는 합리성 평가에서 사건의 복잡성, 피의자의 행동, 당국의 행동을 검토하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Letellier v. France, Application No. 12369/86, 1991년 6월 26일 판결:** 재판소는 합리적 혐의의 지속이 계속 구금의 필요조건이지만 충분조건은 아니라고 확립하였다. 국내 당국은 각 사건을 개별적으로 검토하여 계속 구금에 대한 적절하고 충분한 사유를 제시해야 하며, 덜 제한적인 대안적 조치가 구금 사유를 적절히 해소할 수 있는지 고려해야 한다.
 

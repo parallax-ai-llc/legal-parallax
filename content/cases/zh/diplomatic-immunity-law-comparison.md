@@ -4,7 +4,8 @@ name: "外交豁免：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["国际法", "外交关系", "主权豁免"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/CD_diplomatic_license_plate_on_a_car.jpg/1280px-CD_diplomatic_license_plate_on_a_car.jpg"
+imageCredit: "Ivan Radic, <a href=\"https://commons.wikimedia.org/wiki/File:CD_diplomatic_license_plate_on_a_car.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Diplomatic_immunity"
 lastUpdated: "2026-03-11"
@@ -94,6 +95,11 @@ lastUpdated: "2026-03-11"
 
 **利比亚大使馆围困类比：** 德国曾处理涉及外交馆舍的事件，适用VCDR第22条下使馆馆舍不可侵犯的原则。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Kleiner_Tiergarten_von_oben.jpg" alt="2019年蒂尔加滕谋杀案现场——柏林莫阿比特的小蒂尔加滕公园" loading="lazy" />
+<figcaption>2019年蒂尔加滕谋杀案现场——柏林莫阿比特的小蒂尔加滕公园<span class="credit">Maria Krüger, <a href="https://commons.wikimedia.org/wiki/File:Kleiner_Tiergarten_von_oben.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
+
 ### 雇佣纠纷与ECHR
 
 德国劳动法院（Arbeitsgerichte）在处理外国大使馆当地雇员提起的雇佣纠纷中的外交豁免问题时面临困境。在欧洲人权法院Cudak v. Lithuania和Sabeh El Leil v. France判决之后，德国法院日益承认雇佣事项中的全面豁免可能与ECHR第6条不一致。联邦劳动法院（Bundesarbeitsgericht）在涉及非外交职能的雇佣案件中对豁免采取了限制性解释。
@@ -113,6 +119,11 @@ lastUpdated: "2026-03-11"
 
 VCDR (1961)和VCCR (1963)构成外交豁免的主要国际法律框架。VCDR的关键条款包括：第22条（使馆馆舍不可侵犯）、第29条（外交人员人身不可侵犯）、第31条（免受刑事、民事和行政管辖）、第32条（派遣国放弃豁免）以及第41条（外交官尊重接受国法律的义务）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Vienna_Convention_on_Diplomatic_Relations.png/1280px-Vienna_Convention_on_Diplomatic_Relations.png" alt="《维也纳外交关系公约》（1961年）缔约国分布图" loading="lazy" />
+<figcaption>《维也纳外交关系公约》（1961年）缔约国分布图<span class="credit">Alinor ( talk ), <a href="https://commons.wikimedia.org/wiki/File:Vienna_Convention_on_Diplomatic_Relations.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 欧洲人权法院
 
 欧洲人权法院在外交豁免与ECHR第6条下获得司法救济权的关系方面发展了重要判例法。
@@ -122,6 +133,11 @@ VCDR (1961)和VCCR (1963)构成外交豁免的主要国际法律框架。VCDR的
 **Sabeh El Leil v. France (Application No. 34869/05, Grand Chamber Judgment of June 29, 2011)：** 大审判庭认定，法国法院拒绝受理科威特驻巴黎大使馆前主管会计师的雇佣索赔违反了第6条第1款。法院重申，涉及从事非外交职能的当地雇员的雇佣纠纷一般不应因豁免而被驳回。
 
 **Radunović and Others v. Montenegro (Applications Nos. 45197/13, 53000/13, and 73404/13, Judgment of October 25, 2016)：** 法院确认了Cudak和Sabeh El Leil方法，认定黑山法院以豁免理由驳回大使馆当地雇员的雇佣索赔违反了公约。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 欧盟特权和豁免
 

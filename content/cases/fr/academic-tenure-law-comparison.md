@@ -4,7 +4,8 @@ name: "Systèmes de titularisation académique : comparaison interjuridictionnel
 date: "2026-03-16"
 nationality: "Mondial"
 occupation: ["Analyse juridique", "Droit comparé", "Droit de l'enseignement supérieur"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Old_building_of_Heidelberg_University.JPG/1280px-Old_building_of_Heidelberg_University.JPG"
+imageCredit: "Avi1111 dr. avishai teicher, <a href=\"https://commons.wikimedia.org/wiki/File:Old_building_of_Heidelberg_University.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Academic_tenure"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ La titularisation académique -- le système d'octroi d'un emploi permanent ou q
 Le système coréen de titularisation académique reflète la tradition éducative hiérarchique du pays et le rôle central de l'État dans la gouvernance de l'enseignement supérieur :
 
 **Loi sur l'enseignement supérieur (고등교육법) :** Les articles 14-17 établissent les catégories d'enseignants universitaires : professeur (교수), professeur associé (부교수), professeur assistant (조교수) et chargé de cours (강사). La loi délègue les réglementations détaillées de nomination et de titularisation au décret présidentiel et aux règlements intérieurs des institutions.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Seoul_National_University_Main_Gate_at_Night.jpg" alt="La porte principale de l’Université nationale de Séoul." loading="lazy" />
+<figcaption>La porte principale de l’Université nationale de Séoul.<span class="credit">Lawlite, <a href="https://commons.wikimedia.org/wiki/File:Seoul_National_University_Main_Gate_at_Night.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Loi sur les fonctionnaires de l'éducation (교육공무원법) :** Pour les professeurs d'université nationale et publique, cette loi établit le statut de fonctionnaire avec une titularisation garantie jusqu'à l'âge de la retraite (actuellement 65 ans). L'article 47 prévoit que l'âge de la retraite des professeurs est de 65 ans, créant une période de titularisation de facto de la nomination jusqu'à la retraite obligatoire.
 
@@ -72,6 +78,11 @@ Pendant des décennies, les chargés de cours non titulaires (시간강사) des 
 ### Cadre juridique
 
 La titularisation académique américaine est principalement un arrangement contractuel et institutionnel plutôt qu'un droit statutaire, fondé sur le cadre normatif de l'AAUP et mis en œuvre par les politiques institutionnelles et les conventions collectives.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Harvard_Yard_im_Sommer.jpg/1280px-Harvard_Yard_im_Sommer.jpg" alt="Le Harvard Yard de l’université Harvard à Cambridge (Massachusetts)." loading="lazy" />
+<figcaption>Le Harvard Yard de l’université Harvard à Cambridge (Massachusetts).<span class="credit">Marco Almbauer, <a href="https://commons.wikimedia.org/wiki/File:Harvard_Yard_im_Sommer.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Déclaration de principes de 1940 de l'AAUP
 
@@ -121,6 +132,11 @@ Les décisions de titularisation ont généré des contentieux significatifs :
 ### Cadre juridique
 
 Le système allemand de nomination académique offre les protections d'emploi les plus fortes pour les professeurs titulaires parmi toutes les juridictions examinées, ancré dans la garantie constitutionnelle du Berufsbeamtentum.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Bibliothèque et salle d’audience de la Cour constitutionnelle fédérale allemande à Karlsruhe." loading="lazy" />
+<figcaption>Bibliothèque et salle d’audience de la Cour constitutionnelle fédérale allemande à Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### La tradition de l'Habilitation
 
@@ -174,6 +190,11 @@ La Cour constitutionnelle fédérale a explicitement lié la titularisation à l
 ### Charte des droits fondamentaux de l'UE
 
 **Article 13 :** « Les arts et la recherche scientifique sont libres. La liberté académique est respectée. » Cette disposition, bien qu'elle ne mandate pas directement les systèmes de titularisation, établit une attente de niveau constitutionnel que les États membres maintiennent des cadres institutionnels suffisants pour protéger la liberté académique, ce qui en pratique nécessite des protections d'emploi significatives pour les chercheurs.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="La Cour de justice de l’Union européenne à Luxembourg." loading="lazy" />
+<figcaption>La Cour de justice de l’Union européenne à Luxembourg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Directive 1999/70/CE et emploi académique
 

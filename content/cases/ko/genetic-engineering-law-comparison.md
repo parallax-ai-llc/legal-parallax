@@ -4,7 +4,8 @@ name: "유전공학: 관할권 간 비교"
 date: "2025-02-25"
 nationality: "글로벌"
 occupation: ["법률 분석", "형법", "비교법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/DNA_Overview.png/500px-DNA_Overview.png"
+imageCredit: "Michael Ströck (mstroeck), <a href=\"https://commons.wikimedia.org/wiki/File:DNA_Overview.png\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Regulation_of_genetic_engineering"
 lastUpdated: "2026-03-11"
@@ -19,6 +20,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 유전공학 규제 체계는 여러 기관과 법률에 걸쳐 있다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Dolly_the_Sheep_National_Museum_of_Scotland.jpg/1280px-Dolly_the_Sheep_National_Museum_of_Scotland.jpg" alt="1996년 성체 세포로 복제된 최초의 포유류 돌리 양. 현재 스코틀랜드 국립박물관에 전시되어 있다." loading="lazy" />
+<figcaption>1996년 성체 세포로 복제된 최초의 포유류 돌리 양. 현재 스코틀랜드 국립박물관에 전시되어 있다.<span class="credit">Sgerbic, <a href="https://commons.wikimedia.org/wiki/File:Dolly_the_Sheep_National_Museum_of_Scotland.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 | 법률 | 적용 범위 | 집행 기관 |
 |------|----------|----------|
@@ -46,6 +52,11 @@ lastUpdated: "2026-03-11"
 ### 주요 사건
 
 **황우석 줄기세포 조작 사건 (2004-2006):** 서울대학교 황우석 교수가 체세포 핵이식을 통한 인간 배아줄기세포 생성을 주장하는 획기적인 논문 두 편을 Science지에 발표했다. 두 논문 모두 조작된 것으로 밝혀졌다. 황우석은 2009년 횡령 및 생명윤리법 위반으로 유죄 판결을 받아 징역 2년(집행유예)을 선고받았다. 이 스캔들은 생명윤리 및 안전에 관한 법률의 대폭 강화와 보다 엄격한 연구 감독 체계의 수립으로 이어졌다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Hwang_Woo-suk.jpg/960px-Hwang_Woo-suk.jpg" alt="줄기세포 연구 조작이 드러나기 전인 2004년의 황우석." loading="lazy" />
+<figcaption>줄기세포 연구 조작이 드러나기 전인 2004년의 황우석.<span class="credit">MBC PD수첩, <a href="https://commons.wikimedia.org/wiki/File:Hwang_Woo-suk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **GM 벼 포장 시험 논란 (2011-2014):** 농촌진흥청이 개발한 유전자변형 벼 품종의 포장 시험이 환경 단체와 유기농 농민들의 강한 반대에 직면했다. 이 논란은 한국의 GM 작물 재배에 대한 신중한 접근에 기여했다 -- 2025년 현재 한국에서 상업적으로 재배되는 GM 작물은 없으나, 식품 및 사료용 GM 대두, 옥수수, 카놀라의 세계 최대 수입국 중 하나이다.
 
@@ -80,6 +91,11 @@ lastUpdated: "2026-03-11"
 ### 주요 판례
 
 **Diamond v. Chakrabarty, 447 U.S. 303 (1980):** 연방대법원은 원유를 분해할 수 있는 유전자변형 세균이 35 U.S.C. section 101에 따른 특허 대상이라고 5 대 4로 판결했다. 버거 대법원장은 의회가 특허 대상에 "인간이 만든 모든 것"을 포함시킬 의도였다고 기술했다. 이 획기적 판결은 유전자변형 생물체의 특허화에 길을 열었으며 상업적 생명공학 산업의 토대가 되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="생명체·유전자 특허에 관한 Diamond v. Chakrabarty(1980)와 Myriad Genetics(2013)를 판결한 미국 연방대법원." loading="lazy" />
+<figcaption>생명체·유전자 특허에 관한 Diamond v. Chakrabarty(1980)와 Myriad Genetics(2013)를 판결한 미국 연방대법원.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Association of Molecular Pathology v. Myriad Genetics, 569 U.S. 576 (2013):** 연방대법원은 자연적으로 존재하는 DNA 단편이 단순히 분리되었다는 이유만으로 특허 대상이 되지 않는 자연 산물이라고 만장일치로 판결했다. 다만, 합성적으로 생성된 상보적 DNA(cDNA)는 특허 대상으로 남는다. 이 판결은 유전공학 지적재산권에 중요한 경계를 확립했다.
 
@@ -131,6 +147,11 @@ GenTG의 주요 조항:
 
 **BVerfG, 1 BvF 2/05 (2010년 11월 24일):** 연방헌법재판소는 공존 조항(제16a-16d조) 및 엄격 책임 제도(제32조, 제36a-36c조)를 포함한 GenTG의 합헌성을 확인했다. 신청인(작센안할트주)은 책임 조항이 농업 실천의 자유를 불균형적으로 제한한다고 주장했다. 법원은 이 조항들이 유기농 및 일반 농업을 GMO 오염으로부터 보호하려는 입법부의 정당한 목적에 의해 정당화되며 사전예방원칙과 일치한다고 판단했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="2010년 유전자기술법을 합헌으로 판단한(1 BvF 2/05) 카를스루에의 연방헌법재판소." loading="lazy" />
+<figcaption>2010년 유전자기술법을 합헌으로 판단한(1 BvF 2/05) 카를스루에의 연방헌법재판소.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BVL의 MON 810 중지 (2009):** 연방소비자보호식품안전청(BVL)은 특정 나비 종 및 수생 생물에 대한 잠재적 환경 위험에 관한 새로운 과학적 증거를 인용하여, Directive 2001/18/EC에 따른 안전조치 조항을 발동해 독일에서 MON 810 옥수수 재배를 중지시켰다. 이 결정은 유럽 일반법원에 의해 지지되었다.
 
 **무허가 GMO 방출 기소:** 독일 당국은 무허가 GMO 방출에 관한 여러 사건을 기소했다. 처벌에는 벌금이 포함되었으며, 밀폐 요건을 고의로 우회한 보다 심각한 사건에서는 GenTG 제39조에 따른 형사 기소가 이루어져 최대 3년의 징역형이 선고되었다.
@@ -174,6 +195,11 @@ GM 식품 및 사료를 EU 시장에 출시하기 위한 허가 절차. EFSA 위
 ### 주요 판례
 
 **CJEU, Case C-528/16, Confedration paysanne v. Premier ministre (2018년 7월 25일):** CRISPR-Cas9를 포함한 새로운 돌연변이 유발 기술을 통해 얻은 생물체가 Directive 2001/18/EC에 따른 GMO라고 확립한 획기적 판결. 법원은 부록 I B의 돌연변이 유발 면제가 "오랜 안전 기록"이 있고 "다수의 적용에서 전통적으로 사용된" 기술에만 적용된다고 판결했다. 새로운 유전자 편집 기술은 이러한 기준을 충족하지 않으며, 따라서 완전한 GMO 규제의 적용을 받는다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="2018년 유전자 편집 생물도 GMO라고 판단한(C-528/16) 유럽연합 사법재판소." loading="lazy" />
+<figcaption>2018년 유전자 편집 생물도 GMO라고 판단한(C-528/16) 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **CJEU, Case C-442/09, Bablok v. Freistaat Bayern (2011년 9월 6일):** 법원은 GM 옥수수 MON 810의 화분을 포함하는 꿀이 Regulation (EC) No. 1829/2003의 의미상 "GMO로부터 생산된" 식품을 구성하며, 따라서 시장에 출시되기 전에 허가를 받아야 한다고 판결했다. 이 결정은 GM 작물 인근의 양봉업자들에게 중대한 영향을 미쳤으며 엄격한 공존 조치의 필요성을 강화했다.
 
@@ -267,6 +293,11 @@ EU 회원국은 다음을 이행해야 한다:
 ### 농업 생명공학 및 국제 무역
 
 GMO 및 유전자 편집 생물체에 대한 상이한 규제 접근법은 상당한 국제 무역 마찰을 야기한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Golden_Rice.jpg/1280px-Golden_Rice.jpg" alt="황금쌀(왼쪽)과 일반 백미. 베타카로틴을 강화한 이 작물은 농업 생명공학 규제의 시험대가 되었다." loading="lazy" />
+<figcaption>황금쌀(왼쪽)과 일반 백미. 베타카로틴을 강화한 이 작물은 농업 생명공학 규제의 시험대가 되었다.<span class="credit">International Rice Research Institute (IRRI), <a href="https://commons.wikimedia.org/wiki/File:Golden_Rice.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 - EU의 유전자 편집 생물체에 대한 엄격한 규제(Case C-528/16 이후)는 미국, 캐나다, 아르헨티나, 브라질, 호주를 포함한 주요 농산물 수출국과 상충되는데, 이들 국가는 모두 외래 DNA를 포함하지 않는 유전자 편집 생물체에 대해 보다 허용적인 접근법을 채택했다.
 - 한국은 주요 식량 수입국으로서, 수입 상품에서 유전자 편집 제품과 전통적 육종 제품을 구별하는 데 실질적 어려움에 직면해 있으며, 특히 유전자 편집 생물체가 자연 발생 변이와 분자적으로 구별 불가능할 수 있다는 점에서 그러하다.

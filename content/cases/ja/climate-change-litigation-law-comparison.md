@@ -4,7 +4,8 @@ name: "気候変動訴訟：多法域間比較"
 date: "2025-02-25"
 nationality: "グローバル"
 occupation: ["法的分析", "刑事法", "比較法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Den_Haag_-_Hoge_Raad_der_Nederlanden_%2824955700807%29.jpg/1280px-Den_Haag_-_Hoge_Raad_der_Nederlanden_%2824955700807%29.jpg"
+imageCredit: "Fred Romero from Paris, France, <a href=\"https://commons.wikimedia.org/wiki/File:Den_Haag_-_Hoge_Raad_der_Nederlanden_(24955700807).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Climate_change_litigation"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-11"
 - **Do-Hyun Kim et al. v. South Korea（憲法裁判所、2024年8月29日）：** 多くが未成年者である255名の原告による4件の統合事件。裁判所は全員一致で、炭素中立法第8条が2031年から2049年の期間について適切な中間目標を定めていない点で違憲であると判示した。裁判所は国会に2026年2月28日までの条文改正を命じた。この判決はアジアで初の成功した憲法上の気候訴訟であり、市民の基本的権利を保護するべき国の義務に気候危機への対処が含まれることを確立した。
 - **若者気候請願（2020年）：** 11歳から25歳の19名の若者が提起した憲法裁判所への最初の気候請願であり、政府の不十分な気候行動が憲法上の権利を侵害していると主張した。
 - **韓国気候訴訟連合事件（2020年～2024年）：** 緑色連合（Green Korea United）及び環境運動連合（Korean Federation for Environmental Movement）を含む市民社会団体が調整し、政府の気候政策の様々な側面を争った一連の事件。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="ソウルの憲法裁判所庁舎" loading="lazy" />
+<figcaption>憲法裁判所は2024年8月29日、Do-Hyun Kim et al. v. South Korea で炭素中立基本法第8条を全員一致で違憲と判断した。<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 米国
 
@@ -141,6 +147,11 @@ Neubauer判決はドイツ憲法に「時間的自由保護」（intertemporale 
 - **Deutsche Umwelthilfe (DUH) v. Federal Government (2024)：** 環境団体が連邦政府がKSGの建築及び交通部門の部門別排出予算を遵守していないことについて提訴した。ベルリン行政裁判所は2024年11月にDUHに有利な判決を下し、政府に緊急気候対策の実施を命じたが、政府は上訴した。
 - **Greenpeace Germany v. Volkswagen (2021年～現在)：** グリーンピースがフォルクスワーゲンに対しブラウンシュヴァイク地方裁判所に提訴し、連邦憲法裁判所のNeubauerの法理及び不法行為法の原則に依拠して、VWに2030年までに内燃機関車の製造・販売の停止を命じる裁判所命令を求めた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="カールスルーエの連邦憲法裁判所庁舎" loading="lazy" />
+<figcaption>連邦憲法裁判所第一法廷は Neubauer et al. v. Germany（2021年）で、連邦気候保護法の一部が基本法に適合しないと判断した。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 欧州人権裁判所 / EU の枠組み
 
 ### 条約条文
@@ -155,6 +166,11 @@ Neubauer判決はドイツ憲法に「時間的自由保護」（intertemporale 
 - **Urgenda Foundation v. State of the Netherlands（最高裁判所、2019年12月20日、ECLI:NL:HR:2019:2007）：** 国内のオランダ事件であるが、最高裁判所はECHR第2条及び第8条に広く依拠してオランダ政府に1990年比で2020年までに少なくとも25%の排出削減を命じる判決を支持した。裁判所が人権義務に基づいて政府に排出削減を命じた世界初の事例であった。
 - **Duarte Agostinho et al. v. Portugal and 32 Other States（大法廷、2024年4月9日、App. No. 39371/20）：** 6名のポルトガル人青年が33の欧州諸国の不十分な気候政策が第2条、第8条、及び第14条に基づく権利を侵害すると主張した。大法廷は国内救済の不履行を理由に申立てを不受理と宣言し、気候訴訟当事者は欧州人権裁判所に訴える前にまず国内裁判所で請求を追求しなければならないことを確立した。
 - **Carême v. France（大法廷、2024年4月9日、App. No. 7189/21）：** グランド・サント元市長がフランスの気候政策に異議を申し立てた。大法廷は申立人が自治体から転居していたため被害者の地位を欠くと認定し、気候訴訟における原告適格に必要な個人的関連性を明確化した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所庁舎" loading="lazy" />
+<figcaption>ストラスブールの大法廷は2024年4月9日、Verein KlimaSeniorinnen Schweiz v. Switzerland で第8条違反を認めた。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **EU立法枠組み：**
 
@@ -187,6 +203,11 @@ Neubauer判決はドイツ憲法に「時間的自由保護」（intertemporale 
 ### 企業に対する不法行為責任
 
 企業の気候不法行為訴訟は独自の成長する戦略を表している：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Kraftwerk_Neurath_Bl%C3%B6cke_A-E.JPG/1280px-Kraftwerk_Neurath_Bl%C3%B6cke_A-E.JPG" alt="ドイツ・ノイラートの RWE 褐炭火力発電所 A～E 号機" loading="lazy" />
+<figcaption>Lliuya v. RWE でペルーの農民は、ノイラートのような発電所を運営する RWE に対し、世界の排出量に占める同社の割合に応じた責任を問おうとした。<span class="credit">Stodtmeister, <a href="https://commons.wikimedia.org/wiki/File:Kraftwerk_Neurath_Bl%C3%B6cke_A-E.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 - **帰属科学：** 気候不法行為請求の科学的基盤は炭素帰属研究、特にClimate Accountability Instituteの「Carbon Majors」データセット（累積世界排出量の約70%がわずか100の化石燃料生産者に帰せられることを確立）を通じて大幅に強化されている。
 - **因果関係の課題：** 主要な法的障害は、個別の排出者と局所的な気候被害との間の具体的因果関係の確立にある。ドイツのLliuya v. RWE事件は、「大海の一滴」の因果関係抗弁を克服するために比例的責任（RWEの世界排出量への0.47%の寄与）の利用を先駆けている。

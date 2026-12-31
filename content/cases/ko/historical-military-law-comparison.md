@@ -4,7 +4,8 @@ name: "군사법과 군율: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["법률사", "비교법", "군사법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Trajan%27s_Column.jpg/1280px-Trajan%27s_Column.jpg"
+imageCredit: "Wknight94, <a href=\"https://commons.wikimedia.org/wiki/File:Trajan%27s_Column.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Military_justice"
 lastUpdated: "2026-03-16"
@@ -41,6 +42,11 @@ lastUpdated: "2026-03-16"
 
 히타이트의 종속 조약은 종속 통치자에게 군사적 의무를 부과하여, 명령에 따라 군대를 제공하고 탈영병을 은닉하지 않도록 요구했다. 하투실리 3세와 람세스 2세 사이의 조약(기원전 약 1259년)은 현존하는 가장 오래된 국제 협정 중 하나로, 군사 탈영병을 포함한 도주자의 인도에 관한 규정을 포함하여 청동기 시대에도 군사법의 국제적 차원이 존재했음을 증명한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Ankara_Anatolian_Civilizations_Carchemish_orthostats_Long_Wall_Warriors_in_2011_03.jpg/1280px-Ankara_Anatolian_Civilizations_Carchemish_orthostats_Long_Wall_Warriors_in_2011_03.jpg" alt="카르케미시에서 출토된 신(新)히타이트 정형석의 전사들(기원전 900–700년), 앙카라 아나톨리아 문명 박물관." loading="lazy" />
+<figcaption>카르케미시에서 출토된 신(新)히타이트 정형석의 전사들(기원전 900–700년), 앙카라 아나톨리아 문명 박물관.<span class="credit">Dosseman, <a href="https://commons.wikimedia.org/wiki/File:Ankara_Anatolian_Civilizations_Carchemish_orthostats_Long_Wall_Warriors_in_2011_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 로마법
 
 ### 공화정 군사 규율
@@ -70,6 +76,11 @@ Digest(49.16, "De re militari")는 제국 법학자들, 특히 Arrius Menander(�
 당률(唐律疏議, 653년)은 군사 방어 편(衛禁律, Weijin Lü)에 포괄적인 군사 규정을 포함했다. 제63조는 군사 소집 불응에 대한 처벌을 규정했다: 지정된 시간 내 불출석 시 장(杖) 100대, 적이 국경에 있을 때 불출석 시 교수형. 제64조는 무단 퇴각을 다루었다: 적과 교전 중 명령 없이 퇴각한 지휘관은 사형. 당 군사령(軍防令, Junfang Ling)은 진영 규율, 경비 임무, 신호 체계, 지휘 계통에 대한 추가적 세부사항을 제공했다.
 
 명왕조(1368-1644)는 위소(衛所) 수비대 체계를 통해 독특한 군사법 체계를 발전시켰는데, 세습 군호(軍戶, junhu)가 민호와 별도로 등록되어 오군도독부(五軍都督府, Wujun Dudufu)를 통해 시행되는 군사법의 적용을 받았다. 명 군사법전은 탈영(적에게 탈영한 군인에 대해 사형; 무단 이탈에 대해 장 100대와 변경 복무), 비겁함(전투에서 도주한 지휘관에 대해 사형), 불복종에 대해 가혹한 처벌을 규정했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Bamboo_book_-_binding_-_UCR.jpg/1280px-Bamboo_book_-_binding_-_UCR.jpg" alt="죽간으로 엮은 손자 『손자병법』." loading="lazy" />
+<figcaption>죽간으로 엮은 손자 『손자병법』.<span class="credit">vlasta2, bluefootedbooby on flickr.com, <a href="https://commons.wikimedia.org/wiki/File:Bamboo_book_-_binding_-_UCR.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 한국 및 일본 군사법
 

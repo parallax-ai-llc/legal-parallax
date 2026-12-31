@@ -4,7 +4,8 @@ name: "Digital Evidence: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Procedure", "Digital Forensics", "Privacy Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Google_Nexus_S_smartphone.jpg"
+imageCredit: "Beth Kanter, <a href=\"https://commons.wikimedia.org/wiki/File:Google_Nexus_S_smartphone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Digital_evidence"
 lastUpdated: "2026-03-11"
@@ -51,6 +52,11 @@ This landmark decision established the foundational principles for digital evide
 
 **Relevance and Proportionality:** The search must be limited to data relevant to the investigation, consistent with the minimal seizure principle.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho-gu, Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-gu, Seoul<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Digital Forensic Standards
 
 The Supreme Prosecutors' Office (대검찰청) operates the National Digital Forensic Center (국가디지털포렌식센터), established in 2008, which provides standardized forensic examination services and has developed the Digital Forensic Guidelines (디지털 포렌식 가이드라인) establishing procedures for evidence collection, preservation, and analysis.
@@ -72,6 +78,11 @@ The United States has developed digital evidence law primarily through constitut
 **Carpenter v. United States, 585 U.S. 296 (2018):** The Court held (5-4) that acquiring historical cell-site location information (CSLI) constitutes a Fourth Amendment search requiring a warrant. The decision was groundbreaking in extending Fourth Amendment protection to digital records held by third parties, limiting the third-party doctrine established in Smith v. Maryland (1979).
 
 **United States v. Jones, 565 U.S. 400 (2012):** The Court held that the installation of a GPS tracking device on a vehicle constitutes a "search" under the Fourth Amendment. Justice Sotomayor's concurrence signaled a broader rethinking of Fourth Amendment doctrine for the digital age.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="The U.S. Supreme Court, which required a warrant to search a cell phone in Riley v. California (2014)" loading="lazy" />
+<figcaption>The U.S. Supreme Court, which required a warrant to search a cell phone in Riley v. California (2014)<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Stored Communications Act (SCA) -- 18 U.S.C. Sections 2701-2712
 
@@ -111,6 +122,11 @@ In this landmark decision, the Federal Constitutional Court recognized a new fun
 - Access to the entirety of a person's digital life
 
 The right may only be restricted where there are factual indications of a concrete danger to a particularly important legal interest (life, liberty, or the foundations of the state), and access must be authorized by a judge.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20200909090945.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20200909090945.jpg" alt="The Federal Constitutional Court, which recognised a right to the confidentiality and integrity of IT systems in 2008" loading="lazy" />
+<figcaption>The Federal Constitutional Court, which recognised a right to the confidentiality and integrity of IT systems in 2008<span class="credit">DrHackbert, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20200909090945.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### StPO Provisions
 

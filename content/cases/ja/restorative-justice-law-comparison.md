@@ -4,7 +4,8 @@ name: "修復的司法：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑事訴訟法", "代替的紛争解決", "被害者・加害者間調停"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/61/T%C3%A4ter-Opfer-Ausgleich_-_Cover.jpg"
+imageCredit: "Jonas E., <a href=\"https://commons.wikimedia.org/wiki/File:T%C3%A4ter-Opfer-Ausgleich_-_Cover.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Restorative_justice"
 lastUpdated: "2026-03-11"
@@ -178,6 +179,11 @@ ECHRは修復的司法を直接取り上げていないが、いくつかの条�
 - 第6条（公正な裁判を受ける権利）：修復的司法プロセスは公正な裁判を受ける権利を損なってはならない
 - 第13条（効果的な救済を受ける権利）：修復的司法は被害者から効果的な救済へのアクセスを奪ってはならない
 - 第2条、第3条、第8条に基づく裁判所の被害者保護判例法は、被害者に権限を付与する修復的アプローチを支持している
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧州人権裁判所の法廷。" loading="lazy" />
+<figcaption>欧州人権裁判所の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

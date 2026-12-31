@@ -4,7 +4,8 @@ name: "이사 책임: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["회사법", "신인의무", "기업지배구조"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/DelCourtChancery2022.jpg/1280px-DelCourtChancery2022.jpg"
+imageCredit: "Nolabob, <a href=\"https://commons.wikimedia.org/wiki/File:DelCourtChancery2022.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Directors%27_duties"
 lastUpdated: "2026-03-11"
@@ -46,6 +47,11 @@ lastUpdated: "2026-03-11"
 ### 회사에 대한 책임(제399조)
 
 제399조는 법령 또는 정관, 주주총회 결의를 위반한 이사가 이로 인한 손해에 대해 회사에 연대하여 배상할 책임이 있다고 규정한다. 이 조항은 제403조에 따른 대표소송의 근거가 된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초구 서초동의 대법원" loading="lazy" />
+<figcaption>서울 서초구 서초동의 대법원<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 제3자에 대한 책임(제401조)
 
@@ -97,6 +103,11 @@ McDonald's Corp. Stockholder Derivative Litigation (Del. Ch. 2023)에서 형평�
 
 제93조 제2항 제2문: **입증책임 전환:** "성실하고 양심적인 경영자의 주의를 기울였는지 여부가 다투어지는 경우, 이사가 입증책임을 부담한다"(Ist streitig, ob sie die Sorgfalt eines ordentlichen und gewissenhaften Geschäftsleiters angewandt haben, so trifft sie die Beweislast). 이 전환은 독일 이사 책임의 가장 엄격한 특징 중 하나이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg/1280px-Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg" alt="ARAG/Garmenbeck 판결(1997)로 독일식 경영판단원칙의 틀을 세운 독일 연방대법원" loading="lazy" />
+<figcaption>ARAG/Garmenbeck 판결(1997)로 독일식 경영판단원칙의 틀을 세운 독일 연방대법원<span class="credit">Kucharek, <a href="https://commons.wikimedia.org/wiki/File:Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 경영판단의 원칙(제93조 제1항 제2문)
 
 2005년 UMAG 개혁에 의해 법전화됨: "이사회 구성원이 사업 결정을 내림에 있어 회사의 이익을 위하여 적절한 정보에 기반하여 행동하고 있다고 합리적으로 추정할 수 있었던 경우, 의무 위반은 존재하지 않는다." 이 조항은 미국의 경영판단의 원칙에서 영감을 받아 정직한 사업 결정에 대한 면책 항구(safe harbor)를 제공하나, 법 준수에 관한 입증책임을 전환하지는 않는다.
@@ -120,6 +131,11 @@ GmbH의 업무집행이사와 AG의 Vorstand 구성원은 지급불능(Zahlungsu
 지침 2024/1760은 지속가능성과 관련된 이사 의무를 도입한다:
 
 **제26조:** 적용 대상 회사의 이사는 지속가능성 실사를 기업 전략에 통합해야 한다. 이 지침은 별도의 이사 책임 제도를 창설하지 않으나 회원국이 이사의 기존 주의의무가 지속가능성 고려 사항을 포괄하도록 보장할 것을 요구한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Hemicycle_of_the_European_Parliament%2C_Strasbourg_2023_003.jpg/1280px-Hemicycle_of_the_European_Parliament%2C_Strasbourg_2023_003.jpg" alt="2024년 기업 지속가능성 실사 지침(CSDDD)을 채택한 유럽의회" loading="lazy" />
+<figcaption>2024년 기업 지속가능성 실사 지침(CSDDD)을 채택한 유럽의회<span class="credit">Sebastian Wallroth, <a href="https://commons.wikimedia.org/wiki/File:Hemicycle_of_the_European_Parliament,_Strasbourg_2023_003.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 구조조정 지침(2019/1023)
 

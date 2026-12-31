@@ -4,7 +4,8 @@ name: "Rent Control: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Housing Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/%E2%80%9CSave_and_Strengthen_Rent_Control%E2%80%9D_Brooklyn.jpg/1280px-%E2%80%9CSave_and_Strengthen_Rent_Control%E2%80%9D_Brooklyn.jpg"
+imageCredit: "Community Council on Housing, <a href=\"https://commons.wikimedia.org/wiki/File:%E2%80%9CSave_and_Strengthen_Rent_Control%E2%80%9D_Brooklyn.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rent_regulation"
 lastUpdated: "2026-03-16"
@@ -81,6 +82,11 @@ The United States has no federal rent control legislation. The regulation of res
 ### New York City: The Most Extensive System
 
 New York City operates the oldest and most comprehensive rent regulation system in the United States, covering approximately one million apartments -- roughly half of all rental units in the city.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Rent_Control_Protects_You_-_DPLA_-_b2c9346553b4cee79112df11c984111c.jpg/1280px-Rent_Control_Protects_You_-_DPLA_-_b2c9346553b4cee79112df11c984111c.jpg" alt="A wartime federal poster promoting rent control." loading="lazy" />
+<figcaption>A wartime federal poster promoting rent control.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Rent_Control_Protects_You_-_DPLA_-_b2c9346553b4cee79112df11c984111c.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Rent Control (NYC Administrative Code, Title 26, Chapter 3):** Applies to apartments in buildings constructed before February 1, 1947, where the tenant (or lawful successor) has been in continuous occupancy since July 1, 1971. Approximately 16,400 apartments remain under rent control as of 2025. The Maximum Base Rent (MBR) system sets permissible rents, adjusted biennially.
 
@@ -159,6 +165,11 @@ On February 23, 2020, the **Gesetz zur Mietenbegrenzung im Wohnungswesen in Berl
 - **Rent Reduction Requirement:** From November 2020, landlords were required to reduce rents that exceeded the caps by more than 20%.
 - **Penalties:** Violations were punishable by fines of up to EUR 500,000.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="The Federal Constitutional Court, which struck down the Berlin Mietendeckel in 2021." loading="lazy" />
+<figcaption>The Federal Constitutional Court, which struck down the Berlin Mietendeckel in 2021.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 On **April 15, 2021**, the Federal Constitutional Court (Bundesverfassungsgericht) struck down the Mietendeckel in decision **2 BvF 1/20, 2 BvL 4/20, 2 BvL 5/20**, holding that the Berlin state legislature lacked competence to enact the law. The Court ruled that the federal Mietpreisbremse constituted a "conclusive" (abschliessend) federal regulation of rent levels for new tenancies, and that under Article 72(1) of the Basic Law, state legislatures were precluded from enacting parallel regulations in the same field. The decision did not address the substantive merits of rent caps.
 
 | Feature | Mietpreisbremse (Federal) | Mietendeckel (Berlin, struck down) |
@@ -190,6 +201,11 @@ The ECHR framework addresses rent regulation primarily through two provisions:
 
 **Hutten-Czapska v. Poland (Application No. 35014/97, Grand Chamber, June 19, 2006):**
 This landmark case involved Poland's system of statutory rent ceilings that kept rents far below market levels and maintenance costs. The Grand Chamber found a violation of Article 1 of Protocol No. 1, holding that the Polish system imposed a "disproportionate and excessive burden" on landlords by preventing them from receiving rents sufficient to cover maintenance costs. The Court emphasized that while rent control serves a legitimate social aim, states must strike a "fair balance" between the general interest of the community and the protection of property rights. The Court issued a "pilot judgment" (its first in a property case), requiring Poland to adopt systemic measures to reform its rent control regime.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Bittó and Others v. Slovakia (Application No. 30255/09, January 28, 2014):**
 Slovak rent control legislation kept rents for certain tenants at levels representing approximately 4% of market rents. The Court found a violation of Article 1 of Protocol No. 1, holding that the extreme disproportion between controlled and market rents, combined with the duration of the restrictions (over 20 years), imposed an excessive individual burden on landlords.

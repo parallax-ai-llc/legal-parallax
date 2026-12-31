@@ -4,7 +4,8 @@ name: "Climate Change Legislation: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Environmental Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Ardeotis_nigriceps%2C_Desert_National_Park%2C_Rajasthan%2C_India_1.jpg"
+imageCredit: "Original: SVKMBFLY; this edit: MPF, <a href=\"https://commons.wikimedia.org/wiki/File:Ardeotis_nigriceps,_Desert_National_Park,_Rajasthan,_India_1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Climate_change_mitigation"
 lastUpdated: "2026-03-17"
@@ -77,6 +78,11 @@ The public trust doctrine, imported from American jurisprudence, was adopted in 
 - **Council for Social Justice and Awareness Trust v. Union of India (NGT, 2023):** The NGT directed the Central Government to formulate a comprehensive framework for addressing air pollution and climate change in the Indo-Gangetic Plain, linking air quality governance to climate obligations.
 - **Indian Council for Enviro-Legal Action v. Union of India (1996) 3 SCC 212:** The "Bichhri case" established that hazardous industries causing environmental damage are absolutely liable regardless of fault, applying the principle from M.C. Mehta v. Union of India (Oleum Gas Leak case, 1987).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="Central wing of the Supreme Court of India in New Delhi" loading="lazy" />
+<figcaption>In M.K. Ranjitsinh v. Union of India (2024), a case about the Great Indian Bustard, the Supreme Court recognized a right against the adverse effects of climate change under Articles 14 and 21.<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Africa (Nigeria and South Africa)
 
 ### South Africa
@@ -113,6 +119,11 @@ Nigeria's climate legal framework reflects the tensions between its federal stru
 - **Jonah Gbemre v. SPDC (enforcement):** Despite the landmark ruling, enforcement has been minimal. Gas flaring continues in the Niger Delta, with Nigeria remaining among the top seven gas-flaring countries globally (World Bank Global Gas Flaring Tracker, 2024).
 - **SERAP v. Federal Republic of Nigeria (ECOWAS Court, ECW/CCJ/JUD/18/12):** The ECOWAS Community Court of Justice held Nigeria liable for failing to prevent environmental degradation in the Niger Delta, finding violations of the right to a clean environment and the right to health under the African Charter.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/da/Niger_Delta_Gas-Flares.jpg" alt="Gas flaring in the Niger Delta" loading="lazy" />
+<figcaption>Gas flaring in the Niger Delta was held to violate the rights to life and dignity in Gbemre v. Shell Petroleum Development Company (2005), yet the practice continues.<span class="credit">Chebyshev1983, <a href="https://commons.wikimedia.org/wiki/File:Niger_Delta_Gas-Flares.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## Latin America (Brazil, Mexico, and Colombia)
 
 ### Legal Framework
@@ -140,6 +151,11 @@ The Latin American climate legal tradition is distinguished by several features 
 - **Future Generations v. Ministry of Environment (Colombia, STC 4360-2018):** The 25 youth plaintiffs successfully argued that deforestation in the Colombian Amazon violated their rights to life, health, food, and water. The Court ordered zero net deforestation in the Amazon by 2020, though compliance has been partial.
 - **Lhaka Honhat v. Argentina (IACtHR, 2020):** The Inter-American Court of Human Rights recognized the right to a healthy environment as an autonomous right under Article 26 of the American Convention, impacting climate litigation across the region.
 - **Mexico -- Greenpeace v. SEMARNAT (2020):** Environmental organizations challenged the government's energy policy prioritizing fossil fuels through executive decrees that undermined the LGCC's renewable energy targets, securing interim injunctions from federal courts.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg/1280px-Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg" alt="Supreme Federal Court building in Brasília at night" loading="lazy" />
+<figcaption>In ADPF 708 (2022), Brazil's Supreme Federal Court declared the paralysis of the Amazon Fund unconstitutional and ordered its reactivation.<span class="credit">Falcão Alado, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_por_Henrique_Goldenstein_(01).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Southeast Asia (Indonesia and Philippines)
 

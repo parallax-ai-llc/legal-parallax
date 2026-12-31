@@ -4,7 +4,8 @@ name: "Habeas Corpus and Liberty Protections: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Criminal Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/1280px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg"
+imageCredit: "Barons and King John of England, <a href=\"https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Habeas_corpus"
 lastUpdated: "2026-03-16"
@@ -105,11 +106,21 @@ The writ of habeas corpus evolved from several medieval writs bearing the words 
 
 The writ was issuing from the Court of King's Bench by the reign of Edward I (1272-1307), and its use expanded throughout the fourteenth and fifteenth centuries. The Yearbooks record early cases in which the court used the writ to investigate the legality of imprisonment by royal officials, private parties, and inferior courts. However, the writ's effectiveness was limited by several procedural defects: it could not issue during court vacations, the Crown could evade it by moving prisoners to locations outside the court's jurisdiction, and jailers could make evasive returns (responses) that the court was reluctant to look behind.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Microcosm_of_London_Plate_024_-_Court_of_King%27s_Bench%2C_Westminster_Hall_%28colour%29.jpg/1280px-Microcosm_of_London_Plate_024_-_Court_of_King%27s_Bench%2C_Westminster_Hall_%28colour%29.jpg" alt="The Court of King's Bench in Westminster Hall, which issued the writ of habeas corpus (Microcosm of London, 1808)." loading="lazy" />
+<figcaption>The Court of King's Bench in Westminster Hall, which issued the writ of habeas corpus (Microcosm of London, 1808).<span class="credit">Thomas Rowlandson and Augustus Charles Pugin, <a href="https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_024_-_Court_of_King%27s_Bench,_Westminster_Hall_(colour).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### The Seventeenth-Century Crisis
 
 The constitutional conflicts of the seventeenth century transformed habeas corpus from a useful procedural device into a fundamental constitutional principle. The Five Knights' Case (Darnel's Case, 1627) arose when five knights imprisoned by order of Charles I for refusing to pay a forced loan sought habeas corpus. The Crown's return stated simply that the knights were held "per speciale mandatum domini regis" (by special command of the lord king). The court accepted this return as sufficient, holding that it could not inquire behind the king's command -- a decision that provoked outrage and directly precipitated the Petition of Right (1628).
 
 The Petition of Right, presented to Charles I by Parliament, declared that "no freeman may be imprisoned or detained without cause shown, to which he may make answer according to law." While Charles assented to the Petition, its enforcement remained problematic throughout the Civil War and Interregnum periods. Bushell's Case (1670), in which Chief Justice Vaughan discharged a juror imprisoned by the trial judge for returning a verdict contrary to the judge's direction, established the principle that habeas corpus could be used to challenge the legality of any imprisonment, not merely imprisonment by the Crown.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Sir_Anthony_Van_Dyck_-_Charles_I_%281600-49%29_-_Google_Art_Project.jpg/1280px-Sir_Anthony_Van_Dyck_-_Charles_I_%281600-49%29_-_Google_Art_Project.jpg" alt="Charles I, whose imprisonments without cause shown in the Five Knights' Case (1627) provoked the Petition of Right, by Anthony van Dyck." loading="lazy" />
+<figcaption>Charles I, whose imprisonments without cause shown in the Five Knights' Case (1627) provoked the Petition of Right, by Anthony van Dyck.<span class="credit">Anthony van Dyck, <a href="https://commons.wikimedia.org/wiki/File:Sir_Anthony_Van_Dyck_-_Charles_I_(1600-49)_-_Google_Art_Project.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### The Habeas Corpus Act 1679
 
@@ -120,6 +131,11 @@ The Act's preamble stated its purpose: "For the better securing the liberty of t
 ### Sommersett's Case and the Writ's Expansion
 
 Lord Mansfield's judgment in Sommersett's Case (1772) demonstrated the writ's power to protect liberty in its most dramatic application. James Sommersett, an enslaved African brought to England by his owner Charles Stewart, was seized for transport to Jamaica. Granville Sharp obtained a writ of habeas corpus, and Lord Mansfield, after extensive argument, held that the state of slavery was "so odious, that nothing can be suffered to support it, but positive law." Finding no positive law establishing slavery in England, Mansfield ordered Sommersett discharged. While the decision's scope has been debated by historians (it did not abolish slavery in the British Empire), it powerfully demonstrated the principle that habeas corpus could challenge the very institution of human bondage.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/William_Murray%2C_1st_Earl_of_Mansfield_by_John_Singleton_Copley.jpg/1280px-William_Murray%2C_1st_Earl_of_Mansfield_by_John_Singleton_Copley.jpg" alt="Lord Mansfield, Chief Justice of the King's Bench, who decided Somerset v Stewart (1772), by John Singleton Copley." loading="lazy" />
+<figcaption>Lord Mansfield, Chief Justice of the King's Bench, who decided Somerset v Stewart (1772), by John Singleton Copley.<span class="credit">John Singleton Copley, <a href="https://commons.wikimedia.org/wiki/File:William_Murray,_1st_Earl_of_Mansfield_by_John_Singleton_Copley.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## Historical Significance and Modern Legacy
 

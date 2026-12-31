@@ -4,7 +4,8 @@ name: "プラスチック規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["環境法", "消費者保護", "廃棄物管理"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Plastic_Pollution_in_Ghana.jpg/1280px-Plastic_Pollution_in_Ghana.jpg"
+imageCredit: "Muntaka Chasant, <a href=\"https://commons.wikimedia.org/wiki/File:Plastic_Pollution_in_Ghana.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Plastic_pollution"
 lastUpdated: "2026-03-11"
@@ -113,6 +114,11 @@ lastUpdated: "2026-03-11"
 
 ドイツは世界で最も広範なデポジット・リターン制度の一つを運営している：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Bottle_reverse_vending_machines_at_the_Lidl%2C_Bunde_%282019%29.jpg/1280px-Bottle_reverse_vending_machines_at_the_Lidl%2C_Bunde_%282019%29.jpg" alt="ドイツのスーパーにあるデポジット(Pfand)容器の回収機。" loading="lazy" />
+<figcaption>ドイツのスーパーにあるデポジット(Pfand)容器の回収機。<span class="credit">Donald Trung Quoc Don, <a href="https://commons.wikimedia.org/wiki/File:Bottle_reverse_vending_machines_at_the_Lidl,_Bunde_(2019).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 | 容器の種類 | デポジット額 |
 |-----------|------------|
 | 使い捨てPETボトル | 0.25ユーロ |
@@ -140,6 +146,11 @@ lastUpdated: "2026-03-11"
 ### 使い捨てプラスチック指令（2019/904）
 
 SUP指令は欧州のビーチで最も多く発見される10種類の使い捨てプラスチック製品に対処している：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg" alt="欧州委員会本部が置かれたブリュッセルのベルレモン・ビル。" loading="lazy" />
+<figcaption>欧州委員会本部が置かれたブリュッセルのベルレモン・ビル。<span class="credit">EmDee, <a href="https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 | 措置 | 対象製品 |
 |------|---------|

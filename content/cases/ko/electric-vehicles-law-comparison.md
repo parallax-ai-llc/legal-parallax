@@ -4,7 +4,8 @@ name: "전기차 규제: 관할권간 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "환경법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg/1280px-Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg"
+imageCredit: "Alexander Migl, <a href=\"https://commons.wikimedia.org/wiki/File:Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Electric_vehicle"
 lastUpdated: "2026-03-16"
@@ -90,6 +91,11 @@ lastUpdated: "2026-03-16"
 
 독일의 전기차 보조금 환경은 극적인 변화를 겪었다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Car2Go_Charging_Station_Stuttgart_2013_01.jpg/1280px-Car2Go_Charging_Station_Stuttgart_2013_01.jpg" alt="슈투트가르트 공공 충전소의 전기 카셰어링 차량." loading="lazy" />
+<figcaption>슈투트가르트 공공 충전소의 전기 카셰어링 차량.<span class="credit">Julian Herzog (Website), <a href="https://commons.wikimedia.org/wiki/File:Car2Go_Charging_Station_Stuttgart_2013_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 - **Umweltbonus(환경 보너스, 2016~2023년):** 독일은 배터리 전기차에 최대 6,750유로(연방 4,500유로 + 제조사 분담 2,250유로)의 구매 보조금을 제공하였다. 이 프로그램은 2023년 12월 17일 갑작스럽게 종료되었는데, 이는 연방헌법재판소의 판결(BVerfG, 2 BvF 1/22, 2023년 11월 15일)이 정부의 600억 유로 규모 팬데믹 복구 기금 재배정을 위헌으로 결정하여 보조금 삭감을 불가피하게 만든 재정 위기가 촉발되었기 때문이다.
 - **사업용 차량 세제 혜택(소득세법 제6조 제1항 제4호):** 총정가 70,000유로 이하의 전기차는 사업용 차량 세율이 0.25%로 경감되며(내연기관 차량의 1% 대비), 이는 독일에서 신규 등록 차량의 60% 이상이 사업용 차량인 점을 고려할 때 중요한 정책 수단이 된다.
 - **KfW 충전 인프라 프로그램:** 국영 KfW 개발은행은 여러 차례의 충전 인프라 보조금 프로그램을 운영하였으며, 2022~2023년 프로그램에서는 민간 주거용 설치에 충전 지점당 최대 9,600유로를 지원하였다.
@@ -110,6 +116,11 @@ lastUpdated: "2026-03-16"
 ### 유럽연합 규제 체계
 
 유럽연합의 전기차 규제 구조는 여러 상호 연계된 법적 수단으로 구성된다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩." loading="lazy" />
+<figcaption>브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 - **Regulation (EU) 2023/851(CO2 배출 기준):** Regulation (EU) 2019/631을 개정하여 차량 전체 평균 배출 목표를 설정한다: 2025년까지 신규 승용차 93.6 g CO2/km(2021년 기준선 대비 15% 감축); 2030년까지 49.5 g CO2/km(55% 감축); 2035년까지 0 g CO2/km(100% 감축). 제14a조는 탄소중립 연료(e-연료)의 기여도를 평가하기 위한 2026년 검토를 의무화하며, 2035년 이후 이러한 연료만으로 운행하는 차량의 등록을 허용하는 이행법령의 가능성을 열어두고 있다.
 - **Regulation (EU) 2023/1542(EU 배터리 규정):** Directive 2006/66/EC를 대체하여 배터리의 포괄적인 수명주기 요건을 설정한다: 의무적 탄소발자국 신고(2025년 2월부터); 최소 재활용 소재 함유율(2031년까지 코발트 16%, 리튬 6%, 니켈 6%, 2036년까지 코발트 26%, 리튬 12%, 니켈 15%로 증가); 배터리 공급망 실사 의무; 모든 전기차 배터리에 대한 디지털 배터리 여권(2027년 2월부터); 수거 및 재활용 목표.

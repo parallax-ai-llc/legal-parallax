@@ -4,7 +4,8 @@ name: "قانون الإفلاس والإعسار: مقارنة قانونية �
 date: "2026-03-17"
 nationality: "الجنوب العالمي"
 occupation: ["تحليل قانوني", "قانون مقارن", "قانون الإعسار"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg"
+imageCredit: "Subhashish Panigrahi, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Insolvency"
 lastUpdated: "2026-03-17"
@@ -88,6 +89,11 @@ The IBC has generated a substantial body of Supreme Court jurisprudence:
 - **Jaypee Kensington Boulevard Apartments Welfare Association v. NBCC (India) Ltd., (2021) 2 SCC 1 (Jaypee Infratech)**: The Supreme Court approved the resolution plan for Jaypee Infratech (the first large real estate insolvency), holding that homebuyers (treated as financial creditors under the 2018 amendment) could vote in the CoC and that the NCLT could modify the plan to protect their interests within the statutory framework.
 - **Vidarbha Industries Power Ltd. v. Axis Bank Ltd., (2022) 8 SCC 352**: The Supreme Court clarified that the NCLT has discretion under Section 7(5)(a) to reject an admission application even where the corporate debtor has defaulted, if the circumstances warrant (e.g., debtor's financial position is viable, disputes exist about the debt).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Supreme_Court_of_India_front_view_03.jpg/1280px-Supreme_Court_of_India_front_view_03.jpg" alt="المحكمة العليا الهندية في نيودلهي" loading="lazy" />
+<figcaption>أيدت المحكمة العليا الهندية قانون الإعسار والإفلاس في قضية «سويس ريبونز ضد اتحاد الهند» (2019).<span class="credit">Pinakpani, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_front_view_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Outcomes and Statistics
 
 By December 2025, the IBC had yielded the following outcomes (per IBBI data):
@@ -135,6 +141,11 @@ Brazil's insolvency regime, governed by Law 11,101 of February 9, 2005 (Lei de R
 - **Judicial Recovery (Recuperação Judicial)**: Available to debtors that have been in business for more than two years. The debtor files a petition with the judicial recovery court and has 60 days to present a recovery plan. An automatic stay of 180 days (the "stay period," prorrogable by the court under the 2020 reform) protects the debtor from enforcement actions. Creditors are organized into four classes: (1) labor claims up to 150 minimum wages per creditor; (2) secured claims up to the value of the collateral; (3) unsecured claims; and (4) SME creditors (added by the 2020 reform). The plan requires approval by majority vote in each class (majority in number and more than half in value, except for class 1 which requires simple majority). Article 58 permits court cram-down if no creditor class voted against the plan and at least one-third in each dissenting class approved.
 - **Extrajudicial Recovery (Recuperação Extrajudicial)**: A pre-negotiated plan agreed with creditors representing more than 3/5 of total claims in each class, submitted to the court for homologation. The 2020 reform allowed the court to impose the extrajudicial plan on dissenting creditors (cram-down), previously unavailable.
 - **Bankruptcy/Liquidation (Falência)**: Court-ordered liquidation with priority distribution: labor claims (up to 150 minimum wages per creditor), secured claims, tax claims, general privilege claims, and unsecured claims.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Edif%C3%ADcio_do_Tribunal_de_Justi%C3%A7a_de_S%C3%A3o_Paulo_%281%29.jpg/1280px-Edif%C3%ADcio_do_Tribunal_de_Justi%C3%A7a_de_S%C3%A3o_Paulo_%281%29.jpg" alt="قصر العدل لمحكمة ساو باولو" loading="lazy" />
+<figcaption>محكمة ساو باولو، التي تنظر دوائرها التجارية المتخصصة في كثير من أكبر إجراءات إعادة الهيكلة القضائية في البرازيل.<span class="credit">Fernanda Grillo, <a href="https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_do_Tribunal_de_Justi%C3%A7a_de_S%C3%A3o_Paulo_(1).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 The 2020 reform (Law 14,112) introduced several critical changes:
 

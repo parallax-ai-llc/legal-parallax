@@ -4,7 +4,8 @@ name: "वायु डकैती और अपहरण: एक अंतर-
 date: "2026-03-11"
 nationality: "तुलनात्मक"
 occupation: ["आपराधिक कानून", "विमानन कानून", "अंतर्राष्ट्रीय सुरक्षा"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/TSA_Security_Checkpoint_at_Airport.jpg/1280px-TSA_Security_Checkpoint_at_Airport.jpg"
+imageCredit: "Tony Webster, <a href=\"https://commons.wikimedia.org/wiki/File:TSA_Security_Checkpoint_at_Airport.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aircraft_hijacking"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### कानूनी ढांचा
 
 दक्षिण कोरिया का विमानन सुरक्षा विधान देश के विमान अपहरण और बमबारी के प्रत्यक्ष अनुभव को दर्शाता है, विशेष रूप से शीत युद्ध काल में उत्तर कोरियाई एजेंटों द्वारा किए गए अपहरण।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Korean_Airlines_YS-11A_Cargo_type_%E5%A4%A7%E9%9F%93%E8%88%AA%E7%A9%BA.jpg/1280px-Korean_Airlines_YS-11A_Cargo_type_%E5%A4%A7%E9%9F%93%E8%88%AA%E7%A9%BA.jpg" alt="1971 में खींचा गया कोरियन एयर लाइन्स का NAMC YS-11; दिसंबर 1969 में एक YS-11 का अपहरण कर उत्तर कोरिया ले जाया गया।" loading="lazy" />
+<figcaption>1971 में खींचा गया कोरियन एयर लाइन्स का NAMC YS-11; दिसंबर 1969 में एक YS-11 का अपहरण कर उत्तर कोरिया ले जाया गया।<span class="credit">Japangyro, <a href="https://commons.wikimedia.org/wiki/File:Korean_Airlines_YS-11A_Cargo_type_%E5%A4%A7%E9%9F%93%E8%88%AA%E7%A9%BA.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### दंड संरचना
 
@@ -80,6 +86,11 @@ lastUpdated: "2026-03-11"
 
 जर्मनी विमान अपहरण को Strafgesetzbuch (StGB) की धारा 316c (Angriffe auf den Luft- und Seeverkehr) के माध्यम से संबोधित करता है, जो वायु और समुद्री परिवहन दोनों पर हमलों को कवर करता है।
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="कार्ल्सरूहे में जर्मनी के संघीय संवैधानिक न्यायालय का पुस्तकालय और न्यायकक्ष।" loading="lazy" />
+<figcaption>कार्ल्सरूहे में जर्मनी के संघीय संवैधानिक न्यायालय का पुस्तकालय और न्यायकक्ष।<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### शूट-डाउन प्राधिकरण
 
 2005 का Luftsicherheitsgesetz (विमानन सुरक्षा अधिनियम) में एक विवादास्पद प्रावधान (धारा 14(3)) शामिल था जो रक्षा मंत्री को मानव जीवन के विरुद्ध हथियार के रूप में उपयोग की जा रही नागरिक विमान के विरुद्ध बल प्रयोग का आदेश देने का अधिकार देता था। संघीय संवैधानिक न्यायालय (Bundesverfassungsgericht) ने 15 फरवरी, 2006 के अपने ऐतिहासिक निर्णय (BVerfGE 115, 118) में धारा 14(3) को असंवैधानिक घोषित किया। न्यायालय ने निर्णय दिया कि अपहृत विमान पर सवार निर्दोष यात्रियों को मारने का आदेश उनके जीवन के अधिकार (मूल विधि अनुच्छेद 2(2)) और मानवीय गरिमा (अनुच्छेद 1(1)) का उल्लंघन करता है। न्यायालय ने तर्क दिया कि निर्दोष यात्रियों को बलिदान की जाने वाली वस्तुओं के रूप में मानना मानवीय गरिमा की गारंटी के साथ असंगत है।
@@ -91,6 +102,11 @@ lastUpdated: "2026-03-11"
 विमान अपहरण से मुकाबले का अंतर्राष्ट्रीय कानूनी ढांचा अंतर्राष्ट्रीय नागरिक उड्डयन संगठन (ICAO) के तत्वावधान में अपनाई गई अभिसमयों की श्रृंखला पर आधारित है:
 
 **टोक्यो अभिसमय (1963):** पंजीकरण राज्य का विमान पर अपराधों पर क्षेत्राधिकार स्थापित करता है और विमान कमांडर को विमान की सुरक्षा को खतरे में डालने वाले व्यक्तियों को रोकने के लिए उचित उपाय करने का अधिकार देता है।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="स्ट्रासबर्ग में यूरोपीय मानवाधिकार न्यायालय का न्यायकक्ष।" loading="lazy" />
+<figcaption>स्ट्रासबर्ग में यूरोपीय मानवाधिकार न्यायालय का न्यायकक्ष।<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **हेग अभिसमय (1970):** राज्य पक्षों से अपहरण को कठोर दंडों से दंडनीय बनाने की अपेक्षा करता है और aut dedere aut judicare दायित्व स्थापित करता है: राज्यों को या तो कथित अपराधी को प्रत्यर्पित करना चाहिए या मामले को अभियोजन के लिए प्रस्तुत करना चाहिए।
 

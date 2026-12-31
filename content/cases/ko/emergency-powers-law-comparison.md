@@ -4,7 +4,8 @@ name: "비상권한: 관할권간 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["헌법", "국가안보", "시민적 자유"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg"
+imageCredit: "Alain Seguin at Flickr, from Ottawa, Canada, <a href=\"https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/State_of_emergency"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ lastUpdated: "2026-03-11"
 
 2024년 12월 3일, 윤석열 대통령은 "반국가 세력"의 위협을 이유로 비상계엄을 선포하였다. 군 병력이 국회와 중앙선거관리위원회에 투입되었다. 그러나 국회는 소집되어 제77조 제5항의 헌법적 권한을 행사하여 190대 0으로 계엄 해제를 요구하는 의결을 하였다. 윤석열 대통령은 선포 약 6시간 후 계엄을 해제하였다. 이 사건은 2024년 12월 14일 국회에 의한 윤석열 대통령 탄핵 소추와 이후 체포로 이어졌다. 2026년 초 현재 헌법재판소가 탄핵 심판을 진행 중이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/2024%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EA%B3%84%EC%97%84_%EB%B0%98%EB%8C%80_%EC%8B%9C%EC%9C%84%EB%8C%80_%EA%B9%83%EB%B0%9C.jpg/1280px-2024%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EA%B3%84%EC%97%84_%EB%B0%98%EB%8C%80_%EC%8B%9C%EC%9C%84%EB%8C%80_%EA%B9%83%EB%B0%9C.jpg" alt="2024년 12월 비상계엄 선포에 반대하는 서울 집회의 깃발들." loading="lazy" />
+<figcaption>2024년 12월 비상계엄 선포에 반대하는 서울 집회의 깃발들.<span class="credit">Hashflu, <a href="https://commons.wikimedia.org/wiki/File:2024%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EA%B3%84%EC%97%84_%EB%B0%98%EB%8C%80_%EC%8B%9C%EC%9C%84%EB%8C%80_%EA%B9%83%EB%B0%9C.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 법적 체계
@@ -68,6 +74,11 @@ lastUpdated: "2026-03-11"
 ### Youngstown 체계
 
 **Youngstown Sheet & Tube Co. v. Sawyer, 343 U.S. 579 (1952):** 한국전쟁 중 트루먼 대통령의 제철소 접수가 위헌으로 판결되었다. 잭슨 대법관의 보충의견은 삼단계 체계를 확립하였다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | 유형 | 상황 | 대통령 권한 |
 |----------|-----------|-------------------|
@@ -110,6 +121,11 @@ lastUpdated: "2026-03-11"
 
 기본법의 비상권한에 대한 제한적 접근은 바이마르 헌법 제48조의 남용에 대한 직접적 대응이었다. 이 조항은 대통령에게 공공의 안전과 질서를 회복하기 위해 기본권의 정지를 포함한 필요한 조치를 취할 권한을 부여하였다. 힌덴부르크 대통령은 1919년부터 1933년까지 제48조를 약 250회 발동하였으며, 이는 제국의회를 우회하고 1933년 3월 23일 나치 수권법의 길을 닦는 데 이용되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Offizielle_Postkarte_Weimarer_Nationalversammlung.jpg" alt="제48조를 담은 헌법을 채택한 1919년 바이마르 국민의회 공식 엽서." loading="lazy" />
+<figcaption>제48조를 담은 헌법을 채택한 1919년 바이마르 국민의회 공식 엽서.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Offizielle_Postkarte_Weimarer_Nationalversammlung.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 코로나19 비상조치
 
 독일의 코로나19 대응은 새로운 맥락에서 비상 체계를 시험하였다. 기본법상 공식 비상사태를 선포하는 대신, 정부는 감염병예방법(Infektionsschutzgesetz, IfSG)에 의존하였으며, 이 법은 팬데믹 제한 조치의 법적 근거를 마련하기 위해 여러 차례 개정되었다. 연방헌법재판소는 2021년 11월 결정(1 BvR 781/21)에서 통행금지 및 접촉 제한을 포함한 연방비상브레이크(Bundesnotbremse) 조치의 합헌성을 확인하였다.
@@ -125,6 +141,11 @@ lastUpdated: "2026-03-11"
 ### 유럽인권재판소 판례
 
 **Lawless v. Ireland (No. 3) (Application No. 332/57, 1961년):** 재판소의 최초 이탈 사건으로, 아일랜드의 IRA 조직원 무재판 구금을 지지하면서 "국민의 생존을 위협하는 공공 비상사태"는 전체 주민에게 영향을 미치고 공동체의 조직된 생활에 위협을 구성하는 실제적 또는 임박한 예외적 위기를 요구한다고 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권 빌딩." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권 빌딩.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Ireland v. United Kingdom (Application No. 5310/71, 1978년):** 북아일랜드 분쟁 중 영국의 이탈을 다루면서, "다섯 가지 심문 기법"이 비인간적이고 굴욕적인 처우(제3조)에 해당하나 고문에는 해당하지 않는다고 판단하였다. 결정적으로, 재판소는 제3조가 불가침임을 확인하였다.
 

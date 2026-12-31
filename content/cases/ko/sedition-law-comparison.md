@@ -4,7 +4,8 @@ name: "선동죄: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사법", "국가안보", "표현의 자유"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Alien_and_Sedition_Acts_%281798%29.png/1280px-Alien_and_Sedition_Acts_%281798%29.png"
+imageCredit: "United States Federal Government, <a href=\"https://commons.wikimedia.org/wiki/File:Alien_and_Sedition_Acts_(1798).png\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sedition"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 법률 체계
 
 대한민국은 두 가지 주요 입법 수단을 통해 선동 및 선동 관련 범죄를 다룬다: 형법(형법)과 국가보안법(국가보안법). 두 법률은 상당 부분 중첩되지만, 국가보안법은 무력의 사용이나 옹호를 수반할 필요가 없는 표현 및 결사를 범죄화함으로써 보다 광범위한 책임을 부과한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="서울 여의도의 국회의사당. 2024년 12월 비상계엄 선포 당시 계엄군이 투입된 곳으로, 내란 혐의 기소의 배경이 되었다." loading="lazy" />
+<figcaption>서울 여의도의 국회의사당. 2024년 12월 비상계엄 선포 당시 계엄군이 투입된 곳으로, 내란 혐의 기소의 배경이 되었다.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **형법 -- 내란 범죄 (제87조-제90조):**
 
@@ -77,7 +83,17 @@ lastUpdated: "2026-03-11"
 
 미국은 인지된 국가적 위기 시기에 정부가 정치적 반대를 억압하기 위해 선동법을 사용했던 여러 시기에 의해 점철된, 선동 입법에 관한 길고 논쟁적인 역사를 가지고 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/94/Eugene_Debs_speech_in_Canton.jpg" alt="1918년 오하이오주 캔턴에서 연설하는 유진 V. 뎁스. 이 연설로 방첩법 위반 유죄를 받았고 Debs v. United States(1919)에서 유지되었다." loading="lazy" />
+<figcaption>1918년 오하이오주 캔턴에서 연설하는 유진 V. 뎁스. 이 연설로 방첩법 위반 유죄를 받았고 Debs v. United States(1919)에서 유지되었다.<span class="credit">James V. McCann, a U.S. Army soldier who attended the speech as an agent of the…, <a href="https://commons.wikimedia.org/wiki/File:Eugene_Debs_speech_in_Canton.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **외국인 및 선동법 (1798):** 1798년 선동법은 프랑스와의 준전쟁(Quasi-War) 중 연방당이 장악한 의회가 제정한 것으로, 정부 또는 그 관리에 대한 "허위적이고 중상적이며 악의적인 저술"의 발간을 범죄로 규정하였다. 이 법률은 존 애덤스 대통령에 비판적인 신문 편집인을 기소하는 데 사용되었다. 1801년 만료되어 갱신되지 않았으나, 미국 표현의 자유 법학에 긴 그림자를 드리웠다. 토머스 제퍼슨은 취임 후 이 법률에 따라 유죄 판결을 받은 모든 사람을 사면하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/2021_storming_of_the_United_States_Capitol_DSC09254-2_%2850820534063%29_%28retouched%29.jpg/1280px-2021_storming_of_the_United_States_Capitol_DSC09254-2_%2850820534063%29_%28retouched%29.jpg" alt="2021년 1월 6일 미국 의사당 습격. 이후 18 U.S.C. § 2384에 따른 선동적 공모죄 유죄 판결이 이어졌다." loading="lazy" />
+<figcaption>2021년 1월 6일 미국 의사당 습격. 이후 18 U.S.C. § 2384에 따른 선동적 공모죄 유죄 판결이 이어졌다.<span class="credit">Tyler Merbler from USA, <a href="https://commons.wikimedia.org/wiki/File:2021_storming_of_the_United_States_Capitol_DSC09254-2_(50820534063)_(retouched).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **1917년 간첩법 및 1918년 선동법:** 1918년 선동법은 간첩법을 개정하여 전시 정부, 헌법, 군대, 국기에 대한 "불성실하고, 모독적이며, 저속하거나 모욕적인 언어"를 범죄화하였다. 사회당 지도자 유진 V. 데브스를 포함하여 2,000명 이상이 기소되었으며, 데브스는 반전 연설로 10년형을 선고받았다. 대법원은 Debs v. United States, 249 U.S. 211 (1919)에서 유죄 판결을 인용하였다. 선동법은 1920년 폐지되었다.
 
@@ -133,6 +149,11 @@ lastUpdated: "2026-03-11"
 ### 헌법 및 법률 체계
 
 선동 관련 범죄에 대한 독일의 접근 방식은 민주주의의 전복을 방지하기 위해 명시적으로 설계된 헌법 질서 -- 기본법(Grundgesetz)에 명시된 전투적(방어적) 민주주의(wehrhafte Demokratie) 개념 -- 을 반영한다. 기본법 제18조는 표현의 자유, 출판, 집회 또는 결사의 자유를 자유민주적 기본질서를 공격하기 위해 남용하는 자의 기본권 상실을 허용한다. 기본법 제21조 제2항은 연방헌법재판소가 자유민주적 기본질서를 훼손하거나 폐지하려는 정당을 금지할 수 있도록 허용한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="연방하원(분데스타크)이 있는 베를린 제국의회 의사당. 라이히스뷔르거 조직은 2022년 쿠데타 모의에서 이곳을 습격하려 했다." loading="lazy" />
+<figcaption>연방하원(분데스타크)이 있는 베를린 제국의회 의사당. 라이히스뷔르거 조직은 2022년 쿠데타 모의에서 이곳을 습격하려 했다.<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 형법전(StGB)은 다수의 조항을 통해 선동 관련 행위를 다룬다:
 
@@ -197,6 +218,11 @@ lastUpdated: "2026-03-11"
 ### 제17조 -- 권리남용 금지
 
 제17조는 협약의 어떤 규정도 협약상 권리의 파괴를 목적으로 하는 활동에 관여하거나 행위를 수행할 권리를 함축하는 것으로 해석되어서는 안 된다고 규정한다. 법원은 홀로코스트 부인 및 인종적 증오 선동을 포함하여 민주적 가치를 근본적으로 훼손하는 발언에 대해 제10조의 보호를 거부하기 위해 제17조를 원용해 왔다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="프랑스 스트라스부르의 유럽인권재판소. Incal v. Turkey(1998) 등 제10조 판결은 정치적 표현에 대한 처벌을 제한했다." loading="lazy" />
+<figcaption>프랑스 스트라스부르의 유럽인권재판소. Incal v. Turkey(1998) 등 제10조 판결은 정치적 표현에 대한 처벌을 제한했다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 주요 판례
 

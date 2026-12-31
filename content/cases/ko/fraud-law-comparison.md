@@ -4,7 +4,8 @@ name: "사기: 비교법적 분석"
 date: "2025-01-20"
 nationality: "국제"
 occupation: ["법률 분석", "형법", "화이트칼라 범죄"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/BernardMadoff.jpg"
+imageCredit: "U.S. Department of Justice, <a href=\"https://commons.wikimedia.org/wiki/File:BernardMadoff.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fraud"
 lastUpdated: "2026-03-11"
@@ -43,6 +44,11 @@ lastUpdated: "2026-03-11"
 **대우그룹 회계사기(1999-2006):** 대우 창업자 김우중은 불법 은행 대출 확보, 약 430억 달러의 자산을 허위로 계상하기 위한 장부 조작, 대기업 자금 횡령으로 유죄 판결을 받았다. 그는 징역 10년을 선고받고 220억 달러의 추징을 명령받아, 당시 한국 역사상 최대의 금융사기 기소 사건이 되었다.
 
 **주가조작 사건(2023-2025):** 서울 법원은 한국 최대 주가조작 사건에서 25명에 대해 유죄를 선고하였으며, 이는 차액결제거래(CFD)를 이용하여 주가를 인위적으로 부풀린 약 7,300억원(5억 달러) 규모의 사건이었다. 사건의 설계자인 라덕연은 시장조작 및 조세포탈로 징역 25년을 선고받았다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/%EC%84%9C%EC%9A%B8%EC%97%AD_%EC%95%9E_%EB%8C%80%EC%9A%B0%EB%B9%8C%EB%94%A9_%EC%A0%84%EA%B2%BD.jpg/1280px-%EC%84%9C%EC%9A%B8%EC%97%AD_%EC%95%9E_%EB%8C%80%EC%9A%B0%EB%B9%8C%EB%94%A9_%EC%A0%84%EA%B2%BD.jpg" alt="대우그룹 본사였던 서울역 앞 대우빌딩" loading="lazy" />
+<figcaption>대우그룹 본사였던 서울역 앞 대우빌딩<span class="credit">대한민국 정부, <a href="https://commons.wikimedia.org/wiki/File:%EC%84%9C%EC%9A%B8%EC%97%AD_%EC%95%9E_%EB%8C%80%EC%9A%B0%EB%B9%8C%EB%94%A9_%EC%A0%84%EA%B2%BD.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 미국
 
@@ -85,6 +91,11 @@ lastUpdated: "2026-03-11"
 
 **Ciminelli v. United States (2023):** 대법원은 "통제권" 사기 이론을 만장일치로 기각하며, 재량적 경제적 결정에 필요한 가치 있는 경제적 정보에 대한 권리는 우편사기 또는 전신사기 유죄 판결을 뒷받침하기에 충분한 전통적 재산적 이익이 아니라고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Enron_Complex.jpg/1280px-Enron_Complex.jpg" alt="휴스턴의 옛 엔론 본사 단지" loading="lazy" />
+<figcaption>휴스턴의 옛 엔론 본사 단지<span class="credit">Alex, <a href="https://commons.wikimedia.org/wiki/File:Enron_Complex.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -121,6 +132,11 @@ lastUpdated: "2026-03-11"
 
 **헤어슈타트 은행 붕괴(1974):** 무허가 외환 투기로 인한 헤어슈타트 은행의 도산은 형사 사기 기소로 이어졌으며, 국제 은행 규제를 근본적으로 재편하여 바젤 은행감독위원회의 설립에 기여하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Koeln_ehem_Bankhaus_Herstatt_GS.JPG/1280px-Koeln_ehem_Bankhaus_Herstatt_GS.JPG" alt="1974년 파산한 헤르슈타트 은행의 쾰른 옛 건물" loading="lazy" />
+<figcaption>1974년 파산한 헤르슈타트 은행의 쾰른 옛 건물<span class="credit">Georg Schelbert, <a href="https://commons.wikimedia.org/wiki/File:Koeln_ehem_Bankhaus_Herstatt_GS.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 유럽 체계
 
 ### PIF 지침
@@ -150,6 +166,11 @@ PIF 지침은 네 가지 범주의 형사 범죄("PIF 범죄")를 규정한다:
 **EPPO(유럽공공검찰청):** 2021년 6월부터 운영 중인 EPPO는 EU 재정적 이익에 대한 범죄를 수사하고 기소할 권한을 가진 독립적 EU 기관이다. OLAF와 달리, EPPO는 완전한 기소 권한을 보유하며 국가 사법기관에 수색, 압수, 체포를 수행하도록 지시할 수 있다. 2025년 현재, 22개 EU 회원국이 EPPO에 참여하고 있다. 주요 불참 국가로는 헝가리, 폴란드, 스웨덴, 덴마크, 아일랜드가 있다.
 
 **OLAF와 EPPO의 협력:** OLAF는 EPPO의 관할 내 범죄 행위를 유럽 검사에 보고한다. EPPO는 형사 수사 중 OLAF의 지원을 요청할 수 있으며, OLAF는 EPPO의 형사 절차와 병행하여 보완적 행정 조사를 수행하여 재정 회수와 형사 책임 모두를 보장할 수 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/EPPO_Luxembourg_01.jpg/1280px-EPPO_Luxembourg_01.jpg" alt="룩셈부르크의 유럽검찰청(EPPO)" loading="lazy" />
+<figcaption>룩셈부르크의 유럽검찰청(EPPO)<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:EPPO_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

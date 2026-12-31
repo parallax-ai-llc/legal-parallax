@@ -4,7 +4,8 @@ name: "教师就业权利：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "教育法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Orbe_-_Chantemerle_-_salle_de_classe_2.jpg/1280px-Orbe_-_Chantemerle_-_salle_de_classe_2.jpg"
+imageCredit: "Abaddon1337, <a href=\"https://commons.wikimedia.org/wiki/File:Orbe_-_Chantemerle_-_salle_de_classe_2.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Teachers%27_rights"
 lastUpdated: "2026-03-16"
@@ -98,11 +99,21 @@ lastUpdated: "2026-03-16"
 
 **威斯康星州第10号法案（2011）：** 州长Scott Walker的标志性立法实际上取消了大多数公职雇员（包括教师）的集体谈判权，将谈判限于基本工资，并要求工会每年重新认证。威斯康星州最高法院在Madison Teachers, Inc. v. Walker（2014）案中维持了第10号法案。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Walker_Protest_Madison_Wisconsin_Protest,_Capitol_Square_-IMG_2760-_(5487508116).jpg/1280px-Walker_Protest_Madison_Wisconsin_Protest,_Capitol_Square_-IMG_2760-_(5487508116).jpg" alt="2011年麦迪逊州议会广场上反对州长斯科特·沃克的抗议" loading="lazy" />
+<figcaption>2011年麦迪逊州议会广场反对后来成为威斯康星第10号法案的抗议标语。<span class="credit">Lena from Madison, USA, <a href="https://commons.wikimedia.org/wiki/File:Walker_Protest_Madison_Wisconsin_Protest,_Capitol_Square_-IMG_2760-_(5487508116).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **Janus v. AFSCME, 585 U.S. 878 (2018)：** 最高法院认为，要求非会员公职雇员向工会支付代理费违反了第一修正案，从根本上改变了全国教师工会的财务结构。
 
 ### 教师言论权
 
 **Pickering v. Board of Education, 391 U.S. 563 (1968)：** 法院确立了公职雇员言论的平衡测试，权衡教师对公共关注事项发表评论的利益与雇主有效运营公共服务的利益。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>在Pickering v. Board of Education(1968)案中确立教师言论平衡标准的美国最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Garcetti v. Ceballos, 547 U.S. 410 (2006)：** 根据官方职责发表的言论不受保护。Garcetti与教师课堂言论之间的相互作用仍未解决，各巡回法院对课程言论是否"根据官方职责"存在分歧。
 
@@ -160,6 +171,11 @@ Beamte的忠诚义务（Treuepflicht）要求教师积极支持自由民主基�
 ### ECHR教师权利判例法
 
 **Vogt v. Germany（申请号17851/91，ECtHR大法庭1995）：** 法院认为，德国因一名教师加入德国共产党（DKP）而解雇她违反了ECHR第10条（表达）和第11条（结社）。尽管承认德国确保公务员忠诚的合法利益，法院认为，鉴于该教师从未在课堂内从事反宪法活动，解雇是不成比例的。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>在Vogt v. Germany(1995)案中认定德国因政党成员身份解雇教师违约的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Fernandez Martinez v. Spain（申请号56030/07，ECtHR大法庭2014）：** 法院认为，在一名天主教宗教教师公开倡导可选神职独身后不续签其合同没有违反ECHR第8条，鉴于各国在宗教教育事项上获得的自由裁量余地以及宗教组织的自治。
 

@@ -4,7 +4,8 @@ name: "역사를 관통하는 조세 제도: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사"
 occupation: ["법률사", "비교법", "조세법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/1280px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg"
+imageCredit: "Barons and King John of England, <a href=\"https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tax"
 lastUpdated: "2026-03-16"
@@ -41,6 +42,11 @@ lastUpdated: "2026-03-16"
 
 요셉의 이집트 통치에 관한 성경 기록(창세기 47:13-26)은 역사적 사실성이 불확실하나, 파라오가 농업 생산물의 5분의 1(20%)을 세금으로 징수하는 체계를 기술하며 -- 이 세율은 이집트 문서적 증거와 일치한다. 세티 1세의 나우리 칙령(약 기원전 1290년)은 면세의 사례를 제공한다: 이 칙령은 아비도스의 오시리스 신전을 모든 세속적 세금과 부역 요구로부터 면제하며, 이 면제를 위반한 관리에 대해 가혹한 처벌을 규정했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/02/Saqqara%2C_Mereruka_1999_09.jpg" alt="사카라 메레루카 마스타바의 서기관 부조. 서기관들은 수확을 기록하고 세를 매겼다." loading="lazy" />
+<figcaption>사카라 메레루카 마스타바의 서기관 부조. 서기관들은 수확을 기록하고 세를 매겼다.<span class="credit">LBM1948, <a href="https://commons.wikimedia.org/wiki/File:Saqqara,_Mereruka_1999_09.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 로마법
 
 ### 공화정기 과세
@@ -72,6 +78,11 @@ lastUpdated: "2026-03-16"
 일조편법(一條鞭法)은 1530년대부터 점진적으로 시행되어 1581년 대학사 장거정(張居正) 아래에서 전국적으로 법전화되었으며, 수십 종의 개별적 세금과 노역 의무를 토지에 부과되는 은 단일 납부로 통합했다. 이 개혁은 여러 혁명적 함의를 지녔다: 세제를 화폐화하고(곡물이나 직물이 아닌 은으로 납부를 요구), 부담을 호구에서 토지로 전환하며(인두세의 역진적 영향을 축소), 노역 순환의 복잡한 체계를 제거하여 행정을 간소화했다.
 
 청대의 정은합일(攤丁入畝, 정세를 토지세에 합산)은 강희제가 1712년에 시작하고 옹정제 아래 1724년까지 완성되었으며, 일조편법의 논리를 결론까지 밀고 나갔다. 인두세 할당량을 1711년 수준으로 동결하고 점진적으로 토지세에 합산함으로써, 이 개혁은 사실상 인두세를 폐지하고 토지 기반 재정 체계로의 전환을 완성했다. 이 개혁은 새로운 가구 구성원 등록에 대한 재정적 불이익을 제거함으로써 18세기의 극적인 인구 증가에 기여한 것으로 평가된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/65/Zhang_Juzheng.jpg" alt="일조편법을 전국으로 확대한 명나라 수보 장거정(1525–1582)." loading="lazy" />
+<figcaption>일조편법을 전국으로 확대한 명나라 수보 장거정(1525–1582).<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Zhang_Juzheng.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 이슬람법
 
@@ -113,11 +124,21 @@ Confirmatio Cartarum(1297년)은 에드워드 1세가 그의 귀족과 성직자
 
 왕실은 국가 비상시에 왕이 필요성의 유일한 판단자이며 의회 동의 없이 과세할 수 있다고 주장했다. 12명의 판사 중 7명이 왕에게 유리한 판결을 내렸으나, 두 주요 반대 판결 -- 조지 크로크 경과 리처드 허턴 경에 의한 -- 은 의회 동의 없이는 과세할 수 없다는 헌법 원칙을 명확히 했다. 크로크는 "잉글랜드 커먼로는 신민에게 그 신체에 관한 자유를 부여하고 그 재산과 재화에 대한 진정한 소유권을 부여하니, 그들의 동의(즉, 사적 동의 또는 의회에서의 동의) 없이는 이를 박탈할 수 없다"라고 선언했다. 장기 의회는 이후 법률(선박세법 1640년)로 판결을 뒤집고 선박세를 불법으로 선언했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Statue_of_John_Hampden%2C_Aylesbury%2C_January_2025.jpg/1280px-Statue_of_John_Hampden%2C_Aylesbury%2C_January_2025.jpg" alt="에일즈버리의 존 햄프던 동상. 그의 선박세 납부 거부가 R v Hampden(1637) 사건으로 이어졌다." loading="lazy" />
+<figcaption>에일즈버리의 존 햄프던 동상. 그의 선박세 납부 거부가 R v Hampden(1637) 사건으로 이어졌다.<span class="credit">No Swan So Fine, <a href="https://commons.wikimedia.org/wiki/File:Statue_of_John_Hampden,_Aylesbury,_January_2025.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 권리장전과 그 이후
 
 권리장전 1689년은 재정 헌법을 확정적으로 정착시켜, "의회의 승인 없이 왕실 대권을 구실로 더 장기간 또는 승인된 것과 다른 방식으로 왕실을 위해 또는 왕실에 사용하기 위한 금전 징수는 불법이다"라고 선언했다. 블랙스톤이 "정부의 전체 구조가 기초하는 위대한 근본 원칙"이라고 부른 이 원칙은 모든 과세가 의회 승인을 요구함을 확립했다.
 
 연례 의회 세출 관행 -- 특정 목적과 제한된 기간을 위해 세입을 승인하는 것 -- 은 17~18세기에 걸쳐 발전하여 의회의 재정 통제라는 현대적 체계를 창출했다. 윌리엄 피트에 의한 1799년 소득세 도입(전시 조치로, 처음에는 200파운드 이상 소득에 대해 10%)은 과세 기반의 혁명적 확장을 대표했으며, 신민의 사적 재무 정보에 대한 전례 없는 침투를 요구하고 훗날 국세청이 될 행정 기구를 산출했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/English_Bill_of_Rights_of_1689.jpg" alt="왕의 과세권과 법률 정지권을 의회 동의 아래 둔 1689년 권리장전." loading="lazy" />
+<figcaption>왕의 과세권과 법률 정지권을 의회 동의 아래 둔 1689년 권리장전.<span class="credit">Parliament of the United Kingdom, <a href="https://commons.wikimedia.org/wiki/File:English_Bill_of_Rights_of_1689.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 역사적 의의와 현대적 유산
 

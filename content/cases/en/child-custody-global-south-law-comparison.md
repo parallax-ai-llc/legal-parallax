@@ -4,7 +4,8 @@ name: "Child Custody Law: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Family Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supreme_People%27s_Court_in_Beijing.jpg/1280px-Supreme_People%27s_Court_in_Beijing.jpg"
+imageCredit: "Pauloleong2002, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_People's_Court_in_Beijing.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_custody"
 lastUpdated: "2026-03-17"
@@ -94,6 +95,11 @@ The Supreme Court has consistently held that in all communities, the welfare of 
 
 The Supreme Court in **Vasudha Sethi v. Kiran V. Bhaskar (2021)** emphasized that custody orders must facilitate meaningful contact with both parents, moving toward a de facto shared parenting model even absent explicit legislation. The Court in **Yashita Sahu v. State of Rajasthan (2020) 3 SCC 67** invoked its powers under Article 142 to fashion custody arrangements transcending the limitations of existing personal laws.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="Central wing of the Supreme Court of India in New Delhi" loading="lazy" />
+<figcaption>In Vasudha Sethi v. Kiran V. Bhaskar (2021), the Supreme Court of India stressed that custody orders must allow meaningful contact with both parents.<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 The debate over a Uniform Civil Code has direct implications for custody law: the Uttarakhand UCC (2024) establishes uniform custody provisions regardless of religion, prioritizing the child's best interest and eliminating personal-law-based presumptions.
 
 ## Africa
@@ -115,6 +121,11 @@ However, the CRA has been domesticated in only 26 of 36 states, and many norther
 ### South Africa: Children's Act 38 of 2005
 
 South Africa's Children's Act fundamentally reformed custody law, replacing the concepts of "custody" and "access" with "care" and "contact" as components of "parental responsibilities and rights":
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="Constitutional Court of South Africa at Constitution Hill, Johannesburg" loading="lazy" />
+<figcaption>South Africa's Children's Act gives effect to section 28(2) of the Constitution, under which the child's best interests are of paramount importance, as enforced by the Constitutional Court.<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Section 18 (Parental Responsibilities and Rights):** Include the responsibility and right to: care for the child, maintain contact, act as guardian, contribute to the child's maintenance.
 
@@ -140,6 +151,11 @@ South Africa's Children's Act fundamentally reformed custody law, replacing the 
 
 Brazil's custody law has undergone rapid transformation:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Supremo_Tribunal_Federal_%281%29.jpg/1280px-Supremo_Tribunal_Federal_%281%29.jpg" alt="Supreme Federal Court building on the Three Powers Plaza in Brasília" loading="lazy" />
+<figcaption>Brazil's courts in Brasília now apply shared custody (guarda compartilhada) as the default rule following the 2014 reform of the Civil Code.<span class="credit">Jorge Luiz Castro, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_(1).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Shared Custody (Guarda Compartilhada):** Law No. 11.698/2008 introduced shared custody as an option, but Lei No. 13.058/2014 made it the **default rule** even when parents cannot agree. Article 1584, §2 of the Civil Code (as amended) provides: "When there is no agreement between the mother and father regarding the custody of the child, and both parents are able to exercise the power of the family, shared custody shall be applied." The court may designate a "base city" (cidade-base) for the child's residence and establish a balanced time-sharing arrangement.
 
 The law generated significant controversy:
@@ -163,6 +179,11 @@ Colombia's Code for Children and Adolescents (Ley 1098 de 2006) establishes the 
 ### Indonesia: Hadhanah in the Religious Courts
 
 For Muslim Indonesians, child custody (hadhanah) is governed by the Compilation of Islamic Law (KHI):
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg/1280px-Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg" alt="Religious Court (Pengadilan Agama) building in Bogor, Indonesia" loading="lazy" />
+<figcaption>Custody (hadhanah) disputes between Muslim parents in Indonesia are decided by religious courts such as this one in Bogor under the Compilation of Islamic Law.<span class="credit">Nur Cholis, <a href="https://commons.wikimedia.org/wiki/File:Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Article 105:** In the event of divorce:
 - A child who is not yet mumayyiz (has not reached the age of 12) is under the hadhanah of the mother

@@ -4,7 +4,8 @@ name: "有害廃棄物：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["環境法", "廃棄物管理", "公衆衛生"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Drums_with_toxic_waste_2776.jpg/1280px-Drums_with_toxic_waste_2776.jpg"
+imageCredit: "Mampato, <a href=\"https://commons.wikimedia.org/wiki/File:Drums_with_toxic_waste_2776.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hazardous_waste"
 lastUpdated: "2026-03-11"
@@ -66,6 +67,11 @@ RCRAサブタイトルCは有害廃棄物管理の枠組みを定めている：
 
 **マニフェストシステム：** EPAのe-Manifestシステム（2018年6月30日運用開始）は、有害廃棄物の出荷を排出事業者から指定の処理・保管・処分施設（TSDF）まで電子的に追跡することを義務付けている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/ABOUT_3%2C000_DRUMS_CONTAINING_HAZARDOUS_INDUSTRIAL_WASTES_HAVE_BEEN_STORED_FOR_SIX_MONTHS_IN_THIS_SWAMPY_FIELD_NEAR..._-_NARA_-_552884.jpg/1280px-ABOUT_3%2C000_DRUMS_CONTAINING_HAZARDOUS_INDUSTRIAL_WASTES_HAVE_BEEN_STORED_FOR_SIX_MONTHS_IN_THIS_SWAMPY_FIELD_NEAR..._-_NARA_-_552884.jpg" alt="RCRAの追跡制度が定着する前の1970年代に米環境保護庁（EPA）が撮影した、湿地に放置された有害産業廃棄物のドラム缶約3,000本。" loading="lazy" />
+<figcaption>RCRAの追跡制度が定着する前の1970年代に米環境保護庁（EPA）が撮影した、湿地に放置された有害産業廃棄物のドラム缶約3,000本。<span class="credit">John Messina, <a href="https://commons.wikimedia.org/wiki/File:ABOUT_3,000_DRUMS_CONTAINING_HAZARDOUS_INDUSTRIAL_WASTES_HAVE_BEEN_STORED_FOR_SIX_MONTHS_IN_THIS_SWAMPY_FIELD_NEAR..._-_NARA_-_552884.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### CERCLA/スーパーファンド
 
 CERCLAは汚染された敷地の浄化に対する責任を課している：
@@ -79,11 +85,21 @@ CERCLAは汚染された敷地の浄化に対する責任を課している：
 
 責任は厳格（過失不要）、連帯（単一の当事者が浄化費用全額について責任を問われうる）、及び遡及的（CERCLA制定前に行われた処分にも適用される）である。国家優先リスト（NPL）は最も汚染された敷地を特定しており、現在1,300以上の敷地がリストに掲載されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Hazardous_waste_investigation_-_Seltsams_-_Foxborough_-_1986-06-13_-_003.jpg/1280px-Hazardous_waste_investigation_-_Seltsams_-_Foxborough_-_1986-06-13_-_003.jpg" alt="1986年のマサチューセッツ州有害廃棄物サイト調査で点検されたドラム缶。CERCLAが資金を出す浄化作業の典型である。" loading="lazy" />
+<figcaption>1986年のマサチューセッツ州有害廃棄物サイト調査で点検されたドラム缶。CERCLAが資金を出す浄化作業の典型である。<span class="credit">Massachusetts Dept. of Environmental Protection, <a href="https://commons.wikimedia.org/wiki/File:Hazardous_waste_investigation_-_Seltsams_-_Foxborough_-_1986-06-13_-_003.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 画期的判例
 
 **Burlington Northern & Santa Fe Railway Co. v. United States, 556 U.S. 599 (2009)：** 最高裁判所は、CERCLAの手配者責任には有害物質の処分意図の証明が必要であり、損害を配分する合理的根拠がある場合には連帯責任は義務的でないと判示した。
 
 **United States v. Bestfoods, 524 U.S. 51 (1998)：** 裁判所はCERCLAに基づく親会社の責任基準を明確化し、親会社が「操業者」として直接責任を負うのは汚染施設を実際に操業していた場合に限られると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="United States v. Bestfoods（1998年）でCERCLA上の親会社責任を示した米国連邦最高裁判所。" loading="lazy" />
+<figcaption>United States v. Bestfoods（1998年）でCERCLA上の親会社責任を示した米国連邦最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## ドイツ
 
@@ -128,6 +144,11 @@ WFDはEUにおける廃棄物管理の包括的枠組みを定めている：
 - **自給自足及び近接性の原則**（第16条）：廃棄物は最寄りの適切な施設で処分されるべきである
 - **有害廃棄物の混合禁止**（第18条）：異なるカテゴリーの有害廃棄物の混合又は有害廃棄物と非有害廃棄物の混合の禁止
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Berlaymont.jpg" alt="欧州委員会本部が入るブリュッセルのベルレモン・ビル。" loading="lazy" />
+<figcaption>欧州委員会本部が入るブリュッセルのベルレモン・ビル。<span class="credit">Stern, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 廃棄物輸送規則
 
 改正廃棄物輸送規則(EU) 2024/1157は2024年4月24日に採択され、越境廃棄物移動の管理を大幅に強化している：
@@ -148,6 +169,11 @@ ELDは汚染者負担の原則に基づく環境責任の枠組みを定めて�
 **Öneryıldız v. Turkey（申立番号48939/99、大法廷、2004年）：** 規制されていない市営廃棄物処分場におけるメタンガス爆発により39人が死亡した事件を受け、大法廷は、有害廃棄物処分の規制及び近隣住民の保護を怠ったことにより国家が第2条（生命に対する権利）に違反したと認定した。
 
 **Di Sarno and Others v. Italy（申立番号30765/08、2012年）：** 裁判所は、ナポリの廃棄物危機から生じた第8条違反を認定した。国家が適切な廃棄物管理を長期にわたり確保しなかった結果、回収されていない有害廃棄物が公共の場に蓄積された。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の大法廷。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の大法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

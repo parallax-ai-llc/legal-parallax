@@ -4,7 +4,8 @@ name: "マグナ・カルタ：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史"
 occupation: ["法制史", "比較法", "憲法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/1280px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg"
+imageCredit: "King John of England and the barons, <a href=\"https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Magna_Carta"
 lastUpdated: "2026-03-16"
@@ -29,6 +30,11 @@ lastUpdated: "2026-03-16"
 ### 王の正義とその限界
 
 メソポタミアの法的伝統は、マグナ・カルタに対する教訓的な対照を提供する。なぜなら、それは主権が外的な法的メカニズムではなく、主権者自身の自己認識によってのみ制約されるシステムを示しているからである。ハンムラビの序文は「国に正義を行き渡らせる」という目的を宣言しているが、この正義への取り組みは王の特権であり、臣民が行使しうる権利ではなかった。ミシャルム勅令——定期的に発布された特定の債務の取消しと債務奴隷の解放を定めた王の勅令——は、民衆の要求への応答ではなく、王の恩恵の行為であった。アンミサドゥカの勅令（紀元前約1646年）はこれを例証するもので、強制の下で引き出された譲歩ではなく、上からの慈悲の行使であった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Milkau_Oberer_Teil_der_Stele_mit_dem_Text_von_Hammurapis_Gesetzescode_369-2.jpg" alt="ハンムラビ法典を刻んだ石碑の上部(ルーヴル美術館)" loading="lazy" />
+<figcaption>ハンムラビ法典を刻んだ石碑の上部(ルーヴル美術館)<span class="credit">Luestling, <a href="https://commons.wikimedia.org/wiki/File:Milkau_Oberer_Teil_der_Stele_mit_dem_Text_von_Hammurapis_Gesetzescode_369-2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 エジプトのファラオのイデオロギーも同様に、主権者を法的制約の上に置いた。ファラオはマアト（正義と宇宙秩序）の生きた具現であり、正義を施したが、正義に従うものではなかった。メリカラーへの教訓（紀元前約2050年）はファラオに「地上に在り続けるために正義を行え」と助言したが、これは道徳的忠告であり、法的義務ではなかった。統治者が自らの臣民との書面による合意に拘束されうるという概念——マグナ・カルタの核心的革新——は、古代近東の政治思想に同等のものが見られない。
 
@@ -55,6 +61,11 @@ lastUpdated: "2026-03-16"
 ### ウェスパシアヌスの帝権法
 
 Lex de Imperio Vespasiani（西暦69年）——元老院と国民によるウェスパシアヌスへの帝権の正式な付与を記録した現存する青銅板——は、帝政期においてもローマの憲法思想が、帝権は固有の王権ではなく委任された民衆の付与に由来するという擬制を保持していたことを示している。この原則——主権は共同体に起源を持ち信託として保持される——は、まさにマグナ・カルタとその後継文書の根底にある憲法理論である。14世紀の法学者バルトルス・デ・サクソフェラートは、lex de imperioを現代の憲法理論と明示的に結びつけ、ローマの民衆（populus Romanus）は皇帝に権力を委任した後も究極的主権を保持していると論じた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Lex_De_Imperio_Vespasiani_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg/1280px-Lex_De_Imperio_Vespasiani_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg" alt="ウェスパシアヌス命令権法(Lex de imperio Vespasiani)の青銅板(ローマ、カピトリーノ美術館)" loading="lazy" />
+<figcaption>ウェスパシアヌス命令権法(Lex de imperio Vespasiani)の青銅板(ローマ、カピトリーノ美術館)<span class="credit">José Luiz, <a href="https://commons.wikimedia.org/wiki/File:Lex_De_Imperio_Vespasiani_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 東アジア法
 
@@ -96,6 +107,11 @@ Lex de Imperio Vespasiani（西暦69年）——元老院と国民によるウ�
 
 ハンガリーの金印勅書（Aranybulla）は、1222年にアンドラーシュ2世によって発布された——マグナ・カルタからわずか7年後のことである。マグナ・カルタと同様に、不満を持つ貴族によって王から引き出されたものであり、マグナ・カルタと同様に、課税、司法手続き、および王の臣民に対する義務を扱った。金印勅書の第31条は、その条項に違反した王に対する武力による抵抗権（ius resistendi）を貴族に明示的に付与した——マグナ・カルタの第61条よりも急進的な規定であり、1687年に廃止されるまで正式に効力を有していた。両文書の類似点は、直接的な影響ではなく、類似の政治的問題に対して類似の憲法的解決策を生み出した共通のヨーロッパ封建文化を示唆している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/II._Andr%C3%A1s_aranybull%C3%A1ja.jpg/500px-II._Andr%C3%A1s_aranybull%C3%A1ja.jpg" alt="ハンガリー王アンドラーシュ2世が発した金印勅書(1222年)" loading="lazy" />
+<figcaption>ハンガリー王アンドラーシュ2世が発した金印勅書(1222年)<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:II._Andr%C3%A1s_aranybull%C3%A1ja.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### アラゴンの連合特権（1287年）
 
 1287年にアルフォンソ3世から引き出されたアラゴンの連合特権は、王権の制約においてマグナ・カルタよりもさらに踏み込んだ。これはアラゴン貴族に、既存の王がその自由を侵害した場合に新たな王を選出する権限を与え、王権と貴族の間の紛争を裁定する独立の司法官としてアラゴンのフスティシア（Justicia de Aragon）を設置した。有名な（おそらく外典的な）アラゴンの戴冠宣誓——「我ら、汝と同等の者は、我らに勝らぬ汝に対し、我らの全ての自由と法を遵守する限りにおいて汝を王として受け入れることを誓う。しかし、さにあらずば、否」——は、マグナ・カルタとその大陸における同等物の双方を生み出した封建的立憲主義の精神を捉えている。
@@ -110,13 +126,28 @@ Lex de Imperio Vespasiani（西暦69年）——元老院と国民によるウ�
 
 マグナ・カルタが封建的和解から憲法の象徴へと変容したのは、主にエドワード・コーク（1552〜1634年）の業績である。コークはその著書Second Institutes（死後の1642年に出版）において、第39条の「国法」（per legem terrae）を「適正手続き」（due process of law）と同等のものとして再解釈し、この憲章をノルマン征服以前から存在する古来の自由の確認として読み取った。コークの歴史的主張は大部分虚構であったが——彼が援用した「古来の国制」は遡及的な構築であった——その解釈は極めて大きな影響力を持つことになった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Magna_Carta_Monument%2C_Runnymede%2C_Surrey_-_June_2021_-_01.jpg/1280px-Magna_Carta_Monument%2C_Runnymede%2C_Surrey_-_June_2021_-_01.jpg" alt="1215年に憲章が捺印されたサリー州ラニーミードのマグナ・カルタ記念碑" loading="lazy" />
+<figcaption>1215年に憲章が捺印されたサリー州ラニーミードのマグナ・カルタ記念碑<span class="credit">Mark, <a href="https://commons.wikimedia.org/wiki/File:Magna_Carta_Monument,_Runnymede,_Surrey_-_June_2021_-_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 人身保護令状
 
 コークがマグナ・カルタに遡らせた人身保護令状は、14世紀から15世紀にかけて独自の法的救済手段として発展した。1679年の人身保護法（Habeas Corpus Act）はその手続きを定式化し、看守に囚人を裁判所に出頭させてその拘禁の法的根拠を示すことを要求した。この令状はアメリカ植民地に輸出され、合衆国憲法（第1条第9節第2項）において、反乱または侵略の場合にのみ停止しうる権利として明記された。マグナ・カルタからコモン・ローを経て近代の憲法的実践に至る令状の系譜は、この文書の卓越した生成力を示している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Sir_Edward_Coke.jpg/500px-Sir_Edward_Coke.jpg" alt="マグナ・カルタを自由の基本的保障として再解釈したエドワード・クック卿" loading="lazy" />
+<figcaption>マグナ・カルタを自由の基本的保障として再解釈したエドワード・クック卿<span class="credit">John Payne, <a href="https://commons.wikimedia.org/wiki/File:Sir_Edward_Coke.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 大西洋横断的影響
 
 マグナ・カルタのアメリカ立憲主義への影響は、主にコークのInstitutes、ジョン・ロックのTwo Treatises of Government (1689)、およびウィリアム・ブラックストンのCommentaries (1765-1769)を媒介とした。合衆国憲法修正第5条の適正手続き条項（「何人も、法の適正手続きによらなければ、生命、自由、または財産を奪われない」）は第39条を直接反映している。修正第14条（1868年）はこの保障を州の行為に拡張し、近代の実体的適正手続き法理のための憲法的枠組みを創設した。この意味で、マグナ・カルタの影響は、その本来の封建的文脈をはるかに超えて及んでおり、13世紀の起草者が想像し得なかった原則のためのテキスト上の基盤を提供してきたのである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_%28page_1%29.jpg/1280px-Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_%28page_1%29.jpg" alt="アメリカ合衆国権利章典(1789年)" loading="lazy" />
+<figcaption>アメリカ合衆国権利章典(1789年)<span class="credit">U.S. National Archives and Records Administration, <a href="https://commons.wikimedia.org/wiki/File:Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_(page_1).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 歴史的意義と現代の遺産
 

@@ -4,7 +4,8 @@ name: "药品监管：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["医疗卫生法", "药品安全", "公共卫生"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/FDA_Bldg_1_-_Exterior_With_Circle_%285161374950%29.jpg/1280px-FDA_Bldg_1_-_Exterior_With_Circle_%285161374950%29.jpg"
+imageCredit: "The U.S. Food and Drug Administration, <a href=\"https://commons.wikimedia.org/wiki/File:FDA_Bldg_1_-_Exterior_With_Circle_(5161374950).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pharmaceutical_industry"
 lastUpdated: "2026-03-11"
@@ -110,6 +111,11 @@ FDA的上市后监测系统包括MedWatch（不良事件报告）、风险评估
 - **相互承认程序（MRP）：** 将现有国家授权扩展至其他成员国。
 - **国家程序：** 仅在德国销售的产品。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bonn-Bundesinstitut_f%C3%BCr_Arzneimittel_u._Medizinprodukte.jpg/1280px-Bonn-Bundesinstitut_f%C3%BCr_Arzneimittel_u._Medizinprodukte.jpg" alt="位于波恩的德国联邦药品和医疗器械研究所(BfArM)。" loading="lazy" />
+<figcaption>位于波恩的德国联邦药品和医疗器械研究所(BfArM)。<span class="credit">Wolkenkratzer, <a href="https://commons.wikimedia.org/wiki/File:Bonn-Bundesinstitut_f%C3%BCr_Arzneimittel_u._Medizinprodukte.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### AMNOG与早期获益评估
 
 《药品市场重组法》（Arzneimittelmarktneuordnungsgesetz, AMNOG, 2011年）引入了德国独特的药品定价框架：
@@ -139,6 +145,11 @@ FDA的上市后监测系统包括MedWatch（不良事件报告）、风险评估
 
 **Regulation (EC) No 726/2004：** 建立EMA和集中营销授权程序。集中程序对生物技术产品、罕见病药品以及用于HIV/AIDS、癌症、神经退行性疾病和糖尿病的药品为强制性途径。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Vivaldigebouw_2019.10.24_%281%29.jpg/1280px-Vivaldigebouw_2019.10.24_%281%29.jpg" alt="欧洲药品管理局(EMA)阿姆斯特丹总部。" loading="lazy" />
+<figcaption>欧洲药品管理局(EMA)阿姆斯特丹总部。<span class="credit">Ceescamel, <a href="https://commons.wikimedia.org/wiki/File:Vivaldigebouw_2019.10.24_(1).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Directive 2001/83/EC：** 建立关于人用药品的欧盟法规，涵盖国家和分散授权程序、标签、药物警戒和广告。
 
 ### 2023年药品立法改革
@@ -157,6 +168,11 @@ EudraVigilance是管理和分析疑似药品不良反应信息的欧盟系统。
 ### 欧洲人权法院
 
 **Hristozov and Others v. Bulgaria（2012年）：** 法院审理了绝症患者获取未经授权药品的问题，认定未违反第2条或第8条，并承认国家在药品监管方面享有广泛的裁量余地。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Duarte Agostinho and Others v. Portugal and 32 Other States（2024年）：** 虽然主要是一起气候变化案件，但大审判庭对第8条项下健康影响的考虑对药品监管具有更广泛的影响，特别是关于药品制造的环境健康效应。
 

@@ -4,7 +4,8 @@ name: "Erbschaft- und Schenkungsteuer: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Steuerrecht", "Erbrecht", "Regulierung von Vermögensübertragungen"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/IRS_Building.jpg/1280px-IRS_Building.jpg"
+imageCredit: "Reynolds, <a href=\"https://commons.wikimedia.org/wiki/File:IRS_Building.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Estate_tax_in_the_United_States"
 lastUpdated: "2026-03-11"
@@ -58,6 +59,11 @@ Ein zusätzlicher Zuschlag von 20 Prozent der regulären Steuer gilt, wenn der H
 ### Samsung-Nachfolgefall
 
 Der Tod des Samsung Group Vorsitzenden Lee Kun-hee am 25. Oktober 2020, mit einem geschätzten Nachlass im Wert von über 26 Billionen KRW, führte zu der größten Erbschaftsteuerfestsetzung in der Geschichte. Die Familie Lee -- einschließlich des Thronfolgers Lee Jae-yong -- wurde mit etwa 12 Billionen KRW (rund 10 Milliarden US-Dollar) Erbschaftsteuer veranlagt, zahlbar in Raten über fünf Jahre. Zur Finanzierung der Zahlung spendete die Familie bedeutende Kunstsammlungen an nationale Museen und verpfändete Samsung-Aktien als Sicherheit. Der Fall entfachte erneut die nationale Debatte darüber, ob Südkoreas Erbschaftsteuersätze übermäßig hoch sind und die Unternehmensnachfolgeplanung entmutigen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Lee_Kun-Hee.jpg" alt="Samsung-Chef Lee Kun-hee, dessen Tod 2020 die höchste Erbschaftsteuer der koreanischen Geschichte auslöste." loading="lazy" />
+<figcaption>Samsung-Chef Lee Kun-hee, dessen Tod 2020 die höchste Erbschaftsteuer der koreanischen Geschichte auslöste.<span class="credit">Republic of Korea, <a href="https://commons.wikimedia.org/wiki/File:Lee_Kun-Hee.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### Reformvorschläge 2024
 
@@ -143,11 +149,21 @@ Deutschland bietet großzügige Begünstigungen für Übertragungen von Betriebs
 
 Das BVerfG (Bundesverfassungsgericht) entschied in seinem wegweisenden Urteil vom 17. Dezember 2014 (1 BvL 21/12), dass die Betriebsvermögensbefreiung in ihrer damaligen Form verfassungswidrig war, weil sie zu weit gefasst war, was zur Reform 2016 führte, die das derzeitige System mit Lohnsummen- und Haltefristanforderungen einführte.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Das Bundesverfassungsgericht in Karlsruhe." loading="lazy" />
+<figcaption>Das Bundesverfassungsgericht in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## EMRK & EU
 
 ### EU-Freizügigkeitsbeschränkungen
 
 Während die EU die Erbschafts- oder Schenkungsbesteuerung nicht harmonisiert hat, hat der EuGH eine bedeutende Rechtsprechung entwickelt, die Erbschaftsteuerbestimmungen der Mitgliedstaaten einschränkt, die die Kapitalverkehrsfreiheit (Artikel 63 AEUV) behindern:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Der Gerichtshof der Europäischen Union in Luxemburg." loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Mattner (C-510/08, 2010):** Deutschlands Bestimmung, die Residenten einen Freibetrag von 400.000 EUR, Nichtresidenten jedoch nur 2.000 EUR für Schenkungsteuerzwecke gewährte, wurde als Verstoß gegen die Kapitalverkehrsfreiheit angesehen.
 
@@ -160,6 +176,11 @@ Als Reaktion änderte Deutschland das ErbStG, um Nichtresidenten die Option zu g
 ### EGMR-Rechtsprechung
 
 Der Europäische Gerichtshof für Menschenrechte hat den Staaten bei der Erbschaftsbesteuerung nach Protokoll 1, Artikel 1 im Allgemeinen einen weiten Beurteilungsspielraum eingeräumt:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte." loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Burden gegen Vereinigtes Königreich (Beschwerde-Nr. 13378/05, Große Kammer, 2008):** Zwei ältere Schwestern fochten die Weigerung des Vereinigten Königreichs an, den ehegattlichen Erbschaftsteuerfreibetrag auf zusammenlebende Geschwister anzuwenden. Die Große Kammer entschied mit 15 zu 2 Stimmen, dass die unterschiedliche Behandlung von Ehegatten und Geschwistern gerechtfertigt sei, da die Ehe eine grundlegend unterschiedliche rechtliche Beziehung darstellt.
 

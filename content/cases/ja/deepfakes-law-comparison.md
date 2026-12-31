@@ -4,7 +4,8 @@ name: "ディープフェイク：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["テクノロジー法", "デジタル権利", "コンテンツ規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/DigiDoug_DeepFake_at_TED2019.jpg/1280px-DigiDoug_DeepFake_at_TED2019.jpg"
+imageCredit: "Steve Jurvetson, <a href=\"https://commons.wikimedia.org/wiki/File:DigiDoug_DeepFake_at_TED2019.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deepfake"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ lastUpdated: "2026-03-11"
 **立法対応：** 国会（국회）はディープフェイク犯罪の罰則強化、AI生成コンテンツを明示的に含むよう性的搾取の定義拡大、プラットフォーム事業者およびインターネットサービスプロバイダーへの通報義務の賦課を目的とした改正案を迅速に審議した。
 
 **プラットフォームの説明責任：** 韓国当局はTelegramに捜査への協力を要請し、韓国での運営制限を示唆した。放送通信審議委員会（방송통신심의위원회）はディープフェイク配信チャンネルの遮断を命じた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Korean_National_Police_Agency_Building01.jpg/1280px-Korean_National_Police_Agency_Building01.jpg" alt="ソウルの韓国警察庁本庁" loading="lazy" />
+<figcaption>ソウルの韓国警察庁本庁<span class="credit">User:G43, <a href="https://commons.wikimedia.org/wiki/File:Korean_National_Police_Agency_Building01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### N番部屋事件の遺産
 
@@ -125,6 +131,11 @@ AI法は主に透明性要件を通じてディープフェイクに対処して
 
 **第50条第4項：** ディープフェイクに特化して規定しており、画像、音声、または動画コンテンツを生成または操作するAIシステムの展開者は、「ディープフェイク」を構成するコンテンツが人工的に生成または操作されたものであることを開示しなければならない。開示が進行中の捜査を妨げる場合の法執行目的には例外が設けられている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Hemicycle_of_the_European_Parliament%2C_Strasbourg_2023_002.jpg/1280px-Hemicycle_of_the_European_Parliament%2C_Strasbourg_2023_002.jpg" alt="2024年にディープフェイクの表示義務を含むAI法を採択した欧州議会" loading="lazy" />
+<figcaption>2024年にディープフェイクの表示義務を含むAI法を採択した欧州議会<span class="credit">Sebastian Wallroth, <a href="https://commons.wikimedia.org/wiki/File:Hemicycle_of_the_European_Parliament,_Strasbourg_2023_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### EU指令2024/1385（女性に対する暴力）
 
 2024年5月14日に採択された指令2024/1385は、AI生成または操作されたコンテンツを含む性的画像の非同意の作成および共有を明示的に犯罪化している。加盟国は、同意なく性的画像を製造、操作、頒布することが少なくとも1年の懲役刑で処罰される犯罪行為であることを確保しなければならない。この指令はディープフェイクポルノを含むテクノロジーを介した虐待に特に対処している。
@@ -158,6 +169,11 @@ ECHRの肖像権とプライバシーに関する判例法は、ディープフ�
 ### 定義上の課題
 
 すべての法域がディープフェイクを技術的に正確でありつつ将来にも対応可能な用語で定義することに苦心している。韓国の「捏造画像」（허위영상물）を対象とするアプローチは広範であるが、すべての合成メディア形式を捕捉できない可能性がある。米国のアプローチは州によって異なる。AI法のAIシステムによって生成された「合成」コンテンツへの言及は技術中立的であるが、AI能力の進化に伴い継続的な解釈が必要となる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/98/Pope_Francis_in_puffy_winter_jacket.jpg" alt="2023年に本物の写真と広く誤解されて拡散した、白いダウンジャケット姿のフランシスコ教皇のAI生成画像" loading="lazy" />
+<figcaption>2023年に本物の写真と広く誤解されて拡散した、白いダウンジャケット姿のフランシスコ教皇のAI生成画像<span class="credit">Midjourney, <a href="https://commons.wikimedia.org/wiki/File:Pope_Francis_in_puffy_winter_jacket.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### プラットフォームの説明責任
 

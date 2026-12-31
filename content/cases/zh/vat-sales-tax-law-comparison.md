@@ -4,7 +4,8 @@ name: "增值税与销售税：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["税法", "消费者法", "贸易监管"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/M%C3%BCnchen_2012_%28004%29.jpg/1280px-M%C3%BCnchen_2012_%28004%29.jpg"
+imageCredit: "Soluvo, <a href=\"https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_2012_(004).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Value-added_tax"
 lastUpdated: "2026-03-11"
@@ -75,6 +76,11 @@ lastUpdated: "2026-03-11"
 
 **South Dakota v. Wayfair, Inc., 585 U.S. 162 (2018)：** 最高法院推翻了Quill Corp. v. North Dakota, 504 U.S. 298 (1992) 和National Bellas Hess, Inc. v. Department of Revenue of Illinois, 386 U.S. 753 (1967) 所确立的州销售税征收的实体存在要求。法院认为南达科他州的经济关联法规——要求在该州销售额达10万美元或交易200笔的卖家代收销售税——满足商业条款的要求。到2020年，所有征收销售税的州都采用了经济关联条款。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国联邦最高法院大楼" loading="lazy" />
+<figcaption>美国联邦最高法院在South Dakota v. Wayfair(2018年)案中推翻了实体存在规则。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 使用税
 
 为补充销售税，所有征收销售税的州对从州外卖家购买而未支付销售税的有形动产的使用、储存或消费征收使用税。使用税在法律上由消费者负担，但在没有卖家代收义务的情况下合规率众所周知地很低——这是Wayfair判决所解决的核心问题。
@@ -119,6 +125,11 @@ Wayfair案后，各州迅速制定了市场促进者法律，要求在线市场�
 
 **税率要求：** 标准税率最低为15%（第97条）；成员国可对附件三所列的特定类别商品和服务适用最多两个不低于5%的减低税率。2022年改革（指令2022/542）大幅扩展了适用减低税率的商品和服务清单，并引入了零税率以及对特定必需品低于5%的"超低税率"的可能性。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="位于布鲁塞尔的欧盟委员会总部贝尔莱蒙大楼" loading="lazy" />
+<figcaption>位于布鲁塞尔的欧盟委员会,负责提出并监督欧盟增值税立法。<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **免税：** 强制性免税包括金融和保险服务、教育服务、医疗保健和邮政服务（第132-137条）。成员国可对低于国家门槛的小企业适用免税。
 
 **一站式服务（OSS）：** 自2021年7月1日起生效，扩展的OSS制度允许在欧盟内开展跨境B2C供应的企业在单一成员国注册并提交涵盖所有欧盟销售的单一增值税申报表，大幅减少行政负担。
@@ -143,6 +154,11 @@ Wayfair案后，各州迅速制定了市场促进者法律，要求在线市场�
 
 - **Halifax plc (C-255/02, 2006)：** 确立了增值税中的滥用权利原则，允许成员国拒绝通过人为安排获得的增值税优惠。
 - **Kittel and Recolta (Joined Cases C-439/04 and C-440/04, 2006)：** 认为，如果纳税人知道或应当知道交易与增值税欺诈有关，可拒绝其进项增值税抵扣。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/European_Court_of_Justice_-_Grand_courtoom_%283516682090%29.jpg/1280px-European_Court_of_Justice_-_Grand_courtoom_%283516682090%29.jpg" alt="欧盟法院大审判厅" loading="lazy" />
+<figcaption>卢森堡欧盟法院的大审判厅。<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_-_Grand_courtoom_(3516682090).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

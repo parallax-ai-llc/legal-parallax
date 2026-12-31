@@ -4,7 +4,8 @@ name: "体罰：法域横断的比較"
 date: "2025-02-25"
 nationality: "グローバル"
 occupation: ["法的分析", "刑法", "比較法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG"
+imageCredit: "Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporal_punishment"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-11"
 ### 注目すべき判例
 
 **学校体罰に関する憲法裁判所決定（2006年）：** 大韓民国憲法裁判所は、学生を殴った教師の事案において、学校における体罰の合憲性を審理した。裁判所は濫用の可能性を認めつつも、学校におけるすべての体罰を違憲とする宣言には至らず、明確なガイドラインと比例性の必要性を強調した。この決定は2011年の立法による禁止に先行するものであった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="ソウルの韓国憲法裁判所庁舎" loading="lazy" />
+<figcaption>韓国憲法裁判所は2006年、学校での体罰を全面的に違憲とはせず、明確な限界を定める必要性を強調した。<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **ソウル家庭裁判所、第915条の解釈（2019年）：** 2021年の第915条削除に先立ち、ソウル家庭裁判所は許容される「懲戒」の範囲を次第に狭め、苦痛を与える意図を持ったいかなる身体的接触も正当な懲戒の範囲を超えると判示した。この一連の判例は立法による廃止の根拠を構築する助けとなった。
 
@@ -97,6 +103,11 @@ lastUpdated: "2026-03-11"
 
 **Ingraham v. Wright, 430 U.S. 651 (1977)：** フロリダ州デイド郡の14歳の学生ジェームズ・イングラハムは、医療を必要とし数日間登校できないほど激しくパドルで打たれた。修正第8条が学校体罰に適用されないとする最高裁判所の5対4の判決は、依然として連邦の支配的判例であるが、米国小児科学会、米国医師会、および多数の国際人権機関から批判されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>合衆国最高裁はIngraham v. Wright判決（1977年）で、5対4により修正第8条は公立学校の体罰には適用されないと判断した。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Jackson v. Bishop, 404 F.2d 571 (8th Cir. 1968)：** 第8巡回控訴裁判所は、ブラックマン裁判官（後の最高裁判事）による意見で、刑務所における体罰は修正第8条に違反するとした。この事件は学校ではなく刑事施設に適用されるが、施設内の懲戒と親による懲戒を区別する重要な先例を確立した。
 
 **Gonzalez v. Mailliard (N.D. Cal. 1971)：** 連邦地方裁判所はカリフォルニア州の体罰法令を漠然性ゆえに違憲として無効としたが、手続上の理由により破棄され、拘束力のある先例とはならなかった。
@@ -108,6 +119,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツは、2000年11月8日に施行された養育における暴力の排斥に関する法律（Gesetz zur Aechtung von Gewalt in der Erziehung）を通じて、世界で最も包括的な体罰禁止のひとつを制定した。主要な規定は以下のとおりである：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="連邦議会が置かれるベルリンの帝国議会議事堂" loading="lazy" />
+<figcaption>2000年11月8日に施行された連邦議会の「養育における暴力追放法」は、民法1631条2項に子どもが暴力のない養育を受ける権利を定めた。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **BGB（Buergerliches Gesetzbuch――民法典）第1631条第2項：**
 
@@ -168,6 +184,11 @@ lastUpdated: "2026-03-11"
 ### 主要判例
 
 **Tyrer v. United Kingdom（1978年）、申立番号5856/72：** ECHRにおける体罰の基礎的判例。15歳のアンソニー・タイラーは、マン島の少年裁判所で白樺の鞭3回の刑を宣告された。裁判所は6対1で、鞭打ちが第3条に反する「品位を傷つける刑罰」を構成すると判示した。鞭打ちが非公開で警察官により執行されたにもかかわらずである。裁判所は「条約は現在の状況に照らして解釈されなければならない生きた文書である」と宣言したことで知られる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>欧州人権裁判所はTyrer v. United Kingdom判決（1978年）で、少年に対する司法上の鞭打ち刑は条約3条に反する品位を傷つける刑罰であると判断した。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Campbell and Cosans v. United Kingdom（1982年）、申立番号7511/76および7743/76：** 2人のスコットランド人の母親が公立学校における体罰（「タウス」――革のストラップ）の使用に異議を申し立てた。裁判所は議定書第1号第2条の違反を認定し、体罰に対する母親の哲学的反対が尊重されなければならないとした。ただし、いずれの子どもも実際に打たれていなかったため、裁判所は第3条の違反を認定しなかった。
 

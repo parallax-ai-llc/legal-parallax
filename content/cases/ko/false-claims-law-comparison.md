@@ -4,7 +4,8 @@ name: "허위청구 및 정부사기: 비교법적 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "정부사기법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Abraham_Lincoln_O-74_by_A_Gardner%2C_1863.jpg/1280px-Abraham_Lincoln_O-74_by_A_Gardner%2C_1863.jpg"
+imageCredit: "Alexander Gardner, <a href=\"https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-74_by_A_Gardner,_1863.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/False_Claims_Act"
 lastUpdated: "2026-03-16"
@@ -73,6 +74,11 @@ lastUpdated: "2026-03-16"
 
 **국민건강보험 사기 사건 (진행 중):** 국민건강보험공단(NHIS)은 미실시 진료에 대한 청구, 상향 코딩, 유령 환자 등 허위 급여 청구를 제출한 의료 제공자를 정기적으로 기소한다. 국민건강보험공단은 전문 사기 수사 부서를 운영한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원 청사" loading="lazy" />
+<figcaption>서울 서초동의 대법원 청사<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 부정청구법 (31 U.S.C. §§ 3729-3733)
@@ -101,6 +107,11 @@ lastUpdated: "2026-03-16"
 ### Qui Tam 메커니즘 (§ 3730)
 
 FCA의 qui tam 규정은 가장 독특한 특징으로, 민간인(제보자)이 미국 정부를 대신하여 민사 소송을 제기할 권한을 부여한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg/1280px-2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg" alt="워싱턴 D.C.의 미국 법무부 청사" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 법무부 청사<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **제소 절차 (§ 3730(b)):**
 1. 제보자가 연방법원에 비공개로 소장을 제출한다.
@@ -202,6 +213,11 @@ FCA의 qui tam 규정은 가장 독특한 특징으로, 민간인(제보자)이 
 
 연방회계검사원은 기본법 제114조 및 제117조에 따라 연방정부의 지출과 수입을 감사하는 독일의 최고 감사 기관이다. 연방회계검사원은 사기를 직접 기소할 수 없지만, 감사 결과는 빈번히 검찰 기관에의 이첩과 입법 개혁으로 이어진다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Bonn_Bundesrechnungshof_2011.jpg/1280px-Bonn_Bundesrechnungshof_2011.jpg" alt="본에 있는 독일 연방감사원" loading="lazy" />
+<figcaption>본에 있는 독일 연방감사원<span class="credit">Qualle, <a href="https://commons.wikimedia.org/wiki/File:Bonn_Bundesrechnungshof_2011.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 주요 사건
 
 **Toll Collect GmbH (2018):** 수년간의 소송 끝에, 연방정부는 독일 고속도로 통행료 징수 시스템의 지연되고 결함 있는 시행으로 인한 사기 및 손해배상 청구에 대해 운영자와 32억 유로에 합의하였다. 이 사건은 프로젝트 준비 상태에 대한 의도적 허위 진술 혐의를 포함하였다.
@@ -241,6 +257,11 @@ OLAF는 기소 권한이 없으며 -- 조사 결과와 권고를 국가 검찰 �
 ### 유럽검찰청 (EPPO)
 
 EPPO는 강화된 협력 하에 이사회 규정 (EU) 2017/1939에 의해 설립되었으며(현재 24개 참여 회원국), EU 형사 집행에서 패러다임의 전환을 대표한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/EPPO_Luxembourg_01.jpg/1280px-EPPO_Luxembourg_01.jpg" alt="룩셈부르크의 유럽검찰청(EPPO)" loading="lazy" />
+<figcaption>룩셈부르크의 유럽검찰청(EPPO)<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:EPPO_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **관할권:** EU의 재정적 이익에 영향을 미치는 형사 범죄(PIF 범죄) 및 불가분적으로 연결된 범죄에 대한 수사 및 기소의 배타적 관할.
 - **구조:** 룩셈부르크의 중앙 사무소와 각 참여 회원국의 유럽위임검사(EDP)가 국내 사법 체계 내에서 활동.

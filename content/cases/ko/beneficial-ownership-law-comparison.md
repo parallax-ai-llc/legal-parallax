@@ -4,7 +4,8 @@ name: "실질적 소유권 투명성: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["기업법", "자금세탁방지", "금융규제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Mossack_Fonseca_sign.JPG/1280px-Mossack_Fonseca_sign.JPG"
+imageCredit: "Valenciano, <a href=\"https://commons.wikimedia.org/wiki/File:Mossack_Fonseca_sign.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Beneficial_ownership"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ KoFIU는 실질적 소유권 요건을 포함한 자금세탁방지 의무의 �
 ### 법적 체계
 
 미국은 역사적으로 연방 차원의 실질적 소유권 공개 요건이 없었으며, 회사 설립은 자연인 소유자의 의무적 공개 없이 주 차원에서 처리되었다. 이것이 Corporate Transparency Act(CTA)로 변화하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/United_States_Treasury_building_2023.jpg/1280px-United_States_Treasury_building_2023.jpg" alt="워싱턴 D.C.의 미국 재무부 청사" loading="lazy" />
+<figcaption>워싱턴의 미국 재무부 청사. 기업투명성법(CTA)을 집행하는 재무부 산하 FinCEN이 연방 실소유자 데이터베이스를 관리한다.<span class="credit">Wisneyykarin, <a href="https://commons.wikimedia.org/wiki/File:United_States_Treasury_building_2023.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Corporate Transparency Act (31 U.S.C. Sections 5336):** 2021년 1월 1일 회계연도 2021년 국방수권법의 일부로 제정되었다. CTA는 "보고 회사"에 실질적 소유권 정보를 미국 재무부 산하 기관인 Financial Crimes Enforcement Network(FinCEN)에 보고하도록 요구한다.
 
@@ -133,6 +139,11 @@ EU는 실질적 소유권 투명성에 관한 가장 포괄적인 초국가적 �
 - 이러한 침해는 엄격하게 필요한 범위로 제한되지 않는다. 해당 조항은 어떠한 정당화도 요구하지 않고 사실상 무제한의 인원에게 접근을 부여한다.
 - 자금세탁 및 테러자금조달 방지라는 목적은 정당하지만, 이러한 광범위한 기본권 제한을 정당화하지 못한다.
 - 따라서 해당 조항은 무효이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소. 모든 회원국에 적용되는 EU법을 해석한다.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 2024년 AML 패키지
 

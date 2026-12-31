@@ -4,7 +4,8 @@ name: "農薬規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["農業法", "環境法", "公衆衛生"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Cropduster_spraying_pesticides.jpg"
+imageCredit: "Charles O'Rear (USDA), <a href=\"https://commons.wikimedia.org/wiki/File:Cropduster_spraying_pesticides.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pesticide_regulation"
 lastUpdated: "2026-03-11"
@@ -92,6 +93,11 @@ lastUpdated: "2026-03-11"
 
 ドイツは2017年および2023年のグリホサート再認可評価のEU報告加盟国を務め、BfRを欧州史上最も対立的な規制論争の一つの中心に置いた：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Glyphosate-3D-balls.png" alt="除草剤グリホサートの分子モデル。" loading="lazy" />
+<figcaption>除草剤グリホサートの分子モデル。<span class="credit">Benjah-bmm27, <a href="https://commons.wikimedia.org/wiki/File:Glyphosate-3D-balls.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 - **2017年の再認可：** EFSAの評価が発がん性の可能性は低いと結論付けた後、欧州委員会はグリホサートを5年間再認可したが、IARCが2015年に「ヒトに対しておそらく発がん性がある」（グループ2A）と分類していたにもかかわらずであった。ドイツは最終理事会投票で棄権した。
 - **2023年の再認可：** EFSAは2023年に更新された評価を完了し、再び重大な懸念分野は認められないとした。欧州委員会はグリホサートを10年間（2033年12月まで）再認可した。ドイツは理事会で再認可に反対票を投じたが、阻止に必要な特定多数決は達成されなかった。
 - **国内の制限：** ドイツは植物保護使用令（Pflanzenschutz-Anwendungsverordnung）の改正を通じて、特定の文脈（公園、家庭菜園、収穫前散布）でのグリホサート使用を段階的に廃止する国内計画を採用したが、国内全面禁止には至らなかった。
@@ -100,11 +106,21 @@ lastUpdated: "2026-03-11"
 
 EUは2018年にEFSAのミツバチおよびその他の花粉媒介者へのリスク評価に基づき、委員会施行規則2018/783、2018/784、および2018/785を通じて3種のネオニコチノイド系殺虫剤（クロチアニジン、イミダクロプリド、チアメトキサム）の屋外使用を禁止した。ドイツは禁止を支持し、国内の執行措置を通じて実施した。この禁止は一般裁判所のBayer CropScience v. Commission（T-429/18、2021年）で支持された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/%28MHNT%29_Apis_mellifera_%28female%29_-_on_viburnum_tinus_flowers.jpg/1280px-%28MHNT%29_Apis_mellifera_%28female%29_-_on_viburnum_tinus_flowers.jpg" alt="セイヨウミツバチ。花粉媒介者の保護がEUのネオニコチノイド規制を後押しした。" loading="lazy" />
+<figcaption>セイヨウミツバチ。花粉媒介者の保護がEUのネオニコチノイド規制を後押しした。<span class="credit">Didier Descouens, <a href="https://commons.wikimedia.org/wiki/File:(MHNT)_Apis_mellifera_(female)_-_on_viburnum_tinus_flowers.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU
 
 ### EU規制枠組み
 
 **残留基準値（規則(EC) No 396/2005）：** 食品および飼料中の農薬残留に関するEU全域で調和されたMRL。特定のMRLが設定されていない物質と作物の組み合わせに対するデフォルトMRLは0.01 mg/kgである。EFSAがMRL評価を調整し、欧州委員会がコミトロジー手続きを通じてMRLを採択する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/EFSA_Parma_Headquarters.jpeg/1280px-EFSA_Parma_Headquarters.jpeg" alt="イタリア・パルマの欧州食品安全機関(EFSA)本部。" loading="lazy" />
+<figcaption>イタリア・パルマの欧州食品安全機関(EFSA)本部。<span class="credit">Carlo Dani, <a href="https://commons.wikimedia.org/wiki/File:EFSA_Parma_Headquarters.jpeg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **持続可能な使用指令（2009/128/EC）：** 加盟国に農薬の持続可能な使用に関する国家行動計画の採択、統合的害虫管理（IPM）の推進、および農薬汚染からの水域と感受性の高い地域の保護を義務付けている。
 
@@ -119,6 +135,11 @@ EUは2018年にEFSAのミツバチおよびその他の花粉媒介者へのリ�
 ### ECHRと農薬暴露
 
 **Tatar v. Romania（申立番号67021/01、2009年）：** 農業用農薬ではなくシアン化ナトリウムを使用した金採掘を扱ったものであるが、環境上の健康リスクを評価し軽減する国の義務に関する裁判所の判断は農薬規制に直接適用される。裁判所は、第8条が潜在的に危険な活動を認可する前に適切な環境・健康影響評価を実施することを国に義務付けていると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Fadeyeva v. Russia（申立番号55723/00、2005年）：** 裁判所は、申立人の住居近くの工業汚染（化学物質暴露を含む）が安全な水準を超えていた場合に第8条の違反を認定した。確立された原則――国が深刻な環境汚染から個人を保護する積極的義務を有する――は、特に集約的農業地域近くのコミュニティにとって、農業用農薬暴露のシナリオに適用される。
 

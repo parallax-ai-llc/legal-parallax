@@ -4,7 +4,8 @@ name: "Infracciones Antimonopolio: Un Analisis Juridico Comparado"
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Criminal Law", "Competition Law", "Economic Regulation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Standard_oil_octopus_loc_color.jpg/1280px-Standard_oil_octopus_loc_color.jpg"
+imageCredit: "Udo J. Keppler, <a href=\"https://commons.wikimedia.org/wiki/File:Standard_oil_octopus_loc_color.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Antitrust"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ Antitrust law -- the body of regulation designed to promote market competition a
 ### Marco juridico
 
 South Korea's competition regime is governed by the Monopoly Regulation and Fair Trade Act (MRFTA, also known as the Fair Trade Act), first enacted in 1980 and comprehensively amended multiple times, most recently through major amendments taking effect in the second half of 2024. The MRFTA establishes four principal categories of prohibition: (1) unfair collaborative acts (cartels and anticompetitive agreements), (2) abuse of market-dominant position, (3) unfair trade practices, and (4) mergers and acquisitions that substantially lessen competition.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="La Comisión de Comercio Justo de Corea en el Complejo Gubernamental de Sejong." loading="lazy" />
+<figcaption>La Comisión de Comercio Justo de Corea en el Complejo Gubernamental de Sejong.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 The Korea Fair Trade Commission (KFTC), a ministerial-level central administrative organization under the authority of the Prime Minister, formulates and administers competition policies, investigates potential violations, and adjudicates antitrust cases. The KFTC holds exclusive authority to refer antitrust cases for criminal prosecution -- private individuals and the public prosecutor cannot independently initiate criminal antitrust proceedings without a KFTC referral.
 
@@ -76,6 +82,11 @@ The KFTC has been actively expanding its enforcement reach into digital markets.
 The United States possesses the world's oldest and most developed antitrust regime, built on three foundational federal statutes:
 
 **Sherman Antitrust Act (1890):** The cornerstone of American antitrust law. Section 1 (15 U.S.C. § 1) prohibits "[e]very contract, combination in the form of trust or otherwise, or conspiracy, in restraint of trade or commerce." Section 2 (15 U.S.C. § 2) makes it unlawful to "monopolize, or attempt to monopolize, or combine or conspire with any other person or persons, to monopolize any part of the trade or commerce among the several States." Violations of the Sherman Act are criminal felonies.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg" alt="El edificio Robert F. Kennedy del Departamento de Justicia en Washington D. C., sede de su División Antimonopolio." loading="lazy" />
+<figcaption>El edificio Robert F. Kennedy del Departamento de Justicia en Washington D. C., sede de su División Antimonopolio.<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Clayton Act (1914):** Addresses specific anticompetitive practices not clearly covered by the Sherman Act. Section 3 prohibits exclusive dealing and tying arrangements. Section 7 prohibits mergers and acquisitions "where in any line of commerce or in any activity affecting commerce in any section of the country, the effect of such acquisition may be substantially to lessen competition, or to tend to create a monopoly." Unlike the Sherman Act, Clayton Act violations carry only civil penalties.
 
@@ -121,6 +132,11 @@ Since 1993, the DOJ has operated a Corporate Leniency (Amnesty) Program under wh
 
 Germany's competition law regime is governed primarily by the Gesetz gegen Wettbewerbsbeschränkungen (GWB -- Act against Restraints of Competition), which came into force on January 1, 1958. The GWB has undergone eleven major amendments, with the 10th amendment (2021) significantly expanding provisions for digital markets and the 11th amendment (2023) introducing new sector inquiry powers.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Bundeskartellamt_in_Bonn_Haus_1.jpg/1280px-Bundeskartellamt_in_Bonn_Haus_1.jpg" alt="La Oficina Federal de Cárteles de Alemania (Bundeskartellamt) en Bonn." loading="lazy" />
+<figcaption>La Oficina Federal de Cárteles de Alemania (Bundeskartellamt) en Bonn.<span class="credit">Tefo, <a href="https://commons.wikimedia.org/wiki/File:Bundeskartellamt_in_Bonn_Haus_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 The GWB closely aligns with EU competition law and covers four principal areas:
 
 1. **Anticompetitive agreements** (GWB §§ 1-3): Mirrors Article 101 TFEU, prohibiting agreements between undertakings, decisions by associations of undertakings, and concerted practices that have the object or effect of preventing, restricting, or distorting competition.
@@ -165,6 +181,11 @@ Germany was a pioneer in expanding competition law to address digital market pow
 The European Union's competition law regime is anchored in the Treaty on the Functioning of the European Union (TFEU):
 
 **Article 101 TFEU** prohibits agreements between undertakings, decisions by associations of undertakings, and concerted practices that may affect trade between Member States and which have as their object or effect the prevention, restriction, or distortion of competition within the internal market. Article 101(2) renders such agreements automatically void. Article 101(3) provides an exemption for agreements that contribute to improving production, promoting technical or economic progress, or benefiting consumers, provided the restrictions are indispensable and do not eliminate competition for a substantial part of the products in question.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Margrethe_Vestager%2C_2019.jpg/1280px-Margrethe_Vestager%2C_2019.jpg" alt="Margrethe Vestager, comisaria europea de Competencia de 2014 a 2024, que dirigió los casos Google Shopping, Android y Apple." loading="lazy" />
+<figcaption>Margrethe Vestager, comisaria europea de Competencia de 2014 a 2024, que dirigió los casos Google Shopping, Android y Apple.<span class="credit">© European Union, <a href="https://commons.wikimedia.org/wiki/File:Margrethe_Vestager%2C_2019.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Article 102 TFEU** prohibits any abuse by one or more undertakings of a dominant position within the internal market insofar as it may affect trade between Member States. Examples of prohibited conduct include imposing unfair purchase or selling prices, limiting production, applying dissimilar conditions to equivalent transactions, and tying.
 

@@ -4,7 +4,8 @@ name: "위탁양육 및 가정외보호: 관할권 간 비교"
 date: "2026-03-16"
 nationality: "국제"
 occupation: ["법률 분석", "비교법", "가족법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Jugendamt_Dortmund.jpg/1280px-Jugendamt_Dortmund.jpg"
+imageCredit: "Lucas Kaufmann, <a href=\"https://commons.wikimedia.org/wiki/File:Jugendamt_Dortmund.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foster_care"
 lastUpdated: "2026-03-16"
@@ -77,6 +78,11 @@ lastUpdated: "2026-03-16"
 - **DeShaney v. Winnebago County, 489 U.S. 189 (1989):** 연방대법원은 적법절차 조항이 국가가 위험을 인지하고 있는 경우에도 사적 폭력으로부터 아동을 보호할 것을 국가에 요구하지 않는다고 판시하였다. 이 판결은 부모 양육권 하의 아동을 보호하지 못한 국가의 실패가 헌법적 권리를 침해하지 않는다는 것을 확립하였으나, 주 불법행위 책임을 배제하지는 않는다.
 - **Santosky v. Kramer, 455 U.S. 745 (1982):** 연방대법원은 적법절차 조항이 친권종료에 대해 더 낮은 "증거의 우세" 기준이 아닌 "명백하고 확신할 만한 증거" 기준을 요구한다고 판시하였다. 이 가중된 기준은 자녀의 양육권에 대한 부모의 근본적 자유 이익을 반영한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -106,6 +112,11 @@ lastUpdated: "2026-03-16"
 - **연방헌법재판소 1 BvR 1178/14 (2019):** 재판소는 위탁양육에서 생물학적 부모에게 아동을 돌려보내는 것은 아동의 애착 관계와 확립된 유대의 단절로 인한 피해 위험을 포함하여 아동 최선의 이익에 대한 포괄적 평가를 요구한다고 판시하였다. 재판소는 개별화된 평가 없이 생물학적 부모의 우선권(Elternrecht)을 기계적으로 적용하는 것을 비판하였다.
 - **연방대법원 XII ZB 407/20 (2021):** 연방대법원은 위탁부모가 아동복지에 관한 가정법원 결정에 대해 항소할 자격이 있다고 명확히 하여, 양육권 절차에서 위탁가정의 절차적 지위를 강화하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="카를스루에의 독일 연방헌법재판소" loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU 체계
 
 ### 협약 조항
@@ -124,6 +135,11 @@ lastUpdated: "2026-03-16"
 - **Johansen v. Norway (ECtHR, 1996, 신청번호 17383/90):** 노르웨이가 입양을 목적으로 어머니의 접근권과 친권을 박탈한 곳에서 제8조 위반을 인정하였다. 법원은 그러한 조치는 "예외적인 상황"에서만 적용되어야 하며, "아동 최선의 이익에 관한 압도적 필요"에 의해서만 정당화될 수 있다고 설시하였다.
 - **Y.C. v. United Kingdom (ECtHR, 2012, 신청번호 4547/10):** 법원은 제8조가 보호 명령을 고려하는 의사결정자에게 가족 재결합을 일차적 목표로 비중을 두는 공정한 이익형량을 수행할 것을 요구한다고 확인하면서도, 아동 최선의 이익이 부모의 가정생활에 대한 권리를 우선할 수 있음을 인정하였다.
 - **Abdi Ibrahim v. Norway (ECtHR 대재판부, 2021, 신청번호 15379/16):** 소말리아 무슬림 아동이 어머니의 종교적·문화적 정체성에 대한 적절한 고려 없이 기독교 위탁가정에 배치되고 이후 입양된 곳에서 제8조 위반을 인정하였다. 법원은 배치 결정에서 문화적·종교적 배경이 고려되어야 한다고 강조하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 청사" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 청사<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### UN 아동권리협약
 

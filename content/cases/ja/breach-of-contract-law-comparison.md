@@ -4,7 +4,8 @@ name: "契約違反：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["契約法", "商事法", "救済法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Frankfurt_am_Main%2C_Gerechtigkeitsbrunnen_--_2015_--_6735.jpg/1280px-Frankfurt_am_Main%2C_Gerechtigkeitsbrunnen_--_2015_--_6735.jpg"
+imageCredit: "Dietmar Rabich, <a href=\"https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Gerechtigkeitsbrunnen_--_2015_--_6735.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Breach_of_contract"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-11"
 
 大法院は特定履行と損害賠償の関係を明確化し、一部履行がなされた場合、債権者は残存義務の特定履行を請求するか、基本的違反を理由として契約を解除するかを選択できるが、一部履行が債権者にとって無価値でない限り、両方を同時に請求することはできないと判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの韓国大法院庁舎" loading="lazy" />
+<figcaption>ソウル瑞草区の韓国大法院（最高裁判所）庁舎。民事・刑事事件の最終審である。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## アメリカ合衆国
 
 ### 法的枠組み
@@ -95,6 +101,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツの契約違反法は、2002年1月1日に施行されたSchuldrechtsmodernisierung（債務法現代化）によって包括的に改正された。この改正は、従前の断片的なアプローチをBGB第280条に基づくPflichtverletzung（義務違反）の統一概念に置き換えた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所（BGH）。民事・刑事事件の最上級審である。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **BGB第280条第1項――一般的損害賠償請求権：** 「義務者が義務関係から生じる義務に違反した場合、義務権利者はこれにより生じた損害の賠償を請求することができる。義務者が義務違反について責任を負わない場合はこの限りでない。」この規定は、違反から生じる全ての損害賠償請求の統一的基礎を確立する。
 
@@ -155,6 +166,11 @@ PECL第9章およびDCFR第III編は、大陸法とコモンローのアプロ�
 ### Brussels I Regulation――執行
 
 Brussels I Regulation (Recast) No 1215/2012は、EU加盟国間における契約上の判決の承認と執行を規律する。第36条は、加盟国で下された判決は他の加盟国において特別の手続を要することなく承認されると規定する。第39条は執行力の宣言なしに執行を可能とし、契約上の救済の国境を越えた執行を簡素化している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。全加盟国に適用されるEU法を解釈する。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

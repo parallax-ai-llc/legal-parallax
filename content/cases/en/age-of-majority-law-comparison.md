@@ -4,7 +4,8 @@ name: "Age of Majority: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Civil Rights", "Youth Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Korean_ballots_box.jpg/1280px-Korean_ballots_box.jpg"
+imageCredit: "revi, <a href=\"https://commons.wikimedia.org/wiki/File:Korean_ballots_box.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/kr/deed.en\">CC BY 2.0 kr</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Age_of_majority"
 lastUpdated: "2026-03-11"
@@ -64,6 +65,11 @@ The Constitutional Court of Korea (헌법재판소) has considered age-based cla
 
 The United States lacks a single, uniform age of majority. The 26th Amendment to the Constitution, ratified on July 1, 1971, establishes that the right to vote shall not be denied to citizens eighteen years of age or older, effectively creating a constitutional floor for political majority. However, individual states retain the power to define the age of majority for civil purposes under the Tenth Amendment's reservation of powers.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Notes_Related_to_Certification_of_the_26th_Amendment_to_the_U.S._Constitution_-_DPLA_-_14f12088e06a08180ab0a12ce01052c7_%28page_1%29.jpg/1280px-Notes_Related_to_Certification_of_the_26th_Amendment_to_the_U.S._Constitution_-_DPLA_-_14f12088e06a08180ab0a12ce01052c7_%28page_1%29.jpg" alt="National Archives notes on the certification of the Twenty-sixth Amendment (1971), which lowered the U.S. voting age to 18." loading="lazy" />
+<figcaption>National Archives notes on the certification of the Twenty-sixth Amendment (1971), which lowered the U.S. voting age to 18.<span class="credit">Office of the President (U.S. National Archives), <a href="https://commons.wikimedia.org/wiki/File:Notes_Related_to_Certification_of_the_26th_Amendment_to_the_U.S._Constitution_-_DPLA_-_14f12088e06a08180ab0a12ce01052c7_(page_1).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **State Variation:** Most states set the general age of majority at 18, but Alabama and Nebraska set it at 19, and Mississippi sets it at 21. These variations primarily affect contractual capacity, the right to sue in one's own name, and the termination of parental support obligations.
 
 ### Age Thresholds by Domain
@@ -97,6 +103,11 @@ The Supreme Court has addressed age-based classifications under the Equal Protec
 
 The age of majority (Volljährigkeit) in Germany is set at 18 under Section 2 of the Bürgerliches Gesetzbuch (BGB). This threshold was lowered from 21 to 18 by the Act on the Revision of the Age of Majority (Gesetz zur Neuregelung des Volljährigkeitsalters), which entered into force on January 1, 1975. Upon reaching majority, a person acquires full legal capacity (volle Geschäftsfähigkeit) under BGB Section 104 and the right to enter into contracts, manage property, and take legal action without a legal representative.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="The plenary chamber of the German Bundestag in the Reichstag building." loading="lazy" />
+<figcaption>The plenary chamber of the German Bundestag in the Reichstag building.<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### Graduated Capacity System
 
 German law establishes a sophisticated graduated system of legal capacity:
@@ -122,6 +133,11 @@ The Act to Combat Child Marriage (Gesetz zur Bekämpfung von Kinderehen) entered
 ### United Nations Convention on the Rights of the Child
 
 The UNCRC, adopted by the UN General Assembly on November 20, 1989, defines a child as "every human being below the age of eighteen years unless under the law applicable to the child, majority is attained earlier" (Article 1). All EU member states and Council of Europe members except the United States have ratified the UNCRC. The Convention establishes rights including the best interests of the child principle (Article 3), the right to be heard (Article 12), and protection from economic exploitation (Article 32).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="The courtroom of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### European Court of Human Rights
 

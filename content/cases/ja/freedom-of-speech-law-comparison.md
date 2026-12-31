@@ -4,7 +4,8 @@ name: "表現の自由：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["憲法", "人権", "表現の自由"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_speech"
 lastUpdated: "2026-03-11"
@@ -42,6 +43,11 @@ lastUpdated: "2026-03-11"
 ### 刑事名誉毀損
 
 韓国は強力な刑事名誉毀損制度を維持している。刑法（형법）第307条は公然と事実を摘示して名誉を毀損する行為を犯罪とし、2年以下の懲役または500万ウォン以下の罰金を科している。特筆すべきことに、第307条第1項は摘示された事実が真実である場合でも名誉毀損を犯罪としており、韓国は真実が名誉毀損に対する絶対的抗弁とならない数少ない民主主義国家の一つである。第309条は出版物による名誉毀損に対して7年以下の懲役という加重刑罰を科している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="ソウルにある韓国憲法裁判所の庁舎" loading="lazy" />
+<figcaption>ソウルにある韓国憲法裁判所の庁舎<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 情報通信網利用促進及び情報保護等に関する法律（정보통신망 이용촉진 및 정보보호 등에 관한 법률）、通称情報通信網法は、以前はオンライン名誉毀損に対する加重刑事罰を科す第70条を含んでいた。憲法裁判所は2016年にその合憲性を支持したが（2013헌바105）、厳格な解釈の必要性を強調した。
 
@@ -92,11 +98,21 @@ lastUpdated: "2026-03-11"
 
 2017年10月に制定されたNetzwerkdurchsetzungsgesetz（NetzDG）は、ドイツ国内で200万人以上の登録ユーザーを有するソーシャルメディアプラットフォームに対し、苦情を受けてから24時間以内に「明白に違法な」コンテンツを削除し、その他の違法コンテンツを7日以内に削除することを要求している。違反した場合、最高5,000万ユーロの罰金が科される。NetzDGは2024年2月に全面施行されたEUデジタルサービス法（規則2022/2065）により部分的に取って代わられた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="連邦議会が置かれるベルリンの国会議事堂(ライヒスターク)" loading="lazy" />
+<figcaption>連邦議会が置かれるベルリンの国会議事堂(ライヒスターク)<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR・EU
 
 ### ECHR第10条
 
 欧州人権条約第10条は次のように規定する。「（1）何人も表現の自由に対する権利を有する。この権利には、公的機関の干渉なく、かつ国境に関わりなく、意見を保持し情報および思想を受領し伝達する自由を含む…（2）これらの自由の行使は、義務と責任を伴うものであるから、法律で定められた手続、条件、制限または刑罰であって、民主社会において、国家安全保障、領土の保全もしくは公共の安全のために、無秩序もしくは犯罪の防止のために、衛生もしくは道徳の保護のために、他の者の名誉もしくは権利の保護のために、秘密に受領した情報の開示を防止するために、または司法の権威と公平性を維持するために必要なものに服し得る。」
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所(人権宮)" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所(人権宮)<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 主要なECHR判例
 
@@ -111,6 +127,11 @@ lastUpdated: "2026-03-11"
 ### EU基本権憲章とデジタルサービス法
 
 EU基本権憲章第11条はECHR第10条を反映している。2024年2月に全面施行されたデジタルサービス法（DSA, 規則2022/2065）は、EU全域のオンラインプラットフォームによるコンテンツモデレーションの包括的枠組みを確立し、コンテンツモデレーション決定の透明性を要求し、ユーザーの救済メカニズムを提供し、超大規模オンラインプラットフォームおよび検索エンジンに対して強化された義務を課している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧州委員会本部のベルレモン・ビル(ブリュッセル)" loading="lazy" />
+<figcaption>欧州委員会本部のベルレモン・ビル(ブリュッセル)<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

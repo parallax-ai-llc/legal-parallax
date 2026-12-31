@@ -4,7 +4,8 @@ name: "不当得利与返还：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "债法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/BGB_von_1896.jpg/1280px-BGB_von_1896.jpg"
+imageCredit: "Elleff Groom, <a href=\"https://commons.wikimedia.org/wiki/File:BGB_von_1896.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Unjust_enrichment"
 lastUpdated: "2026-03-16"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-16"
 
 **无效合同和相互返还：** 当合同无效（무효）或被撤销（취소）时，大法院认为双方都对其各自给付的返还有不当得利索赔。法院已处理了提供服务（而非交付有形财产）的一方是否可以追偿这些服务的客观价值或仅追偿对方实际收到的利益的复杂问题（大法院判决 2003Da24215）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院。" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **不当得利与不动产登记：** 韩国不当得利法的一大部分涉及不动产以非真实所有人的名义登记的情况。大法院一贯认为，非真实所有人的登记所有人将登记产权作为不当得利持有，真实所有人可以与物权（물권）请求权一同或代之提起转让登记的不当得利请求权（등기이전청구）。
 
 **三方情况（삼각관계）：** 当得利涉及三方（例如，A 根据 C 的指示向 B 支付，或 A 的财产通过 C 的不法行为转让给 B）时，大法院已制定规则来确定哪一方对哪一方有不当得利索赔，借鉴德国的 Dreipersonenverhältnis 学说，同时使其适应韩国情况。
@@ -89,6 +95,11 @@ lastUpdated: "2026-03-16"
 ### 不当收益的吐回
 
 美国法独特地规定了吐回——通过被告的收益而不是原告的损失来衡量返还。在 *Snepp v. United States*, 444 U.S. 507 (1980) 中，最高法院对一名前 CIA 特工违反保密协议出版的书籍的利润施加了推定信托，按特工的版税而不是政府的损失来衡量。吐回可用于有意识的不当行为、违反受托责任和某些知识产权违规。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="美国最高法院，在Snepp诉美国案（1980年）中对前中情局人员的著作收益施加了推定信托。" loading="lazy" />
+<figcaption>美国最高法院，在Snepp诉美国案（1980年）中对前中情局人员的著作收益施加了推定信托。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 德国
 
@@ -126,6 +137,11 @@ BGB 第 812-822 条下的德国不当得利法（Bereicherungsrecht）是任何�
 
 BGH 已为三方得利情况制定了复杂的规则，以 Leistungskondiktion 的优先权和得利索赔应遵循给付链的原则为指导：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="位于卡尔斯鲁厄的德国联邦最高法院（Bundesgerichtshof），其判例塑造了三方不当得利关系的规则。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院（Bundesgerichtshof），其判例塑造了三方不当得利关系的规则。<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **指示案件（Anweisungsfälle）：** 在 A 指示 B 向 C 付款的情况下，BGH 将其视为涉及两次给付：A 在"覆盖关系"（Deckungsverhältnis）中通过 B 向 C 的给付，以及 A 在"价值关系"（Valutaverhältnis）中向 B 的给付。如果指示有缺陷，C 必须将得利返还给 A（而不是 B）；如果价值关系有缺陷，B 必须向 A 索赔。
 
 **双重缺陷案件（Doppelmangel）：** 在指示和基础义务都有缺陷的情况下，BGH 通常坚持 Leistungskondiktion 遵循给付链的原则，尽管在直接返还（Durchgriffskondiktion）对避免不公正结果是必要的情况下适用例外。
@@ -136,6 +152,11 @@ BGH 已为三方得利情况制定了复杂的规则，以 Leistungskondiktion �
 
 欧洲人权公约主要在国家行为和财产返还的背景下处理了不当得利原则。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Strasbourg-_European_Court_of_Human_Rights.jpg/1280px-Strasbourg-_European_Court_of_Human_Rights.jpg" alt="斯特拉斯堡欧洲人权法院的审判庭。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">CherryX, <a href="https://commons.wikimedia.org/wiki/File:Strasbourg-_European_Court_of_Human_Rights.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **国家得利和财产：** 在 *Stran Greek Refineries and Stratis Andreadis v. Greece*（申请号 13427/87，1994）中，法院认为希腊追溯撤销原本要求国家向申请人支付赔偿的仲裁裁决构成对第一议定书第 1 条的违反，实际上承认国家在不支付合同约定的赔偿的情况下保留利益是不成比例的。
 
 **过渡国家中的财产返还：** 法院广泛处理了在前共产主义政权下没收的财产的返还，认为虽然各国在设计返还计划方面享有宽泛的裁量余地，但它们必须确保计划按比例运作，不强加个人和过度的负担。在 *Broniowski v. Poland*（申请号 31443/96，大法庭，2004）中，法院发现波兰未能实施对从布格河以外领土流离失所者的法定补偿财产权的系统性违反。
@@ -143,6 +164,11 @@ BGH 已为三方得利情况制定了复杂的规则，以 Leistungskondiktion �
 ### 欧盟不当得利框架
 
 **罗马 II 条例 (EC) No. 864/2007，第 10 条：** 为因不当得利产生的非合同义务建立选择法律规则。当义务与现有关系（如合同）有关时，适用管辖该关系的法律。否则，适用法律由以下确定：(1) 当事方的共同惯常居所；或 (2) 得利发生地国的法律；受明显更密切联系的逃避条款约束。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg" alt="位于卢森堡的欧盟法院（CJEU）。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院（CJEU）。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **消费者保护返还：** 根据《不公平合同条款指令》(93/13/EEC) 撤销不公平合同条款后，欧洲法院已认为消费者有权要求返还根据不公平条款支付的金额。在 *Banco Español de Crédito*（案件 C-618/10，2012）和后续案件中，欧洲法院发展了这一原则，即国家法院必须确保有效的返还，包括恢复消费者本来会处于的法律和事实情况。
 

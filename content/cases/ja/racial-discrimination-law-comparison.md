@@ -4,7 +4,8 @@ name: "人種差別：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["憲法", "人権法", "平等法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg/1280px-Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg"
+imageCredit: "Cecil Stoughton, White House Press Office (WHPO), <a href=\"https://commons.wikimedia.org/wiki/File:Lyndon_Johnson_signing_Civil_Rights_Act,_July_2,_1964.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Racial_discrimination"
 lastUpdated: "2026-03-11"
@@ -78,11 +79,21 @@ lastUpdated: "2026-03-11"
 | 公正住宅法（Title VIII） | 1968年 | 人種、肌の色、国籍に基づく住居差別 |
 | 第1983条（42 U.S.C.） | 1871年 | 公権力の行使に基づく権利剥奪に対する民事訴訟 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/March_on_Washington_edit.jpg" alt="1964年公民権法成立への圧力となった1963年のワシントン大行進。" loading="lazy" />
+<figcaption>1964年公民権法成立への圧力となった1963年のワシントン大行進。<span class="credit">Warren K. Leffler, <a href="https://commons.wikimedia.org/wiki/File:March_on_Washington_edit.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 最高裁判所判例法
 
 最高裁判所の人種に対するアプローチは大きく変遷してきた：
 
 **Brown v. Board of Education, 347 U.S. 483 (1954)：** 公立学校における人種隔離を違憲と判断し、Plessy v. Ferguson（1896年）および「分離すれども平等」の法理を覆した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Warren_Court_1953.jpg" alt="ブラウン対教育委員会事件（1954年）を判断したウォーレン・コート。" loading="lazy" />
+<figcaption>ブラウン対教育委員会事件（1954年）を判断したウォーレン・コート。<span class="credit">United Press International telephoto, <a href="https://commons.wikimedia.org/wiki/File:Warren_Court_1953.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Griggs v. Duke Power Co., 401 U.S. 424 (1971)：** Title VIIに基づく差別的影響理論を確立し、外見上中立的な雇用慣行が人種的少数者に不均衡な影響を与える場合、業務上の必要性がない限り違法であるとした。
 
@@ -131,6 +142,11 @@ Matthew Shepard and James Byrd, Jr. Hate Crimes Prevention Act of 2009（18 U.S.
 
 ドイツにおけるロマおよびシンティのコミュニティは、住居、教育、雇用において根強い差別に直面している。ドイツ・シンティ・ロマ中央評議会（Zentralrat Deutscher Sinti und Roma）がコミュニティの権利を擁護している。ドイツは1982年にポライモス（ナチス時代のロマに対するジェノサイド）に対する責任を公式に認めた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Berlin_Sinta_and_Roma_memorial_2014-2.jpg/1280px-Berlin_Sinta_and_Roma_memorial_2014-2.jpg" alt="ベルリンのナチス政権下で殺害されたシンティ・ロマ追悼碑。" loading="lazy" />
+<figcaption>ベルリンのナチス政権下で殺害されたシンティ・ロマ追悼碑。<span class="credit">Mike Peel, <a href="https://commons.wikimedia.org/wiki/File:Berlin_Sinta_and_Roma_memorial_2014-2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### EU人種平等指令（2000/43/EC）
@@ -146,6 +162,11 @@ Matthew Shepard and James Byrd, Jr. Hate Crimes Prevention Act of 2009（18 U.S.
 ### ECHRの主要判例法
 
 **Nachova and Others v. Bulgaria（申立番号43577/98および43579/98、大法廷、2005年）：** 大法廷は、国家機関により人が殺害され、人種的動機を示す証拠がある場合、国家が武力行使が人種的動機に基づかないことを立証する責任を負うと判示した。この事件は軍警察によるロマの男性2名の殺害に関するものであった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **D.H. and Others v. Czech Republic（申立番号57325/00、大法廷、2007年）：** ロマの児童を特別学校に不均衡に配置することが間接的な人種差別に該当すると認定し、統計的証拠が間接差別の一応の証拠を確立するのに十分であることを確立した。
 

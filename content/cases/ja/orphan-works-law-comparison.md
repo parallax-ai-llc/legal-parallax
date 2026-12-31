@@ -4,7 +4,8 @@ name: "孤児著作物ライセンス：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "著作権法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Library_of_Congress%2C_showing_three_levels_crowded_with_stacks_of_books_and_newspapers_LCCN2017646700.jpg"
+imageCredit: "Library of Congress, <a href=\"https://commons.wikimedia.org/wiki/File:Library_of_Congress,_showing_three_levels_crowded_with_stacks_of_books_and_newspapers_LCCN2017646700.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Orphan_work"
 lastUpdated: "2026-03-16"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-16"
 
 **韓国学デジタルアーカイブ：** 韓国学中央研究院（한국학중앙연구원）は歴史・文化資料のデジタルアーカイブを運営しており、権利者が特定できない20世紀の資料に対して法定許諾制度を使用している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/190902_%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%8F%84%EC%84%9C%EA%B4%80_%EB%B3%B8%EA%B4%80_%EC%A0%84%EA%B2%BD002.jpg/1280px-190902_%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%8F%84%EC%84%9C%EA%B4%80_%EB%B3%B8%EA%B4%80_%EC%A0%84%EA%B2%BD002.jpg" alt="ソウルの韓国国立中央図書館本館" loading="lazy" />
+<figcaption>韓国の文化遺産デジタル化を牽引するソウルの国立中央図書館。<span class="credit">Kso19840627, <a href="https://commons.wikimedia.org/wiki/File:190902_%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%8F%84%EC%84%9C%EA%B4%80_%EB%B3%B8%EA%B4%80_%EC%A0%84%EA%B2%BD002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### 法的枠組み
@@ -85,9 +91,19 @@ lastUpdated: "2026-03-16"
 
 **Google Books和解案（棄却）：** 提案されたGoogle Books和解案（2009年）は、Book Rights Registryおよび収益分配メカニズムを含む孤児著作物利用のための包括的枠組みを創設するものであったが、Authors Guild v. Google (770 F. Supp. 2d 666 (S.D.N.Y. 2011))においてChin判事により、著作権法を実質的に書き換え独占禁止上の懸念を生じさせるとして棄却された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Google_Book_Search_-_notice_board_at_michigan_university_library.jpg/1280px-Google_Book_Search_-_notice_board_at_michigan_university_library.jpg" alt="ミシガン大学図書館のGoogleブック検索案内板" loading="lazy" />
+<figcaption>Googleが蔵書をデジタル化した図書館の一つ、ミシガン大学図書館のGoogleブック検索案内板。<span class="credit">Andrew Turner, <a href="https://commons.wikimedia.org/wiki/File:Google_Book_Search_-_notice_board_at_michigan_university_library.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### Section 108図書館例外
 
 17 U.S.C. Section 108は、図書館および公文書館に対し保存、破損コピーの差替え、図書館間貸出のためのコピーの複製・頒布に関する限定的な例外を提供している。しかし、Section 108は孤児著作物や大量デジタル化を具体的に扱っておらず、その範囲は大半の文化機関が包括的なデジタル化プログラムに必要とするものよりも狭い。著作権局の進行中のSection 108研究グループはこの規定の近代化を勧告しているが、議会は行動していない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/LOC_Main_Reading_Room_Highsmith.jpg/1280px-LOC_Main_Reading_Room_Highsmith.jpg" alt="米国議会図書館の中央閲覧室" loading="lazy" />
+<figcaption>ワシントンD.C.の米国議会図書館中央閲覧室。<span class="credit">Carol M. Highsmith, <a href="https://commons.wikimedia.org/wiki/File:LOC_Main_Reading_Room_Highsmith.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### リスクベースのアプローチ
 
@@ -167,6 +183,11 @@ DSM指令（2019/790）はライセンスが困難な文化的価値のある著
 
 指令第3条第6項に基づいて設立されたEUIPO孤児著作物データベースは、EU全域の文化遺産機関が特定した孤児著作物の公的登録簿を維持している。2025年時点で、データベースは14,000以上の孤児著作物の記録を収録しており、最大の貢献は英国（Brexit前の登録）、ドイツ、フランス、オランダの機関からのものである。データベースは相互承認を促進し、特定の著作物の孤児著作物の地位に関する透明性を提供している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/EUIPO_building_garden.jpg/1280px-EUIPO_building_garden.jpg" alt="アリカンテのEUIPO本部庁舎と庭園" loading="lazy" />
+<figcaption>EU孤児著作物データベースを運営するスペイン・アリカンテのEUIPO本部。<span class="credit">Kristof Roomp, <a href="https://commons.wikimedia.org/wiki/File:EUIPO_building_garden.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### ECHRの考慮事項
 
 **第1議定書第1条（財産権）：** 権利者の明示的同意なく孤児著作物を利用することは、ECHRの財産権保護の下で潜在的な問題を提起する。孤児著作物指令は入念な調査要件および権利者が孤児著作物の地位を終了させ公正な補償を請求する能力を通じてこれに対処しており、文化的アクセスと財産権の間の均衡のとれたバランスを達成するよう設計されたメカニズムである。
@@ -194,6 +215,11 @@ DSM指令（2019/790）はライセンスが困難な文化的価値のある著
 ### 大量デジタル化：未解決の課題
 
 すべての法域における進歩にもかかわらず、文化遺産コレクションの大量デジタル化は大部分が未解決の課題のままである。問題の規模――権利者が特定できない図書館および公文書館コレクション中の数千万の著作物――は、簡素化された入念な調査手続きの能力をも超えている。EUの孤児著作物指定、流通外著作物のためのECL、およびフォールバック例外の組み合わせは大量デジタル化に対処する最も包括的な試みを代表しているが、加盟国間での実施は不均一である。米国のフェアユースへの依存は、Google BooksおよびHathiTrustにより検証されたものの、多くの機関にとって不十分な確実性を提供している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Scribe_Machine_Acquisition_3.jpg/1280px-Scribe_Machine_Acquisition_3.jpg" alt="インターネット・アーカイブのScribe書籍スキャナー" loading="lazy" />
+<figcaption>大量デジタル化に使われるインターネット・アーカイブのScribe書籍スキャン装置。<span class="credit">Jason "Textfiles" Scott, <a href="https://commons.wikimedia.org/wiki/File:Scribe_Machine_Acquisition_3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 年表
 

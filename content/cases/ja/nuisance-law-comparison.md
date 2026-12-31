@@ -4,7 +4,8 @@ name: "ニューサンス法：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["不法行為法", "財産法", "環境法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Smoke_rising_from_a_factory_chimney.jpg/1280px-Smoke_rising_from_a_factory_chimney.jpg"
+imageCredit: "Shixart1985, <a href=\"https://commons.wikimedia.org/wiki/File:Smoke_rising_from_a_factory_chimney.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nuisance"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ lastUpdated: "2026-03-11"
 
 **ソウル～釜山高速道路騒音訴訟：** 裁判所は韓国道路公社に対し、昼間65 dB(A)を超える騒音にさらされた沿線住民のために防音壁の設置と補償金の支払いを命じた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/T%27way_Air_HL8306_22.07.2018._Gimpo_International_Airport%2C_Seoul._A_Boeing_737-800.jpg/1280px-T%27way_Air_HL8306_22.07.2018._Gimpo_International_Airport%2C_Seoul._A_Boeing_737-800.jpg" alt="金浦国際空港の航空機" loading="lazy" />
+<figcaption>ソウルの金浦国際空港。大法院は2015年、空港周辺の75 WECPNLを超える航空機騒音は受忍限度を超えると判断した。<span class="credit">Howard Pulling, <a href="https://commons.wikimedia.org/wiki/File:T%27way_Air_HL8306_22.07.2018._Gimpo_International_Airport,_Seoul._A_Boeing_737-800.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### 法的枠組み
@@ -71,6 +77,11 @@ lastUpdated: "2026-03-11"
 プライベート・ニューサンスは、原告の土地の使用・享受に対する実質的かつ不合理な妨害の証明を要する。不法行為法リステイトメント第2版第822条は、侵害が不合理となる場合を規定している：(a)損害の重大性が行為者の行為の有用性を上回る場合、または(b)行為によって生じた損害が深刻であり、損害を補償する金銭的負担が行為の継続を不可能にしない場合。
 
 **Boomer v. Atlantic Cement Co., 26 N.Y.2d 219 (1970)：** ニューヨーク州上訴裁判所はニューサンスの認定にもかかわらずセメント工場の操業継続を許可し、影響を受けた土地所有者への永久的損害賠償金の支払いを条件とした。この判決はニューサンスの差止命令分析に経済的衡量を導入し、法と経済学の基礎的判例となった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Exshaw_Cement_Plant.jpg/1280px-Exshaw_Cement_Plant.jpg" alt="煙突のあるセメント工場" loading="lazy" />
+<figcaption>セメント工場。Boomer v. Atlantic Cement Co.（1970年）で裁判所は、近隣住民への永久的損害賠償を条件にセメント工場の操業継続を認めた。<span class="credit">The Cosmonaut, <a href="https://commons.wikimedia.org/wiki/File:Exshaw_Cement_Plant.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en">CC BY-SA 2.5 ca</a></span></figcaption>
+</figure>
 
 ### パブリック・ニューサンス
 
@@ -87,6 +98,11 @@ lastUpdated: "2026-03-11"
 ### ニューサンスに接近した者の抗弁
 
 「ニューサンスに接近した者の抗弁」――原告が既存のニューサンス源の近くに自発的に転居したと主張する抗弁――は一部の法域で認められるが、絶対的抗弁ではない。Spur Industries, Inc. v. Del E. Webb Development Co., 108 Ariz. 178 (1972)において、アリゾナ州最高裁判所は「補償付差止命令」という新たな手法を示し、飼育場の移転を命じつつ、開発業者に対し合理的な移転費用の補償を要求した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Sun_City%2C_Arizona_%28101300784%29.jpg/1280px-Sun_City%2C_Arizona_%28101300784%29.jpg" alt="アリゾナ州サンシティの空撮" loading="lazy" />
+<figcaption>アリゾナ州サンシティ。Spur Industries v. Del E. Webb（1972年）では、肥育場に向けて宅地を広げた開発業者が肥育場の移転費用を負担することになった。<span class="credit">Ken Lund from Reno, Nevada, USA, <a href="https://commons.wikimedia.org/wiki/File:Sun_City,_Arizona_(101300784).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## ドイツ
 
@@ -121,6 +137,11 @@ TA Lärm（Technische Anleitung zum Schutz gegen Lärm）は2017年に最新の�
 
 世界で最も重要な気候責任訴訟の1つとして、ペルーの農民サウル・ルシアーノ・リュイヤは2015年にエッセン地方裁判所にRWE AGを相手取り訴訟を提起し、RWEの温室効果ガス排出が彼の自宅を脅かす氷河融解に寄与したと主張した。ハム上級地方裁判所は2017年11月、訴えが原則として許容されると判示し、RWEの排出と氷河への脅威との因果関係について証拠調べの段階を命じた。訴訟は係属中であり、BGB第1004条（妨害排除および差止請求権）と第906条の組合せに基づく、ニューサンスに基づく気候責任の先例を確立する可能性がある。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Sa%C3%BAl_Luciano_Lliuya_en_Essen%2C_2016.jpg" alt="2016年、エッセンでのサウル・ルシアノ・リウヤ" loading="lazy" />
+<figcaption>RWEを相手取った気候訴訟のさなか、2016年にドイツのエッセンを訪れたペルーの農民で山岳ガイドのサウル・ルシアノ・リウヤ。<span class="credit">Alexander Luna, <a href="https://commons.wikimedia.org/wiki/File:Sa%C3%BAl_Luciano_Lliuya_en_Essen,_2016.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 救済手段
 
 ドイツ法におけるニューサンスの主要な救済手段はBGB第1004条（妨害排除および不作為請求権、Beseitigungs- und Unterlassungsanspruch）に基づく差止請求権であり、被害を受けた土地所有者が妨害の停止と予防を請求することを可能にする。第906条第2項第2文に基づく補償は、イミッションが慣習的な地域使用から生じるため受忍しなければならない場合に利用可能である。
@@ -136,6 +157,16 @@ ECHRは第8条（私的および家庭生活ならびに住居の尊重に対す
 **Fadeyeva v. Russia（申立番号55723/00、2005年6月9日判決）：** 裁判所はロシアがチェレポヴェツの製鉄所周辺の「衛生安全地帯」から申立人を移転させなかったことについて第8条違反を認定した。汚染レベルは国の健康基準を超過していた。裁判所は国家が産業公害が健康と福利を深刻に危険にさらすレベルに達することを防止する積極的義務を有すると判示した。
 
 **Klimaseniorinnen v. Switzerland（申立番号53600/20、2024年4月9日大法廷判決）：** 画期的な気候判決において、大法廷はスイスが気候変動に対抗する十分な措置を採択しなかったことについて第8条違反を認定した。裁判所は第8条が気候変動の深刻な悪影響からの生命、健康、福利および生活の質に対する国家当局による実効的保護に対する個人の権利を包含すると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所人権ビル" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれているストラスブールの人権ビル。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Lorca_Colegiata_de_San_Patricio_and_panorama_of_Lorca_from_Iglesia_de_Santa_Maria_1.jpg/1280px-Lorca_Colegiata_de_San_Patricio_and_panorama_of_Lorca_from_Iglesia_de_Santa_Maria_1.jpg" alt="スペイン・ロルカの眺め" loading="lazy" />
+<figcaption>廃棄物処理施設の煙と悪臭から López Ostra v. Spain（1994年）が生じたスペインのロルカ。<span class="credit">Ymblanter, <a href="https://commons.wikimedia.org/wiki/File:Lorca_Colegiata_de_San_Patricio_and_panorama_of_Lorca_from_Iglesia_de_Santa_Maria_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU環境騒音指令
 

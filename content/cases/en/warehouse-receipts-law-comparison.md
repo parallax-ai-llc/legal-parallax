@@ -4,7 +4,8 @@ name: "Warehouse Receipts: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Commercial and Commodity Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Hamburg%2C_Speicherstadt%2C_Wasserschloss_--_2016_--_2971.jpg/1280px-Hamburg%2C_Speicherstadt%2C_Wasserschloss_--_2016_--_2971.jpg"
+imageCredit: "Dietmar Rabich, <a href=\"https://commons.wikimedia.org/wiki/File:Hamburg,_Speicherstadt,_Wasserschloss_--_2016_--_2971.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Warehouse_receipt"
 lastUpdated: "2026-03-16"
@@ -62,6 +63,11 @@ In practice, negotiable warehouse receipts are used in Korea primarily in the co
 | Import financing | Imported goods stored in bonded warehouses; banks take warehouse receipts as security pending customs clearance |
 | Collateral management | Third-party collateral management agreements supplementing warehouse receipt-based financing |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Hankkija_grain_storage_1960_%28JOKAMT2Pe98-2%29.tif/lossy-page1-1280px-Hankkija_grain_storage_1960_%28JOKAMT2Pe98-2%29.tif.jpg" alt="Grain storage facility" loading="lazy" />
+<figcaption>A grain storage facility. Warehouse receipts issued against stored commodities such as grain allow depositors to borrow against goods without moving them.<span class="credit">Erkki Voutilainen, <a href="https://commons.wikimedia.org/wiki/File:Hankkija_grain_storage_1960_(JOKAMT2Pe98-2).tif">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Key Korean Case Law
 
 - **Supreme Court Decision 98Da26475 (2000):** Held that a warehouse operator who delivers goods without surrender of the negotiable warehouse receipt is liable to the legitimate receipt holder for the value of the goods.
@@ -112,6 +118,11 @@ The 2003 revision of UCC Article 7 was specifically designed to accommodate elec
 Warehouse receipts interact with UCC Article 9 (Secured Transactions) in important ways. A security interest in goods represented by a negotiable warehouse receipt may be perfected by perfecting a security interest in the receipt itself (§ 9-312(c)). Filing a financing statement is not required if the secured party has possession or control of the negotiable receipt. This enables banks to take warehouse receipts as collateral without filing, provided they maintain possession or control.
 
 ## Germany
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Hamburg%2C_Speicherstadt%2C_Block_P_--_2016_--_3330-6.jpg/1280px-Hamburg%2C_Speicherstadt%2C_Block_P_--_2016_--_3330-6.jpg" alt="Warehouse block in Hamburg’s Speicherstadt" loading="lazy" />
+<figcaption>Block P of Hamburg’s Speicherstadt, the historic port warehouse district where goods were stored under the German commercial warehousing rules of §§ 467–475h HGB.<span class="credit">Dietmar Rabich, <a href="https://commons.wikimedia.org/wiki/File:Hamburg,_Speicherstadt,_Block_P_--_2016_--_3330-6.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Legal Framework
 

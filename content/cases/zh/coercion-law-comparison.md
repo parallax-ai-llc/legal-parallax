@@ -4,7 +4,8 @@ name: "强制：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "人身自由", "人权法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg"
+imageCredit: "Eisensafran, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Coercion"
 lastUpdated: "2026-03-11"
@@ -49,6 +50,11 @@ lastUpdated: "2026-03-11"
 
 韩国大法院对强制罪中"暴力"（폭력）作了广义解释。在大法院判决2006Do734中，法院认定"暴力"不必针对被害人的身体本身，还包括任何可限制被害人意志或行为自由的物理力量的行使。这包括阻挡他人去路、抢夺其物品或制造阻止自由行动的物理条件。法院还认定，强制罪中的"胁迫"（협박）比独立的脅迫犯罪更为宽泛，包括任何可引起足以压制被害人自由意志的恐惧的通告。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔的韩国大法院大楼" loading="lazy" />
+<figcaption>韩国大法院在2006Do734号判决等案件中对强要罪中的&quot;暴力&quot;作了宽泛解释。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 职场强制
 
 韩国日益关注职场中的强制行为。修订后的《劳动基准法》（근로기준법）和《重大灾害处罚法》（중대재해 처벌 등에 관한 법률）确立了雇主对强迫劳动行为的责任。国民权益委员会（국민권익위원회）制定了关于权力地位者强制行为的指导方针，特别是在涉及财阀家族利用企业权力强制员工和商业伙伴的高关注案件之后。
@@ -87,6 +93,11 @@ lastUpdated: "2026-03-11"
 
 刑事强制与受保护的说服之间的界限引发了大量第一修正案诉讼。在 NAACP v. Claiborne Hardware Co., 458 U.S. 886 (1982) 案中，最高法院裁定出于政治动机的包含言论和和平纠察的抵制运动受宪法保护，即便伴有可能被视为强制性的强硬言辞。但法院区分了受保护的倡导与"真正的威胁"或实际恐吓。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>美国最高法院在NAACP v. Claiborne Hardware Co.案（1982年）中认定，出于政治目的的抵制和和平纠察属于受保护的言论，而非刑事胁迫。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -107,6 +118,11 @@ lastUpdated: "2026-03-11"
 
 第240条中"暴力"（Gewalt）的定义是德国刑法中最具争议的问题之一。联邦宪法法院（Bundesverfassungsgericht）在具有里程碑意义的第二次静坐判决（BVerfGE 92, 1, 1995年）中处理了这一问题，裁定将"暴力"广义解释为包含纯粹的心理强制违反了《基本法》第103条第(2)款规定的法律确定性原则（Bestimmtheitsgrundsatz）。法院裁定，被动静坐封锁仅因对被阻止者产生心理压力而使其停止并不构成第240条意义上的"暴力"。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Blockade_leipzig_2004_10_03.jpg" alt="2004年莱比锡封堵街道的人群" loading="lazy" />
+<figcaption>2004年莱比锡的街头静坐封锁。自联邦宪法法院第二次静坐示威裁定（BVerfGE 92, 1, 1995年）以来，此类被动封锁造成的纯粹心理压力不构成《刑法典》第240条所称的&quot;暴力&quot;。<span class="credit">Herder3, <a href="https://commons.wikimedia.org/wiki/File:Blockade_leipzig_2004_10_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 刑罚结构
 
 | 犯罪 | 条文 | 刑罚 |
@@ -125,6 +141,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院
 
 欧洲人权法院主要通过三项《公约》条款处理强制问题：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>欧洲人权法院大审判庭在Gäfgen v. Germany案（2010年）中认定，警方以暴力相威胁胁迫嫌疑人违反了公约第3条。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **第3条——禁止酷刑和不人道待遇：** 法院认定国家机关的强制行为可构成不人道或有辱人格的待遇。在 Gäfgen v. Germany [GC]（申请号22978/05，2010年）案中，大审判庭认定警方以暴力威胁迫使绑架嫌疑人透露被害人下落违反了第3条，即使威胁从未被执行且其动机是拯救儿童生命的紧迫需要。法院认定不人道待遇的绝对禁止不容许任何例外，无论情况或被害人的行为如何。
 

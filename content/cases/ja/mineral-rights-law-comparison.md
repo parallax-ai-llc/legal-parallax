@@ -4,7 +4,8 @@ name: "鉱業権：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["財産法", "天然資源法", "エネルギー法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Oil_pumpjack_in_the_Permian_Basin.jpg/1280px-Oil_pumpjack_in_the_Permian_Basin.jpg"
+imageCredit: "Quintin Soloviev, <a href=\"https://commons.wikimedia.org/wiki/File:Oil_pumpjack_in_the_Permian_Basin.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mineral_rights"
 lastUpdated: "2026-03-11"
@@ -88,6 +89,11 @@ SMCRA（30 U.S.C. Sections 1201-1328）は、米国法において最も包括�
 
 ドイツの鉱業法は、中世のドイツ語圏で最初に体系化された中世のレガリア権（Bergregal）に根源を持つ、大陸欧州の国家鉱物主権（Berghoheit）の伝統に従っている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Tagebau_Garzweiler.jpg/1280px-Tagebau_Garzweiler.jpg" alt="ノルトライン=ヴェストファーレン州のガルツヴァイラー褐炭露天鉱" loading="lazy" />
+<figcaption>ノルトライン=ヴェストファーレン州のガルツヴァイラー褐炭露天鉱<span class="credit">Maya -s-fotografie, <a href="https://commons.wikimedia.org/wiki/File:Tagebau_Garzweiler.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **連邦鉱業法（BBergG、1980年連邦鉱業法）：** BBergGは、それまでの州鉱業法のパッチワークを統一的な連邦枠組みに置き換えた。同法は鉱物を2つのカテゴリーに分類している：
 
 | カテゴリー | 所有権 | 例 | 規制体制 |
@@ -136,6 +142,11 @@ EUは鉱業権の所有権や配分を統一していないが、環境および
 ECHRはいくつかの条約規定の下で採掘関連の問題に取り組んでいる：
 
 **Taşkın and Others v. Turkey（申立番号46117/99、2004年）：** 裁判所は、シアン浸出法を用いた金採掘活動が近隣住民の健康と環境を脅かし、国内当局が採掘作業の中止を命じる裁判所の決定を履行しなかった場合に第8条の違反を認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Fadeyeva v. Russia（申立番号55723/00、2005年）：** 採掘そのものではなく製鉄所に関する事件であるが、裁判所は工業公害から住民を保護する国の積極的義務に関する重要な原則を確立し、これは採掘作業に直接適用可能である。
 

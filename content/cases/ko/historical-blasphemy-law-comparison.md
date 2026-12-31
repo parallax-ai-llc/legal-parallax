@@ -4,7 +4,8 @@ name: "신성모독 및 독신죄 법률: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사"
 occupation: ["법률 역사", "비교법", "종교법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Francisco_de_Goya_-_Escena_de_Inquisici%C3%B3n_-_Google_Art_Project.jpg/1280px-Francisco_de_Goya_-_Escena_de_Inquisici%C3%B3n_-_Google_Art_Project.jpg"
+imageCredit: "Francisco Goya, <a href=\"https://commons.wikimedia.org/wiki/File:Francisco_de_Goya_-_Escena_de_Inquisici%C3%B3n_-_Google_Art_Project.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Blasphemy_law"
 lastUpdated: "2026-03-16"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-16"
 **의례적 불결과 금지된 관행:** 메소포타미아 문헌에는 부적절한 의례 행위에 대한 광범위한 금지가 기록되어 있다:
 - 슈르푸(surpu) 주문 연작(기원전 1000년경)은 신의 분노를 유발할 수 있는 범죄를 목록화하였으며, 여기에는 불결한 상태로 신전에 들어가는 것, 금기 음식을 먹는 것, 무허가 의례를 행하는 것, 신의 비밀을 누설하는 것이 포함되었다.
 - 슈르푸 문헌은 또한 마술과 악의적 주술(kišpu)을 신적 질서에 대한 범죄로 규탄하였다. 함무라비 법전(법률 2)은 마술에 대한 거짓 고발을 다루었다: "만약 어떤 사람이 다른 사람을 마술로 고발하고 이를 증명하지 못하면, 고발당한 자가 강으로 가야 한다[신판]; 강이 그를 이기면, 고발자가 그의 집을 취한다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG/1280px-P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG" alt="함무라비 법전 비석 윗부분 부조. 왕이 태양신 샤마시에게서 권위를 받는 장면이다." loading="lazy" />
+<figcaption>함무라비 법전 비석 윗부분 부조. 왕이 태양신 샤마시에게서 권위를 받는 장면이다.<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 이집트의 종교적 범죄
 
@@ -162,6 +168,11 @@ lastUpdated: "2026-03-16"
 
 - **Malleus Maleficarum (1487):** 도미니코회 종교재판관 크라머와 슈프렝거의 논문은 마녀를 식별하고, 기소하고, 처벌하기 위한 체계적 지침을 제공하였다. 마녀술은 악마와의 계약에 의해 가중된 이단으로 취급되었다.
 - **Constitutio Criminalis Carolina (1532):** 제109조는 해로운 마법(Zauberei)에 대해 화형을 규정하였다. 제44조는 마녀술 수사에서 고문의 사용을 허가하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Malleus_maleficarum%2C_K%C3%B6ln_1520%2C_Titelseite.jpg" alt="악명 높은 마녀사냥 지침서 『마녀의 망치』 쾰른판(1520) 표지." loading="lazy" />
+<figcaption>악명 높은 마녀사냥 지침서 『마녀의 망치』 쾰른판(1520) 표지.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Malleus_maleficarum,_K%C3%B6ln_1520,_Titelseite.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 보통법의 기원
 

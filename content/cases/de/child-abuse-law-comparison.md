@@ -4,7 +4,8 @@ name: "Kindesmisshandlung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafrecht", "Familienrecht", "Kinderschutz"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG"
+imageCredit: "Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_abuse"
 lastUpdated: "2026-03-11"
@@ -28,6 +29,11 @@ Kindesmisshandlung -- die körperliche Gewalt, sexuelle Ausbeutung, emotionale M
 ### Rechtsrahmen
 
 Südkoreas rechtlicher Rahmen für Kindesmisshandlung wirkt durch das Strafgesetz und mehrere Spezialgesetze, die im letzten Jahrzehnt erlassen und novelliert wurden:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg" alt="Nationalversammlungsgebäude in Yeouido, Seoul" loading="lazy" />
+<figcaption>Die Nationalversammlung hat das koreanische Kinderschutzstrafrecht seit dem Sondergesetz zur Bestrafung von Kindesmisshandlung von 2014 wiederholt verschärft.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Strafgesetz (형법):** Die grundlegenden Strafbestimmungen zur Kindesmisshandlung finden sich in:
 
@@ -96,6 +102,11 @@ Die Vereinigten Staaten behandeln Kindesmisshandlung durch ein komplexes, mehrsc
 
 **DeShaney v. Winnebago County Department of Social Services, 489 U.S. 189 (1989):** Joshua DeShaney, geboren 1979, wurde wiederholt von seinem Vater Randy DeShaney in Neenah, Wisconsin, geschlagen. Die Sozialdienstabteilung von Winnebago County erhielt ab 1982 mehrere Berichte über Misshandlung -- einschließlich einer Krankenhausaufnahme mit mehreren Blutergüssen im Januar 1983, die zu einer vorläufigen Schutzanordnung führte -- gab Joshua jedoch letztendlich in die Obhut seines Vaters zurück. Im März 1984 schlug Randy Joshua so schwer, dass das Kind ins Koma fiel und dauerhaften Hirnschaden erlitt, der ihn schwer geistig behindert machte. Der Supreme Court entschied 6-3, dass die Due-Process-Klausel des vierzehnten Zusatzartikels dem Staat keine positive Verpflichtung auferlegt, Einzelpersonen vor privater Gewalt zu schützen, selbst wenn der Staat von der Gefahr Kenntnis hat. Chief Justice Rehnquist, der für die Mehrheit schrieb, kam zu dem Schluss, dass das Versagen des Staates, Joshua zu schützen, keine Freiheitsentziehung darstellte, da der Schaden von einem privaten Akteur zugefügt wurde. Justice Blackmuns Sondervotum, das mit „Poor Joshua!" begann, wurde zu einem der am häufigsten zitierten Sondervoten im Verfassungsrecht.[^4]
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>In DeShaney v. Winnebago County (1989) entschied der Supreme Court, dass die Due-Process-Klausel dem Staat keine allgemeine Pflicht auferlegt, Kinder vor Misshandlung durch Private zu schützen.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Prince v. Massachusetts, 321 U.S. 158 (1944):** Der Supreme Court bestätigte die Kinderarbeitsgesetze von Massachusetts gegen einen First-Amendment-Einwand einer Zeugin Jehovas, die ihre neunjährige Mündel religiöse Literatur auf öffentlichen Straßen verkaufen ließ. Justice Rutledge etablierte für die 5-4-Mehrheit den grundlegenden Grundsatz, dass „die Familie selbst nicht jenseits der Regulierung im öffentlichen Interesse steht" und dass der Staat weite Befugnisse hat, die Behandlung von Kindern zu regulieren, auch gegen Ansprüche elterlicher oder religiöser Freiheit. Die Entscheidung erklärte: „Die Autorität des Staates über die Aktivitäten von Kindern ist umfassender als über vergleichbare Handlungen Erwachsener."[^5]
 
 **Maryland v. Craig, 497 U.S. 836 (1990):** Der Supreme Court bestätigte die Verfassungsmäßigkeit eines Gesetzes von Maryland, das es Opfern von Kindesmisshandlung erlaubt, per Einwege-Closed-Circuit-Television auszusagen, und stellte fest, dass das Verfahren das im Sechsten Verfassungszusatz verankerte Konfrontationsrecht des Angeklagten nicht verletzt. Die Entscheidung erkannte das zwingende staatliche Interesse am Schutz von Kinderzeugen vor dem Trauma der Konfrontation von Angesicht zu Angesicht mit ihren Misshandlern an.[^6]
@@ -132,6 +143,11 @@ Deutschland behandelt Kindesmisshandlung durch eine Kombination aus strafrechtli
 
 Als Reaktion auf eine Reihe spektakulärer Kindesmissbrauchsskandale erließ der Deutsche Bundestag im Juni 2021 das Gesetz zur Bekämpfung sexualisierter Gewalt gegen Kinder. Wesentliche Änderungen umfassten:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstagsgebäude in Berlin, Sitz des Bundestages" loading="lazy" />
+<figcaption>Im Juni 2021 beschloss der Bundestag das Gesetz zur Bekämpfung sexualisierter Gewalt gegen Kinder und stufte sexuellen Missbrauch von Kindern zum Verbrechen hoch.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 - Neueinstufung des sexuellen Missbrauchs von Kindern (§ 176 StGB) von einem Vergehen zu einem Verbrechen, wodurch die Mindeststrafe von 6 Monaten auf 1 Jahr Freiheitsstrafe erhöht wurde.
 - Erhebung des Besitzes und der Verbreitung kinderpornografischer Schriften (§ 184b StGB) zum Verbrechensstatus mit einer obligatorischen Mindeststrafe von 1 Jahr Freiheitsstrafe.
 - Einführung obligatorischer gerichtlich bestellter Verfahrensbeistände für Kinderopfer in Strafverfahren.
@@ -166,6 +182,11 @@ Die Europäische Konvention für Menschenrechte enthält keine spezifischen Best
 ### Wegweisende EGMR-Fälle
 
 **A gegen Vereinigtes Königreich (1998), Beschwerde Nr. 25599/94:** Ein neunjähriger Junge wurde wiederholt von seinem Stiefvater mit einem Gartenstock geschlagen, was zu erheblichen Blutergüssen führte. Der Stiefvater wurde nach englischem Recht verfolgt, aber freigesprochen, nachdem er erfolgreich „angemessene Züchtigung" als Verteidigung argumentiert hatte. Der EGMR entschied einstimmig, dass das Vereinigte Königreich Artikel 3 verletzt hatte, indem es dem Kind keinen angemessenen Schutz durch sein Strafrecht bot. Das Gericht etablierte, dass die Artikel 1 und 3 zusammen den Staaten eine positive Verpflichtung auferlegen, wirksamen strafrechtlichen Schutz für Kinder gegen Behandlung zu bieten, die die Schwelle von Artikel 3 erreicht, und dass die Verteidigung der angemessenen Züchtigung nicht ausreichte, um diese Verpflichtung zu erfüllen.[^12]
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>In A gegen Vereinigtes Königreich (1998) und Z u. a. gegen Vereinigtes Königreich (2001) sah der Straßburger Gerichtshof Artikel 3 verletzt, weil der Staat Kinder nicht vor Misshandlung schützte.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Z und andere gegen Vereinigtes Königreich (2001), Beschwerde Nr. 29392/95:** Vier Kinder erlitten über mehrere Jahre hinweg schwere und langwierige Misshandlung und Vernachlässigung durch ihre Eltern. Trotz der Kenntnis der lokalen Behörde von der Situation -- Sozialarbeiter hatten entsetzliche Bedingungen dokumentiert, einschließlich Kinder, die in Räumen eingesperrt, ausgehungert und beim Suchen von Nahrung in Mülleimern gefunden wurden -- wurden über vier Jahre lang keine wirksamen Maßnahmen ergriffen. Der EGMR entschied einstimmig, dass das Vereinigte Königreich Artikel 3 verletzt hatte, und stellte fest, dass die Vernachlässigung und Misshandlung deutlich die Schwelle der unmenschlichen und erniedrigenden Behandlung erreichte und dass der Staat versäumt hatte, angemessene Maßnahmen zur Verhinderung der Misshandlung zu ergreifen, von der die Behörden Kenntnis hatten. Das Gericht stellte auch eine Verletzung von Artikel 13 fest, da die Kinder keinen wirksamen innerstaatlichen Rechtsbehelf hatten.[^13]
 

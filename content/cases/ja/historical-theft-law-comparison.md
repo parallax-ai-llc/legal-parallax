@@ -4,7 +4,8 @@ name: "窃盗法：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史"
 occupation: ["法制史", "比較法", "財産法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Microcosm_of_London_Plate_058_-_Old_Bailey_%28colour%29.jpg/1280px-Microcosm_of_London_Plate_058_-_Old_Bailey_%28colour%29.jpg"
+imageCredit: "Thomas Rowlandson and Augustus Charles Pugin, <a href=\"https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_058_-_Old_Bailey_(colour).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theft"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-16"
 **エシュヌンナ法（紀元前1930年頃）：** 第12条は、夜間に家屋内で行われた窃盗に対して銀60シェケルの罰金を定めた。第13条は、家屋への侵入を伴う昼間の窃盗に対して死刑を定めた――これは後のヨーロッパ法が夜間の窃盗をより厳しく扱ったのとは興味深い逆転であった。
 
 **ヒッタイト法（紀元前1650年～1500年頃）：** ヒッタイトの手法はバビロニアのそれよりも著しく穏当であった。第57条～第70条は賠償的罰則による窃盗に対処した。馬の窃盗は馬15頭の支払いを要求し、耕牛の窃盗は牛15頭、羊の窃盗は羊15頭であった。倍率は様々であったが、通常ハンムラビの30倍よりはるかに低かった。第95条は、奴隷が家屋から盗んだ場合、奴隷が賠償すると規定し、支払えない場合は鼻と耳を切り落とすと定めた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="神殿や王宮の財産の窃盗を罰する条文が冒頭近くに並ぶハンムラビ法典碑。" loading="lazy" />
+<figcaption>神殿や王宮の財産の窃盗を罰する条文が冒頭近くに並ぶハンムラビ法典碑。<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### エジプトの窃盗法
 
@@ -155,6 +161,11 @@ lastUpdated: "2026-03-16"
 **アングロ・サクソンのイングランド：** 征服以前のイングランド法は、窃盗に対してますます厳しい刑罰を発展させた。
 - イネの法（694年頃）は、現行犯で捕まった窃盗犯を殺害するか、その命の値（ウェアギルド）で身代金を支払うことを許容した。イネは牛1頭の価値を上回る窃盗と下回る窃盗を区別した。
 - エセルスタンの法（924年～939年頃）は、窃盗犯への聖域の提供を禁じ、現行犯で捕まり盗品の価値が8ペンスを超える場合は窃盗犯を助命してはならないと定めたが、「ただし12歳以上の者に限る」という重要な但書きを付した――これは子供の刑事責任に対処した最も初期の規定のひとつであった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Lex_Salica_Wandalgarius_03.jpg/1280px-Lex_Salica_Wandalgarius_03.jpg" alt="窃盗に対する賠償額を定めたサリカ法典の一葉（ヴァンダルガリウス写本、793年）。" loading="lazy" />
+<figcaption>窃盗に対する賠償額を定めたサリカ法典の一葉（ヴァンダルガリウス写本、793年）。<span class="credit">Abbey library of St. Gallen, <a href="https://commons.wikimedia.org/wiki/File:Lex_Salica_Wandalgarius_03.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 死刑への移行
 

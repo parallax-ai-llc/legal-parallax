@@ -4,7 +4,8 @@ name: "黄牛票：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "消费者保护", "娱乐法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Olympiastadion_FIFA_World_Cup_2006_-_TTdesign_(343167597).jpg"
+imageCredit: "Tom from Berlin, Germany, <a href=\"https://commons.wikimedia.org/wiki/File:Olympiastadion_FIFA_World_Cup_2006_-_TTdesign_(343167597).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ticket_resale"
 lastUpdated: "2026-03-11"
@@ -78,6 +79,11 @@ lastUpdated: "2026-03-11"
 ### FTC执法
 
 FTC根据BOTS法和《FTC法》第5条（不公平或欺骗性行为）采取了执法行动。2021年，FTC针对使用机器人购买和转售包括音乐会和百老汇演出在内的活动门票的票务转售商获得了3100万美元的判决。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="华盛顿特区的美国联邦贸易委员会大楼" loading="lazy" />
+<figcaption>执行针对抢票机器人的《BOTS法》的美国联邦贸易委员会。<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 现场活动行业自我监管
 

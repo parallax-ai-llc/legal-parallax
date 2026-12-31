@@ -4,7 +4,8 @@ name: "공연음란: 초국가적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "공중도덕", "성범죄"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg"
+imageCredit: "Gzen92, <a href=\"https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Indecent_exposure"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-11"
 **성폭력범죄 특례법 제12조 -- 통신매체를 이용한 음란행위(통신매체를 이용한 음란행위):** "자기 또는 다른 사람의 성적 욕망을 유발하거나 만족시킬 목적으로 전화, 우편, 컴퓨터, 그 밖의 통신매체를 통하여 상대방에게 성적 수치심을 느끼게 하는 음란한 말, 소리, 글, 그림, 영상 또는 물건을 도달하게 한 사람은 2년 이하의 징역 또는 1천만 원 이하의 벌금에 처한다."
 
 **성폭력범죄 특례법 제13조 -- 공중 밀집 장소에서의 추행(공중 밀집 장소에서의 추행):** 대중교통 등 혼잡한 공공장소에서의 성추행 및 기타 성적 접촉을 다루며, 3년 이하의 징역 또는 3천만 원 이하의 벌금으로 처벌한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동 대법원" loading="lazy" />
+<figcaption>공연음란죄의 &quot;공연히&quot;를 불특정 또는 다수인이 인식할 수 있는 상태로 해석해 온 대법원.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### "몰카" 위기와 디지털 노출
 
@@ -138,6 +144,11 @@ lastUpdated: "2026-03-11"
 - 국가는 공공 나체 규제에서 넓은 판단 여지를 향유
 - 나체를 통해 인격을 표현할 권리는 절대적이지 않음
 - 지속적인 노출증적 행위에 대한 반복적 기소는 불균형적이지 않음
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Courtroom_European_Court_of_Human_Rights_03.JPG/1280px-Courtroom_European_Court_of_Human_Rights_03.JPG" alt="유럽인권재판소 법정" loading="lazy" />
+<figcaption>2014년 &quot;알몸 도보 여행자&quot; 사건인 Gough v. United Kingdom을 각하한 유럽인권재판소.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_03.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU 체계
 

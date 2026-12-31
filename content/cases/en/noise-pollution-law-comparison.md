@@ -4,7 +4,8 @@ name: "Noise Pollution: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Environmental Law", "Public Health", "Urban Planning"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Qantas_b747_over_houses_arp.jpg/1280px-Qantas_b747_over_houses_arp.jpg"
+imageCredit: "Adrian Pingstone, <a href=\"https://commons.wikimedia.org/wiki/File:Qantas_b747_over_houses_arp.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Noise_regulation"
 lastUpdated: "2026-03-11"
@@ -49,6 +50,11 @@ Korea's unique housing landscape -- approximately 60 percent of the population l
 - The Housing Act establishes inter-floor noise standards: impact noise (충격소음) must not exceed 43 dB(A) for lightweight impacts and 50 dB(A) for heavyweight impacts
 - The Korea Environment Corporation operates the Inter-Floor Noise Neighborhood Center (층간소음 이웃사이센터), providing free mediation and measurement services
 - Reports exceed 40,000 annually, with several high-profile criminal cases involving violence triggered by noise disputes
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Wide_view_of_Nowon-gu_Apartment_buildings.jpg/1280px-Wide_view_of_Nowon-gu_Apartment_buildings.jpg" alt="High-rise apartment complex in South Korea" loading="lazy" />
+<figcaption>High-rise apartment blocks in South Korea, where most households share floors and walls with neighbours, making inter-floor noise a common dispute.<span class="credit">Ox1997cow, <a href="https://commons.wikimedia.org/wiki/File:Wide_view_of_Nowon-gu_Apartment_buildings.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Environmental Dispute Coordination
 
@@ -124,9 +130,19 @@ The Verkehrslärmschutzverordnung (16th BImSchV) establishes noise limits trigge
 
 When limits are exceeded, passive noise protection (sound insulation) or active measures (noise barriers) must be implemented at the road/rail authority's expense.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Wuppertal%2C_Juliusstr._13%2C_BAB-L%C3%A4rmschutzwand.jpg/1280px-Wuppertal%2C_Juliusstr._13%2C_BAB-L%C3%A4rmschutzwand.jpg" alt="Noise barrier along a German motorway" loading="lazy" />
+<figcaption>A noise barrier (Lärmschutzwand) along a German motorway, built under the traffic noise rules of the 16th BImSchV.<span class="credit">Im Fokus, <a href="https://commons.wikimedia.org/wiki/File:Wuppertal,_Juliusstr._13,_BAB-L%C3%A4rmschutzwand.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Aircraft Noise (Fluglärmschutzgesetz)
 
 The Fluglärmschutzgesetz (FlugLärmG), revised in 2007, establishes noise protection zones around airports with building restrictions and sound insulation requirements. The Act defines two protection zones with day and night criteria based on equivalent continuous sound levels.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/L%C3%A4rmkarte_Flughafen_Frankfurt_am_Main.png" alt="Noise map of Frankfurt Airport" loading="lazy" />
+<figcaption>Noise map of Frankfurt Airport. Protection zones under the Fluglärmschutzgesetz are drawn from such noise contours.<span class="credit">Alexrk2, <a href="https://commons.wikimedia.org/wiki/File:L%C3%A4rmkarte_Flughafen_Frankfurt_am_Main.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Noise Mapping
 

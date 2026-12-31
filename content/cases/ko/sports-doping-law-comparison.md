@@ -4,7 +4,8 @@ name: "스포츠 도핑: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["스포츠법", "형법", "공중보건"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Berlinger_Bereg_Kit_doping_sampling_bottles_by_Augustas_Didzgalvis.jpg/1280px-Berlinger_Bereg_Kit_doping_sampling_bottles_by_Augustas_Didzgalvis.jpg"
+imageCredit: "Augustas Didžgalvis, <a href=\"https://commons.wikimedia.org/wiki/File:Berlinger_Bereg_Kit_doping_sampling_bottles_by_Augustas_Didzgalvis.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Doping_in_sport"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ lastUpdated: "2026-03-11"
 - 결과 관리 및 제재
 - 교육 및 예방 프로그램
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Park_Tae-hwan.jpg" alt="2015년 양성 반응으로 18개월 자격정지를 받은 수영 선수 박태환." loading="lazy" />
+<figcaption>2015년 양성 반응으로 18개월 자격정지를 받은 수영 선수 박태환.<span class="credit">LGEPR, <a href="https://commons.wikimedia.org/wiki/File:Park_Tae-hwan.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 이 법은 선수의 자가 도핑을 범죄화하지 않는다. 반도핑 규칙 위반은 WADA 규약에 따라 스포츠 연맹이 부과하는 행정적 제재 -- 주로 출전 금지 -- 로 귀결된다.
 
 **KADA(한국도핑방지위원회):** 2006년에 설립된 KADA는 한국의 국가 반도핑 기구로서 연간 약 5,000~6,000건의 도핑 검사(경기 중 및 경기 외)를 실시한다. KADA는 서울 한국과학기술연구원(KIST)에 WADA 인증 실험실을 운영한다.
@@ -56,6 +62,11 @@ KADA는 한국 선수들의 치료 목적 사용 면제(TUE) 절차를 관리하
 ### 법적 체계
 
 **USADA와 올림픽 종목:** 2000년에 설립된 미국반도핑기구는 Ted Stevens Olympic and Amateur Sports Act (36 U.S.C. Sections 220501-220529)에 따라 미국 올림픽 및 패럴림픽 위원회가 위임한 권한에 기초하여 미국 내 모든 올림픽 및 패럴림픽 종목의 반도핑 프로그램을 관리한다. USADA는 연간 약 8,000~10,000건의 검사를 실시하며 세계에서 가장 적극적인 경기 외 검사 프로그램 중 하나를 운영한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Lance_Armstrong%2C_Tour_de_France_2009_n2.jpg/1280px-Lance_Armstrong%2C_Tour_de_France_2009_n2.jpg" alt="2009년 투르 드 프랑스의 랜스 암스트롱. 미국반도핑기구(USADA)는 2012년 그의 타이틀을 박탈했다." loading="lazy" />
+<figcaption>2009년 투르 드 프랑스의 랜스 암스트롱. 미국반도핑기구(USADA)는 2012년 그의 타이틀을 박탈했다.<span class="credit">Josh Hallett, <a href="https://commons.wikimedia.org/wiki/File:Lance_Armstrong,_Tour_de_France_2009_n2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **Rodchenkov Anti-Doping Act (21 U.S.C. Section 2401 et seq., 2020):** 러시아의 WADA 인증 반도핑 실험실 전 소장으로서 러시아의 국가 주도 도핑 프로그램을 폭로한 내부고발자 그리고리 로드첸코프 박사의 이름을 딴 이 연방 형사법은:
 - 미국 선수, 스폰서 또는 방송사가 참여하는 "주요 국제 스포츠 대회"와 관련하여 금지 약물 또는 방법의 사용을 수반하는 계획에 참여하는 행위를 범죄화
@@ -85,6 +96,11 @@ KADA는 한국 선수들의 치료 목적 사용 면제(TUE) 절차를 관리하
 ### 법적 체계
 
 **Anti-Doping-Gesetz (AntiDopG, 2015):** 독일의 반도핑법은 세계에서 가장 포괄적이며, 독보적으로 엘리트 선수의 자가 도핑을 범죄화한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Claudia_Pechstein_%2808-12-2007%29.jpg/1280px-Claudia_Pechstein_%2808-12-2007%29.jpg" alt="도핑 징계에 불복해 연방대법원과 연방헌법재판소까지 다툰 스피드스케이팅 선수 클라우디아 페히슈타인." loading="lazy" />
+<figcaption>도핑 징계에 불복해 연방대법원과 연방헌법재판소까지 다툰 스피드스케이팅 선수 클라우디아 페히슈타인.<span class="credit">McSmit, <a href="https://commons.wikimedia.org/wiki/File:Claudia_Pechstein_(08-12-2007).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **주요 조항:**
 
@@ -126,6 +142,11 @@ WADA 규약(가장 최근 버전 2021년 1월 1일 발효)은 모든 올림픽 �
 9. 공모
 10. 금지된 교제
 11. 신고를 저지하는 선수 또는 관계자의 행위
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Court_of_Arbitration_for_Sport_-_Lausanne.jpg/1280px-Court_of_Arbitration_for_Sport_-_Lausanne.jpg" alt="로잔의 스포츠중재재판소(CAS). Mutu and Pechstein v. Switzerland(2018)는 CAS 절차에 제6조를 적용했다." loading="lazy" />
+<figcaption>로잔의 스포츠중재재판소(CAS). Mutu and Pechstein v. Switzerland(2018)는 CAS 절차에 제6조를 적용했다.<span class="credit">Fanny Schertzer, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Arbitration_for_Sport_-_Lausanne.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **표준 제재:** 존재/사용에 대한 1차 위반: 4년 금지(의도적인 경우) 또는 2년 금지(의도적이지 않은 경우). 특정 물질(위험도 낮음): 견책부터 2년 금지. 유통/투여: 4년부터 영구 금지.
 

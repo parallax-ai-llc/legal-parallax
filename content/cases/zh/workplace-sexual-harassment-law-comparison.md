@@ -4,7 +4,8 @@ name: "职场性骚扰：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["劳动法", "性别平等", "人权"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/-MeToo_Vs_Kavanaugh_%2843163923660%29.jpg/1280px--MeToo_Vs_Kavanaugh_%2843163923660%29.jpg"
+imageCredit: "Mobilus In Mobili, <a href=\"https://commons.wikimedia.org/wiki/File:-MeToo_Vs_Kavanaugh_(43163923660).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sexual_harassment"
 lastUpdated: "2026-03-11"
@@ -89,6 +90,11 @@ EEOC的1980年《性骚扰指南》（29 CFR § 1604.11）确立了两种可诉�
 | Faragher v. City of Boca Raton, 524 U.S. 775 | 1998 | 雇主对上级骚扰承担替代责任；可行使积极抗辩 |
 | Burlington Industries v. Ellerth, 524 U.S. 742 | 1998 | 同Faragher；抗辩要求雇主有反骚扰政策且受害者不合理地未利用 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/United_States_Supreme_Court_Building_Front_Door_photo_Don_Ramey_Logan.jpg/1280px-United_States_Supreme_Court_Building_Front_Door_photo_Don_Ramey_Logan.jpg" alt="美国最高法院大楼" loading="lazy" />
+<figcaption>在Meritor储蓄银行诉文森案(1986年)中承认性骚扰构成《民权法》第七章所禁止的性别歧视的美国最高法院。<span class="credit">Don Ramey Logan, <a href="https://commons.wikimedia.org/wiki/File:United_States_Supreme_Court_Building_Front_Door_photo_Don_Ramey_Logan.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Faragher/Ellerth积极抗辩
 
 当主管员工的骚扰未导致有形就业行动（雇用、解雇、降职、调岗）时，雇主可通过证明两点避免责任：(1)雇主行使了合理的注意以防止和及时纠正任何骚扰行为，以及(2)员工不合理地未利用雇主提供的任何预防或纠正机会。当骚扰最终导致有形就业行动时，此抗辩不适用。
@@ -129,6 +135,11 @@ EEOC的1980年《性骚扰指南》（29 CFR § 1604.11）确立了两种可诉�
 
 2015/2016年科隆新年除夕的大规模性侵犯和抢劫事件，涉及超过1,200名报告的受害者，暴露了德国关于性骚扰和性侵犯刑法的重大漏洞。随后2016年的性刑法改革（"Nein heißt Nein"或"不就是不"改革）修订了《刑法典》第177条以采用基于同意的模式，并引入了专门针对性骚扰的新第184i条。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Domplatte_und_K%C3%B6lner_Hauptbahnhof.jpg/1280px-Domplatte_und_K%C3%B6lner_Hauptbahnhof.jpg" alt="科隆大教堂广场与科隆中央车站" loading="lazy" />
+<figcaption>科隆大教堂与中央车站之间的广场，2015/16年跨年夜大规模性侵事件发生于此。<span class="credit">Toscana 2016, <a href="https://commons.wikimedia.org/wiki/File:Domplatte_und_K%C3%B6lner_Hauptbahnhof.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 救济
 
 AGG第15(1)条规定了物质损害赔偿（有过错要求），第15(2)条规定了不超过雇用歧视案件中三个月工资的非物质损害赔偿。性骚扰的可用损害赔偿不受适用于雇用歧视的三个月上限的限制，但德国法院传统上按美国标准只授予相对适度的金额。
@@ -151,6 +162,11 @@ AGG第15(1)条规定了物质损害赔偿（有过错要求），第15(2)条规�
 - 要求采取包括预防、保护、执法和救济的全面方法
 
 截至2025年，46个国家已批准第190号公约。德国于2023年6月批准。韩国和美国尚未批准。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ILO_Geneva.JPG/1280px-ILO_Geneva.JPG" alt="日内瓦国际劳工组织总部" loading="lazy" />
+<figcaption>2019年6月通过《暴力和骚扰公约》(第190号)的日内瓦国际劳工组织。<span class="credit">BiiJii, <a href="https://commons.wikimedia.org/wiki/File:ILO_Geneva.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 欧洲人权法院
 

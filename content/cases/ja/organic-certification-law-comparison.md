@@ -4,7 +4,8 @@ name: "有機認証：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["農業法", "消費者保護", "食品安全"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Organic-vegetable-cultivation.jpeg/1280px-Organic-vegetable-cultivation.jpeg"
+imageCredit: "Hajhouse, <a href=\"https://commons.wikimedia.org/wiki/File:Organic-vegetable-cultivation.jpeg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Organic_certification"
 lastUpdated: "2026-03-11"
@@ -70,6 +71,11 @@ lastUpdated: "2026-03-11"
 
 **認定された認証機関：** NOPは公的および民間の事業体を認証機関として認定する。2025年時点で、Oregon Tilth、California Certified Organic Farmers（CCOF）、Quality Assurance Internationalなどの国内組織、および120か国以上で活動する海外認証機関を含む約80の認証機関が認定されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/bc/National_Organic_Program.jpg" alt="USDAオーガニック認証マーク" loading="lazy" />
+<figcaption>全米オーガニックプログラム(NOP)が管理するUSDAオーガニック認証マーク。<span class="credit">U.S. Department of Agriculture, <a href="https://commons.wikimedia.org/wiki/File:National_Organic_Program.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 表示カテゴリー
 
 | カテゴリー | 有機含有量 | 許可される表示 |
@@ -79,6 +85,11 @@ lastUpdated: "2026-03-11"
 | 「Made with Organic [Ingredients]」 | 有機原材料70-95% | 最大3つの有機原材料を表示可；USDAシールなし |
 | 有機含有量70%未満 | 有機原材料70%未満 | 情報パネルにのみ有機原材料を表示可 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Organic_Apples_Pateros_WA_cropped.jpg" alt="ワシントン州パテロスの有機リンゴ" loading="lazy" />
+<figcaption>ワシントン州パテロスで栽培された有機リンゴ。<span class="credit">Christopher Thomas, <a href="https://commons.wikimedia.org/wiki/File:Organic_Apples_Pateros_WA_cropped.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Strengthening Organic Enforcement Rule（2024年）
 
 USDAは2023年1月19日にStrengthening Organic Enforcement（SOE）最終規則を公表し、2024年3月19日までに完全遵守が求められた。この規則はNOP創設以来最も重要な有機規制の改訂であり、有機サプライチェーンで特定された不正の脆弱性に対処する：
@@ -87,6 +98,11 @@ USDAは2023年1月19日にStrengthening Organic Enforcement（SOE）最終規則
 - **サプライチェーンの追跡可能性：** サプライチェーン内のすべての認証事業者は、農場から最終販売までの有機性を検証するのに十分な記録を維持しなければならない。
 - **抜き打ち検査：** 認証機関は認証事業者の少なくとも5パーセントに対し年次抜き打ち検査を実施しなければならない。
 - **不正調査権限：** 不正な有機表示を行う非認証事業体に対するNOPの調査および執行措置の権限が強化された。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/06/Organic_cattle_in_Ohio%2C_United_States.jpg" alt="オハイオ州の農場で放牧される有機牛" loading="lazy" />
+<figcaption>オハイオ州の認証農場の有機牛。USDAオーガニック認証は作物だけでなく家畜にも及ぶ。<span class="credit">U.S. Department of Agriculture, <a href="https://commons.wikimedia.org/wiki/File:Organic_cattle_in_Ohio,_United_States.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 罰則
 
@@ -135,6 +151,11 @@ OFPAはNOP基準を満たさない製品を有機として故意に販売また�
 ### 市場の状況
 
 ドイツはヨーロッパ最大の有機市場を有し、2023年の小売売上高は150億ユーロを超えている。ドイツ連邦政府の農業政策戦略は、2024年の農地の約14パーセントから2030年までに有機農業30パーセントを目標としている。この目標はCAP戦略計画を通じて支援されており、有機への転換および維持のための面積ベースの支払いを提供している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Share_of_arable_land_which_is_organic%2C_2022.png/1280px-Share_of_arable_land_which_is_organic%2C_2022.png" alt="2022年の有機農地の割合を示す世界地図" loading="lazy" />
+<figcaption>2022年の国別耕地に占める有機農地の割合(Our World in Data)。<span class="credit">Our World in Data, <a href="https://commons.wikimedia.org/wiki/File:Share_of_arable_land_which_is_organic,_2022.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## ECHR / EU
 

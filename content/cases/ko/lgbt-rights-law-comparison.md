@@ -4,7 +4,8 @@ name: "LGBT 권리: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["헌법", "인권법", "평등법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Seoul_Queer_Pride_Parade_2019%2C_Gwanghwamun_Plaza.jpg/1280px-Seoul_Queer_Pride_Parade_2019%2C_Gwanghwamun_Plaza.jpg"
+imageCredit: "Gaberoonie, <a href=\"https://commons.wikimedia.org/wiki/File:Seoul_Queer_Pride_Parade_2019,_Gwanghwamun_Plaza.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/LGBT_rights_by_country_or_territory"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ LGBT 권리 -- 레즈비언, 게이, 양성애자, 트랜스젠더 개인에게 
 
 **Lawrence v. Texas, 539 U.S. 558 (2003):** 연방대법원은 텍사스주의 소도미법을 위헌으로 판결하며, 수정헌법 제14조의 적법절차 조항에 의해 보호되는 자유의 이익이 성인 간 합의에 의한 친밀한 행위에 대한 권리를 포함한다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Jim_Obergefell.jpg" alt="오버거펠 대 호지스(2015) 사건의 대표 원고 짐 오버거펠" loading="lazy" />
+<figcaption>오버거펠 대 호지스(2015) 사건의 대표 원고 짐 오버거펠.<span class="credit">Elvert Barnes, <a href="https://commons.wikimedia.org/wiki/File:Jim_Obergefell.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **Obergefell v. Hodges, 576 U.S. 644 (2015):** 동성 결혼에 대한 헌법적 권리를 확립하였다.
 
 **Bostock v. Clayton County, 590 U.S. 644 (2020):** Title VII의 "성별을 이유로 한" 차별 금지가 성적 지향 및 트랜스젠더 지위에 기반한 차별을 포함한다고 판시하여 연방 차원의 고용 보호를 확립하였다.
@@ -83,6 +89,11 @@ LGBT 권리 -- 레즈비언, 게이, 양성애자, 트랜스젠더 개인에게 
 
 **형법 제175조:** 독일의 남성 동성애 범죄화는 1871년 독일 제국 형성 시 형법 제175조로 거슬러 올라간다. 이 조항은 1935년 나치 정권 하에서 대폭 강화되었으며, 1969년 21세 이상 성인 간의 합의된 동성 행위가 비범죄화될 때까지 연방공화국에서 유지되었다. 동의 연령은 1994년 제175조의 공식적 폐지와 함께 이성간 행위와 동일한 14세로 균등화되었다. 2002년 연방의회는 제175조에 의한 동성애자 박해에 대해 공식적으로 사과하는 결의안을 통과시켰다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Christopher_Street_Day_Berlin_2019_316.jpg/1280px-Christopher_Street_Day_Berlin_2019_316.jpg" alt="2019년 베를린 크리스토퍼 스트리트 데이 퍼레이드" loading="lazy" />
+<figcaption>2019년 베를린 크리스토퍼 스트리트 데이 퍼레이드.<span class="credit">C.Suthorn, <a href="https://commons.wikimedia.org/wiki/File:Christopher_Street_Day_Berlin_2019_316.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **결혼 평등 (2017):** 동성 결혼은 2017년 10월 1일부터 공동 입양을 포함한 완전한 평등한 권리와 함께 합법화되었다.
 
 ### 자기결정법 (Selbstbestimmungsgesetz, SBGG, 2024)
@@ -105,6 +116,11 @@ SBGG의 주요 조항:
 ### 유럽인권재판소 판례법
 
 **Dudgeon v. United Kingdom (Application No. 7525/76, 1981):** 법원의 첫 번째 LGBT 권리 사건으로, 북아일랜드의 합의된 남성 간 동성 행위의 범죄화가 제8조(사생활 존중에 대한 권리)를 위반한다고 판결하였다. 이 결정은 사실상 모든 유럽평의회 회원국에 동성애 비범죄화를 요구하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁" loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Lustig-Prean and Beckett v. United Kingdom (Application Nos. 31417/96, 32377/96, 1999):** 동성애를 이유로 한 영국 군 구성원에 대한 조사 및 제대가 제8조를 위반한다고 판결하였다.
 

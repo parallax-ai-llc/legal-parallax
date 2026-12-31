@@ -4,7 +4,8 @@ name: "Statelessness: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Immigration Law", "Human Rights Law", "International Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Reiseausweis_Staatenlose1.jpg"
+imageCredit: "German government, <a href=\"https://commons.wikimedia.org/wiki/File:Reiseausweis_Staatenlose1.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Statelessness"
 lastUpdated: "2026-03-11"
@@ -142,6 +143,11 @@ Under the 1954 Convention and German implementing legislation, recognized statel
 - Minimum rights: personal status (Art. 12), movable and immovable property (Art. 13), gainful employment (Arts. 17-19), welfare (Arts. 20-24), identity papers (Art. 27), travel documents (Art. 28)
 - 96 states parties as of 2025
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg. Kurić and Others v. Slovenia (2012) concerned &quot;the Erased,&quot; residents struck from Slovenia's register after independence." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg. Kurić and Others v. Slovenia (2012) concerned "the Erased," residents struck from Slovenia's register after independence.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **1961 Convention on the Reduction of Statelessness:**
 - Birth in territory: states must grant nationality to persons born in their territory who would otherwise be stateless (Art. 1)
 - Foundlings: presumption of birth in territory (Art. 2)
@@ -185,6 +191,11 @@ The Council of Europe has been active in addressing statelessness:
 
 The most effective prevention mechanism is unconditional jus soli (United States), which eliminates statelessness at birth for all persons born in the territory. Germany's combined approach (constitutional prohibition on deprivation + targeted jus soli for otherwise stateless children) is the next most comprehensive. South Korea's limited provisions leave significant gaps.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Kutupalong_Refugee_Camp_%28John_Owens-VOA%29.jpg/1280px-Kutupalong_Refugee_Camp_%28John_Owens-VOA%29.jpg" alt="Kutupalong refugee camp in Bangladesh, home to stateless Rohingya from Myanmar." loading="lazy" />
+<figcaption>Kutupalong refugee camp in Bangladesh, home to stateless Rohingya from Myanmar.<span class="credit">John Owens (VOA), <a href="https://commons.wikimedia.org/wiki/File:Kutupalong_Refugee_Camp_(John_Owens-VOA).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Determination Procedures
 
 - **Germany:** Formal SDP since 2024 (most developed among the four)
@@ -199,6 +210,11 @@ Once identified, stateless persons receive varying levels of protection:
 - **United States:** Limited; no specific immigration status for stateless persons
 - **South Korea:** Minimal; treated under general immigration law
 - **EU/ECHR:** Supranational floor of rights through Convention and Charter obligations
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/UNHCR-geneveNov2013.jpg/1280px-UNHCR-geneveNov2013.jpg" alt="UNHCR headquarters in Geneva; the agency leads the #IBelong campaign to end statelessness." loading="lazy" />
+<figcaption>UNHCR headquarters in Geneva; the agency leads the #IBelong campaign to end statelessness.<span class="credit">Milliped, <a href="https://commons.wikimedia.org/wiki/File:UNHCR-geneveNov2013.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Root Causes
 

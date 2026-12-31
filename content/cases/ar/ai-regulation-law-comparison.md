@@ -4,7 +4,8 @@ name: "تنظيم الذكاء الاصطناعي: مقارنة عبر الول�
 date: "2025-02-25"
 nationality: "عالمي"
 occupation: ["تحليل قانوني", "القانون الجنائي", "قانون مقارن"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg"
+imageCredit: "Diliff, <a href=\"https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Regulation_of_artificial_intelligence"
 lastUpdated: "2026-03-11"
@@ -43,6 +44,11 @@ lastUpdated: "2026-03-11"
 
 يعكس القانون فلسفة تنظيمية "خفيفة اللمس" تُعطي الأولوية لتعزيز الابتكار إلى جانب إدارة المخاطر. على خلاف قانون الذكاء الاصطناعي الأوروبي، لا يُنشئ قانون كوريا الجنوبية قائمة بممارسات الذكاء الاصطناعي المحظورة. وينطبق القانون على الكيانات الأجنبية التي تؤثر أنشطتها على الأفراد في كوريا الجنوبية.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="مبنى الجمعية الوطنية في يويدو بسيول." loading="lazy" />
+<figcaption>مبنى الجمعية الوطنية في يويدو بسيول.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### القضايا البارزة
 
 - **جدل روبوت المحادثة Lee Luda (2021):** غُرّمت Scatter Lab بمبلغ 103 مليون وون لتدريب الروبوت على محادثات KakaoTalk الشخصية دون موافقة.
@@ -54,6 +60,11 @@ lastUpdated: "2026-03-11"
 ### الإطار الفيدرالي
 
 لا تمتلك الولايات المتحدة تشريعاً فيدرالياً شاملاً للذكاء الاصطناعي. المشهد التنظيمي يتشكل من:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="مبنى الكابيتول مقر الكونغرس الأمريكي في واشنطن العاصمة." loading="lazy" />
+<figcaption>مبنى الكابيتول مقر الكونغرس الأمريكي في واشنطن العاصمة.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 - **الأمر التنفيذي 14110 (30 أكتوبر 2023):** وجّه الوكالات الفيدرالية لتطوير معايير سلامة الذكاء الاصطناعي. أُلغيت أجزاء كبيرة منه بالأمر التنفيذي 14179 للرئيس ترامب (20 يناير 2025).
 - **إطار إدارة مخاطر الذكاء الاصطناعي لـ NIST (AI RMF 1.0, يناير 2023):** إطار طوعي لإدارة مخاطر الذكاء الاصطناعي.
@@ -84,6 +95,11 @@ lastUpdated: "2026-03-11"
 
 عيّنت ألمانيا الوكالة الاتحادية للشبكات (Bundesnetzagentur, BNetzA) كسلطة إشرافية وطنية رئيسية على الذكاء الاصطناعي.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="مبنى الرايخستاغ في برلين، مقر البوندستاغ الألماني." loading="lazy" />
+<figcaption>مبنى الرايخستاغ في برلين، مقر البوندستاغ الألماني.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### القضايا البارزة
 
 - **قرار Clearview AI (هامبورغ DPA, 2023):** غُرّمت Clearview AI بمبلغ 5.1 مليون يورو لمعالجة البيانات البيومترية لمواطنين ألمان بشكل غير قانوني.
@@ -107,6 +123,11 @@ lastUpdated: "2026-03-11"
 - **Bărbulescu v. Romania (الدائرة الكبرى, 2017):** أرست أن مراقبة أصحاب العمل للاتصالات الإلكترونية للموظفين يجب أن تمتثل للمادة 8.
 
 اعتمد مجلس أوروبا أيضاً الاتفاقية الإطارية بشأن الذكاء الاصطناعي وحقوق الإنسان والديمقراطية وسيادة القانون (CETS No. 225) في 17 مايو 2024، أول معاهدة دولية ملزمة بشأن الذكاء الاصطناعي.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="مبنى بيرلايمونت في بروكسل، مقر المفوضية الأوروبية." loading="lazy" />
+<figcaption>مبنى بيرلايمونت في بروكسل، مقر المفوضية الأوروبية.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### التزامات الدول الأعضاء
 

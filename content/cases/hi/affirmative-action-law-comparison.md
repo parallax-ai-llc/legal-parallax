@@ -4,7 +4,8 @@ name: "सकारात्मक कार्रवाई: एक अंतर
 date: "2026-03-11"
 nationality: "तुलनात्मक"
 occupation: ["संवैधानिक कानून", "समानता कानून", "रोजगार कानून"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Students_for_Fair_Admissions_Rally.jpg/1280px-Students_for_Fair_Admissions_Rally.jpg"
+imageCredit: "Whoisjohngalt, <a href=\"https://commons.wikimedia.org/wiki/File:Students_for_Fair_Admissions_Rally.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Affirmative_action"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### कानूनी ढांचा
 
 दक्षिण कोरिया के सकारात्मक कार्रवाई कार्यक्रम जाति या जातीयता के बजाय नुकसान की विशिष्ट श्रेणियों के आसपास संरचित हैं, जो देश की सापेक्ष जातीय सजातीयता को दर्शाता है।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="सियोल के योइदो में नेशनल असेंबली भवन।" loading="lazy" />
+<figcaption>सियोल के योइदो में नेशनल असेंबली भवन।<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### विकलांगता रोजगार कोटा (장애인 의무고용)
 
@@ -57,6 +63,11 @@ Equal Employment Opportunity Act (남녀고용평등과 일·가정 양립 지�
 
 चौदहवें संशोधन का समान सुरक्षा खंड आवश्यक है कि जाति पर आधारित सरकारी वर्गीकरण कड़ी जांच को संतुष्ट करें: उन्हें एक बाध्यकारी सरकारी हित की सेवा के लिए संकीर्ण रूप से तैयार होना चाहिए।
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="वाशिंगटन डी.सी. में अमेरिकी सर्वोच्च न्यायालय का भवन।" loading="lazy" />
+<figcaption>वाशिंगटन डी.सी. में अमेरिकी सर्वोच्च न्यायालय का भवन।<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Students for Fair Admissions v. Harvard, 600 U.S. 181 (2023)
 
 सर्वोच्च न्यायालय के 6-3 निर्णय ने माना कि Harvard College और University of North Carolina के जाति-सचेत प्रवेश कार्यक्रमों ने समान सुरक्षा खंड का उल्लंघन किया। निर्णय ने प्रभावी रूप से अमेरिकी उच्च शिक्षा में जाति-सचेत प्रवेश को समाप्त कर दिया।
@@ -70,6 +81,11 @@ Equal Employment Opportunity Act (남녀고용평등과 일·가정 양립 지�
 ### कानूनी ढांचा
 
 मूल कानून का अनुच्छेद 3(2) प्रावधान करता है: "पुरुष और महिलाओं के समान अधिकार होंगे। राज्य महिलाओं और पुरुषों के लिए समान अधिकारों के वास्तविक कार्यान्वयन को बढ़ावा देगा और अब मौजूद नुकसानों को दूर करने के लिए कदम उठाएगा।" 1994 में दूसरा वाक्य जोड़ने के लिए संशोधित, यह प्रावधान लिंग-आधारित सकारात्मक कार्रवाई के लिए एक स्पष्ट संवैधानिक आधार प्रदान करता है।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="बर्लिन में राइखस्टाग भवन, जर्मन बुंडेस्टाग का स्थान।" loading="lazy" />
+<figcaption>बर्लिन में राइखस्टाग भवन, जर्मन बुंडेस्टाग का स्थान।<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### कॉर्पोरेट प्रशासन में लिंग कोटा
 
@@ -86,6 +102,11 @@ Social Code Book IX (Sozialgesetzbuch IX, SGB IX) 20 या अधिक कर�
 ### EU कानूनी ढांचा
 
 अनुच्छेद 157(4) TFEU प्रावधान करता है: "कार्य जीवन में पुरुषों और महिलाओं के बीच व्यवहार में पूर्ण समानता सुनिश्चित करने की दृष्टि से, समान व्यवहार का सिद्धांत किसी भी सदस्य राज्य को कम प्रतिनिधित्व वाले लिंग के लिए विशिष्ट लाभ प्रदान करने वाले उपायों को बनाए रखने या अपनाने से नहीं रोकेगा।"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="लक्ज़मबर्ग में यूरोपीय संघ का न्यायालय।" loading="lazy" />
+<figcaption>लक्ज़मबर्ग में यूरोपीय संघ का न्यायालय।<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### CJEU सकारात्मक कार्रवाई न्यायशास्त्र
 

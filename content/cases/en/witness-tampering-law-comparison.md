@@ -4,7 +4,8 @@ name: "Witness Tampering: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Court Procedure", "Judicial Integrity"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG"
+imageCredit: "Adrian Grycuk, <a href=\"https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en\">CC BY-SA 3.0 pl</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Witness_tampering"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ South Korea enacted the Act on Protection of Specific Crime Informants (특정�
 
 **Ex-Spy Chief Martial Law Case (2025-2026):** In proceedings related to allegations of martial law involvement, former intelligence officials faced arrest hearings where witness intimidation and evidence destruction were among the charges considered. The case underscored the intersection of national security and witness protection in politically sensitive prosecutions.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea in Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea, the final instance for perjury, subornation and evidence destruction cases under the Criminal Act.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Legal Framework
@@ -90,6 +96,11 @@ The statute establishes a graduated penalty structure based on the severity of t
 
 **United States v. Tyler (3rd Circuit):** Affirmed that the government is not required to prove that a federal investigation was in progress at the time the defendant committed a witness-tampering offense, further reinforcing the preventive function of section 1512.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="United States Supreme Court Building" loading="lazy" />
+<figcaption>The U.S. Supreme Court, which unanimously overturned Arthur Andersen’s obstruction conviction in 2005.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Witness Security Program (WITSEC)
 
 Established by the Organized Crime Control Act of 1970 and administered by the U.S. Marshals Service, WITSEC provides comprehensive protection for witnesses who face threats of retaliation. The program includes identity changes, relocation, housing assistance, medical care, and employment support. As of recent reports, more than 19,000 witnesses and family members have been protected under the program since its inception. WITSEC has been particularly important in organized crime and terrorism prosecutions.
@@ -99,6 +110,11 @@ Established by the Organized Crime Control Act of 1970 and administered by the U
 ### Legal Framework
 
 German law addresses witness tampering through several provisions of the Criminal Code (Strafgesetzbuch, StGB) rather than a single dedicated statute. The relevant provisions fall within Chapter 10 (False Unsworn Testimony and Perjury) and Chapter 21 (Obstruction of Punishment).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Karlsruhe_BGH_2.jpg/1280px-Karlsruhe_BGH_2.jpg" alt="Federal Court of Justice (Bundesgerichtshof) in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Court of Justice (BGH) in Karlsruhe, the highest court for criminal appeals involving obstruction of justice and false testimony.<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_BGH_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### Section 258: Obstruction of Justice (Strafvereitelung)
 
@@ -157,6 +173,11 @@ Article 6 of the Convention guarantees the right to a fair trial, which the Euro
 **Schatschaschwili v. Germany (2015, Grand Chamber):** The Court further developed the Al-Khawaja framework, clarifying that courts must assess: (1) whether there was a good reason for the non-attendance of the witness; (2) whether the evidence of the absent witness was the sole or decisive basis for the conviction; and (3) whether there were sufficient counterbalancing factors to compensate for the handicaps under which the defence laboured.
 
 **Kaste and Mathisen v. Norway (2006):** The Court found a violation of Article 6 where anonymous witness testimony was used without adequate counterbalancing safeguards, reinforcing that witness protection measures must not disproportionately infringe on defence rights.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights building in Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights, which set the tests for anonymous and absent witnesses in Doorson, Al-Khawaja and Schatschaschwili.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU Directive 2012/29/EU: Victims' Rights Directive
 

@@ -4,7 +4,8 @@ name: "소액사건 재판: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["민사소송법", "사법접근성", "소비자보호"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg/1280px-Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg"
+imageCredit: "Joe Gratz, <a href=\"https://commons.wikimedia.org/wiki/File:Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Small_claims_court"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 대한민국의 소액사건 절차는 1973년 2월 24일 제정되고 2017년에 관할 한도를 인상하기 위해 가장 최근에 개정된 소액사건심판법에 의해 규율된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원. 3천만 원 이하 사건은 지방법원·시군법원에서 「소액사건심판법」의 간이 절차를 따른다." loading="lazy" />
+<figcaption>서울 서초동의 대법원. 3천만 원 이하 사건은 지방법원·시군법원에서 「소액사건심판법」의 간이 절차를 따른다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **제2조 (적용범위):** 본 법은 분쟁금액이 대법원규칙으로 정하는 금액을 초과하지 않는 민사사건에 적용된다. 대법원규칙으로 설정된 현행 한도는 3,000만 원(약 22,500달러)이다.
 
@@ -107,6 +113,11 @@ lastUpdated: "2026-03-11"
 
 독일은 별도의 소액사건 재판소를 두지 않고, 간소화된 절차 규정에 따라 일반 구법원(Amtsgerichte)에서 소액 분쟁을 처리한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Amtsgericht_V%C3%B6lklingen_01.jpg/1280px-Amtsgericht_V%C3%B6lklingen_01.jpg" alt="푈클링겐 구법원(Amtsgericht). 600유로 이하 청구는 민사소송법 제495a조의 간이 절차로 처리될 수 있다." loading="lazy" />
+<figcaption>푈클링겐 구법원(Amtsgericht). 600유로 이하 청구는 민사소송법 제495a조의 간이 절차로 처리될 수 있다.<span class="credit">Flocci Nivis, <a href="https://commons.wikimedia.org/wiki/File:Amtsgericht_V%C3%B6lklingen_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **GVG 제23조 (구법원 관할):** 구법원은 소송목적의 가액이 5,000유로를 초과하지 않는 민사분쟁에 대한 관할권을 가진다. 사건은 단독판사(Einzelrichter)가 심리한다.
 
 **ZPO 제495a조 (간이절차 / Vereinfachtes Verfahren):** 소송목적의 가액이 600유로를 초과하지 않는 분쟁의 경우, 법원은 구술변론 없는 서면 절차를 포함하여 적절하다고 판단하는 절차에 따라 분쟁을 판단할 수 있다. 당사자가 요청하는 경우 법원은 재량으로 구술변론 기일을 지정할 수 있다. 이 규정은 1991년 소액 분쟁의 해결을 용이하게 하기 위해 도입되었다.
@@ -141,6 +152,11 @@ lastUpdated: "2026-03-11"
 ### 유럽 소액사건 절차 (ESCP)
 
 Regulation (EC) No. 861/2007(Regulation (EU) 2015/2421로 개정)은 EU 역내 국경 간 소액사건을 위한 통일된 절차를 수립한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="유럽 소액청구절차(규칙 861/2007)를 제안한 유럽연합 집행위원회의 베를레몽 빌딩." loading="lazy" />
+<figcaption>유럽 소액청구절차(규칙 861/2007)를 제안한 유럽연합 집행위원회의 베를레몽 빌딩.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **적용범위 (제2조):** ESCP는 청구의 가액이 5,000유로를 초과하지 않는 국경 간 민사 및 상사 사건에 적용되며(2015년 개정으로 2,000유로에서 상향), 세무, 관세 또는 행정 사건 및 특정 배제 영역(자연인의 지위, 부부재산, 도산, 사회보장, 고용, 부동산 임대)은 제외된다.
 

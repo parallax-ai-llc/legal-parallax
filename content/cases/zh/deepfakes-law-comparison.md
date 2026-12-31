@@ -4,7 +4,8 @@ name: "深度伪造：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["科技法", "数字权利", "内容规制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/DigiDoug_DeepFake_at_TED2019.jpg/1280px-DigiDoug_DeepFake_at_TED2019.jpg"
+imageCredit: "Steve Jurvetson, <a href=\"https://commons.wikimedia.org/wiki/File:DigiDoug_DeepFake_at_TED2019.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deepfake"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ lastUpdated: "2026-03-11"
 **立法回应：** 国会（국회）快速推进修正案，加重深度伪造犯罪处罚，扩大性剥削定义以明确涵盖AI生成内容，并对平台运营商和互联网服务提供商施加强制报告义务。
 
 **平台问责：** 韩国当局向Telegram施压要求配合调查，并威胁限制该平台在韩国的运营。韩国放送通信审议委员会（방송통신심의위원회）下令封锁深度伪造传播渠道。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Korean_National_Police_Agency_Building01.jpg/1280px-Korean_National_Police_Agency_Building01.jpg" alt="位于首尔的韩国警察厅总部" loading="lazy" />
+<figcaption>位于首尔的韩国警察厅总部<span class="credit">User:G43, <a href="https://commons.wikimedia.org/wiki/File:Korean_National_Police_Agency_Building01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### "N号房"案件遗产
 
@@ -125,6 +131,11 @@ AI Act主要通过透明度要求应对深度伪造：
 
 **第50条第4款：** 专门针对深度伪造，要求部署生成或篡改图像、音频或视频内容的AI系统（构成"深度伪造"）的部署者披露内容已被人工生成或篡改。为执法目的且披露会损害正在进行的调查的情况可获豁免。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Hemicycle_of_the_European_Parliament%2C_Strasbourg_2023_002.jpg/1280px-Hemicycle_of_the_European_Parliament%2C_Strasbourg_2023_002.jpg" alt="2024年通过含深度伪造标注义务的《人工智能法》的欧洲议会" loading="lazy" />
+<figcaption>2024年通过含深度伪造标注义务的《人工智能法》的欧洲议会<span class="credit">Sebastian Wallroth, <a href="https://commons.wikimedia.org/wiki/File:Hemicycle_of_the_European_Parliament,_Strasbourg_2023_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### EU Directive 2024/1385（针对妇女暴力行为）
 
 Directive 2024/1385于2024年5月14日通过，明确将未经同意制作和分享亲密图像（包括AI生成或篡改的内容）定为犯罪。成员国必须确保未经同意制作、篡改和传播亲密图像构成犯罪，可处至少一年监禁。该指令专门针对包括深度伪造色情内容在内的技术辅助虐待行为。
@@ -158,6 +169,11 @@ ECHR关于肖像权和隐私的判例法为深度伪造相关索赔提供了框�
 ### 定义挑战
 
 所有司法管辖区都面临以技术精确且具有前瞻性的方式定义深度伪造的困难。韩国针对"伪造图像"（허위영상물）的方式较为宽泛，但可能无法涵盖所有合成媒体形式。美国的方式因州而异。AI Act对AI系统生成的"合成"内容的表述是技术中立的，但需要随着AI能力的发展持续解释。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/98/Pope_Francis_in_puffy_winter_jacket.jpg" alt="2023年广泛传播并被大量误认为真实照片的教皇方济各身穿白色羽绒服的AI生成图像" loading="lazy" />
+<figcaption>2023年广泛传播并被大量误认为真实照片的教皇方济各身穿白色羽绒服的AI生成图像<span class="credit">Midjourney, <a href="https://commons.wikimedia.org/wiki/File:Pope_Francis_in_puffy_winter_jacket.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 平台问责
 

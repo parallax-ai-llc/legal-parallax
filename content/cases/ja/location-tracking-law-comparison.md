@@ -4,7 +4,8 @@ name: "位置情報追跡：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["プライバシー法", "刑事訴訟法", "テクノロジー法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/GPS_Satellite_NASA_art-iif.jpg"
+imageCredit: "NASA, <a href=\"https://commons.wikimedia.org/wiki/File:GPS_Satellite_NASA_art-iif.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Location_tracking"
 lastUpdated: "2026-03-11"
@@ -49,11 +50,21 @@ lastUpdated: "2026-03-11"
 
 **憲法裁判所決定 2016Hun-Ma263（2018年）：** 裁判所は、基地局データを通じた容疑者のリアルタイム位置追跡はプライバシーの権利（第17条）および移動の自由に対する重大な侵害に該当し、令状相当の司法的許可を要すると判示した。この決定は法定の枠組みを超えて手続的保護を強化した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="ソウルの韓国憲法裁判所庁舎" loading="lazy" />
+<figcaption>ソウルの韓国憲法裁判所庁舎。<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **憲法裁判所決定 2012Hun-Ma191（2014年）：** 裁判所は通信事業者による位置データの保持を扱い、適切な正当化および保護措置なしの長期保持は情報自己決定権（개인정보자기결정권）を侵害し得ると判示した。
 
 ### GPS足首装着型監視
 
 韓国の電子装置装着等に関する法律（전자장치 부착 등에 관한 법률）は、性犯罪で有罪判決を受けた者および一定の暴力犯罪者に対するGPS足首装着型ブレスレットの監視を許可している。憲法裁判所は決定2012Hun-Ba258（2016年）で電子監視の合憲性を支持し、この制度は再犯防止および公共の安全の保護という切実な利益に資し、期間と条件に関する比例性の制約に服すると認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Ankle_monitor_for_electronic_tagging.jpg/1280px-Ankle_monitor_for_electronic_tagging.jpg" alt="犯罪者の位置監督に用いられる電子足輪" loading="lazy" />
+<figcaption>犯罪者の位置監督に用いられる電子足輪。<span class="credit">Whoisjohngalt, <a href="https://commons.wikimedia.org/wiki/File:Ankle_monitor_for_electronic_tagging.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 罰則
 
@@ -69,6 +80,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 **United States v. Jones, 565 U.S. 400 (2012)：** 最高裁は全員一致で、28日間にわたる容疑者の車両へのGPS追跡装置の設置と使用が修正第4条に基づく「捜索」に該当すると判示した。Scalia判事の多数意見は物理的侵入理論（政府が情報を取得するために私有財産を物理的に占有した）に依拠した。Alito判事の補足意見（3名の判事が参加）はプライバシーの合理的期待テストを適用し、物理的侵入がなくても長期のGPS監視はプライバシーの期待に反すると主張した。Sotomayor判事の補足意見は、第三者法理がデジタル時代において再考を要する可能性を示唆した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Mobile_phone_mast.jpg/1280px-Mobile_phone_mast.jpg" alt="携帯電話の基地局。カーペンター対合衆国判決(2018年)は過去の基地局位置記録の取得に令状を要求する" loading="lazy" />
+<figcaption>携帯電話の基地局。カーペンター対合衆国判決(2018年)は過去の基地局位置記録の取得に令状を要求する。<span class="credit">Diacius, <a href="https://commons.wikimedia.org/wiki/File:Mobile_phone_mast.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Carpenter v. United States, 585 U.S. 296 (2018)：** 裁判所は5対4で、政府が無線通信事業者から127日間の過去のCSLIを取得することは、相当な理由に基づく令状を要する修正第4条の捜索に該当すると判示した。Roberts首席判事の多数意見は、個人は「CSLIを通じて記録された自身の物理的移動の記録においてプライバシーの正当な期待を維持する」と述べた。この判決はいくつかの例外を切り出した：（1）リアルタイムCSLIは扱わない；（2）「従来型の」監視技術には適用されない；（3）国家安全保障または外交の文脈には及ばない；（4）包括的な位置記録の遡及的収集にのみ適用される。
 
@@ -104,6 +120,11 @@ lastUpdated: "2026-03-11"
 
 **BVerfGE 125, 260（2010年）――データ保持決定：** 連邦憲法裁判所は、位置データを含む電気通信データの包括的保持に関するドイツのEUデータ保持指令の実施を無効とし、基本法第10条（通信の秘密）および第2条1項・第1条1項（情報自己決定権）に違反するとした。裁判所は、データ保持それ自体は違憲ではないが、データの安全性、アクセス目的の制限、司法的許可、透明性、および濫用に対する実効的な制裁を含む厳格な保護措置を要すると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="BKA法判決(2016年)で位置追跡を審査したカールスルーエの連邦憲法裁判所" loading="lazy" />
+<figcaption>BKA法判決(2016年)で位置追跡を審査したカールスルーエの連邦憲法裁判所。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **BVerfGE 141, 220（2016年）――BKA法決定：** 裁判所は連邦刑事警察局（Bundeskriminalamt）による位置追跡を扱い、GPS監視措置は具体的な法定の根拠に基づき、司法的許可に服し、期間が限定され、通知義務に服さなければならないと判示した。
 
 ### GDPRの適用
@@ -124,6 +145,11 @@ lastUpdated: "2026-03-11"
 
 **Uzun v. Germany (Application No. 35623/05, September 2, 2010)：** 裁判所はドイツ当局によるGPS監視を扱い、第8条違反はないと認定した。裁判所は、公共空間における容疑者の車の移動に対するGPS監視は第8条1項への干渉に該当するが、第8条2項の下で正当化されると判示した。すなわち、StPOの一般規定に基づき「法律に従って」おり、国家安全保障および犯罪防止の正当な目的を追求し、捜査対象犯罪の深刻さおよび適用された比例性の保護措置に鑑み「民主的社会において必要」であるとした。裁判所はGPS追跡をより侵害的な監視手段（盗聴）と区別し、より低いレベルの保護を与えつつも、法的根拠と比例性を要求した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Ben Faiza v. France (Application No. 31446/12, February 8, 2018)：** 裁判所は、フランス当局が特定の法的枠組みなくして通信事業者からリアルタイムのジオロケーションデータを取得した事案で第8条違反を認定した。裁判所は、当時のフランス法がリアルタイム位置監視のための十分に明確かつ詳細な法的根拠（手続的保護措置、期間制限、監視メカニズムを含む）を欠いていたため、干渉は「法律に従って」いなかったと判示した。
 
 ### eプライバシー指令2002/58/EC
@@ -133,6 +159,11 @@ lastUpdated: "2026-03-11"
 ### CJEUのデータ保持と位置データ
 
 **La Quadrature du Net（2020年）：** CJEUは、位置データの一般的かつ無差別的な保持はEU法と両立しないと判示した。ただし、国家安全保障に対する脅威を提示する人物、または犯罪率が高い特定の地理的区域について、標的を絞った位置データの保持は許容される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。<span class="credit">Cédric Puisney from Brussels, Belgium, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **SpaceNet（Joined Cases C-793/19 and C-794/19, September 20, 2022）：** 裁判所はTKGに基づくドイツのデータ保持規定を無効とし、基地局位置データの限定的な保持（4週間）であっても基本的権利に対する重大な干渉に該当し、一般的かつ無差別的な方法で課すことはできないことを確認した。
 

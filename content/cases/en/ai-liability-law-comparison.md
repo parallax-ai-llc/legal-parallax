@@ -4,7 +4,8 @@ name: "AI Liability: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Technology Law", "Tort Law", "Product Safety Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg"
+imageCredit: "BalticServers.com, <a href=\"https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Artificial_intelligence"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ South Korea's major AI developers include Samsung (Samsung AI Center), Naver (Hy
 
 The United States relies on existing tort law frameworks for AI liability, with no comprehensive federal AI liability statute.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Tesla_Autopilot_cameras.jpg/1280px-Tesla_Autopilot_cameras.jpg" alt="Autopilot cameras on a Tesla vehicle; crashes involving driver-assistance systems have produced some of the first AI liability suits in the U.S." loading="lazy" />
+<figcaption>Autopilot cameras on a Tesla vehicle; crashes involving driver-assistance systems have produced some of the first AI liability suits in the U.S.<span class="credit">Votpuske, <a href="https://commons.wikimedia.org/wiki/File:Tesla_Autopilot_cameras.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Product Liability:** AI systems may be subject to strict product liability under the Restatement (Third) of Torts: Products Liability (1998). Section 2 establishes three categories of product defect: manufacturing defect, design defect, and inadequate instructions or warnings. The application to software has been debated:
 
 - **Software as Product:** In Saloomey v. Jeppesen & Co., 707 F.2d 671 (2d Cir. 1983), the court applied product liability to aeronautical charts, suggesting that information products may be treated as products for liability purposes.
@@ -83,6 +89,11 @@ Colorado's SB 24-205 (2024) enacted the first comprehensive state AI regulation 
 ### Legal Framework
 
 Germany's AI liability framework operates within the comprehensive EU regulatory architecture while maintaining domestic liability provisions.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="The Federal Court of Justice (Bundesgerichtshof), Germany’s highest civil and criminal court, in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof), Germany’s highest civil and criminal court, in Karlsruhe.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **EU AI Act (Regulation (EU) 2024/1689):** The AI Act, which entered into force on August 1, 2024, with staggered application dates through August 2027, establishes the world's first comprehensive risk-based AI regulatory framework. While not directly creating a liability regime, the AI Act establishes obligations whose breach may support liability claims:
 
@@ -115,6 +126,11 @@ Germany's AI liability framework operates within the comprehensive EU regulatory
 While the AI Act is primarily a regulatory rather than liability statute, its obligations create important implications for civil liability:
 
 **Compliance as Standard of Care:** An AI provider's compliance or non-compliance with AI Act obligations (risk management, data governance, transparency, human oversight) may influence tort liability determinations. Non-compliance with mandatory requirements is likely to be treated as evidence of fault.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="The plenary chamber of the European Parliament in Strasbourg." loading="lazy" />
+<figcaption>The plenary chamber of the European Parliament in Strasbourg.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **National Market Surveillance Authorities:** Each member state must designate market surveillance authorities (Article 70) with powers to investigate and sanction AI Act violations. Germany has designated the Bundesnetzagentur (Federal Network Agency) as the coordinating authority.
 

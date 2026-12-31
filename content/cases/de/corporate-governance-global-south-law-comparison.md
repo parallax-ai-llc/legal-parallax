@@ -4,7 +4,8 @@ name: "Corporate Governance: Rechtsvergleich des Globalen Südens"
 date: "2026-03-17"
 nationality: "Globaler Süden"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Gesellschaftsrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/31/Shanghai_Stock_Exchange_Building.jpg"
+imageCredit: "Baycrest, <a href=\"https://commons.wikimedia.org/wiki/File:Shanghai_Stock_Exchange_Building.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5\">CC BY-SA 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporate_governance"
 lastUpdated: "2026-03-17"
@@ -75,6 +76,11 @@ Der Companies Act, 2013 (der den Companies Act, 1956 ersetzt), ist eines der umf
 
 Die Securities and Exchange Board of India (SEBI) LODR (Listing Obligations and Disclosure Requirements) Regulations, 2015 erlegen börsennotierten Unternehmen zusätzliche Governance-Anforderungen auf:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Phiroze_Jeejeebhoy_Towers_Bombay_Stock_Exchange.jpg" alt="Phiroze Jeejeebhoy Towers, Sitz der Bombay Stock Exchange in Mumbai" loading="lazy" />
+<figcaption>An indischen Börsen wie der Bombay Stock Exchange notierte Gesellschaften müssen die SEBI-Verordnung über Notierungs- und Offenlegungspflichten von 2015 einhalten.<span class="credit">Appaiah, <a href="https://commons.wikimedia.org/wiki/File:Phiroze_Jeejeebhoy_Towers_Bombay_Stock_Exchange.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 - **Regulation 17**: Anforderungen an die Vorstandszusammensetzung, einschließlich mindestens sechs Direktoren für die obersten 2.000 börsennotierten Unternehmen (nach Marktkapitalisierung), wobei nicht weniger als die Hälfte unabhängige Direktoren sein müssen, wenn der Vorsitzende ein nicht-geschäftsführender Direktor ist, und zwei Drittel unabhängige Direktoren, wenn der Vorsitzende ein geschäftsführender oder Promoter-Direktor ist.
 - **Regulation 17A**: Maximale Anzahl an Direktorenposten -- eine Person kann nicht in mehr als sieben börsennotierten Unternehmen als unabhängiger Direktor dienen oder in drei börsennotierten Unternehmen, wenn sie als Vollzeit-Direktor in einem börsennotierten Unternehmen dient.
 - **Regulation 18**: Prüfungsausschuss mit mindestens zwei Dritteln unabhängiger Direktoren, einschließlich Mitgliedern mit Finanzkenntnissen und mindestens einem Mitglied mit Erfahrung in Buchhaltung oder Finanzmanagement.
@@ -92,6 +98,11 @@ Die indische Corporate-Governance-Rechtsprechung wurde durch mehrere bedeutende 
 ### Südafrika
 
 Südafrikas Corporate-Governance-Rahmen funktioniert auf einem doppelten Gleissystem: Der Companies Act 71 von 2008 (in der geänderten Fassung) bildet das gesetzliche Fundament, während der King-Bericht über Corporate Governance die Soft-Law-Prinzipien und -Praktiken liefert, die Südafrika zu einem globalen Vorreiter in der Stakeholder-Governance gemacht haben.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/35/JSE_Lted_HQ_%28Crop%29.png" alt="Exchange Square in Sandton, Sitz der Johannesburger Börse" loading="lazy" />
+<figcaption>Die Zulassungsregeln der Johannesburger Börse (JSE) verpflichten börsennotierte Gesellschaften auf den King-IV-Kodex nach dem Grundsatz &quot;apply and explain&quot;.<span class="credit">DEMETERE, <a href="https://commons.wikimedia.org/wiki/File:JSE_Lted_HQ_(Crop).png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **King IV-Bericht über Corporate Governance (2016)**:
 
@@ -121,6 +132,11 @@ Der Nigerian Code of Corporate Governance 2018, herausgegeben vom Financial Repo
 ### Brasilien
 
 Die brasilianische Corporate Governance wird durch das Aktiengesetz (Lei das Sociedades por Ações, Gesetz 6,404/1976, in der durch das Gesetz 10,303/2001 und nachfolgende Änderungen geänderten Fassung) und die CVM (Comissão de Valores Mobiliários)-Vorschriften geregelt. Das Aktiengesetz sieht vor:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/S%C3%A3o_Paulo_Stock_Exchange_Building.jpg" alt="Gebäude der Börse von São Paulo" loading="lazy" />
+<figcaption>Die Börse von São Paulo, heute B3, schuf im Jahr 2000 das Segment Novo Mercado mit dem Prinzip &quot;eine Aktie, eine Stimme&quot; und Anforderungen an unabhängige Direktoren.<span class="credit">Rockmysock at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:S%C3%A3o_Paulo_Stock_Exchange_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 - **Artikel 116**: Definiert kontrollierende Aktionäre und legt Pflichten fest, die Kontrollmacht im Interesse des Unternehmens und seiner sozialen Funktion auszuüben, mit Haftung für Schäden gegenüber Minderheitsaktionären (Artikel 117, Missbrauch der Kontrolle).
 - **Artikel 161-163**: Etabliert den Fiscal Council (Conselho Fiscal) als ein von Aktionären gewähltes Gremium (vom Vorstand getrennt) mit der Befugnis, Managementaktivitäten zu überwachen, Finanzberichte zu prüfen und Unregelmäßigkeiten zu melden. Der Fiscal Council ist obligatorisch, wenn er von Aktionären beantragt wird, die mindestens 10 % der Stimmrechtsaktien halten.
@@ -157,6 +173,11 @@ Indonesiens SOE-Sektor (BUMN) umfasst bedeutende Unternehmen wie Bank Mandiri, B
 ### Philippinen
 
 Der Revised Corporation Code (Republic Act No. 11232, 2019), der den 40 Jahre alten Corporation Code (Batas Pambansa Blg. 68, 1980) ersetzt, modernisierte die philippinische Corporate Governance:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Philippine_Stock_Exchange_Center_%28Tektite_Bldg.%29_-_Top_Shot_From_BSA_Twin_Towers_%28Ortigas_Center%2C_Pasig_City%3B_2015-05-26%29.jpg/1280px-Philippine_Stock_Exchange_Center_%28Tektite_Bldg.%29_-_Top_Shot_From_BSA_Twin_Towers_%28Ortigas_Center%2C_Pasig_City%3B_2015-05-26%29.jpg" alt="Philippine Stock Exchange Centre im Ortigas Center, Pasig City" loading="lazy" />
+<figcaption>Der Revised Corporation Code von 2019 modernisierte die Governance-Regeln für philippinische Gesellschaften, einschließlich der an der Philippine Stock Exchange notierten.<span class="credit">Patrick Roque, <a href="https://commons.wikimedia.org/wiki/File:Philippine_Stock_Exchange_Center_(Tektite_Bldg.)_-_Top_Shot_From_BSA_Twin_Towers_(Ortigas_Center,_Pasig_City%3B_2015-05-26).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **Section 22**: Führte die Ein-Personen-Gesellschaft (OPC) ein und ermöglichte einem einzelnen Aktionär die Gründung.
 - **Section 23**: Mindestens zwei unabhängige Direktoren für Unternehmen, die mit öffentlichem Interesse betraut sind (börsennotierte Unternehmen, Banken, Versicherungsgesellschaften und andere öffentlich gehaltene Unternehmen), wobei Unabhängigkeit von der SEC definiert wird.

@@ -4,7 +4,8 @@ name: "Pflegekinderwesen und außerfamiliäre Unterbringung: Rechtsvergleichende
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Familienrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Jugendamt_Dortmund.jpg/1280px-Jugendamt_Dortmund.jpg"
+imageCredit: "Lucas Kaufmann, <a href=\"https://commons.wikimedia.org/wiki/File:Jugendamt_Dortmund.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foster_care"
 lastUpdated: "2026-03-16"
@@ -77,6 +78,11 @@ Jeder Staat verwaltet sein eigenes Kinderwohlfahrtssystem, was zu erheblichen Un
 - **DeShaney v. Winnebago County, 489 U.S. 189 (1989):** Der Supreme Court entschied, dass die Due Process Clause den Staat nicht verpflichtet, ein Kind vor privater Gewalt zu schützen, selbst wenn der Staat sich der Gefahr bewusst ist. Die Entscheidung etablierte, dass das Versagen des Staates, ein Kind im elterlichen Gewahrsam zu schützen, keine verfassungsmäßigen Rechte verletzt, obwohl es die einzelstaatliche Deliktshaftung nicht ausschließt.
 - **Santosky v. Kramer, 455 U.S. 745 (1982):** Der Supreme Court entschied, dass die Due Process Clause "klare und überzeugende Beweise" für die Beendigung der elterlichen Rechte verlangt, anstatt des niedrigeren Maßstabs des "Überwiegens der Beweise". Dieser erhöhte Maßstab spiegelt das grundlegende Freiheitsinteresse der Eltern an der Fürsorge und dem Sorgerecht für ihre Kinder wider.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## Deutschland
 
 ### Rechtlicher Rahmen
@@ -106,6 +112,11 @@ Das deutsche Pflegekinderwesen ist in seinen umfassenden Rahmen der Kinder- und 
 - **BVerfG, 1 BvR 1178/14 (2019):** Das Gericht entschied, dass die Rückführung von Kindern aus der Pflege zu den leiblichen Eltern eine umfassende Bewertung des Kindeswohls erfordert, einschließlich der Bindungsbeziehungen des Kindes und des Risikos eines Schadens durch die Zerrüttung bestehender Bindungen. Das Gericht kritisierte die mechanische Anwendung des Vorrangrechts der leiblichen Eltern (Elternrecht) ohne individuelle Beurteilung.
 - **BGH, XII ZB 407/20 (2021):** Der Bundesgerichtshof stellte klar, dass Pflegeeltern befugt sind, familiengerichtliche Entscheidungen über das Kindeswohl anzufechten, und stärkte damit die verfahrensrechtliche Position von Pflegefamilien in Sorgerechtsverfahren.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Das Bundesverfassungsgericht in Karlsruhe" loading="lazy" />
+<figcaption>Das Bundesverfassungsgericht in Karlsruhe<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## EGMR / EU-Rahmen
 
 ### Konventionsartikel
@@ -124,6 +135,11 @@ Die Europäische Menschenrechtskonvention bietet die am weitesten entwickelte su
 - **Johansen v. Norwegen (EGMR, 1996, Beschwerde Nr. 17383/90):** Stellte eine Verletzung von Artikel 8 fest, wo Norwegen einer Mutter mit Blick auf eine Adoption Umgangs- und elterliche Rechte entzog. Das Gericht stellte fest, dass solche Maßnahmen nur unter "außergewöhnlichen Umständen" angewendet werden sollten und nur durch ein "übergeordnetes Erfordernis im Hinblick auf das Kindeswohl" gerechtfertigt werden können.
 - **Y.C. v. Vereinigtes Königreich (EGMR, 2012, Beschwerde Nr. 4547/10):** Das Gericht bestätigte, dass Artikel 8 von den Entscheidungsträgern, die eine Betreuungsanordnung erwägen, eine faire Abwägung verlangt, wobei die Wiedervereinigung als primäres Ziel gewichtet wird, räumte jedoch ein, dass das Wohl des Kindes das Recht des Elternteils auf Familienleben überwiegen kann.
 - **Abdi Ibrahim v. Norwegen (EGMR Große Kammer, 2021, Beschwerde Nr. 15379/16):** Stellte eine Verletzung von Artikel 8 fest, wo ein somalisches muslimisches Kind in einer christlichen Pflegefamilie untergebracht und anschließend adoptiert wurde, ohne angemessene Berücksichtigung der religiösen und kulturellen Identität der Mutter. Das Gericht betonte, dass der kulturelle und religiöse Hintergrund bei Unterbringungsentscheidungen berücksichtigt werden muss.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### UN-Kinderrechtskonvention
 

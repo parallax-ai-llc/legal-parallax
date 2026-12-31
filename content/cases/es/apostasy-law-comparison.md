@@ -4,7 +4,8 @@ name: "Leyes sobre Apostasia: Un Analisis Juridico Comparado"
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Religious Law", "Human Rights", "Criminal Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/K%C3%B6lner_Dom_nachts_2013.jpg/1280px-K%C3%B6lner_Dom_nachts_2013.jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_nachts_2013.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Apostasy"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Apostasy -- the formal abandonment or renunciation of one's religion -- occupies
 South Korea fully protects the right to leave a religion under its constitutional framework:
 
 **Article 20(1) (종교의 자유):** "All citizens shall enjoy freedom of religion." Korean constitutional scholarship and the Constitutional Court interpret this as a comprehensive right encompassing the freedom to believe (신앙의 자유), the freedom to practice religion (종교적 행위의 자유), and the freedom not to believe or to abandon belief (무신앙의 자유 / 종교이탈의 자유).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Shincheonji_Daegu_Church_6_20200302.jpg/1280px-Shincheonji_Daegu_Church_6_20200302.jpg" alt="Un edificio de la iglesia Shincheonji en Daegu; antiguos miembros han demandado al grupo por donaciones y métodos de captación." loading="lazy" />
+<figcaption>Un edificio de la iglesia Shincheonji en Daegu; antiguos miembros han demandado al grupo por donaciones y métodos de captación.<span class="credit">Namoroka, <a href="https://commons.wikimedia.org/wiki/File:Shincheonji_Daegu_Church_6_20200302.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 20(2) (정교분리):** The separation of church and state means the government may not penalize apostasy or incentivize continued religious membership.
 
@@ -61,6 +67,11 @@ The United States provides comprehensive constitutional protection for apostasy:
 
 **First Amendment Free Exercise Clause:** Protects the right to hold, change, or abandon religious beliefs without government interference. The Supreme Court in Cantwell v. Connecticut, 310 U.S. 296 (1940), established that the Free Exercise Clause protects "freedom to believe and freedom to act."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Church_of_Scientology_building_in_Hollywood%2C_Los_Angeles%2C_California.jpeg" alt="El edificio de la Iglesia de la Cienciología en Hollywood, Los Ángeles." loading="lazy" />
+<figcaption>El edificio de la Iglesia de la Cienciología en Hollywood, Los Ángeles.<span class="credit">Evil saltine, <a href="https://commons.wikimedia.org/wiki/File:Church_of_Scientology_building_in_Hollywood%2C_Los_Angeles%2C_California.jpeg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **First Amendment Establishment Clause:** Prohibits the government from favoring religion over non-religion. In Torcaso v. Watkins, 367 U.S. 488 (1961), the Supreme Court struck down a Maryland constitutional provision requiring a declaration of belief in God for public office, establishing that the government may not penalize non-belief.
 
 **No Religious Test Clause (Article VI, Clause 3):** "No religious test shall ever be required as a qualification to any office or public trust under the United States."
@@ -86,6 +97,11 @@ The Church of Scientology's "disconnection" policy, requiring members to sever t
 Germany uniquely combines constitutional protection of apostasy with a formal administrative mechanism for religious exit:
 
 **Article 4 GG (Glaubensfreiheit):** The Federal Constitutional Court has consistently interpreted Article 4 as protecting both positive religious freedom (the right to practice religion) and negative religious freedom (the right to hold no religion and to leave a religious community). In BVerfGE 44, 37 (1977), the Court confirmed that the state may not draw any adverse inferences or impose any consequences based on an individual's religious affiliation or lack thereof.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Bescheinigung_%C3%BCber_den_Kirchenaustritt_von_1941.JPG/1280px-Bescheinigung_%C3%BCber_den_Kirchenaustritt_von_1941.JPG" alt="Un certificado de baja de la Iglesia (Kirchenaustritt) expedido en Alemania en 1941." loading="lazy" />
+<figcaption>Un certificado de baja de la Iglesia (Kirchenaustritt) expedido en Alemania en 1941.<span class="credit">Wikimedia Commons contributor, <a href="https://commons.wikimedia.org/wiki/File:Bescheinigung_%C3%BCber_den_Kirchenaustritt_von_1941.JPG">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0 1.0</a></span></figcaption>
+</figure>
 
 ### Kirchenaustritt (Church Exit)
 
@@ -133,6 +149,11 @@ The 2022 peak was driven largely by the Catholic Church sexual abuse crisis and 
 ### ECHR Article 9 -- Freedom to Change Religion
 
 Article 9(1) explicitly protects "freedom to change [one's] religion or belief," making the right to apostasy a textual guarantee of the Convention.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="La sala de audiencias del Tribunal Europeo de Derechos Humanos en Estrasburgo." loading="lazy" />
+<figcaption>La sala de audiencias del Tribunal Europeo de Derechos Humanos en Estrasburgo.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Kokkinakis v. Greece (Application No. 14307/88, May 25, 1993):** The Court's first major Article 9 case established that freedom of religion "includes in principle the right to try to convince one's neighbour, for example through 'teaching'" and that restrictions on proselytism -- and by extension, on religious change -- require justification under Article 9(2). While the case concerned proselytism rather than apostasy directly, it established the principle that the freedom to change religion is protected.
 

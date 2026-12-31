@@ -4,7 +4,8 @@ name: "场所责任：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["侵权法", "财产法", "人身伤害"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Wet_floor_sign_CANEX.jpg/1280px-Wet_floor_sign_CANEX.jpg"
+imageCredit: "Dvermeirre, <a href=\"https://commons.wikimedia.org/wiki/File:Wet_floor_sign_CANEX.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Premises_liability"
 lastUpdated: "2026-03-11"
@@ -34,6 +35,11 @@ lastUpdated: "2026-03-11"
 ### 《民法》第758条——构筑物责任
 
 第758条规定："构筑物的设置或保存存在瑕疵，致使他人遭受损害时，该构筑物的占有人应承担赔偿责任"（공작물의 설치 또는 보존의 하자로 인하여 타인에게 손해를 가한 때에는 공작물점유자가 손해를 배상할 책임이 있다）。如果占有人证明已尽到注意义务，则责任转移至所有人。"构筑物"（공작물）一词被广泛解释，包括建筑物、道路、桥梁、自动扶梯、电梯、游泳池以及其他建造或改良的设施。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院大楼。" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院大楼。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 韩国最高法院认定，第758条下的"瑕疵"（하자）标准应以客观方式评估：即该构筑物是否欠缺根据其类型、用途及通常使用方式所应合理期待的安全特性（最高法院判决 2005Da65678, 2008年）。
 
@@ -93,6 +99,11 @@ Restatement (Second) of Torts 第339条对儿童非法侵入者确立了特殊�
 
 确保危险源安全的义务（Verkehrssicherungspflicht）是德国法中场所责任的主要依据。任何创设、维持或控制危险源的人——包括向公众开放的场所——均有义务采取合理措施保护可能可预见地接触该危险的人。该义务源自《民法典》第823条第1款，并根据具体情况进行调整。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="发展出交往安全义务(Verkehrssicherungspflichten)理论的卡尔斯鲁厄联邦最高法院。" loading="lazy" />
+<figcaption>发展出交往安全义务(Verkehrssicherungspflichten)理论的卡尔斯鲁厄联邦最高法院。<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 联邦最高法院已针对不同类型的场所发展了详细的原则：
 
 | 场所类型 | 义务 |
@@ -120,6 +131,11 @@ Restatement (Second) of Torts 第339条对儿童非法侵入者确立了特殊�
 ### 欧洲人权法院
 
 欧洲人权法院通过第2条（生命权）下的积极义务原则处理了与场所有关的责任问题。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Öneryıldız v. Turkey (Application No. 48939/99, 大审判庭2004年11月30日判决)：** 土耳其因垃圾场甲烷爆炸导致39人死亡而被认定违反第2条，确立了国家有积极义务确保其监管权限下的场所不构成可预见的生命风险。
 

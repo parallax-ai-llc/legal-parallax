@@ -4,7 +4,8 @@ name: "国外退去：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["入管法", "人権法", "行政法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/A_United_States_Immigration_and_Customs_Enforcement_%28ICE%29_Enforcement_and_Removal_Operations_%28ERO%29_officer_patrols_a_removal_flight_%2850044711591%29.jpg/1280px-A_United_States_Immigration_and_Customs_Enforcement_%28ICE%29_Enforcement_and_Removal_Operations_%28ERO%29_officer_patrols_a_removal_flight_%2850044711591%29.jpg"
+imageCredit: "U.S. Immigration and Customs Enforcement from Washington, D.C., <a href=\"https://commons.wikimedia.org/wiki/File:A_United_States_Immigration_and_Customs_Enforcement_(ICE)_Enforcement_and_Removal_Operations_(ERO)_officer_patrols_a_removal_flight_(50044711591).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deportation"
 lastUpdated: "2026-03-11"
@@ -116,6 +117,11 @@ ICEは連邦施設、民間収容センター、および郡拘置所のネッ�
 - **Jennings v. Rodriguez, 583 U.S. 281 (2018)：** 長期収容中の定期的な保釈聴聞に対する法律上の権利は認められない
 - **Johnson v. Arteaga-Martinez, 596 U.S. 573 (2022)：** INAは退去留保手続で収容された個人に対する保釈聴聞を要求していない
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="Zadvydas v. Davis（2001年）で退去命令後の収容に原則6か月の上限を読み込んだ合衆国最高裁判所" loading="lazy" />
+<figcaption>Zadvydas v. Davis（2001年）で退去命令後の収容に原則6か月の上限を読み込んだ合衆国最高裁判所<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -197,6 +203,11 @@ Duldung（AufenthG § 60a）は、滞在許可を付与することなく国外�
 
 **Maslov v. Austria (Application No. 1638/03, 大法廷, 2008年6月23日)：** 裁判所は、少年時に犯罪を行った長期居住者の国外退去には特に強力な正当化が必要であると判示した。受入国で人生の大部分を過ごした「定住移民」は強化された保護を享受する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Soering対英国事件（1989年）で引渡しが第3条違反となり得るとした欧州人権裁判所" loading="lazy" />
+<figcaption>Soering対英国事件（1989年）で引渡しが第3条違反となり得るとした欧州人権裁判所<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### EU帰還指令2008/115/EC
 
 帰還指令は、不法に滞在する第三国国民の帰還に関する共通基準を定めている：
@@ -216,6 +227,11 @@ Duldung（AufenthG § 60a）は、滞在許可を付与することなく国外�
 **Case C-61/11 PPU, El Dridi (2011)：** 裁判所は、加盟国は帰還指令の目的達成を危険にさらし得る不法滞在に対する刑事罰を科してはならないと判示した。禁固刑による不法滞在の犯罪化は指令の段階的アプローチと両立しない。
 
 **Case C-357/09 PPU, Kadzoev (2009)：** 裁判所は、第15条に基づく18ヶ月の最大収容期間は、釈放後の再収容によって回避し得ないと判示した。最大期間に達した場合、当該者は直ちに釈放されなければならない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

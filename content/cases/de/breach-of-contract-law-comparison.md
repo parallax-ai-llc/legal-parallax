@@ -4,7 +4,8 @@ name: "Vertragsverletzung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Vertragsrecht", "Handelsrecht", "Rechtsbehelfe"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Frankfurt_am_Main%2C_Gerechtigkeitsbrunnen_--_2015_--_6735.jpg/1280px-Frankfurt_am_Main%2C_Gerechtigkeitsbrunnen_--_2015_--_6735.jpg"
+imageCredit: "Dietmar Rabich, <a href=\"https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Gerechtigkeitsbrunnen_--_2015_--_6735.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Breach_of_contract"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ Das koreanische Recht erkennt Klauseln über pauschalierten Schadensersatz an (�
 
 Der Oberste Gerichtshof klärte das Verhältnis zwischen Naturalerfüllung und Schadensersatz und entschied, dass der Gläubiger, wenn eine Teilleistung erbracht wurde, zwischen der Forderung nach Naturalerfüllung der verbleibenden Verpflichtung und dem Rücktritt vom Vertrag wegen wesentlicher Verletzung wählen kann, beide jedoch nicht gleichzeitig fordern kann, es sei denn, die Teilleistung ist für den Gläubiger wertlos.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Gebäude des Obersten Gerichtshofs Koreas in Seoul" loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas in Seocho-gu, Seoul – letzte Instanz in Zivil- und Strafsachen.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## Vereinigte Staaten
 
 ### Rechtlicher Rahmen
@@ -95,6 +101,11 @@ Strafschadensersatz ist im Allgemeinen für Vertragsverletzungen nicht verfügba
 ### Rechtlicher Rahmen
 
 Deutschlands Recht der Vertragsverletzung wurde durch die Schuldrechtsmodernisierung mit Wirkung zum 1. Januar 2002 umfassend reformiert. Die Reform ersetzte den bisherigen fragmentierten Ansatz durch ein einheitliches Konzept der Pflichtverletzung nach § 280 BGB.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="Bundesgerichtshof in Karlsruhe" loading="lazy" />
+<figcaption>Der Bundesgerichtshof in Karlsruhe, oberstes Gericht der ordentlichen Gerichtsbarkeit in Zivil- und Strafsachen.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **§ 280 Abs. 1 BGB -- Allgemeiner Schadensersatzanspruch:** "Verletzt der Schuldner eine Pflicht aus dem Schuldverhältnis, so kann der Gläubiger Ersatz des hierdurch entstehenden Schadens verlangen. Dies gilt nicht, wenn der Schuldner die Pflichtverletzung nicht zu vertreten hat." Diese Bestimmung bildet die einheitliche Grundlage für alle Schadensersatzansprüche aus Vertragsverletzungen.
 
@@ -155,6 +166,11 @@ PECL Kapitel 9 und DCFR Buch III bieten harmonisierte Rechtsbehelfsrahmen, die z
 ### Brüssel-I-Verordnung -- Vollstreckung
 
 Die Brüssel-I-Verordnung (Neufassung) Nr. 1215/2012 regelt die Anerkennung und Vollstreckung vertraglicher Urteile zwischen den EU-Mitgliedstaaten. Artikel 36 sieht vor, dass eine in einem Mitgliedstaat ergangene Entscheidung in den anderen Mitgliedstaaten ohne ein besonderes Verfahren anerkannt wird. Artikel 39 sieht die Vollstreckung ohne Vollstreckbarerklärung vor und vereinfacht die grenzüberschreitende Vollstreckung vertraglicher Rechtsbehelfe.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Gerichtshof der Europäischen Union in Luxemburg" loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg legt das Unionsrecht für alle Mitgliedstaaten verbindlich aus.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

@@ -4,7 +4,8 @@ name: "保証：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["契約法", "消費者保護", "商法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Federal_Trade_Commission_Building_3.jpg/1280px-Federal_Trade_Commission_Building_3.jpg"
+imageCredit: "Kurt Kaiser, <a href=\"https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_3.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Warranty"
 lastUpdated: "2026-03-11"
@@ -97,6 +98,11 @@ UCC Section 2-316は、特定の要件に従い黙示保証の免責を許容し
 
 **適合性基準（BGB第434条）：** 商品は、危険移転時に、合意された品質（主観的要件）を有し、契約で想定された通常の使用および特定の使用の双方に適合し、合意された付属品および説明書とともに引き渡され、売主または製造者の公的声明に基づいて買主が合理的に期待し得るものに適合している場合（客観的要件）、物的瑕疵がないものとされる。Directive (EU) 2019/771を実施した2022年の改正により、組立要件およびデジタル要素を含む商品に対する継続的なアップデート提供の要件が追加された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Karlsruhe_BGH_2.jpg/1280px-Karlsruhe_BGH_2.jpg" alt="カールスルーエのドイツ連邦通常裁判所(BGH)" loading="lazy" />
+<figcaption>瑕疵ある物に関する民法典(BGB)の担保責任規定を解釈するカールスルーエの連邦通常裁判所(BGH)。<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_BGH_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 救済手段の階層（Nacherfüllungの優先）
 
 ドイツの保証法は厳格な階層的救済制度を課している。
@@ -150,6 +156,11 @@ Directive (EU) 2019/770は、ストリーミングサービス、クラウドス
 **Weber and Putz（Joined Cases C-65/09 and C-87/09, 2011）：** 裁判所は、欠陥商品の交換に関する売主の義務には、元の契約に据付けが含まれていなかった場合であっても、欠陥商品の撤去および交換商品の据付けの費用の負担が含まれると判示した。ただし、当該費用が不相当でないことを条件とする。
 
 **Faber v. Autobedrijf Hazet Ochten BV（Case C-497/13, 2015）：** 裁判所は、当時適用されていたDirective 1999/44/ECに基づく立証責任の転換の範囲を明確にし、消費者は不適合の原因を証明したり、それを売主に帰属させたりする必要がないと判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>加盟国によるEU消費者保証規定の適用を方向づけるルクセンブルクの欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

@@ -4,7 +4,8 @@ name: "Emancipation of Minors: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Family Law", "Youth Law", "Civil Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg/1280px-B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg"
+imageCredit: "unknown graphic artist, <a href=\"https://commons.wikimedia.org/wiki/File:B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emancipation_of_minors"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ South Korea's entertainment industry involves numerous minor performers. The Act
 ### Constitutional Dimensions
 
 The Constitutional Court has considered the scope of minors' rights in several decisions, including decisions on the voting age (2017헌마1264) and educational rights. While not directly addressing emancipation, these decisions reflect an evolving recognition of minors' constitutional personhood and autonomous decision-making capacity.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="The Constitutional Court of Korea in Jae-dong, Seoul." loading="lazy" />
+<figcaption>The Constitutional Court of Korea in Jae-dong, Seoul.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## United States
 
@@ -174,6 +180,11 @@ Article 6(2) of the Grundgesetz declares that the care and upbringing of childre
 
 **Article 5 (Evolving Capacities):** States parties shall respect the responsibilities, rights, and duties of parents to provide appropriate direction and guidance in the exercise of rights recognized by the Convention, in a manner consistent with the evolving capacities of the child. This principle supports graduated autonomy rather than binary emancipation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Stamp_of_Kazakhstan_-_25_years_of_signing_the_Convention_of_the_Rights_of_the_Child_%282019%29.png" alt="A 2019 stamp marking 25 years since Kazakhstan signed the UN Convention on the Rights of the Child." loading="lazy" />
+<figcaption>A 2019 stamp marking 25 years since Kazakhstan signed the UN Convention on the Rights of the Child.<span class="credit">Kazakh Post, <a href="https://commons.wikimedia.org/wiki/File:Stamp_of_Kazakhstan_-_25_years_of_signing_the_Convention_of_the_Rights_of_the_Child_(2019).png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Article 12 (Right to Be Heard):** The child who is capable of forming their own views shall be assured the right to express those views freely in all matters affecting them, with the views being given due weight in accordance with the age and maturity of the child.
 
 **Article 32 (Economic Exploitation):** States parties recognize the right of the child to be protected from economic exploitation and from performing any work that is likely to be harmful, setting minimum ages for employment.
@@ -181,6 +192,11 @@ Article 6(2) of the Grundgesetz declares that the care and upbringing of childre
 ### ECHR Article 8
 
 The ECHR has addressed minors' autonomy in several contexts:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Gillick v. West Norfolk and Wisbech Area Health Authority [1986] AC 112:** While a UK case rather than an ECHR case, the Gillick competence principle (that minors who demonstrate sufficient understanding and intelligence can consent to medical treatment without parental consent) has influenced ECHR jurisprudence and is widely recognized across Council of Europe member states.
 

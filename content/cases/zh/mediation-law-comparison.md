@@ -4,7 +4,8 @@ name: "调解制度：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "争议解决"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mediation"
 lastUpdated: "2026-03-16"
@@ -196,6 +197,11 @@ UMA由统一法律委员会于2001年颁布并于2003年修订，已被12个州�
 - **第7条（保密性）：** 除非为保护儿童的最佳利益、防止对身体或心理健康的损害或出于公共政策原因需要披露，否则不得强迫调解员及参与调解管理的人在民商事诉讼中就调解中产生的信息作证。
 - **第8条（诉讼时效）：** 成员国应确保在调解过程中诉讼时效不会届满。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="布鲁塞尔的欧盟委员会总部(贝尔莱蒙大楼)" loading="lazy" />
+<figcaption>布鲁塞尔的欧盟委员会总部(贝尔莱蒙大楼)<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 欧盟法院关于强制调解的判例
 
 **Menini and Rampanelli v. Banco Popolare案（C-75/16，2017年）：** 欧盟法院裁定，指令2013/11/EU（《消费者ADR指令》）第1条不排除将调解作为消费者纠纷提起诉讼的强制前提条件的国家立法，前提是：
@@ -218,6 +224,11 @@ UMA由统一法律委员会于2001年颁布并于2003年修订，已被12个州�
 ### 欧洲人权法院与强制调解
 
 **Momcilovic v. Croatia案，申诉号11839/15，2015年10月29日裁定：** 法院认定，诉讼前的强制调解本身不违反《欧洲人权公约》第6条第1款，前提是：(a) 调解要求与所追求的正当目的成比例；(b) 如调解失败，当事人仍可诉诸法院；(c) 调解过程不造成不合理的延迟。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲人权法院<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Siginur v. Iceland案，申诉号48283/17，2020年5月7日判决：** 法院重申，包括强制调解在内的ADR机制与诉诸法院的权利相容，前提是其不施加不成比例的限制，并保留司法裁判的实质性权利。
 

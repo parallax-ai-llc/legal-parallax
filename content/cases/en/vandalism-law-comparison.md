@@ -4,7 +4,8 @@ name: "Vandalism: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Property Crime", "Public Order"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Berlin_2006_graffiti_railway.jpg/1280px-Berlin_2006_graffiti_railway.jpg"
+imageCredit: "Smiley.toerist, <a href=\"https://commons.wikimedia.org/wiki/File:Berlin_2006_graffiti_railway.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vandalism"
 lastUpdated: "2026-03-11"
@@ -51,6 +52,11 @@ Vandalism and property damage in South Korea are governed primarily by Chapter X
 ### Landmark Cases
 
 **Gyeongbokgung Palace Graffiti Incident (2023):** In December 2023, an 18-year-old man and a 17-year-old woman spray-painted approximately 30 meters of graffiti on Yeongchumun Gate and surrounding walls of Gyeongbokgung Palace, South Korea's main Joseon Dynasty palace and the nation's foremost national treasure. The following day, a separate individual left an additional 4-meter graffiti marking on the palace walls. The suspects were investigated under Article 82-3 of the Cultural Heritage Protection Act, which prohibits writing, drawing, or carving on designated cultural heritage. The Korea Heritage Service filed civil charges seeking compensation for restoration costs, which ultimately amounted to approximately 150 million won (roughly $115,000 USD). The case prompted nationwide debate about heritage site security and the adequacy of penalties for cultural property vandalism.[^1]
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Namdaemun_2008_fire-01.jpg/1280px-Namdaemun_2008_fire-01.jpg" alt="Sungnyemun (Namdaemun) gate in Seoul after the 2008 arson" loading="lazy" />
+<figcaption>Sungnyemun, National Treasure No. 1, after the 2008 arson by a man previously charged with damaging Changgyeonggung Palace.<span class="credit">hojusaram, <a href="https://commons.wikimedia.org/wiki/File:Namdaemun_2008_fire-01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **Graffiti and Art Debate (2019):** A significant legal and cultural controversy arose in South Korea over the boundary between graffiti as vandalism and graffiti as artistic expression. The case highlighted tensions between Article 366 of the Criminal Act and constitutional protections for artistic freedom, with courts generally holding that unauthorized application of graffiti to another's property constitutes criminal damage regardless of artistic merit.[^2]
 
@@ -149,6 +155,11 @@ Whoever unlawfully damages or destroys the following categories of property shal
 3. Objects of art, science, or commerce placed in public collections or publicly displayed
 4. Objects serving public utility or the beautification of public ways, places, or facilities
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Graffiti-train-DSF.jpg/1280px-Graffiti-train-DSF.jpg" alt="Graffiti on a Berlin S-Bahn train" loading="lazy" />
+<figcaption>Graffiti on a Berlin S-Bahn car; German courts treat spray-painting public transit vehicles as damage to objects serving the public.<span class="credit">Naomir, <a href="https://commons.wikimedia.org/wiki/File:Graffiti-train-DSF.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **(2)** Unauthorized alteration of appearance (same as 303(2)) applies to Section 304 objects as well.
 
 #### Section 305 -- Destruction of Buildings (Zerstoerung von Bauwerken)
@@ -170,6 +181,11 @@ Whoever unlawfully wholly or partially destroys technical means of work of signi
 ### Landmark Cases
 
 **BVerfG, Graffiti Legislation Decision (2005-2006):** The constitutionality of the newly enacted Section 303(2) was challenged on the grounds that it violated the principle of legal certainty (Bestimmtheitsgrundsatz) under Article 103(2) of the Basic Law (Grundgesetz). Critics argued that terms such as "not merely insignificant" and "not merely temporary" were impermissibly vague. The legislation survived constitutional scrutiny, with courts holding that the terms were sufficiently defined by reference to established jurisprudence on property damage.[^7]
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/BGH_-_Palais_1.JPG/1280px-BGH_-_Palais_1.JPG" alt="Federal Court of Justice of Germany in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe, Germany's highest court for criminal matters.<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_1.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **KG Berlin, Decision of 28 April 2014 ((4) 161 Ss 47/14):** The Kammergericht (Berlin Court of Appeal) addressed graffiti on public transit vehicles under Section 304 StGB. The court held that spray-painting public transit vehicles constitutes damage to objects serving public utility, as the cleaning requirements can necessitate removal of the vehicle from service beyond normal maintenance schedules, thereby impairing its public function.[^8]
 
@@ -224,6 +240,11 @@ A 2020 European Parliament study on "Organised Property Crime in the EU" documen
 ### Landmark Cases
 
 **Oneryildiz v. Turkey, App. No. 48939/99 (Grand Chamber, 2004):** Though arising from an explosion rather than deliberate vandalism, this Grand Chamber judgment established foundational principles on state obligations to protect property. The Court held that Article 1 of Protocol No. 1 imposes a positive obligation on states to take appropriate steps to safeguard property, including through preventive measures and regulatory frameworks. The Court found Turkey violated Article 1 of Protocol No. 1 by failing to protect the applicant's dwelling from a foreseeable methane explosion at a municipal waste site. The decision established that illegal constructions can constitute "possessions" protected by the Convention.[^10]
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>The main courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Blecic v. Croatia, App. No. 59532/00 (Grand Chamber, 2006):** The Grand Chamber addressed the scope of "possessions" under Article 1 of Protocol No. 1, confirming that the concept encompasses a wide range of property interests beyond formal legal ownership. The decision reinforced that states must provide adequate protection for property interests, including protection from criminal interference.[^11]
 

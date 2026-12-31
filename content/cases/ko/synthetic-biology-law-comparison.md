@@ -4,7 +4,8 @@ name: "합성생물학 규제: 국가 간 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "생명공학법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Synthetic_Biology_Research_at_NASA_Ames.jpg/1280px-Synthetic_Biology_Research_at_NASA_Ames.jpg"
+imageCredit: "Alexander van Dijk from San Francisco, United States, <a href=\"https://commons.wikimedia.org/wiki/File:Synthetic_Biology_Research_at_NASA_Ames.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Synthetic_biology"
 lastUpdated: "2026-03-16"
@@ -58,6 +59,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 미국은 급속한 기술 발전에 보조를 맞추기 어려워한 복수 기관 체계를 통해 합성생물학을 규제한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사. Association for Molecular Pathology v. Myriad Genetics(2013)는 자연 상태의 DNA는 특허 대상이 아니지만 합성 cDNA는 특허를 받을 수 있다고 판시했다." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사. Association for Molecular Pathology v. Myriad Genetics(2013)는 자연 상태의 DNA는 특허 대상이 아니지만 합성 cDNA는 특허를 받을 수 있다고 판시했다.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **생명공학 규제를 위한 조정체계(1986, 2017 업데이트):** 1986년 수립된 조정체계는 제품의 의도된 용도에 따라 생명공학 제품에 대한 규제 관할을 세 기관에 배분한다:
 
@@ -119,6 +125,11 @@ CJEU의 2018년 Confédération paysanne 판결(아래 EU 섹션 참조) 이후,
 
 **지침 2001/18/EC(GMO의 고의적 방출):** GMO의 환경 방출 및 시장 출시를 규율하는 EU의 주요 법률이다. 제2조 제2항은 GMO를 "인간을 제외한, 교배 및/또는 자연적 재조합에 의해 자연적으로 발생하지 않는 방식으로 유전물질이 변경된 생물체"로 정의한다. 부속서 I A는 유전자변형을 야기하는 기술(재조합 핵산 기술 포함)을 열거하고, 부속서 I B는 지침에서 제외되는 기술(돌연변이 유발 및 식물세포 융합 포함)을 열거한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소. C-528/16 사건(2018)에서 신규 돌연변이 유발 기술로 얻은 생물도 유전자변형생물(GMO)이라고 판시했다." loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소. C-528/16 사건(2018)에서 신규 돌연변이 유발 기술로 얻은 생물도 유전자변형생물(GMO)이라고 판시했다.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **CJEU: Confédération paysanne v. Premier ministre (Case C-528/16, Grand Chamber, 2018년 7월 25일):** 대재판부는 돌연변이 유발 기술로 얻어진 생물체 -- 지침 2001/18/EC 채택 이후 등장한 CRISPR-Cas9와 같은 지향적 돌연변이 유발 기술 포함 -- 가 원칙적으로 지침의 의미에서의 "유전자변형 생물체"이며, 부속서 I B의 돌연변이 유발 면제는 긴 안전 기록을 가진 기술(전통적 돌연변이 유발)에만 적용된다고 판시하였다. 이 획기적 판결은 유전자편집 생물체를 EU의 GMO 규제 체계 안에 확고히 위치시켰으며, 미국 및 여러 다른 주요 농업 생산국의 접근 방식과 대비된다.
 
 **NGT 규정안(COM(2023) 411):** 유럽집행위원회는 2023년 7월 신유전체기술로 얻어진 식물에 관한 규정을 제안하여 두 범주를 설정하였다: 카테고리 1 NGT 식물(전통적 식물과 동등)은 GMO 규칙에서 면제되고, 카테고리 2 NGT 식물은 수정된 요건의 적용을 받는다. 이 제안은 EU 생명공학 규제의 잠재적 패러다임 전환을 대표한다.
@@ -148,6 +159,11 @@ CJEU의 2018년 Confédération paysanne 판결(아래 EU 섹션 참조) 이후,
 ### 과정 기반 대 제품 기반 규제
 
 근본적인 규제 차이는 생명공학 규제가 사용된 과정(유전자변형 기술)에 초점을 두어야 하는지, 아니면 최종 산물의 특성에 초점을 두어야 하는지에 관한 것이다. EU와 한국은 과정 기반 접근을 따른다: 현대 생명공학 기술이 사용되었으면, 결과에 관계없이 해당 생물체는 GMO/LMO 규제의 적용을 받는다. 미국은 제품 기반 접근을 따른다: 생물체는 생성 과정이 아닌 특성과 의도된 용도에 따라 규제된다. 이 차이는 CJEU의 Confédération paysanne 판결과 미국의 SECURE Rule로 더욱 확대되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/CRISPR_Cas9_technology.jpg/1280px-CRISPR_Cas9_technology.jpg" alt="합성생물학의 핵심 도구인 CRISPR-Cas9 유전체 편집 개념도." loading="lazy" />
+<figcaption>합성생물학의 핵심 도구인 CRISPR-Cas9 유전체 편집 개념도.<span class="credit">Elena I Leonova, <a href="https://commons.wikimedia.org/wiki/File:CRISPR_Cas9_technology.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 유전자편집 처리
 

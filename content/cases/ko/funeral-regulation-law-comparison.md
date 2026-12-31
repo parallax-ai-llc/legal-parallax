@@ -4,7 +4,8 @@ name: "장례 규제: 관할권 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["소비자 보호", "공중보건법", "면허법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/R.S._Lewis_%26_Sons_Funeral_Home%2C_Memphis%2C_Tennessee.jpg/1280px-R.S._Lewis_%26_Sons_Funeral_Home%2C_Memphis%2C_Tennessee.jpg"
+imageCredit: "Magnolia677, <a href=\"https://commons.wikimedia.org/wiki/File:R.S._Lewis_%26_Sons_Funeral_Home,_Memphis,_Tennessee.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Funeral"
 lastUpdated: "2026-03-11"
@@ -70,6 +71,11 @@ lastUpdated: "2026-03-11"
 
 미국은 연방 소비자 보호와 주 직업 면허의 조합을 통해 장례 산업을 규제한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="워싱턴 D.C.의 미국 연방거래위원회(FTC) 청사" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방거래위원회(FTC) 청사<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **FTC 장례 규칙(16 C.F.R. Part 453):** 1984년에 채택되고 1994년에 마지막으로 개정된 장례 규칙은 장례 서비스에 대한 주요 연방 소비자 보호 규정이다. 주요 요건:
 
 - **종합가격표(GPL):** 장례 제공업체는 장례 준비에 관한 대면 논의 시작 시 소비자에게 서면의 항목별 가격표를 제공해야 한다. GPL에는 기본 서비스 수수료, 방부 처리, 기타 준비, 열람/문상, 장례식, 추모식, 묘지 서비스, 유해 이송, 관, 외부 매장 용기, 직접 화장을 포함한 각 항목과 서비스의 가격이 나열되어야 한다.
@@ -97,6 +103,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일은 주(Laender) 매장법, 연방 영업 규제 및 자발적 업계 기준의 조합을 통해 장례 산업을 규제한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sommerhausen_Friedhof_Grabsteine_760.jpg/1280px-Sommerhausen_Friedhof_Grabsteine_760.jpg" alt="바이에른주 조머하우젠 묘지의 묘비들. 장사법은 각 주가 정한다" loading="lazy" />
+<figcaption>바이에른주 조머하우젠 묘지의 묘비들. 장사법은 각 주가 정한다<span class="credit">GFreihalter, <a href="https://commons.wikimedia.org/wiki/File:Sommerhausen_Friedhof_Grabsteine_760.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **영업규정법(GewO) -- 영업 규제법:** 장례 서비스 제공업체는 영업규정법에 따라 사업을 등록해야 한다. 등록 절차는 연방 차원에서 특정 전문 자격을 요구하지 않으며, 미국의 면허 모델에 비해 상대적으로 낮은 진입 장벽을 만든다.
 
@@ -131,6 +142,11 @@ Commission v. Austria (Case C-458/08, CJEU 2011년 2월 22일 판결)에서 법�
 **Girard v. France (Application No. 22590/04, 2011년 6월 30일 판결):** 법원은 프랑스 당국에 의한 딸의 장례 준비 처리에 관한 신청인의 불만을 다루며, 국가의 장례 규제 체계가 제8조에 따른 가족의 권리를 적절히 보호했는지 검토했다.
 
 **Solska and Rybicka v. Poland (Applications Nos. 30491/17 및 31083/17, 2018년 9월 20일 판결):** 법원은 폴란드 당국이 2010년 스몰렌스크 항공 참사 희생자의 유해를 재매장을 위해 가족에게 반환하는 것을 거부한 사안에서 제8조 위반을 인정하며, 장기간의 유해 보유가 신청인의 사생활 및 가정생활에 대한 권리를 침해했다고 판시했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 청사" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 청사<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 경쟁법
 

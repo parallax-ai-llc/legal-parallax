@@ -4,7 +4,8 @@ name: "环境犯罪：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "环境法", "管制性犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg/1280px-Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Environmental_crime"
 lastUpdated: "2026-03-11"
@@ -135,6 +136,11 @@ lastUpdated: "2026-03-11"
 
 欧盟于2024年4月11日通过了**Directive 2024/1203《通过刑法保护环境》**，取代了2008年《环境犯罪指令》（Directive 2008/99/EC）。新指令于2024年5月20日生效，所有欧盟成员国须在2026年5月21日前完成转化。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="位于布鲁塞尔的欧盟委员会总部贝尔莱蒙大厦。" loading="lazy" />
+<figcaption>位于布鲁塞尔的欧盟委员会总部贝尔莱蒙大厦。<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 #### 扩充的犯罪目录
 
 该指令将刑事犯罪清单从9项翻倍至20项，包括：
@@ -185,6 +191,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院环境法判例
 
 尽管《欧洲人权公约》未包含明确的健康环境权，但欧洲人权法院（ECtHR）通过对现有公约权利的解释发展了大量环境案件判例：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权大楼。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **第2条（生命权）：** 对国家施加积极义务，要求保护生命免受环境危害，包括工业污染和自然灾害。
 - **第8条（私生活和家庭生活权）：** 保护个人免受影响其住所、私生活和身体健康的严重环境污染，即使无需证明严重健康风险。

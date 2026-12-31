@@ -4,7 +4,8 @@ name: "Right to Repair: Cross-Jurisdictional Comparison"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Comparative Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/IFixit_Pro_Tech_Toolkit_%2843563950540%29.png/1280px-IFixit_Pro_Tech_Toolkit_%2843563950540%29.png"
+imageCredit: "Gareth Halfacree from Bradford, UK, <a href=\"https://commons.wikimedia.org/wiki/File:IFixit_Pro_Tech_Toolkit_(43563950540).png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_repair"
 lastUpdated: "2026-03-11"
@@ -62,6 +63,11 @@ South Korea does not have a standalone right to repair statute. Instead, repair-
 ### Federal Framework
 
 The United States lacks a comprehensive federal right to repair statute, but federal agencies and state legislatures have increasingly addressed repair restrictions through competition law, warranty regulation, and dedicated repair legislation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/DEF_CON_30_Right_to_Repair_-_Louis_Rossmann_and_Joe_Grand_24-2.png/1280px-DEF_CON_30_Right_to_Repair_-_Louis_Rossmann_and_Joe_Grand_24-2.png" alt="Repair advocates Louis Rossmann and Joe Grand at DEF CON 30." loading="lazy" />
+<figcaption>Repair advocates Louis Rossmann and Joe Grand at DEF CON 30.<span class="credit">DEFCONConference, <a href="https://commons.wikimedia.org/wiki/File:DEF_CON_30_Right_to_Repair_-_Louis_Rossmann_and_Joe_Grand_24-2.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 | Federal Authority / Statute | Relevance to Repair |
 |----------------------------|---------------------|
@@ -163,6 +169,11 @@ The ECHR does not directly address right to repair. However, several Convention 
 - **Article 1 of Protocol No. 1 (Protection of Property):** The right to peaceful enjoyment of possessions includes the ability to use, maintain, and repair one's property. Manufacturer restrictions that render a product unusable or unrepairable may, in extreme circumstances, engage property rights concerns.
 - **Article 8 (Right to Respect for Private Life):** Software restrictions requiring consumers to submit devices to manufacturer-controlled repair processes, potentially exposing personal data, may raise privacy concerns.
 - **Article 10 (Freedom of Expression):** The dissemination of repair manuals, instructional content, and diagnostic information by independent repair communities is protected expression. Manufacturer use of copyright or trade secret law to suppress such information raises freedom of expression concerns.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/77/EU_smartphone_label.png" alt="The EU energy label for smartphones, which includes a repairability score." loading="lazy" />
+<figcaption>The EU energy label for smartphones, which includes a repairability score.<span class="credit">European Union, <a href="https://commons.wikimedia.org/wiki/File:EU_smartphone_label.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Key Case Law
 

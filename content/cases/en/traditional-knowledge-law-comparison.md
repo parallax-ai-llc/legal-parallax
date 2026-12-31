@@ -4,7 +4,8 @@ name: "Traditional Knowledge Protection: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Indigenous Rights"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Neem_tree_with_neem_fruits.jpg/1280px-Neem_tree_with_neem_fruits.jpg"
+imageCredit: "Mukesh721, <a href=\"https://commons.wikimedia.org/wiki/File:Neem_tree_with_neem_fruits.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Traditional_knowledge"
 lastUpdated: "2026-03-16"
@@ -39,6 +40,11 @@ South Korea's approach to traditional knowledge protection reflects its rich her
 ### Traditional Korean Medicine (한의학)
 
 Traditional Korean medicine occupies a unique position as a formally institutionalized form of traditional knowledge. Under the Medical Service Act (의료법), traditional Korean medicine practitioners (한의사) receive formal education, licensing, and regulation equivalent to Western medicine practitioners. The Korean Medicine Promotion Act (한의약 육성법, 2003) specifically promotes research, development, and industrialization of traditional Korean medicine.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/77/Dongibogam.jpg" alt="Donguibogam" loading="lazy" />
+<figcaption>Donguibogam (1613), the classic of Korean medicine listed in UNESCO's Memory of the World.<span class="credit">en:Heo Jun, <a href="https://commons.wikimedia.org/wiki/File:Dongibogam.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Korean Traditional Knowledge Database:** KIPO has developed a traditional knowledge database modeled on India's Traditional Knowledge Digital Library (TKDL), documenting traditional Korean medicine formulations (처방) from classical texts such as the Dongui Bogam (동의보감, 1613) and Hyangyak Jipseongbang (향약집성방, 1433). This database serves as a defensive tool to prevent the erroneous granting of patents on traditional knowledge by making TK accessible as prior art to patent examiners.
 
@@ -82,6 +88,11 @@ Germany addresses traditional knowledge protection primarily through its obligat
 
 Germany hosts the European Patent Office (EPO), which has integrated traditional knowledge databases into its prior art search tools. The EPO's guidelines for examination (Part G, Chapter IV) address the consideration of traditional knowledge in the assessment of novelty and inventive step, and the EPO has partnered with institutions including the World Intellectual Property Organization and the Indian government to access TK databases for examiner searches.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/European_Patent_Office_Munich.jpg/1280px-European_Patent_Office_Munich.jpg" alt="European Patent Office, Munich" loading="lazy" />
+<figcaption>The European Patent Office in Munich, which searches traditional knowledge databases as prior art.<span class="credit">Kārlis Dambrāns, <a href="https://commons.wikimedia.org/wiki/File:European_Patent_Office_Munich.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### Cultural Heritage and Intangible Heritage
 
 Germany's Kulturgutschutzgesetz (KGSG, Cultural Property Protection Act, 2016) primarily addresses tangible cultural property but intersects with traditional knowledge through the protection of objects and collections that embody traditional knowledge systems. Germany is a party to the UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage (2003) and has established a nationwide inventory of intangible cultural heritage, including traditional crafts, agricultural practices, and folk medicine traditions.
@@ -120,6 +131,11 @@ The WIPO IGC, established in 2000, has been conducting text-based negotiations t
 
 **2024 WIPO Diplomatic Conference on Genetic Resources:** The May 2024 Diplomatic Conference in Geneva adopted a new treaty requiring patent applicants to disclose the country of origin or source of genetic resources and traditional knowledge associated with genetic resources when the claimed invention is based on these resources. This landmark treaty, negotiated over more than two decades, represents the first international instrument directly linking the patent system to genetic resource access and benefit-sharing obligations.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/WIPO_Headquarters_in_Autumn.jpg/1280px-WIPO_Headquarters_in_Autumn.jpg" alt="WIPO headquarters, Geneva" loading="lazy" />
+<figcaption>WIPO headquarters in Geneva, where the 2024 Diplomatic Conference adopted the treaty on genetic resources and traditional knowledge.<span class="credit">Emmanuel Berrod, <a href="https://commons.wikimedia.org/wiki/File:WIPO_Headquarters_in_Autumn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### ECHR and Indigenous Cultural Rights
 
 While the ECHR does not contain specific provisions on traditional knowledge, the European Court of Human Rights has addressed related issues under existing Convention rights:
@@ -127,6 +143,11 @@ While the ECHR does not contain specific provisions on traditional knowledge, th
 **G. and E. v. Norway (Application No. 9278/81, 1983):** The Commission recognized that the traditional lifestyle of the Sami people could fall within the scope of Article 8 (right to respect for private and family life).
 
 **Handolsdalen Sami Village v. Sweden (Application No. 39013/04, 2010):** The Court addressed the rights of the Sami people regarding their traditional reindeer herding practices, finding a violation of Article 6 (right to a fair trial) in proceedings concerning reindeer grazing rights that embody traditional knowledge of land management.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Reindeer_herding.jpg/1280px-Reindeer_herding.jpg" alt="Sami reindeer herding" loading="lazy" />
+<figcaption>Sami reindeer herding, a traditional livelihood addressed in Strasbourg cases against Norway and Sweden.<span class="credit">Mats Andersson, <a href="https://commons.wikimedia.org/wiki/File:Reindeer_herding.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Muonio Sami Village v. Sweden (Application No. 28222/18):** Recent cases have further explored the intersection of indigenous traditional practices and Convention rights, including Article 8 and Article 1 of Protocol 1 (protection of property).
 

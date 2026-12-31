@@ -4,7 +4,8 @@ name: "위헌법률심사: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["헌법", "사법 제도", "민주적 통치"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg"
+imageCredit: "Wei-Te Wong, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Judicial_review"
 lastUpdated: "2026-03-11"
@@ -73,9 +74,19 @@ lastUpdated: "2026-03-11"
 
 미국의 위헌법률심사는 헌법에 명시적으로 열거되지 않았으나, John Marshall 대법원장에 의해 Marbury v. Madison, 5 U.S. (1 Cranch) 137 (1803)에서 헌법적 원칙으로 확립되었다. 미국 체계는 분산적 위헌법률심사를 채용한다: 모든 법원 -- 연방 및 주, 1심 및 항소심 -- 이 관할하는 사건과 분쟁의 맥락에서 법률의 합헌성을 판단할 수 있으며, 대법원이 최종 중재자로 기능한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 건물" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원. 미국의 위헌심사는 분산형으로, 모든 법원이 위헌인 법률의 적용을 거부할 수 있다.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Marbury v. Madison (1803)
 
 Marshall 대법원장의 의견은 여러 기초적 원칙을 확립하였다: 헌법은 최고법이다; 헌법에 반하는 입법 행위는 무효이다; 그리고 법이 무엇인지를 말하는 것은 본질적으로 사법부의 영역이자 의무이다. 이 사건은 William Marbury가 국무장관 James Madison에게 사법관 임명장 교부를 강제하는 직무집행명령을 구한 데서 비롯되었다. Marshall은 Marbury가 임명장에 대한 권리를 가지지만, 1789년 사법조직법이 대법원에 직무집행명령에 대한 원심 관할권을 부여한 것은 헌법이 정한 원심 관할권의 범위를 초과한다고 판시하여, 연방 법률의 일부를 무효화함으로써 위헌법률심사권을 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/John_Marshall_by_Henry_Inman%2C_1832.jpg" alt="헨리 인먼이 그린 존 마셜 대법원장 초상(1832)" loading="lazy" />
+<figcaption>Marbury v. Madison(1803) 판결을 쓴 존 마셜 대법원장. 헨리 인먼의 1832년 초상화.<span class="credit">Henry Inman, <a href="https://commons.wikimedia.org/wiki/File:John_Marshall_by_Henry_Inman,_1832.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 원고적격과 사법심사적격성
 
@@ -105,6 +116,11 @@ Marshall 대법원장의 의견은 여러 기초적 원칙을 확립하였다: �
 ### 법적 체계
 
 연방헌법재판소(Bundesverfassungsgericht)는 기본법 제93조 및 제94조에 따라 1951년 설립되었다. 각 8인의 재판관으로 구성된 두 재판부(Senat)로 조직되며, 재판관은 12년 비연임 임기를 수행한다. 절반은 연방하원(Bundestag)에서, 나머지 절반은 연방상원(Bundesrat)에서 각각 3분의 2 다수결로 선출된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg" alt="카를스루에의 독일 연방헌법재판소" loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소. 1951년부터 독일의 전문 헌법재판기관으로 기능해 왔다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 절차
 
@@ -143,6 +159,11 @@ Marshall 대법원장의 의견은 여러 기초적 원칙을 확립하였다: �
 - **살아 있는 문서 원칙:** 협약은 현재의 조건에 비추어 살아 있는 문서로 해석된다(Tyrer v. United Kingdom, 1978).
 - **시범판결 절차:** 체계적 또는 구조적 문제에 대해, 재판소는 근본적 결함을 확인하고 일반적 시정 조치를 요구하는 시범판결을 발할 수 있다(Broniowski v. Poland, 2004).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 인권궁" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### EU 사법재판소
 
 EU 사법재판소는 여러 절차를 통해 EU법의 통일적 해석과 적용을 보장한다:
@@ -159,6 +180,11 @@ EU 사법재판소는 여러 절차를 통해 EU법의 통일적 해석과 적�
 - **직접효력:** EU법은 개인이 국내 법원에서 행사할 수 있는 권리를 창설한다(Van Gend en Loos, Case 26/62, 1963).
 - **우위:** EU법은 저촉되는 국내법에 우선한다(Costa v. ENEL, Case 6/64, 1964).
 - **국가 책임:** 회원국은 EU법 위반에 대해 손해배상 책임을 질 수 있다(Francovich, Joined Cases C-6/90 and C-9/90, 1991).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소(CJEU). EU 법령의 효력을 심사하며 EU법 우위의 원칙을 확립했다.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 법원 간 긴장
 

@@ -4,7 +4,8 @@ name: "幇助犯・教唆犯：各法域間の法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["刑法", "共犯", "従犯責任"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Statue_of_Lady_Justice%2C_Bangladesh.png"
+imageCredit: "AimanAbir18plus, <a href=\"https://commons.wikimedia.org/wiki/File:Statue_of_Lady_Justice%2C_Bangladesh.png\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aiding_and_abetting"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国刑法は刑事関与の三つの形態を区別している：共同正犯（공동정범、第30条）、教唆犯（교사범、第31条）、および従犯・幇助犯（종범、第32条）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草区にある韓国大法院。" loading="lazy" />
+<figcaption>ソウル瑞草区にある韓国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **第32条——従犯（종범）：** 第1項：「正犯の実行を幇助した者は、従犯として処罰する。」第2項：「従犯の刑は、正犯の刑から減軽する。」この義務的減軽は、同等の責任を課す米国のアプローチと韓国法を区別している。
 
@@ -65,6 +71,11 @@ lastUpdated: "2026-03-11"
 
 **18 U.S.C. Section 2——幇助犯：** 「(a) 合衆国に対する犯罪を実行し、またはその実行を援助、幇助、助言、命令、誘導もしくは調達した者は、正犯として処罰される。(b) 自らまたは他の者が直接実行すれば合衆国に対する犯罪となる行為を故意に実行させた者は、正犯として処罰される。」
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の米国連邦最高裁判所庁舎。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所庁舎。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 この規定は、コモンロー上の正犯と事前従犯の区別を事実上廃止し、すべての関与者に同等の責任を課す。連邦最高裁判所がStandefer v. United States, 447 U.S. 10 (1980)で述べたように、Section 2は「正犯と従犯の区別を廃止し、すべてを正犯とする」。
 
 **18 U.S.C. Section 3——事後従犯：** 犯罪が実行されたことを知りながら、犯罪者の逮捕、裁判、または処罰を妨害するために犯罪者を受け入れ、救済し、慰め、または援助した者は、基礎犯罪の最高刑の半分まで（基礎犯罪が無期懲役または死刑の場合は15年まで）の刑に処される。
@@ -97,6 +108,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツ刑法は関与の詳細な階層を定めており、正犯（Täterschaft）と共犯（Teilnahme）を区別し、後者をさらに教唆（Anstiftung）と幇助（Beihilfe）に細分している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="カールスルーエにあるドイツの民事・刑事の最上級裁判所、連邦通常裁判所（BGH）。" loading="lazy" />
+<figcaption>カールスルーエにあるドイツの民事・刑事の最上級裁判所、連邦通常裁判所（BGH）。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **StGB第27条——幇助（Beihilfe）：** 「(1) 他者の故意による違法行為の実行を故意に援助した者は、幇助犯として処罰される。(2) 幇助犯の刑は、正犯に適用される法定刑の枠組みに従い決定される。刑は第49条第1項に従い減軽される。」
 
@@ -141,6 +157,11 @@ BGHは共同正犯（StGB第25条第2項）と単なる幇助（第27条）を�
 ECHRは共犯を主として積極的義務の法理および公正な裁判の保障を通じて扱っている：
 
 **第3条——積極的義務：** 各国は幇助を含む適切な共犯の枠組みを含む、効果的な刑法規定を確立する積極的義務を負う。M.C. v. Bulgaria（申立番号39272/98、2003年12月4日判決）などの判例における裁判所の法理は、幇助を含む重大犯罪へのすべての関与形態が効果的に犯罪化され、訴追されることを国家に求めている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所（人権宮）。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所（人権宮）。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第6条——共犯事件における公正な裁判：** 裁判所は共犯の訴追において生じる具体的な公正裁判の問題を扱っている：
 

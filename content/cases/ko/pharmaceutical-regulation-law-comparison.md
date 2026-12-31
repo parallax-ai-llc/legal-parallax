@@ -4,7 +4,8 @@ name: "의약품 규제: 국가 간 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["보건의료법", "의약품 안전", "공중보건"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/FDA_Bldg_1_-_Exterior_With_Circle_%285161374950%29.jpg/1280px-FDA_Bldg_1_-_Exterior_With_Circle_%285161374950%29.jpg"
+imageCredit: "The U.S. Food and Drug Administration, <a href=\"https://commons.wikimedia.org/wiki/File:FDA_Bldg_1_-_Exterior_With_Circle_(5161374950).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pharmaceutical_industry"
 lastUpdated: "2026-03-11"
@@ -110,6 +111,11 @@ FDA의 시판 후 감시 체계에는 MedWatch(부작용 보고), 알려진 심�
 - **상호인정 절차(MRP):** 기존 국가 허가를 다른 회원국으로 확대하는 절차이다.
 - **국가 절차:** 독일에서만 시판되는 제품을 위한 절차이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bonn-Bundesinstitut_f%C3%BCr_Arzneimittel_u._Medizinprodukte.jpg/1280px-Bonn-Bundesinstitut_f%C3%BCr_Arzneimittel_u._Medizinprodukte.jpg" alt="본의 독일 연방의약품·의료기기연구소(BfArM)." loading="lazy" />
+<figcaption>본의 독일 연방의약품·의료기기연구소(BfArM).<span class="credit">Wolkenkratzer, <a href="https://commons.wikimedia.org/wiki/File:Bonn-Bundesinstitut_f%C3%BCr_Arzneimittel_u._Medizinprodukte.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### AMNOG 및 조기 편익 평가
 
 의약품시장재편법(AMNOG, Arzneimittelmarktneuordnungsgesetz, 2011)은 독일 특유의 약가 체계를 도입하였다:
@@ -139,6 +145,11 @@ FDA의 시판 후 감시 체계에는 MedWatch(부작용 보고), 알려진 심�
 
 **규정(Regulation (EC) No 726/2004):** EMA와 중앙 시판 허가 절차를 확립한다. 중앙 절차는 바이오기술 제품, 희귀의약품, HIV/AIDS, 암, 신경퇴행성 질환, 당뇨병 치료제에 대해 필수적이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Vivaldigebouw_2019.10.24_%281%29.jpg/1280px-Vivaldigebouw_2019.10.24_%281%29.jpg" alt="암스테르담의 유럽의약품청(EMA) 본부." loading="lazy" />
+<figcaption>암스테르담의 유럽의약품청(EMA) 본부.<span class="credit">Ceescamel, <a href="https://commons.wikimedia.org/wiki/File:Vivaldigebouw_2019.10.24_(1).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **지침(Directive 2001/83/EC):** 인체용 의약품에 관한 EU 규범을 확립하며, 국가 및 분산 허가 절차, 표시, 약물감시, 광고를 다룬다.
 
 ### 2023년 의약품 법률 개혁
@@ -157,6 +168,11 @@ EudraVigilance는 의약품 의심 부작용에 관한 정보를 관리하고 �
 ### 유럽인권재판소
 
 **Hristozov and Others v. Bulgaria(2012):** 재판소는 말기 환자의 미허가 의약품 접근을 다루며, 제2조 또는 제8조 위반을 인정하지 않았고 의약품 규제에서 국가의 넓은 재량 범위를 인정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Duarte Agostinho and Others v. Portugal and 32 Other States(2024):** 주로 기후변화 사건이지만, 대재판부의 제8조에 따른 건강 영향 고려는 의약품 규제에 대해 더 넓은 함의를 가지며, 특히 의약품 제조의 환경적 건강 영향과 관련된다.
 

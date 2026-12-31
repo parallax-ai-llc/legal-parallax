@@ -4,7 +4,8 @@ name: "사회복지 제도: 글로벌 사우스 법적 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "사회복지법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/MGNREGA_Labour_at_work.jpg/1280px-MGNREGA_Labour_at_work.jpg"
+imageCredit: "Mulkh Singh, <a href=\"https://commons.wikimedia.org/wiki/File:MGNREGA_Labour_at_work.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Social_protection"
 lastUpdated: "2026-03-17"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-17"
 ### MGNREGA: 근로에 대한 권리
 
 마하트마 간디 농촌고용보장법(MGNREGA)은 2005년 8월 25일 제정되었으며(최초에는 NREGA로; 2009년 개명), 글로벌 사회보호 분야의 입법적 이정표이다. 이 법은 모든 농촌 가구에 대해 법적 회계연도당 최소 100일의 비숙련 육체노동을 법정 최저임금으로 제공하는 법적으로 집행 가능한 고용 권리를 확립한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/MGNREGA_workers_removing_mud_from_a_dry_pond.jpg/1280px-MGNREGA_workers_removing_mud_from_a_dry_pond.jpg" alt="마하트마 간디 국가농촌고용보장법(MGNREGA)에 따라 연못 준설 작업을 하는 노동자들." loading="lazy" />
+<figcaption>마하트마 간디 국가농촌고용보장법(MGNREGA)에 따라 연못 준설 작업을 하는 노동자들.<span class="credit">Mulkh Singh, <a href="https://commons.wikimedia.org/wiki/File:MGNREGA_workers_removing_mud_from_a_dry_pond.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 주요 법적 조항은 다음과 같다:
 
@@ -149,6 +155,11 @@ NFSA(2013)는 기존의 공공배급제도(PDS)를 행정적 복지 프로그램
 ### 필리핀: 판타위드 파밀양 필리피노 프로그램(4Ps)
 
 4Ps 프로그램은 2008년 시범사업으로 시작되어 2019년 공화국법 제11310호(판타위드 파밀양 필리피노 프로그램법, 2019년 4월 17일 서명)를 통해 제도화되었으며, 필리핀의 대표적 사회보호 개입이다. 이 법은 리스타하난(국가가구대상빈곤감소시스템)을 통해 식별된 빈곤 가구에 대한 조건부 현금이전의 법적 체계를 제공한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/cc/Dialogue_with_Pantawid_Pamilyang_Pilipino_Program_%284Ps%29_Beneficiaries.jpg" alt="필리핀 조건부 현금지원 프로그램(4Ps) 수혜자들과의 대화 행사." loading="lazy" />
+<figcaption>필리핀 조건부 현금지원 프로그램(4Ps) 수혜자들과의 대화 행사.<span class="credit">Office of the Vice President of the Philippines, <a href="https://commons.wikimedia.org/wiki/File:Dialogue_with_Pantawid_Pamilyang_Pilipino_Program_(4Ps)_Beneficiaries.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 RA 11310의 주요 조항은 다음과 같다:
 

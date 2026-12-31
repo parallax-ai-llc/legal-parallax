@@ -4,7 +4,8 @@ name: "Involuntary Commitment: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Healthcare Law", "Mental Health Law", "Civil Liberties"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Utica_State_Hospital.jpg/500px-Utica_State_Hospital.jpg"
+imageCredit: "HRS, <a href=\"https://commons.wikimedia.org/wiki/File:Utica_State_Hospital.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Involuntary_commitment"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Involuntary commitment (강제 입원) -- the legal process by which individuals
 ### Legal Framework
 
 South Korea's involuntary commitment system was fundamentally transformed following the 2016 Constitutional Court decision and the enactment of the reformed Mental Health and Welfare Act.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/South_Korean_Constitutional_Court_building.jpg/500px-South_Korean_Constitutional_Court_building.jpg" alt="Constitutional Court of Korea" loading="lazy" />
+<figcaption>The Constitutional Court of Korea, which in 2016 struck down involuntary hospitalization based only on family consent and one psychiatrist's diagnosis.<span class="credit">Wndeowjdqh, <a href="https://commons.wikimedia.org/wiki/File:South_Korean_Constitutional_Court_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Constitutional Court Decision (2014헌가9, September 29, 2016):** The Constitutional Court declared unconstitutional the provisions of the former Mental Health Act that permitted involuntary hospitalization based solely on the consent of a family member and the diagnosis of a single psychiatrist from the admitting institution. The Court held that these provisions violated the constitutional right to physical freedom (Article 12, Constitution) and the right to dignity (Article 10) by failing to provide adequate procedural safeguards against unjustified deprivation of liberty. The Court gave the National Assembly until September 30, 2018, to enact reformed legislation.
 
@@ -121,6 +127,11 @@ Germany's involuntary commitment framework is characterized by strong constituti
 
 **BVerfG, Judgment of July 24, 2018 (2 BvR 309/15 and 2 BvR 502/16):** The Court held that five-point fixation (Fünf-Punkt-Fixierung) of psychiatric patients constitutes a deprivation of liberty requiring prior judicial authorization (or, in emergency cases, subsequent judicial review without delay). This landmark decision extended judicial oversight requirements to mechanical restraint, previously considered a medical decision within institutional discretion.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="Federal Constitutional Court in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Constitutional Court, which ruled in 2018 that five-point fixation of psychiatric patients requires prior judicial authorization.<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Judicial Authorization
 
 All involuntary commitments require judicial authorization by the Betreuungsgericht (guardianship court). In emergencies, temporary commitment without judicial authorization is permitted for a limited period (typically 24 hours to the end of the following day), after which judicial confirmation must be obtained.
@@ -136,6 +147,11 @@ Article 5(1)(e) ECHR permits the lawful detention of "persons of unsound mind" a
 2. The mental disorder must be of a kind or degree warranting compulsory confinement.
 3. The validity of continued confinement depends on the persistence of the disorder.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Courtroom_European_Court_of_Human_Rights_05.JPG/1280px-Courtroom_European_Court_of_Human_Rights_05.JPG" alt="Courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>The European Court of Human Rights, which applies Article 5(1)(e) to the detention of persons of unsound mind.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_05.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Stanev v. Bulgaria (Application No. 36760/06, Grand Chamber Judgment of January 17, 2012):** The Grand Chamber addressed the placement of an adult with limited legal capacity in a social care institution. The Court found violations of Articles 3, 5, and 13, holding that the conditions of the institution constituted degrading treatment and that the applicant had been deprived of his liberty without a procedure prescribed by law.
 
 **Ilnseher v. Germany (Applications Nos. 10211/12 and 27505/14, Grand Chamber Judgment of December 4, 2018):** The Grand Chamber found no violation of Article 5 or 7 regarding the retrospective imposition of preventive detention on a mentally disordered offender. The Court confirmed that preventive detention must be accompanied by a genuine therapeutic purpose and appropriate treatment.
@@ -149,6 +165,11 @@ Article 5(1)(e) ECHR permits the lawful detention of "persons of unsound mind" a
 ### UN Convention on the Rights of Persons with Disabilities (CRPD)
 
 The CRPD, ratified by South Korea (2008), the EU (2010), Germany (2009), and the United States (signed but not ratified), challenges involuntary commitment through Article 14 (liberty and security of the person), which the CRPD Committee interprets as prohibiting deprivation of liberty based on disability, including psychosocial disability. This interpretation creates tension with the ECHR Article 5(1)(e) framework and domestic commitment laws, and jurisdictions have responded with varying degrees of accommodation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg/1280px-Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg" alt="Palais des Nations in Geneva" loading="lazy" />
+<figcaption>The Palais des Nations in Geneva, where the UN Committee on the Rights of Persons with Disabilities meets.<span class="credit">MediaSociety, <a href="https://commons.wikimedia.org/wiki/File:Palais_des_Nations,_United_Nations,_Geneva.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

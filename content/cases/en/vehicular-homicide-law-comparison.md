@@ -4,7 +4,8 @@ name: "Vehicular Homicide: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Traffic Law", "Homicide"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Kurf%C3%BCrstendamm.jpg/1280px-Kurf%C3%BCrstendamm.jpg"
+imageCredit: "Emmeff, <a href=\"https://commons.wikimedia.org/wiki/File:Kurf%C3%BCrstendamm.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vehicular_homicide"
 lastUpdated: "2026-03-11"
@@ -84,6 +85,11 @@ States generally classify vehicular homicide offenses along a spectrum of culpab
 
 The landmark California Supreme Court case People v. Watson (1981) established that a drunk driver who kills can be charged with second-degree murder rather than mere vehicular manslaughter. In 1979, Robert Watson, highly intoxicated with a BAC far above the legal limit, drove approximately 85 mph in a 35 mph zone, ran a red light, and collided with another vehicle, killing two occupants.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Supreme_Court_of_California.jpg/1280px-Supreme_Court_of_California.jpg" alt="Supreme Court of California building in San Francisco" loading="lazy" />
+<figcaption>The Supreme Court of California, which decided People v. Watson in 1981.<span class="credit">Marincyclist, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_California.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 The Court held that Watson's conduct exhibited "a wanton disregard for human life" sufficient to support a finding of implied malice -- the defendant acted with knowledge that his conduct endangered the life of another and acted with conscious disregard for life. This elevated the offense from vehicular manslaughter to second-degree murder under California Penal Code Section 187.
 
 Following Watson, California courts developed the "Watson admonition" -- a formal warning given to all persons convicted of DUI that driving under the influence is inherently dangerous to human life and that a future DUI causing death may result in murder charges. The existence of a prior Watson admonition is strong evidence of subjective awareness of the risk, making subsequent murder charges substantially easier to prove.
@@ -145,6 +151,11 @@ Section 315d creates a graduated penalty structure:
 
 On February 1, 2016, two young men in high-performance cars engaged in a spontaneous street race on the Kurfurstendamm boulevard in central Berlin, reaching speeds of up to 170 km/h (106 mph) in a 50 km/h zone and running multiple red lights. One of the drivers collided with a Jeep that had lawfully entered an intersection, killing the 69-year-old driver instantly.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="Federal Court of Justice of Germany in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Court of Justice in Karlsruhe, which reviewed the murder convictions in the Ku'damm racing case.<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 The Berlin Regional Court (Landgericht Berlin) convicted both defendants of murder (Mord) under Section 211 StGB -- a historic first for a traffic case in Germany. Previous courts had invariably treated even the most egregious traffic deaths as negligent homicide (Section 222), imposing sentences that were often suspended. The court found that the defendants had acted with conditional intent (bedingter Vorsatz / dolus eventualis): they recognized the possibility that their racing could kill someone and accepted that outcome.
 
 The Federal Court of Justice (Bundesgerichtshof) initially overturned the conviction and ordered a retrial, questioning whether conditional intent had been sufficiently established. On remand, the Berlin Regional Court again convicted the primary driver of murder and the second driver of attempted murder. This case fundamentally shifted the legal discourse around fatal traffic incidents in Germany, establishing that extreme recklessness behind the wheel can constitute murder rather than mere negligence.
@@ -166,6 +177,11 @@ The European Court of Human Rights does not directly define or punish vehicular 
 1. **Negative obligation:** The state must refrain from unlawful deprivation of life.
 2. **Positive substantive obligation:** The state must take appropriate steps to safeguard the lives of those within its jurisdiction, including enacting and enforcing effective road safety laws.
 3. **Positive procedural obligation:** The state must conduct an effective official investigation when individuals have been killed, including in road traffic incidents.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights building in Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg, which applies Article 2 to state duties after road deaths.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Landmark ECHR Cases
 

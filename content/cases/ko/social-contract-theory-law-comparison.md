@@ -4,7 +4,8 @@ name: "사회계약론: 역사적 비교법 분석"
 date: "2026-03-16"
 nationality: "역사적"
 occupation: ["법사학", "비교법", "법철학"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Leviathan_frontispiece_cropped_British_Museum.jpg/1280px-Leviathan_frontispiece_cropped_British_Museum.jpg"
+imageCredit: "Abraham Bosse, <a href=\"https://commons.wikimedia.org/wiki/File:Leviathan_frontispiece_cropped_British_Museum.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Social_contract"
 lastUpdated: "2026-03-16"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-16"
 
 서양 사상에서 사회계약론의 최초의 표명은 기원전 5세기 그리스 소피스트들로부터 나온다. 플라톤의 동명 대화편(*프로타고라스*, 322a-323a)에서 제시된 Protagoras는 제우스가 인간에게 정의(디케)와 수치(아이도스)의 감각을 부여하여 정치 공동체를 형성하고 생존할 수 있게 하였다는 신화적 설명을 제시하였다. 신화의 형태를 취하고 있으나, 이 설명은 정치적 질서가 자연적 소여가 아닌 상호 이익을 위한 인간의 창조물임을 암시한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Politeia_beginning._Codex_Parisinus_graecus_1807.jpg/1280px-Politeia_beginning._Codex_Parisinus_graecus_1807.jpg" alt="중세 필사본(Codex Parisinus graecus 1807)에 실린 플라톤 『국가』의 첫 부분." loading="lazy" />
+<figcaption>중세 필사본(Codex Parisinus graecus 1807)에 실린 플라톤 『국가』의 첫 부분.<span class="credit">Plato, <a href="https://commons.wikimedia.org/wiki/File:Politeia_beginning._Codex_Parisinus_graecus_1807.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 사회계약에 관한 가장 유명한 고대의 진술은 플라톤의 *국가론* (II.358e-359b)에서 Glaucon이 (반론자의 입장으로서) 정의가 계약이라는 이론을 제시한 부분이다: "사람들은 불의를 행하는 것이 본래 좋고, 불의를 당하는 것이 나쁘지만, 불의를 당하는 나쁨이 불의를 행하는 좋음을 초과한다고 말한다. 따라서... 그들은 서로 불의를 행하지도 당하지도 않기로 계약을 맺는 것이 유익하다고 생각하였다. 그리고 거기서부터 법과 계약을 만들기 시작하였으며, 법이 명하는 것을 합법적이고 정의로운 것이라 불렀다."
 
 플라톤 자신은 이 계약론적 설명을 거부하고, *국가론*에서 정의란 단순한 관습이 아니라 영혼의 본성에 뿌리를 둔 객관적 덕이라고 주장하였다. 그러나 그가 표명한 계약론적 입장은 수천 년에 걸쳐 법철학에 울려 퍼졌다.
@@ -49,6 +55,11 @@ Cicero는 근본적으로 자연법 사상가이면서도 그의 공화국 이�
 ### 천명(天命)
 
 중국의 천명(天命) 개념은 정치적 정당성의 준계약적 이론으로 기능한다. 초기 주(周)왕조(약 기원전 1046-256)에서 주의 상(商) 왕조 전복을 정당화하기 위해 처음 표명된 이 교리는, 하늘(天)이 덕 있는 자에게 통치의 명을 수여하고 사악한 자에게서 거두어 간다고 주장한다. *서경*(書經)에는 주공(周公)이 정복을 정당화한 기록이 있다: 상의 왕들이 도덕적 실패로 명을 잃었고, 하늘이 덕 있는 주의 통치자에게 명을 이전하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Half_Portraits_of_the_Great_Sage_and_Virtuous_Men_of_Old_-_Meng_Ke_%28%E5%AD%9F%E8%BB%BB%29.jpg" alt="민심을 잃은 군주는 천명을 잃는다고 주장한 맹자의 초상." loading="lazy" />
+<figcaption>민심을 잃은 군주는 천명을 잃는다고 주장한 맹자의 초상.<span class="credit">anonymous, <a href="https://commons.wikimedia.org/wiki/File:Half_Portraits_of_the_Great_Sage_and_Virtuous_Men_of_Old_-_Meng_Ke_(%E5%AD%9F%E8%BB%BB).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 천명은 "계약"이 국민과 통치자 사이가 아닌 하늘과 통치자 사이에 체결된다는 점에서 서양 사회계약론과 다르지만, 이 교리는 깊은 계약론적 함의를 가진다: 통치는 절대적이 아닌 조건부이며, 부정하게 통치하는 통치자는 합법적으로 전복될 수 있다.
 
@@ -72,6 +83,11 @@ Cicero는 근본적으로 자연법 사상가이면서도 그의 공화국 이�
 
 이슬람의 바이아(بيعة, 충성 서약) 개념은 이슬람 초기부터 뿌리를 둔 정치적 권위의 계약 이론을 나타낸다. 바이아는 이슬람 이전 아라비아 부족 관습에서 유래하였으며, 족장(사이이드)이 부족 구성원으로부터 충성의 서약을 받았다. 예언자 무함마드는 아카바의 두 서약(621년 및 622년)에서 안사르(메디나 지지자)의 바이아를 받았으며, 이 제도는 최초의 네 칼리프(정통 칼리프, 632-661년)의 선출에서 공식화되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/03/Ibn_Khald%C5%ABn.jpg" alt="『무캇디마』에서 아사비야와 정치권력의 기초를 분석한 이븐 할둔." loading="lazy" />
+<figcaption>『무캇디마』에서 아사비야와 정치권력의 기초를 분석한 이븐 할둔.<span class="credit">unknown, probably Muhammad Atiyya Al-Ibrashi (1897 –1981)., <a href="https://commons.wikimedia.org/wiki/File:Ibn_Khald%C5%ABn.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 제1대 칼리프로서 바이아를 받은 Abu Bakr(재위 632-634)의 취임 연설에는 놀라운 원시계약적 진술이 포함되어 있다: "오 사람들이여, 내가 너희 위에 임명되었으나, 나는 너희 중 가장 뛰어난 자가 아니다. 내가 잘하면 나를 도우라; 내가 잘못하면 나를 바로잡으라... 내가 하나님과 그분의 사도에게 복종하는 한 나에게 복종하라. 그러나 내가 하나님과 그분의 사도에게 불복종하면, 너희는 나에게 복종할 의무가 없다." 이 조건부 서약 -- 통치자의 신법에 대한 충실에 따른 복종 -- 은 정치적 의무가 통치자의 사회계약 이행에 달려 있다는 서양 계약론적 원칙과 밀접하게 유사하다.
 
 ### Al-Mawardi와 정치적 의무
@@ -93,6 +109,11 @@ Ibn Khaldun (1332-1406)은 그의 *무깟디마*(서론)에서 정치적 권위�
 ### 봉건계약
 
 충성 서약과 봉토 수여의 의식에서 공식화된 봉건적 관계는 영주와 가신 사이의 쌍무 계약을 구성하였다. 가신은 군사적 봉사, 자문 및 재정적 지원의 의무를 졌고, 영주는 보호와 봉토의 수여 의무를 졌다. 결정적으로, 이는 상호 의무로 이해되었다: 영주가 의무를 이행하지 않으면 가신은 충성을 합법적으로 철회(diffidatio)할 수 있었다. *봉건법에 관한 칙령*(Constitutio de Feudis, 1037)과 *봉건법서*(Libri Feudorum, 12세기)가 이러한 계약적 원칙을 공식화하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/1280px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg" alt="왕권을 문서로 제한한 초기 사례인 마그나 카르타(1215), 영국도서관 소장본." loading="lazy" />
+<figcaption>왕권을 문서로 제한한 초기 사례인 마그나 카르타(1215), 영국도서관 소장본.<span class="credit">Original authors were the barons and King John of England. Uploaded by Earthsound., <a href="https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 봉건계약은 왕과 신민 사이의 관계로 확장되었다. John 왕에게 대헌장(Magna Carta, 1215)을 수락하도록 강제한 영국 귀족들은 계약적 의무를 위반한 영주에 대해 합법적으로 억제할 수 있다는 봉건적 원칙을 원용한 것이다. 1215년 원본 헌장의 제61조는 왕이 헌장의 조건을 준수하지 않을 경우 왕을 "억류하고 압박"할 권한이 있는 25인의 귀족 위원회를 설립하였다 -- 계약 위반에 기초한 공식화된 저항권이다.
 
@@ -116,6 +137,11 @@ John of Salisbury (약 1120-1180)는 *폴리크라티쿠스*(Policraticus, 1159)
 
 Thomas Hobbes (1588-1679)는 *리바이어던*(Leviathan, 1651)에서 최초의 포괄적인 근대 사회계약론을 산출하였다. Hobbes의 유명한 자연상태 -- "만인의 만인에 대한 전쟁"(bellum omnium contra omnes) -- 은 공통의 권위 없이는 인간의 삶이 "고독하고, 궁핍하고, 불결하고, 야만적이며, 짧을" 것임(제13장)을 보여주는 사고실험이다. 이 상태를 벗어나기 위해, 합리적 개인들은 자연적 자유를 무제한적 권력만을 보유하는 주권자에게 이전하기로 합의한다. Hobbes적 계약은 취소 불가능하다: 한번 체결되면 되돌릴 수 없으며, 주권자는 이를 위반할 수 없다(주권자가 계약의 당사자가 아니므로).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/de/Locke_treatises_of_government_page.jpg" alt="존 로크 『통치론』(1690)의 속표지." loading="lazy" />
+<figcaption>존 로크 『통치론』(1690)의 속표지.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Locke_treatises_of_government_page.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Locke: 이성으로부터의 계약
 
 John Locke (1632-1704)는 *통치론 제2편*(Second Treatise of Government, 1689)에서 근본적으로 다른 사회계약을 제시하였다. Locke의 자연상태는 만인의 만인에 대한 전쟁이 아니라 자연법에 의해 규율되는 자연적 자유의 상태이다. 사회계약은 자연상태가 불충분하게 보호하는 기존의 자연권 -- 생명, 자유 및 재산 -- 을 보호하기 위해 체결된다. 결정적으로, Locke의 계약은 제한된, 위임된 권력의 정부를 창설한다: 정부가 위탁된 신뢰를 위반하면, 국민은 이를 해산하고 새로운 정부를 수립할 권리를 보유한다. 이 혁명의 권리(제19장)는 미국 독립선언서(1776)에서 직접 원용되었다.
@@ -123,6 +149,11 @@ John Locke (1632-1704)는 *통치론 제2편*(Second Treatise of Government, 168
 ### Rousseau: 덕으로부터의 계약
 
 Jean-Jacques Rousseau (1712-1778)는 *사회계약론*(Du Contrat Social, 1762)에서 가장 급진적인 계몽주의 계약론을 제시하였다. Rousseau는 "모든 사람과 결합하면서도 자기 자신에게만 복종하고 이전과 마찬가지로 자유로운" (I.6) 정치적 결사의 형태를 모색하였다. 그의 해결책은 일반의지(volonté générale) -- 공동선을 향한 정치 공동체의 집단적 합리적 의지 -- 의 개념이었다. Rousseau에게 주권은 양도 불가, 분할 불가이며 절대적이다: 주권은 전체로서의 국민에게 속하며 대표에게 위임될 수 없다. Rousseau의 이론은 프랑스 혁명과 급진적 민주공화주의 전통에 깊은 영향을 미쳤다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/db/Social_contract_rousseau_page.jpg" alt="루소 『사회계약론』(1762)의 속표지." loading="lazy" />
+<figcaption>루소 『사회계약론』(1762)의 속표지.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Social_contract_rousseau_page.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Kant: 가설적 계약
 
@@ -133,6 +164,11 @@ Immanuel Kant (1724-1804)는 *도덕형이상학*(1797) 및 *이론과 실천에
 ### 고대 헌법
 
 영국 보통법은 "고대 헌법" 원칙을 통해 독자적인 계약론 전통을 발전시켰다. Sir Edward Coke (1552-1634)와 이후의 보통법 법률가들은 영국 헌법이 노르만 정복 이전부터 존재하는 태고적 관습과 왕관과 국민 사이의 합의를 구현한다고 주장하였다. 대헌장(Magna Carta, 1215)은 새로운 양보가 아니라 고대 자유의 확인 -- 영국 국민과 그들의 군주 사이의 원래 계약의 갱신 -- 으로 해석되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Edward_coke.jpg" alt="마그나 카르타와 커먼로를 근거로 왕의 대권에 맞선 에드워드 코크 경." loading="lazy" />
+<figcaption>마그나 카르타와 커먼로를 근거로 왕의 대권에 맞선 에드워드 코크 경.<span class="credit">attributed to Thomas Athow, after Unknown artist, after Cornelius Johnson, <a href="https://commons.wikimedia.org/wiki/File:Edward_coke.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 명예혁명
 

@@ -4,7 +4,8 @@ name: "동일임금: 다국적 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["노동법", "성평등", "차별금지"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Lilly_Ledbetter_speaks_about_the_Paycheck_Fairness_Act.jpg/1280px-Lilly_Ledbetter_speaks_about_the_Paycheck_Fairness_Act.jpg"
+imageCredit: "Julia Brownley, <a href=\"https://commons.wikimedia.org/wiki/File:Lilly_Ledbetter_speaks_about_the_Paycheck_Fairness_Act.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Equal_pay_for_equal_work"
 lastUpdated: "2026-03-11"
@@ -105,6 +106,11 @@ BLS에 따르면 2023년 정규직 여성 근로자는 남성이 벌어들이는
 
 Ledbetter v. Goodyear Tire & Rubber Co., 550 U.S. 618 (2007)에 대응하여 제정된 이 법은 차별적 급여 지급이 이루어질 때마다 동일임금 청구의 제소 시효가 새로 시작된다고 규정한다. 이 법은 제소기간이 최초의 차별적 급여 결정 시점에서 시작된다는 대법원의 제한적 판시를 사실상 번복하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Women_of_the_US_Senate_with_Lilly_Ledbetter.jpg/1280px-Women_of_the_US_Senate_with_Lilly_Ledbetter.jpg" alt="미국 여성 상원의원들과 함께한 릴리 레드베터." loading="lazy" />
+<figcaption>미국 여성 상원의원들과 함께한 릴리 레드베터.<span class="credit">United States Senate - The Office of Mazie Hirono, <a href="https://commons.wikimedia.org/wiki/File:Women_of_the_US_Senate_with_Lilly_Ledbetter.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -139,6 +145,11 @@ EntgTranspG는 부적절하다는 광범위한 비판을 받아 왔다:
 
 획기적인 2023년 결정(8 AZR 450/21)에서 연방노동법원(BAG)은 여성 근로자와 동일한 업무를 수행하는 남성 근로자에게 더 높은 급여를 지급하는 것이 AGG 제22조에 따른 성차별의 추정을 형성하여 사용자에게 입증 책임을 전환한다고 판시하였다. 남성 근로자가 더 높은 급여를 협상했다는 사용자의 주장은 충분한 비차별적 정당화 사유를 구성하지 않았다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/26/Bundesarbeitsgericht.jpg" alt="에어푸르트의 독일 연방노동법원." loading="lazy" />
+<figcaption>에어푸르트의 독일 연방노동법원.<span class="credit">TomKidd, <a href="https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR 및 EU
 
 ### EU 임금투명성 지침 2023/970
@@ -165,6 +176,11 @@ EntgTranspG는 부적절하다는 광범위한 비판을 받아 왔다:
 
 **Defrenne v. Sabena (No. 2) (Case 43/75, 1976):** 법원은 동일임금 원칙이 직접 효력을 가지며 개인이 공공 및 민간 사용자 모두를 상대로 원용할 수 있다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소." loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Enderby v. Frenchay Health Authority (Case C-127/92, 1993):** 법원은 통계가 동일가치의 두 직종 -- 하나는 주로 여성이, 다른 하나는 주로 남성이 수행하는 -- 간에 현저한 임금 차이를 드러내는 경우, 격차를 정당화할 입증 책임이 사용자에게 전환된다고 확립하였다.
 
 **K.B. v. National Health Service Pensions Agency (Case C-117/01, 2004):** 법원은 성전환자를 연금 급여에서 배제하는 것이 TFEU 제157조에 따른 임금 차별을 구성한다고 판시하였다.
@@ -174,6 +190,11 @@ EntgTranspG는 부적절하다는 광범위한 비판을 받아 왔다:
 ### ECHR
 
 ECHR는 제14조와 의정서 1의 제1조를 결합하여 임금 차별을 다루었다. Andrle v. Czech Republic (Application No. 6268/08, 2011)에서 법원은 남녀 간의 차별적 연금 수급 연령이 제14조를 위반하지 않는다고 판시하며, 국가가 남녀 간의 사실적 불평등을 보상하기 위한 적극적 조치를 사용할 수 있음을 인정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권 빌딩." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권 빌딩.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

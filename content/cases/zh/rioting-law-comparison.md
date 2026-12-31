@@ -4,7 +4,8 @@ name: "骚乱罪：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较"
 occupation: ["刑法", "公共秩序", "集会自由"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/The_Riot_Act_text.jpg/1280px-The_Riot_Act_text.jpg"
+imageCredit: "Jenson, <a href=\"https://commons.wikimedia.org/wiki/File:The_Riot_Act_text.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Riot"
 lastUpdated: "2026-03-11"
@@ -66,6 +67,11 @@ lastUpdated: "2026-03-11"
 - **宪法法院2008Hun-Ka25号判决（2009年）：** 废除了夜间集会一律禁令，强化了宪法第21条规定的集会自由全天候适用。
 - **白南基水炮案（2018年）：** 确立了警察对示威执法中过度使用武力的刑事责任，确认示威期间的违法警察行为可构成刑事犯罪。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Mass_protest_in_Cheonggye_Plaza_02.jpg/1280px-Mass_protest_in_Cheonggye_Plaza_02.jpg" alt="首尔清溪广场的烛光集会。" loading="lazy" />
+<figcaption>首尔清溪广场的烛光集会。<span class="credit">Teddy Cross, <a href="https://commons.wikimedia.org/wiki/File:Mass_protest_in_Cheonggye_Plaza_02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 法律框架
@@ -103,6 +109,11 @@ lastUpdated: "2026-03-11"
 - **2021年1月6日国会大厦事件：** 虽然大多数被告被依据《反骚乱法》以外的法规起诉（如18 U.S.C. Section 1512妨碍司法、18 U.S.C. Section 231民事骚乱和40 U.S.C. Section 5104限制建筑），但该事件产生了美国历史上最大规模的联邦公共秩序起诉，超过1200名被告被起诉。平均刑期约为48天监禁，大约低于联邦量刑指南百分之四十。
 - **乔治·弗洛伊德抗议起诉（2020年）：** 联邦当局就2020年夏季抗议活动起诉了300多人，至少10名被告获判五年以上监禁，主要因示威期间纵火和破坏财产。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/2021_storming_of_the_United_States_Capitol_DSC09254-2_%2850820534063%29_%28retouched%29.jpg/1280px-2021_storming_of_the_United_States_Capitol_DSC09254-2_%2850820534063%29_%28retouched%29.jpg" alt="2021年1月6日聚集在美国国会大厦的人群。" loading="lazy" />
+<figcaption>2021年1月6日聚集在美国国会大厦的人群。<span class="credit">Tyler Merbler from USA, <a href="https://commons.wikimedia.org/wiki/File:2021_storming_of_the_United_States_Capitol_DSC09254-2_(50820534063)_(retouched).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -138,6 +149,11 @@ lastUpdated: "2026-03-11"
 - **布罗克多夫判决（BVerfGE 69, 315，1985年）：** 联邦宪法法院确立了示威权是民主社会的基本支柱，要求国家承担对集会的"友好态度"（Versammlungsfreundlichkeit）义务，在采取禁止或解散措施之前须先使用合作和降级策略。
 - **G20汉堡峰会起诉（2017年至2024年）：** 2017年7月G20峰会期间的暴力冲突产生了约3580起刑事调查。值得注意的定罪包括一名荷兰男子被判处两年半监禁和一名法国公民因煽动纵火、致人身体伤害和袭击警察被判处三年。部分诉讼程序后来被撤销，长期的起诉过程引发了关于比例原则和快速审判权的批评。
 - **欧洲人权法院面罩案（2025年）：** 欧洲人权法院裁定，德国仅因抗议者在示威中佩戴塑料面罩而对其定罪违反了公约第11条，认定该措施与任何合法公共秩序目的不成比例。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="在布罗克多夫案（1985年）中确立集会自由的联邦宪法法院。" loading="lazy" />
+<figcaption>在布罗克多夫案（1985年）中确立集会自由的联邦宪法法院。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 欧洲人权法院与欧盟框架
 
@@ -175,6 +191,11 @@ lastUpdated: "2026-03-11"
 - **Giuliani and Gaggio v. Italy（2011年）：** 因2001年八国集团热那亚峰会期间卡洛·朱利亚尼死亡事件引发，大审判庭鉴于极端暴力情况认定射击本身不违反第2条（生命权），但审查了后续调查的充分性。
 - **Yaroslav Belousov v. Russia（2016年）：** 法院认定俄罗斯侵犯了2012年莫斯科博洛特纳亚广场示威期间被捕的一名抗议者的权利，认为刑事起诉和审前拘留不成比例，构成对集会自由的干涉。
 - **欧洲人权法院诉德国——面罩案（2025年）：** 认定仅因抗议者在示威中佩戴塑料面罩而对其定罪违反了第11条，对德国蒙面禁令（Vermummungsverbot）在被动防护装备方面的适用设定了限制。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

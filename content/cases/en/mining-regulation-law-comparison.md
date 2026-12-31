@@ -4,7 +4,8 @@ name: "Mining Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Environmental Law", "Natural Resources Law", "Industrial Regulation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Bingham_Canyon_April_2005.jpg/1280px-Bingham_Canyon_April_2005.jpg"
+imageCredit: "Tim Jarrett, <a href=\"https://commons.wikimedia.org/wiki/File:Bingham_Canyon_April_2005.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mining_law"
 lastUpdated: "2026-03-11"
@@ -120,6 +121,11 @@ All mining operations require approved operating plans (Betriebspläne):
 
 Germany's lignite (Braunkohle) mining has been among the most contentious environmental issues. The coal phase-out (Kohleausstieg), legislated through the Kohleverstromungsbeendungsgesetz (2020), originally set a 2038 deadline for ending coal power, with the 2022 coalition agreement accelerating the North Rhine-Westphalia phase-out to 2030. Despite this, the village of Lützerath was demolished in January 2023 to allow expansion of the Garzweiler II open-pit lignite mine, prompting massive protests. The Federal Constitutional Court declined to issue an interim order preventing the demolition.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Garzweiler_surface_mine%2C_October_2018%2C_-01.jpg/1280px-Garzweiler_surface_mine%2C_October_2018%2C_-01.jpg" alt="Garzweiler lignite mine, whose expansion led to the clearing of Lützerath" loading="lazy" />
+<figcaption>Garzweiler lignite mine, whose expansion led to the clearing of Lützerath<span class="credit">Martin Falbisoner, <a href="https://commons.wikimedia.org/wiki/File:Garzweiler_surface_mine,_October_2018,_-01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Mine Safety
 
 The BBergG contains comprehensive mine safety provisions, supplemented by the Allgemeine Bundesbergverordnung (ABBergV) and specific ordinances for different mining methods. State mining authorities (Bergämter) conduct inspections and enforce safety requirements.
@@ -136,6 +142,11 @@ Adopted on March 11, 2024, the CRM Act addresses the EU's dependence on imported
 | Domestic processing | At least 40% of EU annual consumption |
 | Domestic recycling | At least 25% of EU annual consumption |
 | Single-country dependency | No more than 65% of any critical material from a single third country |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="Berlaymont building, headquarters of the European Commission, Brussels" loading="lazy" />
+<figcaption>Berlaymont building, headquarters of the European Commission, Brussels<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 Strategic projects receive expedited permitting (24 months for extraction; 12 months for processing) and streamlined environmental assessment.
 
@@ -154,6 +165,11 @@ The Best Available Techniques (BAT) Reference Document for the Management of Was
 ### ECHR and Mining
 
 **Tatar v. Romania (Application No. 67021/01, 2009):** Following the Baia Mare cyanide spill from a gold mine, the Court found a violation of Article 8, holding that Romania failed to protect residents from environmental contamination caused by mining operations.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights, Strasbourg" loading="lazy" />
+<figcaption>Courtroom of the European Court of Human Rights, Strasbourg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Brincat and Others v. Malta (Application No. 60908/11, 2014):** While concerning asbestos exposure at a shipyard, the Court's principles regarding state obligations to protect workers from known environmental health hazards apply equally to mining operations.
 

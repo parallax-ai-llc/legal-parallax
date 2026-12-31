@@ -4,7 +4,8 @@ name: "Legal Aid: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Civil Procedure", "Access to Justice", "Human Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Clarence_Earl_Gideon.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Clarence_Earl_Gideon.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legal_aid"
 lastUpdated: "2026-03-11"
@@ -69,6 +70,11 @@ The Korean Bar Association (대한변호사협회) operates mandatory pro bono p
 ### Legal Framework
 
 The United States has a complex, fragmented legal aid landscape combining constitutional rights (criminal only), federal funding, state programs, and private charitable provision.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Gideon_petition_for_certiorari.jpg/1280px-Gideon_petition_for_certiorari.jpg" alt="Clarence Earl Gideon's handwritten petition to the Supreme Court, which led to Gideon v. Wainwright (1963)" loading="lazy" />
+<figcaption>Clarence Earl Gideon's handwritten petition to the Supreme Court, which led to Gideon v. Wainwright (1963).<span class="credit">Clarence Earl Gideon, <a href="https://commons.wikimedia.org/wiki/File:Gideon_petition_for_certiorari.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Sixth Amendment -- Right to Counsel in Criminal Cases:** "In all criminal prosecutions, the accused shall enjoy the right...to have the Assistance of Counsel for his defence." In Gideon v. Wainwright, 372 U.S. 335 (1963), the Supreme Court held that the Sixth Amendment, as applied to the states through the Fourteenth Amendment, requires state courts to provide counsel for defendants in criminal cases who cannot afford an attorney. This right was extended to misdemeanor cases resulting in actual imprisonment in Argersinger v. Hamlin, 407 U.S. 25 (1972).
 
@@ -154,6 +160,11 @@ The Beratungshilfegesetz (Legal Advice Aid Act, 1980) provides free legal advice
 ### ECHR Article 6(3)(c) -- Criminal Legal Aid
 
 Article 6(3)(c) provides that everyone charged with a criminal offence has the right "to defend himself in person or through legal assistance of his own choosing or, if he has not sufficient means to pay for legal assistance, to be given it free when the interests of justice so require."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="A courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>A courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Salduz v. Turkey (Application No. 36391/02, Grand Chamber, November 27, 2008):** The Grand Chamber held that Article 6(3)(c) requires access to a lawyer from the first interrogation by the police, establishing that the right to legal assistance attaches at the earliest stage of criminal proceedings.
 

@@ -4,7 +4,8 @@ name: "水资源获取与水权：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "环境法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/20230331_Central_Line_of_South%E2%80%93North_Water_Transfer_in_Jiaozuo.jpg/1280px-20230331_Central_Line_of_South%E2%80%93North_Water_Transfer_in_Jiaozuo.jpg"
+imageCredit: "Windmemories, <a href=\"https://commons.wikimedia.org/wiki/File:20230331_Central_Line_of_South%E2%80%93North_Water_Transfer_in_Jiaozuo.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Water_right"
 lastUpdated: "2026-03-17"
@@ -48,6 +49,11 @@ lastUpdated: "2026-03-17"
 ### 南水北调工程
 
 南水北调工程由毛泽东于1952年提出，2002年由国务院正式批准，是人类历史上最大的水利基础设施工程：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Map_of_the_South%E2%80%93North_Water_Transfer_Project_in_China_%28blank%29.png/1280px-Map_of_the_South%E2%80%93North_Water_Transfer_Project_in_China_%28blank%29.png" alt="中国南水北调工程示意图" loading="lazy" />
+<figcaption>中国南水北调工程的东线、中线和西线。<span class="credit">Maximilian Dörrbecker (Chumwa), <a href="https://commons.wikimedia.org/wiki/File:Map_of_the_South%E2%80%93North_Water_Transfer_Project_in_China_(blank).png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **东线：** 利用古老的京杭大运河基础设施，从扬州附近的长江抽水北上，经江苏、山东、河北至天津。自2013年运行。能力：每年约148亿立方米。成本：约650亿元人民币。
 
@@ -101,6 +107,11 @@ lastUpdated: "2026-03-17"
 - **Narmada Bachao Andolan v. Union of India (2000) 10 SCC 664：** 在维持萨尔达尔萨罗瓦尔大坝的同时，法院强调了向受影响社区提供供水的义务。
 
 Jal Jeevan任务（JJM）于2019年启动，目标是到2024年（已延长）为所有农村家庭提供功能性家用水龙头连接。截至2025年，超过75%的农村家庭已连接，但水质和供水规律性仍然是挑战。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="新德里印度最高法院" loading="lazy" />
+<figcaption>印度最高法院，从宪法第21条生命权中引申出水权。<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 非洲
 
@@ -168,6 +179,11 @@ Jal Jeevan任务（JJM）于2019年启动，目标是到2024年（已延长）�
 - 设计为四个州（伯南布哥、帕拉伊巴、北里奥格兰德、塞阿拉）的390个市政当局的1200万人服务。
 - 受到环保团体和圣弗朗西斯科沿岸社区（特别是土著和河岸ribeirinho社区）的批评，他们认为该项目从已经面临压力的河流中调水，由于砍伐森林和上游用水，圣弗朗西斯科河的流量已显著减少。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/River_diversion_North_Axle_at_Rio_S%C3%A3o_Francisco_em_Jati%2C_no_Cariri%2C_Cear%C3%A1.jpg/1280px-River_diversion_North_Axle_at_Rio_S%C3%A3o_Francisco_em_Jati%2C_no_Cariri%2C_Cear%C3%A1.jpg" alt="圣弗朗西斯科河调水渠卫星图" loading="lazy" />
+<figcaption>塞阿拉州雅蒂的圣弗朗西斯科河调水工程北线卫星图。<span class="credit">Coordenação-Geral de Observação da Terra/INPE, <a href="https://commons.wikimedia.org/wiki/File:River_diversion_North_Axle_at_Rio_S%C3%A3o_Francisco_em_Jati,_no_Cariri,_Cear%C3%A1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ### 卫生改革（第14.026/2020号法律）
 
 新的《基本卫生法律框架》更新了第11.445/2007号法律，确立：
@@ -205,6 +221,11 @@ Jal Jeevan任务（JJM）于2019年启动，目标是到2024年（已延长）�
 
 **雅加达水特许经营：** 1997年雅加达供水的私有化（向Suez/Ondeo和Thames Water/Aetra授予两份25年特许经营权）成为一个焦点。中央雅加达地区法院在2015年裁定该私有化非法（后在上诉中被推翻）。特许经营权于2022-2023年到期，雅加达省政府选择不续签，通过PAM Jaya将水务恢复至公共运营。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/ConstitutionalCourtIndonesia.jpg" alt="雅加达印度尼西亚宪法法院" loading="lazy" />
+<figcaption>印度尼西亚宪法法院，以违反宪法第33条第3款为由撤销了2004年第7号水资源法。<span class="credit">Davidelit, <a href="https://commons.wikimedia.org/wiki/File:ConstitutionalCourtIndonesia.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 菲律宾：《水法典》与马尼拉水危机
 
 **第1067号总统令（菲律宾《水法典》，1976）：** 宣布所有水属于国家（第3条，实施皇室原则）并建立水占用许可制度：
@@ -222,6 +243,11 @@ Jal Jeevan任务（JJM）于2019年启动，目标是到2024年（已延长）�
 **《清洁水法》（第9275号共和国法案，2004）：** 建立水质管理框架，包括：水质标准、废水排放许可、水质管理区指定以及"污染者付费"原则。DENR（环境与自然资源部）通过环境管理局执行该法。
 
 **地下水：** 国家综合水资源管理计划（2020）将马尼拉大都会和中央吕宋的地下水枯竭确定为危急。NWRB要求地下水开采的井许可，但执法薄弱——估计马尼拉大都会的50%井未注册。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Angat_Dam_reservoir_05-2010_-_Flickr.jpg/1280px-Angat_Dam_reservoir_05-2010_-_Flickr.jpg" alt="菲律宾布拉干省安加特水坝水库" loading="lazy" />
+<figcaption>安加特水坝水库，马尼拉大都会及其两家私营供水特许经营商的主要水源。<span class="credit">Albert Lozada from Bacolod City, Philippines, <a href="https://commons.wikimedia.org/wiki/File:Angat_Dam_reservoir_05-2010_-_Flickr.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

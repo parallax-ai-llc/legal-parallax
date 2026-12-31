@@ -4,7 +4,8 @@ name: "Patent Compulsory Licensing: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Patent Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Remdesivir.jpg/1280px-Remdesivir.jpg"
+imageCredit: "Doc James, <a href=\"https://commons.wikimedia.org/wiki/File:Remdesivir.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Compulsory_license"
 lastUpdated: "2026-03-16"
@@ -91,6 +92,11 @@ Courts may order compulsory licensing of patents as an antitrust remedy when pat
 
 During the COVID-19 pandemic, the U.S. government relied primarily on the Defense Production Act (DPA, 50 U.S.C. Section 4501 et seq.) rather than formal compulsory licensing. The DPA was invoked to prioritize vaccine production, allocate scarce materials, and expand manufacturing capacity. Operation Warp Speed contracts included provisions for government rights in resulting intellectual property, and the government's advance purchase agreements provided de facto market guarantees that incentivized rapid vaccine development without formal compulsory licensing.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/COVID-19_vaccine_vial_%282024%29.jpg/1280px-COVID-19_vaccine_vial_%282024%29.jpg" alt="Vial of Spikevax COVID-19 vaccine" loading="lazy" />
+<figcaption>Rather than issuing compulsory licenses, the U.S. government relied on the Defense Production Act and Operation Warp Speed contracts to secure COVID-19 vaccine supply.<span class="credit">Whispyhistory, <a href="https://commons.wikimedia.org/wiki/File:COVID-19_vaccine_vial_(2024).jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -111,6 +117,11 @@ Germany's compulsory licensing framework combines Patent Act provisions with eme
 
 **Article 14 Grundgesetz (GG):** Patent rights are protected as property (Eigentum) under Article 14(1) GG, but Article 14(2) provides that property entails obligations and its use should serve the public interest (Sozialbindung des Eigentums). Compulsory licensing represents a determination of the content and limits of property rights (Inhalts- und Schrankenbestimmung) under Article 14(1)(2) GG, subject to proportionality requirements.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Federal Constitutional Court building in Karlsruhe" loading="lazy" />
+<figcaption>In its Remdesivir order of May 11, 2020 (1 BvR 776/20), the Bundesverfassungsgericht declined emergency relief but recognized the public interest in access to essential medicines.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BVerfG, Remdesivir Order (1 BvR 776/20, May 11, 2020):** During the early COVID-19 pandemic, a constitutional complaint was filed seeking an emergency compulsory license for remdesivir under Section 24 PatG. The Federal Constitutional Court declined to grant emergency relief, but its order provided significant guidance: the Court recognized that the public interest in access to essential medicines during a pandemic could justify compulsory licensing, while noting that the existing statutory framework (including Section 24 PatG and IfSG Section 5(2)) provided adequate mechanisms and that the applicant had not demonstrated the unavailability of remdesivir through existing supply channels. The order confirmed that compulsory licensing during public health emergencies is constitutionally permissible under Article 14(2) GG.
 
 ### Infection Protection Act (IfSG)
@@ -120,6 +131,11 @@ Germany's compulsory licensing framework combines Patent Act provisions with eme
 ### German Case Law
 
 **BGH, Raltegravir (X ZB 2/17, 2019):** The Bundesgerichtshof addressed the standard for granting compulsory licenses in the pharmaceutical context, holding that a compulsory license under Section 24 PatG may be granted where the applicant demonstrates that the public interest requires access to the patented invention, the applicant has made genuine but unsuccessful efforts to obtain a voluntary license, and the terms of the compulsory license (including remuneration) are proportionate.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/2012-07-18-Bundespatentgericht-23.jpg/1280px-2012-07-18-Bundespatentgericht-23.jpg" alt="Federal Patent Court building in Munich" loading="lazy" />
+<figcaption>The Bundespatentgericht in Munich granted a provisional compulsory license for the HIV drug raltegravir (Isentress) in 2017, later confirmed by the Bundesgerichtshof.<span class="credit">Tobias Klenze Deutsch: Autorennennung bitte wie folgt: &quot;Wikipedia / Tobias Klenze&quot; (Link auf Benutzerseite ist optional). Die Lizenz muss..., <a href="https://commons.wikimedia.org/wiki/File:2012-07-18-Bundespatentgericht-23.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 **BPatG, Isentress/Raltegravir (3 LiQ 1/16, 2017):** The Federal Patent Court granted a provisional compulsory license (einstweilige Verfügung) for a generic version of the HIV medication raltegravir, holding that the public interest in access to the medication and the applicant's prior unsuccessful licensing negotiations justified the grant. This decision was among the first compulsory licenses actually issued in modern German patent law.
 
@@ -148,6 +164,11 @@ The TRIPS Agreement (Agreement on Trade-Related Aspects of Intellectual Property
 ### Doha Declaration on TRIPS and Public Health (2001)
 
 The Doha Declaration, adopted at the WTO Ministerial Conference on November 14, 2001, affirmed that:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Centre_William-Rappard_1.jpg/1280px-Centre_William-Rappard_1.jpg" alt="Centre William Rappard, headquarters of the WTO in Geneva" loading="lazy" />
+<figcaption>The World Trade Organization, headquartered at the Centre William Rappard in Geneva, adopted the Doha Declaration on TRIPS and Public Health on November 14, 2001.<span class="credit">Jérémy Toma, <a href="https://commons.wikimedia.org/wiki/File:Centre_William-Rappard_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - The TRIPS Agreement "does not and should not prevent members from taking measures to protect public health"
 - The Agreement "should be interpreted and implemented in a manner supportive of WTO members' right to protect public health and, in particular, to promote access to medicines for all"

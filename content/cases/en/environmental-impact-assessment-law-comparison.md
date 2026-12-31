@@ -4,7 +4,8 @@ name: "Environmental Impact Assessment: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Environmental Law", "Administrative Law", "Planning Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Saemangeum_seawall.JPG/1280px-Saemangeum_seawall.JPG"
+imageCredit: "Kussy, <a href=\"https://commons.wikimedia.org/wiki/File:Saemangeum_seawall.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en\">CC BY-SA 2.1 jp</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Environmental_impact_assessment"
 lastUpdated: "2026-03-11"
@@ -88,6 +89,11 @@ The Trump administration's 2020 CEQ rule (85 Fed. Reg. 43304) significantly revi
 
 **Robertson v. Methow Valley Citizens Council, 490 U.S. 332 (1989):** The Supreme Court held that NEPA is a procedural statute that does not require agencies to adopt environmentally preferable alternatives -- it only requires that environmental consequences be considered in the decision-making process.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="The Supreme Court of the United States in Washington, D.C." loading="lazy" />
+<figcaption>The Supreme Court of the United States in Washington, D.C.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Calvert Cliffs' Coordinating Committee v. AEC, 449 F.2d 1109 (D.C. Cir. 1971):** The seminal case establishing that NEPA imposes substantive obligations on agencies to consider environmental impacts, not merely to prepare documents.
 
 ## Germany
@@ -120,6 +126,11 @@ The Umwelt-Rechtsbehelfsgesetz (UmwRG) grants recognized environmental organizat
 
 The EU EIA Directive establishes the fundamental framework:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission." loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **Annex I Projects:** Mandatory EIA for large-scale projects including refineries, power stations above 300 MW thermal, motorways, airports, chemical installations, and waste disposal facilities.
 
 **Annex II Projects:** Member states must determine whether EIA is required through screening, considering criteria in Annex III (characteristics of the project, location sensitivity, characteristics of potential impact).
@@ -148,6 +159,11 @@ The EU ratified the Convention in 2005, and its provisions are reflected in the 
 
 **Kraaijeveld (C-72/95, 1996):** The Court held that member states may not set screening thresholds so high that entire classes of projects are exempted from EIA, regardless of their potential environmental impact.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="The Court of Justice of the European Union in Luxembourg." loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Wells (C-201/02, 2004):** Established that failure to carry out a required EIA can result in the suspension or revocation of the project's development consent.
 
 **Commission v. Ireland (C-215/06, 2008):** Ireland found in breach for systematic failure to subject wind farm and peat extraction projects to EIA screening.
@@ -155,6 +171,11 @@ The EU ratified the Convention in 2005, and its provisions are reflected in the 
 ### ECHR and EIA
 
 **Hatton and Others v. United Kingdom (Application No. 36022/97, Grand Chamber, 2003):** While concerning noise from Heathrow Airport night flights, the Grand Chamber held that Article 8 requires states to consider environmental impacts in decision-making, implicitly supporting the value of EIA processes.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="The main courtroom of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The main courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Taskin and Others v. Turkey (Application No. 46117/99, 2004):** The Court found a violation of Article 8 where Turkish authorities authorized a gold mine to operate despite an EIA process that identified significant risks, establishing that the existence of an EIA process creates legitimate expectations.
 

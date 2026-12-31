@@ -4,7 +4,8 @@ name: "Subventions agricoles : analyse juridique interjuridictionnelle"
 date: "2026-03-11"
 nationality: "Comparatif"
 occupation: ["Droit agricole", "Droit du commerce", "Politique économique"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Rice_Paddy_in_Ganghwa_Island_2.jpg/1280px-Rice_Paddy_in_Ganghwa_Island_2.jpg"
+imageCredit: "Nt, <a href=\"https://commons.wikimedia.org/wiki/File:Rice_Paddy_in_Ganghwa_Island_2.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Agricultural_subsidy"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ La Corée du Sud a été à la fois plaignante et défenderesse dans des différ
 - **Agriculture Risk Coverage (ARC) :** Paiements basés sur le revenu lorsque le revenu du comté ou individuel tombe en dessous d'un repère, fournissant une couverture de pertes superficielles au-dessus des franchises d'assurance récolte
 
 **Assurance récolte fédérale :** La Federal Crop Insurance Corporation (FCIC), gérée par la USDA Risk Management Agency, administre un programme d'assurance récolte subventionné couvrant plus de 300 millions d'acres annuellement. Le gouvernement fédéral subventionne environ 62 % des primes d'assurance récolte, coûtant aux contribuables environ 10-12 milliards de dollars annuellement.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Iowa_harvest_2009.jpg/1280px-Iowa_harvest_2009.jpg" alt="Récolte de maïs dans l’Iowa ; les programmes par produit et l’assurance récolte de la Farm Bill soutiennent les agriculteurs américains." loading="lazy" />
+<figcaption>Récolte de maïs dans l’Iowa ; les programmes par produit et l’assurance récolte de la Farm Bill soutiennent les agriculteurs américains.<span class="credit">Bill Whittaker, <a href="https://commons.wikimedia.org/wiki/File:Iowa_harvest_2009.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Programmes de conservation :**
 - **Conservation Reserve Program (CRP) :** Paie aux agriculteurs des loyers annuels pour retirer les terres cultivables écologiquement sensibles pendant 10-15 ans
@@ -144,7 +150,17 @@ L'Accord sur l'agriculture de l'OMC classe le soutien intérieur en trois catég
 - Subventions au coton (la demande des « Quatre Africains du coton »)
 - Produits spéciaux pour les pays en développement (exemptions de sécurité alimentaire)
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Le bâtiment Berlaymont à Bruxelles, siège de la Commission européenne." loading="lazy" />
+<figcaption>Le bâtiment Berlaymont à Bruxelles, siège de la Commission européenne.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 Les négociations sont effectivement au point mort depuis l'effondrement ministériel de 2008, bien que des progrès progressifs aient été réalisés lors de ministérielles ultérieures (Bali 2013 : accord sur la détention de stocks publics pour la sécurité alimentaire ; Nairobi 2015 : élimination des subventions à l'exportation).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Cwr_lake_facade2.jpg" alt="Le Centre William Rappard à Genève, siège de l’Organisation mondiale du commerce." loading="lazy" />
+<figcaption>Le Centre William Rappard à Genève, siège de l’Organisation mondiale du commerce.<span class="credit">E. Murray, <a href="https://commons.wikimedia.org/wiki/File:Cwr_lake_facade2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Commerce agricole extérieur de l'UE
 

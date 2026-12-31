@@ -4,7 +4,8 @@ name: "Migrant Worker Rights: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Immigration Law", "Labor Law", "Human Rights Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Migrant_Farm_Workers-California_Agriculture_in_the_United_States.jpg/1280px-Migrant_Farm_Workers-California_Agriculture_in_the_United_States.jpg"
+imageCredit: "USDAgov, <a href=\"https://commons.wikimedia.org/wiki/File:Migrant_Farm_Workers-California_Agriculture_in_the_United_States.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Migrant_worker"
 lastUpdated: "2026-03-11"
@@ -112,6 +113,11 @@ The H-2A temporary agricultural worker program is the primary legal pathway for 
 | Workers' compensation | Required in most states |
 | Contract | Written; DOL-approved |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Mexican_Migrant_Workers_in_the_Imperial_Valley.jpg/1280px-Mexican_Migrant_Workers_in_the_Imperial_Valley.jpg" alt="Mexican farmworkers in California’s Imperial Valley" loading="lazy" />
+<figcaption>Mexican farmworkers in California’s Imperial Valley<span class="credit">Dorothea Lange, <a href="https://commons.wikimedia.org/wiki/File:Mexican_Migrant_Workers_in_the_Imperial_Valley.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### H-2B Non-Agricultural Workers
 
 The H-2B program for temporary non-agricultural labor (hospitality, landscaping, seafood processing) is capped at 66,000 per year (with supplemental allocations). Workers face similar employer-dependency issues as H-2A workers.
@@ -171,6 +177,11 @@ The EU Seasonal Workers Directive (2014/36/EU), transposed into German law, prov
 The ECHR has developed significant jurisprudence on labor exploitation of migrant workers:
 
 **Siliadin v. France (Application No. 73316/01, July 26, 2005):** The Court found a violation of Article 4 where a Togolese minor was held in conditions of domestic servitude. The Court established that states have positive obligations under Article 4 to criminalize and effectively investigate forced labor and servitude.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights, Strasbourg" loading="lazy" />
+<figcaption>Courtroom of the European Court of Human Rights, Strasbourg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Rantsev v. Cyprus and Russia (Application No. 25965/04, January 7, 2010):** The Court held that trafficking in human beings falls within the scope of Article 4. States have positive obligations to: (1) establish a legal and administrative framework to prohibit and punish trafficking; (2) protect victims when authorities are aware or ought to be aware of circumstances giving rise to a credible suspicion of trafficking; and (3) investigate potential trafficking.
 

@@ -4,7 +4,8 @@ name: "著作権のフェアユースおよびフェアディーリング：法�
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "知的財産"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg"
+imageCredit: "FrDr, <a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fair_use"
 lastUpdated: "2026-03-16"
@@ -64,6 +65,11 @@ lastUpdated: "2026-03-16"
 
 韓国の裁判所は増加する判例において第35条の5を適用してきた：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草洞にある韓国大法院" loading="lazy" />
+<figcaption>ソウル瑞草洞にある韓国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **ソウル中央地方裁判所、2014GaHap567810：** 裁判所はインターネット検索エンジンによるサムネイル画像の使用を評価するためにフェアユースの要素を適用し、情報検索を促進するという変容的目的および原著作物の市場に対する最小限の影響に基づきフェアユースを認定した。
 
 **韓国大法院（대법원）、2018Do13945（2021年）：** 大法院は第28条に基づく引用例外の範囲を取り扱い、批評または論評のための引用は引用された著作物が新たな著作物に対して従属的であり、引用がその目的により正当化されることを要すると判示した。裁判所は、第35条の5が列挙的例外が適用されない場合に追加的な柔軟性を提供すると指摘した。
@@ -92,6 +98,11 @@ lastUpdated: "2026-03-16"
 **Campbell v. Acuff-Rose Music, Inc., 510 U.S. 569 (1994)：** 最高裁判所は2 Live CrewによるRoy Orbisonの「Oh, Pretty Woman」のパロディがフェアユースに該当し得ると判示し、第1要素の下での中心的問題は新たな著作物が「変容的」であるか――異なる目的または性質をもって何かを新たに付加し、新たな表現、意味、またはメッセージで原著作物を変容させているか――であることを確立した。
 
 **Andy Warhol Foundation for the Visual Arts v. Goldsmith, 598 U.S. 508 (2023)：** 最高裁判所は変容的使用の法理を大幅に再調整した。Sotomayor裁判官の多数意見は、雑誌の表紙へのWarholのOrange Princeシルクスクリーンのライセンスは、その使用が原写真と同じ商業的ライセンス目的を有していたためフェアユースに該当しないと判示した。裁判所は、第1要素は新たな使用が原著作物から「異なる目的または性質」を有するかどうかを検討することを要求し、変容の程度は使用の商業的性質と衡量されなければならないと強調した。この判決はフェアユース分析の焦点を著作物自体の芸術的変容から問題となっている特定の使用の目的に再定位させた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>ワシントンD.C.の合衆国最高裁判所庁舎<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 教育目的のフェアユース
 
@@ -122,6 +133,11 @@ Campbellに続き、米国法はパロディ（原著作物についてコメン
 ### 引用権（著作権法第51条）
 
 第51条は公表された著作物の引用目的での複製、頒布、および公衆への伝達を許容しており、引用の範囲が特定の目的により正当化されることを条件とする。引用は新たな著作物において独立した目的（Belegfunktionまたは Zitatzweck）に資さなければならない。すなわち、論証を裏付け、例示し、または批判的に関与するものでなければならない：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所(BGH)" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所(BGH)<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **連邦通常裁判所（BGH）、Metall auf Metall (I ZR 112/06, 2008)：** BGHは当初、レコードの最小限のサンプリングでも侵害を構成すると判示したが、これはその後CJEUのPelham判決を受けて修正された。BGHの狭いアプローチはドイツの制限的伝統を示している。
 
@@ -186,6 +202,11 @@ DSM指令は新たな義務的例外を導入した：
 ### ECHRと表現の自由
 
 **Ashby Donald and Others v. France (Application No. 36769/08, 2013)：** 欧州人権裁判所は著作権の執行がECHR第10条に基づく表現の自由に対する干渉を構成し得、比例性テストの対象となると判示した。裁判所は当該事案（ファッションショーの写真の無断公開）においては干渉が正当化されると認定したが、著作権の制限は第10条の要件に照らして評価されなければならないという原則を確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所(人権宮)" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所(人権宮)<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

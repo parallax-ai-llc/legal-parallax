@@ -4,7 +4,8 @@ name: "Inheritance and Succession Law: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Succession Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg"
+imageCredit: "Subhashish Panigrahi, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Inheritance"
 lastUpdated: "2026-03-17"
@@ -29,6 +30,11 @@ Inheritance and succession law in the Global South operates at the intersection 
 ### Civil Code Succession Framework
 
 China's succession law, codified in Book Six of the Civil Code (Articles 1119-1163), replaced the Succession Law of 1985. The system reflects socialist principles of gender equality and family support obligations while accommodating economic reforms.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supreme_People%27s_Court_in_Beijing.jpg/1280px-Supreme_People%27s_Court_in_Beijing.jpg" alt="Supreme People's Court in Beijing" loading="lazy" />
+<figcaption>The Supreme People's Court in Beijing, which issues judicial interpretations of the succession book of the 2021 Civil Code.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Supreme_People%27s_Court_in_Beijing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Intestate Succession (法定继承, Articles 1127-1132):**
 - **First Order:** Spouse, children (including adopted and stepchildren who maintained a support relationship), and parents (including adoptive and stepparents who maintained a support relationship).
@@ -108,6 +114,11 @@ Governs Christians and (Part V) Parsis. Sections 31-49 provide intestate success
 
 **Testamentary Freedom:** South Africa generally permits full testamentary freedom -- there is no forced heirship. However, the Maintenance of Surviving Spouses Act 27 of 1990 allows a surviving spouse to claim reasonable maintenance from the estate, and the court may vary a will that fails to provide adequately.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="Constitutional Court of South Africa, Johannesburg" loading="lazy" />
+<figcaption>The Constitutional Court of South Africa, which struck down the customary rule of male primogeniture in Bhe v. Magistrate, Khayelitsha (2004).<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## Latin America
 
 ### Brazil: Legítima and Forced Heirship
@@ -115,6 +126,11 @@ Governs Christians and (Part V) Parsis. Sections 31-49 provide intestate success
 Brazil's succession law (Civil Code 2002, Articles 1784-1856) establishes one of the most protective forced heirship systems:
 
 **Necessary Heirs (Herdeiros Necessários, Article 1845):** Descendants, ascendants, and the surviving spouse are "necessary heirs" entitled to the legítima -- 50% of the estate (Article 1846). The testator may freely dispose of only the remaining 50% (the disposable portion, porção disponível).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Supremo_Tribunal_Federal_em_Bras%C3%ADlia.JPG/1280px-Supremo_Tribunal_Federal_em_Bras%C3%ADlia.JPG" alt="Supremo Tribunal Federal in Brasília" loading="lazy" />
+<figcaption>Brazil's Supremo Tribunal Federal, which in 2017 equalized the succession rights of spouses and stable-union partners.<span class="credit">Joehawkins, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_em_Bras%C3%ADlia.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Order of Intestate Succession (Article 1829):**
 1. Descendants in concurrence with the surviving spouse (unless married under universal community of property, or partial community with no private assets)
@@ -149,6 +165,11 @@ Indonesia's inheritance law is uniquely pluralistic, operating under three co-ex
 - Testamentary disposition (wasiat) limited to 1/3 of estate
 - **Wasiat Wajibah (Obligatory Bequest):** Articles 209 provides that adopted children and adoptive parents who do not inherit under Islamic law may receive up to 1/3 of the estate through wasiat wajibah -- an innovation not found in classical fiqh, reflecting Indonesian Islamic legal development.
 - The Supreme Court has applied wasiat wajibah to non-Muslim heirs of Muslim decedents (Decision No. 368 K/AG/1995 and subsequent decisions), providing a mechanism to include otherwise excluded heirs.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg/1280px-Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg" alt="Religious Court (Pengadilan Agama) in Bogor" loading="lazy" />
+<figcaption>A Pengadilan Agama (religious court) in Bogor; Indonesia's religious courts hear Islamic inheritance disputes under the Compilation of Islamic Law.<span class="credit">Nur Cholis, <a href="https://commons.wikimedia.org/wiki/File:Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Adat (Customary) Inheritance:** Varies dramatically by ethnic group:
 - **Javanese:** Bilateral inheritance; children inherit equally regardless of gender in many communities. The concept of segendong sepikul traditionally gave sons twice the share of daughters, but this has been increasingly replaced by equal distribution.

@@ -4,7 +4,8 @@ name: "过失责任法：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["侵权法", "民事责任", "人身伤害"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Donoghue_v_Stevenson_Snail_In_The_Bottle_Paisley_-_geograph.org.uk_-_3796571.jpg"
+imageCredit: "david cameron photographer, <a href=\"https://commons.wikimedia.org/wiki/File:Donoghue_v_Stevenson_Snail_In_The_Bottle_Paisley_-_geograph.org.uk_-_3796571.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Negligence"
 lastUpdated: "2026-03-11"
@@ -36,6 +37,11 @@ lastUpdated: "2026-03-11"
 ### 注意标准
 
 韩国的注意标准以"善良管理人的注意义务"（선량한 관리자의 주의의무）这一客观基准来衡量，源自《民法》第681条。法院评估被告是否行使了相同职业或地位的合理谨慎之人在相同情况下应当行使的注意程度。韩国大法院一贯认为，该标准应根据具体情境加以评估，需考虑活动的性质、损害的可预见性和行为的社会效用。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="首尔瑞草洞的韩国大法院大楼" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院（最高法院）大楼。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 因果关系与举证
 
@@ -69,6 +75,11 @@ lastUpdated: "2026-03-11"
 
 美国法院适用双重因果关系分析。实际原因（事实原因）通常通过"but-for"检验来确定：若非被告的过失，损害是否会发生？在涉及多个充分原因的案件中，许多司法管辖区适用Anderson v. Minneapolis, St. Paul & Sault Ste. Marie Railway Co., 146 Minn. 430 (1920)案中的"实质因素"检验。近因（法律原因）将责任限制在被告过失所创造的风险范围内的损害，如Restatement (Third)所阐述。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/LIRR_train_at_East_New_York_station%2C_December_2017.JPG/1280px-LIRR_train_at_East_New_York_station%2C_December_2017.JPG" alt="东纽约站的长岛铁路列车" loading="lazy" />
+<figcaption>长岛铁路东纽约站，引发 Palsgraf v. Long Island Railroad Co.（1928年）一案的1924年站台事故即发生于此。<span class="credit">Pi.1415926535, <a href="https://commons.wikimedia.org/wiki/File:LIRR_train_at_East_New_York_station,_December_2017.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 比较过错与共同过错
 
 美国各司法管辖区对原告过错采取以下四种处理方式之一：
@@ -97,6 +108,11 @@ lastUpdated: "2026-03-11"
 **BGB第823条第1款——侵权责任：** "故意或过失地不法侵害他人的生命、身体、健康、自由、财产或其他权利者，对因此产生的损害负赔偿义务"（Wer vorsätzlich oder fahrlässig das Leben, den Körper, die Gesundheit, die Freiheit, das Eigentum oder ein sonstiges Recht eines anderen widerrechtlich verletzt, ist dem anderen zum Ersatz des daraus entstehenden Schadens verpflichtet）。
 
 **BGB第276条——过失（Fahrlässigkeit）：** 过失被定义为未能按照日常交往中所要求的注意行事（die im Verkehr erforderliche Sorgfalt）。这是一个以被告所处地位的合理人为衡量标准的客观标准，但对以专业身份行事的人适用专业标准。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg/1280px-Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg" alt="卡尔斯鲁厄的德国联邦最高法院" loading="lazy" />
+<figcaption>德国民事和刑事案件的最高审级——位于卡尔斯鲁厄的联邦最高法院（Bundesgerichtshof）。<span class="credit">Kucharek, <a href="https://commons.wikimedia.org/wiki/File:Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 第823条第1款下的受保护权利
 
@@ -129,6 +145,11 @@ ECHR通过积极义务原则发展了关于国家过失的重要判例法，认�
 **Öneryıldız v. Turkey (Application No. 48939/99, 大审判庭2004年11月30日判决)：** 法院认定，因市政垃圾收集站甲烷爆炸导致39人死亡而违反了第2条。土耳其因在执法和警告居民方面存在过失而被追究责任，确立了国家在监管执法方面的过失可引发第2条责任。
 
 **Z and Others v. United Kingdom (Application No. 29392/95, 2001年5月10日判决)：** 法院认定，在地方社会服务部门明知情况却未能保护儿童免受长期虐待和忽视的情况下，违反了第3条，确立了不作为形式的过失可构成不人道或有辱人格的待遇。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡欧洲人权法院人权大楼" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧盟产品责任框架
 

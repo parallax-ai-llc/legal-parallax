@@ -4,7 +4,8 @@ name: "시민권과 신민 지위: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사"
 occupation: ["법률 역사", "비교법", "헌법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/Caracalla.jpg"
+imageCredit: "The Metropolitan Museum of Art, <a href=\"https://commons.wikimedia.org/wiki/File:Caracalla.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Citizenship"
 lastUpdated: "2026-03-16"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-16"
 
 카라칼라의 Constitutio Antoniniana(212년)는 P.Giessen 40에 단편적으로 보존되어 있으며, 제국의 거의 모든 자유 거주민에게 로마 시민권을 확장하였다. 칙령의 동기는 카시우스 디오(78.9)가 재정적 동기(상속세에 모든 시민을 포함하여 세수 기반을 확대)에 귀인시킨 이래 논쟁되어 왔다. 동기가 무엇이든, 법적 효과는 혁명적이었다: 역사상 최초로, 세 대륙에 걸쳐 수천만 명의 사람을 포괄하는 정체가 공통의 법적 지위를 공유하게 되었다. 사법에 대한 함의는 심대하였다 -- 적용법의 문제(로마 시민법과 지역 관습법의 공존)는 고전 법학자들이 다루고 궁극적으로 유스티니아누스의 법전화에서 해결된 복잡한 법학적 문제를 생성하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Gie%C3%9Fen%2C_MS_Papyrus_Gissensis_40_Constitutio_Antoniniana_crop.jpg/1280px-Gie%C3%9Fen%2C_MS_Papyrus_Gissensis_40_Constitutio_Antoniniana_crop.jpg" alt="제국 내 거의 모든 자유민에게 시민권을 부여한 안토니누스 칙령(212)의 단편을 담은 기센 파피루스 40." loading="lazy" />
+<figcaption>제국 내 거의 모든 자유민에게 시민권을 부여한 안토니누스 칙령(212)의 단편을 담은 기센 파피루스 40.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Gie%C3%9Fen,_MS_Papyrus_Gissensis_40_Constitutio_Antoniniana_crop.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 해방노예와 포용의 한계
 
 해방된 노예(libertini)에 대한 로마법의 취급은 시민권 체계의 포용성과 한계를 모두 보여준다. 적절한 법적 형식(vindicta, census, 또는 유언)에 따라 로마 시민에 의해 해방된 노예는 로마 시민이 되었으나, 노예적 출신의 낙인을 지고 있었다. 해방노예는 정무관직을 보유하거나 군단에 복무할 수 없었으며, 이전 주인(현재 그들의 보호자, patroni)에 대한 지속적 의무(operae)를 지고 있었다. 그러나 그들의 태생적 자유인 자녀(ingenui)는 법적 불이익을 받지 않아, 한 세대 내에 완전한 통합을 위한 메커니즘을 창출하였다. 유니아 노르바나법(19년)은 비공식적으로 해방된 노예를 위한 라틴적 유니아니(Latini Iuniani)라는 중간 지위를 창설하였으며, 이들은 라틴 권리를 받았으나 유언을 작성할 수 없었다 -- 이 불이익은 이후의 정식 해방 또는 특별 수여에 의해서만 구제되었다.
@@ -72,6 +78,11 @@ lastUpdated: "2026-03-16"
 수 왕조(605년)에서 초보적 형태로 확립되고 당·송 왕조에서 완전히 발전한 중국의 과거 제도(科舉)는 독특한 형태의 기능적 시민권을 창출하였다. 양민 지위의 모든 등록된 남성이 이론적으로 과거에 응시할 수 있었으나, 합격은 법적·사회적 지위의 변혁적 변화를 가져왔다. 진사(進士, "학사") 학위의 보유자는 부역 면제, 체형 면제, 관직 임명 자격, 유럽 귀족에 비교할 만한 사회적 명망을 획득하였다.
 
 조선왕조(1392-1897)에서의 이 제도의 한국적 적용은 과거 능력주의와 세습적 지위의 교차를 보여준다. 양반(兩班, "양반" -- 문관과 무관)은 교육적 이점과 법적 제한을 통해 과거에 대한 접근을 독점한 세습적 귀족 계급을 구성하였다. 상민(常民, 평민), 중인(中人, 기술 전문가), 천민(賤民, 노비, 백정, 연예인을 포함한 천한 신분의 사람들)이 법적 위계에서 하강하는 위치를 점하였다. 경국대전(經國大典, 1485)은 이러한 지위 구분과 차등 형벌, 혼인 제한, 관직 접근을 포함한 법적 결과를 법전화하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Xu_Yang_-_Examination_hall.jpg/1280px-Xu_Yang_-_Examination_hall.jpg" alt="18세기 궁정화가 서양(徐揚)의 두루마리 그림 중 쑤저우의 과거 시험장 부분." loading="lazy" />
+<figcaption>18세기 궁정화가 서양(徐揚)의 두루마리 그림 중 쑤저우의 과거 시험장 부분.<span class="credit">Xu Yang, <a href="https://commons.wikimedia.org/wiki/File:Xu_Yang_-_Examination_hall.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 이슬람법
 
@@ -110,6 +121,11 @@ lastUpdated: "2026-03-16"
 영국 시민권법의 기초적 판례는 Calvin's Case(1608, 7 Co. Rep. 1a)로, 재무부 법정이 스코틀랜드의 제임스 6세가 제임스 1세로서 영국 왕위에 즉위한 이후 스코틀랜드에서 태어난 로버트 캘빈이 영국 왕의 태생적 신민이며 따라서 영국에서 토지를 소유할 자격이 있다고 판시하였다. 대법관 엘스미어와 에드워드 코크 경은 이 사건을 보고하며 지속적 중요성을 가진 여러 원칙을 확립하였다. 첫째, 신민의 지위는 왕의 영토 내 출생(출생지주의, ius soli)에 의해 결정되지, 혈통(혈통주의, ius sanguinis)에 의해 결정되지 않았다. 둘째, 충성은 왕의 자연적 인격에 대해 지는 것이지, 정치체나 왕국에 대해 지는 것이 아니었다. 셋째, 신민과 주권자의 관계는 실정법이 아닌 자연법에서 비롯되는 "자연적" 관계였다.
 
 이 판례는 또한 외국인의 법적 지위를 확립하였다. 외국에서 출생한 외국인(alienigenus)은 영국에서 자유보유 토지를 소유할 수 없고, 상속할 수 없으며, 법원에서 물적 소송을 제기할 수 없고, 추가 과세의 대상이었다. 우호적 외국인(그의 주권자가 영국과 평화 관계에 있는)은 인적 소송을 제기하고 교역에 종사할 수 있었으나, 적국 외국인은 어떠한 법적 당사자 적격도 갖지 못하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b6/Edward_Coke.jpg" alt="캘빈 사건(1608) 보고서로 영국 신민 자격을 국왕 충성 관계 안의 출생에 근거 지운 에드워드 코크 경." loading="lazy" />
+<figcaption>캘빈 사건(1608) 보고서로 영국 신민 자격을 국왕 충성 관계 안의 출생에 근거 지운 에드워드 코크 경.<span class="credit">Gilbert Jackson, <a href="https://commons.wikimedia.org/wiki/File:Edward_Coke.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 귀화와 시민화
 

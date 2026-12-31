@@ -4,7 +4,8 @@ name: "チケット転売：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "消費者保護", "エンターテインメント法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Olympiastadion_FIFA_World_Cup_2006_-_TTdesign_(343167597).jpg"
+imageCredit: "Tom from Berlin, Germany, <a href=\"https://commons.wikimedia.org/wiki/File:Olympiastadion_FIFA_World_Cup_2006_-_TTdesign_(343167597).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ticket_resale"
 lastUpdated: "2026-03-11"
@@ -78,6 +79,11 @@ lastUpdated: "2026-03-11"
 ### FTCによる執行
 
 FTCはBOTS法およびFTC法第5条（不公正または欺瞞的慣行）に基づく執行措置を講じてきた。2021年、FTCはコンサートやブロードウェイ公演を含むイベントのチケットをボットで購入・転売したチケット再販業者に対して3,100万ドルの判決を獲得した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="ワシントンD.C.の連邦取引委員会ビル" loading="lazy" />
+<figcaption>チケットボットを規制するBOTS法を執行する連邦取引委員会。<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### ライブイベント業界の自主規制
 

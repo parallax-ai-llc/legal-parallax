@@ -4,7 +4,8 @@ name: "検察裁量：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑事訴訟法", "憲法", "法律倫理"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg"
+imageCredit: "APK, <a href=\"https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prosecutorial_discretion"
 lastUpdated: "2026-03-11"
@@ -70,6 +71,11 @@ lastUpdated: "2026-03-11"
 
 **United States v. Armstrong, 517 U.S. 456 (1996)：** 最高裁判所は検察官の起訴決定における「広範な裁量」を再確認し、選択的訴追を争う被告人が差別的効果と差別的意図の双方を証明しなければならないと判示した。この基準は裁判所によってほぼ充足不能と認定されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所庁舎。" loading="lazy" />
+<figcaption>ワシントンD.C.の合衆国最高裁判所庁舎。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Wayte v. United States, 470 U.S. 598 (1985)：** 裁判所は訴追の決定が「司法審査に特に不適合」であり、憲法違反の証拠がない限り裁判所は訴追決定の背後にある理由を精査すべきではないと判示した。
 
 ### 司法取引
@@ -132,6 +138,11 @@ StPO第152条第2項は以下を規定する。「法律に別段の定めがあ
 - 新たな事実が判明した場合、裁判所は拘束されない
 - 被告人の自白は自発的でなければならない
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="カールスルーエのドイツ連邦憲法裁判所。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所。<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 BVerfGE 133, 168（2013年）において連邦憲法裁判所は第257c条の合憲性を支持したが厳格な条件を課し、実務上の法定要件からの広範な逸脱（特に非公式の合意）が違憲であると認定した。
 
 ### Klageerzwingungsverfahren（強制起訴手続）
@@ -147,6 +158,11 @@ StPO第172条第2項に基づき、被害者は上級地方裁判所（Oberlande
 ### 積極的義務の法理
 
 ECHRは主として重大犯罪に対する捜査・訴追の積極的義務を通じて検察裁量に対処してきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Osman v. United Kingdom, Application No. 23452/94, Judgment of October 28, 1998：** 裁判所は第2条（生命権）が犯罪者の効果的な訴追を要求し得ることを確立したが、すべての個別事件での訴追を義務付けるものではないと判示した。
 

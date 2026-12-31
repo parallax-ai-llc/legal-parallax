@@ -4,7 +4,8 @@ name: "既判力と判決の確定力：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "民事訴訟法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Res_judicata"
 lastUpdated: "2026-03-16"
@@ -95,6 +96,11 @@ lastUpdated: "2026-03-16"
 2. **同一当事者またはその利害関係人：** 後訴が同一当事者または彼らと利害関係を有する者を含むこと。
 3. **同一の請求または訴因：** 後訴が同一の請求を含み、取引テストの下で同一の取引または出来事から生じるすべての請求として定義される。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Inside_the_United_States_Supreme_Court.jpg/1280px-Inside_the_United_States_Supreme_Court.jpg" alt="米国連邦最高裁判所の法廷。" loading="lazy" />
+<figcaption>米国連邦最高裁判所の法廷。<span class="credit">Phil Roeder, <a href="https://commons.wikimedia.org/wiki/File:Inside_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **Cromwell v. County of Sac, 94 U.S. 351 (1876)：** 遮断（請求遮断）と融合（争点遮断）を区別する基礎的判例であり、判決は訴訟された特定の請求のみならず、前訴において提起し得たすべての請求を遮断することを確立した。
 
 **Migra v. Warren City School District Board of Education, 465 U.S. 75 (1984)：** 28 U.S.C. Section 1738（完全な信義と信用条項）に基づき、連邦裁判所は州裁判所の判決に対し、判決を下した州の法の下で付与されるのと同一の遮断的効力を付与しなければならず、提起されなかった請求が連邦法上のものであっても、提起し得たが提起されなかった請求を含む。
@@ -151,6 +157,11 @@ lastUpdated: "2026-03-16"
 1. **Tenorのみが拘束力を有する：** 判決の主文部分（Tenor）——請求を認容するか棄却するかについての裁判所の裁判——が拘束力を取得する。理由（Entscheidungsgründe）は取得しない。
 2. **Streitgegenstandに限定される：** 拘束力は、求められた救済と事実的基礎（Lebenssachverhalt）の組み合わせにより定義される、判断された特定の請求（Streitgegenstand）にのみ付着する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="カールスルーエのドイツ連邦通常裁判所（Bundesgerichtshof）。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所（Bundesgerichtshof）。<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BGH, BGHZ 157, 47 (2004)：** 連邦通常裁判所は、民事判決の拘束力が理由中で解決された先決法律問題（Vorfragen）に及ばないことを再確認した。たとえこれらの問題が広範に争われていたとしてもである。理由中における過失の認定、所有権の確認、または契約条項の解釈は、異なる請求を含む後訴における再訴訟を遮断しない。
 
 ### 一般的争点遮断の不存在
@@ -203,6 +214,11 @@ lastUpdated: "2026-03-16"
 
 ECHRは、第6条に基づく公正な裁判を受ける権利および法の支配の要素としての判決の確定力に関する重要な判例法を発展させてきた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Brumarescu v. Romania [GC], Application No. 28342/95、1999年10月28日判決：** 大法廷は、検察総長が特別上訴を通じて確定判決を破棄したことが第6条第1項に内在する法的安定性の原則に違反すると判示した。裁判所は述べた：「法の支配の基本的側面の一つは法的安定性の原則であり、これは特に、裁判所が最終的に争点を判断した場合に、その裁判が疑問に付されてはならないことを要求する。」
 
 **Ryabykh v. Russia, Application No. 52854/99、2003年7月24日判決：** 裁判所は、監督審査手続が確定判決の破棄と事件の新たな審理への差戻しを認めた場合に違反を認定した。上級裁判所が拘束力ある司法判断を覆す権限は、根本的な欠陥を是正するためにのみ行使されなければならない。
@@ -225,6 +241,11 @@ ECHRは、第6条に基づく公正な裁判を受ける権利および法の支
 
 - **第36条：** ある加盟国で下された判決は、特別の手続を要することなく他の加盟国で承認される（自動承認）。
 - **第45条（拒否事由）：** 承認は以下の場合に拒否し得る：(a) 明らかに公序に反する場合；(b) 被告が防御の準備をするのに十分な時間を与えられずに送達された場合；(c) 被請求国における同一当事者間の判決と両立しない場合；(d) 同一の訴因を含む他の加盟国または第三国からの先行する判決と両立しない場合。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Sign_in_front_of_the_CJEU_complex_March_2023.png" alt="ルクセンブルクの欧州連合司法裁判所。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。<span class="credit">Luxofluxo, <a href="https://commons.wikimedia.org/wiki/File:Sign_in_front_of_the_CJEU_complex_March_2023.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

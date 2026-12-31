@@ -4,7 +4,8 @@ name: "반역죄: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "국가안보", "헌법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Constitution_of_the_United_States,_page_3.jpg/1280px-Constitution_of_the_United_States,_page_3.jpg"
+imageCredit: "Constitutional Convention, <a href=\"https://commons.wikimedia.org/wiki/File:Constitution_of_the_United_States,_page_3.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treason"
 lastUpdated: "2026-03-11"
@@ -72,6 +73,11 @@ lastUpdated: "2026-03-11"
 
 2024년 12월 3일, 윤석열 대통령은 심야 TV 연설에서 비상계엄을 선포하며, 야당 더불어민주당 내에 북한에 동조적인 "반국가 세력"이 존재한다고 주장했다. 이 선포는 국회의원들이 계엄 해제 투표를 위해 입장하는 것을 방해하라는 명령과 함께 군과 경찰 병력의 국회 건물 배치를 촉발했다. 윤은 동시에 더불어민주당 대표 이재명과 여당 대표 한동훈 등 야당 지도자들의 체포를 명령했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="서울 여의도의 국회의사당" loading="lazy" />
+<figcaption>2024년 12월 3일 선포된 비상계엄의 해제를 의결한 국회.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 비상계엄은 국회의원들이 담을 넘고 경찰 저지선을 돌파하는 극적인 상황 속에서 국회가 의결정족수를 확보하고 만장일치(190-0)로 계엄 해제를 의결하면서 약 6시간 만에 해제되었다. 헌법재판소는 이후 국회의 결정을 인정했고, 탄핵 절차가 즉시 시작되었다.
 
 2026년 2월 19일, 서울중앙지방법원은 윤에게 형법 제87조에 의한 내란죄로 무기징역을 선고했다. 법원은 윤의 계엄 선포가 진정한 국가안보 위협에 의한 것이 아니라 국회를 마비시키고 정치적 반대 세력을 제거하려는 의도에 의한 것이라고 판단했다. 전 국방부장관 김용현은 30년형을, 전 국무총리 한덕수는 23년형을 선고받았는데, 현직 국무총리가 내란죄로 유죄 판결을 받은 것은 한국 역사상 처음이었다.
@@ -120,6 +126,11 @@ lastUpdated: "2026-03-11"
 **Kawakita v. United States, 343 U.S. 717 (1952):** 미국과 일본의 이중 국적자인 Tomoya Kawakita는 제2차 세계대전 중 일본의 광산 수용소에서 통역으로 근무하면서 미국인 전쟁 포로를 잔인하게 학대한 혐의로 반역죄로 유죄 판결을 받았다. 대법원은 이중 국적자도 미국에 충성 의무를 지며 다른 국적국의 영토에 있으면서도 반역을 범할 수 있다고 판시하여 유죄를 확인했다. Kawakita는 사형을 선고받았으나, 아이젠하워 대통령이 무기징역으로 감형하고 케네디 대통령이 영구 추방 조건으로 석방을 명령했다.
 
 **Iva Toguri D'Aquino ("도쿄 로즈"), 1949:** D'Aquino는 제2차 세계대전 중 라디오 도쿄에서 선전 방송을 한 혐의로 반역죄로 유죄 판결을 받았다. 그녀는 10년 징역과 10,000달러 벌금을 선고받았다. 이 유죄 판결은 후에 오심으로 널리 인정되었다; 주요 검찰 증인들이 증언을 철회했으며, 제럴드 포드 대통령은 1977년 1월 19일 완전 사면을 부여했다 -- 미국 역사상 반역죄에 대한 최초의 대통령 사면이었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1f/Iva_Toguri_D%27Aquino_mug_shot_Sugamo_Prison_JAPAN_March_7,_1946.jpg" alt="이바 토구리" loading="lazy" />
+<figcaption>1949년 반역죄로 유죄 판결을 받고 1977년 포드 대통령에게 사면된 이바 토구리 다키노(&quot;도쿄 로즈&quot;).<span class="credit">David Shapinsky from Washington, D.C., United States, <a href="https://commons.wikimedia.org/wiki/File:Iva_Toguri_D%27Aquino_mug_shot_Sugamo_Prison_JAPAN_March_7,_1946.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 관련 연방 범죄
 
@@ -183,6 +194,11 @@ lastUpdated: "2026-03-11"
 
 반역 범죄의 기소는 법원조직법(Gerichtsverfassungsgesetz, GVG) 제120조에 따라 연방대법원(Bundesgerichtshof) 소속 연방검찰총장(Generalbundesanwalt)의 전속 관할이다. 수사는 연방범죄수사청(Bundeskriminalamt, BKA)이 수행한다. 1심 관할은 연방검찰총장이 지정한 고등법원(Oberlandesgerichte)에 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(BGH)" loading="lazy" />
+<figcaption>카를스루에의 연방대법원. 내란 사건은 연방검찰총장이 고등법원에 기소한다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 라이히스뷔르거 쿠데타 음모(2022-진행 중)
 
 2022년 12월, 독일 연방경찰은 국내 역사상 최대 규모의 대테러 작전 중 하나를 수행하여, 근대 독일 국가의 정당성을 부인하고 독일 제국이 국제법상 계속 존재한다고 주장하는 극우 운동인 라이히스뷔르거 운동과 연관된 25명을 체포했다.
@@ -229,6 +245,11 @@ ECHR 체계는 유럽평의회 회원국 전체에서 사형을 점진적으로 
 **Incal v. Turkey, Application No. 22678/93 (1998):**
 
 인민노동당(HEP) 집행위원회 위원인 Ibrahim Incal은 쿠르드인에 대한 정부 정책을 비판하는 전단지를 제작한 혐의로 터키 국가안보법에 따라 유죄 판결을 받았다. 대재판부는 터키가 제10조(표현의 자유)를 위반했다고 판시하면서, "야당 정치인인 정치인의 표현의 자유에 대한 간섭은 재판소의 가장 면밀한 심사를 요한다"고 강조했다. 이 판결은 국가안보 고려가 정치적 표현에 대한 비례적이지 않은 제한을 정당화할 수 없음을 확립했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 건물<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Castells v. Spain, Application No. 11798/85 (1992):**
 

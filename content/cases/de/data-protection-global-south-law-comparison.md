@@ -4,7 +4,8 @@ name: "Datenschutz- und Privatsphärerecht: Rechtsvergleich des Globalen Südens
 date: "2026-03-17"
 nationality: "Globaler Süden"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Technologierecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Aadhaar_enrollment_drive-10.jpg/1280px-Aadhaar_enrollment_drive-10.jpg"
+imageCredit: "Ravishyam Bangalore, <a href=\"https://commons.wikimedia.org/wiki/File:Aadhaar_enrollment_drive-10.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Information_privacy_law"
 lastUpdated: "2026-03-17"
@@ -82,6 +83,11 @@ Das Gesetz verfolgt einen „digital-by-design"-Ansatz, wobei das DPDPB als digi
 - **Anfechtung der WhatsApp-Datenschutzrichtlinie (2021):** Der Delhi High Court und die Competition Commission of India (CCI) prüften beide die Aktualisierung der WhatsApp-Datenschutzrichtlinie 2021, die die Datenweitergabe an Meta vorsah. Die CCI verhängte eine Geldstrafe von 213 crore INR gegen WhatsApp wegen wettbewerbswidrigen Verhaltens im Zusammenhang mit der Datenschutzrichtlinie.
 - **Pegasus-Spyware-Untersuchung (2021-2022):** Der Oberste Gerichtshof setzte einen technischen Ausschuss ein, um den mutmaßlichen Einsatz von Pegasus-Spyware gegen Journalisten, Politiker und Aktivisten zu untersuchen, was die Spannung zwischen Überwachungsbefugnissen und dem in Puttaswamy etablierten Datenschutzrecht verdeutlichte.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="Der Oberste Gerichtshof Indiens, der im Fall Puttaswamy (2017) Privatsphäre als Grundrecht anerkannte" loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Indiens, der im Fall Puttaswamy (2017) Privatsphäre als Grundrecht anerkannte<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Afrika (Nigeria und Südafrika)
 
 ### Südafrika
@@ -100,6 +106,11 @@ Das Gesetz verfolgt einen „digital-by-design"-Ansatz, wobei das DPDPB als digi
 - **Datenschutzverletzung des Departments of Justice and Constitutional Development (2021):** Ein Ransomware-Angriff auf das DoJ&CD gefährdete personenbezogene Daten im Master's Office-System (Testamente, Nachlässe, Treuhänder). Der Information Regulator erließ eine Durchsetzungsanordnung, die erste größere Ausübung der POPIA-Durchsetzungsbefugnisse.
 - **TransUnion Africa Datenschutzverletzung (2022):** Der Information Regulator untersuchte eine Datenschutzverletzung, die 54 Millionen Datensätze nach einem Cyberangriff durch die N4ughtySec-Gruppe betraf. Der Regulator erließ eine Durchsetzungsanordnung, die TransUnion verpflichtete, alle betroffenen Personen zu benachrichtigen und verstärkte Sicherheitsmaßnahmen umzusetzen.
 - **Information Regulator v. Department of Home Affairs (2023):** Der Information Regulator ergriff Durchsetzungsmaßnahmen gegen das Department of Home Affairs wegen POPIA-Nichteinhaltung bei der Verarbeitung biometrischer Daten für das Smart-ID-Card-System.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="Das Verfassungsgericht Südafrikas auf dem Constitution Hill in Johannesburg" loading="lazy" />
+<figcaption>Das Verfassungsgericht Südafrikas auf dem Constitution Hill in Johannesburg<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Nigeria
 

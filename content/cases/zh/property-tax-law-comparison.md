@@ -4,7 +4,8 @@ name: "房产税：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "税法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Teheran-ro_Yeongdong-daero_crossing_7.jpg/1280px-Teheran-ro_Yeongdong-daero_crossing_7.jpg"
+imageCredit: "kallerna, <a href=\"https://commons.wikimedia.org/wiki/File:Teheran-ro_Yeongdong-daero_crossing_7.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Property_tax"
 lastUpdated: "2026-03-16"
@@ -75,6 +76,11 @@ CRET于2005年卢武铉政府时期引入，作为打击不动产投机的工具
 
 韩国宪法裁判所（헌법재판소）在2006Hun-Ba112号裁定（2008年）中维持了CRET的合宪性，驳回了该税违反宪法第23条财产权和第11条平等原则的主张。法院认为，该税服务于稳定房价和纠正财富集中的正当目的。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="2008年就综合房地产税作出裁决的韩国宪法法院。" loading="lazy" />
+<figcaption>2008年就综合房地产税作出裁决的韩国宪法法院。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 法律框架
@@ -114,6 +120,11 @@ CRET于2005年卢武铉政府时期引入，作为打击不动产投机的工具
 
 **Allegheny Pittsburgh Coal Co. v. County Commission, 488 U.S. 336 (1989)：** 最高法院裁定，县评估员按购置价评估近期购买的财产同时未能更新可比财产评估的做法违反了平等保护条款。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="位于华盛顿特区的美国联邦最高法院大楼。" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦最高法院大楼。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Nordlinger v. Hahn, 505 U.S. 1 (1992)：** 法院维持了加利福尼亚州Proposition 13的购置价值制度，驳回了基于平等保护的质疑，认为该州在维护社区稳定和保护房主免受评估上涨导致流离失所方面具有合理依据。
 
 **Kelo v. City of New London, 545 U.S. 469 (2005)：** 虽然主要是一个征收案件，但该判决凸显了房产税收入与地方政府权力之间的联系，因为涉案的经济发展计划部分动机在于扩大税基。
@@ -127,6 +138,11 @@ CRET于2005年卢武铉政府时期引入，作为打击不动产投机的工具
 ### Grundsteuer改革
 
 联邦宪法法院2018年4月10日的裁决（1 BvL 11/14等）宣布现行Grundsteuer违宪，因为基础的房产估值（Einheitswerte）基于1964年1月1日（西德）和1935年1月1日（东德）的房产价值。法院认为，这些过时估值与实际房产价值之间的巨大偏差违反了《基本法》第3条第1款的平等原则，因为价值相似的房产可能因最后估值时间不同而面临截然不同的税负。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="2018年判定旧房产税估值违宪、促成Grundsteuer改革的联邦宪法法院。" loading="lazy" />
+<figcaption>2018年判定旧房产税估值违宪、促成Grundsteuer改革的联邦宪法法院。<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 法院要求立法机关在2019年12月31日前制定新法律，过渡期至2024年12月31日。新法律于2025年1月1日全面生效。
 
@@ -164,6 +180,11 @@ CRET于2005年卢武铉政府时期引入，作为打击不动产投机的工具
 ### ECHR房产税判例法
 
 ECHR一贯裁定房产税构成对财产权的合法干涉：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Sporrong and Lönnroth v. Sweden (Application No. 7151/75, 1982)：** 虽然主要涉及征收问题，但这一里程碑式案件确立了分析财产权干涉的框架，要求任何干涉服务于正当目的并在公共利益与个人权利之间保持"公平平衡"。
 

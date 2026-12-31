@@ -4,7 +4,8 @@ name: "検疫権限：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["医療法", "公衆衛生", "憲法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Venezia_-_Isola_del_Lazzaretto_Vecchio.JPG/1280px-Venezia_-_Isola_del_Lazzaretto_Vecchio.JPG"
+imageCredit: "Godromil, <a href=\"https://commons.wikimedia.org/wiki/File:Venezia_-_Isola_del_Lazzaretto_Vecchio.JPG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Quarantine"
 lastUpdated: "2026-03-11"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-11"
 
 **電子モニタリング：** COVID-19パンデミック中、韓国は携帯アプリケーションを通じた強制的な自己検疫モニタリングを実施した。検疫命令の対象者は「自家隔離安全保護」（자가격리 안전보호）アプリのインストールを義務付けられ、同アプリはGPS追跡を使用して遵守を確認した。2020年には政府が検疫違反者に対する電子リストバンドを導入し、犯罪者監視技術との比較を呼んだ。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Incheon_International_Airport_COVID-19_Quarantine_station_20200324_162549.jpg/1280px-Incheon_International_Airport_COVID-19_Quarantine_station_20200324_162549.jpg" alt="2020年3月、仁川国際空港の特別検疫所に設置されたCOVID-19検査ブース" loading="lazy" />
+<figcaption>2020年3月、仁川国際空港に設けられたCOVID-19検査用の特別検疫所。<span class="credit">*Youngjin This photo was taken with iPhone XS, <a href="https://commons.wikimedia.org/wiki/File:Incheon_International_Airport_COVID-19_Quarantine_station_20200324_162549.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### MERSの対応と教訓
 
 2015年のMERSアウトブレイク（韓国で186人の確認感染者と38人の死者をもたらした）は検疫インフラの重大な弱点を露呈し、COVID-19で効果を発揮した立法改革のきっかけとなった。MERS対応は、影響を受けた病院名の公開の遅れ、不十分な接触追跡、および移動制限に対する法的権限の不備に妨げられた。2015年および2016年のMERS後の改正は、疫学調査のための個人データ収集に関する政府の権限を拡大し、医療施設に感染管理措置の実施を義務付けた。
@@ -67,6 +73,11 @@ lastUpdated: "2026-03-11"
 
 **州の警察権：** 修正第10条は州に公衆衛生に関する主たる責任を留保しており、州境内の検疫を含む。大半の州は伝染病管理法を制定しており、その多くはジョージタウン大学オニール研究所のLawrence Gostin教授がジョンズ・ホプキンス健康安全保障センターと協力して起草し2001年12月に公表した模範州緊急保健権限法（MSEHPA）の影響を受けている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Quarantine_notice_and_city_ordinance_restricting_landings_of_steamboats_or_other_water_craft_at_or_near_Cape_Girardeau%2C_October_8%2C_1878.jpg/1280px-Quarantine_notice_and_city_ordinance_restricting_landings_of_steamboats_or_other_water_craft_at_or_near_Cape_Girardeau%2C_October_8%2C_1878.jpg" alt="蒸気船の接岸を制限した1878年のミズーリ州ケープジラードーの検疫告示" loading="lazy" />
+<figcaption>1878年の黄熱病流行時に蒸気船の接岸を制限したミズーリ州ケープジラードーの検疫告示と市条例。州・地方による検疫権限行使の初期の例である。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Quarantine_notice_and_city_ordinance_restricting_landings_of_steamboats_or_other_water_craft_at_or_near_Cape_Girardeau,_October_8,_1878.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### COVID-19の法的論争
 
 COVID-19パンデミックは連邦および州レベルの双方で検疫および移動制限権限に関する広範な訴訟を引き起こした。
@@ -76,6 +87,11 @@ COVID-19パンデミックは連邦および州レベルの双方で検疫およ
 **Biden v. Missouri (2022):** 最高裁判所は、メディケアおよびメディケイド認証施設の医療従事者に対するCOVID-19ワクチン接種義務を支持し、社会保障法に基づく長官の参加条件を課す権限の有効な行使であると認定した。
 
 **州レベルの異議申立：** 多数の州裁判所判決がロックダウン、夜間外出禁止、および集会制限を課す知事の緊急命令の合法性を扱った。Wisconsin Legislature v. Palm (2020)において、ウィスコンシン州最高裁判所は州の「より安全な自宅待機」命令を無効とし、州保健局長が規則制定手続に従わずに命令を発出したことで法定権限を超えたと判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/CDC_Headquarters_PHIL_10693.tif/lossy-page1-1280px-CDC_Headquarters_PHIL_10693.tif.jpg" alt="ジョージア州アトランタのCDCロイバル・キャンパス本部" loading="lazy" />
+<figcaption>アトランタの米国疾病予防管理センター（CDC）本部。連邦最高裁は2021年にCDCの全国的な立ち退き猶予措置を無効とした。<span class="credit">James Gathany, Centers for Disease Control and Prevention, <a href="https://commons.wikimedia.org/wiki/File:CDC_Headquarters_PHIL_10693.tif">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 罰則
 
@@ -101,6 +117,11 @@ COVID-19パンデミックは連邦および州レベルの双方で検疫およ
 
 連邦憲法裁判所（Bundesverfassungsgericht, BVerfG）は2021年11月30日に画期的な判決（1 BvR 781/21ほか）を下し、夜間外出禁止を含む「連邦緊急ブレーキ」措置の合憲性を支持した。裁判所は、夜間外出禁止が基本法第2条2項（身体の自由）、第6条（婚姻および家庭の保護）、および第8条（集会の自由）に基づく基本権を侵害するが、基本法第2条2項1文に基づく生命および健康の保護のための比例的な対応として正当化されると判示した。裁判所は、パンデミック中の不確実な科学的証拠を評価する際の立法者の広い裁量の余地を強調した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="カールスルーエのドイツ連邦憲法裁判所" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所。2021年11月30日、「連邦緊急ブレーキ」の夜間外出禁止措置を合憲と判断した。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Corona-Warn-App
 
 ドイツのデジタル接触追跡アプローチは韓国のそれと鋭く対照をなした。SAPおよびドイツテレコムが開発し2020年6月16日に開始されたCorona-Warn-Appは、GPS位置データや個人識別子を収集しない分散型のBluetoothベースのプロトコル（アップルとグーグルが開発したExposure Notification枠組み）を使用した。このプライバシー保護設計はGDPR枠組みおよびシュタージやナチス時代の監視に対する歴史的経験に根ざしたドイツのプライバシーに対する高い感受性の双方を反映していた。同アプリは4800万回以上ダウンロードされたが、2023年6月1日に運用を終了した。
@@ -124,6 +145,11 @@ COVID-19パンデミックは連邦および州レベルの双方で検疫およ
 
 **Vavřička and Others v. Czech Republic (Application No. 47621/13, Grand Chamber Judgment of April 8, 2021):** 検疫ではなく義務的小児ワクチン接種に関する事件であるが、大法廷の判決は公衆衛生事項における国家の広い裁量の余地を確認し、強制的ワクチン接種政策が第8条2項に基づく健康の保護のために「民主的社会において必要」であり得ると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所の建物" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。感染症の蔓延防止のための拘禁を定める第5条1項(e)を解釈してきた。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### COVID-19関連の申立
 
 ECtHRはCOVID-19の検疫およびロックダウン措置に異議を唱える多数の申立を受理した。Communauté genevoise d'action syndicale (CGAS) v. Switzerland (Application No. 21881/20, Grand Chamber Judgment of November 15, 2022)において、大法廷は11対6の票決で、第11条（集会および結社の自由）がパンデミック中のスイスの公共集会禁止に適用されるが、公衆衛生上の理由による政府の正当化を受け入れ違反はないと判示した。
@@ -131,6 +157,11 @@ ECtHRはCOVID-19の検疫およびロックダウン措置に異議を唱える�
 ### EUデジタルCOVID証明書
 
 2021年6月14日の規則（EU）2021/953は、EU域内の域内移動のためのワクチン接種、回復、および検査状況を確認する標準化された相互運用可能なシステムとして、EUデジタルCOVID証明書（EUDCC）枠組みを確立した。同規則は2021年7月1日に施行され、2023年6月30日に失効した。運用期間中に、EU/EEA全体で23億件以上の証明書が発行された。WHOはその後、グローバル・デジタル・ヘルス認証ネットワークの基礎としてEU DCC技術枠組みを採用した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/EU_Digital_COVID_Certificate_-_P051292-978859.jpg/1280px-EU_Digital_COVID_Certificate_-_P051292-978859.jpg" alt="EUデジタルCOVID証明書" loading="lazy" />
+<figcaption>EU域内の国境を越えた移動のため規則(EU) 2021/953により導入されたEUデジタルCOVID証明書。<span class="credit">European Commission, <a href="https://commons.wikimedia.org/wiki/File:EU_Digital_COVID_Certificate_-_P051292-978859.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### EU健康安全保障枠組み
 

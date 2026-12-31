@@ -4,7 +4,8 @@ name: "Cosmetic Surgery Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Healthcare Law", "Consumer Protection", "Medical Regulation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Ministry_of_Health_and_Welfare%28South_Korea%29.JPG/1280px-Ministry_of_Health_and_Welfare%28South_Korea%29.JPG"
+imageCredit: "Minseong Kim, <a href=\"https://commons.wikimedia.org/wiki/File:Ministry_of_Health_and_Welfare(South_Korea).JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cosmetic_surgery"
 lastUpdated: "2026-03-11"
@@ -58,6 +59,11 @@ South Korea actively promotes cosmetic surgery medical tourism through instituti
 ### Legal Framework
 
 The United States lacks a unified federal regulatory framework for cosmetic surgery. Regulation is distributed among state medical licensing boards, the FDA (for devices and injectable products), and the FTC (for advertising).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Apex_Building%2C_headquarters_of_the_Federal_Trade_Commission%2C_on_Constitution_Avenue_and_7th_Streets_in_Washington%2C_D.C.jpg/1280px-The_Apex_Building%2C_headquarters_of_the_Federal_Trade_Commission%2C_on_Constitution_Avenue_and_7th_Streets_in_Washington%2C_D.C.jpg" alt="Apex Building, headquarters of the Federal Trade Commission in Washington, D.C." loading="lazy" />
+<figcaption>In the absence of a unified federal framework, the Federal Trade Commission polices deceptive cosmetic surgery advertising while the FDA regulates devices and injectables.<span class="credit">Harrison Keely, <a href="https://commons.wikimedia.org/wiki/File:The_Apex_Building,_headquarters_of_the_Federal_Trade_Commission,_on_Constitution_Avenue_and_7th_Streets_in_Washington,_D.C.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **State Medical Practice Acts:** Each state defines through its medical practice act which professionals may perform surgical procedures and the scope of their permitted practice. Board-certified plastic surgeons, dermatologists, facial plastic surgeons, and oculoplastic surgeons commonly perform cosmetic procedures. Controversies have arisen regarding the expansion of cosmetic procedures to non-physician practitioners, including nurse practitioners and physician assistants, with states adopting varying policies.
 
@@ -117,11 +123,21 @@ The Poly Implant Prothèse (PIP) breast implant scandal, exposed in 2010, had ma
 
 Regulation (EU) 2017/745 of the European Parliament and of the Council of April 5, 2017, on medical devices applies to implantable cosmetic devices including breast implants, dermal fillers, and liposuction equipment. The MDR, fully applicable since May 26, 2021 (following extension due to the COVID-19 pandemic), replaced Directives 93/42/EEC and 90/385/EEC. Key provisions include enhanced pre-market clinical evaluation, mandatory Unique Device Identification (UDI) for traceability, strengthened notified body designation and oversight, and post-market surveillance and vigilance requirements.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Hemicycle of the European Parliament in Strasbourg" loading="lazy" />
+<figcaption>The European Parliament and the Council adopted the Medical Devices Regulation 2017/745, which covers breast implants and dermal fillers and has been fully applicable since May 26, 2021.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Annex XVI -- Non-Medical Purpose Devices:** Notably, the MDR extends its scope to certain products without a medical purpose, including contact lenses, equipment for liposuction, and equipment for laser or intense pulsed light treatments for skin resurfacing, tattoo removal, or hair removal. This was a significant expansion prompted by patient safety concerns.
 
 ### European Court of Human Rights
 
 **Csoma v. Romania (Application No. 8759/05, Judgment of January 15, 2013):** The Court addressed a case involving a woman who suffered severe complications following an illegal abortion performed by an unlicensed practitioner. While not directly a cosmetic surgery case, the judgment established principles regarding state obligations to regulate medical procedures, protect patient safety, and ensure accountability for unlicensed medical practice.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>In Csoma v. Romania (2013) the Strasbourg Court set out state obligations to regulate medical procedures, protect patient safety and hold unlicensed practitioners accountable.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Codarcea v. Romania (Application No. 31675/04, Judgment of June 2, 2009):** The Court found a violation of Article 8 where a patient suffered serious disfigurement from a cosmetic surgery procedure and the domestic legal system failed to provide effective remedies. The case underscored that states have positive obligations to ensure adequate regulation and accountability mechanisms for cosmetic surgery.
 

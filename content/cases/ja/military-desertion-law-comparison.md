@@ -4,7 +4,8 @@ name: "軍の脱走：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "軍事法", "人権法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/The_Pentagon_January_2008.jpg/1280px-The_Pentagon_January_2008.jpg"
+imageCredit: "David B. Gleason from Chicago, IL, <a href=\"https://commons.wikimedia.org/wiki/File:The_Pentagon_January_2008.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Desertion"
 lastUpdated: "2026-03-11"
@@ -91,9 +92,19 @@ lastUpdated: "2026-03-11"
 
 ボウ・バーグダール軍曹は2009年6月30日にアフガニスタンのパクティカ州の持ち場から離れ、タリバンに捕らえられ、2014年5月の物議を醸した捕虜交換により解放されるまで5年間拘束された。バーグダールは脱走（第85条）および敵前における不正行為（第99条）で起訴された。2017年10月、バーグダールは有罪を認め、不名誉除隊、二等兵への降格、俸給没収を宣告されたが、拘禁は科されなかった――この判決は大きな政治的論争を引き起こした。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/USA_PFC_BoweBergdahl_ACU_Cropped.png/500px-USA_PFC_BoweBergdahl_ACU_Cropped.png" alt="2009年にアフガニスタンで行方不明になる前の上等兵時代のボウ・バーグダール" loading="lazy" />
+<figcaption>2009年にアフガニスタンで行方不明になる前の上等兵時代のボウ・バーグダール<span class="credit">United States Army, <a href="https://commons.wikimedia.org/wiki/File:USA_PFC_BoweBergdahl_ACU_Cropped.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### エディ・スロヴィック：最後に処刑された脱走兵
 
 エディ・スロヴィック二等兵は、南北戦争以来脱走で処刑された唯一の米国軍人である。スロヴィックは1944年10月にフランスの部隊から脱走し、その後軍法会議にかけられ、有罪判決を受け、1945年1月31日に銃殺刑に処された。この事件は、脱走に対して理論上利用可能な極刑の例示として歴史的に重要であり続けるが、その後80年以上にわたりこの刑が適用されていないことは、脱走に対する死刑が事実上廃止されていることを示唆する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Plot_%22E%22%2C_Oise-Aisne_American_Cemetery.jpg/500px-Plot_%22E%22%2C_Oise-Aisne_American_Cemetery.jpg" alt="エディ・スロヴィクが1987年まで埋葬されていたオワーズ=エーヌ米軍墓地のE区画" loading="lazy" />
+<figcaption>エディ・スロヴィクが1987年まで埋葬されていたオワーズ=エーヌ米軍墓地のE区画<span class="credit">Timothy O'Connor, <a href="https://commons.wikimedia.org/wiki/File:Plot_%22E%22,_Oise-Aisne_American_Cemetery.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### ベトナム戦争時代の脱走
 
@@ -137,6 +148,11 @@ lastUpdated: "2026-03-11"
 ### 欧州人権裁判所
 
 **Bayatyan v. Armenia [GC]（申立番号23459/03、2011年）：** 大法廷のこの画期的判決は、良心的兵役拒否の権利が第9条（思想、良心および信教の自由）の下で保護されることを確立した。裁判所は、第4条(3)(b)――兵役を「強制労働」の定義から除外する規定――が良心的兵役拒否を条約の保護から暗黙に排除するとしていた従前の立場を覆した。裁判所は、代替的民間服務の選択肢がない中で兵役を拒否したエホバの証人の訴追および収監は第9条に違反すると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Adyan and Others v. Armenia（申立番号75604/11、2017年）：** 裁判所は、代替服務が存在する場合であっても、それは真に民間的な性質のものでなければならないと認定した。軍の監督下にあり軍事的規律の要素を含むアルメニアの代替服務は、Bayatyan判決で確立された要件を満たさなかった。
 

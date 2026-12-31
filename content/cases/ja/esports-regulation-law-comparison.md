@@ -4,7 +4,8 @@ name: "eスポーツ規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["エンターテインメント法", "スポーツ法", "デジタル経済"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/2015_League_of_Legends_World_Championship_group_stage_%28124787029%29.jpg/1280px-2015_League_of_Legends_World_Championship_group_stage_%28124787029%29.jpg"
+imageCredit: "Bruce Liu, <a href=\"https://commons.wikimedia.org/wiki/File:2015_League_of_Legends_World_Championship_group_stage_(124787029).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Esports"
 lastUpdated: "2026-03-11"
@@ -50,6 +51,11 @@ eスポーツ規制――競技ビデオゲームを専門的活動、観客向�
 - 契約期間中の選手のストリーミングおよびコンテンツ作成権
 - 移籍金の透明性
 - 引退後のキャリア支援措置
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/2015_League_of_Legends_World_Championship_group_stage_%28124740485%29.jpg/1280px-2015_League_of_Legends_World_Championship_group_stage_%28124740485%29.jpg" alt="2015年リーグ・オブ・レジェンド世界選手権グループステージのプロ選手たち。" loading="lazy" />
+<figcaption>2015年リーグ・オブ・レジェンド世界選手権グループステージのプロ選手たち。<span class="credit">Bruce Liu, <a href="https://commons.wikimedia.org/wiki/File:2015_League_of_Legends_World_Championship_group_stage_(124740485).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### シャットダウン制度と年齢制限
 

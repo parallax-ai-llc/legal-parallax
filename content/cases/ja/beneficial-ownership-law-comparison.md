@@ -4,7 +4,8 @@ name: "実質的所有者の透明性：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["企業法", "マネーロンダリング対策", "金融規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Mossack_Fonseca_sign.JPG/1280px-Mossack_Fonseca_sign.JPG"
+imageCredit: "Valenciano, <a href=\"https://commons.wikimedia.org/wiki/File:Mossack_Fonseca_sign.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Beneficial_ownership"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ KoFIUは、実質的所有者要件を含むAML義務の執行を調整する。
 ### 法的枠組み
 
 米国は歴史的に連邦レベルの実質的所有者開示要件を欠いており、会社設立は自然人の所有者の義務的開示なしに州レベルで行われていた。これはCorporate Transparency Act（CTA）により変化した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/United_States_Treasury_building_2023.jpg/1280px-United_States_Treasury_building_2023.jpg" alt="ワシントンD.C.の米国財務省" loading="lazy" />
+<figcaption>ワシントンの米国財務省。企業透明性法を所管する財務省傘下のFinCENが連邦実質的支配者データベースを管理する。<span class="credit">Wisneyykarin, <a href="https://commons.wikimedia.org/wiki/File:United_States_Treasury_building_2023.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Corporate Transparency Act（31 U.S.C. Sections 5336）：** 2021年度National Defense Authorization Actの一部として2021年1月1日に制定された。CTAは「報告会社」に対し、米国財務省の一局であるFinancial Crimes Enforcement Network（FinCEN）への実質的所有者情報の報告を要求する。
 
@@ -133,6 +139,11 @@ Joined Cases C-37/20 and C-601/20における画期的な判決（2022年11月22
 - 干渉は厳格に必要な範囲に限定されていない。同規定はいかなる正当化も要求することなく、本質的に無制限の者にアクセスを付与する。
 - マネーロンダリング及びテロ資金供与の防止という目的は、正当ではあるものの、基本的権利のかかる広範な制限を正当化しない。
 - したがって同規定は無効である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。全加盟国に適用されるEU法を解釈する。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 2024年AMLパッケージ
 

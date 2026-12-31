@@ -4,7 +4,8 @@ name: "学生債務規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["教育法", "消費者保護", "金融規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/03/Elizabeth_Warren_speaks_during_student_debt_cancellation_protest_outside_of_the_Supreme_Court_FqE6nxYXsAALKcq.jpg"
+imageCredit: "Office of U.S. Senator Elizabeth Warren, <a href=\"https://commons.wikimedia.org/wiki/File:Elizabeth_Warren_speaks_during_student_debt_cancellation_protest_outside_of_the_Supreme_Court_FqE6nxYXsAALKcq.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Student_debt"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ lastUpdated: "2026-03-11"
 
 米国の学生ローン制度は主として1965年の高等教育法第IV編（20 U.S.C. §§1070-1099e）によって規律され、教育省の連邦学生支援局を通じて運営されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="ワシントンD.C.の米国連邦最高裁判所。Biden v. Nebraska(2023年)は政権の大規模な学生ローン免除計画を無効とした。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。Biden v. Nebraska(2023年)は政権の大規模な学生ローン免除計画を無効とした。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 連邦ローンプログラム
 
 | プログラム | 説明 | 年間限度額（扶養学部生） | 利率（2024-25年度） |
@@ -108,6 +114,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツの学生の資金調達に対するアプローチは米国および韓国のモデルとは根本的に異なり、経済的手段にかかわらず高等教育へのアクセスが可能であるべきという原則を反映している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Beratungszentrum-Studienfinanzierung-Baf%C3%B6g-Amt-Studentenwerk-Universitaet-Hamburg.jpg/1280px-Beratungszentrum-Studienfinanzierung-Baf%C3%B6g-Amt-Studentenwerk-Universitaet-Hamburg.jpg" alt="ハンブルク学生支援機関のBAföG窓口。BAföGの支援の半分は給付で、貸与部分には返済上限がある。" loading="lazy" />
+<figcaption>ハンブルク学生支援機関のBAföG窓口。BAföGの支援の半分は給付で、貸与部分には返済上限がある。<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:Beratungszentrum-Studienfinanzierung-Baf%C3%B6g-Amt-Studentenwerk-Universitaet-Hamburg.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **連邦教育訓練促進法（Bundesausbildungsförderungsgesetz、BAföG）：** 1971年に制定されたBAföGは学生に対して必要性に基づく財政支援を提供している。その主要な特徴は、50%が給付金、50%が無利子ローンという構造であり、ローン部分は（受給したBAföGの総額にかかわらず）10,010ユーロに上限が設けられている。
 

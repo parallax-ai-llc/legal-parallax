@@ -4,7 +4,8 @@ name: "사형제도: 글로벌 사우스 법률 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "인권법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg"
+imageCredit: "Stefan Schäfer, Lich, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Capital_punishment"
 lastUpdated: "2026-03-17"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-17"
 
 사형의 2년 유예집행(死刑缓期二年执行, sixing huanqi liangnian zhixing, "사환")은 중국 고유의 제도이다. 형법 제50조는 유예 선고를 받은 수형자가 2년간 고의 범죄를 저지르지 않으면 무기징역으로 감형되고, 공훈이 있으면 15-20년 유기징역으로 감형될 수 있다고 규정한다. 제9차 개정은 특히 거액의 횡령 사건에서 법원이 무기징역 감형 후 감형이나 가석방이 불가하다고 동시에 결정할 수 있도록 추가하였다(제383조 제4항). 실무상 유예 사형의 대다수는 감형으로 귀결되어 "사환"은 기능적으로 무기징역과 동등하다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supreme_People%27s_Court_in_Beijing.jpg/1280px-Supreme_People%27s_Court_in_Beijing.jpg" alt="2007년부터 모든 사형 판결을 재검토해 온 베이징의 최고인민법원" loading="lazy" />
+<figcaption>2007년부터 모든 사형 판결을 재검토해 온 베이징의 최고인민법원<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Supreme_People%27s_Court_in_Beijing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 집행 방법과 비밀주의
 
 중국은 1997년 형법 개정과 약물 주사를 촉진하는 최고인민법원 명령 제7호(2008)에 따라 주된 집행 방법을 총살(枪决, qiangjue)에서 약물 주사(注射死刑, zhushe sixing)로 전환하였다. 고정 집행 시설이 없는 지역에서는 약물 주사 시설을 갖춘 이동 집행차(流动执行车, liudong zhixing che)가 사용된다. 집행 통계는 국가기밀보호법(保守国家秘密法, 2010년 개정) 제9조에 따라 국가 기밀로 분류되어 있다. 두이화재단(Dui Hua Foundation), 코넬 세계사형센터(Cornell Center on the Death Penalty Worldwide), 국제앰네스티(Amnesty International)는 부분적 데이터, 정보원 정보, 언론 모니터링에 기반한 추정치를 제공하며, 일관되게 중국의 연간 집행 건수를 수천 건으로 추산하고 있다.
@@ -54,6 +60,11 @@ lastUpdated: "2026-03-17"
 사형 적용에 관한 대법원의 체계는 Bachan Singh v. State of Punjab (1980) 2 SCC 684의 획기적 판결에 기반한다. 이 판결은 헌법 제14조, 제19조, 제21조에 따른 사형의 합헌성을 인정하면서도 "대안적 선택이 의문의 여지 없이 배제되는 가장 드문 중의 드문 사건"에서만 부과되어야 한다고 확립하였다. Sarkaria 대법관의 다수 의견은 가중 사유(예: 계획성, 극단적 잔혹성, 피해자 취약성, 반사회적 또는 혐오스러운 성질)와 감경 사유(예: 청소년기, 정신 상태, 교화 가능성, 전과 없음)를 형량하는 균형 심사를 확립하였다.
 
 법원은 Machhi Singh v. State of Punjab (1983) 3 SCC 470에서 사형이 정당화되는 사건을 유형화하고자 하였다: (1) 범행 방법(극히 잔혹하고, 기괴하며, 악마적인); (2) 동기(완전한 타락과 비열함을 나타내는); (3) 반사회적 또는 사회적으로 혐오스러운 성질; (4) 규모(피해자 수, 지역사회 영향); (5) 피해자의 특성(아동, 무력한 자, 보호 대상자). 이러한 지침에도 불구하고 국립법대 델리의 Project 39A의 실증 연구는 상당한 불일치를 기록하였다: 유사한 상황의 피고인들이 재판관의 선호, 지역적 편차, 법률 대리의 질에 따라 다른 형량을 받고 있다. Project 39A의 "인도 사형 보고서"(2016)에 따르면 사형수의 74.1%가 경제적으로 취약한 배경 출신이며 76%가 하위 카스트(달리트, OBC) 또는 종교적 소수자이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Supreme_Court_of_India_02.jpg/1280px-Supreme_Court_of_India_02.jpg" alt="바찬 싱 판결(1980)에서 사형을 &quot;극히 드문 경우 중에서도 가장 드문 경우&quot;로 한정한 인도 대법원" loading="lazy" />
+<figcaption>바찬 싱 판결(1980)에서 사형을 &quot;극히 드문 경우 중에서도 가장 드문 경우&quot;로 한정한 인도 대법원<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 최근 집행
 
@@ -87,6 +98,11 @@ lastUpdated: "2026-03-17"
 
 폐지는 1996년 헌법(제11조: "모든 사람은 생명권을 가진다")에 공고히 되었으며 1997년 형법 개정법(법률 105호)이 사형을 최대형인 무기징역으로 대체하였다. 약 453명의 사형수의 형이 감형되었다. 여론은 일관되게 부활을 지지하지만(여론조사에서 60-70% 지지), 헌법적 보호는 3분의 2 국회 다수결에 의한 헌법 개정을 요구하며 어떤 정당도 이를 추구하지 않았다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Constitutional_Court_of_South_Africa_-_Foyer.jpg/1280px-Constitutional_Court_of_South_Africa_-_Foyer.jpg" alt="첫 주요 판결인 S v Makwanyane(1995)로 사형을 폐지한 남아프리카공화국 헌법재판소의 로비" loading="lazy" />
+<figcaption>첫 주요 판결인 S v Makwanyane(1995)로 사형을 폐지한 남아프리카공화국 헌법재판소의 로비<span class="credit">Ossewa, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa_-_Foyer.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 라틴아메리카
 
 ### 브라질: 뿌리 깊은 폐지
@@ -117,6 +133,11 @@ lastUpdated: "2026-03-17"
 
 헌법재판소는 결정 제2-3/PUU-V/2007호에서 마약 범죄에 대한 사형의 합헌성을 인정하면서, 생명권(제28A조)을 제한 조항(제28J조 제2항: 권리는 "민주사회에서 도덕성, 종교적 가치, 안전 및 공공질서에 관한 정당한 요구를 충족하기 위하여" 법률로 정해진 제한에 따른다)과 함께 읽어야 한다고 판시하였다. 법원은 인도네시아 헌법의 생명권이 절대적이 아니라고 지적하면서 유럽협약의 보다 강력한 보호와 구별하였다. 그러나 법원은 집행 전 사형수에 대해 최소 10년의 대기 기간을 의무화하였으며, 2024년 정부는 신형법(KUHP) 규정 검토를 위해 집행 유예를 발표하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Pemandangan_pesisir_selatan_Nusakambangan.jpg/1280px-Pemandangan_pesisir_selatan_Nusakambangan.jpg" alt="사형이 집행되는 인도네시아의 교도소 섬 누사캄방안의 남쪽 해안" loading="lazy" />
+<figcaption>사형이 집행되는 인도네시아의 교도소 섬 누사캄방안의 남쪽 해안<span class="credit">Tyo Satriany, <a href="https://commons.wikimedia.org/wiki/File:Pemandangan_pesisir_selatan_Nusakambangan.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 필리핀: 폐지-부활의 순환
 
 필리핀의 사형 관련 변동은 세계적으로 유례가 없다. 1987년 헌법(제3조 제19절 제1항)은 "과도한 벌금을 부과하여서는 안 되며, 잔인하고 품위를 손상하거나 비인도적인 형벌을 가하여서는 안 된다. 또한 흉악 범죄와 관련된 불가피한 사유가 없는 한 사형을 부과하여서는 안 된다"고 규정하였다. 공화국법 7659(1993)는 살인, 강간, 유괴, 마약 밀매, 약탈 등 흉악 범죄에 대해 사형을 부활시켰다. 1999년부터 2006년 사이에 필리핀은 약물 주사로 7명을 집행하였다(첫 번째가 1999년 레오 에체가레이(Leo Echegaray)로, 대법원의 People v. Echegaray, G.R. No. 117472, 1996 판결에서 RA 7659의 합헌성이 인정된 후).
@@ -125,11 +146,21 @@ lastUpdated: "2026-03-17"
 
 두테르테(Duterte) 행정부(2016-2022) 시기에 하원은 마약 관련 범죄에 대한 사형 부활 법안(하원법안 4727)을 통과시켰으나(2017년 3월), 상원은 이에 대해 조치를 취하지 않았다. 마르코스(Marcos) 행정부는 부활을 우선시하지 않았으나 개별 의원들이 계속 부활 법안을 제출하고 있다. 필리핀은 RA 9346의 이행 체계 하에 2007년 시민적 및 정치적 권리에 관한 국제규약 제2선택의정서(폐지 목적)를 비준하여 부활에 대한 국제법적 장애를 만들었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Batasang_Pambansa_Plenary_Hall.jpg/1280px-Batasang_Pambansa_Plenary_Hall.jpg" alt="사형제 부활이 거듭 논의되어 온 필리핀 하원 본회의장" loading="lazy" />
+<figcaption>사형제 부활이 거듭 논의되어 온 필리핀 하원 본회의장<span class="credit">Congress of the Philippines, <a href="https://commons.wikimedia.org/wiki/File:Batasang_Pambansa_Plenary_Hall.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 비교 분석
 
 ### 폐지의 궤적
 
 글로벌 사우스는 폐지가 선형적이거나 돌이킬 수 없는 과정이 아님을 보여준다. 남아프리카공화국은 아파르트헤이트 이후 헌법적 전환을 통해 폐지를 달성하였다. 브라질의 폐지는 현대 인권 운동 이전에 뿌리를 둔 깊은 역사적 기반을 가진다. 콜롬비아는 지속적인 무력 충돌에도 불구하고 한 세기 이상 전에 사형을 폐지하였다. 멕시코는 2005년 헌법적으로 폐지하였다. 필리핀은 폐지, 부활, 재폐지를 거쳤다. 중국은 사형 대상 범죄를 줄였으나 폐지를 향한 궤적은 보이지 않는다. 인도는 사형을 유지하되 드물게 집행한다. 나이지리아는 법률상 유지하되 사실상의 유예를 지키고 있다. 인도네시아는 주로 마약 범죄에 대해 적극적으로 집행한다. 이러한 다양한 궤적은 모든 국가가 불가피하게 폐지를 향해 나아간다는 목적론적 가정에 도전한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Capital_punishment_in_the_world.png/1280px-Capital_punishment_in_the_world.png" alt="세계 각국의 사형제도 현황 지도" loading="lazy" />
+<figcaption>세계 각국의 사형제도 현황 지도<span class="credit">Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Capital_punishment_in_the_world.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 헌법적 체계
 

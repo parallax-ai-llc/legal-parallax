@@ -4,7 +4,8 @@ name: "농업 보조금: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["농업법", "통상법", "경제정책"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Rice_Paddy_in_Ganghwa_Island_2.jpg/1280px-Rice_Paddy_in_Ganghwa_Island_2.jpg"
+imageCredit: "Nt, <a href=\"https://commons.wikimedia.org/wiki/File:Rice_Paddy_in_Ganghwa_Island_2.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Agricultural_subsidy"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ lastUpdated: "2026-03-11"
 - **농업위험보장(ARC):** 카운티 또는 개인 수입이 기준 이하로 하락할 때의 수입 기반 지급, 작물 보험 자기부담금 이상의 얕은 손실 보장 제공
 
 **연방 작물 보험:** USDA 위험관리기관이 관리하는 연방작물보험공사(FCIC)가 연간 3억 에이커 이상을 보장하는 보조 작물 보험 프로그램을 관리한다. 연방 정부가 작물 보험료의 약 62%를 보조하여, 납세자에게 연간 약 100-120억 달러의 비용이 든다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Iowa_harvest_2009.jpg/1280px-Iowa_harvest_2009.jpg" alt="아이오와의 옥수수 수확. 농업법(Farm Bill)의 품목 프로그램과 작물보험이 미국 농가를 지원한다." loading="lazy" />
+<figcaption>아이오와의 옥수수 수확. 농업법(Farm Bill)의 품목 프로그램과 작물보험이 미국 농가를 지원한다.<span class="credit">Bill Whittaker, <a href="https://commons.wikimedia.org/wiki/File:Iowa_harvest_2009.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **보전 프로그램:**
 - **보전유보프로그램(CRP):** 환경적으로 민감한 농경지를 10-15년간 휴경하는 대가로 연간 임대료 지급
@@ -144,7 +150,17 @@ WTO 농업협정은 국내 지원을 세 범주로 분류한다:
 - 면화 보조금("Cotton Four" 아프리카 국가의 요구)
 - 개도국을 위한 특별상품(식량안보 면제)
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="브뤼셀에 있는 유럽연합 집행위원회 본부 베를레몽 빌딩." loading="lazy" />
+<figcaption>브뤼셀에 있는 유럽연합 집행위원회 본부 베를레몽 빌딩.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 협상은 2008년 장관급 회의 실패 이후 사실상 중단되었으나, 후속 장관급 회의에서 점진적 진전이 있었다(발리 2013: 공적 비축의 식량안보 합의; 나이로비 2015: 수출 보조금 철폐).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Cwr_lake_facade2.jpg" alt="세계무역기구(WTO) 본부인 제네바의 윌리엄 라파드 센터." loading="lazy" />
+<figcaption>세계무역기구(WTO) 본부인 제네바의 윌리엄 라파드 센터.<span class="credit">E. Murray, <a href="https://commons.wikimedia.org/wiki/File:Cwr_lake_facade2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### EU 대외 농업 무역
 

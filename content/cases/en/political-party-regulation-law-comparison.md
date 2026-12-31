@@ -4,7 +4,8 @@ name: "Political Party Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Election Law", "Constitutional Law", "Democratic Theory"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg"
+imageCredit: "Wei-Te Wong, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Political_party"
 lastUpdated: "2026-03-11"
@@ -81,6 +82,11 @@ South Korea's party system is characterized by frequent party creation, merger, 
 - The ruling party has changed its name multiple times (e.g., Saenuri Party -> Liberty Korea Party -> People Power Party)
 - This fluidity reflects the relatively weak institutionalization of Korean political parties compared to Western democracies
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/Seoul-National.Assembly-02.jpg" alt="The National Assembly Proceeding Hall in Yeouido, Seoul." loading="lazy" />
+<figcaption>The National Assembly Proceeding Hall in Yeouido, Seoul.<span class="credit">frakorea, <a href="https://commons.wikimedia.org/wiki/File:Seoul-National.Assembly-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Legal Framework
@@ -106,6 +112,11 @@ States regulate parties primarily through ballot access laws:
 
 **California Democratic Party v. Jones, 530 U.S. 567 (2000):** The Court struck down California's blanket primary system (allowing any voter to participate in any party's primary), holding that it violated parties' First Amendment right to choose their own candidates.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The United States Supreme Court Building in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Tashjian v. Republican Party of Connecticut, 479 U.S. 208 (1986):** The Court struck down a state law prohibiting parties from opening their primaries to independent voters, holding that parties have a constitutional right to define their own membership and participation criteria.
 
 **Timmons v. Twin Cities Area New Party, 520 U.S. 351 (1997):** The Court upheld state bans on fusion candidacies (multiple parties nominating the same candidate), giving states latitude to maintain the two-party system's stability.
@@ -128,6 +139,11 @@ The United States has a deeply entrenched two-party system, maintained through:
 ### Legal Framework
 
 Germany's party regulation is the most constitutionally developed in the world, reflecting the Grundgesetz's deliberate institutional design to prevent the failures of the Weimar Republic.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="The Reichstag building in Berlin, seat of the German Bundestag." loading="lazy" />
+<figcaption>The Reichstag building in Berlin, seat of the German Bundestag.<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 21 Grundgesetz:**
 1. "Political parties shall participate in the formation of the political will of the people. They may be freely established. Their internal organization must conform to democratic principles. They must publicly account for their assets and for the sources and use of their funds and assets."
@@ -162,6 +178,11 @@ The requirement for internal democratic organization is uniquely German:
 
 **NPD Ban Proceedings:**
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="The Federal Constitutional Court in Karlsruhe, the only body that may ban a German political party." loading="lazy" />
+<figcaption>The Federal Constitutional Court in Karlsruhe, the only body that may ban a German political party.<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 | Proceeding | Year | Outcome |
 |-----------|------|---------|
 | First NPD ban attempt | 2003 | Discontinued due to extensive use of government informants (V-Leute) in NPD leadership (BVerfGE 107, 339) |
@@ -179,6 +200,11 @@ The Federal Office for the Protection of the Constitution (Bundesamt für Verfas
 ### ECHR Jurisprudence on Party Dissolution
 
 **Refah Partisi (The Welfare Party) and Others v. Turkey (Application Nos. 41340/98, 41342/98, 41343/98, 41344/98, Grand Chamber, February 13, 2003):** The landmark ECHR case on party dissolution. The Court upheld Turkey's dissolution of the Welfare Party (then the country's largest party), finding no violation of Article 11:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 | Element | Court's Finding |
 |---------|----------------|

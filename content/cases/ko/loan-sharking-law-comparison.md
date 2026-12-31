@@ -4,7 +4,8 @@ name: "사채업: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "금융 규제", "소비자 보호"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg/1280px-Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg"
+imageCredit: "Quinten Metsys, <a href=\"https://commons.wikimedia.org/wiki/File:Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Loan_shark"
 lastUpdated: "2026-03-11"
@@ -83,6 +84,11 @@ lastUpdated: "2026-03-11"
 
 조직범죄 관련 규제법(RICO, 18 U.S.C. § 1962)은 조직화된 사채업 영업에 대해 광범위하게 사용되어 왔다. RICO는 조직범죄 활동의 패턴을 요구하며, 공갈적 신용 거래는 조직범죄 활동의 정의에 포함된다. RICO 유죄 판결은 건당 최대 20년의 형벌과 수익의 의무적 몰수를 수반한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/57/Mafioso_Joseph_Valachi_%28cropped%29.jpg" alt="1963년 미국 상원 청문회에서 고리대금을 포함한 마피아 조직범죄를 증언한 조지프 발라치" loading="lazy" />
+<figcaption>1963년 미국 상원 청문회에서 고리대금을 포함한 마피아 조직범죄를 증언한 조지프 발라치.<span class="credit">Warren K. Leffler, <a href="https://commons.wikimedia.org/wiki/File:Mafioso_Joseph_Valachi_(cropped).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 주 이자율 상한법
 
 주 이자율 상한법은 크게 다르다:
@@ -123,6 +129,11 @@ lastUpdated: "2026-03-11"
 
 BGB 제138조 제2항은 고리 계약을 처음부터 무효(nichtig)로 한다. 차입인은 이자 없이 원금만을 상환할 의무를 진다. 법원은 추가로 부당이득 원칙(BGB 제812조)에 따라 대부업자에게 이미 지급된 고리 이자의 반환을 명할 수 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="폭리적 대출을 민법 제138조에 따라 무효로 보는 판례를 형성한 독일 연방대법원(BGH)" loading="lazy" />
+<figcaption>폭리적 대출을 민법 제138조에 따라 무효로 보는 판례를 형성한 독일 연방대법원(BGH).<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### 형벌 구조
 
 | 범죄 | 조항 | 형벌 |
@@ -147,6 +158,11 @@ BGB 제138조 제2항은 고리 계약을 처음부터 무효(nichtig)로 한다
 ### 유럽인권재판소 판례법
 
 **Siliadin v. France (Application No. 73316/01, 2005):** 주로 강제 노동 사건이나, 피해자가 누적된 채무를 통해 착취적 관계에 얽히는 채무 노예에 대한 법원의 분석은 극단적 사채업에 적용 가능한 원칙을 확립하였다. 법원은 착취적 경제 관계로 인한 노예 상태에 대해 보호하는 제4조에 따른 적극적 의무를 인정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Chowdury and Others v. Greece (Application No. 21884/15, 2017):** 법원은 강제 노동과 인신매매를 다루며, 채무 노예를 수반하는 경제적 착취가 제4조를 위반한다고 인정하였다. 전통적 사채업 사건은 아니나, 이 결정은 개인을 노예 상태로 전락시키는 경제적 착취에 대해 국가가 대응해야 한다는 점을 강화하였다.
 

@@ -4,7 +4,8 @@ name: "水利権：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["財産法", "環境法", "天然資源法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Soyang_River_Dam_231207.jpg/1280px-Soyang_River_Dam_231207.jpg"
+imageCredit: "Youngjin, <a href=\"https://commons.wikimedia.org/wiki/File:Soyang_River_Dam_231207.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Water_right"
 lastUpdated: "2026-03-11"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-11"
 ### 表層水（河川法）
 
 河川法（하천법）は河川を国家河川（국가하천）と地方河川（지방하천）に分類している。すべての河川は公有財産に分類され、基本的な家庭用水を超える河川水の使用には関係河川管理当局からの許可が必要とされる。同法は水の取水、転用、および使用のための許可制度を定めており、許可は利用可能な水量、下流利用者への影響、環境流量要件、および申請者の意図する使用に基づいて審査される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7f/Han_River_aerial_view.jpg" alt="ソウルの漢江の航空写真" loading="lazy" />
+<figcaption>ソウルを流れる漢江。河川法上、河川は公物であり、水の使用には許可が必要である。<span class="credit">Brit in Seoul, <a href="https://commons.wikimedia.org/wiki/File:Han_River_aerial_view.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 地下水（地下水法）
 
@@ -89,6 +95,11 @@ lastUpdated: "2026-03-11"
 
 コロラド川流域における進行中の水危機は、気候変動下での先占権の課題を例証している。1922年のColorado River Compactは河川の水を上流域（ワイオミング州、コロラド州、ユタ州、ニューメキシコ州）と下流域（アリゾナ州、ネバダ州、カリフォルニア州）の州に分配し、年間合計1,500万エーカーフィートを配分したが、これは同河川の歴史において異常に湿潤な期間に基づいていたことが判明した。慢性的な過剰配分、長期の干ばつ、および気候変動によりミード湖とパウエル湖は歴史的な低水位にまで減少し、緊急の削減措置、2023年のLower Basin Supplemental Environmental Impact Statement、および2026年以降の運用ガイドラインに関する継続的な交渉を促している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Glen_Canyon_Dam%2C_Arizona.jpg/1280px-Glen_Canyon_Dam%2C_Arizona.jpg" alt="コロラド川のグレンキャニオン・ダムとパウエル湖" loading="lazy" />
+<figcaption>コロラド川のグレンキャニオン・ダムとパウエル湖。パウエル湖とミード湖の水位低下がコロラド川危機の中心にある。<span class="credit">YosemiteYamper, <a href="https://commons.wikimedia.org/wiki/File:Glen_Canyon_Dam,_Arizona.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 連邦水法
 
 連邦水法は、Clean Water Act（33 U.S.C. Sections 1251-1387）、Safe Drinking Water Act（42 U.S.C. Sections 300f-300j）、Endangered Species Act（保護種のための最低流量の維持を要求し得る）、および連邦留保水利権（Wintersの法理、連邦の留保地の創設は当該留保地の目的に十分な水を黙示的に留保するとするもの）を通じて州の水利権に重畳している。
@@ -100,6 +111,11 @@ lastUpdated: "2026-03-11"
 ドイツはすべての水資源を国家管理の対象となる公共財として扱い、公的水ガバナンスの大陸欧州の伝統を反映している。
 
 **Wasserhaushaltsgesetz（WHG、連邦水資源法）：** WHGは1957年に当初制定され、EU Water Framework Directiveを実施するために2009年に包括的に改正されたもので、水管理のための連邦の枠組みを確立している。基本法（Grundgesetz）第72条第3項は連邦政府に水資源管理に関する競合的立法権限を付与し、各州（Länder）はそれぞれの州水法（Landeswassergesetze）を通じて連邦法を実施・補完している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Bislicher_Insel_Niederrhein_%2849779269688%29.jpg/1280px-Bislicher_Insel_Niederrhein_%2849779269688%29.jpg" alt="ライン川下流ビスリッヒャー島の氾濫原" loading="lazy" />
+<figcaption>ドイツに数少なく残る自然の氾濫原の一つ、ライン川下流のビスリッヒャー島。<span class="credit">Federal Waterways Engineering and Research Institute, <a href="https://commons.wikimedia.org/wiki/File:Bislicher_Insel_Niederrhein_(49779269688).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 水利用許可
 
@@ -141,6 +157,11 @@ Water Framework Directive（WFD）は2000年10月23日に採択され、すべ�
 
 **Commission v. Germany (Nitrates)（Case C-543/16, 2018）：** 裁判所は、ドイツが農業由来の硝酸塩による水の汚染を防止するための十分な措置を講じなかったことにより、Nitrates Directive 91/676/EECに基づく義務を履行しなかったと認定した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ヴェーザー川事件(C-461/13)で水枠組み指令(WFD)上の水域の悪化禁止義務を厳格に確立した欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Groundwater Directive (2006/118/EC)
 
 Groundwater Directiveは、良好な地下水の化学的状態の評価基準、汚染物質濃度の有意な上昇傾向を特定するための基準、および地下水への汚染物質の流入を防止または制限するための措置を定めている。加盟国は地下水汚染物質の閾値を設定し、地下水質の傾向を監視しなければならない。
@@ -156,6 +177,11 @@ ECHRは、条約のいくつかの規定の下で水関連の問題に対処し�
 **Dubetska and Others v. Ukraine（Application No. 30499/03, 2011）：** 裁判所は、国家が工業用水汚染から申請者の家庭環境を保護しなかった場合に第8条の違反を認定し、第8条に基づく国家の積極的義務は生活の質と住居の享受に影響を及ぼす環境汚染に対する効果的な保護の確保にまで及ぶと判示した。
 
 **Hudorovič and Others v. Slovenia（Application Nos. 24816/14 and 25140/14, 2020）：** 裁判所は第8条に基づく飲料水および衛生設備へのアクセスの問題を扱い、条約に基づく水への明示的権利はないものの、安全な飲料水および衛生設備へのアクセスの欠如が私的および家族生活の享受に影響を及ぼす場合には第8条の問題となり得ると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>水へのアクセスに関する請求が条約第8条に基づいて提起されるストラスブールの欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

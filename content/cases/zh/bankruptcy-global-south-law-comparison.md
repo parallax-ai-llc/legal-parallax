@@ -4,7 +4,8 @@ name: "破产和清算法：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "清算法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg"
+imageCredit: "Subhashish Panigrahi, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Insolvency"
 lastUpdated: "2026-03-17"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-17"
 - **Essar Steel (2019)：** 确立债权人委员会的商业决定至上，NCLT/NCLAT不得以自己的商业判断替代债权人委员会的。
 - **Vidarbha Industries Power Ltd. v. Axis Bank Ltd., (2022) 8 SCC 352：** 澄清即使企业债务人已违约，NCLT在第7条第5款(a)项下仍有裁量权拒绝受理申请。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Supreme_Court_of_India_front_view_03.jpg/1280px-Supreme_Court_of_India_front_view_03.jpg" alt="新德里的印度最高法院" loading="lazy" />
+<figcaption>印度最高法院在Swiss Ribbons诉印度联邦案（2019年）中维持了《破产法典》的合宪性。<span class="credit">Pinakpani, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_front_view_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 成果与统计
 
 截至2025年12月（根据IBBI数据）：受理CIRP总计约7,700件；通过解决方案关闭约1,000件（解决总值超过3.16万亿印度卢比）；通过清算关闭约2,100件；平均解决时间约450天；金融债权人通过解决方案的回收率约为已承认债权的32%。
@@ -75,6 +81,11 @@ lastUpdated: "2026-03-17"
 ### 巴西
 
 2005年2月9日第11,101号法律经2020年12月24日第14,112号法律大幅改革后管辖巴西的破产制度。2020年改革引入了DIP融资框架（第69-A至69-F条，具有超优先地位）、基于UNCITRAL示范法的跨境破产条款以及澄清司法恢复程序中资产收购人不承担债务人义务（第60条）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Edif%C3%ADcio_do_Tribunal_de_Justi%C3%A7a_de_S%C3%A3o_Paulo_%281%29.jpg/1280px-Edif%C3%ADcio_do_Tribunal_de_Justi%C3%A7a_de_S%C3%A3o_Paulo_%281%29.jpg" alt="圣保罗州法院大楼" loading="lazy" />
+<figcaption>圣保罗州法院，其专门商事庭审理了巴西许多大型司法重整案件。<span class="credit">Fernanda Grillo, <a href="https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_do_Tribunal_de_Justi%C3%A7a_de_S%C3%A3o_Paulo_(1).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **里程碑案例：** Oi S.A. (2016-2022)——巴西最大的司法恢复，涉及650亿雷亚尔债务；Odebrecht (2019-2023)——约980亿雷亚尔债务。
 

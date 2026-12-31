@@ -4,7 +4,8 @@ name: "Organ Trafficking Criminalization: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Criminal Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Council_of_Europe_Palais_de_l%27Europe_aerial_view.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe_aerial_view.JPG"
+imageCredit: "Architect: Henry Bernard Photo: Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe_aerial_view.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Organ_trafficking"
 lastUpdated: "2026-03-16"
@@ -140,6 +141,11 @@ Germany operates an "extended consent" model (erweiterte Zustimmungsloesung), es
 
 Germany participates in Eurotransplant, the international organ sharing organization that allocates organs across eight member countries (Austria, Belgium, Croatia, Germany, Hungary, Luxembourg, the Netherlands, and Slovenia). Eurotransplant operates the central waiting list and allocation algorithms based on medical criteria, with separate allocation rules for each organ type.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/03/IntlOrgan.png" alt="Map of European organ exchange organizations" loading="lazy" />
+<figcaption>Coverage of European organ exchange organizations: Eurotransplant (blue), Scandiatransplant (green) and Balttransplant (dark red).<span class="credit">Gadren at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:IntlOrgan.png">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### Council of Europe Convention against Trafficking in Human Organs (Santiago de Compostela Convention, CETS No. 216)
@@ -160,6 +166,11 @@ Opened for signature on March 25, 2015, and entered into force on March 1, 2018,
 
 **Article 22 -- Protection of Victims:** Parties must ensure that victims of organ trafficking have access to information on relevant judicial and administrative proceedings, assistance for physical, psychological, and social recovery, and compensation from the perpetrators.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Santiago_Compostela_Cathedral_2023_-_Obradoiro_at_Dusk.jpg/1280px-Santiago_Compostela_Cathedral_2023_-_Obradoiro_at_Dusk.jpg" alt="Santiago de Compostela Cathedral seen from Praza do Obradoiro at dusk" loading="lazy" />
+<figcaption>Santiago de Compostela, where the Convention against Trafficking in Human Organs was opened for signature in March 2015.<span class="credit">Fernando Pascullo, <a href="https://commons.wikimedia.org/wiki/File:Santiago_Compostela_Cathedral_2023_-_Obradoiro_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### EU Anti-Trafficking Directive (2011/36/EU)
 
 The Directive explicitly includes "the removal of organs" as a purpose of trafficking in human beings (Article 2(3)). Member states must criminalize trafficking offenses with maximum penalties of at least five years imprisonment (Article 4(1)) and at least ten years for aggravated circumstances (Article 4(2)), including trafficking committed by public officials or within the framework of a criminal organization.
@@ -174,15 +185,30 @@ While not legally binding, the Declaration of Istanbul, developed by the Transpl
 
 **Chowdury and Others v. Greece (Application No. 21884/15, Judgment of March 30, 2017):** The Court found a violation of Article 4(2) where the state failed to effectively investigate and prosecute trafficking and forced labor, reinforcing the positive obligations framework applicable to all forms of trafficking including organ trafficking.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="Courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>The European Court of Human Rights, which held in Rantsev v. Cyprus and Russia (2010) that human trafficking falls within Article 4 of the Convention.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### WHO Guiding Principles on Human Cell, Tissue and Organ Transplantation
 
 The WHO Guiding Principles (originally adopted in 1991, revised in 2010) provide the foundational ethical framework for transplant policy. Key principles include: cells, tissues, and organs should be donated freely without monetary payment; physicians should not participate in transplant procedures if they have reason to believe the organs are the subject of commercial transactions; and allocation should be guided by clinical criteria and ethical norms, not financial considerations.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/World_Health_Organisation_headquarters%2C_Geneva%2C_north_and_west_sides_2007.jpg/1280px-World_Health_Organisation_headquarters%2C_Geneva%2C_north_and_west_sides_2007.jpg" alt="World Health Organization headquarters in Geneva" loading="lazy" />
+<figcaption>World Health Organization headquarters in Geneva.<span class="credit">Yann Forget, <a href="https://commons.wikimedia.org/wiki/File:World_Health_Organisation_headquarters,_Geneva,_north_and_west_sides_2007.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 
 ### Scope of Criminalization
 
 All four jurisdictions criminalize the buying and selling of organs, but the scope and penalties differ. South Korea imposes the harshest maximum penalty (10 years) for direct organ trading under the Organ Transplantation Act. The US TVPA provides for significantly higher penalties (up to life imprisonment) for trafficking in persons for organ removal, though these apply to coerced trafficking rather than consensual commercial transactions. Germany's TPG penalties (up to 5 years) align with the NOTA maximum, while the StGB trafficking provisions reach 10 years for serious cases. The Santiago de Compostela Convention requires effective, proportionate, and dissuasive sanctions but does not specify minimum penalties.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Organ_trade_legality_by_country.jpg/1280px-Organ_trade_legality_by_country.jpg" alt="World map of the legal status of organ sales" loading="lazy" />
+<figcaption>Legal status of organ sales by country.<span class="credit">Bennett1203, <a href="https://commons.wikimedia.org/wiki/File:Organ_trade_legality_by_country.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Transplant Tourism
 

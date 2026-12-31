@@ -4,7 +4,8 @@ name: "블록체인 및 스마트 계약: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["기술법", "금융 규제", "계약법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Physical_bitcoin_statistic_coin.JPG/1280px-Physical_bitcoin_statistic_coin.JPG"
+imageCredit: "AntanaCoins, <a href=\"https://commons.wikimedia.org/wiki/File:Physical_bitcoin_statistic_coin.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Smart_contract"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 
 한국은 2017년 ICO(초기 코인 공개)에 대한 사실상의 금지에서 아시아에서 가장 발전된 가상자산 규제 체계 중 하나로 발전하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Upbit_Entrence.jpg/1280px-Upbit_Entrence.jpg" alt="서울의 가상자산거래소 업비트 입구" loading="lazy" />
+<figcaption>국내 최대 가상자산거래소 업비트의 입구. 거래소는 특정금융정보법에 따라 신고해야 하며 2024년 가상자산이용자보호법을 준수해야 한다.<span class="credit">Altostratus, <a href="https://commons.wikimedia.org/wiki/File:Upbit_Entrence.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **가상자산 이용자 보호법:** 2023년 7월 국회에서 제정되어 2024년 7월 19일부터 시행된 이 법은 가상자산 거래에 대한 포괄적인 투자자 보호를 확립한다:
 
 - **시세 조종 금지:** 이 법은 시세 조종, 내부자 거래, 가상자산의 가격 조작을 포함한 불공정 거래 행위를 금지하며, 증권법의 금지 규정을 반영한다. 50억 원을 초과하는 이득에 대해 위반자는 무기 징역을 포함한 형사 처벌에 직면한다.
@@ -54,6 +60,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 미국의 블록체인 및 암호자산에 대한 규제 접근법은 규제 기관 간의 중복된 관할권과 포괄적 체계를 마련하기 위한 지속적인 입법 노력이 특징이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="미국 증권거래위원회(SEC) 본부" loading="lazy" />
+<figcaption>워싱턴의 증권거래위원회(SEC) 본부. SEC는 Howey 기준에 따라 상당수 토큰을 증권으로 보며, SEC v. Ripple Labs 소송이 대표적이다.<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **SEC 관할권 -- 증권 분류:** SEC는 Howey 테스트(SEC v. W.J. Howey Co., 328 U.S. 293, 1946)를 적용하여 디지털 자산이 "투자 계약"(따라서 증권)에 해당하는지를 결정한다. 이 테스트는 타인의 노력에서 주로 파생되는 이익에 대한 기대를 가지고 공동 기업에 금전을 투자한 것인지를 묻는다.
 
@@ -83,6 +94,11 @@ lastUpdated: "2026-03-11"
 
 독일은 EU 체계 내에서 선제적이고 블록체인 친화적인 규제 접근법을 채택하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Bafin_Frankfurt.jpg/1280px-Bafin_Frankfurt.jpg" alt="프랑크푸르트의 독일 연방금융감독청(BaFin) 건물" loading="lazy" />
+<figcaption>프랑크푸르트의 연방금융감독청(BaFin). 은행법에 따라 가상자산 수탁업을 인가하며 MiCA상 독일 관할 당국이다.<span class="credit">Asdrubal, <a href="https://commons.wikimedia.org/wiki/File:Bafin_Frankfurt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Gesetz über elektronische Wertpapiere(eWpG, 전자증권법, 2021):** 2021년 6월 10일 제정된 eWpG는 분산 원장에 유지되는 암호증권등록부(Kryptowertpapierregister)에 등록되는 전자증권(elektronische Wertpapiere)으로서 무기명채권 및 펀드 수익증권의 발행을 허용한다. 이는 실물 증권 증서(Wertpapierurkunde) 요건을 폐지하고 완전 디지털 증권 발행을 가능하게 한다. eWpG는 DLT 기반 증권 발행을 허용한 최초의 주요 유럽 법률이었다.
 
 **BaFin 암호화폐 인가:** 독일은 암호화폐 관련 활동에 대한 전용 인가 제도를 확립한 최초의 EU 관할권 중 하나였다. 은행법(Kreditwesengesetz, KWG)이 2020년에 개정되어 암호화폐 수탁(Kryptoverwahrgeschäft)이 BaFin 인가를 요구하는 규제 대상 금융 서비스에 포함되었다. 2025년까지 BaFin은 30개 이상의 암호화폐 관련 인가를 부여하였다.
@@ -104,6 +120,11 @@ lastUpdated: "2026-03-11"
 2023년 6월 9일에 채택되고 2024년 12월 30일부터 전면 적용된 MiCA는 세계 최초의 포괄적 암호자산 규제 체계를 창출한다:
 
 **적용 범위:** MiCA는 유틸리티 토큰, 자산연계토큰(ART) 및 전자화폐토큰(EMT)을 포함하여, 이미 금융 상품으로 규제되지 않는 암호자산을 다룬다. NFT(암호자산의 정의를 충족하지 않는 한), DeFi 프로토콜(향후 규제에서 다룰 예정), 또는 MiFID II에 따라 금융 상품에 해당하는 암호자산은 적용 대상이 아니다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Hemicycle_of_the_European_Parliament%2C_Strasbourg_2023_002.jpg/1280px-Hemicycle_of_the_European_Parliament%2C_Strasbourg_2023_002.jpg" alt="스트라스부르 유럽의회 본회의장" loading="lazy" />
+<figcaption>스트라스부르의 유럽의회. 2023년 4월 암호자산시장규정(MiCA)을 채택했다.<span class="credit">Sebastian Wallroth, <a href="https://commons.wikimedia.org/wiki/File:Hemicycle_of_the_European_Parliament,_Strasbourg_2023_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **암호자산 서비스 제공자(CASP) 인가:** CASP는 본국 회원국의 관할 기관으로부터 인가를 받아야 한다. 인가 요건에는 거버넌스 체계, 건전성 안전장치, 수탁 의무, 불만 처리 절차 및 이해충돌 관리가 포함된다.
 

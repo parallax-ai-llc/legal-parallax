@@ -4,7 +4,8 @@ name: "헌법 개정 절차: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["헌법", "정치학", "민주적 거버넌스"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/ArchivesRotunda.jpg"
+imageCredit: "Kelvin Kay, <a href=\"https://commons.wikimedia.org/wiki/File:ArchivesRotunda.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Constitutional_amendment"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ lastUpdated: "2026-03-11"
 
 1987년 이후 여러 개정안이 논의되었으나 어느 것도 성공하지 못했다. 주요 제안은 다음과 같다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg" alt="서울 여의도의 국회의사당" loading="lazy" />
+<figcaption>1987년 헌법의 개정에는 국회 재적의원 3분의 2 이상의 찬성과 국민투표가 필요하며, 1987년 이후 성공한 개헌안은 없다.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 - **4년 중임 대통령제:** 5년 단임제를 미국식 4년 중임제로 대체하는 여러 제안.
 - **지방분권:** 지방자치 강화와 재정 연방주의를 헌법에 명시하는 제안.
 - **기본권 확대:** 깨끗한 환경권, 정보 프라이버시, 양성평등을 추가하는 제안.
@@ -93,6 +99,11 @@ lastUpdated: "2026-03-11"
 
 1972년에 7년 비준 기한(이후 1982년으로 연장)과 함께 발의된 Equal Rights Amendment (ERA)는 수정 절차의 복잡성을 보여준다. 원래 기한 이후 3개 주가 추가로 비준하여(Nevada 2017년, Illinois 2018년, Virginia 2020년) 잠재적으로 4분의 3 임계치에 도달하였다. 그러나 국립문서보관관은 수정안을 인증하지 않았으며, Equal Rights Amendment v. Archivist of the United States (D.C. Circuit, 2023) 소송에서 만료된 기한이 이후의 비준을 무효화하는지 여부가 다루어졌다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/ERA_Rally%2C_Illinois_Capitol%2C_June_6%2C_1982.jpg/1280px-ERA_Rally%2C_Illinois_Capitol%2C_June_6%2C_1982.jpg" alt="1982년 일리노이주 의사당 앞 평등권 수정안 지지 집회 군중" loading="lazy" />
+<figcaption>연장된 비준 기한을 몇 주 앞둔 1982년 6월 6일 일리노이주 의사당에서 열린 평등권 수정안(ERA) 지지 집회. 일리노이주는 2018년에야 비준했다.<span class="credit">Downtowngal, <a href="https://commons.wikimedia.org/wiki/File:ERA_Rally,_Illinois_Capitol,_June_6,_1982.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### Article V 헌법회의
 
 한 번도 소집된 적은 없지만, Article V 헌법회의 메커니즘은 상당한 법학적 논의와 정치적 활동을 불러일으켰다. 2026년 현재, 균형예산 수정안과 임기 제한을 요구하는 것을 포함한 여러 헌법회의 운동이 활발히 진행 중이다. Article V 헌법회의의 범위 -- 단일 주제로 제한될 수 있는지 또는 전권을 가진 "통제 불가능한 회의"가 될 것인지 -- 를 둘러싼 법적 불확실성이 존재한다.
@@ -102,6 +113,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 Grundgesetz의 Article 79가 헌법 개정을 규율한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Bundesrat_Plenarsaal_1.jpg/1280px-Bundesrat_Plenarsaal_1.jpg" alt="베를린의 독일 연방참사원 본회의장" loading="lazy" />
+<figcaption>기본법 제79조 제2항에 따라 헌법 개정에는 연방의회와 연방참사원 모두에서 3분의 2 이상의 찬성이 필요하다.<span class="credit">Photo: Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Bundesrat_Plenarsaal_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **Article 79(1):** Grundgesetz는 본문을 명시적으로 수정 또는 보충하는 법률에 의해서만 개정될 수 있다. 국제조약에 관한 사항의 경우, 동의를 선언하는 법률은 Grundgesetz의 규정이 개정되지 않음을 명시할 수 있다.
 
@@ -129,6 +145,11 @@ Grundgesetz의 Article 79가 헌법 개정을 규율한다:
 ### 개정에 대한 사법 심사
 
 연방헌법재판소(Bundesverfassungsgericht)는 Article 79(3)에 따라 헌법 개정에 대한 심사 권한을 행사한다. Southwest State Case (BVerfGE 1, 14, 1951)에서 법원은 헌법 규범이 Article 79(3)에 의해 보호되는 기본 원칙을 위반하는 경우 위헌이 될 수 있다고 확립하였다. Lisbon Treaty Decision (BVerfGE 123, 267, 2009)에서 법원은 EU Treaty of Lisbon이 영원 조항에 의해 보호되는 헌법적 정체성과 양립 가능한지 심사하였다. 2024년 BVerfG 구조를 헌법적으로 보호하기 위한 개정은 폴란드와 헝가리의 경험에 따른 민주적 퇴행에 대한 우려에 의해 부분적으로 추진되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="카를스루에의 독일 연방헌법재판소 청사" loading="lazy" />
+<figcaption>연방헌법재판소는 남서독일 사건(1951) 이래 헌법 개정을 제79조 제3항의 영구조항에 비추어 심사해 왔다.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## ECHR & EU
 

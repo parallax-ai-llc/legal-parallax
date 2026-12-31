@@ -4,7 +4,8 @@ name: "Clinical Trials Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Healthcare Law", "Pharmaceutical Regulation", "Research Ethics"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Paul_Ehrlich_Institut_building_Langen_-_2022-05-16.jpg/1280px-Paul_Ehrlich_Institut_building_Langen_-_2022-05-16.jpg"
+imageCredit: "Wvdp, <a href=\"https://commons.wikimedia.org/wiki/File:Paul_Ehrlich_Institut_building_Langen_-_2022-05-16.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Clinical_trial"
 lastUpdated: "2026-03-11"
@@ -105,6 +106,11 @@ Germany's clinical trial framework has been fundamentally reshaped by the EU Cli
 
 Under the EU CTR, clinical trial applications are submitted through CTIS and assessed jointly by the reporting member state (for the scientific/medical aspects) and each concerned member state (for national aspects including ethics and patient rights). Germany's process:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Bonn_BfArM_2010-09.JPG/1280px-Bonn_BfArM_2010-09.JPG" alt="Building of the Federal Institute for Drugs and Medical Devices (BfArM) in Bonn" loading="lazy" />
+<figcaption>The BfArM in Bonn conducts the scientific Part I assessment of trial applications for medicinal products, while the Paul-Ehrlich-Institut handles biologics and vaccines.<span class="credit">Leit, <a href="https://commons.wikimedia.org/wiki/File:Bonn_BfArM_2010-09.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - **Part I Assessment (Scientific):** Conducted by BfArM (for medicinal products) or PEI (for biological products including vaccines). Assessment period: 45 days (extendable to 91 for complex cases).
 - **Part II Assessment (National):** Conducted by the responsible ethics committee, addressing informed consent, participant recruitment, investigator qualifications, and site suitability. Assessment period: 45 days.
 
@@ -143,15 +149,30 @@ The CTR represents the most comprehensive supranational clinical trial framework
 
 EMA coordinates clinical trial oversight across the EU, maintaining the EudraCT database (now integrated into CTIS), conducting GCP inspections, and providing scientific advice to sponsors. EMA's Committee for Medicinal Products for Human Use (CHMP) evaluates marketing authorization applications based on clinical trial evidence.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/2020_European_Medicines_Agency.jpg/1280px-2020_European_Medicines_Agency.jpg" alt="Sign at the European Medicines Agency headquarters in Amsterdam" loading="lazy" />
+<figcaption>The European Medicines Agency in Amsterdam runs the Clinical Trials Information System (CTIS) and coordinates GCP inspections across the EU.<span class="credit">Ceescamel, <a href="https://commons.wikimedia.org/wiki/File:2020_European_Medicines_Agency.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Council of Europe -- Oviedo Convention
 
 **Article 16 -- Protection of Persons Undergoing Research:** Research on a person may only be undertaken if there is no alternative of comparable effectiveness to research on humans, the risks are not disproportionate to potential benefits, the research project has been approved by a competent body, the person has given informed consent specifically, and withdrawal from the research is possible at any time.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="Palais de l'Europe, seat of the Council of Europe in Strasbourg" loading="lazy" />
+<figcaption>The Council of Europe's Oviedo Convention and its 2005 Additional Protocol on Biomedical Research set Europe-wide standards for research on human subjects.<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **Additional Protocol on Biomedical Research (2005):** This Protocol to the Oviedo Convention establishes detailed requirements for research ethics review, informed consent, and participant protection, providing a Council of Europe-wide framework that extends beyond the EU.
 
 ### European Court of Human Rights
 
 **Hristozov and Others v. Bulgaria (Applications Nos. 47039/11 and 358/12, Judgment of November 13, 2012):** Terminally ill cancer patients challenged Bulgaria's refusal to permit access to unauthorized experimental medicines. The Court found no violation of Articles 2 or 8, holding that states enjoy a wide margin of appreciation in regulating access to experimental treatments and that the regulatory framework (including clinical trial requirements) serves the legitimate aim of protecting health.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>In Hristozov and Others v. Bulgaria (2012), the Strasbourg Court found no violation in Bulgaria's refusal to allow access to unauthorized experimental medicines.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 The Court acknowledged the tension between individual autonomy (the right of terminally ill patients to try experimental treatments) and regulatory protection (the requirement for evidence-based evaluation through controlled clinical trials). This tension remains central to ongoing debates about compassionate use, right-to-try legislation, and adaptive trial designs.
 

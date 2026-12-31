@@ -4,7 +4,8 @@ name: "Electric Vehicle Regulation: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Environmental Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg/1280px-Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg"
+imageCredit: "Alexander Migl, <a href=\"https://commons.wikimedia.org/wiki/File:Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Electric_vehicle"
 lastUpdated: "2026-03-16"
@@ -90,6 +91,11 @@ Germany, as the EU's largest automotive market and home to major automakers (Vol
 
 Germany's EV subsidy landscape has undergone dramatic changes:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Car2Go_Charging_Station_Stuttgart_2013_01.jpg/1280px-Car2Go_Charging_Station_Stuttgart_2013_01.jpg" alt="Electric car-sharing vehicles at a public charging station in Stuttgart." loading="lazy" />
+<figcaption>Electric car-sharing vehicles at a public charging station in Stuttgart.<span class="credit">Julian Herzog (Website), <a href="https://commons.wikimedia.org/wiki/File:Car2Go_Charging_Station_Stuttgart_2013_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 - **Umweltbonus (Environmental Bonus, 2016-2023):** Germany offered purchase subsidies of up to EUR 6,750 for battery electric vehicles (EUR 4,500 federal + EUR 2,250 manufacturer contribution). The program was abruptly terminated on 17 December 2023 following a Federal Constitutional Court ruling (BVerfG, 2 BvF 1/22, 15 November 2023) that struck down the government's reallocation of EUR 60 billion in pandemic recovery funds, triggering a fiscal crisis that necessitated subsidy cuts.
 - **Company Car Tax Benefit (§ 6(1) No. 4 EStG):** EVs with a gross list price up to EUR 70,000 benefit from a reduced company car tax rate of 0.25% (compared to 1% for ICE vehicles), making company car electrification a significant policy lever in Germany where over 60% of new car registrations are fleet vehicles.
 - **KfW Charging Infrastructure Programs:** The state-owned KfW development bank has administered multiple rounds of charging infrastructure grants, including the 2022-2023 program providing up to EUR 9,600 per charging point for private residential installations.
@@ -110,6 +116,11 @@ Germany's EV subsidy landscape has undergone dramatic changes:
 ### EU Regulatory Framework
 
 The EU's EV regulatory architecture comprises multiple interconnected instruments:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission." loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 - **Regulation (EU) 2023/851 (CO2 Emission Standards):** Amends Regulation (EU) 2019/631, establishing fleet-wide average emission targets: 93.6 g CO2/km for new cars by 2025 (15% reduction from 2021 baseline); 49.5 g CO2/km by 2030 (55% reduction); and 0 g CO2/km by 2035 (100% reduction). Article 14a mandates a review in 2026 to assess the contribution of carbon-neutral fuels (e-fuels), with a potential implementing act allowing registration of vehicles powered exclusively by such fuels after 2035.
 - **Regulation (EU) 2023/1542 (EU Battery Regulation):** Replaces Directive 2006/66/EC, establishing comprehensive lifecycle requirements for batteries, including: mandatory carbon footprint declarations (from February 2025); minimum recycled content thresholds (16% cobalt, 6% lithium, 6% nickel by 2031, increasing to 26% cobalt, 12% lithium, 15% nickel by 2036); due diligence obligations for the battery supply chain; digital battery passports for all EV batteries (from February 2027); and collection and recycling targets.

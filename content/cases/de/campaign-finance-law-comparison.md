@@ -4,7 +4,8 @@ name: "Wahlkampffinanzierung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Wahlrecht", "Verfassungsrecht", "Antikorruptionsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Photo by Mr. Kjetil Ree., <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Campaign_finance"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Die Regulierung der Wahlkampffinanzierung -- der rechtliche Rahmen für die Besc
 ### Rechtlicher Rahmen
 
 Südkoreas Wahlkampffinanzierungssystem gehört zu den restriktivsten in demokratischen Ländern und spiegelt eine Geschichte politischer Korruptionsskandale und die starke Autorität der Nationalen Wahlkommission wider.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Republic_of_Korea_National_Election_Commission_1.jpg/1280px-Republic_of_Korea_National_Election_Commission_1.jpg" alt="Gebäude der Nationalen Wahlkommission in Gwacheon, Südkorea" loading="lazy" />
+<figcaption>Die Nationale Wahlkommission in Gwacheon vollzieht das Gesetz über politische Gelder und bringt Verstöße zur Anzeige.<span class="credit">최광모, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_National_Election_Commission_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Politische-Mittel-Gesetz (정치자금법):**
 
@@ -131,6 +137,11 @@ Die Gesamtausgaben für bundesstaatliche Wahlen sind dramatisch eskaliert:
 
 Das deutsche Parteienfinanzierungssystem betont öffentliche Finanzierung, Mitgliedsbeiträge und regulierte private Spenden mit strengen Offenlegungspflichten.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstagsgebäude in Berlin, Sitz des Bundestages" loading="lazy" />
+<figcaption>Die Parteien reichen ihre jährlichen Rechenschaftsberichte beim Präsidenten des Bundestages ein, der im Berliner Reichstagsgebäude tagt.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Parteiengesetz (PartG, 1967):**
 
 **Öffentliche Finanzierung (§§ 18-22 PartG):**
@@ -158,6 +169,11 @@ Das deutsche Parteienfinanzierungssystem betont öffentliche Finanzierung, Mitgl
 
 **BVerfGE 20, 56 (1966, Parteienfinanzierung I):** Das Gericht entschied, dass die direkte staatliche Finanzierung der allgemeinen Tätigkeiten von Parteien verfassungswidrig sei, und ließ nur die Erstattung von Wahlkampfkosten zu. Diese Entscheidung prägte die Struktur der deutschen Parteienfinanzierung grundlegend.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Gebäude des Bundesverfassungsgerichts in Karlsruhe" loading="lazy" />
+<figcaption>Das Bundesverfassungsgericht in Karlsruhe hat die Parteienfinanzierung seit 1966 durch eine Reihe von Entscheidungen geprägt.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BVerfGE 85, 264 (1992, Parteienfinanzierung II):** Das Gericht revidierte seine Position und erlaubte allgemeine staatliche Finanzierung von Parteien, etablierte aber die relative Obergrenze (staatliche Finanzierung darf das selbst erwirtschaftete Einkommen nicht übersteigen) und die absolute Obergrenze und stellte sicher, dass Parteien in der Gesellschaft verwurzelt bleiben, statt staatsabhängig zu werden.
 
 **BVerfGE 111, 54 (2004):** Das Gericht befasste sich mit dem Zusammenwirken von Parteienfinanzierungsrecht und dem Recht auf gleiche Wahlbeteiligung und entschied, dass die Schwelle für die Berechtigung zur öffentlichen Finanzierung (0,5 Prozent der Stimmen) verfassungsgemäß war.
@@ -172,6 +188,11 @@ Die Alternative für Deutschland (AfD) sah sich mehreren Untersuchungen zur Part
 
 **Bowman gegen Vereinigtes Königreich (Beschwerde Nr. 24839/94, 19. Februar 1998):** Der Gerichtshof stellte eine Verletzung von Artikel 10 (Meinungsfreiheit) fest, wo das britische Wahlrecht eine Ausgabengrenze von 5 £ für Drittausgaben zur Unterstützung oder gegen einen Kandidaten während eines Wahlzeitraums verhängte. Der Gerichtshof entschied, dass das Ziel der Angleichung der finanziellen Mittel der Kandidaten zwar legitim war, die Ausgabengrenze jedoch so niedrig war, dass sie eine unverhältnismäßige Beschränkung der politischen Meinungsäußerung darstellte.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Gebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Der Europäische Gerichtshof für Menschenrechte in Straßburg entschied 1998 Bowman gegen Vereinigtes Königreich zu Ausgabengrenzen Dritter im Wahlkampf.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Parti nationaliste basque -- Organisation régionale d'Iparralde gegen Frankreich (Beschwerde Nr. 71251/01, 7. Juni 2007):** Der Gerichtshof bestätigte das französische Verbot ausländischer Spenden an politische Parteien und stellte fest, dass das Ziel, ausländische Einmischung in Wahlen zu verhindern, die Beschränkung nach Artikel 11 (Versammlungsfreiheit) rechtfertigte.
 
 **Animal Defenders International gegen Vereinigtes Königreich (Beschwerde Nr. 48876/08, Große Kammer, 22. April 2013):** Der Gerichtshof bestätigte das pauschale Verbot politischer Werbung in Rundfunkmedien des Vereinigten Königreichs und stellte keine Verletzung von Artikel 10 fest. Die Entscheidung billigte eine Begründung der Schaffung gleicher Wettbewerbsbedingungen und entschied, dass die allgemeine Maßnahme in einer demokratischen Gesellschaft notwendig sei, um zu verhindern, dass wohlhabende Gruppen unangemessenen politischen Einfluss durch Medien gewinnen.
@@ -181,6 +202,11 @@ Die Alternative für Deutschland (AfD) sah sich mehreren Untersuchungen zur Part
 ### EU-Regulierung politischer Parteien
 
 **Verordnung (EU, Euratom) Nr. 1141/2014:** Etabliert die Behörde für europäische politische Parteien und europäische politische Stiftungen (APPF) und regelt:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Plenarsaal des Europäischen Parlaments in Straßburg während einer Sitzung" loading="lazy" />
+<figcaption>Die im Parlament vertretenen europäischen politischen Parteien werden nach der Verordnung (EU, Euratom) Nr. 1141/2014 finanziert und beaufsichtigt.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | Bestimmung | Anforderung |
 |-----------|-------------|

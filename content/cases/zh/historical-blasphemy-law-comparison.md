@@ -4,7 +4,8 @@ name: "亵渎与渎神法：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "宗教法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Francisco_de_Goya_-_Escena_de_Inquisici%C3%B3n_-_Google_Art_Project.jpg/1280px-Francisco_de_Goya_-_Escena_de_Inquisici%C3%B3n_-_Google_Art_Project.jpg"
+imageCredit: "Francisco Goya, <a href=\"https://commons.wikimedia.org/wiki/File:Francisco_de_Goya_-_Escena_de_Inquisici%C3%B3n_-_Google_Art_Project.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Blasphemy_law"
 lastUpdated: "2026-03-16"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-16"
 **仪式不洁与禁止行为：** 美索不达米亚文献记载了大量关于不当仪式行为的禁令：
 - surpu咒语系列（约公元前1000年）列举了可能引发神怒的罪行，包括：在不洁状态下进入神殿、食用禁忌食物、进行未经授权的仪式以及泄露神圣秘密。
 - šurpu文本还谴责巫术和恶意魔法（kišpu），视其为对神圣秩序的犯罪。《汉谟拉比法典》（第2条）处理了关于巫术的不实指控："若有人指控另一人行巫术但不能证明，被指控者应前往河中（接受神裁）；若河水战胜他，指控者可取其房屋。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG/1280px-P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG" alt="汉谟拉比法典石碑顶部浮雕：国王从太阳神沙玛什手中接受权威。" loading="lazy" />
+<figcaption>汉谟拉比法典石碑顶部浮雕：国王从太阳神沙玛什手中接受权威。<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 埃及的宗教犯罪
 
@@ -162,6 +168,11 @@ lastUpdated: "2026-03-16"
 
 - **《女巫之锤》（Malleus Maleficarum，1487年）：** 多明我会裁判官克拉默和斯普伦格的论著提供了识别、起诉和惩罚女巫的系统化指南。巫术被视为异端加上与魔鬼的契约。
 - **《卡罗琳娜刑法典》（Constitutio Criminalis Carolina，1532年）：** 第109条规定对有害巫术（Zauberei）处以火刑。第44条授权在巫术调查中使用刑讯。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Malleus_maleficarum%2C_K%C3%B6ln_1520%2C_Titelseite.jpg" alt="臭名昭著的猎巫手册《女巫之锤》科隆版（1520年）扉页。" loading="lazy" />
+<figcaption>臭名昭著的猎巫手册《女巫之锤》科隆版（1520年）扉页。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Malleus_maleficarum,_K%C3%B6ln_1520,_Titelseite.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 普通法起源
 

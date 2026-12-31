@@ -4,7 +4,8 @@ name: "임금 체불: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["노동법", "형법", "근로자 보호"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_7.jpg/1280px-Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_7.jpg"
+imageCredit: "US Department of Labor, <a href=\"https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington,_D.C._-_7.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wage_theft"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 임금 체불 접근 방식은 형사 제재를 주요 집행 메커니즘으로 활용한다는 점에서 독특하며, 이는 한국 경제에서 임금 미지급의 역사적 심각성을 반영한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG/1280px-Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG" alt="고용노동부 청사" loading="lazy" />
+<figcaption>근로기준법상 임금체불 진정을 처리하는 근로감독관이 소속된 고용노동부 청사.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Employment_&_Labor_(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 근로기준법 규정
 
@@ -156,6 +162,11 @@ SGB III 제165조~제172조는 사용자가 도산한 경우 연방고용청(Bun
 ### 유럽노동청 (ELA)
 
 규정 (EU) 2019/1149에 의해 설립되고 2019년부터 운영 중인 ELA는 국경 간 집행에 관한 국가 노동당국 간 협력을 촉진하고, 합동 점검을 조율하며(2023년에 58건의 합동 점검 실시), 국가당국 간 분쟁을 중재하고, 불법 노동 및 임금 사기와의 전투를 지원한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Landererova_12_02.jpg/1280px-Landererova_12_02.jpg" alt="브라티슬라바의 란데레로바 12 건물" loading="lazy" />
+<figcaption>국경 간 노동 감독을 조율하는 유럽노동청(ELA)이 자리한 브라티슬라바의 란데레로바 12 건물.<span class="credit">Wizzard, <a href="https://commons.wikimedia.org/wiki/File:Landererova_12_02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 도산 보호 지침 (2008/94/EC)
 

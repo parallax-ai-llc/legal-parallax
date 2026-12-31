@@ -4,7 +4,8 @@ name: "Federalism and Territorial Governance: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Federalism"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Brazilian_National_Congress.jpg/1280px-Brazilian_National_Congress.jpg"
+imageCredit: "Eurico Zimbres, <a href=\"https://commons.wikimedia.org/wiki/File:Brazilian_National_Congress.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5\">CC BY-SA 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Federalism"
 lastUpdated: "2026-03-17"
@@ -30,6 +31,11 @@ Federal and unitary systems in the Global South reflect profoundly different app
 
 China's territorial governance system is formally unitary but encompasses remarkable diversity in institutional arrangements, operating under what scholars have termed "fragmented authoritarianism" (Kenneth Lieberthal and Michel Oksenberg) or "decentralized authoritarianism" (Pierre Landry).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Great_Hall_of_the_People_Beijing_China.jpg/1280px-Great_Hall_of_the_People_Beijing_China.jpg" alt="The Great Hall of the People in Beijing, where the National People's Congress meets" loading="lazy" />
+<figcaption>The Great Hall of the People in Beijing, where the National People's Congress meets<span class="credit">Philip Nalangan, <a href="https://commons.wikimedia.org/wiki/File:Great_Hall_of_the_People_Beijing_China.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **The Tax-Sharing System (分税制, fenshuizhi):** The 1994 fiscal reform fundamentally restructured central-local fiscal relations by dividing taxes into central taxes (e.g., customs duties, consumption tax), local taxes (e.g., urban land-use tax, farmland occupation tax), and shared taxes (e.g., value-added tax, initially 75% central/25% local, later adjusted; corporate and individual income tax, 60% central/40% local after 2002). This reform dramatically increased the central government's share of fiscal revenue (from approximately 22% in 1993 to over 55% by 2002) while expenditure responsibilities remained primarily with local governments, creating the "vertical fiscal imbalance" (纵向财政不平衡) that drives local government debt and land finance dependency.
 
 **Regional Ethnic Autonomy Law (民族区域自治法, REAL, 1984, revised 2001):** The REAL implements the Constitution's provisions (Articles 4, 112-122) on ethnic regional autonomy. Key provisions include:
@@ -52,6 +58,11 @@ Chinese governance is organized along two intersecting axes: the vertical functi
 ### Constitutional Federalism
 
 India's federal structure was influenced by the Government of India Act 1935 (which introduced provincial autonomy), the Canadian Constitution (strong centre), and the framers' concerns about national unity in the context of Partition and princely states integration.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Sansad_Bhavan%2C_New_Delhi.jpg/1280px-Sansad_Bhavan%2C_New_Delhi.jpg" alt="Sansad Bhavan, the former Parliament House of India in New Delhi" loading="lazy" />
+<figcaption>Sansad Bhavan, the former Parliament House of India in New Delhi<span class="credit">Nikhilb239, <a href="https://commons.wikimedia.org/wiki/File:Sansad_Bhavan,_New_Delhi.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **The Seventh Schedule:** The heart of Indian federalism is the three-list division of legislative competence:
 - **Union List (List I):** 97 entries including defense, foreign affairs, banking, telecommunications, and income tax.
@@ -76,6 +87,11 @@ India's internal boundaries were reorganized along linguistic lines following th
 
 Nigeria's federal system, established by the 1999 Constitution, is shaped by the dominance of oil revenue and the political dynamics of its approximately 250 ethnic groups.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/National_Assembly_Building%2C_Abuja%2C_Nigeria.jpg/1280px-National_Assembly_Building%2C_Abuja%2C_Nigeria.jpg" alt="The National Assembly of Nigeria in Abuja" loading="lazy" />
+<figcaption>The National Assembly of Nigeria in Abuja<span class="credit">Kabusa16, <a href="https://commons.wikimedia.org/wiki/File:National_Assembly_Building,_Abuja,_Nigeria.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Revenue Allocation (Section 162):** All revenue collected by the federal government (except the proceeds of the personal income tax of the personnel of the armed forces, the police force, the foreign affairs ministry, and residents of the FCT) is paid into the Federation Account. The Revenue Mobilisation Allocation and Fiscal Responsibility Commission recommends the formula for distribution among the three tiers (federal, state, local). As of 2024, the allocation is approximately 52.68% federal, 26.72% state, and 20.60% local, with additional provisions for "derivation" (Section 162(2): not less than 13% of revenue derived from any natural resource to the state of derivation).
 
 The 13% derivation principle, applicable primarily to oil-producing states in the Niger Delta (Rivers, Delta, Bayelsa, Akwa Ibom, Edo, Ondo, Imo, Abia, Cross River), has been a persistent source of litigation. In *Attorney-General of the Federation v. Attorney-General of Abia State* [2002] 6 NWLR (Pt 764) 542, the Supreme Court addressed the geographic definition of derivation revenue, including offshore resources, holding that the southern boundary of littoral states extends to the low-water mark and not further, a decision subsequently modified by the Allocation of Revenue (Abolition of Dichotomy in the Application of the Principle of Derivation) Act, 2004.
@@ -85,6 +101,11 @@ The 13% derivation principle, applicable primarily to oil-producing states in th
 ### South Africa: Cooperative Government
 
 South Africa's 1996 Constitution establishes a unitary state with a strong decentralization component, organized into national government, nine provinces, and 278 municipalities. Chapter 3 (Cooperative Government) establishes principles of cooperative government and intergovernmental relations.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Union_Buildings_Pretoria_05.jpg/1280px-Union_Buildings_Pretoria_05.jpg" alt="The Union Buildings in Pretoria, seat of South Africa's national government" loading="lazy" />
+<figcaption>The Union Buildings in Pretoria, seat of South Africa's national government<span class="credit">Ruby D-Brown, <a href="https://commons.wikimedia.org/wiki/File:Union_Buildings_Pretoria_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Provincial Legislative Competence:** Schedule 4 (functional areas of concurrent national and provincial legislative competence, including agriculture, education, environment, health services, and housing) and Schedule 5 (functional areas of exclusive provincial legislative competence, including abattoirs, ambulance services, and liquor licenses) define provincial powers. However, provinces have limited fiscal autonomy, receiving approximately 96% of their revenue from national transfers (equitable share under Section 214 and conditional grants).
 

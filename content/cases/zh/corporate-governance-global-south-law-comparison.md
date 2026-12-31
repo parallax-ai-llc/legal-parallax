@@ -4,7 +4,8 @@ name: "公司治理：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "公司法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/31/Shanghai_Stock_Exchange_Building.jpg"
+imageCredit: "Baycrest, <a href=\"https://commons.wikimedia.org/wiki/File:Shanghai_Stock_Exchange_Building.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5\">CC BY-SA 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporate_governance"
 lastUpdated: "2026-03-17"
@@ -75,6 +76,11 @@ lastUpdated: "2026-03-17"
 
 印度证券交易委员会（SEBI）LODR（上市义务和披露要求）法规2015年对上市公司施加了额外的治理要求：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Phiroze_Jeejeebhoy_Towers_Bombay_Stock_Exchange.jpg" alt="孟买证券交易所所在的菲罗兹·吉吉博伊大厦" loading="lazy" />
+<figcaption>在孟买证券交易所等印度交易所上市的公司须遵守印度证券交易委员会2015年《上市义务与披露要求条例》。<span class="credit">Appaiah, <a href="https://commons.wikimedia.org/wiki/File:Phiroze_Jeejeebhoy_Towers_Bombay_Stock_Exchange.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 - **第17条法规**：董事会组成要求，包括市值排名前2,000家上市公司至少6名董事，在主席为非执行董事的情况下独立董事不少于一半，在主席为执行董事或发起人董事的情况下独立董事不少于三分之二。
 - **第17A条法规**：最大董事席位数——一人不得在超过七家上市公司担任独立董事，或在任何上市公司担任全职董事的情况下不得在超过三家上市公司担任独立董事。
 - **第18条法规**：审计委员会至少三分之二为独立董事，包括具有财务素养的成员和至少一名具有会计或财务管理专业知识的成员。
@@ -92,6 +98,11 @@ lastUpdated: "2026-03-17"
 ### 南非
 
 南非的公司治理框架采用双轨制运作：2008年第71号《公司法》（经修订）提供法律基础，而King公司治理报告提供了使南非成为利益相关方治理全球领导者的软法原则和实践。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/35/JSE_Lted_HQ_%28Crop%29.png" alt="约翰内斯堡证券交易所所在的桑顿交易广场" loading="lazy" />
+<figcaption>约翰内斯堡证券交易所上市规则要求上市公司以&quot;适用并解释&quot;方式遵守《金氏公司治理报告IV》。<span class="credit">DEMETERE, <a href="https://commons.wikimedia.org/wiki/File:JSE_Lted_HQ_(Crop).png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **King IV公司治理报告（2016年）**：
 
@@ -121,6 +132,11 @@ JSE上市要求（第3.84条）规定必须遵守King IV。2008年第71号《公
 ### 巴西
 
 巴西的公司治理由《股份公司法》（Lei das Sociedades por Ações，1976年第6,404号法律，经2001年第10,303号法律及后续修正案修订）和CVM（证券交易委员会，Comissão de Valores Mobiliários）法规规范。《股份公司法》规定：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/S%C3%A3o_Paulo_Stock_Exchange_Building.jpg" alt="圣保罗证券交易所大楼" loading="lazy" />
+<figcaption>圣保罗证券交易所（现为B3）于2000年设立&quot;新市场&quot;（Novo Mercado）上市板块，要求一股一票并设独立董事。<span class="credit">Rockmysock at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:S%C3%A3o_Paulo_Stock_Exchange_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 - **第116条**：定义控股股东并赋予其以公司利益和社会功能行使控制权的义务，对少数股东造成损害的须承担责任（第117条，滥用控制权）。
 - **第161-163条**：设立审计委员会（Conselho Fiscal）作为股东选举的独立于董事会的机构，有权监督管理活动、审查财务报表和报告违规行为。当持有至少10%有表决权股份的股东提出要求时，审计委员会为强制性设立。
@@ -157,6 +173,11 @@ OJK 2017年第73/POJK.04/2017号法规关于印度尼西亚公司治理原则确
 ### 菲律宾
 
 《修订公司法》（2019年第11232号共和国法案），取代了实施40年的《公司法》（1980年第68号国会法案），实现了菲律宾公司治理的现代化：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Philippine_Stock_Exchange_Center_%28Tektite_Bldg.%29_-_Top_Shot_From_BSA_Twin_Towers_%28Ortigas_Center%2C_Pasig_City%3B_2015-05-26%29.jpg/1280px-Philippine_Stock_Exchange_Center_%28Tektite_Bldg.%29_-_Top_Shot_From_BSA_Twin_Towers_%28Ortigas_Center%2C_Pasig_City%3B_2015-05-26%29.jpg" alt="帕西格市奥蒂加斯中心的菲律宾证券交易所中心" loading="lazy" />
+<figcaption>2019年《修订公司法》使包括菲律宾证券交易所上市公司在内的菲律宾公司治理规则实现了现代化。<span class="credit">Patrick Roque, <a href="https://commons.wikimedia.org/wiki/File:Philippine_Stock_Exchange_Center_(Tektite_Bldg.)_-_Top_Shot_From_BSA_Twin_Towers_(Ortigas_Center,_Pasig_City%3B_2015-05-26).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **第22条**：引入一人公司（OPC），允许单一股东注册成立公司。
 - **第23条**：涉及公众利益的公司（上市公司、银行、保险公司和其他公众持有的公司）至少须有两名独立董事，独立性由SEC界定。

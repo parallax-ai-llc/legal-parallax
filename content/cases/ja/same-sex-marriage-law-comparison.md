@@ -4,7 +4,8 @@ name: "同性婚：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["憲法", "家族法", "LGBTQ+の権利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Obergefell_v._Hodges_Decision_Announced_%E2%80%94_June_26%2C_2015_%2819183483666%29.jpg/1280px-Obergefell_v._Hodges_Decision_Announced_%E2%80%94_June_26%2C_2015_%2819183483666%29.jpg"
+imageCredit: "Matt Popovich from Washington, DC, United States, <a href=\"https://commons.wikimedia.org/wiki/File:Obergefell_v._Hodges_Decision_Announced_%E2%80%94_June_26,_2015_(19183483666).jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Same-sex_marriage"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 
 韓国の民法（민법）は婚姻を明示的に男女の結合として定義していないが、婚姻規定（第807条から第833条）において性別区分のある用語（남편/아내、夫/妻）を全般にわたり使用しており、行政実務は一貫して婚姻を異性間に限定するものと解釈してきた。同性婚は地方自治体の窓口では受理されず、いかなる裁判所も同性婚の届出を命じたことはない。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Seoul_Queer_Pride_Parade_2019%2C_Gwanghwamun_Plaza.jpg/1280px-Seoul_Queer_Pride_Parade_2019%2C_Gwanghwamun_Plaza.jpg" alt="2019年、光化門広場で行われたソウル・クィア文化祭のパレード。" loading="lazy" />
+<figcaption>2019年、光化門広場で行われたソウル・クィア文化祭のパレード。<span class="credit">Gaberoonie, <a href="https://commons.wikimedia.org/wiki/File:Seoul_Queer_Pride_Parade_2019,_Gwanghwamun_Plaza.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 大法院健康保険判決（2023年）
 
 2023年7月20日、大法院（대법원）は蘇成旭と金容民の事件において画期的な判決を下し、国民健康保険公団（국민건강보험공단）が金容民のパートナーである蘇成旭の被扶養配偶者健康保険の適用を取り消したことは違法であるとした。裁判所は、このカップルの関係が健康保険の適用上「事実婚関係」（사실혼 관계）に該当すると判示し、韓国の最高裁判所が同性パートナーシップに婚姻に類似するいかなる法的権利をも認めた初の事例となった。
@@ -51,6 +57,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 **Obergefell v. Hodges, 576 U.S. 644 (2015)：** 最高裁判所は5対4で、修正第14条がすべての州に同性婚の許可および他の州で合法的に行われた同性婚の承認を要求すると判示した。ケネディ裁判官の法廷意見は、4つの原則に基づいてこの権利を根拠づけた：親密な選択における個人の自律、献身したカップルにとっての婚姻の独自の重要性、子供と家族の保護としての婚姻、および国の社会秩序の要石としての婚姻。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Jim_Obergefell.jpg" alt="Obergefell v. Hodges(2015年)の筆頭原告ジム・オーバーグフェル。" loading="lazy" />
+<figcaption>Obergefell v. Hodges(2015年)の筆頭原告ジム・オーバーグフェル。<span class="credit">Elvert Barnes, <a href="https://commons.wikimedia.org/wiki/File:Jim_Obergefell.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **Respect for Marriage Act (RFMA), Pub. L. 117-228 (2022)：** 2022年12月13日に制定されたRFMAは、Defense of Marriage Act (DOMA)を廃止し、連邦政府およびすべての州に対し、婚姻が行われた法域において有効であった婚姻の承認を義務づけた。同法はまた、宗教団体およびその関連団体はその宗教的信念に反する婚姻の挙行または祝福を求められず、これを拒否したことにより非課税資格を失わないと規定している。
 
@@ -75,6 +86,11 @@ Obergefell後、同性カップルは連邦法および州法の下で婚姻上�
 
 同性婚は、2017年10月1日に施行されたGesetz zur Einführung des Rechts auf Eheschließung für Personen gleichen Geschlechtsの発効以来、ドイツで合法である。同法は民法典（Bürgerliches Gesetzbuch, BGB）第1353条第1項を改正し、「婚姻は異なる性または同じ性の2人により終身のために締結される」と規定した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Erste_gleichgeschlechtliche_Eheschlie%C3%9Fung_am_1._Oktober_2017_31.jpg/1280px-Erste_gleichgeschlechtliche_Eheschlie%C3%9Fung_am_1._Oktober_2017_31.jpg" alt="「すべての人のための婚姻」法が施行された2017年10月1日に行われたドイツ初の同性婚の一つ。" loading="lazy" />
+<figcaption>「すべての人のための婚姻」法が施行された2017年10月1日に行われたドイツ初の同性婚の一つ。<span class="credit">This image is a work by Wikipedia and Wikimedia Commons user C.Suthorn. When reusing,…, <a href="https://commons.wikimedia.org/wiki/File:Erste_gleichgeschlechtliche_Eheschlie%C3%9Fung_am_1._Oktober_2017_31.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Eingetragene Lebenspartnerschaft（2001-2017年）
 
 婚姻の平等に先立ち、生活パートナーシップ法（Lebenspartnerschaftsgesetz, LPartG）が2001年に制定され、同性カップルに登録生活パートナーシップを提供した。連邦憲法裁判所は、生活パートナーの権利を漸進的に拡大し、婚姻とほぼ同等にまで引き上げた：
@@ -98,6 +114,11 @@ Obergefell後、同性カップルは連邦法および州法の下で婚姻上�
 ### ECHRの判例法
 
 **Schalk and Kopf v. Austria (Application No. 30141/04, 2010)：** 裁判所は、ECHR第12条が同性カップルに婚姻を開放することを各国に要求しないと判示し、第12条の「男女」への言及は異性のカップルのみを排他的に要求するものと解釈する必要はないが、同性婚の問題は評価の余地の範囲内にあるとした。裁判所はまた、安定した関係にある同性カップルが初めて第8条に基づく「家族生活」の概念に含まれることを認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。同性カップルの法的承認に関するOliari and Others v. Italy(2015年)を判断した。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。同性カップルの法的承認に関するOliari and Others v. Italy(2015年)を判断した。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Oliari and Others v. Italy (Application No. 18766/11, 2015)：** 裁判所は、イタリアが同性カップルにいかなる形態の法的承認も提供しなかったことが第8条に違反すると判示し、同性パートナーシップの法的承認のための枠組みを提供する積極的義務を認めた。裁判所が国に同性カップルの法的承認の創設を義務づけた最初の事例であった。
 

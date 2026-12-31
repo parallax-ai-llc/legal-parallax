@@ -4,7 +4,8 @@ name: "货币犯罪：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "金融犯罪", "货币政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/The_Bureau_of_Engraving_and_Printing_%28BEP%29_in_Washington%2C_D.C.jpg/1280px-The_Bureau_of_Engraving_and_Printing_%28BEP%29_in_Washington%2C_D.C.jpg"
+imageCredit: "Harrison Keely, <a href=\"https://commons.wikimedia.org/wiki/File:The_Bureau_of_Engraving_and_Printing_(BEP)_in_Washington,_D.C.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Counterfeit_money"
 lastUpdated: "2026-03-11"
@@ -130,6 +131,11 @@ lastUpdated: "2026-03-11"
 
 作为欧元区成员国，德国参与欧洲中央银行的反伪造框架：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg/1280px-European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg" alt="法兰克福的欧洲中央银行总部" loading="lazy" />
+<figcaption>位于法兰克福的欧洲中央银行协调欧元纸币的生产和防伪特征，并运营伪钞分析中心。<span class="credit">Norbert Nagel, <a href="https://commons.wikimedia.org/wiki/File:European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **欧洲中央银行：** 欧洲中央银行协调欧元区各国中央银行的欧元纸币生产，并维护技术安全特征。欧洲中央银行的伪钞分析中心（CAC）和伪造货币数据库（CCDB）为执法部门提供支持。
 
 **联邦银行角色：** 德国联邦银行运营德国国家分析中心（NAC），分析查获的伪钞并与欧洲中央银行和欧洲刑警组织协调。
@@ -140,6 +146,11 @@ lastUpdated: "2026-03-11"
 - 德国每年约查获五万五千至六万张伪造欧元纸币
 - 最常被伪造的面额为二十欧元和五十欧元纸币
 - 德国伪造货币造成的年度总损失：约三百万至四百万欧元
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Deutsche_Bundesbank_by_Matthew_Bisanz.jpg" alt="法兰克福的德意志联邦银行总部" loading="lazy" />
+<figcaption>德意志联邦银行（Deutsche Bundesbank）运营德国国家分析中心，并发布年度伪钞报告。<span class="credit">MBisanz, <a href="https://commons.wikimedia.org/wiki/File:Deutsche_Bundesbank_by_Matthew_Bisanz.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 欧洲人权法院与欧盟
 
@@ -176,6 +187,11 @@ lastUpdated: "2026-03-11"
 - 欧洲刑警组织"货币"分析档案追踪伪造趋势
 - 联合调查组（JITs）协调跨境调查
 - 欧洲刑警组织的欧洲金融和经济犯罪中心（EFECC）支持成员国调查
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg" alt="海牙的欧洲刑警组织总部" loading="lazy" />
+<figcaption>位于海牙的欧洲刑警组织追踪伪造货币趋势，并支持跨境联合调查组。<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_931.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

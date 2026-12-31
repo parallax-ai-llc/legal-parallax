@@ -4,7 +4,8 @@ name: "Pension Systems: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Labor Law", "Social Security", "Retirement Policy"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Signing_Of_The_Social_Security_Act.jpg/1280px-Signing_Of_The_Social_Security_Act.jpg"
+imageCredit: "Social Security Online, <a href=\"https://commons.wikimedia.org/wiki/File:Signing_Of_The_Social_Security_Act.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pension"
 lastUpdated: "2026-03-11"
@@ -115,6 +116,11 @@ Germany's pension system comprises three pillars: statutory pension insurance (G
 
 **Establishment:** Germany established the world's first national pension system through Otto von Bismarck's Gesetz betreffend die Invaliditäts- und Altersversicherung (Invalidity and Old-Age Insurance Act) of 1889. The system is now codified in Sozialgesetzbuch VI (SGB VI).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/66/2005-09-29%2C_Stralsund%2C_Logo_Deutsche_Rentenversicherung_am_Geb%C3%A4ude_der_Deutschen_Rentenversicherung_Bund.jpg" alt="Deutsche Rentenversicherung, the statutory pension insurer, on one of its buildings in Stralsund." loading="lazy" />
+<figcaption>Deutsche Rentenversicherung, the statutory pension insurer, on one of its buildings in Stralsund.<span class="credit">Klugschnacker, <a href="https://commons.wikimedia.org/wiki/File:2005-09-29,_Stralsund,_Logo_Deutsche_Rentenversicherung_am_Geb%C3%A4ude_der_Deutschen_Rentenversicherung_Bund.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.5">CC BY 2.5</a></span></figcaption>
+</figure>
+
 **Structure:** The GRV is a pay-as-you-go system financed by payroll contributions of 18.6 percent (9.3 percent employer, 9.3 percent employee), supplemented by a federal subsidy (Bundeszuschuss) covering approximately 24 percent of total expenditure. It covers virtually all employees and certain categories of self-employed persons.
 
 **Benefit Calculation:** The pension formula is based on Entgeltpunkte (earnings points): one year of average earnings yields one earnings point. The pension amount equals the number of earnings points multiplied by the current Rentenwert (pension point value), which was EUR 39.32 per month (West) as of July 2024. The standard pension for 45 years of average earnings (Standardrente or Eckrente) provides approximately 48 percent gross (before tax) replacement of average earnings.
@@ -174,6 +180,11 @@ Principle 15 of the European Pillar of Social Rights (2017) provides: "Workers a
 ### ECHR
 
 The European Court of Human Rights has addressed pension rights primarily under Article 1 of Protocol 1 (protection of property). In Stec and Others v. United Kingdom (2006), the Grand Chamber confirmed that pension benefits constitute "possessions" and that differential treatment must satisfy Article 14 non-discrimination requirements. In Carson v. United Kingdom (Application No. 42184/05, 2010), the Grand Chamber held that the UK's policy of not uprating pensions for retirees in certain non-EU countries did not violate Article 14 taken with Article 1 Protocol 1.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

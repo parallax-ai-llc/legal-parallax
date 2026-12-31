@@ -4,7 +4,8 @@ name: "Belästigung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafrecht", "Arbeitsrecht", "Bürgerrechte"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/ILO_building_in_Geneva_with_Sunset_and_Sal%C3%A8ve.JPG"
+imageCredit: "Biosthmors, <a href=\"https://commons.wikimedia.org/wiki/File:ILO_building_in_Geneva_with_Sunset_and_Sal%C3%A8ve.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Harassment"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ Das koreanische Konzept des "Gapjil" -- der Missbrauch von Macht in hierarchisch
 
 **Yang-Jin-ho-Fall (2018):** Der Vorsitzende eines Webhosting-Unternehmens wurde wegen systematischer Misshandlung von Mitarbeitern verhaftet, einschließlich körperlicher Angriffe und erzwungener Erniedrigung. Der Fall zeigte weiter die Notwendigkeit einer Gesetzgebung gegen Belästigung am Arbeitsplatz.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Boeing_747-8I_Korean_Air.jpg/1280px-Boeing_747-8I_Korean_Air.jpg" alt="Ein Flugzeug von Korean Air. Der „Nuss-Vorfall&quot; der Airline 2014 machte Gapjil in Korea zum nationalen Thema." loading="lazy" />
+<figcaption>Ein Flugzeug von Korean Air. Der „Nuss-Vorfall&quot; der Airline 2014 machte Gapjil in Korea zum nationalen Thema.<span class="credit">Ziongarage, <a href="https://commons.wikimedia.org/wiki/File:Boeing_747-8I_Korean_Air.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### Online-Belästigung
 
 Südkorea hat Online-Belästigung angegangen durch:
@@ -93,6 +99,11 @@ Südkorea hat Online-Belästigung angegangen durch:
 **Burlington Industries v. Ellerth, 524 U.S. 742 (1998) und Faragher v. City of Boca Raton, 524 U.S. 775 (1998):** Der Gerichtshof etablierte einen zweistufigen Test für die Arbeitgeberhaftung:
 - Wenn Belästigung zu einer konkreten Beschäftigungsmaßnahme führt: Arbeitgeber haftet verschuldensunabhängig
 - Wenn keine konkrete Maßnahme vorliegt: Arbeitgeber haftet, es sei denn, er weist nach, dass (1) er angemessene Sorgfalt zur Verhinderung und Korrektur der Belästigung geübt hat und (2) der Arbeitnehmer es unangemessen unterlassen hat, präventive oder korrigierende Möglichkeiten wahrzunehmen
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg/1280px-Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg" alt="Präsident Lyndon B. Johnson unterzeichnet den Civil Rights Act von 1964, dessen Title VII das US-Belästigungsrecht am Arbeitsplatz trägt." loading="lazy" />
+<figcaption>Präsident Lyndon B. Johnson unterzeichnet den Civil Rights Act von 1964, dessen Title VII das US-Belästigungsrecht am Arbeitsplatz trägt.<span class="credit">Cecil Stoughton, White House Press Office (WHPO), <a href="https://commons.wikimedia.org/wiki/File:Lyndon_Johnson_signing_Civil_Rights_Act,_July_2,_1964.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Strafrechtliche Belästigung
 
@@ -129,6 +140,11 @@ Landesgesetze zur strafrechtlichen Belästigung verlangen typischerweise:
 
 **§ 12 -- Pflichten des Arbeitgebers:** Arbeitgeber müssen Maßnahmen zum Schutz der Arbeitnehmer vor Belästigung ergreifen, einschließlich präventiver Maßnahmen, Schulungen und Beschwerdemechanismen. Versäumnisse können zur Haftung für Schäden nach § 15 AGG führen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Das Reichstagsgebäude in Berlin, Sitz des Bundestages, der 2006 das Allgemeine Gleichbehandlungsgesetz verabschiedete." loading="lazy" />
+<figcaption>Das Reichstagsgebäude in Berlin, Sitz des Bundestages, der 2006 das Allgemeine Gleichbehandlungsgesetz verabschiedete.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Strafrechtliche Bestimmungen
 
 **§ 185 StGB -- Beleidigung:** "Die Beleidigung wird mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bestraft." Diese Bestimmung deckt verbalen Missbrauch, obszöne Gesten und andere Verhaltensweisen ab, die die individuelle Würde angreifen.
@@ -164,6 +180,11 @@ Das Netzwerkdurchsetzungsgesetz (NetzDG, 2017) verpflichtet Social-Media-Plattfo
 **Artikel 8 -- Privatleben:** Belästigung, die die psychische Integrität einer Person betrifft, berührt Artikel 8.
 
 **Söderman gegen Schweden (Beschwerde Nr. 5786/08, Urteil der Großen Kammer vom 12. November 2013):** Die Große Kammer entschied, dass Staaten positive Verpflichtungen nach Artikel 8 zum Schutz von Einzelpersonen vor Eingriffen durch private Parteien haben, einschließlich durch wirksame strafrechtliche Rechtsbehelfe gegen Belästigung.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU-Anti-Belästigungs-Rahmen
 

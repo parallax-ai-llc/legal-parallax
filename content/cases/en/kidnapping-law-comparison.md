@@ -4,7 +4,8 @@ name: "Kidnapping and Abduction: Cross-Jurisdictional Comparison"
 date: "2024-08-12"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Comparative Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Hunterdon_County_Courthouse.jpg"
+imageCredit: "Daniel Case, <a href=\"https://commons.wikimedia.org/wiki/File:Hunterdon_County_Courthouse.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kidnapping"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Chapter 31 of the Korean Criminal Act (형법 제31장) governs crimes of kidnap
 | Art. 291 | Murder following kidnapping | Death / life / 10+ years |
 
 A concurrent fine of up to 50 million won (approximately USD 38,000) may be imposed alongside imprisonment for offenses under Articles 288-292. Under Article 295-2, voluntary release of the victim to a safe place is a statutory mitigating factor that may reduce the sentence.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea building in Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho, Seoul, the final court of appeal for kidnapping and abduction cases under Chapter 31 of the Criminal Act.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Key Principles
 
@@ -82,6 +88,11 @@ Because most kidnapping prosecutions occur at the state level, penalties vary dr
 
 **Gooch v. United States, 297 U.S. 124 (1936):** Arthur Gooch kidnapped two police officers in Texas and transported them to Oklahoma, where they were released alive. The Supreme Court upheld his death sentence under the Federal Kidnapping Act, making Gooch the only person in American history executed for a federal kidnapping conviction in which the victims survived. The case established that "bodily harm" under the Act did not require the victim's death.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg/1280px-Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg" alt="United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which upheld a death sentence under the Federal Kidnapping Act in Gooch v. United States (1936).<span class="credit">TgsVenom, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_the_United_States_(Washington_D.C.).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Chatman v. State (Georgia, 2019):** The Georgia Court of Appeals upheld a conviction distinguishing kidnapping from false imprisonment, holding that movement of the victim must be more than merely incidental to an underlying crime. The "asportation" element — that the victim was moved a meaningful distance — remains a critical legal issue in state kidnapping prosecutions nationwide.
 
 **Jaycee Dugard Case (2009):** Phillip and Nancy Garrido kidnapped 11-year-old Jaycee Dugard in 1991 in South Lake Tahoe, California, holding her captive for 18 years. Phillip Garrido was sentenced to 431 years to life; Nancy Garrido received 36 years to life. The case exposed catastrophic failures in California's parole supervision system and led to sweeping reforms in sex offender monitoring.
@@ -120,6 +131,11 @@ Hostage-taking — seizing a person and threatening death, serious bodily injury
 
 **No standalone "kidnapping" offense:** Unlike common law systems, Germany does not have a single statute labeled "kidnapping." Instead, the conduct is captured across Sections 239, 239a, and 239b depending on the circumstances and purpose, supplemented by Section 235 StGB (Entziehung Minderjähriger — abduction of minors from parental custody), which carries up to 5 years imprisonment.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="Federal Court of Justice (Bundesgerichtshof) in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe, Germany's highest court in criminal matters, whose case law shapes the scope of Sections 239 to 239b StGB.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Notable Cases
 
 **Natascha Kampusch Case (Austria, 2006):** Though Austrian rather than German, this case profoundly influenced German legal discourse. Wolfgang Priklopil abducted 10-year-old Kampusch in 1998 and held her captive for over 8 years in a concealed cellar. The case prompted both Austrian and German legislators to review sentencing adequacy for prolonged deprivation of liberty.
@@ -131,6 +147,11 @@ Hostage-taking — seizing a person and threatening death, serious bodily injury
 ### Article 5 ECHR: Right to Liberty and Security
 
 Article 5 of the European Convention on Human Rights provides the supranational framework through which kidnapping and unlawful detention are addressed in Europe. It guarantees that "everyone has the right to liberty and security of person" and that "no one shall be deprived of his liberty" except in exhaustively enumerated circumstances and "in accordance with a procedure prescribed by law."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights building in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights, which enforces the Article 5 guarantee of liberty and security.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Permissible Deprivations of Liberty
 
@@ -156,6 +177,11 @@ The ECHR imposes affirmative duties on states beyond merely refraining from arbi
 ### Landmark Cases
 
 **El-Masri v. the Former Yugoslav Republic of Macedonia, App. No. 39630/09 (2012):** The Grand Chamber held that Macedonia violated Articles 3, 5, 8, and 13 when it detained German national Khaled El-Masri for 23 days without charge in the Skopski Merak hotel, then handed him over to CIA operatives who transferred him to a secret prison in Afghanistan under the extraordinary rendition program. The Court found a violation of Article 5 because the detention was entirely outside any legal framework — El-Masri was never brought before a judge, never charged, and his detention served no purpose recognized under Article 5(1). The case established that state complicity in foreign intelligence kidnapping operations constitutes a direct violation of Article 5.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>The courtroom of the European Court of Human Rights, where the Grand Chamber decided El-Masri v. the Former Yugoslav Republic of Macedonia.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Rantsev v. Cyprus and Russia, App. No. 25965/04 (2010):** Following the death of Oxana Rantseva, a young Russian woman brought to Cyprus on an "artiste visa" for work in a cabaret, the Court held that Cyprus violated Article 5 by failing to protect her liberty when police returned her to her employer's apartment despite clear indicators of trafficking. The Court also found that Article 4 (prohibition of slavery and forced labor) encompasses trafficking in human beings, imposing positive obligations on states to identify, protect, and investigate trafficking victims. This case extended Article 5 obligations to situations where private actors effectively kidnap and confine victims for labor or sexual exploitation.
 

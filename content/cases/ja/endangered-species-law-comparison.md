@@ -4,7 +4,8 @@ name: "絶滅危惧種の保護：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["環境法", "生物多様性保全", "野生生物保護"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Northern_Spotted_Owl.USFWS.jpg/1280px-Northern_Spotted_Owl.USFWS.jpg"
+imageCredit: "Hollingsworth, John and Karen; photo by USFS Region 5 (Pacific Southwest), <a href=\"https://commons.wikimedia.org/wiki/File:Northern_Spotted_Owl.USFWS.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Endangered_species"
 lastUpdated: "2026-03-11"
@@ -70,6 +71,11 @@ lastUpdated: "2026-03-11"
 
 連邦機関は、その許可、資金提供、または実施するいかなる行為もリスト掲載種の「存続を危うくする」おそれがなく、または重要生息地の「破壊もしくは不利な改変」をもたらさないことを確保するため、FWS/NMFSと協議しなければならない。協議はBiological Opinion（BiOp）を作成し、それ以外は合法的な活動に付随する限定的なテイクを許可する付随的テイク声明を含むことがある。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Tellico_Dam.jpg/1280px-Tellico_Dam.jpg" alt="TVA対ヒル事件(1978年)で工事が差し止められたリトル・テネシー川のテリコ・ダム。" loading="lazy" />
+<figcaption>TVA対ヒル事件(1978年)で工事が差し止められたリトル・テネシー川のテリコ・ダム。<span class="credit">Tennessee Valley Authority, <a href="https://commons.wikimedia.org/wiki/File:Tellico_Dam.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 第9条――テイクの禁止
 
 ESAは「テイク」を広く定義し、「ハラスメント、損害、追跡、狩猟、射撃、負傷、殺傷、捕獲、収集、またはこれらの行為を試みること」を含む。FWSの規則はさらに「損害」を、野生生物を殺傷または傷つける重要な生息地の改変を含むと定義している（50 C.F.R. 17.3）。
@@ -77,6 +83,11 @@ ESAは「テイク」を広く定義し、「ハラスメント、損害、追�
 ### 画期的判例
 
 **Tennessee Valley Authority v. Hill, 437 U.S. 153 (1978)：** 最高裁判所は、スネイルダーターを保護するためにほぼ完成したテリコダムの建設を中止させ、ESAの文言は「絶滅危惧種の保存のためにこれまでに制定された最も包括的な法律」であり、裁判所には種の保存に対して経済的コストを衡量する裁量はないと判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8d/Percina_tanasi.jpg" alt="TVA対ヒル事件の中心となった絶滅危惧魚スネイルダーター(Percina tanasi)。" loading="lazy" />
+<figcaption>TVA対ヒル事件の中心となった絶滅危惧魚スネイルダーター(Percina tanasi)。<span class="credit">US Fish and Wildlife Service, <a href="https://commons.wikimedia.org/wiki/File:Percina_tanasi.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Babbitt v. Sweet Home Chapter of Communities for a Great Oregon, 515 U.S. 687 (1995)：** 裁判所はFWSによる「損害」の定義（重要な生息地の改変を含む）を支持し、テイク禁止の広範な範囲を確認した。
 
@@ -136,6 +147,11 @@ ESAは「テイク」を広く定義し、「ハラスメント、損害、追�
 ### CJEUの執行
 
 CJEUは自然指令を積極的に執行してきた：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Commission v. Ireland (C-418/04, 2007)：** アイルランドは、十分なSACの指定および適切な評価要件の実施を体系的に怠ったとして、生息地指令違反が認定された。
 

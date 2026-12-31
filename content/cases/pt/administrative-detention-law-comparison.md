@@ -4,7 +4,8 @@ name: "Detencao Administrativa: Comparacao entre Jurisdicoes"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Analise Juridica", "Direito Comparado", "Direito de Imigracao"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg/1280px-Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg"
+imageCredit: "E bailey, <a href=\"https://commons.wikimedia.org/wiki/File:Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Administrative_detention"
 lastUpdated: "2026-03-16"
@@ -35,6 +36,11 @@ A detencao administrativa -- a privacao de liberdade por autoridades executivas 
 O Artigo 12 da Constituicao da Republica da Coreia garante a liberdade e seguranca pessoal:
 
 **Artigo 12(1):** "Todos os cidadaos gozarao de liberdade pessoal. Nenhuma pessoa sera presa, detida, apreendida, revistada ou interrogada exceto conforme previsto por lei. Nenhuma pessoa sera punida, submetida a restricoes preventivas ou sujeita a trabalho involuntario exceto conforme previsto por lei e por meio de procedimentos legais."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="O Tribunal Constitucional da Coreia em Jongno-gu, Seul." loading="lazy" />
+<figcaption>O Tribunal Constitucional da Coreia em Jongno-gu, Seul.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **Artigo 12(3):** "Para prisao, detencao, apreensao ou busca, um mandado emitido por um juiz por meio de procedimentos devidos mediante solicitacao de um promotor sera exigido." No entanto, este requisito de mandado tem sido tradicionalmente interpretado como aplicavel a procedimentos criminais e nao a detencao migratoria, uma distincao que o Tribunal Constitucional abordou em sua decisao historica de 2023.
 
@@ -82,6 +88,11 @@ O National Security Act (국가보안법) da Coreia do Sul historicamente autori
 
 A Quinta Emenda estabelece que nenhuma pessoa sera "privada da vida, liberdade ou propriedade sem o devido processo legal." A Clausula do Devido Processo aplica-se a todas as "pessoas" dentro dos Estados Unidos, incluindo nao cidadaos. No entanto, a extensao das protecoes do devido processo disponiveis a nao cidadaos -- particularmente aqueles na fronteira ou buscando admissao -- tem sido objeto de debate constitucional continuo.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg/1280px-Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg" alt="A entrada do Campo Delta na Base Naval dos EUA em Guantánamo, onde detidos são mantidos sem julgamento desde 2002." loading="lazy" />
+<figcaption>A entrada do Campo Delta na Base Naval dos EUA em Guantánamo, onde detidos são mantidos sem julgamento desde 2002.<span class="credit">Kathleen T. Rhem, <a href="https://commons.wikimedia.org/wiki/File:Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Marco Estatutario de Detencao Migratoria
 
 O Immigration and Nationality Act (INA) estabelece multiplas categorias de detencao com padroes juridicos variados:
@@ -127,6 +138,11 @@ A detencao migratoria nos Estados Unidos e administrada pela Immigration and Cus
 A Lei Fundamental (Grundgesetz) fornece protecoes robustas contra detencao arbitraria:
 
 **Artigo 2(2):** "Toda pessoa tera o direito a vida e a integridade fisica. A liberdade da pessoa sera inviolavel."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Biblioteca e sala de audiências do Tribunal Constitucional Federal alemão em Karlsruhe." loading="lazy" />
+<figcaption>Biblioteca e sala de audiências do Tribunal Constitucional Federal alemão em Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Artigo 104 (Privacao de Liberdade):**
 - (1) "A liberdade da pessoa so pode ser restrita conforme uma lei formal e somente em conformidade com os procedimentos nela prescritos."
@@ -184,6 +200,11 @@ O Artigo 5 da Convencao Europeia dos Direitos Humanos fornece o marco fundamenta
 **Artigo 5(1):** "Toda pessoa tem direito a liberdade e a seguranca. Ninguem pode ser privado de sua liberdade, salvo nos casos seguintes e de acordo com o procedimento prescrito por lei:" A lista exaustiva de fundamentos permissiveis inclui:
 - (c) Prisao ou detencao legal para apresentacao perante autoridade judicial competente por suspeita razoavel de ter cometido uma infração, ou para prevencao de infração ou fuga apos cometimento.
 - (f) Prisao ou detencao legal de pessoa para impedir sua entrada nao autorizada no pais ou de pessoa contra a qual se procede com vistas a deportacao ou extradicao.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="A sala de audiências do Tribunal Europeu dos Direitos Humanos em Estrasburgo." loading="lazy" />
+<figcaption>A sala de audiências do Tribunal Europeu dos Direitos Humanos em Estrasburgo.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Artigo 5(2):** Direito de ser informado prontamente das razoes da detencao.
 

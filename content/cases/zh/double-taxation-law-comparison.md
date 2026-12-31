@@ -4,7 +4,8 @@ name: "双重征税：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["税法", "国际法", "条约法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_002.jpg/1280px-Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_002.jpg"
+imageCredit: "MySociety, <a href=\"https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_20_March_2019_002.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Double_taxation"
 lastUpdated: "2026-03-11"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-11"
 | 常设机构门槛 | 一般遵循OECD范本；部分协定包含服务型常设机构 |
 | 股份转让所得 | 在居民国征税；不动产丰富公司例外 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service%28NTS%29.jpg/1280px-South_Korea_National_Tax_Service%28NTS%29.jpg" alt="位于世宗市的韩国国税厅总部" loading="lazy" />
+<figcaption>位于世宗市的韩国国税厅总部<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 外国税额抵免
 
 根据《所得税法》第57条（소득세법 제57조）和《法人税法》第57条（법인세법 제57조），居民纳税人可就已缴纳的外国所得税申请抵免，以归属于外国来源所得的韩国税额为限（纳税人可选择分国限额法或综合限额法）。超额抵免可向后结转五年。
@@ -58,6 +64,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 美国的双重征税减免源自双边税收协定（根据美国税收协定范本谈判，最近于2016年更新）、《国内收入法》第901-909条的外国税额抵免以及第911条的外国劳动所得免税额。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Internal_Revenue_Service_Building.jpg" alt="位于华盛顿特区的美国国税局（IRS）大楼" loading="lazy" />
+<figcaption>位于华盛顿特区的美国国税局（IRS）大楼<span class="credit">Wallstreethotrod at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Internal_Revenue_Service_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 基于公民身份的征税与双重征税
 
@@ -109,6 +120,11 @@ lastUpdated: "2026-03-11"
 
 累进免税（Freistellung mit Progressionsvorbehalt）意味着免税的外国所得从德国税基中排除，但在确定其余德国来源所得的适用税率时予以考虑。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesfinanzhof_Muenchen.jpg/1280px-Bundesfinanzhof_Muenchen.jpg" alt="位于慕尼黑的德国联邦财政法院" loading="lazy" />
+<figcaption>位于慕尼黑的德国联邦财政法院<span class="credit">Oliver Raupach, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_Muenchen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
+
 ### 单边减免（《所得税法》第34c条）
 
 在没有协定或协定未完全消除双重征税的情况下，《所得税法》第34c条提供单边外国税额抵免，以归属于外国所得的德国税额为限。纳税人也可选择将外国税额作为营业费用扣除。
@@ -144,6 +160,11 @@ lastUpdated: "2026-03-11"
 **Block（C-67/08，2009年）：** 确认欧盟法不要求成员国消除遗产的双重征税，即使在单一市场内部。
 
 **Damseaux（C-128/08，2009年）：** 重申在没有协定义务的情况下，居民国无须根据欧盟法对外国来源所得进行抵免或免税，仅因该所得在来源国也被征税。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="位于卢森堡的欧盟法院" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧洲人权公约与双重征税
 

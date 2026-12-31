@@ -4,7 +4,8 @@ name: "投票制度：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["选举法", "宪法", "民主制度"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Stimmzettel_Bundestagswahl_2021_Wahlkreis_217.jpg/1280px-Stimmzettel_Bundestagswahl_2021_Wahlkreis_217.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Stimmzettel_Bundestagswahl_2021_Wahlkreis_217.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Electoral_system"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的选举制度主要受《公职选举法》（공직선거법）、《政党法》（정당법）和《政治资金法》（정치자금법）管辖，宪法基础在第41条（国会组成）和第67条（总统选举）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg" alt="首尔汝矣岛的国会议事堂" loading="lazy" />
+<figcaption>位于首尔汝矣岛的国会,其300名议员通过混合选举制度选出。<span class="credit">Alain Seguin, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **国会选举：** 国会由300名议员组成，其中253名通过单一选区相对多数制选出，46名通过封闭政党名单的比例代表制选出。2020年改革引入了半挂钩混合成员比例代表制（준연동형 비례대표제），旨在以补偿方式分配部分比例议席，以纠正源于选区结果的不成比例现象。
 
@@ -73,6 +79,11 @@ lastUpdated: "2026-03-11"
 | 纽约市 | 2019（公投） | 市政初选和特别选举 | 即时决选 |
 | 50多个城市 | 不同 | 市政选举 | 即时决选 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Maine_Ranked_Choice_Ballot.PNG" alt="缅因州排序复选制选票样本" loading="lazy" />
+<figcaption>缅因州排序复选制选票,选民按偏好顺序为候选人排序。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Maine_Ranked_Choice_Ballot.PNG">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **阿拉斯加的前四名制度：** 阿拉斯加2020年第2号选票措施引入了独特的组合：开放的前四名初选，所有候选人不论政党都出现在单张选票上，前四名晋级，随后进行排序选择普选。该制度在2022年产生了显著结果，民主党人玛丽·佩尔托拉赢得阿拉斯加州唯一的众议院议席，击败了前州长萨拉·佩林。
 
 **宪法挑战：** 在Baber v. Dunlap (D. Me. 2018)案中，联邦地区法院驳回了对缅因州RCV制度的根据宪法第二条提出的挑战，认定宪法并未规定多数制投票。第一巡回上诉法院拒绝发布禁令。
@@ -87,6 +98,11 @@ lastUpdated: "2026-03-11"
 
 德国的混合成员比例代表制（personalisierte Verhältniswahl）在世界范围内具有影响力，是新西兰、苏格兰和其他司法管辖区选举制度的典范。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="联邦议院所在地——柏林国会大厦" loading="lazy" />
+<figcaption>柏林国会大厦,依《联邦选举法》选出的联邦议院在此开会。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **联邦选举法（Bundeswahlgesetz, BWahlG）：** 每位选民投两票：第一票（Erststimme）投给以多数票选出的选区候选人，第二票（Zweitstimme）投给用于确定比例代表的政党名单。第二票是确定每个政党联邦议院总席位份额的主要依据。
 
 **5%门槛（Sperrklausel）：** 政党必须获得至少5%的全国有效第二票或赢得至少3个选区议席才有资格分配比例代表议席。联邦宪法法院已认定5%门槛在宪法上是允许的，以防止议会分裂，最近一次是在BVerfGE 82, 322 (1990)。
@@ -94,6 +110,11 @@ lastUpdated: "2026-03-11"
 ### 2023年选举改革（Wahlrechtsreform）
 
 2023年改革作为《缩小联邦议院规模法》（Gesetz zur Verkleinerung des Bundestages）颁布，代表了几十年来德国选举法最重大的变化。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="国会大厦内的联邦议院全会厅" loading="lazy" />
+<figcaption>联邦议院全会厅;2023年改革将议席上限定为630席。<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **问题：** 联邦议院因悬挂议席（Überhangmandate）——当一个政党赢得的选区议席多于其比例应得时授予的议席——以及为其他党派恢复比例性而增加的补偿性平衡议席（Ausgleichsmandate），从其名义上的598席规模在2021年增长到736席。
 
@@ -108,6 +129,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲议会选举
 
 德国通过封闭名单比例代表制选举其96名欧洲议员。继BVerfG 2014年裁决（BVerfGE 135, 259）将欧洲议会选举的3%门槛认定违宪后，德国对EP选举没有门槛，直到2018年欧盟修订《直接选举法》要求成员国在选举超过35名欧洲议员时设立2%至5%之间的最低门槛。德国随后为EP选举颁布了2%门槛。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="斯特拉斯堡欧洲议会全会厅" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲议会;德国以封闭式名单比例代表制选出96名议员。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## ECHR / 欧盟
 

@@ -4,7 +4,8 @@ name: "位置追踪：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["隐私法", "刑事诉讼法", "科技法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/GPS_Satellite_NASA_art-iif.jpg"
+imageCredit: "NASA, <a href=\"https://commons.wikimedia.org/wiki/File:GPS_Satellite_NASA_art-iif.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Location_tracking"
 lastUpdated: "2026-03-11"
@@ -49,11 +50,21 @@ lastUpdated: "2026-03-11"
 
 **宪法法院裁决2016Hun-Ma263（2018年）：** 法院裁定通过蜂窝站点数据对嫌疑人进行实时位置追踪构成对隐私权（第17条）和迁徙自由的重大侵犯，需要等同于搜查令的司法授权。该裁决强化了超越法定框架的程序保障。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="位于首尔的韩国宪法法院大楼" loading="lazy" />
+<figcaption>位于首尔的韩国宪法法院大楼。<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **宪法法院裁决2012Hun-Ma191（2014年）：** 法院审理了电信运营商对位置数据的留存问题，认定在缺乏充分正当理由和保障措施的情况下延长留存可能侵犯信息自决权（개인정보자기결정권）。
 
 ### GPS脚环监控
 
 韩国的《电子装置佩戴等相关法律》（전자장치 부착 등에 관한 법률）授权对已定罪的性犯罪者和某些暴力犯罪者实施GPS脚环监控。宪法法院在2012Hun-Ba258裁决（2016年）中维持了电子监控的合宪性，认定该系统服务于防止再犯和保护公共安全的紧迫利益，但受到期限和条件的合比例性限制。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Ankle_monitor_for_electronic_tagging.jpg/1280px-Ankle_monitor_for_electronic_tagging.jpg" alt="用于对罪犯进行GPS监管的电子脚镣" loading="lazy" />
+<figcaption>用于对罪犯进行GPS监管的电子脚镣。<span class="credit">Whoisjohngalt, <a href="https://commons.wikimedia.org/wiki/File:Ankle_monitor_for_electronic_tagging.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 处罚
 
@@ -69,6 +80,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 **United States v. Jones, 565 U.S. 400 (2012)：** 最高法院一致裁定，在嫌疑人车辆上安装和使用GPS追踪设备追踪28天构成第四修正案下的"搜查"。Scalia大法官撰写的多数意见依据物理侵入理论（政府实际占用了私人财产以获取信息）。Alito大法官的协同意见得到三位大法官的支持，适用了合理隐私期待标准，认为即使没有物理侵入，长期GPS监控也违反了隐私期待。Sotomayor大法官的协同意见建议在数字时代可能需要重新审视第三方理论。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Mobile_phone_mast.jpg/1280px-Mobile_phone_mast.jpg" alt="移动通信基站;卡彭特诉美国案(2018年)要求调取历史基站位置记录须持令状" loading="lazy" />
+<figcaption>移动通信基站;卡彭特诉美国案(2018年)要求调取历史基站位置记录须持令状。<span class="credit">Diacius, <a href="https://commons.wikimedia.org/wiki/File:Mobile_phone_mast.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Carpenter v. United States, 585 U.S. 296 (2018)：** 法院以5比4裁定，政府从无线运营商获取127天的历史CSLI构成第四修正案下的搜查，需要基于合理理由的搜查令。首席大法官Roberts撰写的多数意见指出，个人"对通过CSLI捕获的其身体移动记录保有合法的隐私期待"。该裁决划出了若干例外：（1）该意见未涉及实时CSLI；（2）不适用于"常规"监控技术；（3）未涉及国家安全或外交事务情境；（4）仅适用于全面位置记录的回溯性收集。
 
@@ -104,6 +120,11 @@ lastUpdated: "2026-03-11"
 
 **BVerfGE 125, 260（2010年）——数据留存判决：** 联邦宪法法院撤销了德国对欧盟《数据留存指令》的实施，认定对包括位置数据在内的电信数据的全面留存违反了《基本法》第10条（电信秘密）以及第2条第1款和第1条第1款（信息自决权）。法院认为数据留存本身并非违宪，但需要严格的保障措施，包括数据安全、有限的访问目的、司法授权、透明度以及对滥用的有效制裁。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="在《联邦刑事警察局法》判决(2016年)中审查定位追踪的卡尔斯鲁厄联邦宪法法院" loading="lazy" />
+<figcaption>在《联邦刑事警察局法》判决(2016年)中审查定位追踪的卡尔斯鲁厄联邦宪法法院。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **BVerfGE 141, 220（2016年）——BKA法判决：** 法院审理了联邦刑事警察局（Bundeskriminalamt）的位置追踪，认定GPS监控措施必须以具体的法律授权为基础，受司法授权约束，在期限上有限制，并受通知要求约束。
 
 ### GDPR适用
@@ -124,6 +145,11 @@ lastUpdated: "2026-03-11"
 
 **Uzun v. Germany（申诉号35623/05，2010年9月2日）：** 法院审理了德国当局的GPS监控，认定未违反第8条。法院认为对嫌疑人在公共空间车辆行踪的GPS监控构成对第8条第1款的干预，但根据第8条第2款属于正当——其"依法"进行（基于StPO的一般性规定），追求国家安全和犯罪预防的合法目的，鉴于所调查犯罪的严重性和适用的合比例性保障措施属于"在民主社会中必要"。法院将GPS追踪与更具侵入性的监控措施（窃听）区分开来，给予较低级别的保护，但仍要求法律依据和合比例性。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Ben Faiza v. France（申诉号31446/12，2018年2月8日）：** 法院认定法国当局在没有专门的法律框架规范此类监控的情况下从电信运营商获取实时地理定位数据违反了第8条。法院认为该干预不"依法"，因为当时法国法律缺乏对实时位置监控足够清晰和详细的法律依据，包括程序保障、期限限制和监督机制。
 
 ### 2002/58/EC号《电子隐私指令》
@@ -133,6 +159,11 @@ lastUpdated: "2026-03-11"
 ### 欧盟法院数据留存与位置数据
 
 **La Quadrature du Net案（2020年）：** 欧盟法院认定对位置数据的一般性和无差别留存与欧盟法律不相容。但是，对构成国家安全威胁的人员或犯罪率较高的特定地理区域进行有针对性的位置数据留存是允许的。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="位于卢森堡的欧盟法院" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。<span class="credit">Cédric Puisney from Brussels, Belgium, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **SpaceNet案（合并案件C-793/19和C-794/19，2022年9月20日）：** 法院撤销了TKG下的德国数据留存规定，确认即使有限的蜂窝站点位置数据留存（4周）也构成对基本权利的严重干预，不能以一般性和无差别的方式施加。
 

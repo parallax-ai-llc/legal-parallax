@@ -4,7 +4,8 @@ name: "假球与体育腐败：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "体育法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Betting_Shop%2C_Castlewellan%2C_December_2009.JPG/1280px-Betting_Shop%2C_Castlewellan%2C_December_2009.JPG"
+imageCredit: "Ardfern, <a href=\"https://commons.wikimedia.org/wiki/File:Betting_Shop,_Castlewellan,_December_2009.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Match_fixing"
 lastUpdated: "2026-03-16"
@@ -68,6 +69,11 @@ lastUpdated: "2026-03-16"
 ### Murphy v. NCAA案后的格局
 
 最高法院在Murphy v. National Collegiate Athletic Association案（584 U.S. 453，2018年）中的裁决以违反第十修正案的反强制原则为由推翻了《职业和业余体育保护法》（PASPA，28 U.S.C. § 3701-3704）。这为各州合法化体育博彩打开了大门，到2025年已有38个以上的州和哥伦比亚特区授权了某种形式的合法体育投注。合法体育博彩的扩张既促进了诚信监控（通过受监管博彩运营商的可疑活动报告），也增加了潜在腐败的表面积。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="在Murphy v. NCAA案(2018年)中推翻联邦体育博彩禁令的美国最高法院" loading="lazy" />
+<figcaption>在Murphy v. NCAA案(2018年)中推翻联邦体育博彩禁令的美国最高法院<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 州级诚信措施包括：
 

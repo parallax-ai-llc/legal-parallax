@@ -4,7 +4,8 @@ name: "Genetische Privatsphäre: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Datenschutzrecht", "Bioethik", "Gesundheitsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/DNA_sequencing.jpg/1280px-DNA_sequencing.jpg"
+imageCredit: "Linda Bartlett (Photographer), <a href=\"https://commons.wikimedia.org/wiki/File:DNA_sequencing.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Genetic_privacy"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ Die Nationale Biobank Koreas (국립중앙인체자원은행), betrieben vom Kor
 ### Rechtsrahmen
 
 Die Vereinigten Staaten bieten Schutz der genetischen Privatsphäre durch eine Kombination aus Bundes- und einzelstaatlichen Gesetzen mit erheblichen Deckungslücken.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/H.R._493_-_Genetic_Information_Nondiscrimination_Act_%28GINA%29_%2827946508696%29.jpg/1280px-H.R._493_-_Genetic_Information_Nondiscrimination_Act_%28GINA%29_%2827946508696%29.jpg" alt="Präsident George W. Bush unterzeichnet im Mai 2008 den Genetic Information Nondiscrimination Act (GINA)." loading="lazy" />
+<figcaption>Präsident George W. Bush unterzeichnet im Mai 2008 den Genetic Information Nondiscrimination Act (GINA).<span class="credit">National Human Genome Research Institute (NHGRI) from Bethesda, MD, USA, <a href="https://commons.wikimedia.org/wiki/File:H.R._493_-_Genetic_Information_Nondiscrimination_Act_(GINA)_(27946508696).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Genetic Information Nondiscrimination Act (GINA, 42 U.S.C. § 2000ff, 2008):** GINA verbietet genetische Diskriminierung in zwei Bereichen:
 
@@ -120,6 +126,11 @@ Das deutsche arztgeleitete Modell (GenDG § 7) verbietet de facto DTC-Gentests f
 
 In S. und Marper gegen Vereinigtes Königreich (Nr. 30562/04 und 30566/04, Urteil der Großen Kammer vom 4. Dezember 2008) etablierte der Europäische Gerichtshof für Menschenrechte wegweisende Schutzmaßnahmen zur genetischen Privatsphäre. Das Gericht stellte einstimmig fest, dass die pauschale und wahllose Speicherung von DNA-Profilen, Zellproben und Fingerabdrücken festgenommener, aber nicht verurteilter Personen durch das Vereinigte Königreich Artikel 8 EMRK verletzte. Wichtige Feststellungen:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Der Europäische Gerichtshof für Menschenrechte, der in S. und Marper gegen Vereinigtes Königreich (2008) die unbefristete Speicherung von DNA-Profilen als Verstoß gegen Artikel 8 wertete." loading="lazy" />
+<figcaption>Der Europäische Gerichtshof für Menschenrechte, der in S. und Marper gegen Vereinigtes Königreich (2008) die unbefristete Speicherung von DNA-Profilen als Verstoß gegen Artikel 8 wertete.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - DNA-Profile enthalten erhebliche Informationen über eine Person und ihre ethnische Herkunft, was ein legitimes Interesse nach Artikel 8 begründet.
 - Das pauschale Speicherregime war unverhältnismäßig zu seinem legitimen Ziel (Kriminalitätsprävention), weil es nicht zwischen verurteilten und nicht verurteilten Personen unterschied.
 - Die stigmatisierende Wirkung, trotz Freispruchs als Verdächtiger behandelt zu werden, verstärkte die Unverhältnismäßigkeit.
@@ -129,6 +140,11 @@ Das Urteil zwang das Vereinigte Königreich zur Verabschiedung des Protection of
 ### Oviedo-Konvention (1997)
 
 Das Übereinkommen über Menschenrechte und Biomedizin (CETS Nr. 164) behandelt genetische Privatsphäre in mehreren Bestimmungen:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="Der Europapalast in Straßburg, Sitz des Europarats, der 1997 die Oviedo-Konvention annahm." loading="lazy" />
+<figcaption>Der Europapalast in Straßburg, Sitz des Europarats, der 1997 die Oviedo-Konvention annahm.<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 - **Artikel 11:** Verbietet die Diskriminierung einer Person aufgrund ihres genetischen Erbes.
 - **Artikel 12:** Beschränkt prädiktive Gentests auf Gesundheitszwecke oder gesundheitsbezogene wissenschaftliche Forschung, vorbehaltlich geeigneter genetischer Beratung.

@@ -4,7 +4,8 @@ name: "공공장소 주취: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["형법", "공중보건법", "주류 규제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/O%27zapft_is%21_M%C3%BCnchens_5_Jahreszeit_hat_begonnen_-_O%27zapft_is%21_Munich_5_season%2C_the_Oktoberfest_has_begun_%289855483374%29.jpg/1280px-O%27zapft_is%21_M%C3%BCnchens_5_Jahreszeit_hat_begonnen_-_O%27zapft_is%21_Munich_5_season%2C_the_Oktoberfest_has_begun_%289855483374%29.jpg"
+imageCredit: "Heribert Pohl, <a href=\"https://commons.wikimedia.org/wiki/File:O%27zapft_is!_M%C3%BCnchens_5_Jahreszeit_hat_begonnen_-_O%27zapft_is!_Munich_5_season,_the_Oktoberfest_has_begun_(9855483374).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Public_intoxication"
 lastUpdated: "2026-03-11"
@@ -72,6 +73,11 @@ lastUpdated: "2026-03-11"
 
 **Robinson v. California, 370 U.S. 660 (1962):** 대법원은 "마약 사용에 중독된 상태"를 형사 범죄로 하는 캘리포니아 법률이 수정헌법 제8조의 잔인하고 이례적인 형벌 금지를 위반한다고 판시하였다. 법원은 행위가 아닌 신분이나 상태를 범죄화하는 것이 잔인하고 이례적인 형벌에 해당한다고 판결하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Powell v. Texas(1968)에서 공공장소 만취 처벌을 합헌으로 본 미국 연방대법원." loading="lazy" />
+<figcaption>Powell v. Texas(1968)에서 공공장소 만취 처벌을 합헌으로 본 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Powell v. Texas, 392 U.S. 514 (1968):** 법원은 Robinson을 공공장소 주취로 확장하는 것을 거부하였다. 5 대 4 결정에서 다수의견(Marshall 대법관)은 피고인이 알코올 중독자라는 "신분"이 아니라 주취 상태에서 공공장소에 나타난 "행위"로 처벌받는 것이라고 판시하였다. 그러나 제5표를 제공한 White 대법관의 보충의견은 판시를 좁게 제한하여, 공공장소에 있을 수밖에 없는 노숙 알코올 중독자를 기소하는 것이 수정헌법 제8조를 위반할 가능성을 열어두었다.
 
 ### 통일 알코올중독 및 주취자 치료법 (1971)
@@ -133,6 +139,11 @@ lastUpdated: "2026-03-11"
 
 독일 법원은 피고인이 범죄를 저지르기 위해 고의로 주취하였거나 범죄의 발생을 예견하면서 주취한 경우 완전한 책임을 묻기 위해 원인에 있어 자유로운 행위(actio libera in causa) 원칙을 적용한다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="카를스루에의 독일 연방대법원(BGH)." loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH).<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **BGH, 2004년 9월 22일 판결 (5 StR 296/04):** 법원은 actio libera in causa 원칙을 재확인하며, 취하면 폭력적이 된다는 것을 알면서 알코올을 소비한 피고인이 이후의 폭력 행위에 대해 완전한 책임을 질 수 있다고 판시하였다.
 
 ### 공공질서 규정
@@ -147,6 +158,11 @@ lastUpdated: "2026-03-11"
 ### 유럽인권재판소
 
 **제5조 제1항 (e) -- "알코올 중독자"의 구금:** ECHR은 "알코올 중독자"의 합법적 구금을 자유 박탈의 특정 사유 중 하나로 허용한다. 그러나 법원은 중요한 보장 조치를 부과하였다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Witold Litwa v. Poland (Application No. 26629/95, 2000년 3월 21일 판결):** 법원은 제5조 제1항 (e)의 "알코올 중독자"가 임상적 알코올 중독 상태의 사람에 국한되지 않고, 알코올의 영향 하에서의 행동이 공공질서나 자신에게 위협이 되는 사람에게까지 확장된다고 확립하였다. 그러나 구금은 비례적이어야 하고 적절한 시설에서 이루어져야 한다 -- 경찰 유치장이 아닌 "해장 센터"에서의 구금이 선호된다.
 

@@ -4,7 +4,8 @@ name: "Air Quality Standards: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Environmental Law", "Public Health", "Atmospheric Regulation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Smog_nad_Los_Angeles.jpg/1280px-Smog_nad_Los_Angeles.jpg"
+imageCredit: "Mateusz Kudła, <a href=\"https://commons.wikimedia.org/wiki/File:Smog_nad_Los_Angeles.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Air_quality_law"
 lastUpdated: "2026-03-11"
@@ -66,6 +67,11 @@ Transboundary transport of pollutants from China significantly contributes to Ko
 
 The Clean Air Act, comprehensively amended in 1970 and 1990, is one of the most successful environmental statutes in history, credited with preventing over 230,000 premature deaths annually as of EPA estimates for 2020.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/LOS_ANGELES_IN_HEAVY_SMOG_-_NARA_-_552394.jpg/1280px-LOS_ANGELES_IN_HEAVY_SMOG_-_NARA_-_552394.jpg" alt="Los Angeles in heavy smog, from the National Archives’ Documerica project of the 1970s, when the Clean Air Act was taking shape." loading="lazy" />
+<figcaption>Los Angeles in heavy smog, from the National Archives’ Documerica project of the 1970s, when the Clean Air Act was taking shape.<span class="credit">Gene Daniels (U.S. National Archives), <a href="https://commons.wikimedia.org/wiki/File:LOS_ANGELES_IN_HEAVY_SMOG_-_NARA_-_552394.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### National Ambient Air Quality Standards (NAAQS)
 
 Section 109 requires the EPA to establish primary NAAQS (protecting public health with an adequate margin of safety) and secondary NAAQS (protecting public welfare including visibility, crops, and materials) for criteria pollutants:
@@ -101,6 +107,11 @@ Section 112 regulates 187 listed hazardous air pollutants (HAPs) through technol
 
 Germany's air quality regulation is primarily governed by the Bundes-Immissionsschutzgesetz (BImSchG), which translates as the Federal Immission Control Act. The BImSchG implements both the EU Ambient Air Quality Directive and the Industrial Emissions Directive through a series of ordinances (Verordnungen), most importantly the 39th BImSchV (Verordnung über Luftqualitätsstandards und Emissionshöchstmengen) establishing ambient air quality standards.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Bundesverwaltungsgericht_Leipzig_Eingang_2013.jpg/1280px-Bundesverwaltungsgericht_Leipzig_Eingang_2013.jpg" alt="The Federal Administrative Court (Bundesverwaltungsgericht) in Leipzig." loading="lazy" />
+<figcaption>The Federal Administrative Court (Bundesverwaltungsgericht) in Leipzig.<span class="credit">Tuxyso, <a href="https://commons.wikimedia.org/wiki/File:Bundesverwaltungsgericht_Leipzig_Eingang_2013.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Ambient Air Quality Standards (39th BImSchV)
 
 Current standards transpose the EU Directive 2008/50/EC:
@@ -132,6 +143,11 @@ The BImSchG requires permits (Genehmigungen) for facilities listed in the 4th BI
 The original directive established limit values for PM10, PM2.5, NO2, SO2, CO, lead, benzene, and ozone. Non-compliance with limit values has been the subject of extensive CJEU litigation:
 
 **Commission v. Italy (C-644/18, 2020):** Italy found in breach for systematic and persistent exceedance of PM10 daily limit values.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Mobile_air_quality_monitoring_station_in_Z%C3%BCrich.jpg/1280px-Mobile_air_quality_monitoring_station_in_Z%C3%BCrich.jpg" alt="A mobile air quality monitoring station; ambient-air directives rely on networks of fixed and mobile sampling points." loading="lazy" />
+<figcaption>A mobile air quality monitoring station; ambient-air directives rely on networks of fixed and mobile sampling points.<span class="credit">Balise42, <a href="https://commons.wikimedia.org/wiki/File:Mobile_air_quality_monitoring_station_in_Z%C3%BCrich.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Commission v. Germany (C-635/18, 2021):** Germany found in breach for systematic exceedance of NO2 annual limit values in numerous air quality zones.
 

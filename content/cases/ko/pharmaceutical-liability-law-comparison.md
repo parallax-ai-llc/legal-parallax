@@ -4,7 +4,8 @@ name: "의약품 책임: 국가 간 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "제조물 책임"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Aachen_Gr%C3%BCnenthal.jpg"
+imageCredit: "Norbert Schnitzler, <a href=\"https://commons.wikimedia.org/wiki/File:Aachen_Gr%C3%BCnenthal.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pharmaceutical_drug"
 lastUpdated: "2026-03-16"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-16"
 
 **대법원 2008다17517 판결(2011):** B형 간염 백신 피해 사건에서 대법원은 (1) 원고가 의약품 투여 전 건강한 개인이었고, (2) 의학적으로 타당한 시간적 범위 내에 투여 후 피해가 발생하였으며, (3) 피해의 다른 원인을 확인할 수 없는 경우 약리학적 인과관계의 엄격한 입증이 완화될 수 있음을 인정하였다. 이러한 역학적 추론 방식은 의약품 사건에서 원고의 입증책임을 상당히 경감시켰다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원 청사." loading="lazy" />
+<figcaption>서울 서초동의 대법원 청사.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **대법원 2011다22092 판결(2013):** 대법원은 경고 의무의 범위를 다루며, 의약품 제조업체는 시판 후 감시를 통해 확인된 위험을 포함하여 현재의 과학적 지식 수준을 반영하고 의료 전문가에게 적절한 경고를 제공하여야 한다고 판시하였다.
 
 ### 의약품 부작용 피해구제 프로그램
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-16"
 ### 연방 선점
 
 연방 FDA 규제와 주(州) 불법행위 책임 간의 상호작용은 복잡한 선점 구도를 형성하였다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="의약품 표시 선점 사건인 Wyeth v. Levine(2009)과 PLIVA v. Mensing(2011)을 판단한 미국 연방대법원." loading="lazy" />
+<figcaption>의약품 표시 선점 사건인 Wyeth v. Levine(2009)과 PLIVA v. Mensing(2011)을 판단한 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | 판례 | 판시 사항 | 영향 |
 |------|-----------|------|
@@ -137,6 +148,11 @@ NCVIA(42 U.S.C. Section 300aa-1 et seq.)는 백신 피해에 대한 무과실 �
 ### 유럽인권재판소 판례
 
 **Tatar v. Romania(신청 번호 67021/01, 2009년 1월 27일 판결):** 직접적인 의약품 사건은 아니지만, 재판소는 ECHR 제8조가 산업 활동으로 인한 심각한 환경 및 건강 위험으로부터 개인을 보호할 적극적 의무를 국가에 부과한다고 확립하였다. 이 원칙은 의약품 규제 의무로 확장된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Vasileva v. Bulgaria(신청 번호 23796/10, 2016년 3월 17일 판결):** 재판소는 국가의 규제 체계가 적절한 약물감시 및 심각한 약물 부작용 보고에 대한 적시 대응을 보장하지 못한 경우 제2조(생명권) 위반을 인정하였다.
 

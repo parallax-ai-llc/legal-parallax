@@ -4,7 +4,8 @@ name: "Right to Housing: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Social Rights", "Housing Policy"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/33/Taut_Wilskistrasse_Berlin.jpeg"
+imageCredit: "Gyxmz, <a href=\"https://commons.wikimedia.org/wiki/File:Taut_Wilskistrasse_Berlin.jpeg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_housing"
 lastUpdated: "2026-03-11"
@@ -71,6 +72,11 @@ The United States does not recognize a federal constitutional right to housing. 
 
 The Fair Housing Act of 1968, enacted as Title VIII of the Civil Rights Act of 1968, prohibits discrimination in the sale, rental, and financing of housing based on race, color, religion, sex, national origin, familial status, and disability. The Supreme Court in Texas Department of Housing and Community Affairs v. Inclusive Communities Project, 576 U.S. 519 (2015), held that disparate impact claims are cognizable under the Fair Housing Act.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Lbjsigningbill.jpg/1280px-Lbjsigningbill.jpg" alt="President Johnson signs the Civil Rights Act of 1968, including the Fair Housing Act." loading="lazy" />
+<figcaption>President Johnson signs the Civil Rights Act of 1968, including the Fair Housing Act.<span class="credit">Warren K. Leffler, <a href="https://commons.wikimedia.org/wiki/File:Lbjsigningbill.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Federal Housing Programs
 
 **Public Housing:** Administered by approximately 3,300 local public housing authorities (PHAs), public housing serves approximately 900,000 households. The public housing stock has declined significantly since its peak, with the HOPE VI and Rental Assistance Demonstration (RAD) programs converting public housing to mixed-income developments.
@@ -82,6 +88,11 @@ The Fair Housing Act of 1968, enacted as Title VIII of the Civil Rights Act of 1
 ### Grants Pass v. Johnson (2024)
 
 In City of Grants Pass v. Johnson, 603 U.S. ___ (2024), the Supreme Court held 6-3 that the enforcement of generally applicable public camping ordinances against homeless persons does not constitute cruel and unusual punishment under the Eighth Amendment. The decision reversed the Ninth Circuit's ruling in Martin v. Boise (2018), which had held that criminalizing sleeping outdoors when no shelter is available violates the Eighth Amendment. The Grants Pass decision removed constitutional constraints on municipalities' ability to enforce anti-camping laws, prompting renewed debate over approaches to homelessness.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court, which decided City of Grants Pass v. Johnson (2024)." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which decided City of Grants Pass v. Johnson (2024).<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## Germany
 
@@ -105,6 +116,11 @@ The Mietenspiegel-Reform and Mietpreisbremse legislation, enacted in 2015 and st
 
 The Berlin state parliament enacted the Gesetz zur Mietenbegrenzung im Wohnungswesen in Berlin (Mietendeckel) in February 2020, which froze and in some cases reduced residential rents across Berlin. The Federal Constitutional Court struck down the law on April 15, 2021 (2 BvF 1/20), holding that the regulation of tenancy law (including rent levels) falls within the federal government's exclusive concurrent legislative competence under Article 74(1)(1) GG, and that the federal Mietpreisbremse had exhaustively occupied this field, precluding state-level rent control.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="The Federal Constitutional Court, which struck down the Berlin Mietendeckel in 2021." loading="lazy" />
+<figcaption>The Federal Constitutional Court, which struck down the Berlin Mietendeckel in 2021.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Social Housing
 
 Germany's social housing stock (Sozialer Wohnungsbau) has declined significantly from approximately 4 million units in the 1980s to roughly 1.1 million in 2024, as affordability restrictions on subsidized units have expired. The federal government launched a construction offensive (Bau-Offensive) targeting 400,000 new housing units per year, including 100,000 social housing units, but construction figures have fallen short of these targets.
@@ -120,6 +136,11 @@ The European Committee of Social Rights (ECSR) monitors compliance and has found
 ### ECHR Jurisprudence
 
 **Connors v. United Kingdom (Application No. 66746/01, 2004):** The Court held that the eviction of a Roma family from a local authority caravan site violated Article 8, as the lack of procedural safeguards and the failure to consider the family's circumstances rendered the interference disproportionate.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **McCann v. United Kingdom (Application No. 19009/04, 2008):** The Grand Chamber held that the loss of a person's home is a "most extreme form of interference" with Article 8 rights and requires that the proportionality of the eviction be determined by an independent tribunal.
 

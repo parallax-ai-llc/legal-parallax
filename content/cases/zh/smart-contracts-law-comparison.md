@@ -4,7 +4,8 @@ name: "智能合约法律可执行性：跨法域比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "合同法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Vitalik_Buterin_TechCrunch_London_2015_%283%C3%974_cropped%29.jpg/1280px-Vitalik_Buterin_TechCrunch_London_2015_%283%C3%974_cropped%29.jpg"
+imageCredit: "John Phillips, <a href=\"https://commons.wikimedia.org/wiki/File:Vitalik_Buterin_TechCrunch_London_2015_(3%C3%974_cropped).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Smart_contract"
 lastUpdated: "2026-03-16"
@@ -90,6 +91,11 @@ lastUpdated: "2026-03-16"
 - **CFTC v. Ooki DAO (N.D. Cal. 2022)：** CFTC获得了针对Ooki DAO因通过智能合约运营非法交易平台的缺席判决，确立了无论去中心化治理结构如何，监管义务均适用于DeFi协议。
 - **Commodity Futures Trading Commission v. Eisenberg (S.D.N.Y. 2023)：** CFTC指控Avraham Eisenberg通过利用DeFi智能合约（Mango Markets）进行市场操纵，确立了操纵价格预言机输入以触发有利的智能合约执行构成《商品交易法》项下的市场操纵。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Christoph_Jentzsch.jpg/1280px-Christoph_Jentzsch.jpg" alt="The DAO的创建者克里斯托夫·延奇。美国证监会2017年的DAO报告将其代币视为证券。" loading="lazy" />
+<figcaption>The DAO的创建者克里斯托夫·延奇。美国证监会2017年的DAO报告将其代币视为证券。<span class="credit">Michael Foertsch, <a href="https://commons.wikimedia.org/wiki/File:Christoph_Jentzsch.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -130,6 +136,11 @@ lastUpdated: "2026-03-16"
 - **柏林高等法院（KG Berlin）——DAO治理作为合伙（2024年）：** 柏林上诉法院裁定有德国居住参与者的DAO构成BGB第705条项下的民法合伙（Gesellschaft bürgerlichen Rechts, GbR），合伙人对DAO义务承担连带责任。法院驳回了基于智能合约的治理排除合伙分类的论点。
 - **BaFin关于DeFi协议的指导意见（2024年）：** BaFin发布行政指导意见，将某些DeFi智能合约归类为须依据KWG获得许可的金融服务，重点关注借贷协议（可能构成银行业务，KWG第1条第1款第2项）和去中心化交易所（可能构成金融服务，KWG第1条第1a款）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg" alt="负责监管德国加密资产服务的联邦金融监管局(BaFin)。" loading="lazy" />
+<figcaption>负责监管德国加密资产服务的联邦金融监管局(BaFin)。<span class="credit">Thomas Wolf (Der Wolf im Wald), <a href="https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权公约/欧盟框架
 
 ### 公约条款
@@ -162,6 +173,11 @@ lastUpdated: "2026-03-16"
 - **CJEU, Joined Cases C-274/99 and C-96/00, Connolly v. Commission (2001)：** 虽然并非智能合约案件，但欧盟法院关于电子通信解释的原则与智能合约解释相关，确立了必须在电子通信的字面文本（或代码）之外考虑当事人的沟通意图。
 - **欧洲法律研究所（ELI）智能合约原则（2023年）：** 虽无约束力，但ELI的示范规则为智能合约与欧洲私法的互动提供了有影响力的指导，涉及：通过代码交互的合同成立、智能合约条款的解释、编码错误的救济以及消费者保护规则的适用性。
 - **欧洲委员会金融创新监管障碍专家组（ROFIEG，2019年）：** 建议应澄清欧盟法律，以确保智能合约能够满足受监管金融服务中对合同的法律要求，包括记录保存、信息披露和投资者保护要求。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="2023年通过《加密资产市场条例》(MiCA)的斯特拉斯堡欧洲议会全会厅。" loading="lazy" />
+<figcaption>2023年通过《加密资产市场条例》(MiCA)的斯特拉斯堡欧洲议会全会厅。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

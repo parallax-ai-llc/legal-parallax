@@ -4,7 +4,8 @@ name: "Algorithmic Accountability: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Technology Law", "Civil Rights", "AI Governance"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Code_on_computer_monitor_%28Unsplash%29.jpg/1280px-Code_on_computer_monitor_%28Unsplash%29.jpg"
+imageCredit: "Markus Spiske markusspiske, <a href=\"https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Algorithmic_accountability"
 lastUpdated: "2026-03-11"
@@ -52,6 +53,11 @@ The Financial Services Commission (금융위원회) has been the most active enf
 
 The United States lacks a comprehensive federal algorithmic accountability statute, but addresses algorithmic fairness through a combination of existing civil rights laws, sector-specific regulations, and emerging state and local legislation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/New_York_City_Hall.jpg/1280px-New_York_City_Hall.jpg" alt="New York City Hall; the city’s Local Law 144 requires bias audits of automated employment decision tools." loading="lazy" />
+<figcaption>New York City Hall; the city’s Local Law 144 requires bias audits of automated employment decision tools.<span class="credit">Momos, <a href="https://commons.wikimedia.org/wiki/File:New_York_City_Hall.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Existing Federal Laws Applied to Algorithms:**
 
 | Statute | Application to Algorithms |
@@ -77,6 +83,11 @@ Colorado's SB 21-169 (AI Governance Act, signed 2024) requires developers and de
 ### Legal Framework
 
 Germany's algorithmic accountability framework is primarily shaped by the EU AI Act, supplemented by national anti-discrimination and data protection law.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/68/Walter-Richters_Schiersteiner-Bilderbogen_SCHUFA.jpg" alt="SCHUFA’s headquarters in Wiesbaden; in 2023 the CJEU held that its automated credit scoring can be a decision under Article 22 GDPR." loading="lazy" />
+<figcaption>SCHUFA’s headquarters in Wiesbaden; in 2023 the CJEU held that its automated credit scoring can be a decision under Article 22 GDPR.<span class="credit">Walter Richters, <a href="https://commons.wikimedia.org/wiki/File:Walter-Richters_Schiersteiner-Bilderbogen_SCHUFA.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **EU AI Act Implementation:** As a directly applicable EU regulation, the AI Act does not require national transposition but necessitates designation of national competent authorities and market surveillance mechanisms. Germany is establishing its AI supervisory infrastructure through the Bundesnetzagentur (Federal Network Agency) as the lead market surveillance authority, with sectoral authorities (e.g., BaFin for financial services, Bundesinstitut für Arzneimittel for medical devices) maintaining oversight in their respective domains.
 
@@ -107,6 +118,11 @@ The AI Act establishes the world's most comprehensive mandatory algorithmic acco
 - **High-Risk (Article 6, Annex III):** AI in critical infrastructure, education, employment, essential services, law enforcement, migration, and justice administration. Subject to mandatory conformity assessments, risk management, data governance, transparency, human oversight, and accuracy requirements.
 - **Limited Risk (Article 50):** AI systems with specific transparency obligations, including chatbots, emotion recognition, deepfake generators.
 - **Minimal Risk:** All other AI systems; voluntary codes of conduct encouraged.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="The Court of Justice of the European Union in Luxembourg." loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Fundamental Rights Impact Assessment (Article 27):** Deployers of high-risk AI systems that are public authorities, or private entities providing public services, must conduct a fundamental rights impact assessment before deployment, evaluating risks to equality, non-discrimination, privacy, and other fundamental rights.
 

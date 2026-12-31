@@ -4,7 +4,8 @@ name: "비자 제도: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["이민법", "국제관계", "행정법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Visa_stamps.jpg/1280px-Visa_stamps.jpg"
+imageCredit: "Ged Carroll, <a href=\"https://commons.wikimedia.org/wiki/File:Visa_stamps.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Travel_visa"
 lastUpdated: "2026-03-11"
@@ -52,6 +53,11 @@ lastUpdated: "2026-03-11"
 
 2021년 9월 1일에 출시된 전자여행허가(K-ETA)는 무비자 대상국 국민에게 여행 전 전자적 허가를 취득하도록 요구하였다. 그러나 2023년 4월에 22개국 국민에 대해, 이후 모든 K-ETA 대상국에 대해 2025년 12월까지 관광 촉진 노력의 일환으로 유예되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Incheon_International_Airport_Terminal_1_Departure.jpg/1280px-Incheon_International_Airport_Terminal_1_Departure.jpg" alt="인천국제공항 제1터미널 내부" loading="lazy" />
+<figcaption>K-ETA를 이용하는 무사증 입국자의 주요 관문인 인천국제공항.<span class="credit">Arne Müseler, <a href="https://commons.wikimedia.org/wiki/File:Incheon_International_Airport_Terminal_1_Departure.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### 최근 개혁
 
 - **2023:** 최소 소득 기준 이상의 원격 근무자를 위한 디지털 노마드 비자(F-1-D, 워케이션 비자) 도입
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 미국의 비자 제도는 80개 이상의 별개 비자 범주를 가진 세계에서 가장 복잡한 제도이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg/1280px-Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg" alt="미국 국무부 본부 해리 S. 트루먼 빌딩" loading="lazy" />
+<figcaption>이민국적법에 따라 재외공관에서 미국 비자를 발급하는 국무부.<span class="credit">U.S. Department of State, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building,_Washington,_D.C.,_spring_2024_-_15.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **비이민 비자 범주 (INA § 101(a)(15)):**
 
@@ -158,6 +169,11 @@ EU의 공동 비자 정책은 자유, 안전 및 사법 공간의 가장 통합�
 - 비자 수수료: €80 (6-12세 아동 €40 감면; 6세 미만 무료)
 - 다수입국 비자: 정기 여행자에 대한 장기 유효 다수입국 비자 우대
 - 비자 레버리지 메커니즘 (2019년 개정): 제3국의 재입국 협력에 따라 비자 처리 조건 조정 가능
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Map_of_the_Schengen_Area.svg/1280px-Map_of_the_Schengen_Area.svg.png" alt="솅겐 지역 지도" loading="lazy" />
+<figcaption>사증법전(Visa Code)에 따라 통일 단기 사증을 발급하는 솅겐 지역.<span class="credit">Rob984, <a href="https://commons.wikimedia.org/wiki/File:Map_of_the_Schengen_Area.svg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **비자 목록 (Regulation (EU) 2018/1806):** 두 가지 목록을 확립:
 - 부록 I: 국민에게 비자가 필요한 국가 (비자 필요 목록)
@@ -260,6 +276,11 @@ Regulation (EU) 2017/2226은 수동 여권 날인을 대체하는 자동화 시�
 - **한국:** 출입국관리정보시스템(KIIS)이 입국항에서 생체인식 확인을 통합; K-ETA 시스템은 무비자 여행자에 대한 사전 심사 제공
 - **미국:** 국가비자센터와 영사관이 사기 탐지를 위해 영사통합데이터베이스(CCD) 및 자동생체인식시스템(IDENT/HART) 활용
 - **문서 사기 동향:** AI 생성 보조 문서(은행 거래내역, 재직증명서)가 모든 영사 서비스에 새로운 도전을 제기; EU의 사기방지 네트워크(FADO)가 회원국 간 문서 인증을 조율
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Passport_stamps.jpg" alt="여권에 찍힌 출입국 도장" loading="lazy" />
+<figcaption>여권의 출입국 도장. EU 출입국시스템(EES)은 이를 전자 기록으로 대체한다.<span class="credit">Jesse Edwards, <a href="https://commons.wikimedia.org/wiki/File:Passport_stamps.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 연혁
 

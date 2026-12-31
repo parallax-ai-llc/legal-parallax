@@ -4,7 +4,8 @@ name: "供应链尽职调查：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "企业问责"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Steam_shovel_loading_copper_and_cobalt_ore_to_be_processed_at_Musonoi_Mine.jpg/1280px-Steam_shovel_loading_copper_and_cobalt_ore_to_be_processed_at_Musonoi_Mine.jpg"
+imageCredit: "Gécamines (Zairian company), <a href=\"https://commons.wikimedia.org/wiki/File:Steam_shovel_loading_copper_and_cobalt_ore_to_be_processed_at_Musonoi_Mine.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Supply_chain_due_diligence"
 lastUpdated: "2026-03-16"
@@ -75,6 +76,11 @@ SAPA对分包商和供应链工人的适用在2023年首尔中央地方法院的
 
 美国采取了有针对性的、特定问题的供应链尽职调查方法，而不是全面框架。最重要的法律处理供应链中的强迫劳动问题，没有联邦立法要求一般人权或环境尽职调查。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/President_Joe_Biden_signs_HR_6256.jpg/1280px-President_Joe_Biden_signs_HR_6256.jpg" alt="2021年12月拜登总统签署《维吾尔强迫劳动预防法》(H.R. 6256)。" loading="lazy" />
+<figcaption>2021年12月拜登总统签署《维吾尔强迫劳动预防法》(H.R. 6256)。<span class="credit">The White House, <a href="https://commons.wikimedia.org/wiki/File:President_Joe_Biden_signs_HR_6256.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 维吾尔强迫劳动预防法（UFLPA）
 
 UFLPA于2021年12月23日签署成为法律，2022年6月21日生效，建立了一项可反驳的推定，即在中国新疆维吾尔自治区（XUAR）全部或部分开采、生产或制造的货物是用强迫劳动生产的，因此根据《关税法》第307条被禁止进入美国：
@@ -114,6 +120,11 @@ UFLPA于2021年12月23日签署成为法律，2022年6月21日生效，建立了
 ### 法律框架
 
 德国于2021年7月16日颁布了《供应链尽职调查法》（Lieferkettensorgfaltspflichtengesetz，LkSG），使其成为首个采用全面供应链尽职调查立法的主要欧盟成员国。LkSG反映了德国对《联合国工商企业与人权指导原则》和《经合组织跨国企业准则》的实施。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="德国联邦议院所在地——柏林国会大厦。2021年通过《供应链尽职调查法》(Lieferkettengesetz),自2023年起施行。" loading="lazy" />
+<figcaption>德国联邦议院所在地——柏林国会大厦。2021年通过《供应链尽职调查法》(Lieferkettengesetz),自2023年起施行。<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 范围与适用
 
@@ -178,6 +189,11 @@ LkSG第3节第（3）款明确规定，违反该法下的尽职调查义务不�
 ### 企业可持续发展尽职调查指令（CSDDD）
 
 CSDDD（指令2024/1760）于2024年7月5日通过，此前经过激烈谈判，2024年2月几个成员国（包括弃权的德国）威胁阻止该提案，几乎崩溃，建立整个欧盟的强制性人权和环境尽职调查。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="2024年通过《企业可持续发展尽职调查指令》(CSDDD)的欧洲议会全会厅。" loading="lazy" />
+<figcaption>2024年通过《企业可持续发展尽职调查指令》(CSDDD)的欧洲议会全会厅。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 范围
 

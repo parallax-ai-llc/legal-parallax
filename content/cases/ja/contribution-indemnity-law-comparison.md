@@ -4,7 +4,8 @@ name: "求償・免責：法域横断比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "不法行為法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg"
+imageCredit: "Gerd Eichmann, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Contribution_(law)"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 韓国の求償および免責に対するアプローチは、民法の共同不法行為責任および連帯債務に関する規定に基礎を置き、判例の発展が法律の欠缺を補充している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの韓国大法院庁舎" loading="lazy" />
+<figcaption>韓国の求償法理は民法の共同不法行為責任の規定に基づいており、大法院の判例が法律の空白を補っている。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **民法第760条――共同不法行為責任（공동불법행위）：** 第760条第1項は「数人が共同の不法行為によって他人に損害を加えた場合には、連帯して賠償の責任を負う」と規定する。第760条第2項は教唆者および幇助者に連帯責任を拡張する。第760条第3項は、複数の同時的不法行為者のうちいずれが実際の原因であるか特定できない場合に連帯責任の推定を確立する。
 
@@ -80,6 +86,11 @@ lastUpdated: "2026-03-16"
 
 **McDermott, Inc. v. AmClyde, 511 U.S. 202 (1994)：** 最高裁判所は、海事事件において和解した不法行為者と和解しなかった不法行為者がいる場合、和解額控除には比例的負担割合アプローチが公正の利益に最もかなうとし、和解しなかった被告はその比例的負担割合についてのみ責任を負うと判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>合衆国最高裁はMcDermott, Inc. v. AmClyde判決（1994年）で、海事事件における和解額控除について比例負担方式を採用した。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Knabe v. National Supply Division, 592 F.2d 841 (5th Cir. 1979)：** 製造物責任における比較求償原則を適用し、求償割合は均等分割ではなく相対的過失に基づくべきであると判示した。
 
 **Weyerhaeuser Co. v. Commercial Union Insurance Co., 142 Wash. 2d 654 (2000)：** 契約上の免責の解釈に関する現代的アプローチの例として、免責を受ける者自身の過失に対する責任を転嫁するには明確かつ一義的な文言を要求した。
@@ -87,6 +98,11 @@ lastUpdated: "2026-03-16"
 ### 連邦法上の求償
 
 複数の連邦法が特定の求償制度を創設している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Wade_%28ABM%29_Superfund_Site.jpg/1280px-Wade_%28ABM%29_Superfund_Site.jpg" alt="ペンシルベニア州チェスターのウェイド（ABM）スーパーファンド・サイト" loading="lazy" />
+<figcaption>CERCLA 113条(f)は、ペンシルベニア州チェスターのこのサイトのようなスーパーファンド・サイトの浄化費用責任者に、衡平な要素に基づき配分される求償権を与えている。<span class="credit">Dwkaminski, <a href="https://commons.wikimedia.org/wiki/File:Wade_(ABM)_Superfund_Site.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **CERCLA第113条(f)(1)（42 U.S.C. Section 9613(f)(1)）：** 環境汚染除去費用について責任を負う当事者間の求償権を規定し、衡平な要素に基づく配分を行う。
 - **証券取引所法第11条(f)（15 U.S.C. Section 77k(f)）：** 証券登録届出書における重要な虚偽記載について第11条に基づき責任を負う者の間の求償を規定する。

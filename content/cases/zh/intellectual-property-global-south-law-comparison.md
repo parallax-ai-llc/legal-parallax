@@ -4,7 +4,8 @@ name: "知识产权保护：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "知识产权法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/WIPO_Headquarters_in_Autumn.jpg/1280px-WIPO_Headquarters_in_Autumn.jpg"
+imageCredit: "Emmanuel Berrod, <a href=\"https://commons.wikimedia.org/wiki/File:WIPO_Headquarters_in_Autumn.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Intellectual_property"
 lastUpdated: "2026-03-17"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-17"
 - **最高人民法院知识产权法庭**(最高人民法院知识产权法庭，2019年1月1日成立)：最高人民法院内设的专门法庭，对全国所有专利和技术类知识产权案件行使专属上诉管辖权，建立统一的上诉审判标准。成立五年来（2019-2023年），该法庭审理了超过15,000件案件，在标准必要专利(SEP)许可、FRAND费率、禁诉令和商业秘密保护等方面确立了判例。
 - **互联网法院**：杭州互联网法院（2017年）、北京互联网法院（2018年）和广州互联网法院（2018年）通过全数字化诉讼程序处理在线知识产权纠纷，包括基于区块链的证据保全。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supreme_People%27s_Court_in_Beijing.jpg/1280px-Supreme_People%27s_Court_in_Beijing.jpg" alt="北京最高人民法院" loading="lazy" />
+<figcaption>北京最高人民法院，其知识产权法庭自2019年起审理全国技术类专利上诉案件。<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Supreme_People%27s_Court_in_Beijing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 商业秘密与技术转让问题
 
 尽管在立法和制度方面取得了重大进展，中国在知识产权保护方面仍持续面临国际批评，尤其是在商业秘密侵占和技术转让方面。美国贸易代表的特别301报告一直将中国列入重点观察名单。主要发展包括：
@@ -66,6 +72,11 @@ lastUpdated: "2026-03-17"
 - **第3(d)条的解释——Novartis AG v. Union of India, (2013) 6 SCC 1**：最高法院维持了对Novartis关于甲磺酸伊马替尼β-晶型（格列卫/Glivec/Gleevec）的专利申请的驳回，认定第3(d)条中的"功效"对于药物而言指"治疗功效"，且Novartis未能证明β-晶型相对于已知游离碱形式具有增强的治疗功效。这一里程碑式判决确认了印度有权设定高于TRIPS最低要求的创造性步骤标准，并已被全球各地的专利局和法院引用。
 - **第82-94条（强制许可）**：印度的强制许可框架允许在以下情况下授予强制许可：专利发明未以合理可负担的价格向公众提供（第84(1)(b)条）；专利发明未在印度境内实施（第84(1)(c)条）；以及公众的合理需求未得到满足（第84(1)(a)条）。专利总监还可就向制造能力不足的国家出口发放强制许可（第92A条，实施多哈宣言第6段机制）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Supreme_Court_of_India_front_view_06.jpg/1280px-Supreme_Court_of_India_front_view_06.jpg" alt="印度最高法院" loading="lazy" />
+<figcaption>在诺华诉印度联邦案（2013年）中维持《专利法》第3(d)条的印度最高法院。<span class="credit">Pinakpani, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_front_view_06.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Natco v. Bayer强制许可
 
 专利审查官于2012年3月9日授予Natco Pharma Ltd.索拉非尼甲苯磺酸盐（Nexavar，Bayer Corporation的癌症药物专利IN/215758）的强制许可令仍是TRIPS时代最重要的强制许可授予：
@@ -77,6 +88,11 @@ lastUpdated: "2026-03-17"
 ### 传统知识数字图书馆(TKDL)
 
 印度的TKDL成立于2001年，是全球最全面的传统知识数据库，包含超过45万个来自印度传统医学体系（阿育吠陀、瑜伽、尤纳尼、悉达、索瓦里格巴）的配方，以五种语言（英语、法语、德语、西班牙语、日语）翻译为专利分类格式。TKDL通过双边协议向美国(USPTO)、欧盟(EPO)、英国(UKIPO)、澳大利亚(IP Australia)、日本(JPO)和加拿大(CIPO)的专利局开放，使审查员能够从传统知识中识别现有技术并驳回生物盗版专利申请。成功的挑战案例包括撤销姜黄伤口愈合专利(US Patent 5,401,504，1997年撤销)和印楝杀菌剂专利(EPO，2005年撤销)。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Turmeric_rhizome.jpg/1280px-Turmeric_rhizome.jpg" alt="姜黄根茎" loading="lazy" />
+<figcaption>姜黄根茎；1997年一项关于姜黄伤口愈合用途的美国专利因传统知识而被撤销，促使印度建立了传统知识数字图书馆（TKDL）。<span class="credit">Schlawensko, <a href="https://commons.wikimedia.org/wiki/File:Turmeric_rhizome.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 版权与数字问题
 
@@ -164,6 +180,11 @@ INPI的《打击积压行动计划》(Plano de Combate ao Backlog，2019年至�
 ### TRIPS灵活性与发展政策
 
 全球南方对TRIPS灵活性的态度界定了一个从最大化使用（印度，具有第3(d)条、强制许可和TKDL）到最小化主张（中国和墨西哥，在双边协定中作出TRIPS-plus承诺）的光谱。巴西处于中间位置，授予了一份强制许可同时保持着授予更多的战略威胁。南非不进行实质审查的专利制度矛盾地既产生了脆弱性（低质量专利）又创造了机会（由于专利可在诉讼中被挑战，仿制药进入没有实质审查障碍）。菲律宾和印度尼西亚主要通过立法框架利用TRIPS灵活性，这些框架尚未通过实际强制许可授予得到广泛检验。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Cwr_main_entrance.jpg/500px-Cwr_main_entrance.jpg" alt="日内瓦世贸组织总部威廉·拉帕德中心" loading="lazy" />
+<figcaption>管理《与贸易有关的知识产权协定》（TRIPS）的世界贸易组织总部——日内瓦威廉·拉帕德中心。<span class="credit">Lamerica at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Cwr_main_entrance.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 知识产权法院与执法能力
 

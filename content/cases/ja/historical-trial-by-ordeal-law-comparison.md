@@ -4,7 +4,8 @@ name: "神判と決闘裁判：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史"
 occupation: ["法制史", "比較法", "手続法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Matthew_Paris_Chronica_Maiora_Fourth_Lateran_Council.jpg/1280px-Matthew_Paris_Chronica_Maiora_Fourth_Lateran_Council.jpg"
+imageCredit: "Matthew Paris, <a href=\"https://commons.wikimedia.org/wiki/File:Matthew_Paris_Chronica_Maiora_Fourth_Lateran_Council.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trial_by_ordeal"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-16"
 **神学的基盤：** 河の神判は河の神の裁きを呼び起こした。河の神はシュメール語でイド、アッカド語でナルとして知られていた。メソポタミアの卜占文献は、河が真実と虚偽を区別する力を持つという信仰を記録している。河は恣意的な自然の力としてではなく、正しい判決を下す能力を有する知覚を持つ神的主体として理解されていた。
 
 **衰退：** 新アッシリア時代（紀元前900年～612年頃）までに、河の神判への言及はまれになり、司法的宣誓、証人の証言、および文書証拠を含む他の証拠方法に漸進的に取って代わられたことを示唆している。この衰退の理由は議論されているが、より精緻な官僚制的法手続きの発展および人間の事柄への神的介入に関する神学的前提の変化を含む可能性がある。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="第2条で呪術の嫌疑をかけられた者を川の神判に委ねるハンムラビ法典碑。" loading="lazy" />
+<figcaption>第2条で呪術の嫌疑をかけられた者を川の神判に委ねるハンムラビ法典碑。<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### エジプトの神の裁き
 
@@ -221,6 +227,11 @@ qasama手続きはイスラーム法に独自のものであり、遺体が特�
 - **全員一致の評決：** 14世紀までに、全員一致の評決の要件が確立された。合意に達することができない陪審は、合意に達するまで食料、飲料、および暖房なしに留め置かれた（この慣行は17世紀まで続いた）。
 - **証拠法則：** コモン・ローは、陪審がいかなる情報を受け取ることができるかを規律する証拠法則を漸進的に発展させた。伝聞法則、品性証拠排除法則、および自己負罪拒否特権はすべて陪審裁判の文脈から出現した。
 - **ブシェル事件（Bushel's Case、1670年）：** エドワード・ブシェルは、ウィリアム・ペンの不法集会に対する有罪評決を拒否した陪審員であり、その評決を理由に罰金および投獄に処された。民事訴訟裁判所は、首席裁判官ヴォーンの判決により、陪審員はその評決を理由に処罰され得ないと判示し、陪審の独立の原則を確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Microcosm_of_London_Plate_024_-_Court_of_King%27s_Bench%2C_Westminster_Hall_%28colour%29.jpg/1280px-Microcosm_of_London_Plate_024_-_Court_of_King%27s_Bench%2C_Westminster_Hall_%28colour%29.jpg" alt="ウェストミンスター・ホールの王座裁判所（『マイクロコズム・オブ・ロンドン』、1808年）。" loading="lazy" />
+<figcaption>ウェストミンスター・ホールの王座裁判所（『マイクロコズム・オブ・ロンドン』、1808年）。<span class="credit">Thomas Rowlandson and Augustus Charles Pugin, <a href="https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_024_-_Court_of_King%27s_Bench,_Westminster_Hall_(colour).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 歴史的意義と現代への遺産
 

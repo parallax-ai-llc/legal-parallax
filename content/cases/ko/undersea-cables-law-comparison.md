@@ -4,7 +4,8 @@ name: "해저 케이블 규제: 다국가 비교"
 date: "2026-03-16"
 nationality: "국제"
 occupation: ["법적 분석", "비교법", "해사법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/CS_Decisive_departing_Charleston.jpg/1280px-CS_Decisive_departing_Charleston.jpg"
+imageCredit: "Pburka, <a href=\"https://commons.wikimedia.org/wiki/File:CS_Decisive_departing_Charleston.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Submarine_communications_cable"
 lastUpdated: "2026-03-16"
@@ -13,6 +14,11 @@ lastUpdated: "2026-03-16"
 ## 요약
 
 해저 통신 케이블은 대륙간 데이터 트래픽의 약 99%를 전송하며, 그 법적 규제는 국가 안보, 경제 인프라 및 국제 협력의 핵심 사안이다. 해저 케이블의 규제 체계는 국제 해양법, 통신 규제, 환경 보호, 국가 안보 심사, 그리고 파괴 행위에 대한 형법 규정에 걸쳐 있다. 대한민국은 전기통신사업법(전기통신사업법)과 공유수면 관리 및 매립에 관한 법률을 통해 해저 케이블을 규제하며, 방송통신위원회와 해양수산부가 중첩적 관할권을 행사한다. 미국은 FCC가 관리하는 1921년 해저 케이블 상륙 허가법(47 U.S.C. § 34-39)에 따라 케이블 상륙 허가를 요구하며, 국가 안보 우려에 대해서는 대미외국인투자위원회(CFIUS) 심사와 국무부의 "팀 텔레콤"(현 미국 통신 서비스 분야 외국인 참여 평가 위원회)이 외국인 소유를 평가한다. 독일은 2021년 통신법(TKG 2021), 해저 활동에 대한 연방광업법(Bundesberggesetz, BBergG), 환경 허가를 위한 연방해사수로청(BSH)을 통해 케이블 상륙 및 운영을 규제한다. 국제법적 체계는 유엔해양법협약(UNCLOS, 1982) 제79조, 제112조-제115조와 해저 케이블 보호에 관한 국제 협약(파리, 1884)에 기반하며, 국제케이블보호위원회(ICPC)의 권장 관행이 이를 보완한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/Submarine_cable_cross-section.svg" alt="해저 통신 케이블의 단면. 광섬유를 둘러싼 외장과 절연층이 보인다." loading="lazy" />
+<figcaption>해저 통신 케이블의 단면. 광섬유를 둘러싼 외장과 절연층이 보인다.<span class="credit">Mysid, <a href="https://commons.wikimedia.org/wiki/File:Submarine_cable_cross-section.svg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 비교표
 
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-16"
 
 ## 미국
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Verizon_Hillsboro_Cable_Landing_Station_-_Oregon.JPG/1280px-Verizon_Hillsboro_Cable_Landing_Station_-_Oregon.JPG" alt="미국 오리건주 힐스버러의 태평양 횡단 케이블 육양국. 미국에 해저 케이블을 육양하려면 FCC의 케이블 육양 허가가 필요하다." loading="lazy" />
+<figcaption>미국 오리건주 힐스버러의 태평양 횡단 케이블 육양국. 미국에 해저 케이블을 육양하려면 FCC의 케이블 육양 허가가 필요하다.<span class="credit">M.O. Stevens, <a href="https://commons.wikimedia.org/wiki/File:Verizon_Hillsboro_Cable_Landing_Station_-_Oregon.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 연방 체계
 
 미국은 케이블의 통신, 국가 안보, 해양 및 환경 관할의 교차점을 반영하는 다기관 체계를 통해 해저 케이블을 규제한다:
@@ -103,6 +114,11 @@ lastUpdated: "2026-03-16"
 
 ## 독일
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/23/BSH_Hamburg_015.jpg" alt="함부르크의 연방해양수로청(BSH) 본청. 독일 해역의 케이블 인허가를 담당한다." loading="lazy" />
+<figcaption>함부르크의 연방해양수로청(BSH) 본청. 독일 해역의 케이블 인허가를 담당한다.<span class="credit">GeorgHH, <a href="https://commons.wikimedia.org/wiki/File:BSH_Hamburg_015.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 법적 체계
 
 독일의 해저 케이블 규제는 광범위한 케이블 인프라를 보유한 주요 북해 및 발트해 연안 국가로서의 위치를 반영한다:
@@ -136,6 +152,11 @@ lastUpdated: "2026-03-16"
 - **발트해 케이블 손상 수사(2023-2024):** 2023년 10월, 발트커넥터 가스관과 해저 통신 케이블(C-Lion1, 핀란드와 독일을 연결)이 발트해에서 동시에 손상되었다. 핀란드, 에스토니아, 독일 및 중국 당국 간에 조율된 수사는 중국 기국 선박(Newnew Polar Bear)이 해저를 가로질러 닻을 끌어 가스관과 케이블 모두를 절단했다고 결론지었다. 이 사건은 해저 인프라의 취약성을 입증하고 강화된 국제 보호 메커니즘에 대한 요구를 촉발하였다. 독일 연방검찰총장(Generalbundesanwalt)이 StGB 제317조 및 제305a조에 따른 수사를 개시하였다.
 
 - **노르트스트림 사보타주 수사(2022-2025):** 주로 가스관과 관련되지만, 노르트스트림 수사는 해저 케이블 보호에 관련된 법적 선례를 확립하였다. 여기에는 대륙붕 인프라 손상에 대한 독일 형사 관할의 범위, 해저 시설에 대한 StGB 사보타주 조항의 적용, 해저 인프라 공격 수사를 위한 국제 협력 메커니즘이 포함된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/Nord_Stream_gas_leaks_2022.svg" alt="2022년 9월 발트해 노르트스트림 가스관 폭발 지점 지도." loading="lazy" />
+<figcaption>2022년 9월 발트해 노르트스트림 가스관 폭발 지점 지도.<span class="credit">FactsWithoutBias1, <a href="https://commons.wikimedia.org/wiki/File:Nord_Stream_gas_leaks_2022.svg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **BSH 대 해상풍력 개발업자(케이블 교차 분쟁, 2024):** BSH는 기존 통신 케이블과 수출 케이블 경로가 교차하는 해저 통신 케이블 운영자와 해상풍력 개발업자 간의 분쟁을 중재하였다. BSH는 교차 설계 기준(최소 수직 이격 1미터, 보호 교차 구조물)과 교차 설비에 대한 비용 분담 원칙을 확립하였다.
 

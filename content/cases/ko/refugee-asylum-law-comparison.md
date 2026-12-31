@@ -4,7 +4,8 @@ name: "난민 및 망명법: 다관할권 비교"
 date: "2025-02-25"
 nationality: "글로벌"
 occupation: ["법률 분석", "형사법", "비교법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/An_Aerial_View_of_the_Za%27atri_Refugee_Camp.jpg/1280px-An_Aerial_View_of_the_Za%27atri_Refugee_Camp.jpg"
+imageCredit: "U.S. Department of State, <a href=\"https://commons.wikimedia.org/wiki/File:An_Aerial_View_of_the_Za%27atri_Refugee_Camp.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_of_asylum"
 lastUpdated: "2026-03-11"
@@ -101,6 +102,11 @@ lastUpdated: "2026-03-11"
 
 독일의 비호 체계는 헌법, 법률 및 EU법을 결합한다. 기본법(Grundgesetz, GG) 제16a조 (1)항은 "정치적 이유로 박해받는 자는 비호권을 향유한다"고 선언한다. 이 헌법적 보장은 독일을 비호를 기본권으로 명시한 세계 소수 국가 중 하나로 만든다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Aerial_Nuremberg_Suedkaserne.jpg" alt="연방이민난민청(BAMF)이 자리한 뉘른베르크 옛 쥐트카제르네." loading="lazy" />
+<figcaption>연방이민난민청(BAMF)이 자리한 뉘른베르크 옛 쥐트카제르네.<span class="credit">Nico Hofmann, <a href="https://commons.wikimedia.org/wiki/File:Aerial_Nuremberg_Suedkaserne.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 | 법원 | 조항 | 내용 |
 |---------------|-----------|---------|
 | Grundgesetz 제16a조 | 헌법 | 정치적으로 박해받는 자에 대한 비호권 |
@@ -148,6 +154,11 @@ ECHR은 명시적 비호권을 포함하고 있지 않으나, 유럽인권재판
 - **제13조(효과적 구제를 받을 권리):** 비호 신청자는 제3조에 따른 주장 가능한 청구를 제기하는 송환 결정에 이의를 제기하기 위해 자동적 정지 효과가 있는 효과적 구제에 접근할 수 있어야 한다.
 - **제5조(자유권 및 신체의 안전):** 비호 신청자의 구금을 규율하며, 구금이 합법적이고, 필요하며, 비례적이어야 하고, 사법적 심사에 대한 접근이 보장되어야 한다고 요구한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소." loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 주요 판례
 
 ***Soering v. United Kingdom* (App. No. 14038/88, 1989):** ECHR 제3조가 고문 또는 비인도적이거나 굴욕적 처우의 실질적 위험에 직면할 것이라고 믿을 실질적 근거가 있는 국가로의 개인 송환을 금지한다는 것을 확립한 기초적 판례이다. 비호 사건은 아니었으나, Soering 판결은 난민 보호의 근간이 되는 제3조의 역외 적용을 확립하였다.
@@ -175,6 +186,11 @@ ECHR은 명시적 비호권을 포함하고 있지 않으나, 유럽인권재판
 2024년 5월 유럽의회와 이사회가 채택한 이민 및 망명에 관한 새로운 협약은 CEAS가 최초로 수립된 이래 EU 비호 체계의 가장 포괄적인 전면 개편을 대표한다:
 
 **심사 규정:** EU 외부 국경에 비정규적으로 도착하는 모든 제3국 국적자에 대해 Eurodac 데이터베이스 내 신원 확인, 건강 및 보안 심사, 지문 채취를 포함한 의무적 심사를 도입하며, 체포 후 7일 이내에 완료되어야 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/European_Parliament_hemicycle.jpg/1280px-European_Parliament_hemicycle.jpg" alt="2024년 이민·망명 협약을 채택한 유럽의회." loading="lazy" />
+<figcaption>2024년 이민·망명 협약을 채택한 유럽의회.<span class="credit">European Parliament, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_hemicycle.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **비호 및 이민 관리 규정:** 개혁된 책임 분담 체계로 Dublin III 규정을 대체한다. 새로운 규칙은 비정규 입국 회원국이 일반적으로 관할이라는 원칙을 유지하되, 모든 회원국이 비호 신청자 재배치, 재정 기여 또는 운영 지원을 통해 부담 분담에 기여해야 하는 의무적 연대 메커니즘을 도입한다.
 

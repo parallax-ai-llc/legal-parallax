@@ -4,7 +4,8 @@ name: "약식판결: 비교법적 분석"
 date: "2026-03-16"
 nationality: "국제"
 occupation: ["법률 분석", "비교법", "민사소송법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Norges_lover_rettssal.jpg/1280px-Norges_lover_rettssal.jpg"
+imageCredit: "Glennstangeland, <a href=\"https://commons.wikimedia.org/wiki/File:Norges_lover_rettssal.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Summary_judgment"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-16"
 
 한국의 민사소송법은 영미법의 약식판결 신청에 직접 대응하는 소송 절차를 두고 있지 않다. 대신 한국 체계는 정식 재판 절차 없이 청구를 처리하는 중복적 기능을 하는 여러 메커니즘을 제공한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원. 한국 민사소송에는 약식판결 제도가 없으며, 대신 지급명령이나 무변론 판결로 사건이 해결될 수 있다." loading="lazy" />
+<figcaption>서울 서초동의 대법원. 한국 민사소송에는 약식판결 제도가 없으며, 대신 지급명령이나 무변론 판결로 사건이 해결될 수 있다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **독촉절차 (제462-473조):** 이 절차는 특정 금액의 금전 또는 특정 수량의 대체물에 대한 청구를 가진 채권자가 정식 심리 없이 법원에 지급명령을 신청할 수 있도록 허용한다. 법원은 서면으로 신청을 심사하며, 청구에 근거가 있다고 인정되면 명령을 발한다. 채무자는 제470조에 따라 2주 이내에 이의신청을 할 수 있으며, 이의신청은 자동적으로 사안을 통상 소송으로 전환시킨다. 이의신청이 없으면 지급명령은 집행력을 갖는다. 이 메커니즘은 독일의 독촉절차(Mahnverfahren)와 유럽지급명령절차에 유사하다.
 
 **간이판결:** 특정 금액 이하(현재 3,000만 원)의 청구에 대한 소액사건심판법에 따라 법원은 간이한 증거 절차를 활용하고, 구두 증언 대신 서면 제출을 받아들이며, 정식 재판 절차 없이 판결을 선고할 수 있다. 1973년의 소액사건심판법은 지방법원에 절차를 간소화할 수 있는 광범위한 재량을 부여한다.
@@ -54,6 +60,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 미국의 약식판결은 연방법원에서 Federal Rule of Civil Procedure 56에 의해, 각 주 법원에서 유사한 주 규칙에 의해 규율된다. Rule 56(a)는 "중요한 사실에 관한 진정한 분쟁이 없고 신청인이 법률문제로서 판결을 받을 자격이 있음을 보여주는 경우 법원은 약식판결을 허가하여야 한다"고 규정한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사. 1986년 3부작(Celotex, Anderson v. Liberty Lobby, Matsushita)이 연방민사소송규칙 제56조의 현대적 약식판결을 정립했다." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사. 1986년 3부작(Celotex, Anderson v. Liberty Lobby, Matsushita)이 연방민사소송규칙 제56조의 현대적 약식판결을 정립했다.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Celotex 3부작 (1986)
 
@@ -84,6 +95,11 @@ Rule 56(a)는 부분 약식판결을 허용하여, 법원이 특정 청구, 항�
 ### 법적 체계
 
 독일의 민사소송법(ZPO)은 영미법의 약식판결에 직접 대응하는 메커니즘을 두고 있지 않다. 당사자 변론주의(Beibringungsgrundsatz)와 적극적 사법적 사건 관리를 결합한 독일 소송 전통은 청구의 조기 처리를 위해 다른 수단을 활용한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(BGH). 독일법은 일반적인 약식판결 대신 증서소송(Urkundenprozess)을 둔다." loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH). 독일법은 일반적인 약식판결 대신 증서소송(Urkundenprozess)을 둔다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 궐석판결 (출석 불이행 시 결석판결)
 

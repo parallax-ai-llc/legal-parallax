@@ -4,7 +4,8 @@ name: "교육받을 권리: 글로벌 사우스 법적 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법적 분석", "비교법", "교육권"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/National_Higher_Education_Entrance_Examination_NK.JPG/1280px-National_Higher_Education_Entrance_Examination_NK.JPG"
+imageCredit: "Honeyhuyue, <a href=\"https://commons.wikimedia.org/wiki/File:National_Higher_Education_Entrance_Examination_NK.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_education"
 lastUpdated: "2026-03-17"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-17"
 
 전국대학입학시험(高考, 가오카오, 문자 그대로 "높은 시험")은 매년 6월 2~4일간 실시되며, 고등교육으로의 주요 관문이자 세계에서 가장 결과가 중대한 시험 중 하나로, 2024년 약 1,291만 명의 학생이 응시하였다. 가오카오는 성별 할당제로 운영되어, 각 대학이 서로 다른 성(省)에 입학 정원을 배분하여 상당한 지역 격차를 초래한다. 명문 대학이 집중된 베이징과 상하이 학생들은 허난이나 산둥 같은 인구가 많은 성의 학생들보다 낮은 입학 기준에 직면한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Vertical_banners_about_NCEE_at_Beijing_No._14_High_School_%2820230608144119%29.jpg/1280px-Vertical_banners_about_NCEE_at_Beijing_No._14_High_School_%2820230608144119%29.jpg" alt="베이징의 한 고등학교에 걸린 가오카오 현수막." loading="lazy" />
+<figcaption>베이징의 한 고등학교에 걸린 가오카오 현수막.<span class="credit">N509FZ, <a href="https://commons.wikimedia.org/wiki/File:Vertical_banners_about_NCEE_at_Beijing_No._14_High_School_(20230608144119).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 가오카오 개혁은 2014년 국무원이 「시험 및 등록제도 심화개혁에 관한 의견」을 발표한 이래 지속되고 있다. "3+3" 모델(2017년부터 상하이와 저장에서 도입, 이후 다른 성으로 확대)은 학생이 필수 과목인 국어, 수학, 영어 외에 3개 과목을 선택할 수 있게 하여 전통적인 문과/이과 진로 구분을 대체하였다. "3+1+2" 모델(2021년부터 광둥, 허베이 등에서 도입)은 물리 또는 역사를 필수 선택 과목으로 요구한다.
 
 사회적 이동성에 있어 가오카오의 역할은 논쟁적이다. 베이징대학 중국교육재정연구소의 연구에 따르면 2022년 명문(C9 연맹) 대학 입학생 중 농촌 출신은 인구의 약 36%를 차지함에도 불구하고 16.3%에 불과하였다. 2012년 도입된 "농촌 및 빈곤 지역을 위한 국가특별계획(国家专项计划)"을 포함한 "특별입학계획(专项计划)"은 지정 현(县) 학생을 위해 매년 약 10만 개의 추가 명문대학 정원을 배분하여 도농 격차를 부분적으로 해소하였으나 완전히 해결하지는 못하였다.
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-17"
 ### 국가정책지도원칙에서 기본권으로
 
 교육을 기본권으로 인정하기까지 인도의 여정은 50년에 걸쳐 있다. 원래 헌법(1950)은 교육을 국가정책지도원칙에 배치하였다: 제45조는 국가가 "이 헌법 시행 후 10년 이내에 모든 아동이 14세를 마칠 때까지 무상 의무교육을 제공하도록 노력할 것"을 지시하였다. 제41조는 국가가 "실업, 노령, 질병 및 장애의 경우에 일할 권리, 교육 받을 권리, 공공부조를 확보하기 위한 효과적인 조치를 취하도록" 지시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Supreme_Court_of_India_-_Central_Wing.jpg" alt="교육권을 헌법 제21조에서 도출한 인도 대법원." loading="lazy" />
+<figcaption>교육권을 헌법 제21조에서 도출한 인도 대법원.<span class="credit">en:User:MohitSingh, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_-_Central_Wing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 교육권에 관한 대법원의 입장 발전은 Mohini Jain v. State of Karnataka (1992 (3) SCC 666)에서 시작되었으며, 쿨딥 싱(Kuldip Singh) 대법관은 "교육받을 권리는 제21조에 따른 생명권에서 직접 흘러나온다"고 판시하였다. Unni Krishnan v. State of Andhra Pradesh ((1993) 1 SCC 645)에서 법원은 제21조와 제45조를 함께 읽어 만 14세까지의 아동에 대한 교육받을 권리가 기본권임을 확인하였으나, 그 이후에는 무제한이 아니라고 하였다.
 
@@ -127,6 +138,11 @@ FUNDEB(기초교육유지발전기금 및 교육전문가 가치제고 기금)�
 ### 인도네시아 교육 예산 의무
 
 인도네시아 헌법(2002년 개정) 제31조 제4항은 "국가는 국가교육의 시행 필요를 충족하기 위해 국가예산 및 지방예산의 최소 20퍼센트에 해당하는 교육예산 배정에 우선순위를 둔다"고 규정한다. 이 규정 -- 전 세계적으로 헌법으로 의무화된 소수의 교육비 지출 하한선 중 하나 -- 은 헌법재판소 결정 제012/PUU-III/2005호의 대상이 되었으며, 재판소는 정부가 20% 기준을 충족하지 못한 것이 헌법에 위배된다고 판단하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Sekolah_Santa_Ursula_Jakarta.jpg/1280px-Sekolah_Santa_Ursula_Jakarta.jpg" alt="인도네시아 자카르타의 학교." loading="lazy" />
+<figcaption>인도네시아 자카르타의 학교.<span class="credit">Rantemario, <a href="https://commons.wikimedia.org/wiki/File:Sekolah_Santa_Ursula_Jakarta.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 국가교육체계법(UU Sisdiknas, Law No. 20/2003)은 다음을 확립한다: 9년간의 의무교육(제6조, 2015년 교육부 규정으로 12년으로 연장); 모든 시민의 양질의 교육에 대한 권리(제5조); 중앙정부 및 지방정부의 국가교육을 위한 재원 보장 의무(제46조); 국가교육과정 체계(제36-38조).
 

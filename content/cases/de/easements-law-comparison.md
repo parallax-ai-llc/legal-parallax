@@ -4,7 +4,8 @@ name: "Dienstbarkeiten: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Sachenrecht", "Zivilrecht", "Immobilienrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Public_footpath_sign.jpg"
+imageCredit: "Norman Rogers, <a href=\"https://commons.wikimedia.org/wiki/File:Public_footpath_sign.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Easement"
 lastUpdated: "2026-03-11"
@@ -96,6 +97,11 @@ Versorgungsdienstbarkeiten, die typischerweise als Easements in gross von Versor
 
 Das deutsche Dienstbarkeitsrecht ist durch den numerus clausus der dinglichen Rechte (Typenzwang) und das Erfordernis der Grundbucheintragung für die Begründung und Drittwirkung gekennzeichnet.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg/1280px-B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg" alt="Eine frühe Ausgabe des Bürgerlichen Gesetzbuchs von 1896." loading="lazy" />
+<figcaption>Eine frühe Ausgabe des Bürgerlichen Gesetzbuchs von 1896.<span class="credit">unknown graphic artist, <a href="https://commons.wikimedia.org/wiki/File:B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Grunddienstbarkeit (§§ 1018-1029 BGB):** § 1018 sieht vor, dass ein Grundstück zugunsten des Eigentümers eines anderen Grundstücks in der Weise belastet werden kann, dass der Eigentümer des anderen Grundstücks das belastete Grundstück in bestimmter Weise nutzen darf (positive Dienstbarkeit), bestimmte Handlungen auf dem belasteten Grundstück nicht vorgenommen werden dürfen (Unterlassungsdienstbarkeit) oder die Ausübung eines Rechts ausgeschlossen ist, das dem Eigentümer des belasteten Grundstücks gegen den Eigentümer des anderen Grundstücks zusteht (negative Dienstbarkeit).
 
 Die Grunddienstbarkeit muss der Nutzung des herrschenden Grundstücks dienen (§ 1019 BGB), so dass Dienstbarkeiten nicht zu rein persönlichen, vom herrschenden Grundstück unabhängigen Vorteilen genutzt werden können. Die Verpflichtung des dienenden Eigentümers ist primär eine Duldungspflicht -- er muss die Ausübung der Dienstbarkeit durch den herrschenden Eigentümer dulden -- und keine Verpflichtung zu positivem Tun.
@@ -123,6 +129,11 @@ Das deutsche Recht sieht spezifische Mechanismen für Versorgungsinfrastrukturdi
 ### EMRK und Dienstbarkeitsrechte
 
 Der EGMR hat sich mit dienstbarkeitsbezogenen Fragen unter Artikel 1 des Protokolls Nr. 1 und Artikel 8 befasst:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte." loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Sovtransavto Holding v. Ukraine (Beschwerde Nr. 48553/99, 2002):** Obwohl primär ein Unternehmensvermögensfall, erstrecken sich die Grundsätze des Gerichtshofs zur positiven Verpflichtung des Staates zum Schutz der Eigentumsrechte auf Dienstbarkeitsrechte, die in amtlichen Registern eingetragen sind.
 

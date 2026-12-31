@@ -4,7 +4,8 @@ name: "帰化：法域横断的法的分析"
 date: "2026-03-24"
 nationality: "比較法"
 occupation: ["移民法", "憲法", "国籍法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Immigrants_to_the_United_States_take_the_Oath_of_Allegiance.jpg/1280px-Immigrants_to_the_United_States_take_the_Oath_of_Allegiance.jpg"
+imageCredit: "NASA/Jim Grossmann, <a href=\"https://commons.wikimedia.org/wiki/File:Immigrants_to_the_United_States_take_the_Oath_of_Allegiance.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Naturalization"
 lastUpdated: "2026-03-24"
@@ -153,6 +154,11 @@ USCISによるN-400様式（帰化申請）の処理期間は事務所によっ�
 
 **Einbürgerungstest（帰化試験）：** Bundesamt für Migration und Flüchtlinge（BAMF）が実施し、310問のカタログから抽出された33問（一般30問＋州別3問）で構成される。申請者は少なくとも17問正解しなければならない。テーマはドイツの民主的制度、法の支配、平等、宗教の自由、歴史的事件を含む。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/1948-07-01_German_naturalization_certificate_Willy-Brandt.jpg/1280px-1948-07-01_German_naturalization_certificate_Willy-Brandt.jpg" alt="1948年7月1日付のヴィリー・ブラントのドイツ国籍証書" loading="lazy" />
+<figcaption>1948年7月1日付のヴィリー・ブラントのドイツ国籍証書。のちに首相となるブラントはナチス政権に国籍を剥奪されていた。<span class="credit">Sir James, <a href="https://commons.wikimedia.org/wiki/File:1948-07-01_German_naturalization_certificate_Willy-Brandt.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 2024年改正：主要な変更点
 
 2024年の改正はドイツ国籍法におけるパラダイムシフトを表した。
@@ -162,6 +168,11 @@ USCISによるN-400様式（帰化申請）の処理期間は事務所によっ�
 **歴史的責任条項：** 2024年の改正は、申請者が「ナチスの不正義とその帰結、特にユダヤ人の生命の保護に対するドイツの特別な歴史的責任」への誓約を求める要件を追加した。この規定は反ユダヤ主義の増加と、帰化手続に歴史的意識を組み込む意向に促されたものであった。
 
 **ガストアルバイター例外：** 1960年代から1970年代にドイツに到着した客員労働者世代（Gastarbeiter）の高齢者が語学試験に困難を抱える可能性があることを認識し、改正は正式なB1証明書なしで口頭ドイツ語能力を証明できる長期居住者に対する簡易帰化を提供している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="連邦議会が置かれているベルリンの国会議事堂" loading="lazy" />
+<figcaption>ドイツ連邦議会（Bundestag）が置かれているベルリンの国会議事堂（ライヒスターク）。<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 統計
 
@@ -194,6 +205,11 @@ USCISによるN-400様式（帰化申請）の処理期間は事務所によっ�
 
 **Usmanov v. Russia（Application No. 43936/18、ECtHR、2020年12月22日）：** 裁判所は、ロシア当局が申請者が虚偽の情報を提供したことを理由に帰化を取り消した際に、適切な手続的保障や比例性評価がなかった場合に第8条違反を認定した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所人権ビル" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれているストラスブールの人権ビル。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### CJEUとEU市民権
 
 CJEUは、EU市民権に影響する加盟国の国籍決定がEU法に服するという判例法体系を発展させている。
@@ -203,6 +219,11 @@ CJEUは、EU市民権に影響する加盟国の国籍決定がEU法に服する
 **Tjebbes（Case C-221/17、2019年）：** 長期の海外居住による国籍の自動喪失は、個別の比例性審査を認めなければならない。
 
 **JY v. Wiener Landesregierung（Case C-118/20、2022年）：** 申請者が従前国籍を放棄した後の帰化拒否が、事実上の無国籍およびEU市民権の見込みの喪失をもたらす場合は、比例性審査に服さなければならない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルク・キルヒベルク地区にある欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU長期居住者
 

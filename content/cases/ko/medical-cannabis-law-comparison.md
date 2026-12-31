@@ -4,7 +4,8 @@ name: "의료용 대마: 국가 간 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["보건의료법", "약물 정책", "공중보건"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Cannabis_sativa_Koehler_drawing.jpg/1280px-Cannabis_sativa_Koehler_drawing.jpg"
+imageCredit: "Walther Otto Müller, <a href=\"https://commons.wikimedia.org/wiki/File:Cannabis_sativa_Koehler_drawing.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Medical_cannabis"
 lastUpdated: "2026-03-11"
@@ -79,6 +80,11 @@ lastUpdated: "2026-03-11"
 
 **Gonzales v. Raich (545 U.S. 1, 2005):** 대법원은 의회의 통상조항 권한이 주 내에서 전적으로 소비되는 현지 재배 대마의 규제에까지 미친다고 판시하였다. 이 결정은 합법적 의료용 대마를 시행하는 주에서도 연방 집행 권한이 존속함을 확인하였으나, 실무적으로 연방 집행은 미미하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Gonzales v. Raich(2005)에서 자가 재배 의료용 대마에 대한 연방 권한을 인정한 미국 연방대법원" loading="lazy" />
+<figcaption>Gonzales v. Raich(2005)에서 자가 재배 의료용 대마에 대한 연방 권한을 인정한 미국 연방대법원<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Cole 메모 (2013) 및 후속 정책:** 법무부 지침은 일반적으로 주법에 따른 합법적 대마 운영에 대한 연방 집행의 우선순위를 낮추었으나, 이 정책은 행정부에 따라 변동되어 왔다.
 
 ### DEA 재분류 (2024)
@@ -123,6 +129,11 @@ FDA는 여러 대마 유래 또는 대마 관련 의약품을 승인하였다:
 
 연방의약품·의료기기연구소(BfArM)는 의료 목적의 국내 재배를 감독하기 위해 대마관리기관(Cannabisagentur)을 설립하였다. 독일은 여러 기업에 재배 허가를 부여하였으며, 국내 생산은 네덜란드, 캐나다 등에서의 수입을 보완한다. 2024년까지 독일은 유럽 최대의 의료용 대마 시장이 되었으며, 연간 약 370,000건의 처방이 조제되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Bonn_BfArM_2010-09.JPG/1280px-Bonn_BfArM_2010-09.JPG" alt="대마청(Cannabisagentur)이 설치된 본의 연방의약품의료기기연구소(BfArM)" loading="lazy" />
+<figcaption>대마청(Cannabisagentur)이 설치된 본의 연방의약품의료기기연구소(BfArM)<span class="credit">Leit, <a href="https://commons.wikimedia.org/wiki/File:Bonn_BfArM_2010-09.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 국제 조약 준수
 
 CanG에 따른 독일의 기호용 부분 합법화는 유엔 마약에 관한 단일협약 준수에 관한 문제를 제기하였다. 독일 정부는 건강 지향적 규제 접근을 통해 CanG가 조약 의무와 양립 가능하다고 주장하였으나, 국제마약통제위원회(INCB)는 해당 법률에 대한 우려를 표명하였다.
@@ -158,6 +169,11 @@ CanG에 따른 독일의 기호용 부분 합법화는 유엔 마약에 관한 �
 유럽인권재판소는 의료용 대마 접근권을 직접적으로 다루지 않았다. 그러나 관련 원칙은 다음과 같다:
 
 **Wenner v. Germany (Application No. 62303/13, 2016년 9월 1일 판결):** 재판소는 심각한 아편류 의존증을 가진 수감자에 대한 약물 대체요법 접근이 거부된 사건에서 제3조 위반을 인정하였다. 대마 사건은 아니지만, 이 판결은 국가가 구금 중인 사람에게 약물 치료를 포함한 적절한 의료 서비스를 제공할 의무가 있음을 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소 법정<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 재판소의 개인의 자율성 및 건강 결정에 관한 제8조 판례(Pretty v. United Kingdom, 2002; Haas v. Switzerland, 2011)는 의료용 대마 접근 청구가 제기될 수 있는 체계를 제공하지만, 보건 정책 사항에 대한 평가의 여지는 넓게 유지된다.
 

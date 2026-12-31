@@ -4,7 +4,8 @@ name: "Volljährigkeitserklärung Minderjähriger: Eine jurisdiktionsübergreife
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Familienrecht", "Jugendrecht", "Bürgerrechte"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg/1280px-B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg"
+imageCredit: "unknown graphic artist, <a href=\"https://commons.wikimedia.org/wiki/File:B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emancipation_of_minors"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ Südkoreas Unterhaltungsindustrie umfasst zahlreiche minderjährige Künstler. D
 ### Verfassungsrechtliche Dimensionen
 
 Das Verfassungsgericht hat den Umfang der Rechte Minderjähriger in mehreren Entscheidungen behandelt, einschließlich Entscheidungen zum Wahlalter (2017헌마1264) und zum Bildungsrecht. Während diese Entscheidungen die Emanzipation nicht direkt behandeln, spiegeln sie eine sich entwickelnde Anerkennung der verfassungsrechtlichen Persönlichkeit Minderjähriger und ihrer autonomen Entscheidungsfähigkeit wider.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="Das koreanische Verfassungsgericht in Jae-dong, Seoul." loading="lazy" />
+<figcaption>Das koreanische Verfassungsgericht in Jae-dong, Seoul.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## Vereinigte Staaten
 
@@ -174,6 +180,11 @@ Artikel 6(2) des Grundgesetzes erklärt, dass die Pflege und Erziehung der Kinde
 
 **Artikel 5 (Sich entwickelnde Fähigkeiten):** Die Vertragsstaaten achten die Verantwortlichkeiten, Rechte und Pflichten der Eltern, in einer der sich entwickelnden Fähigkeiten des Kindes entsprechenden Weise das Kind bei der Ausübung der in der Konvention anerkannten Rechte angemessen zu leiten und zu führen. Dieser Grundsatz unterstützt eine abgestufte Autonomie statt einer binären Emanzipation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Stamp_of_Kazakhstan_-_25_years_of_signing_the_Convention_of_the_Rights_of_the_Child_%282019%29.png" alt="Briefmarke von 2019 zum 25. Jahrestag der Unterzeichnung der UN-Kinderrechtskonvention durch Kasachstan." loading="lazy" />
+<figcaption>Briefmarke von 2019 zum 25. Jahrestag der Unterzeichnung der UN-Kinderrechtskonvention durch Kasachstan.<span class="credit">Kazakh Post, <a href="https://commons.wikimedia.org/wiki/File:Stamp_of_Kazakhstan_-_25_years_of_signing_the_Convention_of_the_Rights_of_the_Child_(2019).png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Artikel 12 (Recht auf Anhörung):** Dem Kind, das fähig ist, sich eine eigene Meinung zu bilden, wird das Recht zugesichert, diese Meinung in allen es berührenden Angelegenheiten frei zu äußern, wobei die Meinung des Kindes angemessen und entsprechend seinem Alter und seiner Reife berücksichtigt wird.
 
 **Artikel 32 (Wirtschaftliche Ausbeutung):** Die Vertragsstaaten erkennen das Recht des Kindes an, vor wirtschaftlicher Ausbeutung und vor jeder Arbeit geschützt zu werden, die wahrscheinlich schädlich ist, und legen Mindestalter für die Beschäftigung fest.
@@ -181,6 +192,11 @@ Artikel 6(2) des Grundgesetzes erklärt, dass die Pflege und Erziehung der Kinde
 ### EMRK Artikel 8
 
 Der EGMR hat die Autonomie Minderjähriger in mehreren Kontexten behandelt:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte." loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Gillick v. West Norfolk and Wisbech Area Health Authority [1986] AC 112:** Obwohl es sich um einen britischen und keinen EGMR-Fall handelt, hat das Gillick-Kompetenz-Prinzip (dass Minderjährige, die ausreichendes Verständnis und Intelligenz nachweisen, ohne elterliche Zustimmung in medizinische Behandlung einwilligen können) die EGMR-Rechtsprechung beeinflusst und ist in den Mitgliedstaaten des Europarats weit verbreitet anerkannt.
 

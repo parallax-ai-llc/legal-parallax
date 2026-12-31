@@ -4,7 +4,8 @@ name: "Doppelbesteuerung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Steuerrecht", "Internationales Recht", "Vertragsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_002.jpg/1280px-Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_002.jpg"
+imageCredit: "MySociety, <a href=\"https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_20_March_2019_002.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Double_taxation"
 lastUpdated: "2026-03-11"
@@ -45,6 +46,11 @@ Südkorea unterhält über 90 bilaterale Steuerabkommen, die alle wichtigen Hand
 | Schwelle für Betriebsstätten | Folgt im Allgemeinen dem OECD-Muster; einige Abkommen enthalten Dienstleistungsbetriebsstätten |
 | Veräußerungsgewinne aus Anteilen | Im Ansässigkeitsstaat steuerpflichtig; Ausnahme für grundbesitzreiche Gesellschaften |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service%28NTS%29.jpg/1280px-South_Korea_National_Tax_Service%28NTS%29.jpg" alt="Der Sitz des koreanischen Nationalen Steueramts in Sejong" loading="lazy" />
+<figcaption>Der Sitz des koreanischen Nationalen Steueramts in Sejong<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Ausländische Steueranrechnung
 
 Nach Artikel 57 des Income Tax Act (소득세법 제57조) und Artikel 57 des Corporate Tax Act (법인세법 제57조) können ansässige Steuerpflichtige eine Anrechnung für gezahlte ausländische Einkommensteuern beantragen, begrenzt auf die auf das ausländische Einkommen entfallende koreanische Steuer (Per-Country-Limitation oder Overall-Limitation nach Wahl des Steuerpflichtigen). Übersteigende Anrechnungsbeträge können fünf Jahre vorgetragen werden.
@@ -58,6 +64,11 @@ Südkorea hinterlegte am 13. September 2020 seine Ratifikationsurkunde zum OECD-
 ### Rechtsrahmen
 
 Die US-amerikanische Doppelbesteuerungsentlastung leitet sich aus bilateralen Steuerabkommen (verhandelt nach der U.S. Model Tax Convention, zuletzt 2016 aktualisiert), der ausländischen Steueranrechnung nach Sections 901-909 des Internal Revenue Code sowie der Foreign Earned Income Exclusion nach Section 911 ab.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Internal_Revenue_Service_Building.jpg" alt="Das Gebäude des Internal Revenue Service in Washington, D.C." loading="lazy" />
+<figcaption>Das Gebäude des Internal Revenue Service in Washington, D.C.<span class="credit">Wallstreethotrod at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Internal_Revenue_Service_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Staatsbürgerschaftsbasierte Besteuerung und Doppelbesteuerung
 
@@ -109,6 +120,11 @@ Deutschland unterhält über 95 bilaterale Steuerabkommen, eines der weltweit um
 
 Die Freistellung mit Progressionsvorbehalt bedeutet, dass freigestellte ausländische Einkünfte aus der deutschen Steuerbemessungsgrundlage ausgeschlossen werden, jedoch bei der Bestimmung des anwendbaren Steuersatzes für die verbleibenden inländischen Einkünfte berücksichtigt werden.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesfinanzhof_Muenchen.jpg/1280px-Bundesfinanzhof_Muenchen.jpg" alt="Der Bundesfinanzhof in München" loading="lazy" />
+<figcaption>Der Bundesfinanzhof in München<span class="credit">Oliver Raupach, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_Muenchen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
+
 ### Einseitige Entlastung (§ 34c EStG)
 
 Wo kein Abkommen besteht oder das Abkommen die Doppelbesteuerung nicht vollständig beseitigt, sieht § 34c EStG eine einseitige ausländische Steueranrechnung vor, die auf die auf das ausländische Einkommen entfallende deutsche Steuer begrenzt ist. Alternativ kann der Steuerpflichtige die ausländische Steuer als Betriebsausgabe abziehen.
@@ -144,6 +160,11 @@ Der EuGH hat sich in zahlreichen Fällen mit der Doppelbesteuerung befasst, jedo
 **Block (C-67/08, 2009):** Bestätigte, dass das EU-Recht die Mitgliedstaaten nicht verpflichtet, die Doppelbesteuerung von Erbschaften zu beseitigen, selbst innerhalb des Binnenmarktes.
 
 **Damseaux (C-128/08, 2009):** Bekräftigte, dass der Ansässigkeitsstaat nach EU-Recht nicht verpflichtet ist, ausländische Einkünfte anzurechnen oder freizustellen, nur weil sie auch an der Quelle besteuert werden, sofern keine Abkommensverpflichtung besteht.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Der Gerichtshof der Europäischen Union in Luxemburg" loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EMRK und Doppelbesteuerung
 

@@ -4,7 +4,8 @@ name: "Crowdfunding Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Banking Law", "Securities Law", "Financial Regulation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG"
+imageCredit: "AgnosticPreachersKid, <a href=\"https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Crowdfunding"
 lastUpdated: "2026-03-11"
@@ -111,6 +112,11 @@ Regulation Crowdfunding exists alongside other capital-raising exemptions:
 
 Germany's crowdfunding regulation has undergone a significant transition from a national framework to the EU's harmonized regime.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg" alt="Federal Financial Supervisory Authority (BaFin) building in Bonn" loading="lazy" />
+<figcaption>Since the ECSPR transition period ended on November 10, 2023, BaFin has licensed German crowdfunding service providers under the EU framework.<span class="credit">Thomas Wolf ( Der Wolf im Wald ), <a href="https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **Pre-ECSPR Framework (2015-2023):** The Kleinanlegerschutzgesetz (Small Investor Protection Act) of 2015 amended the Vermögensanlagengesetz (VermAnlG, Asset Investment Act) to create a specific framework for crowdfunding. Key provisions included:
 - Prospectus exemption for offerings up to €6 million (VermAnlG § 2a)
 - Individual investment limit of €10,000 per offering
@@ -144,6 +150,11 @@ Real estate crowdfunding has been particularly popular in Germany, typically str
 ### European Crowdfunding Service Providers Regulation (ECSPR)
 
 Regulation (EU) 2020/1503 of the European Parliament and of the Council of October 7, 2020, establishes a harmonized framework for crowdfunding service providers across the EU:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Hemicycle of the European Parliament in Strasbourg" loading="lazy" />
+<figcaption>The European Parliament and the Council adopted the ECSPR, Regulation (EU) 2020/1503, on October 7, 2020.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Scope:** The ECSPR covers lending-based crowdfunding (peer-to-peer lending) and investment-based crowdfunding (equity and debt securities). Reward-based and donation-based crowdfunding remain outside its scope.
 

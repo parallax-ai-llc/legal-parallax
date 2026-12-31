@@ -4,7 +4,8 @@ name: "Positive Diskriminierung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Verfassungsrecht", "Gleichstellungsrecht", "Arbeitsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Students_for_Fair_Admissions_Rally.jpg/1280px-Students_for_Fair_Admissions_Rally.jpg"
+imageCredit: "Whoisjohngalt, <a href=\"https://commons.wikimedia.org/wiki/File:Students_for_Fair_Admissions_Rally.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Affirmative_action"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ The Act on the Employment Promotion and Vocational Rehabilitation of Persons wit
 
 Employers who fail to meet the quota must pay a levy (장애인고용부담금) for each unfilled position. The levy was approximately 1.2 million KRW per month per unfilled position as of 2024. The Korea Employment Agency for Persons with Disabilities (한국장애인고용공단) administers the system.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="Das Gebäude der Nationalversammlung in Yeouido, Seoul." loading="lazy" />
+<figcaption>Das Gebäude der Nationalversammlung in Yeouido, Seoul.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Gleichstellungsmaßnahmen
 
 The Equal Employment Opportunity Act (남녀고용평등과 일·가정 양립 지원에 관한 법률) authorizes temporary preferential measures (잠정적 우대조치) to promote gender equality in employment. The Act on the Promotion of the Economic Activities of Career-interrupted Women (경력단절여성등의 경제활동 촉진법) provides support programs for women re-entering the workforce.
@@ -64,6 +70,11 @@ The Act on the Protection and Settlement Support of Residents Escaping from Nort
 
 The Equal Protection Clause of the Fourteenth Amendment requires that government classifications based on race satisfy strict scrutiny: they must be narrowly tailored to serve a compelling governmental interest.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Students for Fair Admissions v. Harvard, 600 U.S. 181 (2023)
 
 The Supreme Court's 6-3 decision held that the race-conscious admissions programs of Harvard College and the University of North Carolina violated the Equal Protection Clause. Chief Justice Roberts's majority opinion held that the programs: (1) used race as a negative factor, penalizing applicants based on race; (2) operated as racial balancing; (3) lacked a meaningful connection between the means used and the educational diversity goals pursued; and (4) had no logical end point. The decision effectively ended race-conscious admissions in American higher education, overruling the framework established in Grutter v. Bollinger, 539 U.S. 306 (2003).
@@ -81,6 +92,11 @@ Title VII of the Civil Rights Act of 1964 permits voluntary affirmative action p
 ### Rechtsrahmen
 
 Article 3(2) of the Basic Law provides: "Men and women shall have equal rights. The state shall promote the actual implementation of equal rights for women and men and take steps to eliminate disadvantages that now exist." This provision, amended in 1994 to add the second sentence, provides an explicit constitutional basis for gender-based affirmative action.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Das Reichstagsgebäude in Berlin, Sitz des Deutschen Bundestages." loading="lazy" />
+<figcaption>Das Reichstagsgebäude in Berlin, Sitz des Deutschen Bundestages.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Geschlechterquoten in der Unternehmensführung
 
@@ -101,6 +117,11 @@ Unlike the United States (historically) and South Korea (regional quotas), Germa
 ### EU-Rechtsrahmen
 
 Article 157(4) TFEU provides: "With a view to ensuring full equality in practice between men and women in working life, the principle of equal treatment shall not prevent any Member State from maintaining or adopting measures providing for specific advantages in order to make it easier for the underrepresented sex to pursue a vocational activity or to prevent or compensate for disadvantages in professional careers."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Der Gerichtshof der Europäischen Union in Luxemburg." loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EuGH-Rechtsprechung zur positiven Diskriminierung
 

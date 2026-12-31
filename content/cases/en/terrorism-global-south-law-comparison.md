@@ -4,7 +4,8 @@ name: "Counter-Terrorism Law: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "National Security Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Bali_Bombing_Memorial_in_Kuta.jpg/1280px-Bali_Bombing_Memorial_in_Kuta.jpg"
+imageCredit: "Ken Eckert, <a href=\"https://commons.wikimedia.org/wiki/File:Bali_Bombing_Memorial_in_Kuta.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Counter-terrorism"
 lastUpdated: "2026-03-17"
@@ -51,6 +52,11 @@ The Law of the People's Republic of China on Safeguarding National Security in t
 ### UAPA Framework
 
 The Unlawful Activities (Prevention) Act 1967 (UAPA), extensively amended in 2004, 2008, 2012, and 2019, is India's primary counter-terrorism statute. Section 15 defines "terrorist act" broadly as any act committed with intent to threaten or likely to threaten the unity, integrity, security, economic security, or sovereignty of India or to strike terror in the people. Section 43D(5) imposes a near-impossible bail standard, requiring the court to deny bail if, on perusal of the case diary or report, there are "reasonable grounds for believing that the accusation against such person is prima facie true." The Supreme Court in NIA v. Zahoor Ahmad Shah Watali (2019) 5 SCC 1 interpreted this provision restrictively, holding that courts must accept the prosecution's case at face value without conducting a detailed analysis of evidence.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Sansad_Bhavan,_Delhi,_BNK.jpg/1280px-Sansad_Bhavan,_Delhi,_BNK.jpg" alt="Parliament House, New Delhi" loading="lazy" />
+<figcaption>Parliament House in New Delhi, which has repeatedly amended the Unlawful Activities (Prevention) Act.<span class="credit">Nikhilb239, <a href="https://commons.wikimedia.org/wiki/File:Sansad_Bhavan,_Delhi,_BNK.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 The 2019 Amendment (Act 28 of 2019) introduced the power to designate individuals as terrorists (Section 35, as amended), not merely organizations.
 

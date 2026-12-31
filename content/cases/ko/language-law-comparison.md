@@ -4,7 +4,8 @@ name: "공용어법: 교차 관할권 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["헌법", "문화법", "행정법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Hunminjeongeum_Haerye_03.jpg/1280px-Hunminjeongeum_Haerye_03.jpg"
+imageCredit: "Government of Joseon, <a href=\"https://commons.wikimedia.org/wiki/File:Hunminjeongeum_Haerye_03.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Official_language"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ lastUpdated: "2026-03-11"
 
 **Lau v. Nichols, 414 U.S. 563 (1974):** 대법원은 샌프란시스코 학군이 중국어를 사용하는 학생들에게 영어 교육을 제공하지 않은 것이 1964년 시민권법 제6편을 위반한다고 판시하여, 언어에 기반한 차별이 출신국 차별에 해당할 수 있다는 원칙을 확립했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 건물" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 건물.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Meyer v. Nebraska, 262 U.S. 390 (1923):** 대법원은 8학년 이하 아동에 대한 외국어 교육을 금지한 네브래스카 주법을 위헌으로 결정하여, 수정헌법 제14조의 자유 조항이 외국어를 학습하고 가르칠 권리를 보호한다고 판시했다.
 
 **Yniguez v. Arizonans for Official English, 520 U.S. 43 (1997):** 대법원은 애리조나의 공용영어 수정안이 수정헌법 제1조를 위반한다고 판시한 제9순회법원 판결을 소의 이익 상실을 이유로 파기했다. 공용영어법이 수정헌법 제1조를 위반하는지에 대한 실체적 헌법 문제는 미해결로 남아 있다.
@@ -81,6 +87,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일은 기본법이 아닌 법률을 통해 독일어를 행정 언어로 지정하면서, 인정된 소수 언어에 대해 주목할 만한 보호를 제공한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b1/Bautzen_Ortsschild.jpg" alt="작센주 바우첸(부디신)의 독일어·소르브어 병기 지명 표지판" loading="lazy" />
+<figcaption>작센주 바우첸(부디신)의 독일어·소르브어 병기 지명 표지판.<span class="credit">Frank Weiner (Knarf-bz), <a href="https://commons.wikimedia.org/wiki/File:Bautzen_Ortsschild.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **행정절차법(VwVfG) 제23조(1)항:** "공용어는 독일어이다"(Die Amtssprache ist Deutsch). 이 조항은 모든 연방 행정 절차에 적용된다. 주 행정절차법에도 대응하는 조항이 존재한다.
 
@@ -109,6 +120,11 @@ lastUpdated: "2026-03-11"
 
 **TFEU 제342조:** 이사회에 EU 기관의 언어에 관한 규칙을 결정할 권한을 부여한다. 개정된 규칙 No 1/1958은 회원국의 공식 언어에 대응하는 EU의 24개 공식 및 업무 언어를 확립한다. 모든 EU 법률은 24개 공식 언어 모두로 발행되어야 하며, 시민은 어떤 공식 언어로든 EU 기관과 서신을 주고받고 답변을 받을 권리가 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Interpreting_booth_European_Parliament_Brussels_06.jpg/1280px-Interpreting_booth_European_Parliament_Brussels_06.jpg" alt="EU 24개 공식 언어로 동시통역이 이루어지는 유럽의회의 통역 부스" loading="lazy" />
+<figcaption>EU 24개 공식 언어로 동시통역이 이루어지는 유럽의회의 통역 부스.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Interpreting_booth_European_Parliament_Brussels_06.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **EU 다국어주의 정책:** 유럽위원회의 다국어주의에 관한 커뮤니케이션(COM(2008) 566)은 "모국어 + 2" 원칙을 확립하여, 모든 EU 시민이 모국어 외에 최소 두 개 언어를 학습할 것을 권고했다.
 
 ### 유럽지역소수언어헌장(ECRML, 1992)
@@ -124,6 +140,11 @@ lastUpdated: "2026-03-11"
 ### 유럽인권재판소
 
 **Belgian Linguistic Case (신청번호 1474/62 등, 1968년 7월 23일 판결):** ECHR 최초의 판결 중 하나인 이 획기적 사건은 벨기에의 교육 언어를 다루었다. 재판소는 제1의정서 제2조(교육권)가 특정 언어로의 교육 제공을 국가에 요구하지는 않으나, 언어를 이유로 기존 교육 시설에 대한 접근을 차별적으로 거부하는 것은 금지한다고 판시했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁" loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Catan and Others v. Moldova and Russia (신청번호 43370/04, 8252/05, 18454/06, 대재판부 2012년 10월 19일 판결):** 재판소는 몰도바의 트란스니스트리아 지역 당국이 라틴 문자 루마니아어 학교를 키릴 문자로 전환하도록 강제한 것에서 제1의정서 제2조 위반을 인정하여, 교육권은 교육 언어를 포함한다고 판시했다.
 

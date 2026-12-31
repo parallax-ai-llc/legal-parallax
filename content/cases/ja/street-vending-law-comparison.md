@@ -4,7 +4,8 @@ name: "露店営業：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["都市法", "商法", "労働法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Seoul_street_food_2011_march_28.jpg/1280px-Seoul_street_food_2011_march_28.jpg"
+imageCredit: "LinasD, <a href=\"https://commons.wikimedia.org/wiki/File:Seoul_street_food_2011_march_28.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Street_vendor"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 
 韓国の露店営業の状況は、法的グレーゾーンで活動する大規模なインフォーマルセクターと複数の法律にまたがる分断された規制が特徴的である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Seoul-Myeongdong-03.jpg" alt="ソウル明洞の屋台。ソウル市の路上店舗許可制が道路上の露店を規律する。" loading="lazy" />
+<figcaption>ソウル明洞の屋台。ソウル市の路上店舗許可制が道路上の露店を規律する。<span class="credit">by thelearnr, <a href="https://commons.wikimedia.org/wiki/File:Seoul-Myeongdong-03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **食品衛生法（식품위생법）：** 第37条はすべての食品営業事業者に対し、地方自治体からの許可（허가）、登録（등록）または届出（신고）の取得を義務付けている。露天商は技術的には食品営業事業者として届出が必要であるが、大多数は正式な登録なしに営業している。第97条は必要な許可なしの食品営業に対し、最高3年の懲役または3,000万ウォンの罰金を定めている。
 
 **道路法（도로법）第61条：** 商業目的での公道の無許可占用を禁止している。違反は行政上の過料および撤去命令の対象となる。第61条は歩道および車道を占用する露天商に対する取締り活動の主要な法的根拠である。
@@ -56,6 +62,11 @@ lastUpdated: "2026-03-11"
 
 米国における露店営業規制は圧倒的に市の問題であり、都市間で大きな相違を生み出している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Halal_Food_Stand_at_Night_-_Manhattan_-_New_York_-_NY_-_USA_%2852498013071%29.jpg/1280px-Halal_Food_Stand_at_Night_-_Manhattan_-_New_York_-_NY_-_USA_%2852498013071%29.jpg" alt="マンハッタンのハラールフードの屋台。ニューヨーク市は移動式食品販売許可の数を制限している。" loading="lazy" />
+<figcaption>マンハッタンのハラールフードの屋台。ニューヨーク市は移動式食品販売許可の数を制限している。<span class="credit">Adam Jones from Kelowna, BC, Canada, <a href="https://commons.wikimedia.org/wiki/File:Halal_Food_Stand_at_Night_-_Manhattan_-_New_York_-_NY_-_USA_(52498013071).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **ニューヨーク市：** 同市は非常に制限的な許可制度を運営している。移動食品販売業者の許可証は約5,100に上限が設けられており、待機者リストは歴史的に1万人を超える申請者を有し、待機期間は15年から20年に及ぶ。ストリート・ベンダー・プロジェクトの提言活動がInt. 1116（2021年）の可決につながり、400の新規食品販売許可証が創設され、ストリート・ベンダー諮問委員会が設置された。無許可営業に対する罰則は違反1件あたり200ドルから1,000ドルである。
 
 **ロサンゼルス／カリフォルニアSB 946（2018年）：** カリフォルニア安全歩道営業法は、2018年9月17日にジェリー・ブラウン知事により署名され、カリフォルニア州全域で歩道営業を非犯罪化し、市が販売業者に刑事罰を科すことを禁止した。市は許可証、食品安全要件および空間的制限を含む規制枠組みを採用できるが、営業そのものを犯罪化することはできない。ロサンゼルスは2022年に年間許可料541ドルの歩道営業プログラムを実施した。
@@ -75,6 +86,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツの露店営業規制は、秩序ある公共空間管理および高い商業的制度化の伝統を反映している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Currywurst_Stand_Berlin.jpg/1280px-Currywurst_Stand_Berlin.jpg" alt="ベルリンのカリーヴルスト屋台。公道での営業には特別使用許可(Sondernutzungserlaubnis)が必要である。" loading="lazy" />
+<figcaption>ベルリンのカリーヴルスト屋台。公道での営業には特別使用許可(Sondernutzungserlaubnis)が必要である。<span class="credit">Geoprofi Lars, <a href="https://commons.wikimedia.org/wiki/File:Currywurst_Stand_Berlin.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **営業法（GewO）第55条――巡回営業（Reisegewerbe）：** 露店営業、訪問販売および市場取引を含む移動商業活動には、秩序局（Ordnungsamt）が発行する巡回営業許可証（Reisegewerbekarte）が必要である。許可証は申請および信頼性（Zuverlässigkeit）の証明により付与される。自家生産の農産物の販売および慈善販売を含む特定の活動は免除される。必要な許可証なしの営業は最高5,000ユーロの過料に処せられる秩序違反（Ordnungswidrigkeit）を構成する（GewO第145条）。
 

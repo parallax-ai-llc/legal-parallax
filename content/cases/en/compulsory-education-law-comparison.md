@@ -4,7 +4,8 @@ name: "Compulsory Education: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Education Law", "Constitutional Law", "Children's Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Taylor_One-Room_Schoolhouse%2C_Kankakee%2C_IL.jpg/1280px-Taylor_One-Room_Schoolhouse%2C_Kankakee%2C_IL.jpg"
+imageCredit: "Nick Number, <a href=\"https://commons.wikimedia.org/wiki/File:Taylor_One-Room_Schoolhouse,_Kankakee,_IL.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Compulsory_education"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ Middle school education became universally compulsory in 2004, having been progr
 
 South Korea's compulsory education system has been one of the most dramatic educational success stories in modern history:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Seoul_Eunjin_elementary_school_2.jpg/1280px-Seoul_Eunjin_elementary_school_2.jpg" alt="New building of Eunjin Elementary School in Seoul" loading="lazy" />
+<figcaption>Elementary education has been compulsory in South Korea since the 1948 Constitution, and compulsory schooling was later extended through middle school.<span class="credit">Wikiwater2020, <a href="https://commons.wikimedia.org/wiki/File:Seoul_Eunjin_elementary_school_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 | Year | Milestone |
 |------|-----------|
 | 1948 | Constitution establishes right to education; 6-year compulsory elementary education |
@@ -91,6 +97,11 @@ The United States has no federal compulsory education statute. Compulsory educat
 ### Supreme Court Jurisprudence
 
 **Pierce v. Society of Sisters, 268 U.S. 510 (1925):** The Supreme Court struck down an Oregon law requiring all children to attend public schools, holding that parents have a liberty interest under the Fourteenth Amendment in directing the education of their children. The decision established that states may require education but cannot require that it occur in public schools.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court building in Washington, D.C." loading="lazy" />
+<figcaption>In Pierce v. Society of Sisters (1925) and Wisconsin v. Yoder (1972) the U.S. Supreme Court set constitutional limits on state compulsory attendance laws.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Wisconsin v. Yoder, 406 U.S. 205 (1972):** The Court held that the Free Exercise Clause required Wisconsin to exempt Amish families from compulsory education beyond the eighth grade (approximately age 14). The Court found that the additional one or two years of formal schooling would not serve a compelling state interest sufficient to override the Amish community's centuries-old religious practice.
 
@@ -134,6 +145,11 @@ Germany maintains the strictest compulsory school attendance regime among the ju
 
 Germany is one of a very small number of European countries (along with Sweden) that effectively prohibits homeschooling. The prohibition is justified on multiple grounds:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Tharandt_Grundschule_22.jpg/1280px-Tharandt_Grundschule_22.jpg" alt="Elementary school building in Tharandt, Saxony" loading="lazy" />
+<figcaption>German law requires physical attendance at an approved school (Schulbesuchspflicht), so homeschooling is effectively prohibited.<span class="credit">J.-H. Janßen, <a href="https://commons.wikimedia.org/wiki/File:Tharandt_Grundschule_22.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 1. **Social integration (soziale Integration):** The state has a legitimate interest in ensuring children learn to interact with persons from diverse backgrounds and develop social competence
 2. **Democratic citizenship:** Schools serve a function in preparing children for participation in democratic society
 3. **Parallel societies prevention:** Compulsory attendance prevents the formation of isolated religious or ideological communities that might undermine social cohesion
@@ -167,6 +183,11 @@ The Romeike family, evangelical Christians from Baden-Württemberg who sought to
 ### ECHR -- Right to Education
 
 **Protocol No. 1, Article 2:** "No person shall be denied the right to education. In the exercise of any functions which it assumes in relation to education and to teaching, the State shall respect the right of parents to ensure such education and teaching in conformity with their own religious and philosophical convictions."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights building in Strasbourg" loading="lazy" />
+<figcaption>In Konrad v. Germany (2006) and Wunderlich v. Germany (2019) the Strasbourg court accepted Germany's compulsory attendance regime as compatible with the Convention.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Konrad v. Germany (Application No. 35504/03, Inadmissibility Decision of September 11, 2006):** The Court declared inadmissible the application of German parents who sought to homeschool their children, finding that Germany's compulsory school attendance requirement did not violate Article 2 of Protocol No. 1 or Article 8 ECHR. The Court accepted Germany's argument that compulsory attendance serves the legitimate aim of social integration and the prevention of parallel societies.
 

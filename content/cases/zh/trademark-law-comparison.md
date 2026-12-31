@@ -4,7 +4,8 @@ name: "商标法：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["知识产权", "商法", "品牌保护"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Semelle_Louboutin.jpg"
+imageCredit: "Arroser, <a href=\"https://commons.wikimedia.org/wiki/File:Semelle_Louboutin.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trademark"
 lastUpdated: "2026-03-11"
@@ -93,6 +94,11 @@ KIPO对商标申请进行绝对理由（显著性、描述性、欺骗性）和�
 
 1984年《商标假冒法》（18 U.S.C. § 2320）对贩运假冒商品的个人规定最高10年监禁和最高200万美元罚金（组织最高500万美元）。美国海关和边境保护局（CBP）每年记录超过25,000次假冒商品扣押。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/CBP_Officers_Seize_Counterfeit_Goods_(48536232982).jpg/1280px-CBP_Officers_Seize_Counterfeit_Goods_(48536232982).jpg" alt="美国海关查获的假冒商品" loading="lazy" />
+<figcaption>美国海关与边境保护局查获的假冒商品。<span class="credit">CBP Photography, <a href="https://commons.wikimedia.org/wiki/File:CBP_Officers_Seize_Counterfeit_Goods_(48536232982).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -141,9 +147,19 @@ MarkenG第14条将商标侵权分为三个层级：
 
 经修订的欧盟商标条例规定通过在EUIPO注册取得统一商标保护。主要特点包括涵盖所有27个成员国的单一申请、集中的异议程序、统一的撤销制度，以及通过被指定为欧盟商标法院的国家法院执行。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/EUIPO,_Alicante_01.jpg/1280px-EUIPO,_Alicante_01.jpg" alt="阿利坎特的欧盟知识产权局" loading="lazy" />
+<figcaption>依第2017/1001号条例注册欧盟商标的阿利坎特欧盟知识产权局。<span class="credit">Varondán, <a href="https://commons.wikimedia.org/wiki/File:EUIPO,_Alicante_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 欧盟法院里程碑判决
 
 **SABEL BV v. Puma AG（C-251/95案，1997年）：** 法院确立了评估混淆可能性的框架，认为必须从整体上加以评估，考虑所有相关因素，包括标志的相似性、商品的相似性以及在先商标的显著性。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="卢森堡的欧盟法院" loading="lazy" />
+<figcaption>审理SABEL v. Puma、L'Oréal v. Bellure及Louboutin v. Van Haren案的欧盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **L'Oréal SA v. Bellure NV（C-487/07案，2009年）：** 法院裁定，使用与具有声誉的商标相似的标志，不正当地利用商标的显著特征或声誉，构成侵权，即使不存在混淆可能性，也未对商标造成损害。
 

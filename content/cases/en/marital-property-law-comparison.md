@@ -4,7 +4,8 @@ name: "Marital Property: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Family Law", "Property Law", "Civil Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Community_property"
 lastUpdated: "2026-03-11"
@@ -125,6 +126,11 @@ German matrimonial property law offers three regimes:
 
 **BGB Section 1363:** If the spouses do not agree on a different regime by marital agreement, the Zugewinngemeinschaft applies. Despite its name ("community of accrued gains"), this is not a community property system during the marriage. Each spouse retains separate ownership and management of their property.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="Federal Court of Justice (Bundesgerichtshof), Karlsruhe" loading="lazy" />
+<figcaption>Federal Court of Justice (Bundesgerichtshof), Karlsruhe<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **Equalization of Gains (Zugewinnausgleich):** Upon termination of the regime (divorce, death, or contractual termination), each spouse's Zugewinn (gain) during the marriage is calculated:
 
 | Step | Calculation |
@@ -172,6 +178,11 @@ Council Regulation (EU) 2016/1103 of June 24, 2016, implementing enhanced cooper
 ### ECHR Jurisprudence
 
 **Pla and Puncernau v. Andorra (Application No. 69498/01, July 13, 2004):** The Court found a violation of Article 14 with Article 8 in the discriminatory application of succession rules distinguishing between children born in and out of wedlock. While primarily a succession case, it has implications for marital property rights of children.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights, Strasbourg" loading="lazy" />
+<figcaption>Courtroom of the European Court of Human Rights, Strasbourg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Belli and Arquier-Martinez v. Switzerland (Application No. 65550/13, December 11, 2018):** The Court addressed a claim that matrimonial property settlement was unfair but declared it inadmissible, confirming that Article 1 Protocol 1 may apply to property division claims but states enjoy a wide margin of appreciation in designing their property regimes.
 

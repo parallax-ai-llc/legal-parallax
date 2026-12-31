@@ -4,7 +4,8 @@ name: "賭博犯罪：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "賭博規制", "公共秩序"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Roulette_casino.JPG/1280px-Roulette_casino.JPG"
+imageCredit: "Oniff, <a href=\"https://commons.wikimedia.org/wiki/File:Roulette_casino.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gambling"
 lastUpdated: "2026-03-11"
@@ -97,6 +98,11 @@ lastUpdated: "2026-03-11"
 
 Murphy v. NCAA（2018年）の後、米国における賭博規制は主に州レベルの問題となった。2026年初頭時点で、スポーツ賭博は約39の州およびコロンビア特別区で何らかの形で合法化されている。州のアプローチは以下のように多岐にわたる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Las_Vegas_Strip_at_night%2C_2012.jpg/1280px-Las_Vegas_Strip_at_night%2C_2012.jpg" alt="米国の州免許カジノの代表例、ネバダ州ラスベガス・ストリップ。" loading="lazy" />
+<figcaption>米国の州免許カジノの代表例、ネバダ州ラスベガス・ストリップ。<span class="credit">Clément Bardot, <a href="https://commons.wikimedia.org/wiki/File:Las_Vegas_Strip_at_night,_2012.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 - **高度に許容的：** ネバダ州、ニュージャージー州、ペンシルベニア州は包括的なカジノ賭博、オンライン賭博、スポーツ賭博を十分に発達した規制枠組みの下で許可している。
 - **スポーツ賭博のみ：** 多くの州がカジノ賭博やオンラインポーカーの制限を維持しつつ、スポーツ賭博を合法化している。
 - **制限的：** ユタ州とハワイ州はほぼ全面的な賭博禁止を維持しており、カジノ、宝くじ、合法的スポーツ賭博のいずれもない。
@@ -106,6 +112,11 @@ Murphy v. NCAA（2018年）の後、米国における賭博規制は主に州�
 ### 主要判例
 
 **Murphy v. National Collegiate Athletic Association, 584 U.S. 453 (2018)：** 最高裁判所はサミュエル・アリート判事の執筆による6対3の判決で、PASPAが合衆国憲法修正第10条の反命令法理に基づき違憲であると判断した。裁判所は、PASPAがスポーツ賭博の認可を禁止することにより、「州議会が何をし、何をしてはならないかを不当に命令した」と判示した。アリート判事は次のように述べた。「連邦議会はスポーツ賭博を直接規制できるが、そうしない場合、各州は自ら行動する自由がある。」この判決は州レベルの合法化の波を引き起こし、アメリカのスポーツ賭博の状況を一変させた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Murphy v. NCAA（2018年）で州のスポーツ賭博を禁じる連邦法を違憲とした合衆国最高裁判所。" loading="lazy" />
+<figcaption>Murphy v. NCAA（2018年）で州のスポーツ賭博を禁じる連邦法を違憲とした合衆国最高裁判所。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **United States v. Cohen, 260 F.3d 68 (2d Cir. 2001)：** アンティグアに拠点を置くWorld Sports Exchangeの創設者ジェイ・コーエンは、インターネットを介して米国の顧客からスポーツ賭博を受け付けたとしてワイヤー法に基づき有罪判決を受けた。第二巡回区控訴裁判所は有罪判決と21か月の実刑を支持し、ワイヤー法がオフショアに本拠を置くものであってもインターネットベースの賭博事業に適用されるという重要な先例を確立した。
 
@@ -118,6 +129,11 @@ Murphy v. NCAA（2018年）の後、米国における賭博規制は主に州�
 ### 法的枠組み
 
 ドイツは連邦刑法と州間協定規制の組み合わせを通じて賭博を規制している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Baden_Baden_-_Kurhaus_Casino.jpg/1280px-Baden_Baden_-_Kurhaus_Casino.jpg" alt="ドイツの公認カジノ（Spielbank）の一つ、バーデン＝バーデンのクアハウス・カジノ。" loading="lazy" />
+<figcaption>ドイツの公認カジノ（Spielbank）の一つ、バーデン＝バーデンのクアハウス・カジノ。<span class="credit">Txllxt TxllxT, <a href="https://commons.wikimedia.org/wiki/File:Baden_Baden_-_Kurhaus_Casino.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **2021年賭博州間協定（Glücksspielstaatsvertrag 2021, GlüStV 2021）：** 2021年7月1日に発効した賭博州間協定は、ドイツの16連邦州すべてにおける陸上およびオンラインの両方のあらゆる形態の賭博を規律する中心的な規制手段である。より厳格な2012年の協定に代わるものであり、初めてオンラインカジノ、オンラインポーカー、バーチャルスロットマシンの免許制度を導入する一方、免許事業者を通じた宝くじおよびスポーツ賭博に関する国家独占を維持している。
 - **StGB第284条（違法賭博の主催）：** 公的免許なしに公の賭博を主催、運営、管理、または仲介することを犯罪としている。
@@ -172,6 +188,11 @@ GlüStV 2021に基づき、規制要件の違反1件につき最大50万ユー�
 ### CJEU主要判例法
 
 CJEUは賭博規制に関して20件以上の判決を下し、サービスの自由移動の原則と加盟国の裁量との均衡を図る判例法体系を確立している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Schindler事件やGambelli事件などでEUの賭博法を形づくったルクセンブルクの欧州連合司法裁判所。" loading="lazy" />
+<figcaption>Schindler事件やGambelli事件などでEUの賭博法を形づくったルクセンブルクの欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Her Majesty's Customs and Excise v Schindler, Case C-275/92 (1994)：** EU賭博法における基盤的判例である。ドイツの宝くじ事業者が英国税関による英国市民向け宝くじ広告の押収に異議を申し立てた。裁判所は、宝くじが条約に基づくサービス提供の自由の範囲に含まれる経済活動を構成すると判示したが、加盟国は消費者保護、犯罪防止、公衆道徳の維持を理由として賭博サービスを制限し得るとした。裁判所は、その道徳的、宗教的、文化的側面、犯罪や詐欺のリスク、個人的および社会的悪影響の可能性を考慮した、賭博の「独特の性質」を認定した。
 

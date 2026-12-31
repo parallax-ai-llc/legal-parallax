@@ -4,7 +4,8 @@ name: "医疗卫生体系：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "卫生法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg"
+imageCredit: "Stefan Schäfer, Lich, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Universal_health_care"
 lastUpdated: "2026-03-17"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-17"
 
 2016年，国务院发布《关于整合城乡居民基本医疗保险制度的意见》（国发[2016]3号），指导将NRCMS和URBMI合并为城乡居民基本医疗保险（URRBMI）。这一整合于2019年基本完成，消除了城乡覆盖差距并统一了待遇标准。2023年URRBMI人均政府补贴达到640元人民币。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/OPD_Hall%2CXianyue_Hospital.jpg/1280px-OPD_Hall%2CXianyue_Hospital.jpg" alt="中国厦门仙岳医院门诊大厅。" loading="lazy" />
+<figcaption>中国厦门仙岳医院门诊大厅。<span class="credit">HualinXMN, <a href="https://commons.wikimedia.org/wiki/File:OPD_Hall,Xianyue_Hospital.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 国家医疗保障局（NHSA）
 
 2018年国务院机构改革创建了国家医疗保障局（国家医保局），为国务院直属的副部级机构。NHSA整合了此前分散于人力资源和社会保障部、国家卫生健康委员会、国家发展改革委员会和民政部的职能。NHSA管理基本医保基金、协商药品价格（通过集中带量采购实现大幅降价）、管理国家医保药品目录（NRDL），并监管面向低收入人群的医疗救助项目。
@@ -70,6 +76,11 @@ lastUpdated: "2026-03-17"
 - **Consumer Education and Research Centre v. Union of India (1995 AIR SC 922)：** 法院认定健康和医疗保健权是第21条结合国策指导原则第39条(e)项、第41条和第43条所规定的基本权利。
 
 - **Mohd. Ahmed (Minor) v. Union of India (2014 (3) SCALE 651)：** 重申了国家为所有公民、特别是儿童提供医疗卫生设施的义务。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/AIIMS_central_lawn.jpg" alt="印度旗舰公立医院——新德里全印度医学科学研究所（AIIMS）。" loading="lazy" />
+<figcaption>印度旗舰公立医院——新德里全印度医学科学研究所（AIIMS）。<span class="credit">Dr.saptarshi, <a href="https://commons.wikimedia.org/wiki/File:AIIMS_central_lawn.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 阿尤什曼·巴拉特总理人民健康保障计划（AB-PMJAY）
 
@@ -107,6 +118,11 @@ AB-PMJAY于2018年9月23日由纳伦德拉·莫迪总理启动，是全球最大
 
 - **Madala Mapasa Mankayi v. AngloGold Ashanti Ltd (2011 (3) SA 237 (CC))：** 法院允许矿工对雇主提起矽肺病索赔，为大规模集体诉讼打开了大门（2018年Tshiamiso信托基金对受影响金矿工人约50亿兰特的和解）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Constitutional_Court%2C_Constitution_Hill%2C_Johannesburg10.jpg" alt="在 Treatment Action Campaign（2002年）案中命令国家提供艾滋病药物的南非宪法法院内部。" loading="lazy" />
+<figcaption>在 Treatment Action Campaign（2002年）案中命令国家提供艾滋病药物的南非宪法法院内部。<span class="credit">Olaniyan Olushola, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court,_Constitution_Hill,_Johannesburg10.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 南非《国家健康保险法》（2024年）
 
 西里尔·拉马福萨总统于2024年5月15日签署了《国家健康保险法》（2024年第20号法），建立了单一支付者、单一购买者全民医疗卫生体系的法律框架。主要条款包括：
@@ -137,6 +153,11 @@ AB-PMJAY于2018年9月23日由纳伦德拉·莫迪总理启动，是全球最大
 
 第197至200条建立了统一卫生体系（Sistema Unico de Saude，SUS），围绕三项原则组织：普遍性（universalidade）、全面性（integralidade）和公平性（equidade）。《卫生组织法》（1990年9月19日第8.080号法律）和《社会参与法》（1990年12月28日第8.142号法律）落实了宪法框架，建立了三级分权管理（联邦、州、市）、通过卫生委员会（conselhos de saude）实现社会参与，以及通过社会保障预算筹资。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Hospital_das_Cl%C3%ADnicas_%2828728717957%29.jpg/1280px-Hospital_das_Cl%C3%ADnicas_%2828728717957%29.jpg" alt="巴西统一医疗体系（SUS）的大型公立教学医院——圣保罗临床医院。" loading="lazy" />
+<figcaption>巴西统一医疗体系（SUS）的大型公立教学医院——圣保罗临床医院。<span class="credit">Governo do Estado de São Paulo, <a href="https://commons.wikimedia.org/wiki/File:Hospital_das_Cl%C3%ADnicas_(28728717957).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 医疗卫生司法化（Judicializacao da Saude）
 
 巴西经历了世界上最广泛的卫生权司法化。巴西法院每年接收数十万件卫生相关诉讼，个人诉讼当事人寻求司法令（tutela antecipada）强制国家提供未纳入SUS规程的特定药物、治疗或手术。联邦最高法院（Supremo Tribunal Federal，STF）在若干里程碑判决中处理了这一现象：
@@ -163,6 +184,11 @@ AB-PMJAY于2018年9月23日由纳伦德拉·莫迪总理启动，是全球最大
 
 JKN通过三类参保人运作：(1) Penerima Bantuan Iuran（PBI）——保费援助受益人，其缴费由政府支付（截至2024年覆盖约9680万贫困和近贫人口）；(2) Pekerja Penerima Upah（PPU）——工薪劳动者，保费由雇主和雇员分担；(3) Pekerja Bukan Penerima Upah（PBPU）——独立劳动者，自行缴纳保费。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Bpjs_kesehatan_office_soreang.jpg/1280px-Bpjs_kesehatan_office_soreang.jpg" alt="负责运营印尼国家健康保险（JKN）的BPJS Kesehatan西爪哇索雷昂办事处。" loading="lazy" />
+<figcaption>负责运营印尼国家健康保险（JKN）的BPJS Kesehatan西爪哇索雷昂办事处。<span class="credit">Ilham jayakesuma, <a href="https://commons.wikimedia.org/wiki/File:Bpjs_kesehatan_office_soreang.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 印度尼西亚宪法法院审查
 
 印度尼西亚宪法法院（Mahkamah Konstitusi，MK）在塑造JKN政策方面发挥了重要作用。在第7/PUU-XVIII/2020号决定中，MK审查了2019年第75号总统条例的合宪性，该条例将大多数参保类别的JKN保费提高了100%。虽然维持了政府调整保费的权力，但MK认定保费调整过程必须符合透明、参与和问责原则，并推翻了针对PBI参保人的保费上调，认为该上调对穷人构成不成比例的负担。
@@ -185,6 +211,11 @@ BPJS Kesehatan自成立以来面临长期赤字，截至2019年累计亏损超�
 PhilHealth（菲律宾健康保险公司），根据1995年第7875号共和国法（《国家健康保险法》）设立，作为实施机构。UHC法将保费费率从2.75%提高到2025年月收入5%的目标（第10条），贫困参保人的保费补贴通过烟草和酒精的特别消费税（2012年第10351号共和国法《特别消费税改革法》及2019年第11346号共和国法修正案）筹资。
 
 菲律宾最高法院通过若干机制处理卫生权问题，包括保护令状（Writ of Amparo，A.M. No. 07-9-12-SC，2007年）用于生命和安全威胁，环境保护令状（Writ of Kalikasan，A.M. No. 09-6-8-SC，2010年）用于环境卫生。在Pharmaceutical and Health Care Association of the Philippines v. Duque (2007, G.R. No. 173034)案中，最高法院维持了实施《国际母乳代用品销售守则》的第51号行政令的效力，确认了国家监管卫生相关商业行为的权力。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/PhilHealth_branch_at_Parkmall_%282026-01-05%29.jpg/1280px-PhilHealth_branch_at_Parkmall_%282026-01-05%29.jpg" alt="宿务曼达韦市的菲律宾健康保险公司（PhilHealth）分支机构。" loading="lazy" />
+<figcaption>宿务曼达韦市的菲律宾健康保险公司（PhilHealth）分支机构。<span class="credit">Wide Awake!, <a href="https://commons.wikimedia.org/wiki/File:PhilHealth_branch_at_Parkmall_(2026-01-05).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

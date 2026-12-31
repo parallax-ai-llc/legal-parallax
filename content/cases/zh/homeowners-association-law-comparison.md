@@ -4,7 +4,8 @@ name: "业主委员会：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["物权法", "住房法", "社区治理"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/32/Jamsil_Apartment_Complex_Phase_5_%285460805782%29.jpg"
+imageCredit: "InSapphoWeTrust from Los Angeles, California, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Jamsil_Apartment_Complex_Phase_5_(5460805782).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Homeowner_association"
 lastUpdated: "2026-03-11"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-11"
 **住户代表会议（입주자대표회의）：**该会议由小区内各栋或各区域选出的代表（동별 대표자）组成。会议行使重要权力，包括选聘和监督管理公司、批准年度管理预算和费用结构、监督长期维修储备基金、制定社区规约（관리규약），以及代表住户与管理公司和外部方面交涉。
 
 **管理公司（관리사무소/위탁관리업체）：**300户以上的小区必须由持照专业管理公司（위탁관리）管理或通过配备合格人员的自我管理（자치관리）方式管理。管理公司负责日常运营，包括维护、清洁、安保、停车管理和财务行政。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Wide_view_of_Nowon-gu_Apartment_buildings.jpg/1280px-Wide_view_of_Nowon-gu_Apartment_buildings.jpg" alt="由业主代表会议管理的首尔芦原区公寓小区群。" loading="lazy" />
+<figcaption>由业主代表会议管理的首尔芦原区公寓小区群。<span class="credit">Ox1997cow, <a href="https://commons.wikimedia.org/wiki/File:Wide_view_of_Nowon-gu_Apartment_buildings.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 财务管理
 
@@ -95,6 +101,11 @@ HOA通过常规分摊（月费或年费）和针对特殊支出的特别分摊�
 
 2021年6月24日，佛罗里达州瑟夫赛德的Champlain Towers South倒塌，造成98人死亡，暴露了公寓结构维护和储备基金方面的严重失误。这一悲剧促使佛罗里达州颁布了SB 4-D (2022)及后续立法，要求对30年或以上的公寓建筑（沿海地区25年）进行强制结构检查，对结构部件进行强制储备资金积累（取消了之前业主投票放弃储备的能力），以及进行里程碑式检查并公开报告结果。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Champlain_Towers_South_%28Surfside%2C_Miami%2C_FL%29.jpg" alt="2021年6月部分坍塌前的佛罗里达州瑟夫赛德尚普兰南塔公寓。" loading="lazy" />
+<figcaption>2021年6月部分坍塌前的佛罗里达州瑟夫赛德尚普兰南塔公寓。<span class="credit">Mapillary user Microsoft, <a href="https://commons.wikimedia.org/wiki/File:Champlain_Towers_South_(Surfside,_Miami,_FL).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -112,6 +123,11 @@ WEMoG引入的主要变化：
 **增强的管理权限：**管理人（Verwalter）获得了管理公共财产和对外代表共同体的扩大权力（WEG第9b条）。管理人可以在不经业主具体授权的情况下采取日常管理措施。
 
 **翻新和现代化：**改革大幅放宽了翻新和现代化措施的决策规则。简单多数决议（einfache Mehrheitsbeschlüsse）现已足以通过大多数翻新和现代化措施，包括节能建筑升级、安装电动汽车充电站、无障碍改造以及光纤宽带接入。此前，许多此类措施需要特别多数甚至全体一致同意。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="联邦议院在柏林国会大厦通过了2020年住宅所有权法改革（WEMoG）。" loading="lazy" />
+<figcaption>联邦议院在柏林国会大厦通过了2020年住宅所有权法改革（WEMoG）。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 治理结构
 
@@ -138,6 +154,11 @@ WEG争议由物业所在地的Amtsgericht（地方法院）审理（WEG第43条�
 **《可再生能源指令》(EU) 2018/2001：**该指令促进在建筑物（包括多单元住宅建筑）中安装可再生能源系统。这对HOA和公寓治理产生了影响，因为在公共财产上安装太阳能板或其他可再生能源系统通常需要集体批准。
 
 **电动汽车基础设施：**2014/94/EU号指令关于替代燃料基础设施和(EU) 2023/1804号法规要求部署电动汽车充电基础设施，包括在住宅建筑中。德国的WEG改革专门解决了这一问题，允许个别业主要求在公共停车区安装充电站。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Berlaymont.jpg" alt="欧盟委员会总部所在的布鲁塞尔贝尔莱蒙大楼。" loading="lazy" />
+<figcaption>欧盟委员会总部所在的布鲁塞尔贝尔莱蒙大楼。<span class="credit">Stern, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 欧洲人权公约与社区协会权利
 

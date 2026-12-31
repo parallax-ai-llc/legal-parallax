@@ -4,7 +4,8 @@ name: "알고리즘 책임: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["기술법", "시민권", "AI 거버넌스"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Code_on_computer_monitor_%28Unsplash%29.jpg/1280px-Code_on_computer_monitor_%28Unsplash%29.jpg"
+imageCredit: "Markus Spiske markusspiske, <a href=\"https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Algorithmic_accountability"
 lastUpdated: "2026-03-11"
@@ -52,6 +53,11 @@ lastUpdated: "2026-03-11"
 
 미국은 포괄적인 연방 알고리즘 책임법이 없으나, 기존 시민권법, 분야별 규제, 신흥 주·지방 법률의 조합을 통해 알고리즘 공정성을 다룬다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/New_York_City_Hall.jpg/1280px-New_York_City_Hall.jpg" alt="뉴욕 시청. 뉴욕시 지방법 제144호는 자동화된 채용 결정 도구에 편향 감사를 의무화한다." loading="lazy" />
+<figcaption>뉴욕 시청. 뉴욕시 지방법 제144호는 자동화된 채용 결정 도구에 편향 감사를 의무화한다.<span class="credit">Momos, <a href="https://commons.wikimedia.org/wiki/File:New_York_City_Hall.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **알고리즘에 적용되는 기존 연방법:**
 
 | 법률 | 알고리즘 적용 |
@@ -78,6 +84,11 @@ lastUpdated: "2026-03-11"
 
 독일의 알고리즘 책임 체계는 주로 EU AI법에 의해 형성되며 국내 차별금지법과 데이터보호법으로 보완된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/68/Walter-Richters_Schiersteiner-Bilderbogen_SCHUFA.jpg" alt="비스바덴의 SCHUFA 본사. 2023년 유럽사법재판소는 이 회사의 자동 신용평점이 GDPR 제22조의 결정에 해당할 수 있다고 판단했다." loading="lazy" />
+<figcaption>비스바덴의 SCHUFA 본사. 2023년 유럽사법재판소는 이 회사의 자동 신용평점이 GDPR 제22조의 결정에 해당할 수 있다고 판단했다.<span class="credit">Walter Richters, <a href="https://commons.wikimedia.org/wiki/File:Walter-Richters_Schiersteiner-Bilderbogen_SCHUFA.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **EU AI법 시행:** 직접 적용 가능한 EU 규정으로서 AI법은 국내 전환이 필요하지 않으나 국가 관할 당국과 시장감시 메커니즘의 지정이 필요하다. 독일은 연방네트워크청(Bundesnetzagentur)을 주요 시장감시 당국으로 하여 AI 감독 인프라를 구축하고 있으며, 분야별 당국(금융서비스의 BaFin, 의료기기의 연방의약품연구소 등)이 해당 분야에서 감독을 유지한다.
 
 **일반평등대우법(AGG):** 고용, 교육, 사회보호, 재화 및 서비스 공급에서 인종, 민족, 성별, 종교, 장애, 연령, 성적 지향에 기반한 차별을 금지한다. 법원은 인간의 차별적 의도가 없더라도 알고리즘 차별이 AGG를 위반한다고 인정하며, 과정이 아닌 차별적 결과에 초점을 맞춘다.
@@ -103,6 +114,11 @@ AI법은 세계에서 가장 포괄적인 의무적 알고리즘 책임 체계�
 - **최소 위험:** 기타 모든 AI 시스템; 자발적 행동강령 장려.
 
 **기본권 영향평가 (제27조):** 공공기관이거나 공공서비스를 제공하는 민간기업인 고위험 AI 시스템 배포자는 배포 전에 평등, 비차별, 프라이버시 및 기타 기본권에 대한 위험을 평가하는 기본권 영향평가를 실시해야 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크에 있는 유럽연합 사법재판소." loading="lazy" />
+<figcaption>룩셈부르크에 있는 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **사후시장 모니터링 (제72조):** 고위험 AI 시스템 공급자는 준수를 지속적으로 평가하고 배포 후 발생하는 위험을 식별하기 위한 사후시장 모니터링 시스템을 수립해야 한다.
 

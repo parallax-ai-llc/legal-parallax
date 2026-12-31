@@ -4,7 +4,8 @@ name: "新闻自由：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["宪法", "媒体法", "言论自由"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Double_Octuple_Newspaper_Press.jpg/1280px-Double_Octuple_Newspaper_Press.jpg"
+imageCredit: "Sue Clark, <a href=\"https://commons.wikimedia.org/wiki/File:Double_Octuple_Newspaper_Press.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_the_press"
 lastUpdated: "2026-03-11"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-11"
 
 韩国的刑事诽谤制度构成对新闻自由最重大的法律威胁。《刑法》（형법）第307条将通过公开主张事实进行诽谤列为犯罪，对真实陈述可处2年以下有期徒刑，对虚假陈述可处5年以下有期徒刑。第309条对通过出版物进行的诽谤规定了加重刑罚，对真实陈述可处3年以下有期徒刑，对虚假陈述可处7年以下有期徒刑。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="位于首尔的韩国宪法法院大楼" loading="lazy" />
+<figcaption>位于首尔的韩国宪法法院大楼<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 韩国大法院（대법원）形成了"公共利益"抗辩，据此如果陈述涉及公共利益事项且行为人有合理理由相信陈述属实，则诽谤不受处罚。但举证责任由被告承担，对记者造成了不对称的压力。
 
 ### 近期发展
@@ -56,6 +62,11 @@ lastUpdated: "2026-03-11"
 
 **Nebraska Press Association v. Stuart, 427 U.S. 539 (1976)：** 法院推翻了禁止新闻报道刑事案件的禁言令，认定对言论的事先限制是"对第一修正案权利最严重且最不可容忍的侵犯"，推定违宪。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Affidavit_signed_by_Robert_Smith_in_the_Pentagon_Papers_Case.jpg/1280px-Affidavit_signed_by_Robert_Smith_in_the_Pentagon_Papers_Case.jpg" alt="五角大楼文件案(纽约时报公司诉美国，1971年)中提交的宣誓书" loading="lazy" />
+<figcaption>五角大楼文件案(纽约时报公司诉美国，1971年)中提交的宣誓书<span class="credit">RHDavis720, <a href="https://commons.wikimedia.org/wiki/File:Affidavit_signed_by_Robert_Smith_in_the_Pentagon_Papers_Case.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 消息来源保护
 
 最高法院在Branzburg v. Hayes, 408 U.S. 665 (1972)案中以5比4裁定记者没有拒绝在大陪审团前作证的第一修正案特权。然而鲍威尔大法官的协同意见提出了一个衡量标准，被下级法院所采用。截至2026年，49个州和华盛顿特区已制定了为记者提供不同程度消息来源保护的盾牌法，但不存在联邦盾牌法。《新闻法案》（PRESS Act）已在国会提出但尚未制定。
@@ -73,6 +84,11 @@ lastUpdated: "2026-03-11"
 ### Spiegel判决（BVerfGE 20, 162 (1966)）
 
 联邦宪法法院的Spiegel判决是德国新闻自由的基础性裁判。1962年，《明镜》周刊编辑部被搜查，其编辑鲁道夫·奥格斯坦因在一篇关于北约防务计划的文章被政府指控包含国家机密后遭逮捕。法院认定自由新闻在民主国家中发挥着不可或缺的功能，对新闻自由的限制必须严格裁剪和严格遵守比例原则。该判决确立了新闻自由作为民主治理结构要素的制度保障（institutionelle Garantie）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Spiegel_Building_Hamburg_1.jpg" alt="汉堡的原《明镜》周刊大楼；1962年明镜事件促成了1966年联邦宪法法院的明镜判决" loading="lazy" />
+<figcaption>汉堡的原《明镜》周刊大楼；1962年明镜事件促成了1966年联邦宪法法院的明镜判决<span class="credit">SKopp, <a href="https://commons.wikimedia.org/wiki/File:Spiegel_Building_Hamburg_1.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 消息来源保护（Zeugnisverweigerungsrecht）
 
@@ -99,6 +115,11 @@ lastUpdated: "2026-03-11"
 **Magyar Helsinki Bizottság v. Hungary（申诉号18030/11，大审判庭，2016年）：** 大审判庭承认第10条下的国家持有信息获取权，认定拒绝提供非政府组织为促进公共辩论目的而请求的信息可能构成对第10条权利的干涉。
 
 **Sedletska v. Ukraine（申诉号42634/18，2021年）：** 法院认定乌克兰法院授权检察官获取记者电话记录以识别消息来源的命令违反第10条，重申了消息来源保护的本质重要性。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院大楼<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧盟《媒体自由法》
 

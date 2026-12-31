@@ -4,7 +4,8 @@ name: "証人保護：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑事手続", "公共安全", "組織犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f2/Badge-silver.jpg"
+imageCredit: "USMS Publishing &amp; Multimedia Services, <a href=\"https://commons.wikimedia.org/wiki/File:Badge-silver.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Witness_protection"
 lastUpdated: "2026-03-11"
@@ -139,6 +140,11 @@ WITSECに加えて、複数の州が独自の証人保護プログラムを運�
 - 財政支援および就業支援
 - 心理的支援
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/BKA-Wiesbaden-aeppelallee.JPG/1280px-BKA-Wiesbaden-aeppelallee.JPG" alt="ヴィースバーデンのドイツ連邦刑事庁(BKA)" loading="lazy" />
+<figcaption>ヴィースバーデンの連邦刑事庁(BKA)。ドイツの証人保護はBKAと各州警察の証人保護部門が担う。<span class="credit">Wo st 01, <a href="https://commons.wikimedia.org/wiki/File:BKA-Wiesbaden-aeppelallee.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### StPOにおける手続的保護
 
 **StPO第68条第2項：** 証人またはその他の者に対する危険のおそれがある場合に、証人が居住地住所の代わりに勤務先住所を提供することを許可する。
@@ -165,6 +171,11 @@ ECHRは第2条および第3条に基づく証人を保護する国家の義務�
 
 **Schatschaschwili v. Germany [GC], Application No. 9154/10, Judgment of December 15, 2015：** 大法廷はAl-Khawajaテストをさらに精緻化し、証言が唯一のまたは決定的な証拠を構成する場合であっても、全体的な公正性を確保するための十分な対抗的均衡要素がある場合には、許容が第6条に違反しない可能性があることを明確にした。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>証人の保護と第6条に基づく被告人の証人尋問権との均衡を判断する欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 欧州評議会勧告CM/Rec(2005)9
 
 証人及び司法協力者の保護に関するこの勧告は包括的な基準を確立している：
@@ -181,6 +192,11 @@ ECHRは第2条および第3条に基づく証人を保護する国家の義務�
 ### Europolおよび国境を越えた協力
 
 Europolはその証人保護ネットワークを通じて国境を越えた証人保護協力を促進しており、国内の証人保護プログラム間の調整およびベストプラクティスの共有を可能にしている。国境を越えた保護は、脅威が複数の法域から発生し得る組織犯罪の事件において特に重要である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg" alt="ハーグのユーロポール本部" loading="lazy" />
+<figcaption>各国の証人保護プログラムの国境を越えた連携を調整する証人保護ネットワークを運営するハーグのユーロポール。<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_931.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

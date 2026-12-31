@@ -4,7 +4,8 @@ name: "Subsidios Agrícolas: Análisis Jurídico Comparado Interjurisdiccional"
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Derecho Agrícola", "Derecho Comercial", "Política Económica"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Rice_Paddy_in_Ganghwa_Island_2.jpg/1280px-Rice_Paddy_in_Ganghwa_Island_2.jpg"
+imageCredit: "Nt, <a href=\"https://commons.wikimedia.org/wiki/File:Rice_Paddy_in_Ganghwa_Island_2.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Agricultural_subsidy"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ Corea del Sur ha sido tanto demandante como demandada en disputas agrícolas de 
 - **Agriculture Risk Coverage (ARC):** Pagos basados en ingresos cuando los ingresos del condado o individuales caen por debajo de un punto de referencia, proporcionando cobertura de pérdidas poco profundas por encima de los deducibles del seguro de cosechas
 
 **Seguro Federal de Cosechas:** La Federal Crop Insurance Corporation (FCIC), administrada por la USDA Risk Management Agency, administra un programa de seguro de cosechas subsidiado que cubre más de 300 millones de acres anualmente. El gobierno federal subsidia aproximadamente el 62% de las primas de seguro de cosechas, costando a los contribuyentes aproximadamente 10-12.000 millones de dólares anuales.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Iowa_harvest_2009.jpg/1280px-Iowa_harvest_2009.jpg" alt="Cosecha de maíz en Iowa; los programas de productos básicos y el seguro de cosechas de la Farm Bill apoyan a los agricultores estadounidenses." loading="lazy" />
+<figcaption>Cosecha de maíz en Iowa; los programas de productos básicos y el seguro de cosechas de la Farm Bill apoyan a los agricultores estadounidenses.<span class="credit">Bill Whittaker, <a href="https://commons.wikimedia.org/wiki/File:Iowa_harvest_2009.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Programas de Conservación:**
 - **Conservation Reserve Program (CRP):** Paga a los agricultores pagos de alquiler anuales para retirar tierras de cultivo ambientalmente sensibles durante 10-15 años
@@ -144,7 +150,17 @@ El Acuerdo sobre Agricultura de la OMC clasifica el apoyo interno en tres catego
 - Subsidios al algodón (la demanda de las cuatro naciones africanas del "Cotton Four")
 - Productos especiales para países en desarrollo (exenciones de seguridad alimentaria)
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="El edificio Berlaymont en Bruselas, sede de la Comisión Europea." loading="lazy" />
+<figcaption>El edificio Berlaymont en Bruselas, sede de la Comisión Europea.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 Las negociaciones han estado efectivamente estancadas desde el colapso ministerial de 2008, aunque se ha logrado progreso incremental en conferencias ministeriales posteriores (Bali 2013: acuerdo sobre almacenamiento público para seguridad alimentaria; Nairobi 2015: eliminación de subsidios a la exportación).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Cwr_lake_facade2.jpg" alt="El Centro William Rappard de Ginebra, sede de la Organización Mundial del Comercio." loading="lazy" />
+<figcaption>El Centro William Rappard de Ginebra, sede de la Organización Mundial del Comercio.<span class="credit">E. Murray, <a href="https://commons.wikimedia.org/wiki/File:Cwr_lake_facade2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Comercio Agrícola Exterior de la UE
 

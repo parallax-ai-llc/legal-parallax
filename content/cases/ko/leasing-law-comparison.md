@@ -4,7 +4,8 @@ name: "리스법: 다국적 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "상업금융법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lease"
 lastUpdated: "2026-03-16"
@@ -206,6 +207,11 @@ lastUpdated: "2026-03-16"
 - 리스이용자가 유지보수, 수리 및 보험을 책임짐
 - 리스제공자의 하자담보 의무(Gewährleistung)는 통상 리스이용자에게 양도되며, 리스이용자는 공급자에 대해 직접 하자담보 청구를 행사할 수 있음(Abwälzung der Gewährleistungsansprüche)
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="독일 금융리스 법리를 형성한 제8민사부가 있는 카를스루에의 연방대법원(BGH)" loading="lazy" />
+<figcaption>독일 금융리스 법리를 형성한 제8민사부가 있는 카를스루에의 연방대법원(BGH).<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **BGH, 2010년 12월 15일 (VIII ZR 86/10):** 법원은 리스제공자의 공급자에 대한 하자담보 청구권을 리스이용자에게 양도하는 구조(Abtretungskonstruktion)가 금융리스의 허용되고 표준적인 특징임을 확인하되, 리스이용자가 공급자에 대한 실효적 구제수단을 확보하여야 한다고 하였다.
 
 ### 소비자 리스 보호
@@ -292,6 +298,11 @@ lastUpdated: "2026-03-16"
 ### ECHR 판례법
 
 **제1의정서 제1조 (재산의 보호):** 리스 이익 -- 리스자산에 대한 리스제공자의 재산적 이익과 자산의 사용·수익에 대한 리스이용자의 계약상 권리 모두 -- 는 협약이 보호하는 "소유물"에 해당한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Hutten-Czapska v. Poland (사건번호 35014/97, ECtHR 대재판부 판결, 2006년 6월 19일):** 대재판부는 폴란드의 임대료 통제 법률이 제1의정서 제1조의 체계적 위반에 해당한다고 판단하였다. 법원은 국가가 공익을 위해 임대차 관계를 규제함에 있어 광범위한 재량의 여지를 가지지만, 부과된 제한은 공익과 임대인의 재산권 보호 사이에 공정한 균형을 유지하여야 한다고 판시하였다.
 

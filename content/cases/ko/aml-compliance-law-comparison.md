@@ -4,7 +4,8 @@ name: "자금세탁방지 준법: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["은행법", "형법", "금융규제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/United_States_Treasury_building_2023.jpg/1280px-United_States_Treasury_building_2023.jpg"
+imageCredit: "Wisneyykarin, <a href=\"https://commons.wikimedia.org/wiki/File:United_States_Treasury_building_2023.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Money_laundering"
 lastUpdated: "2026-03-11"
@@ -81,7 +82,17 @@ lastUpdated: "2026-03-11"
 
 독일의 AML 의무는 주로 EU 제4차 자금세탁방지 지침(Directive (EU) 2015/849)을 전환하기 위해 2017년 포괄적으로 개정되고 제5차 지침(Directive (EU) 2018/843)을 위해 2020년 개정된 자금세탁방지법(GwG)에 성문화되어 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg/1280px-Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg" alt="뮌헨 인근 아슈하임의 옛 와이어카드 본사. 2020년 이 회사의 붕괴는 독일 금융감독의 허점을 드러냈다." loading="lazy" />
+<figcaption>뮌헨 인근 아슈하임의 옛 와이어카드 본사. 2020년 이 회사의 붕괴는 독일 금융감독의 허점을 드러냈다.<span class="credit">Leo Molatore, <a href="https://commons.wikimedia.org/wiki/File:Wirecard_headquarters%2C_Aschheim_(49556187461).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **형사 책임 -- StGB § 261 (자금세탁):** 2021년 개혁(2021년 3월 시행)으로 전제범죄가 폐쇄적 목록에서 추출되어야 한다는 요건을 제거하여 범죄를 근본적으로 확대하였다. 모든 범죄가 잠재적 전제범죄가 된다(Allkriminalitaetsansatz). 가중 사안의 최고형: 10년 징역.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Bafin_Frankfurt.jpg/1280px-Bafin_Frankfurt.jpg" alt="프랑크푸르트암마인의 독일 연방금융감독청(BaFin)." loading="lazy" />
+<figcaption>프랑크푸르트암마인의 독일 연방금융감독청(BaFin).<span class="credit">Asdrubal, <a href="https://commons.wikimedia.org/wiki/File:Bafin_Frankfurt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 투명성등록부
 
@@ -94,6 +105,11 @@ lastUpdated: "2026-03-11"
 EU의 변혁적 2024년 AML 패키지는 지침 기반 조화에서 직접 적용 가능한 규정과 중앙집중적 감독으로의 패러다임 전환을 나타낸다:
 
 **Regulation (EU) 2024/1624 (AMLR):** 모든 회원국에 직접 적용되는 단일 규칙서로, EU 전역 현금 결제 한도 €10,000(제59조), 최대 25% 실소유자 기준의 조화된 CDD 규칙(제16-29조), 암호자산서비스제공자(CASP)의 포괄적 적용을 포함한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="브뤼셀에 있는 유럽연합 집행위원회 본부 베를레몽 빌딩." loading="lazy" />
+<figcaption>브뤼셀에 있는 유럽연합 집행위원회 본부 베를레몽 빌딩.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Regulation (EU) 2024/1620 (AMLA):** 독일 프랑크푸르트에 본부를 둔 자금세탁방지기관을 설립한다. AMLA는 최고 위험 국경 간 의무 대상 기관(초기 최대 40개 선정 기관)을 직접 감독하고, 국가 FIU를 조정하며, 규제 기술 기준을 개발한다.
 

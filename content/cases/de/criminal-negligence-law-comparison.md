@@ -4,7 +4,8 @@ name: "Strafrechtliche Fahrlässigkeit: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Strafrecht", "Deliktsrecht", "Arbeitssicherheit"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg"
+imageCredit: "Gerd Eichmann, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Criminal_negligence"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ Südkoreas Strafgesetzbuch etabliert einen gestuften Rahmen für strafrechtliche
 
 Das Konzept der "beruflichen" (업무상) Fahrlässigkeit erweitert die Haftung auf Personen, die berufliche Tätigkeiten ausüben, die spezialisiertes Wissen oder Können erfordern. Der Oberste Gerichtshof hat den "Beruf" (업무) breit definiert:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Gebäude des Obersten Gerichtshofs Koreas in Seoul" loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas fasst die berufliche Fahrlässigkeit weit; in der Entscheidung 2014Do12789 (2015) zählte er die Anordnung der Evakuierung zur Sorgfaltspflicht eines Kapitäns.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Entscheidung des Obersten Gerichtshofs 85도2433 (1986):** Das Gericht entschied, dass "Beruf" jede Tätigkeit umfasst, die eine Person fortlaufend oder wiederholt aufgrund ihres sozialen Status ausübt, unabhängig davon, ob es sich um ihren Hauptberuf handelt.
 
 **Entscheidung des Obersten Gerichtshofs 2014도12789 (2015):** Im Nachgang zur Sewol-Katastrophe befasste sich das Gericht mit dem Umfang der beruflichen Fahrlässigkeit für Schiffskapitäne und entschied, dass die Sorgfaltspflicht des Kapitäns nicht nur die Navigation, sondern auch die Sicherheit der Passagiere umfasst, einschließlich der Pflicht, eine Evakuierung anzuordnen.
@@ -51,6 +57,11 @@ Das Konzept der "beruflichen" (업무상) Fahrlässigkeit erweitert die Haftung 
 ### Die Sewol-Fährkatastrophe (2014)
 
 Das Sinken der MV Sewol am 16. April 2014 wurde zum bedeutendsten Fall strafrechtlicher Fahrlässigkeit in der modernen koreanischen Geschichte:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e9/Ferry_Sewol_1.jpg" alt="Die Fähre Sewol im Hafen von Incheon im März 2014" loading="lazy" />
+<figcaption>Die Sewol im März 2014 in Incheon, wenige Wochen vor ihrem Kentern am 16. April 2014, dem bedeutendsten Fahrlässigkeitsfall der jüngeren koreanischen Geschichte.<span class="credit">jinjoo2713 ( Naver User), <a href="https://commons.wikimedia.org/wiki/File:Ferry_Sewol_1.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Sachverhalt:** Die 6.825 Tonnen schwere Fähre kenterte auf der Fahrt von Incheon nach Jeju Island und tötete 304 von 476 Passagieren, darunter 250 Schüler der Danwon High School in Ansan. Die Katastrophe wurde einer Kombination von Faktoren zugeschrieben: illegaler Überladung, unzureichendem Ballast, einer scharfen Wende in einer starken Strömung und katastrophalen Versagen bei der Notfallreaktion.
 
@@ -99,6 +110,11 @@ Das Recht der strafrechtlichen Fahrlässigkeit in den Bundesstaaten variiert erh
 
 **United States v. Park, 421 U.S. 658 (1975):** Der Supreme Court bestätigte die Verurteilung eines leitenden Angestellten wegen fahrlässiger Verstöße gegen den Federal Food, Drug, and Cosmetic Act unter der "Responsible Corporate Officer"-Doktrin und entschied, dass Personen, die die Befugnis haben, Regulierungsverstöße zu verhindern, für ihr Versäumnis dies zu tun strafrechtlich haftbar gemacht werden können.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>In United States v. Park (1975) bestätigte der U.S. Supreme Court die Verurteilung eines Unternehmensleiters nach der Responsible-Corporate-Officer-Doktrin.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **State v. Williams, 484 P.2d 1167 (Wash. App. 1971):** Ein viel diskutierter Fall, in dem Eltern wegen fahrlässiger Tötung verurteilt wurden, weil sie keine medizinische Behandlung für den infizierten Zahn ihres Kindes gesucht hatten, was zum Tod des Kindes führte. Das Gericht wandte einen einfachen Fahrlässigkeitsstandard nach Washingtoner Recht an.
 
 **People v. Hall, 999 P.2d 207 (Colo. 2000):** Der Colorado Supreme Court entschied, dass ein Skifahrer, der den Tod eines anderen Skifahrers durch rücksichtsloses Skifahren verursachte, wegen rücksichtsloser Tötung angeklagt werden konnte, und etablierte damit, dass Freizeitaktivitäten nicht von Standards strafrechtlicher Fahrlässigkeit ausgenommen sind.
@@ -146,6 +162,11 @@ Deutschland behandelt die Regulierungsfahrlässigkeit hauptsächlich durch das O
 ### Europäischer Gerichtshof für Menschenrechte
 
 Der EGMR behandelt strafrechtliche Fahrlässigkeit hauptsächlich durch die Doktrin der positiven Verpflichtungen nach Artikeln 2 (Recht auf Leben) und 8 (Achtung des Privatlebens):
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Nach Art. 2 verlangt der Straßburger Gerichtshof von den Staaten einen wirksamen strafrechtlichen Rahmen, auch für fahrlässig verursachte Todesfälle.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Artikel 2 -- Recht auf Leben:** Der Gerichtshof hat festgestellt, dass die Staaten einen wirksamen strafrechtlichen Rahmen aufrechterhalten müssen, um Straftaten gegen die Person, einschließlich fahrlässigem Verhalten mit Todesfolge, abzuschrecken.
 

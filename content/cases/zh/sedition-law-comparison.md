@@ -4,7 +4,8 @@ name: "煽动叛乱罪：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "国家安全", "言论自由"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Alien_and_Sedition_Acts_%281798%29.png/1280px-Alien_and_Sedition_Acts_%281798%29.png"
+imageCredit: "United States Federal Government, <a href=\"https://commons.wikimedia.org/wiki/File:Alien_and_Sedition_Acts_(1798).png\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sedition"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国通过两项主要立法工具处理煽动叛乱及相关犯罪：《刑法》（형법）和《国家安全法》（국가보안법）。两部法律存在显著重叠，但《国家安全法》通过将无需涉及任何使用或鼓吹武力的言论和结社行为定为犯罪，施加了更广泛的责任。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="位于首尔汝矣岛的韩国国会议事堂。2024年12月宣布紧急戒严时军队曾进入此处,这成为内乱罪起诉的背景。" loading="lazy" />
+<figcaption>位于首尔汝矣岛的韩国国会议事堂。2024年12月宣布紧急戒严时军队曾进入此处,这成为内乱罪起诉的背景。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **《刑法》——内乱犯罪（第87-90条）：**
 
@@ -77,7 +83,17 @@ lastUpdated: "2026-03-11"
 
 美国在煽动叛乱立法方面拥有漫长且充满争议的历史，其间多个时期政府利用煽动叛乱法律在被视为国家危机的时期压制政治异议。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/94/Eugene_Debs_speech_in_Canton.jpg" alt="1918年尤金·V·德布斯在俄亥俄州坎顿演讲,此次演讲使其依《间谍法》被定罪,并在Debs v. United States案(1919年)中获维持。" loading="lazy" />
+<figcaption>1918年尤金·V·德布斯在俄亥俄州坎顿演讲,此次演讲使其依《间谍法》被定罪,并在Debs v. United States案(1919年)中获维持。<span class="credit">James V. McCann, a U.S. Army soldier who attended the speech as an agent of the…, <a href="https://commons.wikimedia.org/wiki/File:Eugene_Debs_speech_in_Canton.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **《外国人和煽动叛乱法》（1798年）：**1798年的《煽动叛乱法》由联邦党控制的国会在与法国的准战争期间颁布，将发表针对政府或其官员的"虚假、诽谤性和恶意性文字"定为犯罪。该法被用于起诉批评约翰·亚当斯总统的报纸编辑。该法于1801年到期且从未续延，但对美国言论自由法学产生了深远影响。托马斯·杰斐逊就任后赦免了所有依据该法被定罪者。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/2021_storming_of_the_United_States_Capitol_DSC09254-2_%2850820534063%29_%28retouched%29.jpg/1280px-2021_storming_of_the_United_States_Capitol_DSC09254-2_%2850820534063%29_%28retouched%29.jpg" alt="2021年1月6日美国国会大厦遇袭事件,随后多人依18 U.S.C. § 2384被判煽动性阴谋罪。" loading="lazy" />
+<figcaption>2021年1月6日美国国会大厦遇袭事件,随后多人依18 U.S.C. § 2384被判煽动性阴谋罪。<span class="credit">Tyler Merbler from USA, <a href="https://commons.wikimedia.org/wiki/File:2021_storming_of_the_United_States_Capitol_DSC09254-2_(50820534063)_(retouched).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **1917年《间谍法》和1918年《煽动叛乱法》：**1918年《煽动叛乱法》修改了《间谍法》，将战时发表针对政府、宪法、军队或国旗的"不忠、亵渎、诽谤或辱骂性语言"定为犯罪。超过2000人被起诉，包括社会党领袖尤金·V·德布斯，他因一次反战演讲被判处十年监禁。最高法院在Debs v. United States, 249 U.S. 211 (1919)案中维持了该定罪。《煽动叛乱法》于1920年被废除。
 
@@ -133,6 +149,11 @@ lastUpdated: "2026-03-11"
 ### 宪法和法律框架
 
 德国处理与煽动叛乱相关的犯罪的方式反映了一种明确旨在防止颠覆民主的宪法秩序——即wehrhafte Demokratie（战斗性民主或防御性民主）的概念，这一概念载入《基本法》（Grundgesetz）。《基本法》第18条允许剥夺那些滥用言论自由、新闻自由、集会自由或结社自由来对抗自由民主基本秩序者的基本权利。第21条第2款允许联邦宪法法院取缔旨在破坏或废除自由民主基本秩序的政党。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="德国联邦议院所在地——柏林国会大厦。“帝国公民”团体在2022年的政变阴谋中计划冲击此处。" loading="lazy" />
+<figcaption>德国联邦议院所在地——柏林国会大厦。“帝国公民”团体在2022年的政变阴谋中计划冲击此处。<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 《刑法典》（StGB）通过多项条款处理与煽动叛乱相关的行为：
 
@@ -197,6 +218,11 @@ lastUpdated: "2026-03-11"
 ### 第17条——禁止滥用权利
 
 第17条规定，公约中任何规定均不得解释为暗示有权从事任何旨在破坏公约权利的活动或行为。法院援引第17条拒绝对从根本上破坏民主价值的言论给予第10条保护，包括否认大屠杀和煽动种族仇恨。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。Incal v. Turkey案(1998年)等第10条判决限制了对政治言论的追诉。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。Incal v. Turkey案(1998年)等第10条判决限制了对政治言论的追诉。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 里程碑式案例
 

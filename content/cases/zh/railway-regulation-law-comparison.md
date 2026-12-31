@@ -4,7 +4,8 @@ name: "铁路监管：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["交通运输法", "基础设施监管", "安全法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/KTX-Sancheon.jpg/1280px-KTX-Sancheon.jpg"
+imageCredit: "Minseong Kim, <a href=\"https://commons.wikimedia.org/wiki/File:KTX-Sancheon.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rail_transport"
 lastUpdated: "2026-03-11"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-11"
 
 KTX高速铁路系统于2004年4月1日开始运营，以最高305公里/小时的速度在约2小时15分钟内连接首尔和釜山。该系统使用基于法国TGV技术的列车（KTX-I）和国产列车（KTX-山川、KTX-Eum）。第二家高速运营商SR公司自2016年起在水西-平泽高速线路上运营SRT（超级快速列车），为韩国高速铁路引入了竞争。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Korail_KTX-Cheongryong%2C_Guro_%2820241103a%29_%2854220770284%29.jpg/1280px-Korail_KTX-Cheongryong%2C_Guro_%2820241103a%29_%2854220770284%29.jpg" alt="韩国铁道公社运营的KTX-青龙高速列车。" loading="lazy" />
+<figcaption>韩国铁道公社运营的KTX-青龙高速列车。<span class="credit">Takeshi Aida from Hong Kong, Hong Kong, <a href="https://commons.wikimedia.org/wiki/File:Korail_KTX-Cheongryong,_Guro_(20241103a)_(54220770284).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ### 安全监管
 
 航空铁道事故调查委员会（항공·철도사고조사위원회，ARAIB）对铁路事故进行独立调查。《铁道安全法》为铁路运营商确立了强制性安全管理体系、定期安全检查以及列车驾驶员认证要求。
@@ -67,6 +73,11 @@ KTX高速铁路系统于2004年4月1日开始运营，以最高305公里/小时�
 
 全国铁路客运公司（Amtrak）由1970年《铁路客运服务法》（Public Law 91-518）创建，运营着美国几乎所有的城际客运铁路服务。Amtrak是一家政府支持的公司，在约21,400英里的线路上运营。1997年《Amtrak改革与问责法》及后续授权法律规范其结构和资金。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/48/Acela_old_saybrook_ct_summer2011.jpg" alt="行驶在东北走廊上的美国国铁Acela列车。" loading="lazy" />
+<figcaption>行驶在东北走廊上的美国国铁Acela列车。<span class="credit">Michael Kurras (Shreder 9100 at English Wikipedia), <a href="https://commons.wikimedia.org/wiki/File:Acela_old_saybrook_ct_summer2011.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 《基础设施投资与就业法》（2021年）
 
 《基础设施投资与就业法》（IIJA，Public Law 117-58，2021年11月15日）为铁路投资提供了660亿美元——是Amtrak成立以来最大规模的联邦铁路投资。主要项目包括联邦-州城际客运铁路合作伙伴关系（360亿美元）、综合铁路基础设施和安全改善（CRISI）计划以及东北走廊资金。
@@ -74,6 +85,11 @@ KTX高速铁路系统于2004年4月1日开始运营，以最高305公里/小时�
 ### 积极列车控制
 
 PTC由2008年《铁路安全改进法》（Public Law 110-432）在加利福尼亚州查茨沃斯碰撞事故（25人死亡）后强制实施，是一种旨在防止列车相撞、超速脱轨和未经授权进入工作区域的自动化系统。经过多次延期后，所有强制线路于2020年12月实现了完整的PTC部署。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/PTC%2C_Metrolink_891%2C_ARTIC%2C_night.jpg/1280px-PTC%2C_Metrolink_891%2C_ARTIC%2C_night.jpg" alt="装有列车主动控制系统（PTC）的Metrolink机车。" loading="lazy" />
+<figcaption>装有列车主动控制系统（PTC）的Metrolink机车。<span class="credit">Xnatedawgx, <a href="https://commons.wikimedia.org/wiki/File:PTC,_Metrolink_891,_ARTIC,_night.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 主要监管结构
 
@@ -101,9 +117,19 @@ PTC由2008年《铁路安全改进法》（Public Law 110-432）在加利福尼�
 
 DB AG作为控股公司运营，下属子公司包括DB Fernverkehr（长途客运）、DB Regio（区域客运）、DB Cargo（货运）和DB Netz（基础设施）。是否将DB Netz与运输业务完全分离的结构性分离问题一直是持续的政策辩论议题。2019年宣布的"德国节拍"（Deutschlandtakt）倡议旨在创建具有规律间隔时刻表的全国统一铁路时刻表。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/ICE_3_Oberhaider-Wald-Tunnel.jpg/1280px-ICE_3_Oberhaider-Wald-Tunnel.jpg" alt="德国铁路的ICE 3高速列车。" loading="lazy" />
+<figcaption>德国铁路的ICE 3高速列车。<span class="credit">Sebastian Terfloth, <a href="https://commons.wikimedia.org/wiki/File:ICE_3_Oberhaider-Wald-Tunnel.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 德国通票（Deutschlandticket）
 
 德国通票（49欧元月票，后来调整了价格）于2023年5月1日推出，作为可在全德国所有本地和区域公共交通上使用的月度订阅通行证，是一项具有里程碑意义的政策创新。该月票取代了2022年夏季的临时9欧元月票，代表了欧洲最大胆的公共交通定价实验之一。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/HVV_Deutschlandticket_230420_Front.jpg/1280px-HVV_Deutschlandticket_230420_Front.jpg" alt="德国票（Deutschlandticket）芯片卡。" loading="lazy" />
+<figcaption>德国票（Deutschlandticket）芯片卡。<span class="credit">MissyWegner, <a href="https://commons.wikimedia.org/wiki/File:HVV_Deutschlandticket_230420_Front.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 安全与事故调查
 

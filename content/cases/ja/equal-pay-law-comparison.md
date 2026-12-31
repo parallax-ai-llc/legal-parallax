@@ -4,7 +4,8 @@ name: "同一賃金：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["労働法", "ジェンダー平等", "差別禁止"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Lilly_Ledbetter_speaks_about_the_Paycheck_Fairness_Act.jpg/1280px-Lilly_Ledbetter_speaks_about_the_Paycheck_Fairness_Act.jpg"
+imageCredit: "Julia Brownley, <a href=\"https://commons.wikimedia.org/wiki/File:Lilly_Ledbetter_speaks_about_the_Paycheck_Fairness_Act.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Equal_pay_for_equal_work"
 lastUpdated: "2026-03-11"
@@ -105,6 +106,11 @@ BLSの報告によれば、2023年にフルタイムで働く女性は男性が�
 
 Ledbetter v. Goodyear Tire & Rubber Co., 550 U.S. 618 (2007)への対応として制定されたこの法律は、差別的な各給与支払いが同一賃金請求の出訴期限を再度起算させることを規定している。同法は、出訴期間が最初の差別的賃金決定時に起算されるとした最高裁の制限的判断を実質的に覆した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Women_of_the_US_Senate_with_Lilly_Ledbetter.jpg/1280px-Women_of_the_US_Senate_with_Lilly_Ledbetter.jpg" alt="米上院の女性議員たちとリリー・レッドベター。" loading="lazy" />
+<figcaption>米上院の女性議員たちとリリー・レッドベター。<span class="credit">United States Senate - The Office of Mazie Hirono, <a href="https://commons.wikimedia.org/wiki/File:Women_of_the_US_Senate_with_Lilly_Ledbetter.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -139,6 +145,11 @@ Ledbetter v. Goodyear Tire & Rubber Co., 550 U.S. 618 (2007)への対応とし�
 
 2023年の画期的な判決（8 AZR 450/21）において、連邦労働裁判所（BAG）は、使用者が女性従業員と同一の業務を行う男性従業員により高い賃金を支払っていることは、AGG第22条に基づく性差別の推定を生じさせ、立証責任を使用者に転換すると判示した。男性従業員がより高い賃金を交渉したという使用者の主張は、非差別的な正当化として十分ではないとされた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/26/Bundesarbeitsgericht.jpg" alt="エアフルトのドイツ連邦労働裁判所。" loading="lazy" />
+<figcaption>エアフルトのドイツ連邦労働裁判所。<span class="credit">TomKidd, <a href="https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR・EU
 
 ### EU賃金透明性指令2023/970
@@ -165,6 +176,11 @@ EU機能条約第157条は同一労働または同一価値労働に対する同
 
 **Defrenne v. Sabena (No. 2) (Case 43/75, 1976)：** 裁判所は同一賃金原則が直接効力を有し、個人が公私の使用者に対して援用できると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Enderby v. Frenchay Health Authority (Case C-127/92, 1993)：** 裁判所は、統計上、同一価値の2つの職務間に顕著な賃金格差が存在し、一方が主に女性により、他方が主に男性により遂行されている場合、立証責任が使用者に転換され格差の正当化が求められると確立した。
 
 **K.B. v. National Health Service Pensions Agency (Case C-117/01, 2004)：** 裁判所はトランスセクシュアルの人々を年金給付から排除することがTFEU第157条に基づく賃金差別を構成すると判示した。
@@ -174,6 +190,11 @@ EU機能条約第157条は同一労働または同一価値労働に対する同
 ### ECHR
 
 ECHRは第14条と第1議定書第1条を組み合わせて賃金差別を扱ってきた。Andrle v. Czech Republic (Application No. 6268/08, 2011)では、裁判所は男女の年金受給年齢の差異が第14条に違反しないと判示し、国が男女間の事実上の不平等を補償するための積極的措置を講じ得ることを認めた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれるストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれるストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

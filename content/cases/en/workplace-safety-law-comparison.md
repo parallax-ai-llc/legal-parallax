@@ -4,7 +4,8 @@ name: "Workplace Safety: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Labor Law", "Occupational Health", "Industrial Regulation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Construction_worker_CT.jpg/1280px-Construction_worker_CT.jpg"
+imageCredit: "HelenOnline, <a href=\"https://commons.wikimedia.org/wiki/File:Construction_worker_CT.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Occupational_safety_and_health"
 lastUpdated: "2026-03-11"
@@ -63,11 +64,21 @@ The revised 2019 OSHA Act (effective January 16, 2020) expanded coverage and str
 
 The Ministry of Employment and Labor conducts workplace inspections through regional labor offices. In 2023, inspectors conducted over 35,000 inspections and issued approximately 12,000 corrective orders. The first conviction under the Serious Accidents Punishment Act occurred in November 2023, when the CEO of a logistics company received a suspended prison sentence following a worker fatality.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG/1280px-Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG" alt="Ministry of Employment and Labor building in South Korea" loading="lazy" />
+<figcaption>The Ministry of Employment and Labor, which inspects workplaces and enforces the Occupational Safety and Health Act and the Serious Accidents Punishment Act.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Employment_&_Labor_(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Legal Framework
 
 The Occupational Safety and Health Act of 1970 (OSH Act), signed by President Richard Nixon on December 29, 1970, created the modern federal workplace safety framework. The Act established OSHA within the Department of Labor, the National Institute for Occupational Safety and Health (NIOSH) within what is now the Centers for Disease Control and Prevention, and the Occupational Safety and Health Review Commission (OSHRC) as an independent adjudicatory body.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Nixon_signing_Occupational_Safety_and_Health_Act_of_1970.png" alt="President Nixon signing the Occupational Safety and Health Act in 1970" loading="lazy" />
+<figcaption>President Richard Nixon signs the Occupational Safety and Health Act on December 29, 1970, creating OSHA within the Department of Labor.<span class="credit">U.S. Department of Labor, <a href="https://commons.wikimedia.org/wiki/File:Nixon_signing_Occupational_Safety_and_Health_Act_of_1970.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### General Duty Clause
 
@@ -103,6 +114,11 @@ Section 18 of the OSH Act permits states to administer their own occupational sa
 ### Limitations and Criticism
 
 OSHA has faced persistent criticism for inadequate staffing. With approximately 1,850 federal inspectors covering approximately 8 million workplaces, it has been estimated that OSHA can inspect each workplace approximately once every 165 years at current staffing levels. Criminal penalties for willful violations causing death are limited to a maximum of six months' imprisonment -- a misdemeanor -- which critics argue is insufficient deterrence. The Protecting America's Workers Act, which would have increased criminal penalties to felony level, has been repeatedly introduced but never enacted.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Triangle_Shirtwaist_Factory_fire_building.jpg/1280px-Triangle_Shirtwaist_Factory_fire_building.jpg" alt="Brown Building in New York, site of the 1911 Triangle Shirtwaist Factory fire" loading="lazy" />
+<figcaption>The Brown Building in New York, where 146 garment workers died in the 1911 Triangle Shirtwaist Factory fire, a turning point in U.S. workplace safety regulation.<span class="credit">Beyond My Ken, <a href="https://commons.wikimedia.org/wiki/File:Triangle_Shirtwaist_Factory_fire_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Germany
 
@@ -171,6 +187,11 @@ Adopted on June 28, 2021, the Strategic Framework sets three key objectives: ant
 ### European Court of Human Rights
 
 The ECHR has addressed workplace safety primarily through Article 2 (right to life) positive obligations. In Öneryıldız v. Turkey (Application No. 48939/99, Grand Chamber Judgment of November 30, 2004), the Court held that the state's failure to enforce safety regulations at a methane gas dump that caused an explosion killing 39 residents violated Articles 2 and 13. The judgment established that states must establish an adequate legislative and administrative framework to deter threats to the right to life, including industrial hazards.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights building in Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights, which has read workplace safety duties into the right to life under Article 2, as in Öneryıldız v. Turkey.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

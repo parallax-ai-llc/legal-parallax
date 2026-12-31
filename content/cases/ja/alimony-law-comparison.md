@@ -4,7 +4,8 @@ name: "扶養料：各法域間の法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["家族法", "民法", "財務法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg/1280px-NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg"
+imageCredit: "Островский Александр, Киев, <a href=\"https://commons.wikimedia.org/wiki/File:NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alimony"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ lastUpdated: "2026-03-11"
 韓国には西洋式の扶養料（継続的配偶者扶養）制度はない。代わりに、離婚の財政的帰結は二つのメカニズムを通じて処理される：
 
 **慰謝料（위자료、民法第843条）：** 有責配偶者は婚姻破綻によって生じた精神的苦痛の補償として無責配偶者に慰謝料を支払うよう命じられうる。金額は有責性の程度、婚姻期間、離婚の状況、および両当事者の経済状態を考慮して決定される。典型的な認容額は2,000万～1億ウォンの範囲であるが、金額は大きく異なる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草区にある韓国大法院。" loading="lazy" />
+<figcaption>ソウル瑞草区にある韓国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **財産分割（재산분할、民法第839条の2）：** 離婚に際し、いずれの当事者も婚姻財産の分割を請求できる。大法院（대법원）は財産分割が二つの機能を果たすことを確立している：
 
@@ -99,6 +105,11 @@ lastUpdated: "2026-03-11"
 
 **フロリダ州：** 数度の失敗を経て、フロリダ州は2023年に扶養料改革を制定し、恒久的扶養料を将来的に廃止し、期間上限を伴う計算式に基づくアプローチを確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="連邦議会が置かれるワシントンD.C.の合衆国議会議事堂。" loading="lazy" />
+<figcaption>連邦議会が置かれるワシントンD.C.の合衆国議会議事堂。<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **テキサス州：** 配偶者扶養を義務者の月平均総所得の20%または月5,000ドルのいずれか少ない方を上限とし、婚姻期間に応じて最長5～10年の期間に制限している。
 
 ### 税制改革法（Tax Cuts and Jobs Act、2017年）
@@ -118,6 +129,11 @@ TCJAは2018年12月31日以降に確定した離婚における扶養料の経�
 ### 法的枠組み
 
 離婚後配偶者扶養（nachehelicher Unterhalt）はBGB第1569条～第1586b条によって規律されている。2008年の扶養法改正法は、継続的扶養の推定から自己責任の推定へと制度を根本的に改革した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="カールスルーエにあるドイツの民事・刑事の最上級裁判所、連邦通常裁判所（BGH）。" loading="lazy" />
+<figcaption>カールスルーエにあるドイツの民事・刑事の最上級裁判所、連邦通常裁判所（BGH）。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 自己責任の原則（Eigenverantwortung）
 
@@ -166,6 +182,11 @@ EU扶養規則は児童扶養と同じ枠組みで越境配偶者扶養請求を
 ### ECHRの判例
 
 **Burden v. United Kingdom（申立番号13378/05、大法廷、2008年4月29日）：** 主として同居者の税制優遇に関するものであるが、大法廷は扶養義務を含む婚姻の法的帰結に言及し、婚姻した夫婦と他の関係を財政的義務の点で区別することは正当化されると指摘した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所（人権宮）。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所（人権宮）。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Airey v. Ireland（1979年）：** 家事事件の手続きへの実効的アクセスの要件は配偶者扶養の請求にも及び、手続きの複雑性がそれを必要とする場合は法的扶助が求められる。
 

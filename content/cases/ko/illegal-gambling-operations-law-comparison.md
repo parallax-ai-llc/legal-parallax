@@ -4,7 +4,8 @@ name: "불법 도박 운영: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사법", "규제법", "소비자보호"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Slot_Machines_at_the_Rio_Casino_in_Las_Vegas_1.jpg/1280px-Slot_Machines_at_the_Rio_Casino_in_Las_Vegas_1.jpg"
+imageCredit: "Lchung9779, <a href=\"https://commons.wikimedia.org/wiki/File:Slot_Machines_at_the_Rio_Casino_in_Las_Vegas_1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Illegal_gambling"
 lastUpdated: "2026-03-11"
@@ -58,6 +59,11 @@ lastUpdated: "2026-03-11"
 
 강원랜드는 2000년에 개장한 한국 국민이 도박할 수 있는 유일한 카지노이다. 강원도 정선군에 위치하며, 경제적으로 침체된 옛 탄광 지역을 지원하기 위해 폐광지역 개발 지원에 관한 특별법에 따라 설립되었다. 카지노는 월 15회 방문 제한과 1회 방문당 18만 원 손실 한도를 포함한 입장 제한을 부과하지만, 집행이 불충분하다는 비판을 받아왔다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Kangwon_Land_Resort_and_Magical_Box.jpg/1280px-Kangwon_Land_Resort_and_Magical_Box.jpg" alt="정선 강원랜드 리조트" loading="lazy" />
+<figcaption>강원도 정선의 강원랜드. 내국인이 합법적으로 출입할 수 있는 한국 유일의 카지노다.<span class="credit">Laserland, <a href="https://commons.wikimedia.org/wiki/File:Kangwon_Land_Resort_and_Magical_Box.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 온라인 도박 단속
 
 한국 당국은 온라인 도박 운영을 공격적으로 추적해왔다. 방송통신심의위원회는 도박 웹사이트의 차단 목록을 유지하며, 인터넷 서비스 제공업체는 접근을 차단하도록 요구된다. 경찰청 사이버범죄 수사과는 불법 온라인 도박 조직에 대한 수많은 작전을 수행하였으며, 최근 수년간 연간 체포 인원이 만 명을 넘었다. 불법 온라인 도박 사이트 운영에 대한 형벌은 상습 도박장 운영 조항에 따라 10년의 징역형에 이를 수 있다.
@@ -84,9 +90,19 @@ lastUpdated: "2026-03-11"
 
 대법원의 Murphy v. NCAA, 584 U.S. 453 (2018) 판결은 1992년 프로-아마추어 스포츠 보호법(PASPA)을 위헌으로 판결하였다. PASPA는 사실상 각 주가 스포츠 베팅을 허가하는 것을 금지하였다. 법원은 PASPA가 주가 스포츠 도박을 허용하기 위해 자체 법률을 수정하는 것을 금지함으로써 반강제 원칙(anti-commandeering doctrine)을 위반한다고 판시하였다. 이 판결 이후 38개 이상의 주와 워싱턴 D.C.가 특정 형태의 스포츠 베팅을 합법화하여 수십억 달러의 세수를 창출하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="미국 연방대법원 건물" loading="lazy" />
+<figcaption>Murphy v. NCAA(2018)에서 주(州)가 허가하는 스포츠 베팅에 대한 연방 금지를 무효로 한 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 부족 도박
 
 1988년 인디언 도박 규제법(IGRA)(25 U.S.C. Section 2701)은 아메리카 원주민 토지에서의 부족 도박 운영의 체계를 확립하였다. 부족과 주 정부 사이에 협상된 합의에 따라 운영되는 부족 카지노는 연간 400억 달러 이상을 창출하는 대규모 산업이 되었다. IGRA는 세 가지 등급의 도박을 확립하며, 3등급(카지노형) 도박은 부족-주 합의와 국립인디언도박위원회의 감독을 요구한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Foxwoods_Resort_Casino.jpg/500px-Foxwoods_Resort_Casino.jpg" alt="코네티컷주 폭스우즈 리조트 카지노" loading="lazy" />
+<figcaption>인디언 게임 규제법(IGRA) 체계에 따라 매샨터킷 피쿼트 부족이 운영하는 폭스우즈 리조트 카지노.<span class="credit">Stilfehler, <a href="https://commons.wikimedia.org/wiki/File:Foxwoods_Resort_Casino.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 통신법의 재해석
 
@@ -97,6 +113,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일의 도박 규제는 2021년 7월 1일 발효된 도박주간조약 2021(GluStV 2021)에 의해 근본적인 전환을 겪었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Spielbank_Baden-Baden_-_panoramio.jpg/1280px-Spielbank_Baden-Baden_-_panoramio.jpg" alt="바덴바덴 카지노(Spielbank)" loading="lazy" />
+<figcaption>바덴바덴 쿠어하우스에 있는 주 허가 카지노(Spielbank). 독일에서 가장 잘 알려진 오프라인 카지노 중 하나다.<span class="credit">Baden de, <a href="https://commons.wikimedia.org/wiki/File:Spielbank_Baden-Baden_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **형법 제284조(무허가 도박 개설):** "행정적 허가 없이 공개적으로 도박을 개설 또는 유지하거나 그 장비를 제공하는 자는 2년 이하의 징역 또는 벌금에 처한다."
 

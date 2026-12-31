@@ -4,7 +4,8 @@ name: "保理与应收账款融资：跨法域比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "商法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Onesimus_Ustonson_1772_invoice_and_receipt.jpg/1280px-Onesimus_Ustonson_1772_invoice_and_receipt.jpg"
+imageCredit: "Onesimus Ustonson, <a href=\"https://commons.wikimedia.org/wiki/File:Onesimus_Ustonson_1772_invoice_and_receipt.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Factoring_(finance)"
 lastUpdated: "2026-03-16"
@@ -110,6 +111,11 @@ lastUpdated: "2026-03-16"
 
 **BGB第407条：**如果债务人在不知道让与的情况下向让与人清偿，或者债务人与让与人之间发生了法律行为（包括抵销），则债务人受到保护而不受受让人的追索。该规定创造了通知的实际重要性：虽然通知在法律上不是让与生效的要件，但通知可以防止债务人通过向让与人付款来消灭债务。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国联邦最高法院(BGH)" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院(BGH)<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 保理合同法
 
 德国法区分"真正保理"（echtes Factoring，无追索权保理，由保理商承担信用风险）和"非真正保理"（unechtes Factoring，有追索权保理，由让与人保留信用风险）。这一区分对会计处理、破产法分类和监管要求有重大影响。
@@ -136,6 +142,11 @@ lastUpdated: "2026-03-16"
 
 渥太华公约于1988年5月28日通过，是第一部专门针对保理的国际文书。该公约于1995年5月1日生效，批准国相对较少（包括法国、意大利、德国、匈牙利、拉脱维亚和尼日利亚，但不包括韩国、美国和英国）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Sede_UNIDROIT_Roma.jpeg/1280px-Sede_UNIDROIT_Roma.jpeg" alt="起草1988年《国际保理公约》(渥太华公约)的国际统一私法协会(UNIDROIT)总部，位于罗马阿尔多布兰迪尼别墅" loading="lazy" />
+<figcaption>起草1988年《国际保理公约》(渥太华公约)的国际统一私法协会(UNIDROIT)总部，位于罗马阿尔多布兰迪尼别墅<span class="credit">Carlo Dani, <a href="https://commons.wikimedia.org/wiki/File:Sede_UNIDROIT_Roma.jpeg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **第1条——适用范围：**本公约适用于保理商至少履行以下两项功能的保理合同：为供应商融资、维护应收账款相关账目、催收应收账款以及防止债务人违约不付款。
 
 **第6条——推翻禁止转让条款：**供应商向保理商进行的应收账款让与有效，不受供应商与债务人之间任何禁止该等让与的协议的影响。该规定在通过时具有开创性，并影响了此后各国法律的发展。
@@ -153,6 +164,11 @@ lastUpdated: "2026-03-16"
 ### 欧盟《逾期付款指令》2011/7/EU
 
 该指令通过规定最长付款期限（公共机构30天，企业对企业60天，除非有明确约定）和逾期付款自动计息来打击商业交易中的逾期付款问题。通过减少付款不确定性，该指令间接支持了保理业务，使应收账款更加可预测和有价值。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧盟委员会总部所在的布鲁塞尔贝尔莱蒙大楼" loading="lazy" />
+<figcaption>欧盟委员会总部所在的布鲁塞尔贝尔莱蒙大楼<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 欧盟反洗钱框架
 

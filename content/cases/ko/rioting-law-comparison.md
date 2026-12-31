@@ -4,7 +4,8 @@ name: "폭동: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["형법", "공공질서", "집회의 자유"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/The_Riot_Act_text.jpg/1280px-The_Riot_Act_text.jpg"
+imageCredit: "Jenson, <a href=\"https://commons.wikimedia.org/wiki/File:The_Riot_Act_text.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Riot"
 lastUpdated: "2026-03-11"
@@ -66,6 +67,11 @@ lastUpdated: "2026-03-11"
 - **헌법재판소 결정 2008헌가25(2009):** 포괄적 야간집회 금지를 위헌으로 결정하여, 헌법 제21조에 의한 집회의 자유가 시간대에 관계없이 적용됨을 확인하였다.
 - **백남기 물대포 사건(2018):** 시위 진압 중 과도한 무력 사용에 대한 경찰 책임을 확립하고, 시위 중 위법한 경찰 행위가 형사 범죄를 구성할 수 있음을 확인하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Mass_protest_in_Cheonggye_Plaza_02.jpg/1280px-Mass_protest_in_Cheonggye_Plaza_02.jpg" alt="서울 청계광장의 촛불집회." loading="lazy" />
+<figcaption>서울 청계광장의 촛불집회.<span class="credit">Teddy Cross, <a href="https://commons.wikimedia.org/wiki/File:Mass_protest_in_Cheonggye_Plaza_02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 법적 체계
@@ -103,6 +109,11 @@ lastUpdated: "2026-03-11"
 - **2021년 1월 6일 의사당 침입:** 대부분의 피고인은 반폭동법이 아닌 다른 법률(18 U.S.C. Section 1512 업무방해, 18 U.S.C. Section 231 시민 소란, 40 U.S.C. Section 5104 제한구역 등)에 의해 기소되었으나, 이 사건은 미국 역사상 가장 대규모의 연방 공공질서 기소를 발생시켜 1,200명 이상의 피고인이 기소되었다. 평균 형량은 약 48일의 구금으로 연방 양형 지침보다 약 40% 낮았다.
 - **조지 플로이드 시위 기소(2020):** 연방 당국은 2020년 여름 시위와 관련하여 300명 이상을 기소하였으며, 최소 10명의 피고인이 주로 시위 중 방화 및 재산 파괴로 5년 이상의 징역형을 선고받았다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/2021_storming_of_the_United_States_Capitol_DSC09254-2_%2850820534063%29_%28retouched%29.jpg/1280px-2021_storming_of_the_United_States_Capitol_DSC09254-2_%2850820534063%29_%28retouched%29.jpg" alt="2021년 1월 6일 미국 의회 의사당에 모인 군중." loading="lazy" />
+<figcaption>2021년 1월 6일 미국 의회 의사당에 모인 군중.<span class="credit">Tyler Merbler from USA, <a href="https://commons.wikimedia.org/wiki/File:2021_storming_of_the_United_States_Capitol_DSC09254-2_(50820534063)_(retouched).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -138,6 +149,11 @@ lastUpdated: "2026-03-11"
 - **브록도르프 결정(BVerfGE 69, 315, 1985):** 연방헌법재판소는 시위할 권리가 민주사회의 근본적 기둥이라고 확립하고, 국가에 "집회에 대한 우호성"(Versammlungsfreundlichkeit) 의무를 부과하여, 당국이 금지나 해산에 의존하기 전에 협력과 긴장 완화를 사용할 것을 요구하였다.
 - **G20 함부르크 정상회의 기소(2017-2024):** 2017년 7월 G20 정상회의 중 폭력적 충돌은 약 3,580건의 형사 수사를 발생시켰다. 주목할 만한 유죄 판결에는 2년 6개월 징역을 선고받은 네덜란드인과 방화 선동, 상해, 경찰 폭행으로 3년형을 선고받은 프랑스 시민이 포함된다. 일부 절차는 나중에 중단되었으며, 장기화된 기소 일정은 비례성과 신속한 재판을 받을 권리에 관한 비판을 받았다.
 - **ECHR 바이저 사건(2025):** 유럽인권재판소는 시위에서 플라스틱 바이저를 착용한 것으로 시위자를 유죄 판결한 독일이 협약 제11조를 위반하였다고 판결하여, 수동적 보호장비에 적용되는 복면금지의 한계를 설정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="브로크도르프 결정(1985)에서 집회의 자유를 정립한 연방헌법재판소." loading="lazy" />
+<figcaption>브로크도르프 결정(1985)에서 집회의 자유를 정립한 연방헌법재판소.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## ECHR 및 EU 체계
 
@@ -175,6 +191,11 @@ lastUpdated: "2026-03-11"
 - **Giuliani and Gaggio v. Italy(2011):** 2001년 G8 제노바 정상회의 중 카를로 줄리아니의 사망에서 비롯된 사건으로, 대재판부는 극심한 폭력의 맥락을 감안하여 총격 자체에 대한 제2조(생명권) 위반은 인정하지 않았으나, 후속 수사의 적절성을 면밀히 심사하였다.
 - **Yaroslav Belousov v. Russia(2016):** 법원은 2012년 모스크바 볼로트나야 광장 시위에서 체포된 시위자의 권리를 러시아가 침해하였다고 인정하여, 형사 기소와 재판 전 구금이 불비례적이며 집회의 자유에 대한 간섭을 구성한다고 판시하였다.
 - **ECHR v. Germany -- 바이저 사건(2025):** 시위에서 플라스틱 바이저를 착용한 것만으로 시위자를 유죄 판결한 것이 제11조를 위반한다고 판시하여, 수동적 보호장비에 적용되는 독일의 복면금지의 한계를 설정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소." loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

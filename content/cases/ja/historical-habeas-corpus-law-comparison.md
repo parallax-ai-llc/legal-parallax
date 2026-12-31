@@ -4,7 +4,8 @@ name: "人身保護令状と自由の保障：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史的"
 occupation: ["法制史", "比較法", "刑法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/1280px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg"
+imageCredit: "Barons and King John of England, <a href=\"https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Habeas_corpus"
 lastUpdated: "2026-03-16"
@@ -105,11 +106,21 @@ lastUpdated: "2026-03-16"
 
 この令状はエドワード1世の治世（1272-1307年）までに王座裁判所から発せられるようになり、その使用は14世紀および15世紀を通じて拡大した。年報は、裁判所が王室官吏、私人、および下級裁判所による投獄の合法性を調査するために令状を使用した初期の事例を記録している。しかし、令状の実効性はいくつかの手続上の欠陥によって制限されていた。裁判所休廷中には発することができず、国王は囚人を裁判所の管轄外の場所に移送することで回避することができ、看守は裁判所がその裏側を見ようとしない回避的な回答をすることができた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Microcosm_of_London_Plate_024_-_Court_of_King%27s_Bench%2C_Westminster_Hall_%28colour%29.jpg/1280px-Microcosm_of_London_Plate_024_-_Court_of_King%27s_Bench%2C_Westminster_Hall_%28colour%29.jpg" alt="人身保護令状を発したウェストミンスター・ホールの王座裁判所（『マイクロコズム・オブ・ロンドン』、1808年）。" loading="lazy" />
+<figcaption>人身保護令状を発したウェストミンスター・ホールの王座裁判所（『マイクロコズム・オブ・ロンドン』、1808年）。<span class="credit">Thomas Rowlandson and Augustus Charles Pugin, <a href="https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_024_-_Court_of_King%27s_Bench,_Westminster_Hall_(colour).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 17世紀の危機
 
 17世紀の憲法的紛争は、人身保護令状を有用な手続的装置から基本的な憲法原理へと変容させた。五騎士事件（ダーネルズ事件、1627年）は、強制融資の支払いを拒否したために国王チャールズ1世の命令により投獄された5人の騎士が人身保護令状を求めたものである。国王側の回答は単に騎士たちが「国王陛下の特別命令により」（per speciale mandatum domini regis）拘束されていると述べた。裁判所はこの回答を十分なものとして受理し、国王の命令の裏側を審査することはできないと判示した――この決定は激しい怒りを招き、直接的に権利の請願（1628年）を引き起こした。
 
 権利の請願は議会からチャールズ1世に提出され、「自由人は、法に基づいて答弁し得る理由が示されなければ、投獄され、または拘禁されてはならない」と宣言した。チャールズは請願に同意したものの、その執行は内戦および空位期間を通じて問題を残した。ブッシェル事件（1670年）では、首席裁判官ヴォーンが、裁判官の指示に反する評決を下したために投獄された陪審員を釈放し、人身保護令状は国王による投獄のみならず、あらゆる投獄の合法性に異議を申し立てるために使用し得るという原則を確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Sir_Anthony_Van_Dyck_-_Charles_I_%281600-49%29_-_Google_Art_Project.jpg/1280px-Sir_Anthony_Van_Dyck_-_Charles_I_%281600-49%29_-_Google_Art_Project.jpg" alt="五騎士事件（1627年）で理由を示さない拘禁を行い、権利請願を招いたチャールズ1世。アンソニー・ヴァン・ダイク画。" loading="lazy" />
+<figcaption>五騎士事件（1627年）で理由を示さない拘禁を行い、権利請願を招いたチャールズ1世。アンソニー・ヴァン・ダイク画。<span class="credit">Anthony van Dyck, <a href="https://commons.wikimedia.org/wiki/File:Sir_Anthony_Van_Dyck_-_Charles_I_(1600-49)_-_Google_Art_Project.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 人身保護法1679年
 
@@ -120,6 +131,11 @@ lastUpdated: "2026-03-16"
 ### サマセット事件と令状の拡大
 
 マンスフィールド卿のサマセット事件（1772年）における判決は、最も劇的な形で自由を保護する令状の力を示した。主人チャールズ・スチュワートによってイングランドに連れてこられたアフリカ人奴隷ジェームズ・サマセットは、ジャマイカへの移送のために拘束された。グランヴィル・シャープが人身保護令状を取得し、マンスフィールド卿は広範な弁論の後、奴隷制の状態は「実定法によってしか支持され得ないほど忌まわしい」と判示した。イングランドにおいて奴隷制を確立する実定法を見出せなかったため、マンスフィールドはサマセットの釈放を命じた。この判決の射程は歴史家によって議論されてきたが（大英帝国における奴隷制を廃止するものではなかった）、人身保護令状が人間の隷属という制度そのものに異議を申し立て得るという原則を力強く示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/William_Murray%2C_1st_Earl_of_Mansfield_by_John_Singleton_Copley.jpg/1280px-William_Murray%2C_1st_Earl_of_Mansfield_by_John_Singleton_Copley.jpg" alt="サマセット事件（1772年）を裁いた王座裁判所首席裁判官マンスフィールド卿。ジョン・シングルトン・コプリー画。" loading="lazy" />
+<figcaption>サマセット事件（1772年）を裁いた王座裁判所首席裁判官マンスフィールド卿。ジョン・シングルトン・コプリー画。<span class="credit">John Singleton Copley, <a href="https://commons.wikimedia.org/wiki/File:William_Murray,_1st_Earl_of_Mansfield_by_John_Singleton_Copley.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 歴史的意義と現代への遺産
 

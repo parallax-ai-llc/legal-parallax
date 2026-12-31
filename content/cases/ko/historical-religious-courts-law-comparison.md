@@ -4,7 +4,8 @@ name: "종교 법원과 관할권: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사"
 occupation: ["법률사", "비교법", "종교법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Gratian.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Gratian.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Religious_court"
 lastUpdated: "2026-03-16"
@@ -101,6 +102,16 @@ lastUpdated: "2026-03-16"
 
 잉글랜드에서는 헨리 2세가 범죄를 저지른 성직자를 세속적 처벌에 종속시키려 한 시도(Constitutions of Clarendon, 1164년) 이후 캔터베리 대주교 토머스 베켓의 살해(1170년)가 관할권 충돌을 극적으로 보여주었다. Constitutions of Clarendon 제3조는 형사 범죄로 기소된 성직자가 왕의 법원에서 재판받고, 세속 판사에 의해 유죄 판결을 받은 후, 처벌을 위해 교회에 인도되어야 한다고 규정했는데 -- 베켓은 이 절차가 성직자를 이중 처벌의 위험에 빠뜨린다며 거부했다. 베켓의 순교 이후 등장한 타협은 원칙적으로 법원의 특권을 유지하면서도 세속 법원이 범죄를 저지른 성직자에 대해 점차 증가하는 실질적 권한을 행사하는 것을 허용했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Martyrdom_of_Thomas_Becket_-_Psalter_%28c.1220%29%2C_f.32_-_BL_Harley_MS_5102_%28Cropped%29.jpg" alt="성직자에 대한 세속 재판권에 맞서다 살해된 토머스 베켓의 순교(1170). 1220년경 시편집." loading="lazy" />
+<figcaption>성직자에 대한 세속 재판권에 맞서다 살해된 토머스 베켓의 순교(1170). 1220년경 시편집.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Martyrdom_of_Thomas_Becket_-_Psalter_(c.1220),_f.32_-_BL_Harley_MS_5102_(Cropped).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Canossa.jpg/1280px-Canossa.jpg" alt="1077년 하인리히 4세 황제가 교황 그레고리오 7세에게 굴복한 카노사 성의 유적." loading="lazy" />
+<figcaption>1077년 하인리히 4세 황제가 교황 그레고리오 7세에게 굴복한 카노사 성의 유적.<span class="credit">Sebastian-Tinarelli, <a href="https://commons.wikimedia.org/wiki/File:Canossa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Praemunire 법률
 
 교황의 관할권 주장에 대한 잉글랜드 의회의 대응은 Praemunire 법률(1353년, 1365년, 1393년)을 산출했는데, 이는 왕의 법원 관할에 속하는 사건을 교황 법원에서 소추하는 것을 금지했다. Praemunire 법(1393년, 16 Ric. II c. 5)은 왕의 관할에 속하는 사안을 교황 법원에 소를 제기하는 자는 토지와 재산의 몰수 및 투옥 형벌이 수반되는 범죄를 저지르는 것이라고 선언했다. 이 법률은 관할 경계의 최종 조정자가 교황이 아닌 왕이라는 원칙을 확립했으며 -- 이 원칙을 헨리 8세가 잉글랜드 종교개혁에서 원용하게 된다.
@@ -120,6 +131,11 @@ Caudrey's Case(1591년)는 국왕이 의회를 통해 교회 관할권에 대한
 교회 법원은 종교개혁 이후에도 존속했으나 관할권이 축소되었다. 수장령에 근거하여 설치된 고등종교법원(Court of High Commission)은 종교적 순응의 집행을 포함하는 확장된 교회 관할권을 행사했으나, 직권 선서(혐의를 알지 못한 채 선서하에 질문에 답변하도록 요구)의 사용이 격렬한 반대를 야기했다. 장기 의회에 의한 고등종교법원의 폐지(1641년)는 교회 관할권의 추가적 후퇴를 표시했다.
 
 18세기까지 잉글랜드 교회 법원의 관할권은 현대적 범위로 축소되었다: 혼인, 검인(1857년 검인법원법에 의해 세속 법원으로 이관될 때까지), 교회 재산의 특정 측면, 성직자 기율. 블랙스톤은 법학서(Commentaries, III.vii)에서 교회 법원을 "제한적이고 특별한 관할의 법원"으로 기술하며, 그 권한은 금지 영장을 통한 커먼로 법원의 통제적 권위에 종속된다고 했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Henry_VIII_of_England%2C_by_Hans_Holbein_the_Younger.jpg/1280px-Henry_VIII_of_England%2C_by_Hans_Holbein_the_Younger.jpg" alt="로마와 결별해 교회 법원을 국왕 수장권 아래 둔 헨리 8세. 한스 홀바인(子) 원작." loading="lazy" />
+<figcaption>로마와 결별해 교회 법원을 국왕 수장권 아래 둔 헨리 8세. 한스 홀바인(子) 원작.<span class="credit">Hans Holbein the Younger, <a href="https://commons.wikimedia.org/wiki/File:Henry_VIII_of_England,_by_Hans_Holbein_the_Younger.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 역사적 의의와 현대적 유산
 

@@ -4,7 +4,8 @@ name: "प्रशासनिक निरोध: अंतर-न्याय
 date: "2026-03-16"
 nationality: "वैश्विक"
 occupation: ["कानूनी विश्लेषण", "तुलनात्मक कानून", "आव्रजन कानून"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg/1280px-Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg"
+imageCredit: "E bailey, <a href=\"https://commons.wikimedia.org/wiki/File:Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Administrative_detention"
 lastUpdated: "2026-03-16"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-16"
 कोरिया गणराज्य के संविधान का अनुच्छेद 12 व्यक्तिगत स्वतंत्रता और सुरक्षा की गारंटी देता है:
 
 **अनुच्छेद 12(1):** "सभी नागरिक व्यक्तिगत स्वतंत्रता का आनंद लेंगे। किसी भी व्यक्ति को अधिनियम द्वारा प्रावधानित के अलावा गिरफ्तार, निरुद्ध, जब्त, तलाशी, या पूछताछ नहीं की जाएगी।"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="सियोल के जोंगनो-गु में स्थित कोरिया का संवैधानिक न्यायालय।" loading="lazy" />
+<figcaption>सियोल के जोंगनो-गु में स्थित कोरिया का संवैधानिक न्यायालय।<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **अनुच्छेद 12(3):** "गिरफ्तारी, निरोध, जब्ती, या तलाशी के लिए, अभियोजक के अनुरोध पर उचित प्रक्रियाओं के माध्यम से न्यायाधीश द्वारा जारी वारंट आवश्यक होगा।" हालांकि, इस वारंट आवश्यकता की पारंपरिक रूप से व्याख्या आपराधिक कार्यवाही पर लागू होती है और आव्रजन निरोध पर नहीं, एक भेद जिसे संवैधानिक न्यायालय ने अपने 2023 ऐतिहासिक निर्णय में संबोधित किया।
 
@@ -73,6 +79,11 @@ lastUpdated: "2026-03-16"
 
 पांचवां संशोधन प्रावधान करता है कि किसी भी व्यक्ति को "कानून की उचित प्रक्रिया के बिना जीवन, स्वतंत्रता, या संपत्ति से वंचित नहीं किया जाएगा।" उचित प्रक्रिया खंड संयुक्त राज्य अमेरिका के भीतर सभी "व्यक्तियों" पर लागू होता है, जिसमें गैर-नागरिक शामिल हैं।
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg/1280px-Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg" alt="ग्वांतानामो बे अमेरिकी नौसैनिक अड्डे पर कैंप डेल्टा का प्रवेश द्वार, जहाँ 2002 से बंदियों को बिना मुकदमे रखा गया है।" loading="lazy" />
+<figcaption>ग्वांतानामो बे अमेरिकी नौसैनिक अड्डे पर कैंप डेल्टा का प्रवेश द्वार, जहाँ 2002 से बंदियों को बिना मुकदमे रखा गया है।<span class="credit">Kathleen T. Rhem, <a href="https://commons.wikimedia.org/wiki/File:Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### आव्रजन निरोध वैधानिक ढांचा
 
 Immigration and Nationality Act (INA) विभिन्न कानूनी मानकों के साथ कई निरोध श्रेणियां स्थापित करता है:
@@ -102,6 +113,11 @@ Immigration and Nationality Act (INA) विभिन्न कानूनी �
 मूल कानून (Grundgesetz) मनमानी निरोध के विरुद्ध मजबूत सुरक्षा प्रदान करता है:
 
 **अनुच्छेद 2(2):** "प्रत्येक व्यक्ति को जीवन और शारीरिक अखंडता का अधिकार होगा। व्यक्ति की स्वतंत्रता अनुल्लंघनीय होगी।"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="कार्ल्सरूहे में जर्मनी के संघीय संवैधानिक न्यायालय का पुस्तकालय और न्यायकक्ष।" loading="lazy" />
+<figcaption>कार्ल्सरूहे में जर्मनी के संघीय संवैधानिक न्यायालय का पुस्तकालय और न्यायकक्ष।<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **अनुच्छेद 104 (स्वतंत्रता का हनन):**
 - (1) "व्यक्ति की स्वतंत्रता केवल औपचारिक कानून के अनुसरण में और उसमें निर्धारित प्रक्रियाओं के अनुपालन में ही प्रतिबंधित की जा सकती है।"
@@ -143,6 +159,11 @@ Immigration and Nationality Act (INA) विभिन्न कानूनी �
 ECHR का अनुच्छेद 5 सभी प्रकार के प्रशासनिक निरोध की वैधता का मूल्यांकन करने के लिए मूलभूत ढांचा प्रदान करता है:
 
 **अनुच्छेद 5(1):** "प्रत्येक व्यक्ति को स्वतंत्रता और व्यक्ति की सुरक्षा का अधिकार है। किसी भी व्यक्ति को उसकी स्वतंत्रता से वंचित नहीं किया जाएगा सिवाय निम्नलिखित मामलों में और कानून द्वारा निर्धारित प्रक्रिया के अनुसार।"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="स्ट्रासबर्ग में यूरोपीय मानवाधिकार न्यायालय का न्यायकक्ष।" loading="lazy" />
+<figcaption>स्ट्रासबर्ग में यूरोपीय मानवाधिकार न्यायालय का न्यायकक्ष।<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **अनुच्छेद 5(4):** "गिरफ्तारी या निरोध द्वारा अपनी स्वतंत्रता से वंचित प्रत्येक व्यक्ति को कार्यवाही करने का अधिकार होगा जिसके द्वारा उसके निरोध की वैधता न्यायालय द्वारा शीघ्रता से निर्णय की जाएगी।"
 

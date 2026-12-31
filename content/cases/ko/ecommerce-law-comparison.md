@@ -4,7 +4,8 @@ name: "전자상거래 규제: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["기술법", "소비자 보호", "디지털 상거래"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Amazon_Fulfillment_Center_MSP1_%2848609899896%29.jpg/1280px-Amazon_Fulfillment_Center_MSP1_%2848609899896%29.jpg"
+imageCredit: "Tony Webster from Minneapolis, Minnesota, United States, <a href=\"https://commons.wikimedia.org/wiki/File:Amazon_Fulfillment_Center_MSP1_(48609899896).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Electronic_commerce"
 lastUpdated: "2026-03-11"
@@ -71,6 +72,11 @@ KFTC가 주요 집행 기관으로서 시정명령 발부, 관련 매출의 최�
 
 FTC는 전자상거래 위반에 대해 적극적인 집행을 추진하였다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Federal_Trade_Commission_Building.jpg/1280px-Federal_Trade_Commission_Building.jpg" alt="워싱턴 D.C.의 미국 연방거래위원회(FTC) 청사." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방거래위원회(FTC) 청사.<span class="credit">Carol M. Highsmith, <a href="https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 | 조치 | 연도 | 주제 | 결과 |
 |--------|------|---------|---------|
 | FTC v. Amazon.com(프라임 구독) | 2023 | 프라임 가입 및 해지의 다크 패턴 | 소송 진행 중; 수십억 달러의 소비자 피해 혐의 |
@@ -99,6 +105,11 @@ FTC는 전자상거래 위반에 대해 적극적인 집행을 추진하였다:
 ### 철회권(Widerrufsrecht)
 
 독일법은 EU 지침 2011/83/EU를 이행하여 소비자에게 사유를 제시할 필요 없이 원격 계약으로부터 14일의 철회권을 부여한다. 철회 기간은 상품 수령 시 또는 서비스 계약의 경우 계약 체결일로부터 시작된다. 사업자는 표준 철회 양식을 제공해야 한다. 소비자에게 철회권을 적절히 고지하지 못하면 기간이 12개월 14일로 연장된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b4/B%C3%BCrgerliches_Gesetzbuch_%282014%29.jpg" alt="현행 독일 민법전(BGB)." loading="lazy" />
+<figcaption>현행 독일 민법전(BGB).<span class="credit">Deutscher Taschenbuch Verlag, <a href="https://commons.wikimedia.org/wiki/File:B%C3%BCrgerliches_Gesetzbuch_(2014).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 버튼 솔루션(Button-Lösung)
 
@@ -129,6 +140,11 @@ BGB 제327조에서 제327u조까지는 EU 지침 2019/770을 이행하여 디�
 ### 디지털 서비스법(Regulation (EU) 2022/2065)
 
 2024년 2월 17일에 완전 적용된 DSA는 전자상거래 지침이 확립한 중개자 책임 체계를 실질적으로 개혁하였다. 플랫폼의 규모와 성격에 따른 단계별 실사 의무를 도입한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩." loading="lazy" />
+<figcaption>브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **초대형 온라인 플랫폼(VLOP) 및 초대형 온라인 검색엔진(VLOSE):** EU에서 월간 4,500만 명 이상의 활성 사용자를 가진 플랫폼은 시스템 위험 평가를 수행하고, 독립 감사를 받으며, 연구자에게 데이터 접근을 제공하고, 준수 담당자를 임명해야 한다. 집행위원회는 2023년 4월 19개 VLOP와 2개 VLOSE를 지정하였다.
 

@@ -4,7 +4,8 @@ name: "人脸识别技术：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["科技法", "隐私法", "生物识别监管"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg/1280px-Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg"
+imageCredit: "C.Suthorn, <a href=\"https://commons.wikimedia.org/wiki/File:Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Facial_recognition_system"
 lastUpdated: "2026-03-11"
@@ -48,6 +49,11 @@ PIPC发布了关于在公共和私人环境中使用人脸识别技术的行业�
 
 韩国在多个试点项目中部署了人脸识别，包括仁川国际机场的生物识别登机系统和首尔地铁的试验性非接触支付系统。这些部署在PIPA要求下运营，并接受PIPC的定期审查。《智慧城市法》（스마트도시법）为技术赋能城市环境中的数据治理提供了补充框架。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/20150209CCTV%EC%84%A4%EC%B9%98%EC%95%88%EB%82%B484.jpg/1280px-20150209CCTV%EC%84%A4%EC%B9%98%EC%95%88%EB%82%B484.jpg" alt="韩国的CCTV安装告示牌；《个人信息保护法》要求安装摄像设备时设置告示" loading="lazy" />
+<figcaption>韩国的CCTV安装告示牌；《个人信息保护法》要求安装摄像设备时设置告示<span class="credit">최광모, <a href="https://commons.wikimedia.org/wiki/File:20150209CCTV%EC%84%A4%EC%B9%98%EC%95%88%EB%82%B484.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 执法
 
 2024年，PIPC发布了其首项与人脸识别相关的重大执法行动，对一家在未获得充分客户同意或通知的情况下在店内部署人脸识别的零售连锁企业处以12亿韩元罚款。委员会命令删除所有收集的面部模板并公布违规事项。
@@ -74,6 +80,11 @@ PIPC发布了关于在公共和私人环境中使用人脸识别技术的行业�
 ### 市级和州级禁令
 
 多个管辖区已颁布了人脸识别的全面禁令或暂停令：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/San_Francisco_City_Hall%2C_nighttime%2C_September_2016.jpg/1280px-San_Francisco_City_Hall%2C_nighttime%2C_September_2016.jpg" alt="旧金山市政厅；2019年旧金山成为美国最早禁止政府使用人脸识别的城市之一" loading="lazy" />
+<figcaption>旧金山市政厅；2019年旧金山成为美国最早禁止政府使用人脸识别的城市之一<span class="credit">Dllu, <a href="https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall,_nighttime,_September_2016.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **旧金山**（2019年）：首个禁止政府使用人脸识别的主要城市（《停止秘密监控条例》）。
 - **波士顿**（2020年）：禁止市政府使用人脸识别。
@@ -103,6 +114,11 @@ PIPC发布了关于在公共和私人环境中使用人脸识别技术的行业�
 
 2017-2018年德国联邦警察（Bundespolizei）在柏林南十字车站进行的人脸识别试点项目引起了重大公众关注和法律争论。该试点对志愿者进行实时识别比对数据库，报告检测率约为80%，但公民自由组织认为误报率高到不可接受。柏林数据保护专员（Berliner Beauftragte für Datenschutz und Informationsfreiheit）对该试点的法律依据及其潜在扩展提出了质疑。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Ueberwachungskamera.G01.Bahnhof.Berlin.Suedkreuz.jpg/1280px-Ueberwachungskamera.G01.Bahnhof.Berlin.Suedkreuz.jpg" alt="联邦警察人脸识别试点(2017—2018年)所在的柏林南十字车站监控摄像头" loading="lazy" />
+<figcaption>联邦警察人脸识别试点(2017—2018年)所在的柏林南十字车站监控摄像头<span class="credit">Membeth, <a href="https://commons.wikimedia.org/wiki/File:Ueberwachungskamera.G01.Bahnhof.Berlin.Suedkreuz.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### AI Act实施
 
 2024年欧盟AI Act通过后，德国正在实施该法规中关于禁止在公共可访问空间中进行实时远程生物识别的规定，其中狭窄的执法例外要求就特定列明的犯罪事先获得司法授权。
@@ -112,6 +128,11 @@ PIPC发布了关于在公共和私人环境中使用人脸识别技术的行业�
 ### 欧盟人工智能法（Regulation (EU) 2024/1689）
 
 AI Act于2024年6月13日通过，建立了全球最全面的人脸识别技术法律框架：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="斯特拉斯堡欧洲议会全体会议厅" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲议会全体会议厅<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **禁止行为（第5条）：** AI Act禁止在公共可访问空间中为执法目的使用实时远程生物识别系统，但有三项狭窄例外：针对绑架、贩运或性剥削特定被害人的定向搜索；预防对生命的具体、重大且即将发生的威胁或可合理预见的恐怖袭击；以及识别涉嫌实施法规中列明的特定严重刑事犯罪的人员。每项例外均需事先获得司法授权（紧急情况下须在24小时内获得授权）。
 
@@ -132,6 +153,11 @@ GDPR第9条提供了在缺乏有效法律依据情况下禁止为识别目的处
 **Gaughran v. United Kingdom (Application No. 45245/15, Judgment of February 13, 2020)：** 法院认定，警方无限期保留因任何可记录犯罪（无论严重程度）被定罪者的照片、指纹和DNA档案违反了第8条。法院强调生物识别数据的保留必须符合比例性原则，并须有包括审查和删除可能性在内的有意义的保障措施。
 
 **Glukhin v. Russia (Application No. 11519/20, Judgment of July 4, 2023)：** 在一起涉及人脸识别监控的重要案件中，法院认定俄罗斯使用人脸识别技术识别并随后逮捕政治抗议者违反了公约第8条和第10条。法院裁定，人脸识别技术使用缺乏充分的法律保障，加之对表达自由的寒蝉效应，使该监控行为不符合比例性要求。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院大楼<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧洲委员会倡议
 

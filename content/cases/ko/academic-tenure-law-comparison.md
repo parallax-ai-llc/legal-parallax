@@ -4,7 +4,8 @@ name: "학술 정년 제도: 국가 간 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "고등교육법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Old_building_of_Heidelberg_University.JPG/1280px-Old_building_of_Heidelberg_University.JPG"
+imageCredit: "Avi1111 dr. avishai teicher, <a href=\"https://commons.wikimedia.org/wiki/File:Old_building_of_Heidelberg_University.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Academic_tenure"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-16"
 한국의 학술 정년 제도는 위계적 교육 전통과 고등교육 거버넌스에서의 국가의 중심 역할을 반영한다:
 
 **고등교육법:** 제14조~제17조가 대학 교원의 범주를 확립한다: 교수, 부교수, 조교수, 강사. 이 법은 상세한 임용 및 정년 규정을 대통령령과 기관 규정에 위임한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Seoul_National_University_Main_Gate_at_Night.jpg" alt="서울대학교 정문." loading="lazy" />
+<figcaption>서울대학교 정문.<span class="credit">Lawlite, <a href="https://commons.wikimedia.org/wiki/File:Seoul_National_University_Main_Gate_at_Night.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **교육공무원법:** 국립 및 공립대학 교수에 대해 이 법은 정년이 보장되는 공무원 지위를 확립한다. 제47조는 교수의 정년을 65세로 규정하여, 임용부터 의무 퇴직까지의 사실상 정년 기간을 만든다.
 
@@ -72,6 +78,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 미국의 학술 정년은 법적 권리라기보다는 주로 계약적이고 기관적인 장치로, AAUP의 규범적 체계에 근거하며 기관 정책과 단체교섭 협약을 통해 이행된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Harvard_Yard_im_Sommer.jpg/1280px-Harvard_Yard_im_Sommer.jpg" alt="매사추세츠주 케임브리지의 하버드 대학교 하버드 야드." loading="lazy" />
+<figcaption>매사추세츠주 케임브리지의 하버드 대학교 하버드 야드.<span class="credit">Marco Almbauer, <a href="https://commons.wikimedia.org/wiki/File:Harvard_Yard_im_Sommer.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### AAUP 1940년 원칙 선언
 
@@ -121,6 +132,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 독일의 학술 임용 제도는 검토된 모든 관할권 중 정년 교수에게 가장 강력한 고용 보호를 제공하며, Berufsbeamtentum의 헌법적 보장에 근거한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="카를스루에에 있는 독일 연방헌법재판소의 도서관과 법정." loading="lazy" />
+<figcaption>카를스루에에 있는 독일 연방헌법재판소의 도서관과 법정.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Habilitation 전통
 
@@ -174,6 +190,11 @@ Hausberufungsverbot(내부 임용 금지)는 전통적으로 대학이 자체 �
 ### EU 기본권 헌장
 
 **Article 13:** "예술과 과학적 연구는 제약 없이 자유이다. 학문의 자유는 존중되어야 한다." 이 조항은 직접적으로 정년 제도를 요구하지는 않지만, 회원국이 학문의 자유를 보호하기에 충분한 제도적 체계를 유지할 것이라는 헌법 수준의 기대를 확립하며, 이는 실제로 학자에 대한 의미 있는 고용 보호를 요구한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크에 있는 유럽연합 사법재판소." loading="lazy" />
+<figcaption>룩셈부르크에 있는 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Directive 1999/70/EC와 학술 고용
 

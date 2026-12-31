@@ -4,7 +4,8 @@ name: "株主の権利：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["会社法", "証券規制", "投資家保護"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Broad_Street_facade%2C_20231002_1720_1842.jpg/1280px-New_York_Stock_Exchange_Broad_Street_facade%2C_20231002_1720_1842.jpg"
+imageCredit: "Jakub Hałun, <a href=\"https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Broad_Street_facade,_20231002_1720_1842.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shareholder"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 
 韓国は、財閥の支配株主の権力に対する対抗手段の必要性に主として駆動されて、少数株主の権利を段階的に強化してきた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="ソウルの韓国取引所。上場会社の株主権は商法と資本市場法が規律する。" loading="lazy" />
+<figcaption>ソウルの韓国取引所。上場会社の株主権は商法と資本市場法が規律する。<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 代表訴訟（주주대표소송）
 
 商法第403条は、発行済株式の0.01%以上を少なくとも6ヶ月間保有する株主が、義務に違反した取締役に対して会社のために代表訴訟を提起することを認めている。この閾値は世界的にも最も低い水準であり、少数株主による執行を可能にするという韓国の政策的優先事項を反映している。
@@ -57,6 +63,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 米国の株主の権利は州会社法と連邦証券規制によって規律されており、デラウェア州法が事実上の全国基準として機能している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Leonard_L._Williams_Justice_Center.jpg/1280px-Leonard_L._Williams_Justice_Center.jpg" alt="米国会社法の中心的な裁判所であるデラウェア州衡平法裁判所が入るウィルミントンのレナード・L・ウィリアムズ司法センター。" loading="lazy" />
+<figcaption>米国会社法の中心的な裁判所であるデラウェア州衡平法裁判所が入るウィルミントンのレナード・L・ウィリアムズ司法センター。<span class="credit">Farragutful, <a href="https://commons.wikimedia.org/wiki/File:Leonard_L._Williams_Justice_Center.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 代表訴訟
 
@@ -84,6 +95,11 @@ DGCL第220条は株主に「正当な目的」のために会社の株主名簿�
 
 ドイツの株主の権利は、株主保護と二層取締役会構造の制度的安定性との均衡を反映している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所(BGH)。会社法担当部が株式法(AktG)に基づく株主総会決議取消訴訟を判断する。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所(BGH)。会社法担当部が株式法(AktG)に基づく株主総会決議取消訴訟を判断する。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 株主総会における権利
 
 ドイツの株主は主として年次株主総会（Hauptversammlung）においてその権利を行使する。AktGは広範な総会権利を付与している：
@@ -109,6 +125,11 @@ AktG第127a条は電子株主フォーラムを規定しており、株主は電
 ### ECHRによる株主の権利の保護
 
 ECHRは株主の権利を第1議定書第1条に基づいて保護される財産権として認めている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="株主権指令を提案した欧州委員会が置かれるブリュッセルのベルレモン・ビル。" loading="lazy" />
+<figcaption>株主権指令を提案した欧州委員会が置かれるブリュッセルのベルレモン・ビル。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Sovtransavto Holding v. Ukraine (Application No. 48553/99, Judgment of July 25, 2002)：** 裁判所は、ウクライナ当局が不規則な株式移転の登録を通じて申立人の持株に干渉した事案において、第1議定書第1条の違反を認定した。この判決は、株式が条約の意味における「所有物」に該当することを確立した。
 

@@ -4,7 +4,8 @@ name: "保险合同法：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "保险法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/London_-_The_Lloyd%27s_building_%2832443440187%29.jpg/1280px-London_-_The_Lloyd%27s_building_%2832443440187%29.jpg"
+imageCredit: "Fred Romero from Paris, France, <a href=\"https://commons.wikimedia.org/wiki/File:London_-_The_Lloyd%27s_building_(32443440187).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Insurance_law"
 lastUpdated: "2026-03-16"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-16"
 **大法院判决2015Da243347号（2018年）：** 法院阐明了保险欺诈案件中的举证责任，认定虽然保险人根据第659条承担证明故意造成损失的最终举证责任，但包括被保险人的时间安排、情况和经济动机在内的间接证据可以建立初步证据，从而转移举证责任。
 
 **大法院判决2019Da292530号（2021年）：** 法院就汽车保险中的代位求偿权作出裁判，认定保险人根据第682条享有的代位求偿权包括根据《机动车损害赔偿保障法》(자동차손해배상 보장법)向未投保驾驶人追偿的权利。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="首尔瑞草洞韩国大法院" loading="lazy" />
+<figcaption>就保险人条款说明义务范围形成判例的韩国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 消费者保护
 
@@ -133,6 +139,11 @@ VVG于2008年1月1日生效，规范德国保险合同法的各个方面。改�
 ### 监管框架（VAG与Solvency II）
 
 《保险监管法》(Versicherungsaufsichtsgesetz, VAG)将Solvency II指令(2009/138/EC)转化为德国法律。联邦金融监管局(Bundesanstalt für Finanzdienstleistungsaufsicht, BaFin)行使审慎监管权，包括授权、持续偿付能力监测、治理要求和自身风险与偿付能力评估(ORSA)。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Frankfurt%2C_Bafin.JPG/1280px-Frankfurt%2C_Bafin.JPG" alt="法兰克福的德国联邦金融监管局（BaFin）" loading="lazy" />
+<figcaption>依据《保险监管法》（VAG）和偿付能力II对德国保险公司实施审慎监管的联邦金融监管局（BaFin）。<span class="credit">Karsten11, <a href="https://commons.wikimedia.org/wiki/File:Frankfurt,_Bafin.JPG">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Solvency II三支柱体系：** 第一支柱（定量要求：偿付能力资本要求(SCR)和最低资本要求(MCR)）；第二支柱（定性要求：治理、风险管理、ORSA）；第三支柱（报告和披露要求）。
 

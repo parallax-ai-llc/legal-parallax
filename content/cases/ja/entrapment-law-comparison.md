@@ -4,7 +4,8 @@ name: "おとり捜査：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑事手続", "警察権限", "憲法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1280px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg"
+imageCredit: "ajay_suresh, <a href=\"https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Entrapment"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ lastUpdated: "2026-03-11"
 
 **2005Do1247判決（2005年）：** 大法院はおとり捜査の主張を評価するための決定的な枠組みを確立し、2つのカテゴリーを区別した：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル・瑞草洞の韓国大法院庁舎。" loading="lazy" />
+<figcaption>ソウル・瑞草洞の韓国大法院庁舎。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **機会提供型おとり捜査（기회제공형 함정수사）：** 被疑者がすでに犯意または素因を有しており、警察が計画された犯罪の実行の機会を提供し、または促進するにすぎない場合、捜査は適法であり、得られた証拠は証拠能力を有する。この形態のおとり捜査は正当な捜査技法とみなされる。
 
 **犯意誘発型おとり捜査（범의유발형 함정수사）：** 犯罪を犯す事前の素因を有していない者に対し、警察が執拗な勧誘、脆弱性の利用、または欺罔的誘引を通じて積極的に犯意を創出する場合、捜査は違法である。かかる方法により得られた証拠は刑事訴訟法第308条の2（위법수집증거 배제법칙）に基づき排除され、被告人は無罪とされうる。
@@ -67,6 +73,11 @@ lastUpdated: "2026-03-11"
 ### 主観的テスト（連邦の多数派アプローチ）
 
 **Sorrells v. United States, 287 U.S. 435 (1932)：** 最高裁判所は、覆面捜査官にウィスキーの販売を説得された禁酒法時代の被告人の事件において、おとり捜査の抗弁を初めて認定した。Hughes判事の多数意見は、抗弁は被告人の素因にかかるとし、「決定的な問題」は「被告人が、その犯罪のために自らの官吏の創造的活動の産物である申し立てられた犯罪について政府が処罰しようとしている、本来であれば無辜の者であるかどうか」であると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の米国連邦最高裁判所。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Sherman v. United States, 356 U.S. 369 (1958)：** 裁判所は、政府の情報提供者が回復中の薬物依存者である被告人に麻薬の入手を繰り返し求めた事件において主観的テストを再確認した。裁判所は有罪判決を破棄し、政府の行為が「無辜の当事者の弱点につけ込み、本来であれば試みなかったであろう犯罪に巧みに誘導した」と認定した。
 
@@ -100,6 +111,11 @@ StPO第110a条は、薬物密売、組織犯罪、テロリズム、および国
 
 連邦通常裁判所（Bundesgerichtshof）は、警察による犯罪誘発が基本法第20条第3項に基づく法の支配（Rechtsstaatsprinzip）に由来する公正裁判原則（faires Verfahren）に違反すると判示している：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="連邦通常裁判所(BGH)が置かれるカールスルーエの大公世子宮殿。" loading="lazy" />
+<figcaption>連邦通常裁判所(BGH)が置かれるカールスルーエの大公世子宮殿。<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **BGH, 1 StR 148/84 (1984)：** BGHは、警察の犯罪誘発が大幅な刑の軽減を要する量刑上の軽減事由を構成するが、無罪判決または手続の停止を義務付けるものではないことを確立した。
 
 **BGH, 2 StR 97/14 (2015)（Furcht後）：** ECHRのFurcht v. Germanyにおける判決を受けて、BGHは、国家の誘発に起因するおとり捜査は、単なる刑の軽減ではなく、誘発の結果として得られた証拠の排除または例外的な場合には手続の停止により救済されなければならないとするアプローチに修正した。
@@ -121,6 +137,11 @@ StPO第110a条は、薬物密売、組織犯罪、テロリズム、および国
 ### ECHR第6条第1項――公正な裁判を受ける権利
 
 ECHRはいかなる制度よりも最も保護的なおとり捜査防止の枠組みを展開しており、警察の教唆を公正な裁判を受ける権利の根本的な侵害として扱っている：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の大法廷。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の大法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Teixeira de Castro v. Portugal、申立番号 25829/94、1998年6月9日判決：** 2名の覆面警察官が司法的許可なしに仲介者を通じて申立人に接触し、ヘロインの提供を求めた。犯罪歴がなく捜査対象でもなかった申立人は第三者から薬物を入手し、引渡し時に逮捕された。裁判所は全員一致で第6条第1項違反を認定し、「2名の警察官はTeixeira de Castro氏の犯罪活動を本質的に受動的な方法で捜査するにとどまらず、犯罪の実行を教唆するような影響力を行使した」と判示した。この判決は、警察は「本質的に受動的」な捜査を超えてはならないという基本原則を確立した。
 

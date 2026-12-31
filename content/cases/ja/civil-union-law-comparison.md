@@ -4,7 +4,8 @@ name: "シビルユニオン：多法域間法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["家族法", "市民的権利", "LGBTQ+の権利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Rainbow_flag_in_San_Francisco.jpg/1280px-Rainbow_flag_in_San_Francisco.jpg"
+imageCredit: "Burkhard Mücke, <a href=\"https://commons.wikimedia.org/wiki/File:Rainbow_flag_in_San_Francisco.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Civil_union"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-11"
 ### 大法院2023年判決
 
 **大法院判決2022두36728（2023年7月21日）:** この画期的な判決において、大法院は、同性パートナーが国民健康保険法（국민건강보험법）に基づく被扶養者保険の適用を受ける資格があると判示した。この事案は、2019年に公の結婚式を行った同性カップル、ソ・ソンウクとキム・ヨンミンに関するものであった。ソがキムを健康保険の被扶養者として届け出たところ、国民健康保険公団（NHIS）は当初その届出を受理したが、その後、同性パートナーは被扶養者に該当しないとして取り消した。大法院はこの取消しを覆し、NHISの解釈は過度に狭く、法律の「配偶者」（배우자）への言及は健康保険の目的上、同性パートナーを含むと解釈すべきであると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの大法院庁舎" loading="lazy" />
+<figcaption>大法院は2022ドゥ36728判決（2023年7月21日）で、同性パートナーにも国民健康保険法上の被扶養者資格が認められると判断した。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 この判決は、同性婚を合法化したものでもシビルユニオンの枠組みを確立したものでもないが、韓国法における同性カップルの権利の司法上初の承認となった。
 
@@ -81,6 +87,11 @@ lastUpdated: "2026-03-11"
 
 **United States v. Windsor, 570 U.S. 744 (2013):** 連邦最高裁判所は、婚姻を男女間のものと連邦法上定義していた婚姻防衛法（DOMA）第3条を違憲と判断した。Kennedy判事の多数意見は、DOMAが法的に婚姻した同性カップルを、1,000以上の連邦法令及びプログラムにおいて異性カップルと異なる取扱いをすることにより、修正第5条のデュープロセス及び平等保護の原則に違反すると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>連邦最高裁判所は United States v. Windsor（2013年）で婚姻防衛法（DOMA）第3条を違憲とし、Obergefell v. Hodges（2015年）で各州に同性婚の許可を義務づけた。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Obergefell v. Hodges, 576 U.S. 644 (2015):** 連邦最高裁判所は、修正第14条がすべての州に同性婚の許可及び承認を義務付けると判示した。Kennedy判事の多数意見は、この権利をデュープロセス条項（婚姻する基本的権利）と平等保護条項（性的指向に基づく差別）の双方に基礎づけた。
 
 ### 婚姻尊重法（2022年）
@@ -117,6 +128,11 @@ Dobbs v. Jacksonの後のObergefellの安定性に対する懸念を受けて、
 
 連邦憲法裁判所は、一連の判決を通じて生活パートナーシップと婚姻との差異を体系的に解消した：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="カールスルーエの連邦憲法裁判所庁舎" loading="lazy" />
+<figcaption>連邦憲法裁判所は 1 BvF 1/01（2002年）以降、登録生活パートナーシップと婚姻との差異を段階的に解消してきた。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BVerfG 1 BvF 1/01 (2002):** 裁判所はLPartGの合憲性を支持し、同性カップルのための登録パートナーシップの創設は、生活パートナーシップが婚姻を減じるものではないため、基本法第6条第1項（婚姻と家族の保護）に違反しないと判示した。
 
 **BVerfG 1 BvR 1164/07 (2009):** 裁判所は、登録パートナーを公務員年金制度の遺族年金給付から排除することを違憲と判断し、第3条第1項（平等）違反を認定した。
@@ -128,6 +144,11 @@ Dobbs v. Jacksonの後のObergefellの安定性に対する懸念を受けて、
 ### すべての人のための婚姻法（Ehe für alle, 2017年）
 
 2017年6月30日、連邦議会は393対226で同性カップルに婚姻を開放する法案を可決した。メルケル首相は反対票を投じたが、自由投票を認めた。法律は2017年10月1日に施行された。主要な規定：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="連邦議会が置かれるベルリンの帝国議会議事堂" loading="lazy" />
+<figcaption>連邦議会は2017年6月30日、賛成393・反対226で同性カップルに婚姻を開放し、同法は2017年10月1日に施行された。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 - 同性カップルは婚姻のすべての権利及び義務を伴って婚姻することができる
 - 既存の生活パートナーシップは申請により婚姻に転換することができる
@@ -142,6 +163,11 @@ Dobbs v. Jacksonの後のObergefellの安定性に対する懸念を受けて、
 
 **Schalk and Kopf v. Austria (Application No. 30141/04, June 24, 2010):** 大法廷は、ECHR第12条は加盟国に同性カップルに婚姻を開放することを義務付けていないと判示した。ただし、裁判所は、安定した関係にある同性カップルが第8条に基づく「家族生活」の概念に含まれることを初めて認めた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの裁判所は Schalk and Kopf v. Austria（2010年）から Fedotova and Others v. Russia に至るまで、同性カップルの法的承認を求める方向へ進んできた。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Oliari and Others v. Italy (Application No. 18766/11, July 21, 2015):** 裁判所は第8条違反を認定し、イタリアが同性カップルに対していかなる形態の法的承認（婚姻もシビルユニオンも）も提供しなかったことは私生活及び家族生活の尊重に対する権利を侵害すると判示した。裁判所は、欧州評議会加盟国の過半数が既に何らかの形態の承認を提供していることに留意し、イタリアは競合する利益間の公正な均衡を達成しなかったと判断した。
 
 **Fedotova and Others v. Russia (Application No. 40792/10, Grand Chamber, January 17, 2023):** 大法廷は第8条違反を認定し、ロシアがシビルユニオンや登録パートナーシップを含め、同性カップルに対するいかなる形態の法的承認も一切拒否したことは私生活及び家族生活の尊重に対する権利を侵害すると判示した。
@@ -149,6 +175,11 @@ Dobbs v. Jacksonの後のObergefellの安定性に対する懸念を受けて、
 ### EU自由移動
 
 **Coman v. Romania (Case C-673/16, CJEU, June 5, 2018):** 欧州司法裁判所は、加盟国は指令2004/38/ECに基づく派生的居住権の付与のために、他の加盟国で締結された同性婚を承認しなければならず、たとえ当該加盟国が国内で同性婚を認めていなくともそうであると判示した。指令における「配偶者」の用語は性別中立的であり、同性の配偶者を含む。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>司法裁判所は Coman v. Romania（2018年）で、加盟国は居住権に関して他の EU 加盟国で成立した同性婚を承認しなければならないと判断した。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **指令2004/38/EC（自由移動指令）:** 第2条(2)(b)は、受入加盟国の法律が登録パートナーシップを婚姻と同等に扱う場合、登録パートナーを家族の構成員に含めている。
 

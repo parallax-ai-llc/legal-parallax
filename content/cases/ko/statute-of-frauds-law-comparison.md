@@ -4,7 +4,8 @@ name: "사기방지법과 서면 요건: 관할권 간 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "계약법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/King_Charles_II_by_John_Michael_Wright_or_studio.jpg/1280px-King_Charles_II_by_John_Michael_Wright_or_studio.jpg"
+imageCredit: "John Michael Wright, <a href=\"https://commons.wikimedia.org/wiki/File:King_Charles_II_by_John_Michael_Wright_or_studio.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Statute_of_frauds"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 한국 계약법은 합의주의(의사주의)의 대륙법 원칙을 따르며, 이에 따라 계약은 서면 작성 여부에 관계없이 의사의 합치(합의)에 의해 완성된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원. 한국법은 원칙적으로 계약서 작성을 요구하지 않지만, 민법 제428조의2에 따라 보증은 서면으로 해야 한다." loading="lazy" />
+<figcaption>서울 서초동의 대법원. 한국법은 원칙적으로 계약서 작성을 요구하지 않지만, 민법 제428조의2에 따라 보증은 서면으로 해야 한다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **민법(민법):** 민법은 일반적인 사기방지법에 해당하는 규정을 포함하지 않는다. 제105조가 계약의 자유를 확립하고, 제527조 이하가 일반적인 서면 요건을 부과하지 않고 계약의 성립을 규율한다. 부동산 매매를 위한 구두 계약을 포함한 구두 계약은 당사자 간에 유효하고 집행 가능하다.
 
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 미국의 사기방지법은 특정 중요 계약에 대한 서면 증거를 요구하여 사기와 위증을 방지하기 위해 제정된 1677년 영국의 사기방지법(29 Car. 2 c. 3)에 직접적으로 소급된다. 모든 미국 주(및 컬럼비아 특별구)는 사기방지법의 어떤 형태를 제정하였으나, 적용되는 구체적 계약 범주와 이용 가능한 예외는 다양하다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Uniform_Commercial_Code.jpg/1280px-Uniform_Commercial_Code.jpg" alt="통일상법전(UCC). 제2-201조는 500달러 이상 물품 매매에 서면을 요구한다." loading="lazy" />
+<figcaption>통일상법전(UCC). 제2-201조는 500달러 이상 물품 매매에 서면을 요구한다.<span class="credit">Coolcaesar at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Uniform_Commercial_Code.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 전통적 범주
 
@@ -103,6 +114,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 독일법은 법적 형식 요건에 관하여 어떤 법률 체계에서든 가장 포괄적이고 세분화된 체계 중 하나를 제공하며, 이는 법적 형식에 대한 대륙법 전통의 체계적 접근을 반영한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(BGH). BGB 제311b조에 따라 토지 양도 계약은 공증(notarielle Beurkundung)을 받아야 한다." loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH). BGB 제311b조에 따라 토지 양도 계약은 공증(notarielle Beurkundung)을 받아야 한다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 형식 범주 (BGB §§ 125-129)
 

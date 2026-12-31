@@ -4,7 +4,8 @@ name: "Censorship and Expression Control: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Media Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Index_Librorum_Prohibitorum_1.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Index_Librorum_Prohibitorum_1.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Censorship"
 lastUpdated: "2026-03-16"
@@ -41,6 +42,11 @@ Egypt developed a distinctive form of political censorship through the practice 
 
 The theological significance of damnatio memoriae in Egypt was profound. Since the Egyptians believed that the survival of the name was essential for continued existence in the afterlife, the erasure of a person's name from all monuments was tantamount to the destruction of their eternal existence -- the most severe punishment imaginable. The Edict of Horemheb (ca. 1300 BCE), while primarily concerned with official corruption, also addressed the punishment of officials whose names were to be erased from monuments, demonstrating the legal formalization of this practice.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Kairo_Museum_Statue_Echnaton_01.jpg/1280px-Kairo_Museum_Statue_Echnaton_01.jpg" alt="Statue of Akhenaten in the Egyptian Museum, Cairo; his successors tried to erase his name from the record." loading="lazy" />
+<figcaption>Statue of Akhenaten in the Egyptian Museum, Cairo; his successors tried to erase his name from the record.<span class="credit">Olaf Tausch, <a href="https://commons.wikimedia.org/wiki/File:Kairo_Museum_Statue_Echnaton_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## Roman Law
 
 ### The Censor and the Regimen Morum
@@ -65,6 +71,11 @@ The most notorious act of censorship in Chinese history was the Burning of the B
 
 The historical accuracy of this account has been debated by scholars (the scale of the destruction may have been exaggerated by Han dynasty historians hostile to the Qin), but the episode became the paradigmatic example of political censorship in Chinese legal and political thought. Confucian scholars subsequently invoked the "Qin burning" as the ultimate cautionary tale against tyrannical government, and the tension between the ruler's desire to control expression and the scholar's duty of remonstrance (諫, jian) became a central theme of Chinese political-legal thought.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Qin_Shi_Huang.jpg" alt="Qin Shi Huang, the first emperor, who ordered the burning of books in 213 BCE (later portrait)." loading="lazy" />
+<figcaption>Qin Shi Huang, the first emperor, who ordered the burning of books in 213 BCE (later portrait).<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Qin_Shi_Huang.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### The Literary Inquisition (文字獄, Wenziyu)
 
 The literary inquisition (文字獄, wenziyu, literally "prison of written characters") refers to the systematic persecution of authors, publishers, and readers for textual content deemed seditious, anti-dynastic, or offensive to ruling sensibilities. While literary prosecutions occurred in every dynasty, the practice reached its zenith under the Qing dynasty (1644-1912), particularly during the reigns of the Kangxi (1661-1722), Yongzheng (1722-1735), and Qianlong (1735-1796) emperors.
@@ -74,6 +85,11 @@ The Manchu Qing dynasty was particularly sensitive to expressions that could be 
 The Qianlong Emperor's literary inquisition (1772-1788), conducted in conjunction with the compilation of the Siku Quanshu (四庫全書, Complete Library of the Four Treasuries), was the most systematic campaign of textual censorship in pre-modern history. Under the guise of a grand bibliographic project to collect and catalog all important works, the imperial commission systematically identified texts containing anti-Manchu, anti-Qing, or otherwise objectionable content. Over 2,600 titles were ordered destroyed, with additional titles subjected to textual emendation (the deletion or alteration of offensive passages). Scholars who possessed prohibited texts were prosecuted, with penalties ranging from imprisonment to execution.
 
 The legal basis for the literary inquisition was found in the Qing Code's provisions on sedition and treason. The Da Qing Lüli (大清律例, Qing Code) prescribed severe penalties for "treasonous words" (大逆不道之言, dani budao zhi yan), including collective punishment (族誅, zuzhu, execution of the offender's clan to varying degrees). The broad and vague language of these provisions gave authorities wide discretion in determining what constituted prohibited expression.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/59/Portrait_of_the_Qianlong_Emperor_in_Court_Dress.jpg" alt="The Qianlong Emperor in court dress; his reign saw the harshest phase of the literary inquisition." loading="lazy" />
+<figcaption>The Qianlong Emperor in court dress; his reign saw the harshest phase of the literary inquisition.<span class="credit">Unidentified painter, <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_the_Qianlong_Emperor_in_Court_Dress.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## Islamic Law
 
@@ -112,6 +128,11 @@ The enforcement of the Index was entrusted to the Congregation of the Index (est
 English censorship law developed through the licensing system, which required all publications to receive official approval before printing. The earliest systematic licensing was established by the Star Chamber Decree of 1586, which required all books to be approved by the Archbishop of Canterbury or the Bishop of London before printing. The Licensing of the Press Act 1662 (14 Car. II c. 33) formalized this system, requiring all books to be registered with the Stationers' Company and licensed by designated officials.
 
 The licensing system was attacked by John Milton in Areopagitica (1644), one of the most eloquent defenses of press freedom in the English language: "Give me the liberty to know, to utter, and to argue freely according to conscience, above all liberties." Milton argued that prior restraint was both ineffective and contrary to the search for truth: "Who kills a man kills a reasonable creature, God's image; but he who destroys a good book kills reason itself." Despite Milton's eloquence, the licensing system survived until the Licensing Act lapsed without renewal in 1695 -- not because Parliament accepted the principle of press freedom, but because the Act's practical operation was deemed cumbersome and ineffective.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Title_page_of_Areopagitica.png/1280px-Title_page_of_Areopagitica.png" alt="Title page of John Milton's Areopagitica (1644), a plea against pre-publication licensing." loading="lazy" />
+<figcaption>Title page of John Milton's Areopagitica (1644), a plea against pre-publication licensing.<span class="credit">John Milton, <a href="https://commons.wikimedia.org/wiki/File:Title_page_of_Areopagitica.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Seditious Libel and Press Freedom
 

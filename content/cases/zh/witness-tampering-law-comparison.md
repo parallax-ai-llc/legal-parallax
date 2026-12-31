@@ -4,7 +4,8 @@ name: "妨害证人：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "法庭程序", "司法廉洁"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG"
+imageCredit: "Adrian Grycuk, <a href=\"https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en\">CC BY-SA 3.0 pl</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Witness_tampering"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ lastUpdated: "2026-03-11"
 
 **前情报首长戒严案（2025-2026）：** 在与所谓戒严涉嫌的相关程序中，前情报官员在拘押听证中面临包括恐吓证人和毁灭证据在内的指控。该案凸显了在政治敏感起诉中国家安全与证人保护的交集。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="首尔韩国大法院" loading="lazy" />
+<figcaption>韩国大法院，《刑法》伪证、教唆伪证及毁灭证据案件的终审法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 法律框架
@@ -90,6 +96,11 @@ lastUpdated: "2026-03-11"
 
 **美国诉Tyler案（第三巡回法院）：** 确认政府无需证明在被告人实施妨害证人罪时联邦调查正在进行中，进一步加强了第1512条的预防功能。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="美国最高法院大楼" loading="lazy" />
+<figcaption>2005年一致推翻安达信妨碍司法定罪的美国最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 证人安全项目（WITSEC）
 
 由1970年《有组织犯罪控制法》设立并由美国法警局管理，WITSEC为面临报复威胁的证人提供全面保护。该项目包括身份变更、迁居、住房援助、医疗和就业支持。根据近期报告，自项目成立以来已有19,000多名证人和家属在该项目下受到保护。WITSEC在有组织犯罪和恐怖主义起诉中尤为重要。
@@ -99,6 +110,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国通过《刑法典》（Strafgesetzbuch, StGB）的几项规定而非单一专门法规处理妨害证人。相关规定属于第10章（虚假未宣誓证词和伪证）和第21章（妨害刑罚）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Karlsruhe_BGH_2.jpg/1280px-Karlsruhe_BGH_2.jpg" alt="卡尔斯鲁厄德国联邦最高法院(BGH)" loading="lazy" />
+<figcaption>卡尔斯鲁厄联邦最高法院(BGH)，妨碍刑罚(Strafvereitelung)和虚假证言案件的最高刑事上诉审法院。<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_BGH_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 第258条：妨害司法（Strafvereitelung）
 
@@ -157,6 +173,11 @@ lastUpdated: "2026-03-11"
 **Schatschaschwili诉德国案（2015，大法庭）：** 法院进一步发展了Al-Khawaja框架，明确法院必须评估：(1) 证人不出席是否有正当理由；(2) 缺席证人的证据是否是定罪的唯一或决定性依据；(3) 是否有足够的反向平衡因素补偿辩方所处的妨碍。
 
 **Kaste和Mathisen诉挪威案（2006）：** 法院发现，在没有充分反向平衡保障措施的情况下使用匿名证人证词违反了第6条，重申证人保护措施不得不成比例地侵犯辩护权。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡欧洲人权法院大楼" loading="lazy" />
+<figcaption>在Doorson案、Al-Khawaja案和Schatschaschwili案中确立匿名证人与缺席证人审查标准的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧盟指令2012/29/EU：被害人权利指令
 

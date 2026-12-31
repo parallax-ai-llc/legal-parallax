@@ -4,7 +4,8 @@ name: "谋杀罪法律：跨司法管辖区比较"
 date: "2025-02-25"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "比较法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Murder"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-11"
 
 **Glossip v. Oklahoma, 604 U.S. ___ (2025)：** 最高法院推翻了Richard Glossip的谋杀定罪和死刑判决，认定检察官允许关键证人在从未看过精神科医生一事上作虚假证词，同时隐瞒了其双相情感障碍诊断和锂盐处方的证据，违反了正当程序。Sotomayor大法官代表多数意见（与Roberts、Kagan、Kavanaugh和Jackson一致）撰写判决，裁定被隐瞒的精神科证据具有实质性，因为它削弱了将Glossip与雇凶杀人联系起来的唯一证人的可信度。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="2025年撤销理查德·格洛西普谋杀定罪的美国最高法院" loading="lazy" />
+<figcaption>2025年撤销理查德·格洛西普谋杀定罪的美国最高法院<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Dempsey v. State（佐治亚州，2026年）：** 佐治亚州最高法院维持了一项完全基于间接证据和数字证据的重罪谋杀定罪——特别是被告的Instagram账户将其与一起导致两人死亡的毒品交易联系起来。没有目击证人指认被告；没有实物证据证明他在现场。
 
 ### 死刑
@@ -66,6 +72,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国刑法在谋杀罪（Mord，§211 StGB）和故意杀人罪（Totschlag，§212 StGB）之间划定了独特的严格界限。与普通法系不同，这一区分不以预谋为依据，而是取决于是否存在特定的"谋杀特征"。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="卡尔斯鲁厄的联邦最高法院(BGH)" loading="lazy" />
+<figcaption>卡尔斯鲁厄的联邦最高法院(BGH)<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 **谋杀罪（§211）——强制性终身监禁**，当杀人者出于以下情形行为时：
 - 出于嗜血、性满足、贪婪或其他卑劣动机
@@ -96,6 +107,11 @@ lastUpdated: "2026-03-11"
 ### 里程碑案例
 
 **McCann v. United Kingdom (1995)：** 英国特种空勤团士兵在直布罗陀击毙三名爱尔兰共和军成员。法院认定，虽然士兵对即时威胁的真诚信念是合理的，但行动的整体规划和控制使用了不成比例的武力，违反了第2条。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲人权法院<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Osman v. United Kingdom (1998)：** 一名跟踪者在警方未对反复的死亡威胁采取行动后杀害了申请人的丈夫。法院确立了当局知道或应当知道存在真实且即时的威胁时，国家有采取预防性行动措施保护生命的积极义务。
 

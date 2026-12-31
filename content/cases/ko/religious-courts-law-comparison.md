@@ -4,7 +4,8 @@ name: "종교 법원: 다관할권 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["종교법", "민사소송법", "헌법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/dc/Roman_Rota.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Roman_Rota.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Religious_law"
 lastUpdated: "2026-03-11"
@@ -43,6 +44,11 @@ lastUpdated: "2026-03-11"
 
 **대법원 2006다23312 판결(2009) -- 교회 재산 분쟁:** 대법원은 민사법원이 교회 재산 분쟁에 대한 관할권을 가지며, 재산 소유권 문제에서 종교 기관에 대한 존중보다 "법의 중립적 원칙"을 적용해야 한다고 판시하였다. 법원은 지역 교회가 교단에서 분리되는 경우, 재산 소유권은 정관, 재산 등기 및 적용 가능한 민사법 원칙에 따라 결정된다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원." loading="lazy" />
+<figcaption>서울 서초동의 대법원.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **대법원 2011다48764 판결(2013) -- 성직자 징계:** 법원은 종교적 자율성 원칙을 인정하여, 분쟁이 순수하게 교회 내부 문제인 경우 민사법원이 일반적으로 종교 단체의 내부 징계 결정에 대한 심사를 자제해야 한다고 판시하였다. 그러나 법원은 기본적 시민권이 관련되거나 종교 단체의 자체 절차가 준수되지 않은 경우 개입할 권리를 유보하였다.
 
 **대법원 2014다11888 판결(2017) -- 사찰 운영:** 조계종 내 주지 임명에 관한 분쟁을 다루면서, 법원은 종교 단체의 내부 통치 결정은 재산권이나 기본권 침해가 관련되지 않는 한 민사법원에서 심리할 수 없다고 판시하였다.
@@ -68,6 +74,11 @@ lastUpdated: "2026-03-11"
 종교 중재는 당사자들이 자발적으로 분쟁을 종교 재판소에 회부하기로 합의한 경우 연방중재법(FAA, 9 U.S.C. Section 1 et seq.)에 따라 법적으로 집행 가능하다:
 
 **벳 딘(유대교):** 유대교 종교 법원(바테이 딘)은 할라카(유대법)에 따라 상사 및 가족법 분쟁을 정기적으로 중재한다. 결정은 FAA에 따라 중재 판정으로 집행 가능하다. Meshel v. Ohev Sholom Talmud Torah에서, D.C. 순회법원은 벳 딘 판정이 표준 중재법 원칙에 따라 집행 가능하다고 확인하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/Beth_Din_of_Benghazi.jpg" alt="벤가지의 옛 유대교 랍비 법정(베트 딘)." loading="lazy" />
+<figcaption>벤가지의 옛 유대교 랍비 법정(베트 딘).<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Beth_Din_of_Benghazi.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **이슬람 중재:** 무슬림 중재 재판소는 미국 내 다양한 공동체에서 이슬람 법학(피크흐)에 따라 가족 및 상사 분쟁을 해결하며 운영되어 왔다. 주 법원은 일반적으로 FAA 요건을 충족하고 공서양속에 위반하지 않는 경우 그러한 판정을 집행하여 왔다.
 
@@ -107,6 +118,11 @@ lastUpdated: "2026-03-11"
 
 **BVerfGE 137, 273 (2014) -- 수석의사 결정(Chefarzt-Entscheidung):** 연방헌법재판소는 교회법상 혼인 무효 없이 이혼 후 재혼한 가톨릭 병원 수석의사의 해고를 다루었다. 법원은 바이마르 헌법 제137조 (3)항에 따른 교회 자율성이 충성 의무 부과에 대한 교회의 권리를 보호하지만, 민사법원은 교회 자율성과 직원의 기본권, 특히 사생활권(GG 제2조 (1)항)과 차별 금지(GG 제3조) 간의 균형을 이루어야 한다고 판시하였다. 법원은 고용의 성격, 직원의 역할과 교회의 종교적 사명 간의 근접성, 결과의 심각성을 고려하는 비례성 분석을 요구하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Bundesarbeitsgericht_DSC_3338_b.jpg/1280px-Bundesarbeitsgericht_DSC_3338_b.jpg" alt="에르푸르트의 연방노동법원(Bundesarbeitsgericht)." loading="lazy" />
+<figcaption>에르푸르트의 연방노동법원(Bundesarbeitsgericht).<span class="credit">Alupus, <a href="https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht_DSC_3338_b.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BAG(연방노동법원), 2018년 10월 25일 결정(8 AZR 501/14) -- Egenberger:** CJEU의 사건 C-414/16 (Egenberger v. Evangelisches Werk) 선결적 판결에 따라, 연방노동법원은 교회가 구직자에게 해당 교단의 구성원일 것을 요구하는 것이 관련 활동의 성격에 비추어 진정하고 합법적이며 정당한 직업적 요건인지 여부에 대해 사법적 심사를 받아야 한다고 판시하였다. 이 결정은 교회의 이전에 광범위했던 고용 요건 설정 재량을 상당히 제한하였다.
 
 ### 처벌
@@ -122,6 +138,11 @@ lastUpdated: "2026-03-11"
 ### ECHR 제9조와 종교적 자율성
 
 유럽인권재판소는 종교 공동체의 자율성과 개인의 권리 간의 균형을 이루는 정교한 판례를 발전시켜 왔다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="유럽인권재판소 법정." loading="lazy" />
+<figcaption>유럽인권재판소 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Hasan and Chaush v. Bulgaria (Application No. 30985/96, 대재판부, 2000년 10월 26일):** 대재판부는 종교 공동체의 내부 지도부 분쟁에 대한 국가 개입이 제9조를 위반하였다고 판시하였다. 법원은 "종교 공동체의 자율적 존재는 민주사회에서 다원주의에 불가결하며, 따라서 제9조가 부여하는 보호의 핵심"이라고 판시하였다.
 

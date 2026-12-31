@@ -4,7 +4,8 @@ name: "死刑：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "人权法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg"
+imageCredit: "Stefan Schäfer, Lich, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Capital_punishment"
 lastUpdated: "2026-03-17"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-17"
 
 死刑缓期二年执行（死刑缓期二年执行，"死缓"）是中国特有的制度。《刑法》第50条规定，被判处死缓的罪犯在缓期期间如不故意犯罪，刑期减为无期徒刑；如有重大立功表现，可减为15-20年有期徒刑。第九次修正案增加规定，对于贪污数额特别巨大的案件，法院可同时决定在减为无期徒刑后不得减刑或假释（第383条第4款）。在实践中，绝大多数死缓判决最终减刑，使"死缓"在功能上等同于无期徒刑。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supreme_People%27s_Court_in_Beijing.jpg/1280px-Supreme_People%27s_Court_in_Beijing.jpg" alt="自2007年起复核全部死刑判决的北京最高人民法院" loading="lazy" />
+<figcaption>自2007年起复核全部死刑判决的北京最高人民法院<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Supreme_People%27s_Court_in_Beijing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 执行方式与保密
 
 中国在1997年《刑法》修订和最高人民法院2008年第7号令推动注射死刑后，从以枪决（枪决）为主要执行方式过渡到注射死刑（注射死刑）。流动执行车（流动执行车）配备注射死刑设施，用于没有固定执行设施的地区。执行统计数据根据《保守国家秘密法》（2010年修订）第9条被列为国家秘密。对华基金会、康奈尔死刑全球中心和国际特赦组织根据部分数据、线人信息和媒体监测提供估计，一致认为中国每年执行死刑达数千例。
@@ -54,6 +60,11 @@ lastUpdated: "2026-03-17"
 最高法院的死刑适用框架建立在Bachan Singh v. State of Punjab (1980) 2 SCC 684这一里程碑式判决之上，该判决确认了死刑在宪法第14条、第19条和第21条下的合宪性，但确立了死刑应仅在"最罕见中的罕见案件中，当替代选择无疑已被排除时"适用。萨卡里亚大法官的多数意见确立了权衡加重情节（如预谋、极端残忍、受害者的脆弱性、反社会或令人发指的性质）与减轻情节（如年轻、精神状况、改造可能性、无犯罪前科）的检验标准。
 
 法院在Machhi Singh v. State of Punjab (1983) 3 SCC 470中试图对适用死刑的案件进行分类：（1）犯罪方式（极端残忍、令人恐怖、极为恶劣）；（2）动机（展现完全堕落和卑鄙）；（3）反社会或令人憎恶的性质；（4）规模（受害者人数、社区影响）；（5）受害者身份（儿童、无助者、受保护人群）。尽管有这些指导方针，国家法律大学德里分校39A项目的实证研究记录了显著的不一致：情况相似的被告因司法偏好、地区差异和法律代理质量不同而获得不同的判决。39A项目的《印度死刑报告》（2016年）发现，74.1%的死刑犯来自经济弱势背景，76%来自低种姓（达利特、其他落后阶层）或宗教少数群体。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Supreme_Court_of_India_02.jpg/1280px-Supreme_Court_of_India_02.jpg" alt="在巴肯·辛格案（1980年）中将死刑限于“极罕见中的罕见”案件的印度最高法院" loading="lazy" />
+<figcaption>在巴肯·辛格案（1980年）中将死刑限于“极罕见中的罕见”案件的印度最高法院<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 近期执行
 
@@ -87,6 +98,11 @@ lastUpdated: "2026-03-17"
 
 废除在1996年宪法（第11条："人人有生命权"）中得到巩固，1997年《刑法修正法》第105号以无期徒刑作为最高刑罚取代了死刑。约453名死刑在押囚犯获得了减刑。民意持续支持恢复死刑（民调显示60-70%的支持率），但宪法保护要求三分之二的议会多数才能进行宪法修正，目前没有任何政党推动这一议程。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Constitutional_Court_of_South_Africa_-_Foyer.jpg/1280px-Constitutional_Court_of_South_Africa_-_Foyer.jpg" alt="以首个重大判决S诉Makwanyane案（1995年）废除死刑的南非宪法法院门厅" loading="lazy" />
+<figcaption>以首个重大判决S诉Makwanyane案（1995年）废除死刑的南非宪法法院门厅<span class="credit">Ossewa, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa_-_Foyer.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 拉丁美洲
 
 ### 巴西：根深蒂固的废除
@@ -117,6 +133,11 @@ lastUpdated: "2026-03-17"
 
 宪法法院在第2-3/PUU-V/2007号裁决中确认了毒品犯罪死刑的合宪性，认定其与第28A条（生命权）结合第28J条第2款（限制条款：权利受法律规定的限制，"仅为保障承认和尊重他人权利和自由以及满足基于道德、宗教价值、安全和民主社会公共秩序考量的合理要求"）一致。法院指出，印度尼西亚宪法中的生命权不是绝对的，与欧洲公约更为稳健的保护有所区别。然而，法院规定了死刑执行前在死囚牢房最少等待10年的期限，2024年政府宣布在审查新《刑法典》规定期间暂停执行死刑。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Pemandangan_pesisir_selatan_Nusakambangan.jpg/1280px-Pemandangan_pesisir_selatan_Nusakambangan.jpg" alt="印度尼西亚执行死刑的监狱岛努沙坎巴安南部海岸" loading="lazy" />
+<figcaption>印度尼西亚执行死刑的监狱岛努沙坎巴安南部海岸<span class="credit">Tyo Satriany, <a href="https://commons.wikimedia.org/wiki/File:Pemandangan_pesisir_selatan_Nusakambangan.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 菲律宾：废除-恢复循环
 
 菲律宾在死刑问题上的反复在全球是独一无二的。1987年宪法（第三章第19条第1款）规定："不得处以过高罚款，也不得施加残忍、有辱人格或不人道的处罚。除非基于涉及恶性犯罪的迫切理由，国会此后为此作出规定，否则不得判处死刑。"共和国法令第7659号（1993年）恢复了恶性犯罪的死刑，包括谋杀、强奸、绑架、毒品贩运和贪污。1999年至2006年间，菲律宾通过注射死刑处决了7人（第一例为1999年的利奥·埃切加赖，此前最高法院在People v. Echegaray, G.R. No. 117472, 1996中确认了RA 7659的合宪性）。
@@ -125,11 +146,21 @@ lastUpdated: "2026-03-17"
 
 在杜特尔特执政期间（2016-2022年），众议院通过了第4727号众议院法案恢复毒品相关犯罪的死刑（2017年3月），但参议院未予审议。马科斯政府未将恢复死刑列为优先事项，尽管个别议员继续提交恢复法案。菲律宾于2007年在RA 9346的实施框架下批准了《公民权利和政治权利国际公约第二任择议定书》（旨在废除死刑），为恢复死刑制造了国际法障碍。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Batasang_Pambansa_Plenary_Hall.jpg/1280px-Batasang_Pambansa_Plenary_Hall.jpg" alt="多次辩论恢复死刑的菲律宾众议院全体会议厅" loading="lazy" />
+<figcaption>多次辩论恢复死刑的菲律宾众议院全体会议厅<span class="credit">Congress of the Philippines, <a href="https://commons.wikimedia.org/wiki/File:Batasang_Pambansa_Plenary_Hall.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 比较分析
 
 ### 废除轨迹
 
 全球南方表明废除既非线性也非不可逆的过程。南非通过种族隔离后的宪法转型实现了废除。巴西的废除有着深厚的历史根源，早于现代人权运动。哥伦比亚在一个多世纪前废除了死刑，尽管武装冲突持续不断。墨西哥于2005年在宪法中废除。菲律宾经历了废除、恢复和再次废除。中国减少了死刑罪名但未显示出走向废除的轨迹。印度保留死刑但很少执行。尼日利亚在法律上保留但事实上暂停。印度尼西亚积极执行，主要针对毒品犯罪。这些多样的轨迹挑战了所有国家不可避免地走向废除的目的论假设。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Capital_punishment_in_the_world.png/1280px-Capital_punishment_in_the_world.png" alt="世界各国死刑制度状况地图" loading="lazy" />
+<figcaption>世界各国死刑制度状况地图<span class="credit">Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Capital_punishment_in_the_world.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 宪法框架
 

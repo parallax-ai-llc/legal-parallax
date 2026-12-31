@@ -4,7 +4,8 @@ name: "스포츠 베팅: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["스포츠법", "도박 규제", "소비자 보호"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Las_Vegas_sportsbook.jpg/1280px-Las_Vegas_sportsbook.jpg"
+imageCredit: "Baishampayan Ghose, <a href=\"https://commons.wikimedia.org/wiki/File:Las_Vegas_sportsbook.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sports_betting"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-11"
 
 **Murphy v. National Collegiate Athletic Association (584 U.S. 453, 2018):** 대법원은 PASPA(네바다 및 일부 기득권 주를 제외하고 사실상 전국적으로 스포츠 베팅을 금지했던 법률)가 수정헌법 제10조의 반명령 원칙을 위반한다고 판시하여 위헌으로 선언하였다. Alito 대법관이 7대 2 다수의견을 작성하며, 연방 의회가 주에 스포츠 도박 금지를 강제할 수 없다고 판시하였다. 이 판결은 주별 합법화의 길을 열었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Chris_Christie_by_Gage_Skidmore_3.jpg/1280px-Chris_Christie_by_Gage_Skidmore_3.jpg" alt="뉴저지주가 Murphy v. NCAA(2018)에서 승소해 연방 스포츠 도박 금지법이 무효화되었을 때의 주지사 크리스 크리스티." loading="lazy" />
+<figcaption>뉴저지주가 Murphy v. NCAA(2018)에서 승소해 연방 스포츠 도박 금지법이 무효화되었을 때의 주지사 크리스 크리스티.<span class="credit">Gage Skidmore, <a href="https://commons.wikimedia.org/wiki/File:Chris_Christie_by_Gage_Skidmore_3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Murphy 판결 이후 합법화 추세:**
 
 | 범주 | 주 수 (2026년 기준) |
@@ -66,6 +72,11 @@ lastUpdated: "2026-03-11"
 **잔존하는 연방법:**
 - **Wire Act (18 U.S.C. Section 1084):** 주간 또는 해외 스포츠 베팅을 위한 유선 통신 사용을 금지한다. Wire Act를 스포츠 도박에만 한정하는 법무부의 2019년 의견(2011년 의견을 번복)은 New Hampshire Lottery Commission v. Rosen (2021) 사건에서 제1순회항소법원에 의해 인용되었다.
 - **Indian Gaming Regulatory Act (IGRA, 25 U.S.C. Section 2701):** 부족 영토에서의 게임을 규율하며, 스포츠 베팅을 포함한 Class III 게임에 대해 부족-주 간 협약을 요구한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Wynn_Sportsbook.JPG/1280px-Wynn_Sportsbook.JPG" alt="라스베이거스 윈 호텔의 스포츠북." loading="lazy" />
+<figcaption>라스베이거스 윈 호텔의 스포츠북.<span class="credit">Pburka, <a href="https://commons.wikimedia.org/wiki/File:Wynn_Sportsbook.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **시장 규모:** 미국의 합법 스포츠 베팅은 2024년에 약 115억 달러의 총 게임 수익을 창출하였으며, 핸들(총 베팅액)은 1,200억 달러를 초과하였다. 온라인 베팅을 제공하는 주에서 온라인/모바일 채널이 전체 핸들의 약 85%를 차지한다.
 
@@ -117,6 +128,11 @@ lastUpdated: "2026-03-11"
 EU는 도박 규제를 조화시키지 않았으나, CJEU는 회원국의 국경 간 도박 서비스 제한에 관한 광범위한 판례법을 발전시켜 왔다:
 
 **Gambelli (C-243/01, 2003):** 이탈리아의 국경 간 스포츠 베팅 제한은 서비스 제공의 자유(Article 56 TFEU)에 대한 제한에 해당하였다. 이러한 제한은 공익상 우선적 이유(사기, 범죄, 도박 중독 방지)로 정당화될 수 있으나, 비례적이고 일관되게 적용되어야 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소. Gambelli(2003)부터 Carmen Media(2010)까지의 도박 판례로 독일 등의 국가 베팅 독점을 심사했다." loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소. Gambelli(2003)부터 Carmen Media(2010)까지의 도박 판례로 독일 등의 국가 베팅 독점을 심사했다.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Placanica (C-338/04, 2007):** CJEU는 면허 제도 자체가 차별적이었던 경우, 이탈리아가 이탈리아 면허 과정에서 배제된 사업자를 형사 처벌할 수 없다고 판시하였다. 국가 제한은 비차별적이고 비례적인 방식으로 적용되어야 한다.
 

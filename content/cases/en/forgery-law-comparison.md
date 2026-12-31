@@ -4,7 +4,8 @@ name: "Forgery: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Document Fraud", "Property Crime"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/KOR_ePassport.jpg"
+imageCredit: "Globalpasser, <a href=\"https://commons.wikimedia.org/wiki/File:KOR_ePassport.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Forgery"
 lastUpdated: "2026-03-11"
@@ -64,6 +65,11 @@ Korean prosecutors maintain high conviction rates in forgery cases, and sentence
 **Supreme Court Decision 2004Do5904 (2005) -- Scope of "Document":** The Korean Supreme Court clarified that the concept of a "document" in forgery provisions extends to any written instrument that embodies a statement of fact or expression of intent and is attributable to a specific issuer. This decision broadened the scope of forgery law to cover non-traditional written instruments, including certain electronic printouts, when they function as evidence in legal transactions.
 
 **Seoul Central District Court -- Diploma Forgery Ring (2010s):** A major prosecution targeted a network that mass-produced counterfeit university diplomas and professional certifications. The organizers were convicted under Article 225 (forgery of public documents) because Korean university diplomas are considered documents of a public institution. Sentences ranged from three to seven years' imprisonment, reflecting the court's view that systematic diploma fraud undermines public confidence in the credentialing system.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho-dong, Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-dong, Seoul<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## United States
 
@@ -154,6 +160,11 @@ When forgery is committed commercially as a member of a gang organized for the c
 
 **BGH 5 StR 318/19 (2020) -- Gang-Based Identity Document Forgery:** The court applied section 267(4) to a criminal network that produced and distributed forged identity documents across multiple EU Member States. The sentences ranged from three to eight years' imprisonment, reflecting the organized and commercial character of the operation and its threat to the security of cross-border legal transactions within the Schengen area.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### European Convention on Human Rights Framework
@@ -209,6 +220,11 @@ This regulation establishes minimum security standards for identity cards issued
 ### Europol and Eurojust Coordination
 
 Europol's European Serious and Organised Crime Centre (ESOCC) coordinates cross-border investigations into document forgery networks. Eurojust facilitates judicial cooperation in multi-jurisdictional forgery cases, particularly those involving the production or distribution of forged identity documents across the Schengen area. Annual threat assessments published by Europol consistently identify document forgery as a key enabler of organized crime, terrorism, and illegal immigration within the EU.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/38/Europol_Headquarters%2C_The_Hague%2C_Netherlands_-_20100609.jpg" alt="Europol headquarters in The Hague" loading="lazy" />
+<figcaption>Europol headquarters in The Hague<span class="credit">Pikachu., <a href="https://commons.wikimedia.org/wiki/File:Europol_Headquarters,_The_Hague,_Netherlands_-_20100609.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

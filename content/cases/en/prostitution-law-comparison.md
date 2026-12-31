@@ -4,7 +4,8 @@ name: "Prostitution: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Sex Work Policy", "Human Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg"
+imageCredit: "Wei-Te Wong, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prostitution"
 lastUpdated: "2026-03-11"
@@ -171,6 +172,11 @@ The ECHR does not mandate a specific regulatory model for prostitution. Instead,
 #### M.A. and Others v. France (2024)
 
 The most significant ECHR pronouncement on prostitution regulation is **M.A. and Others v. France** (Application Nos. 63664/19 et al.), decided on 25 July 2024. The case challenged France's Law No. 2016-444 of 13 April 2016, which criminalized the purchase of sexual services (punishable by a fine of EUR 1,500, rising to EUR 3,750 for repeat offenses) while decriminalizing the selling of sex -- the so-called "Nordic model" or "end demand" approach.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg; the European Court of Human Rights decided M.A. and Others v. France in 2024." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg; the European Court of Human Rights decided M.A. and Others v. France in 2024.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **The Applicants:** 261 individuals of various nationalities, both male and female, who engaged in sex work in France. They argued that criminalization of their clients under the 2016 law violated their rights under Articles 2 (right to life), 3 (prohibition of inhuman treatment), and 8 (right to respect for private life) of the Convention, contending that the law pushed them into more dangerous working conditions.
 

@@ -4,7 +4,8 @@ name: "Ticket Scalping: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Consumer Protection", "Entertainment Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/34/Olympiastadion_FIFA_World_Cup_2006_-_TTdesign_(343167597).jpg"
+imageCredit: "Tom from Berlin, Germany, <a href=\"https://commons.wikimedia.org/wiki/File:Olympiastadion_FIFA_World_Cup_2006_-_TTdesign_(343167597).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ticket_resale"
 lastUpdated: "2026-03-11"
@@ -78,6 +79,11 @@ The United States lacks a comprehensive federal anti-scalping statute. The BOTS 
 ### FTC Enforcement
 
 The FTC has brought enforcement actions under the BOTS Act and Section 5 of the FTC Act (unfair or deceptive practices). In 2021, the FTC secured a $31 million judgment against ticket resellers who used bots to purchase and resell tickets for events including concerts and Broadway shows.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="Federal Trade Commission building, Washington, D.C." loading="lazy" />
+<figcaption>The Federal Trade Commission, which enforces the BOTS Act against ticket bots.<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Live Event Industry Self-Regulation
 

@@ -4,7 +4,8 @@ name: "司法酷刑：历史法律比较"
 date: "2026-03-16"
 nationality: "历史研究"
 occupation: ["法律史", "比较法", "人权法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Cesare_Beccaria.jpg"
+imageCredit: "Eliseo Sala, <a href=\"https://commons.wikimedia.org/wiki/File:Cesare_Beccaria.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Judicial_torture"
 lastUpdated: "2026-03-16"
@@ -192,6 +193,11 @@ lastUpdated: "2026-03-16"
 4. **腿夹（Beinschrauben/Spanische Stiefel，"西班牙靴"）：** 施于小腿的金属或木制虎钳。
 5. **水刑：** 强制灌水，或向前额滴水。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/De_Constitutio_criminalis_Carolina_%281533%29_001.jpg" alt="规范司法刑讯的神圣罗马帝国刑法典《加洛林纳刑法典》（1533年）扉页。" loading="lazy" />
+<figcaption>规范司法刑讯的神圣罗马帝国刑法典《加洛林纳刑法典》（1533年）扉页。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:De_Constitutio_criminalis_Carolina_(1533)_001.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 启蒙运动的废除运动
 
 司法酷刑的废除是欧洲启蒙运动最标志性的成就之一。
@@ -237,6 +243,11 @@ lastUpdated: "2026-03-16"
 - **人身保护令法（1679年）：** 通过加强人身保护令状，该法案强化了防止任意拘禁和强迫审讯的程序保障。
 
 **威廉·布莱克斯通爵士（《英格兰法律评注》，1765-1769年）：** 布莱克斯通宣称"刑架是国家的工具，而非法律的工具。"他论证了普通法从未授权司法酷刑，其在特权下的使用是一种滥用，而反对自证其罪的权利（nemo tenetur seipsum accusare）是英国自由的根本。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/White_Tower%2C_Tower_of_London.jpg" alt="英格兰依王室令状施行刑讯的主要场所——伦敦塔白塔。" loading="lazy" />
+<figcaption>英格兰依王室令状施行刑讯的主要场所——伦敦塔白塔。<span class="credit">kazuh from Tokyo, Japan, <a href="https://commons.wikimedia.org/wiki/File:White_Tower,_Tower_of_London.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 历史意义与现代遗产
 

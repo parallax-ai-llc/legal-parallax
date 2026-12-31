@@ -4,7 +4,8 @@ name: "合弁事業：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "企業法・商事法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg"
+imageCredit: "Andersen Pecorone, <a href=\"https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joint_venture"
 lastUpdated: "2026-03-16"
@@ -77,6 +78,11 @@ lastUpdated: "2026-03-16"
 
 **大法院判決 2013두24471（2015年）：** 裁判所は、二大鉄鋼メーカー間の合弁事業が特殊鋼市場において支配的地位を創出し競争を実質的に制限するとのKFTCの禁止決定を支持した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="世宗市の韓国公正取引委員会庁舎" loading="lazy" />
+<figcaption>世宗市の韓国公正取引委員会。独占規制及び公正取引法上の企業結合として合弁事業を審査する。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 合弁事業のガバナンス
 
 韓国法は合弁事業のガバナンスの構成に柔軟性を与えているが、商法の一部の規定は強行規定である：
@@ -131,6 +137,11 @@ lastUpdated: "2026-03-16"
 - 出資当事者がそれぞれ総資産または年間純売上高2,390万ドル以上（2025年閾値、毎年調整）を有する場合
 - 合弁事業の持分の価値が1億1,950万ドル（2025年閾値）を超える場合
 - 設立が議決権付証券または資産の「取得」に該当する場合
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Federal_Trade_Commission_Building_3.jpg/1280px-Federal_Trade_Commission_Building_3.jpg" alt="ワシントンD.C.の連邦取引委員会本部（Apex Building）" loading="lazy" />
+<figcaption>ワシントンD.C.の連邦取引委員会（FTC）本部Apex Building。FTCと司法省がHart-Scott-Rodino事前届出審査を分担する。<span class="credit">Kurt Kaiser, <a href="https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></span></figcaption>
+</figure>
 
 ### CFIUS審査
 
@@ -209,6 +220,11 @@ lastUpdated: "2026-03-16"
 - **B4-39/21（Lufthansa / ITA Airways JV、2022年）：** 航空会社の合弁事業の企業結合規制およびカルテル禁止規定に基づく評価
 - **B2-96/14（Edeka / Tengelmann JV）：** 連邦カルテル庁の禁止後にMinistererlaubnis（大臣許可）が付与された
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Bundeskartellamt%2C_Adenauerallee%2C_Bonn.jpg/1280px-Bundeskartellamt%2C_Adenauerallee%2C_Bonn.jpg" alt="ボンのドイツ連邦カルテル庁（Bundeskartellamt）" loading="lazy" />
+<figcaption>ボンのドイツ連邦カルテル庁。競争制限禁止法（GWB）の企業結合規制に基づき合弁事業を審査する。<span class="credit">Atelier Ralf Majewska, <a href="https://commons.wikimedia.org/wiki/File:Bundeskartellamt,_Adenauerallee,_Bonn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 外国投資審査
 
 **対外経済法（AWG）および対外経済法施行令（AWV）：** 2020年の改正以降、ドイツは外国投資審査制度を大幅に強化している：
@@ -285,6 +301,11 @@ EUMRに基づく集中に該当しない合弁事業はTFEU第101条（競争制
 **OAO Neftyanaya Kompaniya Yukos v. Russia (Application No. 14902/04, ECtHR 大法廷判決 2014年7月31日)：** 合弁事業ではなく企業課税に関する事案であるが、大法廷による不均衡な執行措置を通じた企業財産権への国家干渉の分析は、合弁事業参加者に直接的な影響を有する。
 
 **Bosphorus Hava Yollari Turizm ve Ticaret Anonim Sirketi v. Ireland (Application No. 45036/98, ECtHR 大法廷判決 2005年6月30日)：** 裁判所は、EU法の遵守が条約適合性の推定を生じさせるとする「Bosphorus推定」を確立した。これはEU競争法上の決定が合弁事業参加者の財産権に影響を及ぼす場合に関連する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

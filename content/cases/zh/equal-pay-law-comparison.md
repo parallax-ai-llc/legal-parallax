@@ -4,7 +4,8 @@ name: "同工同酬：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["劳动法", "性别平等", "反歧视"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Lilly_Ledbetter_speaks_about_the_Paycheck_Fairness_Act.jpg/1280px-Lilly_Ledbetter_speaks_about_the_Paycheck_Fairness_Act.jpg"
+imageCredit: "Julia Brownley, <a href=\"https://commons.wikimedia.org/wiki/File:Lilly_Ledbetter_speaks_about_the_Paycheck_Fairness_Act.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Equal_pay_for_equal_work"
 lastUpdated: "2026-03-11"
@@ -105,6 +106,11 @@ lastUpdated: "2026-03-11"
 
 该法为回应Ledbetter v. Goodyear Tire & Rubber Co., 550 U.S. 618 (2007)案而颁布，规定每次带有歧视性的工资支付都会重新启动提起同工同酬索赔的诉讼时效。该法实际上推翻了最高法院关于时效期间从最初的歧视性薪酬决定开始计算的限制性裁定。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Women_of_the_US_Senate_with_Lilly_Ledbetter.jpg/1280px-Women_of_the_US_Senate_with_Lilly_Ledbetter.jpg" alt="莉莉·莱德贝特与美国参议院女性参议员。" loading="lazy" />
+<figcaption>莉莉·莱德贝特与美国参议院女性参议员。<span class="credit">United States Senate - The Office of Mazie Hirono, <a href="https://commons.wikimedia.org/wiki/File:Women_of_the_US_Senate_with_Lilly_Ledbetter.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -139,6 +145,11 @@ lastUpdated: "2026-03-11"
 
 在2023年的一项里程碑判决（8 AZR 450/21）中，联邦劳动法院裁定，雇主向从事相同工作的男性雇员支付更高工资，根据AGG第22条构成性别歧视的推定，举证责任转移至雇主。雇主关于男性雇员协商了更高工资的主张不构成充分的非歧视性理由。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/26/Bundesarbeitsgericht.jpg" alt="位于埃尔福特的德国联邦劳动法院。" loading="lazy" />
+<figcaption>位于埃尔福特的德国联邦劳动法院。<span class="credit">TomKidd, <a href="https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院与欧盟
 
 ### 欧盟《薪酬透明指令》2023/970
@@ -165,6 +176,11 @@ lastUpdated: "2026-03-11"
 
 **Defrenne v. Sabena (No. 2)案（Case 43/75, 1976）：** 法院裁定同工同酬原则具有直接效力，个人可以在公共和私人雇主面前援引。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="位于卢森堡的欧盟法院。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Enderby v. Frenchay Health Authority案（Case C-127/92, 1993）：** 法院确立，当统计数据显示两个同等价值工作之间存在明显薪酬差异——一个主要由女性从事，另一个主要由男性从事——举证责任转移至雇主证明差异的合理性。
 
 **K.B. v. National Health Service Pensions Agency案（Case C-117/01, 2004）：** 法院裁定，将变性人排除在养老金福利之外构成《欧盟运行条约》第157条下的薪酬歧视。
@@ -174,6 +190,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院
 
 欧洲人权法院在《公约》第14条结合《第一议定书》第1条下处理了薪酬歧视问题。在Andrle v. Czech Republic案（申请号6268/08，2011年）中，法院裁定男女不同退休年龄不违反第14条，承认各国可以使用积极措施来弥补男女之间的事实不平等。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权大楼。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

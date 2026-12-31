@@ -4,7 +4,8 @@ name: "Restorative Justice: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Procedure", "Alternative Dispute Resolution", "Victim-Offender Mediation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/6/61/T%C3%A4ter-Opfer-Ausgleich_-_Cover.jpg"
+imageCredit: "Jonas E., <a href=\"https://commons.wikimedia.org/wiki/File:T%C3%A4ter-Opfer-Ausgleich_-_Cover.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Restorative_justice"
 lastUpdated: "2026-03-11"
@@ -178,6 +179,11 @@ The ECHR has not directly addressed restorative justice, but several Convention 
 - Article 6 (fair trial): Restorative justice processes must not undermine the right to a fair trial
 - Article 13 (effective remedy): Restorative justice must not deprive victims of access to effective remedies
 - The Court's victim-protection jurisprudence under Articles 2, 3, and 8 supports restorative approaches that empower victims
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="A courtroom of the European Court of Human Rights." loading="lazy" />
+<figcaption>A courtroom of the European Court of Human Rights.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

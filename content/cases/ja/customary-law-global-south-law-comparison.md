@@ -4,7 +4,8 @@ name: "慣習法および伝統法：グローバルサウス法比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "法多元主義"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg"
+imageCredit: "Stefan Schäfer, Lich, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Customary_law"
 lastUpdated: "2026-03-17"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-17"
 ### 第六附則：部族自治統治
 
 インドの最も発達した慣習法の枠組みは、アッサム、メガラヤ、ミゾラム、トリプラの北東部諸州の部族地域に適用されるConstitutionの第六附則を通じて運用されている。第六附則は、部族地域に対する立法、司法、行政権限を有する自治地区評議会および地域評議会を設立している：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Khasi_Autonomous_Council.jpg/1280px-Khasi_Autonomous_Council.jpg" alt="メガラヤ州のカシ丘陵自治県評議会の建物" loading="lazy" />
+<figcaption>メガラヤ州のカシ丘陵自治県評議会は、第6附則に基づき部族地域に対する立法・司法・行政権限を持つ評議会の一つである。<span class="credit">आशीष भटनागर, <a href="https://commons.wikimedia.org/wiki/File:Khasi_Autonomous_Council.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **第3項：** 地区評議会および地域評議会は以下について法律を制定できる：土地の配分、占有、使用；森林の管理（保護林を除く）；農業のための用水路・水路の使用；ジュム（焼畑）農業の規制；村落・町委員会の設立；財産の相続；婚姻と離婚；社会的慣習。
 - **第4項：** 第六附則に基づいて構成される村落評議会または裁判所による司法の執行；これらの裁判所は民事および刑事事項において慣習法を適用する。
@@ -110,6 +116,11 @@ Constitutional Courtは権利に基づく裁判を通じて慣習法を変革し
 
 ナイジェリアはグローバルサウスにおいて最も複雑な法多元主義の制度を運用しており、三つの並行する法的伝統がある：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/The_Customary_Court_building_at_Ile-Ife.jpg/1280px-The_Customary_Court_building_at_Ile-Ife.jpg" alt="ナイジェリア・オスン州イレ・イフェの慣習法裁判所の建物" loading="lazy" />
+<figcaption>イレ・イフェの慣習法裁判所のような裁判所は、英国法系およびイスラーム法と並ぶナイジェリアの三元的法体系のうち慣習法の部分を適用している。<span class="credit">Abby's Lens, <a href="https://commons.wikimedia.org/wiki/File:The_Customary_Court_building_at_Ile-Ife.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 1. **コモンロー／英国法：** 受容された英国のコモンロー、エクイティの法理、および一般適用の制定法（ナイジェリア法によって修正されたもの）は、Constitutionに基づいて設立された正式裁判所を通じて適用される。各州の高等裁判所が一般的な民事・刑事管轄権を行使する。
 
 2. **慣習法：** 各民族共同体は婚姻、相続、土地保有、首長制を規律する独自の慣習法を維持している。慣習法裁判所（南部諸州）および地域裁判所（北部諸州）が慣習法を適用し、各州のCustomary Court of Appealへの上訴が認められている（Constitution, Section 280）。慣習法は「嫌悪テスト」に服する：すなわち「自然的正義、エクイティ、善良の良心に嫌悪的」であってはならない（1914年の植民地Supreme Court Ordinanceから受け継がれた基準）。
@@ -135,6 +146,11 @@ Constitutional Courtは権利に基づく裁判を通じて慣習法を変革し
 
 **Pet. 3.388 (Raposa Serra do Sol, 2009)**において、STFはロライマ州のRaposa Serra do Sol先住民領域の連続的（隣接的）画定を支持し、非先住民の稲作農家の退去を命じた。判決は先住民の土地画定に関する19の条件（salvaguardas）を確立し、先住民領域内の環境政策、鉱物開発、戦略的防衛に対する連邦政府の管理を含んでいる。論争的に、STFは**RE 1.017.365 (2023)**において「marco temporal」（時間的枠組み）論――先住民の土地請求を1988年10月5日（Constitution公布日）時点で占有されていた地域に限定するもの――を否定し、先住民の土地権は占有の日付とは独立に存在すると判示した。しかし、議会はその後Lei No. 14.701/2023を可決してmarco temporalを立法的に課し、未解決のまま残る立法権と司法権の間の直接的対立を生み出した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Raposa_sol.JPG/1280px-Raposa_sol.JPG" alt="ブラジル・ロライマ州のラポーザ・セーラ・ド・ソル先住民保護区の風景" loading="lazy" />
+<figcaption>連邦最高裁判所（STF）はPet. 3.388（2009年）で、ロライマ州ラポーザ・セーラ・ド・ソル先住民保護区の連続的な境界画定を支持した。<span class="credit">Roosevelt Pinheiro, <a href="https://commons.wikimedia.org/wiki/File:Raposa_sol.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/br/deed.en">CC BY 3.0 br</a></span></figcaption>
+</figure>
+
 ### コロンビア：先住民管轄権
 
 コロンビアの1991年Constitutionは先住民の法多元主義に関してラテンアメリカで最も先進的である：
@@ -159,6 +175,11 @@ Constitutional Court（Corte Constitucional）はtutela決定を通じて先住�
 ### インドネシア：アダット法の伝統
 
 インドネシアは世界で最も豊かな慣習法学の伝統の一つを有しており、オランダ植民地時代のアダット法（adatrecht）研究に根差している。「アダット」という用語はアラビア語のadah（慣習）に由来し、インドネシアの数百の民族集団の多様な慣習法制度を指す。Cornelis van Vollenhoenの記念碑的著作「Het Adatrecht van Nederlandsch-Indie」（1918-1933）は、群島全体にわたる19のアダット法領域（adatrechtskringen）を特定し、それぞれが土地保有、婚姻、相続、統治に関する独自の規則を有していた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Rumah_Gadang.jpg/1280px-Rumah_Gadang.jpg" alt="西スマトラ・パンダイシケック村の伝統家屋ルマ・ガダン" loading="lazy" />
+<figcaption>西スマトラのルマ・ガダン。インドネシアがアダット法を認める多くの共同体の一つ、母系制のミナンカバウ人の住まいである。<span class="credit">MichaelJLowe, <a href="https://commons.wikimedia.org/wiki/File:Rumah_Gadang.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
 
 2000年に改正された1945年Constitutionは、第18B条(2)において次のように規定している：
 

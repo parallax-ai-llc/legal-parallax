@@ -4,7 +4,8 @@ name: "Statute of Repose: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Limitations Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Sand_clock_Enschede.jpg/1280px-Sand_clock_Enschede.jpg"
+imageCredit: "Gianluca Miscione, <a href=\"https://commons.wikimedia.org/wiki/File:Sand_clock_Enschede.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Statute_of_repose"
 lastUpdated: "2026-03-16"
@@ -67,6 +68,11 @@ The Product Liability Act (제조물책임법, enacted 2002) provides that claim
 
 The United States has developed the most explicit and extensive body of statute of repose law, with the concept firmly established as distinct from statutes of limitation. The conceptual distinction was crystallized in First United Methodist Church v. U.S. Gypsum Co., 882 F.2d 862 (4th Cir. 1989), which explained: "A statute of limitations bars the right to prosecute an accrued cause of action; a statute of repose prevents what might otherwise be a cause of action from ever arising."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="The U.S. Supreme Court building in Washington, D.C. CTS Corp. v. Waldburger (2014) held that CERCLA does not preempt state statutes of repose." loading="lazy" />
+<figcaption>The U.S. Supreme Court building in Washington, D.C. CTS Corp. v. Waldburger (2014) held that CERCLA does not preempt state statutes of repose.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Constitutional Foundation
 
 **CTS Corp. v. Dynamics Corp. of America, 481 U.S. 69 (1987):** While primarily a Commerce Clause case, the decision addressed the absolute nature of repose periods.
@@ -119,6 +125,11 @@ Statutes of repose have survived most constitutional challenges, though some sta
 ### Legal Framework
 
 German law employs a systematic approach to temporal limitations on claims, distinguishing between Verjährung (limitation/prescription), Ausschlussfrist (preclusive or forfeiture period), and Verwirkung (equitable forfeiture based on delay and reliance). The 2002 reform of limitation law (Schuldrechtsmodernisierungsgesetz) fundamentally restructured these temporal bars.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe. Absolute long-stop periods such as the 10- and 30-year limits in § 199 BGB are applied in its case law." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe. Absolute long-stop periods such as the 10- and 30-year limits in § 199 BGB are applied in its case law.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Regular Limitation Period (Regelverjährung)
 
@@ -176,6 +187,11 @@ The BVerfG has examined absolute limitation periods under the proportionality pr
 ### ECHR Proportionality Analysis
 
 The European Court of Human Rights has examined absolute time bars under both Article 6(1) (right of access to court) and Article 1 of Protocol No. 1 (protection of property, to the extent that a cause of action constitutes a possession).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="The Court of Justice of the European Union in Luxembourg. O'Byrne v. Sanofi Pasteur (2009) interpreted the Product Liability Directive's ten-year cut-off." loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg. O'Byrne v. Sanofi Pasteur (2009) interpreted the Product Liability Directive's ten-year cut-off.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Stubbings v. United Kingdom (Application No. 22083/93, 1996):** The Court examined a case where victims of childhood sexual abuse were barred from bringing civil claims by an absolute 6-year limitation period running from the age of majority. The Court held that limitation periods serve the legitimate aims of legal certainty and the protection of defendants, and found that the UK's absolute bar was not disproportionate. However, this decision has been widely criticized and its reasoning has been distinguished in subsequent case law.
 

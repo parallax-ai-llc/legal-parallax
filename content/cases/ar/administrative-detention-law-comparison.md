@@ -4,7 +4,8 @@ name: "الاحتجاز الإداري: مقارنة عبر الولايات ا�
 date: "2026-03-16"
 nationality: "عالمي"
 occupation: ["تحليل قانوني", "قانون مقارن", "قانون الهجرة"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg/1280px-Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg"
+imageCredit: "E bailey, <a href=\"https://commons.wikimedia.org/wiki/File:Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Administrative_detention"
 lastUpdated: "2026-03-16"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-16"
 تضمن المادة 12 من دستور جمهورية كوريا الحرية والأمان الشخصيين:
 
 **المادة 12(1):** "يتمتع جميع المواطنين بالحرية الشخصية. لا يجوز القبض على أي شخص أو احتجازه أو مصادرة ممتلكاته أو تفتيشه أو استجوابه إلا وفقاً لما ينص عليه القانون. ولا يجوز معاقبة أي شخص أو إخضاعه لقيود وقائية أو عمل قسري إلا وفقاً لما ينص عليه القانون ومن خلال إجراءات قانونية."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="المحكمة الدستورية الكورية في حي جونغنو بسيول." loading="lazy" />
+<figcaption>المحكمة الدستورية الكورية في حي جونغنو بسيول.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **المادة 12(3):** "يُشترط لأي قبض أو احتجاز أو مصادرة أو تفتيش أمر صادر من قاضٍ وفق إجراءات واجبة بناءً على طلب المدعي العام." لكن هذا الشرط فُسّر تقليدياً على أنه ينطبق على الإجراءات الجنائية وليس على احتجاز الهجرة، وهو تمييز تناولته المحكمة الدستورية في قرارها التاريخي عام 2023.
 
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-16"
 
 ينص التعديل الخامس على أنه لا يجوز "حرمان أي شخص من حياته أو حريته أو ملكيته دون إجراءات قانونية واجبة." ينطبق بند الإجراءات القانونية الواجبة على جميع "الأشخاص" داخل الولايات المتحدة، بمن فيهم غير المواطنين. لكن مدى حمايات الإجراءات القانونية الواجبة المتاحة لغير المواطنين -- خاصةً أولئك الموجودين على الحدود أو الساعين للقبول -- ظل موضع نقاش دستوري مستمر.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg/1280px-Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg" alt="مدخل معسكر دلتا في القاعدة البحرية الأمريكية بخليج غوانتانامو، حيث يُحتجز معتقلون دون محاكمة منذ 2002." loading="lazy" />
+<figcaption>مدخل معسكر دلتا في القاعدة البحرية الأمريكية بخليج غوانتانامو، حيث يُحتجز معتقلون دون محاكمة منذ 2002.<span class="credit">Kathleen T. Rhem, <a href="https://commons.wikimedia.org/wiki/File:Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### الإطار القانوني لاحتجاز الهجرة
 
 يُنشئ قانون الهجرة والجنسية (INA) فئات احتجاز متعددة بمعايير قانونية متفاوتة:
@@ -127,6 +138,11 @@ lastUpdated: "2026-03-16"
 يوفر القانون الأساسي (Grundgesetz) حمايات قوية ضد الاحتجاز التعسفي:
 
 **المادة 2(2):** "لكل شخص الحق في الحياة والسلامة الجسدية. حرية الشخص مصونة."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="مكتبة وقاعة المحكمة الدستورية الاتحادية الألمانية في كارلسروه." loading="lazy" />
+<figcaption>مكتبة وقاعة المحكمة الدستورية الاتحادية الألمانية في كارلسروه.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **المادة 104 (الحرمان من الحرية):**
 - (1) "لا يجوز تقييد حرية الشخص إلا بموجب قانون رسمي ووفقاً للإجراءات المنصوص عليها فيه."
@@ -184,6 +200,11 @@ lastUpdated: "2026-03-16"
 **المادة 5(1):** "لكل شخص الحق في الحرية والأمان الشخصي. لا يجوز حرمان أي شخص من حريته إلا في الحالات التالية ووفقاً لإجراء منصوص عليه في القانون:" تتضمن القائمة الحصرية للأسباب المسموحة:
 - (c) القبض أو الاحتجاز المشروع لتقديم شخص أمام سلطة قضائية مختصة بناءً على اشتباه معقول بارتكاب جريمة، أو لمنع ارتكاب جريمة أو الفرار بعد ارتكابها.
 - (f) القبض أو الاحتجاز المشروع لمنع شخص من الدخول غير المصرح به إلى البلاد أو لشخص يُتخذ بحقه إجراء بهدف الترحيل أو التسليم.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="قاعة جلسات المحكمة الأوروبية لحقوق الإنسان في ستراسبورغ." loading="lazy" />
+<figcaption>قاعة جلسات المحكمة الأوروبية لحقوق الإنسان في ستراسبورغ.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **المادة 5(2):** الحق في الإبلاغ الفوري بأسباب الاحتجاز.
 

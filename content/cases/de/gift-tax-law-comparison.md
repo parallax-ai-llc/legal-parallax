@@ -4,7 +4,8 @@ name: "Schenkungsteuer: Rechtsvergleichende Analyse"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Steuerrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/United_States_Treasury_Building.JPG/1280px-United_States_Treasury_Building.JPG"
+imageCredit: "Rchuon24, <a href=\"https://commons.wikimedia.org/wiki/File:United_States_Treasury_Building.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gift_tax"
 lastUpdated: "2026-03-16"
@@ -99,6 +100,11 @@ Die Sections 2701-2704 legen Sonderbewertungsregeln für Übertragungen zwischen
 
 **Commissioner v. Duberstein, 363 U.S. 278 (1960):** Legte den Maßstab zur Unterscheidung von Schenkungen und Vergütungen fest und stellte fest, dass die entscheidende Feststellung die "distanzierte und uninteressierte Großzügigkeit" des Übertragenden und nicht die Erwartungen des Empfängers ist.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Der U.S. Supreme Court, der in Commissioner v. Duberstein (1960) den steuerlichen Schenkungsbegriff bestimmte." loading="lazy" />
+<figcaption>Der U.S. Supreme Court, der in Commissioner v. Duberstein (1960) den steuerlichen Schenkungsbegriff bestimmte.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Dickman v. Commissioner, 465 U.S. 330 (1984):** Der Supreme Court entschied, dass zinslose Darlehen auf Abruf zwischen Familienmitgliedern steuerpflichtige Schenkungen der entgangenen Zinsen darstellen, und etablierte damit den Grundsatz, dass wirtschaftliche Vorteile keine Übertragung des Eigentumstitels erfordern.
 
 **Estate of Strangi v. Commissioner, 417 F.3d 468 (5th Cir. 2005):** Bestätigte die Anwendung der Section 2036(a) durch die IRS, um eine Familien-Kommanditgesellschaft, die kurz vor dem Tod gegründet worden war, unberücksichtigt zu lassen, und stellte fest, dass der Erblasser weiterhin den Genuss der übertragenen Vermögenswerte innehatte.
@@ -108,6 +114,11 @@ Die Sections 2701-2704 legen Sonderbewertungsregeln für Übertragungen zwischen
 ### Rechtlicher Rahmen
 
 Die Schenkungsteuer in Deutschland wird durch das Erbschaftsteuer- und Schenkungsteuergesetz (ErbStG) geregelt, zuletzt wesentlich geändert durch die Erbschaftsteuerreform 2016 im Anschluss an die wegweisende Entscheidung des Bundesverfassungsgerichts vom 17. Dezember 2014 (1 BvL 21/12). Schenkungsteuer und Erbschaftsteuer werden als eine einheitliche Steuer mit identischen Sätzen und Freibeträgen behandelt, wobei der Unterschied lediglich im auslösenden Ereignis besteht (Übertragung unter Lebenden versus Übertragung von Todes wegen).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Bundesfinanzhof_M%C3%BCnchen_1.jpg/1280px-Bundesfinanzhof_M%C3%BCnchen_1.jpg" alt="Der Bundesfinanzhof in München, Deutschlands oberstes Gericht in Steuersachen." loading="lazy" />
+<figcaption>Der Bundesfinanzhof in München, Deutschlands oberstes Gericht in Steuersachen.<span class="credit">Ricardalovesmonuments, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_M%C3%BCnchen_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Steuerklassen und Sätze
 
@@ -159,6 +170,11 @@ Die Empfehlung 2011/856/EU vom 15. Dezember 2011 behandelte das Problem der Dopp
 
 Die EMRK hat sich mit Schenkungsteuerklagen nach Protokoll 1, Artikel 1 befasst:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Jokela gegen Finnland (Beschwerde Nr. 28856/95, 2002):** Obwohl es sich in erster Linie um einen Enteignungsfall handelte, bestätigte der Gerichtshof, dass Steuerbescheide, die auf Vermögensbewertungen beruhen, ein angemessenes Verhältnis zu den tatsächlichen Marktwerten aufweisen müssen und willkürliche Bewertungsmethoden Eigentumsrechte verletzen können.
 
 **Burden gegen Vereinigtes Königreich (Beschwerde Nr. 13378/05, 2008):** Die Große Kammer entschied, dass zusammenlebende Schwestern, die beim Tod einer der beiden mit Erbschaftsteuer rechnen müssten (anders als Ehegatten oder Lebenspartner, die steuerfrei sind), keine Diskriminierung nach Artikel 14 in Verbindung mit Protokoll 1, Artikel 1 erleiden, weil ihre Beziehung qualitativ anders sei als die Ehe. Obwohl dieser Fall die Erbschaftsteuer betraf, gilt derselbe Grundsatz für Schenkungsteuerbefreiungen für Ehegatten.
@@ -168,6 +184,11 @@ Die EMRK hat sich mit Schenkungsteuerklagen nach Protokoll 1, Artikel 1 befasst:
 ### EU-Grundfreiheiten und Schenkungsbesteuerung
 
 Der EuGH hat die mitgliedstaatlichen Schenkungsteuerbestimmungen geprüft, die aufgrund des Wohnsitzes diskriminieren:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Der Gerichtshof der Europäischen Union, der in Mattner (C-510/08) die Kapitalverkehrsfreiheit auf Schenkungsteuerfreibeträge anwandte." loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union, der in Mattner (C-510/08) die Kapitalverkehrsfreiheit auf Schenkungsteuerfreibeträge anwandte.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Mattner gegen Finanzamt Velbert (C-510/08, 2010):** Der Gerichtshof entschied, dass die deutsche Bestimmung, die für Schenkungen von Eltern an in Deutschland ansässige Kinder einen Freibetrag von 400.000 EUR, für nicht ansässige Beschenkte jedoch nur 2.000 EUR gewährt, die Kapitalverkehrsfreiheit nach Artikel 63 AEUV verletzt. Dies führte dazu, dass Deutschland § 2(3) ErbStG änderte, um Nichtansässigen die Wahl einer unbeschränkten Steuerpflicht und die Inanspruchnahme des vollen persönlichen Freibetrags zu ermöglichen.
 

@@ -4,7 +4,8 @@ name: "토지수용: 관할권간 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["재산법", "헌법", "행정법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eminent_domain"
 lastUpdated: "2026-03-11"
@@ -117,6 +118,11 @@ Kelo 판결은 전례 없는 입법적 대응을 촉발하였다:
 
 연방헌법재판소의 기념비적인 자갈채취(Nassauskiesung) 판결은 보상을 요구하지 않는 내용 및 제한 결정(제14조 제1항~제2항)과 보상을 요구하는 수용(제14조 제3항) 사이의 기초적 구별을 확립하였다. 재판소는 어떤 조치가 수용에 해당하는지의 결정이 사안별이 아닌 입법 차원에서 이루어져야 한다고 판시하여, 종전의 사안별 접근법(Einzelaktstheorie)을 배척하고 범주적 접근법(Schwellentheorie)을 채택하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="카를스루에의 독일 연방헌법재판소." loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 보상 기준
 
 기본법 제14조 제3항은 "완전한 보상"이나 "정당한 보상"이 아닌 "적정한 보상"(angemessene Entschädigung)을 요구한다. 연방헌법재판소는 적정한 보상이 수용에 대한 공익과 재산 유지에 대한 소유자의 이익 사이의 형평적 균형(gerechte Abwägung)을 반영해야 한다고 판시하였다. 보상은 통상 시장가치에 기초하지만, 형평적 균형 원칙은 상황에 따라 양 방향으로의 편차를 허용한다.
@@ -134,6 +140,11 @@ Kelo 판결은 전례 없는 입법적 대응을 촉발하였다:
 ### 유럽인권협약 제1의정서 제1조
 
 유럽인권협약 제1의정서 제1조는 재산 보호를 위한 초국가적 체계를 제공한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권 빌딩." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권 빌딩.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 "모든 자연인 또는 법인은 자신의 소유물을 평화적으로 향유할 권리가 있다. 누구도 공익에 부합하고 법률이 정하는 조건 및 국제법의 일반 원칙에 따르지 않는 한 소유물을 박탈당하지 아니한다. 다만 전항의 규정은 국가가 일반 이익에 부합하게 재산의 사용을 규제하거나 조세 또는 기타 분담금이나 벌금의 납부를 확보하기 위해 필요하다고 판단하는 법률을 집행할 수 있는 국가의 권리를 어떠한 방식으로도 침해하지 아니한다."
 

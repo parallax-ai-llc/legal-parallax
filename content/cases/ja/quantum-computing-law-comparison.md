@@ -4,7 +4,8 @@ name: "量子コンピューティング規制：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "技術規制"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/IBM_Quantum_System_One.jpg/1280px-IBM_Quantum_System_One.jpg"
+imageCredit: "OJB Quantum, <a href=\"https://commons.wikimedia.org/wiki/File:IBM_Quantum_System_One.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Quantum_computing"
 lastUpdated: "2026-03-16"
@@ -66,6 +67,11 @@ lastUpdated: "2026-03-16"
 - **NIST耐量子暗号標準（2024年8月）：** NISTは3つの耐量子暗号標準を最終化した。FIPS 203（ML-KEM、CRYSTALS-Kyberに基づく）、FIPS 204（ML-DSA、CRYSTALS-Dilithiumに基づく）、およびFIPS 205（SLH-DSA、SPHINCS+に基づく）。FALCONに基づく第4の標準は2025年に予定されている。
 - **CHIPSおよび科学法（Pub. L. 117-167, 2022）：** 量子コンピューティングの人材育成および国家量子イニシアティブ諮問委員会の規定を含む、量子情報科学研究に対する重要な資金を認可した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/NIST_campus_aerial_2019.jpg/1280px-NIST_campus_aerial_2019.jpg" alt="メリーランド州ゲイザースバーグのNISTキャンパスの航空写真" loading="lazy" />
+<figcaption>メリーランド州ゲイザースバーグの米国国立標準技術研究所（NIST）キャンパス。NISTは2024年8月に耐量子暗号標準FIPS 203・204・205を確定した。<span class="credit">Antony-22, <a href="https://commons.wikimedia.org/wiki/File:NIST_campus_aerial_2019.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 輸出管理
 
 産業安全保障局（BIS）は量子技術に対する輸出管理を段階的に強化してきた。
@@ -80,6 +86,11 @@ lastUpdated: "2026-03-16"
 - **United States v. Jin (2023):** 司法省は超伝導量子ビットアーキテクチャおよび量子アルゴリズムに関する量子コンピューティングの営業秘密を窃取したとして元グーグルエンジニアを訴追し、経済スパイ法（18 U.S.C. § 1831）および営業秘密保護法（18 U.S.C. § 1836）違反で起訴した。
 - **CISAの量子準備勧告（2024年）：** サイバーセキュリティ・インフラセキュリティ庁は、連邦民間機関に対し暗号の棚卸しを完了し、「今収集し後で解読する」攻撃に最も脆弱なシステムを特定することを求める拘束的運用指令を発出した。
 - **NSA CNSA 2.0スイート（2022年）：** NSAは商用国家安全保障アルゴリズムスイート2.0を公表し、国家安全保障システムが量子耐性アルゴリズムに移行するタイムラインを確立した。ソフトウェアについては2030年まで、ファームウェアおよびハードウェアについては2033年までにML-KEMおよびML-DSAの必須採用を定めた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Wire_Bonded_Superconducting_Quantum_Chip_with_6_Transmons_001.png/1280px-Wire_Bonded_Superconducting_Quantum_Chip_with_6_Transmons_001.png" alt="6個のトランズモン量子ビットを備えたワイヤボンディング超伝導量子チップのレンダリング" loading="lazy" />
+<figcaption>6個のトランズモン量子ビットを備えた超伝導量子チップのレンダリング。営業秘密の刑事訴追で問題となる量子ビット構造の一例である。<span class="credit">OJB Quantum, <a href="https://commons.wikimedia.org/wiki/File:Wire_Bonded_Superconducting_Quantum_Chip_with_6_Transmons_001.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## ドイツ
 
@@ -101,11 +112,21 @@ lastUpdated: "2026-03-16"
 
 ドイツの量子コンピューティング・イニシアティブ（COVID-19経済回復プログラムの下で21億ユーロの資金を受ける）は、競争力のある量子コンピューティングエコシステムの構築を目指しており、ユーリッヒ・スーパーコンピューティング・センターがドイツおよび欧州の研究者にアクセス可能なIBMおよびIQMの量子システムを運用している。同イニシアティブはまた、ドイツ航空宇宙センター（DLR）における光子量子コンピュータの開発にも資金を提供している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Juelich_FZJ_JSC_a.jpg/1280px-Juelich_FZJ_JSC_a.jpg" alt="ユーリッヒ研究センターのユーリッヒ・スーパーコンピューティング・センター" loading="lazy" />
+<figcaption>ユーリッヒ研究センターのユーリッヒ・スーパーコンピューティング・センター。ドイツと欧州の研究者が利用できる量子システムを運用している。<span class="credit">JiriMatejicek, <a href="https://commons.wikimedia.org/wiki/File:Juelich_FZJ_JSC_a.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 注目すべき事例
 
 - **BSI重要インフラ量子リスク評価（2025年）：** BSIはドイツの重要インフラ分野全体にわたる量子脆弱性の包括的評価を完了し、エネルギーグリッド通信システムの65%および電気通信バックボーン暗号化の72%が量子脆弱なアルゴリズムに依存していることを明らかにし、BSI-KritisVに基づく強制的な移行タイムラインを発動させた。
 - **BAFA量子輸出拒否（2024年）：** BAFAは軍事用途の懸念に基づきEU二重用途規則第4条のキャッチオール管理を適用し、中国の国家量子研究プログラムに関連する企業向けの量子コンピューティング部品の輸出許可を拒否した。
 - **フラウンホーファー-IBM量子提携審査（2023年）：** 連邦カルテル庁（Bundeskartellamt）は、量子コンピューティングへのアクセスに関するフラウンホーファー協会とIBMの戦略的提携の競争上の影響を審査し、オープンアクセスの原則の必要性を指摘しつつ競争法の下で承認した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/IBM_Q_system_%28Fraunhofer_2%29.jpg/1280px-IBM_Q_system_%28Fraunhofer_2%29.jpg" alt="ドイツ・エーニンゲンのIBM Quantum System One" loading="lazy" />
+<figcaption>フラウンホーファー研究機構との提携で運用されるドイツ・エーニンゲンのIBM Quantum System One。この提携は連邦カルテル庁の審査を受けた。<span class="credit">IBM Research, <a href="https://commons.wikimedia.org/wiki/File:IBM_Q_system_(Fraunhofer_2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## ECHR / EU枠組み
 

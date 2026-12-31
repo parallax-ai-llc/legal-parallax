@@ -4,7 +4,8 @@ name: "Exclusive Economic Zone: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Law of the Sea"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Zonmar-en.svg/1280px-Zonmar-en.svg.png"
+imageCredit: "historicair, <a href=\"https://commons.wikimedia.org/wiki/File:Zonmar-en.svg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Exclusive_economic_zone"
 lastUpdated: "2026-03-16"
@@ -43,6 +44,11 @@ In the East Sea/Sea of Japan (동해/일본해), the delimitation between Korea 
 ### Ieodo/Suyangjiao Dispute
 
 Ieodo (이어도, Chinese: Suyangjiao/苏岩礁, also known as Socotra Rock) is a submerged rock in the East China Sea approximately 149 kilometers southwest of Marado, Korea's southernmost island, and 287 kilometers from the nearest Chinese coast. Korea constructed the Ieodo Ocean Research Station (이어도 해양과학기지) atop the feature in 2003. Because Ieodo is submerged, it does not generate maritime zones under UNCLOS Article 121(3) and Article 60, but its location within the overlapping EEZ claims of Korea and China makes it a focal point of the delimitation dispute. China has repeatedly protested Korea's construction on the feature.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Ieodo_Ocean_Research_Station_in_2021.jpg/1280px-Ieodo_Ocean_Research_Station_in_2021.jpg" alt="The Ieodo Ocean Research Station, built by Korea on the submerged Ieodo rock." loading="lazy" />
+<figcaption>The Ieodo Ocean Research Station, built by Korea on the submerged Ieodo rock.<span class="credit">해양과학기지_Korea Ocean Research Station, <a href="https://commons.wikimedia.org/wiki/File:Ieodo_Ocean_Research_Station_in_2021.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### Illegal Fishing Enforcement
 
@@ -109,6 +115,11 @@ As an EU member state, Germany's fisheries management in the EEZ is governed by 
 
 Germany's EEZ has become one of the world's most intensive areas for offshore wind energy development. The Offshore Wind Energy Act (Windenergie-auf-See-Gesetz, WindSeeG), as amended, provides the regulatory framework. Germany's installed offshore wind capacity exceeded 8 GW by 2023, with a target of 30 GW by 2030 and 70 GW by 2045 under the 2023 amendment to the WindSeeG. The BSH's Maritimer Raumordnungsplan (Maritime Spatial Plan), adopted in 2021, allocates zones within the EEZ for offshore wind, shipping, pipeline corridors, and nature conservation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Alpha_Ventus_Windmills.JPG/1280px-Alpha_Ventus_Windmills.JPG" alt="alpha ventus, the first offshore wind farm in Germany's North Sea EEZ." loading="lazy" />
+<figcaption>alpha ventus, the first offshore wind farm in Germany's North Sea EEZ.<span class="credit">SteKrueBe, <a href="https://commons.wikimedia.org/wiki/File:Alpha_Ventus_Windmills.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Environmental Protection in the EEZ
 
 Germany has designated Natura 2000 protected areas within its EEZ under the EU Habitats Directive (92/43/EEC) and Birds Directive (2009/147/EC), including several areas in the North Sea (e.g., Dogger Bank, Sylt Outer Reef) and Baltic Sea (e.g., Fehmarnbelt, Pomeranian Bay). The designation of marine protected areas has created tensions with fisheries interests and shipping activities.
@@ -128,6 +139,11 @@ Germany has designated Natura 2000 protected areas within its EEZ under the EU H
 ### Common Fisheries Policy
 
 The Common Fisheries Policy (CFP), governed by Regulation (EU) No 1380/2013, is the EU's primary instrument for managing fisheries within member states' EEZs. The CFP establishes the principle of equal access to EU waters (with limited exceptions for the 0-12 nautical mile zone), maximum sustainable yield (MSY) targets, the landing obligation (discard ban), and structural funding through the European Maritime, Fisheries and Aquaculture Fund (EMFAF).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission." loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 The CFP's reform in 2013 introduced the legally binding commitment to achieve fishing at MSY for all managed stocks by 2020 (extended for certain data-limited stocks), the landing obligation phased in between 2015 and 2019, regionalization of management through Advisory Councils, and multiannual management plans. The CJEU has addressed CFP issues in numerous cases, including Spain v. Council (Case C-36/98, 2001) concerning quota allocation and Associazione Italia Nostra Onlus (Case C-444/15, 2016) on environmental assessment of fishing activities.
 

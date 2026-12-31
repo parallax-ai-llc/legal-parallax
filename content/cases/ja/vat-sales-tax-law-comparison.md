@@ -4,7 +4,8 @@ name: "付加価値税・売上税：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["税法", "消費者法", "通商規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/M%C3%BCnchen_2012_%28004%29.jpg/1280px-M%C3%BCnchen_2012_%28004%29.jpg"
+imageCredit: "Soluvo, <a href=\"https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_2012_(004).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Value-added_tax"
 lastUpdated: "2026-03-11"
@@ -75,6 +76,11 @@ lastUpdated: "2026-03-11"
 
 **South Dakota v. Wayfair, Inc., 585 U.S. 162 (2018)：**最高裁判所はQuill Corp. v. North Dakota, 504 U.S. 298 (1992)およびNational Bellas Hess, Inc. v. Department of Revenue of Illinois, 386 U.S. 753 (1967)で確立された州売上税徴収のための物理的存在要件を覆した。裁判所は、サウスダコタ州の経済的ネクサス法――州内で100,000ドルの売上高または200件の取引のいずれかを有する販売者に売上税の徴収を義務付ける――が通商条項の要件を充足すると判示した。2020年までに売上税を有するすべての州が経済的ネクサス規定を採用した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の米国連邦最高裁判所庁舎" loading="lazy" />
+<figcaption>South Dakota v. Wayfair(2018年)で物理的存在要件を覆した米国連邦最高裁判所。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 使用税
 
 売上税を補完するため、すべての売上税州は売上税を支払わずに州外の販売者から購入した有形動産の使用、保管、または消費に対して使用税を課している。使用税は技術的には消費者が負う義務であるが、販売者の徴収義務がない場合のコンプライアンス率は著しく低いことで知られている。これはWayfair判決で対処された中心的課題であった。
@@ -117,6 +123,11 @@ UStG第19条に基づき、前年の年間売上高が22,000ユーロを超え�
 
 EU VAT指令は全27加盟国にわたるVATの包括的法的枠組みを提供する。主要な規定は以下の通りである。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="ブリュッセルの欧州委員会本部ベルレモン・ビル" loading="lazy" />
+<figcaption>EUの付加価値税立法を提案し監督するブリュッセルの欧州委員会。<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **税率要件：**最低標準税率15パーセント（第97条）。加盟国は特定のカテゴリーの物品およびサービス（附属書III）に対し5パーセント以上の軽減税率を最大2種まで適用可能である。2022年の改正（Directive 2022/542）は軽減税率の対象となる物品およびサービスのリストを大幅に拡大し、特定の必需品に対するゼロ税率および5パーセント未満の「超軽減」税率の可能性を導入した。
 
 **免税：**義務的免税には金融・保険サービス、教育サービス、医療、および郵便サービスが含まれる（第132条～第137条）。加盟国は国内閾値以下の小規模事業者に対して免税を適用し得る。
@@ -140,6 +151,11 @@ EUのVATギャップ――予測VAT税収と実際の徴収額の差――は202
 ### CJEU VAT判例法
 
 EU司法裁判所は広範なVAT判例法を発展させてきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/European_Court_of_Justice_-_Grand_courtoom_%283516682090%29.jpg/1280px-European_Court_of_Justice_-_Grand_courtoom_%283516682090%29.jpg" alt="欧州連合司法裁判所の大法廷" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所の大法廷。<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_-_Grand_courtoom_(3516682090).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 - **Halifax plc (C-255/02, 2006)：**VATにおける権利濫用の原則を確立し、加盟国が人為的な取り決めにより得られたVATの利益を否認することを認めた。
 - **Kittel and Recolta (Joined Cases C-439/04 and C-440/04, 2006)：**課税対象者が取引がVAT詐欺に関連していることを知っていたかまたは知り得た場合に仕入VAT控除を否認し得ると判示した。

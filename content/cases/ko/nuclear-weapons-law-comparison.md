@@ -4,7 +4,8 @@ name: "핵무기 정책: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["군사법", "국제법", "군축법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Trinity_Detonation_T%26B.jpg/1280px-Trinity_Detonation_T%26B.jpg"
+imageCredit: "United States Department of Energy, <a href=\"https://commons.wikimedia.org/wiki/File:Trinity_Detonation_T%26B.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nuclear_weapons_and_the_United_States"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 - 핵 계획 및 전략에 관한 정보 공유 강화
 - 비상시 미국 핵 작전에 대한 한국의 재래식 지원
 - 미국의 확장 억제 공약 재확인
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/President_Joe_Biden_and_President_of_the_Republic_of_Korea_Yoon_Suk_Yeol_hold_a_joint_press_conference_on_Wednesday%2C_April_26%2C_2023_in_the_Rose_Garden_at_the_White_House.jpg/1280px-thumbnail.jpg" alt="2023년 4월 26일 공동 기자회견의 조 바이든 대통령과 윤석열 대통령" loading="lazy" />
+<figcaption>2023년 4월 26일 백악관 로즈가든 공동 기자회견에서 워싱턴 선언을 발표한 조 바이든 대통령과 윤석열 대통령.<span class="credit">The White House, <a href="https://commons.wikimedia.org/wiki/File:President_Joe_Biden_and_President_of_the_Republic_of_Korea_Yoon_Suk_Yeol_hold_a_joint_press_conference_on_Wednesday,_April_26,_2023_in_the_Rose_Garden_at_the_White_House.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 국내 핵 논쟁
 
@@ -113,6 +119,11 @@ lastUpdated: "2026-03-11"
 
 **법적 논란:** 비판론자들은 NATO 핵 공유가 핵무기국이 비핵무기국에 핵무기를 이전하는 것과 그 반대를 금지하는 NPT 제1조 및 제2조를 위반한다고 주장한다. NATO와 참여국들은 핵 공유가 NPT 협상 당시 기존 관행이었으며 통제의 이전은 NPT가 더 이상 적용되지 않을 전시에만 발생한다고 주장한다. 이 해석은 비동맹국과 군축 옹호자들에 의해 여전히 다투어지고 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/B%C3%BCchel_Fliegerhorst.jpg/1280px-B%C3%BCchel_Fliegerhorst.jpg" alt="라인란트팔츠주 뷔헬 공군기지" loading="lazy" />
+<figcaption>NATO 핵 공유에 따라 미국 B61 폭탄이 배치된 라인란트팔츠주 뷔헬 공군기지.<span class="credit">Stahlkocher, <a href="https://commons.wikimedia.org/wiki/File:B%C3%BCchel_Fliegerhorst.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 정책 논쟁
 
 러시아의 우크라이나 침공 이후 독일의 핵정책 논쟁이 격화되었다:
@@ -134,11 +145,21 @@ lastUpdated: "2026-03-11"
 
 자위 예외에 관한 가부 동수 결정(7대 7, 베자우이 재판소장의 결정투표)은 핵무기에 관한 가장 중요하고 논쟁적인 국제 사법적 선언으로 남아 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Peace_Palace_The_Hague.jpg/1280px-Peace_Palace_The_Hague.jpg" alt="국제사법재판소가 있는 헤이그 평화궁" loading="lazy" />
+<figcaption>1996년 핵무기 권고적 의견을 낸 국제사법재판소(ICJ)가 자리한 헤이그 평화궁.<span class="credit">Iamthestig, <a href="https://commons.wikimedia.org/wiki/File:Peace_Palace_The_Hague.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 핵무기금지조약(TPNW)
 
 2017년 7월 7일에 채택되어 2021년 1월 22일에 발효된 TPNW는 핵무기를 포괄적으로 금지하는 최초의 다자 조약이다. 제1조는 당사국이 핵무기를 개발, 실험, 생산, 제조, 획득, 보유, 비축, 사용 또는 사용을 위협하는 것을 금지한다.
 
 2026년 기준 94개국이 TPNW를 비준하였다. 어떤 핵무기국, NATO 회원국(독일 포함), 핵우산 하의 미국 동맹국(한국 및 일본 포함)도 조약에 서명하거나 비준하지 않았다. 핵 보유국 및 핵 의존국의 부재는 TPNW의 실질적 군축 영향을 제한하나, 지지자들은 이 조약이 핵무기를 점진적으로 비정당화하는 규범적 체계를 확립한다고 주장한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/United_Nations_Headquarters%2C_seen_from_an_NYC_Ferry_on_the_East_River.jpg/1280px-United_Nations_Headquarters%2C_seen_from_an_NYC_Ferry_on_the_East_River.jpg" alt="뉴욕 유엔 본부" loading="lazy" />
+<figcaption>2017년 핵무기금지조약(TPNW)이 채택된 뉴욕 유엔 본부.<span class="credit">Jdforrester, <a href="https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters,_seen_from_an_NYC_Ferry_on_the_East_River.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 비핵지대
 
@@ -198,6 +219,11 @@ ECHR이 핵무기를 직접 다루지는 않으나, 재판소는 관련 문제�
 ### 군축 대 억제
 
 핵무기법의 근본적 긴장은 군축 의무(NPT 제6조, ICJ 권고적 의견)와 핵억제에 대한 지속적 의존 사이에 있다. TPNW는 포괄적 금지를 통해 이 긴장을 해소하려는 가장 야심적인 시도이나, 핵 보유국과 그 동맹국의 미참여로 실효성이 제한된다. 극단적 자위 상황에서의 핵무기 사용 합법성에 대해 확정적으로 판결하지 못한 ICJ의 무능은 핵 보유국이 자국의 무기고를 정당화하기 위해 이용하는 법적 모호성을 계속 제공하고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Genbaku_Dome04-r.JPG/1280px-Genbaku_Dome04-r.JPG" alt="히로시마 평화기념관(원폭 돔)" loading="lazy" />
+<figcaption>1945년 8월 6일 원폭 투하 직후의 모습으로 보존된 히로시마 평화기념관(원폭 돔).<span class="credit">Oilstreet, <a href="https://commons.wikimedia.org/wiki/File:Genbaku_Dome04-r.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.5">CC BY 2.5</a></span></figcaption>
+</figure>
 
 ## 연표
 

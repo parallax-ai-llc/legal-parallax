@@ -4,7 +4,8 @@ name: "조세회피: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["세법", "조세회피 방지 규제", "재정 정책"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/02/Ugland_House.jpg"
+imageCredit: "Legis, <a href=\"https://commons.wikimedia.org/wiki/File:Ugland_House.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tax_avoidance"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 조세회피 방지 체계는 국세기본법 제14조에 성문화된 실질과세 원칙(실질과세 원칙)을 중심으로 한다. 이 조항은 거래의 명목적 형식이 경제적 실질과 다른 경우 형식이 아닌 실질에 따라 과세한다고 규정한다. 대법원은 이 조항을 한국의 GAAR로 해석하여 조세를 회피하기 위해 구성된 거래를 재성격화하는 데 적용하여 왔다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service(NTS).jpg/1280px-South_Korea_National_Tax_Service(NTS).jpg" alt="세종시의 국세청 본청" loading="lazy" />
+<figcaption>세종시의 국세청 본청<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 개별적 조세회피 방지 조치
 
@@ -96,6 +102,11 @@ IRS는 잠재적으로 남용적인 것으로 식별된 특정 회피 구조인 
 - 구성의 "비통상적"(ungewöhnlich) 성격이 남용의 핵심 지표이다.
 - 합법적 조세계획은 여전히 허용되며; "부적절"하고 "의도되지 않은" 세무 이익을 생산하는 구성만이 포착된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Bundesfinanzhof_M%C3%BCnchen_1.jpg/1280px-Bundesfinanzhof_M%C3%BCnchen_1.jpg" alt="뮌헨의 독일 연방재정법원(BFH)" loading="lazy" />
+<figcaption>제42조 AO 적용 원칙을 발전시켜 온 뮌헨의 연방재정법원.<span class="credit">Ricardalovesmonuments, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_M%C3%BCnchen_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 개별적 조세회피 방지 조항
 
 **CFC 규칙(Hinzurechnungsbesteuerung):** AStG 제7조~제14조는 저세율 관할권(유효세율 25% 미만)의 피지배외국법인의 수동적 소득을 독일 주주에게 귀속시킨다. 2022년 AStG 개혁은 CFC 기준을 소득의 1/3이 저세율 수동적 소득인 경우에서 모든 저세율 수동적 소득으로 낮추었다.
@@ -137,6 +148,11 @@ EU는 이사회에 의해 정기적으로 업데이트되는 비협조 조세관
 ### CJEU 권리남용 원칙
 
 **Cadbury Schweppes (C-196/04, 2006):** 법원은 CFC 규칙이 경제적 현실을 반영하지 않는 "완전히 인위적인 구성"을 대상으로 하는 경우에만 설립의 자유와 양립할 수 있다고 판시하였다. 세금 동기가 있더라도 진정한 경제활동은 EU 기본적 자유에 의해 보호된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>Cadbury Schweppes 사건과 덴마크 실질소유자 사건을 판단한 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **덴마크 실소유자 사건(병합 사건 C-116/16 및 C-117/16, 2019):** 법원은 권리남용의 금지가 EU법의 일반원칙이라고 판시하여, 수취인이 진정한 경제적 실질이 없는 도관 법인인 경우 회원국이 모자회사지침 및 이자·사용료지침에 따른 원천징수 면제를 부인할 수 있다고 하였다.
 

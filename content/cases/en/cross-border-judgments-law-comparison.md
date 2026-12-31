@@ -4,7 +4,8 @@ name: "Cross-Border Judgments: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["International Law", "Civil Procedure", "Conflict of Laws"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg"
+imageCredit: "FrDr, <a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Enforcement_of_foreign_judgments"
 lastUpdated: "2026-03-11"
@@ -49,6 +50,11 @@ The treatment of foreign punitive damages awards has been a significant issue. T
 
 The Supreme Court's decision in 대법원 2015다207747 (June 29, 2017) clarified the reciprocity requirement, holding that reciprocity should be assessed by reference to the general conditions for recognition in the foreign jurisdiction, not by requiring identical procedural mechanisms. The Court adopted a flexible approach, looking at whether the foreign jurisdiction's requirements are not substantially more burdensome than Korea's.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea building in Seoul" loading="lazy" />
+<figcaption>In decision 2015Da207747 (2017) the Supreme Court of Korea took a flexible approach to the reciprocity requirement of Article 217 of the Civil Procedure Act.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Summary of Approach
 
 | Requirement | Korean Application |
@@ -80,6 +86,11 @@ Unlike South Korea and Germany, the UFCMJRA does not require reciprocity as a co
 ### Hilton v. Guyot (1895)
 
 The Supreme Court's decision in Hilton v. Guyot, 159 U.S. 113 (1895), established the common law framework for foreign judgment recognition, including a reciprocity requirement. However, the UFMJRA and UFCMJRA have largely superseded Hilton in states that have adopted them, eliminating the reciprocity requirement.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>In Hilton v. Guyot (1895) the U.S. Supreme Court laid down the common law framework for recognizing foreign judgments, including a reciprocity requirement.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### US Judgments Abroad
 
@@ -115,6 +126,11 @@ Section 328(1) ZPO establishes five requirements for recognition of non-EU forei
 
 German courts have consistently held that US punitive damages awards are contrary to German public policy (ordre public) to the extent that they exceed compensatory damages. The Bundesgerichtshof (BGH) established this principle in its decision of June 4, 1992 (IX ZR 149/91), holding that the punitive component of a US damages award cannot be recognized under ZPO Section 328(1)(4). However, the BGH has recognized the compensatory portion of such awards. More recent decisions have nuanced this position, recognizing that some component of damages that serves a deterrent function may be compatible with German law, particularly as German law itself has incorporated punitive elements in certain areas.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Federal Court of Justice (Bundesgerichtshof) in Karlsruhe" loading="lazy" />
+<figcaption>In its decision of June 4, 1992 (IX ZR 149/91) the Bundesgerichtshof refused to recognize the punitive component of a US damages award as contrary to German public policy.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Brussels I Recast (EU Judgments)
 
 Within the EU, Regulation (EU) No 1215/2012 (Brussels I Recast) has fundamentally transformed judgment recognition and enforcement. Effective January 10, 2015, the Regulation abolished the exequatur procedure for judgments from other EU member states. A judgment rendered in one member state that is enforceable in that state shall be enforceable in other member states without any declaration of enforceability being required (Article 39). The grounds for refusal of recognition are limited and may not include a review of the merits (Articles 45-46).
@@ -149,6 +165,11 @@ The Convention of July 2, 2019, on the Recognition and Enforcement of Foreign Ju
 ### ECtHR Jurisprudence
 
 The ECtHR has addressed cross-border judgment enforcement under Article 6(1) ECHR.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>In Hornsby v. Greece (1997) the Strasbourg Court held that the right of access to a court under Article 6(1) includes the enforcement of judgments.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Hornsby v. Greece (Application No. 18357/91, Judgment of March 19, 1997):** The Court held that the right of access to a court under Article 6(1) includes the right to enforcement of a judgment. A state's failure to enforce a final domestic judgment constitutes a violation of Article 6.
 

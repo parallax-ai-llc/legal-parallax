@@ -4,7 +4,8 @@ name: "除斥期間：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "出訴期間法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Sand_clock_Enschede.jpg/1280px-Sand_clock_Enschede.jpg"
+imageCredit: "Gianluca Miscione, <a href=\"https://commons.wikimedia.org/wiki/File:Sand_clock_Enschede.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Statute_of_repose"
 lastUpdated: "2026-03-16"
@@ -67,6 +68,11 @@ lastUpdated: "2026-03-16"
 
 米国は最も明示的かつ広範な除斥期間に関する法体系を発展させており、除斥期間の概念は消滅時効とは明確に区別されるものとして確立されている。この概念上の区別はFirst United Methodist Church v. U.S. Gypsum Co., 882 F.2d 862 (4th Cir. 1989)において結晶化され、同判決は「消滅時効は発生した訴因を提起する権利を遮断する。除斥期間は、本来訴因となり得るものが発生すること自体を妨げる」と説明した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="ワシントンD.C.の米国連邦最高裁判所。CTS Corp. v. Waldburger(2014年)はCERCLAが州の権利消滅期間法を専占しないとした。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。CTS Corp. v. Waldburger(2014年)はCERCLAが州の権利消滅期間法を専占しないとした。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 憲法上の基盤
 
 **CTS Corp. v. Dynamics Corp. of America, 481 U.S. 69 (1987)：** 主として州際通商条項に関する事案であったが、判決は除斥期間の絶対的性格に言及した。
@@ -119,6 +125,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 ドイツ法は請求権に対する時間的制限について体系的なアプローチを採用しており、消滅時効（Verjährung）、失権期間（Ausschlussfrist）および権利失効（Verwirkung、遅延と信頼に基づく衡平法上の失権）を区別している。2002年の消滅時効法改革（Schuldrechtsmodernisierungsgesetz）はこれらの時間的制限を根本的に再構築した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所(BGH)。BGB第199条の10年・30年の最長期間のような絶対的期間が同裁判所の判例で適用される。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所(BGH)。BGB第199条の10年・30年の最長期間のような絶対的期間が同裁判所の判例で適用される。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 通常消滅時効期間（Regelverjährung）
 
@@ -176,6 +187,11 @@ lastUpdated: "2026-03-16"
 ### ECHRの比例性分析
 
 欧州人権裁判所は、第6条第1項（裁判を受ける権利）および第1議定書第1条（財産の保護、訴因が財産を構成する限りにおいて）の両方に基づき、絶対的出訴期限を検討してきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所。O'Byrne v. Sanofi Pasteur(2009年)は製造物責任指令の10年の消滅期間を解釈した。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。O'Byrne v. Sanofi Pasteur(2009年)は製造物責任指令の10年の消滅期間を解釈した。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Stubbings v. United Kingdom（申立番号22083/93、1996年）：** 裁判所は、児童期の性的虐待の被害者が成年到達日から起算される絶対的な6年の出訴期間により民事請求の提起を妨げられた事案を検討した。裁判所は、出訴期間が法的安定性および被告の保護という正当な目的に資すると判示し、英国の絶対的期間制限が不均衡ではないと認定した。ただし、この決定は広く批判されており、その論理はその後の判例において区別されてきた。
 

@@ -4,7 +4,8 @@ name: "School Vouchers: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Education Law", "Constitutional Law", "Public Policy"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Central_High_School_%28Cleveland%29.jpg/1280px-Central_High_School_%28Cleveland%29.jpg"
+imageCredit: "Gesetzlich geshulzt in Detschland, <a href=\"https://commons.wikimedia.org/wiki/File:Central_High_School_(Cleveland).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/School_voucher"
 lastUpdated: "2026-03-11"
@@ -58,6 +59,11 @@ South Korea's massive private tutoring industry -- the hagwon (학원) system --
 
 The United States has developed the most extensive and contested school voucher framework in the world, shaped by a series of Supreme Court decisions interpreting the Religion Clauses of the First Amendment.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="The U.S. Supreme Court building in Washington, D.C. It upheld the Cleveland voucher program in Zelman v. Simmons-Harris (2002) and extended the principle in Carson v. Makin (2022)." loading="lazy" />
+<figcaption>The U.S. Supreme Court building in Washington, D.C. It upheld the Cleveland voucher program in Zelman v. Simmons-Harris (2002) and extended the principle in Carson v. Makin (2022).<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Key Supreme Court Decisions
 
 **Zelman v. Simmons-Harris, 536 U.S. 639 (2002):** The Court upheld Cleveland's school voucher program, which permitted parents to use publicly funded vouchers at private schools including religious schools. The 5-4 decision held that the program did not violate the Establishment Clause because it was neutral with respect to religion, provided aid directly to parents rather than schools, and offered a genuine choice among religious and secular options.
@@ -88,6 +94,11 @@ Critics argue that voucher programs divert funding from public schools, lack ade
 ### Legal Framework
 
 Germany's approach to public funding of private schools is rooted in a unique constitutional framework that creates a voucher-like system without formal voucher mechanisms.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Waldorfschule_Kiel_-_Haupthaus.jpg/1280px-Waldorfschule_Kiel_-_Haupthaus.jpg" alt="A Waldorf school in Kiel; privately run Ersatzschulen receive substantial state funding under Article 7(4) of the Basic Law." loading="lazy" />
+<figcaption>A Waldorf school in Kiel; privately run Ersatzschulen receive substantial state funding under Article 7(4) of the Basic Law.<span class="credit">Simmmox, <a href="https://commons.wikimedia.org/wiki/File:Waldorfschule_Kiel_-_Haupthaus.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 7(4) Grundgesetz -- Privatschulfreiheit:**
 
@@ -132,6 +143,11 @@ The BVerfG has held that the state's duty to fund private schools arises from th
 ### Protocol 1, Article 2 -- Right to Education
 
 "No person shall be denied the right to education. In the exercise of any functions which it assumes in relation to education and to teaching, the State shall respect the right of parents to ensure such education and teaching in conformity with their own religious and philosophical convictions."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg. Kjeldsen, Busk Madsen and Pedersen v. Denmark (1976) interpreted parental rights in education under Protocol No. 1." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg. Kjeldsen, Busk Madsen and Pedersen v. Denmark (1976) interpreted parental rights in education under Protocol No. 1.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Key ECHR Jurisprudence
 

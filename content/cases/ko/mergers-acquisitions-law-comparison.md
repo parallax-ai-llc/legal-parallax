@@ -4,7 +4,8 @@ name: "인수합병: 다국적 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["회사법", "증권 규제", "경쟁법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/NYSE127.jpg/1280px-NYSE127.jpg"
+imageCredit: "Ryan Lawler, <a href=\"https://commons.wikimedia.org/wiki/File:NYSE127.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mergers_and_acquisitions"
 lastUpdated: "2026-03-11"
@@ -50,6 +51,11 @@ lastUpdated: "2026-03-11"
 
 공정거래위원회는 결합 자산 또는 매출이 3천억 원을 초과하고 최소 일방 당사자의 자산 또는 매출이 300억 원을 초과하는 기업결합을 심사한다. KFTC는 기업결합이 경쟁을 실질적으로 제한하는지의 실체적 기준을 적용한다. 심사 기간은 30일(1단계)이며, 복잡한 사건의 경우 90일(2단계)로 연장할 수 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="공정거래법에 따라 기업결합을 심사하는 공정거래위원회" loading="lazy" />
+<figcaption>공정거래법에 따라 기업결합을 심사하는 공정거래위원회<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 재벌 특유의 제한
 
 KFTC가 지정하는 대규모 기업집단은 강화된 인수합병 심사를 받는다. 재벌 계열사가 관련된 계열사 간 합병은 지배 가족에게 이익이 되도록 설계된 가치 추출적 거래로부터 소수주주를 보호하기 위해 강화된 공시 요건과 공정성 심사의 대상이 된다.
@@ -63,6 +69,11 @@ KFTC가 지정하는 대규모 기업집단은 강화된 인수합병 심사를 
 ### 델라웨어 신인의무
 
 **Revlon, Inc. v. MacAndrews & Forbes Holdings, Inc., 506 A.2d 173 (Del. 1986):** 이사회가 회사를 매각하기로 결정한 경우, 신인의무는 기업체의 보존에서 주주를 위한 매각 가격의 극대화로 전환된다. 이사회는 가능한 최고 가격을 추구할 의무가 있는 "경매인"이 된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/DelCourtChancery2022.jpg/1280px-DelCourtChancery2022.jpg" alt="M&amp;A 신인의무 사건의 중심 법원인 윌밍턴의 델라웨어 형평법원" loading="lazy" />
+<figcaption>M&amp;A 신인의무 사건의 중심 법원인 윌밍턴의 델라웨어 형평법원<span class="credit">Nolabob, <a href="https://commons.wikimedia.org/wiki/File:DelCourtChancery2022.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Weinberger v. UOP, Inc., 457 A.2d 701 (Del. 1983):** 이해관계 있는 합병(지배주주에 의한 현금 축출 합병)의 평가를 위해 공정한 거래(fair dealing)와 공정한 가격(fair price)을 요구하는 완전한 공정성(entire fairness) 기준을 확립하였다.
 
@@ -98,6 +109,11 @@ UmwG는 네 가지 유형의 구조적 변환을 규정한다: 합병(Verschmelz
 
 연방카르텔청은 결합 전 세계 매출이 5억 유로를 초과하고, 일방 당사자의 독일 내 매출이 5천만 유로를 초과하며, 타방 당사자의 독일 내 매출이 1,750만 유로를 초과하는 기업결합을 심사한다. 2021년 GWB 제10차 개정은 독일 내에서 중요한 영업을 하는 당사자가 관련된 기업결합에 대해 4억 유로의 거래가액 기준을 도입하여, 매출이 적은 고가치 기업의 인수(킬러 인수)를 다루었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Bundeskartellamt_Rheinseite%2C_Bonn.jpg/1280px-Bundeskartellamt_Rheinseite%2C_Bonn.jpg" alt="본의 연방카르텔청" loading="lazy" />
+<figcaption>본의 연방카르텔청<span class="credit">Atelier Ralf Majewska, <a href="https://commons.wikimedia.org/wiki/File:Bundeskartellamt_Rheinseite,_Bonn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 국가안보 심사
 
 대외무역지급법(Außenwirtschaftsgesetz, AWG) 제55조는 2020년 개정을 통해 연방경제부에 핵심 부문의 독일 기업에 대한 외국인 인수를 심사하고 금지할 권한을 부여한다. 민감한 부문(방위, 핵심 인프라, 미디어, 의료)의 기업에 대해 심사 기준이 의결권 10%로 낮추어졌다.
@@ -107,6 +123,11 @@ UmwG는 네 가지 유형의 구조적 변환을 규정한다: 합병(Verschmelz
 ### EU 기업결합규정(139/2004)
 
 EU 기업결합규정은 공동체적 차원의 결합(결합 전 세계 매출 50억 유로 초과 및 최소 두 당사자 각각의 EU 내 매출 2.5억 유로 초과, 예외 포함)에 대해 유럽위원회에 배타적 관할권을 부여한다. 위원회는 2004년 지배력 기준을 대체한 "유효경쟁에 대한 중대한 장애"(SIEC) 기준을 적용한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부(베를레몽 빌딩)" loading="lazy" />
+<figcaption>브뤼셀의 유럽연합 집행위원회 본부(베를레몽 빌딩)<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **주요 결정:** 위원회는 Siemens/Alstom 철도 합병(2019년)과 Illumina/GRAIL 인수(2022년)를 금지하였으며, Microsoft/Activision Blizzard 인수(2023년)를 행태적 시정조치와 함께 조건부 승인하였다. Illumina/GRAIL 사건은 위원회가 회원국의 제22조 회부를 통해 매출 기준 이하의 기업결합을 심사할 수 있음을 확립하였다.
 

@@ -4,7 +4,8 @@ name: "相続：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["家族法", "財産法", "相続法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Testament_p.01_Victor_de_Marsac.jpg/1280px-Testament_p.01_Victor_de_Marsac.jpg"
+imageCredit: "GV3, <a href=\"https://commons.wikimedia.org/wiki/File:Testament_p.01_Victor_de_Marsac.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Inheritance"
 lastUpdated: "2026-03-11"
@@ -112,6 +113,11 @@ UPCはモデル無遺言相続制度を定めている：
 
 連邦遺産税は$13.61M（2024年の控除額、インフレ調整済み）を超える遺産に最高税率40%で適用される。2017年の税制改革・雇用法（Tax Cuts and Jobs Act）は控除額を約$5.5Mから倍増させたが、この増額は2025年12月31日以降に失効する予定であり、約$7M（インフレ調整済み）に戻る。無制限の婚姻控除（26 U.S.C. Section 2056）により生存配偶者への非課税移転が可能である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Internal_Revenue_Service_Building.jpg" alt="ワシントンD.C.の内国歳入庁（IRS）ビル" loading="lazy" />
+<figcaption>連邦遺産税を執行する内国歳入庁（IRS）。<span class="credit">Wallstreethotrod at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Internal_Revenue_Service_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 遺言の方式
 
 ほとんどの州は立会証人式の遺言（通常、遺言者が少なくとも2名の証人の立会いの下で署名）を要求する。UPCは自筆証書遺言（第2-502条）を、実質的な部分が遺言者の自筆である場合に認めている。電子遺言はますます認められるようになっており、ネバダ州（2001年）、インディアナ州（2018年）、その他いくつかの州が電子遺言法を制定している。
@@ -153,6 +159,11 @@ UPCはモデル無遺言相続制度を定めている：
 **請求権者：** 卑属、両親（卑属がいない場合）および生存配偶者。
 
 **連邦憲法裁判所の決定（BVerfGE 112, 332、2005年4月19日）：** 連邦憲法裁判所はPflichtteilがGrundgesetz第14条(1)項（財産および相続）および第6条(1)項（婚姻および家族の保護）により憲法上義務付けられていると判示した。子の完全な排除は、家族関係から導かれる被相続人の遺産への憲法上の最低限の参加を侵害するとされた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG" alt="カールスルーエの連邦憲法裁判所" loading="lazy" />
+<figcaption>2005年に遺留分（Pflichtteil）は基本法第14条1項と第6条1項により憲法上保障されると判断した連邦憲法裁判所。<span class="credit">Guido Radig at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 遺言形式
 
@@ -196,6 +207,11 @@ EU相続規則は2015年8月17日に発効し、EU内（デンマークおよび
 **Fabris v. France（Application No. 16574/08、大法廷、2013年2月7日）：** 大法廷は、相続権を平等化する新法の適用から婚外子を排除する経過規定について、第14条および第1議定書第1条の違反を認定した。
 
 **Briani and Others v. Italy（Application No. 33817/18、2023年11月14日）：** 裁判所は、第1議定書第1条に基づく不当な影響を理由とした遺言異議申立ての相続人の権利を扱った。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>Marckx v. Belgium（1979年）で婚外子に平等な相続権を保障するよう求めた欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### ECHR第1議定書第1条
 

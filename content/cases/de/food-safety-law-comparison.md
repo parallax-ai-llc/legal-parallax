@@ -4,7 +4,8 @@ name: "Lebensmittelsicherheit: Ein rechtsvergleichender Überblick"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Strafrecht", "Rechtsvergleichung"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/EFSA_Parma_Headquarters.jpeg/1280px-EFSA_Parma_Headquarters.jpeg"
+imageCredit: "Carlo Dani, <a href=\"https://commons.wikimedia.org/wiki/File:EFSA_Parma_Headquarters.jpeg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Food_safety"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ Wesentliche Bestimmungen des Gesetzes über die Lebensmittelhygiene:
 ### Bundesrechtlicher Rahmen
 
 Das Lebensmittelsicherheitssystem der Vereinigten Staaten wird durch ein komplexes Geflecht bundesrechtlicher Gesetze geregelt, die in erster Linie von der Food and Drug Administration (FDA) und dem US-Landwirtschaftsministerium (USDA) verwaltet werden:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/FDA_Entrance_%2816792957331%29.jpg/1280px-FDA_Entrance_%2816792957331%29.jpg" alt="Eingang zum Gelände der US-Lebensmittel- und Arzneimittelbehörde FDA in White Oak, Maryland" loading="lazy" />
+<figcaption>Eingang zum Gelände der US-Lebensmittel- und Arzneimittelbehörde FDA in White Oak, Maryland<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:FDA_Entrance_(16792957331).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 - **Federal Food, Drug, and Cosmetic Act (FDCA), 21 U.S.C. §§ 301-399i:** Das zentrale Gesetz über Sicherheit, Kennzeichnung und Verfälschung von Lebensmittelprodukten. Erstmals 1938 erlassen, ersetzte es den Pure Food and Drug Act von 1906.
 
@@ -177,6 +183,11 @@ Zusätzliche Strafbestimmungen nach dem Strafgesetzbuch (StGB):
 
 **Pferdefleischskandal (2013):** Obwohl er in anderen EU-Mitgliedstaaten seinen Ursprung hatte, hatte die Entdeckung von nicht deklariertem Pferdefleisch in als Rindfleisch gekennzeichneten Produkten erhebliche Auswirkungen in Deutschland. Deutsche Behörden führten umfangreiche Tests durch und identifizierten betrügerisch gekennzeichnete Produkte in der deutschen Lieferkette. Der Skandal führte zu verschärften EU-weiten Kontrollen nach der Verordnung (EU) 2017/625 und zur Einrichtung des EU-Netzwerks zur Bekämpfung von Lebensmittelbetrug.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Huevos_de_gallina.jpg/1280px-Huevos_de_gallina.jpg" alt="Hühnereier; belastete Eier standen im Mittelpunkt des Dioxinskandals (2010–2011) und der Fipronil-Krise 2017" loading="lazy" />
+<figcaption>Hühnereier; belastete Eier standen im Mittelpunkt des Dioxinskandals (2010–2011) und der Fipronil-Krise 2017<span class="credit">Renérafael, <a href="https://commons.wikimedia.org/wiki/File:Huevos_de_gallina.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## EMRK / EU-Rahmen
 
 ### Konventionsartikel
@@ -226,6 +237,11 @@ Verpflichtet Mitgliedstaaten, sicherzustellen, dass schwerwiegende Verstöße ge
 **EuGH, Lidl Italia, C-134/15 (2016):** Der Gerichtshof befasste sich mit den Kennzeichnungsanforderungen für Lebensmittelprodukte nach der Verordnung (EU) Nr. 1169/2011, einschließlich der Anforderungen an Allergendeklarationen und Herkunftskennzeichnung. Die Entscheidung stellte klar, dass Mitgliedstaaten zusätzliche nationale Kennzeichnungsanforderungen nur dann auferlegen dürfen, wenn diese nicht im Widerspruch zu den harmonisierten EU-Regeln stehen.
 
 **BVerfG, 1 BvR 1826/18 (2018):** Das Bundesverfassungsgericht befasste sich mit der Verfassungsmäßigkeit der öffentlichen Bekanntgabe von Lebensmittelsicherheitsverstößen nach § 40 LFGB. Das Gericht entschied, dass die Bestimmung generell mit dem Schutz der Berufsfreiheit (Art. 12 GG) und des Eigentums (Art. 14 GG) des Grundgesetzes vereinbar sei, verlangte jedoch, dass die Bekanntgabe auf Fälle beschränkt werde, in denen eine ausreichende Tatsachengrundlage besteht und das öffentliche Interesse das Interesse des Unternehmens an Vertraulichkeit überwiegt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Der Gerichtshof der Europäischen Union in Luxemburg" loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Pflichten der Mitgliedstaaten
 

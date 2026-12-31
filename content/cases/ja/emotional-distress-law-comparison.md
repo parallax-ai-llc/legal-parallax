@@ -4,7 +4,8 @@ name: "精神的苦痛：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["不法行為法", "メンタルヘルス法", "民事救済"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Kjetil Ree, <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Intentional_infliction_of_emotional_distress"
 lastUpdated: "2026-03-11"
@@ -66,6 +67,11 @@ lastUpdated: "2026-03-11"
 
 **Hustler Magazine, Inc. v. Falwell, 485 U.S. 46 (1988)：** 連邦最高裁判所は全員一致で、公的人物は実際の事実を述べていると合理的に解釈し得ないパロディに基づくIIEDについて損害賠償を求めることはできないと判示した。この判決は、修正第1条が公的人物のIIED原告に虚偽事実の表明が「現実の悪意」（虚偽の認識または真実性に対する無謀な無関心）をもってなされたことの証明を要求することを確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Jerry_Falwell_portrait.jpg/1280px-Jerry_Falwell_portrait.jpg" alt="ハスラー・マガジン対ファルウェル事件(1988年)の原告ジェリー・ファルウェル牧師。" loading="lazy" />
+<figcaption>ハスラー・マガジン対ファルウェル事件(1988年)の原告ジェリー・ファルウェル牧師。<span class="credit">Liberty University, <a href="https://commons.wikimedia.org/wiki/File:Jerry_Falwell_portrait.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Snyder v. Phelps, 562 U.S. 443 (2011)：** 裁判所は、ウエストボロ・バプテスト教会による軍人の葬儀付近でのピケが修正第1条により保護される言論であり、戦死者の父親によるIIED請求を排除すると判示した。この判決は、公的関心事項に関する言論が精神的苦痛請求に対する特別な保護を受けることを強化した。
 
 ### 過失による精神的苦痛の惹起（NIED）
@@ -94,11 +100,21 @@ lastUpdated: "2026-03-11"
 
 Section 253(2)は、身体、健康、自由、または性的自己決定の侵害の場合に非財産的損害について相当な金銭の補償（eine billige Entschädigung in Geld）を請求できると規定している。注目すべきことに、このリストには一般的な「精神的苦痛」のカテゴリーは含まれていない――回復は精神的苦痛が健康侵害（Gesundheitsverletzung）として認められた場合、または他の列挙されたカテゴリーのいずれかに該当する場合にのみ可能である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b4/B%C3%BCrgerliches_Gesetzbuch_%282014%29.jpg" alt="現行のドイツ民法典(BGB)。" loading="lazy" />
+<figcaption>現行のドイツ民法典(BGB)。<span class="credit">Deutscher Taschenbuch Verlag, <a href="https://commons.wikimedia.org/wiki/File:B%C3%BCrgerliches_Gesetzbuch_(2014).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 連邦通常裁判所はSchmerzensgeldの額を、傷害の重症度と期間、苦痛の程度、生活の質への影響、および被告の過失の程度を考慮して、類似事案を参照して決定している。公表されたSchmerzensgeld表（Schmerzensgeldtabellen）が典型的な認容額に関する指針を提供している。
 
 ### Schockschaden（ショック損害）
 
 Schockschaden法理は、近親者の死亡または重傷を知るまたは目撃した際に被った精神的被害について傍観者の回復を認めている。連邦通常裁判所は以下を要求する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="連邦通常裁判所(BGH)が置かれるカールスルーエの大公世子宮殿。" loading="lazy" />
+<figcaption>連邦通常裁判所(BGH)が置かれるカールスルーエの大公世子宮殿。<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **近親関係：** 請求者は一次的被害者との近しい人的関係（nahestehende Person）を有していなければならない――通常は家族であるが、連邦通常裁判所はこれを生活パートナーにも拡大している。
 
@@ -120,6 +136,11 @@ EU差別禁止指令を実施した一般平等待遇法（Allgemeines Gleichbeh
 
 ECHRは条約違反による心理的苦痛についてArticle 41に基づき非財産的損害を認容している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれるストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれるストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Selmouni v. France (Application No. 25803/94, 大法廷判決、1999年7月28日)：** 裁判所はArticle 3に違反する警察の拷問に起因する重大な心理的被害について50万フランの非財産的損害賠償を認容し、拷問の精神的・心理的影響が身体的傷害とは独立に相当額の金銭補償を正当化することを認めた。
 
 **Varnava and Others v. Turkey (Application No. 16064/90, 大法廷判決、2009年9月18日)：** 裁判所は失踪者の家族に非財産的損害賠償を認容し、親族が被る長期の苦悩と不確実性が精神的被害の独自の形態として認められることを認定した。
@@ -137,6 +158,11 @@ EU差別禁止指令は差別に対する「効果的で、比例的で、かつ
 ### GDPR非財産的損害
 
 GDPR Article 82(1)は明示的に「非財産的損害」を対象としており、これはプライバシー侵害による精神的苦痛を含むと解釈されてきた。CJEUはÖsterreichische Post（C-300/21, 2023）において、GDPR非財産的損害には重大性の最低閾値が存在しないことを確認し、データ侵害に起因する不安、苦痛、および懸念に対する請求の門戸を開いた。ドイツの裁判所は慎重であり、GDPR関連の精神的苦痛について通常100ユーロから5,000ユーロの間で認容している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

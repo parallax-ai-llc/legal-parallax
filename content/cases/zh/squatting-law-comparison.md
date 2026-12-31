@@ -4,7 +4,8 @@ name: "擅自占用：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["物权法", "刑法", "住房法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Barcelona_okupa_Can_Vies.jpg/1280px-Barcelona_okupa_Can_Vies.jpg"
+imageCredit: "Otto Normalverbraucher, <a href=\"https://commons.wikimedia.org/wiki/File:Barcelona_okupa_Can_Vies.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Squatting"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国对擅自占用的处理通过民事占有法和刑事非法侵入条款的互动运作。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院。《民法》第245条规定的20年占有取得时效由大法院判例具体化。" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院。《民法》第245条规定的20年占有取得时效由大法院判例具体化。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **《民法》（민법）——取得时效（취득시효）：**
 
@@ -92,7 +98,17 @@ lastUpdated: "2026-03-11"
 
 德国对擅自占用的法律处理根本上受到土地登记簿（Grundbuch）制度的影响，该制度为已登记的财产权利提供近乎绝对的保护。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Hafenstrassen_H%C3%A4user_-_panoramio.jpg/1280px-Hafenstrassen_H%C3%A4user_-_panoramio.jpg" alt="汉堡圣保利区的哈芬街房屋,1981年被占据,后通过合作社实现合法化。" loading="lazy" />
+<figcaption>汉堡圣保利区的哈芬街房屋,1981年被占据,后通过合作社实现合法化。<span class="credit">hh oldman, <a href="https://commons.wikimedia.org/wiki/File:Hafenstrassen_H%C3%A4user_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **已登记土地无时效取得：** 与普通法体系不同，德国法不承认已登记不动产的时效取得（Ersitzung）。《民法典》第937条将善意取得限于动产（要求10年的善意占有）。由《土地登记簿条例》（GBO）建立的Grundbuch制度创设了正确性推定（《民法典》第891条），该推定不能被单纯的物理占有所推翻，无论持续时间多长。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Rigaer_Stra%C3%9Fe_94_in_Berlin-Friedrichshain.jpg/1280px-Rigaer_Stra%C3%9Fe_94_in_Berlin-Friedrichshain.jpg" alt="柏林弗里德里希斯海因区长期存在争议的占屋建筑——里加街94号。" loading="lazy" />
+<figcaption>柏林弗里德里希斯海因区长期存在争议的占屋建筑——里加街94号。<span class="credit">Singlespeedfahrer, <a href="https://commons.wikimedia.org/wiki/File:Rigaer_Stra%C3%9Fe_94_in_Berlin-Friedrichshain.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 **《民法典》第985条——返还请求权（Herausgabeanspruch）：** 已登记的所有人可随时要求任何占有人返还财产。该权利不因时间经过而消灭（不同于普通法中时效取得消灭所有人权利的规定）。
 
@@ -115,6 +131,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院——第一议定书第1条（财产）
 
 **J.A. Pye (Oxford) Ltd v. United Kingdom（Application No. 44302/02, Grand Chamber Judgment of August 30, 2007）：** 大审判庭以10票对7票裁定英格兰根据1980年《时效法》的时效取得制度不违反第一议定书第1条。申请人通过12年的时效取得丧失了23公顷农地的所有权。大审判庭认定时效取得制度服务于公共利益中的合法目的（法律确定性、防止请求权过时、便利土地交易），属于国家在财产权监管方面享有的广泛裁量余地范围内。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。Yordanova v. Bulgaria案(2012年)要求在驱逐长期存在的罗姆人定居点之前进行比例原则审查。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。Yordanova v. Bulgaria案(2012年)要求在驱逐长期存在的罗姆人定居点之前进行比例原则审查。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Depalle v. France（Application No. 34044/02, Grand Chamber Judgment of March 29, 2010）：** 大审判庭审理了在公共海事领域上建造的房屋被拆除的案件，裁定即使没有正式的财产权利，申请人长期占有也在第一议定书意义上构成了"财产"，尽管干预是正当的。
 

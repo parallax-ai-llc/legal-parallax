@@ -4,7 +4,8 @@ name: "Geldstraftaten: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Strafrecht", "Finanzkriminalität", "Geldpolitik"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/The_Bureau_of_Engraving_and_Printing_%28BEP%29_in_Washington%2C_D.C.jpg/1280px-The_Bureau_of_Engraving_and_Printing_%28BEP%29_in_Washington%2C_D.C.jpg"
+imageCredit: "Harrison Keely, <a href=\"https://commons.wikimedia.org/wiki/File:The_Bureau_of_Engraving_and_Printing_(BEP)_in_Washington,_D.C.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Counterfeit_money"
 lastUpdated: "2026-03-11"
@@ -130,6 +131,11 @@ Der Secret Service hat sein Mandat erweitert, um digitale Währungsstraftaten zu
 
 Als Mitglied der Eurozone nimmt Deutschland am Anti-Fälschungsrahmen der EZB teil:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg/1280px-European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg" alt="Sitz der Europäischen Zentralbank in Frankfurt" loading="lazy" />
+<figcaption>Die Europäische Zentralbank in Frankfurt koordiniert die Herstellung und Sicherheitsmerkmale der Euro-Banknoten und betreibt das Falschgeldanalysezentrum.<span class="credit">Norbert Nagel, <a href="https://commons.wikimedia.org/wiki/File:European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Europäische Zentralbank:** Die EZB koordiniert die Produktion von Euro-Banknoten in den nationalen Zentralbanken der Eurozone und unterhält technische Sicherheitsmerkmale. Das Counterfeit Analysis Centre (CAC) und die Counterfeit Currency Database (CCDB) der EZB unterstützen die Strafverfolgung.
 
 **Rolle der Bundesbank:** Die Deutsche Bundesbank betreibt das National Analysis Centre (NAC) für Deutschland, analysiert sichergestellte Fälschungen und koordiniert mit der EZB und Europol.
@@ -140,6 +146,11 @@ Laut dem jährlichen Fälschungsbericht der Bundesbank:
 - Etwa 55.000-60.000 gefälschte Euro-Banknoten werden in Deutschland jährlich sichergestellt
 - Die am häufigsten gefälschten Stückelungen sind 20-Euro- und 50-Euro-Noten
 - Gesamtschaden durch Fälschung in Deutschland: etwa 3-4 Mio. EUR jährlich
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Deutsche_Bundesbank_by_Matthew_Bisanz.jpg" alt="Zentrale der Deutschen Bundesbank in Frankfurt" loading="lazy" />
+<figcaption>Die Deutsche Bundesbank betreibt das Nationale Analysezentrum und veröffentlicht den jährlichen Bericht zum Falschgeldaufkommen.<span class="credit">MBisanz, <a href="https://commons.wikimedia.org/wiki/File:Deutsche_Bundesbank_by_Matthew_Bisanz.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## EGMR & EU
 
@@ -176,6 +187,11 @@ Europol betreibt das European Counterfeit Currency Programme:
 - Europol Analysis File "Currency" verfolgt Fälschungstrends
 - Joint Investigation Teams (JITs) koordinieren grenzüberschreitende Ermittlungen
 - Das European Financial and Economic Crime Centre (EFECC) von Europol unterstützt die Ermittlungen der Mitgliedstaaten
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg" alt="Europol-Hauptsitz in Den Haag" loading="lazy" />
+<figcaption>Europol in Den Haag verfolgt Entwicklungen der Geldfälschung und unterstützt grenzüberschreitende Gemeinsame Ermittlungsgruppen.<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_931.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

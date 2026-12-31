@@ -4,7 +4,8 @@ name: "Esports Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Entertainment Law", "Sports Law", "Digital Economy"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/2015_League_of_Legends_World_Championship_group_stage_%28124787029%29.jpg/1280px-2015_League_of_Legends_World_Championship_group_stage_%28124787029%29.jpg"
+imageCredit: "Bruce Liu, <a href=\"https://commons.wikimedia.org/wiki/File:2015_League_of_Legends_World_Championship_group_stage_(124787029).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Esports"
 lastUpdated: "2026-03-11"
@@ -50,6 +51,11 @@ Professional esports players in South Korea are generally classified as employee
 - Player streaming and content creation rights during contract
 - Transfer fee transparency
 - Post-career support provisions
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/2015_League_of_Legends_World_Championship_group_stage_%28124740485%29.jpg/1280px-2015_League_of_Legends_World_Championship_group_stage_%28124740485%29.jpg" alt="Professional players at the 2015 League of Legends World Championship group stage." loading="lazy" />
+<figcaption>Professional players at the 2015 League of Legends World Championship group stage.<span class="credit">Bruce Liu, <a href="https://commons.wikimedia.org/wiki/File:2015_League_of_Legends_World_Championship_group_stage_(124740485).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Shutdown Law and Age Restrictions
 

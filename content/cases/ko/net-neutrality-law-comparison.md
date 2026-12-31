@@ -4,7 +4,8 @@ name: "망 중립성: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["기술법", "통신법", "인터넷 거버넌스"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Net_Neutrality_Vigil_%2815730700002%29.jpg/1280px-Net_Neutrality_Vigil_%2815730700002%29.jpg"
+imageCredit: "Tim Pierce from Berlin, MA, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Net_Neutrality_Vigil_(15730700002).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Net_neutrality"
 lastUpdated: "2026-03-11"
@@ -76,6 +77,11 @@ KCC는 2011년 12월 망 중립성 및 인터넷 트래픽 관리에 관한 가�
 | 2017 | 인터넷 자유 회복 명령 | Title I (재분류 복원) | 망 중립성 규칙 폐지; 투명성 유지 |
 | 2024 | 오픈 인터넷 보호 및 보장 명령 | Title II (재분류) | 차단 금지, 속도 제한 금지, 유료 우선 처리 금지 복원 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/FCC_HQ.jpg/1280px-FCC_HQ.jpg" alt="워싱턴 D.C. 12번가 445번지의 옛 연방통신위원회 본부" loading="lazy" />
+<figcaption>2010년, 2015년, 2017년 망중립성 명령이 의결된 워싱턴 D.C. 12번가 SW 445번지의 옛 연방통신위원회(FCC) 본부.<span class="credit">Ser Amantio di Nicolao, <a href="https://commons.wikimedia.org/wiki/File:FCC_HQ.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 2024년 복원
 
 FCC는 2024년 4월 25일 오픈 인터넷 보호 및 보장 명령을 채택하여 광대역을 Title II 서비스로 재분류하고 세 가지 핵심 규칙을 복원했다. 이 명령은 제6순회항소법원에서 이의가 제기되었으며(Broadband ISP Association v. FCC), 법원은 2024년 8월 집행정지를 발령했다. 이 사건은 주요 쟁점 원칙(West Virginia v. EPA에서 천명된)이 FCC의 광대역 분류 권한을 제한하는지 여부에 대한 질문을 제기한다.
@@ -104,6 +110,11 @@ BNetzA는 망 중립성 규칙을 적극적으로 시행해 왔다:
 - Deutsche Telekom(StreamOn)과 Vodafone(Vodafone Pass)의 제로 레이팅 관행에 대한 조사를 수행하여 CJEU 판결에 따라 해당 서비스가 중단됨
 - 정기 투명성 보고서를 통한 트래픽 관리 관행 모니터링
 - 소비자가 실제 광대역 속도가 광고된 속도와 일치하는지 확인할 수 있는 측정 도구(Breitbandmessung) 제공
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Bundesnetzagentur_Bonn.JPG/1280px-Bundesnetzagentur_Bonn.JPG" alt="본의 연방네트워크청 본부" loading="lazy" />
+<figcaption>독일 연방네트워크청(Bundesnetzagentur)의 본 본부.<span class="credit">Leit, <a href="https://commons.wikimedia.org/wiki/File:Bundesnetzagentur_Bonn.JPG">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 제로 레이팅 시행
 
@@ -141,6 +152,11 @@ Deutsche Telekom의 StreamOn 서비스는 참여 제공자의 동영상 및 음�
 
 **Deutsche Telekom (병합 사건 C-339/20 및 C-340/20, 2022):** 데이터 제한 소진 후 제로 레이팅 비대상 트래픽의 속도 제한과 결합된 제로 레이팅이 규정을 위반한다고 확인했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크 키르히베르크에 있는 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 디지털 단일 시장 맥락
 
 망 중립성 규제는 유럽 전자통신법전(Directive 2018/1972), 디지털 서비스법, 디지털 시장법, 데이터법과 함께 보다 광범위한 EU 디지털 단일 시장 전략 내에서 운용된다.
@@ -152,6 +168,11 @@ ECHR은 망 중립성을 직접적으로 다루지는 않았으나, 법원은 �
 **Ahmet Yıldırım v. Turkey (신청번호 3111/10, 2012):** 법원은 터키의 Google Sites 전면 차단이 제10조(표현의 자유)를 위반했다고 판시하며, 인터넷 차단 조치는 대상이 특정되고 비례적이어야 한다고 확립했다.
 
 **Cengiz and Others v. Turkey (신청번호 48226/10, 2015):** 법원은 터키의 YouTube 차단이 제10조를 위반했다고 판시하며, 인터넷 플랫폼 접근이 표현의 자유에 의해 보호됨을 재확인했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 인권 건물" loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권 건물.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

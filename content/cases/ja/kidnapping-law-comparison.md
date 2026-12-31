@@ -4,7 +4,8 @@ name: "誘拐および拉致：法域横断比較"
 date: "2024-08-12"
 nationality: "グローバル"
 occupation: ["法的分析", "刑法", "比較法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Hunterdon_County_Courthouse.jpg"
+imageCredit: "Daniel Case, <a href=\"https://commons.wikimedia.org/wiki/File:Hunterdon_County_Courthouse.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kidnapping"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 | 第291条 | 誘拐後の殺人 | 死刑／無期懲役／10年以上の懲役 |
 
 第288条～第292条の犯罪については、懲役に加えて最大5,000万ウォン（約38,000米ドル）の罰金が併科される場合がある。第295条の2に基づき、被害者を安全な場所に自発的に解放することは、刑を軽減しうる法定の減軽事由である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの韓国大法院庁舎" loading="lazy" />
+<figcaption>ソウル瑞草洞の韓国大法院（最高裁判所）。刑法第31章の誘拐・拉致事件は最終的に大法院で判断される。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 主要原則
 
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-11"
 
 **Gooch v. United States, 297 U.S. 124 (1936)：** アーサー・グーチはテキサス州で2人の警察官を誘拐し、オクラホマ州に移送し、そこで生きたまま解放した。最高裁判所は連邦誘拐法に基づく死刑判決を支持し、グーチは被害者が生存した連邦誘拐罪で処刑された米国史上唯一の人物となった。この判例は、同法における「身体的危害」が被害者の死亡を要しないことを確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg/1280px-Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg" alt="ワシントンD.C.の米国連邦最高裁判所庁舎" loading="lazy" />
+<figcaption>米国連邦最高裁判所。Gooch v. United States（1936年）で連邦誘拐法に基づく死刑判決を維持した。<span class="credit">TgsVenom, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_the_United_States_(Washington_D.C.).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Chatman v. State（ジョージア州、2019年）：** ジョージア州控訴裁判所は、誘拐と不法監禁を区別する有罪判決を支持し、被害者の移動は基礎となる犯罪に付随する程度以上でなければならないと判示した。被害者が意味のある距離を移動させられたという「移送」の要素は、全国の州誘拐訴追における重要な法的争点であり続けている。
 
 **ジェイシー・デュガード事件（2009年）：** フィリップおよびナンシー・ガリドは1991年にカリフォルニア州サウスレイクタホで11歳のジェイシー・デュガードを誘拐し、18年間監禁した。フィリップ・ガリドは431年から無期懲役、ナンシー・ガリドは36年から無期懲役を宣告された。この事件はカリフォルニア州の仮釈放監視制度における壊滅的な欠陥を露呈し、性犯罪者監視の抜本的改革につながった。
@@ -120,6 +131,11 @@ lastUpdated: "2026-03-11"
 
 **独立した「誘拐」犯罪の不存在：** コモンロー法域と異なり、ドイツには「誘拐」と表示された単一の法令はない。その代わり、当該行為は状況と目的に応じて第239条、第239a条、および第239b条にわたって捕捉され、第235条StGB（Entziehung Minderjähriger——親権からの未成年者の拉致）によって補完される。第235条は最大5年の懲役を科す。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所（Bundesgerichtshof）" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所（Bundesgerichtshof）。刑事事件の最上級審であり、その判例が刑法第239条～第239b条の適用範囲を形作っている。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 主要判例
 
 **ナターシャ・カンプッシュ事件（オーストリア、2006年）：** オーストリアの事件であるが、この事件はドイツの法的議論に深い影響を与えた。ヴォルフガング・プリクロピルは1998年に10歳のカンプッシュを拉致し、隠された地下室で8年以上監禁した。この事件はオーストリアおよびドイツの立法者に、長期的な自由剥奪に対する量刑の妥当性の見直しを促した。
@@ -131,6 +147,11 @@ lastUpdated: "2026-03-11"
 ### 欧州人権条約第5条：自由および安全に対する権利
 
 欧州人権条約第5条は、欧州において誘拐および不法拘禁が扱われる超国家的枠組みを提供している。同条は「すべての者は、身体の自由および安全に対する権利を有する」こと、および「何人も、以下の場合を除き、法律に定める手続に従ってでなければ、その自由を奪われない」ことを保障している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所庁舎" loading="lazy" />
+<figcaption>ストラスブールの人権ビル（Human Rights Building）。欧州人権条約第5条の自由および安全に対する権利を執行する欧州人権裁判所の所在地である。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 許容される自由の剥奪
 
@@ -156,6 +177,11 @@ lastUpdated: "2026-03-11"
 ### 代表的判例
 
 **El-Masri v. the Former Yugoslav Republic of Macedonia, App. No. 39630/09 (2012)：** 大法廷は、マケドニアがドイツ国籍のハリド・エル＝マスリをスコプスキ・メラクホテルで23日間無起訴で拘禁し、その後CIA工作員に引き渡してアフガニスタンの秘密収容所に移送した際に、第3条、第5条、第8条、および第13条に違反したと判示した。裁判所は、拘禁がいかなる法的枠組みの完全に外にあったため第5条違反を認定した——エル＝マスリは裁判官の前に連れ出されることも、起訴されることもなく、その拘禁は第5条(1)に基づいて認められるいかなる目的にも資していなかった。この判例は、外国情報機関の誘拐作戦への国家の共謀が第5条の直接的違反を構成することを確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>欧州人権裁判所の法廷。大法廷がEl-Masri v. the Former Yugoslav Republic of Macedonia事件の判決を下した場所である。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Rantsev v. Cyprus and Russia, App. No. 25965/04 (2010)：** キャバレーでの就労のために「アーティストビザ」でキプロスに連れてこられた若いロシア人女性オクサナ・ランツェワの死亡を受けて、裁判所は、人身売買の明確な徴候があるにもかかわらず警察が彼女を雇用主のアパートに戻した際に、キプロスが第5条に違反して彼女の自由を保護しなかったと判示した。裁判所はまた、第4条（奴隷労働および強制労働の禁止）が人身売買を包含し、被害者の特定、保護、および捜査について国家に積極的義務を課すと認定した。この判例は、私人が労働または性的搾取のために被害者を事実上誘拐し監禁する状況にまで第5条の義務を拡大した。
 

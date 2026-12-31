@@ -4,7 +4,8 @@ name: "Food Labeling: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Agricultural Law", "Consumer Protection", "Public Health"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/FDA_Nutrition_Facts_Label_2016.png"
+imageCredit: "U.S. Food and Drug Administration, <a href=\"https://commons.wikimedia.org/wiki/File:FDA_Nutrition_Facts_Label_2016.png\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Food_labeling_regulations"
 lastUpdated: "2026-03-11"
@@ -77,6 +78,11 @@ The United States regulates food labeling through multiple overlapping statutes 
 | 9 C.F.R. Part 317 | Meat product labeling (USDA FSIS) |
 | 9 C.F.R. Part 381 | Poultry product labeling (USDA FSIS) |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/FDA_Entrance_%2816792957331%29.jpg/1280px-FDA_Entrance_%2816792957331%29.jpg" alt="Entrance to the U.S. Food and Drug Administration campus at White Oak, Maryland" loading="lazy" />
+<figcaption>Entrance to the U.S. Food and Drug Administration campus at White Oak, Maryland<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:FDA_Entrance_(16792957331).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Landmark Cases
 
 **POM Wonderful LLC v. Coca-Cola Co., 573 U.S. 102 (2014):** The Supreme Court held that the Lanham Act permits competitors to bring suit challenging food labeling that is allegedly misleading, even when the labels comply with FDA regulations. The ruling established that FDA regulatory compliance does not preempt unfair competition claims under federal trademark law.
@@ -139,6 +145,11 @@ The EU Food Information to Consumers Regulation (FIC) represents the most compre
 
 The European Commission published a proposal in December 2022 for a harmonized mandatory front-of-pack nutrition labeling (FOPNL) system. As of 2026, negotiations continue among member states, with significant debate between the Nutri-Score model (supported by France, Germany, Belgium, Netherlands, Spain, Luxembourg, and Switzerland) and the NutrInform Battery model (supported by Italy, Czech Republic, and several eastern European states). The proposal aims to replace the current patchwork of national voluntary FOPNL systems with a single EU-wide mandatory system.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/70/Nutrition_facts_label_and_Nutri-Score_on_oranges.jpg" alt="A nutrition label with a Nutri-Score rating on a package of oranges" loading="lazy" />
+<figcaption>A nutrition label with a Nutri-Score rating on a package of oranges<span class="credit">The RedBurn, <a href="https://commons.wikimedia.org/wiki/File:Nutrition_facts_label_and_Nutri-Score_on_oranges.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### ECHR Jurisprudence -- Commercial Expression
 
 **Markt Intern Verlag GmbH and Klaus Beermann v. Germany (Application No. 10572/83, ECHR, November 20, 1989):** The Court recognized that commercial expression falls within the scope of Article 10 (freedom of expression) of the ECHR, establishing that mandatory food labeling requirements must be assessed against the right to freedom of expression, though states enjoy a wide margin of appreciation in regulating commercial speech to protect consumers and public health.
@@ -154,6 +165,11 @@ This regulation establishes EU-wide rules on health and nutrition claims made on
 **Case C-609/12, Ehrmann (2014):** The CJEU ruled that health claims on food products must comply with Regulation 1924/2006 even when the claim is well-established and commonly used, confirming the comprehensive scope of the EU health claims authorization system.
 
 **Case C-195/14, Teekanne (2015):** The Court held that food labeling must be assessed based on the overall impression produced on the average consumer, and that accurate ingredient lists do not cure misleading visual impressions created by images on packaging. The case involved herbal tea with images of raspberries and vanilla flowers despite containing no raspberry or vanilla ingredients.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="The Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

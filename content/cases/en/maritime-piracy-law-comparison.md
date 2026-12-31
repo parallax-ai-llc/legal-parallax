@@ -4,7 +4,8 @@ name: "Maritime Piracy: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["International Law", "Criminal Law", "Maritime Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/27/Suspected_pirate_skiff_near_Somalia.jpg"
+imageCredit: "U.S. Navy (Exact photographer unknown/not stated), <a href=\"https://commons.wikimedia.org/wiki/File:Suspected_pirate_skiff_near_Somalia.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Piracy"
 lastUpdated: "2026-03-11"
@@ -80,6 +81,11 @@ The United States possesses the most extensive statutory framework for the prose
 
 **United States v. Smith, 18 U.S. 153 (1820):** The foundational Supreme Court decision on the definition of piracy under U.S. law. Justice Joseph Story, writing for the majority, held that Congress's reference to "piracy as defined by the law of nations" was sufficiently definite and that robbery on the high seas constituted piracy. This decision established the principle that U.S. piracy law incorporates the international legal definition.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b3/Joseph_Story.jpg" alt="Justice Joseph Story, who wrote the opinion in United States v. Smith (1820)" loading="lazy" />
+<figcaption>Justice Joseph Story, who wrote the opinion in United States v. Smith (1820)<span class="credit">George Peter Alexander Healy, <a href="https://commons.wikimedia.org/wiki/File:Joseph_Story.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **United States v. Dire, 680 F.3d 446 (4th Cir. 2012):** The most important modern piracy decision in U.S. jurisprudence. On April 1, 2010, five Somali nationals armed with rocket-propelled grenades and AK-47 assault rifles attacked the USS Nicholas, a U.S. Navy frigate operating in the Gulf of Aden. The defendants were convicted under 18 U.S.C. § 1651 and sentenced to life imprisonment plus 80 years. On appeal, the Fourth Circuit addressed a critical question: whether piracy under the "law of nations" requires an act of robbery, or whether it encompasses the broader definition found in UNCLOS Article 101. The court held that the definition of piracy evolves with customary international law, and that under the current international consensus — as reflected in UNCLOS and the High Seas Convention — piracy includes any illegal act of violence or detention committed for private ends on the high seas, not merely robbery. The court explicitly rejected the narrower interpretation adopted by the district court in *United States v. Said*, which had dismissed piracy charges on the ground that the defendants' conduct (attacking a vessel without committing robbery) did not constitute piracy.
 
 **United States v. Said and United States v. Hasan:** These companion cases from the Eastern District of Virginia presented conflicting interpretations of piracy at the trial level. In *Said*, Judge Raymond A. Jackson granted the defendants' motion to dismiss, ruling that piracy required robbery based on a static reading of the 1820 *Smith* decision. In *Hasan*, Judge Mark S. Davis reached the opposite conclusion, finding that the law of nations definition evolves over time. The Fourth Circuit's *Dire* decision resolved this conflict in favor of the evolving definition, establishing binding precedent.
@@ -87,6 +93,11 @@ The United States possesses the most extensive statutory framework for the prose
 ### Jurisdictional and Operational Framework
 
 The United States exercises jurisdiction over piracy through multiple bases: universal jurisdiction under customary international law (codified in § 1651), flag-state jurisdiction over U.S.-flagged vessels, protective jurisdiction when U.S. nationals are victims, and territorial jurisdiction when suspects are found within the United States. The U.S. Navy and Coast Guard conduct counter-piracy operations as part of Combined Task Force 151, operating in the Gulf of Aden and the broader Indian Ocean region.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/US_Navy_100221-N-7088A-113_Sailors_signal_a_Somali_skiff_with_suspected_pirates_to_raise_their_hands_before_boarding.jpg/1280px-US_Navy_100221-N-7088A-113_Sailors_signal_a_Somali_skiff_with_suspected_pirates_to_raise_their_hands_before_boarding.jpg" alt="U.S. Navy sailors signal a skiff of suspected Somali pirates to raise their hands before boarding (2010)" loading="lazy" />
+<figcaption>U.S. Navy sailors signal a skiff of suspected Somali pirates to raise their hands before boarding (2010)<span class="credit">U.S. Navy photo by Mass Communication Specialist 1st Class Elizabeth Allen, <a href="https://commons.wikimedia.org/wiki/File:US_Navy_100221-N-7088A-113_Sailors_signal_a_Somali_skiff_with_suspected_pirates_to_raise_their_hands_before_boarding.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## Germany
 
@@ -135,6 +146,11 @@ The European Union's response to maritime piracy is primarily operationalized th
 ### ECHR Constraints on Counter-Piracy Operations
 
 The European Convention on Human Rights imposes significant procedural constraints on the detention and prosecution of suspected pirates by ECHR signatory states. The leading cases establishing these constraints arose from French counter-piracy operations off the coast of Somalia.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights, Strasbourg" loading="lazy" />
+<figcaption>Courtroom of the European Court of Human Rights, Strasbourg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Ali Samatar and Others v. France (Application No. 17110/10, Judgment of December 4, 2014):** This landmark ECHR case arose from the hijacking of the French luxury yacht Le Ponant on April 4, 2008, by Somali pirates armed with AK-47s and rocket launchers. Thirty crew members were taken hostage. After ransom was paid and hostages released, French special forces captured six pirates on Somali territory. The captured individuals were held aboard a French naval vessel during transit to France, a period of approximately 48 hours, before being placed in police custody and presented to an investigating judge.
 

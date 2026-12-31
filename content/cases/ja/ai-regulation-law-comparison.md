@@ -4,7 +4,8 @@ name: "人工知能規制：法域横断比較"
 date: "2025-02-25"
 nationality: "グローバル"
 occupation: ["法的分析", "刑法", "比較法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg"
+imageCredit: "Diliff, <a href=\"https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Regulation_of_artificial_intelligence"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 
 韓国のAI基本法（인공지능 기본법）は2024年12月26日に国会で可決され、2025年1月21日に公布された。1年間の移行期間を経て2026年1月29日に施行される。同法はアジアで初の包括的AI法を有する国として韓国を確立する努力を表している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="ソウル汝矣島の韓国国会議事堂。" loading="lazy" />
+<figcaption>ソウル汝矣島の韓国国会議事堂。<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 主要な法定条項：
 
 - **第2条――定義：** AIを電子的手段を使用して自律的に学習、推論、判断、行動する技術として広く定義。
@@ -58,6 +64,11 @@ AI基本法はイノベーション促進とリスク管理を並行して優先
 
 2026年初頭時点で、米国には包括的な連邦AI法令がない。規制環境は以下により形成されている：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="連邦議会が置かれるワシントンD.C.の合衆国議会議事堂。" loading="lazy" />
+<figcaption>連邦議会が置かれるワシントンD.C.の合衆国議会議事堂。<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 - **大統領令14110（2023年10月30日）：** バイデン大統領のAI安全に関する命令。ただし、この命令の多くはトランプ大統領の大統領令14179（2025年1月20日）により撤回され、AIイノベーションへの障壁除去が強調された。
 - **NIST AIリスク管理フレームワーク（AI RMF 1.0、2023年1月）：** AIライフサイクル全体にわたるリスク管理のガイダンスを提供する任意枠組み。
 - **FTC法第5条（15 U.S.C. § 45）：** FTCが不公正または欺瞞的取引慣行に関する権限をAI関連の執行に使用。
@@ -79,6 +90,11 @@ AI基本法はイノベーション促進とリスク管理を並行して優先
 ### 法的枠組み
 
 EU加盟国として、ドイツはRegulation (EU) 2024/1689（AI法）の直接適用を受ける。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="ドイツ連邦議会が置かれるベルリンの国会議事堂（ライヒスターク）。" loading="lazy" />
+<figcaption>ドイツ連邦議会が置かれるベルリンの国会議事堂（ライヒスターク）。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 主要法規定：
 
@@ -120,6 +136,11 @@ AI法の下で、EU加盟国は以下を行わなければならない：
 - 「実効的、比例的かつ抑止的」な罰則を通じて効果的な執行を確保（第99条）。
 
 欧州評議会も2024年5月17日にAIと人権、民主主義、法の支配に関する枠組み条約（CETS No. 225）を採択した。非欧州諸国にも開放されたこの条約は、米国、イスラエル等の非加盟国が署名しており、人権に根差したAIガバナンスのベースライン原則を確立している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧州委員会本部が置かれるブリュッセルのベルレモン・ビル。" loading="lazy" />
+<figcaption>欧州委員会本部が置かれるブリュッセルのベルレモン・ビル。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 執行およびコンプライアンスメカニズム
 

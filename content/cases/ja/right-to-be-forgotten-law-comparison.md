@@ -4,7 +4,8 @@ name: "忘れられる権利：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["テクノロジー法", "プライバシー法", "デジタル権利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Sign_in_front_of_the_CJEU_complex_March_2023.png"
+imageCredit: "Luxofluxo, <a href=\"https://commons.wikimedia.org/wiki/File:Sign_in_front_of_the_CJEU_complex_March_2023.png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_be_forgotten"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 - 個人のプライバシー利益が、継続的なアクセスに対する公共の利益を上回る場合。
 - 当該情報がその情報的価値に不均衡な継続的損害を生じさせている場合。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの韓国大法院。" loading="lazy" />
+<figcaption>ソウルの韓国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 裁判所は、情報の性質、個人の公的役割、時間の経過、及び損害の重大性を考慮する均衡テストを採用した。この枠組みはCJEUのGoogle Spainアプローチに類似するが、韓国の憲法法及び制定法に基礎を置いている。
 
 ### 個人情報保護委員会の執行
@@ -79,6 +85,11 @@ lastUpdated: "2026-03-11"
 
 米国の裁判所は、忘れられる権利を確立する試みを一貫して退けてきた。Garcia v. Google (786 F.3d 733, 9th Cir. 2015, en banc)において、第九巡回区控訴裁判所は、GoogleにYouTubeからの動画削除を要求する裁判所命令が言論に対する許されない事前抑制を構成すると判示した。Martin v. Hearst Corporation (2021, 2d Cir.)において、裁判所は後に棄却された刑事告訴に関するオンラインニュース記事の削除を求める名誉毀損に基づく請求を退け、公的記録の真実の報道は保護されると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の米国連邦最高裁判所。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 州レベルの動向
 
 いくつかの州がバージニア州（VCDPA）、コロラド州（CPA）、コネチカット州（CTDPA）など、包括的なプライバシー法を通じて限定的なデータ削除権を制定している。これらの法律はデータ削除権を提供しているが、EUの消去権より範囲が狭く、インデックス除外義務は含まれていない。
@@ -96,6 +107,11 @@ lastUpdated: "2026-03-11"
 ### 連邦憲法裁判所（Bundesverfassungsgericht）判決
 
 **「忘れられる権利 I」（BVerfG、2019年11月6日命令、1 BvR 16/13）：** 裁判所は、EU法（GDPR）が当該分野を完全に調和している場合、関連する基本権の基準はドイツ基本法ではなくEU基本権憲章であると判示した。この事件は1982年の殺人有罪判決にリンクする検索結果のインデックス除外要求に関するものであり、裁判所はEU基本権基準に基づく再審理のために差し戻した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2019年に「忘れられる権利」I・II決定を下した連邦憲法裁判所。" loading="lazy" />
+<figcaption>2019年に「忘れられる権利」I・II決定を下した連邦憲法裁判所。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **「忘れられる権利 II」（BVerfG、2019年11月6日命令、1 BvR 276/17）：** EU法が完全に調和していない場合（ここでは公共放送局のオンラインニュースアーカイブ）、ドイツ基本法が適用される。裁判所は、一般的人格権により、メディアは相当な時間の経過後に自社の検索機能からのインデックス除外要求を検討することが求められるとし、報道された出来事の重大性、当該個人の役割、及び情報の継続的関連性の程度を均衡させるべきとした。
 
@@ -144,6 +160,11 @@ CJEUはインデックス除外の権利の領域的範囲に取り組み、EU�
 ### 欧州人権裁判所
 
 **Hurbain v. Belgium（申立番号57292/16、大法廷2023年7月4日判決）：** 大法廷は、死亡交通事故に関するオンラインアーカイブ記事の匿名化を新聞社に命じたベルギーの裁判所命令が第10条（表現の自由）に違反しないと判示した。裁判所は、オンラインニュースアーカイブの文脈におけるプライバシー（第8条）と表現（第10条）の均衡のための詳細な基準を確立し、報道された出来事の性質及び重大性、経過した時間、その人物の現在の知名度、及び継続的なアクセス可能性の影響を含めた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **M.L. and W.W. v. Germany（申立番号60798/10及び65599/10、2018年6月28日判決）：** 裁判所は、申立人の刑事有罪判決に関するオンラインアーカイブ記事の匿名化をメディアに命じることをドイツの裁判所が拒否したことについて、第8条違反を認めなかった。裁判所は、オンラインニュースアーカイブが歴史的記録の保存及び公共的議論への寄与において重要な機能を果たしていることを認めた。
 

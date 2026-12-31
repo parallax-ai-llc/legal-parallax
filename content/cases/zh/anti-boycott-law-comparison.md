@@ -4,7 +4,8 @@ name: "反抵制法律：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["贸易法", "宪法", "国际关系"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Lotte_Mart_Beijing.jpg/1280px-Lotte_Mart_Beijing.jpg"
+imageCredit: "Kelapstick, <a href=\"https://commons.wikimedia.org/wiki/File:Lotte_Mart_Beijing.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Boycott"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国缺乏专门的反抵制立法。韩国消费者抵制（불매운동）一直是公民社会行动主义的重要特征。2019年对日本产品的抵制（일본 불매운동，"No Japan"运动）是韩国历史上最广泛的消费者抵制之一，日本啤酒销量下降超过90%，日本汽车销量下降60%。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Thaad_missile_and_launcher.jpg/1280px-Thaad_missile_and_launcher.jpg" alt="萨德拦截弹发射；2017年该系统部署于韩国，引发中国对韩国商品和旅游的非正式抵制。" loading="lazy" />
+<figcaption>萨德拦截弹发射；2017年该系统部署于韩国，引发中国对韩国商品和旅游的非正式抵制。<span class="credit">National Missile Defense, <a href="https://commons.wikimedia.org/wiki/File:Thaad_missile_and_launcher.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 萨德争端（2017年）
 
@@ -57,6 +63,11 @@ lastUpdated: "2026-03-11"
 
 德国对抵制的处理受到纳粹时代抵制和防止歧视性经济排斥承诺的历史创伤的深刻影响。GWB第1条禁止限制竞争的协议和协同行为。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/Bundesarchiv_Bild_102-14468%2C_Berlin%2C_NS-Boykott_gegen_j%C3%BCdische_Gesch%C3%A4fte.jpg" alt="1933年4月1日，在柏林强制执行纳粹抵制犹太商店行动的冲锋队员。" loading="lazy" />
+<figcaption>1933年4月1日，在柏林强制执行纳粹抵制犹太商店行动的冲锋队员。<span class="credit">Bundesarchiv, Bild 102-14468 / Georg Pahl / CC-BY-SA 3.0, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-14468%2C_Berlin%2C_NS-Boykott_gegen_j%C3%BCdische_Gesch%C3%A4fte.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **联邦议院BDS决议（2019年）：** 2019年5月17日，联邦议院通过非约束性决议（Drucksache 19/10191），宣布BDS运动具有反犹太主义性质。虽然法律上无约束力，但该决议产生了重大实际影响，多个市政当局拒绝为BDS相关活动提供公共场所。
 
 **《刑法典》第130条（Volksverhetzung，煽动仇恨）：** 在极端情况下，针对特定民族、宗教或国家群体的抵制号召可构成煽动仇恨罪，但标准商业或政治抵制通常不达到Volksverhetzung的高阈值。
@@ -66,6 +77,11 @@ lastUpdated: "2026-03-11"
 ### 欧盟阻断法规
 
 Regulation (EC) No 2271/96（1996年通过，2018年更新）禁止欧盟人士遵守第三国实施的某些域外制裁（专门针对美国对伊朗和古巴的次级制裁）。在Bank Melli Iran v. Telekom Deutschland (Case C-124/20, CJEU 2021年12月21日判决)中，CJEU裁定阻断法规不要求欧盟运营商维持与受制裁实体的业务关系，但禁止仅为遵守美国次级制裁而终止合同。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院人权大楼。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧洲人权法院
 

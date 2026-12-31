@@ -4,7 +4,8 @@ name: "एंटी-SLAPP कानून: एक अंतर-न्याय�
 date: "2026-03-11"
 nationality: "तुलनात्मक"
 occupation: ["सिविल प्रक्रिया", "अभिव्यक्ति की स्वतंत्रता", "संवैधानिक कानून"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Malta_-_Sliema_-_Tower_Road_-_monument_for_Daphne_Caruana_Galizia_20220516.jpg/1280px-Malta_-_Sliema_-_Tower_Road_-_monument_for_Daphne_Caruana_Galizia_20220516.jpg"
+imageCredit: "Otter, <a href=\"https://commons.wikimedia.org/wiki/File:Malta_-_Sliema_-_Tower_Road_-_monument_for_Daphne_Caruana_Galizia_20220516.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Strategic_lawsuit_against_public_participation"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Anti-SLAPP laws -- legislation designed to provide early dismissal of strategic 
 ### Legal Framework
 
 South Korea lacks dedicated anti-SLAPP legislation, creating a significant gap in protection for public participation. The legal landscape is defined by the interaction between defamation law, constitutional free expression protections, and general civil procedure rules.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="सियोल के जोंगनो-गु में स्थित कोरिया का संवैधानिक न्यायालय।" loading="lazy" />
+<figcaption>सियोल के जोंगनो-गु में स्थित कोरिया का संवैधानिक न्यायालय।<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **Criminal Defamation (형법 Articles 307-312):** South Korea's criminal defamation provisions are frequently identified as the primary structural enabler of SLAPP-type conduct:
 
@@ -137,6 +143,11 @@ The German Ministry of Justice initiated a public consultation on transposition 
 ### ECHR Article 10 and SLAPP Suits
 
 **Steel and Morris v. United Kingdom (Application No. 68416/01, February 15, 2005):** The "McLibel" case is the foundational ECHR anti-SLAPP decision. Two environmental activists distributed leaflets criticizing McDonald's Corporation, which sued for defamation. The proceedings lasted over 10 years. The Court found a violation of Article 10 (freedom of expression) and Article 6 (fair trial/access to justice due to denial of legal aid). The Court held that the disproportionate nature of the defamation proceedings -- brought by a multinational corporation against two individuals of modest means -- violated the activists' right to free expression, as the disparity in resources between the parties and the length of proceedings had a chilling effect on public participation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="स्ट्रासबर्ग में यूरोपीय संसद का पूर्ण सत्र कक्ष।" loading="lazy" />
+<figcaption>स्ट्रासबर्ग में यूरोपीय संसद का पूर्ण सत्र कक्ष।<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Margulev v. Russia (Application No. 15449/09, October 8, 2019):** The Court found a violation of Article 10 where a Russian court awarded disproportionate damages in a defamation case brought by a public official against a journalist, holding that the chilling effect of excessive damages awards on press freedom violates the Convention.
 

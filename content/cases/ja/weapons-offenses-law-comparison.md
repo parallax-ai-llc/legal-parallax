@@ -4,7 +4,8 @@ name: "武器犯罪：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "銃規制", "公共安全"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg"
+imageCredit: "颐园居, <a href=\"https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gun_control"
 lastUpdated: "2026-03-11"
@@ -69,6 +70,11 @@ lastUpdated: "2026-03-11"
 ### 画期的な判例と執行
 
 民間銃器のほぼ完全な禁止により、韓国における武器事件は比較的まれであり、通常は組織犯罪、脱北者、または軍人に関わるものである。韓国警察庁は許可を受けた銃器所持者に対する定期的な検査を実施し、包括的な登録簿を維持することにより厳格な監督を維持している。韓国の銃による殺人率は世界で最も低い水準にあり、5,100万人超の人口において年間の銃器による死亡者数は10人未満である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの韓国大法院" loading="lazy" />
+<figcaption>銃砲・刀剣・火薬類等の安全管理に関する法律違反事件の最終審を担う韓国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 米国
 
@@ -172,6 +178,11 @@ Waffenbesitzkarte（武器所持カード）を取得するために申請者は
 
 **連邦行政裁判所、BVerwG 6 C 24/06：** 連邦行政裁判所はWeapons Actに基づく信頼性要件の範囲を扱い、武器当局は申請者が公共の安全に対するリスクをもたらすかどうかの評価において広い裁量を有し、疑義は申請者に不利に解決されるべきであると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Bundesverwaltungsgericht_%28Deutschland%29.JPG/1280px-Bundesverwaltungsgericht_%28Deutschland%29.JPG" alt="ライプツィヒのドイツ連邦行政裁判所" loading="lazy" />
+<figcaption>武器法に基づく銃器許可の信頼性要件を明確にしてきたライプツィヒの連邦行政裁判所(BVerwG)。<span class="credit">Manecke, <a href="https://commons.wikimedia.org/wiki/File:Bundesverwaltungsgericht_(Deutschland).JPG">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### EU Firearms Directiveの枠組み
@@ -221,6 +232,11 @@ Waffenbesitzkarte（武器所持カード）を取得するために申請者は
 ### CJEUのFirearms Directiveに関する判例法
 
 **Czech Republic v. European Parliament and Council of the European Union (Case C-482/17, 2019)：** チェコ共和国はDirective 2017/853の合法性を争い、EUには制限を課す権限がなく、措置は不相当であると主張した。EU司法裁判所は訴えを全面的に棄却し、同指令がTFEU第114条に基づく有効な域内市場措置であると支持した。裁判所は、EU立法者は武器の違法密売の防止という目標を追求するうえで広い裁量を有しており、民間銃器に対する制限は公共の安全を改善するという正当な目的に比例していると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>チェコの提訴に対し2017年の銃器指令改正を維持した欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

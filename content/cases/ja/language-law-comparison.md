@@ -4,7 +4,8 @@ name: "公用語法：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["憲法", "文化法", "行政法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Hunminjeongeum_Haerye_03.jpg/1280px-Hunminjeongeum_Haerye_03.jpg"
+imageCredit: "Government of Joseon, <a href=\"https://commons.wikimedia.org/wiki/File:Hunminjeongeum_Haerye_03.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Official_language"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ lastUpdated: "2026-03-11"
 
 **Lau v. Nichols, 414 U.S. 563 (1974)：** 最高裁判所は、サンフランシスコの学区が中国語を話す生徒に英語教育を提供しなかったことが1964年公民権法第VI編に違反すると判示し、言語に基づく差別が出身国差別に該当しうるという原則を確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>ワシントンD.C.の合衆国最高裁判所庁舎。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Meyer v. Nebraska, 262 U.S. 390 (1923)：** 裁判所は、8年生未満の子供への外国語教育を禁止するネブラスカ州法を違憲として無効とし、憲法修正第14条の自由条項が外国語を学び教える権利を保護すると判示した。
 
 **Yniguez v. Arizonans for Official English, 520 U.S. 43 (1997)：** 最高裁判所は、アリゾナ州の公用英語修正条項を修正第1条に違反するとして無効とした第9巡回区控訴裁判所の判決を、訴えの利益の消滅を理由に取り消した。公用英語法が修正第1条に違反するかという実体的な憲法問題は未解決のままである。
@@ -81,6 +87,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツは基本法ではなく法令を通じてドイツ語を行政言語に指定するとともに、認められた少数言語に対する注目すべき保護を提供している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b1/Bautzen_Ortsschild.jpg" alt="ザクセン州バウツェン(ブディシン)のドイツ語・ソルブ語併記の地名標識" loading="lazy" />
+<figcaption>ザクセン州バウツェン(ブディシン)のドイツ語・ソルブ語併記の地名標識。<span class="credit">Frank Weiner (Knarf-bz), <a href="https://commons.wikimedia.org/wiki/File:Bautzen_Ortsschild.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **行政手続法（VwVfG）第23条第1項：** 「行政用語はドイツ語である」（Die Amtssprache ist Deutsch）。この規定はすべての連邦行政手続きに適用される。対応する規定がラント行政手続法にも存在する。
 
@@ -109,6 +120,11 @@ lastUpdated: "2026-03-11"
 
 **TFEU第342条：** 理事会にEU機関の言語に関する規則を定める権限を付与している。Regulation No 1/1958（その後改正）は、加盟国の公用語に対応する24の公用語および作業言語を定めている。すべてのEU法令は24のすべての公用語で公表されなければならず、市民はいかなる公用語でもEU機関に書簡を送り回答を受ける権利を有する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Interpreting_booth_European_Parliament_Brussels_06.jpg/1280px-Interpreting_booth_European_Parliament_Brussels_06.jpg" alt="EUの24の公用語すべてに通訳される欧州議会の通訳ブース" loading="lazy" />
+<figcaption>EUの24の公用語すべてに通訳される欧州議会の通訳ブース。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Interpreting_booth_European_Parliament_Brussels_06.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **EU多言語政策：** 欧州委員会の多言語に関するコミュニケーション（COM(2008) 566）は「母語プラス2」原則を確立し、すべてのEU市民が母語に加えて少なくとも2つの言語を学ぶことを推奨している。
 
 ### 欧州地域・少数言語憲章（ECRML、1992年）
@@ -124,6 +140,11 @@ lastUpdated: "2026-03-11"
 ### 欧州人権裁判所
 
 **ベルギー言語事件（Application Nos. 1474/62 et al., Judgment of July 23, 1968）：** ECHR判決の中でも最も初期の画期的事件のひとつであるこの事件は、ベルギーにおける教育言語の問題を扱った。裁判所は、第1議定書第2条（教育を受ける権利）は、各国に特定の言語で教育を提供することを要求するものではないが、言語を理由とする既存の教育施設へのアクセスの差別的拒否を禁止すると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれるストラスブールの人権宮" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれるストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Catan and Others v. Moldova and Russia (Applications Nos. 43370/04, 8252/05, 18454/06, Grand Chamber Judgment of October 19, 2012)：** 裁判所は、モルドバのトランスニストリア地域の当局がラテン文字のルーマニア語学校をキリル文字に強制転換した場合、第1議定書第2条違反を認定し、教育を受ける権利は教育言語をも包含すると判示した。
 

@@ -4,7 +4,8 @@ name: "Injunctive Relief: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Civil Remedies"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Injunction"
 lastUpdated: "2026-03-16"
@@ -148,6 +149,11 @@ Arrest serves to secure the future enforcement of monetary claims. It correspond
 
 **Section 940 -- Regulatory Injunction (Regelungsverfügung):** Available when provisional regulation of a disputed legal relationship is necessary to prevent substantial harm or imminent danger. This is the more significant form, as it can order positive acts.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Landgericht_und_Amtsgericht_in_Duesseldorf-Oberbilk%2C_von_Westen.jpg/1280px-Landgericht_und_Amtsgericht_in_Duesseldorf-Oberbilk%2C_von_Westen.jpg" alt="Regional and Local Court in Düsseldorf" loading="lazy" />
+<figcaption>The Landgericht Düsseldorf, one of Germany's busiest venues for interim injunctions in patent and unfair competition cases.<span class="credit">Wiegels, <a href="https://commons.wikimedia.org/wiki/File:Landgericht_und_Amtsgericht_in_Duesseldorf-Oberbilk,_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### Requirements for Interim Injunctions
 
 The applicant must demonstrate:
@@ -182,6 +188,11 @@ German courts are generally reluctant to grant performance injunctions -- interi
 | BVerfG | 1 BvR 569/05 (2007) | Constitutional right to effective provisional protection |
 | BAG | NZA 2012, 1440 | Continued employment injunction in unfair dismissal |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG" alt="Federal Constitutional Court in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Constitutional Court, which has recognized a constitutional right to effective provisional legal protection.<span class="credit">Guido Radig at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### ECHR Interim Measures (Rule 39)
@@ -189,6 +200,11 @@ German courts are generally reluctant to grant performance injunctions -- interi
 Article 39 of the Rules of the European Court of Human Rights provides for interim measures in cases of imminent risk of irreparable harm to a Convention right:
 
 **Mamatkulov and Askarov v. Turkey [GC], Application Nos. 46827/99 and 46951/99, Judgment of February 4, 2005:** The Grand Chamber held that interim measures under Rule 39 are legally binding on Contracting States. Non-compliance constitutes a violation of Article 34 (right of individual petition). This was a landmark shift from the prior position in Cruz Varas v. Sweden (1991), which had treated interim measures as non-binding.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Courtroom_European_Court_of_Human_Rights_04.JPG/1280px-Courtroom_European_Court_of_Human_Rights_04.JPG" alt="Courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>The European Court of Human Rights, whose Rule 39 interim measures were held legally binding in Mamatkulov and Askarov v. Turkey (2005).<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_04.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Savriddin Dzhurayev v. Russia, Application No. 71386/10, Judgment of April 25, 2013:** The Court held that extraordinary rendition in defiance of a Rule 39 order violated Article 34 and constituted a particularly grave breach.
 
@@ -207,6 +223,11 @@ Article 39 of the Rules of the European Court of Human Rights provides for inter
 3. **Balance of interests:** The Court weighs the competing interests, including the public interest.
 
 **Commission v. Atlantic Container Line (C-149/95 P(R)):** The President of the Court confirmed that all three conditions are cumulative and that the urgency requirement demands that the harm be imminent and its occurrence foreseeable with a sufficient degree of probability.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union, which grants interim measures under Article 279 TFEU.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Anti-Suit Injunctions Under EU Law
 

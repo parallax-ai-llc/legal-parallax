@@ -4,7 +4,8 @@ name: "Trennung von Kirche und Staat: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Religionsrecht", "Verfassungsrecht", "Menschenrechte"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/National_Archives_of_the_United_States_-_Bill_of_Rights.jpg/1280px-National_Archives_of_the_United_States_-_Bill_of_Rights.jpg"
+imageCredit: "Runner1928, <a href=\"https://commons.wikimedia.org/wiki/File:National_Archives_of_the_United_States_-_Bill_of_Rights.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Separation_of_church_and_state"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Die Trennung von Kirche und Staat -- das verfassungsrechtliche und gesetzliche P
 
 Südkoreas Rahmen zur Trennung von Kirche und Staat ist in Artikel 20 der Verfassung (대한민국 헌법) verwurzelt, der zwei grundlegende Garantien vorsieht:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Myeongdong_Cathedral_2.jpg/1280px-Myeongdong_Cathedral_2.jpg" alt="Myeongdong-Kathedrale in Seoul" loading="lazy" />
+<figcaption>Artikel 20 der koreanischen Verfassung garantiert die Religionsfreiheit und verbietet eine Staatsreligion – der Rahmen für eine plurale Gesellschaft mit katholischen, protestantischen und buddhistischen Gemeinschaften.<span class="credit">kallerna, <a href="https://commons.wikimedia.org/wiki/File:Myeongdong_Cathedral_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Artikel 20 Abs. 1 (종교의 자유):** „Alle Bürger genießen Religionsfreiheit." Diese Bestimmung umfasst die Freiheit, religiöse Überzeugungen zu vertreten, Religion durch Gottesdienst, Beobachtung, Praxis und Lehre zu manifestieren, sowie die Freiheit, keine Religion zu vertreten oder auszuüben.
 
 **Artikel 20 Abs. 2 (정교분리):** „Keine Staatsreligion wird anerkannt, und Kirche und Staat sind getrennt." (국교는 인정되지 아니하며, 종교와 정치는 분리된다.) Diese Bestimmung verbietet ausdrücklich die Einführung einer Staatsreligion und verlangt die institutionelle Trennung religiöser und staatlicher Autorität.
@@ -41,6 +47,11 @@ Südkoreas Rahmen zur Trennung von Kirche und Staat ist in Artikel 20 der Verfas
 ### Rechtsprechung des Verfassungsgerichts
 
 **Verfassungsgerichtsentscheidung 2010Hun-Ba430 (2013) -- Buddhistischer Militärseelsorgefall:** Das Verfassungsgericht bestätigte das Militärseelsorgesystem, einschließlich der Ernennung buddhistischer, protestantischer und katholischer Seelsorger als Militäroffiziere, und stellte fest, dass das System dem legitimen Zweck dient, die Religionsfreiheit von Militärangehörigen zu schützen, die in ihrem Zugang zu zivilen religiösen Institutionen eingeschränkt sind. Das Gericht wandte eine Verhältnismäßigkeitsanalyse an und stellte fest, dass das System keine staatliche Befürwortung bestimmter Religionen darstellte, da Seelsorger mehrerer Glaubensrichtungen ernannt wurden.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="Gebäude des Verfassungsgerichts der Republik Korea in Seoul" loading="lazy" />
+<figcaption>Das Verfassungsgericht bestätigte 2013 in der Entscheidung 2010Hun-Ba430 die multireligiöse Militärseelsorge.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Verfassungsgerichtsentscheidung 2001Hun-Ma687 (2007) -- Religionsunterrichtsfall:** Das Gericht befasste sich mit der Verfassungsmäßigkeit obligatorischen Religionsunterrichts an Privatschulen, die staatliche Subventionen erhalten. Das Gericht entschied, dass private religiöse Schulen zwar Bildungsfreiheit (Artikel 31) und Religionsfreiheit (Artikel 20 Abs. 1) genießen, die negative Religionsfreiheit der Schüler -- das Recht, nicht zum Religionsunterricht gezwungen zu werden -- aber ebenfalls geschützt werden müsse. Das Gericht entschied, dass für Schüler, die religiösen Unterricht ablehnen, alternative Klassen angeboten werden müssen.
 
@@ -89,6 +100,11 @@ Der Erste Verfassungszusatz zur Verfassung der Vereinigten Staaten lautet: „De
 | Kennedy v. Bremerton | 2022 | Ersetzt Lemon-Test durch Ansatz historischer Praktiken |
 | 303 Creative LLC v. Elenis | 2023 | Recht auf freie Meinungsäußerung, die Erstellung religiösen Überzeugungen widersprechender Ausdrucksformen abzulehnen |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Von Everson v. Board of Education (1947) bis Kennedy v. Bremerton School District (2022) hat der Supreme Court die Establishment Clause immer wieder neu bestimmt.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Steuerbefreiung
 
 Religiöse Organisationen sind nach IRC § 501(c)(3) von der Bundeseinkommensteuer befreit. Der Supreme Court bestätigte die Verfassungsmäßigkeit dieser Befreiung in Walz v. Tax Commission, 397 U.S. 664 (1970), mit der Begründung, dass die Besteuerung von Kirchen größere Verstrickung schaffen würde als die Befreiung. Religiöse Organisationen sind im Gegensatz zu anderen 501(c)(3)-Einrichtungen nicht verpflichtet, jährliche Form-990-Informationsmeldungen bei der IRS einzureichen.
@@ -109,6 +125,11 @@ Deutschlands kooperatives Trennungsmodell ist verfassungsrechtlich in mehreren B
 
 Das markanteste Merkmal des deutschen Kirche-Staat-Modells ist die Kirchensteuer, ein Aufschlag von 8 Prozent (in Bayern und Baden-Württemberg) oder 9 Prozent (in anderen Ländern) auf die Einkommensteuer der registrierten Mitglieder steuererhebender Religionsgemeinschaften. Die Steuer wird von den staatlichen Steuerbehörden eingezogen und an die Religionsgemeinschaften überwiesen. Im Jahr 2023 generierte die Kirchensteuer rund 13 Mrd. EUR für die katholische und protestantische Kirche zusammen. Steuerzahler können die Kirchensteuerzahlung beenden, indem sie ihren formellen Austritt aus ihrer Religionsgemeinschaft (Kirchenaustritt) bei einem Standesamt oder Gericht erklären, ein Vorgang, der sich dramatisch beschleunigt hat -- allein 2022 verließen etwa 900.000 Menschen die beiden großen Kirchen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/K%C3%B6lner_Dom_nachts_2013.jpg/1280px-K%C3%B6lner_Dom_nachts_2013.jpg" alt="Kölner Dom bei Nacht" loading="lazy" />
+<figcaption>Mitglieder kirchensteuererhebender Kirchen wie des Erzbistums Köln zahlen 8 oder 9 Prozent ihrer Einkommensteuer als Kirchensteuer, die die staatlichen Finanzämter einziehen.<span class="credit">Thomas Wolf, www.foto-tw.de, <a href="https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_nachts_2013.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### Status als Körperschaft des öffentlichen Rechts
 
 Große Religionsgemeinschaften in Deutschland besitzen den Status von Körperschaften des öffentlichen Rechts, was ihnen Privilegien einschließlich des Rechts zur Erhebung der Kirchensteuer, der Befreiung von bestimmten beamtenrechtlichen Vorschriften, besonderer arbeitsrechtlicher Bestimmungen (der sogenannte „Dritte Weg" in den Arbeitsbeziehungen) und des Rechts zur Erteilung von Religionsunterricht in öffentlichen Schulen gewährt. Das Bundesverfassungsgericht bestätigte in BVerfGE 102, 370 (2000), dass Religionsgemeinschaften den Status einer Körperschaft des öffentlichen Rechts erlangen können, wenn sie Dauerhaftigkeit und organisatorische Struktur nachweisen, unabhängig von ihrer Größe oder dem Umfang ihrer öffentlichen Tätigkeit.
@@ -120,6 +141,11 @@ Große Religionsgemeinschaften in Deutschland besitzen den Status von Körpersch
 ### Kruzifix-Entscheidung
 
 **BVerfGE 93, 1 (1995) -- Kruzifix-Beschluss:** Das Bundesverfassungsgericht entschied, dass eine bayerische Verordnung, die Kruzifixe in allen Klassenzimmern öffentlicher Schulen vorschrieb, die Religionsfreiheit nichtchristlicher Schüler nach Artikel 4 GG verletzte. Die Entscheidung löste enorme öffentliche Kontroversen aus, insbesondere in Bayern, und führte zu einer Kompromissregelung, die die Entfernung von Kruzifixen nur auf konkreten Einspruch hin erlaubt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Gebäude des Bundesverfassungsgerichts in Karlsruhe" loading="lazy" />
+<figcaption>Mit dem Kruzifix-Beschluss von 1995 (BVerfGE 93, 1) erklärte das Bundesverfassungsgericht die bayerische Pflicht zu Kreuzen in Klassenzimmern für verfassungswidrig.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Rechtsprechung des Bundesverfassungsgerichts
 
@@ -134,6 +160,11 @@ Artikel 9 der Europäischen Menschenrechtskonvention lautet: „(1) Jede Person 
 ### Ermessensspielraum
 
 Der Europäische Gerichtshof für Menschenrechte hat den Staaten konsequent einen weiten Ermessensspielraum bei der Bestimmung ihrer Kirche-Staat-Arrangements eingeräumt, was die Vielfalt europäischer Traditionen widerspiegelt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Gebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Der Europäische Gerichtshof für Menschenrechte in Straßburg räumt den Staaten bei der Gestaltung ihres Verhältnisses zu Religionsgemeinschaften einen weiten Beurteilungsspielraum ein.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Lautsi gegen Italien (Beschwerde Nr. 30814/06, Große Kammer, 18. März 2011):** Die Große Kammer kehrte die Entscheidung der Kammer um und entschied, dass Italiens Anbringen von Kruzifixen in Klassenzimmern öffentlicher Schulen Artikel 2 des Protokolls Nr. 1 (Recht auf Bildung) in Verbindung mit Artikel 9 EMRK nicht verletzte. Das Gericht stellte fest, dass das Kruzifix ein „im Wesentlichen passives Symbol" sei und die Entscheidung, ob eine solche Tradition fortgeführt werde, in den Ermessensspielraum falle.
 

@@ -4,7 +4,8 @@ name: "AI 책임: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["기술법", "불법행위법", "제품안전법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg"
+imageCredit: "BalticServers.com, <a href=\"https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Artificial_intelligence"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ AI 책임 -- 인공지능 시스템이 야기한 피해에 대한 책임을 규�
 
 미국은 포괄적 연방 AI 책임 법률 없이 AI 책임에 기존 불법행위법 체계에 의존한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Tesla_Autopilot_cameras.jpg/1280px-Tesla_Autopilot_cameras.jpg" alt="테슬라 차량의 오토파일럿 카메라. 운전보조 시스템 관련 사고는 미국 최초의 AI 책임 소송 일부를 낳았다." loading="lazy" />
+<figcaption>테슬라 차량의 오토파일럿 카메라. 운전보조 시스템 관련 사고는 미국 최초의 AI 책임 소송 일부를 낳았다.<span class="credit">Votpuske, <a href="https://commons.wikimedia.org/wiki/File:Tesla_Autopilot_cameras.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **제조물 책임:** AI 시스템은 Restatement (Third) of Torts: Products Liability(1998)에 따른 엄격 제조물 책임의 적용을 받을 수 있다. Section 2가 세 가지 범주의 제품 결함을 확립한다: 제조 결함, 설계 결함, 부적절한 지시 또는 경고. 소프트웨어에의 적용은 논쟁되어 왔다:
 
 - **소프트웨어를 제품으로:** Saloomey v. Jeppesen & Co., 707 F.2d 671(2d Cir. 1983)에서 법원은 항공 해도에 제조물 책임을 적용하여, 정보 제품이 책임 목적상 제품으로 취급될 수 있음을 시사했다.
@@ -83,6 +89,11 @@ Colorado의 SB 24-205(2024)는 고위험 AI 시스템의 배치자에게 영향 
 ### 법적 체계
 
 독일의 AI 책임 체계는 포괄적 EU 규제 구조 내에서 국내 책임 규정을 유지하면서 운영된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="카를스루에에 있는 독일 최고 민·형사 법원인 연방대법원(BGH)." loading="lazy" />
+<figcaption>카를스루에에 있는 독일 최고 민·형사 법원인 연방대법원(BGH).<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **EU AI법(Regulation (EU) 2024/1689):** 2024년 8월 1일 시행되어 2027년 8월까지 단계적으로 적용되는 AI법은 세계 최초의 포괄적 위험 기반 AI 규제 체계를 확립한다. 직접적으로 책임 체계를 만들지는 않지만, 위반이 책임 청구를 뒷받침할 수 있는 의무를 확립한다:
 
@@ -115,6 +126,11 @@ Colorado의 SB 24-205(2024)는 고위험 AI 시스템의 배치자에게 영향 
 AI법은 주로 규제적이지 책임적이지 않은 법률이지만, 그 의무는 민사 책임에 중요한 함의를 만든다:
 
 **주의 기준으로서의 준수:** AI 제공자의 AI법 의무(위험관리, 데이터 거버넌스, 투명성, 인간 감독)에 대한 준수 또는 미준수가 불법행위 책임 판단에 영향을 미칠 수 있다. 강행적 요건의 미준수는 과실의 증거로 취급될 가능성이 높다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="스트라스부르의 유럽의회 본회의장." loading="lazy" />
+<figcaption>스트라스부르의 유럽의회 본회의장.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **국가 시장 감시 당국:** 각 회원국은 AI법 위반을 조사하고 제재할 권한을 가진 시장 감시 당국(Article 70)을 지정해야 한다. 독일은 연방네트워크기관(Bundesnetzagentur)을 조정 기관으로 지정했다.
 

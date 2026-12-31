@@ -4,7 +4,8 @@ name: "Director Liability: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Corporate Law", "Fiduciary Duty", "Corporate Governance"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/DelCourtChancery2022.jpg/1280px-DelCourtChancery2022.jpg"
+imageCredit: "Nolabob, <a href=\"https://commons.wikimedia.org/wiki/File:DelCourtChancery2022.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Directors%27_duties"
 lastUpdated: "2026-03-11"
@@ -46,6 +47,11 @@ Although not codified, the Supreme Court has recognized a business judgment rule
 ### Liability to Company (Article 399)
 
 Article 399 provides that directors who violate laws or regulations, the articles of incorporation, or resolutions of the shareholders' meeting are jointly and severally liable to the company for resulting damages. This provision is the basis for derivative suits under Article 403.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho-gu, Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-gu, Seoul<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Liability to Third Parties (Article 401)
 
@@ -97,6 +103,11 @@ Section 93(2) sentence 1: "Vorstand members who breach their duties are jointly 
 
 Section 93(2) sentence 2: **Reversed Burden of Proof:** "If it is disputed whether they applied the care of a diligent and conscientious manager, they bear the burden of proof" (Ist streitig, ob sie die Sorgfalt eines ordentlichen und gewissenhaften Geschäftsleiters angewandt haben, so trifft sie die Beweislast). This reversal is one of the strictest features of German director liability.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg/1280px-Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg" alt="The Federal Court of Justice, whose ARAG/Garmenbeck decision (1997) shaped the German business judgment rule" loading="lazy" />
+<figcaption>The Federal Court of Justice, whose ARAG/Garmenbeck decision (1997) shaped the German business judgment rule<span class="credit">Kucharek, <a href="https://commons.wikimedia.org/wiki/File:Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Business Judgment Rule (Section 93(1) Sentence 2)
 
 Codified by the UMAG reform of 2005: "A breach of duty does not exist if the board member, in making a business decision, could reasonably assume that he was acting on the basis of adequate information for the benefit of the company." This provision, inspired by the American business judgment rule, provides a safe harbor for honest business decisions but does not reverse the burden of proof on compliance with law.
@@ -120,6 +131,11 @@ Managing directors of GmbHs and Vorstand members of AGs must file for insolvency
 Directive 2024/1760 introduces director duties related to sustainability:
 
 **Article 26:** Directors of in-scope companies must integrate sustainability due diligence into their corporate strategy. The Directive does not create a separate director liability regime but requires member states to ensure that directors' existing duties of care encompass sustainability considerations.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Hemicycle_of_the_European_Parliament%2C_Strasbourg_2023_003.jpg/1280px-Hemicycle_of_the_European_Parliament%2C_Strasbourg_2023_003.jpg" alt="The European Parliament, which adopted the Corporate Sustainability Due Diligence Directive in 2024" loading="lazy" />
+<figcaption>The European Parliament, which adopted the Corporate Sustainability Due Diligence Directive in 2024<span class="credit">Sebastian Wallroth, <a href="https://commons.wikimedia.org/wiki/File:Hemicycle_of_the_European_Parliament,_Strasbourg_2023_003.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Restructuring Directive (2019/1023)
 

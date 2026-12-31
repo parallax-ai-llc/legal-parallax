@@ -4,7 +4,8 @@ name: "时效取得：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["物权法", "民法", "不动产法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Belchen_Boundary_Stone.jpg/1280px-Belchen_Boundary_Stone.jpg"
+imageCredit: "Prosthetic Head, <a href=\"https://commons.wikimedia.org/wiki/File:Belchen_Boundary_Stone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adverse_possession"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的取得时效（취득시효）制度编纂于《民法》中，反映了大陆法系对时效的系统化方式。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草区的韩国大法院。" loading="lazy" />
+<figcaption>位于首尔瑞草区的韩国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **第245条（不动产取得时效）：**
 
@@ -105,6 +111,11 @@ lastUpdated: "2026-03-11"
 
 德国的时效取得方式受到Grundbuch（土地登记）制度的重大影响，该制度提供了高度可靠的财产所有权记录，大大降低了不动产时效取得的实际需求。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg/1280px-Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg" alt="陶伯比朔夫斯海姆地方法院土地登记处（Grundbuchamt）；德国的土地登记簿在很大程度上取代了占有取得。" loading="lazy" />
+<figcaption>陶伯比朔夫斯海姆地方法院土地登记处（Grundbuchamt）；德国的土地登记簿在很大程度上取代了占有取得。<span class="credit">Triplec85, <a href="https://commons.wikimedia.org/wiki/File:Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **《民法典》第900条——登记簿时效取得（Tabularersitzung）：** 在土地登记簿中被登记为地块所有人但实际上不是所有人的人，如果自登记之日起30年已经过且该人在此期间一直以所有人占有（Eigenbesitz）该地块，则取得所有权。真正所有人更正土地登记簿的请求权（第894条）因此因时效而消灭。
 
 该条款有几个显著特点。首先，它要求登记——占有人必须实际在Grundbuch中登记为所有人，这意味着未经登记的纯粹事实占有不能转化为不动产所有权。其次，它要求所有人占有（Eigenbesitz，第872条）——占有人必须以所有意思对财产行使实际控制。第三，30年期间是比较法中最长的期间之一。
@@ -128,6 +139,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院比例性分析
 
 欧洲人权法院根据《第一议定书》第1条审查了时效取得，评估国内时效取得制度是否在占有人和原所有人的利益之间实现了公正平衡。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **JA Pye (Oxford) Ltd v. United Kingdom（申请号44302/02，大审判庭，2007年）：** 关于时效取得的最重大欧洲人权法院判决。申请人在牛津附近拥有23公顷农业用地，在占有人（一名农民）未经许可占用土地12年后，根据英格兰1980年《时效法》通过时效取得丧失了财产。大审判庭以10比7的投票裁定，英格兰的时效取得制度不违反《第一议定书》第1条。多数意见认为时效取得是对财产"使用的控制"而非剥夺，12年的法定时效期限（所有人有可能通过采取行动来中断时效）在竞争利益之间实现了公正平衡。然而，七名异议法官认为该制度对原所有人施加了不成比例的负担。
 

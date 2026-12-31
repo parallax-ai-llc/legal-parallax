@@ -4,7 +4,8 @@ name: "原子力責任：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["エネルギー法", "不法行為法", "国際条約法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Fukushima_I_by_Digital_Globe.jpg/1280px-Fukushima_I_by_Digital_Globe.jpg"
+imageCredit: "Digital Globe, <a href=\"https://commons.wikimedia.org/wiki/File:Fukushima_I_by_Digital_Globe.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nuclear_liability"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ lastUpdated: "2026-03-11"
 
 2019年の月城1号機の早期閉鎖は表向き経済的理由によるものであったが、閉鎖を正当化する経済評価が操作されていたとの疑惑が浮上し、重大な政治的論争となった。監査院（감사원）は2020年に韓国水力原子力が原子炉の残存経済的価値を過小評価していたと認定した。この事件は原子力責任（廃炉責任の配分）、エネルギー政策、規制の健全性の交差点に関する重要な問題を提起した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Wolsong_%2804790183%29.jpg/1280px-Wolsong_%2804790183%29.jpg" alt="慶州の月城原子力発電所" loading="lazy" />
+<figcaption>2019年に1号機が早期閉鎖された慶州の月城原子力発電所。<span class="credit">IAEA Imagebank, <a href="https://commons.wikimedia.org/wiki/File:Wolsong_(04790183).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 原子力推進政策
 
 ドイツとは異なり、尹政権下の韓国はエネルギー転換の柱として原子力を採用しており、2036年までに発電量に占める原子力の割合を約32～34％に引き上げることを計画し、原子炉の輸出を推進している。この政策方針は新規原子炉の計画と既存炉の寿命延長に伴い、原子力責任枠組みの重要性を高めている。
@@ -84,6 +90,11 @@ Price-Anderson Nuclear Industries Indemnity Act（42 U.S.C. Section 2210）は19
 
 **再承認の経緯：** Price-Andersonは1957年以降5回再承認・改正されている（1966年、1975年、1988年、2005年、2021年）。Infrastructure Investment and Jobs Act（Pub. L. 117-58）に含まれた2021年の再承認は同法を2045年まで延長し、先進的な原子炉技術および小型モジュール炉（SMR）に関する規定を含んだ。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Three_Mile_Island_%28color%29.jpg/1280px-Three_Mile_Island_%28color%29.jpg" alt="スリーマイル島原子力発電所" loading="lazy" />
+<figcaption>1979年に2号機で炉心の部分溶融事故が起きたペンシルベニア州のスリーマイル島原子力発電所。<span class="credit">United States Department of Energy, <a href="https://commons.wikimedia.org/wiki/File:Three_Mile_Island_(color).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -112,6 +123,11 @@ Price-Anderson Nuclear Industries Indemnity Act（42 U.S.C. Section 2210）は19
 
 ドイツの最後の3基の原子炉――Isar 2、Neckarwestheim 2、Emsland――は2023年4月15日に停止した。原子力責任枠組みは廃炉活動および核廃棄物貯蔵の長期的テールリスクにより数十年間にわたり関連性を保つ。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Isar_Nuclear_Power_Plant_Panorama.jpg/1280px-Isar_Nuclear_Power_Plant_Panorama.jpg" alt="バイエルン州のイザール原子力発電所" loading="lazy" />
+<figcaption>バイエルン州のイザール原子力発電所。イザール2号機は2023年4月15日に停止したドイツ最後の3基のひとつだった。<span class="credit">Captainmesh, <a href="https://commons.wikimedia.org/wiki/File:Isar_Nuclear_Power_Plant_Panorama.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU
 
 ### 国際原子力責任条約
@@ -132,6 +148,11 @@ Price-Anderson Nuclear Industries Indemnity Act（42 U.S.C. Section 2210）は19
 
 **2004年Paris議定書（2026年時点で未発効）：** 事業者の責任を7億SDR（約8億6,000万ユーロ）に引き上げ、原子力損害の定義を環境損害、予防措置、経済的損失を含むよう拡大し、人身傷害の消滅時効を30年に延長するものである。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Chernobyl_New_Safe_Confinement_August_2016.jpg/1280px-Chernobyl_New_Safe_Confinement_August_2016.jpg" alt="チェルノブイリ4号炉を覆う新安全閉じ込め構造物" loading="lazy" />
+<figcaption>2016年にチェルノブイリ原発の破壊された4号炉の上に完成した新安全閉じ込め構造物（New Safe Confinement）。<span class="credit">Cls14, <a href="https://commons.wikimedia.org/wiki/File:Chernobyl_New_Safe_Confinement_August_2016.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 賠償層
 
 Brussels Supplementary Conventionは三層の賠償制度を確立している（2004年改正に基づく、未発効）：
@@ -149,6 +170,11 @@ Brussels Supplementary Conventionは三層の賠償制度を確立している�
 **Tatar v. Romania（Application No. 67021/01, 2009）：** 原子力事案ではなかったが、潜在的に危険な産業活動を許可する前に国家が適切な環境・健康影響評価を実施しなければならないとする裁判所の判断は、原子力許認可の決定に類推的に適用されてきた。
 
 **L.C.B. v. United Kingdom（Application No. 23413/94, 1998）：** クリスマス島核実験に参加した軍人の娘である申立人が、英国が白血病を発症するリスクについて両親に警告しなかったことにより第2条（生命に対する権利）に違反したと主張した。裁判所は事実関係上の違反を認定しなかったが、第2条が既知の放射線リスクから個人を保護する積極的措置を国家に求め得ることを確認した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所人権ビル" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれているストラスブールの人権ビル。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU原子力安全指令
 

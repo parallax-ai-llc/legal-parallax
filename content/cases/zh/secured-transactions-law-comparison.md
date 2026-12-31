@@ -4,7 +4,8 @@ name: "担保交易：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "商事和金融法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Uniform_Commercial_Code.jpg/1280px-Uniform_Commercial_Code.jpg"
+imageCredit: "Coolcaesar at English Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Uniform_Commercial_Code.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Secured_transaction"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 韩国担保交易法随着2010年《动产·债权等担保法》（동산·채권 등의 담보에 관한 법률）的颁布经历了根本性变革，该法于2012年6月11日生效。该法在既有的《民法典》质权和经判例法发展的让与担保之外，创设了现代的基于登记的担保权益制度。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院。法院适用《民法》和2012年施行的《动产、债权等担保法》。" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院。法院适用《民法》和2012年施行的《动产、债权等担保法》。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **《民法典》质权（질권，第329-355条）：** 传统的占有型质权要求将动产的占有移交给质权人（第330条）。质权人对质物享有优先受偿权（우선변제권）。由于质权要求转移占有，不适用于营业存货和设备融资，这导致了非占有型担保工具的发展。
 
@@ -62,6 +68,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 UCC第9编（2001年修订版，2010年有后续修正案）在所研究的司法管辖区中提供了最全面的担保交易框架。它对几乎所有基于合同的动产留置权适用统一的"担保权益"概念（第1-201(b)(35)条），不论交易的形式如何。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Uniform_Commercial_Code_confidential_drafts.jpg/1280px-Uniform_Commercial_Code_confidential_drafts.jpg" alt="《统一商法典》(UCC)的保密草案,其第九编规范美国担保交易。" loading="lazy" />
+<figcaption>《统一商法典》(UCC)的保密草案,其第九编规范美国担保交易。<span class="credit">Coolcaesar at en.wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Uniform_Commercial_Code_confidential_drafts.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **适用范围（第9-109条）：** 第9编适用于任何通过合同在动产或附着物上设立担保权益的交易，不论其形式如何，包括应收账款、动产担保凭证、支付无形资产和本票的出售，以及农业留置权、寄售和实质上为担保权益的某些租赁交易。
 
@@ -101,6 +112,11 @@ UCC第9编（2001年修订版，2010年有后续修正案）在所研究的司�
 ### 法律框架
 
 德国缺乏统一的担保交易法。动产担保权益通过多种法律工具设立，各有不同的设立、完善和优先权规则。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国联邦最高法院(BGH)。民法典条文中没有的非占有担保——让与担保(Sicherungsübereignung)——由该院判例发展而来。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院(BGH)。民法典条文中没有的非占有担保——让与担保(Sicherungsübereignung)——由该院判例发展而来。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **占有型质权（Pfandrecht，BGB第1204-1259条）：** 占有型质权是唯一法定的动产担保权益。其设立条件为：质押人和质权人之间达成协议、向质权人交付标的物（第1205条），以及存在被担保债权（从属性，Akzessorietät）。由于质权要求转移占有，不适用于大多数商业融资，在实务中已基本被所有权让与担保取代。
 

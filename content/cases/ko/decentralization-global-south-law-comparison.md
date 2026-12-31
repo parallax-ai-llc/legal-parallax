@@ -4,7 +4,8 @@ name: "분권화와 지방자치: 글로벌 사우스 법적 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법적 분석", "비교법", "지방자치법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Maravanthe_Gram_Panchayat_Office.jpg/1280px-Maravanthe_Gram_Panchayat_Office.jpg"
+imageCredit: "Rohan Pinto, <a href=\"https://commons.wikimedia.org/wiki/File:Maravanthe_Gram_Panchayat_Office.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Decentralization"
 lastUpdated: "2026-03-17"
@@ -144,6 +145,11 @@ lastUpdated: "2026-03-17"
 
 **관습촌 (Desa Adat):** 촌법 제96조는 공동체가 기원권(hak asal usul)에 기반하여 관습적 규범, 공유지 관리, 관습법에 따른 분쟁해결 권한을 가진 관습촌을 설립할 권리를 인정한다. 2024년 기준 관습촌의 이행은 제한적이며, 발리만이 2019년 주규정 제4호에 의해 약 1,493개 관습촌에 법인격을 부여하면서 공식 행정촌(desa dinas)과 병행하여 관습촌을 포괄적으로 인정하고 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Balai_Desa_Pendarungan.jpg/1280px-Balai_Desa_Pendarungan.jpg" alt="인도네시아의 마을 회관(발라이 데사). 2014년 마을법은 각 데사에 독자 예산을 부여한다" loading="lazy" />
+<figcaption>인도네시아의 마을 회관(발라이 데사). 2014년 마을법은 각 데사에 독자 예산을 부여한다<span class="credit">Wafi immortality, <a href="https://commons.wikimedia.org/wiki/File:Balai_Desa_Pendarungan.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 필리핀: 지방자치법전과 바랑가이 자치
 
 지방자치법전(RA 7160, 1991)은 아시아에서 가장 포괄적인 분권화 법률 중 하나로, 주, 시, 기초자치단체 및 바랑가이의 네 수준에 권한을 이양한다.
@@ -159,6 +165,11 @@ lastUpdated: "2026-03-17"
 - **Mandanas v. Ochoa (G.R. No. 199802, 2018):** 대법원은 IRA 기준이 국세청 징수분뿐만 아니라 모든 국세를 포함해야 한다고 판시하여, 2022년부터 IRA를 연간 약 2,000억 페소 증액시켰다. 대법원은 지방자치법전의 "국세" 언급이 관세 및 기타 국세 징수를 포괄한다고 판시하였다.
 
 **주민조직 및 NGO 참여:** 지방자치법전 제34~36조는 지방자치단체가 주민조직과 NGO의 설립 및 운영을 촉진하고 지방특별기구(지방개발위원회, 학교이사회, 보건이사회, 치안 및 질서위원회)에서의 대표성을 제공하도록 요구한다. 지방개발위원회 위원의 최소 4분의 1은 NGO와 주민조직에서 선출되어야 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/West_Rembo_Barangay_Hall_in_Taguig_City.jpg/1280px-West_Rembo_Barangay_Hall_in_Taguig_City.jpg" alt="필리핀 타기그시의 바랑가이(최소 행정단위) 청사" loading="lazy" />
+<figcaption>필리핀 타기그시의 바랑가이(최소 행정단위) 청사<span class="credit">Typhoonseeker, <a href="https://commons.wikimedia.org/wiki/File:West_Rembo_Barangay_Hall_in_Taguig_City.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

@@ -4,7 +4,8 @@ name: "知的財産権保護：グローバルサウスの法的比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "知的財産法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/WIPO_Headquarters_in_Autumn.jpg/1280px-WIPO_Headquarters_in_Autumn.jpg"
+imageCredit: "Emmanuel Berrod, <a href=\"https://commons.wikimedia.org/wiki/File:WIPO_Headquarters_in_Autumn.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Intellectual_property"
 lastUpdated: "2026-03-17"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-17"
 - **最高人民法院知識産権法廷**（最高人民法院知识产权法庭、2019年1月1日設立）：最高人民法院内の専門法廷であり、全国のすべての特許および技術的知的財産事件の排他的控訴管轄権を行使し、統一的な控訴基準を創設している。設立から最初の5年間（2019年～2023年）に、同法廷は15,000件を超える事件を処理し、標準必須特許（SEP）のライセンス、FRAND料率、差止命令禁止令（anti-suit injunctions）、営業秘密保護に関する先例を確立した。
 - **インターネット裁判所**：杭州インターネット裁判所（2017年）、北京インターネット裁判所（2018年）、広州インターネット裁判所（2018年）がブロックチェーンに基づく証拠保全を含む完全デジタル手続を通じてオンライン知的財産紛争を処理している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supreme_People%27s_Court_in_Beijing.jpg/1280px-Supreme_People%27s_Court_in_Beijing.jpg" alt="北京の最高人民法院" loading="lazy" />
+<figcaption>2019年から全国の技術系特許事件の上訴を審理する知的財産法廷を置く北京の最高人民法院。<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Supreme_People%27s_Court_in_Beijing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 営業秘密と技術移転の問題
 
 劇的な立法上・制度上の進歩にもかかわらず、中国は知的財産保護、特に営業秘密の不正取得と技術移転に関して国際的な批判に直面し続けている。米国通商代表部のスペシャル301条報告書は中国を優先監視リストに維持している。主要な展開として以下が挙げられる：
@@ -66,6 +72,11 @@ lastUpdated: "2026-03-17"
 - **第3条(d)の解釈――Novartis AG v. Union of India, (2013) 6 SCC 1**：最高裁判所は、イマチニブメシル酸塩のベータ結晶形態（Glivec/Gleevec）に対するNovartisの特許出願の拒絶を支持し、第3条(d)における「有効性」は医薬品物質については「治療上の有効性」を意味し、Novartisはベータ結晶形態が既知の遊離塩基形態に対する治療上の有効性の向上を実証していないと判示した。この画期的な判決は、インドがTRIPSが最低限要求するよりも高い進歩性の基準を設定する権利を確認し、世界中の特許庁および裁判所で引用されてきた。
 - **第82条～第94条（強制実施権）**：インドの強制実施権の枠組みは、以下の理由に基づく付与を認めている：特許発明が合理的に手頃な価格で公衆に利用可能でないこと（第84条第1項(b)）；特許発明がインドの領域内で実施されていないこと（第84条第1項(c)）；公衆の合理的な要求が満たされていないこと（第84条第1項(a)）。総監は、製造能力が不十分な国への輸出のための強制実施権も発行できる（第92A条、ドーハ宣言パラグラフ6メカニズムを実施）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Supreme_Court_of_India_front_view_06.jpg/1280px-Supreme_Court_of_India_front_view_06.jpg" alt="インド最高裁判所" loading="lazy" />
+<figcaption>Novartis AG v. Union of India（2013年）で特許法第3条(d)を支持したインド最高裁判所。<span class="credit">Pinakpani, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_front_view_06.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Natco v. Bayer強制実施権
 
 特許管理官が2012年3月9日にNatco Pharma Ltd.に対してソラフェニブトシル酸塩（Nexavar、Bayer Corporationの抗がん剤特許IN/215758）の強制実施権を付与した命令は、TRIPS時代において最も重要な強制実施権付与であり続けている：
@@ -77,6 +88,11 @@ lastUpdated: "2026-03-17"
 ### 伝統的知識デジタルライブラリー（TKDL）
 
 2001年に設立されたインドのTKDLは、インドの伝統医療体系（アーユルヴェーダ、ヨガ、ユナニ、シッダ、ソワリグパ）から45万件を超える処方を収録し、5か国語（英語、フランス語、ドイツ語、スペイン語、日本語）で特許分類形式に翻訳した世界最大の伝統的知識データベースである。TKDLは二国間協定に基づき米国（USPTO）、EU（EPO）、英国（UKIPO）、オーストラリア（IP Australia）、日本（JPO）、カナダ（CIPO）の特許庁からアクセスされ、審査官が伝統的知識からの先行技術を特定しバイオパイラシー特許出願を拒絶することを可能にしている。成功した異議申立てには、ウコンの創傷治療特許（US Patent 5,401,504、1997年取消）およびニーム系殺菌剤特許（EPO、2005年取消）が含まれる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Turmeric_rhizome.jpg/1280px-Turmeric_rhizome.jpg" alt="ウコンの根茎" loading="lazy" />
+<figcaption>ウコンの根茎。伝統的知識を根拠に1997年にウコンの創傷治癒用途に関する米国特許が取り消された事件は、インドがTKDLを創設する契機となった。<span class="credit">Schlawensko, <a href="https://commons.wikimedia.org/wiki/File:Turmeric_rhizome.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 著作権とデジタル問題
 
@@ -164,6 +180,11 @@ INPIの滞留解消行動計画（Plano de Combate ao Backlog、2019年～現在
 ### TRIPSの柔軟性と開発政策
 
 グローバルサウスのTRIPSの柔軟性に対するアプローチは、最大限の活用（インド、第3条(d)、強制実施権、TKDLによる）から最小限の主張（中国およびメキシコ、二国間協定におけるTRIPSプラスのコミットメントによる）までの幅を定義している。ブラジルは中間的な立場を占めており、1件の強制実施権を付与しつつ他の戦略的脅威を維持している。南アフリカの無審査特許制度は、逆説的に脆弱性（低品質特許）と機会（特許は訴訟で争い得るため、ジェネリック参入に対する実体審査上の障壁がない）の両方を生み出している。フィリピンとインドネシアは、主に実際の強制実施権付与を通じてまだ広く試されていない立法枠組みを通じてTRIPSの柔軟性を活用している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Cwr_main_entrance.jpg/500px-Cwr_main_entrance.jpg" alt="ジュネーブのWTO本部ウィリアム・ラパール・センター" loading="lazy" />
+<figcaption>TRIPS協定を所管する世界貿易機関（WTO）の本部、ジュネーブのウィリアム・ラパール・センター。<span class="credit">Lamerica at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Cwr_main_entrance.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 知的財産裁判所と法執行能力
 

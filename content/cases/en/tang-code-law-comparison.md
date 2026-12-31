@@ -4,7 +4,8 @@ name: "Tang Code (唐律疏議): A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "East Asian Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/TangTaizong.jpg/1280px-TangTaizong.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:TangTaizong.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tang_Code"
 lastUpdated: "2026-03-16"
@@ -52,6 +53,11 @@ The Tang Code's Five Punishments (wuxing) system -- chi (10-50 strokes with the 
 
 Hammurabi's penalties, by contrast, were ad hoc: death (in multiple forms -- drowning, burning, impalement), mutilation (cutting off hands, ears, tongue, breasts), flogging, monetary fines, and exile, without a unified scale connecting them. The lex talionis provisions (Laws 196-205) applied only to specific assault offenses between persons of equal status. The Tang Code's systematic graduation of penalties from the mildest (10 strokes of the light rod) to the most severe (decapitation) represents a fundamentally different approach: punishment as a calibrated instrument applied consistently across all categories of offense.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="Stele of the Code of Hammurabi, Louvre" loading="lazy" />
+<figcaption>The stele inscribed with the Code of Hammurabi (Louvre), whose ad hoc penalties contrast with the graded Five Punishments.<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## Roman Law
 
 ### Criminal Law: A Comparative Gap
@@ -63,6 +69,11 @@ The imperial period's cognitio extra ordinem procedure gave magistrates broad di
 ### The Tang Code's "General Part" and Roman Legal Science
 
 The Tang Code's General Principles (Mingli) chapter represents a "general part" (allgemeiner Teil) -- a set of abstract rules governing the application of all subsequent specific provisions -- that anticipates by over a millennium the general part of the German Strafgesetzbuch (1871) and other modern criminal codes. Roman jurisprudence developed comparable general principles (dolus, culpa, casus; attempt; complicity; self-defense) but distributed them throughout the Digest's commentary on specific offenses rather than gathering them into a systematic preliminary section.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Mosaic_of_Justinian_I_-_San_Vitale_-_Ravenna_2016.jpg/1280px-Mosaic_of_Justinian_I_-_San_Vitale_-_Ravenna_2016.jpg" alt="Mosaic of Emperor Justinian I in the Basilica of San Vitale, Ravenna" loading="lazy" />
+<figcaption>Emperor Justinian I, mosaic in San Vitale, Ravenna. His Corpus Juris Civilis is the European counterpart of the Tang Code.<span class="credit">José Luiz, <a href="https://commons.wikimedia.org/wiki/File:Mosaic_of_Justinian_I_-_San_Vitale_-_Ravenna_2016.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 The Tang Code's Article 50, which established the principle of analogy (bijia) -- permitting judges to apply the code to situations not specifically addressed by reasoning from analogous provisions, with mandatory referral to higher authority for review -- is particularly notable. Roman law developed a similar principle through juristic interpretation and the praetor's equitable jurisdiction, but the Tang Code's formal articulation of analogical reasoning as a judicial methodology, with built-in checks on judicial discretion, represents a distinctive contribution to legal technique.
 

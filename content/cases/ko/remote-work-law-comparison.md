@@ -4,7 +4,8 @@ name: "원격근무: 다관할권 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "고용법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/There_is_a_strong_feeling_that_most_of_us_will_be_working_from_home_in_20_years_to_help_save_the_planet.jpg/1280px-There_is_a_strong_feeling_that_most_of_us_will_be_working_from_home_in_20_years_to_help_save_the_planet.jpg"
+imageCredit: "European Investment Bank, <a href=\"https://commons.wikimedia.org/wiki/File:There_is_a_strong_feeling_that_most_of_us_will_be_working_from_home_in_20_years_to_help_save_the_planet.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en\">CC BY-SA 3.0 igo</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Telecommuting"
 lastUpdated: "2026-03-16"
@@ -73,6 +74,11 @@ lastUpdated: "2026-03-16"
 
 **공정근로기준법(FLSA, 29 U.S.C. Section 201 et seq.):** FLSA의 최저임금, 초과근무 및 기록 보관 요건은 근무 장소에 관계없이 적용된다. 노동부는 사용자가 비면제 원격근무자에게 예정되지 않은 초과근무를 포함한 모든 근로시간에 대해 보상하여야 하며, 정확한 시간 기록을 유지하여야 한다고 확인하였다. **팩트시트 #22**는 FLSA에 따른 재택근무자를 다룬다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/USMC-100324-M-6847A-001.jpg/1280px-USMC-100324-M-6847A-001.jpg" alt="미국 연방 공무원의 원격근무." loading="lazy" />
+<figcaption>미국 연방 공무원의 원격근무.<span class="credit">U.S. Marine Corps, <a href="https://commons.wikimedia.org/wiki/File:USMC-100324-M-6847A-001.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **산업안전보건법(OSHA, 29 U.S.C. Section 651 et seq.):** OSHA의 일반적 의무 조항(제5(a)(1)조)은 기술적으로 재택 사무실에 적용된다. 그러나 2000년 2월 지침 서한에서 OSHA는 재택 사무실에 대한 조사를 실시하지 않을 것이며, 재택 사무실 조건에 대해 사용자에게 책임을 묻지 않을 것이며, 사용자에게 재택 사무실 조사를 요구하지 않을 것이라고 명확히 하였다. 이 입장은 팬데믹 기간 중 재확인되었다. 실질적 결과는 원격근무자에 대한 연방 작업장 안전 기준의 집행이 최소화된다는 것이다.
 
 **미국장애인법(ADA, 42 U.S.C. Section 12101 et seq.):** 원격근무는 ADA에 따른 합리적 편의에 해당할 수 있다. EEOC는 재택근무가 사용자가 고려해야 하는 합리적 편의의 형태라고 확인하는 지침을 가지고 있으나, 자동적으로 요구되지는 않는다. 팬데믹 이후 EEOC v. ISS Facility Services (2023) 및 관련 사건은 사용자가 이전에 부여한 원격근무 편의를 철회할 수 있는 시기를 다루었다.
@@ -128,6 +134,11 @@ lastUpdated: "2026-03-16"
 
 2020년 10월, 연방노동부 장관 후베르투스 하일(SPD)은 근무 성격이 허용하는 한 근로자에게 연간 최소 24일 원격근무할 법적 권리를 부여하는 **모바일 근무법**(Mobile-Arbeit-Gesetz)을 제안하였다. 이 제안은 CDU/CSU 연정 파트너에 의해 차단되었으며, 2021년에는 더 좁은 범위의 사업장위원회 공동결정 규정만이 제정되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="모바일 근무권 법제화 제안이 좌초된 연방의회 본회의장." loading="lazy" />
+<figcaption>모바일 근무권 법제화 제안이 좌초된 연방의회 본회의장.<span class="credit">Photo: Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 2021년 연정 합의(SPD-녹색당-FDP)에는 "모바일 근무를 위한 법적 체계 마련" 약속이 포함되었으나, 숄츠 정부 임기 동안 포괄적 법률은 제정되지 않았다. 2026년 초 현재 독일에는 원격근무를 요청할 법적 권리가 없다.
 
 ### 근로시간(Arbeitszeitgesetz, ArbZG)
@@ -176,6 +187,11 @@ ECHR은 원격근무를 직접 다루지 않으나 여러 협약 권리가 관�
 - 근로자는 불리한 결과 없이 근무시간 외 업무 관련 전자 통신을 삼갈 권리를 가져야 한다.
 - 연결 차단 권리는 기본적 사회적 권리여야 한다.
 - 회원국은 효과적인 집행 메커니즘을 보장하여야 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/European_Parliament_hemicycle.jpg/1280px-European_Parliament_hemicycle.jpg" alt="2021년 EU 차원의 연결차단권을 요구한 유럽의회." loading="lazy" />
+<figcaption>2021년 EU 차원의 연결차단권을 요구한 유럽의회.<span class="credit">European Parliament, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_hemicycle.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 위원회는 아직 구속력 있는 지침을 제안하지 않았으나, 여러 회원국이 국내 법률을 제정하였다:
 

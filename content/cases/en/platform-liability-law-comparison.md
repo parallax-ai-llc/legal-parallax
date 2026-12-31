@@ -4,7 +4,8 @@ name: "Platform Liability: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Technology Law", "Internet Law", "Content Regulation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg"
+imageCredit: "EmDee, <a href=\"https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Section_230"
 lastUpdated: "2026-03-11"
@@ -51,6 +52,11 @@ The 2024 amendments to the Telecommunications Business Act introduced new obliga
 
 South Korea's criminal defamation regime significantly affects platform liability. Under Article 70 of the ICN Act, the distribution of false information through telecommunications networks with intent to defame carries penalties of up to 7 years imprisonment. This provision has been criticized for its chilling effect on online speech, but the Constitutional Court upheld its constitutionality in 2016.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="The Constitutional Court of Korea in Jae-dong, Seoul." loading="lazy" />
+<figcaption>The Constitutional Court of Korea in Jae-dong, Seoul.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Legal Framework
@@ -67,6 +73,11 @@ Section 230 of the Communications Decency Act has shaped the American internet e
 
 **Moody v. NetChoice, LLC (2024):** The Supreme Court addressed state laws (Florida and Texas) restricting platforms' content moderation abilities, holding that platforms' editorial decisions are protected by the First Amendment but remanding for further analysis of the laws' scope. The decision reaffirmed that platforms' content curation is expressive activity.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court, which heard Gonzalez v. Google and Twitter v. Taamneh in 2023." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which heard Gonzalez v. Google and Twitter v. Taamneh in 2023.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Gonzalez v. Google LLC (2023):** The Court declined to reach the question of whether algorithmic content recommendation transforms a platform from a neutral host to an active publisher, vacating the Ninth Circuit's decision on narrow grounds without resolving the scope of Section 230.
 
 **Twitter, Inc. v. Taamneh (2023):** The Court held that platforms do not "aid and abet" terrorism merely by hosting user-generated content, even content posted by terrorist organizations, absent more specific assistance.
@@ -80,6 +91,11 @@ Section 230 reform has attracted bipartisan attention, though from opposing pers
 ### Legal Framework
 
 Germany pioneered statutory platform content removal obligations through the NetzDG, influencing similar legislation globally.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="The Reichstag building in Berlin, seat of the German Bundestag." loading="lazy" />
+<figcaption>The Reichstag building in Berlin, seat of the German Bundestag.<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Netzwerkdurchsetzungsgesetz (NetzDG, Network Enforcement Act, 2017):** Enacted on September 1, 2017, and effective October 1, 2017, the NetzDG applies to social network platforms with more than 2 million registered users in Germany. Key obligations:
 
@@ -131,6 +147,11 @@ The E-Commerce Directive established the original intermediary liability exempti
 ### European Court of Human Rights
 
 **Delfi AS v. Estonia (Application No. 64569/09, Grand Chamber Judgment of June 16, 2015):** The Grand Chamber held that Estonian courts' imposition of liability on a commercial news portal for defamatory user comments did not violate Article 10. The Court found that the portal ran the comments section for economic benefit, exercised a degree of control through automatic filters, and the comments at issue were clearly defamatory. The judgment is limited to professional, commercially operated news portals with comment sections.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Magyar Tartalomszolgáltatók Egyesülete (MTE) v. Hungary (Application No. 22947/13, Judgment of February 2, 2016):** The Court found an Article 10 violation where a Hungarian court held a non-profit internet content provider and a self-regulatory body liable for offensive (but not defamatory) user comments. The Court distinguished Delfi, emphasizing that the comments were merely offensive rather than constituting hate speech or incitement, and that the defendants were not commercial entities profiting from user engagement.
 

@@ -4,7 +4,8 @@ name: "法律専門家秘匿特権：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "法曹倫理"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg"
+imageCredit: "Wei-Te Wong, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legal_professional_privilege"
 lastUpdated: "2026-03-16"
@@ -58,6 +59,11 @@ lastUpdated: "2026-03-16"
 
 米国は、弁護士・依頼者秘匿特権を最も古く確立された証拠法上の秘匿特権として認めており、膨大な判例法および学術的解説によって支えられている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Upjohn Co. v. United States(1981年)で社内弁護士との通信に秘匿特権を認めた合衆国最高裁判所。" loading="lazy" />
+<figcaption>Upjohn Co. v. United States(1981年)で社内弁護士との通信に秘匿特権を認めた合衆国最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Federal Rule of Evidence 501：** 「コモン・ロー――理性と経験に照らして合衆国の裁判所によって解釈される――は、以下のいずれかが別途規定しない限り、秘匿特権の主張を規律する：合衆国憲法；連邦法；または最高裁判所が定めた規則。」この規定は、連邦秘匿特権法を法典化ではなく司法的発展に委ねているが、多くの州はその証拠法において秘匿特権を法典化している。
 
 **Upjohn Co. v. United States, 449 U.S. 383 (1981)：** 最高裁判所は、企業の弁護士・依頼者秘匿特権に関する制限的な「管理グループ」テストを否定し、法的助言を確保する目的で企業の上層部の指示により行われた場合、いかなる従業員から企業弁護士への通信にも秘匿特権が及ぶと判示した。裁判所は、秘匿特権が弁護士と依頼者の間の十分かつ率直なコミュニケーションを促進するという広範な公共の利益に資することを強調した。
@@ -100,6 +106,11 @@ lastUpdated: "2026-03-16"
 
 **BVerfG、2003年3月12日決定（1 BvR 330/96、「Kanzleidurchsuchung」）：** 連邦憲法裁判所は、弁護士の依頼者に対する証拠を求めて法律事務所を捜索することは、法曹の自由な活動（基本法第12条）および法治国家原則（基本法第20条）の構成要素としての法的援助を受ける権利に対する重大な侵害であると判示した。かかる捜索には具体的かつ十分な根拠のある疑いが必要であり、比例的でなければならず、特別な手続的保障措置をもって実施されなければならない。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="カールスルーエのドイツ連邦憲法裁判所。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所。<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BVerfG、2007年2月13日決定（1 BvR 421/05）：** 弁護士と被拘禁者である依頼者の間の通信の監視は、公正な裁判を受ける権利および実効的な法的援助を受ける権利を侵害すると判示した。裁判所は、弁護士・依頼者間通信の秘密性は単なる個人の権利ではなく、法治国家の構造的前提条件であると強調した。
 
 ### Syndikusrechtsanwalt（社内弁護士）
@@ -120,6 +131,11 @@ lastUpdated: "2026-03-16"
 
 **Michaud v. France (Application No. 12323/11, Judgment of December 6, 2012)：** 欧州人権裁判所は、フランスのEUマネーロンダリング対策指令の実施と第8条に基づく私生活の尊重に対する権利との適合性を審査した。裁判所は、法律専門家秘匿特権が第6条に基づく公正な裁判を受ける権利および第8条に基づく通信の尊重に対する権利の本質的要素であると判示した。裁判所は、フランスの制度が不審取引報告を弁護士会長を通じて行うことを要求しており、秘匿特権の本質を保全する「フィルター」を提供しているとして、違反は認定しなかった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Campbell v. United Kingdom (Application No. 13590/88, Judgment of March 25, 1992)：** 受刑者とその弁護士の間の通信の監視が第8条に違反するとした画期的な決定である。裁判所は、弁護士との秘密通信が第8条により保護されること、および干渉には法的根拠、正当な目的、および比例性が必要であることを確立した。
 
 **Kopp v. Switzerland (Application No. 23224/94, Judgment of March 25, 1998)：** 裁判所は、スイス当局が弁護士としての立場での通信とその他の通信を区別する十分な法的保障措置なく弁護士と依頼者の間の電話通信を傍受したことが第8条の違反であると認定した。
@@ -129,6 +145,11 @@ lastUpdated: "2026-03-16"
 ### CJEUおよびEU法
 
 **Akzo Nobel Chemicals Ltd v. Commission (Case C-550/07 P, Grand Chamber, September 14, 2010)：** CJEUは、EU競争手続における法律専門家秘匿特権（LPP）はEU加盟国の弁護士会に登録された独立した外部弁護士との通信にのみ及ぶと判示した。社内弁護士との通信は、社内弁護士が弁護士会に登録されているか否かにかかわらず、秘匿特権の対象とならない。裁判所は、社内弁護士は企業との雇用関係に基づき、秘匿特権のある対話者として扱われるために必要な独立性を欠くと判断した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="Akzo Nobel事件(2010年)で社内弁護士の秘匿特権を否定した欧州連合司法裁判所。" loading="lazy" />
+<figcaption>Akzo Nobel事件(2010年)で社内弁護士の秘匿特権を否定した欧州連合司法裁判所。<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 この決定は、EU法と大部分の加盟国法およびコモン・ロー法域（社内弁護士の秘匿特権が様々な程度で認められている）との間に重大な乖離を生じさせた。同決定は企業法務担当者の団体、弁護士会、および学者から広く批判されてきた。
 

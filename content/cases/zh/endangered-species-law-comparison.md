@@ -4,7 +4,8 @@ name: "濒危物种保护：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["环境法", "生物多样性保护", "野生动物保护"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Northern_Spotted_Owl.USFWS.jpg/1280px-Northern_Spotted_Owl.USFWS.jpg"
+imageCredit: "Hollingsworth, John and Karen; photo by USFS Region 5 (Pacific Southwest), <a href=\"https://commons.wikimedia.org/wiki/File:Northern_Spotted_Owl.USFWS.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Endangered_species"
 lastUpdated: "2026-03-11"
@@ -70,6 +71,11 @@ lastUpdated: "2026-03-11"
 
 联邦机构必须与FWS/NMFS协商，以确保其授权、资助或执行的任何行动不会"危害"列名物种的持续存在或导致关键栖息地的"破坏或不利改变"。协商产生一份生物学意见（BiOp），其中可能包括授权因其他合法活动附带发生的有限捕获的附带捕获声明。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Tellico_Dam.jpg/1280px-Tellico_Dam.jpg" alt="因“田纳西河谷管理局诉希尔案”(1978年)而停工的小田纳西河泰利科大坝。" loading="lazy" />
+<figcaption>因“田纳西河谷管理局诉希尔案”(1978年)而停工的小田纳西河泰利科大坝。<span class="credit">Tennessee Valley Authority, <a href="https://commons.wikimedia.org/wiki/File:Tellico_Dam.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 第9条——禁止捕获
 
 ESA将"捕获"广泛定义为包括"骚扰、伤害、追捕、猎取、射击、致伤、杀害、设陷阱、捕获或采集，或企图从事任何此类行为"。FWS规则进一步将"伤害"定义为包括杀害或伤害野生动物的重大栖息地改变（50 C.F.R. 17.3）。
@@ -77,6 +83,11 @@ ESA将"捕获"广泛定义为包括"骚扰、伤害、追捕、猎取、射击�
 ### 里程碑案例
 
 **Tennessee Valley Authority v. Hill, 437 U.S. 153 (1978)：** 最高法院为保护蜗牛镖鲈而叫停了几近完工的Tellico大坝的建设，裁定ESA的措辞是"有史以来为保护濒危物种而颁布的最全面的立法"，法院无权在经济成本与物种保护之间进行权衡。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8d/Percina_tanasi.jpg" alt="“田纳西河谷管理局诉希尔案”核心的濒危鱼类蜗牛镖鲈(Percina tanasi)。" loading="lazy" />
+<figcaption>“田纳西河谷管理局诉希尔案”核心的濒危鱼类蜗牛镖鲈(Percina tanasi)。<span class="credit">US Fish and Wildlife Service, <a href="https://commons.wikimedia.org/wiki/File:Percina_tanasi.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Babbitt v. Sweet Home Chapter of Communities for a Great Oregon, 515 U.S. 687 (1995)：** 法院支持FWS将"伤害"定义为包括重大栖息地改变，确认了禁止捕获的广泛范围。
 
@@ -136,6 +147,11 @@ ESA将"捕获"广泛定义为包括"骚扰、伤害、追捕、猎取、射击�
 ### 欧盟法院执法
 
 欧盟法院积极执行自然保护指令：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="位于卢森堡的欧盟法院。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Commission v. Ireland（C-418/04，2007年）：** 爱尔兰因系统性未能指定足够的特别保护区和实施适当评估要求而被认定违反《栖息地指令》。
 

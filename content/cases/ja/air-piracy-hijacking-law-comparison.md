@@ -4,7 +4,8 @@ name: "航空海賊行為およびハイジャック：各法域間の法的分�
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["刑法", "航空法", "国際安全保障"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/TSA_Security_Checkpoint_at_Airport.jpg/1280px-TSA_Security_Checkpoint_at_Airport.jpg"
+imageCredit: "Tony Webster, <a href=\"https://commons.wikimedia.org/wiki/File:TSA_Security_Checkpoint_at_Airport.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aircraft_hijacking"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の航空保安法制は、冷戦期の北朝鮮工作員による航空機ハイジャックや爆破事件など、同国の直接的な経験を反映している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Korean_Airlines_YS-11A_Cargo_type_%E5%A4%A7%E9%9F%93%E8%88%AA%E7%A9%BA.jpg/1280px-Korean_Airlines_YS-11A_Cargo_type_%E5%A4%A7%E9%9F%93%E8%88%AA%E7%A9%BA.jpg" alt="1971年に撮影された大韓航空のYS-11。1969年12月、YS-11が北朝鮮へハイジャックされた。" loading="lazy" />
+<figcaption>1971年に撮影された大韓航空のYS-11。1969年12月、YS-11が北朝鮮へハイジャックされた。<span class="credit">Japangyro, <a href="https://commons.wikimedia.org/wiki/File:Korean_Airlines_YS-11A_Cargo_type_%E5%A4%A7%E9%9F%93%E8%88%AA%E7%A9%BA.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **航空保安法（항공보안법）：** この法律は航空保安の主要な枠組みを確立し、ハイジャックおよび関連犯罪を犯罪化している。
 
@@ -98,6 +104,11 @@ lastUpdated: "2026-03-11"
 
 ドイツはStGB第316c条（Angriffe auf den Luft- und Seeverkehr）を通じて航空機ハイジャックを規制しており、航空および海上輸送の両方に対する攻撃を対象としている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="カールスルーエのドイツ連邦憲法裁判所の図書館と法廷。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所の図書館と法廷。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **StGB第316c条第1項：** 暴力、暴力の脅迫もしくはその他の重大な害悪、または詭計を用いて、民間航空機または民間海運に使用される船舶を奪取しまたはその支配を行使した者は、5年以上の懲役に処される。
 
 ### 刑罰の構造
@@ -130,6 +141,11 @@ lastUpdated: "2026-03-11"
 航空機ハイジャックに対抗するための国際法的枠組みは、国際民間航空機関（ICAO）の支援の下で採択された一連の条約に基づいている：
 
 **東京条約（1963年）：** 航空機内で行われた犯罪およびその他の行為に関する条約は、機内で犯された犯罪についての登録国の管轄権を確立し、航空機の安全を脅かす者を拘束するための合理的な措置をとる権限を機長に付与している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **ハーグ条約（1970年）：** 航空機の不法な奪取の防止に関する条約（ハイジャック条約）は、締約国にハイジャックを厳しい刑罰で処罰可能とすることを要求し、aut dedere aut judicareの義務を確立している：各国は容疑者を引き渡すか、訴追のために事件を付託しなければならない。
 

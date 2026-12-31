@@ -4,7 +4,8 @@ name: "정당 규제: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["선거법", "헌법", "민주주의 이론"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg"
+imageCredit: "Wei-Te Wong, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Political_party"
 lastUpdated: "2026-03-11"
@@ -81,6 +82,11 @@ lastUpdated: "2026-03-11"
 - 여당은 여러 차례 당명을 변경 (예: 새누리당 → 자유한국당 → 국민의힘)
 - 이러한 유동성은 서구 민주주의에 비해 한국 정당의 상대적으로 약한 제도화를 반영
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/Seoul-National.Assembly-02.jpg" alt="서울 여의도의 국회의사당." loading="lazy" />
+<figcaption>서울 여의도의 국회의사당.<span class="credit">frakorea, <a href="https://commons.wikimedia.org/wiki/File:Seoul-National.Assembly-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 법적 체계
@@ -106,6 +112,11 @@ lastUpdated: "2026-03-11"
 
 **California Democratic Party v. Jones, 530 U.S. 567 (2000):** 재판소는 캘리포니아의 개방형 예비선거 제도(모든 유권자가 어떤 정당의 예비선거에나 참여 가능)를 위헌으로 판단하며, 이것이 정당의 수정헌법 제1조상 자체 후보를 선택할 권리를 침해한다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Tashjian v. Republican Party of Connecticut, 479 U.S. 208 (1986):** 재판소는 정당이 예비선거를 무소속 유권자에게 개방하는 것을 금지하는 주 법률을 위헌으로 판단하며, 정당이 자체적으로 당원 자격과 참여 기준을 정할 헌법적 권리가 있다고 판시하였다.
 
 **Timmons v. Twin Cities Area New Party, 520 U.S. 351 (1997):** 재판소는 융합 후보(복수 정당이 동일 후보를 공천)에 대한 주의 금지를 합헌으로 판단하며, 양당제의 안정성 유지를 위한 주의 재량을 인정하였다.
@@ -128,6 +139,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일의 정당 규제는 세계에서 가장 헌법적으로 발전되어 있으며, 이는 바이마르 공화국의 실패를 방지하기 위한 기본법의 의도적인 제도 설계를 반영한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="독일 연방의회가 있는 베를린 국회의사당." loading="lazy" />
+<figcaption>독일 연방의회가 있는 베를린 국회의사당.<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **기본법 제21조:**
 1. "정당은 국민의 정치적 의사형성에 참여한다. 정당의 설립은 자유이다. 정당의 내부 질서는 민주적 원칙에 합치하여야 한다. 정당은 그 재산과 수입 및 지출의 출처와 사용에 대하여 공적으로 회계보고를 하여야 한다."
@@ -162,6 +178,11 @@ lastUpdated: "2026-03-11"
 
 **NPD 금지 절차:**
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="독일에서 정당을 금지할 수 있는 유일한 기관인 카를스루에의 연방헌법재판소." loading="lazy" />
+<figcaption>독일에서 정당을 금지할 수 있는 유일한 기관인 카를스루에의 연방헌법재판소.<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 | 절차 | 연도 | 결과 |
 |-----------|------|---------|
 | 첫 번째 NPD 금지 시도 | 2003 | NPD 지도부 내 정부 정보원(V-Leute) 광범위 활용으로 중단 (BVerfGE 107, 339) |
@@ -179,6 +200,11 @@ lastUpdated: "2026-03-11"
 ### 정당 해산에 관한 ECHR 판례
 
 **Refah Partisi (The Welfare Party) and Others v. Turkey (사건번호 41340/98, 41342/98, 41343/98, 41344/98, 대재판부, 2003년 2월 13일):** 정당 해산에 관한 ECHR의 획기적인 판례이다. 재판소는 당시 터키 최대 정당이었던 복지당(Welfare Party)의 해산을 유지하며 제11조 위반이 없다고 판시하였다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 | 항목 | 재판소의 판단 |
 |---------|----------------|

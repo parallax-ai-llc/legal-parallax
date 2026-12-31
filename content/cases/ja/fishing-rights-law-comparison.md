@@ -4,7 +4,8 @@ name: "漁業権：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["エネルギー法", "海事法", "環境規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Bundesarchiv_Bild_183-80805-0024%2C_Wismar%2C_Hafen%2C_Fischkutter.jpg"
+imageCredit: "Jürgen Sindermann, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-80805-0024,_Wismar,_Hafen,_Fischkutter.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fishing_rights"
 lastUpdated: "2026-03-11"
@@ -154,6 +155,11 @@ EUのIUU規則は、EU域外国のIUU漁業に対処するための三段階制�
 - **レッドカード：** 非協力国としての認定、輸入禁止を発動
 - **グリーンカード：** 満足な改革を経た警告リストからの除外
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧州委員会本部のベルレモン・ビル(ブリュッセル)" loading="lazy" />
+<figcaption>欧州委員会本部のベルレモン・ビル(ブリュッセル)<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 イエローカードを受けた国には、韓国（2013年、2015年解除）、タイ（2015年、2019年解除）、ベトナム（2017年、2026年時点でイエロー継続）、カメルーン（2021年）が含まれる。
 
 ### ECHR財産権と漁業
@@ -163,6 +169,11 @@ EUのIUU規則は、EU域外国のIUU漁業に対処するための三段階制�
 **Alatulkkila v. Finland (Application No. 33538/96, 2005)：** 裁判所は歴史的特権または長期使用により確立された漁業権が財産として保護されること、および国のこれらの権利への干渉は比例性テストを満たさなければならないことを認定した。
 
 **Brosset-Triboulet v. France (Grand Chamber, 2010)：** 主に海洋公共区域における構造物に関する財産事件であるが、判決は沿岸・海洋区域における財産権の範囲を取り扱い、漁業コミュニティの慣習的権利に対する含意を持つ。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所(人権宮)" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所(人権宮)<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

@@ -4,7 +4,8 @@ name: "ストーキング：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "人身安全", "嫌がらせ法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Council_of_Europe_Palais_de_l%27Europe_aerial_view.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe_aerial_view.JPG"
+imageCredit: "Architect: Henry Bernard Photo: Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe_aerial_view.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stalking"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国のストーキング対策法は、20年以上にわたる運動活動と不成立に終わった法案を経て、2021年10月21日に施行された。ストーキング犯罪の処罰等に関する法律（스토킹범죄의 처벌 등에 관한 법률）は、ストーキングを、特定の個人――またはその家族、同居者、関係者――に対する意に反した反復的な行為と定義しており、接近または追跡、被害者の住居、職場、学校、その他頻繁に訪れる場所での監視または待伏せ、手紙、メール、その他の通信の送付、被害者の住居や職場への物品の放置を含む。関連法令であるストーキング犯罪の予防および被害者保護に関する法律は、被害者支援のインフラを整備している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="ソウル汝矣島の韓国国会議事堂。ストーキング犯罪の処罰等に関する法律は長年の議論を経て2021年に制定された。" loading="lazy" />
+<figcaption>ソウル汝矣島の韓国国会議事堂。ストーキング犯罪の処罰等に関する法律は長年の議論を経て2021年に制定された。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 刑罰
 
@@ -64,6 +70,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 米国はストーキングを独立した犯罪として犯罪化した最初の国である。法的枠組みは州刑法と連邦法令の二つのレベルで運用されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="米国議会議事堂。議会は州をまたぐストーキングを連邦犯罪(18 U.S.C. § 2261A)とし、女性に対する暴力防止法(VAWA)で拡大した。" loading="lazy" />
+<figcaption>米国議会議事堂。議会は州をまたぐストーキングを連邦犯罪(18 U.S.C. § 2261A)とし、女性に対する暴力防止法(VAWA)で拡大した。<span class="credit">United_States_Capitol_-_west_front.jpg: Architect of the Capitol derivative work: O.J., <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **起源――California Penal Code Section 646.9 (1990)：** 世界初のストーキング対策法は、オレンジ郡の地方裁判所判事John Watsonにより起草され、連邦議会議員Ed Royceとともに1990年に提出された。同法は二つの注目を集めた事件――1982年の女優Theresa Saldanaの刺傷事件および1989年の女優Rebecca Schaefferの熱狂的ファンによる殺害事件――への直接的な対応であった。この法律は、個々の暴行や脅迫行為の個別訴追を要求するのではなく、行動パターンそのものを犯罪化した点で画期的であった。カリフォルニア州の制定から3年以内に、全50州が刑事的嫌がらせおよび刑事的脅迫を含むさまざまな名称の下でストーキング対策法を採用した。
 
@@ -100,6 +111,11 @@ lastUpdated: "2026-03-11"
 
 ドイツは2007年3月にStGB第238条（Nachstellung）の導入を通じてストーキングを犯罪化した。この規定は2017年と2021年に二度の重要な改正を受け、いずれも刑事責任の閾値を引き下げ有罪率を改善することを目的としていた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="連邦議会が置かれるベルリンの帝国議会議事堂。ストーキング(Nachstellung)は2007年に刑法第238条で犯罪化され、2021年に拡大された。" loading="lazy" />
+<figcaption>連邦議会が置かれるベルリンの帝国議会議事堂。ストーキング(Nachstellung)は2007年に刑法第238条で犯罪化され、2021年に拡大された。<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **StGB第238条――Nachstellung：** 同条は、他人に対する無権限の方法で行われる特定のストーキング行為を列挙しており、物理的接近を求めること、電気通信その他の通信手段を通じて接触を試みること、個人データを悪用して商品やサービスを注文させたり第三者に接触させたりすること、その者またはその近親者の生命、身体、健康、自由への危害を脅迫すること、およびこれらに匹敵する行為を行うことを含む。
 
 ### 法的基準の変遷
@@ -131,6 +147,11 @@ StGB第238条に基づく刑事訴追に加え、被害者は2002年に制定さ
 ### 欧州評議会――イスタンブール条約（2011年）
 
 女性に対する暴力およびDVの防止・撲滅に関する欧州評議会条約（イスタンブール条約）は、2011年5月11日に署名のために開放され、ストーキングに対処する最も包括的な国際法的枠組みを提供する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。Volodina v. Russia (No. 2)(2021年)はサイバーストーキングから女性を保護しなかった国の責任を認めた。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。Volodina v. Russia (No. 2)(2021年)はサイバーストーキングから女性を保護しなかった国の責任を認めた。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第34条――ストーキング：** 「締約国は、他者に対して向けられた脅迫的行為に反復的に従事し、当該他者にその安全について恐怖を抱かせる意図的な行為が犯罪化されることを確保するために必要な立法その他の措置を講じなければならない。」同条約は締約国に対し、一般的な嫌がらせや脅迫の法令にのみ依拠するのではなく、ストーキングを特定の刑事犯罪として定めることを義務付けている。
 

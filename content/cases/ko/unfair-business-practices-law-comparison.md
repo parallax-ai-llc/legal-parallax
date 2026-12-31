@@ -4,7 +4,8 @@ name: "불공정 거래 행위: 다국가 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["계약법", "소비자 보호", "경쟁법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Apex_Building%2C_headquarters_of_the_Federal_Trade_Commission%2C_on_Constitution_Avenue_and_7th_Streets_in_Washington%2C_D.C.jpg/1280px-The_Apex_Building%2C_headquarters_of_the_Federal_Trade_Commission%2C_on_Constitution_Avenue_and_7th_Streets_in_Washington%2C_D.C.jpg"
+imageCredit: "Harrison Keely, <a href=\"https://commons.wikimedia.org/wiki/File:The_Apex_Building,_headquarters_of_the_Federal_Trade_Commission,_on_Constitution_Avenue_and_7th_Streets_in_Washington,_D.C.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Unfair_business_practices"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ lastUpdated: "2026-03-11"
 ### KFTC 집행
 
 공정거래위원회는 직권 또는 신고에 의해 불공정 거래 행위를 조사하고, 불공정 관행의 중지 및 시정 조치의 공표를 요구하는 시정 명령을 발하며, 위반에 대해 관련 매출의 최대 10%에 달하는 과징금(과징금)을 부과하고, 형사 기소를 위해 사건을 의뢰할 수 있는 권한을 보유한다. 2024년에 KFTC는 모든 경쟁 및 공정거래 집행 조치에 걸쳐 약 1조 2천억 원(약 9억 달러)의 총 과징금을 부과하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="정부세종청사의 공정거래위원회." loading="lazy" />
+<figcaption>정부세종청사의 공정거래위원회.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 표시·광고의 공정화에 관한 법률
 
@@ -134,6 +140,11 @@ Lanham Act(15 U.S.C. Section 1125(a))는 허위 광고 및 불공정 경쟁에 �
 ### CJEU 판례
 
 **Canal Digital Danmark A/S (Case C-611/14, 2016):** 법원은 지침에 따른 "구매 초대"의 정의와 상품의 특성 및 가격을 제시하는 상업적 통신에서 공개되어야 하는 정보를 명확히 하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Court_of_Justice_of_the_European_Union_Luxembourg_05.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_05.jpg" alt="룩셈부르크의 유럽사법재판소(CJEU). 불공정상업관행지침의 해석을 판례로 정해 왔다." loading="lazy" />
+<figcaption>룩셈부르크의 유럽사법재판소(CJEU). 불공정상업관행지침의 해석을 판례로 정해 왔다.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Verband Sozialer Wettbewerb eV v. TofuTown.com GmbH (Case C-422/16, 2017):** 주로 식품 표시 사건이지만, 법원은 상품의 성질에 관하여 소비자를 오인하게 하는 제품 명칭에 불공정 상업관행 원칙을 적용하였다.
 

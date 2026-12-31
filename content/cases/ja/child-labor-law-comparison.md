@@ -4,7 +4,8 @@ name: "児童労働：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["労働法", "児童の権利", "国際人権"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/ILO_Geneva_%28cropped_to_16by9%29.JPG/1280px-ILO_Geneva_%28cropped_to_16by9%29.JPG"
+imageCredit: "BiiJii, <a href=\"https://commons.wikimedia.org/wiki/File:ILO_Geneva_(cropped_to_16by9).JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_labour"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国における児童労働規制は、勤労基準法（근로기준법）第5章によって規律され、未成年者に禁止される危険職種を指定する勤労基準法施行令によって補完される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG/1280px-Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG" alt="政府世宗庁舎の雇用労働部" loading="lazy" />
+<figcaption>雇用労働部は、勤労基準法に定める最低就業年齢、就職認許証、年少者の労働時間に関する規定を執行している。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Employment_%26_Labor_(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 年齢要件と就労許可
 
@@ -62,6 +68,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 米国における児童労働は、1938年の公正労働基準法（FLSA）に基づいて規制され、州法による追加的保護が提供される。FLSAは農業雇用と非農業雇用に異なる基準を適用しており、農業の児童労働者に対する保護に重大な格差を生み出している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_5.jpg/1280px-Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_5.jpg" alt="ワシントンD.C.の米国労働省本部フランシス・パーキンス・ビル" loading="lazy" />
+<figcaption>労働省賃金・労働時間部は、1938年公正労働基準法（FLSA）の児童労働規定を執行している。<span class="credit">US Department of Labor, <a href="https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington,_D.C._-_5.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 非農業雇用
 
@@ -114,6 +125,11 @@ DOLの賃金時間局は、児童労働違反の劇的な増加を記録した�
 
 ドイツの年少者労働保護法（JArbSchG）は1976年4月12日に制定され、若年労働者に包括的な保護を提供している。JArbSchGは、児童（Kinder、15歳未満またはまだ義務教育中の者）と青少年（Jugendliche、義務教育を修了した15歳～17歳）を区別する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="連邦議会が置かれるベルリンの帝国議会議事堂" loading="lazy" />
+<figcaption>年少者労働保護法（Jugendarbeitsschutzgesetz）は1976年に連邦議会で制定され、現在も児童・青少年の労働を規律している。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 児童（15歳未満）に対する禁止と例外
 
 **一般的禁止（JArbSchG第5条(1)）：** 児童の雇用は禁止される。
@@ -152,6 +168,11 @@ DOLの賃金時間局は、児童労働違反の劇的な増加を記録した�
 ### EU指令94/33/EC
 
 1994年6月22日に採択された指令94/33/ECは、EU全体の若年者の労働保護に関する最低基準を確立する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="ストラスブールの欧州議会議場" loading="lazy" />
+<figcaption>若年労働者の保護に関する指令94/33/EC は、すべての EU 加盟国が国内法化すべき最低基準を定めている。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **最低年齢（第4条）：** 加盟国は児童（15歳未満または義務教育年齢）の雇用を禁止しなければならない。軽作業は13歳から許可され得る（厳格な条件の下で文化的、芸術的、スポーツ、または広告活動については12歳から）。
 

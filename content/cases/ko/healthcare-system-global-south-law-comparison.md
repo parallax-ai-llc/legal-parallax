@@ -4,7 +4,8 @@ name: "의료 시스템: 글로벌 사우스 법률 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "보건법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg"
+imageCredit: "Stefan Schäfer, Lich, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Universal_health_care"
 lastUpdated: "2026-03-17"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-17"
 
 2016년 국무원은 "도시 및 농촌 주민 기본의료보험 제도 통합에 관한 의견"(国发[2016]3号)을 발표하여 NRCMS와 URBMI를 도시농촌 주민 기본의료보험(URRBMI)으로 통합하도록 지시했다. 2019년까지 대부분 완료된 이 통합은 도시-농촌 보장 격차를 해소하고 급여를 표준화했다. 2023년 URRBMI에 대한 1인당 정부 보조금은 640위안에 달했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/OPD_Hall%2CXianyue_Hospital.jpg/1280px-OPD_Hall%2CXianyue_Hospital.jpg" alt="중국 샤먼 셴웨 병원의 외래 진료 홀." loading="lazy" />
+<figcaption>중국 샤먼 셴웨 병원의 외래 진료 홀.<span class="credit">HualinXMN, <a href="https://commons.wikimedia.org/wiki/File:OPD_Hall,Xianyue_Hospital.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 국가의료보장국(NHSA)
 
 2018년 국무원 기구 개혁으로 국무원 직속 부(副)장관급 기관인 국가의료보장국(国家医疗保障局)이 신설되었다. NHSA는 이전에 인적자원사회보장부, 국가위생건강위원회, 국가발전개혁위원회, 민정부에 분산되어 있던 기능을 통합했다. NHSA는 BMI 기금을 관리하고, 의약품 가격을 협상하며(중앙 집중식 대량 조달을 통해 극적인 가격 인하 달성), 국가 의약품 급여목록(NRDL)을 관리하고, 저소득층을 위한 의료구조 프로그램을 감독한다.
@@ -70,6 +76,11 @@ lastUpdated: "2026-03-17"
 - **Consumer Education and Research Centre v. Union of India (1995 AIR SC 922):** 법원은 건강 및 의료에 대한 권리가 DPSP 제39조(e), 제41조, 제43조와 함께 읽은 제21조에 따른 기본권이라고 판결했다.
 
 - **Mohd. Ahmed (Minor) v. Union of India (2014 (3) SCALE 651):** 특히 아동에 대해 모든 시민에게 의료 시설을 제공할 국가의 의무를 재확인했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/AIIMS_central_lawn.jpg" alt="인도를 대표하는 공립 병원인 뉴델리 전인도의학연구소(AIIMS)." loading="lazy" />
+<figcaption>인도를 대표하는 공립 병원인 뉴델리 전인도의학연구소(AIIMS).<span class="credit">Dr.saptarshi, <a href="https://commons.wikimedia.org/wiki/File:AIIMS_central_lawn.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 아유슈만 바랏 프라단 만트리 잔 아로기야 요자나(AB-PMJAY)
 
@@ -107,6 +118,11 @@ S.P. Gupta v. Union of India (1981 Supp SCC 87)에서 원고적격 규칙의 완
 
 - **Madala Mapasa Mankayi v. AngloGold Ashanti Ltd (2011 (3) SA 237 (CC)):** 법원은 광부들의 고용주에 대한 규폐증 청구를 허용하여, 대규모 집단소송(2018년 약 50억 랜드 규모의 치아미소 신탁 합의)의 길을 열었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Constitutional_Court%2C_Constitution_Hill%2C_Johannesburg10.jpg" alt="Treatment Action Campaign(2002) 사건에서 국가에 HIV 치료제 제공을 명한 남아프리카공화국 헌법재판소 내부." loading="lazy" />
+<figcaption>Treatment Action Campaign(2002) 사건에서 국가에 HIV 치료제 제공을 명한 남아프리카공화국 헌법재판소 내부.<span class="credit">Olaniyan Olushola, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court,_Constitution_Hill,_Johannesburg10.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 남아프리카공화국 국민건강보험법 (2024)
 
 시릴 라마포사 대통령은 2024년 5월 15일에 국민건강보험법(2024년 법률 제20호)에 서명하여, 단일 지불자, 단일 구매자 보편적 의료 시스템의 법적 체계를 확립했다. 주요 조항은 다음과 같다:
@@ -137,6 +153,11 @@ S.P. Gupta v. Union of India (1981 Supp SCC 87)에서 원고적격 규칙의 완
 
 제197-200조는 보편성(universalidade), 포괄성(integralidade), 형평성(equidade)의 세 가지 원칙을 중심으로 조직된 통합보건시스템(Sistema Unico de Saude, SUS)을 확립한다. 기본보건법(Lei No. 8.080, 1990년 9월 19일)과 사회참여법(Lei No. 8.142, 1990년 12월 28일)은 세 단계(연방, 주, 시)의 분권적 관리, 보건위원회(conselhos de saude)를 통한 사회 참여, 사회보장 예산을 통한 재원 조달을 확립하여 헌법적 체계를 구체화한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Hospital_das_Cl%C3%ADnicas_%2828728717957%29.jpg/1280px-Hospital_das_Cl%C3%ADnicas_%2828728717957%29.jpg" alt="SUS 체계의 대표적 공립 교육병원인 상파울루 클리니카스 병원." loading="lazy" />
+<figcaption>SUS 체계의 대표적 공립 교육병원인 상파울루 클리니카스 병원.<span class="credit">Governo do Estado de São Paulo, <a href="https://commons.wikimedia.org/wiki/File:Hospital_das_Cl%C3%ADnicas_(28728717957).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 의료의 사법화 (Judicializacao da Saude)
 
 브라질은 세계에서 가장 광범위한 건강권의 사법화를 경험했다. 브라질 법원은 매년 수십만 건의 건강 관련 소송을 접수하며, 개인 소송인들이 SUS 프로토콜에 포함되지 않은 특정 의약품, 치료, 시술을 국가에 제공하도록 강제하는 사법 명령(tutela antecipada)을 구한다. 연방대법원(Supremo Tribunal Federal, STF)은 여러 획기적 판결에서 이 현상을 다루었다:
@@ -163,6 +184,11 @@ S.P. Gupta v. Union of India (1981 Supp SCC 87)에서 원고적격 규칙의 완
 
 JKN은 세 가지 가입자 범주를 통해 운영된다: (1) 보험료 지원 수혜자(Penerima Bantuan Iuran, PBI) -- 정부가 보험료를 부담하는 자(2024년 기준 약 9,680만 빈곤 및 차상위 계층 포괄); (2) 임금 근로자(Pekerja Penerima Upah, PPU) -- 고용주와 피용자가 보험료를 분담하는 자; (3) 비임금 근로자(Pekerja Bukan Penerima Upah, PBPU) -- 자영업자가 자체 보험료를 납부하는 자.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Bpjs_kesehatan_office_soreang.jpg/1280px-Bpjs_kesehatan_office_soreang.jpg" alt="인도네시아 JKN을 운영하는 BPJS 크세하탄의 서자바 소레앙 사무소." loading="lazy" />
+<figcaption>인도네시아 JKN을 운영하는 BPJS 크세하탄의 서자바 소레앙 사무소.<span class="credit">Ilham jayakesuma, <a href="https://commons.wikimedia.org/wiki/File:Bpjs_kesehatan_office_soreang.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 인도네시아 헌법재판소 심사
 
 인도네시아 헌법재판소(Mahkamah Konstitusi, MK)는 JKN 정책 형성에 중요한 역할을 수행해 왔다. MK 결정 제7/PUU-XVIII/2020호에서, MK는 대부분의 가입자 범주에 대해 JKN 보험료를 100% 인상한 2019년 대통령령 제75호의 합헌성을 심사했다. 정부의 보험료 조정 권한을 지지하면서도, MK는 보험료 인상 과정이 투명성, 참여, 책임의 원칙을 준수해야 한다고 판결하고, 빈곤층에게 불균형적 부담을 지우는 PBI 가입자에 대한 보험료 인상을 위헌으로 판결했다.
@@ -185,6 +211,11 @@ BPJS Kesehatan은 출범 이래 만성적 적자에 직면했으며, 2019년까�
 1995년 공화국법 제7875호(국민건강보험법)에 따라 설립된 필헬스(필리핀건강보험공사)가 시행 기관으로 기능한다. 보편적 건강보장법은 보험료율을 월 소득의 2.75%에서 2025년까지 목표치 5%로 인상하고(제10조), 빈곤 가입자에 대한 보험료 보조금은 담배 및 주류에 대한 죄악세(공화국법 제10351호, 2012년 죄악세 개혁법 및 공화국법 제11346호, 2019년 개정)로 재원을 조달한다.
 
 필리핀 대법원은 생명 및 안전에 대한 위협에 대한 보호영장(Writ of Amparo, A.M. No. 07-9-12-SC, 2007)과 환경 건강을 위한 자연영장(Writ of Kalikasan, A.M. No. 09-6-8-SC, 2010)을 포함한 여러 메커니즘을 통해 건강권을 다루어 왔다. Pharmaceutical and Health Care Association of the Philippines v. Duque (2007, G.R. No. 173034)에서 대법원은 모유 대체품 국제마케팅규약을 이행하는 행정명령 제51호의 유효성을 확인하여, 건강 관련 상업 행위를 규제할 국가 권한을 재확인했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/PhilHealth_branch_at_Parkmall_%282026-01-05%29.jpg/1280px-PhilHealth_branch_at_Parkmall_%282026-01-05%29.jpg" alt="세부 만다우에시의 필헬스 지점." loading="lazy" />
+<figcaption>세부 만다우에시의 필헬스 지점.<span class="credit">Wide Awake!, <a href="https://commons.wikimedia.org/wiki/File:PhilHealth_branch_at_Parkmall_(2026-01-05).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

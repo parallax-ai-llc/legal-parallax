@@ -4,7 +4,8 @@ name: "マネーロンダリング防止コンプライアンス：各法域間�
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["銀行法", "刑法", "金融規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/United_States_Treasury_building_2023.jpg/1280px-United_States_Treasury_building_2023.jpg"
+imageCredit: "Wisneyykarin, <a href=\"https://commons.wikimedia.org/wiki/File:United_States_Treasury_building_2023.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Money_laundering"
 lastUpdated: "2026-03-11"
@@ -96,7 +97,17 @@ lastUpdated: "2026-03-11"
 
 ドイツのAML義務は主としてGwGに法典化されており、2017年に第4次EU AML指令を、2020年に第5次指令を国内法化するために全面改正された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg/1280px-Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg" alt="ミュンヘン近郊アシュハイムの旧ワイヤーカード本社。2020年の同社破綻はドイツの金融監督の欠陥を露呈させた。" loading="lazy" />
+<figcaption>ミュンヘン近郊アシュハイムの旧ワイヤーカード本社。2020年の同社破綻はドイツの金融監督の欠陥を露呈させた。<span class="credit">Leo Molatore, <a href="https://commons.wikimedia.org/wiki/File:Wirecard_headquarters%2C_Aschheim_(49556187461).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **StGB § 261（Geldwäsche）：** 2021年の改正（2021年3月施行）により前提犯罪のカタログ要件を廃止し、すべての刑事犯罪が潜在的な前提犯罪となる全犯罪アプローチ（Allkriminalitätsansatz）に根本的に拡大された。加重の場合の最高刑：懲役10年。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Bafin_Frankfurt.jpg/1280px-Bafin_Frankfurt.jpg" alt="フランクフルト・アム・マインのドイツ連邦金融監督庁（BaFin）。" loading="lazy" />
+<figcaption>フランクフルト・アム・マインのドイツ連邦金融監督庁（BaFin）。<span class="credit">Asdrubal, <a href="https://commons.wikimedia.org/wiki/File:Bafin_Frankfurt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 透明性登録
 
@@ -109,6 +120,11 @@ lastUpdated: "2026-03-11"
 EUの変革的2024年AMLパッケージは指令ベースの調和から直接適用される規則および集中監督へのパラダイムシフトを代表している：
 
 **規則(EU) 2024/1624（AMLR）：** すべての加盟国で直接適用される単一ルールブック。主要規定：EU全域の現金支払い上限1万ユーロ（第59条）、調和されたCDD規則、CASPの包括的カバー。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧州委員会本部が置かれるブリュッセルのベルレモン・ビル。" loading="lazy" />
+<figcaption>欧州委員会本部が置かれるブリュッセルのベルレモン・ビル。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **規則(EU) 2024/1620（AMLA）：** フランクフルトに本部を置くAMLAを設立。AMLAは最もリスクの高い越境義務主体を直接監督し（当初最大40の選定主体）、各国FIUを調整・監督し、規制技術基準を策定し、AML/CFTの中央データベースを維持する。
 

@@ -4,7 +4,8 @@ name: "Deforestation Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Environmental Law", "Forest Conservation", "Land Use Regulation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/DeforestationinBrazil2.jpg"
+imageCredit: "NASA LANCE FIRMS, <a href=\"https://commons.wikimedia.org/wiki/File:DeforestationinBrazil2.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deforestation"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ South Korea's reforestation represents one of the most remarkable environmental 
 
 Today, South Korea's forest cover stands at approximately 63 percent of national territory (about 6.3 million hectares), a dramatic recovery that has been studied globally as a model for developing countries.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Korean_red_pine_forest_in_Hadong.JPG/1280px-Korean_red_pine_forest_in_Hadong.JPG" alt="A Korean red pine forest in Hadong; South Korea reforested its denuded hills after the 1960s" loading="lazy" />
+<figcaption>A Korean red pine forest in Hadong; South Korea reforested its denuded hills after the 1960s<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korean_red_pine_forest_in_Hadong.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Forest Conversion Regulation
 
 The Mountainous Districts Management Act (산지관리법) requires permission (산지전용허가) for any conversion of forest land to other uses. The permit system categorizes forests into:
@@ -71,6 +77,11 @@ The NFMA governs the management of 193 million acres of national forests and gra
 - Mandates sustained yield management and consideration of biodiversity
 - Requires restocking of harvested areas within five years
 - Establishes public participation in forest planning
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Stott_Logging_-_Kisatchie_National_Forest_-_006_%2851718070198%29.jpg/1280px-Stott_Logging_-_Kisatchie_National_Forest_-_006_%2851718070198%29.jpg" alt="Timber harvesting in Kisatchie National Forest, Louisiana, managed under the National Forest Management Act" loading="lazy" />
+<figcaption>Timber harvesting in Kisatchie National Forest, Louisiana, managed under the National Forest Management Act<span class="credit">US Forest Service - Southern Region, <a href="https://commons.wikimedia.org/wiki/File:Stott_Logging_-_Kisatchie_National_Forest_-_006_(51718070198).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Lacey Act (Amended 2008)
 
@@ -109,6 +120,11 @@ Germany's domestic forest regulation is governed by the Bundeswaldgesetz (BWaldG
 
 **Certification:** Approximately 75 percent of German forests are certified under PEFC (Programme for the Endorsement of Forest Certification) or FSC (Forest Stewardship Council) standards.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Lothar_Path_-_Black_Forest_National_Park_06.jpg/1280px-Lothar_Path_-_Black_Forest_National_Park_06.jpg" alt="Forest regrowth on the Lothar Path in the Black Forest National Park, Germany" loading="lazy" />
+<figcaption>Forest regrowth on the Lothar Path in the Black Forest National Park, Germany<span class="credit">H. Zell, <a href="https://commons.wikimedia.org/wiki/File:Lothar_Path_-_Black_Forest_National_Park_06.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### EUDR Implementation in Germany
 
 Germany is implementing the EU Deforestation Regulation through the designated competent authority (Bundesanstalt für Landwirtschaft und Ernährung, BLE) and adaptation of existing due diligence infrastructure from the predecessor EU Timber Regulation. German companies placing relevant commodities on the market must conduct due diligence including:
@@ -144,6 +160,11 @@ Adopted on May 31, 2023, the EUDR is the world's most ambitious supply chain def
 - December 30, 2024: Application date for large operators (delayed to December 30, 2025 following implementation challenges)
 - June 30, 2025: Application for SMEs (delayed to June 30, 2026)
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d2/Oil_palm_plantation_in_Cigudeg-02.jpg" alt="An oil palm plantation in West Java; palm oil is one of the seven commodities covered by the EU Deforestation Regulation" loading="lazy" />
+<figcaption>An oil palm plantation in West Java; palm oil is one of the seven commodities covered by the EU Deforestation Regulation<span class="credit">Achmad Rabin Taim from Jakarta, Indonesia, <a href="https://commons.wikimedia.org/wiki/File:Oil_palm_plantation_in_Cigudeg-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### EU Timber Regulation (EUTR, Regulation 995/2010)
 
 The EUDR's predecessor, the EUTR, prohibited the placing of illegally harvested timber on the EU market and required operators to exercise due diligence. The EUTR was replaced by the EUDR, which significantly expanded scope, strengthened requirements, and added the deforestation-free criterion.
@@ -175,6 +196,11 @@ South Korea's government-led mass reforestation campaign provides a unique model
 ### Climate-Forest Nexus
 
 All jurisdictions increasingly frame forest policy in climate terms. The EU's LULUCF regulation makes forest carbon accounting legally binding. Germany's Waldklimafonds addresses climate adaptation for forests. South Korea positions forests as climate mitigation tools in its NDC. The U.S. IRA includes forest-related climate provisions but no binding forest carbon requirements.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Amazon_rainforest_%28Satellite_picture%29.jpg/1280px-Amazon_rainforest_%28Satellite_picture%29.jpg" alt="Satellite image of the Amazon rainforest" loading="lazy" />
+<figcaption>Satellite image of the Amazon rainforest<span class="credit">Alexander Gerst, <a href="https://commons.wikimedia.org/wiki/File:Amazon_rainforest_(Satellite_picture).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### Enforcement Challenges
 

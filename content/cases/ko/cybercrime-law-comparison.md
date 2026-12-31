@@ -4,7 +4,8 @@ name: "사이버범죄: 다국적 비교"
 date: "2025-03-01"
 nationality: "글로벌"
 occupation: ["법률 분석", "형법", "기술법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Telegram_app_icon_on_smartphone_screen_%28perspective_render%29_%2849896396508%29.jpg/1280px-Telegram_app_icon_on_smartphone_screen_%28perspective_render%29_%2849896396508%29.jpg"
+imageCredit: "Yuri Samoilov, <a href=\"https://commons.wikimedia.org/wiki/File:Telegram_app_icon_on_smartphone_screen_(perspective_render)_(49896396508).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cybercrime"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 딥페이크 및 AI 관련 범죄
 
 한국은 딥페이크 범죄에 대해 적극적인 입장을 취해 왔다. 2024년 9월 국회는 AI 생성 딥페이크 음란물을 구체적으로 규율하기 위해 성폭력범죄의 처벌 등에 관한 특례법을 개정하였다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="서울 여의도의 국회의사당" loading="lazy" />
+<figcaption>국회는 2024년 9월 성폭력범죄 특례법을 개정하여 AI로 생성된 딥페이크 성적 영상물을 처벌 대상으로 삼았다.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - 딥페이크 성적 콘텐츠의 **제작 또는 유포:** 최대 7년 징역.
 - 해당 콘텐츠의 **소지 또는 시청:** 최대 3년 징역 또는 3,000만원(약 22,600달러) 이하의 벌금.
@@ -90,6 +96,11 @@ CFAA에 따른 벌금은 건당 최대 250,000달러 또는 범죄로 인한 이
 
 **United States v. Van Buren (2021):** 연방대법원은 6대 3의 결정으로 CFAA의 "승인된 접근 초과" 조항이 접근이 허용되지 않는 컴퓨터 영역의 정보에 접근한 자에게만 적용되며, 접근 권한이 있는 정보를 남용한 자에게는 적용되지 않는다고 판시하였다. 이 결정은 CFAA의 범위를 좁히고 오래된 순회법원 간 의견 대립을 해소하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>미국 연방대법원은 Van Buren 사건(2021)에서 6대 3으로 CFAA의 '권한 초과 접근' 조항의 범위를 좁혔다.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **콜로니얼 파이프라인 랜섬웨어 공격(2021년):** 다크사이드 랜섬웨어 그룹이 미국 동부 최대 연료 파이프라인인 콜로니얼 파이프라인을 공격하여 6일간의 가동 중단과 광범위한 연료 부족을 야기하였다. 콜로니얼은 비트코인으로 440만 달러의 몸값을 지불하였고, 법무부는 이후 약 230만 달러를 회수하였다. 이 공격은 연방 랜섬웨어 집행 및 정책 발전을 가속화하였다.
 
 **United States v. Astamirov and Vasiliev (LockBit, 2023-2024년):** 연방 당국은 전 세계적으로 가장 활발한 서비스형 랜섬웨어 그룹 중 하나인 LockBit 랜섬웨어 조직을 와해하고 다수의 개인을 기소하였다. 이 작전은 미국, 영국 및 유로폴 간의 조율된 행동을 수반하여 랜섬웨어 퇴치에서 국제 협력의 중요성을 입증하였다.
@@ -132,6 +143,11 @@ CFAA에 따른 벌금은 건당 최대 250,000달러 또는 범죄로 인한 이
 
 **연방의회 해킹(2015년):** 독일 연방의회가 러시아 APT28(Fancy Bear) 그룹에 귀속된 대규모 사이버 공격을 받았다. 공격자들은 국회의원 이메일을 포함하여 약 16기가바이트의 데이터를 유출하였다. 독일은 2020년 GRU 장교 Dmitri Badin에 대해 체포영장을 발부하였으나 체포되지 않았다. 이 사건은 국가후원 사이버 작전의 귀속 및 기소의 어려움을 부각시켰다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="연방의회가 있는 베를린 제국의회 의사당" loading="lazy" />
+<figcaption>러시아 APT28 그룹의 소행으로 지목된 2015년 연방의회 해킹에서 공격자들은 약 16기가바이트의 의회 데이터를 빼돌렸다.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **뒤셀도르프 대학병원 공격(2020년):** 뒤셀도르프 대학병원에 대한 랜섬웨어 공격으로 응급 환자가 우회 이송되었고, 한 환자가 30킬로미터 떨어진 병원으로 이송되던 중 사망하였다. 독일 검찰은 처음에 사이버 공격과 관련된 과실치사 혐의로 수사하였으나, 직접적 인과관계 입증의 어려움으로 수사가 종결되었다. 이 사건은 랜섬웨어로 인한 사망에 대한 형사 책임의 전망을 제기한 전 세계 최초의 사례 중 하나이다.
 
 ## 유럽 체계
@@ -139,6 +155,11 @@ CFAA에 따른 벌금은 건당 최대 250,000달러 또는 범죄로 인한 이
 ### 사이버범죄에 관한 부다페스트 협약(2001년)
 
 2001년 11월 23일 부다페스트에서 서명을 위해 개방되고 2004년 7월 1일 발효된 사이버범죄 협약은 사이버범죄를 다루는 최초이자 가장 널리 채택된 국제 조약이다. 2025년 현재 81개국이 비준하고 추가 2개국이 비준 없이 서명하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="스트라스부르의 유럽평의회 본부 팔레 드 뢰로프" loading="lazy" />
+<figcaption>2001년 11월 23일 서명을 위해 개방된 유럽평의회의 부다페스트 협약은 가장 널리 채택된 사이버범죄 조약이다.<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **실체적 규정:** 이 협약은 당사국에게 다음을 범죄로 규정할 것을 요구한다:
 

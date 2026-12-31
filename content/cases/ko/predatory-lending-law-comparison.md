@@ -4,7 +4,8 @@ name: "약탈적 대출: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["소비자 보호", "금융 규제", "은행법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/CFPB_Consumer_Financial_Protection_Bureau_entrance_Washington_DC_2025-02-10_11-14-45.jpg/1280px-CFPB_Consumer_Financial_Protection_Bureau_entrance_Washington_DC_2025-02-10_11-14-45.jpg"
+imageCredit: "G. Edward Johnson, <a href=\"https://commons.wikimedia.org/wiki/File:CFPB_Consumer_Financial_Protection_Bureau_entrance_Washington_DC_2025-02-10_11-14-45.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Predatory_lending"
 lastUpdated: "2026-03-11"
@@ -124,6 +125,11 @@ lastUpdated: "2026-03-11"
 
 독일의 약탈적 대출 접근법은 민법 법리, 소비자 보호 법률, 은행 감독의 조합에 의존한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="카를스루에의 독일 연방대법원(BGH)." loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH).<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **BGB 제138조 제2항 — Wucher (폭리):**
 "타인의 곤경, 경험 부족, 판단력 결여 또는 현저한 의지 박약을 이용하여, 급부에 대한 반대급부로서 명백히 불균형한 재산적 이익을 자기 또는 제3자에게 약속 받거나 부여받는 법률행위는 무효이다."
 
@@ -143,6 +149,11 @@ EU 지침을 전환한 BGB의 소비자신용 규정은 다음을 제공한다:
 ### BaFin 감독
 
 연방금융감독청(BaFin)은 모든 신용기관과 금융서비스 제공자를 감독한다. 비은행 대출업자가 은행 업무(예금 수취 또는 대출 실행)에 종사하는 경우 신용제도법(KWG)에 따른 인가가 필요하다. 이는 일부 다른 관할권의 경미한 등록 요건과 대비되며, 비규제 대출의 범위를 상당히 제한한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg" alt="독일 연방금융감독청(BaFin)." loading="lazy" />
+<figcaption>독일 연방금융감독청(BaFin).<span class="credit">Thomas Wolf, <a href="https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### 시장 구조와 약탈적 대출 위험
 
@@ -193,6 +204,11 @@ EBA의 대출 모집 및 모니터링 지침(EBA/GL/2020/06)은 다음에 대한
 ### ECHR 판례
 
 **Zolotas v. Greece (사건번호 66610/09, 2013):** 재판소는 은행 대출에 대한 복리 이자를 다루며, 사실상 상환을 불가능하게 만드는 이율의 복리(이자에 대한 이자) 적용은 제1의정서 제1조에 따른 쟁점을 야기한다고 판시하였으나, 해당 사건은 구체적 사실관계에 따라 판결되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ECHR의 일반적 접근법은 회원국이 이자율과 대출 관행의 규제에 넓은 재량의 여지를 가지나, 착취적 대출에 대한 효과적인 보호를 제공하는 규제 체계를 보장해야 한다는 것이다.
 

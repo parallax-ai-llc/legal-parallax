@@ -4,7 +4,8 @@ name: "Easements: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Property Law", "Civil Law", "Real Estate Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Public_footpath_sign.jpg"
+imageCredit: "Norman Rogers, <a href=\"https://commons.wikimedia.org/wiki/File:Public_footpath_sign.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Easement"
 lastUpdated: "2026-03-11"
@@ -96,6 +97,11 @@ Utility easements, typically held as easements in gross by utility companies, ar
 
 German easement law is characterized by the numerus clausus of real rights (Typenzwang) and the requirement of Grundbuch registration for creation and third-party effect.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg/1280px-B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg" alt="An early edition of the German Civil Code (Bürgerliches Gesetzbuch, 1896)." loading="lazy" />
+<figcaption>An early edition of the German Civil Code (Bürgerliches Gesetzbuch, 1896).<span class="credit">unknown graphic artist, <a href="https://commons.wikimedia.org/wiki/File:B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Grunddienstbarkeit (Predial Servitude, Sections 1018-1029 BGB):** Section 1018 provides that land may be burdened in favor of the owner of another parcel in such a way that the owner of the other parcel may use the burdened land in certain ways (affirmative servitude), certain acts may not be performed on the burdened land (restrictive servitude), or the exercise of a right that the owner of the burdened land has against the owner of the other parcel is excluded (negative servitude).
 
 The Grunddienstbarkeit must serve the use of the dominant estate (Section 1019 BGB), ensuring that servitudes cannot be used for purely personal benefits unrelated to the dominant parcel. The servient owner's obligation is primarily one of tolerance (Duldungspflicht) -- they must tolerate the dominant owner's exercise of the servitude -- rather than an obligation to perform affirmative acts.
@@ -123,6 +129,11 @@ German law provides specific mechanisms for utility infrastructure easements. Th
 ### ECHR and Easement Rights
 
 The ECHR has addressed easement-related issues under Article 1 of Protocol No. 1 and Article 8:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Sovtransavto Holding v. Ukraine (Application No. 48553/99, 2002):** While primarily a corporate property case, the Court's principles regarding the state's positive obligation to protect property rights extend to easement rights registered in official records.
 

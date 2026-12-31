@@ -4,7 +4,8 @@ name: "Voting Systems: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Election Law", "Constitutional Law", "Democratic Systems"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Stimmzettel_Bundestagswahl_2021_Wahlkreis_217.jpg/1280px-Stimmzettel_Bundestagswahl_2021_Wahlkreis_217.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Stimmzettel_Bundestagswahl_2021_Wahlkreis_217.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Electoral_system"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ Voting systems -- the methods by which votes are cast, counted, and translated i
 ### Legal Framework
 
 South Korea's electoral system is governed primarily by the Public Official Election Act (공직선거법), the Political Parties Act (정당법), and the Political Funds Act (정치자금법), with constitutional foundations in Articles 41 (National Assembly composition) and 67 (presidential election).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg" alt="National Assembly Building in Yeouido, Seoul" loading="lazy" />
+<figcaption>The National Assembly in Yeouido, Seoul, whose 300 members are elected under a mixed-member system.<span class="credit">Alain Seguin, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **National Assembly Elections:** The National Assembly consists of 300 members, of which 253 are elected from single-member constituencies by first-past-the-post plurality and 46 are elected through proportional representation from closed party lists. The 2020 reform introduced a semi-linked mixed-member proportional system (준연동형 비례대표제), which was designed to allocate a portion of proportional seats in a compensatory manner to correct disproportionality arising from constituency results.
 
@@ -73,6 +79,11 @@ The most significant voting system innovation in the United States is the adopti
 | New York City | 2019 (referendum) | Municipal primary and special elections | Instant-runoff |
 | 50+ cities | Various | Municipal elections | Instant-runoff |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Maine_Ranked_Choice_Ballot.PNG" alt="Sample ranked-choice ballot from Maine" loading="lazy" />
+<figcaption>A Maine ranked-choice ballot, on which voters rank candidates in order of preference.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Maine_Ranked_Choice_Ballot.PNG">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Alaska's Top-Four System:** Alaska's 2020 Ballot Measure 2 introduced a unique combination: an open top-four primary in which all candidates regardless of party appear on a single ballot and the top four advance, followed by a ranked-choice general election. The system produced notable results in 2022 when Democrat Mary Peltola won Alaska's at-large House seat, defeating former governor Sarah Palin.
 
 **Constitutional Challenges:** In Baber v. Dunlap (D. Me. 2018), a federal district court upheld Maine's RCV system against a challenge under Article II of the Constitution, finding that the Constitution does not mandate plurality voting. The First Circuit declined to issue an injunction.
@@ -87,6 +98,11 @@ The National Popular Vote Interstate Compact (NPVIC) is an agreement among state
 
 Germany's mixed-member proportional representation system (personalisierte Verhältniswahl) has been influential worldwide, serving as a model for electoral systems in New Zealand, Scotland, and other jurisdictions.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstag building in Berlin, seat of the Bundestag" loading="lazy" />
+<figcaption>The Reichstag building in Berlin, seat of the Bundestag elected under the Federal Electoral Act.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Federal Election Act (Bundeswahlgesetz, BWahlG):** Each voter casts two votes: a first vote (Erststimme) for a constituency candidate elected by plurality, and a second vote (Zweitstimme) for a party list used to determine proportional representation. The second vote is the primary determinant of each party's total share of Bundestag seats.
 
 **5% Threshold (Sperrklausel):** A party must receive at least 5% of valid second votes nationwide or win at least three constituency seats to qualify for proportional representation allocation. The Federal Constitutional Court has upheld the 5% threshold as constitutionally permissible to prevent parliamentary fragmentation, most recently in BVerfGE 82, 322 (1990).
@@ -94,6 +110,11 @@ Germany's mixed-member proportional representation system (personalisierte Verh�
 ### 2023 Electoral Reform (Wahlrechtsreform)
 
 The 2023 reform, enacted as the Act to Reduce the Size of the Bundestag (Gesetz zur Verkleinerung des Bundestages), represented the most significant change to German electoral law in decades.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="Plenary hall of the Bundestag in the Reichstag building" loading="lazy" />
+<figcaption>The Bundestag plenary hall; the 2023 reform capped the chamber at 630 seats.<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **Problem:** The Bundestag had grown from its notional 598-seat size to 736 seats in 2021 due to overhang mandates (Überhangmandate) -- seats awarded when a party wins more constituency seats than its proportional entitlement -- and compensatory leveling mandates (Ausgleichsmandate) added to restore proportionality for other parties.
 
@@ -108,6 +129,11 @@ The 2023 reform, enacted as the Act to Reduce the Size of the Bundestag (Gesetz 
 ### European Parliament Elections
 
 Germany elects its 96 MEPs through closed-list proportional representation. Following the BVerfG's 2014 ruling (BVerfGE 135, 259) striking down a 3% threshold for European Parliament elections as unconstitutional, Germany had no threshold for EP elections until the EU's 2018 amendment to the Direct Elections Act mandated a minimum threshold of between 2% and 5% for member states electing more than 35 MEPs. Germany subsequently enacted a 2% threshold for EP elections.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Hemicycle of the European Parliament in Strasbourg" loading="lazy" />
+<figcaption>The European Parliament in Strasbourg; Germany elects its 96 members by closed-list proportional representation.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## ECHR / EU
 

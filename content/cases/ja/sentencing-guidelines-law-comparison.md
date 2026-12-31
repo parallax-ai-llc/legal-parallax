@@ -4,7 +4,8 @@ name: "量刑ガイドライン：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑事手続", "司法行政", "刑罰学"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Thurgood_Marshall_Federal_Judiciary_Building_photo_Don_Ramey_Logan.jpg/1280px-Thurgood_Marshall_Federal_Judiciary_Building_photo_Don_Ramey_Logan.jpg"
+imageCredit: "Don Ramey Logan, <a href=\"https://commons.wikimedia.org/wiki/File:Thurgood_Marshall_Federal_Judiciary_Building_photo_Don_Ramey_Logan.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sentencing_guidelines"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の量刑ガイドライン制度は、2007年の法院組織法（법원조직법）の改正により大法院傘下の諮問機関として量刑委員会（양형위원회）を創設することで確立された。委員会は2009年に最初のガイドラインを発行し、当初は殺人（살인）、贈収賄（뇌물）、および性犯罪（성범죄）を対象とした。制度は詐欺（사기）、横領（횡령）、薬物犯罪（마약）、家庭内暴力（가정폭력）、および死傷を伴う交通事故（교통사고）を含む40を超える犯罪カテゴリーに段階的に拡大されてきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草洞の韓国大法院。2007年に大法院に設置された量刑委員会が量刑基準を定める。" loading="lazy" />
+<figcaption>ソウル瑞草洞の韓国大法院。2007年に大法院に設置された量刑委員会が量刑基準を定める。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### ガイドラインの構造
 
@@ -76,6 +82,11 @@ lastUpdated: "2026-03-11"
 
 連邦量刑ガイドライン制度は、1984年の量刑改革法（28 U.S.C. Sections 991-998）により確立され、司法部門内の独立機関として米国量刑委員会が創設された。委員会は1987年11月1日に発効した連邦量刑ガイドラインマニュアル（USSG）を公布した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="ワシントンD.C.の米国連邦最高裁判所。United States v. Booker(2005年)は連邦量刑ガイドラインを勧告的なものとした。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。United States v. Booker(2005年)は連邦量刑ガイドラインを勧告的なものとした。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Booker以前の義務的制度（1987-2005年）：** ガイドラインは義務的であり、裁判官はUSSG第5K条に基づく逸脱の特定の根拠がない限り、算出された範囲内で量刑することが求められた。逸脱には書面の正当化が必要であり、上訴審査の対象であった。
 
 **Booker以後の勧告的制度（2005年-現在）：** 最高裁判所のUnited States v. Booker, 543 U.S. 220 (2005)における判決は、裁判官が陪審の認定のみが支持する最大刑を超える量刑を増加させる事実を認定することを義務づけていたため、ガイドラインの義務的適用が修正第6条の陪審裁判を受ける権利に違反すると判示した。救済的意見は義務的規定を分離し、ガイドラインを勧告的なものとした。裁判官は依然としてガイドラインの範囲を算出し、18 U.S.C. Section 3553(a)に規定される要素とともにこれを考慮しなければならない。
@@ -117,6 +128,11 @@ First Step Act（Pub. L. 115-391）は、Booker以来最も重要な連邦量刑
 
 ドイツは委員会ベースの量刑ガイドライン制度を採用していない。代わりに、量刑は刑法典（StGB）、特に第46条から第50条に確立された原則に基づく枠組みを通じて機能し、連邦通常裁判所（Bundesgerichtshof, BGH）の上訴判例によって導かれる相当な司法裁量がある。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所(BGH)。ドイツの量刑は刑法第46条に基づく裁判官の裁量に依拠し、同裁判所が審査する。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所(BGH)。ドイツの量刑は刑法第46条に基づく裁判官の裁量に依拠し、同裁判所が審査する。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **StGB第46条――量刑の原則（Grundsätze der Strafzumessung）：**
 
 第46条(1)は、「犯罪者の責任が量刑の基礎である」（Die Schuld des Täters ist Grundlage für die Zumessung der Strafe）と規定する。量刑はまた、刑が犯罪者の将来の社会生活に及ぼすと予想される効果（積極的特別予防）も考慮しなければならない。
@@ -152,6 +168,11 @@ BGHは、支配的な量刑方法論としてSpielraumtheorie（遊び場理論�
 ### ECHR第7条――法律なくして処罰なし
 
 第7条(1)は規定する：「何人も、行為の時に国内法または国際法により犯罪を構成しなかった作為または不作為により有罪とされてはならない。また、犯罪が行われた時に適用可能であったものよりも重い刑罰が科されてはならない。」
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧州人権裁判所の法廷。Vinter v. UK(2013年)は終身刑にも見直しの可能性が必要であるとした。" loading="lazy" />
+<figcaption>欧州人権裁判所の法廷。Vinter v. UK(2013年)は終身刑にも見直しの可能性が必要であるとした。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ECHRは第7条を刑事罰の十分な予見可能性を要求するものと解釈してきた。Kafkaris v. Cyprus (2008)において、大法廷は恩赦政策の変更に伴う終身刑の科刑は第7条に違反しないと判示したが、量刑に関する法律は十分に明確で予見可能でなければならないと強調した。
 

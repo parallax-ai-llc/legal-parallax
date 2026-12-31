@@ -4,7 +4,8 @@ name: "掠夺性贷款：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["消费者保护", "金融监管", "银行法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/CFPB_Consumer_Financial_Protection_Bureau_entrance_Washington_DC_2025-02-10_11-14-45.jpg/1280px-CFPB_Consumer_Financial_Protection_Bureau_entrance_Washington_DC_2025-02-10_11-14-45.jpg"
+imageCredit: "G. Edward Johnson, <a href=\"https://commons.wikimedia.org/wiki/File:CFPB_Consumer_Financial_Protection_Bureau_entrance_Washington_DC_2025-02-10_11-14-45.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Predatory_lending"
 lastUpdated: "2026-03-11"
@@ -124,6 +125,11 @@ lastUpdated: "2026-03-11"
 
 德国应对掠夺性贷款依赖民法理论、消费者保护法规和银行监管的结合。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="位于卡尔斯鲁厄的德国联邦最高法院(BGH)。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院(BGH)。<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **《民法典》第138(2)条——Wucher（高利贷）：**
 "一人利用他人的困境、缺乏经验、判断力不足或意志力严重薄弱，使自己或第三人在交换给付中被承诺或授予与给付明显不成比例的金钱利益的法律行为无效。"
 
@@ -143,6 +149,11 @@ lastUpdated: "2026-03-11"
 ### BaFin监管
 
 联邦金融监管局(BaFin)监管所有信贷机构和金融服务提供商。非银行贷款机构如从事银行业务（吸收存款或发放贷款）须依据《信贷机构法》(KWG)获得授权。这与某些其他法域较宽松的登记要求形成对比，并显著限制了不受监管的贷款活动范围。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg" alt="德国联邦金融监管局(BaFin)。" loading="lazy" />
+<figcaption>德国联邦金融监管局(BaFin)。<span class="credit">Thomas Wolf, <a href="https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### 市场结构与掠夺性贷款风险
 
@@ -193,6 +204,11 @@ EBA《贷款发放和监控指南》(EBA/GL/2020/06)建立了以下详细标准�
 ### 欧洲人权法院判例
 
 **Zolotas v. Greece（申诉号66610/09，2013）：** 法院处理了银行贷款的复利问题，裁定以使偿还实际不可能的利率适用复利(anatocism)引发了《第一号议定书》第1条下的问题，但该案是基于具体事实作出裁决的。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 欧洲人权法院的一般立场是，国家在规制利率和贷款行为方面享有较大的裁量余地，但须确保监管框架为防范剥削性贷款提供有效保护。
 

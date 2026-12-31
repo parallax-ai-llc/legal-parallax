@@ -4,7 +4,8 @@ name: "Abortion: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Reproductive Rights", "Constitutional Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Protests_in_front_of_SCOTUS_after_Dobbs_-_2022-06-24.jpg/1280px-Protests_in_front_of_SCOTUS_after_Dobbs_-_2022-06-24.jpg"
+imageCredit: "John Brighenti, <a href=\"https://commons.wikimedia.org/wiki/File:Protests_in_front_of_SCOTUS_after_Dobbs_-_2022-06-24.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abortion_law"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ South Korea's abortion law underwent a fundamental transformation between 2019 a
 - **Article 270 (Abortion by Physician):** A physician, midwife, pharmacist, or similar medical professional who performed an abortion with the woman's consent faced imprisonment of up to two years. Additionally, the medical professional's license could be suspended for up to seven years.
 
 The **Mother and Child Health Act** (모자보건법, 1973) provided narrow exceptions permitting abortion in cases of: (1) hereditary or communicable disease of either parent; (2) rape or incest; (3) serious threat to the mother's health; and (4) pregnancy that would be legally or ethically unjustifiable. In practice, however, these exceptions were interpreted narrowly, and illegal abortions were widespread -- an estimated 169,000 annually according to government data (2011).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="The Constitutional Court of Korea in Jongno-gu, Seoul." loading="lazy" />
+<figcaption>The Constitutional Court of Korea in Jongno-gu, Seoul.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### Constitutional Court Decision (2019)
 
@@ -73,6 +79,11 @@ South Korea's abortion history is intertwined with its population control polici
 ### Legal Framework
 
 The legal landscape of abortion in the United States was fundamentally restructured on **June 24, 2022**, when the Supreme Court issued its decision in **Dobbs v. Jackson Women's Health Organization** (597 U.S. 215). Writing for the 6-3 majority, Justice Samuel Alito held that the Constitution does not confer a right to abortion, overruling both **Roe v. Wade** (410 U.S. 113, 1973) and **Planned Parenthood of Southeastern Pennsylvania v. Casey** (505 U.S. 833, 1992). The decision returned abortion regulation entirely to the political process at the state level.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Protest_against_Supreme_Court_overturning_Roe_v_Wade_%2852048893903%29.jpg/1280px-Protest_against_Supreme_Court_overturning_Roe_v_Wade_%2852048893903%29.jpg" alt="An abortion-rights protest in St. Paul, Minnesota, after the Supreme Court overturned Roe v. Wade in 2022." loading="lazy" />
+<figcaption>An abortion-rights protest in St. Paul, Minnesota, after the Supreme Court overturned Roe v. Wade in 2022.<span class="credit">Fibonacci Blue from Minnesota, USA, <a href="https://commons.wikimedia.org/wiki/File:Protest_against_Supreme_Court_overturning_Roe_v_Wade_(52048893903).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### Pre-Dobbs Framework
 
@@ -120,6 +131,11 @@ Research published in 2025 documented significant consequences of state bans: an
 ### Legal Framework
 
 Germany maintains one of the most distinctive regulatory approaches to abortion in the world: abortion is formally a criminal offense, but is rendered non-punishable under specified conditions. This paradoxical framework -- described as "illegal but not punishable" (rechtswidrig aber straffrei) -- emerges from the interplay of the German Criminal Code (Strafgesetzbuch, StGB) and the Pregnancy Conflict Act (Schwangerschaftskonfliktgesetz, SchKG).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Library and courtroom of the Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe." loading="lazy" />
+<figcaption>Library and courtroom of the Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Section 218 StGB (Abortion):** Paragraph 1 provides that whoever terminates a pregnancy is punishable by imprisonment of up to three years or a fine. In particularly serious cases, the penalty increases to imprisonment of up to five years. The pregnant woman herself faces up to one year imprisonment or a fine.
 
@@ -174,6 +190,11 @@ In November 2024, **328 Bundestag members** supported a cross-party draft bill t
 ### European Convention on Human Rights
 
 The European Court of Human Rights (ECtHR) has addressed abortion through a series of landmark cases but has consistently refrained from recognizing an autonomous right to abortion under the Convention. The Court's approach rests on the doctrine of the **margin of appreciation**, granting member states broad discretion in balancing the rights of the pregnant woman against interests in protecting potential life.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Key ECHR Cases
 

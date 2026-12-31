@@ -4,7 +4,8 @@ name: "양심적 병역거부: 국가 간 법적 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["군사법", "인권법", "헌법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Wehrdienst_Zivildienst.jpg"
+imageCredit: "Stefan Reitzner ( de:User:Xy01 ), <a href=\"https://commons.wikimedia.org/wiki/File:Wehrdienst_Zivildienst.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Conscientious_objector"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ lastUpdated: "2026-03-11"
 ### 헌법재판소 결정(2018)
 
 2018년 6월 28일, 헌법재판소는 결정 2011헌바379 등에서 대체복무 규정의 부재가 위헌이라고 판시했다. 재판소는 국가가 국방에 정당한 이익을 가지지만, 군 복무에 대한 어떠한 대안의 완전한 부정은 헌법 제19조가 보장하는 양심의 자유를 과도하게 침해한다고 판단했다. 재판소는 국회에 2019년 12월 31일까지 대체복무 법률을 제정하도록 명했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="서울 재동의 헌법재판소 청사" loading="lazy" />
+<figcaption>헌법재판소는 2018년 6월 28일 양심적 병역거부자를 위한 대체복무제를 두지 않은 것이 헌법에 위반된다고 결정했다.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 결정의 핵심 요소:
 - 재판소는 진지한 종교적 또는 개인적 확신에 기반한 양심적 병역거부가 양심의 자유의 보호 대상이 되는 행사임을 명시적으로 인정했다
@@ -76,6 +82,11 @@ lastUpdated: "2026-03-11"
 ### 연방대법원의 확대 해석
 
 **United States v. Seeger, 380 U.S. 163 (1965):** 연방대법원은 "종교적 훈련과 신앙"의 법정 정의를 만장일치로 확대하여, 그 기준은 "주어진 신앙이 진지하고 의미 있으며, 그 보유자의 삶에서 면제 자격이 명백한 자의 정통적 신 신앙이 차지하는 것과 동등한 위치를 차지하는지 여부"라고 판시했다. 법원은 "신의 존재에 대한 회의 또는 불신"을 표현했으나 전쟁에 대한 깊은 양심적 가책을 가진 Daniel Seeger에게 양심적 거부자 지위를 부여했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="해 질 녘의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>미국 연방대법원은 United States v. Seeger(1965)와 Welsh v. United States(1970)에서 양심적 병역거부자 지위를 전통적인 종교적 신념 이외로 확대했다.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Welsh v. United States, 398 U.S. 333 (1970):** 법원은 양심적 거부자 자격을 더욱 확대하여, 등록자의 삶에서 종교로 기능하는 깊이 있는 도덕적, 윤리적 또는 종교적 신앙이, 등록자가 자신의 신앙을 "종교적"이라고 특성화하지 않더라도 면제 자격이 된다고 판시했다. 다수의견은 전쟁에 대한 반대가 최고 존재에 대한 신앙에서 유래해야 한다는 요건을 사실상 폐지했다.
 
@@ -128,6 +139,11 @@ lastUpdated: "2026-03-11"
 ### 유럽인권재판소
 
 **Bayatyan v. Armenia(Application No. 23459/03, 대재판부 판결, 2011년 7월 7일):** 종전 판례의 역사적 전환에서, 대재판부는 16대 1의 투표로 진정한 민간 대체복무의 부재 하에 여호와의 증인을 군 복무 거부로 유죄 판결하고 수감한 아르메니아가 협약 제9조(사상, 양심, 종교의 자유)를 위반했다고 판시했다. 법원은 제9조가 양심적 병역거부권을 보장하지 않는다고 판시했던 Autio v. Finland(1991) 등의 결정으로 예시되는 종전 접근을 변경했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>유럽인권재판소는 Bayatyan v. Armenia 판결(2011) 이후 병역에 대한 양심적 거부를 협약 제9조의 보호 대상으로 보고 있다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 핵심 판시:
 - 군 복무에 대한 반대가, 복무 의무와 개인의 양심 또는 깊이 있는 진정한 신앙 사이의 심각하고 극복할 수 없는 갈등에 의해 동기가 부여된 경우, 제9조의 보장을 받을 수 있는 충분한 설득력, 심각성, 일관성, 중요성을 가진 확신에 해당한다

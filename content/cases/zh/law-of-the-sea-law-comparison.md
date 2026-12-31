@@ -4,7 +4,8 @@ name: "海洋法：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["国际法", "海事法", "环境法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/07/Hamburg.IntSeegerichtshof.Elbseite.wmt.jpg"
+imageCredit: "Wmeinhart, <a href=\"https://commons.wikimedia.org/wiki/File:Hamburg.IntSeegerichtshof.Elbseite.wmt.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/United_Nations_Convention_on_the_Law_of_the_Sea"
 lastUpdated: "2026-03-11"
@@ -65,6 +66,11 @@ lastUpdated: "2026-03-11"
 
 **《外大陆架土地法》（OCSLA，43 U.S.C. Section 1331 et seq.）：** 确立联邦对州水域以外的水下土地的管辖权，并管辖外大陆架上的矿产资源开发。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Exxon_Valdez_Cleanup.jpg/1280px-Exxon_Valdez_Cleanup.jpg" alt="1989年“埃克森·瓦尔迪兹”号漏油事故的清理工作,该事故促成了1990年《油污法》" loading="lazy" />
+<figcaption>1989年“埃克森·瓦尔迪兹”号漏油事故的清理工作,该事故促成了1990年《油污法》。<span class="credit">PH2 POCHE, <a href="https://commons.wikimedia.org/wiki/File:Exxon_Valdez_Cleanup.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **《马格努森-史蒂文斯渔业保护和管理法》（16 U.S.C. Section 1801 et seq.）：** 确立美国专属经济区内渔业管理框架，由美国国家海洋和大气管理局（NOAA）通过区域渔业管理委员会管理。
 
 **《1990年石油污染法》（OPA，33 U.S.C. Section 2701 et seq.）：** 在"埃克森·瓦尔迪兹号"泄漏事件后制定，确立石油污染的责任、赔偿和预防要求。
@@ -91,6 +97,11 @@ lastUpdated: "2026-03-11"
 ### 离岸可再生能源
 
 德国已成为离岸风电监管的全球领导者，对海洋法产生重要影响。《海上设施法》（Seeanlagengesetz）和《海上风能法》（Windenergie-auf-See-Gesetz，WindSeeG，2017年）规范德国专属经济区内海上风电场的建设和运营。德国2023年离岸风电战略目标是到2030年实现30吉瓦装机容量、到2045年实现70吉瓦，需要对海洋区域进行大规模空间规划。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Nordsee_One_Offshore_Windpark.jpg/1280px-Nordsee_One_Offshore_Windpark.jpg" alt="位于德国专属经济区的Nordsee One海上风电场" loading="lazy" />
+<figcaption>位于德国专属经济区的Nordsee One海上风电场。<span class="credit">Capmat007, <a href="https://commons.wikimedia.org/wiki/File:Nordsee_One_Offshore_Windpark.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 环境保护
 
@@ -124,6 +135,11 @@ lastUpdated: "2026-03-11"
 ### 菲律宾诉中国案（2016年）
 
 附件七仲裁庭在南海仲裁案（菲律宾诉中国，PCA Case No. 2013-19，2016年7月12日裁决）中作出了海洋法领域最重要的裁决之一。仲裁庭认定，中国在九段线内的历史性权利主张在UNCLOS下没有法律依据，南沙群岛中的某些地物根据第121条第3款不享有专属经济区或大陆架权利，且中国侵犯了菲律宾在其专属经济区内的主权权利。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Peace_Palace_The_Hague.jpg/1280px-Peace_Palace_The_Hague.jpg" alt="审理南海仲裁案的常设仲裁法院所在地——海牙和平宫" loading="lazy" />
+<figcaption>审理南海仲裁案的常设仲裁法院所在地——海牙和平宫。<span class="credit">Iamthestig, <a href="https://commons.wikimedia.org/wiki/File:Peace_Palace_The_Hague.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 欧盟海洋战略框架指令
 

@@ -4,7 +4,8 @@ name: "価格カルテルおよびカルテル規制：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "競争法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg"
+imageCredit: "EmDee, <a href=\"https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Price_fixing"
 lastUpdated: "2026-03-16"
@@ -117,6 +118,11 @@ KFTCは国際的なベストプラクティスをモデルとしたリニエン�
 
 DOJ反トラスト局は反トラスト法の連邦における唯一の刑事執行機関である：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg" alt="ワシントンD.C.の米国司法省庁舎(ロバート・F・ケネディ・ビル)。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国司法省庁舎(ロバート・F・ケネディ・ビル)。<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **調査手段：**
 - 大陪審の召喚状
 - FBI の捜索令状
@@ -158,6 +164,11 @@ DOJの法人リニエンシー政策（1993年）および個人リニエンシ�
 ### 画期的な事件
 
 **United States v. Socony-Vacuum Oil Co., 310 U.S. 150 (1940)：** 最高裁判所は水平的な価格カルテルに対する当然違法の原則を確立し、「州間または外国との通商における商品の価格を引き上げ、引き下げ、固定し、釘付けにし、または安定化させることを目的としかつその効果を有する結合は、当然違法である」と判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所庁舎。" loading="lazy" />
+<figcaption>ワシントンD.C.の合衆国最高裁判所庁舎。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **United States v. AU Optronics Corp., 785 F.3d 459 (9th Cir. 2015)：** 第9巡回区控訴裁判所は、世界的なLCDパネル価格カルテル共謀への参加についてAU Optronicsに対する有罪判決および5億ドルの制裁金を支持した。
 
@@ -241,6 +252,11 @@ DOJの法人リニエンシー政策（1993年）および個人リニエンシ�
 (c) 市場または供給源を分割すること；
 (d) 同等の取引に対し異なる条件を適用し、それにより取引相手を競争上不利な立場に置くこと；
 (e) その性質上または商慣行上当該契約の対象と関係のない付随的義務の受諾を契約締結の条件とすること。」
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="ルクセンブルクの欧州連合司法裁判所。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **目的による制限：** 司法裁判所は、価格カルテル、入札談合、市場分割、および生産制限が目的による制限を構成し、市場分析を必要とせずに有害と推定されると一貫して判示してきた。Expedia Inc. v. Autorité de la concurrence, Case C-226/11 (2012)において、裁判所は目的による競争制限を行う協定は当事者の市場シェアに関係なく常に第101条第1項に該当しうることを確認した。
 

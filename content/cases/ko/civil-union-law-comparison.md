@@ -4,7 +4,8 @@ name: "시민결합: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["가족법", "시민권", "LGBTQ+ 권리"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Rainbow_flag_in_San_Francisco.jpg/1280px-Rainbow_flag_in_San_Francisco.jpg"
+imageCredit: "Burkhard Mücke, <a href=\"https://commons.wikimedia.org/wiki/File:Rainbow_flag_in_San_Francisco.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Civil_union"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-11"
 ### 대법원 2023년 판결
 
 **대법원 판결 2022두36728 (2023년 7월 21일):** 획기적 판결에서 대법원은 동성 파트너가 국민건강보험법에 따른 피부양자 자격이 있다고 판시하였다. 이 사건은 2019년에 공개 결혼식을 거행한 동성 커플 소성욱과 김용민이 관련되어 있었다. 소성욱이 김용민을 건강보험 피부양자로 등록하자, 국민건강보험공단(NHIS)은 처음에 등록을 수리하였으나 이후 동성 파트너는 피부양자 자격이 없다고 주장하며 이를 취소하였다. 대법원은 취소를 파기하여, 건강보험공단의 해석이 지나치게 좁으며 법률상의 "배우자"(배우자) 지칭이 건강보험 목적상 동성 파트너를 포함하는 것으로 해석되어야 한다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울의 대법원 청사" loading="lazy" />
+<figcaption>대법원은 2022두36728 판결(2023년 7월 21일)에서 동성 동반자도 국민건강보험법상 피부양자 자격을 인정받을 수 있다고 판단했다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 이 판결은 동성 혼인을 합법화하거나 시민결합 체계를 확립한 것은 아니지만, 한국법에서 동성 커플 권리의 최초 사법적 인정이 되었다.
 
@@ -81,6 +87,11 @@ lastUpdated: "2026-03-11"
 
 **United States v. Windsor, 570 U.S. 744 (2013):** 연방대법원은 연방 목적상 혼인을 한 남성과 한 여성 사이로 정의한 결혼방어법(DOMA) 제3조를 위헌으로 판결하였다. Kennedy 대법관의 다수의견은 DOMA가 1,000개 이상의 연방 법률 및 프로그램에서 합법적으로 혼인한 동성 커플을 이성 커플과 달리 취급하여 수정헌법 제5조의 적법절차 및 평등보호 원칙을 위반한다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>연방대법원은 United States v. Windsor(2013)에서 결혼보호법(DOMA) 제3조를 위헌으로 판단하고, Obergefell v. Hodges(2015)에서 각 주에 동성혼 허가를 요구했다.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Obergefell v. Hodges, 576 U.S. 644 (2015):** 연방대법원은 수정헌법 제14조가 주에 동성 혼인의 허가 및 인정을 요구한다고 판시하였다. Kennedy 대법관의 다수의견은 이 권리를 적법절차 조항(혼인에 대한 기본권)과 평등보호 조항(성적 지향에 기반한 차별) 모두에 근거하였다.
 
 ### 혼인존중법(2022)
@@ -118,6 +129,11 @@ Dobbs v. Jackson 이후 Obergefell의 안정성에 대한 우려에 따라, 의�
 
 연방헌법재판소(Bundesverfassungsgericht)는 일련의 결정을 통해 생활동반자관계와 혼인 사이의 차이를 체계적으로 해소하였다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="카를스루에의 연방헌법재판소 청사" loading="lazy" />
+<figcaption>연방헌법재판소는 1 BvF 1/01(2002)을 시작으로 등록 생활동반자관계와 혼인 간의 차이를 점차 해소해 왔다.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BVerfG 1 BvF 1/01 (2002):** 법원은 LPartG의 합헌성을 인정하여, 동성 커플을 위한 등록 동반자관계의 창설이 기본법 제6조 제1항(혼인 및 가족의 보호)을 위반하지 않는다고 판시하였는데, 이는 생활동반자관계가 혼인을 훼손하지 않기 때문이다.
 
 **BVerfG 1 BvR 1164/07 (2009):** 법원은 공무원 연금제도에서 등록 동반자의 유족연금 수급권 배제를 위헌으로 판결하여 제3조 제1항(평등) 위반을 인정하였다.
@@ -129,6 +145,11 @@ Dobbs v. Jackson 이후 Obergefell의 안정성에 대한 우려에 따라, 의�
 ### 모두를 위한 혼인(Ehe für alle, 2017)
 
 2017년 6월 30일, 연방의회는 393대 226으로 동성 커플에게 혼인을 개방하는 법안을 의결하였다. 메르켈 총리는 반대 투표하였으나 자유 투표를 허용하였다. 법률은 2017년 10월 1일 시행되었다. 주요 규정:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="연방의회가 있는 베를린 제국의회 의사당" loading="lazy" />
+<figcaption>연방의회는 2017년 6월 30일 찬성 393표, 반대 226표로 동성 커플에게 혼인을 허용했으며, 이 법은 2017년 10월 1일 시행되었다.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 - 동성 커플이 혼인의 모든 권리와 의무를 가지고 혼인할 수 있다
 - 기존 생활동반자관계는 신청에 의해 혼인으로 전환될 수 있다
@@ -143,6 +164,11 @@ Dobbs v. Jackson 이후 Obergefell의 안정성에 대한 우려에 따라, 의�
 
 **Schalk and Kopf v. Austria (Application No. 30141/04, 2010년 6월 24일):** 대재판부는 ECHR 제12조가 국가에 동성 커플에게 혼인을 개방하도록 요구하지 않는다고 판시하였다. 그러나 법원은 안정적 관계에 있는 동성 커플이 제8조에 따른 "가정생활"의 개념에 해당한다는 것을 최초로 인정하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 재판소는 Schalk and Kopf v. Austria(2010)부터 Fedotova and Others v. Russia에 이르기까지 동성 커플에 대한 법적 인정을 요구하는 방향으로 나아갔다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Oliari and Others v. Italy (Application No. 18766/11, 2015년 7월 21일):** 법원은 이탈리아가 동성 커플에 대해 어떤 형태의 법적 인정(혼인도 시민결합도)을 제공하지 않는 것이 사생활 및 가정생활의 존중에 대한 권리를 침해하여 제8조를 위반한다고 판단하였다. 법원은 유럽평의회 회원국의 다수가 이미 어떤 형태의 인정을 제공하고 있음을 지적하며, 이탈리아가 경쟁하는 이익 사이에서 공정한 균형을 이루지 못했다고 판시하였다.
 
 **Fedotova and Others v. Russia (Application No. 40792/10, 대재판부, 2023년 1월 17일):** 대재판부는 러시아가 시민결합이나 등록 동반자관계를 포함하여 동성 커플에 대한 어떤 형태의 법적 인정도 제공하기를 전면적으로 거부한 것이 사생활 및 가정생활의 존중에 대한 권리를 침해하여 제8조를 위반한다고 판단하였다.
@@ -150,6 +176,11 @@ Dobbs v. Jackson 이후 Obergefell의 안정성에 대한 우려에 따라, 의�
 ### EU 자유이동
 
 **Coman v. Romania (Case C-673/16, CJEU, 2018년 6월 5일):** EU 사법재판소는 회원국이 국내법에서 동성 혼인을 허용하지 않더라도, 지침 2004/38/EC에 따른 파생적 거주권 부여 목적으로 다른 회원국에서 체결된 동성 혼인을 인정해야 한다고 판시하였다. 동 지침의 "배우자"라는 용어는 성별 중립적이며 동성 배우자를 포함한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>사법재판소는 Coman v. Romania(2018)에서 회원국이 거주권과 관련해 다른 EU 국가에서 성립한 동성혼을 인정해야 한다고 판단했다.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **지침 2004/38/EC (자유이동 지침):** 제2조 제2항(b)는 수용 회원국의 법률이 등록 동반자관계를 혼인과 동등하게 취급하는 경우 등록 동반자를 가족 구성원에 포함한다.
 

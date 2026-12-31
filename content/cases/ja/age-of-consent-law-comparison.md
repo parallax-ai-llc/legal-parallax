@@ -4,7 +4,8 @@ name: "性的同意年齢：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "家族法", "人権法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG"
+imageCredit: "Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Age_of_consent"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の性的同意年齢法は2020年に画期的な改革を経て、13歳から16歳に引き上げられた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="ソウル汝矣島の韓国国会議事堂。" loading="lazy" />
+<figcaption>ソウル汝矣島の韓国国会議事堂。<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **刑法第305条（형법 제305조――擬制強姦・擬制強制わいせつ）：** 2020年以前は13歳未満の者との性行為を同意にかかわらず犯罪としていた。2020年9月の改正によりこの年齢が16歳に引き上げられ、16歳未満の者との性交は3年以上の懲役に処される擬制強姦（의제강간）を、16歳未満の者へのわいせつ行為は10年以下の懲役または5,000万ウォン以下の罰金に処される擬制強制わいせつ（의제강제추행）を構成する。
 
@@ -62,6 +68,11 @@ lastUpdated: "2026-03-11"
 
 ドイツは西側民主主義国の中で最も低い14歳という同意年齢を維持しているが、14歳から17歳の者に対する段階的な保護制度がこれを補完している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="ドイツ連邦議会が置かれるベルリンの国会議事堂（ライヒスターク）。" loading="lazy" />
+<figcaption>ドイツ連邦議会が置かれるベルリンの国会議事堂（ライヒスターク）。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **StGB第176条――児童の性的虐待：** 14歳未満の者との性行為は1年から15年の懲役。2021年の児童に対する性的暴力対策法により、すべての児童性的虐待が軽犯罪から重犯罪に格上げされた。
 
 **StGB第174条――被保護者の性的虐待：** 養育、教育、訓練、監護のために行為者に委託された18歳未満の者との性行為は3か月から5年の懲役。
@@ -77,6 +88,11 @@ lastUpdated: "2026-03-11"
 ### ランサローテ条約（2007年）
 
 性的搾取と性的虐待からの児童の保護に関する欧州評議会条約は、児童の性的搾取に対処する最も包括的な国際条約である。第18条は加盟国に性的同意年齢を定め、それ以下の年齢の児童との性行為を犯罪化することを義務付けている。第18条第3項は犯罪化規定が「未成年者間の合意に基づく性行為を規律することを意図していない」と重要な留保を置いている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所（人権宮）。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所（人権宮）。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU指令2011/93/EU
 

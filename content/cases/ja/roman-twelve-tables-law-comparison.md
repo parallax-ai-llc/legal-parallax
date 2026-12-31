@@ -4,7 +4,8 @@ name: "十二表法：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史的"
 occupation: ["法制史", "比較法", "ローマ法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/Twelve_Tables_Engraving.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Twelve_Tables_Engraving.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Twelve_Tables"
 lastUpdated: "2026-03-16"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-16"
 
 十二表法の最も論争的な規定は債務束縛（ネクスム）に関するものであり、メソポタミアの実務との比較が特に示唆的である。ハンムラビ法115条から119条は、債務者の身柄またはその家族の差押えを規制した。法117条は次のように規定する：「人が債務に圧迫され、その妻、息子、または娘を銀のためにまたは労務のために引き渡した場合、彼らはその買主または債権者の家で3年間働くものとし、4年目にその自由が確立されるものとする。」この3年間の債務隷属の制限は、十二表法の厳格さとは著しく対照的である。十二表法は、60日間の公的曝露期間（第III表3-5条）の後、債権者が債務者を外国の奴隷として売却するか（trans Tiberim）、またはアウルス・ゲッリウス（Noctes Atticae 20.1.47-52）が報告した古代の解釈によれば、複数の債権者間で債務者の身体を分割することを許していた――ただし、この規定（第III表6条、「tertiis nundinis partis secanto」）が文字通り適用されたことがあるかは古代から議論されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="ルーヴル美術館のハンムラビ法典碑。" loading="lazy" />
+<figcaption>ルーヴル美術館のハンムラビ法典碑。<span class="credit">anonymous, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 手続的類似性
 
 旧バビロニア時代のテキストに記述されたメソポタミアの裁判手続きは、ローマの法律訴訟制度と一定の特徴を共有していた。両者とも、指定された当局（バビロニアの裁判官またはローマの法務官）の前での正式な手続開始を必要とし、両者とも証拠手続きとして宣誓に大きく依存し、両者とも敗訴当事者に虚偽の申立てに対する制裁を課した。ハンムラビ法1条――「人が人を告発し殺人の罪を問うがこれを証明できない場合、告発者は死に処せられる」――は、第VIII表で言及されているcalumnia（虚偽告訴）の手続きにおけるローマの対応物を見出す虚偽告訴に対する責任の原則を確立している。
@@ -43,6 +49,11 @@ lastUpdated: "2026-03-16"
 ### 政治的背景：身分闘争
 
 十二表法の創設は、ローマのプレブスがパトリキとの法的・政治的平等を確保した長期にわたる闘争である身分闘争（紀元前494年-287年）と切り離して理解することはできない。リウィウス（Ab Urbe Condita 3.31-37）およびハリカルナッソスのディオニュシオス（Roman Antiquities 10.56-60）に保存された伝統的説明によれば、護民官ガイウス・テレンティリウス・ハルサが紀元前462年にパトリキの法解釈の独占を制限するために法を成文化すべきだと提案した。10年間の政治的闘争の後、紀元前451年にアッピウス・クラウディウス・クラッスス率いる十人委員会（decemviri）が任命された。最初の委員会は十表を作成し、紀元前450年の第二の委員会がさらに二表を追加した。第二の委員会は専制的となり打倒されたが、法そのものは復活した執政官政体により確認された。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Forum_romanum_6k_%285760x2097%29.jpg/1280px-Forum_romanum_6k_%285760x2097%29.jpg" alt="十二表法が掲示されたフォロ・ロマーノ。" loading="lazy" />
+<figcaption>十二表法が掲示されたフォロ・ロマーノ。<span class="credit">BeBo86, <a href="https://commons.wikimedia.org/wiki/File:Forum_romanum_6k_(5760x2097).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 近代の学問、特にアラン・ワトソンの『Rome of the XII Tables』（1975年）やマイケル・H・クロフォードの『Roman Statutes』（1996年）は、伝統的説明の多くの詳細の歴史的信憑性に疑問を呈しつつも、法典編纂の本質的な現実性は受け入れている。十二表法の起草前にローマの使節団がソロンの法を研究するためにアテナイに派遣されたという伝説（リウィウス3.31.8）は一般的に架空と見なされているが、フリッツ・シュルツを含む一部の学者は特定の規定にギリシャの影響を認めている。
 
@@ -72,6 +83,11 @@ lastUpdated: "2026-03-16"
 
 唐律（653年）は法家の法（法）と儒教の礼（礼）の成熟した統合を代表する。その手続規定は、形式においてはローマの法律訴訟とは異なるが、秩序だった予測可能な司法過程を創出するという類似の機能を果たした。たとえば唐律第484条は正式な上訴の階層を確立した：県から府（州/府）へ、刑部へ、皇帝へ、というもので、上訴の受理を不当に拒否した官吏には罰則が課された。ローマの民衆への上訴権（provocatio ad populum）および後に元首政の下で確立された上訴制度は、類似の構造的目的を果たした。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Tang_l%C3%BC_shu_%E5%94%90_%E5%BE%8B_%E7%96%8F._-_btv1b100974994.jpg/1280px-Tang_l%C3%BC_shu_%E5%94%90_%E5%BE%8B_%E7%96%8F._-_btv1b100974994.jpg" alt="唐律疏議の刊本。" loading="lazy" />
+<figcaption>唐律疏議の刊本。<span class="credit">Bibliothèque nationale de France, <a href="https://commons.wikimedia.org/wiki/File:Tang_l%C3%BC_shu_%E5%94%90_%E5%BE%8B_%E7%96%8F._-_btv1b100974994.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 東アジアにおける債務と束縛
 
 中国法は、メソポタミアまたはローマ法のいずれとも著しく異なる債務束縛へのアプローチをとった。唐律はそれ自体として債務奴隷を認めなかったが、「良」（良民）と「賤」（賤民）の区別が事実上の階層化を生み出した。人の売買は禁止されるのではなく規制された：唐律第198条は自由人を強制的に奴隷として売却した者に刑罰を課したが、飢饉時の自発的な自己売買は正式には承認されなくても実務上は容認されていた。
@@ -98,6 +114,11 @@ lastUpdated: "2026-03-16"
 
 ローマ後の時代に出現したゲルマンの法典は、慣習法の成文化の例として十二表法に最も直接的なヨーロッパの対応物を提供する。十二表法と同様に、サリカ法典（Lex Salica、紀元507-511年頃）は共同体的審議の過程を通じて作成され（ただし階級闘争を通じてではなく王の後援の下で）、十二表法と同様に、すべての社会関係の包括的規制を試みるのではなく、主として手続法、不法行為、相続を取り扱った。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/38/St._Gallen_Stiftsbibliothek%2C_Cod._Sang._731%2C_S._235.jpg" alt="ザンクト・ガレン修道院図書館所蔵のサリカ法典写本。" loading="lazy" />
+<figcaption>ザンクト・ガレン修道院図書館所蔵のサリカ法典写本。<span class="credit">Stiftsbibliothek St. Gallen, <a href="https://commons.wikimedia.org/wiki/File:St._Gallen_Stiftsbibliothek,_Cod._Sang._731,_S._235.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 弁償制度とローマの不法行為
 
 ゲルマンのbot/ヴェアギルド制度とローマの第VIII表の不法行為罰金は、同じ問題――私的復讐をいかにして規制された弁償に置き換えるか――に対する2つの異なる解決策を代表する。十二表法の固定罰金（自由人の骨折に300アス、奴隷に150アス）は、サリカ法典の弁償率と構造的に同一である：頭を殴り脳が露出した自由人に15ソリドゥス（第XVII編5条）、骨が露出する傷に35ソリドゥス（第XVII編7条）。両方の制度は傷害の重大性と被害者の身分により弁償を段階化し、両方とも弁償が失敗した場合の残余的選択肢として同害報復（または血讐）を保存していた。
@@ -111,6 +132,11 @@ lastUpdated: "2026-03-16"
 ### アングロ・サクソンの法典と十二表法
 
 アングロ・サクソンの法典は、主として口承の法文化から識字への移行の産物として十二表法と類似性を持つ。エゼルベルトの法（紀元602年頃）は、十二表法と同様に、包括的な法典というよりも主として弁償の料率表である。親指を切り落とした場合のbotは20シリング（第54条項）、人差し指は9シリング（第56条項）、小指は6シリング（第60条項）であった。この身体部位の評価における解剖学的な精密さは、十二表法の段階的傷害規定とメソポタミアの法典の肢体ごとの料率の両方を想起させる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Law_of_%C3%86thelberht.jpg" alt="『テクストゥス・ロフェンシス』に収められたエセルベルト法の冒頭。" loading="lazy" />
+<figcaption>『テクストゥス・ロフェンシス』に収められたエセルベルト法の冒頭。<span class="credit">Ernulf, bishop of Rochester, <a href="https://commons.wikimedia.org/wiki/File:Law_of_%C3%86thelberht.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 令状制度と手続的形式主義
 

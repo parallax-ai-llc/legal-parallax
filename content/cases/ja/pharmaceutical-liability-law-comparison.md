@@ -4,7 +4,8 @@ name: "医薬品責任：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "製造物責任"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Aachen_Gr%C3%BCnenthal.jpg"
+imageCredit: "Norbert Schnitzler, <a href=\"https://commons.wikimedia.org/wiki/File:Aachen_Gr%C3%BCnenthal.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pharmaceutical_drug"
 lastUpdated: "2026-03-16"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-16"
 
 **大法院判決 2008Da17517（2011年）：** B型肝炎ワクチン被害事件において、大法院は、（1）原告が医薬品投与前に健康であったこと、（2）損害が投与後の医学的に妥当な期間内に発生したこと、（3）損害の他の原因が特定できないことの3要件を満たす場合、薬理学的因果関係の厳格な証明が緩和され得ることを認めた。この疫学的推論アプローチは、医薬品事案における原告の立証負担を大幅に軽減した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル・瑞草洞にある韓国大法院の庁舎。" loading="lazy" />
+<figcaption>ソウル・瑞草洞にある韓国大法院の庁舎。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **大法院判決 2011Da22092（2013年）：** 大法院は警告義務の範囲について判示し、医薬品製造業者は医療専門家にとって適切であり、市販後調査を通じて特定されたリスクを含む現在の科学的知見を反映した警告を提供しなければならないとした。
 
 ### 医薬品被害救済制度
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-16"
 ### 連邦先占
 
 連邦FDA規制と州の不法行為責任の相互作用は、複雑な先占の状況を生み出している：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="医薬品表示の専占に関するWyeth v. Levine(2009年)とPLIVA v. Mensing(2011年)を判断した合衆国最高裁判所。" loading="lazy" />
+<figcaption>医薬品表示の専占に関するWyeth v. Levine(2009年)とPLIVA v. Mensing(2011年)を判断した合衆国最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | 判例 | 判旨 | 影響 |
 |------|------|------|
@@ -137,6 +148,11 @@ NCVIA（42 U.S.C. Section 300aa-1 et seq.）は、ワクチン被害に対する
 ### ECtHR判例法
 
 **Tatar v. Romania (Application No. 67021/01, 2009年1月27日判決)：** 直接的な医薬品事案ではないが、裁判所はECHR第8条が、産業活動から生じるものを含む深刻な環境的および健康的リスクから個人を保護する積極的義務を国家に課すことを確立した。この原則は医薬品規制義務にも及ぶ。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Vasileva v. Bulgaria (Application No. 23796/10, 2016年3月17日判決)：** 裁判所は、国家の規制枠組みが十分なファーマコビジランスおよび重篤な副作用報告への適時な対応を確保できなかった場合に、第2条（生命に対する権利）の違反を認定した。
 

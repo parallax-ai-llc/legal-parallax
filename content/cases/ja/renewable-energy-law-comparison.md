@@ -4,7 +4,8 @@ name: "再生可能エネルギー義務化：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["エネルギー法", "環境法", "気候政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Alpha_Ventus_Windmills.JPG/1280px-Alpha_Ventus_Windmills.JPG"
+imageCredit: "SteKrueBe, <a href=\"https://commons.wikimedia.org/wiki/File:Alpha_Ventus_Windmills.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Renewable_energy"
 lastUpdated: "2026-03-11"
@@ -61,6 +62,11 @@ lastUpdated: "2026-03-11"
 
 米国には包括的な連邦再生可能エネルギー義務化がなく、主として州レベルの取り組みと連邦税制インセンティブにより牽引される分断された規制環境となっている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/San_gorgonio_pass_wind_farm_california_pano.jpg/1280px-San_gorgonio_pass_wind_farm_california_pano.jpg" alt="カリフォルニア州サンゴルゴニオ峠の風力発電所。" loading="lazy" />
+<figcaption>カリフォルニア州サンゴルゴニオ峠の風力発電所。<span class="credit">Matthew Field, <a href="https://commons.wikimedia.org/wiki/File:San_gorgonio_pass_wind_farm_california_pano.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **州のRenewable Portfolio Standards：** 2026年時点で、30州とコロンビア特別区が義務的RPSプログラムを維持し、さらに7州が任意の再生可能エネルギー目標を掲げている。
 
 | 州 | 目標 | 年 | 主な特徴 |
@@ -91,6 +97,11 @@ Federal Energy Regulatory Commission（FERC）は州際電力送電および卸�
 
 ドイツのEnergiewende（エネルギー転換）は、Renewable Energy Sources Act（EEG）およびFederal Climate Protection Actに基礎を置いている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/SolarparkEggebek.jpg/1280px-SolarparkEggebek.jpg" alt="シュレースヴィヒ＝ホルシュタイン州エッゲベクの太陽光発電所。" loading="lazy" />
+<figcaption>シュレースヴィヒ＝ホルシュタイン州エッゲベクの太陽光発電所。<span class="credit">Schirello, <a href="https://commons.wikimedia.org/wiki/File:SolarparkEggebek.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Erneuerbare-Energien-Gesetz (EEG)：** 2000年4月1日に初めて制定されたEEGは、固定価格買取制度の世界的モデルを確立した。元の法律は再生可能エネルギー発電事業者に20年間の固定価格を保証し、電力網事業者にすべての再生可能電力を市場価格以上の料金で購入することを義務付けた。同法は複数回にわたり包括的に改正されている：
 
 | バージョン | 主要な変更 |
@@ -109,6 +120,11 @@ Federal Energy Regulatory Commission（FERC）は州際電力送電および卸�
 ### Neubauer判決（BVerfG, 2021年）
 
 連邦憲法裁判所のNeubauer判決は、世界的に最も重要な気候法判決の一つである。裁判所は、元のKSGの2030年削減目標が、排出削減の負担を将来の世代に実質的に転嫁するものであり、基本法第20a条（自然の生活基盤を保護する国家義務）と第2条第1項（人格の自由な発展の権利）に基づく申立人の基本的権利を侵害するため、憲法上不十分であると判断した。裁判所は、短期的な行動の不十分さが後年に自由の大幅な制限を必要とし、将来の自由に対する憲法上許容されない「事前介入」（eingriffsähnliche Vorwirkung）を構成すると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2021年にノイバウアー決定を下したカールスルーエの連邦憲法裁判所。" loading="lazy" />
+<figcaption>2021年にノイバウアー決定を下したカールスルーエの連邦憲法裁判所。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 許認可改革
 
@@ -137,6 +153,11 @@ Regulation (EU) 2021/1119（European Climate Law）は、2050年までの気候�
 
 Verein KlimaSeniorinnen Schweiz and Others v. Switzerland（Application No. 53600/20、2024年4月9日大法廷判決）において、欧州人権裁判所は初めて、各国が第8条（私生活および家庭生活を尊重される権利）に基づき、気候変動の悪影響から個人を保護する積極的義務を負うことを確立した。裁判所は、スイスが炭素バジェットその他の手段を通じた国内温室効果ガス排出制限の定量化を怠り、過去の排出削減目標を達成しなかったことを含め、気候変動緩和のための十分な措置を採用しなかったことにより、第8条に違反したと認定した。この判決は再生可能エネルギー義務化に重大な意味を持ち、再生可能エネルギーの不十分な促進が条約違反を構成する可能性がある。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="欧州人権裁判所大法廷の法廷。" loading="lazy" />
+<figcaption>欧州人権裁判所大法廷の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### EU排出量取引制度
 
 Directive 2003/87/ECにより設立され、Directive (EU) 2023/959により改正されたEU ETSは、世界最大の炭素市場である。ETSフェーズIV（2021〜2030年）は年率4.3%の線形削減係数を導入し、ETSセクターにおいて2005年比で2030年までに62%の排出削減を達成するよう全体の上限を引き下げている。2023年に1トン当たり100ユーロを超えた炭素価格は、化石燃料発電よりも再生可能エネルギーを経済的に有利にするインセンティブを生み出している。
@@ -158,6 +179,11 @@ Directive 2003/87/ECにより設立され、Directive (EU) 2023/959により改�
 ### 系統統合の課題
 
 すべての法域が、化石燃料および原子力発電のために設計された電力系統に変動性のある再生可能エネルギーを統合するという共通の課題に直面している。ドイツの北部地域における南北送電容量不足による風力発電の出力抑制、米国の相互接続キューのバックログ、および韓国のエネルギーの島としての地位はすべて、この技術的課題の異なる側面を示している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Dolwin_Beta_%2814823021740%29.jpg/1280px-Dolwin_Beta_%2814823021740%29.jpg" alt="北海の風力発電所を送電網に接続する洋上変換プラットフォームDolWin beta。" loading="lazy" />
+<figcaption>北海の風力発電所を送電網に接続する洋上変換プラットフォームDolWin beta。<span class="credit">Sten Dueland from Haugesund and Stavanger, Norway, <a href="https://commons.wikimedia.org/wiki/File:Dolwin_Beta_(14823021740).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## 年表
 

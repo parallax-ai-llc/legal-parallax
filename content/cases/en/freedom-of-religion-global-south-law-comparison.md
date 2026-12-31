@@ -4,7 +4,8 @@ name: "Freedom of Religion: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Religious Freedom"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Jakarta_Cathedral_view_from_Istiqlal_Mosque_14.jpg/1280px-Jakarta_Cathedral_view_from_Istiqlal_Mosque_14.jpg"
+imageCredit: "Aisha Tanduk, <a href=\"https://commons.wikimedia.org/wiki/File:Jakarta_Cathedral_view_from_Istiqlal_Mosque_14.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_religion_by_country"
 lastUpdated: "2026-03-17"
@@ -76,6 +77,11 @@ Multiple Indian states have enacted "Freedom of Religion" acts prohibiting conve
 
 Indian Young Lawyers Association v. State of Kerala (2018 (SC)), the Sabarimala case, saw a 4:1 majority hold that the exclusion of women of menstruating age (10-50) from the Sabarimala temple violated Articles 14, 15, 25, and 26. Justice D.Y. Chandrachud wrote that "patriarchy in religion cannot be permitted to trump the right to worship." The dissent by Justice Indu Malhotra argued for non-interference with essential religious practices. A nine-judge bench review was subsequently ordered but remains pending.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Sabarimala_3.jpg/1280px-Sabarimala_3.jpg" alt="The Sabarimala temple in Kerala, subject of the Supreme Court's 2018 ruling on women's entry" loading="lazy" />
+<figcaption>The Sabarimala temple in Kerala, subject of the Supreme Court's 2018 ruling on women's entry<span class="credit">Dhinakar01, <a href="https://commons.wikimedia.org/wiki/File:Sabarimala_3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 In M. Siddiq (D) Thr. Lrs. v. Mahant Suresh Das (2019), the Supreme Court unanimously awarded the disputed Ayodhya site (where the Babri Masjid had stood until its demolition in 1992) to the Hindu parties for the construction of a Ram Temple, while directing the government to provide an alternative five-acre plot to the Muslim parties. The Court found that the demolition of the mosque was "an egregious violation of the rule of law" but relied on archaeological and historical evidence to determine the property title.
 
 ## Africa
@@ -83,6 +89,11 @@ In M. Siddiq (D) Thr. Lrs. v. Mahant Suresh Das (2019), the Supreme Court unanim
 ### Nigeria: Sharia and Constitutional Tension
 
 Nigeria's Constitution (1999) in Section 10 states: "The Government of the Federation or of a State shall not adopt any religion as State Religion." Section 38(1) guarantees "freedom of thought, conscience and religion, including freedom to change his religion or belief." Yet twelve northern states -- Zamfara (1999, first), Kano, Sokoto, Katsina, Bauchi, Borno, Jigawa, Kebbi, Niger, Gombe, Yobe, and Kaduna (partially) -- adopted expanded Sharia criminal codes from 1999 to 2002, applying hudud punishments including amputation for theft and stoning for adultery.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Abuja_National_Mosque.jpg/1280px-Abuja_National_Mosque.jpg" alt="The National Mosque in Abuja, Nigeria" loading="lazy" />
+<figcaption>The National Mosque in Abuja, Nigeria<span class="credit">Mark Fischer, <a href="https://commons.wikimedia.org/wiki/File:Abuja_National_Mosque.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 The constitutionality of these Sharia codes has never been definitively resolved by the Supreme Court, though they are technically limited in application to Muslims. The case of Amina Lawal, sentenced to death by stoning for adultery by a Sharia court in Katsina State in 2002 (overturned on appeal in 2003 by the Sharia Court of Appeal), generated international attention and revealed the tension between federal constitutional rights and state Sharia jurisdiction. Section 275 of the Constitution establishes Sharia Courts of Appeal in states that require them, while Section 277 limits their jurisdiction to questions of Islamic personal law and criminal law applicable to Muslims.
 
@@ -107,6 +118,11 @@ The African Charter on Human and Peoples' Rights (1981), Article 8, provides: "F
 ### Brazilian Religious Landscape
 
 Brazil's Constitution of 1988 (Article 5(VI)) provides: "Freedom of conscience and of belief is inviolable, the free exercise of religious practices being ensured and, according to law, protection of places of worship and their rites being guaranteed." Article 5(VIII) states that "no one shall be deprived of rights by reason of religious belief or philosophical or political conviction." Article 19(I) prohibits the state from "establishing religious sects or churches, subsidizing them, embarrassing their functioning, or maintaining with them or their representatives dependency or alliance relations."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Christ_the_Redeemer_-_Cristo_Redentor.jpg/1280px-Christ_the_Redeemer_-_Cristo_Redentor.jpg" alt="Christ the Redeemer in Rio de Janeiro" loading="lazy" />
+<figcaption>Christ the Redeemer in Rio de Janeiro<span class="credit">Arne Müseler, <a href="https://commons.wikimedia.org/wiki/File:Christ_the_Redeemer_-_Cristo_Redentor.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 Despite this secular framework, Afro-Brazilian religions face persistent discrimination. The Federal Public Ministry reported over 500 cases of religious intolerance registered between 2015 and 2023, with Candomble and Umbanda practitioners comprising the majority of victims. Rio de Janeiro's State Law No. 3,459/2000 prohibiting religious discrimination was one of the first specific protections. The STF in RE 494601 (2019) upheld the constitutionality of animal sacrifice in religious ceremonies (relevant to Candomble practice), an important ruling recognizing Afro-Brazilian religious practices as constitutionally protected.
 

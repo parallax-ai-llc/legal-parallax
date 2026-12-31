@@ -4,7 +4,8 @@ name: "Governmental Liability for Wrongful Acts: Cross-Jurisdictional Comparison
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Public Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg"
+imageCredit: "Gerd Eichmann, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sovereign_immunity"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ Governmental liability -- the legal responsibility of the state and its organs f
 ### Legal Framework
 
 South Korea's governmental liability regime reflects the constitutional commitment to the rule of law and the protection of individual rights against state power, with roots in both the civil law tradition and Korean constitutional jurisprudence.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea, the final instance for state compensation claims under the State Compensation Act." loading="lazy" />
+<figcaption>The Supreme Court of Korea, the final instance for state compensation claims under the State Compensation Act.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Constitutional Basis:** Article 29(1) of the Constitution of the Republic of Korea (대한민국 헌법) provides: "In case a person has sustained damages by an unlawful act committed by a public official in the course of official duties, he may claim just compensation from the State or public organization under the conditions as prescribed by Act." This constitutional guarantee forms the foundation of the State Compensation Act.
 
@@ -77,6 +83,11 @@ The Constitutional Court (헌법재판소) has significantly expanded the scope 
 
 The United States' governmental liability regime reflects the historical development from absolute sovereign immunity to a system of limited waivers, creating a complex patchwork of federal and state liability rules.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="The U.S. Capitol; Congress waived federal sovereign immunity for many torts in the Federal Tort Claims Act of 1946." loading="lazy" />
+<figcaption>The U.S. Capitol; Congress waived federal sovereign immunity for many torts in the Federal Tort Claims Act of 1946.<span class="credit">Architect of the Capitol (derivative work: O.J.), <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Sovereign Immunity Doctrine:** The doctrine that "the sovereign can do no wrong" was inherited from English common law and established as a principle of federal law in Cohens v. Virginia, 19 U.S. (6 Wheat.) 264 (1821). The Eleventh Amendment extends sovereign immunity to the states, prohibiting suits against states in federal court by their own citizens or citizens of other states (Hans v. Louisiana, 134 U.S. 1 (1890)).
 
 **Federal Tort Claims Act (FTCA, 28 U.S.C. Sections 1346(b), 2671-2680):** Enacted in 1946, the FTCA waives federal sovereign immunity for tort claims arising from the negligent or wrongful acts or omissions of government employees acting within the scope of their employment, under circumstances where the United States, if a private person, would be liable under the law of the place where the act occurred.
@@ -94,6 +105,11 @@ The FTCA contains significant exceptions that preserve sovereign immunity:
 ### Section 1983 and Qualified Immunity
 
 **42 U.S.C. Section 1983:** Enacted as part of the Civil Rights Act of 1871 (Ku Klux Klan Act), Section 1983 provides a cause of action against any person who, under color of state law, deprives another of rights secured by the Constitution and laws of the United States. Section 1983 is the primary vehicle for constitutional tort claims against state and local officials.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court, which developed the qualified immunity doctrine for Section 1983 claims." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which developed the qualified immunity doctrine for Section 1983 claims.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Qualified Immunity:** The Supreme Court has developed the doctrine of qualified immunity as the primary defense for government officials sued under Section 1983. Under this doctrine, officials are not liable for civil damages unless they violated "clearly established" statutory or constitutional rights of which a reasonable person would have known (Harlow v. Fitzgerald, 457 U.S. 800 (1982)). The "clearly established" requirement has been interpreted stringently, with the Court requiring a high degree of factual specificity in existing precedent (Ashcroft v. al-Kidd, 563 U.S. 731 (2011)). Qualified immunity has been widely criticized by scholars, advocates, and some jurists as shielding excessive force and other serious misconduct, though legislative proposals to modify or abolish the doctrine (such as the George Floyd Justice in Policing Act) have not been enacted.
 
@@ -155,6 +171,11 @@ Amtshaftung claims are brought before the ordinary civil courts (Landgericht or 
 
 Article 41 of the European Convention on Human Rights provides: "If the Court finds that there has been a violation of the Convention or the Protocols thereto, and if the internal law of the High Contracting Party concerned allows only partial reparation to be made, the Court shall, if necessary, afford just satisfaction to the injured party."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="The courtroom of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Scope of Just Satisfaction:** The ECtHR may award: (1) pecuniary damages (material loss directly caused by the violation); (2) non-pecuniary damages (moral suffering, distress, frustration, inconvenience); and (3) costs and expenses (legal fees and other costs incurred in the domestic and Convention proceedings). The Court exercises broad discretion in determining awards, applying an equitable basis rather than strict causation principles.
 
 **Key Jurisprudence:**
@@ -172,6 +193,11 @@ Article 13 requires that "Everyone whose rights and freedoms as set forth in thi
 ### EU Law -- Francovich Principle (State Liability for EU Law Breaches)
 
 The CJEU's development of the principle of member state liability for breaches of EU law represents one of the most significant contributions to governmental liability doctrine:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="The Court of Justice of the European Union, which established state liability for breaches of EU law in Francovich (1991)." loading="lazy" />
+<figcaption>The Court of Justice of the European Union, which established state liability for breaches of EU law in Francovich (1991).<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Francovich v. Italy (Joined Cases C-6/90 and C-9/90, 1991):** The Court established that member states are liable to compensate individuals for damages caused by the state's failure to transpose EU directives. The Court held that state liability is "inherent in the system of the Treaty" and is necessary to ensure the full effectiveness of EU law.
 

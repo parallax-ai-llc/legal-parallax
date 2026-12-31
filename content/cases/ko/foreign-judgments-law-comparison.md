@@ -4,7 +4,8 @@ name: "외국 판결: 관할권 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["민사소송법", "국제법", "상법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg"
+imageCredit: "Gzen92, <a href=\"https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Enforcement_of_foreign_judgments"
 lastUpdated: "2026-03-11"
@@ -52,6 +53,11 @@ lastUpdated: "2026-03-11"
 
 **대법원 2016다237624 판결 (2019) -- 중국 판결 승인:** 법원은 상호주의를 이유로 중국 법원 판결의 승인을 거부하였으며, 한국 판결을 승인하기 위한 중국의 조건이 중국 판결을 승인하기 위한 한국의 조건보다 실질적으로 더 부담이 크다고 판단하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원 청사" loading="lazy" />
+<figcaption>서울 서초동의 대법원 청사<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 불이행에 대한 제재
 
 외국 판결에 자발적으로 응하지 않는 것에 대한 제재는 없다. 판결 채권자는 한국 법원을 통해 승인 및 집행을 추구해야 한다. 집행판결이 확보되면 표준 민사집행 절차(재산 압류, 급여 압류 등)가 적용된다.
@@ -61,6 +67,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 미국에는 외국 판결 승인을 규율하는 연방 법률이 없다. 승인은 주로 주법의 문제이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **통일외국판결승인법 (UFCMJRA, 2005):** 약 30개 주와 컬럼비아 특별구에서 채택된 UFCMJRA는 외국 금전 판결을 승인하기 위한 체계적 체계를 제공한다. 주요 규정:
 
@@ -115,6 +126,11 @@ EU 내에서 독일은 사실상 자동적인 승인과 집행을 제공하는 �
 
 독일 법원은 외국 징벌적 손해배상 판결이 부분적으로 독일 공서(ordre public)에 반한다고 일관되게 판시해 왔다. BGH IX ZB 2/97 판결(2001)에서 연방대법원은 미국 징벌적 손해배상 판결의 승인은 손해배상이 실제 피해를 초과하는 범위에서 배제된다고 판시하였다. 다만 "징벌적 손해배상"이라는 명칭 내에 내포된 보상적 요소는 승인될 수 있다. 이러한 접근법은 한국 대법원의 후속 판결과 동일한 맥락이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(BGH)" loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH)<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 루가노 협약
 
 독일은 EU 회원국으로서 민사 및 상사 사건에서의 관할권과 판결의 승인 및 집행에 관한 루가노 협약(2007)의 당사국이며, 이 협약은 브뤼셀 체제를 스위스, 노르웨이, 아이슬란드로 확장한다.
@@ -150,6 +166,11 @@ EU 내에서 독일은 사실상 자동적인 승인과 집행을 제공하는 �
 **Case C-559/14, Meroni v. Recoletos (2016):** CJEU는 브뤼셀 I 개정규정과 공서의 관계를 다루며, 공서 예외는 엄격하게 해석되어야 하고, 승인 또는 집행이 요청국의 법질서와 명백히 양립할 수 없어 근본 원칙에 영향을 미치는 경우에만 적용되어야 한다고 판시하였다.
 
 **Case C-681/13, Diageo Brands v. Simiramida (2015):** CJEU는 원심 법원의 법률 오류가, EU법에 관한 것이라 할지라도, 그 자체로는 공서 예외에 따른 승인 거부 사유를 구성하지 않는다고 판시하였다. 법원은 EU 회원국 간의 상호 신뢰 원칙을 강조하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

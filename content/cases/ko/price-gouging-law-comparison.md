@@ -4,7 +4,8 @@ name: "폭리: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["소비자 보호", "경쟁법", "비상법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Mua_h%C3%A0ng_d%E1%BB%B1_tr%E1%BB%AF_d%E1%BB%8Bch_COVID-19_%28cropped%29.png"
+imageCredit: "Mongrangvebet, <a href=\"https://commons.wikimedia.org/wiki/File:Mua_h%C3%A0ng_d%E1%BB%B1_tr%E1%BB%AF_d%E1%BB%8Bch_COVID-19_(cropped).png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Price_gouging"
 lastUpdated: "2026-03-11"
@@ -104,6 +105,11 @@ lastUpdated: "2026-03-11"
 
 코로나19 팬데믹 기간 주 법무장관들은 폭리 금지법을 적극적으로 집행하였다. 전미법무장관협회는 회원 사무소가 2020년 3월부터 2021년 12월까지 130,000건 이상의 폭리 신고를 접수하였다고 보고하였다. 주요 집행 조치에는 손 소독제, 마스크, 소독제의 온라인 재판매업자에 대한 수백만 달러 합의가 포함되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/Instant_Hand_Sanitizer.png" alt="코로나19 대유행 기간 폭리 대상이 된 대표 품목인 손소독제." loading="lazy" />
+<figcaption>코로나19 대유행 기간 폭리 대상이 된 대표 품목인 손소독제.<span class="credit">NeoBatfreak, <a href="https://commons.wikimedia.org/wiki/File:Instant_Hand_Sanitizer.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 경제적 논쟁
 
 폭리 금지법은 활발한 경제적 논쟁의 대상이다. 찬성론자들은 위기 시 취약한 소비자의 착취를 방지하고, 사회적 연대를 유지하며, 분배적 부정의를 방지한다고 주장한다. 반대론자들은 자유 시장 경제학에 기반하여 가격 통제가 공급 증가를 억제하여 부족을 야기하고, 높은 가격이 수요를 알리고 생산을 촉진하며, 통제가 소비자의 매점매석을 유발한다고 주장한다. 이 논쟁은 학계와 정책 모두에서 해결되지 않은 채 남아 있다.
@@ -141,6 +147,11 @@ lastUpdated: "2026-03-11"
 
 EU는 조화된 폭리 규제 체계가 없으며, 가격 규제는 주로 회원국 관할 사항이다. 그러나 여러 EU 차원의 도구와 조치가 관련된다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg" alt="유럽연합 집행위원회 본부인 브뤼셀의 베를레몽 빌딩." loading="lazy" />
+<figcaption>유럽연합 집행위원회 본부인 브뤼셀의 베를레몽 빌딩.<span class="credit">EmDee, <a href="https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **TFEU 제102조 (시장지배적 지위 남용):** GWB 제19조와 유사하게, 제102조는 시장지배적 사업자가 "직접 또는 간접적으로 불공정한 매매 가격이나 기타 불공정한 거래 조건을 부과하는 것"을 금지한다. 유럽위원회와 국내 경쟁 당국은 시장지배적 기업의 착취적 가격 책정에 대응할 수 있으나, 시장지배적 지위 요건에 의해 일반 소비자 폭리에 대한 적용은 제한된다.
 
 **코로나19 비상 조치:**
@@ -156,6 +167,11 @@ EU는 조화된 폭리 규제 체계가 없으며, 가격 규제는 주로 회�
 ### ECHR -- 제1의정서 제1조 (재산)
 
 ECHR는 가격 통제가 재산권을 침해하나 공익을 위해 정당화될 수 있다고 인정하였다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Stec and Others v. United Kingdom (대재판부, 2006):** 폭리에 직접 관한 것은 아니나, 재판소는 가격 및 시장 조건에 영향을 미치는 조치를 포함하여 경제적·사회적 입법을 제정하는 데 있어 국가가 넓은 판단 여지를 갖는다고 확립하였다.
 

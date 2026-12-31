@@ -4,7 +4,8 @@ name: "총기 규제: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["헌법", "공공 안전", "총기 규제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Glock_17_%28transparent_background%29.jpg/1280px-Glock_17_%28transparent_background%29.jpg"
+imageCredit: "U.S. Bureau of Alcohol, Tobacco, Firearms and Explosives, <a href=\"https://commons.wikimedia.org/wiki/File:Glock_17_(transparent_background).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gun_control"
 lastUpdated: "2026-03-11"
@@ -62,6 +63,11 @@ lastUpdated: "2026-03-11"
 
 **District of Columbia v. Heller, 554 U.S. 570 (2008):** 연방대법원은 5대 4로 수정헌법 제2조가 민병대 복무와 무관하게 총기를 소유할 개인의 권리를 보호한다고 판시하고, 컬럼비아특별구의 권총 금지 및 방아쇠 잠금 요건을 위헌으로 결정하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Antonin_Scalia_Official_SCOTUS_Portrait_crop.jpg/1280px-Antonin_Scalia_Official_SCOTUS_Portrait_crop.jpg" alt="District of Columbia v. Heller(2008)의 다수의견을 쓴 앤터닌 스캘리아 대법관." loading="lazy" />
+<figcaption>District of Columbia v. Heller(2008)의 다수의견을 쓴 앤터닌 스캘리아 대법관.<span class="credit">Steve Petteway, photographer, Supreme Court of the United States, <a href="https://commons.wikimedia.org/wiki/File:Antonin_Scalia_Official_SCOTUS_Portrait_crop.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **McDonald v. City of Chicago, 561 U.S. 742 (2010):** 연방대법원은 수정헌법 제14조를 통해 수정헌법 제2조를 주 및 지방정부에 편입하였다.
 
 **New York State Rifle & Pistol Association v. Bruen, 597 U.S. 1 (2022):** 연방대법원은 6대 3으로 수정헌법 제2조 및 제14조가 가정 밖에서의 자기 방어를 위해 권총을 휴대할 개인의 권리를 보호하며, 총기 규제는 "이 나라의 총기 규제의 역사적 전통과 합치"해야 한다고 판시하였다. 이 결정은 수단-목적 심사 체계를 문언, 역사 및 전통 심사로 대체하였다.
@@ -105,6 +111,11 @@ lastUpdated: "2026-03-11"
 
 **빈넨덴 총기 난사 (2009년 3월 11일):** 17세 소년이 바덴뷔르템베르크주 빈넨덴의 알베르트빌레 실업학교에서 부적절하게 보관된 아버지의 합법적 권총으로 15명을 사살하였다. 2009년 개정은 총기 보관에 대한 예고 없는 검사, 전국 총기 등록부, 사격 경기용 특정 대구경 총기의 금지를 도입하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bundestag_Plenarsaal_24.06.2023_1.jpg/1280px-Bundestag_Plenarsaal_24.06.2023_1.jpg" alt="에르푸르트·빈넨덴 학교 총격 사건 이후 무기법을 강화한 독일 연방의회의 본회의장." loading="lazy" />
+<figcaption>에르푸르트·빈넨덴 학교 총격 사건 이후 무기법을 강화한 독일 연방의회의 본회의장.<span class="credit">Chaddy, <a href="https://commons.wikimedia.org/wiki/File:Bundestag_Plenarsaal_24.06.2023_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **2020년 개정:** 할레 유대교 회당 공격(2019) 및 하나우 공격(2020) 이후 무기법이 추가 개정되어 허가 발급 전 국내 정보기관(헌법보호청, Verfassungsschutz)에 대한 조회를 포함한 신원조회를 강화하였다.
 
 ## 유럽인권협약 및 EU
@@ -112,6 +123,11 @@ lastUpdated: "2026-03-11"
 ### EU 총기지침
 
 유럽총기지침(Directive 91/477/EEC)은 1991년에 원래 제정되고 Directive 2008/51/EC 및 Directive (EU) 2017/853으로 대폭 개정되어 EU 내 총기의 취득, 소유 및 이전에 관한 최소한의 통일 기준을 수립한다. 지침은 총기를 네 가지 범주로 분류한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="EU 총기 지침의 공동 입법자인 유럽의회의 본회의장." loading="lazy" />
+<figcaption>EU 총기 지침의 공동 입법자인 유럽의회의 본회의장.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | 범주 | 설명 | 규제 접근법 |
 |------|------|-------------|
@@ -126,11 +142,21 @@ lastUpdated: "2026-03-11"
 
 유럽인권재판소는 협약상 개인의 무기 소유 권리를 인정하지 않았다. 그러나 재판소는 제2조(생명권) 및 제8조(사생활) 렌즈를 통해 총기 관련 쟁점을 다루어 왔다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 법정." loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Kotilainen and Others v. Finland (Application No. 62439/12, 2020):** 재판소는 요켈라 학교 총격(2007) 및 카우하요키 학교 총격(2008) 이후 핀란드의 총기 허가 제도를 심사하여, 제2조가 국가에 생명에 대한 예견 가능한 위협을 방지하기 위해 적절한 총기 허가 절차를 수립하고 시행할 적극적 의무를 부과한다고 판시하였다.
 
 ### 무기거래조약(ATT)
 
 무기거래조약(ATT)은 2013년 4월 2일 UN 총회에서 채택되고 2014년 12월 24일 발효되어 재래식 무기의 국경 간 거래에 관한 국제 기준을 수립한다. 조약은 당사국에 수출된 무기가 심각한 국제인도법 위반에 사용될 위험을 평가하도록 요구하며, 지배적 위험이 존재하는 경우 수출 허가를 거부하도록 요구한다. 2026년 기준 113개국이 당사국이다. 미국은 서명하였으나 비준하지 않았다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg/1280px-Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg" alt="뉴욕 유엔 본부. 유엔 총회는 2013년 무기거래조약을 채택했다." loading="lazy" />
+<figcaption>뉴욕 유엔 본부. 유엔 총회는 2013년 무기거래조약을 채택했다.<span class="credit">Jakub Hałun, <a href="https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations,_New_York_City,_20231001_1103_1006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

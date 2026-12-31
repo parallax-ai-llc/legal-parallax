@@ -4,7 +4,8 @@ name: "Retention of Title: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Commercial and Property Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG"
+imageCredit: "ComQuat, <a href=\"https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Retention_of_title"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ The Korean Supreme Court has developed the scope and effects of retention of tit
 - **Supreme Court Decision 2003Da30463 (2005):** Addressed the conflict between a retention of title seller and a bona fide purchaser from the buyer. The Court held that a buyer in possession of goods subject to retention of title may transfer ownership to a bona fide third party under the Civil Code's bona fide acquisition rules (Article 249), extinguishing the seller's retained title.
 - **Supreme Court Decision 2010Da49752 (2012):** Held that where the buyer resells goods subject to retention of title before full payment, the seller's retained title is extinguished by the resale to a bona fide purchaser, and the seller has only a personal claim against the buyer for the unpaid price.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea, which developed retention of title through case law." loading="lazy" />
+<figcaption>The Supreme Court of Korea, which developed retention of title through case law.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Extended and Enlarged Retention of Title
 
 Korean law has not developed extended or enlarged retention of title to the same degree as German law. The Korean Supreme Court has not authoritatively recognized a verlängerter Eigentumsvorbehalt equivalent (assignment of resale proceeds to the original seller) or a Kontokorrentvorbehalt (retention securing all claims between the parties). In practice, Korean suppliers seeking extended protection rely on the 2010 Act on Security over Movable Property to register a security interest in the buyer's inventory or receivables.
@@ -58,6 +64,11 @@ Under the Debtor Rehabilitation and Bankruptcy Act (채무자 회생 및 파산�
 ### Legal Framework
 
 The United States takes a fundamentally different approach to retention of title, recharacterizing it as a security interest under UCC Article 9 rather than recognizing it as retained ownership.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Uniform_Commercial_Code.jpg/1280px-Uniform_Commercial_Code.jpg" alt="The Uniform Commercial Code, whose Article 9 treats retention of title as a security interest." loading="lazy" />
+<figcaption>The Uniform Commercial Code, whose Article 9 treats retention of title as a security interest.<span class="credit">Coolcaesar at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Uniform_Commercial_Code.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **UCC § 2-401(1):** Any retention or reservation by the seller of the title (property) in goods shipped or delivered to the buyer is limited in effect to a reservation of a security interest. This provision, together with the definition of "security interest" in § 1-201(b)(35), means that a seller who purports to retain title to goods delivered to the buyer is deemed to have created an Article 9 security interest, not retained ownership.
 
@@ -170,6 +181,11 @@ The cross-border effectiveness of retention of title within the EU remains probl
 
 - **CJEU, Lutz v. Bäuerle (Case C-557/13, 2015):** Addressed the interplay between retention of title and the EU Insolvency Regulation, holding that the effects of insolvency proceedings on a pending lawship concerning an asset belonging to the insolvency estate are governed by the law of the member state of the opening of proceedings.
 - **CJEU, Senior Home (Case C-195/15, 2016):** Clarified the application of Article 10 in cross-border retention of title scenarios, affirming the protection of seller's rights where the goods are located in a different member state.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Sign_in_front_of_the_CJEU_complex_March_2023.png" alt="The Court of Justice of the European Union in Luxembourg." loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg.<span class="credit">Luxofluxo, <a href="https://commons.wikimedia.org/wiki/File:Sign_in_front_of_the_CJEU_complex_March_2023.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

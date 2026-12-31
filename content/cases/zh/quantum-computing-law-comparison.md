@@ -4,7 +4,8 @@ name: "量子计算监管：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "科技监管"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/IBM_Quantum_System_One.jpg/1280px-IBM_Quantum_System_One.jpg"
+imageCredit: "OJB Quantum, <a href=\"https://commons.wikimedia.org/wiki/File:IBM_Quantum_System_One.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Quantum_computing"
 lastUpdated: "2026-03-16"
@@ -66,6 +67,11 @@ lastUpdated: "2026-03-16"
 - **NIST后量子密码标准（2024年8月）：** NIST最终确定了三项后量子密码标准：FIPS 203（ML-KEM，基于CRYSTALS-Kyber）、FIPS 204（ML-DSA，基于CRYSTALS-Dilithium）和FIPS 205（SLH-DSA，基于SPHINCS+）。基于FALCON的第四项标准预计于2025年发布。
 - **CHIPS and Science Act (Pub. L. 117-167, 2022)：** 授权为量子信息科学研究提供大量资金，包括量子计算人才培养和国家量子倡议咨询委员会的相关条款。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/NIST_campus_aerial_2019.jpg/1280px-NIST_campus_aerial_2019.jpg" alt="马里兰州盖瑟斯堡NIST园区航拍" loading="lazy" />
+<figcaption>位于马里兰州盖瑟斯堡的美国国家标准与技术研究院（NIST）园区。NIST于2024年8月最终确定了后量子密码标准FIPS 203、204和205。<span class="credit">Antony-22, <a href="https://commons.wikimedia.org/wiki/File:NIST_campus_aerial_2019.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 出口管制
 
 工业与安全局（BIS）逐步收紧了对量子技术的出口管制：
@@ -80,6 +86,11 @@ lastUpdated: "2026-03-16"
 - **United States v. Jin (2023)：** 司法部起诉一名前谷歌工程师涉嫌窃取与超导量子比特架构和量子算法相关的量子计算商业秘密，指控违反Economic Espionage Act (18 U.S.C. § 1831)和Defend Trade Secrets Act (18 U.S.C. § 1836)。
 - **CISA量子准备咨询（2024年）：** 网络安全和基础设施安全局发布了约束性操作指令，要求联邦民用机关完成密码盘点，并识别最易受"先收集后解密"攻击的系统。
 - **NSA CNSA 2.0套件（2022年）：** NSA发布了商业国家安全算法套件2.0，制定了国家安全系统向量子抗性算法过渡的时间表，要求软件在2030年前、固件和硬件在2033年前强制采用ML-KEM和ML-DSA。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Wire_Bonded_Superconducting_Quantum_Chip_with_6_Transmons_001.png/1280px-Wire_Bonded_Superconducting_Quantum_Chip_with_6_Transmons_001.png" alt="带有六个transmon量子比特的引线键合超导量子芯片渲染图" loading="lazy" />
+<figcaption>带有六个transmon量子比特的超导量子芯片渲染图，即商业秘密刑事案件所涉的量子比特架构类型。<span class="credit">OJB Quantum, <a href="https://commons.wikimedia.org/wiki/File:Wire_Bonded_Superconducting_Quantum_Chip_with_6_Transmons_001.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 德国
 
@@ -101,11 +112,21 @@ lastUpdated: "2026-03-16"
 
 德国量子计算倡议（在COVID-19经济复苏计划下获得21亿欧元资助）旨在构建有竞争力的量子计算生态系统，于利希超级计算中心运营IBM和IQM量子系统，向德国和欧洲研究人员开放。该倡议还资助德国航空航天中心（DLR）光子量子计算机的开发。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Juelich_FZJ_JSC_a.jpg/1280px-Juelich_FZJ_JSC_a.jpg" alt="于利希研究中心的于利希超级计算中心" loading="lazy" />
+<figcaption>于利希研究中心的于利希超级计算中心，运营供德国和欧洲研究人员使用的量子系统。<span class="credit">JiriMatejicek, <a href="https://commons.wikimedia.org/wiki/File:Juelich_FZJ_JSC_a.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 重要案例
 
 - **BSI关键基础设施量子风险评估（2025年）：** BSI完成了对德国关键基础设施领域量子脆弱性的全面评估，发现65%的能源电网通信系统和72%的电信骨干加密依赖量子脆弱算法，促使根据BSI-KritisV制定强制迁移时间表。
 - **BAFA量子出口拒绝（2024年）：** BAFA拒绝了向与中国国家量子研究计划相关实体出口量子计算组件的出口许可申请，基于对军事最终用途的担忧，适用EU Dual-Use Regulation第4条下的全面管制。
 - **弗劳恩霍夫-IBM量子合作审查（2023年）：** 联邦卡特尔局（Bundeskartellamt）审查了弗劳恩霍夫协会与IBM量子计算访问战略合作伙伴关系的竞争影响，依据竞争法批准了该安排，同时指出需遵守开放访问原则。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/IBM_Q_system_%28Fraunhofer_2%29.jpg/1280px-IBM_Q_system_%28Fraunhofer_2%29.jpg" alt="德国埃宁根的IBM Quantum System One" loading="lazy" />
+<figcaption>与弗劳恩霍夫协会合作运营的德国埃宁根IBM Quantum System One，该合作曾接受联邦卡特尔局审查。<span class="credit">IBM Research, <a href="https://commons.wikimedia.org/wiki/File:IBM_Q_system_(Fraunhofer_2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## ECHR / 欧盟框架
 

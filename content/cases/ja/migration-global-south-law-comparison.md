@@ -4,7 +4,8 @@ name: "移住と強制移動：グローバルサウス法比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "移民法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Frontera_San_Antonio_-_C%C3%BAcuta_%282018%29_01.jpg/1280px-Frontera_San_Antonio_-_C%C3%BAcuta_%282018%29_01.jpg"
+imageCredit: "Proveaong, <a href=\"https://commons.wikimedia.org/wiki/File:Frontera_San_Antonio_-_C%C3%BAcuta_(2018)_01.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Forced_displacement"
 lastUpdated: "2026-03-17"
@@ -29,6 +30,11 @@ lastUpdated: "2026-03-17"
 ### 戸籍制度と国内移住
 
 中国の国内移住制度は、1958年1月9日に全国人民代表大会常務委員会が制定した中華人民共和国戸籍登記条例（中华人民共和国户口登记条例）に基盤を置いている。この基本的規制は戸籍制度を確立し、すべての市民に地元当局への登記を義務付け、種類（農業/非農業）および所在地により個人を分類している。カースト差別に関する文書で論じたとおり、戸籍制度は国内移住者の目的地都市への統合に構造的障壁を生み出している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%B1%85%E6%B0%91%E6%88%B7%E5%8F%A3%E7%B0%BF.jpg/960px-%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%B1%85%E6%B0%91%E6%88%B7%E5%8F%A3%E7%B0%BF.jpg" alt="中華人民共和国の居民戸口簿" loading="lazy" />
+<figcaption>中華人民共和国の居民戸口簿<span class="credit">中华人民共和国政府, <a href="https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%B1%85%E6%B0%91%E6%88%B7%E5%8F%A3%E7%B0%BF.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 中国の国内移住の規模は世界的に比類がない。国家統計局（NBS）は2023年に3億7,600万人の国内移住者（人口流動）を報告し、そのうち約1億7,200万人が省間移住者であった。この流動人口（流动人口）は――米国の人口全体にほぼ匹敵し――戸籍の地位に基づく公共サービスへの差別的アクセスの制度に直面している。
 
@@ -78,6 +84,11 @@ COVID-19ロックダウン危機は最高裁判所の重要な介入を引き起
 - **In Re: Problems and Miseries of Migrant Labourers (2020)**において、最高裁判所は移住者危機を職権（suo motu）で認知し、州政府に対し立ち往生した労働者に食料、避難所、および交通手段を提供するよう指示した。裁判所は移住労働者の登記、無償交通の運行、および帰還時のMGNREGAに基づく雇用の提供を要求する命令を発した。
 - **Alakh Alok Srivastava v. Union of India (2020)**において、裁判所は鉄道線路上を歩く移住者の困窮に対処し、移住者に交通費を課してはならないと指示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Supreme_Court_of_India_-_Central_Wing.jpg" alt="ニューデリーのインド最高裁判所" loading="lazy" />
+<figcaption>ニューデリーのインド最高裁判所<span class="credit">MohitSingh, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_-_Central_Wing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 市民権と越境移住
 
 インドの越境移住問題は市民権法と交差する。**2019年市民権改正法（CAA）**は1955年市民権法を改正し、2014年12月31日以前にインドに入国したアフガニスタン、バングラデシュ、およびパキスタンからの迫害された宗教的少数派（ヒンドゥー教徒、シク教徒、仏教徒、ジャイナ教徒、パルシー、キリスト教徒）に対する迅速な市民権を付与した。同法のイスラム教徒の除外は大規模な抗議を引き起こし、第14条（平等権）に違反するとして異議申立てがなされた。最高裁判所はCAAの合憲性についてまだ最終判決を下していないが、実施規則は2024年3月に告示された。
@@ -93,6 +104,11 @@ COVID-19ロックダウン危機は最高裁判所の重要な介入を引き起
 - **第21条第1項：** すべての者は移動の自由に対する権利を有する。
 - **第21条第3項：** すべての市民は共和国のいかなる場所にも入国し、滞在し、居住する権利を有する。
 - **第22条：** すべての市民は自由に職業、職種、または専門を選択する権利を有する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="ヨハネスブルグの南アフリカ憲法裁判所" loading="lazy" />
+<figcaption>ヨハネスブルグの南アフリカ憲法裁判所<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 南アフリカは約25万人の認定難民および庇護申請者を受け入れており、主にコンゴ民主共和国、ソマリア、エチオピア、およびジンバブエからの者である。難民法はノン・ルフールマン（第2条）、就労および就学の権利（第27条(f)）、および基本的サービスへのアクセスを規定している。しかし、庇護制度は慢性的な滞留に直面しており（2024年時点で18万件以上の未処理申請）、2017年の改正は入国後5日以内の庇護申請提出義務を含む制限を導入した。
 
@@ -149,6 +165,11 @@ COVID-19ロックダウン危機は最高裁判所の重要な介入を引き起
 
 - **Sentencia T-025/2004：** コロンビア憲法裁判所は避難民の権利を保護する政府の不作為に関し「違憲状態」（estado de cosas inconstitucional）を宣言し、Auto機制を通じて400以上のフォローアップ命令を発出し、政府に具体的な措置を指示した。
 - **2011年法律第1448号（被害者・土地返還法）：** 被害者の賠償と土地返還のための包括的枠組みを確立し、専門の土地返還裁判官を設置し、土地放棄に関する立証責任を転換した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Venezuelans_on_C%C3%BAcuta_streets.jpg/1280px-Venezuelans_on_C%C3%BAcuta_streets.jpg" alt="コロンビア・ククタの街頭にいるベネズエラ移民" loading="lazy" />
+<figcaption>コロンビア・ククタの街頭にいるベネズエラ移民<span class="credit">PROVEA, <a href="https://commons.wikimedia.org/wiki/File:Venezuelans_on_C%C3%BAcuta_streets.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 東南アジア
 

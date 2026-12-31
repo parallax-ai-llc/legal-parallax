@@ -4,7 +4,8 @@ name: "Ernährungssouveränität: Ein rechtsvergleichender Überblick"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Agrarrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Korea-Damyang-Rice_paddy_field-01.jpg"
+imageCredit: "yong chern lee from seoul, korea, <a href=\"https://commons.wikimedia.org/wiki/File:Korea-Damyang-Rice_paddy_field-01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Food_sovereignty"
 lastUpdated: "2026-03-16"
@@ -69,6 +70,11 @@ Die Vereinigten Staaten nähern sich Ernährungssystemen hauptsächlich durch ei
 
 Der Agricultural Act (Farm Bill), etwa alle fünf Jahre neu erlassen, ist das Sammelgesetz, das die bundesstaatliche Lebensmittel- und Agrarpolitik regelt. Die jüngste Ermächtigung, der Agriculture Improvement Act von 2018 (P.L. 115-334), deckt Rohstoffprogramme, Naturschutz, Handel, Ernährungshilfe (SNAP), Ernteversicherung, Forschung und ländliche Entwicklung ab.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="Westfassade des Kapitols der Vereinigten Staaten, Sitz des Kongresses" loading="lazy" />
+<figcaption>Westfassade des Kapitols der Vereinigten Staaten, Sitz des Kongresses<span class="credit">Architect of the Capitol (derivative work: O.J.), <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Titel I -- Rohstoffe:** Price Loss Coverage (PLC) und Agriculture Risk Coverage (ARC) bieten antizyklische Unterstützung für Erzeuger abgedeckter Rohstoffe (Weizen, Mais, Sojabohnen, Reis, Erdnüsse und andere Feldfrüchte). Diese Subventionen wurden in der WTO-Streitbeilegung angefochten, insbesondere in United States -- Subsidies on Upland Cotton (DS267), wo Brasilien erfolgreich US-Baumwollsubventionen anfocht.
 
 **Handelsförderung:** Titel III des Farm Bill ermächtigt das Market Access Program (MAP) und das Foreign Market Development (FMD) Program, die Exportförderaktivitäten finanzieren. Die USA sind historisch der weltweit größte Agrarexporteur und haben Handelsverhandlungen genutzt, um ausländische Märkte für US-Agrarprodukte zu öffnen, oft auf Kosten der Ernährungssouveränitätsansprüche importierender Länder.
@@ -122,6 +128,11 @@ Das Grundstückverkehrsgesetz schränkt den Verkauf landwirtschaftlicher Fläche
 ### Gemeinsame Agrarpolitik der EU
 
 Die durch die Artikel 38-44 des Vertrags über die Arbeitsweise der Europäischen Union (AEUV) begründete GAP hat sich von einer produktionsorientierten Politik zu einer Politik entwickelt, die sich zunehmend mit ökologischer Nachhaltigkeit, Lebensmittelqualität und ländlicher Entwicklung befasst. Der GAP-Rahmen 2023-2027 führt verstärkte Konditionalitäten (früher Cross-Compliance), Öko-Regelungen, die Zahlungen mit Umweltpraktiken verknüpfen, und Anforderungen an GAP-Strategiepläne ein.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission" loading="lazy" />
+<figcaption>Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Vom-Hof-auf-den-Tisch-Strategie
 

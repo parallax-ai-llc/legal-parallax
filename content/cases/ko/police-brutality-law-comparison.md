@@ -4,7 +4,8 @@ name: "경찰 폭력 및 과잉 진압: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "시민권", "헌법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/George_Perry_Floyd_Square_sign_May_25_2022.jpg/1280px-George_Perry_Floyd_Square_sign_May_25_2022.jpg"
+imageCredit: "Chad Davis, <a href=\"https://commons.wikimedia.org/wiki/File:George_Perry_Floyd_Square_sign_May_25_2022.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Police_brutality"
 lastUpdated: "2026-03-11"
@@ -121,6 +122,11 @@ lastUpdated: "2026-03-11"
 | Pearson v. Callahan | 2009 | 법원은 적격면책을 임의의 순서로 검토할 수 있으며, 헌법 위반 여부를 결정할 필요가 없다 |
 | Kingsley v. Hendrickson | 2015 | 재판 전 구금자의 과잉 진압 청구는 객관적 불합리성만 요구하며, 해할 의도(subjective intent to harm)는 불필요하다 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Tennessee v. Garner(1985)와 Graham v. Connor(1989)에서 경찰 무력 사용의 헌법적 한계를 정한 미국 연방대법원." loading="lazy" />
+<figcaption>Tennessee v. Garner(1985)와 Graham v. Connor(1989)에서 경찰 무력 사용의 헌법적 한계를 정한 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 헌법적 기초
@@ -216,6 +222,11 @@ StGB 제340조는 직권범죄(Offizialdelikt)에 해당하여, 피해자의 고
 | Rehbock v. Slovenia | 2000 | 체포 중 과잉 진압(턱뼈 골절)은 제3조 위반; 개인이 경찰 구금 중 부상을 입은 경우 타당한 설명을 제공할 입증 책임이 정부에 전환됨 |
 | Bouyid v. Belgium | 2015 | 구금자에 대한 경찰의 단 한 번의 폭행(뺨 때림)도 제한적 물리적 영향에 관계없이 제3조를 위반하는 굴욕적 처우에 해당 |
 | Makaratzis v. Greece | 2004 | 자동차 추격 중 통제되지 않은 경찰 총격은 제2조 위반; 회원국은 치명적 물리력 사용을 규율하는 적절한 법적·행정적 체계를 갖추어야 함 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU 기본권헌장
 

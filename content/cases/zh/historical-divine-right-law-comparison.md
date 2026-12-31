@@ -4,7 +4,8 @@ name: "神权与神圣王权：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "宪法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Louis_XIV_of_France.jpg/1280px-Louis_XIV_of_France.jpg"
+imageCredit: "Hyacinthe Rigaud, <a href=\"https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Divine_right_of_kings"
 lastUpdated: "2026-03-16"
@@ -36,6 +37,11 @@ lastUpdated: "2026-03-16"
 
 苏美尔语ensi（城市长官，字面意为"犁的主人"）和lugal（"大人"，国王）之间的区分具有重要的宪法含义。ensi作为其守护神的管家治理单一城市，代神持有该城的土地。lugal行使更广泛的主权，通常统治多个城市。从ensi到lugal治理的过渡，在拉格什乌鲁卡基那的改革（约公元前2350年）中有所记录，涉及王权法律权威的扩大，乌鲁卡基那以受宁吉尔苏直接委托"恢复从前的法令"来为此辩护——这是一个神圣授权法律改革的早期范例。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG/1280px-P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG" alt="汉谟拉比法典石碑顶部浮雕：国王从太阳神沙玛什手中接受权威。" loading="lazy" />
+<figcaption>汉谟拉比法典石碑顶部浮雕：国王从太阳神沙玛什手中接受权威。<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 埃及法老的神性
 
 埃及发展出古代世界中最绝对的神权王制形式。与作为神灵管家的美索不达米亚统治者不同，法老自身就是神灵——活的荷鲁斯化身、拉之子，死后与奥西里斯合一。这一神学不是隐喻性的，而是构成了埃及法律和治理的基本宪法原则。金字塔铭文（约公元前2400-2300年），现存最古老的埃及宗教文献体系，以明确的法律术语阐述了国王的神圣本质：法老是"伟大的神"（ntr aa），他的话语就是法律，因为那是神性本身的发言。
@@ -59,6 +65,11 @@ lastUpdated: "2026-03-16"
 将帝国主权结晶化的法律学说是lex regia，Ulpian曾提及（Digest 1.4.1）："君主所决定者具有法律效力，因为根据关于其统治权的lex regia，人民将其全部权力和权威转让给他并归于他"（Quod principi placuit legis habet vigorem, cum lege regia, quae de imperio eius lata est, populus ei et in eum omne suum imperium et potestatem concessit）。这一表述同时将帝国权威建立在人民委托之上，又使其在实践中成为绝对的。
 
 后君士坦丁时代的转变将帝国权威与基督教神学融合。Eusebius of Caesarea的Vita Constantini（约337年）将基督教皇帝呈现为上帝在地上的代理人，统治地上帝国如同上帝天国的映像。查士丁尼一世（在位527-565年）在Corpus Juris Civilis中将这一综合推向其逻辑结论。Novel 6（535年）宣布祭司权和帝国权是"上帝赐予人类的两大恩赐"，而Institutes（I.2.6）确认皇帝的立法意志具有法律效力，因为人民已通过lex regia将所有权威转让给他。学说汇纂的编纂保存并系统化了这些学说，创造了中世纪和近代早期主权理论据以构建的文本基础。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Statue-Augustus.jpg/1280px-Statue-Augustus.jpg" alt="罗马首位皇帝奥古斯都的第一门像（梵蒂冈博物馆）。" loading="lazy" />
+<figcaption>罗马首位皇帝奥古斯都的第一门像（梵蒂冈博物馆）。<span class="credit">Till Niermann, <a href="https://commons.wikimedia.org/wiki/File:Statue-Augustus.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 东亚法律
 
@@ -106,6 +117,11 @@ Al-Mawardi（972-1058年）在其开创性论著al-Ahkam al-Sultaniyya（《政�
 
 法国理论家Jacques-Bénigne Bossuet在Politique tirée des propres paroles de l'Écriture Sainte（《取自圣经原话的政治学》，1709年遗作出版）中阐述了最系统的神权声明。Bossuet从圣经论证王权是神圣的（国王是"上帝的仆人"）、父权性的（以父权为模型）、绝对的（不受任何世俗法庭管辖）且须合乎理性的（国王须依法治理）。绝对权威与理性约束之间的表面矛盾通过Bossuet在专断政府（不合法的）与绝对政府（管辖权无限但受理性和神法约束的）之间的区分得到化解。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/James_I_of_England_by_Daniel_Mytens.jpg/1280px-James_I_of_England_by_Daniel_Mytens.jpg" alt="著有《自由君主制的真正法律》（1598年）的英格兰国王詹姆斯一世，丹尼尔·米滕斯绘（1621年）。" loading="lazy" />
+<figcaption>著有《自由君主制的真正法律》（1598年）的英格兰国王詹姆斯一世，丹尼尔·米滕斯绘（1621年）。<span class="credit">Daniël Mijtens, <a href="https://commons.wikimedia.org/wiki/File:James_I_of_England_by_Daniel_Mytens.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 普通法的起源
 
 ### 盎格鲁-撒克逊的神圣王权
@@ -123,6 +139,11 @@ Sir John Fortescue在De Laudibus Legum Angliae（约1470年）和The Governance 
 ### 宪政安排
 
 Bill of Rights 1689和Act of Settlement 1701完成了英格兰神权理论向君主立宪制的转变。Act of Settlement通过根据议会法律和宗教资格（排除天主教徒和与天主教徒结婚者）来规范继承，最终确立了王冠是依法持有而非依无条件神权持有的原则。William Blackstone在Commentaries on the Laws of England（1765-69年）中总结了由此产生的宪法地位："此外，国王不仅不能做错事，甚至不能想错事；他永远不可能意图做不当之事；他身上没有愚昧或软弱"（I.iii）——这一表述在保留王室完美的虚构的同时，将实际权力置于对议会负责的大臣手中。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/English_Bill_of_Rights_of_1689.jpg" alt="将王室征税权与中止法律权置于议会之下的1689年《权利法案》。" loading="lazy" />
+<figcaption>将王室征税权与中止法律权置于议会之下的1689年《权利法案》。<span class="credit">Parliament of the United Kingdom, <a href="https://commons.wikimedia.org/wiki/File:English_Bill_of_Rights_of_1689.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 历史意义与现代遗产
 

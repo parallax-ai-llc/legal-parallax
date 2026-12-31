@@ -4,7 +4,8 @@ name: "プラットフォーム責任：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["テクノロジー法", "インターネット法", "コンテンツ規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg"
+imageCredit: "EmDee, <a href=\"https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Section_230"
 lastUpdated: "2026-03-11"
@@ -51,6 +52,11 @@ KCSCは広範なコンテンツ審査権限を行使しており、韓国法ま�
 
 韓国の刑事名誉毀損制度はプラットフォーム責任に重大な影響を与えている。ICN法第70条に基づき、名誉を毀損する意図をもって電気通信ネットワークを通じて虚偽の情報を流通させた場合、最長7年の懲役刑が科される。この規定はオンライン上の言論に対する萎縮効果について批判されてきたが、憲法裁判所は2016年にその合憲性を支持した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="ソウル・斎洞にある韓国憲法裁判所。" loading="lazy" />
+<figcaption>ソウル・斎洞にある韓国憲法裁判所。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### 法的枠組み
@@ -67,6 +73,11 @@ KCSCは広範なコンテンツ審査権限を行使しており、韓国法ま�
 
 **Moody v. NetChoice, LLC (2024)：** 最高裁判所はプラットフォームのコンテンツモデレーション能力を制限するフロリダ州およびテキサス州の法律を扱い、プラットフォームの編集上の決定は合衆国憲法修正第1条によって保護されると判示しつつ、法律の範囲についてのさらなる分析のために差し戻した。この判決はプラットフォームのコンテンツキュレーションが表現活動であることを再確認した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="2023年にGonzalez v. GoogleとTwitter v. Taamnehを審理した合衆国最高裁判所。" loading="lazy" />
+<figcaption>2023年にGonzalez v. GoogleとTwitter v. Taamnehを審理した合衆国最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Gonzalez v. Google LLC (2023)：** 最高裁判所はアルゴリズムによるコンテンツ推奨がプラットフォームを中立的なホストからアクティブなパブリッシャーに変えるかどうかの問題に踏み込むことを避け、第9巡回区の判決を限定的な根拠で破棄し、第230条の範囲を解決しなかった。
 
 **Twitter, Inc. v. Taamneh (2023)：** 最高裁判所は、プラットフォームがテロ組織の投稿したコンテンツを含むユーザー生成コンテンツをホスティングするだけでは、より具体的な援助がない限り、テロリズムを「幇助」することにはならないと判示した。
@@ -80,6 +91,11 @@ KCSCは広範なコンテンツ審査権限を行使しており、韓国法ま�
 ### 法的枠組み
 
 ドイツはNetzDGを通じて法定のプラットフォーム・コンテンツ削除義務の先駆者となり、世界的に類似の法制度に影響を与えた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="ドイツ連邦議会が置かれたベルリンの国会議事堂。" loading="lazy" />
+<figcaption>ドイツ連邦議会が置かれたベルリンの国会議事堂。<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **ネットワーク執行法（Netzwerkdurchsetzungsgesetz, NetzDG、2017年）：** 2017年9月1日に制定され同年10月1日に施行されたNetzDGは、ドイツ国内で200万人以上の登録ユーザーを有するソーシャルネットワーク・プラットフォームに適用される。主要義務：
 
@@ -131,6 +147,11 @@ NetzDGは過剰ブロッキング――プラットフォームが規制リス�
 ### 欧州人権裁判所
 
 **Delfi AS v. Estonia (Application No. 64569/09, 大法廷 2015年6月16日判決)：** 大法廷は、商業的ニュースポータルに対する名誉毀損的ユーザーコメントについてエストニア裁判所が責任を課したことが第10条に違反しないと判示した。裁判所は、当該ポータルがコメントセクションを経済的利益のために運営し、自動フィルターを通じてある程度の管理を行使しており、問題のコメントは明白に名誉毀損的であったことを認定した。この判決は、コメントセクションを持つ商業的に運営されたプロフェッショナルなニュースポータルに限定される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Magyar Tartalomszolgáltatók Egyesülete (MTE) v. Hungary (Application No. 22947/13, 2016年2月2日判決)：** 裁判所は、ハンガリーの裁判所が非営利のインターネットコンテンツ・プロバイダおよび自主規制団体に対して攻撃的な（しかし名誉毀損的ではない）ユーザーコメントについて責任を課したことが第10条違反であると認定した。裁判所はDelfiを区別し、コメントがヘイトスピーチや煽動ではなく単に攻撃的であったこと、および被告がユーザーのエンゲージメントから利益を得る商業的主体ではなかったことを強調した。
 

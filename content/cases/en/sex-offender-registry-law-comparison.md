@@ -4,7 +4,8 @@ name: "Sex Offender Registry: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Procedure", "Public Safety", "Privacy Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Bonn_Bundesamt_f%C3%BCr_Justiz.jpg/1280px-Bonn_Bundesamt_f%C3%BCr_Justiz.jpg"
+imageCredit: "Leit, <a href=\"https://commons.wikimedia.org/wiki/File:Bonn_Bundesamt_f%C3%BCr_Justiz.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sex_offender_registry"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Sex offender registries -- systems requiring persons convicted of sexual offense
 ### Legal Framework
 
 South Korea's sex offender registry system has been progressively strengthened since its establishment, driven by high-profile sexual violence cases that generated intense public demand for accountability and transparency.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="The Constitutional Court of Korea in Seoul. It has reviewed the scope of registration and disclosure of sex offenders' personal information several times." loading="lazy" />
+<figcaption>The Constitutional Court of Korea in Seoul. It has reviewed the scope of registration and disclosure of sex offenders' personal information several times.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### Registration and Notification System
 
@@ -80,6 +86,11 @@ South Korea became the first country in Asia to authorize chemical castration (�
 
 The United States maintains the most comprehensive and expansive sex offender registry system in the world, operating at federal, state, and local levels.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="The U.S. Supreme Court building in Washington, D.C. Smith v. Doe (2003) held that Alaska's registry was civil, not punitive, for ex post facto purposes." loading="lazy" />
+<figcaption>The U.S. Supreme Court building in Washington, D.C. Smith v. Doe (2003) held that Alaska's registry was civil, not punitive, for ex post facto purposes.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Federal Legislative History
 
 **Jacob Wetterling Crimes Against Children and Sexually Violent Offender Registration Act (1994):** The first federal sex offender registration law, requiring states to establish registration programs for sex offenders. Named after 11-year-old Jacob Wetterling, abducted in Minnesota in 1989.
@@ -121,6 +132,11 @@ The NSOPW, operated by the U.S. Department of Justice, provides a single online 
 ### Legal Framework
 
 Germany does not maintain a public sex offender registry, reflecting a fundamentally different approach that prioritizes rehabilitation and privacy over public notification. The German framework relies on several alternative mechanisms for managing sex offender risk.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Bundesamt_f%C3%BCr_Justiz%2C_Adenauerallee_99_-_103%2C_001.jpg/1280px-Bundesamt_f%C3%BCr_Justiz%2C_Adenauerallee_99_-_103%2C_001.jpg" alt="The Federal Office of Justice in Bonn, which keeps the Federal Central Criminal Register; Germany has no public sex offender registry." loading="lazy" />
+<figcaption>The Federal Office of Justice in Bonn, which keeps the Federal Central Criminal Register; Germany has no public sex offender registry.<span class="credit">Wolkenkratzer, <a href="https://commons.wikimedia.org/wiki/File:Bundesamt_f%C3%BCr_Justiz,_Adenauerallee_99_-_103,_001.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Extended Certificate of Good Conduct (Erweitertes Führungszeugnis) -- Section 30a BZRG
 
@@ -166,6 +182,11 @@ Periodic calls for a U.S.-style sex offender registry have been made in Germany,
 The ECHR has addressed sex offender registration requirements under the right to private life:
 
 **Gardel v. France, Application No. 16428/05, Judgment of December 17, 2009:** The Court upheld France's sex offender registry (FIJAISV -- Fichier judiciaire automatisé des auteurs d'infractions sexuelles ou violentes) as a proportionate interference with Article 8. The Court considered the legitimate aim of preventing sexual offenses, the limited nature of the data stored, the restricted access to the registry, and the possibility of removal after 30 years (or 20 years for minors).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights. Gardel v. France (2009) upheld inclusion in a non-public sex offender database under Article 8." loading="lazy" />
+<figcaption>Courtroom of the European Court of Human Rights. Gardel v. France (2009) upheld inclusion in a non-public sex offender database under Article 8.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Bouchacourt v. France, Application No. 5335/06, Judgment of December 17, 2009:** Companion case to Gardel, similarly finding no violation where the registration system was accompanied by adequate safeguards.
 

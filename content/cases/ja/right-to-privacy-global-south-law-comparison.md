@@ -4,7 +4,8 @@ name: "プライバシーの権利：グローバルサウスの法的比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "データ保護"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Surveillance_camera_at_Tiananmen_Square%2C_2009.jpg"
+imageCredit: "Andrey Belenko, <a href=\"https://commons.wikimedia.org/wiki/File:Surveillance_camera_at_Tiananmen_Square,_2009.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_privacy"
 lastUpdated: "2026-03-17"
@@ -57,11 +58,21 @@ PIPL（geren xinxi baohu fa）は2021年11月1日に施行され、「個人情�
 
 Justice K.S. Puttaswamy (Retd.) v. Union of India ((2017) 10 SCC 1)は、グローバルサウスの判例法における最も重要なプライバシー判決であると言える。最高裁判所の9人法廷は全員一致で、プライバシーの権利が憲法上保護される基本権であると判示した。主として第21条（生命権および身体の自由）に基づき、また第19条（言論・表現の自由）に基づくものでもある。同判決はM.P. Sharma v. Satish Chandra (1954)およびKharak Singh v. State of UP (1963)を覆し、これらはインド憲法がプライバシーの権利を保護していないと判示していた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Supreme_Court_of_India_-_Central_Wing.jpg" alt="プッタスワミー判決（2017年）でプライバシーを基本権と認めたインド最高裁判所。" loading="lazy" />
+<figcaption>プッタスワミー判決（2017年）でプライバシーを基本権と認めたインド最高裁判所。<span class="credit">en:User:MohitSingh, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_-_Central_Wing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 D.Y. チャンドラチュード判事の主導意見はプライバシーを3つの領域として明示した：最高度の保護を要する親密な領域（最も内的な核心）、私的な領域（家族、婚姻、生殖、住居）、および公的な領域（公共空間におけるプライバシー、情報プライバシー）。裁判所は、プライバシーに対する国家の干渉は3部構成のテストを満たさなければならないと確立した：合法性（法律により規定されていること）、正当な目的（適正な国家目的）、および比例性（適合性、必要性、均衡性）。
 
 ### Aadhaar：世界最大の生体認証システム
 
 Aadhaarシステムは、2016年のAaadhaar法（金融その他の補助金、給付およびサービスの的確な提供）に基づきインド固有識別番号庁（UIDAI）が管理し、13.9億人以上を登録しており、世界最大の生体認証IDシステムである。各住民は生体認証データ（指紋、虹彩スキャン、顔写真）および人口統計情報にリンクされた固有の12桁の識別番号を受け取る。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/AADHAAR_SEVA_KENDRA.jpg/1280px-AADHAAR_SEVA_KENDRA.jpg" alt="アーダール登録センター（Aadhaar Seva Kendra）。" loading="lazy" />
+<figcaption>アーダール登録センター（Aadhaar Seva Kendra）。<span class="credit">Suyash.dwivedi, <a href="https://commons.wikimedia.org/wiki/File:AADHAAR_SEVA_KENDRA.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Justice K.S. Puttaswamy (Retd.) v. Union of India ((2019) 1 SCC 1)（「Aadhaar判決」）において、5人法廷は4対1の多数でAadhaar法の合憲性を支持した。多数意見は、Aadhaarが補助金・給付の配布における漏洩防止という正当な目的に資し、その構造が適切なデータ保護の保障を含んでいると認定した。しかし、裁判所は民間事業体のAaadhaarを本人確認に使用することを認めていた第57条、および司法的監督なしに国家安全保障の利益のために身元情報の開示を認めていた第33条第2項を無効とした。D.Y. チャンドラチュード判事の反対意見は、Aadhaarの枠組み全体が比例性原則に違反し「監視国家」を創出するものであると主張した。
 

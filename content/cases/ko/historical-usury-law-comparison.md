@@ -4,7 +4,8 @@ name: "고리대금법: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사"
 occupation: ["법률사", "비교법", "금융법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg/1280px-Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg"
+imageCredit: "Quinten Metsys, <a href=\"https://commons.wikimedia.org/wiki/File:Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Usury"
 lastUpdated: "2026-03-16"
@@ -46,6 +47,11 @@ lastUpdated: "2026-03-16"
 
 **신바빌로니아 시대**: 이자 관행은 계속 규제되었다. 이율은 수세기에 걸쳐 놀라울 정도로 안정적이어서 은 20%와 곡물 33 1/3%가 관습적 상한으로 지속되었다. 코르넬리아 분쉬의 신바빌로니아 사업 문서(특히 에기비 은행 가문) 연구는 정교한 신용 도구, 복리 이자 계산, 다각화된 대출 관행을 기록한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Cuneiform_tablet-_loan_of_silver_MET_ME86_11_224.jpg" alt="은 대여를 기록한 바빌로니아 쐐기문자 점토판(메트로폴리탄 미술관)." loading="lazy" />
+<figcaption>은 대여를 기록한 바빌로니아 쐐기문자 점토판(메트로폴리탄 미술관).<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_loan_of_silver_MET_ME86_11_224.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 성경의 금지
 
 고대 이스라엘법은 이스라엘인 사이의 이자를 금지하되 외국인과의 거래에서는 허용하였다:
@@ -79,6 +85,11 @@ lastUpdated: "2026-03-16"
 ### 철학적 배경
 
 아리스토텔레스의 정치학(1258b)에서의 고리대금 비판 -- 화폐는 본질적으로 불임이며 번식할 수 없다(tokos, 이자를 뜻하는 그리스어는 "자손"도 의미함) -- 는 서양 사상에 깊은 영향을 미쳤다. 아리스토텔레스에게 돈으로 더 많은 돈을 만드는 것(재화학, chrematistics)은 부자연스러운 것이었는데, 화폐는 단순히 교환의 매개로 발명된 것이기 때문이다. 보에티우스와 중세 번역서를 통해 전해진 이 철학적 논증은 교회법적 금지의 초석이 되었다. 그러나 아리스토텔레스의 재화학에 대한 적대감은 고대 그리스나 로마에서 직접적으로 법적 금지로 이어지지는 않았으며, 이자는 규제된 한도 내에서 일관되게 허용되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Aristotle_Altemps_Inv8575.jpg/1280px-Aristotle_Altemps_Inv8575.jpg" alt="이자를 돈이 돈을 낳는 부자연스러운 것이라 비판한 아리스토텔레스의 흉상(로마 알템프스 궁)." loading="lazy" />
+<figcaption>이자를 돈이 돈을 낳는 부자연스러운 것이라 비판한 아리스토텔레스의 흉상(로마 알템프스 궁).<span class="credit">After Lysippos, <a href="https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 동아시아법
 
@@ -158,6 +169,11 @@ lastUpdated: "2026-03-16"
 
 **토마스 아퀴나스의 분석**: 토마스 아퀴나스는 신학대전(II-II, q. 78)에서 결정적인 철학적 틀을 제공하였다. 아리스토텔레스를 따라 아퀴나스는 화폐가 소비물(음식이나 포도주처럼 사용에서 소비되는 물건)이므로 대출(mutuum)에서 그 "사용"에 대해 부과하는 것은 존재하지 않는 것에 대해 부과하는 것 -- 소비 외에 별도의 사용이 없는 것의 별도의 사용을 파는 것이라고 논증하였다. 이것은 부정의하였다: 매도인에게 속하지 않는 것을 파는 것이었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Gratian.jpg" alt="고전 교회법의 토대인 『교령집』(1140년경)을 편찬한 그라티아누스. 13세기 필사본." loading="lazy" />
+<figcaption>고전 교회법의 토대인 『교령집』(1140년경)을 편찬한 그라티아누스. 13세기 필사본.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Gratian.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 예외의 틀
 
 이론상의 절대적 금지에도 불구하고 중세 법학자들은 실제로 이자를 허용하는 정교한 예외 체계를 발전시켰다:
@@ -201,6 +217,11 @@ lastUpdated: "2026-03-16"
 ### 제레미 벤담과 규제 철폐
 
 제레미 벤담의 *Defence of Usury*(1787년)는 폐지의 철학적 기초를 제공하였다. 벤담은 고리대금법이 온정주의적이고, 비효율적이며, 역효과적이라고 주장하였다: 그것은 신용 공급을 줄이고, 대출을 지하로 몰아넣으며, 합법적 상거래를 방해하였다. 애덤 스미스는 독점과 규제에 일반적으로 반대하면서도 고리대금법에 대한 제한적 옹호를 유지하였으나(국부론, 제2편 제4장), 벤담의 논증이 우세하였다. 1854년 고리대금법 폐지법(17 & 18 Vict., c. 90)은 영국에서 남아 있는 모든 고리대금 규제를 폐지하여, 3세기 전에 시작된 금지에서 자유 시장 대출로의 전환을 완료하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c8/Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg" alt="『고리대 옹호론』(1787)을 쓴 제러미 벤담. 헨리 윌리엄 피커스길 작." loading="lazy" />
+<figcaption>『고리대 옹호론』(1787)을 쓴 제러미 벤담. 헨리 윌리엄 피커스길 작.<span class="credit">Henry William Pickersgill, <a href="https://commons.wikimedia.org/wiki/File:Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 역사적 의의와 현대적 유산
 

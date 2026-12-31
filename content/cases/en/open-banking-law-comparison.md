@@ -4,7 +4,8 @@ name: "Open Banking Regulation: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Financial Regulation"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Euro_bank_notes_centered_%2850s%2C_100s%2C_500s%29%2C_maestro_card%2C_master_card_%E2%80%94_Mattes_2006-05-12.jpg"
+imageCredit: "User:Mattes, <a href=\"https://commons.wikimedia.org/wiki/File:Euro_bank_notes_centered_(50s,_100s,_500s),_maestro_card,_master_card_%E2%80%94_Mattes_2006-05-12.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Open_banking"
 lastUpdated: "2026-03-16"
@@ -40,6 +41,11 @@ South Korea has developed one of the world's most advanced open banking and open
 - **Electronic Financial Transactions Act (전자금융거래법):** Governs electronic payment services and establishes the legal framework for payment initiation and account information services, complementing the MyData regime.
 - **Financial Innovation Support Special Act (금융혁신지원 특별법, 2019):** Establishes a regulatory sandbox for innovative financial services, enabling FinTech companies to test open banking applications under relaxed regulatory conditions for up to four years.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Government_Complex_Seoul_Main_Building.jpg/1280px-Government_Complex_Seoul_Main_Building.jpg" alt="Government Complex Seoul main building" loading="lazy" />
+<figcaption>Government Complex Seoul, home of the Financial Services Commission, which oversees Korea's open banking system.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Government_Complex_Seoul_Main_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Key Principles
 
 South Korea's MyData system launched formally on 1 December 2021, with the Financial Services Commission overseeing the licensing and supervision of MyData operators. As of 2025, over 60 entities hold MyData business licenses, including traditional banks, FinTech startups, and technology companies. The system uses a centralized API infrastructure operated by the Korea Financial Telecommunications and Clearings Institute (KFTC, 금융결제원), providing standardized interfaces for data exchange.
@@ -74,6 +80,11 @@ The United States has moved toward a mandatory open banking framework through th
   - **Implementation Timeline:** Largest data providers (assets > $500 billion) must comply by April 2026; medium institutions by 2027; smaller institutions by 2028-2030.
 - **Gramm-Leach-Bliley Act (GLBA, 15 U.S.C. §§ 6801-6809):** Establishes financial privacy and data security requirements that interact with open banking data sharing, requiring financial institutions to protect consumer financial information through administrative, technical, and physical safeguards.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Consumer_Financial_Protection_Bureau_%2853844898134%29.jpg/1280px-Consumer_Financial_Protection_Bureau_%2853844898134%29.jpg" alt="Consumer Financial Protection Bureau headquarters in Washington, D.C." loading="lazy" />
+<figcaption>Headquarters of the Consumer Financial Protection Bureau, which regulates consumer access to financial data under Section 1033 of the Dodd-Frank Act.<span class="credit">ajay_suresh, <a href="https://commons.wikimedia.org/wiki/File:Consumer_Financial_Protection_Bureau_(53844898134).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### Industry Standards
 
 In the absence of a single mandated API standard, the U.S. open banking ecosystem has relied on industry-led standardization:
@@ -102,6 +113,11 @@ Germany implements the EU's open banking framework through national legislation 
 - **BGB §§ 675c-676c (Payment Services Provisions):** The civil law framework for payment service contracts, including liability allocation for unauthorized transactions (§ 675u: PSP liability with consumer bearing maximum EUR 50 for unauthorized use absent gross negligence) and information obligations.
 - **GDPR and BDSG:** Data sharing under open banking must comply with GDPR requirements, including lawful basis for processing (Article 6), purpose limitation (Article 5(1)(b)), and data subject rights (Articles 15-22). The intersection of PSD2 consent and GDPR consent has been a significant compliance challenge.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg" alt="BaFin office building" loading="lazy" />
+<figcaption>BaFin, the Federal Financial Supervisory Authority, which licenses and supervises payment institutions offering open banking services in Germany.<span class="credit">Thomas Wolf (Der Wolf im Wald), <a href="https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### Key Principles
 
 Germany's implementation of PSD2 has been shaped by several distinctive factors:
@@ -126,6 +142,11 @@ The European Convention on Human Rights provides foundational principles applica
 - **Article 8 -- Right to Respect for Private and Family Life:** Financial data sharing implicates Article 8's protection of personal data as a component of private life. The ECtHR has recognized that financial information constitutes personal data protected under Article 8 (M.N. and Others v. San Marino, 2015, App. No. 28005/12). Any mandatory data-sharing regime must satisfy the Article 8(2) proportionality requirements.
 - **Article 1 of Protocol No. 1 -- Protection of Property:** Financial data held by banks may constitute "possessions" of both the bank (as proprietary business information) and the consumer (as personal data over which the consumer has rights). The compulsory sharing of such data through open banking mandates engages Protocol 1 protections, requiring that data sharing serves a legitimate aim and maintains proportionality.
 - **Article 6 -- Right to a Fair Trial:** Consumers and financial institutions subject to regulatory enforcement under open banking frameworks have the right to fair proceedings, including access to judicial review of regulatory decisions.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7c/Piece_of_Berlin_Wall_in_front_of_the_European_Court_of_Human_Rights%2C_Strasbourg.jpg" alt="Section of the Berlin Wall in front of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg; Article 8 of the Convention protects the privacy of personal financial data.<span class="credit">francois from Strasbourg, france, <a href="https://commons.wikimedia.org/wiki/File:Piece_of_Berlin_Wall_in_front_of_the_European_Court_of_Human_Rights,_Strasbourg.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### EU Legislative Framework
 

@@ -4,7 +4,8 @@ name: "청정 공기에 대한 권리: 비교법적 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "환경법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Seoul_with_lots_of_fine_dust.jpg/1280px-Seoul_with_lots_of_fine_dust.jpg"
+imageCredit: "Hyeonyoung Lee 21, <a href=\"https://commons.wikimedia.org/wiki/File:Seoul_with_lots_of_fine_dust.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_a_healthy_environment"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-16"
 
 심각한 미세먼지 사태에 대한 국민적 분노에 대응하여 2019년 제정된 이 특별법은 국가미세먼지정보센터를 설치하고, 계절적 미세먼지 관리 조치(12월-3월)를 의무화하며, 차량 운행 및 건설 활동 제한을 포함한 긴급 저감 조치를 허가하고, 미세먼지 관리 종합 계획을 수립하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Pollution_in_South-Korea.jpg/1280px-Pollution_in_South-Korea.jpg" alt="미세먼지가 심한 날 한국 도시의 연무." loading="lazy" />
+<figcaption>미세먼지가 심한 날 한국 도시의 연무.<span class="credit">ElisaRoxanna, <a href="https://commons.wikimedia.org/wiki/File:Pollution_in_South-Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **주요 조치:** 고농도 오염 시기에 수도권에서의 배출가스 5등급 차량 운행 제한; 학교 및 공공시설에 대기질 모니터링 의무 설치; 석탄 화력 발전소 계절적 가동 중단; 국가 배출 인벤토리 체계.
 
 ### 수도권 대기질 개선
@@ -65,6 +71,11 @@ lastUpdated: "2026-03-16"
 
 **국가 대기질 기준(NAAQS):** EPA는 6가지 기준 오염물질(PM2.5 및 PM10, 오존, NO2, SO2, CO, 납)에 대해 1차 기준(적절한 안전 여유를 두고 공중 보건 보호)과 2차 기준(가시도, 농작물 및 건축물을 포함한 공공 복지 보호)을 설정한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/President_Richard_Nixon_Signing_the_Clean_Air_Act_of_1970_-_DPLA_-_ac3a845d229fd20c924ced98545a1f71.jpg/1280px-President_Richard_Nixon_Signing_the_Clean_Air_Act_of_1970_-_DPLA_-_ac3a845d229fd20c924ced98545a1f71.jpg" alt="1970년 대기청정법 개정안에 서명하는 닉슨 대통령." loading="lazy" />
+<figcaption>1970년 대기청정법 개정안에 서명하는 닉슨 대통령.<span class="credit">White House Photo Office, <a href="https://commons.wikimedia.org/wiki/File:President_Richard_Nixon_Signing_the_Clean_Air_Act_of_1970_-_DPLA_-_ac3a845d229fd20c924ced98545a1f71.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **2024년 PM2.5 기준 개정:** 2024년 2월, EPA는 연간 PM2.5 기준을 12 μg/m³에서 9 μg/m³로 강화하는 최종 규칙을 발표하였으며, 이는 10년 이상 만의 가장 중요한 강화로 미국 기준을 WHO 권고에 더 가깝게 하였다.
 
 **주 이행 계획(SIP):** 주는 NAAQS를 달성하기 위한 계획을 개발하고 시행해야 하며, 주 계획이 불충분한 경우 EPA가 연방이행계획(FIP)을 부과할 권한을 보유한다.
@@ -74,6 +85,11 @@ lastUpdated: "2026-03-16"
 ### 주요 소송
 
 **Massachusetts v. EPA, 549 U.S. 497 (2007):** 연방대법원은 온실가스가 대기청정법상 "대기 오염물질"이며 EPA가 이를 규제할 권한과 의무가 있다고 판시하였다. 이 획기적 판결은 주가 기후 관련 대기 오염에 대한 연방 기관의 부작위에 이의를 제기할 원고적격을 가짐을 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/EPA_HQ_-_WJ_Clinton_Building_-_Main_entrance_-_2018a.jpg/1280px-EPA_HQ_-_WJ_Clinton_Building_-_Main_entrance_-_2018a.jpg" alt="워싱턴 D.C.의 미국 환경보호청(EPA) 본부." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 환경보호청(EPA) 본부.<span class="credit">Moreau1, <a href="https://commons.wikimedia.org/wiki/File:EPA_HQ_-_WJ_Clinton_Building_-_Main_entrance_-_2018a.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **West Virginia v. EPA, 597 U.S. 697 (2022):** 연방대법원은 "중대한 문제 원칙"을 원용하여, EPA가 대기청정법 제111조 (d)를 사용하여 청정전력계획의 발전원 전환 접근 방식에 의한 전력 부문 배출 감소를 시행할 수 없다고 판시하였다. 이 판결은 EPA가 기존 법적 권한을 통해 기후 변화를 다루는 권한을 크게 제약하였다.
 
@@ -115,6 +131,11 @@ lastUpdated: "2026-03-16"
 
 연방헌법재판소는 이 획기적인 기후 사건에서 독일의 연방기후보호법(Bundes-Klimaschutzgesetz, KSG)이 2030년 이후 기간의 배출 감축 목표가 불충분하게 구체화되어, 과도한 감축 부담을 미래 세대에 사실상 전가하기 때문에 부분적으로 위헌이라고 판시하였다. 법원은 GG 제20a조(자연적 생활 기반을 보호할 국가의 의무)가 기본권과 결합하여, 남은 탄소 예산을 너무 급속히 소비하여 미래 세대가 자유에 대한 불균형적 제한에 직면하게 되는 것을 금지하는 "세대 간 자유의 보장"(intertemporale Freiheitssicherung)을 형성한다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2021년 노이바우어 결정을 내린 카를스루에의 연방헌법재판소." loading="lazy" />
+<figcaption>2021년 노이바우어 결정을 내린 카를스루에의 연방헌법재판소.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **영향:** 이 판결은 독일 정부가 수개월 내에 KSG를 개정하도록 촉발하여, 기후 중립 목표를 2050년에서 2045년으로 앞당기고 중간 목표를 강화하였다.
 
 ### 청정 대기 계획 및 도시 이동성
@@ -140,6 +161,11 @@ lastUpdated: "2026-03-16"
 ### ECHR 판례
 
 **Fadeyeva v. Russia (사건번호 55723/00, 2005년 6월 9일 판결):** 법원은 심각하게 오염된 제철소 인근 주민을 이주시키지 못한 국가의 부작위가 제8조를 위반한다고 판시하였다. 법원은 직접적인 신체적 위해가 없더라도 환경 오염이 일정한 심각성 수준에 도달하면 사생활 및 가정생활에 대한 간섭을 구성할 수 있음을 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="유럽인권재판소 대재판부 법정." loading="lazy" />
+<figcaption>유럽인권재판소 대재판부 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Tatar v. Romania (사건번호 67021/01, 2009년 1월 27일 판결):** 금광에서의 시안화나트륨 유출 이후, 법원은 국가가 신청인을 환경적 피해로부터 보호하지 못한 것이 제8조를 위반한다고 판시하며, 사전주의 원칙과 위험한 활동을 규제할 국가의 적극적 의무를 강조하였다.
 

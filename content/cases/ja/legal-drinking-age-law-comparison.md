@@ -4,7 +4,8 @@ name: "飲酒可能年齢：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["公衆衛生法", "消費者保護", "青少年法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Soju_in_korean_restaurant.JPG/1280px-Soju_in_korean_restaurant.JPG"
+imageCredit: "Clément Bucco-Lechat, <a href=\"https://commons.wikimedia.org/wiki/File:Soju_in_korean_restaurant.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legal_drinking_age"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 
 法的禁止にもかかわらず、韓国では未成年者の飲酒が依然として広く行われている。保健福祉部の2023年調査によると、青少年の約16.8%が過去1年間にアルコールを消費したと報告した。政府は、特に大学入試期間や学校卒業シーズン前後に取締りの強化で対応している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Bottle_soju.jpg/1280px-Bottle_soju.jpg" alt="韓国で最も多く消費される酒である焼酎は、19歳未満には販売できない" loading="lazy" />
+<figcaption>韓国で最も多く消費される酒である焼酎は、19歳未満には販売できない。<span class="credit">gteddy (Pixabay), <a href="https://commons.wikimedia.org/wiki/File:Bottle_soju.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 韓国はOECD諸国の中で一人当たりのアルコール消費量が最も高い国のひとつであり、共同飲酒（회식）の強い文化的伝統を有する。政府は2018年に「健全な飲酒文化キャンペーン」（건전 음주문화 캠페인）を導入し、適度な飲酒慣行の促進と職場環境における飲酒への社会的圧力の軽減を図っている。
 
 ### 飲酒運転改革
@@ -55,6 +61,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 米国は先進国中最も高い法定最低飲酒年齢（MLDA）である21歳を維持しており、この基準は歴史的に新しく、議会の支出権限に憲法上の根拠を置いている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="サウスダコタ対ドール事件(1987年)で連邦の飲酒最低年齢の補助金条件を合憲とした合衆国最高裁判所" loading="lazy" />
+<figcaption>サウスダコタ対ドール事件(1987年)で連邦の飲酒最低年齢の補助金条件を合憲とした合衆国最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **1984年のNational Minimum Drinking Age Act（23 U.S.C. Section 158）：** 1984年7月17日にロナルド・レーガン大統領により署名されたこの法律は、21歳の飲酒年齢を直接的に義務付けるものではないが、各州がアルコール飲料の購入および公共の場での所持の最低年齢を21歳に維持することを連邦道路資金の10%の条件としている。全50州とコロンビア特別区が1988年までに飲酒年齢を21歳に引き上げた（ワイオミング州が最後に遵守した州である）。
 
@@ -104,6 +115,11 @@ National Minimum Drinking Age Act以前は、州の飲酒年齢は18歳から21�
 ### 文化的背景と公衆衛生
 
 ドイツは欧州で最も高い一人当たりアルコール消費量を有する国のひとつであり、年間一人当たり約10.6リットルの純アルコールを消費している。Feierabendbier（仕事終わりのビール）の概念やビアガーデン（Biergärten）、ワイン祭り（Weinfeste）の文化的意義は、アルコールがドイツの社会生活に深く統合されていることを反映している。飲食店法はほとんどのラントでアルコール提供施設の営業を午前5時まで許容しており、一部の法域では閉店時間を設けていない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Biergarten_at_Night_2.JPG/1280px-Biergarten_at_Night_2.JPG" alt="バイエルンのビアガーデン。ドイツではビールとワインは16歳から購入できる" loading="lazy" />
+<figcaption>バイエルンのビアガーデン。ドイツではビールとワインは16歳から購入できる。<span class="credit">Martin Falbisoner, <a href="https://commons.wikimedia.org/wiki/File:Biergarten_at_Night_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 改革提案
 

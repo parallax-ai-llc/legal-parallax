@@ -4,7 +4,8 @@ name: "外国投資規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["企業法", "国際貿易", "国家安全保障"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/United_States_Treasury_building_2023.jpg/1280px-United_States_Treasury_building_2023.jpg"
+imageCredit: "Wisneyykarin, <a href=\"https://commons.wikimedia.org/wiki/File:United_States_Treasury_building_2023.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_direct_investment"
 lastUpdated: "2026-03-11"
@@ -45,6 +46,11 @@ FIPAは開放の推定を確立している：外国投資はネガティブリ�
 ### 投資優遇措置
 
 FIPAは「外国投資支援対象」（외국인투자 지원）に指定された外国投資に対して手厚い優遇措置を提供している：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Songdo_International_Business_District_08.JPG/1280px-Songdo_International_Business_District_08.JPG" alt="外国人投資企業に優遇措置を設ける仁川経済自由区域の松島国際業務地区" loading="lazy" />
+<figcaption>外国人投資企業に優遇措置を設ける仁川経済自由区域の松島国際業務地区<span class="credit">Piotrus, <a href="https://commons.wikimedia.org/wiki/File:Songdo_International_Business_District_08.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | 優遇措置 | 詳細 |
 |---------|------|
@@ -112,6 +118,11 @@ CHIPS法は国内半導体製造および研究に527億ドルの補助金を提
 
 **Elmos Semiconductor（2022年）：** BMWKは、スウェーデン系中国のSilex MicrosystemsによるElmos Semiconductorのウエハ製造部門の買収を禁止し、強化された審査制度下での最初の正式な禁止決定となった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/KUKA_Industrial_Robots_IR.jpg/1280px-KUKA_Industrial_Robots_IR.jpg" alt="KUKAの産業用ロボット。2016年の美的集団(Midea)によるKUKA買収を機に、ドイツは投資審査を強化した" loading="lazy" />
+<figcaption>KUKAの産業用ロボット。2016年の美的集団(Midea)によるKUKA買収を機に、ドイツは投資審査を強化した<span class="credit">Mixabest, <a href="https://commons.wikimedia.org/wiki/File:KUKA_Industrial_Robots_IR.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### EU協調
 
 ドイツはFDI審査規則の協力メカニズムに積極的に参加しており、他の加盟国における外国投資に関する届出を提出し受領している。ドイツの審査決定は欧州委員会の意見とますます連携して行われている。
@@ -121,6 +132,11 @@ CHIPS法は国内半導体製造および研究に527億ドルの補助金を提
 ### FDI審査規則（2019/452）
 
 2020年10月11日から適用される規則2019/452は、加盟国間および委員会とのFDI審査の協力メカニズムを確立している：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧州委員会本部のベルレモン・ビル(ブリュッセル)" loading="lazy" />
+<figcaption>欧州委員会本部のベルレモン・ビル(ブリュッセル)<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **協力メカニズム：** 加盟国は審査中の外国直接投資について委員会および他の加盟国に通知しなければならない。他の加盟国はコメントを提出でき、委員会は拘束力のない意見を発出することができる。最終的な審査決定は投資が行われる加盟国に帰属する。
 

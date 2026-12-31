@@ -4,7 +4,8 @@ name: "Kinderehe: Rechtsvergleichende Analyse"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Strafrecht", "Rechtsvergleichung"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Wedding_band.jpg/1280px-Wedding_band.jpg"
+imageCredit: "Pictureperfect photography, <a href=\"https://commons.wikimedia.org/wiki/File:Wedding_band.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_marriage"
 lastUpdated: "2026-03-11"
@@ -57,6 +58,11 @@ Die Änderung von 2007 beseitigte auch das geschlechtsbasierte Altersgefälle, d
 - **Verfassungsgerichtsentscheidung 97Hun-Ka12 (1997):** Das Verfassungsgericht bestätigte das frühere geschlechtsdifferenzierende Eheschließungsaltersystem (18/16) und stellte fest, dass es angesichts der damals herrschenden sozialen Bedingungen nicht gegen den Gleichheitsgrundsatz verstieß. Diese Entscheidung wurde durch die Gesetzesänderung von 2007 effektiv überholt.
 - **Familiengericht Seoul, 2012Beu-XXXX (anonymisiert):** Das Gericht hob eine Ehe auf, in der eine 17-Jährige mit gefälschten Altersdokumenten verheiratet worden war, und bekräftigte die nicht verhandelbare Natur des Altersanforderung sowie verhängte Strafen für Dokumentenbetrug.
 - **NHRCK-Empfehlung zur Anerkennung von Kinderehen (2019):** Die Nationale Menschenrechtskommission Koreas empfahl, dass die Regierung eine Politik der Nichtanerkennung ausländischer Kinderehen für Einwanderungszwecke verfolgt, um den Schutz vor grenzüberschreitender Kinderehe zu stärken.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="Gebäude des Verfassungsgerichts der Republik Korea in Seoul" loading="lazy" />
+<figcaption>Das Verfassungsgericht billigte 1997 die frühere Unterscheidung der Ehemündigkeit (18/16 Jahre), die 2007 durch eine Änderung des Zivilgesetzbuchs angeglichen wurde.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Vereinigte Staaten
 
@@ -113,6 +119,11 @@ Zwischen 2000 und 2018 wurden laut Unchained at Last schätzungsweise 300.000 Mi
 
 Deutschlands Recht zur Kinderehe erfuhr ab 2017 eine dramatische Transformation, ausgelöst durch die Ankunft einer erheblichen Zahl von Flüchtlingen aus Ländern, in denen Kinderehe verbreitet ist:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstagsgebäude in Berlin, Sitz des Bundestages" loading="lazy" />
+<figcaption>2017 hob der Bundestag die Ehemündigkeit ausnahmslos auf 18 Jahre an und erklärte im Ausland geschlossene Ehen mit unter 16-Jährigen für unwirksam.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Bürgerliches Gesetzbuch (BGB):**
 
 - **§ 1303 -- Ehemündigkeit:** Seit der Änderung von 2017 erfordert die Eheschließung, dass beide Parteien das 18. Lebensjahr vollendet haben. Die frühere Bestimmung (§ 1303 Abs. 2 a. F.) hatte die Eheschließung mit 16 mit familiengerichtlicher Genehmigung erlaubt, sofern der andere Teil volljährig war und das Gericht den Minderjährigen für hinreichend reif befand. Diese Ausnahme wurde abgeschafft.
@@ -151,6 +162,11 @@ Das Gesetz von 2017 wurde direkt durch die europäische Flüchtlingskrise ausgel
 - **BGH, XII ZB 292/16 (14. November 2018):** Der Bundesgerichtshof legte die Frage der Verfassungsmäßigkeit von § 1303 BGB dem Bundesverfassungsgericht zur Entscheidung vor und äußerte Bedenken hinsichtlich der rückwirkenden Anwendung des Gesetzes von 2017 auf im Ausland gültig geschlossene Ehen.
 - **OLG Bamberg, 2 UF 58/17 (12. Mai 2016):** Vor dem Gesetz von 2017 erkannte das Oberlandesgericht Bamberg eine Ehe zwischen einem syrischen Mann und seiner 14-jährigen Cousine an und wandte syrisches Familienrecht nach deutschem Internationalen Privatrecht an. Diese Entscheidung löste öffentliche Empörung aus und war ein direkter Auslöser für die Gesetzgebung von 2017.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Gebäude des Bundesverfassungsgerichts in Karlsruhe" loading="lazy" />
+<figcaption>Im Verfahren 1 BvL 7/18 (2023) erklärte das Bundesverfassungsgericht das Gesetz von 2017 teilweise für verfassungswidrig, weil Regelungen zu den Folgen der Unwirksamkeit fehlten.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## EMRK / EU-Rahmen
 
 ### Konventionsartikel
@@ -164,6 +180,11 @@ Das Gesetz von 2017 wurde direkt durch die europäische Flüchtlingskrise ausgel
 - **Z.H. und R.H. gegen Schweiz (2015, Beschwerde Nr. 60119/12):** Die Beschwerdeführer, ein afghanisches Paar, das im Iran geheiratet hatte, als die Ehefrau 14 war, fochten die Weigerung der Schweiz an, ihre Ehe anzuerkennen. Der Gerichtshof entschied, dass weder Artikel 8 noch Artikel 12 den Staaten eine Verpflichtung auferlegen, von 14-Jährigen geschlossene Ehen anzuerkennen, und betonte die „sensiblen moralischen Entscheidungen" sowie die Bedeutung des Kinderschutzes. Der Gerichtshof gewährte den Staaten einen weiten Ermessensspielraum bei der Festlegung des Mindestheiratsalters.
 - **Muñoz Díaz gegen Spanien (2009, Beschwerde Nr. 49151/07):** Obwohl es nicht direkt um Kinderehe ging, befasste sich der Gerichtshof mit der Anerkennung von Roma-Gewohnheitsehen und entschied, dass Spanien Artikel 14 in Verbindung mit Artikel 1 des Protokolls Nr. 1 verletzt hatte, indem es eine Roma-Ehe für sozialversicherungsrechtliche Zwecke nicht anerkannte. Der Fall verdeutlicht die Schnittstelle zwischen kulturellen Praktiken und Eheanerkennung.
 - **Khan gegen Vereinigtes Königreich (2018, Beschwerde Nr. 47486/06, Zulässigkeitsentscheidung):** Der Gerichtshof befasste sich mit der Zwangsheirat einer jungen Frau und den Verpflichtungen des Vereinigten Königreichs nach Artikel 4 (Verbot der Knechtschaft) und Artikel 8 zum Schutz von Opfern von Zwangsehen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Gebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Im Fall Z.H. und R.H. gegen Schweiz (2015) entschied der Straßburger Gerichtshof, dass die Artikel 8 und 12 keine Anerkennung einer mit einer 14-Jährigen geschlossenen Ehe verlangen.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Instrumente des Europarats:**
 

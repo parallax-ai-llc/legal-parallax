@@ -4,7 +4,8 @@ name: "Drug Trafficking Law: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Drug Policy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/41/First_Opium_War_Smuggling.jpg"
+imageCredit: "The International Anti-Opium Association, Peking &quot;The War Against Opium&quot;., <a href=\"https://commons.wikimedia.org/wiki/File:First_Opium_War_Smuggling.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Illegal_drug_trade"
 lastUpdated: "2026-03-17"
@@ -31,6 +32,11 @@ Drug trafficking law across the Global South encompasses some of the most puniti
 ### Legal Framework
 
 China's drug control framework rests on the Criminal Law Articles 347-357 and the Anti-Drug Law of the People's Republic of China (中华人民共和国禁毒法, 2007). Article 347 prescribes the death penalty, life imprisonment, or fixed-term imprisonment of not less than 15 years plus confiscation of property for smuggling, trafficking, transporting, or manufacturing narcotic drugs in quantities exceeding thresholds: 1,000 grams of opium, 50 grams of heroin or methamphetamine, or equivalent quantities of other substances. The Regulations on Drug Rehabilitation (戒毒条例, 2011) establish a system of compulsory community-based and institutional drug rehabilitation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Model_of_Lin_Zexu_Destroying_Opium_at_Canton%2C_1839_%2842781660312%29.jpg/1280px-Model_of_Lin_Zexu_Destroying_Opium_at_Canton%2C_1839_%2842781660312%29.jpg" alt="A museum model of Commissioner Lin Zexu destroying confiscated opium at Humen in 1839" loading="lazy" />
+<figcaption>A museum model of Commissioner Lin Zexu destroying confiscated opium at Humen in 1839<span class="credit">Gary Todd, <a href="https://commons.wikimedia.org/wiki/File:Model_of_Lin_Zexu_Destroying_Opium_at_Canton,_1839_(42781660312).jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### Anti-Drug Campaigns
 
@@ -109,6 +115,11 @@ The Supreme Court of Justice (SCJN) issued five consecutive amparo rulings (2015
 
 Mexico's militarized drug war, initiated by President Felipe Calderon in December 2006, has produced over 350,000 homicides and more than 100,000 disappearances through 2025. The Inter-American Court of Human Rights in Alvarado Espinoza et al. v. Mexico (2018) found Mexico responsible for forced disappearances by military personnel engaged in drug enforcement operations.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Fuerza_del_Estado_Michoac%C3%A1n.jpg" alt="State security forces in Michoacán, a central battleground of Mexico's war on drug cartels" loading="lazy" />
+<figcaption>State security forces in Michoacán, a central battleground of Mexico's war on drug cartels<span class="credit">Diego Fernández, <a href="https://commons.wikimedia.org/wiki/File:Fuerza_del_Estado_Michoac%C3%A1n.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## Southeast Asia
 
 ### Indonesia
@@ -126,6 +137,11 @@ Republic Act 9165 (Comprehensive Dangerous Drugs Act of 2002) is the Philippines
 The Duterte drug war (2016-2022) remains the Philippines' most controversial law enforcement operation. Executive Order No. 15 (2017) reconstituted the Philippine Drug Enforcement Agency (PDEA) as the sole agency authorized to conduct anti-drug operations, though the Philippine National Police (PNP) continued operations in practice. The "Oplan Tokhang" (Cebuano: knock and plead) campaign involved police visiting homes of suspected drug users, but devolved into systematic extrajudicial killings documented in the CHR (Commission on Human Rights) Report of 2017, Human Rights Watch's "License to Kill" report (2017), and the Amnesty International "If You Are Poor, You Are Killed" report (2017).
 
 The ICC investigation (ICC-01/21, authorized September 15, 2021) examines crimes against humanity (murder) committed in the context of the drug war between November 1, 2011 and March 16, 2019. The Marcos administration initially cooperated with an ICC request to resume investigation in January 2023 but subsequently withdrew cooperation. Domestically, the Department of Justice launched a domestic review under Secretary Jesus Crispin Remulla, and former Senator Leila de Lima -- who was detained from 2017 to 2023 on drug charges widely regarded as politically motivated -- was acquitted of all charges.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Philippines_Drug_War_Protest_2.jpg/1280px-Philippines_Drug_War_Protest_2.jpg" alt="A protest against the killings of the Philippines' anti-drug campaign" loading="lazy" />
+<figcaption>A protest against the killings of the Philippines' anti-drug campaign<span class="credit">VOCAL-NY (Voices Of Community Activists &amp; Leaders), <a href="https://commons.wikimedia.org/wiki/File:Philippines_Drug_War_Protest_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

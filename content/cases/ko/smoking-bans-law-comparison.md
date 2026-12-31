@@ -4,7 +4,8 @@ name: "흡연 금지: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["공중보건법", "환경법", "규제법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Smoking_prohibition_sign%2C_The_queen_Victoria%2C_Llandudno_2023.jpg/1280px-Smoking_prohibition_sign%2C_The_queen_Victoria%2C_Llandudno_2023.jpg"
+imageCredit: "Melenn14, <a href=\"https://commons.wikimedia.org/wiki/File:Smoking_prohibition_sign,_The_queen_Victoria,_Llandudno_2023.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Smoking_ban"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 대한민국은 주로 국민건강증진법에 의해 주도되어 아시아에서 가장 포괄적이고 점진적으로 확대되는 흡연 금지 체계 중 하나를 시행하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Cigarette_butts_and_trash_in_South_Korea.jpg/1280px-Cigarette_butts_and_trash_in_South_Korea.jpg" alt="한국 길거리의 담배꽁초. 국민건강증진법은 금연구역을 지정하고 위반자에게 과태료를 부과한다." loading="lazy" />
+<figcaption>한국 길거리의 담배꽁초. 국민건강증진법은 금연구역을 지정하고 위반자에게 과태료를 부과한다.<span class="credit">Piotrus, <a href="https://commons.wikimedia.org/wiki/File:Cigarette_butts_and_trash_in_South_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **국민건강증진법 제9조:** 이 핵심 조항은 금연구역을 지정하며, 적용 범위를 확대하기 위해 반복적으로 개정되었다:
 
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 미국은 흡연 금지에 분권화된 규제 모델을 적용하며, 연방법이 특정 맥락을 다루고 주 및 지방정부가 포괄적인 사업장 및 공공장소 제한을 시행한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Graphic_Warning_Labels_WH_Briefing.jpg/1280px-Graphic_Warning_Labels_WH_Briefing.jpg" alt="「가족흡연예방 및 담배규제법」에 따른 경고 그림에 관한 백악관 브리핑." loading="lazy" />
+<figcaption>「가족흡연예방 및 담배규제법」에 따른 경고 그림에 관한 백악관 브리핑.<span class="credit">HHSgov, <a href="https://commons.wikimedia.org/wiki/File:Graphic_Warning_Labels_WH_Briefing.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **연방 규정:**
 
@@ -101,6 +112,11 @@ FDA는 2016년 간주규칙(81 Fed. Reg. 28974)을 통해 전자담배에 대한
 
 독일의 흡연 금지 체계는 연방 구조를 반영하여, 연방 기본법에 다양한 주 차원의 규정이 보충된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Caf%C3%A9_Pause_Erbach_Odenwald_Bahnstr._22_smoking_bar.jpg/1280px-Caf%C3%A9_Pause_Erbach_Odenwald_Bahnstr._22_smoking_bar.jpg" alt="헤센주의 흡연 허용 주점(Raucherkneipe). 연방헌법재판소의 2008년 결정으로 소규모 1실 주점 예외가 허용되었다." loading="lazy" />
+<figcaption>헤센주의 흡연 허용 주점(Raucherkneipe). 연방헌법재판소의 2008년 결정으로 소규모 1실 주점 예외가 허용되었다.<span class="credit">Erbodw, <a href="https://commons.wikimedia.org/wiki/File:Caf%C3%A9_Pause_Erbach_Odenwald_Bahnstr._22_smoking_bar.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **연방비흡연자보호법(BNichtrSchG, 2007):** 2007년 9월 1일에 발효된 이 연방법은 연방 정부 건물과 대중교통(기차, 버스, 전차 및 역)에서의 흡연을 금지한다. 이 법은 민간 사업장, 음식점 또는 주점으로 확대되지 않으며, 이들은 주 규제에 위임된다.
 
 **주 비흡연자보호법(Länder Nichtraucherschutzgesetze):** 16개 주 각각이 자체 비흡연자보호법을 제정하여 상당한 규제적 차이가 있다:
@@ -134,6 +150,11 @@ FDA는 2016년 간주규칙(81 Fed. Reg. 28974)을 통해 전자담배에 대한
 2014년 4월 3일에 채택되고 회원국이 2016년 5월 20일까지 이행한 개정 담배제품지침(TPD)은 담배 제품의 제조, 표시 및 판매에 관한 조화된 규정을 수립한다:
 
 **건강 경고:** 제8~12조는 궐련 및 말아 피우는 담배 포장의 앞면과 뒷면 모두 65%를 차지하는 복합(문자 및 그림) 건강 경고를 요구한다. 회원국은 제24조 제2항에 따라 표준화 포장을 요구할 수 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="담배제품지침(2014/40/EU)을 마련한 유럽연합 집행위원회가 있는 브뤼셀의 베를레몽 빌딩." loading="lazy" />
+<figcaption>담배제품지침(2014/40/EU)을 마련한 유럽연합 집행위원회가 있는 브뤼셀의 베를레몽 빌딩.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **전자담배:** 제20조는 전자담배를 규제하여 관할 당국에 대한 신고, 최대 니코틴 농도 20mg/mL 설정, 전자액 용기 크기 10mL 및 탱크 용량 2mL 제한, 건강 경고 및 성분 표시 의무를 규정한다.
 

@@ -4,7 +4,8 @@ name: "Burden of Proof: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Procedure", "Evidence Law", "Constitutional Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Frankfurt_am_Main%2C_Gerechtigkeitsbrunnen_--_2015_--_6733.jpg/1280px-Frankfurt_am_Main%2C_Gerechtigkeitsbrunnen_--_2015_--_6733.jpg"
+imageCredit: "Dietmar Rabich, <a href=\"https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Gerechtigkeitsbrunnen_--_2015_--_6733.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Burden_of_proof_(law)"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ The burden of proof -- the obligation placed on a party in legal proceedings to 
 ### Legal Framework
 
 South Korea's burden of proof framework rests on the constitutional presumption of innocence under Article 27(4) of the Constitution, implemented through the Criminal Procedure Act and developed through Supreme Court and Constitutional Court jurisprudence.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea building in Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-gu, Seoul, the court of last resort in Korean civil and criminal cases.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Constitutional Presumption of Innocence
 
@@ -69,6 +75,11 @@ Justice Brennan's majority opinion established that the Due Process Clause of th
 - Constitutionalized the reasonable doubt standard
 - Applied it to every element of the offense
 - Extended the requirement to juvenile proceedings
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The United States Supreme Court Building in Washington, D.C., whose decisions set the constitutional limits discussed here.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Elements vs. Affirmative Defenses
 
@@ -110,6 +121,11 @@ Section 261 StPO provides: "The court shall decide on the result of the evidence
 
 The in dubio pro reo principle is not explicitly codified in the StPO but is considered a constitutional requirement derived from the Rechtsstaatsprinzip (rule of law principle) under Article 20(3) GG. The principle requires that all remaining doubts after the full evaluation of evidence must be resolved in favor of the defendant.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="Federal Court of Justice of Germany in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe, Germany's highest court in civil and criminal matters.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Prosecution's Burden
 
 In German criminal proceedings, the prosecution bears the burden of proving:
@@ -137,6 +153,11 @@ Article 6(2) provides: "Everyone charged with a criminal offence shall be presum
 ### Key ECHR Jurisprudence
 
 **Salabiaku v. France, Application No. 10519/83, Judgment of October 7, 1988:** The Court established that presumptions of fact or law operate in every legal system and that Article 6(2) does not prohibit them entirely. However, "Contracting States are required to confine them within reasonable limits which take into account the importance of what is at stake and maintain the rights of the defence." The prosecution must retain the ultimate burden of proof.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="Courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>The main courtroom of the European Court of Human Rights in Strasbourg, where the Convention case law cited here was decided.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Telfner v. Austria, Application No. 33501/96, Judgment of March 20, 2001:** The Court found a violation of Article 6(2) where Austrian courts convicted the applicant of causing a traffic accident based primarily on the fact that he was the principal user of the car involved, without sufficient independent evidence. The Court held that the prosecution could not rely on the defendant's failure to provide an explanation to establish guilt.
 

@@ -4,7 +4,8 @@ name: "병행수입 및 지식재산권 소진: 국가 간 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "지식재산권"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Busan_Container_Terminal_2006.jpg/1280px-Busan_Container_Terminal_2006.jpg"
+imageCredit: "Niels Johannes, <a href=\"https://commons.wikimedia.org/wiki/File:Busan_Container_Terminal_2006.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Parallel_import"
 lastUpdated: "2026-03-16"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-16"
 
 미국은 비교 대상 관할권 중 판례법적으로 가장 발전된 병행수입 체계를 보유하고 있으며, 각 지식재산권 범주에 대해 별도의 규칙을 적용한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Kirtsaeng v. John Wiley &amp; Sons(2013)에서 저작권의 국제 소진을 채택한 미국 연방대법원." loading="lazy" />
+<figcaption>Kirtsaeng v. John Wiley &amp; Sons(2013)에서 저작권의 국제 소진을 채택한 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **특허 소진 -- Impression Products v. Lexmark (2017):** 연방대법원의 획기적 판결인 Impression Products, Inc. v. Lexmark International, Inc., 581 U.S. 1 (2017)에서 특허에 대한 국제소진이 확립되었다. Roberts 대법원장은 다수의견에서 "미국 외부에서의 허가된 판매는 미국 내에서의 판매와 마찬가지로 특허법상의 모든 권리를 소진시킨다"고 판시했다. 법원은 판매 후 제한과 조건부 판매 계약이 특허권을 보존할 수 있다는 Lexmark의 주장을 기각하고, Jazz Photo Corp. v. International Trade Commission, 264 F.3d 1094 (Fed. Cir. 2001)에서의 연방순회항소법원의 반대 판결을 파기했다. 이 판결은 오랜 회로 간 분열을 해소하고 특허 소진을 저작권 최초판매 원칙과 일치시켰다.
 
 **저작권 소진 -- Kirtsaeng v. John Wiley & Sons (2013):** Kirtsaeng v. John Wiley & Sons, Inc., 568 U.S. 519 (2013)에서 연방대법원은 17 U.S.C. Section 109(a)의 최초판매 원칙이 해외에서 합법적으로 제작된 저작물의 복제본에 적용된다고 판시하여 국제소진을 확립했다. Breyer 대법관의 다수의견은 Section 109(a)의 "이 법률 하에 합법적으로 제작된"이라는 문구가 지리적 제한을 부과하지 않으며, 해외에서 더 낮은 가격에 구매한 정품 저작물의 수입 및 재판매를 허용한다고 판시했다.
@@ -88,6 +94,11 @@ lastUpdated: "2026-03-16"
 
 독일 법원은 CJEU의 판례법에 따라 병행수입 상품, 특히 의약품의 재포장 문제를 광범위하게 다루어 왔다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="카를스루에의 독일 연방대법원(BGH)." loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH).<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **Bristol-Myers Squibb 조건 (BMS v. Paranova, Joined Cases C-427/93, C-429/93, C-436/93, 1996):** CJEU는 병행수입업자가 상표 부착 의약품을 재포장할 수 있는 다섯 가지 누적 조건을 확립했다: (1) 수입 회원국에서 제품을 판매하기 위해 재포장이 객관적으로 필요한 경우; (2) 재포장이 제품의 원래 상태에 영향을 미치지 않는 경우; (3) 새 포장에 제조업체와 병행수입업자가 명확히 표시되는 경우; (4) 재포장된 제품의 표시가 상표의 명성을 손상시키지 않는 경우; (5) 수입업자가 상표 소유자에게 사전 통지하고 요청 시 샘플을 제공하는 경우.
 
 연방대법원(Bundesgerichtshof)은 BGH I ZR 135/18 (2021) 등 다수의 판결에서 이러한 조건을 적용하여 "객관적 필요성" 요건과 명성 손상 평가 기준을 정교화했다.
@@ -105,6 +116,11 @@ lastUpdated: "2026-03-16"
 ### 상품의 자유이동과 지식재산권 소진
 
 EU 지역소진 제도는 TFEU 제34-36조에 따른 상품의 자유이동과 지식재산권 보호 간의 균형을 맞추는 단일시장의 초석이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="룩셈부르크의 유럽연합 사법재판소." loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소.<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Silhouette International Schmied v. Hartlauer (Case C-355/96, 1998):** CJEU의 기초적 판결은 상표지침이 지역(EEA) 소진을 의무화하며 회원국이 상표권의 국제소진을 규정할 수 없다고 확립했다. 법원은 동 지침이 소진 문제를 완전히 조화시켰으며, 국제소진을 향한 국내적 이탈을 배제한다고 판시했다.
 

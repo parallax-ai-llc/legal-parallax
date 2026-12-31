@@ -4,7 +4,8 @@ name: "平台责任：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["科技法", "互联网法", "内容监管"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg"
+imageCredit: "EmDee, <a href=\"https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Section_230"
 lastUpdated: "2026-03-11"
@@ -51,6 +52,11 @@ KCSC行使广泛的内容审查权，有权命令互联网服务提供商和平�
 
 韩国的刑事诽谤制度对平台责任产生重大影响。根据ICN法第70条，以诽谤为目的通过电信网络传播虚假信息者，可处最高7年有期徒刑。该条款因对在线言论的寒蝉效应而受到批评，但宪法法院在2016年维持了其合宪性。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="位于首尔斋洞的韩国宪法法院。" loading="lazy" />
+<figcaption>位于首尔斋洞的韩国宪法法院。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 法律框架
@@ -67,6 +73,11 @@ KCSC行使广泛的内容审查权，有权命令互联网服务提供商和平�
 
 **Moody v. NetChoice, LLC（2024年）：** 最高法院审理了限制平台内容审核能力的州法律（佛罗里达州和得克萨斯州），裁定平台的编辑决定受第一修正案保护，但发回重审以进一步分析法律的适用范围。该判决重申了平台内容策展是表达性活动。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="2023年审理Gonzalez v. Google和Twitter v. Taamneh案的美国联邦最高法院。" loading="lazy" />
+<figcaption>2023年审理Gonzalez v. Google和Twitter v. Taamneh案的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Gonzalez v. Google LLC（2023年）：** 法院拒绝就算法内容推荐是否将平台从中立主机转变为积极发布者的问题作出裁决，以狭窄理由撤销了第九巡回上诉法院的判决，未解决第230条的适用范围。
 
 **Twitter, Inc. v. Taamneh（2023年）：** 法院裁定，平台仅因托管用户生成的内容（即使是恐怖组织发布的内容）并不构成"帮助和教唆"恐怖主义，除非提供了更具体的协助。
@@ -80,6 +91,11 @@ KCSC行使广泛的内容审查权，有权命令互联网服务提供商和平�
 ### 法律框架
 
 德国通过NetzDG开创了法定的平台内容删除义务，影响了全球类似立法。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="德国联邦议院所在地——柏林国会大厦。" loading="lazy" />
+<figcaption>德国联邦议院所在地——柏林国会大厦。<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **《网络执行法》（Netzwerkdurchsetzungsgesetz, NetzDG, 2017年）：** 于2017年9月1日颁布，2017年10月1日生效，NetzDG适用于在德国拥有超过200万注册用户的社交网络平台。主要义务：
 
@@ -131,6 +147,11 @@ NetzDG因激励过度删除——平台为避免监管风险而删除合法内�
 ### 欧洲人权法院
 
 **Delfi AS v. Estonia（Application No. 64569/09，大审判庭2015年6月16日判决）：** 大审判庭裁定，爱沙尼亚法院因商业新闻门户网站上的诽谤性用户评论而对其施加责任，不违反第10条。法院认定该门户出于经济利益运营评论区，通过自动过滤器行使了一定程度的控制，且涉案评论明显具有诽谤性。该判决仅限于具有评论区的专业商业运营新闻门户。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Magyar Tartalomszolgáltatók Egyesülete (MTE) v. Hungary（Application No. 22947/13，2016年2月2日判决）：** 法院认定，匈牙利法院因攻击性（但非诽谤性）用户评论而判定非营利互联网内容提供者和自律机构承担责任，违反了第10条。法院区分了Delfi案，强调涉案评论仅具攻击性而非构成仇恨言论或煽动，且被告不是从用户参与中获利的商业实体。
 

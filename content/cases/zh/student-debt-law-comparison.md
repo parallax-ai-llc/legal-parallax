@@ -4,7 +4,8 @@ name: "学生债务监管：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["教育法", "消费者保护", "金融监管"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/03/Elizabeth_Warren_speaks_during_student_debt_cancellation_protest_outside_of_the_Supreme_Court_FqE6nxYXsAALKcq.jpg"
+imageCredit: "Office of U.S. Senator Elizabeth Warren, <a href=\"https://commons.wikimedia.org/wiki/File:Elizabeth_Warren_speaks_during_student_debt_cancellation_protest_outside_of_the_Supreme_Court_FqE6nxYXsAALKcq.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Student_debt"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ ICL系统部分参考澳大利亚HECS-HELP系统和英国系统，是韩国学�
 
 美国学生贷款系统主要由1965年《高等教育法》第IV章（《美国法典》第20编§§1070-1099e）管辖，由教育部通过联邦学生援助办公室管理。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="华盛顿特区的美国联邦最高法院大楼。Biden v. Nebraska案(2023年)推翻了政府的大规模学生债务减免计划。" loading="lazy" />
+<figcaption>华盛顿特区的美国联邦最高法院大楼。Biden v. Nebraska案(2023年)推翻了政府的大规模学生债务减免计划。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 联邦贷款项目
 
 | 项目 | 描述 | 年度限额（依赖型本科） | 利率（2024-25） |
@@ -108,6 +114,11 @@ PSLF计划于2007年设立，在为合格的公共服务雇主全职工作期间
 ### 法律框架
 
 德国对学生融资的方法与美国和韩国模式根本不同，反映出无论经济状况如何，高等教育都应可及的原则。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Beratungszentrum-Studienfinanzierung-Baf%C3%B6g-Amt-Studentenwerk-Universitaet-Hamburg.jpg/1280px-Beratungszentrum-Studienfinanzierung-Baf%C3%B6g-Amt-Studentenwerk-Universitaet-Hamburg.jpg" alt="汉堡学生服务中心的BAföG办公室。BAföG资助一半为补助,贷款部分设有还款上限。" loading="lazy" />
+<figcaption>汉堡学生服务中心的BAföG办公室。BAföG资助一半为补助,贷款部分设有还款上限。<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:Beratungszentrum-Studienfinanzierung-Baf%C3%B6g-Amt-Studentenwerk-Universitaet-Hamburg.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **《联邦培训援助法》（BAföG）：** BAföG于1971年颁布，向学生提供基于需要的财政支持。其关键特征是其结构为50%助学金和50%无息贷款，贷款部分上限为10,010欧元（无论收到多少BAföG）。
 

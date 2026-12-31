@@ -4,7 +4,8 @@ name: "死刑与极刑：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "宪法", "人权"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Overview_of_the_Old_Seodaemun_Prison_%28%EA%B5%AC%EC%84%9C%EB%8C%80%EB%AC%B8%ED%98%95%EB%AC%B4%EC%86%8C%29.jpg/1280px-Overview_of_the_Old_Seodaemun_Prison_%28%EA%B5%AC%EC%84%9C%EB%8C%80%EB%AC%B8%ED%98%95%EB%AC%B4%EC%86%8C%29.jpg"
+imageCredit: "Noh Mun Duek, <a href=\"https://commons.wikimedia.org/wiki/File:Overview_of_the_Old_Seodaemun_Prison_(%EA%B5%AC%EC%84%9C%EB%8C%80%EB%AC%B8%ED%98%95%EB%AC%B4%EC%86%8C).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Capital_punishment"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-11"
 
 这一微弱的差距——仅一票——推动了关于未来挑战是否可能使天平倾向违宪的持续辩论。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="2010年以5比4裁定死刑制度合宪的韩国宪法法院" loading="lazy" />
+<figcaption>2010年以5比4裁定死刑制度合宪的韩国宪法法院<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ### 立法努力
 
 自1999年以来，多项废除死刑的法案已被提交国会。2004年，175名国会议员（共299名）联合提出了一项废除法案，但该法案在未经投票的情况下到期。随后的废除法案分别于2008年、2012年、2016年和2020年提出，均未进入全体投票。
@@ -106,6 +112,11 @@ lastUpdated: "2026-03-11"
 
 爱达荷于2025年3月12日颁布HB 37，使行刑队成为其主要执行方式。南卡罗来纳于2025年3月7日进行了15年来美国首次行刑队执行，处决了布拉德·西格蒙。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d6/SQ_old_execution_room.jpg" alt="加利福尼亚州圣昆廷州立监狱的旧行刑室" loading="lazy" />
+<figcaption>加利福尼亚州圣昆廷州立监狱的旧行刑室<span class="credit">California Department of Corrections and Rehabilitation, <a href="https://commons.wikimedia.org/wiki/File:SQ_old_execution_room.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 2025年执行激增
 
 在多年执行数量下降之后，2025年出现了急剧增加。佛罗里达以15次执行领先全国，其次是亚拉巴马和得克萨斯各5次。绝大多数发生在南方各州，仅有五次在其他地方（亚利桑那两次、印第安纳两次、密苏里一次）。
@@ -123,6 +134,11 @@ lastUpdated: "2026-03-11"
 | **Glossip v. Gross**, 576 U.S. 863 | 2015 | 使用咪达唑仑的注射死刑方案不构成残忍和异常刑罚；挑战者必须确定已知且可用的替代方法 |
 | **Glossip v. Oklahoma**, 604 U.S. ___ | 2025 | 因检控不当行为撤销定罪和死刑判决；隐瞒关键证人的重要精神病学证据 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="曾暂停死刑（Furman案，1972年）又予以恢复（Gregg案，1976年）的美国联邦最高法院" loading="lazy" />
+<figcaption>曾暂停死刑（Furman案，1972年）又予以恢复（Gregg案，1976年）的美国联邦最高法院<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 对Kennedy v. Louisiana裁决的挑战
 
 值得注意的趋势是，佛罗里达（2023年）、田纳西（2024年）、爱达荷（2025年）和亚拉巴马（2025年）颁布了对儿童强奸判处死刑的法律，直接挑战最高法院2008年Kennedy v. Louisiana的裁决。这些法律预计将面临违宪挑战。
@@ -137,6 +153,11 @@ lastUpdated: "2026-03-11"
 > （"死刑被废除。"）
 
 该条款于1949年5月23日生效，使德国成为最早在宪法中废除死刑的国家之一。第102条受第79条第3款"永恒条款"（Ewigkeitsklausel）的保护，该条款禁止修改第1条和第20条所确立的原则——延伸而言，法学家普遍认为第102条作为第1条第1款人的尊严的体现也受到保护。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Pr%C3%A4ambel_Grundgesetz_1949.jpeg/1280px-Pr%C3%A4ambel_Grundgesetz_1949.jpeg" alt="第102条规定“废除死刑”的1949年德国《基本法》" loading="lazy" />
+<figcaption>第102条规定“废除死刑”的1949年德国《基本法》<span class="credit">Parlamentarischer Rat, <a href="https://commons.wikimedia.org/wiki/File:Pr%C3%A4ambel_Grundgesetz_1949.jpeg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 历史背景
 
@@ -204,6 +225,11 @@ lastUpdated: "2026-03-11"
 **Al-Saadoon and Mufdhi诉联合王国（2010年），申请号61498/08：**
 法院认定将英国军队拘留的两名伊拉克被拘留者移交给面临死刑的伊拉克当局违反了第3条。值得注意的是，法院声明公约第2条已"通过成员国的一致实践和第六及第十三议定书的通过而被修订，以在所有情况下禁止死刑"，确认死刑禁令已成为公约生命权基准的组成部分。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### 欧洲委员会成员资格条件
 
 自1994年以来，欧洲委员会要求所有新成员国立即暂停执行死刑，并承诺在规定时间内批准第六议定书作为加入条件。俄罗斯于1996年加入时作出了此类承诺但从未批准第六议定书，于2022年3月因入侵乌克兰被开除出欧洲委员会。白俄罗斯仍然是唯一积极执行死刑的欧洲国家，且从未被接纳加入欧洲委员会。
@@ -221,6 +247,11 @@ lastUpdated: "2026-03-11"
 3. **事实暂停（韩国）：** 行政克制而无立法变更，造成了法律不确定性。死刑在法律上仍然可用，死囚仍处于悬而未决状态，暂停在理论上可以通过行政决定予以逆转。
 
 4. **积极保留伴随内部分裂（美国）：** 联邦制拼凑格局中废除和保留并存，近期趋势是进一步分化——一些州废除而另一些州扩大适用罪名和执行方式。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Capital_punishment_in_the_world.png/1280px-Capital_punishment_in_the_world.png" alt="世界各国死刑制度状况地图" loading="lazy" />
+<figcaption>世界各国死刑制度状况地图<span class="credit">Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Capital_punishment_in_the_world.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 人的尊严作为法律原则
 

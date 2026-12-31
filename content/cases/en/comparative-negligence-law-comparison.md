@@ -4,7 +4,8 @@ name: "Comparative Negligence: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Tort Law", "Civil Procedure", "Insurance Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg"
+imageCredit: "Gerd Eichmann, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Comparative_negligence"
 lastUpdated: "2026-03-11"
@@ -40,6 +41,11 @@ Article 396 provides: "If the obligee has been negligent in causing the failure 
 
 A distinctive feature of Korean comparative negligence is that courts may raise and apply comparative fault sua sponte, without the defendant raising it as an affirmative defense. The Supreme Court confirmed this principle in Supreme Court Decision 2007Da18883, holding that comparative fault is a matter of law that the court must consider in determining fair and just damages, regardless of whether the parties have raised the issue.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea building in Seoul" loading="lazy" />
+<figcaption>In Supreme Court Decision 2007Da18883 the Supreme Court of Korea confirmed that courts must consider the victim's comparative fault on their own motion.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Expanded Comparative Fault Concepts
 
 Korean courts have extended the comparative fault doctrine beyond the plaintiff's direct negligence:
@@ -63,6 +69,11 @@ The United States presents the greatest internal variation in comparative neglig
 ### Historical Development
 
 The traditional common law rule of contributory negligence, derived from Butterfield v. Forrester (1809), barred a plaintiff from any recovery if the plaintiff's own negligence contributed to the injury, however slight. This harsh rule was progressively abandoned starting in the twentieth century.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/The_Earl_Warren_Building_and_Courthouse.jpg/1280px-The_Earl_Warren_Building_and_Courthouse.jpg" alt="Entrance of the Earl Warren Building in San Francisco, seat of the California Supreme Court" loading="lazy" />
+<figcaption>The California Supreme Court, which sits in San Francisco's Earl Warren Building, adopted pure comparative negligence in Li v. Yellow Cab Co. of California (1975).<span class="credit">Marincyclist, <a href="https://commons.wikimedia.org/wiki/File:The_Earl_Warren_Building_and_Courthouse.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Li v. Yellow Cab Co. of California, 13 Cal.3d 804 (1975):** The California Supreme Court judicially adopted pure comparative negligence, abandoning contributory negligence. Justice Sullivan wrote: "The all-or-nothing approach of the contributory negligence rule is inequitable both because it fails to distribute responsibility in proportion to fault and because it fails to provide a just remedy."
 

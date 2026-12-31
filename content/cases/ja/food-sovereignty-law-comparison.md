@@ -4,7 +4,8 @@ name: "食料主権：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "農業法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Korea-Damyang-Rice_paddy_field-01.jpg"
+imageCredit: "yong chern lee from seoul, korea, <a href=\"https://commons.wikimedia.org/wiki/File:Korea-Damyang-Rice_paddy_field-01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Food_sovereignty"
 lastUpdated: "2026-03-16"
@@ -69,6 +70,11 @@ lastUpdated: "2026-03-16"
 
 農業法（Farm Bill）は約5年ごとに再授権される包括法であり、コモディティプログラム、保全、貿易、栄養支援（SNAP）、作物保険、研究、および農村開発を規律する連邦食料・農業政策の総合法である。最新の授権は2018年農業改善法（P.L. 115-334）である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="連邦議会が置かれる合衆国議会議事堂の西正面" loading="lazy" />
+<figcaption>連邦議会が置かれる合衆国議会議事堂の西正面<span class="credit">Architect of the Capitol (derivative work: O.J.), <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Title I――コモディティ：** 価格損失補償（PLC）および農業リスク補償（ARC）は対象コモディティ（小麦、トウモロコシ、大豆、米、落花生、その他の作物）の生産者にカウンターシクリカルな支援を提供している。これらの補助金はWTO紛争解決で異議を申し立てられており、最も注目すべきはUnited States -- Subsidies on Upland Cotton (DS267)において、ブラジルが米国の綿花補助金に異議を申し立て成功した事例である。
 
 **貿易促進：** Farm BillのTitle IIIはMarket Access Program（MAP）およびForeign Market Development（FMD）プログラムを認可しており、輸出促進活動に資金を提供している。米国は歴史的に世界最大の農産物輸出国であり、貿易交渉を通じて米国農産物の海外市場開放を図ってきたが、しばしば輸入国の食料主権の主張を犠牲にしてきた。
@@ -122,6 +128,11 @@ lastUpdated: "2026-03-16"
 ### EU共通農業政策
 
 欧州連合機能条約（TFEU）の第38条から第44条に基づき設立されたCAPは、生産重視の政策から環境持続可能性、食品品質、および農村開発にますます取り組む政策へと発展してきた。2023年から2027年のCAP枠組みは、強化された条件性（旧クロスコンプライアンス）、環境実践と支払を連動させるエコスキーム、およびCAP戦略計画の要件を導入している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧州委員会本部のベルレモン・ビル(ブリュッセル)" loading="lazy" />
+<figcaption>欧州委員会本部のベルレモン・ビル(ブリュッセル)<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Farm to Fork戦略
 

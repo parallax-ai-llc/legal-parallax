@@ -4,7 +4,8 @@ name: "마약 비범죄화: 관할권 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "공중보건법", "마약 정책"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/EMCDDA_building_in_Lisbon_%281%29.JPG/1280px-EMCDDA_building_in_Lisbon_%281%29.JPG"
+imageCredit: "Carcharoth (Commons), <a href=\"https://commons.wikimedia.org/wiki/File:EMCDDA_building_in_Lisbon_(1).JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Decriminalization"
 lastUpdated: "2026-03-11"
@@ -72,6 +73,11 @@ lastUpdated: "2026-03-11"
 
 피해감소를 위한 법적 환경은 크게 확대되었다. 2025년 현재 42개 주가 오피오이드 과다복용 해독제인 날록손의 배포 및 투여 장벽을 제거하는 날록손 접근법을 제정하였다. 주사기 서비스 프로그램(주사기 교환)은 43개 주에서 운영된다. 안전소비시설(SCS)은 법적으로 여전히 논쟁적이다: 뉴욕시는 2021년 11월 미국 최초의 공인 SCS(OnPoint NYC)를 개설하였으며, 명시적 법적 승인이 아닌 검찰의 비집행 합의에 따라 운영된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ec/Naloxone_kit.jpg" alt="오피오이드 과다복용을 되돌리는 데 쓰는 날록손 키트" loading="lazy" />
+<figcaption>오피오이드 과다복용을 되돌리는 데 쓰는 날록손 키트<span class="credit">MohammedLombardia, <a href="https://commons.wikimedia.org/wiki/File:Naloxone_kit.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법률 체계
@@ -102,6 +108,11 @@ lastUpdated: "2026-03-11"
 
 독일은 프랑크푸르트, 함부르크, 베를린, 뒤셀도르프 등의 도시에서 약 30개의 약물소비실(Drogenkonsumräume)을 운영하며, BtMG 제10a조(2000년 개정에 의해 도입)에 의해 승인된다. 이 시설은 약물 사용을 위한 감독된 공간, 멸균 장비, 과다복용 예방, 치료 서비스 의뢰를 제공한다. 1990년대 초에 시작된 프랑크푸르트 모델은 선구적 피해감소 접근법으로 국제적으로 인정받고 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/21/SCMR_Argos_Strasbourg_novembre_2016-4.jpg" alt="스트라스부르의 감독형 약물 사용 시설" loading="lazy" />
+<figcaption>스트라스부르의 감독형 약물 사용 시설<span class="credit">Photo Claude TRUONG-NGOC, <a href="https://commons.wikimedia.org/wiki/File:SCMR_Argos_Strasbourg_novembre_2016-4.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR 및 EU
 
 ### EU 마약 정책 체계
@@ -124,6 +135,11 @@ lastUpdated: "2026-03-11"
 
 **Pham v. Italy (사건번호 5765/04, 2007년 6월 17일 결정):** 법원은 국가가 협약에 따라 마약 소지를 비범죄화할 의무가 없으며, 마약 정책에 대한 처벌적 접근법과 치료적 접근법 간의 선택이 국가의 재량의 여지에 속한다고 재확인하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### 포르투갈 모델
 
 네 핵심 관할권에 포함되지는 않지만, 포르투갈의 비범죄화 체계(법률 30/2000, 2001년 7월 1일 시행)는 유럽 마약 정책에서 가장 영향력 있는 모델로서 언급할 가치가 있다. 포르투갈은 모든 마약의 개인 소지를 비범죄화하였으며(10일분 개인 공급량을 초과하지 않는 양으로 정의), 형사 처벌을 마약중독방지위원회(Comissões para a Dissuasão da Toxicodependência) 앞에서의 행정 절차로 대체하였다. 이 모델은 마약 관련 사망, 마약 사용자 간 HIV 감염, 수감률의 감소와 관련되어 왔으며, 독일 및 기타 EU 회원국에서의 개혁 논의에 영향을 미쳤다.
@@ -145,6 +161,11 @@ lastUpdated: "2026-03-11"
 ### 역외 관할권
 
 한국의 역외 마약 관할권(제4조)은 네 관할권 중 유일무이하며 한국의 반마약 태도의 강도를 반영한다. 해외를 여행하는 한국 국민은 마약을 소비한 경우 귀국 시 기소에 직면하며, 이 조항은 공항 약물 검사를 통해 적극적으로 집행된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/2018_Signalisation_fronti%C3%A8re_cannabis_04.jpg/1280px-2018_Signalisation_fronti%C3%A8re_cannabis_04.jpg" alt="국내 합법화와 무관하게 대마 반출입은 불법이라고 알리는 캐나다·미국 국경의 표지판" loading="lazy" />
+<figcaption>국내 합법화와 무관하게 대마 반출입은 불법이라고 알리는 캐나다·미국 국경의 표지판<span class="credit">Pierre5018, <a href="https://commons.wikimedia.org/wiki/File:2018_Signalisation_fronti%C3%A8re_cannabis_04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 연혁
 

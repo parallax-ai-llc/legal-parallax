@@ -4,7 +4,8 @@ name: "法律援助：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["民事诉讼", "司法公正", "人权"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Clarence_Earl_Gideon.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Clarence_Earl_Gideon.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legal_aid"
 lastUpdated: "2026-03-11"
@@ -69,6 +70,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 美国拥有复杂且碎片化的法律援助格局，结合了宪法权利（仅限刑事案件）、联邦资助、各州项目和私人慈善资助。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Gideon_petition_for_certiorari.jpg/1280px-Gideon_petition_for_certiorari.jpg" alt="克拉伦斯·厄尔·吉迪恩写给最高法院的手写调卷令申请,促成了吉迪恩诉温赖特案(1963年)" loading="lazy" />
+<figcaption>克拉伦斯·厄尔·吉迪恩写给最高法院的手写调卷令申请,促成了吉迪恩诉温赖特案(1963年)。<span class="credit">Clarence Earl Gideon, <a href="https://commons.wikimedia.org/wiki/File:Gideon_petition_for_certiorari.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **第六修正案——刑事案件中的律师权：** "在所有刑事追诉中，被告人有权……获得律师为其辩护。"在Gideon v. Wainwright案（372 U.S. 335，1963年）中，最高法院裁定，经第十四修正案适用于各州的第六修正案要求各州法院为无力负担律师费的刑事案件被告人提供辩护律师。这一权利在Argersinger v. Hamlin案（407 U.S. 25，1972年）中扩展至可能导致实际监禁的轻罪案件。
 
@@ -154,6 +160,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权公约第6条第3款第(c)项——刑事法律援助
 
 第6条第3款第(c)项规定，每一被控犯有刑事罪行的人有权"自行辩护或通过其自行选择的律师获得法律帮助，如果其无力支付律师费用，在司法利益需要时应免费获得法律帮助。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Salduz v. Turkey案（申请号36391/02，大审判庭，2008年11月27日）：** 大审判庭裁定，第6条第3款第(c)项要求从警察首次讯问起即可获得律师帮助，确立了法律帮助权利在刑事诉讼的最早阶段即已附着。
 

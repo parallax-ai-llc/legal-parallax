@@ -4,7 +4,8 @@ name: "賃貸人・賃借人法：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["不動産法", "住宅法", "民法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/32/Jamsil_Apartment_Complex_Phase_5_%285460805782%29.jpg"
+imageCredit: "InSapphoWeTrust from Los Angeles, California, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Jamsil_Apartment_Complex_Phase_5_(5460805782).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Landlord%E2%80%93tenant_law"
 lastUpdated: "2026-03-11"
@@ -48,6 +49,11 @@ lastUpdated: "2026-03-11"
 
 伝貰制度は、韓国固有の賃貸借形態であり、賃借人が月次賃料の代わりに大口の一括保証金（通常は物件市場価格の50～80パーセント）を賃貸人に提供する。賃貸人は保証金を運用して収益を得、賃貸借終了時に全額を返還する。この制度は全賃貸借に占める割合としては減少傾向にあるが、特にソウルのアパートにおいて依然として普及している。伝貰制度は、賃貸人の支払不能や保証金返還不能のリスクを含む固有の法的リスクを生じさせ、これが住宅保証金保証法の制定および住宅都市保証公社（주택도시보증공사、HUG）の設立による保証金保険制度の整備につながった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg/1280px-Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg" alt="チョンセ保証金が売買価格の大半に達することもあるソウル大峙洞のマンション団地" loading="lazy" />
+<figcaption>チョンセ保証金が売買価格の大半に達することもあるソウル大峙洞のマンション団地。<span class="credit">kallerna, <a href="https://commons.wikimedia.org/wiki/File:Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 伝貰詐欺危機（2022年～2023年）
 
 2022年から2023年にかけて、いわゆる「ギャップ投資」（갭투자）――購入価格と伝貰保証金の差額を借り入れて賃貸物件を購入する慣行――の急増により、不動産価格の下落に伴い賃貸人の債務不履行が広がり、重大な危機が発生した。数千人の賃借人が伝貰保証金を回収できず、伝貰詐欺に対する刑事罰の強化、保証金保証範囲の拡大、および伝貰関連犯罪専門の特別捜査部の設置を含む緊急立法措置が講じられた。
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-11"
 
 連邦公正住宅法（42 U.S.C. Sections 3601-3619）は、賃貸住宅を含む住宅における人種、肌の色、出身国、宗教、性別、家族構成、および障害に基づく差別を禁止している。多くの州および地方自治体は、性的指向、性自認、収入源、および移民ステータスを含む保護カテゴリーを追加している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/LBJ_signing_Civil_Rights_Act_of_1968_ppmsca.03196.jpg/1280px-LBJ_signing_Civil_Rights_Act_of_1968_ppmsca.03196.jpg" alt="第8編が公正住宅法である1968年公民権法に署名するリンドン・B・ジョンソン大統領" loading="lazy" />
+<figcaption>第8編が公正住宅法である1968年公民権法に署名するリンドン・B・ジョンソン大統領。<span class="credit">Warren K. Leffler, U.S. News &amp; World Report, <a href="https://commons.wikimedia.org/wiki/File:LBJ_signing_Civil_Rights_Act_of_1968_ppmsca.03196.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -106,6 +117,11 @@ lastUpdated: "2026-03-11"
 
 Mietpreisbremseは、2015年のMietrechtsnovellierungsgesetzにより導入され、2019年および2020年の改正により強化されたもので、州政府が指定する「逼迫した住宅市場」（angespannte Wohnungsmärkte）における新規賃貸借契約の賃料引上げを制限する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Front_of_the_Mietenwahnsinn_demonstration_in_Berlin_06-04-2019_17.jpg/1280px-Front_of_the_Mietenwahnsinn_demonstration_in_Berlin_06-04-2019_17.jpg" alt="2019年4月、ベルリンで家賃高騰に抗議する「ミーテンヴァーンジン」デモ" loading="lazy" />
+<figcaption>2019年4月、ベルリンで家賃高騰に抗議する「ミーテンヴァーンジン」デモ。<span class="credit">Leonhard Lenz, <a href="https://commons.wikimedia.org/wiki/File:Front_of_the_Mietenwahnsinn_demonstration_in_Berlin_06-04-2019_17.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **新規賃貸借：** 指定地域において、新規賃貸借の賃料は地域基準賃料（ortsübliche Vergleichsmiete）の10パーセント超を上限とする。ただし、新築（2014年10月1日以降の初回使用）、大規模近代化改修、および前賃借人の賃料がすでに上限を超えていた場合は例外となる。
 
 **既存の賃貸借：** 既存の賃貸借における賃料引上げはBGB第558条により規律され、3年間で20パーセント（逼迫した住宅市場では15パーセントに引き下げ）の上限付きで地域基準賃料水準までの引上げが許可される。
@@ -113,6 +129,11 @@ Mietpreisbremseは、2015年のMietrechtsnovellierungsgesetzにより導入さ�
 ### ベルリン Mietendeckel（2020年～2021年）
 
 ベルリン州議会は、2020年2月23日にGesetz zur Mietenbegrenzung im Wohnungswesen（Mietendeckel、賃料上限法）を制定し、5年間の賃料凍結および定義された閾値を超える賃料の強制引下げを課した。2021年4月15日、連邦憲法裁判所はMietendeckelを違憲（2 BvF 1/20および2 BvL 5/20）として無効とし、連邦政府がBGBを通じて賃料法を網羅的に規制しており、基本法第72条第1項（競合的立法管轄権）に基づき州レベルの賃料規制は排除されると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2021年4月にベルリン家賃上限法を無効とした、カールスルーエの連邦憲法裁判所" loading="lazy" />
+<figcaption>2021年4月にベルリン家賃上限法を無効とした、カールスルーエの連邦憲法裁判所。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Mietspiegel（賃料指数）
 
@@ -123,6 +144,11 @@ Mietpreisbremseは、2015年のMietrechtsnovellierungsgesetzにより導入さ�
 ### ECHR第8条と住宅権
 
 欧州人権裁判所は、ECHR第8条（私生活・家庭生活および住居の尊重に対する権利）の下で重要な住宅関連判例法を発展させてきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **McCann v. United Kingdom (Application No. 19009/04, 2008)：** 裁判所は、住居を喪失するおそれのあるすべての人は、占有の法的根拠にかかわらず、独立した法廷により立退きの比例性の判断を受けることができなければならないと判示した。この判決は、正式な賃借権を持たない占有者であっても、立退き前に比例性審査を受ける権利があることを確立した。
 

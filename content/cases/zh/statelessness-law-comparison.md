@@ -4,7 +4,8 @@ name: "无国籍状态：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["移民法", "人权法", "国际法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Reiseausweis_Staatenlose1.jpg"
+imageCredit: "German government, <a href=\"https://commons.wikimedia.org/wiki/File:Reiseausweis_Staatenlose1.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Statelessness"
 lastUpdated: "2026-03-11"
@@ -142,6 +143,11 @@ lastUpdated: "2026-03-11"
 - 最低权利：人身地位（第12条）、动产和不动产（第13条）、有偿就业（第17-19条）、福利（第20-24条）、身份证件（第27条）、旅行证件（第28条）
 - 截至2025年有96个缔约国
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。Kurić and Others v. Slovenia案(2012年)涉及独立后被斯洛文尼亚户籍登记删除的“被抹除者”。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。Kurić and Others v. Slovenia案(2012年)涉及独立后被斯洛文尼亚户籍登记删除的“被抹除者”。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **1961年《减少无国籍状态公约》：**
 - 在领土内出生：各国必须将国籍授予在其领土内出生的、否则将成为无国籍人的人（第1条）
 - 弃婴：推定在领土内出生（第2条）
@@ -185,6 +191,11 @@ lastUpdated: "2026-03-11"
 
 最有效的预防机制是无条件出生地主义（美国），它消除了所有在领土内出生的人的出生时无国籍状态。德国的综合方法（宪法禁止剥夺+对否则将成为无国籍的儿童适用有针对性的出生地主义）是第二最全面的。韩国的有限条款留下了显著的差距。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Kutupalong_Refugee_Camp_%28John_Owens-VOA%29.jpg/1280px-Kutupalong_Refugee_Camp_%28John_Owens-VOA%29.jpg" alt="孟加拉国库图帕朗难民营,居住着来自缅甸的无国籍罗兴亚人。" loading="lazy" />
+<figcaption>孟加拉国库图帕朗难民营,居住着来自缅甸的无国籍罗兴亚人。<span class="credit">John Owens (VOA), <a href="https://commons.wikimedia.org/wiki/File:Kutupalong_Refugee_Camp_(John_Owens-VOA).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 认定程序
 
 - **德国：**2024年起设立正式认定程序（四个司法管辖区中最发达的）
@@ -199,6 +210,11 @@ lastUpdated: "2026-03-11"
 - **美国：**有限；无专门针对无国籍人的移民身份
 - **韩国：**极少；按一般移民法处理
 - **欧盟/ECHR：**通过公约和宪章义务提供超国家的权利底线
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/UNHCR-geneveNov2013.jpg/1280px-UNHCR-geneveNov2013.jpg" alt="位于日内瓦的联合国难民署总部,该机构主导终结无国籍状态的#IBelong运动。" loading="lazy" />
+<figcaption>位于日内瓦的联合国难民署总部,该机构主导终结无国籍状态的#IBelong运动。<span class="credit">Milliped, <a href="https://commons.wikimedia.org/wiki/File:UNHCR-geneveNov2013.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 根本原因
 

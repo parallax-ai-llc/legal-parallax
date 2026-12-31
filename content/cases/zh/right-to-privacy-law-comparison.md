@@ -4,7 +4,8 @@ name: "隐私权：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["宪法", "数据保护", "人权"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/DigiGes_PRISM_Yes_we_scan_-_Demo_am_Checkpoint_Charlie_June_2013.jpg/1280px-DigiGes_PRISM_Yes_we_scan_-_Demo_am_Checkpoint_Charlie_June_2013.jpg"
+imageCredit: "Digitale Gesellschaft, <a href=\"https://commons.wikimedia.org/wiki/File:DigiGes_PRISM_Yes_we_scan_-_Demo_am_Checkpoint_Charlie_June_2013.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_privacy"
 lastUpdated: "2026-03-11"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-11"
 PIPA于2011年3月颁布，是全球最全面的数据保护法律之一。主要条款包括：
 
 **适用范围：**PIPA适用于所有个人信息处理者（개인정보처리자），涵盖公共和私营部门实体。个人信息被广义定义为与已识别或可识别的在世个人有关的信息。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Government_Complex_Seoul_Main_Building.jpg/1280px-Government_Complex_Seoul_Main_Building.jpg" alt="个人信息保护委员会所在的首尔政府综合大楼。" loading="lazy" />
+<figcaption>个人信息保护委员会所在的首尔政府综合大楼。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Government_Complex_Seoul_Main_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **同意框架：**PIPA要求收集和使用个人信息须获得知情的、具体的同意，向第三方提供个人信息、跨境传输以及处理敏感信息须分别获得同意。
 
@@ -78,6 +84,11 @@ PIPA于2011年3月颁布，是全球最全面的数据保护法律之一。主�
 
 《外国情报监视法》（FISA，1978年）为情报监控建立了框架，包括外国情报监视法院（FISC）。FISA第702条于2008年颁布并于2024年续期授权，允许通过强制电子通信服务提供商协助，收集位于境外的非美国人的外国情报信息。2013年斯诺登披露揭示了NSA监控计划的规模，促成了2015年USA FREEDOM Act的通过，终结了第215条下的大规模电话元数据收集。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Edward_Snowden_2013-10-9_%281%29_%28cropped%29.jpg" alt="2013年披露美国国安局大规模监控的爱德华·斯诺登。" loading="lazy" />
+<figcaption>2013年披露美国国安局大规模监控的爱德华·斯诺登。<span class="credit">WikiLeaks, <a href="https://commons.wikimedia.org/wiki/File:Edward_Snowden_2013-10-9_(1)_(cropped).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -95,6 +106,11 @@ GDPR（Regulation 2016/679）自2018年5月25日起在德国直接适用，提�
 联邦宪法法院发布了约束政府监控的里程碑判决：
 
 **在线搜索判决（BVerfGE 120, 274 (2008)）：**法院承认了信息技术系统机密性和完整性的新基本权利（Grundrecht auf Gewährleistung der Vertraulichkeit und Integrität informationstechnischer Systeme），要求政府访问计算机和数字设备须满足严格的比例原则。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="位于卡尔斯鲁厄的联邦宪法法院。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的联邦宪法法院。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **BND监控判决（1 BvR 2835/17, 2020）：**法院裁定，联邦情报局（Bundesnachrichtendienst，BND）对外国之间电信的监控必须遵守《基本法》下的基本权利，将宪法保护扩展至境外的非德国人。
 
@@ -126,6 +142,11 @@ ECHR第8条保护尊重私人和家庭生活、住所和通信的权利。欧洲
 ### Schrems判决（CJEU）
 
 **Schrems I (C-362/14, 2015)：**CJEU废止了欧美Safe Harbor框架，裁定欧盟委员会未充分评估美国是否为个人数据提供了充分的保护水平。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Max_Schrems_2016_b.jpg/1280px-Max_Schrems_2016_b.jpg" alt="促成施雷姆斯I、II案判决的马克斯·施雷姆斯。" loading="lazy" />
+<figcaption>促成施雷姆斯I、II案判决的马克斯·施雷姆斯。<span class="credit">Manfred Werner - Tsui, <a href="https://commons.wikimedia.org/wiki/File:Max_Schrems_2016_b.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Schrems II (C-311/18, 2020)：**CJEU废止了欧美Privacy Shield并对标准合同条款提出了增强要求，裁定美国的监控法律，特别是FISA第702条和Executive Order 12333，未为欧盟公民提供充分保护。
 

@@ -4,7 +4,8 @@ name: "Auxílio e Instigação: Uma Análise Jurídica Transjurisdicional"
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Direito Penal", "Cumplicidade", "Responsabilidade do Cúmplice"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Statue_of_Lady_Justice%2C_Bangladesh.png"
+imageCredit: "AimanAbir18plus, <a href=\"https://commons.wikimedia.org/wiki/File:Statue_of_Lady_Justice%2C_Bangladesh.png\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aiding_and_abetting"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Auxílio e instigação -- o ato de intencionalmente assistir, facilitar ou enco
 ### Arcabouço Jurídico
 
 O Código Penal da Coreia do Sul distingue três formas de participação criminal: coautores (공동정범, Artigo 30), instigadores (교사범, Artigo 31) e cúmplices/auxiliadores (종범, Artigo 32).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="O Supremo Tribunal da Coreia em Seocho-gu, Seul." loading="lazy" />
+<figcaption>O Supremo Tribunal da Coreia em Seocho-gu, Seul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Artigo 32 -- Cúmplice (종범):** Parágrafo 1: "A pessoa que auxilia e instiga um autor principal será punida como cúmplice." Parágrafo 2: "A pena do cúmplice será reduzida em relação à pena do crime principal." Essa redução obrigatória distingue o direito coreano da abordagem americana de responsabilidade igual.
 
@@ -65,6 +71,11 @@ A redução obrigatória de pena para cúmplices nos termos do Artigo 32(2) oper
 
 **18 U.S.C. Section 2 -- Auxílio e Instigação:** "(a) Quem quer que cometa um crime contra os Estados Unidos ou auxilie, instigue, aconselhe, comande, induza ou procure sua prática, é punível como autor principal. (b) Quem quer que intencionalmente cause a realização de um ato que, se praticado diretamente por ele ou por outro, constituiria um crime contra os Estados Unidos, é punível como autor principal."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="O edifício da Suprema Corte dos Estados Unidos em Washington, D.C." loading="lazy" />
+<figcaption>O edifício da Suprema Corte dos Estados Unidos em Washington, D.C.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 Esse dispositivo efetivamente aboliu a distinção do common law entre autores principais e cúmplices antes do fato, tornando todos os participantes igualmente responsáveis. Conforme a Suprema Corte declarou em Standefer v. United States, 447 U.S. 10 (1980), a Section 2 "abole a distinção entre autores principais e cúmplices e torna todos autores principais."
 
 **18 U.S.C. Section 3 -- Cúmplice Posterior ao Fato:** A pessoa que, sabendo que um crime foi cometido, recebe, alivia, conforta ou assiste o infrator para impedir ou prevenir sua apreensão, julgamento ou punição, está sujeita a até metade da pena máxima do crime subjacente (ou 15 anos se o crime subjacente for punível com prisão perpétua ou pena de morte).
@@ -97,6 +108,11 @@ Muitos estados também reconsideraram essa doutrina. A Suprema Corte da Califór
 ### Arcabouço Jurídico
 
 O direito penal alemão estabelece uma hierarquia detalhada de participação, distinguindo entre autoria (Täterschaft) e participação (Teilnahme), com esta última subdividida em instigação (Anstiftung) e auxílio (Beihilfe).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="O Tribunal Federal de Justiça (BGH), a mais alta corte cível e penal da Alemanha, em Karlsruhe." loading="lazy" />
+<figcaption>O Tribunal Federal de Justiça (BGH), a mais alta corte cível e penal da Alemanha, em Karlsruhe.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Seção 27 StGB -- Auxílio (Beihilfe):** "(1) Como auxiliador, será punido quem dolosamente prestar assistência a outra pessoa na prática dolosa de um ato ilícito. (2) A pena do auxiliador será determinada de acordo com a moldura legal aplicável ao autor. A pena será atenuada nos termos da Seção 49(1)."
 
@@ -141,6 +157,11 @@ Nos termos da Seção 27(2), a pena do auxiliador é obrigatoriamente atenuada n
 O TEDH aborda a cumplicidade principalmente por meio da doutrina de obrigações positivas e das garantias de julgamento justo:
 
 **Artigo 3 -- Obrigações Positivas:** Os Estados têm a obrigação positiva de estabelecer disposições efetivas de direito penal, incluindo arcabouços adequados de cumplicidade, para proteger os indivíduos contra tratamento contrário ao Artigo 3. A jurisprudência do Tribunal em casos como M.C. v. Bulgaria (Petição nº 39272/98, Acórdão de 4 de dezembro de 2003) exigiu que os Estados assegurem que todas as formas de participação em crimes graves, incluindo auxílio, sejam efetivamente tipificadas e perseguidas.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="O Palácio dos Direitos Humanos do Tribunal Europeu dos Direitos Humanos em Estrasburgo." loading="lazy" />
+<figcaption>O Palácio dos Direitos Humanos do Tribunal Europeu dos Direitos Humanos em Estrasburgo.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Artigo 6 -- Julgamento Justo em Casos de Cumplicidade:** O Tribunal abordou questões específicas de julgamento justo que surgem em processos de cumplicidade:
 

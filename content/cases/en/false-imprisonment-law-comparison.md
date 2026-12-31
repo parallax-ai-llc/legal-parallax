@@ -4,7 +4,8 @@ name: "False Imprisonment: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Civil Rights", "Tort Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg"
+imageCredit: "Gzen92, <a href=\"https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/False_imprisonment"
 lastUpdated: "2026-03-11"
@@ -52,6 +53,11 @@ Korean law distinguishes between:
 - **체포 (Arrest):** Direct physical restraint of a person's body through force, rendering movement impossible
 - **감금 (Confinement):** Restriction of a person's freedom of movement to a particular area, whether through physical barriers, threats, or other means
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho-dong, Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-dong, Seoul<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Supreme Court Decision 2007도1767 (2008):** The Court held that confinement does not require physical barriers -- psychological coercion or intimidation that effectively prevents a person from leaving a location constitutes confinement.
 
 ### Religious Organization Confinement Cases
@@ -90,6 +96,11 @@ Involuntary psychiatric hospitalization is regulated by the Mental Health and We
 **Manuel v. City of Joliet, 580 U.S. 357 (2017):** The Supreme Court held that pretrial detention without probable cause violates the Fourth Amendment and can support a Section 1983 claim for false imprisonment.
 
 **Qualified Immunity:** Government officials, including law enforcement officers, may raise qualified immunity as a defense to Section 1983 claims, shielding them from liability unless they violated "clearly established" constitutional rights (Harlow v. Fitzgerald, 457 U.S. 800 (1982)).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The United States Supreme Court Building in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### State Criminal Penalties
 
@@ -137,6 +148,11 @@ The "shopkeeper's privilege" or "merchant's defense" allows retailers to briefly
 - Paragraph 3: Person held on suspicion must be brought before a judge by end of day following arrest
 - Paragraph 4: A relative or person of confidence must be notified without delay
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Key Cases
 
 **BGH, Judgment of September 5, 2017 (4 StR 116/17):** The Court held that locking a person in a room for even a brief period constitutes deprivation of liberty under Section 239, regardless of the duration, because the offense protects the victim's potential freedom of movement.
@@ -155,6 +171,11 @@ Victims of false imprisonment may pursue civil claims under:
 ### European Court of Human Rights
 
 Article 5 of the ECHR provides the most detailed international framework for the protection against false imprisonment:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="A courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>A courtroom of the European Court of Human Rights<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Article 5(1):** "Everyone has the right to liberty and security of person. No one shall be deprived of his liberty save in the following cases and in accordance with a procedure prescribed by law:" followed by an exhaustive list of six permissible grounds for detention (lawful arrest, contempt of court, preventive detention, minors, infectious disease/unsound mind/vagrants, immigration).
 

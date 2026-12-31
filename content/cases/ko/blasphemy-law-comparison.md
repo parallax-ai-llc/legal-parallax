@@ -4,7 +4,8 @@ name: "신성모독 및 종교적 모욕: 다국적 비교"
 date: "2025-02-25"
 nationality: "국제"
 occupation: ["법률 분석", "형법", "비교법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a5/AbnerKneeland_NYHistoricalSociety.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "Unknown artist, <a href=\"https://commons.wikimedia.org/wiki/File:AbnerKneeland_NYHistoricalSociety.png\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Blasphemy_law"
 lastUpdated: "2026-03-11"
@@ -95,6 +96,11 @@ lastUpdated: "2026-03-11"
 
 **The People v. Ruggles, 8 Johns. 290 (N.Y. 1811):** 가장 초기의 미국 신성모독 기소 중 하나로, 피고인은 "예수 그리스도는 사생아이고, 그의 어머니는 창녀였을 것이다"라고 말한 혐의로 유죄 판결을 받았다. Kent 대법원장은 기독교가 보통법의 일부라는 논리로 유죄를 확인하였다. 이 사건은 현재 현대 수정헌법 제1조 법리에 의해 대체된 것으로 보편적으로 간주된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원. 이 글에서 다루는 헌법적 한계가 이곳의 판결로 정해졌다.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Commonwealth v. Kneeland, 37 Mass. 206 (1838):** Massachusetts 대법원은 보편주의 목사에서 자유사상가로 전향한 Abner Kneeland가 신의 존재를 부정하는 편지를 출판한 혐의로 받은 신성모독 유죄를 확인하였다. 이것은 미국에서 마지막으로 성공한 신성모독 기소 중 하나였으며, 신성모독법이 역사적으로 종교적 반대 의견을 억압하는 데 사용된 사례로 널리 인용된다.
 
 **Burstyn v. Wilson (1952):** 이 획기적 판결은 사실상 미국에서의 신성모독 기소를 종결시켰으며, 종교적 검열이 헌법적 통치에서 설 자리가 없음을 확립하였다.
@@ -118,6 +124,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일은 형법 제166조에 신성모독 규정을 유지하고 있으며, 정식 명칭은 "Beschimpfung von Bekenntnissen, Religionsgesellschaften und Weltanschauungsvereinigungen"(신앙, 종교 단체 및 세계관 단체에 대한 모독)이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg" alt="카를스루에의 독일 연방헌법재판소" loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소. 법률이 기본법에 합치하는지를 심사한다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **StGB 제166조:**
 
@@ -176,6 +187,11 @@ lastUpdated: "2026-03-11"
 ### 주요 판례법
 
 **Otto-Preminger-Institut v. Austria, 사건번호 13470/87 (1994):** 법원은 신, 예수, 성모 마리아를 도발적 시나리오로 묘사한 풍자 영화에 대한 오스트리아의 압수를 지지하였다. 법원은 국가가 제9조에 따른 권리의 평화로운 향유를 보장할 의무가 있으며, 종교적 감정에 불필요하게 불쾌한 표현이 제한될 수 있다고 판시하였다. 이 사건은 신성모독 규제에 대한 "재량여지" 접근법을 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="유럽인권재판소 대법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 대법정. 이 글에서 인용한 협약 판례가 이곳에서 선고되었다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Wingrove v. United Kingdom, 사건번호 17419/90 (1996):** 법원은 아빌라의 성 테레사의 황홀한 환상을 노골적으로 성적 방식으로 묘사한 비디오에 대한 영국의 분류 등급 부여 거부를 지지하였다. 법원은 도덕이나 종교 영역에서의 내밀한 개인적 확신을 불쾌하게 할 수 있는 사안에서 넓은 재량여지를 재확인하였다.
 

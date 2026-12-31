@@ -4,7 +4,8 @@ name: "Reception of Roman Law: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Legal Philosophy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Corpus_Iuris_Civilis_-_Dion%C3%ADsio_Godofredo_-_1583.jpg/1280px-Corpus_Iuris_Civilis_-_Dion%C3%ADsio_Godofredo_-_1583.jpg"
+imageCredit: "IusRomanum, <a href=\"https://commons.wikimedia.org/wiki/File:Corpus_Iuris_Civilis_-_Dion%C3%ADsio_Godofredo_-_1583.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Reception_of_Roman_law"
 lastUpdated: "2026-03-16"
@@ -41,6 +42,11 @@ Emperor Justinian I (r. 527-565 CE) commissioned the compilation that would tran
 2. **Digesta (Pandectae)** (533): An anthology of excerpts from the writings of the classical jurists, organized into 50 books -- the most important and influential component.
 3. **Institutiones** (533): An introductory textbook based on Gaius's second-century *Institutes*, intended for law students.
 4. **Novellae** (534-565): New laws (constitutiones) promulgated by Justinian after the codification.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg/1280px-Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg" alt="Emperor Justinian I in the mosaic of San Vitale, Ravenna." loading="lazy" />
+<figcaption>Emperor Justinian I in the mosaic of San Vitale, Ravenna.<span class="credit">Petar Milošević, <a href="https://commons.wikimedia.org/wiki/File:Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_(Ravenna).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 The *Digest* alone contained some 9,000 excerpts from 39 jurists spanning five centuries -- an intellectual achievement comparable in scope and influence to any compilation in world history.
 
@@ -82,6 +88,11 @@ Whether Roman law directly influenced early Islamic jurisprudence has been debat
 
 The Ottoman Empire's engagement with European (ultimately Roman-derived) law represents a distinctive form of legal reception. The *Mecelle* (*Majallat al-Ahkam al-'Adliyya*, 1869-1876), drafted by Ahmed Cevdet Pasha, codified Hanafi commercial and civil law in a European-style code of 1,851 articles. While the substantive content was drawn from Islamic jurisprudence, the form -- systematic codification in numbered articles -- was borrowed from European (particularly French) models that were themselves products of the Roman law tradition.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Ahmed_Cevdet_Pasha.jpg" alt="Ahmed Cevdet Pasha, who led the drafting of the Ottoman Mecelle." loading="lazy" />
+<figcaption>Ahmed Cevdet Pasha, who led the drafting of the Ottoman Mecelle.<span class="credit">Osman Nuri, <a href="https://commons.wikimedia.org/wiki/File:Ahmed_Cevdet_Pasha.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 The subsequent adoption of European-style legal codes in the Ottoman successor states -- the Turkish Civil Code (1926, modeled on the Swiss ZGB), the Egyptian Civil Code (1948, drafted by 'Abd al-Razzaq al-Sanhuri with combined Islamic and French influences), and the Iraqi Civil Code (1951, also Sanhuri's work) -- represents a direct reception of Roman-derived legal concepts into Islamic legal systems.
 
 ## Medieval European Tradition
@@ -90,11 +101,21 @@ The subsequent adoption of European-style legal codes in the Ottoman successor s
 
 The rediscovery and systematic study of the *Digest* at Bologna in the late eleventh century marks one of the most significant intellectual events in European history. The traditional founding figure is Irnerius (c. 1050-after 1125), who reportedly "lit the lamp of the law" (lucerna iuris) by beginning systematic lectures on the Justinianic texts. The University of Bologna, Europe's first university, grew directly out of the study of Roman law, and the law faculty remained its intellectual center.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Luigi_Serra_-_Irnerio_che_glossa_le_antiche_leggi.jpg/1280px-Luigi_Serra_-_Irnerio_che_glossa_le_antiche_leggi.jpg" alt="Irnerius glossing the ancient laws in Bologna (painting by Luigi Serra)." loading="lazy" />
+<figcaption>Irnerius glossing the ancient laws in Bologna (painting by Luigi Serra).<span class="credit">Luigi Serra, <a href="https://commons.wikimedia.org/wiki/File:Luigi_Serra_-_Irnerio_che_glossa_le_antiche_leggi.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 The glossators developed a distinctive method of textual analysis: the glossa (gloss), a marginal or interlinear annotation explaining a word, phrase, or passage in the Justinianic text. Over more than a century of accumulated glossing, the Bolognese scholars produced a massive apparatus of commentary. Accursius (c. 1182-1263) compiled the definitive synthesis in his *Glossa Ordinaria* (c. 1230), which assembled and reconciled the glosses of all major predecessors into a standard commentary. The *Glossa Ordinaria* became so authoritative that the principle arose: "What the gloss does not recognize, the court does not recognize" (quidquid non agnoscit glossa, non agnoscit curia).
 
 ### The Commentators and the Ius Commune
 
 The commentators (post-glossators), working primarily in the late thirteenth through fifteenth centuries, transformed Roman law from an object of academic study into a living legal system applicable to contemporary disputes. The decisive figure was Bartolus de Saxoferrato (1313-1357), whose influence was so great that the adage arose: "No one is a jurist who is not a Bartolist" (nemo jurista nisi Bartolista).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Bildnis_des_Accursius.jpg/1280px-Bildnis_des_Accursius.jpg" alt="Accursius, author of the Glossa ordinaria." loading="lazy" />
+<figcaption>Accursius, author of the Glossa ordinaria.<span class="credit">Cristofano dell'Altissimo, <a href="https://commons.wikimedia.org/wiki/File:Bildnis_des_Accursius.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 Bartolus's method was not mere textual exegesis but systematic reasoning from Roman principles to contemporary problems. He applied Roman law to questions unknown to the Romans -- the legal personality of corporations (universitates), conflict of laws (a field he virtually invented), the legal status of Italian city-states, and the legitimacy of tyranny. Baldus de Ubaldis (1327-1400), Bartolus's most brilliant student, extended this work further, producing a comprehensive body of commentary that addressed virtually every aspect of contemporary public and private law.
 
@@ -121,6 +142,11 @@ The seventeenth- and eighteenth-century natural law movement (Grotius, Pufendorf
 ### Pandektenwissenschaft
 
 The nineteenth-century German Pandektenwissenschaft (science of the Pandects) represented the final and most sophisticated phase of the reception. Friedrich Carl von Savigny (1779-1861), founder of the Historical School of jurisprudence, argued in *Vom Beruf unserer Zeit für Gesetzgebung und Rechtswissenschaft* (Of the Vocation of Our Age for Legislation and Jurisprudence, 1814) that law was the organic product of the spirit of the people (Volksgeist), not the product of legislative will. Savigny advocated against premature codification, arguing instead for the continued development of law through scholarly analysis of the received Roman tradition.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Friedrich_Carl_von_Savigny_02.jpg" alt="Friedrich Carl von Savigny, founder of the Historical School of jurisprudence." loading="lazy" />
+<figcaption>Friedrich Carl von Savigny, founder of the Historical School of jurisprudence.<span class="credit">Franz Krüger, <a href="https://commons.wikimedia.org/wiki/File:Friedrich_Carl_von_Savigny_02.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 Georg Friedrich Puchta (1798-1846) developed Savigny's approach into a formal "genealogy of concepts" (Begriffsgenealogie), systematizing Roman law into a hierarchy of abstract legal concepts. Bernhard Windscheid (1817-1892), in his monumental *Lehrbuch des Pandektenrechts* (Textbook of Pandect Law, 1862-70), produced the definitive systematic treatment of Roman private law as a living system of abstract principles. Windscheid's work directly influenced the drafting of the German Civil Code (BGB, 1900), whose five-book structure (General Part, Obligations, Property, Family, Succession) reflects the Pandectist system.
 
@@ -156,6 +182,11 @@ Scotland, in contrast to England, experienced a substantial reception of Roman l
 The reception of Roman law has shaped the modern legal world in fundamental ways:
 
 **The Civil Law Tradition**: The civil law systems of continental Europe, Latin America, much of Africa and Asia, and Quebec and Louisiana are all products, directly or indirectly, of the reception of Roman law. The conceptual framework of modern civil law -- the distinction between real and personal rights, the typology of contracts, the concept of legal personality, the systematic organization of private law into persons, things, and actions -- derives from the received Roman tradition.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Speyer%2C_Historical_Museum_of_the_Palatinate_-_Code_civil_des_Fran%C3%A7ais.jpg/1280px-Speyer%2C_Historical_Museum_of_the_Palatinate_-_Code_civil_des_Fran%C3%A7ais.jpg" alt="An early edition of the French Code civil of 1804." loading="lazy" />
+<figcaption>An early edition of the French Code civil of 1804.<span class="credit">DerHexer, <a href="https://commons.wikimedia.org/wiki/File:Speyer,_Historical_Museum_of_the_Palatinate_-_Code_civil_des_Fran%C3%A7ais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Legal Education**: The modern law school, with its systematic curriculum organized around abstract legal categories, is a product of the medieval university's engagement with Roman law. The case method developed by Christopher Columbus Langdell at Harvard (1870s), while distinctively common law in flavor, shares the scholastic aspiration to derive general principles from the analysis of particular authorities.
 

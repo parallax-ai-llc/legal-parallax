@@ -4,7 +4,8 @@ name: "董事责任：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["公司法", "信义义务", "公司治理"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/DelCourtChancery2022.jpg/1280px-DelCourtChancery2022.jpg"
+imageCredit: "Nolabob, <a href=\"https://commons.wikimedia.org/wiki/File:DelCourtChancery2022.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Directors%27_duties"
 lastUpdated: "2026-03-11"
@@ -46,6 +47,11 @@ lastUpdated: "2026-03-11"
 ### 对公司的责任（第399条）
 
 第399条规定，违反法律法规、公司章程或股东大会决议的董事，对由此造成的损害对公司承担连带责任。该条款是第403条股东代表诉讼的基础。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草区的韩国大法院" loading="lazy" />
+<figcaption>位于首尔瑞草区的韩国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 对第三方的责任（第401条）
 
@@ -97,6 +103,11 @@ lastUpdated: "2026-03-11"
 
 第93条第2款第2句：**举证责任倒置：** "如对其是否行使了勤勉审慎经营者的注意义务存在争议，则由其承担举证责任"（Ist streitig, ob sie die Sorgfalt eines ordentlichen und gewissenhaften Geschäftsleiters angewandt haben, so trifft sie die Beweislast）。这一倒置是德国董事责任最严格的特征之一。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg/1280px-Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg" alt="以ARAG/Garmenbeck案判决（1997年）奠定德国商业判断规则基础的联邦最高法院" loading="lazy" />
+<figcaption>以ARAG/Garmenbeck案判决（1997年）奠定德国商业判断规则基础的联邦最高法院<span class="credit">Kucharek, <a href="https://commons.wikimedia.org/wiki/File:Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 商业判断规则（第93条第1款第2句）
 
 经2005年UMAG改革编纂："如董事会成员在作出商业决策时能够合理假定其基于充分信息为公司利益行事，则不构成义务违反。"该条款受美国商业判断规则启发，为诚实的商业决策提供了安全港，但不逆转法律合规方面的举证责任。
@@ -120,6 +131,11 @@ GmbH执行董事和AG的Vorstand成员须在知悉丧失支付能力（Zahlungsu
 Directive 2024/1760引入了与可持续发展相关的董事义务：
 
 **第26条：** 适用范围内公司的董事须将可持续发展尽职调查纳入公司战略。该指令不创设独立的董事责任制度，但要求成员国确保董事现有的注意义务涵盖可持续发展考量。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Hemicycle_of_the_European_Parliament%2C_Strasbourg_2023_003.jpg/1280px-Hemicycle_of_the_European_Parliament%2C_Strasbourg_2023_003.jpg" alt="2024年通过《企业可持续发展尽职调查指令》（CSDDD）的欧洲议会" loading="lazy" />
+<figcaption>2024年通过《企业可持续发展尽职调查指令》（CSDDD）的欧洲议会<span class="credit">Sebastian Wallroth, <a href="https://commons.wikimedia.org/wiki/File:Hemicycle_of_the_European_Parliament,_Strasbourg_2023_003.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 重组指令（2019/1023）
 

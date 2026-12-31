@@ -4,7 +4,8 @@ name: "Securities Fraud: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Securities Law", "Financial Crime"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/New_York_Stock_Exchange_August_2017_02.jpg/1280px-New_York_Stock_Exchange_August_2017_02.jpg"
+imageCredit: "Arild Vågen, <a href=\"https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Securities_fraud"
 lastUpdated: "2026-03-11"
@@ -38,6 +39,11 @@ South Korea regulates securities fraud through the Financial Investment Services
 - **Article 179 (Civil Liability):** Provides a private right of action for investors who suffer damages as a result of unfair trading practices.
 
 The Financial Services Commission (FSC) serves as the primary policymaking body, while the Financial Supervisory Service (FSS) carries out front-line surveillance and enforcement. The Korea Exchange also conducts market surveillance and refers suspected violations to the FSS.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="The Korea Exchange in Yeouido, Seoul, where unfair trading is monitored under the Financial Investment Services and Capital Markets Act." loading="lazy" />
+<figcaption>The Korea Exchange in Yeouido, Seoul, where unfair trading is monitored under the Financial Investment Services and Capital Markets Act.<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Criminal Penalties
 
@@ -98,9 +104,19 @@ The SEC pursues civil enforcement through:
 
 In Securities and Exchange Commission v. Jarkesy, 603 U.S. ___ (2024), the Supreme Court held 6-3 that the Seventh Amendment requires a jury trial when the SEC seeks civil penalties for securities fraud. The ruling effectively ended the SEC's decades-long practice of using in-house administrative law judges (ALJs) to adjudicate fraud cases and impose civil penalties. George Jarkesy and his firm Patriot28 had been accused of defrauding over 100 investors in two hedge funds holding around $24 million. The SEC had imposed a $300,000 civil penalty and ordered $685,000 in disgorgement through an administrative proceeding. Chief Justice Roberts, writing for the majority, held that securities fraud actions seeking penalties are suits at common law triggering the right to a jury trial. The decision has profound implications for SEC enforcement efficiency and resource allocation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="Headquarters of the U.S. Securities and Exchange Commission (SEC) in Washington, D.C." loading="lazy" />
+<figcaption>Headquarters of the U.S. Securities and Exchange Commission (SEC) in Washington, D.C.<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Landmark Cases
 
 **SEC v. Enron (2001-2006):** The collapse of Enron Corporation due to systematic accounting fraud, off-balance-sheet entities, and misrepresentation of financial condition resulted in over $60 billion in shareholder losses. CEO Jeffrey Skilling was sentenced to 24 years imprisonment (later reduced to 14 years). CFO Andrew Fastow received 6 years. Chairman Kenneth Lay was convicted but died before sentencing. The scandal led directly to the Sarbanes-Oxley Act of 2002.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Bernard_Madoff_under_house_arrest.jpg/1280px-Bernard_Madoff_under_house_arrest.jpg" alt="Bernard Madoff under house arrest in 2009, after his Ponzi scheme collapsed." loading="lazy" />
+<figcaption>Bernard Madoff under house arrest in 2009, after his Ponzi scheme collapsed.<span class="credit">Red Carlisle, <a href="https://commons.wikimedia.org/wiki/File:Bernard_Madoff_under_house_arrest.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **United States v. Madoff (2009):** Bernard Madoff operated the largest known Ponzi scheme in history, defrauding thousands of investors of approximately $65 billion in stated account values (approximately $17.5 billion in actual principal losses). Madoff was sentenced to 150 years imprisonment. The case exposed significant failures in SEC oversight and examination procedures.
 
@@ -135,6 +151,11 @@ BaFin may impose administrative fines under the WpHG as follows:
 - Under the German Regulatory Offences Act (OWiG), fines on companies can reach up to EUR 10 million or, in certain cases under the WpHG, 15 percent of annual revenues.
 
 BaFin initiated 195 administrative offence proceedings in 2024 alone, reflecting an increasingly active enforcement posture.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg/1280px-Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg" alt="Former Wirecard headquarters in Aschheim near Munich; the 2020 collapse prompted reform of German financial supervision." loading="lazy" />
+<figcaption>Former Wirecard headquarters in Aschheim near Munich; the 2020 collapse prompted reform of German financial supervision.<span class="credit">Leo Molatore, <a href="https://commons.wikimedia.org/wiki/File:Wirecard_headquarters,_Aschheim_(49556187461).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### Landmark Cases
 

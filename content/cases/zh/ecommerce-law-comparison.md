@@ -4,7 +4,8 @@ name: "电子商务监管：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["科技法", "消费者保护", "数字商务"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Amazon_Fulfillment_Center_MSP1_%2848609899896%29.jpg/1280px-Amazon_Fulfillment_Center_MSP1_%2848609899896%29.jpg"
+imageCredit: "Tony Webster from Minneapolis, Minnesota, United States, <a href=\"https://commons.wikimedia.org/wiki/File:Amazon_Fulfillment_Center_MSP1_(48609899896).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Electronic_commerce"
 lastUpdated: "2026-03-11"
@@ -71,6 +72,11 @@ KFTC行使主要执法权，有权发出纠正命令、处以最高相关收入2
 
 FTC积极追究电子商务违法行为：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Federal_Trade_Commission_Building.jpg/1280px-Federal_Trade_Commission_Building.jpg" alt="位于华盛顿特区的美国联邦贸易委员会(FTC)大楼。" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦贸易委员会(FTC)大楼。<span class="credit">Carol M. Highsmith, <a href="https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 | 行动 | 年份 | 主题 | 结果 |
 |------|------|------|------|
 | FTC诉Amazon.com（Prime订阅） | 2023 | Prime注册和取消中的暗黑模式 | 诉讼进行中；据称对消费者造成数十亿美元损害 |
@@ -99,6 +105,11 @@ FTC积极追究电子商务违法行为：
 ### 撤回权（Widerrufsrecht）
 
 德国法律实施欧盟指令2011/83/EU，赋予消费者14天的远程合同撤回权，无须说明任何理由。撤回期从收到商品之日起计算，或对于服务合同，从合同订立之日起计算。经营者须提供标准撤回表格。未适当告知消费者撤回权的，期限延长至12个月14天。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b4/B%C3%BCrgerliches_Gesetzbuch_%282014%29.jpg" alt="现行《德国民法典》(BGB)。" loading="lazy" />
+<figcaption>现行《德国民法典》(BGB)。<span class="credit">Deutscher Taschenbuch Verlag, <a href="https://commons.wikimedia.org/wiki/File:B%C3%BCrgerliches_Gesetzbuch_(2014).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 按钮方案（Button-Lösung）
 
@@ -129,6 +140,11 @@ BGB第327至327u条实施了欧盟指令2019/770，为涉及数字内容和数�
 ### 《数字服务法》（Regulation (EU) 2022/2065）
 
 DSA于2024年2月17日全面适用，实质性改革了《电子商务指令》确立的中介责任框架。根据平台的规模和性质引入了分级尽职调查义务：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="位于布鲁塞尔的欧盟委员会总部贝尔莱蒙大厦。" loading="lazy" />
+<figcaption>位于布鲁塞尔的欧盟委员会总部贝尔莱蒙大厦。<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **超大型在线平台（VLOP）和超大型在线搜索引擎（VLOSE）：** 在欧盟拥有超过4500万月活跃用户的平台须进行系统性风险评估、接受独立审计、向研究人员提供数据访问权并任命合规官。欧盟委员会于2023年4月指定了19个VLOP和2个VLOSE。
 

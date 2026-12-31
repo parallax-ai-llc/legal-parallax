@@ -4,7 +4,8 @@ name: "Drogenherstellung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafrecht", "Betäubungsmittelrecht", "Öffentliche Gesundheit"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/2_milligrams_of_fentanyl_on_pencil_tip._A_lethal_dose_for_most_people._US_Drug_Enforcement_Administration.jpg/1280px-2_milligrams_of_fentanyl_on_pencil_tip._A_lethal_dose_for_most_people._US_Drug_Enforcement_Administration.jpg"
+imageCredit: "United States Drug Enforcement Administration (DEA)., <a href=\"https://commons.wikimedia.org/wiki/File:2_milligrams_of_fentanyl_on_pencil_tip._A_lethal_dose_for_most_people._US_Drug_Enforcement_Administration.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Illegal_drug_trade"
 lastUpdated: "2026-03-11"
@@ -91,6 +92,11 @@ Der First Step Act reformierte die bundesweite Strafzumessung für Drogendelikte
 
 Die Entstehung von illegal hergestelltem Fentanyl und seinen Analoga als Hauptursache für Drogenüberdosierungstodesfälle in den Vereinigten Staaten hat gesetzgeberische Reaktionen wie den FENTANYL Results Act und die vorübergehende Schedule-I-Klassifizierung von fentanylbezogenen Substanzen ausgelöst. Die DEA hat mexikanische Kartelle als die Hauptproduzenten von illegalem Fentanyl unter Verwendung von Ausgangsstoffen aus China identifiziert.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Rainbow_Fentanyl_M30.jpg/1280px-Rainbow_Fentanyl_M30.jpg" alt="Gefälschte „M30“-Tabletten mit illegal hergestelltem Fentanyl, sichergestellt von der DEA" loading="lazy" />
+<figcaption>Gefälschte „M30“-Tabletten mit illegal hergestelltem Fentanyl, sichergestellt von der DEA<span class="credit">Drug Enforcement Administration (DEA), <a href="https://commons.wikimedia.org/wiki/File:Rainbow_Fentanyl_M30.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## Deutschland
 
 ### Rechtsrahmen
@@ -123,6 +129,11 @@ Die Legalisierung löste eine bedeutende Debatte innerhalb Deutschlands und der 
 
 In seiner wegweisenden Entscheidung von 1994 bestätigte das Bundesverfassungsgericht die Verfassungsmäßigkeit des Cannabisverbots, stellte jedoch fest, dass die Verfolgung wegen Besitzes kleiner Mengen zum Eigenkonsum gemäß dem Verhältnismäßigkeitsgrundsatz eingestellt werden müsse. Diese Entscheidung befasste sich nicht direkt mit der Herstellung, etablierte jedoch den Verhältnismäßigkeitsrahmen, der letztendlich die Legalisierung von 2024 untermauerte.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG" alt="Das Bundesverfassungsgericht, das 1994 das strafbewehrte Cannabisverbot bestätigte, bei geringen Mengen aber Nachsicht verlangte" loading="lazy" />
+<figcaption>Das Bundesverfassungsgericht, das 1994 das strafbewehrte Cannabisverbot bestätigte, bei geringen Mengen aber Nachsicht verlangte<span class="credit">Guido Radig at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Therapie statt Strafe
 
 § 35 BtMG erlaubt es Gerichten, die Vollstreckung der Freiheitsstrafe für Drogentäter aufzuschieben oder auszusetzen, die sich einer Behandlung unterziehen, sofern die Tat im Zusammenhang mit der eigenen Drogenabhängigkeit des Täters begangen wurde. Diese Bestimmung gilt für Herstellungsdelikte, bei denen der Angeklagte Substanzen zum Eigenkonsum produzierte.
@@ -138,6 +149,11 @@ Der internationale Drogenkontrollrahmen beruht auf drei Konventionen:
 **Übereinkommen über psychotrope Substanzen (1971):** Erweitert den Kontrollrahmen auf synthetische Drogen einschließlich Amphetamine, Barbiturate und Halluzinogene.
 
 **Übereinkommen gegen den unerlaubten Verkehr (1988):** Zielt speziell auf Drogenhandel und -herstellung ab und verpflichtet zur Kriminalisierung der Produktion kontrollierter Substanzen und Ausgangsstoffe sowie zur Schaffung von Rahmen für internationale Zusammenarbeit, Auslieferung und Vermögenseinziehung.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Vienna_International_Centre_20150829.jpg/1280px-Vienna_International_Centre_20150829.jpg" alt="Das Vienna International Centre, Sitz des UN-Büros für Drogen- und Verbrechensbekämpfung und der Suchtstoffkommission" loading="lazy" />
+<figcaption>Das Vienna International Centre, Sitz des UN-Büros für Drogen- und Verbrechensbekämpfung und der Suchtstoffkommission<span class="credit">Suicasmo, <a href="https://commons.wikimedia.org/wiki/File:Vienna_International_Centre_20150829.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU-Rahmenbeschluss 2004/757/JI
 

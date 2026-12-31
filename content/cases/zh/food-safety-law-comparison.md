@@ -4,7 +4,8 @@ name: "食品安全：跨司法管辖区比较"
 date: "2025-02-25"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "比较法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/EFSA_Parma_Headquarters.jpeg/1280px-EFSA_Parma_Headquarters.jpeg"
+imageCredit: "Carlo Dani, <a href=\"https://commons.wikimedia.org/wiki/File:EFSA_Parma_Headquarters.jpeg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Food_safety"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ lastUpdated: "2026-03-11"
 ### 联邦框架
 
 美国食品安全体系由复杂的联邦法规网络管辖，主要由食品药品监督管理局（FDA）和美国农业部（USDA）管理：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/FDA_Entrance_%2816792957331%29.jpg/1280px-FDA_Entrance_%2816792957331%29.jpg" alt="位于马里兰州白橡树的美国食品药品监督管理局园区入口" loading="lazy" />
+<figcaption>位于马里兰州白橡树的美国食品药品监督管理局园区入口<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:FDA_Entrance_(16792957331).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 - **《联邦食品、药品和化妆品法》（FDCA），21 U.S.C. sections 301-399i：** 管辖食品产品安全、标识和掺假的主要法规。1938年首次颁布，取代了1906年的《纯净食品和药品法》。
 
@@ -177,6 +183,11 @@ LFGB包含详细的处罚条款：
 
 **马肉丑闻（2013年）：** 虽然起源于其他欧盟成员国，但在标注为牛肉的产品中发现未申报的马肉在德国产生了重大影响。德国当局进行了广泛检测，并在德国供应链中发现了欺诈标识的产品。该丑闻推动了Regulation (EU) 2017/625下欧盟范围内更严格的控制，以及欧盟食品欺诈网络的建立。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Huevos_de_gallina.jpg/1280px-Huevos_de_gallina.jpg" alt="鸡蛋；受污染的鸡蛋是德国二噁英丑闻(2010—2011年)和2017年氟虫腈危机的核心" loading="lazy" />
+<figcaption>鸡蛋；受污染的鸡蛋是德国二噁英丑闻(2010—2011年)和2017年氟虫腈危机的核心<span class="credit">Renérafael, <a href="https://commons.wikimedia.org/wiki/File:Huevos_de_gallina.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权公约/欧盟框架
 
 ### 公约条款
@@ -226,6 +237,11 @@ LFGB包含详细的处罚条款：
 **CJEU, Lidl Italia, C-134/15 (2016)：** 法院审理了Regulation (EU) No. 1169/2011下食品产品的标识要求，包括过敏原声明和原产国标识的要求。该裁决明确，成员国仅在不与欧盟统一规则冲突的情况下，才可施加额外的国家标识要求。
 
 **BVerfG, 1 BvR 1826/18 (2018)：** 德国联邦宪法法院审理了LFGB第40条下公开食品安全违规信息的合宪性问题。法院裁定，该条款与《基本法》对职业自由（第12条GG）和财产（第14条GG）的保护总体上是一致的，但要求信息披露仅限于具有充分事实基础且公共利益大于企业保密利益的情况。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="位于卢森堡的欧盟法院" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 成员国义务
 

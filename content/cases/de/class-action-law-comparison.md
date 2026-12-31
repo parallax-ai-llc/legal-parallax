@@ -4,7 +4,8 @@ name: "Sammelklagen: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Deliktsrecht", "Zivilprozessrecht", "Verbraucherschutz"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Class_action"
 lastUpdated: "2026-03-11"
@@ -36,6 +37,11 @@ Südkoreas kollektives Prozesssystem spiegelt einen vorsichtigen, schrittweisen 
 
 Erlassen im Januar 2004 und in Kraft getreten am 1. Januar 2005, führte dieses Gesetz den ersten echten Opt-out-Sammelklagemechanismus im koreanischen Recht ein. Das Gesetz erlaubt Sammelklagen wegen Wertpapierbetrugs, einschließlich falscher oder irreführender Aussagen in Wertpapiermeldungen, Insiderhandels und Marktmanipulation nach dem Financial Investment Services and Capital Markets Act (자본시장과 금융투자업에 관한 법률).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="Gebäude der Korea Exchange in Busan" loading="lazy" />
+<figcaption>Koreas einzige Opt-out-Sammelklage, 2005 eingeführt, erfasst Wertpapierbetrug wie Falschangaben von an der Korea Exchange notierten Unternehmen.<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Anforderungen an die Klagebefugnis:** Eine Klasse muss aus 50 oder mehr Mitgliedern bestehen, und die benannten Kläger müssen mindestens 0,01 % der ausstehenden Aktien einer börsennotierten Gesellschaft halten. Das Gericht muss die Erlaubnis (허가) erteilen, als Sammelklage vorzugehen, nachdem es Gemeinsamkeit, Typizität, Angemessenheit und Überlegenheit bewertet hat.
 
 **Schlüsselfall -- Samsung Securities Buchhaltungsbetrug (2009):** Die erste bedeutende Wertpapiersammelklage in Korea betraf Vorwürfe, dass Tochtergesellschaften der Samsung Electronics Co. Buchhaltungsbetrug begangen hatten. Der Fall verdeutlichte verfahrensrechtliche Herausforderungen, einschließlich der hohen Schwelle für die Klassenzertifizierung und des langwierigen gerichtlichen Verfahrens, und endete schließlich nach jahrelangen Rechtsstreitigkeiten in einem Vergleich.
@@ -64,6 +70,11 @@ Rule 23(b) verlangt, dass eine von drei zusätzlichen Bedingungen erfüllt ist: 
 
 **Wal-Mart Stores, Inc. v. Dukes, 564 U.S. 338 (2011):** Der Supreme Court hob die Zertifizierung einer Klasse von 1,5 Millionen weiblichen Beschäftigten auf, die Geschlechtsdiskriminierung geltend machten, und entschied, dass Commonality nach Rule 23(a)(2) verlangt, dass die Ansprüche der Klassenmitglieder „auf einer gemeinsamen Behauptung beruhen", die „solcher Art ist, dass sie einer klassenweiten Lösung zugänglich ist". Dies erhöhte den Commonality-Standard erheblich.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Walmart_store_front.jpg/1280px-Walmart_store_front.jpg" alt="Front einer Walmart-Filiale in Onalaska, Wisconsin" loading="lazy" />
+<figcaption>In Wal-Mart Stores, Inc. v. Dukes (2011) hob der Supreme Court die Zulassung einer landesweiten Klasse von rund 1,5 Millionen Arbeitnehmerinnen mangels Gemeinsamkeit nach Rule 23(a)(2) auf.<span class="credit">Wikideas1, <a href="https://commons.wikimedia.org/wiki/File:Walmart_store_front.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **Epic Systems Corp. v. Lewis, 584 U.S. 497 (2018):** Das Gericht entschied, dass Schiedsvereinbarungen, die Einzelverfahren erfordern, nach dem Federal Arbitration Act durchsetzbar sind, auch wenn sie effektiv die Teilnahme an Sammelklagen verhindern. Diese Entscheidung reduzierte die Verfügbarkeit von Sammelklagen im Beschäftigungskontext erheblich.
 
 **TransUnion LLC v. Ramirez, 594 U.S. 413 (2021):** Das Gericht entschied, dass nur Klassenmitglieder, die einen konkreten Schaden erlitten haben, Article-III-Klagebefugnis haben, und reduzierte die zertifizierte Klasse von 8.185 auf 1.853 Mitglieder, wodurch die Anforderung einer individualisierten Schadensanalyse verstärkt wurde.
@@ -86,11 +97,21 @@ Deutschland war historisch skeptisch gegenüber Sammelklagen amerikanischer Prä
 
 Das Kapitalanleger-Musterverfahrensgesetz (KapMuG), 2005 erlassen und 2012 geändert, schafft ein Musterverfahren für Kapitalmarktstreitigkeiten. Wenn mindestens zehn Kläger Einzelklagen mit denselben tatsächlichen oder rechtlichen Fragen einreichen, wird ein Musterkläger ausgewählt, um gemeinsame Fragen zu prozessieren. Die Musterverfahrensentscheidung bindet alle anhängigen Einzelfälle. Das KapMuG wurde ursprünglich als befristete Gesetzgebung erlassen und mehrfach verlängert, zuletzt bis 2027.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Deutsche_Telekom_Zentrale_Bonn.jpg/1280px-Deutsche_Telekom_Zentrale_Bonn.jpg" alt="Eingang zur Zentrale der Deutschen Telekom in Bonn" loading="lazy" />
+<figcaption>Das KapMuG-Musterverfahren von rund 17.000 Telekom-Anlegern wegen des Börsenprospekts dauerte fast zwei Jahrzehnte.<span class="credit">Kalligraf, <a href="https://commons.wikimedia.org/wiki/File:Deutsche_Telekom_Zentrale_Bonn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Deutsche-Telekom-Musterverfahren (2005-2024):** Das prominenteste KapMuG-Verfahren betraf etwa 17.000 Anleger, die behaupteten, der Börsenprospekt der Deutsche Telekom AG sei irreführend gewesen. Nach fast zwei Jahrzehnten Rechtsstreit erließ der Bundesgerichtshof endgültige Entscheidungen, die wesentliche Grundsätze der Prospekthaftung etablierten.
 
 ### Musterfeststellungsklage
 
 Mit Wirkung vom 1. November 2018 erlaubt die Musterfeststellungsklage (§ 606 ff. der Zivilprozessordnung, ZPO) qualifizierten Verbraucherorganisationen (qualifizierten Einrichtungen), eine Feststellungsentscheidung über gemeinsame tatsächliche und rechtliche Fragen zu beantragen, die mindestens 50 Verbraucher betreffen, die sich in einem öffentlichen Klageregister registrieren.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/OLG_Braunschweig.jpg/1280px-OLG_Braunschweig.jpg" alt="Oberlandesgericht Braunschweig" loading="lazy" />
+<figcaption>Die erste große Musterfeststellungsklage des vzbv gegen Volkswagen wegen des Dieselskandals wurde vor dem Oberlandesgericht Braunschweig verhandelt und 2020 per Vergleich beendet.<span class="credit">User:Alkibiades, <a href="https://commons.wikimedia.org/wiki/File:OLG_Braunschweig.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Volkswagen-Dieselgate-Vergleich (2020):** Die erste große Musterfeststellungsklage wurde vom Verbraucherzentrale Bundesverband (vzbv) gegen die Volkswagen AG wegen des Dieselemissionsskandals erhoben. Der Fall führte zu einem Vergleich von etwa 830 Mio. EUR, der etwa 260.000 registrierte Verbraucher umfasste, die individuelle Zahlungen von durchschnittlich 3.000 EUR erhielten.
 
@@ -111,6 +132,11 @@ Der EGMR hat sich mit kollektiver Rechtsdurchsetzung durch das Prisma des Zugang
 ### EU-Richtlinie 2020/1828 über Verbandsklagen
 
 Die Richtlinie 2020/1828, am 25. November 2020 verabschiedet mit einer Umsetzungsfrist bis zum 25. Juni 2023 (anwendbar ab dem 25. Juni 2023), stellt das bedeutendste EU-weite Instrument zur kollektiven Rechtsdurchsetzung dar. Die Richtlinie verpflichtet alle Mitgliedstaaten, Verbandsklageverfahren für Unterlassungs- und Abhilfemaßnahmen zum Schutz der Kollektivinteressen der Verbraucher zu schaffen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Plenarsaal des Europäischen Parlaments in Straßburg" loading="lazy" />
+<figcaption>Die am 25. November 2020 verabschiedete Richtlinie 2020/1828 verpflichtet alle Mitgliedstaaten, Verbandsklagen für Verbraucher einzuführen.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Wesentliche Bestimmungen:**
 

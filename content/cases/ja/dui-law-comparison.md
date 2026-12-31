@@ -4,7 +4,8 @@ name: "飲酒運転：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "交通法", "公共安全"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Transportation_Systems_Center_Staff_Member_Demonstrates_Alcohol_Breath_Analyzer_-_NARA_-_6882631_%28cropped%29.jpg/1280px-Transportation_Systems_Center_Staff_Member_Demonstrates_Alcohol_Breath_Analyzer_-_NARA_-_6882631_%28cropped%29.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Transportation_Systems_Center_Staff_Member_Demonstrates_Alcohol_Breath_Analyzer_-_NARA_-_6882631_(cropped).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Driving_under_the_influence"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-11"
 
 **交通事故特例法（특정범죄가중처벌등에관한법률）：** 飲酒運転事故で傷害を生じた場合、運転者は1年以上15年以下の懲役または1,000万～3,000万ウォンの罰金に処される。飲酒運転事故で死亡を生じた場合、運転者は終身刑または3年以上の懲役に処される。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Korean_National_Police_Agency_Building02.jpg/1280px-Korean_National_Police_Agency_Building02.jpg" alt="ソウルの韓国警察庁本庁" loading="lazy" />
+<figcaption>ソウルの韓国警察庁本庁<span class="credit">Gohsuke Takama, <a href="https://commons.wikimedia.org/wiki/File:Korean_National_Police_Agency_Building02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 尹昌浩法（2018-2019年）
 
 2018年9月25日、22歳の兵役中の大学生であった尹昌浩は、釜山で歩行中に飲酒運転者にはねられた。46日間の生命維持装置の使用の後、尹は脳死と宣告され死亡した。その後の世論の怒りにより、韓国国会は同国史上最も重要な飲酒運転法の改革を制定するに至った。
@@ -67,6 +73,11 @@ lastUpdated: "2026-03-11"
 ### 違憲審査
 
 2025年12月、韓国憲法裁判所は3回目の飲酒運転に対する加重刑罰の合憲性を支持し、法定最低刑が比例原則に違反するとの主張を退けた。裁判所は、罰則の厳格さは常習的飲酒運転者がもたらす重大な危険と道路安全に対する国家の切実な利益により正当化されると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="飲酒運転再犯の加重処罰規定を繰り返し審査してきた韓国憲法裁判所" loading="lazy" />
+<figcaption>飲酒運転再犯の加重処罰規定を繰り返し審査してきた韓国憲法裁判所<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 2026年の法改正
 
@@ -109,6 +120,11 @@ lastUpdated: "2026-03-11"
 
 **Missouri v. McNeely, 569 U.S. 141 (2013)：** 最高裁判所は、血液中のアルコールの自然な消失がすべての飲酒運転事件において令状なしの血液採取を正当化する当然の緊急事態を構成するとの主張を退けた。裁判所は、緊急性の存在を判断するにあたっては全体的な状況を考慮しなければならないと判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="Birchfield v. North Dakota（2016年）で飲酒運転逮捕後の令状なしの呼気検査は認めたが血液検査は認めなかった合衆国最高裁判所" loading="lazy" />
+<figcaption>Birchfield v. North Dakota（2016年）で飲酒運転逮捕後の令状なしの呼気検査は認めたが血液検査は認めなかった合衆国最高裁判所<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 推定同意法
 
 全50州が、公道で自動車を運転する者は酩酊に関する化学検査に黙示的に同意したものとする推定同意法を制定している。しかし、拒否に対する結果は大きく異なる：
@@ -120,6 +136,11 @@ lastUpdated: "2026-03-11"
 ### イグニッション・インターロック装置
 
 2025年時点で、34州が初犯を含むすべての飲酒運転有罪判決に対してイグニッション・インターロック装置（IID）を義務付けている。IIDは車両の始動前に運転者が設定されたBAC閾値以下の呼気サンプルを提供することを要求する。国家道路交通安全局（NHTSA）はDADSS（運転者アルコール検知安全システム）プログラムの下で受動的アルコール検知技術を開発しており、2026年から2027年にかけてすべての新車でBAC検査を自動化する可能性がある。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Draeger_Interlock_7000.jpg/1280px-Draeger_Interlock_7000.jpg" alt="運転者が呼気検査に合格するまでエンジンがかからないアルコール・インターロック装置" loading="lazy" />
+<figcaption>運転者が呼気検査に合格するまでエンジンがかからないアルコール・インターロック装置<span class="credit">Ninapayan, <a href="https://commons.wikimedia.org/wiki/File:Draeger_Interlock_7000.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## ドイツ
 
@@ -169,6 +190,11 @@ MPUの不合格率は約35-40%であり、免許の復権は実務上重大な�
 
 **BGH 0.3パーミル閾値に関する判決：** 連邦通常裁判所は、BAC 0.3パーミルという低い値であっても、運転能力低下の具体的な証拠が存在する場合にはStGB第316条に基づく刑事責任を負いうることを確認した。これにより、アルコールによる運転能力低下に対する刑事責任の下限が確立された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="1990年に絶対的運転不能の基準を血中アルコール1.1‰と定めたドイツ連邦通常裁判所" loading="lazy" />
+<figcaption>1990年に絶対的運転不能の基準を血中アルコール1.1‰と定めたドイツ連邦通常裁判所<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### 電動キックボードおよび自転車の規則
 
 ドイツの裁判所は飲酒運転規則を電動キックボードにも拡張し、BAC基準および刑事責任の目的において自動車と同一に扱っている。ただし、自転車についてはBGHの判例法により確立された0.16%（1.6パーミル）というより高い絶対的運転不適格の閾値が適用される。
@@ -186,6 +212,11 @@ MPUの不合格率は約35-40%であり、免許の復権は実務上重大な�
 **第8条――私生活を尊重される権利：** BACの義務的血液検査は身体的完全性および私生活に関する第8条の保護に関与しうる。裁判所は一般に、そのような介入が法律に基づき行われ比例的である限り、犯罪防止および公共安全の保護のために民主的社会において必要なものとして第8条第2項の下で正当化されると判示してきた。
 
 **第4議定書第1条――債務による拘禁の禁止：** この規定は、飲酒運転関連の罰金の不払いに対して身柄拘束を課す場合に関連する可能性があるが、裁判所は一般に刑事罰金と民事上の債務を区別している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所「人権宮」" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所「人権宮」<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU立法の枠組み
 

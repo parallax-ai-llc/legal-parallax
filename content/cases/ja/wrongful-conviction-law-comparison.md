@@ -4,7 +4,8 @@ name: "冤罪補償：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["不法行為法", "刑事司法", "人権"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Overview_of_the_Old_Seodaemun_Prison_%28%EA%B5%AC%EC%84%9C%EB%8C%80%EB%AC%B8%ED%98%95%EB%AC%B4%EC%86%8C%29.jpg/1280px-Overview_of_the_Old_Seodaemun_Prison_%28%EA%B5%AC%EC%84%9C%EB%8C%80%EB%AC%B8%ED%98%95%EB%AC%B4%EC%86%8C%29.jpg"
+imageCredit: "Noh Mun Duek, <a href=\"https://commons.wikimedia.org/wiki/File:Overview_of_the_Old_Seodaemun_Prison_(%EA%B5%AC%EC%84%9C%EB%8C%80%EB%AC%B8%ED%98%95%EB%AC%B4%EC%86%8C).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wrongful_conviction"
 lastUpdated: "2026-03-11"
@@ -52,6 +53,11 @@ lastUpdated: "2026-03-11"
 
 **三清教育隊（삼청교육대）：** 1980年の軍事クーデター後、推定6万人が裁判なしに「浄化キャンプ」に強制収容された。生存者と遺族は、国家賠償法と特別立法の組み合わせを通じて補償を受けた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Inside_View_ofThe_Old_Seodaemun_Prison%2C_April_2023.jpg/1280px-Inside_View_ofThe_Old_Seodaemun_Prison%2C_April_2023.jpg" alt="旧西大門刑務所の獄舎内部" loading="lazy" />
+<figcaption>権威主義政権期に政治犯が収監されたソウルの旧西大門刑務所の内部。彼らの有罪判決の多くはその後の再審で覆された。<span class="credit">Dudva, <a href="https://commons.wikimedia.org/wiki/File:Inside_View_ofThe_Old_Seodaemun_Prison,_April_2023.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 真実和解委員会
 
 真実・和解のための過去史整理委員会（진실·화해를 위한 과거사정리위원회）は、2005年に設立され2020年に再構成され、歴史的な冤罪を調査し補償を勧告してきた。委員会の認定は、多数の再審申請および補償請求を支援してきた。
@@ -90,11 +96,21 @@ Section 1983は、州法の権限の下で行動する州の公務員が個人�
 
 イノセンス・プロジェクトは、1992年にバリー・シェクとピーター・ノイフェルドによりベンジャミン・N・カルドゾ法科大学院に設立され、DNA鑑定を通じた無実証明の確保に重要な役割を果たしてきた。全米無実証明登録簿は、1989年以降、米国で3,500件以上の無実証明を記録している。冤罪の主要な原因には、誤った目撃者の同定（DNA無実証明の約69%に寄与）、虚偽自白（29%）、法科学上の誤り（24%）、刑務所内の情報提供者の証言がある。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1d/Actual_innocence_book_from_...innocence_project_%2848591893406%29.jpg" alt="イノセンス・プロジェクトの催しに置かれた書籍『Actual Innocence』" loading="lazy" />
+<figcaption>イノセンス・プロジェクト創設者バリー・シェックとピーター・ニューフェルドの著書『Actual Innocence』。DNA鑑定に基づく活動は数百人の雪冤に貢献した。<span class="credit">John Mathew Smith &amp; www.celebrity-photos.com, <a href="https://commons.wikimedia.org/wiki/File:Actual_innocence_book_from_...innocence_project_(48591893406).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
 
 ドイツは、憲法上の法治国家原理に基礎を置くStrEGを通じて、包括的な冤罪補償を提供している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所(BGH)" loading="lazy" />
+<figcaption>刑事事件におけるドイツ通常裁判所の最上級審であるカールスルーエの連邦通常裁判所(BGH)。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### StrEG（刑事訴追措置に対する補償法）
 
@@ -131,6 +147,11 @@ StrEGは、財産的損害および非財産的損害に対する補償を提供
 ECHR第7議定書第3条は以下のように規定している。「ある者が確定判決により有罪判決を受け、その後その有罪判決が覆されるか、または恩赦を受けた場合において、新たなまたは新発見の事実により誤審があったことが決定的に示されたときは、当該有罪判決の結果として刑罰を受けた者は、関係国の法律または慣行に従って補償を受けるものとする。ただし、未知の事実が適時に開示されなかったことが全部または一部がその者に帰責される場合はこの限りでない。」
 
 **Allen v. United Kingdom (Application No. 25424/09, 2013年7月12日大法廷判決)：** 大法廷は無罪の推定（第6条(2)）と冤罪補償の関係に対処し、補償を拒否する際に裁判所が行う判示は、無罪判決を受けた者の無実に疑いを投げかけるものであってはならないと判示した。補償手続きにおける判断は、申立人が実際に有罪であったことを示唆するものであってはならない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>Allen対英国事件(2013年)で第7議定書第3条に基づく誤判補償を解釈した欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### ECHR第5条(5)――違法拘禁
 

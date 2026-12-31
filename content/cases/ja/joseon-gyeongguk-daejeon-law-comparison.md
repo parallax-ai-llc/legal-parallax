@@ -4,7 +4,8 @@ name: "経国大典（경국대전）：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史"
 occupation: ["法制史", "比較法", "東アジア法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Gyeongguk_daejeon_in_the_National_Museum_of_Korea_2016-11.jpg/1280px-Gyeongguk_daejeon_in_the_National_Museum_of_Korea_2016-11.jpg"
+imageCredit: "猫猫的日记本, <a href=\"https://commons.wikimedia.org/wiki/File:Gyeongguk_daejeon_in_the_National_Museum_of_Korea_2016-11.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gyeongguk_daejeon"
 lastUpdated: "2026-03-16"
@@ -33,6 +34,11 @@ lastUpdated: "2026-03-16"
 
 経国大典の省庁別組織に最も近いメソポタミアの類例は中期アッシリアの宮殿勅令（紀元前1076年頃）であり、王宮内の行動および宮廷の女性と官吏の振る舞いを規制した。宮廷儀式、服喪の礼法、および外交上の礼儀を規律した経国大典の礼曹（礼式）章と同様に、宮殿勅令は儀式の礼節と行政規制の交差を扱っていた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Code_of_Hammurabi_Louvre_Museum.jpg/1280px-Code_of_Hammurabi_Louvre_Museum.jpg" alt="ルーヴル美術館のハンムラビ法典碑" loading="lazy" />
+<figcaption>ルーヴル美術館のハンムラビ法典碑（紀元前1754年頃）。王による法典編纂のメソポタミアにおける先例。<span class="credit">Gil Dbd, <a href="https://commons.wikimedia.org/wiki/File:Code_of_Hammurabi_Louvre_Museum.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 法典化された官僚制の概念
 
 ハンムラビ法典は主として実体法の文書であるが、行政事項も規制していた。第26条から第41条は兵士と官吏の義務と権利を規定し、任務を怠った将校に対する罰則を定め（第26条：「王の遠征に出ることを命じられた兵士または役人がこれに従わないときは、その兵士は殺される」）、軍務中の土地の権利を保護していた。経国大典の兵曹（軍事）章も同様に軍務義務、駐屯制度、および武科を規制しており、法的手段を通じて国家の軍事力を組織化するという普遍的課題を反映している。
@@ -50,6 +56,11 @@ lastUpdated: "2026-03-16"
 経国大典とその補充法典（1746年の続大典、1785年の大典通編、1865年の大典会通）の関係は、ユスティニアヌス法典と新勅法の関係に類似している。すなわち、原初の包括的法典が、当該法典を置換することなく更新し、修正し、拡張する後の立法によって補充されるという関係である。いずれの場合も、原初の法典がその基礎的権威を維持しつつ、補充法が変化した状況に対応した。
 
 法文に対する公的注釈（注）および相互参照（参文）の朝鮮の伝統は、Corpus Juris Civilisに対するボローニャ学派の法学的注釈（注釈と注解）の伝統、および王朝法典に対する中国の公的注疏（疏）の伝統に並行するものである。三つの伝統すべてが、法典が効果的に適用されるためには解釈的精緻化を必要とすることを認識していた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Florence%2C_Biblioteca_Medicea_Laurenziana_Ms_Littera_Florentina_%28Codex_Florentinus%29_fol._26v_Digest_1.5.17_Ulpian_on_Constitutio_Antoniniana.jpg/1280px-Florence%2C_Biblioteca_Medicea_Laurenziana_Ms_Littera_Florentina_%28Codex_Florentinus%29_fol._26v_Digest_1.5.17_Ulpian_on_Constitutio_Antoniniana.jpg" alt="ユスティニアヌス『学説彙纂』のフィレンツェ写本の一葉" loading="lazy" />
+<figcaption>ユスティニアヌス『学説彙纂』の現存最古の写本であるフィレンツェ写本（Codex Florentinus）の一葉。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Florence,_Biblioteca_Medicea_Laurenziana_Ms_Littera_Florentina_(Codex_Florentinus)_fol._26v_Digest_1.5.17_Ulpian_on_Constitutio_Antoniniana.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 東アジア法
 
@@ -105,11 +116,21 @@ lastUpdated: "2026-03-16"
 
 朝鮮の試験制度は原則としてすべての自由人（常民以上）に開放されていたが、実際には両班階級が家族の資源、私塾（書院）、および社会的ネットワークを通じてアクセスを独占していた。ヨーロッパの大学も同様に原則として開放的であったが、費用と社会的障壁により実際には制限されていた。両制度とも、その権威が部分的に実証された知的能力に基づく統治エリートを輩出し――これは両文明においてそれに先行する純粋に世襲的な貴族制からの重要な離脱であった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Sungkyunkwan_Myeongnyundang.jpg" alt="ソウルの成均館明倫堂" loading="lazy" />
+<figcaption>成均館の明倫堂。成均館は経国大典が定めた科挙の受験者を養成した朝鮮の最高国立教育機関である。<span class="credit">Junganghansik, <a href="https://commons.wikimedia.org/wiki/File:Sungkyunkwan_Myeongnyundang.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## コモンローの起源
 
 ### 中央集権的司法：Common Pleasと義禁府
 
 重大な刑事事件および政治的犯罪を扱った朝鮮の義禁府（国事裁判所）は、刑事事件および王の利害に関する事件について管轄権を有したイングランドの王座裁判所とある程度類似した機能を果たした。両制度とも通常裁判所には委ねられないほど重要な事項に対する主権者の直接的な司法権を代表していた。義禁府の管轄権および手続に関する経国大典の規定――拷問に対する王の認可の要件および死刑判決に対する段階的承認プロセスを含む――は、イングランドのコモンローが重大な刑事管轄権を王の裁判所に集中させた動機と同じ、中央集権的で監督された司法への関心を反映している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Common_Pleas.JPG/1280px-Common_Pleas.JPG" alt="15世紀の民事訴訟裁判所（Court of Common Pleas）開廷の彩飾画" loading="lazy" />
+<figcaption>ウェストミンスターの民事訴訟裁判所（Court of Common Pleas）を描いた15世紀の彩飾画。中央集権的な王の司法のイングランドにおける例。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Common_Pleas.JPG">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 令状と先例対法典化
 

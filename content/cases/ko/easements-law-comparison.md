@@ -4,7 +4,8 @@ name: "지역권: 관할권 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["재산법", "민법", "부동산법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Public_footpath_sign.jpg"
+imageCredit: "Norman Rogers, <a href=\"https://commons.wikimedia.org/wiki/File:Public_footpath_sign.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Easement"
 lastUpdated: "2026-03-11"
@@ -96,6 +97,11 @@ lastUpdated: "2026-03-11"
 
 독일의 지역권법은 물권의 한정적 열거 원칙(Typenzwang)과 성립 및 제3자 효력을 위한 토지등기부 등기 요건이 특징이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg/1280px-B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg" alt="독일 민법전(BGB, 1896) 초기 판본." loading="lazy" />
+<figcaption>독일 민법전(BGB, 1896) 초기 판본.<span class="credit">unknown graphic artist, <a href="https://commons.wikimedia.org/wiki/File:B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **토지용역권(Grunddienstbarkeit, BGB 제1018조~제1029조):** 제1018조는 토지가 다른 토지의 소유자를 위하여 다음과 같이 부담될 수 있다고 규정한다: 다른 토지의 소유자가 부담이 지워진 토지를 특정 방식으로 사용할 수 있고(적극적 용역권), 부담이 지워진 토지에서 특정 행위를 할 수 없으며(제한적 용역권), 부담이 지워진 토지 소유자가 다른 토지 소유자에 대해 가지는 권리의 행사가 배제되는 것(소극적 용역권)이다.
 
 토지용역권은 요역지의 사용에 기여해야 하며(BGB 제1019조), 이를 통해 용역권이 요역지와 무관한 순전히 개인적인 이익을 위해 사용될 수 없도록 보장한다. 승역지 소유자의 의무는 주로 인용(Duldungspflicht)의 의무 -- 요역지 소유자의 용역권 행사를 인용해야 한다 -- 이며, 적극적 행위를 할 의무가 아니다.
@@ -123,6 +129,11 @@ BGB가 1900년에 시행되기 전에 성립된 역사적 용역권(altrechtlich
 ### 유럽인권재판소와 지역권
 
 유럽인권재판소는 제1의정서 제1조와 제8조에 따라 지역권 관련 쟁점을 다루어 왔다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권 빌딩." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권 빌딩.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Sovtransavto Holding v. Ukraine(신청번호 48553/99, 2002):** 주로 기업 재산 사건이었으나, 공식 기록에 등기된 재산권을 보호할 국가의 적극적 의무에 관한 재판소의 원칙은 지역권에까지 확장된다.
 

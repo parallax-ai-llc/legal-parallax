@@ -4,7 +4,8 @@ name: "Parallel Imports & Exhaustion of IP Rights: Cross-Jurisdictional Comparis
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Intellectual Property"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Busan_Container_Terminal_2006.jpg/1280px-Busan_Container_Terminal_2006.jpg"
+imageCredit: "Niels Johannes, <a href=\"https://commons.wikimedia.org/wiki/File:Busan_Container_Terminal_2006.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Parallel_import"
 lastUpdated: "2026-03-16"
@@ -54,6 +55,11 @@ Parallel imports have particular significance in South Korea's pharmaceutical se
 
 The United States has the most jurisprudentially developed parallel imports framework among the jurisdictions compared, with distinct rules for each category of intellectual property.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court, which adopted international exhaustion for copyright in Kirtsaeng v. John Wiley &amp; Sons (2013)." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which adopted international exhaustion for copyright in Kirtsaeng v. John Wiley &amp; Sons (2013).<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Patent Exhaustion -- Impression Products v. Lexmark (2017):** The Supreme Court's landmark decision in Impression Products, Inc. v. Lexmark International, Inc., 581 U.S. 1 (2017), established international exhaustion for patents. Chief Justice Roberts, writing for the majority, held that "an authorized sale outside the United States, just as one within the United States, exhausts all rights under the Patent Act." The Court rejected Lexmark's argument that post-sale restrictions and conditional sales agreements could preserve patent rights, overruling the Federal Circuit's contrary holding in Jazz Photo Corp. v. International Trade Commission, 264 F.3d 1094 (Fed. Cir. 2001). The decision resolved a long-standing circuit split and aligned patent exhaustion with the copyright first sale doctrine.
 
 **Copyright Exhaustion -- Kirtsaeng v. John Wiley & Sons (2013):** In Kirtsaeng v. John Wiley & Sons, Inc., 568 U.S. 519 (2013), the Supreme Court held that the first sale doctrine under 17 U.S.C. Section 109(a) applies to copies of copyrighted works lawfully made abroad, establishing international exhaustion. Justice Breyer's majority opinion held that the phrase "lawfully made under this title" in Section 109(a) does not impose a geographical limitation, permitting the importation and resale of genuine copyrighted works purchased abroad at lower prices.
@@ -88,6 +94,11 @@ Germany applies the EU regional exhaustion principle, under which IP rights are 
 
 German courts have extensively addressed the repackaging of parallel-imported goods, particularly pharmaceuticals, following the CJEU's jurisprudence:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe.<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **Bristol-Myers Squibb Conditions (BMS v. Paranova, Joined Cases C-427/93, C-429/93, C-436/93, 1996):** The CJEU established five cumulative conditions under which a parallel importer may repackage trademarked pharmaceutical products: (1) repackaging is objectively necessary to market the products in the importing member state; (2) the repackaging does not affect the original condition of the product; (3) the new packaging clearly identifies the manufacturer and parallel importer; (4) the presentation of the repackaged product does not damage the reputation of the trademark; and (5) the importer gives advance notice to the trademark owner and provides a sample upon request.
 
 The Bundesgerichtshof (Federal Court of Justice) has applied these conditions in numerous decisions, including BGH I ZR 135/18 (2021), refining the "objective necessity" requirement and the standard for assessing reputational damage.
@@ -105,6 +116,11 @@ Germany is one of the largest markets for parallel-imported pharmaceuticals in t
 ### Free Movement of Goods and IP Exhaustion
 
 The EU regional exhaustion regime is a cornerstone of the single market, balancing the free movement of goods under Articles 34-36 TFEU with intellectual property rights protection.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="The Court of Justice of the European Union in Luxembourg." loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg.<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Silhouette International Schmied v. Hartlauer (Case C-355/96, 1998):** The CJEU's foundational decision established that the Trade Mark Directive mandates regional (EEA) exhaustion and that member states may not provide for international exhaustion of trademark rights. The Court held that the Directive exhaustively harmonized the exhaustion question, precluding national deviations toward international exhaustion.
 

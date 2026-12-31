@@ -4,7 +4,8 @@ name: "证券欺诈：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "证券法", "金融犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/New_York_Stock_Exchange_August_2017_02.jpg/1280px-New_York_Stock_Exchange_August_2017_02.jpg"
+imageCredit: "Arild Vågen, <a href=\"https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Securities_fraud"
 lastUpdated: "2026-03-11"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-11"
 - **第179条（民事责任）：** 为因不公平交易行为遭受损害的投资者提供私人诉讼权。
 
 金融委员会（FSC）作为主要的政策制定机构，金融监督院（FSS）负责前线监控和执法。韩国交易所也进行市场监控并将涉嫌违规行为移送金融监督院。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="依据《资本市场法》监控不公平交易的首尔汝矣岛韩国交易所。" loading="lazy" />
+<figcaption>依据《资本市场法》监控不公平交易的首尔汝矣岛韩国交易所。<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 刑事处罚
 
@@ -98,9 +104,19 @@ SEC通过以下方式进行民事执法：
 
 在Securities and Exchange Commission v. Jarkesy, 603 U.S. ___ (2024)案中，最高法院以6比3裁定，当SEC寻求对证券欺诈处以民事罚款时，第七修正案要求进行陪审团审理。该裁决有效终结了SEC数十年来使用内部行政法法官（ALJs）审理欺诈案件和施加民事罚款的做法。George Jarkesy及其公司Patriot28被指控对100多名投资者实施了两只总值约2,400万美元对冲基金的欺诈。SEC通过行政程序对其处以30万美元民事罚款并命令返还68.5万美元非法所得。首席大法官Roberts代表多数意见撰写判决，裁定寻求罚款的证券欺诈诉讼属于触发陪审团审理权的普通法诉讼。该判决对SEC的执法效率和资源配置具有深远影响。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="位于华盛顿特区的美国证券交易委员会(SEC)总部。" loading="lazy" />
+<figcaption>位于华盛顿特区的美国证券交易委员会(SEC)总部。<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 标志性案件
 
 **SEC v. Enron案（2001-2006年）：** 安然公司因系统性会计造假、表外实体和虚假披露财务状况而崩溃，造成超过600亿美元的股东损失。首席执行官Jeffrey Skilling被判处24年监禁（后减至14年）。首席财务官Andrew Fastow获刑6年。董事长Kenneth Lay被定罪但在量刑前去世。该丑闻直接促成了2002年《萨班斯-奥克斯利法》的颁布。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Bernard_Madoff_under_house_arrest.jpg/1280px-Bernard_Madoff_under_house_arrest.jpg" alt="庞氏骗局败露后于2009年被软禁在家的伯纳德·麦道夫。" loading="lazy" />
+<figcaption>庞氏骗局败露后于2009年被软禁在家的伯纳德·麦道夫。<span class="credit">Red Carlisle, <a href="https://commons.wikimedia.org/wiki/File:Bernard_Madoff_under_house_arrest.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **United States v. Madoff案（2009年）：** Bernard Madoff运营了已知最大的庞氏骗局，以账面价值约650亿美元（实际本金损失约175亿美元）欺诈了数千名投资者。Madoff被判处150年监禁。该案暴露了SEC监管和审查程序的重大失败。
 
@@ -135,6 +151,11 @@ BaFin可根据WpHG处以如下行政罚款：
 - 根据德国《违反秩序法》（OWiG），对公司的罚款最高可达1,000万欧元，或在WpHG的某些情况下达到年收入的15%。
 
 仅2024年BaFin就启动了195项行政违法程序，反映出日益活跃的执法态势。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg/1280px-Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg" alt="位于慕尼黑附近阿施海姆的Wirecard前总部。2020年的倒闭推动了德国金融监管改革。" loading="lazy" />
+<figcaption>位于慕尼黑附近阿施海姆的Wirecard前总部。2020年的倒闭推动了德国金融监管改革。<span class="credit">Leo Molatore, <a href="https://commons.wikimedia.org/wiki/File:Wirecard_headquarters,_Aschheim_(49556187461).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 标志性案件
 

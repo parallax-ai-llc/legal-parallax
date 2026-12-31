@@ -4,7 +4,8 @@ name: "聖域自治体：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["移民法", "憲法", "連邦制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Immigration_enforcement_prohibition_sign%2C_SAP_Center_Parking_Lot_A%2C_San_Jose%2C_California.jpg/1280px-Immigration_enforcement_prohibition_sign%2C_SAP_Center_Parking_Lot_A%2C_San_Jose%2C_California.jpg"
+imageCredit: "Mxn, <a href=\"https://commons.wikimedia.org/wiki/File:Immigration_enforcement_prohibition_sign,_SAP_Center_Parking_Lot_A,_San_Jose,_California.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sanctuary_city"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の単一国家構造は、移民執行における地方の自律性を認めていない。すべての移民に関する権限は出入国管理法（출입국관리법）に基づき中央政府に帰属しており、地方自治体には独立した移民執行権限がない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Korea_Immigration_Service_logo_at_the_Incheon_International_Airport.jpg/1280px-Korea_Immigration_Service_logo_at_the_Incheon_International_Airport.jpg" alt="仁川国際空港の出入国・外国人政策本部の表示。" loading="lazy" />
+<figcaption>仁川国際空港の出入国・外国人政策本部の表示。<span class="credit">Vuong Tri Binh, <a href="https://commons.wikimedia.org/wiki/File:Korea_Immigration_Service_logo_at_the_Incheon_International_Airport.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **多文化家族支援法（다문화가족지원법、2008年）：** 聖域政策ではないが、この法律は韓国における最も類似した制度を代表するものである。婚姻または帰化により韓国国籍を取得した構成員を少なくとも1人含む家族として定義される多文化家庭（다문화가정）に対し、地方自治体が支援サービスを提供することを義務付けている：
 
@@ -64,6 +70,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 米国における聖域自治体運動は、憲法上の連邦制原則に根ざしており、広範な訴訟を生み出してきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/U.S._Immigration_and_Customs_Enforcement_%28ICE%29_Enforcement_and_Removal_Operations%27_%28ERO%29_officers_in_West_Palm_Beach%2C_Florida_on_February_14%2C_2025_-_22.jpg/1280px-U.S._Immigration_and_Customs_Enforcement_%28ICE%29_Enforcement_and_Removal_Operations%27_%28ERO%29_officers_in_West_Palm_Beach%2C_Florida_on_February_14%2C_2025_-_22.jpg" alt="2025年、フロリダのICE執行・送還部門の職員。サンクチュアリ政策はこうした連邦の執行への協力を制限する。" loading="lazy" />
+<figcaption>2025年、フロリダのICE執行・送還部門の職員。サンクチュアリ政策はこうした連邦の執行への協力を制限する。<span class="credit">usicegov, <a href="https://commons.wikimedia.org/wiki/File:U.S._Immigration_and_Customs_Enforcement_(ICE)_Enforcement_and_Removal_Operations%27_(ERO)_officers_in_West_Palm_Beach,_Florida_on_February_14,_2025_-_22.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **反徴用原則：**
 
@@ -126,6 +137,11 @@ ICE移民拘留要請（様式I-247A）は、ICEが身柄を引き受けるた�
 
 ドイツの連邦構造は、移民執行を並行立法事項として州（Länder）に割り当てている（基本法第74条(1)第4号）。連邦政府が法的枠組みを設定し、州が地方の外国人局（Ausländerbehörden）を通じてこれを実施する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Kirchenasyl_Deutschland_%2833947824668%29.jpg/1280px-Kirchenasyl_Deutschland_%2833947824668%29.jpg" alt="退去強制に直面した移民を教会が保護するドイツの「教会アジール」に関する横断幕。" loading="lazy" />
+<figcaption>退去強制に直面した移民を教会が保護するドイツの「教会アジール」に関する横断幕。<span class="credit">dronepicr, <a href="https://commons.wikimedia.org/wiki/File:Kirchenasyl_Deutschland_(33947824668).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **ゼーブリュッケ（Seebrücke、海の橋）運動：** 地中海難民危機に対応して2018年に開始されたゼーブリュッケ運動では、ドイツの250以上の自治体が配分割当を超えて追加の難民を受け入れる意思のある「安全な港」（sichere Häfen）を宣言した：
 
 | 都市 | 宣言年 | 主要なコミットメント |
@@ -163,6 +179,11 @@ ICE移民拘留要請（様式I-247A）は、ICEが身柄を引き受けるた�
 ### EU枠組み
 
 EUには米国の聖域都市現象の直接的な対応物はないが、EUレベルの移民政策と加盟国の実施の間に類似の緊張が存在する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。M.S.S. v. Belgium and Greece(2011年)判決はEU域内の庇護移送のあり方を左右した。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。M.S.S. v. Belgium and Greece(2011年)判決はEU域内の庇護移送のあり方を左右した。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **移民・庇護に関する新協定（2024年）：**
 包括的改革パッケージには強制的連帯メカニズムが含まれる：

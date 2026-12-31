@@ -4,7 +4,8 @@ name: "CCTV Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Privacy Law", "Public Safety", "Technology Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/CCTV_dome_camera_subway_Rotterdam.jpg/1280px-CCTV_dome_camera_subway_Rotterdam.jpg"
+imageCredit: "Sanderflight, <a href=\"https://commons.wikimedia.org/wiki/File:CCTV_dome_camera_subway_Rotterdam.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Closed-circuit_television"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ South Korea has one of the highest CCTV densities globally. According to the PIP
 ### Constitutional Court
 
 **Constitutional Court Decision 2017Hun-Ma1356 (2020):** The Court addressed a challenge to police CCTV monitoring in public protest areas, holding that while CCTV surveillance of public gatherings does not per se violate the right to assembly (Article 21) or privacy (Article 17), systematic surveillance specifically targeting protest participants without reasonable suspicion may have a chilling effect on constitutional rights and requires proportionality assessment.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="Constitutional Court of Korea building in Seoul" loading="lazy" />
+<figcaption>In Decision 2017Hun-Ma1356 (2020), the Constitutional Court warned that systematic CCTV surveillance of protest participants may chill the right to assembly.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## United States
 
@@ -115,6 +121,11 @@ The BfDI and state-level data protection authorities (Landesdatenschutzbeauftrag
 
 German police forces operate CCTV systems under Land police laws. The most controversial application has been automated facial recognition:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg/1280px-Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg" alt="Berlin Südkreuz station during the facial recognition field test" loading="lazy" />
+<figcaption>The federal police pilot of automated facial recognition at Berlin Südkreuz station (2017-2018) fuelled the German debate over a specific legal basis for the technology.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BVerfG (Pending, 2025):** The Federal Constitutional Court is expected to rule on the constitutionality of real-time facial recognition in public spaces, following challenges to pilot programs in several German cities. The Hamburg Administrative Court in 2019 ruled that police use of facial recognition at public events requires a specific legal basis beyond general police powers.
 
 ## ECHR / EU
@@ -132,6 +143,11 @@ The GDPR applies to video surveillance that constitutes processing of personal d
 
 The AI Act, adopted on June 13, 2024, introduces significant restrictions on biometric identification in public spaces:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Hemicycle of the European Parliament in Strasbourg" loading="lazy" />
+<figcaption>The AI Act adopted in 2024 sharply restricts real-time remote biometric identification in publicly accessible spaces.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Article 5(1)(d-h) (Prohibited AI Practices):** The Act prohibits the use of real-time remote biometric identification systems in publicly accessible spaces for law enforcement purposes, except in narrowly defined circumstances: search for specific victims of crime (including missing children); prevention of a specific, substantial, and imminent threat to life or physical safety or genuine, present, or foreseeable terrorist attack; and identification of suspects in specific serious crimes. Even permitted uses require prior authorization by a judicial authority or independent administrative authority.
 
 **Article 5(2):** Post-hoc (retrospective) biometric identification for law enforcement is classified as a high-risk AI system requiring compliance with extensive requirements under Title III of the AI Act.
@@ -139,6 +155,11 @@ The AI Act, adopted on June 13, 2024, introduces significant restrictions on bio
 ### ECHR Article 8 Jurisprudence
 
 **Peck v. United Kingdom (Application No. 44647/98, January 28, 2003):** The Court found a violation of Article 8 where a local council released CCTV footage of the applicant's suicide attempt in a public street to the media. The Court held that while filming in a public place does not of itself constitute interference with Article 8, the disclosure and publication of the footage did constitute such interference and was not "necessary in a democratic society."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>In Peck v. United Kingdom (2003) the Strasbourg Court held that disclosing CCTV footage to the media violated Article 8.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Antović and Mirković v. Montenegro (Application No. 70838/13, November 28, 2017):** The Court found a violation of Article 8 where a university installed CCTV in lecture halls to monitor professors' teaching. The Court held that the monitoring constituted an interference with the applicants' private life, as the concept of "private life" extends to professional activities and interactions with others in a public context.
 

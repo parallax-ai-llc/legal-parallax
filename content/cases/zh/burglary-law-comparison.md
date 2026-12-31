@@ -4,7 +4,8 @@ name: "入室盗窃：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "财产犯罪", "非法侵入"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/George_Cruikshank_-_The_Burglary_-_B1998.14.134_-_Yale_Center_for_British_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "George Cruikshank, <a href=\"https://commons.wikimedia.org/wiki/File:George_Cruikshank_-_The_Burglary_-_B1998.14.134_-_Yale_Center_for_British_Art.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Burglary"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ lastUpdated: "2026-03-11"
 
 韩国最高法院在2009Do14376号判决中处理了第319条"住宅"的范围问题，认定该概念延伸至围合庭院（위요지）和功能上属于住宅一部分的附属区域。在2021Do15507号判决中，法院处理了通过未上锁的门进入是否构成侵入的问题，确认在未经授权且违反居住者推定意愿的情况下，物理障碍的缺失不影响犯罪的成立。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="首尔的韩国大法院大楼" loading="lazy" />
+<figcaption>位于首尔瑞草区的韩国大法院（最高法院）大楼，是韩国民事和刑事案件的终审法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 普通法起源与现代演变
@@ -109,6 +115,11 @@ lastUpdated: "2026-03-11"
 ### 里程碑判例
 
 **Taylor v. United States, 495 U.S. 575 (1990)：** 最高法院为联邦量刑目的确立了入室盗窃的"一般"定义：非法或无权进入或留在建筑物或其他建筑结构中，意图在其中实施犯罪。法院采用分类方法，将先前定罪的要素与该一般定义进行比较，而非审查基础事实。该判决仍是涉及先前入室盗窃定罪的联邦量刑的基础。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国联邦最高法院大楼" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦最高法院，本文讨论的宪法界限由其判决确立。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **United States v. Taylor, 596 U.S. 845 (2022)：** 最高法院认定，未遂霍布斯法抢劫不构成18 U.S.C. Section 924(c)(3)(A)下的"暴力犯罪"，缩小了联邦抢劫和入室盗窃相关案件中强制连续枪械刑期的范围。
 
@@ -156,6 +167,11 @@ lastUpdated: "2026-03-11"
 
 联邦最高法院（BGH）围绕第244条发展了大量判例法。在BGH 2 StR 78/17号案中，法院处理了"攀入"（Einsteigen）的范围，认定其要求通过非常规通道的开口进入——从窗户攀入符合条件，但从敞开的前门走入则不符合。在BGH 4 StR 300/18号案中，法院澄清了用螺丝刀撬开门锁的行为构成第244条第1款第3项下"非用于正常开启的工具"。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="卡尔斯鲁厄的德国联邦最高法院" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院（BGH），是民事和刑事案件的最高审级。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院与欧盟
 
 ### 《欧洲人权公约》
@@ -193,6 +209,11 @@ lastUpdated: "2026-03-11"
 ### 相关欧洲人权法院判例
 
 **Osman v. United Kingdom（1998年）：** 确立了各国保护个人免受可预见犯罪暴力行为的积极义务，创建了适用于入室盗窃预防和调查系统性失败的框架。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>位于斯特拉斯堡的人权大楼，欧洲人权法院所在地。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Vinter v. United Kingdom（2013年）：** 大审判庭认定，没有任何复查前景的终身监禁违反第3条，限制了对加重入室盗窃或相关犯罪判处终身监禁的成员国。
 

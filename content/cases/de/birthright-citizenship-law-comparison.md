@@ -4,7 +4,8 @@ name: "Staatsangehörigkeit kraft Geburt: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Migrationsrecht", "Verfassungsrecht", "Staatsangehörigkeitsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/92/WongKimArk.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "Unknown photographer, <a href=\"https://commons.wikimedia.org/wiki/File:WongKimArk.gif\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jus_soli"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ Die Staatsangehörigkeit kraft Geburt -- der Rechtsgrundsatz, der bestimmt, ob d
 ### Rechtlicher Rahmen
 
 Südkoreas Staatsangehörigkeitsrecht basiert ausschließlich auf jus sanguinis und spiegelt die historische Betonung ethnischer Homogenität und blutsbasierter nationaler Identität wider.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/59/Republic_of_Korea_passport_1994.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" alt="Reisepass der Republik Korea" loading="lazy" />
+<figcaption>Ein südkoreanischer Reisepass; nach dem Staatsangehörigkeitsgesetz wird die koreanische Staatsangehörigkeit durch Abstammung von einem koreanischen Elternteil erworben, nicht durch Geburt im Inland.<span class="credit">Ministry of Foreign Affairs (South Korea), <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_passport_1994.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Staatsangehörigkeitsgesetz (국적법, 1997):** Das aktuelle Gesetz ersetzte das frühere Staatsangehörigkeitsgesetz von 1948 und wurde 1997 reformiert, um die Gleichstellung der Geschlechter bei der Weitergabe der Staatsangehörigkeit zu erreichen.
 
@@ -66,6 +72,11 @@ Mit der Zunahme internationaler Ehen (etwa 7 Prozent der Ehen in Korea betreffen
 
 Die Vereinigten Staaten praktizieren die expansivste Form des jus soli unter den großen Nationen, gestützt auf den Vierzehnten Verfassungszusatz.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Gebäude des US Supreme Court in Washington, D.C." loading="lazy" />
+<figcaption>Der US Supreme Court in Washington, D.C., dessen Entscheidungen die hier behandelten verfassungsrechtlichen Grenzen ziehen.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Vierzehnter Verfassungszusatz, Abschnitt 1 (1868):** "Alle in den Vereinigten Staaten geborenen oder eingebürgerten und ihrer Gerichtsbarkeit unterworfenen Personen sind Bürger der Vereinigten Staaten und des Staates, in dem sie wohnen."
 
 **United States v. Wong Kim Ark, 169 U.S. 649 (1898):** Der Supreme Court entschied, dass ein in San Francisco geborenes Kind chinesischer Eltern, die ständige Einwohner waren (aber nach dem Chinese Exclusion Act nicht einbürgerungsfähig), nach dem Vierzehnten Verfassungszusatz Bürger durch Geburt sei. Der Gerichtshof legte "ihrer Gerichtsbarkeit unterworfen" so aus, dass nur Kinder ausländischer Diplomaten und Kinder feindlicher Streitkräfte in feindlicher Besatzung ausgenommen seien, nicht jedoch Kinder gewöhnlicher ausländischer Einwohner.
@@ -98,6 +109,11 @@ Die Praxis, in die Vereinigten Staaten zu reisen, um zu entbinden ("Geburtstouri
 ### Rechtlicher Rahmen
 
 Deutschlands Übergang vom reinen jus sanguinis zu einem gemischten System stellt eine der bedeutendsten Reformen des Staatsangehörigkeitsrechts in der europäischen Geschichte dar.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bundestag_Plenarsaal_24.06.2023_1.jpg/1280px-Bundestag_Plenarsaal_24.06.2023_1.jpg" alt="Plenarsaal des Deutschen Bundestages" loading="lazy" />
+<figcaption>Der Plenarsaal des Bundestages, der mit der Reform von 2000 ein bedingtes Geburtsortprinzip einführte und 2024 die Mehrstaatigkeit generell zuließ.<span class="credit">Chaddy, <a href="https://commons.wikimedia.org/wiki/File:Bundestag_Plenarsaal_24.06.2023_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Historischer Hintergrund -- RuStAG (1913):** Das Reichs- und Staatsangehörigkeitsgesetz von 1913 etablierte das strikte jus sanguinis und spiegelte die ethnische Vorstellung der deutschen Staatsangehörigkeit wider. Dieses Gesetz blieb mit Änderungen in Kraft, bis es zum 1. Januar 2000 durch das Staatsangehörigkeitsgesetz (StAG) ersetzt wurde.
 
@@ -155,6 +171,11 @@ Das ECN wurde von 21 Mitgliedstaaten des Europarats ratifiziert (insbesondere ni
 ### Unionsbürgerschaft und Staatsangehörigkeit
 
 **Artikel 20 AEUV:** "Es wird eine Unionsbürgerschaft eingeführt. Unionsbürger ist, wer die Staatsangehörigkeit eines Mitgliedstaats besitzt. Die Unionsbürgerschaft tritt zur nationalen Staatsbürgerschaft hinzu, ersetzt sie aber nicht."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Gerichtshof der Europäischen Union in Luxemburg" loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg legt das Unionsrecht für alle Mitgliedstaaten verbindlich aus.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Rottmann gegen Freistaat Bayern (Rechtssache C-135/08, EuGH, 2. März 2010):** Der Gerichtshof entschied, dass das Staatsangehörigkeitsrecht zwar in die Zuständigkeit der Mitgliedstaaten fällt, eine Entscheidung eines Mitgliedstaats über den Entzug der Staatsangehörigkeit, die zum Verlust der Unionsbürgerschaft führt, jedoch dem Grundsatz der Verhältnismäßigkeit nach Unionsrecht entsprechen muss.
 

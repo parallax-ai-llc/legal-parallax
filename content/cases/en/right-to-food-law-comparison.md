@@ -4,7 +4,8 @@ name: "Right to Food: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Human Rights Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Food_and_Agriculture_Organization_HQ_2008.jpg/1280px-Food_and_Agriculture_Organization_HQ_2008.jpg"
+imageCredit: "Scopritore, <a href=\"https://commons.wikimedia.org/wiki/File:Food_and_Agriculture_Organization_HQ_2008.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_food"
 lastUpdated: "2026-03-16"
@@ -62,6 +63,11 @@ South Korea's rice self-sufficiency policy, reflecting the cultural and strategi
 ### Legal Framework
 
 The United States has no constitutionally recognized right to food at the federal level, relying instead on an extensive but discretionary system of food assistance programs.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/First-Printing-US-Food-Stamps-1939.jpg/1280px-First-Printing-US-Food-Stamps-1939.jpg" alt="The first U.S. food stamps, printed in 1939." loading="lazy" />
+<figcaption>The first U.S. food stamps, printed in 1939.<span class="credit">Harris &amp; Ewing, <a href="https://commons.wikimedia.org/wiki/File:First-Printing-US-Food-Stamps-1939.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Constitutional Status:** U.S. courts have consistently held that the federal Constitution does not guarantee a right to food. In Lindsey v. Normet, 405 U.S. 56 (1972), the Supreme Court declined to recognize a constitutional right to housing, reasoning that has been applied by lower courts to reject food rights claims. In Hannon v. Hartley, No. 19-cv-1127 (W.D. Pa. 2019), the court dismissed a prisoner's claim of a constitutional right to nutritious food as a freestanding substantive due process right, though the Eighth Amendment prohibition on cruel and unusual punishment requires adequate food for incarcerated persons.
 
@@ -146,6 +152,11 @@ The Ernaehrungssicherstellungsgesetz (ESG -- Food Supply Security Act, 1965, as 
 ### EU Framework
 
 **Treaty on the Functioning of the European Union (TFEU) Article 39:** The original objectives of the Common Agricultural Policy include ensuring "a fair standard of living for the agricultural community" and ensuring "that supplies reach consumers at reasonable prices."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ec/Directorate-General_for_Agriculture_and_Rural_Development_in_Brussels.jpg" alt="The European Commission's Directorate-General for Agriculture in Brussels." loading="lazy" />
+<figcaption>The European Commission's Directorate-General for Agriculture in Brussels.<span class="credit">Hanna Penzer, <a href="https://commons.wikimedia.org/wiki/File:Directorate-General_for_Agriculture_and_Rural_Development_in_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **EU Fund for European Aid to the Most Deprived (FEAD, Regulation (EU) 2014/223):** Supports member state programs providing food and material assistance to the most deprived persons. The FEAD has been integrated into the ESF+ (European Social Fund Plus) under Regulation (EU) 2021/1057 for the 2021-2027 programming period.
 

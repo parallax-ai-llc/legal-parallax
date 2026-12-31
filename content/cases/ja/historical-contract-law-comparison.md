@@ -4,7 +4,8 @@ name: "契約法：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史"
 occupation: ["法制史", "比較法", "契約法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Microcosm_of_London_Plate_022_-_Court_of_Chancery%2C_Lincoln%27s_Inn_Hall_edited.jpg"
+imageCredit: "Thomas Rowlandson and Augustus Charles Pugin, <a href=\"https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_022_-_Court_of_Chancery,_Lincoln%27s_Inn_Hall_edited.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/History_of_contract_law"
 lastUpdated: "2026-03-16"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-16"
 
 **賃貸借・雇用契約**：第42条から第65条（農業賃貸借）、第228条から第233条（建設契約）、および第257条から第274条（農業労働者、牛使い、職人の雇用契約）が詳細な規律を定めている。牛使いは年8グルの穀物で雇われ（第258条）、職人は日当5ゲラの銀であった（第274条）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Cuneiform_tablet-_loan_of_silver_MET_ME86_11_224.jpg" alt="銀の貸付を記録したバビロニアの楔形文字粘土板（メトロポリタン美術館）。" loading="lazy" />
+<figcaption>銀の貸付を記録したバビロニアの楔形文字粘土板（メトロポリタン美術館）。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_loan_of_silver_MET_ME86_11_224.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### エジプトの契約慣行
 
 エジプトの契約慣行は、主に末期王朝以降のデモティック・パピルスに証拠が残されており、独特の書式を用いていた。「譲渡文書」（sh n db3-hd）は売買を記録し、「権利放棄文書」（sh n wy）は売主の権利放棄を記録した。プトレマイオス朝時代（紀元前332-30年）には、デモティックとギリシャ語の契約書式が共存し、ファイユーム地方のパピルスに記録された精緻な登記要件が設けられていた。ヘルモポリス・ウェストのデモティック法律手引書（紀元前3世紀）がエジプト契約法の体系的取扱いを提供している。
@@ -59,6 +65,11 @@ lastUpdated: "2026-03-16"
 **要物契約（re）**：物の引渡しから生じる義務であり、mutuum（消費貸借、借主は同等物を返還しなければならない）、commodatum（使用貸借、無償）、depositum（保管のための寄託）、pignus（担保のための質権）を含む。本質的な特徴は、義務が合意のみからではなく、実際の占有の移転から生じたことである。
 
 **諾成契約（consensu）**：革命的なカテゴリー――方式や引渡しなしに、単なる合意（solo consensu）のみで執行可能な四つの契約：emptio venditio（売買）、locatio conductio（賃貸借）、societas（組合）、mandatum（委任/代理）。ガイウスが述べているように（Inst. 3.136）：「これらの契約においては、義務は当事者の単なる合意によって成立する。したがって、不在の当事者間でも、例えば手紙によって、または使者を通じて締結することができる。」単なる合意が執行可能な義務を創設し得るというこの承認は、ローマ法が法的思想にもたらした最大の貢献の一つであった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Meister_von_San_Vitale_in_Ravenna_003.jpg/1280px-Meister_von_San_Vitale_in_Ravenna_003.jpg" alt="ユスティニアヌス1世と廷臣たち。ラヴェンナのサン・ヴィターレ聖堂のモザイク（547年頃）。" loading="lazy" />
+<figcaption>ユスティニアヌス1世と廷臣たち。ラヴェンナのサン・ヴィターレ聖堂のモザイク（547年頃）。<span class="credit">Meister von San Vitale in Ravenna, <a href="https://commons.wikimedia.org/wiki/File:Meister_von_San_Vitale_in_Ravenna_003.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 売買（Emptio Venditio）
 
@@ -138,6 +149,11 @@ Reinhard Zimmermannの*The Law of Obligations: Roman Foundations of the Civilian
 
 サラマンカ学派のスペインのスコラ学者、特にFrancisco de Vitoria（1483-1546年）、Domingo de Soto（1494-1560年）、およびLuis de Molina（1535-1600年）は、合意の内在的な拘束力の理念をさらに発展させ、近代契約法の基礎となるHugo GrotiusとSamuel Pufendorfの自然法理論に直接貢献した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Gratian.jpg" alt="古典教会法の基礎『教令集』（1140年頃）を編纂したグラティアヌス。13世紀の写本。" loading="lazy" />
+<figcaption>古典教会法の基礎『教令集』（1140年頃）を編纂したグラティアヌス。13世紀の写本。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Gratian.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 商人法
 
 11世紀から13世紀にかけての国際貿易の急速な拡大は、地方の慣習や国境を超える商法の体系を必要とした。lex mercatoria（商人法）はシャンパーニュの大市、イタリアの都市国家、およびハンザ同盟において発展し、専門の商事裁判所（イングランドではpiepowder courts、「pieds poudrés」――「埃まみれの足」に由来）によって運営された。
@@ -145,6 +161,11 @@ Reinhard Zimmermannの*The Law of Obligations: Roman Foundations of the Civilian
 主要な特徴には以下が含まれた：方式的要件よりも信義誠実に基づく非方式的契約の承認；商業手形（為替手形、約束手形）の流通性；商取引における代理と代表の概念；迅速さと商慣習に焦点を当てた簡易手続；およびConsolato del Mare（バルセロナ、14世紀）やRolls of Oléron（12世紀）のような編纂物に法典化された海商法の原則。
 
 Wyndham Anstis Bewesの*The Romance of the Law Merchant*（1923年）とLeon E. Trakmanの*The Law Merchant: The Evolution of Commercial Law*（1983年）が入手しやすい解説を提供している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bryggen_Bergen_the_German_Wharf.JPG/1280px-Bryggen_Bergen_the_German_Wharf.JPG" alt="ノルウェー・ベルゲンにあるハンザ商人の埠頭ブリッゲン。" loading="lazy" />
+<figcaption>ノルウェー・ベルゲンにあるハンザ商人の埠頭ブリッゲン。<span class="credit">Svein-Magne Tunli, <a href="https://commons.wikimedia.org/wiki/File:Bryggen_Bergen_the_German_Wharf.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## コモン・ローの起源
 

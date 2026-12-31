@@ -4,7 +4,8 @@ name: "アルゴリズムの説明責任：各法域間の法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["技術法", "市民権", "AI統治"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Code_on_computer_monitor_%28Unsplash%29.jpg/1280px-Code_on_computer_monitor_%28Unsplash%29.jpg"
+imageCredit: "Markus Spiske markusspiske, <a href=\"https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Algorithmic_accountability"
 lastUpdated: "2026-03-11"
@@ -52,6 +53,11 @@ lastUpdated: "2026-03-11"
 
 米国には包括的な連邦アルゴリズム説明責任法がなく、既存の公民権法、分野別規制、および新たに出現する州・地方の法制の組み合わせを通じてアルゴリズムの公正性に対処している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/New_York_City_Hall.jpg/1280px-New_York_City_Hall.jpg" alt="ニューヨーク市庁舎。市の地方法144号は自動化された採用判断ツールにバイアス監査を義務づける。" loading="lazy" />
+<figcaption>ニューヨーク市庁舎。市の地方法144号は自動化された採用判断ツールにバイアス監査を義務づける。<span class="credit">Momos, <a href="https://commons.wikimedia.org/wiki/File:New_York_City_Hall.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **アルゴリズムに適用される既存の連邦法：**
 
 | 法規 | アルゴリズムへの適用 |
@@ -77,6 +83,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツのアルゴリズム説明責任の枠組みは、主としてEU AI法によって形成され、国内の反差別法およびデータ保護法によって補完されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/68/Walter-Richters_Schiersteiner-Bilderbogen_SCHUFA.jpg" alt="ヴィースバーデンのSCHUFA本社。2023年、欧州司法裁判所は同社の自動信用スコアがGDPR第22条の決定に当たりうると判断した。" loading="lazy" />
+<figcaption>ヴィースバーデンのSCHUFA本社。2023年、欧州司法裁判所は同社の自動信用スコアがGDPR第22条の決定に当たりうると判断した。<span class="credit">Walter Richters, <a href="https://commons.wikimedia.org/wiki/File:Walter-Richters_Schiersteiner-Bilderbogen_SCHUFA.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **EU AI法の実施：** 直接適用されるEU規則として、AI法は国内法への転換を必要としないが、国内の所管当局および市場監視メカニズムの指定を必要とする。ドイツは連邦ネットワーク庁（Bundesnetzagentur）を主要な市場監視当局として、金融サービスのBaFin、医薬品の連邦医薬品研究所などの分野別当局がそれぞれの管轄で監視を維持するAI監督インフラを構築している。
 
@@ -109,6 +120,11 @@ AI法は世界最も包括的な義務的アルゴリズム説明責任の枠組
 - **最小リスク：** その他すべてのAIシステム；自主的な行動規範が推奨される。
 
 **基本権影響評価（第27条）：** 公的機関である高リスクAIシステムの運用者、または公共サービスを提供する民間事業者は、展開前に基本権影響評価を実施し、平等、無差別、プライバシーその他の基本権に対するリスクを評価しなければならない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **市場後モニタリング（第72条）：** 高リスクAIシステムの提供者は、遵守状況を継続的に評価し、展開後に出現するリスクを特定するための市場後モニタリングシステムを確立しなければならない。
 

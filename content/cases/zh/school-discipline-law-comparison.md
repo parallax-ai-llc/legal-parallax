@@ -4,7 +4,8 @@ name: "学校纪律处分：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "教育法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Hallway_of_school.JPG/1280px-Hallway_of_school.JPG"
+imageCredit: "ChadPerez49, <a href=\"https://commons.wikimedia.org/wiki/File:Hallway_of_school.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/School_discipline"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 韩国的学校纪律处分框架在过去二十年间发生了重大演变，从对体罚的普遍接受转向全面的学生权利框架。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Seoul_Seobu_Office_of_Education.jpg/1280px-Seoul_Seobu_Office_of_Education.jpg" alt="负责首尔学校学生纪律政策的首尔市教育厅下属西部教育支援厅。" loading="lazy" />
+<figcaption>负责首尔学校学生纪律政策的首尔市教育厅下属西部教育支援厅。<span class="credit">95016maphack, <a href="https://commons.wikimedia.org/wiki/File:Seoul_Seobu_Office_of_Education.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### 《初等中等教育法》（초·중등교육법，ESEA）
 
@@ -89,6 +95,11 @@ ESEA提供了基础框架：
 ### 法律框架
 
 美国的学校纪律处分在最高法院确立的宪法框架内运作，并由联邦法律（主要是IDEA）和各州广泛的教育法典补充。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Mary_and_John_Tinker_show_black_armbands.jpg/1280px-Mary_and_John_Tinker_show_black_armbands.jpg" alt="玛丽·贝丝·廷克与约翰·廷克展示引发Tinker v. Des Moines案(1969年)的黑色臂章。" loading="lazy" />
+<figcaption>玛丽·贝丝·廷克与约翰·廷克展示引发Tinker v. Des Moines案(1969年)的黑色臂章。<span class="credit">UPI, <a href="https://commons.wikimedia.org/wiki/File:Mary_and_John_Tinker_show_black_armbands.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 宪法框架
 
@@ -200,6 +211,11 @@ ESEA提供了基础框架：
 
 **第一议定书第2条（受教育权）：**
 "不得剥夺任何人受教育的权利。"该条款通过要求排斥性措施（停课、开除）须合比例且不得实际剥夺受教育权来约束学校纪律。该权利非绝对权利，国家可通过合理纪律规则对教育进行监管，但不提供替代教育的永久开除将违反该条。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧洲人权法院的审判庭。在Campbell and Cosans v. UK案(1982年)等案件中处理了学校体罚问题。" loading="lazy" />
+<figcaption>欧洲人权法院的审判庭。在Campbell and Cosans v. UK案(1982年)等案件中处理了学校体罚问题。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **第3条（禁止酷刑和有辱人格的待遇）：**
 

@@ -4,7 +4,8 @@ name: "Rüstungsexportkontrolle: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Militärrecht", "Internationales Handelsrecht", "Außenpolitik"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/A_Polish_K9_howitzer_fires_an_artillery_round_during_a_live_fire_demonstration.jpg/1280px-A_Polish_K9_howitzer_fires_an_artillery_round_during_a_live_fire_demonstration.jpg"
+imageCredit: "Staff Sgt. Matthew Foster, <a href=\"https://commons.wikimedia.org/wiki/File:A_Polish_K9_howitzer_fires_an_artillery_round_during_a_live_fire_demonstration.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arms_industry"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ Der Anstieg der südkoreanischen Rüstungsexporte konzentrierte sich auf mehrere
 
 Die Vereinigten Staaten unterhalten das komplexeste und weitreichendste Rüstungsexportkontrollsystem der Welt, strukturiert um zwei parallele Systeme.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="Das Kapitol in Washington, D.C., Sitz des US-Kongresses." loading="lazy" />
+<figcaption>Das Kapitol in Washington, D.C., Sitz des US-Kongresses.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Arms Export Control Act (AECA, 22 U.S.C. § 2751 ff.) und ITAR:** Der AECA ermächtigt den Präsidenten, den Export und Import von Verteidigungsgütern und Verteidigungsdienstleistungen zu kontrollieren. Die International Traffic in Arms Regulations (ITAR, 22 C.F.R. Parts 120-130) setzen den AECA um und etablieren die United States Munitions List (USML) und die Lizenzverfahren, die vom Directorate of Defense Trade Controls (DDTC) des Außenministeriums verwaltet werden.
 
 **Export Administration Regulations (EAR):** Das Bureau of Industry and Security (BIS) des Handelsministeriums verwaltet Kontrollen für Dual-Use-Güter unter dem Export Control Reform Act von 2018 (ECRA, 50 U.S.C. § 4811 ff.). Die Commerce Control List (CCL) identifiziert kontrollierte Güter und anwendbare Kontrollgründe (nationale Sicherheit, Außenpolitik, Nichtverbreitung, Anti-Terrorismus).
@@ -99,6 +105,11 @@ Der Kongress hat eine 30-tägige Prüffrist (15 Tage für NATO-Mitglieder und be
 ### Rechtlicher Rahmen
 
 Das deutsche Rüstungsexportkontrollsystem spiegelt die historische Sensibilität des Landes gegenüber militärischen Exporten und sein verfassungsmäßiges Friedensgebot wider (Artikel 26 GG, der die Vorbereitung eines Angriffskriegs für verfassungswidrig erklärt).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Leopard_2A6_Klietz_2018.jpg/1280px-Leopard_2A6_Klietz_2018.jpg" alt="Ein Kampfpanzer Leopard 2A6; Leopard-Exporte sind seit Langem ein Prüfstein für Deutschlands restriktive Exportgrundsätze." loading="lazy" />
+<figcaption>Ein Kampfpanzer Leopard 2A6; Leopard-Exporte sind seit Langem ein Prüfstein für Deutschlands restriktive Exportgrundsätze.<span class="credit">Ministerie van Defensie, <a href="https://commons.wikimedia.org/wiki/File:Leopard_2A6_Klietz_2018.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Kriegswaffenkontrollgesetz (KrWaffKontrG):** Dieses Gesetz setzt Artikel 26(2) des Grundgesetzes um, der bestimmt, dass zur Kriegführung bestimmte Waffen nur mit Genehmigung der Bundesregierung hergestellt, befördert oder in Verkehr gebracht werden dürfen. Das Gesetz etabliert eine Genehmigungspflicht für die Herstellung, den Erwerb, die Überlassung und den Transport von in der Kriegswaffenliste aufgeführten Kriegswaffen.
 
@@ -159,6 +170,11 @@ Der ATT, der am 2. April 2013 von der UN-Generalversammlung verabschiedet wurde 
 Der EGMR hat sich in begrenzten, aber bedeutenden Kontexten mit der Verantwortung für Rüstungsexporte befasst:
 
 **Stichting Mothers of Srebrenica v. Niederlande (Beschwerde Nr. 65542/12, 2013):** Während der Fall in erster Linie die UN-Immunität betraf, warf er Fragen zur staatlichen Verantwortung für das Versäumnis auf, Waffen daran zu hindern, Konfliktparteien zu erreichen. Das Gericht erklärte die Beschwerde für unzulässig, aber die breitere Frage der staatlichen Mittäterschaft durch Waffentransfers bleibt ein sich entwickelnder Bereich der Rechtsprechung.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Luxembourg_Ratifies_the_Arms_Trade_Treaty_2014.jpg/1280px-Luxembourg_Ratifies_the_Arms_Trade_Treaty_2014.jpg" alt="Luxemburg hinterlegt 2014 bei den Vereinten Nationen seine Ratifikation des Waffenhandelsvertrags." loading="lazy" />
+<figcaption>Luxemburg hinterlegt 2014 bei den Vereinten Nationen seine Ratifikation des Waffenhandelsvertrags.<span class="credit">controlarms, <a href="https://commons.wikimedia.org/wiki/File:Luxembourg_Ratifies_the_Arms_Trade_Treaty_2014.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 Nationale Gerichte in EU-Mitgliedstaaten wurden zunehmend gebeten, Rüstungsexportentscheidungen zu überprüfen. Der UK Court of Appeal entschied in Campaign Against Arms Trade v. Secretary of State for International Trade [2019] EWCA Civ 1020, dass die britische Regierung rechtswidrig gehandelt hatte, indem sie nicht ordnungsgemäß bewertet hatte, ob Saudi-Arabien Verstöße gegen das humanitäre Völkerrecht im Jemen begangen hatte, bevor sie Rüstungsexportlizenzen genehmigte.
 

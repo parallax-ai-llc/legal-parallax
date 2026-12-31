@@ -4,7 +4,8 @@ name: "Lobbying Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Election Law", "Anti-Corruption Law", "Administrative Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/1500_block_of_K_Street.JPG/1280px-1500_block_of_K_Street.JPG"
+imageCredit: "AgnosticPreachersKid, <a href=\"https://commons.wikimedia.org/wiki/File:1500_block_of_K_Street.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lobbying"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Lobbying regulation -- the legal framework governing efforts by individuals and 
 ### Legal Framework
 
 South Korea does not have a comprehensive lobbying registration law. The regulatory approach focuses on prohibiting corrupt interactions rather than creating a transparency framework for legitimate advocacy.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="The National Assembly Building in Yeouido, Seoul" loading="lazy" />
+<figcaption>The National Assembly Building in Yeouido, Seoul.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Improper Solicitation and Graft Act (부정청탁 및 금품등 수수의 금지에 관한 법률, 2015):**
 
@@ -94,6 +100,11 @@ The Public Service Ethics Act (공직자윤리법) imposes post-employment restr
 ### Legal Framework
 
 The United States has the most comprehensive lobbying regulation framework globally.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="The U.S. Capitol; lobbyists contacting Congress must register under the Lobbying Disclosure Act" loading="lazy" />
+<figcaption>The U.S. Capitol; lobbyists contacting Congress must register under the Lobbying Disclosure Act.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Lobbying Disclosure Act of 1995 (LDA, 2 U.S.C. §§ 1601-1614):**
 
@@ -163,6 +174,11 @@ Post-employment restrictions (18 U.S.C. § 207):
 
 Germany adopted its first comprehensive lobbying transparency law in 2021, following decades of debate.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bundestag_Plenarsaal_24.06.2023_1.jpg/1280px-Bundestag_Plenarsaal_24.06.2023_1.jpg" alt="The Bundestag plenary chamber in the Reichstag building, Berlin" loading="lazy" />
+<figcaption>The Bundestag plenary chamber in the Reichstag building, Berlin.<span class="credit">Chaddy, <a href="https://commons.wikimedia.org/wiki/File:Bundestag_Plenarsaal_24.06.2023_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Lobbyregistergesetz (Lobby Register Act, 2021, effective January 1, 2022):**
 
 | Provision | Requirement |
@@ -212,6 +228,11 @@ The Interinstitutional Agreement on a Mandatory Transparency Register (2021) est
 
 **Registration Requirements:**
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission" loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 | Element | Requirement |
 |---------|-------------|
 | Mandatory for | Commission meetings with registered entities; EP accreditation |
@@ -240,6 +261,11 @@ The EP Rules of Procedure provide additional transparency requirements:
 - **Rule 176:** EP accreditation requires registration in the Transparency Register
 - **Intergroups:** Informal groupings of MEPs around particular interests must disclose support
 - **Cooling-off:** Former MEPs face restrictions on immediate lobbying of EP
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="The European Parliament hemicycle in Strasbourg" loading="lazy" />
+<figcaption>The European Parliament hemicycle in Strasbourg.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### ECHR Jurisprudence
 

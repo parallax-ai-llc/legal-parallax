@@ -4,7 +4,8 @@ name: "議会侮辱：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["憲法", "議会法", "立法手続"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/United_States_Capitol%2C_east_front_%282014%29.jpg/1280px-United_States_Capitol%2C_east_front_%282014%29.jpg"
+imageCredit: "Michael Scialdone, <a href=\"https://commons.wikimedia.org/wiki/File:United_States_Capitol,_east_front_(2014).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Contempt_of_Parliament"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の国会は憲法第61条に基づき国政監査および調査の権限を有する。「国会は国政を監査し、または特定の国政の事案を調査することができ、これに直接関連する書類の提出、証人の出席、ならびに証言もしくは意見の陳述を要求することができる。」
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg" alt="ソウル・汝矣島の国会議事堂" loading="lazy" />
+<figcaption>韓国憲法61条は、国会に国政を監査・調査し、書類の提出や証人の出席を求める権限を与えている。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 国会における証言・鑑定等に関する法律
 
@@ -69,6 +75,11 @@ lastUpdated: "2026-03-11"
 
 **Bannon v. United States（D.C.巡回区、2023年）：** スティーブ・バノンは1月6日の攻撃を調査する下院特別委員会の召喚状に従わなかったとして連邦議会侮辱罪2件で有罪判決を受けた。バノンは4ヶ月の懲役刑を言い渡された。D.C.巡回区裁判所は有罪判決を支持し、バノンの行政特権および弁護士の助言の抗弁を退けた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Steve_Bannon_by_Gage_Skidmore.jpg/1280px-Steve_Bannon_by_Gage_Skidmore.jpg" alt="2017年のCPACで演説するスティーブ・バノン" loading="lazy" />
+<figcaption>スティーブ・バノンは下院1月6日特別委員会の召喚に応じなかったとして議会侮辱罪で有罪となり、D.C.巡回区控訴裁判所はこれを維持した。<span class="credit">Gage Skidmore, <a href="https://commons.wikimedia.org/wiki/File:Steve_Bannon_by_Gage_Skidmore.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **ピーター・ナバロ（2023-2024年）：** 元ホワイトハウス通商顧問のピーター・ナバロも同様に1月6日委員会の召喚状に反抗したとして連邦議会侮辱罪で有罪判決を受け、4ヶ月の刑を言い渡された。
 
 **エリック・ホルダー（2012年）：** エリック・ホルダー司法長官は「ファスト・アンド・フュリアス」銃追跡作戦に関連する文書の提出を拒否したとして下院により侮辱とされた。刑事侮辱の付託は司法省により訴追されず、民事執行訴訟は数年にわたって争われた。
@@ -97,6 +108,11 @@ lastUpdated: "2026-03-11"
 
 議会調査委員会法は手続的枠組みを確立している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Paul-L%C3%B6be-Haus%2C_Westseite%2C_Frontalansicht%2C_Berlin-Mitte%2C_151223%2C_ako.jpg/1280px-Paul-L%C3%B6be-Haus%2C_Westseite%2C_Frontalansicht%2C_Berlin-Mitte%2C_151223%2C_ako.jpg" alt="ベルリンのパウル・レーベ・ハウス西側正面" loading="lazy" />
+<figcaption>2001年の調査委員会法（PUAG）に基づく連邦議会の調査委員会は、帝国議会議事堂に隣接するパウル・レーベ・ハウスの委員会室で開かれる。<span class="credit">Ansgar Koreng, <a href="https://commons.wikimedia.org/wiki/File:Paul-L%C3%B6be-Haus,_Westseite,_Frontalansicht,_Berlin-Mitte,_151223,_ako.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 | 権限 | 法的根拠 | 執行 |
 |------|----------|------|
 | 証人の召喚 | PUAG第20条 | 裁判所を通じた遵守強制 |
@@ -119,11 +135,21 @@ lastUpdated: "2026-03-11"
 
 連邦憲法裁判所は議会調査権限に関する重要な原則を確立してきた。BVerfGE 67, 100（フリック委員会決定、1984年）において、裁判所は少数派が調査委員会を設置する権利は議会野党の権利の基本的要素であり、多数派が手続的操作により調査を妨害することはできないと判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="カールスルーエの連邦憲法裁判所庁舎" loading="lazy" />
+<figcaption>連邦憲法裁判所はフリック委員会決定（BVerfGE 67, 100, 1984年）で、調査委員会を設置・運営する議会少数派の権利を保護した。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR・EU
 
 ### 欧州議会
 
 欧州議会はTFEU第226条に基づく限定的な調査権限を有しており、同条は「EU法の実施における違反の疑いまたは行政上の不正の疑いを調査する」ための臨時調査委員会の設置を許可している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="ストラスブールの欧州議会本会議場" loading="lazy" />
+<figcaption>欧州議会はEU運営条約226条に基づき臨時調査委員会を設置できるが、その調査権限は限定的である。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Regulation (EU, Euratom) No 2020/2092：** 法の支配条件性規則は直接的な侮辱メカニズムではないが、立法的監視の妨害を含む法の支配を損なう加盟国に対しEUが資金を差し止めることを可能にする。
 

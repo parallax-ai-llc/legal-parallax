@@ -4,7 +4,8 @@ name: "Data Protection and Privacy Law: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Technology Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Aadhaar_enrollment_drive-10.jpg/1280px-Aadhaar_enrollment_drive-10.jpg"
+imageCredit: "Ravishyam Bangalore, <a href=\"https://commons.wikimedia.org/wiki/File:Aadhaar_enrollment_drive-10.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Information_privacy_law"
 lastUpdated: "2026-03-17"
@@ -82,6 +83,11 @@ The Act adopts a "digital by design" approach, with the DPDPB established as a d
 - **WhatsApp Privacy Policy Challenge (2021):** The Delhi High Court and Competition Commission of India (CCI) both scrutinized WhatsApp's 2021 privacy policy update requiring data sharing with Meta. The CCI imposed a fine of INR 213 crore on WhatsApp for anti-competitive conduct related to the privacy policy.
 - **Pegasus Spyware Investigation (2021-2022):** The Supreme Court constituted a Technical Committee to investigate alleged use of Pegasus spyware against journalists, politicians, and activists, highlighting the tension between surveillance powers and the privacy right established in Puttaswamy.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="The Supreme Court of India, which recognised privacy as a fundamental right in Puttaswamy (2017)" loading="lazy" />
+<figcaption>The Supreme Court of India, which recognised privacy as a fundamental right in Puttaswamy (2017)<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Africa (Nigeria and South Africa)
 
 ### South Africa
@@ -100,6 +106,11 @@ The Act adopts a "digital by design" approach, with the DPDPB established as a d
 - **Department of Justice and Constitutional Development Data Breach (2021):** A ransomware attack on the DoJ&CD compromised personal information in the Master's Office system (wills, estates, trusts). The Information Regulator issued an enforcement notice, the first major exercise of POPIA enforcement powers.
 - **TransUnion Africa Data Breach (2022):** The Information Regulator investigated a data breach affecting 54 million records following a cyberattack by the N4ughtySec group. The Regulator issued an enforcement notice requiring TransUnion to notify all affected data subjects and implement enhanced security measures.
 - **Information Regulator v. Department of Home Affairs (2023):** The Information Regulator took enforcement action against the Department of Home Affairs for POPIA non-compliance in the processing of biometric data for the Smart ID Card system.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="The Constitutional Court of South Africa on Constitution Hill, Johannesburg" loading="lazy" />
+<figcaption>The Constitutional Court of South Africa on Constitution Hill, Johannesburg<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Nigeria
 

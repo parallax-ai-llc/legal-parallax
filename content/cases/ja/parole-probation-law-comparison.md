@@ -4,7 +4,8 @@ name: "仮釈放と保護観察：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑事手続", "量刑法", "矯正政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Ankle_monitor_for_electronic_tagging.jpg/1280px-Ankle_monitor_for_electronic_tagging.jpg"
+imageCredit: "Whoisjohngalt, <a href=\"https://commons.wikimedia.org/wiki/File:Ankle_monitor_for_electronic_tagging.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Parole"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-11"
 
 最高裁は2つの画期的判決において仮釈放と保護観察の取消に関する基本的な手続的保護を確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所庁舎。" loading="lazy" />
+<figcaption>ワシントンD.C.の合衆国最高裁判所庁舎。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Morrissey v. Brewer, 408 U.S. 471 (1972)：** 裁判所は、仮釈放の取消が合衆国憲法修正第14条のデュープロセス条項によって保護される自由利益に関わると判示し、二段階の手続を要求した。すなわち、取消の相当な理由を判断するための予備審理と、書面による通知、証拠の開示、聴聞および証人を立てる機会、中立的な審理機関、および決定理由の書面による説明を伴う最終的な取消審理である。
 
 **Gagnon v. Scarpelli, 411 U.S. 778 (1973)：** 裁判所はMorrisseyを保護観察の取消にも拡張し、取消審理における弁護権は事案ごとに、争点の複雑性および保護観察者が自身のために効果的に弁論する能力を考慮して決定されると判示した。
@@ -81,6 +87,11 @@ StGB第56条第1項に基づき、裁判所は1年以下の拘禁刑について
 
 StGB第57条第1項は、受刑者が刑期の3分の2を務めた後、受刑者が同意し、公共の安全利益を考慮して猶予が正当化され、将来の遵法行動について良好な予後がある場合に、裁判所が残刑を保護観察付きで猶予するものと規定している。StGB第57条第2項に基づき、犯行および被告人の人格が特に好ましい状況を呈する例外的な場合には、刑期の半分を務めた後の釈放が可能である。無期懲役については、StGB第57a条は、連邦憲法裁判所の1977年の判決BVerfGE 45, 187（無期懲役判決）に従い、基本法が無期懲役受刑者の釈放の可能性を要求するものとして、条件付き釈放を検討する前に最低15年の服役を要求している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="カールスルーエのドイツ連邦憲法裁判所。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所。<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 保護観察サービス
 
 ドイツの保護観察制度は州（Länder）レベルで管轄されており、16の連邦州のそれぞれが独自の保護観察サービス（Bewährungshilfe）を維持している。保護観察官は保護観察対象者を監督し、刑罰執行部に報告するソーシャルワーカー又は社会教育士である。平均ケースロードは担当官一人当たり60～80件であり、米国の平均よりも大幅に少ない。
@@ -102,6 +113,11 @@ StGB第57条第1項は、受刑者が刑期の3分の2を務めた後、受刑�
 ### 欧州人権裁判所
 
 ECHRは、主として第5条第4項（拘禁の合法性を争う権利）に基づき、仮釈放と条件付き釈放の決定に関する手続的要件について広範な判例法を発展させてきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Stafford v. United Kingdom [GC], Application No. 46295/99, Judgment of May 28, 2002：** 大法廷は、第5条第4項が、終身刑受刑者の刑の懲罰的構成要素（タリフ）が満了した後、釈放を命じる権限を有する裁判所類似の機関へのアクセスを義務的終身刑受刑者に保障することを要求すると判示した。この判決は、英国に対し終身刑受刑者の審査制度を改革し、意思決定権限を内務大臣から仮釈放委員会に移すことを事実上求めた。
 

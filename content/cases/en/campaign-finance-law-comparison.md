@@ -4,7 +4,8 @@ name: "Campaign Finance: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Election Law", "Constitutional Law", "Anti-Corruption Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Photo by Mr. Kjetil Ree., <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Campaign_finance"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Campaign finance regulation -- the legal framework governing the raising, spendi
 ### Legal Framework
 
 South Korea's campaign finance system is among the most restrictive in democratic countries, reflecting a history of political corruption scandals and the strong authority of the National Election Commission.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Republic_of_Korea_National_Election_Commission_1.jpg/1280px-Republic_of_Korea_National_Election_Commission_1.jpg" alt="National Election Commission building in Gwacheon, South Korea" loading="lazy" />
+<figcaption>The National Election Commission in Gwacheon administers the Political Funds Act and refers violations for prosecution.<span class="credit">최광모, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_National_Election_Commission_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Political Funds Act (정치자금법):**
 
@@ -131,6 +137,11 @@ Total spending on federal elections has escalated dramatically:
 
 Germany's party finance system emphasizes public funding, membership dues, and regulated private donations, with strong disclosure requirements.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstag building in Berlin, seat of the Bundestag" loading="lazy" />
+<figcaption>German parties file their annual financial statements with the President of the Bundestag, which sits in the Reichstag building in Berlin.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Parteiengesetz (PartG, Political Parties Act, 1967):**
 
 **Public Funding (§§ 18-22 PartG):**
@@ -158,6 +169,11 @@ Germany's party finance system emphasizes public funding, membership dues, and r
 
 **BVerfGE 20, 56 (1966, Party Finance I):** The Court held that direct state funding of parties' general activities was unconstitutional, permitting only reimbursement of campaign costs. This decision fundamentally shaped the structure of German party finance.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Federal Constitutional Court building in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Constitutional Court in Karlsruhe has shaped German party financing through a series of decisions since 1966.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BVerfGE 85, 264 (1992, Party Finance II):** The Court revised its position, permitting general state funding of parties but establishing the relative upper limit (state funding may not exceed self-generated income) and the absolute upper limit, ensuring parties remain rooted in society rather than becoming state-dependent.
 
 **BVerfGE 111, 54 (2004):** The Court addressed the interaction between party finance law and the right to equal electoral participation, holding that the threshold for public funding eligibility (0.5 percent of votes) was constitutional.
@@ -172,6 +188,11 @@ The Alternative für Deutschland (AfD) has faced multiple party finance investig
 
 **Bowman v. United Kingdom (Application No. 24839/94, February 19, 1998):** The Court found a violation of Article 10 (freedom of expression) where British electoral law imposed a £5 spending limit on third-party expenditure in support of or against a candidate during an election period. The Court held that while the aim of equalizing the financial means of candidates was legitimate, the spending limit was so low as to constitute a disproportionate restriction on political expression.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights building in Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg, which decided Bowman v. United Kingdom (1998) on third-party election spending limits.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Parti nationaliste basque -- Organisation régionale d'Iparralde v. France (Application No. 71251/01, June 7, 2007):** The Court upheld France's ban on foreign donations to political parties, finding that the aim of preventing foreign interference in elections justified the restriction under Article 11 (freedom of association).
 
 **Animal Defenders International v. United Kingdom (Application No. 48876/08, Grand Chamber, April 22, 2013):** The Court upheld the UK's blanket ban on political advertising in broadcast media, finding no violation of Article 10. The decision endorsed a leveling-the-playing-field rationale, holding that the general measure was necessary in a democratic society to prevent wealthy groups from gaining undue political influence through media.
@@ -181,6 +202,11 @@ The Alternative für Deutschland (AfD) has faced multiple party finance investig
 ### EU Political Party Regulation
 
 **Regulation (EU, Euratom) No 1141/2014:** Establishes the Authority for European Political Parties and European Political Foundations (APPF), governing:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Hemicycle of the European Parliament in Strasbourg during a plenary session" loading="lazy" />
+<figcaption>European political parties represented in the Parliament are funded and supervised under Regulation (EU, Euratom) No 1141/2014.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | Provision | Requirement |
 |-----------|-------------|

@@ -4,7 +4,8 @@ name: "소년사법: 글로벌 사우스 법 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "아동 권리"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/UN-Palais-WoodrowWilson_Geneva_15112020.jpg/1280px-UN-Palais-WoodrowWilson_Geneva_15112020.jpg"
+imageCredit: "RomanDeckert, <a href=\"https://commons.wikimedia.org/wiki/File:UN-Palais-WoodrowWilson_Geneva_15112020.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Juvenile_delinquency"
 lastUpdated: "2026-03-17"
@@ -62,6 +63,11 @@ JJ Act 2015는 모든 지방에 소년사법위원회(제4조)를 설치하도�
 
 소년사법위원회(JJB)의 운영은 인도 766개 지방에 걸쳐 크게 상이하다. 대법원은 Sampurna Behrua v. Union of India (2018)에서 주들이 모든 지방에 JJB를 구성하고 정기적으로 운영하도록 지시하였다. 그러나 2023년 국가아동권리보호위원회(NCPCR) 감사는 많은 JJB가 적절한 기반시설, 훈련된 사회복지사 또는 심리상담 서비스를 갖추지 못하고 있음을 발견하였다. 수년간 계류되는 JJB 사건의 적체는 이 법의 갱생적 목적을 훼손하고 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Supreme_Court_of_India_02.jpg/1280px-Supreme_Court_of_India_02.jpg" alt="뉴델리의 인도 대법원 청사" loading="lazy" />
+<figcaption>인도 대법원. Sampurna Behrua v. Union of India 등 공익소송을 통해 소년사법위원회의 운영을 감독해 왔다.<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 아동노동과 소년범죄의 연관
 
 인도의 소년사법 체계는 광범위한 아동노동과 빈곤의 맥락에서 운영된다. 아동노동(금지 및 규제) 수정법 2016은 14세 미만 아동의 모든 직업에서의 고용을 금지하고(가족기업 및 연예 활동에 대한 예외 있음), 위험직업에서의 청소년(14-18세) 고용을 인지범죄로 지정하였다. NCRB는 2022년에 약 35,000명의 소년이 체포되었다고 보고하였으며, 절도, 상해/중상해, 침입절도가 가장 흔한 범죄였다. 빈곤, 아동노동, 거리 아동, 소년범죄 사이의 관계는 JJ Act의 갱생 규정이 적절히 다루지 못한 체계적 과제로 남아 있다.
@@ -87,6 +93,11 @@ JJ Act 2015는 모든 지방에 소년사법위원회(제4조)를 설치하도�
 CJA의 핵심은 전환적 처분 체계(제6장)이다. 제41조는 예비심문 판사가 스케줄 1 및 2 범죄에 대해 재판에 회부하기 전에 전환적 처분을 고려하도록 요구한다. 전환적 처분 방안(제53조)에는 공식 경고, 사회봉사, 가족집단회의, 피해자-가해자 조정, 주거 프로그램 배치가 포함된다. 제69조는 아동 수감을 제한한다: 14세 미만 아동은 구금형에 처할 수 없고; 14-18세 아동은 최후의 수단이자 가장 짧은 적절한 기간으로서만 구금될 수 있으며, 스케줄 3 범죄(살인, 강간, 가중처벌 사유가 있는 강도 포함)에 대해 25년을 초과할 수 없다. 최저형량 입법(Criminal Law Amendment Act 105 of 1997)은 아동에게 적용되지 않는다.
 
 사회개발부가 운영하는 보호시설과 2005년 아동법(Children's Act 38 of 2005)에 따른 아동청소년보호센터가 구금의 제도적 대안을 제공한다. 그러나 교정서비스부는 2023년에 약 200명의 선고받은 아동이 CJA의 요건에 반하여 성인 교정시설에 남아 있다고 보고하였으며, 이는 제도적 수용 능력의 한계를 반영한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Constitutional_Court_South_Africa.jpg" alt="요하네스버그의 남아프리카공화국 헌법재판소" loading="lazy" />
+<figcaption>요하네스버그의 남아프리카공화국 헌법재판소. 2008년 아동사법법(Child Justice Act 75 of 2008)은 구금을 최후의 수단으로 하는 헌법 제28조의 아동 권리를 구체화한다.<span class="credit">Ashraf Hendricks, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 라틴아메리카
 

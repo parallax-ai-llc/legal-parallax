@@ -4,7 +4,8 @@ name: "국가 책임: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["국제법", "공법", "불법행위법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Friedenspalast_Den_Haag_%28100MP%29.jpg/1280px-Friedenspalast_Den_Haag_%28100MP%29.jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:Friedenspalast_Den_Haag_(100MP).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/State_responsibility"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국에서 국가 책임의 국내적 체계는 헌법 제29조에 기초한다. 이 조항은 "공무원의 직무상 불법행위로 손해를 받은 국민은 법률이 정하는 바에 의하여 국가 또는 공공단체에 정당한 배상을 청구할 수 있다"고 규정한다. 이행 법률은 1967년에 최초 제정된 국가배상법이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Japanese_Embassy_in_Seoul_and_watched_from_behind_a_bronze_statue_of_comfort_women.JPG/1280px-Japanese_Embassy_in_Seoul_and_watched_from_behind_a_bronze_statue_of_comfort_women.JPG" alt="옛 주한 일본대사관을 마주 보는 평화의 소녀상. 일본군 &quot;위안부&quot; 문제 청구의 상징적 장소다." loading="lazy" />
+<figcaption>옛 주한 일본대사관을 마주 보는 평화의 소녀상. 일본군 "위안부" 문제 청구의 상징적 장소다.<span class="credit">Sakaori, <a href="https://commons.wikimedia.org/wiki/File:Japanese_Embassy_in_Seoul_and_watched_from_behind_a_bronze_statue_of_comfort_women.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 국가배상법
 
@@ -61,6 +67,11 @@ lastUpdated: "2026-03-11"
 
 미국은 다수의 법적 체계를 통해 국가 책임을 다룬다. 국내적으로, 연방불법행위청구법(FTCA, 28 U.S.C. Sections 1346(b), 2671-2680)은 연방 정부에 대한 불법행위 청구에 대해 수많은 예외를 두고 주권면제를 포기한다. 외국주권면제법(FSIA, 28 U.S.C. Sections 1602-1611)은 미국 법원에서의 외국 국가에 대한 소송을 규율한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/be/Contra_commandas_1987.jpg" alt="1987년 니카라과의 콘트라 반군. 국제사법재판소의 Nicaragua v. United States(1986)는 그 행위를 미국에 귀속시키기 위한 &quot;실효적 통제&quot; 기준을 제시했다." loading="lazy" />
+<figcaption>1987년 니카라과의 콘트라 반군. 국제사법재판소의 Nicaragua v. United States(1986)는 그 행위를 미국에 귀속시키기 위한 "실효적 통제" 기준을 제시했다.<span class="credit">Tiomono, <a href="https://commons.wikimedia.org/wiki/File:Contra_commandas_1987.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **FSIA 테러 지원국 예외:** 2008년 개정에 의해 추가된 Section 1605A는 지정된 테러 지원국에 의한 고문, 초법적 살해, 항공기 사보타주 또는 인질극에서 비롯되는 청구에 대해 외국 주권면제의 예외를 창설한다. 이 조항은 이란, 시리아, 수단에 대해 수십억 달러에 달하는 궐석 판결을 얻는 데 사용되어 왔다.
 
 **이란-미국 청구 재판소:** 이란 인질 사태 이후 알제 협정을 통해 1981년에 설립된 헤이그 소재 이 재판소는 이란과 미국 국민 및 양국 정부 간 수천 건의 청구를 심판하였으며, 국가 책임, 귀속, 배상 기준에 관한 중요한 판례를 발전시켰다.
@@ -85,6 +96,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일의 국가 책임 체계는 다층적으로 운영된다. 국내적으로, 국가 배상(Staatshaftung)은 기본법 제34조에 의해 규율되며, 이 조항은 "누구든지 위탁받은 공직의 수행에 있어서 제3자에 대한 직무상 의무를 위반한 경우, 그 책임은 원칙적으로 국가 또는 그를 고용하는 공공단체가 진다"고 규정한다. 이 헌법 조항은 BGB Section 839(직무상 책임, Amtshaftung)를 통해 시행된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Distomo_Gedenkst%C3%A4tte_Relief_Ausschnitt.jpg/1280px-Distomo_Gedenkst%C3%A4tte_Relief_Ausschnitt.jpg" alt="1944년 디스토모 학살 추모비의 부조. 유족들의 청구는 Germany v. Italy(국제사법재판소, 2012)로 이어졌다." loading="lazy" />
+<figcaption>1944년 디스토모 학살 추모비의 부조. 유족들의 청구는 Germany v. Italy(국제사법재판소, 2012)로 이어졌다.<span class="credit">AlMare, <a href="https://commons.wikimedia.org/wiki/File:Distomo_Gedenkst%C3%A4tte_Relief_Ausschnitt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 전후 배상
 
@@ -112,6 +128,11 @@ lastUpdated: "2026-03-11"
 ### ECHR 국가 책임
 
 ECHR은 인권 침해에 대해 국가의 책임을 묻는 가장 발전된 지역 제도를 제공한다. 제34조에 따라, 위반의 피해자임을 주장하는 개인, 비정부 단체 또는 개인의 집단은 체약국에 대해 신청을 제출할 수 있다. 제41조는 법원이 위반을 인정하는 경우 피해 당사자에게 "공정한 만족"을 부여해야 한다고 규정한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="프랑스 스트라스부르의 유럽인권재판소. Georgia v. Russia (I)(2014) 등 국가 간 사건에서 국가책임법을 적용했다." loading="lazy" />
+<figcaption>프랑스 스트라스부르의 유럽인권재판소. Georgia v. Russia (I)(2014) 등 국가 간 사건에서 국가책임법을 적용했다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **국가 간 신청(제33조):** 체약국은 다른 체약국의 위반 혐의를 법원에 회부할 수 있다. 최근의 주목할 만한 국가 간 사건으로는 Ukraine v. Russia(우크라이나 동부 및 크림반도 분쟁에 관한 신청)와 Netherlands and Ukraine v. Russia(말레이시아 항공 MH17편 격추에 관한 것)가 있다.
 

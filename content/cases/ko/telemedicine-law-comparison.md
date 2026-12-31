@@ -4,7 +4,8 @@ name: "원격의료: 다국적 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법적 분석", "비교법", "의료법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Werbehinweis_E-Rezept_20240117_114430.jpg/1280px-Werbehinweis_E-Rezept_20240117_114430.jpg"
+imageCredit: "PantheraLeo1359531, <a href=\"https://commons.wikimedia.org/wiki/File:Werbehinweis_E-Rezept_20240117_114430.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Telemedicine"
 lastUpdated: "2026-03-16"
@@ -170,6 +171,11 @@ lastUpdated: "2026-03-16"
 ECHR은 원격의료를 직접 다루지 않지만 원격 의료서비스 제공과 관련된 권리를 확립한다:
 
 **제2조 (생명권):** 국가에 원격의료 맥락을 포함하여 환자의 생명을 보호하는 규제 체계를 수립할 적극적 의무를 부과한다. 국가가 원격의료를 적절히 규제하지 못하여 예방 가능한 사망이 발생한 경우 **Lopes de Sousa Fernandes v. Portugal** (Application No. 56080/13, 대재판부, 2017년 12월 19일)에서 확립된 바와 같이 제2조 의무가 발동될 수 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 건물<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **제3조 (비인도적 또는 굴욕적 대우의 금지):** 원격의료에 대한 불합리한 제한을 통한 필요한 의료에 대한 접근 거부는 환자의 고통이 충분한 수준에 이르는 경우 제3조를 발동할 수 있다. **D. v. United Kingdom** (Application No. 30240/96, 1997년 5월 2일)에서 법원은 의료의 거부가 비인도적 대우를 구성할 수 있음을 인정했다.
 

@@ -4,7 +4,8 @@ name: "淫秽法律：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "表达自由", "审查法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Index_Librorum_Prohibitorum_1.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Index_Librorum_Prohibitorum_1.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Obscenity"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-11"
 **第243条——散布淫秽物品（음란물 반포）：**"散布、销售、出租或公开展示淫秽文书、图画、电影或其他物品的人，处一年以下有期徒刑或五百万韩元以下罚款。"
 
 **第244条——制造淫秽物品（음란물 제조）：**"为散布、销售、出租或公开展示之目的而制造、持有、进口或出口淫秽文书、图画、电影或其他物品的人，依照前条处罚。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="首尔的韩国宪法法院大楼" loading="lazy" />
+<figcaption>2009年认定传播淫秽物品处罚条款合宪的首尔韩国宪法法院。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 淫秽的定义
 
@@ -74,6 +80,11 @@ lastUpdated: "2026-03-11"
 2. **明显令人反感：**"该作品是否以适用州法律具体界定的、明显令人反感的方式描绘或描述性行为"
 3. **缺乏严肃价值：**"该作品整体上是否缺乏严肃的文学、艺术、政治或科学价值"
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="黄昏时的美国联邦最高法院大楼" loading="lazy" />
+<figcaption>在Miller v. California(1973年)案中确立淫秽三要件标准的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 历史发展
 
 **Roth v. United States, 354 U.S. 476 (1957)：**法院首次裁定淫秽不受第一修正案保护，将其定义为"完全没有可弥补的社会重要性"的材料。
@@ -83,6 +94,11 @@ lastUpdated: "2026-03-11"
 **Miller v. California, 413 U.S. 15 (1973)：**以"缺乏严肃价值"取代"完全没有"标准，使淫秽起诉更加可行。引入了"当代社区标准"概念，允许地方差异。
 
 **Ashcroft v. Free Speech Coalition, 535 U.S. 234 (2002)：**法院废除了《儿童色情预防法》（CPPA）中将"虚拟"儿童色情（计算机生成的图像）定为犯罪的条款，裁定政府保护真实儿童的利益不能成为将受宪法保护的言论定为犯罪的正当理由。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Anthony_Comstock.jpg/1280px-Anthony_Comstock.jpg" alt="安东尼·康斯托克肖像照" loading="lazy" />
+<figcaption>推动1873年禁止邮寄淫秽物品的联邦《康斯托克法》出台的反恶习运动人士安东尼·康斯托克。<span class="credit">Unknown photographer, <a href="https://commons.wikimedia.org/wiki/File:Anthony_Comstock.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 联邦淫秽法规
 
@@ -119,6 +135,11 @@ lastUpdated: "2026-03-11"
 
 **StGB第184c条——青少年色情（Jugendpornographie）：**针对涉及14至17岁人员的性内容。刑罚低于儿童虐待材料但仍相当严重。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Beate_Uhse_Hamburger_Stra%C3%9Fe2.jpg/1280px-Beate_Uhse_Hamburger_Stra%C3%9Fe2.jpg" alt="德国Beate Uhse成人用品店外观" loading="lazy" />
+<figcaption>德国的Beate Uhse成人用品店。在德国，普通色情制品可以向成年人出售，但必须防止未成年人接触。<span class="credit">GeorgHH, <a href="https://commons.wikimedia.org/wiki/File:Beate_Uhse_Hamburger_Stra%C3%9Fe2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 色情的定义
 
 德国法院通过"性的主导性"检验定义色情内容：
@@ -149,6 +170,11 @@ lastUpdated: "2026-03-11"
 **Müller and Others v. Switzerland (Application No. 10737/84, 1988年5月24日判决)：**法院支持没收描绘性行为的露骨画作，认定未违反第10条。法院强调了国家的评价余地，同时指出艺术表达享有强有力的保护。
 
 **Perrin v. United Kingdom (Application No. 5446/03, 2005年10月18日裁定)：**法院宣布对在可自由访问的网站上发布淫秽材料被定罪的申诉不予受理，认为要求验证网站访客年龄是对第10条权利的相称限制。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7c/Piece_of_Berlin_Wall_in_front_of_the_European_Court_of_Human_Rights%2C_Strasbourg.jpg" alt="斯特拉斯堡欧洲人权法院前的柏林墙残段" loading="lazy" />
+<figcaption>在Handyside v. United Kingdom(1976年)案中裁定表达自由同样适用于冒犯、震惊或令人不安之观点的斯特拉斯堡欧洲人权法院。<span class="credit">francois from Strasbourg, france, <a href="https://commons.wikimedia.org/wiki/File:Piece_of_Berlin_Wall_in_front_of_the_European_Court_of_Human_Rights,_Strasbourg.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 欧盟框架
 

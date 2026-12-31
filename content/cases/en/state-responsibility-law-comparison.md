@@ -4,7 +4,8 @@ name: "State Responsibility: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["International Law", "Public Law", "Tort Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Friedenspalast_Den_Haag_%28100MP%29.jpg/1280px-Friedenspalast_Den_Haag_%28100MP%29.jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:Friedenspalast_Den_Haag_(100MP).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/State_responsibility"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ State responsibility -- the international legal doctrine that holds states accou
 ### Legal Framework
 
 The domestic framework for state responsibility in South Korea is anchored in Article 29 of the Constitution (헌법), which provides: "In case a person has sustained damages by an unlawful act committed by a public official in the course of official duties, he may claim just compensation from the State or public organization under the conditions as prescribed by Act." The implementing legislation is the State Compensation Act (국가배상법), first enacted in 1967.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Japanese_Embassy_in_Seoul_and_watched_from_behind_a_bronze_statue_of_comfort_women.JPG/1280px-Japanese_Embassy_in_Seoul_and_watched_from_behind_a_bronze_statue_of_comfort_women.JPG" alt="The Statue of Peace facing the former Japanese Embassy in Seoul, a focal point of claims concerning the &quot;comfort women.&quot;" loading="lazy" />
+<figcaption>The Statue of Peace facing the former Japanese Embassy in Seoul, a focal point of claims concerning the "comfort women."<span class="credit">Sakaori, <a href="https://commons.wikimedia.org/wiki/File:Japanese_Embassy_in_Seoul_and_watched_from_behind_a_bronze_statue_of_comfort_women.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### State Compensation Act (국가배상법)
 
@@ -61,6 +67,11 @@ The most significant state responsibility issues for South Korea concern unresol
 
 The United States addresses state responsibility through multiple legal frameworks. Domestically, the Federal Tort Claims Act (FTCA, 28 U.S.C. Sections 1346(b), 2671-2680) waives sovereign immunity for tort claims against the federal government, subject to numerous exceptions. The Foreign Sovereign Immunities Act (FSIA, 28 U.S.C. Sections 1602-1611) governs suits against foreign states in US courts.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/be/Contra_commandas_1987.jpg" alt="Contra fighters in Nicaragua, 1987; the ICJ's Nicaragua v. United States (1986) set the &quot;effective control&quot; test for attributing their conduct to the U.S." loading="lazy" />
+<figcaption>Contra fighters in Nicaragua, 1987; the ICJ's Nicaragua v. United States (1986) set the "effective control" test for attributing their conduct to the U.S.<span class="credit">Tiomono, <a href="https://commons.wikimedia.org/wiki/File:Contra_commandas_1987.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **FSIA State-Sponsored Terrorism Exception:** Section 1605A, added by the 2008 amendments, creates an exception to foreign sovereign immunity for claims arising from acts of torture, extrajudicial killing, aircraft sabotage, or hostage taking by designated state sponsors of terrorism. This provision has been used to obtain multi-billion-dollar default judgments against Iran, Syria, and Sudan.
 
 **Iran-US Claims Tribunal:** Established in 1981 following the Iran hostage crisis through the Algiers Accords, the Tribunal in The Hague has adjudicated thousands of claims between Iranian and American nationals and the two governments, developing significant jurisprudence on state responsibility, attribution, and compensation standards.
@@ -85,6 +96,11 @@ The United States addresses state responsibility through multiple legal framewor
 ### Legal Framework
 
 Germany's state responsibility framework operates on multiple levels. Domestically, state liability (Staatshaftung) is governed by Article 34 of the Grundgesetz, which provides: "Where any person, in the exercise of a public office entrusted to him, violates his official duty to a third party, liability shall rest principally with the State or the public body which employs him." This constitutional provision is implemented through Section 839 BGB (Amtshaftung, official liability).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Distomo_Gedenkst%C3%A4tte_Relief_Ausschnitt.jpg/1280px-Distomo_Gedenkst%C3%A4tte_Relief_Ausschnitt.jpg" alt="Detail of the memorial to the 1944 Distomo massacre; claims by victims' relatives led to Germany v. Italy (ICJ, 2012)." loading="lazy" />
+<figcaption>Detail of the memorial to the 1944 Distomo massacre; claims by victims' relatives led to Germany v. Italy (ICJ, 2012).<span class="credit">AlMare, <a href="https://commons.wikimedia.org/wiki/File:Distomo_Gedenkst%C3%A4tte_Relief_Ausschnitt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Post-War Reparations
 
@@ -112,6 +128,11 @@ The September 4, 2009 airstrike near Kunduz, Afghanistan, ordered by German Colo
 ### ECHR State Responsibility
 
 The ECHR provides the most developed regional system for holding states responsible for human rights violations. Under Article 34, any person, non-governmental organization, or group of individuals claiming to be the victim of a violation may file an application against a state party. Article 41 provides that the Court shall afford "just satisfaction" to the injured party where it finds a violation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg. Georgia v. Russia (I) (2014) and later inter-state cases applied the law of state responsibility." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg. Georgia v. Russia (I) (2014) and later inter-state cases applied the law of state responsibility.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Interstate Applications (Article 33):** States parties may refer alleged breaches by other states to the Court. Recent notable interstate cases include Ukraine v. Russia (applications concerning the conflict in eastern Ukraine and Crimea) and the Netherlands and Ukraine v. Russia (regarding the downing of Malaysia Airlines Flight MH17).
 

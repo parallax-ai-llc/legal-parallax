@@ -4,7 +4,8 @@ name: "Usucapiao: Uma Analise Juridica Comparada entre Jurisdicoes"
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Direito Imobiliario", "Direito Civil", "Direito de Propriedade"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Belchen_Boundary_Stone.jpg/1280px-Belchen_Boundary_Stone.jpg"
+imageCredit: "Prosthetic Head, <a href=\"https://commons.wikimedia.org/wiki/File:Belchen_Boundary_Stone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adverse_possession"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ A usucapiao -- a doutrina juridica pela qual uma pessoa que possui a propriedade
 ### Marco Juridico
 
 A doutrina de prescricao aquisitiva (취득시효) da Coreia do Sul esta codificada no Codigo Civil, refletindo a abordagem sistematica da tradicao civilista a prescricao.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="O Supremo Tribunal da Coreia em Seocho-gu, Seul." loading="lazy" />
+<figcaption>O Supremo Tribunal da Coreia em Seocho-gu, Seul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Artigo 245 (Prescricao Aquisitiva de Propriedade Imobiliaria):**
 
@@ -105,6 +111,11 @@ Sob a doutrina da common law de nullum tempus occurrit regi (o tempo nao corre c
 
 A abordagem da Alemanha a usucapiao e significativamente moldada pelo sistema Grundbuch (cadastro imobiliario), que fornece um registro altamente confiavel de propriedade e reduz substancialmente a necessidade pratica de usucapiao para propriedade imobiliaria.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg/1280px-Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg" alt="O registro de imóveis (Grundbuchamt) do tribunal local de Tauberbischofsheim; na Alemanha, o registro imobiliário substitui em grande parte a aquisição pela posse." loading="lazy" />
+<figcaption>O registro de imóveis (Grundbuchamt) do tribunal local de Tauberbischofsheim; na Alemanha, o registro imobiliário substitui em grande parte a aquisição pela posse.<span class="credit">Triplec85, <a href="https://commons.wikimedia.org/wiki/File:Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BGB Section 900 -- Prescricao Tabular (Tabularersitzung):** Uma pessoa que esta registrada no cadastro imobiliario como proprietaria de um terreno sem realmente ser proprietaria adquire propriedade se 30 anos se passaram desde que o registro foi feito e a pessoa esteve em posse proprietaria (Eigenbesitz) do terreno durante este periodo. A pretensao do verdadeiro proprietario a retificacao do cadastro imobiliario (Section 894 BGB) e entao extinta por prescricao.
 
 Esta disposicao tem varias caracteristicas distintas. Primeiro, exige registro -- o possuidor deve efetivamente estar registrado como proprietario no Grundbuch, significando que mera posse factual sem registro nao pode amadurecer em propriedade imobiliaria. Segundo, exige posse proprietaria (Eigenbesitz, Section 872 BGB) -- o possuidor deve exercer controle real sobre a propriedade com intencao de possuir como proprietario. Terceiro, o periodo de 30 anos esta entre os mais longos no direito comparado.
@@ -128,6 +139,11 @@ A reunificacao alema em 1990 criou desafios unicos de usucapiao. Propriedade na 
 ### Analise de Proporcionalidade do TEDH
 
 O Tribunal Europeu dos Direitos Humanos examinou a usucapiao sob o Artigo 1 do Protocolo No. 1, avaliando se os regimes domesticos de usucapiao alcancam um equilibrio justo entre os interesses do possuidor e do proprietario original.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="A sala de audiências do Tribunal Europeu dos Direitos Humanos em Estrasburgo." loading="lazy" />
+<figcaption>A sala de audiências do Tribunal Europeu dos Direitos Humanos em Estrasburgo.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **JA Pye (Oxford) Ltd v. United Kingdom (Pedido No. 44302/02, Grande Camara, 2007):** A decisao mais significativa do TEDH sobre usucapiao. Os requerentes, proprietarios de 23 hectares de terra agricola perto de Oxford, perderam sua propriedade por usucapiao sob o English Limitation Act 1980 apos o possuidor (um fazendeiro) ter ocupado a terra sem permissao por 12 anos. A Grande Camara sustentou, por voto de 10 a 7, que o regime ingles de usucapiao nao violou o Artigo 1 do Protocolo No. 1. A maioria raciocinou que a usucapiao era um "controle de uso" da propriedade em vez de uma privacao, e que o periodo de prescricao estatutario de 12 anos, com a possibilidade do proprietario interromper a prescricao tomando medidas, alcancou um equilibrio justo entre interesses concorrentes. No entanto, sete juizes dissidentes argumentaram que o regime impunha um onus desproporcional ao proprietario original.
 

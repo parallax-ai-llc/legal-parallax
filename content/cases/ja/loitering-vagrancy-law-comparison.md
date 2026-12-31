@@ -4,7 +4,8 @@ name: "徘徊及び浮浪：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "公共秩序", "人権法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vagrancy"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ lastUpdated: "2026-03-11"
 
 **Papachristou v. City of Jacksonville, 405 U.S. 156 (1972)：** Douglas判事が全員一致の裁判所のために執筆し、ジャクソンビル市の浮浪条例を無効とした。同条例は「無頼漢および浮浪者」、「常習的酩酊者」、「適法な目的なくあちこちをさまよう者」、およびその他の漠然と定義されたカテゴリーを犯罪化していた。裁判所は、同条例が「普通の知性を有する者に対して、企図された行為が禁止されているという公正な通知を与えることに失敗」し、「恣意的かつ不規則な逮捕と有罪判決を助長する」ために不明確ゆえに無効であると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Grants_Pass%2C_Its_the_Climate.jpg/1280px-Grants_Pass%2C_Its_the_Climate.jpg" alt="合衆国最高裁がグランツパス市対ジョンソン事件(2024年)で野営禁止条例を合憲としたオレゴン州グランツパス" loading="lazy" />
+<figcaption>合衆国最高裁がグランツパス市対ジョンソン事件(2024年)で野営禁止条例を合憲としたオレゴン州グランツパス。<span class="credit">Nicolas from Paris, France, <a href="https://commons.wikimedia.org/wiki/File:Grants_Pass,_Its_the_Climate.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **City of Chicago v. Morales, 527 U.S. 41 (1999)：** 裁判所はシカゴ市のギャング集合条例を無効とした。同条例は「犯罪的ストリートギャングのメンバー」が公共の場で徘徊することを禁止していた。相対多数意見は、徘徊がいつ発生したかを判断するための十分な指針を提供せず、警察に過度の裁量を与えたため、同条例は不明確ゆえに違憲であると判示した。
 
 **City of Grants Pass v. Johnson, 603 U.S. ___ (2024)：** 6対3の判決で、最高裁はホームレス者に対する公共キャンプ条例の執行が、たとえ十分なシェルターが利用可能でない場合であっても、修正第8条に基づく残虐かつ異常な刑罰に該当しないと判示した。これは、十分なシェルターが利用できない場合には修正第8条が反キャンプ条例の執行を禁止すると判示した第9巡回控訴裁判所のMartin v. City of Boise, 920 F.3d 584 (9th Cir. 2019)の判断を覆した。Grants Pass判決は、公共空間での睡眠を犯罪化する地方自治体の権限を大幅に拡大した。
@@ -85,6 +91,11 @@ PapachristouおよびMoralesにもかかわらず、多くの法域が特定の�
 ### ホームレスと犯罪化
 
 徘徊、キャンプ、および公共空間での睡眠に関する条例を通じたホームレスの犯罪化は、大きな論争を引き起こしてきた：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Northeast_Portland_homeless_camp_tents.jpg/1280px-Northeast_Portland_homeless_camp_tents.jpg" alt="オレゴン州ポートランドのホームレスのテント村" loading="lazy" />
+<figcaption>オレゴン州ポートランドのホームレスのテント村。<span class="credit">Graywalls, <a href="https://commons.wikimedia.org/wiki/File:Northeast_Portland_homeless_camp_tents.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **全米ホームレス法センター（2023年）：** 反キャンプ、反睡眠、反座り込み条例を採用する都市が増加しており、執行が有色人種のコミュニティや精神疾患を持つ者に不均衡に影響を及ぼしていると報告した。
 
@@ -107,6 +118,11 @@ PapachristouおよびMoralesにもかかわらず、多くの法域が特定の�
 ### 憲法上の枠組み
 
 **基本法第1条1項――人間の尊厳：** 「人間の尊厳は不可侵である。」基本法第20条1項（社会国家原則）との結合により、連邦憲法裁判所は人間の尊厳にふさわしい最低限の生活（menschenwürdiges Existenzminimum）の憲法上の権利を導出した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2010年のハルツIV判決で人間らしい最低生活保障の権利を導いたカールスルーエの連邦憲法裁判所" loading="lazy" />
+<figcaption>2010年のハルツIV判決で人間らしい最低生活保障の権利を導いたカールスルーエの連邦憲法裁判所。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **BVerfG、2010年2月9日判決（1 BvL 1/09――Hartz IV）：** 裁判所は、立法者は人間の尊厳に相応する最低限の生活水準を確保することを憲法上義務づけられていると判示した。この事件は浮浪ではなく福祉給付を直接扱ったものだが、国家が窮乏を防止する憲法上の義務を負うとの原則を確立した。
 
@@ -133,6 +149,11 @@ PapachristouおよびMoralesにもかかわらず、多くの法域が特定の�
 ### 欧州人権裁判所
 
 **第5条1項(e)――浮浪者の拘禁：** ECHRは「浮浪者」を適法に拘禁し得る人のカテゴリーのひとつとして明示的に列挙している。この規定は浮浪法がヨーロッパ全域で一般的であった1950年の条約起草の文脈を反映している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれるストラスブールの人権宮" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれるストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **De Wilde, Ooms and Versyp v. Belgium (Application Nos. 2832/66, 2835/66, 2899/66, Judgment of June 18, 1971)：** 裁判所はベルギー法に基づく浮浪者の拘禁を扱った。第5条1項違反は認定しなかったものの、申請者が裁判所の前で拘禁に異議を申し立てる実効的な手段を有しなかったため、第5条4項（拘禁に異議を申し立てる権利）の違反を認定した。この判決は浮浪者の拘禁に関する重要な手続的保護措置を確立した。
 

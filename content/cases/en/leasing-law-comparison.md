@@ -4,7 +4,8 @@ name: "Leasing Law: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Commercial Finance Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lease"
 lastUpdated: "2026-03-16"
@@ -206,6 +207,11 @@ Germany does not have a dedicated leasing statute. The Leasingvertrag is classif
 - The lessee is responsible for maintenance, repair, and insurance
 - The lessor's warranty obligations (Gewährleistung) are typically assigned to the lessee, who may pursue warranty claims directly against the supplier (Abwälzung der Gewährleistungsansprüche)
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="The Federal Court of Justice (BGH) in Karlsruhe, whose VIII Civil Senate shaped German finance-leasing doctrine" loading="lazy" />
+<figcaption>The Federal Court of Justice (BGH) in Karlsruhe, whose VIII Civil Senate shaped German finance-leasing doctrine.<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **BGH, December 15, 2010 (VIII ZR 86/10):** The Court confirmed that the assignment of the lessor's warranty claims against the supplier to the lessee (Abtretungskonstruktion) is a permissible and standard feature of finance leases, provided the lessee receives effective recourse against the supplier.
 
 ### Consumer Leasing Protection
@@ -292,6 +298,11 @@ The Federal Ministry of Finance (Bundesministerium der Finanzen, BMF) Leasing-Er
 ### ECHR Jurisprudence
 
 **Article 1, Protocol No. 1 (Protection of Property):** Lease interests -- both the lessor's proprietary interest in the leased asset and the lessee's contractual right to use and enjoy the asset -- constitute "possessions" protected by the Convention.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="A courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>A courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Hutten-Czapska v. Poland (Application No. 35014/97, ECtHR Grand Chamber Judgment of June 19, 2006):** The Grand Chamber found that Polish rent control legislation constituted a systemic violation of Article 1 of Protocol No. 1. The Court held that while states have a wide margin of appreciation in regulating lease relationships in the general interest, the imposed restrictions must maintain a fair balance between the general interest and the protection of the landlord's property rights.
 

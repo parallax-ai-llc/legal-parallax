@@ -4,7 +4,8 @@ name: "Sanctions Law: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["International Law", "Trade Law", "Foreign Policy"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/UN_Security_Council_Nov_16_2023.jpg/1280px-UN_Security_Council_Nov_16_2023.jpg"
+imageCredit: "Wikiweeki, <a href=\"https://commons.wikimedia.org/wiki/File:UN_Security_Council_Nov_16_2023.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/International_sanctions"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Sanctions law -- the legal framework governing the imposition of economic, trade
 
 South Korea's sanctions framework is uniquely shaped by the Korean Peninsula's division and the ongoing legal state of armistice with North Korea.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/24/Kaesong_model_complex.jpg" alt="A model of the Kaesong Industrial Complex, the inter-Korean zone shut down in 2016 as sanctions on North Korea tightened." loading="lazy" />
+<figcaption>A model of the Kaesong Industrial Complex, the inter-Korean zone shut down in 2016 as sanctions on North Korea tightened.<span class="credit">Kaesong_model_complex1.jpg: User:Mimura derivative work: Hic et nunc, <a href="https://commons.wikimedia.org/wiki/File:Kaesong_model_complex.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Foreign Trade Act (대외무역법):** This statute provides the general framework for implementing trade sanctions, including UN Security Council sanctions. Article 53 authorizes the Minister of Trade, Industry and Energy to restrict or prohibit trade with specific countries or entities when necessary for national security, the fulfillment of international obligations, or the maintenance of international peace. Violations of trade restrictions carry penalties of up to 7 years imprisonment or fines of up to twice the value of the restricted goods (Article 69).
 
 **Inter-Korean Exchange and Cooperation Act (남북교류협력에 관한 법률):** This statute governs all economic, cultural, and humanitarian exchanges between South and North Korea. Under Article 9, any person wishing to engage in trade or cooperation with North Korea must obtain approval from the Unification Minister (통일부장관). Following North Korea's nuclear tests and missile launches, the government has progressively restricted inter-Korean economic activity, culminating in the comprehensive suspension of the Kaesong Industrial Complex (개성공단) in February 2016.
@@ -49,6 +55,11 @@ South Korea's sanctions against North Korea operate in coordination with UNSC sa
 ### Legal Framework
 
 The United States operates the world's most extensive sanctions regime, with primary legal authority vested in the President through emergency powers statutes.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Treasury_Annex.JPG" alt="The Treasury Annex in Washington, D.C., home of the Office of Foreign Assets Control (OFAC)." loading="lazy" />
+<figcaption>The Treasury Annex in Washington, D.C., home of the Office of Foreign Assets Control (OFAC).<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Treasury_Annex.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **International Emergency Economic Powers Act (IEEPA, 50 U.S.C. Section 1701 et seq.):** IEEPA authorizes the President, upon declaring a national emergency, to regulate or prohibit economic transactions with foreign countries, entities, or individuals. IEEPA is the legal basis for most U.S. sanctions programs. In Dames & Moore v. Regan, 453 U.S. 654 (1981), the Supreme Court upheld the President's authority to nullify attachments on Iranian government assets and to suspend claims against Iran pursuant to the Algiers Accords.
 
@@ -94,6 +105,11 @@ The Zentralstelle für Sanktionsdurchsetzung (Central Office for Sanctions Enfor
 ### EU Sanctions Framework
 
 **Legal Basis:** EU restrictive measures are adopted through a two-step process: (1) a Council Decision under Article 29 TEU establishing the political framework, and (2) a Council Regulation under Article 215 TFEU giving binding legal effect to the measures. The European Commission implements and monitors compliance.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="The Court of Justice of the European Union in Luxembourg. Its Kadi judgment (2008) held that EU measures implementing UN sanctions must respect fundamental rights." loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg. Its Kadi judgment (2008) held that EU measures implementing UN sanctions must respect fundamental rights.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Russia Sanctions Packages (2022-2025):** The EU has adopted over 14 sanctions packages against Russia, constituting the most comprehensive sanctions regime in EU history:
 

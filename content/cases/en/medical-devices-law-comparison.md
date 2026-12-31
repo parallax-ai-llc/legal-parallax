@@ -4,7 +4,8 @@ name: "Medical Device Regulation: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Healthcare Regulation"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Pacemaker_GuidantMeridianSR.jpg/500px-Pacemaker_GuidantMeridianSR.jpg"
+imageCredit: "J. Heuser, <a href=\"https://commons.wikimedia.org/wiki/File:Pacemaker_GuidantMeridianSR.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Medical_device"
 lastUpdated: "2026-03-16"
@@ -67,6 +68,11 @@ The MFDS operates a comprehensive post-market surveillance system including mand
 ### Legal Framework
 
 The United States operates one of the world's most established medical device regulatory systems, with the FDA serving as the primary regulatory authority.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/FDA_Building_66_-_CDRH_%285160772175%29.jpg/1280px-FDA_Building_66_-_CDRH_%285160772175%29.jpg" alt="FDA Building 66 at White Oak, Maryland, home of the Center for Devices and Radiological Health" loading="lazy" />
+<figcaption>FDA Building 66 at White Oak, Maryland, home of the Center for Devices and Radiological Health<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:FDA_Building_66_-_CDRH_(5160772175).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Federal Food, Drug, and Cosmetic Act (FDCA):** The FDCA, as amended by the Medical Device Amendments of 1976 (Public Law 94-295), the Safe Medical Devices Act of 1990, the FDA Modernization Act of 1997, and the 21st Century Cures Act of 2016, provides the statutory basis for FDA regulation of medical devices.
 
@@ -145,6 +151,11 @@ The MDR transition has been marked by significant implementation difficulties, i
 
 The Bundesinstitut fuer Arzneimittel und Medizinprodukte (BfArM) serves as the German competent authority for medical devices, operating the vigilance system, maintaining the German medical device database (DMIDS), conducting market surveillance, and evaluating clinical investigation applications.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/2012-05-20_Bonn_Bundesinstitut_f%C3%BCr_Arzneimittel_und_Medizinprodukte.jpg/1280px-2012-05-20_Bonn_Bundesinstitut_f%C3%BCr_Arzneimittel_und_Medizinprodukte.jpg" alt="Federal Institute for Drugs and Medical Devices (BfArM), Bonn" loading="lazy" />
+<figcaption>Federal Institute for Drugs and Medical Devices (BfArM), Bonn<span class="credit">Sir James, <a href="https://commons.wikimedia.org/wiki/File:2012-05-20_Bonn_Bundesinstitut_f%C3%BCr_Arzneimittel_und_Medizinprodukte.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### EU Medical Devices Regulation (MDR 2017/745)
@@ -152,6 +163,11 @@ The Bundesinstitut fuer Arzneimittel und Medizinprodukte (BfArM) serves as the G
 The MDR represents the most comprehensive supranational medical device regulatory framework:
 
 **Eudamed (European Database on Medical Devices):** Article 33 of the MDR establishes Eudamed as a centralized EU-level database for medical device registration, UDI/device identification, notified body and certificate information, clinical investigations, vigilance data, and market surveillance. Eudamed has been deployed in modules, with full functionality targeted for completion by 2026.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="Berlaymont building, headquarters of the European Commission, Brussels" loading="lazy" />
+<figcaption>Berlaymont building, headquarters of the European Commission, Brussels<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Post-Market Surveillance (PMS) System:** Articles 83-86 require manufacturers to establish PMS systems proportionate to the risk class of the device, including proactive and systematic collection and analysis of data on device performance throughout its lifetime, periodic safety update reports (PSURs) at least annually for Class IIa, IIb, and III devices, and trend reporting to competent authorities.
 
@@ -170,6 +186,11 @@ The Poly Implant Prothese (PIP) scandal, in which a French manufacturer used ind
 ### ECtHR Jurisprudence
 
 **Dupin v. France (Application No. 2282/17, Judgment of January 18, 2024):** In a case arising from the PIP breast implant scandal, the ECtHR examined whether France's regulatory framework adequately protected the applicant's Article 8 rights. The Court analyzed the adequacy of pre-market controls, the effectiveness of post-market surveillance, and the availability of domestic remedies for persons harmed by defective medical devices.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights, Strasbourg" loading="lazy" />
+<figcaption>Courtroom of the European Court of Human Rights, Strasbourg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### In Vitro Diagnostic Medical Devices Regulation (IVDR, Regulation (EU) 2017/746)
 

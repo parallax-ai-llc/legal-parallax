@@ -4,7 +4,8 @@ name: "Versammlungsfreiheit: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Verfassungsrecht", "Menschenrechte", "Recht der öffentlichen Ordnung"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/View_of_Crowd_at_1963_March_on_Washington.jpg"
+imageCredit: "U.S. Information Agency, <a href=\"https://commons.wikimedia.org/wiki/File:View_of_Crowd_at_1963_March_on_Washington.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_assembly"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ Das Versammlungs- und Demonstrationsgesetz (집회 및 시위에 관한 법률),
 
 Das Verfassungsgericht hat eine entscheidende Rolle bei der Definition der Grenzen des Versammlungsrechts gespielt:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="Das Gebäude des koreanischen Verfassungsgerichts in Seoul" loading="lazy" />
+<figcaption>Das Gebäude des koreanischen Verfassungsgerichts in Seoul<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Verbot von Nachtversammlungen (2009헌가17, 2014):** Das Gericht hob Artikel 10 des Versammlungs- und Demonstrationsgesetzes auf, der Versammlungen unter freiem Himmel nach Sonnenuntergang und vor Sonnenaufgang verbot, und stellte fest, dass dies eine übermäßige Einschränkung der Versammlungsfreiheit darstellte, die den Verhältnismäßigkeitstest nicht bestand. Die Entscheidung wurde teilweise durch die Kerzenlichtproteste 2008 gegen US-Rindfleischimporte veranlasst, bei denen Tausende von Bürgern technisch gegen das Nachtverbot verstoßen hatten.
 
 **Pufferzonen (2003헌가18, 2003):** Das Gericht hob das absolute Verbot von Versammlungen innerhalb von 100 Metern um ausländische diplomatische Vertretungen auf und entschied, dass ein pauschales Verbot unverhältnismäßig sei und dass die Beschränkung nur angewendet werden sollte, wenn eine Versammlung eine konkrete Bedrohung für diplomatische Funktionen darstellt.
@@ -48,6 +54,11 @@ Das Verfassungsgericht hat eine entscheidende Rolle bei der Definition der Grenz
 ### Kerzenlichtrevolution (촛불혁명, 2016-2017)
 
 Die Kerzenlichtproteste 2016-2017 stellen die bedeutendste Ausübung der Versammlungsrechte in der südkoreanischen Geschichte dar. Nach Enthüllungen über Einflussnahme durch die Vertraute von Präsidentin Park Geun-hye, Choi Soon-sil, nahmen Millionen von Bürgern von Oktober 2016 bis März 2017 an wöchentlichen Samstagsdemonstrationen im Zentrum von Seoul teil. Geschätzte kumulative 17 Millionen Menschen nahmen an den weitgehend friedlichen Protesten teil, die in der Abstimmung der Nationalversammlung zur Amtsenthebung von Präsidentin Park am 9. Dezember 2016 und der einstimmigen Bestätigung der Amtsenthebung durch das Verfassungsgericht am 10. März 2017 gipfelten.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Korea_Candlelight_Protest_05.jpg/1280px-Korea_Candlelight_Protest_05.jpg" alt="Kerzenprotest nahe Gwanghwamun in Seoul am 31. Dezember 2016" loading="lazy" />
+<figcaption>Kerzenprotest nahe Gwanghwamun in Seoul am 31. Dezember 2016<span class="credit">Jirangmoon, <a href="https://commons.wikimedia.org/wiki/File:Korea_Candlelight_Protest_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Gewerkschaftsversammlungen
 
@@ -94,6 +105,11 @@ Das Versammlungsgesetz, 1953 erlassen, etabliert den bundesrechtlichen Rahmen f�
 
 Die Brokdorf-Entscheidung des Bundesverfassungsgerichts ist das grundlegende Urteil zum Versammlungsrecht in Deutschland. Aus Protesten gegen ein Kernkraftwerk hervorgegangen, entschied das Gericht, dass das Versammlungsrecht für die demokratische Selbstverwaltung wesentlich ist und als Mittel dient, durch das Personen ohne institutionelle Macht kollektiven politischen Einfluss ausüben können. Das Gericht stellte mehrere Schlüsselprinzipien auf:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Brokdorfdemo.jpg" alt="Demonstration gegen das Kernkraftwerk Brokdorf (1986); der Brokdorf-Beschluss von 1985 betraf einen früheren Protest am selben Ort" loading="lazy" />
+<figcaption>Demonstration gegen das Kernkraftwerk Brokdorf (1986); der Brokdorf-Beschluss von 1985 betraf einen früheren Protest am selben Ort<span class="credit">Leonce49 - Hans Weingartz, <a href="https://commons.wikimedia.org/wiki/File:Brokdorfdemo.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 - Versammlungen sind grundsätzlich erlaubt; Einschränkungen sind die Ausnahme und bedürfen der Rechtfertigung
 - Der Staat hat die Pflicht, friedliche Versammlungen zu ermöglichen, nicht nur zu dulden
 - Die Anmeldepflicht dient kooperativen Zwecken (Ermöglichung des Schutzes der Versammlung und Aufrechterhaltung der öffentlichen Ordnung durch die Polizei), nicht der Genehmigung
@@ -124,6 +140,11 @@ Artikel 11 bestimmt: "(1) Jede Person hat das Recht, sich frei und friedlich mit
 **Kudrevičius und andere v. Litauen (Beschwerde Nr. 37553/05, Große Kammer, 2015):** Die Große Kammer entschied, dass die absichtliche Störung des Verkehrs durch blockierende Landwirte während eines Protests über die "normale" Störung hinausging, die einer friedlichen Versammlung innewohnt, und verhältnismäßigen Strafen unterliegen könnte, während sie bekräftigte, dass eine gewisse Störung des Alltagslebens toleriert werden muss.
 
 **Nawalny und Yashin v. Russland (Beschwerde Nr. 76204/11, 2014):** Das Gericht stellte fest, dass die Festnahme und Verurteilung von Oppositionsaktivisten wegen Teilnahme an einer nicht genehmigten Versammlung durch Russland Artikel 11 verletzte, und betonte, dass die Auflösung einer friedlichen Versammlung und die strafrechtliche Verfolgung der Teilnehmer durch ein dringendes gesellschaftliches Bedürfnis gerechtfertigt sein müssen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### OSZE/ODIHR-Leitlinien
 

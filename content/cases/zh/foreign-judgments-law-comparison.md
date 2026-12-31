@@ -4,7 +4,8 @@ name: "外国判决：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["民事诉讼", "国际法", "商法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg"
+imageCredit: "Gzen92, <a href=\"https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Enforcement_of_foreign_judgments"
 lastUpdated: "2026-03-11"
@@ -52,6 +53,11 @@ lastUpdated: "2026-03-11"
 
 **大法院2016Da237624号判决 (2019) ——中国判决承认：** 法院以互惠为由拒绝承认中国法院判决，认定中国承认韩国判决的条件比韩国承认中国判决的条件实质性更为严格。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 不遵守的罚则
 
 不自愿遵守外国判决不会受到处罚。判决债权人必须通过韩国法院寻求承认和执行。一旦获得执行判决，适用标准的民事执行程序（财产扣押、工资扣留等）。
@@ -61,6 +67,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 美国没有管辖外国判决承认的联邦法规。承认主要是州法事务。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="位于华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>位于华盛顿特区的美国最高法院大楼<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **《统一外国金钱判决承认法》(UFCMJRA, 2005)：** 约30个州和哥伦比亚特区采纳了该法，为承认外国金钱判决提供了系统框架。主要条款：
 
@@ -115,6 +126,11 @@ lastUpdated: "2026-03-11"
 
 德国法院一贯认为外国惩罚性损害赔偿裁决部分违反德国公共政策(ordre public)。在BGH Decision IX ZB 2/97 (2001)中，联邦最高法院认定，美国惩罚性损害赔偿裁决在超过实际损害的部分排除承认。然而，标注为"惩罚性损害赔偿"中蕴含的补偿性要素可予以承认。这种方式与韩国大法院此后的处理方式相呼应。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国联邦最高法院(BGH)" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院(BGH)<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 卢加诺公约
 
 德国（作为欧盟成员国）是2007年《关于民事和商事案件管辖权及判决承认和执行的卢加诺公约》的缔约方，将布鲁塞尔制度扩展到瑞士、挪威和冰岛。
@@ -150,6 +166,11 @@ Brussels I Recast条例 (EU) No. 1215/2012自2015年1月10日起适用，代表�
 **Case C-559/14, Meroni v. Recoletos (2016)：** 欧盟法院处理了Brussels I Recast与公共政策之间的关系，认定公共政策例外必须严格解释，仅在承认或执行明显违反被请求国法律秩序、影响基本原则时方可适用。
 
 **Case C-681/13, Diageo Brands v. Simiramida (2015)：** 欧盟法院认定原审法院的法律错误，即使涉及欧盟法，本身不构成依据公共政策例外拒绝承认的理由。法院强调了欧盟成员国之间的相互信任原则。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="位于卢森堡的欧盟法院" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

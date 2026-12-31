@@ -4,7 +4,8 @@ name: "ローマ法の継受：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史的"
 occupation: ["法制史", "比較法", "法哲学"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Corpus_Iuris_Civilis_-_Dion%C3%ADsio_Godofredo_-_1583.jpg/1280px-Corpus_Iuris_Civilis_-_Dion%C3%ADsio_Godofredo_-_1583.jpg"
+imageCredit: "IusRomanum, <a href=\"https://commons.wikimedia.org/wiki/File:Corpus_Iuris_Civilis_-_Dion%C3%ADsio_Godofredo_-_1583.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Reception_of_Roman_law"
 lastUpdated: "2026-03-16"
@@ -41,6 +42,11 @@ lastUpdated: "2026-03-16"
 2. **Digesta（Pandectae）**（533年）：50巻に編成された古典期法学者の著作からの約9,000の抜粋のアンソロジー――最も重要かつ影響力のある部分。
 3. **Institutiones**（533年）：ガイウスの2世紀の*法学提要*に基づく法学入門教科書で、法学生を対象としたもの。
 4. **Novellae**（534-565年）：法典編纂後にユスティニアヌスが公布した新法（constitutiones）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg/1280px-Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg" alt="ラヴェンナのサン・ヴィターレ聖堂のモザイクに描かれたユスティニアヌス1世。" loading="lazy" />
+<figcaption>ラヴェンナのサン・ヴィターレ聖堂のモザイクに描かれたユスティニアヌス1世。<span class="credit">Petar Milošević, <a href="https://commons.wikimedia.org/wiki/File:Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_(Ravenna).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 *Digesta*のみで、5世紀にわたる39人の法学者からの約9,000の抜粋を含んでいた――世界史上のいかなる編纂にも匹敵する知的偉業である。
 
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-16"
 
 オスマン帝国の欧州（究極的にはローマ由来の）法との関わりは、法の継受の独特な形態を示している。*メジェッレ*（*Majallat al-Ahkam al-'Adliyya*、1869-1876年）はアフメト・ジェヴデト・パシャにより起草され、ハナフィー学派の商法および民法を欧州様式の1,851条の法典に法典化した。実質的内容はイスラム法学から引かれたが、形式――番号付き条文による体系的な法典化――はそれ自体がローマ法の伝統の産物であった欧州（特にフランス）のモデルから借用された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Ahmed_Cevdet_Pasha.jpg" alt="オスマン帝国のメジェッレ編纂を主導したアフメト・ジェヴデト・パシャ。" loading="lazy" />
+<figcaption>オスマン帝国のメジェッレ編纂を主導したアフメト・ジェヴデト・パシャ。<span class="credit">Osman Nuri, <a href="https://commons.wikimedia.org/wiki/File:Ahmed_Cevdet_Pasha.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 オスマン帝国の後継国家における欧州様式の法典の後続的採用――トルコ民法典（1926年、スイスのZGBをモデル）、エジプト民法典（1948年、アブドゥルラッザーク・アッサンフーリーがイスラム法とフランス法の影響を融合して起草）、およびイラク民法典（1951年、同じくサンフーリーの著作）――は、ローマ由来の法概念のイスラム法体系への直接的な継受を表している。
 
 ## 中世ヨーロッパの伝統
@@ -90,11 +101,21 @@ lastUpdated: "2026-03-16"
 
 11世紀後半のボローニャにおける*Digesta*の再発見と体系的研究は、ヨーロッパ史上最も重要な知的事件の一つである。伝統的な創始者の人物はイルネリウス（約1050年-1125年以後）であり、ユスティニアヌスの法文に関する体系的な講義を始めることで「法の灯」（lucerna iuris）を点したとされる。ヨーロッパ最初の大学であるボローニャ大学は、ローマ法の研究から直接成長し、法学部がその知的中心であり続けた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Luigi_Serra_-_Irnerio_che_glossa_le_antiche_leggi.jpg/1280px-Luigi_Serra_-_Irnerio_che_glossa_le_antiche_leggi.jpg" alt="ボローニャで古代の法に注釈を付けるイルネリウス（ルイジ・セッラ画）。" loading="lazy" />
+<figcaption>ボローニャで古代の法に注釈を付けるイルネリウス（ルイジ・セッラ画）。<span class="credit">Luigi Serra, <a href="https://commons.wikimedia.org/wiki/File:Luigi_Serra_-_Irnerio_che_glossa_le_antiche_leggi.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 註釈学派は独特なテキスト分析の方法を発展させた。註釈（glossa）とは、ユスティニアヌスの法文中の語、句、または段落を説明する欄外注または行間注である。1世紀以上にわたる蓄積された註釈を通じて、ボローニャの学者たちは膨大な注釈の装置を作成した。アクルシウス（約1182-1263年）は、すべての主要な先行者の註釈を標準的な注釈に集成・調整した決定的な総合である*Glossa Ordinaria*（約1230年）を編纂した。*Glossa Ordinaria*は非常に権威的となり、「註釈が認めないものは裁判所も認めない」（quidquid non agnoscit glossa, non agnoscit curia）という原則が生じた。
 
 ### 注解学派とIus Commune
 
 注解学派（後期註釈学派）は、主に13世紀後半から15世紀にかけて活動し、ローマ法を学問的研究の対象から当代の紛争に適用可能な生きた法体系へと変容させた。決定的な人物はバルトルス・デ・サクソフェラート（1313-1357年）であり、その影響力は非常に大きく、「バルトルス主義者でなければ法律家ではない」（nemo jurista nisi Bartolista）という格言が生じた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Bildnis_des_Accursius.jpg/1280px-Bildnis_des_Accursius.jpg" alt="標準注釈（Glossa ordinaria）の著者アックルシウス。" loading="lazy" />
+<figcaption>標準注釈（Glossa ordinaria）の著者アックルシウス。<span class="credit">Cristofano dell'Altissimo, <a href="https://commons.wikimedia.org/wiki/File:Bildnis_des_Accursius.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 バルトルスの方法は単なるテキスト解釈学ではなく、ローマ法原則から当代の問題への体系的推論であった。彼はローマ人が知らなかった問題――法人（universitates）の法人格、国際私法（彼が事実上創始した分野）、イタリアの都市国家の法的地位、および専制の正当性――にローマ法を適用した。バルトルスの最も優れた弟子であるバルドゥス・デ・ウバルディス（1327-1400年）はこの作業をさらに拡大し、当代の公法および私法のほぼすべての側面に対処する包括的な注解体系を作成した。
 
@@ -121,6 +142,11 @@ Usus modernusはローマ法規則の実用的な選別を伴い、依然とし�
 ### パンデクテン法学
 
 19世紀ドイツのパンデクテン法学（Pandektenwissenschaft）は、継受の最終的かつ最も洗練された段階を代表する。歴史法学派の創始者であるフリードリヒ・カール・フォン・サヴィニー（1779-1861年）は、*Vom Beruf unserer Zeit für Gesetzgebung und Rechtswissenschaft*（立法および法学に対する我々の時代の使命について、1814年）において、法は立法意思の産物ではなく民族精神（Volksgeist）の有機的産物であると主張した。サヴィニーは時期尚早の法典編纂に反対し、継受されたローマの伝統の学術的分析を通じた法の継続的発展を提唱した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Friedrich_Carl_von_Savigny_02.jpg" alt="歴史法学派の創始者フリードリヒ・カール・フォン・サヴィニー。" loading="lazy" />
+<figcaption>歴史法学派の創始者フリードリヒ・カール・フォン・サヴィニー。<span class="credit">Franz Krüger, <a href="https://commons.wikimedia.org/wiki/File:Friedrich_Carl_von_Savigny_02.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ゲオルク・フリードリヒ・プフタ（1798-1846年）はサヴィニーのアプローチを正式な「概念の系譜」（Begriffsgenealogie）へと発展させ、ローマ法を抽象的な法概念の階層構造に体系化した。ベルンハルト・ヴィントシャイト（1817-1892年）はその記念碑的著作*Lehrbuch des Pandektenrechts*（パンデクテン法教科書、1862-70年）において、ローマ私法を抽象的原則の生きた体系として決定的に体系的に取り扱った。ヴィントシャイトの著作はドイツ民法典（BGB、1900年）の起草に直接影響を与え、その5編構成（総則、債権、物権、家族、相続）はパンデクテン法学の体系を反映している。
 
@@ -156,6 +182,11 @@ Usus modernusはローマ法規則の実用的な選別を伴い、依然とし�
 ローマ法の継受は根本的な方法で現代の法の世界を形作ってきた：
 
 **大陸法の伝統：** 大陸ヨーロッパ、ラテンアメリカ、アフリカおよびアジアの大部分、並びにケベックおよびルイジアナの大陸法体系は、すべて直接的または間接的にローマ法の継受の産物である。近代大陸法の概念的枠組み――物権と債権の区別、契約の類型論、法人格の概念、人・物・訴訟への私法の体系的組織化――は、継受されたローマの伝統に由来する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Speyer%2C_Historical_Museum_of_the_Palatinate_-_Code_civil_des_Fran%C3%A7ais.jpg/1280px-Speyer%2C_Historical_Museum_of_the_Palatinate_-_Code_civil_des_Fran%C3%A7ais.jpg" alt="1804年フランス民法典の初期版。" loading="lazy" />
+<figcaption>1804年フランス民法典の初期版。<span class="credit">DerHexer, <a href="https://commons.wikimedia.org/wiki/File:Speyer,_Historical_Museum_of_the_Palatinate_-_Code_civil_des_Fran%C3%A7ais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **法学教育：** 抽象的な法的カテゴリーに基づく体系的カリキュラムを持つ近代の法科大学は、中世大学のローマ法との関わりの産物である。クリストファー・コロンバス・ラングデルがハーバードで開発したケース・メソッド（1870年代）は、コモン・ロー的な風味を持ちながらも、特定の権威の分析から一般原則を導くというスコラ的な志向を共有している。
 

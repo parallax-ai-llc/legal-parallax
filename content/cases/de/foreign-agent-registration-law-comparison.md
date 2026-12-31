@@ -4,7 +4,8 @@ name: "Registrierung ausländischer Agenten: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Wahlrecht", "Nationale Sicherheit", "Transparenzrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg/1280px-2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg"
+imageCredit: "Gunnar Klack, <a href=\"https://commons.wikimedia.org/wiki/File:2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_Agents_Registration_Act"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ Das Verfassungsgericht Koreas hat die Verfassungsmäßigkeit des NSA in mehreren
 
 Nach der Aufdeckung ausländischer Einflussoperationen im Zusammenhang mit den Präsidentschaftswahlen 2022 wurden in der Nationalversammlung mehrere Gesetzesentwürfe zur Einführung eines umfassenden Gesetzes zur Registrierung ausländischer Agenten (외국대리인등록법) eingebracht. Befürworter nennen die Notwendigkeit der Transparenz bei Lobbyarbeit ausländischer Regierungen und staatseigener Unternehmen, insbesondere im Kontext der geopolitischen Position Koreas zwischen den USA und China. Gegner äußern Bedenken, dass solche Gesetze legitimen akademischen und kulturellen Austausch unterdrücken, koreanische Diasporagemeinschaften unverhältnismäßig beeinträchtigen und das autoritäre Potenzial des russischen Gesetzes über ausländische Agenten nachahmen könnten.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg" alt="Das Gebäude der koreanischen Nationalversammlung in Seoul-Yeouido" loading="lazy" />
+<figcaption>Das Gebäude der koreanischen Nationalversammlung in Seoul-Yeouido<span class="credit">Alain Seguin, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## Vereinigte Staaten
 
 ### Rechtsrahmen
@@ -99,6 +105,11 @@ Der Lobbying Disclosure Act von 1995 (LDA, 2 U.S.C. Sections 1601-1614) bietet e
 
 Die deutsche Regelung der Tätigkeit ausländischer Agenten hat eine bedeutende Umwandlung erfahren, die im Gesetz zur Transparenz der Interessenvertretung im Auftrag ausländischer Regierungen von 2024 gipfelt.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Das Reichstagsgebäude in Berlin, Sitz des Bundestages" loading="lazy" />
+<figcaption>Das Reichstagsgebäude in Berlin, Sitz des Bundestages<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **§ 99 StGB -- Geheimdienstliche Agententätigkeit:** Diese strafrechtliche Bestimmung, Teil des Kapitels des Strafgesetzbuchs zu Straftaten gegen den Staat, kriminalisiert die Beteiligung an geheimdienstlicher Tätigkeit für eine fremde Macht oder einen ihrer Vermittler, die sich gegen die Bundesrepublik Deutschland richtet. Die Straftat wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe geahndet. § 99 konzentriert sich auf verdeckte nachrichtendienstliche Informationsbeschaffung und nicht auf offene Lobbyarbeit oder Interessenvertretung.
 
 **Lobbyregistergesetz (2022):** Seit 1. Januar 2022 in Kraft, etablierte dieses Gesetz ein verpflichtendes öffentliches Register für Interessenvertreter, die Einfluss auf den Bundestag und die Bundesregierung suchen. Obwohl das Register nicht speziell auf ausländische Agenten abzielt, erfasst es Organisationen, die im Auftrag ausländischer Interessen handeln, wenn sie Lobbyarbeit bei Bundesinstitutionen betreiben. Registranten müssen ihre Auftraggeber, Interessengebiete und finanziellen Ressourcen offenlegen.
@@ -124,6 +135,11 @@ Die deutsche Regelung der Tätigkeit ausländischer Agenten hat eine bedeutende 
 ### Ecodefence gegen Russland (Große Kammer, 2022)
 
 Das wegweisende Urteil der Großen Kammer in Ecodefence und andere gegen Russland (Beschwerde Nr. 9988/13, Urteil vom 14. Juni 2022) behandelte das russische Gesetz von 2012 über nichtkommerzielle Organisationen, die die Funktionen eines ausländischen Agenten ausüben (allgemein bekannt als „Gesetz über ausländische Agenten").
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Hintergrund:** Das russische Gesetz verlangte von nichtkommerziellen Organisationen, die ausländische Finanzierung erhielten und sich in weit gefasster „politischer Tätigkeit" engagierten, sich als „ausländische Agenten" zu registrieren -- ein Begriff mit starken abwertenden Konnotationen aus der Sowjetzeit. Als ausländische Agenten ausgewiesene Organisationen unterlagen verschärften Meldepflichten, obligatorischer Kennzeichnung aller veröffentlichten Materialien und regelmäßigen Prüfungen. Die Nichteinhaltung war mit erheblichen finanziellen Strafen und potenzieller Zwangsauflösung verbunden.
 

@@ -4,7 +4,8 @@ name: "전과 기록 말소: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["형사소송법", "개인정보보호법", "재활정책"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg"
+imageCredit: "Pauloleong2002, <a href=\"https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Expungement"
 lastUpdated: "2026-03-11"
@@ -72,6 +73,11 @@ lastUpdated: "2026-03-11"
 
 미국 말소법에서 가장 중요한 발전은 자격이 있는 개인의 기록 자동 삭제를 지지하는 "Clean Slate" 운동이다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Pennsylvania_State_Capitol_west_front_PA1.jpg/1280px-Pennsylvania_State_Capitol_west_front_PA1.jpg" alt="해리스버그의 펜실베이니아 주의사당 서쪽 정면" loading="lazy" />
+<figcaption>펜실베이니아주 의회는 최초의 포괄적 자동 기록 봉인법인 2018년 Clean Slate Act를 제정했으며, 이 법은 2019년 6월 28일 시행되었다.<span class="credit">Acroterion, <a href="https://commons.wikimedia.org/wiki/File:Pennsylvania_State_Capitol_west_front_PA1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Pennsylvania Clean Slate Act(2018):** 최초의 포괄적 자동 말소법으로, 2019년 6월 28일 발효되어 비유죄판결 기록, 이후 유죄판결 없이 10년 경과한 약식 범죄 유죄판결, 자격을 충족하는 경죄 유죄판결에 대한 자동 봉인을 규정하였다.
 
 **Utah Clean Slate Act(2019):** 2022년 2월 발효되어, 5년에서 7년의 대기 기간 후 자격이 있는 경죄 및 중죄 유죄판결에 대한 자동 말소를 규정하였다.
@@ -103,6 +109,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일의 범죄 기록 시스템은 본(Bonn)의 연방 사법청(Bundesamt für Justiz)이 관리하는 연방중앙범죄등록부(Bundeszentralregister)를 설립하는 연방중앙범죄등록법(Bundeszentralregistergesetz -- BZRG)에 의해 규율된다. 이 시스템은 형사 유죄판결이 개인에게 영구적 낙인을 찍어서는 안 되며, 충분한 시간이 경과하면 공공 기록에서 삭제되어야 한다는 원칙에 기반하여 설계되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Bundesamt_f%C3%BCr_Justiz%2C_Adenauerallee_99_-_103%2C_001.jpg/1280px-Bundesamt_f%C3%BCr_Justiz%2C_Adenauerallee_99_-_103%2C_001.jpg" alt="본 아데나워알레의 연방법무청 건물" loading="lazy" />
+<figcaption>본의 연방법무청(Bundesamt für Justiz)은 연방중앙등록법(BZRG)에 따라 연방중앙범죄기록부를 관리한다.<span class="credit">Wolkenkratzer, <a href="https://commons.wikimedia.org/wiki/File:Bundesamt_f%C3%BCr_Justiz,_Adenauerallee_99_-_103,_001.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 삭제 기간
 
@@ -143,6 +154,11 @@ BZRG 제51조는 모든 법 체계 중 가장 강력한 재활 조항 중 하나
 ### ECHR 제8조와 범죄 기록
 
 유럽인권재판소는 범죄 기록 데이터의 보유 및 공개가 유럽인권협약 제8조에 따른 사생활 존중권에 해당된다고 확립하였다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 재판소는 M.M. v. United Kingdom(2012)과 Brunet v. France(2014) 판결에서 범죄기록 정보의 보존과 공개가 제8조를 위반했다고 판단했다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **M.M. v. United Kingdom, Application No. 24029/07, 2012년 11월 13일 판결:** 재판소는 고용 목적의 영국 범죄 기록 공개 시스템에서 제8조 위반을 인정하였다. 신청인은 아동 유괴(양육권 분쟁 중 자신의 자녀)에 대한 경고를 받았으며, 이는 이후 사회복지 고용에 필요한 강화 범죄 기록 조회에서 공개되었다. 재판소는 공개 제도에 적절한 보호 장치가 부족하고, 충분히 한정되지 않았으며, 제8조 제2항이 요구하는 "법률에 따른" 것이 아니라고 판시하였다.
 

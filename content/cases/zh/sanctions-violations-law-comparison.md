@@ -4,7 +4,8 @@ name: "制裁违规：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "国际贸易", "外交政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/United_States_Treasury_Building.JPG/1280px-United_States_Treasury_Building.JPG"
+imageCredit: "Rchuon24, <a href=\"https://commons.wikimedia.org/wiki/File:United_States_Treasury_Building.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/International_sanctions"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的制裁体系依托三部主要法律协同运作。《对外贸易法》（대외무역법）规制战略物资和两用物资的出口和进口管制，特别是与大规模杀伤性武器及其运载系统相关的物资。《外国汇兑交易法》（외국환거래법）为实施金融制裁提供法律基础，包括资产冻结和资本流动限制。《禁止为恐怖主义及大规模杀伤性武器扩散提供融资法》（공중 등 협박목적 및 대량살상무기확산을 위한 자금조달행위의 금지에 관한 법률）处理制裁执行的融资层面。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Korea_Coast_Guard_1005.jpg/1280px-Korea_Coast_Guard_1005.jpg" alt="韩国海警巡逻舰。海上拦截是执行对朝制裁的核心手段。" loading="lazy" />
+<figcaption>韩国海警巡逻舰。海上拦截是执行对朝制裁的核心手段。<span class="credit">95016maphack, <a href="https://commons.wikimedia.org/wiki/File:Korea_Coast_Guard_1005.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 **战略物资和出口管制：** 根据《对外贸易法》，被总统令指定为具有大规模杀伤性武器或常规武器用途潜力的"战略物资"——包括货物、技术和软件——的出口、进口、过境、中介或转运需获得产业通商资源部部长的事先许可。战略物资管制系统通过韩国战略贸易研究所（KOSTI）运作，该所维护与国际管制制度（包括《瓦森纳安排》、核供应国集团（NSG）、澳大利亚集团和导弹技术管制制度（MTCR））一致的国家战略物资清单。
 
@@ -71,6 +77,11 @@ lastUpdated: "2026-03-11"
 美国拥有全球最广泛且执法力度最强的制裁体系，充分利用美元在国际金融中的主导地位和美国金融机构在全球商业中的核心地位。法律架构建立在数部相互关联的法规之上：
 
 **《国际紧急经济权力法》（IEEPA），50 U.S.C. §§ 1701–1706：** IEEPA是总统为应对"完全或主要起源于美国境外的对国家安全、外交政策或经济的异常和特殊威胁"而实施经济制裁的主要法定授权。总统必须根据《国家紧急状态法》（50 U.S.C. §§ 1601–1651）宣布国家紧急状态后方可行使IEEPA权力。一旦宣布国家紧急状态，IEEPA授予总统广泛权力，可规制、禁止或冻结涉及外国国家或国民利益的财产相关交易。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg" alt="依据IEEPA起诉故意违反制裁行为的美国司法部总部。" loading="lazy" />
+<figcaption>依据IEEPA起诉故意违反制裁行为的美国司法部总部。<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **《与敌贸易法》（TWEA），50 U.S.C. App. §§ 1–44：** 该法最初于1917年颁布，现主要适用于先于IEEPA实施的对古巴全面禁运。
 
@@ -164,6 +175,11 @@ lastUpdated: "2026-03-11"
 ### 欧盟法律框架
 
 欧盟通过两步程序实施制裁（在欧盟术语中称为"限制性措施"）。欧盟理事会先通过共同外交和安全政策（CFSP）决定建立政治框架，随后通过在所有成员国具有直接约束力的理事会法规实施措施。欧盟制裁可实施联合国安理会决议，也可构成欧盟自主措施。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧洲人权法院的审判庭。在Nada v. Switzerland案(2012年)中审查了为执行联合国制裁而实施的旅行禁令。" loading="lazy" />
+<figcaption>欧洲人权法院的审判庭。在Nada v. Switzerland案(2012年)中审查了为执行联合国制裁而实施的旅行禁令。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **欧盟限制性措施类型：**
 - 资产冻结和经济资源限制

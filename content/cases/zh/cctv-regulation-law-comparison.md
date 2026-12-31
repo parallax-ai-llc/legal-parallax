@@ -4,7 +4,8 @@ name: "闭路电视监控法规：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["隐私法", "公共安全", "技术法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/CCTV_dome_camera_subway_Rotterdam.jpg/1280px-CCTV_dome_camera_subway_Rotterdam.jpg"
+imageCredit: "Sanderflight, <a href=\"https://commons.wikimedia.org/wiki/File:CCTV_dome_camera_subway_Rotterdam.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Closed-circuit_television"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-11"
 ### 宪法法院
 
 **宪法法院2017Hun-Ma1356号决定（2020年）：** 法院就对公共抗议区域实施警方闭路电视监控的质疑作出裁决，认定虽然对公共集会的闭路电视监控本身不违反集会权（第21条）或隐私权（第17条），但在无合理怀疑的情况下专门针对抗议参与者的系统性监控可能对宪法权利产生寒蝉效应，需要进行比例性评估。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="首尔的韩国宪法法院大楼" loading="lazy" />
+<figcaption>宪法法院在2017Hun-Ma1356号决定（2020年）中指出，针对集会参与者的系统性闭路电视监控可能对集会自由产生寒蝉效应。<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 美国
 
@@ -115,6 +121,11 @@ BfDI和州级数据保护机构（Landesdatenschutzbeauftragte）积极执行闭
 
 德国警方依据各州警察法运营闭路电视系统。最具争议的应用是自动面部识别：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg/1280px-Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg" alt="人脸识别实地测试期间的柏林南十字车站" loading="lazy" />
+<figcaption>联邦警察在柏林南十字车站开展的自动人脸识别试点（2017-2018年）引发了德国关于该技术是否需要专门法律依据的争论。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **联邦宪法法院（待决，2025年）：** 联邦宪法法院预计将就公共场所实时面部识别的合宪性作出裁决，此前多个德国城市的试点项目遭到质疑。汉堡行政法院于2019年裁定，警方在公共活动中使用面部识别需要超出一般警察权力的特定法律依据。
 
 ## 欧洲人权法院/欧盟
@@ -132,6 +143,11 @@ GDPR适用于构成个人数据处理（可识别图像）的视频监控。欧�
 
 2024年6月13日通过的《人工智能法》对公共场所的生物识别引入了重大限制：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="斯特拉斯堡欧洲议会半圆形会议厅" loading="lazy" />
+<figcaption>2024年通过的《人工智能法》严格限制在公共场所进行实时远程生物识别。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **第5条第1款第d-h项（禁止的人工智能实践）：** 该法禁止在公共可访问空间中为执法目的使用实时远程生物识别系统，但在严格界定的情况下除外：搜索特定犯罪受害者（包括失踪儿童）；预防对生命或人身安全的特定、重大且迫在眉睫的威胁或真实的、当前的或可预见的恐怖袭击；以及识别特定严重犯罪的嫌疑人。即使是允许的使用也需要司法机关或独立行政机关的事先授权。
 
 **第5条第2款：** 用于执法的事后（回溯性）生物识别被归类为高风险人工智能系统，须符合《人工智能法》第三编的广泛要求。
@@ -139,6 +155,11 @@ GDPR适用于构成个人数据处理（可识别图像）的视频监控。欧�
 ### ECHR第8条判例法
 
 **Peck v. United Kingdom（Application No. 44647/98, 2003年1月28日）：** 法院认定当地政府将申请人在公共街道上自杀未遂的闭路电视录像提供给媒体违反了第8条。法院裁定，虽然在公共场所拍摄本身不构成对第8条的干预，但录像的披露和公布确实构成此类干预，且在民主社会中并非"必要的"。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡法院在 Peck v. United Kingdom（2003年）案中认定，向媒体披露闭路电视录像违反了第8条。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Antović and Mirković v. Montenegro（Application No. 70838/13, 2017年11月28日）：** 法院认定一所大学在讲堂安装闭路电视监控教授教学违反了第8条。法院裁定，该监控构成对申请人私生活的干预，因为"私生活"的概念延伸至职业活动以及在公共场合与他人的互动。
 

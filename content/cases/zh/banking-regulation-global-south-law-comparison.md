@@ -4,7 +4,8 @@ name: "银行和金融监管：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "金融监管"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/People%27s_Bank_of_China_Headquarter%2C_Beijing.jpg/1280px-People%27s_Bank_of_China_Headquarter%2C_Beijing.jpg"
+imageCredit: "Max12Max, <a href=\"https://commons.wikimedia.org/wiki/File:People%27s_Bank_of_China_Headquarter,_Beijing.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Banking_regulation"
 lastUpdated: "2026-03-17"
@@ -43,6 +44,11 @@ PBOC的数字货币e-CNY自2020年4月以来在26个城市和地区进行试点�
 
 2016年4月由National Payments Corporation of India (NPCI)推出的Unified Payments Interface (UPI)改变了印度的零售支付格局。仅2025年12月即处理了166亿笔交易，价值约23.4万亿印度卢比（约2800亿美元），使其成为全球交易量最大的实时支付系统。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Reserve_Bank_of_India%2C_Delhi_01.jpg/1280px-Reserve_Bank_of_India%2C_Delhi_01.jpg" alt="新德里的印度储备银行办公楼" loading="lazy" />
+<figcaption>印度储备银行依据《银行监管法》和《印度储备银行法》监管银行和非银行金融公司。<span class="credit">Pinakpani, <a href="https://commons.wikimedia.org/wiki/File:Reserve_Bank_of_India,_Delhi_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### IL&FS危机与NBFC监管
 
 2018年9月Infrastructure Leasing & Financial Services (IL&FS)的崩溃暴露了非银行金融公司（NBFC）领域的系统性风险，促使了全面的监管改革。RBI的Scale-Based Regulation for NBFCs (2022年10月)引入了四层结构。
@@ -53,15 +59,30 @@ PBOC的数字货币e-CNY自2020年4月以来在26个城市和地区进行试点�
 
 CBN根据CBN Act 2007和BOFIA 2020行使全面监管权。2024年再资本化措施进一步提高了最低资本要求至国际银行5000亿奈拉、全国银行2000亿奈拉和区域银行500亿奈拉，合规期限为2026年3月。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Central_Bank_of_Nigeria_headquarters%2C_Abuja.jpg/1280px-Central_Bank_of_Nigeria_headquarters%2C_Abuja.jpg" alt="阿布贾的尼日利亚中央银行总部" loading="lazy" />
+<figcaption>位于阿布贾的尼日利亚中央银行，负责银行牌照，并发行了非洲首个央行数字货币eNaira。<span class="credit">Aty Jorbes, <a href="https://commons.wikimedia.org/wiki/File:Central_Bank_of_Nigeria_headquarters,_Abuja.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 南非
 
 SARB根据SARB Act 90 of 1989和Banks Act 94 of 1990监管银行，2017年Financial Sector Regulation Act引入了Twin Peaks监管模式。2019年推出的TymeBank作为南非首家完全数字化银行已吸引超过900万客户。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/South_African_Reserve_Bank_Building_in_Pretoria.jpg/1280px-South_African_Reserve_Bank_Building_in_Pretoria.jpg" alt="比勒陀利亚的南非储备银行大楼" loading="lazy" />
+<figcaption>比勒陀利亚的南非储备银行，2017年“双峰”改革设立的审慎监管局即设于此。<span class="credit">Raw stuff, <a href="https://commons.wikimedia.org/wiki/File:South_African_Reserve_Bank_Building_in_Pretoria.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 拉丁美洲
 
 ### 巴西
 
 BCB通过PIX（2020年11月16日推出，2024年处理超过420亿笔交易）、Open Finance框架和Digital Real (Drex) CBDC试点成为全球金融科技监管先驱。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_%2816607833736%29.jpg/1280px-Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_%2816607833736%29.jpg" alt="巴西利亚的巴西中央银行总部" loading="lazy" />
+<figcaption>位于巴西利亚的巴西中央银行，于2020年推出即时支付系统Pix。<span class="credit">Senado Federal, <a href="https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_(16607833736).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 墨西哥
 

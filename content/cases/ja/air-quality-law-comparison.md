@@ -4,7 +4,8 @@ name: "大気質基準：各法域間の法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["環境法", "公衆衛生", "大気規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Smog_nad_Los_Angeles.jpg/1280px-Smog_nad_Los_Angeles.jpg"
+imageCredit: "Mateusz Kudła, <a href=\"https://commons.wikimedia.org/wiki/File:Smog_nad_Los_Angeles.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Air_quality_law"
 lastUpdated: "2026-03-11"
@@ -66,6 +67,11 @@ lastUpdated: "2026-03-11"
 
 大気浄化法は1970年と1990年に包括的に改正され、歴史上最も成功した環境法の一つであり、EPAの2020年推計によれば年間23万人以上の早期死亡を防止したとされている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/LOS_ANGELES_IN_HEAVY_SMOG_-_NARA_-_552394.jpg/1280px-LOS_ANGELES_IN_HEAVY_SMOG_-_NARA_-_552394.jpg" alt="大気浄化法が形づくられていた1970年代、国立公文書館のドキュメリカ計画が撮影した濃いスモッグのロサンゼルス。" loading="lazy" />
+<figcaption>大気浄化法が形づくられていた1970年代、国立公文書館のドキュメリカ計画が撮影した濃いスモッグのロサンゼルス。<span class="credit">Gene Daniels (U.S. National Archives), <a href="https://commons.wikimedia.org/wiki/File:LOS_ANGELES_IN_HEAVY_SMOG_-_NARA_-_552394.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 全国環境大気質基準（NAAQS）
 
 Section 109はEPAに対し、基準汚染物質について一次NAAQS（適切な安全域をもって公衆衛生を保護）および二次NAAQS（視程、農作物、材料を含む公衆福祉を保護）の設定を義務づけている：
@@ -101,6 +107,11 @@ Section 112は技術に基づく最大達成可能制御技術（MACT）基準�
 
 ドイツの大気質規制は主として連邦イミッション防止法（Bundes-Immissionsschutzgesetz, BImSchG）によって規律されている。BImSchGはEUの環境大気質指令および産業排出指令の両方を、一連の施行令（Verordnungen）を通じて実施しており、最も重要なものは環境大気質基準と排出上限を確立する第39次BImSchV（Verordnung über Luftqualitätsstandards und Emissionshöchstmengen）である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Bundesverwaltungsgericht_Leipzig_Eingang_2013.jpg/1280px-Bundesverwaltungsgericht_Leipzig_Eingang_2013.jpg" alt="ライプツィヒのドイツ連邦行政裁判所。" loading="lazy" />
+<figcaption>ライプツィヒのドイツ連邦行政裁判所。<span class="credit">Tuxyso, <a href="https://commons.wikimedia.org/wiki/File:Bundesverwaltungsgericht_Leipzig_Eingang_2013.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 環境大気質基準（第39次BImSchV）
 
 現行基準はEU指令2008/50/ECを国内法化したものである：
@@ -132,6 +143,11 @@ BImSchGは第4次BImSchVに掲載された施設に対して許可（Genehmigung
 元の指令はPM10、PM2.5、NO2、SO2、CO、鉛、ベンゼン、オゾンの限界値を確立した。限界値の不遵守はCJEUの広範な訴訟の対象となっている：
 
 **Commission v. Italy (C-644/18, 2020)：** イタリアがPM10日間限界値の体系的かつ持続的な超過について違反を認定された。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Mobile_air_quality_monitoring_station_in_Z%C3%BCrich.jpg/1280px-Mobile_air_quality_monitoring_station_in_Z%C3%BCrich.jpg" alt="移動式の大気質測定局。大気質指令は固定・移動式の測定網に依拠している。" loading="lazy" />
+<figcaption>移動式の大気質測定局。大気質指令は固定・移動式の測定網に依拠している。<span class="credit">Balise42, <a href="https://commons.wikimedia.org/wiki/File:Mobile_air_quality_monitoring_station_in_Z%C3%BCrich.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Commission v. Germany (C-635/18, 2021)：** ドイツが多数の大気質区域におけるNO2年間限界値の体系的超過について違反を認定された。
 

@@ -4,7 +4,8 @@ name: "危险废物：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["环境法", "废物管理", "公共卫生"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Drums_with_toxic_waste_2776.jpg/1280px-Drums_with_toxic_waste_2776.jpg"
+imageCredit: "Mampato, <a href=\"https://commons.wikimedia.org/wiki/File:Drums_with_toxic_waste_2776.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hazardous_waste"
 lastUpdated: "2026-03-11"
@@ -66,6 +67,11 @@ RCRA第三篇C确立了危险废物管理框架：
 
 **清单系统：** EPA的电子清单系统（于2018年6月30日启用）要求对从产生者到指定处理、储存或处置设施（TSDF）的危险废物运输进行电子追踪。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/ABOUT_3%2C000_DRUMS_CONTAINING_HAZARDOUS_INDUSTRIAL_WASTES_HAVE_BEEN_STORED_FOR_SIX_MONTHS_IN_THIS_SWAMPY_FIELD_NEAR..._-_NARA_-_552884.jpg/1280px-ABOUT_3%2C000_DRUMS_CONTAINING_HAZARDOUS_INDUSTRIAL_WASTES_HAVE_BEEN_STORED_FOR_SIX_MONTHS_IN_THIS_SWAMPY_FIELD_NEAR..._-_NARA_-_552884.jpg" alt="1970年代美国环保署拍摄的约3,000桶堆放在沼泽地里的有害工业废物，当时RCRA追踪制度尚未落实。" loading="lazy" />
+<figcaption>1970年代美国环保署拍摄的约3,000桶堆放在沼泽地里的有害工业废物，当时RCRA追踪制度尚未落实。<span class="credit">John Messina, <a href="https://commons.wikimedia.org/wiki/File:ABOUT_3,000_DRUMS_CONTAINING_HAZARDOUS_INDUSTRIAL_WASTES_HAVE_BEEN_STORED_FOR_SIX_MONTHS_IN_THIS_SWAMPY_FIELD_NEAR..._-_NARA_-_552884.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### CERCLA/超级基金
 
 CERCLA对受污染场地的清理施加责任：
@@ -79,11 +85,21 @@ CERCLA对受污染场地的清理施加责任：
 
 责任是严格的（无需过错）、连带的（任何单一当事方可承担全部清理费用）和溯及既往的（适用于CERCLA颁布前发生的处置）。国家优先名单（NPL）列出最受污染的场地，目前有超过1300个场地入选。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Hazardous_waste_investigation_-_Seltsams_-_Foxborough_-_1986-06-13_-_003.jpg/1280px-Hazardous_waste_investigation_-_Seltsams_-_Foxborough_-_1986-06-13_-_003.jpg" alt="1986年马萨诸塞州危险废物场址调查中检查的废料桶，正是CERCLA资助的清理工作的典型。" loading="lazy" />
+<figcaption>1986年马萨诸塞州危险废物场址调查中检查的废料桶，正是CERCLA资助的清理工作的典型。<span class="credit">Massachusetts Dept. of Environmental Protection, <a href="https://commons.wikimedia.org/wiki/File:Hazardous_waste_investigation_-_Seltsams_-_Foxborough_-_1986-06-13_-_003.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 里程碑案例
 
 **Burlington Northern & Santa Fe Railway Co. v. United States, 556 U.S. 599 (2009)：** 最高法院认定CERCLA安排者责任需要证明处置危险物质的意图，且当存在合理的损害分摊依据时，连带责任并非强制性的。
 
 **United States v. Bestfoods, 524 U.S. 51 (1998)：** 法院澄清了CERCLA下母公司责任的标准，认定母公司仅在实际运营污染设施时才能作为"运营者"承担直接责任。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="在 United States v. Bestfoods（1998年）案中界定CERCLA母公司责任的美国联邦最高法院。" loading="lazy" />
+<figcaption>在 United States v. Bestfoods（1998年）案中界定CERCLA母公司责任的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 德国
 
@@ -128,6 +144,11 @@ WFD确立了欧盟废物管理的总体框架：
 - **自给自足和就近原则**（第16条）：废物应在最近的适当设施处置
 - **危险废物混合禁令**（第18条）：禁止混合不同类别的危险废物或将危险废物与非危险废物混合
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Berlaymont.jpg" alt="欧盟委员会总部所在的布鲁塞尔贝尔莱蒙大楼。" loading="lazy" />
+<figcaption>欧盟委员会总部所在的布鲁塞尔贝尔莱蒙大楼。<span class="credit">Stern, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 废物运输条例
 
 修订后的《废物运输条例》（EU）2024/1157于2024年4月24日通过，显著加强了对跨境废物转移的控制：
@@ -148,6 +169,11 @@ ELD基于污染者付费原则建立了环境责任框架。对于附件III中�
 **Oneryildiz v. Turkey (申诉号48939/99，大审判庭，2004年)：** 在一个未经监管的市政废物堆放场发生甲烷爆炸致39人死亡后，大审判庭认定由于国家未能监管危险废物处置和保护附近居民，违反了第2条（生命权）。
 
 **Di Sarno and Others v. Italy (申诉号30765/08，2012年)：** 法院认定那不勒斯废物危机中，国家长期未能确保充分的废物管理导致未收集的危险废物在公共区域堆积，违反了第8条。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

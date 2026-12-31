@@ -4,7 +4,8 @@ name: "어업권: 관할권 간 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["에너지법", "해양법", "환경 규제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Bundesarchiv_Bild_183-80805-0024%2C_Wismar%2C_Hafen%2C_Fischkutter.jpg"
+imageCredit: "Jürgen Sindermann, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-80805-0024,_Wismar,_Hafen,_Fischkutter.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fishing_rights"
 lastUpdated: "2026-03-11"
@@ -154,6 +155,11 @@ EU의 IUU 규정은 비EU 국가의 IUU 어업에 대응하기 위한 3단계 �
 - **레드카드:** 비협조국으로 확인, 수입 금지 발동
 - **그린카드:** 만족스러운 개혁 이후 경고 목록에서 제거
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="유럽연합 집행위원회 본부인 브뤼셀 베를레몽 빌딩" loading="lazy" />
+<figcaption>유럽연합 집행위원회 본부인 브뤼셀 베를레몽 빌딩<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 옐로카드를 받은 국가로는 대한민국(2013, 2015년 해제), 태국(2015, 2019년 해제), 베트남(2017, 2026년 현재 여전히 옐로카드), 카메룬(2021)이 있다.
 
 ### ECHR 재산권과 어업
@@ -163,6 +169,11 @@ EU의 IUU 규정은 비EU 국가의 IUU 어업에 대응하기 위한 3단계 �
 **Alatulkkila 대 핀란드 (사건번호 33538/96, 2005):** 법원은 역사적 특권이나 장기간 사용에 의해 확립된 어업권이 재산으로서 보호되며, 이러한 권리에 대한 국가의 간섭은 비례성 심사를 충족해야 한다고 판시하였다.
 
 **Brosset-Triboulet 대 프랑스 (대재판부, 2010):** 주로 해양 공공 영역의 구조물에 관한 재산권 사건이나, 이 판결은 연안 및 해양 지역에서의 재산권 범위를 다루어 어촌의 관습적 권리에 시사점을 제공하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 청사" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 청사<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

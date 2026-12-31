@@ -4,7 +4,8 @@ name: "土地保有制度：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "土地法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg"
+imageCredit: "Limbourg brothers / Barthélemy d'Eyck, <a href=\"https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Land_tenure"
 lastUpdated: "2026-03-16"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-16"
 
 **私人土地**：从早王朝时期起即有农业用地、房屋和果园私人所有权的证据。私人土地可以买卖和继承，但出售通常需要家族同意，并以详尽的证人条款记录。国王定期颁布的"白板"法令（苏美尔语amargi，阿卡德语andurarum，希伯来语deror）——定期取消消费债务并恢复因债而被出卖为奴的人的自由——保护小土地持有者免于永久丧失土地。最著名的是自汉谟拉比王朝起国王们颁布的misharum法令；Michael Hudson的《……宽免他们的债务》（*...and forgive them their debts*，2018年）论证了这一做法对古代经济稳定的核心作用。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Babylonian_Kassite_Kudurru_Boundary_Stone_Louvre_Museum.jpg/1280px-Babylonian_Kassite_Kudurru_Boundary_Stone_Louvre_Museum.jpg" alt="记录王室土地赐予的加喜特王朝界石（库杜鲁），藏于卢浮宫。" loading="lazy" />
+<figcaption>记录王室土地赐予的加喜特王朝界石（库杜鲁），藏于卢浮宫。<span class="credit">Ywpark2003, <a href="https://commons.wikimedia.org/wiki/File:Babylonian_Kassite_Kudurru_Boundary_Stone_Louvre_Museum.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 埃及土地保有
 
 埃及的土地保有在法老对尼罗河谷的主权框架内运作。威尔伯纸草（约公元前1143年）是古代土地保有最重要的文献之一，记录了中埃及六十英里沿岸的土地持有情况，揭示了制度性保有和私人保有的复杂拼图。神殿土地（特别是底比斯阿蒙大神殿的土地）、王室庄园、军事授予地（khaato）和私人小块持有并存。法老可通过王室法令重新分配土地，尼罗河定期洪水使重新丈量和重新分配成为必要——这就是几何学（希腊语："丈量土地"）传说中的起源。
@@ -54,6 +60,11 @@ Alan K. Bowman的《法老之后的埃及》（*Egypt after the Pharaohs*，1986
 罗马的领土扩张创造了从被征服民族没收的大片公有地（ager publicus）。这些土地理论上可分配给罗马公民，但实际上被富有的元老和骑士阶层占据，建立起由奴隶劳动的大庄园（latifundia）。李锡尼-塞克斯提法案（公元前367年）据报限制个人占有公有地为500犹格（约300英亩），但执行力度微乎其微。
 
 由此导致的土地集中造成了社会危机，小农被排挤。格拉古土地改革试图解决这一问题：提比略·格拉古的《土地法》（公元前133年的Lex Agraria）设立了土地委员会，将超过500犹格（另加每子250犹格，最多两子）的公有地以30犹格为一份重新分配给无地公民。改革遭到暴力反对，提比略被杀害；其弟盖乌斯继续改革（公元前123-121年），最后也遭遇同样命运。公元前111年的《土地法》（Lex Agraria，部分铭文保存于CIL I² 585）有效地将剩余公有地私有化，终结了再分配计划。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Eugene_Guillaume_-_the_Gracchi.jpg/1280px-Eugene_Guillaume_-_the_Gracchi.jpg" alt="欧仁·纪尧姆雕塑《格拉古兄弟》，提比略与盖约·格拉古曾试图重新分配公有地（ager publicus）。" loading="lazy" />
+<figcaption>欧仁·纪尧姆雕塑《格拉古兄弟》，提比略与盖约·格拉古曾试图重新分配公有地（ager publicus）。<span class="credit">Jean-Baptiste Claude Eugène Guillaume, <a href="https://commons.wikimedia.org/wiki/File:Eugene_Guillaume_-_the_Gracchi.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 大庄园
 
@@ -128,6 +139,11 @@ Halil Inalcik的《奥斯曼帝国：古典时代，1300-1600年》（*The Ottom
 
 《末日审判书》（1086年）在诺曼征服二十年后编纂完成，提供了英格兰土地保有的非凡快照，记录了几乎每处地产的持有人、价值和义务。它揭示了一幅由约180名直属封臣直接从国王持有土地的景象，教会拥有大量土地（约占英格兰评估总值的四分之一），以及复杂的次级保有网络。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Domesday-book-1804x972.jpg/1280px-Domesday-book-1804x972.jpg" alt="征服者威廉下令编制的土地调查册《末日审判书》（1086年）。" loading="lazy" />
+<figcaption>征服者威廉下令编制的土地调查册《末日审判书》（1086年）。<span class="credit">Andrews, William, <a href="https://commons.wikimedia.org/wiki/File:Domesday-book-1804x972.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 庄园制度
 
 庄园在地方层面组织农业生产。典型的庄园土地划分包括：
@@ -149,6 +165,11 @@ Halil Inalcik的《奥斯曼帝国：古典时代，1300-1600年》（*The Ottom
 **议会圈地（十八至十九世纪）**：通过私人议会法案完成（1750至1850年间超过4000项圈地法案，加上1801年、1836年和1845年的一般圈地法案）。这些法案将敞田条带、公共牧场和荒地重新分配为紧凑的个人所有持有地，通常有利于大地主，而牺牲了失去公共权利的小持有者和茅舍农。被取消的公共权利名义上给予了补偿，但往往不足或仅为象征。
 
 圈地运动一直是激烈的史学争论的主题。经典批评观点（哈蒙德夫妇的《乡村劳动者》，1911年；E. P. 汤普森的《英国工人阶级的形成》，1963年）强调了农村贫民的流离失所和贫困化。修正主义学术（Robert C. Allen的《圈地与自耕农》，1992年）认为圈地的效果更为多样，农业生产力的提高是显著的。J. M. Neeson的《公地使用者：英格兰的公共权利、圈地和社会变迁，1700-1820年》（*Commoners*，1993年）提供了最为细致的现代论述。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Enclosure_Award_and_Map_of_Brockford_Green%2C_1847.jpg/1280px-Enclosure_Award_and_Map_of_Brockford_Green%2C_1847.jpg" alt="萨福克郡布罗克福德格林的圈地裁定书与地图（1847年）。" loading="lazy" />
+<figcaption>萨福克郡布罗克福德格林的圈地裁定书与地图（1847年）。<span class="credit">Ministry of Agriculture, Fisheries and Food (MAFF), <a href="https://commons.wikimedia.org/wiki/File:Enclosure_Award_and_Map_of_Brockford_Green,_1847.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 普通法起源
 

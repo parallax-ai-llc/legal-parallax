@@ -4,7 +4,8 @@ name: "관습법 및 전통법: 글로벌 사우스 법률 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "법적 다원주의"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg"
+imageCredit: "Stefan Schäfer, Lich, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Customary_law"
 lastUpdated: "2026-03-17"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-17"
 ### 제6부칙: 부족 자치적 거버넌스
 
 인도의 가장 발달된 관습법 체계는 아삼, 메갈라야, 미조람 및 트리푸라 동북부 주의 부족 지역에 적용되는 헌법 제6부칙을 통해 운용된다. 제6부칙은 자치구위원회(Autonomous District Councils)와 지역위원회(Regional Councils)를 설립하여 부족 지역에 대한 입법, 사법 및 행정 권한을 부여한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Khasi_Autonomous_Council.jpg/1280px-Khasi_Autonomous_Council.jpg" alt="메갈라야주 카시 구릉 자치구 의회 건물" loading="lazy" />
+<figcaption>메갈라야주의 카시 구릉 자치구 의회는 제6부칙에 따라 설치되어 부족 지역에 대한 입법·사법·행정 권한을 갖는 의회 중 하나이다.<span class="credit">आशीष भटनागर, <a href="https://commons.wikimedia.org/wiki/File:Khasi_Autonomous_Council.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **제3단락:** 구위원회 및 지역위원회는 다음 사항에 관한 법률을 제정할 수 있다: 토지의 배분, 점유 및 이용; 산림 관리(보존림 제외); 농업을 위한 수로 이용; 화전(jhum) 농업의 규율; 마을 또는 읍 위원회의 설립; 재산의 상속; 혼인과 이혼; 사회적 관습.
 - **제4단락:** 제6부칙에 따라 구성된 마을 평의회 또는 법원에 의한 사법 행정; 이러한 법원은 민사 및 형사 사안에서 관습법을 적용한다.
@@ -110,6 +116,11 @@ lastUpdated: "2026-03-17"
 
 나이지리아는 글로벌 사우스에서 가장 복잡한 법적 다원주의 체계를 운용하며, 세 가지 병행적 법 전통이 존재한다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/The_Customary_Court_building_at_Ile-Ife.jpg/1280px-The_Customary_Court_building_at_Ile-Ife.jpg" alt="나이지리아 오순주 일레이페의 관습법원 건물" loading="lazy" />
+<figcaption>일레이페의 관습법원과 같은 법원은 영국법 계통 및 이슬람법과 병존하는 나이지리아 삼원적 법체계 중 관습법 부분을 적용한다.<span class="credit">Abby's Lens, <a href="https://commons.wikimedia.org/wiki/File:The_Customary_Court_building_at_Ile-Ife.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 1. **보통법/영국법:** 계수된 영국 보통법, 형평법 원리 및 일반 적용 법률(나이지리아 입법에 의해 수정)이 헌법에 따라 설립된 기록법원을 통해 적용된다. 각 주의 고등법원이 일반적 민형사 관할권을 행사한다.
 
 2. **관습법:** 각 민족 공동체는 혼인, 상속, 토지 보유 및 추장직을 관할하는 고유한 관습법을 유지한다. 관습법원(남부 주) 및 지역법원(북부 주)이 관습법을 적용하며, 각 주의 관습법 항소법원에 상소한다(헌법 제280조). 관습법은 "혐오성 기준"의 적용을 받는다: 관습이 "자연적 정의, 형평 및 양심에 반하여서는(repugnant)" 안 된다(1914년 식민지 대법원 법령에서 유래한 기준).
@@ -135,6 +146,11 @@ lastUpdated: "2026-03-17"
 
 **Pet. 3.388 (Raposa Serra do Sol, 2009)**에서 STF는 로라이마의 Raposa Serra do Sol 원주민 영역의 연속적(인접) 확정을 지지하며 비원주민 쌀 농부의 퇴거를 명령하였다. 이 결정은 연방 정부의 환경 정책, 광물 개발 및 원주민 영역 내 전략적 방위에 대한 통제를 포함하는 19개 조건(salvaguardas)을 설정하였다. 논란의 여지가 있게, STF는 **RE 1.017.365 (2023)**에서 "시간적 기준"(marco temporal) 이론 -- 원주민 토지 주장을 1988년 10월 5일(헌법 공포일) 당시 점유하고 있던 지역으로 제한하는 이론 -- 을 기각하며, 원주민 토지권은 점유 날짜와 관계없이 존재한다고 판시하였다. 그러나 의회는 이후 Lei No. 14.701/2023을 통과시켜 시간적 기준을 입법적으로 부과하였고, 이는 입법부와 사법부의 권한 간 직접적 충돌을 초래하여 아직 해결되지 않은 상태이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Raposa_sol.JPG/1280px-Raposa_sol.JPG" alt="브라질 호라이마주 하포자 세하 두 솔 원주민 보호구역의 풍경" loading="lazy" />
+<figcaption>연방대법원(STF)은 Pet. 3.388(2009) 사건에서 호라이마주 하포자 세하 두 솔 원주민 보호구역의 연속적 경계 확정을 인정했다.<span class="credit">Roosevelt Pinheiro, <a href="https://commons.wikimedia.org/wiki/File:Raposa_sol.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/br/deed.en">CC BY 3.0 br</a></span></figcaption>
+</figure>
+
 ### 콜롬비아: 원주민 관할
 
 콜롬비아의 1991년 헌법은 원주민 법적 다원주의에 관해 라틴아메리카에서 가장 진보적이다:
@@ -159,6 +175,11 @@ lastUpdated: "2026-03-17"
 ### 인도네시아: 아닷법 전통
 
 인도네시아는 네덜란드 식민지의 아닷법(adatrecht) 연구에 뿌리를 둔 세계에서 가장 풍부한 관습법 학문 전통 중 하나를 보유한다. "아닷"이라는 용어는 아랍어 adah(관습)에서 유래하며, 인도네시아 수백 개 민족 집단의 다양한 관습법 체계를 지칭한다. Cornelis van Vollenhoven의 기념비적 저작 "Het Adatrecht van Nederlandsch-Indie"(1918-1933)는 군도 전역에서 토지 보유, 혼인, 상속 및 거버넌스에 관한 고유한 규칙을 가진 19개 아닷법 지역(adatrechtskringen)을 식별하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Rumah_Gadang.jpg/1280px-Rumah_Gadang.jpg" alt="서수마트라 판다이 시켁 마을의 전통 가옥 루마 가당" loading="lazy" />
+<figcaption>서수마트라의 루마 가당. 이곳은 인도네시아가 아다트법을 인정하는 여러 공동체 중 하나인 모계 사회 미낭카바우족의 터전이다.<span class="credit">MichaelJLowe, <a href="https://commons.wikimedia.org/wiki/File:Rumah_Gadang.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
 
 2000년 개정된 1945년 헌법은 제18B조 제2항에서 다음과 같이 규정한다:
 

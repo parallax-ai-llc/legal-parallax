@@ -4,7 +4,8 @@ name: "Homicide Law: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Criminal Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/17/Microcosm_of_London_Plate_058_-_Old_Bailey_edited.jpg"
+imageCredit: "Thomas Rowlandson and Augustus Pugin, <a href=\"https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_058_-_Old_Bailey_edited.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/History_of_criminal_law"
 lastUpdated: "2026-03-16"
@@ -44,6 +45,11 @@ The earliest known legal provisions addressing homicide appear in Sumerian and B
 - **Law 153:** If a woman causes her husband's death for the sake of another man, she shall be impaled -- reflecting both the severity of spousal homicide and the patriarchal structure of Mesopotamian society.
 
 **Hittite Laws (c. 1650-1500 BCE):** The Hittite approach to homicide was notably more compensation-oriented than the Babylonian. The Hittite Laws prescribed payment of persons (slaves) rather than death for most killings. Law 1 provided: "If anyone kills a man or a woman in a quarrel, he shall bring him [the deceased] for burial and shall give four persons, male or female, and he shall look to his house [the deceased's estate] for it." Law 3 reduced this to two persons if the victim was a slave. The Hittites also distinguished between killing in anger (热 quarrel) and premeditated killing, though both were treated with compensatory rather than capital sanctions in many cases.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="The stele of the Code of Hammurabi (c. 1754 BCE), Louvre." loading="lazy" />
+<figcaption>The stele of the Code of Hammurabi (c. 1754 BCE), Louvre.<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### Egyptian Homicide Law
 
@@ -86,6 +92,11 @@ The penalty under the Republic was interdictio aquae et ignis (banishment from f
 ### Justinian's Codification
 
 The Corpus Juris Civilis (529-534 CE) consolidated Roman homicide law. Digest 48.8 collected the principal texts on the lex Cornelia. Justinian's Novel 134 (556 CE) reinforced the distinction between intentional and accidental killing, and the Institutes (4.18.5) summarized the law of homicide for students, emphasizing that the statute covered not only those who killed but also those who carried weapons with homicidal intent.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Meister_von_San_Vitale_in_Ravenna_003.jpg/1280px-Meister_von_San_Vitale_in_Ravenna_003.jpg" alt="Emperor Justinian I and his court, mosaic in the Basilica of San Vitale, Ravenna (c. 547)." loading="lazy" />
+<figcaption>Emperor Justinian I and his court, mosaic in the Basilica of San Vitale, Ravenna (c. 547).<span class="credit">Meister von San Vitale in Ravenna, <a href="https://commons.wikimedia.org/wiki/File:Meister_von_San_Vitale_in_Ravenna_003.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## East Asian Law
 
@@ -172,6 +183,11 @@ Germanic legal systems, recorded in the barbarian law codes (leges barbarorum) o
 
 **The Peace of God and Truce of God (10th-11th centuries):** The Church sought to limit private warfare through the Peace of God movement (Synod of Charroux, 989; Synod of Le Puy, 990), which prohibited violence against clergy, merchants, women, and peasants, and the Truce of God, which prohibited fighting during holy seasons and on specified days of the week. These movements represented a critical transition from private vengeance to public criminal law.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Lex_Salica_%28MS_4404%29_01.jpg/1280px-Lex_Salica_%28MS_4404%29_01.jpg" alt="A manuscript of the Lex Salica, whose wergild tariffs set compensation for killings (Bibliothèque nationale de France)." loading="lazy" />
+<figcaption>A manuscript of the Lex Salica, whose wergild tariffs set compensation for killings (Bibliothèque nationale de France).<span class="credit">Bibliothèque nationale de France, <a href="https://commons.wikimedia.org/wiki/File:Lex_Salica_(MS_4404)_01.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Feudal and Canon Law
 
 **Canon Law and Homicide:** The medieval Church claimed jurisdiction over homicide cases involving clergy (benefit of clergy) and developed its own penitential system. The Decretum of Gratian (c. 1140) compiled patristic and conciliar authorities on homicide. Causa 23 addressed the question of whether killing in war was sinful, concluding that killing in a just war ordered by legitimate authority was permissible. The Fourth Lateran Council (1215) prohibited clergy from participating in trials by ordeal and judicial combat, accelerating the shift toward rational proof in homicide cases.
@@ -198,6 +214,11 @@ The English common law of homicide developed through a centuries-long process of
 - **Criminal homicide:** Subdivided by Bracton into voluntary (by intent or premeditation) and involuntary.
 
 Bracton introduced the concept of mens rea ("guilty mind") into English law, drawing on the Roman principle of voluntas spectatur. His maxim "actus non facit reum nisi mens sit rea" (an act does not make a person guilty unless the mind is guilty) became foundational to common law criminal doctrine.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b3/Bracton%2C_Henry_de_%E2%80%93_De_legibus_Angliae%2C_13th-century_%E2%80%93_BEIC_11560027.jpg" alt="A 13th-century manuscript of Bracton's De Legibus et Consuetudinibus Angliae." loading="lazy" />
+<figcaption>A 13th-century manuscript of Bracton's De Legibus et Consuetudinibus Angliae.<span class="credit">Bracton, Henry de, <a href="https://commons.wikimedia.org/wiki/File:Bracton,_Henry_de_%E2%80%93_De_legibus_Angliae,_13th-century_%E2%80%93_BEIC_11560027.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Development of Murder and Manslaughter
 

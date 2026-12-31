@@ -4,7 +4,8 @@ name: "テロリズム：法域横断的比較"
 date: "2024-04-15"
 nationality: "グローバル"
 occupation: ["法的分析", "刑法", "国家安全保障"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/National_September_11_Memorial,_World_Trade_Center,_Manhattan,_New_York.jpg/1280px-National_September_11_Memorial,_World_Trade_Center,_Manhattan,_New_York.jpg"
+imageCredit: "Christian David, <a href=\"https://commons.wikimedia.org/wiki/File:National_September_11_Memorial,_World_Trade_Center,_Manhattan,_New_York.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Terrorism"
 lastUpdated: "2026-03-11"
@@ -85,6 +86,11 @@ PATRIOT法にはいくつかの主要規定について日没条項が含まれ�
 - **2011年PATRIOT法日没延長法：** 移動式盗聴、業務記録、および一匹狼条項を2015年6月1日まで延長。
 - **2015年USA FREEDOM法：** いくつかのPATRIOT法条項の失効後、2015年6月2日に制定。FREEDOM法は第215条に基づくNSAの国内電話メタデータの一括収集を終了し、対象を絞った照会システムに置き換えた。同法はまた、FISA裁判所に重要な事件において独立した法的分析を提供する法廷助言人の任命を義務付け、報告における透明性の向上を義務付けた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/Bush_signs_USA_PATRIOT_Improvement_and_Reauthorization_Act.jpg" alt="2006年、愛国者法改善・再授権法に署名するジョージ・W・ブッシュ大統領" loading="lazy" />
+<figcaption>2006年3月9日、ホワイトハウスで愛国者法改善・再授権法に署名するジョージ・W・ブッシュ大統領。<span class="credit">White House photo by Kimberlee Hewitt, <a href="https://commons.wikimedia.org/wiki/File:Bush_signs_USA_PATRIOT_Improvement_and_Reauthorization_Act.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 物的支援法
 
 物的支援規定は連邦政府のテロリズムに対する主要な訴追手段を構成する：
@@ -153,11 +159,21 @@ PATRIOT法は、アメリカ自由人権協会（ACLU）、電子フロンティ
 
 ドイツの裁判所は、赤軍派の構成員および支援者、イスラム国（ISIS）帰還者、および極右テロ細胞の構成員の訴追を含む多数の重要な事件において第129a条および第129b条を適用してきた。国家社会主義地下組織（NSU）――2000年から2007年の間に10人の殺害を行ったネオナチ・テロ細胞――の裁判は、情報機関と警察の協力における重大な失敗を露呈し、連邦憲法擁護庁の改革につながった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Aerial_image_of_the_Stuttgart_prison_(view_from_the_east).jpg/1280px-Aerial_image_of_the_Stuttgart_prison_(view_from_the_east).jpg" alt="シュトゥットガルト・シュタムハイム刑務所" loading="lazy" />
+<figcaption>ドイツ赤軍(RAF)指導部の裁判が専用法廷で行われたシュトゥットガルト・シュタムハイム刑務所。<span class="credit">Carsten Steger, <a href="https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Stuttgart_prison_(view_from_the_east).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 欧州の枠組み
 
 ### テロ対策指令2017/541
 
 欧州連合のテロ対策指令（EU）2017/541（2017年3月15日の欧州議会および理事会指令）は、EUレベルでのテロ対策刑法の最も包括的な調和を示している。理事会枠組み決定2002/475/JHAに代わり、外国テロ戦闘員に関する国連安保理決議2178号（2014年）から生じる義務を組み込んでいる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Berlaymont_building_(DSCF7542-DSCF7548).jpg/1280px-Berlaymont_building_(DSCF7542-DSCF7548).jpg" alt="ブリュッセルの欧州委員会本部ベルレモン・ビル" loading="lazy" />
+<figcaption>ブリュッセルの欧州委員会本部ベルレモン・ビル<span class="credit">Trougnouf (Benoit Brummer), <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### テロリストの目的
 

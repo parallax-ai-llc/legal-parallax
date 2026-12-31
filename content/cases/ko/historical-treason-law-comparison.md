@@ -4,7 +4,8 @@ name: "반역죄와 불경죄: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사"
 occupation: ["법률사", "비교법", "헌법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Gunpowder_Plot_conspirators.jpg/1280px-Gunpowder_Plot_conspirators.jpg"
+imageCredit: "Crispijn van de Passe the Elder, <a href=\"https://commons.wikimedia.org/wiki/File:Gunpowder_Plot_conspirators.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treason"
 lastUpdated: "2026-03-16"
@@ -76,6 +77,11 @@ lastUpdated: "2026-03-16"
 - 유죄자의 자녀에 대한 제한 -- maiestas로 유죄 판결을 받은 자의 자녀는 공직에 취임하거나 상속을 받는 것이 금지됨 (테오도시우스, C. 9.14)
 
 **사후 기소:** 특이하게도 maiestas는 피고인의 사망 후에도 기소할 수 있었다. 재산은 몰수되고 고인의 기억은 단죄될 수 있었다. 이러한 특징은 maiestas를 특히 위험한 혐의로 만들었는데, 어느 때든 정치적 경쟁자에게 적용할 수 있었기 때문이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Tarragona_Museum_Bust_Tiberius.jpg/1280px-Tarragona_Museum_Bust_Tiberius.jpg" alt="반역죄(maiestas) 기소가 급증한 티베리우스 황제의 흉상(타라고나 국립고고학박물관)." loading="lazy" />
+<figcaption>반역죄(maiestas) 기소가 급증한 티베리우스 황제의 흉상(타라고나 국립고고학박물관).<span class="credit">Ad Meskens, <a href="https://commons.wikimedia.org/wiki/File:Tarragona_Museum_Bust_Tiberius.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 동아시아법
 
@@ -172,6 +178,11 @@ lastUpdated: "2026-03-16"
 7. **대법관, 재무관 또는 판사가 직무 수행 중일 때 살해하는 것.**
 
 **소역죄:** 이 법률은 또한 소역죄를 정의하였다: 자신의 주인을 살해하는 것(하인이 주인을 살해), 처가 남편을 살해하는 것, 또는 성직자가 자신의 고위 성직자를 살해하는 것. 소역죄로 유죄 판결을 받은 여성에 대한 형벌은 화형이었다(1790년 폐지).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/London%2C_Tower_of_London%2C_Traitors%27_Gate_--_2016_--_4652.jpg/1280px-London%2C_Tower_of_London%2C_Traitors%27_Gate_--_2016_--_4652.jpg" alt="반역 혐의자들이 끌려 들어간 런던탑의 반역자의 문." loading="lazy" />
+<figcaption>반역 혐의자들이 끌려 들어간 런던탑의 반역자의 문.<span class="credit">Dietmar Rabich, <a href="https://commons.wikimedia.org/wiki/File:London,_Tower_of_London,_Traitors%27_Gate_--_2016_--_4652.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 이후의 발전
 

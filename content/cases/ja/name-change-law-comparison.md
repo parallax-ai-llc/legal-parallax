@@ -4,7 +4,8 @@ name: "改名：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["民法", "家族法", "身分法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Altes_Standesamt_Schwerin_Fassade_01.jpg"
+imageCredit: "Marlenska, <a href=\"https://commons.wikimedia.org/wiki/File:Altes_Standesamt_Schwerin_Fassade_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Name_change"
 lastUpdated: "2026-03-11"
@@ -154,6 +155,11 @@ EHCRは、第8条に基づく私生活の尊重を受ける権利の構成要素
 
 **A.P., Garçon and Nicot v. France (Application No. 79885/12, Judgment of April 6, 2017)：** 裁判所は、法的性別認定（およびそれに伴う改名）の条件として不妊化を要求することは第8条に違反すると判示し、国家は法的性別移行の前提条件として不可逆的な医学的処置を課してはならないことを確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所人権ビル" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれているストラスブールの人権ビル。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### EU規則2016/1191――公文書
 
 公文書の提示に関する要件の簡素化により市民の自由移動を促進するEU規則2016/1191は、2019年2月16日から適用され、改名証明書を含む特定の公文書についてアポスティーユまたは公証の要件を撤廃している。この規則はまた、国境を越えた承認を促進するための多言語の標準書式を提供している。
@@ -161,6 +167,11 @@ EHCRは、第8条に基づく私生活の尊重を受ける権利の構成要素
 ### CJEU――Garcia Avello（Case C-148/02, 2003）
 
 EU司法裁判所は、ベルギー・スペイン二重国籍の子供に対しスペイン式の二重姓の使用を認めなかったベルギーの拒否が、国籍に基づく差別禁止に関するEC条約第18条（現TFEU第21条）に違反すると判示した。判決は、EU市民は他のEU加盟国で登録された名前の承認を受ける権利を有することを確立し、EU域内における名前の携帯性に関する重要な保護を創設した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルク・キルヒベルク地区にある欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Grunkin-Paul（Case C-353/06, 2008）
 

@@ -4,7 +4,8 @@ name: "略奪的貸付：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["消費者保護", "金融規制", "銀行法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/CFPB_Consumer_Financial_Protection_Bureau_entrance_Washington_DC_2025-02-10_11-14-45.jpg/1280px-CFPB_Consumer_Financial_Protection_Bureau_entrance_Washington_DC_2025-02-10_11-14-45.jpg"
+imageCredit: "G. Edward Johnson, <a href=\"https://commons.wikimedia.org/wiki/File:CFPB_Consumer_Financial_Protection_Bureau_entrance_Washington_DC_2025-02-10_11-14-45.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Predatory_lending"
 lastUpdated: "2026-03-11"
@@ -124,6 +125,11 @@ lastUpdated: "2026-03-11"
 
 ドイツの略奪的貸付に対するアプローチは、民法上の法理、消費者保護法令、および銀行監督の組み合わせに依拠している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="カールスルーエのドイツ連邦通常裁判所(BGH)。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所(BGH)。<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **BGB第138条第2項――暴利（Wucher）：**
 「他人の窮迫、未経験、判断力の欠如、または著しい意思の薄弱を利用して、給付行為の対価として、自己または第三者のために、給付と明らかに不均衡な財産的利益を約束させ、または付与させる法律行為は、無効である。」
 
@@ -143,6 +149,11 @@ BGB の消費者信用規定はEU指令を国内法化し、以下を提供す�
 ### BaFinの監督
 
 連邦金融監督庁（BaFin）はすべての信用機関および金融サービス提供者を監督する。ノンバンク貸付業者が銀行業務（預金の受入れまたはローンの供与）を行う場合、信用制度法（KWG）に基づく認可が必要である。これは一部の他の法域におけるより軽い登録要件とは対照的であり、規制を受けない貸付の範囲を大幅に制限している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg" alt="ドイツ連邦金融監督庁(BaFin)。" loading="lazy" />
+<figcaption>ドイツ連邦金融監督庁(BaFin)。<span class="credit">Thomas Wolf, <a href="https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### 市場構造と略奪的貸付のリスク
 
@@ -193,6 +204,11 @@ EBAの融資実行および監視に関するガイドライン（EBA/GL/2020/06
 ### ECHRの判例
 
 **Zolotas v. Greece（申立番号 66610/09、2013年）：** 裁判所は銀行ローンの複利について取り上げ、返済を事実上不可能にする利率での重利（利息に対する利息）の適用が第1議定書第1条の問題を生じさせると判示したが、事案は個別の事実に基づいて判断された。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ECHRの一般的アプローチは、国家が金利および融資慣行の規制について広い評価の余地を有するが、搾取的な融資に対する効果的な保護を規制枠組みが提供することを確保しなければならないというものである。
 

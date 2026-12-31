@@ -4,7 +4,8 @@ name: "Strafbare Bedrohungen: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Strafrecht", "Öffentliche Sicherheit", "Bedrohungsbewertung"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Photo by Mr. Kjetil Ree., <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Intimidation"
 lastUpdated: "2026-03-11"
@@ -49,6 +50,11 @@ Das Grunddelikt der Bedrohung nach Artikel 283(1) ist als ein Verbrechen klassif
 ### Gerichtliche Auslegung
 
 Der Oberste Gerichtshof Koreas (대법원) hat mehrere Schlüsselgrundsätze bei der Auslegung von Bedrohungsdelikten etabliert. In der Entscheidung des Obersten Gerichtshofs 2007Do606 (2007) entschied das Gericht, dass eine Bedrohung nicht ausdrücklich verbal sein muss, sondern durch Verhalten, Gesten oder Umstände, die ein implizites Versprechen von Schaden vermitteln, kommuniziert werden kann. Das Gericht hat auch klargestellt, dass die Bedrohung aus der Perspektive einer vernünftigen Person in der Position des Opfers beurteilt werden muss, unter Berücksichtigung der Beziehung zwischen den Parteien, des Kontexts, in dem die Mitteilung gemacht wurde, und der Spezifität des angedrohten Schadens.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Gebäude des Obersten Gerichtshofs Koreas in Seoul" loading="lazy" />
+<figcaption>In der Entscheidung 2007Do606 stellte der Oberste Gerichtshof Koreas fest, dass eine Drohung auch durch Verhalten oder Umstände vermittelt werden kann und aus Sicht eines verständigen Dritten zu beurteilen ist.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Wechselwirkung mit anderen Gesetzen
 
@@ -100,6 +106,11 @@ Die Vereinigten Staaten haben ausgefeilte Rahmen zur Bedrohungsbewertung entwick
 
 Deutschland behandelt strafbare Bedrohungen durch § 241 des Strafgesetzbuchs (Bedrohung), der durch das Gesetz zur Bekämpfung des Rechtsextremismus und der Hasskriminalität vom 30. März 2021 eine bedeutende Erweiterung erfuhr.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstagsgebäude in Berlin, Sitz des Bundestages" loading="lazy" />
+<figcaption>Der Bundestag erweiterte § 241 StGB mit dem Gesetz zur Bekämpfung des Rechtsextremismus und der Hasskriminalität vom 30. März 2021.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Vor-2021-Fassung:** § 241 kriminalisierte zuvor nur Bedrohungen mit der Begehung eines Verbrechens (schwere Straftat mit Mindeststrafe von einem Jahr Haft). Diese Beschränkung bedeutete, dass Bedrohungen mit geringfügigen Körperverletzungen, sexueller Belästigung oder Sachbeschädigung nicht erfasst wurden, sofern sie keine Bedrohungen mit schweren Straftaten darstellten.
 
 **Post-2021-Fassung:** Der reformierte § 241 erweiterte den Umfang der strafbaren Bedrohungen erheblich:
@@ -123,11 +134,21 @@ Strafbare Bedrohungen im deutschen Recht stehen in Wechselwirkung mit mehreren v
 
 Das Bundesverfassungsgericht hat die Grenze zwischen geschützter Meinungsäußerung und strafbaren Bedrohungen in mehreren Entscheidungen behandelt. In seiner wegweisenden Wunsiedel-Entscheidung (BVerfGE 124, 300, 2009) entschied das Gericht, dass der allgemeine Rahmen für die Beschränkung der Meinungsäußerung nach Artikel 5 Absatz 2 des Grundgesetzes erfordert, dass Beschränkungen einem legitimen Zweck dienen, geeignet und notwendig sind und die Verhältnismäßigkeit wahren. Angewendet auf strafbare Bedrohungen bedeutet dies, dass mehrdeutige oder hyperbolische Aussagen im Kontext des politischen Diskurses einen erhöhten Schutz erhalten, während spezifische und glaubwürdige Bedrohungen, die gegen identifizierte Personen gerichtet sind, außerhalb des verfassungsrechtlichen Schutzes fallen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Bundesverfassungsgericht in Karlsruhe" loading="lazy" />
+<figcaption>Im Wunsiedel-Beschluss (BVerfGE 124, 300, 2009) entwickelte das Bundesverfassungsgericht den Verhältnismäßigkeitsrahmen für Einschränkungen der Meinungsfreiheit nach Art. 5 Abs. 2 GG.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## EGMR & EU
 
 ### Europäischer Gerichtshof für Menschenrechte
 
 Der EGMR hat eine umfangreiche Rechtsprechung zu strafbaren Bedrohungen entwickelt, vor allem durch die Linse von Artikel 10 (Meinungsfreiheit) und Artikel 8 (Recht auf Achtung des Privatlebens).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>In Perinçek v. Switzerland (2015) benannte die Große Kammer Kriterien dafür, wann eine Äußerung gefährlich genug ist, um eine Strafsanktion nach Art. 10 zu rechtfertigen.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Perinçek/Schweiz [GK] (Beschwerdenr. 27510/08, 2015):** Während es vor allem um die Leugnung von Völkermord ging, etablierte die Analyse der Großen Kammer einen umfassenden Rahmen zur Bewertung, wann Meinungsäußerung eine ausreichende Gefahr schafft, um strafrechtliche Sanktionen zu rechtfertigen. Das Gericht identifizierte sechs Faktoren: ob die Aussagen vor einem angespannten politischen oder sozialen Hintergrund gemacht wurden, ob sie als direkter oder indirekter Aufruf zur Gewalt angesehen werden konnten, ob die Person, die die Aussagen machte, eine einflussreiche Position innehatte und ob die Aussagen weit verbreitet wurden.
 

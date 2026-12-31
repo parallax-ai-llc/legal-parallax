@@ -4,7 +4,8 @@ name: "辅助生殖技术：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["医疗卫生法", "家庭法", "生命伦理"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/93/InVitroFertilization.jpg"
+imageCredit: "US Government Owned Photo, <a href=\"https://commons.wikimedia.org/wiki/File:InVitroFertilization.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Assisted_reproductive_technology"
 lastUpdated: "2026-03-11"
@@ -116,6 +117,11 @@ PGD在德国的法律地位由联邦最高法院（Bundesgerichtshof）2010年�
 ### 欧洲人权法院
 
 欧洲人权法院根据第8条（尊重私人和家庭生活的权利）和第14条（禁止歧视）发展了关于ART的广泛判例法。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧洲人权法院的审判庭。" loading="lazy" />
+<figcaption>欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Evans v. United Kingdom（申请号6339/05，大审判庭2007年4月10日判决）：** 大审判庭裁定，英国要求双方配子提供者对胚胎的继续储存和使用保持持续同意的要求不违反第8条，在胚胎地位这一敏感伦理问题上给予国家广泛的裁量余地。申请人的前伴侣撤回了对使用其冷冻胚胎的同意，申请人不被允许使用这些胚胎进行IVF。
 

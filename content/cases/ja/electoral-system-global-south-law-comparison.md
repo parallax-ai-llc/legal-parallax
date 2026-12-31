@@ -4,7 +4,8 @@ name: "選挙制度：グローバルサウス法的比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "選挙法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Polling_Station_Indonesia_2019.jpg/1280px-Polling_Station_Indonesia_2019.jpg"
+imageCredit: "Davidelit, <a href=\"https://commons.wikimedia.org/wiki/File:Polling_Station_Indonesia_2019.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Electoral_system"
 lastUpdated: "2026-03-17"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-17"
 ### 人民代表大会選挙制度
 
 中国の選挙制度は民主集中制（民主集中制、minzhu jizhongzhi）の原則に基づいて運営されており、直接選挙は県・区（县/区）レベルおよび郷・鎮（乡/镇）レベルでのみ行われ、上位のすべての人民代表大会は次の下位レベルの人民代表大会により間接的に選出される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Great_Hall_of_the_People_Beijing_China.jpg/1280px-Great_Hall_of_the_People_Beijing_China.jpg" alt="全国人民代表大会が開かれる北京の人民大会堂。" loading="lazy" />
+<figcaption>全国人民代表大会が開かれる北京の人民大会堂。<span class="credit">Philip Nalangan, <a href="https://commons.wikimedia.org/wiki/File:Great_Hall_of_the_People_Beijing_China.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **全国人民代表大会および地方各級人民代表大会選挙法（全国人民代表大会和地方各级人民代表大会选举法、1953年初制定、現行版2020年）：**
 
@@ -98,6 +104,11 @@ EVMシステムは制御ユニット（選挙管理者のもとに設置）と�
 
 ブラジルは電子投票の世界的リーダーであり、1996年に地方選挙でurna eletronica（電子投票機、DRE――直接記録電子――方式）を導入し、2000年の選挙で全国展開した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Urna_eletr%C3%B4nica_brasileira_UE2020.jpg/1280px-Urna_eletr%C3%B4nica_brasileira_UE2020.jpg" alt="ブラジルの電子投票機(ウルナ・エレトロニカ)2020年モデル。" loading="lazy" />
+<figcaption>ブラジルの電子投票機(ウルナ・エレトロニカ)2020年モデル。<span class="credit">TSE - Tribunal Superior Eleitoral, <a href="https://commons.wikimedia.org/wiki/File:Urna_eletr%C3%B4nica_brasileira_UE2020.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Urna Eletronica：** TSEがブラジルの技術企業と提携して開発したurnaは、テンキーを備えた独立型電子機器（インターネットに接続されていない）である。有権者は候補者の番号を入力し、画面上に候補者の写真と政党を確認してから投票を確定する。投票終了時に各urnaは結果の印刷された集計（Boletim de Urna, BU）を出力し、公に掲示されるとともにTSEの集計システムに送信される。
 
 **選挙司法：** ブラジルの選挙司法は憲法上独立した司法部門（第118条-第121条）であり、TSE（7名の委員：STF判事3名、STJ判事2名、大統領が指名する弁護士2名）、27の地方選挙裁判所（TREs、各州1つ）、選挙裁判官、および選挙審判会から構成される。この統合システムは行政的機能（選挙の組織）と司法的機能（紛争の解決）の双方を行使している。
@@ -109,6 +120,11 @@ EVMシステムは制御ユニット（選挙管理者のもとに設置）と�
 ### メキシコ：INEと制度的独立性
 
 メキシコの国立選挙院（Instituto Nacional Electoral, INE、2014年にIFEから改称）は、下院が3分の2の多数決により選出する11名の市民委員が9年の交互任期で務める総評議会を有する自治的憲法機関（第41条）である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Sede_central_del_Instituto_Nacional_Electoral.jpg/1280px-Sede_central_del_Instituto_Nacional_Electoral.jpg" alt="メキシコシティのメキシコ国家選挙機関(INE)本部。" loading="lazy" />
+<figcaption>メキシコシティのメキシコ国家選挙機関(INE)本部。<span class="credit">ProtoplasmaKid, <a href="https://commons.wikimedia.org/wiki/File:Sede_central_del_Instituto_Nacional_Electoral.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **混合選挙制度：** メキシコの下院（500議席）は混合制を採用している：300名の議員が小選挙区から選出され、200名が5つの複数区地域選挙区から拘束名簿式比例代表で選出される。上院（128議席）は多数決議席、第一少数党議席、比例代表議席を組み合わせた制度を使用している。
 
@@ -124,6 +140,11 @@ EVMシステムは制御ユニット（選挙管理者のもとに設置）と�
 
 インドネシアの2024年選挙は約2億400万人の有権者が大統領、DPR（国会）580議席、DPD（地方代表評議会）136議席、および数千の州・市県議会議席に同日に紙の投票用紙と手作業集計で投票を行うものであった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/2019_Indonesian_legislative_ballot_-_size_comparison.jpg/1280px-2019_Indonesian_legislative_ballot_-_size_comparison.jpg" alt="2019年インドネシア同時選挙の投票用紙の大きさ比較。" loading="lazy" />
+<figcaption>2019年インドネシア同時選挙の投票用紙の大きさ比較。<span class="credit">Komisi Pemilihan Umum, <a href="https://commons.wikimedia.org/wiki/File:2019_Indonesian_legislative_ballot_-_size_comparison.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **非拘束名簿式比例代表制：** 拘束名簿制が有権者の主権を侵害するとしてこれを違憲と判断した憲法裁判所決定第22-24/PUU-VI/2008号に従い、インドネシアはDPRに非拘束名簿式比例代表制を採用している。有権者は政党または政党名簿上の特定の候補者のいずれかを選択できる。BPP（Bilangan Pembagi Pemilih、選挙区の有効投票総数を議席数で割った議席割当数）の100%以上の得票を得た候補者は、名簿上の順位に関係なく当選する。
 
 **大統領候補擁立のための閾値：** 2017年法律第7号第222条は、大統領候補を擁立するには、前回選挙でDPR議席の20%以上または有効投票の25%以上を保有する政党または連立が必要であると定めている。憲法裁判所は決定第53/PUU-XV/2017号において、この閾値が政治参加の憲法上の権利を侵害しないと判示し、その合憲性を支持した。
@@ -133,6 +154,11 @@ EVMシステムは制御ユニット（選挙管理者のもとに設置）と�
 ### フィリピン：自動選挙
 
 フィリピンはRA 8436号（1997年）およびRA 9369号（2007年）を通じて自動選挙に移行した。同システムは光学式マーク読取装置（OMR）技術を使用している：有権者は紙の投票用紙に楕円を塗りつぶし、票読取装置（VCM、旧称PCOS――投票所光学スキャン――マシン）に投入すると、電子的に票が読み取られ集計される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/COMELEC_Smartmatic_VCM_Demo_SM_Marikina_subo_%28Marcos_Highway%2C_Marikina%3B_04-22-2022%29.jpg/1280px-COMELEC_Smartmatic_VCM_Demo_SM_Marikina_subo_%28Marcos_Highway%2C_Marikina%3B_04-22-2022%29.jpg" alt="2022年フィリピン選挙前の選挙管理委員会(COMELEC)による開票機の実演。" loading="lazy" />
+<figcaption>2022年フィリピン選挙前の選挙管理委員会(COMELEC)による開票機の実演。<span class="credit">Patrickroque01, <a href="https://commons.wikimedia.org/wiki/File:COMELEC_Smartmatic_VCM_Demo_SM_Marikina_subo_(Marcos_Highway,_Marikina;_04-22-2022).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **COMELEC：** 選挙委員会は議長および6名の委員で構成され、司法・法曹委員会が作成する名簿から大統領により任命され、再任なしの7年任期を務める。COMLECは選挙に関するすべての法律の執行と管理、および選挙事件の裁定に関する憲法上の権限を有する（ただし、大統領、副大統領、上院議員、下院議員に関する争訟はそれぞれ大統領選挙裁判所、上院選挙裁判所、下院選挙裁判所が裁定する）。
 

@@ -4,7 +4,8 @@ name: "CO2-Bepreisungsmechanismen: Rechtsvergleichende Analyse"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Umweltrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Heinersbr%C3%BCck%2C_view_to_J%C3%A4nschwalde_Power_Station.jpg/1280px-Heinersbr%C3%BCck%2C_view_to_J%C3%A4nschwalde_Power_Station.jpg"
+imageCredit: "Dguendel, <a href=\"https://commons.wikimedia.org/wiki/File:Heinersbr%C3%BCck,_view_to_J%C3%A4nschwalde_Power_Station.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carbon_tax"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ CO2-Bepreisungsmechanismen -- die CO2-Steuern, Emissionshandelssysteme (Cap-and-
 ### Rechtsrahmen
 
 Südkorea hat als bedeutende industrialisierte Volkswirtschaft und signifikanter Emittent ein umfassendes Emissionshandelssystem als Kernstück seiner Klimapolitik entwickelt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="Gebäude der Korea Exchange in Busan" loading="lazy" />
+<figcaption>Die Emissionsberechtigungen (KAU) des K-ETS werden an der Korea Exchange (KRX) mit Sitz in Busan gehandelt.<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Rahmengesetz über Klimaneutralität und grünes Wachstum (탄소중립·녹색성장 기본법, 2022):** Diese übergreifende Gesetzgebung legt Koreas Klimaneutralitätsziel für 2050 und den national bestimmten Beitrag (NDC) für 2030 von 40% Reduktion gegenüber 2018 fest. Das Gesetz bietet die rechtliche Grundlage für klimapolitische Instrumente einschließlich des K-ETS.
 
@@ -102,6 +108,11 @@ Deutschland operiert unter einem dualen CO2-Bepreisungssystem: dem EU-EHS für S
 
 Einnahmen aus dem BEHG fließen in den Klima- und Transformationsfonds (KTF), der Folgendes finanziert:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Detlev-Rohwedder-Haus_2015.jpg/1280px-Detlev-Rohwedder-Haus_2015.jpg" alt="Detlev-Rohwedder-Haus in Berlin, Sitz des Bundesministeriums der Finanzen" loading="lazy" />
+<figcaption>Die Einnahmen aus dem BEHG fließen in den Klima- und Transformationsfonds (KTF), der vom Bundesministerium der Finanzen in Berlin verwaltet wird.<span class="credit">Perituss, <a href="https://commons.wikimedia.org/wiki/File:Detlev-Rohwedder-Haus_2015.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **Gebäudeeffizienz:** Bundesförderung für effiziente Gebäude (BEG).
 
 **Verkehrsdekarbonisierung:** Unterstützung für den Kauf von Elektrofahrzeugen (Umweltbonus, 2023 eingestellt), Ladeinfrastruktur und Bahninvestitionen.
@@ -119,6 +130,11 @@ Die doppelte Belastung durch EU-EHS-Kosten (für Anlagen) und BEHG-Kosten (für 
 ### EU-Emissionshandelssystem (EU-EHS)
 
 Das EU-EHS, eingerichtet durch die Richtlinie 2003/87/EG und mehrfach reformiert, ist der weltgrößte CO2-Markt:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission" loading="lazy" />
+<figcaption>Die Europäische Kommission in Brüssel legt die EU-weite Obergrenze fest und beaufsichtigt die Versteigerung der Zertifikate im EU-ETS.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Erfassung und Obergrenze:** Das EU-EHS erfasst etwa 10.000 Anlagen in der Stromerzeugung, der verarbeitenden Industrie und der innereuropäischen Luftfahrt in allen 27 EU-Mitgliedstaaten plus Island, Liechtenstein und Norwegen. Die Obergrenze sinkt jährlich um einen linearen Reduktionsfaktor von 4,3% (ab 2024, erhöht von 2,2%), um eine 62%-Reduktion gegenüber dem Stand von 2005 bis 2030 zu erreichen.
 
@@ -149,6 +165,11 @@ Das Fit-for-55-Paket etablierte ein neues, separates Emissionshandelssystem (EHS
 ### EGMR und Klimaverpflichtungen
 
 **KlimaSeniorinnen v. Schweiz (Beschwerde Nr. 53600/20, Große Kammer, 2024):** Das wegweisende Urteil der Großen Kammer entschied, dass die Schweiz Artikel 8 EMRK (Recht auf Achtung des Privat- und Familienlebens) verletzt hatte, indem sie keine angemessenen Maßnahmen zur Bekämpfung des Klimawandels ergriffen hatte. Das Gericht stellte fest, dass die Konvention die Staaten verpflichtet, Vorschriften und Maßnahmen zu erlassen und umzusetzen, die in der Lage sind, die Auswirkungen des Klimawandels zu mildern, was eine menschenrechtliche Grundlage für Klimahandeln bietet, die die rechtlichen Grundlagen für CO2-Bepreisungsmechanismen stärkt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Gebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Im Fall KlimaSeniorinnen gegen Schweiz (2024) entschied die Große Kammer in Straßburg, dass Artikel 8 wirksame Klimaschutzmaßnahmen verlangt.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

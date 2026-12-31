@@ -4,7 +4,8 @@ name: "大陪审团：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑事诉讼法", "宪法", "公民参与"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_%28page_1%29.jpg/1280px-Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_%28page_1%29.jpg"
+imageCredit: "National Archives and Records Administration. Office of the Federal Register, <a href=\"https://commons.wikimedia.org/wiki/File:Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_(page_1).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Grand_jury"
 lastUpdated: "2026-03-11"
@@ -62,6 +63,11 @@ lastUpdated: "2026-03-11"
 
 该委员会于2018年设立，由外部民间成员组成，审查具有重大公共利益的检察决定，提供一种类似于大陪审团民主正当性功能的公民监督形式。该委员会可以建议重新审议不起诉决定。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="主管2008年引入的国民参与审判制度的韩国大法院。" loading="lazy" />
+<figcaption>主管2008年引入的国民参与审判制度的韩国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 法律框架
@@ -92,6 +98,11 @@ lastUpdated: "2026-03-11"
 | 证据规则 | 不适用 |
 | 辩护律师 | 不得进入大陪审团审理室 |
 | 保密性 | 严格保密（Fed. R. Crim. P. 6(e)） |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Daniel_Patrick_Moynihan_United_States_Courthouse_%2855314001073%29.jpg/1280px-Daniel_Patrick_Moynihan_United_States_Courthouse_%2855314001073%29.jpg" alt="位于曼哈顿的丹尼尔·帕特里克·莫伊尼汉联邦法院大楼，纽约南区联邦大陪审团在此开会。" loading="lazy" />
+<figcaption>位于曼哈顿的丹尼尔·帕特里克·莫伊尼汉联邦法院大楼，纽约南区联邦大陪审团在此开会。<span class="credit">ajay_suresh, <a href="https://commons.wikimedia.org/wiki/File:Daniel_Patrick_Moynihan_United_States_Courthouse_(55314001073).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 权力与功能
 
@@ -142,6 +153,11 @@ lastUpdated: "2026-03-11"
 
 虽非等同于大陪审团成员，参审员（Schöffen，非职业法官）参与初级法院（Amtsgericht）和州法院（Landgericht）层面的刑事案件裁判。参审员是从社区名册中选出的公民，与职业法官共同审理案件，在罪责和量刑问题上享有完全投票权。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Landgericht_Kassel.jpg/1280px-Landgericht_Kassel.jpg" alt="卡塞尔州法院（Landgericht）。德国刑事审判庭由职业法官与陪审法官（Schöffen）组成。" loading="lazy" />
+<figcaption>卡塞尔州法院（Landgericht）。德国刑事审判庭由职业法官与陪审法官（Schöffen）组成。<span class="credit">Gerd Fahrenhorst, <a href="https://commons.wikimedia.org/wiki/File:Landgericht_Kassel.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 | 特征 | 参审员制度 |
 |---------|----------------|
 | 法院层级 | 初级法院（Schöffengericht）；州法院（Große Strafkammer） |
@@ -160,6 +176,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权公约——关于指控知情权
 
 欧洲人权公约第6条第(3)款第(a)项规定，每一被控犯罪的人均有权"以其能理解的语言被迅速详细地告知对其指控的性质和原因"。该条款规范了起诉程序，但并未规定特定的机制（大陪审团或其他）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Pelissier and Sassi v. France [GC]，申诉号25444/94，1999年3月25日判决：** 大审判庭裁定，知悉指控性质和原因的权利必须作广义解释，包括犯罪的法律定性。以与被告所被告知的指控实质不同的罪名定罪，违反第6条第(3)款第(a)项。
 

@@ -4,7 +4,8 @@ name: "플라스틱 규제: 국가 간 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["환경법", "소비자 보호", "폐기물 관리"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Plastic_Pollution_in_Ghana.jpg/1280px-Plastic_Pollution_in_Ghana.jpg"
+imageCredit: "Muntaka Chasant, <a href=\"https://commons.wikimedia.org/wiki/File:Plastic_Pollution_in_Ghana.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Plastic_pollution"
 lastUpdated: "2026-03-11"
@@ -113,6 +114,11 @@ lastUpdated: "2026-03-11"
 
 독일은 세계에서 가장 광범위한 보증금 반환 제도 중 하나를 운영한다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Bottle_reverse_vending_machines_at_the_Lidl%2C_Bunde_%282019%29.jpg/1280px-Bottle_reverse_vending_machines_at_the_Lidl%2C_Bunde_%282019%29.jpg" alt="독일 슈퍼마켓의 보증금(Pfand) 병 회수기." loading="lazy" />
+<figcaption>독일 슈퍼마켓의 보증금(Pfand) 병 회수기.<span class="credit">Donald Trung Quoc Don, <a href="https://commons.wikimedia.org/wiki/File:Bottle_reverse_vending_machines_at_the_Lidl,_Bunde_(2019).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 | 용기 유형 | 보증금 금액 |
 |-----------|-------------|
 | 일회용 PET 병 | 0.25유로 |
@@ -140,6 +146,11 @@ lastUpdated: "2026-03-11"
 ### 일회용 플라스틱 지침(2019/904)
 
 SUP 지침은 유럽 해변에서 가장 흔히 발견되는 10가지 일회용 플라스틱 품목을 다룬다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg" alt="유럽연합 집행위원회 본부인 브뤼셀의 베를레몽 빌딩." loading="lazy" />
+<figcaption>유럽연합 집행위원회 본부인 브뤼셀의 베를레몽 빌딩.<span class="credit">EmDee, <a href="https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 | 조치 | 제품 |
 |------|------|

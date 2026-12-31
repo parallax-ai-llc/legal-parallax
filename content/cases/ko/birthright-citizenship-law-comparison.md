@@ -4,7 +4,8 @@ name: "출생 시민권: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["이민법", "헌법", "국적법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/92/WongKimArk.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "Unknown photographer, <a href=\"https://commons.wikimedia.org/wiki/File:WongKimArk.gif\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jus_soli"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 국적법은 역사적으로 민족적 동질성과 혈통 기반 국가 정체성을 강조하는 것을 반영하여 배타적으로 속인주의에 기초하고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/59/Republic_of_Korea_passport_1994.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" alt="대한민국 여권" loading="lazy" />
+<figcaption>대한민국 여권. 국적법은 출생지가 아니라 부모 중 한 명이 한국인인지를 기준으로 하는 혈통주의를 따른다.<span class="credit">Ministry of Foreign Affairs (South Korea), <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_passport_1994.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **국적법 (1997):** 1948년 이전 국적법을 대체한 현행법은 1997년에 국적 전수에 있어서의 성평등을 달성하기 위해 개정되었다.
 
@@ -66,6 +72,11 @@ lastUpdated: "2026-03-11"
 
 미국은 수정헌법 제14조에 근거하여 주요 국가 중 가장 광범위한 형태의 속지주의를 시행하고 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원. 이 글에서 다루는 헌법적 한계가 이곳의 판결로 정해졌다.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **수정헌법 제14조, 제1절 (1868):** "미국에서 출생하거나 귀화한 모든 사람으로서 그 관할권에 속하는 자는 미국과 그 거주하는 주의 시민이다."
 
 **United States v. Wong Kim Ark, 169 U.S. 649 (1898):** 대법원은 중국 배제법에 따라 귀화 자격이 없는 영주 중국인 부모 사이에서 샌프란시스코에서 태어난 아동이 수정헌법 제14조에 따른 출생 시민권자임을 판시하였다. 법원은 "그 관할권에 속하는"이라는 문구를 외국 외교관의 자녀와 적대적 점령 중인 적국 군대의 자녀만을 제외하는 것으로 해석하였으며, 일반 외국 거주자의 자녀는 제외하지 않았다.
@@ -98,6 +109,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일의 순수 속인주의에서 혼합 제도로의 전환은 유럽 국적법 역사상 가장 중요한 개혁 중 하나이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bundestag_Plenarsaal_24.06.2023_1.jpg/1280px-Bundestag_Plenarsaal_24.06.2023_1.jpg" alt="독일 연방하원 본회의장" loading="lazy" />
+<figcaption>독일 연방하원 본회의장. 2000년 국적법 개정으로 조건부 출생지주의를 도입했고 2024년 복수국적을 전면 허용했다.<span class="credit">Chaddy, <a href="https://commons.wikimedia.org/wiki/File:Bundestag_Plenarsaal_24.06.2023_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **역사적 배경 -- RuStAG (1913):** 1913년의 Reichs- und Staatsangehörigkeitsgesetz는 독일 국적의 민족적 개념을 반영하여 엄격한 속인주의를 확립하였다. 이 법은 수정을 거치며 2000년 1월 1일 Staatsangehörigkeitsgesetz (StAG)로 대체될 때까지 유효하였다.
 
@@ -155,6 +171,11 @@ ECN은 21개 유럽평의회 회원국에 의해 비준되었다(특히 프랑�
 ### EU 시민권과 국적
 
 **제20조 TFEU:** "회원국의 국적을 가진 모든 사람은 연합의 시민이다. 연합 시민권은 국적 시민권에 추가적인 것이며 이를 대체하지 않는다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소. 모든 회원국에 적용되는 EU법을 해석한다.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Rottmann v. Freistaat Bayern (사건 C-135/08, CJEU, 2010년 3월 2일):** 법원은 국적법이 회원국의 권한에 속하지만, EU 시민권의 상실을 초래하는 국적 철회에 관한 회원국의 결정은 EU법에 따른 비례 원칙을 준수해야 한다고 판시하였다.
 

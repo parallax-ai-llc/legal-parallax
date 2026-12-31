@@ -4,7 +4,8 @@ name: "ICC協力：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["国際法", "刑法", "人権法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/International_Criminal_Court_building_%282019%29_in_The_Hague_01.jpg/1280px-International_Criminal_Court_building_%282019%29_in_The_Hague_01.jpg"
+imageCredit: "OSeveno, <a href=\"https://commons.wikimedia.org/wiki/File:International_Criminal_Court_building_(2019)_in_The_Hague_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/International_Criminal_Court"
 lastUpdated: "2026-03-11"
@@ -43,6 +44,11 @@ ICC犯罪法第3章が協力の枠組みを定めている。法務部長官（�
 ### 韓国のICC関与
 
 韓国はICC業務において積極的ではあるが控えめな役割を果たしてきた。韓国国民はICCの重要な職位に就いており、宋相現（송상현）裁判官は2009年から2015年までICCの裁判所長を務めた。韓国はICC予算に通常分担金を拠出し、締約国会議の手続に参加してきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Song_Sang-Hyun_-_Trento_2014_01.JPG/1280px-Song_Sang-Hyun_-_Trento_2014_01.JPG" alt="宋相現裁判官" loading="lazy" />
+<figcaption>2009年から2015年まで国際刑事裁判所（ICC）所長を務めた韓国出身の宋相現裁判官。<span class="credit">Niccolò Caranti, <a href="https://commons.wikimedia.org/wiki/File:Song_Sang-Hyun_-_Trento_2014_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 不協力に対する制裁
 
@@ -131,9 +137,19 @@ ECtHRはICC協力義務とECHRの権利との間の潜在的な抵触に取り�
 
 ICC逮捕状が2009年及び2010年に発出されたにもかかわらず、スーダンのオマル・アル＝バシル大統領が自国領土を訪問した際に複数の締約国が逮捕を行わなかったことは、ICC協力の執行上の課題を浮き彫りにした。ICC上訴裁判部は、南アフリカによるアル＝バシルの逮捕不履行（2019年5月6日判決）およびヨルダンによる逮捕不履行（2019年5月6日判決）を取り扱い、いずれもローマ規程上の義務に対する不遵守と認定した。上訴裁判部は、状況が国連安全保障理事会により付託された場合、非締約国の現職国家元首はICCの前で免除を享受しないと判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Omar_al-Bashir%2C_12th_AU_Summit%2C_090202-N-0506A-137_cropped.jpg/1280px-Omar_al-Bashir%2C_12th_AU_Summit%2C_090202-N-0506A-137_cropped.jpg" alt="2009年アフリカ連合首脳会議に出席したオマル・アル＝バシール" loading="lazy" />
+<figcaption>ICCが最初の逮捕状を発付する数週間前、2009年2月のアフリカ連合首脳会議に出席したスーダンのオマル・アル＝バシール大統領。<span class="credit">U.S. Navy photo by Mass Communication Specialist 2nd Class Jesse B. Awalt, <a href="https://commons.wikimedia.org/wiki/File:Omar_al-Bashir,_12th_AU_Summit,_090202-N-0506A-137_cropped.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 締約国会議
 
 ローマ規程の締約国会議（ASP）は毎年開催され、その作業部会および決議を通じて協力上の課題に取り組んでいる。ASPは2022年12月の第21回会合において協力に関する決議を採択し、国家の義務を再確認し不遵守に対する審査メカニズムを確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Assembly_of_States_Parties_to_the_Rome_statute_of_the_ICC.jpg/1280px-Assembly_of_States_Parties_to_the_Rome_statute_of_the_ICC.jpg" alt="会期中のローマ規程締約国会議" loading="lazy" />
+<figcaption>ICCの管理監督・立法機関である締約国会議（ASP）の会合。<span class="credit">Coalition for the ICC / Wim Van Cappellen, <a href="https://commons.wikimedia.org/wiki/File:Assembly_of_States_Parties_to_the_Rome_statute_of_the_ICC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

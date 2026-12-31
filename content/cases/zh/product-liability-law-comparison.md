@@ -4,7 +4,8 @@ name: "产品责任：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["侵权法", "消费者保护", "产品安全"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg"
+imageCredit: "Sitacuisses, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Product_liability"
 lastUpdated: "2026-03-11"
@@ -136,6 +137,11 @@ ProdSG（2011年）实施了欧盟Directive 2001/95/EC关于一般产品安全�
 
 1985年7月25日关于协调各成员国有关缺陷产品责任的法律、法规和行政规定的理事会指令85/374/EEC确立了欧盟范围内的基础产品责任框架。主要条款：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg" alt="欧盟委员会总部——布鲁塞尔贝尔莱蒙大楼。" loading="lazy" />
+<figcaption>欧盟委员会总部——布鲁塞尔贝尔莱蒙大楼。<span class="credit">EmDee, <a href="https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **严格责任（第1条）：** "生产者应对其产品缺陷造成的损害承担责任。"
 
 **缺陷定义（第6条）：** 当产品不能提供人有权期望的安全性时，该产品存在缺陷，需考虑所有情况。
@@ -152,6 +158,11 @@ ProdSG（2011年）实施了欧盟Directive 2001/95/EC关于一般产品安全�
 | Skov v. Bilka (C-402/03) | 2006 | 指令不排斥关于举证责任的国内规则 |
 | Boston Scientific (C-503/13, C-504/13) | 2015 | 属于已知缺陷率群体的产品可被归类为缺陷，无需证明个别产品缺陷 |
 | Veedfald v. Århus Amtskommune (C-203/99) | 2002 | 指令适用于在提供服务过程中使用的产品 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="位于卢森堡的欧盟法院。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 新产品责任指令(EU) 2024/2853
 

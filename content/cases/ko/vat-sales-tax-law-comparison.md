@@ -4,7 +4,8 @@ name: "부가가치세 및 판매세: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["세법", "소비자법", "통상규제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/M%C3%BCnchen_2012_%28004%29.jpg/1280px-M%C3%BCnchen_2012_%28004%29.jpg"
+imageCredit: "Soluvo, <a href=\"https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_2012_(004).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Value-added_tax"
 lastUpdated: "2026-03-11"
@@ -75,6 +76,11 @@ lastUpdated: "2026-03-11"
 
 **South Dakota v. Wayfair, Inc., 585 U.S. 162 (2018):** 대법원은 Quill Corp. v. North Dakota, 504 U.S. 298 (1992) 및 National Bellas Hess, Inc. v. Department of Revenue of Illinois, 386 U.S. 753 (1967)에서 확립된 주 판매세 징수에 대한 물리적 존재 요건을 파기했다. 법원은 사우스다코타의 경제적 연계 법률 -- 주 내에서 10만 달러 이상의 매출 또는 200건 이상의 거래를 하는 판매자에게 판매세 징수를 요구하는 법률 -- 이 통상 조항 요건을 충족한다고 판시했다. 2020년까지 판매세가 있는 모든 주가 경제적 연계 조항을 채택했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 건물" loading="lazy" />
+<figcaption>South Dakota v. Wayfair(2018)에서 물리적 존재 요건을 폐기한 미국 연방대법원.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 사용세
 
 판매세를 보완하기 위해, 모든 판매세 부과 주는 판매세 납부 없이 타주 판매자로부터 구매한 유형 동산의 사용, 보관 또는 소비에 대해 사용세를 부과한다. 사용세는 기술적으로 소비자가 납부해야 하지만, 판매자 징수 의무가 없는 경우 준수율이 매우 낮은 것으로 알려져 있으며 -- 이는 Wayfair 판결이 해결한 핵심 쟁점이었다.
@@ -119,6 +125,11 @@ EU VAT 지침은 27개 회원국 전체에 걸쳐 VAT의 포괄적인 법적 체
 
 **세율 요건:** 최소 표준세율 15퍼센트(제97조); 회원국은 특정 범주의 재화 및 용역(부속서 III)에 5퍼센트 이상의 경감세율을 최대 2개까지 적용할 수 있다. 2022년 개혁(Directive 2022/542)은 경감세율 적용 대상 재화 및 용역 목록을 크게 확대하고 특정 필수품에 대한 영세율 및 5퍼센트 미만의 "초경감" 세율 가능성을 도입했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩" loading="lazy" />
+<figcaption>EU 부가가치세 입법을 제안하고 이행을 감독하는 브뤼셀의 유럽연합 집행위원회.<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **면세:** 의무적 면세에는 금융 및 보험 서비스, 교육 서비스, 의료, 우편 서비스가 포함된다(제132조~제137조). 회원국은 국가 기준 이하의 소규모 기업에 면세를 적용할 수 있다.
 
 **One-Stop Shop(OSS):** 2021년 7월 1일부터 시행된 확대된 OSS 시스템은 EU 내에서 국경 간 B2C 공급을 하는 사업자가 단일 회원국에 등록하고 모든 EU 매출을 포괄하는 단일 VAT 신고서를 제출할 수 있도록 하여, 행정 부담을 크게 감소시켰다.
@@ -143,6 +154,11 @@ EU VAT 격차 -- 예상 VAT 수입과 실제 징수 간의 차이 -- 는 2022년
 
 - **Halifax plc (C-255/02, 2006):** 인위적 구조를 통해 얻은 VAT 이익을 회원국이 부인할 수 있도록 하는 VAT에서의 권리남용 원칙을 확립했다.
 - **Kittel and Recolta (병합 사건 C-439/04 및 C-440/04, 2006):** 과세 대상자가 거래가 VAT 사기와 관련되어 있음을 알았거나 알았어야 하는 경우 매입 VAT 공제가 거부될 수 있다고 판시했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/European_Court_of_Justice_-_Grand_courtoom_%283516682090%29.jpg/1280px-European_Court_of_Justice_-_Grand_courtoom_%283516682090%29.jpg" alt="유럽연합 사법재판소 대법정" loading="lazy" />
+<figcaption>룩셈부르크 유럽연합 사법재판소의 대법정.<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_-_Grand_courtoom_(3516682090).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

@@ -4,7 +4,8 @@ name: "Bienestar Animal en la Ganadería: Análisis Jurídico Comparado"
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Derecho Agrícola", "Bienestar Animal", "Producción Alimentaria"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Free_Range_Chickens_-_geograph.org.uk_-_395034.jpg"
+imageCredit: "Martin Addison, <a href=\"https://commons.wikimedia.org/wiki/File:Free_Range_Chickens_-_geograph.org.uk_-_395034.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Animal_welfare"
 lastUpdated: "2026-03-11"
@@ -36,11 +37,21 @@ El bienestar animal en la ganadería -- los marcos jurídicos que rigen el trato
 
 **National Pork Producers Council v. Ross (598 U.S. 356, 2023):** El Tribunal Supremo, en decisión 5-4, confirmó la Proposition 12 de California, sosteniendo que la ley no discriminaba contra el comercio interestatal y que la cláusula de comercio dormida no invalida leyes estatales simplemente porque tengan efectos significativos en los mercados interestatales.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Gestation_crates_3.jpg" alt="Jaulas de gestación para cerdas en una granja estadounidense; la Proposición 12 de California prohíbe vender carne de cerdo de estos sistemas." loading="lazy" />
+<figcaption>Jaulas de gestación para cerdas en una granja estadounidense; la Proposición 12 de California prohíbe vender carne de cerdo de estos sistemas.<span class="credit">Humane Society of the United States, <a href="https://commons.wikimedia.org/wiki/File:Gestation_crates_3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## Alemania
 
 ### Etiquetado Obligatorio de Bienestar (Tierhaltungskennzeichnung)
 
 La Ley de Etiquetado de Bienestar Animal de 2023 establece un sistema obligatorio de etiquetado de cinco niveles para productos porcinos:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Schweinehochhaus_in_Maasdorf.jpg/1280px-Schweinehochhaus_in_Maasdorf.jpg" alt="El edificio porcino de varias plantas (Schweinehochhaus) de Maasdorf (Sajonia-Anhalt), símbolo del debate alemán sobre la ganadería intensiva." loading="lazy" />
+<figcaption>El edificio porcino de varias plantas (Schweinehochhaus) de Maasdorf (Sajonia-Anhalt), símbolo del debate alemán sobre la ganadería intensiva.<span class="credit">Deutsches Tierschutzbüro, <a href="https://commons.wikimedia.org/wiki/File:Schweinehochhaus_in_Maasdorf.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 | Nivel | Etiqueta | Estándar de Alojamiento |
 |-------|---------|------------------------|
@@ -55,6 +66,11 @@ La Ley de Etiquetado de Bienestar Animal de 2023 establece un sistema obligatori
 ### Sacrificio Ritual
 
 **Centraal Israëlitisch Consistorie van België (TJUE, C-336/19, 2020):** El TJUE confirmó las prohibiciones flamenca y valona del sacrificio sin aturdimiento previo, incluyendo el sacrificio ritual, encontrando que el Reglamento 1099/2009 permite a los Estados miembros requerir aturdimiento antes del sacrificio incluso para el sacrificio religioso.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/Battery-farm.jpg" alt="Gallinas en jaulas convencionales en batería, prohibidas en la UE desde 2012 por la Directiva 1999/74/CE." loading="lazy" />
+<figcaption>Gallinas en jaulas convencionales en batería, prohibidas en la UE desde 2012 por la Directiva 1999/74/CE.<span class="credit">Maqi, <a href="https://commons.wikimedia.org/wiki/File:Battery-farm.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## Cronología
 

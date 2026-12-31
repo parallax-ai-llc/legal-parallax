@@ -4,7 +4,8 @@ name: "Autonome Waffen: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Humanitäres Völkerrecht", "Verteidigungsrecht", "Technologieregulierung"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/MQ-9_Reaper_in_flight_%282007%29.jpg/1280px-MQ-9_Reaper_in_flight_%282007%29.jpg"
+imageCredit: "U.S. Air Force photo/Staff Sgt. Brian Ferguson, <a href=\"https://commons.wikimedia.org/wiki/File:MQ-9_Reaper_in_flight_(2007).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lethal_autonomous_weapon"
 lastUpdated: "2026-03-11"
@@ -83,6 +84,11 @@ Die Kongressdebatte zu autonomen Waffen hat sich intensiviert, mit mehreren eing
 
 Deutschland behandelt autonome Waffen über seinen verfassungsrechtlichen Rahmen, Rüstungskontrollgesetzgebung und aktive Beteiligung an internationalen Verhandlungen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/47/IAI_Heron_TP_GAF_92%2B52_at_Schleswig_AB_2025.JPG" alt="Eine IAI Heron TP der Luftwaffe; der Bundestag billigte die Bewaffnung dieser Drohnen nach jahrelanger Debatte erst 2022." loading="lazy" />
+<figcaption>Eine IAI Heron TP der Luftwaffe; der Bundestag billigte die Bewaffnung dieser Drohnen nach jahrelanger Debatte erst 2022.<span class="credit">Boevaya mashina, <a href="https://commons.wikimedia.org/wiki/File:IAI_Heron_TP_GAF_92%2B52_at_Schleswig_AB_2025.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **Grundgesetz Artikel 25:** "Die allgemeinen Regeln des Völkerrechts sind Bestandteil des Bundesrechtes." Diese Bestimmung integriert das gewohnheitsrechtliche humanitäre Völkerrecht, einschließlich der Grundsätze der Unterscheidung, Verhältnismäßigkeit und Vorsicht, unmittelbar in das deutsche Verfassungsrecht und schafft eine verfassungsrechtliche Grundlage für die Sicherstellung der HVR-Konformität bei der Entwicklung und dem Einsatz von Waffen.
 
 **Grundgesetz Artikel 26(2):** "Zur Kriegführung bestimmte Waffen dürfen nur mit Genehmigung der Bundesregierung hergestellt, befördert und in Verkehr gebracht werden." Diese verfassungsrechtliche Bestimmung verlangt die Genehmigung der Regierung für jede Waffenherstellung und liefert eine rechtliche Grundlage für die Regulierung der Entwicklung autonomer Waffen.
@@ -128,11 +134,21 @@ Das Europäische Parlament hat mehrere Resolutionen verabschiedet, die internati
 
 Lanciert von den Vereinigten Staaten und den Niederlanden auf dem Responsible AI in the Military Domain Summit (REAIM) im Februar 2023, wurde die Politische Erklärung von über 50 Staaten unterstützt. Die Erklärung verpflichtet die unterstützenden Staaten zur Umsetzung von Praktiken einschließlich menschlicher Aufsicht über KI in Waffensystemen, rigoroser Tests und Bewertungen, Schulungsanforderungen und Mechanismen zur Verhinderung unbeabsichtigter Eskalation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg/1280px-Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg" alt="Der Palais des Nations in Genf, Tagungsort des UNECE-Forums WP.29 und der Verhandlungen zum VN-Waffenübereinkommen (CCW)." loading="lazy" />
+<figcaption>Der Palais des Nations in Genf, Tagungsort des UNECE-Forums WP.29 und der Verhandlungen zum VN-Waffenübereinkommen (CCW).<span class="credit">MediaSociety, <a href="https://commons.wikimedia.org/wiki/File:Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Anwendbare HVR-Prinzipien
 
 Die Debatte konzentriert sich darauf, ob autonome Waffen den fundamentalen HVR-Prinzipien entsprechen können:
 
 **Unterscheidung (Zusatzprotokoll I, Artikel 48):** Konfliktparteien müssen zwischen Zivilisten und Kombattanten unterscheiden und Angriffe nur gegen militärische Ziele richten. Ob ein KI-System Unterscheidungsbestimmungen in komplexen Umgebungen zuverlässig treffen kann, bleibt eine zentrale Frage.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Campaign_to_Stop_Killer_Robots.jpg/1280px-Campaign_to_Stop_Killer_Robots.jpg" alt="Ein Treffen der Kampagne „Stop Killer Robots“ 2013, des Bündnisses, das einen Vertrag über autonome Waffen fordert." loading="lazy" />
+<figcaption>Ein Treffen der Kampagne „Stop Killer Robots“ 2013, des Bündnisses, das einen Vertrag über autonome Waffen fordert.<span class="credit">Campaign to Stop Killer Robots, <a href="https://commons.wikimedia.org/wiki/File:Campaign_to_Stop_Killer_Robots.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Verhältnismäßigkeit (Zusatzprotokoll I, Artikel 51(5)(b)):** Angriffe, von denen anzunehmen ist, dass sie zivile Schäden verursachen, die im Verhältnis zum erwarteten konkreten und unmittelbaren militärischen Vorteil übermäßig sind, sind verboten. Verhältnismäßigkeitsbewertungen erfordern kontextbezogenes menschliches Urteil, das autonome Systeme möglicherweise nicht replizieren können.
 

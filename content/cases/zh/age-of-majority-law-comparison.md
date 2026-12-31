@@ -4,7 +4,8 @@ name: "成年年龄：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["宪法", "民权", "青少年法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Korean_ballots_box.jpg/1280px-Korean_ballots_box.jpg"
+imageCredit: "revi, <a href=\"https://commons.wikimedia.org/wiki/File:Korean_ballots_box.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/kr/deed.en\">CC BY 2.0 kr</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Age_of_majority"
 lastUpdated: "2026-03-11"
@@ -64,6 +65,11 @@ lastUpdated: "2026-03-11"
 
 美国缺乏单一、统一的成年年龄。1971年7月1日批准的宪法第二十六修正案规定不得因年龄拒绝十八岁或以上公民的投票权，有效建立了政治成年的宪法底线。但各州保留根据第十修正案保留权力为民事目的定义成年年龄的权力。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Notes_Related_to_Certification_of_the_26th_Amendment_to_the_U.S._Constitution_-_DPLA_-_14f12088e06a08180ab0a12ce01052c7_%28page_1%29.jpg/1280px-Notes_Related_to_Certification_of_the_26th_Amendment_to_the_U.S._Constitution_-_DPLA_-_14f12088e06a08180ab0a12ce01052c7_%28page_1%29.jpg" alt="美国国家档案馆关于第二十六条宪法修正案（1971年，将投票年龄降至18岁）认证的记录。" loading="lazy" />
+<figcaption>美国国家档案馆关于第二十六条宪法修正案（1971年，将投票年龄降至18岁）认证的记录。<span class="credit">Office of the President (U.S. National Archives), <a href="https://commons.wikimedia.org/wiki/File:Notes_Related_to_Certification_of_the_26th_Amendment_to_the_U.S._Constitution_-_DPLA_-_14f12088e06a08180ab0a12ce01052c7_(page_1).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **各州差异：** 大多数州将一般成年年龄设为18岁，但亚拉巴马州和内布拉斯加州设为19岁，密西西比州设为21岁。这些差异主要影响合同行为能力、以自己名义起诉的权利以及父母抚养义务的终止。
 
 ### 各领域的年龄门槛
@@ -97,6 +103,11 @@ lastUpdated: "2026-03-11"
 
 德国的成年年龄（Volljährigkeit）根据《民法典》（BGB）第2条设为18岁。该门槛由1975年1月1日生效的《成年年龄改革法》（Gesetz zur Neuregelung des Volljährigkeitsalters）从21岁降至18岁。达到成年后，个人根据BGB第104条获得完全法律行为能力（volle Geschäftsfähigkeit），有权签订合同、管理财产和采取法律行动而无需法定代理人。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="国会大厦内的德国联邦议院全体会议厅。" loading="lazy" />
+<figcaption>国会大厦内的德国联邦议院全体会议厅。<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 分级行为能力体系
 
 德国法律建立了精密的分级法律行为能力体系：
@@ -122,6 +133,11 @@ lastUpdated: "2026-03-11"
 ### 《联合国儿童权利公约》
 
 1989年11月20日联合国大会通过的UNCRC将儿童定义为"18岁以下的每一个人，除非在适用于儿童的法律下更早达到成年"（第1条）。除美国外，所有欧盟成员国和欧洲委员会成员国均已批准UNCRC。公约确立了包括儿童最佳利益原则（第3条）、被听取意见的权利（第12条）和免受经济剥削的保护（第32条）在内的权利。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 欧洲人权法院
 

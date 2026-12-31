@@ -4,7 +4,8 @@ name: "학교 징계: 다국적 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "교육법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Hallway_of_school.JPG/1280px-Hallway_of_school.JPG"
+imageCredit: "ChadPerez49, <a href=\"https://commons.wikimedia.org/wiki/File:Hallway_of_school.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/School_discipline"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 한국의 학교 징계 체계는 지난 20여 년간 상당히 발전하여, 체벌에 대한 광범위한 수용에서 포괄적 학생 인권 체계로 전환하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Seoul_Seobu_Office_of_Education.jpg/1280px-Seoul_Seobu_Office_of_Education.jpg" alt="서울 학교의 학생 생활지도 정책을 담당하는 서울특별시교육청 산하 서부교육지원청." loading="lazy" />
+<figcaption>서울 학교의 학생 생활지도 정책을 담당하는 서울특별시교육청 산하 서부교육지원청.<span class="credit">95016maphack, <a href="https://commons.wikimedia.org/wiki/File:Seoul_Seobu_Office_of_Education.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### 초·중등교육법(초·중등교육법, ESEA)
 
@@ -89,6 +95,11 @@ ESEA는 기본 체계를 제공한다:
 ### 법적 체계
 
 미국의 학교 징계는 대법원이 수립한 헌법적 체계 내에서 운영되며, 연방 법률(주로 IDEA)과 광범위한 주 교육법전으로 보완된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Mary_and_John_Tinker_show_black_armbands.jpg/1280px-Mary_and_John_Tinker_show_black_armbands.jpg" alt="Tinker v. Des Moines(1969) 사건의 발단이 된 검은 완장을 든 메리 베스 팅커와 존 팅커." loading="lazy" />
+<figcaption>Tinker v. Des Moines(1969) 사건의 발단이 된 검은 완장을 든 메리 베스 팅커와 존 팅커.<span class="credit">UPI, <a href="https://commons.wikimedia.org/wiki/File:Mary_and_John_Tinker_show_black_armbands.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 헌법적 체계
 
@@ -200,6 +211,11 @@ ESEA는 기본 체계를 제공한다:
 
 **제1의정서 제2조(교육권):**
 "누구도 교육의 권리를 부정당하지 아니한다." 이 조항은 배제적 조치(정학, 퇴학)가 비례적이고 교육권을 실질적으로 부정하지 않도록 요구함으로써 학교 징계를 제한한다. 이 권리는 절대적이지 않으며, 국가는 합리적인 징계 규칙을 포함하여 교육을 규제할 수 있지만, 대안적 교육 제공 없이 영구적으로 퇴학시키는 것은 이 조항을 위반할 것이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="유럽인권재판소 법정. Campbell and Cosans v. UK(1982) 등에서 학교 체벌 문제를 다루었다." loading="lazy" />
+<figcaption>유럽인권재판소 법정. Campbell and Cosans v. UK(1982) 등에서 학교 체벌 문제를 다루었다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **제3조(고문 및 굴욕적 대우의 금지):**
 

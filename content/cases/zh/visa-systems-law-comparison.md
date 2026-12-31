@@ -4,7 +4,8 @@ name: "签证制度：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["移民法", "国际关系", "行政法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Visa_stamps.jpg/1280px-Visa_stamps.jpg"
+imageCredit: "Ged Carroll, <a href=\"https://commons.wikimedia.org/wiki/File:Visa_stamps.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Travel_visa"
 lastUpdated: "2026-03-11"
@@ -52,6 +53,11 @@ lastUpdated: "2026-03-11"
 
 韩国电子旅行授权（K-ETA）于2021年9月1日启动，要求免签国家公民在旅行前获得电子授权。然而，该系统于2023年4月对22个国家公民暂停，随后对所有K-ETA适用国家暂停至2025年12月，作为旅游推广的一部分。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Incheon_International_Airport_Terminal_1_Departure.jpg/1280px-Incheon_International_Airport_Terminal_1_Departure.jpg" alt="仁川国际机场第一航站楼内部" loading="lazy" />
+<figcaption>仁川国际机场,使用K-ETA的免签旅客的主要入境口岸。<span class="credit">Arne Müseler, <a href="https://commons.wikimedia.org/wiki/File:Incheon_International_Airport_Terminal_1_Departure.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### 近期改革
 
 - **2023年：** 引入数字游民签证（F-1-D, 워케이션 비자），适用于收入超过最低门槛的远程工作者
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 美国的签证制度是世界上最复杂的，有80多个不同的签证类别。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg/1280px-Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg" alt="美国国务院总部哈里·S·杜鲁门大楼" loading="lazy" />
+<figcaption>美国国务院,其驻外领事机构依《移民与国籍法》签发美国签证。<span class="credit">U.S. Department of State, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building,_Washington,_D.C.,_spring_2024_-_15.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **非移民签证类别（INA § 101(a)(15)）：**
 
@@ -158,6 +169,11 @@ H-1B专业职业签证是美国移民政策中讨论最多的内容：
 - 签证费：80欧元（6-12岁儿童减至40欧元；6岁以下儿童免费）
 - 多次入境签证：偏好为常规旅客签发长期有效的MEV
 - 签证杠杆机制（2019年修正案）：可根据第三国在重新接收方面的合作情况调整签证处理条件
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Map_of_the_Schengen_Area.svg/1280px-Map_of_the_Schengen_Area.svg.png" alt="申根区地图" loading="lazy" />
+<figcaption>申根区,其成员国依《签证法典》签发统一短期签证。<span class="credit">Rob984, <a href="https://commons.wikimedia.org/wiki/File:Map_of_the_Schengen_Area.svg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **签证名单（条例 (EU) 2018/1806）：** 建立两份名单：
 - 附件I：公民需要签证的国家（需签证名单）
@@ -260,6 +276,11 @@ COVID-19疫情加速了数字游民和远程工作签证类别的采用：
 - **韩国：** 韩国移民与融合系统（KIIS）在入境口岸纳入生物识别验证；K-ETA系统为免签旅客提供预筛查
 - **美国：** 国家签证中心和领事官员利用领事综合数据库（CCD）和自动生物识别系统（IDENT/HART）进行欺诈检测
 - **文件欺诈趋势：** AI生成的支持文件（银行对账单、雇佣证明信）对所有领事服务构成新挑战；欧盟的反欺诈网络（FADO）协调成员国之间的文件认证
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Passport_stamps.jpg" alt="护照上的出入境印章" loading="lazy" />
+<figcaption>护照上的出入境印章,欧盟出入境系统(EES)以电子记录取而代之。<span class="credit">Jesse Edwards, <a href="https://commons.wikimedia.org/wiki/File:Passport_stamps.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 时间线
 

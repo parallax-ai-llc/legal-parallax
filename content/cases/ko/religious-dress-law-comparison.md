@@ -4,7 +4,8 @@ name: "종교적 복장 규제: 다관할권 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["종교법", "인권", "차별금지"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg"
+imageCredit: "Asmodea Oaktree, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Religious_clothing"
 lastUpdated: "2026-03-11"
@@ -90,6 +91,11 @@ lastUpdated: "2026-03-11"
 | Groff v. DeJoy | 2023 | 종교적 편의에 대한 과도한 곤란 기준 상향 |
 | Holt v. Hobbs | 2015 | RLUIPA에 따라 교도소가 무슬림 수감자의 짧은 수염 허용해야 함 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="EEOC 대 애버크롬비 앤 피치 사건(2015)을 판결한 미국 연방대법원." loading="lazy" />
+<figcaption>EEOC 대 애버크롬비 앤 피치 사건(2015)을 판결한 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -101,6 +107,11 @@ lastUpdated: "2026-03-11"
 ### 제1차 히잡 결정 -- BVerfGE 108, 282 (2003, Ludin)
 
 독일계 아프간인 교사 페레슈타 루딘은 이슬람 히잡을 착용하였다는 이유로 바덴-뷔르템베르크 공무원 임용이 거부되었다. 연방헌법재판소는 5대3으로, 제한에 대한 법적 근거가 없었으므로 거부가 GG 제4조에 따른 그녀의 권리를 침해하였다고 판시하였다. 법원은 공립학교 교사의 종교적 복장을 제한하려면 구체적인 입법적 근거(Gesetzesvorbehalt)가 필요하며, 행정 명령만으로는 부과할 수 없다고 판시하였다. 그러나 법원은 주 의회가 그러한 제한을 입법화할 가능성은 열어두었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Bundesarchiv_B_145_Bild-F083314-0010%2C_Karlsruhe%2C_Bundesverfassungsgericht%2C_II._Senat.jpg" alt="첫 번째 히잡 결정을 내린 연방헌법재판소 제2재판부." loading="lazy" />
+<figcaption>첫 번째 히잡 결정을 내린 연방헌법재판소 제2재판부.<span class="credit">Bundesarchiv, B 145 Bild-F083314-0010 / Lothar Schaack, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F083314-0010,_Karlsruhe,_Bundesverfassungsgericht,_II._Senat.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 ### 주별 히잡 법률
 
@@ -130,11 +141,21 @@ lastUpdated: "2026-03-11"
 
 **BAG, 2020년 8월 27일 결정(8 AZR 62/19):** CJEU의 Achbita 및 WABE 결정(아래 참조)에 따라, 연방노동법원은 눈에 띄는 종교적 상징 착용을 금지하는 민간 고용주의 복장 규정이 고용주가 정치적, 철학적 및 종교적 중립 정책을 추구하고 그 정책이 일관되게 적용되는 경우 진정한 직업적 요건으로 정당화될 수 있다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Bundesarbeitsgericht_DSC_3338_b.jpg/1280px-Bundesarbeitsgericht_DSC_3338_b.jpg" alt="에르푸르트의 연방노동법원(Bundesarbeitsgericht)." loading="lazy" />
+<figcaption>에르푸르트의 연방노동법원(Bundesarbeitsgericht).<span class="credit">Alupus, <a href="https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht_DSC_3338_b.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU
 
 ### ECHR 판례
 
 유럽인권재판소는 일반적으로 국가에 넓은 재량의 여지를 부여하면서 수많은 사건에서 종교적 복장을 다루어 왔다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="유럽인권재판소 대재판부 법정." loading="lazy" />
+<figcaption>유럽인권재판소 대재판부 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Dahlab v. Switzerland (Application No. 42393/98, 허용 결정, 2001년 2월 15일):** 법원은 이슬람 히잡을 착용하고 수업하는 것이 금지된 스위스 초등학교 교사의 불만을 각하하였다. 법원은 스위스의 제한이 타인의 권리와 공공질서 보호라는 정당한 목적을 추구하였다고 판시하면서, 어린 아이들을 가르치는 교사가 착용하는 히잡의 잠재적 "전도 효과"를 언급하였다.
 
@@ -151,6 +172,11 @@ lastUpdated: "2026-03-11"
 ### CJEU -- 직장에서의 종교적 복장
 
 **Case C-157/15, Achbita v. G4S (CJEU, 대재판부, 2017년 3월 14일):** CJEU는 정치적, 철학적 또는 종교적 표시의 가시적 착용을 금지하는 민간 고용주의 내부 규칙이 지침 2000/78/EC에 따른 직접 차별에 해당하지 않는다고 판시하였다. 그러나 그러한 규칙은 특정 종교의 사람들을 특별히 불리하게 놓는 경우 간접 차별을 구성할 수 있으며, 이는 정당한 목적(중립성 추구)에 의해 객관적으로 정당화되어야 하고 비례적 수단을 통해 추구되어야 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Sign_in_front_of_the_CJEU_complex_March_2023.png" alt="룩셈부르크의 유럽연합 사법재판소." loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소.<span class="credit">Luxofluxo, <a href="https://commons.wikimedia.org/wiki/File:Sign_in_front_of_the_CJEU_complex_March_2023.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **병합 사건 C-804/18 및 C-341/19, IX v. WABE 및 MH Müller Handel (CJEU, 대재판부, 2021년 7월 15일):** CJEU는 Achbita 체계를 정교하게 하여 다음과 같이 판시하였다: (1) 눈에 띄는 대형 표시에 대한 고용주의 금지는 정당화되어야 하는 간접 차별을 구성할 수 있다; (2) 고용주는 고객 기대 또는 부정적 결과를 참조하여 확립된 진정한 필요를 입증해야 한다; (3) 눈에 띄는 대형 정치적, 철학적 또는 종교적 신념의 표시로 제한된 금지는 정당화될 수 있다; 그러나 (4) 종교의 자유를 보호하는 국내 헌법 규정이 비례성 분석에서 고려될 수 있다.
 

@@ -4,7 +4,8 @@ name: "禁令救济：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "民事救济"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Injunction"
 lastUpdated: "2026-03-16"
@@ -148,6 +149,11 @@ Winter案否定了第九巡回法院此前的"滑动比例"方法，该方法允
 
 **第940条——规范性禁令（Regelungsverfügung）：**当有争议法律关系的临时规范对于防止实质性损害或紧迫危险是必要的时适用。这是更重要的形式，因为它可以命令积极行为。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Landgericht_und_Amtsgericht_in_Duesseldorf-Oberbilk%2C_von_Westen.jpg/1280px-Landgericht_und_Amtsgericht_in_Duesseldorf-Oberbilk%2C_von_Westen.jpg" alt="杜塞尔多夫地区法院与初级法院大楼" loading="lazy" />
+<figcaption>杜塞尔多夫地区法院（Landgericht），德国专利和不正当竞争临时禁令案件最集中的法院之一。<span class="credit">Wiegels, <a href="https://commons.wikimedia.org/wiki/File:Landgericht_und_Amtsgericht_in_Duesseldorf-Oberbilk,_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 临时禁令的要件
 
 申请人须证明：
@@ -182,6 +188,11 @@ Winter案否定了第九巡回法院此前的"滑动比例"方法，该方法允
 | 联邦宪法法院 | 1 BvR 569/05 (2007) | 获得有效临时保护的宪法权利 |
 | 联邦劳动法院 | NZA 2012, 1440 | 不当解雇中的继续雇用禁令 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG" alt="卡尔斯鲁厄的德国联邦宪法法院" loading="lazy" />
+<figcaption>承认获得有效临时法律保护之宪法权利的联邦宪法法院。<span class="credit">Guido Radig at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR与欧盟
 
 ### ECHR临时措施（第39条规则）
@@ -189,6 +200,11 @@ Winter案否定了第九巡回法院此前的"滑动比例"方法，该方法允
 欧洲人权法院《法院规则》第39条规定了在公约权利面临不可弥补损害的紧迫风险时的临时措施：
 
 **Mamatkulov and Askarov v. Turkey [GC]，申诉号46827/99和46951/99，2005年2月4日判决：**大审判庭裁定第39条规则下的临时措施对缔约国具有法律约束力。不遵守构成违反第34条（个人申诉权）。这是对此前Cruz Varas v. Sweden（1991年）中将临时措施视为不具约束力的立场的里程碑式转变。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Courtroom_European_Court_of_Human_Rights_04.JPG/1280px-Courtroom_European_Court_of_Human_Rights_04.JPG" alt="欧洲人权法院法庭" loading="lazy" />
+<figcaption>在Mamatkulov和Askarov诉土耳其案（2005年）中裁定规则第39条临时措施具有法律约束力的欧洲人权法院。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_04.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Savriddin Dzhurayev v. Russia，申诉号71386/10，2013年4月25日判决：**法院裁定违反第39条规则命令进行的非常规引渡违反了第34条，构成特别严重的违反。
 
@@ -207,6 +223,11 @@ Winter案否定了第九巡回法院此前的"滑动比例"方法，该方法允
 3. **利益衡量：**法院权衡各方竞争利益，包括公共利益。
 
 **Commission v. Atlantic Container Line (C-149/95 P(R))：**法院院长确认三项条件为累积性要求，紧迫性要求损害须为紧迫的且其发生须具有足够程度的可预见性。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg" alt="卢森堡的欧盟法院" loading="lazy" />
+<figcaption>依据《欧盟运作条约》第279条下令采取临时措施的欧盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧盟法下的反诉讼禁令
 

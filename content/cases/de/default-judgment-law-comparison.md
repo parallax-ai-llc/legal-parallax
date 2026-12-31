@@ -4,7 +4,8 @@ name: "Versäumnisurteil: Rechtsvergleich"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Zivilverfahren"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Legal_Gavel_%2827571702173%29.jpg/1280px-Legal_Gavel_%2827571702173%29.jpg"
+imageCredit: "Blogtrepreneur, <a href=\"https://commons.wikimedia.org/wiki/File:Legal_Gavel_(27571702173).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Default_judgment"
 lastUpdated: "2026-03-16"
@@ -56,6 +57,11 @@ Ein gültiges Versäumnisurteil in Korea erfordert den Nachweis ordnungsgemäße
 
 Der koreanische Oberste Gerichtshof hat eine bedeutende Rechtsprechung zu Versäumnisurteilen entwickelt. In Entscheidung 2008Da45828 (2009) entschied das Gericht, dass ein nach mangelhafter öffentlicher Zustellung ergangenes Versäumnisurteil, bei dem der Kläger die tatsächliche Adresse des Beklagten kannte, im Wiederaufnahmeverfahren als Verletzung des Rechts des Beklagten auf Gehör aufgehoben werden könne. In Entscheidung 2015Da238185 (2016) betonte das Gericht, dass das Gericht selbst in Versäumnissituationen unabhängig prüfen muss, ob der Anspruch des Klägers rechtlich begründet ist, und keine Urteile auf rechtlich mangelhafte Ansprüche stützen darf, nur weil der Beklagte nicht erschienen ist.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Der Oberste Gerichtshof Südkoreas in Seocho-gu, Seoul" loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Südkoreas in Seocho-gu, Seoul<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Verfassungsrechtlicher Schutz
 
 Das Verfassungsgericht Koreas hat entschieden, dass das in Artikel 27 Abs. 1 der Verfassung garantierte Recht auf ein Verfahren das Recht auf angemessene Benachrichtigung und Gelegenheit zur Anhörung umfasst. In Entscheidung 2010Hun-Ma610 (2012) prüfte das Gericht, ob die Bestimmungen zur öffentlichen Zustellung die verfassungsmäßigen Rechte der Beklagten angemessen schützten, und entschied, dass die Bestimmungen verfassungsgemäß sind, aber eng ausgelegt und nur als letztes Mittel nach echten Bemühungen, den Beklagten zu lokalisieren, angewandt werden müssen.
@@ -77,6 +83,11 @@ Das Versäumnisurteil in den Vereinigten Staaten ist in Bundesgerichten durch Fe
 **Mullane v. Central Hanover Bank & Trust Co., 339 U.S. 306 (1950):** Die grundlegende Entscheidung des Supreme Court, die feststellt, dass das Due-Process-Erfordernis eine Benachrichtigung verlangt, die "reasonably calculated, under all the circumstances, to apprise interested parties of the pendency of the action and afford them an opportunity to present their objections" ist. Dieser Standard gilt für alle Versäumnisurteile und verlangt tatsächliche Bemühungen zur Benachrichtigung, bevor auf konstruktive Zustellungsmethoden zurückgegriffen wird.
 
 **Jones v. Flowers, 547 U.S. 220 (2006):** Das Gericht entschied, dass, wenn die Regierung erfährt, dass ihr Versuch der Benachrichtigung gescheitert ist (z. B. wenn ein Einschreiben unzugestellt zurückkommt), das Due-Process-Erfordernis zusätzliche zumutbare Schritte verlangt, um eine tatsächliche Benachrichtigung zu versuchen, bevor Maßnahmen ergriffen werden, die die Rechte des Eigentümers berühren.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Interior_of_the_Supreme_Court_Building_during_a_session%2C_June_7%2C_1937.jpg/1280px-Interior_of_the_Supreme_Court_Building_during_a_session%2C_June_7%2C_1937.jpg" alt="Eine Sitzung des U.S. Supreme Court im Jahr 1937; seine Due-Process-Rechtsprechung wie Mullane (1950) verlangt eine Benachrichtigung, die den Beklagten „vernünftigerweise“ erreicht" loading="lazy" />
+<figcaption>Eine Sitzung des U.S. Supreme Court im Jahr 1937; seine Due-Process-Rechtsprechung wie Mullane (1950) verlangt eine Benachrichtigung, die den Beklagten „vernünftigerweise“ erreicht<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Interior_of_the_Supreme_Court_Building_during_a_session,_June_7,_1937.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Zustellung
 
@@ -111,6 +122,11 @@ Das deutsche Zivilverfahrensrecht behandelt das Versäumnis durch das Versäumni
 **Gegen den Kläger (§ 330 ZPO):** Ist der Kläger säumig, kann der Beklagte die Klageabweisung beantragen. Das Gericht erlässt kein Urteil zugunsten des Beklagten über eine Widerklage, sondern weist lediglich die Klage des Klägers ab.
 
 **Zweites Versäumnisurteil (§ 345 ZPO):** Wenn eine Partei nach der Aufhebung des ersten Versäumnisurteils durch Einspruch ein zweites Mal säumig ist, kann das Gericht ein zweites Versäumnisurteil erlassen, das nicht mehr mit dem Einspruch angefochten werden kann, jedoch durch Berufung anfechtbar bleibt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Amtsgericht_V%C3%B6lklingen_01.jpg/1280px-Amtsgericht_V%C3%B6lklingen_01.jpg" alt="Ein Amtsgericht; erscheint eine Partei nicht, kann ein Versäumnisurteil ergehen" loading="lazy" />
+<figcaption>Ein Amtsgericht; erscheint eine Partei nicht, kann ein Versäumnisurteil ergehen<span class="credit">Flocci Nivis, <a href="https://commons.wikimedia.org/wiki/File:Amtsgericht_V%C3%B6lklingen_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Zustellungsanforderungen (§§ 166-213 ZPO)
 
@@ -151,6 +167,11 @@ Der Europäische Gerichtshof für Menschenrechte hat Versäumnisurteilsverfahren
 **Miragall Escolano und andere v. Spanien (Beschwerde Nr. 38366/97, 2000):** Der Gerichtshof entschied, dass das Recht auf Zugang zu einem Gericht nach Artikel 6 Abs. 1 nicht absolut ist, aber in seinem Wesensgehalt nicht beeinträchtigt werden darf. Strenge Verfahrensfristen, die zu einem Versäumnisurteil führen, müssen einem legitimen Ziel dienen und verhältnismäßig sein.
 
 **Perez de Rada Cavanilles v. Spanien (Beschwerde Nr. 28090/95, 1998):** Der Gerichtshof stellte eine Verletzung von Artikel 6 Abs. 1 fest, als die Berufung des Beschwerdeführers gegen ein Versäumnisurteil aus formalen Gründen ohne Prüfung der Sache abgewiesen wurde, und entschied, dass eine übermäßig formalistische Auslegung von Verfahrensregeln das Recht auf Zugang zu einem Gericht verletzen kann.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Der Menschenrechtspalast des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Der Menschenrechtspalast des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Recht auf rechtliches Gehör
 

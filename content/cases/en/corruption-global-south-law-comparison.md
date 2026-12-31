@@ -4,7 +4,8 @@ name: "Anti-Corruption Law: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Anti-Corruption"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Central_Commission_for_Discipline_Inspection_%2820230415142907%29.jpg/1280px-Central_Commission_for_Discipline_Inspection_%2820230415142907%29.jpg"
+imageCredit: "N509FZ, <a href=\"https://commons.wikimedia.org/wiki/File:Central_Commission_for_Discipline_Inspection_(20230415142907).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Political_corruption"
 lastUpdated: "2026-03-17"
@@ -86,6 +87,11 @@ The Supreme Court of Nigeria in Attorney General of Ondo State v. Attorney Gener
 
 South Africa's anti-corruption landscape is defined by the "state capture" phenomenon -- the systematic diversion of state resources and subversion of state institutions by private interests aligned with political power. The Judicial Commission of Inquiry into Allegations of State Capture (Zondo Commission), established by Presidential Proclamation in January 2018 and chaired by then-Deputy Chief Justice Raymond Zondo, heard testimony over four years and produced a six-part report (2022) documenting the Gupta family's capture of state-owned enterprises including Eskom, Transnet, and Denel, with the complicity of former President Jacob Zuma and senior officials.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Zondo_Commission_2019.png/1280px-Zondo_Commission_2019.png" alt="Deputy Chief Justice Raymond Zondo presiding over the State Capture Commission in 2019" loading="lazy" />
+<figcaption>Then-Deputy Chief Justice Raymond Zondo chaired the Judicial Commission of Inquiry into Allegations of State Capture, which reported in six parts in 2022.<span class="credit">eNCA (eNews Channel Africa), <a href="https://commons.wikimedia.org/wiki/File:Zondo_Commission_2019.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 The Prevention and Combating of Corrupt Activities Act 12 of 2004 (PRECCA) criminalizes corruption in both the public and private sectors, with a maximum penalty of life imprisonment. Section 34 imposes a duty on persons in positions of authority to report corruption exceeding R100,000 to SAPS. The Directorate for Priority Crime Investigation (DPCI, "Hawks"), established under the South African Police Service Amendment Act 57 of 2008 following the disbandment of the Scorpions, investigates serious corruption. The Constitutional Court in Glenister v. President of the Republic of South Africa 2011 (3) SA 347 (CC) held that the Constitution requires an independent anti-corruption unit with adequate structural and operational independence.
 
 The Public Protector, established under Section 182 of the Constitution, gained prominence under Advocate Thuli Madonsela, whose "State of Capture" report (2016) triggered the Zondo Commission. However, Madonsela's successor, Busisiwe Mkhwebane, was impeached by the National Assembly in September 2023 for misconduct and incompetence.
@@ -95,6 +101,11 @@ The Public Protector, established under Section 182 of the Constitution, gained 
 ### Brazil: Lava Jato and Its Legacy
 
 Operation Lava Jato (Car Wash), launched in March 2014 from the 13th Federal Criminal Court in Curitiba under Judge Sergio Moro, became the largest anti-corruption investigation in Latin American history. Using colaboracao premiada (rewarded collaboration) plea agreements authorized by the Anti-Organized Crime Law (Law 12.850/2013), prosecutors secured testimony from over 170 cooperating defendants, uncovering a multi-billion dollar bribery scheme involving Petrobras, construction conglomerates (Odebrecht, now Novonesis; Andrade Gutierrez; Camargo Correa), and hundreds of politicians across multiple parties.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/PF_na_Odebrecht%2C_14%C2%AA_fase_da_Lava_Jato.jpg/1280px-PF_na_Odebrecht%2C_14%C2%AA_fase_da_Lava_Jato.jpg" alt="Federal Police officers at Odebrecht headquarters during a Lava Jato raid in 2015" loading="lazy" />
+<figcaption>Federal Police execute search warrants at Odebrecht's headquarters in June 2015, in the 14th phase of Operation Lava Jato.<span class="credit">Tânia Rêgo, <a href="https://commons.wikimedia.org/wiki/File:PF_na_Odebrecht,_14%C2%AA_fase_da_Lava_Jato.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/br/deed.en">CC BY 3.0 br</a></span></figcaption>
+</figure>
 
 The operation resulted in the conviction and imprisonment of former President Luiz Inacio Lula da Silva (convicted in 2017, imprisoned April 2018 - November 2019), though the STF subsequently annulled his convictions in March 2021 on jurisdictional grounds (HC 193.726) and declared Judge Moro biased (habeas corpus 164.493) based on leaked Telegram messages published by The Intercept Brazil in 2019 (the "Vaza Jato" leaks). These messages revealed extensive coordination between Judge Moro and lead prosecutor Deltan Dallagnol, violating the accusatorial system's separation of functions. Moro subsequently served as Minister of Justice under President Bolsonaro (2019-2020) and was elected Senator for Parana in 2022.
 
@@ -111,6 +122,11 @@ However, the SNA has been progressively undermined. The Specialized Anti-Corrupt
 ### Indonesia: KPK Rise and Decline
 
 The Komisi Pemberantasan Korupsi (KPK), established by Law No. 30 of 2002, was designed as an independent, powerful anti-corruption commission with authority to wiretap, conduct sting operations (operasi tangkap tangan, OTT), and prosecute without police or prosecutorial intermediation. The KPK achieved a remarkable 100% conviction rate in its first decade, prosecuting ministers, governors, judges, legislators, and police generals. High-profile cases include the conviction of former Democratic Party chairman Anas Urbaningrum (2014), former House Speaker Setya Novanto (2018), and former Social Affairs Minister Juliari Batubara (2021, for COVID-19 social aid corruption).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Komisi_Pemberantasan_Korupsi_-_panoramio.jpg/1280px-Komisi_Pemberantasan_Korupsi_-_panoramio.jpg" alt="Komisi Pemberantasan Korupsi (KPK) building in Jakarta" loading="lazy" />
+<figcaption>The KPK, created by Law No. 30 of 2002, prosecuted ministers, governors and judges and achieved a near-perfect conviction rate in its first decade.<span class="credit">musnahterinjak, <a href="https://commons.wikimedia.org/wiki/File:Komisi_Pemberantasan_Korupsi_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 However, Law No. 19 of 2019 (the KPK Amendment Law) significantly weakened the institution by: converting KPK investigators and prosecutors to civil servants (subject to government control), establishing a Supervisory Board (Dewan Pengawas) with authority to approve wiretaps (previously requiring only internal approval), restricting wiretap duration, and removing the KPK's authority to issue travel bans independently. The Constitutional Court in Decision No. 70/PUU-XVII/2019 upheld the constitutionality of the amendments. A subsequent "civics test" (tes wawasan kebangsaan) resulted in the dismissal of 75 KPK employees in 2021, including prominent investigators, widely viewed as a purge.
 

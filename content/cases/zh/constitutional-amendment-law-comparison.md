@@ -4,7 +4,8 @@ name: "宪法修正程序：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["宪法学", "政治学", "民主治理"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/ArchivesRotunda.jpg"
+imageCredit: "Kelvin Kay, <a href=\"https://commons.wikimedia.org/wiki/File:ArchivesRotunda.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Constitutional_amendment"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ lastUpdated: "2026-03-11"
 
 自1987年以来，多项修正提案被讨论但均未成功。主要提案包括：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg" alt="首尔汝矣岛的国会议事堂" loading="lazy" />
+<figcaption>修改1987年宪法须经国会三分之二多数通过并经全民公决；1987年以来尚无修宪提案获得成功。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 - **四年可连任总统制：** 多项提案建议以可连任一次的四年任期取代单届五年任期，参照美国制度。
 - **地方分权：** 提案将更大的地方自治和财政联邦主义写入宪法。
 - **基本权利扩展：** 提案增加清洁环境权、信息隐私权和性别平等权。
@@ -93,6 +99,11 @@ lastUpdated: "2026-03-11"
 
 1972年提出的《平等权利修正案》（ERA）设定了七年批准期限，后延长至1982年，展示了修宪程序的复杂性。原期限后又有三个州批准（内华达州2017年、伊利诺伊州2018年、弗吉尼亚州2020年），可能达到四分之三门槛。然而，国家档案馆馆长未予认证，Equal Rights Amendment v. Archivist of the United States案（哥伦比亚特区巡回法院，2023年）审理了过期期限是否使后续批准无效的问题。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/ERA_Rally%2C_Illinois_Capitol%2C_June_6%2C_1982.jpg/1280px-ERA_Rally%2C_Illinois_Capitol%2C_June_6%2C_1982.jpg" alt="1982年伊利诺伊州议会大厦前支持平等权利修正案集会的人群" loading="lazy" />
+<figcaption>1982年6月6日在伊利诺伊州议会大厦举行的平等权利修正案支持集会，距延长后的批准期限仅数周；伊利诺伊州直到2018年才批准该修正案。<span class="credit">Downtowngal, <a href="https://commons.wikimedia.org/wiki/File:ERA_Rally,_Illinois_Capitol,_June_6,_1982.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 第五条制宪会议
 
 尽管从未召开过，第五条制宪会议机制引发了大量法学研究和政治活动。截至2026年，若干制宪会议运动仍在进行中，包括要求平衡预算修正案和任期限制。关于第五条制宪会议的范围——是否可以限定在单一议题上，还是会成为拥有全权的"失控会议"——存在法律上的不确定性。
@@ -102,6 +113,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 《基本法》第79条规定了宪法修正：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Bundesrat_Plenarsaal_1.jpg/1280px-Bundesrat_Plenarsaal_1.jpg" alt="柏林德国联邦参议院全体会议厅" loading="lazy" />
+<figcaption>根据《基本法》第79条第2款，修宪须在联邦议院和联邦参议院均获得三分之二多数。<span class="credit">Photo: Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Bundesrat_Plenarsaal_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **第79条第1款：** 《基本法》只能通过明确修改或补充其文本的法律予以修正。在涉及国际条约的事项中，表示同意的法律可以说明《基本法》的条款未被修改。
 
@@ -129,6 +145,11 @@ lastUpdated: "2026-03-11"
 ### 对修正案的司法审查
 
 联邦宪法法院（Bundesverfassungsgericht）依据第79条第3款对宪法修正行使审查权。在西南州案（BVerfGE 1, 14, 1951）中，法院确立了宪法规范如违反第79条第3款所保护的基本原则，则可被认定为违宪。在里斯本条约裁决（BVerfGE 123, 267, 2009）中，法院审查了欧盟《里斯本条约》是否与永恒条款所保护的宪法认同相容。2024年在宪法中保护联邦宪法法院结构的修正本身部分出于对民主倒退的担忧，借鉴了波兰和匈牙利的经验。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="卡尔斯鲁厄的德国联邦宪法法院大楼" loading="lazy" />
+<figcaption>自西南国案（1951年）以来，联邦宪法法院一直依据第79条第3款的永久条款审查宪法修正案。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 欧洲人权法院与欧盟
 

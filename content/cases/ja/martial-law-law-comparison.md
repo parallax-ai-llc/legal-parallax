@@ -4,7 +4,8 @@ name: "戒厳令：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["軍事法", "憲法", "緊急権限"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Seoul-National.Assembly-01.jpg/960px-Seoul-National.Assembly-01.jpg"
+imageCredit: "frakorea, <a href=\"https://commons.wikimedia.org/wiki/File:Seoul-National.Assembly-01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Martial_law"
 lastUpdated: "2026-03-11"
@@ -51,6 +52,11 @@ lastUpdated: "2026-03-11"
 
 1980年5月17日、全斗煥将軍による全国的な非常戒厳の宣布は、1980年5月18日から27日の光州民主化運動（광주민주화운동）に直接つながった。民主化デモを鎮圧するために展開された軍の特殊部隊は、公式に認められた163名の市民を殺害した（推定では600名以上とされる）。光州虐殺は韓国の民主化運動を決定づける出来事となった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/May_18th_Memorial_Monument.jpg" alt="光州の5・18民主化運動記念塔" loading="lazy" />
+<figcaption>光州の5・18民主化運動記念塔<span class="credit">Salamander724, <a href="https://commons.wikimedia.org/wiki/File:May_18th_Memorial_Monument.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 1996年、元大統領の全斗煥と盧泰愚は、クーデターと虐殺における役割により、5・18民主化運動等に関する特別法（5·18민주화운동 등에 관한 특별법）に基づき有罪判決を受けた。全斗煥は死刑（後に無期懲役に減刑）、盧泰愚は懲役22年6か月の判決を受けた。
 
 ### 2024年12月の戒厳令宣布
@@ -79,6 +85,11 @@ lastUpdated: "2026-03-11"
 - 憲法は「戦時と平時において等しく」適用され、「すべての階級の人々を、あらゆる時に、あらゆる状況において」保護する
 - 軍事法廷は、文民裁判所が運営されている地域の民間人に対して管轄権を有しない
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Lambdin_P._Milligan_-_Men_arraigned_at_Indianapolis_for_treason_-_DPLA_-_e902b917c1e1fb2921a3c2bd597cebe8_%28cropped%29.jpg/960px-Lambdin_P._Milligan_-_Men_arraigned_at_Indianapolis_for_treason_-_DPLA_-_e902b917c1e1fb2921a3c2bd597cebe8_%28cropped%29.jpg" alt="Ex parte Milligan(1866年)の当事者であるインディアナ州の民間人ランブディン・P・ミリガン" loading="lazy" />
+<figcaption>Ex parte Milligan(1866年)の当事者であるインディアナ州の民間人ランブディン・P・ミリガン<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Lambdin_P._Milligan_-_Men_arraigned_at_Indianapolis_for_treason_-_DPLA_-_e902b917c1e1fb2921a3c2bd597cebe8_(cropped).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 多数意見を執筆したデイビス判事は次のように宣言した：「裁判所が開廷し、その管轄権の適正かつ妨げられない行使が行われている場合には、戒厳令は決して存在し得ない。」
 
 ### 歴史的適用例
@@ -98,6 +109,11 @@ Posse Comitatus Act（18 U.S.C. Section 1385、1878年制定）は、憲法ま�
 ### 法的枠組み
 
 ドイツの緊急統治へのアプローチは、ワイマール共和国の経験により根本的に形作られた。ワイマール憲法第48条は大統領緊急権限を認め、これがナチス体制による独裁確立に利用された。基本法（Grundgesetz）の起草者は当初、緊急権限を認可するリスクよりも統治の空白を許容することを選好し、緊急規定を完全に省略した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="連邦議会が置かれるベルリンの帝国議会議事堂" loading="lazy" />
+<figcaption>連邦議会が置かれるベルリンの帝国議会議事堂<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 緊急事態法（Notstandsgesetze）は1968年6月28日に制定され、激しい議会および公的議論を経て基本法を改正し、第80a条、第87a条、第91条、および第115a条から第115l条を追加した。この改正は、戒厳令の概念を意図的に回避する段階的制度を確立した：
 
@@ -131,6 +147,11 @@ Posse Comitatus Act（18 U.S.C. Section 1385、1878年制定）は、憲法ま�
 - 措置は国際法上の他の義務と矛盾してはならない
 - 第2条（生命に対する権利、適法な戦争行為を除く）、第3条（拷問の禁止）、第4条第1項（奴隷の禁止）、および第7条（法律なければ刑罰なし）からのデロゲーションは認められない
 - 締約国は講じた措置およびその理由を欧州評議会事務総長に通知しなければならない
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 主要なECHR判例法
 

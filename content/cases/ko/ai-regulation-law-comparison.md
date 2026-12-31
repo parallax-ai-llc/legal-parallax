@@ -4,7 +4,8 @@ name: "인공지능 규제: 국가 간 비교 분석"
 date: "2025-02-25"
 nationality: "글로벌"
 occupation: ["법률 분석", "형법", "비교법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg"
+imageCredit: "Diliff, <a href=\"https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Regulation_of_artificial_intelligence"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 AI 기본법(인공지능 기본법, 인공지능 발전에 관한 기본법)은 2024년 12월 26일 국회를 통과하여 2025년 1월 21일 공포되었다. 1년의 전환 기간을 거쳐 2026년 1월 29일 시행된다. 이 법은 아시아 최초의 포괄적 AI 입법을 가진 국가로서 한국의 위상을 확립하려는 노력을 대표한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="서울 여의도의 국회의사당." loading="lazy" />
+<figcaption>서울 여의도의 국회의사당.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 주요 법적 규정:
 
@@ -61,6 +67,11 @@ AI 기본법은 2026년 1월에야 시행되므로 이 법에 따른 공식적 �
 
 2026년 초 현재 미국은 포괄적 연방 AI 법률이 없다. 규제 환경은 다음에 의해 형성된다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="미국 의회가 있는 워싱턴 D.C.의 국회의사당." loading="lazy" />
+<figcaption>미국 의회가 있는 워싱턴 D.C.의 국회의사당.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 - **Executive Order 14110(2023년 10월 30일):** Biden 대통령의 "안전하고 신뢰할 수 있는 AI의 개발 및 사용"에 관한 행정명령은 연방 기관에 AI 안전 기준 개발을 지시하고, 강력한 AI 모델 개발자에 대한 보고 요건을 확립하며, NIST에 AI 위험관리 지침 개발을 맡겼다. 그러나 이 명령의 상당 부분이 AI 혁신에 대한 장벽 제거를 강조한 Trump 대통령의 Executive Order 14179(2025년 1월 20일)에 의해 철회되었다.
 - **NIST AI 위험관리 프레임워크(AI RMF 1.0, 2023년 1월):** AI 생명주기에 걸쳐 AI 위험을 관리하기 위한 지침을 제공하는 자발적 프레임워크로, 거버넌스, 매핑, 측정, 관리의 기능으로 구성된다.
 - **FTC법 Section 5(15 U.S.C. S 45):** 연방거래위원회가 불공정하거나 기만적인 거래 관행에 대한 권한을 사용하여, AI 능력에 관한 허위 주장이나 차별적 방식의 AI 사용에 관한 AI 관련 집행을 추진해 왔다.
@@ -87,6 +98,11 @@ AI 기본법은 2026년 1월에야 시행되므로 이 법에 따른 공식적 �
 ### 법적 체계
 
 EU 회원국으로서 독일은 Regulation (EU) 2024/1689(AI법)의 직접적 적용을 받는다. 독일의 이행은 기존의 강력한 규제 인프라와 기본법(Grundgesetz)에 따른 헌법적 체계에 의해 형성된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="독일 연방의회가 자리한 베를린의 라이히스탁 건물." loading="lazy" />
+<figcaption>독일 연방의회가 자리한 베를린의 라이히스탁 건물.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 독일에 적용되는 주요 법적 규정:
 
@@ -130,6 +146,11 @@ EU 회원국으로서 독일은 Regulation (EU) 2024/1689(AI법)의 직접적 �
 - **Glukhin v. Russia(2023, App. No. 11519/20):** 러시아 당국이 시위자를 식별하고 기소하기 위해 안면인식 기술을 사용한 것에서 Article 8의 위반을 인정하여, 법 집행기관의 AI 안면인식 사용을 직접 다루는 최초의 ECtHR 판결이 되었다.
 
 EU의 AI법(Regulation 2024/1689)은 이러한 인권 원칙의 입법적 귀결을 대표하며, 협약 수준의 보호를 집행 메커니즘이 수반되는 구속력 있는 규제 요건으로 변환한다. 이 법은 ECHR 보호를 반영하고 확장하는 EU 기본권 헌장에 명시된 기본권을 명시적으로 참조한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="브뤼셀에 있는 유럽연합 집행위원회 본부 베를레몽 빌딩." loading="lazy" />
+<figcaption>브뤼셀에 있는 유럽연합 집행위원회 본부 베를레몽 빌딩.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 회원국 의무
 

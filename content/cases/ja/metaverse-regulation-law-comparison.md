@@ -4,7 +4,8 @@ name: "メタバース規制：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "デジタルガバナンス"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Virtual_reality_headset.jpg/1280px-Virtual_reality_headset.jpg"
+imageCredit: "FloppaIngénieur, <a href=\"https://commons.wikimedia.org/wiki/File:Virtual_reality_headset.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Metaverse"
 lastUpdated: "2026-03-16"
@@ -125,6 +126,11 @@ BNetzAはドイツのデジタルサービスコーディネーターとして�
 - **デジタル市場法（規則(EU) 2022/1925）：** DMAのゲートキーパー義務――相互運用性要件、自己優遇の禁止、およびデータポータビリティを含む――は、没入型プラットフォームがゲートキーパーに指定された場合、メタバースエコシステムを大きく再編する可能性がある。コアプラットフォームサービスに対する欧州委員会の指定プロセスが、DMAの特定のメタバースプラットフォームへの適用を決定する。
 - **データ法（規則(EU) 2023/2854）：** データ法のデータ共有およびポータビリティに関する規定はメタバースプラットフォームに直接的な影響を及ぼし、ユーザーがプラットフォーム間でデータ（ユーザー生成コンテンツおよび仮想資産を含む）にアクセスし移転できることを義務付けている。
 - **欧州委員会の仮想世界イニシアチブ（2023年）：** 欧州委員会は「Web 4.0と仮想世界に関するEUイニシアチブ：次の技術転換における先行者優位」（COM(2023) 442 final）に関するコミュニケーションを公表し、開放性、相互運用性、および基本権の保護に基づく仮想世界の欧州ガバナンス戦略を概説した。同イニシアチブには仮想世界に関する市民パネル（2023年-2024年）が含まれ、ガバナンス原則に関する勧告を策定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="ブリュッセルの欧州委員会本部(ベルレモン・ビル)" loading="lazy" />
+<figcaption>ブリュッセルの欧州委員会本部(ベルレモン・ビル)<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 主要原則およびガイダンス
 

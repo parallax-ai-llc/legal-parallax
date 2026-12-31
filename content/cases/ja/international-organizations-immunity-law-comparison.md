@@ -4,7 +4,8 @@ name: "国際機関の免除：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "国際制度法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/United_Nations_Headquarters%2C_seen_from_an_NYC_Ferry_on_the_East_River.jpg/1280px-United_Nations_Headquarters%2C_seen_from_an_NYC_Ferry_on_the_East_River.jpg"
+imageCredit: "Jdforrester, <a href=\"https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters,_seen_from_an_NYC_Ferry_on_the_East_River.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Immunity_of_international_organizations"
 lastUpdated: "2026-03-16"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-16"
 
 国連気候変動枠組条約の下に設立された主要な多国間気候資金メカニズムである緑の気候基金は、韓国仁川広域市松島国際都市に本部を置いている。大韓民国と緑の気候基金の間の緑の気候基金の本部に関する協定（GCF本部協定、2013年）は、GCFに対して管轄権および法的手続からの免除（第4条）、施設、記録、通信の不可侵（第5条～第7条）、税免除を含む財政上の特権（第8条）、およびGCF職員に対する公的な資格で行われた行為についての法的手続からの免除を含む特権と免除（第10条）を付与している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Songdo_International_Business_District_11.JPG/1280px-Songdo_International_Business_District_11.JPG" alt="仁川・松島国際業務地区" loading="lazy" />
+<figcaption>2013年の本部協定に基づき緑の気候基金（GCF）の本部が置かれている仁川・松島国際業務地区。<span class="credit">Piotrus, <a href="https://commons.wikimedia.org/wiki/File:Songdo_International_Business_District_11.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 GCF本部協定は国際機関の本部協定の標準モデルに従っているが、現地職員の雇用、社会保障、および韓国入国管理当局との職員・代表者に関する調整のための取極めを含む韓国の法的要件を反映する具体的な規定を含んでいる。
 
 ### グローバルグリーン成長研究所（GGGI）
@@ -69,6 +75,11 @@ IOIAは現在、国際連合、世界銀行グループ（IBRD、IDA、IFC、MIG
 ### Jam v. International Finance Corporation (2019)
 
 Jam v. International Finance Corporation, 586 U.S. 199 (2019)における最高裁判所の判決は、米国における国際機関免除の法を根本的に再形成した。本件は、IFC（世界銀行グループの機関）が資金提供したインド・グジャラート州の石炭火力発電所によって引き起こされた環境的・社会的損害を主張するインドの漁民と農民からの請求から生じた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/International_Finance_Corporation_headquarters.jpg/1280px-International_Finance_Corporation_headquarters.jpg" alt="ワシントンD.C.の国際金融公社（IFC）本部" loading="lazy" />
+<figcaption>Jam v. IFC（2019年）の被告である国際金融公社の本部。連邦最高裁は国際機関は制限免除のみを享受すると判断した。<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:International_Finance_Corporation_headquarters.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 中心的な問題は、IOIAが付与する「外国政府が享有するものと同一の訴訟からの免除」が、外国主権免除法（FSIA、28 U.S.C. Section 1602 et seq.）の制限的免除制度（商業活動の例外（第1605(a)(2)条）、不法行為の例外（第1605(a)(5)条）、およびその他のカテゴリーを含む）を取り込んだか否かであった。ロバーツ首席判事が執筆した7対1の判決で、裁判所はIOIAが外国政府免除に言及しているのは、外国政府が1945年のIOIA制定時に享有していた絶対的免除ではなく、現在享有している免除への言及であると判示した。外国政府免除が1976年のFSIAの成立により絶対的から制限的に移行したため、国際機関は現在、同一の制限的免除を享有する。
 
@@ -105,6 +116,11 @@ IOIA第288d条は、指定された国際機関の役員および職員が、公
 
 ミュンヘンに本部を置きハーグ、ベルリン、ウィーンに支部を有する欧州特許庁は、機関の免除と職員の権利に関する最も論争の多い訴訟の焦点となってきた。EPOの内部統治および職員管理慣行は、懲戒手続、給与調整、労使関係政策への異議申立てを含む多数の紛争を生じさせてきた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/20230410_European_Patent_Office_Munich.jpg/1280px-20230410_European_Patent_Office_Munich.jpg" alt="ミュンヘンの欧州特許庁" loading="lazy" />
+<figcaption>ドイツ労働裁判所の管轄からの免除が連邦憲法裁判所で繰り返し争われたミュンヘンの欧州特許庁（EPO）。<span class="credit">Flocci Nivis, <a href="https://commons.wikimedia.org/wiki/File:20230410_European_Patent_Office_Munich.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 EPOは欧州特許条約（EPC）により規律され、ドイツとの本部協定（特権免除議定書、1977年）に基づき国内管轄権からの免除を享有している。国際労働機関行政裁判所（ILOAT）が職員紛争に関するEPOの外部行政裁判所として機能している。ドイツの裁判所は一般にEPOの免除を認めてきたが、連邦憲法裁判所は合理的な代替的救済手段が存在しない場合には免除は絶対的ではあり得ないことを示唆してきた。
 
 2020年11月13日の連邦憲法裁判所の画期的な判決（2 BvR 1845/18および2 BvR 2100/18）において、裁判所はEPO職員による労働抗議活動の文脈におけるEPOの免除を扱った。裁判所は、国際法に基づく国際機関の免除は、基本的権利が問題となっている場合に、機関のドイツ領域内での活動から生じる請求についてドイツの裁判所が管轄権を行使することを自動的に排除しないと判示した。裁判所は、基本法第19条第4項に基づく実効的な法的保護の権利が、機関内に適切な代替的紛争解決メカニズムの存在を要求すると強調した。
@@ -112,6 +128,11 @@ EPOは欧州特許条約（EPC）により規律され、ドイツとの本部�
 ### 欧州中央銀行
 
 フランクフルト・アム・マインに本部を置くECBは、欧州連合の特権及び免除に関する議定書（条約に付属する議定書第7号）に基づく特権と免除を享有している。EU機関として、ECBの免除は他の国際機関に適用される一般国際法の枠組みではなくEU法により規律される。CJEUは、職員紛争（EU公務員裁判所、現在は一般裁判所の管轄）およびECBの規制上の決定に対する異議申立てを含むECBに関する紛争について管轄権を有する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg/1280px-European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg" alt="フランクフルトの欧州中央銀行" loading="lazy" />
+<figcaption>EU特権免除議定書に基づき特権と免除を享受するフランクフルトの欧州中央銀行。<span class="credit">Norbert Nagel, <a href="https://commons.wikimedia.org/wiki/File:European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 司法アクセスの要件
 
@@ -142,6 +163,11 @@ Waite and Kennedyテスト――機関の免除と第6条第1項の適合性の�
 ### Stichting Mothers of Srebrenica v. Netherlands (2013)
 
 Stichting Mothers of Srebrenica v. Netherlands（Application No. 65542/12、2013年6月11日決定）において、裁判所はスレブレニツァの虐殺（1995年7月）の犠牲者の遺族が提起した訴訟における国際連合の免除をオランダが認めたことが第6条第1項に違反するか否かを検討した。申立人は、国連の絶対的免除が、いかなる効果的な代替的救済手段の不在と相まって、裁判所へのアクセス権と両立しないと主張した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Srebrenica_Potocari_Memorial_2.JPG/500px-Srebrenica_Potocari_Memorial_2.JPG" alt="スレブレニツァ＝ポトチャリ追悼施設" loading="lazy" />
+<figcaption>スレブレニツァ＝ポトチャリ追悼施設。欧州人権裁判所はMothers of Srebrenica v. Netherlands（2013年）で1995年の虐殺をめぐる訴訟に対する国連の免除を認めた。<span class="credit">Dans-eng, <a href="https://commons.wikimedia.org/wiki/File:Srebrenica_Potocari_Memorial_2.JPG">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 裁判所は申立てを受理不能として宣言し、国連の免除の承認は機関の適正な機能の確保という正当な目的に資するものであり、代替的救済手段が不在であっても申立人の裁判所へのアクセス権を不均衡に制限するものではないと判示した。裁判所は、卓越した普遍的国際機関としての国連の特別な地位を強調し、「国連への免除の付与は正当な目的に資するものであり、不均衡ではない」と述べた。この決定は、国連部隊による重大な人権侵害の被害者に対する法的保護の空白を生じさせるとして学者から批判されてきた。
 

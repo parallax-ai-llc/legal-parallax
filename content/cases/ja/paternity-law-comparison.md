@@ -4,7 +4,8 @@ name: "父子関係：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["家族法", "民法", "遺伝科学と法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/DNA_Overview.png"
+imageCredit: "Michael Ströck, <a href=\"https://commons.wikimedia.org/wiki/File:DNA_Overview.png\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paternity_law"
 lastUpdated: "2026-03-11"
@@ -41,6 +42,11 @@ lastUpdated: "2026-03-11"
 ### 憲法裁判所の介入（2015年）
 
 憲法裁判所（헌법재판소）は、2013헌마623決定（2015年）において、親生否認の訴に対して夫が子の出生を知った日から2年間という厳格な出訴期間を課した第847条第1項の合憲性を審査した。裁判所は、2年の期間経過後に非父子関係を発見した者による争訟を排除する限りにおいて、同規定を違憲と宣言した。裁判所は、絶対的な期間制限が憲法第10条の尊厳権および幸福追求権ならびに第36条第1項の家庭生活の権利を侵害すると判断した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="ソウル・斎洞にある韓国憲法裁判所。" loading="lazy" />
+<figcaption>ソウル・斎洞にある韓国憲法裁判所。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 この決定を受け、民法は以下の場合に2年の期間を超えて親生否認の訴を提起することを認めるよう改正された：
 - 夫が当初の出訴期間中に子が生物学的に自分の子でないことを知らなかった場合
@@ -87,6 +93,11 @@ lastUpdated: "2026-03-11"
 
 **Michael H. v. Gerald D., 491 U.S. 110 (1989)：** 最高裁判所は、生物学的父による適正手続きの異議申立てに対し、カリフォルニア州の婚姻推定を支持した。スカリア裁判官による相対多数意見は、母が他の男性と婚姻しており婚姻家庭が維持されている場合、推定上の生物学的父には父子関係を確立するための憲法上保護された自由利益がないと判示した。この判決は、州が生物学的真実よりも婚姻家族単位を憲法上優先できることを確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Michael H. v. Gerald D.(1989年)で婚姻中の父性推定を維持した合衆国最高裁判所。" loading="lazy" />
+<figcaption>Michael H. v. Gerald D.(1989年)で婚姻中の父性推定を維持した合衆国最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 任意父子関係認知（VAP）
 
 1996年の個人責任・就労機会調整法（PRWORA）は、すべての州に任意の父子関係認知プログラムの設立を義務付けている。署名されたVAPは、州の戸籍登録所に提出された時点で、父子関係を確定する裁判所の判決と同等の効力を持つ。連邦法は60日間の撤回期間（42 U.S.C. Section 666(a)(5)(D)(ii)）を定めており、その期間経過後は、詐欺、強迫、または事実の重大な錯誤を根拠としてのみ認知を争うことができる。
@@ -127,6 +138,11 @@ DNA検査は父子関係の確立を革命的に変えた。現代の遺伝子�
 
 **BVerfG決定（1 BvR 1493/96、2003年4月9日）：** 連邦憲法裁判所は、生物学的父を自己の子との法的関係を確立するあらゆる可能性から完全に排除することは、基本法第6条第2項（親の権利）および第2条第1項と第1条第1項の結合（一般的人格権）に違反すると判示した。これにより2004年の改正が行われ、生物学的父が既存の父子関係を争うことが認められたが、子と法的父の間に社会的家族関係（sozial-familiäre Beziehung）が存在しない場合に限られる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="カールスルーエのドイツ連邦憲法裁判所。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所。<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BVerfG決定（1 BvR 1154/10、2015年2月25日）：** 裁判所は、生物学的父が法的父子関係がなくても、接触が子の最善の利益に資する場合には、基本法第6条第2項に基づき子との接触を確立する権利を有することを確認した。
 
 ### 偽装認知の防止
@@ -138,6 +154,11 @@ DNA検査は父子関係の確立を革命的に変えた。現代の遺伝子�
 ### ECHR第8条の判例法
 
 ECHRは第8条の下で広範な父子関係関連の判例法を発展させてきた：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Rasmussen v. Denmark（申立番号8777/79、1984年11月28日）：** 裁判所は、母と父による父子関係の争訟に対する出訴期間の差異的制限について、第14条の違反を認めなかったが、僅差の判断（10対8）は進化する基準を示唆した。
 

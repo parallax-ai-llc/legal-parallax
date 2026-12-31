@@ -4,7 +4,8 @@ name: "法典编纂运动：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "法哲学"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Code_civil_des_Fran%C3%A7ais_%281804%29.jpg/1280px-Code_civil_des_Fran%C3%A7ais_%281804%29.jpg"
+imageCredit: "De l'Imprimiere de la République, <a href=\"https://commons.wikimedia.org/wiki/File:Code_civil_des_Fran%C3%A7ais_(1804).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Codification_(law)"
 lastUpdated: "2026-03-16"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-16"
 
 将法律化为文字的冲动与文明本身同样古老。已知最早的法典包括：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="卢浮宫藏刻有《汉谟拉比法典》的玄武岩石碑" loading="lazy" />
+<figcaption>刻在这块现藏卢浮宫的巴比伦石碑上的《汉谟拉比法典》是已知最早的法典之一。<span class="credit">anonymous, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 - **《乌尔纳姆法典》**（约公元前2100-2050年）：已知最早的法典，由乌尔第三王朝国王乌尔纳姆颁布，包含关于家庭法、奴隶制和人身伤害的规定，以货币处罚取代了此前的肉刑。
 - **《利皮特-伊什塔尔法典》**（约公元前1934-1924年）：来自伊辛城的苏美尔法典。
 - **《埃什努纳法》**（约公元前1930年）：早于汉谟拉比的阿卡德法典。
@@ -44,6 +50,11 @@ lastUpdated: "2026-03-16"
 ### 罗马法典编纂
 
 罗马法与法典编纂的关系是复杂的。《十二铜表法》（约公元前450年）是罗马的第一部成文立法，产生于平民要求法律确定性的背景下。然而，《十二铜表法》是补充性的而非全面性的，罗马法此后主要通过法学解释、行政长官告示以及元老院和皇帝立法而非系统性法典编纂来发展。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Corpus_juris_civilis_%281663%29.jpg/1280px-Corpus_juris_civilis_%281663%29.jpg" alt="1663年版《民法大全》扉页" loading="lazy" />
+<figcaption>图中为1663年版的查士丁尼《民法大全》，它保存了罗马法，使其得以在中世纪和近代欧洲复兴。<span class="credit">Yale Law Library, <a href="https://commons.wikimedia.org/wiki/File:Corpus_juris_civilis_(1663).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 查士丁尼的《民法大全》（*Corpus Iuris Civilis*，529-534年）代表了古代最宏大的法典编纂工程。《法典》汇编了皇帝敕令；《学说汇纂》选编了法学家著作；《法学阶梯》提供了系统性导论。但即使是查士丁尼的编纂也是对已有权威的汇集，而非现代意义上的全新立法创造。
 
@@ -74,6 +85,11 @@ lastUpdated: "2026-03-16"
 ### 韩国法律现代化
 
 韩国的法律现代化在更为受限的条件下进行。朝鲜王朝的《经国大典》（1485年）和《续大典》（1746年）代表了以中国模式为范本的韩国传统法典编纂。1910年《日韩合并条约》后，日本殖民当局强行推行日本法律体系，包括日本的民法、刑法和商法典。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Gyeongguk_daejeon_in_the_National_Museum_of_Korea_2016-11.jpg/1280px-Gyeongguk_daejeon_in_the_National_Museum_of_Korea_2016-11.jpg" alt="韩国国立中央博物馆展出的《经国大典》" loading="lazy" />
+<figcaption>朝鲜王朝综合法典《经国大典》（1485年）的后世刊本，现于韩国国立中央博物馆展出。<span class="credit">猫猫的日记本, <a href="https://commons.wikimedia.org/wiki/File:Gyeongguk_daejeon_in_the_National_Museum_of_Korea_2016-11.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 独立（1945年）和朝鲜战争（1950-53年）后，韩国发展了自己的现代法典，保留了日本（从而最终是德国的）结构模式，同时逐步使内容适应韩国国情。韩国《民法典》（민법，1958年）、韩国《刑法典》（형법，1953年）和韩国《商法典》（상법，1962年）都反映了这种层叠的继受：罗马法被德国继受，被日本继受，再被韩国继受。
 
@@ -115,6 +131,11 @@ lastUpdated: "2026-03-16"
 ### 普鲁士《普通邦法》（1794年）
 
 普鲁士《普鲁士诸邦普通邦法》（*Allgemeines Landrecht für die Preußischen Staaten*，ALR）是第一部全面的近代法典编纂。由腓特烈大帝发起（据报道他宣称"我要一部基于自然理性和各国惯例的好的、朴素的德语法典"），主要由卡尔·戈特利布·斯瓦雷茨（Carl Gottlieb Svarez，1746-1798年）在大法官约翰·海因里希·冯·卡尔默的指导下起草，ALR于1794年由腓特烈·威廉二世颁布。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Allgemeines_Landrecht_%281792%29.jpg/1280px-Allgemeines_Landrecht_%281792%29.jpg" alt="1792年《普鲁士国家通用法典》扉页" loading="lazy" />
+<figcaption>1792年的《普鲁士国家通用法典》曾被暂缓施行，1794年改以《普鲁士一般邦法》重新颁布，成为第一部近代综合性法典。<span class="credit">Yale Law Library, <a href="https://commons.wikimedia.org/wiki/File:Allgemeines_Landrecht_(1792).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ALR篇幅巨大——超过19,000条涵盖私法、公法和刑法的全部范围——且极为详尽，试图预见和规范每一种可以想象的情况。其哲学基础是沃尔夫式自然法结合开明专制主义的家长式意识形态。ALR的冗长——源于不给司法裁量权留下任何空间的雄心——受到广泛批评，并被与《拿破仑法典》的优雅简洁作不利对比。然而，ALR在普鲁士一直有效，直至1900年被BGB取代，并对此后的法典编纂工程产生了重大影响。
 

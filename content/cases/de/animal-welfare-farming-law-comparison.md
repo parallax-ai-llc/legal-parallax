@@ -4,7 +4,8 @@ name: "Tierschutz in der Landwirtschaft: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Agrarrecht", "Tierschutz", "Lebensmittelproduktion"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Free_Range_Chickens_-_geograph.org.uk_-_395034.jpg"
+imageCredit: "Martin Addison, <a href=\"https://commons.wikimedia.org/wiki/File:Free_Range_Chickens_-_geograph.org.uk_-_395034.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Animal_welfare"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ Südkorea hat verheerende Vogelgrippe-Ausbrüche erlebt (insbesondere H5N1 in de
 
 **Fehlen eines bundesstaatlichen Nutztierschutzgesetzes:** Die Vereinigten Staaten sind unter den entwickelten Ländern einzigartig, da sie über kein umfassendes bundesstaatliches Gesetz zum Schutz von Nutztieren während ihres Lebens auf landwirtschaftlichen Betrieben verfügen. Der Animal Welfare Act (7 U.S.C. Section 2132(g)) schließt ausdrücklich „landwirtschaftliche Tiere wie, aber nicht beschränkt auf Vieh oder Geflügel, die als Lebensmittel oder Faserstoffe verwendet werden oder zur Verwendung bestimmt sind", aus.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Gestation_crates_3.jpg" alt="Kastenstände für Sauen in einem US-Schweinebetrieb; Kaliforniens Proposition 12 verbietet den Verkauf von Schweinefleisch aus solchen Haltungen." loading="lazy" />
+<figcaption>Kastenstände für Sauen in einem US-Schweinebetrieb; Kaliforniens Proposition 12 verbietet den Verkauf von Schweinefleisch aus solchen Haltungen.<span class="credit">Humane Society of the United States, <a href="https://commons.wikimedia.org/wiki/File:Gestation_crates_3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **Humane Methods of Slaughter Act (HMSA, 7 U.S.C. Section 1901):** Verlangt, dass die erfassten Tiere (Rinder, Kälber, Pferde, Maultiere, Schafe, Schweine, Ziegen) vor dem Anschlagen, Aufhängen, Werfen, Niederlegen oder Schneiden durch „einen einzigen Schlag oder Schuss oder ein elektrisches, chemisches oder anderes schnelles und wirksames Mittel" schmerzunempfindlich gemacht werden. Der HMSA befreit das Schlachten „in Übereinstimmung mit den rituellen Anforderungen des jüdischen Glaubens oder eines anderen religiösen Glaubens" von der Betäubungspflicht. Wichtig ist, dass der HMSA Geflügel nicht erfasst – mehr als 9 Milliarden Hühner und Truthähne werden jährlich geschlachtet – und damit nicht unter seinem Schutz steht.
 
 **Volksabstimmungen auf Bundesstaatenebene – Proposition 12:**
@@ -92,6 +98,11 @@ Kaliforniens Proposition 12 (Prevention of Cruelty to Farm Animals Act, 2018) le
 ### Rechtsrahmen
 
 **Grundgesetz Artikel 20a (Verfassungsrechtlicher Tierschutz):** Seit 2002 enthält das deutsche Grundgesetz den Tierschutz als Staatsziel: „Der Staat schützt auch in Verantwortung für die künftigen Generationen die natürlichen Lebensgrundlagen und die Tiere im Rahmen der verfassungsmäßigen Ordnung durch die Gesetzgebung und nach Maßgabe von Gesetz und Recht durch die vollziehende Gewalt und die Rechtsprechung." Diese Verfassungsbestimmung erhebt den Tierschutz zu einem Wert, der gegen andere verfassungsmäßige Rechte abgewogen werden muss, einschließlich der Religionsfreiheit (Artikel 4) und der Berufsfreiheit (Artikel 12).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Schweinehochhaus_in_Maasdorf.jpg/1280px-Schweinehochhaus_in_Maasdorf.jpg" alt="Das Schweinehochhaus in Maasdorf (Sachsen-Anhalt), ein Symbol der deutschen Debatte über intensive Tierhaltung." loading="lazy" />
+<figcaption>Das Schweinehochhaus in Maasdorf (Sachsen-Anhalt), ein Symbol der deutschen Debatte über intensive Tierhaltung.<span class="credit">Deutsches Tierschutzbüro, <a href="https://commons.wikimedia.org/wiki/File:Schweinehochhaus_in_Maasdorf.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Tierschutzgesetz (TierSchG):** Das deutsche Tierschutzgesetz, das ursprünglich 1972 erlassen wurde, etabliert den Grundsatz, dass „niemand einem Tier ohne vernünftigen Grund Schmerzen, Leiden oder Schäden zufügen darf" (§ 1). Für Nutztiere verlangt das Gesetz artgerechte Haltung, ausreichend Platz und Bewegung, angemessene Fütterung und Stressminimierung beim Transport und bei der Schlachtung.
 
@@ -127,6 +138,11 @@ Die Borchert-Kommission (Kompetenznetzwerk Nutztierhaltung), unter dem Vorsitz d
 ### EU-Vertragsgrundlage
 
 **AEUV Artikel 13:** „Bei der Festlegung und Durchführung der Politik der Union in den Bereichen Landwirtschaft, Fischerei, Verkehr, Binnenmarkt, Forschung, technologische Entwicklung und Raumfahrt tragen die Union und die Mitgliedstaaten den Erfordernissen des Wohlergehens der Tiere als fühlende Wesen in vollem Umfang Rechnung." Diese durch den Vertrag von Lissabon eingeführte Bestimmung schafft eine rechtliche Verpflichtung, das Tierwohl in allen relevanten EU-Politikbereichen zu berücksichtigen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/Battery-farm.jpg" alt="Hühner in konventionellen Legebatterien, die die EU nach der Richtlinie 1999/74/EG ab 2012 verboten hat." loading="lazy" />
+<figcaption>Hühner in konventionellen Legebatterien, die die EU nach der Richtlinie 1999/74/EG ab 2012 verboten hat.<span class="credit">Maqi, <a href="https://commons.wikimedia.org/wiki/File:Battery-farm.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Aktueller Rechtsrahmen
 

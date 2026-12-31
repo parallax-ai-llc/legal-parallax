@@ -4,7 +4,8 @@ name: "競争法に基づく民事損害賠償：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "競争法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Eifel-Autobahn_mit_LKW_Kolonne_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._118630.jpg/1280px-Eifel-Autobahn_mit_LKW_Kolonne_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._118630.jpg"
+imageCredit: "Willy Pragher, <a href=\"https://commons.wikimedia.org/wiki/File:Eifel-Autobahn_mit_LKW_Kolonne_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._118630.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Private_antitrust_litigation"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-16"
 
 KFTCの認定および是正命令は、その後の民事損害賠償訴訟において強力な証拠として機能する。第56条の2に基づき、カルテル違反に関するKFTCの確定決定は、違反の存在および引き起こされた損害について反証可能な推定を生じさせる。ただし、KFTCの同意決定（동의의결）にはこの推定的効力はない。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="政府世宗庁舎の公正取引委員会" loading="lazy" />
+<figcaption>独占規制法56条の2により、カルテルに関する公正取引委員会の確定決定は、後続の損害賠償訴訟において違反と損害の存在を推定させる。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 主要判例
 
 **大法院判決 2012Da11775（2014年）――小麦粉カルテル事件：** 裁判所は、原告購入者がカルテル期間中に支払った実際の価格とカルテルがなければ成立していたであろう「仮想」価格との差額に基づいて損害賠償を回復できると判示した。裁判所は過大請求を立証するための有効な方法として計量経済学的回帰分析を受け入れた。
@@ -72,6 +78,11 @@ KFTCの認定および是正命令は、その後の民事損害賠償訴訟に�
 ### Illinois Brickと直接購入者ルール
 
 **Illinois Brick Co. v. Illinois, 431 U.S. 720 (1977)：** 連邦最高裁判所は、連邦独占禁止法に基づいて損害賠償を請求する原告適格を有するのは独占禁止法違反者からの直接購入者のみであると判示した。間接購入者（過大請求を転嫁された中間業者から購入した者）は連邦の請求から遮断される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>合衆国最高裁はIllinois Brick Co. v. Illinois判決（1977年）で、連邦反トラスト法上の損害賠償請求を直接購入者に限定した。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **州のIllinois Brick廃止法：** これに対応して、37州およびコロンビア特別区が州の独占禁止法または消費者保護法に基づく間接購入者の損害賠償請求を認める「Illinois Brick廃止」法を制定した。これにより、直接購入者が連邦裁判所で訴訟を提起し、間接購入者が州裁判所で訴訟を提起する複雑な二重トラック制度が生じ、場合によっては重複回復につながることがある。
 
@@ -119,6 +130,11 @@ DOJの刑事独占禁止法訴追の後には、民事の「フォローオン�
 
 **LKW-Kartell（トラックカルテル）訴訟：** トラック製造業者（Daimler、MAN、Volvo/Renault、DAF、Iveco）に対する合計約38億ユーロの制裁金を科した欧州委員会の決定に続き、数千件のフォローオン型損害賠償請求がドイツの裁判所に提起された。シュトゥットガルト地方裁判所およびその他の裁判所は、損害の定量化、委員会決定の拘束力、および転嫁の抗弁の範囲に関する重要な判決を下してきた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="ブリュッセルの欧州委員会本部ベルレモン・ビル" loading="lazy" />
+<figcaption>欧州委員会がトラックメーカーに科した約38億ユーロの制裁金は、ドイツの裁判所で数千件の後続損害賠償請求を引き起こした。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **BGH, KZR 19/20（鉄道カルテル、2022年）：** BGHはカルテル損害の定量化について判断し、正確な計算が不可能な場合にはZPO第287条（司法的推定）に基づいて裁判所が損害を推定すべきであり、仮想価格はカルテルがなければ成立していたであろう競争条件を反映しなければならないと判示した。
 
 **BGH, KZR 35/17（Schienenkartell II、2020年）：** BGHは、GWB第33b条に基づくNCA決定の拘束力が違反の法的評価のみならず、違反の認定に関連する事実認定にも及ぶことを確認した。
@@ -126,6 +142,11 @@ DOJの刑事独占禁止法訴追の後には、民事の「フォローオン�
 ### 損害の定量化
 
 ドイツの裁判所は損害の定量化に精緻なアプローチを発展させてきた。連邦カルテル庁は損害の定量化に関するガイダンスを公表しており、裁判所は経済鑑定の専門家証拠にますます依拠している。「仮想」方法（Differenzmethode）は実際の価格と仮想的な競争価格を比較するものであり、回帰分析、ベンチマーク比較、およびシミュレーションモデルを含む計量経済学的手法を用いている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Bundeskartellamt_Rheinseite%2C_Bonn.jpg/1280px-Bundeskartellamt_Rheinseite%2C_Bonn.jpg" alt="ボンのライン川沿いの連邦カルテル庁庁舎" loading="lazy" />
+<figcaption>ボンの連邦カルテル庁はカルテル損害の算定に関するガイダンスを公表しており、ドイツの裁判所はこれを参照することが増えている。<span class="credit">Atelier Ralf Majewska, <a href="https://commons.wikimedia.org/wiki/File:Bundeskartellamt_Rheinseite,_Bonn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ## ECHR・EU
 

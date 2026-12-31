@@ -4,7 +4,8 @@ name: "사형 및 극형: 관할권 간 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "헌법", "인권"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Overview_of_the_Old_Seodaemun_Prison_%28%EA%B5%AC%EC%84%9C%EB%8C%80%EB%AC%B8%ED%98%95%EB%AC%B4%EC%86%8C%29.jpg/1280px-Overview_of_the_Old_Seodaemun_Prison_%28%EA%B5%AC%EC%84%9C%EB%8C%80%EB%AC%B8%ED%98%95%EB%AC%B4%EC%86%8C%29.jpg"
+imageCredit: "Noh Mun Duek, <a href=\"https://commons.wikimedia.org/wiki/File:Overview_of_the_Old_Seodaemun_Prison_(%EA%B5%AC%EC%84%9C%EB%8C%80%EB%AC%B8%ED%98%95%EB%AC%B4%EC%86%8C).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Capital_punishment"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-11"
 
 이 한 표 차이의 근소한 결과는 향후 위헌 심판에서 결과가 뒤집힐 수 있는지에 대한 지속적인 논의를 촉발하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="2010년 5대 4로 사형제도를 합헌으로 결정한 헌법재판소" loading="lazy" />
+<figcaption>2010년 5대 4로 사형제도를 합헌으로 결정한 헌법재판소<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ### 입법 노력
 
 1999년 이래 사형폐지법안이 국회에 다수 발의되었다. 2004년에는 국회의원 299명 중 175명이 폐지법안을 공동발의하였으나 표결 없이 임기만료 폐기되었다. 이후 2008년, 2012년, 2016년, 2020년에 폐지법안이 발의되었으나 모두 본회의 표결에 이르지 못하였다.
@@ -106,6 +112,11 @@ lastUpdated: "2026-03-11"
 
 아이다호는 2025년 3월 12일 HB 37을 제정하여 총살을 주요 집행방법으로 채택하였다. 사우스캐롤라이나는 2025년 3월 7일 브래드 시그먼의 사형을 집행하여 15년 만에 처음으로 미국에서 총살형을 실시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d6/SQ_old_execution_room.jpg" alt="캘리포니아 샌퀜틴 주립교도소의 옛 사형 집행실" loading="lazy" />
+<figcaption>캘리포니아 샌퀜틴 주립교도소의 옛 사형 집행실<span class="credit">California Department of Corrections and Rehabilitation, <a href="https://commons.wikimedia.org/wiki/File:SQ_old_execution_room.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 2025년 사형집행 급증
 
 수년간 사형집행 건수가 감소한 후, 2025년에는 극적인 증가가 나타났다. 플로리다가 15건의 사형집행으로 전국 최다를 기록하였으며, 앨라배마와 텍사스가 각각 5건으로 뒤를 이었다. 대다수는 남부 주에서 이루어졌으며, 그 외 지역은 5건에 그쳤다(애리조나 2건, 인디애나 2건, 미주리 1건).
@@ -123,6 +134,11 @@ lastUpdated: "2026-03-11"
 | **Glossip v. Gross**, 576 U.S. 863 | 2015 | 미다졸람을 사용한 약물주사는 잔인하고 이례적인 처벌에 해당하지 않음; 이의 제기자는 알려지고 이용 가능한 대안 방법을 제시해야 함 |
 | **Glossip v. Oklahoma**, 604 U.S. ___ | 2025 | 검찰의 위법행위로 유죄판결 및 사형선고 파기; 핵심 증인의 정신과적 증거 은폐 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="사형 집행을 중단시켰다가(Furman, 1972) 다시 허용한(Gregg, 1976) 미국 연방대법원" loading="lazy" />
+<figcaption>사형 집행을 중단시켰다가(Furman, 1972) 다시 허용한(Gregg, 1976) 미국 연방대법원<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Kennedy v. Louisiana 판결에 대한 도전
 
 주목할 만한 추세로, 플로리다(2023), 테네시(2024), 아이다호(2025), 앨라배마(2025)가 아동 성범죄에 대해 사형을 부과하는 법률을 제정하여 2008년 연방대법원의 Kennedy v. Louisiana 판결에 직접 도전하고 있다. 이 법률들은 위헌 심사에 직면할 것으로 예상된다.
@@ -137,6 +153,11 @@ lastUpdated: "2026-03-11"
 > ("사형은 폐지된다.")
 
 이 규정은 1949년 5월 23일에 발효되어 독일을 헌법적으로 사형을 폐지한 최초의 국가 중 하나로 만들었다. 제102조는 제1조 및 제20조에 규정된 원칙에 영향을 미치는 헌법개정을 금지하는 제79조 제3항의 "영원조항"(Ewigkeitsklausel)에 의해 보호되며, 법학자들은 제102조가 제1조 제1항에 따른 인간 존엄의 표현이라고 광범위하게 주장한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Pr%C3%A4ambel_Grundgesetz_1949.jpeg/1280px-Pr%C3%A4ambel_Grundgesetz_1949.jpeg" alt="제102조에서 &quot;사형은 폐지된다&quot;고 규정한 1949년 독일 기본법" loading="lazy" />
+<figcaption>제102조에서 &quot;사형은 폐지된다&quot;고 규정한 1949년 독일 기본법<span class="credit">Parlamentarischer Rat, <a href="https://commons.wikimedia.org/wiki/File:Pr%C3%A4ambel_Grundgesetz_1949.jpeg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 역사적 맥락
 
@@ -204,6 +225,11 @@ EU는 1998년 최초의 사형 지침을 채택하였으며, 가장 최근에는
 **Al-Saadoon and Mufdhi v. United Kingdom (2010), Application No. 61498/08:**
 재판소는 영국군이 구금한 두 명의 이라크인 피구금자를 사형에 직면할 수 있는 이라크 당국에 이송한 것이 제3조를 위반하였다고 판시하였다. 주목할 점은, 재판소가 회원국의 일관된 관행과 제6 및 제13의정서의 채택을 통해 협약 제2조가 "모든 상황에서 사형을 금지하도록 개정되었다"고 진술하여, 사형 금지가 기본적인 협약상 생명권의 일부가 되었음을 확인한 것이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="스트라스부르 유럽인권재판소의 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### 유럽평의회 가입 조건
 
 1994년 이래 유럽평의회는 모든 신규 가입국에 가입 조건으로 사형집행의 즉각적 모라토리엄과 특정 기한 내 제6의정서 비준 약속을 요구하였다. 1996년 이러한 약속과 함께 가입하였으나 제6의정서를 비준하지 않은 러시아는 2022년 3월 우크라이나 침공 이후 유럽평의회에서 추방되었다. 벨라루스는 적극적으로 사형을 집행하는 유일한 유럽 국가로 남아 있으며 유럽평의회에 가입한 적이 없다.
@@ -221,6 +247,11 @@ EU는 1998년 최초의 사형 지침을 채택하였으며, 가장 최근에는
 3. **사실상 모라토리엄 (대한민국):** 입법적 변화 없는 행정적 자제로, 법적 불확실성을 야기한다. 사형은 법률에 여전히 존재하고, 사형수는 불확정 상태에 머물며, 모라토리엄은 이론적으로 행정부의 결정으로 철회될 수 있다.
 
 4. **내부 분열이 있는 적극적 존치 (미국):** 폐지와 존치가 공존하는 연방주의적 패치워크로, 일부 주는 폐지하는 반면 다른 주는 대상 범죄와 집행 방법을 확대하는 최근 추세가 나타난다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Capital_punishment_in_the_world.png/1280px-Capital_punishment_in_the_world.png" alt="세계 각국의 사형제도 현황 지도" loading="lazy" />
+<figcaption>세계 각국의 사형제도 현황 지도<span class="credit">Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Capital_punishment_in_the_world.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 법적 교리로서의 인간 존엄
 

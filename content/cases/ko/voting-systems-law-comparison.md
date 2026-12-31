@@ -4,7 +4,8 @@ name: "선거 제도: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["선거법", "헌법", "민주주의 제도"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Stimmzettel_Bundestagswahl_2021_Wahlkreis_217.jpg/1280px-Stimmzettel_Bundestagswahl_2021_Wahlkreis_217.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Stimmzettel_Bundestagswahl_2021_Wahlkreis_217.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Electoral_system"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 선거 제도는 주로 공직선거법, 정당법, 정치자금법에 의해 규율되며, 헌법 제41조(국회 구성)와 제67조(대통령선거)에 헌법적 기초를 둔다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg" alt="서울 여의도의 국회의사당" loading="lazy" />
+<figcaption>혼합형 선거제도로 300명의 의원을 선출하는 서울 여의도의 국회.<span class="credit">Alain Seguin, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **국회의원 선거:** 국회는 300명의 의원으로 구성되며, 이 중 253명은 소선거구 다수대표제로 선출되고, 46명은 폐쇄형 정당명부를 통한 비례대표제로 선출된다. 2020년 개혁은 준연동형 비례대표제를 도입하여, 비례 의석의 일부를 지역구 결과에서 발생하는 불비례성을 보정하는 보상 방식으로 배분하도록 설계되었다.
 
@@ -73,6 +79,11 @@ lastUpdated: "2026-03-11"
 | 뉴욕시 | 2019년 (주민투표) | 시 예비선거 및 보궐선거 | 즉석결선 |
 | 50개 이상 도시 | 다양 | 지방선거 | 즉석결선 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Maine_Ranked_Choice_Ballot.PNG" alt="메인주 선호투표제 투표용지 견본" loading="lazy" />
+<figcaption>유권자가 후보에게 선호 순위를 매기는 메인주의 선호투표제 투표용지.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Maine_Ranked_Choice_Ballot.PNG">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **알래스카 상위 4인 제도:** 알래스카의 2020년 Ballot Measure 2는 독특한 조합을 도입하였다: 당적에 관계없이 모든 후보가 단일 투표용지에 등장하여 상위 4인이 본선에 진출하는 개방형 예비선거와 순위선택 본선거의 결합이다. 이 제도는 2022년 민주당의 Mary Peltola가 전 주지사 Sarah Palin을 물리치고 알래스카 전역구 하원 의석을 차지하는 주목할 만한 결과를 낳았다.
 
 **위헌 심판:** Baber v. Dunlap (D. Me. 2018)에서 연방지방법원은 헌법 제2조에 근거한 이의 제기에 대해 메인주의 RCV 제도를 합헌으로 판결하며, 헌법이 다수대표제를 의무화하지 않는다고 판시하였다. 제1순회항소법원은 금지명령 발부를 거부하였다.
@@ -87,6 +98,11 @@ lastUpdated: "2026-03-11"
 
 독일의 혼합형 비례대표 제도(personalisierte Verhältniswahl)는 세계적으로 영향력이 있으며, 뉴질랜드, 스코틀랜드 등의 선거 제도 모델로 기능하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="연방의회가 있는 베를린 제국의회 의사당" loading="lazy" />
+<figcaption>연방선거법에 따라 선출되는 연방의회가 있는 베를린 제국의회 의사당.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **연방선거법 (Bundeswahlgesetz, BWahlG):** 각 유권자는 두 표를 행사한다: 다수대표제로 선출되는 지역구 후보에 대한 제1투표(Erststimme)와 비례대표를 결정하는 데 사용되는 정당명부에 대한 제2투표(Zweitstimme). 제2투표가 각 정당의 연방의회 전체 의석 비율을 결정하는 주요 요소이다.
 
 **5퍼센트 봉쇄조항 (Sperrklausel):** 정당은 비례대표 배분에 참여하려면 전국적으로 유효 제2투표의 최소 5퍼센트를 획득하거나 최소 3개 지역구에서 직접 당선되어야 한다. 연방헌법재판소는 의회 분열을 방지하기 위해 5퍼센트 봉쇄조항이 헌법적으로 허용된다고 인정하였으며, 가장 최근에는 BVerfGE 82, 322 (1990)에서 확인하였다.
@@ -94,6 +110,11 @@ lastUpdated: "2026-03-11"
 ### 2023년 선거 개혁 (Wahlrechtsreform)
 
 2023년 개혁은 연방의회 축소에 관한 법률(Gesetz zur Verkleinerung des Bundestages)로 제정되어 수십 년 만에 가장 중요한 독일 선거법 변화를 나타냈다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="제국의회 의사당 안의 연방의회 본회의장" loading="lazy" />
+<figcaption>연방의회 본회의장. 2023년 개혁으로 의석 수가 630석으로 고정되었다.<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **문제점:** 연방의회는 명목 598석에서 초과의석(Überhangmandate) -- 정당이 비례적 의석 배분보다 더 많은 지역구 의석을 획득할 때 부여되는 의석 -- 과 비례성 회복을 위한 보정의석(Ausgleichsmandate)으로 인해 2021년 736석으로 팽창하였다.
 
@@ -108,6 +129,11 @@ lastUpdated: "2026-03-11"
 ### 유럽의회 선거
 
 독일은 96명의 유럽의회 의원을 폐쇄형 명부 비례대표제로 선출한다. 연방헌법재판소의 2014년 판결(BVerfGE 135, 259)에서 유럽의회 선거의 3퍼센트 봉쇄조항을 위헌으로 판결한 이후, 독일은 EU의 2018년 직접선거법 개정에서 35석 이상을 선출하는 회원국에 최소 봉쇄조항을 의무화할 때까지 유럽의회 선거에 봉쇄조항이 없었다. 독일은 이후 유럽의회 선거에 2퍼센트 봉쇄조항을 도입하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="스트라스부르 유럽의회 본회의장" loading="lazy" />
+<figcaption>스트라스부르의 유럽의회. 독일은 96명의 의원을 폐쇄형 명부 비례대표제로 선출한다.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## ECHR / EU
 

@@ -4,7 +4,8 @@ name: "船荷証券：法域横断比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "海事・運送法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1f/CARRIER_PIGEON_bill_of_lading%2C_%28clipper_ship%29_1853.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "Printers, <a href=\"https://commons.wikimedia.org/wiki/File:CARRIER_PIGEON_bill_of_lading,_(clipper_ship)_1853.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bill_of_lading"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 韓国の船荷証券制度は、韓国商法（상법）第5編海商（해상）に法典化されており、2007年に韓国海商法を近代化しHague-Visby Rulesとの整合を図るための大幅な改正が行われた。韓国はHague-Visby Rules（1968年議定書）を批准しており、国内規定と並行して条約が直接適用される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Busan_Container_Terminal_2006.jpg/1280px-Busan_Container_Terminal_2006.jpg" alt="釜山港のコンテナターミナル" loading="lazy" />
+<figcaption>韓国最大の港、釜山港のコンテナターミナル。海上物品運送と船荷証券は商法が規律する。<span class="credit">Niels Johannes, <a href="https://commons.wikimedia.org/wiki/File:Busan_Container_Terminal_2006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **海上物品運送（第787条-第851条）：** 商法は運送人に堪航能力注意義務（第794条、감항능력주의의무）を課しており、航海の開始前および開始時に、船舶を堪航状態にし、適切に乗組員を配置し、船舶を装備・供給し、船倉その他の船舶部分を貨物の受領・運送・保存に適した安全な状態にするために相当の注意を払うことを求めている。この義務はHague-Visby Rules第III条(1)を反映している。
 
@@ -96,6 +102,11 @@ lastUpdated: "2026-03-16"
 
 Pomerene Act（49 U.S.C. §§ 80101-80116）は、船荷証券の権利証券としての側面を規律している。流通性のある船荷証券とは、貨物が特定人の指図に託送される旨を記載したものである（§ 80103）。流通性のある船荷証券は裏書および交付により流通させることができ、所持人に譲渡人のすべての権利を移転する（§ 80104）。発行済みの流通性船荷証券の返還なしに貨物を引渡した運送人は、証券が正当に流通された相手方に対して責任を負う（§ 80110）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Bill_of_lading%2C_steamer_Benton%2C_St._Louis%2C_July_28%2C_1890.jpg/1280px-Bill_of_lading%2C_steamer_Benton%2C_St._Louis%2C_July_28%2C_1890.jpg" alt="1890年セントルイスの蒸気船ベントン号の船荷証券" loading="lazy" />
+<figcaption>1890年にセントルイスで蒸気船ベントン号について発行された船荷証券。こうした権原証券は後に1916年のポメリーン船荷証券法の対象となった。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Bill_of_lading,_steamer_Benton,_St._Louis,_July_28,_1890.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 米国における電子船荷証券
 
 米国は電子船荷証券に関する特定の連邦法を制定していない。しかし、49州で採用されたUniform Electronic Transactions Act（UETA）および連邦のE-SIGN Act（15 U.S.C. §§ 7001-7031）が電子記録および電子署名の一般的枠組みを提供している。BOLERO、essDOCS、およびTradeLens（2022年に廃止）などの業界プラットフォームが、契約上のルールブックおよび登録システムを通じて電子船荷証券の利用を促進してきた。
@@ -105,6 +116,11 @@ Pomerene Act（49 U.S.C. §§ 80101-80116）は、船荷証券の権利証券と
 ### 法的枠組み
 
 ドイツは、2013年のSeehandelsrechtsreform（海商法改革法）を通じて海商法を根本的に改革し、HGBの旧態化した第4編をHGB第476条から第619条の近代化された規定に置き換えた。この改革はRotterdam Rulesの枠組みを参考にしているが、ドイツはRotterdam Rulesをまだ批准しておらず、批准済みのHague-Visby Rulesよりも近代的な国内制度が創設された。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Container_Terminal_Burchardkai_-_Hamburg_%282007%29.jpg/1280px-Container_Terminal_Burchardkai_-_Hamburg_%282007%29.jpg" alt="ハンブルク港のブルヒャルトカイ・コンテナターミナル" loading="lazy" />
+<figcaption>ハンブルクのブルヒャルトカイ・コンテナターミナル。船荷証券（Konnossement）を含むドイツ海上運送法は商法典（HGB）第5編に定められている。<span class="credit">Leo Johannes, <a href="https://commons.wikimedia.org/wiki/File:Container_Terminal_Burchardkai_-_Hamburg_(2007).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **運送人責任（HGB § 498）：** 運送人は、責任期間中（受取から引渡しまで）に生じた貨物の滅失・毀損、および引渡遅延について責任を負う。損失、毀損、または遅延が相当の注意を払っても回避できなかった事情により生じ、その結果を防止できなかった場合には免責される（§ 498(2)）。この改革により、従前ドイツ法で認められていた航海上の過失免責が廃止された。
 
@@ -141,6 +157,11 @@ HGB § 504に基づき、運送人の責任は1包装または荷送単位あた
 ### Rotterdam Rules（2008年）
 
 2008年に採択された国際海上物品運送契約に関する国際連合条約（Rotterdam Rules）は、海上物品運送に関する国際法の近代化と統一を目指す最も野心的な試みである。EUは加盟国に条約への署名および批准を奨励しており、オランダ、スペイン、デンマーク、フランスを含む複数のEU加盟国が署名しているが、批准は限定的にとどまっている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Shipping_container_stacks_-_Port_of_Rotterdam_-_2014_-_4.jpg/1280px-Shipping_container_stacks_-_Port_of_Rotterdam_-_2014_-_4.jpg" alt="ロッテルダム港に積まれたコンテナ" loading="lazy" />
+<figcaption>ロッテルダム港のコンテナ。2008年の国連海上物品運送条約（ロッテルダム・ルール）はこの都市の名を冠する。<span class="credit">AgainErick, <a href="https://commons.wikimedia.org/wiki/File:Shipping_container_stacks_-_Port_of_Rotterdam_-_2014_-_4.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **適用範囲（第1条-第7条）：** Rotterdam Rulesは、積地港または陸揚港が締約国にある場合の、一国から他国への運送契約に適用される。特筆すべきは、同条約が港間運送のみならず戸口間運送をカバーし、現代のコンテナ化された複合運送のニーズに対応していることである。
 

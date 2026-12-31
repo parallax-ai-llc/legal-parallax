@@ -4,7 +4,8 @@ name: "Hydraulic Fracturing: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Energierecht", "Umweltrecht", "Naturressourcen"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Marcellus_Shale_Gas_Drilling_Tower_1.jpg/1280px-Marcellus_Shale_Gas_Drilling_Tower_1.jpg"
+imageCredit: "Ruhrfisch, <a href=\"https://commons.wikimedia.org/wiki/File:Marcellus_Shale_Gas_Drilling_Tower_1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hydraulic_fracturing"
 lastUpdated: "2026-03-11"
@@ -45,6 +46,11 @@ Die Ausweitung des US-Fracking kam Südkorea direkt zugute, indem die Versorgung
 ### Pohang-Erdbeben und induzierte Seismizität
 
 Obwohl nicht spezifisch mit Hydraulic Fracturing zusammenhängend, wurde das Erdbeben von Pohang im Jahr 2017 (Magnitude 5,4) -- Südkoreas zweitstärkstes registriertes Erdbeben -- durch ein Enhanced-Geothermal-System-Projekt (EGS) verursacht, das Hochdruck-Flüssigkeitsinjektionstechniken verwendete, die Fracking ähneln. Eine Regierungsuntersuchung bestätigte den Kausalzusammenhang im Jahr 2019, was zur Einstellung des Pohang-EGS-Projekts und zu einem gesteigerten öffentlichen Bewusstsein für die Risiken induzierter Seismizität im Zusammenhang mit unterirdischer Flüssigkeitsinjektion führte. Der Vorfall hat erhebliche öffentliche Skepsis gegenüber jeglicher Technologie mit unterirdischer Hochdruck-Flüssigkeitsinjektion geschaffen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Pohang_Heunghae_building-4.jpg/1280px-Pohang_Heunghae_building-4.jpg" alt="Ein beim Erdbeben 2017 beschädigtes Gebäude in Heunghae (Pohang); eine Regierungskommission brachte das Beben mit einem nahen Geothermiekraftwerk in Verbindung" loading="lazy" />
+<figcaption>Ein beim Erdbeben 2017 beschädigtes Gebäude in Heunghae (Pohang); eine Regierungskommission brachte das Beben mit einem nahen Geothermiekraftwerk in Verbindung<span class="credit">Sim1992, <a href="https://commons.wikimedia.org/wiki/File:Pohang_Heunghae_building-4.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Rechtliche Haftung für induzierte Seismizität
 
@@ -119,6 +125,11 @@ Die Energiekrise von 2022, ausgelöst durch den Stopp russischer Gaslieferungen,
 
 Im Januar 2014 gab die Europäische Kommission eine unverbindliche Empfehlung zu Mindestgrundsätzen für die Exploration und Gewinnung von Kohlenwasserstoffen (wie Schiefergas) unter Einsatz von Hochvolumen-Hydraulic Fracturing heraus. Zentrale Grundsätze umfassen:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission" loading="lazy" />
+<figcaption>Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 - Strategische Umweltprüfung vor Erteilung von Explorations- oder Produktionslizenzen
 - Umweltverträglichkeitsprüfung für jedes Projekt
 - Baseline-Überwachung von Grundwasser, Luftqualität, Seismizität und Biodiversität vor Beginn der Operationen
@@ -147,6 +158,11 @@ Die Empfehlung wurde nach der Entschließung des Europäischen Parlaments von 20
 ### EGMR-Umweltrechte und Fracking
 
 Der EGMR hat keinen Fall entschieden, der sich unmittelbar mit Hydraulic Fracturing befasst, doch seine Rechtsprechung zu Umweltrechten bietet einen anwendbaren Rahmen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Tatar gegen Rumänien (Beschwerde Nr. 67021/01, 2009):** Der Gerichtshof stellte einen Verstoß gegen Artikel 8 fest, als rumänische Behörden die Umweltrisiken einer Goldbergbauoperation mit Natriumcyanid in der Nähe der Wohnungen der Beschwerdeführer nicht angemessen bewertet und gemindert hatten. Der Gerichtshof entschied, dass Behörden vor der Genehmigung potenziell gefährlicher Tätigkeiten verpflichtet sind, Umweltrisiken zu bewerten und der Öffentlichkeit Zugang zu relevanten Umweltinformationen zu gewähren.
 

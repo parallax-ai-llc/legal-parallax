@@ -4,7 +4,8 @@ name: "살인법: 다국적 비교 분석"
 date: "2025-02-25"
 nationality: "글로벌"
 occupation: ["법률 분석", "형법", "비교법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Murder"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-11"
 
 **Glossip v. Oklahoma, 604 U.S. ___ (2025):** 연방대법원은 리처드 글로십의 살인 유죄판결과 사형 선고를 파기하였으며, 검찰이 핵심 증인이 정신과 의사를 만난 적이 없다고 거짓 증언하도록 허용하면서 양극성 장애 진단과 리튬 처방에 관한 증거를 은폐하여 적법절차를 위반하였다고 판시하였다. Sotomayor 대법관이 Roberts, Kagan, Kavanaugh, Jackson과 함께 다수의견을 작성하면서, 은폐된 정신의학적 증거가 글로십을 청부살인에 연결하는 유일한 증인의 신뢰성을 훼손하기 때문에 중요하다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="2025년 리처드 글로십의 살인 유죄 판결을 파기한 미국 연방대법원" loading="lazy" />
+<figcaption>2025년 리처드 글로십의 살인 유죄 판결을 파기한 미국 연방대법원<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Dempsey v. State (Georgia, 2026):** 조지아 대법원은 전적으로 정황증거와 디지털 증거에 기초한 중범죄 살인 유죄판결을 유지하였다 -- 특히 피고인의 인스타그램 계정이 두 사망에 앞선 마약 거래와 연결되었다. 목격자가 피고인을 식별하지 않았고, 물적 증거가 피고인을 현장에 배치하지 못하였다.
 
 ### 사형
@@ -66,6 +72,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일 형법은 모살(Mord, 형법 제211조)과 고살(Totschlag, 형법 제212조) 사이에 독특하게 뚜렷한 구분을 두고 있다. 보통법 체계와 달리, 이 구분은 사전 계획이 아닌 특정 "모살 특성"의 존재에 기초한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="카를스루에의 연방대법원(BGH)" loading="lazy" />
+<figcaption>카를스루에의 연방대법원(BGH)<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 **Mord (제211조) -- 의무적 무기징역**, 살인자가 다음의 동기로 행위한 경우:
 - 살인 쾌락, 성적 만족, 탐욕, 또는 기타 비열한 동기
@@ -96,6 +107,11 @@ ECHR은 국가가 국가 공인 살인을 단순히 금지하는 것을 넘어�
 ### 주요 판례
 
 **McCann v. United Kingdom (1995):** 영국 SAS 대원들이 지브롤타에서 IRA 대원 3명을 사살하였다. 법원은 대원들의 즉각적 위협에 대한 솔직한 믿음은 합리적이었으나, 작전의 전반적 계획과 통제가 불비례적 무력을 사용하여 제2조를 위반하였다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Osman v. United Kingdom (1998):** 스토커가 경찰이 반복적 살해 위협에 대해 조치를 취하지 않은 후 신청인의 남편을 살해하였다. 법원은 당국이 실제적이고 즉각적인 위협을 알았거나 알았어야 했을 때 생명을 보호하기 위한 예방적 작전 조치를 취할 적극적 의무가 국가에 있음을 확립하였다.
 

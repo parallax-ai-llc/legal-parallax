@@ -4,7 +4,8 @@ name: "遡及立法の禁止：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "憲法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Berlin_Wall_death_strip%2C_1977.jpg/1280px-Berlin_Wall_death_strip%2C_1977.jpg"
+imageCredit: "George Garrigues (GeorgeLouis), <a href=\"https://commons.wikimedia.org/wiki/File:Berlin_Wall_death_strip,_1977.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ex_post_facto_law"
 lastUpdated: "2026-03-16"
@@ -51,6 +52,11 @@ lastUpdated: "2026-03-16"
 
 **憲法裁判所決定 96Hun-Ka2（1998年）（税の遡及効）：** 裁判所は、法の制定前に得た所得に増税率を適用する遡及的税規定を違憲と判断した。裁判所はこれが真正遡及立法に当たり、法的安定性の原則および正当な期待の保護に違反すると判示した。裁判所は、遡及的税法は、納税者が既存の税法に基づいて自らの活動を計画するため、特に厳格な審査を受けるべきであると確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="ソウルの韓国憲法裁判所。" loading="lazy" />
+<figcaption>ソウルの韓国憲法裁判所。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **憲法裁判所決定 2001Hun-Ba36（2004年）（年金改革）：** 裁判所は、すでに年金制度に加入している者の将来の給付を削減する年金改革立法を支持し、これを進行中の法律関係に影響を与える不真正遡及立法と性格づけた。裁判所は比例性分析を適用し、十分な経過措置が含まれていることを条件に、財政の持続可能性に対する公益が予想される年金水準の維持に対する個人の利益を上回ると判断した。
 
 **憲法裁判所決定 2013Hun-Ba168（2015年）（刑事量刑）：** 裁判所は加重刑事量刑ガイドラインの遡及適用を扱い、第13条第1項は新たな刑事犯罪の創設のみならず、既存の犯罪に対する刑罰の遡及的加重も禁止すると判示した。この禁止は絶対的であり、いかなる例外も認められない。
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-16"
 ### 事後法禁止条項の判例法
 
 **Stogner v. California, 539 U.S. 607 (2003)：** 裁判所は5対4で、公訴時効が既に満了した児童性的虐待事件の刑事訴追を復活させるカリフォルニア州法が事後法禁止条項に違反すると判示した。公訴時効が既に満了した事件に適用することは遡及的刑事立法を構成するとした。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の米国連邦最高裁判所。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Smith v. Doe, 538 U.S. 84 (2003)：** 裁判所は、アラスカ州の性犯罪者登録法は本質的に刑罰ではないため、法の制定前に有罪判決を受けた犯罪者に遡及的に適用しても事後法禁止条項に違反しないと判示した。裁判所はKennedy v. Mendoza-Martinez（1963年）の多要素テストを適用して規制的措置と刑罰的措置を区別した。
 
@@ -154,6 +165,11 @@ BVerfGが認める例外：
 
 **BVerfGE 95, 96（1996年）（Mauerschützen/国境警備兵）：** 裁判所は、ベルリンの壁を越えようとした者を射殺したDDR国境警備兵の有罪判決を支持し、殺害は適正に解釈されたDDR法および国際人権義務に違反しており、DDR体制がそのような射殺を実際には奨励していたとしても同様であると判示した。裁判所は、遡及効禁止はそれ自体が違法であった国家実務への信頼に基づいて形成された期待を保護しないと判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/East_Berlin_Death_Strip_seen_from_Axel_Springer_Building_1984.jpg/1280px-East_Berlin_Death_Strip_seen_from_Axel_Springer_Building_1984.jpg" alt="1984年のベルリンの壁の国境地帯。壁での射殺事件は統一後に訴追された。" loading="lazy" />
+<figcaption>1984年のベルリンの壁の国境地帯。壁での射殺事件は統一後に訴追された。<span class="credit">GeorgeLouis, <a href="https://commons.wikimedia.org/wiki/File:East_Berlin_Death_Strip_seen_from_Axel_Springer_Building_1984.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### ECHR第7条
@@ -167,6 +183,11 @@ BVerfGが認める例外：
 ### ECtHR判例法
 
 **S.W. v. United KingdomおよびC.R. v. United Kingdom（申立番号20166/92および20190/92、1995年）：** 裁判所は、第7条は婚姻内強姦免責の廃止を含む刑法の段階的な判例法的発展を禁止しないと判示した。裁判所は、その発展が犯罪の本質と整合し、合理的に予見し得たものである限り、刑法が司法の解釈を通じて段階的に明確化され得ることを認めた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7c/Piece_of_Berlin_Wall_in_front_of_the_European_Court_of_Human_Rights%2C_Strasbourg.jpg" alt="シュトレレッツ、ケスラー、クレンツ対ドイツ事件を判断した欧州人権裁判所前のベルリンの壁の断片。" loading="lazy" />
+<figcaption>シュトレレッツ、ケスラー、クレンツ対ドイツ事件を判断した欧州人権裁判所前のベルリンの壁の断片。<span class="credit">francois from Strasbourg, france, <a href="https://commons.wikimedia.org/wiki/File:Piece_of_Berlin_Wall_in_front_of_the_European_Court_of_Human_Rights,_Strasbourg.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Streletz, Kessler and Krenz v. Germany（申立番号34044/96、35532/97、44801/98、大法廷 2001年）：** 裁判所は国境射殺体制に関する旧DDR高官の有罪判決を支持し、第7条第2項を適用して、当該行為は国際法および適正に解釈されたDDR法の下で犯罪であったと認定した。この判決はBVerfGのMauerschützen判例法に並行するものである。
 

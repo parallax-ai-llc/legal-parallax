@@ -4,7 +4,8 @@ name: "Healthcare Systems: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Health Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg"
+imageCredit: "Stefan Schäfer, Lich, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Universal_health_care"
 lastUpdated: "2026-03-17"
@@ -45,6 +46,11 @@ China's BMI system evolved through three separate schemes that have been progres
 
 In 2016, the State Council issued the "Opinions on Integrating the Basic Medical Insurance Systems for Urban and Rural Residents" (Guofa [2016] No. 3), directing the merger of NRCMS and URBMI into the Urban-Rural Resident Basic Medical Insurance (URRBMI). This consolidation, largely completed by 2019, eliminated the urban-rural coverage disparity and standardized benefits. The per capita government subsidy for URRBMI reached 640 RMB in 2023.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/OPD_Hall%2CXianyue_Hospital.jpg/1280px-OPD_Hall%2CXianyue_Hospital.jpg" alt="The outpatient hall of Xianyue Hospital in Xiamen, China." loading="lazy" />
+<figcaption>The outpatient hall of Xianyue Hospital in Xiamen, China.<span class="credit">HualinXMN, <a href="https://commons.wikimedia.org/wiki/File:OPD_Hall,Xianyue_Hospital.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### The National Healthcare Security Administration (NHSA)
 
 The 2018 State Council institutional reform created the National Healthcare Security Administration (guojia yiliao baozhang ju), a vice-ministerial-level agency directly under the State Council. The NHSA consolidated functions previously dispersed across the Ministry of Human Resources and Social Security, the National Health Commission, the National Development and Reform Commission, and the Ministry of Civil Affairs. The NHSA administers BMI funds, negotiates drug prices (achieving dramatic reductions through centralized bulk procurement), manages the National Reimbursement Drug List (NRDL), and oversees the Medical Assistance program for low-income populations.
@@ -70,6 +76,11 @@ However, the Supreme Court of India has progressively read the right to health i
 - **Consumer Education and Research Centre v. Union of India (1995 AIR SC 922):** The Court held that the right to health and medical care is a fundamental right under Article 21 read with Articles 39(e), 41, and 43 of the DPSP.
 
 - **Mohd. Ahmed (Minor) v. Union of India (2014 (3) SCALE 651):** Reinforced the state's obligation to provide healthcare facilities to all citizens, particularly children.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/AIIMS_central_lawn.jpg" alt="The All India Institute of Medical Sciences (AIIMS) in New Delhi, the flagship public hospital." loading="lazy" />
+<figcaption>The All India Institute of Medical Sciences (AIIMS) in New Delhi, the flagship public hospital.<span class="credit">Dr.saptarshi, <a href="https://commons.wikimedia.org/wiki/File:AIIMS_central_lawn.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB-PMJAY)
 
@@ -107,6 +118,11 @@ The Constitutional Court has given teeth to this provision through several landm
 
 - **Madala Mapasa Mankayi v. AngloGold Ashanti Ltd (2011 (3) SA 237 (CC)):** The Court allowed silicosis claims by mineworkers against their employer, opening the door to massive class-action litigation (the 2018 Tshiamiso Trust settlement of approximately ZAR 5 billion for affected gold miners).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Constitutional_Court%2C_Constitution_Hill%2C_Johannesburg10.jpg" alt="Inside the Constitutional Court of South Africa, which ordered the state to provide HIV medicines in Treatment Action Campaign (2002)." loading="lazy" />
+<figcaption>Inside the Constitutional Court of South Africa, which ordered the state to provide HIV medicines in Treatment Action Campaign (2002).<span class="credit">Olaniyan Olushola, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court,_Constitution_Hill,_Johannesburg10.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### South Africa's National Health Insurance Act (2024)
 
 President Cyril Ramaphosa signed the National Health Insurance Act (Act No. 20 of 2024) on May 15, 2024, establishing the legal framework for a single-payer, single-purchaser universal healthcare system. Key provisions include:
@@ -137,6 +153,11 @@ Brazil's 1988 Constitution, drafted during the democratic transition after 21 ye
 
 Articles 197-200 establish the Unified Health System (Sistema Unico de Saude, SUS), organized around three principles: universality (universalidade), comprehensiveness (integralidade), and equity (equidade). The Organic Health Law (Lei No. 8.080 of September 19, 1990) and the Social Participation Law (Lei No. 8.142 of December 28, 1990) operationalize the constitutional framework, establishing decentralized management with three levels (federal, state, municipal), social participation through health councils (conselhos de saude), and financing through the social security budget.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Hospital_das_Cl%C3%ADnicas_%2828728717957%29.jpg/1280px-Hospital_das_Cl%C3%ADnicas_%2828728717957%29.jpg" alt="Hospital das Clínicas in São Paulo, a major public teaching hospital in the SUS network." loading="lazy" />
+<figcaption>Hospital das Clínicas in São Paulo, a major public teaching hospital in the SUS network.<span class="credit">Governo do Estado de São Paulo, <a href="https://commons.wikimedia.org/wiki/File:Hospital_das_Cl%C3%ADnicas_(28728717957).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### Judicialization of Healthcare (Judicializacao da Saude)
 
 Brazil has experienced the most extensive judicialization of health rights in the world. Brazilian courts receive hundreds of thousands of health-related lawsuits annually, with individual litigants seeking judicial orders (tutela antecipada) compelling the state to provide specific medications, treatments, or procedures not included in SUS protocols. The Federal Supreme Court (Supremo Tribunal Federal, STF) has addressed this phenomenon in several landmark decisions:
@@ -163,6 +184,11 @@ The constitutional basis lies in Article 28H(1) of the 1945 Constitution (as ame
 
 JKN operates through three participant categories: (1) Penerima Bantuan Iuran (PBI) -- premium assistance beneficiaries whose contributions are paid by the government (covering approximately 96.8 million poor and near-poor individuals as of 2024); (2) Pekerja Penerima Upah (PPU) -- salaried workers whose premiums are shared between employer and employee; and (3) Pekerja Bukan Penerima Upah (PBPU) -- independent workers who pay their own premiums.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Bpjs_kesehatan_office_soreang.jpg/1280px-Bpjs_kesehatan_office_soreang.jpg" alt="A BPJS Kesehatan office in Soreang, West Java; the agency administers Indonesia's JKN scheme." loading="lazy" />
+<figcaption>A BPJS Kesehatan office in Soreang, West Java; the agency administers Indonesia's JKN scheme.<span class="credit">Ilham jayakesuma, <a href="https://commons.wikimedia.org/wiki/File:Bpjs_kesehatan_office_soreang.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Indonesian Constitutional Court Review
 
 The Indonesian Constitutional Court (Mahkamah Konstitusi, MK) has played an important role in shaping JKN policy. In Decision No. 7/PUU-XVIII/2020, the MK reviewed the constitutionality of Presidential Regulation No. 75 of 2019, which had increased JKN premiums by 100% for most participant categories. While upholding the government's authority to adjust premiums, the MK held that the premium increase process must comply with principles of transparency, participation, and accountability, and struck down the premium increase for PBI participants as disproportionately burdening the poor.
@@ -185,6 +211,11 @@ The Philippines' Universal Health Care Act (Republic Act No. 11223, signed Febru
 PhilHealth (Philippine Health Insurance Corporation), established under Republic Act No. 7875 (National Health Insurance Act of 1995), serves as the implementing agency. The UHC Act increased the premium rate from 2.75% to a target of 5% of monthly income by 2025 (Section 10), with premium subsidies for indigent members funded through sin taxes on tobacco and alcohol (Republic Act No. 10351, Sin Tax Reform Law of 2012, and RA 11346, 2019 amendment).
 
 The Philippine Supreme Court has addressed health rights through several mechanisms, including the Writ of Amparo (A.M. No. 07-9-12-SC, 2007) for threats to life and security, and the Writ of Kalikasan (A.M. No. 09-6-8-SC, 2010) for environmental health. In Pharmaceutical and Health Care Association of the Philippines v. Duque (2007, G.R. No. 173034), the Supreme Court upheld the validity of Executive Order No. 51 implementing the International Code of Marketing of Breast-Milk Substitutes, affirming the state's authority to regulate health-related commercial practices.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/PhilHealth_branch_at_Parkmall_%282026-01-05%29.jpg/1280px-PhilHealth_branch_at_Parkmall_%282026-01-05%29.jpg" alt="A PhilHealth branch office in Mandaue City, Cebu." loading="lazy" />
+<figcaption>A PhilHealth branch office in Mandaue City, Cebu.<span class="credit">Wide Awake!, <a href="https://commons.wikimedia.org/wiki/File:PhilHealth_branch_at_Parkmall_(2026-01-05).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

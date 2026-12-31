@@ -4,7 +4,8 @@ name: "同性婚姻：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较"
 occupation: ["宪法", "家庭法", "LGBTQ+权利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Obergefell_v._Hodges_Decision_Announced_%E2%80%94_June_26%2C_2015_%2819183483666%29.jpg/1280px-Obergefell_v._Hodges_Decision_Announced_%E2%80%94_June_26%2C_2015_%2819183483666%29.jpg"
+imageCredit: "Matt Popovich from Washington, DC, United States, <a href=\"https://commons.wikimedia.org/wiki/File:Obergefell_v._Hodges_Decision_Announced_%E2%80%94_June_26,_2015_(19183483666).jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Same-sex_marriage"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 
 韩国《民法》（민법）并未明确将婚姻定义为男女之间的结合，但在其婚姻条款（第807-833条）中通篇使用了性别化的术语（남편/아내，丈夫/妻子），行政实践一贯将婚姻解释为异性专属。同性婚姻不会被地方区厅登记，也没有法院命令登记同性婚姻。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Seoul_Queer_Pride_Parade_2019%2C_Gwanghwamun_Plaza.jpg/1280px-Seoul_Queer_Pride_Parade_2019%2C_Gwanghwamun_Plaza.jpg" alt="2019年在光化门广场举行的首尔酷儿文化节游行。" loading="lazy" />
+<figcaption>2019年在光化门广场举行的首尔酷儿文化节游行。<span class="credit">Gaberoonie, <a href="https://commons.wikimedia.org/wiki/File:Seoul_Queer_Pride_Parade_2019,_Gwanghwamun_Plaza.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 大法院医疗保险裁决（2023年）
 
 2023年7月20日，大法院（대법원）在苏成旭和金勇敏案中作出了具有里程碑意义的裁决，裁定国民健康保险公团（국민건강보험공단）非法撤销了金勇敏伴侣苏成旭的被抚养配偶医疗保险资格。法院裁定这对伴侣的关系就医疗保险目的而言构成"事实婚姻关系"（사실혼 관계），这是韩国最高法院首次承认同性伴侣关系赋予任何类似于婚姻的法律权利。
@@ -51,6 +57,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 **Obergefell v. Hodges, 576 U.S. 644 (2015)：** 最高法院以5比4裁定，第十四修正案要求所有州许可同性婚姻并承认在其他州合法缔结的同性婚姻。肯尼迪大法官的多数意见基于四项原则：个人在亲密选择方面的自主权、婚姻对已缔结伴侣的独特重要性、婚姻作为对儿童和家庭的保障以及婚姻作为国家社会秩序的基石。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Jim_Obergefell.jpg" alt="Obergefell v. Hodges案(2015年)的首席原告吉姆·奥贝格费尔。" loading="lazy" />
+<figcaption>Obergefell v. Hodges案(2015年)的首席原告吉姆·奥贝格费尔。<span class="credit">Elvert Barnes, <a href="https://commons.wikimedia.org/wiki/File:Jim_Obergefell.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **《尊重婚姻法》（RFMA），Pub. L. 117-228 (2022)：** 于2022年12月13日颁布，该法案废除了《婚姻保护法》（DOMA），要求联邦政府和所有州承认在缔结地合法有效的婚姻。该法还规定宗教组织及其附属实体无需主持或庆祝与其宗教信仰相冲突的婚姻，且不得因拒绝而丧失免税地位。
 
@@ -75,6 +86,11 @@ Obergefell案之后，同性伴侣在联邦法和州法下所有受婚姻状况�
 
 德国自2017年10月1日《同性婚姻权利法》（Gesetz zur Einführung des Rechts auf Eheschließung für Personen gleichen Geschlechts）生效以来，同性婚姻合法。该法修改了《民法典》（Bürgerliches Gesetzbuch，BGB）第1353条第1款，规定："婚姻由不同性别或同性的两人终身缔结。"
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Erste_gleichgeschlechtliche_Eheschlie%C3%9Fung_am_1._Oktober_2017_31.jpg/1280px-Erste_gleichgeschlechtliche_Eheschlie%C3%9Fung_am_1._Oktober_2017_31.jpg" alt="2017年10月1日“全民婚姻”法生效当天,德国首批同性婚礼之一。" loading="lazy" />
+<figcaption>2017年10月1日“全民婚姻”法生效当天,德国首批同性婚礼之一。<span class="credit">This image is a work by Wikipedia and Wikimedia Commons user C.Suthorn. When reusing,…, <a href="https://commons.wikimedia.org/wiki/File:Erste_gleichgeschlechtliche_Eheschlie%C3%9Fung_am_1._Oktober_2017_31.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 注册生活伴侣关系（2001-2017年）
 
 在婚姻平等之前，2001年颁布的《生活伴侣关系法》（Lebenspartnerschaftsgesetz，LPartG）为同性伴侣提供了注册生活伴侣关系。联邦宪法法院逐步扩大了生活伴侣的权利，使其几乎与婚姻持平：
@@ -98,6 +114,11 @@ Obergefell案之后，同性伴侣在联邦法和州法下所有受婚姻状况�
 ### 欧洲人权法院判例
 
 **Schalk and Kopf v. Austria（申请号30141/04，2010年）：** 法院裁定《欧洲人权公约》第12条不要求各国对同性伴侣开放婚姻，指出第12条中"男女"的措辞不必被解释为排他性地要求不同性别伴侣，但同性婚姻问题属于裁量余地范围。法院还首次裁定处于稳定关系中的同性伴侣属于第8条"家庭生活"的概念范畴。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。该院就同性伴侣法律承认问题作出了Oliari and Others v. Italy案(2015年)判决。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。该院就同性伴侣法律承认问题作出了Oliari and Others v. Italy案(2015年)判决。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Oliari and Others v. Italy（申请号18766/11，2015年）：** 法院裁定意大利未能为同性伴侣提供任何形式的法律承认违反了第8条，承认了为同性伴侣关系提供法律承认框架的积极义务。这是法院首次裁定一个国家有义务为同性伴侣创建法律承认制度。
 

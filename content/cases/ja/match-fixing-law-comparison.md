@@ -4,7 +4,8 @@ name: "八百長とスポーツ腐敗：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "スポーツ法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Betting_Shop%2C_Castlewellan%2C_December_2009.JPG/1280px-Betting_Shop%2C_Castlewellan%2C_December_2009.JPG"
+imageCredit: "Ardfern, <a href=\"https://commons.wikimedia.org/wiki/File:Betting_Shop,_Castlewellan,_December_2009.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Match_fixing"
 lastUpdated: "2026-03-16"
@@ -68,6 +69,11 @@ lastUpdated: "2026-03-16"
 ### Murphy v. NCAA判決後の状況
 
 最高裁判所のMurphy v. National Collegiate Athletic Association, 584 U.S. 453 (2018)における判決は、プロ・アマチュアスポーツ保護法（PASPA, 28 U.S.C. § 3701-3704）を修正第10条の反命令原則に違反するとして無効とした。これにより各州がスポーツ賭博を合法化する道が開かれ、2025年までに38州以上およびコロンビア特別区が何らかの形式の合法スポーツ賭博を認可している。合法スポーツ賭博の拡大は、（規制された賭博事業者の不審活動報告を通じた）公正性の監視を促進すると同時に、潜在的な腐敗の表面積を拡大させている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Murphy v. NCAA(2018年)で連邦のスポーツ賭博禁止法を違憲とした米国連邦最高裁判所" loading="lazy" />
+<figcaption>Murphy v. NCAA(2018年)で連邦のスポーツ賭博禁止法を違憲とした米国連邦最高裁判所<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 州レベルの公正性措置には以下が含まれる：
 

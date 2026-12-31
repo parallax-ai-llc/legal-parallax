@@ -4,7 +4,8 @@ name: "地球工程治理：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["环境法", "国际法", "气候政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Pinatubo91eruption_plume.jpg/1280px-Pinatubo91eruption_plume.jpg"
+imageCredit: "Dave Harlow, USGS, <a href=\"https://commons.wikimedia.org/wiki/File:Pinatubo91eruption_plume.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Climate_engineering"
 lastUpdated: "2026-03-11"
@@ -91,6 +92,11 @@ lastUpdated: "2026-03-11"
 
 TAB就地球工程治理发布了两份具有影响力的报告：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bundestag_Plenarsaal_24.06.2023_1.jpg/1280px-Bundestag_Plenarsaal_24.06.2023_1.jpg" alt="德国联邦议院全体会议厅；其技术评估办公室（TAB）曾就地球工程发表报告。" loading="lazy" />
+<figcaption>德国联邦议院全体会议厅；其技术评估办公室（TAB）曾就地球工程发表报告。<span class="credit">Chaddy, <a href="https://commons.wikimedia.org/wiki/File:Bundestag_Plenarsaal_24.06.2023_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **TAB报告第152号（2012年）——"地球工程"：**该全面评估审查了CDR和SRM技术的技术可行性、风险和治理挑战。报告结论指出SRM技术因其跨境效应和单边部署的可能性而引发根本性治理挑战，并建议基于预防原则建立国际治理框架。
 
 **TAB报告（2022年）——"气候工程再审视"：**更新的评估审查了2012年以来地球工程技术和治理的演变，指出鉴于减排进展不足，CDR部署日益紧迫，同时重申了对SRM治理空白的关切。
@@ -117,6 +123,11 @@ TAB就地球工程治理发布了两份具有影响力的报告：
 
 2013年《伦敦议定书》（《防止倾倒废物及其他物质海洋污染公约》1996年议定书）修正案新增了第6bis条，专门涉及海洋地球工程。该修正案为海洋气候干预建立了监管框架，要求评估框架和许可制度。最初聚焦于海洋施肥，该框架于2023年扩展至涵盖其他海洋地球工程技术。由于批准数量不足，该修正案尚未生效。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/NASA_satellite_view_of_Southern_Ocean_phytoplankton_bloom.jpg/1280px-NASA_satellite_view_of_Southern_Ocean_phytoplankton_bloom.jpg" alt="南大洋的浮游植物大量繁殖。海洋铁施肥试图引发此类繁殖，受2013年《伦敦议定书》修正案规制。" loading="lazy" />
+<figcaption>南大洋的浮游植物大量繁殖。海洋铁施肥试图引发此类繁殖，受2013年《伦敦议定书》修正案规制。<span class="credit">NASA, <a href="https://commons.wikimedia.org/wiki/File:NASA_satellite_view_of_Southern_Ocean_phytoplankton_bloom.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### UNFCCC和《巴黎协定》
 
 《联合国气候变化框架公约》（1992年）和《巴黎协定》（2015年）均未明确涉及地球工程。但若干条款具有相关性：
@@ -137,6 +148,11 @@ TAB就地球工程治理发布了两份具有影响力的报告：
 
 **KlimaSeniorinnen v. Switzerland案（申请号53600/20，大审判庭2024年4月9日判决）：**大审判庭认定违反了ECHR第8条，裁定瑞士未通过建立充分的可量化温室气体减排目标和时间表来履行其积极义务。虽然未直接涉及地球工程，但这一里程碑式裁决确立了各国承担采取有效气候行动的可执行义务，这可能影响未来关于各国是否必须或被允许将地球工程作为其气候应对措施一部分的决定。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="在瑞士气候老年妇女协会诉瑞士案（2024年）中确认国家气候保护义务的欧洲人权法院。" loading="lazy" />
+<figcaption>在瑞士气候老年妇女协会诉瑞士案（2024年）中确认国家气候保护义务的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 比较分析
 
 ### 治理空白
@@ -146,6 +162,11 @@ TAB就地球工程治理发布了两份具有影响力的报告：
 ### CDR与SRM治理方式的分化
 
 CDR和SRM的治理方式之间正出现明显分化。CDR技术日益被纳入现有监管框架：韩国的《碳中和法》、美国的45Q税收抵免和欧盟CCS指令均为CDR部署提供了法律路径。SRM技术基本上仍处于无治理状态，只有CBD暂停令和初步阶段的OSTP研究计划提供了某种框架。这种分化既反映了CDR在政治上的相对可接受性，也反映了两种方式根本不同的风险特征。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Climeworks-Anlage.jpg/1280px-Climeworks-Anlage.jpg" alt="2015年在伯尔尼展出的Climeworks直接空气捕集装置，是二氧化碳移除（CDR）技术的一例。" loading="lazy" />
+<figcaption>2015年在伯尔尼展出的Climeworks直接空气捕集装置，是二氧化碳移除（CDR）技术的一例。<span class="credit">TRx340, <a href="https://commons.wikimedia.org/wiki/File:Climeworks-Anlage.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 预防性方式与创新方式
 

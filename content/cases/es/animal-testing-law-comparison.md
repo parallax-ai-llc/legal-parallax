@@ -4,7 +4,8 @@ name: "Experimentación con Animales: Comparación Interjurisdiccional"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Análisis Jurídico", "Derecho Penal", "Derecho Comparado"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Lab_mice_436262.jpg/1280px-Lab_mice_436262.jpg"
+imageCredit: "Understanding Animal Research, <a href=\"https://commons.wikimedia.org/wiki/File:Lab_mice_436262.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Animal_testing"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ El número de animales de laboratorio utilizados en Corea continúa aumentando a
 
 **Animal Welfare Act (AWA):** El estatuto federal principal. La definición de "animal" de la AWA excluye explícitamente "aves, ratas del género Rattus y ratones del género Mus criados para uso en investigación." Esta exclusión es uno de los aspectos más criticados de la ley estadounidense de ensayos con animales.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="El Capitolio de los Estados Unidos, sede del Congreso, en Washington D. C." loading="lazy" />
+<figcaption>El Capitolio de los Estados Unidos, sede del Congreso, en Washington D. C.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **FDA Modernization Act 2.0 (2022):** Enmendó la Federal Food, Drug, and Cosmetic Act para eliminar el requisito de que los medicamentos sean ensayados en animales antes de los ensayos clínicos humanos, permitiendo a los patrocinadores utilizar métodos de ensayo alternativos incluyendo ensayos basados en células, tecnología de órgano en chip y modelado computacional.
 
 ## Alemania
@@ -62,6 +68,11 @@ El número de animales de laboratorio utilizados en Alemania ha disminuido: de a
 ### Reglamento (CE) Nº 1223/2009 sobre Productos Cosméticos
 
 **Artículo 18:** Prohíbe la comercialización de productos cosméticos donde la formulación final o los ingredientes hayan sido objeto de ensayos con animales. La prohibición fue implementada en fases: 2004 (prohibición de ensayos para productos terminados), 2009 (prohibición de ensayos para ingredientes) y marzo 2013 (prohibición de comercialización completa).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="El edificio Berlaymont en Bruselas, sede de la Comisión Europea." loading="lazy" />
+<figcaption>El edificio Berlaymont en Bruselas, sede de la Comisión Europea.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## Estadísticas sobre Uso de Animales de Laboratorio
 

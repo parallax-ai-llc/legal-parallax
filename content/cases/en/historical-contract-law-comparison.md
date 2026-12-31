@@ -4,7 +4,8 @@ name: "Contract Law: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Contract Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Microcosm_of_London_Plate_022_-_Court_of_Chancery%2C_Lincoln%27s_Inn_Hall_edited.jpg"
+imageCredit: "Thomas Rowlandson and Augustus Charles Pugin, <a href=\"https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_022_-_Court_of_Chancery,_Lincoln%27s_Inn_Hall_edited.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/History_of_contract_law"
 lastUpdated: "2026-03-16"
@@ -40,6 +41,11 @@ Mesopotamian contracts were overwhelmingly written on clay tablets in cuneiform 
 
 **Lease and hire contracts**: Sections 42-65 (agricultural leases), 228-233 (construction contracts), and 257-274 (employment contracts for agricultural laborers, ox-drivers, and craftsmen) provide detailed regulation. An ox-driver was hired at eight gur of grain per year (Section 258); a craftsman at five gerah of silver per day (Section 274).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Cuneiform_tablet-_loan_of_silver_MET_ME86_11_224.jpg" alt="A Babylonian cuneiform tablet recording a loan of silver (Metropolitan Museum of Art)." loading="lazy" />
+<figcaption>A Babylonian cuneiform tablet recording a loan of silver (Metropolitan Museum of Art).<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_loan_of_silver_MET_ME86_11_224.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### Egyptian Contract Practice
 
 Egyptian contractual practices, attested primarily in demotic papyri from the Late Period onward, employed distinctive forms. The "document of transfer" (sh n db3-hd) recorded sales, while the "document of withdrawal" (sh n wy) recorded the seller's renunciation of claims. During the Ptolemaic period (332-30 BCE), both demotic and Greek contract forms coexisted, with elaborate registration requirements documented in papyri from the Fayum region. The demotic legal manual from Hermopolis West (3rd century BCE) provides a systematic treatment of Egyptian contract law.
@@ -59,6 +65,11 @@ Roman law did not recognize a general principle that all agreements were enforce
 **Real contracts (re)**: Obligations arising from delivery of a thing, including mutuum (loan for consumption, where the borrower must return equivalent things), commodatum (loan for use, gratuitous), depositum (deposit for safekeeping), and pignus (pledge for security). The essential feature was that the obligation arose not from agreement alone but from the actual transfer of possession.
 
 **Consensual contracts (consensu)**: The revolutionary category -- four contracts enforceable by mere consent (solo consensu), without formality or delivery: emptio venditio (sale), locatio conductio (hire), societas (partnership), and mandatum (mandate/agency). As Gaius states (Inst. 3.136): "In these contracts, the obligation is formed by the mere consent of the parties; hence they can be concluded between absent parties, for example by letter or through a messenger." This recognition that bare agreement could create enforceable obligations was one of Roman law's greatest contributions to legal thought.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Meister_von_San_Vitale_in_Ravenna_003.jpg/1280px-Meister_von_San_Vitale_in_Ravenna_003.jpg" alt="Emperor Justinian I and his court, mosaic in the Basilica of San Vitale, Ravenna (c. 547)." loading="lazy" />
+<figcaption>Emperor Justinian I and his court, mosaic in the Basilica of San Vitale, Ravenna (c. 547).<span class="credit">Meister von San Vitale in Ravenna, <a href="https://commons.wikimedia.org/wiki/File:Meister_von_San_Vitale_in_Ravenna_003.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Sale (Emptio Venditio)
 
@@ -138,6 +149,11 @@ The basis was theological: breaking a promise was a sin, particularly when confi
 
 The Spanish scholastics of the School of Salamanca, particularly Francisco de Vitoria (1483-1546), Domingo de Soto (1494-1560), and Luis de Molina (1535-1600), further developed the idea of inherent obligational force of consent, contributing directly to the natural law theories of Hugo Grotius and Samuel Pufendorf that underpin modern contract law.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Gratian.jpg" alt="Gratian, compiler of the Decretum (c. 1140), the foundation of classical canon law, in a 13th-century manuscript." loading="lazy" />
+<figcaption>Gratian, compiler of the Decretum (c. 1140), the foundation of classical canon law, in a 13th-century manuscript.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Gratian.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### The Lex Mercatoria
 
 The rapid expansion of international trade in the 11th-13th centuries required a body of commercial law transcending local customs and national boundaries. The lex mercatoria (law merchant) developed in the fairs of Champagne, the Italian city-states, and the Hanseatic League, administered by specialized merchant courts (piepowder courts in England, from "pieds poudrés" -- dusty feet).
@@ -145,6 +161,11 @@ The rapid expansion of international trade in the 11th-13th centuries required a
 Key features included: recognition of informal contracts based on good faith rather than formal requirements; the negotiability of commercial instruments (bills of exchange, promissory notes); the concept of agency and representation in commercial dealings; summary procedure focused on speed and commercial custom; and the principles of maritime law codified in compilations such as the Consolato del Mare (Barcelona, 14th century) and the Rolls of Oléron (12th century).
 
 Wyndham Anstis Bewes's *The Romance of the Law Merchant* (1923) and Leon E. Trakman's *The Law Merchant: The Evolution of Commercial Law* (1983) provide accessible treatments.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bryggen_Bergen_the_German_Wharf.JPG/1280px-Bryggen_Bergen_the_German_Wharf.JPG" alt="Bryggen, the Hanseatic merchants' wharf in Bergen, Norway." loading="lazy" />
+<figcaption>Bryggen, the Hanseatic merchants' wharf in Bergen, Norway.<span class="credit">Svein-Magne Tunli, <a href="https://commons.wikimedia.org/wiki/File:Bryggen_Bergen_the_German_Wharf.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## Common Law Origins
 

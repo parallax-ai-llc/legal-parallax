@@ -4,7 +4,8 @@ name: "행정 구금: 국가 간 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "이민법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg/1280px-Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg"
+imageCredit: "E bailey, <a href=\"https://commons.wikimedia.org/wiki/File:Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Administrative_detention"
 lastUpdated: "2026-03-16"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-16"
 대한민국 헌법 제12조는 신체의 자유와 안전을 보장한다:
 
 **제12조 제1항:** "모든 국민은 신체의 자유를 가진다. 누구든지 법률에 의하지 아니하고는 체포·구속·압수·수색 또는 심문을 받지 아니하며, 법률과 적법한 절차에 의하지 아니하고는 처벌·보안처분 또는 강제노역을 받지 아니한다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="서울 종로구에 있는 대한민국 헌법재판소." loading="lazy" />
+<figcaption>서울 종로구에 있는 대한민국 헌법재판소.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **제12조 제3항:** "체포·구속·압수 또는 수색을 할 때에는 적법한 절차에 따라 검사의 신청에 의하여 법관이 발부한 영장을 제시하여야 한다." 그러나 이 영장 요건은 전통적으로 형사 절차에 적용되고 이민 구금에는 적용되지 않는 것으로 해석되었으며, 헌법재판소가 2023년 획기적 결정에서 이 구별을 다루었다.
 
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-16"
 
 수정헌법 제5조는 어떤 사람도 "적법절차에 의하지 않고서는 생명, 자유 또는 재산을 박탈당하지 아니한다"고 규정한다. 적법절차 조항은 비시민권자를 포함하여 미국 내의 모든 "사람"에게 적용된다. 그러나 비시민권자 -- 특히 국경에 있거나 입국을 구하는 자 -- 에게 이용 가능한 적법절차 보호의 범위는 지속적인 헌법 논쟁의 대상이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg/1280px-Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg" alt="2002년부터 재판 없이 수감자를 구금해 온 관타나모만 미 해군기지 캠프 델타 입구." loading="lazy" />
+<figcaption>2002년부터 재판 없이 수감자를 구금해 온 관타나모만 미 해군기지 캠프 델타 입구.<span class="credit">Kathleen T. Rhem, <a href="https://commons.wikimedia.org/wiki/File:Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 이민 구금 법적 체계
 
 이민국적법(INA)은 다양한 법적 기준을 가진 여러 구금 범주를 확립한다:
@@ -127,6 +138,11 @@ lastUpdated: "2026-03-16"
 기본법(Grundgesetz)은 자의적 구금에 대해 강력한 보호를 제공한다:
 
 **제2조 제2항:** "모든 사람은 생명 및 신체적 불가침에 대한 권리를 가진다. 인신의 자유는 불가침이다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="카를스루에에 있는 독일 연방헌법재판소의 도서관과 법정." loading="lazy" />
+<figcaption>카를스루에에 있는 독일 연방헌법재판소의 도서관과 법정.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **제104조(자유의 박탈):**
 - (1) "인신의 자유는 형식적 법률에 근거하여, 그에 규정된 절차에 따라서만 제한될 수 있다."
@@ -184,6 +200,11 @@ lastUpdated: "2026-03-16"
 **Article 5(1):** "모든 사람은 자유와 신체의 안전에 대한 권리를 가진다. 누구도 다음의 경우에 해당하고 법에 의해 규정된 절차에 따른 경우를 제외하고는 자유를 박탈당하지 아니한다:" 허용되는 사유의 한정 목록:
 - (c) 범죄 혐의에 합리적 의심이 있는 자를 관할 사법기관 앞에 출석시키기 위한 합법적 체포 또는 구금, 또는 범죄의 예방이나 범행 후 도주 방지.
 - (f) 국가에의 무단 입국을 방지하기 위한, 또는 퇴거나 인도를 위한 조치가 진행 중인 자에 대한 합법적 체포 또는 구금.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 법정." loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Article 5(2):** 구금 사유를 신속히 통보받을 권리.
 

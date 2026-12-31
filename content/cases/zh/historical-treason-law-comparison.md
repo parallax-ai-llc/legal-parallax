@@ -4,7 +4,8 @@ name: "叛国罪与冒犯君威罪：历史法律比较"
 date: "2026-03-16"
 nationality: "历史研究"
 occupation: ["法律史", "比较法", "宪法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Gunpowder_Plot_conspirators.jpg/1280px-Gunpowder_Plot_conspirators.jpg"
+imageCredit: "Crispijn van de Passe the Elder, <a href=\"https://commons.wikimedia.org/wiki/File:Gunpowder_Plot_conspirators.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treason"
 lastUpdated: "2026-03-16"
@@ -76,6 +77,11 @@ lastUpdated: "2026-03-16"
 - 对被判罪者子女的限制——maiestas罪被判罪者的子女被禁止担任公职或接受继承（狄奥多西，C. 9.14）
 
 **死后追诉：** 独特的是，maiestas甚至可以在被告死后追诉。遗产可以被没收，死者的记忆可以被谴责。这一特征使maiestas成为一项特别危险的指控，因为它可以在任何时候针对政治对手提出。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Tarragona_Museum_Bust_Tiberius.jpg/1280px-Tarragona_Museum_Bust_Tiberius.jpg" alt="在位期间叛逆罪（maiestas）诉讼激增的提比略皇帝半身像（塔拉戈纳国家考古博物馆）。" loading="lazy" />
+<figcaption>在位期间叛逆罪（maiestas）诉讼激增的提比略皇帝半身像（塔拉戈纳国家考古博物馆）。<span class="credit">Ad Meskens, <a href="https://commons.wikimedia.org/wiki/File:Tarragona_Museum_Bust_Tiberius.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 东亚法律
 
@@ -172,6 +178,11 @@ lastUpdated: "2026-03-16"
 7. **在大法官、财务大臣或任何法官在其职位上执行职务时杀害之。**
 
 **小叛国罪：** 该法规还定义了小叛国罪：杀害自己的领主（仆人杀害主人）、妻子杀害丈夫、或教士杀害其教长。犯小叛国罪的女性处以火刑（1790年废除）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/London%2C_Tower_of_London%2C_Traitors%27_Gate_--_2016_--_4652.jpg/1280px-London%2C_Tower_of_London%2C_Traitors%27_Gate_--_2016_--_4652.jpg" alt="众多叛国嫌疑人被押入的伦敦塔“叛徒之门”。" loading="lazy" />
+<figcaption>众多叛国嫌疑人被押入的伦敦塔“叛徒之门”。<span class="credit">Dietmar Rabich, <a href="https://commons.wikimedia.org/wiki/File:London,_Tower_of_London,_Traitors%27_Gate_--_2016_--_4652.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 后续发展
 

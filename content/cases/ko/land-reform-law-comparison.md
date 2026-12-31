@@ -4,7 +4,8 @@ name: "토지 개혁: 교차 관할권 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["농업법", "재산법", "토지 이용"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/2011-08-18_06_Osterhausen_Bodenreformdenkmal_1945.jpg/1280px-2011-08-18_06_Osterhausen_Bodenreformdenkmal_1945.jpg"
+imageCredit: "Sipalius, <a href=\"https://commons.wikimedia.org/wiki/File:2011-08-18_06_Osterhausen_Bodenreformdenkmal_1945.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Land_reform"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 토지 개혁은 세계 역사상 가장 성공적인 사례 중 하나로, 단 10년 만에 농업 사회 구조를 근본적으로 변혁했다. 1949년 6월 21일에 제정되어 1950년 3월부터 시행된 농지개혁법(농지개혁법)은 실제 경작자만이 농지를 소유할 수 있다는 원칙을 확립했다. 이 개혁은 조선 왕조로부터 물려받고 일본 식민 통치기(1910-1945)에 강화된 고도로 집중된 지주 제도를 대상으로 했으며, 이 제도 하에서 약 3%의 토지 소유자가 전체 경작 가능 토지의 약 64%를 지배했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Rhee_Syng-man_1948.jpg" alt="1949년 농지개혁법 제정 당시 대통령이었던 이승만" loading="lazy" />
+<figcaption>1949년 농지개혁법 제정 당시 대통령이었던 이승만.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Rhee_Syng-man_1948.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 1949년 법에 따라, 정부는 3정보(약 3헥타르)를 초과하는 모든 농지 보유를 연평균 수확 가치의 150%에 해당하는 가격으로 매입하여, 5년 동안 국채로 지급하고, 같은 가격으로 소작농에게 재분배하여 5년 동안 현물로 상환하도록 했다. 약 33만 헥타르가 약 90만 소작 가구에 재분배되어, 소작률이 약 49%에서 1956년까지 7% 미만으로 감소했다.
 
@@ -60,6 +66,11 @@ lastUpdated: "2026-03-11"
 
 미국은 단일 포괄적 개혁법이 아닌, 연방 토지 분배 프로그램, 차별 금지 법률, 농업 지원 메커니즘의 패치워크를 통해 토지 개혁을 다루어 왔다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/1280px-Abraham_Lincoln_O-77_matte_collodion_print.jpg" alt="1862년 5월 20일 홈스테드법에 서명한 에이브러햄 링컨" loading="lazy" />
+<figcaption>1862년 5월 20일 홈스테드법에 서명한 에이브러햄 링컨.<span class="credit">Alexander Gardner, <a href="https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Homestead Act of 1862 (12 Stat. 392):** 에이브러햄 링컨 대통령이 1862년 5월 20일 서명한 이 법은, 가장이거나 21세 이상인 시민 또는 시민 지망자에게, 5년간의 계속 거주 및 경작을 조건으로 160에이커의 미점유 공유지를 제공했다. 약 160만 건의 홈스테드 청구가 접수되어, 1976년(알래스카는 1986년) 폐지 전까지 약 2억 7천만 에이커(미국 국토의 10%)가 분배되었다. 홈스테드법은 이미 원주민이 점유하고 있던 토지를 명시적으로 제외하여, 원주민의 조상 전래 영토로부터의 수탈을 촉진했다.
 
 **Southern Homestead Act of 1866:** 남부 5개 주의 해방된 노예에게 홈스테딩 권리를 확대했으나, 차별적 집행과 보완적 경제 지원의 부재로 그 영향은 심각하게 제한되었다.
@@ -86,6 +97,11 @@ Agricultural Foreign Investment Disclosure Act (AFIDA) of 1978 (7 U.S.C. Section
 
 **Wickard v. Filburn, 317 U.S. 111 (1942):** 대법원은 통상조항에 따른 개인 소비용 밀 생산에 대한 연방 규제를 지지하여, 포괄적 연방 농업 규제의 헌법적 근거를 확립했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 건물" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 건물.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Pigford v. Glickman (Civil Action No. 97-1978, D.D.C. 1999):** 이 획기적인 집단소송 합의는 USDA가 농업 대출 및 급부 프로그램에서 흑인 농민에 대해 수십 년간 행한 인종차별을 다루었다. 합의는 약 10억 달러의 구제를 제공했다. 후속 합의인 Pigford II(2010)는 추가로 12억 5천만 달러를 제공했다.
 
 ## 독일
@@ -93,6 +109,11 @@ Agricultural Foreign Investment Disclosure Act (AFIDA) of 1978 (7 U.S.C. Section
 ### 법적 체계
 
 독일의 토지 개혁 역사는 분단과 통일에 의해 독특하게 형성되어, 급진적 수용, 집단화, 복잡한 통일 후 원상회복 과정을 포괄한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Wolfshagen_Bodenreform_Denkmal.jpg/1280px-Wolfshagen_Bodenreform_Denkmal.jpg" alt="브란덴부르크 볼프스하겐의 1945년 소련 점령지구 토지개혁 기념비" loading="lazy" />
+<figcaption>브란덴부르크 볼프스하겐의 1945년 소련 점령지구 토지개혁 기념비.<span class="credit">Doris Antony, Berlin, <a href="https://commons.wikimedia.org/wiki/File:Wolfshagen_Bodenreform_Denkmal.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **소련 점령 지역 토지 개혁(1945-1948):** 제2차 세계대전 후, 소련 군정 명령 No. 209(1945년 9월)는 100헥타르를 초과하는 모든 농업 영지, 나치 전범 및 적극적 나치당원 소유의 모든 토지, 국유 토지 전부를 무보상 수용하도록 명령했다. 약 330만 헥타르가 약 56만 명의 "신농민"(Neubauern), 무토지 농업 노동자, 난민, 소농에게 재분배되었다.
 
@@ -121,6 +142,11 @@ Agricultural Foreign Investment Disclosure Act (AFIDA) of 1978 (7 U.S.C. Section
 ### ECHR -- 제1의정서, 제1조
 
 유럽인권협약은 제1의정서 제1조를 통해 재산의 평화적 향유에 대한 권리를 확립하면서, 국가가 "공익에 따른 재산 사용 통제를 위해 필요하다고 판단하는 법률을 시행"할 수 있도록 허용한다. 이 조항은 토지 개혁의 허용 가능한 범위에 관한 광범위한 판례법을 산출했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁" loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Jahn and Others v. Germany (신청번호 46720/99, 72203/01, 72552/01, 대재판부, 2005년 6월 30일):** 신청인들은 1945년 소련 점령 지역 토지 개혁에서 토지를 받은 자의 상속인으로, 이후 1990년 모드로프법(Gesetz über die Rechte der Eigentümer von Grundstücken aus der Bodenreform)에 의해 토지를 상실했다. 이 법은 원래 수혜자 또는 그 상속인이 더 이상 경작하지 않는 경우 토지개혁 토지를 국가에 반환하도록 요구했다. 대재판부는 11대 6으로 제1의정서 제1조 위반이 없다고 판단하여, 박탈이 공익에서의 정당한 목적 -- 즉 통일 과정에서 동독의 토지 분배 방식의 결과를 시정하는 것 -- 에 봉사하며, 고유한 역사적 맥락을 고려할 때 비례적이라고 판시했다.
 

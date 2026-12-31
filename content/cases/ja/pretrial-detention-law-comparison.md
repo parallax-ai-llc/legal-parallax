@@ -4,7 +4,8 @@ name: "公判前勾留：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑事訴訟法", "憲法", "人権法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/RSM_%E2%80%94_Citt%C3%A0_di_San_Marino_%E2%80%94_Salita_Alla_Rocca%2C_61_%28prison_cell%29_%E2%80%94_2024-05-07_Mattes.jpg/1280px-RSM_%E2%80%94_Citt%C3%A0_di_San_Marino_%E2%80%94_Salita_Alla_Rocca%2C_61_%28prison_cell%29_%E2%80%94_2024-05-07_Mattes.jpg"
+imageCredit: "Mateus2019, <a href=\"https://commons.wikimedia.org/wiki/File:RSM_%E2%80%94_Citt%C3%A0_di_San_Marino_%E2%80%94_Salita_Alla_Rocca,_61_(prison_cell)_%E2%80%94_2024-05-07_Mattes.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Preventive_detention"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-11"
 
 憲法裁判所は公判前勾留について複数回判断を示している。2015HeonBa77決定（2016年）において、裁判所は公判中の最大勾留期間の合憲性を支持したが、裁判所は勾留延長に際して特段の注意を払わなければならず、長期の公判前勾留は憲法第12条および第27条に基づく重大な懸念を生じさせると強調した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="ソウル・斎洞にある韓国憲法裁判所。" loading="lazy" />
+<figcaption>ソウル・斎洞にある韓国憲法裁判所。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### 法的枠組み
@@ -77,6 +83,11 @@ lastUpdated: "2026-03-11"
 ### 公判前勾留の規模
 
 米国では、任意の日に約470,000人が地方留置施設に公判前で収容されており、地方留置施設の総被収容者数の約74%を占めている。この数字は犯罪率の低下にもかかわらず1990年代以降大幅に増加しており、主に公判前勾留慣行の拡大と多くの被告人が保釈金を支払えないことに起因している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Rikers_Island.jpg/1280px-Rikers_Island.jpg" alt="主に公判を待つ人々を収容するニューヨーク市の拘置施設ライカーズ島。" loading="lazy" />
+<figcaption>主に公判を待つ人々を収容するニューヨーク市の拘置施設ライカーズ島。<span class="credit">Sfoskett, <a href="https://commons.wikimedia.org/wiki/File:Rikers_Island.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## ドイツ
 
@@ -106,6 +117,11 @@ StPO第112条第1項第2文は、勾留の比例性を明示的に要求する�
 
 ドイツの公判前勾留率は欧州で最も低い水準にあり、被拘禁者の約20%が公判前に収容されている。2024年時点で全国約13,000人に相当する。連邦憲法裁判所（Bundesverfassungsgericht）は公判前勾留決定を定期的に審査しており、不十分な理由付けまたは不均衡な期間を理由に多数の事件で勾留決定を取り消している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="カールスルーエのドイツ連邦憲法裁判所。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所。<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR及びEU
 
 ### 欧州人権条約――第5条
@@ -115,6 +131,11 @@ ECHR第5条は、公判前勾留の規制に関する最も発展した超国家
 ### ECHRの画期的判例
 
 **Wemhoff v. Germany, Application No. 2122/64, Judgment of June 27, 1968：** 裁判所の最初の主要な公判前勾留事件は、第5条第3項の合理的期間の保障が逮捕日から第一審判決日まで（上訴審の最終判決までではない）適用されることを確立した。裁判所は合理性の評価において事件の複雑性、被告人の行動、および当局の行動を検討した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Letellier v. France, Application No. 12369/86, Judgment of June 26, 1991：** 裁判所は、合理的嫌疑の持続は継続的勾留の必要条件ではあるが十分条件ではないことを確立した。国内当局は継続的勾留について関連性があり十分な理由を示さなければならず、各事件を個別に検討し、勾留の根拠に十分対処しうるより制限的でない代替措置を考慮しなければならない。
 

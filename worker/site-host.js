@@ -1,9 +1,9 @@
 // Corrects the site address in responses.
 //
 // The pages deployed on 2026-11-24 were built with historical.parallax.kr as the site URL, so
-// sitemap.xml, robots.txt, og:url and og:image all named the wrong site. Their source (articles
-// with images) is no longer in this repo, so the deployed files are kept and corrected here.
-// Pages built from the current source already carry the right address and pass unchanged.
+// sitemap.xml, robots.txt, og:url and og:image all named the wrong site. Pages built from the
+// current source carry the right address and pass unchanged, so this file can go after the next
+// full deploy (cf:deploy).
 
 const WRONG = "https://historical.parallax.kr";
 const RIGHT = "https://legal.parallax.kr";

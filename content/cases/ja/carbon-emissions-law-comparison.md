@@ -4,7 +4,8 @@ name: "炭素排出規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["環境法", "気候政策", "排出権取引"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Kraftwerk_Neurath_-_Bestandskraftwerk_03.JPG/1280px-Kraftwerk_Neurath_-_Bestandskraftwerk_03.JPG"
+imageCredit: "Tetris L, <a href=\"https://commons.wikimedia.org/wiki/File:Kraftwerk_Neurath_-_Bestandskraftwerk_03.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carbon_emission_trading"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の炭素排出規制は、二つの主要法令を通じて運用されている：包括的な気候政策の枠組みと2050年カーボンニュートラル目標を確立する炭素中立・グリーン成長基本法（탄소중립·녹색성장 기본법、「炭素中立基本法」）は2021年9月に制定され2022年3月に施行された。また、2015年以降のK-ETSを規律する温室効果ガス排出権の割当及び取引に関する法律（온실가스 배출권의 할당 및 거래에 관한 법률）がある。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/2025.11-555-411ap1_Korea_East-West_Power_Dangjin_Thermal_Power_Plant%40Dangjin%28South_Chungcheong_Prv%29%2CKR_tue11nov2025-1101h_UTC%2B9%28KST%29.jpg/1280px-2025.11-555-411ap1_Korea_East-West_Power_Dangjin_Thermal_Power_Plant%40Dangjin%28South_Chungcheong_Prv%29%2CKR_tue11nov2025-1101h_UTC%2B9%28KST%29.jpg" alt="韓国・忠清南道の唐津石炭火力発電所" loading="lazy" />
+<figcaption>唐津のような大規模石炭火力発電所は、K-ETS と炭素中立基本法の2050年ネットゼロ目標の対象となる主要施設である。<span class="credit">Rik Schuiling / TropCrop-TCS, <a href="https://commons.wikimedia.org/wiki/File:2025.11-555-411ap1_Korea_East-West_Power_Dangjin_Thermal_Power_Plant%40Dangjin(South_Chungcheong_Prv),KR_tue11nov2025-1101h_UTC%2B9(KST).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### K-ETSの構造
 
@@ -59,6 +65,11 @@ K-ETSは、低炭素価格（EU ETSの水準を大幅に下回る）、市場の
 ### Massachusetts v. EPA, 549 U.S. 497 (2007)
 
 連邦最高裁判所は5対4で、CO2を含む温室効果ガスは大気浄化法上の「大気汚染物質」であり、EPAは公衆衛生または福祉を危険にさらすと認定した場合にはこれを規制する権限——さらに義務——を有すると判示した。EPAは2009年に危険性認定を発出し、GHG規制の法的基盤を確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="夕暮れの合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>連邦最高裁判所は Massachusetts v. EPA（2007年）で温室効果ガスを大気汚染物質と認めたが、West Virginia v. EPA（2022年）では発電部門に対する EPA の権限を狭めた。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### West Virginia v. EPA, 597 U.S. 697 (2022)
 
@@ -111,11 +122,21 @@ BEHGからの収入は、電力価格のEEG賦課金の削減（2022年7月1日�
 
 2021年3月24日のBVerfG判決は、基本法（Grundgesetz）第20a条——自然資源を保護する国家の義務——が「時間を超えた自由の保障」（intertemporale Freiheitssicherung）を生み出すことを確立した。不十分な短期的気候行動は、後により厳しい制限を必要とすることにより将来世代の基本権を侵害する。この判決は気候訴訟における画期的判例として国際的に引用されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="カールスルーエの連邦憲法裁判所庁舎" loading="lazy" />
+<figcaption>カールスルーエの連邦憲法裁判所は2021年3月24日、気候保護法が将来世代の自由を十分に保障していないと判断した。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR およびEU
 
 ### EU排出権取引制度（EU ETS）
 
 指令2003/87/ECに基づき設立されたEU ETSは、世界初かつ最大の国際的排出権取引制度である：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Wind_turbines_and_lignite_power_plants_Germany_2019-09-10.jpg/1280px-Wind_turbines_and_lignite_power_plants_Germany_2019-09-10.jpg" alt="ドイツ西部の褐炭火力発電所の手前に立つ風力発電機" loading="lazy" />
+<figcaption>ラインラントのこうした褐炭発電所は、指令2003/87/EC に基づき排出した CO2 1トンごとに EU ETS の排出枠を提出しなければならない。<span class="credit">GeroO / erftstadtwiki.de, <a href="https://commons.wikimedia.org/wiki/File:Wind_turbines_and_lignite_power_plants_Germany_2019-09-10.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第4フェーズ（2021〜2030年）：** 「Fit for 55」改革パッケージに基づき、EU ETSの排出上限は年間線形削減係数4.3パーセント（2.2パーセントから引上げ）で削減されており、2005年比で2030年までに対象排出量の62パーセント削減を目標としている。CBAMの対象部門については無償割当が段階的に廃止されている。
 
@@ -141,6 +162,11 @@ BEHGからの収入は、電力価格のEEG賦課金の削減（2022年7月1日�
 ### ECHR気候訴訟
 
 **KlimaSeniorinnen v. Switzerland事件（Application No. 53600/20、大法廷、2024年）：** 2024年4月9日の画期的な大法廷判決において、欧州人権裁判所はスイスが気候変動対策のための適切な措置を講じなかったことにより第8条（私生活および家庭生活の尊重を受ける権利）に違反したと認定した。裁判所は、各国が第8条に基づき、気候変動の既存および潜在的に不可逆的な将来の影響を緩和し得る規制および措置を採択・実施する積極的義務を有することを確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの大法廷は2024年4月9日、KlimaSeniorinnen v. Switzerland で不十分な気候対策が第8条に違反すると判断した。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

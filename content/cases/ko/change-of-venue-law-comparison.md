@@ -4,7 +4,8 @@ name: "재판지 변경: 다국가 비교"
 date: "2026-03-16"
 nationality: "국제"
 occupation: ["법적 분석", "비교법", "관할법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Change_of_venue"
 lastUpdated: "2026-03-16"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 한국의 재판지법은 주로 민사소송법에 성문화되어 있으며, 사물관할에 대해서는 법원조직법, 국제관할에 대해서는 대법원 판례로 보충된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울의 대법원 청사" loading="lazy" />
+<figcaption>민사소송법과 함께 대법원 판례는 한국 법원의 국제재판관할을 규율한다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 일반 재판지 규칙
 
@@ -155,6 +161,11 @@ ZPO는 다수의 특별재판적 규정을 두고 있다:
 
 독일법은 forum non conveniens 법리를 인정하지 않는다. 연방대법원(BGH)은 독일 법원이 적용 가능한 규칙에 따라 관할을 가진 경우 그 관할을 행사하여야 하며 편의를 이유로 이를 거부할 수 없다고 일관되게 판시하여 왔다. 이 입장은 BGH Decision XII ZR 99/06 (2007)에서 확인되었으며, 여기서 법원은 독일 법원이 국제 가사법 분쟁에 대한 관할을 다른 국가의 법원을 위해 거부하여야 한다는 주장을 배척하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="카를스루에의 연방대법원 청사" loading="lazy" />
+<figcaption>연방대법원은 관할권이 있는 독일 법원은 이를 행사해야 하며 편의를 이유로 거절할 수 없다고 판시해 왔다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 이 입장의 이론적 정당화는 독일 체계에서 관할이 재량이 아닌 법률의 문제라는 것이다. 재판지 규칙은 입법자가 설정한 객관적 기준을 반영하며, 관할 행사에 대한 사법적 거부는 용납할 수 없는 법적 불확실성을 초래할 것이다.
 
 ### 국제관할
@@ -176,6 +187,11 @@ EU 회원국에 거주하는 피고에 대해서는 Brussels I 개정 규칙이 
 ### EU 규칙 1215/2012 (Brussels I 개정)
 
 Brussels I 개정은 민사 및 상사 사건에 관한 EU 관할 및 집행법의 초석이다. 그 재판지 규정은 강행적이며 모든 EU 회원국에 직접 적용된다(별도의 병행 협정을 통해 참여하는 덴마크 제외).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크의 사법재판소는 브뤼셀 I 개정규정의 강행적 관할 규정에 대해 구속력 있는 해석을 내린다.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **제4조 (일반관할):** 회원국에 거주하는 자는 국적에 관계없이 그 회원국의 법원에서 소를 당하여야 한다. 이는 actor sequitur forum rei 원칙을 성문화한 것이다.
 

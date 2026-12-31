@@ -4,7 +4,8 @@ name: "Transparenz wirtschaftlicher Eigentümer: Eine rechtsvergleichende Analys
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Gesellschaftsrecht", "Geldwäscheprävention", "Finanzregulierung"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Mossack_Fonseca_sign.JPG/1280px-Mossack_Fonseca_sign.JPG"
+imageCredit: "Valenciano, <a href=\"https://commons.wikimedia.org/wiki/File:Mossack_Fonseca_sign.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Beneficial_ownership"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ Südkorea führt kein zentralisiertes Register über wirtschaftliche Eigentümer
 ### Rechtsrahmen
 
 Die Vereinigten Staaten verfügten historisch nicht über eine bundesweite Meldepflicht zum wirtschaftlichen Eigentum, wobei die Unternehmensgründung auf einzelstaatlicher Ebene ohne verpflichtende Offenlegung natürlicher Eigentümer erfolgte. Dies änderte sich mit dem Corporate Transparency Act (CTA).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/United_States_Treasury_building_2023.jpg/1280px-United_States_Treasury_building_2023.jpg" alt="Gebäude des US-Finanzministeriums in Washington, D.C." loading="lazy" />
+<figcaption>Das US-Finanzministerium in Washington; die zugehörige Behörde FinCEN vollzieht den Corporate Transparency Act und führt die Datenbank der wirtschaftlich Berechtigten.<span class="credit">Wisneyykarin, <a href="https://commons.wikimedia.org/wiki/File:United_States_Treasury_building_2023.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Corporate Transparency Act (31 U.S.C. Sections 5336):** Erlassen am 1. Januar 2021 als Teil des National Defense Authorization Act für das Geschäftsjahr 2021. Der CTA verpflichtet "meldepflichtige Unternehmen" zur Meldung von Informationen über das wirtschaftliche Eigentum an das Financial Crimes Enforcement Network (FinCEN), eine Behörde des US-Finanzministeriums.
 
@@ -133,6 +139,11 @@ Das wegweisende Urteil in den verbundenen Rechtssachen C-37/20 und C-601/20 (22.
 - Der Eingriff sich nicht auf das absolut Notwendige beschränkt. Die Bestimmung gewährt einer im Wesentlichen unbegrenzten Zahl von Personen Zugang ohne Erfordernis einer Begründung.
 - Das Ziel der Verhinderung von Geldwäsche und Terrorismusfinanzierung, obwohl legitim, eine derart weitgehende Einschränkung der Grundrechte nicht rechtfertigt.
 - Die Bestimmung daher ungültig ist.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Gerichtshof der Europäischen Union in Luxemburg" loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg legt das Unionsrecht für alle Mitgliedstaaten verbindlich aus.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### AML-Paket 2024
 

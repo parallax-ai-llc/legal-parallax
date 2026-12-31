@@ -4,7 +4,8 @@ name: "习惯法与传统法：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "法律多元主义"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg"
+imageCredit: "Stefan Schäfer, Lich, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Customary_law"
 lastUpdated: "2026-03-17"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-17"
 ### 附表六：部落自治管理
 
 印度最为成熟的习惯法框架通过《宪法》附表六运作，该附表适用于阿萨姆邦、梅加拉亚邦、米佐拉姆邦和特里普拉邦东北部各邦的部落地区。附表六设立了自治区委员会和自治地区委员会，拥有对部落地区的立法、司法和行政权力：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Khasi_Autonomous_Council.jpg/1280px-Khasi_Autonomous_Council.jpg" alt="梅加拉亚邦卡西山自治区议会大楼" loading="lazy" />
+<figcaption>梅加拉亚邦卡西山自治区议会是依据第六附表设立、对部落地区享有立法、司法和行政权力的议会之一。<span class="credit">आशीष भटनागर, <a href="https://commons.wikimedia.org/wiki/File:Khasi_Autonomous_Council.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **第3段：** 区委员会和地区委员会可就以下事项制定法律：土地的分配、占用和使用；森林管理（保留林除外）；农业用水渠或水道的使用；轮耕（jhum，刀耕火种）的管理；村镇委员会的设立；财产继承；婚姻和离婚；社会习俗。
 - **第4段：** 由附表六设立的村委员会或法院进行司法管理；这些法院在民事和刑事案件中适用习惯法。
@@ -110,6 +116,11 @@ lastUpdated: "2026-03-17"
 
 尼日利亚运行着全球南方最为复杂的法律多元主义体系，拥有三个平行的法律传统：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/The_Customary_Court_building_at_Ile-Ife.jpg/1280px-The_Customary_Court_building_at_Ile-Ife.jpg" alt="尼日利亚奥孙州伊费的习惯法院大楼" loading="lazy" />
+<figcaption>伊费这样的习惯法院适用尼日利亚三元法律体系中的习惯法部分，与源自英国的法律和伊斯兰法并存。<span class="credit">Abby's Lens, <a href="https://commons.wikimedia.org/wiki/File:The_Customary_Court_building_at_Ile-Ife.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 1. **普通法/英国法：** 继受的英国普通法、衡平法原则和一般适用法规（经尼日利亚立法修改）通过宪法设立的在册法院适用。各州高等法院行使一般民事和刑事管辖权。
 
 2. **习惯法：** 各族群维持着各自不同的习惯法，管辖婚姻、继承、土地保有权和酋长制度。习惯法法院（南方各州）和地区法院（北方各州）适用习惯法，上诉至各州习惯法上诉法院（宪法第280条）。习惯法须受"排斥标准"约束：不得"违背自然正义、公平和良心"（该标准继承自1914年殖民时期的最高法院法令）。
@@ -135,6 +146,11 @@ lastUpdated: "2026-03-17"
 
 在**Pet. 3.388（Raposa Serra do Sol案，2009年）**中，联邦最高法院支持了罗赖马州拉波萨太阳山原住民领地的连续（毗连）划界，命令非原住民稻农迁出。该判决确立了原住民土地划界的十九项条件（salvaguardas），包括联邦政府对原住民领地内环境政策、矿产开采和战略防御的控制权。具有争议性的是，联邦最高法院在**RE 1.017.365（2023年）**中否决了"时间框架"（marco temporal）论点——该论点将原住民土地主张限制在1988年10月5日（宪法公布日期）时被占有的地区——裁定原住民土地权利独立于占有日期而存在。然而，国会随后通过了Lei No. 14.701/2023号法律，以立法方式强制实施时间框架，造成了立法权与司法权之间至今未解决的直接冲突。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Raposa_sol.JPG/1280px-Raposa_sol.JPG" alt="巴西罗赖马州拉波萨-塞拉-杜索尔原住民保留地风光" loading="lazy" />
+<figcaption>巴西联邦最高法院（STF）在Pet. 3.388案（2009年）中维持了罗赖马州拉波萨-塞拉-杜索尔原住民保留地的连续划界。<span class="credit">Roosevelt Pinheiro, <a href="https://commons.wikimedia.org/wiki/File:Raposa_sol.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/br/deed.en">CC BY 3.0 br</a></span></figcaption>
+</figure>
+
 ### 哥伦比亚：原住民管辖权
 
 哥伦比亚1991年《宪法》在原住民法律多元主义方面是拉丁美洲最为先进的：
@@ -159,6 +175,11 @@ lastUpdated: "2026-03-17"
 ### 印度尼西亚：习惯法传统
 
 印度尼西亚拥有世界上最丰富的习惯法学术传统之一，源于荷兰殖民时期对习惯法（adatrecht）的研究。"adat"一词来自阿拉伯语adah（习惯），指印度尼西亚数百个族群的多样化习惯法体系。科尼利斯·范·沃伦霍芬的不朽著作"Het Adatrecht van Nederlandsch-Indie"（1918-1933）确定了群岛上十九个习惯法区域（adatrechtskringen），每个区域在土地保有权、婚姻、继承和治理方面都有独特的规则。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Rumah_Gadang.jpg/1280px-Rumah_Gadang.jpg" alt="西苏门答腊潘代西克村的传统大屋（rumah gadang）" loading="lazy" />
+<figcaption>西苏门答腊的传统大屋，这里是母系制米南加保人的家园，他们是印度尼西亚承认其习惯法（adat）的众多社群之一。<span class="credit">MichaelJLowe, <a href="https://commons.wikimedia.org/wiki/File:Rumah_Gadang.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
 
 1945年《宪法》经2000年修正后，第18B条第2款规定：
 

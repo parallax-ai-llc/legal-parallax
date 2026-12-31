@@ -4,7 +4,8 @@ name: "キャピタルゲイン課税：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["税法", "投資規制", "金融法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/New_York_Stock_Exchange_August_2017_02.jpg/1280px-New_York_Stock_Exchange_August_2017_02.jpg"
+imageCredit: "Arild Vågen, <a href=\"https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Capital_gains_tax"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ lastUpdated: "2026-03-11"
 
 韓国のキャピタルゲイン税規定は、主として所得税法第5章（소득세법 제5장 양도소득세）に定められている。キャピタルゲインは総合所得（종합소득）とは別に独自の税率構造と控除規定で課税される。この制度は、主要都市圏における極端な価格変動を特徴とする市場において、投機的不動産取引の抑制を目的とした数十年にわたる政策を反映し、不動産の譲渡益に特に重点を置いている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service%28NTS%29.jpg/1280px-South_Korea_National_Tax_Service%28NTS%29.jpg" alt="韓国・世宗市の国税庁庁舎" loading="lazy" />
+<figcaption>世宗市の国税庁は、所得税法第5章に基づく譲渡所得税を執行している。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 不動産のキャピタルゲイン
 
 | 保有期間／分類 | 税率 |
@@ -42,6 +48,11 @@ lastUpdated: "2026-03-11"
 | 2年超 | 基本累進税率（6〜45％） |
 | 多住宅者加算（2戸以上） | 追加20％（指定地域） |
 | 多住宅者加算（3戸以上） | 追加30％（指定地域） |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg/1280px-Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg" alt="ソウル江南区大峙洞の高層マンション団地" loading="lazy" />
+<figcaption>ソウル江南地区のマンションは、長年にわたり多住宅保有者の譲渡益を狙う韓国の譲渡所得税政策の主な対象となってきた。<span class="credit">kallerna, <a href="https://commons.wikimedia.org/wiki/File:Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 投機過熱地区（투기과열지구）および調整対象地域（조정대상지역）の指定により高税率が適用される。ソウルおよび周辺の京畿道は一貫して指定されてきたが、2022〜2023年の住宅市場の冷え込みに伴い一部地域の指定が解除された。
 
@@ -85,6 +96,11 @@ TCJAは適格オポチュニティ・ゾーン（26 U.S.C. Section 1400Z-2）を
 
 **Cottage Savings Association v. Commissioner, 499 U.S. 554 (1991):** 連邦最高裁判所は、経済的に類似した住宅ローンポートフォリオの交換が、交換された財産の法的権利内容が「重要な点で異なる」ためキャピタルゲインの目的上「実現」事象に該当すると判示し、実現の重要性基準を確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>連邦最高裁判所は Cottage Savings Association v. Commissioner（1991年）で、キャピタルゲイン課税における実現の基準を示した。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Helvering v. Horst, 311 U.S. 112 (1940):** キャピタルゲインの文脈において所得の帰属に関する原則を確立し、納税者が関連当事者に所得生成資産の権利を譲渡することでキャピタルゲインを回避することを防止した。
 
 ## ドイツ
@@ -96,6 +112,11 @@ TCJAは適格オポチュニティ・ゾーン（26 U.S.C. Section 1400Z-2）を
 ### 金融資産——Abgeltungsteuer（源泉分離課税）
 
 2009年1月1日以降、個人ポートフォリオで保有する金融資産（株式、債券、投資信託持分、デリバティブ）の処分益には、Abgeltungsteuer（定率源泉徴収税）として25パーセントの税率に加え、税額の5.5パーセントの連帯付加税（実効税率約26.375パーセント）、該当する場合は教会税が課される。これは、個人の有価証券のキャピタルゲインが1年超の保有期間（旧Spekulationsfrist）後に完全非課税であった旧制度に代わるものである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Frankfurt_Stock_Exchange_%28Ank_Kumar%29_03.jpg/1280px-Frankfurt_Stock_Exchange_%28Ank_Kumar%29_03.jpg" alt="フランクフルト証券取引所の建物" loading="lazy" />
+<figcaption>2009年以降、フランクフルトなどの取引所で売買される株式の個人の譲渡益には25%の分離課税（Abgeltungsteuer）が課される。<span class="credit">Ank Kumar, <a href="https://commons.wikimedia.org/wiki/File:Frankfurt_Stock_Exchange_(Ank_Kumar)_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 不動産——Spekulationsfrist（投機期間）
 
@@ -118,6 +139,11 @@ TCJAは適格オポチュニティ・ゾーン（26 U.S.C. Section 1400Z-2）を
 ### CJEUの出国課税に関する判例法
 
 CJEUは、未実現キャピタルゲインに対する加盟国の出国課税を制限する重要な判例法を発展させてきた：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルクの司法裁判所は National Grid Indus（C-371/10、2011年）で、未実現利益に対する出国税の即時徴収は比例性を欠くと判断した。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **National Grid Indus事件（C-371/10, 2011年）：** 裁判所は、企業が本店を英国に移転する際にオランダが未実現利益に対する税を即座に徴収することは設立の自由に違反すると判示した。移転時の課税賦課は許容されるが、即座の徴収は比例性を欠くとした。加盟国は支払いの繰延の選択肢を提供しなければならない。
 

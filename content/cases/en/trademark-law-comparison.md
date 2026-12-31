@@ -4,7 +4,8 @@ name: "Trademark Law: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Intellectual Property", "Commercial Law", "Brand Protection"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/04/Semelle_Louboutin.jpg"
+imageCredit: "Arroser, <a href=\"https://commons.wikimedia.org/wiki/File:Semelle_Louboutin.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trademark"
 lastUpdated: "2026-03-11"
@@ -93,6 +94,11 @@ The Lanham Act provides federal protection against dilution of famous marks thro
 
 The Trademark Counterfeiting Act of 1984 (18 U.S.C. Section 2320) provides criminal penalties of up to 10 years imprisonment and fines up to $2 million for individuals (and $5 million for organizations) for trafficking in counterfeit goods. U.S. Customs and Border Protection (CBP) records over 25,000 seizures of counterfeit goods annually.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/CBP_Officers_Seize_Counterfeit_Goods_(48536232982).jpg/1280px-CBP_Officers_Seize_Counterfeit_Goods_(48536232982).jpg" alt="Counterfeit goods seized by U.S. customs" loading="lazy" />
+<figcaption>Counterfeit goods seized by U.S. Customs and Border Protection.<span class="credit">CBP Photography, <a href="https://commons.wikimedia.org/wiki/File:CBP_Officers_Seize_Counterfeit_Goods_(48536232982).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -141,9 +147,19 @@ Directive (EU) 2015/2436, adopted on December 16, 2015, recast the original Trad
 
 The European Union Trade Mark Regulation, as amended, provides for unitary trademark protection through registration at EUIPO. Key features include a single application covering all 27 member states, a centralized opposition procedure, a unified cancellation system, and enforcement through national courts designated as EU trade mark courts.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/EUIPO,_Alicante_01.jpg/1280px-EUIPO,_Alicante_01.jpg" alt="European Union Intellectual Property Office, Alicante" loading="lazy" />
+<figcaption>The EUIPO in Alicante, which registers EU trade marks under Regulation 2017/1001.<span class="credit">Varondán, <a href="https://commons.wikimedia.org/wiki/File:EUIPO,_Alicante_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### CJEU Landmark Decisions
 
 **SABEL BV v. Puma AG (Case C-251/95, 1997):** The Court established the framework for assessing likelihood of confusion, holding that it must be assessed globally, taking into account all factors relevant to the circumstances, including the similarity of the marks, the similarity of the goods, and the distinctiveness of the earlier mark.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Court of Justice of the European Union, Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union, which decided SABEL v. Puma, L'Oréal v. Bellure and Louboutin v. Van Haren.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **L'Oréal SA v. Bellure NV (Case C-487/07, 2009):** The Court held that use of a sign similar to a mark with a reputation that takes unfair advantage of the mark's distinctive character or repute constitutes infringement, even where there is no likelihood of confusion and no detriment to the mark.
 

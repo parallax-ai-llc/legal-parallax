@@ -4,7 +4,8 @@ name: "Emergency Powers: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "National Security", "Civil Liberties"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg"
+imageCredit: "Alain Seguin at Flickr, from Ottawa, Canada, <a href=\"https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/State_of_emergency"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ Article 77(3) distinguishes between extraordinary martial law (비상계엄), un
 
 On December 3, 2024, President Yoon Suk-yeol declared emergency martial law, citing threats from "anti-state forces." Military personnel were deployed to the National Assembly and the National Election Commission. The National Assembly, however, convened and voted 190-0 to demand the lifting of martial law, exercising its constitutional authority under Article 77(5). President Yoon lifted the martial law declaration approximately six hours after it was imposed. The incident led to President Yoon's impeachment by the National Assembly on December 14, 2024, and subsequent arrest. The Constitutional Court is adjudicating the impeachment as of early 2026.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/2024%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EA%B3%84%EC%97%84_%EB%B0%98%EB%8C%80_%EC%8B%9C%EC%9C%84%EB%8C%80_%EA%B9%83%EB%B0%9C.jpg/1280px-2024%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EA%B3%84%EC%97%84_%EB%B0%98%EB%8C%80_%EC%8B%9C%EC%9C%84%EB%8C%80_%EA%B9%83%EB%B0%9C.jpg" alt="Protest flags at a rally against the December 2024 martial law declaration in Seoul." loading="lazy" />
+<figcaption>Protest flags at a rally against the December 2024 martial law declaration in Seoul.<span class="credit">Hashflu, <a href="https://commons.wikimedia.org/wiki/File:2024%EB%85%84_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EA%B3%84%EC%97%84_%EB%B0%98%EB%8C%80_%EC%8B%9C%EC%9C%84%EB%8C%80_%EA%B9%83%EB%B0%9C.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Legal Framework
@@ -68,6 +74,11 @@ The Constitution does not contain a comprehensive emergency powers clause but di
 ### Youngstown Framework
 
 **Youngstown Sheet & Tube Co. v. Sawyer, 343 U.S. 579 (1952):** President Truman's seizure of steel mills during the Korean War was struck down. Justice Jackson's concurrence established a three-tier framework:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The Supreme Court of the United States in Washington, D.C." loading="lazy" />
+<figcaption>The Supreme Court of the United States in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | Category | Situation | Presidential Power |
 |----------|-----------|-------------------|
@@ -110,6 +121,11 @@ The Basic Law's emergency provisions were enacted through the Notstandsgesetze (
 
 The Basic Law's restrictive approach to emergency powers was a direct response to the abuse of Article 48 of the Weimar Constitution, which authorized the Reich President to take measures necessary to restore public security and order, including the suspension of fundamental rights. President Hindenburg invoked Article 48 approximately 250 times between 1919 and 1933, and it was used to bypass the Reichstag and pave the way for the Nazi Enabling Act of March 23, 1933.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Offizielle_Postkarte_Weimarer_Nationalversammlung.jpg" alt="Official postcard of the 1919 Weimar National Assembly, which adopted the constitution containing Article 48." loading="lazy" />
+<figcaption>Official postcard of the 1919 Weimar National Assembly, which adopted the constitution containing Article 48.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Offizielle_Postkarte_Weimarer_Nationalversammlung.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### COVID-19 Emergency Measures
 
 Germany's response to COVID-19 tested the emergency framework in a new context. Rather than declaring a formal state of emergency under the Basic Law, the government relied on the Infektionsschutzgesetz (Infection Protection Act, IfSG), which was amended multiple times to provide legal bases for pandemic restrictions. The Federal Constitutional Court upheld the Bundesnotbremse (federal emergency brake) measures, including curfews and contact restrictions, in its November 2021 decision (1 BvR 781/21).
@@ -125,6 +141,11 @@ Article 15(2) prohibits derogation from: Article 2 (right to life, except lawful
 ### ECHR Jurisprudence
 
 **Lawless v. Ireland (No. 3) (Application No. 332/57, 1961):** The Court's first derogation case upheld Ireland's detention without trial of an IRA member, establishing that a "public emergency threatening the life of the nation" requires an actual or imminent exceptional crisis affecting the whole population and constituting a threat to the organized life of the community.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Ireland v. United Kingdom (Application No. 5310/71, 1978):** Addressed the UK's derogation during the Northern Ireland conflict, finding that the "five techniques" of interrogation constituted inhuman and degrading treatment (Article 3) but not torture. Crucially, the Court confirmed that Article 3 is non-derogable.
 

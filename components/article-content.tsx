@@ -13,6 +13,7 @@ export interface ArticleMeta {
   location?: string;
   category?: string[];
   image?: string;
+  imageCredit?: string;
   socialLinks?: {
     wikipedia?: string;
     twitter?: string;
@@ -161,7 +162,7 @@ export function ArticleContent({ meta, content }: ArticleContentProps) {
         )}
       </div>
 
-      {meta.image && <ArticleImage src={meta.image} alt={meta.name} />}
+      {meta.image && <ArticleImage src={meta.image} alt={meta.name} credit={meta.imageCredit} />}
 
       {/* Intro Content */}
       {intro && (

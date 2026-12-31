@@ -4,7 +4,8 @@ name: "敲诈勒索与恐吓：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "财产犯罪", "胁迫"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1280px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg"
+imageCredit: "ajay_suresh, <a href=\"https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Extortion"
 lastUpdated: "2026-03-11"
@@ -101,6 +102,11 @@ Hobbs Act敲诈勒索的构成要件：
 
 **Evans v. United States, 504 U.S. 255 (1992)：** 最高法院裁定，公职人员主动诱导行为并非Hobbs Act"利用官职权力"敲诈勒索的必要构成要件。被动接受贿赂的公职人员可被判犯有敲诈勒索罪。这一判决大幅扩展了Hobbs Act作为反腐败工具的适用范围。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="位于华盛顿特区的美国联邦最高法院。" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦最高法院。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Sekhar v. United States, 570 U.S. 729 (2013)：** 法院一致裁定，试图迫使某人推荐一项投资不构成Hobbs Act下的敲诈勒索，因为总法律顾问的推荐不是可从一人转移给另一人的"可取得的财产"。斯卡利亚大法官代表多数意见援引普通法传统来限制"取得财产"的含义。
 
 **Scheidler v. National Organization for Women, Inc., 537 U.S. 393 (2003)：** 法院裁定Hobbs Act要求被告实际取得或试图取得财产，仅仅干扰或剥夺他人的财产权利是不够的。这限缩了Hobbs Act在与抗议活动相关案件中的适用。
@@ -141,6 +147,11 @@ Hobbs Act敲诈勒索的构成要件：
 
 BGH审理了商业纠纷中合法施压与刑事敲诈勒索之间界限的问题。在债权人以揭露债务人的行为为威胁要求付款的案件中，法院适用Verwerflichkeit标准：如果揭露行为与所主张的债权之间存在合理关联，该威胁可能合法。但如果威胁与要求不成比例或与基础纠纷无关，则构成刑事敲诈勒索。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="德国联邦最高法院(BGH)所在地——卡尔斯鲁厄的大公世子宫。" loading="lazy" />
+<figcaption>德国联邦最高法院(BGH)所在地——卡尔斯鲁厄的大公世子宫。<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 德国法院还广泛审理了数字敲诈勒索案件，将第253条适用于勒索软件攻击和网络性勒索方案。联邦信息技术安全局（BSI）报告网络敲诈勒索案件显著增加，促使通过欧洲刑警组织的欧洲网络犯罪中心（EC3）加强调查合作。
 
 ## ECHR与欧盟
@@ -148,6 +159,11 @@ BGH审理了商业纠纷中合法施压与刑事敲诈勒索之间界限的问�
 ### ECHR框架
 
 《欧洲人权公约》不直接将敲诈勒索或恐吓定为犯罪，但建立了一个权利框架，对成员国在保护被害人和确保公正对待被告两方面施加义务：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权大楼。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第3条——禁止酷刑和不人道待遇：**
 各国承担积极义务，保护个人免受达到不人道或有辱人格待遇门槛的胁迫性犯罪行为。当敲诈勒索涉及持续的心理压力、暴力威胁或利用脆弱性时，国家未能防止或调查此类行为可能触发第3条的责任。

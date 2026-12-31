@@ -4,7 +4,8 @@ name: "学术自由：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["教育法", "宪法", "劳动法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Frontansicht_des_Hauptgeb%C3%A4udes_der_Humboldt-Universit%C3%A4t_in_Berlin.jpg/1280px-Frontansicht_des_Hauptgeb%C3%A4udes_der_Humboldt-Universit%C3%A4t_in_Berlin.jpg"
+imageCredit: "Christian Wolf ( www.c-w-design.de ), <a href=\"https://commons.wikimedia.org/wiki/File:Frontansicht_des_Hauptgeb%C3%A4udes_der_Humboldt-Universit%C3%A4t_in_Berlin.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Academic_freedom"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 韩国的学术自由受到多项宪法条款的保护：
 
 **宪法第22条第1款：** "所有公民享有学问和艺术的自由（모든 국민은 학문과 예술의 자유를 가진다）。"韩国宪法法院将该条款解释为包含研究自由、教学自由和发表研究成果的自由。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Seoul_National_University_Main_Gate_at_Night.jpg" alt="首尔大学正门。" loading="lazy" />
+<figcaption>首尔大学正门。<span class="credit">Lawlite, <a href="https://commons.wikimedia.org/wiki/File:Seoul_National_University_Main_Gate_at_Night.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **宪法第31条第4款：** "高等教育机构的自治和教育的专业性在法律规定的条件下受到保障（대학의 자율성은 법률이 정하는 바에 의하여 보장된다）。"该条款确立了大学自治的宪法基础。
 
@@ -66,6 +72,11 @@ lastUpdated: "2026-03-11"
 
 **Sweezy v. New Hampshire, 355 U.S. 234 (1957)：** Frankfurter大法官的协同意见阐述了大学的"四项基本自由"："自行决定谁可以教学、教什么、如何教以及谁可以被录取学习。"这一表述借鉴了南非学者的声明，被广泛引用为机构学术自由的基础。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Harvard_Yard_im_Sommer.jpg/1280px-Harvard_Yard_im_Sommer.jpg" alt="马萨诸塞州剑桥哈佛大学的哈佛园。" loading="lazy" />
+<figcaption>马萨诸塞州剑桥哈佛大学的哈佛园。<span class="credit">Marco Almbauer, <a href="https://commons.wikimedia.org/wiki/File:Harvard_Yard_im_Sommer.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Keyishian v. Board of Regents, 385 U.S. 589 (1967)：** 法院推翻了纽约州对州立大学教职人员的忠诚宣誓要求，宣布学术自由是"第一修正案的特别关切，不容忍将正统观念阴影笼罩课堂的法律。"
 
 **Regents of the University of California v. Bakke, 438 U.S. 265 (1978)：** Powell大法官的意见援引学术自由支持大学在招生决策中的自主权，裁定实现多元化的学生群体是高等教育在宪法上允许的目标。
@@ -94,6 +105,11 @@ lastUpdated: "2026-03-11"
 在所考察的各司法管辖区中，德国为学术自由提供了最强的宪法保护。
 
 **《基本法》第5条第3款：** "艺术和学术、研究和教学是自由的"（Kunst und Wissenschaft, Forschung und Lehre sind frei）。与第5条第1款（表达）和第5条第2款（新闻）不同，第5条第3款不包含明确的限制条款（Gesetzesvorbehalt）。联邦宪法法院裁定，这意味着学术自由只能受到同等或更高等级的其他宪法价值的限制，而不能受到普通立法的限制。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院图书馆与审判庭。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院图书馆与审判庭。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 联邦宪法法院判例法
 
@@ -125,6 +141,11 @@ lastUpdated: "2026-03-11"
 ### 《欧盟基本权利宪章》
 
 **第13条：** "艺术和科学研究不受限制。学术自由应受到尊重。"这是四个司法管辖区中唯一在宪法或准宪法文本中明确提到"学术自由"（akademische Freiheit）的条款（与德国通过Wissenschaftsfreiheit的隐含保护并列）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/N%C3%A1dor_Street_9%2C_Central_European_University_Front.jpg" alt="布达佩斯纳多尔街的中欧大学（CEU）。匈牙利2017年高等教育法迫使CEU将其美国认证课程迁往维也纳。" loading="lazy" />
+<figcaption>布达佩斯纳多尔街的中欧大学（CEU）。匈牙利2017年高等教育法迫使CEU将其美国认证课程迁往维也纳。<span class="credit">Ok2play, <a href="https://commons.wikimedia.org/wiki/File:N%C3%A1dor_Street_9%2C_Central_European_University_Front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 《欧洲人权公约》——第10条（言论自由）
 

@@ -4,7 +4,8 @@ name: "고아저작물 이용허락: 관할권별 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "저작권법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/76/Library_of_Congress%2C_showing_three_levels_crowded_with_stacks_of_books_and_newspapers_LCCN2017646700.jpg"
+imageCredit: "Library of Congress, <a href=\"https://commons.wikimedia.org/wiki/File:Library_of_Congress,_showing_three_levels_crowded_with_stacks_of_books_and_newspapers_LCCN2017646700.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Orphan_work"
 lastUpdated: "2026-03-16"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-16"
 
 **한국학 디지털 아카이브:** 한국학중앙연구원(한국학중앙연구원)은 역사적·문화적 자료의 디지털 아카이브를 운영하며, 소재를 파악할 수 없는 권리자가 있는 20세기 자료에 대해 법정허락 제도를 사용한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/190902_%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%8F%84%EC%84%9C%EA%B4%80_%EB%B3%B8%EA%B4%80_%EC%A0%84%EA%B2%BD002.jpg/1280px-190902_%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%8F%84%EC%84%9C%EA%B4%80_%EB%B3%B8%EA%B4%80_%EC%A0%84%EA%B2%BD002.jpg" alt="서울의 국립중앙도서관 본관" loading="lazy" />
+<figcaption>한국 문화유산 디지털화를 이끄는 서울의 국립중앙도서관.<span class="credit">Kso19840627, <a href="https://commons.wikimedia.org/wiki/File:190902_%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%8F%84%EC%84%9C%EA%B4%80_%EB%B3%B8%EA%B4%80_%EC%A0%84%EA%B2%BD002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 법적 체계
@@ -85,9 +91,19 @@ lastUpdated: "2026-03-16"
 
 **Google Books 합의(거부):** 고아저작물의 이용을 위한 포괄적 체계 -- 도서권리등록부와 수익 배분 메커니즘 포함 -- 를 마련하였을 Google Books 합의안(2009)은 저작권법을 사실상 재작성하고 반독점 우려를 제기한다는 이유로 친 판사에 의해 거부되었다(Authors Guild v. Google, 770 F. Supp. 2d 666 (S.D.N.Y. 2011)).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Google_Book_Search_-_notice_board_at_michigan_university_library.jpg/1280px-Google_Book_Search_-_notice_board_at_michigan_university_library.jpg" alt="미시간대학교 도서관의 구글 북 검색 안내판" loading="lazy" />
+<figcaption>구글이 장서를 디지털화한 도서관 중 하나인 미시간대학교 도서관의 구글 북 검색 안내판.<span class="credit">Andrew Turner, <a href="https://commons.wikimedia.org/wiki/File:Google_Book_Search_-_notice_board_at_michigan_university_library.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 도서관 예외(Section 108)
 
 17 U.S.C. Section 108은 도서관과 기록보존소가 보존, 손상된 사본의 대체, 도서관 간 대출 목적으로 사본을 복제하고 배포할 수 있는 제한적 예외를 제공한다. 그러나 Section 108은 구체적으로 고아저작물이나 대규모 디지털화를 다루지 않으며, 그 범위는 대부분의 문화기관이 포괄적 디지털화 프로그램에 필요로 하는 것보다 좁다. 저작권청의 현재 진행 중인 Section 108 연구 그룹이 이 조항의 현대화를 권고하였으나, 의회는 조치를 취하지 않았다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/LOC_Main_Reading_Room_Highsmith.jpg/1280px-LOC_Main_Reading_Room_Highsmith.jpg" alt="미국 의회도서관 중앙 열람실" loading="lazy" />
+<figcaption>워싱턴 D.C. 미국 의회도서관의 중앙 열람실.<span class="credit">Carol M. Highsmith, <a href="https://commons.wikimedia.org/wiki/File:LOC_Main_Reading_Room_Highsmith.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 위험 기반 접근법
 
@@ -167,6 +183,11 @@ DSM 지침(2019/790)은 이용허락이 어려운 문화적으로 가치 있는 
 
 지침 제3조 제6항에 따라 설립된 EUIPO 고아저작물 데이터베이스는 EU 전역의 문화유산기관이 식별한 고아저작물에 대한 공개 등록부를 유지한다. 2025년 현재 이 데이터베이스는 14,000건 이상의 고아저작물 기록을 포함하며, 영국(브렉시트 이전 등록), 독일, 프랑스, 네덜란드의 기관이 가장 많은 기여를 하였다. 이 데이터베이스는 상호 인정을 촉진하고 특정 저작물의 고아저작물 지위에 관한 투명성을 제공한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/EUIPO_building_garden.jpg/1280px-EUIPO_building_garden.jpg" alt="알리칸테의 EUIPO 본부 건물과 정원" loading="lazy" />
+<figcaption>EU 고아저작물 데이터베이스를 운영하는 스페인 알리칸테의 EUIPO 본부.<span class="credit">Kristof Roomp, <a href="https://commons.wikimedia.org/wiki/File:EUIPO_building_garden.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### ECHR 고려사항
 
 **제1의정서 제1조(재산권):** 명시적 권리자 동의 없이 고아저작물을 이용하는 것은 ECHR의 재산권 보호에 따른 잠재적 쟁점을 야기한다. 고아저작물 지침은 성실한 검색 요건과 권리자가 고아저작물 지위를 종료하고 공정한 보상을 청구할 수 있는 능력을 통해 이를 다루며, 문화적 접근과 재산권 사이의 비례적 균형을 달성하기 위해 설계된 메커니즘이다.
@@ -194,6 +215,11 @@ DSM 지침(2019/790)은 이용허락이 어려운 문화적으로 가치 있는 
 ### 대규모 디지털화: 미해결 과제
 
 모든 관할권에서의 진전에도 불구하고, 문화유산 소장품의 대규모 디지털화는 대체로 미해결 과제로 남아 있다. 문제의 규모 -- 도서관 및 기록보존소 소장품에서 권리자를 찾을 수 없는 수천만 건의 저작물 -- 는 간소화된 성실한 검색 절차의 처리 능력도 초과한다. EU의 고아저작물 지정, 비유통 저작물을 위한 ECL, 대체 예외의 결합은 대규모 디지털화를 다루는 가장 포괄적인 시도를 대표하지만, 회원국 간 이행은 고르지 않다. 미국의 공정이용 의존은 Google Books와 HathiTrust에 의해 정당화되었으나, 많은 기관에 불충분한 확실성을 제공한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Scribe_Machine_Acquisition_3.jpg/1280px-Scribe_Machine_Acquisition_3.jpg" alt="인터넷 아카이브의 스크라이브 도서 스캐너" loading="lazy" />
+<figcaption>대량 디지털화에 쓰이는 인터넷 아카이브의 스크라이브 도서 스캔 장비.<span class="credit">Jason "Textfiles" Scott, <a href="https://commons.wikimedia.org/wiki/File:Scribe_Machine_Acquisition_3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 연표
 

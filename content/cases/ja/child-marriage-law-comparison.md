@@ -4,7 +4,8 @@ name: "児童婚：法域横断的比較"
 date: "2025-02-25"
 nationality: "グローバル"
 occupation: ["法的分析", "刑法", "比較法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Wedding_band.jpg/1280px-Wedding_band.jpg"
+imageCredit: "Pictureperfect photography, <a href=\"https://commons.wikimedia.org/wiki/File:Wedding_band.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_marriage"
 lastUpdated: "2026-03-11"
@@ -57,6 +58,11 @@ lastUpdated: "2026-03-11"
 - **憲法裁判所決定 97Hun-Ka12 (1997)：** 憲法裁判所は、当時の社会状況に鑑み平等原則に違反しないとして、以前の性別差別的婚姻年齢制度（18歳／16歳）を合憲と判断した。この決定は2007年の立法改正により事実上覆された。
 - **ソウル家庭裁判所、2012Beu-XXXX（匿名化）：** 裁判所は、偽造された年齢書類を使用して17歳の者が婚姻した事案を無効とし、年齢要件の非妥協的性質を再確認し、文書詐欺に対する罰則を科した。
 - **国家人権委員会勧告（児童婚の承認に関する、2019年）：** 韓国国家人権委員会は、政府に対し入国管理上の目的で外国の児童婚を不承認とする方針を採用するよう勧告し、越境児童婚からの保護を強化した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="ソウルの憲法裁判所庁舎" loading="lazy" />
+<figcaption>憲法裁判所は1997年、男女で18歳・16歳と異なる従前の婚姻年齢を合憲としたが、この基準は2007年の民法改正で統一された。<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 米国
 
@@ -113,6 +119,11 @@ Unchained at Lastによれば、2000年から2018年の間に推定30万人の�
 
 ドイツの児童婚法は、2017年以降劇的な変革を遂げた。これは、児童婚が一般的な国からの大量の難民の到着によって推進された：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="連邦議会が置かれるベルリンの帝国議会議事堂" loading="lazy" />
+<figcaption>連邦議会は2017年、婚姻適齢を例外なく18歳に引き上げ、16歳未満が関わる外国での婚姻をドイツ法上無効とした。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **民法典（Bürgerliches Gesetzbuch, BGB）：**
 
 - **第1303条——婚姻能力（Ehemündigkeit）：** 2017年の改正以降、婚姻には両当事者が18歳に達していることが必要である。以前の規定（旧第1303条(2)）は、他方の当事者が成年であり、裁判所が未成年者に十分な成熟性を認めた場合、家庭裁判所の承認を得て16歳での婚姻を許可していた。この例外は廃止された。
@@ -151,6 +162,11 @@ Unchained at Lastによれば、2000年から2018年の間に推定30万人の�
 - **BGH, XII ZB 292/16 (2018年11月14日)：** 連邦通常裁判所はBGB第1303条の合憲性の問題を連邦憲法裁判所に付託し、2017年法の外国で有効に締結された婚姻への遡及適用に関する懸念を指摘した。
 - **OLG Bamberg, 2 UF 58/17 (2016年5月12日)：** 2017年法以前に、バンベルク上級地方裁判所はドイツ国際私法に基づきシリア家族法を適用して、シリア人男性と14歳のいとこの婚姻を承認した。この決定は世間の憤りを引き起こし、2017年の立法の直接的な契機となった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="カールスルーエの連邦憲法裁判所庁舎" loading="lazy" />
+<figcaption>連邦憲法裁判所は 1 BvL 7/18（2023年）で、無効の効果に関する規定を欠くとして2017年法を一部違憲とした。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR／EUの枠組み
 
 ### 条約規定
@@ -164,6 +180,11 @@ Unchained at Lastによれば、2000年から2018年の間に推定30万人の�
 - **Z.H. and R.H. v. Switzerland (2015, App. No. 60119/12)：** 申立人はイランで妻が14歳の時に婚姻したアフガニスタン人夫婦であり、スイスが婚姻の承認を拒否したことを争った。裁判所は、第8条も第12条も14歳の者が締結した婚姻の承認を国家に義務付けるものではないと判示し、「繊細な道徳的選択」と児童保護の重要性を強調した。裁判所は婚姻最低年齢の設定に関して各国に広い評価の余地を与えた。
 - **Muñoz Díaz v. Spain (2009, App. No. 49151/07)：** 児童婚を直接扱うものではないが、裁判所はロマの慣習婚の承認を扱い、スペインが社会保障目的でロマの婚姻の承認を拒否したことが第14条と議定書第1号第1条の違反であると認定した。この事件は文化的慣行と婚姻承認の交差を示している。
 - **Khan v. United Kingdom (2018, App. No. 47486/06, 受理可能性決定)：** 裁判所は若い女性の強制婚と、強制婚の被害者を保護するための第4条（隷属の禁止）および第8条に基づく英国の義務を検討した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所庁舎" loading="lazy" />
+<figcaption>ストラスブールの裁判所は Z.H. and R.H. v. Switzerland（2015年）で、妻が14歳の時に成立した婚姻を承認する義務は第8条・第12条から生じないと判断した。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **欧州評議会の文書：**
 

@@ -4,7 +4,8 @@ name: "길드와 상인 규제: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사"
 occupation: ["법제사", "비교법", "상법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_%28waardijns%29_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg/1280px-Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_%28waardijns%29_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg"
+imageCredit: "Rembrandt, <a href=\"https://commons.wikimedia.org/wiki/File:Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_(waardijns)_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Guild"
 lastUpdated: "2026-03-16"
@@ -111,6 +112,11 @@ Gabriel Baer의 이집트 길드 연구와 Haim Gerber의 오스만 길드에 �
 
 **수공업 길드(Zunft, métier, mystery)**: 직조공, 금세공인, 빵집, 무두장이 등 특정 업종의 종사자를 조직하는 결사체. 수공업 길드는 도제 체계를 통해 진입을 통제하고, 품질 기준을 설정하며, 가격과 작업 시간을 규제하고, 경쟁을 제한했다. 13-14세기까지 수공업 길드는 대부분의 유럽 도시에서 경제 조직의 주요 형태로서 상인 길드를 대체했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Grand_Place%2C_Zunfth%C3%A4user%2C_S%C3%BCdwest.JPG/1280px-Grand_Place%2C_Zunfth%C3%A4user%2C_S%C3%BCdwest.JPG" alt="브뤼셀 그랑플라스의 길드 회관들." loading="lazy" />
+<figcaption>브뤼셀 그랑플라스의 길드 회관들.<span class="credit">Christoph Radtke, <a href="https://commons.wikimedia.org/wiki/File:Grand_Place,_Zunfth%C3%A4user,_S%C3%BCdwest.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 도제 체계
 
 길드 규제는 도제, 직인(Geselle, compagnon), 장인의 3단계 위계를 중심으로 이루어졌다:
@@ -134,6 +140,11 @@ Sheilagh Ogilvie의 *The European Guilds: An Economic Analysis*(2019)가 가장 
 ### 동업조합과 도시 규제
 
 런던 동업조합 -- 직물상(Mercers), 식료품상(Grocers), 포목상(Drapers), 어물상(Fishmongers), 금세공상(Goldsmiths) 등 -- 은 런던시 내에서 각자의 업종에 대한 독점적 통제를 부여하는 왕실 특허장을 보유했다. 금세공상 조합의 검정 및 순도 표시 기능(1300년, 에드워드 1세의 법령에 의거)은 오늘날까지 계속되는 귀금속의 품질 기준을 확립했다. 동업조합은 도제, 품질, 시장 접근을 통제했으며, 런던시 의회(Court of Common Council)를 통해 집합적으로 런던시를 통치했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Goldsmiths%27_Hall_2024-05-15.jpg/1280px-Goldsmiths%27_Hall_2024-05-15.jpg" alt="가장 오래된 리버리 컴퍼니 중 하나의 회관인 런던 시티의 골드스미스 홀." loading="lazy" />
+<figcaption>가장 오래된 리버리 컴퍼니 중 하나의 회관인 런던 시티의 골드스미스 홀.<span class="credit">Matt Brown, <a href="https://commons.wikimedia.org/wiki/File:Goldsmiths%27_Hall_2024-05-15.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 장인법(1563)
 

@@ -4,7 +4,8 @@ name: "Res Judicata and Finality of Judgments: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Civil Procedure"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Res_judicata"
 lastUpdated: "2026-03-16"
@@ -95,6 +96,11 @@ Claim preclusion bars a party from re-litigating any claim that was or could hav
 2. **Same parties or their privies:** The subsequent action involves the same parties or persons in privity with them.
 3. **Same claim or cause of action:** The subsequent action involves the same claim, defined under the transactional test as all claims arising from the same transaction or occurrence.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Inside_the_United_States_Supreme_Court.jpg/1280px-Inside_the_United_States_Supreme_Court.jpg" alt="The courtroom of the U.S. Supreme Court." loading="lazy" />
+<figcaption>The courtroom of the U.S. Supreme Court.<span class="credit">Phil Roeder, <a href="https://commons.wikimedia.org/wiki/File:Inside_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **Cromwell v. County of Sac, 94 U.S. 351 (1876):** The foundational case distinguishing between bar (claim preclusion) and merger (issue preclusion), establishing that a judgment bars not only the specific claim litigated but all claims that could have been raised in the prior action.
 
 **Migra v. Warren City School District Board of Education, 465 U.S. 75 (1984):** Under 28 U.S.C. Section 1738 (Full Faith and Credit statute), federal courts must give state court judgments the same preclusive effect they would have under the law of the rendering state, including claims that could have been but were not raised, even if the unraised claims are federal.
@@ -151,6 +157,11 @@ Germany's res judicata doctrine operates through the concept of Rechtskraft (leg
 1. **Only the Tenor is binding:** The operative portion (Tenor) of the judgment -- the court's ruling on whether to grant or deny relief -- acquires binding force. The reasoning (Entscheidungsgründe) does not.
 2. **Limited to the Streitgegenstand:** Binding force attaches only to the specific claim (Streitgegenstand) decided, defined by the combination of the relief sought and the factual basis (Lebenssachverhalt).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe.<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BGH, BGHZ 157, 47 (2004):** The Federal Court of Justice reaffirmed that the binding force of a civil judgment does not extend to preliminary legal questions (Vorfragen) resolved in the reasoning, even if these questions were extensively litigated. A finding of negligence, a determination of property ownership, or an interpretation of a contract provision in the reasoning does not preclude re-litigation of these issues in subsequent proceedings involving different claims.
 
 ### No General Issue Preclusion
@@ -203,6 +214,11 @@ Binding force generally applies only between the parties (inter partes effect). 
 
 The ECHR has developed significant jurisprudence on the finality of judgments as an element of the rule of law and the right to a fair trial under Article 6.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Brumarescu v. Romania [GC], Application No. 28342/95, Judgment of October 28, 1999:** The Grand Chamber held that the quashing of a final judgment by the Procurator General through an extraordinary appeal violated the principle of legal certainty inherent in Article 6(1). The Court stated: "One of the fundamental aspects of the rule of law is the principle of legal certainty, which requires, inter alia, that where the courts have finally determined an issue, their ruling should not be called into question."
 
 **Ryabykh v. Russia, Application No. 52854/99, Judgment of July 24, 2003:** The Court found a violation where a supervisory review procedure allowed a final judgment to be quashed and the case remitted for new examination. The power of a higher court to set aside a binding judicial decision must be exercised only to correct fundamental defects.
@@ -225,6 +241,11 @@ The ECHR has developed significant jurisprudence on the finality of judgments as
 
 - **Article 36:** A judgment given in a member state shall be recognized in the other member states without any special procedure being required (automatic recognition).
 - **Article 45 (Grounds for Refusal):** Recognition may be refused if: (a) manifestly contrary to public policy; (b) the defendant was not served in sufficient time to arrange a defense; (c) irreconcilable with a judgment between the same parties in the addressed state; (d) irreconcilable with an earlier judgment from another member state or third state involving the same cause of action.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Sign_in_front_of_the_CJEU_complex_March_2023.png" alt="The Court of Justice of the European Union in Luxembourg." loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg.<span class="credit">Luxofluxo, <a href="https://commons.wikimedia.org/wiki/File:Sign_in_front_of_the_CJEU_complex_March_2023.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

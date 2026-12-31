@@ -4,7 +4,8 @@ name: "Stalking: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Personal Safety", "Harassment Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Council_of_Europe_Palais_de_l%27Europe_aerial_view.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe_aerial_view.JPG"
+imageCredit: "Architect: Henry Bernard Photo: Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe_aerial_view.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stalking"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Stalking -- the repeated, unwanted pursuit, surveillance, or harassment of an in
 ### Legal Framework
 
 South Korea's anti-stalking legislation came into force on October 21, 2021, following over two decades of advocacy and failed bills. The Act on Punishment of Crime of Stalking (스토킹범죄의 처벌 등에 관한 법률) defines stalking as repeated acts directed at a specific person -- or their family, cohabitants, or associates -- against the person's will, including approaching or following, monitoring or waiting at the person's residence, workplace, school, or other commonly frequented locations, sending letters, emails, or other communications, and placing objects at the person's residence or workplace. A companion statute, the Act on Prevention of Stalking and Protection of Victims, establishes victim support infrastructure.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="The National Assembly Building in Yeouido, Seoul. The Act on the Punishment of Stalking Crimes was passed in 2021 after years of debate." loading="lazy" />
+<figcaption>The National Assembly Building in Yeouido, Seoul. The Act on the Punishment of Stalking Crimes was passed in 2021 after years of debate.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Penalties
 
@@ -64,6 +70,11 @@ Reported stalking cases have surged since the law's enactment, reflecting both i
 ### Legal Framework
 
 The United States was the first country to criminalize stalking as a distinct offense. The legal framework operates on two levels: state criminal codes and federal statute.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="The U.S. Capitol; Congress made interstate stalking a federal crime (18 U.S.C. § 2261A) and expanded it through the Violence Against Women Act." loading="lazy" />
+<figcaption>The U.S. Capitol; Congress made interstate stalking a federal crime (18 U.S.C. § 2261A) and expanded it through the Violence Against Women Act.<span class="credit">United_States_Capitol_-_west_front.jpg: Architect of the Capitol derivative work: O.J., <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Origin -- California Penal Code Section 646.9 (1990):** The first anti-stalking statute in the world was developed by Orange County Municipal Court Judge John Watson and introduced with U.S. Representative Ed Royce in 1990. The law was a direct response to two high-profile cases: the 1982 stabbing of actress Theresa Saldana and the 1989 murder of actress Rebecca Schaeffer by obsessed fans. The statute was revolutionary because it criminalized the pattern of behavior itself rather than requiring individual acts of assault or threat to be prosecuted in isolation. Within three years of California's enactment, all 50 states had adopted anti-stalking statutes under varying nomenclature, including criminal harassment and criminal menace.
 
@@ -100,6 +111,11 @@ The Los Angeles Police Department founded the first Threat Management Unit in th
 
 Germany criminalized stalking through the introduction of Section 238 StGB (Nachstellung) in March 2007. The provision has undergone two significant reforms -- in 2017 and 2021 -- each aimed at lowering the threshold for criminal liability and improving conviction rates.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="The Reichstag building in Berlin, seat of the Bundestag. Stalking (Nachstellung) became a crime under § 238 StGB in 2007; the provision was broadened in 2021." loading="lazy" />
+<figcaption>The Reichstag building in Berlin, seat of the Bundestag. Stalking (Nachstellung) became a crime under § 238 StGB in 2007; the provision was broadened in 2021.<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Section 238 StGB -- Nachstellung:** The statute enumerates specific stalking acts directed at another person in an unauthorized manner, including seeking physical proximity, attempting to establish contact through telecommunications or other means of communication, misusing the person's personal data to order goods or services or to cause third parties to make contact, threatening the person or a person close to them with injury to life, bodily integrity, health, or freedom, and committing comparable acts.
 
 ### Evolution of Legal Standard
@@ -131,6 +147,11 @@ In addition to criminal prosecution under Section 238 StGB, victims may seek civ
 ### Council of Europe -- Istanbul Convention (2011)
 
 The Council of Europe Convention on Preventing and Combating Violence against Women and Domestic Violence (Istanbul Convention), opened for signature on May 11, 2011, provides the most comprehensive international legal framework addressing stalking.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg. Volodina v. Russia (No. 2) (2021) found a failure to protect a woman from cyberstalking." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg. Volodina v. Russia (No. 2) (2021) found a failure to protect a woman from cyberstalking.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 34 -- Stalking:** "Parties shall take the necessary legislative or other measures to ensure that the intentional conduct of repeatedly engaging in threatening conduct directed at another person, causing her or him to fear for her or his safety, is criminalised." The Convention requires states parties to establish stalking as a specific criminal offense rather than relying solely on general harassment or threat statutes.
 

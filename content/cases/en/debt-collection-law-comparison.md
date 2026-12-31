@@ -4,7 +4,8 @@ name: "Debt Collection: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Consumer Protection", "Financial Regulation", "Civil Procedure"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Consumer_Financial_Protection_Bureau_%2853844898134%29.jpg/1280px-Consumer_Financial_Protection_Bureau_%2853844898134%29.jpg"
+imageCredit: "ajay_suresh, <a href=\"https://commons.wikimedia.org/wiki/File:Consumer_Financial_Protection_Bureau_(53844898134).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Debt_collection"
 lastUpdated: "2026-03-11"
@@ -168,6 +169,11 @@ The Gesetz zur Verbesserung des Verbraucherschutzes im Inkassorecht (Act to Impr
 
 Enforcement of monetary judgments in Germany is primarily carried out by Gerichtsvollzieher (court bailiffs), who are state officials authorized to seize property, garnish wages, and conduct asset searches. The Pfändungsfreigrenzen (wage garnishment exemption limits), adjusted annually, protect a debtor's minimum subsistence income from garnishment (approximately EUR 1,409/month as of 2024 for a single person without dependents).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Gerichtsvollzieher_Amtsgericht_Tirschenreuth.jpg/1280px-Gerichtsvollzieher_Amtsgericht_Tirschenreuth.jpg" alt="Sign for the bailiffs (Gerichtsvollzieher) at the Tirschenreuth local court" loading="lazy" />
+<figcaption>Sign for the bailiffs (Gerichtsvollzieher) at the Tirschenreuth local court<span class="credit">Richard Huber, <a href="https://commons.wikimedia.org/wiki/File:Gerichtsvollzieher_Amtsgericht_Tirschenreuth.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Restschuldbefreiung (Discharge of Residual Debt)
 
 The Insolvenzordnung (InsO, Insolvency Code) provides for discharge of residual debts (Restschuldbefreiung) after a Wohlverhaltensperiode (good conduct period) of three years (reduced from six years by the 2020 reform implementing EU Directive 2019/1023). This reform significantly improved the situation for over-indebted consumers.
@@ -201,6 +207,11 @@ The Directive on preventive restructuring, insolvency, and discharge of debt req
 **Zehentner v. Austria (Application No. 20082/02, 2009):** The Court found a violation of Article 8 where a debtor's apartment was sold at a forced auction without adequate safeguards for the debtor, who was mentally incapacitated. The case established that forced debt recovery measures must respect the debtor's private and family life.
 
 **Rousk v. Sweden (Application No. 27183/04, 2013):** The Court found a violation of Article 8 where the sale of a debtor's home for tax arrears was disproportionate given the relatively small amount owed and the availability of less intrusive means of recovery.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="The courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The courtroom of the European Court of Human Rights in Strasbourg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### European Account Preservation Order
 

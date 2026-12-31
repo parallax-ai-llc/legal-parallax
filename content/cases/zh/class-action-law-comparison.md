@@ -4,7 +4,8 @@ name: "集体诉讼：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["侵权法", "民事诉讼", "消费者保护"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Class_action"
 lastUpdated: "2026-03-11"
@@ -36,6 +37,11 @@ lastUpdated: "2026-03-11"
 
 该法于2004年1月颁布，2005年1月1日生效，在韩国法律中引入了首个真正的退出制集体诉讼机制。该法允许就证券欺诈提起集体诉讼，包括证券申报文件中的虚假或误导性陈述、内幕交易以及根据《金融投资服务与资本市场法》（자본시장과 금융투자업에 관한 법률）认定的市场操纵行为。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="釜山的韩国交易所大楼" loading="lazy" />
+<figcaption>韩国于2005年引入的唯一“退出制”集团诉讼，适用于韩国交易所上市公司虚假披露等证券欺诈行为。<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **诉讼资格要求：** 一个集体必须由50名或以上成员组成，且指定原告必须持有上市公司已发行股份的至少0.01%。法院在评估共同性、典型性、充分性和优越性之后，必须授予许可（허가）方可以集体诉讼形式推进。
 
 **关键案例——三星证券会计欺诈案（2009年）：** 韩国首起重大证券集体诉讼涉及三星电子子公司涉嫌会计欺诈的指控。该案揭示了程序上的挑战，包括集体认证的高门槛和漫长的司法程序，最终在多年诉讼后达成和解。
@@ -64,6 +70,11 @@ lastUpdated: "2026-03-11"
 
 **Wal-Mart Stores, Inc. v. Dukes, 564 U.S. 338 (2011)：** 最高法院否认了由150万名女性员工组成的集体认证，认为第23(a)(2)条下的共同性要求集体成员的诉求"取决于一个共同争点"，该争点"性质上能够通过全体裁决加以解决"。该判决显著提高了共同性标准。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Walmart_store_front.jpg/1280px-Walmart_store_front.jpg" alt="威斯康星州奥纳拉斯卡的沃尔玛门店正面" loading="lazy" />
+<figcaption>美国最高法院在 Wal-Mart Stores, Inc. v. Dukes（2011年）案中以不满足规则23(a)(2)的共同性要求为由，撤销了约150万名女性雇员的全国性集团认证。<span class="credit">Wikideas1, <a href="https://commons.wikimedia.org/wiki/File:Walmart_store_front.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **Epic Systems Corp. v. Lewis, 584 U.S. 497 (2018)：** 法院裁定，要求个别程序的仲裁协议在《联邦仲裁法》下具有强制执行力，即使这些协议实际上阻止了集体诉讼参与。该判决大幅减少了就业领域集体诉讼的可用性。
 
 **TransUnion LLC v. Ramirez, 594 U.S. 413 (2021)：** 法院裁定，只有遭受具体损害的集体成员才具有第三条诉讼资格，将认证集体从8,185人缩减至1,853人，并强化了个体化损害分析的要求。
@@ -86,11 +97,21 @@ CAFA通过授予联邦法院对集体诉讼的初始管辖权扩大了联邦管�
 
 《资本市场投资者示范诉讼法》（Kapitalanleger-Musterverfahrensgesetz, KapMuG），2005年颁布，2012年修订，为资本市场争议提供了示范案件程序。当至少十名原告就相同事实或法律问题提起个别诉讼时，将选出一名示范申请人就共同问题进行诉讼。示范案件判决对所有待审的个别案件具有约束力。KapMuG最初作为临时立法颁布，已多次延期，最近一次延至2027年。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Deutsche_Telekom_Zentrale_Bonn.jpg/1280px-Deutsche_Telekom_Zentrale_Bonn.jpg" alt="波恩德国电信总部入口" loading="lazy" />
+<figcaption>约1.7万名德国电信投资者就其上市招股说明书提起的 KapMuG 示范诉讼历时近二十年。<span class="credit">Kalligraf, <a href="https://commons.wikimedia.org/wiki/File:Deutsche_Telekom_Zentrale_Bonn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **德国电信示范案件（2005-2024年）：** 最突出的KapMuG程序涉及约17,000名投资者，指控德国电信公司的IPO招股说明书存在误导。经近二十年的诉讼，联邦最高法院（Bundesgerichtshof）做出了确立招股说明书责任关键原则的最终判决。
 
 ### 示范确认之诉（Musterfeststellungsklage）
 
 示范确认之诉于2018年11月1日生效（《民事诉讼法》（Zivilprozessordnung, ZPO）第606条及以下），允许合格消费者组织（qualifizierte Einrichtungen）就影响至少50名在公共诉求登记册中登记的消费者的共同事实和法律问题寻求确认判决。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/OLG_Braunschweig.jpg/1280px-OLG_Braunschweig.jpg" alt="不伦瑞克州高等法院" loading="lazy" />
+<figcaption>德国消费者组织联合会（vzbv）就柴油排放丑闻对大众汽车提起的首个大型示范确认之诉由不伦瑞克州高等法院审理，并于2020年和解。<span class="credit">User:Alkibiades, <a href="https://commons.wikimedia.org/wiki/File:OLG_Braunschweig.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **大众柴油门和解（2020年）：** 首起重大示范确认之诉由德国消费者组织联合会（Verbraucherzentrale Bundesverband, vzbv）就柴油排放丑闻对大众汽车公司提起。该案以约8.3亿欧元达成和解，覆盖约260,000名登记消费者，人均获得约3,000欧元的个别赔偿。
 
@@ -111,6 +132,11 @@ CAFA通过授予联邦法院对集体诉讼的初始管辖权扩大了联邦管�
 ### 欧盟代表诉讼指令2020/1828
 
 指令2020/1828于2020年11月25日通过，转化期限为2023年6月25日（自2023年6月25日起适用），代表了欧盟层面最重要的集体救济文书。该指令要求所有成员国建立保护消费者集体利益的禁令和补救措施代表诉讼程序。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="斯特拉斯堡欧洲议会半圆形会议厅" loading="lazy" />
+<figcaption>2020年11月25日通过的第2020/1828号指令要求所有成员国为消费者建立代表人诉讼制度。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **关键条款：**
 

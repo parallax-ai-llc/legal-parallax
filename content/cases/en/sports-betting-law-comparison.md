@@ -4,7 +4,8 @@ name: "Sports Betting: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Sports Law", "Gambling Regulation", "Consumer Protection"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Las_Vegas_sportsbook.jpg/1280px-Las_Vegas_sportsbook.jpg"
+imageCredit: "Baishampayan Ghose, <a href=\"https://commons.wikimedia.org/wiki/File:Las_Vegas_sportsbook.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sports_betting"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ South Korea has experienced several major match-fixing scandals:
 
 **Murphy v. National Collegiate Athletic Association (584 U.S. 453, 2018):** The Supreme Court struck down PASPA (which had effectively prohibited sports betting nationwide except in Nevada and a few grandfathered states) as violating the anti-commandeering doctrine of the Tenth Amendment. Justice Alito, writing for the 7-2 majority, held that Congress cannot compel states to prohibit sports gambling. The decision opened the door for state-by-state legalization.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Chris_Christie_by_Gage_Skidmore_3.jpg/1280px-Chris_Christie_by_Gage_Skidmore_3.jpg" alt="Former New Jersey Governor Chris Christie, whose state won Murphy v. NCAA (2018), striking down the federal ban on sports betting." loading="lazy" />
+<figcaption>Former New Jersey Governor Chris Christie, whose state won Murphy v. NCAA (2018), striking down the federal ban on sports betting.<span class="credit">Gage Skidmore, <a href="https://commons.wikimedia.org/wiki/File:Chris_Christie_by_Gage_Skidmore_3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Post-Murphy Legalization Wave:**
 
 | Category | Number of States (as of 2026) |
@@ -66,6 +72,11 @@ South Korea has experienced several major match-fixing scandals:
 **Federal Law (Remaining):**
 - **Wire Act (18 U.S.C. Section 1084):** Prohibits the use of wire communications for interstate or foreign sports betting. The DOJ's 2019 opinion narrowing the Wire Act to sports gambling only (reversing a 2011 opinion) was upheld by the First Circuit in New Hampshire Lottery Commission v. Rosen (2021).
 - **Indian Gaming Regulatory Act (IGRA, 25 U.S.C. Section 2701):** Governs gaming on tribal lands, requiring tribal-state compacts for Class III gaming (which includes sports betting).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Wynn_Sportsbook.JPG/1280px-Wynn_Sportsbook.JPG" alt="The sportsbook at the Wynn Las Vegas." loading="lazy" />
+<figcaption>The sportsbook at the Wynn Las Vegas.<span class="credit">Pburka, <a href="https://commons.wikimedia.org/wiki/File:Wynn_Sportsbook.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Market Scale:** U.S. legal sports betting generated approximately $11.5 billion in gross gaming revenue in 2024, with handle (total amount wagered) exceeding $120 billion. The online/mobile channel accounts for approximately 85% of total handle in states offering online betting.
 
@@ -117,6 +128,11 @@ Germany enacted specific match-fixing criminal provisions through the 2017 amend
 The EU has not harmonized gambling regulation, but the CJEU has developed extensive case law on member states' restrictions on cross-border gambling services:
 
 **Gambelli (C-243/01, 2003):** Italian restrictions on cross-border sports betting constituted a restriction on the freedom to provide services (Article 56 TFEU). Such restrictions may be justified by overriding reasons of public interest (prevention of fraud, crime, gambling addiction), but must be proportionate and applied consistently.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="The Court of Justice of the European Union in Luxembourg. Its gambling case law, from Gambelli (2003) to Carmen Media (2010), tested national betting monopolies such as Germany's." loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg. Its gambling case law, from Gambelli (2003) to Carmen Media (2010), tested national betting monopolies such as Germany's.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Placanica (C-338/04, 2007):** The CJEU held that Italy could not criminally sanction operators excluded from the Italian licensing process when the licensing system itself was discriminatory. National restrictions must be applied in a non-discriminatory and proportionate manner.
 

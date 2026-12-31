@@ -4,7 +4,8 @@ name: "Grand Jury: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafverfahrensrecht", "Verfassungsrecht", "Bürgerbeteiligung"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_%28page_1%29.jpg/1280px-Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_%28page_1%29.jpg"
+imageCredit: "National Archives and Records Administration. Office of the Federal Register, <a href=\"https://commons.wikimedia.org/wiki/File:Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_(page_1).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Grand_jury"
 lastUpdated: "2026-03-11"
@@ -62,6 +63,11 @@ Obwohl es sich nicht um eine Grand Jury handelt, führte das 2008 eingeführte k
 
 Dieses 2018 eingerichtete Komitee aus externen zivilen Mitgliedern überprüft staatsanwaltschaftliche Entscheidungen in Fällen von erheblichem öffentlichem Interesse und bietet eine Form der zivilen Kontrolle, die der demokratischen Legitimationsfunktion der Grand Jury entspricht. Das Komitee kann eine erneute Prüfung von Nichtverfolgungsentscheidungen empfehlen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Der Oberste Gerichtshof Koreas, der das 2008 eingeführte Bürgerbeteiligungsverfahren beaufsichtigt." loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas, der das 2008 eingeführte Bürgerbeteiligungsverfahren beaufsichtigt.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## Vereinigte Staaten
 
 ### Rechtlicher Rahmen
@@ -92,6 +98,11 @@ Folglich gilt:
 | Beweisregeln | Nicht anwendbar |
 | Verteidigung | Im Grand-Jury-Raum nicht zugelassen |
 | Geheimhaltung | Streng (Fed. R. Crim. P. 6(e)) |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Daniel_Patrick_Moynihan_United_States_Courthouse_%2855314001073%29.jpg/1280px-Daniel_Patrick_Moynihan_United_States_Courthouse_%2855314001073%29.jpg" alt="Das Daniel Patrick Moynihan U.S. Courthouse in Manhattan, wo die Bundes-Grand-Jurys des Southern District of New York tagen." loading="lazy" />
+<figcaption>Das Daniel Patrick Moynihan U.S. Courthouse in Manhattan, wo die Bundes-Grand-Jurys des Southern District of New York tagen.<span class="credit">ajay_suresh, <a href="https://commons.wikimedia.org/wiki/File:Daniel_Patrick_Moynihan_United_States_Courthouse_(55314001073).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Befugnisse und Funktionen
 
@@ -142,6 +153,11 @@ Das Klageerzwingungsverfahren erlaubt es Verletzten, die staatsanwaltschaftliche
 
 Obwohl nicht Grand Jurors entsprechend, nehmen Schöffen an der Strafrechtsprechung auf Ebene des Amtsgerichts und des Landgerichts teil. Schöffen sind Bürger, die aus Gemeindelisten ausgewählt werden, neben Berufsrichtern sitzen und volles Stimmrecht in Schuld- und Strafzumessungsfragen besitzen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Landgericht_Kassel.jpg/1280px-Landgericht_Kassel.jpg" alt="Das Landgericht Kassel; Strafkammern sind mit Berufsrichtern und Schöffen besetzt." loading="lazy" />
+<figcaption>Das Landgericht Kassel; Strafkammern sind mit Berufsrichtern und Schöffen besetzt.<span class="credit">Gerd Fahrenhorst, <a href="https://commons.wikimedia.org/wiki/File:Landgericht_Kassel.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 | Merkmal | Schöffensystem |
 |---------|----------------|
 | Gerichtsebene | Amtsgericht (Schöffengericht); Landgericht (Große Strafkammer) |
@@ -160,6 +176,11 @@ Deutschland experimentierte im 19. Jahrhundert kurz mit Schwurgerichten, beeinfl
 ### EMRK -- Recht auf Information über die Anklage
 
 Artikel 6(3)(a) EMRK bestimmt, dass jede angeklagte Person das Recht hat, "innerhalb möglichst kurzer Frist in einer ihr verständlichen Sprache in allen Einzelheiten über Art und Grund der gegen sie erhobenen Beschuldigung unterrichtet zu werden". Diese Bestimmung regelt das Anklageverfahren, schreibt aber keinen bestimmten Mechanismus (Grand Jury oder anderes) vor.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Der Europäische Gerichtshof für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Der Europäische Gerichtshof für Menschenrechte in Straßburg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Pelissier und Sassi gegen Frankreich [GK], Beschwerde Nr. 25444/94, Urteil vom 25. März 1999:** Die Große Kammer entschied, dass das Recht, über Art und Grund der Beschuldigung unterrichtet zu werden, weit auszulegen ist und auch die rechtliche Qualifikation der Tat umfasst. Eine Verurteilung wegen einer Anklage, die sich wesentlich von derjenigen unterscheidet, über die der Angeklagte informiert wurde, verletzt Artikel 6(3)(a).
 

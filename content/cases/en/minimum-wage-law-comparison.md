@@ -4,7 +4,8 @@ name: "Minimum Wage: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Labor Law", "Economic Policy", "Social Welfare Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Protest_demanding_%2415-hr_minimum_wage_%2831289972956%29.jpg/1280px-Protest_demanding_%2415-hr_minimum_wage_%2831289972956%29.jpg"
+imageCredit: "Fibonacci Blue from Minnesota, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Protest_demanding_$15-hr_minimum_wage_(31289972956).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Minimum_wage"
 lastUpdated: "2026-03-11"
@@ -97,6 +98,11 @@ As of 2025, 30 states and the District of Columbia have minimum wages above the 
 | Seattle | $20.76 | CPI-indexed |
 | Denver | $18.29 | CPI-indexed |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Dinkytown_minimum_wage_march-Fight_for_15.jpg/1280px-Dinkytown_minimum_wage_march-Fight_for_15.jpg" alt="A Fight for $15 march in Minneapolis calling for a higher local minimum wage" loading="lazy" />
+<figcaption>A Fight for $15 march in Minneapolis calling for a higher local minimum wage<span class="credit">Fibonacci Blue, <a href="https://commons.wikimedia.org/wiki/File:Dinkytown_minimum_wage_march-Fight_for_15.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **Tipped Employee Subminimum:** The FLSA permits a reduced minimum of $2.13 per hour for tipped employees, provided that tips bring total compensation to or above the standard minimum wage (the "tip credit" system). Eight states have eliminated the tip credit, requiring all employers to pay the full state minimum regardless of tips.
 
 ### Enforcement
@@ -112,6 +118,11 @@ Germany introduced its first statutory national minimum wage through the Gesetz 
 ### Transition from Sectoral to Statutory Minimum Wage
 
 The introduction of a statutory minimum wage was a signature policy demand of the Social Democratic Party (SPD) during the 2013 coalition negotiations with the CDU/CSU. The initial rate of EUR 8.50 per hour was chosen as a compromise. The political debate reflected Germany's traditionally strong reliance on Tarifautonomie (collective bargaining autonomy), with employer associations and some economists warning that a statutory minimum would displace bargaining and reduce employment, while labor advocates argued that declining collective bargaining coverage (from approximately 75 percent in the mid-1990s to under 50 percent by 2014) necessitated a statutory floor.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstag building in Berlin, seat of the Bundestag" loading="lazy" />
+<figcaption>Reichstag building in Berlin, seat of the Bundestag<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Mindestlohnkommission
 
@@ -147,6 +158,11 @@ Studies by the German Institute for Economic Research (DIW) and the Institute fo
 ### EU Directive 2022/2041 on Adequate Minimum Wages
 
 Adopted on October 19, 2022, Directive (EU) 2022/2041 establishes the first EU-wide framework for minimum wage policy. The Directive does not set a European minimum wage or require member states to introduce statutory minimum wages. Instead, it establishes procedural requirements applicable to all member states.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="Berlaymont building, headquarters of the European Commission, Brussels" loading="lazy" />
+<figcaption>Berlaymont building, headquarters of the European Commission, Brussels<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **For Member States with Statutory Minimum Wages (21 of 27):** The Directive requires clear and stable criteria for setting and updating minimum wages, including purchasing power, the general level of wages and their distribution, the growth rate of wages, and long-term national productivity levels. It mandates regular and timely updates (at least every two years or every four years for countries using automatic indexation). Member states must establish or strengthen advisory bodies with effective participation of social partners. The Directive provides indicative reference values -- 60 percent of the gross median wage or 50 percent of the gross average wage -- that member states may use as guidance, though these are not binding thresholds.
 

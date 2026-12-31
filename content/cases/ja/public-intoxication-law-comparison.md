@@ -4,7 +4,8 @@ name: "公共の場での酩酊：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "公衆衛生法", "酒類規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/O%27zapft_is%21_M%C3%BCnchens_5_Jahreszeit_hat_begonnen_-_O%27zapft_is%21_Munich_5_season%2C_the_Oktoberfest_has_begun_%289855483374%29.jpg/1280px-O%27zapft_is%21_M%C3%BCnchens_5_Jahreszeit_hat_begonnen_-_O%27zapft_is%21_Munich_5_season%2C_the_Oktoberfest_has_begun_%289855483374%29.jpg"
+imageCredit: "Heribert Pohl, <a href=\"https://commons.wikimedia.org/wiki/File:O%27zapft_is!_M%C3%BCnchens_5_Jahreszeit_hat_begonnen_-_O%27zapft_is!_Munich_5_season,_the_Oktoberfest_has_begun_(9855483374).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Public_intoxication"
 lastUpdated: "2026-03-11"
@@ -72,6 +73,11 @@ lastUpdated: "2026-03-11"
 
 **Robinson v. California, 370 U.S. 660 (1962)：** 最高裁判所は「麻薬の使用に依存していること」を犯罪とするカリフォルニア州法が修正第8条の残虐かつ異常な刑罰の禁止に違反すると判示した。裁判所は、行為ではなく地位または状態を犯罪とすることは残虐かつ異常な刑罰を構成すると判断した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Powell v. Texas(1968年)で公共の場での酩酊の処罰を合憲とした合衆国最高裁判所。" loading="lazy" />
+<figcaption>Powell v. Texas(1968年)で公共の場での酩酊の処罰を合憲とした合衆国最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Powell v. Texas, 392 U.S. 514 (1968)：** 裁判所はRobinsonを公共の場での酩酊に拡大することを拒否した。5対4の判決で、相対多数意見（マーシャル裁判官）は、被告人がアルコール依存者であるという「地位」ではなく、酩酊した状態で公共の場に現れるという「行為」について処罰されていると判示した。しかし、5票目を提供したホワイト裁判官の同意意見は判示を限定的に限り、公共の場にいるしかない選択肢のないホームレスのアルコール依存者の訴追が修正第8条に違反する可能性を残した。
 
 ### 統一アルコール依存症・酩酊治療法（1971年）
@@ -133,6 +139,11 @@ lastUpdated: "2026-03-11"
 
 ドイツの裁判所は、犯罪を犯す目的で故意に酩酊したか、犯罪の実行を予見しつつ酩酊した被告人に完全な責任を負わせるために、原因において自由な行為（actio libera in causa）の法理を適用する：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="カールスルーエのドイツ連邦通常裁判所(BGH)。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所(BGH)。<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **BGH、2004年9月22日判決（5 StR 296/04）：** 裁判所は原因において自由な行為の法理を再確認し、酩酊すると暴力的になることを認識しつつアルコールを摂取した被告人は、その後の暴力行為について完全な責任を問われうると判示した。
 
 ### 公共秩序規定
@@ -147,6 +158,11 @@ lastUpdated: "2026-03-11"
 ### 欧州人権裁判所
 
 **第5条第1項(e)――「アルコール依存者」の拘束：** ECtHRは「アルコール依存者」の合法的な拘束を自由の剥奪の特定の事由のひとつとして許容している。しかし、裁判所は重要な保護措置を課してきた：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Witold Litwa v. Poland（Application No. 26629/95、2000年3月21日判決）：** 裁判所は、第5条第1項(e)における「アルコール依存者」は臨床的なアルコール依存症の状態にある者に限定されず、アルコールの影響下での行動が公共秩序または自身に対する脅威を及ぼす者にまで及ぶことを確立した。ただし、拘束は比例的でなければならず、適切な施設で行われなければならない――警察の留置房よりも「覚醒センター」での拘束が望ましい。
 

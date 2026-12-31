@@ -4,7 +4,8 @@ name: "契約の成立：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["契約法", "商法", "民法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/1280px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg"
+imageCredit: "Blogtrepreneur, <a href=\"https://commons.wikimedia.org/wiki/File:Legal_Contract_%26_Signature_-_Warm_Tones.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Contract"
 lastUpdated: "2026-03-11"
@@ -133,6 +134,11 @@ BGBは一般に方式の自由（Formfreiheit）の原則に従う。しかし�
 ### 国際物品売買契約に関する国連条約（CISG）
 
 CISGは1980年4月11日にウィーンで採択され、国際売買契約のための統一的枠組みを提供している。本分析で検討した四つの法域すべてがCISGの締約国である（韓国は2005年に加入）。CISGは異なる締約国の当事者間の物品売買契約に自動的に適用される（第1条第1項(a)）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Vienna_International_Centre_20150829.jpg/1280px-Vienna_International_Centre_20150829.jpg" alt="ウィーン国際センター（国連ウィーン事務所）" loading="lazy" />
+<figcaption>国際物品売買契約に関する国連条約（CISG）は1980年4月11日にウィーンで採択され、本稿で比較する4つの法域はいずれも締約国である。<span class="credit">Suicasmo, <a href="https://commons.wikimedia.org/wiki/File:Vienna_International_Centre_20150829.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **CISG第II部に基づく成立：**
 - **申込み（第14条）：** 特定の者に宛てられた提案は、十分に確定的であり（物品、数量、および価格またはその決定手段を示す）、かつ拘束される意思を示す場合に申込みとなる。

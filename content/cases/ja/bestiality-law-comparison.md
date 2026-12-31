@@ -4,7 +4,8 @@ name: "獣姦法：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["刑法", "動物福祉法", "性犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bundestag_Plenarsaal_24.06.2023_1.jpg/1280px-Bundestag_Plenarsaal_24.06.2023_1.jpg"
+imageCredit: "Chaddy, <a href=\"https://commons.wikimedia.org/wiki/File:Bundestag_Plenarsaal_24.06.2023_1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legality_of_bestiality_by_country"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ lastUpdated: "2026-03-11"
 同法は2017年、2020年、及び2024年に主要な改正を受けた：
 
 **第8条 -- 動物虐待の禁止（동물학대의 금지）：** 不必要な苦痛を与える行為を含む、動物に対する虐待行為を禁止する。2024年の改正は、動物に対する性的虐待を禁止される残虐行為のリストに明示的に追加した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="ソウル汝矣島の国会議事堂" loading="lazy" />
+<figcaption>ソウル汝矣島の国会議事堂。韓国の法律はここで制定・改正される。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **2024年改正の主要規定：**
 - 動物に対する性的虐待（동물 성학대）を動物虐待の一形態として明示的に定義
@@ -114,6 +120,11 @@ lastUpdated: "2026-03-11"
 
 **Lawrence v. Texas, 539 U.S. 558 (2003)：** 最高裁は、その判示を同意のある成人間の関係に明示的に限定した。動物は同意することができず、プライバシー分析の考慮から除外される。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の米国連邦最高裁判所" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。本稿で扱う憲法上の限界はその判決で示されてきた。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **第1修正の問題：** 最高裁はUnited States v. Stevens, 559 U.S. 460 (2010)において、当初の連邦アニマルクラッシュビデオ法を過度に広範であるとして無効とした。議会はこれに対応して2010年により限定的な法律を制定した。
 
 ## ドイツ
@@ -155,6 +166,11 @@ lastUpdated: "2026-03-11"
 ECHRは獣姦を直接扱っていない。しかし、既存の判例法からいくつかの原則が関連する：
 
 **Article 8 -- 私生活：** Article 8は同意のある成人間の私的な性的行為を保護するが、動物は同意することができない。Dudgeon v. United Kingdom（1981年）及びLustig-Prean and Beckett v. United Kingdom（1999年）等の同性間行為の非犯罪化に関する事件における裁判所の分析は、動物を含む行為には及ばない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれるストラスブールの人権ビル。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **評価の余地：** 獣姦禁止の正確な範囲に関する欧州の合意が欠如していることを考慮すると（ほとんどの加盟国が犯罪化しているが、すべてではない）、各国は適切な法的枠組みの決定において評価の余地を享受する。
 

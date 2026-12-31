@@ -4,7 +4,8 @@ name: "Anti-Greenwashing-Regulierung: Rechtsvergleich"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Verbraucherschutz"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Greenwashing_%284157080569%29.jpg/1280px-Greenwashing_%284157080569%29.jpg"
+imageCredit: "Johan Eklund, <a href=\"https://commons.wikimedia.org/wiki/File:Greenwashing_(4157080569).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Greenwashing"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ Anti-Greenwashing-Regulierung – die Gesamtheit der Rechtsnormen, die darauf ab
 ### Rechtsrahmen
 
 Südkoreas Anti-Greenwashing-Regime operiert durch eine Kombination aus Verbraucherschutz-, Umwelt- und Finanzregulierungsgesetzen. Das Gesetz über faire Kennzeichnung und Werbung (표시·광고의 공정화에 관한 법률) dient als primäres Instrument und verbietet falsche oder übertriebene Werbung, täuschende Werbung und unfair vergleichende Werbung in allen Sektoren.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="Die koreanische Fair Trade Commission im Regierungskomplex Sejong." loading="lazy" />
+<figcaption>Die koreanische Fair Trade Commission im Regierungskomplex Sejong.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### KFTC-Durchsetzung
 
@@ -60,6 +66,11 @@ Die FSC und FSS haben Leitlinien zur ESG-bezogenen Offenlegung durch Finanzinsti
 ### Rechtsrahmen
 
 Die Vereinigten Staaten behandeln Greenwashing durch allgemeines Verbraucherschutz- und Werberecht und nicht durch spezielle grüne Aussagen-Gesetzgebung. Federal Trade Commission Act Section 5 (15 U.S.C. Section 45) verbietet allgemein „unlautere oder täuschende Handlungen oder Praktiken im oder mit Auswirkung auf den Handel" und bietet die Rechtsgrundlage für die FTC-Durchsetzung gegen irreführende Umweltaussagen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="Der Sitz der Federal Trade Commission (Apex Building) in Washington, D.C." loading="lazy" />
+<figcaption>Der Sitz der Federal Trade Commission (Apex Building) in Washington, D.C.<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### FTC Green Guides (16 C.F.R. Part 260)
 
@@ -98,6 +109,11 @@ Generalstaatsanwälte der Bundesstaaten sind in der Greenwashing-Durchsetzung zu
 ### Rechtsrahmen
 
 Deutschlands Anti-Greenwashing-Durchsetzung erfolgt hauptsächlich über das Gesetz gegen den unlauteren Wettbewerb (UWG), das irreführende Geschäftspraktiken verbietet (§ 5 UWG) und robuste Mechanismen für die private Durchsetzung bietet, die es Wettbewerbern, Branchenverbänden und Verbraucherorganisationen ermöglichen, einstweilige Verfügungen und Schadensersatz zu fordern.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Der Bundesgerichtshof in Karlsruhe, Deutschlands oberstes Gericht in Zivil- und Strafsachen." loading="lazy" />
+<figcaption>Der Bundesgerichtshof in Karlsruhe, Deutschlands oberstes Gericht in Zivil- und Strafsachen.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### UWG-Greenwashing-Rechtsprechung
 
@@ -141,6 +157,11 @@ Die Richtlinie zur Stärkung der Verbraucher für den ökologischen Wandel (Rich
 - Erhebung einer generischen Umweltaussage ohne anerkannte hervorragende Umweltleistung oder Einhaltung von Umweltkriterien
 - Aussage einer Umweltaussage über das gesamte Produkt, wenn sie tatsächlich nur einen bestimmten Aspekt betrifft
 - Behauptung eines klimaneutralen/reduzierten/positiven Umwelteinflusses auf der Grundlage von Ausgleichssystemen
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Der Plenarsaal des Europäischen Parlaments in Straßburg." loading="lazy" />
+<figcaption>Der Plenarsaal des Europäischen Parlaments in Straßburg.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Verbesserte irreführende Handlungen (Artikel 6):**
 - Umwelt- oder Sozialaussagen, die unbegründet sind

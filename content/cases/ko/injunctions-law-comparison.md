@@ -4,7 +4,8 @@ name: "가처분 및 금지명령: 국가 간 비교"
 date: "2026-03-16"
 nationality: "국제"
 occupation: ["법률 분석", "비교법", "민사 구제"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Injunction"
 lastUpdated: "2026-03-16"
@@ -148,6 +149,11 @@ Winter 판결은 승소 가능성이 높을 때 회복 불가능한 손해에 �
 
 **제940조 -- 규율 가처분 (Regelungsverfügung):** 다툼이 있는 법률관계의 임시적 규율이 상당한 손해를 방지하거나 임박한 위험을 회피하기 위하여 필요한 경우에 이용 가능하다. 이는 적극적 행위를 명할 수 있으므로 더 중요한 형태이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Landgericht_und_Amtsgericht_in_Duesseldorf-Oberbilk%2C_von_Westen.jpg/1280px-Landgericht_und_Amtsgericht_in_Duesseldorf-Oberbilk%2C_von_Westen.jpg" alt="뒤셀도르프 지방법원·구법원 청사" loading="lazy" />
+<figcaption>특허·부정경쟁 사건 가처분 신청이 가장 많이 몰리는 법원 중 하나인 뒤셀도르프 지방법원(Landgericht).<span class="credit">Wiegels, <a href="https://commons.wikimedia.org/wiki/File:Landgericht_und_Amtsgericht_in_Duesseldorf-Oberbilk,_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 가처분의 요건
 
 신청인은 다음을 소명하여야 한다:
@@ -182,6 +188,11 @@ Winter 판결은 승소 가능성이 높을 때 회복 불가능한 손해에 �
 | BVerfG | 1 BvR 569/05 (2007) | 효과적 가보전에 대한 헌법적 권리 |
 | BAG | NZA 2012, 1440 | 부당해고 시 계속 고용 가처분 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG" alt="카를스루에의 독일 연방헌법재판소" loading="lazy" />
+<figcaption>실효적인 잠정적 권리보호를 받을 헌법상 권리를 인정한 연방헌법재판소.<span class="credit">Guido Radig at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR 및 EU
 
 ### ECHR 잠정 조치 (제39조)
@@ -189,6 +200,11 @@ Winter 판결은 승소 가능성이 높을 때 회복 불가능한 손해에 �
 유럽인권재판소 재판소규칙 제39조는 협약상 권리에 대한 회복 불가능한 손해의 임박한 위험이 있는 경우 잠정 조치를 규정한다:
 
 **Mamatkulov and Askarov v. Turkey [GC], Application Nos. 46827/99 및 46951/99, 2005년 2월 4일 판결:** 대재판부는 제39조에 따른 잠정 조치가 체약국에 대하여 법적 구속력을 갖는다고 판시하였다. 불이행은 제34조(개인 청원권) 위반에 해당한다. 이는 잠정 조치를 비구속적으로 취급하던 Cruz Varas v. Sweden (1991)의 종전 입장으로부터의 획기적 전환이었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Courtroom_European_Court_of_Human_Rights_04.JPG/1280px-Courtroom_European_Court_of_Human_Rights_04.JPG" alt="유럽인권재판소 법정" loading="lazy" />
+<figcaption>Mamatkulov and Askarov v. Turkey(2005)에서 규칙 제39조 임시조치에 법적 구속력이 있다고 판단한 유럽인권재판소.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_04.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Savriddin Dzhurayev v. Russia, Application No. 71386/10, 2013년 4월 25일 판결:** 재판소는 제39조 명령을 무시한 비정규 송환이 제34조를 위반하며 특히 중대한 위반에 해당한다고 판시하였다.
 
@@ -207,6 +223,11 @@ Winter 판결은 승소 가능성이 높을 때 회복 불가능한 손해에 �
 3. **이익 균형:** 재판소는 공익을 포함한 상충하는 이익을 비교형량한다.
 
 **Commission v. Atlantic Container Line (C-149/95 P(R)):** 재판소장은 세 가지 요건이 모두 누적적이며 긴급성 요건은 손해가 임박하고 그 발생이 충분한 개연성으로 예견 가능할 것을 요구한다고 확인하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>EU기능조약(TFEU) 제279조에 따라 임시조치를 명하는 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU법 하의 소송 금지 명령
 

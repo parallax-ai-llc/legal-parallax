@@ -4,7 +4,8 @@ name: "民事资产没收：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑事诉讼", "财产法", "宪法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg/1280px-2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg"
+imageCredit: "Gunnar Klack, <a href=\"https://commons.wikimedia.org/wiki/File:2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington-DC.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Civil_forfeiture_in_the_United_States"
 lastUpdated: "2026-03-11"
@@ -101,6 +102,11 @@ CAFRA（Pub. L. 106-185）实施了若干改革：
 
 **Timbs v. Indiana, 586 U.S. 149 (2019)：**最高法院一致裁定第八修正案的过度罚款条款通过第十四修正案适用于各州，适用于民事没收程序。该案涉及Tyson Timbs因毒品定罪（最高罚款10,000美元）后其价值42,000美元的Land Rover被扣押。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>美国最高法院在 Timbs v. Indiana（2019年）案中一致裁定，第八修正案的禁止过度罚款条款适用于各州，包括民事没收。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Austin v. United States, 509 U.S. 602 (1993)：**法院裁定民事对物没收就过度罚款条款而言构成"惩罚"，使其须接受比例性审查。
 
 **United States v. Bajakajian, 524 U.S. 321 (1998)：**法院确立了如果没收金额与犯罪造成的损害无关，则该没收与犯罪严重程度"严重不成比例"。
@@ -117,6 +123,11 @@ CAFRA（Pub. L. 106-185）实施了若干改革：
 ### 法律框架
 
 德国的没收制度经历了全面改革，通过《刑事资产追缴改革法》（Gesetz zur Reform der strafrechtlichen Vermögensabschöpfung）于2017年7月1日生效。改革重组了《刑法典》第73-76b条，以统一的没收（Einziehung）制度取代了此前收益追缴（Verfall）和物品没收（Einziehung）的区分，涵盖了两类情形。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="联邦议院所在的柏林国会大厦" loading="lazy" />
+<figcaption>联邦议院通过的《刑事资产追缴改革法》自2017年7月1日起施行，重构了《刑法典》第73至76b条，并引入了无需定罪的没收。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 犯罪收益没收（Einziehung von Taterträgen）——《刑法典》第73条
 
@@ -142,6 +153,11 @@ CAFRA（Pub. L. 106-185）实施了若干改革：
 
 2014年4月3日欧洲议会和欧盟理事会关于冻结和没收欧盟犯罪工具及收益的Directive 2014/42/EU建立了最低规则：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="斯特拉斯堡欧洲议会半圆形会议厅" loading="lazy" />
+<figcaption>由欧洲议会和理事会通过的第2014/42/EU号指令确立了冻结和没收犯罪所得的最低规则。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **第4条——没收：**要求成员国采取措施，在最终定罪后能够没收犯罪工具和收益或等值财产。
 
 **第5条——扩展没收：**要求成员国能够没收因犯罪行为被定罪人所拥有的财产，该犯罪行为可能直接或间接产生经济利益，且法院确信该财产源自犯罪行为。
@@ -151,6 +167,11 @@ CAFRA（Pub. L. 106-185）实施了若干改革：
 ### ECHR——第一议定书第1条
 
 ECHR在财产保护保障下审查了没收问题：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>斯特拉斯堡法院在 Raimondo v. Italy（1994年）案中认可，对涉嫌犯罪来源财产的预防性没收可与财产权相容。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Raimondo v. Italy, Application No. 12954/87，1994年2月22日判决：**法院接受了对疑似犯罪来源资产的没收追求公共利益中的合法目标，即使在没有定罪的情况下预防性适用也不必然不成比例。
 

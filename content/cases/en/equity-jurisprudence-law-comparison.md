@@ -4,7 +4,8 @@ name: "Equity Jurisprudence: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Legal Philosophy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Westminster_Hall_interior.jpg/1280px-Westminster_Hall_interior.jpg"
+imageCredit: "Tristan Surtel, <a href=\"https://commons.wikimedia.org/wiki/File:Westminster_Hall_interior.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Equity_(law)"
 lastUpdated: "2026-03-16"
@@ -29,6 +30,11 @@ Equity -- the principle that strict application of legal rules may produce injus
 ### Aristotle's Epieikeia
 
 Aristotle's treatment of equity (epieikeia, ἐπιείκεια) in *Nicomachean Ethics* (V.10, 1137a31-1138a3) remains the foundational philosophical text on the subject. Aristotle argued that equity is not opposed to justice but is a form of justice -- indeed, a superior form:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Aristotle_Altemps_Inv8575.jpg/1280px-Aristotle_Altemps_Inv8575.jpg" alt="Roman copy of a bust of Aristotle after Lysippos (Palazzo Altemps, Rome)." loading="lazy" />
+<figcaption>Roman copy of a bust of Aristotle after Lysippos (Palazzo Altemps, Rome).<span class="credit">After Lysippos, <a href="https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 "What creates the problem is that equity, though just, is not legal justice, but a correction of legal justice. The reason is that all law is universal, but about some things it is not possible to make a universal statement which shall be correct... When the law speaks universally, then, and a case arises on it which is not covered by the universal statement, then it is right, where the legislator fails us and has erred by over-simplicity, to correct the omission -- to say what the legislator himself would have said had he been present, and would have put into his law if he had known."
 
@@ -55,6 +61,11 @@ The jurist Papinian (c. 142-212 CE) defined ius praetorium as "the law which the
 
 Emperor Justinian (r. 527-565) effectively merged the ius civile and ius praetorium into a unified body of law in the *Corpus Iuris Civilis* (533 CE). The *Digest* preserved both strict law and equitable innovations in a single compilation, while the *Institutes* presented them as an integrated system. Justinian declared that his law should always be interpreted in the most equitable manner (aequissima interpretatio), establishing aequitas as a general principle of legal interpretation rather than a separate body of doctrine.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg/1280px-Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg" alt="Emperor Justinian I in the mosaic of the Basilica of San Vitale, Ravenna." loading="lazy" />
+<figcaption>Emperor Justinian I in the mosaic of the Basilica of San Vitale, Ravenna.<span class="credit">Petar Milošević, <a href="https://commons.wikimedia.org/wiki/File:Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_(Ravenna).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## East Asian Legal Thought
 
 ### Confucian Qing (情) and Legal Discretion
@@ -76,6 +87,11 @@ Chinese imperial legal practice developed several institutional mechanisms for i
 ### The Bao Gong Tradition
 
 The legendary Judge Bao (包拯, Bao Zheng, 999-1062), a historical Song Dynasty official elevated to folk hero status, embodies the Chinese ideal of equitable justice. The "Bao Gong" literary tradition portrays an incorruptible judge who penetrates the deceptions of powerful litigants and renders justice to the weak and the poor, even against imperial relatives. This tradition reflects a deep cultural commitment to equity -- the belief that just adjudication requires attention to the realities of power and vulnerability, not merely the mechanical application of rules.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Portrait_of_Bao_Zheng_%28998-1061%29.jpg/1280px-Portrait_of_Bao_Zheng_%28998-1061%29.jpg" alt="A traditional portrait of Judge Bao (Bao Zheng), the Song Dynasty official." loading="lazy" />
+<figcaption>A traditional portrait of Judge Bao (Bao Zheng), the Song Dynasty official.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Bao_Zheng_(998-1061).jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ## Islamic Jurisprudence
 
@@ -121,6 +137,11 @@ The doctrine of dispensation was controversial precisely because it raised the s
 
 The English Court of Chancery, the most elaborate institutional expression of equity in legal history, emerged in the fourteenth and fifteenth centuries. The Chancellor, initially a senior ecclesiastical official and later a prominent lawyer, acted as "keeper of the King's conscience," receiving petitions from subjects who could not obtain adequate justice in the common law courts.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/06/Thomas_Egerton%2C_1st_Viscount_Brackley.jpg" alt="Thomas Egerton, Lord Ellesmere, Lord Chancellor during the Earl of Oxford's Case." loading="lazy" />
+<figcaption>Thomas Egerton, Lord Ellesmere, Lord Chancellor during the Earl of Oxford's Case.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Thomas_Egerton,_1st_Viscount_Brackley.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 The Chancellor's jurisdiction grew to encompass several categories:
 
 - **Uses and Trusts**: The Chancellor enforced "uses" (the precursor of the modern trust), whereby land was conveyed to one person (the feoffee to uses) for the benefit of another (the cestui que use). The common law courts, applying strict legal title, recognized only the feoffee; the Chancellor, applying conscience, compelled the feoffee to hold the land for the beneficiary.
@@ -131,6 +152,11 @@ The Chancellor's jurisdiction grew to encompass several categories:
 ### The Earl of Oxford's Case (1615)
 
 The relationship between law and equity reached a constitutional crisis in the *Earl of Oxford's Case* (1615), where the Court of Chancery and the Court of King's Bench issued directly conflicting orders. Lord Chancellor Ellesmere issued an injunction restraining enforcement of a judgment obtained in Chief Justice Coke's court. King James I, advised by Francis Bacon, ruled in the Chancellor's favor, establishing the principle that where law and equity conflict, equity prevails. This principle was later codified in the Judicature Acts of 1873-1875.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Edward_coke.jpg" alt="Sir Edward Coke, Chief Justice of the King's Bench, who opposed Chancery in 1615." loading="lazy" />
+<figcaption>Sir Edward Coke, Chief Justice of the King's Bench, who opposed Chancery in 1615.<span class="credit">attributed to Thomas Athow, after Unknown artist, after Cornelius Johnson, <a href="https://commons.wikimedia.org/wiki/File:Edward_coke.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Systematization and the "Hardening" of Equity
 

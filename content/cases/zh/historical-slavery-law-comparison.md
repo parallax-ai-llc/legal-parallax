@@ -4,7 +4,8 @@ name: "奴隶制法：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "人权法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Official_medallion_of_the_British_Anti-Slavery_Society_%281795%29.jpg"
+imageCredit: "Josiah Wedgwood, <a href=\"https://commons.wikimedia.org/wiki/File:Official_medallion_of_the_British_Anti-Slavery_Society_(1795).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Slavery"
 lastUpdated: "2026-03-16"
@@ -42,6 +43,11 @@ lastUpdated: "2026-03-16"
 **解放**：可以通过赎买（奴隶用积累的peculium购买自由）、主人自愿赐予、收养（主人将奴隶收为子女）或奉献为神庙服务来获得自由。该过程需要正式的文件记录，被解放的奴隶可能继续对前主人承担某些义务。
 
 Muhammad Dandamaev的*Slavery in Babylonia: From Nabopolassar to Alexander the Great (626-331 BC)*（1984）提供了关于新巴比伦奴隶制最全面的研究。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="规范奴隶买卖、逃亡与烙印的《汉谟拉比法典》石碑。" loading="lazy" />
+<figcaption>规范奴隶买卖、逃亡与烙印的《汉谟拉比法典》石碑。<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 埃及奴隶制
 
@@ -155,6 +161,11 @@ Sachsenspiegel（约1220-1235年）详述了萨克森法中农奴的义务：劳
 
 关键案例**Somerset v. Stewart**（1772年，98 ER 499），由曼斯菲尔德勋爵裁决，判定动产奴隶制在英格兰普通法中没有根据，被带到英格兰的奴隶不能被强制带走。曼斯菲尔德的著名判词——"奴隶制的状态具有如此性质，它不能以任何理由，无论是道德的还是政治的，而被引入，只能通过实定法"——确立了奴隶制需要明确的立法授权，不能仅凭习惯或普通法而存在。该判决的范围存在争议（它并未废除殖民地的奴隶制），但它成为人类自由史上的里程碑。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/William_Murray%2C_1st_Earl_of_Mansfield_by_John_Singleton_Copley.jpg/1280px-William_Murray%2C_1st_Earl_of_Mansfield_by_John_Singleton_Copley.jpg" alt="审理萨默塞特案（1772年）的王座法院首席大法官曼斯菲尔德勋爵，约翰·辛格尔顿·科普利绘。" loading="lazy" />
+<figcaption>审理萨默塞特案（1772年）的王座法院首席大法官曼斯菲尔德勋爵，约翰·辛格尔顿·科普利绘。<span class="credit">John Singleton Copley, <a href="https://commons.wikimedia.org/wiki/File:William_Murray,_1st_Earl_of_Mansfield_by_John_Singleton_Copley.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 殖民地奴隶法典
 
 殖民地奴隶立法创造了一个在严酷性上史无前例的种族动产奴隶制度：
@@ -165,9 +176,19 @@ Sachsenspiegel（约1220-1235年）详述了萨克森法中农奴的义务：劳
 
 **《南卡罗来纳奴隶法典》（1740年）**：可能是最严酷的，在斯托诺叛乱（1739年）后颁布。它禁止奴隶学习阅读、集会、挣钱或在没有书面通行证的情况下出行。推定是所有黑人都是奴隶，除非他们能证明并非如此。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Mus%C3%A9e_d%27histoire_de_Nantes_-_620_-_Code_noir%2C_ed._1767.jpg/1280px-Mus%C3%A9e_d%27histoire_de_Nantes_-_620_-_Code_noir%2C_ed._1767.jpg" alt="南特历史博物馆展出的法国《黑人法典》（1685年）1767年版。" loading="lazy" />
+<figcaption>南特历史博物馆展出的法国《黑人法典》（1685年）1767年版。<span class="credit">Koreller, <a href="https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_d%27histoire_de_Nantes_-_620_-_Code_noir,_ed._1767.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 废除
 
 英帝国和美国的奴隶制废除分阶段进行：1807年《奴隶贸易法》（废除跨大西洋奴隶贸易），1833年《废除奴隶制法》（释放整个大英帝国的奴隶，设有过渡期并补偿奴隶主），以及1865年美国宪法第十三修正案。1833年的补偿解放模式——英国政府向奴隶主支付2000万英镑——与美国内战后的无补偿解放形成鲜明对比。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/13th_Amendment_Pg1of1_AC.jpg/1280px-13th_Amendment_Pg1of1_AC.jpg" alt="废除美国奴隶制的美国宪法第十三修正案（1865年）。" loading="lazy" />
+<figcaption>废除美国奴隶制的美国宪法第十三修正案（1865年）。<span class="credit">National Archives of the United States, <a href="https://commons.wikimedia.org/wiki/File:13th_Amendment_Pg1of1_AC.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 历史意义与现代遗产
 

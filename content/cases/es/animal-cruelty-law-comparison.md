@@ -4,7 +4,8 @@ name: "Crueldad Animal: Análisis Jurídico Comparado"
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Derecho Penal", "Bienestar Animal", "Derecho Ambiental"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Dog_in_animal_shelter_in_Washington%2C_Iowa.jpg/1280px-Dog_in_animal_shelter_in_Washington%2C_Iowa.jpg"
+imageCredit: "Nhandler, <a href=\"https://commons.wikimedia.org/wiki/File:Dog_in_animal_shelter_in_Washington%2C_Iowa.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.5\">CC BY 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cruelty_to_animals"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ La crueldad animal -- la inflicción intencional de sufrimiento, daño o muerte 
 
 La Ley de Protección Animal de Corea del Sur (동물보호법, Ley Nº 14651), promulgada por primera vez en 1991 y revisada sustancialmente múltiples veces, más recientemente en 2024. La ley establece el principio de que los animales deben ser protegidos del abuso, la negligencia y el sufrimiento innecesario.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="El edificio de la Asamblea Nacional en Yeouido, Seúl." loading="lazy" />
+<figcaption>El edificio de la Asamblea Nacional en Yeouido, Seúl.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Prohibición de Carne de Perro (2024):** El 9 de enero de 2024, la Asamblea Nacional aprobó por unanimidad la Ley Especial que prohíbe el comercio de carne de perro, convirtiendo a Corea del Sur en uno de los últimos países del Este Asiático en prohibir la práctica. La ley prevé un período de transición de tres años que finaliza en febrero de 2027.
 
 ### Sanciones
@@ -47,6 +53,11 @@ La Ley de Protección Animal de Corea del Sur (동물보호법, Ley Nº 14651), 
 
 **Preventing Animal Cruelty and Torture (PACT) Act** (18 U.S.C. section 48, firmada el 25 de noviembre de 2019): Criminaliza actos intencionales de aplastamiento animal con penas de hasta siete años de prisión.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="El Capitolio de los Estados Unidos, sede del Congreso, en Washington D. C." loading="lazy" />
+<figcaption>El Capitolio de los Estados Unidos, sede del Congreso, en Washington D. C.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **United States v. Stevens, 559 U.S. 460 (2010):** El Tribunal Supremo anuló 18 U.S.C. section 48 (el estatuto original de 1999 que criminalizaba las representaciones de crueldad animal) como una restricción inconstitucional del contenido de la expresión bajo la Primera Enmienda. El Congreso respondió promulgando la Animal Crush Video Prohibition Act de 2010, posteriormente ampliada en la PACT Act de 2019.
 
 ## Alemania
@@ -54,6 +65,11 @@ La Ley de Protección Animal de Corea del Sur (동물보호법, Ley Nº 14651), 
 ### Marco Legal
 
 Alemania proporciona una de las protecciones legales más fuertes para los animales del mundo, combinando mandato constitucional, regulación estatutaria integral y sanciones penales.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="El salón de plenos del Bundestag alemán en el edificio del Reichstag." loading="lazy" />
+<figcaption>El salón de plenos del Bundestag alemán en el edificio del Reichstag.<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **Artículo 20a de la Ley Fundamental (Grundgesetz):** Enmendado en 2002 para incluir las palabras "y los animales" (und die Tiere). Alemania fue uno de los primeros países del mundo en consagrar el bienestar animal en su constitución.
 
@@ -66,6 +82,11 @@ Alemania proporciona una de las protecciones legales más fuertes para los anima
 ### Artículo 13 TFUE
 
 Establece: "Al formular y aplicar las políticas de la Unión en materia de agricultura, pesca, transporte, mercado interior, investigación y desarrollo tecnológico y espacio, la Unión y los Estados miembros tendrán plenamente en cuenta las exigencias en materia de bienestar de los animales como seres sensibles."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="El hemiciclo del Parlamento Europeo en Estrasburgo." loading="lazy" />
+<figcaption>El hemiciclo del Parlamento Europeo en Estrasburgo.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Sentencias del TEDH sobre Prohibición del Sacrificio sin Aturdimiento (2024)
 

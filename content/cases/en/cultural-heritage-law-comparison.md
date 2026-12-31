@@ -4,7 +4,8 @@ name: "Cultural Heritage Protection: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Entertainment Law", "Cultural Property", "International Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Benin_Bronzes%2C_Horniman_Museum.jpg/1280px-Benin_Bronzes%2C_Horniman_Museum.jpg"
+imageCredit: "Photograph by Mike Peel ( www.mikepeel.net )., <a href=\"https://commons.wikimedia.org/wiki/File:Benin_Bronzes,_Horniman_Museum.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cultural_heritage"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Cultural heritage protection law encompasses the legal frameworks governing the 
 
 South Korea's cultural heritage protection system reflects both the country's rich cultural legacy and the traumatic losses suffered during Japanese colonial rule (1910-1945) and the Korean War (1950-1953).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg/1280px-Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg" alt="Geunjeongjeon throne hall at Gyeongbokgung Palace in Seoul" loading="lazy" />
+<figcaption>The grounds of Gyeongbokgung Palace in Seoul are designated a Historic Site under the Cultural Heritage Protection Act of 1962.<span class="credit">Basile Morin, <a href="https://commons.wikimedia.org/wiki/File:Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Cultural Heritage Protection Act (문화재보호법, 1962):** This comprehensive statute establishes the classification, designation, management, and protection of tangible and intangible cultural heritage. The Cultural Heritage Administration (문화재청, CHA) under the Ministry of Government Administration and Home Affairs serves as the primary regulatory body.
 
 **Classification System:**
@@ -50,6 +56,11 @@ South Korea's cultural heritage protection system reflects both the country's ri
 ### Repatriation Efforts
 
 South Korea has been one of the most active nations in pursuing the repatriation of cultural property removed during the colonial period and thereafter.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Exterior_of_the_National_Museum_of_Korea_in_Seoul.jpg/1280px-Exterior_of_the_National_Museum_of_Korea_in_Seoul.jpg" alt="Exterior of the National Museum of Korea in Seoul" loading="lazy" />
+<figcaption>The 297 Oekyujanggak volumes returned from the Bibliothèque nationale de France in 2011 under a renewable loan are held at the National Museum of Korea.<span class="credit">Ethan Doyle White, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_the_National_Museum_of_Korea_in_Seoul.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Key Repatriation Cases:**
 - **Joseon Royal Protocols (조선왕조의궤, 2011):** 1,205 volumes of Joseon Dynasty royal protocols were returned by Japan following diplomatic negotiations and a 2010 bilateral agreement coinciding with the centennial of Japan's annexation of Korea.
@@ -132,6 +143,11 @@ Cultural heritage protection is primarily a Länder competence under the Basic L
 ### ECHR Case Law
 
 **Beyeler v. Italy (Grand Chamber, Application No. 33202/96, 2000):** The Court found a violation of Article 1 of Protocol 1 where Italy exercised a pre-emption right over a Van Gogh painting purchased by the applicant. The Court held that while cultural heritage protection is a legitimate aim justifying interference with property rights, the interference must be proportionate, and the authorities' conduct (delaying pre-emption for years while benefiting from the painting's appreciation) was disproportionate.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>In Beyeler v. Italy (2000) the Grand Chamber held that Italy's delayed pre-emption of a Van Gogh painting was a disproportionate interference with property.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Kozacioglu v. Turkey (Grand Chamber, Application No. 2334/03, 2009):** The Court found a violation of Article 1 of Protocol 1 where expropriation compensation for a listed historic building failed to reflect the building's additional heritage value. The Court held that compensation must be reasonably related to the property's full value, including its cultural significance.
 

@@ -4,7 +4,8 @@ name: "海运责任：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["海商法", "国际贸易", "责任法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/HMM_Garam_container_ship_at_Port_de_Barcelona%2C_Barcelona%2C_Catalonia%2C_Spain%2C_2024_January.jpg/1280px-HMM_Garam_container_ship_at_Port_de_Barcelona%2C_Barcelona%2C_Catalonia%2C_Spain%2C_2024_January.jpg"
+imageCredit: "Ximonic (Simo Räsänen), <a href=\"https://commons.wikimedia.org/wiki/File:HMM_Garam_container_ship_at_Port_de_Barcelona,_Barcelona,_Catalonia,_Spain,_2024_January.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Admiralty_law"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的海运责任制度主要编纂于《商法》第五编海商编（상법 제5편 해상편），该编于2007年经全面修订以现代化韩国海商法并纳入《海牙-维斯比规则》和其他国际公约的原则。此次修订取代了此前主要基于《海牙规则》的旧制度。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Busan_Container_Terminal_2006.jpg/1280px-Busan_Container_Terminal_2006.jpg" alt="韩国主要港口釜山的集装箱码头。海上货物运输由《商法》第五编规范。" loading="lazy" />
+<figcaption>韩国主要港口釜山的集装箱码头。海上货物运输由《商法》第五编规范。<span class="credit">Niels Johannes, <a href="https://commons.wikimedia.org/wiki/File:Busan_Container_Terminal_2006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 货物责任
 
@@ -62,6 +68,11 @@ lastUpdated: "2026-03-11"
 
 美国适用独特的海运责任制度，反映了其悠久的海事法传统。《海上货物运输法》（COGSA，46 U.S.C. Section 30701附注）于1936年颁布，纳入了经修改的《海牙规则》（1924年）。COGSA强制适用于往来美国的外贸海上货物运输。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Exxon_Valdez_Aerial.jpg/1280px-Exxon_Valdez_Aerial.jpg" alt="1989年搁浅的埃克森·瓦尔迪兹号。此次漏油事故促成了1990年《油污法》。" loading="lazy" />
+<figcaption>1989年搁浅的埃克森·瓦尔迪兹号。此次漏油事故促成了1990年《油污法》。<span class="credit">Exxon Valdez Oil Spill Trustee Council, <a href="https://commons.wikimedia.org/wiki/File:Exxon_Valdez_Aerial.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **COGSA第4(5)条——每件限额：**COGSA将承运人责任限于每件或习惯货运单位500美元，除非托运人申报了更高价值。该限额自1936年以来未作调整，明显低于《海牙-维斯比规则》限额（666.67 SDR，约合900美元）。法院对集装箱运输中"件"的定义进行了大量诉讼，主要判例为Mitsui & Co. v. American Export Lines, 636 F.2d 807 (2d Cir. 1981)。
 
 **《责任限制法》（1851年）：**《责任限制法》（46 U.S.C. Sections 30501-30512）是美国最古老的海事法规之一，允许船舶所有人将其责任限制在航行后的船舶价值及未收取运费的范围内。该法广泛适用于所有海事索赔。美国未批准LLMC公约。
@@ -90,6 +101,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国的海运责任制度于2013年经《海商法改革法》（Gesetz zur Reform des Seehandelsrechts）全面改革，重新构建了《商法典》（HGB）的海上商事条款。HGB第498-525条现管辖承运人的货物责任，取代了自19世纪以来未经实质性更新的旧条款。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Container_Terminal_Burchardkai_-_Hamburg_%282007%29.jpg/1280px-Container_Terminal_Burchardkai_-_Hamburg_%282007%29.jpg" alt="汉堡布尔夏德码头集装箱码头。海上运输由《德国商法典》第五编规范。" loading="lazy" />
+<figcaption>汉堡布尔夏德码头集装箱码头。海上运输由《德国商法典》第五编规范。<span class="credit">Leo Johannes, <a href="https://commons.wikimedia.org/wiki/File:Container_Terminal_Burchardkai_-_Hamburg_(2007).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 货物责任（HGB §§ 498-525）
 
@@ -121,6 +137,11 @@ lastUpdated: "2026-03-11"
 国际海运责任制度由多个相互关联的公约组成：
 
 **《海牙-维斯比规则》：**《统一提单若干法律规则国际公约》（布鲁塞尔，1924年），经《维斯比议定书》（1968年）和SDR议定书（1979年）修订，仍是主要的货物责任制度。按数量计算，约90%的世界贸易在《海牙规则》或《海牙-维斯比规则》管辖的提单下运输。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Maasvlakte_-_luchtfoto_20191024-02.jpg/1280px-Maasvlakte_-_luchtfoto_20191024-02.jpg" alt="欧洲最大港口鹿特丹港的马斯弗拉克特港区。" loading="lazy" />
+<figcaption>欧洲最大港口鹿特丹港的马斯弗拉克特港区。<span class="credit">Pymouss, <a href="https://commons.wikimedia.org/wiki/File:Maasvlakte_-_luchtfoto_20191024-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **《汉堡规则》（1978年）：**《联合国海上货物运输公约》（汉堡，1978年）采用了更有利于货方的过失责任制度，并提高了责任限额。该规则已获约35个国家批准，但主要海运国家未予批准。
 

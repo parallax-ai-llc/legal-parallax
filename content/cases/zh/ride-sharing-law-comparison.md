@@ -4,7 +4,8 @@ name: "网约车监管：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["交通法", "数字平台监管", "劳动法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Uber_offices%2C_Mission_Bay_%28July_2020%29_-2.jpg/1280px-Uber_offices%2C_Mission_Bay_%28July_2020%29_-2.jpg"
+imageCredit: "HaeB, <a href=\"https://commons.wikimedia.org/wiki/File:Uber_offices,_Mission_Bay_(July_2020)_-2.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ridesharing_company"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ VCNC（Socar子公司）于2018年10月推出Tada出行平台，运营11-15座�
 
 将网约车驾驶员归类为独立承包商还是雇员，是美国网约车监管中最具争议的法律问题。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a8/LyftLA.jpg" alt="洛杉矶的Lyft车辆。" loading="lazy" />
+<figcaption>洛杉矶的Lyft车辆。<span class="credit">Praiselightmedia, <a href="https://commons.wikimedia.org/wiki/File:LyftLA.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **加利福尼亚AB 5法案（2019年）：** 将Dynamex Operations West, Inc. v. Superior Court, 4 Cal.5th 903 (2018)案确立的ABC测试编入法典，推定劳动者为雇员，除非雇用实体证明劳动者（A）不受控制和指挥，（B）从事的工作不属于雇用实体的通常业务范围，且（C）惯常从事独立建立的行业或职业。
 
 **第22号提案（2020年）：** 加利福尼亚选民于2020年11月批准了第22号提案，将基于应用的驾驶员从AB 5法案中豁免，将其归类为享有特定福利的独立承包商（最低收入保障、医疗补贴、事故保险）。2021年，阿拉米达县高等法院裁定第22号提案的部分条款违宪。2024年，加利福尼亚上诉法院基本维护了第22号提案，但推翻了要求七分之八超级多数才能修改的条款。
@@ -120,11 +126,21 @@ Uber在德国面临持续的监管挑战。2014年，法兰克福法院对UberPO
 
 欧盟法院大审判庭2017年12月20日的判决是欧盟层面关于网约车监管最重要的判决。该案由巴塞罗那商事法院在一家出租车协会对Uber在巴塞罗那无照运营的投诉背景下提交。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Sign_in_front_of_the_CJEU_complex_March_2023.png" alt="作出Elite Taxi诉Uber案（C-434/15）判决的欧盟法院。" loading="lazy" />
+<figcaption>作出Elite Taxi诉Uber案（C-434/15）判决的欧盟法院。<span class="credit">Luxofluxo, <a href="https://commons.wikimedia.org/wiki/File:Sign_in_front_of_the_CJEU_complex_March_2023.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 法院认定，Uber的中介服务"必须被视为构成整体服务的一个组成部分，其主要组成部分是交通服务，因此，不应被归类为第98/34号指令第1条第(2)款所指的'信息社会服务'，而应被归类为第2006/123号指令第2条第(2)款(d)项所指的'交通领域的服务'"。这一归类意味着Uber不能援引《电子商务指令》或《服务指令》来挑战成员国的交通法规。
 
 ### 欧盟平台工人指令
 
 关于改善平台工作条件的指令于2024年3月达成政治协议，2024年10月正式通过，对存在特定控制指标的平台工人（包括网约车驾驶员）引入了可推翻的雇佣关系推定。成员国必须在2026年前完成指令转化。该指令要求平台：提供算法管理的透明度；允许对自动化决策进行人工审查；并告知劳动者及其代表有关自动化监控和决策系统的信息。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="通过《平台工作者指令》的斯特拉斯堡欧洲议会。" loading="lazy" />
+<figcaption>通过《平台工作者指令》的斯特拉斯堡欧洲议会。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 数字服务法（DSA）
 

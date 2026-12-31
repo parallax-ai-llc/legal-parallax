@@ -4,7 +4,8 @@ name: "자연의 권리: 글로벌 사우스 법률 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "환경법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b2/RioAtrato_al_atardecer.jpg"
+imageCredit: "Alex guillermo duarte rojas, <a href=\"https://commons.wikimedia.org/wiki/File:RioAtrato_al_atardecer.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rights_of_nature"
 lastUpdated: "2026-03-17"
@@ -43,6 +44,11 @@ lastUpdated: "2026-03-17"
 - **제53조:** 장강 본류와 지정된 지류 및 호수에서 10년간 어로 금지, 모든 자연 어자원 채취 금지("10년 어로 유예", 2021년 1월 1일 개시).
 - **제87-94조:** 불법 방류에 대해 최대 500만 위안의 벌금과 중대한 위반에 대한 형사 이송을 포함하는 법적 책임 조항.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/ThreeGorgesDam-China2009.jpg/1280px-ThreeGorgesDam-China2009.jpg" alt="양쯔강의 싼샤댐." loading="lazy" />
+<figcaption>양쯔강의 싼샤댐.<span class="credit">Le Grand Portage; derivative work: Rehman, <a href="https://commons.wikimedia.org/wiki/File:ThreeGorgesDam-China2009.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 2022년 10월 30일 채택된(2023년 4월 1일 시행) 황하보호법(黄河保护法)은 황하유역에 대해 유사한 모델을 따르며, 물 절약, 토사 관리, 생태 복원을 강조하였다.
 
 ### 민법전과 환경 책임
@@ -76,6 +82,11 @@ lastUpdated: "2026-03-17"
 ### 갠지스강과 야무나강 인격
 
 **Mohd. Salim v. State of Uttarakhand(2017, 우타라칸드 고등법원, Writ Petition (PIL) No. 126 of 2014)**에서, 우타라칸드 고등법원 합의부는 갠지스강과 야무나강, 그 지류, 관련 자연 지형을 "모든 상응하는 권리, 의무 및 책임을 가진 법적 인격/살아있는 실체"로 선언하였다. 법원은 NAMAMI Gange 책임자, 우타라칸드 주수석비서관, 우타라칸드 법무장관을 강의 "법정 보호자"(persons in loco parentis)로 임명하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Varanasiganga.jpg" alt="바라나시의 갠지스강." loading="lazy" />
+<figcaption>바라나시의 갠지스강.<span class="credit">Babasteve, <a href="https://commons.wikimedia.org/wiki/File:Varanasiganga.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 법원은 뉴질랜드의 Te Awa Tupua(황가누이강 청구 합의)법 2017 -- 황가누이강에 법적 인격을 부여한 법 -- 과 에콰도르 및 콜롬비아의 법리를 참조하였다. 판결은 갠지스강의 힌두교적 종교적 중요성과 환경을 보호할 헌법적 의무에 근거하였다.
 
@@ -164,6 +175,11 @@ NEMA는 자연에 법적 인격을 부여하지 않으나, 확대된 원고적�
 
 콜롬비아 헌법재판소 판결 **Sentencia T-622/2016(아트라토강)**은 아트라토강과 그 유역을 "보호, 보전, 유지, 복원에 대한 권리의 주체인 실체"(entidad sujeto de derechos a la proteccion, conservacion, mantenimiento y restauracion)로 선언하였다. 법원은 콜롬비아 정부와 강 유역의 민족 공동체를 공동 보호자로 임명하였다. 이 판결은 건강한 환경에 대한 헌법적 권리(제79조), 민족 공동체의 생물문화적 권리, 생태중심적 원칙에 근거하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Atrato_river_Medio_Atrato_region.jpg/1280px-Atrato_river_Medio_Atrato_region.jpg" alt="2016년 콜롬비아 헌법재판소가 권리 주체로 인정한 아트라토강." loading="lazy" />
+<figcaption>2016년 콜롬비아 헌법재판소가 권리 주체로 인정한 아트라토강.<span class="credit">Luukslegers, <a href="https://commons.wikimedia.org/wiki/File:Atrato_river_Medio_Atrato_region.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 이후 콜롬비아의 사법 판결들은 자연의 권리 접근법을 확장하였다:
 
 - **STC4360-2018(콜롬비아 아마존, 대법원):** 법원은 콜롬비아 아마존을 "권리의 주체인 실체"로 선언하고, 정부에 삼림벌채를 제로로 줄이기 위한 세대 간 협약을 만들고 기후변화 대응 행동 계획을 수립하도록 명하였다.
@@ -186,6 +202,11 @@ NEMA는 자연에 법적 인격을 부여하지 않으나, 확대된 원고적�
 ### Oposa v. Factoran
 
 필리핀의 기초적 환경 사건은 **Oposa v. Factoran(G.R. No. 101083, 1993)**이며, 대법원은 미성년자가 자신의 세대와 미래 세대를 대리하여 잔존 원시림을 위협하는 벌목 허가를 저지하기 위한 소를 제기할 원고적격을 인정하였다. 다비데 대법관의 획기적 판결은 필리핀 법에서 세대 간 형평의 원칙을 확립하여, 균형잡히고 건강한 생태에 대한 권리는 환경을 훼손하지 않을 상관적 의무를 수반하며, 이 권리는 모든 미래 세대에 귀속된다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/57/Hilario_Davide.jpg" alt="오포사 대 팍토란 판결을 집필한 일라리오 다비데 대법관." loading="lazy" />
+<figcaption>오포사 대 팍토란 판결을 집필한 일라리오 다비데 대법관.<span class="credit">Supreme Court of the Philippines, <a href="https://commons.wikimedia.org/wiki/File:Hilario_Davide.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 인도네시아: 환경법과 관습림
 

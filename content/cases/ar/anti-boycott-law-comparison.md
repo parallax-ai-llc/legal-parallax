@@ -4,7 +4,8 @@ name: "قوانين مكافحة المقاطعة: تحليل قانوني مق�
 date: "2026-03-11"
 nationality: "مقارن"
 occupation: ["القانون التجاري", "القانون الدستوري", "العلاقات الدولية"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Lotte_Mart_Beijing.jpg/1280px-Lotte_Mart_Beijing.jpg"
+imageCredit: "Kelapstick, <a href=\"https://commons.wikimedia.org/wiki/File:Lotte_Mart_Beijing.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Boycott"
 lastUpdated: "2026-03-11"
@@ -28,6 +29,11 @@ lastUpdated: "2026-03-11"
 ### الإطار القانوني
 
 لا تمتلك كوريا الجنوبية تشريعاً محدداً لمكافحة المقاطعة.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Thaad_missile_and_launcher.jpg/1280px-Thaad_missile_and_launcher.jpg" alt="إطلاق صاروخ اعتراضي من منظومة ثاد؛ أدى نشرها في كوريا الجنوبية عام 2017 إلى مقاطعة صينية غير رسمية للسلع والسياحة الكورية." loading="lazy" />
+<figcaption>إطلاق صاروخ اعتراضي من منظومة ثاد؛ أدى نشرها في كوريا الجنوبية عام 2017 إلى مقاطعة صينية غير رسمية للسلع والسياحة الكورية.<span class="credit">National Missile Defense, <a href="https://commons.wikimedia.org/wiki/File:Thaad_missile_and_launcher.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **مقاطعات المستهلكين المنظمة:** شكلت مقاطعات المستهلكين الكوريين (불매운동) سمة مهمة من نشاط المجتمع المدني. كانت مقاطعة المنتجات اليابانية عام 2019 (일본 불매운동، حركة "لا لليابان") من أوسع مقاطعات المستهلكين انتشاراً في التاريخ الكوري، حيث انخفضت مبيعات البيرة اليابانية بأكثر من 90%.
 
@@ -60,6 +66,11 @@ lastUpdated: "2026-03-11"
 
 يتشكل نهج ألمانيا تجاه المقاطعات بالصدمة التاريخية لمقاطعات العهد النازي والالتزام بمنع الإقصاء الاقتصادي التمييزي.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/Bundesarchiv_Bild_102-14468%2C_Berlin%2C_NS-Boykott_gegen_j%C3%BCdische_Gesch%C3%A4fte.jpg" alt="عناصر من كتيبة العاصفة (SA) يفرضون المقاطعة النازية للمتاجر اليهودية في برلين في 1 أبريل 1933." loading="lazy" />
+<figcaption>عناصر من كتيبة العاصفة (SA) يفرضون المقاطعة النازية للمتاجر اليهودية في برلين في 1 أبريل 1933.<span class="credit">Bundesarchiv, Bild 102-14468 / Georg Pahl / CC-BY-SA 3.0, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-14468%2C_Berlin%2C_NS-Boykott_gegen_j%C3%BCdische_Gesch%C3%A4fte.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **السياق التاريخي -- مقاطعة 1933:** تظل مقاطعة 1 أبريل 1933 للمتاجر اليهودية التي نظمها الحزب النازي نقطة مرجعية محددة في الخطاب القانوني والسياسي الألماني حول المقاطعات.
 
 **قرار البوندستاغ بشأن BDS (2019):** في 17 مايو 2019، اعتمد البوندستاغ قراراً غير ملزم يصف حركة BDS بمعاداة السامية. رغم كونه غير ملزم قانونياً، فقد كان له آثار عملية كبيرة.
@@ -69,6 +80,11 @@ lastUpdated: "2026-03-11"
 ### قانون الحجب الأوروبي -- اللائحة (EC) رقم 2271/96
 
 يحظر على الأشخاص في الاتحاد الأوروبي الامتثال لعقوبات خارج الحدود الإقليمية محددة تفرضها دول ثالثة.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="مبنى حقوق الإنسان التابع للمحكمة الأوروبية لحقوق الإنسان في ستراسبورغ." loading="lazy" />
+<figcaption>مبنى حقوق الإنسان التابع للمحكمة الأوروبية لحقوق الإنسان في ستراسبورغ.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 في Bank Melli Iran ضد Telekom Deutschland (القضية C-124/20, 21 ديسمبر 2021)، قضت محكمة العدل الأوروبية بأن قانون الحجب لا يُلزم مشغلي الاتحاد الأوروبي بالحفاظ على علاقات تجارية مع كيانات خاضعة للعقوبات، لكنه يحظر إنهاء العقود فقط للامتثال للعقوبات الثانوية الأمريكية.
 

@@ -4,7 +4,8 @@ name: "Teacher Employment Rights: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Education Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Orbe_-_Chantemerle_-_salle_de_classe_2.jpg/1280px-Orbe_-_Chantemerle_-_salle_de_classe_2.jpg"
+imageCredit: "Abaddon1337, <a href=\"https://commons.wikimedia.org/wiki/File:Orbe_-_Chantemerle_-_salle_de_classe_2.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Teachers%27_rights"
 lastUpdated: "2026-03-16"
@@ -98,11 +99,21 @@ Teacher tenure varies dramatically across the 50 states:
 
 **Wisconsin Act 10 (2011):** Governor Scott Walker's signature legislation effectively eliminated collective bargaining rights for most public employees, including teachers, restricting negotiations to base wages only and requiring annual recertification of unions. The Wisconsin Supreme Court upheld Act 10 in Madison Teachers, Inc. v. Walker (2014).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Walker_Protest_Madison_Wisconsin_Protest,_Capitol_Square_-IMG_2760-_(5487508116).jpg/1280px-Walker_Protest_Madison_Wisconsin_Protest,_Capitol_Square_-IMG_2760-_(5487508116).jpg" alt="Protest against Governor Scott Walker on Capitol Square, Madison, 2011" loading="lazy" />
+<figcaption>A protest sign on Capitol Square in Madison during the 2011 demonstrations against the bill that became Wisconsin Act 10.<span class="credit">Lena from Madison, USA, <a href="https://commons.wikimedia.org/wiki/File:Walker_Protest_Madison_Wisconsin_Protest,_Capitol_Square_-IMG_2760-_(5487508116).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **Janus v. AFSCME, 585 U.S. 878 (2018):** The Supreme Court held that requiring non-member public employees to pay agency fees to unions violates the First Amendment, fundamentally altering the financial structure of teacher unions nationwide.
 
 ### Teacher Speech Rights
 
 **Pickering v. Board of Education, 391 U.S. 563 (1968):** The Court established the balancing test for public employee speech, weighing the teacher's interest in commenting on matters of public concern against the employer's interest in efficient operation of public services.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="United States Supreme Court Building, Washington, D.C." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which set the balancing test for teacher speech in Pickering v. Board of Education (1968).<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Garcetti v. Ceballos, 547 U.S. 410 (2006):** Speech made pursuant to official duties is not protected. The interaction between Garcetti and teacher classroom speech remains unsettled, with circuits split on whether curricular speech is "pursuant to official duties."
 
@@ -160,6 +171,11 @@ While Article 5(3) GG guarantees freedom of teaching (Lehrfreiheit), school teac
 ### ECHR Teacher Rights Jurisprudence
 
 **Vogt v. Germany (Application No. 17851/91, ECtHR Grand Chamber 1995):** The Court held that Germany's dismissal of a schoolteacher for her membership in the German Communist Party (DKP) violated Article 10 (expression) and Article 11 (association) of the ECHR. Despite acknowledging Germany's legitimate interest in ensuring loyalty of civil servants, the Court found the dismissal disproportionate given that the teacher had never engaged in anti-constitutional activities within the classroom.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="European Court of Human Rights building, Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights, which found Germany's dismissal of a teacher for party membership a violation in Vogt v. Germany (1995).<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Fernandez Martinez v. Spain (Application No. 56030/07, ECtHR Grand Chamber 2014):** The Court held that the non-renewal of a Catholic religion teacher's contract after he publicly advocated for optional priestly celibacy did not violate Article 8 ECHR, given the margin of appreciation accorded to states in religious education matters and the autonomy of religious organizations.
 

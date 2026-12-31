@@ -4,7 +4,8 @@ name: "Factoring und Forderungsfinanzierung: Rechtsvergleichende Analyse"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Handelsrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Onesimus_Ustonson_1772_invoice_and_receipt.jpg/1280px-Onesimus_Ustonson_1772_invoice_and_receipt.jpg"
+imageCredit: "Onesimus Ustonson, <a href=\"https://commons.wikimedia.org/wiki/File:Onesimus_Ustonson_1772_invoice_and_receipt.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Factoring_(finance)"
 lastUpdated: "2026-03-16"
@@ -110,6 +111,11 @@ Das deutsche Factoringrecht operiert innerhalb des allgemeinen Abtretungsrahmens
 
 **§ 407 BGB:** Leistet der Schuldner ohne Kenntnis der Abtretung an den Zedenten oder finden zwischen dem Schuldner und dem Zedenten Rechtsgeschäfte (einschließlich Aufrechnungen) statt, ist der Schuldner gegenüber dem Zessionar geschützt. Diese Vorschrift begründet die praktische Bedeutung der Benachrichtigung: Obwohl sie für die Wirksamkeit der Abtretung rechtlich nicht erforderlich ist, verhindert sie, dass der Schuldner die Schuld durch Zahlung an den Zedenten tilgt.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Der Bundesgerichtshof in Karlsruhe" loading="lazy" />
+<figcaption>Der Bundesgerichtshof in Karlsruhe<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Factoringvertragsrecht
 
 Das deutsche Recht unterscheidet zwischen "echtem Factoring" (ohne Regress, bei dem der Factor das Kreditrisiko übernimmt) und "unechtem Factoring" (mit Regress, bei dem der Zedent das Kreditrisiko behält). Diese Unterscheidung hat erhebliche Folgen für die bilanzielle Behandlung, die insolvenzrechtliche Einordnung und die aufsichtsrechtlichen Anforderungen.
@@ -136,6 +142,11 @@ Seit dem 25. November 2008 ist Factoring als Finanzdienstleistung gemäß § 1(1
 
 Das am 28. Mai 1988 verabschiedete Ottawa-Übereinkommen war das erste internationale Instrument, das sich gezielt mit dem Factoring befasste. Es trat am 1. Mai 1995 in Kraft und wurde von verhältnismäßig wenigen Staaten ratifiziert (darunter Frankreich, Italien, Deutschland, Ungarn, Lettland und Nigeria, jedoch nicht Südkorea, die Vereinigten Staaten oder das Vereinigte Königreich).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Sede_UNIDROIT_Roma.jpeg/1280px-Sede_UNIDROIT_Roma.jpeg" alt="Die Villa Aldobrandini in Rom, Sitz von UNIDROIT, das 1988 das Ottawa-Übereinkommen über das internationale Factoring ausarbeitete" loading="lazy" />
+<figcaption>Die Villa Aldobrandini in Rom, Sitz von UNIDROIT, das 1988 das Ottawa-Übereinkommen über das internationale Factoring ausarbeitete<span class="credit">Carlo Dani, <a href="https://commons.wikimedia.org/wiki/File:Sede_UNIDROIT_Roma.jpeg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Artikel 1 -- Anwendungsbereich:** Das Übereinkommen gilt für Factoringverträge, bei denen der Factor mindestens zwei der folgenden Funktionen ausübt: Finanzierung des Lieferanten, Führung der Forderungsbuchhaltung, Einziehung der Forderungen und Schutz gegen Zahlungsausfall der Schuldner.
 
 **Artikel 6 -- Überwindung von Abtretungsverbotsklauseln:** Die Abtretung einer Forderung durch den Lieferanten an den Factor ist ungeachtet einer Vereinbarung zwischen Lieferant und Schuldner, die eine solche Abtretung verbietet, wirksam. Diese Bestimmung war zum Zeitpunkt ihrer Verabschiedung bahnbrechend und beeinflusste spätere Entwicklungen im nationalen Recht.
@@ -153,6 +164,11 @@ Das von der Generalversammlung am 12. Dezember 2001 verabschiedete UN-Übereinko
 ### EU-Zahlungsverzugsrichtlinie 2011/7/EU
 
 Die Richtlinie bekämpft Zahlungsverzug im Geschäftsverkehr durch Festlegung maximaler Zahlungsfristen (30 Tage für öffentliche Stellen, 60 Tage zwischen Unternehmen, sofern nicht ausdrücklich vereinbart) und automatischer Verzugszinsen. Durch die Verringerung der Zahlungsunsicherheit fördert die Richtlinie indirekt das Factoring, indem Forderungen vorhersehbarer und wertvoller werden.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission" loading="lazy" />
+<figcaption>Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### EU-Rahmen zur Geldwäschebekämpfung
 

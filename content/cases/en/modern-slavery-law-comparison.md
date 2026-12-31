@@ -4,7 +4,8 @@ name: "Modern Slavery and Human Trafficking: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Human Rights Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg"
+imageCredit: "Gzen92, <a href=\"https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Modern_slavery"
 lastUpdated: "2026-03-16"
@@ -92,6 +93,11 @@ The Lieferkettensorgfaltspflichtengesetz (Act on Corporate Due Diligence Obligat
 
 **Scope:** Initially applicable to companies domiciled in Germany with at least 3,000 employees (from January 1, 2023) and extended to companies with at least 1,000 employees (from January 1, 2024). The Act covers a company's own business operations, the actions of contractual partners (direct suppliers), and, upon substantiated knowledge, indirect suppliers further down the supply chain.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstag building in Berlin, seat of the Bundestag" loading="lazy" />
+<figcaption>Reichstag building in Berlin, seat of the Bundestag<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Due Diligence Obligations:** Companies must establish a risk management system, conduct regular and ad hoc risk analyses, adopt a policy statement, implement preventive measures for their own business area and direct suppliers, take remedial action when violations are identified, establish a complaint mechanism, and document and report on their compliance annually.
 
 **Enforcement:** The Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA, Federal Office for Economic Affairs and Export Control) is the competent enforcement authority, empowered to conduct investigations, issue orders for compliance, and impose fines of up to 2% of average annual worldwide turnover for companies with more than EUR 400 million in turnover. Non-compliance may also result in exclusion from public procurement for up to three years.
@@ -109,6 +115,11 @@ Germany provides trafficking victims with a reflection period of at least three 
 The European Court of Human Rights has developed transformative jurisprudence under Article 4 ECHR (prohibition of slavery and forced labor):
 
 **Siliadin v. France (Application No. 73316/01, 2005):** The landmark case in which the Court held that France violated Article 4 by failing to afford adequate criminal law protection to a Togolese national held in servitude as a domestic worker. The Court found that Article 4 requires states to adopt criminal legislation penalizing practices prohibited by Article 4 and to apply such legislation in practice, establishing positive obligations.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights, Strasbourg" loading="lazy" />
+<figcaption>Courtroom of the European Court of Human Rights, Strasbourg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Rantsev v. Cyprus and Russia (Application No. 25965/04, 2010):** The Court held that trafficking in human beings falls within the scope of Article 4 ECHR, finding violations by both Cyprus and Russia. The Court established that Article 4 entails a positive obligation to put in place a legislative and administrative framework to combat trafficking, to take operational measures to protect identified or potential victims, and to investigate potential trafficking situations.
 
@@ -131,6 +142,11 @@ The Directive establishes minimum standards for the prevention and combating of 
 ### Corporate Sustainability Due Diligence Directive (CSDDD)
 
 The CSDDD, adopted in 2024 after extensive negotiations, requires large EU and non-EU companies meeting specified thresholds to conduct human rights and environmental due diligence across their value chains. The Directive mandates the identification, prevention, mitigation, and remediation of adverse human rights impacts, including forced labor and trafficking, and establishes civil liability for failures to comply with due diligence obligations. Companies must also adopt climate transition plans. The CSDDD goes beyond Germany's LkSG by covering the entire value chain (not just direct suppliers with limited indirect supplier coverage), establishing civil liability, and requiring climate transition plans.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="Berlaymont building, headquarters of the European Commission, Brussels" loading="lazy" />
+<figcaption>Berlaymont building, headquarters of the European Commission, Brussels<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### EU Forced Labour Regulation
 

@@ -4,7 +4,8 @@ name: "干细胞研究：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["医疗卫生法", "生物伦理", "科研监管"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3e/Human_embryonic_stem_cell_colony_phase.jpg"
+imageCredit: "Id711 at English Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Human_embryonic_stem_cell_colony_phase.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stem_cell_laws"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的干细胞研究监管受《生命伦理与安全法》（생명윤리 및 안전에 관한 법률）管辖，该法最初于2004年制定，2005年黄禹锡丑闻后进行了全面修订，2008年和2012年又做了进一步重大修订。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Hwang_Woo-suk_%283%C3%974_cropped%29.jpg" alt="黄禹锡,其2005年干细胞研究造假事件促使韩国强化《生命伦理与安全法》。" loading="lazy" />
+<figcaption>黄禹锡,其2005年干细胞研究造假事件促使韩国强化《生命伦理与安全法》。<span class="credit">MBC PD수첩, <a href="https://commons.wikimedia.org/wiki/File:Hwang_Woo-suk_(3%C3%974_cropped).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **主要禁止事项：**
 - 生殖性人类克隆（第11条）：禁止通过体细胞核移植创建人类个体。
@@ -67,6 +73,11 @@ lastUpdated: "2026-03-11"
 
 美国缺乏管辖干细胞研究的综合性联邦法规。监管通过行政政策、拨款附加条款、联邦机构指南和各州法律的组合来实现。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/62/President_Barack_Obama_signs_Executive_Order_on_Stem_Cell_Research.jpg" alt="2009年奥巴马总统签署第13505号行政令,解除布什时期对干细胞研究联邦资助的限制。" loading="lazy" />
+<figcaption>2009年奥巴马总统签署第13505号行政令,解除布什时期对干细胞研究联邦资助的限制。<span class="credit">Chuck Kennedy, White House photographer, <a href="https://commons.wikimedia.org/wiki/File:President_Barack_Obama_signs_Executive_Order_on_Stem_Cell_Research.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Dickey-Wicker修正案（1996年）：** 自1996年起每年附加在卫生与公众服务部拨款法案中，该附加条款禁止联邦资助"（1）为研究目的创建人类胚胎；或（2）销毁、丢弃人类胚胎或使其面临超过子宫内胎儿研究所允许的伤害或死亡风险的研究"。该条款不禁止胚胎干细胞研究本身，但禁止将联邦资金用于销毁胚胎。
 
 **总统政策变迁：**
@@ -98,6 +109,11 @@ FDA根据《公共卫生服务法》和《联邦食品、药品和化妆品法�
 ### 法律框架
 
 德国维持西方世界最严格的干细胞研究制度之一，反映了该国因纳粹时代医学实验历史经验而对生物伦理问题的特殊敏感性。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Wedding_Nordufer_Robert_Koch_Institut.jpg/1280px-Wedding_Nordufer_Robert_Koch_Institut.jpg" alt="依《干细胞法》(Stammzellgesetz)审批胚胎干细胞系进口的柏林罗伯特·科赫研究所。" loading="lazy" />
+<figcaption>依《干细胞法》(Stammzellgesetz)审批胚胎干细胞系进口的柏林罗伯特·科赫研究所。<span class="credit">Fridolin freudenfett (Peter Kuley), <a href="https://commons.wikimedia.org/wiki/File:Wedding_Nordufer_Robert_Koch_Institut.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **《胚胎保护法》（Embryonenschutzgesetz, ESchG, 1990年）：**
 
@@ -133,6 +149,11 @@ RKI负责管理《干细胞法》的许可程序。研究人员须向RKI申请�
 ### 欧盟基本权利宪章
 
 《欧盟宪章》第3条第2款规定："在医学和生物学领域，必须特别尊重以下内容：……（d）禁止生殖性克隆人类。"该条款确立了欧盟范围内禁止生殖性克隆的最低标准，但未涉及治疗性克隆或胚胎干细胞研究。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="位于卢森堡的欧盟法院。Brüstle v. Greenpeace案(2011年)将需要破坏人类胚胎的发明排除在可专利范围之外。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。Brüstle v. Greenpeace案(2011年)将需要破坏人类胚胎的发明排除在可专利范围之外。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### "地平线欧洲"科研资助
 

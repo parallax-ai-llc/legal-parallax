@@ -4,7 +4,8 @@ name: "職場差別：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["労働法", "公民権", "平等保護"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/National_Human_Rights_Commission_of_Korea.jpg/1280px-National_Human_Rights_Commission_of_Korea.jpg"
+imageCredit: "EllalineSeoul, <a href=\"https://commons.wikimedia.org/wiki/File:National_Human_Rights_Commission_of_Korea.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Employment_discrimination"
 lastUpdated: "2026-03-11"
@@ -73,6 +74,11 @@ lastUpdated: "2026-03-11"
 
 最高裁判所のBostock v. Clayton County, 590 U.S. 644における6対3の判決は、第VII編の「性別を理由とする」差別の禁止が性的指向およびジェンダー・アイデンティティに基づく差別を包含すると判示した。多数意見を執筆したゴーサッチ裁判官は、同性愛者またはトランスジェンダーであることを理由に差別することは、性別に基づく差別なしには不可能であると論じた。同判決は推定710万人のLGBTQ+労働者に対する連邦の雇用差別保護を拡大した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="米国連邦最高裁判所の庁舎" loading="lazy" />
+<figcaption>Bostock対クレイトン郡事件(2020年)で公民権法第7編が性的指向・性自認による差別を禁止すると判断した米国連邦最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 分析枠組み
 
 裁判所は主張される差別の種類に応じて異なる分析枠組みを適用する。
@@ -88,6 +94,11 @@ lastUpdated: "2026-03-11"
 ### EEOCの執行
 
 EEOCは2023会計年度に約81,055件の雇用差別の申立てを受理し、金銭的救済として6億6,500万ドルを回収した。申立て手続は訴訟提起前の行政的手続の完了を要求しており、EEOCが調査を行い和解を試みる。EEOCは申立人に代わって訴訟を提起するか、私的訴訟を許可する「訴権通知」を発行することができる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b2/Seal_of_the_United_States_Equal_Employment_Opportunity_Commission.svg" alt="米国雇用機会均等委員会(EEOC)の紋章" loading="lazy" />
+<figcaption>2023会計年度に約8万1千件の差別申立てを受理した雇用機会均等委員会(EEOC)の紋章。<span class="credit">U.S. Government, <a href="https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Equal_Employment_Opportunity_Commission.svg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## ドイツ
 
@@ -149,11 +160,21 @@ AGG第25条に基づき設立された連邦反差別機関は、差別被害者
 
 **Achbita v. G4S (Case C-157/15, 2017)およびBougnaoui v. Micropole (Case C-188/15, 2017)：** これらの関連事案は、目に見える宗教的シンボルを禁止する雇用者の方針に対処した。Achbitaにおいて、裁判所はすべての目に見える宗教的、政治的、および哲学的シンボルを禁止する中立的なドレスコードは直接差別に該当しないと判示した。Bougnaoiにおいて、裁判所はイスラム教のヘッドスカーフを着用した労働者によるサービスの提供を望まないという顧客の意向は真正な職業上の要件に該当しないと判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Court_of_Justice_of_the_European_Union_Luxembourg_05.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_05.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>P対S事件(1996年)からAchbita事件(2017年)に至る判決でEU差別禁止法の適用範囲を定めてきた欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### ECHR
 
 **第14条：** 条約上の権利の享有における差別を禁止している。独立した平等規定ではなく、他の条約上の権利と併せて援用されなければならない。第12議定書（2000年）は独立した差別禁止を規定しているが、20カ国のみが批准している。
 
 **Eweida and Others v. United Kingdom (Application No. 48420/10、2013年1月15日判決)：** 職場における宗教差別を扱う4件の併合事案である。裁判所は、目に見える十字架の着用を禁止されたブリティッシュ・エアウェイズの従業員について第9条（宗教の自由）の違反を認定したが、装飾品の着用禁止の対象となった看護師、同性民事パートナーシップの執行を拒否した婚姻登記官、および同性カップルへのサービス提供を拒否したカウンセラーについては違反を認定しなかった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>雇用事件において第14条の差別禁止の保障を適用する欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

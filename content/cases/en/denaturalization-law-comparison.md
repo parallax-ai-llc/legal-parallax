@@ -4,7 +4,8 @@ name: "Denaturalization: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Immigration Law", "Constitutional Law", "Human Rights Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Meeting_Room_Faneuil_Hall_Naturalization_Ceremony_Oath.jpg/1280px-Meeting_Room_Faneuil_Hall_Naturalization_Ceremony_Oath.jpg"
+imageCredit: "EgorovaSvetlana, <a href=\"https://commons.wikimedia.org/wiki/File:Meeting_Room_Faneuil_Hall_Naturalization_Ceremony_Oath.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Denaturalization"
 lastUpdated: "2026-03-11"
@@ -61,6 +62,11 @@ The National Human Rights Commission has expressed concern about insufficient pr
 
 Male Korean nationals who acquire foreign nationality to avoid military service face specific consequences under the Military Service Act (병역법). Article 70 of the Act imposes restrictions on former Korean nationals who renounced Korean nationality during the military service obligation period, including limitations on entry into Korea and restrictions on government employment and property ownership.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Military_Manpower_Administration%2C_Huam-dong%2C_Yongsan-gu%2C_Seoul%2C_1993.jpg/1280px-Military_Manpower_Administration%2C_Huam-dong%2C_Yongsan-gu%2C_Seoul%2C_1993.jpg" alt="The Military Manpower Administration in Seoul (1993), which administers the military service duty tied to nationality rules" loading="lazy" />
+<figcaption>The Military Manpower Administration in Seoul (1993), which administers the military service duty tied to nationality rules<span class="credit">Daehannews, <a href="https://commons.wikimedia.org/wiki/File:Military_Manpower_Administration,_Huam-dong,_Yongsan-gu,_Seoul,_1993.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Legal Framework
@@ -91,11 +97,21 @@ The United States has the most extensive denaturalization jurisprudence of any c
 
 **Fedorenko v. United States, 449 U.S. 490 (1981):** Denaturalization of a former Nazi concentration camp guard who had concealed his wartime service. The Court held that willful misrepresentation of material facts during the visa application process constitutes grounds for denaturalization.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="The U.S. Supreme Court, which held in Afroyim v. Rusk (1967) that Congress cannot strip citizenship without consent" loading="lazy" />
+<figcaption>The U.S. Supreme Court, which held in Afroyim v. Rusk (1967) that Congress cannot strip citizenship without consent<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Notable Denaturalization Programs
 
 **Operation Janus (2016-present):** DHS identified approximately 315,000 cases where fingerprint records from prior deportation orders were missing from the digital database used for naturalization background checks. As of 2024, over 1,000 naturalized citizens had been identified for potential denaturalization based on unresolved prior identities or concealed deportation orders.
 
 **Nazi War Criminal Denaturalizations:** The DOJ's Office of Special Investigations (now Human Rights and Special Prosecutions Section) pursued approximately 130 denaturalization cases against alleged Nazi persecutors, securing denaturalization in over 100 cases between 1979 and 2020.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Trial_of_John_Demjanjuk_in_Jerusalem%2C_1986_Dan_Hadani_Archive.jpg/1280px-Trial_of_John_Demjanjuk_in_Jerusalem%2C_1986_Dan_Hadani_Archive.jpg" alt="John Demjanjuk on trial in Jerusalem in 1986; the United States revoked his citizenship twice as a former Nazi camp guard" loading="lazy" />
+<figcaption>John Demjanjuk on trial in Jerusalem in 1986; the United States revoked his citizenship twice as a former Nazi camp guard<span class="credit">Efi Sharir, <a href="https://commons.wikimedia.org/wiki/File:Trial_of_John_Demjanjuk_in_Jerusalem,_1986_Dan_Hadani_Archive.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Constitutional Limits
 
@@ -140,6 +156,11 @@ This provision applies only to dual nationals (avoiding the Article 16(1) GG sta
 
 **BVerfG, Decision of November 14, 2023 (2 BvL 7/19):** The Court addressed the constitutionality of § 28 StAG (terrorism-related loss of nationality), finding it compatible with Article 16(1) GG because it applies only to dual nationals and therefore does not result in statelessness.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG" alt="The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe<span class="credit">Guido Radig at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU
 
 ### ECHR Jurisprudence
@@ -152,6 +173,11 @@ This provision applies only to dual nationals (avoiding the Article 16(1) GG sta
 **Ramadan v. Malta (Application No. 76136/12, June 21, 2016):** The Court found a violation of Article 8 where nationality was withdrawn rendering the applicant stateless. The judgment established that the statelessness consequence demands heightened scrutiny of the proportionality of denaturalization.
 
 **Ghoumid and Others v. France (Application Nos. 52273/16, 52285/16, 52290/16, 52294/16, and 52302/16, June 25, 2020):** The Court found no violation of Article 8 in the denaturalization of five persons convicted of terrorism-related offenses, emphasizing the wide margin of appreciation in matters of national security, the gravity of the offenses, and the fact that the applicants retained their nationality of origin.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### CJEU Proportionality Framework
 

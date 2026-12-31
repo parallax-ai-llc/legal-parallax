@@ -4,7 +4,8 @@ name: "조약 이행: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["국제법", "헌법", "외교 관계"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Friedenspalast_Den_Haag_(100MP).jpg/1280px-Friedenspalast_Den_Haag_(100MP).jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:Friedenspalast_Den_Haag_(100MP).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treaty"
 lastUpdated: "2026-03-11"
@@ -65,6 +66,11 @@ lastUpdated: "2026-03-11"
 
 **Medellín v. Texas, 552 U.S. 491 (2008):** 대법원은 비엔나 영사관계협약에 따른 영사 통보권에 관한 국제사법재판소(ICJ)의 Avena 판결도, 주 법원에 ICJ 판결을 이행하도록 지시하는 대통령 행정각서도 직접 집행 가능한 연방법이 아니라고 판시했다. 재판소는 ICJ 판결이 자기집행적이지 않으며, 대통령이 비자기집행적 조약 의무를 일방적으로 구속력 있는 국내법으로 전환할 권한이 없다고 판시했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 건물" loading="lazy" />
+<figcaption>Medellín v. Texas(2008)에서 국제사법재판소 Avena 판결이 직접 집행될 수 없다고 본 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 조약 종료
 
 어느 부문이 조약 종료 권한을 보유하는지의 문제는 헌법적으로 미해결 상태이다. Goldwater v. Carter, 444 U.S. 996 (1979)에서 대법원은 카터 대통령의 대만과의 상호방위조약 일방적 종료에 대한 이의를 기각했으며, 다수 의견은 사건이 비사법적 정치 문제에 해당한다고 판시했다. 이후 대통령들은 조약을 일방적으로 종료해 왔다(예: 2019년 INF 조약 탈퇴, 2020년 개방하늘조약 탈퇴).
@@ -90,6 +96,11 @@ lastUpdated: "2026-03-11"
 
 연방헌법재판소의 2004년 10월 14일 획기적 판결(2 BvR 1481/04) -- Görgülü 사건 -- 은 독일 법원이 국내법 해석 시 ECHR과 ECtHR의 판례를 고려할 의무가 있다고 확립했다. 재판소는 ECHR이 일반 연방 법률의 지위를 가지지만, 국제법 친화성 원칙과 기본권의 헌법적 보호가 ECHR 기준에 해석적 비중을 부여할 것을 요구한다고 판시했다. 다만 연방헌법재판소는 ECtHR 판결의 적용이 기본법 자체를 위반하는 경우 이로부터 이탈할 수 있는 권한을 유보했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="카를스루에의 독일 연방헌법재판소" loading="lazy" />
+<figcaption>Görgülü 결정(2004)에서 독일 법원이 유럽인권재판소 판결을 고려해야 한다고 판시한 연방헌법재판소.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### EU 조약 이행 -- 리스본 판결(2009)
 
 2009년 6월 30일 리스본 판결(Lissabon-Urteil, 2 BvE 2/08)에서 연방헌법재판소는 리스본 조약의 합헌성을 인정했으나 EU에 대한 주권 이전의 한계를 확립했다. 재판소는 유럽통합을 통해 양도될 수 없는 "헌법적 정체성"(Verfassungsidentität)이라는 개념을 제시하고, 월권 행위(ultra vires)나 헌법적 정체성 위반에 대해 EU의 행위를 심사할 권한을 주장했다.
@@ -109,6 +120,11 @@ lastUpdated: "2026-03-11"
 
 EU는 세계에서 가장 발전된 초국가적 조약 이행 체계를 대표하며, 조약(TEU, TFEU)이 다수의 기제를 통해 이행된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>Van Gend en Loos에서 직접효력을, Costa v. ENEL에서 우위 원칙을 확립한 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **직접 효력 -- Van Gend en Loos (Case 26/62, 1963):** CJEU는 EU 조약 규정이 국내 법원에서 집행 가능한 개인의 권리를 창출할 수 있음을 확립했으며, 해당 규정이 명확하고, 정밀하고, 무조건적이며, 추가적 입법 행위를 필요로 하지 않아야 한다고 판시했다.
 
 **우위 -- Costa v. ENEL (Case 6/64, 1964):** CJEU는 EU법이 후속 국내법을 포함하여 상충하는 국내법에 우선한다고 판시했다. 이 원칙은 후속 판례에서 확인되고 확대되었으나, 연방헌법재판소를 포함한 국내 헌법재판소들이 한계를 주장해 왔다.
@@ -118,6 +134,11 @@ EU는 세계에서 가장 발전된 초국가적 조약 이행 체계를 대표�
 ### ECHR 이행
 
 ECHR 이행 체계는 유럽인권재판소를 통해 운영되며, 그 판결은 당사국을 구속한다(ECHR 제46조 제1항). 유럽평의회 각료위원회가 제46조 제2항에 따라 판결의 집행을 감독한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 건물<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **시범 판결:** ECtHR은 다수의 유사한 청원을 발생시키는 회원국의 체계적 또는 구조적 문제를 다루기 위해 "시범 판결" 절차를 발전시켰다. Broniowski v. Poland (Application No. 31443/96, 대재판부, 2004)와 같은 시범 판결에서, 재판소는 체계적 문제를 확인하고 국가에 일반적 시정 조치를 이행하도록 요구한다.
 

@@ -4,7 +4,8 @@ name: "소비자 계약: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["계약법", "소비자 보호", "상법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Kirchenallee_-_Verbraucherzentrale_Hamburg.jpg"
+imageCredit: "Oxfordian Kissuth, <a href=\"https://commons.wikimedia.org/wiki/File:Kirchenallee_-_Verbraucherzentrale_Hamburg.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Consumer_protection"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ lastUpdated: "2026-03-11"
 
 대한민국 체계의 특징적 요소는 공정거래위원회가 지정 산업에서 사용되는 약관을 사전에 심사하고 승인할 권한이다. 약관의 규제에 관한 법률 제19조의2에 따라 공정거래위원회는 통신, 보험, 부동산 중개, 아파트 관리를 포함한 분야의 표준약관을 공표한다. 이러한 분야에서 표준약관과 실질적으로 벗어나는 사업자는 규제 조사와 시정 명령의 대상이 된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Fair_Trade_Commission_%28South_Korea%29.jpg/1280px-Fair_Trade_Commission_%28South_Korea%29.jpg" alt="공정거래위원회 청사" loading="lazy" />
+<figcaption>공정거래위원회는 약관의 규제에 관한 법률에 따라 표준약관을 심사·승인하고 불공정 약관 조항의 시정을 명할 수 있다.<span class="credit">user:altostratus, <a href="https://commons.wikimedia.org/wiki/File:Fair_Trade_Commission_(South_Korea).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 소비자 분쟁 해결
 
 한국소비자원(한국소비자원)은 소송에 대한 저비용 대안을 제공하는 소비자분쟁조정위원회를 운영한다. 2024년에 한국소비자원은 약 58,000건의 소비자 불만을 접수하였으며 약 75%를 조정 또는 화해를 통해 해결하였다. 공정거래위원회가 공표하는 소비자분쟁해결기준(소비자분쟁해결기준)은 다양한 소비자 분쟁 유형에서의 보상에 관한 상세한 지침을 수립한다.
@@ -84,6 +90,11 @@ lastUpdated: "2026-03-11"
 ### 중재 및 집단소송 포기 조항
 
 미국 소비자 계약법의 특징적 요소는 사전 분쟁 의무적 중재 조항과 집단소송 포기 조항의 광범위한 집행 가능성이다. 연방대법원의 AT&T Mobility LLC v. Concepcion, 563 U.S. 333 (2011) 및 Epic Systems Corp. v. Lewis, 584 U.S. 497 (2018) 판결에 따라, 연방중재법(9 U.S.C. Sections 1-16)은 중재 합의를 무효화하려는 주법을 우선한다. 이 체계는 소액 소비자 청구에 대한 집단적 구제 접근을 사실상 제거한다고 주장하는 소비자 옹호자들로부터 상당한 비판을 받아왔다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>미국 연방대법원은 AT&amp;T Mobility LLC v. Concepcion 판결(2011)에서 소비자계약상 집단소송 포기 조항을 무효로 하는 주법 규칙이 연방중재법에 의해 배제된다고 판시했다.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 주 소비자 보호
 
@@ -136,6 +147,11 @@ EU Directives 2019/770과 2019/771의 이행에 따라, 독일은 디지털 콘�
 ### CJEU 주요 판결
 
 유럽연합 사법재판소는 소비자 계약법 발전에 변혁적 역할을 수행하였다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>유럽연합 사법재판소는 Océano Grupo 판결(2000) 이래 각국 법원이 소비자계약 조항의 불공정성을 직권으로 심사하도록 요구해 왔다.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Océano Grupo Editorial SA v. Roció Murciano Quintero (Joined Cases C-240/98 to C-244/98, 2000):** 법원은 국내 법원이 계약 조항의 불공정 여부를 직권으로 판단할 수 있다고 판시하여, EU 소비자 보호의 초석이 된 직권에 의한 사법 심사 원칙을 확립하였다.
 

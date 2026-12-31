@@ -4,7 +4,8 @@ name: "動物実験：各法域間の比較"
 date: "2025-02-25"
 nationality: "グローバル"
 occupation: ["法的分析", "刑法", "比較法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Lab_mice_436262.jpg/1280px-Lab_mice_436262.jpg"
+imageCredit: "Understanding Animal Research, <a href=\"https://commons.wikimedia.org/wiki/File:Lab_mice_436262.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Animal_testing"
 lastUpdated: "2026-03-11"
@@ -42,6 +43,11 @@ lastUpdated: "2026-03-11"
 
 **AWAの重大な除外：** AWAの「動物」の定義（9 C.F.R. § 1.1）は「研究用に飼育された鳥、Rattus属のラット、Mus属のマウス」を明示的に除外している。これらの種は実験動物全体の推定95%以上を占めるため、米国の動物実験法で最も批判される側面の一つである。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="連邦議会が置かれるワシントンD.C.の合衆国議会議事堂。" loading="lazy" />
+<figcaption>連邦議会が置かれるワシントンD.C.の合衆国議会議事堂。<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **FDA近代化法2.0（2022年）：** 医薬品が人間の臨床試験前に動物で試験されなければならないとの要件を撤廃するよう連邦食品・医薬品・化粧品法を改正し、細胞ベースのアッセイ、organ-on-a-chip技術、コンピュータモデリングを含む代替試験法の使用を許可した。
 
 ### 実験動物使用統計
@@ -74,6 +80,11 @@ lastUpdated: "2026-03-11"
 - **第15条——苦痛分類：** すべての処置は非回復、軽微、中程度、重度に分類されなければならない。
 
 **Regulation (EC) No 1223/2009（化粧品）第18条：** 最終処方または成分が動物実験の対象となった化粧品の上市を禁止。段階的に実施：2004年（完成品試験禁止）、2009年（成分試験禁止）、2013年3月（代替法の利用可能性に関係なくすべての動物試験化粧品の販売禁止）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧州委員会本部が置かれるブリュッセルのベルレモン・ビル。" loading="lazy" />
+<figcaption>欧州委員会本部が置かれるブリュッセルのベルレモン・ビル。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

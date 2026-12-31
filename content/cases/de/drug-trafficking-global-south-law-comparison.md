@@ -4,7 +4,8 @@ name: "Drogenhandelsrecht: Rechtsvergleich des Globalen Südens"
 date: "2026-03-17"
 nationality: "Globaler Süden"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Drogenpolitik"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/41/First_Opium_War_Smuggling.jpg"
+imageCredit: "The International Anti-Opium Association, Peking &quot;The War Against Opium&quot;., <a href=\"https://commons.wikimedia.org/wiki/File:First_Opium_War_Smuggling.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Illegal_drug_trade"
 lastUpdated: "2026-03-17"
@@ -31,6 +32,11 @@ Das Drogenhandelsrecht im Globalen Süden umfasst einige der härtesten strafrec
 ### Rechtsrahmen
 
 Chinas Drogenkontrollrahmen beruht auf den Strafgesetz-Artikeln 347-357 und dem Anti-Drug Law of the People's Republic of China (中华人民共和国禁毒法, 2007). Artikel 347 sieht die Todesstrafe, lebenslange Haft oder eine zeitlich begrenzte Freiheitsstrafe von mindestens 15 Jahren zuzüglich Vermögenseinziehung für den Schmuggel, Handel, Transport oder die Herstellung von Betäubungsmitteln in Mengen vor, die Schwellenwerte überschreiten: 1.000 Gramm Opium, 50 Gramm Heroin oder Methamphetamin oder gleichwertige Mengen anderer Substanzen. Die Vorschriften über die Drogenrehabilitation (戒毒条例, 2011) schaffen ein System der obligatorischen gemeinschaftsbasierten und institutionellen Drogenrehabilitation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Model_of_Lin_Zexu_Destroying_Opium_at_Canton%2C_1839_%2842781660312%29.jpg/1280px-Model_of_Lin_Zexu_Destroying_Opium_at_Canton%2C_1839_%2842781660312%29.jpg" alt="Museumsmodell: Kommissar Lin Zexu lässt 1839 in Humen beschlagnahmtes Opium vernichten" loading="lazy" />
+<figcaption>Museumsmodell: Kommissar Lin Zexu lässt 1839 in Humen beschlagnahmtes Opium vernichten<span class="credit">Gary Todd, <a href="https://commons.wikimedia.org/wiki/File:Model_of_Lin_Zexu_Destroying_Opium_at_Canton,_1839_(42781660312).jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### Anti-Drogen-Kampagnen
 
@@ -109,6 +115,11 @@ Der Oberste Gerichtshof (SCJN) erließ fünf aufeinanderfolgende Amparo-Urteile 
 
 Mexikos militarisierter Drogenkrieg, der im Dezember 2006 von Präsident Felipe Calderón eingeleitet wurde, hat bis 2025 über 350.000 Tötungsdelikte und mehr als 100.000 Vermisste hervorgebracht. Der Interamerikanische Gerichtshof für Menschenrechte stellte in Alvarado Espinoza et al. v. Mexico (2018) Mexikos Verantwortung für gewaltsames Verschwindenlassen durch militärisches Personal fest, das in Drogenstrafverfolgungsoperationen tätig war.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Fuerza_del_Estado_Michoac%C3%A1n.jpg" alt="Staatliche Sicherheitskräfte in Michoacán, einem Hauptschauplatz des mexikanischen Drogenkriegs" loading="lazy" />
+<figcaption>Staatliche Sicherheitskräfte in Michoacán, einem Hauptschauplatz des mexikanischen Drogenkriegs<span class="credit">Diego Fernández, <a href="https://commons.wikimedia.org/wiki/File:Fuerza_del_Estado_Michoac%C3%A1n.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## Südostasien
 
 ### Indonesien
@@ -126,6 +137,11 @@ Republic Act 9165 (Comprehensive Dangerous Drugs Act of 2002) ist das primäre D
 Der Duterte-Drogenkrieg (2016-2022) bleibt die kontroverseste Strafverfolgungsoperation der Philippinen. Executive Order Nr. 15 (2017) rekonstituierte die Philippine Drug Enforcement Agency (PDEA) als die einzige Agentur, die zur Durchführung von Anti-Drogen-Operationen ermächtigt ist, obwohl die Philippine National Police (PNP) in der Praxis weiterhin Operationen durchführte. Die "Oplan Tokhang"-Kampagne (Cebuano: Klopfen und Bitten) beinhaltete Polizeibesuche bei mutmaßlichen Drogenkonsumenten, entwickelte sich jedoch zu systematischen außergerichtlichen Tötungen, die im CHR-Bericht (Commission on Human Rights) von 2017, im Bericht "License to Kill" von Human Rights Watch (2017) und im Bericht "If You Are Poor, You Are Killed" von Amnesty International (2017) dokumentiert sind.
 
 Die ICC-Untersuchung (ICC-01/21, autorisiert am 15. September 2021) untersucht Verbrechen gegen die Menschlichkeit (Mord), die im Kontext des Drogenkrieges zwischen dem 1. November 2011 und dem 16. März 2019 begangen wurden. Die Marcos-Administration kooperierte zunächst mit einem ICC-Antrag auf Wiederaufnahme der Untersuchung im Januar 2023, zog jedoch später ihre Kooperation zurück. Auf nationaler Ebene leitete das Justizministerium eine inländische Überprüfung unter Sekretär Jesus Crispin Remulla ein, und die ehemalige Senatorin Leila de Lima -- die von 2017 bis 2023 wegen Drogenanklagen inhaftiert war, die weithin als politisch motiviert angesehen wurden -- wurde von allen Anklagen freigesprochen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Philippines_Drug_War_Protest_2.jpg/1280px-Philippines_Drug_War_Protest_2.jpg" alt="Protest gegen die Tötungen im philippinischen Anti-Drogen-Feldzug" loading="lazy" />
+<figcaption>Protest gegen die Tötungen im philippinischen Anti-Drogen-Feldzug<span class="credit">VOCAL-NY (Voices Of Community Activists &amp; Leaders), <a href="https://commons.wikimedia.org/wiki/File:Philippines_Drug_War_Protest_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

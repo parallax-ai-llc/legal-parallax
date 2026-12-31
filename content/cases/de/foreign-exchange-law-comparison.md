@@ -4,7 +4,8 @@ name: "Devisenregulierung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Bankrecht", "Internationaler Handel", "Geldpolitik"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Bank_of_Korea_002.jpg"
+imageCredit: "Otraff, <a href=\"https://commons.wikimedia.org/wiki/File:Bank_of_Korea_002.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_exchange_controls"
 lastUpdated: "2026-03-11"
@@ -100,6 +101,11 @@ Die Vereinigten Staaten unterhalten eine allgemein offene Kapitalbilanz, wobei s
 
 Die Federal Reserve betreibt ein Netzwerk bilateraler Liquiditäts-Swap-Linien zwischen Zentralbanken, die ausländischen Zentralbanken in Zeiten von Marktstress Dollar-Liquidität bereitstellen. Ständige Swap-Linien bestehen mit der Bank of Canada, Bank of England, Bank of Japan, EZB und Schweizerischer Nationalbank. Temporäre Linien wurden während der Finanzkrise 2008 und der COVID-19-Pandemie 2020 umfassend aktiviert.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/1280px-Eccles_Building_%2826088200676%29.jpg" alt="Das Eccles Building, Sitz des Federal Reserve Board" loading="lazy" />
+<figcaption>Das Eccles Building, Sitz des Federal Reserve Board<span class="credit">Federalreserve, <a href="https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## Deutschland
 
 ### Rechtsrahmen
@@ -128,6 +134,11 @@ Als Mitgliedstaat der Eurozone hat Deutschland die Zuständigkeit für Geldpolit
 
 Die Einführung des Euro durch Deutschland im Jahr 1999 eliminierte das Wechselkursrisiko innerhalb der Eurozone und übertrug die Wechselkurspolitik an die EZB:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg/1280px-Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg" alt="Die Europäische Zentralbank vor der Frankfurter Skyline" loading="lazy" />
+<figcaption>Die Europäische Zentralbank vor der Frankfurter Skyline<span class="credit">DXR, <a href="https://commons.wikimedia.org/wiki/File:Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Artikel 219 AEUV:** Der Rat kann auf Empfehlung der EZB oder der Kommission förmliche Wechselkursabkommen mit Nicht-EU-Währungen schließen oder allgemeine Orientierungen für die Wechselkurspolitik gegenüber Nicht-EU-Währungen annehmen. Derzeit bestehen keine förmlichen Wechselkursabkommen.
 
 **ERM II:** EU-Mitgliedstaaten, die sich auf die Euro-Einführung vorbereiten, können am Wechselkursmechanismus II teilnehmen und ihre Währung innerhalb eines Schwankungsbandes von ±15 Prozent gegenüber dem Euro halten. Ab 2026 nehmen Bulgarien und Dänemark am ERM II teil (Dänemark mit einem engeren Band von ±2,25 Prozent gemäß einer Sonderregelung).
@@ -155,6 +166,11 @@ Der freie Kapitalverkehr der EU ist das liberalste Kapitalverkehrsregime der Wel
 **Rechtssache C-483/99, Kommission gegen Frankreich (Goldene Aktien) (2002):** Der Gerichtshof entschied, dass französische Goldene-Aktien-Bestimmungen in privatisierten Unternehmen Beschränkungen des freien Kapitalverkehrs darstellten, und stellte fest, dass der diskretionäre Charakter der Regierungsbefugnis zur Genehmigung ausländischer Erwerbe unverhältnismäßig war.
 
 **Rechtssache C-212/09, Kommission gegen Portugal (Goldene Aktien II) (2011):** Der Gerichtshof hob portugiesische Goldene-Aktien-Bestimmungen als unverhältnismäßige Beschränkungen des Kapitalverkehrs auf und stellte fest, dass selbst nicht diskriminierende Beschränkungen einer Rechtfertigung bedürfen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Der Gerichtshof der Europäischen Union in Luxemburg" loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU-Grenzüberschreitende Barmittelkontrollen
 

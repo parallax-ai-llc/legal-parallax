@@ -4,7 +4,8 @@ name: "Workplace Sexual Harassment: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Labor Law", "Gender Equality", "Human Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/-MeToo_Vs_Kavanaugh_%2843163923660%29.jpg/1280px--MeToo_Vs_Kavanaugh_%2843163923660%29.jpg"
+imageCredit: "Mobilus In Mobili, <a href=\"https://commons.wikimedia.org/wiki/File:-MeToo_Vs_Kavanaugh_(43163923660).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sexual_harassment"
 lastUpdated: "2026-03-11"
@@ -89,6 +90,11 @@ The EEOC's 1980 Guidelines on Sexual Harassment (29 CFR Section 1604.11) establi
 | Faragher v. City of Boca Raton, 524 U.S. 775 | 1998 | Employer vicariously liable for supervisor harassment; affirmative defense available |
 | Burlington Industries v. Ellerth, 524 U.S. 742 | 1998 | Same as Faragher; defense requires employer had anti-harassment policy and victim unreasonably failed to use it |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/United_States_Supreme_Court_Building_Front_Door_photo_Don_Ramey_Logan.jpg/1280px-United_States_Supreme_Court_Building_Front_Door_photo_Don_Ramey_Logan.jpg" alt="United States Supreme Court Building" loading="lazy" />
+<figcaption>The U.S. Supreme Court, which recognized sexual harassment as sex discrimination under Title VII in Meritor Savings Bank v. Vinson (1986).<span class="credit">Don Ramey Logan, <a href="https://commons.wikimedia.org/wiki/File:United_States_Supreme_Court_Building_Front_Door_photo_Don_Ramey_Logan.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Faragher/Ellerth Affirmative Defense
 
 When a supervisory employee's harassment does not result in a tangible employment action (hiring, firing, demotion, reassignment), the employer may avoid liability by proving two elements: (1) the employer exercised reasonable care to prevent and correct promptly any harassing behavior, and (2) the employee unreasonably failed to take advantage of any preventive or corrective opportunities provided by the employer. This defense is not available when the harassment culminates in a tangible employment action.
@@ -129,6 +135,11 @@ German criminal law addresses sexual harassment through Section 184i StGB (Sexue
 
 The mass sexual assaults and robberies in Cologne on New Year's Eve 2015/2016, involving over 1,200 reported victims, exposed significant gaps in Germany's criminal law regarding sexual harassment and sexual assault. The subsequent reform of sexual criminal law in 2016 (the "Nein heißt Nein" or "No means No" reform) amended Section 177 StGB to adopt a consent-based model and introduced the new Section 184i StGB specifically targeting sexual harassment.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Domplatte_und_K%C3%B6lner_Hauptbahnhof.jpg/1280px-Domplatte_und_K%C3%B6lner_Hauptbahnhof.jpg" alt="Cathedral square and Cologne Central Station" loading="lazy" />
+<figcaption>The square between Cologne Cathedral and the central station, where the mass sexual assaults of New Year’s Eve 2015/16 took place.<span class="credit">Toscana 2016, <a href="https://commons.wikimedia.org/wiki/File:Domplatte_und_K%C3%B6lner_Hauptbahnhof.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Remedies
 
 Section 15(1) AGG provides for material damages (with fault requirement), and Section 15(2) provides for immaterial damages not exceeding three months' salary in hiring discrimination cases. The damages available for sexual harassment are not subject to the three-month cap applicable to hiring discrimination, but German courts have traditionally awarded relatively modest amounts by U.S. standards.
@@ -151,6 +162,11 @@ The ILO Violence and Harassment Convention, adopted on June 21, 2019, is the fir
 - Requirement for a comprehensive approach including prevention, protection, enforcement, and remedies
 
 As of 2025, 46 states have ratified Convention 190. Germany ratified in June 2023. South Korea and the United States have not ratified.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ILO_Geneva.JPG/1280px-ILO_Geneva.JPG" alt="International Labour Organization headquarters in Geneva" loading="lazy" />
+<figcaption>The International Labour Organization in Geneva, which adopted the Violence and Harassment Convention (No. 190) in June 2019.<span class="credit">BiiJii, <a href="https://commons.wikimedia.org/wiki/File:ILO_Geneva.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### ECHR
 

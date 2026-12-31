@@ -4,7 +4,8 @@ name: "电子竞技监管：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["娱乐法", "体育法", "数字经济"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/2015_League_of_Legends_World_Championship_group_stage_%28124787029%29.jpg/1280px-2015_League_of_Legends_World_Championship_group_stage_%28124787029%29.jpg"
+imageCredit: "Bruce Liu, <a href=\"https://commons.wikimedia.org/wiki/File:2015_League_of_Legends_World_Championship_group_stage_(124787029).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Esports"
 lastUpdated: "2026-03-11"
@@ -50,6 +51,11 @@ lastUpdated: "2026-03-11"
 - 合同期间选手直播和内容创作权利
 - 转会费透明度
 - 职业生涯后期支持条款
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/2015_League_of_Legends_World_Championship_group_stage_%28124740485%29.jpg/1280px-2015_League_of_Legends_World_Championship_group_stage_%28124740485%29.jpg" alt="2015年英雄联盟全球总决赛小组赛中的职业选手。" loading="lazy" />
+<figcaption>2015年英雄联盟全球总决赛小组赛中的职业选手。<span class="credit">Bruce Liu, <a href="https://commons.wikimedia.org/wiki/File:2015_League_of_Legends_World_Championship_group_stage_(124740485).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 宵禁法与年龄限制
 

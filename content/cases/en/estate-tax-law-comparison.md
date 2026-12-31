@@ -4,7 +4,8 @@ name: "Estate and Gift Tax: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Tax Law", "Inheritance Law", "Wealth Transfer Regulation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/IRS_Building.jpg/1280px-IRS_Building.jpg"
+imageCredit: "Reynolds, <a href=\"https://commons.wikimedia.org/wiki/File:IRS_Building.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Estate_tax_in_the_United_States"
 lastUpdated: "2026-03-11"
@@ -58,6 +59,11 @@ An additional surcharge of 20 percent of the standard tax applies when the large
 ### Samsung Succession Case
 
 The death of Samsung Group Chairman Lee Kun-hee on October 25, 2020, with an estimated estate valued at over 26 trillion KRW, resulted in the largest inheritance tax assessment in history. The Lee family -- including heir apparent Lee Jae-yong -- was assessed approximately 12 trillion KRW (roughly $10 billion) in inheritance tax, payable in installments over five years. To fund the payment, the family donated significant art collections to national museums and pledged Samsung shares as collateral. The case reignited national debate about whether South Korea's inheritance tax rates are excessively high and discourage business succession planning.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Lee_Kun-Hee.jpg" alt="Samsung chairman Lee Kun-hee, whose 2020 death led to Korea's largest inheritance tax bill." loading="lazy" />
+<figcaption>Samsung chairman Lee Kun-hee, whose 2020 death led to Korea's largest inheritance tax bill.<span class="credit">Republic of Korea, <a href="https://commons.wikimedia.org/wiki/File:Lee_Kun-Hee.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 2024 Reform Proposals
 
@@ -143,11 +149,21 @@ Germany provides generous relief for business property transfers:
 
 The BVerfG (Federal Constitutional Court) ruled in its landmark decision of December 17, 2014 (1 BvL 21/12) that the business property exemption in its then-existing form was unconstitutional because it was overly broad, leading to the 2016 reform that introduced the current system with payroll and holding period requirements.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### EU Free Movement Constraints
 
 While the EU has not harmonized inheritance or gift taxation, the CJEU has developed significant case law constraining member state inheritance tax provisions that impede the free movement of capital (Article 63 TFEU):
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="The Court of Justice of the European Union in Luxembourg." loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Mattner (C-510/08, 2010):** Germany's provision granting a EUR 400,000 exemption to residents but only EUR 2,000 to non-residents for gift tax purposes was held to violate free movement of capital.
 
@@ -160,6 +176,11 @@ In response, Germany amended the ErbStG to allow non-residents to opt for the hi
 ### ECHR Jurisprudence
 
 The European Court of Human Rights has generally afforded states a wide margin of appreciation in inheritance taxation under Protocol 1, Article 1:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Burden v. United Kingdom (Application No. 13378/05, Grand Chamber, 2008):** Two elderly sisters challenged the UK's refusal to apply the spousal inheritance tax exemption to sibling cohabitants. The Grand Chamber held by 15 votes to 2 that the difference in treatment between spouses and siblings was justified, as marriage constitutes a fundamentally different legal relationship.
 

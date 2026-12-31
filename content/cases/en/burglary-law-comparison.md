@@ -4,7 +4,8 @@ name: "Burglary: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Property Crime", "Breaking and Entering"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/George_Cruikshank_-_The_Burglary_-_B1998.14.134_-_Yale_Center_for_British_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "George Cruikshank, <a href=\"https://commons.wikimedia.org/wiki/File:George_Cruikshank_-_The_Burglary_-_B1998.14.134_-_Yale_Center_for_British_Art.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Burglary"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ South Korean criminal law addresses burglary through two intersecting sets of pr
 
 The Korean Supreme Court in Decision 2009Do14376 addressed the scope of "dwelling" under Article 319, holding that the concept extends to enclosed yards (위요지) and appurtenant areas that are functionally part of a residence. In Decision 2021Do15507, the Court addressed whether entry through an unlocked door constitutes trespass, affirming that the absence of physical barriers does not negate the offense when entry is unauthorized and against the occupant's presumed will.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea building in Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-gu, Seoul, the court of last resort in Korean civil and criminal cases.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Common Law Origins and Modern Evolution
@@ -109,6 +115,11 @@ While there is no general federal burglary statute, burglary is addressed in sev
 ### Landmark Cases
 
 **Taylor v. United States, 495 U.S. 575 (1990):** The Supreme Court established the "generic" definition of burglary for federal sentencing purposes: unlawful or unprivileged entry into, or remaining in, a building or other structure, with intent to commit a crime. The Court adopted a categorical approach, comparing elements of the prior conviction with this generic definition rather than examining the underlying facts. This decision remains foundational for federal sentencing involving prior burglary convictions.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The United States Supreme Court Building in Washington, D.C., whose decisions set the constitutional limits discussed here.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **United States v. Taylor, 596 U.S. 845 (2022):** The Supreme Court held that attempted Hobbs Act robbery does not qualify as a "crime of violence" under 18 U.S.C. Section 924(c)(3)(A), narrowing the scope of mandatory consecutive firearms sentences in federal robbery and burglary-related prosecutions.
 
@@ -156,6 +167,11 @@ The legislative motivation cited the severe psychological impact on victims, not
 
 The Bundesgerichtshof (BGH) has developed extensive case law interpreting Section 244. In BGH 2 StR 78/17, the court addressed the scope of "entering" (Einsteigen), holding that it requires entry through an opening not designated for regular access — climbing through a window qualifies, but walking through an open front door does not. In BGH 4 StR 300/18, the court clarified that a screwdriver used to force open a door qualifies as a tool "not intended for proper opening" under Section 244(1) No. 3.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="Federal Court of Justice of Germany in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe, Germany's highest court in civil and criminal matters.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### European Convention on Human Rights
@@ -193,6 +209,11 @@ The Directive replaced the earlier Council Framework Decision 2001/220/JHA and w
 ### Relevant ECHR Case Law
 
 **Osman v. United Kingdom (1998):** Established positive obligations on states to protect individuals from foreseeable criminal violence, creating a framework applicable to systematic failures in burglary prevention and investigation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Vinter v. United Kingdom (2013):** The Grand Chamber held that life imprisonment without any prospect of review violates Article 3, constraining member states that impose life sentences for aggravated burglary or related offenses.
 

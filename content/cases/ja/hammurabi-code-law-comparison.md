@@ -4,7 +4,8 @@ name: "ハンムラビ法典：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史的"
 occupation: ["法制史", "比較法", "古代法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG"
+imageCredit: "Mbzt, <a href=\"https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Code_of_Hammurabi"
 lastUpdated: "2026-03-16"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-16"
 
 リピト・イシュタル法典（紀元前約1934年～1924年）は、イシンの王のもので、ニップルで発掘された粘土板に残されている。判読可能な約38の条文は、財産賃貸、果樹園管理、相続、および奴隷制度を対象としている。ウル・ナンムと同様、リピト・イシュタルは身体的報復よりも金銭的賠償を採用していた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/11/Ur_Nammu_code_Istanbul_cropped.jpg" alt="現存最古の法典であるウル・ナンム法典の粘土板（前2100年頃）、イスタンブール考古学博物館。" loading="lazy" />
+<figcaption>現存最古の法典であるウル・ナンム法典の粘土板（前2100年頃）、イスタンブール考古学博物館。<span class="credit">Ur-Nammu, <a href="https://commons.wikimedia.org/wiki/File:Ur_Nammu_code_Istanbul_cropped.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### ハンムラビ法典の構造と内容
 
 ハンムラビ法典は現代的な意味での法的カテゴリーによるものではなく、主題的に構成されている。282の条文（第13条、第66条～第99条は石碑の消去または損傷により大部分が欠落）はおおよそ以下のように分類される：
@@ -56,6 +62,11 @@ lastUpdated: "2026-03-16"
 
 序文はハンムラビを、アヌとエンリルにより「地上に正義を行き渡らせ、悪人と邪悪な者を滅ぼし、強者が弱者を圧迫しないようにするために」選ばれた者として提示している。正義のための神聖な委任というこの主張は、エジプトのマアト（宇宙の秩序と正義）の概念、およびはるか後の中国の天命（tianming）の概念と並行する。跋文は法を改変する将来の統治者に呪いをかけ、抑圧された者が石碑を読んで指針を得るよう促している――法は公開され知り得るものであるべきであるという原則の初期の表明である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG/1280px-P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG" alt="ハンムラビ法典碑上部の浮彫。王が正義の神である太陽神シャマシュの前に立つ。" loading="lazy" />
+<figcaption>ハンムラビ法典碑上部の浮彫。王が正義の神である太陽神シャマシュの前に立つ。<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## ローマ法
 
 ### 十二表法と初期ローマ法の発展
@@ -70,6 +81,11 @@ lastUpdated: "2026-03-16"
 
 ローマ法大全（Corpus Juris Civilis、529年～534年）は、ユスティニアヌス帝の命により、トリボニアヌスの指揮の下で編纂され、ハンムラビ以来最も野心的な法典化を代表するものであった。その4つの構成要素――勅法彙纂（Codex、帝国の勅法）、学説彙纂（Digest、法学著作50巻）、法学提要（Institutes、教育用手引き）、新勅法（Novellae、新法）――は、約1千年にわたるローマ法の発展を体系化した。学説彙纂だけでも数世紀にわたる39人の法学者からの抜粋を保存し、50巻432タイトルに編成されている。この記念碑的著作は11世紀にボローニャで西ヨーロッパに「再発見」され、ヨーロッパの法制度を変革したローマ法の継受を引き起こすこととなる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Meister_von_San_Vitale_in_Ravenna_003.jpg/1280px-Meister_von_San_Vitale_in_Ravenna_003.jpg" alt="ユスティニアヌス1世と廷臣たち。ラヴェンナのサン・ヴィターレ聖堂のモザイク（547年頃）。" loading="lazy" />
+<figcaption>ユスティニアヌス1世と廷臣たち。ラヴェンナのサン・ヴィターレ聖堂のモザイク（547年頃）。<span class="credit">Meister von San Vitale in Ravenna, <a href="https://commons.wikimedia.org/wiki/File:Meister_von_San_Vitale_in_Ravenna_003.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### ハンムラビとの類似性
 
 両法典は類似の問題を取り扱った：偽りの告発（ハンムラビ第1条～第4条；十二表法VIII.23の中傷訴訟）、土地境界（ハンムラビ第59条～第66条；十二表法VIIの土地紛争）、専門家の責任（ハンムラビ第215条～第223条の外科医規定；学説彙纂9.2のアクィリア法による不法損害）、および家族内の権威（ハンムラビの父権規制；ローマのpatria potestas）。しかし、ローマ法の独自の業績は、決疑的定式化を超越する抽象的法原則――bona fides（誠実）、aequitas（衡平）、ius naturale（自然法）――の発展であった。
@@ -79,6 +95,11 @@ lastUpdated: "2026-03-16"
 ### 中国法家の伝統
 
 中国最古の法典は法家（fajia）学派から生まれ、特に秦国における商鞅の改革（紀元前約350年）と韓非子（紀元前約280年～233年）の理論的著作による。商君書（Shangjunshu）は、明確で公に布告された法と厳格かつ確実な刑罰の制度を提唱しており、ハンムラビの厳格な刑罰の基盤にある抑止の論理と呼応するものがある。秦律は、睡虎地竹簡（1975年発見、紀元前217年の日付）から部分的に復元されており、労役規則、農業管理、等級化された刑罰を含む詳細な行政・刑罰制度を明らかにしている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Qin_Shi_Huang.jpg" alt="法家の法で国を治めた中国最初の皇帝・始皇帝（後世の肖像）。" loading="lazy" />
+<figcaption>法家の法で国を治めた中国最初の皇帝・始皇帝（後世の肖像）。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Qin_Shi_Huang.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 唐律とその遺産
 
@@ -114,9 +135,19 @@ lastUpdated: "2026-03-16"
 
 ヴェアギルド（命の対価）制度――異なる社会的地位の人を殺傷した場合の賠償金のスケジュール――は、ハンムラビの等級化された刑罰との最も直接的な類似を提供する。サリカ法の第XLII章は自由なフランク人のヴェアギルドを200ソリドゥスに定め、フランク支配下のローマ人はわずか100ソリドゥスに評価された。伯爵または王室官吏の殺害は600ソリドゥスのヴェアギルドを招いた（第LIV章）。この身分に基づく賠償制度は、約2千年後に完全に独立した文化的伝統から生まれたものでありながら、ハンムラビのアウィールム、ムシュケーヌム、ワルドゥムの差別的待遇を顕著な精密さで反映している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Lex_Salica_Wandalgarius_03.jpg/1280px-Lex_Salica_Wandalgarius_03.jpg" alt="サリ・フランク族の法典『サリカ法典』、ヴァンダルガリウス写本（793年）の一葉。" loading="lazy" />
+<figcaption>サリ・フランク族の法典『サリカ法典』、ヴァンダルガリウス写本（793年）の一葉。<span class="credit">Abbey library of St. Gallen, <a href="https://commons.wikimedia.org/wiki/File:Lex_Salica_Wandalgarius_03.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 教会法と教皇の法制度
 
 グラティアヌスの教令集（Decretum、約1140年）およびその後の法令集（1234年のリベル・エクストラ、1298年のリベル・セクストゥス、1317年のクレメンティナエ、総称して教会法大全Corpus Juris Canonici）を通じた教会法の発展は、婚姻、嫡出、遺言、宣誓、教会裁判権を規律する並行的な法制度を創出した。教会法がローマ法の文献に取り組んだこと（ローマ法大全は12世紀以降ボローニャで教令集と並んで研究された）は、ローマ的法的推論とキリスト教神学を統合する洗練された法学を生み出した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Gratian.jpg" alt="13世紀の写本に描かれた『グラティアヌス教令集』（1140年頃）の編者グラティアヌス。" loading="lazy" />
+<figcaption>13世紀の写本に描かれた『グラティアヌス教令集』（1140年頃）の編者グラティアヌス。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Gratian.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 封建法と土地保有
 
@@ -131,6 +162,11 @@ lastUpdated: "2026-03-16"
 ### ノルマンの変革と王室裁判所
 
 1066年のノルマン征服はイングランド法を変革し、司法権を中央集権化した。ヘンリー2世の法改革（1154年～1189年）は巡回王室裁判官の制度と標準化された令状を確立し、イングランド全土にわたる統一的な「コモン」・ローを創出した。クラレンドン法（1166年）およびノーサンプトン法（1176年）は大陪審制度を確立し、刑事手続を体系化した。ラノルフ・デ・グランヴィルの『イングランド王国の法と慣習に関する論考』（Tractatus de Legibus et Consuetudinibus Regni Angliae、約1187年）はイングランドのコモン・ローに関する最初の体系的論考であった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Domesday-book-1804x972.jpg/1280px-Domesday-book-1804x972.jpg" alt="ウィリアム征服王が命じた土地調査台帳ドゥームズデイ・ブック（1086年）。" loading="lazy" />
+<figcaption>ウィリアム征服王が命じた土地調査台帳ドゥームズデイ・ブック（1086年）。<span class="credit">Andrews, William, <a href="https://commons.wikimedia.org/wiki/File:Domesday-book-1804x972.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 比較的考察
 

@@ -4,7 +4,8 @@ name: "跟踪骚扰：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "人身安全", "骚扰法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Council_of_Europe_Palais_de_l%27Europe_aerial_view.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe_aerial_view.JPG"
+imageCredit: "Architect: Henry Bernard Photo: Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe_aerial_view.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Stalking"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的反跟踪骚扰立法于2021年10月21日生效，此前经历了二十多年的倡导和失败法案。《跟踪骚扰犯罪处罚等相关法律》（스토킹범죄의 처벌 등에 관한 법률）将跟踪骚扰定义为违反特定人——或其家人、同住者或关联人——意愿的反复行为，包括接近或跟踪、在该人的住所、工作场所、学校或其他经常出入场所进行监视或等候、发送信件、电子邮件或其他通讯，以及在该人住所或工作场所放置物品。配套法律《跟踪骚扰预防和被害人保护法》建立了被害人支持基础设施。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="位于首尔汝矣岛的韩国国会议事堂。《跟踪骚扰犯罪处罚法》经多年讨论于2021年通过。" loading="lazy" />
+<figcaption>位于首尔汝矣岛的韩国国会议事堂。《跟踪骚扰犯罪处罚法》经多年讨论于2021年通过。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 刑罚
 
@@ -64,6 +70,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 美国是第一个将跟踪骚扰作为独立罪行予以刑事化的国家。法律框架在两个层面运作：各州刑法和联邦法规。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="美国国会大厦。国会将跨州跟踪定为联邦罪行(18 U.S.C. § 2261A),并通过《防止对妇女暴力法》扩大其范围。" loading="lazy" />
+<figcaption>美国国会大厦。国会将跨州跟踪定为联邦罪行(18 U.S.C. § 2261A),并通过《防止对妇女暴力法》扩大其范围。<span class="credit">United_States_Capitol_-_west_front.jpg: Architect of the Capitol derivative work: O.J., <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **起源——加利福尼亚州《刑法典》第646.9条（1990年）：** 世界上第一部反跟踪骚扰法规由橙县市政法院法官John Watson制定，并与美国众议员Ed Royce于1990年引入。该法是对两起轰动案件的直接回应：1982年女演员Theresa Saldana被狂热粉丝刺伤以及1989年女演员Rebecca Schaeffer被狂热粉丝谋杀。该法具有革命性意义，因为它将行为模式本身定为犯罪，而非要求将单个的攻击或威胁行为分别起诉。在加利福尼亚州颁布法律的三年内，所有50个州均以不同名称通过了反跟踪骚扰法规，包括刑事骚扰和刑事恐吓。
 
@@ -100,6 +111,11 @@ lastUpdated: "2026-03-11"
 
 德国于2007年3月通过引入StGB第238条（Nachstellung，纠缠罪）将跟踪骚扰定为犯罪。该条款经历了两次重大改革——2017年和2021年——均旨在降低刑事责任门槛并提高定罪率。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="德国联邦议院所在地——柏林国会大厦。跟踪(Nachstellung)于2007年依《刑法典》第238条入罪,2021年范围扩大。" loading="lazy" />
+<figcaption>德国联邦议院所在地——柏林国会大厦。跟踪(Nachstellung)于2007年依《刑法典》第238条入罪,2021年范围扩大。<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **StGB第238条——纠缠罪（Nachstellung）：** 该条列举了以未经授权方式针对他人的具体跟踪行为，包括寻求身体接近、试图通过电信或其他通讯手段建立联系、滥用该人的个人数据订购商品或服务或导致第三方与之联系、威胁该人或其亲近的人以伤害生命、身体完整性、健康或自由，以及实施类似行为。
 
 ### 法律标准的演变
@@ -131,6 +147,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲委员会——《伊斯坦布尔公约》（2011年）
 
 欧洲委员会《预防和打击对妇女的暴力和家庭暴力公约》（《伊斯坦布尔公约》），于2011年5月11日开放签署，提供了涉及跟踪骚扰的最全面的国际法律框架。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。Volodina v. Russia (No. 2)案(2021年)认定国家未能保护一名女性免遭网络跟踪。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。Volodina v. Russia (No. 2)案(2021年)认定国家未能保护一名女性免遭网络跟踪。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第34条——跟踪骚扰：** "各缔约方应采取必要的立法或其他措施，确保反复从事指向另一人的威胁行为，导致其担忧自身安全的故意行为被定为犯罪。"该公约要求缔约国将跟踪骚扰确立为专门的犯罪行为，而不是仅仅依赖一般性的骚扰或威胁法规。
 

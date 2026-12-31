@@ -4,7 +4,8 @@ name: "Human Trafficking: Cross-Jurisdictional Comparison"
 date: "2024-06-30"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Human Rights"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Vienna_International_Centre_20150829.jpg/1280px-Vienna_International_Centre_20150829.jpg"
+imageCredit: "Suicasmo, <a href=\"https://commons.wikimedia.org/wiki/File:Vienna_International_Centre_20150829.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Human_trafficking"
 lastUpdated: "2026-03-11"
@@ -86,6 +87,11 @@ The TVPA established the Office to Monitor and Combat Trafficking in Persons wit
 
 The United States evaluates its own anti-trafficking efforts in the TIP Report and has maintained a Tier 1 ranking, though it has faced criticism for potential conflicts of interest in self-assessment.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg/1280px-Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg" alt="The Harry S. Truman Building, headquarters of the U.S. State Department, which publishes the annual Trafficking in Persons Report." loading="lazy" />
+<figcaption>The Harry S. Truman Building, headquarters of the U.S. State Department, which publishes the annual Trafficking in Persons Report.<span class="credit">U.S. Department of State, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building,_Washington,_D.C.,_spring_2024_-_15.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -109,6 +115,11 @@ Germany criminalizes human trafficking under Sections 232 through 233a of the St
 | § 232b | Forced labor | 6 months – 10 years |
 | § 233 | Exploitation of labor | Up to 3 years or fine |
 | § 233a | Exploitation with deprivation of liberty | 1 – 10 years |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="The Reichstag building in Berlin, seat of the Bundestag." loading="lazy" />
+<figcaption>The Reichstag building in Berlin, seat of the Bundestag.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Enforcement and Challenges
 
@@ -136,6 +147,11 @@ The European Union established its comprehensive anti-trafficking framework thro
 **Non-prosecution Principle:** Article 8 establishes that Member States shall take measures to ensure that competent national authorities are entitled not to prosecute or impose penalties on victims of trafficking for their involvement in criminal activities that they were compelled to commit.
 
 **Investigation Independence:** Article 9 provides that investigation and prosecution of trafficking offenses shall not depend on the victim's report or accusation, and criminal proceedings may continue even if the victim withdraws their statement.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Berlaymont.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission." loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission.<span class="credit">Stern, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Amendment: Directive (EU) 2024/1712
 

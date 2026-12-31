@@ -4,7 +4,8 @@ name: "Loan Sharking: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Financial Regulation", "Consumer Protection"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg/1280px-Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg"
+imageCredit: "Quinten Metsys, <a href=\"https://commons.wikimedia.org/wiki/File:Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Loan_shark"
 lastUpdated: "2026-03-11"
@@ -83,6 +84,11 @@ The statutes define "extortionate" as involving the use or threat of force, viol
 
 The Racketeer Influenced and Corrupt Organizations Act (18 U.S.C. § 1962) has been extensively used against organized loan sharking operations. RICO requires a pattern of racketeering activity, and extortionate credit transactions are included in the definition of racketeering activity. RICO convictions carry penalties of up to 20 years per count, plus mandatory forfeiture of proceeds.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/57/Mafioso_Joseph_Valachi_%28cropped%29.jpg" alt="Joseph Valachi testifying before the U.S. Senate in 1963 on the Mafia, including its loansharking rackets" loading="lazy" />
+<figcaption>Joseph Valachi testifying before the U.S. Senate in 1963 on the Mafia, including its loansharking rackets.<span class="credit">Warren K. Leffler, <a href="https://commons.wikimedia.org/wiki/File:Mafioso_Joseph_Valachi_(cropped).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### State Usury Laws
 
 State usury laws vary enormously:
@@ -123,6 +129,11 @@ German courts have developed a two-pronged test for determining whether lending 
 
 Section 138(2) BGB renders usurious contracts void (nichtig) from the outset. The borrower is obligated to repay only the principal amount without interest. Courts may additionally order the lender to return any usurious interest already paid under unjust enrichment principles (Section 812 BGB).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="The Federal Court of Justice (BGH), whose case law holds usurious loans void under § 138 BGB" loading="lazy" />
+<figcaption>The Federal Court of Justice (BGH), whose case law holds usurious loans void under § 138 BGB.<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### Penalty Structure
 
 | Offense | Provision | Penalty |
@@ -147,6 +158,11 @@ The Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin) supervises credit i
 ### ECHR Jurisprudence
 
 **Siliadin v. France (Application No. 73316/01, 2005):** While primarily a forced labor case, the Court's analysis of debt bondage -- where victims are trapped in exploitative arrangements through accumulated debt -- established principles applicable to extreme loan sharking. The Court found positive obligations under Article 4 to protect against servitude resulting from exploitative economic relationships.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="A courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>A courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Chowdury and Others v. Greece (Application No. 21884/15, 2017):** The Court addressed forced labor and trafficking, finding that economic exploitation involving debt bondage violates Article 4. While not a traditional loan sharking case, the decision reinforced that states must combat economic exploitation that reduces individuals to conditions of servitude.
 

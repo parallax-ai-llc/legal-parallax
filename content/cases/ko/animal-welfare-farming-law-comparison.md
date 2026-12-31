@@ -4,7 +4,8 @@ name: "축산 동물복지: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["농업법", "동물복지", "식품 생산"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Free_Range_Chickens_-_geograph.org.uk_-_395034.jpg"
+imageCredit: "Martin Addison, <a href=\"https://commons.wikimedia.org/wiki/File:Free_Range_Chickens_-_geograph.org.uk_-_395034.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Animal_welfare"
 lastUpdated: "2026-03-11"
@@ -48,6 +49,11 @@ lastUpdated: "2026-03-11"
 
 **연방 축산동물복지법의 부재:** 미국은 농장 내 축산동물 생활 기간의 복지를 규율하는 포괄적 연방 법률이 없는 선진국 중 유일하다. AWA(7 U.S.C. Section 2132(g))는 "식품이나 섬유용으로 사용되거나 사용될 예정인 소, 가금류 등 축산동물"을 명시적으로 제외한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Gestation_crates_3.jpg" alt="미국 양돈장의 임신돈 스톨. 캘리포니아 주민발의 12호는 이런 방식으로 생산된 돼지고기 판매를 금지한다." loading="lazy" />
+<figcaption>미국 양돈장의 임신돈 스톨. 캘리포니아 주민발의 12호는 이런 방식으로 생산된 돼지고기 판매를 금지한다.<span class="credit">Humane Society of the United States, <a href="https://commons.wikimedia.org/wiki/File:Gestation_crates_3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **인도적 도살방법법(HMSA):** 적용 대상 동물(소, 말, 양, 돼지, 염소)이 "달아매기, 매달기, 던지기, 고정 또는 절단 전에 일격, 총격, 전기적, 화학적 또는 기타 신속하고 효과적인 수단에 의해 고통에 무감각하게" 되도록 요구한다. 가금류 -- 연간 90억 이상 도살되는 닭과 칠면조 -- 는 보호 대상에서 제외된다.
 
 **캘리포니아 주민발의안 12:**
@@ -58,6 +64,11 @@ National Pork Producers Council v. Ross (598 U.S. 356, 2023)에서 연방대법�
 ### 법적 체계
 
 **기본법 제20a조:** 2002년 이후 기본법은 동물복지를 국가 목표로 포함하며, 종교의 자유(제4조)와 직업의 자유(제12조)를 포함한 다른 헌법적 권리와 형량되어야 하는 가치로 격상시킨다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Schweinehochhaus_in_Maasdorf.jpg/1280px-Schweinehochhaus_in_Maasdorf.jpg" alt="작센안할트주 마스도르프의 다층 돼지 사육 시설(슈바이네호흐하우스). 독일 밀집 사육 논쟁의 상징이다." loading="lazy" />
+<figcaption>작센안할트주 마스도르프의 다층 돼지 사육 시설(슈바이네호흐하우스). 독일 밀집 사육 논쟁의 상징이다.<span class="credit">Deutsches Tierschutzbüro, <a href="https://commons.wikimedia.org/wiki/File:Schweinehochhaus_in_Maasdorf.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **축산동물복지규정(TierSchNutztV):** 종별 상세 사육 및 관리 기준:
 
@@ -85,6 +96,11 @@ National Pork Producers Council v. Ross (598 U.S. 356, 2023)에서 연방대법�
 ### EU 조약 근거
 
 **TFEU 제13조:** "연합과 회원국은 동물이 감각 있는 존재이므로 동물의 복지 요건에 충분한 주의를 기울여야 한다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/Battery-farm.jpg" alt="재래식 배터리 케이지 속 산란계. EU는 지침 1999/74/EC에 따라 2012년부터 이를 금지했다." loading="lazy" />
+<figcaption>재래식 배터리 케이지 속 산란계. EU는 지침 1999/74/EC에 따라 2012년부터 이를 금지했다.<span class="credit">Maqi, <a href="https://commons.wikimedia.org/wiki/File:Battery-farm.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 현행 입법 체계
 

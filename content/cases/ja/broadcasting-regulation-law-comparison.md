@@ -4,7 +4,8 @@ name: "放送規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["メディア法", "電気通信法", "憲法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/KBS%EB%B3%B8%EA%B4%80_%EC%A0%84%EA%B2%BD.jpg/1280px-KBS%EB%B3%B8%EA%B4%80_%EC%A0%84%EA%B2%BD.jpg"
+imageCredit: "Narubaru7, <a href=\"https://commons.wikimedia.org/wiki/File:KBS%EB%B3%B8%EA%B4%80_%EC%A0%84%EA%B2%BD.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Broadcast_law"
 lastUpdated: "2026-03-11"
@@ -70,6 +71,11 @@ FCCは免許付与、コンテンツ規制、および所有権規則を通じ�
 
 **免許付与：** 放送免許は8年の期間で発行される。免許更新は公共の利益の審査に服する。FCCは新規免許のための周波数オークションを実施する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/FCC_HQ.jpg/1280px-FCC_HQ.jpg" alt="米国連邦通信委員会（FCC）本部" loading="lazy" />
+<figcaption>1934年通信法に基づき放送局に免許を与える連邦通信委員会（FCC）の本部。<span class="credit">Ser Amantio di Nicolao, <a href="https://commons.wikimedia.org/wiki/File:FCC_HQ.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **コンテンツ規制：** FCCの放送コンテンツ規制権限は、他の多くの民主主義国よりも限定的である：
 - **わいせつ（18 U.S.C. Section 1464）：** FCCは午前6時から午後10時の間に放送される「わいせつ、不品行、または冒涜的な言葉」に対して没収制裁金を科すことができる。最高裁判所はFCC v. Pacifica Foundation, 438 U.S. 726 (1978)においてこの権限を支持した。
 - **Children's Television Act (1990)：** 放送事業者に子どもの教育的および情報的ニーズに応えることを要求する。
@@ -91,6 +97,11 @@ Corporation for Public Broadcasting (CPB)はPublic Broadcasting Act of 1967に�
 ### 法的枠組み
 
 ドイツの放送規制は世界で最も精緻なものの一つであり、公的意見形成（öffentliche Meinungsbildung）の媒体としての放送に付与される憲法的重要性を反映している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/ZDF-Sendezentrum_20211105_Mainz_HOF07801.jpg/1280px-ZDF-Sendezentrum_20211105_Mainz_HOF07801.jpg" alt="マインツのZDF放送センター" loading="lazy" />
+<figcaption>マインツのZDF放送センター。ドイツの公共放送は放送負担金（Rundfunkbeitrag）で賄われ、州間協定によって規律される。<span class="credit">PantheraLeo1359531, <a href="https://commons.wikimedia.org/wiki/File:ZDF-Sendezentrum_20211105_Mainz_HOF07801.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **連邦憲法裁判所の放送判決（Rundfunkurteile）：** 連邦憲法裁判所は放送法を形成する一連の画期的な判決を下してきた：
 
@@ -143,6 +154,11 @@ Regulation (EU) 2024/1083は2024年4月11日に採択され、メディアの自
 ### ECHR判例法
 
 **Informationsverein Lentia v. Austria (Application No. 13914/88, 1993年11月24日判決)：** 裁判所は、オーストリアの国家放送独占は第10条に違反すると判示した。放送周波数に関する技術的制約は絶対的な国家独占を正当化しないが、免許制度は第10条第1項第3文の下で許容されると認めた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれるストラスブールの人権ビル。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Centro Europa 7 S.r.l. and Di Stefano v. Italy (Application No. 38433/09, 大法廷2012年6月7日判決)：** 大法廷は、イタリアが免許を付与された事業者に10年以上にわたり放送周波数を割り当てなかったことは第10条および議定書第1号第1条に違反すると認定した。同判決は、実効的なメディア多元性を確保する国家の積極的義務を強調した。
 

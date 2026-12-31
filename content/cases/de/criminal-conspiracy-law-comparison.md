@@ -4,7 +4,8 @@ name: "Kriminelle Verschwörung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafrecht", "Organisierte Kriminalität", "Vorbereitungsdelikte"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Photo by Mr. Kjetil Ree., <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Conspiracy_(criminal)"
 lastUpdated: "2026-03-11"
@@ -46,6 +47,11 @@ Südkoreas Ansatz zur Verschwörung unterscheidet sich grundlegend vom angloamer
 ### Doktrin der funktionalen Tatherrschaft (기능적 행위지배)
 
 Der Oberste Gerichtshof Koreas hat die Doktrin der "funktionalen Tatherrschaft" (기능적 행위지배론) entwickelt, um zu bestimmen, wann eine Person, die nicht alle Elemente einer Straftat persönlich ausgeführt hat, nach Artikel 30 als Mittäter haftbar gemacht werden kann.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Gebäude des Obersten Gerichtshofs Koreas in Seoul" loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas in Seoul entwickelte die Lehre der funktionalen Tatherrschaft, um die Mittäterschaft nach Artikel 30 des Strafgesetzbuchs abzugrenzen.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Entscheidung des Obersten Gerichtshofs 2004도3212 (2004):** Das Gericht entschied, dass die Mittäterhaftung Folgendes voraussetzt: (1) einen gemeinsamen Willen (공동의 의사) zur Begehung der Tat; (2) eine funktionale Rollenverteilung auf der Grundlage eines gemeinsamen Plans; und (3) den Beitrag jedes Teilnehmers durch eine wesentliche Rolle bei der Ausführung der Tat.
 
@@ -126,6 +132,11 @@ Das deutsche Recht stellt die Verabredung (wörtlich "Vereinbarung") zur Begehun
 
 Das Bundesverfassungsgericht hat wichtige Grenzen für die Haftung bei kriminellen Organisationen gesetzt:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Bundesverfassungsgericht in Karlsruhe" loading="lazy" />
+<figcaption>Das Bundesverfassungsgericht in Karlsruhe verlangt eine enge Auslegung von § 129 StGB im Lichte der Vereinigungsfreiheit nach Art. 9 GG.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BVerfG-Entscheidung vom 25. Juli 1961 (2 BvR 585/59):** Das Gericht entschied, dass die Kriminalisierung der Organisationsmitgliedschaft mit Artikel 9 des Grundgesetzes (Vereinigungsfreiheit) vereinbar sein muss. Bloße passive Mitgliedschaft in einer Organisation genügt nicht für eine strafrechtliche Haftung; die Anklage muss aktive Teilnahme oder konkrete Unterstützung nachweisen.
 
 **BVerfG-Entscheidung vom 12. November 2003 (1 BvR 1316/99):** Das Gericht betonte, dass der Anwendungsbereich des § 129 eng ausgelegt werden muss, um Konflikte mit der Vereinigungs- und Meinungsfreiheit (Artikel 5 GG) zu vermeiden.
@@ -142,6 +153,11 @@ Das Bundesverfassungsgericht hat wichtige Grenzen für die Haftung bei kriminell
 ### Europäischer Gerichtshof für Menschenrechte
 
 Der EGMR hat Verschwörung und organisationsbezogene Haftung primär durch drei Konventionsartikel behandelt:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>In Doorson v. Netherlands (1996) legte der Straßburger Gerichtshof fest, unter welchen Voraussetzungen anonyme Zeugen in Verfahren gegen organisierte Kriminalität mit Art. 6 vereinbar sind.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Artikel 6 -- Recht auf ein faires Verfahren:** Der Gerichtshof hat Verschwörungsverfolgungen auf Vereinbarkeit mit den Garantien des fairen Verfahrens geprüft, insbesondere im Hinblick auf die Zulassung von Aussagen von Mitverschwörern und die Rechte gemeinsam vor Gericht gestellter Angeklagter.
 

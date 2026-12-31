@@ -4,7 +4,8 @@ name: "외교 면책특권과 보호: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사"
 occupation: ["법제사", "비교법", "국제법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg/1280px-Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg"
+imageCredit: "Hans Holbein the Younger, <a href=\"https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Diplomatic_immunity"
 lastUpdated: "2026-03-16"
@@ -34,6 +35,11 @@ lastUpdated: "2026-03-16"
 EA 7(바빌론의 부르나부리아시 2세가 아크나텐에게)은 이집트 권위 하의 영토인 가나안에서 바빌로니아 상인들(부분적으로 외교 대리인으로 기능)이 살해된 것에 대해 격렬히 항의한다: "가나안은 그대의 나라이고 그 왕들은 그대의 신하이다. 그대의 나라에서 내가 약탈당했다. 그들에게 책임을 묻고 약탈한 돈에 대해 배상하라." 상인·사절의 안전과 주권자의 명예 및 의무 사이의 등치는 접수국이 자국 영토 내의 외국 대표자들의 안전에 대해 책임을 진다는 원칙을 예시한다.
 
 히타이트-이집트 조약(기원전 약 1259년)은 하투실리시 3세와 람세스 2세 사이에 체결되었으며, 전령과 외교 사절을 포함하여 두 왕국 사이를 여행하는 자의 보호에 관한 구체적 조항을 포함했다. 이 조약의 범죄인 인도 조항은 도주자의 송환을 다루었지만, 송환된 자가 처벌받지 않아야 한다는 단서를 달았다 -- 이는 국경을 넘는 인물에 대한 보호의 주목할 만한 초기 사례이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Amarna_Akkadian_letter.png" alt="아카드어 쐐기문자로 쓴 아마르나 서신. 기원전 14세기 이집트와 근동 군주들이 주고받은 외교 문서의 일부다." loading="lazy" />
+<figcaption>아카드어 쐐기문자로 쓴 아마르나 서신. 기원전 14세기 이집트와 근동 군주들이 주고받은 외교 문서의 일부다.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Amarna_Akkadian_letter.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 이집트 외교 의전
 
@@ -116,6 +122,11 @@ Emmerich de Vattel은 Le Droit des Gens(1758)에서 근대 이전 외교 면책 
 영국 정부의 대응은 대사 및 기타 외국 군주·국가의 공사 특권 보호법(7 Ann. c. 12, 1708)이었으며, 이는 국제법 역사상 가장 중요한 법령 중 하나이다. 이 법은 대사와 그 하인에 대한 "모든 영장, 소송절차 및 소송행위"를 "완전히 무효"라고 선언하고, 대사나 그 수행원을 소송, 체포 또는 구금한 자에 대해 형사 처벌(벌금 및 투옥)을 규정했다. 이 법의 전문은 이러한 보호가 "만민법과 국가 간 모든 상거래 및 교신의 근본 규칙에 합치한다"고 선언했다.
 
 앤 여왕은 차르 표트르에게 공식 사과와 법률 사본을 전달하기 위해 모스크바에 특별 사절단을 파견했으며, 이는 이 위반이 얼마나 심각하게 취급되었는지를 보여준다. 이 법은 단순히 국내 입법으로서만이 아니라 관습 국제법의 표현으로서 중요했으며, 영국의 외교관계법 1964와 미국의 외교관계법 1978을 포함한 다른 보통법 관할권의 유사 법률의 모델이 되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6c/Andrey_Artamonovich_Matveev.jpg" alt="1708년 런던에서 빚 때문에 체포되어 외교특권법 제정의 계기가 된 러시아 대사 안드레이 마트베예프." loading="lazy" />
+<figcaption>1708년 런던에서 빚 때문에 체포되어 외교특권법 제정의 계기가 된 러시아 대사 안드레이 마트베예프.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Andrey_Artamonovich_Matveev.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 사법적 발전
 

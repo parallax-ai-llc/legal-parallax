@@ -4,7 +4,8 @@ name: "경국대전(經國大典): 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사"
 occupation: ["법제사", "비교법", "동아시아법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Gyeongguk_daejeon_in_the_National_Museum_of_Korea_2016-11.jpg/1280px-Gyeongguk_daejeon_in_the_National_Museum_of_Korea_2016-11.jpg"
+imageCredit: "猫猫的日记本, <a href=\"https://commons.wikimedia.org/wiki/File:Gyeongguk_daejeon_in_the_National_Museum_of_Korea_2016-11.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gyeongguk_daejeon"
 lastUpdated: "2026-03-16"
@@ -33,6 +34,11 @@ lastUpdated: "2026-03-16"
 
 경국대전의 부서별 조직에 가장 가까운 메소포타미아의 유사체는 중기 아시리아 궁정 칙령(기원전 약 1076년)으로, 왕실 내의 행위와 궁녀 및 관리의 행동을 규율하였다. 궁정 의전, 상례 절차, 외교 예법을 규율한 경국대전 예조(禮曹) 장과 마찬가지로, 궁정 칙령은 의례적 예법과 행정 규제가 교차하는 영역을 다루었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Code_of_Hammurabi_Louvre_Museum.jpg/1280px-Code_of_Hammurabi_Louvre_Museum.jpg" alt="루브르 박물관의 함무라비 법전 비석" loading="lazy" />
+<figcaption>루브르 박물관의 함무라비 법전 비석(기원전 1754년경). 왕에 의한 법전 편찬의 메소포타미아 선례다.<span class="credit">Gil Dbd, <a href="https://commons.wikimedia.org/wiki/File:Code_of_Hammurabi_Louvre_Museum.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 법전화된 관료제의 개념
 
 함무라비 법전은 주로 실체법 문서이지만 행정적 사안도 규율하였다: 제26-41조는 군인과 관리의 의무와 권리를 규정하며, 복무를 이행하지 않은 장교에 대한 처벌(제26조: "왕의 원정에 가라는 명령을 받은 군인이나 관리가 가지 않을 경우, 그 군인은 처형된다")을 정하고 군복무 중 그들의 토지 권리를 보호하였다. 경국대전 병조(兵曹) 장도 마찬가지로 군역 의무, 주둔 체계, 무과(武科)를 규율하여, 법적 수단을 통해 국가 군사력을 조직한다는 보편적 과제를 반영하였다.
@@ -50,6 +56,11 @@ lastUpdated: "2026-03-16"
 경국대전과 보충 법전(속대전 1746, 대전통편 1785, 대전회통 1865)의 관계는 Codex Justinianus와 Novellae의 관계와 유사하다: 원래의 포괄적 법전이 이를 대체하지 않으면서 갱신·수정·확장한 후속 입법으로 보충된 것이다. 두 경우 모두 원래 법전이 기초적 권위를 유지하면서 보충법이 변화된 상황을 다루었다.
 
 법 문서에 대한 조선의 공식 주석(注)과 상호 참조(參問) 전통은 Corpus Juris Civilis에 대한 볼로냐 학파의 주석(Glossa)과 주해(Commentaria) 전통, 그리고 왕조 법전에 대한 중국의 공식 소(疏) 전통과 유사하다. 세 전통 모두 법전이 효과적으로 적용되려면 해석적 정교화가 필요하다는 점을 인식하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Florence%2C_Biblioteca_Medicea_Laurenziana_Ms_Littera_Florentina_%28Codex_Florentinus%29_fol._26v_Digest_1.5.17_Ulpian_on_Constitutio_Antoniniana.jpg/1280px-Florence%2C_Biblioteca_Medicea_Laurenziana_Ms_Littera_Florentina_%28Codex_Florentinus%29_fol._26v_Digest_1.5.17_Ulpian_on_Constitutio_Antoniniana.jpg" alt="유스티니아누스 학설휘찬의 피렌체 사본 한 면" loading="lazy" />
+<figcaption>유스티니아누스 학설휘찬(Digesta)의 현존 최고(最古) 사본인 피렌체 사본(Codex Florentinus)의 한 면.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Florence,_Biblioteca_Medicea_Laurenziana_Ms_Littera_Florentina_(Codex_Florentinus)_fol._26v_Digest_1.5.17_Ulpian_on_Constitutio_Antoniniana.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 동아시아법
 
@@ -105,11 +116,21 @@ lastUpdated: "2026-03-16"
 
 조선의 과거 제도는 원칙적으로 모든 양인(상민 이상)에게 개방되었으나, 실제로는 양반 계층이 가문의 자원, 사립 학당(서원), 사회적 네트워크를 통해 접근을 독점하였다. 유럽 대학도 원칙적으로 개방되었으나 비용과 사회적 장벽에 의해 실제로는 제한되었다. 두 체계 모두 권위의 일부가 증명된 지적 능력에 근거한 통치 엘리트를 배출하였는데 -- 이는 두 문명 모두에서 그 이전의 순수한 세습 귀족제로부터의 중대한 이탈이었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Sungkyunkwan_Myeongnyundang.jpg" alt="서울 성균관 명륜당" loading="lazy" />
+<figcaption>성균관 명륜당. 성균관은 경국대전이 규정한 과거시험을 준비하는 조선의 국립 최고 교육기관이었다.<span class="credit">Junganghansik, <a href="https://commons.wikimedia.org/wiki/File:Sungkyunkwan_Myeongnyundang.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## 보통법의 기원
 
 ### 중앙집권적 사법: 민사재판소와 의금부
 
 조선의 의금부(義禁府)는 귀족 관련 중대 형사 사건과 정치적 범죄를 처리하였는데, 형사 사건과 왕실 이익 관련 사건에 대한 관할권을 가진 잉글랜드 왕좌재판소(Court of King's Bench)와 다소 유사하게 기능하였다. 두 기관 모두 일반 법원에 맡기기에는 너무 중요한 사안에 대한 군주의 직접적 사법 권한을 대표하였다. 의금부의 관할과 절차에 관한 경국대전의 규정 -- 고문에 대한 왕의 인가 요건과 사형에 대한 단계적 승인 절차 포함 -- 은 잉글랜드 보통법이 중대 형사 관할을 왕실 법원에 집중시킨 동기와 동일한 중앙집권적·감독적 사법에 대한 관심을 반영한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Common_Pleas.JPG/1280px-Common_Pleas.JPG" alt="15세기 민사법원(Court of Common Pleas) 개정 장면 채색 삽화" loading="lazy" />
+<figcaption>웨스트민스터 민사법원(Court of Common Pleas)의 재판 장면을 그린 15세기 채색 삽화. 중앙집권적 왕실 사법의 잉글랜드 사례다.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Common_Pleas.JPG">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 영장과 선례 대 법전화
 

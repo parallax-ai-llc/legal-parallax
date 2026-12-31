@@ -4,7 +4,8 @@ name: "Kollektiver Rechtsschutz und Gruppenverfahren: Rechtsvergleichender Über
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Zivilprozessrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/38/Volkswagen_-_Dieselgate_Doppelganger_image.jpg"
+imageCredit: "Filip Frid, <a href=\"https://commons.wikimedia.org/wiki/File:Volkswagen_-_Dieselgate_Doppelganger_image.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Collective_redress"
 lastUpdated: "2026-03-16"
@@ -87,6 +88,11 @@ Der CAFA erweiterte die Bundesgerichtsbarkeit über Sammelklagen durch Festlegun
 
 **Wal-Mart Stores, Inc. v. Dukes, 564 U.S. 338 (2011):** Das Gericht verschärfte den Gemeinsamkeitsstandard und verlangte, dass Klassenansprüche "auf einer gemeinsamen Behauptung" beruhen, die einer klassenweiten Lösung zugänglich ist. Das Gericht dezertifizierte eine Klasse von 1,5 Millionen weiblichen Wal-Mart-Angestellten, die Geschlechterdiskriminierung geltend machten, und befand, dass ermessensbasierte Beschäftigungsentscheidungen in Tausenden von Geschäften keine ausreichenden gemeinsamen Fragen aufwarfen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Gebäude des US Supreme Court in der Abenddämmerung" loading="lazy" />
+<figcaption>In Wal-Mart Stores, Inc. v. Dukes (2011) verschärfte der US Supreme Court das Gemeinsamkeitserfordernis der Rule 23 und hob die Zulassung einer Klasse von 1,5 Millionen Beschäftigten auf.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Epic Systems Corp. v. Lewis, 584 U.S. 497 (2018):** Das Gericht entschied, dass Schiedsvereinbarungen, die individuelle Verfahren erfordern, nach dem Federal Arbitration Act durchsetzbar sind, auch wenn sie effektiv die Teilnahme an Sammelklagen verhindern. Diese Entscheidung hat die Verfügbarkeit von Sammelklagen im Beschäftigungs- und Verbraucherkontext erheblich reduziert.
 
 **TransUnion LLC v. Ramirez, 594 U.S. 413 (2021):** Nur Klassenmitglieder, die einen konkreten Schaden erlitten haben, haben Article III standing. Das Gericht reduzierte eine zertifizierte Klasse von 8.185 auf 1.853 Mitglieder und bekräftigte das Erfordernis einer individuellen Schadensanalyse selbst innerhalb zertifizierter Klassen.
@@ -111,6 +117,11 @@ Deutschland hat traditionell amerikanische Sammelklagen abgelehnt, da es sie als
 
 Das Kapitalanleger-Musterverfahrensgesetz (KapMuG), erlassen 2005, sieht ein Musterverfahren speziell für Kapitalmarktstreitigkeiten vor. Wenn mindestens zehn einzelne Kläger Ansprüche einreichen, die dieselben tatsächlichen oder rechtlichen Fragen aufwerfen, kann das Gericht ein Musterverfahren zur erstmaligen Bestimmung gemeinsamer Fragen auswählen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Deutsche_Telekom_Zentrale_Bonn.jpg/1280px-Deutsche_Telekom_Zentrale_Bonn.jpg" alt="Eingang der Zentrale der Deutschen Telekom in Bonn" loading="lazy" />
+<figcaption>Das KapMuG-Musterverfahren entstand für die Telekom-Anlegerklagen, in denen zwischen 2005 und 2024 rund 17.000 Klagen gebündelt wurden.<span class="credit">Kalligraf, <a href="https://commons.wikimedia.org/wiki/File:Deutsche_Telekom_Zentrale_Bonn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Verfahren:** Aus den Klägern wird ein Musterkläger ausgewählt. Die Entscheidung im Musterverfahren über gemeinsame Fragen bindet alle anhängigen Einzelfälle (Aussetzungsbeschlüsse). Nach der Entscheidung im Musterverfahren werden Einzelfälle zur Bestimmung individueller Fragen (Kausalität, Schaden) wieder aufgenommen.
 
 **Deutsche Telekom Musterverfahren (2005-2024):** Ungefähr 17.000 individuelle Anlegerklagen wurden im Rahmen des KapMuG konsolidiert. Nach fast zwei Jahrzehnten Rechtsstreits durch mehrere Gerichtsinstanzen veranschaulichte der Fall sowohl die Vorteile (effiziente Lösung gemeinsamer Fragen) als auch die Nachteile (extreme Dauer) des Musterverfahrensansatzes.
@@ -118,6 +129,11 @@ Das Kapitalanleger-Musterverfahrensgesetz (KapMuG), erlassen 2005, sieht ein Mus
 ### Musterfeststellungsklage
 
 **ZPO §§ 606-614:** Mit Wirkung vom 1. November 2018 ermöglicht die Musterfeststellungsklage qualifizierten Verbraucherorganisationen (qualifizierte Einrichtungen, die im UKlaG-Register aufgeführt sind), ein Feststellungsurteil über gemeinsame tatsächliche und rechtliche Fragen zu beantragen, die mindestens 50 Verbraucher betreffen, die sich in ein öffentlich zugängliches Klageregister eintragen, das vom Bundesamt für Justiz geführt wird.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Geb%C3%A4ude_Oberlandesgericht_Braunschweig.jpg/1280px-Geb%C3%A4ude_Oberlandesgericht_Braunschweig.jpg" alt="Gebäude des Oberlandesgerichts Braunschweig" loading="lazy" />
+<figcaption>Die erste Musterfeststellungsklage des vzbv gegen die Volkswagen AG aus dem Jahr 2018 wurde vor dem Oberlandesgericht Braunschweig verhandelt und 2020 durch einen Vergleich über rund 830 Mio. Euro beendet.<span class="credit">UB.Esser, <a href="https://commons.wikimedia.org/wiki/File:Geb%C3%A4ude_Oberlandesgericht_Braunschweig.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Wesentliche Merkmale:**
 - **Organisatorische Klagebefugnis:** Nur qualifizierte Verbraucherorganisationen können die Klage erheben; einzelne Verbraucher melden sich als betroffene Parteien an.
@@ -145,6 +161,11 @@ Deutschlands Loser-pays-Kostensystem (Kostentragungspflicht) und das Verbot von 
 ### EU-Richtlinie 2020/1828 über Verbandsklagen
 
 Verabschiedet am 25. November 2020, mit einer Umsetzungsfrist vom 25. Juni 2023 (anwendbar ab 25. Juni 2023), stellt die Richtlinie die umfassendste Bemühung der EU dar, einen Mindeststandard für kollektiven Rechtsschutz in allen Mitgliedstaaten zu etablieren.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Plenarsaal des Europäischen Parlaments in Straßburg" loading="lazy" />
+<figcaption>Europäisches Parlament und Rat verabschiedeten die Verbandsklagenrichtlinie am 25. November 2020; sie gilt seit dem 25. Juni 2023.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Anwendungsbereich (Artikel 2):** Die Richtlinie umfasst Verbandsklagen zum Schutz der Kollektivinteressen der Verbraucher in Bereichen einschließlich Verbraucherschutz, Datenschutz (DSGVO), Finanzdienstleistungen, Reisen und Tourismus, Energie, Telekommunikation, Umwelt, Gesundheit und Fluggastrechte. Der Anwendungsbereich wird durch Bezugnahme auf eine Liste von EU-Instrumenten in Anhang I definiert, die von der Kommission aktualisiert werden kann.
 

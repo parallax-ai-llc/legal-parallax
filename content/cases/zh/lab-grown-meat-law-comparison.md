@@ -4,7 +4,8 @@ name: "培养肉监管：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "食品安全法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Cultivated_hamburger%2C_2013.jpg/1280px-Cultivated_hamburger%2C_2013.jpg"
+imageCredit: "Mosa Meat, <a href=\"https://commons.wikimedia.org/wiki/File:Cultivated_hamburger,_2013.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cultured_meat"
 lastUpdated: "2026-03-16"
@@ -56,6 +57,11 @@ MFDS表示倾向于采用以科学为基础、以风险评估为驱动的审批�
 
 美国通过FDA和USDA-FSIS于2019年3月正式协议建立的独特双重监管框架来监管培养肉：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/UPSIDE_Foods_%E2%80%94_the_world%27s_first_FDA_Approval_of_Cultivated_Meat_%2852504910490%29.jpg" alt="UPSIDE Foods庆祝其培养肉首次通过FDA上市前咨询(2022年)" loading="lazy" />
+<figcaption>UPSIDE Foods庆祝其培养肉首次通过FDA上市前咨询(2022年)。<span class="credit">Steve Jurvetson from Los Altos, USA, <a href="https://commons.wikimedia.org/wiki/File:UPSIDE_Foods_%E2%80%94_the_world%27s_first_FDA_Approval_of_Cultivated_Meat_(52504910490).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 - **FDA管辖权（上游）：** FDA依据《联邦食品、药品和化妆品法》（21 U.S.C. § 301 et seq.）对食品安全的管辖权，监管细胞采集、细胞库、细胞生长和细胞分化。FDA进行上市前咨询，评估细胞系、培养基、支架材料和整体生产过程的安全性。FDA于2022年11月向Upside Foods、2023年3月向GOOD Meat发出"无异议"函，确认产品适合人类食用。
 - **USDA-FSIS管辖权（下游）：** 一旦细胞从生物反应器中收获，USDA-FSIS根据《联邦肉类检验法》（21 U.S.C. § 601 et seq.）和《家禽产品检验法》（21 U.S.C. § 451 et seq.）承担监管权。USDA-FSIS授予设施许可证、进行设施检查并批准产品标签。2023年6月，USDA-FSIS授予首批商业许可，允许Upside Foods和GOOD Meat销售培养鸡肉产品。
 
@@ -75,6 +81,11 @@ MFDS表示倾向于采用以科学为基础、以风险评估为驱动的审批�
 - **Upside Foods和GOOD Meat获批（2023年6月）：** 美国首批培养肉商业许可，初期销售限于高端餐厅。Upside Foods的培养鸡肉在旧金山的Bar Crenn供应；GOOD Meat的产品在华盛顿特区Jose Andres的China Chilcano餐厅供应。
 - **Turtle Island Foods v. Thompson (W.D. Mo. 2019)：** 植物性食品公司Tofurky对密苏里州肉类标签法的挑战。法院驳回了第一修正案论点，认定该州在防止消费者混淆方面具有合理基础。
 - **佛罗里达培养肉禁令诉讼（2024-2025年）：** Upside Foods和GOOD Meat提起诉讼，主张佛罗里达SB 1084违反了休眠商业条款，认为该禁令不当歧视了跨州贸易。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Good_Meat_Cultivated_Chicken_pasta_dish.jpg/1280px-Good_Meat_Cultivated_Chicken_pasta_dish.jpg" alt="以GOOD Meat培养鸡肉制作的菜肴,该产品于2020年在新加坡首获销售批准" loading="lazy" />
+<figcaption>以GOOD Meat培养鸡肉制作的菜肴,该产品于2020年在新加坡首获销售批准。<span class="credit">Jpatokal, <a href="https://commons.wikimedia.org/wiki/File:Good_Meat_Cultivated_Chicken_pasta_dish.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 德国
 
@@ -100,6 +111,11 @@ MFDS表示倾向于采用以科学为基础、以风险评估为驱动的审批�
 - **BfR培养肉风险沟通报告（2023年）：** 联邦风险评估研究所发布了一份全面的消费者沟通报告，发现62%的德国消费者不了解培养肉技术，接受度与教育水平和环境意识密切相关。
 - **Aleph Farms与BVL的预提交会议（2024年）：** 以色列培养肉公司Aleph Farms与BVL举行了预提交会议，为根据第2015/2283号法规提交新型食品申请做准备，这是德国培养肉领域最早的正式监管接触之一。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Mark_Post_with_Maastricht_Burger.jpg/1280px-Mark_Post_with_Maastricht_Burger.jpg" alt="马斯特里赫特大学的马克·波斯特与2013年在伦敦发布的首个培养牛肉汉堡" loading="lazy" />
+<figcaption>马斯特里赫特大学的马克·波斯特与2013年在伦敦发布的首个培养牛肉汉堡。<span class="credit">Mosa Meat, <a href="https://commons.wikimedia.org/wiki/File:Mark_Post_with_Maastricht_Burger.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院/欧盟框架
 
 ### 公约条款
@@ -113,6 +129,11 @@ MFDS表示倾向于采用以科学为基础、以风险评估为驱动的审批�
 ### 欧盟监管框架
 
 欧盟对培养肉的方法以预防原则（《欧盟运作条约》第191条第2款）和以下监管工具为定义：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Kultivierter_Fleischball_von_Mosa_Meat.jpg/1280px-Kultivierter_Fleischball_von_Mosa_Meat.jpg" alt="荷兰Mosa Meat公司的培养肉丸;在欧盟销售须获得新型食品授权" loading="lazy" />
+<figcaption>荷兰Mosa Meat公司的培养肉丸;在欧盟销售须获得新型食品授权。<span class="credit">Mosa Meat, <a href="https://commons.wikimedia.org/wiki/File:Kultivierter_Fleischball_von_Mosa_Meat.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **欧盟第2015/2283号法规（新型食品法规）：** 主要监管通道。第10条要求申请者提交证明新型食品安全性的档案，包括毒理学数据、组成分析和致敏性评估。EFSA评估档案并出具科学意见。欧盟委员会随后决定是否授权该产品，由成员国在植物、动物、食品和饲料常设委员会（SCoPAFF）中投票。
 - **欧盟第1829/2003号法规（转基因食品和饲料）：** 如在培养肉生产中使用转基因细胞系，则可能适用，触发转基因框架下的额外授权要求。

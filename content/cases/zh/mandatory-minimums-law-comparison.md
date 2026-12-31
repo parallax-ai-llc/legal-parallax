@@ -4,7 +4,8 @@ name: "强制最低刑：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑事诉讼法", "量刑法", "刑事司法改革"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mandatory_minimum_sentence"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 | 抢劫（第333条） | 3年以上有期徒刑 |
 | 对有人居住建筑物的纵火（第164条） | 3年以上有期徒刑 |
 | 绑架（第287条） | 1年以上有期徒刑 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="首尔的韩国大法院" loading="lazy" />
+<figcaption>首尔的韩国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 特别刑事法律
 
@@ -85,9 +91,19 @@ lastUpdated: "2026-03-11"
 | 100-1,000克海洛因 | 5年 | 40年 |
 | 此前有严重毒品重罪 | 适用最低刑的两倍 | 不适用 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/CocaineHydrochloridePowder.jpg/1280px-CocaineHydrochloridePowder.jpg" alt="粉末可卡因(盐酸可卡因)" loading="lazy" />
+<figcaption>粉末可卡因(盐酸可卡因)<span class="credit">An employee of the DEA, <a href="https://commons.wikimedia.org/wiki/File:CocaineHydrochloridePowder.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 快克与粉末可卡因的差异
 
 联邦强制最低刑中最受批评的方面是1986年《反毒品滥用法》和1988年《综合反毒品滥用法》确立的快克与粉末可卡因之间100:1的量刑差异。5克快克触发的五年强制最低刑与500克粉末可卡因相同。鉴于快克可卡因的使用与非裔美国人社区的关联度不成比例，该差异在联邦量刑中产生了严重的种族不平等。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Rocks_of_crack_cocaine.jpg/1280px-Rocks_of_crack_cocaine.jpg" alt="快克可卡因;与粉末可卡因100:1的比例造成了数十年的量刑差距" loading="lazy" />
+<figcaption>快克可卡因;与粉末可卡因100:1的比例造成了数十年的量刑差距<span class="credit">DEA, <a href="https://commons.wikimedia.org/wiki/File:Rocks_of_crack_cocaine.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **2010年《公平量刑法》：** 将差异从100:1降至18:1，将触发五年最低刑的快克数量门槛从5克提高到28克。
 
@@ -138,6 +154,11 @@ lastUpdated: "2026-03-11"
 - 与犯罪严重性和犯罪人罪责不成合理比例的刑罚违反《基本法》第1条第1款的人的尊严
 - 完全消除量刑司法自由裁量权的立法须受严格限制且仍须允许合比例的结果
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="卡尔斯鲁厄的联邦宪法法院" loading="lazy" />
+<figcaption>卡尔斯鲁厄的联邦宪法法院<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 德国对强制最低刑的抵制
 
 德国法学界和司法实践普遍对强制最低刑持反对态度。主流观点认为强制最低刑通过阻止个别化量刑而违反罪责原则，在非典型案件中导致不公正结果，并以与权力分立不一致的方式将量刑权力从司法机关转移给立法机关。
@@ -147,6 +168,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院第3条——严重不成比例的刑罚
 
 **Vinter and Others v. United Kingdom [GC], Applications Nos. 66069/09, 130/10, 3896/10, Judgment of July 9, 2013：** 大审判庭认定不具有审查可能性的终身监禁违反第3条。法院确立了第3条要求无期徒刑须有审查机制，允许考虑继续羁押是否在刑罚学理上正当，且此审查最迟应在判刑后25年内进行，此后定期审查。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲人权法院<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Harkins and Edwards v. United Kingdom, Application No. 9146/07, Judgment of January 17, 2012：** 法院认定强制刑罚本身与第3条并不矛盾，只要其与所犯罪行不存在严重不成比例。法院拒绝确立不成比例的精确门槛。
 

@@ -4,7 +4,8 @@ name: "戒严令：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["军事法", "宪法", "紧急权力"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Seoul-National.Assembly-01.jpg/960px-Seoul-National.Assembly-01.jpg"
+imageCredit: "frakorea, <a href=\"https://commons.wikimedia.org/wiki/File:Seoul-National.Assembly-01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Martial_law"
 lastUpdated: "2026-03-11"
@@ -51,6 +52,11 @@ lastUpdated: "2026-03-11"
 
 1980年5月17日全斗焕将军宣布全国非常戒严直接导致了1980年5月18日至27日的光州民主化运动（광주민주화운동）。部署到光州镇压民主示威的军事特种部队杀害了官方确认的163名平民（估计高达600多人）。光州屠杀成为韩国民主化运动的标志性事件。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/May_18th_Memorial_Monument.jpg" alt="光州的五一八民主化运动纪念塔" loading="lazy" />
+<figcaption>光州的五一八民主化运动纪念塔<span class="credit">Salamander724, <a href="https://commons.wikimedia.org/wiki/File:May_18th_Memorial_Monument.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 1996年，前总统全斗焕和卢泰愚根据《五·一八民主化运动特别法》（5·18민주화운동 등에 관한 특별법）因其在政变和屠杀中的角色被定罪。全斗焕被判处死刑（后减为无期徒刑），卢泰愚被判处22.5年监禁。
 
 ### 2024年12月戒严令宣布
@@ -79,6 +85,11 @@ lastUpdated: "2026-03-11"
 - 《宪法》"在战争与和平时期同样适用"并保护"所有阶层的人，在任何时间和任何情况下"
 - 军事法庭对文官法院正常运作地区的平民无管辖权
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Lambdin_P._Milligan_-_Men_arraigned_at_Indianapolis_for_treason_-_DPLA_-_e902b917c1e1fb2921a3c2bd597cebe8_%28cropped%29.jpg/960px-Lambdin_P._Milligan_-_Men_arraigned_at_Indianapolis_for_treason_-_DPLA_-_e902b917c1e1fb2921a3c2bd597cebe8_%28cropped%29.jpg" alt="Ex parte Milligan案(1866年)当事人、印第安纳州平民兰布丁·P·米利根" loading="lazy" />
+<figcaption>Ex parte Milligan案(1866年)当事人、印第安纳州平民兰布丁·P·米利根<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Lambdin_P._Milligan_-_Men_arraigned_at_Indianapolis_for_treason_-_DPLA_-_e902b917c1e1fb2921a3c2bd597cebe8_(cropped).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 戴维斯大法官代表多数意见宣布："在法院开放并正常和不受阻碍地行使其管辖权的地方，戒严永远不能存在。"
 
 ### 历史应用
@@ -98,6 +109,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国对紧急治理的处理从根本上受到魏玛共和国经验的影响，《魏玛宪法》第48条允许总统紧急权力，被纳粹政权工具化以建立独裁统治。《基本法》的起草者最初完全省略了紧急条款，宁愿面临治理空白的可能性也不愿承担授权紧急权力的风险。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="联邦议院所在地柏林国会大厦" loading="lazy" />
+<figcaption>联邦议院所在地柏林国会大厦<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 《紧急状态法》（Notstandsgesetze）于1968年6月28日颁布，修改《基本法》增加了第80a、87a、91和115a-115l条，经过激烈的议会和公众辩论。修正案建立了一个分级体系，刻意避免戒严概念：
 
@@ -131,6 +147,11 @@ lastUpdated: "2026-03-11"
 - 措施不得与国际法下的其他义务相抵触
 - 不得克减第2条（生命权，合法战争行为除外）、第3条（禁止酷刑）、第4条第1款（禁止奴役）和第7条（法无明文规定不为罪）
 - 国家必须将所采取的措施及原因通知欧洲委员会秘书长
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲人权法院<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 关键欧洲人权法院判例
 

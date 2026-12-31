@@ -4,7 +4,8 @@ name: "Legal Professional Privilege: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Legal Ethics"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg"
+imageCredit: "Wei-Te Wong, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legal_professional_privilege"
 lastUpdated: "2026-03-16"
@@ -58,6 +59,11 @@ The privilege does not protect communications made for the purpose of planning o
 
 The United States recognizes attorney-client privilege as the oldest and most established evidentiary privilege, supported by a substantial body of case law and scholarly commentary.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court, which extended privilege to in-house counsel communications in Upjohn Co. v. United States (1981)." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which extended privilege to in-house counsel communications in Upjohn Co. v. United States (1981).<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Federal Rule of Evidence 501:** "The common law -- as interpreted by United States courts in the light of reason and experience -- governs a claim of privilege unless any of the following provides otherwise: the United States Constitution; a federal statute; or rules prescribed by the Supreme Court." This provision commits federal privilege law to judicial development rather than codification, though many states have codified the privilege in their evidence codes.
 
 **Upjohn Co. v. United States, 449 U.S. 383 (1981):** The Supreme Court rejected the restrictive "control group" test for corporate attorney-client privilege, holding that the privilege extends to communications by any employee to corporate counsel, provided the communication was made at the direction of corporate superiors for the purpose of securing legal advice. The Court emphasized that the privilege serves the broader public interest in encouraging full and frank communication between attorneys and clients.
@@ -100,6 +106,11 @@ Germany's protection of attorney-client confidentiality is grounded in the attor
 
 **BVerfG, Decision of March 12, 2003 (1 BvR 330/96, "Kanzleidurchsuchung"):** The Federal Constitutional Court held that searches of law offices for evidence against the attorney's client constitute a serious interference with the free practice of the legal profession (Article 12 GG) and the right to legal assistance as a component of the Rechtsstaatsprinzip (Article 20 GG). Such searches require a specific and well-founded suspicion, must be proportionate, and must be conducted with special procedural safeguards.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="The Federal Constitutional Court of Germany (Bundesverfassungsgericht) in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Constitutional Court of Germany (Bundesverfassungsgericht) in Karlsruhe.<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BVerfG, Decision of February 13, 2007 (1 BvR 421/05):** Held that the monitoring of communications between an attorney and a detained client violates the right to a fair trial and the right to effective legal assistance. The Court emphasized that the confidentiality of attorney-client communications is not merely an individual right but a structural prerequisite of the rule of law.
 
 ### Syndikusrechtsanwalt (In-House Counsel)
@@ -120,6 +131,11 @@ The protections under Sections 97 and 160a do not apply where the attorney is pe
 
 **Michaud v. France (Application No. 12323/11, Judgment of December 6, 2012):** The ECtHR examined the compatibility of France's implementation of the EU Anti-Money Laundering Directives with the right to respect for private life under Article 8. The Court held that legal professional privilege is an essential element of the right to a fair trial under Article 6 and of the right to respect for correspondence under Article 8. The Court found no violation because the French system required suspicious transaction reports to be channeled through the president of the bar association, providing a "filter" that preserved the essence of the privilege.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Campbell v. United Kingdom (Application No. 13590/88, Judgment of March 25, 1992):** A landmark decision holding that the monitoring of correspondence between a prisoner and his solicitor violated Article 8. The Court established that confidential communication with a lawyer is protected under Article 8 and that interference requires a legal basis, a legitimate aim, and proportionality.
 
 **Kopp v. Switzerland (Application No. 23224/94, Judgment of March 25, 1998):** The Court found a violation of Article 8 where Swiss authorities intercepted telephone communications between a lawyer and clients without adequate legal safeguards distinguishing between communications in the lawyer's capacity as lawyer and other communications.
@@ -129,6 +145,11 @@ The protections under Sections 97 and 160a do not apply where the attorney is pe
 ### CJEU and EU Law
 
 **Akzo Nobel Chemicals Ltd v. Commission (Case C-550/07 P, Grand Chamber, September 14, 2010):** The CJEU held that legal professional privilege (LPP) in EU competition proceedings extends only to communications with independent external lawyers admitted to a bar of an EU member state. Communications with in-house counsel are not privileged, regardless of whether the in-house counsel is admitted to a bar. The Court reasoned that in-house counsel, by virtue of their employment relationship with the company, lack the independence necessary to be treated as privileged interlocutors.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="The Court of Justice of the European Union, which denied privilege to in-house lawyers in Akzo Nobel (2010)." loading="lazy" />
+<figcaption>The Court of Justice of the European Union, which denied privilege to in-house lawyers in Akzo Nobel (2010).<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 This decision created a significant divergence between EU law and the law of most member states and common-law jurisdictions, where in-house counsel privilege is recognized to varying degrees. The decision has been widely criticized by corporate counsel organizations, bar associations, and academics.
 

@@ -4,7 +4,8 @@ name: "신원 도용: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사법", "사이버범죄", "개인정보보호법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Extra_stukje_op_beveiligde_pinautomaat_tegen_skimmen.jpg/1280px-Extra_stukje_op_beveiligde_pinautomaat_tegen_skimmen.jpg"
+imageCredit: "Brbbl, <a href=\"https://commons.wikimedia.org/wiki/File:Extra_stukje_op_beveiligde_pinautomaat_tegen_skimmen.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Identity_theft"
 lastUpdated: "2026-03-11"
@@ -75,6 +76,11 @@ lastUpdated: "2026-03-11"
 
 이것은 주요 연방 신원 도용 법률로, 사기적 신분 증명 문서 및 도난된 개인정보의 생산, 양도, 보유, 사용을 범죄화한다. 이 법률은 "식별 수단"을 성명, 사회보장번호, 생년월일, 운전면허번호, 은행 계좌번호, 신용카드번호, 생체 데이터, 고유 전자 식별번호, 통신 접속 장치를 포함하도록 광범위하게 정의한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Social_Security_card_%2809-61%29.jpg/1280px-Social_Security_card_%2809-61%29.jpg" alt="미국 사회보장카드" loading="lazy" />
+<figcaption>사회보장카드. 사회보장번호(SSN)는 연방 신원도용 처벌법이 보호하는 &quot;신원확인 수단&quot;에 포함된다.<span class="credit">N Giovannucci, <a href="https://commons.wikimedia.org/wiki/File:Social_Security_card_(09-61).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 Section 1028에 따른 형벌은 상황에 따라 다르다:
 
 | 범죄 유형 | 최대 형벌 |
@@ -102,6 +108,11 @@ Section 1028에 따른 형벌은 상황에 따라 다르다:
 **공정정확신용거래법(FACTA, 2003):** FCRA에 신원 도용 조항을 추가하여, 금융기관이 신원 도용 방지 프로그램("Red Flags Rule")을 개발하도록 요구하고, 영수증에서 신용카드 번호를 절단하며, 신원 도용으로 인한 정보를 소비자 보고서에서 차단하는 절차를 규정하였다.
 
 **FTC 집행:** 연방거래위원회는 피해자가 사건을 신고하고 맞춤형 복구 계획을 받을 수 있는 IdentityTheft.gov 플랫폼을 운영한다. FTC는 또한 부적절한 데이터 보안 관행이 신원 도용에 기여한 기업에 대한 집행 조치를 취한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Federal_Trade_Commission_Building_3.jpg/1280px-Federal_Trade_Commission_Building_3.jpg" alt="워싱턴 D.C.의 미국 연방거래위원회(FTC) 건물" loading="lazy" />
+<figcaption>IdentityTheft.gov 피해 회복 계획을 운영하고 기업의 데이터 보안 의무 위반을 제재하는 미국 연방거래위원회(FTC).<span class="credit">Kurt Kaiser, <a href="https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_3.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 #### 주법
 
@@ -139,6 +150,11 @@ Section 1028에 따른 형벌은 상황에 따라 다르다:
 
 - **기본 범죄:** 5년 이하의 징역 또는 벌금.
 - **특히 중한 경우(제263조 제3항):** 6월 이상 10년 이하의 징역. 특히 중한 경우는 영업적으로 행하는 경우, 대규모 재산 손해를 야기하는 경우, 또는 신뢰적 지위를 남용하는 경우를 포함한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Skimmer_card_reader.jpg/330px-Skimmer_card_reader.jpg" alt="카드 스키머 장치" loading="lazy" />
+<figcaption>카드 스키머(재현품). 독일에서는 스키밍을 이용한 신원 도용을 데이터 탐지죄(형법 제202a조)와 컴퓨터 사기죄(제263a조)로 처벌한다.<span class="credit">Intruder1319, <a href="https://commons.wikimedia.org/wiki/File:Skimmer_card_reader.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **제263a조 -- 컴퓨터 사기(Computerbetrug):**
 
@@ -228,6 +244,11 @@ Section 1028에 따른 형벌은 상황에 따라 다르다:
 **S. and Marper v. United Kingdom(신청번호 30562/04 및 30566/04, 2008):** 대재판부는 범죄로 유죄 판결을 받지 않은 자의 지문, 세포 표본 및 DNA 프로필을 무기한 보유하는 것이 제8조를 위반한다고 판시하였다. 이 결정은 생체 식별자를 포함한 개인정보가 신원과 근본적으로 연결되어 있으며 오용으로부터 보호되어야 한다고 강조하였다.
 
 **CJEU -- Natsionalna agentsia za prihodite(사건 C-340/21, 2023):** CJEU는 데이터 침해 이후 개인정보의 잠재적 오용에 대한 우려가 실제 신원 도용이 없더라도 GDPR 제82조에 따른 비물질적 손해에 해당할 수 있다고 명확히 하였다. 그러나 단순한 침해만으로 부적절한 보안 조치의 반증불가 추정이 생기는 것은 아니다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Strasbourg-_European_Court_of_Human_Rights.jpg/1280px-Strasbourg-_European_Court_of_Human_Rights.jpg" alt="스트라스부르의 유럽인권재판소" loading="lazy" />
+<figcaption>K.U. v. Finland(2008)에서 국가가 온라인에서 타인의 신원을 도용한 자를 식별할 수 있어야 한다고 판단한 유럽인권재판소.<span class="credit">CherryX, <a href="https://commons.wikimedia.org/wiki/File:Strasbourg-_European_Court_of_Human_Rights.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

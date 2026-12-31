@@ -4,7 +4,8 @@ name: "Anti-Money Laundering Compliance: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Banking Law", "Criminal Law", "Financial Regulation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/United_States_Treasury_building_2023.jpg/1280px-United_States_Treasury_building_2023.jpg"
+imageCredit: "Wisneyykarin, <a href=\"https://commons.wikimedia.org/wiki/File:United_States_Treasury_building_2023.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Money_laundering"
 lastUpdated: "2026-03-11"
@@ -107,6 +108,11 @@ Major U.S. AML enforcement actions have imposed billions of dollars in penalties
 
 Germany's AML obligations are primarily codified in the Geldwäschegesetz (GwG), comprehensively revised in 2017 to transpose the Fourth EU Anti-Money Laundering Directive (Directive (EU) 2015/849) and amended in 2020 for the Fifth Directive (Directive (EU) 2018/843).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg/1280px-Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg" alt="The former Wirecard headquarters in Aschheim near Munich; the company’s 2020 collapse exposed gaps in German financial supervision." loading="lazy" />
+<figcaption>The former Wirecard headquarters in Aschheim near Munich; the company’s 2020 collapse exposed gaps in German financial supervision.<span class="credit">Leo Molatore, <a href="https://commons.wikimedia.org/wiki/File:Wirecard_headquarters%2C_Aschheim_(49556187461).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **GwG Key Provisions:**
 
 | Section | Requirement |
@@ -119,6 +125,11 @@ Germany's AML obligations are primarily codified in the Geldwäschegesetz (GwG),
 | § 56 | Administrative fines up to €5 million or 10% of annual turnover |
 
 **Criminal Liability -- § 261 StGB (Geldwäsche):** Money laundering is criminalized under Section 261 of the Strafgesetzbuch. The 2021 reform (effective March 2021) fundamentally expanded the offense by removing the requirement that predicate offenses be drawn from a closed catalogue; all criminal offenses now qualify as potential predicates (Allkriminalitätsansatz). Maximum penalty: 10 years imprisonment for aggravated cases (§ 261(4) StGB).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Bafin_Frankfurt.jpg/1280px-Bafin_Frankfurt.jpg" alt="BaFin, Germany’s Federal Financial Supervisory Authority, in Frankfurt am Main." loading="lazy" />
+<figcaption>BaFin, Germany’s Federal Financial Supervisory Authority, in Frankfurt am Main.<span class="credit">Asdrubal, <a href="https://commons.wikimedia.org/wiki/File:Bafin_Frankfurt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Transparency Register
 
@@ -152,6 +163,11 @@ The EU's transformative 2024 AML Package represents a paradigm shift from direct
 - Harmonized CDD rules with maximum 25 percent beneficial ownership threshold (Articles 16-29)
 - Comprehensive coverage of crypto-asset service providers (CASPs)
 - Third-country policy requirements
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission." loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Regulation (EU) 2024/1620 (AMLA):** Establishes the Anti-Money Laundering Authority headquartered in Frankfurt, Germany. AMLA will:
 - Directly supervise the highest-risk cross-border obliged entities (initially up to 40 selected entities)

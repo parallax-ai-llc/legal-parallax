@@ -4,7 +4,8 @@ name: "Traffic Violations: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Transportation Law", "Criminal Law", "Administrative Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/South_Korea_Speed_camera.jpg/1280px-South_Korea_Speed_camera.jpg"
+imageCredit: "*Youngjin, <a href=\"https://commons.wikimedia.org/wiki/File:South_Korea_Speed_camera.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Traffic_violation"
 lastUpdated: "2026-03-11"
@@ -74,6 +75,11 @@ Traffic violation penalties vary enormously across states. DUI first-offense pen
 
 All states have adopted implied consent laws, which provide that by operating a vehicle on public roads, a driver consents to chemical testing (breath, blood, or urine) for alcohol or drugs if lawfully arrested for DUI. However, the Supreme Court's decision in Birchfield v. North Dakota, 579 U.S. 438 (2016), held that while states may make it a crime to refuse a breath test incident to a lawful DUI arrest, they may not criminalize refusal of a blood test without a warrant, as blood draws constitute searches under the Fourth Amendment.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Alkotester_Dr%C3%A4ger_7310.jpg" alt="Breath alcohol tester" loading="lazy" />
+<figcaption>A breath alcohol tester. Under implied consent laws, drivers are deemed to have agreed to chemical testing.<span class="credit">Benutzer:Stahlkocher, <a href="https://commons.wikimedia.org/wiki/File:Alkotester_Dr%C3%A4ger_7310.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Key Federal Provisions
 
 | Provision | Effect |
@@ -92,6 +98,11 @@ Germany applies a comprehensive federal traffic law framework through the Straß
 ### Fahreignungsregister (Fitness to Drive Register)
 
 The Kraftfahrt-Bundesamt (KBA, Federal Motor Transport Authority) in Flensburg maintains the centralized Fahreignungsregister (formerly Verkehrszentralregister), commonly known as the "Flensburg Point System." The system assigns 1 to 3 points for traffic violations: 1 point for administrative offenses (Ordnungswidrigkeiten), 2 points for administrative offenses with driving ban or criminal offenses, and 3 points for criminal offenses with license revocation. At 4-5 points, a written warning is issued; at 6-7 points, mandatory participation in a driving aptitude seminar; at 8 or more points, license revocation (Entziehung der Fahrerlaubnis).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/KBA_Kraftfahrt-Bundesamt_in_Flensburg.jpg/1280px-KBA_Kraftfahrt-Bundesamt_in_Flensburg.jpg" alt="Kraftfahrt-Bundesamt, Flensburg" loading="lazy" />
+<figcaption>The Federal Motor Transport Authority in Flensburg, which keeps the driver fitness register and its penalty points.<span class="credit">Fleno.de, <a href="https://commons.wikimedia.org/wiki/File:KBA_Kraftfahrt-Bundesamt_in_Flensburg.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### DUI (Trunkenheit im Verkehr)
 

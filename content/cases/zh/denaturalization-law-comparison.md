@@ -4,7 +4,8 @@ name: "剥夺国籍：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["移民法", "宪法", "人权法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Meeting_Room_Faneuil_Hall_Naturalization_Ceremony_Oath.jpg/1280px-Meeting_Room_Faneuil_Hall_Naturalization_Ceremony_Oath.jpg"
+imageCredit: "EgorovaSvetlana, <a href=\"https://commons.wikimedia.org/wiki/File:Meeting_Room_Faneuil_Hall_Naturalization_Ceremony_Oath.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Denaturalization"
 lastUpdated: "2026-03-11"
@@ -61,6 +62,11 @@ lastUpdated: "2026-03-11"
 
 通过取得外国国籍逃避兵役的韩国男性公民在《兵役法》（병역법）下面临特定后果。该法第70条对在兵役义务期间放弃韩国国籍的前韩国国民施加限制，包括入境韩国限制以及政府就业和财产所有权限制。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Military_Manpower_Administration%2C_Huam-dong%2C_Yongsan-gu%2C_Seoul%2C_1993.jpg/1280px-Military_Manpower_Administration%2C_Huam-dong%2C_Yongsan-gu%2C_Seoul%2C_1993.jpg" alt="负责与国籍规定相关联的兵役义务的兵务厅（首尔，1993年）" loading="lazy" />
+<figcaption>负责与国籍规定相关联的兵役义务的兵务厅（首尔，1993年）<span class="credit">Daehannews, <a href="https://commons.wikimedia.org/wiki/File:Military_Manpower_Administration,_Huam-dong,_Yongsan-gu,_Seoul,_1993.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 法律框架
@@ -91,11 +97,21 @@ lastUpdated: "2026-03-11"
 
 **Fedorenko v. United States, 449 U.S. 490 (1981)：** 对隐瞒战时服务经历的前纳粹集中营看守进行剥夺国籍。法院认定，在签证申请过程中故意对重要事实进行虚假陈述构成剥夺国籍的理由。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="在Afroyim诉Rusk案（1967年）中裁定国会不得未经本人同意剥夺公民身份的美国联邦最高法院" loading="lazy" />
+<figcaption>在Afroyim诉Rusk案（1967年）中裁定国会不得未经本人同意剥夺公民身份的美国联邦最高法院<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 重要剥夺国籍项目
 
 **"Janus行动"（2016年至今）：** 国土安全部发现约315,000个案件中，先前驱逐令的指纹记录在用于入籍背景调查的数字数据库中缺失。截至2024年，已识别出超过1,000名入籍公民可能因未解决的先前身份或隐瞒的驱逐令而面临剥夺国籍。
 
 **纳粹战犯剥夺国籍：** 司法部特别调查办公室（现人权和特别起诉科）对约130名涉嫌纳粹迫害者提起剥夺国籍案件，在1979年至2020年间成功剥夺了100多人的国籍。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Trial_of_John_Demjanjuk_in_Jerusalem%2C_1986_Dan_Hadani_Archive.jpg/1280px-Trial_of_John_Demjanjuk_in_Jerusalem%2C_1986_Dan_Hadani_Archive.jpg" alt="1986年在耶路撒冷受审的约翰·德米扬鲁克。美国两度撤销这名前纳粹集中营看守的公民身份" loading="lazy" />
+<figcaption>1986年在耶路撒冷受审的约翰·德米扬鲁克。美国两度撤销这名前纳粹集中营看守的公民身份<span class="credit">Efi Sharir, <a href="https://commons.wikimedia.org/wiki/File:Trial_of_John_Demjanjuk_in_Jerusalem,_1986_Dan_Hadani_Archive.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 宪法限制
 
@@ -140,6 +156,11 @@ lastUpdated: "2026-03-11"
 
 **联邦宪法法院2023年11月14日裁定（2 BvL 7/19）：** 法院审查了StAG § 28（与恐怖主义相关的国籍丧失）的合宪性，认定其与《基本法》第16条第1款相符，因为该条款仅适用于双重国籍者，因而不会导致无国籍。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG" alt="位于卡尔斯鲁厄的德国联邦宪法法院" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院<span class="credit">Guido Radig at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院/欧盟
 
 ### 欧洲人权法院判例
@@ -152,6 +173,11 @@ lastUpdated: "2026-03-11"
 **Ramadan v. Malta (Application No. 76136/12, 2016年6月21日)：** 法院认定在撤销国籍导致申请人成为无国籍人的情况下违反了第8条。该判决确立了无国籍后果要求对剥夺国籍的比例性进行更严格的审查。
 
 **Ghoumid and Others v. France (Application Nos. 52273/16, 52285/16, 52290/16, 52294/16, and 52302/16, 2020年6月25日)：** 法院认定对五名因恐怖主义相关罪行被定罪者剥夺国籍未违反第8条，强调了在国家安全事务上的广泛裁量余地、犯罪行为的严重性以及申请人保留其原籍国国籍的事实。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院人权大厦" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院人权大厦<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧盟法院比例原则框架
 

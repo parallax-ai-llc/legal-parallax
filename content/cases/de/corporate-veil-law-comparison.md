@@ -4,7 +4,8 @@ name: "Durchgriff durch den Gesellschaftsschleier: Eine rechtsvergleichende Anal
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Gesellschaftsrecht", "Haftungsrecht", "Gläubigerschutz"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Piercing_the_corporate_veil"
 lastUpdated: "2026-03-11"
@@ -95,6 +96,11 @@ Das deutsche Recht wendet die Durchgriffshaftung weit restriktiver an als das am
 
 Deutsche Gerichte und Wissenschaftler erkennen nur enge, definierte Kategorien des Durchgriffs an:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Bundesgerichtshof in Karlsruhe" loading="lazy" />
+<figcaption>Der Bundesgerichtshof in Karlsruhe hat die engen Fallgruppen der Durchgriffshaftung entwickelt, darunter den existenzvernichtenden Eingriff in Bremer Vulkan (2001) und Trihotel (2007).<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Vermögensvermischung:** Wenn das persönliche Vermögen des Gesellschafters so gründlich mit dem Gesellschaftsvermögen vermischt ist, dass eine Trennung unmöglich ist, wird die eigenständige Identität der Gesellschaft missachtet. Der BGH hat entschieden, dass die Vermischung nicht vorsätzlich sein muss; eine unzureichende Buchführung, die eine Trennung unmöglich macht, genügt.
 
 **Existenzvernichtender Eingriff:** Vom BGH in der Trihotel-Entscheidung neu formuliert (BGH, 16. Juli 2007, II ZR 3/04), besagt diese Doktrin, dass ein Gesellschafter, der vorsätzlich Vermögenswerte aus einer Gesellschaft entzieht und damit deren Fähigkeit zur Befriedigung von Gläubigern zerstört, gemäß § 826 BGB (vorsätzliche sittenwidrige Schädigung) persönlich haftet. Die Trihotel-Entscheidung verschob die dogmatische Grundlage vom Durchgriff zur unmittelbaren Deliktshaftung und machte sie technisch zu einem Innenhaftungsanspruch der Gesellschaft gegen ihren Gesellschafter und nicht zu einem direkten Anspruch des Gläubigers.
@@ -123,6 +129,11 @@ Das einzigartige deutsche Konzernrecht bietet eine Alternative zum Durchgriff be
 
 Der EuGH hat im Wettbewerbsrecht eine robuste Doktrin der Mutterhaftung durch das Konzept der "wirtschaftlichen Einheit" entwickelt:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Gerichtshof der Europäischen Union in Luxemburg" loading="lazy" />
+<figcaption>Im Urteil Akzo Nobel v. Commission (2009) vermutete der Gerichtshof in Luxemburg, dass eine Muttergesellschaft bestimmenden Einfluss auf eine 100-prozentige Tochter ausübt.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Akzo Nobel NV/Kommission (C-97/08 P, Urteil der Großen Kammer vom 10. September 2009):** Der Gerichtshof etablierte eine widerlegbare Vermutung, dass eine Muttergesellschaft einen bestimmenden Einfluss auf eine 100%ige Tochtergesellschaft ausübt und damit gesamtschuldnerisch für die wettbewerbsrechtlichen Verstöße der Tochtergesellschaft haftet. Die Mutter kann diese Vermutung nur widerlegen, indem sie nachweist, dass die Tochtergesellschaft autonom auf dem Markt gehandelt hat.
 
 **Eni SpA/Kommission (C-508/11 P, 2013):** Der Gerichtshof bestätigte, dass die Vermutung auch dann gilt, wenn die Mutter eine Holdinggesellschaft ohne unmittelbare Beteiligung am Tagesgeschäft oder am wettbewerbswidrigen Verhalten der Tochtergesellschaft ist.
@@ -132,6 +143,11 @@ Der EuGH hat im Wettbewerbsrecht eine robuste Doktrin der Mutterhaftung durch da
 ### EGMR-Rechtsprechung
 
 Der EGMR hat den Gesellschaftsschleier im Zusammenhang mit dem Zugang zur Justiz und Eigentumsrechten behandelt:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>In Agrotexim v. Greece (1995) behandelte der Straßburger Gerichtshof den Schleier der juristischen Person als Hürde für Aktionäre, die sich als Opfer von Maßnahmen gegen die Gesellschaft sehen.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **CDI Holding Aktiengesellschaft u. a./Slowakei (Beschwerdenr. 37398/97, Urteil vom 18. Oktober 2001):** Der Gerichtshof erkannte an, dass bei der Frage, ob Aktionäre Ansprüche in Bezug auf Gesellschaftseigentum geltend machen können, der Gesellschaftsschleier normalerweise zu respektieren ist, jedoch in Ausnahmefällen missachtet werden kann, wenn die Gesellschaft lediglich ein Vehikel für die Rechte des Aktionärs ist.
 

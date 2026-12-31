@@ -4,7 +4,8 @@ name: "위치 추적: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["프라이버시법", "형사소송법", "기술법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8d/GPS_Satellite_NASA_art-iif.jpg"
+imageCredit: "NASA, <a href=\"https://commons.wikimedia.org/wiki/File:GPS_Satellite_NASA_art-iif.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Location_tracking"
 lastUpdated: "2026-03-11"
@@ -49,11 +50,21 @@ lastUpdated: "2026-03-11"
 
 **헌법재판소 2016헌마263 결정(2018년):** 재판소는 기지국 데이터를 통한 피의자의 실시간 위치 추적이 사생활의 비밀(제17조)과 이동의 자유에 대한 중대한 침해에 해당하여 영장에 상당하는 사법부 허가를 필요로 한다고 판시하였다. 이 결정은 법률적 체계를 넘어 절차적 보호를 강화하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="서울 재동의 헌법재판소 청사" loading="lazy" />
+<figcaption>서울 재동의 헌법재판소 청사.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **헌법재판소 2012헌마191 결정(2014년):** 재판소는 통신사업자에 의한 위치 데이터 보존 문제를 다루며, 충분한 정당화와 안전장치 없는 장기간 보존은 개인정보자기결정권을 침해할 수 있다고 판시하였다.
 
 ### GPS 전자발찌 감시
 
 한국의 전자장치 부착 등에 관한 법률은 성범죄로 유죄 판결을 받은 자 및 특정 강력범죄자에 대한 GPS 전자발찌 감시를 허가한다. 헌법재판소는 2012헌바258 결정(2016년)에서 전자감시의 합헌성을 인정하며, 이 제도가 재범 방지와 공공안전 보호라는 긴박한 이익에 기여하고 기간 및 조건에 대한 비례성 제약에 따른다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Ankle_monitor_for_electronic_tagging.jpg/1280px-Ankle_monitor_for_electronic_tagging.jpg" alt="범죄자 위치 감독에 쓰이는 전자발찌" loading="lazy" />
+<figcaption>범죄자 위치 감독에 쓰이는 전자발찌.<span class="credit">Whoisjohngalt, <a href="https://commons.wikimedia.org/wiki/File:Ankle_monitor_for_electronic_tagging.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 처벌
 
@@ -69,6 +80,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 **United States v. Jones, 565 U.S. 400 (2012):** 연방대법원은 만장일치로 피의자 차량에 GPS 추적 장치를 설치하여 28일간 사용한 행위가 수정헌법 제4조상의 "수색"에 해당한다고 판시하였다. Scalia 대법관의 다수의견은 물리적 침입 이론(정보 취득을 위해 정부가 사유재산을 물리적으로 점유)에 의존하였다. Alito 대법관의 보충의견(3인 합류)은 합리적 프라이버시 기대 심사를 적용하여 장기간 GPS 감시가 물리적 침입 없이도 프라이버시 기대를 침해한다고 주장하였다. Sotomayor 대법관의 보충의견은 디지털 시대에 제3자 이론의 재검토가 필요할 수 있다고 시사하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Mobile_phone_mast.jpg/1280px-Mobile_phone_mast.jpg" alt="이동통신 기지국. 카펜터 대 미국(2018) 판결은 과거 기지국 위치정보 취득에 영장을 요구한다" loading="lazy" />
+<figcaption>이동통신 기지국. 카펜터 대 미국(2018) 판결은 과거 기지국 위치정보 취득에 영장을 요구한다.<span class="credit">Diacius, <a href="https://commons.wikimedia.org/wiki/File:Mobile_phone_mast.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Carpenter v. United States, 585 U.S. 296 (2018):** 법원은 5 대 4로 정부가 무선 통신사로부터 127일간의 과거 CSLI를 취득한 행위가 상당한 이유에 기반한 영장을 필요로 하는 수정헌법 제4조상의 수색에 해당한다고 판시하였다. Roberts 대법원장의 다수의견은 개인이 "CSLI를 통해 포착된 자신의 물리적 이동 기록에 대한 적법한 프라이버시 기대를 유지한다"고 밝혔다. 이 결정은 몇 가지 예외를 두었다: (1) 실시간 CSLI는 다루지 않음; (2) "전통적" 감시 기법에는 적용되지 않음; (3) 국가안보 또는 외교 분야에는 미치지 않음; (4) 포괄적 위치 기록의 소급적 수집에만 적용.
 
@@ -104,6 +120,11 @@ lastUpdated: "2026-03-11"
 
 **BVerfGE 125, 260 (2010) -- 데이터 보존 결정:** 연방헌법재판소는 위치 데이터를 포함한 통신 데이터의 포괄적 보존에 관한 독일의 EU 데이터 보존 지침 이행을 무효화하며, 이것이 기본법 제10조(통신 비밀)와 기본법 제2조 제1항 및 제1조 제1항(정보자기결정권)을 침해한다고 판시하였다. 재판소는 데이터 보존이 그 자체로 위헌은 아니지만 데이터 보안, 접근 목적 제한, 사법부 허가, 투명성, 남용에 대한 실효적 제재를 포함한 엄격한 안전장치를 요구한다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="BKA법 결정(2016)에서 위치추적을 심사한 카를스루에의 연방헌법재판소" loading="lazy" />
+<figcaption>BKA법 결정(2016)에서 위치추적을 심사한 카를스루에의 연방헌법재판소.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **BVerfGE 141, 220 (2016) -- 연방범죄수사청법 결정:** 재판소는 연방범죄수사청(Bundeskriminalamt)의 위치 추적에 대해, GPS 감시 조치는 구체적인 법률적 근거에 기반하고, 사법부 허가에 따르며, 기간이 제한되고, 통지 요건에 따라야 한다고 판시하였다.
 
 ### GDPR 적용
@@ -124,6 +145,11 @@ lastUpdated: "2026-03-11"
 
 **Uzun v. Germany (사건번호 35623/05, 2010년 9월 2일):** 재판소는 독일 당국의 GPS 감시를 다루며 제8조 위반이 없다고 판시하였다. 재판소는 공공장소에서 피의자 차량 이동에 대한 GPS 감시가 제8조 제1항에 대한 간섭에 해당하나, "법률에 따라"(StPO의 일반 규정에 기반), 국가안보 및 범죄 예방이라는 정당한 목적을 추구하며, 수사 대상 범죄의 심각성과 적용된 비례성 안전장치를 고려할 때 "민주사회에서 필요한" 것으로 제8조 제2항에 의해 정당화된다고 판시하였다. 재판소는 GPS 추적을 보다 침해적인 감시 조치(도청)와 구별하면서도, 법적 근거와 비례성을 요구하며 낮은 수준의 보호를 부여하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Ben Faiza v. France (사건번호 31446/12, 2018년 2월 8일):** 재판소는 프랑스 당국이 해당 감시를 규율하는 구체적인 법적 체계 없이 통신사업자로부터 실시간 위치측정 데이터를 취득한 경우 제8조 위반을 인정하였다. 재판소는 당시 프랑스 법이 절차적 안전장치, 기간 제한 및 감독 메커니즘을 포함한 실시간 위치 감시에 대한 충분히 명확하고 상세한 법적 근거를 결여하고 있었기 때문에 해당 간섭이 "법률에 따른" 것이 아니라고 판시하였다.
 
 ### ePrivacy Directive 2002/58/EC
@@ -133,6 +159,11 @@ lastUpdated: "2026-03-11"
 ### 유럽사법재판소 데이터 보존 및 위치 데이터
 
 **La Quadrature du Net (2020):** 유럽사법재판소는 위치 데이터의 일반적이고 무차별적인 보존이 EU법과 양립할 수 없다고 판시하였다. 그러나 국가안보에 위협을 제기하는 인물 또는 범죄율이 높은 특정 지역에 대한 표적화된 위치 데이터 보존은 허용된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소.<span class="credit">Cédric Puisney from Brussels, Belgium, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **SpaceNet (병합 사건 C-793/19 및 C-794/19, 2022년 9월 20일):** 재판소는 TKG에 따른 독일의 데이터 보존 규정을 무효화하며, 기지국 위치 데이터의 제한된 보존(4주)조차도 기본권에 대한 중대한 간섭에 해당하며 일반적이고 무차별적인 방식으로 부과될 수 없다고 확인하였다.
 

@@ -4,7 +4,8 @@ name: "军事法与军纪：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "军事法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Trajan%27s_Column.jpg/1280px-Trajan%27s_Column.jpg"
+imageCredit: "Wknight94, <a href=\"https://commons.wikimedia.org/wiki/File:Trajan%27s_Column.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Military_justice"
 lastUpdated: "2026-03-16"
@@ -41,6 +42,11 @@ lastUpdated: "2026-03-16"
 
 赫梯附庸条约对从属统治者施加军事义务，要求他们应召提供军队并不得窝藏逃兵。哈图西利三世与拉美西斯二世之间的条约（约公元前1259年）是现存最早的国际协议之一，包含引渡逃犯（包括军事逃兵）的条款，证明了军事法的国际维度即使在青铜时代也已存在。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Ankara_Anatolian_Civilizations_Carchemish_orthostats_Long_Wall_Warriors_in_2011_03.jpg/1280px-Ankara_Anatolian_Civilizations_Carchemish_orthostats_Long_Wall_Warriors_in_2011_03.jpg" alt="卡尔凯美什出土的新赫梯石板上的武士（公元前900–700年），安卡拉安纳托利亚文明博物馆。" loading="lazy" />
+<figcaption>卡尔凯美什出土的新赫梯石板上的武士（公元前900–700年），安卡拉安纳托利亚文明博物馆。<span class="credit">Dosseman, <a href="https://commons.wikimedia.org/wiki/File:Ankara_Anatolian_Civilizations_Carchemish_orthostats_Long_Wall_Warriors_in_2011_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 罗马法
 
 ### 共和国时期的军纪
@@ -70,6 +76,11 @@ lastUpdated: "2026-03-16"
 《唐律疏议》（公元653年）在其卫禁律部分包含全面的军事条款。第63条规定了不响应军事征召的刑罚：未在规定时间内到达者杖一百，敌人已至边境仍未到达者绞刑。第64条涉及擅自撤退：与敌交战时未经命令而撤退的指挥官处死刑。唐代军防令对营地纪律、守卫职责、信号系统和指挥链提供了进一步细节。
 
 明代（1368-1644年）通过卫所驻军制度发展出独特的军事法律体系，世袭军户单独登记，不同于民户，由五军都督府管辖军法。明代军法对逃亡（叛逃敌方者处死；擅离者杖一百并发配边疆）、怯懦（临阵脱逃的指挥官处死）和不服从规定了严厉刑罚。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Bamboo_book_-_binding_-_UCR.jpg/1280px-Bamboo_book_-_binding_-_UCR.jpg" alt="竹简本《孙子兵法》。" loading="lazy" />
+<figcaption>竹简本《孙子兵法》。<span class="credit">vlasta2, bluefootedbooby on flickr.com, <a href="https://commons.wikimedia.org/wiki/File:Bamboo_book_-_binding_-_UCR.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 朝鲜和日本军事法
 

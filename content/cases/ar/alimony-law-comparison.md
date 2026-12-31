@@ -4,7 +4,8 @@ name: "النفقة بين الزوجين: تحليل قانوني مقارن ع
 date: "2026-03-11"
 nationality: "مقارن"
 occupation: ["قانون الأسرة", "القانون المدني", "القانون المالي"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg/1280px-NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg"
+imageCredit: "Островский Александр, Киев, <a href=\"https://commons.wikimedia.org/wiki/File:NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alimony"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 لا تملك كوريا الجنوبية نظام نفقة من النمط الغربي. تُعالج التبعات المالية للطلاق من خلال آليتين:
 
 **أموال التعزية (위자료، المادة 843 من القانون المدني):** يمكن أن يُؤمر الزوج المخطئ بدفع أموال تعزية للزوج البريء كتعويض عن المعاناة العاطفية. تتراوح المبالغ النموذجية بين 20 و100 مليون وون كوري.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="المحكمة العليا الكورية في حي سوتشو بسيول." loading="lazy" />
+<figcaption>المحكمة العليا الكورية في حي سوتشو بسيول.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **تقسيم الممتلكات (재산분할، المادة 839-2):** تؤدي وظيفتين:
 
@@ -65,6 +71,11 @@ lastUpdated: "2026-03-11"
 - زواج 20 سنة أو أقل: لا تتجاوز 80%
 - زواج يتجاوز 20 سنة: للمحكمة أن تأمر بنفقة غير محددة المدة
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="مبنى الكابيتول مقر الكونغرس الأمريكي في واشنطن العاصمة." loading="lazy" />
+<figcaption>مبنى الكابيتول مقر الكونغرس الأمريكي في واشنطن العاصمة.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### قانون التخفيضات الضريبية والتوظيف (2017)
 
 غيّر TCJA اقتصاديات النفقة جذرياً للطلاقات النهائية بعد 31 ديسمبر 2018:
@@ -79,6 +90,11 @@ lastUpdated: "2026-03-11"
 ### مبدأ المسؤولية الذاتية (Eigenverantwortung)
 
 **المادة 1569 BGB:** بعد الطلاق، يجب على كل زوج أن يعيل نفسه. فقط إذا لم يكن الزوج قادراً على ذلك يحق له المطالبة بنفقة من الزوج الآخر.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="محكمة العدل الاتحادية (BGH)، أعلى محكمة مدنية وجنائية في ألمانيا، في كارلسروه." loading="lazy" />
+<figcaption>محكمة العدل الاتحادية (BGH)، أعلى محكمة مدنية وجنائية في ألمانيا، في كارلسروه.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### أسباب النفقة المحددة
 
@@ -104,6 +120,11 @@ lastUpdated: "2026-03-11"
 - **القاعدة العامة:** قانون محل الإقامة المعتاد للدائن (المادة 3).
 - **الاستثناء:** قانون آخر محل إقامة مشترك إذا اعترض أحد الطرفين (المادة 5).
 - **اختيار القانون:** يمكن للطرفين الاتفاق على القانون المطبق (المادة 8).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="مبنى حقوق الإنسان التابع للمحكمة الأوروبية لحقوق الإنسان في ستراسبورغ." loading="lazy" />
+<figcaption>مبنى حقوق الإنسان التابع للمحكمة الأوروبية لحقوق الإنسان في ستراسبورغ.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## التحليل المقارن
 

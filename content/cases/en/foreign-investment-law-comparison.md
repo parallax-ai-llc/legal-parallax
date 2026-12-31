@@ -4,7 +4,8 @@ name: "Foreign Investment Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Corporate Law", "International Trade", "National Security"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/United_States_Treasury_building_2023.jpg/1280px-United_States_Treasury_building_2023.jpg"
+imageCredit: "Wisneyykarin, <a href=\"https://commons.wikimedia.org/wiki/File:United_States_Treasury_building_2023.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_direct_investment"
 lastUpdated: "2026-03-11"
@@ -45,6 +46,11 @@ The 2020 FIPA amendment strengthened national security review for foreign acquis
 ### Investment Incentives
 
 FIPA provides generous incentives for foreign investment designated as "foreign investment eligible for benefits" (외국인투자 지원):
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Songdo_International_Business_District_08.JPG/1280px-Songdo_International_Business_District_08.JPG" alt="Songdo International Business District in the Incheon Free Economic Zone, which offers incentives to foreign-invested companies" loading="lazy" />
+<figcaption>Songdo International Business District in the Incheon Free Economic Zone, which offers incentives to foreign-invested companies<span class="credit">Piotrus, <a href="https://commons.wikimedia.org/wiki/File:Songdo_International_Business_District_08.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | Incentive | Details |
 |-----------|---------|
@@ -112,6 +118,11 @@ The Foreign Trade and Payments Act (AWG) Section 55 empowers the Federal Ministr
 
 **Elmos Semiconductor (2022):** The BMWK prohibited the acquisition of Elmos Semiconductor's wafer fabrication division by Swedish-Chinese Silex Microsystems, marking the first formal prohibition under the tightened screening regime.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/KUKA_Industrial_Robots_IR.jpg/1280px-KUKA_Industrial_Robots_IR.jpg" alt="KUKA industrial robots; Midea's 2016 takeover of KUKA prompted Germany to tighten investment screening" loading="lazy" />
+<figcaption>KUKA industrial robots; Midea's 2016 takeover of KUKA prompted Germany to tighten investment screening<span class="credit">Mixabest, <a href="https://commons.wikimedia.org/wiki/File:KUKA_Industrial_Robots_IR.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### EU Coordination
 
 Germany actively participates in the FDI Screening Regulation cooperation mechanism, both submitting and receiving notifications about foreign investments in other member states. Germany's screening decisions are increasingly coordinated with the European Commission's opinions.
@@ -121,6 +132,11 @@ Germany actively participates in the FDI Screening Regulation cooperation mechan
 ### FDI Screening Regulation (2019/452)
 
 Regulation 2019/452, applicable since October 11, 2020, establishes a cooperation mechanism for FDI screening among member states and the Commission:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission" loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Cooperation Mechanism:** Member states must notify the Commission and other member states of foreign direct investments undergoing screening. Other member states may provide comments, and the Commission may issue non-binding opinions. The final screening decision remains with the member state where the investment takes place.
 

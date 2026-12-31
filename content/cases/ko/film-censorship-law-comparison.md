@@ -4,7 +4,8 @@ name: "영화 등급분류 및 검열: 관할권 간 비교"
 date: "2026-03-16"
 nationality: "국제"
 occupation: ["법적 분석", "비교법", "미디어법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Hollywood_Sign.jpg/1280px-Hollywood_Sign.jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:Hollywood_Sign.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Film_censorship"
 lastUpdated: "2026-03-16"
@@ -41,6 +42,11 @@ lastUpdated: "2026-03-16"
 
 헌법재판소는 한국의 영화 등급분류 체계를 형성하는 데 결정적인 역할을 하였다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="서울의 헌법재판소 청사" loading="lazy" />
+<figcaption>서울의 헌법재판소 청사<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - **헌법재판소 결정 93 Hun-Ka 13 (1996년 10월 4일):** 의무적 사전심사(사전검열) 체계를 위헌적 사전검열로서 위헌이라고 결정한 획기적 판결. 재판소는 헌법 제21조 제2항("언론·출판에 대한 허가나 검열은 인정되지 아니한다")이 정부 기관에 의한 사전 검열을 절대적으로 금지한다고 판시하였다. 재판소는 허용되지 않는 사전검열(표현 이전에 정부 승인이 필요한 경우)과 허용되는 등급분류(콘텐츠가 분류되나 금지되지 않는 경우)를 구별하였다. 이 결정은 공연윤리위원회를 영상물등급위원회로 대체하는 결과를 가져왔다.
 - **헌법재판소 결정 2006 Hun-Ka 20 (2008):** 영화가 전면 금지되는 것이 아니라 상영 제한의 대상에 불과하므로 제한상영가가 사전검열에 해당하지 않는다고 판단하여 그 합헌성을 확인하였다. 다만 재판소는 등급분류가 공정한 절차를 통해 운영되고 사법 심사의 대상이 되어야 한다고 강조하였다.
 - **헌법재판소 결정 2013 Hun-Ma 619 (2016):** 정부를 비판하는 다큐멘터리 영화에 대한 영상물등급위원회의 등급분류 거부에 대해 판결하여, 위원회가 제한상영가를 적용함에 있어 광범위한 재량권을 표현의 자유에 부합하는 방식으로 행사해야 한다고 결정하였다.
@@ -50,6 +56,11 @@ lastUpdated: "2026-03-16"
 - **"뫼비우스" 등급 논란 (2013):** 김기덕 감독의 영화가 노골적인 성적 내용으로 인해 영상물등급위원회로부터 최초 등급분류가 거부되었다. 서울행정법원이 이 결정을 뒤집었고, 영화는 최종적으로 제한상영가를 받았다. 이 사례는 예술적 표현과 등급분류 체계 사이의 긴장을 부각시켰다.
 - **"인터뷰" (2014):** 북한 지도자 김정은 암살 음모를 다룬 세스 로건/제임스 프랑코의 논란이 된 코미디에 대한 영상물등급위원회의 처리는 한국에서 영화 등급분류의 지정학적 차원에 대한 관심을 끌었다.
 - **"버닝" (2018) 및 국제 영화제 영화:** 한국 영화인들은 등급분류 체계가 높은 등급을 받는 예술 영화에 불리하게 작용하여, 국제적으로는 성공하면서도 국내 배급이 제한된다고 불만을 제기하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Busan_Cinema_Center.jpg/1280px-Busan_Cinema_Center.jpg" alt="부산국제영화제의 주무대인 영화의전당" loading="lazy" />
+<figcaption>부산국제영화제의 주무대인 영화의전당<span class="credit">399scout, <a href="https://commons.wikimedia.org/wiki/File:Busan_Cinema_Center.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 미국
 
@@ -87,6 +98,11 @@ NC-17 등급은 상당한 상업적 결과를 수반한다: 많은 극장 체인
 
 독일의 영화 등급분류 체계는 업계 자율규제와 법적 청소년 보호 의무를 결합한다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Schloss_Biebrich%2C_Wiesbaden%2C_150726%2C_ako.jpg/1280px-Schloss_Biebrich%2C_Wiesbaden%2C_150726%2C_ako.jpg" alt="1949년 FSK가 업무를 시작한 비스바덴의 비브리히 궁전" loading="lazy" />
+<figcaption>1949년 FSK가 업무를 시작한 비스바덴의 비브리히 궁전<span class="credit">Ansgar Koreng, <a href="https://commons.wikimedia.org/wiki/File:Schloss_Biebrich,_Wiesbaden,_150726,_ako.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 - **기본법(Grundgesetz) 제5조 제1항:** 표현의 자유, 언론의 자유, 예술 및 학문의 자유를 보장한다. 제5조 제1항 제3문은 "검열은 이루어지지 않는다"(Eine Zensur findet nicht statt)라고 규정한다. 연방헌법재판소는 이를 정부 당국에 의한 사전검열(Vorzensur)의 금지로 해석하나, 청소년 보호와 개인의 명예를 위한 사후 제한(제5조 제2항)은 허용하는 것으로 해석하였다.
 - **청소년보호법 (JuSchG, Jugendschutzgesetz):** 유해 미디어 콘텐츠로부터 미성년자를 보호하기 위한 법적 체계를 수립한다. 제11조는 해당 연령대에 적합하다고 최고 주 당국(oberste Landesbehoerde) 또는 국가가 인정한 기관에 의해 분류되지 않은 영화를 미성년자에게 상영하는 것을 금지한다. 제12조는 비디오 녹화물의 미성년자에 대한 배급을 동일한 방식으로 제한한다. 제14조는 연령 등급분류 범주를 설정한다: FSK 0 (연령 제한 없음), FSK 6, FSK 12, FSK 16, FSK 18. 제15조는 유해목록(Liste jugendgefaehrdender Medien)에 등재된 미디어의 미성년자에 대한 배급을 금지한다.
 - **FSK (영화산업자율규제기구, Freiwillige Selbstkontrolle der Filmwirtschaft):** 1949년 영화산업최고기구(SPIO, Spitzenorganisation der Filmwirtschaft)의 감독 하에 설립되었다. 자발성을 시사하는 명칭에도 불구하고, 청소년보호법 제11조가 미성년자 관람을 위한 연령 등급분류를 요구하기 때문에 FSK 등급분류는 실질적으로 의무적이다. FSK 결정은 업계 대표와 정부 임명 심사관(Staendige Vertreter der Obersten Landesjugendbehoerden)을 포함한 위원회에 의해 이루어진다. 등급분류 기준에는 폭력 및 그 묘사, 성적 내용, 약물 및 알코올 사용, 공포 유발 내용, 반사회적 행동이 포함된다.
@@ -107,6 +123,11 @@ BzKJ의 유해목록 등재 절차(Indizierung)는 독일 미디어 규제의 �
 - **"지옥의 묵시록" 유해목록 등재 논란 (1983-2003):** 프란시스 포드 코폴라 감독의 영화가 폭력성으로 인해 1983년 연방심사원(BPjM)에 의해 유해목록에 등재되었다. 2003년 재평가 이후 유해목록 등재가 해제되어, 등재 체계의 진화하는 기준과 변화하는 사회적 규범에 대한 대응성을 보여주었다.
 - **비디오 게임 유해목록 등재 사례:** 독일의 유해목록 등재 체계는 비디오 게임에 특히 적극적으로 활용되었으며, "둠"(Doom), "울펜슈타인 3D"(Wolfenstein 3D), "데드 라이징"(Dead Rising) 등이 유해목록에 등재되거나 압수되었다. 2021년 청소년보호법 개정은 상호작용적 맥락과 연령에 적합한 설계 기능을 고려하도록 요구하는 보다 세밀한 접근법을 도입하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="카를스루에의 독일 연방헌법재판소" loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU 체계
 
 ### 협약 조항
@@ -120,6 +141,11 @@ BzKJ의 유해목록 등재 절차(Indizierung)는 독일 미디어 규제의 �
 - **Vereinigung Bildender Kuenstler 대 오스트리아 (ECtHR, 2007, 사건번호 68354/01):** 공적 인물을 성적 자세로 풍자적으로 묘사한 Otto Muehl의 그림의 철거를 명한 오스트리아 법원에 대해 제10조 위반을 인정하였다. 법원은 예술적 풍자가 제10조에 의해 보호되는 표현의 한 형태이며 해당 명령이 비례적이지 않다고 판시하였다.
 - **Akdas 대 터키 (ECtHR, 2010, 사건번호 41056/04):** 기욤 아폴리네르의 소설 "젊은 돈 후안의 모험"의 출판사를 유죄로 판결한 터키 법원에 대해 제10조 위반을 인정하였다. 법원은 인정된 유럽 문학 작품을 배급한 출판사의 유죄 판결은 비례적이지 않다고 판시하였다.
 - **Mouvement raelien suisse 대 스위스 (ECtHR 대재판부, 2012, 사건번호 16354/06):** 영화 사건은 아니나, 대재판부는 콘텐츠 규제에서의 재량의 여지를 다루며, 국가가 도덕 보호에 관해 더 넓은 범위의 재량을 가지나 여전히 비례성을 입증해야 한다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 청사" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 청사<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### AVMSD (시청각미디어서비스지침)
 

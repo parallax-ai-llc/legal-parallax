@@ -4,7 +4,8 @@ name: "Miteigentum an Sachen: Rechtsvergleich zwischen den Rechtsordnungen"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Sachenrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg/1280px-Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg"
+imageCredit: "Triplec85, <a href=\"https://commons.wikimedia.org/wiki/File:Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Concurrent_estate"
 lastUpdated: "2026-03-16"
@@ -59,6 +60,11 @@ Artikel 268 garantiert jedem Miteigentümer das Recht, die Teilung jederzeit zu 
 ### Rechtsprechung des Obersten Gerichtshofs
 
 **Ausschließliche Nutzung durch einen Miteigentümer:** Der Oberste Gerichtshof hat entschieden, dass, wenn ein Miteigentümer die gesamte gemeinsame Sache über seinen Anteil hinaus ausschließlich nutzt, die anderen Miteigentümer eine Entschädigung in Höhe der Miete für den ihren Anteilen entsprechenden Teil verlangen können (Supreme Court Decision 2001Da17633). Dieses Recht besteht unabhängig davon, ob eine formelle Nutzungsvereinbarung besteht.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Gebäude des Obersten Gerichtshofs der Republik Korea in Seoul" loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas hat entschieden, dass ein Miteigentümer, der die gemeinsame Sache über seinen Anteil hinaus allein nutzt, den anderen eine mietähnliche Vergütung schuldet.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Vorkaufsrecht und Drittverkäufe:** Anders als einige zivilrechtliche Systeme gewährt das koreanische Recht Miteigentümern kein gesetzliches Vorkaufsrecht (우선매수권), wenn ein anderer Miteigentümer seinen Anteil an einen Dritten verkauft. Bei landwirtschaftlichen Grundstücken kann jedoch das Farmland Act gesonderte Übertragungsbeschränkungen auferlegen.
 
@@ -137,6 +143,11 @@ Das Gesamthandskonzept ist dem deutschen Recht eigentümlich und hat keine direk
 ### EMRK-Verhältnismäßigkeitsanalyse
 
 Der Europäische Gerichtshof für Menschenrechte hat sich mit Miteigentumsstreitigkeiten unter Artikel 1 des Zusatzprotokolls Nr. 1 befasst und anerkannt, dass Miteigentumsinteressen "Eigentum" darstellen, das Anspruch auf Konventionsschutz hat.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Der Europäische Gerichtshof für Menschenrechte behandelt Miteigentumsanteile als Eigentum im Sinne von Artikel 1 des Zusatzprotokolls Nr. 1 und prüft Zwangsteilung und -verkauf auf Verhältnismäßigkeit.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Zwangsteilung und Verkauf:** Der Gerichtshof hat geprüft, ob die Zwangsteilung oder der Verkauf von gemeinsamem Eigentum einen gerechtfertigten Eingriff in die Eigentumsrechte des Miteigentümers darstellt. In *Brosset-Triboulet und andere gegen Frankreich* (Beschwerde Nr. 34078/02, 2010) prüfte die Große Kammer die Verhältnismäßigkeit von Abrissanordnungen, die Eigentum betrafen, das auf öffentlichem Küstenland errichtet wurde, und behandelte das Gleichgewicht zwischen individuellen Eigentumserwartungen und öffentlichem Interesse am Küstenschutz. Der Gerichtshof hat anerkannt, dass Staaten einen weiten Ermessensspielraum bei der Festlegung von Verwaltungsregeln für Miteigentum genießen, sofern angemessene Verfahrensgarantien die Interessen der Minderheitsmiteigentümer schützen.
 

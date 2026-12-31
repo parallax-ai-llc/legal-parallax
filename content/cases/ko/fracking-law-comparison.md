@@ -4,7 +4,8 @@ name: "수압파쇄: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["에너지법", "환경법", "천연자원"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Marcellus_Shale_Gas_Drilling_Tower_1.jpg/1280px-Marcellus_Shale_Gas_Drilling_Tower_1.jpg"
+imageCredit: "Ruhrfisch, <a href=\"https://commons.wikimedia.org/wiki/File:Marcellus_Shale_Gas_Drilling_Tower_1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hydraulic_fracturing"
 lastUpdated: "2026-03-11"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-11"
 ### 포항 지진과 유발지진
 
 수압파쇄와 직접적으로 관련되지는 않으나, 2017년 포항 지진(규모 5.4) -- 한국 관측 역사상 두 번째로 강한 지진 -- 은 프래킹과 유사한 고압 유체 주입 기술을 사용한 향상된 지열 시스템(EGS) 프로젝트로 인해 발생하였다. 정부 조사는 2019년 인과관계를 확인하여 포항 EGS 프로젝트의 중단과 지하 유체 주입과 관련된 유발지진 위험에 대한 공공의 인식 제고로 이어졌다. 이 사건은 고압 지하 유체 주입을 수반하는 모든 기술에 대한 상당한 공공의 회의론을 야기하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Pohang_Heunghae_building-4.jpg/1280px-Pohang_Heunghae_building-4.jpg" alt="정부 조사단이 인근 지열발전소와 관련 있다고 결론 내린 2017년 지진으로 피해를 입은 포항 흥해읍의 건물" loading="lazy" />
+<figcaption>정부 조사단이 인근 지열발전소와 관련 있다고 결론 내린 2017년 지진으로 피해를 입은 포항 흥해읍의 건물<span class="credit">Sim1992, <a href="https://commons.wikimedia.org/wiki/File:Pohang_Heunghae_building-4.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 유발지진에 대한 법적 책임
 
@@ -119,6 +125,11 @@ lastUpdated: "2026-03-11"
 
 2014년 1월, 유럽위원회는 대량 수압파쇄를 이용한 탄화수소(셰일가스 등) 탐사 및 생산에 대한 최소 원칙에 관한 비구속적 권고를 발표하였다. 주요 원칙은 다음과 같다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="유럽연합 집행위원회 본부인 브뤼셀 베를레몽 빌딩" loading="lazy" />
+<figcaption>유럽연합 집행위원회 본부인 브뤼셀 베를레몽 빌딩<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 - 탐사 또는 생산 면허 부여 전 전략적 환경평가
 - 각 프로젝트에 대한 환경영향평가
 - 운영 시작 전 지하수, 대기질, 지진, 생물다양성에 대한 기준 모니터링
@@ -147,6 +158,11 @@ lastUpdated: "2026-03-11"
 ### ECHR 환경권과 프래킹
 
 ECHR은 수압파쇄를 직접 다룬 사건을 결정하지 않았으나, 환경권 판례법이 적용 가능한 체계를 제공한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 청사" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 청사<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Tatar v. Romania (Application No. 67021/01, 2009):** 재판소는 루마니아 당국이 신청인 주거지 인근에서 시안화나트륨을 사용하는 금광 운영의 환경 위험을 적절히 평가하고 완화하지 못하여 제8조 위반을 인정하였다. 재판소는 당국이 잠재적으로 위험한 활동을 허가하기 전에 환경 위험을 평가하고 관련 환경 정보에 대한 공중의 접근을 보장할 의무가 있다고 판시하였다.
 

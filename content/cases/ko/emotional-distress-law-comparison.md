@@ -4,7 +4,8 @@ name: "정신적 고통: 관할권별 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["불법행위법", "정신건강법", "민사구제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Kjetil Ree, <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Intentional_infliction_of_emotional_distress"
 lastUpdated: "2026-03-11"
@@ -66,6 +67,11 @@ Restatement (Second) of Torts Section 46은 IIED의 요건을 확립한다: (1) 
 
 **Hustler Magazine, Inc. v. Falwell, 485 U.S. 46 (1988):** 연방대법원은 만장일치로, 공인은 합리적으로 실제 사실을 진술하는 것으로 해석될 수 없는 패러디를 근거로 IIED에 대한 배상을 받을 수 없다고 판시하였다. 이 판결은 수정헌법 제1조가 공인 IIED 원고에게 해당 출판물이 "현실적 악의"(허위임을 알았거나 진실에 대해 무모하게 무시한 것)로 작성된 허위 사실 진술을 포함하고 있음을 증명할 것을 요구한다고 확립하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Jerry_Falwell_portrait.jpg/1280px-Jerry_Falwell_portrait.jpg" alt="허슬러 매거진 대 폴웰 사건(1988)의 원고 제리 폴웰 목사." loading="lazy" />
+<figcaption>허슬러 매거진 대 폴웰 사건(1988)의 원고 제리 폴웰 목사.<span class="credit">Liberty University, <a href="https://commons.wikimedia.org/wiki/File:Jerry_Falwell_portrait.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Snyder v. Phelps, 562 U.S. 443 (2011):** 법원은 웨스트보로 침례교회의 군인 장례식 인근 시위가 수정헌법 제1조에 의해 보호되는 표현이므로, 전사 군인의 아버지가 제기한 IIED 청구가 배제된다고 판시하였다. 이 판결은 공적 관심사에 관한 표현이 정신적 고통 청구에 대해 특별한 보호를 받는다는 점을 재확인하였다.
 
 ### 과실에 의한 정신적 고통 가해 (NIED)
@@ -94,11 +100,21 @@ Restatement (Second) of Torts Section 46은 IIED의 요건을 확립한다: (1) 
 
 제253조 제2항은 신체, 건강, 자유 또는 성적 자기결정권에 대한 침해의 경우 비물질적 손해에 대해 합리적인 금전 배상(eine billige Entschädigung in Geld)을 청구할 수 있다고 규정한다. 특히 이 목록에는 일반적인 "정신적 고통" 유형이 포함되어 있지 않으며 -- 정신적 고통이 인정된 건강 침해(Gesundheitsverletzung)로 나타나거나 다른 열거된 유형에 해당하는 경우에만 구제가 가능하다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b4/B%C3%BCrgerliches_Gesetzbuch_%282014%29.jpg" alt="현행 독일 민법전(BGB)." loading="lazy" />
+<figcaption>현행 독일 민법전(BGB).<span class="credit">Deutscher Taschenbuch Verlag, <a href="https://commons.wikimedia.org/wiki/File:B%C3%BCrgerliches_Gesetzbuch_(2014).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 연방대법원(Bundesgerichtshof)은 유사한 사건을 참고하여 고통보상금 액수를 결정하며, 부상의 심각성과 지속 기간, 고통의 정도, 삶의 질에 대한 영향, 피고의 과실 정도를 고려한다. 발행된 고통보상금표(Schmerzensgeldtabellen)는 일반적인 배상 금액에 대한 지침을 제공한다.
 
 ### 충격 손해(Schockschaden)
 
 Schockschaden 이론은 가까운 친족의 사망 또는 중상을 알게 되거나 목격함으로써 겪은 정신적 피해에 대한 방관자 구제를 허용한다. 연방대법원은 다음을 요구한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="연방대법원(BGH)이 자리한 카를스루에의 대공세자궁." loading="lazy" />
+<figcaption>연방대법원(BGH)이 자리한 카를스루에의 대공세자궁.<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **밀접한 관계:** 청구인은 직접 피해자와 밀접한 인적 관계(nahestehende Person)가 있어야 한다 -- 일반적으로 가족 구성원이며, 연방대법원은 이를 생활 동반자에게까지 확대하였다.
 
@@ -120,6 +136,11 @@ Schockschaden 이론은 가까운 친족의 사망 또는 중상을 알게 되�
 
 유럽인권재판소(ECHR)는 협약 위반으로 인한 심리적 고통에 대해 제41조에 따라 비재산적 손해배상을 인정한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권 빌딩." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권 빌딩.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Selmouni v. France (사건번호 25803/94, 대재판부 1999년 7월 28일 판결):** 법원은 제3조를 위반한 경찰 고문으로 인한 심각한 심리적 피해에 대해 FRF 500,000의 비재산적 손해배상을 인정하였으며, 고문의 정서적·심리적 영향이 신체적 부상과 독립적으로 상당한 금전 배상을 정당화한다고 인정하였다.
 
 **Varnava and Others v. Turkey (사건번호 16064/90, 대재판부 2009년 9월 18일 판결):** 법원은 실종자 가족에게 비재산적 손해배상을 인정하였으며, 친족이 겪는 장기간의 고뇌와 불확실성을 별개의 정신적 피해 형태로 인정하였다.
@@ -137,6 +158,11 @@ EU 차별금지 지침은 차별에 대해 "효과적이고 비례적이며 억�
 ### GDPR 비물질적 손해배상
 
 GDPR 제82조 제1항은 명시적으로 "비물질적 손해"를 포함하며, 이는 개인정보 침해로 인한 정신적 고통을 포함하는 것으로 해석되어 왔다. EU사법재판소는 Osterreichische Post (C-300/21, 2023) 사건에서 비물질적 GDPR 손해배상에 대한 최소 심각성 기준이 없다고 확인하여, 데이터 유출로 인한 불안, 고통, 걱정에 대한 청구의 길을 열었다. 독일 법원은 GDPR 관련 정신적 고통에 대해 일반적으로 EUR 100에서 EUR 5,000 사이를 인정하며 신중한 태도를 유지해 왔다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소." loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

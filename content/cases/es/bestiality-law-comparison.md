@@ -4,7 +4,8 @@ name: "Leyes sobre Bestialismo: Un Análisis Jurídico Comparado"
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Derecho Penal", "Derecho de Bienestar Animal", "Delitos Sexuales"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bundestag_Plenarsaal_24.06.2023_1.jpg/1280px-Bundestag_Plenarsaal_24.06.2023_1.jpg"
+imageCredit: "Chaddy, <a href=\"https://commons.wikimedia.org/wiki/File:Bundestag_Plenarsaal_24.06.2023_1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legality_of_bestiality_by_country"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ El enfoque de Corea del Sur respecto al bestialismo ha evolucionado de la no reg
 La Ley experimentó importantes enmiendas en 2017, 2020 y 2024:
 
 **Article 8 -- Prohibición de Crueldad Animal (동물학대의 금지):** Prohíbe actos de crueldad contra los animales, incluyendo actos que causen dolor o sufrimiento innecesario. La enmienda de 2024 añadió explícitamente el abuso sexual de animales a la lista enumerada de actos crueles prohibidos.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="Edificio de la Asamblea Nacional en Yeouido, Seúl" loading="lazy" />
+<figcaption>El edificio de la Asamblea Nacional en Yeouido (Seúl), donde se aprueban y reforman las leyes de Corea.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Disposiciones Clave de la Enmienda de 2024:**
 - Abuso sexual de animales (동물 성학대) definido explícitamente como una forma de crueldad animal
@@ -114,6 +120,11 @@ Si bien ningún tribunal ha encontrado un derecho constitucional a practicar el 
 
 **Lawrence v. Texas, 539 U.S. 558 (2003):** La Corte Suprema limitó expresamente su fallo a las relaciones consensuales entre adultos. Los animales no pueden consentir, lo que elimina el análisis de privacidad de la consideración.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Edificio de la Corte Suprema de Estados Unidos en Washington D. C." loading="lazy" />
+<figcaption>La Corte Suprema de Estados Unidos en Washington D. C., cuyas sentencias fijan los límites constitucionales aquí analizados.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Cuestiones de la Primera Enmienda:** La Corte Suprema en United States v. Stevens, 559 U.S. 460 (2010), anuló la ley federal original de videos de aplastamiento de animales por ser excesivamente amplia. El Congreso respondió promulgando una ley más limitada en 2010.
 
 ## Alemania
@@ -155,6 +166,11 @@ Antes de la recriminalización, Alemania albergaba grupos organizados de defensa
 El TEDH no ha abordado directamente el bestialismo. Sin embargo, varios principios de la jurisprudencia existente son relevantes:
 
 **Article 8 -- Vida Privada:** Si bien el Article 8 protege la conducta sexual privada entre adultos que consienten, los animales no pueden consentir. El análisis del Tribunal en casos como Dudgeon v. United Kingdom (1981) y Lustig-Prean and Beckett v. United Kingdom (1999) respecto a la despenalización de la conducta homosexual no se extiende a actos que involucran animales.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Sede del Tribunal Europeo de Derechos Humanos en Estrasburgo" loading="lazy" />
+<figcaption>El Edificio de los Derechos Humanos en Estrasburgo, sede del Tribunal Europeo de Derechos Humanos.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Margen de Apreciación:** Dada la falta de consenso europeo sobre el alcance preciso de las prohibiciones del bestialismo (la mayoría pero no todos los estados miembros lo criminalizan), los estados gozan de un margen de apreciación para determinar el marco jurídico apropiado.
 

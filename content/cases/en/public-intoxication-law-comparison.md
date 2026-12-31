@@ -4,7 +4,8 @@ name: "Public Intoxication: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Public Health Law", "Alcohol Regulation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/O%27zapft_is%21_M%C3%BCnchens_5_Jahreszeit_hat_begonnen_-_O%27zapft_is%21_Munich_5_season%2C_the_Oktoberfest_has_begun_%289855483374%29.jpg/1280px-O%27zapft_is%21_M%C3%BCnchens_5_Jahreszeit_hat_begonnen_-_O%27zapft_is%21_Munich_5_season%2C_the_Oktoberfest_has_begun_%289855483374%29.jpg"
+imageCredit: "Heribert Pohl, <a href=\"https://commons.wikimedia.org/wiki/File:O%27zapft_is!_M%C3%BCnchens_5_Jahreszeit_hat_begonnen_-_O%27zapft_is!_Munich_5_season,_the_Oktoberfest_has_begun_(9855483374).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Public_intoxication"
 lastUpdated: "2026-03-11"
@@ -72,6 +73,11 @@ Public intoxication laws in the United States vary dramatically by jurisdiction:
 
 **Robinson v. California, 370 U.S. 660 (1962):** The Supreme Court held that a California statute making it a criminal offense to "be addicted to the use of narcotics" violated the Eighth Amendment's prohibition on cruel and unusual punishment. The Court ruled that criminalizing a status or condition, rather than an act, constitutes cruel and unusual punishment.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court, which upheld punishing public drunkenness in Powell v. Texas (1968)." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which upheld punishing public drunkenness in Powell v. Texas (1968).<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Powell v. Texas, 392 U.S. 514 (1968):** The Court declined to extend Robinson to public intoxication. In a 5-4 decision, the plurality (Justice Marshall) held that the defendant was not being punished for the "status" of being an alcoholic but for the "act" of appearing in public while intoxicated. However, Justice White's concurrence, which provided the fifth vote, narrowly limited the holding and left open the possibility that prosecuting a homeless alcoholic who had no choice but to be in public might violate the Eighth Amendment.
 
 ### Uniform Alcoholism and Intoxication Treatment Act (1971)
@@ -133,6 +139,11 @@ Germany's most distinctive provision on intoxication and criminal law is Section
 
 German courts apply the doctrine of actio libera in causa (act free in its cause) to hold defendants fully responsible when they intentionally become intoxicated in order to commit a crime or while foreseeing the commission of a crime:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe.<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **BGH, Judgment of September 22, 2004 (5 StR 296/04):** The Court reaffirmed the actio libera in causa doctrine, holding that a defendant who consumed alcohol with the knowledge that they become violent when intoxicated could be held fully responsible for subsequent violent acts.
 
 ### Public Order Provisions
@@ -147,6 +158,11 @@ Public intoxication-related disturbances are addressed through:
 ### European Court of Human Rights
 
 **Article 5(1)(e) -- Detention of "Alcoholics":** The ECHR permits the lawful detention of "alcoholics" as one of the specified grounds for deprivation of liberty. However, the Court has imposed significant safeguards:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Witold Litwa v. Poland (Application No. 26629/95, Judgment of March 21, 2000):** The Court established that "alcoholics" in Article 5(1)(e) is not limited to persons in a clinical state of alcoholism but extends to persons whose behavior under the influence of alcohol poses a threat to public order or to themselves. However, the detention must be proportionate and take place in an appropriate facility -- detention in a "sobering-up centre" rather than a police cell is preferred.
 

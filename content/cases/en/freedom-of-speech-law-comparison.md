@@ -4,7 +4,8 @@ name: "Freedom of Speech: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Human Rights", "Freedom of Expression"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_speech"
 lastUpdated: "2026-03-11"
@@ -42,6 +43,11 @@ The most controversial restriction on free speech in South Korea is the National
 ### Criminal Defamation
 
 South Korea maintains a robust criminal defamation regime. Article 307 of the Criminal Act (형법 제307조) criminalizes defamation through public allegation of facts, imposing up to two years' imprisonment or a fine of up to five million KRW. Notably, Article 307(1) criminalizes defamation even when the alleged facts are true, making South Korea one of the few democracies where truth is not an absolute defense to defamation. Article 309 imposes enhanced penalties for defamation through publications, with up to seven years' imprisonment.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="The Constitutional Court of Korea in Seoul" loading="lazy" />
+<figcaption>The Constitutional Court of Korea in Seoul<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 The Act on Promotion of Information and Communications Network Utilization and Information Protection (정보통신망 이용촉진 및 정보보호 등에 관한 법률), commonly known as the Information and Communications Network Act, previously contained Article 70, which imposed enhanced criminal penalties for online defamation. The Constitutional Court upheld its constitutionality in 2016 (2013헌바105) but emphasized the need for strict interpretation.
 
@@ -92,11 +98,21 @@ The Federal Constitutional Court (Bundesverfassungsgericht, BVerfG) has interpre
 
 The Netzwerkdurchsetzungsgesetz (NetzDG), enacted in October 2017, requires social media platforms with more than two million registered users in Germany to remove "manifestly unlawful" content within 24 hours of receiving a complaint and other unlawful content within seven days. Non-compliance can result in fines of up to 50 million euros. The NetzDG has been partially superseded by the EU Digital Services Act (Regulation 2022/2065), which entered into force in February 2024.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="The Reichstag building in Berlin, seat of the Bundestag" loading="lazy" />
+<figcaption>The Reichstag building in Berlin, seat of the Bundestag<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### Article 10 ECHR
 
 Article 10 of the European Convention on Human Rights provides: "(1) Everyone has the right to freedom of expression. This right shall include freedom to hold opinions and to receive and impart information and ideas without interference by public authority and regardless of frontiers... (2) The exercise of these freedoms, since it carries with it duties and responsibilities, may be subject to such formalities, conditions, restrictions or penalties as are prescribed by law and are necessary in a democratic society, in the interests of national security, territorial integrity or public safety, for the prevention of disorder or crime, for the protection of health or morals, for the protection of the reputation or rights of others, for preventing the disclosure of information received in confidence, or for maintaining the authority and impartiality of the judiciary."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Key ECHR Jurisprudence
 
@@ -111,6 +127,11 @@ Article 10 of the European Convention on Human Rights provides: "(1) Everyone ha
 ### EU Charter and Digital Services Act
 
 Article 11 of the EU Charter of Fundamental Rights mirrors Article 10 ECHR. The Digital Services Act (DSA, Regulation 2022/2065), which became fully applicable in February 2024, establishes a comprehensive framework for content moderation by online platforms across the EU, requiring transparency in content moderation decisions, providing for user redress mechanisms, and imposing enhanced obligations on very large online platforms and search engines.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission" loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

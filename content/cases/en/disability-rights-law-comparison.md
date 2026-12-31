@@ -4,7 +4,8 @@ name: "Disability Rights: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Human Rights", "Disability Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/President_George_H._W._Bush_signs_into_law_the_Americans_with_Disabilities_Act_of_1990.jpg/1280px-President_George_H._W._Bush_signs_into_law_the_Americans_with_Disabilities_Act_of_1990.jpg"
+imageCredit: "George H. W. Bush Presidential Library, <a href=\"https://commons.wikimedia.org/wiki/File:President_George_H._W._Bush_signs_into_law_the_Americans_with_Disabilities_Act_of_1990.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Disability_rights"
 lastUpdated: "2026-03-11"
@@ -78,6 +79,11 @@ The Act on the Promotion of the Convenience of Persons with Disabilities, the Ag
 
 **Tennessee v. Lane, 541 U.S. 509 (2004):** Upheld Title II of the ADA as valid exercise of Congressional enforcement power under Section 5 of the Fourteenth Amendment, in a case involving courthouse accessibility.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="The U.S. Supreme Court, which held in Olmstead v. L.C. (1999) that unjustified institutional isolation is disability discrimination" loading="lazy" />
+<figcaption>The U.S. Supreme Court, which held in Olmstead v. L.C. (1999) that unjustified institutional isolation is disability discrimination<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Web Accessibility
 
 Title III of the ADA has been interpreted by the DOJ and federal courts to encompass website accessibility, though no formal regulations have been promulgated. Numerous lawsuits have been filed against businesses with inaccessible websites, and the Web Content Accessibility Guidelines (WCAG) 2.1 AA standard has emerged as the de facto standard for ADA web compliance.
@@ -108,6 +114,11 @@ Special dismissal protection (Sonderkündigungsschutz) requires employers to obt
 
 The BFSG transposes the EU European Accessibility Act (Directive 2019/882) into German law, establishing accessibility requirements for products (computers, smartphones, ATMs, ticketing machines) and services (e-commerce, banking, telecommunications) provided by the private sector, with requirements taking effect from June 28, 2025.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Wheelchair_Accessible_-_geograph.org.uk_-_3030071.jpg/1280px-Wheelchair_Accessible_-_geograph.org.uk_-_3030071.jpg" alt="A step-free, wheelchair-accessible entrance" loading="lazy" />
+<figcaption>A step-free, wheelchair-accessible entrance<span class="credit">Ross Watson, <a href="https://commons.wikimedia.org/wiki/File:Wheelchair_Accessible_-_geograph.org.uk_-_3030071.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### UN Convention on the Rights of Persons with Disabilities (CRPD, 2006)
@@ -128,6 +139,11 @@ The CRPD, adopted by the UN General Assembly on December 13, 2006, is the primar
 **Alajos Kiss v. Hungary (Application No. 38832/06, 2010):** The Court held that Hungary's automatic disenfranchisement of all persons under partial guardianship violated Article 3 of Protocol 1 (right to free elections), establishing that blanket restrictions on voting rights based on disability are disproportionate.
 
 **Çam v. Turkey (Application No. 51500/08, 2016):** The Court held that Turkey's refusal to enroll a blind student in a music academy, without considering possible accommodations, violated Article 14 read with Article 2 of Protocol 1 (right to education), recognizing that failure to provide reasonable accommodation constitutes discrimination.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU Accessibility Act (Directive 2019/882)
 

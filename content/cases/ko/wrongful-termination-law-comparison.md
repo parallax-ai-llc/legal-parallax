@@ -4,7 +4,8 @@ name: "부당해고: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["노동법", "고용법", "시민권"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Bundesarbeitsgericht_DSC_3338_b.jpg/1280px-Bundesarbeitsgericht_DSC_3338_b.jpg"
+imageCredit: "Alupus, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht_DSC_3338_b.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wrongful_dismissal"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 해고 보호 체계는 근로기준법 제23조 제1항에 기초한다: "사용자는 근로자에게 정당한 이유 없이 해고, 휴직, 정직, 전직, 감봉, 그 밖의 징벌을 하지 못한다." 이 조항은 5인 이상 사업장(2007년 개정으로 이전 10인에서 확대)에 적용되는 정당사유 체계를 창설한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG/1280px-Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG" alt="고용노동부 청사" loading="lazy" />
+<figcaption>근로기준법을 소관하는 고용노동부. 같은 법 제23조 제1항은 정당한 이유 없는 해고를 금지한다.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Employment_&_Labor_(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 정당한 이유 기준
 
@@ -103,6 +109,11 @@ lastUpdated: "2026-03-11"
 
 몬태나는 법률로 임의고용 원칙을 폐지한 유일한 미국 주이다. 1987년 몬태나 부당해고법(Wrongful Discharge from Employment Act)은 사용자가 수습 기간을 완료한 근로자의 해고에 대해 "정당한 사유"를 입증하도록 요구한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Montana_State_Capitol_Building.jpg/1280px-Montana_State_Capitol_Building.jpg" alt="헬레나의 몬태나주 의회 의사당" loading="lazy" />
+<figcaption>몬태나주 의회 의사당. 1987년 부당해고법으로 몬태나는 임의고용 원칙을 법률로 폐지한 유일한 주가 되었다.<span class="credit">Mattvw9287, <a href="https://commons.wikimedia.org/wiki/File:Montana_State_Capitol_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -160,9 +171,19 @@ KSchG에 따른 주요 구제수단은 복직이다: 해고가 사회적으로 �
 
 EU 헌장 제30조는 다음과 같이 규정한다: "모든 근로자는 EU법 및 국내법과 관행에 따라 부당해고에 대한 보호권을 가진다." 2009년 리스본 조약의 발효와 함께 법적 구속력을 갖게 된 이 조항은 EU 법질서 내에서 부당해고 보호를 기본권으로 확립한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>부당해고로부터의 보호를 규정한 EU 기본권헌장 제30조를 해석하는 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### ILO 제158호 협약
 
 ILO 제158호 고용종료 협약(1982)은 해고 보호의 국제적 기준을 확립한다. 제4조는 근로자의 능력 또는 행태와 관련된 유효한 사유가 있거나 기업의 경영상 요건에 기초하지 않는 한 근로자를 해고할 수 없다고 규정한다. 이 협약은 36개국이 비준하였다. 주목할 점은, 미국도 한국도 이를 비준하지 않았으나, 한국의 국내법은 실질적으로 협약 기준을 초과한다는 것이다. 독일은 1985년 이 협약을 비준하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ILO_Geneva.JPG/1280px-ILO_Geneva.JPG" alt="제네바의 국제노동기구(ILO) 본부" loading="lazy" />
+<figcaption>1982년 고용종료에 관한 제158호 협약을 채택한 제네바의 국제노동기구(ILO).<span class="credit">BiiJii, <a href="https://commons.wikimedia.org/wiki/File:ILO_Geneva.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### EU 집단정리해고 지침 98/59/EC
 
@@ -175,6 +196,11 @@ ILO 제158호 고용종료 협약(1982)은 해고 보호의 국제적 기준을 
 **Bărbulescu v. Romania (Application No. 61496/08, 2017년 9월 5일 대재판부 판결):** 대재판부는 제8조(사생활)가 직장 맥락에서 적용되며, 사용자 제공 통신수단의 개인적 사용을 이유로 한 근로자 해고는 비례성 원칙에 따라 평가되어야 한다고 판시하였다. 국가는 사용자의 감시권과 근로자의 사생활권 사이에서 공정한 균형을 이루어야 한다.
 
 **Redfearn v. United Kingdom (Application No. 47335/06, 2012년 11월 6일 판결):** 법원은 영국법이 정치 정당(BNP) 가입을 이유로 한 근로자 해고가 비례적인지 고용심판소의 심사를 요구하지 않고 이를 허용한 것이 제11조(결사의 자유)를 위반한다고 인정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>Heinisch v. Germany, Bărbulescu v. Romania 사건에서 해고와 관련한 협약 위반을 인정한 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

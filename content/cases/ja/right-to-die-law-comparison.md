@@ -4,7 +4,8 @@ name: "死ぬ権利：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["憲法", "医療倫理", "人権"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/David_-_The_Death_of_Socrates.jpg/1280px-David_-_The_Death_of_Socrates.jpg"
+imageCredit: "Jacques-Louis David, <a href=\"https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_die"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-11"
 ### キム・ハルモニ事件（2009年）
 
 立法改革の契機となったのは、「キム・ハルモニ」（대법원 2009.5.21. 선고 2009다17417 전원합의체 판결）として広く知られる最高裁判決である。76歳の女性キムは、2008年11月にセブランス病院（세브란스병원）での肺生検の合併症により人工呼吸器に接続された。彼女の家族は、彼女が以前人工的手段で生かされることを望まないと表明していたと主張し、人工呼吸器の取り外しを求めた。最高裁は、患者が不可逆的な臨終過程にあり、患者の推定意思が確認できる場合には、生命維持治療の中止が許容されると判示した。人工呼吸器は2009年6月に取り外され、キムは2010年1月まで生存した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="2009年に延命治療の中止を認めた韓国大法院。" loading="lazy" />
+<figcaption>2009年に延命治療の中止を認めた韓国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### ウェルダイイング法の規定
 
@@ -88,6 +94,11 @@ Patient Self-Determination Act（42 U.S.C. Section 1395cc(f)）は、1990年包�
 
 Gonzales v. Oregon, 546 U.S. 243 (2006)において、最高裁判所はブッシュ政権がオレゴン州のDeath with Dignity Actに基づく致死薬の処方を禁止するために規制物質法を使用しようとした試みを退けた。裁判所は、司法長官が規制物質法に基づき医師による自殺幇助を違法と宣言する権限を持たないと判示し、各州が尊厳死法を制定する能力を維持した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ゴンザレス対オレゴン事件（2006年）を判断した米国連邦最高裁判所。" loading="lazy" />
+<figcaption>ゴンザレス対オレゴン事件（2006年）を判断した米国連邦最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -101,6 +112,11 @@ StGB第216条は、殺害された者の明示的かつ真摯な要請により�
 ### 第217条をめぐる経緯
 
 **制定（2015年）：** 連邦議会は2015年12月3日にStGB第217条を制定し、組織的な自殺幇助サービス（geschäftsmäßige Förderung der Selbsttötung）を犯罪化した。この規定はSterbehilfe DeutschlandやDignitasなど、自殺に体系的な援助を提供する組織を対象としていた。罰則は3年以下の自由刑または罰金であった。家族および近しい者は起訴から除外されていた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2020年に刑法第217条を違憲とした連邦憲法裁判所。" loading="lazy" />
+<figcaption>2020年に刑法第217条を違憲とした連邦憲法裁判所。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **連邦憲法裁判所判決（2020年2月26日、BVerfG 2 BvR 2347/15）：** 画期的な判決において、連邦憲法裁判所第二法廷は第217条を違憲として無効とし、以下のように判示した：
 
@@ -120,6 +136,11 @@ BGB第1901a条は、2009年9月1日の第三次後見法改正法（Drittes Gese
 ### 欧州人権裁判所
 
 欧州人権裁判所は、主に第2条（生命への権利）および第8条（私生活の尊重に対する権利）に基づき、死ぬ権利に関する精緻な判例法を発展させてきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Pretty v. United Kingdom（申立番号2346/02、2002年4月29日）：** 運動ニューロン病を患うDiane Prettyは、夫が彼女の自殺を幇助しても起訴されないという保証を検察局長に求めた。裁判所は、第2条は死ぬ権利を付与するものとは解釈できないと判示したが、第8条が尊厳を欠き苦痛に満ちた人生の終わりを避ける権利を包含することを認めた。しかし、英国の自殺幇助に対する一律の禁止は、脆弱な者を保護するという国家の正当な目的に鑑み、比例的であると判断された。
 

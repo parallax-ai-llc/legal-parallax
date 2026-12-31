@@ -4,7 +4,8 @@ name: "所得税：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["税法", "财政政策", "税收法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Form_1040%2C_1941.jpg/1280px-Form_1040%2C_1941.jpg"
+imageCredit: "U.S. Internal Revenue Service, <a href=\"https://commons.wikimedia.org/wiki/File:Form_1040,_1941.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Income_tax"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的所得税制度主要受《所得税法》（소득세법，法律第14389号）管辖，该法自1949年最初颁布以来经过多次修订。该法将收入分为八类：综合所得（종합소득）包括利息、股息、经营、就业、养老金和其他所得；退休所得（퇴직소득）；以及资本利得所得（양도소득）。《国税基本法》（국세기본법）提供了适用于包括所得税在内所有国税的一般程序和行政规则。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service%28NTS%29.jpg/1280px-South_Korea_National_Tax_Service%28NTS%29.jpg" alt="韩国国税厅" loading="lazy" />
+<figcaption>依据《所得税法》征管所得税的韩国国税厅。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 累进税率结构
 
@@ -61,6 +67,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 美国联邦所得税经1913年2月3日批准的宪法第十六修正案授权，该修正案规定："国会有权对来自任何来源的收入课征和征收税收，无需在各州之间按比例分配。"持续修订的1986年《国内税收法典》（26 U.S.C.）提供法定依据，由财政部下属的国内税收署（IRS）管理。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Internal_Revenue_Service_Building.jpg" alt="华盛顿特区的美国国税局（IRS）大楼" loading="lazy" />
+<figcaption>依据《国内税收法典》征管联邦所得税的华盛顿特区美国国税局总部。<span class="credit">Wallstreethotrod at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Internal_Revenue_Service_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 联邦税率结构（2017年《减税与就业法》）
 
@@ -96,6 +107,11 @@ TCJA的个人纳税人条款目前定于2025年12月31日后到期，尽管截�
 
 德国根据《所得税法》（Einkommensteuergesetz, EStG）对在德国境内有居所（unbeschränkt steuerpflichtig）或拥有德国来源收入（beschränkt steuerpflichtig）的个人（natürliche Personen）征收所得税。该法区分七类收入（Einkunftsarten）：农林业收入（Land- und Forstwirtschaft）、工商业经营收入（Gewerbebetrieb）、独立个人服务收入（selbständige Arbeit）、受雇劳动收入（nichtselbständige Arbeit）、资本资产收入（Kapitalvermögen）、租金和特许权使用费收入（Vermietung und Verpachtung）以及其他收入（sonstige Einkünfte）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Bundesfinanzhof_M%C3%BCnchen_2.jpg/1280px-Bundesfinanzhof_M%C3%BCnchen_2.jpg" alt="慕尼黑的德国联邦财政法院" loading="lazy" />
+<figcaption>德国税务案件最高法院——位于慕尼黑的联邦财政法院（Bundesfinanzhof）。<span class="credit">Ricardalovesmonuments, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_M%C3%BCnchen_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 税率结构
 
 德国采用独特的累进税率公式而非离散税率档次。税率从超过基本个人免税额（Grundfreibetrag）11,604欧元（2024年）的应纳税所得额的14%（Eingangssteuersatz）开始，通过两个区间线性递增，至约66,761欧元达到42%的最高税率。应纳税所得额超过277,826欧元的适用45%的附加税率（Reichensteuersatz或"富人税"）。5.5%的团结互助附加税（Solidaritätszuschlag）自2021年1月1日起对约90%的纳税人实际废除，但继续适用于高收入者。
@@ -108,6 +124,11 @@ TCJA的个人纳税人条款目前定于2025年12月31日后到期，尽管截�
 
 受雇人员的所得税通过Lohnsteuer制度在源头扣缴。雇员根据婚姻状况和其他因素被分配到六个税级之一（Steuerklassen I-VI）。雇主根据公布的税表代扣Lohnsteuer并汇缴至税务局（Finanzamt）。Lohnsteuer不是单独的税种，而是年度所得税的预缴。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Bamberg_Finanzamt_9151752.jpg/1280px-Bamberg_Finanzamt_9151752.jpg" alt="班贝格税务局（Finanzamt）" loading="lazy" />
+<figcaption>班贝格的地方税务局（Finanzamt）；德国税务局核定所得税，工资税（Lohnsteuer）由雇主源泉扣缴。<span class="credit">Ermell, <a href="https://commons.wikimedia.org/wiki/File:Bamberg_Finanzamt_9151752.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR与欧盟
 
 ### 欧盟直接税框架
@@ -115,6 +136,11 @@ TCJA的个人纳税人条款目前定于2025年12月31日后到期，尽管截�
 虽然直接税根据辅助性原则主要属于成员国主权范围，但欧盟通过若干机制发挥重大影响：
 
 **人员自由流动约束：** 欧盟法院通过广泛的判例法限制成员国阻碍四大基本自由的所得税规定。在Schumacker案（C-279/93, 1995年）中，法院裁定德国拒绝向在德国工作的比利时居民提供德国居民可享受的个人免税额，在该纳税人几乎所有收入均在德国赚取的情况下，违反了工人自由流动。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="卢森堡的欧盟法院" loading="lazy" />
+<figcaption>欧盟法院（CJEU），其关于基本自由的判例对成员国直接税形成约束。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **反避税指令（ATAD I）——第2016/1164号指令：** 于2016年7月12日通过，ATAD I要求成员国实施五项反避税措施：利息限制规则、退出征税、一般反滥用规则（GAAR）、受控外国公司（CFC）规则以及混合错配规则。
 

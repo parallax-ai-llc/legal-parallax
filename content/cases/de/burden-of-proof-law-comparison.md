@@ -4,7 +4,8 @@ name: "Beweislast: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafprozessrecht", "Beweisrecht", "Verfassungsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Frankfurt_am_Main%2C_Gerechtigkeitsbrunnen_--_2015_--_6733.jpg/1280px-Frankfurt_am_Main%2C_Gerechtigkeitsbrunnen_--_2015_--_6733.jpg"
+imageCredit: "Dietmar Rabich, <a href=\"https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Gerechtigkeitsbrunnen_--_2015_--_6733.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Burden_of_proof_(law)"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Die Beweislast -- die Verpflichtung einer Partei in einem Gerichtsverfahren, die
 ### Rechtlicher Rahmen
 
 Der südkoreanische Beweislastrahmen beruht auf der verfassungsrechtlichen Unschuldsvermutung nach Artikel 27(4) der Verfassung, umgesetzt durch die Strafprozessordnung und entwickelt durch die Rechtsprechung des Obersten Gerichtshofs und des Verfassungsgerichts.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Gebäude des Obersten Gerichtshofs Koreas in Seoul" loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas in Seocho-gu, Seoul – letzte Instanz in Zivil- und Strafsachen.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Verfassungsmäßige Unschuldsvermutung
 
@@ -69,6 +75,11 @@ Die Mehrheitsmeinung von Richter Brennan etablierte, dass die Due Process Clause
 - Verfassungsmäßigte den Maßstab des begründeten Zweifels
 - Wandte ihn auf jedes Tatbestandsmerkmal der Straftat an
 - Erweiterte die Anforderung auf Jugendverfahren
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Gebäude des US Supreme Court in Washington, D.C." loading="lazy" />
+<figcaption>Der US Supreme Court in Washington, D.C., dessen Entscheidungen die hier behandelten verfassungsrechtlichen Grenzen ziehen.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Tatbestandsmerkmale vs. positive Verteidigungen
 
@@ -110,6 +121,11 @@ Der deutsche Beweislastrahmen wirkt durch den Grundsatz der freien Beweiswürdig
 
 Der Grundsatz in dubio pro reo ist in der StPO nicht ausdrücklich kodifiziert, gilt aber als verfassungsrechtliches Erfordernis, abgeleitet aus dem Rechtsstaatsprinzip nach Artikel 20(3) GG. Das Prinzip verlangt, dass alle nach der vollständigen Würdigung der Beweise verbleibenden Zweifel zugunsten des Angeklagten aufgelöst werden müssen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="Bundesgerichtshof in Karlsruhe" loading="lazy" />
+<figcaption>Der Bundesgerichtshof in Karlsruhe, oberstes Gericht der ordentlichen Gerichtsbarkeit in Zivil- und Strafsachen.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Beweislast der Staatsanwaltschaft
 
 In deutschen Strafverfahren trägt die Staatsanwaltschaft die Beweislast für:
@@ -137,6 +153,11 @@ Artikel 6(2) bestimmt: "Jede Person, die einer Straftat angeklagt ist, gilt bis 
 ### Wichtige EMRK-Rechtsprechung
 
 **Salabiaku gegen Frankreich, Beschwerde Nr. 10519/83, Urteil vom 7. Oktober 1988:** Der Gerichtshof etablierte, dass Tatsachen- oder Rechtsvermutungen in jedem Rechtssystem wirken und dass Artikel 6(2) sie nicht vollständig verbietet. Allerdings "sind die Vertragsstaaten verpflichtet, sie in vernünftigen Grenzen zu halten, die die Bedeutung des auf dem Spiel Stehenden berücksichtigen und die Verteidigungsrechte wahren." Die Staatsanwaltschaft muss die letztliche Beweislast behalten.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte" loading="lazy" />
+<figcaption>Der große Sitzungssaal des EGMR in Straßburg, in dem die hier zitierte Konventionsrechtsprechung ergangen ist.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Telfner gegen Österreich, Beschwerde Nr. 33501/96, Urteil vom 20. März 2001:** Der Gerichtshof stellte eine Verletzung von Artikel 6(2) fest, wo österreichische Gerichte den Beschwerdeführer wegen Verursachung eines Verkehrsunfalls hauptsächlich aufgrund der Tatsache verurteilten, dass er der Hauptnutzer des betreffenden Fahrzeugs war, ohne ausreichende unabhängige Beweise. Der Gerichtshof entschied, dass die Staatsanwaltschaft sich nicht auf das Versäumnis des Angeklagten, eine Erklärung zu geben, stützen konnte, um Schuld festzustellen.
 

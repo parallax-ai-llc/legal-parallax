@@ -4,7 +4,8 @@ name: "제재 위반: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사법", "국제무역", "외교정책"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/United_States_Treasury_Building.JPG/1280px-United_States_Treasury_Building.JPG"
+imageCredit: "Rchuon24, <a href=\"https://commons.wikimedia.org/wiki/File:United_States_Treasury_Building.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/International_sanctions"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 제재 체계는 세 가지 주요 법률이 연동하여 운영된다. 대외무역법(대외무역법)은 대량살상무기 및 그 운반체계와 관련된 전략물자 및 이중용도물자에 대한 수출입 통제를 규율한다. 외국환거래법(외국환거래법)은 자산동결 및 자본이동 제한을 포함한 금융제재 이행의 법적 근거를 제공한다. 공중 등 협박목적 및 대량살상무기확산을 위한 자금조달행위의 금지에 관한 법률은 제재 집행의 자금조달 측면을 다룬다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Korea_Coast_Guard_1005.jpg/1280px-Korea_Coast_Guard_1005.jpg" alt="해양경찰 경비함. 해상 차단은 대북 제재 집행의 핵심 수단이다." loading="lazy" />
+<figcaption>해양경찰 경비함. 해상 차단은 대북 제재 집행의 핵심 수단이다.<span class="credit">95016maphack, <a href="https://commons.wikimedia.org/wiki/File:Korea_Coast_Guard_1005.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 **전략물자 및 수출통제:** 대외무역법에 따라 대통령령으로 대량살상무기 또는 재래식 무기 용도로 사용될 가능성이 있는 것으로 지정된 "전략물자" — 물품, 기술 및 소프트웨어 — 의 수출, 수입, 환적, 중개 또는 경유에는 산업통상자원부 장관의 사전 허가가 필요하다. 전략물자관리체계는 한국전략물자관리원(KOSTI)을 통해 운영되며, 바세나르 약정, 핵공급국그룹(NSG), 호주그룹, 미사일기술통제체제(MTCR) 등 국제통제체제와 정합성을 유지하는 국가전략물자목록을 관리한다.
 
@@ -71,6 +77,11 @@ lastUpdated: "2026-03-11"
 미국은 세계에서 가장 광범위하고 적극적으로 시행되는 제재 체계를 보유하고 있으며, 국제 금융에서 미국 달러의 지배력과 글로벌 상거래에서 미국 금융기관의 중심적 위치를 활용하고 있다. 법적 구조는 여러 상호 연결된 법률에 기반한다:
 
 **International Emergency Economic Powers Act (IEEPA), 50 U.S.C. §§ 1701–1706:** IEEPA는 미국 외부에서 전체적으로 또는 상당 부분 발생하는 국가안보, 외교정책 또는 경제에 대한 "비상적이고 이례적인 위협"에 대응하여 대통령이 경제제재를 부과하는 주요 법적 근거이다. 대통령은 IEEPA 권한을 행사하기 전에 National Emergencies Act (50 U.S.C. §§ 1601–1651)에 따라 국가비상사태를 선포해야 한다. 국가비상사태가 선포되면 IEEPA는 대통령에게 외국 국가 또는 국민이 이해관계를 가진 재산과 관련된 거래를 규제, 금지 또는 차단할 수 있는 광범위한 권한을 부여한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg" alt="IEEPA에 따른 고의적 제재 위반을 기소하는 워싱턴 D.C.의 법무부 본부." loading="lazy" />
+<figcaption>IEEPA에 따른 고의적 제재 위반을 기소하는 워싱턴 D.C.의 법무부 본부.<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Trading with the Enemy Act (TWEA), 50 U.S.C. App. §§ 1–44:** 1917년에 최초로 제정된 TWEA는 현재 주로 IEEPA 이전의 쿠바 포괄 금수조치에 적용된다.
 
@@ -164,6 +175,11 @@ lastUpdated: "2026-03-11"
 ### EU 법적 체계
 
 유럽연합은 2단계 절차를 통해 제재(EU 용어로 "제한 조치")를 부과한다. EU 이사회가 정치적 체계를 수립하는 공동외교안보정책(CFSP) 결정을 채택하고, 이어서 이사회 규정이 모든 회원국에서 구속력 있는 법적 효력으로 조치를 이행한다. EU 제재는 유엔 안전보장이사회 결의를 이행하거나 EU 독자적 조치를 구성할 수 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="유럽인권재판소 법정. Nada v. Switzerland(2012)에서 유엔 제재 이행을 위한 여행 금지 조치를 심사했다." loading="lazy" />
+<figcaption>유럽인권재판소 법정. Nada v. Switzerland(2012)에서 유엔 제재 이행을 위한 여행 금지 조치를 심사했다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **EU 제한 조치의 유형:**
 - 자산동결 및 경제적 자원 제한

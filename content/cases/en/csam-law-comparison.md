@@ -4,7 +4,8 @@ name: "Child Sexual Exploitation Material: A Cross-Jurisdictional Legal Analysis
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Child Protection", "Digital Crime"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Le_Palais_de_l%27Europe_%C3%A0_Strasbourg.jpg/1280px-Le_Palais_de_l%27Europe_%C3%A0_Strasbourg.jpg"
+imageCredit: "Le Commissaire, <a href=\"https://commons.wikimedia.org/wiki/File:Le_Palais_de_l'Europe_%C3%A0_Strasbourg.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_sexual_abuse_material"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ The case prompted the National Assembly to strengthen penalties for digital sex 
 
 In September 2024, South Korea amended the Act on Special Cases Relating to Punishments for Sexual Offences to address the proliferation of deepfake pornography. The amendments impose a maximum penalty of seven years' imprisonment for creating or disseminating deepfake sexual content, and up to three years' imprisonment or a fine of up to 30 million KRW for possessing or viewing such material. These provisions apply regardless of whether the depicted individual is a minor, though penalties are enhanced when victims are children or youth.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg" alt="National Assembly Building in Yeouido, Seoul" loading="lazy" />
+<figcaption>In September 2024 the National Assembly amended the Act on Special Cases Relating to Punishments for Sexual Offences to criminalize even possessing or viewing deepfake sexual content.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Legal Framework
@@ -85,6 +91,11 @@ The United States maintains one of the world's most comprehensive federal framew
 ### Landmark Cases
 
 **New York v. Ferber, 458 U.S. 747 (1982):** The Supreme Court unanimously held that child pornography is not protected speech under the First Amendment, establishing a new category of unprotected expression distinct from obscenity. The Court identified five reasons justifying this exclusion: the compelling government interest in preventing child exploitation; the intrinsic connection between distribution and abuse; the economic incentive that distribution creates for production; the negligible value of such material; and the consistency of this categorization with prior First Amendment principles. Paul Ferber, a Manhattan bookstore owner, had been convicted under New York Penal Law for selling films depicting young boys engaged in sexual conduct.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>In New York v. Ferber (1982) the U.S. Supreme Court unanimously held that child sexual abuse material is not protected by the First Amendment.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Osborne v. Ohio, 495 U.S. 103 (1990):** The Court extended Ferber to uphold the constitutionality of criminalizing the mere possession of child pornography, reasoning that the state's interest in protecting child victims justified regulation at every level of the distribution chain. The Court held that banning possession serves to "dry up the market" for exploitative material and removes the permanent record of abuse from circulation.
 
@@ -118,6 +129,11 @@ Germany criminalizes CSAM offenses under Section 184b of the Strafgesetzbuch (St
 
 The most significant recent development in German CSAM law is the amendment that came into force on 28 June 2024, which reclassified possession and distribution offenses under Section 184b from Verbrechen (crimes/felonies carrying a minimum sentence of one year) back to Vergehen (misdemeanors). This reversal of a 2021 reform generated substantial public and political controversy.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstag building in Berlin, seat of the Bundestag" loading="lazy" />
+<figcaption>The Bundestag's amendment in force from June 28, 2024, reclassified possession and distribution offences under Section 184b StGB from Verbrechen back to Vergehen.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Background of the 2021 Reform:** In June 2021, the German legislature elevated all Section 184b offenses to felony status (Verbrechen) with a mandatory minimum sentence of one year imprisonment. While intended to signal the severity of these offenses, the reform produced unintended consequences: prosecutors lost the discretion to dismiss minor or borderline cases (such as parents forwarding material to police, or teenagers sharing images within peer relationships), judges could no longer impose suspended sentences for first-time offenders, and a conviction automatically resulted in entry in the Federal Central Criminal Register with severe collateral consequences including loss of public employment.
 
 **Constitutional Concerns:** The Bundesverfassungsgericht (Federal Constitutional Court) addressed these issues in a September 2024 decision (2 BvR 618/24), finding that Section 184b(3) Alt. 3 StGB in its pre-amendment form -- with a mandatory minimum of one year and no provision for less serious cases (minder schwerer Fall) -- was incompatible with the principle of proportionality (Verhaeltnismaessigkeitsgrundsatz) and the prohibition of excess. This constitutional ruling vindicated the legislature's decision to reclassify the offense.
@@ -127,6 +143,11 @@ The most significant recent development in German CSAM law is the amendment that
 ### Enforcement
 
 Germany's Federal Criminal Police Office (Bundeskriminalamt, BKA) operates specialized units for combating online child sexual exploitation. The BKA cooperates with Europol's European Cybercrime Centre (EC3) and participates in international operations. The Network Enforcement Act (Netzwerkdurchsetzungsgesetz, NetzDG) and the EU Digital Services Act (DSA) impose content moderation and reporting obligations on platforms operating in Germany.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/BKA-Wiesbaden-aeppelallee.JPG/1280px-BKA-Wiesbaden-aeppelallee.JPG" alt="Federal Criminal Police Office (Bundeskriminalamt) building in Wiesbaden" loading="lazy" />
+<figcaption>The Bundeskriminalamt in Wiesbaden runs specialized units against online child sexual exploitation and cooperates with Europol's European Cybercrime Centre.<span class="credit">Wo st 01 (There are 682 Pictures in my Category ) See also Toolserver, <a href="https://commons.wikimedia.org/wiki/File:BKA-Wiesbaden-aeppelallee.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 ## ECHR and EU Framework
 
@@ -169,6 +190,11 @@ These are minimum harmonization standards -- member states must provide for at l
 ### ECHR Jurisprudence
 
 **K.U. v. Finland (Application No. 2872/02, 2008):** The European Court of Human Rights held that Finland violated Article 8 (right to respect for private and family life) of the European Convention by failing to provide a legal framework enabling the identification of a person who posted a sexual advertisement about a 12-year-old boy on an internet dating site. The Court emphasized that states bear a positive obligation to ensure effective criminal law protection against sexual exploitation, stating that "practical and effective protection of the applicant required that effective steps be taken to identify and prosecute the perpetrator." This ruling established that privacy protections for internet users cannot be absolute when they obstruct the investigation of sexual offenses against children.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>In K.U. v. Finland (2008) the Strasbourg Court held that states must provide a legal framework to identify those who target children online.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **M.C. v. Bulgaria (Application No. 39272/98, 2003):** While primarily a sexual assault case, the Court's reasoning -- that states must penalize and effectively prosecute any non-consensual sexual act, including where the victim has not physically resisted -- has been applied in the broader context of child sexual exploitation to reinforce the principle of positive state obligations in protecting minors.
 

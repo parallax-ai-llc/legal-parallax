@@ -4,7 +4,8 @@ name: "家賃規制：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "住宅法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/%E2%80%9CSave_and_Strengthen_Rent_Control%E2%80%9D_Brooklyn.jpg/1280px-%E2%80%9CSave_and_Strengthen_Rent_Control%E2%80%9D_Brooklyn.jpg"
+imageCredit: "Community Council on Housing, <a href=\"https://commons.wikimedia.org/wiki/File:%E2%80%9CSave_and_Strengthen_Rent_Control%E2%80%9D_Brooklyn.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rent_regulation"
 lastUpdated: "2026-03-16"
@@ -81,6 +82,11 @@ HLPAはいくつかの基本的な借家人保護を確立している：
 ### ニューヨーク市：最も広範な制度
 
 ニューヨーク市は、米国で最も古く最も包括的な家賃規制制度を運用しており、約100万戸のアパートメント——市内の全賃貸物件の約半数——を対象としている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Rent_Control_Protects_You_-_DPLA_-_b2c9346553b4cee79112df11c984111c.jpg/1280px-Rent_Control_Protects_You_-_DPLA_-_b2c9346553b4cee79112df11c984111c.jpg" alt="家賃統制を広める戦時中の連邦政府ポスター。" loading="lazy" />
+<figcaption>家賃統制を広める戦時中の連邦政府ポスター。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Rent_Control_Protects_You_-_DPLA_-_b2c9346553b4cee79112df11c984111c.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **家賃統制（NYC Administrative Code, Title 26, Chapter 3）：** 1947年2月1日以前に建設された建物のアパートメントで、借家人（または適法な承継人）が1971年7月1日以降継続して居住している場合に適用される。2025年時点で約16,400戸のアパートメントが家賃統制の対象として残っている。Maximum Base Rent（MBR）制度が許容家賃を設定し、2年ごとに調整される。
 
@@ -159,6 +165,11 @@ Mietpreisbremseは2019年および2020年に強化された：
 - **家賃引下げ要件：** 2020年11月以降、家主は上限を20%以上超える家賃を引き下げることが義務付けられた。
 - **罰則：** 違反は最大50万ユーロの罰金の対象となった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2021年にベルリン家賃上限法を無効とした連邦憲法裁判所。" loading="lazy" />
+<figcaption>2021年にベルリン家賃上限法を無効とした連邦憲法裁判所。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **2021年4月15日**、連邦憲法裁判所（Bundesverfassungsgericht）は判決**2 BvF 1/20, 2 BvL 4/20, 2 BvL 5/20**においてMietendeckelを無効とし、ベルリン州議会が同法を制定する権限を欠いていたと判示した。裁判所は、連邦のMietpreisbremseが新規賃貸借の家賃水準の「最終的な」（abschliessend）連邦規制を構成しており、基本法第72条第1項に基づき、州議会は同一分野で並行する規制を制定することを排除されると判断した。この決定は家賃上限の実体的な妥当性については触れなかった。
 
 | 特徴 | Mietpreisbremse（連邦） | Mietendeckel（ベルリン、無効） |
@@ -190,6 +201,11 @@ ECHRの枠組みは、主に2つの条項を通じて家賃規制を扱ってい
 
 **Hutten-Czapska v. Poland（Application No. 35014/97、大法廷、2006年6月19日）：**
 この画期的な事件は、家賃を市場水準や維持管理費用をはるかに下回る水準に維持したポーランドの法定家賃上限制度に関するものであった。大法廷はProtocol No. 1第1条の違反を認定し、ポーランドの制度が維持管理費用をカバーするのに十分な家賃の受領を妨げることにより、家主に「不均衡かつ過度な負担」を課していると判示した。裁判所は、家賃規制は正当な社会的目的に資するものの、各国はコミュニティの一般的利益と財産権の保護の間の「公正な均衡」を図らなければならないことを強調した。裁判所は「パイロット判決」（財産事件における最初のもの）を発出し、ポーランドに家賃規制制度を改革するための体系的措置を採用するよう要求した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Bittó and Others v. Slovakia（Application No. 30255/09、2014年1月28日）：**
 スロバキアの家賃規制法は、特定の借家人の家賃を市場家賃の約4%に相当する水準に維持していた。裁判所はProtocol No. 1第1条の違反を認定し、規制家賃と市場家賃の極端な不均衡が、制限の期間（20年以上）と相まって、家主に過度の個人的負担を課していると判示した。

@@ -4,7 +4,8 @@ name: "外国為替規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["銀行法", "国際貿易", "金融政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/36/Bank_of_Korea_002.jpg"
+imageCredit: "Otraff, <a href=\"https://commons.wikimedia.org/wiki/File:Bank_of_Korea_002.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_exchange_controls"
 lastUpdated: "2026-03-11"
@@ -100,6 +101,11 @@ lastUpdated: "2026-03-11"
 
 連邦準備制度理事会は、市場のストレス期に外国中央銀行にドルの流動性を提供する二国間中央銀行流動性スワップラインのネットワークを運用している。カナダ銀行、イングランド銀行、日本銀行、ECB、およびスイス国立銀行との常設スワップラインが存在する。2008年の金融危機および2020年のCOVID-19パンデミック時には臨時ラインが広範に発動された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/1280px-Eccles_Building_%2826088200676%29.jpg" alt="連邦準備制度理事会本部のエクルズ・ビル" loading="lazy" />
+<figcaption>連邦準備制度理事会本部のエクルズ・ビル<span class="credit">Federalreserve, <a href="https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -128,6 +134,11 @@ lastUpdated: "2026-03-11"
 
 1999年のユーロ導入によりユーロ圏内の外国為替リスクが排除され、為替レート政策がECBに移管された：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg/1280px-Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg" alt="欧州中央銀行とフランクフルトの街並み" loading="lazy" />
+<figcaption>欧州中央銀行とフランクフルトの街並み<span class="credit">DXR, <a href="https://commons.wikimedia.org/wiki/File:Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **EU機能条約第219条：** 理事会は非EU通貨との正式な為替レート協定を締結し（ECBまたは委員会の勧告に基づき）、または非EU通貨に対する為替レート政策の一般的指針を採択することができる。現在、正式な為替レート協定は存在しない。
 
 **ERM II：** ユーロ導入を準備するEU加盟国は為替レートメカニズムIIに参加し、ユーロに対して±15パーセントの変動幅内で自国通貨を維持することができる。2026年時点で、ブルガリアおよびデンマークがERM IIに参加している（デンマークは特別取り決めに基づくより狭い±2.25パーセントの変動幅）。
@@ -155,6 +166,11 @@ EUの資本の自由移動は世界で最も自由な資本移動制度であり
 **Case C-483/99, Commission v. France（黄金株）（2002年）：** 裁判所は、民営化企業におけるフランスの黄金株規定が資本の自由移動の制限を構成すると判示し、外国による買収を承認する政府権限の裁量的性質が不均衡であると認定した。
 
 **Case C-212/09, Commission v. Portugal（黄金株II）（2011年）：** 裁判所はポルトガルの黄金株規定を資本移動に対する不均衡な制限として無効とし、非差別的な制限であっても正当化が必要であることを確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EUの国境を越える現金管理
 

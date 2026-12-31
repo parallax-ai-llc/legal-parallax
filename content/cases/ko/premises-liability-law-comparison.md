@@ -4,7 +4,8 @@ name: "시설물 책임: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["불법행위법", "재산법", "인신손해"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Wet_floor_sign_CANEX.jpg/1280px-Wet_floor_sign_CANEX.jpg"
+imageCredit: "Dvermeirre, <a href=\"https://commons.wikimedia.org/wiki/File:Wet_floor_sign_CANEX.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Premises_liability"
 lastUpdated: "2026-03-11"
@@ -34,6 +35,11 @@ lastUpdated: "2026-03-11"
 ### 민법 제758조 — 구조물 책임
 
 제758조는 다음과 같이 규정한다: "공작물의 설치 또는 보존의 하자로 인하여 타인에게 손해를 가한 때에는 공작물점유자가 손해를 배상할 책임이 있다"(공작물의 설치 또는 보존의 하자로 인하여 타인에게 손해를 가한 때에는 공작물점유자가 손해를 배상할 책임이 있다). 점유자가 주의의무를 다하였음을 증명한 경우, 책임은 소유자에게 이전된다. "공작물"(공작물)이라는 용어는 건물, 도로, 교량, 에스컬레이터, 엘리베이터, 수영장, 기타 건설 또는 개선된 시설물을 포함하여 넓게 해석된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원 청사." loading="lazy" />
+<figcaption>서울 서초동의 대법원 청사.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 대법원은 제758조의 "하자"(하자) 기준은 객관적으로 평가된다고 판시하였다: 해당 구조물이 그 유형, 목적, 통상적인 사용 방법에 비추어 통상 기대되는 안전성을 갖추지 못하였는지 여부(대법원 2005다65678, 2008).
 
@@ -93,6 +99,11 @@ lastUpdated: "2026-03-11"
 
 위험원을 안전하게 확보할 의무(Verkehrssicherungspflicht)는 독일법에서 시설물 책임의 주요 근거이다. 위험원을 생성, 유지 또는 통제하는 자 — 대중에게 개방된 시설을 포함하여 — 는 예견 가능하게 그 위험과 마주칠 수 있는 자를 보호하기 위한 합리적 조치를 취할 의무가 있다. 이 의무는 BGB 제823조 제1항에서 도출되며 구체적 상황에 맞추어 조정된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="교통안전의무(Verkehrssicherungspflichten) 법리를 발전시킨 카를스루에의 연방대법원." loading="lazy" />
+<figcaption>교통안전의무(Verkehrssicherungspflichten) 법리를 발전시킨 카를스루에의 연방대법원.<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 연방대법원(BGH)은 다양한 시설 유형에 대한 상세한 원칙을 발전시켰다:
 
 | 시설 유형 | 의무 |
@@ -120,6 +131,11 @@ BGB 제836조는 건물 또는 토지 위의 기타 구조물의 붕괴 또는 �
 ### 유럽인권재판소
 
 ECHR은 제2조(생명권)에 따른 적극적 의무 법리를 통해 시설물 관련 책임을 다루었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Öneryıldız v. Turkey (사건번호 48939/99, 대재판부 2004년 11월 30일 판결):** 터키는 폐기물 매립지에서의 메탄 폭발로 39명이 사망한 건에 대해 제2조에 따른 책임을 졌으며, 회원국은 규제 권한 하의 시설이 생명에 대한 예견 가능한 위험을 초래하지 않도록 할 적극적 의무가 있음이 확립되었다.
 

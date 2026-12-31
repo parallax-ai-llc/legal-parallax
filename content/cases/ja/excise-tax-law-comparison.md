@@ -4,7 +4,8 @@ name: "物品税：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "租税法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Tax_stamps_on_smuggled_cigarettes.jpg/1280px-Tax_stamps_on_smuggled_cigarettes.jpg"
+imageCredit: "H.M. Revenue &amp; Customs, <a href=\"https://commons.wikimedia.org/wiki/File:Tax_stamps_on_smuggled_cigarettes.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Excise"
 lastUpdated: "2026-03-16"
@@ -51,6 +52,11 @@ lastUpdated: "2026-03-16"
 ### アルコール課税
 
 酒税法は製造者または輸入者の出荷価格に対して従価税率を課す：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Soju.jpg/1280px-Soju.jpg" alt="韓国で最も多く消費され酒税の主要な課税対象である焼酎。" loading="lazy" />
+<figcaption>韓国で最も多く消費され酒税の主要な課税対象である焼酎。<span class="credit">Graham Hills, <a href="https://commons.wikimedia.org/wiki/File:Soju.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 | 飲料種別 | 税率 |
 |----------|------|
@@ -123,6 +129,11 @@ lastUpdated: "2026-03-16"
 ### 画期的判例
 
 **National Federation of Independent Business v. Sebelius, 567 U.S. 519 (2012)：** 最高裁判所はACAの個人委任を課税権の正当な行使として支持し、共同責任支払いを物品税として性格づける一方、通商条項に基づく権限は否定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の米国連邦最高裁判所。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Department of Revenue of Montana v. Kurth Ranch, 511 U.S. 767 (1994)：** 裁判所は、モンタナ州の「危険薬物税」――本質的には刑事訴追後に違法薬物に課される物品税――が二重処罰禁止条項に違反すると判示した。
 
@@ -198,6 +209,11 @@ lastUpdated: "2026-03-16"
 
 EUはいくつかの主要な指令を通じて物品税の重要な調和を達成してきた：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="ブリュッセルの欧州委員会本部ベルレモン・ビル。" loading="lazy" />
+<figcaption>ブリュッセルの欧州委員会本部ベルレモン・ビル。<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **Council Directive (EU) 2020/262（一般的取り決め）：** アルコール、たばこ、およびエネルギー製品に対する物品税の共通枠組みを確立し、物品移動管理制度（EMCS）を用いた加盟国間の移動中の課税停止制度を含む。
 
 **Council Directive 2011/64/EU（製造たばこ）：** たばこ課税の最低税率および構造要件を設定。最低物品税収入は1000本当たり少なくとも90ユーロでなければならず、総課税額（物品税+付加価値税）は加重平均小売価格の少なくとも60パーセントを占めなければならない。
@@ -213,6 +229,11 @@ Regulation (EU) 2023/956は炭素国境調整メカニズムを確立し、2023�
 ### 物品課税に関するECHR判例法
 
 **Ferrazzini v. Italy（Application No. 44759/98、2001年）：** 大法廷は、物品税事項を含む税務紛争がECHR第6条の「市民的権利義務」に関わらないと判示し、第6条の公正な裁判の保障は実体的な税額査定紛争には適用されないとした（ただし「刑事上の罪」に該当する制裁には適用される）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれるストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれるストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Bulves AD v. Bulgaria（Application No. 3991/03、2009年）：** 物品税ではなくVATに焦点を当てた事件であるが、取引先の税務義務不履行を理由に納税者の仕入税額控除を否認することが第1議定書第1条に違反することを確立した。この原則は物品税の還付状況にも類推適用されている。
 

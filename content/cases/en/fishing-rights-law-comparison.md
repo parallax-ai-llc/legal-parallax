@@ -4,7 +4,8 @@ name: "Fishing Rights: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Energy Law", "Maritime Law", "Environmental Regulation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Bundesarchiv_Bild_183-80805-0024%2C_Wismar%2C_Hafen%2C_Fischkutter.jpg"
+imageCredit: "Jürgen Sindermann, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-80805-0024,_Wismar,_Hafen,_Fischkutter.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fishing_rights"
 lastUpdated: "2026-03-11"
@@ -154,6 +155,11 @@ The EU's IUU Regulation establishes a three-tier system for addressing non-EU co
 - **Red card:** Identification as a non-cooperating country, triggering import prohibitions
 - **Green card:** Removal from the warning list following satisfactory reforms
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission" loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 Countries that have received yellow cards include South Korea (2013, lifted 2015), Thailand (2015, lifted 2019), Vietnam (2017, still yellow as of 2026), and Cameroon (2021).
 
 ### ECHR Property Rights and Fishing
@@ -163,6 +169,11 @@ Countries that have received yellow cards include South Korea (2013, lifted 2015
 **Alatulkkila v. Finland (Application No. 33538/96, 2005):** The Court found that fishing rights established by historical privilege or long use are protected as possessions, and that the state's interference with these rights must satisfy the proportionality test.
 
 **Brosset-Triboulet v. France (Grand Chamber, 2010):** While primarily a property case concerning structures in the maritime public domain, the judgment addressed the scope of property rights in coastal and maritime areas, with implications for fishing communities' customary rights.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

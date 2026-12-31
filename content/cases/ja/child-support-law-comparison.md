@@ -4,7 +4,8 @@ name: "養育費：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["家族法", "児童の権利", "福祉法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg/1280px-NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg"
+imageCredit: "Островский Александр, Киев, <a href=\"https://commons.wikimedia.org/wiki/File:NRW,_D%C3%BCsseldorf_-_Oberlandesgericht.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_support"
 lastUpdated: "2026-03-11"
@@ -101,6 +102,11 @@ lastUpdated: "2026-03-11"
 
 Turner v. Rogers, 564 U.S. 431 (2011)において、最高裁判所は養育費不払いに対する民事法廷侮辱手続きにおいて、適正手続条項が資力のない被告人に弁護人の選任を自動的に要求するものではないと判示した。しかし、裁判所は、支払能力が重要な争点であることの通知、財務情報を報告するための書式、支払能力についての明示的な司法認定を含む代替的手続保障を要求した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>連邦最高裁判所は Turner v. Rogers（2011年）で、養育費不払いで民事上の法廷侮辱に問われた貧困な親に弁護人が当然に保障されるわけではないが、代替的な手続保障が必要だと判示した。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 徴収統計
 
 連邦養育費プログラムは2023会計年度に約348億ドルを徴収し、約1,320万人の子にサービスを提供した。しかし、未払い総額は1,130億ドルを超え、命令された額と徴収された額の間の長年のギャップを反映している。費用対効果比（支出1ドル当たりの徴収額）は2008年の約4.68ドルから2023年の約5.72ドルに改善した。
@@ -154,6 +160,11 @@ StGB第170条（扶養義務違反、Verletzung der Unterhaltspflicht）は、�
 
 扶養義務に関する管轄権、準拠法、決定の承認及び執行に関する理事会規則（EC）No 4/2009は、EU内の国境を越えた扶養事件のための包括的枠組みを提供する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルクの司法裁判所は、国境を越える事件における扶養規則の管轄・承認規定を解釈している。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **管轄権：** 本規則は被告の常居所、債権者の常居所、または身分手続き（例：離婚）の管轄を有する裁判所に基づき管轄を定める（第3条）。
 
 **準拠法：** 2007年ハーグ議定書に拘束される加盟国については、一般に債権者の常居所の法が適用される（議定書第3条）。当事者は一定の状況において準拠法に合意することもできる。
@@ -172,6 +183,11 @@ StGB第170条（扶養義務違反、Verletzung der Unterhaltspflicht）は、�
 ### ECHRの判例法
 
 **Airey v. Ireland (1979)：** 裁判所は、第6条が養育費請求を含む家庭裁判所手続きへの実効的アクセスを、必要に応じて法律扶助を含めて要求することを確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>欧州人権裁判所は、家族生活の尊重を受ける権利と公正な裁判を受ける権利に照らして養育費の執行を審査している。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Iosub Caras v. Romania (Application No. 7198/04, July 27, 2006)：** 裁判所は、第8条の下で養育費命令の実効的な執行を確保する国家の積極的義務を強調し、執行の不合理な遅延が申立人の権利を侵害したと認定した。
 

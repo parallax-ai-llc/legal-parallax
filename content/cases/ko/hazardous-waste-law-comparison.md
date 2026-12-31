@@ -4,7 +4,8 @@ name: "유해폐기물: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["환경법", "폐기물 관리", "공중보건"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Drums_with_toxic_waste_2776.jpg/1280px-Drums_with_toxic_waste_2776.jpg"
+imageCredit: "Mampato, <a href=\"https://commons.wikimedia.org/wiki/File:Drums_with_toxic_waste_2776.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hazardous_waste"
 lastUpdated: "2026-03-11"
@@ -66,6 +67,11 @@ RCRA Subtitle C는 유해폐기물 관리 체계를 수립한다:
 
 **매니페스트 시스템:** EPA의 전자 매니페스트 시스템(2018년 6월 30일 개시)은 발생자에서 지정 처리·보관·처분 시설(TSDF)까지 유해폐기물 운송의 전자적 추적을 요구한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/ABOUT_3%2C000_DRUMS_CONTAINING_HAZARDOUS_INDUSTRIAL_WASTES_HAVE_BEEN_STORED_FOR_SIX_MONTHS_IN_THIS_SWAMPY_FIELD_NEAR..._-_NARA_-_552884.jpg/1280px-ABOUT_3%2C000_DRUMS_CONTAINING_HAZARDOUS_INDUSTRIAL_WASTES_HAVE_BEEN_STORED_FOR_SIX_MONTHS_IN_THIS_SWAMPY_FIELD_NEAR..._-_NARA_-_552884.jpg" alt="RCRA 추적 제도가 자리 잡기 전인 1970년대 미국 환경보호청(EPA)이 촬영한, 습지에 방치된 유해 산업폐기물 드럼 약 3,000개." loading="lazy" />
+<figcaption>RCRA 추적 제도가 자리 잡기 전인 1970년대 미국 환경보호청(EPA)이 촬영한, 습지에 방치된 유해 산업폐기물 드럼 약 3,000개.<span class="credit">John Messina, <a href="https://commons.wikimedia.org/wiki/File:ABOUT_3,000_DRUMS_CONTAINING_HAZARDOUS_INDUSTRIAL_WASTES_HAVE_BEEN_STORED_FOR_SIX_MONTHS_IN_THIS_SWAMPY_FIELD_NEAR..._-_NARA_-_552884.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### CERCLA/슈퍼펀드
 
 CERCLA는 오염 부지 정화에 대한 책임을 부과한다:
@@ -79,11 +85,21 @@ CERCLA는 오염 부지 정화에 대한 책임을 부과한다:
 
 책임은 엄격하고(과실 불요), 연대적이며(단일 당사자가 전체 정화 비용에 대해 책임질 수 있음), 소급적이다(CERCLA 제정 전에 발생한 처분에도 적용). 국가우선순위목록(NPL)은 가장 오염된 부지를 식별하며, 현재 1,300개 이상의 부지가 등재되어 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Hazardous_waste_investigation_-_Seltsams_-_Foxborough_-_1986-06-13_-_003.jpg/1280px-Hazardous_waste_investigation_-_Seltsams_-_Foxborough_-_1986-06-13_-_003.jpg" alt="1986년 매사추세츠주 유해폐기물 부지 조사에서 점검된 드럼통. CERCLA가 재원을 대는 정화 작업의 전형이다." loading="lazy" />
+<figcaption>1986년 매사추세츠주 유해폐기물 부지 조사에서 점검된 드럼통. CERCLA가 재원을 대는 정화 작업의 전형이다.<span class="credit">Massachusetts Dept. of Environmental Protection, <a href="https://commons.wikimedia.org/wiki/File:Hazardous_waste_investigation_-_Seltsams_-_Foxborough_-_1986-06-13_-_003.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 주요 판례
 
 **Burlington Northern & Santa Fe Railway Co. v. United States, 556 U.S. 599 (2009):** 대법원은 CERCLA 주선자 책임이 유해물질 처분 의도의 증명을 요구하며, 피해를 배분할 합리적 근거가 있는 경우 연대 책임이 의무적이지 않다고 판시하였다.
 
 **United States v. Bestfoods, 524 U.S. 51 (1998):** 법원은 CERCLA에 따른 모회사의 책임 기준을 명확히 하여, 모회사가 오염 시설을 실제로 운영한 경우에만 "운영자"로서 직접 책임을 질 수 있다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="United States v. Bestfoods(1998)에서 CERCLA상 모회사 책임을 정리한 미국 연방대법원." loading="lazy" />
+<figcaption>United States v. Bestfoods(1998)에서 CERCLA상 모회사 책임을 정리한 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 독일
 
@@ -128,6 +144,11 @@ WFD는 EU 폐기물 관리의 포괄적 체계를 수립한다:
 - **자족성 및 근접성 원칙**(제16조): 폐기물은 가장 가까운 적절한 시설에서 처분되어야 함
 - **유해폐기물 혼합 금지**(제18조): 서로 다른 범주의 유해폐기물 혼합 또는 유해폐기물과 비유해폐기물의 혼합 금지
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Berlaymont.jpg" alt="유럽연합 집행위원회 본부인 브뤼셀의 베를레몽 건물." loading="lazy" />
+<figcaption>유럽연합 집행위원회 본부인 브뤼셀의 베를레몽 건물.<span class="credit">Stern, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 폐기물운송규정
 
 개정된 폐기물운송규정(EU) 2024/1157은 2024년 4월 24일 채택되었으며, 국가 간 폐기물 이동에 대한 통제를 상당히 강화한다:
@@ -148,6 +169,11 @@ ELD는 오염자 부담 원칙에 기반한 환경 책임 체계를 수립한다
 **Öneryıldız v. Turkey(신청번호 48939/99, 대재판부, 2004):** 무허가 도시 폐기물 매립지에서의 메탄 폭발로 39명이 사망한 후, 대재판부는 유해폐기물 처분을 규제하고 인근 주민을 보호하지 못한 국가의 실패로 인한 제2조(생명권) 위반을 인정하였다.
 
 **Di Sarno and Others v. Italy(신청번호 30765/08, 2012):** 재판소는 나폴리 폐기물 위기에서 적절한 폐기물 관리를 보장하지 못한 국가의 장기적 실패로 인해 수거되지 않은 유해폐기물이 공공 장소에 축적된 것으로부터 발생한 제8조 위반을 인정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 대법정." loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 대법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

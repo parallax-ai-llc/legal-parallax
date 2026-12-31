@@ -4,7 +4,8 @@ name: "사이버전: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["군사법", "사이버보안법", "국제인도법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/CCDCOE_in_Tallinn_Estonia_-_NATO_Cooperative_Cyber_Defence_Centre_of_Excellence_%2853998864302%29.jpg/1280px-CCDCOE_in_Tallinn_Estonia_-_NATO_Cooperative_Cyber_Defence_Centre_of_Excellence_%2853998864302%29.jpg"
+imageCredit: "Tony Webster, <a href=\"https://commons.wikimedia.org/wiki/File:CCDCOE_in_Tallinn_Estonia_-_NATO_Cooperative_Cyber_Defence_Centre_of_Excellence_(53998864302).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cyberwarfare"
 lastUpdated: "2026-03-11"
@@ -111,6 +112,11 @@ USCYBERCOM은 2009년 하위 통합사령부로 설립되어 2018년 5월 4일 �
 
 BSI는 BSI법(BSI-Gesetz)에 따라 설립되어 민간 핵심 인프라 보호를 위한 국가 사이버보안 당국으로 기능한다. BSI는 연방행정부 컴퓨터비상대응팀(CERT-Bund)을 운영하고, 국가 사이버 위협 환경을 평가하는 연간 "독일의 IT 보안 현황"(Die Lage der IT-Sicherheit in Deutschland) 보고서를 발간한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9d/Bonn_BSI.jpg" alt="본의 연방정보보안청(BSI) 건물" loading="lazy" />
+<figcaption>본의 연방정보보안청(BSI)은 민간 핵심기반시설을 담당하는 독일의 국가 사이버보안 기관으로 CERT-Bund를 운영한다.<span class="credit">Qualle, <a href="https://commons.wikimedia.org/wiki/File:Bonn_BSI.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 공세적 사이버 능력
 
 독일의 공세적 사이버 능력 개발은 법적 신중함과 제도적 복잡성을 특징으로 한다. 2017년에 설립된 보안분야정보기술중앙청(Zentrale Stelle für Informationstechnik im Sicherheitsbereich, ZITiS)은 연방 보안 기관을 위한 도구와 능력을 개발한다. 그러나 정보 기관(BND, BfV)의 정보 목적 공세적 사이버 도구 사용과 연방군의 군사 작전 목적 사용은 서로 다른 법적 권한과 감독 메커니즘을 수반한다.
@@ -121,6 +127,11 @@ BSI는 BSI법(BSI-Gesetz)에 따라 설립되어 민간 핵심 인프라 보호�
 - **연방의회 해킹(2015년):** 러시아 GRU(APT28/Fancy Bear)에 귀속; 메르켈 총리의 이메일 계정을 포함한 의회 IT 네트워크 침해
 - **연방외무부 침해(2017-2018년):** 러시아 그룹 Turla/Snake에 귀속
 - **뒤셀도르프 병원 공격(2020년):** 뒤셀도르프 대학병원에 대한 랜섬웨어 공격으로, 환자 사망에 기여한 것으로 추정되는 최초의 사이버 공격
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="연방의회가 있는 베를린 제국의회 의사당" loading="lazy" />
+<figcaption>러시아 GRU 소속 APT28의 소행으로 지목된 2015년 연방의회 해킹은 의회 IT 네트워크를 장악했다.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## ECHR 및 EU / 국제
 
@@ -155,6 +166,11 @@ NATO는 2016년 7월 바르샤바 정상회의에서 육·해·공·우주와 �
 ### EU NIS2 지침
 
 Directive (EU) 2022/2555(NIS2 지침)는 2024년 10월 18일부터 적용되며, EU 전역의 사이버보안 요건을 대폭 강화하여 대상 기관의 범위를 확대하고, 더 엄격한 사고 보고 의무(24시간 내 초기 통보)를 부과하며, 공급망 위험 평가를 요구하고, 최대 1,000만 유로 또는 전 세계 연간 매출액의 2퍼센트에 달하는 행정 과징금을 설정한다. 이 지침은 ENISA(EU 사이버보안청)의 권한을 강화하고 EU 사이버 위기 연락 조직 네트워크(CyCLONe)를 설립한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩" loading="lazy" />
+<figcaption>2024년 10월 18일부터 적용된 NIS2 지침은 EU의 사이버보안 의무를 확대하고 24시간 내 초기 사고 보고를 도입했다.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 국가안보 위협으로서의 랜섬웨어
 

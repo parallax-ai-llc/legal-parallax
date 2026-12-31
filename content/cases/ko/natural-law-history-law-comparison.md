@@ -4,7 +4,8 @@ name: "자연법: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사"
 occupation: ["법사학", "비교법", "법철학"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Carlo_Crivelli_007.jpg/1280px-Carlo_Crivelli_007.jpg"
+imageCredit: "Carlo Crivelli, <a href=\"https://commons.wikimedia.org/wiki/File:Carlo_Crivelli_007.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Natural_law"
 lastUpdated: "2026-03-16"
@@ -39,11 +40,21 @@ lastUpdated: "2026-03-16"
 
 아리스토텔레스(기원전 384-322년)는 *니코마코스 윤리학*(V.7, 1134b-1135a)에서 자연적 정의(physikon dikaion)와 규약적 정의(nomikon dikaion)를 구별하면서 자연적 정의에 대한 가장 체계적인 고대의 논의를 제공하였다. 아리스토텔레스에 따르면 자연적 정의는 "어디에서나 동일한 타당성을 가지며, 우리가 그것을 수용하느냐 않느냐에 의존하지 않는다." 그의 *수사학*(I.13, 1373b)에서 아리스토텔레스는 소포클레스의 *안티고네*를 인간의 법령보다 상위의 "기록되지 않고 불변하는 법"의 존재를 예시하는 것으로 원용하였다. 사물에 자연적 목적(telos)이 있으며 그를 향해 방향 지워진다는 아리스토텔레스의 목적론적 틀은 후대의 자연법 이론, 특히 토마스주의 전통의 기초가 되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg/1280px-%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg" alt="라파엘로의 「아테네 학당」" loading="lazy" />
+<figcaption>라파엘로, 「아테네 학당」(1509~1511). 가운데에 플라톤과 아리스토텔레스가 서 있다.<span class="credit">Raphael, <a href="https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 스토아 철학과 키케로
 
 스토아 철학자들은 자연법을 아리스토텔레스적 구별에서 포괄적 우주론적 교리로 변혁시켰다. 키티온의 제논(기원전 약 334-262년), 클레안테스, 특히 크리시포스는 우주에 만연하는 보편적 로고스의 관념을 발전시켰으며, 인간의 이성은 그 일편이었다. 자연에 따라 사는 것(kata physin)이 최고의 윤리적 명령이었으며, 법은 적절히 이해하면 "자연에 합치하는 올바른 이성"(recta ratio naturae congruens)이었다.
 
 마르쿠스 툴리우스 키케로(기원전 106-43년)는 비할 데 없는 웅변으로 스토아적 자연법 이론을 로마 법적 전통에 전달하였다. *국가론*(De Re Publica, III.22.33)에서 키케로는 고전적 정식화를 천명하였다: "참된 법은 자연에 합치하는 올바른 이성이다; 그것은 보편적으로 적용되고, 불변이며 영원하다; 그것은 명령으로 의무를 소환하고, 금지로 악행을 막는다... 이 법을 변경하려 시도하는 것은 죄이며, 그 일부를 폐지하려는 것도 허용되지 않으며, 그것을 전적으로 폐기하는 것은 불가능하다." *법률론*(De Legibus, I.6.18-19)에서 키케로는 신과 인간이 공유하는 이성적 본성에 자연법의 근거를 두면서, 정의는 단지 규약적인 것이 아니라 자연 자체에 뿌리를 두고 있다고 주장하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/M._Tullius_Cicero%2C_Capitoline_Museum%2C_Rome.jpg/1280px-M._Tullius_Cicero%2C_Capitoline_Museum%2C_Rome.jpg" alt="카피톨리니 박물관의 키케로 흉상" loading="lazy" />
+<figcaption>로마 카피톨리니 박물관의 마르쿠스 툴리우스 키케로 흉상.<span class="credit">Wilfredor, <a href="https://commons.wikimedia.org/wiki/File:M._Tullius_Cicero,_Capitoline_Museum,_Rome.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### 로마 법학
 
@@ -58,6 +69,11 @@ lastUpdated: "2026-03-16"
 공자(孔子, 기원전 551-479년)는 예(禮) -- 의례적 적절함, 관습적 규범, 인간 관계의 자연적 질서화를 포괄하는 개념 -- 를 중심으로 한 사회적·도덕적 질서의 비전을 천명하였다. 서양의 자연법과 동일하지는 않으나, 예는 유사하게 기능한다: 통치자의 명령과 독립적으로 존재하며 실정법(법 法)이 측정되어야 할 규범적 질서를 나타낸다. *논어*(論語, 2.3)에서 공자는 법과 처벌에 의한 통치를 덕(德)과 예에 의한 통치와 유명하게 대비시키며, 오직 후자만이 진정한 도덕적 변화를 낳는다고 주장하였다.
 
 맹자(孟子, 기원전 약 372-289년)는 인간 본성의 타고난 선함(性善)을 주장하면서 자연법에 대한 가장 강력한 유교적 병행물을 제공하였다. *맹자*(2A.6)에서 그는 모든 인간이 네 가지 타고난 도덕적 단초(四端)를 지닌다고 주장하였다: 측은지심(仁), 수오지심(義), 사양지심(禮), 시비지심(智). 방해받지 않으면 자연스럽게 자라나는 씨앗처럼, 이러한 타고난 성향은 인간 본성 자체에 기입된 자연적 도덕법을 구성한다 -- 이는 서양 및 이슬람의 자연법과 피트라 개념에 대한 주목할 만한 병행이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Konfuzius-1770.jpg" alt="공자의 전통 초상" loading="lazy" />
+<figcaption>예(禮)의 가르침으로 동아시아의 자연 질서관을 형성한 공자의 전통 초상.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Konfuzius-1770.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 신유교의 종합
 
@@ -122,6 +138,11 @@ lastUpdated: "2026-03-16"
 
 Hugo Grotius(1583-1645)는 전통적으로 자연법의 세속화를 이룬 인물로 인정되며, *전쟁과 평화의 법에 관하여*(De Iure Belli ac Pacis, 1625)에서 자연법은 "극도의 악 없이는 양보할 수 없는 것이지만 -- 하느님이 존재하지 않는다고 양보하더라도"(etiamsi daremus non esse Deum) 타당성을 유지할 것이라고 유명하게 진술하였다. 이 가설이 그로티우스에 독창적인 것은 아니었으나(수아레스와 리미니의 그레고리우스가 유사한 논변을 전개), 자연법의 국제 관계에 대한 체계적 적용 -- 전쟁과 평화의 권리, 해양의 자유, 조약 의무 -- 은 자연법을 신흥 국제 법질서의 기초로 확립하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/80/Michiel_Jansz_van_Mierevelt_-_Hugo_Grotius.jpg" alt="미힐 판 미레벨트가 그린 휘호 흐로티위스" loading="lazy" />
+<figcaption>미힐 얀스 판 미레벨트가 그린 휘호 흐로티위스.<span class="credit">Michiel Jansz. van Mierevelt, <a href="https://commons.wikimedia.org/wiki/File:Michiel_Jansz_van_Mierevelt_-_Hugo_Grotius.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 푸펜도르프, 토마지우스, 볼프
 
 사무엘 폰 푸펜도르프(1632-1694)는 *자연법과 만민법에 대하여*(De Iure Naturae et Gentium, 1672)에서 그로티우스적 합리주의와 도덕적 의무의 원천으로서의 하느님에 대한 의지주의적 강조를 결합한 포괄적 자연법 체계를 발전시켰다. 그의 저작은 프로테스탄트 유럽 전역에서 법학 교육을 형성하는 데 매우 영향력이 있었다.
@@ -133,6 +154,11 @@ Hugo Grotius(1583-1645)는 전통적으로 자연법의 세속화를 이룬 인�
 ### 로크와 자연권
 
 존 로크(1632-1704)는 *통치이론*(Two Treatises of Government, 1689)에서 자연법을 자연권 이론으로 변혁시켰다. 제2논문(제2장)에서 로크는 자연법에 의해 지배되는 자연 상태를 상정하였으며, 그 안에서 모든 사람은 생명, 자유, 재산에 대한 자연권을 보유하였다. 정부는 오직 피치자의 동의에 의해서만 존재하며, 보호하기 위해 설립된 자연권에 의해 제한된다. 로크의 정식화는 자연적 의무(근대 이전의 지배적 구성)에서 자연권으로 강조점을 전환한 혁명적인 것이었으며, 미국 독립선언서, 버지니아 권리장전, 그리고 자유주의적 입헌주의의 더 넓은 전통을 직접 형성하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Godfrey_Kneller_-_Portrait_of_John_Locke_%28Hermitage%29.jpg/1280px-Godfrey_Kneller_-_Portrait_of_John_Locke_%28Hermitage%29.jpg" alt="고드프리 넬러가 그린 존 로크" loading="lazy" />
+<figcaption>고드프리 넬러가 그린 존 로크(1697).<span class="credit">Godfrey Kneller, <a href="https://commons.wikimedia.org/wiki/File:Godfrey_Kneller_-_Portrait_of_John_Locke_(Hermitage).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 자연법-실증주의 논쟁
 
@@ -149,6 +175,11 @@ Hugo Grotius(1583-1645)는 전통적으로 자연법의 세속화를 이룬 인�
 에드워드 코크 경(1552-1634)은 *보넘 박사 사건*(Dr. Bonham's Case, 1610, 8 Co. Rep. 114a)에서의 유명한 격언으로 자연법을 원용하였다: "의회 법률이 보통의 권리와 이성에 반하거나, 모순되거나, 이행이 불가능한 경우, 보통법이 이를 통제하고 그러한 법률을 무효로 판단할 것이다." 이 진술의 헌법적 의의는 여전히 논쟁 중이나, 미국의 사법심사 법리에 영향을 미쳤다.
 
 윌리엄 블랙스톤 경(1723-1780)은 *영국법 주해*(Commentaries on the Laws of England, 1765-69, 서론 제2절)에서 보통법의 고전적 자연법적 입장을 천명하였다: "이 자연법은 인류와 동시에 존재하고 하느님 자신에 의해 명령된 것으로서, 물론 다른 어떤 법보다 의무에서 상위이다. 그것은 모든 나라에서, 모든 시대에 전 세계를 구속한다: 이에 반하는 인간의 법은 어떤 효력도 없다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Sir_William_Blackstone_from_NPG.jpg/1280px-Sir_William_Blackstone_from_NPG.jpg" alt="윌리엄 블랙스톤 초상" loading="lazy" />
+<figcaption>「영국법 주해(Commentaries on the Laws of England)」(1765~1769)의 저자 윌리엄 블랙스톤.<span class="credit">Unidentified painter, <a href="https://commons.wikimedia.org/wiki/File:Sir_William_Blackstone_from_NPG.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 20세기의 부활
 

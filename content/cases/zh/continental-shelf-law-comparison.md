@@ -4,7 +4,8 @@ name: "大陆架划界：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "海洋法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Nordsee_One_Offshore_Windpark.jpg/1280px-Nordsee_One_Offshore_Windpark.jpg"
+imageCredit: "Capmat007, <a href=\"https://commons.wikimedia.org/wiki/File:Nordsee_One_Offshore_Windpark.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Continental_shelf"
 lastUpdated: "2026-03-16"
@@ -38,11 +39,21 @@ lastUpdated: "2026-03-16"
 
 《日本国和大韩民国关于共同开发邻接两国的南部大陆架部分的协定》（한일대륙붕공동개발협정），于1974年1月30日签署，1978年6月22日生效，在东中国海设立了约82,000平方公里的共同开发区（JDZ）。该协定初始期限为50年，将于2028年届满，规定对油气资源的共同勘探和开发以及成本和收益的均分。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Japan_Korea_JDZ_K.png" alt="韩日共同开发区地图" loading="lazy" />
+<figcaption>依据1974年韩日协定（1978年6月22日生效）设立的共同开发区涵盖两国之间大陆架的南部区域。<span class="credit">Garam, <a href="https://commons.wikimedia.org/wiki/File:Japan_Korea_JDZ_K.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 中国一直抗议该共同开发区侵占了其大陆架，认为该协定是在未经中国参与的情况下就中国基于自然延伸主张主权权利的区域达成的。共同开发区协定即将于2028年届满，引发了大量外交活动，三国必须决定是否延长、重新谈判或终止该安排。
 
 ### 独岛/竹岛与大陆架划界
 
 独岛（독도，日语：竹岛/たけしま）的主权争端直接影响东海/日本海的大陆架划界。韩国对独岛保持实际控制，并主张这些地物依据UNCLOS第76条产生完整的大陆架权利。日本争议韩国的主权，并主张即使主权归属确定，这些地物也只能产生有限的海域。国际法院未裁决此争端，韩国拒绝日本提交国际法院的提议。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Dokdo_Photo.jpg" alt="独岛（竹岛）" loading="lazy" />
+<figcaption>围绕独岛（竹岛）的主权争端直接影响东海（日本海）的大陆架划界。<span class="credit">Rachouette, teacher in Seoul, SOUTH KOREA at en:Windows Live, <a href="https://commons.wikimedia.org/wiki/File:Dokdo_Photo.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### CLCS申请
 
@@ -98,6 +109,11 @@ lastUpdated: "2026-03-16"
 ### 北海大陆架案（国际法院，1969年）
 
 北海大陆架案（Federal Republic of Germany/Denmark; Federal Republic of Germany/Netherlands, ICJ Reports 1969, p. 3）代表了关于大陆架划界的开创性司法裁决。这些案件源于德国对1958年《日内瓦大陆架公约》第6条规定的等距离方法的异议，该方法因德国凹形海岸线构造将使德国处于不利地位。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/La_haye_palais_paix_jardin_face.JPG/1280px-La_haye_palais_paix_jardin_face.JPG" alt="国际法院所在地海牙和平宫" loading="lazy" />
+<figcaption>设在和平宫的国际法院在北海大陆架案（1969年）中认定德国并无接受等距离方法的义务，并要求依公平原则通过协议划界。<span class="credit">Velvet, <a href="https://commons.wikimedia.org/wiki/File:La_haye_palais_paix_jardin_face.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 国际法院以11票对6票认定，1958年公约第6条的等距离/特殊情况规则尚未成为习惯国际法规则，划界必须"依据公平原则，并考虑所有相关情况，通过协议进行"。法院确定了实现公平结果的若干相关因素，包括海岸线的一般构造、陆架区域的自然和地质结构以及自然延伸原则。
 

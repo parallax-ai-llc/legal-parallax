@@ -4,7 +4,8 @@ name: "Immunity of International Organizations: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "International Institutional Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/United_Nations_Headquarters%2C_seen_from_an_NYC_Ferry_on_the_East_River.jpg/1280px-United_Nations_Headquarters%2C_seen_from_an_NYC_Ferry_on_the_East_River.jpg"
+imageCredit: "Jdforrester, <a href=\"https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters,_seen_from_an_NYC_Ferry_on_the_East_River.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Immunity_of_international_organizations"
 lastUpdated: "2026-03-16"
@@ -38,6 +39,11 @@ Article 3 of the 2013 Act establishes that international organizations designate
 
 The Green Climate Fund, the principal multilateral climate finance mechanism established under the UNFCCC, is headquartered in Songdo International City, Incheon, South Korea. The Agreement between the Republic of Korea and the Green Climate Fund Regarding the Headquarters of the Green Climate Fund (GCF Headquarters Agreement, 2013) grants the GCF immunity from jurisdiction and legal process (Article 4), inviolability of premises, archives, and communications (Articles 5-7), fiscal privileges including tax exemptions (Article 8), and privileges and immunities for GCF officials including immunity from legal process for acts performed in their official capacity (Article 10).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Songdo_International_Business_District_11.JPG/1280px-Songdo_International_Business_District_11.JPG" alt="Songdo International Business District, Incheon" loading="lazy" />
+<figcaption>Songdo International Business District in Incheon, where the Green Climate Fund is headquartered under its 2013 headquarters agreement with Korea.<span class="credit">Piotrus, <a href="https://commons.wikimedia.org/wiki/File:Songdo_International_Business_District_11.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 The GCF Headquarters Agreement follows the standard model for international organization headquarters agreements but includes specific provisions reflecting Korean legal requirements, including arrangements for employment of local staff, social security, and coordination with Korean immigration authorities for staff and delegates.
 
 ### Global Green Growth Institute (GGGI)
@@ -69,6 +75,11 @@ The IOIA currently applies to over 80 international organizations designated by 
 ### Jam v. International Finance Corporation (2019)
 
 The Supreme Court's decision in Jam v. International Finance Corporation, 586 U.S. 199 (2019), fundamentally reshaped the law of international organization immunity in the United States. The case arose from claims by Indian fishermen and farmers alleging environmental and social harm caused by a coal-fired power plant in Gujarat, India, financed by the IFC (a World Bank Group institution).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/International_Finance_Corporation_headquarters.jpg/1280px-International_Finance_Corporation_headquarters.jpg" alt="International Finance Corporation headquarters in Washington, D.C." loading="lazy" />
+<figcaption>Headquarters of the International Finance Corporation, defendant in Jam v. IFC (2019), where the Supreme Court held that international organizations enjoy only restrictive immunity.<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:International_Finance_Corporation_headquarters.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 The central question was whether the IOIA's grant of "the same immunity from suit... as is enjoyed by foreign governments" incorporated the restrictive immunity regime of the Foreign Sovereign Immunities Act (FSIA, 28 U.S.C. Section 1602 et seq.), including its exceptions for commercial activity (Section 1605(a)(2)), torts (Section 1605(a)(5)), and other categories. In a 7-1 decision authored by Chief Justice Roberts, the Court held that the IOIA's reference to foreign government immunity is a reference to the immunity that foreign governments currently enjoy, not to the absolute immunity they enjoyed in 1945 when the IOIA was enacted. Because foreign government immunity shifted from absolute to restrictive with the passage of the FSIA in 1976, international organizations now enjoy the same restrictive immunity.
 
@@ -105,6 +116,11 @@ Germany is a party to the General Convention on the Privileges and Immunities of
 
 The European Patent Office, headquartered in Munich with branches in The Hague, Berlin, and Vienna, has been the focus of some of the most contentious litigation regarding organizational immunity and employee rights. The EPO's internal governance and staff management practices have generated numerous disputes, including challenges to disciplinary proceedings, salary adjustments, and labor relations policies.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/20230410_European_Patent_Office_Munich.jpg/1280px-20230410_European_Patent_Office_Munich.jpg" alt="European Patent Office in Munich" loading="lazy" />
+<figcaption>The European Patent Office in Munich, whose immunity from German labor courts has been tested repeatedly before the Federal Constitutional Court.<span class="credit">Flocci Nivis, <a href="https://commons.wikimedia.org/wiki/File:20230410_European_Patent_Office_Munich.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 The EPO is governed by the European Patent Convention (EPC) and enjoys immunity from domestic jurisdiction under its Headquarters Agreement with Germany (Protocol on Privileges and Immunities, 1977). The Administrative Tribunal of the International Labour Organization (ILOAT) serves as the EPO's external administrative tribunal for staff disputes. German courts have generally upheld the EPO's immunity, but the Bundesverfassungsgericht has indicated that immunity cannot be absolute where no reasonable alternative remedy exists.
 
 In the landmark decision of the Bundesverfassungsgericht of November 13, 2020 (2 BvR 1845/18 and 2 BvR 2100/18), the Court addressed the immunity of the EPO in the context of labor protests by EPO staff. The Court held that the immunity of international organizations under international law does not automatically preclude German courts from exercising jurisdiction over claims arising from the organization's activities on German territory when fundamental rights are at stake. The Court emphasized that the right to effective legal protection under Article 19(4) of the Basic Law requires that adequate alternative dispute resolution mechanisms exist within the organization.
@@ -112,6 +128,11 @@ In the landmark decision of the Bundesverfassungsgericht of November 13, 2020 (2
 ### European Central Bank
 
 The ECB, headquartered in Frankfurt am Main, enjoys privileges and immunities under the Protocol on the Privileges and Immunities of the European Union (Protocol No. 7 to the Treaties). As an EU institution, the ECB's immunity is governed by EU law rather than the general international law framework applicable to other international organizations. The CJEU has jurisdiction over disputes involving the ECB, including staff disputes (under the EU Civil Service Tribunal, now the General Court) and challenges to ECB regulatory decisions.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg/1280px-European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg" alt="European Central Bank in Frankfurt" loading="lazy" />
+<figcaption>The European Central Bank in Frankfurt, whose privileges and immunities derive from the EU Protocol on Privileges and Immunities.<span class="credit">Norbert Nagel, <a href="https://commons.wikimedia.org/wiki/File:European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Access to Justice Requirements
 
@@ -142,6 +163,11 @@ The Waite and Kennedy test -- requiring "reasonable alternative means" of legal 
 ### Stichting Mothers of Srebrenica v. Netherlands (2013)
 
 In Stichting Mothers of Srebrenica v. Netherlands (Application No. 65542/12, Decision of June 11, 2013), the Court considered whether the Netherlands' recognition of the United Nations' immunity in a case brought by relatives of victims of the Srebrenica massacre (July 1995) violated Article 6(1). The applicants argued that the UN's absolute immunity, combined with the absence of any effective alternative remedy for their claims, rendered the immunity incompatible with their right of access to a court.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Srebrenica_Potocari_Memorial_2.JPG/500px-Srebrenica_Potocari_Memorial_2.JPG" alt="Srebrenica-Potočari Memorial" loading="lazy" />
+<figcaption>The Srebrenica-Potočari Memorial; in Mothers of Srebrenica v. Netherlands (2013) the ECHR upheld the UN's immunity from suit over the 1995 massacre.<span class="credit">Dans-eng, <a href="https://commons.wikimedia.org/wiki/File:Srebrenica_Potocari_Memorial_2.JPG">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 The Court declared the application inadmissible, holding that the recognition of UN immunity served the legitimate aim of ensuring the proper functioning of the organization and did not disproportionately restrict the applicants' right of access to a court. The Court emphasized the special position of the UN as the preeminent universal international organization and stated that "the attribution of immunity to the UN served a legitimate aim and was not disproportionate" even in the absence of an alternative remedy. This decision has been criticized by scholars who argue that it creates a gap in legal protection for victims of serious human rights violations by UN forces.
 

@@ -4,7 +4,8 @@ name: "Judicial Torture: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Human Rights Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Cesare_Beccaria.jpg"
+imageCredit: "Eliseo Sala, <a href=\"https://commons.wikimedia.org/wiki/File:Cesare_Beccaria.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Judicial_torture"
 lastUpdated: "2026-03-16"
@@ -192,6 +193,11 @@ The most common methods of judicial torture in Continental Europe included:
 4. **Leg screws (Beinschrauben/Spanische Stiefel, "Spanish boots"):** Metal or wooden vises applied to the shins.
 5. **Water torture:** Forced ingestion of water, or dripping of water onto the forehead.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/De_Constitutio_criminalis_Carolina_%281533%29_001.jpg" alt="Title page of the Constitutio Criminalis Carolina (1533), the imperial criminal code that regulated judicial torture." loading="lazy" />
+<figcaption>Title page of the Constitutio Criminalis Carolina (1533), the imperial criminal code that regulated judicial torture.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:De_Constitutio_criminalis_Carolina_(1533)_001.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### The Enlightenment Abolition Movement
 
 The abolition of judicial torture was one of the signature achievements of the European Enlightenment.
@@ -237,6 +243,11 @@ Despite the common law's formal rejection of torture, the Tudor and Stuart monar
 - **Habeas Corpus Act (1679):** By strengthening the writ of habeas corpus, this act reinforced the procedural protections against arbitrary detention and coerced interrogation.
 
 **Sir William Blackstone (Commentaries on the Laws of England, 1765-1769):** Blackstone declared that "the rack is an engine of state, not of law." He argued that the common law had never authorized judicial torture, that its use under prerogative was an abuse, and that the right against self-incrimination (nemo tenetur seipsum accusare) was fundamental to English liberty.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/White_Tower%2C_Tower_of_London.jpg" alt="The White Tower of the Tower of London, the principal site of torture under royal warrant in England." loading="lazy" />
+<figcaption>The White Tower of the Tower of London, the principal site of torture under royal warrant in England.<span class="credit">kazuh from Tokyo, Japan, <a href="https://commons.wikimedia.org/wiki/File:White_Tower,_Tower_of_London.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## Historical Significance and Modern Legacy
 

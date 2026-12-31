@@ -4,7 +4,8 @@ name: "Wissenschaftsfreiheit: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Bildungsrecht", "Verfassungsrecht", "Arbeitsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Frontansicht_des_Hauptgeb%C3%A4udes_der_Humboldt-Universit%C3%A4t_in_Berlin.jpg/1280px-Frontansicht_des_Hauptgeb%C3%A4udes_der_Humboldt-Universit%C3%A4t_in_Berlin.jpg"
+imageCredit: "Christian Wolf ( www.c-w-design.de ), <a href=\"https://commons.wikimedia.org/wiki/File:Frontansicht_des_Hauptgeb%C3%A4udes_der_Humboldt-Universit%C3%A4t_in_Berlin.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Academic_freedom"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Die Wissenschaftsfreiheit -- das Recht von Wissenschaftlern, Forschern und Bildu
 Die Wissenschaftsfreiheit in Südkorea wird durch mehrere Verfassungsbestimmungen geschützt:
 
 **Artikel 22(1) Verfassung:** "Alle Bürger genießen die Freiheit von Wissenschaft und Kunst (모든 국민은 학문과 예술의 자유를 가진다)." Das Verfassungsgericht Koreas hat diese Bestimmung dahingehend ausgelegt, dass sie die Forschungsfreiheit, die Lehrfreiheit und die Freiheit zur Veröffentlichung von Forschungsergebnissen umfasst.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Seoul_National_University_Main_Gate_at_Night.jpg" alt="Das Haupttor der Seoul National University." loading="lazy" />
+<figcaption>Das Haupttor der Seoul National University.<span class="credit">Lawlite, <a href="https://commons.wikimedia.org/wiki/File:Seoul_National_University_Main_Gate_at_Night.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Artikel 31(4) Verfassung:** "Die Autonomie der Hochschulen und die Professionalität der Bildung werden unter den gesetzlich bestimmten Bedingungen gewährleistet (대학의 자율성은 법률이 정하는 바에 의하여 보장된다)." Diese Bestimmung begründet die verfassungsrechtliche Grundlage der Hochschulautonomie.
 
@@ -61,6 +67,11 @@ Eine anhaltende Herausforderung für die Wissenschaftsfreiheit in Südkorea ergi
 ### Rechtsrahmen
 
 Die Wissenschaftsfreiheit in den Vereinigten Staaten wird in der Verfassung nicht ausdrücklich erwähnt, sondern wurde vom Supreme Court richterlich aus dem First Amendment abgeleitet.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Harvard_Yard_im_Sommer.jpg/1280px-Harvard_Yard_im_Sommer.jpg" alt="Der Harvard Yard der Harvard University in Cambridge, Massachusetts." loading="lazy" />
+<figcaption>Der Harvard Yard der Harvard University in Cambridge, Massachusetts.<span class="credit">Marco Almbauer, <a href="https://commons.wikimedia.org/wiki/File:Harvard_Yard_im_Sommer.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Zentrale Entscheidungen des Supreme Court
 
@@ -92,6 +103,11 @@ Das 1940 Statement of Principles on Academic Freedom and Tenure der American Ass
 ### Rechtsrahmen
 
 Deutschland bietet den stärksten verfassungsrechtlichen Schutz der Wissenschaftsfreiheit unter den untersuchten Rechtsordnungen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Bibliothek und Sitzungssaal des Bundesverfassungsgerichts in Karlsruhe." loading="lazy" />
+<figcaption>Bibliothek und Sitzungssaal des Bundesverfassungsgerichts in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Artikel 5 Abs. 3 Grundgesetz:** "Kunst und Wissenschaft, Forschung und Lehre sind frei." Anders als Artikel 5 Abs. 1 (Meinungsfreiheit) und Abs. 2 (Pressefreiheit) enthält Artikel 5 Abs. 3 keine ausdrückliche Schrankenklausel (Gesetzesvorbehalt). Das Bundesverfassungsgericht hat festgestellt, dass die Wissenschaftsfreiheit nur durch andere Verfassungswerte gleichen oder höheren Ranges eingeschränkt werden kann, nicht durch einfaches Gesetzesrecht.
 
@@ -125,6 +141,11 @@ Ein wachsendes Anliegen im Diskurs über die deutsche Wissenschaftsfreiheit ist 
 ### EU-Grundrechtecharta
 
 **Artikel 13:** "Kunst und wissenschaftliche Forschung sind frei. Die akademische Freiheit wird geachtet." Dies ist die einzige Bestimmung unter den vier Rechtsordnungen, die "akademische Freiheit" ausdrücklich in einem verfassungsrechtlichen oder quasi-verfassungsrechtlichen Text benennt (neben Deutschlands implizitem Schutz durch die Wissenschaftsfreiheit).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/N%C3%A1dor_Street_9%2C_Central_European_University_Front.jpg" alt="Das Gebäude der Central European University in der Nádor-Straße in Budapest; Ungarns Hochschulgesetz von 2017 zwang die CEU, ihre US-akkreditierten Studiengänge nach Wien zu verlegen." loading="lazy" />
+<figcaption>Das Gebäude der Central European University in der Nádor-Straße in Budapest; Ungarns Hochschulgesetz von 2017 zwang die CEU, ihre US-akkreditierten Studiengänge nach Wien zu verlegen.<span class="credit">Ok2play, <a href="https://commons.wikimedia.org/wiki/File:N%C3%A1dor_Street_9%2C_Central_European_University_Front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### EMRK -- Artikel 10 (Meinungsfreiheit)
 

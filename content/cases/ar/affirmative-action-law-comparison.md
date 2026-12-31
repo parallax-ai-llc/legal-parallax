@@ -4,7 +4,8 @@ name: "العمل الإيجابي: تحليل قانوني مقارن عبر ا
 date: "2026-03-11"
 nationality: "مقارن"
 occupation: ["القانون الدستوري", "قانون المساواة", "قانون العمل"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Students_for_Fair_Admissions_Rally.jpg/1280px-Students_for_Fair_Admissions_Rally.jpg"
+imageCredit: "Whoisjohngalt, <a href=\"https://commons.wikimedia.org/wiki/File:Students_for_Fair_Admissions_Rally.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Affirmative_action"
 lastUpdated: "2026-03-11"
@@ -29,6 +30,11 @@ lastUpdated: "2026-03-11"
 ### الإطار القانوني
 
 تُهيكل برامج العمل الإيجابي في كوريا الجنوبية حول فئات محددة من الحرمان بدلاً من العرق أو الإثنية، مما يعكس التجانس العرقي النسبي للبلاد.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="مبنى الجمعية الوطنية في يويدو بسيول." loading="lazy" />
+<figcaption>مبنى الجمعية الوطنية في يويدو بسيول.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### حصة توظيف ذوي الإعاقة (장애인 의무고용)
 
@@ -58,6 +64,11 @@ lastUpdated: "2026-03-11"
 
 قضى قرار المحكمة العليا بأغلبية 6-3 بأن برامج القبول المراعية للعرق في كلية هارفارد وجامعة كارولينا الشمالية تنتهك بند المساواة في الحماية. قضى رأي الأغلبية لرئيس القضاة Roberts بأن البرامج: (1) استخدمت العرق كعامل سلبي؛ (2) عملت كموازنة عرقية؛ (3) افتقرت إلى ارتباط ذي معنى بين الوسائل المستخدمة وأهداف التنوع التعليمي؛ (4) لم يكن لها نقطة نهاية منطقية. أنهى القرار فعلياً القبول المراعي للعرق في التعليم العالي الأمريكي.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="مبنى المحكمة العليا الأمريكية في واشنطن العاصمة." loading="lazy" />
+<figcaption>مبنى المحكمة العليا الأمريكية في واشنطن العاصمة.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### الأمر التنفيذي 11246 وإلغاؤه
 
 ألغى الأمر التنفيذي 14173 للرئيس ترامب (يناير 2025) الأمر التنفيذي 11246 (1965) الذي كان يتطلب من المتعاقدين الفيدراليين اتخاذ "عمل إيجابي" لضمان عدم التمييز.
@@ -67,6 +78,11 @@ lastUpdated: "2026-03-11"
 ### حصص النوع الاجتماعي في حوكمة الشركات
 
 **FüPoG I (2015):** يتطلب من الشركات المدرجة الخاضعة للمشاركة المشتركة الكاملة (حوالي 100 شركة) الحفاظ على حد أدنى من تمثيل 30% لكل جنس في مجالس الإشراف (Aufsichtsräte). عدم الامتثال يؤدي إلى عقوبة "الكرسي الفارغ" (leerer Stuhl): تظل مقاعد مجلس الإشراف التي كان يجب ملؤها بالجنس الأقل تمثيلاً شاغرة.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="مبنى الرايخستاغ في برلين، مقر البوندستاغ الألماني." loading="lazy" />
+<figcaption>مبنى الرايخستاغ في برلين، مقر البوندستاغ الألماني.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **FüPoG II (2021):** مدّد المتطلبات إلى مجالس الإدارة (Vorstände) للشركات المدرجة التي يزيد عدد موظفيها عن 2,000، مُتطلباً امرأة واحدة على الأقل في المجالس التي تضم أكثر من ثلاثة أعضاء.
 
@@ -79,6 +95,11 @@ lastUpdated: "2026-03-11"
 ### فقه محكمة العدل الأوروبية بشأن العمل الإيجابي
 
 **Kalanke v. Freie Hansestadt Bremen (C-450/93, 1995):** قضت المحكمة بأن قانون ولاية ألمانية يمنح أولوية تلقائية للنساء المؤهلات بالتساوي ينتهك توجيه المساواة في المعاملة لأنه ضمن أولوية مطلقة وغير مشروطة.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="محكمة العدل التابعة للاتحاد الأوروبي في لوكسمبورغ." loading="lazy" />
+<figcaption>محكمة العدل التابعة للاتحاد الأوروبي في لوكسمبورغ.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Marschall v. Land Nordrhein-Westfalen (C-409/95, 1997):** ميزت المحكمة عن Kalanke، مُؤيدةً قاعدة أولوية للنساء تتضمن شرط استثناء إنقاذي (Öffnungsklausel) يسمح بتفضيل المرشحين الذكور إذا مالت أسباب خاصة بالمرشح الفرد لصالحه.
 

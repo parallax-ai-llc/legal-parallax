@@ -4,7 +4,8 @@ name: "Equal Pay: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Labor Law", "Gender Equality", "Anti-Discrimination"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Lilly_Ledbetter_speaks_about_the_Paycheck_Fairness_Act.jpg/1280px-Lilly_Ledbetter_speaks_about_the_Paycheck_Fairness_Act.jpg"
+imageCredit: "Julia Brownley, <a href=\"https://commons.wikimedia.org/wiki/File:Lilly_Ledbetter_speaks_about_the_Paycheck_Fairness_Act.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Equal_pay_for_equal_work"
 lastUpdated: "2026-03-11"
@@ -105,6 +106,11 @@ Repeatedly introduced since 1997 but never enacted, the PFA would strengthen the
 
 Enacted in response to Ledbetter v. Goodyear Tire & Rubber Co., 550 U.S. 618 (2007), this Act provides that each discriminatory paycheck resets the statute of limitations for filing an equal pay claim. The Act effectively overturned the Supreme Court's restrictive holding that the limitations period began at the initial discriminatory pay-setting decision.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Women_of_the_US_Senate_with_Lilly_Ledbetter.jpg/1280px-Women_of_the_US_Senate_with_Lilly_Ledbetter.jpg" alt="Lilly Ledbetter with women senators of the U.S. Senate." loading="lazy" />
+<figcaption>Lilly Ledbetter with women senators of the U.S. Senate.<span class="credit">United States Senate - The Office of Mazie Hirono, <a href="https://commons.wikimedia.org/wiki/File:Women_of_the_US_Senate_with_Lilly_Ledbetter.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -139,6 +145,11 @@ The unadjusted gender pay gap in Germany was approximately 18 percent in 2023 (D
 
 In a landmark 2023 decision (8 AZR 450/21), the BAG held that an employer's payment of a higher salary to a male employee performing the same work as a female employee creates a presumption of sex discrimination under Section 22 AGG, shifting the burden of proof to the employer. The employer's assertion that the male employee had negotiated a higher salary did not constitute a sufficient non-discriminatory justification.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/26/Bundesarbeitsgericht.jpg" alt="The Federal Labour Court (Bundesarbeitsgericht) in Erfurt." loading="lazy" />
+<figcaption>The Federal Labour Court (Bundesarbeitsgericht) in Erfurt.<span class="credit">TomKidd, <a href="https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### EU Pay Transparency Directive 2023/970
@@ -165,6 +176,11 @@ Article 157 of the Treaty on the Functioning of the European Union enshrines the
 
 **Defrenne v. Sabena (No. 2) (Case 43/75, 1976):** The Court held that the equal pay principle has direct effect and can be relied upon by individuals against both public and private employers.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="The Court of Justice of the European Union in Luxembourg." loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Enderby v. Frenchay Health Authority (Case C-127/92, 1993):** The Court established that where statistics reveal an appreciable difference in pay between two jobs of equal value, one predominantly carried out by women and the other by men, the burden shifts to the employer to justify the differential.
 
 **K.B. v. National Health Service Pensions Agency (Case C-117/01, 2004):** The Court held that excluding transsexual persons from pension benefits constituted pay discrimination under Article 157 TFEU.
@@ -174,6 +190,11 @@ Article 157 of the Treaty on the Functioning of the European Union enshrines the
 ### ECHR
 
 The ECHR has addressed pay discrimination under Article 14 in conjunction with Article 1 of Protocol 1. In Andrle v. Czech Republic (Application No. 6268/08, 2011), the Court held that differential pension ages for men and women did not violate Article 14, recognizing that states may use positive measures to compensate for factual inequalities between men and women.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

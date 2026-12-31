@@ -4,7 +4,8 @@ name: "零工经济监管：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较"
 occupation: ["劳动法", "平台经济", "社会保障"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Uber_drivers_on_strike_at_Montparnasse%2C_Paris_3_February_2016.jpg/1280px-Uber_drivers_on_strike_at_Montparnasse%2C_Paris_3_February_2016.jpg"
+imageCredit: "Guilhem Vellut from Paris, France, <a href=\"https://commons.wikimedia.org/wiki/File:Uber_drivers_on_strike_at_Montparnasse,_Paris_3_February_2016.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gig_worker"
 lastUpdated: "2026-03-11"
@@ -73,6 +74,11 @@ lastUpdated: "2026-03-11"
 
 **Dynamex Operations West v. Superior Court (2018)：** 加利福尼亚最高法院采纳了根据州工资令确定雇员身份的ABC检验标准：除非雇用方证明(A)劳动者在控制和指示方面是自由的，(B)劳动者从事的工作在雇用方通常业务范围之外，且(C)劳动者通常从事独立建立的行业或职业，否则劳动者为雇员。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/California_State_Capitol.jpg/1280px-California_State_Capitol.jpg" alt="2019年通过AB 5法案的萨克拉门托加利福尼亚州议会大厦。" loading="lazy" />
+<figcaption>2019年通过AB 5法案的萨克拉门托加利福尼亚州议会大厦。<span class="credit">Ronbo76, Killiondude, <a href="https://commons.wikimedia.org/wiki/File:California_State_Capitol.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **AB 5（2019年）：** 将ABC检验法典化为默认分类标准。"B"要件对平台公司尤其具有挑战性，因为很难主张网约车司机从事的工作在网约车公司"通常业务范围之外"。
 
 **第22号提案（2020年）：** 由Uber、Lyft、DoorDash和Instacart出资2亿美元支持的投票提案，将基于应用的交通和配送网络公司从AB 5中豁免。第22号提案创建了一种混合的"附带福利的独立承包商"模式，保证工作时间内至少120%当地最低工资的收入、每周平均工作15小时以上的司机的医疗保险补贴，以及职业事故保险。2021年8月加利福尼亚高等法院宣布第22号提案违宪，但加利福尼亚上诉法院于2023年3月推翻该裁决，维持了该提案的有效性。
@@ -136,6 +142,11 @@ lastUpdated: "2026-03-11"
 
 委员会于2022年12月29日通过指南，澄清欧盟竞争法不妨碍处于与劳动者相当地位的独立自营者进行集体谈判。这解决了阻止被归类为自营职业者的平台劳动者进行集体协商的反垄断障碍。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="2024年通过《平台工作指令》的欧洲议会全体会议厅。" loading="lazy" />
+<figcaption>2024年通过《平台工作指令》的欧洲议会全体会议厅。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 欧盟法院
 
 **Uber BV v. Aslam案（英国最高法院，2021年）：** 虽然从技术上讲是脱欧后的英国案件，但英国最高法院一致裁定Uber司机为有权享受最低工资、带薪假期和其他保护的"劳动者"，该裁决在整个欧洲产生了影响。
@@ -145,6 +156,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲社会宪章
 
 欧洲社会权利委员会通过其对第1条（工作权）和第4条（公平报酬权）的解释处理了平台工作问题，认为各国必须确保平台劳动者不论其分类如何都能享有公平的工作条件。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="位于卢森堡的欧盟法院。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

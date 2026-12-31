@@ -4,7 +4,8 @@ name: "ヤミ金融：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "金融規制", "消費者保護"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg/1280px-Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg"
+imageCredit: "Quinten Metsys, <a href=\"https://commons.wikimedia.org/wiki/File:Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Loan_shark"
 lastUpdated: "2026-03-11"
@@ -83,6 +84,11 @@ lastUpdated: "2026-03-11"
 
 組織犯罪対策法（RICO、18 U.S.C. § 1962）は、組織的なヤミ金融業務に対して広く使用されてきた。RICOはラケッティア活動のパターンを要件とし、恐喝的信用取引はラケッティア活動の定義に含まれている。RICO有罪判決は、1件あたり20年以下の刑罰に加え、収益の没収が義務づけられている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/57/Mafioso_Joseph_Valachi_%28cropped%29.jpg" alt="1963年、米上院で高利貸しを含むマフィアの組織犯罪について証言したジョゼフ・ヴァラキ" loading="lazy" />
+<figcaption>1963年、米上院で高利貸しを含むマフィアの組織犯罪について証言したジョゼフ・ヴァラキ。<span class="credit">Warren K. Leffler, <a href="https://commons.wikimedia.org/wiki/File:Mafioso_Joseph_Valachi_(cropped).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 州の利息制限法
 
 州の利息制限法は大幅に異なる：
@@ -123,6 +129,11 @@ lastUpdated: "2026-03-11"
 
 BGB第138条2項は暴利的契約を当初から無効（nichtig）とする。借主は利息なしの元本のみを返済する義務を負う。裁判所はさらに、不当利得の原則（BGB第812条）に基づき、貸主に既に支払われた暴利的利息の返還を命じることができる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="暴利的な貸付を民法典138条により無効とする判例を形成した連邦通常裁判所(BGH)" loading="lazy" />
+<figcaption>暴利的な貸付を民法典138条により無効とする判例を形成した連邦通常裁判所(BGH)。<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### 刑罰構造
 
 | 犯罪行為 | 条文 | 刑罰 |
@@ -147,6 +158,11 @@ BGB第138条2項は暴利的契約を当初から無効（nichtig）とする。
 ### ECHR判例
 
 **Siliadin v. France (Application No. 73316/01, 2005)：** 主として強制労働の事件であるが、裁判所の債務奴隷――被害者が累積した債務により搾取的な関係に囚われる場合――の分析は、極端なヤミ金融に適用可能な原則を確立した。裁判所は、搾取的な経済関係から生じる隷従に対する第4条に基づく積極的義務を認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Chowdury and Others v. Greece (Application No. 21884/15, 2017)：** 裁判所は強制労働および人身売買を扱い、債務奴隷を伴う経済的搾取が第4条に違反することを認定した。伝統的なヤミ金融事件ではないが、この判決は、個人を隷従の状態に陥れる経済的搾取に対して国家が対処しなければならないことを補強した。
 

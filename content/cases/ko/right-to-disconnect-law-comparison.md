@@ -4,7 +4,8 @@ name: "연결차단권: 다국가 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["노동법", "디지털 권리", "일과 삶의 균형"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/European_Parliament_hemicycle.jpg/1280px-European_Parliament_hemicycle.jpg"
+imageCredit: "European Parliament, <a href=\"https://commons.wikimedia.org/wiki/File:European_Parliament_hemicycle.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_disconnect"
 lastUpdated: "2026-03-11"
@@ -106,6 +107,11 @@ FLSA의 면제 체계는 연결차단 보호에 상당한 공백을 만든다. �
 | 도이치 텔레콤 | 2015 | 비상시를 제외하고 관리자가 근무시간 외 직원에게 연락하는 것을 금지하는 경영 지침 |
 | 헨켈 | 2016 | 근무시간 외 이메일 기대를 제한하는 디지털 해독 정책 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Igm-verwaltung-ffm001.jpg/1280px-Igm-verwaltung-ffm001.jpg" alt="프랑크푸르트의 IG 메탈 본부." loading="lazy" />
+<figcaption>프랑크푸르트의 IG 메탈 본부.<span class="credit">dontworry, <a href="https://commons.wikimedia.org/wiki/File:Igm-verwaltung-ffm001.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 직장평의회 공동결정
 
 사업장조직법(Betriebsverfassungsgesetz, BetrVG) 제87조 제1항 제2호 및 제6호에 따라, 직장평의회(Betriebsräte)는 일일 근로시간의 시작과 종료, 근로자 성과를 모니터링할 수 있는 기술 장치의 도입에 관한 공동결정권을 가진다. 이러한 공동결정권은 직장평의회가 근무시간 외 이메일 시스템 및 메시징 플랫폼에 대한 제한을 포함하는 포괄적 디지털 연결차단 정책을 협상할 법적 근거를 제공한다.
@@ -124,6 +130,11 @@ FLSA의 면제 체계는 연결차단 보호에 상당한 공백을 만든다. �
 - 연결차단권 행사에 대한 보복으로부터의 보호
 - 사용자가 연결차단 조치에 관한 서면 정보를 제공할 요건
 - 모니터링 및 집행 메커니즘
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="2021년 연결차단권 결의를 채택한 스트라스부르의 유럽의회." loading="lazy" />
+<figcaption>2021년 연결차단권 결의를 채택한 스트라스부르의 유럽의회.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 유럽집행위원회는 이 결의를 인정하였으나 2026년 초 현재까지 공식 지침을 제안하지 않았으며, 대신 플랫폼 근로자 지침과 근로시간지침 개정에 집중하고 있다.
 

@@ -4,7 +4,8 @@ name: "오픈뱅킹 규제: 다국적 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "금융 규제"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Euro_bank_notes_centered_%2850s%2C_100s%2C_500s%29%2C_maestro_card%2C_master_card_%E2%80%94_Mattes_2006-05-12.jpg"
+imageCredit: "User:Mattes, <a href=\"https://commons.wikimedia.org/wiki/File:Euro_bank_notes_centered_(50s,_100s,_500s),_maestro_card,_master_card_%E2%80%94_Mattes_2006-05-12.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Open_banking"
 lastUpdated: "2026-03-16"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-16"
 - **전자금융거래법(전자금융거래법):** 전자 결제 서비스를 규율하고 결제 개시 및 계좌 정보 서비스의 법적 체계를 수립하여 마이데이터 체제를 보완한다.
 - **금융혁신지원 특별법(금융혁신지원 특별법, 2019):** 혁신적 금융 서비스를 위한 규제 샌드박스를 설립하여, 핀테크 기업이 최대 4년간 완화된 규제 조건 하에서 오픈뱅킹 애플리케이션을 시험할 수 있도록 한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Government_Complex_Seoul_Main_Building.jpg/1280px-Government_Complex_Seoul_Main_Building.jpg" alt="정부서울청사 본관" loading="lazy" />
+<figcaption>오픈뱅킹 제도를 관장하는 금융위원회가 입주한 정부서울청사.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Government_Complex_Seoul_Main_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 주요 원칙
 
 한국의 마이데이터 시스템은 2021년 12월 1일 공식 출범하였으며, 금융위원회가 마이데이터 사업자의 허가 및 감독을 담당한다. 2025년 현재 전통적 은행, 핀테크 스타트업 및 기술 기업을 포함하여 60개 이상의 사업자가 마이데이터 사업 허가를 보유하고 있다. 이 시스템은 한국금융결제원(KFTC, 금융결제원)이 운영하는 중앙집중식 API 인프라를 사용하여 데이터 교환을 위한 표준화된 인터페이스를 제공한다.
@@ -74,6 +80,11 @@ lastUpdated: "2026-03-16"
   - **이행 일정:** 최대 데이터 제공자(자산 5,000억 달러 초과)는 2026년 4월까지 준수해야 하며; 중형 기관은 2027년까지; 소형 기관은 2028-2030년까지.
 - **Gramm-Leach-Bliley Act(GLBA, 15 U.S.C. §§ 6801-6809):** 오픈뱅킹 데이터 공유와 상호작용하는 금융 개인정보 보호 및 데이터 보안 요건을 수립하여, 금융기관이 행정적, 기술적, 물리적 안전장치를 통해 소비자 금융 정보를 보호하도록 요구한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Consumer_Financial_Protection_Bureau_%2853844898134%29.jpg/1280px-Consumer_Financial_Protection_Bureau_%2853844898134%29.jpg" alt="워싱턴 D.C.의 소비자금융보호국(CFPB) 본부" loading="lazy" />
+<figcaption>도드-프랭크법 제1033조에 따라 소비자의 금융 데이터 접근을 규율하는 소비자금융보호국(CFPB) 본부.<span class="credit">ajay_suresh, <a href="https://commons.wikimedia.org/wiki/File:Consumer_Financial_Protection_Bureau_(53844898134).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 업계 표준
 
 단일 의무적 API 표준이 없는 상황에서, 미국 오픈뱅킹 생태계는 업계 주도의 표준화에 의존해 왔다:
@@ -102,6 +113,11 @@ lastUpdated: "2026-03-16"
 - **BGB 제675c조~제676c조(결제 서비스 조항):** 무단 거래에 대한 책임 배분(제675u조: PSP 책임, 소비자는 중과실이 없는 한 최대 EUR 50 부담)과 정보 의무를 포함한 결제 서비스 계약의 민법 체계.
 - **GDPR 및 BDSG:** 오픈뱅킹에 따른 데이터 공유는 적법한 처리 근거(제6조), 목적 제한(제5조 제1항 (b)), 정보주체의 권리(제15-22조)를 포함한 GDPR 요건을 준수해야 한다. PSD2 동의와 GDPR 동의의 교차는 상당한 준수 과제가 되고 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg" alt="독일 연방금융감독청(BaFin) 건물" loading="lazy" />
+<figcaption>독일에서 오픈뱅킹 서비스를 제공하는 지급기관을 인가·감독하는 연방금융감독청(BaFin).<span class="credit">Thomas Wolf (Der Wolf im Wald), <a href="https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 주요 원칙
 
 독일의 PSD2 이행은 몇 가지 특징적 요인에 의해 형성되었다:
@@ -126,6 +142,11 @@ lastUpdated: "2026-03-16"
 - **제8조 -- 사생활 및 가정생활 존중 권리:** 금융 데이터 공유는 사생활의 구성요소로서 개인 데이터에 대한 제8조의 보호와 관련된다. ECtHR은 금융 정보가 제8조에 의해 보호되는 개인 데이터에 해당함을 인정하였다(M.N. and Others v. San Marino, 2015, App. No. 28005/12). 모든 의무적 데이터 공유 체제는 제8조 제2항의 비례성 요건을 충족해야 한다.
 - **제1의정서 제1조 -- 재산 보호:** 은행이 보유한 금융 데이터는 은행(독점적 사업 정보로서)과 소비자(권리를 가진 개인 데이터로서) 양측의 "재산"에 해당할 수 있다. 오픈뱅킹 의무를 통한 해당 데이터의 강제적 공유는 제1의정서 보호를 관여시키며, 데이터 공유가 정당한 목적에 기여하고 비례성을 유지하도록 요구한다.
 - **제6조 -- 공정한 재판을 받을 권리:** 오픈뱅킹 체계에 따른 규제 집행의 대상이 되는 소비자 및 금융기관은 규제 결정에 대한 사법 심사 접근을 포함한 공정한 절차를 받을 권리를 갖는다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7c/Piece_of_Berlin_Wall_in_front_of_the_European_Court_of_Human_Rights%2C_Strasbourg.jpg" alt="스트라스부르 유럽인권재판소 앞의 베를린 장벽 조각" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소. 협약 제8조는 개인 금융 데이터의 프라이버시를 보호한다.<span class="credit">francois from Strasbourg, france, <a href="https://commons.wikimedia.org/wiki/File:Piece_of_Berlin_Wall_in_front_of_the_European_Court_of_Human_Rights,_Strasbourg.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### EU 입법 체계
 

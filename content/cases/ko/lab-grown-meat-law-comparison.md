@@ -4,7 +4,8 @@ name: "배양육 규제: 관할권별 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "식품안전법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Cultivated_hamburger%2C_2013.jpg/1280px-Cultivated_hamburger%2C_2013.jpg"
+imageCredit: "Mosa Meat, <a href=\"https://commons.wikimedia.org/wiki/File:Cultivated_hamburger,_2013.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cultured_meat"
 lastUpdated: "2026-03-16"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-16"
 - **FDA 관할권 (수확 전):** FDA는 Federal Food, Drug, and Cosmetic Act (21 U.S.C. § 301 et seq.)에 따른 식품안전 권한으로 세포 수집, 세포 뱅킹, 세포 성장, 세포 분화를 감독한다. FDA는 세포주, 배양 배지, 스캐폴딩 재료, 전체 생산 공정의 안전성을 평가하는 시판 전 협의를 수행한다. FDA는 2022년 11월 Upside Foods에, 2023년 3월 GOOD Meat에 해당 제품이 인체 섭취에 안전함을 확인하는 "이의 없음" 서한을 발행하였다.
 - **USDA-FSIS 관할권 (수확 후):** 생물반응기에서 세포가 수확되면 USDA-FSIS가 Federal Meat Inspection Act (21 U.S.C. § 601 et seq.) 및 Poultry Products Inspection Act (21 U.S.C. § 451 et seq.)에 따라 규제 권한을 담당한다. USDA-FSIS는 시설 허가를 부여하고, 시설 검사를 수행하며, 제품 표시를 승인한다. 2023년 6월 USDA-FSIS는 Upside Foods와 GOOD Meat에 최초의 상업적 승인을 부여하여 배양 치킨 제품의 판매를 허용하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/UPSIDE_Foods_%E2%80%94_the_world%27s_first_FDA_Approval_of_Cultivated_Meat_%2852504910490%29.jpg" alt="배양육 최초로 FDA 시판 전 협의를 통과한 UPSIDE Foods(2022)" loading="lazy" />
+<figcaption>배양육 최초로 FDA 시판 전 협의를 통과한 UPSIDE Foods(2022).<span class="credit">Steve Jurvetson from Los Altos, USA, <a href="https://commons.wikimedia.org/wiki/File:UPSIDE_Foods_%E2%80%94_the_world%27s_first_FDA_Approval_of_Cultivated_Meat_(52504910490).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 표시 분쟁
 
 표시는 미국에서 가장 논쟁적인 규제 쟁점이다. USDA-FSIS는 배양육 표시에 "cell-cultivated"라는 용어를 포함하고 제품의 성격에 대해 소비자를 오인시킬 수 있는 용어를 사용하지 않도록 요구한다. National Cattlemen's Beef Association 및 기타 축산업 단체들은 "meat"와 "chicken" 같은 용어를 전통적으로 사육된 동물 제품에만 사용하도록 제한하는 더 엄격한 표시를 로비하였다.
@@ -75,6 +81,11 @@ lastUpdated: "2026-03-16"
 - **Upside Foods 및 GOOD Meat 승인 (2023년 6월):** 미국 최초의 배양육 상업적 승인으로, 초기 판매는 고급 레스토랑으로 제한되었다. Upside Foods의 배양 치킨은 샌프란시스코의 Bar Crenn에서, GOOD Meat의 제품은 워싱턴 D.C.의 China Chilcano by Jose Andres에서 제공되었다.
 - **Turtle Island Foods v. Thompson (W.D. Mo. 2019):** 식물성 식품 회사 Tofurky의 미주리주 육류 표시법에 대한 이의 제기. 법원은 수정헌법 제1조 주장을 기각하고, 소비자 혼란 방지에 대한 주의 합리적 근거를 인정하였다.
 - **플로리다 배양육 금지 소송 (2024-2025):** Upside Foods와 GOOD Meat는 플로리다의 SB 1084가 주간 통상을 부당하게 차별한다고 주장하며 휴면 통상 조항 위반으로 이의를 제기하는 소송을 제기하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Good_Meat_Cultivated_Chicken_pasta_dish.jpg/1280px-Good_Meat_Cultivated_Chicken_pasta_dish.jpg" alt="2020년 싱가포르에서 처음 판매 승인을 받은 GOOD Meat 배양 닭고기 요리" loading="lazy" />
+<figcaption>2020년 싱가포르에서 처음 판매 승인을 받은 GOOD Meat 배양 닭고기 요리.<span class="credit">Jpatokal, <a href="https://commons.wikimedia.org/wiki/File:Good_Meat_Cultivated_Chicken_pasta_dish.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 독일
 
@@ -100,6 +111,11 @@ EU 회원국으로서 독일의 배양육 규제는 주로 Regulation (EU) 2015/
 - **BfR 배양육 위험 소통 보고서 (2023):** 연방위험평가원은 독일 소비자의 62%가 배양육 기술을 인지하지 못하고 있으며, 수용도가 교육 수준 및 환경 의식과 강하게 상관관계가 있다는 종합적인 소비자 소통 보고서를 발표하였다.
 - **Aleph Farms BVL 사전 제출 회의 (2024):** 이스라엘 배양육 기업 Aleph Farms가 Regulation 2015/2283에 따른 신규식품 신청 준비를 위해 BVL과 사전 제출 회의를 개최하여, 독일에서 배양육에 대한 최초의 공식 규제 참여 중 하나를 기록하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Mark_Post_with_Maastricht_Burger.jpg/1280px-Mark_Post_with_Maastricht_Burger.jpg" alt="2013년 런던에서 세계 첫 배양 소고기 버거를 선보인 마스트리흐트대학교의 마크 포스트" loading="lazy" />
+<figcaption>2013년 런던에서 세계 첫 배양 소고기 버거를 선보인 마스트리흐트대학교의 마크 포스트.<span class="credit">Mosa Meat, <a href="https://commons.wikimedia.org/wiki/File:Mark_Post_with_Maastricht_Burger.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU 체계
 
 ### 유럽인권협약 조항
@@ -117,6 +133,11 @@ EU 회원국으로서 독일의 배양육 규제는 주로 Regulation (EU) 2015/
 - **Regulation (EU) 2015/2283 (신규식품 규정):** 주요 규제 관문이다. 제10조는 신청자에게 독성학적 데이터, 성분 분석, 알레르기 유발성 평가를 포함하여 신규식품의 안전성을 입증하는 서류를 제출하도록 요구한다. EFSA가 서류를 평가하고 과학적 의견을 발행한다. 이후 유럽집행위원회가 식물, 동물, 식품 및 사료에 관한 상임위원회(SCoPAFF)에서 회원국 투표를 거쳐 제품 인허가 여부를 결정한다.
 - **Regulation (EU) No 1829/2003 (GM 식품 및 사료):** 배양육 생산에 유전자 변형 세포주가 사용되는 경우 잠재적으로 적용 가능하며, GMO 체계에 따른 추가 인허가 요건을 발동한다.
 - **Regulation (EU) 2024/1781 (지속 가능한 제품을 위한 에코디자인):** 보다 광범위한 EU 지속가능성 체계는 배양육 제품에 대해 전통적 육류 생산과 환경 발자국을 비교하는 생애주기 평가를 요구할 수 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Kultivierter_Fleischball_von_Mosa_Meat.jpg/1280px-Kultivierter_Fleischball_von_Mosa_Meat.jpg" alt="네덜란드 Mosa Meat의 배양육 미트볼. EU에서 판매하려면 신규식품 허가가 필요하다" loading="lazy" />
+<figcaption>네덜란드 Mosa Meat의 배양육 미트볼. EU에서 판매하려면 신규식품 허가가 필요하다.<span class="credit">Mosa Meat, <a href="https://commons.wikimedia.org/wiki/File:Kultivierter_Fleischball_von_Mosa_Meat.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 이탈리아의 배양육 금지
 

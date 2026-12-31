@@ -4,7 +4,8 @@ name: "해상 책임: 다국가 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["해사법", "국제무역", "책임법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/HMM_Garam_container_ship_at_Port_de_Barcelona%2C_Barcelona%2C_Catalonia%2C_Spain%2C_2024_January.jpg/1280px-HMM_Garam_container_ship_at_Port_de_Barcelona%2C_Barcelona%2C_Catalonia%2C_Spain%2C_2024_January.jpg"
+imageCredit: "Ximonic (Simo Räsänen), <a href=\"https://commons.wikimedia.org/wiki/File:HMM_Garam_container_ship_at_Port_de_Barcelona,_Barcelona,_Catalonia,_Spain,_2024_January.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Admiralty_law"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 해상 책임 체계는 주로 상법 제5편 해상편에 성문화되어 있으며, 동법은 2007년에 한국 해사법을 현대화하고 Hague-Visby Rules 및 기타 국제협약의 원칙을 반영하기 위해 포괄적으로 개정되었다. 이 개정은 종전에 대체로 Hague Rules에 기반하던 체계를 대체하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Busan_Container_Terminal_2006.jpg/1280px-Busan_Container_Terminal_2006.jpg" alt="한국의 대표 항만인 부산의 컨테이너 터미널. 해상물건운송은 상법 제5편이 규율한다." loading="lazy" />
+<figcaption>한국의 대표 항만인 부산의 컨테이너 터미널. 해상물건운송은 상법 제5편이 규율한다.<span class="credit">Niels Johannes, <a href="https://commons.wikimedia.org/wiki/File:Busan_Container_Terminal_2006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 화물 책임
 
@@ -62,6 +68,11 @@ lastUpdated: "2026-03-11"
 
 미국은 오랜 해사법 전통을 반영하는 독특한 해상 책임 체계를 적용한다. Carriage of Goods by Sea Act(COGSA, 46 U.S.C. Section 30701 note)는 1936년 제정되어 Hague Rules(1924)를 수정하여 반영한다. COGSA는 미국을 출발지 또는 도착지로 하는 외국 무역에서의 해상 화물 운송에 강행적으로 적용된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Exxon_Valdez_Aerial.jpg/1280px-Exxon_Valdez_Aerial.jpg" alt="1989년 좌초한 엑손 발데즈호. 이 유류 유출 사고로 1990년 유류오염법(OPA)이 제정되었다." loading="lazy" />
+<figcaption>1989년 좌초한 엑손 발데즈호. 이 유류 유출 사고로 1990년 유류오염법(OPA)이 제정되었다.<span class="credit">Exxon Valdez Oil Spill Trustee Council, <a href="https://commons.wikimedia.org/wiki/File:Exxon_Valdez_Aerial.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **COGSA Section 4(5) -- 포장 제한:** COGSA는 송하인이 더 높은 가액을 신고하지 않는 한 운송인의 책임을 포장 또는 관습적 화물 단위당 $500으로 제한한다. 1936년 이래 변경되지 않은 이 한도는 Hague-Visby Rules 한도(666.67 SDR, 약 $900)보다 상당히 낮다. 법원들은 컨테이너 운송에서 "포장"의 정의에 관해 광범위한 소송을 다루어 왔으며, 선도적 판례는 Mitsui & Co. v. American Export Lines, 636 F.2d 807 (2d Cir. 1981)이다.
 
 **Limitation of Liability Act(1851):** Limitation of Liability Act(46 U.S.C. Sections 30501-30512)는 미국의 가장 오래된 해사법률 중 하나로, 선박소유자가 항해 후 선박의 가액과 계류 운임으로 책임을 제한할 수 있도록 허용한다. 이 법은 모든 해사 청구에 광범위하게 적용된다. 미국은 LLMC 협약을 비준하지 않았다.
@@ -90,6 +101,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일의 해상 책임 체계는 2013년 Gesetz zur Reform des Seehandelsrechts(해상무역법 개혁법)에 의해 포괄적으로 개혁되었으며, 이는 Handelsgesetzbuch(HGB)의 해상 상업 규정을 재구성하였다. HGB Sections 498-525가 현재 화물에 대한 운송인의 책임을 규율하며, 19세기 이래 실질적으로 개정되지 않았던 종전 규정을 대체하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Container_Terminal_Burchardkai_-_Hamburg_%282007%29.jpg/1280px-Container_Terminal_Burchardkai_-_Hamburg_%282007%29.jpg" alt="함부르크의 부르하르트카이 컨테이너 터미널. 해상운송은 상법전(HGB) 제5편이 규율한다." loading="lazy" />
+<figcaption>함부르크의 부르하르트카이 컨테이너 터미널. 해상운송은 상법전(HGB) 제5편이 규율한다.<span class="credit">Leo Johannes, <a href="https://commons.wikimedia.org/wiki/File:Container_Terminal_Burchardkai_-_Hamburg_(2007).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 화물 책임(HGB §§498-525)
 
@@ -121,6 +137,11 @@ lastUpdated: "2026-03-11"
 국제 해상 책임 체계는 여러 상호 연결된 협약으로 구성된다:
 
 **Hague-Visby Rules:** 선하증권에 관한 일정 규칙의 통일을 위한 국제 협약(Brussels, 1924)은 Visby Protocol(1968) 및 SDR Protocol(1979)로 개정되었으며, 여전히 지배적인 화물 책임 체계로 남아 있다. 세계 무역량의 약 90%가 Hague 또는 Hague-Visby Rules가 적용되는 선하증권에 따라 운송된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Maasvlakte_-_luchtfoto_20191024-02.jpg/1280px-Maasvlakte_-_luchtfoto_20191024-02.jpg" alt="유럽 최대 항만인 로테르담항의 마스플락터 지역." loading="lazy" />
+<figcaption>유럽 최대 항만인 로테르담항의 마스플락터 지역.<span class="credit">Pymouss, <a href="https://commons.wikimedia.org/wiki/File:Maasvlakte_-_luchtfoto_20191024-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Hamburg Rules(1978):** 해상 화물 운송에 관한 유엔 협약(Hamburg, 1978)은 화물 이해관계자에게 더 유리한 과실 기반 책임 체계를 채택하고, 더 높은 책임 한도를 설정하였다. 약 35개국이 비준하였으나 주요 해운국가는 비준하지 않았다.
 

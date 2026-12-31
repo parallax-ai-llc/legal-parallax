@@ -4,7 +4,8 @@ name: "공갈: 다법역 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "RICO", "조직범죄"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg"
+imageCredit: "OSeveno, <a href=\"https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_931.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Racket_(crime)"
 lastUpdated: "2026-03-11"
@@ -97,6 +98,11 @@ RICO법(Racketeer Influenced and Corrupt Organizations Act, 18 U.S.C. SS 1961-19
 
 **United States v. Turkette, 452 U.S. 576 (1981):** 연방대법원은 RICO의 "기업" 정의가 합법적 조직과 불법적 조직을 모두 포함한다고 판시하였다. 검찰은 기업이 합법적 목적을 가지고 있었음을 증명할 필요가 없으며, 순수한 범죄적 결합체도 해당된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="민사·형사 사건에서 RICO의 적용 범위를 형성해 온 미국 연방대법원." loading="lazy" />
+<figcaption>민사·형사 사건에서 RICO의 적용 범위를 형성해 온 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **H.J. Inc. v. Northwestern Bell Telephone Co., 492 U.S. 229 (1989):** 대법원은 "패턴" 요건을 명확히 하여, 검찰은 전제범죄 행위들이 상호 관련되어 있고(relatedness), 지속적 범죄활동에 이르거나 그 위협이 있음(continuity)을 입증해야 한다고 판시하였다. 이 이중 요건은 RICO가 고립된 범죄행위에 적용되는 것을 방지한다.
 
 **Boyle v. United States, 556 U.S. 938 (2009):** 대법원은 "사실상 결합된" 기업이 공식적 위계 구조를 가질 필요가 없다고 판시하였다. 공통의 목적, 구성원 간의 관계, 그 목적을 추구하기에 충분한 지속성을 가진 집단은 정관, 정기회의 또는 정해진 역할이 없더라도 RICO 기업에 해당한다.
@@ -154,6 +160,11 @@ RICO법(Racketeer Influenced and Corrupt Organizations Act, 18 U.S.C. SS 1961-19
 
 **BGH, 2021년 6월 2일 (3 StR 61/21, 3 StR 21/21):** 연방대법원(BGH)은 독일에서 터키로 3억 5,600만 유로 이상을 이체한 불법 하왈라 은행 네트워크의 맥락에서 범죄조직의 존재를 인정하였다. 법원은 익명성이 보장된 무허가 금전이체 시스템의 운영이, 개별 거래가 서로 다른 참여자에 의해 수행되었다 하더라도, 제129조상 범죄조직에 해당한다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="카를스루에의 독일 연방대법원(Bundesgerichtshof)." loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(Bundesgerichtshof).<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BGH 조직적 마약밀매 관련 판결:** 독일 법원은 제129조를 마약법(BtMG)과 결합하여 조직적 마약밀매 네트워크를 기소하였으며, BtMG 제30a조에 따른 조직적 마약거래(bandenmassiger Drogenhandel)가 인정되는 경우 최대 15년의 형벌을 부과하였다.
 
 ### 자산몰수
@@ -189,6 +200,11 @@ StGB 제73조 이하에 따라, 독일 법원은 범죄활동에서 파생된 �
 - **유로폴(Europol):** 국경 간 조직범죄 수사에 대한 운영적·분석적 지원을 제공한다. 연례 중대·조직범죄 위협평가(SOCTA)를 통해 우선 범죄 분야를 식별한다.
 - **유로저스트(Eurojust):** 국경 간 사건에서의 사법 협력을 조정하며, 합동수사팀과 사법공조를 촉진한다.
 - **유럽검찰청(EPPO):** 2021년 6월부터 EU의 재정적 이익에 영향을 미치는 범죄(조직범죄 차원의 사기 및 자금세탁 포함)를 수사하고 기소할 권한을 보유한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Eurojust-building-2017.jpg" alt="국경 간 기소를 조율하는 헤이그의 유로저스트 본부." loading="lazy" />
+<figcaption>국경 간 기소를 조율하는 헤이그의 유로저스트 본부.<span class="credit">Eurojust, <a href="https://commons.wikimedia.org/wiki/File:Eurojust-building-2017.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></span></figcaption>
+</figure>
 
 ### ECHR의 조직범죄 기소에 대한 제약
 

@@ -4,7 +4,8 @@ name: "VAT and Sales Tax: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Tax Law", "Consumer Law", "Trade Regulation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/M%C3%BCnchen_2012_%28004%29.jpg/1280px-M%C3%BCnchen_2012_%28004%29.jpg"
+imageCredit: "Soluvo, <a href=\"https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_2012_(004).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Value-added_tax"
 lastUpdated: "2026-03-11"
@@ -75,6 +76,11 @@ Five states -- Alaska, Delaware, Montana, New Hampshire, and Oregon (the "NOMAD"
 
 **South Dakota v. Wayfair, Inc., 585 U.S. 162 (2018):** The Supreme Court overruled the physical presence requirement for state sales tax collection established in Quill Corp. v. North Dakota, 504 U.S. 298 (1992) and National Bellas Hess, Inc. v. Department of Revenue of Illinois, 386 U.S. 753 (1967). The Court held that South Dakota's economic nexus statute -- requiring sales tax collection by sellers with either $100,000 in sales or 200 transactions in the state -- satisfied the Commerce Clause requirements. By 2020, all states with a sales tax had adopted economic nexus provisions.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which overruled the physical-presence rule in South Dakota v. Wayfair (2018).<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Use Tax
 
 To complement sales tax, all sales tax states impose a use tax on the use, storage, or consumption of tangible personal property purchased from out-of-state sellers without payment of sales tax. Use tax is technically owed by the consumer, but compliance rates are notoriously low absent seller collection obligations -- a central issue resolved by the Wayfair decision.
@@ -119,6 +125,11 @@ The EU VAT Directive provides the comprehensive legal framework for VAT across a
 
 **Rate Requirements:** A minimum standard rate of 15 percent (Article 97); member states may apply up to two reduced rates of not less than 5 percent to specified categories of goods and services (Annex III). The 2022 reform (Directive 2022/542) significantly expanded the list of goods and services eligible for reduced rates and introduced the possibility of a zero rate and a "super-reduced" rate below 5 percent for specific essentials.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="Berlaymont building, headquarters of the European Commission in Brussels" loading="lazy" />
+<figcaption>The European Commission in Brussels, which proposes and monitors EU VAT legislation.<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **Exemptions:** Mandatory exemptions include financial and insurance services, educational services, medical care, and postal services (Articles 132-137). Member states may apply exemptions for small enterprises below a national threshold.
 
 **One-Stop Shop (OSS):** Effective July 1, 2021, the expanded OSS system allows businesses making cross-border B2C supplies within the EU to register in a single member state and file a single VAT return covering all EU sales, significantly reducing administrative burden.
@@ -143,6 +154,11 @@ The Court of Justice of the European Union has developed extensive VAT case law:
 
 - **Halifax plc (C-255/02, 2006):** Established the principle of abuse of rights in VAT, allowing member states to deny VAT advantages obtained through artificial arrangements.
 - **Kittel and Recolta (Joined Cases C-439/04 and C-440/04, 2006):** Held that input VAT deduction may be denied where the taxable person knew or should have known that the transaction was connected to VAT fraud.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/European_Court_of_Justice_-_Grand_courtoom_%283516682090%29.jpg/1280px-European_Court_of_Justice_-_Grand_courtoom_%283516682090%29.jpg" alt="Grand courtroom of the Court of Justice of the European Union" loading="lazy" />
+<figcaption>The grand courtroom of the Court of Justice of the European Union in Luxembourg.<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_-_Grand_courtoom_(3516682090).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

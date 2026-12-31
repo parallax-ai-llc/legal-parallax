@@ -4,7 +4,8 @@ name: "時効取得：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["物権法", "民法", "不動産法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Belchen_Boundary_Stone.jpg/1280px-Belchen_Boundary_Stone.jpg"
+imageCredit: "Prosthetic Head, <a href=\"https://commons.wikimedia.org/wiki/File:Belchen_Boundary_Stone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adverse_possession"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の取得時効（취득시효）法理は民法に法典化されており、時効に対する大陸法の体系的アプローチを反映している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草区にある韓国大法院。" loading="lazy" />
+<figcaption>ソウル瑞草区にある韓国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **第245条（不動産の取得時効）：**
 
@@ -105,6 +111,11 @@ lastUpdated: "2026-03-11"
 
 ドイツの時効取得へのアプローチは、土地登記簿（Grundbuch）制度により大きく形成されており、これは高度に信頼性のある財産所有の記録を提供し、不動産の時効取得の実際的必要性を大幅に低減している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg/1280px-Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg" alt="タウバービショフスハイム区裁判所の土地登記部（Grundbuchamt）。ドイツの土地登記簿は占有による取得をほぼ置き換えている。" loading="lazy" />
+<figcaption>タウバービショフスハイム区裁判所の土地登記部（Grundbuchamt）。ドイツの土地登記簿は占有による取得をほぼ置き換えている。<span class="credit">Triplec85, <a href="https://commons.wikimedia.org/wiki/File:Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BGB第900条――登記簿時効（Tabularersitzung）：** 実際には所有者でないにもかかわらず土地登記簿に土地の所有者として登記されている者は、登記がなされてから30年が経過し、その者がこの期間中土地を自主占有（Eigenbesitz）していた場合、所有権を取得する。真の所有者の土地登記簿の更正請求権（第894条BGB）は時効により消滅する。
 
 この規定にはいくつかの独特の特徴がある。第一に、登記を要する――占有者はGrundbuchに所有者として実際に登記されていなければならず、登記なしの純粋な事実的占有は不動産の所有権に成熟し得ない。第二に、自主占有（Eigenbesitz, BGB第872条）を要する――占有者は所有者として占有する意思をもって財産に対する現実的支配を行使しなければならない。第三に、30年の期間は比較法上最も長い部類に属する。
@@ -128,6 +139,11 @@ Grundbuch制度の信頼性により、BGB第900条に基づく不動産の時�
 ### ECHR比例性分析
 
 欧州人権裁判所は第1議定書第1条に基づき時効取得を審査しており、国内の時効取得制度が占有者と原所有者の利益の間の公正な均衡を達成するかどうかを評価している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **JA Pye (Oxford) Ltd v. United Kingdom（申立番号44302/02、大法廷、2007年）：** 時効取得に関する最も重要なECHR判決。オックスフォード近郊の23ヘクタールの農地を所有していた申立人は、占有者（農業者）が12年間無断で土地を占有した後、1980年出訴期限法に基づく時効取得により財産を失った。大法廷は10対7の投票で、英国の時効取得制度は第1議定書第1条に違反しないと判示した。多数意見は、時効取得は財産の「剥奪」ではなく「使用の規制」であり、12年の出訴期限期間と所有者が行動をとることで時効を中断する可能性とを合わせれば、競合する利益間の公正な均衡を達成すると判断した。しかし、7名の反対意見の裁判官は制度が原所有者に不均衡な負担を課すと主張した。
 

@@ -4,7 +4,8 @@ name: "Datenschutz: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Technologierecht", "Datenschutzrecht", "Informationsmanagement"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg"
+imageCredit: "FrDr, <a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Information_privacy"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ Die 2020 als unabhängige zentrale Verwaltungsbehörde unter dem Büro des Premi
 
 Bemerkenswerte Durchsetzungsmaßnahmen umfassen Geldbußen gegen große Technologieunternehmen wegen unzureichender Einwilligungsmechanismen und unbefugter Datenweitergabe.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Government_Complex_Seoul_Main_Building.jpg/1280px-Government_Complex_Seoul_Main_Building.jpg" alt="Der Regierungskomplex Seoul, Sitz der Kommission für den Schutz personenbezogener Daten" loading="lazy" />
+<figcaption>Der Regierungskomplex Seoul, Sitz der Kommission für den Schutz personenbezogener Daten<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Government_Complex_Seoul_Main_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### EU-Angemessenheitsentscheidung
 
 Am 17. Dezember 2021 erließ die Europäische Kommission eine Angemessenheitsentscheidung für Südkorea gemäß DSGVO Artikel 45 und erkannte an, dass Korea ein angemessenes Schutzniveau für personenbezogene Daten bietet. Diese Entscheidung erleichtert EU-Korea-Datenflüsse ohne zusätzliche Garantien. Die Angemessenheitsfeststellung basierte auf PIPAs umfassendem Rahmen, der Unabhängigkeit der PIPC und ergänzenden Garantien der koreanischen Behörden.
@@ -102,6 +108,11 @@ Der vielversprechendste föderale umfassende Datenschutzgesetzentwurf, der Ameri
 
 Die Federal Trade Commission übt de facto Datenschutzaufsicht nach Section 5 des FTC Act (unfaire oder täuschende Praktiken) aus. Große Durchsetzungsmaßnahmen umfassen eine 5-Mrd.-USD-Geldbuße gegen Facebook/Meta (2019) und bedeutende Maßnahmen gegen Google, Amazon und andere Technologieunternehmen. Die FTC hat ein umfassendes Datenschutz-Regelsetzungsverfahren vorgeschlagen (Advanced Notice of Proposed Rulemaking, 2022).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Federal_Trade_Commission_Building.jpg/1280px-Federal_Trade_Commission_Building.jpg" alt="Das Gebäude der Federal Trade Commission in Washington, D.C." loading="lazy" />
+<figcaption>Das Gebäude der Federal Trade Commission in Washington, D.C.<span class="credit">Carol M. Highsmith, <a href="https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## Deutschland
 
 ### Rechtsrahmen
@@ -134,6 +145,11 @@ Deutsche DSB haben erhebliche DSGVO-Geldbußen verhängt:
 
 Die EuGH-Entscheidungen in Schrems I (C-362/14, 2015) und Schrems II (C-311/18, 2020), beide aus Beschwerden bei der irischen DSB über Facebooks Übermittlungen von EU-Daten in die Vereinigten Staaten, gestalteten transatlantische Datenflüsse grundlegend um. Schrems II erklärte den EU-US-Privacy-Shield für ungültig und stellte fest, dass das US-Überwachungsrecht (insbesondere Section 702 FISA und E.O. 12333) keinen angemessenen Schutz bot. Dies führte zum EU-US Data Privacy Framework (angenommen Juli 2023), basierend auf Executive Order 14086 zur Einrichtung eines Data Protection Review Court.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/2015_Max_Schrems_%2817227117226%29_%28cropped%29.jpg/1280px-2015_Max_Schrems_%2817227117226%29_%28cropped%29.jpg" alt="Der österreichische Datenschutzaktivist Max Schrems, dessen Beschwerden zur Aufhebung von Safe Harbor (2015) und Privacy Shield (2020) durch den EuGH führten" loading="lazy" />
+<figcaption>Der österreichische Datenschutzaktivist Max Schrems, dessen Beschwerden zur Aufhebung von Safe Harbor (2015) und Privacy Shield (2020) durch den EuGH führten<span class="credit">Eleleleven from Bielefeld, Deutschland, <a href="https://commons.wikimedia.org/wiki/File:2015_Max_Schrems_(17227117226)_(cropped).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## EMRK & EU
 
 ### DSGVO (Verordnung 2016/679)
@@ -157,6 +173,11 @@ Der EGMR hat eine umfangreiche Datenschutz-Rechtsprechung entwickelt:
 **Big Brother Watch and Others v. United Kingdom (Große Kammer, 2021):** Der Gerichtshof stellte Verletzungen der Artikel 8 und 10 im Massenabhörregime des Vereinigten Königreichs (GCHQ/NSA-Programme, die von Edward Snowden enthüllt wurden) fest und etablierte detaillierte Anforderungen für die Genehmigung, Aufsicht und Garantien von Massenüberwachungsprogrammen.
 
 **Barbulescu v. Romania (Große Kammer, 2017):** Der Gerichtshof stellte eine Verletzung von Artikel 8 fest, als ein Arbeitgeber die private Kommunikation eines Arbeitnehmers ohne angemessene Benachrichtigung überwachte, und etablierte, dass Artikel 8 die Privatsphäre der Kommunikation am Arbeitsplatz schützt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU-US Data Privacy Framework
 

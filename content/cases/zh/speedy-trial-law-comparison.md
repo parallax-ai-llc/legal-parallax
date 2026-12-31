@@ -4,7 +4,8 @@ name: "迅速审判：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑事诉讼", "宪法", "正当程序"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Hourglasses.jpg/1280px-Hourglasses.jpg"
+imageCredit: "Aaaatu, <a href=\"https://commons.wikimedia.org/wiki/File:Hourglasses.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Speedy_trial"
 lastUpdated: "2026-03-11"
@@ -64,6 +65,11 @@ lastUpdated: "2026-03-11"
 
 美国的迅速审判权在两个层面运作：第六修正案规定的宪法权利和《迅速审判法》规定的法定权利。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="华盛顿特区的美国联邦最高法院大楼。Barker v. Wingo案(1972年)确立了第六修正案迅速审判主张的四要素权衡标准。" loading="lazy" />
+<figcaption>华盛顿特区的美国联邦最高法院大楼。Barker v. Wingo案(1972年)确立了第六修正案迅速审判主张的四要素权衡标准。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 第六修正案——宪法权利
 
 **Barker v. Wingo, 407 U.S. 514 (1972)：** 最高法院确立了评估宪法迅速审判主张的四要素权衡标准：
@@ -111,6 +117,11 @@ lastUpdated: "2026-03-11"
 
 德国通过加速原则（Beschleunigungsgrundsatz）保障在合理时间内受审的权利，该原则源自《基本法》第20条第3款的法治国原则（Rechtsstaatsprinzip）和《欧洲人权公约》第6条第1款的合理时间保障。《欧洲人权公约》作为联邦法律被纳入德国国内法，联邦宪法法院指示将其作为基本权利的解释指引。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院。该院认为刑事程序过度拖延违反法治国原则,可要求减轻刑罚。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院。该院认为刑事程序过度拖延违反法治国原则,可要求减轻刑罚。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 羁押案件中的加速要求（Beschleunigungsgebot in Haftsachen）
 
 对于涉及审前羁押的案件，联邦宪法法院施加了特别严格的加速要求。法院必须优先处理案件并尽早安排庭审。未能遵守可能导致被羁押人释放：
@@ -136,6 +147,11 @@ lastUpdated: "2026-03-11"
 ### 《欧洲人权公约》第6条第1款——"合理时间"
 
 第6条第1款规定："人人有权在合理时间内由独立和公正的法庭进行公正和公开的审理。"该条款产生了所有公约权利中最大量的欧洲人权法院判例法，数百项判决在几乎所有成员国中发现了违反行为。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧洲人权法院的审判庭。如Rumpf v. Germany案(2010年)所示,第6条第1款下的程序拖延是最常被认定的违约情形之一。" loading="lazy" />
+<figcaption>欧洲人权法院的审判庭。如Rumpf v. Germany案(2010年)所示,第6条第1款下的程序拖延是最常被认定的违约情形之一。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 评估标准
 

@@ -4,7 +4,8 @@ name: "肖像権：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "プライバシー法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bratislava_Bronze_Paparazzo.jpg/1280px-Bratislava_Bronze_Paparazzo.jpg"
+imageCredit: "photo by Benmil222, <a href=\"https://commons.wikimedia.org/wiki/File:Bratislava_Bronze_Paparazzo.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Personality_rights"
 lastUpdated: "2026-03-16"
@@ -52,6 +53,11 @@ lastUpdated: "2026-03-16"
 - **ソウル中央地方法院判決 2019GaHap527399（2020年）：** 化粧品会社による無断広告に肖像が使用された芸能人に対し、人格権法理および不正競争防止法の双方を適用して3,000万ウォンの損害賠償を認容した。
 - **「バーニング・サン」および隠しカメラ事件（2019年）：** 「バーニング・サン」ナイトクラブスキャンダルに関連した非同意の親密画像の流布に関与した個人の刑事訴追は、性暴力犯罪特例法第14条の強化された執行およびデジタル時代における肖像権に関する公的議論をもたらした。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの韓国大法院。" loading="lazy" />
+<figcaption>ソウルの韓国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### 憲法およびコモンローの枠組み
@@ -76,6 +82,11 @@ lastUpdated: "2026-03-16"
 - **California Anti-Paparazzi Act (Cal. Civ. Code § 1708.8、1998年、2005年および2009年改正)：** 不法侵入または視覚的もしくは聴覚的増幅装置の使用を通じて「個人的または家族的活動」中の他人の画像を撮影する者に対する訴訟原因を創設する。初回違反に対する加重損害賠償（3倍）および画像から得た利益の吐出。
 - **California AB 2306（ドローンパパラッチ法、2014年）：** § 1708.8をドローンにより撮影された画像に拡張した。
 - **Galella v. Onassis, 487 F.2d 986 (2d Cir. 1973)：** 基礎的なパパラッチ事件。第2巡回区控訴裁判所は、写真家ロン・ガレラにジャクリーン・ケネディ・オナシスから少なくとも25フィート、その子どもたちから30フィート離れることを命じる差止命令を支持し、彼の執拗な追跡がプライバシーの侵害（不法行為としての侵入）を構成すると認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Paparazzi_La_Dolce_Vita.jpg" alt="「パパラッチ」の語が生まれた時代のローマ・ヴェネト通りの写真家たち。" loading="lazy" />
+<figcaption>「パパラッチ」の語が生まれた時代のローマ・ヴェネト通りの写真家たち。<span class="credit">Federico Fellini, <a href="https://commons.wikimedia.org/wiki/File:Paparazzi_La_Dolce_Vita.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 主要な判例
 
@@ -112,6 +123,11 @@ ECHRにおけるCaroline von Hannover判決を受けて、ドイツの裁判所�
 - **BGH, VI ZR 7/17（2018年4月10日）：** 警察の作戦からの画像の公表を扱い、法執行官であっても公衆の情報利益と均衡されるべき肖像権を有すると判示した。
 - **BVerfG, 1 BvR 1602/07（2008年2月26日、「Esra」）：** 主として文芸の自由の事件であるが、憲法裁判所は人格権（肖像・容貌を含む）と芸術の自由の交差点を扱い、実在の人物に基づくことが識別可能な架空の描写であっても人格権を侵害し得ることを確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="カールスルーエのドイツ連邦通常裁判所（Bundesgerichtshof）。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所（Bundesgerichtshof）。<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EUの枠組み
 
 ### 条約条文
@@ -126,6 +142,11 @@ ECtHRのCaroline von Hannover判決は、肖像権に関する基礎的な欧州
 - **Von Hannover v. Germany (No. 1) (ECtHR, 2004, App. No. 59320/00)：** モナコのカロリーヌ公女は、様々な私的な場面（乗馬、買い物、食事、スキー）での姿を映したパパラッチ写真の公表に異議を申し立てた。裁判所は第8条の違反を認定し、ドイツが私生活の尊重の権利を十分に保護していなかったと判示した。裁判所は、決定的な要因は公表された写真が公共の利益に関する議論に寄与するかどうかであり、単に公衆の好奇心を満足させるだけでは不十分であると確立した。裁判所は、ドイツの裁判所の「絶対的」と「相対的」な現代史の人物の区別は第8条の権利を保護するには不十分であると否定した。
 - **Von Hannover v. Germany (No. 2) (ECtHR大法廷、2012年、App. No. 40660/08及び60641/08)：** 大法廷は肖像権事件における第8条と第10条の均衡のための基準を精緻化し、6つの要素を確立した：（1）公共の利益に関する議論への寄与；（2）当該人物の知名度および報道の主題；（3）当該人物の過去の行動（注目を求めたか否か）；（4）公表の内容、形式、および結果；（5）写真が撮影された状況（同意、隠しカメラ、ハラスメント）；（6）課された制裁の重大性。これらの基準を適用し、裁判所は違反を認定せず、レーニエ公の健康に関する記事とともに公表されたカロリーヌ公女とエルンスト・アウグスト公の休暇中の写真について、ドイツの裁判所が競合する権利を適切に均衡させたと判示した。
 - **Von Hannover v. Germany (No. 3) (ECtHR, 2013, App. No. 8772/10)：** 裁判所は再び違反を認定せず、有名人が休暇用住宅を貸し出す傾向に関する記事に付随するカロリーヌ公女の休暇中の写真の公表を許容したドイツの裁判所がVon Hannover基準を正しく適用したと判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Princess_Caroline.jpg" alt="フォン・ハノーファー事件の申立人ハノーファー公妃カロリーヌ。" loading="lazy" />
+<figcaption>フォン・ハノーファー事件の申立人ハノーファー公妃カロリーヌ。<span class="credit">simone.brunozzi; derivative work: Surtsicna, <a href="https://commons.wikimedia.org/wiki/File:Princess_Caroline.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### GDPRと肖像権
 

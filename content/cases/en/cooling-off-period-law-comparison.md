@@ -4,7 +4,8 @@ name: "Cooling-Off Period: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Consumer Protection", "Contract Law", "E-Commerce Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Signing_for_a_parcel_delivery_on_a_phone.jpg/1280px-Signing_for_a_parcel_delivery_on_a_phone.jpg"
+imageCredit: "Meanwell Packaging, <a href=\"https://commons.wikimedia.org/wiki/File:Signing_for_a_parcel_delivery_on_a_phone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cooling-off_period"
 lastUpdated: "2026-03-11"
@@ -83,6 +84,11 @@ The United States provides a more limited and fragmented cooling-off framework c
 - **Scope:** Door-to-door sales of $25 or more at the buyer's home, workplace, or temporary seller locations (e.g., hotel rooms, convention centers)
 - **Requirements:** Seller must inform buyer of the right to cancel, provide two copies of a cancellation form, and provide a receipt with the cancellation information
 - **Exclusions:** Sales under $25; sales at seller's permanent place of business; sales of real estate, insurance, or securities; emergency home repair sales requested by the buyer
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="Federal Trade Commission building in Washington, D.C." loading="lazy" />
+<figcaption>The Federal Trade Commission's Cooling-Off Rule gives buyers three business days to cancel door-to-door sales of $25 or more made at home or at temporary sales locations.<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **2023 Rule Update:** The FTC modernized the rule in 2023 to (1) extend coverage to sales conducted via video calls and other remote methods when the seller is not at a fixed business location, and (2) require sellers to provide cancellation forms electronically where the sale was conducted electronically.
 
@@ -169,6 +175,11 @@ The right of withdrawal does not apply to contracts for:
 
 The BGH has decided numerous cases on withdrawal rights:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Federal Court of Justice building in Karlsruhe" loading="lazy" />
+<figcaption>The Bundesgerichtshof has decided numerous withdrawal cases, including on the scope of the hygiene exception in Section 312g(2) BGB.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BGH, VIII ZR 249/14 (2016):** The buyer of a mattress who removed its protective packaging could still exercise the right of withdrawal, as the hygiene exception (Section 312g(2)(3) BGB) requires that the product be "sealed" and that the seal be relevant to health or hygiene -- a regular mattress packaging does not constitute such a seal.
 
 **BGH, I ZR 7/16 (2017):** An email sent by the consumer stating "I want to return the product" constitutes a sufficiently unequivocal declaration of withdrawal, even without using the word "Widerruf" (withdrawal).
@@ -200,6 +211,11 @@ The CRD is the cornerstone of EU withdrawal rights law, establishing maximum har
 ### CJEU Jurisprudence
 
 **Messner v. Firma Stefan Krüger (C-489/07, 2009):** The Court held that a national rule requiring the consumer to pay compensation for use of goods during the withdrawal period was incompatible with the (then applicable) Distance Selling Directive, as it would deter consumers from exercising their withdrawal rights.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>In Messner v. Firma Stefan Krüger (2009) the Court of Justice held that consumers may not generally be charged for use of goods during the withdrawal period.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Walbusch Walter Busch (C-430/17, 2019):** The Court addressed the information requirements for limited-space communications (such as marketing letters), holding that traders must always provide information about the right of withdrawal but may provide the model withdrawal form through other means if space is limited.
 

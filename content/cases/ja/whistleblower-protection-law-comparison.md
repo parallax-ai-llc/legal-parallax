@@ -4,7 +4,8 @@ name: "内部告発者保護：法域横断的比較"
 date: "2025-02-25"
 nationality: "グローバル"
 occupation: ["法的分析", "刑法", "比較法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9c/Edward-Snowden-FOPF-2014.jpg"
+imageCredit: "Freedom of the Press Foundation, <a href=\"https://commons.wikimedia.org/wiki/File:Edward-Snowden-FOPF-2014.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Whistleblower_protection"
 lastUpdated: "2026-03-11"
@@ -140,6 +141,11 @@ lastUpdated: "2026-03-11"
 
 **Frances Haugen――Facebook/Meta（2021年）：** 元Facebookデータサイエンティストの Frances Haugenは内部文書をSEC及び議会に開示し、同社がそのプラットフォームによる弊害を認識していたことを明らかにした。彼女はDodd-Frankの内部告発者規定に基づき申立てを行い、上院商業委員会で証言し、ソーシャルメディア規制に関する立法議論を促した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Frances_Haugen_2021.jpg/1280px-Frances_Haugen_2021.jpg" alt="2021年の記者会見で話すフランシス・ホーゲン" loading="lazy" />
+<figcaption>SECと議会に内部文書を開示した後、2021年の元フェイスブックのデータサイエンティスト、フランシス・ホーゲン。<span class="credit">Office of Senator Richard Blumenthal, <a href="https://commons.wikimedia.org/wiki/File:Frances_Haugen_2021.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -190,6 +196,11 @@ GeschGehGの第5条は、営業秘密の取得、使用、又は開示が正当�
 
 **Deutsche Bank――LIBOR操作：** 内部告発者の開示がDeutsche BankのLIBOR操作スキャンダルの調査に寄与した。同行は米国及び欧州の規制当局に約25億ドルの罰金を支払った（2015年）。同事件は越境的な内部告発者保護の重要性を示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Wirecard-aschheim-2019.jpg/1280px-Wirecard-aschheim-2019.jpg" alt="アシュハイムの旧ワイヤーカード本社" loading="lazy" />
+<figcaption>ミュンヘン近郊アシュハイムの旧ワイヤーカード本社。DAX上場の決済会社が2020年に破綻する前に内部告発があった。<span class="credit">Kaethe17, <a href="https://commons.wikimedia.org/wiki/File:Wirecard-aschheim-2019.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU枠組み
 
 ### 条約の条文
@@ -232,6 +243,11 @@ GeschGehGの第5条は、営業秘密の取得、使用、又は開示が正当�
 **Bucur and Toma v. Romania, App. No. 40238/02（2013年）：**
 
 軍事情報機関の将校がルーマニア情報機関による違法な盗聴に関する情報を開示した。裁判所は第10条違反を認定し、違法な監視に関する開示における圧倒的な公益を指摘した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>Guja対モルドバ事件やHeinisch対ドイツ事件で第10条に基づく内部告発者保護の法理を発展させた欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 加盟国の義務
 

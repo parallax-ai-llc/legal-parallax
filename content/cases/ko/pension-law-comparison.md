@@ -4,7 +4,8 @@ name: "연금 제도: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["노동법", "사회보장", "퇴직정책"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Signing_Of_The_Social_Security_Act.jpg/1280px-Signing_Of_The_Social_Security_Act.jpg"
+imageCredit: "Social Security Online, <a href=\"https://commons.wikimedia.org/wiki/File:Signing_Of_The_Social_Security_Act.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pension"
 lastUpdated: "2026-03-11"
@@ -115,6 +116,11 @@ DB에서 DC 제도로의 전환은 투자 위험을 사용자에서 근로자로
 
 **설립:** 독일은 1889년 오토 폰 비스마르크의 장애·노령보험법(Gesetz betreffend die Invaliditäts- und Altersversicherung)을 통해 세계 최초의 국가연금 제도를 수립하였다. 이 제도는 현재 사회법전 제6편(SGB VI)에 규정되어 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/66/2005-09-29%2C_Stralsund%2C_Logo_Deutsche_Rentenversicherung_am_Geb%C3%A4ude_der_Deutschen_Rentenversicherung_Bund.jpg" alt="독일 법정연금보험(Deutsche Rentenversicherung)의 슈트랄준트 건물 로고." loading="lazy" />
+<figcaption>독일 법정연금보험(Deutsche Rentenversicherung)의 슈트랄준트 건물 로고.<span class="credit">Klugschnacker, <a href="https://commons.wikimedia.org/wiki/File:2005-09-29,_Stralsund,_Logo_Deutsche_Rentenversicherung_am_Geb%C3%A4ude_der_Deutschen_Rentenversicherung_Bund.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.5">CC BY 2.5</a></span></figcaption>
+</figure>
+
 **구조:** GRV는 18.6퍼센트(사용자 9.3퍼센트, 근로자 9.3퍼센트)의 급여 기여로 재원이 조달되는 부과방식 체계이며, 총 지출의 약 24퍼센트를 충당하는 연방보조금(Bundeszuschuss)으로 보충된다. 거의 모든 근로자와 일부 자영업자 범주를 적용한다.
 
 **급여 산정:** 연금 산정식은 소득점수(Entgeltpunkte)에 기초한다: 평균 소득 1년은 1 소득점수를 산출한다. 연금액은 소득점수의 수에 현재 연금점수 가치(Rentenwert)를 곱하여 산정되며, 2024년 7월 기준 서독은 월 39.32유로이다. 45년 평균소득 기여 시의 표준연금(Standardrente 또는 Eckrente)은 평균소득의 약 48퍼센트(세전) 소득대체율을 제공한다.
@@ -174,6 +180,11 @@ EU 규정 883/2004는 회원국 간 이동 근로자의 연금 권리를 조정�
 ### ECHR
 
 유럽인권재판소는 주로 의정서 제1호 제1조(재산의 보호)에 따라 연금 권리를 다루어 왔다. Stec and Others v. United Kingdom (2006)에서 대재판부는 연금급여가 "재산"에 해당한다고 확인하고 차별적 대우는 제14조의 비차별 요건을 충족해야 한다고 판시하였다. Carson v. United Kingdom (사건번호 42184/05, 2010)에서 대재판부는 특정 비EU 국가의 퇴직자에 대해 연금을 인상하지 않는 영국의 정책이 의정서 제1호 제1조와 결합한 제14조를 위반하지 않는다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

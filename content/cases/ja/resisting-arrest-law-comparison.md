@@ -4,7 +4,8 @@ name: "公務執行妨害：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "警察法", "市民的自由"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Kontrolle_der_Bundespolizei.JPG/1280px-Kontrolle_der_Bundespolizei.JPG"
+imageCredit: "Alexander Blecher, blecher.info, all 452 pictures, overview, <a href=\"https://commons.wikimedia.org/wiki/File:Kontrolle_der_Bundespolizei.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Resisting_arrest"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 刑法第136条（공무집행방해죪）が主要規定である：「公務員の職務執行に際し暴行又は脅迫した者は、5年以下の懲役又は1,000万ウォン以下の罰金に処する。」
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Korean_National_Police_Agency_Building02.jpg/1280px-Korean_National_Police_Agency_Building02.jpg" alt="ソウルの韓国警察庁本庁。" loading="lazy" />
+<figcaption>ソウルの韓国警察庁本庁。<span class="credit">Gohsuke Takama, <a href="https://commons.wikimedia.org/wiki/File:Korean_National_Police_Agency_Building02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 刑罰構造
 
@@ -117,6 +123,11 @@ Bad Elk v. United States, 177 U.S. 529 (1900)において、最高裁判所は�
 
 連邦憲法裁判所は、集会の権利の文脈で第113条を取り上げている。ブロックドルフ・デモ事件（BVerfGE 69, 315）に関する判例法において、裁判所は、政治的デモの文脈における第113条の適用は集会の基本的権利により抑制されなければならないと強調した。デモを解散させるための警察の活動は、それ自体が適法でなければならず、適法でない場合は、当該活動に対する抵抗は第113条第3項により保護される。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="カールスルーエの連邦憲法裁判所。" loading="lazy" />
+<figcaption>カールスルーエの連邦憲法裁判所。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### 欧州人権裁判所
@@ -124,6 +135,11 @@ Bad Elk v. United States, 177 U.S. 529 (1900)において、最高裁判所は�
 ECHRは複数の条約規定を通じて公務執行妨害の問題に取り組んできた：
 
 **第3条――逮捕中の非人道的取扱いの禁止：**
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Rehbock v. Slovenia（申立番号29462/95、2000年）：** 裁判所は、逮捕中に警察官が被疑者に重傷を負わせた事案において第3条違反を認定した。裁判所は、重大な犯罪の被疑者であり逮捕に抵抗している場合であっても、力の行使は比例的でなければならず、厳密に必要な範囲を超えてはならないと確立した。
 

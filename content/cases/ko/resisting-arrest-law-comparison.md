@@ -4,7 +4,8 @@ name: "공무집행방해: 관할권별 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "경찰법", "시민적 자유"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Kontrolle_der_Bundespolizei.JPG/1280px-Kontrolle_der_Bundespolizei.JPG"
+imageCredit: "Alexander Blecher, blecher.info, all 452 pictures, overview, <a href=\"https://commons.wikimedia.org/wiki/File:Kontrolle_der_Bundespolizei.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Resisting_arrest"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 형법 제136조(공무집행방해죄)가 주요 조항이다: "직무를 집행하는 공무원에 대하여 폭행 또는 협박한 자는 5년 이하의 징역 또는 1천만 원 이하의 벌금에 처한다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Korean_National_Police_Agency_Building02.jpg/1280px-Korean_National_Police_Agency_Building02.jpg" alt="서울의 경찰청 본청." loading="lazy" />
+<figcaption>서울의 경찰청 본청.<span class="credit">Gohsuke Takama, <a href="https://commons.wikimedia.org/wiki/File:Korean_National_Police_Agency_Building02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 형벌 구조
 
@@ -117,6 +123,11 @@ Bad Elk v. United States, 177 U.S. 529 (1900)에서 연방대법원은 합리적
 
 연방헌법재판소는 집회권의 맥락에서 제113조를 다루어 왔다. 브로크도르프 시위 사건에 관한 판례(BVerfGE 69, 315)에서 법원은 정치적 시위의 맥락에서 제113조의 적용은 기본적 집회권에 의해 조절되어야 한다고 강조하였다. 시위를 해산시키기 위한 경찰 작전 자체가 적법해야 하며, 그렇지 않은 경우 그러한 작전에 대한 저항은 제113조 제3항에 의해 보호된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="카를스루에의 연방헌법재판소." loading="lazy" />
+<figcaption>카를스루에의 연방헌법재판소.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 유럽인권재판소 및 EU
 
 ### 유럽인권재판소
@@ -124,6 +135,11 @@ Bad Elk v. United States, 177 U.S. 529 (1900)에서 연방대법원은 합리적
 유럽인권재판소는 여러 협약 조항을 통해 공무집행방해를 다루어 왔다:
 
 **제3조 -- 체포 시 비인도적 처우의 금지:**
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소." loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Rehbock v. Slovenia (Application No. 29462/95, 2000):** 재판소는 경찰관이 체포 중 피의자에게 심각한 부상을 입힌 경우에 제3조 위반을 인정하였다. 재판소는 중대한 범죄의 혐의를 받고 있고 체포에 저항하는 사람에 대해서도 물리력의 사용은 비례적이어야 하며 엄격하게 필요한 범위를 초과해서는 안 된다고 확립하였다.
 

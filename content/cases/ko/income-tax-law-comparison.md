@@ -4,7 +4,8 @@ name: "소득세: 초국가적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["세법", "재정 정책", "세입법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Form_1040%2C_1941.jpg/1280px-Form_1040%2C_1941.jpg"
+imageCredit: "U.S. Internal Revenue Service, <a href=\"https://commons.wikimedia.org/wiki/File:Form_1040,_1941.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Income_tax"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 소득세 제도는 주로 소득세법(소득세법, 법률 제14389호)에 의해 규율되며, 1949년 최초 제정 이후 수차례 개정되었다. 이 법은 소득을 8개 범주로 분류한다: 이자, 배당, 사업, 근로, 연금 및 기타소득을 포괄하는 종합소득(종합소득); 퇴직소득(퇴직소득); 그리고 양도소득(양도소득). 국세기본법(국세기본법)은 소득세를 포함한 모든 국세에 적용되는 일반적 절차 및 행정 규정을 제공한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service%28NTS%29.jpg/1280px-South_Korea_National_Tax_Service%28NTS%29.jpg" alt="국세청" loading="lazy" />
+<figcaption>소득세법에 따른 소득세를 집행하는 국세청.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 누진세율 구조
 
@@ -61,6 +67,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 미국의 연방소득세는 1913년 2월 3일 비준된 수정헌법 제16조에 의해 수권되며, 이는 다음과 같이 규정한다: "의회는 어떠한 원천에서 파생된 소득에 대해서도, 각 주에 대한 배분 없이, 세금을 부과하고 징수하는 권한을 가진다." 지속적으로 개정되는 1986년 내국세입법전(26 U.S.C.)이 법적 근거를 제공하며, 재무부 산하 국세청(IRS)이 관리한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Internal_Revenue_Service_Building.jpg" alt="워싱턴 D.C.의 미국 국세청(IRS) 건물" loading="lazy" />
+<figcaption>내국세입법(IRC)에 따른 연방 소득세를 집행하는 워싱턴 D.C.의 미국 국세청(IRS) 본부.<span class="credit">Wallstreethotrod at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Internal_Revenue_Service_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 연방 세율 구조(2017년 세금감면 및 고용법)
 
@@ -96,6 +107,11 @@ lastUpdated: "2026-03-11"
 
 독일은 소득세법(Einkommensteuergesetz, EStG)에 따라 소득세를 부과하며, 이는 거주자(unbeschraenkt steuerpflichtig)이거나 독일 원천 소득이 있는(beschraenkt steuerpflichtig) 개인(natuerliche Personen)에게 적용된다. 이 법은 7개 범주의 소득(Einkunftsarten)을 구분한다: 농림업 소득(Land- und Forstwirtschaft), 상공업 소득(Gewerbebetrieb), 독립적 인적 용역 소득(selbstaendige Arbeit), 근로 소득(nichtselbstaendige Arbeit), 자본자산 소득(Kapitalvermoegen), 임대료 및 로열티 소득(Vermietung und Verpachtung), 그리고 기타 소득(sonstige Einkuenfte).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Bundesfinanzhof_M%C3%BCnchen_2.jpg/1280px-Bundesfinanzhof_M%C3%BCnchen_2.jpg" alt="뮌헨의 독일 연방재정법원" loading="lazy" />
+<figcaption>독일의 조세 사건 최고법원인 뮌헨의 연방재정법원(Bundesfinanzhof).<span class="credit">Ricardalovesmonuments, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_M%C3%BCnchen_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 세율 구조
 
 독일은 개별 구간이 아닌 독특한 누진세율 산식을 채용한다. 세율은 기본 인적공제(Grundfreibetrag) EUR 11,604(2024년)를 초과하는 과세소득에 대해 14퍼센트(Eingangssteuersatz)에서 시작하여 2개의 구간을 거쳐 선형적으로 증가하여 약 EUR 66,761에서 최고세율 42퍼센트에 도달한다. EUR 277,826을 초과하는 과세소득에는 45퍼센트의 부가세율(Reichensteuersatz 또는 "부유세")이 적용된다. 소득세 납부액의 5.5퍼센트에 해당하는 연대부가세(Solidaritaetszuschlag)는 2021년 1월 1일부터 약 90퍼센트의 납세자에 대해 사실상 폐지되었으나, 고소득자에게는 계속 적용된다.
@@ -108,6 +124,11 @@ lastUpdated: "2026-03-11"
 
 피고용자는 임금세(Lohnsteuer) 제도를 통해 원천에서 소득세가 징수된다. 근로자는 혼인 상태 및 기타 요소에 따라 6개의 세금 등급(Steuerklassen I~VI) 중 하나에 배정된다. 고용주는 공시된 세율표에 따라 임금세를 원천징수하여 세무서(Finanzamt)에 납부한다. 임금세는 별도의 세금이 아니라 연간 소득세 납부의 선납에 해당한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Bamberg_Finanzamt_9151752.jpg/1280px-Bamberg_Finanzamt_9151752.jpg" alt="밤베르크 세무서(Finanzamt)" loading="lazy" />
+<figcaption>밤베르크의 세무서(Finanzamt). 독일 세무서는 소득세를 부과하고, 근로소득세(Lohnsteuer)는 고용주가 원천징수한다.<span class="credit">Ermell, <a href="https://commons.wikimedia.org/wiki/File:Bamberg_Finanzamt_9151752.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR 및 EU
 
 ### 직접세에 관한 EU 체계
@@ -115,6 +136,11 @@ lastUpdated: "2026-03-11"
 직접세는 보충성 원칙에 따라 주로 회원국의 주권에 속하지만, EU는 여러 메커니즘을 통해 상당한 영향력을 행사한다:
 
 **이동의 자유 제약:** CJEU는 4대 기본적 자유를 저해하는 회원국의 소득세 조항을 제한하는 광범위한 판례법을 발전시켰다. Schumacker 사건(C-279/93, 1995)에서 법원은 납세자의 소득이 실질적으로 전부 독일에서 발생하는 경우, 독일에서 근무하는 벨기에 거주자에게 독일 거주자에게 제공되는 인적공제를 거부하는 것이 근로자의 이동의 자유를 침해한다고 판시했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>기본적 자유에 관한 판례로 회원국의 직접세 과세를 제약해 온 유럽연합 사법재판소(CJEU).<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **조세회피방지지침(ATAD I) -- 지침 2016/1164:** 2016년 7월 12일 채택된 ATAD I은 회원국에 5가지 조세회피 방지 조치의 이행을 요구한다: 이자 제한 규정, 출국세, 일반적 남용 방지 규정(GAAR), 피지배외국법인(CFC) 규정, 그리고 혼성불일치 규정.
 

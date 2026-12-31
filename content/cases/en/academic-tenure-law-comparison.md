@@ -4,7 +4,8 @@ name: "Academic Tenure Systems: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Higher Education Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Old_building_of_Heidelberg_University.JPG/1280px-Old_building_of_Heidelberg_University.JPG"
+imageCredit: "Avi1111 dr. avishai teicher, <a href=\"https://commons.wikimedia.org/wiki/File:Old_building_of_Heidelberg_University.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Academic_tenure"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ Academic tenure -- the system of granting permanent or near-permanent employment
 The Korean academic tenure system reflects the country's hierarchical educational tradition and the state's central role in higher education governance:
 
 **Higher Education Act (고등교육법):** Articles 14-17 establish the categories of university faculty: professor (교수), associate professor (부교수), assistant professor (조교수), and lecturer (강사). The Act delegates detailed appointment and tenure regulations to presidential decree and institutional bylaws.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Seoul_National_University_Main_Gate_at_Night.jpg" alt="The main gate of Seoul National University." loading="lazy" />
+<figcaption>The main gate of Seoul National University.<span class="credit">Lawlite, <a href="https://commons.wikimedia.org/wiki/File:Seoul_National_University_Main_Gate_at_Night.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Educational Officials Act (교육공무원법):** For national and public university professors, this statute establishes civil servant status with tenure guaranteed until retirement age (currently 65 years). Article 47 provides that the retirement age for professors is 65, creating a de facto tenure period from appointment until mandatory retirement.
 
@@ -72,6 +78,11 @@ For decades, non-tenure-track lecturers (시간강사) at Korean universities wo
 ### Legal Framework
 
 American academic tenure is primarily a contractual and institutional arrangement rather than a statutory right, grounded in the AAUP's normative framework and implemented through institutional policies and collective bargaining agreements.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Harvard_Yard_im_Sommer.jpg/1280px-Harvard_Yard_im_Sommer.jpg" alt="Harvard Yard at Harvard University in Cambridge, Massachusetts." loading="lazy" />
+<figcaption>Harvard Yard at Harvard University in Cambridge, Massachusetts.<span class="credit">Marco Almbauer, <a href="https://commons.wikimedia.org/wiki/File:Harvard_Yard_im_Sommer.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### AAUP 1940 Statement of Principles
 
@@ -121,6 +132,11 @@ Tenure decisions have generated significant litigation:
 ### Legal Framework
 
 The German system of academic appointment provides the strongest employment protections for tenured professors among all jurisdictions examined, rooted in the constitutional guarantee of Berufsbeamtentum.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Library and courtroom of the Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe." loading="lazy" />
+<figcaption>Library and courtroom of the Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### The Habilitation Tradition
 
@@ -174,6 +190,11 @@ The Federal Constitutional Court has explicitly linked tenure to academic freedo
 ### EU Charter of Fundamental Rights
 
 **Article 13:** "The arts and scientific research shall be free of constraint. Academic freedom shall be respected." This provision, while not directly mandating tenure systems, establishes a constitutional-level expectation that member states maintain institutional frameworks sufficient to protect academic freedom, which in practice requires meaningful employment protections for scholars.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="The Court of Justice of the European Union in Luxembourg." loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Directive 1999/70/EC and Academic Employment
 

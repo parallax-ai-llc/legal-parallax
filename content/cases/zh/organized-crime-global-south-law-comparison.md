@@ -4,7 +4,8 @@ name: "有组织犯罪法：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "有组织犯罪"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Kowloon_Walled_City_-_1989_Aerial.jpg/1280px-Kowloon_Walled_City_-_1989_Aerial.jpg"
+imageCredit: "Ian Lambot, <a href=\"https://commons.wikimedia.org/wiki/File:Kowloon_Walled_City_-_1989_Aerial.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Organized_crime"
 lastUpdated: "2026-03-17"
@@ -86,6 +87,11 @@ lastUpdated: "2026-03-17"
 
 尼日尔三角洲的盗油（非法原油转运）构成尼日利亚最严重的有组织犯罪挑战之一，据估计每日被盗10万至40万桶（利益相关方民主网络和NEITI报告），涉及社区青年团体、地方政客、军方人员和国际犯罪网络的复杂网络。2021年《石油工业法》建立了新的监管框架，但未能解决执法挑战。尼日利亚海事管理和安全局（NIMASA）和尼日利亚海军根据2019年《打击海盗和其他海上犯罪法》开展反海盗行动，实施了西非和中非《雅温得行为准则》。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/02/Gates_of_oil_refinery_in_Port_Harcourt.jpg" alt="尼日利亚哈科特港炼油厂大门" loading="lazy" />
+<figcaption>河流州的哈科特港炼油厂。原油盗窃和非法炼油是尼日尔三角洲的主要有组织犯罪问题。<span class="credit">sixoone, <a href="https://commons.wikimedia.org/wiki/File:Gates_of_oil_refinery_in_Port_Harcourt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 南非
 
 南非1998年第121号《预防有组织犯罪法》（POCA）引入了部分以美国RICO法为蓝本的全面框架。第2章将敲诈勒索活动——接收来源于"敲诈勒索活动模式"（10年内两起或以上犯罪，包括35项列举犯罪）的财产——定为犯罪。第4章规制犯罪帮派活动，将"犯罪帮派"定义为"任何正式或非正式的持续组织、协会或三人以上的团体，其活动之一为实施一项或多项刑事犯罪"。第5章和第6章分别建立了民事和刑事资产没收制度，国家检察署（NPA）的资产没收单位（AFU）按优势证据标准进行民事没收程序。
@@ -110,6 +116,11 @@ Law 12.850/2013（《犯罪组织法》）将犯罪组织定义为"4人以上结
 
 里约热内卢的民兵（milícia）现象——由现役和退役警察、消防员和军事人员组成的武装团体，通过勒索公用事业服务、交通和建筑控制领地——一直是专门调查的对象。2008年议会调查委员会（CPI das Milícias）记录了民兵对社区的控制，前里约热内卢市议员Marielle Franco作为民兵的直言不讳的批评者于2018年3月被暗杀，前警察Ronnie Lessa于2024年被定罪。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Casa_de_Deten%C3%A7%C3%A3o_de_S%C3%A3o_Paulo_%281975-1978%29.jpg/1280px-Casa_de_Deten%C3%A7%C3%A3o_de_S%C3%A3o_Paulo_%281975-1978%29.jpg" alt="圣保罗拘留所(卡兰迪鲁)的庭院与监舍" loading="lazy" />
+<figcaption>20世纪70年代的圣保罗拘留所(卡兰迪鲁)。PCC于卡兰迪鲁屠杀次年即1993年在圣保罗监狱系统内成立。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Casa_de_Deten%C3%A7%C3%A3o_de_S%C3%A3o_Paulo_(1975-1978).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 墨西哥：贩毒集团与国家应对
 
 墨西哥的有组织犯罪危机涉及多个贩毒组织（DTO）：锡那罗亚卡特尔（在2023年Ovidio Guzmán López被捕和2024年Ismael "El Mayo" Zambada被捕后分裂）、哈利斯科新世代卡特尔（CJNG，由Nemesio Oseguera Cervantes "El Mencho"领导）、Los Zetas残余势力、海湾卡特尔和地区组织。这些团体从事贩毒、敲诈勒索（derecho de piso）、绑架、人口贩运、非法采矿、牛油果产业控制（在米却肯州）和盗油（huachicol）。
@@ -117,6 +128,11 @@ Law 12.850/2013（《犯罪组织法》）将犯罪组织定义为"4人以上结
 1996年《联邦打击有组织犯罪法》（Ley Federal contra la Delincuencia Organizada）将有组织犯罪定义为三人以上同意组织或被组织实施第2条列举的任何犯罪（恐怖主义、贩毒、武器贩运、人口贩运、绑架、盗窃车辆、洗钱等）。该法授权特殊侦查手段，包括卧底特工（第11条）、证人保护（第34条）和arraigo（审前拘留最长80天，2008年改革写入宪法第16条，但美洲人权委员会多次批评该条款）。
 
 米却肯和格雷罗的自卫队（autodefensa）现象——社区自我武装对抗卡特尔暴力，特别是圣殿骑士团（Caballeros Templarios）——引发了复杂的法律问题。可持续安全区发展联邦专员2014年试图将自卫队纳入农村防御军团，结果参差不齐。部分自卫队领导人包括José Manuel Mireles随后被逮捕；其他人如前自卫队领导人Hipólito Mora在卡特尔暴力中被杀。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/29/El_Chapo_in_U.S._1.jpg" alt="引渡后由美国探员押送的华金·古斯曼" loading="lazy" />
+<figcaption>2017年1月被引渡至美国的锡那罗亚贩毒集团头目华金·“矮子”·古斯曼。<span class="credit">U.S. Immigration and Customs Enforcement, <a href="https://commons.wikimedia.org/wiki/File:El_Chapo_in_U.S._1.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 东南亚
 
@@ -135,6 +151,11 @@ Law 12.850/2013（《犯罪组织法》）将犯罪组织定义为"4人以上结
 在菲律宾娱乐和博彩公司（PAGCOR）和离岸博彩许可制度下监管的POGO运营成为重大有组织犯罪载体。关于POGO设施内人口贩运、酷刑和绑架的报告——特别是打拉省巴姆班（与前市长Alice Guo有关，其公民身份受到质疑）和克拉克自由港区——促使马科斯总统下令于2024年12月31日前全面禁止POGO（2024年第74号行政命令）。参议院妇女、儿童、家庭关系和性别平等委员会于2024年进行了广泛听证，揭露了POGO与有组织犯罪的关联。
 
 《反洗钱法》（AMLA，RA 9160/2001，经RA 10167、10365和11521修订）和《预防和打击恐怖主义融资法》（RA 10168/2012）提供了金融犯罪框架。反洗钱委员会（AMLC）调查可疑交易，可申请对与非法活动相关资产的民事没收。菲律宾在完成其行动计划后于2025年6月从FATF灰名单中移除。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Rodrigo_Duterte_showing_diagram_of_drug_trade_network_1_7.7.16.jpg" alt="罗德里戈·杜特尔特在记者会上展示毒品交易网络图" loading="lazy" />
+<figcaption>2016年7月，罗德里戈·杜特尔特总统在记者会上展示所谓毒品交易网络图。<span class="credit">King Rodriguez, <a href="https://commons.wikimedia.org/wiki/File:Rodrigo_Duterte_showing_diagram_of_drug_trade_network_1_7.7.16.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 比较分析
 

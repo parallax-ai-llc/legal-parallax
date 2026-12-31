@@ -4,7 +4,8 @@ name: "Maritime Liens: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Maritime and Admiralty Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Korea_busan_pusan_harbour_cargo_container_terminal.JPG/1280px-Korea_busan_pusan_harbour_cargo_container_terminal.JPG"
+imageCredit: "Martin Pueschel Eastberliner, <a href=\"https://commons.wikimedia.org/wiki/File:Korea_busan_pusan_harbour_cargo_container_terminal.JPG\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Maritime_lien"
 lastUpdated: "2026-03-16"
@@ -184,6 +185,11 @@ Maritime lien claims are subject to the equitable doctrine of laches rather than
 
 German maritime lien law is codified in the Handelsgesetzbuch (HGB), Book 5 (Seehandel, Maritime Commerce), §§ 596-604, substantially reformed by the Seehandelsrechtsreformgesetz (Maritime Commerce Reform Act) of 2013.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Hamburg_Hafen.jpg/1280px-Hamburg_Hafen.jpg" alt="Port of Hamburg, Germany’s largest seaport" loading="lazy" />
+<figcaption>Port of Hamburg, Germany’s largest seaport<span class="credit">4ever-online.de, <a href="https://commons.wikimedia.org/wiki/File:Hamburg_Hafen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **HGB §§ 596-604:** These provisions establish the Schiffsgläubigerrechte (ship creditor rights), which constitute privileged claims against the vessel.
 
 ### Categories of Maritime Liens
@@ -300,6 +306,11 @@ The 1999 Arrest Convention (Geneva) modernizes and replaces the 1952 Convention 
 ### ECHR Jurisprudence
 
 **Article 1, Protocol No. 1 (Protection of Property):** Ship mortgages, maritime liens, and interests in vessels constitute "possessions" protected by the Convention.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights, Strasbourg" loading="lazy" />
+<figcaption>European Court of Human Rights, Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Credito Fondiario v. Italy (Application No. 26772/95, ECtHR Judgment of February 15, 2001):** While concerning a land mortgage rather than a ship mortgage, the Court's analysis of the priority of secured claims in enforcement proceedings is directly applicable to maritime lien priorities. The Court held that the legislative reordering of priority claims in enforcement proceedings may constitute interference with possessions requiring proportionality analysis.
 

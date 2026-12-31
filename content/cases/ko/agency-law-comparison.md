@@ -4,7 +4,8 @@ name: "대리법: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["계약법", "상법", "민법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg/1280px-Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg"
+imageCredit: "Kucharek, <a href=\"https://commons.wikimedia.org/wiki/File:Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Law_of_agency"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 대리법은 민법과 상법 양쪽에 성문화되어, 일반적 민사 대리와 특정 형태의 상사 대리를 구별하는 대륙법 전통을 따른다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초구에 있는 대법원." loading="lazy" />
+<figcaption>서울 서초구에 있는 대법원.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **민법 -- 대리:** 제114조~제136조가 대리관계의 일반적 체계를 확립한다. 제114조는 대리인이 권한의 범위 내에서 본인의 명의로 한 법률행위는 직접 본인에 대하여 효력이 생긴다고 규정한다. 제115조는 대리인의 행위의 효력이 대리인의 제한적 능력에 의해 영향을 받지 않는다고 규정하며, 이는 영향을 받는 것이 본인의 법적 영역이라는 원칙을 반영한다. 제116조는 대리인의 인식 또는 고의적 행위의 문제를 다루어, 본인이 수권된 행위를 수행하는 데 있어 대리인의 인식 또는 과실에 의해 영향을 받는다고 규정한다.
 
@@ -128,6 +134,11 @@ BGB 제181조는 대리인의 자기거래를 금지한다: 대리인은 달리 
 ### 상사대리인 지침 86/653/EEC
 
 1986년 12월 18일의 자영 상사대리인에 관한 회원국 법률의 조정에 관한 이사회 지침 86/653/EEC는 대리법에 관한 주요 EU 문서이다. 이 지침은 EU 전역의 상사대리인과 본인의 권리와 의무를 조화시킨다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크에 있는 유럽연합 사법재판소." loading="lazy" />
+<figcaption>룩셈부르크에 있는 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **적용 범위(Article 1):** 이 지침은 본인을 대리하여 물품의 매매를 교섭하거나 체결할 계속적 권한을 가진 자영 중개인에게 적용된다. 무보수 대리인, 상품거래소나 상품시장에서 활동하는 상사대리인, 또는 왕실 대리인에게는 적용되지 않는다.
 

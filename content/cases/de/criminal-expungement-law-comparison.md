@@ -4,7 +4,8 @@ name: "Tilgung von Strafregistern: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Strafverfahren", "Datenschutzrecht", "Resozialisierungspolitik"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg"
+imageCredit: "Pauloleong2002, <a href=\"https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Expungement"
 lastUpdated: "2026-03-11"
@@ -72,6 +73,11 @@ Den Vereinigten Staaten fehlt ein umfassendes bundesstaatliches Tilgungsgesetz, 
 
 Die bedeutendste Entwicklung im US-Tilgungsrecht war die "Clean Slate"-Bewegung, die sich für die automatische Aktenbereinigung für berechtigte Personen einsetzt:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Pennsylvania_State_Capitol_west_front_PA1.jpg/1280px-Pennsylvania_State_Capitol_west_front_PA1.jpg" alt="Westfassade des Pennsylvania State Capitol in Harrisburg" loading="lazy" />
+<figcaption>Das Parlament von Pennsylvania verabschiedete 2018 den Clean Slate Act, das erste umfassende Gesetz zur automatischen Versiegelung von Strafregistereinträgen, in Kraft seit 28. Juni 2019.<span class="credit">Acroterion, <a href="https://commons.wikimedia.org/wiki/File:Pennsylvania_State_Capitol_west_front_PA1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Pennsylvania Clean Slate Act (2018):** Das erste umfassende Gesetz zur automatischen Tilgung, das am 28. Juni 2019 in Kraft trat und die automatische Versiegelung von Nicht-Verurteilungs-Aufzeichnungen, Verurteilungen wegen geringfügiger Straftaten nach 10 Jahren ohne nachfolgende Verurteilungen und qualifizierender Misdemeanor-Verurteilungen vorsieht.
 
 **Utah Clean Slate Act (2019):** Wirksam ab Februar 2022, sieht die automatische Tilgung berechtigter Misdemeanor- und Felony-Verurteilungen nach Wartefristen von fünf bis sieben Jahren vor.
@@ -103,6 +109,11 @@ Untersuchungen des National Institute of Justice deuten darauf hin, dass Persone
 ### Rechtlicher Rahmen
 
 Das deutsche Strafregistersystem wird durch das Bundeszentralregistergesetz (BZRG) geregelt, das das Bundeszentralregister einrichtet, das vom Bundesamt für Justiz in Bonn geführt wird. Das System ist um den Grundsatz herum konzipiert, dass strafrechtliche Verurteilungen Personen nicht dauerhaft stigmatisieren und nach ausreichender Zeit aus den öffentlichen Aufzeichnungen entfernt werden sollen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Bundesamt_f%C3%BCr_Justiz%2C_Adenauerallee_99_-_103%2C_001.jpg/1280px-Bundesamt_f%C3%BCr_Justiz%2C_Adenauerallee_99_-_103%2C_001.jpg" alt="Gebäude des Bundesamts für Justiz an der Adenauerallee in Bonn" loading="lazy" />
+<figcaption>Das Bundesamt für Justiz in Bonn führt das Bundeszentralregister nach dem BZRG.<span class="credit">Wolkenkratzer, <a href="https://commons.wikimedia.org/wiki/File:Bundesamt_f%C3%BCr_Justiz,_Adenauerallee_99_-_103,_001.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Tilgungsfristen
 
@@ -143,6 +154,11 @@ Für Personen, die mit Kindern und schutzbedürftigen Personen arbeiten, sieht �
 ### EMRK Artikel 8 und Strafregister
 
 Der Europäische Gerichtshof für Menschenrechte hat festgestellt, dass die Aufbewahrung und Offenlegung von Strafregisterdaten das Recht auf Achtung des Privatlebens nach Artikel 8 der Konvention berührt:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>In M.M. v. United Kingdom (2012) und Brunet v. France (2014) sah der Straßburger Gerichtshof in der Speicherung und Weitergabe von Strafregisterdaten eine Verletzung von Art. 8.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **M.M./Vereinigtes Königreich, Beschwerdenr. 24029/07, Urteil vom 13. November 2012:** Der Gerichtshof stellte einen Verstoß gegen Artikel 8 im System des Vereinigten Königreichs zur Offenlegung von Strafregistern für Beschäftigungszwecke fest. Die Beschwerdeführerin hatte eine Verwarnung wegen Kindesentführung (ihres eigenen Kindes während eines Sorgerechtsstreits) erhalten, die anschließend in einer erweiterten Strafregisterüberprüfung offengelegt wurde, die für ihre Beschäftigung in der sozialen Betreuung erforderlich war. Der Gerichtshof entschied, dass dem Offenlegungsschema angemessene Schutzmaßnahmen fehlten, es nicht ausreichend umschrieben war und nicht "im Einklang mit dem Gesetz" gemäß Artikel 8 Absatz 2 stand.
 

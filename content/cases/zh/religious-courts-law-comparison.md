@@ -4,7 +4,8 @@ name: "宗教法庭：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["宗教法", "民事诉讼", "宪法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/d/dc/Roman_Rota.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Roman_Rota.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Religious_law"
 lastUpdated: "2026-03-11"
@@ -43,6 +44,11 @@ lastUpdated: "2026-03-11"
 
 **最高法院判决2006Da23312号（2009年）——教会财产纠纷：** 韩国最高法院确立民事法院对教会财产纠纷具有管辖权，应适用"法律的中立原则"而非在财产所有权问题上尊让宗教机构。法院裁定，当地方教会脱离教团时，财产所有权应依据法人章程、财产登记和适用的民法原则来确定。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔的韩国大法院。" loading="lazy" />
+<figcaption>位于首尔的韩国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **最高法院判决2011Da48764号（2013年）——教职人员惩戒：** 法院承认了宗教自治原则，裁定民事法院在纠纷纯属教会内部事务时通常应避免审查宗教组织的内部惩戒决定。但法院保留了在基本民事权利受到威胁或宗教机构自身程序未被遵守时介入的权利。
 
 **最高法院判决2014Da11888号（2017年）——寺庙治理：** 法院在处理曹溪宗内部关于住持任命的纠纷时裁定，宗教组织的内部治理决定在民事法院不可审理，除非涉及财产权利或基本权利侵害。
@@ -68,6 +74,11 @@ lastUpdated: "2026-03-11"
 宗教仲裁在各方自愿同意将纠纷提交宗教法庭时，依据《联邦仲裁法》（FAA, 9 U.S.C. Section 1 et seq.）具有法律执行力：
 
 **犹太教法庭（Beth Din）：** 犹太教法庭（batei din）定期依据犹太教法（halakha）仲裁商事和家庭法纠纷。裁决可作为FAA下的仲裁裁决予以执行。在Meshel v. Ohev Sholom Talmud Torah案中，哥伦比亚特区巡回上诉法院确认犹太教法庭裁决可依据标准仲裁法原则执行。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/Beth_Din_of_Benghazi.jpg" alt="班加西历史上的犹太拉比法庭（贝特丁）。" loading="lazy" />
+<figcaption>班加西历史上的犹太拉比法庭（贝特丁）。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Beth_Din_of_Benghazi.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **伊斯兰仲裁：** 穆斯林仲裁庭在美国各社区运营，依据伊斯兰法学（fiqh）解决家庭和商事纠纷。州法院在裁决符合FAA要求且不违反公共政策时通常予以执行。
 
@@ -107,6 +118,11 @@ lastUpdated: "2026-03-11"
 
 **BVerfGE 137, 273（2014年）——Chefarzt-Entscheidung（主任医师裁决）：** 联邦宪法法院处理了一家天主教医院主任医师在离婚后未获得教会法婚姻无效而再婚后被解雇的案件。法院裁定，虽然魏玛宪法第137条第3款下的教会自治保护教会施加忠诚义务的权利，但民事法院必须在教会自治与雇员的基本权利——特别是私人生活权（基本法第2条第1款）和禁止歧视（基本法第3条）——之间进行平衡。法院要求进行比例性分析，权衡雇佣的性质、雇员角色与教会宗教使命的紧密程度以及后果的严重性。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Bundesarbeitsgericht_DSC_3338_b.jpg/1280px-Bundesarbeitsgericht_DSC_3338_b.jpg" alt="位于埃尔福特的联邦劳动法院（Bundesarbeitsgericht）。" loading="lazy" />
+<figcaption>位于埃尔福特的联邦劳动法院（Bundesarbeitsgericht）。<span class="credit">Alupus, <a href="https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht_DSC_3338_b.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **联邦劳动法院（BAG），2018年10月25日裁决（8 AZR 501/14）——Egenberger案：** 在CJEU就Case C-414/16（Egenberger v. Evangelisches Werk）作出初步裁决后，联邦劳动法院裁定教会要求求职者属于相关教派的要求须接受司法审查，以确定其是否构成真正的、合法的、有正当理由的职业要求。该裁决大大限制了教会此前在设定雇佣要求方面享有的广泛裁量权。
 
 ### 处罚
@@ -122,6 +138,11 @@ lastUpdated: "2026-03-11"
 ### ECHR第9条与宗教自治
 
 欧洲人权法院发展了在宗教团体自治与个人权利之间取得平衡的精细判例法。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧洲人权法院的审判庭。" loading="lazy" />
+<figcaption>欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Hasan and Chaush v. Bulgaria（申请号30985/96，大审判庭，2000年10月26日）：** 大审判庭裁定国家干预宗教团体内部领导权纠纷违反了第9条。法院确立"宗教团体的自治存在对于民主社会中的多元主义不可或缺，因此是第9条所提供保护的核心问题"。
 

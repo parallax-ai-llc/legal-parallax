@@ -4,7 +4,8 @@ name: "連帯責任：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "不法行為法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Bern_Lady_Justice.JPG/1280px-Bern_Lady_Justice.JPG"
+imageCredit: "Hans Gieng (statue); photo by Yannismarou, <a href=\"https://commons.wikimedia.org/wiki/File:Bern_Lady_Justice.JPG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joint_and_several_liability"
 lastUpdated: "2026-03-16"
@@ -56,6 +57,11 @@ lastUpdated: "2026-03-16"
 
 **大法院判決 2009Da66549（2010年4月29日）：** 複数の排出者が関与する環境汚染事案における連帯責任に言及した。裁判所は、汚染損害が不可分であり複数の工場の排出の合計により生じた場合、各排出者の個別の寄与度にかかわらず、すべての排出者が第760条第1項に基づき連帯して責任を負うとした。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草洞の韓国大法院庁舎" loading="lazy" />
+<figcaption>ソウル瑞草洞の韓国大法院。民法第760条の共同不法行為責任に関する判例を形成してきた。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 国家賠償
 
 国家賠償法（국가배상법）第2条に基づき、国家と不法行為を行った公務員は被害者に対して連帯して責任を負う。第2条第2項は、故意または重大な過失で行動した公務員に対する国家の求償権を規定している。
@@ -91,6 +97,11 @@ lastUpdated: "2026-03-16"
 - **CERCLA Section 107(a) (42 U.S.C. Section 9607(a))：** 環境汚染浄化費用について潜在的責任当事者（PRP）に連帯責任を課す。Burlington Northern & Santa Fe Railway Co. v. United States, 556 U.S. 599 (2009)は、可分性を抗弁として認めた。
 - **Section 10(b)/Rule 10b-5（証券）：** 1995年の私募証券訴訟改革法（PSLRA）は、故意に行動しなかった証券詐欺被告について連帯責任を比例的責任に置き換え、故意の違反者に対してのみ連帯責任を維持した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の米国連邦最高裁判所" loading="lazy" />
+<figcaption>米国連邦最高裁判所。Burlington Northern事件（2009年）でCERCLAの連帯責任に対する抗弁として損害の可分性を認めた。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -108,6 +119,11 @@ lastUpdated: "2026-03-16"
 **BGB第426条――内部関係（Ausgleichspflicht, Forderungsuebergang）：** 重要な内部配分規定である。第426条第1項は「別段の定めがある場合」（ein anderes bestimmt ist）を除き均等負担の原則を定めており、不法行為事案では比例的過失による配分が行われる。第426条第2項は法定代位（cessio legis）を規定している。
 
 **BGB第840条――複数不法行為者の責任：**「不法行為から生じた損害について数人が並列して責任を負う場合には、連帯債務者として責任を負う。」この規定は、共同不法行為者に対して自動的にGesamtschuld制度を発動させる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所（Bundesgerichtshof）" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所（BGH）。ドイツ最高の民事裁判所として、民法典第421〜426条の連帯債務（Gesamtschuld）法理を発展させてきた。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 教義的発展
 
@@ -143,6 +159,11 @@ BGHは、第426条第1項の独立した求償権は第195条に基づく一般�
 **Alisic and Others v. Bosnia and Herzegovina, Croatia, Serbia, Slovenia, and the Former Yugoslav Republic of Macedonia (Application No. 60642/08, 大法廷, 2014年)：** 大法廷は、預金者の旧外貨建て預金へのアクセスを確保する責任について複数の承継国に共同責任を課し、国家責任の文脈において連帯責任に類似する原則を適用した。
 
 **Varga and Others v. Hungary (Applications Nos. 14097/12 et al., 2015年)：** 刑務所過密収容の組織的問題に言及し、ハンガリーに第3条違反の責任を課した。厳密には連帯責任の事案ではないが、組織的損害に対して単一の責任主体に包括的な責任を課す裁判所の意欲を示している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所（人権宮）" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。大法廷はAlišić事件（2014年）で複数の承継国の責任を認めた。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 準拠法
 

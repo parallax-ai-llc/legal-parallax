@@ -4,7 +4,8 @@ name: "위성통신 규제: 다국적 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "우주법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Koreasat-5A_Mission_%2826280153539%29.jpg/1280px-Koreasat-5A_Mission_%2826280153539%29.jpg"
+imageCredit: "SpaceX, <a href=\"https://commons.wikimedia.org/wiki/File:Koreasat-5A_Mission_(26280153539).jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Regulation_of_satellite_communications"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-16"
 ### 주요 원칙
 
 한국의 위성 규제 철학은 급속한 우주 산업 발전과 국제적 의무 사이의 균형을 추구한다. 정부의 "우주경제 로드맵 2045"(2023)는 2045년까지 통신, 지구관측 및 항법보강 위성을 포괄하는 15조원 규모의 국내 위성 산업을 목표로 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Koreasat_7.jpg" alt="KT SAT이 운용하는 한국의 통신위성 무궁화 7호." loading="lazy" />
+<figcaption>KT SAT이 운용하는 한국의 통신위성 무궁화 7호.<span class="credit">Rkasha, <a href="https://commons.wikimedia.org/wiki/File:Koreasat_7.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 한국의 독특한 특징은 지상 광대역 배치가 경제적으로 어려운 한반도 산악 지형을 위한 위성 기반 인터넷 연결에 대한 강조이다. 정부는 한국통신의 위성 광대역 자회사에 국내 서비스를 위한 2,000기의 저궤도(LEO) 위성군 배치를 승인하였으며, 2025년부터 허가 절차가 시작되었다.
 
@@ -94,6 +100,11 @@ lastUpdated: "2026-03-16"
 
 - **Viasat 대 FCC(SpaceX Starlink 환경심사, D.C. Cir., 2023년):** Viasat는 수천 기의 추가 위성 배치가 대기 효과 및 광공해에 대한 환경영향평가를 필요로 한다고 주장하며, NEPA에 따른 전면적 환경심사 없이 SpaceX Starlink 위성군 변경을 승인한 FCC의 결정에 이의를 제기하였다. DC 순회법원은 청원을 기각하였지만, 이 사건은 초대형 위성군의 누적적 환경 영향에 대한 우려가 커지고 있음을 부각하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Starlink_6_satellites.jpg/1280px-Starlink_6_satellites.jpg" alt="스타링크 위성. 대규모 위성군은 연방통신위원회(FCC)의 허가를 받는다." loading="lazy" />
+<figcaption>스타링크 위성. 대규모 위성군은 연방통신위원회(FCC)의 허가를 받는다.<span class="credit">Jud McCranie, <a href="https://commons.wikimedia.org/wiki/File:Starlink_6_satellites.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -131,6 +142,11 @@ lastUpdated: "2026-03-16"
 - **DLR 대 유럽위원회(EU 위성 조달, 2023년):** DLR은 IRIS² 위성군에 대한 유럽위원회의 조달 절차가 독일의 산업 참여에 대한 선정 기준을 과소평가한다고 이의를 제기하였다. 이 분쟁은 ESA 관행에 부합하는 "지리적 환원" 원칙을 보장하는 개정된 조달 지침을 통해 해결되었다.
 
 - **뮌헨 고등법원(OLG München), 위성 간섭 책임(2024년):** 뮌헨 고등법원은 한 사업자의 위성이 할당된 궤도 위치에서 이탈하여 발생한 유해 간섭에 관한 두 위성 사업자 간 분쟁을 다루면서, BGB § 823(불법행위 책임)과 § 906(이웃법의 유추 적용)을 적용하여 위성 간 간섭에 대한 책임을 결정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/DLR_01_Vorstandsgeb%C3%A4ude_CCBY4.0.jpg/1280px-DLR_01_Vorstandsgeb%C3%A4ude_CCBY4.0.jpg" alt="독일 국가 우주기관 역할을 하는 쾰른의 독일항공우주센터(DLR) 본부." loading="lazy" />
+<figcaption>독일 국가 우주기관 역할을 하는 쾰른의 독일항공우주센터(DLR) 본부.<span class="credit">Own work, <a href="https://commons.wikimedia.org/wiki/File:DLR_01_Vorstandsgeb%C3%A4ude_CCBY4.0.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## ECHR / EU 체계
 
@@ -171,6 +187,11 @@ lastUpdated: "2026-03-16"
 - **ITU, 스펙트럼 등록 분쟁(진행 중):** ITU의 무선규칙이사회(RRB)는 SpaceX Starlink 등록과 OneWeb의 Ku-band 등록 간 충돌, Amazon의 Project Kuiper 등록과 기존 위성 사업자 할당 간 충돌 등 위성 주파수 조정에 관한 분쟁을 정기적으로 판정한다. 이러한 행정 절차는 궤도 자원의 실질적 배분을 형성한다.
 
 - **ECtHR, Groppera Radio AG v. Switzerland (1990, App. No. 10890/84):** 법원은 적절한 이탈리아 허가 없이 운영되는 방송국의 위성 방송 재전송을 승인하지 않은 스위스의 조치를 지지하며, 규제가 국제 전기통신 질서 유지라는 정당한 목적을 추구하는 경우 제10조 위반이 아니라고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Darmstadt_ESOC.jpg/1280px-Darmstadt_ESOC.jpg" alt="다름슈타트의 유럽우주국(ESA) 유럽우주운영센터(ESOC)." loading="lazy" />
+<figcaption>다름슈타트의 유럽우주국(ESA) 유럽우주운영센터(ESOC).<span class="credit">Reise Reise, <a href="https://commons.wikimedia.org/wiki/File:Darmstadt_ESOC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

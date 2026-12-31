@@ -4,7 +4,8 @@ name: "Alternative Dispute Resolution: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Civil Procedure", "Commercial Law", "Access to Justice"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/25/Peace_Palace_The_Hague_west_and_rear_fa%C3%A7ade.jpg"
+imageCredit: "Anonymous (photographer), <a href=\"https://commons.wikimedia.org/wiki/File:Peace_Palace_The_Hague_west_and_rear_fa%C3%A7ade.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alternative_dispute_resolution"
 lastUpdated: "2026-03-11"
@@ -63,6 +64,11 @@ The Family Litigation Act (가사소송법) mandates mediation in family dispute
 
 The United States has the most expansive ADR ecosystem globally, operating at federal, state, and private institutional levels.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="The United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The United States Supreme Court Building in Washington, D.C.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Federal Arbitration Act (FAA, 9 U.S.C. Section 1 et seq., 1925):** The FAA establishes a strong federal policy favoring arbitration agreements. Section 2 provides that arbitration agreements "shall be valid, irrevocable, and enforceable, save upon such grounds as exist at law or in equity for the revocation of any contract." The Supreme Court has interpreted the FAA expansively over several decades, applying it to consumer, employment, and statutory claims.
 
 **Key Supreme Court Arbitration Decisions:**
@@ -93,6 +99,11 @@ The widespread use of mandatory pre-dispute arbitration clauses in consumer cont
 ### Legal Framework
 
 Germany's ADR framework combines UNCITRAL Model Law-based arbitration, EU-directive-compliant mediation, and a distinctive tradition of mandatory conciliation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="The Federal Court of Justice (Bundesgerichtshof), Germany’s highest civil and criminal court, in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof), Germany’s highest civil and criminal court, in Karlsruhe.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Arbitration (ZPO Sections 1025-1066):** Germany adopted the UNCITRAL Model Law on International Commercial Arbitration in 1998, incorporating it into the Tenth Book of the Zivilprozessordnung. The Deutsche Institution für Schiedsgerichtsbarkeit (DIS) is Germany's leading arbitral institution, administering arbitrations under the DIS Arbitration Rules (most recently revised 2018). The DIS administered approximately 150 cases in 2023.
 
@@ -133,6 +144,11 @@ Adopted on May 21, 2008, the Directive promotes the use of mediation in cross-bo
 ### Consumer ADR Directive 2013/11/EU
 
 This Directive requires all EU member states to establish quality-assured ADR entities covering all sectors of economic activity. ADR entities must be impartial, transparent, effective, and fair. Traders must inform consumers about available ADR procedures. The Online Dispute Resolution (ODR) Regulation (EU) No. 524/2013 established an EU-wide online platform for resolving cross-border consumer disputes electronically, though this platform was discontinued in 2025 due to low usage rates.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg/1280px-Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg" alt="United Nations Headquarters in New York; the 1958 New York Convention on foreign arbitral awards was concluded there." loading="lazy" />
+<figcaption>United Nations Headquarters in New York; the 1958 New York Convention on foreign arbitral awards was concluded there.<span class="credit">Jakub Hałun, <a href="https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### ECHR Article 6 -- Right to a Fair Trial
 

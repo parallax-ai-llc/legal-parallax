@@ -4,7 +4,8 @@ name: "行政拘留：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "移民法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg/1280px-Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg"
+imageCredit: "E bailey, <a href=\"https://commons.wikimedia.org/wiki/File:Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Administrative_detention"
 lastUpdated: "2026-03-16"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-16"
 大韩民国宪法第12条保障人身自由和安全：
 
 **第12条第1款：** "所有公民享有人身自由。任何人不得被逮捕、拘留、扣押、搜查或讯问，除非法律另有规定。任何人不得被处罚、受到预防性限制或被强制劳动，除非法律规定并通过合法程序。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="位于首尔钟路区的韩国宪法法院。" loading="lazy" />
+<figcaption>位于首尔钟路区的韩国宪法法院。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **第12条第3款：** "逮捕、拘留、扣押或搜查须有法官根据正当程序应检察官请求签发的令状。"然而，该令状要求传统上被解释为适用于刑事程序而非移民拘留，宪法法院在2023年里程碑式判决中解决了这一区别。
 
@@ -81,6 +87,11 @@ lastUpdated: "2026-03-16"
 ### 宪法框架
 
 第五修正案规定，任何人不得"未经正当法律程序被剥夺生命、自由或财产。"正当程序条款适用于美国境内的所有"人"，包括非公民。然而，非公民——特别是边境或寻求入境的人——可获得的正当程序保护的程度一直是持续的宪法辩论主题。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg/1280px-Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg" alt="自2002年起未经审判关押被拘留者的关塔那摩湾美国海军基地三角营入口。" loading="lazy" />
+<figcaption>自2002年起未经审判关押被拘留者的关塔那摩湾美国海军基地三角营入口。<span class="credit">Kathleen T. Rhem, <a href="https://commons.wikimedia.org/wiki/File:Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 移民拘留法定框架
 
@@ -142,6 +153,11 @@ lastUpdated: "2026-03-16"
 
 **准备性拘留（Vorbereitungshaft，§ 62(2)）：** 为确保准备驱逐决定而进行的拘留，仅在尚未发出遣返令但预计将会发出时才允许。限于六周。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院图书馆与审判庭。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院图书馆与审判庭。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **安全拘留（Sicherungshaft，§ 62(3)）：** 移民拘留的主要形式，在个人有潜逃或妨碍遣返风险时允许。具体理由包括：
 - 个人已被判犯罪。
 - 个人提供了虚假身份信息。
@@ -184,6 +200,11 @@ lastUpdated: "2026-03-16"
 **第5条第1款：** "每个人都有人身自由和安全的权利。不得剥夺任何人的自由，除非在以下情况下并按照法律规定的程序：" 穷尽列举的允许理由包括：
 - (c) 合法逮捕或拘留，以将其带到有管辖权的法律当局面前，合理怀疑其犯罪，或为防止犯罪或犯罪后逃跑。
 - (f) 合法逮捕或拘留一个人以防止其未经授权进入该国，或正在对其采取遣返或引渡行动的人。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **第5条第2款：** 有权被及时告知拘留理由。
 

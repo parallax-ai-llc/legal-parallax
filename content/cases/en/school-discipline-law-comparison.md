@@ -4,7 +4,8 @@ name: "School Discipline: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Education Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Hallway_of_school.JPG/1280px-Hallway_of_school.JPG"
+imageCredit: "ChadPerez49, <a href=\"https://commons.wikimedia.org/wiki/File:Hallway_of_school.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/School_discipline"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ School discipline law governs the rights and procedures applicable when students
 ### Legal Framework
 
 South Korea's school discipline framework has evolved significantly over the past two decades, shifting from widespread acceptance of corporal punishment to a comprehensive student rights framework.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Seoul_Seobu_Office_of_Education.jpg/1280px-Seoul_Seobu_Office_of_Education.jpg" alt="A district office of the Seoul Metropolitan Office of Education, which sets student-discipline policy for Seoul schools." loading="lazy" />
+<figcaption>A district office of the Seoul Metropolitan Office of Education, which sets student-discipline policy for Seoul schools.<span class="credit">95016maphack, <a href="https://commons.wikimedia.org/wiki/File:Seoul_Seobu_Office_of_Education.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### Elementary and Secondary Education Act (초·중등교육법, ESEA)
 
@@ -89,6 +95,11 @@ The disciplinary process for serious measures follows a structured hierarchy:
 ### Legal Framework
 
 School discipline in the United States operates within a constitutional framework established by the Supreme Court, supplemented by federal statutes (primarily IDEA) and extensive state education codes.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Mary_and_John_Tinker_show_black_armbands.jpg/1280px-Mary_and_John_Tinker_show_black_armbands.jpg" alt="Mary Beth and John Tinker with the black armbands that led to Tinker v. Des Moines (1969)." loading="lazy" />
+<figcaption>Mary Beth and John Tinker with the black armbands that led to Tinker v. Des Moines (1969).<span class="credit">UPI, <a href="https://commons.wikimedia.org/wiki/File:Mary_and_John_Tinker_show_black_armbands.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Constitutional Framework
 
@@ -200,6 +211,11 @@ Under **SGB IX** and the UN Convention on the Rights of Persons with Disabilitie
 
 **Article 2 of Protocol No. 1 (Right to Education):**
 "No person shall be denied the right to education." This provision constrains school discipline by requiring that exclusionary measures (suspension, expulsion) be proportionate and not effectively deny the right to education. The right is not absolute, and states may regulate education including through reasonable disciplinary rules, but permanent exclusion without alternative educational provision would violate this article.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights. Cases such as Campbell and Cosans v. UK (1982) addressed corporal punishment in schools." loading="lazy" />
+<figcaption>Courtroom of the European Court of Human Rights. Cases such as Campbell and Cosans v. UK (1982) addressed corporal punishment in schools.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Article 3 (Prohibition of Torture and Degrading Treatment):**
 

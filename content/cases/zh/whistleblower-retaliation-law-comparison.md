@@ -4,7 +4,8 @@ name: "举报人报复：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "劳动法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG"
+imageCredit: "AgnosticPreachersKid, <a href=\"https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Whistleblower_protection"
 lastUpdated: "2026-03-16"
@@ -94,6 +95,11 @@ ACRC（국민권익위원회）作为接收和调查举报人报告以及管理�
 
 **大韩航空"坚果门"余波（2015）：** 在备受瞩目的"坚果门"事件后报告大韩航空安全和公司治理违规的员工根据《公共利益举报人保护法》获得保护，为航空安全背景下的举报人保护建立了重要先例。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/HL7487_Boeing_747_Korean_Air_%287364658600%29.jpg/1280px-HL7487_Boeing_747_Korean_Air_%287364658600%29.jpg" alt="大韩航空波音747客机" loading="lazy" />
+<figcaption>大韩航空波音747。2014年“坚果返航”事件后举报安全和公司治理违规的员工受到《公益举报人保护法》的保护。<span class="credit">Aeroprints.com, <a href="https://commons.wikimedia.org/wiki/File:HL7487_Boeing_747_Korean_Air_(7364658600).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 分散的法定框架
@@ -143,6 +149,11 @@ SEC举报人计划于2010年建立并由SEC举报人办公室管理，是最成�
 **Lawson v. FMR LLC, 571 U.S. 429 (2014)：** 法院认为SOX § 806不仅保护上市公司的员工，还保护其承包商和分包商的员工，大大扩展了该法规的覆盖范围。
 
 **Murray v. UBS Securities, LLC, 601 U.S. 23 (2024)：** 法院澄清SOX举报人不需要证明报复意图，只需证明其受保护活动是不利就业行动的贡献因素。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="美国最高法院大楼" loading="lazy" />
+<figcaption>审理Garcetti诉Ceballos案、Lawson诉FMR案及Murray诉UBS证券案的美国最高法院。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 德国
 
@@ -252,6 +263,11 @@ HinSchG保护有关以下内容的披露：
 
 **倒置举证责任（第21(5)条）：** "在法院或其他机关对报告人遭受的不利进行的诉讼中，只要该人证明其报告或公开披露并遭受了不利，则应推定该不利是对报告或公开披露的报复。在这种情况下，采取不利措施的人应证明该措施基于充分的正当理由。"
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="斯特拉斯堡欧洲议会全会厅" loading="lazy" />
+<figcaption>与理事会共同通过《举报人保护指令》(EU)2019/1937的斯特拉斯堡欧洲议会。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### ECHR举报人保护
 
 欧洲人权法院通过第10条（表达自由）发展了关于举报人保护的重要判例法：
@@ -271,6 +287,11 @@ HinSchG保护有关以下内容的披露：
 **Halet v. Luxembourg, App. No. 21884/18 (2023)：** 大法庭认定，解雇一名普华永道员工（他泄露了揭示卢森堡税务裁决做法的文件，即"LuxLeaks"事件）违反第10条。法院完善了其Guja测试，认为披露信息中的公共利益必须与对雇主的损害相权衡，在涉及重大公共辩论事项的案件中，平衡倾向于举报人。
 
 **Medžlis Islamske Zajednice Brčko v. Bosnia and Herzegovina, App. No. 17224/11 (2017)：** 大法庭认为，在监督或监管程序过程中向公共机关发表的陈述属于第10条保护的范围，即使这些陈述在事实上被证明是不正确的，只要它们不是出于恶意作出。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧洲人权法院审判庭" loading="lazy" />
+<figcaption>欧洲人权法院审判庭，该法院依据第10条表达自由保护举报人。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 转换挑战
 

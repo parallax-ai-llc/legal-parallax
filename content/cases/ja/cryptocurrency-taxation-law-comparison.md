@@ -4,7 +4,8 @@ name: "暗号資産課税：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["租税法", "デジタル資産", "金融規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png/1280px-Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png"
+imageCredit: "Tiberiandusk, <a href=\"https://commons.wikimedia.org/wiki/File:Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cryptocurrency_and_taxation"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-11"
 
 実施スケジュールは並外れた政治的敏感さを反映している：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg" alt="ソウル・汝矣島の国会議事堂" loading="lazy" />
+<figcaption>国会は暗号資産所得への課税を3度延期し、直近では2024年の税法改正で2027年1月まで先送りした。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 | 年 | 実施予定 | 結果 |
 |----|----------|------|
 | 2020年 | 当初2022年1月を計画 | 2023年1月に延期 |
@@ -64,6 +70,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 IRSは通知2014-21において暗号資産の基礎的な取扱いを確立し、仮想通貨を連邦税務上「財産」として分類した。これは、財産取引に適用される一般的な税原則が適用されることを意味する：利益および損失は処分時に認識され、その性質（キャピタルまたは通常）は納税者における資産の性質に依存し、取得価額および保有期間のルールが適用される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Internal_Revenue_Service_Building.jpg" alt="ワシントンD.C.の内国歳入庁（IRS）ビル" loading="lazy" />
+<figcaption>IRSはNotice 2014-21で、仮想通貨を連邦税法上の財産（property）に分類した。<span class="credit">Wallstreethotrod at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Internal_Revenue_Service_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### キャピタルゲイン課税
 
@@ -98,6 +109,11 @@ IRSは通知2014-21において暗号資産の基礎的な取扱いを確立し�
 ### 法的枠組み
 
 ドイツは暗号資産の利益をEStG第23条第1項第2号の私的売却取引（privates Veräußerungsgeschäft）の規定に基づいて取り扱っている。連邦財務省（BMF）は2022年5月10日に仮想通貨およびその他のトークンの税務上の取扱いに関する包括的ガイダンス（BMF-Schreiben IV C 1 - S 2256/19/10003 :001）を発出し、分類、所得認識、報告に関する詳細な規則を提供した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Detlev-Rohwedder-Haus_front.jpg/1280px-Detlev-Rohwedder-Haus_front.jpg" alt="連邦財務省が置かれるベルリンのデートレフ・ローヴェッダー・ハウス" loading="lazy" />
+<figcaption>連邦財務省（BMF）は2022年5月10日、仮想通貨とトークンの課税に関する包括的な通達を公表した。<span class="credit">JorgeDV97, <a href="https://commons.wikimedia.org/wiki/File:Detlev-Rohwedder-Haus_front.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 保有期間による免税
 
@@ -152,6 +168,11 @@ OECDは2022年8月にCARFを公表し、暗号資産取引の報告に関する�
 ### CJEU——VAT上の取扱い
 
 CJEUは**Hedqvist事件（C-264/14、2015年）**において暗号資産のVAT上の取扱いを扱い、ビットコインと法定通貨の交換がVAT指令第135条第1項(e)号に基づくVAT免税の役務提供（法定通貨として使用される通貨、銀行券、硬貨に関する取引の免除）に該当すると判示した。この判決はビットコインがVAT上「支払手段」として機能することを確認した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>欧州連合司法裁判所はHedqvist（C-264/14、2015年）で、ビットコインと法定通貨の交換は付加価値税が免除される役務の提供であると判示した。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

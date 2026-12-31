@@ -4,7 +4,8 @@ name: "Cyber Warfare: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Military Law", "Cybersecurity Law", "International Humanitarian Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/CCDCOE_in_Tallinn_Estonia_-_NATO_Cooperative_Cyber_Defence_Centre_of_Excellence_%2853998864302%29.jpg/1280px-CCDCOE_in_Tallinn_Estonia_-_NATO_Cooperative_Cyber_Defence_Centre_of_Excellence_%2853998864302%29.jpg"
+imageCredit: "Tony Webster, <a href=\"https://commons.wikimedia.org/wiki/File:CCDCOE_in_Tallinn_Estonia_-_NATO_Cooperative_Cyber_Defence_Centre_of_Excellence_(53998864302).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cyberwarfare"
 lastUpdated: "2026-03-11"
@@ -111,6 +112,11 @@ Germany's cyber warfare framework operates within the constitutional constraints
 
 The BSI, established under the BSI-Gesetz (BSI Act), serves as the national cybersecurity authority for civilian critical infrastructure protection. The BSI operates the Computer Emergency Response Team for the Federal Administration (CERT-Bund) and publishes the annual "Die Lage der IT-Sicherheit in Deutschland" report assessing the national cyber threat landscape.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9d/Bonn_BSI.jpg" alt="Federal Office for Information Security (BSI) building in Bonn" loading="lazy" />
+<figcaption>The BSI in Bonn is Germany's national cybersecurity authority for civilian critical infrastructure and runs CERT-Bund.<span class="credit">Qualle, <a href="https://commons.wikimedia.org/wiki/File:Bonn_BSI.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Offensive Cyber Capabilities
 
 Germany's development of offensive cyber capabilities has been characterized by legal caution and institutional complexity. The Zentrale Stelle für Informationstechnik im Sicherheitsbereich (ZITiS -- Central Office for Information Technology in the Security Sector), established in 2017, develops tools and capabilities for federal security agencies. However, the use of offensive cyber tools by intelligence agencies (BND, BfV) for intelligence purposes versus their use by the Bundeswehr for military operations involves different legal authorities and oversight mechanisms.
@@ -121,6 +127,11 @@ Germany has been the target of significant state-sponsored cyber attacks:
 - **Bundestag hack (2015):** Attribution to Russian GRU (APT28/Fancy Bear); compromise of the parliamentary IT network, including the email account of Chancellor Merkel
 - **Federal Foreign Office breach (2017-2018):** Attribution to Russian group Turla/Snake
 - **Hospital attack, Düsseldorf (2020):** Ransomware attack on Düsseldorf University Hospital, the first cyber attack believed to have contributed to a patient death
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstag building in Berlin, seat of the Bundestag" loading="lazy" />
+<figcaption>The 2015 Bundestag hack, attributed to the Russian GRU unit APT28, compromised the parliamentary IT network.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## ECHR & EU / International
 
@@ -155,6 +166,11 @@ Article 5 (collective defense) can be invoked in response to cyber attacks. NATO
 ### EU NIS2 Directive
 
 Directive (EU) 2022/2555 (NIS2 Directive), applicable from October 18, 2024, significantly strengthens cybersecurity requirements across the EU, expanding the scope of covered entities, imposing stricter incident reporting obligations (24-hour initial notification), requiring supply chain risk assessments, and establishing administrative fines up to 10 million EUR or 2% of global annual turnover. The Directive enhances the mandate of ENISA (EU Agency for Cybersecurity) and establishes the EU Cyber Crisis Liaison Organisation Network (CyCLONe).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Berlaymont building, headquarters of the European Commission in Brussels" loading="lazy" />
+<figcaption>The NIS2 Directive, applicable from October 18, 2024, expands EU cybersecurity duties and introduces 24-hour initial incident reporting.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Ransomware as a National Security Threat
 

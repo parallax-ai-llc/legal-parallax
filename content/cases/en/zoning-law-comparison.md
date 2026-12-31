@@ -4,7 +4,8 @@ name: "Zoning and Land Use: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Property Law", "Urban Planning", "Administrative Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Suburbia_by_David_Shankbone.jpg/1280px-Suburbia_by_David_Shankbone.jpg"
+imageCredit: "David Shankbone, <a href=\"https://commons.wikimedia.org/wiki/File:Suburbia_by_David_Shankbone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Zoning"
 lastUpdated: "2026-03-11"
@@ -65,6 +66,11 @@ American zoning law originated in the early 20th century as cities sought to sep
 
 **Constitutional Foundation -- Village of Euclid v. Ambler Realty Co., 272 U.S. 365 (1926):** The Supreme Court upheld the constitutionality of comprehensive zoning as a valid exercise of the police power, establishing that zoning regulations bear a rational relation to the public health, safety, morals, and general welfare. The Court endorsed the separation of land uses into zones as a reasonable means of promoting community welfare.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Euclid_%28Ohio%29_-_Old_City_Hall.jpg/1280px-Euclid_%28Ohio%29_-_Old_City_Hall.jpg" alt="Old City Hall of Euclid, Ohio" loading="lazy" />
+<figcaption>Old City Hall of Euclid, Ohio, the village whose 1922 zoning ordinance the Supreme Court upheld in Euclid v. Ambler Realty (1926).<span class="credit">stu_spivack, <a href="https://commons.wikimedia.org/wiki/File:Euclid_(Ohio)_-_Old_City_Hall.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **Standard State Zoning Enabling Act (1926):** The U.S. Department of Commerce published the Standard State Zoning Enabling Act, which served as a model for state zoning enabling legislation across the country. Most states adopted enabling legislation based on this model, delegating zoning authority to municipalities.
 
 ### Zoning Reform Movement
@@ -99,6 +105,11 @@ Germany's planning system is characterized by a clear hierarchical structure, st
 
 **Bebauungsplan (Binding Land Use Plan, Sections 8-10 BauGB):** A legally binding plan for specific areas within the municipality, establishing detailed regulations including land use type (Art der baulichen Nutzung), intensity of use (Maß der baulichen Nutzung), building lines and setbacks, and other design requirements. The Bebauungsplan is enacted as a municipal ordinance (Satzung) and is directly binding on property owners.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Bebauungsplan_Ermekeilkaserne%2C_Bonn.jpg/1280px-Bebauungsplan_Ermekeilkaserne%2C_Bonn.jpg" alt="Bebauungsplan for the Ermekeil barracks site in Bonn" loading="lazy" />
+<figcaption>A Bebauungsplan (binding land use plan) for the former Ermekeil barracks in Bonn, showing building areas and permitted uses.<span class="credit">Lunabonn, <a href="https://commons.wikimedia.org/wiki/File:Bebauungsplan_Ermekeilkaserne,_Bonn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Baunutzungsverordnung (Federal Land Use Ordinance)
 
 The BauNVO defines standard land use categories that municipalities must use in their Bebauungspläne:
@@ -121,6 +132,11 @@ For built-up areas without a Bebauungsplan, Section 34 BauGB provides that devel
 ### Public Participation
 
 The BauGB requires a two-stage public participation process for the preparation of Bebauungspläne. Section 3(1) provides for early public participation (frühzeitige Öffentlichkeitsbeteiligung), and Section 3(2) requires formal public display (öffentliche Auslegung) of the draft plan for at least one month. Section 4 requires consultation with public authorities and agencies (Behörden und Träger öffentlicher Belange). Environmental assessment is integrated into the planning process under Section 2(4) BauGB.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Bebauungsplan_Rosselen_Aushang.JPG/1280px-Bebauungsplan_Rosselen_Aushang.JPG" alt="Public notice board displaying the Mittlere Rosselen Bebauungsplan" loading="lazy" />
+<figcaption>A Bebauungsplan posted for public inspection on site, part of the public participation steps required by the BauGB.<span class="credit">Zwiegel, <a href="https://commons.wikimedia.org/wiki/File:Bebauungsplan_Rosselen_Aushang.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## ECHR & EU
 

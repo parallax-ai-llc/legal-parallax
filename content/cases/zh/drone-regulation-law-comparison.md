@@ -4,7 +4,8 @@ name: "无人机监管：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["科技法", "航空法", "隐私法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/DJI_Phantom_4K_drone_in_action.jpg/1280px-DJI_Phantom_4K_drone_in_action.jpg"
+imageCredit: "Suyash Dwivedi, <a href=\"https://commons.wikimedia.org/wiki/File:DJI_Phantom_4K_drone_in_action.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Regulation_of_drones"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ lastUpdated: "2026-03-11"
 - **远程飞行员证书：** 商业操作员须在FAA批准的测试中心通过航空知识考试获得远程飞行员证书。证书持有人须每24个月通过复训知识考试。
 - **操作限制：** 视距内（VLOS）操作；最大高度400英尺AGL；日间操作（使用防撞灯可延伸至民用薄暮期）；最大地面速度100英里/小时；禁止在人群上方操作（可通过豁免或符合子类别要求）。
 - **豁免：** FAA可为超出Part 107限制的操作签发豁免，包括夜间操作、人群上方操作和超视距飞行。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Federal_Aviation_Administration_headquarters_and_sign.jpg/1280px-Federal_Aviation_Administration_headquarters_and_sign.jpg" alt="位于华盛顿特区的美国联邦航空管理局（FAA）总部" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦航空管理局（FAA）总部<span class="credit">Runner1928, <a href="https://commons.wikimedia.org/wiki/File:Federal_Aviation_Administration_headquarters_and_sign.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 2024年FAA重新授权法
 
@@ -132,6 +138,11 @@ lastUpdated: "2026-03-11"
 ### EASA（欧盟航空安全局）
 
 EASA作为欧盟无人机政策的中央监管机构，制定实施规则、指导材料和可接受的合规方式。EASA对认证类无人机进行型号认证，并批准特定类操作的标准场景。该机构于2023年发布了"无人机战略2.0"，勾画了到2030年实现常规超视距操作和城市空中交通的路径。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/EASA_Headquarters_-_EASA_Direktion.jpg/1280px-EASA_Headquarters_-_EASA_Direktion.jpg" alt="位于科隆的欧盟航空安全局（EASA）总部" loading="lazy" />
+<figcaption>位于科隆的欧盟航空安全局（EASA）总部<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:EASA_Headquarters_-_EASA_Direktion.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧洲人权法院
 

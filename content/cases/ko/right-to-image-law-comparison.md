@@ -4,7 +4,8 @@ name: "초상권: 관할권 간 비교"
 date: "2026-03-16"
 nationality: "국제"
 occupation: ["법적 분석", "비교법", "프라이버시법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bratislava_Bronze_Paparazzo.jpg/1280px-Bratislava_Bronze_Paparazzo.jpg"
+imageCredit: "photo by Benmil222, <a href=\"https://commons.wikimedia.org/wiki/File:Bratislava_Bronze_Paparazzo.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Personality_rights"
 lastUpdated: "2026-03-16"
@@ -52,6 +53,11 @@ lastUpdated: "2026-03-16"
 - **서울중앙지방법원 2019가합527399 결정 (2020):** 화장품 회사가 연예인의 초상을 무단 광고에 사용한 사안에서 인격권 법리와 부정경쟁방지법을 모두 적용하여 3,000만 원의 손해배상을 인정하였다.
 - **"버닝썬" 및 불법 촬영 사건 (2019):** "버닝썬" 나이트클럽 스캔들과 관련한 비동의 친밀한 영상 유포에 관여한 사람들에 대한 형사 기소는 성폭력범죄의 처벌 등에 관한 특례법 제14조의 집행 강화와 디지털 시대의 초상권에 대한 공론화로 이어졌다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원." loading="lazy" />
+<figcaption>서울 서초동의 대법원.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 헌법 및 보통법 체계
@@ -76,6 +82,11 @@ lastUpdated: "2026-03-16"
 - **California Anti-Paparazzi Act (Cal. Civ. Code § 1708.8, 1998년, 2005년, 2009년 개정):** 침입 또는 시청각 강화 장치를 사용하여 "개인적 또는 가족적 활동" 중인 타인의 영상을 촬영하는 자에 대한 소인을 창설한다. 초범에 대한 가중 손해배상(3배)과 영상에서 파생된 이익의 환수.
 - **California AB 2306 (드론 파파라치 방지법, 2014):** § 1708.8을 드론으로 촬영한 영상까지 확대하였다.
 - **Galella v. Onassis, 487 F.2d 986 (2d Cir. 1973):** 기초적인 파파라치 사건. 제2순회법원은 사진기자 Ron Galella에게 Jacqueline Kennedy Onassis로부터 최소 25피트, 자녀로부터 30피트를 유지하도록 하는 금지 명령을 확인하며, 그의 공격적 추적이 불법적 사생활 침해에 해당한다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Paparazzi_La_Dolce_Vita.jpg" alt="‘파파라치’라는 말이 생겨난 시절 로마 비아 베네토의 사진가들." loading="lazy" />
+<figcaption>‘파파라치’라는 말이 생겨난 시절 로마 비아 베네토의 사진가들.<span class="credit">Federico Fellini, <a href="https://commons.wikimedia.org/wiki/File:Paparazzi_La_Dolce_Vita.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 주요 판례
 
@@ -112,6 +123,11 @@ ECHR의 Caroline von Hannover 결정에 따라 독일 법원은 초상 보호의
 - **BGH, VI ZR 7/17 (2018년 4월 10일):** 경찰 작전 중 촬영된 초상의 공개를 다루며, 법집행 공무원도 공중의 정보 이익과 균형이 맞추어져야 하는 초상권을 가진다고 판시하였다.
 - **BVerfG, 1 BvR 1602/07 (2008년 2월 26일, "Esra"):** 주로 문학의 자유에 관한 사건이나, 헌법재판소는 인격권(초상/초상 포함)과 예술의 자유의 교차를 다루어, 실제 인물에 인식 가능하게 기반한 허구적 묘사도 인격권을 침해할 수 있다고 확립하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="카를스루에의 독일 연방대법원(Bundesgerichtshof)." loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(Bundesgerichtshof).<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU 체계
 
 ### 협약 조문
@@ -126,6 +142,11 @@ ECHR의 Caroline von Hannover 결정에 따라 독일 법원은 초상 보호의
 - **Von Hannover v. Germany (No. 1) (ECtHR, 2004, App. No. 59320/00):** 모나코의 카롤리네 공주는 다양한 사적 환경(승마, 쇼핑, 식사, 스키)에서 촬영된 파파라치 사진의 공개에 이의를 제기하였다. 재판소는 독일이 사생활 존중권을 적절히 보호하지 못하여 제8조 위반을 인정하였다. 재판소는 공개된 사진이 단순히 공중의 호기심을 충족시키는 것이 아니라 일반적 이익에 관한 토론에 기여하는지가 결정적 요소라고 확립하였다. 재판소는 독일 법원의 "절대적" 및 "상대적" 동시대 인물 간의 구분이 제8조 권리를 보호하기에 불충분하다고 거부하였다.
 - **Von Hannover v. Germany (No. 2) (ECtHR 대재판부, 2012, App. No. 40660/08 및 60641/08):** 대재판부는 초상권 사건에서 제8조와 제10조 균형을 위한 기준을 정비하여 여섯 가지 요소를 확립하였다: (1) 일반적 이익에 관한 토론에의 기여; (2) 관련자의 인지도와 보도의 주제; (3) 관련자의 이전 행태(공개를 추구하였는지 여부); (4) 공개의 내용, 형식, 결과; (5) 사진이 촬영된 상황(동의, 몰래 카메라, 괴롭힘); (6) 부과된 제재의 엄격성. 이 기준을 적용하여, 재판소는 라이니에 왕자의 건강에 관한 기사와 함께 공개된 카롤리네 공주와 에른스트 아우구스트 왕자의 휴가 사진에 대해 독일 법원이 경쟁하는 권리를 적절히 균형 맞추었다고 판단하여 위반을 인정하지 않았다.
 - **Von Hannover v. Germany (No. 3) (ECtHR, 2013, App. No. 8772/10):** 재판소는 다시 위반을 인정하지 않았으며, 독일 법원이 연예인들이 별장을 임대하는 추세에 관한 기사와 함께 게시된 카롤리네 공주의 휴가 사진에 대해 Von Hannover 기준을 올바르게 적용하였다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Princess_Caroline.jpg" alt="폰 하노버 사건의 청구인 하노버 공비 카롤린." loading="lazy" />
+<figcaption>폰 하노버 사건의 청구인 하노버 공비 카롤린.<span class="credit">simone.brunozzi; derivative work: Surtsicna, <a href="https://commons.wikimedia.org/wiki/File:Princess_Caroline.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### GDPR과 초상권
 

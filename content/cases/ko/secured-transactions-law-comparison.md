@@ -4,7 +4,8 @@ name: "담보거래: 다국적 법률 비교"
 date: "2026-03-16"
 nationality: "국제"
 occupation: ["법률 분석", "비교법", "상사 및 금융법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Uniform_Commercial_Code.jpg/1280px-Uniform_Commercial_Code.jpg"
+imageCredit: "Coolcaesar at English Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Uniform_Commercial_Code.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Secured_transaction"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 대한민국의 담보거래법은 2010년 동산·채권 등의 담보에 관한 법률(동산·채권 등의 담보에 관한 법률)의 제정으로 근본적 전환을 겪었으며, 이 법률은 2012년 6월 11일 시행되었다. 이 법률은 기존의 민법상 질권 및 판례법상 발전한 양도담보와 함께 현대적인 등기 기반 담보권 제도를 창설하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원. 법원은 민법과 2012년 시행된 「동산·채권 등의 담보에 관한 법률」을 적용한다." loading="lazy" />
+<figcaption>서울 서초동의 대법원. 법원은 민법과 2012년 시행된 「동산·채권 등의 담보에 관한 법률」을 적용한다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **민법 질권 (질권, 제329조-제355조):** 전통적인 점유 질권은 동산의 점유를 질권자에게 인도할 것을 요구한다(제330조). 질권자는 질물로부터 우선변제권(우선변제권)을 가진다. 질권이 탈점유를 요구하기 때문에, 사업용 재고 및 장비 금융에는 비실용적이며, 이로 인해 비점유 담보 장치의 발전이 촉진되었다.
 
@@ -62,6 +68,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 2001년 개정(2010년 후속 수정 포함)된 UCC 제9편은 연구 대상 관할권 중 가장 포괄적인 담보거래 체계를 제공한다. 이는 거래의 형식에 관계없이 계약에 의해 개인 재산 또는 부속물에 설정되는 "담보권(security interest)"(§ 1-201(b)(35))이라는 단일 개념을 적용한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Uniform_Commercial_Code_confidential_drafts.jpg/1280px-Uniform_Commercial_Code_confidential_drafts.jpg" alt="미국 담보거래를 규율하는 제9편을 포함한 통일상법전(UCC)의 비공개 초안." loading="lazy" />
+<figcaption>미국 담보거래를 규율하는 제9편을 포함한 통일상법전(UCC)의 비공개 초안.<span class="credit">Coolcaesar at en.wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Uniform_Commercial_Code_confidential_drafts.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **적용 범위 (§ 9-109):** 제9편은 형식에 관계없이 계약에 의해 개인 재산에 담보권을 설정하는 모든 거래에 적용되며, 계정, 동산증서, 지급 무형자산, 약속어음의 매매, 농업 유치권, 위탁판매, 실질적으로 담보권인 특정 임대 거래를 포함한다.
 
@@ -101,6 +112,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 독일에는 단일한 담보거래법이 없다. 동산에 대한 담보권은 각각 설정, 대항력 확보, 우선순위에 관한 별개의 규칙을 가진 복수의 법적 장치를 통해 설정된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(BGH). BGB 조문에 없는 비점유 담보인 양도담보(Sicherungsübereignung)는 이 법원의 판례로 발전했다." loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH). BGB 조문에 없는 비점유 담보인 양도담보(Sicherungsübereignung)는 이 법원의 판례로 발전했다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Pfandrecht (점유 질권, BGB §§ 1204-1259):** Pfandrecht는 동산에 대한 유일한 법정 담보권이다. 질권설정자와 질권자 간의 합의, 물건의 질권자에 대한 인도(§ 1205), 기존 피담보채권(Akzessorietät -- 부종성)을 요구한다. Pfandrecht가 탈점유를 요구하기 때문에, 대부분의 상업 금융에 비실용적이며 실무에서 대부분 Sicherungsübereignung으로 대체되었다.
 

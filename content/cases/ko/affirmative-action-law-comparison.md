@@ -4,7 +4,8 @@ name: "적극적 우대조치: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["헌법", "평등법", "고용법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Students_for_Fair_Admissions_Rally.jpg/1280px-Students_for_Fair_Admissions_Rally.jpg"
+imageCredit: "Whoisjohngalt, <a href=\"https://commons.wikimedia.org/wiki/File:Students_for_Fair_Admissions_Rally.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Affirmative_action"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 
 할당을 충족하지 못하는 고용주는 미충족 직위당 장애인고용부담금을 납부해야 한다. 부담금은 2024년 기준 미충족 직위당 월 약 120만 원이었다. 한국장애인고용공단이 이 제도를 관리한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="서울 여의도의 국회의사당." loading="lazy" />
+<figcaption>서울 여의도의 국회의사당.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 성평등 조치
 
 남녀고용평등과 일·가정 양립 지원에 관한 법률은 고용에서 성평등을 촉진하기 위한 잠정적 우대조치를 허가한다. 경력단절여성등의 경제활동 촉진법은 직장 복귀 여성을 위한 지원 프로그램을 제공한다.
@@ -64,6 +70,11 @@ lastUpdated: "2026-03-11"
 
 수정헌법 제14조의 평등보호 조항은 인종에 기반한 정부 분류가 엄격 심사를 충족할 것을 요구한다: 긴절한 정부 이익에 기여하도록 좁게 맞춤되어야 한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="워싱턴 D.C.의 미국 연방대법원 건물." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 건물.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Students for Fair Admissions v. Harvard, 600 U.S. 181(2023)
 
 대법원의 6대 3 판결은 Harvard College와 University of North Carolina의 인종 고려 입학 프로그램이 평등보호 조항을 위반한다고 판시했다. Roberts 수석대법관의 다수의견은 이 프로그램들이: (1) 인종을 부정적 요소로 사용하여 인종에 기반하여 지원자에게 불이익을 줌; (2) 인종적 균형으로 작동함; (3) 사용된 수단과 추구된 교육적 다양성 목표 간의 의미 있는 연결이 결여됨; (4) 논리적 종점이 없음을 판시했다. 이 판결은 미국 고등교육에서의 인종 고려 입학을 사실상 종결시키며, Grutter v. Bollinger, 539 U.S. 306(2003)에서 확립된 체계를 파기했다.
@@ -81,6 +92,11 @@ Lyndon B. Johnson 대통령의 Executive Order 11246(1965)은 연방 계약자�
 ### 법적 체계
 
 기본법 제3조 제2항은 "남성과 여성은 동등한 권리를 가진다. 국가는 여성과 남성의 동등한 권리의 실제적 이행을 촉진하고 현존하는 불이익을 제거하기 위한 조치를 취한다"고 규정한다. 1994년 두 번째 문장이 추가된 이 조항은 성별 기반 적극적 우대조치에 대한 명시적 헌법적 근거를 제공한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="독일 연방의회가 자리한 베를린의 라이히스탁 건물." loading="lazy" />
+<figcaption>독일 연방의회가 자리한 베를린의 라이히스탁 건물.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 기업 거버넌스에서의 성별 할당
 
@@ -101,6 +117,11 @@ Lyndon B. Johnson 대통령의 Executive Order 11246(1965)은 연방 계약자�
 ### EU 법적 체계
 
 TFEU Article 157(4)는 "직장생활에서 남성과 여성 간의 완전한 실질적 평등을 보장하기 위해, 평등 대우의 원칙은 어떤 회원국도 과소대표된 성이 직업 활동을 더 쉽게 추구할 수 있도록 하거나 직업적 경력에서의 불이익을 예방 또는 보상하기 위해 특별한 이점을 제공하는 조치를 유지하거나 채택하는 것을 막지 아니한다"고 규정한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크에 있는 유럽연합 사법재판소." loading="lazy" />
+<figcaption>룩셈부르크에 있는 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU사법재판소의 적극적 조치 판례
 

@@ -4,7 +4,8 @@ name: "Drug Manufacturing: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Narcotics Law", "Public Health"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/2_milligrams_of_fentanyl_on_pencil_tip._A_lethal_dose_for_most_people._US_Drug_Enforcement_Administration.jpg/1280px-2_milligrams_of_fentanyl_on_pencil_tip._A_lethal_dose_for_most_people._US_Drug_Enforcement_Administration.jpg"
+imageCredit: "United States Drug Enforcement Administration (DEA)., <a href=\"https://commons.wikimedia.org/wiki/File:2_milligrams_of_fentanyl_on_pencil_tip._A_lethal_dose_for_most_people._US_Drug_Enforcement_Administration.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Illegal_drug_trade"
 lastUpdated: "2026-03-11"
@@ -91,6 +92,11 @@ The First Step Act reformed federal sentencing for drug offenses, including manu
 
 The emergence of illicitly manufactured fentanyl and its analogs as the leading cause of drug overdose deaths in the United States has prompted legislative responses including the FENTANYL Results Act and the Temporary Schedule I classification of fentanyl-related substances. The DEA has identified Mexican cartels as the primary manufacturers of illicit fentanyl using Chinese-sourced precursor chemicals.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Rainbow_Fentanyl_M30.jpg/1280px-Rainbow_Fentanyl_M30.jpg" alt="Counterfeit &quot;M30&quot; pills containing illicitly manufactured fentanyl, seized by the DEA" loading="lazy" />
+<figcaption>Counterfeit &quot;M30&quot; pills containing illicitly manufactured fentanyl, seized by the DEA<span class="credit">Drug Enforcement Administration (DEA), <a href="https://commons.wikimedia.org/wiki/File:Rainbow_Fentanyl_M30.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -123,6 +129,11 @@ The legalization generated significant debate within Germany and the EU. The Eur
 
 In its landmark 1994 decision, the Bundesverfassungsgericht upheld the constitutionality of cannabis prohibition but established that prosecution for possession of small quantities for personal use must be dropped in accordance with the principle of proportionality. This decision did not directly address manufacturing but established the proportionality framework that ultimately underpinned the 2024 legalization.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG" alt="The Federal Constitutional Court, which upheld the criminal ban on cannabis in its 1994 decision while requiring leniency for small amounts" loading="lazy" />
+<figcaption>The Federal Constitutional Court, which upheld the criminal ban on cannabis in its 1994 decision while requiring leniency for small amounts<span class="credit">Guido Radig at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Therapy Instead of Punishment (Therapie statt Strafe)
 
 Section 35 BtMG allows courts to defer or suspend imprisonment for drug offenders who undergo treatment, provided the offense was committed in connection with the offender's own drug dependence. This provision applies to manufacturing offenses where the defendant produced substances for personal consumption.
@@ -138,6 +149,11 @@ The international drug control framework rests on three conventions:
 **Convention on Psychotropic Substances (1971):** Extends the control framework to synthetic drugs including amphetamines, barbiturates, and hallucinogens.
 
 **Convention Against Illicit Traffic (1988):** Specifically targets drug trafficking and manufacturing, requiring criminalization of the production of controlled substances and precursor chemicals, and establishing frameworks for international cooperation, extradition, and asset forfeiture.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Vienna_International_Centre_20150829.jpg/1280px-Vienna_International_Centre_20150829.jpg" alt="The Vienna International Centre, home of the UN Office on Drugs and Crime and the Commission on Narcotic Drugs" loading="lazy" />
+<figcaption>The Vienna International Centre, home of the UN Office on Drugs and Crime and the Commission on Narcotic Drugs<span class="credit">Suicasmo, <a href="https://commons.wikimedia.org/wiki/File:Vienna_International_Centre_20150829.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU Framework Decision 2004/757/JHA
 

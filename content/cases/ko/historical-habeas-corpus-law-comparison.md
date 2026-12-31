@@ -4,7 +4,8 @@ name: "인신보호영장과 자유의 보호: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사"
 occupation: ["법제사", "비교법", "형법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/1280px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg"
+imageCredit: "Barons and King John of England, <a href=\"https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Habeas_corpus"
 lastUpdated: "2026-03-16"
@@ -105,11 +106,21 @@ lastUpdated: "2026-03-16"
 
 이 영장은 에드워드 1세 치세(1272-1307)부터 왕좌법원에서 발부되었으며, 14세기와 15세기에 걸쳐 사용이 확대되었다. 연감(Yearbooks)은 법원이 왕실 관리, 사인, 하급 법원에 의한 투옥의 합법성을 조사하기 위해 영장을 사용한 초기 사건들을 기록한다. 그러나 영장의 효과는 여러 절차적 결함으로 제한되었다: 법원 휴정 기간에는 발부될 수 없었고, 왕실은 수인을 법원 관할 밖의 장소로 이송하여 영장을 회피할 수 있었으며, 간수는 법원이 그 이면을 추궁하기를 꺼려하는 회피적 답변(returns)을 할 수 있었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Microcosm_of_London_Plate_024_-_Court_of_King%27s_Bench%2C_Westminster_Hall_%28colour%29.jpg/1280px-Microcosm_of_London_Plate_024_-_Court_of_King%27s_Bench%2C_Westminster_Hall_%28colour%29.jpg" alt="인신보호영장을 발부한 웨스트민스터 홀의 왕좌법원(『마이크로코즘 오브 런던』, 1808)." loading="lazy" />
+<figcaption>인신보호영장을 발부한 웨스트민스터 홀의 왕좌법원(『마이크로코즘 오브 런던』, 1808).<span class="credit">Thomas Rowlandson and Augustus Charles Pugin, <a href="https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_024_-_Court_of_King%27s_Bench,_Westminster_Hall_(colour).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 17세기의 위기
 
 17세기의 헌법적 갈등은 인신보호영장을 유용한 절차적 수단에서 근본적인 헌법 원칙으로 전환시켰다. 다섯 기사 사건(다넬 사건, 1627)은 강제 대출 납부를 거부하여 찰스 1세의 명으로 투옥된 다섯 기사가 인신보호영장을 청구하면서 발생했다. 왕실의 답변은 기사들이 "주 왕의 특별한 명령에 의해"(per speciale mandatum domini regis) 구금되어 있다고만 진술했다. 법원은 이 답변을 충분한 것으로 수용하여, 왕의 명령 이면을 추궁할 수 없다고 판시했다 -- 이 결정은 분노를 촉발하고 권리청원(1628)을 직접 촉진했다.
 
 의회가 찰스 1세에게 제출한 권리청원은 "어떤 자유인도 제시된 원인 없이 투옥되거나 구금될 수 없으며, 그는 법에 따라 그에 대해 답변할 수 있어야 한다"고 선언했다. 찰스가 청원에 동의했으나 그 집행은 내전과 공위 기간 동안 문제가 되었다. 부쉘 사건(1670)에서 본 대법관은 판사의 지시에 반하는 평결을 내린 이유로 재판 판사에 의해 투옥된 배심원을 석방하여, 인신보호영장이 왕실에 의한 투옥뿐만 아니라 모든 투옥의 합법성에 이의를 제기하는 데 사용될 수 있다는 원칙을 확립했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Sir_Anthony_Van_Dyck_-_Charles_I_%281600-49%29_-_Google_Art_Project.jpg/1280px-Sir_Anthony_Van_Dyck_-_Charles_I_%281600-49%29_-_Google_Art_Project.jpg" alt="다섯 기사 사건(1627)에서 이유를 밝히지 않은 구금으로 권리청원을 불러온 찰스 1세. 안토니 반 다이크 작." loading="lazy" />
+<figcaption>다섯 기사 사건(1627)에서 이유를 밝히지 않은 구금으로 권리청원을 불러온 찰스 1세. 안토니 반 다이크 작.<span class="credit">Anthony van Dyck, <a href="https://commons.wikimedia.org/wiki/File:Sir_Anthony_Van_Dyck_-_Charles_I_(1600-49)_-_Google_Art_Project.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 인신보호법 1679
 
@@ -120,6 +131,11 @@ lastUpdated: "2026-03-16"
 ### 서머셋 사건과 영장의 확장
 
 맨스필드 대법관의 서머셋 사건(1772) 판결은 영장이 가장 극적으로 자유를 보호하는 힘을 보여주었다. 제임스 서머셋은 주인 찰스 스튜어트에 의해 영국에 데려온 아프리카 출신 노예로, 자메이카로 수송하기 위해 체포되었다. 그랜빌 샤프가 인신보호영장을 얻었고, 맨스필드 대법관은 광범위한 변론 후에 노예 상태는 "너무 혐오스러워서 실정법 외에는 어떤 것도 이를 뒷받침할 수 없다"고 판시했다. 영국에서 노예제를 확립하는 실정법을 찾지 못한 맨스필드는 서머셋의 석방을 명했다. 이 판결의 범위는 역사가들에 의해 논쟁되어 왔지만(대영제국에서 노예제를 폐지한 것은 아니었다), 인신보호영장이 인간 속박의 제도 자체에 이의를 제기할 수 있다는 원칙을 강력히 입증했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/William_Murray%2C_1st_Earl_of_Mansfield_by_John_Singleton_Copley.jpg/1280px-William_Murray%2C_1st_Earl_of_Mansfield_by_John_Singleton_Copley.jpg" alt="서머싯 사건(1772)을 판결한 왕좌법원 수석재판관 맨스필드 경. 존 싱글턴 코플리 작." loading="lazy" />
+<figcaption>서머싯 사건(1772)을 판결한 왕좌법원 수석재판관 맨스필드 경. 존 싱글턴 코플리 작.<span class="credit">John Singleton Copley, <a href="https://commons.wikimedia.org/wiki/File:William_Murray,_1st_Earl_of_Mansfield_by_John_Singleton_Copley.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 역사적 의의와 현대적 유산
 

@@ -4,7 +4,8 @@ name: "Encryption and Backdoors: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Technology Law", "National Security Law", "Privacy Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Enigma_%28crittografia%29_-_Museo_scienza_e_tecnologia_Milano.jpg"
+imageCredit: "Alessandro Nassiri, <a href=\"https://commons.wikimedia.org/wiki/File:Enigma_(crittografia)_-_Museo_scienza_e_tecnologia_Milano.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Encryption"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ The United States has experienced the most prolonged and public debate over encr
 
 **Apple v. FBI (2016):** The most prominent encryption dispute arose when the FBI sought a court order under the All Writs Act (28 U.S.C. Section 1651) compelling Apple to create software that would bypass security features on the iPhone of San Bernardino shooter Syed Rizwan Farook. Apple resisted, arguing that creating a backdoor tool would compromise the security of all iPhone users. The case was mooted when the FBI obtained access through a third-party tool, but the underlying legal and policy questions remain unresolved.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1280px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg" alt="The J. Edgar Hoover Building, FBI headquarters in Washington, D.C." loading="lazy" />
+<figcaption>The J. Edgar Hoover Building, FBI headquarters in Washington, D.C.<span class="credit">ajay_suresh, <a href="https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### Constitutional Framework
 
 **Fourth Amendment:** The Fourth Amendment's protection against unreasonable searches and seizures constrains government access to encrypted data. In Riley v. California (573 U.S. 373, 2014), the Supreme Court held unanimously that police generally need a warrant to search the digital contents of a cell phone. In Carpenter v. United States (585 U.S. 296, 2018), the Court held that accessing historical cell-site location information constitutes a search requiring a warrant.
@@ -87,6 +93,11 @@ Germany has adopted a principled position favoring strong encryption while devel
 
 **Bundeskriminalamtgesetz (BKAG) and Strafprozessordnung (StPO):** German law authorizes source telecommunications surveillance (Quellen-Telekommunikationsüberwachung, Quellen-TKÜ) -- the deployment of government surveillance software (commonly called "Staatstrojaner" or state Trojan) on a target's device to intercept communications before encryption or after decryption. This approach accepts the strength of end-to-end encryption while accessing information at the endpoint.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **StPO Section 100a(1)(3):** Authorizes Quellen-TKÜ when specific facts establish suspicion of a particularly serious criminal offense listed in the statute, and the investigation of the offense would otherwise be significantly more difficult or futile.
 
 **BVerfG Decisions on Online Searches:** The Federal Constitutional Court (Bundesverfassungsgericht) has addressed state hacking in two landmark decisions:
@@ -102,6 +113,11 @@ The Bundesamt für Sicherheit in der Informationstechnik (BSI, Federal Office fo
 ### European Court of Human Rights
 
 **Podchasov v. Russia (Application No. 33696/19, Judgment of February 13, 2024):** In a landmark judgment, the Court found that Russian legislation requiring messaging services to decrypt messages for intelligence services violated Article 8 of the Convention. The Court held that requiring weakening of encryption for all users to enable surveillance of specific targets was not "necessary in a democratic society." Key findings:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - Encryption protects the privacy of correspondence and, by extension, other Convention rights including freedom of expression.
 - Requiring decryption capability amounts to weakening encryption for all users, which is disproportionate.
@@ -121,6 +137,11 @@ The EU's position on encryption has evolved through tension between security age
 ### Proposed Child Sexual Abuse Regulation (CSAR)
 
 The European Commission's 2022 CSAR proposal would require providers of messaging services to detect and report CSAM, potentially through client-side scanning of encrypted messages before encryption. This proposal has faced opposition from:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission." loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 - **European Data Protection Supervisor:** Criticized the proposal as incompatible with fundamental rights.
 - **European Parliament:** Significantly modified the proposal, opposing general scanning of encrypted communications.

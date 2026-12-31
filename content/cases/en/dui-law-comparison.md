@@ -4,7 +4,8 @@ name: "Driving Under the Influence: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Traffic Law", "Public Safety"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Transportation_Systems_Center_Staff_Member_Demonstrates_Alcohol_Breath_Analyzer_-_NARA_-_6882631_%28cropped%29.jpg/1280px-Transportation_Systems_Center_Staff_Member_Demonstrates_Alcohol_Breath_Analyzer_-_NARA_-_6882631_%28cropped%29.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Transportation_Systems_Center_Staff_Member_Demonstrates_Alcohol_Breath_Analyzer_-_NARA_-_6882631_(cropped).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Driving_under_the_influence"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ South Korea's DUI laws are principally governed by the Road Traffic Act (dorogyo
 
 **Special Act on Traffic Accidents (Teukjeongbeomjoega-jung-cheobeolle-gwanhan-beopyul):** When a DUI accident causes injury, the driver faces 1 to 15 years imprisonment or a fine of 10 to 30 million KRW. When a DUI accident causes death, the driver faces life imprisonment or a minimum of 3 years imprisonment.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Korean_National_Police_Agency_Building02.jpg/1280px-Korean_National_Police_Agency_Building02.jpg" alt="The Korean National Police Agency headquarters in Seoul" loading="lazy" />
+<figcaption>The Korean National Police Agency headquarters in Seoul<span class="credit">Gohsuke Takama, <a href="https://commons.wikimedia.org/wiki/File:Korean_National_Police_Agency_Building02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### The Yoon Chang-ho Act (2018-2019)
 
 On September 25, 2018, Yoon Chang-ho, a 22-year-old army conscript and college student, was struck by a drunk driver while walking in Busan. After spending 46 days on life support, Yoon was pronounced brain dead and died. The public outrage that followed drove the Korean National Assembly to enact the most significant reform of DUI law in the country's history.
@@ -67,6 +73,11 @@ The drunk driver who struck Yoon Chang-ho was sentenced to six years in prison, 
 ### Constitutional Review
 
 In December 2025, the Constitutional Court of Korea upheld the constitutionality of the aggravated penalties for third-offense drunk driving, rejecting arguments that the mandatory minimum sentences violated the principle of proportionality. The court held that the severity of the penalties was justified by the grave danger posed by habitual drunk drivers and the state's compelling interest in road safety.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="The Constitutional Court of Korea, which has repeatedly reviewed the aggravated penalties for repeat drunk driving" loading="lazy" />
+<figcaption>The Constitutional Court of Korea, which has repeatedly reviewed the aggravated penalties for repeat drunk driving<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 2026 Legislative Changes
 
@@ -109,6 +120,11 @@ DUI law in the United States operates across federal, state, and local jurisdict
 
 **Missouri v. McNeely, 569 U.S. 141 (2013):** The Supreme Court rejected the argument that the natural dissipation of alcohol in the bloodstream constitutes a per se exigent circumstance justifying warrantless blood draws in every DUI case. The Court held that the totality of the circumstances must be considered in determining whether exigency exists.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="The U.S. Supreme Court, which in Birchfield v. North Dakota (2016) allowed warrantless breath tests but not blood tests after a DUI arrest" loading="lazy" />
+<figcaption>The U.S. Supreme Court, which in Birchfield v. North Dakota (2016) allowed warrantless breath tests but not blood tests after a DUI arrest<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Implied Consent Laws
 
 All 50 states have enacted implied consent statutes providing that any person who operates a motor vehicle on public roads has impliedly consented to chemical testing for intoxication. However, the consequences for refusal vary significantly:
@@ -120,6 +136,11 @@ All 50 states have enacted implied consent statutes providing that any person wh
 ### Ignition Interlock Devices
 
 As of 2025, 34 states require ignition interlock devices (IIDs) for all DUI convictions, including first offenses. IIDs require the driver to provide a breath sample below a preset BAC threshold before the vehicle will start. The National Highway Traffic Safety Administration (NHTSA) has been developing passive alcohol detection technology under the DADSS (Driver Alcohol Detection System for Safety) program, which could make BAC testing automatic in all new vehicles by 2026-2027.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Draeger_Interlock_7000.jpg/1280px-Draeger_Interlock_7000.jpg" alt="An alcohol ignition interlock device, which prevents a vehicle from starting until the driver passes a breath test" loading="lazy" />
+<figcaption>An alcohol ignition interlock device, which prevents a vehicle from starting until the driver passes a breath test<span class="credit">Ninapayan, <a href="https://commons.wikimedia.org/wiki/File:Draeger_Interlock_7000.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Germany
 
@@ -169,6 +190,11 @@ The MPU has a failure rate of approximately 35-40%, making licence reinstatement
 
 **BGH Decision on the 0.3 Per Mille Threshold:** The Federal Court confirmed that even at BAC levels as low as 0.3 per mille, a driver can be criminally liable under Section 316 StGB if concrete evidence of impaired driving ability exists. This established the lower boundary of potential criminal responsibility for alcohol-impaired driving.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="The Federal Court of Justice, which set the 1.1 per mille limit for absolute unfitness to drive in 1990" loading="lazy" />
+<figcaption>The Federal Court of Justice, which set the 1.1 per mille limit for absolute unfitness to drive in 1990<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### E-Scooter and Bicycle Rules
 
 German courts have extended drunk driving rules to e-scooters, treating them identically to motor vehicles for purposes of BAC limits and criminal liability. Bicycles, however, are subject to a higher absolute unfitness threshold of 0.16% (1.6 per mille), established by BGH jurisprudence.
@@ -186,6 +212,11 @@ The European Court of Human Rights (ECtHR) does not directly legislate DUI offen
 **Article 8 -- Right to Private Life:** Mandatory blood testing for BAC can engage Article 8 protections regarding physical integrity and private life. The Court has generally held that such interferences are justified under Article 8(2) as necessary in a democratic society for the prevention of crime and the protection of public safety, provided they are conducted in accordance with law and are proportionate.
 
 **Article 1 of Protocol 4 -- Prohibition of Imprisonment for Debt:** This provision is potentially relevant where states impose custodial sentences for failure to pay DUI-related fines, though the Court has generally distinguished between punitive fines and civil debt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU Legislative Framework
 

@@ -4,7 +4,8 @@ name: "Espionage: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "National Security", "Intelligence Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1280px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg"
+imageCredit: "ajay_suresh, <a href=\"https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Espionage"
 lastUpdated: "2026-03-11"
@@ -104,6 +105,11 @@ The United States prosecutes espionage primarily under the Espionage Act of 1917
 
 **Julius and Ethel Rosenberg (1951-1953):** The Rosenbergs were convicted of conspiracy to commit espionage for passing atomic bomb secrets to the Soviet Union. They were sentenced to death under Section 2 of the Espionage Act and executed on June 19, 1953 -- the first American civilians executed for espionage during peacetime. The case remains deeply controversial; subsequent evidence confirmed Julius's involvement but raised doubts about the extent of Ethel's role.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Julius_and_Ethel_Rosenberg_NYWTS.jpg/1280px-Julius_and_Ethel_Rosenberg_NYWTS.jpg" alt="Julius and Ethel Rosenberg after their 1951 conviction under the Espionage Act." loading="lazy" />
+<figcaption>Julius and Ethel Rosenberg after their 1951 conviction under the Espionage Act.<span class="credit">Roger Higgins, photographer from "New York World-Telegram and the Sun", <a href="https://commons.wikimedia.org/wiki/File:Julius_and_Ethel_Rosenberg_NYWTS.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Jonathan Pollard (1985-2015):** A former U.S. Navy intelligence analyst, Pollard pleaded guilty to one count of conspiracy to deliver national defense information to a foreign government (Israel) under 18 U.S.C. Section 794(c). Despite the plea agreement, he was sentenced to life imprisonment in 1987. After serving 30 years, Pollard was released on parole in November 2015 and moved to Israel in 2020.
 
 **Aldrich Ames (1994):** A career CIA counterintelligence officer, Ames spied for the Soviet Union and Russia from 1985 to 1994, compromising more than 100 intelligence operations and directly causing the execution of at least ten CIA sources. He pleaded guilty to conspiracy to commit espionage and was sentenced to life imprisonment without the possibility of parole.
@@ -112,7 +118,17 @@ The United States prosecutes espionage primarily under the Espionage Act of 1917
 
 **Chelsea Manning (2010-2017):** A U.S. Army intelligence analyst, Manning was convicted in 2013 of multiple violations of the Espionage Act (under Section 793(e)) for transmitting approximately 750,000 classified military and diplomatic documents to WikiLeaks. Manning was sentenced to 35 years but was granted clemency by President Obama in January 2017, having served approximately seven years.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Chelsea_Manning.jpg/1280px-Chelsea_Manning.jpg" alt="Chelsea Manning, convicted in 2013 under the Espionage Act." loading="lazy" />
+<figcaption>Chelsea Manning, convicted in 2013 under the Espionage Act.<span class="credit">Mattia Luigi Nappi, <a href="https://commons.wikimedia.org/wiki/File:Chelsea_Manning.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Edward Snowden (2013-present):** A former NSA contractor, Snowden was charged in 2013 under 18 U.S.C. Sections 793(d) and 798(a)(3) for disclosing classified NSA surveillance programs to journalists. Snowden left the United States before charges were filed and obtained Russian citizenship in 2022. His case reignited debate about the absence of a public interest defense under the Espionage Act.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Edward_Snowden-2.jpg" alt="Edward Snowden, charged under the Espionage Act in 2013." loading="lazy" />
+<figcaption>Edward Snowden, charged under the Espionage Act in 2013.<span class="credit">Laura Poitras / Praxis Films, <a href="https://commons.wikimedia.org/wiki/File:Edward_Snowden-2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### Whistleblower Defense Gap
 
@@ -158,6 +174,11 @@ The Bundesamt für Verfassungsschutz (BfV, Federal Office for the Protection of 
 
 **Heinz Felfe (1961):** A senior BND officer who served as a Soviet KGB agent for over a decade, Felfe compromised the identities of more than 100 CIA agents operating behind the Iron Curtain. He was convicted of treason (Landesverrat) under Section 94 StGB and sentenced to 14 years' imprisonment. Felfe was released after six years in a prisoner exchange in 1969.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="The Erbgroßherzogliches Palais in Karlsruhe, seat of the Federal Court of Justice (BGH)." loading="lazy" />
+<figcaption>The Erbgroßherzogliches Palais in Karlsruhe, seat of the Federal Court of Justice (BGH).<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **Gabriele Gast (1990):** A senior BND analyst, Gast was unmasked after German reunification as a long-term agent of the East German Hauptverwaltung Aufklärung (HVA). Convicted under Section 99 StGB, she received a suspended sentence of six years and nine months -- a relatively lenient outcome attributed partly to the political context of post-reunification reconciliation with former East German agents.
 
 **Carsten L. (2022-present):** A BND employee arrested in December 2022 on suspicion of having passed classified documents from BND headquarters to Russia's Federal Security Service (FSB). Prosecutors alleged that Carsten L. received approximately 450,000 euros in exchange for the intelligence. German prosecutors sought an eight-year sentence under Section 94 StGB. The case underscored renewed Russian espionage activity directed against Germany in the context of the war in Ukraine.
@@ -189,6 +210,11 @@ The intersection of espionage law and freedom of expression arises when individu
 ### Landmark ECtHR Case Law
 
 **Roman Zakharov v. Russia (2015) [Application No. 47143/06]:**
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 The Grand Chamber unanimously held that Russia's surveillance legislation -- in particular the SORM system enabling direct interception of mobile communications by security services -- violated Article 8. The Court found that: communications surveillance was permitted for an excessively broad range of offenses; authorities exercised "an almost unlimited degree of discretion"; criteria for initiating, scoping, and terminating surveillance were inadequately defined; and oversight mechanisms and remedies were ineffective. The decision established that secret surveillance regimes must provide "end-to-end" safeguards at each stage of the surveillance process.
 

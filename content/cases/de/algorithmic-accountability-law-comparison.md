@@ -4,7 +4,8 @@ name: "Algorithmische Verantwortlichkeit: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Technologierecht", "Bürgerrechte", "KI-Governance"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Code_on_computer_monitor_%28Unsplash%29.jpg/1280px-Code_on_computer_monitor_%28Unsplash%29.jpg"
+imageCredit: "Markus Spiske markusspiske, <a href=\"https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Algorithmic_accountability"
 lastUpdated: "2026-03-11"
@@ -52,6 +53,11 @@ Die Finanzaufsichtskommission (금융위원회) war die aktivste Durchsetzungsst
 
 Die Vereinigten Staaten verfügen über kein umfassendes Bundesgesetz zur algorithmischen Verantwortlichkeit, befassen sich aber mit algorithmischer Fairness durch eine Kombination bestehender Bürgerrechtsgesetze, sektorspezifischer Vorschriften und aufkommender Landes- und Kommunalgesetzgebung.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/New_York_City_Hall.jpg/1280px-New_York_City_Hall.jpg" alt="Das New Yorker Rathaus; das Local Law 144 der Stadt schreibt Bias-Audits für automatisierte Einstellungstools vor." loading="lazy" />
+<figcaption>Das New Yorker Rathaus; das Local Law 144 der Stadt schreibt Bias-Audits für automatisierte Einstellungstools vor.<span class="credit">Momos, <a href="https://commons.wikimedia.org/wiki/File:New_York_City_Hall.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Bestehende Bundesgesetze in Anwendung auf Algorithmen:**
 
 | Gesetz | Anwendung auf Algorithmen |
@@ -77,6 +83,11 @@ Colorados SB 21-169 (AI Governance Act, unterzeichnet 2024) verpflichtet Entwick
 ### Rechtsrahmen
 
 Der deutsche Rahmen für algorithmische Verantwortlichkeit wird primär durch die EU-KI-Verordnung geprägt, ergänzt durch nationales Antidiskriminierungs- und Datenschutzrecht.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/68/Walter-Richters_Schiersteiner-Bilderbogen_SCHUFA.jpg" alt="Der Sitz der SCHUFA in Wiesbaden; 2023 entschied der EuGH, dass ihr automatisiertes Scoring eine Entscheidung im Sinne von Art. 22 DSGVO sein kann." loading="lazy" />
+<figcaption>Der Sitz der SCHUFA in Wiesbaden; 2023 entschied der EuGH, dass ihr automatisiertes Scoring eine Entscheidung im Sinne von Art. 22 DSGVO sein kann.<span class="credit">Walter Richters, <a href="https://commons.wikimedia.org/wiki/File:Walter-Richters_Schiersteiner-Bilderbogen_SCHUFA.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Umsetzung der EU-KI-Verordnung:** Als unmittelbar geltendes EU-Recht erfordert die KI-Verordnung keine nationale Umsetzung, macht aber die Benennung nationaler zuständiger Behörden und Marktüberwachungsmechanismen erforderlich. Deutschland richtet seine KI-Aufsichtsinfrastruktur über die Bundesnetzagentur als federführende Marktüberwachungsbehörde ein.
 
@@ -105,6 +116,11 @@ Die KI-Verordnung schafft den weltweit umfassendsten verbindlichen Rahmen für a
 - **Hohes Risiko (Artikel 6, Anhang III):** KI in kritischer Infrastruktur, Bildung, Beschäftigung, wesentlichen Dienstleistungen, Strafverfolgung, Migration und Justizverwaltung.
 - **Begrenztes Risiko (Artikel 50):** KI-Systeme mit spezifischen Transparenzpflichten, einschließlich Chatbots, Emotionserkennung, Deepfake-Generatoren.
 - **Minimales Risiko:** Alle anderen KI-Systeme; freiwillige Verhaltenskodizes empfohlen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Der Gerichtshof der Europäischen Union in Luxemburg." loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Grundrechtefolgenabschätzung (Artikel 27):** Betreiber von Hochrisiko-KI-Systemen, die öffentliche Stellen sind oder private Einrichtungen, die öffentliche Dienstleistungen erbringen, müssen vor der Einführung eine Grundrechtefolgenabschätzung durchführen, die Risiken für Gleichheit, Nichtdiskriminierung, Datenschutz und andere Grundrechte bewertet.
 

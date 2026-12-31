@@ -4,7 +4,8 @@ name: "高利贷法：历史法律比较"
 date: "2026-03-16"
 nationality: "历史研究"
 occupation: ["法律史", "比较法", "金融法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg/1280px-Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg"
+imageCredit: "Quinten Metsys, <a href=\"https://commons.wikimedia.org/wiki/File:Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Usury"
 lastUpdated: "2026-03-16"
@@ -46,6 +47,11 @@ lastUpdated: "2026-03-16"
 
 **新巴比伦时期**：利息做法继续受到规制。利率在数百年间保持显著稳定，白银20%和谷物33 1/3%持续作为习惯上限。科内利亚·温施对新巴比伦商业档案（尤其是埃吉比银行家族）的研究记录了精密的信贷工具、复利计算和多样化的借贷实践。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Cuneiform_tablet-_loan_of_silver_MET_ME86_11_224.jpg" alt="记录白银借贷的巴比伦楔形文字泥板（大都会艺术博物馆）。" loading="lazy" />
+<figcaption>记录白银借贷的巴比伦楔形文字泥板（大都会艺术博物馆）。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_loan_of_silver_MET_ME86_11_224.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 圣经中的禁令
 
 古代以色列法律禁止以色列人之间的利息，但允许与外邦人之间收取：
@@ -79,6 +85,11 @@ lastUpdated: "2026-03-16"
 ### 哲学背景
 
 亚里士多德在《政治学》（1258b）中对高利贷的批评——认为货币天生不育，不能繁殖（tokos，希腊语中表示利息的词，也意为"后代"）——深刻影响了西方思想。对亚里士多德而言，用金钱来产生更多金钱（取财术，chrematistics）是不自然的，因为货币的发明仅仅是作为交换媒介。这一哲学论证通过波爱修斯和中世纪翻译传播，成为教会法禁令的基石。然而，亚里士多德对取财术的敌意并未在古希腊或罗马直接转化为法律禁止，在那里利息始终在规制限度内被允许。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Aristotle_Altemps_Inv8575.jpg/1280px-Aristotle_Altemps_Inv8575.jpg" alt="谴责利息为“钱生钱”之反自然行为的亚里士多德半身像（罗马阿尔腾普斯宫）。" loading="lazy" />
+<figcaption>谴责利息为“钱生钱”之反自然行为的亚里士多德半身像（罗马阿尔腾普斯宫）。<span class="credit">After Lysippos, <a href="https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 东亚法律
 
@@ -158,6 +169,11 @@ lastUpdated: "2026-03-16"
 
 **托马斯主义分析**：托马斯·阿奎那在《神学大全》（II-II, q. 78）中提供了最终的哲学框架。遵循亚里士多德，阿奎那论证，货币是一种消耗品（在使用中被消耗，如食物或酒），因此对贷款（mutuum）中货币的"使用"收费就是对不存在之物的收费——对一种除消耗之外没有独立用途之物的独立使用的收费。这是不公正的：这是出售不属于卖方之物。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Gratian.jpg" alt="编纂古典教会法基础《教令集》（约1140年）的格拉提安，13世纪手抄本。" loading="lazy" />
+<figcaption>编纂古典教会法基础《教令集》（约1140年）的格拉提安，13世纪手抄本。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Gratian.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 例外框架
 
 尽管理论上有绝对禁令，中世纪法学家发展了一个精密的例外框架，在实践中允许了利息：
@@ -201,6 +217,11 @@ lastUpdated: "2026-03-16"
 ### 杰里米·边沁与放开管制
 
 杰里米·边沁的*Defence of Usury*（1787年）为废除提供了哲学基础。边沁论证，高利贷法是家长式的、低效的和适得其反的：它们减少了信贷供应，将借贷推入地下，并阻碍了合法的商业交易。亚当·斯密虽然总体上反对垄断和规制，但对高利贷法保留了有限的辩护（《国富论》第二卷第四章），但边沁的论点最终胜出。1854年《高利贷法废除法》（17 & 18 Vict., c. 90）废除了英格兰所有剩余的高利贷限制，完成了三个世纪前开始的从禁止到自由市场借贷的过渡。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c8/Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg" alt="著有《为高利贷辩护》（1787年）的杰里米·边沁，亨利·威廉·皮克斯吉尔绘。" loading="lazy" />
+<figcaption>著有《为高利贷辩护》（1787年）的杰里米·边沁，亨利·威廉·皮克斯吉尔绘。<span class="credit">Henry William Pickersgill, <a href="https://commons.wikimedia.org/wiki/File:Jeremy_Bentham_by_Henry_William_Pickersgill_detail.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 历史意义与现代遗产
 

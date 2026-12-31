@@ -4,7 +4,8 @@ name: "金融科技监管：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["银行法", "金融监管", "科技法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg"
+imageCredit: "Thomas Wolf (Der Wolf im Wald), <a href=\"https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Financial_technology"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 美国缺乏统一的金融科技监管框架，形成了金融科技公司必须应对的联邦和州监管的复杂拼凑体系。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="位于华盛顿特区的美国证券交易委员会总部" loading="lazy" />
+<figcaption>位于华盛顿特区的美国证券交易委员会总部<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **联邦监管格局：**
 
@@ -146,6 +152,11 @@ lastUpdated: "2026-03-11"
 
 欧盟已发展出分层的监管架构，涵盖金融科技的不同维度：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧盟委员会总部所在的布鲁塞尔贝尔莱蒙大楼" loading="lazy" />
+<figcaption>欧盟委员会总部所在的布鲁塞尔贝尔莱蒙大楼<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 | 法规/指令 | 重点 | 状态 |
 |-----------|------|------|
 | PSD2 (2015/2366) | 支付服务和开放银行 | 生效中；PSD3已提出（2023） |
@@ -172,6 +183,11 @@ EU AI Act (Regulation (EU) 2024/1689)将若干金融科技应用分类为"高风
 **Satakunnan Markkinapörssi Oy v. Finland (Application No. 931/13, Grand Chamber, June 27, 2017)：** 法院在公开金融数据的背景下处理了数据保护与信息自由之间的平衡，确立了与开放银行和金融数据聚合相关的原则。
 
 **ECHR第8条与金融数据：** ECHR一贯认为，金融数据构成第8条保护下的"私人生活"信息。因此，金融科技公司对金融数据的处理必须遵守《公约》的要求，通过GDPR和国家数据保护法律加以实施。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院大楼<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### PSD2与开放银行
 

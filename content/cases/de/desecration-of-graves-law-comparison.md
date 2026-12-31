@@ -4,7 +4,8 @@ name: "Grabschändung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafrecht", "Kulturgüterrecht", "Bestattungsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/J%C3%BCdischer_Friedhof_Worms-4277.jpg/1280px-J%C3%BCdischer_Friedhof_Worms-4277.jpg"
+imageCredit: "Dietrich Krieger, <a href=\"https://commons.wikimedia.org/wiki/File:J%C3%BCdischer_Friedhof_Worms-4277.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Desecration"
 lastUpdated: "2026-03-11"
@@ -46,6 +47,11 @@ Die südkoreanischen strafrechtlichen Bestimmungen zur Grabschändung finden sic
 ### Schutz des Kulturerbes
 
 Das Kulturgüterschutzgesetz (문화재보호법) bietet zusätzlichen Schutz für Begräbnisstätten von historischer oder archäologischer Bedeutung. Königsgräber der Joseon-Dynastie (조선왕릉), von denen viele als UNESCO-Weltkulturerbe ausgewiesen sind, genießen höchsten Schutz. Das Gesetz verbietet die unbefugte Ausgrabung, Veränderung oder Beschädigung ausgewiesener Kulturerbestätten und sieht Strafen von bis zu sieben Jahren Freiheitsstrafe oder Geldstrafen von bis zu siebzig Millionen KRW vor.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/UNESCO_World_Heritage%2C_Royal_Tombs_of_the_Joseon_Dynasty.jpg/1280px-UNESCO_World_Heritage%2C_Royal_Tombs_of_the_Joseon_Dynasty.jpg" alt="Die Königsgräber der Joseon-Dynastie, ein als Kulturerbe geschütztes UNESCO-Welterbe" loading="lazy" />
+<figcaption>Die Königsgräber der Joseon-Dynastie, ein als Kulturerbe geschütztes UNESCO-Welterbe<span class="credit">Jeon Han, <a href="https://commons.wikimedia.org/wiki/File:UNESCO_World_Heritage,_Royal_Tombs_of_the_Joseon_Dynasty.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### Bestattungsgesetz
 
@@ -118,6 +124,11 @@ Deutschland behandelt Grabschändung durch § 168 Strafgesetzbuch (Störung der 
 
 Die Schändung jüdischer Friedhöfe ist in Deutschland ein wiederkehrendes Problem mit erheblichen rechtlichen und politischen Implikationen. Der Zentralrat der Juden in Deutschland hat anhaltende Vorfälle dokumentiert. In einem bemerkenswerten Fall 2021 in Geilenkirchen wurden die Täter, die jüdische Gräber mit Nazi-Symbolen geschändet hatten, sowohl nach § 168 (Störung der Totenruhe) als auch nach § 130 StGB (Volksverhetzung) verurteilt und erhielten Gesamtstrafen von über drei Jahren Freiheitsstrafe. Die Staatsanwaltschaft betonte die Verbindung zwischen Grabschändung und Holocaust-Erinnerung und argumentierte, dass solche Taten einen Angriff auf demokratische Werte darstellen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Freudental_judenfriedhof_gesch%C3%A4ndet_1.jpg/1280px-Freudental_judenfriedhof_gesch%C3%A4ndet_1.jpg" alt="Umgestoßene Grabsteine auf dem jüdischen Friedhof in Freudental, Baden-Württemberg" loading="lazy" />
+<figcaption>Umgestoßene Grabsteine auf dem jüdischen Friedhof in Freudental, Baden-Württemberg<span class="credit">Zacharias L., <a href="https://commons.wikimedia.org/wiki/File:Freudental_judenfriedhof_gesch%C3%A4ndet_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Denkmalschutzrecht
 
 Die deutschen Länder haben eigenständige Denkmalschutzgesetze, die zusätzlichen Schutz für historisch bedeutsame Grabstätten bieten. Diese Gesetze verlangen Genehmigungen für jegliche Ausgrabung oder Veränderung geschützter Stätten und sehen verwaltungsrechtliche Strafen bei Verstößen vor. Der Schutz erstreckt sich auf mittelalterliche Kirchhöfe, Kriegsgräber und prähistorische Grabhügel.
@@ -125,6 +136,11 @@ Die deutschen Länder haben eigenständige Denkmalschutzgesetze, die zusätzlich
 ### Kriegsgräbergesetz
 
 Das Gesetz über die Erhaltung der Gräber der Opfer von Krieg und Gewaltherrschaft (Gräbergesetz) von 1965 bietet besonderen Schutz für Gräber von Opfern von Krieg und Gewaltherrschaft. Der Volksbund Deutsche Kriegsgräberfürsorge e.V. betreut etwa 832 Kriegsfriedhöfe in 46 Ländern. Die Schändung von Kriegsgräbern wird sowohl strafrechtlich nach § 168 StGB als auch verwaltungsrechtlich nach dem Gräbergesetz verfolgt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Bitburg_%28Eifel%29%3B_Soldatenfriedhof_und_Kriegsgr%C3%A4berst%C3%A4tte_Kolmesh%C3%B6he_a.jpg/1280px-Bitburg_%28Eifel%29%3B_Soldatenfriedhof_und_Kriegsgr%C3%A4berst%C3%A4tte_Kolmesh%C3%B6he_a.jpg" alt="Die Kriegsgräberstätte Kolmeshöhe in Bitburg, geschützt nach dem Gräbergesetz" loading="lazy" />
+<figcaption>Die Kriegsgräberstätte Kolmeshöhe in Bitburg, geschützt nach dem Gräbergesetz<span class="credit">Colling-architektur, <a href="https://commons.wikimedia.org/wiki/File:Bitburg_(Eifel);_Soldatenfriedhof_und_Kriegsgr%C3%A4berst%C3%A4tte_Kolmesh%C3%B6he_a.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## EMRK & EU
 
@@ -137,6 +153,11 @@ Der EGMR hat sich mit Grabschändung durch mehrere Konventionsartikel befasst:
 **Elli Poluhas Dödsbo gegen Schweden (Beschwerde Nr. 61564/00, 2006):** Der Gerichtshof befasste sich mit der Weigerung des Staates, die Exhumierung und Umbettung der Überreste eines verstorbenen Ehemannes auf Antrag der Witwe zu gestatten. Obwohl kein Verstoß festgestellt wurde, bestätigte der Gerichtshof, dass Angelegenheiten im Zusammenhang mit Bestattung und Behandlung von Überresten in den Anwendungsbereich von Artikel 8 fallen.
 
 **Sabanchiyeva u.a. gegen Russland (Beschwerde Nr. 38450/05, 2013):** Der Gerichtshof stellte einen Verstoß gegen Artikel 8 fest, als die russischen Behörden sich weigerten, die Leichen mutmaßlicher Militanter zur Bestattung an ihre Familien zurückzugeben. Der Gerichtshof betonte, dass das Recht, seine Toten zu bestatten, ein Aspekt des Rechts auf Achtung des Privat- und Familienlebens ist.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU-Rahmenbeschluss 2008/913/JI
 

@@ -4,7 +4,8 @@ name: "자연의 권리: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["환경법", "헌법", "법철학"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Whanganui_River.jpg"
+imageCredit: "James Shook, <a href=\"https://commons.wikimedia.org/wiki/File:Whanganui_River.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.5\">CC BY 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rights_of_nature"
 lastUpdated: "2026-03-11"
@@ -105,6 +106,11 @@ Christopher Stone의 1972년 획기적 논문 "Should Trees Have Standing?"(Sout
 - 입법부에 2030년 이후의 온실가스 감축 경로를 정의하도록 요구
 - 자연 자체에 대한 권리를 창설하지는 않으나, 실질적 효과에서 권리에 유사한 헌법적 긴급성을 자연 보호에 부여
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2021년 노이바우어 결정을 내린 카를스루에의 연방헌법재판소." loading="lazy" />
+<figcaption>2021년 노이바우어 결정을 내린 카를스루에의 연방헌법재판소.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 동물 권리와 법적 인격
 
 독일의 동물에 대한 헌법적 보호와 견고한 동물보호법(Tierschutzgesetz)은 독일법에서 비인간 권리에 가장 근접하는 것을 대표한다. 동물은 법적 인격이 아니나, 민법전(BGB) 제90a조는 "동물은 물건이 아니다"(Tiere sind keine Sachen)라고 규정하며 특별법에 의해 보호된다. 이는 법의 객체와 주체 사이의 중간적 지위를 대표한다.
@@ -120,6 +126,11 @@ Christopher Stone의 1972년 획기적 논문 "Should Trees Have Standing?"(Sout
 ECHR은 건강한 환경에 대한 명시적 권리를 포함하지 않으나, 법원은 제2조와 제8조를 통해 환경보호를 발전시켜 왔다:
 
 **KlimaSeniorinnen v. Switzerland(대재판부, 2024):** 법원은 제8조가 국가에 기후변화에 대처하기 위한 적절한 조치를 채택할 것을 요구한다고 판시하여, 환경보호를 위한 적극적 의무를 확립하였다. 자연의 권리를 인정하지는 않으나, 이 결정은 자연 보호를 위한 법적 체계를 크게 강화하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소." loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Duarte Agostinho and Others v. Portugal and Others(대재판부, 2024):** 절차적 사유로 부적법 각하되었으나, 32개 유럽 국가를 상대로 포르투갈 청소년이 제기한 이 사건은 자연의 권리 이론과 연결되는 세대 간 환경 정의에 관한 문제를 제기하였다.
 
@@ -148,6 +159,11 @@ ECHR은 건강한 환경에 대한 명시적 권리를 포함하지 않으나, �
 | 콜롬비아 | 2016 | 헌법재판소: 아트라토강을 권리의 주체로(T-622/2016) |
 | 파나마 | 2022 | 법률 287: 자연의 권리(최초의 중미 국가) |
 | 스페인 | 2022 | 마르 메노르 석호를 국법에 의해 법적 인격으로 인정 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Cartagena%2C_Mar_Menor%2C_i_Cap_de_Pals_%28foto_sat%C3%A8l%C2%B7lit%29.jpg/1280px-Cartagena%2C_Mar_Menor%2C_i_Cap_de_Pals_%28foto_sat%C3%A8l%C2%B7lit%29.jpg" alt="2022년 스페인이 법인격을 부여한 마르메노르 석호의 위성사진." loading="lazy" />
+<figcaption>2022년 스페인이 법인격을 부여한 마르메노르 석호의 위성사진.<span class="credit">NASA Johnson Space Center, <a href="https://commons.wikimedia.org/wiki/File:Cartagena,_Mar_Menor,_i_Cap_de_Pals_(foto_sat%C3%A8l%C2%B7lit).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### EU 학술적·정책적 담론
 

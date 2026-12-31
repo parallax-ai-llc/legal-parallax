@@ -4,7 +4,8 @@ name: "警察の暴力・過剰な力の行使：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "市民的権利", "憲法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/George_Perry_Floyd_Square_sign_May_25_2022.jpg/1280px-George_Perry_Floyd_Square_sign_May_25_2022.jpg"
+imageCredit: "Chad Davis, <a href=\"https://commons.wikimedia.org/wiki/File:George_Perry_Floyd_Square_sign_May_25_2022.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Police_brutality"
 lastUpdated: "2026-03-11"
@@ -121,6 +122,11 @@ lastUpdated: "2026-03-11"
 | Pearson v. Callahan | 2009 | 裁判所は限定的免責を任意の順序で検討でき、憲法違反の有無を判断する必要はない |
 | Kingsley v. Hendrickson | 2015 | 未決勾留者の過剰な武力行使の申立ては客観的不合理性のみを要し、加害の主観的意図は不要 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Tennessee v. Garner(1985年)とGraham v. Connor(1989年)で警察の実力行使の憲法上の限界を示した合衆国最高裁判所。" loading="lazy" />
+<figcaption>Tennessee v. Garner(1985年)とGraham v. Connor(1989年)で警察の実力行使の憲法上の限界を示した合衆国最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 憲法上の基盤
@@ -216,6 +222,11 @@ StGB第340条はOffizialdelikt（職権犯罪）であり、被害者からの�
 | Rehbock v. Slovenia | 2000 | 逮捕時の過剰な武力行使（顎の骨折）は第3条に違反；個人が警察留置中に負傷した場合、政府に合理的な説明を提供する立証責任が転換 |
 | Bouyid v. Belgium | 2015 | 被拘留者に対する一度の平手打ちは、身体的影響が限定的であっても、第3条に違反する品位を傷つける取扱いに該当 |
 | Makaratzis v. Greece | 2004 | カーチェイス中の規制されていない警察の発砲は第2条に違反；国家は致死的武力の使用を規制する適切な法的・行政的枠組みを有しなければならない |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU基本権憲章
 

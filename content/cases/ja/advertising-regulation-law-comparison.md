@@ -4,7 +4,8 @@ name: "広告規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["メディア法", "消費者保護", "商法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Litfa%C3%9Fs%C3%A4ule_Oberfeldstra%C3%9Fe_Berlin-Biesdorf_01.jpg"
+imageCredit: "Singlespeedfahrer, <a href=\"https://commons.wikimedia.org/wiki/File:Litfa%C3%9Fs%C3%A4ule_Oberfeldstra%C3%9Fe_Berlin-Biesdorf_01.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Advertising_regulation"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ lastUpdated: "2026-03-11"
 
 **表示・広告の公正化に関する法律（표시·광고의 공정화에 관한 법률）：** KFTCが執行する広告に関する主要消費者保護法。虚偽または誇大広告、欺瞞的広告、不当な比較広告、競争者を誹謗する広告を禁止する。KFTCは是正命令、課徴金（関連収入の最大2%）を課し、刑事訴追に付託し得る。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="政府世宗庁舎にある韓国公正取引委員会。" loading="lazy" />
+<figcaption>政府世宗庁舎にある韓国公正取引委員会。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### セクター固有の規制
 
 **医薬品広告（약사법）：** 処方薬の消費者向け直接広告は禁止されている。OTC医薬品の広告は承認された効能情報とリスク警告を含まなければならない。
@@ -55,6 +61,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 **FTC法（15 U.S.C. Section 45）：** 第5条は「商業に関する不公正または欺瞞的行為慣行」を禁止する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="ワシントンD.C.の米連邦取引委員会（FTC）本部（エイペックス・ビル）。" loading="lazy" />
+<figcaption>ワシントンD.C.の米連邦取引委員会（FTC）本部（エイペックス・ビル）。<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **商業的言論法理：** 最高裁判所の判例は政府の広告規制を著しく制限する：
 
@@ -115,6 +126,11 @@ lastUpdated: "2026-03-11"
 ### 不公正取引慣行指令（UCPD, 2005/29/EC）
 
 UCPDはEU全域の広告規制の統一的枠組みを提供する。完全調和：加盟国は対象となる慣行についてより厳格またはより緩やかな基準を採用し得ない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧州委員会本部が置かれるブリュッセルのベルレモン・ビル。" loading="lazy" />
+<figcaption>欧州委員会本部が置かれるブリュッセルのベルレモン・ビル。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### デジタルサービス法とオンライン広告
 

@@ -4,7 +4,8 @@ name: "法的安定性（Rechtssicherheit）：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "憲法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG"
+imageCredit: "Guido Radig at German Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legal_certainty"
 lastUpdated: "2026-03-16"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-16"
 ### 憲法上の枠組み
 
 韓国の憲法裁判所は法的安定性の原則を法治国家原則から導出しており、これを主に第1条（民主共和国）、第10条（人間の尊厳と幸福追求権）、および憲法の一般構造に位置づけている：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="ソウルの韓国憲法裁判所庁舎" loading="lazy" />
+<figcaption>ソウルの韓国憲法裁判所庁舎。<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **憲法裁判所決定 92Hun-Ka8（1994年）：** 裁判所は、法治国家原則（법치국가원리）が単なる形式的合法性（법률에 의한 행정）ではなく、法的安定性、比例性、基本権の保護を含む実質的法治を要求することを確立した。
 
@@ -69,6 +75,11 @@ lastUpdated: "2026-03-16"
 ### 漠然性の法理
 
 法律の明確性を確保するための主要な米国のメカニズムは、適正手続条項から導かれる漠然性の法理である：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>ワシントンD.C.の合衆国最高裁判所庁舎。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Connally v. General Construction Co., 269 U.S. 385 (1926)：** 「通常の知性を有する者が必然的にその意味を推測し、その適用について意見を異にするほど漠然とした用語で、作為または不作為を禁止または要求する法律は、適正手続の最も基本的な要件に違反する。」
 
@@ -118,6 +129,11 @@ lastUpdated: "2026-03-16"
 
 **1. Bestimmtheitsgebot（法律の確定性の要件）：**
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Kernwasser_Wunderland_-_Schneller_Br%C3%BCter_Kalkar_%280746%29.jpg/1280px-Kernwasser_Wunderland_-_Schneller_Br%C3%BCter_Kalkar_%280746%29.jpg" alt="法律の明確性に関するカルカーI決定の対象となった、稼働しなかったカルカー高速増殖炉" loading="lazy" />
+<figcaption>法律の明確性に関するカルカーI決定の対象となった、稼働しなかったカルカー高速増殖炉。<span class="credit">Raimond Spekking, <a href="https://commons.wikimedia.org/wiki/File:Kernwasser_Wunderland_-_Schneller_Br%C3%BCter_Kalkar_(0746).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 この構成要素は、法律が市民がその義務を理解できる程度に十分に精密でなければならないことを要求する：
 
 **BVerfGE 49, 168（Kalkar I、1978年）：** 裁判所は、立法委任の具体性要件（Wesentlichkeitstheorie）を審理し、立法者は基本権の実現にとって「本質的な」全ての事項を自ら決定しなければならず、十分な指針を提供することなくこれらの決定を行政に委任してはならないと判示した。
@@ -160,6 +176,11 @@ lastUpdated: "2026-03-16"
 
 ECHRは、制限付き権利（第8条〜第11条）への介入が「法律に基づく」ことを要求する。裁判所はこの要件を実質的な法的安定性の法理に発展させてきた：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれるストラスブールの人権宮" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれるストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Sunday Times v. United Kingdom (Application No. 6538/74, 1979)：** 裁判所は、「法律に基づく」が以下を要求すると確立した：
 1. **アクセス可能性：** 法律は十分にアクセス可能でなければならない――市民は所定の事案に適用される法的規則の指標を入手できなければならない。
 2. **予測可能性：** 法律は、市民がその行為を規制できるよう十分な精密さをもって策定されなければならない――市民は、状況に照らして合理的な程度に、所定の行為がもたらし得る結果を予見できなければならない。
@@ -179,6 +200,11 @@ ECtHRは「法の質」の要件を漸進的に高めてきた：
 ### EUにおける法的安定性
 
 **一般原則：** CJEUは法的安定性をEU法の一般原則として認めており、EU立法がその適用において明確、精密、かつ予測可能であることを要求する：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。<span class="credit">Cédric Puisney from Brussels, Belgium, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Amministrazione delle Finanze v. Salumi (Joined Cases 66, 127 and 128/79, 1980)：** 裁判所は、「法的安定性の原則は共同体法秩序の一部である」こと、および「一般に、法的安定性の原則は共同体の措置がその公布前の時点から効力を生じることを排除する」ことを確認した。
 

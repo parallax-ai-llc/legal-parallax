@@ -4,7 +4,8 @@ name: "Seelische Belastung: Eine jurisdiktionsübergreifende Rechtsanalyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Deliktsrecht", "Recht der psychischen Gesundheit", "Zivilrechtliche Rechtsbehelfe"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Kjetil Ree, <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Intentional_infliction_of_emotional_distress"
 lastUpdated: "2026-03-11"
@@ -66,6 +67,11 @@ Der Standard "extrem und unerhört" ist der primäre Türsteher. Kommentar d sie
 
 **Hustler Magazine, Inc. v. Falwell, 485 U.S. 46 (1988):** Der Oberste Gerichtshof entschied einstimmig, dass eine Person des öffentlichen Lebens nicht für IIED basierend auf einer Parodie wiedererlangen kann, die nicht vernünftigerweise als tatsächliche Tatsachen interpretiert werden kann. Die Entscheidung legte fest, dass der Erste Verfassungszusatz von IIED-Klägern, die Personen des öffentlichen Lebens sind, verlangt, zu beweisen, dass die Veröffentlichung eine falsche Tatsachenbehauptung enthielt, die mit "tatsächlicher Bosheit" (Wissen um die Falschheit oder leichtfertiger Verachtung der Wahrheit) gemacht wurde.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Jerry_Falwell_portrait.jpg/1280px-Jerry_Falwell_portrait.jpg" alt="Pastor Jerry Falwell, Kläger in Hustler Magazine v. Falwell (1988)." loading="lazy" />
+<figcaption>Pastor Jerry Falwell, Kläger in Hustler Magazine v. Falwell (1988).<span class="credit">Liberty University, <a href="https://commons.wikimedia.org/wiki/File:Jerry_Falwell_portrait.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Snyder v. Phelps, 562 U.S. 443 (2011):** Der Gerichtshof entschied, dass das Picketing der Westboro Baptist Church in der Nähe einer militärischen Beerdigung geschützte Rede nach dem Ersten Verfassungszusatz war, was einen IIED-Anspruch des Vaters des verstorbenen Soldaten ausschloss. Die Entscheidung verstärkte, dass Rede zu Angelegenheiten von öffentlichem Interesse einen besonderen Schutz gegen Ansprüche auf seelische Belastung verdient.
 
 ### Fahrlässige Zufügung seelischer Belastung (NIED)
@@ -94,11 +100,21 @@ Das deutsche Recht verfolgt einen restriktiven Ansatz zur Entschädigung seelisc
 
 § 253(2) sieht vor, dass eine billige Entschädigung in Geld für immaterielle Schäden in Fällen einer Verletzung des Körpers, der Gesundheit, der Freiheit oder der sexuellen Selbstbestimmung verlangt werden kann. Insbesondere umfasst diese Liste keine allgemeine Kategorie der "seelischen Belastung" -- die Erlangung ist nur dann verfügbar, wenn das seelische Leiden sich als anerkannte Gesundheitsverletzung manifestiert oder in eine der anderen aufgezählten Kategorien fällt.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b4/B%C3%BCrgerliches_Gesetzbuch_%282014%29.jpg" alt="Eine aktuelle Ausgabe des Bürgerlichen Gesetzbuchs." loading="lazy" />
+<figcaption>Eine aktuelle Ausgabe des Bürgerlichen Gesetzbuchs.<span class="credit">Deutscher Taschenbuch Verlag, <a href="https://commons.wikimedia.org/wiki/File:B%C3%BCrgerliches_Gesetzbuch_(2014).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 Der Bundesgerichtshof bestimmt Schmerzensgeldbeträge unter Bezugnahme auf vergleichbare Fälle und berücksichtigt die Schwere und Dauer der Verletzung, den Grad des Schmerzes und Leidens, die Auswirkungen auf die Lebensqualität und den Verschuldensgrad des Beklagten. Veröffentlichte Schmerzensgeldtabellen bieten Anleitung zu typischen Zusprüchen.
 
 ### Schockschaden
 
 Die Schockschaden-Doktrin ermöglicht die Bystander-Erlangung für seelische Schäden, die beim Erfahren oder Beobachten des Todes oder der schweren Verletzung eines engen Verwandten erlitten wurden. Der BGH verlangt:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="Das Erbgroßherzogliche Palais in Karlsruhe, Sitz des Bundesgerichtshofs." loading="lazy" />
+<figcaption>Das Erbgroßherzogliche Palais in Karlsruhe, Sitz des Bundesgerichtshofs.<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Enge Beziehung:** Der Kläger muss eine enge persönliche Beziehung (nahestehende Person) zum primären Opfer haben -- typischerweise Familienangehörige, obwohl der BGH dies auf Lebenspartner ausgedehnt hat.
 
@@ -120,6 +136,11 @@ Das Allgemeine Gleichbehandlungsgesetz (AGG), das die EU-Antidiskriminierungsric
 
 Der EGMR spricht immaterielle Schäden nach Artikel 41 für psychisches Leid zu, das durch Konventionsverletzungen verursacht wurde.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte." loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Selmouni v. Frankreich (Beschwerde Nr. 25803/94, Urteil der Großen Kammer vom 28. Juli 1999):** Der Gerichtshof sprach FRF 500.000 als immateriellen Schaden für schwere psychische Schäden infolge polizeilicher Folter zu, die Artikel 3 verletzten, und erkannte an, dass die emotionale und psychische Auswirkung von Folter eine erhebliche monetäre Entschädigung unabhängig von physischer Verletzung rechtfertigt.
 
 **Varnava and Others v. Türkei (Beschwerde Nr. 16064/90, Urteil der Großen Kammer vom 18. September 2009):** Der Gerichtshof sprach Familienangehörigen verschwundener Personen immaterielle Schäden zu und erkannte die anhaltende Angst und Ungewissheit der Verwandten als eigenständige Form seelischen Schadens an.
@@ -137,6 +158,11 @@ EU-Antidiskriminierungsrichtlinien verlangen "wirksame, verhältnismäßige und 
 ### DSGVO Immaterielle Schäden
 
 Artikel 82(1) DSGVO erfasst ausdrücklich "immaterielle Schäden", was so interpretiert wurde, dass es seelische Belastung aus Datenschutzverletzungen einschließt. Der EuGH bestätigte in Österreichische Post (C-300/21, 2023), dass es keine Mindestschwere für immaterielle DSGVO-Schäden gibt, was die Tür für Ansprüche auf Angst, Belastung und Sorge infolge von Datenpannen öffnet. Deutsche Gerichte waren vorsichtig und sprachen typischerweise zwischen 100 und 5.000 EUR für DSGVO-bezogene seelische Belastung zu.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Der Gerichtshof der Europäischen Union in Luxemburg." loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

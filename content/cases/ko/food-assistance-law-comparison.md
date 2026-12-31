@@ -4,7 +4,8 @@ name: "식량 지원 프로그램: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["사회복지", "식량 안보", "공공급여법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Deputy_Secretary_Kathleen_Merrigan_helps_launch_Wireless_EBT_at_Baltimore_Farmers%27_Market_and_Bazaar_%2820120708-OSEC-LSC-0040%29.jpg/1280px-Deputy_Secretary_Kathleen_Merrigan_helps_launch_Wireless_EBT_at_Baltimore_Farmers%27_Market_and_Bazaar_%2820120708-OSEC-LSC-0040%29.jpg"
+imageCredit: "USDAgov, <a href=\"https://commons.wikimedia.org/wiki/File:Deputy_Secretary_Kathleen_Merrigan_helps_launch_Wireless_EBT_at_Baltimore_Farmers%27_Market_and_Bazaar_(20120708-OSEC-LSC-0040).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Food_bank"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 식량 지원 시스템은 인간다운 최저 생활 수준에 대한 헌법적 보장을 핵심으로 하는 포괄적인 사회안전망 내에서 운영된다. 대한민국 헌법 제34조(대한민국 헌법 제34조)는 모든 국민이 인간다운 생활을 할 권리를 가지며, 국가는 사회보장·사회복지의 증진에 노력할 의무를 진다고 규정한다. 이 헌법적 위임은 여러 상호 연결된 법률을 통해 실현된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/A_South_Korean_school_lunch.jpg/1280px-A_South_Korean_school_lunch.jpg" alt="학교급식법에 따라 제공되는 한국의 학교 급식" loading="lazy" />
+<figcaption>학교급식법에 따라 제공되는 한국의 학교 급식<span class="credit">570cjk, <a href="https://commons.wikimedia.org/wiki/File:A_South_Korean_school_lunch.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **국민기초생활보장법(국민기초생활보장법):** 1999년 9월 7일 제정되어 2000년 10월 1일 시행된 이 법은 1961년의 생활보호법(생활보호법)을 대체했다. 이 법은 소득이 정해진 기준 이하인 개인 및 가구에 대해 식품을 포함한 최저생활 지원에 대한 법적으로 집행 가능한 권리를 확립한다. 생계급여(생계급여)는 중앙생활보장위원회(중앙생활보장위원회)가 매년 결정하는 중위소득의 30퍼센트 미만의 인정소득을 가진 가구에 제공된다. 2024년 1인 가구 생계급여 기준은 월 약 713,102원으로 설정되었다.
 
@@ -107,6 +113,11 @@ lastUpdated: "2026-03-11"
 
 **연방헌법재판소, 2019년 11월 5일 판결(1 BvL 7/16) -- 제재 판결:** 법원은 표준필요액의 30퍼센트를 초과하는 급여 제재가 최저 생존 수준을 위협하므로 위헌이라고 판결했다. 이 판결은 고용 요건 불이행에 대한 처벌로 식품 관련 급여가 삭감될 수 있는 범위를 제한함으로써 식량 안보에 직접적 영향을 미쳤다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="카를스루에의 독일 연방헌법재판소" loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 타펠(Tafel) 푸드뱅크 네트워크
 
 1993년 설립되어 미국 푸드뱅크 모델에서 영감을 받은 독일 타펠(Deutsche Tafel e.V.) 네트워크는 약 60,000명의 자원봉사자가 운영하는 970개 이상의 타펠(식품 배분 센터)로 구성된다. 타펠은 소매업체, 생산자 및 레스토랑으로부터 잉여 식품을 수집하여 약 200만 명에게 소액 비용(통상 방문당 1~2유로)으로 배분한다. 타펠은 일반 자선법(Gemeinnützigkeitsrecht)에 따라 운영되며 조세기본법(Abgabenordnung, AO) 제52조에 따른 면세 단체로 인정된다. 푸드뱅크 운영을 규율하는 특별한 연방법률은 존재하지 않는다.
@@ -132,6 +143,11 @@ lastUpdated: "2026-03-11"
 ### 유럽인권재판소
 
 유럽인권협약에는 식량에 대한 명시적 권리가 포함되어 있지 않다. 그러나 재판소는 여러 협약 조항을 통해 식량 안보를 간접적으로 다루었다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 청사" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 청사<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **제3조 (비인도적 또는 굴욕적 처우 금지):** M.S.S. v. Belgium and Greece (사건번호 30696/09, 대재판부 판결 2011년 1월 21일)에서, 재판소는 그리스가 식량에 대한 접근을 포함한 적절한 생활 조건을 망명 신청자에게 제공하지 못함으로써 제3조를 위반했다고 판시했다. 신청인은 식량을 포함한 기본적 필요를 충족할 수단 없이 수개월간 극심한 빈곤 속에 생활했다. 재판소는 그리스 당국이 신청인의 기본적 필요를 충족시키지 못한 것이 굴욕적 처우에 해당한다고 판시했다.
 

@@ -4,7 +4,8 @@ name: "海上救助：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["海商法", "海事法", "国际贸易"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Costa_Concordia_parbuckling_11.jpg/1280px-Costa_Concordia_parbuckling_11.jpg"
+imageCredit: "Rvongher, <a href=\"https://commons.wikimedia.org/wiki/File:Costa_Concordia_parbuckling_11.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Law_of_salvage"
 lastUpdated: "2026-03-11"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-11"
 ### 韩国海事产业背景
 
 韩国是世界上最大的造船国之一和主要的海上贸易国家，使救助法具有重要的经济意义。韩国航运公司，包括HMM（前身为现代商船）和SM Line，运营着庞大的船队。2014年4月16日的世越号渡轮灾难造成304人死亡（大部分是高中生），虽然主要是海上安全和责任案件，但在2017年上海打捞局进行的后续船体打捞作业期间引发了复杂的救助和残骸清除问题。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Busan_Container_Terminal_2006.jpg/1280px-Busan_Container_Terminal_2006.jpg" alt="韩国最大港口釜山的集装箱码头" loading="lazy" />
+<figcaption>韩国最大港口釜山的集装箱码头<span class="credit">Niels Johannes, <a href="https://commons.wikimedia.org/wiki/File:Busan_Container_Terminal_2006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 救助报酬因素
 
@@ -109,6 +115,11 @@ lastUpdated: "2026-03-11"
 
 汉堡是德国最大的港口和欧洲最繁忙的港口之一，是海事仲裁和争议解决的主要中心。德国海事仲裁协会（Deutscher Verein für internationales Seerecht）和汉堡仲裁庭处理大量救助争议。许多德国救助案件也通过LOF合同下的伦敦仲裁解决。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Containerschiff_im_Hamburger_Hafen_mit_Kr%C3%A4nen.jpg/1280px-Containerschiff_im_Hamburger_Hafen_mit_Kr%C3%A4nen.jpg" alt="汉堡港的集装箱船" loading="lazy" />
+<figcaption>汉堡港的集装箱船<span class="credit">Uli Köhler, <a href="https://commons.wikimedia.org/wiki/File:Containerschiff_im_Hamburger_Hafen_mit_Kr%C3%A4nen.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 处罚
 
 | 违规行为 | 处罚 |
@@ -132,6 +143,11 @@ lastUpdated: "2026-03-11"
 ### 《内罗毕国际残骸清除公约》（2007年）
 
 《内罗毕公约》于2007年5月18日通过，2015年4月14日生效，弥补了救助法（侧重于财产救助）与残骸清除（侧重于消除航行和环境危害）之间的空白。该公约确立了国家定位、标记和清除构成危害的残骸的权力，并要求船舶所有人维持残骸清除保险。欧盟鼓励成员国批准该公约。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Costa_Concordia_parbuckling_01.jpg/1280px-Costa_Concordia_parbuckling_01.jpg" alt="2013年在吉利奥岛附近对搁浅的歌诗达协和号进行扶正作业,这是史上规模最大的沉船清除作业之一" loading="lazy" />
+<figcaption>2013年在吉利奥岛附近对搁浅的歌诗达协和号进行扶正作业,这是史上规模最大的沉船清除作业之一<span class="credit">Rvongher, <a href="https://commons.wikimedia.org/wiki/File:Costa_Concordia_parbuckling_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 欧盟环境责任
 

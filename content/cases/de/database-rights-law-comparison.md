@@ -4,7 +4,8 @@ name: "Datenbankrechte und -schutz: Rechtsvergleichende Analyse"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Informationstechnologierecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/National_Telephone_Directory_from_October_1896.jpg/1280px-National_Telephone_Directory_from_October_1896.jpg"
+imageCredit: "Robert-brook, <a href=\"https://commons.wikimedia.org/wiki/File:National_Telephone_Directory_from_October_1896.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Database_right"
 lastUpdated: "2026-03-16"
@@ -77,6 +78,11 @@ Die Vereinigten Staaten gewähren unter den verglichenen Rechtsordnungen den eng
 - **Misappropriation:** Die "Hot News"-Misappropriation-Doktrin aus International News Service v. Associated Press, 248 U.S. 215 (1918), überlebt die bundesrechtliche Preemption in engen Fällen, in denen der Kläger zeitkritische Informationen erzeugt, der Beklagte sich an der Investition des Klägers bereichert und das Trittbrettfahren den Anreiz zur Informationsproduktion bedroht (NBA v. Motorola, 105 F.3d 841 (2d Cir. 1997))
 - **Geschäftsgeheimnisrecht:** Der Defend Trade Secrets Act (DTSA, 18 U.S.C. Section 1836) schützt als Geschäftsgeheimnisse geführte Datenbanken durch angemessene Vertraulichkeitsmaßnahmen
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/LinkedIn_Headquarters_Sunnyvale.jpg/1280px-LinkedIn_Headquarters_Sunnyvale.jpg" alt="Die LinkedIn-Zentrale in Sunnyvale, Kalifornien; im Fall hiQ Labs v. LinkedIn entschied der Ninth Circuit, dass das Scraping öffentlicher Profile nicht gegen den CFAA verstößt" loading="lazy" />
+<figcaption>Die LinkedIn-Zentrale in Sunnyvale, Kalifornien; im Fall hiQ Labs v. LinkedIn entschied der Ninth Circuit, dass das Scraping öffentlicher Profile nicht gegen den CFAA verstößt<span class="credit">LPS.1, <a href="https://commons.wikimedia.org/wiki/File:LinkedIn_Headquarters_Sunnyvale.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### Gescheiterte Gesetzgebungsvorschläge
 
 Mehrere Gesetzesvorschläge im Kongress zur Schaffung eines Sui-generis-Datenbankschutzes sind gescheitert:
@@ -113,6 +119,11 @@ Deutschland gewährt umfassenden Datenbankschutz sowohl durch das Urheberrecht a
 
 **BGH, Scraping von Webseiten (I ZR 3/22, 2024):** In einer bedeutsamen Entscheidung zu Datenpraktiken im KI-Zeitalter prüfte der BGH das Zusammenspiel zwischen dem Datenbankrecht, der Schranke für Text und Data Mining nach § 44b UrhG und dem Sui-generis-Recht nach § 87b. Das Gericht entschied, dass die TDM-Schranke auf die Entnahme von Daten aus Datenbanken zu Zwecken des Text und Data Mining Anwendung findet, dass aber die systematische Weiterverwendung der entnommenen Daten für konkurrierende Datenbankprodukte den Anwendungsbereich der TDM-Schranke überschreitet.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Karlsruhe_BGH_2.jpg/1280px-Karlsruhe_BGH_2.jpg" alt="Der Bundesgerichtshof in Karlsruhe" loading="lazy" />
+<figcaption>Der Bundesgerichtshof in Karlsruhe<span class="credit">Photo: Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_BGH_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### Wettbewerbsrechtliche Ergänzung
 
 **Gesetz gegen den unlauteren Wettbewerb (UWG):** Über das Sui-generis-Datenbankrecht hinaus bietet das deutsche Lauterkeitsrecht zusätzlichen Schutz. § 4 Nr. 3 UWG verbietet die Nachahmung von Produkten (einschließlich Datenbanken), wenn die Nachahmung zu einer vermeidbaren Täuschung über die betriebliche Herkunft führt oder die Wertschätzung des nachgeahmten Produkts unzumutbar ausnutzt oder beeinträchtigt. Die Generalklausel des § 3 UWG gegen unlautere geschäftliche Handlungen kann ebenfalls gegen systematisches Trittbrettfahren bei der Datenbank eines anderen herangezogen werden.
@@ -138,6 +149,11 @@ Die am 11. März 1996 angenommene Richtlinie etablierte den dualen Schutzrahmen:
 **Ryanair Ltd v. PR Aviation BV (Rs. C-30/14, 2015):** Der EuGH entschied, dass die Datenbankrichtlinie nicht auf Datenbanken Anwendung findet, die weder durch das Urheberrecht noch durch das Sui-generis-Recht geschützt sind, sodass vertragliche Beschränkungen der Nutzung solcher ungeschützter Datenbanken nicht durch die Richtlinie ausgeschlossen sind und nach nationalem Vertragsrecht durchsetzbar sein können. Diese Entscheidung eröffnete einen Weg, Datenbanken, die außerhalb des Anwendungsbereichs der Richtlinie liegen, durch vertragliche Mechanismen zu schützen.
 
 **CV-Online Latvia SIA v. Melons SIA (Rs. C-762/19, 2022):** Der EuGH stellte klar, dass eine spezialisierte Metasuche einer Suchmaschine nach Stellenanzeigen in einer Online-Datenbank eine "Weiterverwendung" im Sinne der Richtlinie darstellen kann, selbst wenn die Suchmaschine die entnommenen Daten nicht speichert, sofern der Suchdienst ein Substitut für die Datenbank selbst bietet.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg" alt="Der Gerichtshof der Europäischen Union, der in British Horseracing Board v. William Hill (2004) die Reichweite des Datenbankherstellerrechts bestimmte" loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union, der in British Horseracing Board v. William Hill (2004) die Reichweite des Datenbankherstellerrechts bestimmte<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Data Act und Datenbankrechte
 

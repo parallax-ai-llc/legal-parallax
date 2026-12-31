@@ -4,7 +4,8 @@ name: "명예훼손: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["미디어법", "표현의 자유", "불법행위법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Heed_Their_Rising_Voices.jpg"
+imageCredit: "Committee to Defend Martin Luther King and the Struggle for Freedom in the South, <a href=\"https://commons.wikimedia.org/wiki/File:Heed_Their_Rising_Voices.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Defamation"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ lastUpdated: "2026-03-11"
 
 미국은 명예훼손 사건에서 표현에 대한 가장 광범위한 보호를 제공하며, 이는 주로 연방대법원이 해석한 수정헌법 제1조를 통해 이루어진다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="뉴욕타임스 대 설리번(1964) 사건에서 &quot;현실적 악의&quot; 기준을 채택한 미국 연방대법원" loading="lazy" />
+<figcaption>뉴욕타임스 대 설리번(1964) 사건에서 &quot;현실적 악의&quot; 기준을 채택한 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **New York Times Co. v. Sullivan, 376 U.S. 254 (1964):** 명예훼손법을 헌법화한 기초적 판결이다. 앨라배마주 몽고메리의 시 위원 L.B. Sullivan이 시민권 항의에 관한 사소한 사실적 부정확성을 포함한 광고에 대해 뉴욕타임스를 고소하였다. 연방대법원은 수정헌법 제1조가 명예훼손을 이유로 소송하는 공직자에게 "현실적 악의" -- 피고가 "허위임을 알면서 또는 허위 여부에 대해 무모한 무관심으로" 해당 진술을 게재한 것 -- 의 입증을 요구한다고 판시하였다.
 
 **Curtis Publishing Co. v. Butts 및 Associated Press v. Walker, 388 U.S. 130 (1967):** 현실적 악의 기준을 공직자가 아니지만 공적 논쟁에서 두드러진 위치를 차지한 "공인"에게도 확대 적용하였다.
@@ -109,6 +115,11 @@ lastUpdated: "2026-03-11"
 
 **뤼트 판결 (BVerfGE 7, 198 (1958)):** 기본권이 사법을 포함한 모든 법 영역에 "방사적 효력"(Ausstrahlungswirkung)을 갖는다는 것을 확립한 기초적 판결이다. 법원은 공적 토론과 관련된 사건에서 표현의 자유에 특별한 비중이 부여되어야 한다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="뤼트 결정(1958)을 내린 카를스루에의 연방헌법재판소" loading="lazy" />
+<figcaption>뤼트 결정(1958)을 내린 카를스루에의 연방헌법재판소.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Schmid-Spiegel 판결 (BVerfGE 12, 113 (1961)):** 의견 표명(Werturteile)이 사실 주장(Tatsachenbehauptungen)보다 더 큰 보호를 받으며, 공인의 공적 자격에 대한 비판은 더 넓은 보호를 받는다고 확립하였다.
 
 **Caroline von Hannover 판결 (연방헌법재판소, 다수):** 법원은 공인에 관한 사건, 특히 유럽인권재판소에도 상정된 모나코/하노버의 캐롤라인 공주 사건에서 언론의 자유와 인격권 간의 반복적인 형량을 수행하였다.
@@ -122,6 +133,11 @@ lastUpdated: "2026-03-11"
 ### 유럽인권재판소 판례법
 
 유럽인권재판소는 명예훼손 사건에서 제10조(표현의 자유)와 제8조(사생활 존중에 대한 권리)를 균형 잡는 광범위한 판례법을 발전시켜왔다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Lingens v. Austria (Application No. 9815/82, 1986년 7월 8일 판결):** 법원은 수상을 명예훼손한 기자에 대한 오스트리아의 유죄 판결이 제10조를 위반한다고 인정하며, 정치인은 사인보다 더 큰 정도의 비판을 수인해야 하고 정치적 논평에 대한 형사 제재는 엄격한 정당화를 요한다고 확립하였다.
 

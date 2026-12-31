@@ -4,7 +4,8 @@ name: "選挙不正：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "選挙法", "憲法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Election_MG_3455.JPG/1280px-Election_MG_3455.JPG"
+imageCredit: "Rama, <a href=\"https://commons.wikimedia.org/wiki/File:Election_MG_3455.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en\">CC BY-SA 2.0 fr</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Electoral_fraud"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ lastUpdated: "2026-03-11"
 
 中央選挙管理委員会は準司法的権限を有する独立した憲法機関として運営されている。そのスタッフは違反行為を中止させ、警告または是正命令を発し、検察当局に刑事告発することができる。中央選挙管理委員会は中央、広域市・道、および区レベルのすべてのレベルで選挙監視チームを維持し、リアルタイムの選挙監視システムを運用している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Republic_of_Korea_National_Election_Commission_1.jpg/1280px-Republic_of_Korea_National_Election_Commission_1.jpg" alt="果川の韓国中央選挙管理委員会庁舎。" loading="lazy" />
+<figcaption>果川の韓国中央選挙管理委員会庁舎。<span class="credit">최광모, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_National_Election_Commission_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### 法的枠組み
@@ -120,6 +126,11 @@ lastUpdated: "2026-03-11"
 
 ドイツは刑法典（Strafgesetzbuch, StGB）の専用の犯罪規定群を通じて選挙不正に対処しており、連邦選挙法（Bundeswahlgesetz, BWahlG）および欧州選挙法（Europawahlgesetz, EuWG）によって補完されている。関連する犯罪規定はStGB第107条から第108d条に規定されており、「憲法機関ならびに選挙および投票における犯罪」（Straftaten gegen Verfassungsorgane sowie bei Wahlen und Abstimmungen）の章に位置している。これらの規定は連邦、州（Land）、地方選挙、ならびに欧州議会選挙の公正性を保護している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="ドイツ連邦議会が置かれるベルリンの帝国議会議事堂。" loading="lazy" />
+<figcaption>ドイツ連邦議会が置かれるベルリンの帝国議会議事堂。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 主要な犯罪と罰則
 
 **選挙の妨害（StGB第107条）：** 暴力、暴力の脅威、または策略（List）により違法に選挙またはその結果の確定を妨害しもしくは阻止した者は、5年以下の自由刑または罰金に処せられる。未遂は可罰である。
@@ -167,6 +178,11 @@ lastUpdated: "2026-03-11"
 ### ECHRの画期的な判例
 
 **Mathieu-Mohin and Clerfayt v. Belgium事件（1987年）：** 裁判所は議定書第1号第3条の解釈に関する基礎的枠組みを確立し、同規定が投票権および立候補権を含む個人の権利を保障すること、制限は正当な目的に対して比例的でなければならないことを判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれるストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれるストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Hirst v. United Kingdom (No. 2) [GC]事件（2005年）：** 大法廷は英国における受刑者の一律投票禁止が議定書第1号第3条に違反すると判示した。裁判所は、犯罪の性質または重大性にかかわらず、すべての有罪判決を受けた受刑者に対する一般的、自動的かつ無差別な選挙権剥奪は条約と両立しないと判示した。本件は投票権の制限が比例的かつ個別化されたものでなければならないことを確立した。
 

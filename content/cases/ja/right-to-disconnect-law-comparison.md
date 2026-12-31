@@ -4,7 +4,8 @@ name: "つながらない権利：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["労働法", "デジタル権利", "ワークライフバランス"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/European_Parliament_hemicycle.jpg/1280px-European_Parliament_hemicycle.jpg"
+imageCredit: "European Parliament, <a href=\"https://commons.wikimedia.org/wiki/File:European_Parliament_hemicycle.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_disconnect"
 lastUpdated: "2026-03-11"
@@ -98,6 +99,11 @@ FLSAの免除枠組みは、つながらない権利の保護に重大な隙間�
 
 ドイツのTarifverträge（労働協約）およびBetriebsvereinbarungen（事業所協定）の制度は、勤務時間外通信に関する複数の先駆的な方針を生み出している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Igm-verwaltung-ffm001.jpg/1280px-Igm-verwaltung-ffm001.jpg" alt="フランクフルトのIGメタル本部。" loading="lazy" />
+<figcaption>フランクフルトのIGメタル本部。<span class="credit">dontworry, <a href="https://commons.wikimedia.org/wiki/File:Igm-verwaltung-ffm001.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 | 企業 | 年 | 措置 |
 |------|-----|------|
 | フォルクスワーゲン | 2011年 | 時間給従業員に対し午後6時15分から午前7時までBlackBerryサーバーを切断 |
@@ -124,6 +130,11 @@ FLSAの免除枠組みは、つながらない権利の保護に重大な隙間�
 - つながらない権利の行使に対する報復からの保護
 - 接続解除の取り決めに関する書面による情報を提供する雇用主の義務
 - 監視および執行のメカニズム
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="2021年につながらない権利に関する決議を採択したストラスブールの欧州議会。" loading="lazy" />
+<figcaption>2021年につながらない権利に関する決議を採択したストラスブールの欧州議会。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 欧州委員会は決議を承認したが、2026年初頭時点で正式な指令を提案しておらず、代わりにプラットフォーム労働者指令の拡大と労働時間指令の改正に注力している。
 

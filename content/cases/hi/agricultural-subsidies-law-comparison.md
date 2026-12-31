@@ -4,7 +4,8 @@ name: "कृषि सब्सिडी: एक अंतर-न्याय�
 date: "2026-03-11"
 nationality: "तुलनात्मक"
 occupation: ["Agricultural Law", "Trade Law", "Economic Policy"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Rice_Paddy_in_Ganghwa_Island_2.jpg/1280px-Rice_Paddy_in_Ganghwa_Island_2.jpg"
+imageCredit: "Nt, <a href=\"https://commons.wikimedia.org/wiki/File:Rice_Paddy_in_Ganghwa_Island_2.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Agricultural_subsidy"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ South Korea has been both a complainant and respondent in WTO agricultural dispu
 - **Agriculture Risk Coverage (ARC):** Revenue-based payments when county or individual revenue falls below a benchmark, providing shallow loss coverage above crop insurance deductibles
 
 **Federal Crop Insurance:** The Federal Crop Insurance Corporation (FCIC), managed by the USDA Risk Management Agency, administers a subsidized crop insurance program that covers over 300 million acres annually. The federal government subsidizes approximately 62% of crop insurance premiums, costing taxpayers approximately $10-12 billion annually.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Iowa_harvest_2009.jpg/1280px-Iowa_harvest_2009.jpg" alt="आयोवा में मक्का की कटाई; फ़ार्म बिल के तहत कमोडिटी कार्यक्रम और फ़सल बीमा अमेरिकी किसानों की सहायता करते हैं।" loading="lazy" />
+<figcaption>आयोवा में मक्का की कटाई; फ़ार्म बिल के तहत कमोडिटी कार्यक्रम और फ़सल बीमा अमेरिकी किसानों की सहायता करते हैं।<span class="credit">Bill Whittaker, <a href="https://commons.wikimedia.org/wiki/File:Iowa_harvest_2009.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Conservation Programs:**
 - **Conservation Reserve Program (CRP):** Pays farmers annual rental payments to retire environmentally sensitive cropland for 10-15 years
@@ -144,7 +150,17 @@ The WTO Agreement on Agriculture classifies domestic support into three categori
 - Cotton subsidies (the "Cotton Four" African nations' demand)
 - Special products for developing countries (food security exemptions)
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="ब्रसेल्स में बर्लेमॉन्ट भवन, यूरोपीय आयोग का मुख्यालय।" loading="lazy" />
+<figcaption>ब्रसेल्स में बर्लेमॉन्ट भवन, यूरोपीय आयोग का मुख्यालय।<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 Negotiations have been effectively stalled since the 2008 ministerial collapse, though incremental progress has been achieved at subsequent ministerials (Bali 2013: agreement on public stockholding for food security; Nairobi 2015: elimination of export subsidies).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Cwr_lake_facade2.jpg" alt="जिनेवा में सेंटर विलियम रैपार्ड, विश्व व्यापार संगठन का मुख्यालय।" loading="lazy" />
+<figcaption>जिनेवा में सेंटर विलियम रैपार्ड, विश्व व्यापार संगठन का मुख्यालय।<span class="credit">E. Murray, <a href="https://commons.wikimedia.org/wiki/File:Cwr_lake_facade2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### EU External Agricultural Trade
 

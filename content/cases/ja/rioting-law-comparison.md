@@ -4,7 +4,8 @@ name: "暴動：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "公共秩序", "集会の自由"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/The_Riot_Act_text.jpg/1280px-The_Riot_Act_text.jpg"
+imageCredit: "Jenson, <a href=\"https://commons.wikimedia.org/wiki/File:The_Riot_Act_text.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Riot"
 lastUpdated: "2026-03-11"
@@ -66,6 +67,11 @@ lastUpdated: "2026-03-11"
 - **憲法裁判所決定2008Hun-Ka25（2009年）：** 包括的な夜間集会禁止を違憲とし、憲法第21条に基づく集会の自由が終日適用されることを補強した。
 - **白南基放水砲事件（2018年）：** デモ取締り中の過度の武力使用に対する警察の説明責任を確立し、デモ中の違法な警察行為が刑事犯罪を構成し得ることを確認した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Mass_protest_in_Cheonggye_Plaza_02.jpg/1280px-Mass_protest_in_Cheonggye_Plaza_02.jpg" alt="ソウル清渓広場のろうそく集会。" loading="lazy" />
+<figcaption>ソウル清渓広場のろうそく集会。<span class="credit">Teddy Cross, <a href="https://commons.wikimedia.org/wiki/File:Mass_protest_in_Cheonggye_Plaza_02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### 法的枠組み
@@ -103,6 +109,11 @@ lastUpdated: "2026-03-11"
 - **2021年1月6日連邦議会襲撃：** 大部分の被告人は反暴動法以外の法律（18 U.S.C. Section 1512の妨害、18 U.S.C. Section 231の民事擾乱、40 U.S.C. Section 5104の制限建物など）に基づいて起訴されたが、この事件は米国史上最大の連邦公共秩序訴追事件を生み出し、1,200人以上の被告人が起訴された。平均刑期は約48日の拘禁であり、連邦量刑ガイドラインを約40%下回った。
 - **ジョージ・フロイド抗議訴追（2020年）：** 連邦当局は2020年夏の抗議行動に関連して300人以上を起訴し、少なくとも10人の被告人が5年以上の懲役刑を受けた。主にデモ中の放火や財産破壊に対するものであった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/2021_storming_of_the_United_States_Capitol_DSC09254-2_%2850820534063%29_%28retouched%29.jpg/1280px-2021_storming_of_the_United_States_Capitol_DSC09254-2_%2850820534063%29_%28retouched%29.jpg" alt="2021年1月6日、米国連邦議会議事堂に集まった群衆。" loading="lazy" />
+<figcaption>2021年1月6日、米国連邦議会議事堂に集まった群衆。<span class="credit">Tyler Merbler from USA, <a href="https://commons.wikimedia.org/wiki/File:2021_storming_of_the_United_States_Capitol_DSC09254-2_(50820534063)_(retouched).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -138,6 +149,11 @@ lastUpdated: "2026-03-11"
 - **ブロックドルフ決定（BVerfGE 69, 315, 1985年）：** 連邦憲法裁判所はデモの権利が民主社会の基本的な柱であることを確立し、国に「集会への親和性」（Versammlungsfreundlichkeit）の義務を課し、当局が禁止や解散に訴える前に協力と事態の鎮静化を行うことを要求した。
 - **G20ハンブルク・サミット訴追（2017年-2024年）：** 2017年7月のG20サミット中のハンブルクにおける暴力的な衝突は約3,580件の刑事捜査を生んだ。注目すべき有罪判決としては、2年半の懲役を言い渡されたオランダ人男性、放火の扇動、傷害および警察官への暴行で3年の懲役を言い渡されたフランス人市民が含まれる。一部の手続は後に取り下げられ、訴追期間の長期化は比例性と迅速な裁判を受ける権利に関する批判を招いた。
 - **ECHRバイザー事件（2025年）：** 欧州人権裁判所は、デモでプラスチック製バイザーを着用した抗議者を有罪としたことがドイツによる条約第11条の違反であると判示し、その措置がいかなる正当な公共秩序上の目的に対しても不均衡であると認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="ブロックドルフ決定（1985年）で集会の自由を確立した連邦憲法裁判所。" loading="lazy" />
+<figcaption>ブロックドルフ決定（1985年）で集会の自由を確立した連邦憲法裁判所。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## ECHR及びEUの枠組み
 
@@ -175,6 +191,11 @@ lastUpdated: "2026-03-11"
 - **Giuliani and Gaggio v. Italy（2011年）：** 2001年のジェノバG8サミット中のカルロ・ジュリアーニの死亡に起因し、大法廷は極限的暴力の文脈を考慮して射殺自体に関する第2条（生命の権利）の違反を認定しなかったが、その後の調査の適切性を精査した。
 - **Yaroslav Belousov v. Russia（2016年）：** 裁判所は、ロシアが2012年のモスクワ・ボロトナヤ広場デモ中に逮捕された抗議者の権利を侵害したと認定し、刑事訴追および審理前拘禁が不均衡であり集会の自由への干渉を構成すると判示した。
 - **ECHRバイザー事件対ドイツ（2025年）：** デモでプラスチック製バイザーを着用したことのみを理由に抗議者を有罪としたことが第11条に違反すると認定し、受動的な防護具に適用されるドイツのVermummungsverbotに限界を設定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

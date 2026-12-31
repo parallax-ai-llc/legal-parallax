@@ -4,7 +4,8 @@ name: "기업지배구조: 국제 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["기업법", "증권규제", "이사회 관리"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Broad_Street_facade%2C_20231002_1720_1842.jpg/1280px-New_York_Stock_Exchange_Broad_Street_facade%2C_20231002_1720_1842.jpg"
+imageCredit: "Jakub Hałun, <a href=\"https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Broad_Street_facade,_20231002_1720_1842.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporate_governance"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 
 순환출자, 가족 지배, 복잡한 계열사 간 거래를 특징으로 하는 재벌 체계는 지배구조 개혁의 주요 대상이었다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="부산의 한국거래소 본사" loading="lazy" />
+<figcaption>재벌 지배구조 개혁은 무엇보다 부산에 본사를 둔 한국거래소에 상장된 대규모 가족 지배 기업집단을 대상으로 한다.<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **순환출자 금지:** 독점규제 및 공정거래에 관한 법률이 2014년 개정되어 대규모 기업집단(공시대상 기업집단) 계열사 간의 신규 순환출자가 금지되었다.
 
 **강화된 공시:** 재벌 계열사는 계열사 간 거래, 소유구조, 지배가족의 사업활동에 관한 상세한 공시를 공정거래위원회에 제출하여야 한다.
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-11"
 ### Delaware 회사법
 
 Fortune 500 기업의 약 68%와 전체 상장회사의 50% 이상이 Delaware에 설립되어 있다. Delaware General Corporation Law (DGCL)와 Delaware Court of Chancery의 판례법이 지배적인 지배구조 체계를 제공한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Leonard_L._Williams_Justice_Center.jpg/1280px-Leonard_L._Williams_Justice_Center.jpg" alt="델라웨어주 윌밍턴의 Leonard L. Williams 사법센터" loading="lazy" />
+<figcaption>미국 회사법을 주도하는 신인의무 판례를 형성해 온 Delaware 형평법원은 윌밍턴의 Leonard L. Williams 사법센터에 있다.<span class="credit">Farragutful, <a href="https://commons.wikimedia.org/wiki/File:Leonard_L._Williams_Justice_Center.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **경영판단의 원칙:** Court of Chancery는 이사의 사업적 결정이 충분한 정보에 기초하여, 선의로, 그 행위가 회사의 최선의 이익에 부합한다는 정직한 믿음 하에 이루어졌다는 추정을 적용한다 (Aronson v. Lewis, 473 A.2d 805 (Del. 1984)). 이 추정은 원고가 이사가 이해충돌, 악의, 또는 불충분한 정보에 기초하여 행동했음을 입증한 경우에만 번복된다.
 
@@ -96,6 +107,11 @@ Aktiengesetz (AktG)는 주식회사(Aktiengesellschaften, AG)에 두 개의 별�
 
 1976년 공동결정법(Mitbestimmungsgesetz, MitbestG)은 종업원 2,000명 이상인 기업에 대하여 Aufsichtsrat에서 동수 대표(대등 공동결정)를 요구한다: 구성원의 절반은 주주가 선출하고 절반은 근로자가 선출한다. 주주 대표가 선출한 Aufsichtsrat 의장은 가부동수 시 결정투표권을 갖는다. 종업원 500~2,000명인 기업은 1/3 참여법(Drittelbeteiligungsgesetz, DrittelbG)에 따른 1/3 공동결정의 적용을 받는다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Wolfsburg%2C_Volkswagenwerk_--_2009_--_0822.jpg/1280px-Wolfsburg%2C_Volkswagenwerk_--_2009_--_0822.jpg" alt="독일 볼프스부르크의 폭스바겐 공장 발전소" loading="lazy" />
+<figcaption>볼프스부르크의 폭스바겐과 같은 대규모 사용자는 1976년 공동결정법(MitbestG)에 따라 근로자가 감독이사회(Aufsichtsrat)의 절반을 선출하는 동수 공동결정의 적용을 받는다.<span class="credit">Dietmar Rabich, <a href="https://commons.wikimedia.org/wiki/File:Wolfsburg,_Volkswagenwerk_--_2009_--_0822.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 독일 기업지배구조 코드 (DCGK)
 
 가장 최근 2022년에 개정된 DCGK는 AktG Section 161에 따라 "준수 또는 설명" 방식으로 운영된다. 상장회사는 어떤 권고를 따르고 있는지, 그리고 이탈한 경우 그 이유를 매년 선언하여야 한다. 주요 권고사항에는 Vorstand 의장과 Aufsichtsrat 의장의 분리, 감사위원회 구성 및 전문성, 다양성 목표, 임원 보수 투명성이 포함된다.
@@ -123,6 +139,11 @@ Aktiengesetz (AktG)는 주식회사(Aktiengesellschaften, AG)에 두 개의 별�
 ### 기업지속가능성실사지침 (CSDDD)
 
 2024년 6월 13일 채택된 지침 2024/1760 (CSDDD)은 대규모 EU 및 비EU 기업에 대해 자사 운영 및 가치사슬 내 인권 및 환경에 대한 부정적 영향을 식별, 예방, 완화, 설명할 것을 요구한다. 기업은 파리협정에 부합하는 기후 전환 계획을 채택하여야 한다. 이 지침은 기업이 실사 의무를 이행하지 않아 손해가 발생한 경우에 대한 민사책임을 규정한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩" loading="lazy" />
+<figcaption>브뤼셀의 유럽연합 집행위원회가 제안한 CSDDD는 2024년 6월 13일 지침 2024/1760으로 채택되었다.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### EU 분류체계 규정
 

@@ -4,7 +4,8 @@ name: "एजेंसी कानून: एक अंतर-न्याय�
 date: "2026-03-11"
 nationality: "तुलनात्मक"
 occupation: ["Contract Law", "Commercial Law", "Civil Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg/1280px-Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg"
+imageCredit: "Kucharek, <a href=\"https://commons.wikimedia.org/wiki/File:Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Law_of_agency"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Agency law governs the legal relationship in which one person (the agent) acts o
 ### कानूनी ढांचा
 
 South Korea's agency law is codified in both the Civil Code and the Commercial Code, following the civil law tradition of distinguishing between general civil agency and specific forms of commercial agency.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="सियोल के सोचो-गु में स्थित कोरिया का सर्वोच्च न्यायालय।" loading="lazy" />
+<figcaption>सियोल के सोचो-गु में स्थित कोरिया का सर्वोच्च न्यायालय।<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Civil Code (민법) -- Agency/Representation (대리):** Articles 114-136 establish the general framework for agency relationships. Article 114 provides that a juridical act performed by an agent within the scope of authority in the name of the principal takes effect directly for and against the principal. Article 115 states that the validity of the agent's act is not affected by the agent's limited capacity, reflecting the principle that it is the principal's legal sphere that is affected. Article 116 addresses the question of the agent's knowledge or willful conduct, providing that the principal is affected by the agent's knowledge or negligence in performing the authorized act.
 
@@ -128,6 +134,11 @@ Section 181 BGB prohibits self-dealing by agents: an agent may not, unless other
 ### Commercial Agents Directive 86/653/EEC
 
 Council Directive 86/653/EEC of December 18, 1986, on the coordination of the laws of the member states relating to self-employed commercial agents, is the principal EU instrument on agency law. The Directive harmonizes the rights and obligations of commercial agents and their principals across the EU.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="लक्ज़मबर्ग में यूरोपीय संघ का न्यायालय।" loading="lazy" />
+<figcaption>लक्ज़मबर्ग में यूरोपीय संघ का न्यायालय।<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Scope (Article 1):** The Directive applies to self-employed intermediaries who have continuing authority to negotiate or conclude the sale or purchase of goods on behalf of their principals. It does not apply to agents whose activities are unpaid, commercial agents operating on commodity exchanges or in commodity markets, or Crown agents.
 

@@ -4,7 +4,8 @@ name: "森林破壊と森林保護：グローバル・サウスの法的比較"
 date: "2026-03-17"
 nationality: "グローバル・サウス"
 occupation: ["法的分析", "比較法", "環境法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/SOBREVVO_EM_RONDONIA_DIA_07-08-2020_%28FOTO_BRUNO_KELLY%29_%2862%29_%2850224604772%29.jpg/1280px-SOBREVVO_EM_RONDONIA_DIA_07-08-2020_%28FOTO_BRUNO_KELLY%29_%2862%29_%2850224604772%29.jpg"
+imageCredit: "Amazônia Real from Manaus AM, Brasil, <a href=\"https://commons.wikimedia.org/wiki/File:SOBREVVO_EM_RONDONIA_DIA_07-08-2020_(FOTO_BRUNO_KELLY)_(62)_(50224604772).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deforestation"
 lastUpdated: "2026-03-17"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-17"
 - **雲南省熱帯雨林不法侵害事件（2021年）：** シーサンパンナ中級人民法院は、違法なゴム農園経営者に懲役刑を科し、ゴム栽培に転換された130ヘクタールの熱帯雨林の生態復元を命じた。復元費用は470万人民元であった。
 - **国家公園制度（国家公园体制）：** 2021年に5つの試行国家公園（三江源、ジャイアントパンダ、アムールトラ・ヒョウ、海南熱帯雨林、武夷山）の指定により正式に設立され、23万km²を最高レベルの保護下に置いた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/20251225_Tropical_rainforest_in_the_Xishuangbanna_Tropical_Botanical_Garden%2C_Chinese_Academy_of_Sciences.jpg/1280px-20251225_Tropical_rainforest_in_the_Xishuangbanna_Tropical_Botanical_Garden%2C_Chinese_Academy_of_Sciences.jpg" alt="雲南省シーサンパンナの熱帯雨林" loading="lazy" />
+<figcaption>雲南省シーサンパンナの熱帯雨林<span class="credit">Yumeto, <a href="https://commons.wikimedia.org/wiki/File:20251225_Tropical_rainforest_in_the_Xishuangbanna_Tropical_Botanical_Garden,_Chinese_Academy_of_Sciences.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## インド（भारत）
 
 ### 法的枠組み
@@ -71,6 +77,11 @@ FRAは、森林保全は歴史的に森林を保護してきたコミュニテ�
 - **Orissa Mining Corporation v. Ministry of Environment & Forest（ニヤムギリ、2013年）6 SCC 476：** 最高裁判所は、ドンギリア・コンド部族コミュニティのグラム・サバーがFRAおよびPESAに基づきニヤムギリ丘陵（ドンギリア・コンドの聖地）での採掘を許可するか否かを決定する権利を有すると判示し、Vedanta Resourcesのボーキサイト採掘プロジェクトを事実上拒否した。
 - **Wildlife First & Ors. v. Ministry of Environment & Forests & Ors.（2019年）：** 最高裁判所は当初、FRAの申請が却否された数百万人の森林居住者の立退きを命じ全国的パニックを引き起こしたが、申請却否におけるデュー・プロセスの確認を待って命令を停止した。
 - **Godavarman v. Union of India（森林保全法改正への異議、2023年）：** みなし森林の保護を弱体化させるとして2023年改正に異議を申し立てる申立てが提出された。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Supreme_Court_of_India.jpg/1280px-Supreme_Court_of_India.jpg" alt="ゴダヴァルマン事件（1996年）以降、森林保護を直接監督してきたインド最高裁判所" loading="lazy" />
+<figcaption>ゴダヴァルマン事件（1996年）以降、森林保護を直接監督してきたインド最高裁判所<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## アフリカ（ナイジェリアおよび南アフリカ）
 
@@ -133,6 +144,11 @@ FRAは、森林保全は歴史的に森林を保護してきたコミュニテ�
 - **コロンビア憲法裁判所T-622/2016（アトラト川）：** 主に水に関する事件であるが、アトラト川を権利の主体として認定したこの判決は河岸林に影響を持ち、裁判所は川の権利の不可欠な一部として流域の森林の保護を命じた。
 - **大豆モラトリアム（Moratória da Soja、2006年～現在）：** 主要な大豆取引業者が2006年7月以降にアマゾンで森林破壊された土地で生産された大豆を購入しないことを約束した自主的サプライチェーン協定。法律ではないが、大豆主導の森林破壊の削減に貢献したとされ、EU森林破壊規則（EUDR, 2023/1115）に影響を与えた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c6/Fazenda_Colorada.jpg" alt="ブラジル・アマゾンで牧場の脇に切り開かれた熱帯雨林" loading="lazy" />
+<figcaption>ブラジル・アマゾンで牧場の脇に切り開かれた熱帯雨林<span class="credit">Sanna Saunaluoma, <a href="https://commons.wikimedia.org/wiki/File:Fazenda_Colorada.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 東南アジア（インドネシアおよびフィリピン）
 
 ### 法的枠組み
@@ -160,6 +176,11 @@ FRAは、森林保全は歴史的に森林を保護してきたコミュニテ�
 - **WALHI v. PT Surya Panen Subur (2022)：** WALHIは北スマトラにおけるモラトリアムに違反する泥炭地転用についてパーム油企業の環境許可に対する異議申立てに成功した。
 - **Oposa v. Factoran (G.R. No. 101083, 1993, フィリピン)：** この画期的な最高裁判所判決は世代間責任の原則を確立し、子どもが森林を保護するために将来世代のために訴訟を提起する適格を有すると判示した。ダビデ裁判官は「均衡のとれた健全な生態系への権利」は自力執行的であり実施立法を必要としないと記した。
 - **Province of Rizal v. Executive Secretary (G.R. No. 129546, 2000, フィリピン)：** 最高裁判所は森林保全地域を鉱物地に転換する大統領宣言を無効とし、採掘利益に対する森林保全の優位を確認した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Oil_palm_plantation_in_Indonesia.jpg/1280px-Oil_palm_plantation_in_Indonesia.jpg" alt="インドネシアのアブラヤシ農園" loading="lazy" />
+<figcaption>インドネシアのアブラヤシ農園<span class="credit">Rasyid Ridha, <a href="https://commons.wikimedia.org/wiki/File:Oil_palm_plantation_in_Indonesia.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

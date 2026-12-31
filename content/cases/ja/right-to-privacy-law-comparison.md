@@ -4,7 +4,8 @@ name: "プライバシー権：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["憲法", "データ保護", "人権"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/DigiGes_PRISM_Yes_we_scan_-_Demo_am_Checkpoint_Charlie_June_2013.jpg/1280px-DigiGes_PRISM_Yes_we_scan_-_Demo_am_Checkpoint_Charlie_June_2013.jpg"
+imageCredit: "Digitale Gesellschaft, <a href=\"https://commons.wikimedia.org/wiki/File:DigiGes_PRISM_Yes_we_scan_-_Demo_am_Checkpoint_Charlie_June_2013.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_privacy"
 lastUpdated: "2026-03-11"
@@ -36,6 +37,11 @@ lastUpdated: "2026-03-11"
 ### 個人情報保護法（개인정보 보호법、PIPA）
 
 2011年3月に制定されたPIPAは、世界的に見ても最も包括的なデータ保護法のひとつである。主要な規定は以下の通りである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Government_Complex_Seoul_Main_Building.jpg/1280px-Government_Complex_Seoul_Main_Building.jpg" alt="個人情報保護委員会が入る政府ソウル庁舎。" loading="lazy" />
+<figcaption>個人情報保護委員会が入る政府ソウル庁舎。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Government_Complex_Seoul_Main_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **適用範囲：** PIPAはすべての個人情報処理者（개인정보처리자）に適用され、公的部門および民間部門の双方を包含する。個人情報は、特定されたまたは特定可能な生存する個人に関する情報として広く定義される。
 
@@ -78,6 +84,11 @@ lastUpdated: "2026-03-11"
 
 外国情報監視法（FISA、1978年）は、外国情報監視裁判所（FISC）を含む情報監視の枠組みを確立する。2008年に制定され2024年に再授権されたFISA第702条は、電子通信サービスプロバイダーへの強制協力を通じて、国外に所在する非米国人から外国情報を収集することを許可している。2013年のスノーデンによる暴露はNSAの監視プログラムの範囲を明らかにし、2015年のUSA FREEDOM法の制定につながり、同法は第215条に基づく電話メタデータの一括収集を終了させた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Edward_Snowden_2013-10-9_%281%29_%28cropped%29.jpg" alt="2013年にNSAの大量監視を暴露したエドワード・スノーデン。" loading="lazy" />
+<figcaption>2013年にNSAの大量監視を暴露したエドワード・スノーデン。<span class="credit">WikiLeaks, <a href="https://commons.wikimedia.org/wiki/File:Edward_Snowden_2013-10-9_(1)_(cropped).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -93,6 +104,11 @@ lastUpdated: "2026-03-11"
 ### 監視に関する判例
 
 連邦憲法裁判所は政府監視を制約する画期的な判決を下してきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="カールスルーエの連邦憲法裁判所。" loading="lazy" />
+<figcaption>カールスルーエの連邦憲法裁判所。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **オンライン捜索判決（BVerfGE 120, 274 (2008)）：** 裁判所は情報技術システムの機密性および完全性に関する新たな基本権（Grundrecht auf Gewährleistung der Vertraulichkeit und Integrität informationstechnischer Systeme）を承認し、政府によるコンピュータおよびデジタル機器へのアクセスに厳格な比例性を要求した。
 
@@ -126,6 +142,11 @@ ECHR第8条は私生活および家族生活、住居、ならびに通信の尊
 ### Schrems判決（CJEU）
 
 **Schrems I (C-362/14, 2015)：** CJEUはEU・米国間セーフハーバー枠組みを無効とし、欧州委員会が米国が個人データに対して十分な保護水準を提供しているかどうかを適切に評価していなかったと判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Max_Schrems_2016_b.jpg/1280px-Max_Schrems_2016_b.jpg" alt="シュレムスI・II判決をもたらしたマックス・シュレムス。" loading="lazy" />
+<figcaption>シュレムスI・II判決をもたらしたマックス・シュレムス。<span class="credit">Manfred Werner - Tsui, <a href="https://commons.wikimedia.org/wiki/File:Max_Schrems_2016_b.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Schrems II (C-311/18, 2020)：** CJEUはEU・米国間プライバシーシールドを無効とし、標準契約条項に対する強化された要件を課し、米国の監視法、特にFISA第702条およびExecutive Order 12333がEU市民に対して十分な保護を提供していないと判示した。
 

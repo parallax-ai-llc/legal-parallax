@@ -4,7 +4,8 @@ name: "盗窃与窃盗法：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "财产法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Microcosm_of_London_Plate_058_-_Old_Bailey_%28colour%29.jpg/1280px-Microcosm_of_London_Plate_058_-_Old_Bailey_%28colour%29.jpg"
+imageCredit: "Thomas Rowlandson and Augustus Charles Pugin, <a href=\"https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_058_-_Old_Bailey_(colour).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theft"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-16"
 **《埃什努纳法律》（约公元前1930年）：**第12条规定，夜间在房屋内盗窃处以六十舍客勒白银罚款；第13条规定，白天进入房屋盗窃处以死刑——与后来欧洲法对夜间盗窃处罚更重的做法恰好相反。
 
 **《赫梯法律》（约公元前1650-1500年）：**赫梯人的做法明显比巴比伦人温和。第57-70条以赔偿金处罚盗窃：偷一匹马须赔偿十五匹马；偷一头耕牛，十五头牛；偷一只羊，十五只羊。倍数各异但通常远低于汉谟拉比的三十倍。第95条规定，如果奴隶从房屋偷窃，奴隶应进行赔偿；如果无力赔偿，则割去其鼻和耳。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="开篇不久即规定惩罚盗窃神庙与王宫财产的《汉谟拉比法典》石碑。" loading="lazy" />
+<figcaption>开篇不久即规定惩罚盗窃神庙与王宫财产的《汉谟拉比法典》石碑。<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 埃及盗窃法
 
@@ -155,6 +161,11 @@ lastUpdated: "2026-03-16"
 **盎格鲁-撒克逊英格兰：**征服前的英格兰法发展出了越来越严厉的盗窃惩罚：
 - 因纳法（约694年）允许对当场被捉的盗贼处死或以其人命金赎回。因纳法区分了低于和高于一头牛价值的盗窃。
 - 埃塞尔斯坦法（约924-939年）禁止给予盗贼庇护，并规定如果当场被捉且赃物价值超过八便士，盗贼不得被赦免，但有一个重要限定——"前提是他年满十二岁"——这是关于儿童刑事责任能力的最早条款之一。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Lex_Salica_Wandalgarius_03.jpg/1280px-Lex_Salica_Wandalgarius_03.jpg" alt="规定盗窃赔偿额的《萨利克法》一页（旺达尔加里乌斯抄本，793年）。" loading="lazy" />
+<figcaption>规定盗窃赔偿额的《萨利克法》一页（旺达尔加里乌斯抄本，793年）。<span class="credit">Abbey library of St. Gallen, <a href="https://commons.wikimedia.org/wiki/File:Lex_Salica_Wandalgarius_03.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 向死刑的转变
 

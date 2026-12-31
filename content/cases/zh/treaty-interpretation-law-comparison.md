@@ -4,7 +4,8 @@ name: "条约解释：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "国际法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Neue_Burg,_Hofburg,_Viena,_Austria,_2020-01-31,_DD_25.jpg/1280px-Neue_Burg,_Hofburg,_Viena,_Austria,_2020-01-31,_DD_25.jpg"
+imageCredit: "Diego Delso, <a href=\"https://commons.wikimedia.org/wiki/File:Neue_Burg,_Hofburg,_Viena,_Austria,_2020-01-31,_DD_25.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vienna_Convention_on_the_Law_of_Treaties"
 lastUpdated: "2026-03-16"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-16"
 
 宪法法院（헌법재판소）已在多起标志性案件中处理条约解释。在涉及1965年《韩日请求权协定》的判决（헌재 2011. 8. 30. 2006헌마788）中，法院认为政府未能寻求外交补救以解决关于前慰安妇和强迫劳动者赔偿的争议构成违宪不作为。法院对协定第三条进行了详细解释，该条规定通过外交渠道解决争议，若不能解决则进行仲裁。法院认定，协定的范围在韩日之间存在争议，政府有宪法义务采取外交行动。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_(2015).jpg/1280px-Constitutional_Court_of_Korea_(2015).jpg" alt="首尔的韩国宪法法院" loading="lazy" />
+<figcaption>首尔的韩国宪法法院<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 大法院（대법원）也处理了条约等级。在大法院判决2013Da208388（2018），涉及韩国强迫劳动受害者对日本企业的个人赔偿请求中，法院认为1965年《请求权协定》并未消除个人索赔权利，且基于非法殖民统治和强迫征用的请求不属于该协定范围。这一解释与日本立场显著不同，凸显了双边条约解释的争议性。
 
 ### 条约与国内法的关系
@@ -68,6 +74,11 @@ lastUpdated: "2026-03-16"
 ### VCLT与解释方法
 
 虽然美国未批准VCLT，但最高法院承认其解释条款反映了习惯国际法。在Sanchez-Llamas v. Oregon, 548 U.S. 331 (2006)中，法院适用了VCLT第31条原则，同时强调美国法院保留解释条约的最终权力。《美国对外关系法第四次重述》（2018）第306条确认法院"使条约文本生效，按其通常含义、上下文和目的与宗旨善意解释。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>华盛顿特区的美国最高法院大楼<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 实践中，美国法院采用以参议院批准历史（类似于travaux préparatoires）、行政部门解释（根据Sumitomo Shoji America, Inc. v. Avagliano, 457 U.S. 176 (1982)获得"重大权重"）和Charming Betsy原则（Murray v. The Schooner Charming Betsy, 6 U.S. (2 Cranch) 64 (1804)）为参照的文本方法，该原则要求法院在可能时解释联邦法律以避免违反国际法。
 
@@ -104,6 +115,11 @@ lastUpdated: "2026-03-16"
 
 联邦宪法法院认为，条约通过第59条第2款转化后占据联邦法律位阶，因此可被后续立法推翻（lex posterior）。然而，国际法友好原则意味着法院必须尽可能按符合国际义务的方式解释国内法。在Alteigentümer判决（BVerfG, 2 BvR 955/00, 2004）中，法院认为《基本法》并不要求国际条约法始终优先于国内法律，但应推定立法机构无意在没有明确指示的情况下偏离条约义务。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="卡尔斯鲁厄的德国联邦宪法法院" loading="lazy" />
+<figcaption>卡尔斯鲁厄的德国联邦宪法法院<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 欧盟条约解释与德国法
 
 作为欧盟成员国，德国受欧盟法院对欧盟条约的解释约束。联邦宪法法院已承认欧盟法律的优先性，但有某些宪法限制，如Solange判决（Solange I, BVerfGE 37, 271 (1974); Solange II, BVerfGE 73, 339 (1986)）、马斯特里赫特判决（BVerfGE 89, 155 (1993)）、里斯本判决（BVerfGE 123, 267 (2009)）和PSPP判决（BVerfG, 2 BvR 859/15, 2020年5月5日）所述，在最后一项判决中，法院首次宣布欧盟法院的判决越权。
@@ -123,11 +139,21 @@ lastUpdated: "2026-03-16"
 
 欧洲人权法院已发展出独特的目的论方法解释条约，将《欧洲人权公约》视为"活的工具，必须根据当今条件加以解释"（Tyrer v. United Kingdom, 申请号5856/72, 1978年4月25日判决）。这种动态解释方法允许公约权利的演变超越原起草者所设想的范围。在Golder v. United Kingdom（申请号4451/70, 1975）中，法院确认其依赖VCLT第31-33条，同时强调公约"作为集体执行人权的条约的特殊性质。"
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>将《公约》视为“活的文书”加以解释的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 自主概念原则意味着公约中使用的术语（如第6条中的"民事权利和义务"）具有不由任何单一国家法律体系决定的独立的欧洲含义（Engel v. Netherlands, 1976）。在Handyside v. United Kingdom（申请号5493/72, 1976）中发展的评判余地原则允许各国在执行公约义务时有一定程度的裁量，根据权利的性质和欧洲共识的存在与否而变化。
 
 ### 欧盟条约解释
 
 欧盟法院主要采用目的论方法解释欧盟基础条约，强调条约条款的有效效果（effet utile）。在Van Gend en Loos（案号26/62, 1963）中，法院确立了《欧共体条约》创建了"国际法的新法律秩序"，国家为其利益限制了主权权利，且条约条款可为个人创设直接权利。Costa v. ENEL（案号6/64, 1964）确立了欧盟法律优先于相冲突的国家法律，包括后续国家立法。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="卢森堡的欧盟法院" loading="lazy" />
+<figcaption>卢森堡的欧盟法院<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 混合协议与条约解释
 

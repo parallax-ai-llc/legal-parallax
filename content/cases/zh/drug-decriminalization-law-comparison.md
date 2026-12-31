@@ -4,7 +4,8 @@ name: "毒品非刑事化：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "公共卫生法", "毒品政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/EMCDDA_building_in_Lisbon_%281%29.JPG/1280px-EMCDDA_building_in_Lisbon_%281%29.JPG"
+imageCredit: "Carcharoth (Commons), <a href=\"https://commons.wikimedia.org/wiki/File:EMCDDA_building_in_Lisbon_(1).JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Decriminalization"
 lastUpdated: "2026-03-11"
@@ -72,6 +73,11 @@ lastUpdated: "2026-03-11"
 
 减害的法律环境已显著扩展。截至2025年，42个州颁布了纳洛酮获取法，消除了阿片类药物过量逆转药物分发和使用的障碍。注射器服务项目（针头交换）在43个州运营。安全消费场所（SCS）在法律上仍有争议：纽约市于2021年11月开设了美国首个获批准的SCS（OnPoint NYC），依据的是检察不执法协议而非明确的法律授权。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ec/Naloxone_kit.jpg" alt="用于逆转阿片类药物过量的纳洛酮急救包" loading="lazy" />
+<figcaption>用于逆转阿片类药物过量的纳洛酮急救包<span class="credit">MohammedLombardia, <a href="https://commons.wikimedia.org/wiki/File:Naloxone_kit.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -102,6 +108,11 @@ lastUpdated: "2026-03-11"
 
 德国在法兰克福、汉堡、柏林和杜塞尔多夫等城市运营着约30个毒品消费室（Drogenkonsumräume），依据BtMG第10a条（2000年修正案引入）授权。这些设施为毒品使用提供监督空间、无菌设备、过量预防和转介治疗服务。法兰克福模式可追溯到20世纪90年代初，被国际公认为开创性的减害方法。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/21/SCMR_Argos_Strasbourg_novembre_2016-4.jpg" alt="斯特拉斯堡的受监督药物使用室" loading="lazy" />
+<figcaption>斯特拉斯堡的受监督药物使用室<span class="credit">Photo Claude TRUONG-NGOC, <a href="https://commons.wikimedia.org/wiki/File:SCMR_Argos_Strasbourg_novembre_2016-4.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR与欧盟
 
 ### 欧盟毒品政策框架
@@ -124,6 +135,11 @@ EMCDDA根据Regulation (EEC) No 302/93设立，并通过Regulation (EU) 2023/132
 
 **Pham v. Italy (Application No. 5765/04, Decision of June 17, 2007)：** 法院重申，各国在公约下无义务将毒品持有非刑事化，在惩罚性方法和治疗性方法之间的选择属于国家的裁量余地。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### 葡萄牙模式
 
 虽然不在四个核心司法管辖区之内，但葡萄牙的非刑事化框架（Law 30/2000，2001年7月1日生效）值得一提，因为它是欧洲毒品政策中最具影响力的模式。葡萄牙对所有毒品的个人持有实行非刑事化（定义为不超过十天个人用量），以毒品依赖劝阻委员会（Comissões para a Dissuasão da Toxicodependência）的行政程序取代刑事处罚。该模式与毒品相关死亡、吸毒者中HIV感染率和监禁率的下降有关，并影响了德国和其他欧盟成员国的改革讨论。
@@ -145,6 +161,11 @@ EMCDDA根据Regulation (EEC) No 302/93设立，并通过Regulation (EU) 2023/132
 ### 域外管辖权
 
 韩国的域外毒品管辖权（第四条）在四个司法管辖区中独一无二，反映了韩国反毒品立场的强度。出国旅行的韩国国民如被发现消费了毒品，返回后面临起诉，该条款通过机场药物检测得到积极执行。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/2018_Signalisation_fronti%C3%A8re_cannabis_04.jpg/1280px-2018_Signalisation_fronti%C3%A8re_cannabis_04.jpg" alt="加美边境的告示牌：即使国内已合法化，携带大麻过境仍属违法" loading="lazy" />
+<figcaption>加美边境的告示牌：即使国内已合法化，携带大麻过境仍属违法<span class="credit">Pierre5018, <a href="https://commons.wikimedia.org/wiki/File:2018_Signalisation_fronti%C3%A8re_cannabis_04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 时间线
 

@@ -4,7 +4,8 @@ name: "형사 협박: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["형법", "공공안전", "위협평가"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Photo by Mr. Kjetil Ree., <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Intimidation"
 lastUpdated: "2026-03-11"
@@ -49,6 +50,11 @@ lastUpdated: "2026-03-11"
 ### 사법적 해석
 
 대법원(대법원)은 협박 범죄 해석에서 여러 주요 원칙을 확립하였다. 대법원 판결 2007도606(2007)에서 법원은 협박이 명시적으로 구두일 필요가 없으며, 해악의 묵시적 약속을 전달하는 행위, 몸짓 또는 상황을 통해 전달될 수 있다고 판시하였다. 법원은 또한 협박이 당사자 간의 관계, 전달이 이루어진 맥락, 위협된 해악의 구체성을 고려하여 피해자의 입장에서 합리적인 사람의 관점에서 평가되어야 한다고 명확히 하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울의 대법원 청사" loading="lazy" />
+<figcaption>대법원은 2007도606 판결에서 협박은 행동이나 상황을 통해서도 전달될 수 있으며 합리적인 사람의 관점에서 판단해야 한다고 판시했다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 다른 법률과의 관계
 
@@ -100,6 +106,11 @@ lastUpdated: "2026-03-11"
 
 독일은 2021년 3월 30일 극우주의 및 증오 범죄 대응법(Gesetz zur Bekämpfung des Rechtsextremismus und der Hasskriminalität)을 통해 대폭 확대된 형법(StGB) 제241조(Bedrohung)를 통해 형사 협박을 다룬다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="연방의회가 있는 베를린 제국의회 의사당" loading="lazy" />
+<figcaption>연방의회는 2021년 3월 30일 우익극단주의 및 혐오범죄 퇴치법을 통해 형법 제241조를 확대했다.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **2021년 이전 버전:** 제241조는 이전에 Verbrechen(최소 1년 이상의 징역을 수반하는 중대한 형사 범죄) 협박만을 범죄화하였다. 이러한 제한은 경미한 폭행, 성희롱 또는 재산 피해 협박이 중대한 형사 범죄 협박에 해당하지 않는 한 적용 범위에 포함되지 않았음을 의미하였다.
 
 **2021년 이후 버전:** 개혁된 제241조는 형사 협박의 범위를 크게 확대하였다:
@@ -123,11 +134,21 @@ lastUpdated: "2026-03-11"
 
 연방헌법재판소(Bundesverfassungsgericht)는 여러 결정에서 보호되는 표현과 형사 협박의 경계를 다루었다. 획기적인 Wunsiedel 결정(BVerfGE 124, 300, 2009)에서 재판소는 기본법(Grundgesetz) 제5조 제2항에 따른 표현 제한의 일반적 체계가 제한이 정당한 목적에 기여하고, 적합하며 필요하고, 비례성을 유지할 것을 요구한다고 판시하였다. 형사 협박에 적용하면, 이는 정치적 담론의 맥락에서 모호하거나 과장된 성명은 강화된 보호를 받는 반면, 확인된 개인에게 향한 구체적이고 신빙성 있는 위협은 헌법적 보호 밖에 놓이게 됨을 의미한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="카를스루에의 연방헌법재판소(Bundesverfassungsgericht)" loading="lazy" />
+<figcaption>연방헌법재판소는 Wunsiedel 결정(BVerfGE 124, 300, 2009)에서 기본법 제5조 제2항에 따른 표현 제한의 비례성 기준을 제시했다.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR 및 EU
 
 ### 유럽인권재판소
 
 ECHR은 주로 제10조(표현의 자유)와 제8조(사생활 존중권)의 관점에서 형사 협박에 관한 상당한 판례법을 발전시켰다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>대재판부는 Perinçek v. Switzerland(2015) 판결에서 표현이 제10조상 형사처벌을 정당화할 만큼 위험한지 판단하는 요소를 제시했다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Perinçek v. Switzerland [GC](Application No. 27510/08, 2015):** 주로 제노사이드 부인에 관한 것이었으나, 대재판부의 분석은 발언이 형사 제재를 정당화할 충분한 위험을 창출하는 시기를 평가하기 위한 포괄적 체계를 확립하였다. 재판소는 여섯 가지 요소를 확인하였다: 성명이 긴장된 정치적 또는 사회적 배경에서 이루어졌는지, 폭력에 대한 직접적 또는 간접적 선동으로 간주될 수 있는지, 성명을 한 자가 영향력 있는 위치에 있었는지, 성명이 널리 유포되었는지 등이다.
 

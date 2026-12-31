@@ -4,7 +4,8 @@ name: "暗号化とバックドア：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["テクノロジー法", "国家安全保障法", "プライバシー法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Enigma_%28crittografia%29_-_Museo_scienza_e_tecnologia_Milano.jpg"
+imageCredit: "Alessandro Nassiri, <a href=\"https://commons.wikimedia.org/wiki/File:Enigma_(crittografia)_-_Museo_scienza_e_tecnologia_Milano.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Encryption"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-11"
 
 **Apple対FBI事件（2016年）：** 最も著名な暗号化紛争は、FBIが全令状法（28 U.S.C. Section 1651）に基づき、San Bernardino銃撃犯Syed Rizwan FarookのiPhoneのセキュリティ機能を回避するソフトウェアの作成をApple社に命じる裁判所命令を求めたときに生じた。Apple社は、バックドアツールの作成はすべてのiPhoneユーザーのセキュリティを損なうと主張して抵抗した。FBIが第三者のツールを通じてアクセスを取得したため事件は訴えの利益を失ったが、根本的な法的・政策的問題は未解決のままである。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1280px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg" alt="ワシントンD.C.のFBI本部、J・エドガー・フーヴァー・ビル。" loading="lazy" />
+<figcaption>ワシントンD.C.のFBI本部、J・エドガー・フーヴァー・ビル。<span class="credit">ajay_suresh, <a href="https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 憲法上の枠組み
 
 **合衆国憲法修正第4条：** 修正第4条の不合理な捜索・押収に対する保護は、暗号化されたデータへの政府アクセスを制約する。Riley v. California (573 U.S. 373, 2014)において、最高裁判所は全員一致で、警察が携帯電話のデジタルコンテンツを捜索するには一般的に令状が必要であると判示した。Carpenter v. United States (585 U.S. 296, 2018)において、裁判所は、過去の携帯基地局位置情報へのアクセスが令状を要する捜索に該当すると判示した。
@@ -87,6 +93,11 @@ lastUpdated: "2026-03-11"
 
 **連邦刑事局法（BKAG）および刑事訴訟法（StPO）：** ドイツ法はソース電気通信監視（Quellen-Telekommunikationsüberwachung、Quellen-TKÜ）――対象者のデバイスに政府の監視ソフトウェア（一般に「Staatstrojaner」またはステートトロイの木馬と呼ばれる）を展開し、暗号化前または復号後に通信を傍受すること――を許可している。このアプローチは端末間暗号化の強度を認めつつ、エンドポイントにおいて情報にアクセスするものである。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="カールスルーエのドイツ連邦憲法裁判所。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **StPO第100a条第1項第3号：** 法定された特に重大な犯罪の嫌疑を裏付ける具体的事実が存在し、犯罪の捜査が他の方法では著しく困難または無益となる場合に、Quellen-TKÜを許可する。
 
 **BVerfGのオンライン捜索に関する判決：** 連邦憲法裁判所（Bundesverfassungsgericht）は二つの画期的な判決において国家によるハッキングに取り組んでいる：
@@ -102,6 +113,11 @@ lastUpdated: "2026-03-11"
 ### 欧州人権裁判所
 
 **Podchasov v. Russia（申立番号 33696/19、2024年2月13日判決）：** 画期的な判決において、裁判所はメッセージングサービスに情報機関のためのメッセージ復号を義務付けるロシアの法律が条約第8条に違反すると認定した。裁判所は、特定の対象の監視を可能にするためにすべてのユーザーの暗号化を弱体化させることを要求することは「民主的社会において必要」ではないと判示した。主要な認定事項は以下のとおりである：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれるストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれるストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - 暗号化は通信のプライバシーを保護し、延いては表現の自由を含む他の条約上の権利を保護する。
 - 復号能力の要求はすべてのユーザーの暗号化の弱体化に等しく、これは不均衡である。
@@ -121,6 +137,11 @@ lastUpdated: "2026-03-11"
 ### 児童性的虐待規則案（CSAR）
 
 欧州委員会の2022年CSAR提案は、メッセージングサービスの提供者にCSAMの検出・報告を義務付けるものであり、暗号化されたメッセージの暗号化前のクライアントサイドスキャンを通じて行われる可能性がある。この提案は以下から反対に直面している：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="ブリュッセルの欧州委員会本部ベルレモン・ビル。" loading="lazy" />
+<figcaption>ブリュッセルの欧州委員会本部ベルレモン・ビル。<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 - **欧州データ保護監督官：** 提案が基本的権利と相容れないと批判した。
 - **欧州議会：** 提案を大幅に修正し、暗号化通信の一般的スキャンに反対した。

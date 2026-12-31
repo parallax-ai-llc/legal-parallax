@@ -4,7 +4,8 @@ name: "집단살해: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["국제법", "형법", "인권"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Raphael_Lemkin_02.jpg/500px-Raphael_Lemkin_02.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Raphael_Lemkin_02.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Genocide"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국은 2002년 로마규정을 비준하고 2007년 11월 23일 **국제형사재판소 관할 범죄의 처벌 등에 관한 법률**(ICC 범죄법)을 제정하였다. 이 법 제8조는 로마규정 제6조의 정의를 충실히 반영하여 집단살해를 정의하고 범죄화한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/International_Criminal_Court_building_%282019%29_in_The_Hague_01.jpg/1280px-International_Criminal_Court_building_%282019%29_in_The_Hague_01.jpg" alt="한국이 2007년 ICC 범죄법으로 로마규정을 이행한 국제형사재판소(헤이그)." loading="lazy" />
+<figcaption>한국이 2007년 ICC 범죄법으로 로마규정을 이행한 국제형사재판소(헤이그).<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:International_Criminal_Court_building_(2019)_in_The_Hague_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 이 법은 전체 또는 부분적으로 민족적, 인종적, 종교적 또는 국민적 집단을 파괴할 의도로 자행되는 행위를 범죄화한다:
 
@@ -115,6 +121,11 @@ lastUpdated: "2026-03-11"
 
 **니콜라 요르기치 (1997/2007):** 보스니아 전쟁 중 자행된 집단살해로 뒤셀도르프 고등지방법원에서 유죄 판결을 받은 보스니아계 세르비아인. 그는 도보이 지역에서 무슬림 민간인을 공포에 빠뜨린 준군사조직을 이끌었다. 유죄 판결은 연방헌법재판소에 의해 확정되었고, *Jorgic v. Germany* (2007)에서 유럽인권재판소도 독일의 보편적 관할권 행사가 유럽인권협약 제5조, 제6조, 제7조를 위반하지 않는다고 확인하였다. 이 사건은 집단살해에 대한 보편적 관할권의 중요한 선례를 확립하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="니콜라 요르기치의 집단살해 유죄 판결을 유지한 카를스루에의 연방헌법재판소." loading="lazy" />
+<figcaption>니콜라 요르기치의 집단살해 유죄 판결을 유지한 카를스루에의 연방헌법재판소.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **오네스포레 R. (2021):** 프랑크푸르트 고등지방법원에서 1994년 4월 르완다 키지구로 교회에서 자행된 집단살해의 공동정범으로 유죄 판결을 받은 르완다 국적자. 그는 교회에 피신한 400명 이상의 투치족 민간인 살해에 대한 방조 혐의로 유죄가 인정되었다.
 
 **타하 알주마일리 (2021):** 프랑크푸르트 고등지방법원에서 야지디족에 대한 집단살해, 반인도적 범죄, 전쟁범죄, 인신매매 혐의로 유죄 판결을 받은 이라크 국적자. 법원은 그가 2014~2015년 ISIS에 의한 야지디 여성 및 소녀의 노예화와 학대에 관여한 것으로 인정하였다. 무기징역을 선고받고 약 5만 유로의 배상금 지급을 명받았다. 이 사건은 **야지디족에 대한 집단살해에 관한 세계 최초의 유죄 판결**이라는 점에서 획기적이었다.
@@ -122,6 +133,11 @@ lastUpdated: "2026-03-11"
 ### 집단살해 부인
 
 **형법 제130조 제3항**(Volksverhetzung / 선동)에 따라, 나치 통치 하에서 자행된 집단살해, 반인도적 범죄, 전쟁범죄를 공개적으로 승인, 부인, 경시하는 행위는 최대 5년의 징역에 처한다. 2022년 개정은 이 조항의 범위를 확대하여 혐오를 선동하거나 공공 평온을 해치는 방식으로 수행되는 경우 다른 국제적으로 인정된 집단살해의 부인 또는 극심한 경시도 포함하게 되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Holocaust-Mahnmal_Berlin_2006.jpg/1280px-Holocaust-Mahnmal_Berlin_2006.jpg" alt="베를린의 학살된 유럽 유대인을 위한 추모비. 독일은 형법 제130조 제3항으로 홀로코스트 부인을 처벌한다." loading="lazy" />
+<figcaption>베를린의 학살된 유럽 유대인을 위한 추모비. 독일은 형법 제130조 제3항으로 홀로코스트 부인을 처벌한다.<span class="credit">K. Weisser, <a href="https://commons.wikimedia.org/wiki/File:Holocaust-Mahnmal_Berlin_2006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/de/deed.en">CC BY-SA 2.0 de</a></span></figcaption>
+</figure>
 
 ### 2024년 VStGB 개혁
 
@@ -142,6 +158,11 @@ lastUpdated: "2026-03-11"
 ### 유럽인권재판소 획기적 판결
 
 **Jorgic v. Germany (2007):** 재판소는 보스니아에서 자행된 집단살해에 대한 독일의 보편적 관할권 행사를 인정하여, 유럽인권협약 제5조, 제6조, 제7조의 위반이 없다고 판시하였다. 재판소는 집단살해를 처벌할 대세적 의무(erga omnes)가 피고인의 국적에 관계없이 보편적 관할권의 행사를 허용한다고 확인하였다. 재판소는 또한 "파괴의 의도"에 대한 보다 넓은 해석을 승인하여, 집단의 파괴가 반드시 물리적 또는 생물학적 파괴만을 의미하지 않음을 인정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 법정." loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Perinçek v. Switzerland (2015, 대재판부):** 아르메니아 집단살해를 공개적으로 부인한 혐의로 스위스 법원에서 유죄 판결을 받은 터키 정치인 도우 페린체크 사건. 대재판부는 10대 7로 스위스가 유럽인권협약 제10조(표현의 자유)를 위반하였다고 판시하며, 유죄 판결이 "민주사회에서 필요한" 것이 아니었다고 판단하였다. 주요 논거로는: (가) 페린체크의 발언이 공격적이기는 하나 혐오나 폭력에 대한 선동에 해당하지 않는다는 점; (나) 스위스와 1915년의 사건 사이에 직접적 연관이 없다는 점; (다) 재판소가 홀로코스트 부인 -- 반민주주의 이데올로기와 직접적으로 연결되어 합법적으로 범죄화될 수 있는 -- 과 다른 집단살해의 부인을 구별하였다는 점이 포함된다. 이 결정은 홀로코스트와 다른 인정된 집단살해 사이의 이중 잣대로 인식되어 상당한 논란을 일으켰다.
 

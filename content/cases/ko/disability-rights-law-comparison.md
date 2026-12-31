@@ -4,7 +4,8 @@ name: "장애인 권리: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["헌법", "인권", "장애법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/President_George_H._W._Bush_signs_into_law_the_Americans_with_Disabilities_Act_of_1990.jpg/1280px-President_George_H._W._Bush_signs_into_law_the_Americans_with_Disabilities_Act_of_1990.jpg"
+imageCredit: "George H. W. Bush Presidential Library, <a href=\"https://commons.wikimedia.org/wiki/File:President_George_H._W._Bush_signs_into_law_the_Americans_with_Disabilities_Act_of_1990.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Disability_rights"
 lastUpdated: "2026-03-11"
@@ -78,6 +79,11 @@ lastUpdated: "2026-03-11"
 
 **Tennessee v. Lane, 541 U.S. 509 (2004):** 법원 접근성과 관련된 사건에서 ADA 제2편이 수정헌법 제14조 제5항에 따른 의회의 집행 권한의 유효한 행사로서 유효하다고 인정하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="Olmstead v. L.C.(1999)에서 부당한 시설 격리는 장애 차별이라고 판시한 미국 연방대법원" loading="lazy" />
+<figcaption>Olmstead v. L.C.(1999)에서 부당한 시설 격리는 장애 차별이라고 판시한 미국 연방대법원<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 웹 접근성
 
 ADA 제3편은 법무부 및 연방 법원에 의해 웹사이트 접근성을 포괄하는 것으로 해석되어 왔으나, 공식적 규정은 공포되지 않았다. 접근 불가능한 웹사이트를 가진 사업체에 대해 다수의 소송이 제기되었으며, 웹 콘텐츠 접근성 지침(WCAG) 2.1 AA 기준이 ADA 웹 준수의 사실상 표준으로 부상하였다.
@@ -108,6 +114,11 @@ SGB IX에 따른 고용 의무 제도는 20인 이상 사업주에게 직위의 
 
 BFSG는 EU 유럽접근성법(지침 2019/882)을 독일법으로 전환하여, 민간 부문이 제공하는 제품(컴퓨터, 스마트폰, ATM, 발권기)과 서비스(전자상거래, 은행, 통신)에 대한 접근성 요건을 확립하며, 2025년 6월 28일부터 요건이 적용된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Wheelchair_Accessible_-_geograph.org.uk_-_3030071.jpg/1280px-Wheelchair_Accessible_-_geograph.org.uk_-_3030071.jpg" alt="휠체어로 이용할 수 있는 턱 없는 출입구" loading="lazy" />
+<figcaption>휠체어로 이용할 수 있는 턱 없는 출입구<span class="credit">Ross Watson, <a href="https://commons.wikimedia.org/wiki/File:Wheelchair_Accessible_-_geograph.org.uk_-_3030071.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## 유럽인권재판소 및 EU
 
 ### 유엔 장애인권리협약(CRPD, 2006년)
@@ -128,6 +139,11 @@ BFSG는 EU 유럽접근성법(지침 2019/882)을 독일법으로 전환하여, 
 **Alajos Kiss v. Hungary (Application No. 38832/06, 2010):** 재판소는 한정후견 하에 있는 모든 사람의 자동적 참정권 박탈이 제1의정서 제3조(자유선거권)를 위반한다고 판시하여, 장애에 기반한 일괄적 투표권 제한이 비례적이지 않음을 확립하였다.
 
 **Cam v. Turkey (Application No. 51500/08, 2016):** 재판소는 터키가 시각장애 학생의 음악 아카데미 등록을 가능한 편의를 고려하지 않고 거부한 것이 제1의정서 제2조(교육권)와 결합하여 해석한 제14조를 위반한다고 판시하여, 합리적 편의 미제공이 차별에 해당함을 인정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 인권궁" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 인권궁<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU 접근성법(지침 2019/882)
 

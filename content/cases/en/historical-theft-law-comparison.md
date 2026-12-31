@@ -4,7 +4,8 @@ name: "Theft and Larceny Law: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Property Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Microcosm_of_London_Plate_058_-_Old_Bailey_%28colour%29.jpg/1280px-Microcosm_of_London_Plate_058_-_Old_Bailey_%28colour%29.jpg"
+imageCredit: "Thomas Rowlandson and Augustus Charles Pugin, <a href=\"https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_058_-_Old_Bailey_(colour).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theft"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ The most comprehensive Mesopotamian treatment of theft is found in Laws 6-25 of 
 **Laws of Eshnunna (c. 1930 BCE):** Section 12 prescribed a fine of sixty shekels of silver for theft committed at night within a house; Section 13 prescribed death for theft committed during the daytime involving entry into a house -- a curious inversion of later European law, which treated nocturnal theft more severely.
 
 **Hittite Laws (c. 1650-1500 BCE):** The Hittite approach was notably more moderate than the Babylonian. Laws 57-70 addressed theft with compositional penalties: theft of a horse required payment of fifteen horses; theft of a draft ox, fifteen oxen; theft of a sheep, fifteen sheep. The multiple varied but was typically far less than Hammurabi's thirtyfold. Law 95 provided that if a slave stole from a house, the slave would make restitution; if unable to pay, his nose and ears would be cut off.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="The stele of the Code of Hammurabi, whose opening provisions punish theft of temple and palace property." loading="lazy" />
+<figcaption>The stele of the Code of Hammurabi, whose opening provisions punish theft of temple and palace property.<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### Egyptian Theft Law
 
@@ -155,6 +161,11 @@ The Salic Law also addressed attempted theft (paying reduced composition), theft
 **Anglo-Saxon England:** English law before the Conquest developed increasingly severe penalties for theft:
 - The Laws of Ine (c. 694 CE) allowed a thief caught in the act to be killed or ransomed for his wergild. Ine distinguished between theft of less than and more than the value of a cow.
 - Æthelstan's laws (c. 924-939 CE) prohibited the grant of sanctuary to thieves and established that no thief should be spared if caught in the act and the stolen goods were worth more than eight pence, with the significant qualifier "provided he be over twelve years old" -- one of the earliest provisions addressing the criminal responsibility of children.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Lex_Salica_Wandalgarius_03.jpg/1280px-Lex_Salica_Wandalgarius_03.jpg" alt="A page of the Lex Salica, which fixed compensation tariffs for theft (Wandalgarius manuscript, 793)." loading="lazy" />
+<figcaption>A page of the Lex Salica, which fixed compensation tariffs for theft (Wandalgarius manuscript, 793).<span class="credit">Abbey library of St. Gallen, <a href="https://commons.wikimedia.org/wiki/File:Lex_Salica_Wandalgarius_03.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### The Transition to Capital Punishment
 

@@ -4,7 +4,8 @@ name: "衛星通信規制：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "宇宙法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Koreasat-5A_Mission_%2826280153539%29.jpg/1280px-Koreasat-5A_Mission_%2826280153539%29.jpg"
+imageCredit: "SpaceX, <a href=\"https://commons.wikimedia.org/wiki/File:Koreasat-5A_Mission_(26280153539).jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Regulation_of_satellite_communications"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-16"
 ### 主要原則
 
 韓国の衛星規制の理念は、急速な宇宙産業の発展と国際的義務の間のバランスを取るものである。政府の「宇宙経済ロードマップ2045」（2023年）は、通信、地球観測、航法補強衛星を含む国内衛星産業を2045年までに15兆ウォン規模とすることを目標としている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Koreasat_7.jpg" alt="KT SATが運用する韓国の通信衛星ムグンファ7号(Koreasat 7)。" loading="lazy" />
+<figcaption>KT SATが運用する韓国の通信衛星ムグンファ7号(Koreasat 7)。<span class="credit">Rkasha, <a href="https://commons.wikimedia.org/wiki/File:Koreasat_7.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 特筆すべき特徴は、地上ブロードバンドの敷設が経済的に困難な韓半島の山岳地形に対する衛星ベースのインターネット接続への韓国の重点である。政府はKTの衛星ブロードバンド子会社に対し、国内カバレッジのための2,000機の低軌道（LEO）コンステレーション展開を承認しており、免許付与は2025年に開始される。
 
@@ -94,6 +100,11 @@ lastUpdated: "2026-03-16"
 
 - **Viasat v. FCC（SpaceX Starlink環境審査、D.C. Cir.、2023年）：** ViasatはFCCがNEPAに基づく完全な環境審査なしにSpaceXのStarlinkコンステレーション変更を許可した決定に異議を申し立て、数千機の追加衛星の展開には大気への影響および光害に関する環境影響評価が必要であると主張した。D.C.巡回区控訴裁判所は申立てを却下したが、この事件はメガコンステレーションの累積的環境影響に対する懸念の高まりを浮き彫りにした。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Starlink_6_satellites.jpg/1280px-Starlink_6_satellites.jpg" alt="スターリンク衛星。大規模コンステレーションは連邦通信委員会(FCC)の免許を受ける。" loading="lazy" />
+<figcaption>スターリンク衛星。大規模コンステレーションは連邦通信委員会(FCC)の免許を受ける。<span class="credit">Jud McCranie, <a href="https://commons.wikimedia.org/wiki/File:Starlink_6_satellites.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -131,6 +142,11 @@ lastUpdated: "2026-03-16"
 - **DLR v. 欧州委員会（EU衛星調達、2023年）：** DLRはIRIS²コンステレーションに関する欧州委員会の調達手続きに対し、選定基準がドイツの産業参加を過小評価していると主張して異議を申し立てた。紛争はESAの慣行に整合した「地理的リターン」原則を確保する改訂調達ガイドラインを通じて解決された。
 
 - **OLG München、衛星干渉賠償責任（2024年）：** ミュンヘン上級地方裁判所は、一方の運用者の衛星が割当軌道位置から逸脱したことにより引き起こされた有害干渉に関する2つの衛星運用者間の紛争を扱い、BGB第823条（不法行為責任）および第906条（相隣法の類推適用）を適用して衛星間干渉の賠償責任を判断した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/DLR_01_Vorstandsgeb%C3%A4ude_CCBY4.0.jpg/1280px-DLR_01_Vorstandsgeb%C3%A4ude_CCBY4.0.jpg" alt="国家宇宙機関の役割を担うケルンのドイツ航空宇宙センター(DLR)本部。" loading="lazy" />
+<figcaption>国家宇宙機関の役割を担うケルンのドイツ航空宇宙センター(DLR)本部。<span class="credit">Own work, <a href="https://commons.wikimedia.org/wiki/File:DLR_01_Vorstandsgeb%C3%A4ude_CCBY4.0.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## ECHR / EU枠組み
 
@@ -171,6 +187,11 @@ lastUpdated: "2026-03-16"
 - **ITU、スペクトル申請紛争（進行中）：** ITUの無線通信規則委員会（RRB）は衛星周波数調整に関する紛争を定期的に裁定しており、Kuバンドにおける SpaceXのStarlink申請とOneWebの申請の間の紛争、およびAmazonのProject Kuiper申請と既存衛星運用者の割当ての間の紛争を含む。これらの行政手続きは軌道資源の実際的な割当てを形成している。
 
 - **ECtHR、Groppera Radio AG v. Switzerland（1990年、申立番号10890/84）：** 裁判所は、適切なイタリアの許可なしに運用されている局からの衛星放送の再送信を許可しないというスイスの決定を支持し、規制が国際電気通信秩序の維持という正当な目的を追求する場合に第10条の違反はないと判断した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Darmstadt_ESOC.jpg/1280px-Darmstadt_ESOC.jpg" alt="ダルムシュタットの欧州宇宙機関(ESA)欧州宇宙運用センター(ESOC)。" loading="lazy" />
+<figcaption>ダルムシュタットの欧州宇宙機関(ESA)欧州宇宙運用センター(ESOC)。<span class="credit">Reise Reise, <a href="https://commons.wikimedia.org/wiki/File:Darmstadt_ESOC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

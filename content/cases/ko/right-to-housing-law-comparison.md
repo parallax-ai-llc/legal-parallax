@@ -4,7 +4,8 @@ name: "주거권: 관할권 간 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["헌법", "사회권", "주거정책"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/33/Taut_Wilskistrasse_Berlin.jpeg"
+imageCredit: "Gyxmz, <a href=\"https://commons.wikimedia.org/wiki/File:Taut_Wilskistrasse_Berlin.jpeg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_housing"
 lastUpdated: "2026-03-11"
@@ -71,6 +72,11 @@ lastUpdated: "2026-03-11"
 
 1968년 민권법 제8편으로 제정된 1968년 공정주거법은 인종, 피부색, 종교, 성별, 출신국, 가족 상태, 장애에 따른 주택 매매, 임대, 금융에서의 차별을 금지한다. 연방대법원은 Texas Department of Housing and Community Affairs v. Inclusive Communities Project, 576 U.S. 519 (2015)에서 공정주거법에 따른 차별적 영향 청구가 인정된다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Lbjsigningbill.jpg/1280px-Lbjsigningbill.jpg" alt="공정주택법을 포함한 1968년 민권법에 서명하는 존슨 대통령." loading="lazy" />
+<figcaption>공정주택법을 포함한 1968년 민권법에 서명하는 존슨 대통령.<span class="credit">Warren K. Leffler, <a href="https://commons.wikimedia.org/wiki/File:Lbjsigningbill.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 연방 주택 프로그램
 
 **공공주택:** 약 3,300개의 지역 공공주택관리기관(PHA)이 관리하며 약 90만 가구에 서비스를 제공한다. 공공주택 재고는 정점 이후 크게 감소하였으며, HOPE VI 및 임대보조 시범사업(RAD) 프로그램이 공공주택을 혼합소득 개발로 전환하고 있다.
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-11"
 ### Grants Pass v. Johnson (2024)
 
 City of Grants Pass v. Johnson, 603 U.S. ___ (2024)에서 연방대법원은 6대 3으로 노숙자에 대한 일반적으로 적용되는 노영 금지 조례의 집행이 수정헌법 제8조에 따른 잔인하고 이례적인 처벌에 해당하지 않는다고 판시하였다. 이 결정은 보호시설이 없는 경우 야외 수면을 범죄화하는 것이 수정헌법 제8조를 위반한다고 판시한 Martin v. Boise (2018)의 제9순회법원 판결을 뒤집었다. Grants Pass 결정은 지자체의 노영 금지법 집행에 대한 헌법적 제약을 제거하여 노숙 문제 접근 방식에 대한 새로운 논쟁을 촉발하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="그랜츠패스시 대 존슨 사건(2024)을 판결한 미국 연방대법원." loading="lazy" />
+<figcaption>그랜츠패스시 대 존슨 사건(2024)을 판결한 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 독일
 
@@ -105,6 +116,11 @@ Mietpreisbremse 법률은 2015년에 제정되어 2019년과 2020년에 강화�
 
 베를린 주의회는 2020년 2월 베를린 주택의 임대료 제한에 관한 법률(Mietendeckel)을 제정하여 베를린 전역의 주거 임대료를 동결하고 일부 경우 인하하였다. 연방헌법재판소는 2021년 4월 15일(2 BvF 1/20) 이 법을 위헌 판결하였으며, 임대차법(임대료 수준 포함)의 규율이 기본법 제74조 제1항 제1호에 따른 연방정부의 배타적 경합적 입법 권한에 속하며, 연방의 Mietpreisbremse가 이 분야를 포괄적으로 규율하여 주 차원의 임대료 규제를 배제한다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2021년 베를린 임대료 상한제를 무효화한 연방헌법재판소." loading="lazy" />
+<figcaption>2021년 베를린 임대료 상한제를 무효화한 연방헌법재판소.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 사회주택
 
 독일의 사회주택 재고(Sozialer Wohnungsbau)는 1980년대 약 400만 호에서 2024년 약 110만 호로 크게 감소하였으며, 보조 주택의 부담가능성 제한이 만료되었기 때문이다. 연방정부는 연간 40만 호(그 중 10만 호의 사회주택 포함)를 목표로 하는 건설 공세(Bau-Offensive)를 시작하였으나 건설 실적은 이 목표에 미달하고 있다.
@@ -120,6 +136,11 @@ Mietpreisbremse 법률은 2015년에 제정되어 2019년과 2020년에 강화�
 ### ECHR 판례법
 
 **Connors v. United Kingdom (Application No. 66746/01, 2004):** 재판소는 로마인 가족의 지방정부 캐러밴 부지 퇴거가 제8조를 위반한다고 판시하였으며, 절차적 보장의 부재와 가족 상황의 고려 실패가 개입을 비례성 없는 것으로 만들었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소." loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **McCann v. United Kingdom (Application No. 19009/04, 2008):** 대재판부는 주거 상실이 제8조 권리에 대한 "가장 극단적 형태의 침해"이며 독립적 재판기관에 의한 퇴거의 비례성 판단이 필요하다고 판시하였다.
 

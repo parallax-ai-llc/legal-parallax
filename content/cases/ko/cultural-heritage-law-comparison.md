@@ -4,7 +4,8 @@ name: "문화유산 보호: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["엔터테인먼트법", "문화재", "국제법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Benin_Bronzes%2C_Horniman_Museum.jpg/1280px-Benin_Bronzes%2C_Horniman_Museum.jpg"
+imageCredit: "Photograph by Mike Peel ( www.mikepeel.net )., <a href=\"https://commons.wikimedia.org/wiki/File:Benin_Bronzes,_Horniman_Museum.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cultural_heritage"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 
 한국의 문화유산 보호 체계는 풍부한 문화적 유산과 일제강점기(1910-1945) 및 한국전쟁(1950-1953) 동안의 참혹한 손실을 동시에 반영한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg/1280px-Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg" alt="서울 경복궁 근정전" loading="lazy" />
+<figcaption>서울 경복궁 일원은 1962년 문화재보호법에 따라 사적으로 지정되어 있다.<span class="credit">Basile Morin, <a href="https://commons.wikimedia.org/wiki/File:Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **문화재보호법 (1962):** 이 포괄적 법률은 유형 및 무형 문화유산의 분류, 지정, 관리 및 보호를 수립한다. 행정안전부 산하의 문화재청(CHA)이 주요 규제기관으로 기능한다.
 
 **분류 체계:**
@@ -50,6 +56,11 @@ lastUpdated: "2026-03-11"
 ### 환수 노력
 
 한국은 식민지 시기 및 그 이후에 반출된 문화재의 환수를 추구하는 데 가장 적극적인 국가 중 하나이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Exterior_of_the_National_Museum_of_Korea_in_Seoul.jpg/1280px-Exterior_of_the_National_Museum_of_Korea_in_Seoul.jpg" alt="서울 국립중앙박물관 외관" loading="lazy" />
+<figcaption>2011년 갱신 가능한 대여 방식으로 프랑스 국립도서관에서 돌아온 외규장각 도서 297책은 국립중앙박물관이 소장하고 있다.<span class="credit">Ethan Doyle White, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_the_National_Museum_of_Korea_in_Seoul.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **주요 환수 사례:**
 - **조선왕조의궤 (2011):** 조선왕조 왕실 의례 기록 1,205권이 일본 병합 100주년에 맞춘 2010년 양국간 합의에 따른 외교 협상을 통해 일본으로부터 반환되었다.
@@ -132,6 +143,11 @@ lastUpdated: "2026-03-11"
 ### ECHR 판례법
 
 **Beyeler v. Italy (대재판부, 사건번호 33202/96, 2000):** 법원은 이탈리아가 신청인이 매입한 반 고흐 그림에 대해 선매권을 행사한 사건에서 제1의정서 제1조 위반을 인정하였다. 법원은 문화유산 보호가 재산권에 대한 간섭을 정당화하는 적법한 목적이지만, 간섭은 비례적이어야 하며, 당국의 행위(수년간 선매를 지연하면서 그림의 가치 상승으로부터 이익을 얻은 것)는 불비례적이라고 판결하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>대재판부는 Beyeler v. Italy(2000) 판결에서 이탈리아가 반 고흐 그림에 대한 선매권을 지연 행사한 것은 재산권에 대한 비례에 어긋난 제한이라고 판단했다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Kozacioglu v. Turkey (대재판부, 사건번호 2334/03, 2009):** 법원은 등록된 역사적 건물에 대한 수용 보상이 건물의 추가적 유산 가치를 반영하지 못한 사건에서 제1의정서 제1조 위반을 인정하였다. 법원은 보상이 문화적 중요성을 포함한 재산의 전체 가치와 합리적으로 관련되어야 한다고 판결하였다.
 

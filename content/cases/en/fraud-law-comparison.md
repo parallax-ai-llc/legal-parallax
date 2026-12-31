@@ -4,7 +4,8 @@ name: "Fraud: Cross-Jurisdictional Comparison"
 date: "2025-01-20"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "White-Collar Crime"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/BernardMadoff.jpg"
+imageCredit: "U.S. Department of Justice, <a href=\"https://commons.wikimedia.org/wiki/File:BernardMadoff.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fraud"
 lastUpdated: "2026-03-11"
@@ -43,6 +44,11 @@ The Specific Economic Crimes Aggravated Punishment Act (특정경제범죄 가�
 **Daewoo Group Accounting Fraud (1999-2006):** Daewoo founder Kim Woo-choong was convicted of securing illegal bank loans, fabricating accounts to falsify approximately $43 billion in assets, and embezzling funds from the conglomerate. He was sentenced to 10 years imprisonment and ordered to forfeit $22 billion, making it the largest financial fraud prosecution in Korean history at the time.
 
 **Stock Manipulation Scheme (2023-2025):** A Seoul court convicted 25 individuals in South Korea's largest stock manipulation case, involving a scheme worth approximately 730 billion won ($500 million) using contracts for difference (CFDs) to artificially inflate stock prices. Ra Deok-yeon, the scheme's architect, was sentenced to 25 years imprisonment for market manipulation and tax fraud.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/%EC%84%9C%EC%9A%B8%EC%97%AD_%EC%95%9E_%EB%8C%80%EC%9A%B0%EB%B9%8C%EB%94%A9_%EC%A0%84%EA%B2%BD.jpg/1280px-%EC%84%9C%EC%9A%B8%EC%97%AD_%EC%95%9E_%EB%8C%80%EC%9A%B0%EB%B9%8C%EB%94%A9_%EC%A0%84%EA%B2%BD.jpg" alt="The former Daewoo Building opposite Seoul Station, headquarters of the Daewoo Group" loading="lazy" />
+<figcaption>The former Daewoo Building opposite Seoul Station, headquarters of the Daewoo Group<span class="credit">대한민국 정부, <a href="https://commons.wikimedia.org/wiki/File:%EC%84%9C%EC%9A%B8%EC%97%AD_%EC%95%9E_%EB%8C%80%EC%9A%B0%EB%B9%8C%EB%94%A9_%EC%A0%84%EA%B2%BD.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## United States
 
@@ -85,6 +91,11 @@ Importantly, the victim need not actually be defrauded or suffer a loss -- the s
 
 **Ciminelli v. United States (2023):** The Supreme Court unanimously rejected the "right to control" theory of fraud, holding that the right to valuable economic information needed for discretionary economic decisions is not a traditional property interest sufficient to support a mail or wire fraud conviction.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Enron_Complex.jpg/1280px-Enron_Complex.jpg" alt="The former Enron headquarters complex in Houston" loading="lazy" />
+<figcaption>The former Enron headquarters complex in Houston<span class="credit">Alex, <a href="https://commons.wikimedia.org/wiki/File:Enron_Complex.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -121,6 +132,11 @@ Particularly serious cases under section 263(3) include fraud committed on a com
 
 **Herstatt Bank Collapse (1974):** The failure of Bankhaus Herstatt due to unauthorized foreign exchange speculation led to criminal fraud prosecutions and fundamentally reshaped international banking regulation, contributing to the creation of the Basel Committee on Banking Supervision.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Koeln_ehem_Bankhaus_Herstatt_GS.JPG/1280px-Koeln_ehem_Bankhaus_Herstatt_GS.JPG" alt="The former Bankhaus Herstatt building in Cologne; the bank collapsed in 1974" loading="lazy" />
+<figcaption>The former Bankhaus Herstatt building in Cologne; the bank collapsed in 1974<span class="credit">Georg Schelbert, <a href="https://commons.wikimedia.org/wiki/File:Koeln_ehem_Bankhaus_Herstatt_GS.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## European Framework
 
 ### The PIF Directive
@@ -150,6 +166,11 @@ The Directive requires Member States to impose effective, proportionate, and dis
 **EPPO (European Public Prosecutor's Office):** Operational since June 2021, the EPPO is an independent EU body with authority to investigate and prosecute crimes against the EU's financial interests. Unlike OLAF, the EPPO has full prosecutorial powers and can direct national law enforcement authorities to carry out searches, seizures, and arrests. As of 2025, 22 EU Member States participate in the EPPO. Notable non-participants include Hungary, Poland, Sweden, Denmark, and Ireland.
 
 **Cooperation between OLAF and EPPO:** OLAF reports any criminal conduct within the EPPO's competence to the European prosecutors. The EPPO may request OLAF's support during criminal investigations, and OLAF may conduct complementary administrative investigations alongside EPPO's criminal proceedings, ensuring both financial recovery and criminal accountability.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/EPPO_Luxembourg_01.jpg/1280px-EPPO_Luxembourg_01.jpg" alt="The European Public Prosecutor's Office (EPPO) in Luxembourg" loading="lazy" />
+<figcaption>The European Public Prosecutor's Office (EPPO) in Luxembourg<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:EPPO_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

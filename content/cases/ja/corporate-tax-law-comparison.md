@@ -4,7 +4,8 @@ name: "法人税：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["税法", "会社法", "事業規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service%28NTS%29.jpg/1280px-South_Korea_National_Tax_Service%28NTS%29.jpg"
+imageCredit: "Minseong Kim, <a href=\"https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporate_tax"
 lastUpdated: "2026-03-11"
@@ -58,6 +59,11 @@ lastUpdated: "2026-03-11"
 
 米国の法人所得税は、Internal Revenue Code, Subtitle A, Chapter 1, Subchapter Cに基づいて課される。2017年の減税・雇用法（Tax Cuts and Jobs Act、Pub. L. 115-97）は、1986年の税制改革法以来最も重要な法人税改革を代表し、税率構造および国際規定を根本的に変更した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Internal_Revenue_Service_Building.jpg" alt="ワシントンD.C.の内国歳入庁（IRS）ビル" loading="lazy" />
+<figcaption>内国歳入庁（IRS）は、2017年減税・雇用法で再編された内国歳入法典サブチャプターCに基づく連邦法人所得税を執行している。<span class="credit">Wallstreethotrod at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Internal_Revenue_Service_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### TCJAの法人規定
 
 **一律21%の税率：** TCJAは従来の累進税率構造（15%〜35%）を一律21%に置き換え、2018年1月1日から施行された。個人向け規定と異なり、法人税率の引下げは恒久的であり期限の定めがない。
@@ -80,6 +86,11 @@ lastUpdated: "2026-03-11"
 
 **Gregory v. Helvering, 293 U.S. 465 (1935)：** 最高裁判所は「事業目的」の法理を確立し、取引が税務上尊重されるためには、単なる租税回避を超えた経済的実質を有していなければならないと判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>合衆国最高裁判所はGregory v. Helvering（1935年）で、租税回避目的の取引に対する事業目的の法理を確立した。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Wayfair v. South Dakota, 585 U.S. 162 (2018)：** 主に売上税に関する判決であるが、州税のネクサスに関する物理的存在の要件を覆したこの判決は、法人の州税負担に重大な影響を及ぼしている。
 
 ## ドイツ
@@ -87,6 +98,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツの法人税制は、法人所得税法（Körperschaftsteuergesetz、KStG）に準拠するKörperschaftsteuer（法人所得税）と営業税法（Gewerbesteuergesetz、GewStG）に準拠するGewerbesteuer（営業税）の2つの主要な税で構成されている。両税の合算により、市町村ごとに異なる約30%の実効法人税率が生じる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Detlev-Rohwedder-Haus_2015.jpg/1280px-Detlev-Rohwedder-Haus_2015.jpg" alt="連邦財務省が置かれるベルリンのデートレフ・ローヴェッダー・ハウス" loading="lazy" />
+<figcaption>ベルリンのデートレフ・ローヴェッダー・ハウスにある連邦財務省は法人税法（KStG）など連邦税法を所管し、営業税（Gewerbesteuer）は自治体ごとに異なる。<span class="credit">Perituss, <a href="https://commons.wikimedia.org/wiki/File:Detlev-Rohwedder-Haus_2015.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### 税率の構成要素
 
@@ -123,6 +139,11 @@ EUは法人税率の完全な調和には至っていないが、いくつかの
 
 2022年12月14日に採択された理事会指令（EU）2022/2523は、OECD/G20包摂的枠組みの第2の柱の規則を実施する。同指令は以下を定めている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_002.jpg/1280px-Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_002.jpg" alt="OECD本部が置かれるパリのラ・ミュエット城" loading="lazy" />
+<figcaption>第2の柱のグローバル・ミニマム課税はパリのラ・ミュエット城に本部を置くOECD/G20包摂的枠組みが策定し、EUでは指令2022/2523で実施された。<span class="credit">MySociety, <a href="https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_20_March_2019_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 - 所得合算規則（IIR）：子会社がいずれかの法域で15%の最低税率を下回る課税を受けている場合、親事業体にトップアップ税の支払を義務付ける。
 - 軽課税利益規則（UTPR）：IIRが適用されない場合のバックストップメカニズムを提供する。
 - 適格国内最低トップアップ税（QDMTT）の選択肢：法域がトップアップ税を国内で徴収することを認める。
@@ -134,6 +155,11 @@ EUは法人税率の完全な調和には至っていないが、いくつかの
 ### 国家補助の執行
 
 欧州委員会は、優遇的な法人税措置に異議を唱えるために国家補助規則（TFEU第107〜108条）を積極的に活用してきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所は2024年9月、アイルランドにAppleから130億ユーロを回収させる欧州委員会の命令を支持した。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **Starbucks/オランダ：** 委員会は移転価格に関する税務裁定が選択的優遇を提供していたと認定。
 - **Amazon/ルクセンブルク：** 委員会は約2億5,000万ユーロの回収を命令。

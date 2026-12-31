@@ -4,7 +4,8 @@ name: "海洋汚染：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["海事法", "環境法", "国際法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg/1280px-Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marine_pollution"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-11"
 
 2007年12月7日、香港船籍の石油タンカー、ヘベイ・スピリット号が忠清南道泰安沖約5海里の錨泊地で、サムスン重工業所有のクレーン台船に衝突された。衝突により3つの貨物タンクが破裂し、約10,900トンの原油が黄海に流出した。流出は375キロメートル以上の海岸線を汚染し、地元の漁業および養殖業に壊滅的な打撃を与え、韓国史上最悪の海洋環境災害となった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/A_monument_of_2007_Samsung-Hebei_Spirit_oil_spill.JPG/1280px-A_monument_of_2007_Samsung-Hebei_Spirit_oil_spill.JPG" alt="2007年泰安沖ハーベイ・スピリット号油流出事故の記念碑" loading="lazy" />
+<figcaption>2007年泰安沖ハーベイ・スピリット号油流出事故の記念碑<span class="credit">Jjw, <a href="https://commons.wikimedia.org/wiki/File:A_monument_of_2007_Samsung-Hebei_Spirit_oil_spill.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 事故後の対応は包括的な立法改革を促した。海洋環境管理法は大幅に強化され、対応プロトコルが刷新され、IOPC基金を補完する国内補償制度が設立された。刑事手続では、ヘベイ・スピリット号の船長およびサムスン重工業の台船責任者の双方が有罪判決を受けた。大韓民国大法院（대법원）は2015年にサムスン重工業の責任を最終的に確認した。
 
 ### 罰則
@@ -60,6 +66,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 米国は、3つの主要法令を軸とする世界で最も包括的な単独国家海洋汚染制度を維持している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Exxon_Valdez_Cleanup.jpg/1280px-Exxon_Valdez_Cleanup.jpg" alt="1990年油濁法制定の契機となった1989年エクソン・バルディーズ号原油流出事故の清掃作業" loading="lazy" />
+<figcaption>1990年油濁法制定の契機となった1989年エクソン・バルディーズ号原油流出事故の清掃作業<span class="credit">PH2 POCHE, <a href="https://commons.wikimedia.org/wiki/File:Exxon_Valdez_Cleanup.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **1990年油濁法（OPA 90、33 U.S.C. 第2701条以下）：** 1989年3月24日のエクソン・バルディーズ号油流出事故に直接対応して1990年8月18日に制定されたOPA 90は、航行可能水域、海岸線および排他的経済水域への油の排出に対する厳格責任制度を確立した。主要規定には、タンカーの二重船殻義務化、油流出責任信託基金の創設（現在、輸入および国内生産石油に対する1バレル当たりの課税により約33.18億ドルが積立）、船舶および施設に対する義務的油流出対応計画、ならびに重過失または故意の不法行為が認定された当事者に対する責任上限の撤廃が含まれる。
 
@@ -138,6 +149,11 @@ lastUpdated: "2026-03-11"
 ### 欧州人権裁判所
 
 ECHRは第8条（私生活および家庭生活の尊重に対する権利）および第2条（生命に対する権利）の観点から海洋汚染を取り扱ってきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Tatar v. Romania（申立番号67021/01、2009年1月27日判決）：** 主にバイア・マレのシアン化物流出による淡水汚染に関する事件であるが、裁判所は、海洋および水生生態系に影響する汚染を含む深刻な環境汚染が、申立人に対する直接的な身体的損害の証明がなくとも、第8条の権利に対する干渉を構成し得ることを確立した。
 

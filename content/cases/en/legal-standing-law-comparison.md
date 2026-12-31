@@ -4,7 +4,8 @@ name: "Legal Standing: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Civil Procedure", "Constitutional Law", "Administrative Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg"
+imageCredit: "Pauloleong2002, <a href=\"https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Standing_(law)"
 lastUpdated: "2026-03-11"
@@ -84,6 +85,11 @@ The United States applies the most restrictive standing doctrine among the four 
 | Spokeo v. Robins | 2016 | Bare procedural violation insufficient without concrete injury |
 | TransUnion v. Ramirez | 2021 | Historical analogue required for concrete injury |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The Supreme Court of the United States in Washington, D.C" loading="lazy" />
+<figcaption>The Supreme Court of the United States in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Prudential Standing Limitations
 
 Beyond Article III requirements, federal courts apply additional prudential standing limitations:
@@ -115,6 +121,11 @@ For constitutional complaints to the Federal Constitutional Court (Bundesverfass
 - **Presently affected (gegenwärtig betroffen):** The rights violation must be current
 - **Directly affected (unmittelbar betroffen):** The act must directly affect the complainant without need for an implementing measure
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="The Federal Constitutional Court in Karlsruhe, which hears individual constitutional complaints (Verfassungsbeschwerde)" loading="lazy" />
+<figcaption>The Federal Constitutional Court in Karlsruhe, which hears individual constitutional complaints (Verfassungsbeschwerde).<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **BVerfGE 53, 30 (1979) -- Mülheim-Kärlich Nuclear Power Plant:** The Federal Constitutional Court recognized standing for neighboring residents to challenge a nuclear power plant construction permit, holding that the right to life and physical integrity (Article 2(2) GG) creates standing to challenge governmental actions that create risks to personal safety.
 
 ### Environmental Standing -- Verbandsklage
@@ -129,6 +140,11 @@ The Umwelt-Rechtsbehelfsgesetz (Environmental Remedies Act, 2006), transposing E
 
 Article 34 ECHR provides: "The Court may receive applications from any person, non-governmental organisation or group of individuals claiming to be the victim of a violation by one of the High Contracting Parties."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="A courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>A courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Direct Victims:** Persons directly affected by the alleged violation.
 
 **Indirect Victims:** The Court recognizes indirect victim status for close family members of direct victims, particularly in cases involving the right to life (Article 2) and prohibition of torture (Article 3). In Centre for Legal Resources on Behalf of Valentin Câmpeanu v. Romania (Application No. 47848/08, Grand Chamber, July 17, 2014), the Court exceptionally recognized standing for an NGO to bring a claim on behalf of a deceased person with no known family members.
@@ -140,6 +156,11 @@ Article 34 ECHR provides: "The Court may receive applications from any person, n
 ### EU Article 263(4) TFEU -- Standing to Challenge EU Acts
 
 **Plaumann Test (Case 25/62, Plaumann v. Commission, 1963):** The CJEU established the highly restrictive test that an individual has standing to challenge an EU act only if it affects them "by reason of certain attributes which are peculiar to them or by reason of circumstances in which they are differentiated from all other persons." This test has been repeatedly criticized for being excessively restrictive.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="The Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg.<span class="credit">Cédric Puisney from Brussels, Belgium, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Lisbon Treaty Amendment:** Article 263(4) TFEU, as amended by the Lisbon Treaty (2009), added standing to challenge "regulatory acts which are of direct concern to [the applicant] and do not entail implementing measures," eliminating the individual concern requirement for this category of acts. In Inuit Tapiriit Kanatami v. Parliament and Council (Case C-583/11 P, 2013), the CJEU defined "regulatory act" as a non-legislative act of general application, limiting the scope of this liberalization.
 

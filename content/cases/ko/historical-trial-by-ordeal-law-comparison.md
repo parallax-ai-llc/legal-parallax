@@ -4,7 +4,8 @@ name: "신판과 결투 재판: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사"
 occupation: ["법률사", "비교법", "소송법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Matthew_Paris_Chronica_Maiora_Fourth_Lateran_Council.jpg/1280px-Matthew_Paris_Chronica_Maiora_Fourth_Lateran_Council.jpg"
+imageCredit: "Matthew Paris, <a href=\"https://commons.wikimedia.org/wiki/File:Matthew_Paris_Chronica_Maiora_Fourth_Lateran_Council.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trial_by_ordeal"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-16"
 **신학적 기초:** 하천 신판은 수메르어로 Id, 아카드어로 Naru로 알려진 강의 신의 심판을 호출하였다. 메소포타미아 점술 문헌은 강이 진실과 거짓을 구별하는 능력을 가진다는 믿음을 기록한다. 강은 자의적인 자연의 힘이 아니라 정의로운 판결을 내릴 수 있는 의식적인 신적 주체로 이해되었다.
 
 **쇠퇴:** 신아시리아 시대(기원전 약 900-612년)까지 하천 신판에 대한 언급은 드물어지며, 이는 사법적 선서, 증인 증언, 문서 증거를 포함한 다른 증거 방법으로 점진적으로 대체되었음을 시사한다. 이러한 쇠퇴의 원인은 논쟁의 대상이지만, 더 정교한 관료적 법적 절차의 발전과 인간사에 대한 신의 개입에 관한 신학적 가정의 변화를 포함할 수 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="두 번째 조항에서 주술 혐의자를 강물 신판에 맡기도록 한 함무라비 법전 비석." loading="lazy" />
+<figcaption>두 번째 조항에서 주술 혐의자를 강물 신판에 맡기도록 한 함무라비 법전 비석.<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 이집트의 신의 심판
 
@@ -221,6 +227,11 @@ lastUpdated: "2026-03-16"
 - **만장일치 평결:** 14세기까지 만장일치 평결의 요건이 확립되었다. 합의에 이르지 못한 배심은 합의에 도달할 때까지 음식, 음료, 불 없이 유지될 수 있었다(이 관행은 17세기까지 지속되었다).
 - **증거 법칙:** 보통법은 배심이 받을 수 있는 정보를 규율하는 증거 법칙을 점진적으로 발전시켰다: 전문 법칙, 성격 증거 배제 법칙, 자기부죄 거부 특권은 모두 배심 재판의 맥락에서 출현하였다.
 - **Bushel's Case (1670년):** 불법 집회로 기소된 윌리엄 펜을 유죄로 평결하기를 거부한 배심원 에드워드 부셸이 그의 평결로 인해 벌금과 구금을 당하였다. 민사법원은 대법원장 본의 재판으로 배심원은 그들의 평결로 인해 처벌받을 수 없다고 판시하여 배심의 독립 원칙을 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Microcosm_of_London_Plate_024_-_Court_of_King%27s_Bench%2C_Westminster_Hall_%28colour%29.jpg/1280px-Microcosm_of_London_Plate_024_-_Court_of_King%27s_Bench%2C_Westminster_Hall_%28colour%29.jpg" alt="웨스트민스터 홀의 왕좌법원(『마이크로코즘 오브 런던』, 1808)." loading="lazy" />
+<figcaption>웨스트민스터 홀의 왕좌법원(『마이크로코즘 오브 런던』, 1808).<span class="credit">Thomas Rowlandson and Augustus Charles Pugin, <a href="https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_024_-_Court_of_King%27s_Bench,_Westminster_Hall_(colour).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 역사적 의의와 현대적 유산
 

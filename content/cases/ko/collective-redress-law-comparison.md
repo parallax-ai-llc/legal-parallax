@@ -4,7 +4,8 @@ name: "집단적 권리구제 및 단체소송: 다국적 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "민사소송법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/38/Volkswagen_-_Dieselgate_Doppelganger_image.jpg"
+imageCredit: "Filip Frid, <a href=\"https://commons.wikimedia.org/wiki/File:Volkswagen_-_Dieselgate_Doppelganger_image.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Collective_redress"
 lastUpdated: "2026-03-16"
@@ -87,6 +88,11 @@ CAFA는 다음을 설정하여 집단소송에 대한 연방 관할권을 확대
 
 **Wal-Mart Stores, Inc. v. Dukes, 564 U.S. 338 (2011):** 법원은 공통성 기준을 강화하여 집단 청구가 집단 전체적 해결이 가능한 "공통 쟁점에 의존"해야 한다고 요구했다. 법원은 150만 명의 월마트 여성 직원이 성차별을 주장한 집단을 인가 취소했으며, 수천 개 매장에 걸친 재량적 고용 결정이 충분한 공통 쟁점을 제시하지 못한다고 판단했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="해 질 녘의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>미국 연방대법원은 Wal-Mart Stores, Inc. v. Dukes 판결(2011)에서 규칙 23의 공통성 요건을 강화하고 150만 명 규모의 집단에 대한 인가를 취소했다.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Epic Systems Corp. v. Lewis, 584 U.S. 497 (2018):** 법원은 개별 절차를 요구하는 중재합의가 연방중재법에 따라 집행 가능하다고 판시했으며, 이는 사실상 집단소송 참여를 방해하더라도 마찬가지라고 했다. 이 판결은 고용 및 소비자 분야에서 집단소송의 가용성을 상당히 감소시켰다.
 
 **TransUnion LLC v. Ramirez, 594 U.S. 413 (2021):** 구체적 피해를 입은 집단 구성원만이 Article III 당사자적격을 갖는다. 법원은 인가된 집단을 8,185명에서 1,853명으로 축소하여, 인가된 집단 내에서도 개별화된 피해 분석의 필요성을 강화했다.
@@ -111,6 +117,11 @@ CAFA는 다음을 설정하여 집단소송에 대한 연방 관할권을 확대
 
 Kapitalanleger-Musterverfahrensgesetz(KapMuG)는 2005년에 제정되었으며, 특히 자본시장 분쟁을 위한 모델소송 절차를 제공한다. 최소 10명의 개별 원고가 동일한 사실적 또는 법적 쟁점을 제기하는 청구를 제출하면 법원은 공통 쟁점의 초기 결정을 위한 모델소송(Musterverfahren)을 선정할 수 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Deutsche_Telekom_Zentrale_Bonn.jpg/1280px-Deutsche_Telekom_Zentrale_Bonn.jpg" alt="본의 도이치텔레콤 본사 입구" loading="lazy" />
+<figcaption>자본시장 모델소송법(KapMuG) 절차는 2005년부터 2024년까지 약 1만 7천 건의 청구가 병합된 도이치텔레콤 투자자 소송을 계기로 마련되었다.<span class="credit">Kalligraf, <a href="https://commons.wikimedia.org/wiki/File:Deutsche_Telekom_Zentrale_Bonn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **절차:** 원고 중에서 모델원고(Musterklager)가 선정된다. 공통 쟁점에 대한 모델소송 결정은 모든 계류 중인 개별 사건(Aussetzungsbeschlüsse)에 구속력을 갖는다. 모델소송 결정 후 개별 사건은 개별 쟁점(인과관계, 손해)의 결정을 위해 재개된다.
 
 **도이치텔레콤 모델소송 (2005-2024):** 약 17,000건의 개별 투자자 청구가 KapMuG에 따라 통합되었다. 여러 법원 심급을 거쳐 거의 20년에 걸친 소송 끝에, 이 사건은 모델소송 방식의 장점(공통 쟁점의 효율적 해결)과 단점(극도의 장기화)을 모두 보여주었다.
@@ -118,6 +129,11 @@ Kapitalanleger-Musterverfahrensgesetz(KapMuG)는 2005년에 제정되었으며, 
 ### 모델확인소송(Musterfeststellungsklage)
 
 **ZPO 제606-614조:** 2018년 11월 1일 발효된 Musterfeststellungsklage는 인정된 소비자 단체(UKlaG 등록부에 등재된 qualifizierte Einrichtungen)가 연방법무처(Bundesamt für Justiz)가 관리하는 공개 청구등록부(Klageregister)에 등록한 최소 50명의 소비자에게 영향을 미치는 공통 사실적 및 법적 쟁점에 대한 확인판결을 구할 수 있도록 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Geb%C3%A4ude_Oberlandesgericht_Braunschweig.jpg/1280px-Geb%C3%A4ude_Oberlandesgericht_Braunschweig.jpg" alt="브라운슈바이크 고등법원 청사" loading="lazy" />
+<figcaption>2018년 소비자단체연합(vzbv)이 폭스바겐을 상대로 제기한 최초의 모델확인소송은 브라운슈바이크 고등법원에서 심리되었고 2020년 약 8억 3천만 유로에 화해로 종결되었다.<span class="credit">UB.Esser, <a href="https://commons.wikimedia.org/wiki/File:Geb%C3%A4ude_Oberlandesgericht_Braunschweig.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **주요 특징:**
 - **단체 당사자적격:** 인정된 소비자 단체만이 소송을 제기할 수 있으며, 개별 소비자는 피해 당사자로 등록한다.
@@ -145,6 +161,11 @@ Kapitalanleger-Musterverfahrensgesetz(KapMuG)는 2005년에 제정되었으며, 
 ### EU Directive 2020/1828 대표소송
 
 2020년 11월 25일 채택되고 2023년 6월 25일 이행 기한(2023년 6월 25일부터 적용)인 이 지침은 모든 회원국에 걸쳐 집단적 권리구제의 최소 기준을 확립하기 위한 EU의 가장 포괄적인 노력을 대표한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="스트라스부르 유럽의회 본회의장" loading="lazy" />
+<figcaption>유럽의회와 이사회는 2020년 11월 25일 대표소송 지침을 채택했으며, 이 지침은 2023년 6월 25일부터 적용되었다.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **적용 범위(제2조):** 이 지침은 소비자 보호, 데이터 보호(GDPR), 금융 서비스, 여행 및 관광, 에너지, 통신, 환경, 보건, 여객 권리 분야에서 소비자 집단이익 보호를 위한 대표소송을 포함한다. 적용 범위는 부속서 I의 EU 법규 목록에 의해 정의되며, 위원회가 갱신할 수 있다.
 

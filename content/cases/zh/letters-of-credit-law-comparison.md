@@ -4,7 +4,8 @@ name: "信用证：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "贸易融资法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Busan_Container_Terminal_2006.jpg/1280px-Busan_Container_Terminal_2006.jpg"
+imageCredit: "Niels Johannes, <a href=\"https://commons.wikimedia.org/wiki/File:Busan_Container_Terminal_2006.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Letter_of_credit"
 lastUpdated: "2026-03-16"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-16"
 
 韩国法院坚定地维护独立性原则（독립성의 원칙），承认银行在信用证项下的义务独立于基础销售合同。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="多次确认信用证义务独立性的韩国大法院" loading="lazy" />
+<figcaption>多次确认信用证义务独立性的韩国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **大法院判决2003다60828（2003年）：** 法院裁定，保兑行在信用证项下的付款义务独立于申请人与受益人之间关于基础销售合同的争议，银行必须不顾商业当事方之间提出的主张而兑付相符提示。
 
 **大法院判决99다67602（2000年）：** 法院重申开证行不得基于基础交易中产生的抗辩拒绝付款，确立了独立性原则是韩国信用证法的基本特征。
@@ -59,6 +65,11 @@ lastUpdated: "2026-03-16"
 ### 严格相符标准
 
 **大法院判决2001다67600（2002年）：** 法院采纳了严格相符原则，裁定银行必须以合理的注意审查单据，确定其表面上是否构成相符提示。单据描述中不造成真正歧义的轻微差异可能不构成拒付理由，但该标准仍然远比"功能等价"方式严格。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Bill_of_lading%2C_steamer_Benton%2C_St._Louis%2C_July_28%2C_1890.jpg/1280px-Bill_of_lading%2C_steamer_Benton%2C_St._Louis%2C_July_28%2C_1890.jpg" alt="19世纪的提单;银行依信用证条款严格审核此类货运单据" loading="lazy" />
+<figcaption>19世纪的提单;银行依信用证条款严格审核此类货运单据。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Bill_of_lading,_steamer_Benton,_St._Louis,_July_28,_1890.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 近期发展
 
@@ -130,6 +141,11 @@ lastUpdated: "2026-03-16"
 ### 独立性原则（Abstraktionsprinzip）
 
 德国的抽象性原则为信用证义务的独立性提供了坚实的学理基础。联邦最高法院一贯裁定，银行在已保兑信用证项下的付款义务是抽象于（losgelöst）基础商业交易的。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="设有审理跟单信用证案件的第十一民事庭的卡尔斯鲁厄联邦最高法院(BGH)" loading="lazy" />
+<figcaption>设有审理跟单信用证案件的第十一民事庭的卡尔斯鲁厄联邦最高法院(BGH)。<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 **BGH, 1998年11月10日（XI ZR 370/97）：** 法院裁定，保兑行对相符单据的付款义务独立于基础销售合同，不受买卖双方之间争议的影响。
 

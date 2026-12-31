@@ -4,7 +4,8 @@ name: "비디오 게임 규제: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["엔터테인먼트법", "소비자 보호", "디지털 규제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/2020-03-08_08.21.39_PC_bang_in_South_Korea.jpg/1280px-2020-03-08_08.21.39_PC_bang_in_South_Korea.jpg"
+imageCredit: "MatthieuRicard, <a href=\"https://commons.wikimedia.org/wiki/File:2020-03-08_08.21.39_PC_bang_in_South_Korea.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Video_game_regulation"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국은 수익 기준 세계 4위의 비디오 게임 시장으로 연간 약 80억 달러를 창출하며, 깊이 내재된 게임 문화와 광범위한 규제 인프라를 보유하고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/10/PC_bang_in_2001.jpg" alt="2001년 한국의 PC방" loading="lazy" />
+<figcaption>2001년의 PC방. PC방은 게임산업진흥법에 따라 등록·규제된다.<span class="credit">Alex C, <a href="https://commons.wikimedia.org/wiki/File:PC_bang_in_2001.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **게임산업진흥에 관한 법률:** 이 법률은 한국의 비디오 게임 산업의 모든 측면을 규율하며, 다음을 포함한다:
 - GRAC에 의한 의무적 사전 출시 등급
@@ -66,6 +72,11 @@ GRAC로부터 등급을 받지 못한 게임은 한국에서 합법적으로 유
 
 **Brown v. Entertainment Merchants Association (564 U.S. 786, 2011):** 연방대법원의 획기적 판결은 비디오 게임이 수정헌법 제1조에 따라 보호되는 표현에 해당한다고 확립하여, 미성년자에 대한 폭력적 비디오 게임 판매를 제한하는 캘리포니아의 AB 1179를 무효화하였다. Scalia 대법관의 다수의견은 비디오 게임이 익숙한 문학적 수단을 통해 사상을 전달하며 서적, 연극 및 영화와 동일한 보호를 받을 자격이 있다고 판시하였다. 이 판결은 연방 또는 주의 콘텐츠 기반 비디오 게임 판매 제한을 사실상 배제한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="해 질 녘의 미국 연방대법원 건물" loading="lazy" />
+<figcaption>미국 연방대법원은 Brown v. Entertainment Merchants Association(2011)에서 비디오 게임이 보호되는 표현이라고 판단했다.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **ESRB 등급 체계:** 오락 소프트웨어 등급 위원회가 자발적 등급 체계를 운영한다:
 
 | 등급 | 설명 |
@@ -94,6 +105,11 @@ GRAC로부터 등급을 받지 못한 게임은 한국에서 합법적으로 유
 
 **청소년보호법(JuSchG) 및 JMStV:** 2021년에 포괄적으로 개혁된 독일의 청소년 보호 체계가 비디오 게임의 주요 규제 체계를 제공한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Gamescom_2009_-_Koelnmesse_S%C3%BCdeingang_%285473%29.jpg/1280px-Gamescom_2009_-_Koelnmesse_S%C3%BCdeingang_%285473%29.jpg" alt="2009년 게임스컴 기간의 쾰른메세 남쪽 입구" loading="lazy" />
+<figcaption>독일 최대 게임 박람회인 쾰른 게임스컴. 독일에서 게임은 청소년보호법에 따른 USK 연령 등급을 받는다.<span class="credit">Raimond Spekking, <a href="https://commons.wikimedia.org/wiki/File:Gamescom_2009_-_Koelnmesse_S%C3%BCdeingang_(5473).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **USK (Unterhaltungssoftware Selbstkontrolle):** USK는 법적 구속력이 있는 연령 분류(0, 6, 12, 16, 18)를 사용하여 비디오 게임을 등급 분류한다. 2003년 JuSchG 개혁 이후, USK 등급 없는 게임의 소매 유통은 금지되어 있다. USK는 폭력, 공포, 선정성, 차별, 언어, 약물 관련 내용을 포함한 콘텐츠를 평가한다.
 
 **2021년 JuSchG 개혁 -- 상호작용 위험:** 이 개혁은 전통적인 콘텐츠 기반 위험에 더하여 "상호작용 위험"(Interaktionsrisiken) 평가를 도입하였다:
@@ -118,6 +134,11 @@ BzKJ (연방 아동·청소년 미디어 보호청)는 게임 제공자에게 �
 - 콘텐츠 조정 및 추천 알고리즘의 투명성
 - 미성년자에 대한 위험을 포함한 시스템적 위험에 대한 위험 평가 및 완화
 - 불법 콘텐츠 신고를 위한 신뢰할 수 있는 신고자 메커니즘
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩" loading="lazy" />
+<figcaption>유럽연합 집행위원회가 있는 브뤼셀의 베를레몽 빌딩.<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **PEGI (Pan European Game Information):** PEGI는 38개 유럽 국가에서 자발적 연령 등급을 제공한다. PEGI 등급은 대부분의 국가에서 권고적이나 일부 관할권(영국, 포르투갈)에서는 법적 효력이 부여되었다. PEGI는 또한 특정 콘텐츠 유형(폭력, 비속어, 차별, 약물, 도박, 성적 내용, 공포, 게임 내 구매)을 나타내는 콘텐츠 기술어를 제공한다.
 

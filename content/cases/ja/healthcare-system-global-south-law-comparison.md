@@ -4,7 +4,8 @@ name: "医療制度：グローバルサウス法的比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "医療法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg"
+imageCredit: "Stefan Schäfer, Lich, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Universal_health_care"
 lastUpdated: "2026-03-17"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-17"
 
 2016年、国務院は「都市農村住民基本医療保険制度の統合に関する意見」（国発[2016]第3号）を発出し、NRCMSとURBMIの都市農村住民基本医療保険（URRBMI）への統合を指示した。2019年までにほぼ完了したこの統合は、都市・農村間のカバレッジ格差を解消し給付を標準化した。URRBMIの1人あたり政府補助金は2023年に640人民元に達した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/OPD_Hall%2CXianyue_Hospital.jpg/1280px-OPD_Hall%2CXianyue_Hospital.jpg" alt="中国・アモイの仙岳医院の外来ホール。" loading="lazy" />
+<figcaption>中国・アモイの仙岳医院の外来ホール。<span class="credit">HualinXMN, <a href="https://commons.wikimedia.org/wiki/File:OPD_Hall,Xianyue_Hospital.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 国家医療保障局（NHSA）
 
 2018年の国務院の機構改革により、国務院直属の副部長級機関として国家医療保障局（国家医疗保障局）が設立された。NHSAは、従前、人力資源社会保障部、国家衛生健康委員会、国家発展改革委員会及び民政部に分散していた機能を集約した。NHSAはBMI基金の管理、薬価交渉（集中一括調達による大幅な値下げの実現）、国家医薬品償還リスト（NRDL）の管理及び低所得層向け医療扶助プログラムの監督を行っている。
@@ -70,6 +76,11 @@ lastUpdated: "2026-03-17"
 - **Consumer Education and Research Centre v. Union of India (1995 AIR SC 922)：** 裁判所は、健康及び医療に対する権利がDPSPの第39条(e)、第41条及び第43条と結びつけた第21条に基づく基本的権利であると判示した。
 
 - **Mohd. Ahmed (Minor) v. Union of India (2014 (3) SCALE 651)：** すべての市民、特に子どもに医療施設を提供する国家の義務を再確認した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/AIIMS_central_lawn.jpg" alt="インドを代表する公立病院、ニューデリーの全インド医科大学（AIIMS）。" loading="lazy" />
+<figcaption>インドを代表する公立病院、ニューデリーの全インド医科大学（AIIMS）。<span class="credit">Dr.saptarshi, <a href="https://commons.wikimedia.org/wiki/File:AIIMS_central_lawn.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### アユシュマン・バーラト・プラダン・マントリ・ジャン・アーロギヤ・ヨージャナ（AB-PMJAY）
 
@@ -107,6 +118,11 @@ S.P. Gupta v. Union of India (1981 Supp SCC 87)における原告適格要件の
 
 - **Madala Mapasa Mankayi v. AngloGold Ashanti Ltd (2011 (3) SA 237 (CC))：** 裁判所は鉱山労働者による雇用主に対する珪肺症請求を認容し、大規模集団訴訟への道を開いた（2018年のチアミソ・トラスト和解：被害を受けた金鉱労働者に対する約50億ランド）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Constitutional_Court%2C_Constitution_Hill%2C_Johannesburg10.jpg" alt="Treatment Action Campaign（2002年）事件で国にHIV治療薬の提供を命じた南アフリカ憲法裁判所の内部。" loading="lazy" />
+<figcaption>Treatment Action Campaign（2002年）事件で国にHIV治療薬の提供を命じた南アフリカ憲法裁判所の内部。<span class="credit">Olaniyan Olushola, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court,_Constitution_Hill,_Johannesburg10.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 南アフリカの国民健康保険法（2024年）
 
 シリル・ラマポーザ大統領は2024年5月15日に国民健康保険法（2024年法律第20号）に署名し、単一支払者・単一購入者の皆保険制度の法的枠組みを確立した。主要な規定は以下のとおり：
@@ -137,6 +153,11 @@ S.P. Gupta v. Union of India (1981 Supp SCC 87)における原告適格要件の
 
 第197条～第200条は、普遍性（universalidade）、包括性（integralidade）及び衡平性（equidade）の3原則を中心とした統一保健制度（Sistema Único de Saúde, SUS）を設立している。基本保健法（1990年9月19日法律第8.080号）及び社会参加法（1990年12月28日法律第8.142号）は、3つのレベル（連邦、州、市）の分権的管理、保健評議会（conselhos de saúde）を通じた社会参加及び社会保障予算による資金調達を確立し、憲法上の枠組みを具体化している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Hospital_das_Cl%C3%ADnicas_%2828728717957%29.jpg/1280px-Hospital_das_Cl%C3%ADnicas_%2828728717957%29.jpg" alt="SUSネットワークの主要な公立教育病院、サンパウロのクリニカス病院。" loading="lazy" />
+<figcaption>SUSネットワークの主要な公立教育病院、サンパウロのクリニカス病院。<span class="credit">Governo do Estado de São Paulo, <a href="https://commons.wikimedia.org/wiki/File:Hospital_das_Cl%C3%ADnicas_(28728717957).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 医療の司法化（Judicialização da Saúde）
 
 ブラジルは世界で最も広範な健康権の司法化を経験している。ブラジルの裁判所は年間数十万件の健康関連訴訟を受理しており、個人の訴訟当事者がSUSのプロトコルに含まれない特定の医薬品、治療法又は処置の提供を国家に義務付ける仮処分（tutela antecipada）を求めている。連邦最高裁判所（Supremo Tribunal Federal, STF）はいくつかの画期的判決でこの現象に対処してきた：
@@ -163,6 +184,11 @@ S.P. Gupta v. Union of India (1981 Supp SCC 87)における原告適格要件の
 
 JKNは3つの参加者カテゴリーを通じて運営されている：(1) Penerima Bantuan Iuran（PBI）――保険料が政府により支払われる保険料補助受給者（2024年時点で約9,680万人の貧困及び準貧困層をカバー）；(2) Pekerja Penerima Upah（PPU）――保険料を雇用主と従業員が分担する被用者；(3) Pekerja Bukan Penerima Upah（PBPU）――自ら保険料を支払う自営業者。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Bpjs_kesehatan_office_soreang.jpg/1280px-Bpjs_kesehatan_office_soreang.jpg" alt="インドネシアのJKNを運営するBPJSクセハタンの西ジャワ州ソレアン事務所。" loading="lazy" />
+<figcaption>インドネシアのJKNを運営するBPJSクセハタンの西ジャワ州ソレアン事務所。<span class="credit">Ilham jayakesuma, <a href="https://commons.wikimedia.org/wiki/File:Bpjs_kesehatan_office_soreang.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### インドネシア憲法裁判所の審査
 
 インドネシア憲法裁判所（Mahkamah Konstitusi, MK）はJKN政策の形成において重要な役割を果たしてきた。判決第7/PUU-XVIII/2020号において、MKはほとんどの参加者カテゴリーの保険料を100%引き上げた2019年大統領令第75号の合憲性を審査した。保険料を調整する政府の権限を支持しつつも、MKは保険料引上げプロセスが透明性、参加及び説明責任の原則に従わなければならないと判示し、PBI参加者への保険料引上げを貧困層に不均衡な負担を課すものとして無効とした。
@@ -185,6 +211,11 @@ BPJS Kesehatanは設立以来慢性的な赤字に直面しており、2019年�
 フィルヘルス（Philippine Health Insurance Corporation）は共和国法第7875号（1995年国民健康保険法）に基づき設立された実施機関である。UHC法は保険料率を月収の2.75%から2025年までに5%の目標に引き上げ（第10条）、貧困層の保険料補助はたばこ及びアルコールに対する罪悪税（共和国法第10351号、2012年罪悪税改革法及び共和国法第11346号、2019年改正）により賄われている。
 
 フィリピン最高裁判所は、生命及び安全への脅迫に対するWrit of Amparo（A.M. No. 07-9-12-SC、2007年）及び環境衛生に対するWrit of Kalikasan（A.M. No. 09-6-8-SC、2010年）を含む複数のメカニズムを通じて健康権に取り組んできた。Pharmaceutical and Health Care Association of the Philippines v. Duque (2007, G.R. No. 173034)において、最高裁は母乳代替品の国際販売基準を実施する行政命令第51号の有効性を支持し、健康関連の商業慣行を規制する国家の権限を確認した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/PhilHealth_branch_at_Parkmall_%282026-01-05%29.jpg/1280px-PhilHealth_branch_at_Parkmall_%282026-01-05%29.jpg" alt="セブ州マンダウエ市のフィルヘルス支店。" loading="lazy" />
+<figcaption>セブ州マンダウエ市のフィルヘルス支店。<span class="credit">Wide Awake!, <a href="https://commons.wikimedia.org/wiki/File:PhilHealth_branch_at_Parkmall_(2026-01-05).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

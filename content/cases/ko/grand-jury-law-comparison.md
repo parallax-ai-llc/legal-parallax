@@ -4,7 +4,8 @@ name: "대배심: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사소송법", "헌법", "시민참여"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_%28page_1%29.jpg/1280px-Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_%28page_1%29.jpg"
+imageCredit: "National Archives and Records Administration. Office of the Federal Register, <a href=\"https://commons.wikimedia.org/wiki/File:Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_(page_1).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Grand_jury"
 lastUpdated: "2026-03-11"
@@ -62,6 +63,11 @@ lastUpdated: "2026-03-11"
 
 2018년에 설립된 이 위원회는 외부 민간위원으로 구성되어 중대한 공익적 사건에서 검찰의 결정을 심사하며, 대배심의 민주적 정당성 기능과 유사한 형태의 시민 감독을 제공한다. 이 위원회는 불기소처분의 재검토를 권고할 수 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="2008년 도입된 국민참여재판 제도를 관장하는 대법원." loading="lazy" />
+<figcaption>2008년 도입된 국민참여재판 제도를 관장하는 대법원.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 법적 체계
@@ -92,6 +98,11 @@ lastUpdated: "2026-03-11"
 | 증거법칙 | 적용되지 않음 |
 | 변호인 | 대배심실 내 허용되지 않음 |
 | 비밀성 | 엄격 (Fed. R. Crim. P. 6(e)) |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Daniel_Patrick_Moynihan_United_States_Courthouse_%2855314001073%29.jpg/1280px-Daniel_Patrick_Moynihan_United_States_Courthouse_%2855314001073%29.jpg" alt="뉴욕 남부지구 연방 대배심이 열리는 맨해튼의 대니얼 패트릭 모이니핸 연방법원 청사." loading="lazy" />
+<figcaption>뉴욕 남부지구 연방 대배심이 열리는 맨해튼의 대니얼 패트릭 모이니핸 연방법원 청사.<span class="credit">ajay_suresh, <a href="https://commons.wikimedia.org/wiki/File:Daniel_Patrick_Moynihan_United_States_Courthouse_(55314001073).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 권한과 기능
 
@@ -142,6 +153,11 @@ lastUpdated: "2026-03-11"
 
 대배심원과 동등하지는 않지만, 참심원(Schoeffen, 시민 판사)은 지방법원(Amtsgericht) 수준 및 지방법원(Landgericht) 수준에서 형사사건의 심판에 참여한다. 참심원은 지역사회 명부에서 선정된 시민으로서 직업법관과 함께 재판에 참여하며 유·무죄 및 양형에 관한 완전한 투표권을 가진다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Landgericht_Kassel.jpg/1280px-Landgericht_Kassel.jpg" alt="카셀 지방법원(Landgericht). 독일의 형사부는 직업법관과 참심원(Schöffen)으로 구성된다." loading="lazy" />
+<figcaption>카셀 지방법원(Landgericht). 독일의 형사부는 직업법관과 참심원(Schöffen)으로 구성된다.<span class="credit">Gerd Fahrenhorst, <a href="https://commons.wikimedia.org/wiki/File:Landgericht_Kassel.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 | 특징 | 참심원 제도 |
 |------|-------------|
 | 법원 수준 | 지방법원(Schoeffengericht); 지방법원(Grosse Strafkammer) |
@@ -160,6 +176,11 @@ lastUpdated: "2026-03-11"
 ### 유럽인권협약 -- 기소에 관한 정보권
 
 유럽인권협약 제6조 제3항 (a)는 형사범죄로 기소된 모든 사람이 "자신에 대한 혐의의 성격과 사유에 관하여, 자신이 이해하는 언어로 즉시 상세하게 통지받을" 권리를 규정한다. 이 조항은 기소 과정을 규율하나 특정 메커니즘(대배심 또는 기타)을 규정하지는 않는다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="프랑스 스트라스부르의 유럽인권재판소." loading="lazy" />
+<figcaption>프랑스 스트라스부르의 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Pelissier and Sassi v. France [GC], Application No. 25444/94, Judgment of March 25, 1999:** 대재판부는 혐의의 성격과 사유에 관해 통지받을 권리는 범죄의 법적 성격 규정을 포함하여 광의로 해석되어야 한다고 판시하였다. 피고인이 통지받은 것과 실질적으로 다른 혐의로 유죄판결을 받는 것은 제6조 제3항 (a)를 위반한다.
 

@@ -4,7 +4,8 @@ name: "광업 규제: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["환경법", "천연자원법", "산업규제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Bingham_Canyon_April_2005.jpg/1280px-Bingham_Canyon_April_2005.jpg"
+imageCredit: "Tim Jarrett, <a href=\"https://commons.wikimedia.org/wiki/File:Bingham_Canyon_April_2005.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mining_law"
 lastUpdated: "2026-03-11"
@@ -120,6 +121,11 @@ Surface Mining Control and Reclamation Act of 1977은 석탄 광업에 대한 �
 
 독일의 갈탄(Braunkohle) 광업은 가장 논쟁적인 환경 문제 중 하나였다. Kohleverstromungsbeendungsgesetz (2020)를 통해 입법화된 석탄 퇴출(Kohleausstieg)은 원래 석탄 발전 종료 시한을 2038년으로 설정하였으며, 2022년 연립 협정에서 노르트라인-베스트팔렌의 퇴출을 2030년으로 앞당겼다. 그럼에도 불구하고 뤼체라트(Lützerath) 마을은 2023년 1월 가르츠바일러 II(Garzweiler II) 노천 갈탄광 확장을 위해 철거되어 대규모 시위를 촉발하였다. 연방헌법재판소는 철거를 막는 가처분 결정을 내리지 않았다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Garzweiler_surface_mine%2C_October_2018%2C_-01.jpg/1280px-Garzweiler_surface_mine%2C_October_2018%2C_-01.jpg" alt="뤼체라트 마을 철거로 이어진 가르츠바일러 갈탄 노천광" loading="lazy" />
+<figcaption>뤼체라트 마을 철거로 이어진 가르츠바일러 갈탄 노천광<span class="credit">Martin Falbisoner, <a href="https://commons.wikimedia.org/wiki/File:Garzweiler_surface_mine,_October_2018,_-01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 광산 안전
 
 BBergG는 포괄적인 광산 안전 조항을 포함하며, Allgemeine Bundesbergverordnung (ABBergV)와 각 채굴 방법별 특별 규정으로 보완된다. 주 광업 당국(Bergämter)이 점검을 실시하고 안전 요건을 집행한다.
@@ -136,6 +142,11 @@ BBergG는 포괄적인 광산 안전 조항을 포함하며, Allgemeine Bundesbe
 | 국내 가공 | EU 연간 소비량의 최소 40% |
 | 국내 재활용 | EU 연간 소비량의 최소 25% |
 | 단일 국가 의존도 | 어떤 핵심 원자재든 단일 제3국으로부터 65%를 초과하지 않도록 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부(베를레몽 빌딩)" loading="lazy" />
+<figcaption>브뤼셀의 유럽연합 집행위원회 본부(베를레몽 빌딩)<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 전략 프로젝트에는 신속한 허가(채굴 24개월; 가공 12개월)와 간소화된 환경 심사가 적용된다.
 
@@ -154,6 +165,11 @@ Extractive Waste Directive에 따라 발간된 채굴 산업 폐기물 관리에
 ### ECHR과 광업
 
 **Tatar v. Romania (Application No. 67021/01, 2009):** 금광에서 발생한 바이아마레(Baia Mare) 시안화물 유출 사고에 이어, 법원은 루마니아가 광업 운영으로 인한 환경 오염으로부터 주민을 보호하지 못한 점에 대해 제8조 위반을 인정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소 법정<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Brincat and Others v. Malta (Application No. 60908/11, 2014):** 조선소에서의 석면 노출에 관한 사건이었으나, 알려진 환경 건강 위험으로부터 근로자를 보호할 국가적 의무에 관한 법원의 원칙은 광업 운영에도 동일하게 적용된다.
 

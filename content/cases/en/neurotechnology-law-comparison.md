@@ -4,7 +4,8 @@ name: "Neurotechnology Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Technology Law", "Bioethics", "Human Rights Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/EEG_cap.jpg"
+imageCredit: "Thuglas at English Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:EEG_cap.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Neurotechnology"
 lastUpdated: "2026-03-11"
@@ -77,6 +78,11 @@ The United States regulates neurotechnology primarily through its medical device
 | Minnesota | HF 1370 (2024) | Introduced; comprehensive neurodata protection |
 | Vermont | S 203 (2024) | Committee review |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ac/Brain-computer_interface_%28schematic%29.jpg" alt="Schematic of a brain-computer interface" loading="lazy" />
+<figcaption>Schematic of a brain-computer interface (BCI): neural signals are recorded, decoded and used to control an external device.<span class="credit">Carmena et al., PLoS Biology, <a href="https://commons.wikimedia.org/wiki/File:Brain-computer_interface_(schematic).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.5">CC BY 2.5</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -124,6 +130,11 @@ Adopted by the OECD Council on December 11, 2019, this was the first internation
 
 The Recommendation is non-binding but establishes normative expectations for OECD member states including South Korea, the United States, and Germany.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_002.jpg/1280px-Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_002.jpg" alt="OECD headquarters at the Château de la Muette in Paris" loading="lazy" />
+<figcaption>OECD headquarters at the Château de la Muette in Paris. The OECD Council adopted its neurotechnology recommendation in 2019.<span class="credit">MySociety, <a href="https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_20_March_2019_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### Council of Europe Strategic Action Plan (2023)
 
 The Council of Europe's Committee on Bioethics (DH-BIO) launched a strategic action plan on neurotechnology and human rights in 2023, examining whether existing human rights instruments -- particularly the European Convention on Human Rights and the Oviedo Convention on Human Rights and Biomedicine (1997) -- adequately protect against neurotechnology-related threats to mental privacy, cognitive liberty, and personal identity.
@@ -142,9 +153,19 @@ The EU AI Act, adopted on June 13, 2024, addresses neurotechnology indirectly th
 
 The IBC published its report "The Ethics of Neurotechnology" in December 2021, recommending that states develop specific legal frameworks for neurotechnology governance addressing mental privacy, cognitive liberty (the right to alter one's own mental states), the right to mental integrity (protection against unauthorized manipulation), and psychological continuity (preservation of personal identity).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Paris_-_UNESCO_%2829775501630%29.jpg/1280px-Paris_-_UNESCO_%2829775501630%29.jpg" alt="UNESCO headquarters in Paris" loading="lazy" />
+<figcaption>UNESCO headquarters in Paris. UNESCO has led work on global ethical standards for neurotechnology.<span class="credit">Fred Romero from Paris, France, <a href="https://commons.wikimedia.org/wiki/File:Paris_-_UNESCO_(29775501630).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### Chile -- Constitutional Neurorights
 
 While outside the four core jurisdictions, Chile's pioneering neurorights legislation warrants mention. On October 25, 2021, Chile became the first country to constitutionally protect neurorights through an amendment to Article 19 No. 1 of the Chilean Constitution, establishing that "scientific and technological development shall be at the service of people and shall be carried out with respect for life and physical and psychic integrity." The implementing law (Ley 21.383/2024) prohibits the sale, commercialization, and unauthorized use of brain data and establishes protections for mental privacy.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Edificio_del_Congreso_Nacional_de_Chile_%28Valpara%C3%ADso%29.jpg/1280px-Edificio_del_Congreso_Nacional_de_Chile_%28Valpara%C3%ADso%29.jpg" alt="National Congress of Chile in Valparaíso" loading="lazy" />
+<figcaption>The National Congress of Chile in Valparaíso, which amended the Constitution in 2021 to protect neurorights.<span class="credit">ShootingStarMax, <a href="https://commons.wikimedia.org/wiki/File:Edificio_del_Congreso_Nacional_de_Chile_(Valpara%C3%ADso).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

@@ -4,7 +4,8 @@ name: "법정모욕: 관할권별 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "법원 절차", "사법 권한"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg/1280px-Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg"
+imageCredit: "Joe Gratz, <a href=\"https://commons.wikimedia.org/wiki/File:Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Contempt_of_court"
 lastUpdated: "2026-03-11"
@@ -57,6 +58,11 @@ lastUpdated: "2026-03-11"
 
 **대법원 2007정모3 결정:** 대법원은 제61조에 따른 재판장의 법정경찰권 범위를 명확히 하였으며, 이 권한이 절차의 공정하고 질서 있는 진행에 필수적인 사법 권한의 본질적 속성이지만, 법률이 정한 한도 내에서 행사되어야 한다고 확립하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원 청사" loading="lazy" />
+<figcaption>대법원은 2007정모3 결정에서 재판장의 법정경찰권을 사법권에 내재한 권한으로 보면서도 절제하여 행사해야 한다고 했다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **헌법재판소 제61조 결정 (2014):** 헌법재판소는 즉결 감치 권한의 합헌성을 검토하여, 정식 형사 절차 없는 구금이 무죄 추정 원칙에 대한 우려를 제기하지만, 즉시 항고권을 포함한 적절한 절차적 안전장치가 보장되는 한, 법정 질서를 유지해야 하는 절박한 필요에 의해 합헌적으로 정당화된다고 판시하였다.
 
 ## 미국
@@ -89,6 +95,11 @@ lastUpdated: "2026-03-11"
 
 **International Union, United Mine Workers v. Bagwell, 512 U.S. 821 (1994):** 버지니아 법원이 파업 중 금지명령 위반에 대해 United Mine Workers 노동조합에 6,400만 달러 이상의 표면상 강제적 벌금을 부과하였다. 대법원은 이러한 비보상적 벌금이 본질적으로 형사적이며, 배심 재판을 포함한 형사 절차상 보호를 필요로 한다고 판시하였다. 이 사건은 복잡한 금지명령 위반에 대한 대규모 비보상적 법정모욕 벌금 부과에는 일반적으로 형사 절차가 필요하다는 것을 확립하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="해 질 녘의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>미국 연방대법원은 United Mine Workers v. Bagwell 판결(1994)에서 명목상 강제적인 6,400만 달러의 벌금이 실질적으로 형사적 성격을 가지므로 배심재판이 필요하다고 판시했다.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Bloom v. Illinois, 391 U.S. 194 (1968):** 대법원은 형사적 법정모욕이 모든 근본적 측면에서 범죄이며, 중대한 법정모욕 혐의(6개월을 초과하는 잠재적 구금이 수반되는)에는 수정헌법 제6조에 따라 배심 재판을 받을 권리가 있다고 판시하였다.
 
 **Cooke v. United States, 267 U.S. 517 (1925):** 법원은 즉결 재판이 간접적 법정모욕 -- 법원의 즉각적 면전 밖에서 발생하는 법정모욕 -- 에는 부적절하다고 판시하였다. 변호사와 그의 의뢰인이 판사의 공정성을 의심하는 서신을 제출한 이유로 구금되었다. 법원은 사건을 환송하며, 간접적 법정모욕에는 통지, 심리 및 완전한 형사 절차상 보호가 필요하다고 확립하였다.
@@ -102,6 +113,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일은 영미법 전통에 견줄 만한 통합된 "법정모욕"(Missachtung des Gerichts) 교리를 인정하지 않는다. 대신, 독일법은 법정 내 부정행위와 법원 명령 불이행을 각각 고유한 절차적 규칙과 형벌 구조를 가진 여러 별개의 법률적 메커니즘을 통해 다룬다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Berlin_Landgericht_courtroom.jpg/1280px-Berlin_Landgericht_courtroom.jpg" alt="베를린 지방법원의 역사적인 법정" loading="lazy" />
+<figcaption>독일의 재판장은 일반적인 법정모욕 권한 대신 법원조직법(GVG) 제178조의 질서금(Ordnungsgeld)과 질서구금 같은 법정 조치로 법정 질서를 유지한다.<span class="credit">PetrusSilesius, <a href="https://commons.wikimedia.org/wiki/File:Berlin_Landgericht_courtroom.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **GVG 제178조 (법정 내 부정행위 -- Ungebuehr):** 법원조직법(Gerichtsverfassungsgesetz) 제178조는 법정 질서를 유지하기 위한 주요 메커니즘을 제공한다. 법원의 개정 중 "부적절한 행위"(Ungebuehr)를 범한 당사자, 피고인, 증인, 감정인 또는 관계없는 자에 대해, 법원은 1,000유로 이하의 질서금(Ordnungsgeld) 또는 1주 이내의 질서구금(Ordnungshaft)을 즉시 집행과 함께 부과할 수 있다. 질서금이 부과된 경우, 법원은 벌금을 징수할 수 없는 경우 어느 범위에서 구금으로 대체할 수 있는지를 동시에 결정해야 한다. 결정은 관계없는 자에 대해서는 재판장 단독으로, 당사자 및 기타 참가인에 대해서는 합의체로 이루어진다. 제재를 부과하기 전에 해당인에게 진술하고 사과할 기회를 부여해야 한다.
 
@@ -154,6 +170,11 @@ lastUpdated: "2026-03-11"
 ### 주요 판례
 
 **Sunday Times v. United Kingdom (No. 1), App. No. 6538/74 (1979):** Sunday Times가 탈리도마이드 사건의 합의 협상에 관한 기사를 발행하였고, 계류 중인 소송을 "선결"한다는 이유로 영국 법정모욕법에 따라 금지 처분을 받았다. 유럽인권재판소는 금지 처분이 "법률에 의해 규정"되고 사법 권위 유지라는 정당한 목적을 추구하지만, 공중이 논쟁의 여지 없는 공적 관심사에 관한 정보를 받을 중대한 이익을 가지고 있으므로 "민주 사회에서 필요"하지 않다고 판시하였다. 이 판결은 언론 보도를 제한하는 법정모욕법이 엄격하게 정당화되고 좁게 맞춤되어야 한다고 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>유럽인권재판소는 Sunday Times v. United Kingdom 판결(1979)에서 탈리도마이드 소송 보도를 금지한 영국 법정모욕법상의 금지명령이 협약 제10조를 위반했다고 판단했다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Kyprianou v. Cyprus, App. No. 73797/01 (대재판부, 2005):** 키프로스 변호사가 반대심문 중 법원이 무례하다고 간주한 발언을 한 이유로 5일의 구금형을 선고받았다. 대재판부는 제10조(표현의 자유)와 제6조(공정한 재판) 모두의 위반을 인정하였다. 법원은 변호사의 발언에 개인적으로 감정이 상한 동일한 판사가 법정모욕 혐의를 공정하게 재판할 수 없으며, 구금은 "해당 변호사뿐만 아니라 변호사 직업 전체에 위축 효과"를 미칠 비례하지 않는 제재라고 판시하였다.
 

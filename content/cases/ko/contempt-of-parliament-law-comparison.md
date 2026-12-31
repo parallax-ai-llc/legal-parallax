@@ -4,7 +4,8 @@ name: "의회모욕: 관할권별 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["헌법", "의회법", "입법 절차"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/United_States_Capitol%2C_east_front_%282014%29.jpg/1280px-United_States_Capitol%2C_east_front_%282014%29.jpg"
+imageCredit: "Michael Scialdone, <a href=\"https://commons.wikimedia.org/wiki/File:United_States_Capitol,_east_front_(2014).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Contempt_of_Parliament"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 국회는 헌법 제61조에 따른 국정감사 및 조사 권한을 보유한다: "국회는 국정을 감사하거나 특정한 국정사안에 대하여 조사할 수 있으며, 이에 직접 관련된 서류의 제출과 증인의 출석 및 증언이나 의견의 진술을 요구할 수 있다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg" alt="서울 여의도의 국회의사당" loading="lazy" />
+<figcaption>헌법 제61조는 국회에 국정을 감사하거나 특정 국정사안을 조사하고 서류 제출과 증인 출석을 요구할 권한을 부여한다.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 국회에서의 증언·감정 등에 관한 법률
 
@@ -69,6 +75,11 @@ lastUpdated: "2026-03-11"
 
 **Bannon v. United States (D.C. 순회법원 2023):** Steve Bannon은 1월 6일 공격을 조사하는 하원 특별위원회의 소환장에 불응한 혐의로 의회모욕 형사 2건에 대해 유죄 판결을 받았다. Bannon은 4개월의 구금형을 선고받았다. D.C. 순회법원은 유죄 판결을 확인하며 Bannon의 행정특권 및 변호사 조언 항변을 기각하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Steve_Bannon_by_Gage_Skidmore.jpg/1280px-Steve_Bannon_by_Gage_Skidmore.jpg" alt="2017년 CPAC에서 연설하는 스티브 배넌" loading="lazy" />
+<figcaption>스티브 배넌은 하원 1·6 특별위원회의 소환장에 불응해 의회모독죄로 유죄 판결을 받았으며, D.C. 연방항소법원은 이를 유지했다.<span class="credit">Gage Skidmore, <a href="https://commons.wikimedia.org/wiki/File:Steve_Bannon_by_Gage_Skidmore.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Peter Navarro (2023-2024):** 전 백악관 무역고문 Peter Navarro는 1월 6일 위원회 소환장에 불응한 의회모욕으로 유사하게 유죄 판결을 받아 4개월의 형을 선고받았다.
 
 **Eric Holder (2012):** Eric Holder 법무장관은 "Fast and Furious" 무기 유통 작전 관련 문서 제출을 거부하여 하원에 의해 모욕으로 의결되었다. 형사적 모욕 회부는 법무부에 의해 기소되지 않았으며, 민사 집행 소송은 수년간 소송이 진행되었다.
@@ -97,6 +108,11 @@ lastUpdated: "2026-03-11"
 
 의회조사위원회법은 절차적 체계를 확립한다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Paul-L%C3%B6be-Haus%2C_Westseite%2C_Frontalansicht%2C_Berlin-Mitte%2C_151223%2C_ako.jpg/1280px-Paul-L%C3%B6be-Haus%2C_Westseite%2C_Frontalansicht%2C_Berlin-Mitte%2C_151223%2C_ako.jpg" alt="베를린 파울뢰베하우스의 서쪽 정면" loading="lazy" />
+<figcaption>2001년 조사위원회법(PUAG)의 규율을 받는 연방의회 조사위원회는 제국의회 의사당 옆 파울뢰베하우스의 위원회 회의실에서 열린다.<span class="credit">Ansgar Koreng, <a href="https://commons.wikimedia.org/wiki/File:Paul-L%C3%B6be-Haus,_Westseite,_Frontalansicht,_Berlin-Mitte,_151223,_ako.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 | 권한 | 법적 근거 | 집행 |
 |-------|-------------|-------------|
 | 증인 소환 | PUAG 제20조 | 법원을 통한 이행 강제 |
@@ -119,11 +135,21 @@ lastUpdated: "2026-03-11"
 
 연방헌법재판소는 의회 조사 권한에 관한 중요한 원칙을 확립하였다. BVerfGE 67, 100 (Flick 위원회 결정, 1984)에서, 법원은 조사위원회를 설치할 수 있는 소수자의 권리가 의회 야당 권리의 근본적 요소이며, 다수가 절차적 조작을 통해 조사를 방해할 수 없다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="카를스루에의 독일 연방헌법재판소 청사" loading="lazy" />
+<figcaption>연방헌법재판소는 플리크 위원회 결정(BVerfGE 67, 100, 1984)에서 조사위원회를 설치하고 운영할 의회 소수파의 권리를 보호했다.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR 및 EU
 
 ### 유럽의회
 
 유럽의회는 TFEU 제226조에 따라 "연합법의 시행에 있어서의 위반 또는 부실 행정 혐의를 조사하기 위한" 임시 조사위원회의 설치를 허용하는 제한된 조사 권한을 보유한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="스트라스부르 유럽의회 본회의장" loading="lazy" />
+<figcaption>유럽의회는 유럽연합기능조약 제226조에 따라 임시 조사위원회를 설치할 수 있으나 그 조사권은 제한적이다.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **규정 (EU, Euratom) No 2020/2092:** 법치 조건부 규정은 직접적인 모욕 메커니즘은 아니지만, 입법 감독의 방해를 포함하여 법치를 훼손하는 회원국에 대해 EU가 자금을 보류할 수 있도록 한다.
 

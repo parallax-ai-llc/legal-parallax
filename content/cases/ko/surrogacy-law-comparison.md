@@ -4,7 +4,8 @@ name: "대리출산법: 비교법적 분석"
 date: "2025-02-25"
 nationality: "국제"
 occupation: ["법률 분석", "형법", "비교법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Diagram_showing_human_embryo_grades_for_in_vitro_fertilisation_%28IVF%29.jpg/1280px-Diagram_showing_human_embryo_grades_for_in_vitro_fertilisation_%28IVF%29.jpg"
+imageCredit: "K. Hardy, <a href=\"https://commons.wikimedia.org/wiki/File:Diagram_showing_human_embryo_grades_for_in_vitro_fertilisation_(IVF).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Surrogacy_laws_by_country"
 lastUpdated: "2026-03-11"
@@ -126,6 +127,11 @@ AB 1217 (2012)에 의해 확립된 캘리포니아의 대리출산 체계는 세
 
 독일은 유럽에서 가장 제한적인 대리출산 체계를 유지하며, 출산모와 아동의 존엄성이 생식 능력의 상품화를 배제한다는 원칙에 기반한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(BGH). 2014년(XII ZB 463/13) 의뢰 부모를 법적 부모로 정한 캘리포니아 판결을 승인했다." loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH). 2014년(XII ZB 463/13) 의뢰 부모를 법적 부모로 정한 캘리포니아 판결을 승인했다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **배아보호법 (ESchG -- Embryonenschutzgesetz, 1990):**
 
 - **제1조 제1항 제7호:** 출산 후 아동을 영구적으로 포기할 의사가 있는 여성("대리모")에게 배아를 이전하는 것을 형사 범죄로 규정한다. 벌칙: 3년 이하 징역 또는 벌금.
@@ -181,6 +187,11 @@ AB 1217 (2012)에 의해 확립된 캘리포니아의 대리출산 체계는 세
 - 의뢰부모와 아동 사이에 유전적 유대가 존재하는 경우, 국가는 해당 관계의 법적 인정을 위한 메커니즘을 제공하여야 함
 
 **Labassee v. France, App. No. 65941/11 (2014):** Mennesson과 같은 날 결정되었으며, 동일한 논리로 -- 미네소타에서 대리출산을 통해 확립된 친자관계를 인정하지 않은 프랑스의 거부가 제8조를 위반한다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="프랑스 스트라스부르의 유럽인권재판소. Mennesson v. France(2014)는 해외 대리출산으로 태어난 아동의 법적 친자관계 인정을 요구했다." loading="lazy" />
+<figcaption>프랑스 스트라스부르의 유럽인권재판소. Mennesson v. France(2014)는 해외 대리출산으로 태어난 아동의 법적 친자관계 인정을 요구했다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Paradiso and Campanelli v. Italy, App. No. 25358/12 (Grand Chamber, 2017. 1. 24.):**
 

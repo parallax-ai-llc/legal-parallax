@@ -4,7 +4,8 @@ name: "Unfair Business Practices: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Contract Law", "Consumer Protection", "Competition Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Apex_Building%2C_headquarters_of_the_Federal_Trade_Commission%2C_on_Constitution_Avenue_and_7th_Streets_in_Washington%2C_D.C.jpg/1280px-The_Apex_Building%2C_headquarters_of_the_Federal_Trade_Commission%2C_on_Constitution_Avenue_and_7th_Streets_in_Washington%2C_D.C.jpg"
+imageCredit: "Harrison Keely, <a href=\"https://commons.wikimedia.org/wiki/File:The_Apex_Building,_headquarters_of_the_Federal_Trade_Commission,_on_Constitution_Avenue_and_7th_Streets_in_Washington,_D.C.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Unfair_business_practices"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ South Korea's unfair business practices regime is among the most comprehensive i
 ### KFTC Enforcement
 
 The Korea Fair Trade Commission has authority to investigate unfair business practices ex officio or upon complaint, issue corrective orders requiring cessation of unfair practices and publication of corrective measures, impose surcharges (과징금) of up to 10 percent of relevant revenue for violations, and refer cases for criminal prosecution. In 2024, the KFTC imposed approximately 1.2 trillion KRW (roughly $900 million) in total surcharges across all competition and fair trade enforcement actions.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="Offices of the Korea Fair Trade Commission (KFTC) at the Government Complex Sejong." loading="lazy" />
+<figcaption>Offices of the Korea Fair Trade Commission (KFTC) at the Government Complex Sejong.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Fair Labeling and Advertising Act
 
@@ -134,6 +140,11 @@ Annex I contains 31 commercial practices considered unfair in all circumstances,
 ### CJEU Jurisprudence
 
 **Canal Digital Danmark A/S (Case C-611/14, 2016):** The Court clarified the definition of "invitation to purchase" under the Directive and the information that must be disclosed in commercial communications presenting product characteristics and price.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Court_of_Justice_of_the_European_Union_Luxembourg_05.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_05.jpg" alt="The Court of Justice of the European Union in Luxembourg, whose rulings interpret the Unfair Commercial Practices Directive." loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg, whose rulings interpret the Unfair Commercial Practices Directive.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Verband Sozialer Wettbewerb eV v. TofuTown.com GmbH (Case C-422/16, 2017):** While primarily a food labeling case, the Court applied unfair commercial practices principles to product designations that mislead consumers about the nature of products.
 

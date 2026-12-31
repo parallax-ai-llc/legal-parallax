@@ -4,7 +4,8 @@ name: "مسؤولية الذكاء الاصطناعي: تحليل قانوني �
 date: "2026-03-11"
 nationality: "مقارن"
 occupation: ["قانون التكنولوجيا", "قانون الأضرار", "قانون سلامة المنتجات"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg"
+imageCredit: "BalticServers.com, <a href=\"https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Artificial_intelligence"
 lastUpdated: "2026-03-11"
@@ -43,6 +44,11 @@ lastUpdated: "2026-03-11"
 
 **مسؤولية المنتجات:** قد تخضع أنظمة الذكاء الاصطناعي لمسؤولية المنتجات الصارمة بموجب إعادة الصياغة (الثالثة) لقانون الأضرار: مسؤولية المنتجات (1998).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Tesla_Autopilot_cameras.jpg/1280px-Tesla_Autopilot_cameras.jpg" alt="كاميرات نظام القيادة الآلية في سيارة تسلا؛ أدت حوادث أنظمة مساعدة السائق إلى بعض أولى دعاوى مسؤولية الذكاء الاصطناعي في الولايات المتحدة." loading="lazy" />
+<figcaption>كاميرات نظام القيادة الآلية في سيارة تسلا؛ أدت حوادث أنظمة مساعدة السائق إلى بعض أولى دعاوى مسؤولية الذكاء الاصطناعي في الولايات المتحدة.<span class="credit">Votpuske, <a href="https://commons.wikimedia.org/wiki/File:Tesla_Autopilot_cameras.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **الإهمال:** يدين مطورو ومُنشرو الذكاء الاصطناعي بواجب العناية المعقولة في تصميم وتدريب واختبار ونشر ومراقبة أنظمة الذكاء الاصطناعي.
 
 **المادة 230 من قانون آداب الاتصالات (47 U.S.C. Section 230):** ما إذا كانت حصانة المادة 230 تمتد إلى المحتوى المُنتج بالذكاء الاصطناعي هو موضع تقاضٍ نشط.
@@ -61,6 +67,11 @@ lastUpdated: "2026-03-11"
 
 **قانون الذكاء الاصطناعي الأوروبي (Regulation (EU) 2024/1689):** دخل حيز النفاذ في 1 أغسطس 2024، يُرسي أول إطار تنظيمي شامل قائم على المخاطر للذكاء الاصطناعي في العالم. رغم أنه ليس قانون مسؤولية مباشرة، فإن التزاماته تُنشئ تداعيات مهمة لمطالبات المسؤولية المدنية. عقوبات تصل إلى 35 مليون يورو أو 7% من حجم الأعمال العالمي السنوي.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="محكمة العدل الاتحادية (BGH)، أعلى محكمة مدنية وجنائية في ألمانيا، في كارلسروه." loading="lazy" />
+<figcaption>محكمة العدل الاتحادية (BGH)، أعلى محكمة مدنية وجنائية في ألمانيا، في كارلسروه.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **توجيه مسؤولية الذكاء الاصطناعي المقترح (COM(2022) 496):** يُنشئ آليتين رئيسيتين:
 - **قرينة السببية (المادة 4):** عندما يُثبت المدعي خطأ المدعى عليه ويُبيّن أنه من المحتمل بشكل معقول أن الخطأ أثّر على مُخرجات نظام الذكاء الاصطناعي، تُنشأ قرينة قابلة للدحض على السببية. يعالج هذا تحدي "الصندوق الأسود".
 - **حق الإفصاح (المادة 3):** يجوز للمحاكم الأمر بالكشف عن أدلة حول أنظمة الذكاء الاصطناعي عالية المخاطر ذات الصلة بإثبات مطالبات المسؤولية.
@@ -76,6 +87,11 @@ lastUpdated: "2026-03-11"
 لم تعالج المحكمة مسؤولية الذكاء الاصطناعي مباشرةً لكن مبدأ الالتزامات الإيجابية بموجب المواد 2 و3 و8 قد يتطلب من الدول ضمان أطر مسؤولية كافية للمخاطر المتعلقة بالذكاء الاصطناعي:
 
 **Öneryıldız v. Turkey (الطلب رقم 48939/99, 2004):** قضت المحكمة بأن المادة 2 تفرض التزاماً إيجابياً على الدول بإنشاء وإنفاذ إطار قانوني يردع التهديدات للحق في الحياة. بالقياس، قد تُلزم الدول بضمان أن أنظمة الذكاء الاصطناعي التي قد تُعرض الحياة للخطر خاضعة لأطر مسؤولية كافية.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="قاعة الجلسات العامة للبرلمان الأوروبي في ستراسبورغ." loading="lazy" />
+<figcaption>قاعة الجلسات العامة للبرلمان الأوروبي في ستراسبورغ.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### تحليل فجوة المسؤولية
 

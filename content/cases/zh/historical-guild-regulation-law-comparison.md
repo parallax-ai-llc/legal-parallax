@@ -4,7 +4,8 @@ name: "行会与商人规制：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "商法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_%28waardijns%29_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg/1280px-Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_%28waardijns%29_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg"
+imageCredit: "Rembrandt, <a href=\"https://commons.wikimedia.org/wiki/File:Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_(waardijns)_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Guild"
 lastUpdated: "2026-03-16"
@@ -111,6 +112,11 @@ Gabriel Baer关于埃及行会的研究和Haim Gerber关于奥斯曼行会的著
 
 **手工业行会（Zunft, métier, mystery）**：组织特定行业从业者——织工、金匠、面包师、鞣皮匠等——的协会。手工业行会通过学徒制控制准入，制定质量标准，规范价格和工作时间，并限制竞争。到13-14世纪，手工业行会在大多数欧洲城市已基本取代商人行会成为主要的经济组织形式。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Grand_Place%2C_Zunfth%C3%A4user%2C_S%C3%BCdwest.JPG/1280px-Grand_Place%2C_Zunfth%C3%A4user%2C_S%C3%BCdwest.JPG" alt="布鲁塞尔大广场的行会会馆。" loading="lazy" />
+<figcaption>布鲁塞尔大广场的行会会馆。<span class="credit">Christoph Radtke, <a href="https://commons.wikimedia.org/wiki/File:Grand_Place,_Zunfth%C3%A4user,_S%C3%BCdwest.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 学徒制度
 
 行会规制以学徒、帮工（Geselle, compagnon）和师傅的三级等级制为中心：
@@ -134,6 +140,11 @@ Sheilagh Ogilvie的*The European Guilds: An Economic Analysis*（2019年）提�
 ### 伦敦同业公会与城市规制
 
 伦敦同业公会——布商、杂货商、布匹商、鱼贩、金匠等——持有皇家特许状，授予其在伦敦城内对各自行业的垄断控制。金匠公会的检验和标记功能（始于1300年，依据Edward I的一项法规）建立了至今仍在延续的贵金属质量标准。同业公会控制学徒制度、质量和市场准入，并通过市议会集体治理伦敦城。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Goldsmiths%27_Hall_2024-05-15.jpg/1280px-Goldsmiths%27_Hall_2024-05-15.jpg" alt="伦敦金融城的金匠会馆，最古老的同业公会之一的所在地。" loading="lazy" />
+<figcaption>伦敦金融城的金匠会馆，最古老的同业公会之一的所在地。<span class="credit">Matt Brown, <a href="https://commons.wikimedia.org/wiki/File:Goldsmiths%27_Hall_2024-05-15.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### Statute of Artificers（1563年）
 

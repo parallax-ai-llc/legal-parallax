@@ -4,7 +4,8 @@ name: "연방주의와 영토 거버넌스: 글로벌 사우스 비교법적 분
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "연방주의"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Brazilian_National_Congress.jpg/1280px-Brazilian_National_Congress.jpg"
+imageCredit: "Eurico Zimbres, <a href=\"https://commons.wikimedia.org/wiki/File:Brazilian_National_Congress.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5\">CC BY-SA 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Federalism"
 lastUpdated: "2026-03-17"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-17"
 
 중국의 영토 거버넌스 체계는 형식적으로 단일제이지만 제도적 배치에서 주목할 만한 다양성을 포괄하며, 학자들이 "파편화된 권위주의"(Kenneth Lieberthal과 Michel Oksenberg) 또는 "분권화된 권위주의"(Pierre Landry)라 칭한 체제로 운영된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Great_Hall_of_the_People_Beijing_China.jpg/1280px-Great_Hall_of_the_People_Beijing_China.jpg" alt="전국인민대표대회가 열리는 베이징 인민대회당" loading="lazy" />
+<figcaption>전국인민대표대회가 열리는 베이징 인민대회당<span class="credit">Philip Nalangan, <a href="https://commons.wikimedia.org/wiki/File:Great_Hall_of_the_People_Beijing_China.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **분세제 (分税制, fenshuizhi):** 1994년 재정 개혁은 세금을 중앙세(예: 관세, 소비세), 지방세(예: 도시토지사용세, 경지점용세), 공유세(예: 부가가치세, 초기 중앙 75%/지방 25%, 이후 조정; 법인세 및 개인소득세, 2002년 이후 중앙 60%/지방 40%)로 구분하여 중앙-지방 재정 관계를 근본적으로 재편하였다. 이 개혁은 중앙정부의 재정 수입 비중을 극적으로 증가시키면서(1993년 약 22%에서 2002년까지 55% 이상) 지출 책임은 주로 지방정부에 남겨, 지방정부 채무와 토지재정 의존을 야기하는 "수직적 재정 불균형"(纵向财政不平衡)을 초래하였다.
 
 **민족구역자치법 (民族区域自治法, REAL, 1984, 2001년 개정):** REAL은 민족 지역 자치에 관한 헌법 규정(제4조, 제112조-제122조)을 시행한다. 주요 규정은 다음과 같다:
@@ -52,6 +58,11 @@ lastUpdated: "2026-03-17"
 ### 헌법적 연방주의
 
 인도의 연방 구조는 1935년 인도 정부법(주 자치를 도입한), 캐나다 헌법(강한 중앙), 그리고 분리와 왕자국 통합의 맥락에서 국가 통합에 대한 제헌자들의 우려에 의해 영향을 받았다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Sansad_Bhavan%2C_New_Delhi.jpg/1280px-Sansad_Bhavan%2C_New_Delhi.jpg" alt="뉴델리의 옛 인도 국회의사당(산사드 바반)" loading="lazy" />
+<figcaption>뉴델리의 옛 인도 국회의사당(산사드 바반)<span class="credit">Nikhilb239, <a href="https://commons.wikimedia.org/wiki/File:Sansad_Bhavan,_New_Delhi.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **제7부칙:** 인도 연방주의의 핵심은 입법 관할의 3개 목록 분배이다:
 - **연합목록 (목록 I):** 국방, 외교, 은행, 통신, 소득세를 포함한 97개 항목.
@@ -76,6 +87,11 @@ lastUpdated: "2026-03-17"
 
 1999년 헌법에 의해 수립된 나이지리아의 연방 체계는 석유 세입의 지배와 약 250개 민족의 정치적 역학에 의해 형성된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/National_Assembly_Building%2C_Abuja%2C_Nigeria.jpg/1280px-National_Assembly_Building%2C_Abuja%2C_Nigeria.jpg" alt="아부자의 나이지리아 국회의사당" loading="lazy" />
+<figcaption>아부자의 나이지리아 국회의사당<span class="credit">Kabusa16, <a href="https://commons.wikimedia.org/wiki/File:National_Assembly_Building,_Abuja,_Nigeria.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **세입 배분 (제162조):** 연방정부가 징수한 모든 세입(군대, 경찰, 외교부 인원 및 연방수도지역 거주자의 개인소득세 수입 제외)은 연방계정에 납입된다. 세입동원배분 및 재정책임위원회가 3개 계층(연방, 주, 지방) 간 배분 공식을 권고한다. 2024년 기준, 배분은 대략 연방 52.68%, 주 26.72%, 지방 20.60%이며, "파생원칙"에 대한 추가 규정(제162조 제2항: 천연자원에서 파생된 세입의 13% 이상을 파생 주에 배분)이 있다.
 
 주로 니제르 델타의 석유 생산 주(리버스, 델타, 바옐사, 아크와이봄, 에도, 온도, 이모, 아비아, 크로스리버)에 적용되는 13% 파생원칙은 지속적인 소송의 원천이 되어 왔다. *Attorney-General of the Federation v. Attorney-General of Abia State* [2002] 6 NWLR (Pt 764) 542에서, 대법원은 해양 자원을 포함한 파생 세입의 지리적 정의를 다루면서, 연안 주의 남쪽 경계가 저조선까지 연장되고 그 이상은 아니라고 판시하였으며, 이 결정은 이후 2004년 세입배분법(파생원칙 적용에서의 이분법 폐지)에 의해 수정되었다.
@@ -85,6 +101,11 @@ lastUpdated: "2026-03-17"
 ### 남아공: 협력적 정부
 
 남아공의 1996년 헌법은 국가 정부, 9개 도, 278개 기초자치단체로 조직된 강한 분권화 요소를 가진 단일국가를 수립한다. 제3장(협력적 정부)은 협력적 정부와 정부 간 관계의 원칙을 수립한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Union_Buildings_Pretoria_05.jpg/1280px-Union_Buildings_Pretoria_05.jpg" alt="남아프리카공화국 중앙정부가 있는 프리토리아 유니언 빌딩" loading="lazy" />
+<figcaption>남아프리카공화국 중앙정부가 있는 프리토리아 유니언 빌딩<span class="credit">Ruby D-Brown, <a href="https://commons.wikimedia.org/wiki/File:Union_Buildings_Pretoria_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **도의 입법 관할:** 제4부칙(농업, 교육, 환경, 보건서비스, 주거를 포함하는 국가 및 도의 경합적 입법 관할의 기능 분야)과 제5부칙(도축장, 구급차 서비스, 주류 면허를 포함하는 도의 배타적 입법 관할의 기능 분야)이 도의 권한을 정의한다. 그러나 도의 재정 자치는 제한적이며, 세입의 약 96%를 국가 이전(제214조에 따른 공평한 배분 및 조건부 보조금)으로부터 수령한다.
 

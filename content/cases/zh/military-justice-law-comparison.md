@@ -4,7 +4,8 @@ name: "军事司法：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["军事法", "刑事司法", "宪法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Court_of_Appeals_for_the_Armed_Forces_by_Matthew_Bisanz.JPG/1280px-Court_of_Appeals_for_the_Armed_Forces_by_Matthew_Bisanz.JPG"
+imageCredit: "MBisanz, <a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Appeals_for_the_Armed_Forces_by_Matthew_Bisanz.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Military_justice"
 lastUpdated: "2026-03-11"
@@ -62,6 +63,11 @@ lastUpdated: "2026-03-11"
 - **2013Hun-Ka12 (2016)：** 宣布《军事刑法》中将同性军人之间自愿性行为定罪的条款（第92条之6）违宪，但该裁决随后在2023年一项微弱多数裁定中被推翻，2024年该条款再次被宣布违宪。
 - **2008Hun-Ka22 (2009)：** 认定军事法院制度缺乏相对于指挥官的充分独立性，侵犯了宪法第27条规定的公正审判权。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="首尔的韩国宪法法院" loading="lazy" />
+<figcaption>首尔的韩国宪法法院<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 法律框架
@@ -113,6 +119,11 @@ MJIPA是UCMJ自颁布以来最重大的改革，被纳入2022财年《国防授�
 
 根据《基本法》第45b条设立的联邦国防军议会专员(Wehrbeauftragte des Deutschen Bundestages)担任军人的监察员，接收和调查涉及侵犯基本权利和内部领导(Innere Führung)原则的投诉。专员每年向联邦议会提交报告，详述军事治理中的系统性问题。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Berlin%2C_Mitte%2C_Neust%C3%A4dtische_Kirchstra%C3%9Fe_15%2C_B%C3%BCrogeb%C3%A4ude_Bundestag%2C_Dienstsitz_Wehrbeauftragter.jpg/1280px-Berlin%2C_Mitte%2C_Neust%C3%A4dtische_Kirchstra%C3%9Fe_15%2C_B%C3%BCrogeb%C3%A4ude_Bundestag%2C_Dienstsitz_Wehrbeauftragter.jpg" alt="柏林的联邦议院武装部队专员(Wehrbeauftragter)办公楼" loading="lazy" />
+<figcaption>柏林的联邦议院武装部队专员(Wehrbeauftragter)办公楼<span class="credit">Jörg Zägel, <a href="https://commons.wikimedia.org/wiki/File:Berlin,_Mitte,_Neust%C3%A4dtische_Kirchstra%C3%9Fe_15,_B%C3%BCrogeb%C3%A4ude_Bundestag,_Dienstsitz_Wehrbeauftragter.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 《军事刑法》刑罚
 
 | 罪行 | 刑罚 |
@@ -129,6 +140,11 @@ MJIPA是UCMJ自颁布以来最重大的改革，被纳入2022财年《国防授�
 ### 欧洲人权法院判例法
 
 欧洲人权法院发展了大量关于军事司法的判例法，一贯将第6条（公正审判权）要求适用于军事法庭。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院审判庭<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Findlay v. United Kingdom (申请号22107/93，1997年2月25日判决)：** 法院认定英国军事法庭制度违反第6条第1款，因为召集官——同时担任确认官且系被告上级——在追诉中发挥核心作用，损害了法庭的独立性和公正性。该判决促成了英国通过2006年《武装部队法》对军事司法制度的全面改革。
 

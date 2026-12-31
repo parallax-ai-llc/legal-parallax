@@ -4,7 +4,8 @@ name: "集会自由：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["宪法", "人权法", "公共秩序法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/View_of_Crowd_at_1963_March_on_Washington.jpg"
+imageCredit: "U.S. Information Agency, <a href=\"https://commons.wikimedia.org/wiki/File:View_of_Crowd_at_1963_March_on_Washington.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_assembly"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-11"
 
 宪法法院在界定集会权利边界方面发挥了关键作用：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="位于首尔的韩国宪法法院大楼" loading="lazy" />
+<figcaption>位于首尔的韩国宪法法院大楼<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **夜间集会禁令（2009헌가17，2014年）：** 法院裁定《集会与示威法》第10条违宪，该条禁止日落后至日出前的户外集会，法院认定这是对集会自由的过度限制，未通过比例原则审查。这一判决部分源于2008年反对美国牛肉进口的烛光抗议，期间数千名公民在技术上违反了夜间禁令。
 
 **缓冲区（2003헌가18，2003年）：** 法院裁定外国外交使团100米范围内的绝对集会禁令违宪，认定一揽子禁令不成比例，该限制仅应在集会对外交职能构成具体威胁时适用。
@@ -48,6 +54,11 @@ lastUpdated: "2026-03-11"
 ### 烛光革命（촛불혁명，2016-2017年）
 
 2016-2017年烛光抗议是韩国历史上最重要的集会权利行使。在朴槿惠总统亲信崔顺实的干政丑闻被揭露后，2016年10月至2017年3月，数百万市民每周六参加首尔市中心的示威活动。据估计累计约1700万人参加了这些基本和平的抗议活动，最终促成国会于2016年12月9日投票弹劾朴槿惠总统，宪法法院于2017年3月10日全票确认弹劾。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Korea_Candlelight_Protest_05.jpg/1280px-Korea_Candlelight_Protest_05.jpg" alt="2016年12月31日首尔光化门附近的烛光集会" loading="lazy" />
+<figcaption>2016年12月31日首尔光化门附近的烛光集会<span class="credit">Jirangmoon, <a href="https://commons.wikimedia.org/wiki/File:Korea_Candlelight_Protest_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 工会集会
 
@@ -94,6 +105,11 @@ lastUpdated: "2026-03-11"
 
 联邦宪法法院的Brokdorf判决是德国集会权利的基础性裁判。该案源于反对核电站的抗议活动，法院认定集会权利对于民主自治至关重要，是缺乏制度权力的个人行使集体政治影响力的手段。法院确立了若干关键原则：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Brokdorfdemo.jpg" alt="反对布罗克多夫核电站的示威(1986年)；1985年布罗克多夫裁定涉及同一地点更早的抗议" loading="lazy" />
+<figcaption>反对布罗克多夫核电站的示威(1986年)；1985年布罗克多夫裁定涉及同一地点更早的抗议<span class="credit">Leonce49 - Hans Weingartz, <a href="https://commons.wikimedia.org/wiki/File:Brokdorfdemo.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 - 集会推定为被允许；限制属于例外，须加以正当化
 - 国家有义务促进和平集会，而非仅仅容忍
 - 通知要求服务于合作目的（使警察能够保护集会并维持公共秩序），而非授权目的
@@ -124,6 +140,11 @@ lastUpdated: "2026-03-11"
 **Kudrevičius and Others v. Lithuania（申诉号37553/05，大审判庭，2015年）：** 大审判庭认定，农民在抗议期间故意封堵道路造成的交通中断超出了和平集会固有的"正常"干扰范围，可以受到相称的处罚，同时重申对日常生活的某些干扰必须被容忍。
 
 **Navalnyy and Yashin v. Russia（申诉号76204/11，2014年）：** 法院认定，俄罗斯逮捕和定罪参加未经授权集会的反对派活动人士违反第11条，强调解散和平集会和刑事起诉参与者必须以紧迫的社会需要为正当理由。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院大楼<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧安组织/民主制度和人权办公室准则
 

@@ -4,7 +4,8 @@ name: "Official Language Laws: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Cultural Law", "Administrative Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Hunminjeongeum_Haerye_03.jpg/1280px-Hunminjeongeum_Haerye_03.jpg"
+imageCredit: "Government of Joseon, <a href=\"https://commons.wikimedia.org/wiki/File:Hunminjeongeum_Haerye_03.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Official_language"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ The United States is unique among major developed nations in lacking a constitut
 
 **Lau v. Nichols, 414 U.S. 563 (1974):** The Supreme Court held that a San Francisco school district's failure to provide English language instruction to Chinese-speaking students violated Title VI of the Civil Rights Act of 1964, establishing the principle that language-based discrimination may constitute national origin discrimination.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The Supreme Court of the United States in Washington, D.C" loading="lazy" />
+<figcaption>The Supreme Court of the United States in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Meyer v. Nebraska, 262 U.S. 390 (1923):** The Court struck down a Nebraska statute prohibiting the teaching of foreign languages to children below eighth grade, holding that the Fourteenth Amendment's liberty clause protects the right to study and teach foreign languages.
 
 **Yniguez v. Arizonans for Official English, 520 U.S. 43 (1997):** The Supreme Court vacated a Ninth Circuit ruling that had struck down Arizona's official English amendment as violating the First Amendment, on mootness grounds. The substantive constitutional question of whether official English laws violate the First Amendment remains unresolved.
@@ -81,6 +87,11 @@ The Bilingual Education Act (Title VII of the Elementary and Secondary Education
 ### Legal Framework
 
 Germany designates German as the administrative language through statute rather than the Basic Law, while providing notable protections for recognized minority languages.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b1/Bautzen_Ortsschild.jpg" alt="Bilingual German–Sorbian town sign of Bautzen/Budyšin in Saxony" loading="lazy" />
+<figcaption>Bilingual German–Sorbian town sign of Bautzen/Budyšin in Saxony.<span class="credit">Frank Weiner (Knarf-bz), <a href="https://commons.wikimedia.org/wiki/File:Bautzen_Ortsschild.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Verwaltungsverfahrensgesetz (VwVfG) Section 23(1):** "The official language is German" (Die Amtssprache ist Deutsch). This provision applies to all federal administrative proceedings. Corresponding provisions exist in Länder administrative procedure laws.
 
@@ -109,6 +120,11 @@ The Aufenthaltsgesetz (Residence Act) Section 44 establishes the Integrationskur
 
 **Article 342 TFEU:** Empowers the Council to determine the rules governing the languages of EU institutions. Regulation No 1/1958, as amended, establishes the 24 official and working languages of the EU corresponding to the official languages of member states. All EU legislation must be published in all 24 official languages, and citizens have the right to correspond with EU institutions and receive responses in any official language.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Interpreting_booth_European_Parliament_Brussels_06.jpg/1280px-Interpreting_booth_European_Parliament_Brussels_06.jpg" alt="An interpreting booth in the European Parliament, where debates are interpreted into all 24 official EU languages" loading="lazy" />
+<figcaption>An interpreting booth in the European Parliament, where debates are interpreted into all 24 official EU languages.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Interpreting_booth_European_Parliament_Brussels_06.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **EU Multilingualism Policy:** The European Commission's Communication on Multilingualism (COM(2008) 566) established the "mother tongue plus two" principle, recommending that all EU citizens learn at least two languages in addition to their mother tongue.
 
 ### European Charter for Regional or Minority Languages (ECRML, 1992)
@@ -124,6 +140,11 @@ The FCNM, in force since February 1, 1998, includes language rights provisions. 
 ### European Court of Human Rights
 
 **Belgian Linguistic Case (Application Nos. 1474/62 et al., Judgment of July 23, 1968):** This landmark case, one of the earliest ECHR judgments, addressed the language of education in Belgium. The Court held that Article 2 of Protocol 1 (right to education) does not require states to provide education in any particular language but prohibits discriminatory denial of access to existing educational facilities on language grounds.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights" loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Catan and Others v. Moldova and Russia (Applications Nos. 43370/04, 8252/05, 18454/06, Grand Chamber Judgment of October 19, 2012):** The Court found violations of Article 2 of Protocol 1 where authorities in the Transnistrian region of Moldova forced Latin-script Romanian-language schools to switch to Cyrillic script, holding that the right to education encompasses the language of instruction.
 

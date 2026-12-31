@@ -4,7 +4,8 @@ name: "Synthetic Biology Regulation: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Biotechnology Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Synthetic_Biology_Research_at_NASA_Ames.jpg/1280px-Synthetic_Biology_Research_at_NASA_Ames.jpg"
+imageCredit: "Alexander van Dijk from San Francisco, United States, <a href=\"https://commons.wikimedia.org/wiki/File:Synthetic_Biology_Research_at_NASA_Ames.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Synthetic_biology"
 lastUpdated: "2026-03-16"
@@ -58,6 +59,11 @@ The Korean government's BioHealth Innovation Strategy, announced by the Ministry
 ### Legal Framework
 
 The United States regulates synthetic biology through a multi-agency framework that has struggled to keep pace with rapid technological advances.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="The U.S. Supreme Court building in Washington, D.C. Association for Molecular Pathology v. Myriad Genetics (2013) held that naturally occurring DNA cannot be patented, while synthetic cDNA can." loading="lazy" />
+<figcaption>The U.S. Supreme Court building in Washington, D.C. Association for Molecular Pathology v. Myriad Genetics (2013) held that naturally occurring DNA cannot be patented, while synthetic cDNA can.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Coordinated Framework for the Regulation of Biotechnology (1986, Updated 2017):** Established in 1986, the Coordinated Framework allocates regulatory jurisdiction over biotechnology products among three agencies based on the product's intended use:
 
@@ -119,6 +125,11 @@ The German government, along with other member states, has supported the Europea
 
 **Directive 2001/18/EC (Deliberate Release of GMOs):** The principal EU legislation governing the environmental release and marketing of GMOs. Article 2(2) defines a GMO as "an organism, with the exception of human beings, in which the genetic material has been altered in a way that does not occur naturally by mating and/or natural recombination." Annex I A lists techniques giving rise to genetic modification (including recombinant nucleic acid techniques), while Annex I B lists techniques excluded from the Directive (including mutagenesis and cell fusion of plant cells).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="The Court of Justice of the European Union in Luxembourg. In Case C-528/16 (2018) it held that organisms obtained by new mutagenesis techniques are GMOs." loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg. In Case C-528/16 (2018) it held that organisms obtained by new mutagenesis techniques are GMOs.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **CJEU: Confedération paysanne v. Premier ministre (Case C-528/16, Grand Chamber, July 25, 2018):** The Grand Chamber held that organisms obtained by mutagenesis techniques, including directed mutagenesis techniques such as CRISPR-Cas9 that have emerged since the adoption of Directive 2001/18/EC, are in principle "genetically modified organisms" within the meaning of the Directive, and that the mutagenesis exemption in Annex I B applies only to techniques with a long safety record (conventional mutagenesis). This landmark decision placed gene-edited organisms squarely within the EU's GMO regulatory framework, in contrast to the approach taken by the United States and several other major agricultural producers.
 
 **Proposed NGT Regulation (COM(2023) 411):** The European Commission proposed in July 2023 a regulation on plants obtained by new genomic techniques, which would create two categories: Category 1 NGT plants (equivalent to conventional plants) would be exempt from GMO rules, while Category 2 NGT plants would remain subject to modified requirements. The proposal represents a potential paradigm shift in EU biotechnology regulation.
@@ -148,6 +159,11 @@ The EU CBRN (Chemical, Biological, Radiological, Nuclear) Action Plan, updated i
 ### Process-Based vs. Product-Based Regulation
 
 The fundamental regulatory divergence concerns whether biotechnology regulation should focus on the process used (genetic modification techniques) or the characteristics of the final product. The EU and South Korea follow a process-based approach: if modern biotechnology techniques were used, the organism is subject to GMO/LMO regulations regardless of the outcome. The United States follows a product-based approach: the organism is regulated based on its characteristics and intended use, not the process used to create it. This divergence has widened with the CJEU's Confedération paysanne decision and the U.S. SECURE Rule.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/CRISPR_Cas9_technology.jpg/1280px-CRISPR_Cas9_technology.jpg" alt="Diagram of CRISPR-Cas9 genome editing, a core tool of synthetic biology." loading="lazy" />
+<figcaption>Diagram of CRISPR-Cas9 genome editing, a core tool of synthetic biology.<span class="credit">Elena I Leonova, <a href="https://commons.wikimedia.org/wiki/File:CRISPR_Cas9_technology.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Gene Editing Treatment
 

@@ -4,7 +4,8 @@ name: "Force Majeure: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Contract Law", "International Trade", "Civil Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Oroton_Store_Temporarily_Closed_sign_during_the_COVID-19_pandemic_in_Indooroopilly_Shopping_Centre%2C_Australia%2C_March_2020.jpg/1280px-Oroton_Store_Temporarily_Closed_sign_during_the_COVID-19_pandemic_in_Indooroopilly_Shopping_Centre%2C_Australia%2C_March_2020.jpg"
+imageCredit: "Kgbo, <a href=\"https://commons.wikimedia.org/wiki/File:Oroton_Store_Temporarily_Closed_sign_during_the_COVID-19_pandemic_in_Indooroopilly_Shopping_Centre,_Australia,_March_2020.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Force_majeure"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ Korean courts have developed a restrictive interpretation of force majeure, requ
 ### COVID-19 Jurisprudence
 
 The COVID-19 pandemic tested South Korea's force majeure doctrine extensively. The Seoul Central District Court and other lower courts evaluated numerous cases involving commercial lease disputes, event cancellations, and supply contract non-performance. In several significant decisions, courts held that government social distancing orders and mandatory business closure directives qualified as force majeure or analogous grounds for rent reduction under Article 628 of the Civil Code (rent reduction for partial impossibility of use). The National Assembly also enacted temporary legislation providing for rent reduction mediation and landlord-tenant dispute resolution during the pandemic period.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho-dong, Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-dong, Seoul<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Commercial Practice
 
@@ -96,6 +102,11 @@ Section 313 BGB, codified during the 2002 Schuldrechtsmodernisierung, represents
 ### COVID-19 Application
 
 German courts applied Section 313 BGB extensively to pandemic-related disputes. The Bundesgerichtshof (Federal Court of Justice) issued a landmark decision on January 12, 2022 (XII ZR 8/21), holding that government-ordered business closures during the COVID-19 pandemic constituted a disturbance of the foundation of the transaction for commercial lease agreements, entitling tenants to claim rent adjustment under Section 313 BGB. The Court established a framework requiring case-by-case assessment of the extent of business disruption, the tenant's use of government financial assistance, and the actual revenue loss attributable to the closure order.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Höhere Gewalt in Specific Legislation
 

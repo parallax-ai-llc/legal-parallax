@@ -4,7 +4,8 @@ name: "함무라비 법전: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사"
 occupation: ["법률 역사", "비교법", "고대법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG"
+imageCredit: "Mbzt, <a href=\"https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Code_of_Hammurabi"
 lastUpdated: "2026-03-16"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-16"
 
 리피트이슈타르 법전(기원전 약 1934-1924년)은 이신의 왕의 법전으로, 니푸르에서 발굴된 점토판에 남아 있다. 약 38개의 판독 가능한 조항은 부동산 임대, 과수원 관리, 상속, 노예제를 다룬다. 우르남무와 마찬가지로 리피트이슈타르도 물리적 보복보다 금전 배상을 선호하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/11/Ur_Nammu_code_Istanbul_cropped.jpg" alt="현존 최고(最古)의 법전인 우르남무 법전 점토판(기원전 2100년경), 이스탄불 고고학 박물관." loading="lazy" />
+<figcaption>현존 최고(最古)의 법전인 우르남무 법전 점토판(기원전 2100년경), 이스탄불 고고학 박물관.<span class="credit">Ur-Nammu, <a href="https://commons.wikimedia.org/wiki/File:Ur_Nammu_code_Istanbul_cropped.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 함무라비 법전의 구조와 내용
 
 함무라비 법전은 현대적 의미의 법적 범주가 아닌 주제별로 구성되어 있다. 282개 조항(제13조, 제66-99조는 비석의 마모 또는 손상으로 대부분 결락)은 대략 다음과 같이 분류할 수 있다:
@@ -56,6 +62,11 @@ lastUpdated: "2026-03-16"
 
 서문은 함무라비를 아누와 엔릴이 "강자가 약자를 억압하지 못하도록 정의를 땅에 세우고 악인과 사악한 자를 멸하기 위해" 선택한 자로 제시한다. 이러한 정의를 위한 신적 위임의 원용은 이집트의 마아트(우주적 질서와 정의) 개념과, 훨씬 후대의 중국 천명(天命) 사상에서 유사점을 찾을 수 있다. 후문은 법을 변경하는 미래의 통치자를 저주하고 억압받는 자들에게 비석을 읽어 지침으로 삼으라고 권유한다 -- 법이 공개적으로 접근 가능하고 인식 가능해야 한다는 원칙의 초기 표명이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG/1280px-P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG" alt="함무라비 법전 비석 윗부분의 부조. 왕이 정의의 신인 태양신 샤마시 앞에 서 있다." loading="lazy" />
+<figcaption>함무라비 법전 비석 윗부분의 부조. 왕이 정의의 신인 태양신 샤마시 앞에 서 있다.<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## 로마법
 
 ### 12표법과 초기 로마법 발전
@@ -70,6 +81,11 @@ lastUpdated: "2026-03-16"
 
 로마법대전(Corpus Juris Civilis, 529-534년)은 유스티니아누스 황제의 명에 의해 트리보니아누스의 지휘 하에 편찬되었으며, 함무라비 이래 가장 야심찬 법전 편찬 사업이었다. 네 가지 구성 요소 -- 칙법집(Codex, 황제 칙법), 학설휘찬(Digest 또는 Pandects, 법학자 저술 50권), 법학제요(Institutes, 교육 교재), 신칙법집(Novellae, 신법) -- 는 거의 천 년에 걸친 로마법 발전을 체계화하였다. 학설휘찬만 해도 수세기에 걸친 39명의 법학자 발췌문을 50권 432개 제목으로 정리하여 보존하였다. 이 기념비적 작업은 11세기 볼로냐에서 서유럽에 "재발견"되어, 유럽 법체계를 변혁시킨 로마법의 수용을 촉발하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Meister_von_San_Vitale_in_Ravenna_003.jpg/1280px-Meister_von_San_Vitale_in_Ravenna_003.jpg" alt="유스티니아누스 1세와 신하들. 라벤나 산 비탈레 성당 모자이크(547년경)." loading="lazy" />
+<figcaption>유스티니아누스 1세와 신하들. 라벤나 산 비탈레 성당 모자이크(547년경).<span class="credit">Meister von San Vitale in Ravenna, <a href="https://commons.wikimedia.org/wiki/File:Meister_von_San_Vitale_in_Ravenna_003.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 함무라비와의 유사점
 
 두 법전 모두 유사한 쟁점을 다루었다: 허위 고소(함무라비 법전 제1-4조; 12표법 VIII.23의 모략), 재산 경계(함무라비 법전 제59-66조; 12표법 VII의 토지 분쟁), 전문직 책임(함무라비 법전 제215-223조의 외과의 규정; 학설휘찬 9.2의 아퀼리아법에 의한 불법 손해), 그리고 가족에 대한 권한(함무라비의 부권 규율; 로마의 가부장권). 그러나 로마법의 독자적 성취는 결의론적 서술을 초월하는 추상적 법원칙 -- 선의(bona fides), 형평(aequitas), 자연법(ius naturale) -- 의 발전이었다.
@@ -79,6 +95,11 @@ lastUpdated: "2026-03-16"
 ### 중국 법가 전통
 
 가장 초기의 중국 법전은 법가(法家) 학파, 특히 진(秦)나라에서의 상앙의 개혁(기원전 약 350년)과 한비자(기원전 약 280-233년)의 이론적 저술에서 등장하였다. 상군서(商君書)는 명확하고 공개적으로 선포된 법률과 엄격하고 확실한 형벌 체계를 옹호하였는데, 이는 함무라비의 가혹한 형벌에 내재된 억제 논거와 유사점을 발견할 수 있다. 진율(秦律)은 수호지 죽간(1975년 발견, 기원전 217년으로 추정)에서 부분적으로 복원되었으며, 부역 노동 규정, 농업 관리, 차등 형벌을 포함하는 상세한 행정 및 형벌 체계를 보여준다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Qin_Shi_Huang.jpg" alt="법가 사상으로 나라를 다스린 중국 최초의 황제 진시황(후대 초상)." loading="lazy" />
+<figcaption>법가 사상으로 나라를 다스린 중국 최초의 황제 진시황(후대 초상).<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Qin_Shi_Huang.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 당률과 그 유산
 
@@ -114,9 +135,19 @@ lastUpdated: "2026-03-16"
 
 위르길드(인명 가격) 제도 -- 다양한 사회적 지위의 인물을 살해하거나 상해한 경우의 배상금 목록 -- 는 함무라비의 차등 형벌과 가장 직접적인 유사점을 제공한다. 살리카법 제42편은 자유 프랑크인의 위르길드를 200솔리두스로 정하였고, 프랑크 지배 하의 로마인은 100솔리두스에 불과하였다. 백작이나 왕실 관리를 살해하면 600솔리두스의 위르길드가 부과되었다(제54편). 이 신분 기반 배상은 거의 2천 년 후 완전히 독립적인 문화 전통에서 출현하였음에도 불구하고 함무라비의 아윌룸, 무슈케눔, 와르둠에 대한 차등 대우를 놀라운 정밀도로 반영한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Lex_Salica_Wandalgarius_03.jpg/1280px-Lex_Salica_Wandalgarius_03.jpg" alt="살리카 프랑크족의 법인 살리카 법전, 반달가리우스 필사본(793)의 한 면." loading="lazy" />
+<figcaption>살리카 프랑크족의 법인 살리카 법전, 반달가리우스 필사본(793)의 한 면.<span class="credit">Abbey library of St. Gallen, <a href="https://commons.wikimedia.org/wiki/File:Lex_Salica_Wandalgarius_03.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 교회법과 교황의 법체계
 
 그라티아누스의 교령집(약 1140년)과 이후의 법전집(1234년의 교황 교서집 Liber Extra, 1298년의 Liber Sextus, 1317년의 Clementinae -- 총칭하여 교회법대전 Corpus Juris Canonici)의 발전은 혼인, 적서 구분, 유언, 선서, 교회 관할을 규율하는 병행적 법체계를 창출하였다. 교회법이 로마법 문헌과 상호 작용한 것 -- 12세기부터 볼로냐에서 교회법대전과 함께 로마법대전이 연구되었다 -- 은 로마적 법논리와 기독교 신학을 종합하는 정교한 법학을 산출하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Gratian.jpg" alt="13세기 필사본에 그려진 『그라티아누스 교령집』(1140년경)의 편찬자 그라티아누스." loading="lazy" />
+<figcaption>13세기 필사본에 그려진 『그라티아누스 교령집』(1140년경)의 편찬자 그라티아누스.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Gratian.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 봉건법과 토지 보유
 
@@ -131,6 +162,11 @@ lastUpdated: "2026-03-16"
 ### 노르만의 변혁과 왕실 법원
 
 1066년의 노르만 정복은 사법권을 중앙화하여 영국법을 변혁시켰다. 헨리 2세의 법적 개혁(1154-1189년)은 순회 왕실 법관 제도와 표준화된 영장(writ) 체계를 수립하여 영국 전역에 통일적 "보통"법을 창출하였다. 클래런던 순회재판법(Assize of Clarendon, 1166년)과 노샘프턴 순회재판법(Assize of Northampton, 1176년)은 대배심 제도를 수립하고 형사 절차를 정비하였다. 라눌프 드 글랜빌의 영국 왕국의 법률과 관습에 관한 논문(Tractatus de Legibus et Consuetudinibus Regni Angliae, 약 1187년)은 영국 보통법에 대한 최초의 체계적 논문이었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Domesday-book-1804x972.jpg/1280px-Domesday-book-1804x972.jpg" alt="정복왕 윌리엄이 명한 토지 조사 기록인 둠즈데이 북(1086)." loading="lazy" />
+<figcaption>정복왕 윌리엄이 명한 토지 조사 기록인 둠즈데이 북(1086).<span class="credit">Andrews, William, <a href="https://commons.wikimedia.org/wiki/File:Domesday-book-1804x972.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 비교적 관찰
 

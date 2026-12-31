@@ -4,7 +4,8 @@ name: "Medical Cannabis: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Healthcare Law", "Drug Policy", "Public Health"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Cannabis_sativa_Koehler_drawing.jpg/1280px-Cannabis_sativa_Koehler_drawing.jpg"
+imageCredit: "Walther Otto Müller, <a href=\"https://commons.wikimedia.org/wiki/File:Cannabis_sativa_Koehler_drawing.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Medical_cannabis"
 lastUpdated: "2026-03-11"
@@ -79,6 +80,11 @@ The United States presents the most extreme federal-state legal divergence on me
 
 **Gonzales v. Raich (545 U.S. 1, 2005):** The Supreme Court held that Congress's Commerce Clause authority extends to the regulation of locally grown cannabis consumed entirely within the state. The decision confirmed that federal enforcement authority persists even in states with legal medical cannabis, though as a practical matter, federal enforcement has been minimal.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="U.S. Supreme Court, which upheld federal power over home-grown medical cannabis in Gonzales v. Raich (2005)" loading="lazy" />
+<figcaption>U.S. Supreme Court, which upheld federal power over home-grown medical cannabis in Gonzales v. Raich (2005)<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Cole Memorandum (2013) and Subsequent Policy:** DOJ guidance has generally deprioritized federal enforcement against state-legal cannabis operations, though this policy has fluctuated across administrations.
 
 ### DEA Rescheduling (2024)
@@ -123,6 +129,11 @@ Under the current system:
 
 BfArM established a Cannabis Agency (Cannabisagentur) to oversee domestic cultivation for medical purposes. Germany awarded cultivation licenses to multiple companies, with domestic production supplementing imports from the Netherlands, Canada, and other countries. By 2024, Germany was the largest medical cannabis market in Europe, with approximately 370,000 prescriptions filled annually.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Bonn_BfArM_2010-09.JPG/1280px-Bonn_BfArM_2010-09.JPG" alt="Federal Institute for Drugs and Medical Devices (BfArM) in Bonn, home of the Cannabis Agency" loading="lazy" />
+<figcaption>Federal Institute for Drugs and Medical Devices (BfArM) in Bonn, home of the Cannabis Agency<span class="credit">Leit, <a href="https://commons.wikimedia.org/wiki/File:Bonn_BfArM_2010-09.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### International Treaty Compliance
 
 Germany's partial recreational legalization under the CanG has raised questions about compliance with the UN Single Convention on Narcotic Drugs. The German government argued that the CanG is compatible with treaty obligations through a health-oriented regulatory approach, though the International Narcotics Control Board (INCB) expressed concern about the legislation.
@@ -158,6 +169,11 @@ The EU has no harmonized framework for medical cannabis. Key developments:
 The ECHR has not directly addressed a right to access medical cannabis. However, relevant principles include:
 
 **Wenner v. Germany (Application No. 62303/13, Judgment of September 1, 2016):** The Court found a violation of Article 3 where a prisoner with severe opioid dependence was denied access to drug substitution therapy. While not a cannabis case, the judgment established that states have an obligation to provide adequate healthcare, including drug treatment, to persons in their custody.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights, Strasbourg" loading="lazy" />
+<figcaption>Courtroom of the European Court of Human Rights, Strasbourg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 The Court's Article 8 jurisprudence on personal autonomy and health decisions (Pretty v. United Kingdom, 2002; Haas v. Switzerland, 2011) provides a framework within which medical cannabis access claims could be advanced, though the margin of appreciation in health policy matters remains wide.
 

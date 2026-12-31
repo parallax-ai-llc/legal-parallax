@@ -4,7 +4,8 @@ name: "내부고발자 보호: 국제 비교법적 분석"
 date: "2025-02-25"
 nationality: "국제"
 occupation: ["법률 분석", "형사법", "비교법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/9c/Edward-Snowden-FOPF-2014.jpg"
+imageCredit: "Freedom of the Press Foundation, <a href=\"https://commons.wikimedia.org/wiki/File:Edward-Snowden-FOPF-2014.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Whistleblower_protection"
 lastUpdated: "2026-03-11"
@@ -140,6 +141,11 @@ lastUpdated: "2026-03-11"
 
 **Frances Haugen -- Facebook/Meta(2021):** 전 Facebook 데이터 과학자 Frances Haugen이 SEC와 의회에 내부 문서를 공개하여 회사가 자사 플랫폼이 야기하는 해악을 인지하고 있었음을 밝혔다. 그녀는 Dodd-Frank 내부고발자 조항에 따라 진정을 제기하고 상원 상업위원회에서 증언하여 소셜미디어 규제에 관한 입법 논의를 촉발하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Frances_Haugen_2021.jpg/1280px-Frances_Haugen_2021.jpg" alt="2021년 기자회견에서 발언하는 프랜시스 하우건" loading="lazy" />
+<figcaption>SEC와 의회에 내부 문서를 공개한 뒤인 2021년의 전 페이스북 데이터 과학자 프랜시스 하우건.<span class="credit">Office of Senator Richard Blumenthal, <a href="https://commons.wikimedia.org/wiki/File:Frances_Haugen_2021.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -190,6 +196,11 @@ GeschGehG 제5조는 불법 활동 적발 목적으로 정당한 이익의 보�
 
 **Deutsche Bank -- LIBOR 조작:** 내부고발자 공개가 Deutsche Bank의 LIBOR 조작 스캔들 조사에 기여하였다. 은행은 미국 및 유럽 규제기관에 약 25억 달러의 과징금을 납부하였다(2015). 이 사건은 국경 간 내부고발자 보호의 중요성을 입증하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Wirecard-aschheim-2019.jpg/1280px-Wirecard-aschheim-2019.jpg" alt="아슈하임의 옛 와이어카드 본사" loading="lazy" />
+<figcaption>뮌헨 근교 아슈하임의 옛 와이어카드 본사. DAX 상장 결제업체였던 이 회사가 2020년 무너지기 전 내부자 제보가 있었다.<span class="credit">Kaethe17, <a href="https://commons.wikimedia.org/wiki/File:Wirecard-aschheim-2019.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU 체계
 
 ### 협약 조항
@@ -232,6 +243,11 @@ GeschGehG 제5조는 불법 활동 적발 목적으로 정당한 이익의 보�
 **Bucur and Toma v. Romania, App. No. 40238/02(2013):**
 
 군사 정보장교가 루마니아 정보기관의 불법 도청에 관한 정보를 공개하였다. 법원은 불법 감시와 관련된 공개에 대한 우월적 공익을 언급하며 제10조 위반을 인정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>Guja v. Moldova, Heinisch v. Germany 사건에서 제10조에 따른 공익신고자 보호 법리를 발전시킨 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 회원국 의무
 

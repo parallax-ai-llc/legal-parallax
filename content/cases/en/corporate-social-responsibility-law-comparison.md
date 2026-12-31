@@ -4,7 +4,8 @@ name: "Corporate Social Responsibility: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Corporate Law", "ESG Regulation", "Sustainability Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg"
+imageCredit: "KenSwe72, <a href=\"https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporate_social_responsibility"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ The Ministry of Trade, Industry and Energy published the K-ESG Guidelines (한�
 
 The Financial Services Commission (금융위원회) announced in 2021 a phased ESG disclosure mandate for KOSPI-listed companies: companies with assets exceeding 2 trillion KRW from 2025, and all KOSPI-listed companies from 2030. The disclosure requirements align with international standards including the ISSB (International Sustainability Standards Board) standards and the TCFD (Task Force on Climate-Related Financial Disclosures) framework.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="Korea Exchange headquarters in Busan" loading="lazy" />
+<figcaption>The Financial Services Commission's phased ESG disclosure mandate applies to companies listed on the KOSPI market of the Korea Exchange, starting with the largest from 2025.<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Serious Accidents Punishment Act (중대재해 처벌 등에 관한 법률)
 
 This landmark Act, effective January 27, 2022, imposes criminal liability on business owners and responsible officers when failure to comply with safety and health duties results in death or serious injury. Penalties include imprisonment for at least one year and punitive damages of up to five times actual damages. The Act applies to both industrial accidents and public safety incidents, extending to companies with 50 or more employees (lowered from the initial 5 or more employees threshold from January 2024).
@@ -60,6 +66,11 @@ The United States presents a uniquely fragmented CSR landscape, with federal reg
 ### SEC Climate Disclosure
 
 The SEC adopted final climate-related disclosure rules on March 6, 2024, requiring public companies to disclose material climate-related risks, risk management processes, Scope 1 and Scope 2 greenhouse gas emissions (for large accelerated and accelerated filers), and the financial impacts of severe weather events and other natural conditions. The rules were immediately challenged in multiple federal courts, and the SEC voluntarily stayed the rules pending judicial review.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="U.S. Securities and Exchange Commission headquarters in Washington, D.C." loading="lazy" />
+<figcaption>The SEC adopted its climate-related disclosure rules on March 6, 2024, but stayed them pending judicial review.<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### State ESG Mandates
 
@@ -104,6 +115,11 @@ The Lieferkettensorgfaltspflichtengesetz (LkSG), effective January 1, 2023, requ
 
 The Bundes-Klimaschutzgesetz (Federal Climate Change Act, KSG) of 2019, as amended in 2021 following the Federal Constitutional Court's landmark Neubauer decision (BVerfGE 157, 30, March 24, 2021), sets binding sectoral emission reduction targets leading to climate neutrality by 2045. The Constitutional Court held that insufficient climate protection measures violated the fundamental rights of future generations under Articles 2 and 20a of the Basic Law (Grundgesetz).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe" loading="lazy" />
+<figcaption>In the Neubauer decision of March 24, 2021, the Bundesverfassungsgericht held that insufficient climate protection violated the rights of future generations, prompting the 2021 amendment of the Climate Change Act.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Non-Financial Reporting
 
 The CSR-Richtlinie-Umsetzungsgesetz (CSR Directive Implementation Act) of 2017, implementing EU Directive 2014/95/EU, introduced non-financial reporting requirements for large capital-market-oriented companies. These requirements are being superseded by the CSRD implementation through the HGB (Handelsgesetzbuch) amendments.
@@ -137,6 +153,11 @@ The Taxonomy Regulation establishes a classification system for identifying envi
 ### ECHR and Environmental Rights
 
 **Klimaseniorinnen v. Switzerland (Application No. 53600/20, Grand Chamber Judgment of April 9, 2024):** The Grand Chamber held that Switzerland violated Article 8 by failing to adopt sufficient measures to combat climate change. This decision establishes that states have affirmative obligations under the Convention to address corporate contributions to climate change through adequate regulatory frameworks.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>In Klimaseniorinnen v. Switzerland (April 9, 2024) the Grand Chamber in Strasbourg held that Switzerland violated Article 8 by failing to adopt sufficient climate measures.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

@@ -4,7 +4,8 @@ name: "非法证据排除规则：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑事诉讼法", "宪法", "证据法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Exclusionary_rule"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ lastUpdated: "2026-03-11"
 ### 最高法院判例发展
 
 **最高法院2007도3061号判决（2007年）：** 关于第308条之2适用范围的主导案例。法院确立了两部分框架：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院大楼。" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院大楼。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 1. **初始排除：** 直接违反正当程序获取的证据被排除。
 2. **衍生证据（毒树之果）：** 从初始非法获取的证据中衍生的证据也可被排除，但法院适用综合情况分析而非自动排除。考量因素包括宪法违反的程度、违法行为与衍生证据之间的关联性、介入情况的存在以及证据对检方的重要性。
@@ -76,6 +82,11 @@ lastUpdated: "2026-03-11"
 | Silverthorne Lumber Co. v. United States | 1920 | 衍生证据（"毒树之果"）也被排除 |
 | Mapp v. Ohio | 1961 | 排除规则通过第十四修正案适用于各州 |
 | Wong Sun v. United States | 1963 | 毒树之果原则的详细阐述 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Dollree_Mapp_with_A._L._Kearns_1957.jpg/1280px-Dollree_Mapp_with_A._L._Kearns_1957.jpg" alt="“马普诉俄亥俄州案”(1961年)之前的1957年，多丽·马普与律师A. L.·科恩斯。" loading="lazy" />
+<figcaption>“马普诉俄亥俄州案”(1961年)之前的1957年，多丽·马普与律师A. L.·科恩斯。<span class="credit">Bob Williams, <a href="https://commons.wikimedia.org/wiki/File:Dollree_Mapp_with_A._L._Kearns_1957.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 排除规则的例外
 
@@ -134,6 +145,11 @@ lastUpdated: "2026-03-11"
 
 **联邦最高法院5 StR 174/14号判决（2015年）：** 法院裁定，通过对车辆进行非法搜查获取的证据——警察缺乏合理根据且未持搜查令进行搜查——必须被排除。法院适用权衡测试，认定第四修正案等同性违反（《基本法》第13条）的严重程度超过了检方对该证据的利益。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="德国联邦最高法院(BGH)所在地——卡尔斯鲁厄的大公世子宫。" loading="lazy" />
+<figcaption>德国联邦最高法院(BGH)所在地——卡尔斯鲁厄的大公世子宫。<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **联邦最高法院1 StR 701/16号判决（2017年）：** 法院处理了德国法律中的毒树之果（Fernwirkung）原则。虽然承认德国法律不自动排除衍生证据，但法院裁定，当初始违法行为严重时（此案为非法电信监听），作为直接后果获取的衍生证据也必须被排除。
 
 ### 私人生活核心领域原则
@@ -145,6 +161,11 @@ lastUpdated: "2026-03-11"
 ### 《欧洲人权公约》第6条——整体公正性
 
 法院一贯拒绝采纳分类式排除规则，而是评估不当获取的证据之采纳是否使整体诉讼不公正。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权大楼。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Schenk诉瑞士案（申请号10862/84，1988年）：** 法院裁定第6条不规定证据可采性规则，证据可采性主要由国内法规定。法院的任务是确定诉讼整体是否公正，包括证据的获取方式。
 

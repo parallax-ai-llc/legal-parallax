@@ -4,7 +4,8 @@ name: "国际儿童诱拐：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["家庭法", "国际法", "儿童权利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Friedenspalast_Den_Haag.jpg/1280px-Friedenspalast_Den_Haag.jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:Friedenspalast_Den_Haag.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/International_child_abduction"
 lastUpdated: "2026-03-11"
@@ -90,9 +91,19 @@ lastUpdated: "2026-03-11"
 
 **Golan v. Saada, 596 U.S. 666 (2022)：** 法院认定考虑第13条(b)款严重风险例外的法院不必在拒绝返还前考虑补救措施（如请求国的承诺或保护令）。这一判决否定了部分巡回法院适用的要求考虑补救措施的绝对规则。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="美国联邦最高法院大楼" loading="lazy" />
+<figcaption>在Abbott诉Abbott案（2010年）、Chafin诉Chafin案（2013年）和Lozano诉Montoya Alvarez案（2014年）中解释《海牙公约》的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Goldman法(2014)
 
 Goldman法以肖恩·戈德曼案命名——其母亲将他带至巴西——建立了针对不遵守公约的国家的增强机制。该法授权国务卿采取行动，包括外交交涉、暂停双边项目以及对未能解决诱拐案件的国家实施签证限制。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg/1280px-Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg" alt="美国国务院哈里·S·杜鲁门大楼" loading="lazy" />
+<figcaption>作为公约下美国中央机关、依《戈德曼法》报告不遵约国家的美国国务院。<span class="credit">U.S. Department of State, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building,_Washington,_D.C.,_spring_2024_-_15.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 执行
 
@@ -163,6 +174,11 @@ StGB第235条（Entziehung Minderjähriger——诱拐未成年人）将通过�
 **X v. Latvia (Application No. 27853/09, Grand Chamber, November 26, 2013)：** 大审判庭试图阐明公约与第8条之间的关系，认定必须考虑儿童的最佳利益，但这种评估应在公约的特定框架内进行。法院必须真正考虑公约例外，但不必进行完整的监护权评估。
 
 **K.J. v. Poland (Application No. 30813/14, March 1, 2016)：** 法院认定波兰当局未能采取充分措施执行海牙公约返还令，违反了第8条，强调各国促进返还的积极义务。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="欧洲人权法院法庭" loading="lazy" />
+<figcaption>在X诉拉脱维亚案（2013年）等案件中依第8条审查海牙公约返还程序的欧洲人权法院。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### Brussels II ter增强程序
 

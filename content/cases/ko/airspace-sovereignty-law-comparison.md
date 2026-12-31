@@ -4,7 +4,8 @@ name: "영공 주권: 비교법적 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "항공우주법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/JADIZ_and_CADIZ_and_KADIZ_in_East_China_Sea.jpg/1280px-JADIZ_and_CADIZ_and_KADIZ_in_East_China_Sea.jpg"
+imageCredit: "Maximilian Dörrbecker ( Chumwa ), <a href=\"https://commons.wikimedia.org/wiki/File:JADIZ_and_CADIZ_and_KADIZ_in_East_China_Sea.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Airspace"
 lastUpdated: "2026-03-16"
@@ -64,6 +65,11 @@ KADIZ(방공식별구역)는 1951년 한국전쟁 중 미 태평양공군에 의
 
 미국은 연방항공법(49 U.S.C. Section 40103)에 따라 영공에 대한 주권을 행사하며, "미국 정부는 미국 영공에 대한 배타적 주권을 가진다"고 규정한다. FAA는 일일 45,000회 이상의 비행을 처리하는 세계 최대 및 가장 복잡한 항공교통관리체계인 국가영공체계(NAS)를 관리한다. 군사 영공관리는 국방부와 항공우주 경보 및 통제를 담당하는 미국-캐나다 양국 기구인 북미항공우주방위사령부(NORAD)를 통해 조정된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Mig-29s_intercepeted_by_F-15s_-_DF-ST-90-05759.jpg/1280px-Mig-29s_intercepeted_by_F-15s_-_DF-ST-90-05759.jpg" alt="1990년 소련 MiG-29를 호위 비행하는 미 공군 F-15. 식별구역에 들어온 항공기에는 요격(인터셉트)이 표준 대응이다." loading="lazy" />
+<figcaption>1990년 소련 MiG-29를 호위 비행하는 미 공군 F-15. 식별구역에 들어온 항공기에는 요격(인터셉트)이 표준 대응이다.<span class="credit">Staff Sgt. Kevin L. Bishop, <a href="https://commons.wikimedia.org/wiki/File:Mig-29s_intercepeted_by_F-15s_-_DF-ST-90-05759.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 방공식별구역 (ADIZ)
 
 미국은 냉전 기간인 1950년에 최초의 현대적 ADIZ 체계를 수립하여 미국 영토에 접근하는 잠재적 적대 항공기에 대한 조기 경보를 제공하였다. 현재 14 C.F.R. Part 99에 성문화되어 있으며, 미국 ADIZ는 ADIZ에서 미국 영공에 진입하려는 모든 항공기에 비행계획 제출, 위치 보고, 식별을 요구한다. 9월 11일 테러 이후 설립된 워싱턴 D.C. 특별비행규칙구역(SFRA)은 Ronald Reagan Washington National Airport 반경 30해리 내에서 강화된 식별 및 허가 요건을 부과한다.
@@ -99,6 +105,11 @@ FAA는 55파운드 미만의 상업용 드론에 대해 14 C.F.R. Part 107(소�
 
 독일의 영공 주권은 EU 항공규제 및 NATO 통합방공의 체계 내에서 행사된다. 항공법(LuftVG)이 영공 주권 및 관리의 국내 법적 근거를 제공한다. 항공보안법(LuftSiG, 2005)은 불량 항공기에 대한 무력 사용 권한을 포함한 항공보안 조치를 다룬다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="카를스루에에 있는 독일 연방헌법재판소의 도서관과 법정." loading="lazy" />
+<figcaption>카를스루에에 있는 독일 연방헌법재판소의 도서관과 법정.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 독일 영공의 항공교통관제서비스는 1993년 독일 항공교통관제의 법인화의 일환으로 설립된 연방 소유 기업 DFS Deutsche Flugsicherung GmbH가 제공한다. 군사 항공교통관제는 별도이나 Ramstein 공군기지의 NATO 항공사령부를 통해 조정된다.
 
 ### 단일유럽하늘
@@ -132,6 +143,11 @@ SES 체계는 경직된 분리가 아닌 실시간 기반으로 민간과 군사
 ### EU 단일유럽하늘
 
 단일유럽하늘(SES) 이니셔티브는 주권국가 간 영공관리를 조화하려는 가장 야심찬 노력을 나타낸다. SES 체계는 4개의 기본 규정으로 구성된다: 기본규정 (EC) 549/2004, 서비스 제공 규정 (EC) 550/2004, 영공규정 (EC) 551/2004, 상호운용성 규정 (EC) 552/2004, SES II (Regulation (EC) 1070/2009)로 개정. SES ATM 연구(SESAR) 프로그램은 현대화된 유럽 항공교통관리를 위한 기술 인프라를 개발한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르에 있는 유럽인권재판소 인권궁." loading="lazy" />
+<figcaption>스트라스부르에 있는 유럽인권재판소 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 야심찬 목표에도 불구하고 SES는 회원국의 영공 주권 양보 거부로 저해되었다. 유럽집행위원회는 2013년 SES2+ 개혁안과 2020년 수정안을 제안하여 Eurocontrol의 역할 강화, EU 차원 성과검토기구 설립, 국경 간 영공관리 인센티브를 목표로 하였다. 군사 영공 주권은 민감한 문제로 남아 있으며 회원국이 군사항공 운용에 대한 완전한 통제를 유지한다.
 

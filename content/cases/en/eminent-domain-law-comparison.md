@@ -4,7 +4,8 @@ name: "Eminent Domain: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Property Law", "Constitutional Law", "Administrative Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Eminent_domain"
 lastUpdated: "2026-03-11"
@@ -117,6 +118,11 @@ Germany's property protection and expropriation framework under Article 14 of th
 
 The Federal Constitutional Court's landmark Nassauskiesung (gravel extraction) decision established the foundational distinction between content and limitations determinations (which do not require compensation under Article 14(1)-(2)) and expropriations (which do require compensation under Article 14(3)). The Court held that the determination of whether a measure constitutes an expropriation must be made at the legislative level, not on a case-by-case basis -- rejecting the earlier case-by-case approach (Einzelaktstheorie) in favor of a categorical approach (Schwellentheorie).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Compensation Standard
 
 Article 14(3) requires "appropriate compensation" (angemessene Entschädigung) rather than "full compensation" or "just compensation." The Federal Constitutional Court has held that appropriate compensation must reflect an equitable balance (gerechte Abwägung) between the public interest in the expropriation and the owner's interest in retaining the property. While compensation is typically based on market value, the equitable balancing principle permits deviations in both directions depending on the circumstances.
@@ -134,6 +140,11 @@ German law requires that any statute authorizing expropriation must contain a pr
 ### Protocol No. 1, Article 1 ECHR
 
 Article 1 of Protocol No. 1 to the European Convention on Human Rights provides the supranational framework for property protection:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 "Every natural or legal person is entitled to the peaceful enjoyment of his possessions. No one shall be deprived of his possessions except in the public interest and subject to the conditions provided for by law and by the general principles of international law. The preceding provisions shall not, however, in any way impair the right of a State to enforce such laws as it deems necessary to control the use of property in accordance with the general interest or to secure the payment of taxes or other contributions or penalties."
 

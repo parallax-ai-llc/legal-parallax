@@ -4,7 +4,8 @@ name: "재산 소유권: 글로벌 사우스 법률 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "재산법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Rocinha_rio_de_janeiro_panorama_2010.jpg/1280px-Rocinha_rio_de_janeiro_panorama_2010.jpg"
+imageCredit: "chensiyuan, <a href=\"https://commons.wikimedia.org/wiki/File:Rocinha_rio_de_janeiro_panorama_2010.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Property_law"
 lastUpdated: "2026-03-17"
@@ -98,6 +99,11 @@ lastUpdated: "2026-03-17"
 ### 나이지리아: 토지이용법 하의 점유권
 
 토지이용법은 이전의 모든 토지 점유 형태 -- 완전소유권, 임차권, 관습적 소유권 -- 를 점유권으로 전환했다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/5th_Avenue_Road%2C_Egbeda%2C_Lagos.jpg/1280px-5th_Avenue_Road%2C_Egbeda%2C_Lagos.jpg" alt="라고스 에그베다의 거리. 나이지리아의 토지는 법정 점유권으로 보유된다." loading="lazy" />
+<figcaption>라고스 에그베다의 거리. 나이지리아의 토지는 법정 점유권으로 보유된다.<span class="credit">Fachab, <a href="https://commons.wikimedia.org/wiki/File:5th_Avenue_Road,_Egbeda,_Lagos.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **법정 점유권(도시 토지):** 도시 토지에 대해 주지사가 부여한다. 보유자는 임차권과 유사한 권리를 취득하나: (a) 권리는 주지사의 동의가 있어야만 양도할 수 있고(제22조), (b) 주지사는 공익 또는 조건 위반 시 이를 취소할 수 있으며(제28조), (c) 취소 시 보상은 개량물에만 해당하고 토지 자체에는 해당하지 않는다.
 

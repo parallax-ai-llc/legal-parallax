@@ -4,7 +4,8 @@ name: "国家继承：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "国际法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg"
+imageCredit: "Unknown photographer, Reproduction by Lear 21 at English Wikipedia., <a href=\"https://commons.wikimedia.org/wiki/File:West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Succession_of_states"
 lastUpdated: "2026-03-16"
@@ -92,6 +93,11 @@ Restatement (Third) of the Foreign Relations Law of the United States（1987年�
 
 1990年10月3日的德国统一构成了冷战后时代最重大且最详尽记录的国家继承案例。这一过程通过三项相互关联的法律文件实现：1990年5月18日的《建立货币、经济和社会联盟条约》（Staatsvertrag）、1990年8月31日的《统一条约》（Einigungsvertrag）和1990年9月12日的《关于德国最终解决的条约》（"二加四"条约）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/00/Bundesarchiv_Bild_183-1990-0831-031%2C_Berlin%2C_Einigungsvertrag%2C_Sch%C3%A4uble%2C_Krause.jpg" alt="1990年8月31日,沃尔夫冈·朔伊布勒与京特·克劳泽在柏林签署《统一条约》。" loading="lazy" />
+<figcaption>1990年8月31日,沃尔夫冈·朔伊布勒与京特·克劳泽在柏林签署《统一条约》。<span class="credit">Bernd Settnik, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1990-0831-031,_Berlin,_Einigungsvertrag,_Sch%C3%A4uble,_Krause.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 所选择的机制——东德根据《基本法》第23条（1990年前版本）加入联邦德国——意味着联邦德国被视为延续国，东德被视为被现有联邦共和国吸收的解散实体。这对条约继承产生了深远影响：联邦德国的条约自动适用于扩大后的领土，而东德的条约则须经审查、重新谈判或终止。
 
 ### 条约继承实践
@@ -128,6 +134,11 @@ Restatement (Third) of the Foreign Relations Law of the United States（1987年�
 
 欧洲人权法院在几个重要案件中处理了国家继承问题。在Bijelić v. Montenegro and Serbia（申诉号11890/05，2009年6月28日判决）中，法院确立黑山在2006年6月宣布脱离塞尔维亚独立后，自独立之日起继承塞尔维亚和黑山的公约义务。法院审查了黑山在继承通知时所作的声明，认定公约自2006年6月3日起适用于黑山。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。Šilih v. Slovenia案(2009年)和Kurić v. Slovenia案(2012年)均源于南斯拉夫解体。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。Šilih v. Slovenia案(2009年)和Kurić v. Slovenia案(2012年)均源于南斯拉夫解体。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 在Silih v. Slovenia（申诉号71463/01，大法庭2009年4月9日判决）中，法院处理了斯洛文尼亚继承南斯拉夫社会主义联邦共和国并于1994年6月28日批准ECHR所引发的时间管辖权问题。大法庭认为，第2条（生命权）下调查死亡案件的程序性义务可以是一项可分离的义务，即使死亡发生在批准之前，只要程序步骤的相当部分在批准之后已经或应当进行，该义务仍对继承国具有约束力。
 
 ### 欧盟扩大与继承
@@ -160,6 +171,11 @@ Restatement (Third) of the Foreign Relations Law of the United States（1987年�
 ### 延续性与白板原则
 
 国家继承法中的根本理论争论——继承国是否继承前任国的条约义务（延续性）还是从头开始（白板原则）——因继承类型不同而有不同的解决方案。德国通过吸收统一维持了联邦德国的完全条约延续性。苏联和南斯拉夫的解体产生了混合方法：俄罗斯被视为延续国，而其他继承国获得了不同程度的白板地位。韩国的独特情况——两个国家都声称延续分裂前的朝鲜国家——难以简单归类。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Former_Yugoslavia_2008.PNG/1280px-Former_Yugoslavia_2008.PNG" alt="前南斯拉夫社会主义联邦共和国的继承国。" loading="lazy" />
+<figcaption>前南斯拉夫社会主义联邦共和国的继承国。<span class="credit">Ijanderson977, <a href="https://commons.wikimedia.org/wiki/File:Former_Yugoslavia_2008.PNG">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 务实方法与学理方法
 

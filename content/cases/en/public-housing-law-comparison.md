@@ -4,7 +4,8 @@ name: "Public Housing: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Social Welfare", "Housing Law", "Urban Planning"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/D%C3%B6bling_%28Wien%29_-_Karl-Marx-Hof.JPG/1280px-D%C3%B6bling_%28Wien%29_-_Karl-Marx-Hof.JPG"
+imageCredit: "C.Stadler/Bwag, <a href=\"https://commons.wikimedia.org/wiki/File:D%C3%B6bling_(Wien)_-_Karl-Marx-Hof.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Public_housing"
 lastUpdated: "2026-03-11"
@@ -75,11 +76,21 @@ These reforms provoked significant controversy, with critics arguing they reduce
 
 **Constitutional Court Decision 2017Hun-Ba441 (2019):** The Court upheld the constitutionality of public housing allocation criteria that prioritized certain demographic groups, holding that preferential allocation to vulnerable populations serves the state's constitutional obligation to promote public welfare under Articles 34 and 35(3) and does not violate the right to equality under Article 11.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="The Constitutional Court of Korea in Jae-dong, Seoul." loading="lazy" />
+<figcaption>The Constitutional Court of Korea in Jae-dong, Seoul.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Legal Framework
 
 **United States Housing Act of 1937 (42 U.S.C. Section 1437 et seq.):** The foundational federal public housing statute, establishing the framework for public housing authorities to develop and manage subsidized rental housing. The Act has been amended numerous times, most significantly by the Housing and Community Development Act of 1974 (creating Section 8) and the Quality Housing and Work Responsibility Act of 1998 (QHWRA).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Pruitt-igoeUSGS02.jpg/1280px-Pruitt-igoeUSGS02.jpg" alt="The Pruitt–Igoe public housing complex in St. Louis, demolished in the 1970s." loading="lazy" />
+<figcaption>The Pruitt–Igoe public housing complex in St. Louis, demolished in the 1970s.<span class="credit">United States Geological Survey, <a href="https://commons.wikimedia.org/wiki/File:Pruitt-igoeUSGS02.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Housing Choice Voucher Program (Section 8):** The largest federal rental assistance program, providing approximately 2.3 million vouchers that subsidize tenants' rent in privately owned housing. Tenants pay 30 percent of adjusted income toward rent; the PHA pays the difference up to a payment standard. Demand far exceeds supply, with waiting lists of years in most jurisdictions.
 
@@ -144,6 +155,11 @@ Enacted on June 1, 2015, and strengthened in 2019 and 2020, the Mietpreisbremse 
 
 The Berlin state parliament enacted the Mietendeckelgesetz (Rent Cap Act) in February 2020, imposing a five-year rent freeze and rent reduction requirements on approximately 1.5 million apartments.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="The Federal Constitutional Court, which struck down Berlin's rent cap (Mietendeckel) in 2021." loading="lazy" />
+<figcaption>The Federal Constitutional Court, which struck down Berlin's rent cap (Mietendeckel) in 2021.<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BVerfGE 157, 223 (2021) -- Berlin Rent Cap Decision:** The Federal Constitutional Court struck down the Berlin rent cap on April 15, 2021, holding that rent regulation for private tenancies is a matter of competing federal legislation under Article 74(1)(1) GG (civil law) and that the federal legislature had conclusively exercised its competence through the BGB tenancy provisions and the Mietpreisbremse. The decision was based on competence grounds (Kompetenzwidrigkeit) rather than substantive proportionality, leaving open whether a federal-level rent cap would be constitutional.
 
 ### Tenant Protections
@@ -160,6 +176,11 @@ German tenancy law provides among the world's strongest tenant protections:
 ### ECHR Article 8 -- Right to Respect for Home
 
 The ECHR's "home" jurisprudence provides significant protections against forced eviction:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Yordanova and Others v. Bulgaria (Application No. 25446/06, April 24, 2012):** The Court found that Bulgaria's eviction of Roma residents from an informal settlement violated Article 8. The Court established that:
 - Any person at risk of losing their home should be able to have the proportionality of the measure determined by an independent tribunal

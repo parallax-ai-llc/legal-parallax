@@ -4,7 +4,8 @@ name: "Organized Crime Law: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Organized Crime"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Kowloon_Walled_City_-_1989_Aerial.jpg/1280px-Kowloon_Walled_City_-_1989_Aerial.jpg"
+imageCredit: "Ian Lambot, <a href=\"https://commons.wikimedia.org/wiki/File:Kowloon_Walled_City_-_1989_Aerial.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Organized_crime"
 lastUpdated: "2026-03-17"
@@ -86,6 +87,11 @@ Nigeria's Cybercrimes (Prohibition, Prevention, Etc.) Act 2015 addresses interne
 
 Oil theft (illegal crude oil bunkering) in the Niger Delta constitutes one of Nigeria's most significant organized crime challenges, with estimates of 100,000-400,000 barrels per day stolen (Stakeholder Democracy Network and NEITI reports), involving a complex network of community youth groups, local politicians, military personnel, and international criminal networks. The Petroleum Industry Act 2021 established a new regulatory framework but has not resolved enforcement challenges. The Nigerian Maritime Administration and Safety Agency (NIMASA) and Nigerian Navy conduct anti-piracy operations under the Suppression of Piracy and Other Maritime Offences Act 2019, implementing the Yaounde Code of Conduct for West and Central Africa.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/02/Gates_of_oil_refinery_in_Port_Harcourt.jpg" alt="Gates of the Port Harcourt oil refinery in Nigeria" loading="lazy" />
+<figcaption>The Port Harcourt refinery in Rivers State; crude oil theft and illegal refining are a major organized crime problem in the Niger Delta.<span class="credit">sixoone, <a href="https://commons.wikimedia.org/wiki/File:Gates_of_oil_refinery_in_Port_Harcourt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### South Africa
 
 South Africa's Prevention of Organised Crime Act 121 of 1998 (POCA) introduced a comprehensive framework modeled partly on the U.S. RICO Act. Chapter 2 criminalizes racketeering activities -- receiving property derived from a "pattern of racketeering activity" (two or more offenses within 10 years, including 35 scheduled offenses). Chapter 4 addresses criminal gang activities, defining a "criminal gang" as "any formal or informal ongoing organisation, association, or group of three or more persons, which has as one of its activities the commission of one or more criminal offences." Chapters 5 and 6 establish civil and criminal asset forfeiture respectively, with the Asset Forfeiture Unit (AFU) of the NPA conducting civil forfeiture proceedings on a balance of probabilities standard.
@@ -110,6 +116,11 @@ Law 12.850/2013 (Lei das Organizacoes Criminosas) defines a criminal organizatio
 
 The milicia (militia) phenomenon in Rio de Janeiro -- armed groups composed of active and retired police officers, firefighters, and military personnel controlling territories through extortion of utility services, transportation, and construction -- has been the subject of dedicated investigation. The Parliamentary Inquiry Commission (CPI das Milicias, 2008) documented militia control of communities, and former Rio de Janeiro councilwoman Marielle Franco, an outspoken militia critic, was assassinated in March 2018, with former police officer Ronnie Lessa convicted in 2024.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Casa_de_Deten%C3%A7%C3%A3o_de_S%C3%A3o_Paulo_%281975-1978%29.jpg/1280px-Casa_de_Deten%C3%A7%C3%A3o_de_S%C3%A3o_Paulo_%281975-1978%29.jpg" alt="Courtyard and pavilions of the Casa de Detenção de São Paulo (Carandiru)" loading="lazy" />
+<figcaption>The Casa de Detenção de São Paulo (Carandiru) in the 1970s; the PCC was founded inside São Paulo's prison system in 1993, a year after the Carandiru massacre.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Casa_de_Deten%C3%A7%C3%A3o_de_S%C3%A3o_Paulo_(1975-1978).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Mexico: Cartels and State Response
 
 Mexico's organized crime crisis involves multiple drug trafficking organizations (DTOs): the Sinaloa Cartel (fractured following the 2023 arrest of Ovidio Guzman Lopez and the 2024 capture of Ismael "El Mayo" Zambada), the Cartel Jalisco Nueva Generacion (CJNG, led by Nemesio Oseguera Cervantes "El Mencho"), remnants of Los Zetas, the Gulf Cartel, and regional organizations. These groups engage in drug trafficking, extortion (derecho de piso), kidnapping, human trafficking, illegal mining, avocado industry control (in Michoacan), and oil theft (huachicol).
@@ -117,6 +128,11 @@ Mexico's organized crime crisis involves multiple drug trafficking organizations
 The Federal Law against Organized Crime (Ley Federal contra la Delincuencia Organizada, 1996) defines organized crime as the agreement of three or more persons to organize or be organized to carry out any of the crimes enumerated in Article 2 (terrorism, drug trafficking, arms trafficking, trafficking in persons, kidnapping, vehicle theft, money laundering, and others). The law authorizes special investigation techniques including undercover agents (Article 11), witness protection (Article 34), and arraigo (pre-charge detention for up to 80 days, constitutionalized in Article 16 of the Constitution by the 2008 reform, though the Inter-American Commission on Human Rights has repeatedly criticized this provision).
 
 The autodefensa (self-defense group) phenomenon in Michoacan and Guerrero -- where communities armed themselves against cartel violence, particularly the Knights Templar (Caballeros Templarios) -- raised complex legal questions. The Federal Commissioner for the Development of Sustainable Security Zones attempted to incorporate autodefensas into a Rural Defense Corps in 2014, with mixed results. Some autodefensa leaders, including Jose Manuel Mireles, were subsequently arrested; others, like the former autodefensa leader Hipolito Mora, were killed in cartel violence.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/29/El_Chapo_in_U.S._1.jpg" alt="Joaquín Guzmán escorted by U.S. agents after extradition" loading="lazy" />
+<figcaption>Sinaloa Cartel leader Joaquín 'El Chapo' Guzmán upon his extradition to the United States in January 2017.<span class="credit">U.S. Immigration and Customs Enforcement, <a href="https://commons.wikimedia.org/wiki/File:El_Chapo_in_U.S._1.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## Southeast Asia
 
@@ -135,6 +151,11 @@ The Philippines' organized crime landscape includes drug syndicates (both domest
 POGO operations, regulated under the Philippine Amusement and Gaming Corporation (PAGCOR) and the Offshore Gaming Licensing regime, became a major organized crime vector. Reports of human trafficking, torture, and kidnapping at POGO compounds -- particularly in Bamban, Tarlac (linked to former mayor Alice Guo, whose citizenship was questioned) and Clark Freeport Zone -- prompted President Marcos Jr. to order a total POGO ban effective December 31, 2024 (Executive Order No. 74, 2024). The Senate Committee on Women, Children, Family Relations and Gender Equality conducted extensive hearings in 2024 exposing the POGO-organized crime nexus.
 
 The Anti-Money Laundering Act (AMLA, RA 9160 of 2001, as amended by RA 10167, 10365, and 11521) and the Terrorism Financing Prevention and Suppression Act (RA 10168 of 2012) provide the financial crime framework. The Anti-Money Laundering Council (AMLC) investigates suspicious transactions and can petition for civil forfeiture of assets related to unlawful activities. The Philippines was removed from the FATF grey list in June 2025 after completing its action plan.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Rodrigo_Duterte_showing_diagram_of_drug_trade_network_1_7.7.16.jpg" alt="Rodrigo Duterte presenting a drug trade network chart at a press conference" loading="lazy" />
+<figcaption>President Rodrigo Duterte presents a chart of alleged drug trade networks at a press conference, July 2016.<span class="credit">King Rodriguez, <a href="https://commons.wikimedia.org/wiki/File:Rodrigo_Duterte_showing_diagram_of_drug_trade_network_1_7.7.16.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

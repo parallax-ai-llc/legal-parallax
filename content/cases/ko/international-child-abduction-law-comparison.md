@@ -4,7 +4,8 @@ name: "국제 아동 탈취: 관할권 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["가족법", "국제법", "아동권리"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Friedenspalast_Den_Haag.jpg/1280px-Friedenspalast_Den_Haag.jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:Friedenspalast_Den_Haag.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/International_child_abduction"
 lastUpdated: "2026-03-11"
@@ -90,9 +91,19 @@ lastUpdated: "2026-03-11"
 
 **Golan v. Saada, 596 U.S. 666 (2022):** 법원은 제13조(b)의 중대한 위험 예외를 고려하는 법원이 반환을 거부하기 전에 개선 조치(요청국에서의 보증이나 보호명령 등)를 고려할 것을 의무적으로 요구하지 않는다고 판시하였다. 이 결정은 일부 순회법원이 적용한 개선 조치 고려의무에 관한 범주적 규칙을 거부하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="미국 연방대법원 건물" loading="lazy" />
+<figcaption>Abbott v. Abbott(2010), Chafin v. Chafin(2013), Lozano v. Montoya Alvarez(2014)에서 헤이그 협약을 해석한 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Goldman Act (2014)
 
 아동이 어머니에 의해 브라질로 데려간 Sean Goldman 사건의 이름을 딴 Goldman Act는 협약 불이행의 양상을 보이는 국가에 대한 강화된 메커니즘을 수립하였다. 이 법은 국무장관에게 탈취 사건을 해결하지 못하는 국가에 대한 외교적 항의, 양자 프로그램 중단, 비자 제한 등의 조치를 취할 권한을 부여한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg/1280px-Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg" alt="미국 국무부 해리 S. 트루먼 빌딩" loading="lazy" />
+<figcaption>협약상 미국 중앙당국으로서 골드먼법에 따라 협약 불이행 국가를 보고하는 미국 국무부.<span class="credit">U.S. Department of State, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building,_Washington,_D.C.,_spring_2024_-_15.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 집행
 
@@ -163,6 +174,11 @@ EU 역내 사건의 경우 Brussels II ter 규칙(EU 2019/1111)이 협약을 보
 **X v. Latvia (사건번호 27853/09, 대재판부, 2013년 11월 26일):** 대재판부는 협약과 제8조의 관계를 명확히 하면서, 아동의 최선의 이익이 고려되어야 하지만 이 평가는 협약의 특수한 체계 내에서 이루어진다고 판시하였다. 법원은 협약 예외를 진지하게 고려하여야 하지만 완전한 양육권 심사를 수행할 필요는 없다.
 
 **K.J. v. Poland (사건번호 30813/14, 2016년 3월 1일):** 법원은 폴란드 당국이 헤이그 협약 반환 명령을 집행하기 위한 적절한 조치를 취하지 않은 경우 제8조 위반을 인정하면서, 국가의 반환 촉진에 대한 적극적 의무를 강조하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="유럽인권재판소 법정" loading="lazy" />
+<figcaption>X v. Latvia(2013) 등에서 헤이그 협약상 반환 절차를 제8조에 비추어 심사한 유럽인권재판소.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### Brussels II ter 강화 절차
 

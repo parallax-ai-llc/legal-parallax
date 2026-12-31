@@ -4,7 +4,8 @@ name: "보편적 관할권: 다국가 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["국제법", "형법", "인권법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/The_Hague_International_Criminal_Court_building_seen_from_Maurits_Kiekpad.jpg/1280px-The_Hague_International_Criminal_Court_building_seen_from_Maurits_Kiekpad.jpg"
+imageCredit: "Ymblanter, <a href=\"https://commons.wikimedia.org/wiki/File:The_Hague_International_Criminal_Court_building_seen_from_Maurits_Kiekpad.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Universal_jurisdiction"
 lastUpdated: "2026-03-11"
@@ -126,6 +127,11 @@ ICC 범죄법은 한국 국내법에서 집단살해(제8조-제9조), 인도에
 
 ECtHR은 공정한 재판의 권리(제6조), 형사법의 적법성(제7조) 및 자유권(제5조)의 관점에서 보편적 관할권을 주로 다루어 왔다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/European_Court_of_Human_Rights_%28ECtHR%29-_Court_room.jpg/1280px-European_Court_of_Human_Rights_%28ECtHR%29-_Court_room.jpg" alt="스트라스부르 유럽인권재판소의 법정." loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정.<span class="credit">CherryX, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights_(ECtHR)-_Court_room.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Jorgic v. Germany (Application No. 74613/01, 2007년 7월 12일 판결):** 법원은 보스니아에서 저질러진 집단살해 행위에 대한 보스니아 세르비아인 니콜라 요르기치에 대한 독일의 보편적 관할권 행사를 승인하였다. 법원은 제6조 제1항의 위반이 없다고 판단하였으며(관할권의 행사는 국제법에서 인정되는 보편적 관할권 원칙에 근거한 것), 제7조의 위반도 없다고 판단하였다(피고인의 유죄 판결은 예견 불가능한 것이 아니었다).
 
 **Ould Dah v. France (Application No. 13113/03, 2009년 3월 17일 결정):** 법원은 모리타니에서의 고문 행위에 대해 프랑스 법원이 궐석 재판에서 유죄 판결을 내린 모리타니 군 장교의 이의 제기를 부적법으로 각하하였다. 법원은 고문방지협약에 따른 프랑스의 보편적 관할권 행사가 예견 가능하였고 기소가 제6조 또는 제7조를 위반하지 않았다고 판단하였다.
@@ -139,6 +145,11 @@ ECtHR은 공정한 재판의 권리(제6조), 형사법의 적법성(제7조) �
 ### 벨기에의 보편적 관할권 경험
 
 벨기에의 경험은 보편적 관할권의 정치적 한계에 대한 경고적 사례를 제공한다. 국제인도법의 중대한 위반에 대한 처벌에 관한 법률(1993, 1999 개정)은 벨기에와의 어떠한 연결과도 무관하게 국제범죄의 기소를 허용하는 세계에서 가장 광범위한 보편적 관할권 체계 중 하나를 확립하였다. 이 법률은 미국 국방장관 도널드 럼스펠드, 이스라엘 총리 아리엘 샤론, 콩고 대통령 로랑-데지레 카빌라를 포함한 수많은 세계 지도자에 대한 고발로 이어졌다. 2000년 4월 11일자 체포영장에 관한 사건(콩고 민주공화국 대 벨기에)에서, ICJ는 2002년에 콩고 외무장관 예로디아 은돔바시에 대한 벨기에의 국제 체포영장 발부가 현직 외무장관의 주권면제를 침해하였다고 판결하였다. 외교적 압력 — 특히 NATO 본부를 브뤼셀에서 이전하겠다고 위협한 미국의 압력 — 하에 벨기에는 2003년에 연결 요건을 도입하여 법률을 실질적으로 개정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Palais_de_Justice_in_Bruxelles.jpg/1280px-Palais_de_Justice_in_Bruxelles.jpg" alt="브뤼셀 법원 청사(Palais de Justice). 벨기에 1993년 보편적 관할권법에 따른 기소 사건을 이곳 법원들이 심리했다." loading="lazy" />
+<figcaption>브뤼셀 법원 청사(Palais de Justice). 벨기에 1993년 보편적 관할권법에 따른 기소 사건을 이곳 법원들이 심리했다.<span class="credit">Franek Vetulani, <a href="https://commons.wikimedia.org/wiki/File:Palais_de_Justice_in_Bruxelles.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

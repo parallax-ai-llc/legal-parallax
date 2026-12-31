@@ -4,7 +4,8 @@ name: "喫煙禁止：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["公衆衛生法", "環境法", "規制法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Smoking_prohibition_sign%2C_The_queen_Victoria%2C_Llandudno_2023.jpg/1280px-Smoking_prohibition_sign%2C_The_queen_Victoria%2C_Llandudno_2023.jpg"
+imageCredit: "Melenn14, <a href=\"https://commons.wikimedia.org/wiki/File:Smoking_prohibition_sign,_The_queen_Victoria,_Llandudno_2023.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Smoking_ban"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国はアジアで最も包括的かつ漸進的に拡大する喫煙禁止の枠組みの一つを実施しており、その推進力は主に国民健康増進法（국민건강증진법）にある。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Cigarette_butts_and_trash_in_South_Korea.jpg/1280px-Cigarette_butts_and_trash_in_South_Korea.jpg" alt="韓国の路上の吸い殻。国民健康増進法は禁煙区域を指定し、違反者に過料を科す。" loading="lazy" />
+<figcaption>韓国の路上の吸い殻。国民健康増進法は禁煙区域を指定し、違反者に過料を科す。<span class="credit">Piotrus, <a href="https://commons.wikimedia.org/wiki/File:Cigarette_butts_and_trash_in_South_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **国民健康増進法（국민건강증진법）――第9条：** この中心的規定は禁煙区域（금연구역）を指定しており、適用範囲の拡大のため繰り返し改正されてきた：
 
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 米国は喫煙禁止に分権的な規制モデルを採用しており、連邦法が特定の文脈に対処し、州・地方政府が包括的な職場および公共空間規制を実施している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Graphic_Warning_Labels_WH_Briefing.jpg/1280px-Graphic_Warning_Labels_WH_Briefing.jpg" alt="「家族喫煙防止・たばこ規制法」に基づく画像警告表示に関するホワイトハウス説明会。" loading="lazy" />
+<figcaption>「家族喫煙防止・たばこ規制法」に基づく画像警告表示に関するホワイトハウス説明会。<span class="credit">HHSgov, <a href="https://commons.wikimedia.org/wiki/File:Graphic_Warning_Labels_WH_Briefing.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **連邦規定：**
 
@@ -101,6 +112,11 @@ FDAは2016年のDeeming Rule（81 Fed. Reg. 28974）を通じて電子たばこ�
 
 ドイツの喫煙禁止の枠組みはその連邦制度を反映しており、連邦基準法が多様な州レベルの規制により補完されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Caf%C3%A9_Pause_Erbach_Odenwald_Bahnstr._22_smoking_bar.jpg/1280px-Caf%C3%A9_Pause_Erbach_Odenwald_Bahnstr._22_smoking_bar.jpg" alt="ヘッセン州の喫煙可能なバー(Raucherkneipe)。連邦憲法裁判所の2008年判決で小規模な一室の酒場への例外が認められた。" loading="lazy" />
+<figcaption>ヘッセン州の喫煙可能なバー(Raucherkneipe)。連邦憲法裁判所の2008年判決で小規模な一室の酒場への例外が認められた。<span class="credit">Erbodw, <a href="https://commons.wikimedia.org/wiki/File:Caf%C3%A9_Pause_Erbach_Odenwald_Bahnstr._22_smoking_bar.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **連邦非喫煙者保護法（Bundesnichtraucherschutzgesetz, BNichtrSchG、2007年）：** 2007年9月1日に施行されたこの連邦法は、連邦政府庁舎および公共交通機関（鉄道、バス、路面電車、駅）での喫煙を禁止している。同法は民間の職場、レストラン、バーには及ばず、これらは州の規制に委ねられている。
 
 **州の非喫煙者保護法（Länder Nichtraucherschutzgesetze）：** 16の各州がそれぞれ独自の非喫煙者保護法を制定しており、規制の大きなばらつきが生じている：
@@ -134,6 +150,11 @@ FDAは2016年のDeeming Rule（81 Fed. Reg. 28974）を通じて電子たばこ�
 2014年4月3日に採択され、2016年5月20日までに加盟国により国内法化された改正たばこ製品指令（TPD）は、たばこ製品の製造、表示、および販売に関する調和された規則を確立している：
 
 **健康警告：** 第8条から第12条は、紙巻きたばこおよび巻きたばこの包装の表裏両面の65パーセントを占めるコンバインド（文字と画像）健康警告を義務付けている。加盟国は第24条第2項に基づきプレーンパッケージ／標準化パッケージを要求することができる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="たばこ製品指令(2014/40/EU)を策定した欧州委員会が置かれるブリュッセルのベルレモン・ビル。" loading="lazy" />
+<figcaption>たばこ製品指令(2014/40/EU)を策定した欧州委員会が置かれるブリュッセルのベルレモン・ビル。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **電子たばこ：** 第20条は電子たばこを規制し、管轄当局への届出を要求し、ニコチン濃度の上限を20mg/mL、電子リキッド容器サイズを10mL、タンク容量を2mLに制限し、健康警告および成分表示を義務付けている。
 

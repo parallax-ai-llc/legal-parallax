@@ -4,7 +4,8 @@ name: "의료과실: 다국적 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["의료법", "불법행위법", "형사 과실"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2e/Cardiac_surgery_operating_room.jpg"
+imageCredit: "Pfree2014, <a href=\"https://commons.wikimedia.org/wiki/File:Cardiac_surgery_operating_room.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Medical_malpractice"
 lastUpdated: "2026-03-11"
@@ -57,6 +58,11 @@ lastUpdated: "2026-03-11"
 ### 주요 사건 및 발전
 
 **형사 기소 개혁 논의(2023~2024년):** 정부는 "의료과실 안전망"으로 알려진 개혁 패키지를 제안하였으며, 이는 국민건강보험에 가입된 의료 전문가가 필수 의료 시술 중 발생한 과실에 대해 형사 처벌을 면제하고자 한 것이었다. 이 제안은 의대 입학 정원 확대 추진과 함께 2024년 전공의 집단 이탈이라는 국가적 의료 위기에 기여한 광범위한 의료 개혁의 일부였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원" loading="lazy" />
+<figcaption>서울 서초동의 대법원<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **2024년 의료 위기:** 2024년 2월부터 수천 명의 전공의가 정부의 의료 개혁에 항의하여 집단 사직하였다. 의사들의 요구 중에는 실질적인 형사 기소 개혁이 포함되어 있었으며, 이는 징벌적 법적 환경에 대한 오랜 분노를 반영하였다. 8개월 이상 지속된 이 위기는 의료과실법과 의료 체계 안정성 사이의 깊은 연관성을 드러냈다.
 
@@ -174,6 +180,11 @@ lastUpdated: "2026-03-11"
 
 **BGH VI ZR 204/09 (2012년):** 연방대법원(Bundesgerichtshof)은 중대한 진료 오류의 경우 인과관계에 관한 입증책임이 의사에게 전환된다고 확인하였다. 법원은 중대한 진료 오류가 환자의 인과관계 증명 능력을 근본적으로 약화시키기 때문에 이 전환이 정의의 이익에 부합한다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="카를스루에의 연방대법원(BGH)" loading="lazy" />
+<figcaption>카를스루에의 연방대법원(BGH)<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **BGH VI ZR 281/13 (2016년):** 연방대법원은 병원이 적절한 기록을 유지하지 못한 경우 기록되지 않은 조치는 취해지지 않은 것으로 추정된다고 판결하여, 이후 제630f조에 법전화된 기록 의무를 강화하였다.
 
 ### 대안적 분쟁 해결
@@ -205,6 +216,11 @@ ECHR은 건강에 대한 명시적 권리나 의료과실에 관한 구체적 �
 ### ECtHR 획기적 판례
 
 **Calvelli and Ciglio v. Italy (2002년):** 대재판부는 제2조가 국가에 의료 전문직의 진료를 받는 환자의 사망 원인을 규명하고 책임자를 문책할 수 있는 효과적이고 독립적인 사법 체계를 창설할 것을 요구한다고 확립하였다. 법원은 모든 경우에 형사 기소를 요구하기보다는 보상과 책임을 모두 제공하는 민사 소송(합의 포함)으로 의무가 충족될 수 있다고 인정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소 법정<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Powell v. United Kingdom (2000년):** 유럽인권위원회는 의료에서 생명권을 보호하기 위한 국가 의무의 범위를 규정하여, 제2조가 적절한 보호 법적 체계, 효과적이고 독립적인 조사, 법원에 대한 접근을 요구한다고 확립하였다.
 

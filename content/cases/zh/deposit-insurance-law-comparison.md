@@ -4,7 +4,8 @@ name: "存款保险：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["银行法", "金融监管", "消费者保护"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/20/FDIC_Headquarters.jpg"
+imageCredit: "Federa Deposit Insurance Corporation, <a href=\"https://commons.wikimedia.org/wiki/File:FDIC_Headquarters.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deposit_insurance"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ KDIC除存款赔付外还履行多项职能：
 | 金融机构检查 | 《储户保护法》第21条 |
 | 公共资金回收 | 《公共资金回收特别法》 |
 | 道德风险防范 | 《储户保护法》第21条之2 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/KDIC_Building.JPG/1280px-KDIC_Building.JPG" alt="韩国存款保险公社（KDIC）总部" loading="lazy" />
+<figcaption>韩国存款保险公社（KDIC）总部<span class="credit">Kianpark, <a href="https://commons.wikimedia.org/wiki/File:KDIC_Building.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 处置框架
 
@@ -118,6 +124,11 @@ FDIC由1933年《银行法》（Glass-Steagall Act）设立，由富兰克林·D
 - 硅谷银行约有1750亿美元存款，其中约94%为非受保存款
 - FDIC、美联储和财政部援引12 U.S.C. § 1823(c)(4)(G)下的"系统性风险例外"保护所有储户，包括非受保储户
 - 此举引发了国会关于提高FDIC保障限额的讨论，提案范围从200万美元（商业账户）到无限保障不等
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/3003_West_Tasman_Drive_entrance%2C_Santa_Clara%2C_California.jpg/1280px-3003_West_Tasman_Drive_entrance%2C_Santa_Clara%2C_California.jpg" alt="2023年3月倒闭、促使监管机构保护全部存款的硅谷银行旧总部（加利福尼亚州圣克拉拉）" loading="lazy" />
+<figcaption>2023年3月倒闭、促使监管机构保护全部存款的硅谷银行旧总部（加利福尼亚州圣克拉拉）<span class="credit">Minh Nguyen, <a href="https://commons.wikimedia.org/wiki/File:3003_West_Tasman_Drive_entrance,_Santa_Clara,_California.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 德国
 
@@ -182,6 +193,11 @@ EDIS作为拟议中的银行联盟第三支柱，自欧盟委员会2015年11月2
 - 道德风险：在遗留资产清理完成前进行风险分担
 - 财政转移：间接补贴被认为不够稳健的银行体系
 - 主权：国家存款担保计划反映国家财政选择
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/European_Central_Bank_-_new_building_under_construction_-_Frankfurt_-_Germany_-_08.jpg/1280px-European_Central_Bank_-_new_building_under_construction_-_Frankfurt_-_Germany_-_08.jpg" alt="位于法兰克福的欧洲中央银行。欧洲存款保险计划（EDIS）将补全其监管的银行业联盟" loading="lazy" />
+<figcaption>位于法兰克福的欧洲中央银行。欧洲存款保险计划（EDIS）将补全其监管的银行业联盟<span class="credit">Dontworry, <a href="https://commons.wikimedia.org/wiki/File:European_Central_Bank_-_new_building_under_construction_-_Frankfurt_-_Germany_-_08.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 欧盟法院判例
 

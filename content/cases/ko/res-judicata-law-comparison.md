@@ -4,7 +4,8 @@ name: "기판력 및 판결의 확정력: 관할권간 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "민사소송법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Res_judicata"
 lastUpdated: "2026-03-16"
@@ -95,6 +96,11 @@ lastUpdated: "2026-03-16"
 2. **동일 당사자 또는 그 관계인:** 후속 소송이 동일 당사자 또는 그들과 밀접한 관계에 있는 자를 포함할 것.
 3. **동일 청구 또는 소송원인:** 후속 소송이 동일 거래 또는 사건에서 발생하는 모든 청구로 정의되는 동일 청구를 포함할 것(거래적 기준).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Inside_the_United_States_Supreme_Court.jpg/1280px-Inside_the_United_States_Supreme_Court.jpg" alt="미국 연방대법원 법정." loading="lazy" />
+<figcaption>미국 연방대법원 법정.<span class="credit">Phil Roeder, <a href="https://commons.wikimedia.org/wiki/File:Inside_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **Cromwell v. County of Sac, 94 U.S. 351 (1876):** 차단(청구차단)과 병합(쟁점효)을 구별하는 기초적 판례로, 판결이 구체적으로 소송된 청구뿐 아니라 선행 소송에서 제기될 수 있었던 모든 청구를 차단한다고 확립하였다.
 
 **Migra v. Warren City School District Board of Education, 465 U.S. 75 (1984):** 28 U.S.C. Section 1738 (완전한 신뢰 및 신용 법률)에 따라, 연방법원은 주 법원 판결에 대해 판결을 내린 주의 법에 따라 동일한 차단적 효과를 부여해야 하며, 이는 제기되지 않은 청구가 연방 청구인 경우에도 해당된다.
@@ -151,6 +157,11 @@ lastUpdated: "2026-03-16"
 1. **주문만 구속력:** 판결의 주문(Tenor) -- 구제의 인용 또는 기각에 관한 법원의 판단 -- 만이 구속력을 획득한다. 이유(Entscheidungsgründe)는 구속력이 없다.
 2. **소송물에 한정:** 구속력은 결정된 구체적 청구(Streitgegenstand)에만 미치며, 이는 구하는 구제(Antrag)와 사실적 기초(Lebenssachverhalt)의 결합에 의해 정의된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="카를스루에의 독일 연방대법원(Bundesgerichtshof)." loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(Bundesgerichtshof).<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BGH, BGHZ 157, 47 (2004):** 연방대법원은 민사 판결의 구속력이 이유에서 해결된 선결적 법률문제(Vorfragen)에는 미치지 않는다고 재확인하였으며, 이러한 쟁점이 광범위하게 다투어졌다 하더라도 마찬가지이다. 이유에서의 과실 인정, 소유권 결정, 계약 조항의 해석은 다른 청구가 관련된 후속 소송에서 재소송을 차단하지 않는다.
 
 ### 일반적 쟁점효 부존재
@@ -203,6 +214,11 @@ lastUpdated: "2026-03-16"
 
 ECHR은 판결의 확정력을 법치주의의 요소 및 제6조상 공정한 재판을 받을 권리로서 중요한 판례를 발전시켰다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소." loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Brumarescu v. Romania [GC], Application No. 28342/95, 1999년 10월 28일 판결:** 대재판부는 검찰총장이 비상상소를 통해 확정판결을 파기한 것이 제6조 제1항에 내재하는 법적 안정성 원칙을 침해하였다고 판시하였다. 법원은 다음과 같이 선언하였다: "법치주의의 근본적 측면 중 하나는 법적 안정성의 원칙으로, 이는 특히 법원이 쟁점을 종국적으로 결정한 경우 그 판결이 다시 문제되지 않아야 할 것을 요구한다."
 
 **Ryabykh v. Russia, Application No. 52854/99, 2003년 7월 24일 판결:** 법원은 감독심사 절차가 확정판결을 파기하고 사건을 새로운 심리에 환송할 수 있도록 한 것이 위반이라고 판시하였다. 구속력 있는 사법적 결정을 파기하는 상급법원의 권한은 근본적 흠결을 시정하기 위해서만 행사되어야 한다.
@@ -225,6 +241,11 @@ ECHR은 판결의 확정력을 법치주의의 요소 및 제6조상 공정한 �
 
 - **제36조:** 회원국에서 내려진 판결은 별도의 특별한 절차 없이 다른 회원국에서 승인된다(자동 승인).
 - **제45조 (거부 사유):** 다음의 경우 승인이 거부될 수 있다: (a) 명백히 공서에 반하는 경우; (b) 피고가 방어를 준비할 충분한 시간 내에 송달받지 못한 경우; (c) 수소국에서 동일 당사자 간 판결과 양립할 수 없는 경우; (d) 동일 소송원인에 관한 다른 회원국 또는 제3국의 선행 판결과 양립할 수 없는 경우.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Sign_in_front_of_the_CJEU_complex_March_2023.png" alt="룩셈부르크의 유럽연합 사법재판소." loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소.<span class="credit">Luxofluxo, <a href="https://commons.wikimedia.org/wiki/File:Sign_in_front_of_the_CJEU_complex_March_2023.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

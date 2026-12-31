@@ -4,7 +4,8 @@ name: "Verbraucherverträge: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Vertragsrecht", "Verbraucherschutz", "Handelsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Kirchenallee_-_Verbraucherzentrale_Hamburg.jpg"
+imageCredit: "Oxfordian Kissuth, <a href=\"https://commons.wikimedia.org/wiki/File:Kirchenallee_-_Verbraucherzentrale_Hamburg.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Consumer_protection"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ Das Gesetz über den Verbraucherschutz im elektronischen Geschäftsverkehr (전�
 
 Ein charakteristisches Merkmal des südkoreanischen Systems ist die Befugnis der KFTC, Standardvertragsbedingungen, die in bestimmten Branchen verwendet werden, proaktiv zu prüfen und zu genehmigen. Nach Artikel 19-2 des Gesetzes über die Regelung von AGB veröffentlicht die KFTC Musterstandardklauseln für Sektoren einschließlich Telekommunikation, Versicherung, Immobilienvermittlung und Wohnungsverwaltung. Unternehmen in diesen Sektoren, die wesentlich von den Musterklauseln abweichen, sehen sich regulatorischer Prüfung und potenziellen Korrekturanordnungen gegenüber.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Fair_Trade_Commission_%28South_Korea%29.jpg/1280px-Fair_Trade_Commission_%28South_Korea%29.jpg" alt="Gebäude der Koreanischen Fair Trade Commission" loading="lazy" />
+<figcaption>Die Korea Fair Trade Commission kann nach dem Gesetz zur Regelung Allgemeiner Geschäftsbedingungen Standardbedingungen prüfen, genehmigen und die Änderung unfairer Klauseln anordnen.<span class="credit">user:altostratus, <a href="https://commons.wikimedia.org/wiki/File:Fair_Trade_Commission_(South_Korea).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Verbraucherstreitbeilegung
 
 Die Korea Consumer Agency (한국소비자원) betreibt einen Verbraucherstreitschlichtungsausschuss, der eine kostengünstige Alternative zur Gerichtsverhandlung bietet. 2024 erhielt die Behörde etwa 58.000 Verbraucherbeschwerden und löste etwa 75 Prozent durch Mediation oder Schlichtung. Die von der KFTC veröffentlichten Standards zur Lösung von Verbraucherstreitigkeiten (소비자분쟁해결기준) etablieren detaillierte Richtlinien für die Entschädigung in verschiedenen Verbraucherstreitkategorien.
@@ -84,6 +90,11 @@ Die Vereinigten Staaten behandeln Verbraucherverträge durch ein gestaffeltes Sy
 ### Schiedsklauseln und Verzicht auf Sammelklagen
 
 Ein bestimmendes Merkmal des US-Verbrauchervertragsrechts ist die weit verbreitete Durchsetzbarkeit von zwingenden vorgängigen Schiedsklauseln und Verzichten auf Sammelklagen. Im Anschluss an die Entscheidungen des Supreme Court in AT&T Mobility LLC v. Concepcion, 563 U.S. 333 (2011) und Epic Systems Corp. v. Lewis, 584 U.S. 497 (2018) verdrängt der Federal Arbitration Act (9 U.S.C. Sections 1-16) einzelstaatliche Gesetze, die Schiedsvereinbarungen für ungültig erklären würden. Dieser Rahmen hat erhebliche Kritik von Verbraucherschützern hervorgerufen, die argumentieren, dass er den Zugang zu kollektiver Wiedergutmachung für Verbraucheransprüche mit geringem Wert effektiv beseitigt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Gebäude des US Supreme Court in Washington, D.C." loading="lazy" />
+<figcaption>In AT&amp;T Mobility LLC v. Concepcion (2011) entschied der US Supreme Court, dass der Federal Arbitration Act einzelstaatliche Regeln verdrängt, die Sammelklageverzichte in Verbraucherverträgen für unwirksam erklären.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Einzelstaatlicher Verbraucherschutz
 
@@ -136,6 +147,11 @@ Die Europäische Union hat den umfassendsten supranationalen Rahmen für den Ver
 ### Wegweisende EuGH-Entscheidungen
 
 Der Gerichtshof der Europäischen Union hat eine transformative Rolle bei der Entwicklung des Verbrauchervertragsrechts gespielt:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Gerichtshof der Europäischen Union in Luxemburg" loading="lazy" />
+<figcaption>Seit Océano Grupo (2000) verlangt der Gerichtshof von den nationalen Gerichten, die Missbräuchlichkeit von Klauseln in Verbraucherverträgen von Amts wegen zu prüfen.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Océano Grupo Editorial SA gegen Roció Murciano Quintero (Verbundene Rechtssachen C-240/98 bis C-244/98, 2000):** Der Gerichtshof entschied, dass ein nationales Gericht von Amts wegen feststellen darf, ob eine Vertragsklausel missbräuchlich ist, und etablierte damit den Grundsatz der Ex-officio-Prüfung, der zu einem Eckpfeiler des EU-Verbraucherschutzes geworden ist.
 

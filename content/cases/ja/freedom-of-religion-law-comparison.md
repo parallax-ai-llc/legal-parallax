@@ -4,7 +4,8 @@ name: "信教の自由：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["憲法", "人権", "信教の自由"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/K%C3%B6lner_Dom_von_Osten.jpg/1280px-K%C3%B6lner_Dom_von_Osten.jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_von_Osten.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_religion"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-11"
 
 韓国における最も重要な信教の自由に関する訴訟は、兵役に対する良心的拒否に関するものであった。兵役法（병역법）の下で、すべての男性国民は義務的兵役に服する。数十年にわたり、良心的兵役拒否者――大多数がエホバの証人――は組織的に投獄され、韓国は一時、世界の他のすべての国を合わせたよりも多くの投獄された良心的兵役拒否者を抱えていた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="ソウルにある韓国憲法裁判所の庁舎" loading="lazy" />
+<figcaption>ソウルにある韓国憲法裁判所の庁舎<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 憲法裁判所は当初、2004年（2002헌가1）および2011年に兵役法の代替服務規定の欠如の合憲性を支持した。しかし、2018年6月28日の画期的判決（2011헌바379）において、裁判所は方針を転換し、代替服務の選択肢の不在は良心の自由（양심의 자유、第19条）を過度に制限することにより憲法に違反すると判示した。裁判所は、代替的民間役務を提供することで国の防衛上の必要を十分に満たしつつ、真摯な宗教的・良心的信念に配慮できると認定した。
 
 この判決を受け、代替服務法（대체역의 편입 및 복무 등에 관한 법률）が2019年12月に制定され、2020年1月1日に施行された。代替服務は矯正施設での36か月の勤務を要し、通常の兵役の18～21か月と比較される。
@@ -70,6 +76,11 @@ lastUpdated: "2026-03-11"
 | Fulton v. City of Philadelphia | 2021 | 同性カップルの認定に対する里親養育機関の宗教的異議が保護される |
 | Kennedy v. Bremerton School District | 2022 | コーチの試合後の祈りは保護される；歴史的慣行アプローチがLemonに代替 |
 | 303 Creative v. Elenis | 2023 | ウェブデザイナーは言論の自由を理由に同性婚ウェブサイトの制作を拒否し得る |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>ワシントンD.C.の合衆国最高裁判所庁舎<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 宗教の自由回復法（RFRA）
 
@@ -112,6 +123,11 @@ StGB第166条（Beschimpfung von Bekenntnissen, Religionsgesellschaften und Welt
 **S.A.S. v. France (Application No. 43835/11, 大法廷, 2014)：** 大法廷は、フランスの公共空間における顔の全面的な覆いの禁止を支持し、同禁止が「共に生きること」（vivre ensemble）の条件を保護するという正当な目的を追求するとのフランス政府の主張を受け入れた。
 
 **Bayatyan v. Armenia (Application No. 23459/03, 大法廷, 2011)：** 大法廷は従前の判例を覆し、第9条は良心的兵役拒否者が兵役を拒否する権利を保護すると判示し、エホバの証人が兵役拒否により投獄されたことは条約に違反すると認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>欧州人権裁判所の法廷<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EUの枠組み
 

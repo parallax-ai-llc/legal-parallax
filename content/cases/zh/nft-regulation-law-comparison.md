@@ -4,7 +4,8 @@ name: "NFT监管：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "数字资产"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Meiji_avenue_from_Shibuya_Stream%2C_with_billboard_advertising_some_NFT_platform.jpg/1280px-Meiji_avenue_from_Shibuya_Stream%2C_with_billboard_advertising_some_NFT_platform.jpg"
+imageCredit: "Syced, <a href=\"https://commons.wikimedia.org/wiki/File:Meiji_avenue_from_Shibuya_Stream,_with_billboard_advertising_some_NFT_platform.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Non-fungible_token"
 lastUpdated: "2026-03-16"
@@ -64,6 +65,11 @@ lastUpdated: "2026-03-16"
 - **IRS税务处理：** IRS Notice 2023-27和Revenue Ruling 2023-14确定NFT被视为"数字资产"，在联邦税务上构成财产。税务处理取决于NFT是收藏品（依据IRC § 408(m)适用最高28%的资本利得税率）还是标准资本资产（适用0%、15%或20%的长期资本利得税率）。IRS提出了"穿透分析"：如果NFT代表对基础收藏品（艺术品、古董、宝石）的权利，则按收藏品征税。
 - **著作权——许可与所有权：** 购买NFT通常仅转让展示相关数字内容的许可，而非著作权所有权，除非智能合约或销售条款明确转让著作权。这一原则在Hermes International v. Rothschild (S.D.N.Y. 2023)案中得到强化，法院分析了NFT与商标权的交叉问题。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg/1280px-Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg" alt="美国证券交易委员会总部" loading="lazy" />
+<figcaption>位于华盛顿特区的美国证券交易委员会（SEC）总部。<span class="credit">David (Flickr user: dbking), <a href="https://commons.wikimedia.org/wiki/File:Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters,_Washington,_D.C.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 州级差异
 
 - **Utah Digital Innovation Act (2023)：** 为区块链和NFT创新创建了监管沙盒，在有限期间内豁免符合条件的项目免于州证券注册要求。
@@ -99,6 +105,11 @@ BaFin采用了"功能等价"方法，评估NFT在经济上是否像传统金融�
 3. **分割化NFT：** 因分割单位的可替代性而被视为MiCA/KWG下的加密资产。
 4. **实用型NFT：** 授予服务或内容访问权；可能受消费者保护法监管但一般不受金融监管。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Bafin_Frankfurt.jpg/1280px-Bafin_Frankfurt.jpg" alt="法兰克福的联邦金融监管局大楼" loading="lazy" />
+<figcaption>位于美因河畔法兰克福的德国联邦金融监管局（BaFin）大楼。<span class="credit">Asdrubal, <a href="https://commons.wikimedia.org/wiki/File:Bafin_Frankfurt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 重要案例
 
 - **BaFin NFT证券分类（2023年）：** BaFin认定，一个总部位于德国的NFT项目提供代币化的奢侈手表分割所有权构成证券发行（具体为VermAnlG下的代币化投资产品），要求发行人发布证券信息单（Wertpapier-Informationsblatt）。未遵守导致了停止令。
@@ -124,6 +135,11 @@ BaFin采用了"功能等价"方法，评估NFT在经济上是否像传统金融�
 - **MiFID II (Directive 2014/65/EU)：** 符合MiFID II第4条第1款第15项下"金融工具"定义——包括可转让证券、货币市场工具或衍生品——的NFT适用完整的MiFID II制度，要求投资公司授权、最佳执行、适当性评估和投资者保护。
 - **反洗钱条例（AMLR, (EU) 2024/1624）：** 新的欧盟反洗钱框架自2026年起适用，将反洗钱义务延伸至加密资产服务提供商，包括交易超过10,000欧元的NFT平台。
 - **Consumer Rights Directive (2011/83/EU)：** 消费者购买NFT可能构成该指令下的"数字内容"的"远程合同"，触发合同前信息要求、14天撤回权（除非消费者明确同意并确认失去撤回权后已开始履行），以及合格保证。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/European_Parliament_Hemicycle_-_Brussels_2024.jpg/1280px-European_Parliament_Hemicycle_-_Brussels_2024.jpg" alt="布鲁塞尔的欧洲议会" loading="lazy" />
+<figcaption>2023年通过《加密资产市场条例》（MiCA）的欧洲议会。<span class="credit">Profpcde, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Hemicycle_-_Brussels_2024.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### 主要原则和指导
 

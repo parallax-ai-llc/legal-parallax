@@ -4,7 +4,8 @@ name: "公共住房：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["社会福利", "住房法", "城市规划"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/D%C3%B6bling_%28Wien%29_-_Karl-Marx-Hof.JPG/1280px-D%C3%B6bling_%28Wien%29_-_Karl-Marx-Hof.JPG"
+imageCredit: "C.Stadler/Bwag, <a href=\"https://commons.wikimedia.org/wiki/File:D%C3%B6bling_(Wien)_-_Karl-Marx-Hof.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Public_housing"
 lastUpdated: "2026-03-11"
@@ -75,11 +76,21 @@ LH是世界上最大的公共住房开发商，管理约120万套公共租赁住
 
 **宪法法院2017Hun-Ba441号裁决（2019年）：**法院维持了优先分配给特定人口群体的公共住房分配标准的合宪性，裁定对弱势群体的优先分配服务于国家根据第34条和第35条第3款促进公共福利的宪法义务，不违反第11条规定的平等权。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="位于首尔斋洞的韩国宪法法院。" loading="lazy" />
+<figcaption>位于首尔斋洞的韩国宪法法院。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 法律框架
 
 **《1937年美国住房法》（42 U.S.C. Section 1437 et seq.）：**基础性联邦公共住房法规，建立了公共住房管理局开发和管理补贴租赁住房的框架。该法经过多次修订，最重要的修正包括1974年《住房和社区发展法》（创设第8条）和1998年《优质住房和工作责任法》（QHWRA）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Pruitt-igoeUSGS02.jpg/1280px-Pruitt-igoeUSGS02.jpg" alt="1970年代被拆除的圣路易斯普鲁伊特-艾格公共住房项目。" loading="lazy" />
+<figcaption>1970年代被拆除的圣路易斯普鲁伊特-艾格公共住房项目。<span class="credit">United States Geological Survey, <a href="https://commons.wikimedia.org/wiki/File:Pruitt-igoeUSGS02.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **住房选择券计划（第8条）：**最大的联邦租赁援助计划，提供约230万张券补贴租户在私有住房中的租金。租户将调整后收入的30%用于支付租金；公共住房管理局支付差额至支付标准为止。需求远超供应，大多数司法管辖区等候名单长达数年。
 
@@ -144,6 +155,11 @@ LH是世界上最大的公共住房开发商，管理约120万套公共租赁住
 
 柏林州议会于2020年2月颁布了《租金上限法》（Mietendeckelgesetz），对约150万套公寓实施为期五年的租金冻结和租金减免要求。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="2021年判定柏林租金上限(Mietendeckel)违宪的联邦宪法法院。" loading="lazy" />
+<figcaption>2021年判定柏林租金上限(Mietendeckel)违宪的联邦宪法法院。<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BVerfGE 157, 223（2021年）——柏林租金上限案：**联邦宪法法院于2021年4月15日废止柏林租金上限，裁定私人租赁的租金监管属于《基本法》第74条第1款第1项（民法）下的竞争性联邦立法事项，联邦立法机关已通过BGB租赁条款和租金刹车最终行使了其立法权限。该裁决基于权限理由（Kompetenzwidrigkeit）而非实质比例原则，留下了联邦层面租金上限是否合宪的开放性问题。
 
 ### 租户保护
@@ -160,6 +176,11 @@ LH是世界上最大的公共住房开发商，管理约120万套公共租赁住
 ### 欧洲人权法院第8条——尊重住所的权利
 
 欧洲人权法院的"住所"判例法提供了针对强制驱逐的重要保护：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Yordanova and Others v. Bulgaria（申请编号25446/06，2012年4月24日）：**法院认定保加利亚驱逐罗姆人非正式居住区居民违反了第8条。法院确立：
 - 任何面临失去住所风险的人都应能够让独立的法庭确定该措施的比例性

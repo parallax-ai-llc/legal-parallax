@@ -4,7 +4,8 @@ name: "종교적 신분법 체계: 글로벌 사우스 법적 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "종교법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Supreme_Court_of_India_-_200705_%28cropped%29.jpg/1280px-Supreme_Court_of_India_-_200705_%28cropped%29.jpg"
+imageCredit: "Legaleagle86 at English Wikipedia., <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_-_200705_(cropped).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Religious_law"
 lastUpdated: "2026-03-17"
@@ -81,6 +82,11 @@ lastUpdated: "2026-03-17"
 
 인도 역사상 가장 중대한 종교적 신분법 사건은 **Mohd. Ahmed Khan v. Shah Bano Begum (1985 AIR SC 945)**이다. 62세의 무슬림 여성 Shah Bano는 40년간의 혼인 후 남편에 의해 삼중 탈라크로 이혼당하고, 종교에 관계없이 아내, 자녀 및 부모에 대한 부양을 규정하는 형사소송법(CrPC) 제125조에 따른 부양을 청구하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Rajiv_Gandhi_at_7_Race_course_road_1988_%28cropped%29.jpg/1280px-Rajiv_Gandhi_at_7_Race_course_road_1988_%28cropped%29.jpg" alt="샤 바노 판결 후 1986년 무슬림여성법을 제정한 라지브 간디 총리." loading="lazy" />
+<figcaption>샤 바노 판결 후 1986년 무슬림여성법을 제정한 라지브 간디 총리.<span class="credit">Santosh Kumar Shukla, <a href="https://commons.wikimedia.org/wiki/File:Rajiv_Gandhi_at_7_Race_course_road_1988_(cropped).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 대법원은 Y.V. 찬드라추드 대법원장의 판결에서, CrPC 제125조는 종교에 관계없이 모든 여성에게 적용되며 Shah Bano는 부양을 받을 권리가 있다고 판시하였다. 법원은 더 나아가 제44조에 따른 통일민법전의 제정을 지지하였다: "우리 헌법 제44조가 사문화된 것은 유감스러운 일이다... 공통 민법전은 국가 통합의 대의에 기여할 것이다."
 
 이 판결은 이슬람 신분법에 대한 간섭으로 본 무슬림 공동체 지도자들의 대규모 반발을 초래하였다. 라지브 간디 정부는 정치적 압력에 대응하여 **1986년 무슬림 여성(이혼 시 권리 보호)법**을 제정하였으며, 이는 이혼한 무슬림 여성이 이다 기간 후 전 남편이 아닌 친척이나 와크프 위원회에서 부양을 구하도록 요구함으로써 사실상 Shah Bano를 번복하였다. **Danial Latifi v. Union of India (2001 (7) SCC 740)**에서, 대법원은 1986년 법을 이다 기간 중 합리적이고 공정한 부양이 여성의 미래 필요를 실질적으로 충족하는 방식으로 제공되어야 한다고 재해석하여, Shah Bano의 원칙을 부분적으로 복원하였다.
@@ -121,6 +127,11 @@ lastUpdated: "2026-03-17"
 ### 남아프리카: 종교 법원 없는 종교적 다원주의
 
 남아프리카 헌법(제15조)은 종교, 신앙 및 의견의 자유를 보호하며, 제15조 (3)(a)항은 "어떠한 전통 또는 종교적, 개인적 또는 가족법 체계에 따라 체결된 혼인"을 인정하는 법률을 허용한다. 1998년 관습혼인 인정법 120호는 헌법적 권리를 조건으로 일부다처혼을 포함한 아프리카 관습법에 따라 체결된 혼인에 법적 인정을 부여하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="요하네스버그 헌법 언덕의 남아프리카공화국 헌법재판소." loading="lazy" />
+<figcaption>요하네스버그 헌법 언덕의 남아프리카공화국 헌법재판소.<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 그러나 무슬림 혼인은 수십 년간의 옹호에도 불구하고 법률에 의해 인정되지 않고 있다. 남아프리카 법률개혁위원회의 프로젝트 59는 무슬림 혼인법안을 작성하였으며, 2003년에 처음 도입되어 무슬림 혼인(조건부 일부다처혼 포함)을 인정하고, 무슬림 혼인 재산 제도를 규정하며, 이슬람법 문제를 다루는 사법위원회를 설치하는 내용이었다. 이 법안은 무슬림 공동체, 여성주의 단체 및 보수적 종교 단체 간의 의견 불일치로 인해 반복적으로 교착되었다.
 
@@ -168,6 +179,11 @@ lastUpdated: "2026-03-17"
 - 와크프(기부) 관리
 - 자카트(자선 기부) 분쟁
 - 샤리아 경제 분쟁(2006년 개정에 의해 추가)
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Pengadilan_Tinggi_Agama_Ambon.jpg/1280px-Pengadilan_Tinggi_Agama_Ambon.jpg" alt="인도네시아 암본의 고등종교법원(Pengadilan Tinggi Agama)." loading="lazy" />
+<figcaption>인도네시아 암본의 고등종교법원(Pengadilan Tinggi Agama).<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Pengadilan_Tinggi_Agama_Ambon.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 종교법원은 3단계로 운영된다: 1심 종교법원(Pengadilan Agama), 고등종교법원(Pengadilan Tinggi Agama), 대법원 종교부(Kamar Agama Mahkamah Agung). 2024년 현재 368개 1심 종교법원과 30개 고등종교법원이 운영되고 있다.
 

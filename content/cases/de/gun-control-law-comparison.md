@@ -4,7 +4,8 @@ name: "Waffenkontrolle: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Verfassungsrecht", "Öffentliche Sicherheit", "Schusswaffenregulierung"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Glock_17_%28transparent_background%29.jpg/1280px-Glock_17_%28transparent_background%29.jpg"
+imageCredit: "U.S. Bureau of Alcohol, Tobacco, Firearms and Explosives, <a href=\"https://commons.wikimedia.org/wiki/File:Glock_17_(transparent_background).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gun_control"
 lastUpdated: "2026-03-11"
@@ -62,6 +63,11 @@ Der Zweite Verfassungszusatz lautet: "Eine wohlgeordnete Miliz, da sie für die 
 
 **District of Columbia v. Heller, 554 U.S. 570 (2008):** Der Supreme Court entschied 5-4, dass der Zweite Verfassungszusatz ein individuelles Recht zum Besitz von Schusswaffen ohne Verbindung zum Milizdienst schützt, und hob das Handfeuerwaffenverbot und die Auslöseschlossanforderung des District of Columbia auf.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Antonin_Scalia_Official_SCOTUS_Portrait_crop.jpg/1280px-Antonin_Scalia_Official_SCOTUS_Portrait_crop.jpg" alt="Richter Antonin Scalia, Verfasser der Mehrheitsmeinung in District of Columbia v. Heller (2008)." loading="lazy" />
+<figcaption>Richter Antonin Scalia, Verfasser der Mehrheitsmeinung in District of Columbia v. Heller (2008).<span class="credit">Steve Petteway, photographer, Supreme Court of the United States, <a href="https://commons.wikimedia.org/wiki/File:Antonin_Scalia_Official_SCOTUS_Portrait_crop.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **McDonald v. City of Chicago, 561 U.S. 742 (2010):** Das Gericht inkorporierte den Zweiten Verfassungszusatz gegen Bundesstaaten und Kommunalregierungen über den Vierzehnten Verfassungszusatz.
 
 **New York State Rifle & Pistol Association v. Bruen, 597 U.S. 1 (2022):** Das Gericht entschied 6-3, dass der Zweite und Vierzehnte Verfassungszusatz das individuelle Recht schützen, eine Handfeuerwaffe zur Selbstverteidigung außerhalb des Hauses zu tragen, und dass Schusswaffenregelungen "mit der historischen Tradition der Schusswaffenregulierung dieses Landes übereinstimmen" müssen. Die Entscheidung ersetzte den Means-End-Scrutiny-Rahmen durch einen Test aus Text, Geschichte und Tradition.
@@ -105,6 +111,11 @@ Das Waffengesetz (WaffG), zuletzt umfassend 2002 überarbeitet und 2009, 2017 un
 
 **Winnenden-Schießerei (11. März 2009):** Ein 17-Jähriger tötete 15 Menschen an der Albertville-Realschule in Winnenden, Baden-Württemberg, mit der legal besessenen Pistole seines Vaters, die unsachgemäß aufbewahrt worden war. Die Änderungen von 2009 führten unangekündigte Inspektionen der Schusswaffenaufbewahrung, ein nationales Waffenregister und Verbote bestimmter großkalibriger Schusswaffen für das Sportschießen ein.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bundestag_Plenarsaal_24.06.2023_1.jpg/1280px-Bundestag_Plenarsaal_24.06.2023_1.jpg" alt="Der Plenarsaal des Deutschen Bundestages, der das Waffengesetz nach den Amokläufen von Erfurt und Winnenden verschärfte." loading="lazy" />
+<figcaption>Der Plenarsaal des Deutschen Bundestages, der das Waffengesetz nach den Amokläufen von Erfurt und Winnenden verschärfte.<span class="credit">Chaddy, <a href="https://commons.wikimedia.org/wiki/File:Bundestag_Plenarsaal_24.06.2023_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Änderungen 2020:** Nach dem Anschlag auf die Synagoge in Halle (2019) und dem Anschlag in Hanau (2020) wurde das WaffG weiter geändert, um Hintergrundüberprüfungen zu stärken, einschließlich Anfragen an inländische Nachrichtendienste (Verfassungsschutz) vor der Lizenzerteilung.
 
 ## EMRK & EU
@@ -112,6 +123,11 @@ Das Waffengesetz (WaffG), zuletzt umfassend 2002 überarbeitet und 2009, 2017 un
 ### EU-Waffenrichtlinie
 
 Die Europäische Waffenrichtlinie (Richtlinie 91/477/EWG), ursprünglich 1991 erlassen und durch Richtlinie 2008/51/EG und Richtlinie (EU) 2017/853 wesentlich geändert, legt harmonisierte Mindeststandards für den Erwerb, den Besitz und die Übertragung von Schusswaffen innerhalb der EU fest. Die Richtlinie klassifiziert Schusswaffen in vier Kategorien:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Der Plenarsaal des Europäischen Parlaments, Mitgesetzgeber der EU-Feuerwaffenrichtlinie." loading="lazy" />
+<figcaption>Der Plenarsaal des Europäischen Parlaments, Mitgesetzgeber der EU-Feuerwaffenrichtlinie.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | Kategorie | Beschreibung | Regulierungsansatz |
 |-----------|--------------|---------------------|
@@ -126,11 +142,21 @@ Die Richtlinie 2017/853 wurde nach den Anschlägen in Paris im November 2015 erl
 
 Der Europäische Gerichtshof für Menschenrechte hat kein individuelles Recht auf Waffenbesitz nach der Konvention anerkannt. Das Gericht hat sich jedoch mit schusswaffenbezogenen Fragen durch die Linse des Artikels 2 (Recht auf Leben) und Artikels 8 (Privatleben) befasst:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Kotilainen und andere gegen Finnland (Beschwerde Nr. 62439/12, 2020):** Das Gericht prüfte das finnische Waffenlizenzregime nach den Schulschießereien in Jokela (2007) und Kauhajoki (2008) und entschied, dass Artikel 2 Staaten positive Verpflichtungen auferlegt, angemessene Waffenlizenzverfahren zu etablieren und durchzusetzen, um vorhersehbare Bedrohungen für das Leben zu verhindern.
 
 ### Vertrag über den Waffenhandel (ATT)
 
 Der Vertrag über den Waffenhandel (ATT), am 2. April 2013 von der UN-Generalversammlung angenommen und am 24. Dezember 2014 in Kraft getreten, legt internationale Standards für den grenzüberschreitenden Handel mit konventionellen Waffen fest. Der Vertrag verlangt, dass die Vertragsstaaten das Risiko bewerten, dass exportierte Waffen zur Begehung schwerer Verstöße gegen das humanitäre Völkerrecht verwendet werden könnten, und die Exportgenehmigung verweigern, wenn ein überwiegendes Risiko besteht. Stand 2026 sind 113 Staaten Vertragsparteien des ATT. Die Vereinigten Staaten haben den Vertrag unterzeichnet, aber nicht ratifiziert.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg/1280px-Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg" alt="Der Hauptsitz der Vereinten Nationen in New York; die UN-Generalversammlung nahm 2013 den Vertrag über den Waffenhandel an." loading="lazy" />
+<figcaption>Der Hauptsitz der Vereinten Nationen in New York; die UN-Generalversammlung nahm 2013 den Vertrag über den Waffenhandel an.<span class="credit">Jakub Hałun, <a href="https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations,_New_York_City,_20231001_1103_1006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

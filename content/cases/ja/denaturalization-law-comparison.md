@@ -4,7 +4,8 @@ name: "国籍剥奪：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["入管法", "憲法", "人権法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Meeting_Room_Faneuil_Hall_Naturalization_Ceremony_Oath.jpg/1280px-Meeting_Room_Faneuil_Hall_Naturalization_Ceremony_Oath.jpg"
+imageCredit: "EgorovaSvetlana, <a href=\"https://commons.wikimedia.org/wiki/File:Meeting_Room_Faneuil_Hall_Naturalization_Ceremony_Oath.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Denaturalization"
 lastUpdated: "2026-03-11"
@@ -61,6 +62,11 @@ lastUpdated: "2026-03-11"
 
 兵役を回避するために外国籍を取得した韓国男性は、兵役法（병역법）に基づく特別の不利益を受ける。同法第70条は、兵役義務期間中に韓国国籍を離脱した元韓国国民に対し、韓国への入国制限、公務員への就業制限、および財産所有の制限を含む制約を課している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Military_Manpower_Administration%2C_Huam-dong%2C_Yongsan-gu%2C_Seoul%2C_1993.jpg/1280px-Military_Manpower_Administration%2C_Huam-dong%2C_Yongsan-gu%2C_Seoul%2C_1993.jpg" alt="国籍規定と結びついた兵役義務を担う兵務庁（ソウル、1993年）" loading="lazy" />
+<figcaption>国籍規定と結びついた兵役義務を担う兵務庁（ソウル、1993年）<span class="credit">Daehannews, <a href="https://commons.wikimedia.org/wiki/File:Military_Manpower_Administration,_Huam-dong,_Yongsan-gu,_Seoul,_1993.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### 法的枠組み
@@ -91,11 +97,21 @@ lastUpdated: "2026-03-11"
 
 **Fedorenko v. United States, 449 U.S. 490 (1981)：** 戦時中の従軍を隠蔽した元ナチ強制収容所看守の国籍剥奪。連邦最高裁は、ビザ申請過程における重要な事実の故意の虚偽表示が国籍剥奪の根拠となると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="Afroyim v. Rusk（1967年）で議会は本人の同意なく市民権を剥奪できないとした合衆国最高裁判所" loading="lazy" />
+<figcaption>Afroyim v. Rusk（1967年）で議会は本人の同意なく市民権を剥奪できないとした合衆国最高裁判所<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 主要な国籍剥奪プログラム
 
 **Operation Janus（2016年～現在）：** DHSは、帰化の身元調査に使用されるデジタルデータベースから過去の退去命令に関する指紋記録が欠落していた約315,000件を特定した。2024年時点で、未解決の過去の身元や隠蔽された退去命令に基づき、1,000人以上の帰化市民が国籍剥奪の対象として特定されている。
 
 **ナチ戦争犯罪者の国籍剥奪：** DOJの特別捜査局（現在の人権・特別訴追部門）はナチ迫害者とされる約130件の国籍剥奪訴訟を追及し、1979年から2020年の間に100件以上の国籍剥奪を確保した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Trial_of_John_Demjanjuk_in_Jerusalem%2C_1986_Dan_Hadani_Archive.jpg/1280px-Trial_of_John_Demjanjuk_in_Jerusalem%2C_1986_Dan_Hadani_Archive.jpg" alt="1986年にエルサレムで裁判を受けるジョン・デミャニュク。米国はナチス収容所の看守だった彼の市民権を2度剥奪した" loading="lazy" />
+<figcaption>1986年にエルサレムで裁判を受けるジョン・デミャニュク。米国はナチス収容所の看守だった彼の市民権を2度剥奪した<span class="credit">Efi Sharir, <a href="https://commons.wikimedia.org/wiki/File:Trial_of_John_Demjanjuk_in_Jerusalem,_1986_Dan_Hadani_Archive.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 憲法上の限界
 
@@ -140,6 +156,11 @@ lastUpdated: "2026-03-11"
 
 **BVerfG, 2023年11月14日決定（2 BvL 7/19）：** 裁判所はStAG第28条（テロ関連の国籍喪失）の合憲性を検討し、同条が二重国籍者にのみ適用され、したがって無国籍をもたらさないことから、基本法第16条第1項と両立すると判断した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG" alt="カールスルーエのドイツ連邦憲法裁判所" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所<span class="credit">Guido Radig at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU
 
 ### ECHR判例法
@@ -152,6 +173,11 @@ lastUpdated: "2026-03-11"
 **Ramadan v. Malta (Application No. 76136/12, 2016年6月21日)：** 裁判所は、申請人を無国籍にする国籍取消について第8条違反を認定した。この判決は、無国籍の結果が国籍剥奪の比例性について厳格な審査を要求することを確立した。
 
 **Ghoumid and Others v. France (Application Nos. 52273/16, 52285/16, 52290/16, 52294/16, and 52302/16, 2020年6月25日)：** 裁判所は、テロ関連犯罪で有罪判決を受けた5名の国籍剥奪について第8条違反を認定しなかった。国家安全保障問題における広い評価の余地、犯罪の重大性、および申請人が出身国の国籍を保持していた事実を強調した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所「人権宮」" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所「人権宮」<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### CJEU比例性枠組み
 

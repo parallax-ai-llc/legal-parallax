@@ -4,7 +4,8 @@ name: "秩序違反行為：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "公共秩序", "憲法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/24/Police_and_protesters_-_geograph.org.uk_-_6294984.jpg"
+imageCredit: "David Lally, <a href=\"https://commons.wikimedia.org/wiki/File:Police_and_protesters_-_geograph.org.uk_-_6294984.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Disorderly_conduct"
 lastUpdated: "2026-03-11"
@@ -73,6 +74,11 @@ lastUpdated: "2026-03-11"
 
 **憲法裁判所2014헌가3判決（2018年）：** 裁判所は国会議事堂から100メートル以内の集会の全面的禁止を集会の権利に対する違憲的制限として無効とした。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Korea_Candlelight_Protest_05.jpg/1280px-Korea_Candlelight_Protest_05.jpg" alt="集会及び示威に関する法律の下で開かれた2016年のソウル都心のろうそく集会" loading="lazy" />
+<figcaption>集会及び示威に関する法律の下で開かれた2016年のソウル都心のろうそく集会<span class="credit">Jirangmoon, <a href="https://commons.wikimedia.org/wiki/File:Korea_Candlelight_Protest_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### 法的枠組み
@@ -94,6 +100,11 @@ lastUpdated: "2026-03-11"
 **Chaplinsky v. New Hampshire, 315 U.S. 568 (1942)：** 裁判所は「喧嘩言葉」――「その発言自体により損害を与え、または即座に平穏の破壊を扇動する傾向のある」言葉――は修正第1条により保護されないと確立した。しかし、後続の判例はこの例外を劇的に狭めてきた。
 
 **Cohen v. California, 403 U.S. 15 (1971)：** 裁判所は裁判所内で「Fuck the Draft」と書かれたジャケットを着用したことによる秩序違反行為の有罪判決を覆し、差し迫った違法行為を扇動する意図を示さない限り、不快な言葉の表示を政府は処罰できないと判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Coates（1971年）とPapachristou（1972年）で曖昧な徘徊・迷惑行為条例を無効とした合衆国最高裁判所" loading="lazy" />
+<figcaption>Coates（1971年）とPapachristou（1972年）で曖昧な徘徊・迷惑行為条例を無効とした合衆国最高裁判所<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 人種格差
 
@@ -145,6 +156,11 @@ Vera司法研究所は2018年に、黒人のアメリカ人が人口に占める
 - 当局はデモ参加者との協力に基づくアプローチ（kooperativer Ansatz）を追求しなければならない
 - 抗議関連の行為に対する刑事制裁は最後の手段でなければならない
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Brokdorfdemo.jpg" alt="集会の自由に関するドイツ連邦憲法裁判所の画期的なブロックドルフ決定（1985年）につながった1981年のブロックドルフ原発反対デモ" loading="lazy" />
+<figcaption>集会の自由に関するドイツ連邦憲法裁判所の画期的なブロックドルフ決定（1985年）につながった1981年のブロックドルフ原発反対デモ<span class="credit">Leonce49 - Hans Weingartz, <a href="https://commons.wikimedia.org/wiki/File:Brokdorfdemo.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR・EU
 
 ### 欧州人権裁判所
@@ -162,6 +178,11 @@ ECHRは政治的抗議および表現の自由の文脈において秩序違反�
 **Kudrevičius and Others v. Lithuania (Application No. 37553/05, Grand Chamber Judgment of October 15, 2015)：** 大法廷は公道を封鎖した農民の抗議行動を扱い、妨害が意図的であったとしても科された刑事制裁が不均衡であると認定した。裁判所は「デモ参加者が暴力行為に及ばない場合であっても、国内当局が平和的集会に対して一定の程度の寛容を示すことは可能である」と確立した。
 
 **Navalnyy and Yashin v. Russia (Application No. 76204/11, Judgment of December 4, 2014)：** 裁判所は政治的抗議行動への参加により秩序違反行為で有罪となった野党活動家について第10条および第11条違反を認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所「人権宮」" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所「人権宮」<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU枠組み
 

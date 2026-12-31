@@ -4,7 +4,8 @@ name: "数据隐私违规：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["隐私法", "数据保护", "数字权利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg"
+imageCredit: "FrDr, <a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Information_privacy"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ PIPA下的处罚框架包括：
 
 **KakaoPay和Apple案（2025年）：** 2025年1月，PIPC对KakaoPay处以59亿韩元、对Apple Distribution International Limited处以24亿韩元的行政处罚，原因是未通知用户其个人信息通过与支付宝的服务关系进行跨境处理。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Government_Complex_Seoul_Main_Building.jpg/1280px-Government_Complex_Seoul_Main_Building.jpg" alt="个人信息保护委员会所在的政府首尔办公楼" loading="lazy" />
+<figcaption>个人信息保护委员会所在的政府首尔办公楼<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Government_Complex_Seoul_Main_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 法律框架
@@ -119,6 +125,11 @@ FTC是主要的联邦执法机构，依据第5条对不公平或欺骗性做法�
 **CPPA诉Tractor Supply Company案（2025年）：** CPPA迄今最大的执法行动，以135万美元和解，违规行为包括无效的"不要出售我的个人信息"机制——选择退出链接将消费者引导至一个实际上并未停止通过第三方追踪技术销售或共享个人信息的网络表单。
 
 **CPPA诉Honda案（2025年）：** CPPA委员会对Honda作出决定，原因是要求加州居民进行身份验证并提供过多个人信息才能行使其隐私权，确立了隐私权必须在无不合理负担的情况下可行使。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="2019年对Facebook处以创纪录的50亿美元罚款的美国联邦贸易委员会" loading="lazy" />
+<figcaption>2019年对Facebook处以创纪录的50亿美元罚款的美国联邦贸易委员会<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 德国
 
@@ -221,6 +232,11 @@ GDPR于2018年5月25日生效，统一了所有欧盟/欧洲经济区成员国�
 **Big Brother Watch and Others v. United Kingdom案（2021年）：** 大审判庭裁定英国根据《调查权力规制法》2000年第8(4)条的批量截获制度因在选择阶段监督不足和保护机密新闻材料的保障不足而违反了第8条。该判决确立了评估批量监控计划比例性的详细标准。
 
 **Craco v. Italy案（2024年）：** 欧洲人权法院一致认定在线发布披露申请人敏感医疗数据的司法判决违反了第8条，命令意大利在三个月内从公共数据库中删除该判决或用删节版替换。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院人权大厦" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院人权大厦<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧盟法院里程碑案例
 

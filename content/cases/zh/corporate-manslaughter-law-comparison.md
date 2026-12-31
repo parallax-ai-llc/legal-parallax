@@ -4,7 +4,8 @@ name: "企业过失杀人：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "公司法", "工作场所安全"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Hwaseong_Battery_Factory_Fire_building_%2801%29.jpg/1280px-Hwaseong_Battery_Factory_Fire_building_%2801%29.jpg"
+imageCredit: "GTV경기도청방송국, <a href=\"https://commons.wikimedia.org/wiki/File:Hwaseong_Battery_Factory_Fire_building_(01).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporate_manslaughter"
 lastUpdated: "2026-03-11"
@@ -176,6 +177,11 @@ OSHA对故意违规导致死亡的刑事处罚——最高六个月监禁，归�
 
 **Eschede列车事故（1998年）：** 1998年6月3日，一列ICE高速列车在Eschede附近脱轨，造成101人死亡，是德国最严重的铁路灾难。事故原因是车轮轮箍断裂。德国铁路公司的三名工程师被指控过失致死（StGB第222条）和过失伤害，但在2003年因法院认定个人过失证据不足而被宣判无罪。作为企业的德国铁路公司无法被刑事起诉。该案凸显了德国仅依赖个人责任方式处理工业灾难的局限性。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Gedenkst%C3%A4tte_Eschede_B%C3%A4ume_ICE.jpg" alt="埃舍德ICE列车事故纪念地" loading="lazy" />
+<figcaption>埃舍德纪念地纪念1998年造成101人死亡的ICE脱轨事故；由于德国铁路公司（Deutsche Bahn）作为法人不能被起诉，仅有工程师个人受审，并于2003年被判无罪。<span class="credit">Axel Hindemith, <a href="https://commons.wikimedia.org/wiki/File:Gedenkst%C3%A4tte_Eschede_B%C3%A4ume_ICE.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **蒂森克虏伯钢铁厂火灾（2010年）：** 一家德国总部的意大利子公司——蒂森克虏伯位于意大利都灵的钢铁厂发生爆炸和火灾，造成七名工人死亡。虽然根据意大利法律（承认企业刑事责任）进行了起诉，但该案在德国国内引发了关于其仅以行政罚款应对企业致死不当行为之方法是否充分的新一轮辩论。
 
 **Loveparade踩踏事件（2010年）：** 21人在杜伊斯堡Loveparade音乐节的踩踏事件中死亡。对活动组织者和市政官员根据StGB第222条提起的过失致死刑事诉讼被启动，但最终于2020年因追诉时效届满和个人过错证据不足而终止——这再次凸显了仅通过个人刑事责任追诉组织性失误的结构性挑战。
@@ -197,6 +203,11 @@ OSHA对故意违规导致死亡的刑事处罚——最高六个月监禁，归�
 ### 欧洲人权法院标志性案件
 
 **Oneryildiz v. Turkey（大审判庭，2004年）：** 这一具有里程碑意义的案件源于伊斯坦布尔一座市政垃圾场的甲烷爆炸，造成居住在邻近非法定居点的39人死亡。大审判庭裁定土耳其在实质和程序两个方面均违反了第2条。在实质方面，当局已知甲烷爆炸的风险（1993年的专家报告已警告了这一危险），但未采取切实措施保护居民。在程序方面，对责任官员的刑事诉讼导致了不充分的处罚（最低罚款，随后被赦免）。法院确立了在涉及危险工业活动时，第2条要求各国建立有效保护生命权的法律、行政措施和执行机制框架。这是工业危害背景下第2条诉请首次获得支持。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡大审判庭在Oneryildiz v. Turkey案（2004年）中认定，土耳其明知垃圾场存在甲烷爆炸风险却未采取措施，违反了第2条。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Budayeva and Others v. Russia (2008)：** 法院在泥石流造成Tyrnauz镇八人死亡后认定违反了第2条。俄罗斯当局已知悉该风险，但未能维护防护基础设施或实施疏散计划。该案将Oneryildiz原则扩展至因国家不作为而加剧的自然灾害。
 
@@ -228,6 +239,11 @@ OSHA对故意违规导致死亡的刑事处罚——最高六个月监禁，归�
 ### 欧盟2021-2027年职业安全与健康战略框架
 
 欧盟委员会2021-2027年职业安全与健康战略框架强调"零愿景"方法应对与工作相关的死亡，呼吁加强现有指令的执法、更新职业暴露限值，并增强对未来健康危机的应对能力。虽然该框架未引入新的刑事责任机制，但它表明欧盟持续将工作场所安全作为政策优先事项。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="布鲁塞尔欧盟委员会总部贝尔莱蒙大楼" loading="lazy" />
+<figcaption>欧盟委员会《2021-2027年工作健康与安全战略框架》对与工作相关的死亡采取“零愿景”方针。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

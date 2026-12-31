@@ -4,7 +4,8 @@ name: "未成年者の堕落：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "少年保護", "児童福祉"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG"
+imageCredit: "Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corruption_of_minors"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ lastUpdated: "2026-03-11"
 ### 児童・青少年の性保護に関する法律（아동·청소년의 성보호에 관한 법률、APCYSO）
 
 この法律は、いくつかの著名な事件を受けて大幅に強化された：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg" alt="ソウル・汝矣島の国会議事堂" loading="lazy" />
+<figcaption>ソウルの国会は、社会的反響の大きい事件を受けて児童・青少年の性保護に関する法律を繰り返し強化してきた。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **趙斗淳事件（2008年）：** 趙斗淳による8歳少女への性的暴行事件で、飲酒状態を主張したことにより刑期がわずか12年に減刑されたことが国民の怒りを引き起こし、性犯罪者に対する電子足首監視装置の導入、性犯罪者登録要件の拡大、未成年者に対する性犯罪における飲酒による責任軽減の廃止を含む重大な立法改革につながった。
 
@@ -137,17 +143,32 @@ Jugendschutzgesetzは、未成年者の酒類、煙草、映画、ビデオゲ�
 
 児童に対する性暴力撲滅に関する法律（Gesetz zur Bekämpfung sexualisierter Gewalt gegen Kinder、2021年）は、児童性的虐待をVergehen（軽罪）からVerbrechen（重大犯罪）に再分類し、最低刑を大幅に引き上げた。StGB第176条は現在、児童の性的虐待に対して最低1年の懲役を科しており、StGB第176b条（サイバーグルーミング）は3か月から5年の刑罰で導入された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="連邦議会が置かれるベルリンの帝国議会議事堂" loading="lazy" />
+<figcaption>連邦議会は2021年の児童に対する性暴力対策法により、刑法典第176条の児童性的虐待を重罪（Verbrechen）に格上げした。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR・EU
 
 ### 欧州人権裁判所
 
 **A v. United Kingdom（申立番号25599/94、1998年）：** 裁判所は、英国法が親による児童の「合理的な体罰」を許容していた事案において第3条違反を認定し、国が第3条の基準を超える処遇または刑罰に対する適切な保護を提供していなかったと判断した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの裁判所はA v. United Kingdom（1998年）で、「合理的な懲戒」の抗弁は第3条の下で子どもを十分に保護していないと判断した。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **C.N. v. United Kingdom（申立番号4239/08、2012年）：** 裁判所は、英国法が未成年者の家事隷従に対する適切な刑法規定を設けていなかった事案において第4条（隷属および強制労働の禁止）違反を認定した。
 
 ### EU指令2011/93/EU
 
 児童の性的虐待および性的搾取との闘いに関する指令は、EU全体の最低基準を定めている：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="ストラスブールの欧州議会本会議場" loading="lazy" />
+<figcaption>欧州議会と理事会は、児童の性的虐待・性的搾取に対するEUの最低基準を定めた指令2011/93/EUを採択した。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 - **第3条：** 最低刑の上限が5〜10年の性的虐待犯罪。
 - **第4条：** 最低刑の上限が5〜10年の性的搾取犯罪。

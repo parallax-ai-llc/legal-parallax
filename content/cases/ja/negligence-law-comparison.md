@@ -4,7 +4,8 @@ name: "過失：法域横断的法的分析"
 date: "2026-03-24"
 nationality: "比較法"
 occupation: ["不法行為法", "民事責任", "人身傷害"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Donoghue_v_Stevenson_Snail_In_The_Bottle_Paisley_-_geograph.org.uk_-_3796571.jpg"
+imageCredit: "david cameron photographer, <a href=\"https://commons.wikimedia.org/wiki/File:Donoghue_v_Stevenson_Snail_In_The_Bottle_Paisley_-_geograph.org.uk_-_3796571.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Negligence"
 lastUpdated: "2026-03-24"
@@ -36,6 +37,11 @@ lastUpdated: "2026-03-24"
 ### 注意の基準
 
 韓国の注意の基準は、民法第681条に由来する「善良な管理者の注意義務」（선량한 관리자의 주의의무）という客観的基準により測定される。裁判所は、被告が同じ職業または地位にある合理的かつ思慮深い者が同じ状況下で行使したであろうレベルの注意を行使したかどうかを評価する。大法院は、この基準が活動の性質、損害の予見可能性、および行為の社会的有用性を考慮して文脈的に評価されなければならないと一貫して判示している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草洞の韓国大法院庁舎" loading="lazy" />
+<figcaption>ソウル瑞草洞にある韓国大法院（最高裁判所）の庁舎。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 因果関係と証明
 
@@ -69,6 +75,11 @@ lastUpdated: "2026-03-24"
 
 米国の裁判所は二段階の因果関係分析を適用する。事実上の原因（cause-in-fact）は通常「but-for」テストにより判定される。すなわち、被告の過失がなければ損害は発生したか、ということである。複数の十分原因が関わる場合、多くの法域がAnderson v. Minneapolis, St. Paul & Sault Ste. Marie Railway Co., 146 Minn. 430（1920年）に由来する「実質的要因」テストを適用する。近因（法的因果関係）は、Restatement (Third)に示されるように、被告の過失により創出されたリスクの範囲内にある損害に責任を限定する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/LIRR_train_at_East_New_York_station%2C_December_2017.JPG/1280px-LIRR_train_at_East_New_York_station%2C_December_2017.JPG" alt="イーストニューヨーク駅のロングアイランド鉄道の列車" loading="lazy" />
+<figcaption>Palsgraf v. Long Island Railroad Co.（1928年）の発端となった1924年のホーム事故が起きた、ロングアイランド鉄道のイーストニューヨーク駅。<span class="credit">Pi.1415926535, <a href="https://commons.wikimedia.org/wiki/File:LIRR_train_at_East_New_York_station,_December_2017.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 比較過失と寄与過失
 
 米国の法域は原告の過失に関して4つのアプローチのいずれかに従う。
@@ -97,6 +108,11 @@ Res ipsa loquitur（「事物は自ら語る」）の法理は、Byrne v. Boadle
 **BGB第823条第1項――不法行為上の責任：** 「故意又は過失により、他人の生命、身体、健康、自由、所有権又はその他の権利を違法に侵害した者は、これにより生じた損害を賠償する義務を負う」（Wer vorsätzlich oder fahrlässig das Leben, den Körper, die Gesundheit, die Freiheit, das Eigentum oder ein sonstiges Recht eines anderen widerrechtlich verletzt, ist dem anderen zum Ersatz des daraus entstehenden Schadens verpflichtet）。
 
 **BGB第276条――Fahrlässigkeit（過失）：** 過失は通常の取引において必要とされる注意（die im Verkehr erforderliche Sorgfalt）を行使しないことと定義される。これは被告の立場にある合理人を基準とする客観的基準であるが、専門的能力において行為する者には専門的基準が適用される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg/1280px-Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg" alt="カールスルーエのドイツ連邦通常裁判所" loading="lazy" />
+<figcaption>民事・刑事の最上級審であるカールスルーエの連邦通常裁判所（Bundesgerichtshof）。<span class="credit">Kucharek, <a href="https://commons.wikimedia.org/wiki/File:Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 第823条第1項に基づく保護された権利
 
@@ -129,6 +145,11 @@ ECHRは積極的義務法理を通じて国家の過失に対処する重要な�
 **Öneryıldız v. Turkey（Application No. 48939/99、大法廷2004年11月30日判決）：** 裁判所は、39人が死亡した市営廃棄物収集場のメタンガス爆発から生じた第2条違反を認定した。トルコは既知のリスクについて規制を執行せず住民に警告しなかった過失について責任を問われ、規制執行における国家の過失が第2条の責任を生じさせ得ることが確立された。
 
 **Z and Others v. United Kingdom（Application No. 29392/95、2001年5月10日判決）：** 裁判所は、地方自治体の社会福祉サービスが状況を認識していたにもかかわらず子どもたちを長期にわたる虐待およびネグレクトから過失により保護しなかった場合に第3条違反を認定し、過失による不作為が非人道的又は品位を傷つける取扱いを構成し得ることを確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所人権ビル" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれているストラスブールの人権ビル。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU製造物責任枠組み
 

@@ -4,7 +4,8 @@ name: "Religious Personal Law Systems: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Religious Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Supreme_Court_of_India_-_200705_%28cropped%29.jpg/1280px-Supreme_Court_of_India_-_200705_%28cropped%29.jpg"
+imageCredit: "Legaleagle86 at English Wikipedia., <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_-_200705_(cropped).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Religious_law"
 lastUpdated: "2026-03-17"
@@ -81,6 +82,11 @@ India operates the world's most elaborate system of religion-based personal law,
 
 The most consequential religious personal law case in Indian history is **Mohd. Ahmed Khan v. Shah Bano Begum (1985 AIR SC 945)**. Shah Bano, a 62-year-old Muslim woman, was divorced by her husband through triple talaq after 40 years of marriage and sought maintenance under Section 125 of the Code of Criminal Procedure (CrPC), which provides maintenance for wives, children, and parents regardless of religion.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Rajiv_Gandhi_at_7_Race_course_road_1988_%28cropped%29.jpg/1280px-Rajiv_Gandhi_at_7_Race_course_road_1988_%28cropped%29.jpg" alt="Prime Minister Rajiv Gandhi, whose government enacted the Muslim Women Act 1986 after Shah Bano." loading="lazy" />
+<figcaption>Prime Minister Rajiv Gandhi, whose government enacted the Muslim Women Act 1986 after Shah Bano.<span class="credit">Santosh Kumar Shukla, <a href="https://commons.wikimedia.org/wiki/File:Rajiv_Gandhi_at_7_Race_course_road_1988_(cropped).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 The Supreme Court, in a judgment by Chief Justice Y.V. Chandrachud, held that Section 125 CrPC applies to all women regardless of religion and that Shah Bano was entitled to maintenance. The Court went further, endorsing the enactment of a Uniform Civil Code under Article 44: "It is a matter of regret that Article 44 of our Constitution has remained a dead letter... A common civil code will help the cause of national integration."
 
 The ruling provoked massive opposition from Muslim community leaders who viewed it as interference in Islamic personal law. The Rajiv Gandhi government, responding to political pressure, enacted the **Muslim Women (Protection of Rights on Divorce) Act, 1986**, which effectively reversed Shah Bano by requiring divorced Muslim women to seek maintenance from relatives or the Wakf Board rather than from the former husband after the iddat period. In **Danial Latifi v. Union of India (2001 (7) SCC 740)**, the Supreme Court reinterpreted the 1986 Act to require that reasonable and fair maintenance be provided during the iddat period in a manner that essentially covers the woman's future needs, partially restoring Shah Bano's principle.
@@ -121,6 +127,11 @@ The Grand Khadi of each state's Sharia Court of Appeal must be learned in Islami
 ### South Africa: Religious Pluralism without Religious Courts
 
 South Africa's Constitution (Section 15) protects freedom of religion, belief, and opinion, while Section 15(3)(a) permits legislation recognizing "marriages concluded under any tradition, or a system of religious, personal or family law." The Recognition of Customary Marriages Act 120 of 1998 gave legal recognition to marriages concluded under African customary law, including polygynous marriages, subject to constitutional rights.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="The Constitutional Court of South Africa on Constitution Hill, Johannesburg." loading="lazy" />
+<figcaption>The Constitutional Court of South Africa on Constitution Hill, Johannesburg.<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 However, Muslim marriages remain unrecognized by statute, despite decades of advocacy. The South African Law Reform Commission's Project 59 produced the Muslim Marriages Bill, first introduced in 2003, which would recognize Muslim marriages (including polygynous marriages subject to conditions), provide for Muslim matrimonial property regimes, and establish a Judicial Commission to address Islamic law matters. The Bill has stalled repeatedly due to disagreements among Muslim communities, feminist organizations, and conservative religious groups.
 
@@ -168,6 +179,11 @@ Indonesia operates a parallel Religious Courts (Pengadilan Agama) system for Mus
 - Waqf (endowment) administration
 - Zakat (charitable donation) disputes
 - Sharia economic disputes (added by the 2006 amendment)
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Pengadilan_Tinggi_Agama_Ambon.jpg/1280px-Pengadilan_Tinggi_Agama_Ambon.jpg" alt="The Religious High Court (Pengadilan Tinggi Agama) in Ambon, Indonesia." loading="lazy" />
+<figcaption>The Religious High Court (Pengadilan Tinggi Agama) in Ambon, Indonesia.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Pengadilan_Tinggi_Agama_Ambon.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 The Religious Courts operate at three levels: Religious Courts of First Instance (Pengadilan Agama), Religious High Courts (Pengadilan Tinggi Agama), and the Religious Chamber of the Supreme Court (Kamar Agama Mahkamah Agung). As of 2024, there were 368 Religious Courts of First Instance and 30 Religious High Courts.
 

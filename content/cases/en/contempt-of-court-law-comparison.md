@@ -4,7 +4,8 @@ name: "Contempt of Court: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Court Procedure", "Judicial Authority"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg/1280px-Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg"
+imageCredit: "Joe Gratz, <a href=\"https://commons.wikimedia.org/wiki/File:Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Contempt_of_court"
 lastUpdated: "2026-03-11"
@@ -57,6 +58,11 @@ South Korea addresses contempt of court through two principal legal instruments 
 
 **Supreme Court Decision 2007JeongMo3:** The Supreme Court clarified the scope of the presiding judge's courtroom police power under Article 61, establishing that this power is an inherent attribute of judicial authority essential to the fair and orderly conduct of proceedings, but must be exercised within statutory limits.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea building in Seoul" loading="lazy" />
+<figcaption>In Decision 2007JeongMo3 the Supreme Court of Korea treated the presiding judge's courtroom police power as an inherent attribute of judicial authority that must be exercised with restraint.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Constitutional Court Decision on Article 61 (2014):** The Constitutional Court reviewed the constitutionality of the summary detention power, holding that while detention without formal criminal proceedings raises concerns under the presumption of innocence, the provision is constitutionally justified by the compelling need to maintain courtroom order, provided adequate procedural safeguards -- including the right to immediate appeal -- are preserved.
 
 ## United States
@@ -89,6 +95,11 @@ Civil contempt fines may be compensatory (paid to the aggrieved party to compens
 
 **International Union, United Mine Workers v. Bagwell, 512 U.S. 821 (1994):** A Virginia court imposed over $64 million in ostensibly coercive fines against the United Mine Workers union for violating an injunction during a strike. The Supreme Court held that these non-compensatory fines were criminal in character, requiring criminal procedural protections including a jury trial. The case established that the imposition of large, non-compensatory contempt fines for violation of complex injunctions will generally require criminal proceedings.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="United States Supreme Court building at dusk" loading="lazy" />
+<figcaption>In United Mine Workers v. Bagwell (1994) the U.S. Supreme Court held that $64 million in nominally coercive fines were criminal in nature and required a jury trial.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Bloom v. Illinois, 391 U.S. 194 (1968):** The Supreme Court held that criminal contempt is a crime in every fundamental respect, and that serious contempt charges (those carrying potential imprisonment exceeding six months) are entitled to a jury trial under the Sixth Amendment.
 
 **Cooke v. United States, 267 U.S. 517 (1925):** The Court held that summary adjudication is inappropriate for indirect contempts -- those occurring outside the court's immediate presence. An attorney and his client had been jailed for presenting a letter impugning the judge's impartiality. The Court remanded, establishing that indirect contempts require notice, a hearing, and full criminal procedural protections.
@@ -102,6 +113,11 @@ Civil contempt fines may be compensatory (paid to the aggrieved party to compens
 ### Legal Framework
 
 Germany does not recognize a unified doctrine of "contempt of court" (Missachtung des Gerichts) comparable to the Anglo-American tradition. Instead, German law addresses courtroom misconduct and non-compliance with court orders through several distinct statutory mechanisms, each with its own procedural rules and penalty structure.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Berlin_Landgericht_courtroom.jpg/1280px-Berlin_Landgericht_courtroom.jpg" alt="Historic courtroom of the Landgericht Berlin" loading="lazy" />
+<figcaption>Instead of a general contempt power, German presiding judges maintain order through statutory measures such as the Ordnungsgeld and Ordnungshaft under GVG Section 178.<span class="credit">PetrusSilesius, <a href="https://commons.wikimedia.org/wiki/File:Berlin_Landgericht_courtroom.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **GVG Section 178 (Courtroom Misconduct -- Ungebuehr):** Section 178 of the Courts Constitution Act (Gerichtsverfassungsgesetz) provides the primary mechanism for maintaining courtroom order. Against parties, defendants, witnesses, experts, or uninvolved persons who commit "improper conduct" (Ungebuehr) during a court session, the court may impose an order fine (Ordnungsgeld) of up to EUR 1,000 or order detention (Ordnungshaft) of up to one week, with immediate enforcement. When an order fine is imposed, the court must simultaneously determine to what extent detention may substitute if the fine cannot be collected. The decision is made by the presiding judge alone for uninvolved persons, and by the full court for parties and other participants. Before imposing sanctions, the affected person must be heard and given an opportunity to explain and apologize.
 
@@ -154,6 +170,11 @@ The European Convention on Human Rights does not itself create contempt of court
 ### Landmark Cases
 
 **Sunday Times v. United Kingdom (No. 1), App. No. 6538/74 (1979):** The Sunday Times published articles on settlement negotiations in the thalidomide disaster and was enjoined under English contempt of court law for "prejudging" pending litigation. The European Court of Human Rights held that while the injunction was "prescribed by law" and pursued the legitimate aim of maintaining judicial authority, it was not "necessary in a democratic society" because the public had a vital interest in receiving information about a matter of undisputed public concern. The ruling established that contempt laws restricting press reporting must be strictly justified and narrowly tailored.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>In Sunday Times v. United Kingdom (1979) the Strasbourg court found that an injunction under English contempt law against reporting on the thalidomide litigation violated Article 10.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Kyprianou v. Cyprus, App. No. 73797/01 (Grand Chamber, 2005):** A Cypriot lawyer was sentenced to five days' imprisonment for contempt after making statements during cross-examination that the court considered disrespectful. The Grand Chamber found violations of both Article 10 (freedom of expression) and Article 6 (fair trial). The Court held that the same judges who felt personally offended by the lawyer's remarks could not impartially adjudicate the contempt charge, and that imprisonment was a disproportionate sanction that would have a "chilling effect, not only on the particular lawyer concerned but on the profession of lawyers as a whole."
 

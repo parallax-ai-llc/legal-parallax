@@ -4,7 +4,8 @@ name: "电动汽车法规：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "环境法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg/1280px-Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg"
+imageCredit: "Alexander Migl, <a href=\"https://commons.wikimedia.org/wiki/File:Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Electric_vehicle"
 lastUpdated: "2026-03-16"
@@ -90,6 +91,11 @@ lastUpdated: "2026-03-16"
 
 德国的电动汽车补贴格局经历了剧烈变化：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Car2Go_Charging_Station_Stuttgart_2013_01.jpg/1280px-Car2Go_Charging_Station_Stuttgart_2013_01.jpg" alt="斯图加特公共充电站的电动共享汽车。" loading="lazy" />
+<figcaption>斯图加特公共充电站的电动共享汽车。<span class="credit">Julian Herzog (Website), <a href="https://commons.wikimedia.org/wiki/File:Car2Go_Charging_Station_Stuttgart_2013_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 - **环境奖金（Umweltbonus，2016-2023年）：** 德国为纯电动汽车提供最高6,750欧元的购车补贴（联邦4,500欧元+制造商贡献2,250欧元）。该计划于2023年12月17日突然终止，此前联邦宪法法院的裁定（BVerfG, 2 BvF 1/22, 2023年11月15日）推翻了政府对600亿欧元疫情恢复资金的重新分配，引发了财政危机，不得不削减补贴。
 - **公司用车税收优惠（§ 6(1) No. 4 EStG）：** 指导价不超过70,000欧元的电动汽车享有0.25%的降低公司用车税率（内燃机汽车为1%），使公司用车电动化成为德国的重要政策杠杆，因为超过60%的新车登记为车队车辆。
 - **KfW充电基础设施计划：** 国有的KfW开发银行管理了多轮充电基础设施补助，包括2022-2023年为私人住宅安装每个充电点提供最高9,600欧元的计划。
@@ -110,6 +116,11 @@ lastUpdated: "2026-03-16"
 ### 欧盟监管框架
 
 欧盟的电动汽车监管架构由多个相互关联的文件组成：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="位于布鲁塞尔的欧盟委员会总部贝尔莱蒙大厦。" loading="lazy" />
+<figcaption>位于布鲁塞尔的欧盟委员会总部贝尔莱蒙大厦。<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 - **Regulation (EU) 2023/851（二氧化碳排放标准）：** 修订Regulation (EU) 2019/631，确立车队平均排放目标：新车到2025年93.6克二氧化碳/公里（较2021年基线削减15%）；到2030年49.5克二氧化碳/公里（削减55%）；到2035年0克二氧化碳/公里（削减100%）。第14a条要求在2026年进行审查，评估碳中和燃料（电子燃料）的贡献，可能发布允许仅使用此类燃料的车辆在2035年后注册的实施法案。
 - **Regulation (EU) 2023/1542（欧盟电池法规）：** 取代Directive 2006/66/EC，为电池建立全面的生命周期要求，包括：强制性碳足迹申报（自2025年2月起）；最低回收含量门槛（到2031年钴16%、锂6%、镍6%，到2036年增至钴26%、锂12%、镍15%）；电池供应链尽职调查义务；所有电动汽车电池的数字电池护照（自2027年2月起）；以及回收和循环利用目标。

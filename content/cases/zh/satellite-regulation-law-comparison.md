@@ -4,7 +4,8 @@ name: "卫星通信监管：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "空间法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Koreasat-5A_Mission_%2826280153539%29.jpg/1280px-Koreasat-5A_Mission_%2826280153539%29.jpg"
+imageCredit: "SpaceX, <a href=\"https://commons.wikimedia.org/wiki/File:Koreasat-5A_Mission_(26280153539).jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Regulation_of_satellite_communications"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-16"
 ### 关键原则
 
 韩国的卫星监管理念在快速空间产业发展与国际义务之间寻求平衡。政府的"2045空间经济路线图"（2023年）将2045年国内卫星产业目标设定为15万亿韩元，涵盖通信、地球观测和导航增强卫星。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Koreasat_7.jpg" alt="由KT SAT运营的韩国通信卫星“无穷花7号”。" loading="lazy" />
+<figcaption>由KT SAT运营的韩国通信卫星“无穷花7号”。<span class="credit">Rkasha, <a href="https://commons.wikimedia.org/wiki/File:Koreasat_7.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 一个显著特点是韩国强调基于卫星的互联网连接，以覆盖朝鲜半岛多山地形中地面宽带部署经济上不可行的地区。政府已授权韩国电信的卫星宽带子公司部署一个由2,000颗低地球轨道（LEO）卫星组成的国内覆盖星座，许可工作从2025年开始。
 
@@ -94,6 +100,11 @@ lastUpdated: "2026-03-16"
 
 - **Viasat v. FCC（SpaceX Starlink环境审查，D.C. Cir.，2023年）：** Viasat质疑FCC在未进行NEPA下完整环境审查的情况下授权SpaceX Starlink星座修改的决定，认为部署数千颗额外卫星需要对大气影响和光污染进行环境影响评估。哥伦比亚特区巡回法院驳回了该申请，但该案凸显了对巨型星座累积环境影响日益增长的担忧。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Starlink_6_satellites.jpg/1280px-Starlink_6_satellites.jpg" alt="星链卫星。大型卫星星座须获美国联邦通信委员会(FCC)许可。" loading="lazy" />
+<figcaption>星链卫星。大型卫星星座须获美国联邦通信委员会(FCC)许可。<span class="credit">Jud McCranie, <a href="https://commons.wikimedia.org/wiki/File:Starlink_6_satellites.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -131,6 +142,11 @@ lastUpdated: "2026-03-16"
 - **DLR诉欧盟委员会（欧盟卫星采购，2023年）：** DLR质疑欧盟委员会对IRIS²星座的采购程序，认为评选标准对德国工业参与的权重不足。争议通过修订采购指南得以解决，确保了与ESA惯例一致的"地理回报"原则。
 
 - **慕尼黑高等地区法院，卫星干扰责任（2024年）：** 慕尼黑高等地区法院（OLG München）审理了两个卫星运营商之间因一方卫星偏离指定轨道位置导致有害干扰的争议，适用BGB § 823（侵权责任）和§ 906（相邻关系法的类推适用）确定卫星间干扰的责任。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/DLR_01_Vorstandsgeb%C3%A4ude_CCBY4.0.jpg/1280px-DLR_01_Vorstandsgeb%C3%A4ude_CCBY4.0.jpg" alt="承担国家航天机构职能的德国航空航天中心(DLR)科隆总部。" loading="lazy" />
+<figcaption>承担国家航天机构职能的德国航空航天中心(DLR)科隆总部。<span class="credit">Own work, <a href="https://commons.wikimedia.org/wiki/File:DLR_01_Vorstandsgeb%C3%A4ude_CCBY4.0.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 欧洲人权法院/欧盟框架
 
@@ -171,6 +187,11 @@ lastUpdated: "2026-03-16"
 - **ITU频谱申报争议（持续中）：** ITU无线电规则委员会（RRB）定期裁决卫星频率协调争议，包括SpaceX Starlink申报与OneWeb在Ku频段申报之间的冲突，以及亚马逊Project Kuiper申报与现有卫星运营商指配之间的冲突。这些行政程序塑造了轨道资源的实际分配。
 
 - **欧洲人权法院，Groppera Radio AG v. Switzerland（1990年，申诉号10890/84）：** 法院维持了瑞士拒绝授权转播来自未获得适当意大利授权的电台的卫星广播的决定，认定在监管追求维护国际电信秩序的合法目的时不构成对第10条的违反。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Darmstadt_ESOC.jpg/1280px-Darmstadt_ESOC.jpg" alt="位于达姆施塔特的欧洲航天局欧洲空间运行中心(ESOC)。" loading="lazy" />
+<figcaption>位于达姆施塔特的欧洲航天局欧洲空间运行中心(ESOC)。<span class="credit">Reise Reise, <a href="https://commons.wikimedia.org/wiki/File:Darmstadt_ESOC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

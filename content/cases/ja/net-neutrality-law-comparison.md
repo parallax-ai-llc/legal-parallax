@@ -4,7 +4,8 @@ name: "ネット中立性：法域横断的法的分析"
 date: "2026-03-24"
 nationality: "比較法"
 occupation: ["テクノロジー法", "電気通信法", "インターネットガバナンス"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Net_Neutrality_Vigil_%2815730700002%29.jpg/1280px-Net_Neutrality_Vigil_%2815730700002%29.jpg"
+imageCredit: "Tim Pierce from Berlin, MA, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Net_Neutrality_Vigil_(15730700002).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Net_neutrality"
 lastUpdated: "2026-03-24"
@@ -76,6 +77,11 @@ KCCは2011年12月に網中立性及びインターネットトラフィック�
 | 2017 | Restoring Internet Freedom Order | Title I（再分類） | ネット中立性ルールを撤廃；透明性は維持 |
 | 2024 | Safeguarding and Securing the Open Internet Order | Title II（再分類） | ブロッキング禁止、スロットリング禁止、有料優先禁止を復活 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/FCC_HQ.jpg/1280px-FCC_HQ.jpg" alt="ワシントンD.C.12番街445番地の旧連邦通信委員会本部" loading="lazy" />
+<figcaption>2010年・2015年・2017年のネット中立性命令が採択された、ワシントンD.C.12番街SW445番地の旧連邦通信委員会（FCC）本部。<span class="credit">Ser Amantio di Nicolao, <a href="https://commons.wikimedia.org/wiki/File:FCC_HQ.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 2024年の復活
 
 FCCは2024年4月25日にSafeguarding and Securing the Open Internet Orderを採択し、ブロードバンドをTitle IIのサービスに再分類し、3つの明確なルールを復活させた。この命令は第六巡回裁判所で異議が申し立てられ（Broadband ISP Association v. FCC）、裁判所は2024年8月に執行停止を命じた。この事案はmajor questions doctrine（West Virginia v. EPAで明示化）がFCCのブロードバンド分類権限を制限するかどうかという問題を提起している。
@@ -104,6 +110,11 @@ BNetzAはネット中立性ルールを積極的に執行してきた。
 - Deutsche Telekom（StreamOn）およびVodafone（Vodafone Pass）によるゼロレーティング慣行の調査、CJEU判決を受けたこれらのサービスの廃止
 - 定期的な透明性報告書を通じたトラフィック管理慣行の監視
 - 消費者が実際のブロードバンド速度が広告された速度と一致するかどうかを確認できる測定ツール（Breitbandmessung）
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Bundesnetzagentur_Bonn.JPG/1280px-Bundesnetzagentur_Bonn.JPG" alt="ボンの連邦ネットワーク庁本部" loading="lazy" />
+<figcaption>ドイツ連邦ネットワーク庁（Bundesnetzagentur）のボン本部。<span class="credit">Leit, <a href="https://commons.wikimedia.org/wiki/File:Bundesnetzagentur_Bonn.JPG">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### ゼロレーティングの執行
 
@@ -141,6 +152,11 @@ EU Open Internet Regulationは2015年11月25日に採択され、27のすべて�
 
 **Deutsche Telekom（Joined Cases C-339/20 and C-340/20、2022年）：** データ上限の消尽後のゼロレーティングされていないトラフィックのスロットリングと組み合わされたゼロレーティングが同規則に違反することを確認した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルク・キルヒベルク地区にある欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### デジタル単一市場の文脈
 
 ネット中立性規制はEuropean Electronic Communications Code（Directive 2018/1972）、Digital Services Act、Digital Markets Act、およびData Actとともに、より広範なEUデジタル単一市場戦略の中で機能している。
@@ -152,6 +168,11 @@ ECHRはネット中立性を直接扱ったことはないが、インターネ�
 **Ahmet Yıldırım v. Turkey（Application No. 3111/10、2012年）：** 裁判所はトルコのGoogle Sitesの包括的ブロッキングが第10条（表現の自由）に違反すると認定し、インターネットのブロッキング措置は標的を絞った比例的なものでなければならないことを確立した。
 
 **Cengiz and Others v. Turkey（Application No. 48226/10、2015年）：** 裁判所はトルコのYouTubeのブロッキングが第10条に違反すると認定し、インターネットプラットフォームへのアクセスが表現の自由の下で保護されることを補強した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所人権ビル" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれているストラスブールの人権ビル。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

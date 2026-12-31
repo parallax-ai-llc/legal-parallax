@@ -4,7 +4,8 @@ name: "立証責任：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["刑事訴訟", "証拠法", "憲法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Frankfurt_am_Main%2C_Gerechtigkeitsbrunnen_--_2015_--_6733.jpg/1280px-Frankfurt_am_Main%2C_Gerechtigkeitsbrunnen_--_2015_--_6733.jpg"
+imageCredit: "Dietmar Rabich, <a href=\"https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Gerechtigkeitsbrunnen_--_2015_--_6733.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Burden_of_proof_(law)"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の立証責任の枠組みは、憲法第27条第4項に基づく無罪の推定、刑事訴訟法を通じた実施、ならびに大法院および憲法裁判所の判例の発展に基づいている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの韓国大法院庁舎" loading="lazy" />
+<figcaption>ソウル瑞草区の韓国大法院（最高裁判所）庁舎。民事・刑事事件の最終審である。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 無罪の推定に関する憲法規定
 
@@ -69,6 +75,11 @@ lastUpdated: "2026-03-11"
 - 合理的な疑いの基準を憲法化した
 - 犯罪の全構成要件に適用した
 - 少年手続にも要件を拡大した
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の米国連邦最高裁判所" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。本稿で扱う憲法上の限界はその判決で示されてきた。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 構成要件と積極的抗弁
 
@@ -110,6 +121,11 @@ StPO第261条は次のように規定する：「裁判所は、審理の全過�
 
 in dubio pro reoの原則はStPOに明文で法典化されていないが、基本法第20条第3項の法治国家原則（Rechtsstaatsprinzip）から導出される憲法上の要請と考えられている。この原則は、証拠の完全な評価後に残存する全ての疑いは被告人に有利に解決されなければならないことを要求する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所（BGH）。民事・刑事事件の最上級審である。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 検察の立証責任
 
 ドイツの刑事訴訟において、検察は以下の立証責任を負う：
@@ -137,6 +153,11 @@ StPO第244条第2項の下、裁判所は真実を調査する独立した義務
 ### ECHR主要判例
 
 **Salabiaku v. France, Application No. 10519/83, 1988年10月7日判決：** 裁判所は、事実上または法律上の推定は全ての法制度において機能しており、第6条第2項がそれらを完全に禁止するものではないと確立した。しかしながら、「締約国はそれらを、争われている事柄の重要性を考慮し、被告人の権利を維持する合理的な限度内に限定することが要求される。」検察は最終的な立証責任を維持しなければならない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の大法廷。本稿で引用する条約判例はここで言い渡された。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Telfner v. Austria, Application No. 33501/96, 2001年3月20日判決：** 裁判所は、オーストリアの裁判所が、主に当該申立人が関係する車の主たる使用者であったという事実に基づき、独立した十分な証拠なしに交通事故の惹起について有罪判決を下した場合に第6条第2項の違反を認定した。裁判所は、検察が有罪を立証するために被告人の弁解を提供しなかったことまたは沈黙に依拠することはできないと判示した。
 

@@ -4,7 +4,8 @@ name: "Forced Labor Import Bans: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Trade Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/U_S_Customs_%26_Border_Protection_Port_of_New_York_-_Newark_Resumes_Vessel_and_Cargo_Container_Inspection_Following_Hurricane_Sandy_%288167655254%29.jpg/1280px-U_S_Customs_%26_Border_Protection_Port_of_New_York_-_Newark_Resumes_Vessel_and_Cargo_Container_Inspection_Following_Hurricane_Sandy_%288167655254%29.jpg"
+imageCredit: "CBP Photography, <a href=\"https://commons.wikimedia.org/wiki/File:U_S_Customs_%26_Border_Protection_Port_of_New_York_-_Newark_Resumes_Vessel_and_Cargo_Container_Inspection_Following_Hurricane_Sandy_(8167655254).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Forced_labour"
 lastUpdated: "2026-03-16"
@@ -114,6 +115,11 @@ CBP enforces Section 307 through two primary instruments:
 
 The UFLPA, effective June 21, 2022, represents the most aggressive forced labor trade measure globally:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="West front of the United States Capitol, seat of Congress" loading="lazy" />
+<figcaption>West front of the United States Capitol, seat of Congress<span class="credit">Architect of the Capitol (derivative work: O.J.), <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Rebuttable Presumption:** All goods mined, produced, or manufactured wholly or in part in the Xinjiang Uyghur Autonomous Region (XUAR) of China, or by entities on the UFLPA Entity List, are presumed to be products of forced labor and are prohibited from importation.
 
 **UFLPA Entity List:** Maintained by the Forced Labor Enforcement Task Force (FLETF), chaired by DHS and including the Departments of State, Treasury, Commerce, Justice, Labor, and the Office of the US Trade Representative. As of 2024, the Entity List includes:
@@ -195,6 +201,11 @@ Germany will be a key implementer of the EU Forced Labour Regulation given its p
 
 The Regulation on prohibiting products made with forced labour on the Union market, adopted on November 19, 2024, establishes the EU's first dedicated instrument for banning forced labor goods from the single market. The Regulation complements existing instruments (CSDDD, EU Conflict Minerals Regulation) by creating an enforcement mechanism specifically targeting products rather than imposing corporate due diligence obligations.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission" loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Prohibition
 
 Article 3 establishes a comprehensive prohibition: economic operators shall not place or make available on the EU market, or export from the EU, products that have been made with forced labor. The prohibition covers:
@@ -267,9 +278,19 @@ The EU Customs Authority will coordinate cross-border enforcement, ensuring that
 
 The Regulation implements the EU's commitments under ILO Convention No. 29 and its 2014 Protocol (P029), which strengthened the international framework by requiring states to take effective measures to prevent forced labor, protect victims, and ensure access to remedies. The Protocol entered into force on November 9, 2016, and has been ratified by all EU member states.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ILO_Geneva.JPG/1280px-ILO_Geneva.JPG" alt="Headquarters of the International Labour Organization in Geneva" loading="lazy" />
+<figcaption>Headquarters of the International Labour Organization in Geneva<span class="credit">BiiJii, <a href="https://commons.wikimedia.org/wiki/File:ILO_Geneva.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### ECHR Forced Labor Provisions
 
 Article 4 of the ECHR prohibits slavery and forced labor. The ECtHR has interpreted this provision broadly:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Siliadin v. France (2005):** The ECtHR held that France violated Article 4 by failing to provide adequate criminal law protection against domestic servitude, establishing positive obligations to criminalize and effectively prosecute forced labor.
 

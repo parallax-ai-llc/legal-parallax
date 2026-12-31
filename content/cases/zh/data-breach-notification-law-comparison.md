@@ -4,7 +4,8 @@ name: "数据泄露通知：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["消费者保护", "隐私法", "网络安全"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg"
+imageCredit: "BalticServers.com, <a href=\"https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Data_breach"
 lastUpdated: "2026-03-11"
@@ -101,6 +102,11 @@ SEC关于网络安全风险管理、战略、治理和事件披露的最终规�
 - 描述事件的性质、范围、时间和重大影响
 - 提供关于网络安全风险管理流程和治理的年度披露
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="SEC总部（华盛顿特区）。2023年规则要求上市公司在四个工作日内披露重大网络安全事件" loading="lazy" />
+<figcaption>SEC总部（华盛顿特区）。2023年规则要求上市公司在四个工作日内披露重大网络安全事件<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 联邦立法的失败
 
 尽管多次尝试，国会未能颁布全面的联邦数据泄露通知法。《美国数据隐私和保护法》（ADPPA）于2022年通过众议院能源和商业委员会，但未能进行全体投票。主要障碍包括：在联邦对州法律的优先权方面存在分歧（行业支持优先权；消费者团体反对削弱更严格的州标准）、私人诉讼权的范围，以及对如CCPA等提供更广泛保护的州法律的处理。
@@ -162,6 +168,11 @@ GDPR的泄露通知框架（第33-34条）已成为全球参考标准。关键�
 - **事件通知：** 72小时内附初步评估
 - **最终报告：** 一个月内附详细描述和跨境影响评估
 - **处罚：** 对基本实体最高1000万欧元或全球年营业额总额的2%
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧盟委员会总部——布鲁塞尔贝尔莱蒙大厦" loading="lazy" />
+<figcaption>欧盟委员会总部——布鲁塞尔贝尔莱蒙大厦<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 《电子隐私指令》2002/58/EC
 

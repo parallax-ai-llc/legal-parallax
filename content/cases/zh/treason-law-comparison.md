@@ -4,7 +4,8 @@ name: "叛国罪：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "国家安全", "宪法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Constitution_of_the_United_States,_page_3.jpg/1280px-Constitution_of_the_United_States,_page_3.jpg"
+imageCredit: "Constitutional Convention, <a href=\"https://commons.wikimedia.org/wiki/File:Constitution_of_the_United_States,_page_3.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treason"
 lastUpdated: "2026-03-11"
@@ -72,6 +73,11 @@ lastUpdated: "2026-03-11"
 
 2024年12月3日，尹锡悦总统在深夜电视讲话中宣布紧急戒严令，声称反对党民主党内存在同情朝鲜的"反国家势力"。该宣告引发了军警单位部署到国会大厦，奉命阻止立法者进入投票解除戒严令。尹同时下令逮捕反对派领导人，包括民主党党魁李在明和执政党党魁韩东勋。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="首尔汝矣岛的韩国国会议事堂" loading="lazy" />
+<figcaption>表决解除2024年12月3日宣布的紧急戒严的韩国国会。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 戒严令持续约六个小时，随后国会在一场戏剧性会议中——立法者爬墙并突破警察封锁线——召集了法定人数并以190票对0票一致投票解除戒严令。宪法法院随后维持了国会的决定，弹劾程序立即开始。
 
 2026年2月19日，首尔中央地方法院根据《刑法》第87条判定尹犯有叛乱罪并判处他终身监禁。法院认定，尹宣布戒严令不是出于真正的国家安全威胁，而是出于瘫痪国会和消除政治反对派的意图。前国防部长金龙铉被判30年监禁，前总理韩德洙被判23年监禁——这是韩国历史上首位因叛乱罪被判的在任总理。
@@ -120,6 +126,11 @@ lastUpdated: "2026-03-11"
 **Kawakita v. United States, 343 U.S. 717 (1952)：** Tomoya Kawakita是美国和日本的双重国籍者，因在二战期间在日本一个矿井营地担任翻译时残酷虐待美国战俘而被判叛国罪。最高法院予以维持，认为双重国籍者效忠于美国，即使在其另一国籍的领土上也可以犯叛国罪。Kawakita被判处死刑；艾森豪威尔总统将刑罚减为终身监禁，肯尼迪总统后来下令以永久驱逐出境为条件释放他。
 
 **Iva Toguri D'Aquino（"东京玫瑰"），1949：** D'Aquino因在二战期间在东京电台广播宣传而被判叛国罪。她被判处十年监禁和10,000美元罚款。该定罪后来被广泛认为是司法不公；关键检控证人撤回了他们的证词，杰拉尔德·福特总统于1977年1月19日授予她完全赦免——这是美国历史上第一次总统叛国罪赦免。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1f/Iva_Toguri_D%27Aquino_mug_shot_Sugamo_Prison_JAPAN_March_7,_1946.jpg" alt="户栗郁子" loading="lazy" />
+<figcaption>1949年被判叛国罪、1977年获福特总统特赦的户栗郁子(“东京玫瑰”)。<span class="credit">David Shapinsky from Washington, D.C., United States, <a href="https://commons.wikimedia.org/wiki/File:Iva_Toguri_D%27Aquino_mug_shot_Sugamo_Prison_JAPAN_March_7,_1946.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 相关联邦罪行
 
@@ -183,6 +194,11 @@ lastUpdated: "2026-03-11"
 
 根据《法院组织法》（Gerichtsverfassungsgesetz, GVG）第120条，叛国罪的起诉是联邦法院（Bundesgerichtshof）联邦总检察官（Generalbundesanwalt）的专属责任。调查由联邦刑事警察局（Bundeskriminalamt, BKA）进行。一审管辖权由联邦总检察官指定的高等地区法院（Oberlandesgerichte）行使。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="卡尔斯鲁厄的德国联邦最高法院" loading="lazy" />
+<figcaption>卡尔斯鲁厄的联邦最高法院。叛国案件由联邦总检察长向州高等法院提起。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 帝国公民政变阴谋（2022年至今）
 
 2022年12月，德国联邦警察进行了该国历史上最大的反恐突袭之一，逮捕了25名与帝国公民运动有关的个人——帝国公民运动是一个否认现代德国国家合法性并声称德意志帝国根据国际法继续存在的极右派运动。
@@ -229,6 +245,11 @@ ECHR框架已逐步在欧洲委员会成员国中消除死刑：
 **Incal v. Turkey，申请号22678/93（1998年）：**
 
 Ibrahim Incal是人民劳工党（HEP）执行委员会成员，因准备一份批评政府对库尔德人政策的传单而根据土耳其国家安全立法被判有罪。大法庭认定土耳其违反了第10条（言论自由），强调"对作为反对党成员的政治家言论自由的干预要求法院进行最密切的审查"。该判决确立了国家安全考虑不能证明对政治言论的不成比例的限制是合理的。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲人权法院大楼<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Castells v. Spain，申请号11798/85（1992年）：**
 

@@ -4,7 +4,8 @@ name: "教育を受ける権利：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["憲法", "人権", "教育法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/Brown_V._Board_of_Education_Exhibit.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Brown_V._Board_of_Education_Exhibit.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_education"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ lastUpdated: "2026-03-11"
 
 私教育産業（학원、ハグォン）は韓国教育の特徴的な側面である。憲法裁判所は2000年の画期的な決定（98헌가16）においてこの問題に取り組み、早朝および深夜の補習塾の運営を禁止する法律を、教育を受ける権利および職業の自由を侵害するものとして違憲と判断した。政府はその後、全面禁止ではなく時間制限（ほとんどの管轄地域で午後10時以降のハグォンの運営を禁止）を実施している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Hakwon_street_1971-07-24.png/1280px-Hakwon_street_1971-07-24.png" alt="1971年のソウルの学習塾（ハグォン）街。" loading="lazy" />
+<figcaption>1971年のソウルの学習塾（ハグォン）街。<span class="credit">대한민국역사박물관 (National Museum of Contemporary Korean History), <a href="https://commons.wikimedia.org/wiki/File:Hakwon_street_1971-07-24.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 補習教育の集中度は大学修学能力試験（대학수학능력시험、スヌン）の高い利害関係性を反映しており、同試験は大学入試の主要な選抜試験として機能している。私教育への世帯支出は2024年に約27兆ウォンに達し、家庭に大きな財政的負担をもたらしている。
 
 ### 特別支援教育
@@ -64,6 +70,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 合衆国憲法は教育に言及していない。San Antonio Independent School District v. Rodriguez, 411 U.S. 1 (1973)において、最高裁判所は5対4で、教育は平等保護条項に基づく基本的権利ではなく、地方財産税に基づく学校資金格差は合衆国憲法修正第14条に違反しないと判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Warren_Court_1953.jpg" alt="ブラウン対教育委員会事件（1954年）を判断したウォーレン・コート。" loading="lazy" />
+<figcaption>ブラウン対教育委員会事件（1954年）を判断したウォーレン・コート。<span class="credit">United Press International telephoto, <a href="https://commons.wikimedia.org/wiki/File:Warren_Court_1953.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 しかし、すべての州の憲法は教育条項を含んでおり、州の裁判所はこれらの規定を適切かつ公平な資金を要求するものと解釈してきた。学校財政訴訟運動は45州以上で画期的な州裁判所の判決を生み出し、多くの州で裁判所が立法府に資金制度の改革を命じている。
 
@@ -116,6 +127,11 @@ lastUpdated: "2026-03-11"
 
 ドイツは2006年から2014年の間に公立大学の授業料を廃止し、現在すべての州が国内およびEU学生に対し授業料無償の学士・修士プログラムを提供している。EU域外の学生はバーデン・ヴュルテンベルク州で学期あたり1,500ユーロの授業料が課される。連邦訓練援助法（Bundesausbildungsförderungsgesetz、BAföG）は学生に所得ベースの財政支援を提供している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Uni-Heidelberg_Aula.jpg/1280px-Uni-Heidelberg_Aula.jpg" alt="ハイデルベルク大学の講堂。ドイツの公立大学は授業料を徴収しない。" loading="lazy" />
+<figcaption>ハイデルベルク大学の講堂。ドイツの公立大学は授業料を徴収しない。<span class="credit">Stefan Kühn, <a href="https://commons.wikimedia.org/wiki/File:Uni-Heidelberg_Aula.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### ホームスクーリングの禁止
 
 ドイツは単なる義務教育ではなく、義務的学校出席（Schulpflicht）を維持している。これは子供が認定された学校に通わなければならないことを意味し、ホームスクーリングは原則として禁止されている。欧州人権裁判所はKonrad and Others v. Germany（申立番号35504/03、受理可能性、2006年）においてこのアプローチを支持し、同禁止がドイツの評価の余地の範囲内にあると認定した。
@@ -129,6 +145,11 @@ lastUpdated: "2026-03-11"
 ### 主要なECHR判例
 
 **ベルギー言語事件（申立番号1474/62他、1968年）：** 裁判所の最初の教育事件であり、第1議定書第2条は国に特定の種類の教育制度の設立を要求するものではないが、既存の教育機関へのアクセスおよび修了した学業の公式な認定を受ける権利を保障すると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Campbell and Cosans v. United Kingdom（申立番号7511/76、1982年）：** 体罰に関する親の信念が尊重されなければならないと判示し、「哲学的信念」の範囲を宗教的信念を超えて拡大した。
 

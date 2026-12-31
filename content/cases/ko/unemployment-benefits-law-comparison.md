@@ -4,7 +4,8 @@ name: "실업 급여: 다국가 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["노동법", "사회보장", "복지 정책"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Unemployed_men_queued_outside_a_depression_soup_kitchen_opened_in_Chicago_by_Al_Capone%2C_02-1931_-_NARA_-_541927_%28cropped%29.jpg/1280px-Unemployed_men_queued_outside_a_depression_soup_kitchen_opened_in_Chicago_by_Al_Capone%2C_02-1931_-_NARA_-_541927_%28cropped%29.jpg"
+imageCredit: "Unknown author (U.S. National Archives), <a href=\"https://commons.wikimedia.org/wiki/File:Unemployed_men_queued_outside_a_depression_soup_kitchen_opened_in_Chicago_by_Al_Capone,_02-1931_-_NARA_-_541927_(cropped).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Unemployment_benefits"
 lastUpdated: "2026-03-11"
@@ -78,6 +79,11 @@ lastUpdated: "2026-03-11"
 
 미국의 실업보험 제도는 1935년 사회보장법에 의해 설립되고 연방실업세법(FUTA)에 의해 재원이 조달되는 연방-주 협력체계이다. 연방 정부가 광범위한 기준을 설정하고 행정 자금을 제공하는 반면, 각 주가 상당한 차이를 두고 자체 프로그램을 설계하고 관리한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Signing_Of_The_Social_Security_Act.jpg/1280px-Signing_Of_The_Social_Security_Act.jpg" alt="1935년 8월 14일 프랭클린 D. 루스벨트 대통령이 사회보장법에 서명하고 있다. 이 법으로 연방·주 실업보험 체계가 만들어졌다." loading="lazy" />
+<figcaption>1935년 8월 14일 프랭클린 D. 루스벨트 대통령이 사회보장법에 서명하고 있다. 이 법으로 연방·주 실업보험 체계가 만들어졌다.<span class="credit">U.S. Social Security Administration, <a href="https://commons.wikimedia.org/wiki/File:Signing_Of_The_Social_Security_Act.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 연방 체계
 
 **FUTA(26 U.S.C. § 3301):** 사용자는 각 피용자의 연간 임금 중 처음 7,000달러에 대해 6.0%의 연방 급여세를 납부한다. 적합한 프로그램이 있는 주의 사용자는 최대 5.4%의 공제를 받아 실효 연방 세율은 0.6%가 된다. 주 급여세는 사용자의 해고 이력에 따라 경험 요율이 적용되어 세율이 다양하다.
@@ -111,6 +117,11 @@ lastUpdated: "2026-03-11"
 미국 제도는 낮은 수급률(실업자 중 실제 급여를 받는 비율)로 비판받아 왔으며, 이는 2023년 약 28%로 하락하였다 — 이는 실업자의 약 72%가 실업 보상을 받지 못한다는 것을 의미한다. 기여 요인에는 제한적 자격 기준, 파트타임 및 긱워커의 배제, 대기 기간, 행정적 부담이 포함된다.
 
 ## 독일
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Bundesagentur_f%C3%BCr_Arbeit%2C_Zentrale.jpg/1280px-Bundesagentur_f%C3%BCr_Arbeit%2C_Zentrale.jpg" alt="뉘른베르크의 연방고용청(Bundesagentur für Arbeit) 본부. 실업급여와 단축근로수당을 집행한다." loading="lazy" />
+<figcaption>뉘른베르크의 연방고용청(Bundesagentur für Arbeit) 본부. 실업급여와 단축근로수당을 집행한다.<span class="credit">Zepraba, <a href="https://commons.wikimedia.org/wiki/File:Bundesagentur_f%C3%BCr_Arbeit,_Zentrale.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 법적 체계
 
@@ -154,6 +165,11 @@ lastUpdated: "2026-03-11"
 
 BVerfGE 152, 68(2019년 11월 5일)에서 연방헌법재판소는 Hartz IV 하의 급여 완전 박탈(100% 제재)이 기본법 제1조 제1항(인간 존엄)과 사회국가원칙(Sozialstaatsprinzip, 기본법 제20조 제1항)에서 도출되는 존엄한 최소 생활(menschenwürdiges Existenzminimum)의 헌법적 보장을 위반한다고 판시하였다. 법원은 30%를 초과하는 제재는 헌법적으로 의심스러우며, 급여의 완전 박탈은 범주적으로 위헌이라고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="카를스루에의 연방헌법재판소. 2019년 하르츠 IV 급여의 가장 무거운 제재가 위헌이라고 판단했다." loading="lazy" />
+<figcaption>카를스루에의 연방헌법재판소. 2019년 하르츠 IV 급여의 가장 무거운 제재가 위헌이라고 판단했다.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR 및 EU
 
 ### 사회보장 조율(Regulation 883/2004)
@@ -175,6 +191,11 @@ EU Regulation 883/2004는 국경을 넘는 근로자의 실업 급여를 조율�
 ### ILO 협약 제168호
 
 고용 촉진 및 실업 보호에 관한 ILO 협약 제168호(1988)는 전체 피용자의 85% 이상 적용, 초기 기간 동안 이전 소득의 최소 50% 대체율, 최소 급여 기간, 적극적 노동시장 정책 통합을 포함한 최소 기준을 설정한다. 8개국만이 이 협약을 비준하였으며, 여기서 검토하는 세 관할권 중 어느 곳도 비준하지 않았다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ea/ILO_building_in_Geneva_with_Sunset_and_Sal%C3%A8ve.JPG" alt="제네바의 국제노동기구(ILO) 본부. 1988년 고용 촉진 및 실업 보호에 관한 제168호 협약이 이곳에서 채택되었다." loading="lazy" />
+<figcaption>제네바의 국제노동기구(ILO) 본부. 1988년 고용 촉진 및 실업 보호에 관한 제168호 협약이 이곳에서 채택되었다.<span class="credit">Biosthmors, <a href="https://commons.wikimedia.org/wiki/File:ILO_building_in_Geneva_with_Sunset_and_Sal%C3%A8ve.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

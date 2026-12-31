@@ -4,7 +4,8 @@ name: "Infractions au droit de la concurrence : Analyse juridique comparée"
 date: "2026-03-11"
 nationality: "Comparatif"
 occupation: ["Droit pénal", "Droit de la concurrence", "Régulation économique"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Standard_oil_octopus_loc_color.jpg/1280px-Standard_oil_octopus_loc_color.jpg"
+imageCredit: "Udo J. Keppler, <a href=\"https://commons.wikimedia.org/wiki/File:Standard_oil_octopus_loc_color.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Antitrust"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ Le droit de la concurrence -- l'ensemble de la réglementation destinée à prom
 ### Cadre juridique
 
 Le régime de concurrence de la Corée du Sud est régi par la loi sur la réglementation des monopoles et le commerce équitable (MRFTA, également connue sous le nom de loi sur le commerce équitable), promulguée pour la première fois en 1980 et modifiée de manière complète à plusieurs reprises, le plus récemment par des amendements majeurs prenant effet au second semestre 2024. La MRFTA établit quatre catégories principales d'interdiction : (1) les actes collaboratifs déloyaux (ententes et accords anticoncurrentiels), (2) l'abus de position dominante sur le marché, (3) les pratiques commerciales déloyales, et (4) les fusions et acquisitions qui réduisent substantiellement la concurrence.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="La Commission coréenne de la concurrence (KFTC) au complexe gouvernemental de Sejong." loading="lazy" />
+<figcaption>La Commission coréenne de la concurrence (KFTC) au complexe gouvernemental de Sejong.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 La Commission coréenne du commerce équitable (KFTC), organisation administrative centrale de niveau ministériel placée sous l'autorité du Premier ministre, formule et administre les politiques de concurrence, enquête sur les violations potentielles et statue sur les affaires de concurrence. La KFTC détient l'autorité exclusive de renvoyer les affaires de concurrence aux fins de poursuites pénales -- les particuliers et le ministère public ne peuvent pas engager de poursuites pénales de manière indépendante sans renvoi de la KFTC.
 
@@ -76,6 +82,11 @@ La KFTC a activement étendu sa portée d'application aux marchés numériques. 
 Les États-Unis possèdent le régime antitrust le plus ancien et le plus développé au monde, bâti sur trois lois fédérales fondatrices :
 
 **Sherman Antitrust Act (1890) :** La pierre angulaire du droit antitrust américain. La Section 1 (15 U.S.C. § 1) interdit « tout contrat, combinaison sous forme de trust ou autre, ou conspiration, visant à restreindre le commerce ». La Section 2 (15 U.S.C. § 2) rend illégal le fait de « monopoliser, ou tenter de monopoliser, ou se combiner ou conspirer avec toute autre personne ou personnes, pour monopoliser toute partie du commerce entre les différents États ». Les violations du Sherman Act constituent des crimes.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg" alt="Le bâtiment Robert F. Kennedy du département de la Justice à Washington, siège de sa division antitrust." loading="lazy" />
+<figcaption>Le bâtiment Robert F. Kennedy du département de la Justice à Washington, siège de sa division antitrust.<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Clayton Act (1914) :** Traite des pratiques anticoncurrentielles spécifiques non clairement couvertes par le Sherman Act. La Section 3 interdit les arrangements d'exclusivité et les ventes liées. La Section 7 interdit les fusions et acquisitions « lorsque, dans tout domaine du commerce ou dans toute activité affectant le commerce dans toute région du pays, l'effet d'une telle acquisition peut être de réduire substantiellement la concurrence, ou de tendre à créer un monopole ». Contrairement au Sherman Act, les violations du Clayton Act n'entraînent que des sanctions civiles.
 
@@ -121,6 +132,11 @@ Depuis 1993, le DOJ gère un programme de clémence (amnistie) pour les entrepri
 
 Le régime du droit de la concurrence allemand est principalement régi par le Gesetz gegen Wettbewerbsbeschränkungen (GWB -- loi contre les restrictions de concurrence), entré en vigueur le 1er janvier 1958. Le GWB a subi onze amendements majeurs, le 10e amendement (2021) élargissant significativement les dispositions relatives aux marchés numériques et le 11e amendement (2023) introduisant de nouveaux pouvoirs d'enquête sectorielle.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Bundeskartellamt_in_Bonn_Haus_1.jpg/1280px-Bundeskartellamt_in_Bonn_Haus_1.jpg" alt="L’Office fédéral allemand des ententes (Bundeskartellamt) à Bonn." loading="lazy" />
+<figcaption>L’Office fédéral allemand des ententes (Bundeskartellamt) à Bonn.<span class="credit">Tefo, <a href="https://commons.wikimedia.org/wiki/File:Bundeskartellamt_in_Bonn_Haus_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 Le GWB est étroitement aligné sur le droit de la concurrence de l'UE et couvre quatre domaines principaux :
 
 1. **Accords anticoncurrentiels** (GWB §§ 1-3) : Reflète l'article 101 TFUE, interdisant les accords entre entreprises, les décisions d'associations d'entreprises et les pratiques concertées qui ont pour objet ou pour effet d'empêcher, de restreindre ou de fausser la concurrence.
@@ -165,6 +181,11 @@ L'Allemagne a été pionnière dans l'extension du droit de la concurrence pour 
 Le régime du droit de la concurrence de l'Union européenne est ancré dans le Traité sur le fonctionnement de l'Union européenne (TFUE) :
 
 **L'article 101 TFUE** interdit les accords entre entreprises, les décisions d'associations d'entreprises et les pratiques concertées qui sont susceptibles d'affecter le commerce entre États membres et qui ont pour objet ou pour effet d'empêcher, de restreindre ou de fausser la concurrence au sein du marché intérieur. L'article 101(2) rend ces accords automatiquement nuls. L'article 101(3) prévoit une exemption pour les accords qui contribuent à améliorer la production, à promouvoir le progrès technique ou économique, ou à bénéficier aux consommateurs, à condition que les restrictions soient indispensables et n'éliminent pas la concurrence pour une partie substantielle des produits en question.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Margrethe_Vestager%2C_2019.jpg/1280px-Margrethe_Vestager%2C_2019.jpg" alt="Margrethe Vestager, commissaire européenne à la concurrence de 2014 à 2024, qui a mené les affaires Google Shopping, Android et Apple." loading="lazy" />
+<figcaption>Margrethe Vestager, commissaire européenne à la concurrence de 2014 à 2024, qui a mené les affaires Google Shopping, Android et Apple.<span class="credit">© European Union, <a href="https://commons.wikimedia.org/wiki/File:Margrethe_Vestager%2C_2019.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **L'article 102 TFUE** interdit tout abus par une ou plusieurs entreprises d'une position dominante au sein du marché intérieur dans la mesure où il est susceptible d'affecter le commerce entre États membres. Les exemples de comportements interdits incluent l'imposition de prix d'achat ou de vente inéquitables, la limitation de la production, l'application de conditions inégales à des transactions équivalentes et les ventes liées.
 

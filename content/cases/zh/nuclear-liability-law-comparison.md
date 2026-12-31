@@ -4,7 +4,8 @@ name: "核责任：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["能源法", "侵权法", "国际条约法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Fukushima_I_by_Digital_Globe.jpg/1280px-Fukushima_I_by_Digital_Globe.jpg"
+imageCredit: "Digital Globe, <a href=\"https://commons.wikimedia.org/wiki/File:Fukushima_I_by_Digital_Globe.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nuclear_liability"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ lastUpdated: "2026-03-11"
 
 2019年月城1号反应堆以经济原因提前关闭成为重大政治争议，有指控称证明关闭合理性的经济评估遭到操纵。监查院（감사원）于2020年发现韩国水力核电公司低估了反应堆剩余经济价值。该案提出了核责任（退役责任分配）、能源政策与监管诚信交叉领域的重要问题。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Wolsong_%2804790183%29.jpg/1280px-Wolsong_%2804790183%29.jpg" alt="庆州月城核电站" loading="lazy" />
+<figcaption>1号机组于2019年提前关闭的庆州月城核电站。<span class="credit">IAEA Imagebank, <a href="https://commons.wikimedia.org/wiki/File:Wolsong_(04790183).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 核能扩展政策
 
 与德国不同，尹锡悦政府领导下的韩国将核能作为能源转型的支柱，计划到2036年将核电在发电量中的份额提高至约32-34%，并推动核反应堆出口。这一政策取向在规划新反应堆和现有反应堆获得延寿的背景下增加了核责任框架的重要性。
@@ -84,6 +90,11 @@ Price-Anderson Nuclear Industries Indemnity Act（42 U.S.C. Section 2210）于19
 
 **重新授权历史：** Price-Anderson自1957年以来已被重新授权和修订五次（1966年、1975年、1988年、2005年和2021年）。2021年的重新授权被纳入Infrastructure Investment and Jobs Act（Pub. L. 117-58），将该法延长至2045年，并包含了先进反应堆技术和小型模块化反应堆（SMR）的相关条款。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Three_Mile_Island_%28color%29.jpg/1280px-Three_Mile_Island_%28color%29.jpg" alt="三里岛核电站" loading="lazy" />
+<figcaption>1979年2号机组发生堆芯部分熔毁事故的宾夕法尼亚州三里岛核电站。<span class="credit">United States Department of Energy, <a href="https://commons.wikimedia.org/wiki/File:Three_Mile_Island_(color).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -112,6 +123,11 @@ Price-Anderson Nuclear Industries Indemnity Act（42 U.S.C. Section 2210）于19
 
 德国最后三座核反应堆——Isar 2、Neckarwestheim 2和Emsland——于2023年4月15日关闭。由于退役活动和核废物储存的长期尾部风险，核责任框架在未来数十年内仍然具有相关性。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Isar_Nuclear_Power_Plant_Panorama.jpg/1280px-Isar_Nuclear_Power_Plant_Panorama.jpg" alt="巴伐利亚州伊萨尔核电站" loading="lazy" />
+<figcaption>巴伐利亚州伊萨尔核电站。伊萨尔2号机组是2023年4月15日关闭的德国最后三座反应堆之一。<span class="credit">Captainmesh, <a href="https://commons.wikimedia.org/wiki/File:Isar_Nuclear_Power_Plant_Panorama.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院/欧盟
 
 ### 国际核责任公约
@@ -132,6 +148,11 @@ Price-Anderson Nuclear Industries Indemnity Act（42 U.S.C. Section 2210）于19
 
 **2004年巴黎议定书（截至2026年尚未生效）：** 将运营商责任提高至7亿SDR（约8.6亿欧元），扩展核损害定义以涵盖环境损害、预防措施和经济损失，并将人身伤害时效延长至30年。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Chernobyl_New_Safe_Confinement_August_2016.jpg/1280px-Chernobyl_New_Safe_Confinement_August_2016.jpg" alt="覆盖切尔诺贝利4号反应堆的新安全封闭结构" loading="lazy" />
+<figcaption>2016年在切尔诺贝利核电站损毁的4号反应堆上方建成的新安全封闭结构（New Safe Confinement）。<span class="credit">Cls14, <a href="https://commons.wikimedia.org/wiki/File:Chernobyl_New_Safe_Confinement_August_2016.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 赔偿层级
 
 Brussels Supplementary Convention建立了三级赔偿制度（依据2004年修正案，尚未生效）：
@@ -149,6 +170,11 @@ Brussels Supplementary Convention建立了三级赔偿制度（依据2004年修�
 **Tatar v. Romania（Application No. 67021/01, 2009年）：** 虽然不是核案件，但法院关于国家在授权可能具有危险的工业活动之前须进行充分的环境和健康影响评估的认定，已被类推适用于核许可决定。
 
 **L.C.B. v. United Kingdom（Application No. 23413/94, 1998年）：** 申请人是圣诞岛核试验在场军人的女儿，主张英国未警告其父母她患白血病的风险从而违反第2条（生命权）。虽然法院在事实上未认定存在违反，但确认第2条可要求国家采取积极措施保护个人免受已知辐射风险。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡欧洲人权法院人权大楼" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧盟核安全指令
 

@@ -4,7 +4,8 @@ name: "仮想財産：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["デジタル法", "財産法", "技術規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png/1280px-Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png"
+imageCredit: "Tiberiandusk, <a href=\"https://commons.wikimedia.org/wiki/File:Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Virtual_property"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の法制度は、世界最大級のオンラインゲーム市場のひとつとしての地位を背景に、仮想財産の承認と規制において世界で最も積極的なもののひとつである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの韓国大法院庁舎" loading="lazy" />
+<figcaption>2010年にオンラインゲームアイテムを財物と判断した(2008도5200)韓国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **刑法（형법）――仮想アイテムの窃盗：** 大法院は2010年2月11日の画期的な判決（事件番号2008도5200）において、仮想アイテムの刑法上の財産的地位を確立した。裁判所は、オンラインゲームのアイテムが無形のデジタルデータであるにもかかわらず、刑法第329条（窃盗）および第346条（窃盗および詐欺に関する財物の定義）の意味における「財物」（재물）に該当すると判示した。裁判所は、ゲームアイテムが独立した経済的価値を有し、アカウント保有者の排他的支配に服し、移転可能であることを根拠とし、これらの特性が刑法上の財産保護の範囲に含めるのに十分であると判断した。
 
@@ -102,6 +108,11 @@ lastUpdated: "2026-03-11"
 
 MiCAは2023年5月31日に採択され、2024年12月30日から完全に適用されており、世界初の包括的な暗号資産規制枠組みを確立している。主要規定は以下のとおりである。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="ストラスブールの欧州議会本会議場" loading="lazy" />
+<figcaption>2023年にMiCAが採択された欧州議会本会議場。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 - **第3条第1項第5号：** 「暗号資産」を「分散型台帳技術または類似の技術を用いて電子的に移転および保管し得る、価値または権利のデジタル表示」と定義する。
 - **第II編（第4条-第15条）：** 資産参照トークンまたは電子マネートークン以外の暗号資産に対する要件（ホワイトペーパー要件を含む）。
 - **第III編（第16条-第47条）：** 資産参照トークン（ステーブルコイン）の制度（準備金要件および償還権を含む）。
@@ -127,6 +138,11 @@ ECHR議定書第1号第1条は財産の平和的享受の権利を保護して�
 ### 欧州司法裁判所――UsedSoftとデジタル消尽
 
 UsedSoft GmbH v. Oracle International Corp. (Case C-128/11, CJEU Judgment of July 3, 2012)において、CJEUはオンラインでダウンロードされたソフトウェアに消尽の原則が適用されると判示し、購入者は合法的に取得したソフトウェアライセンスを再販売し得るとした。ただし、Tom Kabinet (Case C-263/18, 2019)において、裁判所は消尽は電子書籍には適用されないと判示し、UsedSoftの原則を制限した。デジタル消尽が仮想アイテムにどの程度適用されるかは未解決のままである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>2012年にUsedSoft v. Oracle事件を判断したルクセンブルクの欧州連合司法裁判所。<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

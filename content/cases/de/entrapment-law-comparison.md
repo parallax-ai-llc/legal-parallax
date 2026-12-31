@@ -4,7 +4,8 @@ name: "Tatprovokation: Rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Strafverfahrensrecht", "Polizeirecht", "Verfassungsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1280px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg"
+imageCredit: "ajay_suresh, <a href=\"https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Entrapment"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ Südkorea verfügt über keine gesetzliche Bestimmung, die Tatprovokation ausdr�
 
 **Entscheidung 2005Do1247 (2005):** Der Oberste Gerichtshof etablierte den maßgeblichen Rahmen zur Bewertung von Tatprovokationsklagen und unterschied zwei Kategorien:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Der Oberste Gerichtshof Koreas in Seocho-dong, Seoul." loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas in Seocho-dong, Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Gelegenheitsbietende Tatprovokation (기회제공형 함정수사):** Wenn der Verdächtige bereits kriminelle Absicht oder Tatgeneigtheit hat und die Polizei lediglich eine Gelegenheit bietet oder die Begehung der geplanten Straftat erleichtert, ist die Ermittlung rechtmäßig und die erlangten Beweise sind zulässig. Diese Form der Tatprovokation gilt als legitime Ermittlungstechnik.
 
 **Tatprovozierende Tatprovokation (범의유발형 함정수사):** Wenn die Polizei aktiv kriminelle Absicht in einer Person erzeugt, die keine vorherige Neigung zur Begehung der Straftat hatte -- durch hartnäckige Aufforderungen, Ausnutzung von Schwachstellen oder täuschende Anreize -- ist die Ermittlung rechtswidrig. Beweise, die durch solche Methoden erlangt wurden, werden nach Artikel 308-2 des Strafprozessgesetzes (위법수집증거 배제법칙) ausgeschlossen, und der Angeklagte kann freigesprochen werden.
@@ -67,6 +73,11 @@ Die Vereinigten Staaten haben das am weitesten entwickelte Korpus an Tatprovokat
 ### Subjektiver Test (Mehrheitsansatz auf Bundesebene)
 
 **Sorrells v. United States, 287 U.S. 435 (1932):** Der Oberste Gerichtshof erkannte erstmals die Tatprovokationsverteidigung in einem Fall an, in dem ein Angeklagter aus der Prohibitionsära von einem verdeckten Ermittler überredet wurde, Whiskey zu verkaufen. Die Mehrheitsmeinung von Justice Hughes entschied, dass die Verteidigung von der Tatgeneigtheit des Angeklagten abhängt: "Die maßgebliche Frage" sei, "ob der Angeklagte eine ansonsten unschuldige Person ist, die die Regierung wegen einer angeblichen Straftat zu bestrafen versucht, die das Produkt der schöpferischen Tätigkeit ihrer eigenen Beamten ist".
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Der Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Der Supreme Court der Vereinigten Staaten in Washington, D.C.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Sherman v. United States, 356 U.S. 369 (1958):** Das Gericht bekräftigte den subjektiven Test in einem Fall, in dem ein Regierungsinformant den Angeklagten, einen sich von der Drogensucht erholenden Süchtigen, wiederholt aufforderte, Betäubungsmittel für ihn zu beschaffen. Das Gericht hob die Verurteilung auf und stellte fest, dass das Verhalten der Regierung "die Schwächen einer unschuldigen Partei ausnutzte und sie dazu verleitete, Verbrechen zu begehen, die sie sonst nicht versucht hätte".
 
@@ -100,6 +111,11 @@ Deutschland behandelt Tatprovokation unter dem Begriff der Tatprovokation oder p
 
 Der Bundesgerichtshof hat entschieden, dass polizeilich angestiftete Straftaten gegen den aus dem Rechtsstaatsprinzip nach Art. 20 Abs. 3 GG abgeleiteten Grundsatz des fairen Verfahrens verstoßen:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="Das Erbgroßherzogliche Palais in Karlsruhe, Sitz des Bundesgerichtshofs." loading="lazy" />
+<figcaption>Das Erbgroßherzogliche Palais in Karlsruhe, Sitz des Bundesgerichtshofs.<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **BGH, 1 StR 148/84 (1984):** Der BGH stellte fest, dass die polizeiliche Tatprovokation einen mildernden Umstand darstellt, der eine erhebliche Strafmilderung erfordert, aber keinen Freispruch oder eine Verfahrenseinstellung erzwingt.
 
 **BGH, 2 StR 97/14 (2015) (nach Furcht):** Nach dem Urteil des EGMR in Furcht gegen Deutschland änderte der BGH seinen Ansatz und verlangte, dass eine durch staatliche Provokation verursachte Tatprovokation durch Ausschluss der infolge der Provokation erlangten Beweise oder, in Ausnahmefällen, durch eine Verfahrenseinstellung behoben wird, anstatt nur durch eine Strafmilderung.
@@ -121,6 +137,11 @@ Deutsche Gerichte beurteilen Tatprovokation durch eine Verhältnismäßigkeitsan
 ### EMRK Artikel 6 Absatz 1 -- Recht auf ein faires Verfahren
 
 Der EGMR hat den schützendsten Anti-Tatprovokationsrahmen aller Systeme entwickelt und behandelt polizeiliche Anstiftung als grundlegende Verletzung des Rechts auf ein faires Verfahren:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Der große Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Der große Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Teixeira de Castro gegen Portugal, Beschwerde Nr. 25829/94, Urteil vom 9. Juni 1998:** Zwei verdeckte Polizeibeamte näherten sich dem Beschwerdeführer ohne richterliche Genehmigung über einen Mittelsmann und baten ihn, Heroin zu liefern. Der Beschwerdeführer, der keine Vorstrafen hatte und nicht unter Ermittlung stand, beschaffte die Drogen von einem Dritten und wurde bei der Lieferung verhaftet. Der Gerichtshof stellte einstimmig eine Verletzung von Artikel 6 Absatz 1 fest und entschied, dass "die beiden Polizeibeamten sich nicht darauf beschränkten, die kriminellen Aktivitäten von Herrn Teixeira de Castro im Wesentlichen passiv zu untersuchen, sondern einen solchen Einfluss ausübten, dass sie die Begehung der Straftat anstifteten". Das Urteil etablierte den grundlegenden Grundsatz, dass die Polizei nicht über "im Wesentlichen passive" Ermittlungen hinausgehen darf.
 

@@ -4,7 +4,8 @@ name: "入管犯罪：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "出入国管理法", "国境管理"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/US-Mexico_border_fence.jpg/1280px-US-Mexico_border_fence.jpg"
+imageCredit: "Office of Representative Phil Gingrey, <a href=\"https://commons.wikimedia.org/wiki/File:US-Mexico_border_fence.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Illegal_immigration"
 lastUpdated: "2026-03-11"
@@ -34,6 +35,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国は出入国管理法（출입국관리법、2025～2026年に施行された最新の改正を含む）を通じて入管犯罪を規制している。同法は外国人の入国、滞在および出国を規律する包括的な制度を確立し、刑事罰は第93条から第99条に規定されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Korea_Immigration_Service_logo_at_the_Incheon_International_Airport.jpg/1280px-Korea_Immigration_Service_logo_at_the_Incheon_International_Airport.jpg" alt="仁川国際空港の出入国・外国人政策本部の表示" loading="lazy" />
+<figcaption>仁川国際空港の出入国・外国人政策本部の表示。出入国管理法は法務部の出入国当局が執行する。<span class="credit">Vuong Tri Binh, <a href="https://commons.wikimedia.org/wiki/File:Korea_Immigration_Service_logo_at_the_Incheon_International_Airport.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第93条の3――不法入国：** 第12条に基づく入国審査を受けずに大韓民国に入国した者は、5年以下の懲役または3,000万ウォン（約22,000米ドル）以下の罰金に処せられる。この規定は秘密の国境通過および入国審査を受けずに入国港から入国する場合の双方に適用される。
 
@@ -106,6 +112,11 @@ lastUpdated: "2026-03-11"
 
 入管犯罪は米国における連邦刑事訴追の最大のカテゴリーを構成している。2018年12月までに、第1325条と第1326条の違反を合わせると、すべての連邦刑事訴追の65パーセントを占めた。この前例のない件数がOperation Streamlineなどの迅速裁定プログラムの創設を推進し、同プログラムは国境地区の裁判所で大量の入管被告人を集団手続を通じて処理している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Border_Wall_at_Tijuana_and_San_Diego_Border.jpg/1280px-Border_Wall_at_Tijuana_and_San_Diego_Border.jpg" alt="ティフアナとサンディエゴの間の国境障壁" loading="lazy" />
+<figcaption>ティフアナとサンディエゴの間の国境障壁。合衆国法典第8編第1325・1326条の不法入国・再入国は連邦刑事訴追の中で最大の類型を占める。<span class="credit">Tomascastelazo, <a href="https://commons.wikimedia.org/wiki/File:Border_Wall_at_Tijuana_and_San_Diego_Border.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 画期的判例
 
 **Arizona v. United States, 567 U.S. 387 (2012)：** 最高裁判所はアリゾナ州SB 1070の4つの規定のうち3つを違憲と判断した。SB 1070は入管取締りにおける地元法執行機関の役割を拡大しようとした州法であった。ケネディ判事の法廷意見は、連邦政府が入管法とその執行に関して専占的権限を有すると判示した。裁判所は、非市民に常時登録文書の携帯を義務付ける規定、退去対象の入管上の地位の疑いに基づき州の警察官が逮捕することを許可する規定、および不法入国者の就労を禁止する規定を無効とした。この判決は、入管法とその執行が根本的に連邦の権限であり、州の権限ではないことを確立した。
@@ -123,6 +134,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツは主に滞在法（Aufenthaltsgesetz, AufenthG）を通じて入管犯罪を犯罪化しており、同法は2005年に従前の外国人法（Ausländergesetz）を統合・置換した。刑罰規定は第95条から第98条に集中している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Bundespolizei_sign_at_Frankfurt_Airport.jpg/1280px-Bundespolizei_sign_at_Frankfurt_Airport.jpg" alt="フランクフルト空港の連邦警察の表示" loading="lazy" />
+<figcaption>フランクフルト空港の連邦警察（Bundespolizei）。連邦警察は国境管理を担い、滞在法第95条の入国関連犯罪を取り締まる。<span class="credit">Wiki.cullin, <a href="https://commons.wikimedia.org/wiki/File:Bundespolizei_sign_at_Frankfurt_Airport.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 **第95条――犯罪行為（Straftaten）：** この中心的規定は入管犯罪を二段階に分けて定義している：
 
@@ -212,6 +228,11 @@ ECHRは入管犯罪を直接犯罪化または禁止していないが、欧州�
 | 司法審査 | 司法機関に対し送還決定に不服を申し立てる権利 |
 
 **指令 2009/52/EC――雇用主制裁：** 不法に滞在する第三国国民の雇用主に対する制裁および措置の最低基準を確立し、非正規移住の需要側の要因を標的とする。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Frontex_HQ_Warsaw_Spire_office_complex_Warsaw.jpg/1280px-Frontex_HQ_Warsaw_Spire_office_complex_Warsaw.jpg" alt="ワルシャワ・スパイアのフロンテックス本部" loading="lazy" />
+<figcaption>欧州国境沿岸警備機関（Frontex）の本部があるワルシャワ・スパイア。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Frontex_HQ_Warsaw_Spire_office_complex_Warsaw.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 人道的例外に関する議論
 

@@ -4,7 +4,8 @@ name: "Speedy Trial: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Procedure", "Constitutional Law", "Due Process"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Hourglasses.jpg/1280px-Hourglasses.jpg"
+imageCredit: "Aaaatu, <a href=\"https://commons.wikimedia.org/wiki/File:Hourglasses.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Speedy_trial"
 lastUpdated: "2026-03-11"
@@ -64,6 +65,11 @@ The 2007 reform of the Criminal Procedure Act introduced several measures to acc
 
 The U.S. speedy trial right operates on two levels: the constitutional right under the Sixth Amendment and the statutory right under the Speedy Trial Act.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="The U.S. Supreme Court building in Washington, D.C. Barker v. Wingo (1972) set the four-factor balancing test for Sixth Amendment speedy-trial claims." loading="lazy" />
+<figcaption>The U.S. Supreme Court building in Washington, D.C. Barker v. Wingo (1972) set the four-factor balancing test for Sixth Amendment speedy-trial claims.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Sixth Amendment -- Constitutional Right
 
 **Barker v. Wingo, 407 U.S. 514 (1972):** The Supreme Court established a four-factor balancing test for evaluating constitutional speedy trial claims:
@@ -111,6 +117,11 @@ State speedy trial provisions vary significantly. Some states impose specific ti
 
 Germany guarantees the right to trial within a reasonable time through the Beschleunigungsgrundsatz (acceleration principle), derived from the Rechtsstaatsprinzip (rule of law principle) under Article 20(3) of the Basic Law and the reasonable time guarantee of Article 6(1) ECHR, which has been incorporated into German domestic law through the ECHR's status as a federal statute and the Federal Constitutional Court's directive that the ECHR be used as an interpretive guide for fundamental rights.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg" alt="The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe. It treats excessive length of criminal proceedings as a rule-of-law violation that can require sentence reductions." loading="lazy" />
+<figcaption>The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe. It treats excessive length of criminal proceedings as a rule-of-law violation that can require sentence reductions.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Acceleration Requirement in Detention Cases (Beschleunigungsgebot in Haftsachen)
 
 For cases involving pretrial detention, the Federal Constitutional Court has imposed a particularly stringent acceleration requirement. The court must give priority to the case and schedule hearings at the earliest possible date. Failure to comply may result in the release of the detained person:
@@ -136,6 +147,11 @@ German courts generally resolve criminal cases considerably faster than courts i
 ### ECHR Article 6(1) -- "Reasonable Time"
 
 Article 6(1) provides that "everyone is entitled to a fair and public hearing within a reasonable time by an independent and impartial tribunal." This provision has generated the largest volume of ECHR case law of any Convention right, with hundreds of judgments finding violations across virtually every member state.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights. Under Article 6(1), excessive length of proceedings is among the most frequent violations it finds, as in Rumpf v. Germany (2010)." loading="lazy" />
+<figcaption>Courtroom of the European Court of Human Rights. Under Article 6(1), excessive length of proceedings is among the most frequent violations it finds, as in Rumpf v. Germany (2010).<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### Assessment Criteria
 

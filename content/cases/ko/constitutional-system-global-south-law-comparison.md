@@ -4,7 +4,8 @@ name: "헌법 체계: 글로벌 사우스 법적 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법적 분석", "비교법", "헌법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Supreme_Court_of_India_front_view_06.jpg/1280px-Supreme_Court_of_India_front_view_06.jpg"
+imageCredit: "Pinakpani, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_front_view_06.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Comparative_constitutional_law"
 lastUpdated: "2026-03-17"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-17"
 ### 헌법 체계
 
 중국의 헌법 체계는 자유주의 입헌주의와 근본적으로 다른 패러다임 내에서 작동하며, Jiang Shigong과 Qiang Shigong 같은 학자들이 "당-국가 입헌주의"(党国宪政)라 칭하는 체계로, CPC의 영도적 역할은 단순한 정치적 관행이 아니라 제1조 제2항(2018년 개정)에 명시된 헌법 규범이다: "중국 특색 사회주의의 가장 본질적인 특징은 중국공산당의 영도이다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Great_Hall_of_the_People_%2854135740967%29.jpg/1280px-Great_Hall_of_the_People_%2854135740967%29.jpg" alt="베이징의 인민대회당" loading="lazy" />
+<figcaption>전국인민대표대회는 인민대회당에서 열리며, 헌법 심사 권한은 법원이 아니라 전국인민대표대회 상무위원회에 있다.<span class="credit">xiquinhosilva, <a href="https://commons.wikimedia.org/wiki/File:Great_Hall_of_the_People_(54135740967).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **중화인민공화국 헌법(中华人民共和国宪法, 1982년):** 1949년 이후 네 번째인 현행 헌법은 1982년 12월 4일에 채택되었으며, 다섯 차례(1988, 1993, 1999, 2004, 2018) 개정되었다. 주요 구조적 특징은 다음과 같다:
 
@@ -66,6 +72,11 @@ lastUpdated: "2026-03-17"
 
 대법원의 Kesavananda Bharati v. State of Kerala, AIR 1973 SC 1461(13인 재판부, 7대 6 다수) 판결은 제368조에 따른 의회의 개정 권한이 묵시적 제한에 따른다고 확립하였다: 개정은 헌법의 "기본 구조"를 파괴할 수 없다. 헌법 자체에 문언적 근거가 없는 이 원칙은 Sudhir Krishnaswamy 같은 학자들에 의해 "탈식민지 법 역사에서 가장 중요한 헌법적 발전"으로 묘사되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="뉴델리 인도 대법원 중앙동" loading="lazy" />
+<figcaption>인도 대법원은 13명의 대법관이 참여한 Kesavananda Bharati v. State of Kerala 판결(1973)에서 헌법 개정으로 헌법의 기본구조를 파괴할 수 없다고 판시했다.<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 기본 구조에는 (후속 판례에서 상세히 설명된 바와 같이) 다음이 포함된다: 헌법의 최고성, 공화적·민주적 정부 형태, 세속적 성격, 권력분립, 연방적 성격, 인도의 주권과 통합, 개인의 존엄성(Minerva Mills v. Union of India, AIR 1980 SC 1789), 국가의 통합과 일체성, 사법심사(L. Chandra Kumar v. Union of India, AIR 1997 SC 1125), 법치주의.
 
 ### 공익소송(PIL)
@@ -81,6 +92,11 @@ lastUpdated: "2026-03-17"
 ### 남아프리카공화국: 변혁적 입헌주의
 
 남아프리카공화국 헌법, 1996년(Act 108 of 1996)은 Karl Klare가 1998년 주요 논문에서 "변혁적 입헌주의"라 묘사한 것을 대표한다 -- 민주적, 참여적, 평등주의적 방향으로 국가의 정치적·사회적 제도와 권력관계를 변혁하는 데 전념하는 헌법의 제정, 해석 및 집행의 장기적 프로젝트이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="요하네스버그 컨스티튜션 힐의 남아프리카공화국 헌법재판소" loading="lazy" />
+<figcaption>옛 교도소 부지인 요하네스버그 컨스티튜션 힐에 세워진 남아공 헌법재판소는 1996년 헌법과 사법심사가 가능한 사회경제적 권리를 실현한다.<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **권리장전 (제2장):** 제7조-제39조는 광범위한 권리를 열거하며, 사법적으로 집행 가능한 사회경제적 권리를 포함하는 것으로 주목할 만하다:
 
@@ -104,6 +120,11 @@ lastUpdated: "2026-03-17"
 ### 브라질: 시민 헌법
 
 1988년 10월 5일의 Constituicao Federal은 시민사회로부터 60,000건 이상의 개정안이 제출되는 등 상당한 국민 참여를 포함하는 제헌의회 과정을 거쳐 공포되었다. 제헌의회 의장 Ulysses Guimaraes는 이를 "시민 헌법"(Constituicao Cidada)이라 명명하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg/1280px-Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg" alt="브라질리아의 브라질 연방대법원 야경" loading="lazy" />
+<figcaption>브라질리아의 연방대법원(Supremo Tribunal Federal)은 1988년 '시민 헌법'의 수호자이다.<span class="credit">Falcão Alado, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_por_Henrique_Goldenstein_(01).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **주요 특징:**
 
@@ -141,6 +162,11 @@ Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 (UUD 1945)는 원래 �
 ### 필리핀: 마르코스 이후 입헌주의
 
 필리핀공화국 1987년 헌법은 마르코스 독재를 종식시킨 1986년 2월 피플 파워 혁명에 뒤이어 1987년 2월 2일 국민투표로 비준되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/EDSA_People_Power_historical_marker.jpg" alt="'EDSA 피플 파워' 역사 표지판" loading="lazy" />
+<figcaption>마르코스 독재를 끝내고 1987년 헌법으로 이어진 1986년 2월 피플 파워 혁명을 기리는 역사 표지판.<span class="credit">Kej Andrés (Ryomaandres), <a href="https://commons.wikimedia.org/wiki/File:EDSA_People_Power_historical_marker.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **주요 특징:**
 

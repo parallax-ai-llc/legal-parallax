@@ -4,7 +4,8 @@ name: "Judicial Independence: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Judicial Systems"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg"
+imageCredit: "Subhashish Panigrahi, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Judicial_independence"
 lastUpdated: "2026-03-17"
@@ -38,6 +39,11 @@ China's judiciary operates as a component of the people's democratic dictatorshi
 **Judicial Reform under the Fourth and Fifth Plenum Programs:** The Fourth Plenum of the 18th CPC Central Committee (2014) adopted a "Decision on Major Issues Concerning Comprehensively Promoting Rule of Law" (中共中央关于全面推进依法治国若干重大问题的决定), introducing reforms including circuit courts of the SPC, cross-administrative-region courts, the judge quota system, and measures to de-link judicial budgets and personnel from local governments. These reforms aim to reduce local protectionism (地方保护主义) in adjudication without altering the fundamental Party-state-judiciary relationship.
 
 **National Supervisory Commission (国家监察委员会, NSC):** Established by constitutional amendment in 2018 and operationalized by the Supervision Law (监察法, 2018), the NSC exercises supervisory authority over all persons exercising public power, including judges. The NSC merged the functions of the Ministry of Supervision, the National Bureau of Corruption Prevention, and the procuratorate's duty crime investigation function, creating a comprehensive anti-corruption supervision apparatus that operates under CPC discipline inspection commission leadership.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supreme_People%27s_Court_in_Beijing.jpg/1280px-Supreme_People%27s_Court_in_Beijing.jpg" alt="Supreme People's Court building in Beijing" loading="lazy" />
+<figcaption>The Supreme People's Court in Beijing, the apex of China's people's court system.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Supreme_People's_Court_in_Beijing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Judicial Interpretation Power
 
@@ -85,6 +91,11 @@ The JSC interview process is public and has generated controversy, particularly 
 - **S v. Makwanyane, 1995 (3) SA 391 (CC):** The Court (per Chaskalson P) abolished the death penalty, applying Section 11 (right to life) and Section 12 (right to human dignity), with each justice writing a separate concurrence exploring ubuntu (African communal philosophy) as a constitutional value.
 - **Glenister v. President of the Republic of South Africa, 2011 (3) SA 347 (CC):** The Court held that the Constitution requires an anti-corruption entity that has adequate structural and operational independence, drawing on international obligations under the UN Convention against Corruption.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="Constitutional Court of South Africa on Constitution Hill, Johannesburg" loading="lazy" />
+<figcaption>The Constitutional Court of South Africa on Constitution Hill in Johannesburg, built on the site of a former prison.<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Nigeria: Judicial Independence Under Pressure
 
 The Nigerian judiciary, operating under the 1999 Constitution, faces structural challenges including executive dominance in funding, delayed appointment processes, and allegations of corruption.
@@ -109,6 +120,11 @@ The Supremo Tribunal Federal (STF), established in its current form by the 1988 
 
 **Monocratic Decisions (Decisoes Monocraticas):** A distinctive and controversial feature of STF practice is the extensive use of individual justice decisions, including monocratic injunctions that can suspend legislation or government acts before the full tribunal deliberates. Critics argue this practice undermines collegiality and predictability.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg/1280px-Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg" alt="Supremo Tribunal Federal building in Brasília" loading="lazy" />
+<figcaption>The Supremo Tribunal Federal on the Praça dos Três Poderes in Brasília.<span class="credit">Falcão Alado, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_por_Henrique_Goldenstein_(01).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Colombia: The Corte Constitucional
 
 The Corte Constitucional, established by the 1991 Constitution, comprises nine magistrates serving non-renewable eight-year terms, elected by the Senate from terna (three-candidate slates) presented by the President, the Supreme Court of Justice, and the Council of State.
@@ -117,9 +133,19 @@ The Corte Constitucional, established by the 1991 Constitution, comprises nine m
 
 **The Tutela Revolution:** The Corte Constitucional reviews selected tutela decisions from all courts (approximately 2.7 million tutela actions were filed in 2022 alone), using individual cases to develop constitutional doctrine. In Sentencia SU-559 de 1997, the Court established the "unconstitutional state of affairs" (estado de cosas inconstitucional, ECI) doctrine, enabling structural remedies for systemic rights violations, applied subsequently to internally displaced persons (T-025 de 2004), the prison system (T-153 de 1998), and the health system (T-760 de 2008).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Palacio_de_Justicia_de_Colombia%2C_Bogot%C3%A1.jpg/1280px-Palacio_de_Justicia_de_Colombia%2C_Bogot%C3%A1.jpg" alt="Palacio de Justicia on Plaza de Bolívar in Bogotá" loading="lazy" />
+<figcaption>The Palacio de Justicia in Bogotá, seat of Colombia's high courts including the Corte Constitucional.<span class="credit">Bernard Gagnon, <a href="https://commons.wikimedia.org/wiki/File:Palacio_de_Justicia_de_Colombia,_Bogot%C3%A1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Mexico: The SCJN and the 2021 Reform
 
 The Suprema Corte de Justicia de la Nacion (SCJN) underwent significant transformation through the 1994 constitutional reform that reduced its size from 26 to 11 ministers, introduced abstract review (acciones de inconstitucionalidad and controversias constitucionales), and strengthened judicial independence. Ministers serve 15-year terms. The controversial 2024 judicial reform under President Lopez Obrador proposed popular election of federal judges, generating significant domestic and international debate about the relationship between democratic accountability and judicial independence.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/Suprema_Corte_de_Justicia_de_la_Naci%C3%B3n_-_M%C3%A9xico.jpg" alt="Building of the Suprema Corte de Justicia de la Nación in Mexico City" loading="lazy" />
+<figcaption>The Suprema Corte de Justicia de la Nación in Mexico City.<span class="credit">Fernando Braulio Del Prado Monroy, <a href="https://commons.wikimedia.org/wiki/File:Suprema_Corte_de_Justicia_de_la_Naci%C3%B3n_-_M%C3%A9xico.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ## Southeast Asia (Indonesia and Philippines)
 
@@ -130,6 +156,11 @@ The Constitutional Court (Mahkamah Konstitusi, MK), operational since August 200
 **Institutional Independence and Crisis:** The MK's early years under Chief Justice Jimly Asshiddiqie (2003-2008) established a strong reputation for independence. However, the October 2013 arrest of Chief Justice Akil Mochtar by the Corruption Eradication Commission (KPK) on charges of bribery in election dispute cases severely damaged institutional credibility. The episode led to emergency government regulation (Perpu No. 1/2013, later ratified as Law No. 4/2014) establishing a Judicial Ethics Advisory Panel to vet MK candidates.
 
 **Judicial Activism:** The MK has developed innovative remedial techniques including conditionally constitutional decisions (putusan konstitusional bersyarat), which declare a statute constitutional only if interpreted or applied in a particular way, and conditionally unconstitutional decisions (putusan inkonstitusional bersyarat), which declare a statute unconstitutional unless certain conditions are met. In Decision No. 46/PUU-VIII/2010, the MK expanded children's rights by declaring provisions of the Marriage Law (Law No. 1/1974) conditionally unconstitutional to the extent they did not recognize the civil relationship between children born outside of marriage and their biological fathers.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Mahkamah_Konstitusi.jpg" alt="Constitutional Court of Indonesia building in Jakarta" loading="lazy" />
+<figcaption>The Mahkamah Konstitusi, Indonesia's Constitutional Court, in Jakarta.<span class="credit">Dimas Ardian, <a href="https://commons.wikimedia.org/wiki/File:Mahkamah_Konstitusi.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Philippines: The Supreme Court
 
@@ -142,6 +173,11 @@ The Supreme Court of the Philippines, comprising a Chief Justice and fourteen As
 - **Lagman v. Medialdea (G.R. No. 231658, 2017):** The Court reviewed President Duterte's martial law declaration in Mindanao, finding sufficient factual basis for its proclamation but asserting the Court's power of review.
 
 **Independence Challenges:** The impeachment and removal of Chief Justice Renato Corona in 2012, the first successful impeachment in Philippine history, was seen by some as an assertion of congressional accountability over the judiciary and by others as political retribution for the Court's decision in Hacienda Luisita Inc. v. Presidential Agrarian Reform Council (G.R. No. 171101, 2011), which ordered the distribution of the Cojuangco-Aquino family's sugar estate.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Supreme_Court_-_close-up_%28Padre_Faura%2C_Ermita%2C_Manila%29%282018-04-26%29.jpg/1280px-Supreme_Court_-_close-up_%28Padre_Faura%2C_Ermita%2C_Manila%29%282018-04-26%29.jpg" alt="Supreme Court of the Philippines on Padre Faura Street, Manila" loading="lazy" />
+<figcaption>The Supreme Court of the Philippines on Padre Faura Street in Manila.<span class="credit">Patrickroque01, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_-_close-up_(Padre_Faura,_Ermita,_Manila)(2018-04-26).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

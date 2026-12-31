@@ -4,7 +4,8 @@ name: "Paternity: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Family Law", "Civil Law", "Genetic Science and Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/DNA_Overview.png"
+imageCredit: "Michael Ströck, <a href=\"https://commons.wikimedia.org/wiki/File:DNA_Overview.png\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paternity_law"
 lastUpdated: "2026-03-11"
@@ -41,6 +42,11 @@ This presumption operates as a strong legal rule, not merely an evidentiary infe
 ### Constitutional Court Intervention (2015)
 
 The Constitutional Court (헌법재판소) in Decision 2013헌마623 (2015) examined the constitutionality of Article 847(1), which imposed a strict two-year limitation period for legitimacy denial actions, running from the date the husband learned of the child's birth. The Court declared the provision unconstitutional insofar as it barred challenges by persons who discovered non-paternity after the two-year period. The Court held that the absolute time bar violated the right to dignity and the pursuit of happiness (Article 10) and the right to family life (Article 36(1)) of the Constitution.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="The Constitutional Court of Korea in Jae-dong, Seoul." loading="lazy" />
+<figcaption>The Constitutional Court of Korea in Jae-dong, Seoul.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 Following this decision, the Civil Act was amended to allow legitimacy denial actions beyond the two-year period when:
 - The husband did not know that the child was not biologically his during the original limitation period
@@ -87,6 +93,11 @@ Paternity law in the United States is governed by state law, with the Uniform Pa
 
 **Michael H. v. Gerald D., 491 U.S. 110 (1989):** The Supreme Court upheld California's marital presumption against a due process challenge by the biological father. The plurality opinion by Justice Scalia held that the putative biological father did not have a constitutionally protected liberty interest in establishing paternity where the mother was married to another man and the marital family was intact. This decision established that states may constitutionally prioritize the marital family unit over biological truth.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court, which upheld the marital presumption of paternity in Michael H. v. Gerald D. (1989)." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which upheld the marital presumption of paternity in Michael H. v. Gerald D. (1989).<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Voluntary Acknowledgment of Paternity (VAP)
 
 The Personal Responsibility and Work Opportunity Reconciliation Act of 1996 (PRWORA) requires all states to establish voluntary paternity acknowledgment programs. A signed VAP, once filed with the state vital records office, has the force of a court judgment establishing paternity. Federal law provides a 60-day rescission period (42 U.S.C. Section 666(a)(5)(D)(ii)), after which the acknowledgment may be challenged only on the basis of fraud, duress, or material mistake of fact.
@@ -127,6 +138,11 @@ Introduced in 2008, BGB Section 1598a establishes a right to clarification of bi
 
 **BVerfG Decision (1 BvR 1493/96, April 9, 2003):** The Federal Constitutional Court held that the complete exclusion of the biological father from any possibility of establishing a legal relationship with his child violated Articles 6(2) (parental rights) and 2(1) with 1(1) (general personality right) of the Grundgesetz. This led to the 2004 amendment allowing biological fathers to challenge existing paternity, but only if no social-family relationship (sozial-familiäre Beziehung) exists between the child and the legal father.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="The Federal Constitutional Court of Germany (Bundesverfassungsgericht) in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Constitutional Court of Germany (Bundesverfassungsgericht) in Karlsruhe.<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BVerfG Decision (1 BvR 1154/10, February 25, 2015):** The Court confirmed that the biological father has a right to establish contact with the child under Article 6(2) GG, even without legal paternity, if contact serves the child's best interests.
 
 ### Prevention of Sham Acknowledgments
@@ -138,6 +154,11 @@ Section 1597a BGB, introduced in 2017, empowers the registration authority (Stan
 ### ECHR Article 8 Jurisprudence
 
 The ECHR has developed extensive paternity-related jurisprudence under Article 8:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Rasmussen v. Denmark (Application No. 8777/79, November 28, 1984):** The Court found no violation of Article 14 in Denmark's differential time limits for paternity challenges by mothers and fathers, though the narrow margin (10-8) signaled evolving standards.
 

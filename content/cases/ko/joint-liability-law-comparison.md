@@ -4,7 +4,8 @@ name: "연대책임: 국가 간 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "불법행위법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Bern_Lady_Justice.JPG/1280px-Bern_Lady_Justice.JPG"
+imageCredit: "Hans Gieng (statue); photo by Yannismarou, <a href=\"https://commons.wikimedia.org/wiki/File:Bern_Lady_Justice.JPG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Joint_and_several_liability"
 lastUpdated: "2026-03-16"
@@ -56,6 +57,11 @@ lastUpdated: "2026-03-16"
 
 **대법원 2009다66549 판결(2010년 4월 29일):** 다수 배출원이 관여된 환경오염 사건에서의 연대책임을 다루었다. 재판부는 오염 손해가 불가분이고 다수 공장의 결합된 배출에 의해 야기된 경우, 각 배출원의 총 오염 수준에 대한 개별 기여도에 관계없이 모든 배출원이 제760조 제1항에 따라 연대하여 책임을 진다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동 대법원 청사" loading="lazy" />
+<figcaption>서울 서초동 대법원 청사. 민법 제760조 공동불법행위책임에 관한 판례를 형성해 왔다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 국가배상
 
 국가배상법 제2조에 따라 국가와 위법행위를 한 공무원은 피해자에 대해 연대하여 배상 책임을 진다. 제2조 제2항은 고의 또는 중과실로 행위한 공무원에 대한 국가의 구상권을 규정한다.
@@ -91,6 +97,11 @@ lastUpdated: "2026-03-16"
 - **CERCLA 제107(a)조(42 U.S.C. 제9607(a)조):** 잠재적 책임 당사자(PRPs)에게 환경오염 정화 비용에 대한 연대책임을 부과하며, Burlington Northern & Santa Fe Railway Co. v. United States, 556 U.S. 599(2009)에서 분할 가능성을 항변으로 인정하였다.
 - **제10(b)조/Rule 10b-5(증권):** 1995년 사적증권소송개혁법(PSLRA)은 고의로 행위하지 않은 증권사기 피고에 대해 연대책임을 비례적 책임으로 대체하면서, 고의 위반자에 대해서만 연대책임을 유지하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 건물" loading="lazy" />
+<figcaption>미국 연방대법원. Burlington Northern 사건(2009)에서 CERCLA 연대책임에 대한 항변으로 손해의 가분성을 인정했다.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -108,6 +119,11 @@ lastUpdated: "2026-03-16"
 **BGB 제426조 -- 내부 관계(Ausgleichspflicht, Forderungsübergang):** 핵심적인 내부 배분 조항. 제426조 제1항은 "달리 정함이 있지 않는 한"(ein anderes bestimmt ist) 균등 부담 원칙을 확립하며, 불법행위 사건에서는 비례적 과실 배분으로 이어진다. 제426조 제2항은 법정 대위(cessio legis)를 규정한다.
 
 **BGB 제840조 -- 다수 불법행위자의 책임:** "수인이 불법행위에 기한 손해에 대해 병존적으로 책임을 지는 경우, 그들은 연대채무자로서 책임을 진다." 이 조항은 병행 불법행위자에 대해 자동적으로 Gesamtschuld 체제를 발동시킨다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(Bundesgerichtshof)" loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH). 독일 최고 민사법원으로 민법 제421~426조의 연대채무(Gesamtschuld) 법리를 발전시켜 왔다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 교리적 발전
 
@@ -143,6 +159,11 @@ lastUpdated: "2026-03-16"
 **Alisic and Others v. Bosnia and Herzegovina, Croatia, Serbia, Slovenia, and the Former Yugoslav Republic of Macedonia(신청 번호 60642/08, 대재판부, 2014):** 대재판부는 예금자가 기존 외화 예금에 접근할 권리를 보장할 책임이 다수의 승계 국가에 공동으로 있다고 판시하면서, 국가 책임 맥락에서 연대책임에 유사한 원칙을 적용하였다.
 
 **Varga and Others v. Hungary(신청 번호 14097/12 등, 2015):** 교도소 과밀 수용의 체계적 문제를 다루면서 헝가리의 제3조 위반을 인정하였다. 엄밀한 의미의 연대책임 사건은 아니지만, 체계적 손해에 대해 단일 책임 주체에 포괄적 책임을 부과하는 재판소의 의지를 보여준다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 인권궁" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소. 대재판부는 Ališić 사건(2014)에서 여러 승계국가의 책임을 인정했다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 준거법
 

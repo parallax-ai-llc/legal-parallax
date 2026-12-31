@@ -4,7 +4,8 @@ name: "마약류 소지: 국가 간 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "마약 정책", "공중보건법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Cannabis_sativa_plant_%284%29.JPG/1280px-Cannabis_sativa_plant_%284%29.JPG"
+imageCredit: "Chmee2, <a href=\"https://commons.wikimedia.org/wiki/File:Cannabis_sativa_plant_(4).JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Drug_possession"
 lastUpdated: "2026-03-11"
@@ -99,6 +100,11 @@ lastUpdated: "2026-03-11"
 
 **United States v. Booker, 543 U.S. 220 (2005):** 주로 양형 사건이었으나 Booker는 연방 양형 기준을 필수가 아닌 권고적으로 만들어 판사에게 마약 소지 양형에 있어 더 큰 재량을 부여하였다. 이 판결은 특히 개별 사정에 기반한 기준 범위 이탈을 허용하여 마약 사건에 영향을 미쳤다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="Gonzales v. Raich(2005)에서 의회가 자가 재배 의료용 대마까지 금지할 수 있다고 판시한 미국 연방대법원" loading="lazy" />
+<figcaption>Gonzales v. Raich(2005)에서 의회가 자가 재배 의료용 대마까지 금지할 수 있다고 판시한 미국 연방대법원<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 양형 개혁 동향
 
 미국 양형위원회는 2025년 12월 2026년 연방 양형 기준 개정안을 발표하여 마약 범죄 형량을 재조정하는 다년간의 추세를 이어갔다. 비폭력 마약 소지 범죄자를 감독 하의 치료 프로그램으로 전환하는 약물 법원은 50개 주 모두에서 운영되며, 전통적 수감에 비해 재범률 감소를 입증하였다.
@@ -166,6 +172,11 @@ BtMG 제35조는 약물 의존 범죄자가 투옥 대신 약물 치료를 받�
 
 **BVerfG 2 BvL 8/22 (2023):** 연방헌법재판소는 대마 범죄화의 합헌성에 관한 법원의 위헌법률심판 제청을 절차적 사유로 부적법 각하하면서, 대마법의 입법 절차가 이미 진행 중인 상황에서 1994년 대마 결정을 재검토하는 것을 거부하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20200909091131.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20200909091131.jpg" alt="1994년 대마 결정에서 개인 사용 목적의 소량 소지 사건은 기소하지 않도록 요구한 독일 연방헌법재판소" loading="lazy" />
+<figcaption>1994년 대마 결정에서 개인 사용 목적의 소량 소지 사건은 기소하지 않도록 요구한 독일 연방헌법재판소<span class="credit">DrHackbert, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20200909091131.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR 및 EU
 
 ### EU 기본결정 2004/757/JHA
@@ -201,6 +212,11 @@ BtMG 제35조는 약물 의존 범죄자가 투옥 대신 약물 치료를 받�
 **제5조(자유권):** 경미한 마약 소지 범죄에 대한 미결 구금은 제5조의 비례성 요건에 부합하여야 한다. 적절한 사법적 심사 없이 단순 소지에 대한 장기 구금은 자의적 자유 박탈에 해당할 수 있다.
 
 **제14조(차별 금지):** 마약 소지법의 차별적 집행 -- 특정 민족적, 인종적 또는 사회적 집단을 불균형적 기소 대상으로 삼는 것 -- 은 다른 협약 권리와 결합하여 제14조에 해당할 수 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 인권궁" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 인권궁<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 회원국 접근법의 다양성
 

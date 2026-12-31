@@ -4,7 +4,8 @@ name: "미성년자 해방: 관할권간 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["가족법", "청소년법", "시민권"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg/1280px-B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg"
+imageCredit: "unknown graphic artist, <a href=\"https://commons.wikimedia.org/wiki/File:B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emancipation_of_minors"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-11"
 ### 헌법적 차원
 
 헌법재판소는 투표 연령(2017헌마1264) 및 교육권에 관한 여러 결정에서 미성년자의 권리 범위를 검토한 바 있다. 해방을 직접 다루지는 않았으나, 이러한 결정들은 미성년자의 헌법적 인격성과 자율적 의사결정 능력에 대한 인식이 발전하고 있음을 반영한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="서울 재동의 헌법재판소 청사." loading="lazy" />
+<figcaption>서울 재동의 헌법재판소 청사.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## 미국
 
@@ -174,6 +180,11 @@ lastUpdated: "2026-03-11"
 
 **제5조(발달하는 능력):** 당사국은 협약에서 인정된 권리의 행사에 있어 아동의 발달하는 능력에 부합하는 방식으로 적절한 지도와 안내를 제공할 부모의 책임, 권리, 의무를 존중하여야 한다. 이 원칙은 이분법적 해방보다 단계적 자율성을 지지한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Stamp_of_Kazakhstan_-_25_years_of_signing_the_Convention_of_the_Rights_of_the_Child_%282019%29.png" alt="카자흐스탄의 유엔 아동권리협약 서명 25주년 기념우표(2019)." loading="lazy" />
+<figcaption>카자흐스탄의 유엔 아동권리협약 서명 25주년 기념우표(2019).<span class="credit">Kazakh Post, <a href="https://commons.wikimedia.org/wiki/File:Stamp_of_Kazakhstan_-_25_years_of_signing_the_Convention_of_the_Rights_of_the_Child_(2019).png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **제12조(의견 청취권):** 자신의 견해를 형성할 능력이 있는 아동은 자신에게 영향을 미치는 모든 문제에 대해 자유롭게 의견을 표명할 권리를 보장받아야 하며, 아동의 견해에는 연령과 성숙도에 따라 적절한 비중이 부여되어야 한다.
 
 **제32조(경제적 착취):** 당사국은 아동이 경제적 착취로부터 보호받고 유해할 가능성이 있는 모든 근로로부터 보호받을 권리를 인정하며, 최저 근로 연령을 설정한다.
@@ -181,6 +192,11 @@ lastUpdated: "2026-03-11"
 ### 유럽인권협약 제8조
 
 유럽인권재판소는 여러 맥락에서 미성년자의 자율성을 다루어 왔다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권 빌딩." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권 빌딩.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Gillick v. West Norfolk and Wisbech Area Health Authority [1986] AC 112:** 유럽인권재판소 판례가 아닌 영국 판례이지만, 충분한 이해력과 지성을 갖춘 미성년자가 부모 동의 없이 의료에 동의할 수 있다는 Gillick 능력 원칙은 유럽인권재판소 판례에 영향을 미쳤으며 유럽평의회 회원국 전반에서 널리 인정되고 있다.
 

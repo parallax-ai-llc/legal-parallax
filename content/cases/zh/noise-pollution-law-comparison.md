@@ -4,7 +4,8 @@ name: "噪声污染：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["环境法", "公共卫生", "城市规划"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Qantas_b747_over_houses_arp.jpg/1280px-Qantas_b747_over_houses_arp.jpg"
+imageCredit: "Adrian Pingstone, <a href=\"https://commons.wikimedia.org/wiki/File:Qantas_b747_over_houses_arp.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Noise_regulation"
 lastUpdated: "2026-03-11"
@@ -49,6 +50,11 @@ lastUpdated: "2026-03-11"
 - 《住宅法》建立了楼层间噪声标准：冲击噪声（충격소음）对轻量冲击不得超过43 dB(A)，对重量冲击不得超过50 dB(A)
 - 韩国环境公社运营楼层间噪声邻里中心（층간소음 이웃사이센터），提供免费的调解和测量服务
 - 每年投诉超过40,000件，有多起因噪声纠纷引发暴力事件的高关注度刑事案件
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Wide_view_of_Nowon-gu_Apartment_buildings.jpg/1280px-Wide_view_of_Nowon-gu_Apartment_buildings.jpg" alt="韩国的高层公寓小区" loading="lazy" />
+<figcaption>多数住户与邻居共用楼板和墙体、楼层间噪音纠纷频发的韩国高层公寓小区。<span class="credit">Ox1997cow, <a href="https://commons.wikimedia.org/wiki/File:Wide_view_of_Nowon-gu_Apartment_buildings.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 环境纠纷调解
 
@@ -124,9 +130,19 @@ Verkehrslärmschutzverordnung（第16号BImSchV）建立了在道路和铁路建
 
 当超过限值时，必须由道路/铁路管理部门出资实施被动噪声保护（隔音）或主动措施（噪声屏障）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Wuppertal%2C_Juliusstr._13%2C_BAB-L%C3%A4rmschutzwand.jpg/1280px-Wuppertal%2C_Juliusstr._13%2C_BAB-L%C3%A4rmschutzwand.jpg" alt="德国高速公路旁的隔音墙" loading="lazy" />
+<figcaption>依据《联邦排放控制法第16号条例》（16. BImSchV）交通噪声标准修建的德国高速公路隔音墙（Lärmschutzwand）。<span class="credit">Im Fokus, <a href="https://commons.wikimedia.org/wiki/File:Wuppertal,_Juliusstr._13,_BAB-L%C3%A4rmschutzwand.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 飞机噪声（Fluglärmschutzgesetz）
 
 2007年修订的《飞机噪声保护法》（Fluglärmschutzgesetz, FlugLärmG）在机场周围建立了噪声保护区，规定了建筑限制和隔音要求。该法律根据等效连续声级的日间和夜间标准定义了两个保护区。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/L%C3%A4rmkarte_Flughafen_Frankfurt_am_Main.png" alt="法兰克福机场噪声地图" loading="lazy" />
+<figcaption>法兰克福机场噪声地图。《航空噪声防护法》（Fluglärmschutzgesetz）的防护区即依据此类噪声等值线划定。<span class="credit">Alexrk2, <a href="https://commons.wikimedia.org/wiki/File:L%C3%A4rmkarte_Flughafen_Frankfurt_am_Main.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 噪声地图
 

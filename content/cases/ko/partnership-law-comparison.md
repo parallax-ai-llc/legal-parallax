@@ -4,7 +4,8 @@ name: "조합법: 국가 간 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "기업조직법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg"
+imageCredit: "Sitacuisses, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Partnership"
 lastUpdated: "2026-03-16"
@@ -207,6 +208,11 @@ RUPA에 통합된 LLP 규정은 합명조합과 유한조합이 자격 확인서
 
 **설립의 자유(TFEU 제49-55조):** EU 조약은 설립의 권리를 보장하여, 한 회원국의 법률에 따라 설립된 조합이 EU 전역에서 운영할 수 있도록 한다. 그러나 조합법은 EU 차원에서 조화되지 않았으며, 한 회원국에서 설립된 조합이 다른 회원국에서 자동으로 인정되지는 않는다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="룩셈부르크의 유럽연합 사법재판소." loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소.<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **Centros, Uberseering, Inspire Art:** 설립의 자유에 관한 CJEU의 3부작 판결은 조합에 중요한 함의를 갖는다:
 
 - **Centros Ltd v. Erhvervs- og Selskabsstyrelsen (C-212/97, 1999):** 한 회원국에서 유효하게 설립된 회사(또는 조합)는 다른 회원국에 의해 인정되어야 한다
@@ -218,6 +224,11 @@ RUPA에 통합된 LLP 규정은 합명조합과 유한조합이 자격 확인서
 ### ECHR 판례법
 
 **결사의 자유(ECHR 제11조):** 사업 조합을 포함한 결사체를 설립할 권리는 ECHR 제11조에 의해 보호된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Sidiropoulos and Others v. Greece (Application No. 26695/95, 유럽인권재판소 1998년 7월 10일 판결):** 법원은 결사체를 설립할 권리에 조합 및 기타 사업 조직을 설립할 권리가 포함되며, 이 권리에 대한 제한은 법률에 의해 규정되고 민주사회에서 필요한 것이어야 한다고 판시했다.
 

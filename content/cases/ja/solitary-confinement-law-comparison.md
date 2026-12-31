@@ -4,7 +4,8 @@ name: "独房拘禁：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑事手続", "人権法", "矯正政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/ESP-cell.jpg/1280px-ESP-cell.jpg"
+imageCredit: "Thesab, <a href=\"https://commons.wikimedia.org/wiki/File:ESP-cell.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Solitary_confinement"
 lastUpdated: "2026-03-11"
@@ -75,6 +76,11 @@ lastUpdated: "2026-03-11"
 
 米国は民主主義国家の中で最も多くの個人を独房拘禁に置いており、その心理的害に関する証拠が蓄積され、国内外からの批判が高まっているにもかかわらず、この慣行は矯正制度に深く根付いている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Aerial_shot_of_Pelican_Bay_State_Prison%2C_taken_27-July-2009.jpg/1280px-Aerial_shot_of_Pelican_Bay_State_Prison%2C_taken_27-July-2009.jpg" alt="カリフォルニア州ペリカンベイ州立刑務所。Ashker v. Governor of California(2015年)の和解で特別保安棟での無期限の独居拘禁が終わった。" loading="lazy" />
+<figcaption>カリフォルニア州ペリカンベイ州立刑務所。Ashker v. Governor of California(2015年)の和解で特別保安棟での無期限の独居拘禁が終わった。<span class="credit">Jelson25, <a href="https://commons.wikimedia.org/wiki/File:Aerial_shot_of_Pelican_Bay_State_Prison,_taken_27-July-2009.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 規模
 
 司法統計局および権利擁護団体の調査は以下の推定を提供している：
@@ -120,6 +126,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツは人間の尊厳および社会復帰に対する憲法上のコミットメントに合致して、独房拘禁を厳しく制限している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Aerial_image_of_the_Stuttgart_prison_%28view_from_the_east%29.jpg/1280px-Aerial_image_of_the_Stuttgart_prison_%28view_from_the_east%29.jpg" alt="1970年代に赤軍派(RAF)のメンバーが厳格な隔離下で収容されたシュトゥットガルト・シュタムハイム刑務所。" loading="lazy" />
+<figcaption>1970年代に赤軍派(RAF)のメンバーが厳格な隔離下で収容されたシュトゥットガルト・シュタムハイム刑務所。<span class="credit">Carsten Steger, <a href="https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Stuttgart_prison_(view_from_the_east).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 憲法上の基盤
 
@@ -167,6 +178,11 @@ lastUpdated: "2026-03-11"
 ### ECHR第3条判例法
 
 **Ramirez Sanchez v. France [GC], Application No. 59450/00, 2006年7月4日判決：** 大法廷は「カルロス・ザ・ジャッカル」テロリストの長期独房拘禁（8年以上）を評価した。裁判所は具体的な状況（申立人がテレビ、新聞、弁護士との面会、および医療へのアクセスを有していたこと）において第3条違反を認定しなかったが、重要な原則を確立した：完全な感覚的・社会的隔離は非人道的取扱いに該当する、長期の独房拘禁は好ましくない、受刑者自身の行為に対応するものでない形態の独房拘禁はとりわけ厳密に精査されなければならない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Cellule_du_quartier_d%27isolement_de_la_prison_Jacques-Cartier%2C_%C3%A0_travers_le_judas%2C_Rennes%2C_France.jpg/1280px-Cellule_du_quartier_d%27isolement_de_la_prison_Jacques-Cartier%2C_%C3%A0_travers_le_judas%2C_Rennes%2C_France.jpg" alt="フランスの刑務所の隔離房。Ramirez Sanchez v. France(2006年)で欧州人権裁判所は長年の独居拘禁を第3条に照らして審査した。" loading="lazy" />
+<figcaption>フランスの刑務所の隔離房。Ramirez Sanchez v. France(2006年)で欧州人権裁判所は長年の独居拘禁を第3条に照らして審査した。<span class="credit">Édouard Hue (User:EdouardHue), <a href="https://commons.wikimedia.org/wiki/File:Cellule_du_quartier_d%27isolement_de_la_prison_Jacques-Cartier,_%C3%A0_travers_le_judas,_Rennes,_France.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Ahmad v. Turkey, Application No. 9684/05, 2014年12月16日判決：** 裁判所は不十分な換気、採光、および衛生を伴う小さな独房での約5ヶ月の独房拘禁に屋外運動および通信の制限が加わった状態が第3条に違反すると認定した。
 

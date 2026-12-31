@@ -4,7 +4,8 @@ name: "표현의 자유: 글로벌 사우스 법률 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "헌법적 권리"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Supreme_Court_of_India_front_view_05.jpg/1280px-Supreme_Court_of_India_front_view_05.jpg"
+imageCredit: "Pinakpani, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_front_view_05.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_speech_by_country"
 lastUpdated: "2026-03-17"
@@ -81,6 +82,11 @@ Shreya Singhal v. Union of India (AIR 2015 SC 1523)의 획기적 판결에서 �
 
 남아프리카공화국 헌법(1996) 제16조(1)은 "언론 및 기타 미디어의 자유", "정보나 아이디어를 수신하거나 전달할 자유", "예술적 창의성의 자유", "학문의 자유와 과학적 연구의 자유"를 포함한 표현의 자유를 보장한다. 제16조(2)는 전쟁 선전, 임박한 폭력 선동, 그리고 "인종, 민족, 성별 또는 종교에 기반하며 해를 끼치도록 선동하는 증오의 옹호"를 명시적으로 예외로 규정한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="요하네스버그 헌법언덕의 남아프리카공화국 헌법재판소" loading="lazy" />
+<figcaption>요하네스버그 헌법언덕의 남아프리카공화국 헌법재판소<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 헌법재판소의 Islamic Unity Convention v. Independent Broadcasting Authority (2002 (4) SA 294 (CC)) 결정은 혐오표현 규제가 합법적 표현을 위축시키지 않도록 좁게 해석되어야 한다고 확립했다. Laugh It Off Promotions CC v. SAB International (2006 (1) SA 144 (CC))에서 법원은 상표 보호가 자유로운 표현 행사로서의 패러디권을 무시할 수 없다고 판시했다.
 
 Qwelane v. South African Human Rights Commission (2021 (6) SA 579 (CC))의 전환점적 사건은 평등촉진 및 불공정차별방지법(PEPUDA, 2000)(평등법) 제10조를 다루었다. 언론인 Jon Qwelane은 2008년 동성애 혐오적 칼럼을 게재했다. 헌법재판소는 원래의 제10조가 과도하게 광범위하여 위헌이라고 판단했지만, "해를 끼치려는 명확한 의도를 보여주거나, 해를 선동하거나, 증오를 조장하거나 전파하는 것으로 합리적으로 해석될 수 있는" 표현을 금지하는 대독(reading-in)을 발령했다. 법원은 맥락, 화자와 청중의 정체성, 표현의 내용 및 그 예상 영향을 포함하는 4단계 심사를 개발했다.
@@ -102,6 +108,11 @@ Qwelane v. South African Human Rights Commission (2021 (6) SA 579 (CC))의 전�
 ### 브라질 헌법적 체계
 
 브라질 1988년 헌법(Constituicao Federal, CF)은 광범위한 언론 보호를 제공한다. 제5조(IV)는 "사상의 자유로운 표현을 보장하되 익명은 금지"하며, 제5조(IX)는 "검열이나 허가와 무관하게 지적, 예술적, 과학적 및 커뮤니케이션 활동의 자유로운 표현"을 보장하고, 제5조(XIV)는 "정보에 대한 접근"을 보장한다. 제220조는 "사상의 표현, 창작, 표현 및 정보는 어떤 형태, 과정 또는 수단으로든 어떠한 제한도 받지 않는다"고 규정하며, 미성년자 보호(제220조 제3항) 및 광고 규제(제220조 제4항)에 관한 헌법적 조항에만 종속된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Supremo_Tribunal_Federal_em_Bras%C3%ADlia.JPG/1280px-Supremo_Tribunal_Federal_em_Bras%C3%ADlia.JPG" alt="브라질리아의 브라질 연방대법원(STF)" loading="lazy" />
+<figcaption>브라질리아의 브라질 연방대법원(STF)<span class="credit">Joehawkins, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_em_Bras%C3%ADlia.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 연방대법원(STF)은 ADPF 130 (2009)에서 군사 시대의 법률인 1967년 언론법(Lei de Imprensa, 법률 제5,250/1967호) 전체를 1988년 헌법의 자유로운 표현에 대한 약속과 양립할 수 없다고 판단하여 폐지했다. ADI 4815 (2015)에서 STF는 전기 출판을 위해 전기 대상의 사전 승인이 필요하지 않다고 판시하며, 그러한 요건이 사전 검열의 위헌적 형태라고 판단했다.
 

@@ -4,7 +4,8 @@ name: "元宇宙监管：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "数字治理"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Virtual_reality_headset.jpg/1280px-Virtual_reality_headset.jpg"
+imageCredit: "FloppaIngénieur, <a href=\"https://commons.wikimedia.org/wiki/File:Virtual_reality_headset.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Metaverse"
 lastUpdated: "2026-03-16"
@@ -125,6 +126,11 @@ lastUpdated: "2026-03-16"
 - **《数字市场法》（Regulation (EU) 2022/1925）：** DMA的守门人义务——包括互操作性要求、禁止自我偏好和数据可携性——如果沉浸式平台被指定为守门人，可能会显著重塑元宇宙生态系统。欧盟委员会对核心平台服务的指定程序将确定DMA对具体元宇宙平台的适用。
 - **《数据法》（Regulation (EU) 2023/2854）：** 《数据法》关于数据共享和可携性的规定对元宇宙平台有直接影响，要求用户能够在平台之间访问和迁移其数据（包括用户生成内容和虚拟资产）。
 - **欧盟委员会虚拟世界倡议（2023年）：** 欧盟委员会发布了题为"关于Web 4.0和虚拟世界的欧盟倡议：在下一次技术转型中领先"（COM(2023) 442 final）的通讯，概述了基于开放性、互操作性和基本权利保护的欧洲虚拟世界治理战略。该倡议包括一个虚拟世界公民小组（2023-2024年），该小组就治理原则提出了建议。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="布鲁塞尔的欧盟委员会总部(贝尔莱蒙大楼)" loading="lazy" />
+<figcaption>布鲁塞尔的欧盟委员会总部(贝尔莱蒙大楼)<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 关键原则与指南
 

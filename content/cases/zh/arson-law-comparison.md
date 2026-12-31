@@ -4,7 +4,8 @@ name: "纵火罪：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "财产犯罪", "公共安全"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Sungnyemun_restored.jpg/1280px-Sungnyemun_restored.jpg"
+imageCredit: "Mark Froelich, <a href=\"https://commons.wikimedia.org/wiki/File:Sungnyemun_restored.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arson"
 lastUpdated: "2026-03-11"
@@ -28,6 +29,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 纵火罪由韩国刑法第十三章（"纵火罪和过失引起火灾罪"）第164条至第176条规范。处罚的严重程度主要取决于被焚财产的类型和是否有人居住。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Namdaemun_2008_fire-01.jpg/1280px-Namdaemun_2008_fire-01.jpg" alt="2008年2月10日纵火案导致木结构城楼大部分焚毁后次日的崇礼门。" loading="lazy" />
+<figcaption>2008年2月10日纵火案导致木结构城楼大部分焚毁后次日的崇礼门。<span class="credit">hojusaram, <a href="https://commons.wikimedia.org/wiki/File:Namdaemun_2008_fire-01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 | 条文 | 犯罪 | 刑罚 |
 |---------|---------|---------|
@@ -102,6 +108,11 @@ lastUpdated: "2026-03-11"
 
 德国纵火法编纂在Strafgesetzbuch (StGB)第二十八章第306条至第306f条。其结构反映了一个精心分级的体系，从财产犯罪到危及生命犯罪递进。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国最高民事和刑事法院——联邦最高法院（BGH）。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国最高民事和刑事法院——联邦最高法院（BGH）。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 #### 第306条——纵火（Brandstiftung）
 
 对他人财产中以下类别放火或通过放火全部或部分摧毁者，处1年以上10年以下监禁：建筑物或棚屋；工厂或技术设施，特别是机器；仓库或储存货物；机动车辆、轨道车辆、飞机或船舶；森林、荒地或沼泽；农业、营养或林业设施或产品。轻微案件：6个月至5年。
@@ -147,6 +158,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权公约
 
 ECHR不含专门将纵火定为犯罪的条款。相反，法院通过从实体公约权利衍生的积极义务的视角处理纵火问题。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 #### 第2条——生命权
 

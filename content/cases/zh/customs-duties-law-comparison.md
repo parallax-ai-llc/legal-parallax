@@ -4,7 +4,8 @@ name: "关税：跨法域比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "贸易法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Hamburg_Hafen_Containerterminal.jpg/1280px-Hamburg_Hafen_Containerterminal.jpg"
+imageCredit: "Raimond Spekking, <a href=\"https://commons.wikimedia.org/wiki/File:Hamburg_Hafen_Containerterminal.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Customs_duty"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 韩国的关税制度由《关税法》（관세법，Act No. 19929）、《关税税率表法》（관세율표）和大量下位法规管辖。韩国关税厅（관세청）隶属于企划财政部，负责关税征收、执法和边境管理。韩国关税税则遵循世界海关组织维护的协调制度，扩展为十位数国家编码（HSK）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Busan_Port_%281%29.jpg/1280px-Busan_Port_%281%29.jpg" alt="韩国釜山港的集装箱码头" loading="lazy" />
+<figcaption>釜山港是韩国最大的港口，也是关税厅依据《关税法》办理通关货物的主要门户。<span class="credit">Busan Metropolitan city, <a href="https://commons.wikimedia.org/wiki/File:Busan_Port_(1).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 关税结构
 
@@ -113,6 +119,11 @@ lastUpdated: "2026-03-16"
 
 **United States v. Mead Corp., 533 U.S. 218 (2001)：** 最高法院裁定CBP的关税分类裁定不享受Chevron尊重，但有权获得Skidmore尊重，确立了对海关分类决定进行司法审查的标准。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>美国最高法院在United States v. Mead Corp.案（2001年）中裁定，CBP的关税归类裁定适用Skidmore尊重而非Chevron尊重。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Algoma Steel Corp. v. United States, 865 F.2d 240 (Fed. Cir. 1989)：** 联邦巡回上诉法院确立了审查国际贸易委员会反倾销案件损害裁定的实质性证据标准。
 
 **Nippon Steel Corp. v. United States, 337 F.3d 1373 (Fed. Cir. 2003)：** 明确了审查商务部倾销幅度计算的标准，要求有实质性证据支持。
@@ -122,6 +133,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 作为欧盟成员国，德国不维持独立的关税税则。依据《欧盟运作条约》第207条，欧盟对关税事务拥有专属权限，即共同商业政策。《联盟关税法典》（UCC，Regulation 952/2013）取代了《共同体关税法典》（Regulation 2913/92），于2016年5月1日全面适用，提供了全面的法律框架。德国国内海关管理机构（Zoll）隶属于联邦财政部，运营四十三个主要海关办事处（Hauptzollämter）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="布鲁塞尔欧盟委员会总部贝尔莱蒙大楼" loading="lazy" />
+<figcaption>根据《欧盟运行条约》第207条，海关事务属于欧盟专属权限，自2016年5月1日起由《欧盟海关法典》（UCC）规范。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 欧盟共同对外关税
 
@@ -170,6 +186,11 @@ lastUpdated: "2026-03-16"
 
 世贸组织框架确立了管辖关税的多边规则：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Centre_William-Rappard_1.jpg/1280px-Centre_William-Rappard_1.jpg" alt="世界贸易组织总部日内瓦威廉·拉帕德中心" loading="lazy" />
+<figcaption>总部设在日内瓦威廉·拉帕德中心的世贸组织负责管理1994年《关贸总协定》和《海关估价协定》。<span class="credit">Jérémy Toma, <a href="https://commons.wikimedia.org/wiki/File:Centre_William-Rappard_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **GATT 1994第II条（减让表）：** 每个世贸组织成员在其减让表中约束其关税税率。适用税率可低于约束税率，但未经第XXVIII条规定的补偿或重新谈判不得超过约束税率。
 
 **世贸组织海关估价协定：** 确立交易价格方法为海关估价的主要依据，并规定五种替代方法。该协定要求估价决定的透明度、统一性和上诉权。
@@ -189,6 +210,11 @@ lastUpdated: "2026-03-16"
 ### 欧洲人权法院与关税执法
 
 **Agosi v. United Kingdom（申请号 9118/80，1986年）：** 法院裁定扣押和没收走私金币不违反《第一议定书》第1条，因为该干预符合法律规定且与控制进口的合法目的相称。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡法院在Agosi v. United Kingdom案（1986年）中认定，没收走私金币是对财产权的相称干预。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Air Canada v. United Kingdom（申请号 18465/91，1995年）：** 对用于毒品走私的飞机的海关扣押被认定为相称，即使航空公司并未直接参与犯罪活动。
 

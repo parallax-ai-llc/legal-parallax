@@ -4,7 +4,8 @@ name: "亲子关系法：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["家庭法", "民法", "遗传科学与法律"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/DNA_Overview.png"
+imageCredit: "Michael Ströck, <a href=\"https://commons.wikimedia.org/wiki/File:DNA_Overview.png\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Paternity_law"
 lastUpdated: "2026-03-11"
@@ -41,6 +42,11 @@ lastUpdated: "2026-03-11"
 ### 宪法法院干预（2015年）
 
 宪法法院（헌법재판소）在2013헌마623号裁决（2015年）中审查了第847条第1款的合宪性，该条款规定了婚生否认之诉的严格两年除斥期间，自丈夫知悉子女出生之日起计算。法院宣布该条款在禁止在两年期限后发现非亲生关系者提出质疑的范围内违宪。法院认为该绝对时效限制侵犯了宪法第10条规定的人格尊严和追求幸福的权利以及第36条第1款规定的家庭生活权。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="位于首尔斋洞的韩国宪法法院。" loading="lazy" />
+<figcaption>位于首尔斋洞的韩国宪法法院。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 在此裁决之后，《民法》被修订，允许在以下情况下超过两年期限提起婚生否认之诉：
 - 丈夫在原除斥期间内不知道子女非其亲生
@@ -87,6 +93,11 @@ lastUpdated: "2026-03-11"
 
 **Michael H. v. Gerald D., 491 U.S. 110 (1989)：** 最高法院维持了加利福尼亚州的婚姻推定，驳回了生物学父亲的正当程序质疑。Scalia大法官撰写的多数意见认为，在母亲与他人结婚且婚姻家庭完整的情况下，推定生物学父亲不享有受宪法保护的确立亲子关系的自由利益。该裁决确立了各州可以在宪法框架内优先保护婚姻家庭单元而非生物学事实。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="在Michael H. v. Gerald D.案(1989年)中维持婚生推定的美国联邦最高法院。" loading="lazy" />
+<figcaption>在Michael H. v. Gerald D.案(1989年)中维持婚生推定的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 自愿认领父子关系（VAP）
 
 1996年《个人责任与工作机会协调法》（PRWORA）要求所有州建立自愿认领亲子关系的程序。签署的VAP一经提交给州户籍登记处，即具有法院判决确立亲子关系的效力。联邦法律规定了60天的撤回期（42 U.S.C. Section 666(a)(5)(D)(ii)），此后认领仅可基于欺诈、胁迫或实质性事实错误进行质疑。
@@ -127,6 +138,11 @@ DNA检测彻底改变了亲子关系的确立。现代基因检测的亲子关�
 
 **联邦宪法法院裁决（1 BvR 1493/96, 2003年4月9日）：** 联邦宪法法院裁定，完全排除生物学父亲确立与其子女法律关系的任何可能性，违反了《基本法》第6条第2款（亲权）和第2条第1款结合第1条第1款（一般人格权）。这导致了2004年的修法，允许生物学父亲质疑现有的亲子关系，但仅限于子女与法定父亲之间不存在社会家庭关系（sozial-familiäre Beziehung）的情况。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院。<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **联邦宪法法院裁决（1 BvR 1154/10, 2015年2月25日）：** 法院确认，即使没有法定父子关系，生物学父亲根据《基本法》第6条第2款有权与子女建立联系，前提是联系符合子女的最佳利益。
 
 ### 防止虚假认领
@@ -138,6 +154,11 @@ BGB第1597a条于2017年引入，授权户籍登记机关（Standesamt）在有�
 ### ECHR第8条判例法
 
 ECHR在第8条下发展了广泛的亲子关系相关判例法：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Rasmussen v. Denmark（Application No. 8777/79, 1984年11月28日）：** 法院认定丹麦对母亲和父亲亲子关系质疑设置不同时限不违反第14条，但以10比8的微弱多数通过，显示了演变中的标准。
 

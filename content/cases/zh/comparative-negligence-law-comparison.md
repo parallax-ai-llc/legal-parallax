@@ -4,7 +4,8 @@ name: "比较过失：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["侵权法", "民事诉讼", "保险法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg"
+imageCredit: "Gerd Eichmann, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Comparative_negligence"
 lastUpdated: "2026-03-11"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-11"
 
 韩国比较过失的一个显著特征是法院可以依职权提出和适用比较过失，无需被告将其作为肯定性抗辩提出。最高法院在最高法院判决2007Da18883中确认了这一原则，裁定比较过失是法律问题，法院在确定公平合理的损害赔偿时必须予以考虑，不论当事方是否提出该问题。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔的韩国大法院大楼" loading="lazy" />
+<figcaption>韩国大法院在2007Da18883号判决中确认，法院应依职权考虑受害人的过失。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 扩展的比较过失概念
 
 韩国法院将比较过失原则扩展到原告直接过失之外：
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-11"
 ### 历史发展
 
 源自Butterfield v. Forrester (1809)的传统普通法与有过失规则规定，如果原告自身的过失对伤害有所贡献，无论多么轻微，原告均被完全禁止获得赔偿。这一严苛规则从二十世纪开始被逐步废弃。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/The_Earl_Warren_Building_and_Courthouse.jpg/1280px-The_Earl_Warren_Building_and_Courthouse.jpg" alt="加州最高法院所在的旧金山厄尔·沃伦大楼入口" loading="lazy" />
+<figcaption>设在旧金山厄尔·沃伦大楼的加利福尼亚州最高法院在Li v. Yellow Cab Co. of California案（1975年）中采纳了纯粹比较过失规则。<span class="credit">Marincyclist, <a href="https://commons.wikimedia.org/wiki/File:The_Earl_Warren_Building_and_Courthouse.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Li v. Yellow Cab Co. of California, 13 Cal.3d 804 (1975)：** 加利福尼亚州最高法院以司法方式采纳了完全比较过失，废弃了与有过失规则。Sullivan大法官写道："与有过失规则的全有或全无方法既不公平，因为它未能按过错比例分配责任，也因为它未能提供公正的救济。"
 

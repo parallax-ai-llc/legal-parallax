@@ -4,7 +4,8 @@ name: "夫婦財産：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["家族法", "財産法", "民法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Community_property"
 lastUpdated: "2026-03-11"
@@ -125,6 +126,11 @@ UPMAA（2012年）は統一婚前契約法（UPAA, 1983年）に代わるもの�
 
 **BGB第1363条：** 配偶者が婚姻契約により異なる制度に合意しない場合、Zugewinngemeinschaftが適用される。その名称（「利得の共同体」）にもかかわらず、これは婚姻中の共同財産制ではない。各配偶者は自己の財産の別々の所有権と管理権を保持する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="カールスルーエの連邦通常裁判所(BGH)" loading="lazy" />
+<figcaption>カールスルーエの連邦通常裁判所(BGH)<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **利得の均等化（Zugewinnausgleich）：** 制度の終了時（離婚、死亡、または契約上の終了）に、各配偶者の婚姻中の利得（Zugewinn）が算定される：
 
 | 段階 | 計算 |
@@ -172,6 +178,11 @@ Zugewinngemeinschaftの重要な特徴は、マイナスの利得（配偶者の
 ### ECHRの判例法
 
 **Pla and Puncernau v. Andorra (Application No. 69498/01, July 13, 2004)：** 裁判所は、嫡出子と非嫡出子を区別する相続規則の差別的適用について、第14条と第8条の違反を認定した。主として相続の事件であるが、子の夫婦財産権に関して含意を有する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Belli and Arquier-Martinez v. Switzerland (Application No. 65550/13, December 11, 2018)：** 裁判所は、夫婦財産和解が不公正であるとの主張を検討したが、これを不受理とし、第1議定書第1条が財産分割請求に適用されうるが、各国はその財産制度の設計において広い評価の余地を享受することを確認した。
 

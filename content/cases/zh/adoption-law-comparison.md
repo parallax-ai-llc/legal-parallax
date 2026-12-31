@@ -4,7 +4,8 @@ name: "收养：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["家庭法", "儿童权利", "国际法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg/1280px-Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg"
+imageCredit: "TgsVenom, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_the_United_States_(Washington_D.C.).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adoption"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国收养法在两种制度下运作：《民法》（민법）第878-908条下的一般收养（일반입양），功能上更类似监护权转移，不完全切断与亲生家庭的关系；以及《特别收养法》下的特别收养（입양특례법에 의한 입양），创造等同于亲生关系的完全亲子关系。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="首尔汝矣岛的韩国国会议事堂。" loading="lazy" />
+<figcaption>首尔汝矣岛的韩国国会议事堂。<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 历史背景：跨国收养
 
@@ -117,6 +123,11 @@ IAA在美国实施《海牙跨国收养公约》。国务院担任中央机关�
 
 德国收养法由《民法典》第1741-1772条、《收养安置法》（Adoptionsvermittlungsgesetz, AdVermiG）和2021年《收养援助法》管辖。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院图书馆与审判庭。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院图书馆与审判庭。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 收养类型
 
 **未成年人完全收养（Minderjährigenadoption, Volladoption）：** 根据《民法典》第1755条，完全收养切断子女与亲生家庭之间的所有法律关系。子女在法律上成为养父母的子女，享有所有相应的权利（继承、抚养、姓氏）。这是未成年人收养的标准形式。
@@ -180,6 +191,11 @@ IAA在美国实施《海牙跨国收养公约》。国务院担任中央机关�
 ### 《欧洲人权公约》第8条判例法
 
 **Strand Lobben v. Norway（申请号37283/13，大审判庭，2019年9月10日）：** 法院认定挪威在未充分考虑团聚可能性的情况下违背亲生母亲意愿授权收养子女违反了第8条。大审判庭强调国内当局必须证明他们考虑了收养的所有可行替代方案，且收养有"特别有力的理由"支持。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院人权大楼。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Johansen v. Norway（申请号17383/90，1996年8月7日）：** 法院确立了剥夺父母监护权和授权收养的措施必须有"足够充分和有力的"理由支持，且必须被视为"最后手段"。
 

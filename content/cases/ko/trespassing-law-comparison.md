@@ -4,7 +4,8 @@ name: "불법 침입: 다국가 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "재산법", "공공질서"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/No_Trespassing_sign.jpg/1280px-No_Trespassing_sign.jpg"
+imageCredit: "Downtowngal, <a href=\"https://commons.wikimedia.org/wiki/File:No_Trespassing_sign.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trespass"
 lastUpdated: "2026-03-11"
@@ -105,6 +106,11 @@ lastUpdated: "2026-03-11"
 
 **Florida v. Jardines, 569 U.S. 1 (2013):** 연방대법원은 5대 4로 경찰이 개인 주택의 현관에서 훈련된 마약 탐지견을 사용한 것이 수정헌법 제4조에 의한 "수색"에 해당한다고 판시하였다. 스칼리아 대법관은 다수의견에서 재산 기반 침입 기준을 적용하였다: 경찰관들이 증거를 수집하기 위해 헌법으로 보호되는 재산(주택의 부속지)에 물리적으로 침입하였고, 이 물리적 침입이 유죄 증거를 찾으려는 시도와 결합되어 위법한 수색에 해당한다고 보았다. 이 판례는 수정헌법 제4조의 보호가 재산법과 불법침입 보통법에 깊이 뿌리를 두고 있음을 확인하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 건물" loading="lazy" />
+<figcaption>Florida v. Jardines(2013)에서 현관 앞 마약탐지견 수색을 수색행위로 본 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Caniglia v. Strom, 593 U.S. ___ (2021):** 법원은 만장일치로 수정헌법 제4조의 영장 요건에 대한 "지역사회 보호" 예외가 주거까지 확대되지 않는다고 판시하였다. 경찰관들은 복지 확인 중 에드워드 카닐리아의 주거에 영장 없이 진입하여 그의 총기를 압수하였다. 법원은 수정헌법 제4조의 핵심이 자신의 주거로 물러나 불합리한 정부 침입으로부터 자유로울 권리임을 강조하며, 지역사회 보호를 명목으로 한 영장 없는 주거 진입에 대한 무한정한 허가를 거부하였다.
 
 **State v. Shack, 58 N.J. 297 (1971):** 뉴저지 대법원은 법률 구조 변호사와 보건 서비스 종사자가 이주 농장 노동자를 돕기 위해 농장주의 재산에 진입한 것에 대한 침입 유죄 판결이 유지될 수 없다고 판시하였다. 법원은 재산권이 절대적이지 않으며 재산에 거주하는 취약한 사람들에게 필수적 서비스를 제공하는 상위 이익에 양보해야 한다고 판시하였다. 이 판례는 침입법이 근본적 인간 필요와 충돌하는 경우 그 중요한 한계를 확립하였다.
@@ -142,6 +148,11 @@ lastUpdated: "2026-03-11"
 
 **브로크도르프 결정, BVerfGE 69, 315 (1985):** 좁은 의미의 침입 사건은 아니지만, 집회의 권리(기본법 제8조)에 관한 이 획기적 결정은 시위가 논쟁적 장소에 진입하거나 인접하는 경우에도 강력한 헌법적 보호를 받는다고 확립하였다. 법원은 당국이 형사 제재를 반사적으로 적용하기보다 "협력 모델"을 채택해야 한다고 판시하여, 시위 맥락에서 침입 기소가 평가되는 방식에 영향을 미쳤다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/2020-12-29-Kernkraftwerk-Brokdorf-Schleswig-Holstein-1.jpg/1280px-2020-12-29-Kernkraftwerk-Brokdorf-Schleswig-Holstein-1.jpg" alt="브로크도르프 원자력발전소" loading="lazy" />
+<figcaption>반대 시위가 1985년 연방헌법재판소의 집회의 자유에 관한 기념비적 결정으로 이어진 브로크도르프 원자력발전소.<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2020-12-29-Kernkraftwerk-Brokdorf-Schleswig-Holstein-1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **상업 운영자의 가택권:** 독일 법원은 상업 운영자(슈퍼마켓, 쇼핑센터, 스포츠 경기장)가 출입 금지(Hausverbote)를 발부할 권리를 일관되게 인정하였다. 유효한 Hausverbot을 받은 후 건물에 진입하는 자는 제123조에 의한 가택평온침해를 범하게 된다. 그러나 차별금지법(Allgemeines Gleichbehandlungsgesetz, AGG)이 이 권한을 제한한다 — 인종, 민족 또는 기타 보호 특성에 기반한 Hausverbot은 위법할 수 있다.
 
 ### 민사 구제
@@ -174,6 +185,11 @@ lastUpdated: "2026-03-11"
 ### 주요 판례
 
 **Yordanova and Others v. Bulgaria (Application No. 25446/06, 2012):** 이 획기적 판결에서 ECtHR은 불가리아가 시유지에 불법으로 건축된 주택에서 로마 가족을 퇴거시키려 한 시도가 협약 제8조를 위반하였다고 만장일치로 판시하였다. 퇴거 명령은 국내법상 적법하고 정당한 목적(공유 재산 및 도시계획 보호)을 추구하였지만, 법원은 의사결정 과정에 불비례적 간섭에 대한 적절한 안전장치가 결여되어 있어 "민주사회에서 필요한" 것이 아니라고 판단하였다. 법원은 당국이 퇴거를 명하기 전에 거주자의 취약성, 점유 기간, 대안 주거의 가용성, 그리고 영향받는 이들의 개인적 상황을 고려해야 한다고 판시하였다. 이 판례는 불법 거주자라 하더라도 개별화된 비례성 평가 없이는 퇴거시킬 수 없음을 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 건물<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **McCann v. United Kingdom (Application No. 19009/04, 2008):** 법원은 지방 당국이 퇴거의 비례성에 대한 독립적 심사 가능성 없이 임차인에 대한 점유 회수 명령을 취득한 경우 제8조 위반을 인정하였다. 이 판결은 주거를 상실할 위험에 처한 모든 사람이 국내법에 의한 점유의 근거가 있는지 여부와 관계없이 독립적 법원 앞에서 조치의 비례성에 이의를 제기할 수 있어야 한다고 확립하였다.
 

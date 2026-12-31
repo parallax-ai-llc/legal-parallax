@@ -4,7 +4,8 @@ name: "水利権と沿岸法：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "環境法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Horseshoe_Bend_13_February_2023.jpg/1280px-Horseshoe_Bend_13_February_2023.jpg"
+imageCredit: "Charles Wang, <a href=\"https://commons.wikimedia.org/wiki/File:Horseshoe_Bend_13_February_2023.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Riparian_water_rights"
 lastUpdated: "2026-03-16"
@@ -72,6 +73,11 @@ lastUpdated: "2026-03-16"
 
 **法理：** 先占取得法理は1849年のカリフォルニア・ゴールドラッシュの採鉱キャンプに起源し、取得の時間的優先順位と有益使用に基づいて水利権を付与する。「先に来た者が先に得る」（first in time, first in right）という基本原則は、不足期間中に先行取得者が後行取得者に優先することを意味し、使用場所と水源との位置関係にかかわらない。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Arizona_cap_canal.jpg" alt="コロラド川の水を運ぶセントラル・アリゾナ・プロジェクト運河。" loading="lazy" />
+<figcaption>コロラド川の水を運ぶセントラル・アリゾナ・プロジェクト運河。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Arizona_cap_canal.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **要素：** 有効な先占取得には以下が必要である：(1) 先占取得の意図、(2) 自然の水源からの実際の取水（ただし多くの州は水流内流量権についてこの要件を緩和している）、(3) 有益使用への適用（家庭用、農業用、産業用、市町村用、採鉱用、さらに増加する傾向としてレクリエーション用および環境用を含む）、(4) 大部分の州において、州の法定先占取得手続（通常は州技師または水委員会への申請の提出）の遵守。
 
 **有益使用：** 水利権の尺度であり、先占取得の量と目的の双方を定義する。有益使用に適用されない水は没収または放棄の対象となる。「使わなければ失う」の法理は保全を妨げるとして批判されてきた。いくつかの州は保全措置を通じて節約された水を没収の請求から保護する法律を制定している。
@@ -81,6 +87,11 @@ lastUpdated: "2026-03-16"
 ### 連邦水法
 
 **ウィンターズ法理（連邦留保権）：** *Winters v. United States*, 207 U.S. 564（1908年）に基づき、連邦政府が公有地から土地を留保した場合（インディアン居留地、国立公園、軍事施設、国有林を含む）、留保の目的を達成するに十分な水を暗黙に留保したものとされる。留保権は一般的に留保日以降に確立されたすべての先占取得権に対して優先する。部族の留保水利権は西部水法における最も重要かつ争われている問題のひとつであり、アリゾナ水和解法（2004年）、クロウ族水利権和解法（2010年）、その他の連邦法を通じて主要な定量化和解が締結されてきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/HooverDamFrontWater.jpg" alt="コロラド川のフーバーダム。" loading="lazy" />
+<figcaption>コロラド川のフーバーダム。<span class="credit">Bureau of Reclamation, <a href="https://commons.wikimedia.org/wiki/File:HooverDamFrontWater.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **水質浄化法（33 U.S.C. § 1251 et seq.）：** CWAは全国汚染物質排出削減制度（NPDES）許可プログラムを通じて水質を規制するが、水量を直接配分するものではない。しかしながら、水質基準と指定用途の維持に関するCWAの要件は、廃棄物同化のための最低流量要件を確立することにより間接的に水配分に影響する。
 
@@ -129,6 +140,11 @@ lastUpdated: "2026-03-16"
 ### 洪水防護
 
 2002年のエルベ川洪水と2013年の中央ヨーロッパ洪水は大規模な法的改革を促した。洪水防護法II（Hochwasserschutzgesetz II, 2017年）は、洪水リスク区域（Überschwemmungsgebiete, WHG第76条）の指定、氾濫原における建設の制限、市町村の洪水リスク管理計画の義務化、洪水調節区域のための強制的な財産取得の認可を通じて、洪水リスク管理を強化した。気候変動への適応はドイツの水政策の中心的要素となっている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Cologne_%28K%C3%B6ln%29_Rhine_River_view_b.jpg/1280px-Cologne_%28K%C3%B6ln%29_Rhine_River_view_b.jpg" alt="ケルンのライン川。" loading="lazy" />
+<figcaption>ケルンのライン川。<span class="credit">Neuwieser; derivative work: Georgfotoart, <a href="https://commons.wikimedia.org/wiki/File:Cologne_(K%C3%B6ln)_Rhine_River_view_b.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## ECHR及びEU
 

@@ -4,7 +4,8 @@ name: "에너지 규제 완화: 관할권별 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["에너지법", "규제 정책", "시장 경쟁"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/KEPCO-Bldg-02.jpg/1280px-KEPCO-Bldg-02.jpg"
+imageCredit: "J o, <a href=\"https://commons.wikimedia.org/wiki/File:KEPCO-Bldg-02.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deregulation"
 lastUpdated: "2026-03-11"
@@ -77,6 +78,11 @@ lastUpdated: "2026-03-11"
 
 캘리포니아 위기는 에너지 규제 완화의 대표적 경고 사례로 남아 있다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Enron_Complex.jpg/1280px-Enron_Complex.jpg" alt="휴스턴의 옛 엔론 본사. 엔론의 시장 조작은 캘리포니아 전력 위기를 키웠다." loading="lazy" />
+<figcaption>휴스턴의 옛 엔론 본사. 엔론의 시장 조작은 캘리포니아 전력 위기를 키웠다.<span class="credit">Alex, <a href="https://commons.wikimedia.org/wiki/File:Enron_Complex.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 - 캘리포니아의 구조조정법(AB 1890, 1996)은 도매 시장을 규제 완화하면서 소매 요금을 동결
 - 도매 가격이 2000~2001년 동안 약 $30/MWh에서 $300/MWh 이상으로 급등
 - 엔론 및 기타 거래자들의 "Fat Boy," "Death Star," "Get Shorty" 등의 전략을 통한 시장 조작이 가격 급등을 악화
@@ -89,6 +95,11 @@ lastUpdated: "2026-03-11"
 ### 텍사스 겨울 폭풍 우리(2021)
 
 2021년 2월 겨울 폭풍은 텍사스의 규제 완화된 전력 시장의 치명적 취약성을 드러냈다. ERCOT는 극한의 추위로 천연가스, 풍력, 원자력 설비가 동시에 장애를 일으키면서 연쇄적 발전 실패를 경험하였다. 도매 가격은 며칠 연속으로 $9,000/MWh 상한에 도달하였다. 이 위기로 약 246명이 사망하고, 약 1,950억 달러의 피해가 발생하였으며, 브라조스전력협동조합과 소매 사업자 그리디(Griddy)가 파산하였다. 텍사스는 이후 발전 및 가스 설비의 내한화(耐寒化)를 의무화하는 SB 3(2021)을 제정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Travis_County_Court_House_in_snow_during_the_2021_Texas_power_crisis.jpg/1280px-Travis_County_Court_House_in_snow_during_the_2021_Texas_power_crisis.jpg" alt="2021년 2월 텍사스 전력 위기 당시 눈에 덮인 오스틴의 트래비스 카운티 법원." loading="lazy" />
+<figcaption>2021년 2월 텍사스 전력 위기 당시 눈에 덮인 오스틴의 트래비스 카운티 법원.<span class="credit">Jno.skinner, <a href="https://commons.wikimedia.org/wiki/File:Travis_County_Court_House_in_snow_during_the_2021_Texas_power_crisis.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 독일
 
@@ -105,6 +116,11 @@ lastUpdated: "2026-03-11"
 ### 시장 구조
 
 독일의 전력 소매 시장은 약 4,800만 고객 계정에 대해 1,000개 이상의 활성 공급자가 경쟁한다. 매년 전력 공급자를 변경하는 고객의 비율인 전환율은 2010년 약 6%에서 2022년 약 14%로 증가하였으나, "빅 4"(E.ON, RWE, EnBW, Vattenfall)가 소매 시장 점유율의 약 40%를 합산 유지하고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Alpha_Ventus_Windmills.JPG/1280px-Alpha_Ventus_Windmills.JPG" alt="북해에 들어선 독일 최초의 해상풍력단지 알파 벤투스의 터빈." loading="lazy" />
+<figcaption>북해에 들어선 독일 최초의 해상풍력단지 알파 벤투스의 터빈.<span class="credit">SteKrueBe, <a href="https://commons.wikimedia.org/wiki/File:Alpha_Ventus_Windmills.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 도매 시장은 선물 및 파생상품에 대한 유럽에너지거래소(EEX, 라이프치히 소재)와 하루 전 및 일중 전력 거래에 대한 EPEX Spot(파리 소재)을 통해 운영된다. 독일 도매 가격은 EU의 단일 하루 전 커플링(SDAC) 메커니즘을 통해 인접 시장과 연계된다.
 
@@ -123,6 +139,11 @@ lastUpdated: "2026-03-11"
 ### 3차 에너지 자유화 패키지
 
 EU는 3차에 걸친 입법 패키지를 통해 에너지 시장 자유화를 추진해 왔다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩." loading="lazy" />
+<figcaption>브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **제1차 패키지(1996/1998):** Directive 96/92/EC(전력)와 Directive 98/30/EC(가스)는 회원국에 대규모 산업 고객이 전력 및 가스 공급자를 선택할 수 있도록 하는 제한적 시장 개방을 도입하였다.
 

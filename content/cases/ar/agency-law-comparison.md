@@ -4,7 +4,8 @@ name: "قانون الوكالة: تحليل قانوني مقارن عبر ال
 date: "2026-03-11"
 nationality: "مقارن"
 occupation: ["قانون العقود", "القانون التجاري", "القانون المدني"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg/1280px-Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg"
+imageCredit: "Kucharek, <a href=\"https://commons.wikimedia.org/wiki/File:Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Law_of_agency"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### الإطار القانوني
 
 **القانون المدني (민법) -- الوكالة/التمثيل (대리):** تُرسي المواد 114-136 الإطار العام لعلاقات الوكالة. تنص المادة 114 على أن التصرف القانوني الذي يقوم به الوكيل ضمن نطاق صلاحيته باسم الموكل ينتج أثره مباشرةً للموكل وعليه.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="المحكمة العليا الكورية في حي سوتشو بسيول." loading="lazy" />
+<figcaption>المحكمة العليا الكورية في حي سوتشو بسيول.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### أنواع الصلاحية
 
@@ -91,6 +97,11 @@ lastUpdated: "2026-03-11"
 ### توجيه الوكلاء التجاريين 86/653/EEC
 
 يُوحّد التوجيه حقوق والتزامات الوكلاء التجاريين المستقلين وموكليهم عبر الاتحاد الأوروبي.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="محكمة العدل التابعة للاتحاد الأوروبي في لوكسمبورغ." loading="lazy" />
+<figcaption>محكمة العدل التابعة للاتحاد الأوروبي في لوكسمبورغ.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### التعويض مقابل التعويض
 

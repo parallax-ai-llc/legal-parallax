@@ -4,7 +4,8 @@ name: "企業過失致死：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "会社法", "労働安全"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Hwaseong_Battery_Factory_Fire_building_%2801%29.jpg/1280px-Hwaseong_Battery_Factory_Fire_building_%2801%29.jpg"
+imageCredit: "GTV경기도청방송국, <a href=\"https://commons.wikimedia.org/wiki/File:Hwaseong_Battery_Factory_Fire_building_(01).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporate_manslaughter"
 lastUpdated: "2026-03-11"
@@ -176,6 +177,11 @@ SAPAはまた、民事上の懲罰的損害賠償規定を導入した。被害�
 
 **エシェデ列車脱線事故（1998年）：** 1998年6月3日、エシェデ近郊でICE高速列車が脱線し、ドイツ最悪の鉄道事故となる101人が死亡した。事故原因は車輪タイヤの破損であった。ドイツ鉄道の3人のエンジニアが過失致死（StGB第222条）および過失傷害で起訴されたが、裁判所が個人の過失を認定する十分な証拠がないとして2003年に無罪となった。ドイツ鉄道は法人として刑事責任を問うことができなかった。この事例は、産業事故に対するドイツの個人責任のみのアプローチの限界を浮き彫りにした。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Gedenkst%C3%A4tte_Eschede_B%C3%A4ume_ICE.jpg" alt="エシェデICE列車事故の慰霊施設" loading="lazy" />
+<figcaption>エシェデの慰霊施設は101人が死亡した1998年のICE脱線事故を記憶するもので、法人であるドイツ鉄道（Deutsche Bahn）は起訴できず、個人の技術者のみが裁かれ2003年に無罪となった。<span class="credit">Axel Hindemith, <a href="https://commons.wikimedia.org/wiki/File:Gedenkst%C3%A4tte_Eschede_B%C3%A4ume_ICE.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **ティッセンクルップ製鉄所火災（2010年）：** ドイツに本社を置く企業のイタリア子会社であるトリノのティッセンクルップ製鉄所で爆発と火災が発生し、7人の労働者が死亡した。イタリア法（法人の刑事責任を認めている）に基づいて起訴されたが、この事例はドイツ国内において、死亡を引き起こした企業の不正行為に対する行政罰金のみのアプローチの妥当性について新たな議論を引き起こした。
 
 **ラブパレード群衆圧死事故（2010年）：** デュイスブルクで開催されたラブパレード音楽フェスティバルで21人が群衆圧死事故により死亡した。イベント主催者および市職員に対するStGB第222条に基づく過失致死の刑事訴訟が開始されたが、最終的に2020年に時効の満了および個人の責任を認定する十分な証拠の欠如を理由に打ち切られた。これは再び、個人の刑事責任のみを通じて組織的失敗を起訴することの構造的課題を浮き彫りにした。
@@ -197,6 +203,11 @@ SAPAはまた、民事上の懲罰的損害賠償規定を導入した。被害�
 ### 画期的なECHR判例
 
 **Oneryildiz v. Turkey（大法廷、2004年）：** この先駆的事例は、イスタンブールの市営ごみ集積場でのメタンガス爆発に端を発し、隣接する無許可居住地に住む39人が死亡した。大法廷は、トルコが第2条に実体的・手続的両面で違反したと判示した。実体面では、当局はメタン爆発の危険性を認識していた（1993年の専門家報告書が危険を警告していた）にもかかわらず、住民を保護するための実践的措置を講じなかった。手続面では、責任ある職員に対する刑事訴訟の結果は不十分な制裁（最低額の罰金、後に恩赦）にとどまった。裁判所は、危険な産業活動が問題となる場合、第2条は生命権を効果的に保護する法律、行政措置、および執行メカニズムの枠組みの構築を国家に要求すると判示した。これは産業上の危険の文脈における最初の第2条に基づく成功した請求であった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの大法廷はOneryildiz v. Turkey（2004年）で、ごみ処分場のメタン爆発の危険を知りながら対策を怠ったトルコが第2条に違反したと認定した。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Budayeva and Others v. Russia（2008年）：** 裁判所は、ティルナウズ市で土石流により8人が死亡した後、第2条の違反を認定した。ロシア当局は危険を認識していたが、防護インフラの維持管理や避難計画の実施を怠っていた。この事例は、Oneryildizの原則を国家の不作為によって悪化した自然災害にも拡大した。
 
@@ -228,6 +239,11 @@ SAPAはまた、民事上の懲罰的損害賠償規定を導入した。被害�
 ### EU労働安全衛生戦略枠組み2021-2027
 
 欧州委員会の労働安全衛生戦略枠組み2021-2027は、業務関連死亡に対する「ビジョン・ゼロ」アプローチを強調し、既存の指令の執行強化、職業曝露限度値の更新、および将来の健康危機への備えの強化を求めている。同枠組みは新たな刑事責任メカニズムを導入するものではないが、労働安全を政策目標として引き続き優先するEUの姿勢を示している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="ブリュッセルの欧州委員会本部ベルレモン・ビル" loading="lazy" />
+<figcaption>欧州委員会の2021-2027年労働安全衛生戦略枠組みは、業務関連死亡について「ビジョン・ゼロ」のアプローチを掲げている。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

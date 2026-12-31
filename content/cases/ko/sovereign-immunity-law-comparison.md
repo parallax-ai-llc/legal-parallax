@@ -4,7 +4,8 @@ name: "주권면제: 관할권별 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["헌법", "공법", "국가배상"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Friedenspalast_Den_Haag_%28100MP%29.jpg/1280px-Friedenspalast_Den_Haag_%28100MP%29.jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:Friedenspalast_Den_Haag_(100MP).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sovereign_immunity"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 국가배상 체계는 배상청구권과 공무원 책임의 틀을 모두 확립하는 헌법 제29조의 보장에 기초한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원. 법원은 제한적 국가면제론과 국가배상법을 적용한다." loading="lazy" />
+<figcaption>서울 서초동의 대법원. 법원은 제한적 국가면제론과 국가배상법을 적용한다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 헌법 규정
 
@@ -80,6 +86,11 @@ lastUpdated: "2026-03-11"
 
 미국은 검토 대상 관할권 중 연방 및 주 차원에서 다수의 중첩되는 원칙을 가진 가장 복잡한 주권면제 법체계를 보유하고 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="미국 의사당. 의회는 1946년 연방불법행위청구법(FTCA)으로 다수의 불법행위에 대한 연방 면책을 포기했다." loading="lazy" />
+<figcaption>미국 의사당. 의회는 1946년 연방불법행위청구법(FTCA)으로 다수의 불법행위에 대한 연방 면책을 포기했다.<span class="credit">United_States_Capitol_-_west_front.jpg: Architect of the Capitol derivative work: O.J., <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 연방정부 -- 연방불법행위청구법 (FTCA)
 
 FTCA (28 U.S.C. Sections 1346(b), 2671-2680)는 연방정부에 대한 불법행위 청구에 대해 주권면제를 포기하되, 중요한 예외를 두고 있다:
@@ -122,6 +133,11 @@ FTCA (28 U.S.C. Sections 1346(b), 2671-2680)는 연방정부에 대한 불법행
 
 독일은 배상 목적의 주권면제를 사실상 폐지하여, 기본법 제34조와 민법 제839조의 결합을 통해 세계에서 가장 포괄적인 국가배상 체계를 형성했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(BGH). 민법 제839조와 기본법 제34조에 따른 국가배상책임(Amtshaftung)은 민사법원에서 다루어진다." loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH). 민법 제839조와 기본법 제34조에 따른 국가배상책임(Amtshaftung)은 민사법원에서 다루어진다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 기본법 제34조 -- 국가배상 대위
 
 제34조는 다음과 같이 규정한다: "어떤 사람이 자신에게 위임된 공직의 수행에 있어 제3자에 대한 직무상 의무를 위반한 경우, 배상 책임은 원칙적으로 국가 또는 그를 고용한 공공단체에 귀속된다. 고의 또는 중과실의 경우, 개별 공무원에 대한 구상권은 유보된다."
@@ -163,6 +179,11 @@ FTCA (28 U.S.C. Sections 1346(b), 2671-2680)는 연방정부에 대한 불법행
 ### ECHR -- 효과적 구제권 (제13조)
 
 제13조는 다음과 같이 규정한다: "이 협약에 규정된 권리와 자유를 침해당한 모든 사람은 침해가 공적 자격으로 행동하는 자에 의해 이루어진 경우에도 국내 기관에서 효과적 구제를 받을 권리를 가진다." 이 규정은 협약 위반에 대해 개인이 구제를 받을 수 있는 접근 가능하고 효과적인 메커니즘을 국가가 제공하도록 요구함으로써 주권면제를 제약한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="유럽인권재판소 법정. Al-Adsani v. UK(2001)는 고문 피해 청구에 대해서도 국가면제를 인정했다." loading="lazy" />
+<figcaption>유럽인권재판소 법정. Al-Adsani v. UK(2001)는 고문 피해 청구에 대해서도 국가면제를 인정했다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Kudła v. Poland [GC], Application No. 30210/96, 2000년 10월 26일 판결:** 대재판부는 제13조가 실무상 그리고 법률상 효과적인 구제, 즉 관할 기관이 불만의 실체를 다루고 적절한 구제를 부여할 수 있는 구제를 요구한다고 판시했다.
 

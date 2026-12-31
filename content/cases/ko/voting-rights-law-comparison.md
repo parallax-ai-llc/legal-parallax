@@ -4,7 +4,8 @@ name: "선거권: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["헌법", "선거법", "민주적 거버넌스"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Korean_5th_local_election_ballot_paper_with_envelope_-_Muju_na.jpg/1280px-Korean_5th_local_election_ballot_paper_with_envelope_-_Muju_na.jpg"
+imageCredit: "Ha98574 (Min's), <a href=\"https://commons.wikimedia.org/wiki/File:Korean_5th_local_election_ballot_paper_with_envelope_-_Muju_na.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Suffrage"
 lastUpdated: "2026-03-11"
@@ -51,6 +52,11 @@ lastUpdated: "2026-03-11"
 
 **인구 편차 (2014헌마189, 2014년):** 헌법재판소는 최대 선거구와 최소 선거구 간 인구 편차가 2:1(기존 3:1)을 초과해서는 안 된다고 판결하여, 2016년 총선 전 선거구 재획정을 요구하였다. 이 결정은 도시-농촌 간 대표성 격차를 크게 줄였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="헌법재판소 본관" loading="lazy" />
+<figcaption>선거구 인구 편차를 여러 차례 위헌으로 판단한 헌법재판소.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **재외국민 투표 (2007헌마1083, 2007년):** 재판소는 재외국민의 부재자투표권 거부가 위헌이라고 선언하여, 2009년 법 개정을 통해 2012년 대통령선거부터 재외투표가 시행되었다.
 
 ## 미국
@@ -71,6 +77,11 @@ lastUpdated: "2026-03-11"
 VRA는 1965년 8월 6일 Lyndon B. Johnson 대통령에 의해 서명된 미국 역사상 가장 중요한 선거권 법률이다. 주요 규정은 다음과 같다:
 
 **제2조:** 인종, 피부색, 또는 언어적 소수자 집단의 구성원 자격에 근거한 차별적 투표 관행이나 절차를 금지한다. 전국에 적용된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Lyndon_Johnson_and_Martin_Luther_King%2C_Jr._-_Voting_Rights_Act.jpg/1280px-Lyndon_Johnson_and_Martin_Luther_King%2C_Jr._-_Voting_Rights_Act.jpg" alt="투표권법 서명식의 린든 B. 존슨 대통령과 마틴 루서 킹 주니어" loading="lazy" />
+<figcaption>1965년 8월 6일 투표권법 서명식의 존슨 대통령과 마틴 루서 킹 주니어.<span class="credit">Yoichi Okamoto, <a href="https://commons.wikimedia.org/wiki/File:Lyndon_Johnson_and_Martin_Luther_King,_Jr._-_Voting_Rights_Act.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **제5조 (사전승인):** 적용 대상 관할지역(주로 남부)에 투표 관행 변경 전 연방 승인을 받도록 요구하였다. 대법원의 Shelby County v. Holder, 570 U.S. 529 (2013) 판결에서 제4(b)조의 적용 범위 공식이 시대에 뒤떨어진 자료에 근거한다는 이유로 무효화됨으로써 사실상 효력을 상실하였다.
 
@@ -94,6 +105,11 @@ VRA는 1965년 8월 6일 Lyndon B. Johnson 대통령에 의해 서명된 미국 
 
 독일의 혼합형 비례대표제(MMP)는 소선거구 선거(Erststimme, 제1투표)와 정당명부를 통한 비례대표(Zweitstimme, 제2투표)를 결합한다. 이 제도는 제1투표의 지역구 연계를 유지하면서 각 정당의 제2투표 득표율을 정확히 반영하는 연방의회를 구성하도록 설계되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1a/Stimmzettel_Bundestagswahl_2021_Wahlkreis_229_Passau.jpg" alt="2021년 연방의회 선거 파사우 선거구 투표용지" loading="lazy" />
+<figcaption>2021년 연방의회 선거 투표용지. 왼쪽 제1투표는 지역구 후보, 오른쪽 제2투표는 정당명부에 행사한다.<span class="credit">Der rausch, <a href="https://commons.wikimedia.org/wiki/File:Stimmzettel_Bundestagswahl_2021_Wahlkreis_229_Passau.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 2023년 선거 개혁
 
 연방선거법(Bundeswahlgesetz)은 2023년 3월에 포괄적으로 개혁되어 초과의석(Überhangmandate)과 보정의석(Ausgleichsmandate) 문제를 해결하였다. 이러한 의석들로 인해 2021년 연방의회는 명목 규모 598석을 훨씬 초과하는 736석으로 팽창하였다. 개혁은 연방의회 규모를 630석으로 고정하고, 비례적 의석 배분을 초과하는 지역구 당선자에게 의석을 부여하지 않음으로써 초과의석을 제거하였다. 연방헌법재판소는 2024년 7월 판결에서 개혁의 핵심을 인정하면서도 기초의석 조항(Grundmandatsklausel) 폐지를 위헌으로 판단하였다.
@@ -115,6 +131,11 @@ VRA는 1965년 8월 6일 Lyndon B. Johnson 대통령에 의해 서명된 미국 
 ### 주요 ECHR 판례
 
 **Mathieu-Mohin and Clerfayt v. Belgium (Application No. 9267/81, 1987년):** 재판소는 제1의정서 제3조가 투표권과 피선거권을 포함한 개인적 주관적 권리를 보장하며, 단순히 국가에 대한 제도적 의무만을 부과하는 것이 아님을 확인하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="유럽인권재판소 법정" loading="lazy" />
+<figcaption>Hirst v. United Kingdom (No. 2)에서 수형자 일괄 선거권 박탈이 제1의정서 제3조에 위반된다고 본 유럽인권재판소.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Hirst v. United Kingdom (No. 2) (Application No. 74025/01, 대재판부, 2005년):** 대재판부는 영국의 재소자 일괄 투표 금지가 제1의정서 제3조를 위반한다고 판결하여, 극히 중요한 협약상 권리에 대한 일반적·자동적·무차별적 제한이 비례적이지 않다고 판단하였다. 이 판결에 대한 영국의 장기간 불이행은 영국과 유럽평의회 간 주요 쟁점이 되었다.
 

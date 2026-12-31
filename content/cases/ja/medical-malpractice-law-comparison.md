@@ -4,7 +4,8 @@ name: "医療過誤：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["医療法", "不法行為法", "業務上過失"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2e/Cardiac_surgery_operating_room.jpg"
+imageCredit: "Pfree2014, <a href=\"https://commons.wikimedia.org/wiki/File:Cardiac_surgery_operating_room.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Medical_malpractice"
 lastUpdated: "2026-03-11"
@@ -57,6 +58,11 @@ lastUpdated: "2026-03-11"
 ### 主要判例と動向
 
 **刑事訴追改革の議論（2023～2024年）：** 政府は「医療過誤セーフティネット」として知られる改革案を提案し、国民健康保険に加入している場合に限り、必要不可欠な医療行為中に発生した過誤について医療専門家を刑事罰から免除することを目指した。この提案は、医学部入学定員の増加の推進とともに、2024年の研修医の大量離職につながった広範な医療改革の一環であった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの韓国大法院" loading="lazy" />
+<figcaption>ソウルの韓国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **2024年医療危機：** 2024年2月から、数千人の研修医が政府の医療改革に抗議して一斉に辞職した。医師らの要求には意味のある刑事訴追改革が含まれており、懲罰的な法的環境に対する長年の怒りを反映していた。8ヶ月以上にわたったこの危機は、医療過誤法と医療制度の安定性の間の深い関連を露呈した。
 
@@ -174,6 +180,11 @@ lastUpdated: "2026-03-11"
 
 **BGH VI ZR 204/09 (2012)：** 連邦通常裁判所（Bundesgerichtshof）は、重大な治療過誤の場合、因果関係に関する立証責任が医師に転換されることを確認した。裁判所は、この転換は正義の利益に資するものであると判示した。重大な治療過誤は患者の因果関係証明能力を根本的に損なうからである。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="カールスルーエの連邦通常裁判所(BGH)" loading="lazy" />
+<figcaption>カールスルーエの連邦通常裁判所(BGH)<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **BGH VI ZR 281/13 (2016)：** 連邦通常裁判所は、病院が適切な文書を維持しなかったことにより、文書化されていない措置は実施されなかったとの推定が生じると判示し、後にBGB第630f条に法典化された文書化義務を補強した。
 
 ### 代替的紛争解決
@@ -205,6 +216,11 @@ ECHRには健康に対する明示的な権利や医療過誤に関する特定�
 ### ECtHRの画期的判例
 
 **Calvelli and Ciglio v. Italy (2002)：** 大法廷は、第2条が各国に医療専門職の管理下にある患者の死因を決定し、責任者に説明責任を負わせることができる効果的で独立した司法制度の創設を要求すると確立した。裁判所は、この義務は補償と説明責任の双方を提供する民事手続き（和解を含む）によって満たされ得るものであり、すべての事案で刑事訴追を要求するものではないと認めた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Powell v. United Kingdom (2000)：** 欧州人権委員会は医療における生命を保護する国家義務の範囲を定義し、第2条が適切な法的保護の枠組み（効果的で独立した調査および裁判所へのアクセスを含む）を要求すると確立した。
 

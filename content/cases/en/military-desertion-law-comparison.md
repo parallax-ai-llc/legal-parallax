@@ -4,7 +4,8 @@ name: "Military Desertion: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Military Law", "Human Rights Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/The_Pentagon_January_2008.jpg/1280px-The_Pentagon_January_2008.jpg"
+imageCredit: "David B. Gleason from Chicago, IL, <a href=\"https://commons.wikimedia.org/wiki/File:The_Pentagon_January_2008.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Desertion"
 lastUpdated: "2026-03-11"
@@ -91,9 +92,19 @@ The critical legal distinction between desertion (Article 85) and unauthorized a
 
 Sergeant Bowe Bergdahl walked away from his post in Afghanistan's Paktika Province on June 30, 2009, and was captured by Taliban forces, spending five years in captivity before being released in a controversial prisoner exchange in May 2014. Bergdahl was charged with desertion (Article 85) and misbehavior before the enemy (Article 99). In October 2017, he pleaded guilty and was sentenced to a dishonorable discharge, reduction in rank to Private E-1, and forfeiture of pay, but no imprisonment -- a sentence that generated significant political controversy.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/USA_PFC_BoweBergdahl_ACU_Cropped.png/500px-USA_PFC_BoweBergdahl_ACU_Cropped.png" alt="Bowe Bergdahl as a private first class, before his 2009 disappearance in Afghanistan" loading="lazy" />
+<figcaption>Bowe Bergdahl as a private first class, before his 2009 disappearance in Afghanistan<span class="credit">United States Army, <a href="https://commons.wikimedia.org/wiki/File:USA_PFC_BoweBergdahl_ACU_Cropped.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Eddie Slovik: Last Deserter Executed
 
 Private Eddie Slovik was the only American soldier executed for desertion since the Civil War. Slovik deserted from his unit in France in October 1944 and was subsequently court-martialed, convicted, and executed by firing squad on January 31, 1945. The case remains historically significant as an illustration of the extreme penalty theoretically available for desertion, though its non-use in the subsequent 80+ years suggests the death penalty for desertion is effectively defunct.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Plot_%22E%22%2C_Oise-Aisne_American_Cemetery.jpg/500px-Plot_%22E%22%2C_Oise-Aisne_American_Cemetery.jpg" alt="Plot E of the Oise-Aisne American Cemetery, where Eddie Slovik was buried until 1987" loading="lazy" />
+<figcaption>Plot E of the Oise-Aisne American Cemetery, where Eddie Slovik was buried until 1987<span class="credit">Timothy O'Connor, <a href="https://commons.wikimedia.org/wiki/File:Plot_%22E%22,_Oise-Aisne_American_Cemetery.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### Vietnam-Era Desertion
 
@@ -137,6 +148,11 @@ The rehabilitation of Wehrmacht deserters from World War II was a protracted leg
 ### European Court of Human Rights
 
 **Bayatyan v. Armenia [GC] (Application No. 23459/03, 2011):** The Grand Chamber's landmark decision established that the right of conscientious objection to military service is protected under Article 9 (freedom of thought, conscience, and religion). The Court overturned its previous position that Article 4(3)(b) -- which excludes military service from the definition of "forced labour" -- implicitly excluded conscientious objection from Convention protection. The Court held that the prosecution and imprisonment of a Jehovah's Witness who refused military service in the absence of an alternative civilian service option violated Article 9.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights, Strasbourg" loading="lazy" />
+<figcaption>European Court of Human Rights, Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Adyan and Others v. Armenia (Application No. 75604/11, 2017):** The Court found that even where an alternative service exists, it must be of a genuinely civilian nature. Armenia's alternative service, which was supervised by the military and included elements of military discipline, did not satisfy the requirements established in Bayatyan.
 

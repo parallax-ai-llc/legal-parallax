@@ -4,7 +4,8 @@ name: "입증책임: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사소송법", "증거법", "헌법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Frankfurt_am_Main%2C_Gerechtigkeitsbrunnen_--_2015_--_6733.jpg/1280px-Frankfurt_am_Main%2C_Gerechtigkeitsbrunnen_--_2015_--_6733.jpg"
+imageCredit: "Dietmar Rabich, <a href=\"https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Gerechtigkeitsbrunnen_--_2015_--_6733.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Burden_of_proof_(law)"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 입증책임 체계는 헌법 제27조 제4항의 무죄추정원칙에 기초하고, 형사소송법에 의해 구체화되며, 대법원 및 헌법재판소의 판례를 통해 발전하여 왔다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동 대법원 청사" loading="lazy" />
+<figcaption>서울 서초구의 대법원 청사. 한국 민사·형사 사건의 최종심 법원이다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 헌법상 무죄추정원칙
 
@@ -69,6 +75,11 @@ Brennan 대법관의 다수의견은 수정헌법 제14조의 적법절차조항
 - 합리적 의심 기준을 헌법화하였다
 - 이를 범죄의 모든 구성요소에 적용하였다
 - 이 요건을 소년 절차에까지 확대하였다
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원. 이 글에서 다루는 헌법적 한계가 이곳의 판결로 정해졌다.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 구성요소 대 적극적 항변
 
@@ -110,6 +121,11 @@ StPO 제261조는 "법원은 전체 심리의 결과로부터 형성된 자유�
 
 이 원칙은 StPO에 명시적으로 법전화되어 있지 않으나, 기본법 제20조 제3항의 법치국가원리(Rechtsstaatsprinzip)에서 도출되는 헌법적 요건으로 간주된다. 이 원칙은 증거의 완전한 평가 이후 남아 있는 모든 의심이 피고인에게 유리하게 해소되어야 한다고 요구한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(BGH)" loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH). 민사·형사 사건의 최고 법원이다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 검찰의 입증부담
 
 독일 형사 절차에서 검찰은 다음을 입증할 부담을 진다:
@@ -137,6 +153,11 @@ StPO 제244조 제2항에 의거하여 법원은 진실을 탐구할 독립적 �
 ### 주요 ECHR 판례법
 
 **Salabiaku v. France, Application No. 10519/83, 1988년 10월 7일 판결:** 재판소는 사실상 또는 법률상 추정이 모든 법 체계에서 작동하며 제6조 제2항이 이를 전적으로 금지하지 않는다고 확립하였다. 그러나 "체약국은 이해관계의 중요성을 고려하고 방어권을 유지하는 합리적 한도 내에 이를 한정하여야 한다." 검찰은 최종적인 입증책임을 유지하여야 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="유럽인권재판소 대법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 대법정. 이 글에서 인용한 협약 판례가 이곳에서 선고되었다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Telfner v. Austria, Application No. 33501/96, 2001년 3월 20일 판결:** 재판소는 오스트리아 법원이 주로 신청인이 관련 차량의 주요 사용자라는 사실에 기초하여, 충분한 독립적 증거 없이 교통사고 야기에 대해 유죄를 선고한 경우 제6조 제2항 위반을 인정하였다. 재판소는 검찰이 유죄를 확립하기 위해 피고인의 설명 제공 실패에 의존할 수 없다고 판시하였다.
 

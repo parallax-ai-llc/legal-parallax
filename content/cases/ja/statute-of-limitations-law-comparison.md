@@ -4,7 +4,8 @@ name: "時効：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑事訴訟法", "民事訴訟法", "憲法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/70/Wooden_hourglass_3.jpg"
+imageCredit: "User:S Sepp, <a href=\"https://commons.wikimedia.org/wiki/File:Wooden_hourglass_3.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Statute_of_limitations"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-11"
 
 追加的な重要規則として、起訴後25年を超えて訴追される犯罪は公訴時効を超過したとみなされる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="ソウル汝矣島の韓国国会議事堂。国会は2015年、死刑に当たる殺人罪の公訴時効を廃止した。" loading="lazy" />
+<figcaption>ソウル汝矣島の韓国国会議事堂。国会は2015年、死刑に当たる殺人罪の公訴時効を廃止した。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 2015年の殺人に関する時効廃止
 
 国会は2015年7月24日に、ほぼ全会一致の投票で殺人罪の25年の公訴時効を廃止する改正を可決した。これは2007年12月の15年から25年への延長に続くものであった。この改正は持続的な世論の要求、特に華城連続殺人事件（화성 연쇄 살인 사건）との関連で推進された。同事件では、1986年から1991年の間に少なくとも10人の女性が強姦され殺害された。最後の犯罪の公訴時効は2006年4月に満了した。
@@ -77,6 +83,11 @@ lastUpdated: "2026-03-11"
 ### 連邦刑事時効
 
 連邦の一般的な時効は、18 U.S.C. § 3282に基づき非死刑犯罪について5年である。死刑犯罪は18 U.S.C. § 3281に基づき時効がない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="ワシントンD.C.の米国連邦最高裁判所。Stogner v. California(2003年)は時効が完成した犯罪の訴追を復活させることを禁じた。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。Stogner v. California(2003年)は時効が完成した犯罪の訴追を復活させることを禁じた。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 | 犯罪類型 | 時効期間 | 法的根拠 |
 |---------|---------|---------|
@@ -140,6 +151,11 @@ lastUpdated: "2026-03-11"
 
 この廃止は殺人（Mord）にのみ適用され、故殺（Totschlag）その他の犯罪には適用されなかった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Bundesarchiv_B_145_Bild-F091457-0002%2C_Bundestag%2C_Plenarsaal_w%C3%A4hrend_Sitzung.jpg" alt="ボンで開会中の連邦議会。1979年に殺人罪の時効を廃止し、ナチス犯罪の訴追を可能にし続けた。" loading="lazy" />
+<figcaption>ボンで開会中の連邦議会。1979年に殺人罪の時効を廃止し、ナチス犯罪の訴追を可能にし続けた。<span class="credit">Munker, Georg, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F091457-0002,_Bundestag,_Plenarsaal_w%C3%A4hrend_Sitzung.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### 絶対的時効期間（Absolute Verjährung）
 
 殺人以外の犯罪について、StGB第78c条第3項は通常の時効期間の2倍に相当する絶対的最大時効期間を課している。この絶対的期間が満了した場合、いかなる中断や停止にもかかわらず訴追は遮断される。例えば、5年の時効を有する犯罪の絶対的上限は10年である。
@@ -177,6 +193,11 @@ lastUpdated: "2026-03-11"
 欧州人権条約は特定の時効期間を確立していない。代わりに、欧州人権裁判所は、条約の基本的権利保障、特に以下の条項に照らして各国の時効を評価する：
 
 **第6条第1項――裁判を受ける権利：** 裁判所は、時効が法的安定性、被告人の保護、および証拠の保全という正当な目的に資することを認識しつつも、時効期間が裁判所へのアクセスの権利そのものの本質を損なってはならないと判示している。不均衡に短い時効期間、または請求者が合理的に訴因を知り得る前に進行を開始する時効期間は、第6条に違反し得る。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧州人権裁判所の法廷。Stubbings v. UK(1996年)は出訴期間の制限を裁判を受ける権利の正当な制限と認めた。" loading="lazy" />
+<figcaption>欧州人権裁判所の法廷。Stubbings v. UK(1996年)は出訴期間の制限を裁判を受ける権利の正当な制限と認めた。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **第2条――生命の権利（手続的義務）：** 国家は死亡を効果的に捜査する手続的義務を負う。裁判所は、捜査が不十分であった場合に国内の時効がこの義務から国家を免責し得ないと判示してきた。
 

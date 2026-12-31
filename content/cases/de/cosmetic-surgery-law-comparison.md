@@ -4,7 +4,8 @@ name: "Regulierung der Schönheitschirurgie: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Gesundheitsrecht", "Verbraucherschutz", "Medizinregulierung"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Ministry_of_Health_and_Welfare%28South_Korea%29.JPG/1280px-Ministry_of_Health_and_Welfare%28South_Korea%29.JPG"
+imageCredit: "Minseong Kim, <a href=\"https://commons.wikimedia.org/wiki/File:Ministry_of_Health_and_Welfare(South_Korea).JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cosmetic_surgery"
 lastUpdated: "2026-03-11"
@@ -58,6 +59,11 @@ Südkorea fördert aktiv den Medizintourismus in der Schönheitschirurgie durch 
 ### Rechtlicher Rahmen
 
 Den Vereinigten Staaten fehlt ein einheitlicher bundesstaatlicher Regulierungsrahmen für die Schönheitschirurgie. Die Regulierung verteilt sich auf bundesstaatliche medizinische Lizenzbehörden, die FDA (für Geräte und injizierbare Produkte) und die FTC (für Werbung).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Apex_Building%2C_headquarters_of_the_Federal_Trade_Commission%2C_on_Constitution_Avenue_and_7th_Streets_in_Washington%2C_D.C.jpg/1280px-The_Apex_Building%2C_headquarters_of_the_Federal_Trade_Commission%2C_on_Constitution_Avenue_and_7th_Streets_in_Washington%2C_D.C.jpg" alt="Apex Building, Sitz der Federal Trade Commission in Washington, D.C." loading="lazy" />
+<figcaption>Mangels eines einheitlichen Bundesrahmens geht die Federal Trade Commission gegen irreführende Werbung für Schönheitsoperationen vor, während die FDA Medizinprodukte und Injektionsmittel reguliert.<span class="credit">Harrison Keely, <a href="https://commons.wikimedia.org/wiki/File:The_Apex_Building,_headquarters_of_the_Federal_Trade_Commission,_on_Constitution_Avenue_and_7th_Streets_in_Washington,_D.C.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Bundesstaatliche Medical Practice Acts:** Jeder Bundesstaat definiert über sein Medical Practice Act, welche Berufstätigen chirurgische Eingriffe durchführen dürfen und welcher Umfang ihrer zulässigen Praxis ist. Vom Vorstand zertifizierte plastische Chirurgen, Dermatologen, Gesichtsplastische Chirurgen und Okuloplastische Chirurgen führen häufig kosmetische Eingriffe durch. Kontroversen sind in Bezug auf die Ausweitung kosmetischer Eingriffe auf nicht-ärztliche Praktiker entstanden, einschließlich Krankenpflegekräfte und Arzthelfer, wobei die Bundesstaaten unterschiedliche Richtlinien verabschieden.
 
@@ -117,11 +123,21 @@ Der Skandal um die Brustimplantate von Poly Implant Prothèse (PIP), der 2010 au
 
 Die Verordnung (EU) 2017/745 des Europäischen Parlaments und des Rates vom 5. April 2017 über Medizinprodukte gilt für implantierbare kosmetische Geräte einschließlich Brustimplantaten, Hautfüllern und Liposuktionsgeräten. Die MDR, vollständig anwendbar seit dem 26. Mai 2021 (nach Verlängerung aufgrund der COVID-19-Pandemie), ersetzte die Richtlinien 93/42/EWG und 90/385/EWG. Wichtige Bestimmungen umfassen verstärkte klinische Bewertung vor dem Inverkehrbringen, obligatorische eindeutige Produktidentifizierung (UDI) zur Rückverfolgbarkeit, gestärkte Benennung und Aufsicht der benannten Stellen sowie Anforderungen an die Marktüberwachung und Vigilanz nach Inverkehrbringen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Plenarsaal des Europäischen Parlaments in Straßburg" loading="lazy" />
+<figcaption>Die von Europäischem Parlament und Rat verabschiedete Medizinprodukteverordnung 2017/745 erfasst Brustimplantate und Dermalfiller und gilt seit 26. Mai 2021 vollständig.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Anhang XVI -- Geräte ohne medizinischen Zweck:** Bemerkenswerterweise erweitert die MDR ihren Anwendungsbereich auf bestimmte Produkte ohne medizinischen Zweck, einschließlich Kontaktlinsen, Geräte für die Liposuktion und Geräte für Laser- oder intensiv gepulstes Lichtbehandlungen zur Hautstraffung, Tattooentfernung oder Haarentfernung. Dies war eine erhebliche Erweiterung, die durch Bedenken hinsichtlich der Patientensicherheit veranlasst wurde.
 
 ### Europäischer Gerichtshof für Menschenrechte
 
 **Csoma/Rumänien (Beschwerdenr. 8759/05, Urteil vom 15. Januar 2013):** Der Gerichtshof befasste sich mit einem Fall, in dem eine Frau schwere Komplikationen nach einer illegalen Abtreibung durch einen nicht zugelassenen Praktiker erlitt. Obwohl es sich nicht direkt um einen Fall der Schönheitschirurgie handelt, etablierte das Urteil Grundsätze in Bezug auf die staatlichen Verpflichtungen, medizinische Eingriffe zu regulieren, die Patientensicherheit zu schützen und die Rechenschaftspflicht für nicht zugelassene medizinische Praxis zu gewährleisten.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>In Csoma v. Romania (2013) formulierte der Straßburger Gerichtshof staatliche Pflichten, medizinische Eingriffe zu regulieren, die Patientensicherheit zu schützen und nicht zugelassene Behandler zur Verantwortung zu ziehen.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Codarcea/Rumänien (Beschwerdenr. 31675/04, Urteil vom 2. Juni 2009):** Der Gerichtshof stellte einen Verstoß gegen Artikel 8 fest, wo eine Patientin schwere Entstellungen durch einen Schönheitschirurgieeingriff erlitt und das innerstaatliche Rechtssystem keine wirksamen Rechtsbehelfe bot. Der Fall unterstrich, dass die Staaten positive Verpflichtungen haben, eine angemessene Regulierung und Rechenschaftsmechanismen für die Schönheitschirurgie zu gewährleisten.
 

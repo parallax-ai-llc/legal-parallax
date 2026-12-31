@@ -4,7 +4,8 @@ name: "神经技术监管：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["科技法", "生命伦理", "人权法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/EEG_cap.jpg"
+imageCredit: "Thuglas at English Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:EEG_cap.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Neurotechnology"
 lastUpdated: "2026-03-11"
@@ -77,6 +78,11 @@ lastUpdated: "2026-03-11"
 | Minnesota | HF 1370 (2024) | 已提出；综合性神经数据保护 |
 | Vermont | S 203 (2024) | 委员会审议中 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ac/Brain-computer_interface_%28schematic%29.jpg" alt="脑机接口示意图" loading="lazy" />
+<figcaption>脑机接口（BCI）示意图：记录并解码神经信号，用以控制外部设备。<span class="credit">Carmena et al., PLoS Biology, <a href="https://commons.wikimedia.org/wiki/File:Brain-computer_interface_(schematic).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.5">CC BY 2.5</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -124,6 +130,11 @@ Deutscher Ethikrat于2023年11月14日发布了题为"Mensch und Maschine -- Her
 
 该建议不具有约束力，但为包括韩国、美国和德国在内的OECD成员国建立了规范性期望。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_002.jpg/1280px-Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_002.jpg" alt="巴黎米埃特城堡的经合组织总部" loading="lazy" />
+<figcaption>位于巴黎米埃特城堡的经合组织（OECD）总部。经合组织理事会于2019年通过了神经技术建议。<span class="credit">MySociety, <a href="https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_20_March_2019_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 欧洲委员会战略行动计划（2023年）
 
 欧洲委员会生物伦理委员会（DH-BIO）于2023年启动了关于神经技术与人权的战略行动计划，审视现有人权文件——特别是《欧洲人权公约》和《人权与生物医学公约》（Oviedo Convention, 1997年）——是否充分保护免受与神经技术相关的心理隐私、认知自由和个人身份威胁。
@@ -142,9 +153,19 @@ EU AI Act于2024年6月13日通过，通过其基于风险的分类系统间接�
 
 IBC于2021年12月发布了题为"神经技术伦理"的报告，建议各国制定专门的神经技术治理法律框架，涉及心理隐私、认知自由（改变自身心理状态的权利）、心理完整性权利（保护免受未经授权的操纵）和心理连续性（个人身份的保存）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Paris_-_UNESCO_%2829775501630%29.jpg/1280px-Paris_-_UNESCO_%2829775501630%29.jpg" alt="巴黎联合国教科文组织总部" loading="lazy" />
+<figcaption>位于巴黎的联合国教科文组织总部。教科文组织一直主导神经技术全球伦理标准的制定工作。<span class="credit">Fred Romero from Paris, France, <a href="https://commons.wikimedia.org/wiki/File:Paris_-_UNESCO_(29775501630).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 智利——宪法神经权利
 
 虽然不在四个核心司法管辖区之内，但智利开创性的神经权利立法值得一提。2021年10月25日，智利成为首个通过修改宪法第19条第1款在宪法上保护神经权利的国家，规定"科学和技术发展应服务于人民，并应在尊重生命及身体和心理完整性的前提下进行"。实施法律（Ley 21.383/2024）禁止脑数据的销售、商业化和未经授权的使用，并建立了心理隐私保护。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Edificio_del_Congreso_Nacional_de_Chile_%28Valpara%C3%ADso%29.jpg/1280px-Edificio_del_Congreso_Nacional_de_Chile_%28Valpara%C3%ADso%29.jpg" alt="瓦尔帕莱索的智利国会大厦" loading="lazy" />
+<figcaption>2021年为保护&quot;神经权利&quot;而修改宪法的智利国会，位于瓦尔帕莱索。<span class="credit">ShootingStarMax, <a href="https://commons.wikimedia.org/wiki/File:Edificio_del_Congreso_Nacional_de_Chile_(Valpara%C3%ADso).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

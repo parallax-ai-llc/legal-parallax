@@ -4,7 +4,8 @@ name: "Sorgerecht: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Familienrecht", "Kinderrechte", "Zivilrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg/1280px-Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg"
+imageCredit: "Jakub Hałun, <a href=\"https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations,_New_York_City,_20231001_1103_1006.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_custody"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Das Sorgerecht -- die rechtliche Bestimmung, welcher Elternteil oder Vormund das
 ### Rechtsrahmen
 
 Das Sorgerecht in Südkorea wird hauptsächlich durch die Artikel 837 (Sorgerechtsbestimmung bei Scheidung), 909 (elterliche Autorität) und 912 (Ausübung der elterlichen Autorität) des Zivilgesetzes (민법) geregelt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Gebäude des Obersten Gerichtshofs der Republik Korea in Seoul" loading="lazy" />
+<figcaption>Koreanische Familiengerichte entscheiden über das Sorgerecht nach den Artikeln 837, 909 und 912 des Zivilgesetzbuchs; letzte Instanz ist der Oberste Gerichtshof.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Artikel 837:** Bei der Scheidung sollen die Eltern durch Vereinbarung bestimmen, wer das Sorgerecht für etwaige Kinder hat. Wird keine Vereinbarung erzielt oder ist eine Vereinbarung unmöglich, soll das Familiengericht das Sorgerecht auf Antrag eines Elternteils bestimmen. Das Gericht kann die Sorgerechtsregelungen jederzeit ändern, wenn die Umstände es erfordern.
 
@@ -101,6 +107,11 @@ Elterlicher Umzug -- bei dem der sorgeberechtigte Elternteil mit dem Kind an ein
 
 Der Supreme Court hat das fundamentale Recht der Eltern anerkannt, die Betreuung und Erziehung ihrer Kinder unter der Due-Process-Klausel des vierzehnten Verfassungszusatzes zu lenken (Troxel v. Granville, 530 U.S. 57 (2000)). Dieses Recht begrenzt staatliche Eingriffe in elterliche Entscheidungen, schreibt aber nicht vor, wie die Sorge zwischen zwei geeigneten Eltern zugewiesen werden soll.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>In Troxel v. Granville (2000) erkannte der Supreme Court das Grundrecht der Eltern aus dem 14. Zusatzartikel an, über Pflege und Erziehung ihrer Kinder zu bestimmen.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## Deutschland
 
 ### Rechtsrahmen
@@ -110,6 +121,11 @@ Das deutsche Sorgerecht wird durch die §§ 1626-1698b BGB und die Verfahrensbes
 ### Gemeinsames Sorgerecht
 
 **Verheiratete Eltern:** Das gemeinsame Sorgerecht setzt sich nach der Scheidung automatisch fort, es sei denn, ein Elternteil beantragt die alleinige Sorge. Das Gericht kann einem Elternteil die alleinige Sorge nur dann übertragen, wenn dies dem Wohl des Kindes dient (§ 1671 BGB). In der Praxis wird das gemeinsame Sorgerecht in etwa 95 Prozent der Scheidungen aufrechterhalten.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Gebäude des Bundesverfassungsgerichts in Karlsruhe" loading="lazy" />
+<figcaption>2010 (1 BvR 420/09) erklärte das Bundesverfassungsgericht die Regelung für verfassungswidrig, nach der nicht verheiratete Väter das gemeinsame Sorgerecht nur mit Zustimmung der Mutter erhalten konnten.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Unverheiratete Eltern:** Vor 2013 hatte die Mutter eines unehelichen Kindes die alleinige Sorge, und der Vater konnte das gemeinsame Sorgerecht nur mit Zustimmung der Mutter erhalten. Dies wurde reformiert nach:
 
@@ -143,6 +159,11 @@ Die UN-KRK, von allen Rechtsordnungen außer den Vereinigten Staaten ratifiziert
 ### Rechtsprechung zu Artikel 8 EMRK
 
 Der EGMR hat eine umfangreiche sorgerechtsbezogene Rechtsprechung nach Artikel 8 entwickelt:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Im Fall Neulinger und Shuruk gegen Schweiz (2010) entschied die Große Kammer, dass das Kindeswohl in Sorgerechts- und Rückführungsverfahren vorrangig sein muss.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Neulinger und Shuruk gegen Schweiz (Beschwerde Nr. 41615/07, Große Kammer, 6. Juli 2010):** Das Gericht entschied, dass in Sorge- und Rückführungsverfahren das Wohl des Kindes die vorrangige Erwägung sein muss und dass die innerstaatlichen Behörden eine eingehende Prüfung der gesamten Familiensituation durchführen müssen.
 

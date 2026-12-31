@@ -4,7 +4,8 @@ name: "Entrapment: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Procedure", "Police Powers", "Constitutional Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1280px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg"
+imageCredit: "ajay_suresh, <a href=\"https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Entrapment"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ South Korea lacks a statutory provision explicitly addressing entrapment, relyin
 
 **Decision 2005Do1247 (2005):** The Supreme Court established the definitive framework for evaluating entrapment claims, distinguishing two categories:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho-dong, Seoul." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-dong, Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Opportunity-Providing Entrapment (기회제공형 함정수사):** Where the suspect already has criminal intent or predisposition and the police merely provide an opportunity or facilitate the commission of the planned offense, the investigation is lawful and evidence obtained is admissible. This form of entrapment is considered a legitimate investigative technique.
 
 **Crime-Instigating Entrapment (범의유발형 함정수사):** Where the police actively create criminal intent in a person who had no prior disposition to commit the offense -- through persistent solicitation, exploitation of vulnerabilities, or deceptive inducements -- the investigation is unlawful. Evidence obtained through such methods is excluded under Article 308-2 of the Criminal Procedure Act (위법수집증거 배제법칙), and the defendant may be acquitted.
@@ -67,6 +73,11 @@ The United States has the most developed body of entrapment doctrine of any juri
 ### Subjective Test (Federal Majority Approach)
 
 **Sorrells v. United States, 287 U.S. 435 (1932):** The Supreme Court first recognized the entrapment defense in a case involving a Prohibition-era defendant persuaded by an undercover officer to sell whiskey. Justice Hughes' majority opinion held that the defense turns on the defendant's predisposition: "the controlling question" is "whether the defendant is a person otherwise innocent whom the Government is seeking to punish for an alleged offense which is the product of the creative activity of its own officials."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="The Supreme Court of the United States in Washington, D.C." loading="lazy" />
+<figcaption>The Supreme Court of the United States in Washington, D.C.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Sherman v. United States, 356 U.S. 369 (1958):** The Court reaffirmed the subjective test in a case where a government informant repeatedly asked the defendant, a recovering drug addict, to obtain narcotics for him. The Court reversed the conviction, finding that the government's conduct "played on the weaknesses of an innocent party and beguiled him into committing crimes which he otherwise would not have attempted."
 
@@ -100,6 +111,11 @@ Section 110a StPO authorizes the deployment of undercover agents (police officer
 
 The Federal Court of Justice (Bundesgerichtshof) has held that police-instigated offenses violate the principle of fair trial (faires Verfahren) derived from the rule of law (Rechtsstaatsprinzip) under Article 20(3) of the Basic Law:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="The Erbgroßherzogliches Palais in Karlsruhe, seat of the Federal Court of Justice (BGH)." loading="lazy" />
+<figcaption>The Erbgroßherzogliches Palais in Karlsruhe, seat of the Federal Court of Justice (BGH).<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **BGH, 1 StR 148/84 (1984):** The BGH established that police crime provocation constitutes a mitigating factor requiring a substantial reduction in sentence, but does not mandate acquittal or a stay of proceedings.
 
 **BGH, 2 StR 97/14 (2015) (post-Furcht):** Following the ECHR's judgment in Furcht v. Germany, the BGH modified its approach to require that entrapment resulting from state provocation be remedied through exclusion of evidence obtained as a result of the provocation or, in exceptional cases, through a stay of proceedings, rather than merely a sentence reduction.
@@ -121,6 +137,11 @@ German courts assess entrapment through a proportionality analysis considering:
 ### ECHR Article 6(1) -- Right to a Fair Trial
 
 The ECHR has developed the most protective anti-entrapment framework of any system, treating police incitement as a fundamental violation of the right to a fair trial:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="The main courtroom of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The main courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Teixeira de Castro v. Portugal, Application No. 25829/94, Judgment of June 9, 1998:** Two undercover police officers, without judicial authorization, approached the applicant through an intermediary and asked him to supply heroin. The applicant, who had no criminal record and was not under investigation, obtained the drugs from a third party and was arrested upon delivery. The Court unanimously found a violation of Article 6(1), holding that "the two police officers did not confine themselves to investigating Mr. Teixeira de Castro's criminal activity in an essentially passive manner but exercised an influence such as to incite the commission of the offence." The judgment established the foundational principle that police must not go beyond "essentially passive" investigation.
 

@@ -4,7 +4,8 @@ name: "메타버스 규제: 다국적 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법적 분석", "비교법", "디지털 거버넌스"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Virtual_reality_headset.jpg/1280px-Virtual_reality_headset.jpg"
+imageCredit: "FloppaIngénieur, <a href=\"https://commons.wikimedia.org/wiki/File:Virtual_reality_headset.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Metaverse"
 lastUpdated: "2026-03-16"
@@ -125,6 +126,11 @@ lastUpdated: "2026-03-16"
 - **디지털시장법(Regulation (EU) 2022/1925):** DMA의 게이트키퍼 의무 -- 상호운용성 요건, 자기우대 금지, 데이터 이동성 포함 -- 는 몰입형 플랫폼이 게이트키퍼로 지정될 경우 메타버스 생태계를 크게 재형성할 수 있다. 핵심 플랫폼 서비스에 대한 유럽위원회의 지정 절차가 특정 메타버스 플랫폼에 대한 DMA의 적용을 결정할 것이다.
 - **데이터법(Regulation (EU) 2023/2854):** 데이터 공유 및 이동성에 관한 데이터법의 규정은 메타버스 플랫폼에 직접적 영향을 미치며, 이용자가 플랫폼 간에 자신의 데이터(이용자 생성 콘텐츠 및 가상 자산 포함)에 접근하고 이동할 수 있도록 요구한다.
 - **유럽위원회의 가상 세계 이니셔티브(2023년):** 위원회는 "Web 4.0 및 가상 세계에 관한 EU 이니셔티브: 다음 기술 전환에서의 선도"(COM(2023) 442 final)에 관한 소통문을 발표하여, 개방성, 상호운용성 및 기본권 보호에 기반한 가상 세계의 유럽 거버넌스 전략을 개요하였다. 이 이니셔티브에는 거버넌스 원칙에 관한 권고를 도출한 가상 세계에 관한 시민 패널(2023~2024년)이 포함되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부(베를레몽 빌딩)" loading="lazy" />
+<figcaption>브뤼셀의 유럽연합 집행위원회 본부(베를레몽 빌딩)<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 주요 원칙 및 지침
 

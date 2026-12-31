@@ -4,7 +4,8 @@ name: "学校バウチャー：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["教育法", "憲法", "公共政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Central_High_School_%28Cleveland%29.jpg/1280px-Central_High_School_%28Cleveland%29.jpg"
+imageCredit: "Gesetzlich geshulzt in Detschland, <a href=\"https://commons.wikimedia.org/wiki/File:Central_High_School_(Cleveland).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/School_voucher"
 lastUpdated: "2026-03-11"
@@ -58,6 +59,11 @@ lastUpdated: "2026-03-11"
 
 米国は、修正第1条の宗教条項を解釈する一連の最高裁判決によって形作られた、世界で最も広範かつ論争の激しい学校バウチャーの枠組みを発展させてきた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="ワシントンD.C.の米国連邦最高裁判所。Zelman v. Simmons-Harris(2002年)でクリーブランドのバウチャー制度を合憲とし、Carson v. Makin(2022年)でその原則を拡張した。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。Zelman v. Simmons-Harris(2002年)でクリーブランドのバウチャー制度を合憲とし、Carson v. Makin(2022年)でその原則を拡張した。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 主要な最高裁判決
 
 **Zelman v. Simmons-Harris, 536 U.S. 639 (2002)：** 最高裁は、保護者が宗教学校を含む私立学校で公費によるバウチャーを使用することを認めるクリーブランドの学校バウチャー制度を支持した。5対4の判決は、同制度が宗教に関して中立であり、学校ではなく保護者に直接援助を提供し、宗教的・世俗的選択肢の間で真正な選択を提供しているため、国教樹立条項に違反しないと判示した。
@@ -88,6 +94,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツの私立学校への公的資金提供のアプローチは、正式なバウチャー制度なしにバウチャー類似の仕組みを創出する独自の憲法的枠組みに根ざしている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Waldorfschule_Kiel_-_Haupthaus.jpg/1280px-Waldorfschule_Kiel_-_Haupthaus.jpg" alt="キールのシュタイナー学校。私立の代替学校(Ersatzschule)は基本法第7条4項に基づき多額の公的助成を受ける。" loading="lazy" />
+<figcaption>キールのシュタイナー学校。私立の代替学校(Ersatzschule)は基本法第7条4項に基づき多額の公的助成を受ける。<span class="credit">Simmmox, <a href="https://commons.wikimedia.org/wiki/File:Waldorfschule_Kiel_-_Haupthaus.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **基本法第7条第4項――Privatschulfreiheit：**
 
@@ -132,6 +143,11 @@ lastUpdated: "2026-03-11"
 ### 第1議定書第2条――教育を受ける権利
 
 「何人も教育を受ける権利を否定されない。国は教育および教授に関して引き受ける機能の行使において、親がその宗教的・哲学的信条に従って教育および教授を確保する権利を尊重するものとする。」
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。Kjeldsen, Busk Madsen and Pedersen v. Denmark(1976年)は第1議定書上の教育に関する親の権利を解釈した。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。Kjeldsen, Busk Madsen and Pedersen v. Denmark(1976年)は第1議定書上の教育に関する親の権利を解釈した。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 主要なECHR判例
 

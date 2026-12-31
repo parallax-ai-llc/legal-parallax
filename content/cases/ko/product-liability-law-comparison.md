@@ -4,7 +4,8 @@ name: "제조물 책임: 관할권별 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["불법행위법", "소비자 보호", "제품 안전"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg"
+imageCredit: "Sitacuisses, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Product_liability"
 lastUpdated: "2026-03-11"
@@ -136,6 +137,11 @@ ProdSG(2011)는 일반 제품 안전에 관한 EU Directive 2001/95/EC를 이행
 
 1985년 7월 25일의 결함 제품에 대한 책임에 관한 회원국의 법률, 규정 및 행정 규정의 근접화에 관한 이사회 지침 85/374/EEC는 EU 차원의 기초적 제조물 책임 체계를 확립하였다. 주요 조항:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg" alt="유럽연합 집행위원회 본부인 브뤼셀의 베를레몽 빌딩." loading="lazy" />
+<figcaption>유럽연합 집행위원회 본부인 브뤼셀의 베를레몽 빌딩.<span class="credit">EmDee, <a href="https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **엄격책임(제1조):** "생산자는 자신의 제품의 결함으로 인한 손해에 대해 책임을 진다."
 
 **결함의 정의(제6조):** 모든 사정을 고려할 때 사람이 기대할 권리가 있는 안전성을 제공하지 못하는 경우 제품은 결함이 있다.
@@ -152,6 +158,11 @@ ProdSG(2011)는 일반 제품 안전에 관한 EU Directive 2001/95/EC를 이행
 | Skov v. Bilka (C-402/03) | 2006 | 지침은 입증책임에 관한 국내 규칙을 배제하지 않음 |
 | Boston Scientific (C-503/13, C-504/13) | 2015 | 알려진 결함률이 있는 그룹에 속하는 제품은 개별 제품의 결함을 증명하지 않아도 결함으로 분류될 수 있음 |
 | Veedfald v. Aarhus Amtskommune (C-203/99) | 2002 | 지침은 서비스 제공에 사용되는 제품에 적용됨 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="룩셈부르크의 유럽연합 사법재판소." loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소.<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 새로운 제조물 책임 지침 (EU) 2024/2853
 

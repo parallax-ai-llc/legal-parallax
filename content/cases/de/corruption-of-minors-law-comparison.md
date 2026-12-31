@@ -4,7 +4,8 @@ name: "Verleitung Minderjähriger: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Strafrecht", "Jugendschutz", "Kinderwohlfahrt"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG"
+imageCredit: "Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corruption_of_minors"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ Artikel 17 des Kinderwohlfahrtsgesetzes zählt verbotene Handlungen gegen Kinder
 ### Gesetz zum Schutz von Kindern und Jugendlichen vor Sexualstraftaten (아동·청소년의 성보호에 관한 법률, APCYSO)
 
 Dieses Gesetz wurde nach mehreren prominenten Fällen erheblich gestärkt:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg" alt="Nationalversammlungsgebäude in Yeouido, Seoul" loading="lazy" />
+<figcaption>Die Nationalversammlung in Seoul hat das Gesetz zum Schutz von Kindern und Jugendlichen vor Sexualdelikten nach aufsehenerregenden Fällen wiederholt verschärft.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Cho-Doo-soon-Fall (2008):** Der sexuelle Übergriff auf ein achtjähriges Mädchen durch Cho Doo-soon, der nur eine Strafe von 12 Jahren erhielt (reduziert wegen seiner behaupteten Trunkenheit), löste nationale Empörung aus und führte zu bedeutenden gesetzgeberischen Reformen, einschließlich der Einführung der elektronischen Fußfessel für Sexualstraftäter, der erweiterten Registrierungspflichten für Sexualstraftäter und der Abschaffung der Trunkenheitsverteidigung für Sexualverbrechen gegen Minderjährige.
 
@@ -137,17 +143,32 @@ Verstöße werden in erster Linie als Ordnungswidrigkeiten mit Geldbußen behand
 
 Das Gesetz zur Bekämpfung sexualisierter Gewalt gegen Kinder (2021) stufte den sexuellen Kindesmissbrauch von einem Vergehen zu einem Verbrechen um und erhöhte die Mindeststrafen erheblich. § 176 StGB sieht nun eine Mindeststrafe von einem Jahr Haft für sexuellen Missbrauch eines Kindes vor, und § 176b (Cybergrooming) wurde mit Strafen von drei Monaten bis fünf Jahren eingeführt.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstagsgebäude in Berlin, Sitz des Bundestages" loading="lazy" />
+<figcaption>Mit dem Gesetz zur Bekämpfung sexualisierter Gewalt gegen Kinder stufte der Bundestag 2021 den sexuellen Missbrauch von Kindern nach § 176 StGB zum Verbrechen hoch.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## EGMR & EU
 
 ### Europäischer Gerichtshof für Menschenrechte
 
 **A./Vereinigtes Königreich (Beschwerdenr. 25599/94, 1998):** Der Gerichtshof stellte einen Verstoß gegen Artikel 3 fest, weil das britische Recht eine "angemessene Züchtigung" von Kindern durch Eltern erlaubte, und stellte fest, dass der Staat keinen angemessenen Schutz gegen Behandlung oder Bestrafung gewährleistet hatte, die die Schwelle des Artikels 3 überschritt.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>In A v. United Kingdom (1998) entschied der Straßburger Gerichtshof, dass die Rechtfertigung der angemessenen Züchtigung Kinder nicht ausreichend nach Art. 3 schützte.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **C.N./Vereinigtes Königreich (Beschwerdenr. 4239/08, 2012):** Der Gerichtshof stellte einen Verstoß gegen Artikel 4 (Verbot der Sklaverei und Zwangsarbeit) fest, weil das britische Recht keine angemessenen strafrechtlichen Bestimmungen zum Schutz vor häuslicher Knechtschaft eines Minderjährigen vorsah.
 
 ### EU-Richtlinie 2011/93/EU
 
 Die Richtlinie zur Bekämpfung des sexuellen Missbrauchs und der sexuellen Ausbeutung von Kindern legt Mindeststandards in der gesamten EU fest:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Plenarsaal des Europäischen Parlaments in Straßburg" loading="lazy" />
+<figcaption>Europäisches Parlament und Rat verabschiedeten die Richtlinie 2011/93/EU mit Mindeststandards gegen sexuellen Missbrauch und sexuelle Ausbeutung von Kindern.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 - **Artikel 3:** Sexuelle Missbrauchsdelikte mit minimalen Höchststrafen von 5-10 Jahren.
 - **Artikel 4:** Sexuelle Ausbeutungsdelikte mit minimalen Höchststrafen von 5-10 Jahren.

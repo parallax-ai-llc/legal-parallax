@@ -4,7 +4,8 @@ name: "Einlagensicherung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Bankrecht", "Finanzmarktregulierung", "Verbraucherschutz"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/20/FDIC_Headquarters.jpg"
+imageCredit: "Federa Deposit Insurance Corporation, <a href=\"https://commons.wikimedia.org/wiki/File:FDIC_Headquarters.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deposit_insurance"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ Die KDIC erfüllt mehrere Aufgaben über die Einlagenauszahlung hinaus:
 | Prüfung von Finanzinstituten | Depositor Protection Act Art. 21 |
 | Rückgewinnung öffentlicher Mittel | Sondergesetz zur Rückgewinnung öffentlicher Mittel |
 | Vermeidung von Moral Hazard | Depositor Protection Act Art. 21-2 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/KDIC_Building.JPG/1280px-KDIC_Building.JPG" alt="Der Sitz der Korea Deposit Insurance Corporation (KDIC)" loading="lazy" />
+<figcaption>Der Sitz der Korea Deposit Insurance Corporation (KDIC)<span class="credit">Kianpark, <a href="https://commons.wikimedia.org/wiki/File:KDIC_Building.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Abwicklungsrahmen
 
@@ -118,6 +124,11 @@ Die Pleiten der Silicon Valley Bank (10. März 2023), Signature Bank (12. März 
 - Die SVB hatte etwa 175 Milliarden USD an Einlagen, von denen etwa 94 Prozent nicht versichert waren
 - Die FDIC, die Federal Reserve und das Finanzministerium beriefen sich auf die "Systemrisikoausnahme" gemäß 12 U.S.C. § 1823(c)(4)(G), um alle Einleger zu schützen, einschließlich nicht versicherter Einleger
 - Diese Maßnahme löste eine kongressionale Debatte über die Anhebung der FDIC-Deckungsgrenze aus, mit Vorschlägen von 2 Millionen USD (für Geschäftskonten) bis hin zu unbegrenzter Deckung
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/3003_West_Tasman_Drive_entrance%2C_Santa_Clara%2C_California.jpg/1280px-3003_West_Tasman_Drive_entrance%2C_Santa_Clara%2C_California.jpg" alt="Die frühere Zentrale der Silicon Valley Bank in Santa Clara, Kalifornien, deren Zusammenbruch im März 2023 die Behörden zum Schutz aller Einlagen veranlasste" loading="lazy" />
+<figcaption>Die frühere Zentrale der Silicon Valley Bank in Santa Clara, Kalifornien, deren Zusammenbruch im März 2023 die Behörden zum Schutz aller Einlagen veranlasste<span class="credit">Minh Nguyen, <a href="https://commons.wikimedia.org/wiki/File:3003_West_Tasman_Drive_entrance,_Santa_Clara,_California.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Deutschland
 
@@ -182,6 +193,11 @@ Die vorgeschlagene dritte Säule der Bankenunion, EDIS, wird seit dem ursprüngl
 - Moral Hazard: Risikoteilung vor abgeschlossener Bereinigung von Altlasten
 - Fiskalische Transfers: indirekte Subventionierung von Bankensystemen, die als weniger solide wahrgenommen werden
 - Souveränität: nationale Einlagensicherungssysteme spiegeln nationale fiskalische Entscheidungen wider
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/European_Central_Bank_-_new_building_under_construction_-_Frankfurt_-_Germany_-_08.jpg/1280px-European_Central_Bank_-_new_building_under_construction_-_Frankfurt_-_Germany_-_08.jpg" alt="Die Europäische Zentralbank in Frankfurt; ein Europäisches Einlagenversicherungssystem würde die von ihr beaufsichtigte Bankenunion vervollständigen" loading="lazy" />
+<figcaption>Die Europäische Zentralbank in Frankfurt; ein Europäisches Einlagenversicherungssystem würde die von ihr beaufsichtigte Bankenunion vervollständigen<span class="credit">Dontworry, <a href="https://commons.wikimedia.org/wiki/File:European_Central_Bank_-_new_building_under_construction_-_Frankfurt_-_Germany_-_08.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### EuGH-Rechtsprechung
 

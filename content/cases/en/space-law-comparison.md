@@ -4,7 +4,8 @@ name: "Space Law: Cross-Jurisdictional Comparison"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Comparative Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Signing_Outer_Space_Treaty.jpg"
+imageCredit: "ITU, <a href=\"https://commons.wikimedia.org/wiki/File:Signing_Outer_Space_Treaty.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Space_law"
 lastUpdated: "2026-03-11"
@@ -19,6 +20,11 @@ Space law encompasses the body of international treaties, national legislation, 
 ### Legal Framework
 
 South Korea's space law framework has evolved rapidly as the country has developed indigenous launch capabilities and expanded its commercial space sector.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/KSLV-II_replica.jpg" alt="A replica of the Nuri (KSLV-II) rocket, developed by the Korea Aerospace Research Institute." loading="lazy" />
+<figcaption>A replica of the Nuri (KSLV-II) rocket, developed by the Korea Aerospace Research Institute.<span class="credit">ImpMK, <a href="https://commons.wikimedia.org/wiki/File:KSLV-II_replica.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 | Statute | Purpose | Key Provisions |
 |---------|---------|----------------|
@@ -63,6 +69,11 @@ South Korea's space law framework has evolved rapidly as the country has develop
 ### Federal Framework
 
 The United States has the most comprehensive and longest-established commercial space regulatory framework in the world, with multiple federal agencies sharing jurisdiction.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Artemis_accords_with_Germany.jpg/1280px-Artemis_accords_with_Germany.jpg" alt="Germany signing the U.S.-led Artemis Accords in 2023." loading="lazy" />
+<figcaption>Germany signing the U.S.-led Artemis Accords in 2023.<span class="credit">NASA, <a href="https://commons.wikimedia.org/wiki/File:Artemis_accords_with_Germany.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 | Statute / Authority | Citation | Purpose |
 |---------------------|----------|---------|
@@ -112,6 +123,11 @@ Several U.S. states have enacted legislation to attract commercial space activit
 ### Legal Framework
 
 Germany currently lacks a comprehensive national space law but is in the process of developing the Weltraumgesetz (WRG). Space activities are regulated through a patchwork of existing legislation and international obligations.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/DLR_01_Vorstandsgeb%C3%A4ude_CCBY4.0.jpg/1280px-DLR_01_Vorstandsgeb%C3%A4ude_CCBY4.0.jpg" alt="Headquarters of the German Aerospace Center (DLR) in Cologne." loading="lazy" />
+<figcaption>Headquarters of the German Aerospace Center (DLR) in Cologne.<span class="credit">Own work, <a href="https://commons.wikimedia.org/wiki/File:DLR_01_Vorstandsgeb%C3%A4ude_CCBY4.0.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 | Legal Source | Relevance |
 |-------------|-----------|
@@ -187,6 +203,11 @@ While no ECtHR case has directly addressed space law, several decisions establis
 | **IRIS2** | Resilient, interconnected, and secure satellite constellation | Approved 2023; secure connectivity infrastructure |
 
 **Outer Space Treaty Obligations of EU Member States:** All 27 EU Member States are parties to the Outer Space Treaty. Article VI requires each state to authorize and continuously supervise the space activities of its non-governmental entities. The absence of national space legislation in several Member States (including Germany, pending the WRG) has been identified as a compliance gap. States with comprehensive national space laws include France (Loi relative aux operations spatiales, 2008), the United Kingdom (Space Industry Act, 2018), and the Netherlands (Space Activities Act, 2007).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/71/Ariane_6_on_pad.jpg" alt="ESA's Ariane 6 rocket on the launch pad." loading="lazy" />
+<figcaption>ESA's Ariane 6 rocket on the launch pad.<span class="credit">ESA, <a href="https://commons.wikimedia.org/wiki/File:Ariane_6_on_pad.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en">CC BY-SA 3.0 igo</a></span></figcaption>
+</figure>
 
 **European Space Agency (ESA):** While not an EU institution, ESA cooperates closely with the EU under the Financial Framework Partnership Agreement (FFPA). ESA's 22 Member States (not all EU members) participate in optional programs based on geographic return principles. ESA liability is governed by the ESA Convention and bilateral agreements with launch service providers and cooperating states.
 

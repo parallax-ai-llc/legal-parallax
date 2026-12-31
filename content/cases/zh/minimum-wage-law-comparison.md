@@ -4,7 +4,8 @@ name: "最低工资：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["劳动法", "经济政策", "社会福利法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Protest_demanding_%2415-hr_minimum_wage_%2831289972956%29.jpg/1280px-Protest_demanding_%2415-hr_minimum_wage_%2831289972956%29.jpg"
+imageCredit: "Fibonacci Blue from Minnesota, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Protest_demanding_$15-hr_minimum_wage_(31289972956).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Minimum_wage"
 lastUpdated: "2026-03-11"
@@ -97,6 +98,11 @@ lastUpdated: "2026-03-11"
 | 西雅图 | 20.76美元 | 按CPI指数化 |
 | 丹佛 | 18.29美元 | 按CPI指数化 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Dinkytown_minimum_wage_march-Fight_for_15.jpg/1280px-Dinkytown_minimum_wage_march-Fight_for_15.jpg" alt="明尼阿波利斯要求提高地方最低工资的“为15美元而战”游行" loading="lazy" />
+<figcaption>明尼阿波利斯要求提高地方最低工资的“为15美元而战”游行<span class="credit">Fibonacci Blue, <a href="https://commons.wikimedia.org/wiki/File:Dinkytown_minimum_wage_march-Fight_for_15.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **小费员工低标准：** FLSA允许对小费员工适用每小时2.13美元的降低最低工资，前提是小费使总薪酬达到或超过标准最低工资（"小费抵扣"制度）。八个州已取消小费抵扣，要求所有雇主无论小费多少均须支付全额州最低工资。
 
 ### 执法
@@ -112,6 +118,11 @@ lastUpdated: "2026-03-11"
 ### 从行业协议到法定最低工资的转变
 
 法定最低工资的引入是社会民主党(SPD)在2013年与基民盟/基社盟联合执政谈判中的标志性政策诉求。每小时8.50欧元的初始费率是妥协的结果。这场政治辩论反映了德国传统上对集体谈判自治(Tarifautonomie)的高度依赖，雇主协会和部分经济学家警告法定最低工资会取代谈判并减少就业，而劳工权益倡导者则认为集体谈判覆盖率的下降（从1990年代中期的约75%降至2014年的不到50%）使法定下限成为必要。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="联邦议院所在地柏林国会大厦" loading="lazy" />
+<figcaption>联邦议院所在地柏林国会大厦<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 最低工资委员会(Mindestlohnkommission)
 
@@ -147,6 +158,11 @@ MiLoG的执法由打击黑工财务监察局(Finanzkontrolle Schwarzarbeit, FKS)
 ### EU Directive 2022/2041号《适当最低工资指令》
 
 2022年10月19日通过的Directive (EU) 2022/2041号建立了首个欧盟范围内的最低工资政策框架。该指令未设定欧洲统一最低工资，也不要求成员国引入法定最低工资。相反，它建立了适用于所有成员国的程序性要求。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="布鲁塞尔的欧盟委员会总部(贝尔莱蒙大楼)" loading="lazy" />
+<figcaption>布鲁塞尔的欧盟委员会总部(贝尔莱蒙大楼)<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **对拥有法定最低工资的成员国（27个中的21个）：** 指令要求制定明确稳定的最低工资设定和更新标准，包括购买力、工资总体水平及其分布、工资增长率和长期国家生产率水平。它要求定期及时更新（至少每两年一次，或对使用自动指数化的国家每四年一次）。成员国须建立或加强社会伙伴有效参与的咨询机构。指令提供了指示性参考值——总中位工资的60%或总平均工资的50%——成员国可用作指导，但这些并非约束性阈值。
 

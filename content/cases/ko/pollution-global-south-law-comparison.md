@@ -4,7 +4,8 @@ name: "오염 규제: 글로벌 사우스 법률 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "환경법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/Beijing_smog_comparison_August_2005.png"
+imageCredit: "Bobak, <a href=\"https://commons.wikimedia.org/wiki/File:Beijing_smog_comparison_August_2005.png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5\">CC BY-SA 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pollution"
 lastUpdated: "2026-03-17"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-17"
 
 인도의 오염 법체계는 식민 시대의 불법방해(nuisance) 원칙, 독립 후 입법, 확장적 헌법 해석을 통해 환경 기준을 사실상 입법해 온 극히 적극적인 사법부를 결합하고 있다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Low_visibility_due_to_Smog_at_New_Delhi_Railway_station_31st_Dec_2017_after_9AM_DSCN8829_1.jpg/1280px-Low_visibility_due_to_Smog_at_New_Delhi_Railway_station_31st_Dec_2017_after_9AM_DSCN8829_1.jpg" alt="2017년 12월 스모그로 시야가 흐려진 뉴델리 기차역." loading="lazy" />
+<figcaption>2017년 12월 스모그로 시야가 흐려진 뉴델리 기차역.<span class="credit">Sumita Roy Dutta, <a href="https://commons.wikimedia.org/wiki/File:Low_visibility_due_to_Smog_at_New_Delhi_Railway_station_31st_Dec_2017_after_9AM_DSCN8829_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - **수질(오염 방지 및 통제)법, 1974:** 인도 최초의 오염 전문 법률로, 중앙오염통제위원회(CPCB)와 주오염통제위원회(SPCB)를 설립하여 방류수 기준 설정, 오염산업의 설치·운영 동의 부여, 폐쇄 명령을 포함한 집행 조치 권한을 부여하였다.
 - **대기(오염 방지 및 통제)법, 1981:** CPCB/SPCB 체계를 대기질로 확대하여, 대기환경 기준 및 산업·차량 배출 기준을 확립하였다.
 - **환경(보호)법, 1986 (EPA):** 보팔 참사 이후 제정된 포괄적 입법으로, 중앙정부에 광범위한 규칙 제정 권한을 부여한다. 주요 하위 법령에는 유해폐기물관리규칙 2016, 환경영향평가고시 2006, 연안규제구역고시 2019, 국가대기환경기준 2009이 포함된다.
@@ -73,6 +79,11 @@ lastUpdated: "2026-03-17"
 - **M.C. Mehta v. Union of India (갠지스강 오염, 1987-2017):** 30년에 걸친 일련의 명령을 통해 칸푸르의 오염 가죽공장 폐쇄, 폐수처리시설 설치, 갠지스강 정화를 지시하였으며, INR 20,000 크로어(24억 달러)가 배정된 나마미 강게 사업(2014)으로 귀결되었다.
 - **M.C. Mehta v. Union of India (차량 오염, 1999):** 연방대법원은 델리의 전체 대중교통(버스, 삼륜차, 택시)을 정해진 기한 내에 압축천연가스(CNG)로 전환하도록 명령하여, 델리의 대기질을 변화시키고 사법부의 기술 전환 명령 권한을 확립하였다.
 - **수도권 및 인접지역 대기질관리위원회법, 2021:** 델리-수도권 지역의 EPCA(환경오염 방지·통제 당국)를 대체하는 법정 위원회를 설립하여, 대기질 위반에 대해 최대 INR 1 크로어의 과태료와 최대 5년의 징역을 부과할 권한을 부여하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="뉴델리의 인도 대법원." loading="lazy" />
+<figcaption>뉴델리의 인도 대법원.<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 아프리카 (나이지리아 및 남아프리카)
 
@@ -129,6 +140,11 @@ lastUpdated: "2026-03-17"
 
 2015년 11월 5일 미나스제라이스주 마리아나의 푼당 광미댐 붕괴로 4,370만 입방미터의 철광석 광미가 유출되어, 19명이 사망하고 히우도시 수계 680km가 황폐화되었다. 이 댐은 Vale S.A.와 BHP Billiton의 합작회사인 Samarco가 운영하였다. 2016년 Samarco, Vale, BHP와 연방·주 정부 간의 행위조정합의(TAC)에 따라 레노바 재단이 설립되어, BRL 200억(38억 달러)이 배상과 복원에 투입되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Bento_Rodrigues%2C_Mariana%2C_Minas_Gerais_%2822828956680%29.jpg" alt="2015년 푼다웅 댐 붕괴로 진흙에 묻힌 미나스제라이스주 마리아나의 벤투호드리게스 마을." loading="lazy" />
+<figcaption>2015년 푼다웅 댐 붕괴로 진흙에 묻힌 미나스제라이스주 마리아나의 벤투호드리게스 마을.<span class="credit">Rogério Alves/TV Senado, <a href="https://commons.wikimedia.org/wiki/File:Bento_Rodrigues,_Mariana,_Minas_Gerais_(22828956680).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 2019년 1월 25일 브루마디뉴의 코헤구 두 페이장 광미댐이 붕괴하여 270명이 사망 — 브라질 역사상 최악의 광산 재해가 되었다. Vale S.A.는 2021년 2월 미나스제라이스주와 BRL 376.8억(약 70억 달러)의 합의에 동의하였으며, 이는 라틴아메리카 역사상 최대의 환경 배상 합의이다. 16명의 Vale 및 TÜV SÜD 직원이 가중살인(homicídio qualificado)으로 형사 기소되었다. 영국에서는 Municipio de Mariana v. BHP Group (2022) EWCA Civ 951 소송을 통해 20만 명 이상의 청구인이 영국 법원에서 BHP를 상대로 소송을 진행할 수 있게 되었다.
 
 ### 주요 사건
@@ -150,6 +166,11 @@ lastUpdated: "2026-03-17"
 ### 초경계 연무
 
 2015년 인도네시아 연무 위기는 주로 수마트라와 칼리만탄의 유지야자 및 펄프목재 조림지 개발을 위한 이탄지 및 산림 화재로 인한 일련의 초경계 오염 사건 중 최악이었다. 이 위기는 싱가포르, 말레이시아, 필리핀, 태국에 영향을 미쳤으며, 세계은행은 인도네시아에만 161억 달러의 경제적 손실을, 지역 전체에서 약 100,300명의 조기 사망(Koplitz et al., Environmental Research Letters, 2016)의 건강 영향을 추정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Satellite_image_of_2015_Southeast_Asian_haze_-_20150924.jpg/1280px-Satellite_image_of_2015_Southeast_Asian_haze_-_20150924.jpg" alt="인도네시아 화재에서 퍼진 2015년 동남아시아 연무의 위성 사진." loading="lazy" />
+<figcaption>인도네시아 화재에서 퍼진 2015년 동남아시아 연무의 위성 사진.<span class="credit">NASA Earth Observatory, <a href="https://commons.wikimedia.org/wiki/File:Satellite_image_of_2015_Southeast_Asian_haze_-_20150924.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ASEAN 초경계 연무오염 협정(2002년 체결, 2003년 발효)이 주요 다자간 체계이다. 인도네시아는 수년간의 지연 끝에 2014년 비준하였다. 이 협정은 모니터링 및 통보 체계, ASEAN 초경계연무오염통제조정센터, 연무 방지·완화 의무를 확립하나, 구속력 있는 집행 메커니즘이 없으며 불간섭과 합의의 "ASEAN 방식"에 의존한다.
 

@@ -4,7 +4,8 @@ name: "묘지 훼손: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "문화유산법", "장례법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/J%C3%BCdischer_Friedhof_Worms-4277.jpg/1280px-J%C3%BCdischer_Friedhof_Worms-4277.jpg"
+imageCredit: "Dietrich Krieger, <a href=\"https://commons.wikimedia.org/wiki/File:J%C3%BCdischer_Friedhof_Worms-4277.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Desecration"
 lastUpdated: "2026-03-11"
@@ -46,6 +47,11 @@ lastUpdated: "2026-03-11"
 ### 문화유산 보호
 
 문화재보호법은 역사적 또는 고고학적으로 중요한 매장지에 대한 추가적 보호를 제공한다. 조선왕릉 중 다수가 유네스코 세계유산으로 지정되어 있으며 최고 수준의 보호를 받는다. 이 법은 지정된 문화유산 유적에 대한 무단 발굴, 변경 또는 손상을 금지하며, 7년 이하의 징역 또는 7,000만 원 이하의 벌금에 처한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/UNESCO_World_Heritage%2C_Royal_Tombs_of_the_Joseon_Dynasty.jpg/1280px-UNESCO_World_Heritage%2C_Royal_Tombs_of_the_Joseon_Dynasty.jpg" alt="문화유산으로 보호되는 유네스코 세계유산 조선왕릉" loading="lazy" />
+<figcaption>문화유산으로 보호되는 유네스코 세계유산 조선왕릉<span class="credit">Jeon Han, <a href="https://commons.wikimedia.org/wiki/File:UNESCO_World_Heritage,_Royal_Tombs_of_the_Joseon_Dynasty.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 장사 등에 관한 법률
 
@@ -118,6 +124,11 @@ lastUpdated: "2026-03-11"
 
 유대인 묘지의 훼손은 독일에서 반복되는 문제로, 중대한 법적, 정치적 함의를 지닌다. 독일 유대인중앙회의(Zentralrat der Juden in Deutschland)는 지속적인 사건을 기록하여 왔다. 2021년 가일렌키르헨의 주목할 만한 사건에서, 나치 상징물로 유대인 묘지를 훼손한 범인들은 제168조(묘지 훼손)와 제130조(국민 선동, Volksverhetzung) 모두에 따라 유죄 판결을 받아 3년 이상의 합산 형을 선고받았다. 검찰은 묘지 훼손과 홀로코스트 기억 사이의 연관성을 강조하며 이러한 행위가 민주적 가치에 대한 공격을 구성한다고 주장하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Freudental_judenfriedhof_gesch%C3%A4ndet_1.jpg/1280px-Freudental_judenfriedhof_gesch%C3%A4ndet_1.jpg" alt="바덴뷔르템베르크주 프로이덴탈 유대인 묘지의 쓰러뜨려진 묘비" loading="lazy" />
+<figcaption>바덴뷔르템베르크주 프로이덴탈 유대인 묘지의 쓰러뜨려진 묘비<span class="credit">Zacharias L., <a href="https://commons.wikimedia.org/wiki/File:Freudental_judenfriedhof_gesch%C3%A4ndet_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 기념물보호법(Denkmalschutzrecht)
 
 독일의 란트(연방주)는 역사적으로 중요한 매장지에 대한 추가적 보호를 제공하는 별도의 기념물보호법(Denkmalschutzgesetze)을 유지하고 있다. 이 법률은 보호 유적에 대한 모든 발굴이나 변경에 허가를 요구하고 위반에 대해 행정적 제재를 부과한다. 보호 대상에는 중세 교회 묘지, 전쟁 묘지(Kriegsgräber) 및 선사시대 고분이 포함된다.
@@ -125,6 +136,11 @@ lastUpdated: "2026-03-11"
 ### 전쟁 묘지(전쟁묘지법, Kriegsgräbergesetz)
 
 1965년 전쟁 및 폭정 희생자 묘지 유지에 관한 법률(Gesetz über die Erhaltung der Gräber der Opfer von Krieg und Gewaltherrschaft, Gräbergesetz)은 전쟁 및 폭정의 희생자 묘지에 대한 특별한 보호를 제공한다. 독일전쟁묘지관리협회(Volksbund Deutsche Kriegsgräberfürsorge e.V.)는 46개국에서 약 832개의 전쟁 묘지를 관리하고 있다. 전쟁 묘지의 훼손은 StGB 제168조에 따른 형사 처벌과 전쟁묘지법에 따른 행정적 제재를 모두 수반한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Bitburg_%28Eifel%29%3B_Soldatenfriedhof_und_Kriegsgr%C3%A4berst%C3%A4tte_Kolmesh%C3%B6he_a.jpg/1280px-Bitburg_%28Eifel%29%3B_Soldatenfriedhof_und_Kriegsgr%C3%A4berst%C3%A4tte_Kolmesh%C3%B6he_a.jpg" alt="독일 전쟁묘지법의 보호를 받는 비트부르크의 콜메스회에 전몰자 묘지" loading="lazy" />
+<figcaption>독일 전쟁묘지법의 보호를 받는 비트부르크의 콜메스회에 전몰자 묘지<span class="credit">Colling-architektur, <a href="https://commons.wikimedia.org/wiki/File:Bitburg_(Eifel);_Soldatenfriedhof_und_Kriegsgr%C3%A4berst%C3%A4tte_Kolmesh%C3%B6he_a.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## ECHR 및 EU
 
@@ -137,6 +153,11 @@ lastUpdated: "2026-03-11"
 **Elli Poluhas Dödsbo v. Sweden (Application No. 61564/00, 2006):** 재판소는 국가가 과부의 요청에 따른 사망한 남편의 유해 발굴 및 이전을 거부한 사건을 다루었다. 위반은 인정하지 않았으나, 매장 및 유해 처리에 관한 문제가 제8조의 범위에 속한다는 것을 확인하였다.
 
 **Sabanchiyeva and Others v. Russia (Application No. 38450/05, 2013):** 재판소는 러시아 당국이 의심되는 전투원들의 시신을 매장을 위해 유족에게 반환하기를 거부한 사건에서 제8조 위반을 인정하였다. 재판소는 사망한 사람을 매장할 권리가 사생활 및 가정생활에 대한 존중의 권리의 한 측면이라고 강조하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="스트라스부르 유럽인권재판소의 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU 기본결정 2008/913/JHA
 

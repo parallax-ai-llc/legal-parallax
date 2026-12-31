@@ -4,7 +4,8 @@ name: "違憲審査制度：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["憲法", "司法制度", "民主的統治"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg"
+imageCredit: "Wei-Te Wong, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Judicial_review"
 lastUpdated: "2026-03-11"
@@ -73,9 +74,19 @@ lastUpdated: "2026-03-11"
 
 米国における違憲審査は憲法に明示的に列挙されていないが、Marbury v. Madison, 5 U.S. (1 Cranch) 137 (1803)においてジョン・マーシャル最高裁長官により憲法原則として確立された。米国の制度は付随的違憲審査を採用している。すなわち、すべての裁判所――連邦および州、第一審および控訴審――が審理中の事件および争訟の文脈において法律の合憲性を判断することができ、最高裁判所が最終的な裁定者として機能する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の米国連邦最高裁判所" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。米国の違憲審査は付随的・分散型で、すべての裁判所が違憲の法律の適用を拒否できる。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Marbury v. Madison (1803)
 
 マーシャル長官の判決は、いくつかの基本原則を確立した：憲法は最高法規である、憲法に反する立法行為は無効である、そして法が何であるかを述べることは断固として司法府の職分であり義務である。この事件は、ウィリアム・マーベリーが国務長官ジェームズ・マディソンに裁判官任命状の交付を命じるマンダマス令状を求めたことから生じた。マーシャルは、マーベリーが任命状を受ける権利を有するとしながらも、1789年司法法がマンダマス令状に関して最高裁判所に付与した第一審管轄権が、憲法の定める最高裁判所の第一審管轄権の範囲を超えていると判示し、これにより連邦法の一部を無効化して違憲審査権を確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/John_Marshall_by_Henry_Inman%2C_1832.jpg" alt="ヘンリー・インマン画のジョン・マーシャル首席判事の肖像（1832年）" loading="lazy" />
+<figcaption>Marbury v. Madison判決（1803年）を執筆したジョン・マーシャル首席判事。ヘンリー・インマンによる1832年の肖像画。<span class="credit">Henry Inman, <a href="https://commons.wikimedia.org/wiki/File:John_Marshall_by_Henry_Inman,_1832.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 原告適格と司法判断適合性
 
@@ -105,6 +116,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 連邦憲法裁判所（Bundesverfassungsgericht）は1951年に基本法第93条および第94条に基づき設立された。同裁判所は各8名の裁判官で構成される2つの法廷に編成されており、裁判官は12年の非再任の任期を務める。半数は連邦議会（Bundestag）により、残りの半数は連邦参議院（Bundesrat）により、それぞれ3分の2の多数で選出される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg" alt="カールスルーエのドイツ連邦憲法裁判所" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所。1951年以来、ドイツの専門的な憲法裁判機関である。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 手続
 
@@ -143,6 +159,11 @@ ECtHRは超国家的な違憲審査の一形態を行使し、加盟国の法律
 - **生ける文書の法理：** 条約は現代の状況に照らした「生ける文書」として解釈される（Tyrer v. United Kingdom, 1978）。
 - **パイロット判決手続：** 組織的または構造的な問題に対して、裁判所は根本的な欠陥を特定し、一般的な是正措置を求めるパイロット判決を下すことができる（Broniowski v. Poland, 2004）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所（人権宮）" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 欧州連合司法裁判所
 
 CJEUはいくつかの手続を通じてEU法の統一的解釈と適用を確保する：
@@ -159,6 +180,11 @@ CJEUはいくつかの手続を通じてEU法の統一的解釈と適用を確�
 - **直接効果：** EU法は国内裁判所において個人が強制執行可能な権利を創出する（Van Gend en Loos, Case 26/62, 1963）。
 - **優越性：** EU法は抵触する国内法に優先する（Costa v. ENEL, Case 6/64, 1964）。
 - **国家責任：** 加盟国はEU法違反に対して損害賠償責任を負うことがある（Francovich, Joined Cases C-6/90 and C-9/90, 1991）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所（CJEU）。EU法令の有効性を審査し、EU法の優位を確立した。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 裁判所間の緊張関係
 

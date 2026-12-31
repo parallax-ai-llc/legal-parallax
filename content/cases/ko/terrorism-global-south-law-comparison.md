@@ -4,7 +4,8 @@ name: "대테러법: 글로벌 사우스 법적 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "국가안보법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Bali_Bombing_Memorial_in_Kuta.jpg/1280px-Bali_Bombing_Memorial_in_Kuta.jpg"
+imageCredit: "Ken Eckert, <a href=\"https://commons.wikimedia.org/wiki/File:Bali_Bombing_Memorial_in_Kuta.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Counter-terrorism"
 lastUpdated: "2026-03-17"
@@ -51,6 +52,11 @@ lastUpdated: "2026-03-17"
 ### UAPA 체계
 
 불법활동(방지)법 1967(UAPA)은 2004, 2008, 2012, 2019년에 대폭 개정되어 인도의 주요 대테러법으로 기능한다. 제15조는 "테러 행위"를 인도의 통일, 무결성, 안보, 경제 안보 또는 주권을 위협하거나 위협할 가능성이 있는, 또는 국민에게 공포를 유발할 의도로 행해진 모든 행위로 광범위하게 정의한다. 제43D조 제5항은 사실상 불가능한 보석 기준을 부과하여, 사건 일지 또는 보고서의 검토에서 "해당 인물에 대한 혐의가 일응 사실이라고 믿을 합리적 근거"가 있는 경우 법원이 보석을 거부하도록 요구한다. 대법원은 NIA v. Zahoor Ahmad Shah Watali (2019) 5 SCC 1에서 이 규정을 제한적으로 해석하여, 법원이 증거에 대한 상세한 분석 없이 검찰 측 사건을 액면 그대로 받아들여야 한다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Sansad_Bhavan,_Delhi,_BNK.jpg/1280px-Sansad_Bhavan,_Delhi,_BNK.jpg" alt="뉴델리의 인도 국회의사당" loading="lazy" />
+<figcaption>불법활동방지법(UAPA)을 여러 차례 개정해 온 뉴델리의 인도 국회의사당.<span class="credit">Nikhilb239, <a href="https://commons.wikimedia.org/wiki/File:Sansad_Bhavan,_Delhi,_BNK.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 2019년 개정(2019년 법률 제28호)은 조직뿐만 아니라 개인을 테러리스트로 지정하는 권한(개정 제35조)을 도입하였다.
 

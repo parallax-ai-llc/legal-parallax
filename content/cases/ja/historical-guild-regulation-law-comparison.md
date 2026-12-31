@@ -4,7 +4,8 @@ name: "ギルドと商人規制：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史"
 occupation: ["法制史", "比較法", "商法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_%28waardijns%29_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg/1280px-Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_%28waardijns%29_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg"
+imageCredit: "Rembrandt, <a href=\"https://commons.wikimedia.org/wiki/File:Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_(waardijns)_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Guild"
 lastUpdated: "2026-03-16"
@@ -111,6 +112,11 @@ Gabriel Baerのエジプトのギルドに関する研究とHaim Gerberのオス
 
 **職人ギルド（Zunft, métier, mystery）**：特定の職業――織工、金細工師、パン職人、なめし工など――の従事者を組織する団体。職人ギルドは徒弟制度を通じて参入を統制し、品質基準を設定し、価格と労働時間を規律し、競争を制限した。13世紀から14世紀までに、職人ギルドは大部分のヨーロッパの都市において商人ギルドに代わって経済組織の主要な形態となった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Grand_Place%2C_Zunfth%C3%A4user%2C_S%C3%BCdwest.JPG/1280px-Grand_Place%2C_Zunfth%C3%A4user%2C_S%C3%BCdwest.JPG" alt="ブリュッセルのグラン・プラスに並ぶギルドハウス。" loading="lazy" />
+<figcaption>ブリュッセルのグラン・プラスに並ぶギルドハウス。<span class="credit">Christoph Radtke, <a href="https://commons.wikimedia.org/wiki/File:Grand_Place,_Zunfth%C3%A4user,_S%C3%BCdwest.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 徒弟制度
 
 ギルド規制は徒弟、職人（Geselle, compagnon）、親方の三層階層を中心としていた：
@@ -134,6 +140,11 @@ Sheilagh Ogilvieの*The European Guilds: An Economic Analysis*（2019年）が�
 ### リヴァリー・カンパニーと都市規制
 
 ロンドンのリヴァリー・カンパニー――Mercers, Grocers, Drapers, Fishmongers, Goldsmiths, その他――はロンドン市内のそれぞれの職業に対する独占的統制を付与する王の特許を保持していた。Goldsmiths' Companyの検定と刻印の機能（エドワード1世の法令に基づき1300年に遡る）は、今日まで続く貴金属の品質基準を確立した。リヴァリー・カンパニーは徒弟修業、品質、市場アクセスを統制し、集合的にCourt of Common Councilを通じてロンドン市を統治した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Goldsmiths%27_Hall_2024-05-15.jpg/1280px-Goldsmiths%27_Hall_2024-05-15.jpg" alt="最古のリバリー・カンパニーの一つが拠点とするシティ・オブ・ロンドンのゴールドスミス・ホール。" loading="lazy" />
+<figcaption>最古のリバリー・カンパニーの一つが拠点とするシティ・オブ・ロンドンのゴールドスミス・ホール。<span class="credit">Matt Brown, <a href="https://commons.wikimedia.org/wiki/File:Goldsmiths%27_Hall_2024-05-15.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### Statute of Artificers（1563年）
 

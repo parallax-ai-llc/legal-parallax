@@ -4,7 +4,8 @@ name: "중죄살인법칙: 관할권 간 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "살인죄법", "헌법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Central_Criminal_Court%2C_Old_Bailey_-_geograph.org.uk_-_2503473.jpg"
+imageCredit: "Stephen Richards, <a href=\"https://commons.wikimedia.org/wiki/File:Central_Criminal_Court,_Old_Bailey_-_geograph.org.uk_-_2503473.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Felony_murder_rule"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 | 제301조의2 (강간살인) | 강간 | 고의적 살해 | 사형 또는 무기징역 |
 | 제259조 (상해치사) | 상해 | 사망 | 3년 이상의 징역 |
 | 제277조 (중체포·중감금치사) | 불법체포·감금(가중) | 사망 | 3년 이상의 징역 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원 청사" loading="lazy" />
+<figcaption>서울 서초동의 대법원 청사<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 주관적 요건
 
@@ -98,6 +104,11 @@ lastUpdated: "2026-03-11"
 
 미국 역사상 가장 중요한 중죄살인 개혁이 캘리포니아에서 이루어졌다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/California_State_Capitol%2C_June_2019.jpg/1280px-California_State_Capitol%2C_June_2019.jpg" alt="2018년 중범죄 모살 규칙을 축소한 SB 1437이 통과된 새크라멘토의 캘리포니아 주의사당" loading="lazy" />
+<figcaption>2018년 중범죄 모살 규칙을 축소한 SB 1437이 통과된 새크라멘토의 캘리포니아 주의사당<span class="credit">Frank Schulenburg, <a href="https://commons.wikimedia.org/wiki/File:California_State_Capitol,_June_2019.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **SB 1437 (2018):** 캘리포니아 형법(California Penal Code) 제188조와 제189조를 개정하여 중죄살인 피고인이 다음 중 하나에 해당할 것을 요구하였다: (1) 실제 살해자였거나; (2) 실제 살해자는 아니었으나 살해 고의를 가지고 실제 살해자를 방조, 교사, 조언, 명령, 유도, 교사, 요청 또는 지원하였거나; (3) 기저 중죄의 "주요 참여자"로서 "인간 생명에 대한 무모한 무관심"으로 행동하였을 것.
 
 **SB 775 (2021):** SB 1437의 재량형 규정을 자연적이고 개연적인 결과 원칙에 기반한 살인 미수 유죄 판결에까지 확대하였다.
@@ -113,6 +124,11 @@ lastUpdated: "2026-03-11"
 | Enmund v. Florida, 458 U.S. 782 | 1982 | 살해 고의 또는 주요 참여 없는 중죄살인에 대한 사형은 위헌 |
 | Tison v. Arizona, 481 U.S. 137 | 1987 | 무모한 무관심을 가진 주요 참여자에 대한 사형은 허용 |
 | People v. Banks, 61 Cal. 4th 788 | 2015 | "주요 참여자"에 대한 다중 요소 검증 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 독일
 
@@ -146,6 +162,11 @@ lastUpdated: "2026-03-11"
 
 **연방헌법재판소(BVerfG), 1972년 3월 14일 결정 (2 BvR 41/71):** 연방헌법재판소는 형사 처벌이 인간 존엄 원칙(기본법 제1조)과 법치국가 원칙(Rechtsstaatsprinzip, 기본법 제20조)에서 도출되는 범죄자의 개인적 책임에 비례해야 한다고 확립하였다. 이 헌법적 체계는 사망에 대한 유책한 주관적 상태의 입증 없이 살인 책임을 부과하는 것을 배제한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="카를스루에의 독일 연방헌법재판소" loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 학계의 비판
 
 독일 법학자들은 중죄살인법칙에 대해 특히 비판적이었다. Claus Roxin 교수는 이를 현대 유책성 원칙과 양립할 수 없는 "고대 엄격책임의 잔재"로 묘사하였다. Hans-Heinrich Jescheck 교수도 마찬가지로 이 원칙이 처벌이 개인의 책임에 상응해야 한다는 근본적 요건을 위반한다고 특징지었다.
@@ -155,6 +176,11 @@ lastUpdated: "2026-03-11"
 ### 유럽인권재판소
 
 유럽인권재판소는 중죄살인 원칙에 대해 직접 판결한 바 없으나, 여러 협약 원칙이 그 양립 가능성에 직접 관련된다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 청사" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 청사<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **제7조 -- 죄형법정주의:** 법원의 제7조 판례법은 범죄와 형벌이 명확히 정의되고 예견 가능할 것을 요구한다. 중죄살인법칙이 관련 없는 중죄로부터 살인 고의를 전가하는 것은 그로 인한 살인 유죄 판결이 제7조의 의미 내에서 "예견 가능한지" 여부에 대한 의문을 제기한다.
 

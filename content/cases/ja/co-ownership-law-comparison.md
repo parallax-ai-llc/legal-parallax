@@ -4,7 +4,8 @@ name: "不動産共有：法域横断比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "物権法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg/1280px-Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg"
+imageCredit: "Triplec85, <a href=\"https://commons.wikimedia.org/wiki/File:Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Concurrent_estate"
 lastUpdated: "2026-03-16"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-16"
 ### 大法院判例
 
 **一人の共有者による排他的使用：** 大法院は、一人の共有者が自己の持分を超えて共有物全体を排他的に使用する場合、他の共有者はその持分に対応する部分の賃料相当額の補償を請求できると判示している（大法院判決2001Da17633）。この権利は正式な使用合意の有無にかかわらず存在する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの大法院庁舎" loading="lazy" />
+<figcaption>大法院は、共有者の一人が持分を超えて共有物を独占的に使用する場合、他の共有者に賃料相当額を返還すべきだと判示してきた。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **先買権と第三者への売却：** 一部の大陸法体系とは異なり、韓国法は他の共有者が第三者にその持分を売却する際の法定先買権（우선매수권）を共有者に付与していない。ただし、農地については農地法が別途の譲渡制限を課す場合がある。
 
@@ -137,6 +143,11 @@ BGB第749条に基づき、Bruchteilsgemeinschaftの各共有者はいつでも�
 ### ECHRの比例性分析
 
 欧州人権裁判所は、第1議定書第1条に基づく共有紛争を取り扱い、共有権が条約上の保護を受ける「財産」（possessions）を構成することを認めてきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>欧州人権裁判所は共有持分を第1議定書第1条の財産とみなし、強制的な分割・売却の比例性を審査している。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **強制分割と売却：** 裁判所は、共有財産の強制分割または売却が共有者の財産権に対する正当化された干渉を構成するかどうかを審査してきた。*Brosset-Triboulet and Others v. France*（事件番号34078/02、2010年）において、大法廷は公有の海岸地に建設された不動産に影響する取壊し命令の比例性を検討し、個人の財産に対する期待と海岸保全の公益との均衡を論じた。裁判所は、適切な手続的保障が少数共有者の利益を保護する限り、国家が共有管理規則の策定において広範な裁量の余地を享受することを認めた。
 

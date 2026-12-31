@@ -4,7 +4,8 @@ name: "상속 및 승계법: 글로벌 남반구 법률 비교"
 date: "2026-03-17"
 nationality: "글로벌 남반구"
 occupation: ["법률 분석", "비교법", "상속법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg"
+imageCredit: "Subhashish Panigrahi, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Inheritance"
 lastUpdated: "2026-03-17"
@@ -29,6 +30,11 @@ lastUpdated: "2026-03-17"
 ### 민법전 상속 체계
 
 중국의 상속법은 민법전 제6편(제1119-1163조)에 성문화되어 1985년 상속법을 대체하였다. 이 제도는 성평등과 가족 부양 의무라는 사회주의 원칙을 반영하면서도 경제 개혁을 수용한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supreme_People%27s_Court_in_Beijing.jpg/1280px-Supreme_People%27s_Court_in_Beijing.jpg" alt="베이징의 중국 최고인민법원" loading="lazy" />
+<figcaption>2021년 민법전 상속편에 관한 사법해석을 내리는 베이징의 최고인민법원.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Supreme_People%27s_Court_in_Beijing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **법정상속(法定继承, 제1127-1132조):**
 - **제1순위:** 배우자, 자녀(양자녀 및 부양 관계를 유지한 의붓자녀 포함), 부모(양부모 및 부양 관계를 유지한 의붓부모 포함).
@@ -108,6 +114,11 @@ lastUpdated: "2026-03-17"
 
 **유언의 자유:** 남아프리카공화국은 일반적으로 완전한 유언의 자유를 허용한다 -- 유류분이 없다. 다만, 1990년 생존배우자부양법 제27호는 생존 배우자가 유산으로부터 합리적 부양을 청구할 수 있도록 허용하며, 법원은 적절히 규정하지 않은 유언을 변경할 수 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="요하네스버그의 남아프리카공화국 헌법재판소" loading="lazy" />
+<figcaption>Bhe v. Magistrate, Khayelitsha(2004)에서 관습법상 남성 장자상속 원칙을 위헌으로 무효화한 남아공 헌법재판소.<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 라틴아메리카
 
 ### 브라질: 유류분과 강제 상속
@@ -115,6 +126,11 @@ lastUpdated: "2026-03-17"
 브라질의 상속법(민법 2002년, 제1784-1856조)은 가장 보호적인 강제 상속 제도 중 하나를 확립한다:
 
 **필수 상속인(Herdeiros Necessarios, 제1845조):** 직계비속, 직계존속, 생존 배우자는 유류분 -- 유산의 50%(제1846조) -- 을 받을 자격이 있는 "필수 상속인"이다. 유언자는 나머지 50%(처분 가능 부분, porção disponivel)만 자유롭게 처분할 수 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Supremo_Tribunal_Federal_em_Bras%C3%ADlia.JPG/1280px-Supremo_Tribunal_Federal_em_Bras%C3%ADlia.JPG" alt="브라질리아의 브라질 연방대법원" loading="lazy" />
+<figcaption>2017년 배우자와 안정적 결합(união estável) 동반자의 상속권을 동등하게 한 브라질 연방대법원.<span class="credit">Joehawkins, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_em_Bras%C3%ADlia.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **법정상속 순위(제1829조):**
 1. 직계비속과 생존 배우자의 경합(완전 공유재산제 하에서 결혼하거나, 개인 재산이 없는 부분 공유재산제인 경우 제외)
@@ -149,6 +165,11 @@ lastUpdated: "2026-03-17"
 - 유언적 처분(와시야)은 유산의 1/3로 제한
 - **의무적 유증(Wasiat Wajibah):** 제209조는 이슬람법에 따라 상속하지 못하는 양자녀와 양부모가 의무적 유증을 통해 유산의 최대 1/3을 받을 수 있도록 규정한다 -- 이는 고전적 피크흐에서는 찾아볼 수 없는 혁신으로, 인도네시아 이슬람법 발전을 반영한다.
 - 대법원은 무슬림 피상속인의 비무슬림 상속인에게 의무적 유증을 적용하여(결정 제368 K/AG/1995호 및 후속 결정), 달리 배제되는 상속인을 포함하는 메커니즘을 제공하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg/1280px-Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg" alt="보고르의 종교법원(Pengadilan Agama)" loading="lazy" />
+<figcaption>보고르의 종교법원(Pengadilan Agama). 인도네시아 종교법원은 이슬람법 편찬(KHI)에 따른 이슬람 상속 분쟁을 심리한다.<span class="credit">Nur Cholis, <a href="https://commons.wikimedia.org/wiki/File:Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **아닷(관습) 상속:** 민족에 따라 극적으로 다르다:
 - **자바인:** 양계 상속; 많은 공동체에서 성별과 관계없이 자녀가 균등하게 상속한다. 세겐동 세피쿨 개념은 전통적으로 아들에게 딸의 2배 지분을 주었으나, 점차 균등 분배로 대체되고 있다.

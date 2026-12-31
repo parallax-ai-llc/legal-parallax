@@ -4,7 +4,8 @@ name: "Geldwäschebekämpfungs-Compliance: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Bankrecht", "Strafrecht", "Finanzregulierung"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/United_States_Treasury_building_2023.jpg/1280px-United_States_Treasury_building_2023.jpg"
+imageCredit: "Wisneyykarin, <a href=\"https://commons.wikimedia.org/wiki/File:United_States_Treasury_building_2023.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Money_laundering"
 lastUpdated: "2026-03-11"
@@ -107,6 +108,11 @@ Wichtige US-AML-Vollstreckungsmaßnahmen haben Strafen in Milliardenhöhe verhä
 
 Deutschlands AML-Pflichten sind primär im Geldwäschegesetz (GwG) kodifiziert, das 2017 umfassend überarbeitet wurde, um die Vierte EU-Geldwäscherichtlinie (Richtlinie (EU) 2015/849) umzusetzen, und 2020 für die Fünfte Richtlinie (Richtlinie (EU) 2018/843) geändert wurde.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg/1280px-Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg" alt="Die frühere Wirecard-Zentrale in Aschheim bei München; der Zusammenbruch des Unternehmens 2020 offenbarte Lücken der deutschen Finanzaufsicht." loading="lazy" />
+<figcaption>Die frühere Wirecard-Zentrale in Aschheim bei München; der Zusammenbruch des Unternehmens 2020 offenbarte Lücken der deutschen Finanzaufsicht.<span class="credit">Leo Molatore, <a href="https://commons.wikimedia.org/wiki/File:Wirecard_headquarters%2C_Aschheim_(49556187461).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **Wichtige Bestimmungen des GwG:**
 
 | Paragraph | Anforderung |
@@ -119,6 +125,11 @@ Deutschlands AML-Pflichten sind primär im Geldwäschegesetz (GwG) kodifiziert, 
 | § 56 | Verwaltungsgeldbußen bis zu 5 Mio. EUR oder 10 % des Jahresumsatzes |
 
 **Strafrechtliche Verantwortung -- § 261 StGB (Geldwäsche):** Geldwäsche ist nach § 261 des Strafgesetzbuchs strafbar. Die Reform von 2021 (in Kraft seit März 2021) erweiterte die Straftat grundlegend, indem sie die Anforderung beseitigte, dass Vortaten aus einem geschlossenen Katalog stammen müssen; alle Straftaten qualifizieren sich nun als potenzielle Vortaten (Allkriminalitätsansatz). Höchststrafe: 10 Jahre Freiheitsstrafe für besonders schwere Fälle (§ 261(4) StGB).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Bafin_Frankfurt.jpg/1280px-Bafin_Frankfurt.jpg" alt="Die Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin) in Frankfurt am Main." loading="lazy" />
+<figcaption>Die Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin) in Frankfurt am Main.<span class="credit">Asdrubal, <a href="https://commons.wikimedia.org/wiki/File:Bafin_Frankfurt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Transparenzregister
 
@@ -152,6 +163,11 @@ Das transformative AML-Paket 2024 der EU stellt einen Paradigmenwechsel von rich
 - Harmonisierte CDD-Regeln mit maximaler 25-prozentiger Schwelle für wirtschaftliches Eigentum (Artikel 16-29)
 - Umfassende Erfassung von Krypto-Asset-Dienstleistern (CASPs)
 - Politische Anforderungen für Drittländer
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission." loading="lazy" />
+<figcaption>Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Verordnung (EU) 2024/1620 (AMLA):** Errichtet die Anti-Money Laundering Authority mit Sitz in Frankfurt, Deutschland. AMLA wird:
 - Die risikoreichsten grenzüberschreitenden Verpflichteten direkt beaufsichtigen (zunächst bis zu 40 ausgewählte Einheiten)

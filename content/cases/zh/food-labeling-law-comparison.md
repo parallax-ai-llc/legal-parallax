@@ -4,7 +4,8 @@ name: "食品标签：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["农业法", "消费者保护", "公共卫生"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/FDA_Nutrition_Facts_Label_2016.png"
+imageCredit: "U.S. Food and Drug Administration, <a href=\"https://commons.wikimedia.org/wiki/File:FDA_Nutrition_Facts_Label_2016.png\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Food_labeling_regulations"
 lastUpdated: "2026-03-11"
@@ -77,6 +78,11 @@ lastUpdated: "2026-03-11"
 | 9 C.F.R. Part 317 | 肉制品标签（USDA FSIS） |
 | 9 C.F.R. Part 381 | 家禽制品标签（USDA FSIS） |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/FDA_Entrance_%2816792957331%29.jpg/1280px-FDA_Entrance_%2816792957331%29.jpg" alt="位于马里兰州白橡树的美国食品药品监督管理局园区入口" loading="lazy" />
+<figcaption>位于马里兰州白橡树的美国食品药品监督管理局园区入口<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:FDA_Entrance_(16792957331).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 里程碑案例
 
 **POM Wonderful LLC v. Coca-Cola Co., 573 U.S. 102 (2014)：** 最高法院裁定Lanham Act允许竞争者就涉嫌误导性的食品标签提起诉讼，即使标签符合FDA法规。该裁决确立了FDA监管合规不排斥联邦商标法下的不正当竞争索赔。
@@ -139,6 +145,11 @@ lastUpdated: "2026-03-11"
 
 欧盟委员会于2022年12月发布了统一强制性正面包装营养标签（FOPNL）系统的提案。截至2026年，成员国之间的谈判仍在继续，Nutri-Score模式（由法国、德国、比利时、荷兰、西班牙、卢森堡和瑞士支持）与NutrInform Battery模式（由意大利、捷克共和国和若干东欧国家支持）之间存在重大争论。该提案旨在以统一的欧盟强制性系统取代当前各国自愿正面包装营养标签体系的拼凑格局。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/70/Nutrition_facts_label_and_Nutri-Score_on_oranges.jpg" alt="橙子包装上的营养标签与Nutri-Score评级" loading="lazy" />
+<figcaption>橙子包装上的营养标签与Nutri-Score评级<span class="credit">The RedBurn, <a href="https://commons.wikimedia.org/wiki/File:Nutrition_facts_label_and_Nutri-Score_on_oranges.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### ECHR判例法——商业表达
 
 **Markt Intern Verlag GmbH and Klaus Beermann v. Germany (Application No. 10572/83, ECHR, November 20, 1989)：** 法院认定商业表达属于ECHR第10条（表达自由）的范围，确立了强制性食品标签要求必须对照表达自由权进行评估，但各国在为保护消费者和公共卫生而监管商业言论方面享有广泛的裁量余地。
@@ -154,6 +165,11 @@ lastUpdated: "2026-03-11"
 **Case C-609/12, Ehrmann (2014)：** 欧盟法院裁定食品产品上的健康声明即使是公认的和常用的，也必须符合Regulation 1924/2006，确认了欧盟健康声明授权制度的全面适用范围。
 
 **Case C-195/14, Teekanne (2015)：** 法院裁定食品标签必须根据对普通消费者产生的整体印象进行评估，准确的配料表并不能弥补包装上图片造成的误导性视觉印象。该案涉及包装上印有覆盆子和香草花图片但实际上不含覆盆子或香草成分的草本茶。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="位于卢森堡的欧盟法院" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

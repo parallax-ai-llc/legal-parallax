@@ -4,7 +4,8 @@ name: "任期限制：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["选举法", "宪法", "治理"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/FDR_in_1933.jpg/1280px-FDR_in_1933.jpg"
+imageCredit: "Elias Goldensky, <a href=\"https://commons.wikimedia.org/wiki/File:FDR_in_1933.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Term_limit"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的总统任期限制是世界上最严格的之一：单一五年任期，绝对没有再次当选的可能性。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Blue_House_Seoul_3.jpg/1280px-Blue_House_Seoul_3.jpg" alt="首尔青瓦台" loading="lazy" />
+<figcaption>首尔原总统府青瓦台。自1987年起韩国总统实行五年单任制。<span class="credit">kallerna, <a href="https://commons.wikimedia.org/wiki/File:Blue_House_Seoul_3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **《宪法》第70条（헌법 제70조）：** "总统的任期为五年，总统不得连任"（대통령의 임기는 5년으로 하며, 중임할 수 없다）。这一条款由第128(2)条加强，该条规定，任何延长总统任期或允许连任的宪法修正案提议对提议时在任的总统无效。
 
@@ -59,6 +65,11 @@ lastUpdated: "2026-03-11"
 宪法法院在若干裁决中处理了任期限制问题：
 
 **96Hun-Ma74决定（1996）：** 法院确认第70条中对总统连任的禁止是反映1987年宪法基本民主价值观的核心宪法条款。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_(2015).jpg/1280px-Constitutional_Court_of_Korea_(2015).jpg" alt="首尔的韩国宪法法院" loading="lazy" />
+<figcaption>首尔的韩国宪法法院<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **2004Hun-Na1决定（2004，总统弹劾）：** 在对卢武铉总统的弹劾程序中，法院的分析隐含地依赖单任期结构作为评估所指控宪法违规严重性的因素，指出单任期总统制以要求高度遵守宪法规范的方式集中权力和责任。
 
@@ -118,6 +129,11 @@ lastUpdated: "2026-03-11"
 ### 关于总理任期限制的辩论
 
 在Angela Merkel十六年任期之后，总理任期限制的提议重新引起关注。CDU/CSU曾短暂辩论将自愿两任期承诺纳入其党章。然而，包括Hans-Peter Schneider和Christoph Möllers在内的宪法学者认为，正式的总理任期限制将需要宪法修正案，并可能与受永恒条款（《基本法》第79(3)条）保护的议会民主原则下联邦议院选举和维持其首选政府的主权权利相冲突。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Angela_Merkel_2019_cropped.jpg/1280px-Angela_Merkel_2019_cropped.jpg" alt="安格拉·默克尔" loading="lazy" />
+<figcaption>十六年总理任期重新引发总理任期限制讨论的安格拉·默克尔。<span class="credit">Raimond Spekking, <a href="https://commons.wikimedia.org/wiki/File:Angela_Merkel_2019_cropped.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## ECHR/欧盟
 

@@ -4,7 +4,8 @@ name: "외국 주권면제: 관할권 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["국제법", "민사소송법", "주권면제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Peace_Palace_The_Hague.jpg/1280px-Peace_Palace_The_Hague.jpg"
+imageCredit: "Iamthestig, <a href=\"https://commons.wikimedia.org/wiki/File:Peace_Palace_The_Hague.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_Sovereign_Immunities_Act"
 lastUpdated: "2026-03-11"
@@ -36,9 +37,19 @@ lastUpdated: "2026-03-11"
 
 대법원의 1998년 12월 17일 판결(대법원 1998. 12. 17. 선고 97다39216 판결)은 한국이 주권면제의 제한적 이론을 공식적으로 채택한 것을 표시하였다. 법원은 외국이 주권적 성격의 행위(주권적 행위)에 대해서는 한국 관할권에서 면제를 향유하나, 사법적/상업적 행위에 대해서는 그렇지 않다고 판시하였다. 이 사건은 외국 정부 기관과의 계약 분쟁에 관한 것으로, 법원은 국제적 추세에 부합하여 acta jure imperii와 acta jure gestionis의 구별을 적용하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원 청사" loading="lazy" />
+<figcaption>서울 서초동의 대법원 청사<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 위안부 판결 (2021)
 
 서울중앙지방법원의 2021년 1월 8일 판결은 일본 정부에 대해 생존 위안부 피해자 12명에게 각 1억 원을 지급하도록 명하였으며, 이는 최근 국제법 역사에서 가장 논란이 된 주권면제 판결 중 하나이다. 법원은 문제된 행위 -- 체계적인 성노예 -- 가 주권면제로 보호될 수 없는 강행규범(jus cogens, 국제법의 절대적 규범) 위반을 구성하므로 일본은 주권면제의 자격이 없다고 판시하였다. 법원은 이탈리아의 Ferrini 판결 계열을 선례로 인용하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Japanese_Embassy_in_Seoul_and_watched_from_behind_a_bronze_statue_of_comfort_women.JPG/1280px-Japanese_Embassy_in_Seoul_and_watched_from_behind_a_bronze_statue_of_comfort_women.JPG" alt="서울 옛 일본대사관 앞의 평화의 소녀상(2012년)" loading="lazy" />
+<figcaption>서울 옛 일본대사관 앞의 평화의 소녀상(2012년)<span class="credit">Sakaori, <a href="https://commons.wikimedia.org/wiki/File:Japanese_Embassy_in_Seoul_and_watched_from_behind_a_bronze_statue_of_comfort_women.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 그러나 동일한 법원은 후속 사건(2021년 4월 21일)에서 반대 결론에 도달하여, 다른 위안부 원고들의 유사한 청구를 주권면제가 차단한다고 판시함으로써, 판례상의 내부적 불일치를 초래하였다. 일본은 소송 절차에 참여하지 않았으며 2021년 1월 판결을 거부하였다.
 
@@ -85,6 +96,11 @@ FSIA는 주권면제에 대한 여러 열거된 예외를 제공한다:
 | Bolivarian Republic of Venezuela v. Helmerich & Payne | 2017 | 수용 예외는 무근거하지 않은 청구를 요구 |
 | Rubin v. Islamic Republic of Iran | 2018 | 압류 면제 예외의 엄격한 해석 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -101,6 +117,11 @@ ICJ는 12대 3으로 이탈리아가 제2차 세계대전 시기의 국제인도
 
 ICJ 판결 이후, 이탈리아 헌법재판소(Corte Costituzionale, Judgment No. 238/2014)는 ICJ 판결을 이행하는 이탈리아 법률이 위헌이라고 선언하여, 독일의 제2차 세계대전 청구에 대한 이탈리아 법원의 관할권을 재확인하였다. 이는 ICJ의 권위와 이탈리아 헌법법 사이의 직접적 긴장을 초래하였다. 독일은 ICJ 판결의 추가 집행을 추구하지 않았으며, 상황은 미해결 상태로 남아 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="카를스루에의 독일 연방헌법재판소" loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 국내 적용
 
 | 원칙 | 독일의 적용 |
@@ -116,6 +137,11 @@ ICJ 판결 이후, 이탈리아 헌법재판소(Corte Costituzionale, Judgment N
 ### ECtHR 판례
 
 ECtHR은 주권면제와 ECHR 제6조 제1항(법원에 대한 접근권) 사이의 긴장을 다수의 획기적 판결에서 다루어 왔다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 청사" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 청사<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Al-Adsani v. United Kingdom (신청번호 35763/97, 2001년 11월 21일 대재판부 판결):** 대재판부는 9대 8로 고문에 대한 민사 청구에서 쿠웨이트에 주권면제를 부여한 영국의 조치가 제6조 제1항을 위반하지 않는다고 판시하였다. 법원은 법원에 대한 접근권이 주권면제에 의해 부과된 것을 포함한 제한을 받을 수 있으며, 그 제한이 정당한 목적을 추구하고 비례적인 경우에 그러하다고 인정하였다. 근소한 다수결과 강력한 반대의견(강행규범이 면제를 무효화해야 한다는 주장)은 이 판결을 가장 논쟁적인 ECHR 판결 중 하나로 만들었다.
 

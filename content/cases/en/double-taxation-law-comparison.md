@@ -4,7 +4,8 @@ name: "Double Taxation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Tax Law", "International Law", "Treaty Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_002.jpg/1280px-Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_002.jpg"
+imageCredit: "MySociety, <a href=\"https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_20_March_2019_002.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Double_taxation"
 lastUpdated: "2026-03-11"
@@ -45,6 +46,11 @@ South Korea maintains over 90 bilateral tax treaties, covering all major trading
 | Permanent establishment threshold | Generally follows OECD Model; some treaties include service PE |
 | Capital gains on shares | Taxable in residence state; real property-rich company exception |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service%28NTS%29.jpg/1280px-South_Korea_National_Tax_Service%28NTS%29.jpg" alt="The National Tax Service headquarters in Sejong" loading="lazy" />
+<figcaption>The National Tax Service headquarters in Sejong<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Foreign Tax Credit
 
 Under Article 57 of the Income Tax Act (소득세법 제57조) and Article 57 of the Corporate Tax Act (법인세법 제57조), resident taxpayers may claim a credit for foreign income taxes paid, limited to the Korean tax attributable to the foreign-source income (per-country limitation method or overall limitation method at the taxpayer's election). Excess credits may be carried forward for five years.
@@ -58,6 +64,11 @@ South Korea deposited its instrument of ratification of the OECD MLI on Septembe
 ### Legal Framework
 
 U.S. double taxation relief derives from bilateral tax treaties (negotiated under the U.S. Model Tax Convention, most recently updated in 2016), the foreign tax credit under Sections 901-909 of the Internal Revenue Code, and the Foreign Earned Income Exclusion under Section 911.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Internal_Revenue_Service_Building.jpg" alt="The Internal Revenue Service Building in Washington, D.C." loading="lazy" />
+<figcaption>The Internal Revenue Service Building in Washington, D.C.<span class="credit">Wallstreethotrod at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Internal_Revenue_Service_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Citizenship-Based Taxation and Double Taxation
 
@@ -109,6 +120,11 @@ Germany maintains over 95 bilateral tax treaties, one of the most extensive netw
 
 The exemption with progression (Freistellung mit Progressionsvorbehalt) means that exempt foreign income is excluded from the German tax base but is considered in determining the applicable tax rate for remaining German-source income.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesfinanzhof_Muenchen.jpg/1280px-Bundesfinanzhof_Muenchen.jpg" alt="The Federal Fiscal Court (Bundesfinanzhof) in Munich" loading="lazy" />
+<figcaption>The Federal Fiscal Court (Bundesfinanzhof) in Munich<span class="credit">Oliver Raupach, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_Muenchen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
+
 ### Unilateral Relief (Section 34c EStG)
 
 Where no treaty exists or the treaty does not fully eliminate double taxation, Section 34c EStG provides a unilateral foreign tax credit limited to the German tax attributable to the foreign income. Alternatively, the taxpayer may elect to deduct the foreign tax as a business expense.
@@ -144,6 +160,11 @@ The CJEU has addressed double taxation in numerous cases, though it has held tha
 **Block (C-67/08, 2009):** Confirmed that EU law does not require member states to eliminate double taxation of inheritances, even within the single market.
 
 **Damseaux (C-128/08, 2009):** Reiterated that the residence state is not required under EU law to credit or exempt foreign-source income merely because it is also taxed at source, absent a treaty obligation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="The Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### ECHR and Double Taxation
 

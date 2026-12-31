@@ -4,7 +4,8 @@ name: "集団訴訟認定：多法域間法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["民事訴訟法", "消費者保護", "企業法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Wolfsburg_Volkswagen_Plant.jpg/1280px-Wolfsburg_Volkswagen_Plant.jpg"
+imageCredit: "Jorge Franganillo, <a href=\"https://commons.wikimedia.org/wiki/File:Wolfsburg_Volkswagen_Plant.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Class_action"
 lastUpdated: "2026-03-11"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-11"
 
 **ソウル中央地方法院 2009가합116019号決定（2012年）――サムスン証券事件：** 韓国における最初の重要な証券集団訴訟の一つであり、サムスンC&T株式会社の財務諸表における虚偽開示が主張された。裁判所は集団訴訟の許可を認め、代表者の適格性及び共通性要件に関する重要な先例を確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="釜山の韓国取引所ビル" loading="lazy" />
+<figcaption>Samsung Securities 事件（2012年）のように、証券関連集団訴訟法に基づく訴訟許可は、韓国取引所で取引される株式などの証券関連請求に限られる。<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **大法院 2015다248342号判決（2018年）：** 大法院は、集団訴訟許可の「優位性」要件について、代替的紛争解決手段及び個別訴訟との比較が必要であり、個別請求が訴訟費用に比して少額であるため個別訴訟が経済的に実用的でない場合に集団訴訟が適切であると明確化した。
 
 ### 統計
@@ -71,6 +77,11 @@ lastUpdated: "2026-03-11"
 ### 連邦最高裁判所の主要判決
 
 **Wal-Mart Stores, Inc. v. Dukes, 564 U.S. 338 (2011)：** 連邦最高裁判所は、史上最大の雇用差別集団（女性従業員150万人）の認定を取り消し、Rule 23(a)(2)に基づく共通性には、集団構成員の請求が「集団全体の解決が可能な」「共通の争点」に依拠しているという証明が必要であると判示した。すなわち「その真偽の判断が各請求の中心的な争点を一挙に解決する」ものでなければならない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>連邦最高裁判所は Wal-Mart Stores, Inc. v. Dukes（2011年）で史上最大の雇用差別クラスの認証を取り消し、規則23の共通性要件を厳格化した。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Comcast Corp. v. Behrend, 569 U.S. 27 (2013)：** 連邦最高裁判所は、集団認定の段階において、原告は損害が責任理論と整合する形で集団全体の基準で測定可能であることを証明しなければならないと判示した。この判決は損害賠償集団訴訟の認定要件を厳格化した。
 
@@ -111,6 +122,11 @@ CAFA（28 U.S.C. Section 1332(d)）は、以下の要件を満たす集団訴訟
 
 最初にして最も重要なMusterfeststellungsklageは、ドイツ消費者団体連合会（Verbraucherzentrale Bundesverband, vzbv）によりフォルクスワーゲンAGに対して2018年11月1日に提起された。約470,000名の車両所有者が請求を登録した。事件は2020年2月28日に和解し、フォルクスワーゲンは合計8億3,000万ユーロを支払うことに合意し、車両モデル及び年式に応じて1,350ユーロから6,257ユーロの個別支払いが行われた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/OLG_Braunschweig.jpg/1280px-OLG_Braunschweig.jpg" alt="ブラウンシュヴァイク上級地方裁判所" loading="lazy" />
+<figcaption>約47万人の車両所有者が登録した vzbv のフォルクスワーゲンに対するモデル確認訴訟は、ブラウンシュヴァイク上級地方裁判所で審理され、2020年2月に和解した。<span class="credit">User:Alkibiades, <a href="https://commons.wikimedia.org/wiki/File:OLG_Braunschweig.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### EU代表訴訟指令の国内法化
 
 ドイツは、消費者権利執行法（Verbraucherrechtedurchsetzungsgesetz）によりDirective (EU) 2020/1828を国内法化し、2023年10月13日に施行した。この法律は救済訴訟（Abhilfeklage）を導入し、適格団体が消費者を代表して宣言的救済のみならず直接的な損害賠償、支払い、及びその他の救済を求めることを可能にした。Abhilfeklageは直接的な金銭的回復を可能にする点で、Musterfeststellungsklageを大幅に超える拡張を表している。
@@ -120,6 +136,11 @@ CAFA（28 U.S.C. Section 1332(d)）は、以下の要件を満たす集団訴訟
 ### EU代表訴訟指令 (EU) 2020/1828
 
 2020年11月25日に採択されたこの指令は、すべての加盟国に消費者保護のための代表訴訟制度の整備を義務付けている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧州委員会本部が置かれるブリュッセルのベルレモン・ビル" loading="lazy" />
+<figcaption>欧州委員会が提案した代表訴訟指令は、加盟国に対し集団的な消費者請求を提起する適格団体の指定を求めている。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **第3条（適格団体）：** 加盟国は代表訴訟を提起できる適格団体（消費者団体、公的機関、またはアドホック団体）を指定しなければならない。団体は第三者資金源からの独立性を証明し、消費者利益の保護に正当な関心を有し、非営利の性格を有する必要がある。
 

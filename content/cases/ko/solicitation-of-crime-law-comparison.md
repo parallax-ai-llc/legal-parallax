@@ -4,7 +4,8 @@ name: "범죄교사: 관할권 간 법적 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["형사법", "미수범", "범죄가담"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg"
+imageCredit: "APK, <a href=\"https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Solicitation"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 교사에 대한 접근은 교사(교사범) 교리를 통해 운영되며, 이는 독립적 미수범이라기보다 공범의 한 형태로 기능한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원. 형법 제31조의 교사범은 정범과 동일한 형으로 처벌된다." loading="lazy" />
+<figcaption>서울 서초동의 대법원. 형법 제31조의 교사범은 정범과 동일한 형으로 처벌된다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **제31조 -- 교사범:**
 - 제1항: "타인을 교사하여 죄를 범하게 한 자는 죄를 실행한 자와 동일한 형으로 처벌한다." 이는 성공한 교사자가 실제로 범죄를 저지른 자와 동일한 형벌을 받음을 확립한다.
@@ -74,6 +80,11 @@ lastUpdated: "2026-03-11"
 
 미국은 교사를 응답과 관계없이 요청이 이루어진 시점에 성립하는 독립적 미수범으로 취급한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Omar_Abdel-Rahman_%283x4_cropped%29.jpg" alt="1995년 선동적 공모와 폭력범죄 교사로 유죄 판결을 받은 오마르 압델라만(United States v. Rahman)." loading="lazy" />
+<figcaption>1995년 선동적 공모와 폭력범죄 교사로 유죄 판결을 받은 오마르 압델라만(United States v. Rahman).<span class="credit">Unknown author., <a href="https://commons.wikimedia.org/wiki/File:Omar_Abdel-Rahman_(3x4_cropped).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Model Penal Code Section 5.02 -- 범죄교사:** "(1) 교사의 정의. 범죄의 촉진 또는 용이화 목적으로 타인에게 해당 범죄를 구성하거나 그 미수를 구성하거나 해당 범죄의 실행 또는 미수에 대한 공범 관계를 확립하는 특정 행위에 참여하도록 명령, 권유 또는 요청하는 자는 교사죄를 범한다."
 
 **18 U.S.C. Section 373 -- 폭력범죄 교사:** "타인이 미국 법률을 위반하여 재산 또는 타인의 신체에 대한 물리적 힘의 사용, 사용 미수, 또는 사용 위협을 구성요소로 하는 중죄에 해당하는 행위에 참여하도록 의도하고, 그 의도를 강하게 뒷받침하는 상황에서, 그러한 타인을 교사, 명령, 유도 또는 기타 방법으로 그러한 행위에 참여하도록 설득하려는 자는, 교사 대상 범죄에 규정된 최고 구금형의 절반 이하의 구금 또는 (section 3571에도 불구하고) 최고 벌금의 절반 이하의 벌금, 또는 양자 모두에 처한다."
@@ -115,6 +126,11 @@ lastUpdated: "2026-03-11"
 
 독일은 두 가지 조항을 통해 교사를 다룬다: StGB 제26조(성공한 교사)와 제30조(미수적 가담)로, 후자는 대륙법계 유럽 형법에서 가장 광범위한 교사 조항 중 하나이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(BGH). 독일 형법 제26조(교사)와 제30조(교사의 미수)를 적용한다." loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH). 독일 형법 제26조(교사)와 제30조(교사의 미수)를 적용한다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **StGB 제26조 -- 교사(Anstiftung):** "고의로 타인을 고의적 위법행위의 실행으로 교사한 자는 교사자로서 정범과 동일하게 처벌한다." 이 조항은 교사를 받은 자가 실제로 범죄를 저지르거나 미수에 이른 경우에 적용된다.
 
 **StGB 제30조 -- 미수적 가담(Versuchte Beteiligung):** 이 독일 고유의 조항은 여러 형태의 미수적 교사를 다룬다:
@@ -148,6 +164,11 @@ lastUpdated: "2026-03-11"
 ECHR은 함정수사 판례법을 통해 교사에 관한 가장 중요한 판례법을 발전시켰다:
 
 **Teixeira de Castro v. Portugal (Application No. 25829/94, 1998년 6월 9일 판결):** 법원은 비밀 요원의 사용이 제한되고 보호되어야 하며, 그들의 개입이 범죄의 선동에 이르러서는 안 된다고 판시하였다. 법원은 경찰관들이 사실상 신청인이 달리 범하지 않았을 마약 범죄를 교사한 경우 제6조 제1항의 위반을 인정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="유럽인권재판소 법정. Ramanauskas v. Lithuania(2008)는 경찰의 범죄 유발(함정수사)이 공정한 재판을 받을 권리를 침해한다고 판시했다." loading="lazy" />
+<figcaption>유럽인권재판소 법정. Ramanauskas v. Lithuania(2008)는 경찰의 범죄 유발(함정수사)이 공정한 재판을 받을 권리를 침해한다고 판시했다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Ramanauskas v. Lithuania (Application No. 74420/01, 대재판부 2008년 2월 5일 판결):** 대재판부는 경찰 선동에 대한 확정적 기준을 수립하였다: "관련 요원들 -- 보안 기관의 구성원이든 그들의 지시에 따라 행동하는 자이든 -- 이 본질적으로 수동적인 방식으로 범죄 활동을 조사하는 데 그치지 않고, 달리 범해지지 않았을 범죄의 실행을 유인하여 범죄의 입증을 가능케 할 정도로 대상에게 영향을 미치는 경우 경찰 선동이 발생한다." 이러한 선동이 확립되면, 증거가 국내법에 따라 허용되는지 여부와 관계없이 제6조 제1항이 위반된다.
 

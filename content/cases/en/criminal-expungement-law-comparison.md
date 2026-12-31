@@ -4,7 +4,8 @@ name: "Criminal Record Expungement: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Procedure", "Privacy Law", "Rehabilitation Policy"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg"
+imageCredit: "Pauloleong2002, <a href=\"https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Expungement"
 lastUpdated: "2026-03-11"
@@ -72,6 +73,11 @@ The United States lacks a comprehensive federal expungement statute, resulting i
 
 The most significant development in U.S. expungement law has been the "Clean Slate" movement, which advocates for automatic record clearing for eligible individuals:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Pennsylvania_State_Capitol_west_front_PA1.jpg/1280px-Pennsylvania_State_Capitol_west_front_PA1.jpg" alt="West front of the Pennsylvania State Capitol in Harrisburg" loading="lazy" />
+<figcaption>Pennsylvania's legislature enacted the 2018 Clean Slate Act, the first comprehensive automatic record-sealing law, effective June 28, 2019.<span class="credit">Acroterion, <a href="https://commons.wikimedia.org/wiki/File:Pennsylvania_State_Capitol_west_front_PA1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Pennsylvania Clean Slate Act (2018):** The first comprehensive automatic expungement law, effective June 28, 2019, providing for automatic sealing of non-conviction records, summary offense convictions after 10 years with no subsequent convictions, and qualifying misdemeanor convictions.
 
 **Utah Clean Slate Act (2019):** Effective February 2022, providing automatic expungement of eligible misdemeanor and felony convictions after waiting periods of five to seven years.
@@ -103,6 +109,11 @@ Research by the National Institute of Justice indicates that individuals with cr
 ### Legal Framework
 
 Germany's criminal record system is governed by the Federal Central Criminal Register Act (Bundeszentralregistergesetz -- BZRG), which establishes the Bundeszentralregister (Federal Central Criminal Register) maintained by the Federal Office of Justice (Bundesamt für Justiz) in Bonn. The system is designed around the principle that criminal convictions should not permanently stigmatize individuals and should be removed from public records after sufficient time has elapsed.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Bundesamt_f%C3%BCr_Justiz%2C_Adenauerallee_99_-_103%2C_001.jpg/1280px-Bundesamt_f%C3%BCr_Justiz%2C_Adenauerallee_99_-_103%2C_001.jpg" alt="Federal Office of Justice building on Adenauerallee in Bonn" loading="lazy" />
+<figcaption>The Federal Office of Justice (Bundesamt für Justiz) in Bonn maintains the Federal Central Criminal Register under the BZRG.<span class="credit">Wolkenkratzer, <a href="https://commons.wikimedia.org/wiki/File:Bundesamt_f%C3%BCr_Justiz,_Adenauerallee_99_-_103,_001.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Removal Periods
 
@@ -143,6 +154,11 @@ For individuals working with children and vulnerable persons, Section 30a BZRG p
 ### ECHR Article 8 and Criminal Records
 
 The European Court of Human Rights has established that the retention and disclosure of criminal record data engages the right to respect for private life under Article 8 of the Convention:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>In M.M. v. United Kingdom (2012) and Brunet v. France (2014) the Strasbourg Court found that retaining and disclosing criminal record data violated Article 8.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **M.M. v. United Kingdom, Application No. 24029/07, Judgment of November 13, 2012:** The Court found a violation of Article 8 in the United Kingdom's system of criminal record disclosure for employment purposes. The applicant had received a caution for child abduction (of her own child during a custody dispute), which was subsequently disclosed on an enhanced criminal record check required for her social care employment. The Court held that the disclosure scheme lacked adequate safeguards, was not sufficiently circumscribed, and was not "in accordance with the law" as required by Article 8(2).
 

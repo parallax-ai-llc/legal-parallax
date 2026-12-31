@@ -4,7 +4,8 @@ name: "Bankenregulierung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Bankrecht", "Finanzregulierung", "Verwaltungsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg/1280px-Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg"
+imageCredit: "AgnosticPreachersKid, <a href=\"https://commons.wikimedia.org/wiki/File:Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bank_regulation"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Bankenregulierung -- der Rahmen aus Gesetzen, Vorschriften und Aufsichtspraktike
 ### Rechtsrahmen
 
 Südkoreas Bankenregulierungsrahmen wurde nach der Asienkrise von 1997, die grundlegende Schwächen der Aufsicht und der Unternehmensführung offenlegte, umfassend neu strukturiert.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/36/Bank_of_Korea_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" alt="Zentrale der Bank of Korea in Seoul" loading="lazy" />
+<figcaption>Die Bank of Korea in Seoul; die Bankenaufsicht teilt sie mit der Financial Services Commission und dem Financial Supervisory Service.<span class="credit">Otraff, <a href="https://commons.wikimedia.org/wiki/File:Bank_of_Korea_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Bankgesetz (은행법):** Das ursprünglich 1991 erlassene Bankgesetz regelt die Errichtung, den Betrieb und die Verwaltung von Bankinstituten. Artikel 8 verlangt eine Genehmigung der FSC zur Errichtung einer Bank, wobei die Mindestkapitalanforderungen für landesweit tätige Banken auf 100 Milliarden KRW und für regionale Banken auf 25 Milliarden KRW festgelegt sind. Artikel 15 sieht Eigentumsbeschränkungen vor: Kein einzelner Aktionär darf ohne Genehmigung der FSC mehr als 10 Prozent der stimmberechtigten Aktien einer landesweit tätigen Bank halten; bei regionalen Banken liegt die Obergrenze bei 15 Prozent.
 
@@ -103,6 +109,11 @@ Die Federal Reserve, das OCC und die FDIC haben Basel III gemeinsam durch 12 C.F
 
 Die deutsche Bankenregulierung wird durch das Kreditwesengesetz (KWG) geregelt, das am 10. Juli 1961 erlassen und seither umfassend geändert wurde. Seit November 2014 werden bedeutende deutsche Banken im Rahmen des Einheitlichen Aufsichtsmechanismus unmittelbar von der EZB beaufsichtigt.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Bafin_Frankfurt.jpg/1280px-Bafin_Frankfurt.jpg" alt="Gebäude der BaFin in Frankfurt am Main" loading="lazy" />
+<figcaption>Die BaFin in Frankfurt beaufsichtigt gemeinsam mit der Bundesbank die deutschen Kreditinstitute nach dem KWG.<span class="credit">Asdrubal, <a href="https://commons.wikimedia.org/wiki/File:Bafin_Frankfurt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Befugnisse der BaFin:** Die Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin), 2002 durch die Verschmelzung dreier Vorgängerbehörden auf Grundlage des Finanzdienstleistungsaufsichtsgesetzes (FinDAG) errichtet, beaufsichtigt etwa 2.400 Banken, 800 Finanzdienstleistungsinstitute und 700 Versicherungsunternehmen in Deutschland.
 
 **Wesentliche Bestimmungen des KWG:**
@@ -130,6 +141,11 @@ Seit 2014 werden bedeutende deutsche Banken (mit Aktiva von mehr als 30 Mrd. EUR
 Die als Reaktion auf die europäische Staatsschuldenkrise eingerichtete EU-Bankenunion ruht auf drei Säulen:
 
 **Säule 1 -- Einheitlicher Aufsichtsmechanismus (SSM):** Die Verordnung (EU) Nr. 1024/2013 des Rates vom 15. Oktober 2013 überträgt der EZB besondere Aufsichtsaufgaben. Die EZB beaufsichtigt unmittelbar etwa 110 bedeutende Institute in der gesamten Eurozone, was rund 82 Prozent der Bankaktiva entspricht.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Frankfurt_am_Main%2C_Seat_of_the_European_Central_Bank_%28Skytower_%28ECB%29%29.jpg/1280px-Frankfurt_am_Main%2C_Seat_of_the_European_Central_Bank_%28Skytower_%28ECB%29%29.jpg" alt="Sitz der Europäischen Zentralbank in Frankfurt" loading="lazy" />
+<figcaption>Die EZB in Frankfurt beaufsichtigt seit 2014 im Einheitlichen Aufsichtsmechanismus die bedeutenden Banken des Euroraums direkt.<span class="credit">Dr. Thomas Liptak, <a href="https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Seat_of_the_European_Central_Bank_(Skytower_(ECB)).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Säule 2 -- Einheitlicher Abwicklungsmechanismus (SRM):** Die Verordnung (EU) Nr. 806/2014 errichtet das Single Resolution Board (SRB) mit Befugnissen zur Abwicklung ausfallender Banken. Der aus Bankbeiträgen gebildete Einheitliche Abwicklungsfonds erreichte 2024 sein Zielvolumen von etwa 80 Mrd. EUR.
 

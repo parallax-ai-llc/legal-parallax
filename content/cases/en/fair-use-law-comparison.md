@@ -4,7 +4,8 @@ name: "Copyright Fair Use and Fair Dealing: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Intellectual Property"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg"
+imageCredit: "FrDr, <a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fair_use"
 lastUpdated: "2026-03-16"
@@ -64,6 +65,11 @@ The provision permits the use of copyrighted works in cases not covered by the e
 
 The Korean courts have applied Article 35-5 in a growing body of decisions:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho-dong, Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-dong, Seoul<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Seoul Central District Court, 2014GaHap567810:** The court applied the fair use factors to assess the use of thumbnail images by an internet search engine, finding fair use based on the transformative purpose of facilitating information retrieval and the minimal market impact on the original works.
 
 **Supreme Court of Korea (대법원), 2018Do13945 (2021):** The Supreme Court addressed the scope of the quotation exception under Article 28, holding that quotation for criticism or commentary requires that the quoted work be subordinate to the new work and that the quotation be justified by its purpose. The Court noted that Article 35-5 provides additional flexibility where the enumerated exceptions may not apply.
@@ -92,6 +98,11 @@ The U.S. fair use doctrine is the most flexible and extensively litigated copyri
 **Campbell v. Acuff-Rose Music, Inc., 510 U.S. 569 (1994):** The Supreme Court held that 2 Live Crew's parody of Roy Orbison's "Oh, Pretty Woman" could qualify as fair use, establishing that the central question under the first factor is whether the new work is "transformative" -- whether it adds something new with a different purpose or character, altering the original with new expression, meaning, or message.
 
 **Andy Warhol Foundation for the Visual Arts v. Goldsmith, 598 U.S. 508 (2023):** The Supreme Court significantly recalibrated the transformative use doctrine. Justice Sotomayor's majority opinion held that the licensing of Warhol's Orange Prince silkscreen for a magazine cover was not fair use because the use had the same commercial licensing purpose as the original photograph. The Court emphasized that the first factor requires examining whether the new use has a "distinct purpose or character" from the original, and that the degree of transformation must be weighed against the commercial nature of the use. The decision refocused fair use analysis on the purpose of the specific use at issue rather than the artistic transformation of the work itself.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The United States Supreme Court Building in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Educational Fair Use
 
@@ -122,6 +133,11 @@ Germany's approach to copyright limitations reflects the continental European tr
 ### Quotation Right (Section 51 UrhG)
 
 Section 51 permits the reproduction, distribution, and communication to the public of a published work for the purpose of quotation, provided that the extent of the quotation is justified by the particular purpose. The quotation must serve an independent purpose within the new work (Belegfunktion or Zitatzweck) -- it must support, illustrate, or critically engage with an argument:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Bundesgerichtshof (BGH), Metall auf Metall (I ZR 112/06, 2008):** The BGH initially held that even minimal sampling of phonograms constituted infringement, though this was subsequently modified after the CJEU's Pelham ruling. The BGH's narrow approach to quotation illustrates the restrictive German tradition.
 
@@ -186,6 +202,11 @@ The DSM Directive introduced new mandatory exceptions:
 ### ECHR and Freedom of Expression
 
 **Ashby Donald and Others v. France (Application No. 36769/08, 2013):** The ECtHR held that copyright enforcement may constitute an interference with freedom of expression under Article 10 ECHR, subject to the proportionality test. While the Court found the interference justified in the specific case (unauthorized publication of fashion show photographs), the decision established the principle that copyright limitations must be assessed against Article 10 requirements.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

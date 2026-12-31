@@ -4,7 +4,8 @@ name: "Manslaughter: Cross-Jurisdictional Comparison"
 date: "2025-01-15"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Comparative Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ferry_Sewol_1.jpg"
+imageCredit: "jinjoo2713, <a href=\"https://commons.wikimedia.org/wiki/File:Ferry_Sewol_1.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Manslaughter"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ State penalties vary considerably. For example, California imposes 3-11 years fo
 
 **Commonwealth v. Welansky (Massachusetts, 1944):** Barnett Welansky, owner of the Cocoanut Grove nightclub in Boston, was convicted of involuntary manslaughter after a fire killed 492 people in his establishment. Welansky knew the fire exits were inadequate and in violation of building codes. The Massachusetts Supreme Judicial Court defined the standard for wanton or reckless conduct as "intentional conduct, by way either of commission or omission where there is a duty to act, which conduct involves a high degree of likelihood that substantial harm will result to another." This case remains a foundational precedent for involuntary manslaughter based on reckless omission.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Cocoanut_Grove_Memorial.jpg/1280px-Cocoanut_Grove_Memorial.jpg" alt="Memorial to the 1942 Cocoanut Grove nightclub fire in Boston, the disaster behind Commonwealth v. Welansky" loading="lazy" />
+<figcaption>Memorial to the 1942 Cocoanut Grove nightclub fire in Boston, the disaster behind Commonwealth v. Welansky<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Cocoanut_Grove_Memorial.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
+
 **People v. Berry (California, 1976):** The California Supreme Court reduced a murder conviction to voluntary manslaughter, holding that prolonged provocation by the victim (verbal admission of infidelity) could sustain a heat-of-passion defense even when a traditional "cooling period" had elapsed. The court found that "the long course of provocatory conduct...reached its final culmination" at the time of killing, expanding the temporal scope of the heat-of-passion doctrine. This case is widely taught in American law schools for its controversial broadening of the provocation defense.
 
 **State v. Williams (Washington, 1971):** A Native American couple was convicted of involuntary manslaughter after their 17-month-old child died from an abscessed tooth that developed into a fatal infection. The parents, who feared the child would be taken by welfare authorities, failed to seek medical attention. The court applied a simple negligence standard rather than the more common gross negligence or recklessness standard, generating lasting debate about the appropriate mens rea threshold for involuntary manslaughter.
@@ -70,6 +76,11 @@ German criminal law classifies intentional killing without the specific aggravat
 **Section 212 -- Totschlag (Manslaughter)**
 - Standard penalty: 5 to 15 years imprisonment
 - In particularly severe cases (besonders schwerer Fall): life imprisonment
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="Federal Court of Justice (Bundesgerichtshof), Karlsruhe" loading="lazy" />
+<figcaption>Federal Court of Justice (Bundesgerichtshof), Karlsruhe<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 **Section 213 -- Lesser Case of Manslaughter (Minder schwerer Fall des Totschlags)**
 - Penalty: 1 to 10 years imprisonment
@@ -98,6 +109,11 @@ The rigid binary structure of Sections 211-213 has been subject to sustained cri
 ### Article 2: Right to Life and State Obligations
 
 The European Court of Human Rights does not itself define or prosecute manslaughter, but its jurisprudence under Article 2 of the European Convention on Human Rights creates binding obligations on signatory states regarding how they prevent, investigate, and punish unlawful killings, including those arising from negligence.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights, Strasbourg" loading="lazy" />
+<figcaption>European Court of Human Rights, Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Article 2 imposes three categories of obligation:
 

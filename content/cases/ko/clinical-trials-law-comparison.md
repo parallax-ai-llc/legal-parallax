@@ -4,7 +4,8 @@ name: "임상시험 규제: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["의료법", "의약품 규제", "연구윤리"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Paul_Ehrlich_Institut_building_Langen_-_2022-05-16.jpg/1280px-Paul_Ehrlich_Institut_building_Langen_-_2022-05-16.jpg"
+imageCredit: "Wvdp, <a href=\"https://commons.wikimedia.org/wiki/File:Paul_Ehrlich_Institut_building_Langen_-_2022-05-16.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Clinical_trial"
 lastUpdated: "2026-03-11"
@@ -105,6 +106,11 @@ FDA Amendments Act of 2007 (FDAAA) Section 801은 해당 임상시험의 Clinica
 
 EU CTR에 따라, 임상시험 신청서는 CTIS를 통해 제출되며 보고회원국(과학적/의학적 측면)과 각 관련회원국(윤리 및 환자 권리 등 국가적 측면)에 의해 공동으로 평가된다. 독일의 절차:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Bonn_BfArM_2010-09.JPG/1280px-Bonn_BfArM_2010-09.JPG" alt="본의 연방의약품의료기기연구소(BfArM) 건물" loading="lazy" />
+<figcaption>본의 BfArM은 의약품 임상시험 신청의 과학적 1부 심사를 맡고, 생물의약품과 백신은 파울 에를리히 연구소가 담당한다.<span class="credit">Leit, <a href="https://commons.wikimedia.org/wiki/File:Bonn_BfArM_2010-09.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - **파트 I 평가(과학적):** BfArM(의약품) 또는 PEI(백신을 포함한 생물학적 제제)가 수행한다. 평가 기간: 45일(복잡한 경우 91일로 연장 가능).
 - **파트 II 평가(국가적):** 관할 윤리위원회가 수행하며, 동의서, 참여자 모집, 연구자 자격, 기관 적합성을 다룬다. 평가 기간: 45일.
 
@@ -143,15 +149,30 @@ AMG 제40조 제1항 제8호는 의뢰자가 임상시험에서 발생할 수 �
 
 EMA는 EU 전역의 임상시험 감독을 조율하며, EudraCT 데이터베이스(현재 CTIS에 통합)를 관리하고, GCP 실사를 수행하며, 의뢰자에 대한 과학적 자문을 제공한다. EMA의 인체의약품위원회(CHMP)는 임상시험 증거에 기반하여 허가 신청을 평가한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/2020_European_Medicines_Agency.jpg/1280px-2020_European_Medicines_Agency.jpg" alt="암스테르담 유럽의약품청 본부 앞 표지판" loading="lazy" />
+<figcaption>암스테르담의 유럽의약품청(EMA)은 임상시험정보시스템(CTIS)을 운영하고 EU 전역의 GCP 실사를 조정한다.<span class="credit">Ceescamel, <a href="https://commons.wikimedia.org/wiki/File:2020_European_Medicines_Agency.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 유럽평의회 -- 오비에도 협약
 
 **제16조 -- 연구 대상 인체 보호:** 인체에 대한 연구는 인간 대상 연구에 비견되는 효과를 가진 대안이 없고, 위험이 잠재적 이익에 비해 불비례하지 않으며, 연구 과제가 관할기관의 승인을 받았고, 피험자가 구체적으로 동의하였으며, 연구로부터의 철회가 언제든지 가능한 경우에만 수행될 수 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="스트라스부르의 유럽평의회 본부 팔레 드 뢰로프" loading="lazy" />
+<figcaption>유럽평의회의 오비에도 협약과 2005년 생의학 연구에 관한 추가의정서는 인간 대상 연구에 관한 유럽 차원의 기준을 정한다.<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **생의학 연구에 관한 추가의정서 (2005):** 오비에도 협약에 대한 이 의정서는 연구윤리심의, 동의서, 참여자 보호에 관한 세부 요건을 수립하여 EU를 넘어서는 유럽평의회 차원의 체계를 제공한다.
 
 ### 유럽인권재판소
 
 **Hristozov and Others v. Bulgaria (Applications Nos. 47039/11 및 358/12, 2012년 11월 13일 판결):** 말기 암환자들이 미인가 실험 의약품에 대한 접근을 거부한 불가리아에 이의를 제기하였다. 법원은 제2조 또는 제8조 위반을 인정하지 않으면서, 국가가 실험적 치료에 대한 접근을 규제하는 데 있어 넓은 재량의 여지를 향유하며, 규제 체계(임상시험 요건 포함)가 건강 보호라는 정당한 목적에 기여한다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 재판소는 Hristozov and Others v. Bulgaria(2012)에서 미승인 실험적 의약품 사용을 불허한 불가리아의 조치가 협약 위반이 아니라고 판단했다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 법원은 개인의 자율성(실험적 치료를 시도할 말기환자의 권리)과 규제적 보호(통제된 임상시험을 통한 근거 기반 평가 요건) 사이의 긴장을 인정하였다. 이 긴장은 동정적 사용, 시험적 치료 접근 법률, 적응적 시험 설계에 관한 현재 진행 중인 논의의 중심에 남아 있다.
 

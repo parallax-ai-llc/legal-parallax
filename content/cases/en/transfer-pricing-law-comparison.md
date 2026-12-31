@@ -4,7 +4,8 @@ name: "Transfer Pricing: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Tax Law", "International Trade", "Corporate Regulation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Ch%C3%A2teau_de_la_Muette,_Paris_19_March_2019_001.jpg/1280px-Ch%C3%A2teau_de_la_Muette,_Paris_19_March_2019_001.jpg"
+imageCredit: "MySociety, <a href=\"https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_19_March_2019_001.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Transfer_pricing"
 lastUpdated: "2026-03-11"
@@ -82,6 +83,11 @@ Treas. Reg. 1.482-7 provides detailed rules for qualified cost sharing arrangeme
 
 **Altera Corp. v. Commissioner, 941 F.3d 1200 (9th Cir. 2019):** The Ninth Circuit upheld the Treasury Regulation requiring stock-based compensation costs to be shared in cost sharing arrangements, reversing the Tax Court's invalidation of the regulation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/United_States_Tax_Court_Building_02.jpg/1280px-United_States_Tax_Court_Building_02.jpg" alt="United States Tax Court building, Washington, D.C." loading="lazy" />
+<figcaption>The U.S. Tax Court, where cases such as Altera and Medtronic were first litigated.<span class="credit">Carol Highsmith, <a href="https://commons.wikimedia.org/wiki/File:United_States_Tax_Court_Building_02.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Medtronic v. Commissioner, Tax Court Docket No. 6944-11 (ongoing):** A landmark case involving the pricing of intercompany royalties for medical device technology transferred to a Puerto Rico subsidiary, with the IRS proposing adjustments of over $1.4 billion.
 
 ## Germany
@@ -116,6 +122,11 @@ The BFH has addressed transfer pricing in numerous decisions:
 
 **BFH I R 4/17 (2021):** Clarified the interaction between the hypothetical arm's length test for function transfers and the standard comparability analysis under the OECD Guidelines.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Bundesfinanzhof_M%C3%BCnchen_1.jpg/1280px-Bundesfinanzhof_M%C3%BCnchen_1.jpg" alt="Federal Fiscal Court (Bundesfinanzhof), Munich" loading="lazy" />
+<figcaption>Federal Fiscal Court (Bundesfinanzhof), Munich<span class="credit">Ricardalovesmonuments, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_M%C3%BCnchen_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### OECD Transfer Pricing Guidelines
@@ -132,6 +143,11 @@ The OECD Transfer Pricing Guidelines, first published in 1995 and most recently 
 The European Commission has used state aid rules to challenge member state transfer pricing rulings that deviate from the arm's length principle:
 
 **Apple/Ireland:** The Commission found that Ireland's tax rulings allowed Apple to allocate almost all profits to a "head office" with no employees or physical presence, resulting in an effective tax rate of 0.005 percent in 2014. The CJEU upheld the decision in September 2024.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Berlaymont_building_(DSCF7542-DSCF7548).jpg/1280px-Berlaymont_building_(DSCF7542-DSCF7548).jpg" alt="Berlaymont building, headquarters of the European Commission, Brussels" loading="lazy" />
+<figcaption>The European Commission, which used state aid rules against tax rulings granted to Apple, Fiat and Amazon.<span class="credit">Trougnouf (Benoit Brummer), <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Fiat/Luxembourg:** The General Court upheld the Commission's finding that Luxembourg's transfer pricing ruling for Fiat's financing company deviated from the arm's length principle by applying an inappropriately narrow equity base for calculating remuneration.
 

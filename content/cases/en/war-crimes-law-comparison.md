@@ -4,7 +4,8 @@ name: "War Crimes: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["International Law", "Criminal Law", "Humanitarian Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/International_Criminal_Court_building_%282019%29_in_The_Hague_01.jpg/1280px-International_Criminal_Court_building_%282019%29_in_The_Hague_01.jpg"
+imageCredit: "OSeveno, <a href=\"https://commons.wikimedia.org/wiki/File:International_Criminal_Court_building_(2019)_in_The_Hague_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/War_crime"
 lastUpdated: "2026-03-11"
@@ -13,6 +14,11 @@ lastUpdated: "2026-03-11"
 ## Summary
 
 War crimes — serious violations of the laws and customs of armed conflict that entail individual criminal responsibility — occupy a unique position at the intersection of domestic criminal law and public international law. The legal obligation to prosecute war crimes derives from the Geneva Conventions of 1949, which impose upon their 196 States Parties the duty to search for, prosecute, or extradite persons alleged to have committed grave breaches. The Rome Statute of the International Criminal Court (1998), which entered into force on 1 July 2002, codified war crimes in Article 8 and established the principle of complementarity: the ICC exercises jurisdiction only where national courts are unwilling or genuinely unable to prosecute. This framework places primary responsibility on domestic legal systems, and the manner in which states have discharged that responsibility varies considerably. South Korea enacted the Act on the Punishment of Crimes within the Jurisdiction of the International Criminal Court (국제형사재판소 관할 범죄의 처벌 등에 관한 법률) in 2007, incorporating Rome Statute crimes into domestic law with penalties including capital punishment. The United States, which is not a party to the Rome Statute, relies principally on the War Crimes Act of 1996 (18 U.S.C. Section 2441) and the Uniform Code of Military Justice (UCMJ) to prosecute war crimes, with jurisdiction limited to offenses involving U.S. nationals or members of the Armed Forces. Germany's Völkerstrafgesetzbuch (VStGB, Code of Crimes Against International Law), enacted in 2002 and substantially reformed in 2024, establishes pure universal jurisdiction over genocide, crimes against humanity, and war crimes, making Germany one of the most active states in international criminal law enforcement. The European Convention on Human Rights (ECHR) does not itself criminalize war crimes but shapes their prosecution through Article 7 (principle of legality) and Article 3 (prohibition of torture), while the European Union's institutional framework — including Council Decision 2003/335/JHA and the EU Genocide Network coordinated by Eurojust — facilitates cross-border cooperation in the investigation and prosecution of international crimes.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Original_Geneva_Conventions.jpg/1280px-Original_Geneva_Conventions.jpg" alt="Facsimile of the original 1864 Geneva Convention" loading="lazy" />
+<figcaption>A facsimile of the first Geneva Convention of 1864, the forerunner of the four Geneva Conventions of 1949 that require states to prosecute or extradite those accused of grave breaches.<span class="credit">Kevin Quinn, Ohio, US, <a href="https://commons.wikimedia.org/wiki/File:Original_Geneva_Conventions.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## Comparative Table
 
@@ -63,6 +69,11 @@ South Korea's record of war crimes adjudication is marked more by historical con
 **Vietnam War Conduct:** Between 1964 and 1973, South Korea deployed approximately 350,000 troops to South Vietnam. Korean forces are alleged to have perpetrated massacres in more than 45 incidents, with an estimated 9,000 civilian casualties across villages including Binh Tai, Binh An, Binh Hoa, and Ha My. In February 2023, a South Korean court recognized for the first time at the national level that South Korean military forces had massacred civilians during the Vietnam War, ordering the government to pay compensation to a Vietnamese survivor. The South Korean government has not officially acknowledged or apologized for these incidents.
 
 **People's Tribunal (2018):** In 2018, a People's Tribunal on War Crimes by South Korean Troops during the Vietnam War was convened in Seoul by civil society organizations, although it lacked binding legal authority.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Railroad_bridge_at_No_Gun_Ri%2C_South_Korea.jpg/1280px-Railroad_bridge_at_No_Gun_Ri%2C_South_Korea.jpg" alt="Railroad bridge at No Gun Ri, South Korea" loading="lazy" />
+<figcaption>The railroad bridge at No Gun Ri, where U.S. troops killed South Korean refugees in July 1950; the massacre was only investigated after a 1999 Associated Press report.<span class="credit">Charles J. Hanley, <a href="https://commons.wikimedia.org/wiki/File:Railroad_bridge_at_No_Gun_Ri,_South_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Institutional Framework
 
@@ -194,6 +205,11 @@ On 3 August 2024, the Law on the Further Development of International Criminal L
 
 The Federal Prosecutor General (GBA) has exclusive jurisdiction over VStGB offenses. Within the GBA, specialized units handle international criminal law cases. Germany's Federal Criminal Police Office (Bundeskriminalamt, BKA) maintains a dedicated unit — the Central Office for Combating War Crimes (Zentralstelle für die Bekämpfung von Kriegsverbrechen, ZBKV) — which conducts investigations. Germany also actively participates in the EU Genocide Network and cooperates with international investigative mechanisms, including the International, Impartial and Independent Mechanism for Syria (IIIM).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Generalbundesanwaltschaft1.JPG/1280px-Generalbundesanwaltschaft1.JPG" alt="Office of the Federal Prosecutor General in Karlsruhe" loading="lazy" />
+<figcaption>The Office of the Federal Prosecutor General (GBA) in Karlsruhe, which has exclusive jurisdiction over offenses under the Code of Crimes against International Law.<span class="credit">Voskos, <a href="https://commons.wikimedia.org/wiki/File:Generalbundesanwaltschaft1.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### The European Convention on Human Rights
@@ -214,6 +230,11 @@ Article 3's absolute prohibition on torture and inhuman or degrading treatment h
 
 War crimes defendants before domestic courts of Convention States are entitled to the full panoply of Article 6 protections, including the presumption of innocence, the right to examine witnesses, and the right to adequate time and facilities for the preparation of a defense.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Interior_of_Courtroom_600_-_Palace_of_Justice_-_Where_Nuremberg_Trials_Were_Held_-_Nuremberg-Nurnberg_-_Germany_-_01.jpg/1280px-Interior_of_Courtroom_600_-_Palace_of_Justice_-_Where_Nuremberg_Trials_Were_Held_-_Nuremberg-Nurnberg_-_Germany_-_01.jpg" alt="Courtroom 600 in the Nuremberg Palace of Justice" loading="lazy" />
+<figcaption>Courtroom 600 of the Nuremberg Palace of Justice, where the International Military Tribunal tried leading Nazi officials in 1945–46. The Convention’s Article 7(2) was drafted to protect such prosecutions.<span class="credit">Adam Jones, Ph.D., <a href="https://commons.wikimedia.org/wiki/File:Interior_of_Courtroom_600_-_Palace_of_Justice_-_Where_Nuremberg_Trials_Were_Held_-_Nuremberg-Nurnberg_-_Germany_-_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Landmark ECHR Cases
 
 **Kononov v. Latvia (Grand Chamber, 2010):** Vassili Kononov, a former Soviet Red Partisan, was convicted by Latvian courts for war crimes committed in 1944 — specifically, leading a punitive expedition against the village of Mazie Bati in which nine villagers, including a pregnant woman, were killed. He challenged his conviction under Article 7, arguing that his acts did not constitute war crimes under applicable law in 1944. The Chamber initially found a violation of Article 7 by four votes to three (2008), but the Grand Chamber reversed by 14 votes to three, holding that the laws and customs of war as applicable in 1944, including the 1907 Hague Regulations and the principle of distinction between combatants and civilians, provided a sufficiently clear legal basis for the conviction. The Court emphasized that the villagers killed were civilians and that their execution constituted a war crime under international law at the time.
@@ -223,6 +244,11 @@ War crimes defendants before domestic courts of Convention States are entitled t
 **Streletz, Kessler and Krenz v. Germany (Grand Chamber, 2001):** Former senior officials of the German Democratic Republic were convicted for their roles in the "shoot-to-kill" policy at the Berlin Wall. The Court found no violation of Article 7, holding that the applicants could reasonably have foreseen that their acts would be considered criminal under international law, even though the GDR domestic law appeared to authorize them.
 
 **Janowiec and Others v. Russia (Grand Chamber, 2013):** Concerning the Katyn massacre of 1940 and Russia's procedural obligations, the Court addressed the obligation to investigate potential war crimes, finding that the events fell outside the Court's temporal jurisdiction but engaging with the principle of effective investigation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights building in Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg, which decided Kononov v. Latvia and Janowiec v. Russia.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU Legal and Institutional Framework
 

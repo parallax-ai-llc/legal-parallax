@@ -4,7 +4,8 @@ name: "저작권법: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["지적재산권", "문화법", "디지털 권리"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Joseph_Ferdinand_Keppler_-_The_Pirate_Publisher_-_Puck_Magazine_-_Restoration_by_Adam_Cuerden.jpg/1280px-Joseph_Ferdinand_Keppler_-_The_Pirate_Publisher_-_Puck_Magazine_-_Restoration_by_Adam_Cuerden.jpg"
+imageCredit: "Original artist: Joseph Ferdinand Keppler (1838-1894) Restoration: Adam Cuerden, <a href=\"https://commons.wikimedia.org/wiki/File:Joseph_Ferdinand_Keppler_-_The_Pirate_Publisher_-_Puck_Magazine_-_Restoration_by_Adam_Cuerden.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Copyright"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 저작권 체계는 K-pop, K-드라마, 영화, 게임, 디지털 콘텐츠 산업을 통한 주요 콘텐츠 생산국으로의 부상에 힘입어 급속히 발전해 왔다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Korea_Copyright_Commission_Headquarters.jpg/1280px-Korea_Copyright_Commission_Headquarters.jpg" alt="진주의 한국저작권위원회 본부" loading="lazy" />
+<figcaption>진주에 본부를 둔 한국저작권위원회는 저작권법에 따른 저작권 등록과 분쟁 조정 업무를 담당한다.<span class="credit">최진영 - 한국저작권위원회 (Korea Copyright Commission), <a href="https://commons.wikimedia.org/wiki/File:Korea_Copyright_Commission_Headquarters.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **저작권법:** 1957년에 최초 제정되고 여러 차례 종합적으로 개정된(가장 최근 2023년) 이 법은 문학, 예술, 음악, 연극, 건축, 사진, 영상, 도형 저작물과 컴퓨터 프로그램(2009년까지 별도의 컴퓨터프로그램보호법으로 규율)을 보호한다. 보호는 고정된 형태로 저작물이 창작되면 자동으로 발생하며, 등록이 필요하지 않다.
 
@@ -81,6 +87,11 @@ DMCA는 두 가지 중요한 체계를 제공한다: 통지-삭제 절차를 준
 ### AI와 저작권
 
 미국 저작권청은 AI 관련 저작권 문제에 적극적으로 관여해 왔다. 2023년 3월 저작권청은 저작권 보호에 인간의 저작이 필요하다는 지침을 발표하여, 인간의 창작적 통제의 산물이 아닌 AI 생성 콘텐츠에 대한 등록을 거부했다. Thaler v. Perlmutter 사건(D.D.C. 2023)에서 법원은 이 입장을 지지하여, 인간의 저작이 저작권 등록의 전제조건임을 확인했다. 저작권청은 2023년에 AI와 저작권에 관한 연구를 개시했으며, AI 학습, AI 생성 산출물, 저작권과 AI 시스템 간의 상호작용을 다루는 다부분 보고서가 예상된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Madison_Building_by_Carol_M._Highsmith.jpg" alt="워싱턴 D.C. 의회도서관 제임스 매디슨 기념관" loading="lazy" />
+<figcaption>의회도서관 제임스 매디슨 기념관에 있는 미국 저작권청은 2023년 3월 지침에서 저작권 보호에는 인간의 창작이 필요하다고 밝혔다.<span class="credit">Carol M. Highsmith, <a href="https://commons.wikimedia.org/wiki/File:Madison_Building_by_Carol_M._Highsmith.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 독일
 
@@ -135,6 +146,11 @@ EU는 일련의 지침을 통해 저작권법의 점진적 조화를 추구해 �
 ### CJEU 저작권 판례법
 
 **Infopaq International A/S v. Danske Dagblades Forening (Case C-5/08, 2009):** 법원은 EU 자체적 독창성 기준을 확립했다: 저작물은 자유롭고 창작적 선택을 통해 저작자의 인격을 반영하는 "저작자 자신의 지적 창작물"인 경우 저작권으로 보호된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/68/Kraftwerk_live_in_Stockholm.jpg" alt="2004년 스톡홀름에서 공연하는 크라프트베르크" loading="lazy" />
+<figcaption>공연 중인 크라프트베르크. 이 밴드의 곡 'Metall auf Metall' 샘플링 분쟁은 극히 짧은 샘플에 관한 유럽연합 사법재판소의 Pelham v. Hütter 판결(2019)로 이어졌다.<span class="credit">Andréas Hagström, <a href="https://commons.wikimedia.org/wiki/File:Kraftwerk_live_in_Stockholm.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **GS Media BV v. Sanoma Media Netherlands (Case C-160/15, 2016):** 법원은 다른 웹사이트에서 자유롭게 이용 가능한 콘텐츠에 대한 하이퍼링크 게시가 링크를 게시한 사람이 해당 저작물이 저작권자의 동의 없이 공개되었음을 알았거나 알았어야 하는 경우가 아니면 "공중 전달"에 해당하지 않는다고 판시했다. 영리 목적으로 게시된 링크의 경우 위법성에 대한 인식이 추정된다.
 

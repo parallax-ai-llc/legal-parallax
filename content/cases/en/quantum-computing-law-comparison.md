@@ -4,7 +4,8 @@ name: "Quantum Computing Regulation: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Technology Regulation"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/IBM_Quantum_System_One.jpg/1280px-IBM_Quantum_System_One.jpg"
+imageCredit: "OJB Quantum, <a href=\"https://commons.wikimedia.org/wiki/File:IBM_Quantum_System_One.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Quantum_computing"
 lastUpdated: "2026-03-16"
@@ -66,6 +67,11 @@ Key federal legislation and directives include:
 - **NIST Post-Quantum Cryptography Standards (August 2024):** NIST finalized three post-quantum cryptographic standards: FIPS 203 (ML-KEM, based on CRYSTALS-Kyber), FIPS 204 (ML-DSA, based on CRYSTALS-Dilithium), and FIPS 205 (SLH-DSA, based on SPHINCS+). A fourth standard, based on FALCON, is expected in 2025.
 - **CHIPS and Science Act (Pub. L. 117-167, 2022):** Authorized significant funding for quantum information science research, including provisions for quantum computing workforce development and the National Quantum Initiative Advisory Committee.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/NIST_campus_aerial_2019.jpg/1280px-NIST_campus_aerial_2019.jpg" alt="Aerial view of the NIST campus in Gaithersburg, Maryland" loading="lazy" />
+<figcaption>The National Institute of Standards and Technology campus in Gaithersburg, Maryland. NIST finalized the FIPS 203, 204 and 205 post-quantum cryptography standards in August 2024.<span class="credit">Antony-22, <a href="https://commons.wikimedia.org/wiki/File:NIST_campus_aerial_2019.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Export Controls
 
 The Bureau of Industry and Security (BIS) has progressively tightened export controls on quantum technologies:
@@ -80,6 +86,11 @@ The Bureau of Industry and Security (BIS) has progressively tightened export con
 - **United States v. Jin (2023):** The Department of Justice prosecuted a former Google engineer for allegedly stealing quantum computing trade secrets related to superconducting qubit architecture and quantum algorithms, charging violations of the Economic Espionage Act (18 U.S.C. § 1831) and the Defend Trade Secrets Act (18 U.S.C. § 1836).
 - **CISA Quantum Readiness Advisory (2024):** The Cybersecurity and Infrastructure Security Agency issued binding operational directives requiring federal civilian agencies to complete cryptographic inventories and identify systems most vulnerable to "harvest now, decrypt later" attacks.
 - **NSA CNSA 2.0 Suite (2022):** NSA published the Commercial National Security Algorithm Suite 2.0, establishing the timeline for national security systems to transition to quantum-resistant algorithms, with mandatory adoption of ML-KEM and ML-DSA by 2030 for software and by 2033 for firmware and hardware.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Wire_Bonded_Superconducting_Quantum_Chip_with_6_Transmons_001.png/1280px-Wire_Bonded_Superconducting_Quantum_Chip_with_6_Transmons_001.png" alt="Rendering of a wire-bonded superconducting quantum chip with six transmon qubits" loading="lazy" />
+<figcaption>A rendering of a superconducting quantum chip with six transmon qubits, the kind of qubit architecture at issue in trade secret prosecutions.<span class="credit">OJB Quantum, <a href="https://commons.wikimedia.org/wiki/File:Wire_Bonded_Superconducting_Quantum_Chip_with_6_Transmons_001.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## Germany
 
@@ -101,11 +112,21 @@ Germany's BSI has been among the most proactive national cybersecurity agencies 
 
 Germany's Quantum Computing Initiative (funded at EUR 2.1 billion under the COVID-19 economic recovery programme) aims to build a competitive quantum computing ecosystem, with the Jülich Supercomputing Centre operating IBM and IQM quantum systems accessible to German and European researchers. The initiative also funds the development of a photonic quantum computer at the German Aerospace Center (DLR).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Juelich_FZJ_JSC_a.jpg/1280px-Juelich_FZJ_JSC_a.jpg" alt="Jülich Supercomputing Centre at Forschungszentrum Jülich" loading="lazy" />
+<figcaption>The Jülich Supercomputing Centre at Forschungszentrum Jülich, which hosts quantum systems available to German and European researchers.<span class="credit">JiriMatejicek, <a href="https://commons.wikimedia.org/wiki/File:Juelich_FZJ_JSC_a.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Notable Cases
 
 - **BSI Critical Infrastructure Quantum Risk Assessment (2025):** The BSI completed a comprehensive assessment of quantum vulnerability across German critical infrastructure sectors, finding that 65% of energy grid communication systems and 72% of telecommunications backbone encryption relied on quantum-vulnerable algorithms, prompting mandatory migration timelines under BSI-KritisV.
 - **BAFA Quantum Export Denial (2024):** BAFA denied export licenses for quantum computing components destined for entities associated with China's national quantum research programme, applying catch-all controls under EU Dual-Use Regulation Article 4 based on concerns about military end-use.
 - **Fraunhofer-IBM Quantum Partnership Review (2023):** The Federal Cartel Office (Bundeskartellamt) reviewed the competition implications of the strategic partnership between Fraunhofer-Gesellschaft and IBM for quantum computing access, clearing the arrangement under competition law while noting the need for open access principles.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/IBM_Q_system_%28Fraunhofer_2%29.jpg/1280px-IBM_Q_system_%28Fraunhofer_2%29.jpg" alt="IBM Quantum System One in Ehningen, Germany" loading="lazy" />
+<figcaption>The IBM Quantum System One in Ehningen, operated in partnership with the Fraunhofer-Gesellschaft, an arrangement reviewed by the Bundeskartellamt.<span class="credit">IBM Research, <a href="https://commons.wikimedia.org/wiki/File:IBM_Q_system_(Fraunhofer_2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## ECHR / EU Framework
 

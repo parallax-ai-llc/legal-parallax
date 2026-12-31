@@ -4,7 +4,8 @@ name: "정당방위: 국가 간 법적 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "헌법", "무력 사용"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Rock-of-Gibraltar-2011.jpg/1280px-Rock-of-Gibraltar-2011.jpg"
+imageCredit: "Acediscovery, <a href=\"https://commons.wikimedia.org/wiki/File:Rock-of-Gibraltar-2011.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Self-defense"
 lastUpdated: "2026-03-11"
@@ -36,6 +37,11 @@ lastUpdated: "2026-03-11"
 한국의 정당방위는 형법 제1편(총칙) 제21조에 의해 규율된다. 이 규정은 세 가지 별개의 규칙을 확립한다:
 
 **제21조 제1항 -- 정당방위:** 자기 또는 타인의 법익에 대한 현재의 부당한 침해를 방위하기 위한 행위는 상당한 이유가 있는 때에는 벌하지 아니한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원. 법원은 형법 제21조 정당방위 요건을 전통적으로 엄격하게 해석해 왔다." loading="lazy" />
+<figcaption>서울 서초동의 대법원. 법원은 형법 제21조 정당방위 요건을 전통적으로 엄격하게 해석해 왔다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **제21조 제2항 -- 과잉방위:** 방위행위가 그 정도를 초과한 때에는 정황에 의하여 그 형을 감경 또는 면제할 수 있다.
 
@@ -87,6 +93,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 미국의 정당방위는 연방, 주 및 지방 법률로 구성된 복잡하고 다층적인 체계에서 운영된다. 기초적 보통법 원칙은 두 가지 주요 교리적 체계로 발전하였다: 전통적 퇴거의무 접근방식과 현대적 Stand Your Ground 확장.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/IRT_Broadway-Seventh_14th_Street_Northbound_Platform.jpg/1280px-IRT_Broadway-Seventh_14th_Street_Northbound_Platform.jpg" alt="1984년 버나드 괴츠 총격 사건(People v. Goetz) 현장 인근인 맨해튼 14번가 지하철역." loading="lazy" />
+<figcaption>1984년 버나드 괴츠 총격 사건(People v. Goetz) 현장 인근인 맨해튼 14번가 지하철역.<span class="credit">GeneralPunger, <a href="https://commons.wikimedia.org/wiki/File:IRT_Broadway-Seventh_14th_Street_Northbound_Platform.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **모범형법전 제3.04조 -- 자기보호를 위한 무력 사용:** 타인에 대한 또는 타인을 향한 무력 사용은 행위자가 현재의 상황에서 그러한 타인의 위법한 무력 사용으로부터 자신을 보호하기 위해 그러한 무력이 즉시 필요하다고 확신하는 경우 정당화된다.
 
@@ -141,6 +152,11 @@ lastUpdated: "2026-03-11"
 **제32조 -- 정당방위 (Notwehr):**
 (1) 정당방위에 의해 요구되는 행위를 한 자는 위법하게 행위하지 아니한다.
 (2) 정당방위란 자신 또는 타인에 대한 현재의 위법한 공격을 방어하기 위해 필요한 모든 방어 행위를 말한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(BGH). 형법(StGB) 제32조 정당방위의 한계를 판례로 발전시켜 왔다." loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH). 형법(StGB) 제32조 정당방위의 한계를 판례로 발전시켜 왔다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **제33조 -- 과잉 정당방위 (Notwehr의 초과):**
 혼란, 공포 또는 경악(Verwirrung, Furcht oder Schrecken)으로 인하여 정당방위의 한계를 초과한 자는 처벌하지 아니한다.
@@ -206,6 +222,11 @@ lastUpdated: "2026-03-11"
 유럽인권협약은 비교 대상 관할권 중 가장 엄격한 기준을 확립하는 제2조(생명권)를 통해 주로 정당방위를 다룬다:
 
 **제2조 제1항:** 모든 사람의 생명권은 법에 의해 보호된다. 어떠한 사람도 법률이 사형을 규정하는 범죄에 대해 유죄 판결을 받은 후 법원의 형 집행을 제외하고는 고의적으로 생명을 박탈당하지 아니한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="프랑스 스트라스부르의 유럽인권재판소. 1988년 지브롤터 사살 사건에 관한 McCann v. UK(1995)는 제2조의 &quot;절대적으로 필요한&quot; 무력의 의미를 정립했다." loading="lazy" />
+<figcaption>프랑스 스트라스부르의 유럽인권재판소. 1988년 지브롤터 사살 사건에 관한 McCann v. UK(1995)는 제2조의 "절대적으로 필요한" 무력의 의미를 정립했다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **제2조 제2항:** 생명의 박탈은 절대적으로 필요한 이상의 무력 사용으로 인한 경우가 아닌 때에는 이 조에 위배되는 것으로 간주하지 아니한다:
 - (a) 위법한 폭력으로부터 사람을 방어하기 위한 경우;

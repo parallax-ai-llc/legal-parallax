@@ -4,7 +4,8 @@ name: "집회의 자유: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["헌법", "인권", "공공질서법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/View_of_Crowd_at_1963_March_on_Washington.jpg"
+imageCredit: "U.S. Information Agency, <a href=\"https://commons.wikimedia.org/wiki/File:View_of_Crowd_at_1963_March_on_Washington.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_assembly"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-11"
 
 헌법재판소는 집회권의 범위를 정의하는 데 핵심적 역할을 해왔다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="서울의 헌법재판소 청사" loading="lazy" />
+<figcaption>서울의 헌법재판소 청사<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **야간집회 금지(2009헌가17, 2014):** 재판소는 일몰 후부터 일출 전까지의 옥외집회를 금지한 집회 및 시위에 관한 법률 제10조를 비례성 심사를 통과하지 못한 집회의 자유에 대한 과도한 제한으로 결정하여 위헌으로 선언하였다. 이 결정은 부분적으로 수천 명의 시민이 기술적으로 야간집회 금지를 위반하고 있었던 2008년 미국산 쇠고기 수입 반대 촛불시위에 의해 촉발되었다.
 
 **완충지대(2003헌가18, 2003):** 재판소는 외교공관 100미터 이내 집회의 절대적 금지를 포괄적 금지가 비례적이지 않으며 집회가 외교 기능에 구체적 위협을 가하는 경우에만 제한이 적용되어야 한다고 판시하여 위헌으로 결정하였다.
@@ -48,6 +54,11 @@ lastUpdated: "2026-03-11"
 ### 촛불혁명(촛불혁명, 2016-2017)
 
 2016-2017년 촛불시위는 한국 역사상 가장 의미 있는 집회권 행사를 대표한다. 박근혜 대통령의 측근 최순실에 의한 국정농단 의혹이 드러난 후, 수백만 시민이 2016년 10월부터 2017년 3월까지 서울 도심에서 매주 토요일 시위에 참여하였다. 누적 참여 인원은 약 1,700만 명으로 추정되며, 대체로 평화적이었던 이 시위는 2016년 12월 9일 국회의 대통령 탄핵소추 의결과 2017년 3월 10일 헌법재판소의 만장일치 탄핵 인용 결정으로 귀결되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Korea_Candlelight_Protest_05.jpg/1280px-Korea_Candlelight_Protest_05.jpg" alt="2016년 12월 31일 서울 광화문 일대의 촛불집회" loading="lazy" />
+<figcaption>2016년 12월 31일 서울 광화문 일대의 촛불집회<span class="credit">Jirangmoon, <a href="https://commons.wikimedia.org/wiki/File:Korea_Candlelight_Protest_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 노동조합 집회
 
@@ -94,6 +105,11 @@ lastUpdated: "2026-03-11"
 
 연방헌법재판소의 브로크도르프 결정은 독일 집회권에 관한 기초적 판결이다. 원자력 발전소 반대 시위에서 비롯된 이 사건에서, 재판소는 집회의 권리가 민주적 자치에 필수적이며 제도적 권력이 부족한 개인이 집단적 정치적 영향력을 행사할 수 있는 수단으로 기능한다고 판시하였다. 재판소는 여러 핵심 원칙을 확립하였다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Brokdorfdemo.jpg" alt="브로크도르프 원자력발전소 반대 시위(1986년). 1985년 브로크도르프 결정은 같은 장소에서 열린 이전 시위에 관한 것이다" loading="lazy" />
+<figcaption>브로크도르프 원자력발전소 반대 시위(1986년). 1985년 브로크도르프 결정은 같은 장소에서 열린 이전 시위에 관한 것이다<span class="credit">Leonce49 - Hans Weingartz, <a href="https://commons.wikimedia.org/wiki/File:Brokdorfdemo.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 - 집회는 추정적으로 허용되며; 제한은 정당화를 요하는 예외이다
 - 국가는 평화적 집회를 촉진할 의무를 부담하며, 단순히 용인하는 것이 아니다
 - 신고 요건은 협력적 목적(경찰이 집회를 보호하고 공공질서를 유지할 수 있게 하는 것)을 위한 것이지, 허가 목적이 아니다
@@ -124,6 +140,11 @@ lastUpdated: "2026-03-11"
 **Kudrevičius and Others v. Lithuania (Application No. 37553/05, 대재판부, 2015):** 대재판부는 시위 중 농민들의 도로 차단에 의한 의도적 교통 방해가 평화적 집회에 내재하는 "정상적" 방해를 넘어서며 비례적 제재의 대상이 될 수 있다고 판시하면서, 일상생활의 일부 방해는 용인되어야 함을 재확인하였다.
 
 **Navalnyy and Yashin v. Russia (Application No. 76204/11, 2014):** 재판소는 미허가 집회에 참여한 야당 활동가의 체포와 유죄 판결이 제11조를 위반한다고 판시하며, 평화적 집회의 해산과 참가자의 형사 기소는 긴박한 사회적 필요에 의해 정당화되어야 한다고 강조하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 청사" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 청사<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### OSCE/ODIHR 지침
 

@@ -4,7 +4,8 @@ name: "동물 학대: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "동물복지", "환경법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Dog_in_animal_shelter_in_Washington%2C_Iowa.jpg/1280px-Dog_in_animal_shelter_in_Washington%2C_Iowa.jpg"
+imageCredit: "Nhandler, <a href=\"https://commons.wikimedia.org/wiki/File:Dog_in_animal_shelter_in_Washington%2C_Iowa.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.5\">CC BY 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cruelty_to_animals"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 대한민국의 동물 학대법은 1991년 최초 제정되고 2024년 대대적으로 개정된 **동물보호법**(법률 제14651호)을 기반으로 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="서울 여의도의 국회의사당." loading="lazy" />
+<figcaption>서울 여의도의 국회의사당.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 주요 법률:
 - **동물보호법:** 동물 학대 금지, 반려동물 등록 요건, 동물실험 규제, 유기동물 구조 및 보호에 관한 주요 법률
@@ -67,6 +73,11 @@ lastUpdated: "2026-03-11"
 
 주 차원에서 50개 주 모두 반학대법을 보유하며, 2025년 기준 46개 주가 의도적 고문, 절단 또는 살해와 관련된 가중 학대에 대해 중범죄 규정을 포함한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="미국 의회가 있는 워싱턴 D.C.의 국회의사당." loading="lazy" />
+<figcaption>미국 의회가 있는 워싱턴 D.C.의 국회의사당.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 주요 판례
 
 **United States v. Stevens, 559 U.S. 460 (2010):** 연방대법원은 동물 학대 묘사를 범죄화한 18 U.S.C. section 48(1999년 원래 법률)을 수정헌법 제1조에 따른 위헌적 내용 기반 표현 제한으로 무효화하였다. 의회는 이에 대응하여 2010년 동물 압살 영상 금지법을 제정하고 이후 2019년 PACT Act로 확대하였다.
@@ -76,6 +87,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일은 헌법적 위임, 포괄적 법적 규제, 형사 제재를 결합하여 세계에서 가장 강력한 동물 보호를 제공한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="라이히스탁 건물 안 독일 연방의회 본회의장." loading="lazy" />
+<figcaption>라이히스탁 건물 안 독일 연방의회 본회의장.<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 - **기본법 제20a조:** 2002년 "그리고 동물을"(und die Tiere)이라는 문구를 포함하도록 개정: "국가는 미래 세대에 대한 책임 하에 입법을 통해, 그리고 법과 정의에 따라 집행부와 사법부의 조치를 통해 자연적 생활 기반과 동물을 보호한다." 독일은 세계 최초로 헌법에 동물복지를 명기한 국가 중 하나이다.
 - **BGB 제90a조:** "동물은 물건이 아니다"(Tiere sind keine Sachen)고 선언한다.
@@ -96,6 +112,11 @@ lastUpdated: "2026-03-11"
 ### EU 법적 체계
 
 **TFEU 제13조**, 리스본 조약(2007)에 의해 도입: "연합과 회원국은 동물이 감각 있는 존재이므로 동물의 복지 요건에 충분한 주의를 기울여야 한다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="스트라스부르의 유럽의회 본회의장." loading="lazy" />
+<figcaption>스트라스부르의 유럽의회 본회의장.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 주요 법률:
 - **Directive 98/58/EC:** 축산 동물 보호를 위한 최소 기준 확립

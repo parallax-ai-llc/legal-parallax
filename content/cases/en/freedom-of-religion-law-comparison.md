@@ -4,7 +4,8 @@ name: "Freedom of Religion: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Human Rights", "Religious Freedom"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/K%C3%B6lner_Dom_von_Osten.jpg/1280px-K%C3%B6lner_Dom_von_Osten.jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_von_Osten.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_religion"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ South Korea is characterized by significant religious pluralism, with Buddhism, 
 
 The most significant religious freedom litigation in South Korea concerned conscientious objection to military service. Under the Military Service Act (병역법), all male citizens are subject to mandatory military service. For decades, conscientious objectors -- predominantly Jehovah's Witnesses -- were systematically imprisoned, with South Korea holding more imprisoned conscientious objectors than the rest of the world combined at various points.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="The Constitutional Court of Korea in Seoul" loading="lazy" />
+<figcaption>The Constitutional Court of Korea in Seoul<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 The Constitutional Court initially upheld the constitutionality of the Military Service Act's lack of alternative service provisions in 2004 (2002헌가1) and 2011. However, in its landmark decision of June 28, 2018 (2011헌바379), the Court reversed course, ruling that the absence of an alternative service option violated the Constitution by excessively restricting freedom of conscience (양심의 자유, Article 19). The Court found that providing alternative civilian service would adequately fulfill the state's defense needs while accommodating sincere religious and conscientious beliefs.
 
 Following this decision, the Alternative Service Act (대체역의 편입 및 복무 등에 관한 법률) was enacted in December 2019 and took effect on January 1, 2020. Alternative service requires 36 months of service at correctional facilities, compared to 18-21 months for regular military service.
@@ -70,6 +76,11 @@ The First Amendment provides: "Congress shall make no law respecting an establis
 | Fulton v. City of Philadelphia | 2021 | Foster care agency's religious objection to certifying same-sex couples protected |
 | Kennedy v. Bremerton School District | 2022 | Coach's post-game prayer on field protected; historical practices approach replaces Lemon |
 | 303 Creative v. Elenis | 2023 | Web designer may refuse to create same-sex wedding websites on free speech grounds |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The United States Supreme Court Building in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Religious Freedom Restoration Act (RFRA)
 
@@ -112,6 +123,11 @@ Article 9 provides: "(1) Everyone has the right to freedom of thought, conscienc
 **S.A.S. v. France (Application No. 43835/11, Grand Chamber, 2014):** The Grand Chamber upheld France's ban on full-face coverings in public spaces, accepting the French government's argument that the ban pursued the legitimate aim of protecting the conditions of "living together" (vivre ensemble).
 
 **Bayatyan v. Armenia (Application No. 23459/03, Grand Chamber, 2011):** The Grand Chamber overturned prior case law and held that Article 9 protects the right of conscientious objectors to refuse military service, finding Armenia's imprisonment of a Jehovah's Witness for refusal to serve violated the Convention.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="A courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>A courtroom of the European Court of Human Rights<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU Framework
 

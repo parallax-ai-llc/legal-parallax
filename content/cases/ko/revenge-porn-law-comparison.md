@@ -4,7 +4,8 @@ name: "비동의 친밀 영상물: 관할권별 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "개인정보보호법", "디지털 범죄"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Main_conference_room_of_South_korean_national_assembly_building.JPG/1280px-Main_conference_room_of_South_korean_national_assembly_building.JPG"
+imageCredit: "Dmthoth, <a href=\"https://commons.wikimedia.org/wiki/File:Main_conference_room_of_South_korean_national_assembly_building.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Revenge_porn"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ n번방 사건은 한국 역사상 가장 악명 높은 디지털 성범죄 사�
 
 미국은 각 주 형사법의 패치워크와, 2025년부터의 연방 입법을 통해 NCII를 규율해 왔다. 역사적으로 비동의 친밀 영상의 유포를 특별히 대상으로 하는 연방 형사법은 없었으며, 검찰은 때때로 사이버스토킹(18 U.S.C. Section 2261A), 공갈 또는 아동 착취에 관한 일반 법률에 의존하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG" alt="TAKE IT DOWN 법을 통과시킨 미국 의회 의사당." loading="lazy" />
+<figcaption>TAKE IT DOWN 법을 통과시킨 미국 의회 의사당.<span class="credit">Martin Falbisoner, <a href="https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **TAKE IT DOWN Act (2025년 5월 19일 서명):** 이 획기적 연방법 -- 연방 차원에서 NCII를 직접 범죄화하는 최초의 법 -- 은 비동의 성인 또는 미성년자의 친밀한 시각적 묘사를, 피해를 야기하려는 의도의 AI 생성 딥페이크를 포함하여, 동의 없이 고의로 게시하는 모든 행위를 금지한다. 이 법은 또한 대상 플랫폼(공개 웹사이트 및 모바일 앱)에 통지 및 삭제 절차를 수립하도록 의무화하며, 유효한 신고를 접수한 후 48시간 이내에 신고된 자료를 조사하고 삭제하도록 한다. 미이행은 연방거래위원회법 제18조 (a)(1)(B)에 따라 불공정 또는 기만적 관행으로 취급되어 FTC 집행 대상이 된다.
 
 **SHIELD Act (2025년 2월 재발의, 계류 중):** Amy Klobuchar 상원의원과 John Cornyn 상원의원이 주도한 유해영상착취금지법(Stopping Harmful Image Exploitation and Limiting Distribution Act)은 사적 친밀 영상의 유포 또는 유포 위협에 대해 더 광범위한 연방 형사책임을 확립하고, 미성년자 관련 범죄에 대해 가중된 형벌을 규정한다. 이 법안은 2024년에 상원을 통과하였으나 하원에서 실패하였고, 제119대 의회에서 재발의되었다.
@@ -124,6 +130,11 @@ StGB 제201a조는 "가장 개인적인 생활 영역"(hoechstpersoenlicher Lebe
 - **업스커팅:** 2020년 입법 개정에 따라 의복 아래를 비동의 촬영하는 행위(업스커팅)가 StGB 제184k조에 의해 2년 이하의 징역으로 명시적으로 범죄화되었다.
 - **딥페이크:** StGB 제201a조는 제작 방법에 관계없이 친밀한 사생활을 침해하는 모든 녹화물을 포괄하므로 AI 생성 친밀 묘사를 포함한 조작된 영상에도 적용된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="카를스루에의 독일 연방대법원(Bundesgerichtshof)." loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(Bundesgerichtshof).<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 민사 구제
 
 형사 기소 외에도, 독일의 피해자는 민법전(BGB)에 따라 민사 구제를 추구할 수 있다. BGB 제823조는 인격권 침해에 대한 일반적 불법행위 책임 청구를 제공하며, BGB 제1004조(유추적용)는 추가 유포를 방지하기 위한 금지청구를 가능하게 한다. 예술저작권법(KunstUrhG) 제22조~제23조에 의해 확립된 자기 영상에 대한 권리(Recht am eigenen Bild)는 추가적인 민사적 보호를 제공하여, 개인의 초상의 모든 공표에 대해 동의를 요구한다.
@@ -138,6 +149,11 @@ StGB 제201a조는 "가장 개인적인 생활 영역"(hoechstpersoenlicher Lebe
 
 유럽인권재판소는 사생활과 가정생활의 존중에 대한 권리를 보장하는 협약 제8조에 따라 비동의 친밀 영상물을 다루어 왔다. 재판소는 국가가 사생활에 대한 간섭을 삼가야 할 뿐만 아니라 사인에 의한 영상 기반 성적 학대로부터 개인을 보호하기 위해 적극적 조치를 취해야 할 적극적 의무를 부담한다는 점을 점진적으로 인정하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소." loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **K.U. v. Finland (2008):** 리벤지 포르노 사건 자체는 아니지만, 이 기초적 판결(Application no. 2872/02)은 제8조가 디지털 수단을 통한 인격적 완전성의 침해에 대하여 개인을 보호하기 위한 효과적 형법 메커니즘을 국가가 보장하도록 요구한다는 원칙을 확립하였다. 재판소는 아동의 신원이 성적으로 암시적인 온라인 광고에 사용된 경우 핀란드가 적절한 보호를 제공하지 못하였다고 판시하였다.
 
 **Buturuga v. Romania (2020):** 이 획기적 사건(Application no. 56867/15)에서 재판소는 루마니아 당국이 전 파트너에 의한 친밀 사진 유포를 포함하는 온라인 괴롭힘으로부터 피해자를 보호할 제8조상의 적극적 의무를 이행하였는지를 검토하였다. 재판소는 제8조의 보호가 디지털 영역에서의 영상 기반 성적 학대에까지 미치며 국가가 그러한 행위에 대한 효과적 수사 및 기소를 보장해야 한다고 확인하였다.
@@ -147,6 +163,11 @@ StGB 제201a조는 "가장 개인적인 생활 영역"(hoechstpersoenlicher Lebe
 ### EU Directive 2024/1385 -- 여성에 대한 폭력 및 가정폭력
 
 2024년 5월 14일에 채택된 Directive (EU) 2024/1385는 영상 기반 성적 학대를 형사범죄로 다루는 최초의 구속력 있는 EU 전역 입법이다. 이 지침은 모든 회원국에 걸쳐 최소 기준을 확립하면서 EU 형법에서 전환점을 이룬다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/European_Parliament_hemicycle.jpg/1280px-European_Parliament_hemicycle.jpg" alt="지침 2024/1385를 채택한 유럽의회." loading="lazy" />
+<figcaption>지침 2024/1385를 채택한 유럽의회.<span class="credit">European Parliament, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_hemicycle.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **NCII에 관한 주요 규정:**
 

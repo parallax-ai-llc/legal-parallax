@@ -4,7 +4,8 @@ name: "노예제 및 강제노동 금지: 다국가 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["헌법", "인권법", "노동법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/13th_Amendment_Pg1of1_AC.jpg/1280px-13th_Amendment_Pg1of1_AC.jpg"
+imageCredit: "Nationalbdgf Archives of the Unites States, <a href=\"https://commons.wikimedia.org/wiki/File:13th_Amendment_Pg1of1_AC.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abolition_of_slavery"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 노예제 및 강제노동 금지는 대한민국 헌법에 뿌리를 두고 있다. 제12조 제1항은 신체의 자유를 보장하며, 모든 국민은 법률에 의하지 아니하고는 신체적 구속이나 처벌을 받지 아니한다고 규정한다. 제15조는 직업의 자유를 보장한다. 제32조 제3항은 착취적 노동 조건을 금지한다. 이러한 헌법 규정은 형사법 및 특별법으로 보완된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Taepyeong_Salt_Field_-_2_in_2011.jpg/1280px-Taepyeong_Salt_Field_-_2_in_2011.jpg" alt="전남 신안의 염전. 2014년 염전 강제노동 실태가 드러나 처벌과 제도 개선으로 이어졌다." loading="lazy" />
+<figcaption>전남 신안의 염전. 2014년 염전 강제노동 실태가 드러나 처벌과 제도 개선으로 이어졌다.<span class="credit">Government of the Republic of Korea, <a href="https://commons.wikimedia.org/wiki/File:Taepyeong_Salt_Field_-_2_in_2011.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 형법 규정
 
@@ -68,6 +74,11 @@ lastUpdated: "2026-03-11"
 
 미국 수정헌법 제13조는 1865년 12월 6일 비준되었으며, "범죄에 대해 정당하게 유죄 판결을 받은 경우의 형벌을 제외하고는, 노예제도 또는 비자발적 예속은 미국이나 미국의 관할에 속하는 어떠한 장소에서도 존재할 수 없다"고 규정한다. 다른 헌법적 권리와 달리, 수정헌법 제13조는 정부 기관뿐만 아니라 사인에게도 적용되며 국가행위(state action) 요건이 없다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2b/First_Reading_of_the_Emancipation_Proclamation_of_President_Lincoln_by_Francis_Bicknell_Carpenter.png" alt="링컨이 노예해방선언을 처음 낭독하는 장면을 그린 프랜시스 비크넬 카펜터의 그림(1862)." loading="lazy" />
+<figcaption>링컨이 노예해방선언을 처음 낭독하는 장면을 그린 프랜시스 비크넬 카펜터의 그림(1862).<span class="credit">Francis Bicknell Carpenter, <a href="https://commons.wikimedia.org/wiki/File:First_Reading_of_the_Emancipation_Proclamation_of_President_Lincoln_by_Francis_Bicknell_Carpenter.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 주요 헌법적 판례
 
 **Civil Rights Cases, 109 U.S. 3 (1883):** 연방대법원은 수정헌법 제13조가 사인에 의한 노예제와 비자발적 예속을 직접 금지한다고 판시하여, 수정조항 제2절에 따라 사적 행위에 미치는 입법을 제정할 의회의 권한을 확인하였다.
@@ -103,6 +114,11 @@ TVPA(22 U.S.C. Section 7101 et seq.)는 인신매매 퇴치를 위한 포괄적 
 
 Grundgesetz 제12조(2)는 "누구도 전통적인 의무적 공역 의무의 범위 내에서가 아닌 한 특정 종류의 노동을 수행하도록 강제받지 아니한다"고 규정한다. 제12조(3)은 법원의 판결에 의해 자유를 박탈당한 자에게만 강제노동이 부과될 수 있다고 추가로 규정한다. 이러한 규정은 제1조(인간 존엄성) 및 제2조(인격의 자유)와 함께 읽으면 노예제와 강제노동에 대한 포괄적 헌법적 금지를 수립한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Dokumentationszentrum_NS-Zwangsarbeit_-_Baracken.jpg/1280px-Dokumentationszentrum_NS-Zwangsarbeit_-_Baracken.jpg" alt="나치 강제노동 기록센터가 된 베를린 쇠네바이데의 옛 강제노동 수용소 막사." loading="lazy" />
+<figcaption>나치 강제노동 기록센터가 된 베를린 쇠네바이데의 옛 강제노동 수용소 막사.<span class="credit">Tim Rademacher, <a href="https://commons.wikimedia.org/wiki/File:Dokumentationszentrum_NS-Zwangsarbeit_-_Baracken.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 형사 규정(StGB Sections 232-233a)
 
 인신매매에 관한 형사 규정은 EU Directive 2011/36/EU를 이행하여 2016년 7월 15일 시행된 인신매매 퇴치 개선법(Gesetz zur Verbesserung der Bekämpfung des Menschenhandels)에 의해 포괄적으로 개정되었다.
@@ -128,6 +144,11 @@ Lieferkettensorgfaltspflichtengesetz(LkSG, 공급망 실사법)은 직원 3,000�
 ### ECHR 제4조
 
 유럽인권협약 제4조는 노예제, 예속, 강제 또는 의무 노동을 금지한다. 이는 제15조(2)에 따라 비상사태 시에도 유예될 수 없는 비유예적 권리(non-derogable rights) 중 하나이며, 전쟁이나 기타 공공 비상사태 시에도 정지될 수 없음을 의미한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="프랑스 스트라스부르의 유럽인권재판소. Siliadin v. France(2005)와 Rantsev v. Cyprus and Russia(2010)는 제4조를 예속 상태와 인신매매에까지 확장했다." loading="lazy" />
+<figcaption>프랑스 스트라스부르의 유럽인권재판소. Siliadin v. France(2005)와 Rantsev v. Cyprus and Russia(2010)는 제4조를 예속 상태와 인신매매에까지 확장했다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Siliadin v. France (Application No. 73316/01, 2005년 7월 26일):** 미성년자로서 프랑스에 데려와진 토고 국적의 여성이 수년간 무보수 가사 하인으로 강제 노동하게 되었다. 법원은 프랑스의 형사법이 신청인에게 예속에 대한 실질적이고 효과적인 보호를 제공하지 못하였다고 하여 제4조 위반을 인정하였다. 이는 법원이 제4조 위반을 인정한 최초의 사건이었다.
 

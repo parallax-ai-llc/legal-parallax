@@ -4,7 +4,8 @@ name: "遺伝子工学：法域横断的比較"
 date: "2025-02-25"
 nationality: "国際"
 occupation: ["法的分析", "刑法", "比較法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/DNA_Overview.png/500px-DNA_Overview.png"
+imageCredit: "Michael Ströck (mstroeck), <a href=\"https://commons.wikimedia.org/wiki/File:DNA_Overview.png\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Regulation_of_genetic_engineering"
 lastUpdated: "2026-03-11"
@@ -19,6 +20,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の遺伝子工学規制体制は複数の機関と法令により構成されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Dolly_the_Sheep_National_Museum_of_Scotland.jpg/1280px-Dolly_the_Sheep_National_Museum_of_Scotland.jpg" alt="1996年に成体細胞から初めてクローン化された哺乳類、羊のドリー。現在はスコットランド国立博物館に展示されている。" loading="lazy" />
+<figcaption>1996年に成体細胞から初めてクローン化された哺乳類、羊のドリー。現在はスコットランド国立博物館に展示されている。<span class="credit">Sgerbic, <a href="https://commons.wikimedia.org/wiki/File:Dolly_the_Sheep_National_Museum_of_Scotland.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 | 法令 | 対象 | 執行機関 |
 |------|------|----------|
@@ -46,6 +52,11 @@ lastUpdated: "2026-03-11"
 ### 注目すべき事例
 
 **黄禹錫幹細胞不正事件（2004～2006年）：** ソウル大学の黄禹錫教授は、体細胞核移植によりヒト胚性幹細胞を作出したと主張する2つの画期的論文をScience誌に発表した。両論文とも捏造であることが判明した。黄は2009年に横領および生命倫理違反で有罪判決を受け、懲役2年（執行猶予）の刑を受けた。このスキャンダルは生命倫理及び安全に関する法律の大幅な強化と、より厳格な研究監視メカニズムの確立につながった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Hwang_Woo-suk.jpg/960px-Hwang_Woo-suk.jpg" alt="幹細胞研究の捏造が発覚する前、2004年の黄禹錫（ファン・ウソク）。" loading="lazy" />
+<figcaption>幹細胞研究の捏造が発覚する前、2004年の黄禹錫（ファン・ウソク）。<span class="credit">MBC PD수첩, <a href="https://commons.wikimedia.org/wiki/File:Hwang_Woo-suk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **GM稲の圃場試験論争（2011～2014年）：** 農村振興庁（RDA）が開発した遺伝子組換え稲品種の圃場試験は、環境団体および有機農業者から強い反対に直面した。この論争は韓国のGM作物栽培に対する慎重なアプローチに寄与した。2025年時点で、韓国では商業的にGM作物は栽培されていないが、食品および飼料用のGM大豆、トウモロコシ、キャノーラの世界最大の輸入国の一つである。
 
@@ -80,6 +91,11 @@ lastUpdated: "2026-03-11"
 ### 注目すべき判例
 
 **Diamond v. Chakrabarty, 447 U.S. 303 (1980)：** 最高裁判所は5対4で、原油を分解する能力を持つ遺伝子組換え細菌が35 U.S.C. section 101に基づく特許対象であると判示した。バーガー首席判事は、連邦議会が特許対象に「人間によって作られた太陽の下のあらゆるもの」を含めることを意図したと述べた。この画期的判決は遺伝子組換え生物の特許への道を開き、商業バイオテクノロジー産業の基礎となった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="生命体・遺伝子の特許に関するDiamond v. Chakrabarty（1980年）とMyriad Genetics（2013年）を判断した合衆国最高裁判所。" loading="lazy" />
+<figcaption>生命体・遺伝子の特許に関するDiamond v. Chakrabarty（1980年）とMyriad Genetics（2013年）を判断した合衆国最高裁判所。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Association of Molecular Pathology v. Myriad Genetics, 569 U.S. 576 (2013)：** 最高裁判所は全員一致で、自然界に存在するDNA配列は、単に単離されただけでは自然の産物であり特許適格ではないと判示した。ただし、合成的に作成された相補的DNA（cDNA）は依然として特許適格である。この判決は遺伝子工学の知的財産に関する重要な境界を確立した。
 
@@ -131,6 +147,11 @@ GenTGの主要規定：
 
 **BVerfG, 1 BvF 2/05（2010年11月24日）：** 連邦憲法裁判所は、共存規定（第16a～16d条）および厳格責任制度（第32条、第36a～36c条）を含むGenTGの合憲性を認めた。申立人（ザクセン＝アンハルト州）は、責任規定が農業実践の自由を不均衡に制限すると主張した。裁判所は、これらの規定がGMO汚染からの有機農業および慣行農業の保護という立法者の正当な目的により正当化され、予防原則と一致すると判断した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="2010年に遺伝子技術法を合憲とした（1 BvF 2/05）カールスルーエの連邦憲法裁判所。" loading="lazy" />
+<figcaption>2010年に遺伝子技術法を合憲とした（1 BvF 2/05）カールスルーエの連邦憲法裁判所。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BVLによるMON 810の停止（2009年）：** 連邦消費者保護・食品安全局（BVL）は指令2001/18/ECに基づくセーフガード条項を発動し、特定の蝶類および水生生物に対する潜在的環境リスクに関する新たな科学的証拠を引用して、ドイツにおけるMON 810トウモロコシの栽培を停止した。この決定はEU一般裁判所により支持された。
 
 **無許可GMO放出の起訴：** ドイツ当局はGMOの無許可放出の複数の事案を起訴している。罰則には罰金が含まれ、封じ込め要件の意図的な回避を伴うより深刻な事案では、GenTG第39条に基づき最大3年の懲役刑による刑事起訴が行われている。
@@ -174,6 +195,11 @@ GM食品および飼料のEU市場への投入に関する許可手続。EFSAリ
 ### 主要判例法
 
 **CJEU, Case C-528/16, Confédération paysanne v. Premier ministre（2018年7月25日）：** 新たな変異原性技術（CRISPR-Cas9を含む）により取得された生物は指令2001/18/ECに基づくGMOであると確立した画期的判決。裁判所は、附属書I Bの変異原性免除は「多数の用途において従来から使用されてきた」「長い安全記録」を有する技術にのみ適用されると判示した。新たなゲノム編集技術はこれらの基準を満たさず、したがって完全なGMO規制の対象となる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="2018年にゲノム編集生物もGMOに当たると判断した（C-528/16）欧州連合司法裁判所。" loading="lazy" />
+<figcaption>2018年にゲノム編集生物もGMOに当たると判断した（C-528/16）欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **CJEU, Case C-442/09, Bablok v. Freistaat Bayern（2011年9月6日）：** 裁判所は、GMトウモロコシMON 810の花粉を含む蜂蜜は規則(EC) No. 1829/2003の意味における「GMOから生産された」食品に該当し、したがって市場投入前に許可を得なければならないと判示した。この判決はGM作物の圃場付近の養蜂業者に重大な影響を及ぼし、厳格な共存措置の必要性を強化した。
 
@@ -267,6 +293,11 @@ EU加盟国は以下を行わなければならない：
 ### 農業バイオテクノロジーと国際貿易
 
 GMOおよびゲノム編集生物に対する規制アプローチの相違は、重大な国際貿易上の摩擦を生み出している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Golden_Rice.jpg/1280px-Golden_Rice.jpg" alt="ゴールデンライス（左）と普通の白米。βカロテンを強化したこの作物は農業バイオテクノロジー規制の試金石となった。" loading="lazy" />
+<figcaption>ゴールデンライス（左）と普通の白米。βカロテンを強化したこの作物は農業バイオテクノロジー規制の試金石となった。<span class="credit">International Rice Research Institute (IRRI), <a href="https://commons.wikimedia.org/wiki/File:Golden_Rice.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 - EUのゲノム編集生物に対する厳格な規制（Case C-528/16に続く）は、米国、カナダ、アルゼンチン、ブラジル、オーストラリアを含む主要農業輸出国と対立しており、これらの国はすべて外来DNAを含まないゲノム編集生物に対してより許容的なアプローチを採用している。
 - 韓国は主要食品輸入国として、輸入商品におけるゲノム編集製品と従来育種製品を区別する際に実際的な課題に直面している。特にゲノム編集生物が自然発生の変異体と分子レベルで区別不能な場合はなおさらである。

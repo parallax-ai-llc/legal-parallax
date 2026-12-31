@@ -4,7 +4,8 @@ name: "Civil Union: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Family Law", "Civil Rights", "LGBTQ+ Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Rainbow_flag_in_San_Francisco.jpg/1280px-Rainbow_flag_in_San_Francisco.jpg"
+imageCredit: "Burkhard Mücke, <a href=\"https://commons.wikimedia.org/wiki/File:Rainbow_flag_in_San_Francisco.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Civil_union"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ South Korea does not have legislation recognizing civil unions, domestic partner
 ### Supreme Court 2023 Decision
 
 **Supreme Court Decision 2022두36728 (July 21, 2023):** In a landmark ruling, the Supreme Court held that a same-sex partner was entitled to dependent coverage under the National Health Insurance Act (국민건강보험법). The case involved So Seong-uk and Kim Yong-min, a same-sex couple who had held a public wedding ceremony in 2019. When So registered Kim as a dependent for health insurance purposes, the National Health Insurance Service (NHIS) initially accepted the registration but later revoked it, arguing that same-sex partners did not qualify as dependents. The Supreme Court reversed the revocation, holding that the NHIS's interpretation was too narrow and that the statute's reference to "spouses" (배우자) should be interpreted to include same-sex partners for health insurance purposes.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea building in Seoul" loading="lazy" />
+<figcaption>In Decision 2022Du36728 (July 21, 2023), the Supreme Court held that a same-sex partner was entitled to dependent coverage under the National Health Insurance Act.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 This decision did not legalize same-sex marriage or establish a civil union framework but marked the first judicial recognition of same-sex couple rights in South Korean law.
 
@@ -81,6 +87,11 @@ The United States' experience with civil unions illustrates a rapid legal evolut
 
 **United States v. Windsor, 570 U.S. 744 (2013):** The Supreme Court struck down Section 3 of the Defense of Marriage Act (DOMA), which had defined marriage as between one man and one woman for federal purposes. Justice Kennedy's majority opinion held that DOMA violated the Due Process and Equal Protection principles of the Fifth Amendment by treating legally married same-sex couples differently from different-sex couples for over 1,000 federal statutes and programs.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court building in Washington, D.C." loading="lazy" />
+<figcaption>The Supreme Court struck down Section 3 of DOMA in United States v. Windsor (2013) and required states to license same-sex marriages in Obergefell v. Hodges (2015).<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Obergefell v. Hodges, 576 U.S. 644 (2015):** The Supreme Court held that the Fourteenth Amendment requires states to license and recognize same-sex marriages. Justice Kennedy's majority opinion grounded the right in both the Due Process Clause (fundamental right to marry) and the Equal Protection Clause (discrimination based on sexual orientation).
 
 ### Respect for Marriage Act (2022)
@@ -118,6 +129,11 @@ The Life Partnership Act, enacted on February 16, 2001, and effective August 1, 
 
 The Bundesverfassungsgericht systematically eliminated differences between life partnerships and marriage through a series of decisions:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Federal Constitutional Court building in Karlsruhe" loading="lazy" />
+<figcaption>Beginning with 1 BvF 1/01 (2002), the Federal Constitutional Court progressively removed differences between registered life partnerships and marriage.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BVerfG 1 BvF 1/01 (2002):** The Court upheld the LPartG's constitutionality, holding that creating a registered partnership for same-sex couples did not violate Article 6(1) GG (protection of marriage and family), because the life partnership did not diminish marriage.
 
 **BVerfG 1 BvR 1164/07 (2009):** The Court struck down the exclusion of registered partners from survivors' pension benefits in the public service pension scheme, finding a violation of Article 3(1) (equality).
@@ -129,6 +145,11 @@ The Bundesverfassungsgericht systematically eliminated differences between life 
 ### Ehe für alle (Marriage for All, 2017)
 
 On June 30, 2017, the Bundestag voted 393-226 to open marriage to same-sex couples. Chancellor Angela Merkel voted against but allowed a free vote. The law entered into force on October 1, 2017. Key provisions:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstag building in Berlin, seat of the Bundestag" loading="lazy" />
+<figcaption>On June 30, 2017, the Bundestag voted 393-226 to open marriage to same-sex couples, effective October 1, 2017.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 - Same-sex couples may marry with all rights and obligations of marriage
 - Existing life partnerships may be converted to marriages upon application
@@ -143,6 +164,11 @@ As of 2024, approximately 65,000 same-sex couples had married in Germany, and ap
 
 **Schalk and Kopf v. Austria (Application No. 30141/04, June 24, 2010):** The Grand Chamber held that Article 12 ECHR does not require states to open marriage to same-sex couples. However, the Court recognized for the first time that same-sex couples living in a stable relationship fall within the notion of "family life" under Article 8.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>From Schalk and Kopf v. Austria (2010) to Fedotova and Others v. Russia, the Strasbourg Court has moved toward requiring legal recognition of same-sex couples.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Oliari and Others v. Italy (Application No. 18766/11, July 21, 2015):** The Court found a violation of Article 8, holding that Italy's failure to provide any form of legal recognition for same-sex couples (neither marriage nor civil union) violated the right to respect for private and family life. The Court held that Italy had failed to strike a fair balance between the competing interests, noting that a majority of Council of Europe member states already provided some form of recognition.
 
 **Fedotova and Others v. Russia (Application No. 40792/10, Grand Chamber, January 17, 2023):** The Grand Chamber found a violation of Article 8, holding that Russia's blanket refusal to provide any form of legal recognition for same-sex couples, including civil unions or registered partnerships, violated the right to respect for private and family life.
@@ -150,6 +176,11 @@ As of 2024, approximately 65,000 same-sex couples had married in Germany, and ap
 ### EU Free Movement
 
 **Coman v. Romania (Case C-673/16, CJEU, June 5, 2018):** The CJEU held that a member state must recognize a same-sex marriage concluded in another member state for the purpose of granting a derived right of residence under Directive 2004/38/EC, even if the member state does not allow same-sex marriage domestically. The term "spouse" in the Directive is gender-neutral and includes same-sex spouses.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>In Coman v. Romania (2018), the Court of Justice required member states to recognize same-sex marriages concluded elsewhere in the EU for residence rights.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Directive 2004/38/EC (Free Movement Directive):** Article 2(2)(b) includes the registered partner as a family member if the legislation of the host member state treats registered partnerships as equivalent to marriage.
 

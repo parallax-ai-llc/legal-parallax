@@ -4,7 +4,8 @@ name: "노예법: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사"
 occupation: ["법률사", "비교법", "인권법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Official_medallion_of_the_British_Anti-Slavery_Society_%281795%29.jpg"
+imageCredit: "Josiah Wedgwood, <a href=\"https://commons.wikimedia.org/wiki/File:Official_medallion_of_the_British_Anti-Slavery_Society_(1795).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Slavery"
 lastUpdated: "2026-03-16"
@@ -42,6 +43,11 @@ lastUpdated: "2026-03-16"
 **해방**: 자유는 매입(축적된 peculium으로 자유를 매입), 주인의 자발적 부여, 양자 편입(주인이 노예를 자녀로 양자 편입), 또는 신전 봉사 헌납을 통해 획득될 수 있었다. 이 과정은 공식 문서화를 필요로 했으며, 해방된 노예는 전 주인에 대한 특정 의무를 보유할 수 있었다.
 
 무함마드 단다마예프의 *Slavery in Babylonia: From Nabopolassar to Alexander the Great (626-331 BC)*(1984)는 신바빌로니아 노예제에 관한 가장 포괄적인 연구를 제공한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="노예의 매매·도주·낙인을 규율한 함무라비 법전 비석." loading="lazy" />
+<figcaption>노예의 매매·도주·낙인을 규율한 함무라비 법전 비석.<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 이집트 노예제
 
@@ -155,6 +161,11 @@ lastUpdated: "2026-03-16"
 
 전환점이 된 **Somerset v. Stewart** 사건(1772년, 98 ER 499)에서, 맨스필드 경은 동산 노예제가 잉글랜드 커먼로에 근거가 없으며 잉글랜드로 데려온 노예가 강제로 이송될 수 없다고 판시했다. 맨스필드의 유명한 판시 -- "노예의 상태는 그 성격상 도덕적 또는 정치적 이유로는 도입될 수 없고, 오직 실정법에 의해서만 도입될 수 있다" -- 는 노예제가 적극적인 입법적 허가를 필요로 하며 관습이나 커먼로만으로는 존재할 수 없음을 확립했다. 이 결정의 범위는 논의되었으나(식민지의 노예제를 폐지하지는 않았으나), 인간 자유의 역사에서 기념비적 사건이 되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/William_Murray%2C_1st_Earl_of_Mansfield_by_John_Singleton_Copley.jpg/1280px-William_Murray%2C_1st_Earl_of_Mansfield_by_John_Singleton_Copley.jpg" alt="서머싯 사건(1772)을 판결한 왕좌법원 수석재판관 맨스필드 경. 존 싱글턴 코플리 작." loading="lazy" />
+<figcaption>서머싯 사건(1772)을 판결한 왕좌법원 수석재판관 맨스필드 경. 존 싱글턴 코플리 작.<span class="credit">John Singleton Copley, <a href="https://commons.wikimedia.org/wiki/File:William_Murray,_1st_Earl_of_Mansfield_by_John_Singleton_Copley.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 식민지 노예법전
 
 식민지 노예 입법은 그 가혹함에서 역사적 전례가 없는 인종적 동산 노예 체계를 창출했다:
@@ -165,9 +176,19 @@ lastUpdated: "2026-03-16"
 
 **사우스캐롤라이나 노예법전(1740년)**: 스토노 반란(1739년) 이후 제정된 아마도 가장 가혹한 법전이다. 노예가 읽기를 배우거나, 집단으로 모이거나, 돈을 벌거나, 서면 통행증 없이 여행하는 것을 금지했다. 모든 흑인이 달리 입증하지 않는 한 노예로 추정되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Mus%C3%A9e_d%27histoire_de_Nantes_-_620_-_Code_noir%2C_ed._1767.jpg/1280px-Mus%C3%A9e_d%27histoire_de_Nantes_-_620_-_Code_noir%2C_ed._1767.jpg" alt="낭트 역사박물관에 전시된 프랑스 흑인법(1685)의 1767년판." loading="lazy" />
+<figcaption>낭트 역사박물관에 전시된 프랑스 흑인법(1685)의 1767년판.<span class="credit">Koreller, <a href="https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_d%27histoire_de_Nantes_-_620_-_Code_noir,_ed._1767.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 폐지
 
 영국 제국과 미국에서의 노예제 폐지는 단계적으로 진행되었다: 노예 무역법 1807년(대서양 횡단 노예 무역 폐지), 노예제 폐지법 1833년(영국 제국 전역에서 노예 해방, 과도기와 소유자 보상 포함), 미합중국 헌법 수정 제13조(1865년). 영국 정부가 노예 소유자에게 2천만 파운드를 지급한 1833년의 보상적 해방 모델은 미국 남북전쟁 이후의 무보상 해방과 극명하게 대조된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/13th_Amendment_Pg1of1_AC.jpg/1280px-13th_Amendment_Pg1of1_AC.jpg" alt="미국에서 노예제를 폐지한 수정헌법 제13조(1865)." loading="lazy" />
+<figcaption>미국에서 노예제를 폐지한 수정헌법 제13조(1865).<span class="credit">National Archives of the United States, <a href="https://commons.wikimedia.org/wiki/File:13th_Amendment_Pg1of1_AC.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 역사적 의의와 현대적 유산
 

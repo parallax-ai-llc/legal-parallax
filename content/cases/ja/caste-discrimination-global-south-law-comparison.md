@@ -4,7 +4,8 @@ name: "カーストおよび階級差別：グローバル・サウスの法的�
 date: "2026-03-17"
 nationality: "グローバル・サウス"
 occupation: ["法的分析", "比較法", "人権法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Dr._B._R._Ambedkar.jpg/1280px-Dr._B._R._Ambedkar.jpg"
+imageCredit: "Snehrashmi, <a href=\"https://commons.wikimedia.org/wiki/File:Dr._B._R._Ambedkar.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Caste_system_in_India"
 lastUpdated: "2026-03-17"
@@ -72,6 +73,11 @@ lastUpdated: "2026-03-17"
 
 インドの留保（アファーマティブ・アクション）制度は、公立教育機関、政府雇用、立法機関において指定グループのための席を留保している：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="ニューデリーのインド最高裁判所中央棟" loading="lazy" />
+<figcaption>インド最高裁判所は Indra Sawhney v. Union of India（1992年）で留保枠の50%上限を定め、クリーミーレイヤーを除外した。<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - **指定カースト（SC）：** 15％の留保（2011年国勢調査における約16.6％の人口比率に対応）
 - **指定部族（ST）：** 7.5％の留保（人口の約8.6％）
 - **その他後進的階級（OBC）：** 中央政府および機関における27％の留保（1980年のマンダル委員会報告に基づき実施され、Indra Sawhney v. Union of India (1992 Supp (3) SCC 217)で合憲と判断）
@@ -98,6 +104,11 @@ lastUpdated: "2026-03-17"
 ### 南アフリカ：人種的カーストから憲法上の平等へ
 
 南アフリカのアパルトヘイト制度（1948〜1994年）は、人口登録法（1950年法律第30号）を通じて人口を4つの人種グループ（白人、カラード、インド系／アジア系、黒人／アフリカ系）に分類し、居住（集団地域法、1950年法律第41号）、教育（バントゥー教育法、1953年法律第47号）、労働（産業調停法、各種）、移動（パス法、各種）、婚姻（混合婚姻禁止法、1949年法律第55号）、性的関係（背徳法、1950年法律第21号）を規律する300以上の法令・規則を通じて差別的権利を付与する、極めて精緻な法制化された人種カースト制度であった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Apartheid.jpg" alt="白人専用区域を示すアパルトヘイト時代の二言語表示" loading="lazy" />
+<figcaption>このような表示は、1948年から1994年までアパルトヘイト体制の人種分類・隔離法を実施する手段であった。<span class="credit">Ullischnulli (Ulrich Stelzner) at de.wikipedia., <a href="https://commons.wikimedia.org/wiki/File:Apartheid.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 1996年憲法は変革的な反差別枠組みを確立した：
 
@@ -137,6 +148,11 @@ lastUpdated: "2026-03-17"
 ### アファーマティブ・アクション
 
 **割当法（Lei de Cotas、Lei No. 12.711/2012）**は、連邦大学および連邦技術教育機関に対し入学定員の50％を公立中等学校出身者に留保することを義務付け、自己申告の黒人（pretos）、混血（pardos）、先住民の学生には州人口に占める割合に比例したサブクォータが、低所得世帯（1人当たりの家計所得が最低賃金の1.5倍以下）の学生にはサブクォータが設けられている。STFは**ADPF 186 (2012)**において高等教育における人種割当を全員一致で合憲と判断し、報告者リカルド・レヴァンドフスキ判事はアファーマティブ・アクション政策が実質的平等の達成のための正当な手段を構成すると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Brasilia_Supreme_Federal_Court_of_Brazil_2009.jpg/1280px-Brasilia_Supreme_Federal_Court_of_Brazil_2009.jpg" alt="ブラジリアの連邦最高裁判所庁舎" loading="lazy" />
+<figcaption>ブラジル連邦最高裁判所は ADPF 186（2012年）で、高等教育における人種割当制を全員一致で合憲とした。<span class="credit">Cayambe, <a href="https://commons.wikimedia.org/wiki/File:Brasilia_Supreme_Federal_Court_of_Brazil_2009.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **人種平等法（Estatuto da Igualdade Racial、Lei No. 12.288/2010）**は、保健（黒人人口の包括的保健に関する国家政策の創設）、教育（Lei No. 10.639/2003に基づくアフロ・ブラジル史・文化の学校カリキュラムへの義務化）、文化、スポーツ、余暇、メディア、宗教の自由（アフロ・ブラジル宗教伝統の保護）に取り組む人種平等促進のための包括的枠組みを確立した。同法はまた人種平等促進のための国家制度（SINAPIR）を創設した。
 

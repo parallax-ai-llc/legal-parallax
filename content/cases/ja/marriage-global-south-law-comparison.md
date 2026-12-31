@@ -4,7 +4,8 @@ name: "婚姻法：グローバルサウス法的比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "家族法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg"
+imageCredit: "Stefan Schäfer, Lich, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marriage_law"
 lastUpdated: "2026-03-17"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-17"
 
 インドの婚姻法は、植民地行政から引き継がれ憲法上保護された宗教的属人法を中心に構成されている。インド憲法は第44条で統一民事法典（UCC）の確保を国家に指示しているが、この指導原則は2026年時点で全国レベルでは未実施である。ただし、ウッタラーカンド州が2024年に統一民事法典（Uniform Civil Code, Uttarakhand, 2024（Act No. 2 of 2024））を制定し、これを実施した最初の州となった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Supreme_Court_of_India_-_Central_Wing.jpg" alt="ニューデリーのインド最高裁判所" loading="lazy" />
+<figcaption>ニューデリーのインド最高裁判所<span class="credit">MohitSingh, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_-_Central_Wing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **1955年ヒンドゥー婚姻法（HMA）：** ヒンドゥー教徒、仏教徒、ジャイナ教徒およびシク教徒の婚姻を規律する。主要規定には以下が含まれる。
 - 第5条：有効なヒンドゥー婚姻の条件――いずれの当事者も生存する配偶者を持ってはならず、双方とも健全な精神を有し、新郎は21歳以上、新婦は18歳以上でなければならず、当事者は禁止される血縁関係またはサピンダ関係にあってはならない。
 - 第7条：儀式――ヒンドゥー婚姻はいずれかの当事者の慣習的儀式に従って挙行することができる。儀式にサプタパディ（聖なる火の周りを7歩歩くこと）が含まれる場合、婚姻は7歩目をもって完成する。
@@ -111,6 +117,11 @@ lastUpdated: "2026-03-17"
 ### ブラジル：憲法上の家族法
 
 ブラジルの1988年憲法は、「家族」の概念を正式な婚姻の枠を超えて拡大することで家族法を変革した。第226条は3つの家族形態を認めている。婚姻（§1-2）、安定的結合（§3）および一人親家庭（§4）。この多元的アプローチがブラジル法を形式主義的伝統から区別している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Supremo_Tribunal_Federal.jpg/1280px-Supremo_Tribunal_Federal.jpg" alt="ブラジリアの連邦最高裁判所(STF)" loading="lazy" />
+<figcaption>ブラジリアの連邦最高裁判所(STF)<span class="credit">Everton137, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **婚姻（Casamento）：** 民法典（Lei No. 10.406/2002、第1511条–第1582条）によって規律される。主な特徴は以下の通りである。
 - 第1514条：婚姻は民事機関の前での当事者の自由な同意によって成立する。

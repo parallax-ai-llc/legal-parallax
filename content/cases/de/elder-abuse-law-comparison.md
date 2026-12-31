@@ -4,7 +4,8 @@ name: "Misshandlung älterer Menschen: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Familienrecht", "Strafrecht", "Sozialrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Alters-_und_Pflegeheim_Wangensbach_in_K%C3%BCsnacht_ZH.jpg"
+imageCredit: "Saxifraga mutata, <a href=\"https://commons.wikimedia.org/wiki/File:Alters-_und_Pflegeheim_Wangensbach_in_K%C3%BCsnacht_ZH.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elder_abuse"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ Die Vereinigten Staaten begegnen der Misshandlung älterer Menschen durch einen 
 
 Der EJA etablierte mehrere institutionelle Mechanismen:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="Das Kapitol in Washington, D.C., Sitz des US-Kongresses." loading="lazy" />
+<figcaption>Das Kapitol in Washington, D.C., Sitz des US-Kongresses.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Elder Justice Coordinating Council:** Vom Secretary of Health and Human Services geleitet, koordiniert der Council föderale Aktivitäten zur Justiz für ältere Menschen über Abteilungen hinweg, einschließlich HHS, DOJ, FTC und CFPB.
 
 **Advisory Board on Elder Abuse, Neglect, and Exploitation:** Bietet dem Elder Justice Coordinating Council Empfehlungen zu Politik, Forschung und Praxis.
@@ -116,6 +122,11 @@ Deutschland verfügt nicht über ein einziges umfassendes Gesetz zur Misshandlun
 
 **Heimgesetz und länderrechtliche Nachfolger:** Das föderale Heimgesetz, ursprünglich 1974 erlassen, etablierte Mindeststandards für Pflegeeinrichtungen und sah staatliche Inspektionen vor. Nach der Föderalismusreform 2006 wurde die Regulierungsbefugnis über Pflegeheime auf die Länder übertragen, die ihre eigenen Nachfolgegesetze erließen (z. B. das Wohn- und Teilhabegesetz in Nordrhein-Westfalen, das Pflege- und Wohnqualitätsgesetz in Bayern).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/20190910105DR_Dresden-Mockritz_Pflegeheim_Olga_K%C3%B6rner.jpg/1280px-20190910105DR_Dresden-Mockritz_Pflegeheim_Olga_K%C3%B6rner.jpg" alt="Ein Pflegeheim in Dresden; Pflegeeinrichtungen unterliegen der staatlichen Heimaufsicht." loading="lazy" />
+<figcaption>Ein Pflegeheim in Dresden; Pflegeeinrichtungen unterliegen der staatlichen Heimaufsicht.<span class="credit">Jörg Blobelt, <a href="https://commons.wikimedia.org/wiki/File:20190910105DR_Dresden-Mockritz_Pflegeheim_Olga_K%C3%B6rner.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Medizinischer Dienst (MD):** Der MD (vormals MDK -- Medizinischer Dienst der Krankenversicherung) führt mindestens jährlich Qualitätsprüfungen aller Pflegeheime und ambulanten Pflegedienste durch. Die Prüfungsergebnisse sind seit 2009 über das Pflege-TÜV-Transparenzsystem öffentlich zugänglich, das 2019 reformiert wurde, um aussagekräftigere Qualitätsindikatoren einzubeziehen.
 
 ### Pflegestärkungsgesetze
@@ -135,6 +146,11 @@ Die Betreuungsrechtsreform von 2023 (in Kraft seit 1. Januar 2023) stärkte die 
 ### Europäische Menschenrechtskonvention
 
 Der Europäische Gerichtshof für Menschenrechte hat eine Rechtsprechung entwickelt, die positive Pflichten der Staaten zum Schutz schutzbedürftiger Erwachsener, einschließlich älterer Personen, vor Misshandlung etabliert.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte." loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Artikel 3 -- Verbot der Folter und unmenschlicher oder erniedrigender Behandlung:** Der Gerichtshof hat entschieden, dass Artikel 3 von den Staaten verlangt, Maßnahmen zu ergreifen, um sicherzustellen, dass Personen in ihrer Hoheitsgewalt keiner Behandlung unter dem Mindestschwellenwert ausgesetzt werden, auch nicht durch Privatpersonen.
 

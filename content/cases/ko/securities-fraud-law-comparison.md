@@ -4,7 +4,8 @@ name: "증권 사기: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사법", "증권법", "금융범죄"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/New_York_Stock_Exchange_August_2017_02.jpg/1280px-New_York_Stock_Exchange_August_2017_02.jpg"
+imageCredit: "Arild Vågen, <a href=\"https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Securities_fraud"
 lastUpdated: "2026-03-11"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-11"
 - **제179조(민사책임):** 불공정거래행위로 인하여 손해를 입은 투자자에게 사적 소송권을 부여한다.
 
 금융위원회(FSC)가 주요 정책 수립 기관으로 기능하며, 금융감독원(FSS)이 일선 감시 및 집행을 수행한다. 한국거래소 또한 시장 감시를 수행하고 혐의 위반 사항을 금융감독원에 통보한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="자본시장법에 따라 불공정거래를 감시하는 서울 여의도의 한국거래소." loading="lazy" />
+<figcaption>자본시장법에 따라 불공정거래를 감시하는 서울 여의도의 한국거래소.<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 형사처벌
 
@@ -98,9 +104,19 @@ SEC는 다음을 통해 민사 집행을 추구한다:
 
 Securities and Exchange Commission v. Jarkesy, 603 U.S. ___ (2024)에서 대법원은 SEC가 증권 사기에 대한 민사제재금을 구할 때 수정헌법 제7조에 따라 배심재판이 필요하다고 6대 3으로 판시하였다. 이 판결은 SEC가 사기 사건을 심판하고 민사제재금을 부과하기 위해 내부 행정법판사(ALJ)를 활용하는 수십 년간의 관행을 사실상 종결시켰다. 조지 자르케시와 그의 회사 Patriot28은 약 2,400만 달러를 보유한 두 헤지펀드에서 100명 이상의 투자자를 사취한 혐의를 받았다. SEC는 행정 절차를 통해 30만 달러의 민사제재금을 부과하고 685,000달러의 이득 환수를 명하였다. 로버츠 대법원장은 다수의견에서 제재금을 구하는 증권 사기 소송은 배심재판 권리를 발생시키는 보통법상의 소송이라고 판시하였다. 이 판결은 SEC 집행의 효율성과 자원 배분에 심대한 영향을 미친다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="워싱턴 D.C.의 미국 증권거래위원회(SEC) 본부." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 증권거래위원회(SEC) 본부.<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 주요 사건
 
 **SEC v. Enron (2001-2006):** 체계적 분식회계, 부외거래 기구, 재무상태의 허위표시로 인한 엔론사의 붕괴는 600억 달러 이상의 주주 손실을 초래하였다. CEO 제프리 스킬링은 24년 징역(후에 14년으로 감형)을 선고받았다. CFO 앤드루 패스토우는 6년을 선고받았다. 회장 케네스 레이는 유죄 판결을 받았으나 선고 전 사망하였다. 이 스캔들은 2002년 사베인스-옥슬리법의 직접적 계기가 되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Bernard_Madoff_under_house_arrest.jpg/1280px-Bernard_Madoff_under_house_arrest.jpg" alt="폰지 사기가 드러난 뒤 2009년 가택연금 중인 버나드 매도프." loading="lazy" />
+<figcaption>폰지 사기가 드러난 뒤 2009년 가택연금 중인 버나드 매도프.<span class="credit">Red Carlisle, <a href="https://commons.wikimedia.org/wiki/File:Bernard_Madoff_under_house_arrest.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **United States v. Madoff (2009):** 버나드 매도프는 역사상 최대 규모의 폰지 사기를 운영하여 수천 명의 투자자에게 명세서상 약 650억 달러(실제 원금 손실 약 175억 달러)의 사기를 저질렀다. 매도프는 150년 징역을 선고받았다. 이 사건은 SEC 감독 및 검사 절차의 중대한 실패를 노출하였다.
 
@@ -135,6 +151,11 @@ BaFin은 다음과 같이 WpHG에 따른 행정 과징금을 부과할 수 있�
 - 독일 질서위반법(OWiG)에 따라 법인에 대한 과징금은 최대 1,000만 유로 또는 특정 WpHG 사건에서 연간 매출의 15%에 달할 수 있다.
 
 BaFin은 2024년에만 195건의 행정제재 절차를 개시하여, 점점 더 적극적인 집행 태도를 반영한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg/1280px-Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg" alt="뮌헨 인근 아슈하임의 옛 와이어카드 본사. 2020년 파산은 독일 금융감독 개혁으로 이어졌다." loading="lazy" />
+<figcaption>뮌헨 인근 아슈하임의 옛 와이어카드 본사. 2020년 파산은 독일 금융감독 개혁으로 이어졌다.<span class="credit">Leo Molatore, <a href="https://commons.wikimedia.org/wiki/File:Wirecard_headquarters,_Aschheim_(49556187461).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 주요 사건
 

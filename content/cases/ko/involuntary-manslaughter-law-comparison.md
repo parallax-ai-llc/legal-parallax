@@ -4,7 +4,8 @@ name: "비자의 과실치사: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["형법", "살인죄법", "양형법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg"
+imageCredit: "Gerd Eichmann, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Involuntary_manslaughter"
 lastUpdated: "2026-03-11"
@@ -43,6 +44,11 @@ lastUpdated: "2026-03-11"
 한국 법원은 부작위가 과실치사를 부작위에 의한 고의 살인(부작위에 의한 살인)으로 전환시키는 경우에 관한 판례를 발전시켜 왔다:
 
 **대법원 2015도6809 판결(2015) -- 세월호 사건(선장):** 광주고등법원은 이준석 선장을 과실치사가 아닌 유기에 의한 살인으로 유죄 판결하면서, 승객들이 익사할 것을 알면서도 의도적으로 대피 명령을 내리지 않은 것이 부작위에 의한 고의 살인에 해당한다고 판시하였다. 대법원은 이 분석을 확인하면서, 주의의무가 있는 행위자가 치명적 결과에 대한 확실한 인식에도 불구하고 의식적으로 행동하지 않기로 결정한 경우, 범죄가 과실에서 고의로 전환된다고 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e9/Ferry_Sewol_1.jpg" alt="여객선 세월호" loading="lazy" />
+<figcaption>2014년 침몰 전의 세월호. 선장은 업무상과실치사가 아닌 부작위에 의한 살인으로 유죄가 확정되었다.<span class="credit">jinjoo2713 (Naver User), <a href="https://commons.wikimedia.org/wiki/File:Ferry_Sewol_1.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **대법원 2002도995 판결(2002):** 재판부는 의사가 환자가 치료 없이 사망할 것을 알면서도 응급 치료를 제공하지 않은 사건을 다루었다. 재판부는 의사의 의도적 부작위가 사망의 거의 확실한 인식과 결합되어 과실치사가 아닌 부작위에 의한 살인에 해당한다고 판시하였다.
 
@@ -116,6 +122,11 @@ lastUpdated: "2026-03-11"
 
 **의식적 과실:** 행위자가 사망의 위험을 인식하지만 그것이 실현되지 않을 것으로 신뢰한다. 이는 제222조(과실 살인, 최대 5년)에 해당한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Berlin%2C_Verkehr_am_Kurf%C3%BCrstendamm_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._001529.jpg/1280px-Berlin%2C_Verkehr_am_Kurf%C3%BCrstendamm_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._001529.jpg" alt="베를린 쿠어퓌르스텐담의 교통" loading="lazy" />
+<figcaption>베를린 쿠어퓌르스텐담의 교통(옛 사진). 이 거리는 2016년 &quot;베를린 레이서&quot; 사건의 불법 경주 현장이었다. 연방대법원(BGH)은 미필적 고의에 근거한 살인죄 유죄를 확정했다.<span class="credit">Staatsarchiv Freiburg, Landesarchiv Baden-Württemberg, <a href="https://commons.wikimedia.org/wiki/File:Berlin,_Verkehr_am_Kurf%C3%BCrstendamm_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._001529.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **미필적 고의(Dolus Eventualis):** 행위자가 사망의 위험을 인식하고 이를 자신의 행위의 가능한 결과로 수용한다. 이는 제212조(Totschlag, 고살, 5~15년) 또는 잠재적으로 제211조(Mord, 모살, 무기징역)에 따른 고의적 살인에 해당한다.
 
 **연방대법원, 2018년 3월 1일 판결(4 StR 399/17 -- 베를린 폭주 사건):** 연방대법원은 불법 도로 경주 중 보행자를 사망에 이르게 한 운전자에 대한 모살 유죄 판결을 확인하면서, 운전자의 치명적 위험 수용에 근거한 미필적 고의를 인정하였다. 이 획기적 결정은 전통적으로 과실 살인으로 분류되었을 무모한 운전 사건에서 고의적 살인의 범위를 상당히 확대하였다.
@@ -149,6 +160,11 @@ lastUpdated: "2026-03-11"
 유럽인권재판소는 제2조(생명권)를 통해 비자의 과실치사에 관한 중요한 의무를 확립하였다:
 
 **실체적 의무:** 국가는 과실 살인을 적절히 억제하고 처벌하는 형법 체계를 수립해야 하며, 특히 국가 요원이 책임이 있는 경우에 그러하다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="유럽인권재판소 법정" loading="lazy" />
+<figcaption>일정한 경우 과실로 인한 사망에 실효적인 형사법적 대응을 요구하는 제2조 판례를 형성한 유럽인권재판소.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **절차적 의무:** 국가는 과실로 인한 사망에 대해 실효적 수사를 실시하고 적절한 책임 메커니즘을 확보해야 한다.
 

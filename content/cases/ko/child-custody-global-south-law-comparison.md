@@ -4,7 +4,8 @@ name: "아동 양육권법: 글로벌 사우스 법적 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법적 분석", "비교법", "가족법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supreme_People%27s_Court_in_Beijing.jpg/1280px-Supreme_People%27s_Court_in_Beijing.jpg"
+imageCredit: "Pauloleong2002, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_People's_Court_in_Beijing.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_custody"
 lastUpdated: "2026-03-17"
@@ -94,6 +95,11 @@ GWA는 모든 종교에 적용되는 세속적 법률로, 법원에 의한 후�
 
 대법원은 **Vasudha Sethi v. Kiran V. Bhaskar (2021)**에서 양육권 명령이 양쪽 부모와의 의미 있는 접촉을 촉진해야 한다고 강조하며, 명시적 입법이 없음에도 사실상의 공유 양육 모델을 향해 나아갔다. 대법원은 **Yashita Sahu v. State of Rajasthan (2020) 3 SCC 67**에서 제142조에 따른 권한을 발동하여 기존 인적법의 한계를 초월하는 양육권 배치를 형성하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="뉴델리 인도 대법원 중앙동" loading="lazy" />
+<figcaption>인도 대법원은 Vasudha Sethi v. Kiran V. Bhaskar(2021)에서 양육권 명령이 양쪽 부모 모두와의 실질적 교류를 보장해야 한다고 강조했다.<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 통일 민사법전에 관한 논의는 양육권법에 직접적 함의를 가진다: 우타라칸드 통일 민사법전(2024)은 종교에 관계없이 통일된 양육권 규정을 수립하여 아동의 최선의 이익을 우선시하고 인적법 기반의 추정을 배제한다.
 
 ## 아프리카
@@ -115,6 +121,11 @@ GWA는 모든 종교에 적용되는 세속적 법률로, 법원에 의한 후�
 ### 남아프리카공화국: 아동법 38호(2005)
 
 남아프리카공화국의 아동법은 "양육권"과 "접근"의 개념을 "양육"과 "접촉"으로 대체하여 "부모의 책임과 권리"의 구성요소로 삼아 양육권법을 근본적으로 개혁하였다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="요하네스버그 컨스티튜션 힐의 남아프리카공화국 헌법재판소" loading="lazy" />
+<figcaption>남아공 아동법은 아동의 최선의 이익을 최우선으로 하는 헌법 제28조 제2항을 구체화하며, 헌법재판소가 이를 관철해 왔다.<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **제18조 (부모의 책임과 권리):** 다음의 책임과 권리를 포함한다: 아동을 돌보는 것, 접촉을 유지하는 것, 후견인으로서 행동하는 것, 아동의 부양에 기여하는 것.
 
@@ -140,6 +151,11 @@ GWA는 모든 종교에 적용되는 세속적 법률로, 법원에 의한 후�
 
 브라질의 양육권법은 급속한 변환을 겪었다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Supremo_Tribunal_Federal_%281%29.jpg/1280px-Supremo_Tribunal_Federal_%281%29.jpg" alt="브라질리아 삼권광장의 연방대법원 청사" loading="lazy" />
+<figcaption>브라질 법원은 2014년 민법 개정 이후 공동양육(guarda compartilhada)을 원칙으로 적용하고 있다.<span class="credit">Jorge Luiz Castro, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_(1).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **공동 양육권 (Guarda Compartilhada):** 법률 11.698/2008호가 공동 양육권을 선택지로 도입하였으나, Lei No. 13.058/2014는 이를 **부모가 합의할 수 없는 경우에도 기본 규칙**으로 만들었다. 민법(개정) 제1584조 §2는 다음과 같이 규정한다: "아동의 양육에 관하여 모와 부 사이에 합의가 없고, 양쪽 부모 모두 가족의 권한을 행사할 수 있는 경우, 공동 양육권이 적용된다." 법원은 아동의 거주지를 위한 "기본 도시"(cidade-base)를 지정하고 균형 잡힌 시간 배분 배치를 확립할 수 있다.
 
 이 법은 상당한 논란을 불러일으켰다:
@@ -163,6 +179,11 @@ GWA는 모든 종교에 적용되는 세속적 법률로, 법원에 의한 후�
 ### 인도네시아: 종교법원에서의 하다나
 
 무슬림 인도네시아인의 경우, 아동 양육권(하다나)은 이슬람법 편찬(KHI)에 의해 규율된다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg/1280px-Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg" alt="인도네시아 보고르의 종교법원(Pengadilan Agama) 청사" loading="lazy" />
+<figcaption>인도네시아 무슬림 부모 간의 양육(hadhanah) 분쟁은 보고르의 이 법원과 같은 종교법원이 이슬람법 편찬(KHI)에 따라 판단한다.<span class="credit">Nur Cholis, <a href="https://commons.wikimedia.org/wiki/File:Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **제105조:** 이혼의 경우:
 - 아직 무마이이즈(12세에 도달하지 않은)가 아닌 아동은 모의 하다나 하에 있음

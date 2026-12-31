@@ -4,7 +4,8 @@ name: "Unlawful Assembly: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Constitutional Law", "Public Order"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Korea_Candlelight_Protest_05.jpg/1280px-Korea_Candlelight_Protest_05.jpg"
+imageCredit: "Jirangmoon, <a href=\"https://commons.wikimedia.org/wiki/File:Korea_Candlelight_Protest_05.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Unlawful_assembly"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ South Korea's Assembly and Demonstration Act (집회 및 시위에 관한 법률
 
 **2008헌가25 (2009) -- Nighttime Assembly Ban:** The Constitutional Court declared unconstitutional the blanket prohibition on outdoor assemblies between midnight and sunrise under former Article 10 of the Assembly Act. The court held that while nighttime assemblies may create heightened public order concerns, a blanket prohibition was disproportionate and violated the right to assembly under Article 21 of the Constitution. The court noted that many significant democratic protests -- including the 2008 candlelight vigils against U.S. beef imports -- necessarily extended into nighttime hours.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="The Constitutional Court of Korea in Seoul, which struck down the nighttime outdoor assembly ban in 2009." loading="lazy" />
+<figcaption>The Constitutional Court of Korea in Seoul, which struck down the nighttime outdoor assembly ban in 2009.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **2003헌바457 (2005) -- Buffer Zone Near National Assembly:** The Constitutional Court upheld the prohibition on assemblies within 100 meters of the National Assembly building, finding that the restriction served the legitimate purpose of ensuring the legislature's ability to function without external physical pressure. However, the court emphasized that the restriction must be interpreted narrowly to apply only to assemblies that could interfere with legislative functions.
 
 ### Candlelight Vigils and Democratic Protest
@@ -70,6 +76,11 @@ The First Amendment provides: "Congress shall make no law... abridging... the ri
 ### Constitutional Doctrine
 
 **DeJonge v. Oregon, 299 U.S. 353 (1937):** The Supreme Court held that the right of peaceable assembly is cognate to those of free speech and free press, and is equally fundamental. The state may not make criminal the mere participation in a peaceful assembly called by an organization that has also engaged in unlawful conduct.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="The U.S. Supreme Court, whose First Amendment decisions set the constitutional limits on unlawful assembly laws." loading="lazy" />
+<figcaption>The U.S. Supreme Court, whose First Amendment decisions set the constitutional limits on unlawful assembly laws.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Brandenburg v. Ohio, 395 U.S. 444 (1969):** The Court held that the government cannot punish advocacy of the use of force or of law violation except where such advocacy is directed to inciting or producing imminent lawless action and is likely to incite or produce such action. This standard effectively limits the government's ability to declare an assembly unlawful based on the content of the participants' speech.
 
@@ -104,6 +115,11 @@ Germany provides robust constitutional protection for the right of assembly unde
 
 The Bundesverfassungsgericht's Brokdorf decision is the foundational ruling on assembly rights in German law. The case arose from a ban on anti-nuclear demonstrations near the Brokdorf nuclear power plant. The Court held:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/37/Demonstration_gegen_den_Bau_des_Kernkraftwerks_Brokdorf_%28Kiel_68.534%29.jpg" alt="Demonstration against the construction of the Brokdorf nuclear power plant; the ban on a 1981 Brokdorf protest led to the Brokdorf decision." loading="lazy" />
+<figcaption>Demonstration against the construction of the Brokdorf nuclear power plant; the ban on a 1981 Brokdorf protest led to the Brokdorf decision.<span class="credit">Magnussen, Friedrich (1914-1987), <a href="https://commons.wikimedia.org/wiki/File:Demonstration_gegen_den_Bau_des_Kernkraftwerks_Brokdorf_(Kiel_68.534).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 - The right to demonstrate is not merely an individual right but a collective exercise essential to democratic participation.
 - The state has a duty to protect peaceful assemblies, not merely to tolerate them.
 - Restrictions on assemblies must be based on concrete evidence of danger, not mere suspicion.
@@ -127,6 +143,11 @@ The federal Versammlungsgesetz, originally enacted in 1953, establishes the regu
 
 The Bannmeilengesetz establishes restricted zones around the Bundestag and certain other constitutional organs, within which assemblies require special authorization. The Bundesverfassungsgericht has interpreted these restrictions narrowly, requiring that any ban within the Bannmeile be justified by a concrete threat to the functioning of the protected institution.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="The Reichstag building in Berlin, seat of the Bundestag, which is surrounded by a protected zone (befriedeter Bezirk) for assemblies." loading="lazy" />
+<figcaption>The Reichstag building in Berlin, seat of the Bundestag, which is surrounded by a protected zone (befriedeter Bezirk) for assemblies.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Right-Wing Assembly Controversies
 
 German law faces particular challenges regarding far-right assemblies, especially those near Holocaust memorial sites. The Wunsiedel decision (BVerfGE 124, 300, 2009) addressed the tension between assembly rights and the prohibition on glorifying National Socialism, upholding restrictions on assemblies that serve to glorify the Nazi regime. Section 130(4) StGB criminalizes public disturbance of peace by glorifying National Socialist rule in a manner violating the dignity of victims.
@@ -136,6 +157,11 @@ German law faces particular challenges regarding far-right assemblies, especiall
 ### European Court of Human Rights
 
 Article 11 of the ECHR protects the right to freedom of peaceful assembly. The Court has developed extensive jurisprudence:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg, which applies Article 11 of the Convention on freedom of assembly." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg, which applies Article 11 of the Convention on freedom of assembly.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Kudrevičius and Others v. Lithuania [GC] (Application No. 37553/05, 2015):** The Grand Chamber held that farmers' road blockade protests were protected under Article 11, even though the blockades caused significant disruption. The Court found that the criminal conviction of protest organizers was disproportionate, emphasizing that some degree of disruption is inherent in the exercise of the right to peaceful assembly.
 

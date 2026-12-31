@@ -4,7 +4,8 @@ name: "Religionsfreiheit: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Verfassungsrecht", "Menschenrechte", "Religionsfreiheit"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/K%C3%B6lner_Dom_von_Osten.jpg/1280px-K%C3%B6lner_Dom_von_Osten.jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_von_Osten.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_religion"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ Südkorea ist durch einen erheblichen religiösen Pluralismus gekennzeichnet, wo
 
 Die bedeutendste Religionsfreiheitsrechtsprechung in Südkorea betraf die Kriegsdienstverweigerung. Nach dem Wehrdienstgesetz (병역법) unterliegen alle männlichen Bürger dem obligatorischen Militärdienst. Jahrzehntelang wurden Kriegsdienstverweigerer -- überwiegend Zeugen Jehovas -- systematisch inhaftiert, wobei Südkorea zeitweise mehr inhaftierte Kriegsdienstverweigerer als der Rest der Welt zusammen hatte.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="Das Gebäude des koreanischen Verfassungsgerichts in Seoul" loading="lazy" />
+<figcaption>Das Gebäude des koreanischen Verfassungsgerichts in Seoul<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 Das Verfassungsgericht bestätigte ursprünglich die Verfassungsmäßigkeit des Fehlens von Ersatzdienstvorschriften im Wehrdienstgesetz 2004 (2002헌가1) und 2011. In seiner wegweisenden Entscheidung vom 28. Juni 2018 (2011헌바379) kehrte das Gericht jedoch seinen Kurs um und entschied, dass das Fehlen einer Ersatzdienstoption die Verfassung verletzt, indem es die Gewissensfreiheit (양심의 자유, Artikel 19) übermäßig einschränkte. Das Gericht stellte fest, dass die Bereitstellung eines zivilen Ersatzdienstes die Verteidigungsbedürfnisse des Staates angemessen erfüllen würde, während gleichzeitig aufrichtige religiöse und gewissensgestützte Überzeugungen berücksichtigt würden.
 
 Im Anschluss an diese Entscheidung wurde das Gesetz über den Ersatzdienst (대체역의 편입 및 복무 등에 관한 법률) im Dezember 2019 erlassen und trat am 1. Januar 2020 in Kraft. Der Ersatzdienst erfordert 36 Monate Dienst in Justizvollzugsanstalten, verglichen mit 18-21 Monaten für den regulären Militärdienst.
@@ -70,6 +76,11 @@ Das First Amendment bestimmt: "Congress shall make no law respecting an establis
 | Fulton v. City of Philadelphia | 2021 | Religiöser Einwand einer Pflegeagentur gegen Zertifizierung gleichgeschlechtlicher Paare geschützt |
 | Kennedy v. Bremerton School District | 2022 | Gebet eines Trainers nach dem Spiel auf dem Feld geschützt; historischer Praktikenansatz ersetzt Lemon |
 | 303 Creative v. Elenis | 2023 | Webdesignerin darf Erstellung von Websites für gleichgeschlechtliche Hochzeiten aus Gründen der Meinungsfreiheit verweigern |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Religious Freedom Restoration Act (RFRA)
 
@@ -112,6 +123,11 @@ Artikel 9 bestimmt: "(1) Jede Person hat das Recht auf Gedanken-, Gewissens- und
 **S.A.S. v. Frankreich (Beschwerde Nr. 43835/11, Große Kammer, 2014):** Die Große Kammer bestätigte das französische Verbot der Vollverschleierung im öffentlichen Raum und akzeptierte das Argument der französischen Regierung, dass das Verbot das legitime Ziel des Schutzes der Bedingungen des "Zusammenlebens" (vivre ensemble) verfolge.
 
 **Bayatyan v. Armenien (Beschwerde Nr. 23459/03, Große Kammer, 2011):** Die Große Kammer hob die frühere Rechtsprechung auf und entschied, dass Artikel 9 das Recht von Kriegsdienstverweigerern schützt, den Militärdienst zu verweigern, und stellte fest, dass Armeniens Inhaftierung eines Zeugen Jehovas wegen Dienstverweigerung die Konvention verletzte.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Ein Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte" loading="lazy" />
+<figcaption>Ein Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU-Rahmen
 

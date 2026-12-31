@@ -4,7 +4,8 @@ name: "远程医疗：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "医疗法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Werbehinweis_E-Rezept_20240117_114430.jpg/1280px-Werbehinweis_E-Rezept_20240117_114430.jpg"
+imageCredit: "PantheraLeo1359531, <a href=\"https://commons.wikimedia.org/wiki/File:Werbehinweis_E-Rezept_20240117_114430.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Telemedicine"
 lastUpdated: "2026-03-16"
@@ -170,6 +171,11 @@ lastUpdated: "2026-03-16"
 ECHR没有直接处理远程医疗，但确立了与远程医疗服务提供相关的权利：
 
 **第2条（生命权）：** 对各国施加积极义务，建立保护患者生命的监管框架，包括在远程医疗背景下。一国未能充分规范远程医疗导致可预防的死亡可能引发第2条义务，如**Lopes de Sousa Fernandes v. Portugal**（申请号56080/13，大法庭，2017年12月19日）所确立。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲人权法院大楼<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第3条（禁止不人道或有辱人格的待遇）：** 拒绝获得必要的医疗治疗，包括通过对远程医疗的不合理限制，如果患者的痛苦达到足够的门槛，可能引发第3条。在**D. v. United Kingdom**（申请号30240/96，1997年5月2日）案中，法院承认拒绝医疗护理可构成不人道待遇。
 

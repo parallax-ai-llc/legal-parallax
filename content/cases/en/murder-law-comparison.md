@@ -4,7 +4,8 @@ name: "Murder Law: Cross-Jurisdictional Comparison"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Comparative Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Murder"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ U.S. murder law varies significantly by state but generally divides into:
 
 **Glossip v. Oklahoma, 604 U.S. ___ (2025):** The Supreme Court reversed Richard Glossip's murder conviction and death sentence, finding that prosecutors violated due process by allowing the key witness to testify falsely about never seeing a psychiatrist, while suppressing evidence of his bipolar diagnosis and lithium prescription. Justice Sotomayor, writing for the majority with Roberts, Kagan, Kavanaugh, and Jackson, held that the concealed psychiatric evidence was material because it undermined the sole witness connecting Glossip to the murder-for-hire.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="U.S. Supreme Court, which reversed Richard Glossip’s murder conviction in 2025" loading="lazy" />
+<figcaption>U.S. Supreme Court, which reversed Richard Glossip’s murder conviction in 2025<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Dempsey v. State (Georgia, 2026):** The Georgia Supreme Court upheld a felony murder conviction based entirely on circumstantial and digital evidence — notably the defendant's Instagram account linking him to a drug deal that preceded two deaths. No eyewitness identified the defendant; no physical evidence placed him at the scene.
 
 ### Death Penalty
@@ -66,6 +72,11 @@ As of 2025, 27 states retain the death penalty, though actual executions are con
 ### Legal Framework
 
 German criminal law draws a uniquely sharp distinction between murder (Mord, §211 StGB) and manslaughter (Totschlag, §212 StGB). Unlike common law systems, the distinction rests not on premeditation but on the presence of specific "murder characteristics."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="Federal Court of Justice (Bundesgerichtshof), Karlsruhe" loading="lazy" />
+<figcaption>Federal Court of Justice (Bundesgerichtshof), Karlsruhe<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 **Mord (§211) — Mandatory life imprisonment** when the killer acts:
 - Out of bloodlust, sexual gratification, greed, or other base motives
@@ -96,6 +107,11 @@ The ECHR imposes obligations on signatory states that extend beyond merely prohi
 ### Landmark Cases
 
 **McCann v. United Kingdom (1995):** British SAS soldiers shot three IRA members in Gibraltar. The Court found that while the soldiers' honest belief in an imminent threat was reasonable, the overall planning and control of the operation used disproportionate force, violating Article 2.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights, Strasbourg" loading="lazy" />
+<figcaption>European Court of Human Rights, Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Osman v. United Kingdom (1998):** A stalker killed the applicant's husband after police failed to act on repeated death threats. The Court established that states have a positive duty to take preventive operational measures to protect life when authorities know, or ought to know, of a real and immediate threat.
 

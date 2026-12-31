@@ -4,7 +4,8 @@ name: "Resolución Alternativa de Controversias: Análisis Jurídico Comparado"
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Procedimiento Civil", "Derecho Comercial", "Acceso a la Justicia"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/25/Peace_Palace_The_Hague_west_and_rear_fa%C3%A7ade.jpg"
+imageCredit: "Anonymous (photographer), <a href=\"https://commons.wikimedia.org/wiki/File:Peace_Palace_The_Hague_west_and_rear_fa%C3%A7ade.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alternative_dispute_resolution"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ El sistema de RAC de Corea del Sur opera a través de tres mecanismos principale
 
 **Federal Arbitration Act (FAA, 9 U.S.C. Section 1 et seq., 1925):** La FAA establece una fuerte política federal que favorece los acuerdos de arbitraje. El Tribunal Supremo ha interpretado la FAA expansivamente durante varias décadas, aplicándola a reclamaciones de consumo, empleo y estatutarias.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="El edificio de la Corte Suprema de los Estados Unidos en Washington D. C." loading="lazy" />
+<figcaption>El edificio de la Corte Suprema de los Estados Unidos en Washington D. C.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Decisiones Clave del Tribunal Supremo sobre Arbitraje:**
 
 | Caso | Año | Fallo |
@@ -70,6 +76,11 @@ El sistema de RAC de Corea del Sur opera a través de tres mecanismos principale
 
 **Arbitraje (ZPO Secciones 1025-1066):** Alemania adoptó la Ley Modelo de UNCITRAL sobre Arbitraje Comercial Internacional en 1998. La Deutsche Institution für Schiedsgerichtsbarkeit (DIS) es la principal institución arbitral de Alemania.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="El Tribunal Federal de Justicia (BGH), máxima instancia civil y penal de Alemania, en Karlsruhe." loading="lazy" />
+<figcaption>El Tribunal Federal de Justicia (BGH), máxima instancia civil y penal de Alemania, en Karlsruhe.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Ley de Mediación (Mediationsgesetz, 2012):** Promulgada el 21 de julio de 2012, implementando la Directiva 2008/52/CE de la UE. Define la mediación como un "proceso confidencial y estructurado en el que las partes buscan voluntaria e independientemente alcanzar una resolución mutuamente aceptable con la asistencia de uno o más mediadores."
 
 **Obligatorische Streitschlichtung (Conciliación Obligatoria):** Bajo la Ley Introductoria al Código de Procedimiento Civil (EGZPO Sección 15a), varios estados alemanes han promulgado leyes que requieren procedimientos de conciliación obligatorios ante un organismo de conciliación reconocido como requisito previo a la presentación de ciertas demandas civiles.
@@ -79,6 +90,11 @@ El sistema de RAC de Corea del Sur opera a través de tres mecanismos principale
 ### Directiva de Mediación de la UE 2008/52/CE
 
 Adoptada el 21 de mayo de 2008, la Directiva promueve el uso de la mediación en controversias transfronterizas dentro de la UE. Disposiciones clave incluyen: los tribunales pueden invitar a las partes a usar la mediación; los Estados miembros pueden hacer la mediación obligatoria siempre que no impida el acceso al sistema judicial; los acuerdos de mediación pueden hacerse ejecutables mediante aprobación judicial.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg/1280px-Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg" alt="La sede de las Naciones Unidas en Nueva York, donde se concluyó en 1958 la Convención de Nueva York sobre laudos arbitrales extranjeros." loading="lazy" />
+<figcaption>La sede de las Naciones Unidas en Nueva York, donde se concluyó en 1958 la Convención de Nueva York sobre laudos arbitrales extranjeros.<span class="credit">Jakub Hałun, <a href="https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Artículo 6 del TEDH -- Derecho a un Juicio Justo
 

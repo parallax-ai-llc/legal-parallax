@@ -4,7 +4,8 @@ name: "Homeschooling: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Education Law", "Parental Rights", "Constitutional Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg"
+imageCredit: "Asmodea Oaktree, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Homeschooling"
 lastUpdated: "2026-03-11"
@@ -83,6 +84,11 @@ The United States provides the world's most permissive and well-developed legal 
 | 1993 | Mississippi becomes last state to legalize homeschooling |
 | 2008 | California Court of Appeal, In re Rachel L.: initially requires teaching credential, reversed |
 | 2020 | COVID-19 pandemic drives massive surge in homeschooling |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court Building, where Pierce v. Society of Sisters (1925) and Wisconsin v. Yoder (1972) shaped parental rights in education." loading="lazy" />
+<figcaption>The U.S. Supreme Court Building, where Pierce v. Society of Sisters (1925) and Wisconsin v. Yoder (1972) shaped parental rights in education.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Regulatory Spectrum
 
@@ -185,6 +191,11 @@ Germany provides extremely narrow exceptions to compulsory school attendance:
 - The margin of appreciation on educational matters is wide
 
 **Campbell and Cosans v. United Kingdom (Application No. 7511/76, Judgment of February 25, 1982):** While addressing corporal punishment, the Court established the principle that the state must respect parents' philosophical convictions in education, but this does not extend to exemption from the compulsory education system itself.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="The courtroom of the European Court of Human Rights, which upheld Germany's compulsory schooling in Konrad (2006) and Wunderlich (2019)." loading="lazy" />
+<figcaption>The courtroom of the European Court of Human Rights, which upheld Germany's compulsory schooling in Konrad (2006) and Wunderlich (2019).<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### European Variation
 

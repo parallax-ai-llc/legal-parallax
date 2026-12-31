@@ -4,7 +4,8 @@ name: "False Claims and Government Fraud: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Government Fraud Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Abraham_Lincoln_O-74_by_A_Gardner%2C_1863.jpg/1280px-Abraham_Lincoln_O-74_by_A_Gardner%2C_1863.jpg"
+imageCredit: "Alexander Gardner, <a href=\"https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-74_by_A_Gardner,_1863.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/False_Claims_Act"
 lastUpdated: "2026-03-16"
@@ -73,6 +74,11 @@ The Anti-Corruption and Civil Rights Commission (ACRC) plays a central role in p
 
 **National Health Insurance Fraud Cases (ongoing):** The National Health Insurance Service (NHIS) regularly prosecutes healthcare providers for submitting false claims for reimbursement, including billing for services not rendered, upcoding, and phantom patients. The NHIS operates a specialized fraud investigation unit.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho-dong, Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-dong, Seoul<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### False Claims Act (31 U.S.C. §§ 3729-3733)
@@ -101,6 +107,11 @@ Crucially, no specific intent to defraud is required. This expansive scienter st
 ### Qui Tam Mechanism (§ 3730)
 
 The FCA's qui tam provision is its most distinctive feature, empowering private citizens (relators) to file civil actions on behalf of the United States:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg/1280px-2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg" alt="The Robert F. Kennedy Department of Justice Building in Washington, D.C." loading="lazy" />
+<figcaption>The Robert F. Kennedy Department of Justice Building in Washington, D.C.<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Filing Procedure (§ 3730(b)):**
 1. The relator files a complaint under seal in federal court.
@@ -202,6 +213,11 @@ Key features:
 
 The Bundesrechnungshof, Germany's supreme audit institution, audits the expenditure and revenue of the federal government under Articles 114 and 117 of the Basic Law. While the Bundesrechnungshof cannot prosecute fraud directly, its audit findings frequently lead to referrals to prosecution authorities and legislative reforms.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Bonn_Bundesrechnungshof_2011.jpg/1280px-Bonn_Bundesrechnungshof_2011.jpg" alt="The Federal Court of Audit (Bundesrechnungshof) in Bonn" loading="lazy" />
+<figcaption>The Federal Court of Audit (Bundesrechnungshof) in Bonn<span class="credit">Qualle, <a href="https://commons.wikimedia.org/wiki/File:Bonn_Bundesrechnungshof_2011.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Landmark Cases
 
 **Toll Collect GmbH (2018):** After years of litigation, the federal government settled a major fraud and damage claim against the operators of the German motorway toll system for EUR 3.2 billion, arising from the delayed and flawed implementation of the toll collection system. The case involved allegations of deliberate misrepresentation of project readiness.
@@ -241,6 +257,11 @@ OLAF has no power to prosecute -- it transmits its findings and recommendations 
 ### European Public Prosecutor's Office (EPPO)
 
 The EPPO, established by Council Regulation (EU) 2017/1939 under enhanced cooperation (currently 24 participating Member States), represents a paradigm shift in EU criminal enforcement:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/EPPO_Luxembourg_01.jpg/1280px-EPPO_Luxembourg_01.jpg" alt="The European Public Prosecutor's Office (EPPO) in Luxembourg" loading="lazy" />
+<figcaption>The European Public Prosecutor's Office (EPPO) in Luxembourg<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:EPPO_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **Competence:** Exclusive competence for investigating and prosecuting criminal offenses affecting the EU's financial interests (PIF offenses) and inextricably linked offenses.
 - **Structure:** A central office in Luxembourg and European Delegated Prosecutors (EDPs) in each participating Member State, operating within national judicial systems.

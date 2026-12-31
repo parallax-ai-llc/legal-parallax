@@ -4,7 +4,8 @@ name: "Telemedicine: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Healthcare Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Werbehinweis_E-Rezept_20240117_114430.jpg/1280px-Werbehinweis_E-Rezept_20240117_114430.jpg"
+imageCredit: "PantheraLeo1359531, <a href=\"https://commons.wikimedia.org/wiki/File:Werbehinweis_E-Rezept_20240117_114430.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Telemedicine"
 lastUpdated: "2026-03-16"
@@ -170,6 +171,11 @@ Telemedicine data processing in Germany is governed by the **GDPR** (applied via
 The ECHR does not directly address telemedicine but establishes rights relevant to remote healthcare delivery:
 
 **Article 2 (Right to Life):** Imposes positive obligations on states to establish regulatory frameworks that protect patients' lives, including in telemedicine contexts. A state's failure to regulate telemedicine adequately, resulting in preventable death, could engage Article 2 obligations as established in **Lopes de Sousa Fernandes v. Portugal** (Application No. 56080/13, Grand Chamber, December 19, 2017).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="European Court of Human Rights building, Strasbourg" loading="lazy" />
+<figcaption>European Court of Human Rights building, Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 3 (Prohibition of Inhuman or Degrading Treatment):** Denial of access to necessary medical treatment, including through unreasonable restrictions on telemedicine, may engage Article 3 where the patient's suffering reaches a sufficient threshold. In **D.v. United Kingdom** (Application No. 30240/96, May 2, 1997), the Court recognized that denial of medical care can constitute inhuman treatment.
 

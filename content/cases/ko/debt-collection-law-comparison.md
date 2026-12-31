@@ -4,7 +4,8 @@ name: "채권추심: 관할권 간 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["소비자보호", "금융규제", "민사소송"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Consumer_Financial_Protection_Bureau_%2853844898134%29.jpg/1280px-Consumer_Financial_Protection_Bureau_%2853844898134%29.jpg"
+imageCredit: "ajay_suresh, <a href=\"https://commons.wikimedia.org/wiki/File:Consumer_Financial_Protection_Bureau_(53844898134).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Debt_collection"
 lastUpdated: "2026-03-11"
@@ -168,6 +169,11 @@ Gesetz zur Verbesserung des Verbraucherschutzes im Inkassorecht(채권추심법�
 
 독일에서 금전판결의 집행은 주로 집행관(Gerichtsvollzieher)에 의해 수행되며, 이들은 재산 압류, 임금 차압 및 자산 조사를 수행할 권한이 있는 국가 공무원이다. 매년 조정되는 압류금지한도(Pfandungsfreigrenzen)는 채무자의 최저 생계 소득을 차압으로부터 보호한다(2024년 기준 부양가족이 없는 1인의 경우 약 월 1,409유로).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Gerichtsvollzieher_Amtsgericht_Tirschenreuth.jpg/1280px-Gerichtsvollzieher_Amtsgericht_Tirschenreuth.jpg" alt="티르셴로이트 구법원의 집행관(Gerichtsvollzieher) 안내판" loading="lazy" />
+<figcaption>티르셴로이트 구법원의 집행관(Gerichtsvollzieher) 안내판<span class="credit">Richard Huber, <a href="https://commons.wikimedia.org/wiki/File:Gerichtsvollzieher_Amtsgericht_Tirschenreuth.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 잔여채무면책(Restschuldbefreiung)
 
 도산법(InsO, Insolvenzordnung)은 성실이행기간(Wohlverhaltensperiode) 3년(EU 지침 2019/1023을 이행하는 2020년 개정으로 6년에서 단축) 후 잔여채무의 면책(Restschuldbefreiung)을 규정한다. 이 개혁은 과중채무 소비자의 상황을 현저히 개선하였다.
@@ -201,6 +207,11 @@ UCPD는 "공격적 상업관행"(제8조~제9조) 체계에서 공격적 채권�
 **Zehentner v. Austria (Application No. 20082/02, 2009):** 재판소는 정신적 능력이 없는 채무자의 아파트가 적절한 보호장치 없이 강제경매로 매각된 사건에서 제8조 위반을 인정하였다. 이 판례는 강제적 채권회수 조치가 채무자의 사생활과 가족생활을 존중해야 한다는 것을 확립하였다.
 
 **Rousk v. Sweden (Application No. 27183/04, 2013):** 재판소는 상대적으로 소액인 체납세액과 덜 침해적인 회수 수단의 이용가능성을 고려할 때 채무자의 주택을 세금 체납을 이유로 매각한 것이 비례성에 어긋나 제8조를 위반하였다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="스트라스부르 유럽인권재판소의 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 유럽계좌보전명령
 

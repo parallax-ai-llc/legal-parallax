@@ -4,7 +4,8 @@ name: "领空主权：跨法域比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "航空与空间法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/JADIZ_and_CADIZ_and_KADIZ_in_East_China_Sea.jpg/1280px-JADIZ_and_CADIZ_and_KADIZ_in_East_China_Sea.jpg"
+imageCredit: "Maximilian Dörrbecker ( Chumwa ), <a href=\"https://commons.wikimedia.org/wiki/File:JADIZ_and_CADIZ_and_KADIZ_in_East_China_Sea.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Airspace"
 lastUpdated: "2026-03-16"
@@ -64,6 +65,11 @@ KADIZ（방공식별구역）最初由美国太平洋空军于1951年朝鲜战�
 
 美国根据《联邦航空法》（49 U.S.C. Section 40103）对其空域行使主权，该条规定"美国政府对美国的空域享有排他的主权。"FAA管理国家空域系统（NAS），这是全球最大和最复杂的空中交通管理系统，每日服务超过45,000架次航班。军事空域管理通过国防部和北美航空航天防御司令部（NORAD）——一个负责航空航天预警和控制的美加双边组织——进行协调。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Mig-29s_intercepeted_by_F-15s_-_DF-ST-90-05759.jpg/1280px-Mig-29s_intercepeted_by_F-15s_-_DF-ST-90-05759.jpg" alt="1990年美国空军F-15伴飞苏联米格-29——对进入识别区的飞机实施拦截是标准做法。" loading="lazy" />
+<figcaption>1990年美国空军F-15伴飞苏联米格-29——对进入识别区的飞机实施拦截是标准做法。<span class="credit">Staff Sgt. Kevin L. Bishop, <a href="https://commons.wikimedia.org/wiki/File:Mig-29s_intercepeted_by_F-15s_-_DF-ST-90-05759.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 防空识别区（ADIZ）
 
 美国于1950年冷战期间建立了首个现代ADIZ系统，以对可能接近美国领土的敌对航空器提供预警。现编入14 C.F.R. Part 99的美国ADIZ要求所有拟进入美国领空的航空器提交飞行计划、报告位置并进行自我识别。9·11事件后建立的华盛顿特区特别飞行规则区（SFRA）在Ronald Reagan华盛顿国家机场30海里半径内施加了更高的识别和授权要求。
@@ -98,6 +104,11 @@ FAA根据14 C.F.R. Part 107（小型无人航空器规则，2016年8月29日生�
 ### 法律框架
 
 德国的领空主权在欧盟航空监管和北约综合防空的框架内行使。《航空交通法》（Luftverkehrsgesetz, LuftVG）为领空主权和管理提供国内法律基础。《航空安全法》（Luftsicherheitsgesetz, LuftSiG, 2005年）处理航空安全措施，包括有争议的对叛变航空器使用武力的权力。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院图书馆与审判庭。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院图书馆与审判庭。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 德国空域的空中交通管制服务由DFS德国航行安全有限公司提供，该公司是1993年作为德国空管企业化改革的一部分而成立的联邦所有公司。军事空中交通管制独立运作，但通过位于拉姆施泰因空军基地的北约空军司令部进行协调。
 
@@ -134,6 +145,11 @@ SES框架纳入了空域灵活使用（FUA）概念，以实时方式而非通�
 ### 欧盟单一欧洲天空
 
 单一欧洲天空（SES）倡议代表了协调主权国家间空域管理的最雄心勃勃的努力。SES框架包括四项基本法规：框架法规(EC) 549/2004、服务提供法规(EC) 550/2004、空域法规(EC) 551/2004和互操作性法规(EC) 552/2004，经SES II (Regulation (EC) 1070/2009)修订。SES ATM研究（SESAR）计划开发现代化欧洲空中交通管理的技术基础设施。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院人权大楼。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 尽管目标宏大，SES因成员国不愿让渡其空域主权而受阻。欧盟委员会于2013年提出SES2+改革方案，并于2020年提出修订方案，旨在加强Eurocontrol的角色、建立欧盟层面的绩效审查机构并激励跨境空域管理。军事空域主权仍是敏感问题，成员国保留对军事航空运营的完全控制权。
 

@@ -4,7 +4,8 @@ name: "違法収集証拠排除法則：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑事訴訟法", "憲法", "証拠法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Exclusionary_rule"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ lastUpdated: "2026-03-11"
 ### 最高裁判所の発展
 
 **最高裁判所決定2007도3061（2007年）：** 第308条の2の範囲に関する主要判例。裁判所は二段階の枠組みを確立した：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル・瑞草洞の韓国大法院庁舎。" loading="lazy" />
+<figcaption>ソウル・瑞草洞の韓国大法院庁舎。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 1. **一次的排除：** 適正手続に直接違反して取得された証拠は排除される。
 2. **派生証拠（毒樹の果実）：** 一次的に違法に取得された証拠から派生した証拠も排除可能であるが、裁判所は自動的排除ではなく、総合的状況分析を適用する。考慮要素には、憲法違反の程度、違反と派生証拠との間の近接性、介在事情の存在、および証拠の訴追における重要性が含まれる。
@@ -76,6 +82,11 @@ lastUpdated: "2026-03-11"
 | Silverthorne Lumber Co. v. United States | 1920年 | 派生証拠（「毒樹の果実」）も排除 |
 | Mapp v. Ohio | 1961年 | 修正第14条を通じて排除法則を各州に適用 |
 | Wong Sun v. United States | 1963年 | 毒樹の果実の法理を精緻化 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Dollree_Mapp_with_A._L._Kearns_1957.jpg/1280px-Dollree_Mapp_with_A._L._Kearns_1957.jpg" alt="マップ対オハイオ事件(1961年)に先立つ1957年、弁護士A・L・カーンズと並ぶドリー・マップ。" loading="lazy" />
+<figcaption>マップ対オハイオ事件(1961年)に先立つ1957年、弁護士A・L・カーンズと並ぶドリー・マップ。<span class="credit">Bob Williams, <a href="https://commons.wikimedia.org/wiki/File:Dollree_Mapp_with_A._L._Kearns_1957.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 排除法則の例外
 
@@ -134,6 +145,11 @@ Hudson v. Michigan, 547 U.S. 586（2006年）以降、裁判所は排除法則�
 
 **BGH 5 StR 174/14（2015年）：** 裁判所は、警察が相当な理由を欠き令状なしに行った車両の違法な捜索を通じて取得された証拠を排除しなければならないと判示した。裁判所は比較衡量審査を適用し、修正第4条に相当する違反（基本法第13条）の重大性が訴追側の証拠に対する利益を上回ると認定した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="連邦通常裁判所(BGH)が置かれるカールスルーエの大公世子宮殿。" loading="lazy" />
+<figcaption>連邦通常裁判所(BGH)が置かれるカールスルーエの大公世子宮殿。<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **BGH 1 StR 701/16（2017年）：** 裁判所はドイツ法における毒樹の果実（Fernwirkung）の法理を扱った。ドイツ法が派生証拠を自動的に排除するものではないことを認めつつも、裁判所は一次的違反が重大である場合（本件では違法な通信傍受）、その直接的結果として取得された派生証拠も排除されなければならないと判示した。
 
 ### Kernbereich法理
@@ -145,6 +161,11 @@ Hudson v. Michigan, 547 U.S. 586（2006年）以降、裁判所は排除法則�
 ### ECHR第6条――手続全体の公正性
 
 裁判所は包括的な排除法則の採用を一貫して拒否しており、代わりに不適切に取得された証拠の採用が手続全体を不公正にするか否かを審査している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれるストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれるストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Schenk v. Switzerland（申立番号10862/84、1988年）：** 裁判所は、第6条は証拠の許容性に関する規則を定めておらず、それは主に国内法による規律の問題であると判示した。裁判所の任務は、証拠が取得された方法を含め、手続全体が公正であったか否かを確認することである。
 

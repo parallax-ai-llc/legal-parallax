@@ -4,7 +4,8 @@ name: "Corruption of Minors: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Juvenile Protection", "Child Welfare"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG"
+imageCredit: "Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corruption_of_minors"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ Article 17 of the Child Welfare Act enumerates prohibited acts against children,
 ### Act on the Protection of Children and Youth Against Sex Offenses (아동·청소년의 성보호에 관한 법률, APCYSO)
 
 This Act was substantially strengthened following several high-profile cases:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg" alt="National Assembly Building in Yeouido, Seoul" loading="lazy" />
+<figcaption>The National Assembly in Seoul has repeatedly strengthened the APCYSO in response to high-profile cases.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Cho Doo-soon Case (2008):** The sexual assault of an eight-year-old girl by Cho Doo-soon, who received a sentence of only 12 years (reduced due to his claimed state of intoxication), provoked national outrage and led to significant legislative reforms including the introduction of electronic ankle monitoring for sex offenders, expanded sex offender registration requirements, and the elimination of the intoxication defense for sex crimes against minors.
 
@@ -137,17 +143,32 @@ Violations are primarily treated as Ordnungswidrigkeiten (administrative offense
 
 The Gesetz zur Bekämpfung sexualisierter Gewalt gegen Kinder (2021) reclassified child sexual abuse from a Vergehen (misdemeanor) to a Verbrechen (serious criminal offense), significantly increasing minimum penalties. Section 176 StGB now carries a minimum of one year imprisonment for sexual abuse of a child, and Section 176b (cybergrooming) was introduced with penalties of three months to five years.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstag building in Berlin, seat of the Bundestag" loading="lazy" />
+<figcaption>With the 2021 Act to Combat Sexualized Violence against Children, the Bundestag reclassified child sexual abuse under Section 176 StGB as a Verbrechen.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### European Court of Human Rights
 
 **A v. United Kingdom (Application No. 25599/94, 1998):** The Court found a violation of Article 3 where British law permitted "reasonable chastisement" of children by parents, finding that the state had failed to provide adequate protection against treatment or punishment that crossed the Article 3 threshold.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>In A v. United Kingdom (1998) the Strasbourg Court found that the defence of reasonable chastisement left a child without adequate protection under Article 3.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **C.N. v. United Kingdom (Application No. 4239/08, 2012):** The Court found a violation of Article 4 (prohibition of servitude and forced labour) where British law failed to provide adequate criminal law provisions to protect against domestic servitude of a minor.
 
 ### EU Directive 2011/93/EU
 
 The Directive on combating the sexual abuse and sexual exploitation of children establishes minimum standards across the EU:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Hemicycle of the European Parliament in Strasbourg" loading="lazy" />
+<figcaption>The European Parliament and the Council adopted Directive 2011/93/EU, setting minimum EU standards against the sexual abuse and exploitation of children.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 - **Article 3:** Sexual abuse offenses with minimum maximum penalties of 5-10 years.
 - **Article 4:** Sexual exploitation offenses with minimum maximum penalties of 5-10 years.

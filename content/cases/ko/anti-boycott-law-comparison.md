@@ -4,7 +4,8 @@ name: "반불매운동법: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["통상법", "헌법", "국제관계"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Lotte_Mart_Beijing.jpg/1280px-Lotte_Mart_Beijing.jpg"
+imageCredit: "Kelapstick, <a href=\"https://commons.wikimedia.org/wiki/File:Lotte_Mart_Beijing.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Boycott"
 lastUpdated: "2026-03-11"
@@ -29,6 +30,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 대한민국은 구체적 반불매운동 법제가 없으나 경쟁법과 외교적 대응을 통해 불매운동 관련 행위를 다룬다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Thaad_missile_and_launcher.jpg/1280px-Thaad_missile_and_launcher.jpg" alt="THAAD 요격미사일 발사 장면. 2017년 한국 배치는 중국의 비공식적인 한국 상품·관광 보이콧을 불러왔다." loading="lazy" />
+<figcaption>THAAD 요격미사일 발사 장면. 2017년 한국 배치는 중국의 비공식적인 한국 상품·관광 보이콧을 불러왔다.<span class="credit">National Missile Defense, <a href="https://commons.wikimedia.org/wiki/File:Thaad_missile_and_launcher.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **공정거래법 제26조:** 사업자가 특정 당사자에 대한 불이익을 위해 집단적으로 거래를 거절하는 "공동의 거래거절"을 포함한 "불공정 거래행위"를 금지한다. 그러나 이는 정치적 불매운동이 아닌 반경쟁적 상업적 행위를 대상으로 한다.
 
@@ -60,6 +66,11 @@ lastUpdated: "2026-03-11"
 
 독일의 불매운동에 대한 접근방식은 나치 시대 불매운동의 역사적 트라우마와 차별적 경제적 배제 방지에 대한 헌신에 의해 형성된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/Bundesarchiv_Bild_102-14468%2C_Berlin%2C_NS-Boykott_gegen_j%C3%BCdische_Gesch%C3%A4fte.jpg" alt="1933년 4월 1일 베를린에서 나치의 유대인 상점 불매를 강요하는 돌격대(SA) 대원들." loading="lazy" />
+<figcaption>1933년 4월 1일 베를린에서 나치의 유대인 상점 불매를 강요하는 돌격대(SA) 대원들.<span class="credit">Bundesarchiv, Bild 102-14468 / Georg Pahl / CC-BY-SA 3.0, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-14468%2C_Berlin%2C_NS-Boykott_gegen_j%C3%BCdische_Gesch%C3%A4fte.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **역사적 배경 -- 1933년 불매운동:** 1933년 4월 1일 나치당이 조직한 유대인 기업 불매운동은 독일의 불매운동에 관한 법적·정치적 담론에서 결정적 참조점으로 남아 있다. SA 대원들이 유대인 소유 상점, 법률사무소, 진료소 앞에 서서 고객의 입장을 방해하였다. 이 역사적 경험은 국가적, 민족적 또는 종교적 정체성에 기초하여 기업을 대상으로 하는 불매운동에 대한 독일의 민감성을 깊이 형성한다.
 
 **연방의회 BDS 결의 (2019):** 2019년 5월 17일 연방의회는 BDS 운동을 반유대적이라고 선언하고 그 불매운동 전술을 나치 시대의 "유대인에게 사지 말라" 캠페인과 비교하는 비구속적 결의(Drucksache 19/10191)를 채택하였다. 법적으로 비구속적이나, 이 결의는 다수의 지방자치단체가 BDS 관련 행사에 공공 장소 대여를 거부하는 등 상당한 실질적 효과를 가졌다.
@@ -69,6 +80,11 @@ lastUpdated: "2026-03-11"
 ### EU 차단법 -- Regulation (EC) No 2271/96
 
 1996년 11월 22일 채택되고 위임규정 (EU) 2018/1100으로 갱신된 EU 차단법은 EU인이 제3국(구체적으로 이란 및 쿠바에 대한 미국의 2차 제재를 대상)이 부과한 특정 역외적 제재 또는 불매운동 조치에 직접 또는 자회사나 중개자를 통해 준수하는 것을 금지한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르에 있는 유럽인권재판소 인권궁." loading="lazy" />
+<figcaption>스트라스부르에 있는 유럽인권재판소 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Bank Melli Iran v. Telekom Deutschland (Case C-124/20, CJEU 판결, 2021년 12월 21일)에서 CJEU는 차단법이 EU 운영자에게 제재 대상 기관과의 사업관계를 유지하도록 요구하지 않으나 미국 2차 제재에 준수하기 위한 목적으로만의 계약 종료는 금지한다고 판시하였다.
 

@@ -4,7 +4,8 @@ name: "Antikorruptionsinstitutionen: Rechtsvergleich des Globalen Südens"
 date: "2026-03-17"
 nationality: "Globaler Süden"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Antikorruptionsrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Komisi_Pemberantasan_Korupsi_-_panoramio.jpg/1280px-Komisi_Pemberantasan_Korupsi_-_panoramio.jpg"
+imageCredit: "musnahterinjak, <a href=\"https://commons.wikimedia.org/wiki/File:Komisi_Pemberantasan_Korupsi_-_panoramio.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anti-corruption"
 lastUpdated: "2026-03-17"
@@ -30,6 +31,11 @@ Antikorruptionsinstitutionen im Globalen Süden haben charakteristische Modelle 
 ### Das CCDI-NSC-System
 
 Chinas Antikorruptionsarchitektur ist das Produkt der Zusammenlegung der Parteidisziplinarinspektion und der staatlichen Aufsichtsfunktionen und schafft ein einheitliches System unter der Führung der KPCh.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Central_Commission_for_Discipline_Inspection_%2820230415142907%29.jpg/1280px-Central_Commission_for_Discipline_Inspection_%2820230415142907%29.jpg" alt="Der Sitz der Zentralen Disziplinarkommission und der Nationalen Aufsichtskommission in Peking." loading="lazy" />
+<figcaption>Der Sitz der Zentralen Disziplinarkommission und der Nationalen Aufsichtskommission in Peking.<span class="credit">N509FZ, <a href="https://commons.wikimedia.org/wiki/File:Central_Commission_for_Discipline_Inspection_(20230415142907).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Zentrale Disziplinarinspektionskommission (CCDI, 中央纪律检查委员会):** Die in der KPCh-Verfassung verankerte CCDI übt Aufsichtsbefugnisse über KPCh-Mitglieder aus (etwa 99 Millionen ab 2024). Der Sekretär der CCDI ist Mitglied des Ständigen Ausschusses des Politbüros (derzeit Li Xi, seit 2022) und stellt sicher, dass die Antikorruptionspolitik auf höchster politischer Autoritätsebene gemacht wird. Die lokalen Pendants der CCDI (Disziplinarinspektionskommissionen auf Provinz-, Präfektur- und Kreisebene) üben shuanggui (双规, später durch liuzhi, 留置 ersetzt) aus – die Befugnis, KPCh-Mitglieder, die einer Disziplinarverletzung verdächtigt werden, festzuhalten und zu verhören, anfangs ohne formale Rechtsgrundlage und später durch das Aufsichtsgesetz formalisiert.
 
@@ -79,6 +85,11 @@ Nigeria hat zwei primäre Antikorruptionsbehörden eingerichtet:
 
 **Economic and Financial Crimes Commission (EFCC):** Gegründet durch das Economic and Financial Crimes Commission (Establishment) Act, 2004, ermittelt und verfolgt das EFCC Wirtschafts- und Finanzkriminalität einschließlich Geldwäsche, Vorschussbetrug und Korruption. Der EFCC-Vorsitzende wird vom Präsidenten ernannt und vom Senat bestätigt. Zu den Verurteilungen des EFCC gehören ehemalige Staatsgouverneure (Diepreye Alamieyeseigha, Bayelsa-Gouverneur, 2007 verurteilt; Joshua Dariye, Plateau-Gouverneur, 2018 verurteilt; Jolly Nyame, Taraba-Gouverneur, 2018 verurteilt), obwohl Kritiker auf selektive Strafverfolgung hinweisen, die sich gegen politische Gegner der amtierenden Regierung richtet.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Zondo_Commission_2019.png/1280px-Zondo_Commission_2019.png" alt="Der stellvertretende Oberste Richter Raymond Zondo leitet 2019 die Untersuchungskommission zur State Capture." loading="lazy" />
+<figcaption>Der stellvertretende Oberste Richter Raymond Zondo leitet 2019 die Untersuchungskommission zur State Capture.<span class="credit">eNCA (eNews Channel Africa), <a href="https://commons.wikimedia.org/wiki/File:Zondo_Commission_2019.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Independent Corrupt Practices and Other Related Offences Commission (ICPC):** Gegründet durch das Corrupt Practices and Other Related Offences Act, 2000, hat die ICPC ein breiteres Antikorruptionsmandat einschließlich Untersuchung, Strafverfolgung, Prävention und öffentlicher Bildung. Die ICPC konzentriert sich auf Korruption im öffentlichen Sektor, einschließlich Vertragsbetrug, Veruntreuung öffentlicher Gelder und Amtsmissbrauch.
 
 **Verfassungsbestimmungen:** Section 15(5) weist den Staat an, alle korrupten Praktiken und Machtmissbräuche abzuschaffen, während der Fünfte Anhang (Verhaltenskodex für Beamte) und das Verhaltenskodex-Büro und Tribunal (Sections 153(1)(a) und Teil I des Fünften Anhangs) von Beamten verlangen, ihr Vermögen zu deklarieren, die Führung ausländischer Konten verbieten (außer für Diplomaten) und externe Beschäftigung beschränken. Die Kontroverse um die angebliche Versäumnis von Chief Justice Onnoghen, Vermögenswerte gemäß dem Verhaltenskodex zu deklarieren, war die vorgebliche Grundlage für seine Suspendierung 2019.
@@ -98,6 +109,11 @@ Südafrikas Antikorruptionsrahmen wurde durch das Phänomen der „State Capture
 ### Brasilien: Das MPF und Lava Jato
 
 Brasiliens Antikorruptionssystem ist in der verfassungsmäßigen Unabhängigkeit des Ministerio Publico (Public Ministry) verankert, das Artikel 127 der Verfassung von 1988 als „eine permanente Institution beschreibt, die für die jurisdiktionelle Funktion des Staates wesentlich ist und für die Verteidigung der Rechtsordnung, des demokratischen Regimes und der unverfügbaren sozialen und individuellen Interessen verantwortlich ist".
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Entrega_de_malotes_na_31%C2%AA_fase_da_Opera%C3%A7%C3%A3o_Lava_Jato.jpg/1280px-Entrega_de_malotes_na_31%C2%AA_fase_da_Opera%C3%A7%C3%A3o_Lava_Jato.jpg" alt="Die Bundespolizei liefert 2016 in der 31. Phase der brasilianischen Operation Lava Jato beschlagnahmtes Material ab." loading="lazy" />
+<figcaption>Die Bundespolizei liefert 2016 in der 31. Phase der brasilianischen Operation Lava Jato beschlagnahmtes Material ab.<span class="credit">Rovena Rosa/Agência Brasil, <a href="https://commons.wikimedia.org/wiki/File:Entrega_de_malotes_na_31%C2%AA_fase_da_Opera%C3%A7%C3%A3o_Lava_Jato.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/br/deed.en">CC BY 3.0 br</a></span></figcaption>
+</figure>
 
 **Lava Jato (Car Wash, 2014-2021):** Die größte Antikorruptionsuntersuchung in der brasilianischen Geschichte begann als Geldwäscheuntersuchung an einer Tankstellen-Waschanlage in Curitiba, Parana, und weitete sich aus, um ein massives Korruptionsschema rund um das staatliche Ölunternehmen Petrobras aufzudecken, an dem politische Parteien, Bauunternehmen und hochrangige Regierungsbeamte mehrerer Verwaltungen beteiligt waren. Hauptmerkmale:
 

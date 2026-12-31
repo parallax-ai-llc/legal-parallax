@@ -4,7 +4,8 @@ name: "건설 계약법: 비교법적 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법적 분석", "비교법", "건설법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Construction_site_and_tower_cranes_near_the_West_40th_Street_%28NYC%29_May_2023.jpg/1280px-Construction_site_and_tower_cranes_near_the_West_40th_Street_%28NYC%29_May_2023.jpg"
+imageCredit: "Benoît Prieur, <a href=\"https://commons.wikimedia.org/wiki/File:Construction_site_and_tower_cranes_near_the_West_40th_Street_(NYC)_May_2023.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Construction_law"
 lastUpdated: "2026-03-16"
@@ -53,6 +54,11 @@ lastUpdated: "2026-03-16"
 ### 주택법과 아파트 건설
 
 한국의 특유한 아파트 중심 주거 시장을 감안하여, 주택법(주택법)과 집합건물의 소유 및 관리에 관한 법률(집합건물의 소유 및 관리에 관한 법률)은 필수 하자 보증, 하자 에스크로 예치금, 건설업자에 대한 하자 청구에 관한 입주자대표회의 권리를 포함한 주거용 건설에 대한 특별 요건을 부과한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/32/Jamsil_Apartment_Complex_Phase_5_%285460805782%29.jpg" alt="서울 잠실 아파트 단지의 고층 아파트" loading="lazy" />
+<figcaption>아파트 중심의 한국 주택시장은 주택법과 집합건물법의 규율을 받으며, 이들 법은 하자담보책임과 하자보수보증금 예치를 의무화한다.<span class="credit">InSapphoWeTrust from Los Angeles, California, USA, <a href="https://commons.wikimedia.org/wiki/File:Jamsil_Apartment_Complex_Phase_5_(5460805782).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **아파트 단지의 하자 분쟁:** 공동주택관리법(공동주택관리법)은 필수 하자 점검, 하자 보수 요청 절차, 공동주택 하자분쟁조정위원회를 포함한 전문화된 하자 분쟁 해결 절차를 수립한다.
 
@@ -132,6 +138,11 @@ Honorarordnung für Architekten und Ingenieure (HOAI)는 건축사 및 엔지니
 
 **BGH, VII ZR 269/20 (2022):** BGH는 새로운 Section 650b BGB에 따른 도급인의 변경권 범위를 명확히 하여, 이 권리가 단순히 이행 방법이 아니라 합의된 건설 결과를 변경하는 변경에까지 미친다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="카를스루에의 독일 연방대법원 청사" loading="lazy" />
+<figcaption>독일 연방대법원은 VII ZR 269/20 판결(2022)에서 민법 제650b조에 따른 도급인의 변경지시권이 합의된 공사 결과의 변경에도 미친다고 판시했다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BGH, VII ZR 192/19 (2021):** 법원은 VOB/B와 소비자 보호 강행 규정 간의 상호작용을 다루면서, 소비자 건설 계약에 편입된 개별 VOB/B 조항은 BGB Sections 305-310의 약관 통제에 따른다고 판시하였다.
 
 ## ECHR & EU
@@ -153,6 +164,11 @@ Fédération Internationale des Ingénieurs-Conseils (FIDIC)는 국제 건설 �
 ### EU 공공조달 지침 Directive 2014/24/EU
 
 이 지침은 기준금액(현재 건설공사 EUR 5,382,000) 이상의 공공공사 계약 발주 절차를 조화시킨다. 회원국은 공개, 제한, 경쟁적 대화, 또는 사전 공고가 수반되는 협상 절차를 적용하여야 한다. 이 지침은 비정상적으로 낮은 입찰, 하도급 규정, 계약 변경 규칙을 다룬다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩" loading="lazy" />
+<figcaption>지침 2014/24/EU는 EU 기준금액을 넘는 공공공사 계약의 낙찰 절차를 회원국 전반에 걸쳐 통일한다.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **제72조 (계약 변경):** 계약은 새로운 조달 절차 없이 특정 조건 하에서 변경될 수 있으며, 여기에는 원래 계약 금액의 15% 미만(공사의 경우)의 변경, 예견 불가능한 상황에 의해 필요한 변경, 비본질적 변경이 포함된다. 이 규정은 시공 중 유연성의 필요와 경쟁적 조달 절차의 무결성 사이의 핵심적 긴장을 다룬다.
 

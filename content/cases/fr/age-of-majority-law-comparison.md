@@ -4,7 +4,8 @@ name: "Majorité civile : analyse juridique interjuridictionnelle"
 date: "2026-03-11"
 nationality: "Comparatif"
 occupation: ["Droit constitutionnel", "Droits civiques", "Droit de la jeunesse"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Korean_ballots_box.jpg/1280px-Korean_ballots_box.jpg"
+imageCredit: "revi, <a href=\"https://commons.wikimedia.org/wiki/File:Korean_ballots_box.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/kr/deed.en\">CC BY 2.0 kr</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Age_of_majority"
 lastUpdated: "2026-03-11"
@@ -64,6 +65,11 @@ La Cour constitutionnelle de Corée (헌법재판소) a examiné les classificat
 
 Les États-Unis n'ont pas d'âge de majorité unique et uniforme. Le 26e Amendement à la Constitution, ratifié le 1er juillet 1971, établit que le droit de vote ne sera pas refusé aux citoyens de dix-huit ans ou plus, créant effectivement un plancher constitutionnel pour la majorité politique. Cependant, les États individuels conservent le pouvoir de définir l'âge de la majorité à des fins civiles en vertu de la réserve de pouvoirs du Dixième Amendement.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Notes_Related_to_Certification_of_the_26th_Amendment_to_the_U.S._Constitution_-_DPLA_-_14f12088e06a08180ab0a12ce01052c7_%28page_1%29.jpg/1280px-Notes_Related_to_Certification_of_the_26th_Amendment_to_the_U.S._Constitution_-_DPLA_-_14f12088e06a08180ab0a12ce01052c7_%28page_1%29.jpg" alt="Notes des Archives nationales sur la certification du 26e amendement (1971), qui a abaissé l’âge du vote à 18 ans aux États-Unis." loading="lazy" />
+<figcaption>Notes des Archives nationales sur la certification du 26e amendement (1971), qui a abaissé l’âge du vote à 18 ans aux États-Unis.<span class="credit">Office of the President (U.S. National Archives), <a href="https://commons.wikimedia.org/wiki/File:Notes_Related_to_Certification_of_the_26th_Amendment_to_the_U.S._Constitution_-_DPLA_-_14f12088e06a08180ab0a12ce01052c7_(page_1).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Variation entre États :** La plupart des États fixent l'âge général de la majorité à 18 ans, mais l'Alabama et le Nebraska le fixent à 19 ans, et le Mississippi à 21 ans. Ces variations affectent principalement la capacité contractuelle, le droit d'ester en justice en son propre nom et la cessation des obligations de soutien parental.
 
 ### Seuils d'âge par domaine
@@ -97,6 +103,11 @@ La Cour suprême a examiné les classifications fondées sur l'âge au titre de 
 
 L'âge de la majorité (Volljährigkeit) en Allemagne est fixé à 18 ans en vertu de la Section 2 du Bürgerliches Gesetzbuch (BGB). Ce seuil a été abaissé de 21 à 18 ans par la loi sur la révision de l'âge de la majorité (Gesetz zur Neuregelung des Volljährigkeitsalters), entrée en vigueur le 1er janvier 1975. À l'atteinte de la majorité, une personne acquiert la pleine capacité juridique (volle Geschäftsfähigkeit) en vertu de la Section 104 du BGB et le droit de conclure des contrats, gérer des biens et engager des actions en justice sans représentant légal.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="L’hémicycle du Bundestag allemand dans le bâtiment du Reichstag." loading="lazy" />
+<figcaption>L’hémicycle du Bundestag allemand dans le bâtiment du Reichstag.<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### Système gradué de capacité
 
 Le droit allemand établit un système gradué sophistiqué de capacité juridique :
@@ -122,6 +133,11 @@ La loi de lutte contre les mariages d'enfants (Gesetz zur Bekämpfung von Kinder
 ### Convention des Nations Unies relative aux droits de l'enfant
 
 La CNUDE, adoptée par l'Assemblée générale des Nations Unies le 20 novembre 1989, définit un enfant comme « tout être humain âgé de moins de dix-huit ans, sauf si la majorité est atteinte plus tôt en vertu de la législation qui lui est applicable » (article 1). Tous les États membres de l'UE et les membres du Conseil de l'Europe, à l'exception des États-Unis, ont ratifié la CNUDE. La Convention établit des droits incluant le principe de l'intérêt supérieur de l'enfant (article 3), le droit d'être entendu (article 12) et la protection contre l'exploitation économique (article 32).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="La salle d’audience de la Cour européenne des droits de l’homme à Strasbourg." loading="lazy" />
+<figcaption>La salle d’audience de la Cour européenne des droits de l’homme à Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### Cour européenne des droits de l'homme
 

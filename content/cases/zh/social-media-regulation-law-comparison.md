@@ -4,7 +4,8 @@ name: "社交媒体监管：跨司法管辖区比较"
 date: "2025-02-25"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "比较法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg/1280px-Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg"
+imageCredit: "mikemacmarketing, <a href=\"https://commons.wikimedia.org/wiki/File:Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Social_media"
 lastUpdated: "2026-03-11"
@@ -19,6 +20,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的社交媒体监管依托于多部相互关联的法律和一个积极的行政执法机构。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Government_Complex_Sejong_20190611_Main_Entrance.jpg/1280px-Government_Complex_Sejong_20190611_Main_Entrance.jpg" alt="多个涉及网络平台政策的部委入驻的世宗政府综合大楼。" loading="lazy" />
+<figcaption>多个涉及网络平台政策的部委入驻的世宗政府综合大楼。<span class="credit">*Youngjin, <a href="https://commons.wikimedia.org/wiki/File:Government_Complex_Sejong_20190611_Main_Entrance.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | 法律/机构 | 目的 |
 |-----------|------|
@@ -80,6 +86,11 @@ lastUpdated: "2026-03-11"
 
 美国对平台监管以宽松为主导，以强有力的第一修正案保护和中间商法定免责为基础。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/President_Trump_Signs_an_Executive_Order_on_Preventing_Online_Censorship_%2849948964852%29.jpg/1280px-President_Trump_Signs_an_Executive_Order_on_Preventing_Online_Censorship_%2849948964852%29.jpg" alt="特朗普总统签署针对第230条的2020年“防止网络审查”行政令。" loading="lazy" />
+<figcaption>特朗普总统签署针对第230条的2020年“防止网络审查”行政令。<span class="credit">The White House from Washington, DC, <a href="https://commons.wikimedia.org/wiki/File:President_Trump_Signs_an_Executive_Order_on_Preventing_Online_Censorship_(49948964852).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 | 法律/条款 | 引用 | 目的 |
 |-----------|------|------|
 | 《通信规范法》第230条 | 47 U.S.C. section 230 | 平台对用户生成内容的广泛免责；善意内容审核的安全港 |
@@ -125,6 +136,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国的平台监管框架由NetzDG、欧盟《数字服务法》义务以及国内刑法和竞争法组成。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/51/2017-03-26_Heiko_Maas_by_Sandro_Halank.jpg" alt="2017年推出《网络执行法》(NetzDG)的时任联邦司法部长海科·马斯。" loading="lazy" />
+<figcaption>2017年推出《网络执行法》(NetzDG)的时任联邦司法部长海科·马斯。<span class="credit">Sandro Halank, Wikimedia Commons, <a href="https://commons.wikimedia.org/wiki/File:2017-03-26_Heiko_Maas_by_Sandro_Halank.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | 法律来源 | 目的 |
 |----------|------|
@@ -202,6 +218,11 @@ lastUpdated: "2026-03-11"
 | **超大型在线搜索引擎（VLOSEs）** | 月活跃欧盟用户4500万以上 | 与VLOPs相同 |
 
 **风险评估和缓解（VLOPs/VLOSEs）：** DSA第34条和第35条要求超大型在线平台和搜索引擎对其服务产生的系统性风险进行年度评估，包括对公共话语、选举进程、性别暴力和未成年人保护的风险。基于这些评估，平台必须实施合理、相称和有效的缓解措施，根据第37条须接受独立年度审计。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="对超大型在线平台执行《数字服务法》的欧盟委员会所在地贝尔莱蒙大楼。" loading="lazy" />
+<figcaption>对超大型在线平台执行《数字服务法》的欧盟委员会所在地贝尔莱蒙大楼。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **可信举报人（第22条）：** DSA建立了"可信举报人"制度——在检测违法内容方面具有公认专业能力的组织——其通知必须由平台优先处理。各国数字服务协调员授予可信举报人地位，平台必须报告其处理可信举报人通知的情况。
 

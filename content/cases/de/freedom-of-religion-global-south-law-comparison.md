@@ -4,7 +4,8 @@ name: "Religionsfreiheit: Rechtsvergleich des Globalen Südens"
 date: "2026-03-17"
 nationality: "Globaler Süden"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Religionsfreiheit"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Jakarta_Cathedral_view_from_Istiqlal_Mosque_14.jpg/1280px-Jakarta_Cathedral_view_from_Istiqlal_Mosque_14.jpg"
+imageCredit: "Aisha Tanduk, <a href=\"https://commons.wikimedia.org/wiki/File:Jakarta_Cathedral_view_from_Istiqlal_Mosque_14.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_religion_by_country"
 lastUpdated: "2026-03-17"
@@ -76,6 +77,11 @@ Mehrere indische Bundesstaaten haben "Freedom of Religion"-Gesetze erlassen, die
 
 In Indian Young Lawyers Association v. State of Kerala (2018 (SC)), dem Sabarimala-Fall, entschied eine 4:1-Mehrheit, dass der Ausschluss von Frauen im menstruierenden Alter (10-50) vom Sabarimala-Tempel die Artikel 14, 15, 25 und 26 verletzt. Richter D.Y. Chandrachud schrieb, dass "das Patriarchat in der Religion nicht erlaubt sein kann, das Recht auf Anbetung zu übertrumpfen". Die abweichende Meinung von Richterin Indu Malhotra argumentierte für Nichteinmischung in wesentliche religiöse Praktiken. Eine Überprüfung durch einen Neun-Richter-Senat wurde anschließend angeordnet, steht aber noch aus.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Sabarimala_3.jpg/1280px-Sabarimala_3.jpg" alt="Der Sabarimala-Tempel in Kerala, Gegenstand des Urteils des Supreme Court von 2018 zum Zutritt von Frauen" loading="lazy" />
+<figcaption>Der Sabarimala-Tempel in Kerala, Gegenstand des Urteils des Supreme Court von 2018 zum Zutritt von Frauen<span class="credit">Dhinakar01, <a href="https://commons.wikimedia.org/wiki/File:Sabarimala_3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 In M. Siddiq (D) Thr. Lrs. v. Mahant Suresh Das (2019) sprach der Supreme Court einstimmig die umstrittene Stätte Ayodhya (wo die Babri-Moschee bis zu ihrer Zerstörung 1992 gestanden hatte) den hinduistischen Parteien für den Bau eines Ram-Tempels zu, während die Regierung angewiesen wurde, den muslimischen Parteien ein alternatives Grundstück von fünf Acres zur Verfügung zu stellen. Der Gerichtshof stellte fest, dass die Zerstörung der Moschee "eine eklatante Verletzung der Rechtsstaatlichkeit" gewesen sei, stützte sich jedoch auf archäologische und historische Beweise, um den Eigentumstitel festzustellen.
 
 ## Afrika
@@ -83,6 +89,11 @@ In M. Siddiq (D) Thr. Lrs. v. Mahant Suresh Das (2019) sprach der Supreme Court 
 ### Nigeria: Scharia und verfassungsrechtliche Spannungen
 
 Die nigerianische Verfassung (1999) bestimmt in § 10: "Die Regierung der Föderation oder eines Bundesstaates darf keine Religion als Staatsreligion annehmen." § 38(1) garantiert "Gedanken-, Gewissens- und Religionsfreiheit, einschließlich der Freiheit, seine Religion oder seinen Glauben zu wechseln". Dennoch haben zwölf nördliche Bundesstaaten -- Zamfara (1999, erster), Kano, Sokoto, Katsina, Bauchi, Borno, Jigawa, Kebbi, Niger, Gombe, Yobe und Kaduna (teilweise) -- von 1999 bis 2002 erweiterte Scharia-Strafgesetzbücher verabschiedet, die Hudud-Strafen einschließlich Amputation für Diebstahl und Steinigung für Ehebruch anwenden.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Abuja_National_Mosque.jpg/1280px-Abuja_National_Mosque.jpg" alt="Die Nationalmoschee in Abuja, Nigeria" loading="lazy" />
+<figcaption>Die Nationalmoschee in Abuja, Nigeria<span class="credit">Mark Fischer, <a href="https://commons.wikimedia.org/wiki/File:Abuja_National_Mosque.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 Die Verfassungsmäßigkeit dieser Scharia-Codes wurde vom Supreme Court nie endgültig entschieden, obwohl sie in ihrer Anwendung technisch auf Muslime beschränkt sind. Der Fall Amina Lawal, die 2002 von einem Scharia-Gericht im Bundesstaat Katsina zum Tod durch Steinigung wegen Ehebruchs verurteilt wurde (im Berufungsverfahren 2003 vom Scharia-Berufungsgericht aufgehoben), erregte internationale Aufmerksamkeit und offenbarte die Spannung zwischen bundesstaatlichen Verfassungsrechten und der Scharia-Zuständigkeit der Bundesstaaten. § 275 der Verfassung errichtet Scharia-Berufungsgerichte in Bundesstaaten, die sie benötigen, während § 277 ihre Zuständigkeit auf Fragen des islamischen Personalstatuts und des auf Muslime anwendbaren Strafrechts beschränkt.
 
@@ -107,6 +118,11 @@ Artikel 8 der Afrikanischen Charta der Menschenrechte und Rechte der Völker (19
 ### Brasilianische religiöse Landschaft
 
 Die brasilianische Verfassung von 1988 (Artikel 5(VI)) bestimmt: "Die Gewissens- und Glaubensfreiheit ist unverletzlich, die freie Ausübung religiöser Praktiken ist gewährleistet und, nach Maßgabe des Gesetzes, der Schutz der Kultstätten und ihrer Riten garantiert." Artikel 5(VIII) besagt, dass "niemand aufgrund religiösen Glaubens oder philosophischer oder politischer Überzeugung seiner Rechte beraubt werden darf". Artikel 19(I) verbietet dem Staat, "religiöse Sekten oder Kirchen zu etablieren, zu subventionieren, ihre Funktionsweise zu behindern oder Abhängigkeits- oder Bündnisverhältnisse mit ihnen oder ihren Vertretern zu unterhalten".
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Christ_the_Redeemer_-_Cristo_Redentor.jpg/1280px-Christ_the_Redeemer_-_Cristo_Redentor.jpg" alt="Die Christusstatue Cristo Redentor in Rio de Janeiro" loading="lazy" />
+<figcaption>Die Christusstatue Cristo Redentor in Rio de Janeiro<span class="credit">Arne Müseler, <a href="https://commons.wikimedia.org/wiki/File:Christ_the_Redeemer_-_Cristo_Redentor.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 Trotz dieses säkularen Rahmens sehen sich afro-brasilianische Religionen anhaltender Diskriminierung ausgesetzt. Die Bundesstaatsanwaltschaft meldete zwischen 2015 und 2023 über 500 Fälle religiöser Intoleranz, wobei Praktizierende von Candomble und Umbanda die Mehrheit der Opfer ausmachten. Das Landesgesetz Nr. 3.459/2000 von Rio de Janeiro, das religiöse Diskriminierung verbietet, war einer der ersten spezifischen Schutzmechanismen. Der STF bestätigte in RE 494601 (2019) die Verfassungsmäßigkeit von Tieropfern in religiösen Zeremonien (relevant für die Candomble-Praxis), ein wichtiges Urteil, das afro-brasilianische religiöse Praktiken als verfassungsrechtlich geschützt anerkennt.
 

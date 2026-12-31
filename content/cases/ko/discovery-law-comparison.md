@@ -4,7 +4,8 @@ name: "민사 증거개시 및 문서공개: 다국적 비교"
 date: "2026-03-16"
 nationality: "국제비교"
 occupation: ["법률 분석", "비교법", "민사 절차"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/CICR-ICRC-PublicArchives_HQ-Geneva_RomanDeckert09062020.jpg/1280px-CICR-ICRC-PublicArchives_HQ-Geneva_RomanDeckert09062020.jpg"
+imageCredit: "RomanDeckert, <a href=\"https://commons.wikimedia.org/wiki/File:CICR-ICRC-PublicArchives_HQ-Geneva_RomanDeckert09062020.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Discovery_(law)"
 lastUpdated: "2026-03-16"
@@ -41,6 +42,11 @@ lastUpdated: "2026-03-16"
 - **제344조 제2항(일반적 제출 의무):** 2002년 개정에서 추가된 이 조항은 다음을 제외한 일반적 문서 제출 의무를 확립한다: 보유자 또는 근친의 형사 책임에 관한 정보를 포함하는 문서, 직업상 비밀(변호사, 의사 등), 보유자의 자체 사용을 위해 작성된 전적으로 내부적인 문서, 공무상 비밀에 해당하는 문서.
 
 **대법원 2006다22852 판결(2007):** 대법원은 "전적으로 내부적인" 문서 예외를 넓게 해석하여, 통상적 업무 과정에서 작성된 문서로서 분쟁과 관련되고 보유자의 내부 의사결정 과정만을 위해 작성된 것이 아닌 문서는 의무적 제출의 대상이 될 수 있다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초구 서초동의 대법원" loading="lazy" />
+<figcaption>서울 서초구 서초동의 대법원<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 사실조회(사실조회)
 
@@ -98,6 +104,11 @@ lastUpdated: "2026-03-16"
 
 **Zubulake v. UBS Warburg LLC (S.D.N.Y. 2003-2004):** 샤인들린 판사의 5건의 연속 판결은 전자 증거개시의 기초적 원칙을 확립하였으며, 여기에는 소송이 합리적으로 예견되면 잠재적으로 관련된 증거를 보존할 의무, 접근 불가능한 전자 데이터의 복원 비용 배분, 소송 보존 의무의 범위가 포함된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg" alt="서버실. 오늘날 미국 디스커버리의 중심은 전자적으로 저장된 정보(ESI)다" loading="lazy" />
+<figcaption>서버실. 오늘날 미국 디스커버리의 중심은 전자적으로 저장된 정보(ESI)다<span class="credit">BalticServers.com, <a href="https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 증거개시 남용 및 비례성
 
 증거개시 남용은 지속적인 우려사항이었다. 2015년 개정은 현대 증거개시의 증가하는 비용에 대한 대응으로 비례성을 강조하였다. 주요 개혁 내용은 다음과 같다:
@@ -132,6 +143,11 @@ lastUpdated: "2026-03-16"
 
 독일 법원은 "탐색적 증거조사"(fishing expeditions) -- 미지의 증거를 발견하기 위해 광범위하게 구성된 요청 -- 에 해당하는 요청을 일관되게 거부한다. 신청 당사자는 요구하는 문서를 구체적으로 특정하고 그것이 왜 관련되는지를 명확히 해야 한다. BGH 결정 III ZR 163/08 (2009)에서 연방대법원은 ZPO 제142조가 당사자가 아직 입증할 수 없는 주장을 뒷받침하기 위한 문서 제출 요청을 허용하지 않는다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(BGH)" loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH)<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 제3자 증거
 
 **ZPO 제142조 제1항**은 제3자에게도 적용되나, 제3자는 증인에게 적용되는 사유, 즉 직업상 특권 및 자기부죄 방지를 근거로 제출을 거부할 수 있다. 제3자는 과도한 부담도 주장할 수 있다.
@@ -164,6 +180,11 @@ lastUpdated: "2026-03-16"
 
 **Societe Nationale Industrielle Aerospatiale v. U.S. District Court, 482 U.S. 522 (1987):** 미국 연방대법원은 헤이그 증거협약이 미국 법원에서 외국 소송당사자로부터 증거를 확보하기 위한 배타적 수단을 제공하지 않는다고 판시하였다. 법원은 연방민사소송규칙을 직접 적용할 수 있으나, 협약도 하나의 선택지로 고려되어야 한다. 이 판결은 미국과 유럽 접근법 간에 상당한 긴장을 야기하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Evidence_Convention.png/1280px-Evidence_Convention.png" alt="헤이그 증거조사협약(1970) 당사국 지도" loading="lazy" />
+<figcaption>헤이그 증거조사협약(1970) 당사국 지도<span class="credit">L.tak, <a href="https://commons.wikimedia.org/wiki/File:Evidence_Convention.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### EU 증거규정 (Regulation (EU) 2020/1783)
 
 Regulation (EC) No. 1206/2001을 대체하는 현행 증거규정은 EU 회원국 간 증거 조사를 위한 간소화된 절차를 확립한다:
@@ -180,6 +201,11 @@ Regulation (EC) No. 1206/2001을 대체하는 현행 증거규정은 EU 회원�
 **Niderost-Huber v. Switzerland, Application No. 18990/91, Judgment of February 18, 1997:** 재판소는 제6조에 따른 대심적 절차에 대한 권리가 당사자에게 법원에 제출되어 그 판단에 영향을 미칠 수 있는 모든 증거와 의견에 대한 접근을 요구한다고 판시하였다.
 
 **Regner v. Czech Republic [GC], Application No. 35289/11, Judgment of September 19, 2017:** 대재판부는 국가 안보를 이유로 한 증거 공개 제한을 다루며, 비공개가 정당화될 수 있으나 당사자의 이익을 보호하기 위한 충분한 절차적 보장이 존재해야 한다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="스트라스부르 유럽인권재판소의 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU 영업비밀 보호 지침
 

@@ -4,7 +4,8 @@ name: "信息自由：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["媒体法", "行政法", "透明度法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/US_National_Archives_Building.jpg/1280px-US_National_Archives_Building.jpg"
+imageCredit: "David Samuel, <a href=\"https://commons.wikimedia.org/wiki/File:US_National_Archives_Building.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_information"
 lastUpdated: "2026-03-11"
@@ -98,6 +99,11 @@ lastUpdated: "2026-03-11"
 
 **Milner v. Department of the Navy, 562 U.S. 562 (2011)：** 法院将豁免条款2缩限为仅涵盖与内部人事规则和惯例相关的记录，否定了允许在公开可能导致规避法律时扣留信息的更宽泛的"High 2"解释。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="位于华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>位于华盛顿特区的美国最高法院大楼<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 政府信息服务办公室（OGIS）
 
 OGIS由2007年《开放政府法》在国家档案和记录管理局内设立，担任联邦FOIA监察员。OGIS审查机关合规情况，调解请求人与机关之间的争议，并提出政策改进建议。但OGIS的决定属于咨询性质，不具有约束力。
@@ -163,9 +169,19 @@ IFG的收费制度被批评为信息获取的障碍。每次请求可收取高�
 
 **Társaság a Szabadságjogokért v. Hungary（申诉号37374/05，2009年4月14日判决）：** 法院认定匈牙利拒绝一个非政府组织查阅向宪法法院提交的宪法申诉构成对第10条权利的干涉，认定国家在公共利益事项上设置了信息收集障碍。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院大楼<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 欧盟Regulation 1049/2001
 
 关于公众查阅欧洲议会、理事会和委员会文件的Regulation (EC) No 1049/2001规定：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧盟委员会总部所在的布鲁塞尔贝尔莱蒙大楼" loading="lazy" />
+<figcaption>欧盟委员会总部所在的布鲁塞尔贝尔莱蒙大楼<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - 任何欧盟公民或居民有权查阅欧盟机构的文件
 - 三类例外：公共利益（公共安全、国防、国际关系、财政政策、法院诉讼、调查）、隐私和商业利益，以及决策过程的保护

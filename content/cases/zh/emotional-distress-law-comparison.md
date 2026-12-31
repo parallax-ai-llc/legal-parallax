@@ -4,7 +4,8 @@ name: "精神损害：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["侵权法", "精神卫生法", "民事救济"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Kjetil Ree, <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Intentional_infliction_of_emotional_distress"
 lastUpdated: "2026-03-11"
@@ -66,6 +67,11 @@ lastUpdated: "2026-03-11"
 
 **Hustler Magazine, Inc. v. Falwell, 485 U.S. 46 (1988)：**最高法院一致裁定，公众人物不得基于不能被合理解读为陈述事实的讽刺作品获得IIED赔偿。该判决确立了第一修正案要求公众人物IIED原告证明出版物包含在"实际恶意"（明知虚假或对真相漠视）下作出的虚假事实陈述。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Jerry_Falwell_portrait.jpg/1280px-Jerry_Falwell_portrait.jpg" alt="“好色客杂志诉福尔韦尔案”(1988年)原告杰里·福尔韦尔牧师。" loading="lazy" />
+<figcaption>“好色客杂志诉福尔韦尔案”(1988年)原告杰里·福尔韦尔牧师。<span class="credit">Liberty University, <a href="https://commons.wikimedia.org/wiki/File:Jerry_Falwell_portrait.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Snyder v. Phelps, 562 U.S. 443 (2011)：**法院裁定西伯勒浸信会在军人葬礼附近的纠察行为属于第一修正案保护的言论，排除了阵亡士兵父亲提出的IIED索赔。该判决进一步确认涉及公共关切事项的言论享有针对精神损害索赔的特别保护。
 
 ### 过失造成精神痛苦（NIED）
@@ -94,11 +100,21 @@ lastUpdated: "2026-03-11"
 
 第253条第2款规定，在身体、健康、自由或性自主权受到侵害的情况下，可请求合理的金钱赔偿（eine billige Entschädigung in Geld）。值得注意的是，该列举中不包含"精神痛苦"的一般类别——仅当精神痛苦表现为可认定的健康损害（Gesundheitsverletzung）或属于其他列举类别之一时，方可获得救济。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b4/B%C3%BCrgerliches_Gesetzbuch_%282014%29.jpg" alt="现行《德国民法典》(BGB)。" loading="lazy" />
+<figcaption>现行《德国民法典》(BGB)。<span class="credit">Deutscher Taschenbuch Verlag, <a href="https://commons.wikimedia.org/wiki/File:B%C3%BCrgerliches_Gesetzbuch_(2014).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 联邦最高法院参照类似案件确定痛苦抚慰金数额，考虑伤害的严重程度和持续时间、痛苦程度、对生活质量的影响以及被告的过错程度。公开的痛苦抚慰金一览表（Schmerzensgeldtabellen）为典型的赔偿金额提供指引。
 
 ### 惊吓损害（Schockschaden）
 
 Schockschaden学说允许旁观者在得知或目睹近亲属死亡或严重受伤时就所遭受的精神损害获得救济。联邦最高法院要求：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="德国联邦最高法院(BGH)所在地——卡尔斯鲁厄的大公世子宫。" loading="lazy" />
+<figcaption>德国联邦最高法院(BGH)所在地——卡尔斯鲁厄的大公世子宫。<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **亲密关系：**索赔人必须与直接受害人具有密切的个人关系（nahestehende Person）——通常为家庭成员，但联邦最高法院已将其扩展至生活伴侣。
 
@@ -120,6 +136,11 @@ Schockschaden学说允许旁观者在得知或目睹近亲属死亡或严重受�
 
 欧洲人权法院根据第41条对公约违反造成的心理痛苦判决非金钱损害赔偿。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权大楼。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Selmouni v. France（申诉号25803/94，大审判庭1999年7月28日判决）：**法院就警察酷刑造成的严重心理伤害判决500,000法郎非金钱损害赔偿（违反第3条），承认酷刑的情感和心理影响应当获得独立于身体伤害的实质性金钱赔偿。
 
 **Varnava and Others v. Turkey（申诉号16064/90，大审判庭2009年9月18日判决）：**法院对失踪者家庭成员判决非金钱损害赔偿，承认亲属所遭受的长期痛苦和不确定性是一种独特的精神损害形式。
@@ -137,6 +158,11 @@ Schockschaden学说允许旁观者在得知或目睹近亲属死亡或严重受�
 ### GDPR非物质损害
 
 GDPR第82条第1款明确涵盖"非物质损害"，被解释为包括因隐私违规造成的精神痛苦。欧盟法院在Österreichische Post（C-300/21，2023年）案中确认GDPR非物质损害无最低严重性门槛，为因数据泄露产生的焦虑、痛苦和忧虑索赔打开了大门。德国法院持谨慎态度，GDPR相关精神损害赔偿通常在100至5,000欧元之间。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="位于卢森堡的欧盟法院。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

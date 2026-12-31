@@ -4,7 +4,8 @@ name: "Meldepflicht bei Datenpannen: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Verbraucherschutz", "Datenschutzrecht", "Cybersicherheit"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg"
+imageCredit: "BalticServers.com, <a href=\"https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Data_breach"
 lastUpdated: "2026-03-11"
@@ -101,6 +102,11 @@ Die endgültigen Regeln der SEC zu Cybersecurity Risk Management, Strategy, Gove
 - Art, Umfang, Zeitpunkt und wesentliche Auswirkungen des Vorfalls zu beschreiben
 - Jährliche Offenlegung von Cybersicherheits-Risikomanagementprozessen und -Governance vorzunehmen
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="SEC-Hauptsitz in Washington, D.C.; die Regeln von 2023 verlangen die Offenlegung wesentlicher Cybervorfälle binnen vier Geschäftstagen" loading="lazy" />
+<figcaption>SEC-Hauptsitz in Washington, D.C.; die Regeln von 2023 verlangen die Offenlegung wesentlicher Cybervorfälle binnen vier Geschäftstagen<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Versäumnis föderaler Gesetzgebung
 
 Trotz zahlreicher Versuche hat der Kongress kein umfassendes föderales Datenpannen-Meldegesetz erlassen. Der American Data Privacy and Protection Act (ADPPA) passierte 2022 den House Energy and Commerce Committee, kam aber nicht zur vollständigen Abstimmung. Wesentliche Hindernisse umfassen Uneinigkeit über die föderale Verdrängung von Bundesstaatsgesetzen (Industrie befürwortet Verdrängung; Verbraucherverbände lehnen die Schwächung strengerer bundesstaatlicher Standards ab), den Umfang eines privaten Klagerechts und die Behandlung von Bundesstaatsgesetzen wie dem CCPA, die einen umfassenderen Schutz bieten.
@@ -162,6 +168,11 @@ Die Network and Information Security Directive (NIS2), wirksam ab Oktober 2024, 
 - **Vorfallmeldung:** 72 Stunden mit erster Bewertung
 - **Abschlussbericht:** Innerhalb eines Monats mit detaillierter Beschreibung und Bewertung der grenzüberschreitenden Auswirkungen
 - **Sanktionen:** Bis zu 10 Mio. EUR oder 2 % des gesamten weltweiten Jahresumsatzes für wesentliche Einrichtungen
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission" loading="lazy" />
+<figcaption>Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### ePrivacy-Richtlinie 2002/58/EG
 

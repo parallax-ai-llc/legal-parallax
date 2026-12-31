@@ -4,7 +4,8 @@ name: "公共醉酒：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "公共卫生法", "酒精管制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/O%27zapft_is%21_M%C3%BCnchens_5_Jahreszeit_hat_begonnen_-_O%27zapft_is%21_Munich_5_season%2C_the_Oktoberfest_has_begun_%289855483374%29.jpg/1280px-O%27zapft_is%21_M%C3%BCnchens_5_Jahreszeit_hat_begonnen_-_O%27zapft_is%21_Munich_5_season%2C_the_Oktoberfest_has_begun_%289855483374%29.jpg"
+imageCredit: "Heribert Pohl, <a href=\"https://commons.wikimedia.org/wiki/File:O%27zapft_is!_M%C3%BCnchens_5_Jahreszeit_hat_begonnen_-_O%27zapft_is!_Munich_5_season,_the_Oktoberfest_has_begun_(9855483374).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Public_intoxication"
 lastUpdated: "2026-03-11"
@@ -72,6 +73,11 @@ lastUpdated: "2026-03-11"
 
 **Robinson v. California，370 U.S. 660（1962年）：**最高法院裁定加利福尼亚州将"吸毒成瘾"定为刑事犯罪的法规违反了第八修正案禁止残酷和非常规刑罚的规定。法院裁定，将一种身份或状态而非行为入罪构成残酷和非常规的刑罚。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="在Powell v. Texas案(1968年)中维持公共醉酒处罚的美国联邦最高法院。" loading="lazy" />
+<figcaption>在Powell v. Texas案(1968年)中维持公共醉酒处罚的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Powell v. Texas，392 U.S. 514（1968年）：**法院拒绝将Robinson原则扩展到公共醉酒。在5比4的裁决中，多数意见（Marshall大法官）认为被告受到处罚的不是"酗酒者"的"身份"，而是"在醉酒状态下出现在公共场所"的"行为"。然而，提供第五票的White大法官的协同意见对裁定作了狭义限制，并留下了起诉一名别无选择只能在公共场所出现的无家可归酗酒者可能违反第八修正案的可能性。
 
 ### 统一酒精中毒和醉酒治疗法（1971年）
@@ -133,6 +139,11 @@ lastUpdated: "2026-03-11"
 
 德国法院适用原因自由行为（actio libera in causa）理论，对故意醉酒以实施犯罪或在预见犯罪的情况下醉酒的被告追究完全责任：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="位于卡尔斯鲁厄的德国联邦最高法院(BGH)。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院(BGH)。<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **联邦最高法院，2004年9月22日判决（5 StR 296/04）：**法院重申了原因自由行为理论，裁定一名知道自己醉酒后会变得暴力而仍然饮酒的被告可就后续暴力行为承担完全责任。
 
 ### 公共秩序条款
@@ -147,6 +158,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权法院
 
 **第5条第1款第e项——拘留"酗酒者"：**欧洲人权法院允许合法拘留"酗酒者"作为剥夺自由的法定理由之一。但法院对此施加了重大保障：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Witold Litwa v. Poland（申请编号26629/95，2000年3月21日判决）：**法院确立，第5条第1款第e项中的"酗酒者"不仅限于处于临床酗酒状态的人，还延伸至因酒精影响而其行为对公共秩序或自身构成威胁的人。但拘留须符合比例原则且须在适当的设施中进行——优先选择"醒酒中心"而非警察看守所。
 

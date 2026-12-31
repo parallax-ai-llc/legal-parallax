@@ -4,7 +4,8 @@ name: "死刑制度：グローバルサウス法比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "人権法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg"
+imageCredit: "Stefan Schäfer, Lich, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Capital_punishment"
 lastUpdated: "2026-03-17"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-17"
 
 死刑の2年間の執行猶予（死刑缓期二年执行、sixing huanqi liangnian zhixing、「死緩」）は中国独自の制度である。刑法第50条は、死刑の執行猶予を宣告された受刑者が2年間の期間中に故意犯罪を犯さなければ刑が無期懲役に減軽されると規定している。受刑者が顕著な功績を挙げた場合には15〜20年の有期懲役に減軽され得る。第9次改正は、特に巨額の汚職事件について、裁判所が無期懲役への減軽後に減刑または仮釈放ができない旨を同時に決定できる規定を追加した（第383条第4項）。実際には、死刑の執行猶予の大多数が減軽に至り、「死緩」は事実上無期懲役と同等のものとなっている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supreme_People%27s_Court_in_Beijing.jpg/1280px-Supreme_People%27s_Court_in_Beijing.jpg" alt="2007年以降すべての死刑判決を審査してきた北京の最高人民法院" loading="lazy" />
+<figcaption>2007年以降すべての死刑判決を審査してきた北京の最高人民法院<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Supreme_People%27s_Court_in_Beijing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 執行方法と秘密性
 
 中国は1997年の刑法改正および最高人民法院令第7号（2008年）による薬物注射の推進を受けて、主要な執行方法を銃殺（枪决、qiangjue）から薬物注射（注射死刑、zhushe sixing）へと移行した。薬物注射設備を備えた移動式執行車両（流动执行车、liudong zhixing che）が、固定の執行施設がない地域で使用されている。死刑執行統計は国家秘密保護法（保守国家秘密法、2010年改正）第9条に基づき国家秘密に分類されたままである。対話基金会、コーネル大学世界死刑センター、およびアムネスティ・インターナショナルが部分的なデータ、情報提供者の情報、およびメディアモニタリングに基づく推定を提供しており、中国の年間処刑数を一貫して数千件としている。
@@ -54,6 +60,11 @@ lastUpdated: "2026-03-17"
 死刑適用に関する最高裁判所の枠組みはBachan Singh v. State of Punjab (1980) 2 SCC 684の画期的判決に基づいている。同判決は憲法第14条、第19条および第21条のもとで死刑の合憲性を維持しつつ、「代替的選択肢が疑いなく排除される最も稀な中の最も稀な事例」においてのみ科されるべきであると確立した。サルカリア判事の多数意見は、加重事由（例：計画性、極度の残虐性、被害者の脆弱性、反社会的または忌まわしい性質）と減軽事由（例：若年、精神状態、更生の可能性、前科なし）を衡量する均衡テストを確立した。
 
 最高裁判所はMachhi Singh v. State of Punjab (1983) 3 SCC 470において、死刑に値する事例を類型化しようと試みた：（1）犯行の態様（極めて残虐、猟奇的、悪魔的）；（2）動機（完全な堕落と卑劣さを示す）；（3）反社会的または社会的に忌まわしい性質；（4）規模（被害者数、地域社会への影響）；（5）被害者の人格（児童、無力者、保護対象者）。これらの指針にもかかわらず、国立法科大学デリー校のProject 39Aによる実証的研究は、裁判官の好み、地域差、法的代理の質に基づき同様の状況にある被告人が異なる判決を受けるという顕著な不整合を記録している。Project 39Aの「インド死刑報告書」（2016年）は、死刑囚の74.1%が経済的に脆弱な背景の出身であり、76%が下位カースト（ダリット、OBC）または宗教的少数者であることを明らかにした。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Supreme_Court_of_India_02.jpg/1280px-Supreme_Court_of_India_02.jpg" alt="バチャン・シン判決（1980年）で死刑を「最もまれなケースの中でもまれなケース」に限定したインド最高裁判所" loading="lazy" />
+<figcaption>バチャン・シン判決（1980年）で死刑を「最もまれなケースの中でもまれなケース」に限定したインド最高裁判所<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 近年の執行
 
@@ -87,6 +98,11 @@ lastUpdated: "2026-03-17"
 
 廃止は1996年憲法（第11条：「すべての人は生命に対する権利を有する」）および1997年刑法改正法105号で確固たるものとなり、死刑は最高刑としての無期懲役に置き換えられた。約453名の死刑囚の刑が減軽された。世論調査では一貫して復活支持が60〜70%を示しているが、憲法的保護は3分の2の議会多数を要する憲法改正を必要とし、いかなる政党もこれを追求していない。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Constitutional_Court_of_South_Africa_-_Foyer.jpg/1280px-Constitutional_Court_of_South_Africa_-_Foyer.jpg" alt="最初の重要判決S v Makwanyane（1995年）で死刑を廃止した南アフリカ憲法裁判所のロビー" loading="lazy" />
+<figcaption>最初の重要判決S v Makwanyane（1995年）で死刑を廃止した南アフリカ憲法裁判所のロビー<span class="credit">Ossewa, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa_-_Foyer.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ラテンアメリカ
 
 ### ブラジル：根深い廃止
@@ -117,6 +133,11 @@ lastUpdated: "2026-03-17"
 
 憲法裁判所は決定第2-3/PUU-V/2007号において薬物犯罪に対する死刑の合憲性を支持し、第28A条（生命に対する権利）を第28J条第2項（制限条項：権利は「他者の権利と自由の承認と尊重を保証し、道徳、宗教的価値、安全および民主的社会における公序の考慮に基づく正当な要求を満たす目的のためにのみ」法律で定められた制限に服する）と合わせて読み、整合すると認定した。裁判所はインドネシア憲法における生命に対する権利が絶対的ではなく、欧州条約のより強固な保護と区別されることを指摘した。しかし、裁判所は処刑前の死刑囚収監期間に最低10年間の待機期間を義務付け、2024年には政府が新KUHP（新刑法典）の規定の見直しを待って処刑のモラトリアムを発表した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Pemandangan_pesisir_selatan_Nusakambangan.jpg/1280px-Pemandangan_pesisir_selatan_Nusakambangan.jpg" alt="死刑が執行されるインドネシアの刑務所島ヌサカンバンガンの南岸" loading="lazy" />
+<figcaption>死刑が執行されるインドネシアの刑務所島ヌサカンバンガンの南岸<span class="credit">Tyo Satriany, <a href="https://commons.wikimedia.org/wiki/File:Pemandangan_pesisir_selatan_Nusakambangan.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### フィリピン：廃止・復活の循環
 
 フィリピンの死刑に関する揺れは世界的にも特異である。1987年憲法（第III章第19条第1項）は「過度の罰金を科してはならず、残虐な、品位を傷つけるまたは非人道的な刑罰を科してはならない。また、国会が今後凶悪犯罪に関するやむを得ない理由により規定しない限り、死刑を科してはならない」と規定した。共和国法第7659号（1993年）は殺人、強姦、誘拐、薬物密売、および横領を含む凶悪犯罪に対し死刑を復活させた。1999年から2006年の間にフィリピンは薬物注射により7名を処刑した（最初はレオ・エチェガライ、1999年。最高裁判所のPeople v. Echegaray, G.R. No. 117472, 1996の判決で共和国法第7659号の合憲性が支持された後）。
@@ -125,11 +146,21 @@ lastUpdated: "2026-03-17"
 
 ドゥテルテ政権（2016年〜2022年）下で、下院は薬物関連犯罪に対する死刑復活法案（下院法案4727号）を可決したが（2017年3月）、上院は行動を起こさなかった。マルコス政権は復活を優先しておらず、個別の議員が復活法案を提出し続けている。フィリピンは共和国法第9346号の実施枠組みのもとで2007年にICCPR第二選択議定書（廃止を目的とする）を批准しており、復活に対する国際法上の障害を生じさせている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Batasang_Pambansa_Plenary_Hall.jpg/1280px-Batasang_Pambansa_Plenary_Hall.jpg" alt="死刑復活が繰り返し議論されてきたフィリピン下院本会議場" loading="lazy" />
+<figcaption>死刑復活が繰り返し議論されてきたフィリピン下院本会議場<span class="credit">Congress of the Philippines, <a href="https://commons.wikimedia.org/wiki/File:Batasang_Pambansa_Plenary_Hall.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 比較分析
 
 ### 廃止の軌跡
 
 グローバルサウスは廃止が線形的でも不可逆的でもないことを示している。南アフリカはアパルトヘイト後の憲法変革を通じて廃止を達成した。ブラジルの廃止は現代の人権運動に先立つ深い歴史的根源を有する。コロンビアは進行中の武力紛争にもかかわらず1世紀以上前に死刑を廃止した。メキシコは2005年に憲法上の廃止を行った。フィリピンは廃止、復活、再廃止を経験した。中国は死刑対象犯罪を削減したが廃止に向かう軌跡は見られない。インドは死刑を維持しているがめったに執行しない。ナイジェリアは法律上維持しつつ事実上のモラトリアムを遵守している。インドネシアは主に薬物犯罪について積極的に執行している。これらの多様な軌跡は、すべての国家が必然的に廃止に向かうという目的論的想定に異議を投じている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Capital_punishment_in_the_world.png/1280px-Capital_punishment_in_the_world.png" alt="世界各国の死刑制度の状況を示す地図" loading="lazy" />
+<figcaption>世界各国の死刑制度の状況を示す地図<span class="credit">Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Capital_punishment_in_the_world.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 憲法的枠組み
 

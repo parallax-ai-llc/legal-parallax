@@ -4,7 +4,8 @@ name: "集体救济与团体诉讼：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "民事诉讼"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/38/Volkswagen_-_Dieselgate_Doppelganger_image.jpg"
+imageCredit: "Filip Frid, <a href=\"https://commons.wikimedia.org/wiki/File:Volkswagen_-_Dieselgate_Doppelganger_image.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Collective_redress"
 lastUpdated: "2026-03-16"
@@ -87,6 +88,11 @@ CAFA通过确立以下标准扩大了联邦法院对集体诉讼的管辖权：�
 
 **Wal-Mart Stores, Inc. v. Dukes, 564 U.S. 338 (2011)：** 法院提高了共同性标准，要求集体请求权"依赖于"能够在集体范围内解决的"共同争点"。法院撤销了由150万名沃尔玛女性员工组成的集体的认证，认定数千家门店中裁量性雇佣决策未呈现充分的共同问题。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="黄昏时分的美国最高法院大楼" loading="lazy" />
+<figcaption>美国最高法院在Wal-Mart Stores, Inc. v. Dukes案（2011年）中收紧了第23条规则的共同性要件，撤销了对150万名员工集团的认证。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Epic Systems Corp. v. Lewis, 584 U.S. 497 (2018)：** 法院裁定，要求个别程序的仲裁协议根据Federal Arbitration Act可强制执行，即使它们实际上阻止了集体诉讼参与。这一裁决大幅减少了劳动和消费者领域集体诉讼的可用性。
 
 **TransUnion LLC v. Ramirez, 594 U.S. 413 (2021)：** 只有遭受具体损害的集体成员才具有Article III诉讼资格。法院将已认证集体从8,185名成员减少到1,853名，强化了即使在已认证集体中也需要个别化损害分析的要求。
@@ -111,6 +117,11 @@ CAFA通过确立以下标准扩大了联邦法院对集体诉讼的管辖权：�
 
 Kapitalanleger-Musterverfahrensgesetz（KapMuG）于2005年颁布，专门为资本市场争议提供示范案件程序。当至少十名个别原告提出涉及相同事实或法律问题的索赔时，法院可以选定一个示范案件（Musterverfahren）优先确定共同问题。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Deutsche_Telekom_Zentrale_Bonn.jpg/1280px-Deutsche_Telekom_Zentrale_Bonn.jpg" alt="波恩德国电信总部入口" loading="lazy" />
+<figcaption>《资本市场示范诉讼法》（KapMuG）程序因德国电信投资者诉讼而设立，2005年至2024年间约1.7万件请求在该程序中合并审理。<span class="credit">Kalligraf, <a href="https://commons.wikimedia.org/wiki/File:Deutsche_Telekom_Zentrale_Bonn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **程序：** 从原告中选出一名示范原告（Musterklager）。示范案件对共同问题的裁定约束所有待决的个别案件（Aussetzungsbeschlüsse）。示范案件裁定后，个别案件恢复审理以确定个别问题（因果关系、损害赔偿）。
 
 **Deutsche Telekom示范案件（2005-2024）：** 约17,000件个别投资者索赔根据KapMuG合并处理。经过近二十年跨越多级法院的诉讼，该案例展示了示范案件方法的优势（高效解决共同问题）和劣势（极长的持续时间）。
@@ -118,6 +129,11 @@ Kapitalanleger-Musterverfahrensgesetz（KapMuG）于2005年颁布，专门为资
 ### 示范确认之诉（Musterfeststellungsklage）
 
 **ZPO第606-614条：** 自2018年11月1日生效，Musterfeststellungsklage允许合格消费者组织（在UKlaG登记册中列出的qualifizierte Einrichtungen）就影响至少50名消费者的共同事实和法律问题寻求确认判决，消费者在由联邦司法办公室（Bundesamt für Justiz）维护的公开索赔登记册（Klageregister）中登记。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Geb%C3%A4ude_Oberlandesgericht_Braunschweig.jpg/1280px-Geb%C3%A4ude_Oberlandesgericht_Braunschweig.jpg" alt="不伦瑞克州高等法院大楼" loading="lazy" />
+<figcaption>2018年德国消费者组织联合会（vzbv）对大众汽车提起的首例示范确认之诉由不伦瑞克州高等法院审理，并于2020年以约8.3亿欧元达成和解。<span class="credit">UB.Esser, <a href="https://commons.wikimedia.org/wiki/File:Geb%C3%A4ude_Oberlandesgericht_Braunschweig.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **主要特点：**
 - **组织起诉资格：** 只有合格消费者组织可以提起诉讼；个别消费者作为受影响方登记。
@@ -145,6 +161,11 @@ Kapitalanleger-Musterverfahrensgesetz（KapMuG）于2005年颁布，专门为资
 ### 欧盟Directive 2020/1828代表诉讼指令
 
 该指令于2020年11月25日通过，转化截止日期为2023年6月25日（自2023年6月25日起适用），是欧盟为在所有成员国建立集体救济最低标准所作出的最全面努力。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="斯特拉斯堡欧洲议会全体会议厅" loading="lazy" />
+<figcaption>欧洲议会和理事会于2020年11月25日通过《代表人诉讼指令》，该指令自2023年6月25日起适用。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **适用范围（第2条）：** 该指令涵盖为保护消费者集体利益而提起的代表诉讼，领域包括消费者保护、数据保护（GDPR）、金融服务、旅游、能源、电信、环境、健康和乘客权利。适用范围通过引用附件一中的欧盟法律文件清单来界定，该清单可由欧盟委员会更新。
 

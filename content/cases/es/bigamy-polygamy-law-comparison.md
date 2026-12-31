@@ -4,7 +4,8 @@ name: "Bigamia y Poligamia: Un Análisis Jurídico Comparado"
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Derecho Penal", "Derecho de Familia", "Libertad Religiosa"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Group_of_polygamists_in_the_Utah_Penitentiary_LCCN2002709525.jpg/1280px-Group_of_polygamists_in_the_Utah_Penitentiary_LCCN2002709525.jpg"
+imageCredit: "Library of Congress, <a href=\"https://commons.wikimedia.org/wiki/File:Group_of_polygamists_in_the_Utah_Penitentiary_LCCN2002709525.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bigamy"
 lastUpdated: "2026-03-11"
@@ -40,6 +41,11 @@ La disposición criminaliza: (1) a una persona casada que contraiga otro matrimo
 
 **Constitutional Court Decision 2009헌바17 (26 de febrero de 2015):** En una decisión histórica por 7 votos contra 2, el Tribunal Constitucional declaró inconstitucional la criminalización del adulterio (간통죄) bajo el Article 241, sosteniendo que violaba el derecho a la autodeterminación sexual y el derecho a la privacidad. El Tribunal razonó que la sanción penal era un medio desproporcionado para proteger la fidelidad conyugal en la sociedad moderna, particularmente dados los cambios en la igualdad de género y las actitudes sociales.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="Edificio del Tribunal Constitucional de Corea en Seúl" loading="lazy" />
+<figcaption>El Tribunal Constitucional de Corea, en Jongno-gu (Seúl), controla la constitucionalidad de las leyes.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **Impacto en la Bigamia:** La decisión del Tribunal preservó específicamente la prohibición de la bigamia, distinguiendo entre el interés del estado en proteger la institución del matrimonio monógamo (que justifica sanciones penales) y el interés del estado en hacer cumplir la fidelidad sexual dentro del matrimonio (que no lo justifica).
 
 ### Contexto Histórico
@@ -63,6 +69,11 @@ El requisito de monogamia de Corea tiene raíces tanto en el derecho tradicional
 Los 50 estados criminalizan la bigamia, aunque las sanciones y la aplicación varían enormemente:
 
 **Reynolds v. United States, 98 U.S. 145 (1878):** La decisión fundacional de la Corte Suprema sobre poligamia confirmó la Ley Federal Anti-Bigamia de 1862 (Morrill Act) frente a una impugnación bajo la Cláusula de Libre Ejercicio por George Reynolds, miembro de la Iglesia de Jesucristo de los Santos de los Últimos Días. La opinión del Presidente del Tribunal Waite estableció la distinción "creencia-acción": "Las leyes se hacen para el gobierno de las acciones, y aunque no pueden interferir con las meras creencias y opiniones religiosas, sí pueden hacerlo con las prácticas."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/38/George_Reynolds_%28LDS%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" alt="Retrato de George Reynolds" loading="lazy" />
+<figcaption>George Reynolds, secretario de Brigham Young, cuya condena por bigamia confirmó la Corte Suprema en Reynolds v. United States (1878), rechazando la defensa de libertad religiosa.<span class="credit">Young Men's Mutual Improvement Association, <a href="https://commons.wikimedia.org/wiki/File:George_Reynolds_(LDS).JPG">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Desarrollos Modernos
 
@@ -127,6 +138,11 @@ En 2018, el grupo parlamentario CDU/CSU propuso legislación que prohibiera expl
 ### Tribunal Europeo de Derechos Humanos
 
 **Article 12 -- Derecho a Contraer Matrimonio:** "Hombres y mujeres en edad de casarse tienen derecho a contraer matrimonio y a fundar una familia, según las leyes nacionales que regulen el ejercicio de este derecho." La frase "según las leyes nacionales" otorga a los estados un amplio margen de apreciación para definir el matrimonio.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Sede del Tribunal Europeo de Derechos Humanos en Estrasburgo" loading="lazy" />
+<figcaption>El Edificio de los Derechos Humanos en Estrasburgo, sede del Tribunal Europeo de Derechos Humanos.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Bibi v. United Kingdom (Application No. 19628/92, Decisión de la Comisión de 29 de junio de 1992):** La Comisión Europea de Derechos Humanos sostuvo que la prohibición de la poligamia no violaba el Article 12 ni el Article 8, ya que el derecho a contraer matrimonio no incluye el derecho a contraer un matrimonio polígamo cuando el derecho interno lo prohíbe.
 

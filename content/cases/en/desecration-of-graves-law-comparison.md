@@ -4,7 +4,8 @@ name: "Desecration of Graves: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Cultural Heritage Law", "Funerary Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/J%C3%BCdischer_Friedhof_Worms-4277.jpg/1280px-J%C3%BCdischer_Friedhof_Worms-4277.jpg"
+imageCredit: "Dietrich Krieger, <a href=\"https://commons.wikimedia.org/wiki/File:J%C3%BCdischer_Friedhof_Worms-4277.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Desecration"
 lastUpdated: "2026-03-11"
@@ -46,6 +47,11 @@ South Korea's criminal provisions on grave desecration are located in Chapter 18
 ### Cultural Heritage Protections
 
 The Cultural Heritage Protection Act (문화재보호법) provides additional protections for burial sites of historical or archaeological significance. Royal tombs from the Joseon Dynasty (조선왕릉), many of which are designated UNESCO World Heritage Sites, receive the highest level of protection. The Act prohibits unauthorized excavation, alteration, or damage to designated cultural heritage sites, with penalties of up to seven years' imprisonment or fines of up to seventy million KRW.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/UNESCO_World_Heritage%2C_Royal_Tombs_of_the_Joseon_Dynasty.jpg/1280px-UNESCO_World_Heritage%2C_Royal_Tombs_of_the_Joseon_Dynasty.jpg" alt="The Royal Tombs of the Joseon Dynasty, a UNESCO World Heritage Site protected as cultural heritage" loading="lazy" />
+<figcaption>The Royal Tombs of the Joseon Dynasty, a UNESCO World Heritage Site protected as cultural heritage<span class="credit">Jeon Han, <a href="https://commons.wikimedia.org/wiki/File:UNESCO_World_Heritage,_Royal_Tombs_of_the_Joseon_Dynasty.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### Funeral and Burial Act
 
@@ -118,6 +124,11 @@ Germany addresses grave desecration through Section 168 of the Strafgesetzbuch (
 
 The desecration of Jewish cemeteries has been a recurring problem in Germany, with significant legal and political implications. The Central Council of Jews in Germany (Zentralrat der Juden in Deutschland) has documented persistent incidents. In a notable 2021 case in Geilenkirchen, perpetrators who desecrated Jewish graves with Nazi symbols were convicted under both Section 168 (grave desecration) and Section 130 StGB (Volksverhetzung, incitement to hatred), receiving combined sentences of over three years' imprisonment. The prosecution emphasized the interconnection between grave desecration and Holocaust memory, arguing that such acts constitute an attack on democratic values.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Freudental_judenfriedhof_gesch%C3%A4ndet_1.jpg/1280px-Freudental_judenfriedhof_gesch%C3%A4ndet_1.jpg" alt="Overturned gravestones at the Jewish cemetery in Freudental, Baden-Württemberg" loading="lazy" />
+<figcaption>Overturned gravestones at the Jewish cemetery in Freudental, Baden-Württemberg<span class="credit">Zacharias L., <a href="https://commons.wikimedia.org/wiki/File:Freudental_judenfriedhof_gesch%C3%A4ndet_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Denkmalschutzrecht (Monument Protection Law)
 
 German Länder (federal states) maintain separate monument protection laws (Denkmalschutzgesetze) that provide additional protections for historically significant burial sites. These laws require permits for any excavation or modification of protected sites and impose administrative penalties for violations. The protection extends to medieval church graveyards, war cemeteries (Kriegsgräber), and prehistoric burial mounds.
@@ -125,6 +136,11 @@ German Länder (federal states) maintain separate monument protection laws (Denk
 ### War Graves (Kriegsgräbergesetz)
 
 The Act on the Maintenance of War Graves (Gesetz über die Erhaltung der Gräber der Opfer von Krieg und Gewaltherrschaft, Gräbergesetz) of 1965 provides special protection for graves of victims of war and tyranny. The Volksbund Deutsche Kriegsgräberfürsorge e.V. (German War Graves Commission) maintains approximately 832 war cemeteries in 46 countries. Desecration of war graves carries both criminal penalties under Section 168 StGB and administrative consequences under the Gräbergesetz.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Bitburg_%28Eifel%29%3B_Soldatenfriedhof_und_Kriegsgr%C3%A4berst%C3%A4tte_Kolmesh%C3%B6he_a.jpg/1280px-Bitburg_%28Eifel%29%3B_Soldatenfriedhof_und_Kriegsgr%C3%A4berst%C3%A4tte_Kolmesh%C3%B6he_a.jpg" alt="The Kolmeshöhe war cemetery in Bitburg, protected under the German War Graves Act" loading="lazy" />
+<figcaption>The Kolmeshöhe war cemetery in Bitburg, protected under the German War Graves Act<span class="credit">Colling-architektur, <a href="https://commons.wikimedia.org/wiki/File:Bitburg_(Eifel);_Soldatenfriedhof_und_Kriegsgr%C3%A4berst%C3%A4tte_Kolmesh%C3%B6he_a.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## ECHR & EU
 
@@ -137,6 +153,11 @@ The ECHR has addressed grave desecration through multiple Convention articles:
 **Elli Poluhas Dödsbo v. Sweden (Application No. 61564/00, 2006):** The Court addressed the state's refusal to allow the exhumation and relocation of a deceased husband's remains at the widow's request. While finding no violation, the Court confirmed that matters relating to burial and the treatment of remains fall within the scope of Article 8.
 
 **Sabanchiyeva and Others v. Russia (Application No. 38450/05, 2013):** The Court found a violation of Article 8 where Russian authorities refused to return the bodies of suspected militants to their families for burial. The Court emphasized that the right to bury one's dead is an aspect of the right to respect for private and family life.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="The courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The courtroom of the European Court of Human Rights in Strasbourg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU Framework Decision 2008/913/JHA
 

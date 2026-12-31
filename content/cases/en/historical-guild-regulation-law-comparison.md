@@ -4,7 +4,8 @@ name: "Guild and Merchant Regulation: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Commercial Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_%28waardijns%29_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg/1280px-Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_%28waardijns%29_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg"
+imageCredit: "Rembrandt, <a href=\"https://commons.wikimedia.org/wiki/File:Rembrandt_-_De_Staalmeesters-_het_college_van_staalmeesters_(waardijns)_van_het_Amsterdamse_lakenbereidersgilde_-_Google_Art_Project.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Guild"
 lastUpdated: "2026-03-16"
@@ -111,6 +112,11 @@ Guilds emerged in Western Europe from the 11th century onward as towns revived a
 
 **Craft guilds (Zunft, métier, mystery)**: Associations organizing practitioners of a specific trade -- weavers, goldsmiths, bakers, tanners, etc. Craft guilds controlled entry through the apprenticeship system, set quality standards, regulated prices and working hours, and limited competition. By the 13th-14th centuries, craft guilds had largely supplanted merchant guilds as the primary form of economic organization in most European cities.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Grand_Place%2C_Zunfth%C3%A4user%2C_S%C3%BCdwest.JPG/1280px-Grand_Place%2C_Zunfth%C3%A4user%2C_S%C3%BCdwest.JPG" alt="Guild houses on the Grand-Place in Brussels." loading="lazy" />
+<figcaption>Guild houses on the Grand-Place in Brussels.<span class="credit">Christoph Radtke, <a href="https://commons.wikimedia.org/wiki/File:Grand_Place,_Zunfth%C3%A4user,_S%C3%BCdwest.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### The Apprenticeship System
 
 Guild regulation centered on the three-tier hierarchy of apprentice, journeyman (Geselle, compagnon), and master:
@@ -134,6 +140,11 @@ English commercial regulation developed through a combination of guild charters,
 ### Livery Companies and Urban Regulation
 
 The London livery companies -- the Mercers, Grocers, Drapers, Fishmongers, Goldsmiths, and others -- held royal charters granting monopoly control over their respective trades within the City of London. The Goldsmiths' Company's assay and hallmarking function (dating from 1300, under a statute of Edward I) established quality standards for precious metals that continue to this day. The livery companies controlled apprenticeship, quality, and market access, and collectively governed the City of London through the Court of Common Council.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Goldsmiths%27_Hall_2024-05-15.jpg/1280px-Goldsmiths%27_Hall_2024-05-15.jpg" alt="Goldsmiths' Hall in the City of London, home of one of the oldest livery companies." loading="lazy" />
+<figcaption>Goldsmiths' Hall in the City of London, home of one of the oldest livery companies.<span class="credit">Matt Brown, <a href="https://commons.wikimedia.org/wiki/File:Goldsmiths%27_Hall_2024-05-15.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### The Statute of Artificers (1563)
 

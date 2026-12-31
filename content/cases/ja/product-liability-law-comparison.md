@@ -4,7 +4,8 @@ name: "製造物責任：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["不法行為法", "消費者保護", "製品安全"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg"
+imageCredit: "Sitacuisses, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Product_liability"
 lastUpdated: "2026-03-11"
@@ -136,6 +137,11 @@ ProdSG（2011年）は、一般製品安全に関するEU指令2001/95/ECを国�
 
 1985年7月25日の欠陥製品に対する責任に関する加盟国の法律、規則、および行政規定の接近に関する理事会指令85/374/EECは、EU全域の基礎的な製造物責任枠組みを確立した。主要規定：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg" alt="欧州委員会本部が置かれたブリュッセルのベルレモン・ビル。" loading="lazy" />
+<figcaption>欧州委員会本部が置かれたブリュッセルのベルレモン・ビル。<span class="credit">EmDee, <a href="https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **無過失責任（第1条）：** 「生産者はその製品の欠陥によって引き起こされた損害について責任を負う。」
 
 **欠陥の定義（第6条）：** 全ての事情を考慮して、人が期待する権利を有する安全性を提供しない場合に製品は欠陥を有する。
@@ -152,6 +158,11 @@ ProdSG（2011年）は、一般製品安全に関するEU指令2001/95/ECを国�
 | Skov v. Bilka (C-402/03) | 2006 | 指令は立証責任に関する国内規則を排除しない |
 | Boston Scientific (C-503/13, C-504/13) | 2015 | 既知の欠陥率を有するグループに属する製品は、個々の製品の欠陥を証明せずに欠陥として分類され得る |
 | Veedfald v. Århus Amtskommune (C-203/99) | 2002 | 指令はサービスの提供に使用される製品に適用される |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="ルクセンブルクの欧州連合司法裁判所。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 新製造物責任指令 (EU) 2024/2853
 

@@ -4,7 +4,8 @@ name: "偽情報規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["メディア法", "選挙法", "デジタルガバナンス"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/A_stack_of_newspapers_%28cropped%29.jpg"
+imageCredit: "Daniel R. Blume from Orange County, California, USA, <a href=\"https://commons.wikimedia.org/wiki/File:A_stack_of_newspapers_(cropped).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Disinformation"
 lastUpdated: "2026-03-11"
@@ -120,6 +121,11 @@ DSA（Regulation 2022/2065）は主にシステミックリスクの枠組みを
 
 **第36条（危機対応）：** 欧州委員会は公共の安全または公衆衛生に影響する特別の状況（例えば、パンデミック、武力紛争）において、VLOPに緊急措置を講じることを要求することができる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg" alt="欧州委員会本部が置かれるブリュッセルのベルレモン・ビル" loading="lazy" />
+<figcaption>欧州委員会本部が置かれるブリュッセルのベルレモン・ビル<span class="credit">EmDee, <a href="https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 強化版偽情報に関する行動規範（2022年）
 
 主要プラットフォームおよび広告主を含む44の署名者が署名した2022年の強化版行動規範は、DSAの下で共同規制の枠組みを創設している。主なコミットメントは以下を含む。
@@ -146,6 +152,11 @@ Regulation (EU) 2024/1689（AI法）第50条第4項は、ディープフェイ�
 **Salov v. Ukraine (Application No. 65518/01, Judgment of September 6, 2005)：** 裁判所は、選挙中に大統領候補に関する虚偽の情報を配布したことによるウクライナの有罪判決が第10条に違反すると認定した。裁判所は、各国は選挙の公正性を保護するために虚偽情報の流布を制限し得るが、刑事制裁は均衡的でなければならず、「虚偽情報」の定義は十分に明確でなければならないと判示した。
 
 **Magyar Kétfarkú Kutya Párt v. Hungary (Application No. 201/17, Grand Chamber Judgment of January 20, 2020)：** 大法廷は、市民が無効票を撮影・共有することを可能にするモバイルアプリケーションを運営した政党に対するハンガリーの制裁が第10条に違反すると認定した。判決はデジタルツールの政治参加における重要性と、選挙中の制限を狭く限定する必要性を強調した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 健康偽情報
 
@@ -189,6 +200,11 @@ AI生成の偽情報の出現は各法域にわたり収斂的な対応を促し
 ### 選挙の公正性
 
 全ての法域が選挙偽情報を一般的な偽情報よりも強力な規制を正当化する特に重大な懸念として認識している。韓国の公職選挙法およびEUのEDAPは選挙関連の虚偽情報を特に対象としている。米国の州レベルのディープフェイク法は主に選挙の文脈に焦点を当てている。ドイツは選挙期間中に注意を強化しつつ一般的な枠組みを適用している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/2021_storming_of_the_United_States_Capitol_09.jpg/1280px-2021_storming_of_the_United_States_Capitol_09.jpg" alt="選挙が盗まれたという虚偽の主張に煽られた2021年1月6日の米議会議事堂襲撃" loading="lazy" />
+<figcaption>選挙が盗まれたという虚偽の主張に煽られた2021年1月6日の米議会議事堂襲撃<span class="credit">Tyler Merbler, <a href="https://commons.wikimedia.org/wiki/File:2021_storming_of_the_United_States_Capitol_09.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 年表
 

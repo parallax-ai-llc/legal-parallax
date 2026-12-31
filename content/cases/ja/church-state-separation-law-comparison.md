@@ -4,7 +4,8 @@ name: "政教分離：多法域間法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["宗教法", "憲法", "人権"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/National_Archives_of_the_United_States_-_Bill_of_Rights.jpg/1280px-National_Archives_of_the_United_States_-_Bill_of_Rights.jpg"
+imageCredit: "Runner1928, <a href=\"https://commons.wikimedia.org/wiki/File:National_Archives_of_the_United_States_-_Bill_of_Rights.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Separation_of_church_and_state"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 
 韓国の政教分離の枠組みは、憲法（대한민국 헌법）第20条に根ざしており、2つの基本的な保障を定めている：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Myeongdong_Cathedral_2.jpg/1280px-Myeongdong_Cathedral_2.jpg" alt="ソウルの明洞聖堂" loading="lazy" />
+<figcaption>韓国憲法第20条は信教の自由を保障し国教を認めないと定め、カトリック・プロテスタント・仏教などが共存する多宗教社会の枠組みとなっている。<span class="credit">kallerna, <a href="https://commons.wikimedia.org/wiki/File:Myeongdong_Cathedral_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **第20条第1項（종교의 자유）:** 「すべての国民は、信教の自由を享有する。」この規定は、宗教的信念を持つ自由、礼拝、遵守、実践、教授を通じて宗教を表明する自由、及び宗教を持たず又は実践しない自由を包含する。
 
 **第20条第2項（정교분리）:** 「国教は認められず、宗教と政治は分離される。」（국교는 인정되지 아니하며, 종교와 정치는 분리된다。）この規定は、国教の設立を明示的に禁止し、宗教的権力と政府的権力の制度的分離を命じている。
@@ -41,6 +47,11 @@ lastUpdated: "2026-03-11"
 ### 憲法裁判所の判例
 
 **憲法裁判所決定2010Hun-Ba430（2013年）―仏教従軍牧師事件:** 憲法裁判所は、仏教、プロテスタント、カトリックの従軍牧師を軍の将校として任命することを含む軍の従軍牧師制度を合憲と判断し、この制度は民間の宗教施設へのアクセスが制限されている軍人の信教の自由を保護する正当な目的に資するとした。裁判所は比例性分析を適用し、複数の信仰の牧師が任命されているため、この制度は特定の宗教に対する国家の支持には当たらないと判断した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="ソウルの憲法裁判所庁舎" loading="lazy" />
+<figcaption>憲法裁判所は2010憲バ430決定（2013年）で、複数宗教による軍宗将校制度を合憲と判断した。<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **憲法裁判所決定2001Hun-Ma687（2007年）―宗教教育事件:** 裁判所は、政府補助金を受けている私立学校における義務的な宗教教育の合憲性を検討した。裁判所は、私立宗教学校が教育の自由（第31条）及び信教の自由（第20条第1項）を享有する一方で、生徒の消極的信教の自由――宗教教育を受けることを強制されない権利――も保護されなければならないと判示した。裁判所は、宗教教育に反対する生徒のための代替授業が提供されなければならないと判断した。
 
@@ -89,6 +100,11 @@ lastUpdated: "2026-03-11"
 | Kennedy v. Bremerton | 2022 | Lemonテストを歴史的慣行アプローチに置換 |
 | 303 Creative LLC v. Elenis | 2023 | 宗教的信念に反する表現の制作を拒否する言論の自由の権利 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>連邦最高裁判所は Everson v. Board of Education（1947年）から Kennedy v. Bremerton School District（2022年）に至るまで、国教樹立禁止条項の解釈を繰り返し見直してきた。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 非課税措置
 
 宗教団体はIRC Section 501(c)(3)に基づき連邦所得税が免除されている。連邦最高裁判所はWalz v. Tax Commission, 397 U.S. 664 (1970)においてこの免除の合憲性を支持し、教会への課税は免除よりも大きな絡み合いを生じさせると判示した。宗教団体は、他の501(c)(3)団体とは異なり、IRSへの年次Form 990情報申告書の提出を義務付けられていない。
@@ -109,6 +125,11 @@ lastUpdated: "2026-03-11"
 
 ドイツの政教モデルの最も特徴的な要素は教会税（Kirchensteuer）であり、徴税対象の宗教共同体の登録会員の所得税に対する8%（バイエルン州及びバーデン・ヴュルテンベルク州）又は9%（その他の州）の付加税である。この税は国の税務当局が徴収し、宗教共同体に移転される。2023年には、教会税はカトリック教会とプロテスタント教会の合計で約130億ユーロを生み出した。納税者は、市民登録局又は裁判所で宗教共同体からの脱退（Kirchenaustritt）を正式に宣言することにより教会税の支払いを停止することができ、この手続きは劇的に加速している――2022年だけで約90万人が二大教会を脱退した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/K%C3%B6lner_Dom_nachts_2013.jpg/1280px-K%C3%B6lner_Dom_nachts_2013.jpg" alt="夜のケルン大聖堂" loading="lazy" />
+<figcaption>ケルン大司教区など教会税を徴収する教会の登録信者は、所得税の8%または9%を教会税として納め、これは国の税務当局が徴収する。<span class="credit">Thomas Wolf, www.foto-tw.de, <a href="https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_nachts_2013.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### 公法上の法人の地位
 
 ドイツの主要な宗教共同体は、公法上の法人（Körperschaften des öffentlichen Rechts）の地位を有しており、教会税の徴収権、特定の公務員規定の免除、特別な労働法規定（労使関係における「第三の道」）、及び公立学校での宗教教育を提供する権利を含む特権を付与されている。連邦憲法裁判所は、BVerfGE 102, 370 (2000)において、宗教共同体がその規模や公的活動の範囲にかかわらず、永続性と組織構造を示せば公法上の法人の地位を取得しうることを確認した。
@@ -120,6 +141,11 @@ lastUpdated: "2026-03-11"
 ### 十字架判決
 
 **BVerfGE 93, 1 (1995) ― Kruzifix-Beschluss:** 連邦憲法裁判所は、すべての公立学校の教室に十字架の掲示を義務付けるバイエルン州の条例が、基本法第4条に基づく非キリスト教徒の生徒の信教の自由を侵害すると判示した。この判決は、特にバイエルン州で多大な公的論争を引き起こし、具体的な異議申立てがあった場合にのみ十字架の撤去を認める妥協的規定につながった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="カールスルーエの連邦憲法裁判所庁舎" loading="lazy" />
+<figcaption>連邦憲法裁判所は1995年の十字架決定（BVerfGE 93, 1）で、教室への十字架設置を義務づけたバイエルン州の規定を違憲とした。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 連邦憲法裁判所の判例
 
@@ -134,6 +160,11 @@ lastUpdated: "2026-03-11"
 ### 裁量余地
 
 欧州人権裁判所は、欧州の伝統の多様性を反映し、政教関係の決定における国家の広い裁量余地を一貫して認めてきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所庁舎" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所は、宗教団体との関係のあり方について各国に広い評価の余地を認めている。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Lautsi v. Italy (Application No. 30814/06, Grand Chamber, March 18, 2011):** 大法廷は小法廷の判断を覆し、イタリアの公立学校の教室における十字架の掲示は、議定書第1号第2条（教育を受ける権利）をECHR第9条と合わせて読んでも違反しないと判示した。裁判所は、十字架は「本質的に受動的なシンボル」であり、そのような伝統を維持するかどうかの決定は裁量余地の範囲内にあるとした。
 

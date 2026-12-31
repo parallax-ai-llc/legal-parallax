@@ -4,7 +4,8 @@ name: "계약 위반: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["계약법", "상법", "구제 수단"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Frankfurt_am_Main%2C_Gerechtigkeitsbrunnen_--_2015_--_6735.jpg/1280px-Frankfurt_am_Main%2C_Gerechtigkeitsbrunnen_--_2015_--_6735.jpg"
+imageCredit: "Dietmar Rabich, <a href=\"https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Gerechtigkeitsbrunnen_--_2015_--_6735.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Breach_of_contract"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-11"
 
 대법원은 이행청구와 손해배상의 관계를 명확히 하여, 일부 이행이 이루어진 경우 채권자는 나머지 채무의 이행청구와 본질적 위반에 따른 계약 해제 중 선택할 수 있으나, 일부 이행이 채권자에게 무가치한 경우가 아닌 한 양자를 동시에 청구할 수 없다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동 대법원 청사" loading="lazy" />
+<figcaption>서울 서초구의 대법원 청사. 한국 민사·형사 사건의 최종심 법원이다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 법적 체계
@@ -95,6 +101,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일의 계약 위반법은 2002년 1월 1일 시행된 채무법현대화(Schuldrechtsmodernisierung)에 의해 포괄적으로 개혁되었다. 이 개혁은 이전의 분절된 접근법을 BGB 제280조에 따른 통합적 Pflichtverletzung(의무 위반) 개념으로 대체하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(BGH)" loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH). 민사·형사 사건의 최고 법원이다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **BGB 제280조 제1항 -- 일반 손해배상 청구:** "채무자가 채무관계에서 발생하는 의무를 위반한 경우, 채권자는 그로 인해 발생한 손해의 배상을 청구할 수 있다. 이는 채무자가 의무 위반에 대해 귀책사유가 없는 경우에는 적용되지 않는다." 이 규정은 위반에서 발생하는 모든 손해배상 청구의 통합적 기초를 확립한다.
 
@@ -155,6 +166,11 @@ PECL 제9장 및 DCFR 제3편은 대륙법과 보통법 접근법을 종합하�
 ### Brussels I Regulation -- 집행
 
 Brussels I Regulation (개정) No 1215/2012는 EU 회원국 간 계약상 판결의 승인 및 집행을 규율한다. 제36조는 회원국에서 내려진 판결이 특별한 절차 없이 다른 회원국에서 승인되도록 규정한다. 제39조는 집행 선언 없이 집행을 가능하게 하여, 계약적 구제의 국경 간 집행을 간소화한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소. 모든 회원국에 적용되는 EU법을 해석한다.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

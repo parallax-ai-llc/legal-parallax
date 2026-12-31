@@ -4,7 +4,8 @@ name: "外交特権と保護：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史"
 occupation: ["法制史", "比較法", "国際法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg/1280px-Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg"
+imageCredit: "Hans Holbein the Younger, <a href=\"https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Diplomatic_immunity"
 lastUpdated: "2026-03-16"
@@ -34,6 +35,11 @@ lastUpdated: "2026-03-16"
 EA 7（バビロンのブルナ・ブリアシュ2世からアクエンアテンへ）は、エジプトの支配下にあったカナンにおけるバビロニア商人（外交代理者としても機能した）の殺害について痛烈に抗議している：「カナンはあなたの国であり、その王たちはあなたの臣下である。あなたの国で私は強奪された。彼らの責任を問い、彼らが奪った金の賠償をせよ。」商人/使節の安全と主権者の名誉および義務との等置は、接受国がその領域内の外国代表者の安全に責任を負うという原則を示している。
 
 ヒッタイト＝エジプト条約（紀元前1259年頃）はハットゥシリ3世とラメセス2世の間で締結され、使者や外交使節を含む両国間を移動する者の保護に関する具体的規定を含んでいた。条約の引渡し条項は逃亡者の返還を定めたが、返還された者は処罰されてはならないという但し書き付きであった――国際的な境界を越える者の保護に関する注目すべき初期の事例である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Amarna_Akkadian_letter.png" alt="アッカド語楔形文字のアマルナ文書。前14世紀にエジプトと近東の君主が交わした外交書簡の一部。" loading="lazy" />
+<figcaption>アッカド語楔形文字のアマルナ文書。前14世紀にエジプトと近東の君主が交わした外交書簡の一部。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Amarna_Akkadian_letter.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### エジプトの外交儀礼
 
@@ -116,6 +122,11 @@ Emmerich de VattelはLe Droit des Gens（1758年）において、近代以前�
 英国政府の対応は、大使特権保護法（Act for Preserving the Privileges of Ambassadors and other Public Ministers of Foreign Princes and States、7 Ann. c. 12, 1708年）であり、国際法の歴史において最も重要な制定法の一つである。この法律は、大使およびその使用人に対する「すべての令状、手続、訴訟」を「完全に無効」と宣言し、大使またはその随員を訴え、逮捕し、拘禁した者に刑罰（罰金と禁固）を科した。法律の前文は、そのような保護が「万民法および国家間のすべての通商と通信の基本規則に合致する」と述べた。
 
 アン女王はピョートル帝に正式な謝罪と法律の写しを届けるために特別使節団をモスクワに派遣し、この侵害がいかに深刻に扱われたかを示した。この法律は単なる国内立法としてだけでなく、慣習国際法の表明としても重要であり、コモン・ロー法域における同様の制定法のモデルとなった。これには英国の外交関係法（Diplomatic Relations Act 1964）と米国の外交関係法（Diplomatic Relations Act 1978）が含まれる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6c/Andrey_Artamonovich_Matveev.jpg" alt="1708年にロンドンで債務により逮捕され、外交特権法制定の契機となったロシア大使アンドレイ・マトヴェーエフ。" loading="lazy" />
+<figcaption>1708年にロンドンで債務により逮捕され、外交特権法制定の契機となったロシア大使アンドレイ・マトヴェーエフ。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Andrey_Artamonovich_Matveev.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 判例法の展開
 

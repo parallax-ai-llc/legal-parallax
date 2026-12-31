@@ -4,7 +4,8 @@ name: "Marriage Law: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Family Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Van_Eyck_-_Arnolfini_Portrait.jpg/1280px-Van_Eyck_-_Arnolfini_Portrait.jpg"
+imageCredit: "Jan van Eyck, <a href=\"https://commons.wikimedia.org/wiki/File:Van_Eyck_-_Arnolfini_Portrait.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marriage_law"
 lastUpdated: "2026-03-16"
@@ -65,6 +66,11 @@ Under cum manu marriage, the wife lost her connection to her natal family and be
 
 **Property**: Under sine manu marriage, the spouses' property remained separate. The wife's dos (dowry), provided by her family, was managed by the husband during marriage but had to be returned upon divorce (actio rei uxoriae, later reformed by Justinian into the actio ex stipulatu). The husband could make gifts to the wife donatio propter nuptias (gifts on account of marriage), paralleling the dowry.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Lato_breve_di_sarcofago_con_scena_di_Dextrarum_Iunctio_%28Inv._8648%29._Palazzo_Altemps_-FG.jpg/1280px-Lato_breve_di_sarcofago_con_scena_di_Dextrarum_Iunctio_%28Inv._8648%29._Palazzo_Altemps_-FG.jpg" alt="A Roman sarcophagus panel showing the dextrarum iunctio, the joining of right hands at a wedding (Palazzo Altemps, Rome)." loading="lazy" />
+<figcaption>A Roman sarcophagus panel showing the dextrarum iunctio, the joining of right hands at a wedding (Palazzo Altemps, Rome).<span class="credit">Fabrizio Garrisi, <a href="https://commons.wikimedia.org/wiki/File:Lato_breve_di_sarcofago_con_scena_di_Dextrarum_Iunctio_(Inv._8648)._Palazzo_Altemps_-FG.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### Divorce
 
 Roman divorce was remarkably free. Either spouse could unilaterally dissolve the marriage by repudium (notice of divorce), without cause and without judicial proceedings. Augustus's Lex Iulia de Adulteriis (18 BCE) imposed some procedural requirements (notice before seven witnesses), and Christian emperors from Constantine onward attempted to restrict divorce, but it remained relatively accessible throughout the classical period. The contrast with medieval Christian indissolubility is stark.
@@ -74,6 +80,11 @@ Roman divorce was remarkably free. Either spouse could unilaterally dissolve the
 The Lex Iulia de Maritandis Ordinibus (18 BCE) and the Lex Papia Poppaea (9 CE) imposed penalties on the unmarried and childless (including restrictions on inheritance capacity) and rewards for married persons with children (the ius trium liberorum, granting various privileges to those with three children). These laws, motivated by Augustus's concern over declining citizen birth rates, represented an extraordinary state intervention into private marriage decisions and were much resented, as Tacitus reports (Annales 3.25).
 
 Susan Treggiari's *Roman Marriage: Iusti Coniuges from the Time of Cicero to the Time of Ulpian* (1991) is the standard modern treatment.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Statue-Augustus.jpg/1280px-Statue-Augustus.jpg" alt="The Augustus of Prima Porta, statue of Rome's first emperor (Vatican Museums)." loading="lazy" />
+<figcaption>The Augustus of Prima Porta, statue of Rome's first emperor (Vatican Museums).<span class="credit">Till Niermann, <a href="https://commons.wikimedia.org/wiki/File:Statue-Augustus.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## East Asian Law
 
@@ -163,6 +174,11 @@ Coverture was partially mitigated by equity: the Court of Chancery recognized th
 ### Lord Hardwicke's Act (1753)
 
 The Marriage Act 1753 (26 Geo. II, c. 33), commonly known as Lord Hardwicke's Act, ended the canonical doctrine of clandestine marriage in England by requiring all marriages (except Jewish and Quaker ceremonies) to be performed by an Anglican clergyman, after banns or by license, in the parish church, and in the presence of witnesses, on pain of voidness. This was the first English statute requiring a specific ceremony for a valid marriage.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Philip_Yorke%2C_1st_Earl_of_Hardwicke_by_Michael_Dahl.jpg/1280px-Philip_Yorke%2C_1st_Earl_of_Hardwicke_by_Michael_Dahl.jpg" alt="Philip Yorke, 1st Earl of Hardwicke, Lord Chancellor and sponsor of the Marriage Act 1753." loading="lazy" />
+<figcaption>Philip Yorke, 1st Earl of Hardwicke, Lord Chancellor and sponsor of the Marriage Act 1753.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Philip_Yorke,_1st_Earl_of_Hardwicke_by_Michael_Dahl.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Reform
 

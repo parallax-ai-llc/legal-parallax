@@ -4,7 +4,8 @@ name: "地方分権と地方自治：グローバルサウス法比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "地方自治法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Maravanthe_Gram_Panchayat_Office.jpg/1280px-Maravanthe_Gram_Panchayat_Office.jpg"
+imageCredit: "Rohan Pinto, <a href=\"https://commons.wikimedia.org/wiki/File:Maravanthe_Gram_Panchayat_Office.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Decentralization"
 lastUpdated: "2026-03-17"
@@ -144,6 +145,11 @@ lastUpdated: "2026-03-17"
 
 **デサ・アダット（慣習村）：** 村落法第96条は、起源の権利（hak asal usul）に基づくデサ・アダットの設立に関するコミュニティの権利を認め、慣習規範、共有地管理および慣習法に基づく紛争解決に関する権限を付与している。2024年時点で、デサ・アダットの実施は限定的であり、バリのみが2019年州条例第4号により約1,493のデサ・アダットに法人格を付与し、正式な行政村であるデサ・ディナスと並んで包括的にデサ・アダットを承認している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Balai_Desa_Pendarungan.jpg/1280px-Balai_Desa_Pendarungan.jpg" alt="インドネシアの村役場（バライ・デサ）。2014年の村落法は各デサに独自の予算を与える" loading="lazy" />
+<figcaption>インドネシアの村役場（バライ・デサ）。2014年の村落法は各デサに独自の予算を与える<span class="credit">Wafi immortality, <a href="https://commons.wikimedia.org/wiki/File:Balai_Desa_Pendarungan.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### フィリピン：地方自治法典とバランガイ統治
 
 地方自治法典（共和国法第7160号、1991年）はアジアで最も包括的な地方分権法の一つであり、4つのレベルの地方政府――州、市、町、バランガイ――に権限を移譲している。
@@ -159,6 +165,11 @@ lastUpdated: "2026-03-17"
 - **Mandanas v. Ochoa (G.R. No. 199802, 2018)：** 最高裁判所はIRAの基礎を内国歳入庁の徴収だけでなく、すべての国税を含むべきであると判示し、2022年以降IRAを年間約2,000億ペソ増加させた。裁判所は地方自治法典の「国内歳入税」への言及が関税およびその他の国税徴収を包含すると判示した。
 
 **住民組織およびNGOの参加：** 地方自治法典第34条〜第36条は地方自治体に住民組織およびNGOの設立・運営を促進し、地方の特別機関（地方開発評議会、学校委員会、保健委員会、平和秩序評議会）への代表を確保することを求めている。地方開発評議会の委員の少なくとも4分の1はNGOおよび住民組織から選出されなければならない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/West_Rembo_Barangay_Hall_in_Taguig_City.jpg/1280px-West_Rembo_Barangay_Hall_in_Taguig_City.jpg" alt="フィリピン・タギッグ市のバランガイ（最小自治単位）庁舎" loading="lazy" />
+<figcaption>フィリピン・タギッグ市のバランガイ（最小自治単位）庁舎<span class="credit">Typhoonseeker, <a href="https://commons.wikimedia.org/wiki/File:West_Rembo_Barangay_Hall_in_Taguig_City.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

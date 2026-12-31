@@ -4,7 +4,8 @@ name: "Control de Exportacion de Armas: Un Analisis Juridico Comparado"
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Military Law", "International Trade Law", "Foreign Policy"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/A_Polish_K9_howitzer_fires_an_artillery_round_during_a_live_fire_demonstration.jpg/1280px-A_Polish_K9_howitzer_fires_an_artillery_round_during_a_live_fire_demonstration.jpg"
+imageCredit: "Staff Sgt. Matthew Foster, <a href=\"https://commons.wikimedia.org/wiki/File:A_Polish_K9_howitzer_fires_an_artillery_round_during_a_live_fire_demonstration.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arms_industry"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ South Korea's defense export surge has been concentrated in several high-profile
 
 The United States maintains the world's most complex and far-reaching arms export control regime, structured around two parallel systems.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="El Capitolio de los Estados Unidos, sede del Congreso, en Washington D. C." loading="lazy" />
+<figcaption>El Capitolio de los Estados Unidos, sede del Congreso, en Washington D. C.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Arms Export Control Act (AECA, 22 U.S.C. Section 2751 et seq.) and ITAR:** The AECA authorizes the President to control the export and import of defense articles and defense services. The International Traffic in Arms Regulations (ITAR, 22 C.F.R. Parts 120-130) implement the AECA, establishing the United States Munitions List (USML) and licensing procedures administered by the State Department's Directorate of Defense Trade Controls (DDTC).
 
 **Export Administration Regulations (EAR):** The Commerce Department's Bureau of Industry and Security (BIS) administers controls on dual-use items under the Export Control Reform Act of 2018 (ECRA, 50 U.S.C. Section 4811 et seq.). The Commerce Control List (CCL) identifies controlled items and applicable reasons for control (national security, foreign policy, nonproliferation, anti-terrorism).
@@ -99,6 +105,11 @@ Congress has a 30-day review period (15 days for NATO members and certain allies
 ### Marco juridico
 
 Germany's arms export control system reflects the country's historical sensitivity to military exports and its constitutional commitment to peace (Article 26 GG, which declares preparations for aggressive war unconstitutional).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Leopard_2A6_Klietz_2018.jpg/1280px-Leopard_2A6_Klietz_2018.jpg" alt="Un carro de combate alemán Leopard 2A6; sus exportaciones han sido durante años la prueba de los restrictivos principios alemanes de exportación." loading="lazy" />
+<figcaption>Un carro de combate alemán Leopard 2A6; sus exportaciones han sido durante años la prueba de los restrictivos principios alemanes de exportación.<span class="credit">Ministerie van Defensie, <a href="https://commons.wikimedia.org/wiki/File:Leopard_2A6_Klietz_2018.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Kriegswaffenkontrollgesetz (KrWaffKontrG -- War Weapons Control Act):** This Act implements Article 26(2) of the Grundgesetz, which provides that weapons designed for warfare may be manufactured, transported, or marketed only with permission from the Federal Government. The Act establishes a licensing requirement for the production, acquisition, transfer, and transport of war weapons listed in the War Weapons List (Kriegswaffenliste).
 
@@ -159,6 +170,11 @@ The ATT, adopted by the UN General Assembly on April 2, 2013, and entering into 
 The ECHR has addressed arms export responsibility in limited but significant contexts:
 
 **Stichting Mothers of Srebrenica v. Netherlands (Application No. 65542/12, 2013):** While primarily addressing UN immunity, the case raised questions about state responsibility for failing to prevent arms reaching parties in armed conflicts. The Court declared the application inadmissible but the broader issue of state complicity through arms transfers remains an evolving area of jurisprudence.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Luxembourg_Ratifies_the_Arms_Trade_Treaty_2014.jpg/1280px-Luxembourg_Ratifies_the_Arms_Trade_Treaty_2014.jpg" alt="Luxemburgo deposita en 2014 ante las Naciones Unidas su ratificación del Tratado sobre el Comercio de Armas." loading="lazy" />
+<figcaption>Luxemburgo deposita en 2014 ante las Naciones Unidas su ratificación del Tratado sobre el Comercio de Armas.<span class="credit">controlarms, <a href="https://commons.wikimedia.org/wiki/File:Luxembourg_Ratifies_the_Arms_Trade_Treaty_2014.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 National courts in EU member states have increasingly been asked to review arms export decisions. The UK Court of Appeal in Campaign Against Arms Trade v. Secretary of State for International Trade [2019] EWCA Civ 1020 ruled that the UK government had acted unlawfully by failing to properly assess whether Saudi Arabia had committed violations of international humanitarian law in Yemen before approving arms export licenses.
 

@@ -4,7 +4,8 @@ name: "密輸：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "関税法", "通商法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Cigarette_smuggling_with_a_book.JPG/1280px-Cigarette_smuggling_with_a_book.JPG"
+imageCredit: "High Contrast, <a href=\"https://commons.wikimedia.org/wiki/File:Cigarette_smuggling_with_a_book.JPG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Smuggling"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の密輸法は関税法（관세법）に基盤を置き、主要な刑事規定は第269条から第271条に定められている。同法は物品の密輸（第269条から第270条）と関税の逋脱（第270条）を区別し、薬物密輸はより厳格な麻薬類管理に関する法律（마약류관리법）の適用を受ける。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/2025-10-22_06.09.10_Incheon_Airport_Regional_Customs.jpg/1280px-2025-10-22_06.09.10_Incheon_Airport_Regional_Customs.jpg" alt="仁川空港税関。密輸は関税法により処罰される。" loading="lazy" />
+<figcaption>仁川空港税関。密輸は関税法により処罰される。<span class="credit">Choikwangmo25, <a href="https://commons.wikimedia.org/wiki/File:2025-10-22_06.09.10_Incheon_Airport_Regional_Customs.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 **第269条――物品の密輸：** 第269条第1項は関税法第241条に基づく関税申告なしに物品を輸入することを禁止している。第269条第2項は適法な関税通関を経ずに物品を輸入した者を5年以下の懲役、または関税額もしくは当該物品の価額のいずれか低い額の10倍に相当する罰金に処すると規定している。
 
@@ -67,6 +73,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 米国は関税法、刑法、出入国管理法、および物質固有の法律にまたがる相互に連結した連邦法の網を通じて密輸に対処している。主要な規定には18 U.S.C. Section 545（物品密輸）、18 U.S.C. Section 554（米国からの物品密輸）、19 U.S.C. Section 1595a（関税没収）、および8 U.S.C. Section 1324（外国人密輸）が含まれる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Processing_at_the_San_Ysidro_Port_of_Entry_%2846030740341%29.jpg/1280px-Processing_at_the_San_Ysidro_Port_of_Entry_%2846030740341%29.jpg" alt="メキシコ国境サンイシドロ入国港の米国税関・国境警備局(CBP)職員。" loading="lazy" />
+<figcaption>メキシコ国境サンイシドロ入国港の米国税関・国境警備局(CBP)職員。<span class="credit">CBP Photography, <a href="https://commons.wikimedia.org/wiki/File:Processing_at_the_San_Ysidro_Port_of_Entry_(46030740341).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **18 U.S.C. Section 545――米国への物品密輸：** この法律は、送り状に記載されるべき物品を故意に密輸しまたは秘密裏に持ち込むこと、法律に反して商品を輸入すること、および輸入後にかかる商品を受領、隠匿、購入、販売、またはその輸送を促進することを犯罪としている。有罪判決は最大20年の懲役および／または罰金を伴い、回収された商品の没収を含む。
 
@@ -109,6 +120,11 @@ lastUpdated: "2026-03-11"
 
 ドイツの密輸法は租税通則法（Abgabenordnung, AO）に根ざしており、密輸を租税および関税犯罪の一種として扱っている。主要な規定は第370条（租税・関税逋脱）、第372条（禁止違反）、第373条（職業的、暴力的、または組織的密輸）、および第374条（関税逋脱）である。さらに滞在法（Aufenthaltsgesetz, AufenthG）に人の密輸に関する規定がある。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/81/Bundesarchiv_Bild_183-25607-0001%2C_Grenzkontrollpunkt_Marienborn%2C_Zollkontrolle.jpg" alt="マリエンボルン国境検問所での税関検査(ドイツ連邦公文書館写真)。" loading="lazy" />
+<figcaption>マリエンボルン国境検問所での税関検査(ドイツ連邦公文書館写真)。<span class="credit">Peter Heinz Junge, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-25607-0001,_Grenzkontrollpunkt_Marienborn,_Zollkontrolle.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **第370条AO――関税逋脱（Steuerhinterziehung）：** ドイツの関税刑法における基本犯罪であり、第370条は虚偽の情報提供、課税対象品の申告懈怠、またはその他の方法で国から正当な関税収入を奪うことによる関税の逋脱を犯罪としている。基本刑は最大5年の懲役または罰金である。特に重大な場合――例えば逋脱額が5万ユーロを超える場合や公務員がその職位を利用して犯した場合――には刑が6か月から10年の懲役に加重される。
 
 **第372条AO――禁止違反（Bannbruch）：** この規定は、関税が逋脱されたか否かにかかわらず、法定の禁止または制限に違反して物品を輸入または輸出することを犯罪としている。輸出入禁止、許認可要件、または割当制限の対象となる物品に適用される。
@@ -146,6 +162,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 欧州連合の密輸対策法体制は二つのレベルで運用されている：加盟国の刑法を調和させるEU立法と、執行措置を制約する欧州人権条約（ECHR）の判例法である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Frontex_HQ_Warsaw_Spire_office_complex_Warsaw.jpg/1280px-Frontex_HQ_Warsaw_Spire_office_complex_Warsaw.jpg" alt="ワルシャワの欧州国境沿岸警備機関(Frontex)本部。" loading="lazy" />
+<figcaption>ワルシャワの欧州国境沿岸警備機関(Frontex)本部。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Frontex_HQ_Warsaw_Spire_office_complex_Warsaw.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **指令2002/90/EC――無許可の入国、通過、および滞在の幇助の定義：** この指令はすべてのEU加盟国に対し、出入国管理法に違反する加盟国への無許可入国または通過の意図的な幇助、ならびに金銭的利益を目的とする無許可滞在の幇助を犯罪化することを要求している。重要なことに、入国または通過（滞在ではない）を幇助する際の人道的援助を刑事責任から免除することを許容するが義務付けてはいない。
 

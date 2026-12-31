@@ -4,7 +4,8 @@ name: "地理的表示の保護：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "知的財産"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Blick_von_Ch%C3%A2tillon-sur-Marne_%C3%BCber_die_Weinberge_der_Champagne_01.jpg/1280px-Blick_von_Ch%C3%A2tillon-sur-Marne_%C3%BCber_die_Weinberge_der_Champagne_01.jpg"
+imageCredit: "JensKunstfreund, <a href=\"https://commons.wikimedia.org/wiki/File:Blick_von_Ch%C3%A2tillon-sur-Marne_%C3%BCber_die_Weinberge_der_Champagne_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Geographical_indication"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-16"
 ### 保護製品
 
 韓国の著名なGIは以下の通りである：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Boseong_Green_Tea_Field.jpg/1280px-Boseong_Green_Tea_Field.jpg" alt="宝城の茶畑。宝城緑茶は2002年に韓国初の地理的表示として登録された。" loading="lazy" />
+<figcaption>宝城の茶畑。宝城緑茶は2002年に韓国初の地理的表示として登録された。<span class="credit">Jakob Reichmann, <a href="https://commons.wikimedia.org/wiki/File:Boseong_Green_Tea_Field.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | 製品 | 地域 | 保護の種類 |
 |------|------|------------|
@@ -121,6 +127,11 @@ lastUpdated: "2026-03-16"
 
 バイエルン純粋令（1516年のバイエルンビール純粋法）および国の暫定ビール法（Vorläufiges Biergesetz）はドイツビールのGI保護と相互作用している。Bayerisches BierのPGI登録には純粋令の原材料制限（水、麦芽、ホップおよび酵母）の遵守が求められており、伝統的な品質規制と地理的表示保護の相乗効果を生み出している。PGI仕様書はまた、ビールがバイエルン州内で完全に醸造されることを要求している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Reinheitsgebot.jpg/330px-Reinheitsgebot.jpg" alt="1516年のバイエルンのビール純粋令（Reinheitsgebot）。" loading="lazy" />
+<figcaption>1516年のバイエルンのビール純粋令（Reinheitsgebot）。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Reinheitsgebot.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### EU GI規則の枠組み
@@ -148,7 +159,17 @@ CJEUはGI保護の範囲を解釈する広範な判例法を発展させてき�
 
 **Consorzio del Prosciutto di Parma v. Asda Stores（Case C-108/01、2003年）：** 裁判所は、品質の維持とトレーサビリティの確保に必要であり、製品仕様書に規定されている場合には、PDO名称は製品が生産地域内でスライスおよび包装されることを要求し得ると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Prosciutto_di_Parma%2C_Italia.jpg/1280px-Prosciutto_di_Parma%2C_Italia.jpg" alt="原産地での切り分けと包装を求めた原産地呼称保護（PDO）のプロシュット・ディ・パルマ（C-108/01）。" loading="lazy" />
+<figcaption>原産地での切り分けと包装を求めた原産地呼称保護（PDO）のプロシュット・ディ・パルマ（C-108/01）。<span class="credit">Naturpuur, <a href="https://commons.wikimedia.org/wiki/File:Prosciutto_di_Parma,_Italia.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Feta――Commission v. Germany and Denmark（併合事件C-465/02およびC-466/02、2005年）：** CJEUがギリシャチーズの「Feta」のPDO登録を支持し、「feta」が普通名称になったとするドイツとデンマークの主張を退けた画期的な事件。裁判所は、消費パターン、表示慣行、および「Feta」とギリシャの原産地との関連の強さに基づく欧州委員会の評価を尊重した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Feta_Cheese.jpg/1280px-Feta_Cheese.jpg" alt="欧州連合司法裁判所がギリシャの原産地呼称として認めたフェタチーズ（C-465/02、C-466/02）。" loading="lazy" />
+<figcaption>欧州連合司法裁判所がギリシャの原産地呼称として認めたフェタチーズ（C-465/02、C-466/02）。<span class="credit">JJ Harrison, <a href="https://commons.wikimedia.org/wiki/File:Feta_Cheese.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
 
 **Scotch Whisky Association v. Klotz（Case C-44/17――Queso Manchego、2019年）：** 実際にはQueso Manchego（Case C-614/17）として判断され、裁判所は、PDOの想起が言語的な参照のみならず図像的表示（画像）の使用によっても生じ得ると判示した。ただし、その画像が合理的に注意深いヨーロッパの消費者の心にPDO製品との直接的な結びつきを想起させ得る場合に限られる。
 

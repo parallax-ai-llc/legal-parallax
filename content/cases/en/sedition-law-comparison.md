@@ -4,7 +4,8 @@ name: "Sedition: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "National Security", "Free Speech"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Alien_and_Sedition_Acts_%281798%29.png/1280px-Alien_and_Sedition_Acts_%281798%29.png"
+imageCredit: "United States Federal Government, <a href=\"https://commons.wikimedia.org/wiki/File:Alien_and_Sedition_Acts_(1798).png\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sedition"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Sedition — the incitement of resistance to or insurrection against the lawful 
 ### Statutory Framework
 
 South Korea addresses sedition and sedition-adjacent offenses through two principal legislative instruments: the Criminal Act (형법) and the National Security Act (국가보안법). The two statutes overlap significantly, but the National Security Act imposes broader liability by criminalizing expression and association that need not involve any use or advocacy of force.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="The National Assembly Building in Yeouido, Seoul. Troops were sent to the Assembly during the December 2024 martial-law declaration, the basis of the insurrection prosecutions." loading="lazy" />
+<figcaption>The National Assembly Building in Yeouido, Seoul. Troops were sent to the Assembly during the December 2024 martial-law declaration, the basis of the insurrection prosecutions.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Criminal Act — Insurrection Offenses (Articles 87-90):**
 
@@ -77,7 +83,17 @@ On December 3, 2024, President Yoon Suk Yeol declared emergency martial law, cla
 
 The United States has a long and contentious history with sedition legislation, punctuated by periods in which the government used sedition laws to suppress political dissent during times of perceived national crisis.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/94/Eugene_Debs_speech_in_Canton.jpg" alt="Eugene V. Debs speaking in Canton, Ohio, in 1918; the speech led to his conviction under the Espionage Act, upheld in Debs v. United States (1919)." loading="lazy" />
+<figcaption>Eugene V. Debs speaking in Canton, Ohio, in 1918; the speech led to his conviction under the Espionage Act, upheld in Debs v. United States (1919).<span class="credit">James V. McCann, a U.S. Army soldier who attended the speech as an agent of the…, <a href="https://commons.wikimedia.org/wiki/File:Eugene_Debs_speech_in_Canton.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Alien and Sedition Acts (1798):** The Sedition Act of 1798, enacted by the Federalist-controlled Congress during the Quasi-War with France, made it a crime to publish "false, scandalous, and malicious writing" against the government or its officials. The Act was used to prosecute newspaper editors critical of President John Adams. It expired in 1801 and was never renewed, though it cast a long shadow over American free speech jurisprudence. Thomas Jefferson pardoned all those convicted under the Act upon taking office.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/2021_storming_of_the_United_States_Capitol_DSC09254-2_%2850820534063%29_%28retouched%29.jpg/1280px-2021_storming_of_the_United_States_Capitol_DSC09254-2_%2850820534063%29_%28retouched%29.jpg" alt="The January 6, 2021 attack on the U.S. Capitol, which led to seditious conspiracy convictions under 18 U.S.C. § 2384." loading="lazy" />
+<figcaption>The January 6, 2021 attack on the U.S. Capitol, which led to seditious conspiracy convictions under 18 U.S.C. § 2384.<span class="credit">Tyler Merbler from USA, <a href="https://commons.wikimedia.org/wiki/File:2021_storming_of_the_United_States_Capitol_DSC09254-2_(50820534063)_(retouched).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Espionage Act of 1917 and Sedition Act of 1918:** The Sedition Act of 1918 amended the Espionage Act to criminalize "disloyal, profane, scurrilous, or abusive language" about the government, Constitution, military, or flag during wartime. More than 2,000 people were prosecuted, including Socialist Party leader Eugene V. Debs, who was sentenced to ten years for an anti-war speech. The Supreme Court upheld the conviction in Debs v. United States, 249 U.S. 211 (1919). The Sedition Act was repealed in 1920.
 
@@ -133,6 +149,11 @@ On January 20, 2025, President Donald Trump commuted the sentences of the convic
 ### Constitutional and Statutory Framework
 
 Germany's approach to sedition-related offenses reflects a constitutional order explicitly designed to prevent the subversion of democracy — the concept of wehrhafte Demokratie (militant or defensive democracy) enshrined in the Basic Law (Grundgesetz). Article 18 of the Basic Law permits the forfeiture of fundamental rights by those who abuse freedom of expression, press, assembly, or association to combat the free democratic basic order. Article 21(2) permits the Federal Constitutional Court to ban political parties that seek to undermine or abolish the free democratic basic order.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="The Reichstag building in Berlin, seat of the Bundestag. The Reichsbürger network planned to storm it in its 2022 coup plot." loading="lazy" />
+<figcaption>The Reichstag building in Berlin, seat of the Bundestag. The Reichsbürger network planned to storm it in its 2022 coup plot.<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 The Strafgesetzbuch (StGB) addresses sedition-related conduct through multiple provisions:
 
@@ -197,6 +218,11 @@ The Court applies a structured three-part test to any restriction on expression:
 ### Article 17 — Prohibition of Abuse of Rights
 
 Article 17 provides that nothing in the Convention may be interpreted as implying a right to engage in any activity or perform any act aimed at the destruction of Convention rights. The Court has invoked Article 17 to deny the protection of Article 10 to speech that fundamentally undermines democratic values, including Holocaust denial and incitement to racial hatred.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg. Incal v. Turkey (1998) and other Article 10 judgments limited prosecutions of political speech." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg. Incal v. Turkey (1998) and other Article 10 judgments limited prosecutions of political speech.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Landmark Cases
 

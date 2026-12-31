@@ -4,7 +4,8 @@ name: "従業員プライバシー：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["労働法", "データ保護", "プライバシー法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg"
+imageCredit: "Gzen92, <a href=\"https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Employee_monitoring"
 lastUpdated: "2026-03-11"
@@ -122,6 +123,11 @@ BetrVG第87条第1項第6号は、従業員の行動または成果を監視す�
 
 **秘密ビデオ監視：** 連邦労働裁判所（Bundesarbeitsgericht）は、従業員の秘密ビデオ監視は非常に厳格な条件の下でのみ許容されると判示している：犯罪行為の具体的嫌疑、より侵害性の低い調査手段が利用不可能であること、時間的・空間的に限定された監視、および嫌疑された犯罪行為に対する比例性（BAG 2 AZR 153/11, 2012）。不均衡な秘密監視によって得られた証拠は解雇手続において不採用とされる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/26/Bundesarbeitsgericht.jpg" alt="エアフルトのドイツ連邦労働裁判所。" loading="lazy" />
+<figcaption>エアフルトのドイツ連邦労働裁判所。<span class="credit">TomKidd, <a href="https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **私的電子メール利用：** 使用者が業務用電子メールの私的利用を許可している場合、使用者は電気通信法（Telekommunikationsgesetz）に基づく電気通信サービスプロバイダーとして扱われ、私的電子メールへのアクセスが一般的に禁止される。そのため多くの使用者は、私的利用を禁止するか、監視の条件を定めるBetriebsvereinbarungenを通じて規制している。
 
 ### 被用者データ保護法案（Beschäftigtendatenschutzgesetz）
@@ -134,6 +140,11 @@ BetrVG第87条第1項第6号は、従業員の行動または成果を監視す�
 
 **第88条――雇用の文脈における処理：** 加盟国は、採用、業績監視、職場の健康および安全、ならびに雇用終了を含む、従業員の個人データの処理に関するより具体的な規則を定めることができる。かかる規則には、データ主体の人間の尊厳、正当な利益、および基本的権利を保護するための適切かつ具体的な措置を含めなければならない。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="ブリュッセルの欧州委員会本部ベルレモン・ビル。" loading="lazy" />
+<figcaption>ブリュッセルの欧州委員会本部ベルレモン・ビル。<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **第9条――特別カテゴリーのデータ：** 生体データ、健康データ、およびその他の特別カテゴリーの処理には、明示的同意または限定的な第9条第2項の例外のいずれか（第9条第2項(b)に基づく雇用法上の義務を含む）が必要である。
 
 **第22条――自動化された個人の意思決定：** 従業員は、法的効果を生じさせ、または同様に著しく影響を及ぼす自動処理のみに基づく決定に服さない権利を有する。この規定は、アルゴリズムによる業績評価、自動化されたスケジューリング、およびAIによる採用・解雇の決定に適用される。
@@ -141,6 +152,11 @@ BetrVG第87条第1項第6号は、従業員の行動または成果を監視す�
 ### ECHR第8条――職場のプライバシー
 
 **Bărbulescu v. Romania（申立番号 61496/08、大法廷判決 2017年9月5日）：** 大法廷は、使用者による従業員の通信の監視を評価するための詳細な比例性の枠組みを確立した。考慮される要素は、従業員が監視について通知されていたか、監視の範囲およびプライバシーへの侵入の程度、使用者に正当な理由があったか、より侵害性の低い方法が利用可能であったか、従業員への影響、および適切な手続的保障が存在したかである。これらの要素を考慮しなかったことは第8条違反を構成した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の大法廷。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の大法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Antović and Mirković v. Montenegro（申立番号 70838/13、判決 2017年11月28日）：** 裁判所は、大学の講義室のビデオ監視が第8条に基づく申立人の私生活への干渉を構成すると判示した。この判決は、「私生活」の概念が職業活動に及ぶこと、および職場における従業員の監視が第8条の範囲に含まれることを確立した。
 

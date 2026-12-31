@@ -4,7 +4,8 @@ name: "Identity Theft: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Cybercrime", "Privacy Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Extra_stukje_op_beveiligde_pinautomaat_tegen_skimmen.jpg/1280px-Extra_stukje_op_beveiligde_pinautomaat_tegen_skimmen.jpg"
+imageCredit: "Brbbl, <a href=\"https://commons.wikimedia.org/wiki/File:Extra_stukje_op_beveiligde_pinautomaat_tegen_skimmen.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Identity_theft"
 lastUpdated: "2026-03-11"
@@ -75,6 +76,11 @@ The United States has the most developed standalone identity theft legal framewo
 
 This is the primary federal identity theft statute, criminalizing the production, transfer, possession, and use of fraudulent identification documents and stolen personal information. The statute defines "means of identification" broadly to include names, Social Security numbers, dates of birth, driver's license numbers, bank account numbers, credit card numbers, biometric data, unique electronic identification numbers, and telecommunications access devices.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Social_Security_card_%2809-61%29.jpg/1280px-Social_Security_card_%2809-61%29.jpg" alt="U.S. Social Security card" loading="lazy" />
+<figcaption>A Social Security card; Social Security numbers are among the &quot;means of identification&quot; protected by the federal identity theft statutes.<span class="credit">N Giovannucci, <a href="https://commons.wikimedia.org/wiki/File:Social_Security_card_(09-61).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 Penalties under section 1028 vary based on the circumstances:
 
 | Offense Category | Maximum Penalty |
@@ -102,6 +108,11 @@ This sentence cannot run concurrently with any other term and cannot be reduced 
 **Fair and Accurate Credit Transactions Act (FACTA, 2003):** Added identity theft provisions to the FCRA, including requirements for financial institutions to develop identity theft prevention programs (the "Red Flags Rule"), truncation of credit card numbers on receipts, and procedures for blocking information resulting from identity theft from consumer reports.
 
 **FTC Enforcement:** The Federal Trade Commission operates the IdentityTheft.gov platform for victims to report incidents and receive personalized recovery plans. The FTC also brings enforcement actions against companies whose inadequate data security practices contribute to identity theft.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Federal_Trade_Commission_Building_3.jpg/1280px-Federal_Trade_Commission_Building_3.jpg" alt="Federal Trade Commission Building in Washington, D.C." loading="lazy" />
+<figcaption>The Federal Trade Commission, which runs IdentityTheft.gov recovery plans and enforces data security obligations against companies.<span class="credit">Kurt Kaiser, <a href="https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_3.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 #### State Laws
 
@@ -139,6 +150,11 @@ The principal provision used to prosecute identity theft. Whoever, with the inte
 
 - **Basic offense:** Imprisonment for up to five years or a fine.
 - **Particularly serious cases (section 263(3)):** Imprisonment from six months to ten years. Particularly serious cases include acting on a commercial basis, causing large-scale property damage, or exploiting a position of trust.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Skimmer_card_reader.jpg/330px-Skimmer_card_reader.jpg" alt="Card skimmer device" loading="lazy" />
+<figcaption>A card skimmer (reproduction); in Germany, skimming-based identity theft is prosecuted as data espionage (Section 202a) and computer fraud (Section 263a StGB).<span class="credit">Intruder1319, <a href="https://commons.wikimedia.org/wiki/File:Skimmer_card_reader.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Section 263a -- Computer Fraud (Computerbetrug):**
 
@@ -228,6 +244,11 @@ The Council of Europe's Convention on Cybercrime remains the primary internation
 **S. and Marper v. United Kingdom (Application Nos. 30562/04 and 30566/04, 2008):** The Grand Chamber held that the indefinite retention of fingerprints, cellular samples, and DNA profiles of persons not convicted of any offense violated Article 8. The decision emphasized that personal data, including biometric identifiers, is fundamentally connected to identity and must be protected from misuse.
 
 **CJEU -- Natsionalna agentsia za prihodite (Case C-340/21, 2023):** The CJEU clarified that the fear of potential misuse of personal data following a data breach may itself constitute non-material damage under GDPR Article 82, even absent actual identity theft. However, the mere breach does not create an irrebuttable presumption of inadequate security measures.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Strasbourg-_European_Court_of_Human_Rights.jpg/1280px-Strasbourg-_European_Court_of_Human_Rights.jpg" alt="European Court of Human Rights, Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights, which held in K.U. v. Finland (2008) that states must be able to identify those who misuse another person's identity online.<span class="credit">CherryX, <a href="https://commons.wikimedia.org/wiki/File:Strasbourg-_European_Court_of_Human_Rights.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

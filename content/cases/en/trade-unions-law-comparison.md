@@ -4,7 +4,8 @@ name: "Trade Unions: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Labor Law", "Constitutional Law", "Collective Bargaining"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Witten_-_IG_Metall_Warnstreik_2012_07_ies.JPG/1280px-Witten_-_IG_Metall_Warnstreik_2012_07_ies.JPG"
+imageCredit: "Frank Vincentz, <a href=\"https://commons.wikimedia.org/wiki/File:Witten_-_IG_Metall_Warnstreik_2012_07_ies.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trade_union"
 lastUpdated: "2026-03-11"
@@ -36,6 +37,11 @@ Trade union rights in South Korea derive from Article 33(1) of the Constitution:
 ### Historical Context
 
 South Korea's labor movement has been shaped by the country's authoritarian past and democratic transition. Under the Park Chung-hee and Chun Doo-hwan military governments (1961-1987), independent unions were severely repressed. The Great Workers' Struggle (노동자 대투쟁) of July-September 1987, which saw over 3,000 labor disputes, was a watershed moment coinciding with democratization. The KCTU was founded in 1995 but was not legally recognized until 1999.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/%EC%A0%84%ED%83%9C%EC%9D%BC_%ED%9D%89%EC%83%81.jpg/1280px-%EC%A0%84%ED%83%9C%EC%9D%BC_%ED%9D%89%EC%83%81.jpg" alt="Bust of Jeon Tae-il" loading="lazy" />
+<figcaption>Bust of labor activist Jeon Tae-il, whose 1970 self-immolation became a symbol of the Korean labor movement.<span class="credit">Dalgial, <a href="https://commons.wikimedia.org/wiki/File:%EC%A0%84%ED%83%9C%EC%9D%BC_%ED%9D%89%EC%83%81.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Key Reforms
 
@@ -153,6 +159,11 @@ Article 28 of the EU Charter of Fundamental Rights provides: "Workers and employ
 ### Viking and Laval Cases
 
 **International Transport Workers' Federation v. Viking Line (Case C-438/05, CJEU, December 11, 2007):** The Court held that the right to take collective action, including the right to strike, is a fundamental right under EU law but must be balanced against the freedom of establishment (Article 49 TFEU). Collective action restricting free movement must be proportionate to the objective pursued.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Rosella_Mariehamn_20221201.jpg/1280px-Rosella_Mariehamn_20221201.jpg" alt="The ferry Rosella" loading="lazy" />
+<figcaption>The ferry Rosella, whose planned reflagging from Finland to Estonia gave rise to the Viking Line case.<span class="credit">AleWi, <a href="https://commons.wikimedia.org/wiki/File:Rosella_Mariehamn_20221201.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Laval un Partneri v. Svenska Byggnadsarbetareförbundet (Case C-341/05, CJEU, December 18, 2007):** The Court held that Swedish unions' blockade of a Latvian construction company to force it to sign a Swedish collective agreement violated the free provision of services (Article 56 TFEU), as Swedish law did not set minimum terms that could be required of posted workers.
 

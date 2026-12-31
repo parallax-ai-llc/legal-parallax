@@ -4,7 +4,8 @@ name: "後見制度：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["家族法", "高齢者法", "障害者の権利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg/1280px-Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg"
+imageCredit: "Jakub Hałun, <a href=\"https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations,_New_York_City,_20231001_1103_1006.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legal_guardian"
 lastUpdated: "2026-03-11"
@@ -97,6 +98,11 @@ UGCOPAAは以下を重視している：
 
 ブリトニー・スピアーズの財産管理人制度（2008年～2021年）は、後見制度改革に前例のない公的関心をもたらした：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Britney_Spears_2013.jpg/500px-Britney_Spears_2013.jpg" alt="2013年のブリトニー・スピアーズ。13年に及んだ後見（conservatorship）は後見制度改革への全米的な関心を呼んだ。" loading="lazy" />
+<figcaption>2013年のブリトニー・スピアーズ。13年に及んだ後見（conservatorship）は後見制度改革への全米的な関心を呼んだ。<span class="credit">Glenn Francis, <a href="https://commons.wikimedia.org/wiki/File:Britney_Spears_2013.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - **設定：** 2008年2月、ロサンゼルスの裁判所がスピアーズの身上および財産に関する財産管理人制度を設定した。
 - **#FreeBritneyムーブメント：** 2019年頃から、公的な活動が財産管理人制度の必要性と管理人の判断に疑問を呈した。
 - **終了：** 2021年11月12日、Brenda Penny判事が財産管理人制度を終了した。
@@ -121,6 +127,11 @@ UGCOPAAは以下を重視している：
 ### 2023年改正（Gesetz zur Reform des Betreuungsrechts）
 
 2023年1月1日に施行された包括的改正は、BGB第1814条から第1881条を再構成し、根本的な変更を導入した：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bundestag_Plenarsaal_24.06.2023_1.jpg/1280px-Bundestag_Plenarsaal_24.06.2023_1.jpg" alt="2023年に施行された世話法（Betreuungsrecht）改革を可決したドイツ連邦議会の本会議場。" loading="lazy" />
+<figcaption>2023年に施行された世話法（Betreuungsrecht）改革を可決したドイツ連邦議会の本会議場。<span class="credit">Chaddy, <a href="https://commons.wikimedia.org/wiki/File:Bundestag_Plenarsaal_24.06.2023_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **代行の前に支援の原則（Unterstützung vor Vertretung）：**
 
@@ -168,6 +179,11 @@ CRPD委員会の一般的意見第1号（2014年）は、第12条を支援付き
 
 **Shtukaturov v. Russia (Application No. 44009/05, March 27, 2008)：** 裁判所は、本人が審理されず、通知もなく、定期的審査もなしに法的無能力者と宣告された事件において、第6条および第8条の違反を認定した。この判決は、法的能力の剥奪が、堅固な手続的保障を必要とする私生活への重大な干渉を構成することを確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Stanev v. Bulgaria (Application No. 36760/06, Grand Chamber, January 17, 2012)：** 裁判所は、部分的後見下にある者が本人の同意なく、また施設収容に異議を申し立てる裁判所へのアクセスもなく社会福祉施設に入所させられた事件において、第3条、第5条、第6条の違反を認定した。
 
 **A.N. v. Lithuania (Application No. 17280/08, March 31, 2016)：** 裁判所は、申立人の完全な法的無能力宣告が個別化された能力評価なしに精神科診断のみに基づいて行われた事件において、第6条の違反を認定した。
@@ -175,6 +191,11 @@ CRPD委員会の一般的意見第1号（2014年）は、第12条を支援付き
 ### 欧州評議会勧告CM/Rec(2009)11
 
 この勧告は、継続的委任状および事前指示に関する原則を確立しており、以下を含む：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="欧州評議会の本部、ストラスブールのパレ・ド・ルロップ。" loading="lazy" />
+<figcaption>欧州評議会の本部、ストラスブールのパレ・ド・ルロップ。<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 - 自己決定および自律性の優先的重要性
 - 保護措置は比例的かつ個別に適合されるべきであるという原則

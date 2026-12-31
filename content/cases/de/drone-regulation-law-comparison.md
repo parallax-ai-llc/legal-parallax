@@ -4,7 +4,8 @@ name: "Drohnenregulierung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Technologierecht", "Luftfahrtrecht", "Datenschutzrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/DJI_Phantom_4K_drone_in_action.jpg/1280px-DJI_Phantom_4K_drone_in_action.jpg"
+imageCredit: "Suyash Dwivedi, <a href=\"https://commons.wikimedia.org/wiki/File:DJI_Phantom_4K_drone_in_action.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Regulation_of_drones"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ Die Vereinigten Staaten haben einen umfassenden bundesweiten Rahmen für die Dro
 - **Remote Pilot Certificate:** Gewerbliche Betreiber müssen ein Remote Pilot Certificate durch Bestehen einer aeronautischen Wissensprüfung in einem von der FAA anerkannten Prüfungszentrum erwerben. Zertifikatsinhaber müssen alle 24 Monate Wiederholungsprüfungen ablegen.
 - **Betriebsbeschränkungen:** Sichtflugbetrieb (VLOS); maximale Höhe von 400 Fuß AGL; Tagesbetrieb (erweitert auf zivile Dämmerung mit Antikollisionsbeleuchtung); maximale Bodengeschwindigkeit von 100 mph; kein Betrieb über Personen (mit Ausnahmegenehmigung oder Einhaltung der Unterkategorien).
 - **Ausnahmegenehmigungen:** Die FAA kann Ausnahmegenehmigungen für Einsätze außerhalb der Beschränkungen von Part 107 erteilen, einschließlich Nachtflugbetrieb, Betrieb über Personen und BVLOS-Flügen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Federal_Aviation_Administration_headquarters_and_sign.jpg/1280px-Federal_Aviation_Administration_headquarters_and_sign.jpg" alt="Der Sitz der Federal Aviation Administration in Washington, D.C." loading="lazy" />
+<figcaption>Der Sitz der Federal Aviation Administration in Washington, D.C.<span class="credit">Runner1928, <a href="https://commons.wikimedia.org/wiki/File:Federal_Aviation_Administration_headquarters_and_sign.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### FAA Reauthorization Act of 2024
 
@@ -132,6 +138,11 @@ Die EU hat den umfassendsten supranationalen Drohnenregulierungsrahmen geschaffe
 ### EASA (Europäische Agentur für Flugsicherheit)
 
 Die EASA dient als zentrale Regulierungsbehörde für die EU-Drohnenpolitik und entwickelt Durchführungsregeln, Leitlinien und akzeptable Mittel zur Einhaltung. Die EASA führt die Musterzulassung für Drohnen der zertifizierten Kategorie durch und genehmigt Standardszenarien für Einsätze der speziellen Kategorie. Die Agentur veröffentlichte 2023 ihre "Drohnenstrategie 2.0", die den Weg zu routinemäßigen BVLOS-Einsätzen und urbaner Luftmobilität bis 2030 skizziert.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/EASA_Headquarters_-_EASA_Direktion.jpg/1280px-EASA_Headquarters_-_EASA_Direktion.jpg" alt="Der Sitz der Agentur der Europäischen Union für Flugsicherheit (EASA) in Köln" loading="lazy" />
+<figcaption>Der Sitz der Agentur der Europäischen Union für Flugsicherheit (EASA) in Köln<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:EASA_Headquarters_-_EASA_Direktion.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Europäischer Gerichtshof für Menschenrechte
 

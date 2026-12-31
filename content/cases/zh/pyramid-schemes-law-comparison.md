@@ -4,7 +4,8 @@ name: "传销诈骗：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "消费者保护法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Ponzi1920.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Ponzi1920.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pyramid_scheme"
 lastUpdated: "2026-03-16"
@@ -115,6 +116,11 @@ DDSA为合法多层次营销建立了全面的规制框架：
 
 **FTC v. Herbalife International of America, Inc.（案号2:16-cv-05217, C.D. Cal., 2016）：** FTC以2亿美元的和解金额和全面的业务重组结束了对康宝莱——全球最大的MLM企业之一——的调查。虽然FTC未正式将康宝莱认定为传销方案，但同意令要求康宝莱重组其报酬方案，确保奖励基于零售销售而非招募，并跟踪和验证向非参与者消费者的零售销售。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/78/FTC_headquarters.jpg" alt="位于华盛顿特区的美国联邦贸易委员会(FTC)总部。" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦贸易委员会(FTC)总部。<span class="credit">Postdlf, <a href="https://commons.wikimedia.org/wiki/File:FTC_headquarters.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **FTC v. Vemma Nutrition Company（案号2:15-cv-01578, D. Ariz., 2015）：** 法院认定Vemma为非法传销方案，其中73%的参与者收入低于其支出，新招募者的购买构成收入的大部分，参与者收入主要与招募数量而非零售销售挂钩。法院命令追缴2.38亿美元。
 
 **FTC v. AdvoCare International (2019)：** AdvoCare同意支付1.5亿美元并从MLM转型为单层直销，此前FTC指控其运营为传销方案，72%的经销商没有任何收入。
@@ -171,6 +177,11 @@ DDSA为合法多层次营销建立了全面的规制框架：
 
 **European Kings Club案（1994年）：** 德国最大的传销骗局之一，从德国、奥地利和瑞士的投资者处收取约10亿德国马克（约5亿欧元）。创始人Damara Bertges和Hans Guenter Spachtholz因欺诈罪被定罪判刑。该案推动了欧盟内部跨境执法合作的加强。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="位于卡尔斯鲁厄的德国联邦最高法院(BGH)。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院(BGH)。<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **S&K集团案（2013年）：** 总部位于法兰克福的房地产投资欺诈案，从11,000名投资者处收取约2.4亿欧元。以加重欺诈罪（StGB第263条第3款）追诉；创始人被判处八年半有期徒刑。联邦最高法院在**BGH 1 StR 508/16 (2018)**中维持了定罪，确认庞氏结构的投资方案构成刑事欺诈。
 
 **OneCoin案（2017-2023年）：** 由Ruja Ignatova（"加密女王"）创立的加密货币庞氏骗局OneCoin在德国有大量业务。比勒费尔德的德国检察官根据StGB第263条和UWG第16条第2款对多名OneCoin推广人员定罪。全球估计损失超过40亿美元。
@@ -196,6 +207,11 @@ DDSA为合法多层次营销建立了全面的规制框架：
 ### 欧洲人权公约
 
 ECHR主要通过财产权保护和公平审判权介入传销骗局领域：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第一议定书第1条（财产权保护）：**
 各国负有积极义务，维护保护公民财产免受欺诈方案侵害的监管和执法框架。在**Zolotas v. Greece (No. 2)（申请号66610/09，2013年6月29日）** 中，法院承认国家未能充分监管金融机构可能触及财产保护义务。

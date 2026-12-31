@@ -4,7 +4,8 @@ name: "Indigenous Rights: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Human Rights", "Minority Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Delegates_from_34_tribes_in_front_of_Creek_Council_House%2C_Indian_Territory%2C_1880_-_NARA_-_519141.jpg/1280px-Delegates_from_34_tribes_in_front_of_Creek_Council_House%2C_Indian_Territory%2C_1880_-_NARA_-_519141.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Delegates_from_34_tribes_in_front_of_Creek_Council_House,_Indian_Territory,_1880_-_NARA_-_519141.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Indigenous_rights"
 lastUpdated: "2026-03-11"
@@ -79,6 +80,11 @@ Tribal sovereignty means that tribes possess inherent powers of self-governance,
 
 The Supreme Court held 5-4 that Congress had never disestablished the Muscogee (Creek) Nation's reservation in Oklahoma, meaning that much of eastern Oklahoma remains "Indian country" for purposes of federal criminal law. The decision had significant implications for criminal jurisdiction, tribal authority, and the recognition of treaty-based rights.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Muscogee_%28Creek%29_Nation_Council_House.jpg/1280px-Muscogee_%28Creek%29_Nation_Council_House.jpg" alt="Creek Council House in Okmulgee, Oklahoma" loading="lazy" />
+<figcaption>The Creek Council House in Okmulgee, historic capitol of the Muscogee (Creek) Nation, whose reservation was held never to have been disestablished in McGirt v. Oklahoma (2020).<span class="credit">Rdlogan05, <a href="https://commons.wikimedia.org/wiki/File:Muscogee_(Creek)_Nation_Council_House.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Colonial History and Reparations
@@ -97,6 +103,11 @@ Germany's Federal Ministry for Economic Cooperation and Development (BMZ) has ad
 
 German museums hold significant collections of artifacts acquired during the colonial period, including the Benin Bronzes. In 2022, Germany transferred ownership of over 1,100 Benin Bronzes to Nigeria, one of the largest repatriations of colonial-era artifacts in history. The German Museum Association's guidelines on handling collections from colonial contexts (2018, revised 2021) provide a framework for identifying, researching, and potentially repatriating colonial-era holdings.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Benin_Bronzes%2C_Horniman_Museum.jpg/1280px-Benin_Bronzes%2C_Horniman_Museum.jpg" alt="Benin Bronzes on display" loading="lazy" />
+<figcaption>Benin Bronzes on display in London; in 2022 Germany transferred ownership of over 1,100 Benin Bronzes to Nigeria.<span class="credit">Mike Peel, <a href="https://commons.wikimedia.org/wiki/File:Benin_Bronzes,_Horniman_Museum.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU / International
 
 ### UN Declaration on the Rights of Indigenous Peoples (UNDRIP, 2007)
@@ -109,6 +120,11 @@ UNDRIP, adopted by the UN General Assembly on September 13, 2007, with 144 state
 - Right to traditional lands, territories, and resources (Articles 25-27)
 - Free, prior, and informed consent (FPIC) before adoption of legislation or administrative measures affecting indigenous peoples (Article 19)
 - Right to redress for lands, territories, and resources confiscated or taken (Article 28)
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/United_Nations_General_Assembly_Hall_%283%29.jpg/1280px-United_Nations_General_Assembly_Hall_%283%29.jpg" alt="United Nations General Assembly Hall" loading="lazy" />
+<figcaption>The UN General Assembly Hall; the Assembly adopted UNDRIP on September 13, 2007, with 144 states in favor.<span class="credit">Basil D Soufi, <a href="https://commons.wikimedia.org/wiki/File:United_Nations_General_Assembly_Hall_(3).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### ILO Convention 169 (1989)
 
@@ -149,6 +165,11 @@ Indigenous land rights are most developed in the United States (trust lands, res
 ### Truth and Reconciliation
 
 All jurisdictions engage with historical justice in different ways. South Korea's Jeju 4.3 truth commission, Germany's Herero and Nama genocide recognition, and the United States' various settlement acts and truth-telling initiatives reflect different approaches to addressing historical wrongs against indigenous or marginalized communities.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Jeju_4.3_Peace_Park_-_Memorial_Hall.jpg/1280px-Jeju_4.3_Peace_Park_-_Memorial_Hall.jpg" alt="Memorial Hall at Jeju 4.3 Peace Park" loading="lazy" />
+<figcaption>The Jeju 4.3 Peace Park, created after the truth commission on the Jeju April 3rd Incident established in 2000.<span class="credit">GtDX8NNO3Efn2oF6q0s3, <a href="https://commons.wikimedia.org/wiki/File:Jeju_4.3_Peace_Park_-_Memorial_Hall.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Timeline
 

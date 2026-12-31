@@ -4,7 +4,8 @@ name: "Land Tenure Systems: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Agrarian Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg"
+imageCredit: "Limbourg brothers / Barthélemy d'Eyck, <a href=\"https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Land_tenure"
 lastUpdated: "2026-03-16"
@@ -39,6 +40,11 @@ Mesopotamian land tenure rested on a tripartite division between palace lands, t
 
 **Private lands**: Private ownership of agricultural land, houses, and orchards is attested from the Early Dynastic period. Private land could be bought, sold, and inherited, though sales often required family consent and were documented with elaborate witness clauses. The practice of royal "clean slate" decrees (Sumerian amargi, Akkadian andurarum, Hebrew deror) -- periodic cancellation of consumer debts and restoration of persons sold into debt bondage -- protected small landholders from permanent dispossession. The most famous is the misharum edict, proclaimed by kings from Hammurabi's dynasty onward; Michael Hudson's *...and forgive them their debts* (2018) argues this practice was central to the stability of ancient economies.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Babylonian_Kassite_Kudurru_Boundary_Stone_Louvre_Museum.jpg/1280px-Babylonian_Kassite_Kudurru_Boundary_Stone_Louvre_Museum.jpg" alt="A Kassite kudurru (boundary stone) recording a royal land grant, Louvre." loading="lazy" />
+<figcaption>A Kassite kudurru (boundary stone) recording a royal land grant, Louvre.<span class="credit">Ywpark2003, <a href="https://commons.wikimedia.org/wiki/File:Babylonian_Kassite_Kudurru_Boundary_Stone_Louvre_Museum.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### Egyptian Land Tenure
 
 Egyptian land tenure operated within the framework of Pharaonic sovereignty over the Nile Valley. The Wilbour Papyrus (c. 1143 BCE), one of the most important documents for ancient land tenure, records holdings along a sixty-mile stretch of Middle Egypt, revealing a complex mosaic of institutional and private tenure. Temple lands (particularly those of the great temples of Amun at Thebes), royal estates, military grant-lands (khaato), and private smallholdings coexisted. The Pharaoh could redistribute land through royal decree, and periodic Nile floods necessitated re-surveying and reallocation -- the legendary origin of geometry (Greek: "earth measurement").
@@ -54,6 +60,11 @@ Roman land tenure evolved through several distinct phases, from the early Republ
 Rome's territorial expansion created vast tracts of ager publicus (public land) confiscated from conquered peoples. This land was theoretically available for distribution to Roman citizens, but in practice was occupied by wealthy senators and equestrians who established large estates (latifundia) worked by slave labor. The Licinian-Sextian rogations (367 BCE) reportedly limited individual occupation of ager publicus to 500 iugera (approximately 300 acres), though enforcement was minimal.
 
 The resulting concentration of land ownership created a social crisis as small farmers were displaced. The Gracchan land reforms attempted to address this: Tiberius Gracchus's Lex Agraria (133 BCE) established a land commission to redistribute ager publicus exceeding 500 iugera (plus 250 iugera per son, maximum two sons) to landless citizens in plots of 30 iugera. The reform was violently opposed, and Tiberius was murdered; his brother Gaius continued the reforms (123-121 BCE) before meeting a similar fate. The Lex Agraria of 111 BCE (preserved in a partial inscription, CIL I² 585) effectively privatized remaining ager publicus, ending the redistributive program.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Eugene_Guillaume_-_the_Gracchi.jpg/1280px-Eugene_Guillaume_-_the_Gracchi.jpg" alt="The Gracchi, sculpture by Eugène Guillaume; Tiberius and Gaius Gracchus sought to redistribute the ager publicus." loading="lazy" />
+<figcaption>The Gracchi, sculpture by Eugène Guillaume; Tiberius and Gaius Gracchus sought to redistribute the ager publicus.<span class="credit">Jean-Baptiste Claude Eugène Guillaume, <a href="https://commons.wikimedia.org/wiki/File:Eugene_Guillaume_-_the_Gracchi.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Latifundia
 
@@ -128,6 +139,11 @@ The feudal system (though historians debate whether a unified "system" ever exis
 
 The Domesday Book (1086), compiled twenty years after the Norman Conquest, provides an extraordinary snapshot of English land tenure, recording the holders, values, and obligations of virtually every estate in England. It reveals a landscape dominated by about 180 tenants-in-chief holding directly from the Crown, with extensive ecclesiastical holdings (roughly one-quarter of England's assessed value) and a complex patchwork of subtenancies.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Domesday-book-1804x972.jpg/1280px-Domesday-book-1804x972.jpg" alt="The Domesday Book (1086), the great survey of landholding ordered by William the Conqueror." loading="lazy" />
+<figcaption>The Domesday Book (1086), the great survey of landholding ordered by William the Conqueror.<span class="credit">Andrews, William, <a href="https://commons.wikimedia.org/wiki/File:Domesday-book-1804x972.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### The Manorial System
 
 The manor organized agricultural production at the local level. Typical manorial land division included:
@@ -149,6 +165,11 @@ The transformation of open fields and common lands into individually enclosed pr
 **Parliamentary enclosures (18th-19th centuries)**: Accomplished by private Acts of Parliament (over 4,000 Enclosure Acts between 1750 and 1850, plus the General Enclosure Acts of 1801, 1836, and 1845). These redistributed open-field strips, common pastures, and waste lands into compact, individually owned holdings, typically favoring large landowners at the expense of smallholders and cottagers who lost their common rights. Compensation for extinguished common rights was notionally provided but often inadequate or nominal.
 
 The enclosure movement has been the subject of intense historiographical debate. The classic critical view (the Hammonds' *The Village Labourer*, 1911; E. P. Thompson's *The Making of the English Working Class*, 1963) emphasizes the displacement and impoverishment of the rural poor. Revisionist scholarship (Robert C. Allen's *Enclosure and the Yeoman*, 1992) argues that enclosure's effects were more varied and that agricultural productivity gains were significant. J. M. Neeson's *Commoners: Common Right, Enclosure and Social Change in England, 1700-1820* (1993) provides the most nuanced modern treatment.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Enclosure_Award_and_Map_of_Brockford_Green%2C_1847.jpg/1280px-Enclosure_Award_and_Map_of_Brockford_Green%2C_1847.jpg" alt="Enclosure award and map of Brockford Green, Suffolk (1847)." loading="lazy" />
+<figcaption>Enclosure award and map of Brockford Green, Suffolk (1847).<span class="credit">Ministry of Agriculture, Fisheries and Food (MAFF), <a href="https://commons.wikimedia.org/wiki/File:Enclosure_Award_and_Map_of_Brockford_Green,_1847.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## Common Law Origins
 

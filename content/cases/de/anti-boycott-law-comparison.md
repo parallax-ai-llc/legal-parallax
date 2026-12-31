@@ -4,7 +4,8 @@ name: "Anti-Boykott-Gesetze: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Handelsrecht", "Verfassungsrecht", "Internationale Beziehungen"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Lotte_Mart_Beijing.jpg/1280px-Lotte_Mart_Beijing.jpg"
+imageCredit: "Kelapstick, <a href=\"https://commons.wikimedia.org/wiki/File:Lotte_Mart_Beijing.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Boycott"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ Anti-Boykott-Gesetze – gesetzliche Bestimmungen, die die Teilnahme an, die Ein
 ### Rechtsrahmen
 
 Südkorea verfügt über keine spezifische Anti-Boykott-Gesetzgebung, behandelt jedoch boykottbezogenes Verhalten durch Wettbewerbsrecht und diplomatische Reaktionen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Thaad_missile_and_launcher.jpg/1280px-Thaad_missile_and_launcher.jpg" alt="Start eines THAAD-Abfangflugkörpers; die Stationierung des Systems in Südkorea 2017 löste einen informellen chinesischen Boykott koreanischer Waren und Reisen aus." loading="lazy" />
+<figcaption>Start eines THAAD-Abfangflugkörpers; die Stationierung des Systems in Südkorea 2017 löste einen informellen chinesischen Boykott koreanischer Waren und Reisen aus.<span class="credit">National Missile Defense, <a href="https://commons.wikimedia.org/wiki/File:Thaad_missile_and_launcher.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Monopolregulierungs- und Fair-Trade-Gesetz (독점규제 및 공정거래에 관한 법률, MRFTA):** Artikel 26 verbietet „unlautere Geschäftspraktiken" einschließlich abgestimmter Geschäftsverweigerungen (공동의 거래거절), bei denen Unternehmen es kollektiv ablehnen, mit einer bestimmten Partei zu deren Nachteil Geschäfte zu tätigen. Die Korea Fair Trade Commission (공정거래위원회, KFTC) setzt diese Bestimmungen mit Verwaltungsstrafen und Korrekturanordnungen durch. Die MRFTA zielt jedoch auf wettbewerbswidriges kommerzielles Verhalten ab und nicht auf politische Boykotte.
 
@@ -85,6 +91,11 @@ Die Vorschriften wurden ursprünglich entwickelt, um dem Boykott Israels durch d
 
 Deutschlands Ansatz zu Boykotten ist geprägt vom historischen Trauma der Boykotte der Nazi-Zeit und einer Verpflichtung zur Verhinderung diskriminierender wirtschaftlicher Ausgrenzung.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/Bundesarchiv_Bild_102-14468%2C_Berlin%2C_NS-Boykott_gegen_j%C3%BCdische_Gesch%C3%A4fte.jpg" alt="SA-Männer setzen am 1. April 1933 in Berlin den NS-Boykott jüdischer Geschäfte durch." loading="lazy" />
+<figcaption>SA-Männer setzen am 1. April 1933 in Berlin den NS-Boykott jüdischer Geschäfte durch.<span class="credit">Bundesarchiv, Bild 102-14468 / Georg Pahl / CC-BY-SA 3.0, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-14468%2C_Berlin%2C_NS-Boykott_gegen_j%C3%BCdische_Gesch%C3%A4fte.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **§ 1 GWB (Verbot wettbewerbswidriger Vereinbarungen):** Das Gesetz gegen Wettbewerbsbeschränkungen verbietet Vereinbarungen und abgestimmte Verhaltensweisen zwischen Unternehmen, die den Wettbewerb beschränken. Koordinierte kommerzielle Boykotte – bei denen Wettbewerber kollektiv die Geschäftsbeziehungen mit einer bestimmten Einheit verweigern – können Verstöße gegen § 1 GWB darstellen, vorbehaltlich Geldbußen von bis zu 10 Prozent des Jahresumsatzes.
 
 **Boykott als unlauterer Wettbewerb:** Nach dem Gesetz gegen den unlauteren Wettbewerb (UWG) können kommerziell motivierte Boykottaufrufe unlautere Wettbewerbspraktiken darstellen, wenn sie irreführende Behauptungen, unzulässigen Druck oder die Ausnutzung von Marktmacht beinhalten.
@@ -109,6 +120,11 @@ Das EU-Blockierungsstatut, angenommen am 22. November 1996 und aktualisiert durc
 - **Artikel 6:** EU-Personen, die Schaden durch die Einhaltung extraterritorialer Sanktionen erleiden, können vor EU-Gerichten Schadensersatz vom auferlegenden Staat verlangen.
 
 In Bank Melli Iran gegen Telekom Deutschland (Rechtssache C-124/20, EuGH-Urteil vom 21. Dezember 2021) entschied der EuGH, dass das Blockierungsstatut von EU-Akteuren nicht verlangt, Geschäftsbeziehungen mit sanktionierten Einheiten aufrechtzuerhalten, jedoch die Beendigung von Verträgen ausschließlich zur Einhaltung von US-Sekundärsanktionen verbietet.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Europäischer Gerichtshof für Menschenrechte
 

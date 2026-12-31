@@ -4,7 +4,8 @@ name: "差止命令：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "民事救済"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Injunction"
 lastUpdated: "2026-03-16"
@@ -148,6 +149,11 @@ Winterは、本案勝訴の蓋然性が高い場合に回復不能の損害の�
 
 **第940条――規制仮処分（Regelungsverfügung）：** 争いのある法律関係の暫定的な規制が重大な損害又は差し迫った危険の防止のために必要な場合に利用できる。積極的行為を命じ得るため、より重要な形式である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Landgericht_und_Amtsgericht_in_Duesseldorf-Oberbilk%2C_von_Westen.jpg/1280px-Landgericht_und_Amtsgericht_in_Duesseldorf-Oberbilk%2C_von_Westen.jpg" alt="デュッセルドルフの地方裁判所・区裁判所" loading="lazy" />
+<figcaption>特許・不正競争事件の仮処分申立てが最も多く集まる裁判所の一つ、デュッセルドルフ地方裁判所（Landgericht）。<span class="credit">Wiegels, <a href="https://commons.wikimedia.org/wiki/File:Landgericht_und_Amtsgericht_in_Duesseldorf-Oberbilk,_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 仮処分の要件
 
 申請人は以下を疎明しなければならない：
@@ -182,6 +188,11 @@ Winterは、本案勝訴の蓋然性が高い場合に回復不能の損害の�
 | BVerfG | 1 BvR 569/05（2007年） | 効果的な仮の保護を受ける憲法上の権利 |
 | BAG | NZA 2012, 1440 | 不当解雇における就労継続の差止命令 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG" alt="カールスルーエの連邦憲法裁判所" loading="lazy" />
+<figcaption>実効的な仮の権利保護を受ける憲法上の権利を認めた連邦憲法裁判所。<span class="credit">Guido Radig at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### ECHR暫定措置（規則第39条）
@@ -189,6 +200,11 @@ Winterは、本案勝訴の蓋然性が高い場合に回復不能の損害の�
 欧州人権裁判所規則第39条は、条約上の権利に対する回復不能の損害の差し迫ったリスクがある場合に暫定措置を規定する：
 
 **Mamatkulov and Askarov v. Turkey [GC], Application Nos. 46827/99 and 46951/99, Judgment of February 4, 2005：** 大法廷は規則第39条に基づく暫定措置が締約国に対し法的拘束力を有すると判示した。不遵守は第34条（個人申立ての権利）の違反を構成する。これはCruz Varas v. Sweden（1991年）における暫定措置を拘束力のないものとして扱った従前の立場からの画期的な転換であった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Courtroom_European_Court_of_Human_Rights_04.JPG/1280px-Courtroom_European_Court_of_Human_Rights_04.JPG" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>Mamatkulov and Askarov v. Turkey（2005年）で規則39の暫定措置に法的拘束力があると判断した欧州人権裁判所。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_04.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Savriddin Dzhurayev v. Russia, Application No. 71386/10, Judgment of April 25, 2013：** 裁判所は規則第39条の命令に反した超法規的引渡しが第34条に違反し、特に重大な違反を構成すると判示した。
 
@@ -207,6 +223,11 @@ Winterは、本案勝訴の蓋然性が高い場合に回復不能の損害の�
 3. **利益の衡量：** 裁判所は公益を含む競合する利益を衡量する。
 
 **Commission v. Atlantic Container Line（C-149/95 P(R)）：** 裁判所長官は三つの要件が累積的であり、緊急性の要件は損害が差し迫っておりその発生が十分な蓋然性をもって予見可能であることを要求すると確認した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>EU機能条約（TFEU）第279条に基づき暫定措置を命じる欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU法における訴訟差止命令
 

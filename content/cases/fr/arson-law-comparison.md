@@ -4,7 +4,8 @@ name: "Incendie criminel : Analyse juridique comparee"
 date: "2026-03-11"
 nationality: "Comparatif"
 occupation: ["Droit penal", "Infractions contre les biens", "Securite publique"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Sungnyemun_restored.jpg/1280px-Sungnyemun_restored.jpg"
+imageCredit: "Mark Froelich, <a href=\"https://commons.wikimedia.org/wiki/File:Sungnyemun_restored.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arson"
 lastUpdated: "2026-03-11"
@@ -28,6 +29,11 @@ L'incendie criminel -- la mise a feu deliberee de biens -- est traite comme l'un
 ### Cadre juridique
 
 L'incendie criminel est regi par le chapitre XIII du Code penal coreen ("Infractions d'incendie criminel et d'incendie cause par negligence"), comprenant les articles 164 a 176. La severite de la peine est principalement determinee par le type et l'etat d'occupation du bien incendie.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Namdaemun_2008_fire-01.jpg/1280px-Namdaemun_2008_fire-01.jpg" alt="Sungnyemun au lendemain de l’incendie criminel du 10 février 2008, qui a détruit la majeure partie de son pavillon en bois." loading="lazy" />
+<figcaption>Sungnyemun au lendemain de l’incendie criminel du 10 février 2008, qui a détruit la majeure partie de son pavillon en bois.<span class="credit">hojusaram, <a href="https://commons.wikimedia.org/wiki/File:Namdaemun_2008_fire-01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 | Article | Infraction | Peine |
 |---------|-----------|-------|
@@ -98,6 +104,11 @@ L'incendie criminel aux Etats-Unis est poursuivi tant au niveau federal qu'etati
 
 Le droit allemand de l'incendie criminel est codifie au chapitre vingt-huitieme du Strafgesetzbuch (StGB), sections 306 a 306f.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="La Cour fédérale de justice (BGH), plus haute juridiction civile et pénale d’Allemagne, à Karlsruhe." loading="lazy" />
+<figcaption>La Cour fédérale de justice (BGH), plus haute juridiction civile et pénale d’Allemagne, à Karlsruhe.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 #### Section 306 -- Incendie criminel (Brandstiftung)
 
 Quiconque met le feu ou detruit par le feu, en tout ou en partie, des biens appartenant a autrui dans les categories suivantes est passible d'un emprisonnement de 1 a 10 ans :
@@ -135,6 +146,11 @@ Les tribunaux peuvent attenuer la peine ou en dispenser entierement si l'auteur 
 ### Article 2 -- Droit a la vie
 
 La Cour europeenne des droits de l'homme a developpe une jurisprudence extensive etablissant que les Etats ont des obligations positives de proteger le droit a la vie contre les menaces previsibles, y compris les dangers lies aux incendies.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="La salle d’audience de la Cour européenne des droits de l’homme à Strasbourg." loading="lazy" />
+<figcaption>La salle d’audience de la Cour européenne des droits de l’homme à Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### Article 8 -- Droit au respect de la vie privee et familiale
 

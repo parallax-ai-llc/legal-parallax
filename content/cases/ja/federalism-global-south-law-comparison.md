@@ -4,7 +4,8 @@ name: "連邦制と領域統治：グローバル・サウスの法的比較"
 date: "2026-03-17"
 nationality: "グローバル・サウス"
 occupation: ["法的分析", "比較法", "連邦制"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Brazilian_National_Congress.jpg/1280px-Brazilian_National_Congress.jpg"
+imageCredit: "Eurico Zimbres, <a href=\"https://commons.wikimedia.org/wiki/File:Brazilian_National_Congress.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5\">CC BY-SA 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Federalism"
 lastUpdated: "2026-03-17"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-17"
 
 中国の領域統治制度は形式的には単一であるが、制度的取り決めにおいて顕著な多様性を包含しており、学者が「分散化された権威主義」（ケネス・リーバーサルとミシェル・オクセンバーグ）または「脱中央集権的権威主義」（ピエール・ランドリー）と称するものの下で運営されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Great_Hall_of_the_People_Beijing_China.jpg/1280px-Great_Hall_of_the_People_Beijing_China.jpg" alt="全国人民代表大会が開かれる北京の人民大会堂" loading="lazy" />
+<figcaption>全国人民代表大会が開かれる北京の人民大会堂<span class="credit">Philip Nalangan, <a href="https://commons.wikimedia.org/wiki/File:Great_Hall_of_the_People_Beijing_China.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **分税制（分税制、fenshuizhi）：**1994年の財政改革は、税を中央税（例：関税、消費税）、地方税（例：都市土地使用税、農地占用税）、および共有税（例：付加価値税、当初は中央75％/地方25％、後に調整；法人税および個人所得税、2002年以降は中央60％/地方40％）に分割することにより、中央・地方の財政関係を根本的に再構築した。この改革は中央政府の財政収入における割合を劇的に増加させた（1993年の約22％から2002年には55％以上へ）が、歳出責任は主に地方政府に残ったため、地方政府債務および土地財政依存を引き起こす「垂直的財政不均衡」（纵向财政不平衡）を生み出した。
 
 **民族区域自治法（民族区域自治法、REAL、1984年、2001年改正）：**REALは民族区域自治に関する憲法の規定（第4条、第112～122条）を実施している。主要な規定は以下の通りである。
@@ -52,6 +58,11 @@ lastUpdated: "2026-03-17"
 ### 憲法上の連邦制
 
 インドの連邦構造は、1935年インド統治法（州の自治を導入）、カナダ憲法（強力な中央）、および分割と藩王国統合の文脈における国民統一に対する建国者の懸念から影響を受けた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Sansad_Bhavan%2C_New_Delhi.jpg/1280px-Sansad_Bhavan%2C_New_Delhi.jpg" alt="ニューデリーの旧インド国会議事堂(サンサド・バワン)" loading="lazy" />
+<figcaption>ニューデリーの旧インド国会議事堂(サンサド・バワン)<span class="credit">Nikhilb239, <a href="https://commons.wikimedia.org/wiki/File:Sansad_Bhavan,_New_Delhi.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第7附則：**インド連邦制の核心は立法権限の三リスト分割である。
 - **連邦リスト（リストI）：**97項目（防衛、外交、銀行業、電気通信、所得税を含む）
@@ -76,6 +87,11 @@ lastUpdated: "2026-03-17"
 
 1999年憲法により確立されたナイジェリアの連邦制度は、石油収入の支配力と約250の民族集団の政治的ダイナミクスによって形成されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/National_Assembly_Building%2C_Abuja%2C_Nigeria.jpg/1280px-National_Assembly_Building%2C_Abuja%2C_Nigeria.jpg" alt="アブジャのナイジェリア国民議会議事堂" loading="lazy" />
+<figcaption>アブジャのナイジェリア国民議会議事堂<span class="credit">Kabusa16, <a href="https://commons.wikimedia.org/wiki/File:National_Assembly_Building,_Abuja,_Nigeria.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **歳入配分（第162条）：**連邦政府が徴収したすべての歳入（軍、警察、外務省の職員の個人所得税および連邦首都地域の住民の個人所得税を除く）は連邦勘定に納入される。歳入動員配分・財政責任委員会が三層（連邦、州、地方）間の配分方式を勧告する。2024年時点で、配分はおよそ連邦52.68％、州26.72％、地方20.60％であり、「由来原則」に関する追加規定がある（第162条第2項：天然資源から得られる歳入の13％以上を当該資源の由来州に配分）。
 
 13％の由来原則は、ニジェールデルタの産油州（リバーズ、デルタ、バイエルサ、アクワイボム、エド、オンド、イモ、アビア、クロスリバー）に主に適用され、継続的な訴訟の原因となってきた。*Attorney-General of the Federation v. Attorney-General of Abia State* [2002] 6 NWLR (Pt 764) 542において、最高裁判所は沖合資源を含む由来歳入の地理的定義を扱い、沿岸州の南限は低潮線までであってそれ以遠ではないと判示した。この判決はその後、Allocation of Revenue (Abolition of Dichotomy in the Application of the Principle of Derivation) Act, 2004によって修正された。
@@ -85,6 +101,11 @@ lastUpdated: "2026-03-17"
 ### 南アフリカ：協調的政府
 
 南アフリカの1996年憲法は、強力な地方分権を伴う単一国家を確立し、国家政府、9つの州、278のムニシパリティに組織されている。第3章（協調的政府）は協調的政府および政府間関係の原則を確立している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Union_Buildings_Pretoria_05.jpg/1280px-Union_Buildings_Pretoria_05.jpg" alt="南アフリカ中央政府が置かれるプレトリアのユニオン・ビルディング" loading="lazy" />
+<figcaption>南アフリカ中央政府が置かれるプレトリアのユニオン・ビルディング<span class="credit">Ruby D-Brown, <a href="https://commons.wikimedia.org/wiki/File:Union_Buildings_Pretoria_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **州の立法権限：**附則4（農業、教育、環境、保健サービス、住宅を含む、国家と州の共管立法権限の機能領域）および附則5（食肉処理場、救急車サービス、酒類許可を含む、州の専属立法権限の機能領域）が州の権限を定義している。しかし、州の財政的自律性は限定されており、歳入のおよそ96％を国家からの移転（第214条に基づく公平な配分および条件付き交付金）に依存している。
 

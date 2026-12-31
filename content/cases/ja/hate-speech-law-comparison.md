@@ -4,7 +4,8 @@ name: "ヘイトスピーチ：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["メディア法", "人権法", "刑法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg"
+imageCredit: "Gzen92, <a href=\"https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hate_speech"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-11"
 
 主な反対は保守的キリスト教団体から寄せられており、性的指向を対象とするヘイトスピーチの禁止は宗教的表現を制限し「同性愛正常化」の推進につながると主張している。宗教票の離反を恐れる政党が、法案の審議進行を繰り返し拒否してきた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="包括的差別禁止法案が繰り返し廃案となったソウル汝矣島の国会議事堂。" loading="lazy" />
+<figcaption>包括的差別禁止法案が繰り返し廃案となったソウル汝矣島の国会議事堂。<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 既存の保護
 
 包括的な法律が存在しないにもかかわらず、限定的な保護が存在する：
@@ -73,6 +79,11 @@ NHRCの年次報告書は、差別的表現に関する苦情の増加を記録�
 **Virginia v. Black, 538 U.S. 343 (2003)：** 裁判所は、バージニア州の十字架焼却法を、脅迫の意図をもって行われた十字架焼却を禁止する限りにおいて合憲と判示し、真正な脅迫が保護されない言論であることを認めた。しかし、裁判所は十字架焼却を脅迫の意図の一応の証拠とする規定を無効とした。
 
 **Matal v. Tam, 582 U.S. 218 (2017)：** 裁判所は全員一致で、人を侮辱する商標の登録を禁止するランハム法の「侮辱条項」を無効とし、「言論はそれが不快な考えを表現するという理由で禁止されてはならない」と確認した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ほとんどのヘイトスピーチを保護する扇動基準を示した Brandenburg v. Ohio（1969年）の米国連邦最高裁判所。" loading="lazy" />
+<figcaption>ほとんどのヘイトスピーチを保護する扇動基準を示した Brandenburg v. Ohio（1969年）の米国連邦最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### ヘイトクライムとヘイトスピーチ
 
@@ -106,6 +117,11 @@ NHRCの年次報告書は、差別的表現に関する苦情の増加を記録�
 
 StGB第130条(3)は、国家社会主義の支配下で行われた行為であって国際刑法典（Völkerstrafgesetzbuch）第6条の意味におけるジェノサイドに該当するものの否定又は著しい矮小化を特に犯罪としている。連邦憲法裁判所はこの規定を繰り返し合憲と判示しており、BVerfGE 90, 241 (1994)において、ホロコーストが歴史的事実であるという主張は保護された意見ではなく証明可能に虚偽の事実主張であり、その否定はホロコースト被害者の尊厳に対する攻撃を構成すると判断した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg/1280px-Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg" alt="ベルリンの虐殺されたヨーロッパのユダヤ人のための記念碑。刑法典130条3項はホロコースト否定を処罰する。" loading="lazy" />
+<figcaption>ベルリンの虐殺されたヨーロッパのユダヤ人のための記念碑。刑法典130条3項はホロコースト否定を処罰する。<span class="credit">Nize Nicolai Schäfer, <a href="https://commons.wikimedia.org/wiki/File:Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### NetzDG（Netzwerkdurchsetzungsgesetz、2017年）
 
 2017年10月1日に施行されたNetzDGは、ドイツ国内に200万人以上のユーザーを有するソーシャルメディアプラットフォームに対し以下を義務付けた：
@@ -117,6 +133,11 @@ StGB第130条(3)は、国家社会主義の支配下で行われた行為であ�
 - 法的送達のための国内代理人の指定
 
 違反には最大5,000万ユーロの罰金が科された。NetzDGは2024年以降EUデジタルサービス法によって大部分が置き換えられたが、世界的なプラットフォームコンテンツ規制の有力なモデルとして機能した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="2017年に連邦議会がネットワーク執行法（NetzDG）を可決したベルリンの帝国議会議事堂。" loading="lazy" />
+<figcaption>2017年に連邦議会がネットワーク執行法（NetzDG）を可決したベルリンの帝国議会議事堂。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 執行統計
 
@@ -148,6 +169,11 @@ ECHRはヘイトスピーチに対して2つのアプローチを適用してい
 - **Jersild v. Denmark（申立番号15890/89、1994年9月23日判決）：** 裁判所は、人種差別的発言の普及を幇助した罪でジャーナリストを有罪としたデンマークの判決が第10条に違反すると判示した。ジャーナリストは人種差別的個人へのインタビューを含むニュース番組を放送したが、彼らの見解を支持してはいなかった。
 - **Féret v. Belgium（申立番号15615/07、2009年7月16日判決）：** 裁判所は、選挙運動中に人種差別的ビラを配布した政党党首に対するベルギーの有罪判決を支持し、第10条違反を認めなかった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の大法廷。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の大法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### オンライン違法ヘイトスピーチに関するEU行動規範（2016年）
 
 欧州委員会と主要テクノロジー企業（Facebook、Microsoft、Twitter、YouTube）は2016年5月に任意の行動規範に合意し、企業が通知されたヘイトスピーチの大部分を24時間以内に審査し、違法と判断したコンテンツを削除又はアクセスを無効にすることを約束した。2023年までに、参加プラットフォームは通知の90%以上を24時間以内に審査し、削除率は平均約63%と報告した。
@@ -155,6 +181,11 @@ ECHRはヘイトスピーチに対して2つのアプローチを適用してい
 ### デジタルサービス法
 
 DSA（Regulation 2022/2065）は、ヘイトスピーチを含むオンライン上の違法コンテンツに対処するための包括的枠組みを提供している。DSAは違法なヘイトスピーチの定義を行わないが（これは枠組み決定に基づく国内法の問題として残る）、プラットフォームに対し違法コンテンツの通知に基づく対応、透明なコンテンツモデレーション方針の維持、及び効果的な苦情メカニズムの提供に関する義務を定めている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="ストラスブールの欧州議会本会議場。" loading="lazy" />
+<figcaption>ストラスブールの欧州議会本会議場。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### ジェンダーに基づくヘイトスピーチ
 

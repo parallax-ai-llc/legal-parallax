@@ -4,7 +4,8 @@ name: "Loitering and Vagrancy: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Public Order", "Human Rights Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vagrancy"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ The Ministry of Health and Welfare maintains a network of shelters and services:
 
 **Papachristou v. City of Jacksonville, 405 U.S. 156 (1972):** Justice Douglas, writing for a unanimous Court, struck down Jacksonville's vagrancy ordinance, which criminalized "rogues and vagabonds," "common drunkards," "persons wandering or strolling around from place to place without any lawful purpose," and other vaguely defined categories. The Court held that the ordinance was void for vagueness because it "fails to give a person of ordinary intelligence fair notice that his contemplated conduct is forbidden" and "encourages arbitrary and erratic arrests and convictions."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Grants_Pass%2C_Its_the_Climate.jpg/1280px-Grants_Pass%2C_Its_the_Climate.jpg" alt="Grants Pass, Oregon, whose anti-camping ordinances the Supreme Court upheld in City of Grants Pass v. Johnson (2024)" loading="lazy" />
+<figcaption>Grants Pass, Oregon, whose anti-camping ordinances the Supreme Court upheld in City of Grants Pass v. Johnson (2024).<span class="credit">Nicolas from Paris, France, <a href="https://commons.wikimedia.org/wiki/File:Grants_Pass,_Its_the_Climate.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **City of Chicago v. Morales, 527 U.S. 41 (1999):** The Court struck down Chicago's Gang Congregation Ordinance, which prohibited "criminal street gang members" from loitering in public places. The plurality held that the ordinance was unconstitutionally vague because it provided insufficient guidance for determining when loitering had occurred and gave police excessive discretion.
 
 **City of Grants Pass v. Johnson, 603 U.S. ___ (2024):** In a 6-3 decision, the Supreme Court held that enforcement of public camping ordinances against homeless persons does not constitute cruel and unusual punishment under the Eighth Amendment, even when insufficient shelter is available. This overturned the Ninth Circuit's holding in Martin v. City of Boise, 920 F.3d 584 (9th Cir. 2019), which had held that the Eighth Amendment prohibits enforcement of anti-camping ordinances when no adequate shelter is available. The Grants Pass decision significantly expanded local governments' authority to criminalize sleeping in public spaces.
@@ -88,6 +94,11 @@ The criminalization of homelessness through loitering, camping, and public sleep
 
 **National Homelessness Law Center (2023):** Reported that cities are increasingly adopting anti-camping, anti-sleeping, and anti-sitting ordinances, with enforcement disproportionately affecting communities of color and persons with mental illness.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Northeast_Portland_homeless_camp_tents.jpg/1280px-Northeast_Portland_homeless_camp_tents.jpg" alt="Tents of a homeless encampment in Portland, Oregon" loading="lazy" />
+<figcaption>Tents of a homeless encampment in Portland, Oregon.<span class="credit">Graywalls, <a href="https://commons.wikimedia.org/wiki/File:Northeast_Portland_homeless_camp_tents.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Housing First Model:** Jurisdictions including Houston, Virginia, and Salt Lake City have adopted Housing First approaches that prioritize providing permanent housing without preconditions, demonstrating that decriminalization combined with housing services reduces both homelessness and related public order issues.
 
 ## Germany
@@ -107,6 +118,11 @@ Germany does not criminalize vagrancy or simple loitering. The historical vagran
 ### Constitutional Framework
 
 **Article 1(1) GG -- Human Dignity:** "Human dignity shall be inviolable." Combined with Article 20(1) GG (social state principle), the Federal Constitutional Court has derived a constitutional right to a dignified minimum existence (menschenwürdiges Existenzminimum).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="The Federal Constitutional Court in Karlsruhe, which derived a right to a dignified subsistence minimum in its 2010 Hartz IV judgment" loading="lazy" />
+<figcaption>The Federal Constitutional Court in Karlsruhe, which derived a right to a dignified subsistence minimum in its 2010 Hartz IV judgment.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **BVerfG, Judgment of February 9, 2010 (1 BvL 1/09 -- Hartz IV):** The Court held that the legislature is constitutionally required to ensure a minimum standard of living that corresponds to human dignity. While this case addressed welfare benefits rather than vagrancy directly, it established the principle that the state bears a constitutional obligation to prevent destitution.
 
@@ -133,6 +149,11 @@ While vagrancy is not criminalized, municipal police law (Polizeirecht) allows a
 ### European Court of Human Rights
 
 **Article 5(1)(e) -- Detention of Vagrants:** The ECHR expressly lists "vagrants" among the categories of persons who may be lawfully detained. This provision reflects the Convention's 1950 drafting context, when vagrancy laws were common across Europe.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights" loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **De Wilde, Ooms and Versyp v. Belgium (Application Nos. 2832/66, 2835/66, 2899/66, Judgment of June 18, 1971):** The Court addressed the detention of vagrants under Belgian law. While finding no violation of Article 5(1), the Court found violations of Article 5(4) (right to challenge detention) because the applicants had no effective means of challenging their detention before a court. The judgment established important procedural safeguards for the detention of vagrants.
 

@@ -4,7 +4,8 @@ name: "外国主权豁免：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["国际法", "民事诉讼", "主权豁免"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Peace_Palace_The_Hague.jpg/1280px-Peace_Palace_The_Hague.jpg"
+imageCredit: "Iamthestig, <a href=\"https://commons.wikimedia.org/wiki/File:Peace_Palace_The_Hague.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_Sovereign_Immunities_Act"
 lastUpdated: "2026-03-11"
@@ -36,9 +37,19 @@ lastUpdated: "2026-03-11"
 
 最高法院1998年12月17日判决（대법원 1998. 12. 17. 선고 97다39216 판결）标志着韩国正式采纳限制性主权豁免理论。法院裁定，外国国家对主权性质的行为（주권적 행위）享有免受韩国管辖的豁免权，但对私法或商业性质的行为（사법적/상업적 행위）则不享有。该案涉及与外国政府实体的合同纠纷，法院依据国际趋势一致地适用了acta jure imperii与acta jure gestionis之间的区分。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 慰安妇裁决（2021年）
 
 首尔中央地方法院2021年1月8日判决命令日本政府向十二名在世的前慰安妇每人支付1亿韩元赔偿金，这是近年来国际法律史上最具争议的主权豁免裁决之一。法院裁定日本不享有主权豁免，因为所涉行为——系统性的性奴役——构成对强行法（国际法强制性规范）的违反，不能受主权豁免的庇护。法院援引了意大利Ferrini系列判例作为先例。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Japanese_Embassy_in_Seoul_and_watched_from_behind_a_bronze_statue_of_comfort_women.JPG/1280px-Japanese_Embassy_in_Seoul_and_watched_from_behind_a_bronze_statue_of_comfort_women.JPG" alt="首尔原日本大使馆对面的和平少女像(2012年)" loading="lazy" />
+<figcaption>首尔原日本大使馆对面的和平少女像(2012年)<span class="credit">Sakaori, <a href="https://commons.wikimedia.org/wiki/File:Japanese_Embassy_in_Seoul_and_watched_from_behind_a_bronze_statue_of_comfort_women.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 然而，同一法院在其后的案件（2021年4月21日）中得出了相反的结论，裁定主权豁免阻却了其他慰安妇原告的类似索赔，造成了内部判例的不一致。日本拒绝参与诉讼程序并驳回了2021年1月的判决。
 
@@ -85,6 +96,11 @@ FSIA规定了若干主权豁免的列举例外：
 | Bolivarian Republic of Venezuela v. Helmerich & Payne | 2017 | 征收例外要求非轻率的索赔 |
 | Rubin v. Islamic Republic of Iran | 2018 | 严格解释扣押豁免例外 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="位于华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>位于华盛顿特区的美国最高法院大楼<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -101,6 +117,11 @@ FSIA规定了若干主权豁免的列举例外：
 
 国际法院判决之后，意大利宪法法院（Corte Costituzionale, 2014年第238号判决）宣布实施国际法院判决的意大利法律违宪，重新确认意大利法院对德国二战索赔的管辖权。这在国际法院权威与意大利宪法法之间制造了直接紧张关系。德国未寻求进一步执行国际法院判决，情况至今未得到解决。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 国内适用
 
 | 原则 | 德国适用 |
@@ -116,6 +137,11 @@ FSIA规定了若干主权豁免的列举例外：
 ### 欧洲人权法院判例法
 
 欧洲人权法院在多项里程碑式判决中处理了主权豁免与《欧洲人权公约》第6条第1款（接近法院的权利）之间的紧张关系。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院大楼<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Al-Adsani诉英国案（申请号35763/97，大审判庭2001年11月21日判决）：** 大审判庭以九票对八票裁定，英国在涉及酷刑的民事索赔中给予科威特主权豁免并不违反第6条第1款。法院承认接近法院的权利可受到限制，包括主权豁免所施加的限制，前提是该限制追求合法目标且具有比例性。微弱的多数票和强烈的反对意见（主张强行法规范应优先于豁免）使该判决成为最受争议的欧洲人权法院判决之一。
 

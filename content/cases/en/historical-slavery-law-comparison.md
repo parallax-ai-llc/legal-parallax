@@ -4,7 +4,8 @@ name: "Slavery Law: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Human Rights Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/80/Official_medallion_of_the_British_Anti-Slavery_Society_%281795%29.jpg"
+imageCredit: "Josiah Wedgwood, <a href=\"https://commons.wikimedia.org/wiki/File:Official_medallion_of_the_British_Anti-Slavery_Society_(1795).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Slavery"
 lastUpdated: "2026-03-16"
@@ -42,6 +43,11 @@ The Code of Hammurabi contains extensive provisions on slavery (Sections 15-20, 
 **Manumission**: Freedom could be obtained through purchase (the slave buying freedom with accumulated peculium), the master's voluntary grant, adoption (the master adopting the slave as a child), or dedication to temple service. The process required formal documentation, and freed slaves might retain certain obligations to their former masters.
 
 Muhammad Dandamaev's *Slavery in Babylonia: From Nabopolassar to Alexander the Great (626-331 BC)* (1984) provides the most comprehensive study of neo-Babylonian slavery.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="The stele of the Code of Hammurabi, which regulated the sale, flight, and branding of slaves." loading="lazy" />
+<figcaption>The stele of the Code of Hammurabi, which regulated the sale, flight, and branding of slaves.<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### Egyptian Slavery
 
@@ -155,6 +161,11 @@ Medieval English common law recognized villeinage (serfdom) but had no establish
 
 The pivotal case of **Somerset v. Stewart** (1772, 98 ER 499), decided by Lord Mansfield, held that chattel slavery had no basis in English common law and that a slave brought to England could not be forcibly removed. Mansfield's famous dictum -- "The state of slavery is of such a nature, that it is incapable of being introduced on any reasons, moral or political, but only by positive law" -- established that slavery required positive legislative authorization and could not exist by custom or common law alone. The decision's scope was debated (it did not abolish slavery in the colonies), but it became a landmark in the history of human freedom.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/William_Murray%2C_1st_Earl_of_Mansfield_by_John_Singleton_Copley.jpg/1280px-William_Murray%2C_1st_Earl_of_Mansfield_by_John_Singleton_Copley.jpg" alt="Lord Mansfield, Chief Justice of the King's Bench, who decided Somerset v Stewart (1772), by John Singleton Copley." loading="lazy" />
+<figcaption>Lord Mansfield, Chief Justice of the King's Bench, who decided Somerset v Stewart (1772), by John Singleton Copley.<span class="credit">John Singleton Copley, <a href="https://commons.wikimedia.org/wiki/File:William_Murray,_1st_Earl_of_Mansfield_by_John_Singleton_Copley.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Colonial Slave Codes
 
 Colonial slave legislation created a system of racial chattel slavery without historical precedent in its severity:
@@ -165,9 +176,19 @@ Colonial slave legislation created a system of racial chattel slavery without hi
 
 **South Carolina Slave Code (1740)**: Perhaps the most severe, enacted after the Stono Rebellion (1739). It prohibited slaves from learning to read, assembling in groups, earning money, or traveling without a written pass. The presumption was that all Black persons were enslaved unless they could prove otherwise.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Mus%C3%A9e_d%27histoire_de_Nantes_-_620_-_Code_noir%2C_ed._1767.jpg/1280px-Mus%C3%A9e_d%27histoire_de_Nantes_-_620_-_Code_noir%2C_ed._1767.jpg" alt="A 1767 edition of France's Code Noir (1685), displayed in the Nantes History Museum." loading="lazy" />
+<figcaption>A 1767 edition of France's Code Noir (1685), displayed in the Nantes History Museum.<span class="credit">Koreller, <a href="https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_d%27histoire_de_Nantes_-_620_-_Code_noir,_ed._1767.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Abolition
 
 The abolition of slavery in the British Empire and the United States proceeded through stages: the Slave Trade Act 1807 (abolishing the transatlantic slave trade), the Slavery Abolition Act 1833 (freeing slaves throughout the British Empire, with a transition period and compensation to owners), and the Thirteenth Amendment to the United States Constitution (1865). The compensated emancipation model of 1833, under which the British government paid 20 million pounds to slave owners, contrasts sharply with the uncompensated emancipation that followed the American Civil War.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/13th_Amendment_Pg1of1_AC.jpg/1280px-13th_Amendment_Pg1of1_AC.jpg" alt="The Thirteenth Amendment to the U.S. Constitution (1865), which abolished slavery in the United States." loading="lazy" />
+<figcaption>The Thirteenth Amendment to the U.S. Constitution (1865), which abolished slavery in the United States.<span class="credit">National Archives of the United States, <a href="https://commons.wikimedia.org/wiki/File:13th_Amendment_Pg1of1_AC.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## Historical Significance and Modern Legacy
 

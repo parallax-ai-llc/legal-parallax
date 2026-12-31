@@ -4,7 +4,8 @@ name: "憲法改正手続：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["憲法", "政治学", "民主的統治"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5e/ArchivesRotunda.jpg"
+imageCredit: "Kelvin Kay, <a href=\"https://commons.wikimedia.org/wiki/File:ArchivesRotunda.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Constitutional_amendment"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ lastUpdated: "2026-03-11"
 
 1987年以来、複数の改正案が議論されてきたが、いずれも成功していない。主な提案には以下が含まれる：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg" alt="ソウル・汝矣島の国会議事堂" loading="lazy" />
+<figcaption>1987年憲法の改正には国会の3分の2以上の賛成と国民投票が必要であり、1987年以降に成立した改憲案はない。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 - **4年再任制大統領任期：** 単任5年制を米国をモデルとした4年再任可能制に置き換える複数の提案。
 - **地方分権：** より大きな地方自治および財政連邦主義を憲法に明記する提案。
 - **基本権の拡充：** 清浄な環境への権利、情報プライバシー、ジェンダー平等を追加する提案。
@@ -93,6 +99,11 @@ lastUpdated: "2026-03-11"
 
 平等権修正条項（ERA）は、1972年に7年の承認期限付きで提案され、後に1982年まで延長されたが、修正手続の複雑さを例証している。3つの追加の州が当初の期限後に承認した（2017年にネバダ州、2018年にイリノイ州、2020年にバージニア州）ことで、4分の3の基準に達した可能性がある。しかし、国立公文書館長は修正条項を認証しておらず、Equal Rights Amendment v. Archivist of the United States（D.C.巡回裁判所、2023年）における訴訟では、期限切れの承認期限が後の承認を無効にするかどうかが争われた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/ERA_Rally%2C_Illinois_Capitol%2C_June_6%2C_1982.jpg/1280px-ERA_Rally%2C_Illinois_Capitol%2C_June_6%2C_1982.jpg" alt="1982年、イリノイ州議会議事堂での男女平等憲法修正案支持集会の群衆" loading="lazy" />
+<figcaption>延長された批准期限の数週間前、1982年6月6日にイリノイ州議会議事堂で開かれたERA支持集会。イリノイ州が批准したのは2018年になってからである。<span class="credit">Downtowngal, <a href="https://commons.wikimedia.org/wiki/File:ERA_Rally,_Illinois_Capitol,_June_6,_1982.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 第5条憲法会議
 
 一度も開催されたことはないが、第5条の憲法会議メカニズムは多大な法学的研究と政治的活動を生み出してきた。2026年現在、均衡予算修正条項や任期制限を求めるものを含む複数の憲法会議運動が活動を続けている。第5条の憲法会議の範囲――単一の議題に限定できるのか、それとも全権を有する「暴走会議」となるのか――をめぐる法的不確実性が存在する。
@@ -102,6 +113,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 基本法第79条が憲法改正を規律する：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Bundesrat_Plenarsaal_1.jpg/1280px-Bundesrat_Plenarsaal_1.jpg" alt="ベルリンのドイツ連邦参議院本会議場" loading="lazy" />
+<figcaption>基本法79条2項により、憲法改正には連邦議会と連邦参議院の双方で3分の2以上の多数が必要である。<span class="credit">Photo: Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Bundesrat_Plenarsaal_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **第79条第1項：** 基本法は、その文言を明示的に改正または補充する法律によってのみ改正することができる。国際条約に関する事項においては、同意を宣言する法律により基本法の規定が改正されないことを示すことができる。
 
@@ -129,6 +145,11 @@ lastUpdated: "2026-03-11"
 ### 改正に対する違憲審査
 
 連邦憲法裁判所（Bundesverfassungsgericht）は、第79条第3項に基づき憲法改正に対する審査権限を行使する。南西州事件（BVerfGE 1, 14, 1951）において、裁判所は、第79条第3項によって保護される基本原則に違反する場合、憲法規範も違憲となり得ることを確立した。リスボン条約判決（BVerfGE 123, 267, 2009）において、裁判所はEUリスボン条約が永遠条項によって保護される憲法アイデンティティと適合するかどうかを審査した。2024年の連邦憲法裁判所の構造を憲法上保護するための改正は、ポーランドおよびハンガリーの経験を踏まえた民主的後退への懸念により一部動機づけられたものであった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="カールスルーエの連邦憲法裁判所庁舎" loading="lazy" />
+<figcaption>連邦憲法裁判所は南西国家事件（1951年）以来、憲法改正を79条3項の永久条項に照らして審査してきた。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## ECHR & EU
 

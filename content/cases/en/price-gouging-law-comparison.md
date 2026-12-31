@@ -4,7 +4,8 @@ name: "Price Gouging: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Consumer Protection", "Competition Law", "Emergency Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Mua_h%C3%A0ng_d%E1%BB%B1_tr%E1%BB%AF_d%E1%BB%8Bch_COVID-19_%28cropped%29.png"
+imageCredit: "Mongrangvebet, <a href=\"https://commons.wikimedia.org/wiki/File:Mua_h%C3%A0ng_d%E1%BB%B1_tr%E1%BB%AF_d%E1%BB%8Bch_COVID-19_(cropped).png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Price_gouging"
 lastUpdated: "2026-03-11"
@@ -104,6 +105,11 @@ No federal price gouging statute has been enacted, though several have been prop
 
 During the COVID-19 pandemic, state attorneys general aggressively enforced price gouging statutes. The National Association of Attorneys General reported that member offices received over 130,000 price gouging complaints between March 2020 and December 2021. Notable enforcement actions included multi-million-dollar settlements with online resellers of hand sanitizer, face masks, and disinfectants.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/Instant_Hand_Sanitizer.png" alt="Hand sanitizer, one of the goods most often price-gouged during the COVID-19 pandemic." loading="lazy" />
+<figcaption>Hand sanitizer, one of the goods most often price-gouged during the COVID-19 pandemic.<span class="credit">NeoBatfreak, <a href="https://commons.wikimedia.org/wiki/File:Instant_Hand_Sanitizer.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Economic Debate
 
 Price gouging laws are the subject of vigorous economic debate. Proponents argue that they prevent exploitation of vulnerable consumers during crises, maintain social solidarity, and prevent distributional injustice. Opponents, drawing on free market economics, argue that price controls create shortages by discouraging supply increases, that high prices signal demand and incentivize production, and that controls lead to hoarding by consumers. This debate remains unresolved both in the academy and in policy.
@@ -141,6 +147,11 @@ The energy price crisis following Russia's invasion of Ukraine in February 2022 
 
 The EU has no harmonized price gouging framework, as pricing regulation is primarily a member state competence. However, several EU-level instruments and actions are relevant:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission." loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission.<span class="credit">EmDee, <a href="https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Article 102 TFEU (Abuse of Dominant Position):** Analogous to GWB §19, Article 102 prohibits dominant enterprises from "directly or indirectly imposing unfair purchase or selling prices or other unfair trading conditions." The European Commission and national competition authorities can act against exploitative pricing by dominant firms, but the application to general consumer price gouging is limited by the dominance requirement.
 
 **COVID-19 Emergency Measures:**
@@ -156,6 +167,11 @@ The EU has no harmonized price gouging framework, as pricing regulation is prima
 ### ECHR -- Article 1, Protocol 1 (Property)
 
 The ECHR has recognized that price controls interfere with property rights but may be justified in the public interest:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Stec and Others v. United Kingdom (Grand Chamber, 2006):** While not directly about price gouging, the Court established that the state has a wide margin of appreciation in enacting economic and social legislation, including measures affecting prices and market conditions.
 

@@ -4,7 +4,8 @@ name: "LGBT権利：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["憲法", "人権", "平等法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Seoul_Queer_Pride_Parade_2019%2C_Gwanghwamun_Plaza.jpg/1280px-Seoul_Queer_Pride_Parade_2019%2C_Gwanghwamun_Plaza.jpg"
+imageCredit: "Gaberoonie, <a href=\"https://commons.wikimedia.org/wiki/File:Seoul_Queer_Pride_Parade_2019,_Gwanghwamun_Plaza.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/LGBT_rights_by_country_or_territory"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ LGBT権利――レズビアン、ゲイ、バイセクシュアル、トラン�
 
 **Lawrence v. Texas, 539 U.S. 558（2003年）：** 最高裁判所はテキサス州のソドミー法を無効とし、修正第14条のデュー・プロセス条項により保護される自由の利益は成人間の合意に基づく親密な行為に従事する権利を包含すると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Jim_Obergefell.jpg" alt="オーバーグフェル対ホッジス事件(2015年)の筆頭原告ジム・オーバーグフェル" loading="lazy" />
+<figcaption>オーバーグフェル対ホッジス事件(2015年)の筆頭原告ジム・オーバーグフェル。<span class="credit">Elvert Barnes, <a href="https://commons.wikimedia.org/wiki/File:Jim_Obergefell.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **Obergefell v. Hodges, 576 U.S. 644（2015年）：** 同性婚の憲法上の権利を確立した。
 
 **Bostock v. Clayton County, 590 U.S. 644（2020年）：** Title VIIの「性を理由とする」差別の禁止は、性的指向およびトランスジェンダーの地位に基づく差別を包含し、連邦レベルの雇用保護を確立すると判示した。
@@ -83,6 +89,11 @@ LGBT権利――レズビアン、ゲイ、バイセクシュアル、トラン�
 
 **StGB第175条：** ドイツにおける男性同性愛の犯罪化は1871年のドイツ帝国成立時のStGB第175条に遡る。同規定は1935年のナチス政権下で大幅に強化され、連邦共和国においては1969年まで維持された。1969年に21歳以上の成人間の合意に基づく同性愛行為が非犯罪化された。同意年齢は1994年の第175条の正式廃止により14歳（異性間行為と同一）に統一された。2002年、連邦議会は第175条に基づく同性愛者の迫害について正式に謝罪する決議を採択した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Christopher_Street_Day_Berlin_2019_316.jpg/1280px-Christopher_Street_Day_Berlin_2019_316.jpg" alt="2019年ベルリンのクリストファー・ストリート・デー・パレード" loading="lazy" />
+<figcaption>2019年ベルリンのクリストファー・ストリート・デー・パレード。<span class="credit">C.Suthorn, <a href="https://commons.wikimedia.org/wiki/File:Christopher_Street_Day_Berlin_2019_316.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **婚姻の平等（2017年）：** 同性婚は2017年10月1日以降合法であり、共同養子縁組を含む完全な平等な権利が付与されている。
 
 ### 自己決定法（Selbstbestimmungsgesetz, SBGG、2024年）
@@ -105,6 +116,11 @@ SBGGの主要規定：
 ### ECHR判例法
 
 **Dudgeon v. United Kingdom（申立番号7525/76、1981年）：** 裁判所の最初のLGBT権利事件であり、北アイルランドにおける合意に基づく男性同性愛行為の犯罪化が第8条（私生活を尊重される権利）に違反すると判示した。この判決は事実上すべての欧州評議会加盟国に同性愛の非犯罪化を義務付けた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれるストラスブールの人権宮" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれるストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Lustig-Prean and Beckett v. United Kingdom（申立番号31417/96および32377/96、1999年）：** 同性愛を理由とする英国軍構成員の調査および除隊が第8条に違反すると判示した。
 

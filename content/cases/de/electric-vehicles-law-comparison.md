@@ -4,7 +4,8 @@ name: "Regulierung von Elektrofahrzeugen: Jurisdiktionsübergreifender Vergleich
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Umweltrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg/1280px-Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg"
+imageCredit: "Alexander Migl, <a href=\"https://commons.wikimedia.org/wiki/File:Electric_vehicle_charging_stations_in_Stuttgart_1X7A6287.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Electric_vehicle"
 lastUpdated: "2026-03-16"
@@ -90,6 +91,11 @@ Deutschland, als der größte Automobilmarkt der EU und Heimat großer Automobil
 
 Die EV-Subventionslandschaft Deutschlands hat dramatische Veränderungen erfahren:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Car2Go_Charging_Station_Stuttgart_2013_01.jpg/1280px-Car2Go_Charging_Station_Stuttgart_2013_01.jpg" alt="Elektro-Carsharing-Fahrzeuge an einer öffentlichen Ladestation in Stuttgart." loading="lazy" />
+<figcaption>Elektro-Carsharing-Fahrzeuge an einer öffentlichen Ladestation in Stuttgart.<span class="credit">Julian Herzog (Website), <a href="https://commons.wikimedia.org/wiki/File:Car2Go_Charging_Station_Stuttgart_2013_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 - **Umweltbonus (2016-2023):** Deutschland bot Kaufprämien von bis zu 6.750 EUR für batterieelektrische Fahrzeuge an (4.500 EUR Bundesanteil + 2.250 EUR Herstellerbeitrag). Das Programm wurde am 17. Dezember 2023 abrupt beendet, nachdem das Bundesverfassungsgericht (BVerfG, 2 BvF 1/22, 15. November 2023) die Umwidmung von 60 Mrd. EUR an Pandemie-Hilfsmitteln durch die Regierung für nichtig erklärte, was eine Haushaltskrise auslöste, die Subventionskürzungen erforderlich machte.
 - **Dienstwagensteuervorteil (§ 6(1) Nr. 4 EStG):** EVs mit einem Bruttolistenpreis bis zu 70.000 EUR profitieren von einem reduzierten Dienstwagensteuersatz von 0,25 % (im Vergleich zu 1 % für ICE-Fahrzeuge), wodurch die Elektrifizierung von Dienstwagen ein wichtiger politischer Hebel in Deutschland ist, wo über 60 % der Neuwagenzulassungen Flottenfahrzeuge sind.
 - **KfW-Ladeinfrastrukturprogramme:** Die staatseigene KfW-Förderbank hat mehrere Runden von Förderprogrammen für die Ladeinfrastruktur verwaltet, einschließlich des Programms 2022-2023, das bis zu 9.600 EUR pro Ladepunkt für private Wohninstallationen bereitstellte.
@@ -110,6 +116,11 @@ Die EV-Subventionslandschaft Deutschlands hat dramatische Veränderungen erfahre
 ### EU-Regulierungsrahmen
 
 Die EV-Regulierungsarchitektur der EU umfasst mehrere miteinander verbundene Instrumente:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission." loading="lazy" />
+<figcaption>Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 - **Verordnung (EU) 2023/851 (CO2-Emissionsstandards):** Ändert die Verordnung (EU) 2019/631 und legt flottenweite durchschnittliche Emissionsziele fest: 93,6 g CO2/km für neue Pkw bis 2025 (15 % Reduktion gegenüber dem Basisjahr 2021); 49,5 g CO2/km bis 2030 (55 % Reduktion); und 0 g CO2/km bis 2035 (100 % Reduktion). Artikel 14a schreibt eine Überprüfung im Jahr 2026 vor, um den Beitrag klimaneutraler Kraftstoffe (E-Fuels) zu bewerten, mit einem möglichen Durchführungsrechtsakt, der die Zulassung von Fahrzeugen erlaubt, die ausschließlich mit solchen Kraftstoffen betrieben werden, nach 2035.
 - **Verordnung (EU) 2023/1542 (EU-Batterieverordnung):** Ersetzt die Richtlinie 2006/66/EG und legt umfassende Lebenszyklusanforderungen für Batterien fest, darunter: obligatorische CO2-Fußabdruck-Erklärungen (ab Februar 2025); Mindestschwellen für recycelte Inhalte (16 % Kobalt, 6 % Lithium, 6 % Nickel bis 2031, mit Erhöhung auf 26 % Kobalt, 12 % Lithium, 15 % Nickel bis 2036); Sorgfaltspflichten für die Batterielieferkette; digitale Batteriepässe für alle EV-Batterien (ab Februar 2027); und Sammel- und Recyclingziele.

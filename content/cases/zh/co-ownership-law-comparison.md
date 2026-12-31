@@ -4,7 +4,8 @@ name: "财产共有：跨法域比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "财产法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg/1280px-Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg"
+imageCredit: "Triplec85, <a href=\"https://commons.wikimedia.org/wiki/File:Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Concurrent_estate"
 lastUpdated: "2026-03-16"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-16"
 ### 大法院判例
 
 **一名共有人的排他性使用：** 大法院认定，一名共有人超出其份额排他性地使用整个共有财产时，其他共有人可就相当于其份额对应部分租金的金额请求赔偿（大法院判决2001Da17633）。无论是否存在正式使用协议，该权利均存在。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="首尔的韩国大法院大楼" loading="lazy" />
+<figcaption>韩国大法院认为，共有人超出其份额独占使用共有物的，应向其他共有人返还相当于租金的利益。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **优先购买权与第三方出售：** 与某些大陆法系不同，韩国法律未赋予共有人在另一共有人向第三方出售其份额时的法定优先购买权（우선매수권）。但就农地而言，《农地法》可能施加单独的转让限制。
 
@@ -137,6 +143,11 @@ BGB确立了多层决策体系：
 ### 欧洲人权法院比例原则分析
 
 欧洲人权法院依据《第一议定书》第1条处理共有权纠纷，承认共有权益构成受《公约》保护的"财产"。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>欧洲人权法院将共有权益视为《第一议定书》第1条所保护的财产，并对强制分割和出售进行比例原则审查。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **强制分割与出售：** 法院审查了共有财产的强制分割或出售是否构成对共有人财产权的正当干预。在 *Brosset-Triboulet and Others v. France*（申请号34078/02，2010年）案中，大审判庭审议了要求拆除在公有海岸土地上建造的建筑物的命令的比例性，权衡了个人财产期望与海岸保护公共利益之间的平衡。法院承认各国在制定共有管理规则方面享有较大的自由裁量空间，但须有充分的程序保障保护少数共有人的利益。
 

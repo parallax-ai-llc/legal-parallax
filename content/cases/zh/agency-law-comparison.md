@@ -4,7 +4,8 @@ name: "代理法：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["合同法", "商法", "民法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg/1280px-Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg"
+imageCredit: "Kucharek, <a href=\"https://commons.wikimedia.org/wiki/File:Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Law_of_agency"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的代理法编纂于《民法》和《商法》中，遵循大陆法系区分一般民事代理和特定形式商事代理的传统。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草区的韩国大法院。" loading="lazy" />
+<figcaption>位于首尔瑞草区的韩国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **《民法》（민법）——代理/代表（대리）：** 第114-136条建立了代理关系的一般框架。第114条规定代理人在授权范围内以委托人名义所为的法律行为直接对委托人发生效力。第115条规定代理人行为的效力不受代理人行为能力限制的影响，体现了受影响的是委托人的法律领域的原则。第116条处理代理人在实施授权行为时的知悉或故意问题，规定委托人受代理人知悉或过失的影响。
 
@@ -128,6 +134,11 @@ BGB第181条禁止代理人自我交易：代理人不得（除非另有允许�
 ### 《商事代理指令》86/653/EEC
 
 1986年12月18日关于成员国自雇商事代理人法律协调的理事会指令86/653/EEC是欧盟代理法的主要文书。该指令统一了商事代理人与其委托人在欧盟范围内的权利和义务。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="位于卢森堡的欧盟法院。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **范围（第1条）：** 该指令适用于有持续权限代表委托人协商或缔结货物买卖交易的自雇中介。不适用于无偿代理人、在商品交易所或商品市场运营的商事代理人或皇家代理人。
 

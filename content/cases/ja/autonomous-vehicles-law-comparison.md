@@ -4,7 +4,8 @@ name: "自動運転車：多法域間比較"
 date: "2025-02-25"
 nationality: "グローバル"
 occupation: ["法的分析", "刑法", "比較法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Waymo_self-driving_car_front_view.gk.jpg/1280px-Waymo_self-driving_car_front_view.gk.jpg"
+imageCredit: "Grendelkhan, <a href=\"https://commons.wikimedia.org/wiki/File:Waymo_self-driving_car_front_view.gk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Autonomous_vehicle"
 lastUpdated: "2026-03-11"
@@ -29,6 +30,11 @@ lastUpdated: "2026-03-11"
 
 韓国のAV規制体制は自動運転車商用化促進・支援法（자율주행자동차 상용화 촉진 및 지원에 관한 법률、2020年制定）を主要法令とし、自動車管理法、道路交通法、自動車損害賠償保障法によって補完されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/42dot_autonomous-DRT_Shuttle_%286%29.jpg/1280px-42dot_autonomous-DRT_Shuttle_%286%29.jpg" alt="ソウルで運行する42dotの自動運転デマンド応答型シャトル。" loading="lazy" />
+<figcaption>ソウルで運行する42dotの自動運転デマンド応答型シャトル。<span class="credit">Damian B Oh, <a href="https://commons.wikimedia.org/wiki/File:42dot_autonomous-DRT_Shuttle_(6).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **所有者中心の保険モデル：** 2020年4月の自動車損害賠償保障法改正により、製造欠陥に起因する損害であっても車両所有者の保険がAV運行による損害をカバーすることが確立された。保険会社はその後メーカーに対して求償請求を行うことができる。
 
 **段階的商用化：** 韓国交通安全公団（KOTSA）は2024年3月21日からレベル4自動運転車の承認制度を実施した。政府ロードマップは2027年までの全面的レベル4展開を目標としている。
@@ -47,6 +53,11 @@ lastUpdated: "2026-03-11"
 
 ドイツはAV法的枠組みの創設において先駆者であった。StVGは2017年（レベル3）と2021年（レベル4）に改正された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="ドイツ連邦議会が置かれるベルリンの国会議事堂（ライヒスターク）。" loading="lazy" />
+<figcaption>ドイツ連邦議会が置かれるベルリンの国会議事堂（ライヒスターク）。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **保有者の厳格責任（Halterhaftung）：** StVG第7条に基づき、車両保有者は自動運転モード中を含む車両運行から生じるすべての損害について厳格責任を負う。
 
 **技術監督者モデル：** レベル4車両について、ドイツは車両に物理的に同乗する必要はないが遠隔介入が可能でなければならない「技術監督者」（Technische Aufsicht）の概念を導入した。
@@ -56,6 +67,11 @@ lastUpdated: "2026-03-11"
 ## ECHR / EU枠組み
 
 Regulation (EU) 2019/2144は運転自動化の法的枠組みを確立した。AI Act (Regulation (EU) 2024/1689)はAVに使用されるAIシステムを「高リスク」に分類する。改正製造物責任指令 (Directive (EU) 2024/2853)はAVのOSやAI駆動の意思決定アルゴリズムを含むソフトウェアに厳格製造物責任を拡大する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Palais_des_nations.jpg/1280px-Palais_des_nations.jpg" alt="UNECEの自動車基準調和世界フォーラム（WP.29）や特定通常兵器使用禁止制限条約（CCW）の会合が開かれるジュネーブのパレ・デ・ナシオン。" loading="lazy" />
+<figcaption>UNECEの自動車基準調和世界フォーラム（WP.29）や特定通常兵器使用禁止制限条約（CCW）の会合が開かれるジュネーブのパレ・デ・ナシオン。<span class="credit">Yann Forget, <a href="https://commons.wikimedia.org/wiki/File:Palais_des_nations.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 年表
 

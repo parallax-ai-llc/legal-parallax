@@ -4,7 +4,8 @@ name: "Medical Malpractice: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Medical Law", "Tort Law", "Criminal Negligence"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/2e/Cardiac_surgery_operating_room.jpg"
+imageCredit: "Pfree2014, <a href=\"https://commons.wikimedia.org/wiki/File:Cardiac_surgery_operating_room.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Medical_malpractice"
 lastUpdated: "2026-03-11"
@@ -57,6 +58,11 @@ South Korean medical malpractice law operates through a combined civil and crimi
 ### Key Cases and Developments
 
 **Criminal prosecution reform debate (2023-2024):** The government proposed a reform package known as the "Safety Net for Medical Malpractice," which sought to exempt medical professionals from criminal punishment for malpractice occurring during essential medical procedures, provided they were enrolled in the National Health Insurance program. This proposal was part of the broader healthcare reforms that, alongside the push to increase medical school admissions quotas, contributed to the 2024 mass walkout by medical interns and residents that created a national healthcare crisis.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea, Seoul" loading="lazy" />
+<figcaption>Supreme Court of Korea, Seoul<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **2024 Medical Crisis:** Beginning in February 2024, thousands of medical interns and residents resigned en masse to protest government healthcare reforms. Among the doctors' demands was meaningful criminal prosecution reform, reflecting long-standing anger over the punitive legal environment. The crisis, which lasted over eight months, exposed the deep connection between medical malpractice law and healthcare system stability.
 
@@ -174,6 +180,11 @@ Under German law, any medical treatment technically constitutes bodily harm (Kor
 
 **BGH VI ZR 204/09 (2012):** The Bundesgerichtshof (Federal Court of Justice) confirmed that in cases of gross treatment error, the burden of proof regarding causation shifts to the physician. The court held that this reversal serves the interest of justice because a gross treatment error fundamentally undermines the patient's ability to prove causation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="Federal Court of Justice (Bundesgerichtshof), Karlsruhe" loading="lazy" />
+<figcaption>Federal Court of Justice (Bundesgerichtshof), Karlsruhe<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **BGH VI ZR 281/13 (2016):** The Federal Court of Justice ruled that a hospital's failure to maintain proper documentation creates a presumption that undocumented measures were not taken, reinforcing the documentation obligations later codified in Section 630f.
 
 ### Alternative Dispute Resolution
@@ -205,6 +216,11 @@ The ECHR does not contain an explicit right to health or a specific provision on
 ### Landmark ECtHR Cases
 
 **Calvelli and Ciglio v. Italy (2002):** The Grand Chamber established that Article 2 requires states to create an effective independent judicial system capable of determining the cause of death of patients in the care of the medical profession and holding accountable those responsible. The Court accepted that the obligation may be satisfied by civil proceedings (including settlement) that provide both compensation and accountability, rather than requiring criminal prosecution in every case.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights, Strasbourg" loading="lazy" />
+<figcaption>Courtroom of the European Court of Human Rights, Strasbourg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Powell v. United Kingdom (2000):** The European Commission of Human Rights defined the scope of state obligations to protect the right to life in healthcare, establishing that Article 2 requires an adequate legal framework of protection, including effective independent investigation and access to courts.
 

@@ -4,7 +4,8 @@ name: "Luftraumsouveränität: Rechtsvergleichende Analyse"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Luft- und Weltraumrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/JADIZ_and_CADIZ_and_KADIZ_in_East_China_Sea.jpg/1280px-JADIZ_and_CADIZ_and_KADIZ_in_East_China_Sea.jpg"
+imageCredit: "Maximilian Dörrbecker ( Chumwa ), <a href=\"https://commons.wikimedia.org/wiki/File:JADIZ_and_CADIZ_and_KADIZ_in_East_China_Sea.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Airspace"
 lastUpdated: "2026-03-16"
@@ -64,6 +65,11 @@ Das Luftsicherheitsgesetz, Kapitel 10, legt den Regulierungsrahmen für unbemann
 
 Die Vereinigten Staaten üben die Souveränität über ihren Luftraum gemäß dem Federal Aviation Act (49 U.S.C. Section 40103) aus, der vorsieht, dass „the United States Government has exclusive sovereignty of airspace of the United States." Die FAA verwaltet das National Airspace System (NAS), das weltweit größte und komplexeste Flugverkehrsmanagementsystem mit über 45.000 Flügen täglich. Das militärische Luftraummanagement wird durch das Verteidigungsministerium und das North American Aerospace Defense Command (NORAD) koordiniert, eine binationale US-kanadische Organisation, die für die Luft- und Raumfahrtwarnung und -kontrolle zuständig ist.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Mig-29s_intercepeted_by_F-15s_-_DF-ST-90-05759.jpg/1280px-Mig-29s_intercepeted_by_F-15s_-_DF-ST-90-05759.jpg" alt="F-15 der US Air Force begleiten 1990 sowjetische MiG-29 – das Abfangen ist die übliche Reaktion auf Flugzeuge, die in eine Identifikationszone einfliegen." loading="lazy" />
+<figcaption>F-15 der US Air Force begleiten 1990 sowjetische MiG-29 – das Abfangen ist die übliche Reaktion auf Flugzeuge, die in eine Identifikationszone einfliegen.<span class="credit">Staff Sgt. Kevin L. Bishop, <a href="https://commons.wikimedia.org/wiki/File:Mig-29s_intercepeted_by_F-15s_-_DF-ST-90-05759.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Air Defense Identification Zone (ADIZ)
 
 Die Vereinigten Staaten richteten das erste moderne ADIZ-System 1950 während des Kalten Krieges ein. Derzeit kodifiziert in 14 C.F.R. Part 99, verlangt die US-ADIZ, dass alle Luftfahrzeuge, die beabsichtigen, den US-Hoheitslufttraum aus der ADIZ zu betreten, einen Flugplan einreichen, ihre Position melden und sich identifizieren. Das Washington, D.C. Special Flight Rules Area (SFRA), eingerichtet nach den Anschlägen vom 11. September, legt verschärfte Identifizierungs- und Genehmigungsanforderungen innerhalb eines Radius von 30 Seemeilen um den Ronald Reagan Washington National Airport fest.
@@ -98,6 +104,11 @@ Die Drohnenabwehrbefugnis in den Vereinigten Staaten ist rechtlich eingeschränk
 ### Rechtsrahmen
 
 Die Luftraumsouveränität Deutschlands wird im Rahmen der EU-Luftfahrtregulierung und der integrierten NATO-Luftverteidigung ausgeübt. Das Luftverkehrsgesetz (LuftVG) bildet die nationale gesetzliche Grundlage für die Luftraumsouveränität und -verwaltung. Das Luftsicherheitsgesetz (LuftSiG, 2005) regelt Luftsicherheitsmaßnahmen, einschließlich der umstrittenen Befugnis zum Einsatz von Gewalt gegen abtrünnige Luftfahrzeuge.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Bibliothek und Sitzungssaal des Bundesverfassungsgerichts in Karlsruhe." loading="lazy" />
+<figcaption>Bibliothek und Sitzungssaal des Bundesverfassungsgerichts in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 Die Flugsicherungsdienste im deutschen Luftraum werden von der DFS Deutsche Flugsicherung GmbH erbracht, einem 1993 als Teil der Korporatisierung der deutschen Flugsicherung gegründeten Unternehmen in Bundesbesitz.
 
@@ -134,6 +145,11 @@ Deutschland setzt den EU-Drohnenregulierungsrahmen um, der durch die Delegierte 
 ### EU Single European Sky
 
 Die Single European Sky (SES)-Initiative stellt den ehrgeizigsten Versuch dar, das Luftraummanagement über souveräne Staaten hinweg zu harmonisieren. Der SES-Rahmen umfasst vier Grundverordnungen: die Rahmenverordnung (EG) 549/2004, die Dienstleistungserbringungsverordnung (EG) 550/2004, die Luftraumverordnung (EG) 551/2004 und die Interoperabilitätsverordnung (EG) 552/2004, geändert durch SES II (Verordnung (EG) 1070/2009). Das SESAR-Programm (SES ATM Research) entwickelt die technologische Infrastruktur für modernisiertes europäisches Flugverkehrsmanagement.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Trotz ehrgeiziger Ziele wurde der SES durch die Zurückhaltung der Mitgliedstaaten, Souveränität über ihren Luftraum abzutreten, behindert. Die Europäische Kommission schlug 2013 SES2+-Reformen und 2020 überarbeitete Vorschläge vor, die darauf abzielten, die Rolle von Eurocontrol zu stärken, ein Leistungsüberprüfungsgremium auf EU-Ebene einzurichten und grenzüberschreitendes Luftraummanagement zu fördern. Die militärische Luftraumsouveränität bleibt ein sensibles Thema, wobei die Mitgliedstaaten die volle Kontrolle über militärische Luftfahrtoperationen behalten.
 

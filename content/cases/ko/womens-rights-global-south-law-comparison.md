@@ -4,7 +4,8 @@ name: "여성 권리: 글로벌 사우스 법률 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "성 평등"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Maria_da_Penha_em_novembro_de_2018_%28cropped_2%29.jpg"
+imageCredit: "Cesar Itiberê, <a href=\"https://commons.wikimedia.org/wiki/File:Maria_da_Penha_em_novembro_de_2018_(cropped_2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Women%27s_rights"
 lastUpdated: "2026-03-17"
@@ -67,11 +68,21 @@ Dowry Prohibition Act (1961)은 결혼과 관련하여 "직접 또는 간접적�
 
 Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 (PoSH Act)은 Vishakha 이후 16년 만에 제정되어 법적 체계를 수립하였다. 주요 조항에는 다음이 포함된다: 조직 및 비조직 부문을 모두 포괄하는 광범위한 직장 정의(제2조(o)); 10명 이상의 직원이 있는 사업장에 내부민원위원회(ICC) 설치 의무(제4조); 비조직 부문 및 고용주에 대한 민원을 위한 지방민원위원회(제6조); 90일 제출 기한(제9조); ICC를 구성하지 않는 고용주에 대한 벌칙(제26조).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="뉴델리의 인도 대법원" loading="lazy" />
+<figcaption>2013년 법 제정 전까지 직장 내 성희롱을 규율한 비샤카 지침(1997)을 내린 인도 대법원.<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 2012년 이후의 형법 개혁
 
 2012년 12월 뉴델리 버스에서의 조티 싱("니르바야"로 알려진)의 집단 강간 및 살인은 전국적인 항의를 촉발하였고, 포괄적인 형법 개혁을 권고한 J.S. 베르마 위원회 보고서(2013년 1월)로 이어졌다. Criminal Law (Amendment) Act, 2013은 강간의 정의를 확대(IPC 제375조)하고, 몰래카메라(제354C조), 스토킹(제354D조), 산성 공격(제326A/326B조)을 포함한 새로운 범죄를 도입하였으며, 최소 형량을 인상하고, 반복 범죄자 및 사망 또는 영구 식물인간 상태를 초래한 강간에 대해 사형을 도입하였다.
 
 부부 강간은 미해결 문제로 남아있다. IPC 제375조(현재 BNS 제63조)는 예외 2를 포함한다: "자신의 아내와의 성관계 또는 성행위, 아내가 18세 미만이 아닌 경우, 강간이 아니다." 카르나타카 고등법원의 Hrishikesh Sahoo v. State of Karnataka (2022)와 델리 고등법원의 RIT Foundation v. Union of India (2022)에서 의견이 갈린 판결 -- 한 판사는 예외를 위헌이라 하고, 다른 판사는 합헌이라 함 -- 이 내려졌으며, 사안은 대법원에 계류 중이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Delhi_protests-India_Raped%2C_says_one_young_woman%27s_sign.jpg/1280px-Delhi_protests-India_Raped%2C_says_one_young_woman%27s_sign.jpg" alt="2012년 12월 델리 집단 성폭행 사건 이후 손팻말을 든 시위자" loading="lazy" />
+<figcaption>2013년 형법 개정법으로 이어진 2012년 12월 델리 집단 성폭행 사건 이후의 시위.<span class="credit">Nilroy (Nilanjana Roy), <a href="https://commons.wikimedia.org/wiki/File:Delhi_protests-India_Raped,_says_one_young_woman's_sign.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 아프리카
 
@@ -106,6 +117,11 @@ Law No. 11,340/2006 (Maria da Penha 법)은 남편의 암살 시도로 하반신
 주요 조항에는 다음이 포함된다: 신체적, 심리적, 성적, 재산적, 도덕적 폭력을 포괄하는 가정 및 가족 폭력의 정의(제7조); 전문 가정폭력법원(Juizados de Violencia Domestica e Familiar contra a Mulher)의 설립(제14조); 퇴거, 접근금지명령, 부양명령을 포함한 긴급보호조치(medidas protetivas de urgencia)(제22-24조); 가정폭력에 대한 대체 처벌(cestas basicas 또는 벌금)의 금지(제17조); 현행범 가정폭력 시 의무적 체포(제20조).
 
 STF는 ADC 19 (2012)에서 Maria da Penha 법의 합헌성을 인정하며, 여성에게 특별 보호를 제공함으로써 성 평등을 침해한다는 주장을 기각하였다. ADI 4424 (2012)에서 법원은 가정폭력 범죄가 피해자의 소추 의사와 무관하게 공적 형사 소추(acao penal publica incondicionada)의 대상이라고 판시하여, 이전의 피해자가 공식적으로 고소해야 하는 요건을 제거하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/2013-10-30_7_anos_Lei_Maria_da_Penha%2C_05.jpg/1280px-2013-10-30_7_anos_Lei_Maria_da_Penha%2C_05.jpg" alt="마리아 다 페냐법 시행 7주년 행사" loading="lazy" />
+<figcaption>가정폭력에 관한 마리아 다 페냐법 시행 7주년을 기념한 2013년 10월 브라질의 행사.<span class="credit">Neusa Cadore, <a href="https://commons.wikimedia.org/wiki/File:2013-10-30_7_anos_Lei_Maria_da_Penha,_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 라틴아메리카 전역의 여성살해(Feminicidio)
 

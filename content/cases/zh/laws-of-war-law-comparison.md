@@ -4,7 +4,8 @@ name: "战争法：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["国际法", "军事法", "人道主义法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/1864_Geneva_Convention.jpg/1280px-1864_Geneva_Convention.jpg"
+imageCredit: "ICRC, <a href=\"https://commons.wikimedia.org/wiki/File:1864_Geneva_Convention.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Law_of_war"
 lastUpdated: "2026-03-11"
@@ -36,6 +37,11 @@ lastUpdated: "2026-03-11"
 
 《朝鲜停战协定》于1953年7月27日签署，中止了联合国军司令部（代表大韩民国及盟国军队）与朝鲜人民军和中国人民志愿军之间的积极敌对行为。停战协定并非和平条约，使南北朝在技术上仍处于武装冲突状态。这一法律地位对国际人道法的适用具有重要影响：日内瓦公约和附加议定书在理论上继续适用于南北朝关系，非军事区（비무장지대，DMZ）受停战条款管辖。1991年《南北基本协议》及后续协议，包括2018年《板门店宣言》，试图建立和平机制，但缺乏正式和平条约的法律性质。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b3/General_Clark_signs_the_Korean_Armistice_Agreement.jpg" alt="1953年7月27日,马克·W·克拉克上将签署《朝鲜停战协定》" loading="lazy" />
+<figcaption>1953年7月27日,马克·W·克拉克上将签署《朝鲜停战协定》。<span class="credit">U.S. Navy, <a href="https://commons.wikimedia.org/wiki/File:General_Clark_signs_the_Korean_Armistice_Agreement.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 越南战争责任
 
 韩国在1964年至1973年间向越南派遣了约32万名军人。韩国军队涉嫌平民屠杀的指控，特别是1968年丰日和丰一事件以及1968年河美事件，已在韩国法院成为越南平民索赔的诉讼标的。2023年2月，首尔中央地方法院判决赔偿越南平民原告3000万韩元，标志着首例针对韩国政府越战行为的战争罪损害赔偿成功索赔案件。
@@ -66,6 +72,11 @@ lastUpdated: "2026-03-11"
 
 在Hamdan v. Rumsfeld案（548 U.S. 557，2006年）中，最高法院裁定布什政府为审判关塔那摩湾被拘留者而设立的军事委员会未按照UCMJ或日内瓦公约的要求适当组成。关键的是，法院裁定日内瓦公约共同第三条——为"非国际性"武装冲突提供最低人道保护——适用于与基地组织的冲突，驳回了政府关于反恐战争完全不属于日内瓦框架的论点。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg/1280px-Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg" alt="关塔那摩湾德尔塔营,哈姆丹案所涉军事委员会审判的被拘留者曾关押于此" loading="lazy" />
+<figcaption>关塔那摩湾德尔塔营,哈姆丹案所涉军事委员会审判的被拘留者曾关押于此。<span class="credit">Kathleen T. Rhem, <a href="https://commons.wikimedia.org/wiki/File:Camp_Delta,_Guantanamo_Bay,_Cuba.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 主要事件与问责
 
 | 事件 | 回应 |
@@ -89,6 +100,11 @@ lastUpdated: "2026-03-11"
 
 2009年9月4日，德国上校格奥尔格·克莱因在驻阿富汗国际安全援助部队任务期间下令对昆都士附近塔利班武装劫持的两辆油罐车实施空袭。空袭造成约142人死亡，包括平民。该案引发了广泛的法律程序：联邦总检察长（Generalbundesanwalt）拒绝起诉克莱因，认为其行为在国际人道法框架内；议会调查委员会审查了决策过程；并在德国法院提起民事索赔。联邦最高法院在2016年的判决（III ZR 140/15）中裁定国家赔偿责任框架（Amtshaftung）适用，但根据案件事实认定不存在违反国际人道法义务的行为。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Wrecks_of_the_fuel_tankers_in_the_Kunduz_River_1.jpg/1280px-Wrecks_of_the_fuel_tankers_in_the_Kunduz_River_1.jpg" alt="2009年9月德军上校下令空袭后,昆都士河中的油罐车残骸" loading="lazy" />
+<figcaption>2009年9月德军上校下令空袭后,昆都士河中的油罐车残骸。<span class="credit">BRFBlake, <a href="https://commons.wikimedia.org/wiki/File:Wrecks_of_the_fuel_tankers_in_the_Kunduz_River_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 德国军事手册
 
 《武装冲突中的国际人道法——手册》（Humanitäres Völkerrecht in bewaffneten Konflikten -- Handbuch，ZDv 15/2，后更名为A-2141/1）是德国的国际人道法军事手册。它为部署在武装冲突中的联邦国防军人员提供具有约束力的交战规则和国际人道法指导。
@@ -110,6 +126,11 @@ lastUpdated: "2026-03-11"
 
 欧洲人权法院就武装冲突期间国际人道法与欧洲人权公约之间的关系发展了关键判例法。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Bankovic and Others v. Belgium and Others案（申请号52207/99，大审判庭2001年12月12日裁定）：** 大审判庭宣布不受理因北约轰炸贝尔格莱德塞尔维亚广播电视大楼引发的申诉，裁定除非国家对该地区行使有效控制，否则欧洲人权公约不适用于域外军事行动。该裁定确立了对域外管辖权的限制性方法。
 
 **Al-Skeini and Others v. United Kingdom案（申请号55721/07，大审判庭2011年7月7日判决）：** 大审判庭扩展了欧洲人权公约的域外适用，裁定英国在军事占领伊拉克南部期间受第2条（生命权）义务的约束。该判决确立，欧洲人权公约第1条下的国家管辖权可因对个人行使人身权力和控制（人身管辖模式）或对领土的有效控制而产生。
@@ -126,11 +147,21 @@ lastUpdated: "2026-03-11"
 
 红十字国际委员会于2005年发表了关于习惯国际人道法的里程碑式研究，确认了适用于国际和非国际武装冲突的161条习惯国际人道法规则。该研究在国内和国际法院诉讼中具有影响力，尽管包括美国在内的一些国家对特定结论提出异议。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Red_Cross_headquarters.JPG/1280px-Red_Cross_headquarters.JPG" alt="位于日内瓦的红十字国际委员会总部" loading="lazy" />
+<figcaption>位于日内瓦的红十字国际委员会总部。<span class="credit">Ypsilon from Finland, <a href="https://commons.wikimedia.org/wiki/File:Red_Cross_headquarters.JPG">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ## 比较分析
 
 ### 条约批准
 
 条约批准方面存在重大分歧。德国和韩国已批准两项附加议定书，而美国尚未批准，转而依赖许多第一和第二附加议定书条款反映了对所有国家具有约束力的习惯国际法这一立场。美国未批准第一附加议定书主要与关于游击战士和民族解放运动待遇的分歧有关。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Original_Geneva_Conventions.jpg/1280px-Original_Geneva_Conventions.jpg" alt="展出的《日内瓦公约》原始文本" loading="lazy" />
+<figcaption>展出的《日内瓦公约》原始文本。<span class="credit">Kevin Quinn, Ohio, US, <a href="https://commons.wikimedia.org/wiki/File:Original_Geneva_Conventions.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 起诉框架
 

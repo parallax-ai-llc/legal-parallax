@@ -4,7 +4,8 @@ name: "Self-Defense: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Constitutional Law", "Use of Force"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Rock-of-Gibraltar-2011.jpg/1280px-Rock-of-Gibraltar-2011.jpg"
+imageCredit: "Acediscovery, <a href=\"https://commons.wikimedia.org/wiki/File:Rock-of-Gibraltar-2011.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Self-defense"
 lastUpdated: "2026-03-11"
@@ -36,6 +37,11 @@ Self-defense -- the right to use force to protect oneself or others from unlawfu
 Self-defense in South Korea is governed by Article 21 of the Criminal Act (hyeongbeop), located in Part I (General Provisions). The provision establishes three distinct rules:
 
 **Article 21(1) -- Self-Defense (jeongdangbangwi):** An act which is performed in order to prevent impending and unjust infringement of one's own or another person's legal interest shall not be punishable if there are reasonable grounds for that act.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho, Seoul. Korean courts have historically applied the requirements of legitimate self-defense under Article 21 of the Criminal Act strictly." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho, Seoul. Korean courts have historically applied the requirements of legitimate self-defense under Article 21 of the Criminal Act strictly.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Article 21(2) -- Excessive Self-Defense (gwajang bangwi):** When a preventive act has exceeded normal limits, the punishment may be mitigated or remitted according to the extenuating circumstances.
 
@@ -87,6 +93,11 @@ If the court rejects a self-defense claim, the defendant faces full punishment f
 ### Legal Framework
 
 Self-defense in the United States operates across a complex, multi-layered system of federal, state, and local laws. The foundational common-law principles have evolved into two major doctrinal frameworks: the traditional duty-to-retreat approach and the modern Stand Your Ground expansion.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/IRT_Broadway-Seventh_14th_Street_Northbound_Platform.jpg/1280px-IRT_Broadway-Seventh_14th_Street_Northbound_Platform.jpg" alt="The 14th Street subway station in Manhattan, near the scene of the 1984 Bernhard Goetz shooting (People v. Goetz)." loading="lazy" />
+<figcaption>The 14th Street subway station in Manhattan, near the scene of the 1984 Bernhard Goetz shooting (People v. Goetz).<span class="credit">GeneralPunger, <a href="https://commons.wikimedia.org/wiki/File:IRT_Broadway-Seventh_14th_Street_Northbound_Platform.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Model Penal Code Section 3.04 -- Use of Force in Self-Protection:** The use of force upon or toward another person is justifiable when the actor believes that such force is immediately necessary for the purpose of protecting himself against the use of unlawful force by such other person on the present occasion.
 
@@ -141,6 +152,11 @@ Germany possesses one of the broadest self-defense rights (Notwehr) among Wester
 **Section 32 -- Self-Defense (Notwehr):**
 (1) A person who commits an act that is required by self-defense does not act unlawfully.
 (2) Self-defense means any defensive action that is necessary to avert a present unlawful attack on oneself or another person.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe. It has developed the limits of self-defense under § 32 StGB." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe. It has developed the limits of self-defense under § 32 StGB.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Section 33 -- Excessive Self-Defense (Ueberschreitung der Notwehr):**
 A person who exceeds the limits of self-defense out of confusion, fear, or fright (Verwirrung, Furcht oder Schrecken) shall not be punished.
@@ -206,6 +222,11 @@ German courts have addressed Notwehr in numerous significant decisions by the Fe
 The European Convention on Human Rights addresses self-defense primarily through Article 2 (Right to Life), which establishes the strictest standard among the compared jurisdictions:
 
 **Article 2(1):** Everyone's right to life shall be protected by law. No one shall be deprived of his life intentionally save in the execution of a sentence of a court following his conviction of a crime for which this penalty is provided by law.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg. McCann v. UK (1995), concerning the 1988 Gibraltar shootings, defined &quot;absolutely necessary&quot; force under Article 2." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg. McCann v. UK (1995), concerning the 1988 Gibraltar shootings, defined "absolutely necessary" force under Article 2.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 2(2):** Deprivation of life shall not be regarded as inflicted in contravention of this Article when it results from the use of force which is no more than absolutely necessary:
 - (a) in defence of any person from unlawful violence;

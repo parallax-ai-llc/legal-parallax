@@ -4,7 +4,8 @@ name: "Medical Debt: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Healthcare Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Medical_bills._Wellcome_L0027558.jpg/1280px-Medical_bills._Wellcome_L0027558.jpg"
+imageCredit: "Wellcome Collection, <a href=\"https://commons.wikimedia.org/wiki/File:Medical_bills._Wellcome_L0027558.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Medical_debt"
 lastUpdated: "2026-03-16"
@@ -110,6 +111,11 @@ Effective January 1, 2022, the No Surprises Act established the most significant
 - **Independent Dispute Resolution (IDR, Section 2799A-1(c)):** Disputed payment amounts between providers and insurers are resolved through a federal arbitration process. In **Texas Medical Association v. HHS** (No. 6:22-cv-372, E.D. Tex., 2023), the court struck down portions of the IDR rule that created a presumption in favor of the qualifying payment amount (QPA).
 - **Good Faith Estimates (Section 2799B-6):** Uninsured or self-pay patients have the right to receive a good faith estimate of charges before receiving scheduled services. If the actual charges exceed the estimate by more than $400, the patient may initiate a dispute resolution process.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="United States Capitol, Washington, D.C." loading="lazy" />
+<figcaption>United States Capitol, Washington, D.C.<span class="credit">Architect of the Capitol (derivative work: O.J.), <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Hospital Price Transparency Rule (45 CFR Section 180)
 
 Effective January 1, 2021, CMS requires all hospitals to make public:
@@ -206,6 +212,11 @@ German hospitals are predominantly financed through a **Diagnosis-Related Group 
 The ECHR addresses medical debt indirectly through the right to healthcare and dignity:
 
 **Article 2 (Right to Life):** The positive obligation to protect life includes ensuring access to emergency medical care. In **Cyprus v. Turkey** (Application No. 25781/94, Grand Chamber, May 10, 2001), the Court found a violation of Article 2 based on the failure to provide adequate medical treatment. A healthcare system that conditions emergency treatment on ability to pay could engage Article 2.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights, Strasbourg" loading="lazy" />
+<figcaption>European Court of Human Rights, Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 3 (Prohibition of Inhuman or Degrading Treatment):** Denial of necessary medical treatment that causes severe suffering may constitute a violation. In **N. v. United Kingdom** (Application No. 26565/05, Grand Chamber, May 27, 2008), the Court addressed whether deportation to a country without adequate healthcare violated Article 3. While the threshold is high, a state that permits aggressive medical debt collection causing severe psychological distress could face Article 3 scrutiny.
 

@@ -4,7 +4,8 @@ name: "Student Debt Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Education Law", "Consumer Protection", "Financial Regulation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/03/Elizabeth_Warren_speaks_during_student_debt_cancellation_protest_outside_of_the_Supreme_Court_FqE6nxYXsAALKcq.jpg"
+imageCredit: "Office of U.S. Senator Elizabeth Warren, <a href=\"https://commons.wikimedia.org/wiki/File:Elizabeth_Warren_speaks_during_student_debt_cancellation_protest_outside_of_the_Supreme_Court_FqE6nxYXsAALKcq.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Student_debt"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ South Korea's student debt burden, while significant domestically, is substantia
 
 The American student loan system is governed primarily by Title IV of the Higher Education Act of 1965 (20 U.S.C. §§1070-1099e) and administered by the Department of Education through the Federal Student Aid office.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="The U.S. Supreme Court building in Washington, D.C. Biden v. Nebraska (2023) struck down the administration's mass student-debt cancellation plan." loading="lazy" />
+<figcaption>The U.S. Supreme Court building in Washington, D.C. Biden v. Nebraska (2023) struck down the administration's mass student-debt cancellation plan.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Federal Loan Programs
 
 | Program | Description | Annual Limit (Dependent Undergrad) | Interest Rate (2024-25) |
@@ -108,6 +114,11 @@ The U.S. student debt crisis is unprecedented in scale: approximately $1.77 tril
 ### Legal Framework
 
 Germany's approach to student financing is fundamentally different from the American and Korean models, reflecting the principle that higher education should be accessible regardless of financial means.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Beratungszentrum-Studienfinanzierung-Baf%C3%B6g-Amt-Studentenwerk-Universitaet-Hamburg.jpg/1280px-Beratungszentrum-Studienfinanzierung-Baf%C3%B6g-Amt-Studentenwerk-Universitaet-Hamburg.jpg" alt="A BAföG office at the Studierendenwerk in Hamburg; half of BAföG support is a grant and the loan portion is capped." loading="lazy" />
+<figcaption>A BAföG office at the Studierendenwerk in Hamburg; half of BAföG support is a grant and the loan portion is capped.<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:Beratungszentrum-Studienfinanzierung-Baf%C3%B6g-Amt-Studentenwerk-Universitaet-Hamburg.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Bundesausbildungsförderungsgesetz (BAföG):** Enacted in 1971, BAföG provides need-based financial support to students. The key feature is its structure as a 50% grant and 50% interest-free loan, with the loan portion capped at EUR 10,010 (regardless of how much BAföG was received).
 

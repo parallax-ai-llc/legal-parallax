@@ -4,7 +4,8 @@ name: "التبني: تحليل قانوني مقارن عبر الولايات 
 date: "2026-03-11"
 nationality: "مقارن"
 occupation: ["قانون الأسرة", "حقوق الطفل", "القانون الدولي"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg/1280px-Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg"
+imageCredit: "TgsVenom, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_the_United_States_(Washington_D.C.).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adoption"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### الإطار القانوني
 
 يعمل قانون التبني الكوري الجنوبي في ظل نظامين: التبني العام (일반입양) بموجب المواد 878-908 من القانون المدني (민법)، الذي يعمل أكثر كنقل وصاية ولا يقطع الروابط بالكامل مع العائلة البيولوجية، والتبني الخاص (입양특례법에 의한 입양) بموجب قانون التبني الخاص، الذي يُنشئ علاقة أبوة-طفل كاملة معادلة للأبوة البيولوجية.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="مبنى الجمعية الوطنية في يويدو بسيول." loading="lazy" />
+<figcaption>مبنى الجمعية الوطنية في يويدو بسيول.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### السياق التاريخي: التبني الدولي
 
@@ -117,6 +123,11 @@ lastUpdated: "2026-03-11"
 
 يُحكم قانون التبني الألماني بموجب القانون المدني (BGB) المواد 1741-1772، وقانون وساطة التبني (Adoptionsvermittlungsgesetz, AdVermiG)، وقانون المساعدة في التبني (Adoptionshilfegesetz) لعام 2021.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="مكتبة وقاعة المحكمة الدستورية الاتحادية الألمانية في كارلسروه." loading="lazy" />
+<figcaption>مكتبة وقاعة المحكمة الدستورية الاتحادية الألمانية في كارلسروه.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### أنواع التبني
 
 **التبني الكامل للقصّر (Minderjährigenadoption, Volladoption):** بموجب المادة 1755 من BGB، يقطع التبني الكامل جميع العلاقات القانونية بين الطفل والعائلة البيولوجية. يصبح الطفل قانونياً طفل الوالدين بالتبني مع جميع الحقوق المترتبة (الإرث، النفقة، الاسم). هذا هو الشكل القياسي لتبني القصّر.
@@ -167,6 +178,11 @@ lastUpdated: "2026-03-11"
 - **الاعتراف التلقائي:** الحالات المعتمدة من السلطة المختصة في الدولة التي تم فيها التبني مُعترف بها بقوة القانون في جميع الدول المتعاقدة (المادة 23).
 
 اعتباراً من 2026، هناك 104 دول أطراف في الاتفاقية.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="مبنى حقوق الإنسان التابع للمحكمة الأوروبية لحقوق الإنسان في ستراسبورغ." loading="lazy" />
+<figcaption>مبنى حقوق الإنسان التابع للمحكمة الأوروبية لحقوق الإنسان في ستراسبورغ.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### الاتفاقية الأوروبية لتبني الأطفال (المعدلة 2008)
 

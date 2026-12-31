@@ -4,7 +4,8 @@ name: "Law of the Twelve Tables: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Roman Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ab/Twelve_Tables_Engraving.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Twelve_Tables_Engraving.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Twelve_Tables"
 lastUpdated: "2026-03-16"
@@ -30,6 +31,11 @@ The Law of the Twelve Tables (Lex Duodecim Tabularum), enacted in 451-450 BC by 
 
 The Twelve Tables' most controversial provisions concerned debt bondage (nexum), making comparison with Mesopotamian practice particularly illuminating. Hammurabi's Laws 115-119 regulated the seizure of a debtor's person or family members as security. Law 117 provided: "If a man is seized by debt and gives his wife, his son, or his daughter for silver or for service, they shall work in the house of their buyer or creditor for three years; in the fourth year their freedom shall be established." This three-year limitation on debt servitude contrasts sharply with the harshness of the Twelve Tables, which permitted the creditor, after a sixty-day period of public exposure (Table III.3-5), either to sell the debtor into foreign slavery (trans Tiberim) or, according to the ancient interpretation reported by Aulus Gellius (Noctes Atticae 20.1.47-52), to divide the debtor's body among multiple creditors -- though whether this provision (Table III.6, "tertiis nundinis partis secanto") was ever literally applied remains debated since antiquity.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="The stele of the Code of Hammurabi, Louvre." loading="lazy" />
+<figcaption>The stele of the Code of Hammurabi, Louvre.<span class="credit">anonymous, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### Procedural Parallels
 
 Mesopotamian trial procedure, as described in texts from the Old Babylonian period, shared certain features with the Roman legis actiones system. Both required formal initiation of proceedings before a designated authority (Babylonian judges or Roman magistrate), both relied heavily on oath-taking as evidentiary procedure, and both imposed penalties on the losing party for bringing false claims. Hammurabi's Law 1 -- "If a man accuse a man and charge him with murder but cannot prove it, the accuser shall be put to death" -- establishes a principle of accountability for false accusation that finds its Roman counterpart in the calumnia procedures referenced in Table VIII.
@@ -43,6 +49,11 @@ A distinctive Mesopotamian institution without Roman parallel was the misharum (
 ### The Political Context: Conflict of the Orders
 
 The creation of the Twelve Tables cannot be understood apart from the Conflict of the Orders (494-287 BC), the protracted struggle through which the Roman plebeians secured legal and political equality with the patricians. According to the traditional account preserved in Livy (Ab Urbe Condita 3.31-37) and Dionysius of Halicarnassus (Roman Antiquities 10.56-60), a tribune named Gaius Terentilius Harsa proposed in 462 BC that the law should be written down to limit the patricians' monopoly on legal interpretation. After a decade of political struggle, a commission of ten men (decemviri) was appointed in 451 BC, led by Appius Claudius Crassus. The first commission produced ten tables; a second commission in 450 BC added two more. The second commission became tyrannical and was overthrown, but the laws themselves were confirmed by the restored consular government.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Forum_romanum_6k_%285760x2097%29.jpg/1280px-Forum_romanum_6k_%285760x2097%29.jpg" alt="The Roman Forum, where the Twelve Tables were displayed." loading="lazy" />
+<figcaption>The Roman Forum, where the Twelve Tables were displayed.<span class="credit">BeBo86, <a href="https://commons.wikimedia.org/wiki/File:Forum_romanum_6k_(5760x2097).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 Modern scholarship, notably Alan Watson's Rome of the XII Tables (1975) and Michael H. Crawford's Roman Statutes (1996), has questioned the historicity of many details in the traditional account while accepting the essential reality of the codification. The legend that a Roman embassy was sent to Athens to study Solon's laws before drafting the Tables (Livy 3.31.8) is generally considered fictitious, though some scholars, including Fritz Schulz, have identified possible Greek influences in specific provisions.
 
@@ -72,6 +83,11 @@ Confucius himself (551-479 BC) expressed skepticism about reliance on penal law 
 
 The Tang Code (653 AD) represents the mature synthesis of Legalist law (fa) and Confucian ritual propriety (li). Its procedural provisions, while different in form from the Roman legis actiones, served an analogous function of creating orderly, predictable judicial processes. Article 484 of the Tang Code, for instance, established a formal appeal hierarchy: from the county (xian) to the prefecture (zhou/fu) to the Board of Punishments (xingbu) to the emperor, with penalties for officials who improperly refused to accept appeals. The Roman provocatio ad populum (appeal to the people) and the later appellate system established under the Principate served similar structural purposes.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Tang_l%C3%BC_shu_%E5%94%90_%E5%BE%8B_%E7%96%8F._-_btv1b100974994.jpg/1280px-Tang_l%C3%BC_shu_%E5%94%90_%E5%BE%8B_%E7%96%8F._-_btv1b100974994.jpg" alt="An edition of the Tang Code with commentary (Tang lü shuyi)." loading="lazy" />
+<figcaption>An edition of the Tang Code with commentary (Tang lü shuyi).<span class="credit">Bibliothèque nationale de France, <a href="https://commons.wikimedia.org/wiki/File:Tang_l%C3%BC_shu_%E5%94%90_%E5%BE%8B_%E7%96%8F._-_btv1b100974994.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Debt and Bondage in East Asia
 
 Chinese law took a markedly different approach to debt bondage than either Mesopotamian or Roman law. The Tang Code did not recognize debt slavery per se, though the distinction between "good" (liangmin) and "base" (jianmin) people created a de facto stratification. The sale of persons was regulated rather than prohibited: Article 198 of the Tang Code imposed punishment on those who forcibly sold free persons into slavery, but voluntary self-sale in times of famine was tolerated in practice if not formally endorsed.
@@ -98,6 +114,11 @@ Islamic inheritance law offers an instructive contrast to the Twelve Tables' suc
 
 The Germanic legal codes that emerged in the post-Roman period offer the most direct European counterparts to the Twelve Tables as examples of customary law reduced to writing. Like the Twelve Tables, the Lex Salica (ca. 507-511 AD) was produced through a process of communal deliberation (though under royal sponsorship rather than through class conflict), and like the Twelve Tables, it primarily addressed procedure, delict, and succession rather than attempting comprehensive regulation of all social relations.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/38/St._Gallen_Stiftsbibliothek%2C_Cod._Sang._731%2C_S._235.jpg" alt="A manuscript of the Lex Salica, Abbey Library of St. Gall." loading="lazy" />
+<figcaption>A manuscript of the Lex Salica, Abbey Library of St. Gall.<span class="credit">Stiftsbibliothek St. Gallen, <a href="https://commons.wikimedia.org/wiki/File:St._Gallen_Stiftsbibliothek,_Cod._Sang._731,_S._235.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### The Composition System versus Roman Delict
 
 The Germanic bot/wergild system and the Roman delictual penalties of Table VIII represent two different solutions to the same problem: how to replace private vengeance with regulated compensation. The Twelve Tables' fixed penalties (300 asses for os fractum of a free man, 150 for a slave) are structurally identical to the Lex Salica's tariff of compositions: 15 solidi for striking a free man on the head so that the brain appears (Title XVII.5), 35 solidi for a wound exposing the bone (Title XVII.7). Both systems graduated compensation by the severity of the injury and the status of the victim, and both preserved the talion (or blood feud) as a residual option when composition failed.
@@ -111,6 +132,11 @@ The Fourth Lateran Council (1215) reformed ecclesiastical procedure in ways that
 ### Anglo-Saxon Codes and the Twelve Tables
 
 The Anglo-Saxon legal codes bear a family resemblance to the Twelve Tables as products of a predominantly oral legal culture's transition to literacy. The Laws of Aethelberht (ca. 602 AD), like the Twelve Tables, are primarily a tariff of compensations rather than a comprehensive legal code. The bot for striking off a thumb was 20 shillings (clause 54); for the shooting finger, 9 shillings (clause 56); for the little finger, 6 shillings (clause 60). This anatomical precision in valuing body parts recalls both the Twelve Tables' graduated injury provisions and the Mesopotamian codes' limb-by-limb tariffs.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Law_of_%C3%86thelberht.jpg" alt="The opening of the Laws of Æthelberht in the Textus Roffensis." loading="lazy" />
+<figcaption>The opening of the Laws of Æthelberht in the Textus Roffensis.<span class="credit">Ernulf, bishop of Rochester, <a href="https://commons.wikimedia.org/wiki/File:Law_of_%C3%86thelberht.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### The Writ System and Procedural Formalism
 

@@ -4,7 +4,8 @@ name: "Gyeongguk Daejeon (경국대전): A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "East Asian Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Gyeongguk_daejeon_in_the_National_Museum_of_Korea_2016-11.jpg/1280px-Gyeongguk_daejeon_in_the_National_Museum_of_Korea_2016-11.jpg"
+imageCredit: "猫猫的日记本, <a href=\"https://commons.wikimedia.org/wiki/File:Gyeongguk_daejeon_in_the_National_Museum_of_Korea_2016-11.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gyeongguk_daejeon"
 lastUpdated: "2026-03-16"
@@ -33,6 +34,11 @@ The Gyeongguk daejeon's administrative character -- organizing law by government
 
 The closest Mesopotamian parallel to the Gyeongguk daejeon's ministerial organization is the Middle Assyrian Palace Decrees (ca. 1076 BC), which regulated conduct within the royal household and the behavior of palace women and officials. Like the Yejo (Rites) chapter of the Gyeongguk daejeon, which governed court ceremonies, mourning protocols, and diplomatic etiquette, the Palace Decrees addressed the intersection of ritual propriety and administrative regulation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Code_of_Hammurabi_Louvre_Museum.jpg/1280px-Code_of_Hammurabi_Louvre_Museum.jpg" alt="Stele of the Code of Hammurabi in the Louvre" loading="lazy" />
+<figcaption>The stele of the Code of Hammurabi (c. 1754 BCE) in the Louvre, a Mesopotamian precedent for royal codification.<span class="credit">Gil Dbd, <a href="https://commons.wikimedia.org/wiki/File:Code_of_Hammurabi_Louvre_Museum.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### The Concept of Codified Bureaucracy
 
 Hammurabi's code, while primarily a substantive legal text, also regulated administrative matters: Laws 26-41 addressed the duties and rights of soldiers and officials, establishing penalties for officers who failed to serve (Law 26: "If a soldier or constable who has been ordered to go on a campaign of the king does not go, that soldier shall be killed") and protecting their land rights during military service. The Gyeongguk daejeon's Byeongjo (Military) chapter similarly regulated military service obligations, the garrison system, and military examinations, reflecting the universal challenge of organizing state military power through legal means.
@@ -50,6 +56,11 @@ The Roman cursus honorum -- the sequential ladder of offices that governed a Rom
 The Gyeongguk daejeon's relationship to its supplementary codes (the Sokdaejeon of 1746, the Daejeon Tongpyeon of 1785, and the Daejeon Hoetong of 1865) resembles the relationship between the Codex Justinianus and the Novellae: an original comprehensive code supplemented by later legislation that updated, modified, and expanded the original provisions without replacing them. In both cases, the original code retained its foundational authority while the supplements addressed changed circumstances.
 
 The Joseon tradition of official commentary (ju) and cross-referencing (chammun) on legal texts parallels the Roman tradition of juristic commentary (the glosses and commentaries of the Bolognese school on the Corpus Juris Civilis) and the Chinese tradition of official sub-commentary (shu) on dynastic codes. All three traditions recognized that a legal code requires interpretive elaboration to be applied effectively.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Florence%2C_Biblioteca_Medicea_Laurenziana_Ms_Littera_Florentina_%28Codex_Florentinus%29_fol._26v_Digest_1.5.17_Ulpian_on_Constitutio_Antoniniana.jpg/1280px-Florence%2C_Biblioteca_Medicea_Laurenziana_Ms_Littera_Florentina_%28Codex_Florentinus%29_fol._26v_Digest_1.5.17_Ulpian_on_Constitutio_Antoniniana.jpg" alt="Page of the Codex Florentinus manuscript of Justinian's Digest" loading="lazy" />
+<figcaption>A page of the Codex Florentinus, the oldest surviving manuscript of Justinian's Digest.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Florence,_Biblioteca_Medicea_Laurenziana_Ms_Littera_Florentina_(Codex_Florentinus)_fol._26v_Digest_1.5.17_Ulpian_on_Constitutio_Antoniniana.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## East Asian Law
 
@@ -105,11 +116,21 @@ The European university system (Bologna, Paris, Oxford, from the 12th century) a
 
 The Joseon examination system was open in principle to all free men (sangmin and above), though in practice the yangban class monopolized access through family resources, private academies (seowon), and social networks. The European university was similarly open in principle but restricted in practice by costs and social barriers. Both systems produced governing elites whose authority rested partly on demonstrated intellectual competence -- a significant departure from the purely hereditary aristocracies that preceded them in both civilizations.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Sungkyunkwan_Myeongnyundang.jpg" alt="Myeongnyundang lecture hall of Sungkyunkwan in Seoul" loading="lazy" />
+<figcaption>Myeongnyundang, the lecture hall of Sungkyunkwan, the Joseon state academy that prepared candidates for the gwageo civil service examination regulated by the Gyeongguk Daejeon.<span class="credit">Junganghansik, <a href="https://commons.wikimedia.org/wiki/File:Sungkyunkwan_Myeongnyundang.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## Common Law Origins
 
 ### Centralized Justice: Common Pleas and the Uigeumbu
 
 The Joseon Uigeumbu (State Tribunal), which handled serious criminal cases involving the aristocracy and political offenses, functioned somewhat analogously to the English Court of King's Bench, which had jurisdiction over criminal matters and cases involving the crown's interest. Both institutions represented the sovereign's direct judicial authority over matters too important for ordinary courts. The Gyeongguk daejeon's provisions on the Uigeumbu's jurisdiction and procedure -- including the requirement of royal authorization for torture and the graded approval process for death sentences -- reflect the same concern for centralized, supervised justice that motivated the English common law's concentration of serious criminal jurisdiction in the royal courts.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Common_Pleas.JPG/1280px-Common_Pleas.JPG" alt="Fifteenth-century illumination of the Court of Common Pleas in session" loading="lazy" />
+<figcaption>A fifteenth-century illumination of the Court of Common Pleas at Westminster, the English counterpart to centralized royal justice.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Common_Pleas.JPG">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Writs and Precedent versus Codification
 

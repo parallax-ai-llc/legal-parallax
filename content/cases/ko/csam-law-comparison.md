@@ -4,7 +4,8 @@ name: "아동 성적 착취물: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "아동 보호", "디지털 범죄"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Le_Palais_de_l%27Europe_%C3%A0_Strasbourg.jpg/1280px-Le_Palais_de_l%27Europe_%C3%A0_Strasbourg.jpg"
+imageCredit: "Le Commissaire, <a href=\"https://commons.wikimedia.org/wiki/File:Le_Palais_de_l'Europe_%C3%A0_Strasbourg.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_sexual_abuse_material"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ lastUpdated: "2026-03-11"
 
 2024년 9월, 한국은 딥페이크 음란물의 확산에 대응하기 위해 성폭력범죄의 처벌 등에 관한 특례법을 개정하였다. 이 개정은 딥페이크 성적 콘텐츠의 제작 또는 유포에 대해 최대 7년의 징역형을, 해당 자료의 소지 또는 시청에 대해 최대 3년의 징역 또는 3,000만 원 이하의 벌금을 부과한다. 이 규정은 묘사된 개인이 미성년자인지 여부와 관계없이 적용되지만, 피해자가 아동 또는 청소년인 경우 형벌이 가중된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg" alt="서울 여의도의 국회의사당" loading="lazy" />
+<figcaption>국회는 2024년 9월 성폭력범죄의 처벌 등에 관한 특례법을 개정하여 딥페이크 성적 콘텐츠의 소지와 시청까지 처벌하도록 했다.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 법적 체계
@@ -85,6 +91,11 @@ lastUpdated: "2026-03-11"
 ### 주요 판례
 
 **New York v. Ferber, 458 U.S. 747 (1982):** 대법원은 아동 포르노그래피가 수정헌법 제1조에 의해 보호되는 표현이 아니라고 만장일치로 판결하여, 음란물과 구별되는 보호받지 않는 표현의 새로운 범주를 수립하였다. 법원은 이 배제를 정당화하는 다섯 가지 이유를 제시하였다: 아동 착취 방지에 대한 압도적 정부 이익; 배포와 학대 간의 본질적 연관; 배포가 제작에 대해 창출하는 경제적 유인; 해당 자료의 미미한 가치; 이 범주화와 기존 수정헌법 제1조 원칙과의 일관성. 맨해튼 서점 주인인 Paul Ferber는 어린 소년들이 성적 행위에 관여하는 것을 묘사한 필름을 판매한 혐의로 뉴욕 형법에 따라 유죄 판결을 받았다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>미국 연방대법원은 New York v. Ferber(1982) 판결에서 아동 성착취물은 수정헌법 제1조의 보호를 받지 않는다고 만장일치로 판결했다.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Osborne v. Ohio, 495 U.S. 103 (1990):** 법원은 아동 포르노그래피의 단순 소지를 범죄화하는 것의 합헌성을 인정하도록 Ferber를 확장하여, 아동 피해자 보호에 대한 국가 이익이 유통 체인의 모든 수준에서의 규제를 정당화한다고 판단하였다. 법원은 소지 금지가 착취 자료의 "시장을 고갈"시키고 학대의 영구적 기록을 유통에서 제거하는 역할을 한다고 판결하였다.
 
@@ -118,6 +129,11 @@ lastUpdated: "2026-03-11"
 
 독일 CSAM 법률에서 가장 중대한 최근 발전은 2024년 6월 28일 시행된 개정으로, 제184b조에 따른 소지 및 배포 범죄를 중죄(Verbrechen, 최소 1년 이상의 형이 적용되는 범죄)에서 경죄(Vergehen)로 재분류한 것이다. 이 2021년 개혁의 번복은 상당한 공적 및 정치적 논란을 야기하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="연방의회가 있는 베를린 제국의회 의사당" loading="lazy" />
+<figcaption>2024년 6월 28일 시행된 연방의회의 개정으로 형법 제184b조의 소지·배포 범죄는 중죄(Verbrechen)에서 다시 경죄(Vergehen)로 바뀌었다.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **2021년 개혁의 배경:** 2021년 6월 독일 의회는 모든 제184b조 범죄를 최소 1년 징역의 중죄(Verbrechen)로 격상하였다. 이러한 범죄의 심각성을 신호하려는 의도였으나, 이 개혁은 의도하지 않은 결과를 낳았다: 검사가 경미하거나 경계선적 사건(부모가 경찰에 자료를 전달하는 경우 또는 또래 관계에서 이미지를 공유하는 청소년)을 기각할 재량을 상실하였고, 판사가 초범에 대해 집행유예를 선고할 수 없게 되었으며, 유죄 판결이 자동적으로 공직 상실을 포함한 심각한 부수적 결과를 수반하는 연방중앙범죄기록부 등재로 이어졌다.
 
 **헌법적 우려:** 연방헌법재판소(Bundesverfassungsgericht)는 2024년 9월 결정(2 BvR 618/24)에서 이 문제를 다루어, 개정 전 형태의 StGB 제184b조 제3항 제3문 -- 최소 1년의 법정형과 경미한 경우(minder schwerer Fall)에 대한 규정 부재 -- 이 비례성 원칙(Verhältnismäßigkeitsgrundsatz) 및 과잉금지 원칙에 부합하지 않는다고 판단하였다. 이 헌법적 판단은 의회의 재분류 결정을 정당화하였다.
@@ -127,6 +143,11 @@ lastUpdated: "2026-03-11"
 ### 집행
 
 독일 연방경찰청(Bundeskriminalamt, BKA)은 온라인 아동 성적 착취 근절을 위한 전문 부서를 운영한다. BKA는 유로폴의 유럽사이버범죄센터(EC3)와 협력하며 국제 공조 작전에 참여한다. 네트워크집행법(Netzwerkdurchsetzungsgesetz, NetzDG)과 EU 디지털서비스법(DSA)은 독일에서 운영되는 플랫폼에 콘텐츠 조정 및 보고 의무를 부과한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/BKA-Wiesbaden-aeppelallee.JPG/1280px-BKA-Wiesbaden-aeppelallee.JPG" alt="비스바덴의 연방범죄수사청(Bundeskriminalamt) 건물" loading="lazy" />
+<figcaption>비스바덴의 연방범죄수사청(BKA)은 온라인 아동 성착취 전담 부서를 운영하며 유로폴 유럽사이버범죄센터와 협력한다.<span class="credit">Wo st 01 (There are 682 Pictures in my Category ) See also Toolserver, <a href="https://commons.wikimedia.org/wiki/File:BKA-Wiesbaden-aeppelallee.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 ## ECHR 및 EU 체계
 
@@ -169,6 +190,11 @@ lastUpdated: "2026-03-11"
 ### ECHR 판례법
 
 **K.U. v. Finland (사건번호 2872/02, 2008):** 유럽인권재판소는 핀란드가 인터넷 데이트 사이트에 12세 소년에 대한 성적 광고를 게시한 사람의 신원 확인을 가능하게 하는 법적 체계를 제공하지 못함으로써 유럽인권협약 제8조(사생활 및 가족생활의 존중에 대한 권리)를 위반하였다고 판결하였다. 법원은 국가가 성적 착취에 대한 효과적인 형법적 보호를 보장할 적극적 의무를 진다고 강조하며, "신청인에 대한 실질적이고 효과적인 보호를 위해서는 가해자를 식별하고 기소하기 위한 효과적 조치가 취해져야 한다"고 판시하였다. 이 판결은 인터넷 이용자에 대한 프라이버시 보호가 아동에 대한 성범죄 수사를 방해하는 경우 절대적일 수 없음을 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 재판소는 K.U. v. Finland(2008) 판결에서 국가는 온라인에서 아동을 노리는 자를 식별할 수 있는 법적 체계를 갖추어야 한다고 판시했다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **M.C. v. Bulgaria (사건번호 39272/98, 2003):** 주로 성폭행 사건이지만, 법원의 논리 -- 국가는 피해자가 물리적으로 저항하지 않은 경우를 포함하여 모든 비동의적 성적 행위를 처벌하고 효과적으로 기소해야 한다 -- 는 미성년자 보호에 있어 국가의 적극적 의무 원칙을 강화하기 위해 아동 성적 착취의 더 넓은 맥락에서 적용되었다.
 

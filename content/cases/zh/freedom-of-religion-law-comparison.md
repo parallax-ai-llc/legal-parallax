@@ -4,7 +4,8 @@ name: "宗教自由：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["宪法", "人权", "宗教自由"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/K%C3%B6lner_Dom_von_Osten.jpg/1280px-K%C3%B6lner_Dom_von_Osten.jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_von_Osten.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_religion"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-11"
 
 韩国最重大的宗教自由诉讼涉及对兵役的良心拒服。根据《兵役法》（병역법），所有男性公民均须服强制兵役。数十年来，良心拒服兵役者——以耶和华见证人为主——被系统性地监禁，韩国一度拥有全球最多的在押良心拒服兵役者。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="位于首尔的韩国宪法法院大楼" loading="lazy" />
+<figcaption>位于首尔的韩国宪法法院大楼<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 宪法法院在2004年（2002헌가1）和2011年最初维持了《兵役法》不设替代服务条款的合宪性。然而，在其2018年6月28日的里程碑式裁决（2011헌바379）中，法院改变立场，裁定缺乏替代服务选项过度限制了良心自由（양심의 자유，第19条），违反了宪法。法院认定，提供替代文职服务能够充分满足国家国防需要，同时兼顾真诚的宗教和良心信仰。
 
 依据该裁决，《替代服务法》（대체역의 편입 및 복무 등에 관한 법률）于2019年12月颁布，2020年1月1日起施行。替代服务要求在矫正设施服务36个月，相比之下，常规兵役为18-21个月。
@@ -70,6 +76,11 @@ lastUpdated: "2026-03-11"
 | Fulton v. City of Philadelphia | 2021 | 寄养机构基于宗教信仰拒绝认证同性伴侣受到保护 |
 | Kennedy v. Bremerton School District | 2022 | 教练赛后在球场祈祷受保护；历史实践方法取代Lemon标准 |
 | 303 Creative v. Elenis | 2023 | 网页设计师可基于言论自由拒绝制作同性婚礼网站 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="位于华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>位于华盛顿特区的美国最高法院大楼<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 宗教自由恢复法（RFRA）
 
@@ -112,6 +123,11 @@ RFRA（42 U.S.C. Section 2000bb）规定："即使负担源于普遍适用的规
 **S.A.S. v. France（申请号43835/11，大审判庭，2014年）：**大审判庭维持了法国禁止在公共场所佩戴覆盖全脸面纱的禁令，接受了法国政府关于该禁令追求保护"共同生活"（vivre ensemble）条件的合法目的之主张。
 
 **Bayatyan v. Armenia（申请号23459/03，大审判庭，2011年）：**大审判庭推翻了此前的判例法，裁定第9条保护良心拒服兵役者拒绝服兵役的权利，认定亚美尼亚因一名耶和华见证人拒绝服役而将其监禁违反了公约。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧洲人权法院的审判庭" loading="lazy" />
+<figcaption>欧洲人权法院的审判庭<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 欧盟框架
 

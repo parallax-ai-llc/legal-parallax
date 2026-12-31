@@ -4,7 +4,8 @@ name: "法人格否認の法理：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["会社法", "責任法", "債権者保護"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Piercing_the_corporate_veil"
 lastUpdated: "2026-03-11"
@@ -95,6 +96,11 @@ Robert Thompson教授の法人格否認事例に関する画期的な実証研�
 
 ドイツの裁判所および学説は、法人格否認の限定された定義されたカテゴリーのみを認めている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="カールスルーエの連邦通常裁判所（Bundesgerichtshof）" loading="lazy" />
+<figcaption>カールスルーエの連邦通常裁判所（BGH）は、Bremer Vulkan（2001年）やTrihotel（2007年）における存立破壊的侵害を含め、透視責任（Durchgriffshaftung）の限定的な類型を確立した。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Vermögensvermischung（資産混同）：** 株主の個人資産と法人の資産が完全に混同し分離が不可能な場合、法人の独立した主体性が否認される。BGHは、混同は意図的である必要はなく、分離を不可能にする不十分な帳簿管理で足りると判示している。
 
 **Existenzvernichtender Eingriff（存在破壊的介入）：** BGHがTrihotel判決（BGH、2007年7月16日、II ZR 3/04）で再構成したこの法理は、故意に会社から資産を引き出し、それによって債権者に対する弁済能力を破壊した株主は、BGB第826条（良俗に反する故意の加害）に基づき個人的に責任を負うとするものである。Trihotel判決は法理的根拠を法人格否認から直接的な不法行為責任に転換し、技術的には債権者の直接請求ではなく、法人から株主に対する内部的な責任追及の請求とした。
@@ -123,6 +129,11 @@ Robert Thompson教授の法人格否認事例に関する画期的な実証研�
 
 CJEUは競争法における「単一経済単位」の概念を通じて、親会社の責任に関する強固な法理を発展させてきた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所は、Akzo Nobel v. Commission（2009年）で親会社が完全子会社に決定的影響力を行使していると推定した。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Akzo Nobel NV v. Commission (C-97/08 P、大法廷判決2009年9月10日)：** 裁判所は、親会社が完全所有子会社に対して決定的影響力を行使しているとの反証可能な推定を確立し、親会社を子会社の競争法違反について連帯して責任を負うものとした。親会社は、子会社が市場において自律的に行動していたことを証明することによってのみ、この推定を覆すことができる。
 
 **Eni SpA v. Commission (C-508/11 P、2013年)：** 裁判所は、親会社が持株会社であり子会社の日常業務や反競争的行為に直接関与していなかった場合でも、この推定が適用されることを確認した。
@@ -132,6 +143,11 @@ CJEUは競争法における「単一経済単位」の概念を通じて、親�
 ### ECHRの判例法
 
 ECHRは、裁判を受ける権利および財産権の文脈で法人格の尊重について判断している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの裁判所はAgrotexim v. Greece（1995年）で、会社に対する措置の被害者であると主張する株主に対し、法人格を障壁として扱った。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **CDI Holding Aktiengesellschaft and Others v. Slovakia (Application No. 37398/97、2001年10月18日判決)：** 裁判所は、株主が会社の財産に関する請求を行い得るかどうかの判断において、法人格は通常尊重されなければならないが、会社が株主の権利のための単なる手段にすぎない例外的な状況では否認され得ることを認めた。
 

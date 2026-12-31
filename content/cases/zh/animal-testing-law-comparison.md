@@ -4,7 +4,8 @@ name: "动物实验：跨法域比较"
 date: "2025-02-25"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "比较法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Lab_mice_436262.jpg/1280px-Lab_mice_436262.jpg"
+imageCredit: "Understanding Animal Research, <a href=\"https://commons.wikimedia.org/wiki/File:Lab_mice_436262.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Animal_testing"
 lastUpdated: "2026-03-11"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-11"
 
 AWA的关键排除：AWA对"动物"的定义（9 C.F.R. § 1.1）明确排除"为研究用途而繁育的鸟类、Rattus属大鼠和Mus属小鼠"。这一排除是美国动物实验法中最受批评的方面，因为这些物种估计占所有实验动物的95%以上。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="美国国会所在地——华盛顿特区的国会大厦。" loading="lazy" />
+<figcaption>美国国会所在地——华盛顿特区的国会大厦。<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **FDA现代化法2.0（2022年）：** 修订了《联邦食品药品化妆品法》，取消了药物在人体临床试验前须经动物实验的要求，允许使用替代方法。这不禁止动物实验，但消除了联邦强制要求。
 
 加利福尼亚、内华达、伊利诺伊、弗吉尼亚等多个州已颁布化妆品动物实验禁令。
@@ -55,6 +61,11 @@ AWA的关键排除：AWA对"动物"的定义（9 C.F.R. § 1.1）明确排除"�
 ## 欧洲人权法院/欧盟框架
 
 **EU Directive 2010/63/EU：** 第1条第1款确立"尽快以科学上可行的方式完全替代对活体动物的实验程序"作为最终目标。第4条使替代成为约束性义务。第15条要求所有实验按严重程度分类（不恢复、轻微、中等或严重）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧盟委员会总部——布鲁塞尔贝尔莱蒙大楼。" loading="lazy" />
+<figcaption>欧盟委员会总部——布鲁塞尔贝尔莱蒙大楼。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Regulation (EC) No 1223/2009关于化妆品：** 第18条禁止将最终配方或成分经过动物实验的化妆品投放市场。禁令分阶段实施：2004年（成品实验禁令）、2009年（成分实验禁令）、2013年3月（对所有经动物实验的化妆品的营销禁令）。
 

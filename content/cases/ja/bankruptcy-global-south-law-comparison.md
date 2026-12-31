@@ -4,7 +4,8 @@ name: "倒産法：グローバルサウス法的比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "倒産法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg"
+imageCredit: "Subhashish Panigrahi, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Insolvency"
 lastUpdated: "2026-03-17"
@@ -50,6 +51,11 @@ IBC（2016年5月28日制定）は全く新しい制度的アーキテクチャ�
 - **Essar Steel (2019) 15 SCC 1：** CoC の商業的判断が最優先であることを確立
 - **Vidarbha Industries (2022) 8 SCC 352：** 企業債務者がデフォルトした場合でもNCLTに裁量的拒否権があることを明確化
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Supreme_Court_of_India_front_view_03.jpg/1280px-Supreme_Court_of_India_front_view_03.jpg" alt="ニューデリーのインド最高裁判所" loading="lazy" />
+<figcaption>インド最高裁はSwiss Ribbons v. Union of India（2019年）で倒産・破産法（IBC）を合憲とした。<span class="credit">Pinakpani, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_front_view_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 成果
 
 2025年12月時点でIBCの成果（IBBIデータ）：CIRP開始約7,700件、再建計画による解決約1,000件（解決額合計3.16兆ルピー超）、清算による終結約2,100件、金融債権者の回収率約32％。
@@ -69,6 +75,11 @@ IBC（2016年5月28日制定）は全く新しい制度的アーキテクチャ�
 ### ブラジル
 
 2020年改正（Law 14,112）がDIPファイナンス、モデル法にインスパイアされた国際倒産規定、承継者責任の明確化を導入した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Edif%C3%ADcio_do_Tribunal_de_Justi%C3%A7a_de_S%C3%A3o_Paulo_%281%29.jpg/1280px-Edif%C3%ADcio_do_Tribunal_de_Justi%C3%A7a_de_S%C3%A3o_Paulo_%281%29.jpg" alt="サンパウロ州裁判所の庁舎" loading="lazy" />
+<figcaption>サンパウロ州裁判所。専門の商事部がブラジルの大型再建手続（recuperação judicial）の多くを扱う。<span class="credit">Fernanda Grillo, <a href="https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_do_Tribunal_de_Justi%C3%A7a_de_S%C3%A3o_Paulo_(1).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Oi S.A.（2016-2022年）：** ブラジル最大の司法回復、650億レアルの債務。再建計画は2017年12月に承認。
 

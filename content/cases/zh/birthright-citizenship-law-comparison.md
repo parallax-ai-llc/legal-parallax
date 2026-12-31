@@ -4,7 +4,8 @@ name: "出生公民权：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["移民法", "宪法", "国籍法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/92/WongKimArk.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "Unknown photographer, <a href=\"https://commons.wikimedia.org/wiki/File:WongKimArk.gif\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jus_soli"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国国籍法完全基于血统主义，反映了历史上对民族同质性和血统为基础的国家认同的强调。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/59/Republic_of_Korea_passport_1994.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" alt="大韩民国护照" loading="lazy" />
+<figcaption>韩国护照。依《国籍法》，韩国国籍依父母一方的血统（血统主义）而非出生地取得。<span class="credit">Ministry of Foreign Affairs (South Korea), <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_passport_1994.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **《国籍法》（국적법，1997）：** 取代了此前1948年的《国籍法》，现行法律经1997年改革以实现国籍传承中的性别平等。
 
@@ -66,6 +72,11 @@ lastUpdated: "2026-03-11"
 
 美国在主要国家中实行最广泛的属地主义，其根基在于第十四修正案。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="华盛顿特区的美国联邦最高法院大楼" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦最高法院，本文讨论的宪法界限由其判决确立。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **第十四修正案第1款（1868年）：** "所有在合众国出生或归化合众国的人，并受其管辖的人，均为合众国公民和其所居住州的公民。"
 
 **United States v. Wong Kim Ark, 169 U.S. 649 (1898)：** 最高法院判定，在旧金山出生的、其中国父母为永久居民（但依据《排华法案》不具归化资格）的儿童，根据第十四修正案系出生即为公民。法院将"受其管辖"解释为仅排除外国外交官子女和敌对占领军子女，而非一般外国居民的子女。
@@ -98,6 +109,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国从纯粹血统主义向混合制度的转变代表了欧洲历史上最重大的国籍法改革之一。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bundestag_Plenarsaal_24.06.2023_1.jpg/1280px-Bundestag_Plenarsaal_24.06.2023_1.jpg" alt="德国联邦议院全体会议厅" loading="lazy" />
+<figcaption>德国联邦议院全体会议厅。2000年国籍法改革引入有条件的出生地主义，2024年全面允许双重国籍。<span class="credit">Chaddy, <a href="https://commons.wikimedia.org/wiki/File:Bundestag_Plenarsaal_24.06.2023_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **历史背景——RuStAG (1913)：** 1913年的《帝国和国籍法》确立了严格的血统主义，反映了日耳曼民族性的种族观念。该法经修订后一直有效，直至2000年1月1日被《国籍法》（Staatsangehörigkeitsgesetz, StAG）取代。
 
@@ -155,6 +171,11 @@ ECN已由21个欧洲委员会成员国批准（值得注意的是法国、英国
 ### 欧盟公民权与国籍
 
 **TFEU第20条：** "持有成员国国籍的每个人均为欧盟公民。欧盟公民身份是对国家公民身份的补充，而非替代。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="卢森堡的欧盟法院" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院，负责为所有成员国解释欧盟法。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Rottmann v. Freistaat Bayern (Case C-135/08, CJEU, March 2, 2010)：** 法院判定，虽然国籍法属于成员国权限范围，但导致丧失欧盟公民身份的国籍撤销决定必须符合欧盟法律的比例原则。
 

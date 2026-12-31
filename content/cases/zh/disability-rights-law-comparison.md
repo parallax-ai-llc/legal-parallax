@@ -4,7 +4,8 @@ name: "残疾人权利：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["宪法", "人权", "残疾人法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/President_George_H._W._Bush_signs_into_law_the_Americans_with_Disabilities_Act_of_1990.jpg/1280px-President_George_H._W._Bush_signs_into_law_the_Americans_with_Disabilities_Act_of_1990.jpg"
+imageCredit: "George H. W. Bush Presidential Library, <a href=\"https://commons.wikimedia.org/wiki/File:President_George_H._W._Bush_signs_into_law_the_Americans_with_Disabilities_Act_of_1990.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Disability_rights"
 lastUpdated: "2026-03-11"
@@ -78,6 +79,11 @@ lastUpdated: "2026-03-11"
 
 **Tennessee v. Lane, 541 U.S. 509 (2004)：** 在一个涉及法院大楼无障碍问题的案件中，维持ADA Title II作为国会依据第十四修正案第5款行使执行权的有效立法。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="在Olmstead诉L.C.案（1999年）中裁定无正当理由的机构隔离构成残疾歧视的美国联邦最高法院" loading="lazy" />
+<figcaption>在Olmstead诉L.C.案（1999年）中裁定无正当理由的机构隔离构成残疾歧视的美国联邦最高法院<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 网站无障碍
 
 ADA Title III已被司法部和联邦法院解释为涵盖网站无障碍，但尚未颁布正式法规。大量针对网站不可访问的企业提起的诉讼已被提交，Web Content Accessibility Guidelines (WCAG) 2.1 AA标准已成为ADA网络合规的事实标准。
@@ -108,6 +114,11 @@ SGB IX下的就业配额制度要求拥有20名或以上员工的雇主确保5%�
 
 BFSG将欧盟European Accessibility Act (Directive 2019/882)转化为德国国内法，为私营部门提供的产品（电脑、智能手机、ATM机、售票机）和服务（电子商务、银行、电信）制定了无障碍要求，相关要求自2025年6月28日起生效。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Wheelchair_Accessible_-_geograph.org.uk_-_3030071.jpg/1280px-Wheelchair_Accessible_-_geograph.org.uk_-_3030071.jpg" alt="无台阶、轮椅可通行的入口" loading="lazy" />
+<figcaption>无台阶、轮椅可通行的入口<span class="credit">Ross Watson, <a href="https://commons.wikimedia.org/wiki/File:Wheelchair_Accessible_-_geograph.org.uk_-_3030071.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## ECHR与欧盟
 
 ### 联合国《残疾人权利公约》（CRPD, 2006年）
@@ -128,6 +139,11 @@ CRPD于2006年12月13日经联合国大会通过，是残疾人权利的主要�
 **Alajos Kiss v. Hungary（申诉编号38832/06, 2010年）：** 法院裁定，匈牙利自动剥夺所有受部分监护人员投票权的规定违反了第一议定书第3条（自由选举权），确立了基于残疾的一揽子投票权限制不成比例的原则。
 
 **Çam v. Turkey（申诉编号51500/08, 2016年）：** 法院裁定，土耳其在未考虑可能的便利措施的情况下拒绝一名盲人学生入学音乐学院，违反了结合第一议定书第2条（受教育权）解读的第14条，承认未提供合理便利构成歧视。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院人权大厦" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院人权大厦<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧盟《无障碍法》（Directive 2019/882）
 

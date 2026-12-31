@@ -4,7 +4,8 @@ name: "被害人权利：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑事诉讼", "人权法", "被害人权益保护"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ae/Statue_of_Justice.jpg"
+imageCredit: "Ibrahimmusa4, <a href=\"https://commons.wikimedia.org/wiki/File:Statue_of_Justice.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Victim%27s_rights"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的被害人权利框架建立在三大支柱之上：宪法保护、法定权利和机构支持服务。《宪法》第27(5)条规定："犯罪被害人有权根据法律规定的条件在审判过程中作出陈述"，将被害人参与确立为一项宪法权利而不仅仅是法定特权。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="韩国宪法法院大楼" loading="lazy" />
+<figcaption>韩国宪法法院;《宪法》第27条第5款保障犯罪被害人在刑事程序中的陈述权。<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 《犯罪被害人保护法》（범죄피해자 보호법）
 
@@ -144,6 +150,11 @@ StPO第403-406c条提供了一种附带程序，使被害人能够在刑事程�
 
 **知情权（第4-6条）：** 被害人必须从首次与主管当局接触时起获得有关其权利、可用支持服务、如何获取法律建议以及如何参与程序的信息。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="斯特拉斯堡欧洲议会全会厅" loading="lazy" />
+<figcaption>欧洲议会,于2012年与理事会共同通过《受害人权利指令》。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **理解和被理解的权利（第3条）：** 与被害人的所有交流必须使用简单易懂的语言，考虑到包括残疾、年龄和成熟度在内的个人特征。
 
 **被听取的权利（第10条）：** 被害人必须有权在刑事程序中被听取并提供证据，但程序规则由国家法律决定。
@@ -157,6 +168,11 @@ StPO第403-406c条提供了一种附带程序，使被害人能够在刑事程�
 欧洲人权法院发展了广泛的判例，要求各国通过有效的调查和起诉来保护被害人：
 
 **Osman v. United Kingdom, 申请编号23452/94, 1998年10月28日判决：** 法院确立了第2条对各国施加积极义务，采取预防性的运营措施保护生命因他人犯罪行为面临风险的个人，前提是当局知道或应当知道真实和直接的风险。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧洲人权法院审判庭" loading="lazy" />
+<figcaption>欧洲人权法院,要求国家通过有效的调查和起诉保护被害人。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **M.C. v. Bulgaria, 申请编号39272/98, 2003年12月4日判决：** 法院认为第3条要求各国对任何非自愿的性行为进行处罚和有效起诉，对性犯罪的调查和起诉不得依赖于被害人的身体抵抗证据。
 

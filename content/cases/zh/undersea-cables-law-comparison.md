@@ -4,7 +4,8 @@ name: "海底电缆监管：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "海事法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/CS_Decisive_departing_Charleston.jpg/1280px-CS_Decisive_departing_Charleston.jpg"
+imageCredit: "Pburka, <a href=\"https://commons.wikimedia.org/wiki/File:CS_Decisive_departing_Charleston.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Submarine_communications_cable"
 lastUpdated: "2026-03-16"
@@ -13,6 +14,11 @@ lastUpdated: "2026-03-16"
 ## 摘要
 
 海底通信电缆承载约99%的洲际数据流量，使其法律监管成为关键的国家安全、经济基础设施和国际合作问题。海底电缆的监管框架涵盖国际海事法、电信监管、环境保护、国家安全审查以及处理破坏行为的刑法规定。韩国通过《电信事业法》（전기통신사업법）和《公有水面管理及填埋法》（공유수면 관리 및 매립에 관한 법률）监管海底电缆，由韩国通信委员会和海洋水产部行使重叠管辖权。美国根据《1921年电缆登陆许可法》（47 U.S.C. § 34-39）要求电缆登陆许可证，由FCC管理，由美国外国投资委员会（CFIUS）就国家安全问题进行审查，国务院的"电信团队"（现为评估外国参与美国电信服务部门委员会）评估外国所有权。德国通过2021年TKG、《联邦矿业法》（Bundesberggesetz, BBergG）（针对海底活动）和联邦海事和水文局（BSH）（用于环境许可）监管电缆登陆和运营。国际法律框架以《联合国海洋法公约》（UNCLOS, 1982）第79条、第112-115条以及1884年《保护海底电缆国际公约》（巴黎）为基础，并由国际电缆保护委员会（ICPC）的推荐做法补充。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/Submarine_cable_cross-section.svg" alt="海底通信电缆的横截面，可见包裹光纤的铠装层与绝缘层。" loading="lazy" />
+<figcaption>海底通信电缆的横截面，可见包裹光纤的铠装层与绝缘层。<span class="credit">Mysid, <a href="https://commons.wikimedia.org/wiki/File:Submarine_cable_cross-section.svg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 比较表
 
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-16"
 
 ## 美国
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Verizon_Hillsboro_Cable_Landing_Station_-_Oregon.JPG/1280px-Verizon_Hillsboro_Cable_Landing_Station_-_Oregon.JPG" alt="美国俄勒冈州希尔斯伯勒的跨太平洋海缆登陆站；在美国登陆海缆须取得FCC的海缆登陆许可。" loading="lazy" />
+<figcaption>美国俄勒冈州希尔斯伯勒的跨太平洋海缆登陆站；在美国登陆海缆须取得FCC的海缆登陆许可。<span class="credit">M.O. Stevens, <a href="https://commons.wikimedia.org/wiki/File:Verizon_Hillsboro_Cable_Landing_Station_-_Oregon.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 联邦框架
 
 美国通过反映电缆与电信、国家安全、海事和环境管辖权交叉的多机构框架监管海底电缆：
@@ -103,6 +114,11 @@ lastUpdated: "2026-03-16"
 
 ## 德国
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/23/BSH_Hamburg_015.jpg" alt="位于汉堡的德国联邦海事与水文局（BSH）总部，负责德国海域海缆的许可审批。" loading="lazy" />
+<figcaption>位于汉堡的德国联邦海事与水文局（BSH）总部，负责德国海域海缆的许可审批。<span class="credit">GeorgHH, <a href="https://commons.wikimedia.org/wiki/File:BSH_Hamburg_015.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 法律框架
 
 德国的海底电缆监管反映了其作为主要北海和波罗的海沿海国家的地位，拥有广泛的电缆基础设施：
@@ -136,6 +152,11 @@ lastUpdated: "2026-03-16"
 - **波罗的海电缆损坏调查（2023-2024）：** 2023年10月，Balticconnector天然气管道和一条海底电信电缆（C-Lion1，将芬兰连接到德国）在波罗的海同时受损。调查由芬兰、爱沙尼亚、德国和中国当局协调，得出结论：一艘悬挂中国国旗的船只（Newnew Polar Bear）拖动其锚穿过海床，切断了管道和电缆。该事件证明了海底基础设施的脆弱性，并促使呼吁加强国际保护机制。德国联邦检察官（Generalbundesanwalt）根据StGB第317条和第305a条展开调查。
 
 - **北溪破坏调查（2022-2025）：** 虽然主要涉及天然气管道，但北溪调查确立了与海底电缆保护相关的法律先例，包括德国对大陆架基础设施损坏的刑事管辖权范围、StGB破坏条款对海底设施的适用以及调查海底基础设施袭击的国际合作机制。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/Nord_Stream_gas_leaks_2022.svg" alt="2022年9月波罗的海北溪管道爆炸地点示意图。" loading="lazy" />
+<figcaption>2022年9月波罗的海北溪管道爆炸地点示意图。<span class="credit">FactsWithoutBias1, <a href="https://commons.wikimedia.org/wiki/File:Nord_Stream_gas_leaks_2022.svg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **BSH诉海上风电开发商（电缆穿越争端，2024）：** BSH调解了一家海底电信电缆运营商与一家海上风电开发商之间的争端，该开发商的输出电缆路线穿过现有的电信电缆。BSH确立了穿越设计标准（最小垂直分离1米，保护性穿越结构）和穿越安装的成本分担原则。
 

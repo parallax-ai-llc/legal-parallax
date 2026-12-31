@@ -4,7 +4,8 @@ name: "毒品贩运：跨司法管辖区比较"
 date: "2024-12-01"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "毒品政策"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Coast_Guard_offloads_%2444.2_million_of_cocaine_interdicted_in_the_Caribbean_Sea_151026-G-KA744-001.jpg/1280px-Coast_Guard_offloads_%2444.2_million_of_cocaine_interdicted_in_the_Caribbean_Sea_151026-G-KA744-001.jpg"
+imageCredit: "Ricardo Castrodad, <a href=\"https://commons.wikimedia.org/wiki/File:Coast_Guard_offloads_$44.2_million_of_cocaine_interdicted_in_the_Caribbean_Sea_151026-G-KA744-001.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Illegal_drug_trade"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 | 韩国国民海外吸毒 | 第59条 | 最高五年有期徒刑 |
 | 持有精神活性药品 | 第60条 | 最高五年有期徒刑 |
 | 持有大麻 | 第61条 | 最高五年有期徒刑 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD_%EC%84%B8%EA%B4%80%EA%B2%80%EC%83%89%EB%8C%80_01.jpg/1280px-%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD_%EC%84%B8%EA%B4%80%EA%B2%80%EC%83%89%EB%8C%80_01.jpg" alt="仁川国际机场的海关检查台" loading="lazy" />
+<figcaption>仁川国际机场的海关检查台<span class="credit">revi, <a href="https://commons.wikimedia.org/wiki/File:%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD_%EC%84%B8%EA%B4%80%EA%B2%80%EC%83%89%EB%8C%80_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/kr/deed.en">CC BY 2.0 kr</a></span></figcaption>
+</figure>
 
 ### 关键原则
 
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-11"
 
 **Alleyne v. United States, 570 U.S. 99 (2013)：** 法院裁定任何增加强制最低刑的事实必须提交陪审团并经排除合理怀疑证明，将第六修正案保护适用于毒品案件的强制最低刑。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="在美国诉布克案（2005年）中将联邦量刑指南改为参考性的美国联邦最高法院" loading="lazy" />
+<figcaption>在美国诉布克案（2005年）中将联邦量刑指南改为参考性的美国联邦最高法院<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -118,6 +129,11 @@ lastUpdated: "2026-03-11"
 
 德国法院对根据BtMG第29条被定罪的初犯基本贩运犯罪者通常判处缓刑（Bewaehrung），特别是当数量适中且被告表现出接受治疗的意愿时。然而，对于加重和团伙相关的贩运，三至八年的刑期是典型的，十五年法定最高刑仅适用于最严重的案件。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Bundeskriminalamt_-_panoramio.jpg/1280px-Bundeskriminalamt_-_panoramio.jpg" alt="主导德国打击有组织毒品贩运的联邦刑事警察局（BKA）" loading="lazy" />
+<figcaption>主导德国打击有组织毒品贩运的联邦刑事警察局（BKA）<span class="credit">Uli Herrmann, <a href="https://commons.wikimedia.org/wiki/File:Bundeskriminalamt_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 欧洲框架
 
 ### EU Drugs Strategy 2021-2025
@@ -131,6 +147,11 @@ lastUpdated: "2026-03-11"
 ### 欧盟毒品贩运最低标准
 
 Council Framework Decision 2004/757/JHA为欧盟成员国的毒品贩运犯罪定义和刑罚确立了最低规则。该决定要求以下行为在未经授权时应受刑事处罚：毒品的生产、制造、提取、制备、供应、分销、销售、交付、经纪、发送、中转、运输、进口和出口。基本犯罪的最低最高刑设定为一至三年，涉及有组织犯罪或大量的加重犯罪为五至十年。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg" alt="协调欧盟跨境毒品贩运调查的海牙欧洲刑警组织总部" loading="lazy" />
+<figcaption>协调欧盟跨境毒品贩运调查的海牙欧洲刑警组织总部<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_931.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 欧盟内部的国家差异
 
@@ -149,6 +170,11 @@ Council Framework Decision 2004/757/JHA为欧盟成员国的毒品贩运犯罪�
 ### 欧洲人权法院
 
 ECHR主要通过欧洲人权公约第三条（禁止酷刑）和第六条（公正审判权）处理毒品贩运问题。在Jalloh v. Germany (2006)等案件中，法院裁定强制疑似毒品贩运者服催吐剂以回收吞咽的毒品构成第三条下的不人道和有辱人格的待遇，确立了即使在贩运案件中执法方法的限度。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

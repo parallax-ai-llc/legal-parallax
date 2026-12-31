@@ -4,7 +4,8 @@ name: "养老金制度：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["劳动法", "社会保障", "退休政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Signing_Of_The_Social_Security_Act.jpg/1280px-Signing_Of_The_Social_Security_Act.jpg"
+imageCredit: "Social Security Online, <a href=\"https://commons.wikimedia.org/wiki/File:Signing_Of_The_Social_Security_Act.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pension"
 lastUpdated: "2026-03-11"
@@ -115,6 +116,11 @@ lastUpdated: "2026-03-11"
 
 **设立：** 德国通过俾斯麦1889年的《残疾和老年保险法》（Gesetz betreffend die Invaliditäts- und Altersversicherung）建立了世界上第一个国家养老金制度。该制度现编入《社会法典第六编》（Sozialgesetzbuch VI, SGB VI）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/66/2005-09-29%2C_Stralsund%2C_Logo_Deutsche_Rentenversicherung_am_Geb%C3%A4ude_der_Deutschen_Rentenversicherung_Bund.jpg" alt="施特拉尔松德德国法定养老保险(Deutsche Rentenversicherung)大楼上的标志。" loading="lazy" />
+<figcaption>施特拉尔松德德国法定养老保险(Deutsche Rentenversicherung)大楼上的标志。<span class="credit">Klugschnacker, <a href="https://commons.wikimedia.org/wiki/File:2005-09-29,_Stralsund,_Logo_Deutsche_Rentenversicherung_am_Geb%C3%A4ude_der_Deutschen_Rentenversicherung_Bund.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.5">CC BY 2.5</a></span></figcaption>
+</figure>
+
 **结构：** GRV是现收现付制度，由18.6%的工资税缴费（雇主9.3%，雇员9.3%）筹资，辅以联邦补贴（Bundeszuschuss），约占总支出的24%。该制度几乎覆盖所有雇员和某些类别的自营业者。
 
 **给付计算：** 养老金公式基于收入积分（Entgeltpunkte）：一年的平均收入产生一个收入积分。养老金数额等于收入积分数乘以当前养老金点值（Rentenwert），2024年7月为每月39.32欧元（西部）。45年平均收入的标准养老金（Standardrente或Eckrente）提供约48%的税前（毛）平均收入替代率。
@@ -174,6 +180,11 @@ Regulation (EU) 2019/1238于2019年6月20日通过，2022年3月22日起适用�
 ### ECHR
 
 欧洲人权法院主要根据第一议定书第1条（财产保护）审理养老金权利问题。在Stec and Others v. United Kingdom（2006年）中，大审判庭确认养老金给付构成"财产"，差别待遇须符合第14条非歧视要求。在Carson v. United Kingdom（Application No. 42184/05, 2010年）中，大审判庭裁定英国不向某些非欧盟国家退休者调升养老金的政策不违反第14条结合第一议定书第1条。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

@@ -4,7 +4,8 @@ name: "증인 보호: 국제 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사소송법", "공공안전", "조직범죄"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f2/Badge-silver.jpg"
+imageCredit: "USMS Publishing &amp; Multimedia Services, <a href=\"https://commons.wikimedia.org/wiki/File:Badge-silver.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Witness_protection"
 lastUpdated: "2026-03-11"
@@ -139,6 +140,11 @@ WITSEC 외에도 여러 주가 자체 증인 보호 프로그램을 운영하며
 - 재정 지원 및 취업 지원
 - 심리 지원
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/BKA-Wiesbaden-aeppelallee.JPG/1280px-BKA-Wiesbaden-aeppelallee.JPG" alt="비스바덴의 독일 연방범죄수사청(BKA)" loading="lazy" />
+<figcaption>비스바덴의 연방범죄수사청(BKA). 독일의 증인보호는 BKA와 각 주 경찰의 증인보호 부서가 맡는다.<span class="credit">Wo st 01, <a href="https://commons.wikimedia.org/wiki/File:BKA-Wiesbaden-aeppelallee.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### StPO상의 절차적 보호
 
 **StPO 제68조 제2항:** 증인 또는 다른 사람에 대한 위험의 우려가 있을 때 증인이 주거 주소 대신 직장 주소를 제공할 수 있도록 허용한다.
@@ -165,6 +171,11 @@ ECHR은 제2조 및 제3조에 따른 증인 보호 국가 의무와 제6조 제
 
 **Schatschaschwili v. Germany [GC], Application No. 9154/10, 2015년 12월 15일 판결:** 대재판부는 Al-Khawaja 기준을 추가로 정교화하여, 증언이 유일한 또는 결정적 증거를 구성하는 경우에도 전반적 공정성을 보장하는 충분한 상쇄적 요소가 있다면 증거능력 인정이 제6조를 위반하지 않을 수 있다고 명확히 하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>증인 보호와 제6조에 따른 피고인의 증인신문권 사이의 균형을 판단하는 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 유럽평의회 권고 CM/Rec(2005)9
 
 증인 및 사법협력자 보호에 관한 이 권고는 포괄적 기준을 수립한다:
@@ -181,6 +192,11 @@ ECHR은 제2조 및 제3조에 따른 증인 보호 국가 의무와 제6조 제
 ### Europol 및 국경 간 협력
 
 Europol은 증인보호네트워크를 통해 국경 간 증인 보호 협력을 촉진하며, 이를 통해 각국 증인 보호 프로그램 간의 조정과 모범 사례 공유를 가능하게 한다. 국경 간 보호는 위협이 복수 법역에서 발생할 수 있는 조직범죄 사건에서 특히 중요하다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg" alt="헤이그의 유로폴 본부" loading="lazy" />
+<figcaption>각국 증인보호 프로그램의 국경 간 협력을 조율하는 증인보호 네트워크를 운영하는 헤이그의 유로폴.<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_931.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

@@ -4,7 +4,8 @@ name: "一事不再理：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑事诉讼法", "宪法", "人权"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_3.jpg/1280px-Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_3.jpg"
+imageCredit: "Killarnee, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_3.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Double_jeopardy"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-11"
 
 - **宪法法院裁定94Hun-Ka12（1994年）：** 确认宪法第13条第1款的一事不再理条款仅在判决成为终局后适用，上诉程序构成原审的延续而非新的起诉。
 - **最高法院裁定2009Do14407（2010年）：** 阐明基于有利于被告的新发现证据而在终局有罪判决后进行的再审（재심）不违反*ne bis in idem*，因为其以有利于被告为目的。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="位于首尔钟路区的韩国宪法法院" loading="lazy" />
+<figcaption>位于首尔钟路区的韩国宪法法院<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## 美国
 
@@ -117,6 +123,11 @@ lastUpdated: "2026-03-11"
 | *Gamble v. United States* | 2019 | 以7比2重申双重主权原则 |
 | *Denezpi v. United States* | 2022 | 将双重主权扩展至部落法院程序 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="在Gamble诉美国案（2019年）中重申双重主权原则的美国联邦最高法院" loading="lazy" />
+<figcaption>在Gamble诉美国案（2019年）中重申双重主权原则的美国联邦最高法院<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -145,6 +156,11 @@ lastUpdated: "2026-03-11"
 - 该条款同时违反了禁止双重追诉和禁止溯及既往原则
 
 该裁判重申了德国的*ne bis in idem*保护是世界上最为绝对的，即使对最严重的罪行也不允许例外。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2023年宣告允许谋杀罪无罪判决后再审的法律违宪的德国联邦宪法法院" loading="lazy" />
+<figcaption>2023年宣告允许谋杀罪无罪判决后再审的法律违宪的德国联邦宪法法院<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 再审程序（Wiederaufnahme）
 
@@ -209,6 +225,11 @@ lastUpdated: "2026-03-11"
 
 大审判庭澄清了"终局"裁判的含义，认定裁判在不可撤销时即为终局，即不再有常规救济手段可用。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### 《欧盟基本权利宪章》第50条
 
 **《欧盟基本权利宪章》第50条**规定：
@@ -226,6 +247,11 @@ lastUpdated: "2026-03-11"
 
 - **Menci（C-524/15，2018年）：** 同一成员国内的平行刑事和行政税务程序可能与《宪章》第50条相容，前提是对权利的限制具有比例性且真正反映互补目的。
 - **Spasic（C-129/14，2014年）：** CISA第54条中的执行条件（要求刑罚已执行或正在执行）与《宪章》第50条相容。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="位于卢森堡的欧盟法院" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院<span class="credit">Cédric Puisney from Brussels, Belgium, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

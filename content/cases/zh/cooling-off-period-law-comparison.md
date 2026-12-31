@@ -4,7 +4,8 @@ name: "冷静期：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["消费者保护", "合同法", "电子商务法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Signing_for_a_parcel_delivery_on_a_phone.jpg/1280px-Signing_for_a_parcel_delivery_on_a_phone.jpg"
+imageCredit: "Meanwell Packaging, <a href=\"https://commons.wikimedia.org/wiki/File:Signing_for_a_parcel_delivery_on_a_phone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cooling-off_period"
 lastUpdated: "2026-03-11"
@@ -83,6 +84,11 @@ lastUpdated: "2026-03-11"
 - **适用范围：** 在买方住所、工作场所或卖方临时营业场所（如酒店房间、会议中心）进行的25美元以上上门销售
 - **要求：** 卖方须告知买方取消权，提供两份取消表格，并提供载有取消信息的收据
 - **排除情形：** 25美元以下的销售；在卖方固定营业场所进行的销售；不动产、保险或证券销售；买方要求的紧急房屋维修销售
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="华盛顿特区的联邦贸易委员会大楼" loading="lazy" />
+<figcaption>联邦贸易委员会的冷静期规则赋予买方对在家中或临时销售场所达成的25美元以上上门销售在3个工作日内取消的权利。<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **2023年规则更新：** 联邦贸易委员会于2023年对规则进行了现代化更新：(1) 将适用范围扩展至通过视频通话和其他远程方式进行的销售（当卖方不在固定营业场所时）；(2) 要求卖方在以电子方式进行销售时以电子方式提供取消表格。
 
@@ -169,6 +175,11 @@ lastUpdated: "2026-03-11"
 
 联邦最高法院就撤回权作出了大量判决：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="卡尔斯鲁厄的德国联邦最高法院大楼" loading="lazy" />
+<figcaption>德国联邦最高法院就撤回权作出了大量判决，其中包括《民法典》第312g条第2款卫生例外的适用范围。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BGH, VIII ZR 249/14 (2016)：** 拆除床垫保护包装的买方仍可行使撤回权，因为卫生例外（《民法典》第312g(2)(3)条）要求产品必须是"密封"的且密封与健康或卫生相关——普通床垫包装不构成此种密封。
 
 **BGH, I ZR 7/16 (2017)：** 消费者发送的"我想退回产品"的电子邮件构成足够明确的撤回声明，即使未使用"Widerruf"（撤回）一词。
@@ -200,6 +211,11 @@ CRD是欧盟撤回权法的基石，为远程合同和营业场所外合同确�
 ### 欧盟法院判例
 
 **Messner v. Firma Stefan Krüger (C-489/07, 2009)：** 法院认定，要求消费者为撤回期间使用商品支付补偿的国内规则与（当时适用的）《远程销售指令》不兼容，因为这将阻止消费者行使其撤回权。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="卢森堡的欧盟法院" loading="lazy" />
+<figcaption>欧盟法院在Messner v. Firma Stefan Krüger案（2009年）中裁定，一般不得要求消费者为撤回期内对商品的使用支付补偿。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Walbusch Walter Busch (C-430/17, 2019)：** 法院就有限空间通信（如营销信函）的信息要求作出裁决，认定经营者必须始终提供有关撤回权的信息，但在空间有限的情况下可通过其他方式提供示范撤回表格。
 

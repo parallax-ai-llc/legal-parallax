@@ -4,7 +4,8 @@ name: "이전가격: 다국가 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["세법", "국제무역", "기업 규제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Ch%C3%A2teau_de_la_Muette,_Paris_19_March_2019_001.jpg/1280px-Ch%C3%A2teau_de_la_Muette,_Paris_19_March_2019_001.jpg"
+imageCredit: "MySociety, <a href=\"https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_19_March_2019_001.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Transfer_pricing"
 lastUpdated: "2026-03-11"
@@ -82,6 +83,11 @@ Treas. Reg. 1.482-7은 특수관계자가 무형자산 개발의 비용과 위�
 
 **Altera Corp. v. Commissioner, 941 F.3d 1200 (9th Cir. 2019):** 제9순회법원은 비용분담약정에서 주식기반보상 비용을 분담하도록 요구하는 재무부 규정을 유효하다고 판시하여, 동 규정을 무효화한 조세법원의 판결을 파기하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/United_States_Tax_Court_Building_02.jpg/1280px-United_States_Tax_Court_Building_02.jpg" alt="워싱턴 D.C.의 미국 조세법원 건물" loading="lazy" />
+<figcaption>Altera와 Medtronic 사건 등이 처음 다투어진 미국 조세법원.<span class="credit">Carol Highsmith, <a href="https://commons.wikimedia.org/wiki/File:United_States_Tax_Court_Building_02.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Medtronic v. Commissioner, Tax Court Docket No. 6944-11 (진행 중):** 푸에르토리코 자회사에 이전된 의료기기 기술에 대한 특수관계자 간 로열티 가격을 다투는 획기적 사건으로, IRS가 14억 달러 이상의 조정을 제안하였다.
 
 ## 독일
@@ -116,6 +122,11 @@ Treas. Reg. 1.482-7은 특수관계자가 무형자산 개발의 비용과 위�
 
 **BFH I R 4/17 (2021):** 기능이전에 대한 가상 정상가격 검증과 OECD 지침에 따른 표준 비교가능성 분석 간의 관계를 명확히 하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Bundesfinanzhof_M%C3%BCnchen_1.jpg/1280px-Bundesfinanzhof_M%C3%BCnchen_1.jpg" alt="뮌헨의 독일 연방재정법원(BFH)" loading="lazy" />
+<figcaption>뮌헨의 독일 연방재정법원(BFH)<span class="credit">Ricardalovesmonuments, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_M%C3%BCnchen_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR 및 EU
 
 ### OECD 이전가격 지침
@@ -132,6 +143,11 @@ Treas. Reg. 1.482-7은 특수관계자가 무형자산 개발의 비용과 위�
 유럽위원회는 정상가격 원칙을 이탈한 회원국의 이전가격 결정에 대해 국가보조금 규칙을 활용하여 이의를 제기하여 왔다:
 
 **Apple/아일랜드:** 위원회는 아일랜드의 세무 결정이 Apple에 직원이나 물리적 실체가 없는 "본사"에 거의 모든 이익을 배분하도록 허용하여 2014년 실효세율이 0.005%에 이르렀다고 판단하였다. CJEU는 2024년 9월 이 결정을 지지하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Berlaymont_building_(DSCF7542-DSCF7548).jpg/1280px-Berlaymont_building_(DSCF7542-DSCF7548).jpg" alt="브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩" loading="lazy" />
+<figcaption>애플·피아트·아마존에 대한 세무 결정에 국가보조금 규정을 적용한 유럽연합 집행위원회.<span class="credit">Trougnouf (Benoit Brummer), <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Fiat/룩셈부르크:** 일반법원은 룩셈부르크의 Fiat 금융회사에 대한 이전가격 결정이 부적절하게 좁은 자기자본 기준을 적용하여 보수 산정에서 정상가격 원칙을 이탈하였다는 위원회의 판단을 지지하였다.
 

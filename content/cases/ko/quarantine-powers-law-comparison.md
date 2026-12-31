@@ -4,7 +4,8 @@ name: "격리 권한: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["보건의료법", "공중보건", "헌법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Venezia_-_Isola_del_Lazzaretto_Vecchio.JPG/1280px-Venezia_-_Isola_del_Lazzaretto_Vecchio.JPG"
+imageCredit: "Godromil, <a href=\"https://commons.wikimedia.org/wiki/File:Venezia_-_Isola_del_Lazzaretto_Vecchio.JPG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Quarantine"
 lastUpdated: "2026-03-11"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-11"
 
 **전자 감시:** 코로나19 팬데믹 기간, 한국은 모바일 앱을 통한 의무적 자가격리 감시를 시행하였다. 격리 명령 대상자는 GPS 추적을 이용하여 준수 여부를 확인하는 "자가격리 안전보호" 앱을 설치하도록 요구되었다. 2020년에 정부는 격리 위반자에 대해 형사 감시 기술과의 비교를 야기한 전자 손목밴드를 도입하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Incheon_International_Airport_COVID-19_Quarantine_station_20200324_162549.jpg/1280px-Incheon_International_Airport_COVID-19_Quarantine_station_20200324_162549.jpg" alt="2020년 3월 인천국제공항 특별검역소의 코로나19 검사 부스" loading="lazy" />
+<figcaption>2020년 3월 인천국제공항에 마련된 코로나19 검사용 특별검역소.<span class="credit">*Youngjin This photo was taken with iPhone XS, <a href="https://commons.wikimedia.org/wiki/File:Incheon_International_Airport_COVID-19_Quarantine_station_20200324_162549.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 메르스 대응 및 교훈
 
 2015년 메르스(중동호흡기증후군) 유행은 한국에서 186명의 확진자와 38명의 사망자를 발생시켜 격리 인프라의 심각한 약점을 노출하였으며, 이후 코로나19 대응에 결정적이 된 입법 개혁을 촉발하였다. 메르스 대응은 감염 병원명의 지연 공개, 부적절한 접촉자 추적, 이동 제한에 대한 불충분한 법적 권한에 의해 저해되었다. 2015년과 2016년의 메르스 이후 개정은 역학조사를 위한 개인정보 수집 권한을 확대하고 의료시설에 감염 관리 조치를 시행하도록 요구하였다.
@@ -67,6 +73,11 @@ lastUpdated: "2026-03-11"
 
 **주의 경찰권:** 수정헌법 제10조는 주 경계 내의 격리를 포함한 공중보건에 대한 주요 책임을 주에 유보한다. 대부분의 주가 전염병 통제 법률을 제정하였으며, 다수가 조지타운대학교 오닐연구소의 로렌스 고스틴 교수가 존스홉킨스 보건안보센터와 협력하여 2001년 12월에 발표한 모범주긴급보건권한법(MSEHPA)의 영향을 받았다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Quarantine_notice_and_city_ordinance_restricting_landings_of_steamboats_or_other_water_craft_at_or_near_Cape_Girardeau%2C_October_8%2C_1878.jpg/1280px-Quarantine_notice_and_city_ordinance_restricting_landings_of_steamboats_or_other_water_craft_at_or_near_Cape_Girardeau%2C_October_8%2C_1878.jpg" alt="증기선 접안을 제한한 1878년 미주리주 케이프지라도의 검역 고시" loading="lazy" />
+<figcaption>1878년 황열병 유행 당시 증기선 접안을 제한한 미주리주 케이프지라도의 검역 고시와 시 조례. 주·지방정부 검역권 행사의 초기 사례이다.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Quarantine_notice_and_city_ordinance_restricting_landings_of_steamboats_or_other_water_craft_at_or_near_Cape_Girardeau,_October_8,_1878.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 코로나19 법적 쟁점
 
 코로나19 팬데믹은 연방 및 주 차원 모두에서 격리 및 이동 제한 권한에 관한 광범위한 소송을 야기하였다.
@@ -76,6 +87,11 @@ lastUpdated: "2026-03-11"
 **Biden v. Missouri (2022):** 연방대법원은 메디케어 및 메디케이드 인증 시설의 의료종사자에 대한 CMS의 코로나19 백신 접종 의무를 사회보장법에 따른 장관의 참여 조건 부과 권한의 유효한 행사라고 판단하여 합헌으로 인정하였다.
 
 **주 차원 쟁점:** 다수의 주 법원 결정이 봉쇄, 통행금지 및 집회 제한을 부과하는 주지사 비상 명령의 적법성을 다루었다. Wisconsin Legislature v. Palm (2020)에서 위스콘신 주 대법원은 주 보건장관이 규칙 제정 절차를 따르지 않고 명령을 발부하여 법률적 권한을 초과하였다고 판시하며 주의 "집에서 더 안전하게(Safer at Home)" 명령을 무효화하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/CDC_Headquarters_PHIL_10693.tif/lossy-page1-1280px-CDC_Headquarters_PHIL_10693.tif.jpg" alt="조지아주 애틀랜타의 CDC 로이벌 캠퍼스 본부" loading="lazy" />
+<figcaption>애틀랜타의 미국 질병통제예방센터(CDC) 본부. 연방대법원은 2021년 CDC의 전국적 퇴거 유예 조치를 무효화했다.<span class="credit">James Gathany, Centers for Disease Control and Prevention, <a href="https://commons.wikimedia.org/wiki/File:CDC_Headquarters_PHIL_10693.tif">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 처벌
 
@@ -101,6 +117,11 @@ lastUpdated: "2026-03-11"
 
 연방헌법재판소(BVerfG)는 2021년 11월 30일 획기적 판결(1 BvR 781/21 외)을 내려 야간 통행금지를 포함한 "연방 비상제동" 조치의 합헌성을 인정하였다. 법원은 통행금지가 기본법 제2조 제2항(인신의 자유), 제6조(혼인과 가족의 보호), 제8조(집회의 자유)에 따른 기본권을 침해하나, 기본법 제2조 제2항 제1문에 따른 생명과 건강의 보호를 위한 비례적 대응으로 정당화된다고 판시하였다. 법원은 팬데믹 기간의 불확실한 과학적 증거를 평가함에 있어 입법부의 광범위한 형성의 자유를 강조하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="카를스루에의 독일 연방헌법재판소" loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소. 2021년 11월 30일 '연방 비상 브레이크'의 야간 통행금지 조치를 합헌으로 판단했다.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Corona-Warn-App
 
 독일의 디지털 접촉자 추적 접근법은 한국과 뚜렷이 대비되었다. SAP와 도이체텔레콤이 개발하여 2020년 6월 16일에 출시된 Corona-Warn-App은 GPS 위치 데이터나 개인 식별자를 수집하지 않는 분산형 블루투스 기반 프로토콜(애플과 구글이 개발한 노출 알림 프레임워크)을 사용하였다. 이 프라이버시 보존적 설계는 GDPR 체계와 함께 슈타지 및 나치 시대 감시의 역사적 경험에 근거한 독일의 감시에 대한 높아진 민감성을 반영하였다. 이 앱은 4,800만 회 이상 다운로드되었으나 2023년 6월 1일에 종료되었다.
@@ -124,6 +145,11 @@ lastUpdated: "2026-03-11"
 
 **Vavřička and Others v. Czech Republic (Application No. 47621/13, 대재판부 판결, 2021년 4월 8일):** 격리가 아닌 의무적 소아 예방접종에 관한 사안이나, 대재판부의 결정은 공중보건 문제에 있어 국가의 광범위한 재량 여지를 확인하며, 의무적 예방접종 정책이 제8조 제2항에 따른 건강 보호를 위해 "민주사회에서 필요한" 것일 수 있다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소. 감염병 확산 방지를 위한 구금을 규정한 제5조 제1항 (e)호를 해석해 왔다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 코로나19 관련 신청
 
 유럽인권재판소는 코로나19 격리 및 봉쇄 조치에 이의를 제기하는 다수의 신청을 접수하였다. Communauté genevoise d'action syndicale (CGAS) v. Switzerland (Application No. 21881/20, 대재판부 판결, 2022년 11월 15일)에서 대재판부는 11 대 6으로 제11조(집회 및 결사의 자유)가 팬데믹 기간 스위스의 공개 집회 금지에 적용 가능하나 위반은 없다고 판시하며, 공중보건 근거에 기초한 정부의 정당화를 수용하였다.
@@ -131,6 +157,11 @@ lastUpdated: "2026-03-11"
 ### EU 디지털 코로나 인증서
 
 2021년 6월 14일 규정 (EU) 2021/953은 EU 내 국경 간 여행을 위한 예방접종, 회복 및 검사 현황을 확인하는 표준화되고 상호운용 가능한 시스템을 제공하는 EU 디지털 코로나 인증서(EUDCC) 체계를 확립하였다. 이 규정은 2021년 7월 1일에 시행되어 2023년 6월 30일에 만료되었다. 운영 기간 동안 EU/EEA 전역에서 23억 건 이상의 인증서가 발급되었다. 세계보건기구(WHO)는 이후 EU DCC 기술 체계를 글로벌 디지털 건강 인증 네트워크의 기초로 채택하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/EU_Digital_COVID_Certificate_-_P051292-978859.jpg/1280px-EU_Digital_COVID_Certificate_-_P051292-978859.jpg" alt="EU 디지털 코로나 인증서" loading="lazy" />
+<figcaption>EU 역내 국경 간 이동을 위해 규칙 (EU) 2021/953으로 도입된 EU 디지털 코로나 인증서.<span class="credit">European Commission, <a href="https://commons.wikimedia.org/wiki/File:EU_Digital_COVID_Certificate_-_P051292-978859.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### EU 건강안보 체계
 

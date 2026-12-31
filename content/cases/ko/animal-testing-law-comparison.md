@@ -4,7 +4,8 @@ name: "동물실험: 비교법적 분석"
 date: "2025-02-25"
 nationality: "글로벌"
 occupation: ["법률 분석", "형법", "비교법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Lab_mice_436262.jpg/1280px-Lab_mice_436262.jpg"
+imageCredit: "Understanding Animal Research, <a href=\"https://commons.wikimedia.org/wiki/File:Lab_mice_436262.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Animal_testing"
 lastUpdated: "2026-03-11"
@@ -51,6 +52,11 @@ lastUpdated: "2026-03-11"
 
 **동물복지법 (AWA):** AWA의 "동물" 정의(9 C.F.R. § 1.1)는 "연구용으로 사육된 조류, Rattus속 래트, Mus속 마우스"를 명시적으로 제외한다. 이 제외는 미국 동물실험법의 가장 비판받는 측면으로, 이들 종이 전체 실험동물의 95% 이상으로 추정된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="미국 의회가 있는 워싱턴 D.C.의 국회의사당." loading="lazy" />
+<figcaption>미국 의회가 있는 워싱턴 D.C.의 국회의사당.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **FDA 현대화법 2.0 (2022):** 연방식품의약품화장품법을 개정하여 인체 임상시험 전 동물실험 의무를 제거하고, 세포 기반 분석, 장기칩 기술, 컴퓨터 모델링 등 대안적 시험 방법을 사용할 수 있도록 허용하였다.
 
 ### 주 차원
@@ -77,6 +83,11 @@ lastUpdated: "2026-03-11"
 - **제1조 제1항 -- 목적:** "과학적·교육적 목적의 살아있는 동물에 대한 절차의 완전한 대체를 과학적으로 가능한 한 빨리" 수립하는 것을 목표.
 - **제4조 -- 대체, 감소, 개선 원칙 (3Rs):** 회원국은 과학적으로 만족스러운 비동물 방법이 이용 가능한 경우 동물 절차가 수행되지 않도록 보장해야 한다.
 - **제15조 -- 심각도 분류:** 모든 절차는 비회복, 경미, 중등도, 심각으로 분류해야 한다. 심각으로 분류된 프로젝트는 추가 정당화 요건을 충족해야 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="브뤼셀에 있는 유럽연합 집행위원회 본부 베를레몽 빌딩." loading="lazy" />
+<figcaption>브뤼셀에 있는 유럽연합 집행위원회 본부 베를레몽 빌딩.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Regulation (EC) No 1223/2009 화장품
 

@@ -4,7 +4,8 @@ name: "不法行為による死亡：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["民事法", "不法行為法", "人身傷害"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Korea_Seoul_20140507_12_%2813941922320%29.jpg/1280px-Korea_Seoul_20140507_12_%2813941922320%29.jpg"
+imageCredit: "Republic of Korea from Seoul, Republic of Korea, <a href=\"https://commons.wikimedia.org/wiki/File:Korea_Seoul_20140507_12_(13941922320).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wrongful_death_claim"
 lastUpdated: "2026-03-11"
@@ -69,6 +70,11 @@ SAPAは英国の2007年法人過失致死法（Corporate Manslaughter and Corpor
 
 **サムスン半導体労働者死亡事件（2007年～現在）：** 2007年に始まったサムスン電子の半導体工場労働者の白血病やその他のがんによる一連の死亡により、長期にわたる訴訟が提起された。死亡した労働者の遺族は、有毒化学物質への曝露が疾病の原因であると主張して不法行為死亡請求を提起した。2018年、サムスンは正式に謝罪し、調停合意を通じて影響を受けた労働者と遺族に補償することに同意し、個別の補償額は1件あたり最大1億5,000万ウォンに達した。これらの事件は、職業病による不法行為死亡請求における因果関係の立証の困難さを浮き彫りにした。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Memorial_for_the_victims_of_the_sinking_of_the_MV_Sewol_13.JPG/1280px-Memorial_for_the_victims_of_the_sinking_of_the_MV_Sewol_13.JPG" alt="檀園高校近くのセウォル号犠牲者追悼の壁" loading="lazy" />
+<figcaption>2014年のセウォル号沈没事故の犠牲者を追悼する安山・檀園高校近くの壁。事故後、国と企業を相手取った大規模な損害賠償訴訟が続いた。<span class="credit">Piotrus, <a href="https://commons.wikimedia.org/wiki/File:Memorial_for_the_victims_of_the_sinking_of_the_MV_Sewol_13.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### 法的枠組み
@@ -121,6 +127,11 @@ SAPAは英国の2007年法人過失致死法（Corporate Manslaughter and Corpor
 
 **BMW of North America, Inc. v. Gore, 517 U.S. 559 (1996)：** 最高裁判所はデュー・プロセス条項に基づく懲罰的損害賠償の憲法上の限界を確立し、著しく過大な懲罰的損害賠償は修正第14条に違反すると判示した。不法行為死亡事件ではないが、この判決は全国の不法行為死亡訴訟における懲罰的損害賠償に直接影響を与えている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="米国連邦最高裁判所の庁舎" loading="lazy" />
+<figcaption>Moragne対States Marine Lines事件(1970年)で一般海事法上の不法死亡訴権を認めた米国連邦最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 出訴期限
 
 不法行為死亡の出訴期限は州により大幅に異なり、通常1年から6年の範囲である。
@@ -171,6 +182,16 @@ SAPAは英国の2007年法人過失致死法（Corporate Manslaughter and Corpor
 
 **ラブパレード惨事訴訟（2010年）：** 2010年7月24日にデュースブルクで開催されたラブパレード音楽祭での群集圧死事故により21人が死亡し500人以上が負傷した後、遺族はイベント主催者とデュースブルク市に対して不法行為死亡請求を提起した。2017年に開始された刑事裁判は、出訴期限の満了により2020年に判決なく打ち切られ、民事請求が説明責任の主要な手段として残された。この事件は、大規模死傷事故に関するドイツ法の企業刑事責任の限界を浮き彫りにした。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Loveparade_Gedenkst%C3%A4tte_%2827602951724%29.jpg/1280px-Loveparade_Gedenkst%C3%A4tte_%2827602951724%29.jpg" alt="デュイスブルクのラブパレード追悼施設" loading="lazy" />
+<figcaption>2010年のラブパレード群衆事故で亡くなった21人を追悼するデュイスブルクの施設。<span class="credit">RundschauDuisburg from Duisburg, Deutschland, <a href="https://commons.wikimedia.org/wiki/File:Loveparade_Gedenkst%C3%A4tte_(27602951724).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Gedenkst%C3%A4tte_in_Le_Vernet_f%C3%BCr_die_Absturz-Opfer_des_Germanwing-Fluges_4U_9525-9525_-_8322.jpg/1280px-Gedenkst%C3%A4tte_in_Le_Vernet_f%C3%BCr_die_Absturz-Opfer_des_Germanwing-Fluges_4U_9525-9525_-_8322.jpg" alt="ル・ヴェルネのジャーマンウイングス9525便犠牲者追悼碑" loading="lazy" />
+<figcaption>2015年のジャーマンウイングス9525便墜落で亡くなった150人を追悼するフランス・ル・ヴェルネの碑。事故後、遺族はドイツの裁判所に損害賠償請求訴訟を提起した。<span class="credit">Elke Wetzig, <a href="https://commons.wikimedia.org/wiki/File:Gedenkst%C3%A4tte_in_Le_Vernet_f%C3%BCr_die_Absturz-Opfer_des_Germanwing-Fluges_4U_9525-9525_-_8322.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR・EU
 
 ### 欧州人権条約――第2条
@@ -209,6 +230,11 @@ Osman v. United Kingdom (1998)において、ECtHRは、当局が生命に対す
 **Gongadze v. Ukraine (2005)：** ジャーナリストのゲオルギー・ゴンガーゼの殺害を受け、裁判所はウクライナが第2条に実体的にも（脅威を認識しながらジャーナリストの生命を保護しなかったこと）手続的にも（不十分かつ意図的に妨害された調査を実施したこと）違反したと認定した。この事件は、国家機関の共謀が関与する事件における調査義務を強調した。
 
 **Oneryildiz v. Turkey (2004)：** 市営のゴミ集積場でのメタン爆発により、隣接するバラック地域の39人の住民が死亡した。大法廷は、生命を保護する積極的義務が公的であれ私的であれ危険な活動にまで及び、国家は生命に対する権利への脅威に対する実効的な抑止力を提供するよう設計された立法的・行政的枠組みを実施しなければならないと判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>McCann事件からÖneryıldız事件に至る第2条の判例で国家の生命保護義務を確立してきた欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU製造物責任枠組み
 

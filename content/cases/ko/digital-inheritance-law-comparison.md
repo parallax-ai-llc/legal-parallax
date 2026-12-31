@@ -4,7 +4,8 @@ name: "디지털 상속법: 비교법적 분석"
 date: "2026-03-16"
 nationality: "국제비교"
 occupation: ["법적 분석", "비교법", "상속법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg/1280px-Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg"
+imageCredit: "mikemacmarketing, <a href=\"https://commons.wikimedia.org/wiki/File:Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Digital_inheritance"
 lastUpdated: "2026-03-16"
@@ -91,6 +92,11 @@ RUFADAA가 통일 체계를 제공하지만, 상당한 주별 차이가 존재�
 
 - **Cardwell v. Borders (2024, 텍사스):** 텍사스 상속법원은 RUFADAA를 적용하여 암호화폐 거래소에 유산관리인에게 전체 거래 내역과 접근 자격증명을 제공하도록 명하여, RUFADAA의 수탁자 접근 규정이 중앙집중식 거래소뿐 아니라 탈중앙화 금융(DeFi) 지갑 인터페이스에도 적용됨을 확립하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Yahoo_Headquarters.jpg" alt="서니베일의 야후 본사. 매사추세츠주 대법원은 Ajemian v. Yahoo!(2016)에서 연방법이 사망한 이용자의 이메일을 상속재산 관리인에게 제공하는 것을 막지 않는다고 판단했다" loading="lazy" />
+<figcaption>서니베일의 야후 본사. 매사추세츠주 대법원은 Ajemian v. Yahoo!(2016)에서 연방법이 사망한 이용자의 이메일을 상속재산 관리인에게 제공하는 것을 막지 않는다고 판단했다<span class="credit">photographer Coolcaesar, <a href="https://commons.wikimedia.org/wiki/File:Yahoo_Headquarters.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -127,6 +133,11 @@ RUFADAA가 통일 체계를 제공하지만, 상당한 주별 차이가 존재�
 
 - **프랑크푸르트 고등법원, 암호화폐 상속 분쟁(2024):** 프랑크푸르트 고등법원은 사망자가 개인키를 기록하지 않은 비트코인 지갑에 관한 공동상속인 간의 분쟁을 다루었다. 법원은 비트코인이 상속인 간의 균등 분할을 요하는 유산 재산에 해당한다고 판시하고, 개인키를 찾기 위한 피상속인 기기의 디지털 포렌식 조사를 명하여 조사 비용을 유산에 부담시켰다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Karlsruhe-Bundesgerichtshof-04-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-04-2018-gje.jpg" alt="2018년 페이스북 계정이 편지·일기처럼 상속인에게 승계된다고 판결한 독일 연방대법원" loading="lazy" />
+<figcaption>2018년 페이스북 계정이 편지·일기처럼 상속인에게 승계된다고 판결한 독일 연방대법원<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-04-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU 체계
 
 ### 협약 조항
@@ -156,6 +167,11 @@ EU는 구체적인 디지털 상속 입법을 제정하지 않았으나, 여러 
 - **Bărbulescu v. Romania (대재판부, 2017, App. No. 61496/08):** 디지털 상속 사건은 아니나, 디지털 통신에 대한 프라이버시 기대에 관한 대재판부의 분석은 디지털 상속 맥락에서 상속인 접근과 통신 상대방 프라이버시 간의 형량에 참고가 된다.
 
 - **Delfi AS v. Estonia (대재판부, 2015, App. No. 64569/09):** 사용자 생성 콘텐츠에 대한 중개자 책임에 관한 재판소의 분석은 사망한 사용자의 디지털 콘텐츠를 보존하거나 접근을 제공할 플랫폼의 의무에 함의를 지닌다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 인권궁" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 인권궁<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

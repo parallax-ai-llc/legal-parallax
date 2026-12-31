@@ -4,7 +4,8 @@ name: "Pension alimentaire entre époux : analyse juridique comparée"
 date: "2026-03-11"
 nationality: "Comparatif"
 occupation: ["Droit de la famille", "Droit civil", "Droit financier"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg/1280px-NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg"
+imageCredit: "Островский Александр, Киев, <a href=\"https://commons.wikimedia.org/wiki/File:NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alimony"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ La pension alimentaire entre époux -- le soutien financier versé par un ex-con
 La Corée du Sud ne dispose pas d'un système de pension alimentaire de type occidental (entretien conjugal continu). Les conséquences financières du divorce sont traitées par deux mécanismes :
 
 **Dommages de consolation (위자료, article 843 du Code civil) :** Le conjoint fautif peut être condamné à verser des dommages de consolation au conjoint innocent en compensation de la souffrance émotionnelle causée par la rupture conjugale. Le montant est déterminé en tenant compte du degré de faute, de la durée du mariage, des circonstances du divorce et de la situation économique des deux parties. Les montants typiques varient de 20 à 100 millions de KRW.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="La Cour suprême de Corée à Seocho-gu, Séoul." loading="lazy" />
+<figcaption>La Cour suprême de Corée à Seocho-gu, Séoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Partage des biens (재산분할, article 839-2 du Code civil) :** Lors du divorce, chaque partie peut demander le partage des biens matrimoniaux. La Cour suprême (대법원) a établi que le partage des biens remplit deux fonctions :
 
@@ -87,6 +93,11 @@ La pension alimentaire aux États-Unis est entièrement régie par le droit des 
 - Mariage de 20 ans ou moins : ne dépassant pas 80 %
 - Mariage dépassant 20 ans : le tribunal peut ordonner une pension indéfinie
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="Le Capitole des États-Unis, siège du Congrès, à Washington." loading="lazy" />
+<figcaption>Le Capitole des États-Unis, siège du Congrès, à Washington.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Tax Cuts and Jobs Act (2017)
 
 Le TCJA a fondamentalement modifié l'économie de la pension alimentaire pour les divorces finalisés après le 31 décembre 2018 :
@@ -101,6 +112,11 @@ Le TCJA a fondamentalement modifié l'économie de la pension alimentaire pour l
 ### Cadre juridique
 
 L'entretien post-divorce (nachehelicher Unterhalt) est régi par les articles 1569-1586b du BGB. La réforme de 2008 (Unterhaltsrechtsänderungsgesetz) a fondamentalement transformé le système, passant d'une présomption de soutien continu à une présomption de responsabilité personnelle.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="La Cour fédérale de justice (BGH), plus haute juridiction civile et pénale d’Allemagne, à Karlsruhe." loading="lazy" />
+<figcaption>La Cour fédérale de justice (BGH), plus haute juridiction civile et pénale d’Allemagne, à Karlsruhe.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Principe de responsabilité personnelle (Eigenverantwortung)
 
@@ -139,6 +155,11 @@ Le Règlement gouverne les demandes transfrontalières d'entretien entre époux 
 ### Jurisprudence CEDH
 
 **Burden c. Royaume-Uni (Requête n° 13378/05, Grande Chambre, 29 avril 2008) :** La Grande Chambre a distingué les couples mariés des autres relations en termes d'obligations financières, notant que les conséquences juridiques du mariage, y compris les obligations alimentaires, justifient un traitement différentiel.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Le Palais des droits de l’homme de la Cour européenne des droits de l’homme à Strasbourg." loading="lazy" />
+<figcaption>Le Palais des droits de l’homme de la Cour européenne des droits de l’homme à Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Airey c. Irlande (1979) :** L'exigence d'un accès effectif aux tribunaux pour les procédures familiales s'étend aux demandes d'entretien entre époux.
 

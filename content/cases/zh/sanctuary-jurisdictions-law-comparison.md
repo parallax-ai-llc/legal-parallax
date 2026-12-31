@@ -4,7 +4,8 @@ name: "庇护城市：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["移民法", "宪法", "联邦制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Immigration_enforcement_prohibition_sign%2C_SAP_Center_Parking_Lot_A%2C_San_Jose%2C_California.jpg/1280px-Immigration_enforcement_prohibition_sign%2C_SAP_Center_Parking_Lot_A%2C_San_Jose%2C_California.jpg"
+imageCredit: "Mxn, <a href=\"https://commons.wikimedia.org/wiki/File:Immigration_enforcement_prohibition_sign,_SAP_Center_Parking_Lot_A,_San_Jose,_California.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sanctuary_city"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的单一制政府结构不赋予地方政府移民执法自主权。所有移民权力均根据《出入境管理法》（출입국관리법）集中于中央政府，地方政府没有独立的移民执法权。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Korea_Immigration_Service_logo_at_the_Incheon_International_Airport.jpg/1280px-Korea_Immigration_Service_logo_at_the_Incheon_International_Airport.jpg" alt="仁川国际机场的韩国出入境管理部门标识。" loading="lazy" />
+<figcaption>仁川国际机场的韩国出入境管理部门标识。<span class="credit">Vuong Tri Binh, <a href="https://commons.wikimedia.org/wiki/File:Korea_Immigration_Service_logo_at_the_Incheon_International_Airport.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **《多元文化家庭支持法》（다문화가족지원법，2008年）：** 虽然不是庇护政策，但该法代表了最接近韩国特色的类似制度。该法要求地方政府为多元文化家庭（다문화가정）——定义为至少有一名成员通过婚姻或归化获得韩国国籍的家庭——提供支持服务：
 
@@ -64,6 +70,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 美国的庇护城市运动植根于宪法联邦制原则，并引发了大量诉讼。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/U.S._Immigration_and_Customs_Enforcement_%28ICE%29_Enforcement_and_Removal_Operations%27_%28ERO%29_officers_in_West_Palm_Beach%2C_Florida_on_February_14%2C_2025_-_22.jpg/1280px-U.S._Immigration_and_Customs_Enforcement_%28ICE%29_Enforcement_and_Removal_Operations%27_%28ERO%29_officers_in_West_Palm_Beach%2C_Florida_on_February_14%2C_2025_-_22.jpg" alt="2025年在佛罗里达州执法的ICE执法与遣返行动人员——庇护政策拒绝协助的正是此类联邦执法。" loading="lazy" />
+<figcaption>2025年在佛罗里达州执法的ICE执法与遣返行动人员——庇护政策拒绝协助的正是此类联邦执法。<span class="credit">usicegov, <a href="https://commons.wikimedia.org/wiki/File:U.S._Immigration_and_Customs_Enforcement_(ICE)_Enforcement_and_Removal_Operations%27_(ERO)_officers_in_West_Palm_Beach,_Florida_on_February_14,_2025_-_22.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **反征用原则：**
 
@@ -126,6 +137,11 @@ ICE移民拘留令（I-247A表格）是向州和地方执法机关发出的请�
 
 德国的联邦结构将移民执法作为并行立法事项（《基本法》第74条第(1)款第4项）分配给各州（Länder），联邦政府制定法律框架，各州通过地方外国人管理局（Ausländerbehörden）实施。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Kirchenasyl_Deutschland_%2833947824668%29.jpg/1280px-Kirchenasyl_Deutschland_%2833947824668%29.jpg" alt="关于“教会庇护”(Kirchenasyl)的横幅——德国教区收容面临遣返的移民的传统。" loading="lazy" />
+<figcaption>关于“教会庇护”(Kirchenasyl)的横幅——德国教区收容面临遣返的移民的传统。<span class="credit">dronepicr, <a href="https://commons.wikimedia.org/wiki/File:Kirchenasyl_Deutschland_(33947824668).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **"海桥"运动（Seebrücke）：** 2018年为应对地中海难民危机而发起，超过250个德国城市宣布自己为"安全港"（sichere Häfen），愿意接收超出分配配额的额外难民：
 
 | 城市 | 宣布年份 | 主要承诺 |
@@ -163,6 +179,11 @@ ICE移民拘留令（I-247A表格）是向州和地方执法机关发出的请�
 ### 欧盟框架
 
 欧盟没有与美国庇护城市现象直接对等的制度，但欧盟层面的移民政策与成员国实施之间存在类似的张力。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。其M.S.S. v. Belgium and Greece案(2011年)判决影响了欧盟内部的庇护移送制度。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。其M.S.S. v. Belgium and Greece案(2011年)判决影响了欧盟内部的庇护移送制度。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **2024年《移民和庇护新公约》：**
 该综合改革方案包含强制团结机制：

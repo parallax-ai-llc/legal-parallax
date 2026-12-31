@@ -4,7 +4,8 @@ name: "伪证罪：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "法庭程序", "司法公正"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Statua_Iustitiae.jpg"
+imageCredit: "Deval Kulshrestha, <a href=\"https://commons.wikimedia.org/wiki/File:Statua_Iustitiae.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Perjury"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ lastUpdated: "2026-03-11"
 
 **南山3亿韩元案：** 前新韩银行行长辛尚勋和前行长李白淳被宣判伪证罪无罪。上诉法院依据最高法院先例裁定，即使被告人在程序上有资格以证人身份作证，其被告人身份仍然优先，不能因与自身犯罪相关的虚假证言被追诉伪证罪。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院大楼。" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院大楼。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **李在明教唆伪证案（2024年）：** 这一政治敏感案件检验了伪证教唆法律的边界。检察官要求对这位在野党领导人判处3年有期徒刑，指控其指示证人就李在明过去的刑事定罪撒谎。无罪判决凸显了证明教唆行为所需的高举证标准。
 
 ## 美国
@@ -90,6 +96,11 @@ lastUpdated: "2026-03-11"
 ### 标志性案例
 
 **Bronston v. United States, 409 U.S. 352 (1973)：** 最高法院一致裁定，在宣誓下作出的字面真实但具有误导性的回答不构成伪证。电影制片人Samuel Bronston在破产程序中被问及是否曾拥有瑞士银行账户。他回答其公司在那里有一个持续约六个月的账户——这是一个真实的陈述，但掩盖了他个人持续五年的瑞士账户。法院认为伪证法律针对的是故意虚假，而非误导性暗示，发现虚假性的责任在于询问律师提出精确的追问问题。该案至今仍是"字面真实"抗辩的主要权威判例。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="在Bronston v. United States案(1973年)中将联邦伪证罪限定于字面虚假陈述的美国联邦最高法院。" loading="lazy" />
+<figcaption>在Bronston v. United States案(1973年)中将联邦伪证罪限定于字面虚假陈述的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **United States v. Dunnigan, 507 U.S. 87 (1993)：** 最高法院维持了对审判证言中犯下伪证的加重量刑。Sharon Dunnigan在可卡因阴谋案审判中为自己辩护作证，否认了其他证人的有罪陈述。初审法院认定她犯了伪证罪并根据量刑指南第3C1.1条加重量刑。法院裁定，该做法不会违宪地限制为自己作证的权利，前提是初审法院对被告人就重要事项故意作出虚假证言作出具体认定。
 
@@ -140,6 +151,11 @@ lastUpdated: "2026-03-11"
 ### ECHR标志性案例
 
 **Vidal v. Belgium（1992年）：** 欧洲法院在布鲁塞尔上诉法院拒绝听取任何辩方证人并将被指控协助越狱的监狱看守判处4年有期徒刑时，认定违反了第6条。法院裁定，虽然第6条第3款(d)不要求听取每一位被请求的证人，但在没有理由的情况下拒绝听取任何辩方证人，对辩护权的限制程度与公正审判不相容。该案强调了对证言进行对抗式检验作为防范不可靠或虚假证据的保障的重要性。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Doorson v. The Netherlands（1996年）：** 法院接受了匿名证人证言的使用，但裁定定罪不得"仅仅或在决定性程度上"基于此类证言。这一原则后来被编纂为"唯一或决定性规则"，限制了未经质疑的——且可能虚假的——证言成为定罪依据的风险。
 

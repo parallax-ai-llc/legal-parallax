@@ -4,7 +4,8 @@ name: "인종차별: 다법역 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["헌법", "인권법", "평등법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg/1280px-Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg"
+imageCredit: "Cecil Stoughton, White House Press Office (WHPO), <a href=\"https://commons.wikimedia.org/wiki/File:Lyndon_Johnson_signing_Civil_Rights_Act,_July_2,_1964.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Racial_discrimination"
 lastUpdated: "2026-03-11"
@@ -78,11 +79,21 @@ lastUpdated: "2026-03-11"
 | Fair Housing Act (Title VIII) | 1968 | 인종, 피부색, 출신 국가에 기한 주거차별 |
 | Section 1983 (42 U.S.C.) | 1871 | 법의 외관 하에서의 권리 박탈에 대한 민사소송 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/March_on_Washington_edit.jpg" alt="1964년 민권법 제정의 동력이 된 1963년 워싱턴 행진." loading="lazy" />
+<figcaption>1964년 민권법 제정의 동력이 된 1963년 워싱턴 행진.<span class="credit">Warren K. Leffler, <a href="https://commons.wikimedia.org/wiki/File:March_on_Washington_edit.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 연방대법원 판례
 
 연방대법원의 인종에 대한 접근방식은 크게 변화해 왔다:
 
 **Brown v. Board of Education, 347 U.S. 483 (1954):** 공립학교에서의 인종분리를 위헌으로 선언하여 Plessy v. Ferguson (1896)과 "분리하되 평등한" 원칙을 폐기하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Warren_Court_1953.jpg" alt="브라운 대 교육위원회 사건(1954)을 판결한 워런 대법원." loading="lazy" />
+<figcaption>브라운 대 교육위원회 사건(1954)을 판결한 워런 대법원.<span class="credit">United Press International telephoto, <a href="https://commons.wikimedia.org/wiki/File:Warren_Court_1953.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Griggs v. Duke Power Co., 401 U.S. 424 (1971):** Title VII에 따른 불균등효과 이론을 수립하여, 인종적 소수자에게 불비례적으로 영향을 미치는 외견상 중립적인 고용 관행은 사업상 필요성이 없는 한 위법하다고 판시하였다.
 
@@ -131,6 +142,11 @@ StGB 제46조 제2항은 인종적, 외국인 혐오적, 반유대적 또는 기
 
 독일의 로마 및 신티 공동체는 주거, 교육, 고용에서 지속적인 차별에 직면하고 있다. 독일 신티·로마 중앙위원회(Zentralrat Deutscher Sinti und Roma)가 공동체의 권리를 옹호하고 있다. 독일은 1982년 나치 시대의 포라이모스(로마 제노사이드)에 대한 책임을 공식적으로 인정하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Berlin_Sinta_and_Roma_memorial_2014-2.jpg/1280px-Berlin_Sinta_and_Roma_memorial_2014-2.jpg" alt="베를린의 나치 치하 희생 신티·로마인 추모비." loading="lazy" />
+<figcaption>베를린의 나치 치하 희생 신티·로마인 추모비.<span class="credit">Mike Peel, <a href="https://commons.wikimedia.org/wiki/File:Berlin_Sinta_and_Roma_memorial_2014-2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR 및 EU
 
 ### EU 인종평등지침(2000/43/EC)
@@ -146,6 +162,11 @@ StGB 제46조 제2항은 인종적, 외국인 혐오적, 반유대적 또는 기
 ### 주요 ECHR 판례
 
 **Nachova and Others v. Bulgaria (Application Nos. 43577/98, 43579/98, 대재판부, 2005):** 대재판부는 국가기관에 의해 사람이 살해되고 인종적 동기를 시사하는 증거가 있는 경우, 무력 사용이 인종적 동기에 의한 것이 아님을 입증할 책임은 국가에 있다고 판시하였다. 이 사건은 군경에 의한 두 명의 로마인 살해와 관련되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소." loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **D.H. and Others v. Czech Republic (Application No. 57325/00, 대재판부, 2007):** 로마 아동의 특수학교 불비례적 배치가 간접적 인종차별을 구성한다고 인정하면서, 통계적 증거가 간접차별의 일응의 사건을 입증하기에 충분하다고 확립하였다.
 

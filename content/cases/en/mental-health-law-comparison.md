@@ -4,7 +4,8 @@ name: "Mental Health Legislation: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Health Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/AugustaME_RiverviewPsychiatricHospital.jpg/960px-AugustaME_RiverviewPsychiatricHospital.jpg"
+imageCredit: "Magicpiano, <a href=\"https://commons.wikimedia.org/wiki/File:AugustaME_RiverviewPsychiatricHospital.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mental_health_law"
 lastUpdated: "2026-03-16"
@@ -76,6 +77,11 @@ Civil commitment is governed primarily by state law, though federal constitution
 - **Procedural Protections:** Right to counsel (often appointed), right to a hearing before a judicial officer, right to present evidence and cross-examine witnesses, clear and convincing evidence standard (per Addington), and right to periodic review.
 - **Least Restrictive Alternative:** Most states require consideration of less restrictive alternatives to inpatient commitment.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="U.S. Supreme Court, which limited civil commitment in O’Connor v. Donaldson (1975) and Addington v. Texas (1979)" loading="lazy" />
+<figcaption>U.S. Supreme Court, which limited civil commitment in O’Connor v. Donaldson (1975) and Addington v. Texas (1979)<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Outpatient Civil Commitment (Assisted Outpatient Treatment)
 
 Following the enactment of Kendra's Law in New York (N.Y. Mental Hygiene Law Section 9.60, 1999), 47 states and the District of Columbia now authorize some form of outpatient civil commitment or assisted outpatient treatment (AOT). These laws permit courts to order individuals with serious mental illness to comply with treatment plans in the community, typically when they have a history of treatment non-compliance and hospitalizations. The criteria are often less stringent than for inpatient commitment, focusing on deterioration and need for treatment rather than imminent dangerousness.
@@ -104,6 +110,11 @@ The Bundesverfassungsgericht (Federal Constitutional Court) fundamentally reshap
 
 **BVerfG, 2 BvR 882/09 (June 23, 2011):** The Court held that the Rheinland-Pfalz PsychKG provisions authorizing involuntary treatment were unconstitutional because they failed to provide sufficient procedural safeguards, including advance notice to the patient, involvement of the patient in decision-making, and independent judicial authorization.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Federal Constitutional Court (Bundesverfassungsgericht), Karlsruhe" loading="lazy" />
+<figcaption>Federal Constitutional Court (Bundesverfassungsgericht), Karlsruhe<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **BVerfG, 2 BvR 633/11 (October 12, 2011):** Addressing involuntary treatment under the Betreuungsrecht, the Court established that compulsory medical treatment of a person under guardianship is only permissible when the person lacks capacity to consent to the specific treatment, the treatment is necessary to avert a serious health danger, no less restrictive alternative is available, the potential benefit clearly outweighs the risks, a serious attempt to achieve voluntary consent has been made and documented, and prior judicial authorization has been obtained.
 
 ### PsychKG Procedures
@@ -129,6 +140,11 @@ Germany's statutory health insurance system (gesetzliche Krankenversicherung, GK
 ### Article 5(1)(e) ECHR -- Detention of Persons of Unsound Mind
 
 The ECHR permits the lawful detention of "persons of unsound mind" under Article 5(1)(e), subject to the procedural safeguards established in the Court's jurisprudence.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights, Strasbourg" loading="lazy" />
+<figcaption>Courtroom of the European Court of Human Rights, Strasbourg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Winterwerp v. the Netherlands (Application No. 6301/73, Judgment of October 24, 1979):** The foundational ECtHR decision established three minimum conditions for the lawful detention of persons with mental disorders: (1) the individual must be reliably shown to have a true mental disorder based on objective medical expertise; (2) the mental disorder must be of a kind or degree warranting compulsory confinement; and (3) the validity of continued confinement depends upon the persistence of the disorder. These "Winterwerp criteria" remain the governing standard.
 

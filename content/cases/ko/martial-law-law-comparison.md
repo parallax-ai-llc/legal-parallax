@@ -4,7 +4,8 @@ name: "계엄령: 관할권간 법적 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["군사법", "헌법", "비상권한"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Seoul-National.Assembly-01.jpg/960px-Seoul-National.Assembly-01.jpg"
+imageCredit: "frakorea, <a href=\"https://commons.wikimedia.org/wiki/File:Seoul-National.Assembly-01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Martial_law"
 lastUpdated: "2026-03-11"
@@ -51,6 +52,11 @@ lastUpdated: "2026-03-11"
 
 1980년 5월 17일 전두환 장군에 의한 전국 비상계엄 선포는 1980년 5월 18일-27일의 광주민주화운동(광주민주화운동)으로 직결되었다. 광주에서 민주화 시위를 진압하기 위해 투입된 군 특수부대가 공식 인정된 163명의 민간인을 살해하였다(추정치는 600명 이상에 달한다). 광주학살은 대한민국 민주화 운동의 결정적 사건이 되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/May_18th_Memorial_Monument.jpg" alt="광주의 5·18 민주화운동 기념탑" loading="lazy" />
+<figcaption>광주의 5·18 민주화운동 기념탑<span class="credit">Salamander724, <a href="https://commons.wikimedia.org/wiki/File:May_18th_Memorial_Monument.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 1996년 전직 대통령 전두환과 노태우는 5·18민주화운동 등에 관한 특별법(5·18민주화운동 등에 관한 특별법)에 따라 쿠데타와 학살에서의 역할로 유죄 판결을 받았다. 전두환은 사형(무기징역으로 감형), 노태우는 22년 6개월의 징역형을 선고받았다.
 
 ### 2024년 12월 계엄 선포
@@ -79,6 +85,11 @@ lastUpdated: "2026-03-11"
 - 헌법은 "전쟁과 평화 시에 동일하게" 작용하며 "모든 시기에, 모든 상황에서 모든 부류의 사람들"을 보호한다
 - 군사 법원은 민간 법원이 운영되는 지역의 민간인에 대해 관할권을 갖지 않는다
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Lambdin_P._Milligan_-_Men_arraigned_at_Indianapolis_for_treason_-_DPLA_-_e902b917c1e1fb2921a3c2bd597cebe8_%28cropped%29.jpg/960px-Lambdin_P._Milligan_-_Men_arraigned_at_Indianapolis_for_treason_-_DPLA_-_e902b917c1e1fb2921a3c2bd597cebe8_%28cropped%29.jpg" alt="Ex parte Milligan(1866) 사건의 당사자인 인디애나 민간인 램딘 P. 밀리건" loading="lazy" />
+<figcaption>Ex parte Milligan(1866) 사건의 당사자인 인디애나 민간인 램딘 P. 밀리건<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Lambdin_P._Milligan_-_Men_arraigned_at_Indianapolis_for_treason_-_DPLA_-_e902b917c1e1fb2921a3c2bd597cebe8_(cropped).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 다수의견을 작성한 Davis 대법관은 다음과 같이 선언하였다: "법원이 개정되고 그 관할권의 적절하고 방해받지 않는 행사가 이루어지는 곳에서는 계엄이 존재할 수 없다."
 
 ### 역사적 적용
@@ -98,6 +109,11 @@ Posse Comitatus Act (18 U.S.C. Section 1385)는 1878년에 제정되어 헌법 �
 ### 법적 체계
 
 독일의 비상 통치 접근법은 바이마르 공화국의 경험에 의해 근본적으로 형성되었는데, 바이마르 헌법 제48조는 나치 정권이 독재를 확립하기 위해 도구화한 대통령 비상권한을 허용하였다. 기본법 기초자들은 비상권한 수권의 위험보다 잠재적 통치 공백을 선호하여 처음에는 비상 조항을 완전히 배제하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="연방의회가 자리한 베를린 제국의회 의사당" loading="lazy" />
+<figcaption>연방의회가 자리한 베를린 제국의회 의사당<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 Notstandsgesetze(비상사태법)는 1968년 6월 28일에 제정되어 기본법에 제80a조, 제87a조, 제91조, 제115a조-제115l조를 추가하였으며, 이는 격렬한 의회 및 공개 토론을 거쳤다. 이 개정은 계엄의 개념을 의도적으로 회피하는 단계적 체계를 확립하였다:
 
@@ -131,6 +147,11 @@ Notstandsgesetze(비상사태법)는 1968년 6월 28일에 제정되어 기본�
 - 조치는 국제법상 다른 의무와 모순되어서는 안 됨
 - 제2조(생명권, 합법적 전쟁 행위 제외), 제3조(고문 금지), 제4조 제1항(노예 금지), 제7조(법률 없이 처벌 금지)로부터의 이탈은 허용되지 않음
 - 국가는 취해진 조치와 사유를 유럽평의회 사무총장에게 통보하여야 함
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 주요 ECHR 판례
 

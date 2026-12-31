@@ -4,7 +4,8 @@ name: "加密货币税收：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["税法", "数字资产", "金融监管"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png/1280px-Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png"
+imageCredit: "Tiberiandusk, <a href=\"https://commons.wikimedia.org/wiki/File:Physical_Bitcoin_2011_Casascius_1_Bitcoin_Coin_Token.png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cryptocurrency_and_taxation"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-11"
 
 实施时间表反映了异常的政治敏感性：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg" alt="首尔汝矣岛的国会议事堂" loading="lazy" />
+<figcaption>国会已三次推迟对加密资产收益征税，最近一次通过2024年税法修订推迟至2027年1月。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 | 年份 | 计划实施时间 | 结果 |
 |------|------------|------|
 | 2020 | 最初计划2022年1月 | 推迟至2023年1月 |
@@ -64,6 +70,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 IRS在Notice 2014-21中确立了加密货币的基础税务处理，将虚拟货币归类为联邦税务上的"财产"。这意味着适用于财产交易的一般税收原则适用：处置时确认收益和损失，性质（资本还是普通）取决于资产在纳税人手中的性质，适用成本基础和持有期规则。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Internal_Revenue_Service_Building.jpg" alt="华盛顿特区的美国国税局大楼" loading="lazy" />
+<figcaption>美国国税局在Notice 2014-21中将虚拟货币归类为联邦税法上的财产。<span class="credit">Wallstreethotrod at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Internal_Revenue_Service_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 资本利得处理
 
@@ -98,6 +109,11 @@ IRS在Notice 2014-21中确立了加密货币的基础税务处理，将虚拟货
 ### 法律框架
 
 德国根据EStG第23(1)(2)条的私人处置交易（privates Veräußerungsgeschäft）条款处理加密货币收益。联邦财政部（BMF）于2022年5月10日发布了关于虚拟货币和其他代币税务处理的全面指引（BMF-Schreiben IV C 1 - S 2256/19/10003 :001），提供了关于分类、收入确认和报告的详细规则。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Detlev-Rohwedder-Haus_front.jpg/1280px-Detlev-Rohwedder-Haus_front.jpg" alt="联邦财政部所在的柏林德特勒夫·罗韦德大楼" loading="lazy" />
+<figcaption>联邦财政部（BMF）于2022年5月10日发布了关于虚拟货币和代币课税的综合指引。<span class="credit">JorgeDV97, <a href="https://commons.wikimedia.org/wiki/File:Detlev-Rohwedder-Haus_front.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 持有期免税
 
@@ -152,6 +168,11 @@ OECD于2022年8月发布了CARF，提供了报告加密资产交易的标准化�
 ### 欧盟法院——增值税处理
 
 欧盟法院在**Hedqvist（C-264/14，2015年）**案中审理了加密货币的增值税处理，裁定比特币兑换法定货币构成根据《增值税指令》第135(1)(e)条（关于作为法定货币使用的货币、纸币和硬币交易的豁免）豁免增值税的服务供应。该判决确认比特币在增值税目的上作为"支付手段"发挥功能。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="卢森堡的欧盟法院" loading="lazy" />
+<figcaption>欧盟法院在Hedqvist案（C-264/14，2015年）中裁定，比特币与法定货币的兑换属于免征增值税的服务供应。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

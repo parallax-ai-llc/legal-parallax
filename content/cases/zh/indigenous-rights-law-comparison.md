@@ -4,7 +4,8 @@ name: "原住民权利：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["宪法", "人权法", "少数民族权利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Delegates_from_34_tribes_in_front_of_Creek_Council_House%2C_Indian_Territory%2C_1880_-_NARA_-_519141.jpg/1280px-Delegates_from_34_tribes_in_front_of_Creek_Council_House%2C_Indian_Territory%2C_1880_-_NARA_-_519141.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Delegates_from_34_tribes_in_front_of_Creek_Council_House,_Indian_Territory,_1880_-_NARA_-_519141.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Indigenous_rights"
 lastUpdated: "2026-03-11"
@@ -79,6 +80,11 @@ lastUpdated: "2026-03-11"
 
 最高法院以5比4裁定国会从未撤销马斯科吉（克里克）民族在俄克拉荷马州的保留地，这意味着俄克拉荷马州东部大部分地区在联邦刑法目的上仍属于"印第安领地"。该裁决对刑事管辖权、部落权力和条约权利的承认产生了重大影响。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Muscogee_%28Creek%29_Nation_Council_House.jpg/1280px-Muscogee_%28Creek%29_Nation_Council_House.jpg" alt="俄克拉何马州奥克马尔吉的克里克议会大楼" loading="lazy" />
+<figcaption>马斯科吉（克里克）族的历史议会大楼——奥克马尔吉的克里克议会大楼；McGirt诉俄克拉何马州案（2020年）裁定该族保留地从未被废除。<span class="credit">Rdlogan05, <a href="https://commons.wikimedia.org/wiki/File:Muscogee_(Creek)_Nation_Council_House.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 殖民历史与赔偿
@@ -97,6 +103,11 @@ lastUpdated: "2026-03-11"
 
 德国博物馆持有大量在殖民时期获得的文物收藏，包括贝宁青铜器。2022年，德国将1100多件贝宁青铜器的所有权移交给尼日利亚，这是历史上最大规模的殖民时代文物归还之一。德国博物馆协会关于处理殖民背景收藏品的指南（2018年，2021年修订）为识别、研究和可能归还殖民时代藏品提供了框架。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Benin_Bronzes%2C_Horniman_Museum.jpg/1280px-Benin_Bronzes%2C_Horniman_Museum.jpg" alt="展出中的贝宁青铜器" loading="lazy" />
+<figcaption>在伦敦展出的贝宁青铜器；德国于2022年将1100余件贝宁青铜器的所有权移交尼日利亚。<span class="credit">Mike Peel, <a href="https://commons.wikimedia.org/wiki/File:Benin_Bronzes,_Horniman_Museum.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院与欧盟/国际
 
 ### 《联合国原住民权利宣言》（UNDRIP，2007年）
@@ -109,6 +120,11 @@ UNDRIP于2007年9月13日由联合国大会通过，144个国家投票赞成（�
 - 传统土地、领地和资源权利（第25-27条）
 - 在通过影响原住民的立法或行政措施前须获得自由、事先和知情同意（FPIC）（第19条）
 - 对被没收或征用的土地、领地和资源获得救济的权利（第28条）
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/United_Nations_General_Assembly_Hall_%283%29.jpg/1280px-United_Nations_General_Assembly_Hall_%283%29.jpg" alt="联合国大会会议厅" loading="lazy" />
+<figcaption>联合国大会会议厅；大会于2007年9月13日以144票赞成通过了《联合国土著人民权利宣言》。<span class="credit">Basil D Soufi, <a href="https://commons.wikimedia.org/wiki/File:United_Nations_General_Assembly_Hall_(3).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### ILO第169号公约（1989年）
 
@@ -149,6 +165,11 @@ UNDRIP于2007年9月13日由联合国大会通过，144个国家投票赞成（�
 ### 真相与和解
 
 所有司法管辖区以不同方式参与历史正义。韩国的济州四三真相委员会、德国对赫雷罗人和纳马人种族灭绝的承认以及美国的各种和解法案和真相讲述倡议，反映了处理针对原住民或边缘化社区的历史不公的不同方法。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Jeju_4.3_Peace_Park_-_Memorial_Hall.jpg/1280px-Jeju_4.3_Peace_Park_-_Memorial_Hall.jpg" alt="济州四三和平公园纪念馆" loading="lazy" />
+<figcaption>在2000年成立济州四三事件真相调查委员会之后建成的济州四三和平公园。<span class="credit">GtDX8NNO3Efn2oF6q0s3, <a href="https://commons.wikimedia.org/wiki/File:Jeju_4.3_Peace_Park_-_Memorial_Hall.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 时间线
 

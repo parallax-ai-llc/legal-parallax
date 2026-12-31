@@ -4,7 +4,8 @@ name: "嬰児殺：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "殺人法", "女性の権利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Baby_hatch.jpg/1280px-Baby_hatch.jpg"
+imageCredit: "Tiia Monto, <a href=\"https://commons.wikimedia.org/wiki/File:Baby_hatch.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Infanticide"
 lastUpdated: "2026-03-11"
@@ -99,6 +100,11 @@ Andrea Yatesの事件は、嬰児殺と産後精神疾患に関する米国の�
 
 全50州が「セーフヘイブン」または「赤ちゃん引き渡し」法を制定しており、乳児に危害が加えられていないことを条件に、指定された場所（病院、消防署、警察署）で刑事訴追なしに新生児を合法的に引き渡すことを親に認めている。これらの法律は遺棄に代わる選択肢を提供することにより嬰児殺を防止することを目的としている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Safe_Surrender_Site_San_Francisco_Fire_Station14.jpg/1280px-Safe_Surrender_Site_San_Francisco_Fire_Station14.jpg" alt="サンフランシスコの消防署の安全引き渡し場所の表示" loading="lazy" />
+<figcaption>サンフランシスコの消防署の「安全引き渡し場所」の表示。全50州が指定場所への新生児の引き渡しを訴追の対象外としている。<span class="credit">Alexander Klink, <a href="https://commons.wikimedia.org/wiki/File:Safe_Surrender_Site_San_Francisco_Fire_Station14.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み――歴史と現在
@@ -138,6 +144,11 @@ Andrea Yatesの事件は、嬰児殺と産後精神疾患に関する米国の�
 
 **ベビークラッペ（Babyklappe）：**2000年にハンブルクで最初に設置されたベビークラッペは、母親が安全で暖かく監視された容器に匿名で新生児を引き渡すことを可能にする。ドイツ全土で約100のベビークラッペが運営されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Route_to_baby_hatch.jpg/1280px-Route_to_baby_hatch.jpg" alt="アウクスブルク病院の赤ちゃんポストへの案内表示" loading="lazy" />
+<figcaption>アウクスブルク病院の赤ちゃんポスト（Babyklappe）への案内。ドイツでは約100か所の赤ちゃんポストが2014年法に基づく内密出産制度と並んで運営されている。<span class="credit">Tiia Monto, <a href="https://commons.wikimedia.org/wiki/File:Route_to_baby_hatch.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **秘密出産（Vertrauliche Geburt）：**妊婦支援拡充及び秘密出産の規制に関する法律（Gesetz zum Ausbau der Hilfen für Schwangere und zur Regelung der vertraulichen Geburt、2014年）は、女性がアイデンティティを秘密にしたまま医療的監督の下で出産することを認めている。子の出自を知る権利は、16歳でアクセス可能な封印された記録を通じて保全されている。
 
 ## ECHR・EU
@@ -149,6 +160,11 @@ Andrea Yatesの事件は、嬰児殺と産後精神疾患に関する米国の�
 **Kontrová v. Slovakia（申立番号7510/04、2007年5月31日判決）：**家庭内暴力に直接対処するものであったが、裁判所は、家族からの暴力の危険にさらされていることが知られている子供を保護する国家当局の不作為が第2条に違反することを確立した。この原則は当局が嬰児殺のリスク要因を認識している状況にも及ぶ。
 
 **第3条――拷問及び非人道的な取扱いの禁止：**嬰児殺の試みを生き延び、永続的な傷害を負った乳児の事案に関連する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>新生児を含む生命の実効的な刑事法的保護を求める第2条の判例を形成した欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧州の比較的状況
 

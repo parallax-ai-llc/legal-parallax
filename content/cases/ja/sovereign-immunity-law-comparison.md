@@ -4,7 +4,8 @@ name: "主権免除：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["憲法", "公法", "国家賠償"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Friedenspalast_Den_Haag_%28100MP%29.jpg/1280px-Friedenspalast_Den_Haag_%28100MP%29.jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:Friedenspalast_Den_Haag_(100MP).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sovereign_immunity"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の国家賠償制度は、賠償請求権と公務員の責任の枠組みの双方を定める憲法第29条の保障に基礎を置いている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草洞の韓国大法院。韓国の裁判所は制限免除主義と国家賠償法を適用する。" loading="lazy" />
+<figcaption>ソウル瑞草洞の韓国大法院。韓国の裁判所は制限免除主義と国家賠償法を適用する。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 憲法上の規定
 
@@ -80,6 +86,11 @@ lastUpdated: "2026-03-11"
 
 米国は、検討対象の法域の中で最も複雑な主権免除の法的構造を有しており、連邦および州の各レベルで複数の重複する法理が存在する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="米国議会議事堂。議会は1946年の連邦不法行為請求法(FTCA)で多くの不法行為について連邦の免責を放棄した。" loading="lazy" />
+<figcaption>米国議会議事堂。議会は1946年の連邦不法行為請求法(FTCA)で多くの不法行為について連邦の免責を放棄した。<span class="credit">United_States_Capitol_-_west_front.jpg: Architect of the Capitol derivative work: O.J., <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 連邦政府――連邦不法行為賠償法（FTCA）
 
 FTCA（28 U.S.C. Sections 1346(b)、2671-2680）は、重要な例外を条件として、連邦政府に対する不法行為請求について主権免除を放棄している：
@@ -122,6 +133,11 @@ FTCA（28 U.S.C. Sections 1346(b)、2671-2680）は、重要な例外を条件�
 
 ドイツは賠償責任目的の主権免除を事実上廃止し、基本法第34条とBGB第839条の組み合わせにより、世界で最も包括的な国家賠償制度のひとつを創設している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所(BGH)。民法第839条と基本法第34条に基づく国家賠償責任(Amtshaftung)は民事裁判所で争われる。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所(BGH)。民法第839条と基本法第34条に基づく国家賠償責任(Amtshaftung)は民事裁判所で争われる。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 基本法第34条――国家賠償の代位
 
 第34条は以下のように規定する：「公の職務を委託された者がその職務の遂行において第三者に対するその職務義務に違反した場合、責任は原則としてその者を使用する国又は公共団体が負う。故意又は重大な過失の場合には、当該公務員個人に対する求償権が留保される。」
@@ -163,6 +179,11 @@ BGB第839条第1項は以下のように規定する：「公務員が故意又�
 ### ECHR――実効的救済を受ける権利（第13条）
 
 第13条は以下のように規定する：「この条約に定める権利及び自由を侵害された者は、その侵害が公的資格で行動する者によってなされた場合であっても、国の機関の前で実効的な救済を受ける権利を有する。」この規定は、国が条約違反に対する個人の救済を得るためのアクセス可能で実効的なメカニズムを提供することを要求することにより、主権免除を制約している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧州人権裁判所の法廷。Al-Adsani v. UK(2001年)は拷問被害の請求に対しても国家免除を認めた。" loading="lazy" />
+<figcaption>欧州人権裁判所の法廷。Al-Adsani v. UK(2001年)は拷問被害の請求に対しても国家免除を認めた。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Kudła v. Poland [GC]、申請番号 30210/96、2000年10月26日判決：** 大法廷は、第13条が実務上および法律上双方において実効的な救済を要求し、管轄当局が申立ての実体を処理し適切な救済を付与することを可能にするものでなければならないと判示した。
 

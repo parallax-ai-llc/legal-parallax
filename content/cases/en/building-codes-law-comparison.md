@@ -4,7 +4,8 @@ name: "Building Codes and Safety Standards: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Construction Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Einsturz_historisches_Archiv_K%C3%B6ln-1.jpg/1280px-Einsturz_historisches_Archiv_K%C3%B6ln-1.jpg"
+imageCredit: "Superbass, <a href=\"https://commons.wikimedia.org/wiki/File:Einsturz_historisches_Archiv_K%C3%B6ln-1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Building_code"
 lastUpdated: "2026-03-16"
@@ -83,6 +84,11 @@ Building code enforcement in the US operates primarily at the local level:
 - **Ghost Ship Warehouse Fire (Oakland, CA, 2 December 2016, 36 deaths):** A fire at an illegally converted warehouse during a concert killed 36 people. The investigation revealed that the building had been converted to residential and event use without permits, had no sprinkler system, and had only two exits. Criminal charges were filed against the building manager (Derick Almena, convicted of 36 counts of involuntary manslaughter).
 - **Hotel New World Collapse (Singapore, 1986) and its influence on US code reform:** While a foreign incident, it prompted the ICC to strengthen progressive collapse resistance provisions in the IBC.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Champlain_Towers_South_%28Surfside%2C_Miami%2C_FL%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" alt="Champlain Towers South condominium in Surfside, Florida, before its collapse" loading="lazy" />
+<figcaption>Champlain Towers South in Surfside, Florida, before its partial collapse in June 2021, which led Florida to mandate milestone structural inspections for condominiums.<span class="credit">Microsoft (via Mapillary), <a href="https://commons.wikimedia.org/wiki/File:Champlain_Towers_South_(Surfside,_Miami,_FL).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -130,6 +136,11 @@ German fire safety regulation operates through the Landesbauordnungen and supple
 - **Oneryildiz v. Turkey (ECtHR Grand Chamber, 2004, App. No. 48939/99):** A methane explosion at a waste-disposal site adjacent to a shantytown killed 39 residents. The Court found violations of Article 2 (right to life) and Article 1 of Protocol No. 1 (property), establishing that states must implement effective regulatory frameworks for dangerous activities and enforce existing building and safety regulations.
 - **Kolyadenko and Others v. Russia (ECtHR, 2012, App. No. 17423/05):** Flooding caused by the emergency release of water from a reservoir destroyed homes. The Court found a violation of Article 2, emphasizing the state's duty to maintain infrastructure and implement adequate building codes for flood-prone areas.
 - **Grenfell Tower Inquiry (UK, 2017-2024):** While not an ECHR case, the public inquiry into the Grenfell Tower fire (Phase 2 Report, September 2024) found systemic failures in the UK building regulatory system, including: dishonest conduct by cladding manufacturers who manipulated fire safety test results; inadequate building regulations that permitted combustible cladding on high-rise buildings; failures by building control bodies; and inadequate government oversight. The inquiry's findings have influenced building safety reforms across Europe, including strengthened CPR enforcement and calls for independent testing regimes.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="Courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>The main courtroom of the European Court of Human Rights in Strasbourg, where the Convention case law cited here was decided.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

@@ -4,7 +4,8 @@ name: "驱逐出境：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["移民法", "人权法", "行政法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/A_United_States_Immigration_and_Customs_Enforcement_%28ICE%29_Enforcement_and_Removal_Operations_%28ERO%29_officer_patrols_a_removal_flight_%2850044711591%29.jpg/1280px-A_United_States_Immigration_and_Customs_Enforcement_%28ICE%29_Enforcement_and_Removal_Operations_%28ERO%29_officer_patrols_a_removal_flight_%2850044711591%29.jpg"
+imageCredit: "U.S. Immigration and Customs Enforcement from Washington, D.C., <a href=\"https://commons.wikimedia.org/wiki/File:A_United_States_Immigration_and_Customs_Enforcement_(ICE)_Enforcement_and_Removal_Operations_(ERO)_officer_patrols_a_removal_flight_(50044711591).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deportation"
 lastUpdated: "2026-03-11"
@@ -116,6 +117,11 @@ ICE每日羁押约30,000至40,000人，分布在联邦设施、私营羁押中�
 - **Jennings v. Rodriguez, 583 U.S. 281 (2018)：** 长期羁押期间无法定定期保释听证权
 - **Johnson v. Arteaga-Martinez, 596 U.S. 573 (2022)：** INA不要求对仅限暂缓遣送程序中被羁押者进行保释听证
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="在Zadvydas诉Davis案（2001年）中为驱逐令后的羁押解释出六个月推定期限的美国联邦最高法院" loading="lazy" />
+<figcaption>在Zadvydas诉Davis案（2001年）中为驱逐令后的羁押解释出六个月推定期限的美国联邦最高法院<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -197,6 +203,11 @@ ICE每日羁押约30,000至40,000人，分布在联邦设施、私营羁押中�
 
 **Maslov v. Austria (Application No. 1638/03, 大审判庭, 2008年6月23日)：** 法院认定驱逐在少年时期犯罪的长期居民需要特别有力的正当理由。在东道国度过大部分人生的"定居移民"享有加强保护。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="在泽林诉英国案（1989年）中裁定引渡可能违反第3条的欧洲人权法院" loading="lazy" />
+<figcaption>在泽林诉英国案（1989年）中裁定引渡可能违反第3条的欧洲人权法院<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### 《欧盟遣返指令》2008/115/EC
 
 《遣返指令》为遣返非法滞留的第三国国民制定了统一标准：
@@ -216,6 +227,11 @@ ICE每日羁押约30,000至40,000人，分布在联邦设施、私营羁押中�
 **Case C-61/11 PPU, El Dridi (2011)：** 法院认定成员国不得对非法滞留施加可能妨碍实现《遣返指令》目标的刑事处罚。通过监禁将非法滞留入罪化与《遣返指令》的渐进方法不相容。
 
 **Case C-357/09 PPU, Kadzoev (2009)：** 法院认定第15条规定的18个月最长羁押期限不可通过释放后重新羁押来规避。一旦达到最长期限，须立即释放当事人。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="位于卢森堡的欧盟法院" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

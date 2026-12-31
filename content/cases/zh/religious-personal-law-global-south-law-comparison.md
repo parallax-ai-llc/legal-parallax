@@ -4,7 +4,8 @@ name: "宗教属人法体系：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "宗教法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Supreme_Court_of_India_-_200705_%28cropped%29.jpg/1280px-Supreme_Court_of_India_-_200705_%28cropped%29.jpg"
+imageCredit: "Legaleagle86 at English Wikipedia., <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_-_200705_(cropped).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Religious_law"
 lastUpdated: "2026-03-17"
@@ -81,6 +82,11 @@ lastUpdated: "2026-03-17"
 
 印度历史上最具影响力的宗教属人法案件是**Mohd. Ahmed Khan v. Shah Bano Begum（1985 AIR SC 945）**。Shah Bano是一名62岁的穆斯林妇女，在结婚40年后被丈夫通过三重塔拉克休离，她依据《刑事诉讼法》（CrPC）第125条寻求赡养，该条款不分宗教为妻子、子女和父母提供赡养。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Rajiv_Gandhi_at_7_Race_course_road_1988_%28cropped%29.jpg/1280px-Rajiv_Gandhi_at_7_Race_course_road_1988_%28cropped%29.jpg" alt="在沙·巴诺案后推动制定1986年《穆斯林妇女法》的总理拉吉夫·甘地。" loading="lazy" />
+<figcaption>在沙·巴诺案后推动制定1986年《穆斯林妇女法》的总理拉吉夫·甘地。<span class="credit">Santosh Kumar Shukla, <a href="https://commons.wikimedia.org/wiki/File:Rajiv_Gandhi_at_7_Race_course_road_1988_(cropped).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 最高法院在首席大法官Y.V. Chandrachud撰写的判决中裁定，CrPC第125条适用于所有妇女而不论宗教，Shah Bano有权获得赡养。法院进一步支持依据第44条制定统一民法典："令人遗憾的是我国宪法第44条一直是一纸空文……共同民法典将有助于国家整合的事业。"
 
 该裁决引发了穆斯林社区领袖的大规模反对，他们将其视为对伊斯兰属人法的干预。拉吉夫·甘地政府在政治压力下颁布了**1986年《穆斯林妇女（离婚权利保护）法》**，该法实际上推翻了Shah Bano案，要求被休离的穆斯林妇女在待婚期（iddat）后向亲属或Wakf委员会而非前夫寻求赡养。在**Danial Latifi v. Union of India（2001 (7) SCC 740）**中，最高法院重新解释了1986年法律，要求在待婚期内以实质上涵盖妇女未来需求的方式提供合理和公正的赡养，部分恢复了Shah Bano案的原则。
@@ -121,6 +127,11 @@ lastUpdated: "2026-03-17"
 ### 南非：宗教多元主义但无宗教法庭
 
 南非宪法第15条保护宗教、信仰和意见自由，而第15条第3款(a)允许立法承认"依据任何传统或宗教、属人或家庭法制度缔结的婚姻"。1998年第120号《习惯法婚姻承认法》赋予了依据非洲习惯法缔结的婚姻——包括一夫多妻婚姻——法律承认，但须受宪法权利约束。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="位于约翰内斯堡宪法山的南非宪法法院。" loading="lazy" />
+<figcaption>位于约翰内斯堡宪法山的南非宪法法院。<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 然而，穆斯林婚姻尽管经过数十年的倡导仍未获得法律承认。南非法律改革委员会第59号项目产生了《穆斯林婚姻法案》，该法案于2003年首次提出，将承认穆斯林婚姻（包括附条件的一夫多妻婚姻），规定穆斯林婚姻财产制度，并设立司法委员会处理伊斯兰法律事务。该法案因穆斯林社区、女权组织和保守宗教团体之间的分歧而反复搁置。
 
@@ -168,6 +179,11 @@ lastUpdated: "2026-03-17"
 - Waqf（宗教捐赠）管理
 - Zakat（宗教慈善）纠纷
 - 伊斯兰经济纠纷（2006年修正案增加）
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Pengadilan_Tinggi_Agama_Ambon.jpg/1280px-Pengadilan_Tinggi_Agama_Ambon.jpg" alt="印度尼西亚安汶的高等宗教法院（Pengadilan Tinggi Agama）。" loading="lazy" />
+<figcaption>印度尼西亚安汶的高等宗教法院（Pengadilan Tinggi Agama）。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Pengadilan_Tinggi_Agama_Ambon.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 宗教法院在三个层级运作：宗教初审法院（Pengadilan Agama）、宗教高等法院（Pengadilan Tinggi Agama）和最高法院宗教庭（Kamar Agama Mahkamah Agung）。截至2024年，共有368个宗教初审法院和30个宗教高等法院。
 

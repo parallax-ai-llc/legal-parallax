@@ -4,7 +4,8 @@ name: "장기매매 범죄화: 관할권별 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "형법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Council_of_Europe_Palais_de_l%27Europe_aerial_view.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe_aerial_view.JPG"
+imageCredit: "Architect: Henry Bernard Photo: Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe_aerial_view.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Organ_trafficking"
 lastUpdated: "2026-03-16"
@@ -140,6 +141,11 @@ TPG 제8조는 생체 장기 기증에 대한 엄격한 요건을 규정한다:
 
 독일은 8개 회원국(오스트리아, 벨기에, 크로아티아, 독일, 헝가리, 룩셈부르크, 네덜란드, 슬로베니아)에 걸쳐 장기를 배분하는 국제 장기 공유 기관인 Eurotransplant에 참여하고 있다. Eurotransplant는 각 장기 유형에 대한 별도의 배분 규칙을 적용하여 의학적 기준에 따른 중앙 대기자 명단 및 배분 알고리즘을 운영한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/03/IntlOrgan.png" alt="유럽 장기 교환 기구의 관할 지도" loading="lazy" />
+<figcaption>유럽 장기 교환 기구의 관할 지역: 유로트랜스플란트(파랑), 스칸디아트랜스플란트(초록), 발트트랜스플란트(진한 빨강).<span class="credit">Gadren at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:IntlOrgan.png">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR 및 EU
 
 ### 유럽평의회 인체장기매매 방지 협약(Santiago de Compostela Convention, CETS No. 216)
@@ -160,6 +166,11 @@ TPG 제8조는 생체 장기 기증에 대한 엄격한 요건을 규정한다:
 
 **제22조 -- 피해자 보호:** 당사국은 장기매매 피해자가 관련 사법 및 행정 절차에 대한 정보, 신체적·심리적·사회적 회복을 위한 지원, 가해자로부터의 보상에 접근할 수 있도록 보장해야 한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Santiago_Compostela_Cathedral_2023_-_Obradoiro_at_Dusk.jpg/1280px-Santiago_Compostela_Cathedral_2023_-_Obradoiro_at_Dusk.jpg" alt="해 질 녘 오브라도이로 광장에서 본 산티아고데콤포스텔라 대성당" loading="lazy" />
+<figcaption>2015년 3월 인체장기 밀매 방지 협약이 서명을 위해 개방된 산티아고데콤포스텔라.<span class="credit">Fernando Pascullo, <a href="https://commons.wikimedia.org/wiki/File:Santiago_Compostela_Cathedral_2023_-_Obradoiro_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### EU 인신매매 방지 지침(2011/36/EU)
 
 이 지침은 "장기 적출"을 인신매매의 목적으로 명시적으로 포함한다(제2조 제3항). 회원국은 최소 5년 이상의 최대 징역형으로 인신매매 범죄를 범죄화해야 하며(제4조 제1항), 공무원에 의해 또는 범죄조직 체계 내에서 저질러진 인신매매를 포함한 가중 상황에 대해서는 최소 10년 이상의 최대 징역형을 부과해야 한다(제4조 제2항).
@@ -174,15 +185,30 @@ TPG 제8조는 생체 장기 기증에 대한 엄격한 요건을 규정한다:
 
 **Chowdury and Others v. Greece (Application No. 21884/15, 2017년 3월 30일 판결):** 재판소는 국가가 인신매매와 강제 노동을 효과적으로 조사하고 기소하지 못한 경우 제4조 제2항 위반을 인정하였으며, 장기매매를 포함한 모든 형태의 인신매매에 적용되는 적극적 의무 체계를 강화하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="유럽인권재판소 법정" loading="lazy" />
+<figcaption>Rantsev v. Cyprus and Russia(2010)에서 인신매매가 협약 제4조의 적용 대상이라고 판시한 유럽인권재판소.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### WHO 인체세포, 조직 및 장기 이식에 관한 지침 원칙
 
 WHO 지침 원칙(1991년 최초 채택, 2010년 개정)은 이식 정책의 기본 윤리적 체계를 제공한다. 주요 원칙은 다음과 같다: 세포, 조직 및 장기는 금전적 지불 없이 자유롭게 기증되어야 한다; 의사는 장기가 상업적 거래의 대상이라고 믿을 만한 이유가 있는 경우 이식 시술에 참여해서는 안 된다; 배분은 재정적 고려가 아닌 임상적 기준과 윤리적 규범에 따라 이루어져야 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/World_Health_Organisation_headquarters%2C_Geneva%2C_north_and_west_sides_2007.jpg/1280px-World_Health_Organisation_headquarters%2C_Geneva%2C_north_and_west_sides_2007.jpg" alt="제네바의 세계보건기구 본부" loading="lazy" />
+<figcaption>제네바의 세계보건기구(WHO) 본부.<span class="credit">Yann Forget, <a href="https://commons.wikimedia.org/wiki/File:World_Health_Organisation_headquarters,_Geneva,_north_and_west_sides_2007.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 
 ### 범죄화 범위
 
 네 관할권 모두 장기의 매매를 범죄화하지만, 범위와 처벌은 다르다. 한국은 장기등 이식에 관한 법률에 따른 직접적인 장기거래에 대해 가장 높은 최대 형량(10년)을 부과한다. 미국 TVPA는 장기 적출을 위한 인신매매에 대해 상당히 높은 처벌(최대 무기징역)을 규정하지만, 이는 합의에 의한 상업적 거래보다는 강제 인신매매에 적용된다. 독일의 TPG 처벌(최대 5년)은 NOTA의 최대 형량과 일치하며, StGB 인신매매 조항은 심각한 사건에 대해 10년까지 적용된다. Santiago de Compostela 협약은 실효적이고 비례적이며 억제적인 제재를 요구하지만 최소 형량을 명시하지 않는다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Organ_trade_legality_by_country.jpg/1280px-Organ_trade_legality_by_country.jpg" alt="국가별 장기 매매 합법성 세계 지도" loading="lazy" />
+<figcaption>국가별 장기 매매의 법적 지위.<span class="credit">Bennett1203, <a href="https://commons.wikimedia.org/wiki/File:Organ_trade_legality_by_country.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 이식 관광
 

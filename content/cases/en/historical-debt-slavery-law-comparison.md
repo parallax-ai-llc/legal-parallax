@@ -4,7 +4,8 @@ name: "Debt Bondage and Slavery Law: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Labor Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/Marshalsea_prison%2C_London%2C_18th_century.jpg"
+imageCredit: "W. P., <a href=\"https://commons.wikimedia.org/wiki/File:Marshalsea_prison,_London,_18th_century.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Debt_bondage"
 lastUpdated: "2026-03-16"
@@ -47,6 +48,11 @@ The most remarkable feature of Mesopotamian debt law was the practice of royal d
 - **Amargi (Sumerian, "return to the mother," i.e., freedom):** The earliest known use of a word meaning "freedom," found in the reform edict of Urukagina of Lagash (c. 2350 BCE). Urukagina declared that he had "established freedom" (amargi) for citizens oppressed by debt and bureaucratic exploitation.
 - **Mīšarum edicts (Babylonian, "justice/equity"):** Old Babylonian kings periodically issued mīšarum edicts that cancelled consumer debts (but not commercial debts), freed debt slaves, and restored pledged property. The edict of Ammi-Saduqa (c. 1646 BCE) is the best-preserved example, specifying in detail which categories of debts were cancelled and which were not. Raymond Westbrook and other scholars have demonstrated that these edicts were not arbitrary acts of generosity but systematic legal instruments designed to prevent the excessive concentration of land and labor in the hands of creditors, thereby preserving the tax base and military manpower of the state.
 - **Biblical Parallels:** The Jubilee Year (Leviticus 25), which prescribed the release of Hebrew slaves and the return of alienated land every fifty years, and the Sabbatical Year (Deuteronomy 15), which prescribed debt cancellation every seven years, are widely understood as reflecting Mesopotamian mīšarum traditions adapted to Israelite theological and social frameworks.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="The Code of Hammurabi stele, which freed persons sold for debt after three years of service." loading="lazy" />
+<figcaption>The Code of Hammurabi stele, which freed persons sold for debt after three years of service.<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### Egyptian Debt Bondage
 
@@ -204,6 +210,11 @@ While villeinage was primarily hereditary, debt played a significant role in bot
 - **Black Death (1348-1351):** The massive population decline caused by the plague fundamentally disrupted the villeinage system by creating labor scarcity and increasing peasant bargaining power. The Statute of Labourers (1351), which attempted to freeze wages at pre-plague levels, was largely unenforceable.
 - **Peasants' Revolt (1381):** The English Peasants' Revolt demanded the abolition of villeinage. While the revolt was suppressed, villeinage gradually declined over the 15th and 16th centuries through a combination of economic change, legal attrition, and manumission.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg" alt="Peasants sowing and harrowing below the Louvre, October page of the Très Riches Heures du duc de Berry (c. 1412–1416)." loading="lazy" />
+<figcaption>Peasants sowing and harrowing below the Louvre, October page of the Très Riches Heures du duc de Berry (c. 1412–1416).<span class="credit">Limbourg brothers / Barthélemy d'Eyck, <a href="https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## Common Law Origins
 
 ### Villeinage in English Law
@@ -266,6 +277,11 @@ The history of debt bondage and slavery reveals several fundamental patterns in 
 - **1861:** Russian serfdom abolished (Emancipation Reform)
 - **1869:** Debtors Act abolishes imprisonment for debt in England
 - **1894:** Gabo Reform formally abolishes Korean nobi system
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Liberation_of_the_serfs%2C_1861%2C_Russia%2C_by_F._P._Tolstoy_-_National_Museum_of_Finland_-_DSC04129.JPG/1280px-Liberation_of_the_serfs%2C_1861%2C_Russia%2C_by_F._P._Tolstoy_-_National_Museum_of_Finland_-_DSC04129.JPG" alt="A medal by Fyodor Tolstoy commemorating the emancipation of Russia's serfs in 1861 (National Museum of Finland)." loading="lazy" />
+<figcaption>A medal by Fyodor Tolstoy commemorating the emancipation of Russia's serfs in 1861 (National Museum of Finland).<span class="credit">Fyodor Petrovich Tolstoy, <a href="https://commons.wikimedia.org/wiki/File:Liberation_of_the_serfs,_1861,_Russia,_by_F._P._Tolstoy_-_National_Museum_of_Finland_-_DSC04129.JPG">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ## References
 

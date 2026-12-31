@@ -4,7 +4,8 @@ name: "Antikorruptionsrecht: Rechtsvergleich des Globalen Südens"
 date: "2026-03-17"
 nationality: "Globaler Süden"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Korruptionsbekämpfung"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Central_Commission_for_Discipline_Inspection_%2820230415142907%29.jpg/1280px-Central_Commission_for_Discipline_Inspection_%2820230415142907%29.jpg"
+imageCredit: "N509FZ, <a href=\"https://commons.wikimedia.org/wiki/File:Central_Commission_for_Discipline_Inspection_(20230415142907).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Political_corruption"
 lastUpdated: "2026-03-17"
@@ -86,6 +87,11 @@ Der Supreme Court of Nigeria bestätigte in Attorney General of Ondo State v. At
 
 Südafrikas Antikorruptionslandschaft wird durch das Phänomen der "State Capture" definiert -- die systematische Umleitung staatlicher Ressourcen und Untergrabung staatlicher Institutionen durch private Interessen, die sich mit politischer Macht verbunden haben. Die Judicial Commission of Inquiry into Allegations of State Capture (Zondo-Kommission), die durch Präsidialproklamation im Januar 2018 eingesetzt und vom damaligen stellvertretenden Chief Justice Raymond Zondo geleitet wurde, hörte über vier Jahre Zeugenaussagen an und erstellte einen sechsteiligen Bericht (2022), der die Vereinnahmung staatseigener Unternehmen einschließlich Eskom, Transnet und Denel durch die Familie Gupta unter Mittäterschaft des ehemaligen Präsidenten Jacob Zuma und hochrangiger Beamter dokumentierte.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Zondo_Commission_2019.png/1280px-Zondo_Commission_2019.png" alt="Vizepräsident des Verfassungsgerichts Raymond Zondo leitet 2019 die State-Capture-Kommission" loading="lazy" />
+<figcaption>Der damalige Deputy Chief Justice Raymond Zondo leitete die gerichtliche Untersuchungskommission zu State Capture, die 2022 einen sechsteiligen Bericht vorlegte.<span class="credit">eNCA (eNews Channel Africa), <a href="https://commons.wikimedia.org/wiki/File:Zondo_Commission_2019.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 Der Prevention and Combating of Corrupt Activities Act 12 of 2004 (PRECCA) kriminalisiert Korruption sowohl im öffentlichen als auch im privaten Sektor mit einer Höchststrafe von lebenslanger Haft. Abschnitt 34 erlegt Personen in Autoritätspositionen die Pflicht auf, Korruption über 100.000 Rand der SAPS zu melden. Das Directorate for Priority Crime Investigation (DPCI, "Hawks"), das nach der Auflösung der Scorpions durch den South African Police Service Amendment Act 57 of 2008 eingerichtet wurde, untersucht schwere Korruption. Das Constitutional Court entschied in Glenister v. President of the Republic of South Africa 2011 (3) SA 347 (CC), dass die Verfassung eine unabhängige Antikorruptionseinheit mit angemessener struktureller und operativer Unabhängigkeit erfordert.
 
 Der Public Protector, eingerichtet nach Abschnitt 182 der Verfassung, gewann unter Advocate Thuli Madonsela an Bedeutung, deren "State of Capture"-Bericht (2016) die Zondo-Kommission auslöste. Madonselas Nachfolgerin, Busisiwe Mkhwebane, wurde jedoch im September 2023 wegen Fehlverhaltens und Inkompetenz von der Nationalversammlung des Amtes enthoben.
@@ -95,6 +101,11 @@ Der Public Protector, eingerichtet nach Abschnitt 182 der Verfassung, gewann unt
 ### Brasilien: Lava Jato und sein Erbe
 
 Operation Lava Jato (Autowäsche), gestartet im März 2014 vor dem 13. Bundesstrafgericht in Curitiba unter Richter Sergio Moro, wurde zur größten Antikorruptionsuntersuchung in der Geschichte Lateinamerikas. Unter Verwendung von colaboracao premiada (belohnte Kooperation)-Strafvereinbarungen, die durch das Anti-Organisationsgesetz (Gesetz 12.850/2013) zugelassen sind, sicherten sich die Staatsanwälte Aussagen von über 170 kooperierenden Beschuldigten und deckten ein milliardenschweres Bestechungsschema mit Beteiligung von Petrobras, Baukonzernen (Odebrecht, jetzt Novonesis; Andrade Gutierrez; Camargo Correa) und Hunderten von Politikern aus mehreren Parteien auf.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/PF_na_Odebrecht%2C_14%C2%AA_fase_da_Lava_Jato.jpg/1280px-PF_na_Odebrecht%2C_14%C2%AA_fase_da_Lava_Jato.jpg" alt="Bundespolizisten bei einer Lava-Jato-Durchsuchung am Odebrecht-Hauptsitz 2015" loading="lazy" />
+<figcaption>Im Juni 2015 vollstreckt die brasilianische Bundespolizei in der 14. Phase der Operation Lava Jato Durchsuchungsbeschlüsse am Hauptsitz von Odebrecht.<span class="credit">Tânia Rêgo, <a href="https://commons.wikimedia.org/wiki/File:PF_na_Odebrecht,_14%C2%AA_fase_da_Lava_Jato.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/br/deed.en">CC BY 3.0 br</a></span></figcaption>
+</figure>
 
 Die Operation führte zur Verurteilung und Inhaftierung des ehemaligen Präsidenten Luiz Inacio Lula da Silva (verurteilt 2017, inhaftiert April 2018 bis November 2019), wobei der STF jedoch im März 2021 seine Verurteilungen aus Gerichtsstandsgründen (HC 193.726) aufhob und Richter Moro auf Grundlage der von The Intercept Brazil 2019 veröffentlichten geleakten Telegram-Nachrichten (die "Vaza Jato"-Leaks) als befangen erklärte (Habeas Corpus 164.493). Diese Nachrichten enthüllten eine umfassende Koordination zwischen Richter Moro und Chefankläger Deltan Dallagnol, die die Trennung der Funktionen des akkusatorischen Systems verletzte. Moro diente anschließend als Justizminister unter Präsident Bolsonaro (2019-2020) und wurde 2022 zum Senator für Parana gewählt.
 
@@ -111,6 +122,11 @@ Das SNA wurde jedoch schrittweise untergraben. Die Stelle des spezialisierten An
 ### Indonesien: Aufstieg und Niedergang der KPK
 
 Die Komisi Pemberantasan Korupsi (KPK), die durch Gesetz Nr. 30 von 2002 gegründet wurde, war als unabhängige, mächtige Antikorruptionskommission konzipiert, mit der Befugnis zum Abhören, zur Durchführung verdeckter Operationen (operasi tangkap tangan, OTT) und zur Strafverfolgung ohne polizeiliche oder staatsanwaltliche Vermittlung. Die KPK erreichte in ihrem ersten Jahrzehnt eine bemerkenswerte Verurteilungsquote von 100 % und verfolgte Minister, Gouverneure, Richter, Abgeordnete und Polizeigenerale. Hochkarätige Fälle umfassen die Verurteilung des ehemaligen Vorsitzenden der Demokratischen Partei Anas Urbaningrum (2014), des ehemaligen Parlamentspräsidenten Setya Novanto (2018) und des ehemaligen Sozialministers Juliari Batubara (2021, wegen Korruption bei COVID-19-Sozialhilfe).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Komisi_Pemberantasan_Korupsi_-_panoramio.jpg/1280px-Komisi_Pemberantasan_Korupsi_-_panoramio.jpg" alt="Gebäude der Komisi Pemberantasan Korupsi (KPK) in Jakarta" loading="lazy" />
+<figcaption>Die durch Gesetz Nr. 30/2002 geschaffene KPK verfolgte Minister, Gouverneure und Richter und erreichte im ersten Jahrzehnt eine nahezu lückenlose Verurteilungsquote.<span class="credit">musnahterinjak, <a href="https://commons.wikimedia.org/wiki/File:Komisi_Pemberantasan_Korupsi_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 Das Gesetz Nr. 19 von 2019 (das KPK-Änderungsgesetz) schwächte die Institution jedoch erheblich, indem es: KPK-Ermittler und -Staatsanwälte in Beamte umwandelte (die staatlicher Kontrolle unterliegen), einen Aufsichtsrat (Dewan Pengawas) mit der Befugnis zur Genehmigung von Abhörmaßnahmen einrichtete (zuvor war nur die interne Genehmigung erforderlich), die Dauer der Abhörmaßnahmen einschränkte und die Befugnis der KPK zur eigenständigen Verhängung von Reiseverboten aufhob. Das Verfassungsgericht bestätigte in Entscheidung Nr. 70/PUU-XVII/2019 die Verfassungsmäßigkeit der Änderungen. Ein anschließender "Staatsbürgerkundetest" (tes wawasan kebangsaan) führte 2021 zur Entlassung von 75 KPK-Mitarbeitern, darunter prominente Ermittler, was weithin als Säuberung angesehen wurde.
 

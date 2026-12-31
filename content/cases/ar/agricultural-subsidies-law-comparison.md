@@ -4,7 +4,8 @@ name: "الدعم الزراعي: تحليل قانوني مقارن عبر ال
 date: "2026-03-11"
 nationality: "مقارن"
 occupation: ["القانون الزراعي", "قانون التجارة", "السياسة الاقتصادية"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Rice_Paddy_in_Ganghwa_Island_2.jpg/1280px-Rice_Paddy_in_Ganghwa_Island_2.jpg"
+imageCredit: "Nt, <a href=\"https://commons.wikimedia.org/wiki/File:Rice_Paddy_in_Ganghwa_Island_2.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Agricultural_subsidy"
 lastUpdated: "2026-03-11"
@@ -62,6 +63,11 @@ lastUpdated: "2026-03-11"
 
 **تأمين المحاصيل الفيدرالي:** تُدعم الحكومة الفيدرالية حوالي 62% من أقساط تأمين المحاصيل، بتكلفة حوالي 10-12 مليار دولار سنوياً على دافعي الضرائب.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Iowa_harvest_2009.jpg/1280px-Iowa_harvest_2009.jpg" alt="حصاد الذرة في ولاية آيوا؛ تدعم برامج السلع والتأمين على المحاصيل بموجب قانون المزارع المزارعين الأمريكيين." loading="lazy" />
+<figcaption>حصاد الذرة في ولاية آيوا؛ تدعم برامج السلع والتأمين على المحاصيل بموجب قانون المزارع المزارعين الأمريكيين.<span class="credit">Bill Whittaker, <a href="https://commons.wikimedia.org/wiki/File:Iowa_harvest_2009.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ألمانيا
 
 ### الإطار القانوني
@@ -102,6 +108,16 @@ lastUpdated: "2026-03-11"
 | **الأخضر** | دعم غير مُشوّه للتجارة | مدفوعات بيئية، إغاثة الكوارث، بحث، دعم دخل منفصل | معفى من التزامات الخفض |
 
 **مفاوضات جولة الدوحة الزراعية:** أُطلقت عام 2001، وتوقفت فعلياً منذ انهيار المؤتمر الوزاري عام 2008، رغم تحقيق تقدم تدريجي في مؤتمرات لاحقة (بالي 2013: اتفاق على المخزون العام للأمن الغذائي؛ نيروبي 2015: إلغاء دعم الصادرات).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Cwr_lake_facade2.jpg" alt="مركز ويليام رابار في جنيف، مقر منظمة التجارة العالمية." loading="lazy" />
+<figcaption>مركز ويليام رابار في جنيف، مقر منظمة التجارة العالمية.<span class="credit">E. Murray, <a href="https://commons.wikimedia.org/wiki/File:Cwr_lake_facade2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="مبنى بيرلايمونت في بروكسل، مقر المفوضية الأوروبية." loading="lazy" />
+<figcaption>مبنى بيرلايمونت في بروكسل، مقر المفوضية الأوروبية.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## تحليل مقارن
 

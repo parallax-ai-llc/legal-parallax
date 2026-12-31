@@ -4,7 +4,8 @@ name: "징병제: 국가 간 비교 분석"
 date: "2025-02-25"
 nationality: "글로벌"
 occupation: ["법률 분석", "형사법", "비교법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/1951.1.4_%EB%8C%80%EA%B5%AC_%EC%8B%A0%EB%B3%91%ED%9B%88%EB%A0%A8%EC%86%8C_%EC%82%AC%EA%B2%A9%EC%88%A0_%EC%98%88%EB%B9%84%ED%9B%88%EB%A0%A8_%287445955118%29.jpg/1280px-1951.1.4_%EB%8C%80%EA%B5%AC_%EC%8B%A0%EB%B3%91%ED%9B%88%EB%A0%A8%EC%86%8C_%EC%82%AC%EA%B2%A9%EC%88%A0_%EC%98%88%EB%B9%84%ED%9B%88%EB%A0%A8_%287445955118%29.jpg"
+imageCredit: "대한민국 국군 Republic of Korea Armed Forces, <a href=\"https://commons.wikimedia.org/wiki/File:1951.1.4_%EB%8C%80%EA%B5%AC_%EC%8B%A0%EB%B3%91%ED%9B%88%EB%A0%A8%EC%86%8C_%EC%82%AC%EA%B2%A9%EC%88%A0_%EC%98%88%EB%B9%84%ED%9B%88%EB%A0%A8_(7445955118).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Conscription"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 징병 체계는 세계에서 가장 포괄적인 체계 중 하나로, 헌법적 의무와 상세한 법률 규정에 근거한다. 법적 기반은 다음으로 구성된다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Military_Manpower_Administration%2C_Huam-dong%2C_Yongsan-gu%2C_Seoul%2C_1993.jpg/1280px-Military_Manpower_Administration%2C_Huam-dong%2C_Yongsan-gu%2C_Seoul%2C_1993.jpg" alt="1993년 서울 용산구 후암동의 병무청 청사" loading="lazy" />
+<figcaption>병무청은 신체 건강한 모든 남성 국민에게 병역의무를 부과하는 병역법에 따라 징병 업무를 집행한다.<span class="credit">Daehannews, <a href="https://commons.wikimedia.org/wiki/File:Military_Manpower_Administration,_Huam-dong,_Yongsan-gu,_Seoul,_1993.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **대한민국 헌법:**
 
@@ -83,6 +89,11 @@ lastUpdated: "2026-03-11"
 
 미국은 베트남 전쟁 징집 종료 이후 1973년 1월 27일 현역 징병에서 모병제로 전환했다. 그러나 징병을 위한 법적 기반시설은 그대로 유지되고 있다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/67/Draft_card_burning_NYC_1967.jpg" alt="1967년 뉴욕에서 징집 카드를 불태우는 시위대" loading="lazy" />
+<figcaption>1967년 4월 뉴욕의 베트남전 반대 시위에서 징집 카드를 불태우는 모습. 미국은 1973년 실제 징집을 종료했으나 선발징병제 등록 의무는 유지하고 있다.<span class="credit">Universal News, <a href="https://commons.wikimedia.org/wiki/File:Draft_card_burning_NYC_1967.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Military Selective Service Act(50 U.S.C. Chapter 49):**
 
 - **Section 3802(등록):** 18~25세의 모든 남성 시민 및 거주 외국인은 18세 생일 후 30일 이내에 선발복무등록국(Selective Service System)에 등록해야 한다.
@@ -125,6 +136,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일은 의무 복무가 정지되었음에도 형식적으로 유지되는 복잡한 헌법적, 법률적 징병 체계를 가지고 있다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Feierliches_Gel%C3%B6bnis.jpg/1280px-Feierliches_Gel%C3%B6bnis.jpg" alt="2010년 연방군 선서식에 참석한 카를테오도어 추 구텐베르크 국방장관과 앙겔라 메르켈 총리" loading="lazy" />
+<figcaption>2011년 징병제 중단을 주도한 카를테오도어 추 구텐베르크 국방장관이 2010년 7월 20일 신병 선서식에서 앙겔라 메르켈 총리와 함께 있는 모습.<span class="credit">Bundeswehr/S.Wilke, <a href="https://commons.wikimedia.org/wiki/File:Feierliches_Gel%C3%B6bnis.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Grundgesetz(기본법):**
 
@@ -177,6 +193,11 @@ Wehrpflichtgesetz는 징병의 법률적 체계를 제공했다. 주요 역사�
 ### 주요 판례법
 
 **Bayatyan v. Armenia, App. No. 23459/03(대재판부, 2011년 7월 7일):** 이 획기적 판결은 양심적 거부에 대한 ECHR의 접근을 근본적으로 변화시켰다. 여호와의 증인인 Vahan Bayatyan은 군 복무를 거부하여 아르메니아에서 수감되었다. 대재판부는 16대 1의 투표로 양심적 거부권이 제9조에 따라 보호된다고 판시하며, 종전 소재판부 결정과 수십 년간의 위원회 판례를 변경했다. 법원은 "군 복무에 대한 반대가 복무 의무와 개인의 양심 또는 그의 깊이 있고 진정한 종교적 또는 기타 신앙 사이의 심각하고 극복할 수 없는 갈등에 의해 동기 부여된 경우, 이는 제9조의 보장을 받을 수 있는 충분한 설득력, 심각성, 일관성, 중요성을 가진 확신 또는 신앙에 해당한다"고 판시했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>유럽인권재판소 대재판부는 Bayatyan v. Armenia 판결(2011)에서 처음으로 협약 제9조가 병역에 대한 양심적 거부를 보호한다고 판시했다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Bukharatyan v. Armenia, App. No. 37819/03(2012):** *Bayatyan*에 이어 법원은 아르메니아가 군 복무를 거부한 여호와의 증인을 수감한 것에서 제9조 위반을 인정하며, 대체복무가 존재하지 않는 상황에서도 이 권리가 적용됨을 재확인했다.
 

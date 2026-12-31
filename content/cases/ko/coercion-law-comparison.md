@@ -4,7 +4,8 @@ name: "강요: 국가 간 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["형법", "인신의 자유", "인권법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg"
+imageCredit: "Eisensafran, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Coercion"
 lastUpdated: "2026-03-11"
@@ -49,6 +50,11 @@ lastUpdated: "2026-03-11"
 
 대법원은 강요의 맥락에서 "폭행"(暴行)에 대하여 넓은 해석을 발전시켜 왔다. 대법원 2006도734 판결에서 법원은 "폭행"이 피해자의 신체에 직접 가해질 필요는 없으며 피해자의 의사 또는 행동의 자유를 제한할 수 있는 모든 물리력의 행사를 포함한다고 판시하였다. 여기에는 사람의 이동 경로를 차단하는 것, 소지품을 압수하는 것, 자유로운 이동을 방해하는 물리적 조건을 조성하는 것이 포함된다. 법원은 또한 강요 맥락에서의 "협박"(脅迫)이 독립적인 협박 범죄보다 넓으며, 피해자의 자유의사를 억압하기에 충분한 공포를 유발할 수 있는 모든 통지를 포괄한다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원 청사" loading="lazy" />
+<figcaption>대법원은 2006도734 판결 등에서 강요죄의 &quot;폭행&quot; 개념을 넓게 해석해 왔다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 직장 내 강요
 
 한국은 직장 내 맥락에서의 강요를 점차 다루어 왔다. 개정된 근로기준법(勤勞基準法)과 중대재해 처벌 등에 관한 법률은 강압적 노동 관행에 대한 사용자 책임을 확립한다. 국민권익위원회(國民權益委員會)는 특히 기업 권위를 이용하여 직원과 거래 상대방에게 강요를 행사한 재벌 가족과 관련된 저명한 사건 이후, 권한 있는 지위에 있는 자의 강압적 행위에 관한 지침을 개발하였다.
@@ -87,6 +93,11 @@ lastUpdated: "2026-03-11"
 
 형사 강요와 보호되는 설득 간의 구별은 상당한 수정헌법 제1조 소송을 발생시켰다. NAACP v. Claiborne Hardware Co., 458 U.S. 886 (1982)에서 대법원은 언론 및 평화적 피케팅을 포함하는 정치적 동기의 불매운동은, 강압적으로 인식될 수 있는 강한 표현이 수반되더라도 헌법적으로 보호된다고 판시하였다. 그러나 법원은 보호되는 옹호와 "진정한 위협" 또는 실제적 협박을 구별하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>미국 연방대법원은 NAACP v. Claiborne Hardware Co. 판결(1982)에서 정치적 불매운동과 평화적 피케팅은 형사상 강요가 아닌 보호되는 표현이라고 판시했다.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -107,6 +118,11 @@ lastUpdated: "2026-03-11"
 
 제240조에서 "폭력"(Gewalt)의 정의는 독일 형법에서 가장 논쟁적인 쟁점 중 하나였다. 연방헌법재판소(BVerfG)는 획기적인 제2차 연좌 시위 결정(BVerfGE 92, 1, 1995)에서 이를 다루었으며, 순수히 심리적 강제까지 포함하는 "폭력"의 넓은 해석이 기본법(Grundgesetz) 제103조 제2항에 따른 법적 명확성의 원칙(Bestimmtheitsgrundsatz)을 위반한다고 판시하였다. 법원은 수동적 연좌 봉쇄가 봉쇄된 사람에게 심리적 압력을 가한다는 이유만으로 제240조의 의미에서의 "폭력"에 해당하지 않는다고 판결하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Blockade_leipzig_2004_10_03.jpg" alt="2004년 라이프치히에서 도로를 막고 있는 군중" loading="lazy" />
+<figcaption>2004년 라이프치히의 도로 연좌 봉쇄. 연방헌법재판소의 제2차 연좌시위 결정(BVerfGE 92, 1, 1995) 이후 이러한 수동적 봉쇄의 순수한 심리적 압박은 형법 제240조의 &quot;폭력&quot;에 해당하지 않는다.<span class="credit">Herder3, <a href="https://commons.wikimedia.org/wiki/File:Blockade_leipzig_2004_10_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 형벌 구조
 
 | 범죄 | 조항 | 형벌 |
@@ -125,6 +141,11 @@ lastUpdated: "2026-03-11"
 ### 유럽인권재판소
 
 ECHR는 주로 세 가지 협약 조문을 통하여 강요를 다루어 왔다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>유럽인권재판소 대재판부는 Gäfgen v. Germany 판결(2010)에서 피의자를 강요하기 위한 경찰의 폭력 위협이 협약 제3조를 위반했다고 보았다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **제3조 -- 고문 및 비인도적 처우의 금지:** 재판소는 국가 당국에 의한 강요가 비인도적 또는 모욕적 처우에 해당할 수 있다고 판시하였다. Gäfgen v. Germany [GC] (Application No. 22978/05, 2010)에서 대재판부는 경찰이 납치 용의자에게 피해자의 소재를 밝히도록 강제하기 위하여 물리적 폭력의 위협을 사용한 것이 제3조를 위반한다고 판시하였으며, 위협이 실행되지 않았고 아동의 생명을 구하려는 긴급한 필요에 의하여 동기화되었음에도 불구하고 그러하다고 하였다. 재판소는 비인도적 처우의 절대적 금지가 상황이나 피해자의 행위와 관계없이 예외를 허용하지 않는다고 판시하였다.
 

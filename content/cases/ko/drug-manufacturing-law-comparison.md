@@ -4,7 +4,8 @@ name: "마약류 제조: 국가 간 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "마약법", "공중보건"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/2_milligrams_of_fentanyl_on_pencil_tip._A_lethal_dose_for_most_people._US_Drug_Enforcement_Administration.jpg/1280px-2_milligrams_of_fentanyl_on_pencil_tip._A_lethal_dose_for_most_people._US_Drug_Enforcement_Administration.jpg"
+imageCredit: "United States Drug Enforcement Administration (DEA)., <a href=\"https://commons.wikimedia.org/wiki/File:2_milligrams_of_fentanyl_on_pencil_tip._A_lethal_dose_for_most_people._US_Drug_Enforcement_Administration.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Illegal_drug_trade"
 lastUpdated: "2026-03-11"
@@ -91,6 +92,11 @@ First Step Act는 제조를 포함한 마약 범죄에 대한 연방 양형을 �
 
 불법 제조 펜타닐과 그 유사체의 미국 내 약물 과다복용 사망 주요 원인으로의 부상은 FENTANYL Results Act와 펜타닐 관련 물질에 대한 임시 스케줄 I 분류를 포함한 입법적 대응을 촉발하였다. DEA는 멕시코 카르텔을 중국산 전구체 화학물질을 사용하는 불법 펜타닐의 주요 제조자로 지목하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Rainbow_Fentanyl_M30.jpg/1280px-Rainbow_Fentanyl_M30.jpg" alt="미국 마약단속국(DEA)이 압수한, 불법 제조 펜타닐이 든 위조 &quot;M30&quot; 알약" loading="lazy" />
+<figcaption>미국 마약단속국(DEA)이 압수한, 불법 제조 펜타닐이 든 위조 &quot;M30&quot; 알약<span class="credit">Drug Enforcement Administration (DEA), <a href="https://commons.wikimedia.org/wiki/File:Rainbow_Fentanyl_M30.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -123,6 +129,11 @@ First Step Act는 제조를 포함한 마약 범죄에 대한 연방 양형을 �
 
 1994년 획기적 결정에서 연방헌법재판소는 대마 금지의 합헌성을 인정하면서도 개인 사용을 위한 소량 소지에 대한 기소는 비례성 원칙에 따라 중단되어야 한다고 확립하였다. 이 결정은 제조를 직접적으로 다루지 않았으나 궁극적으로 2024년 합법화를 뒷받침한 비례성 체계를 확립하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG" alt="1994년 결정에서 대마 형사처벌을 합헌으로 보면서 소량 소지에는 관용을 요구한 독일 연방헌법재판소" loading="lazy" />
+<figcaption>1994년 결정에서 대마 형사처벌을 합헌으로 보면서 소량 소지에는 관용을 요구한 독일 연방헌법재판소<span class="credit">Guido Radig at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 치료 우선 원칙(Therapie statt Strafe)
 
 BtMG 제35조는 범죄가 범죄자 자신의 약물 의존과 관련하여 범해진 경우 치료를 받는 마약 범죄자에 대해 법원이 투옥을 유예하거나 정지할 수 있도록 한다. 이 조항은 피고인이 개인 소비를 위해 물질을 생산한 제조 범죄에 적용된다.
@@ -138,6 +149,11 @@ BtMG 제35조는 범죄가 범죄자 자신의 약물 의존과 관련하여 범
 **향정신성 물질에 관한 협약(1971):** 암페타민, 바르비투레이트, 환각제를 포함한 합성 약물로 통제 체계를 확장한다.
 
 **불법 거래 방지 협약(1988):** 마약 밀매와 제조를 구체적으로 대상으로 하며, 규제 물질 및 전구체 화학물질의 생산 범죄화를 요구하고, 국제 협력, 범죄인 인도 및 자산 몰수를 위한 체계를 확립한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Vienna_International_Centre_20150829.jpg/1280px-Vienna_International_Centre_20150829.jpg" alt="유엔마약범죄사무소(UNODC)와 마약위원회가 있는 비엔나 국제센터" loading="lazy" />
+<figcaption>유엔마약범죄사무소(UNODC)와 마약위원회가 있는 비엔나 국제센터<span class="credit">Suicasmo, <a href="https://commons.wikimedia.org/wiki/File:Vienna_International_Centre_20150829.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU 기본결정 2004/757/JHA
 

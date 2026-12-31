@@ -4,7 +4,8 @@ name: "전환기 정의: 글로벌 사우스 법적 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "전환기 정의"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Desmond_Tutu_(47327456801)_(cropped_and_adjusted).jpg"
+imageCredit: "John Mathew Smith &amp; www.celebrity-photos.com from Laurel, <a href=\"https://commons.wikimedia.org/wiki/File:Desmond_Tutu_(47327456801)_(cropped_and_adjusted).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Transitional_justice"
 lastUpdated: "2026-03-17"
@@ -133,6 +134,11 @@ JEP의 주요 절차는 다음을 포함한다:
 필리핀의 마르코스 독재(1972년 9월 21일 계엄령 선포부터 1986년 2월 25일 피플파워 혁명까지)에 대한 청산은 상당하지만 불완전한 책임 추궁을 낳았다:
 
 **대통령선량정부위원회(PCGG):** 코라손 아키노 대통령이 행정명령 제1호(1986년 2월 28일)를 통해 설립하여, 마르코스 가문과 그 측근이 축적한 추정 50억~100억 달러의 부당이득을 회수하도록 했다. PCGG는 반부패법원(Sandiganbayan)에 소송을 제기하여 약 33억 달러를 회수했으며, 여기에는 2003년 마르코스 스위스 은행 예금 6억 5,800만 달러 몰수가 포함된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/People_Power_Monument_Marker.jpg/1280px-People_Power_Monument_Marker.jpg" alt="케손시티 피플 파워 기념비의 역사 표지석" loading="lazy" />
+<figcaption>마르코스 정권을 끝낸 1986년 혁명을 기리는 피플 파워 기념비의 국가역사위원회 표지석.<span class="credit">Markoolio97, <a href="https://commons.wikimedia.org/wiki/File:People_Power_Monument_Marker.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></span></figcaption>
+</figure>
 
 **Republic Act No. 10368 (인권피해자 배상 및 인정법, 2013):** 이 법률은 마르코스 정권(1972년 9월 21일~1986년 2월 25일) 하의 인권 침해 청구를 접수하고 평가하는 인권피해자배상위원회(HRVCB)를 설립했다. 이 법은 마르코스 부당이득 사건에서 회수된 100억 페소(PHP 100억)를 재원으로 활용했다. HRVCB는 75,749건의 신청을 접수하고 11,103건의 청구를 승인했다(위원회 최종 보고서 기준). 보상은 다음과 같이 분류되었다:
 - 살해 피해자: PHP 250,000

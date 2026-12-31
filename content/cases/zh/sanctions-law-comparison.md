@@ -4,7 +4,8 @@ name: "制裁法：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["国际法", "贸易法", "外交政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/UN_Security_Council_Nov_16_2023.jpg/1280px-UN_Security_Council_Nov_16_2023.jpg"
+imageCredit: "Wikiweeki, <a href=\"https://commons.wikimedia.org/wiki/File:UN_Security_Council_Nov_16_2023.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/International_sanctions"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 
 韩国的制裁框架因朝鲜半岛的分裂和与朝鲜持续的停战法律状态而独具特色。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/24/Kaesong_model_complex.jpg" alt="在对朝制裁收紧之际于2016年关闭的开城工业园区模型。" loading="lazy" />
+<figcaption>在对朝制裁收紧之际于2016年关闭的开城工业园区模型。<span class="credit">Kaesong_model_complex1.jpg: User:Mimura derivative work: Hic et nunc, <a href="https://commons.wikimedia.org/wiki/File:Kaesong_model_complex.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **《对外贸易法》（대외무역법）：** 该法为实施贸易制裁（包括联合国安理会制裁）提供了总体框架。第53条授权产业通商资源部部长在国家安全需要、履行国际义务或维护国际和平时，可以限制或禁止与特定国家或实体的贸易。违反贸易限制的行为最高可判处7年监禁或最高为受限货物价值两倍的罚款（第69条）。
 
 **《南北交流合作法》（남북교류협력에 관한 법률）：** 该法规范韩朝之间的所有经济、文化和人道主义交流。根据第9条，任何希望与朝鲜进行贸易或合作的人员必须获得统一部部长（통일부장관）的批准。在朝鲜进行核试验和导弹发射后，政府逐步限制了韩朝经济活动，最终于2016年2月全面暂停开城工业园区（개성공단）的运营。
@@ -49,6 +55,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 美国拥有全球最广泛的制裁体系，主要法律授权通过紧急权力法案赋予总统。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Treasury_Annex.JPG" alt="美国财政部海外资产控制办公室(OFAC)所在的财政部附楼。" loading="lazy" />
+<figcaption>美国财政部海外资产控制办公室(OFAC)所在的财政部附楼。<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Treasury_Annex.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **《国际紧急经济权力法》（IEEPA, 50 U.S.C. Section 1701 et seq.）：** IEEPA授权总统在宣布国家紧急状态后，可以规制或禁止涉及外国国家、实体或个人利益的经济交易。IEEPA是大多数美国制裁项目的法律基础。在Dames & Moore v. Regan, 453 U.S. 654 (1981)案中，最高法院确认了总统有权根据《阿尔及尔协议》撤销对伊朗政府资产的扣押并暂停对伊朗的索赔。
 
@@ -94,6 +105,11 @@ lastUpdated: "2026-03-11"
 ### 欧盟制裁框架
 
 **法律基础：** 欧盟限制性措施通过两步程序采纳：(1)根据《欧盟条约》第29条通过理事会决定建立政治框架，(2)根据《欧盟运作条约》第215条通过理事会法规赋予措施约束力。欧盟委员会负责实施和监督合规。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="位于卢森堡的欧盟法院。其Kadi案判决(2008年)认定,实施联合国制裁的欧盟措施也必须尊重基本权利。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。其Kadi案判决(2008年)认定,实施联合国制裁的欧盟措施也必须尊重基本权利。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **俄罗斯制裁方案（2022-2025年）：** 欧盟已对俄罗斯采纳超过14个制裁方案，构成欧盟历史上最全面的制裁体系：
 

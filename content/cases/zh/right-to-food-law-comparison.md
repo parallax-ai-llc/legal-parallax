@@ -4,7 +4,8 @@ name: "食物权：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "人权法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Food_and_Agriculture_Organization_HQ_2008.jpg/1280px-Food_and_Agriculture_Organization_HQ_2008.jpg"
+imageCredit: "Scopritore, <a href=\"https://commons.wikimedia.org/wiki/File:Food_and_Agriculture_Organization_HQ_2008.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_food"
 lastUpdated: "2026-03-16"
@@ -62,6 +63,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 美国在联邦层面没有宪法承认的食物权，而是依赖一个广泛但属于自由裁量性质的食物援助项目体系。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/First-Printing-US-Food-Stamps-1939.jpg/1280px-First-Printing-US-Food-Stamps-1939.jpg" alt="1939年首次印制的美国食品券。" loading="lazy" />
+<figcaption>1939年首次印制的美国食品券。<span class="credit">Harris &amp; Ewing, <a href="https://commons.wikimedia.org/wiki/File:First-Printing-US-Food-Stamps-1939.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **宪法地位：** 美国法院一贯认为联邦宪法不保障食物权。在Lindsey v. Normet, 405 U.S. 56 (1972)中，联邦最高法院拒绝承认宪法住房权，其推理被下级法院用于驳回食物权主张。在Hannon v. Hartley, No. 19-cv-1127 (W.D. Pa. 2019)中，法院驳回了囚犯关于享有营养食品的宪法权利的主张，将其视为一项独立的实质性正当程序权利，但第八修正案关于禁止残忍和非常惩罚的规定要求为被监禁者提供充足食物。
 
@@ -146,6 +152,11 @@ lastUpdated: "2026-03-16"
 ### 欧盟框架
 
 **《欧盟运作条约》（TFEU）第39条：** 共同农业政策的原始目标包括确保"农业社区获得公平的生活水准"以及确保"供应品以合理价格到达消费者手中"。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ec/Directorate-General_for_Agriculture_and_Rural_Development_in_Brussels.jpg" alt="位于布鲁塞尔的欧盟委员会农业与农村发展总司。" loading="lazy" />
+<figcaption>位于布鲁塞尔的欧盟委员会农业与农村发展总司。<span class="credit">Hanna Penzer, <a href="https://commons.wikimedia.org/wiki/File:Directorate-General_for_Agriculture_and_Rural_Development_in_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **欧盟最贫困援助基金（FEAD，Regulation (EU) 2014/223）：** 支持成员国向最贫困者提供食物和物质援助的项目。在2021-2027规划期间，FEAD已根据Regulation (EU) 2021/1057纳入ESF+（欧洲社会基金Plus）。
 

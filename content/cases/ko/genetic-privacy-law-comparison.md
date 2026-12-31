@@ -4,7 +4,8 @@ name: "유전자 프라이버시: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["프라이버시법", "생명윤리", "의료법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/DNA_sequencing.jpg/1280px-DNA_sequencing.jpg"
+imageCredit: "Linda Bartlett (Photographer), <a href=\"https://commons.wikimedia.org/wiki/File:DNA_sequencing.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Genetic_privacy"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 미국은 연방법과 주법의 조합을 통해 유전자 프라이버시를 보호하지만, 적용 범위에 상당한 공백이 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/H.R._493_-_Genetic_Information_Nondiscrimination_Act_%28GINA%29_%2827946508696%29.jpg/1280px-H.R._493_-_Genetic_Information_Nondiscrimination_Act_%28GINA%29_%2827946508696%29.jpg" alt="2008년 5월 유전정보차별금지법(GINA)에 서명하는 조지 W. 부시 대통령." loading="lazy" />
+<figcaption>2008년 5월 유전정보차별금지법(GINA)에 서명하는 조지 W. 부시 대통령.<span class="credit">National Human Genome Research Institute (NHGRI) from Bethesda, MD, USA, <a href="https://commons.wikimedia.org/wiki/File:H.R._493_-_Genetic_Information_Nondiscrimination_Act_(GINA)_(27946508696).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **유전정보 차별금지법 (GINA, 42 U.S.C. Section 2000ff, 2008):** GINA는 두 영역에서 유전적 차별을 금지한다:
 
@@ -120,6 +126,11 @@ DNA신원확인법(DNA-Identitätsfeststellungsgesetz, 1998, 개정)은 연방�
 
 S. and Marper v. United Kingdom (사건번호 30562/04 및 30566/04, 대재판부 2008년 12월 4일 판결)에서 유럽인권재판소는 획기적인 유전자 프라이버시 보호를 확립하였다. 재판소는 체포되었으나 유죄 판결을 받지 않은 자의 DNA 프로파일, 세포 시료, 지문을 포괄적이고 무차별적으로 보유하는 영국의 제도가 유럽인권협약 제8조를 위반한다고 만장일치로 판시하였다. 주요 판시 사항:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="S. and Marper v. United Kingdom(2008)에서 DNA 정보의 무기한 보관이 제8조 위반이라고 판단한 유럽인권재판소." loading="lazy" />
+<figcaption>S. and Marper v. United Kingdom(2008)에서 DNA 정보의 무기한 보관이 제8조 위반이라고 판단한 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - DNA 프로파일은 개인과 그 민족적 출신에 관한 중대한 정보를 포함하여, 정당한 제8조 이익을 구성한다.
 - 포괄적 보유 제도는 유죄 판결자와 무죄 확정자를 구별하지 않았기에 정당한 목적(범죄 예방)에 비해 비례적이지 않았다.
 - 무죄에도 불구하고 용의자로 취급되는 낙인 효과가 비례성 위반 판단을 강화하였다.
@@ -129,6 +140,11 @@ S. and Marper v. United Kingdom (사건번호 30562/04 및 30566/04, 대재판�
 ### 오비에도 협약 (1997)
 
 인권 및 생의학 협약(CETS No. 164)은 여러 조항에서 유전자 프라이버시를 다룬다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="1997년 오비에도 협약을 채택한 유럽평의회의 본부, 스트라스부르 유럽궁." loading="lazy" />
+<figcaption>1997년 오비에도 협약을 채택한 유럽평의회의 본부, 스트라스부르 유럽궁.<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 - **제11조:** 유전적 유산을 이유로 한 차별을 금지한다.
 - **제12조:** 예측적 유전자 검사를 건강 목적 또는 건강 관련 과학 연구로 제한하며, 적절한 유전 상담을 조건으로 한다.

@@ -4,7 +4,8 @@ name: "乱伦法：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "家庭法", "性犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG"
+imageCredit: "Guido Radig at German Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legality_of_incest"
 lastUpdated: "2026-03-11"
@@ -49,6 +50,11 @@ lastUpdated: "2026-03-11"
 **氏族外婚制和同姓同本禁婚规则：** 直至2005年，《民法》第809条第1款禁止同姓同本（동성동본 금혼, dongseonggonbon geumhon）者结婚，这一规则源于儒家父系亲属原则。这一禁令实际上比西方乱伦法更为广泛，阻止了拥有共同父系祖先的远亲之间的婚姻，即使相隔多代。
 
 **宪法法院裁决97헌가12（1997年）：** 法院裁定同姓同本禁婚规则违宪，认为其违反了婚姻权和平等权。该条款于2005年通过修正案正式废除。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/South_Korean_Constitutional_Court_building.jpg/500px-South_Korean_Constitutional_Court_building.jpg" alt="韩国宪法法院" loading="lazy" />
+<figcaption>1997年裁定同姓同本禁婚规定违宪的韩国宪法法院。<span class="credit">Wndeowjdqh, <a href="https://commons.wikimedia.org/wiki/File:South_Korean_Constitutional_Court_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 执法
 
@@ -149,6 +155,11 @@ lastUpdated: "2026-03-11"
 - 鉴于缺乏欧洲共识——虽然一些成员国已将成年人自愿乱伦去犯罪化（法国、比利时、荷兰、西班牙、土耳其），但许多其他国家维持刑事禁令——各国在该领域享有广泛的裁量余地
 - 德国立法机关有权考虑保护家庭结构、预防遗传危害和防止家庭权力动态中的剥削
 - **结论：** 不违反第8条。将成年人自愿乱伦行为犯罪化属于德国的裁量余地范围。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Strasbourg-_European_Court_of_Human_Rights.jpg/1280px-Strasbourg-_European_Court_of_Human_Rights.jpg" alt="欧洲人权法院法庭" loading="lazy" />
+<figcaption>在Stübing诉德国案（2012年）中认定德国对兄弟姐妹乱伦的刑事禁令不违反第8条的欧洲人权法院。<span class="credit">CherryX, <a href="https://commons.wikimedia.org/wiki/File:Strasbourg-_European_Court_of_Human_Rights.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 欧洲各国情况
 

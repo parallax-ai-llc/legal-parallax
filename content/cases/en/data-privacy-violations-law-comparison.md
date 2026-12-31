@@ -4,7 +4,8 @@ name: "Data Privacy Violations: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Privacy Law", "Data Protection", "Digital Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg"
+imageCredit: "FrDr, <a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Information_privacy"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ The penalty framework under PIPA encompasses:
 
 **KakaoPay and Apple (2025):** In January 2025, the PIPC imposed administrative penalties of KRW 5.9 billion on KakaoPay and KRW 2.4 billion on Apple Distribution International Limited for failing to notify users of cross-border processing of their personal information through their service relationship with Alipay.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Government_Complex_Seoul_Main_Building.jpg/1280px-Government_Complex_Seoul_Main_Building.jpg" alt="Government Complex Seoul, home of the Personal Information Protection Commission" loading="lazy" />
+<figcaption>Government Complex Seoul, home of the Personal Information Protection Commission<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Government_Complex_Seoul_Main_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Legal Framework
@@ -119,6 +125,11 @@ The decentralized enforcement structure produces a wide range of penalty outcome
 **CPPA v. Tractor Supply Company (2025):** The CPPA's largest enforcement action to date, resulting in a $1.35 million settlement for violations including an ineffective "Do Not Sell My Personal Information" mechanism -- the opt-out link directed consumers to a webform that did not actually halt the sale or sharing of personal information through third-party tracking technologies.
 
 **CPPA v. Honda (2025):** The CPPA Board issued a decision against Honda for requiring Californians to verify themselves and provide excessive personal information in order to exercise their privacy rights, establishing that privacy rights must be accessible without unreasonable burdens.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="The Federal Trade Commission, which imposed a record $5 billion penalty on Facebook in 2019" loading="lazy" />
+<figcaption>The Federal Trade Commission, which imposed a record $5 billion penalty on Facebook in 2019<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Germany
 
@@ -221,6 +232,11 @@ The ten largest GDPR fines to date include:
 **Big Brother Watch and Others v. United Kingdom (2021):** The Grand Chamber held that the UK's bulk interception regime under Section 8(4) of the Regulation of Investigatory Powers Act 2000 violated Article 8 due to insufficient oversight at the selection stage and inadequate safeguards for protecting confidential journalistic material. The decision established detailed criteria for assessing the proportionality of bulk surveillance programs.
 
 **Craco v. Italy (2024):** The ECtHR unanimously found a violation of Article 8 in the online publication of a judicial decision that disclosed the applicant's sensitive medical data, ordering Italy to either remove the judgment from public databases or replace it with a redacted version within three months.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Landmark CJEU Cases
 

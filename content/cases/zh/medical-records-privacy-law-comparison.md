@@ -134,6 +134,11 @@ SGB第五卷（法定健康保险）和SGB第十卷（社会行政程序和社�
 
 欧洲人权法院根据《欧洲人权公约》第8条（私生活和家庭生活受尊重的权利）发展了关于病历隐私的重要判例法。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲人权法院<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Z v. Finland（申请号22009/93，1997年2月25日判决）：** 法院裁定，保护个人数据特别是医疗数据，对于个人享有私生活和家庭生活受尊重的权利至关重要。在刑事法院判决中披露申请人的HIV阳性状态和身份构成对第8条的违反。法院确立了"尊重健康数据的保密性是公约所有缔约国法律体系中的一项至关重要的原则。"
 
 **I v. Finland（申请号20511/03，2008年7月17日判决）：** 法院认定违反了第8条，因为一家医院未能实施充分的安全保障措施以防止医院工作人员未经授权访问申请人的病历。该案确立了国家有积极义务确保在医疗保健场所实施充分的数据安全措施。

@@ -4,7 +4,8 @@ name: "土地改革：法域横断法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["農業法", "財産法", "土地利用"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/2011-08-18_06_Osterhausen_Bodenreformdenkmal_1945.jpg/1280px-2011-08-18_06_Osterhausen_Bodenreformdenkmal_1945.jpg"
+imageCredit: "Sipalius, <a href=\"https://commons.wikimedia.org/wiki/File:2011-08-18_06_Osterhausen_Bodenreformdenkmal_1945.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Land_reform"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の土地改革は世界史上最も成功したものの一つであり、農業社会構造をわずか10年で根本的に変革した。1949年6月21日に制定され、1950年3月から実施された農地改革法（농지개혁법）は、実際に土地を耕す者のみが農地を所有できるという原則を確立した。改革は、朝鮮王朝から受け継がれ日本植民地時代（1910年～1945年）に強化された、約3%の地主が全耕地の約64%を支配する高度に集中した地主制度を対象としていた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Rhee_Syng-man_1948.jpg" alt="1949年の農地改革法制定時の大統領、李承晩" loading="lazy" />
+<figcaption>1949年の農地改革法制定時の大統領、李承晩。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Rhee_Syng-man_1948.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 1949年の法律の下で、政府は3町歩（約3ヘクタール）を超えるすべての農地保有を年間平均収穫額の150%に相当する価格で買い上げ、5年分割の政府債券で支払い、同じ価格で小作農に再分配した（5年間の現物分割払い）。約330,000ヘクタールが約900,000の小作世帯に再分配され、小作率は1956年までに約49%から7%未満に減少した。
 
@@ -60,6 +66,11 @@ lastUpdated: "2026-03-11"
 
 米国は、単一の包括的な改革法ではなく、連邦土地配分プログラム、反差別立法、および農業支援メカニズムの寄せ集めによって土地改革に対処してきた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/1280px-Abraham_Lincoln_O-77_matte_collodion_print.jpg" alt="1862年5月20日にホームステッド法に署名したエイブラハム・リンカーン" loading="lazy" />
+<figcaption>1862年5月20日にホームステッド法に署名したエイブラハム・リンカーン。<span class="credit">Alexander Gardner, <a href="https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **1862年ホームステッド法（12 Stat. 392）：** 1862年5月20日にエイブラハム・リンカーン大統領が署名した同法は、世帯主または21歳以上のすべての市民または市民権取得予定者に、5年間の継続的居住および耕作を条件として、160エーカーの未処分の公有地を付与した。約160万件のホームステッド請求が提出され、1976年の法律廃止（アラスカでは1986年）までに約2億7,000万エーカー（米国土地面積の10%）が配分された。ホームステッド法は先住民族がすでに占有していた土地を明示的に除外しておらず、先住民族の祖先伝来の領域からの追放を促進した。
 
 **1866年南部ホームステッド法：** 南部5州で解放された被奴隷者にホームステッドの権利を拡大したが、その影響は差別的な執行と補完的な経済的支援の欠如により著しく制限された。
@@ -86,6 +97,11 @@ lastUpdated: "2026-03-11"
 
 **Wickard v. Filburn, 317 U.S. 111 (1942)：** 最高裁判所は、通商条項に基づき個人消費用の小麦生産に対する連邦規制を支持し、包括的な連邦農業規制の憲法上の根拠を確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>ワシントンD.C.の合衆国最高裁判所庁舎。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Pigford v. Glickman (Civil Action No. 97-1978, D.D.C. 1999)：** 農業融資および給付プログラムにおけるUSDAによる黒人農業者に対する数十年にわたる人種差別に対処した画期的な集団訴訟和解。和解は約10億ドルの救済を提供した。後続の和解であるPigford II（2010年）はさらに12億5,000万ドルを提供した。
 
 ## ドイツ
@@ -93,6 +109,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツの土地改革の歴史は、分断と統一によって独自に形成されており、急進的な収用、集団化、および複雑な統一後の回復プロセスを包含している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Wolfshagen_Bodenreform_Denkmal.jpg/1280px-Wolfshagen_Bodenreform_Denkmal.jpg" alt="ブランデンブルク州ヴォルフスハーゲンにある1945年ソ連占領地区土地改革の記念碑" loading="lazy" />
+<figcaption>ブランデンブルク州ヴォルフスハーゲンにある1945年ソ連占領地区土地改革の記念碑。<span class="credit">Doris Antony, Berlin, <a href="https://commons.wikimedia.org/wiki/File:Wolfshagen_Bodenreform_Denkmal.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **ソビエト地区の土地改革（1945年～1948年）：** 第二次世界大戦後、ソビエト軍政命令第209号（1945年9月）は、100ヘクタールを超えるすべての農業用地、ナチス戦争犯罪者および積極的なナチ党員が所有するすべての土地、ならびにすべての国有地の無補償での収用を命じた。約330万ヘクタールが約560,000人の「新農民」（Neubauern）、無地の農業労働者、難民、および小規模農家に再分配された。
 
@@ -121,6 +142,11 @@ lastUpdated: "2026-03-11"
 ### 欧州人権条約——第1議定書第1条
 
 欧州人権条約は、第1議定書第1条を通じて、財産の平和的享有に対する権利を確立する一方で、国家が「一般的利益に合致して財産の使用を統制するために必要と認める法律を施行する」ことを認めている。この規定は土地改革の許容される範囲に関する広範な判例法を生み出してきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれるストラスブールの人権宮" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれるストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Jahn and Others v. Germany (Application Nos. 46720/99, 72203/01, and 72552/01, Grand Chamber, June 30, 2005)：** 申立人らは、1945年のソビエト地区の土地改革で土地を受け取った者の相続人であり、1990年のモドロウ法（Gesetz uber die Rechte der Eigentumer von Grundstucken aus der Bodenreform）によってその土地を喪失した。同法は、原受給者またはその相続人がもはや農業を行っていない場合、土地改革の土地を国に返還することを要求していた。大法廷は、11対6の投票により第1議定書第1条の違反を認めず、剥奪が正当な目的——すなわち統一の過程における東ドイツの土地分配アプローチの結果の是正——に資し、固有の歴史的文脈を考慮して比例的であると判示した。
 

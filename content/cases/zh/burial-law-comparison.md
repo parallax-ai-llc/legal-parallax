@@ -4,7 +4,8 @@ name: "殡葬与火化法：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["公共卫生法", "宗教法", "环境法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Friedhof_ohlsdorf_november_2019_30.jpg/1280px-Friedhof_ohlsdorf_november_2019_30.jpg"
+imageCredit: "Dirtsc, <a href=\"https://commons.wikimedia.org/wiki/File:Friedhof_ohlsdorf_november_2019_30.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Burial"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国经历了所有国家中最为剧烈的遗骸处置方式转变之一，在一代人的时间内从几乎全面的土葬转变为以火化为主。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Seoul_National_Cemetery_01_%2818290569278%29.jpg/1280px-Seoul_National_Cemetery_01_%2818290569278%29.jpg" alt="首尔铜雀区的国立首尔显忠院" loading="lazy" />
+<figcaption>国立首尔显忠院。韩国的土葬、火葬和自然葬由《殡葬法》调整，火葬率已超过90%。<span class="credit">Republic of Korea (Korea.net), <a href="https://commons.wikimedia.org/wiki/File:Seoul_National_Cemetery_01_(18290569278).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **《殡葬事务法》（장사 등에 관한 법률）：** 这部综合性法律于2000年1月13日颁布、2001年1月生效，取代了此前的《埋葬及墓地等相关法律》（매장 및 묘지 등에 관한 법률）。该法的推动力来自土地稀缺的现实挑战：约5200万人口居住在面积100,210平方公里的多山半岛上，传统的山坡墓葬习俗已占用了约1%的国土面积。
 
@@ -76,6 +82,11 @@ lastUpdated: "2026-03-11"
 
 美国采用分散的监管方式，各州差异显著，并叠加联邦消费者保护层面。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Spring_Time_at_Arlington_National_Cemetery%2C_Arlington%2C_Virginia_on_April_18%2C_2024_-_26.jpg/1280px-Spring_Time_at_Arlington_National_Cemetery%2C_Arlington%2C_Virginia_on_April_18%2C_2024_-_26.jpg" alt="弗吉尼亚州阿灵顿国家公墓" loading="lazy" />
+<figcaption>阿灵顿国家公墓。美国的殡葬与墓地法主要由各州制定，国家公墓适用联邦规则。<span class="credit">Arlington National Cemetery, <a href="https://commons.wikimedia.org/wiki/File:Spring_Time_at_Arlington_National_Cemetery,_Arlington,_Virginia_on_April_18,_2024_-_26.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **FTC《殡葬规则》（16 C.F.R. Part 453）：** 于1984年通过、1994年修订，该规则要求殡葬服务提供者向消费者提供列明所有商品和服务价格的一般价目表（GPL），禁止虚假陈述法律要求防腐处理（一般不要求），禁止要求为火化购买棺材（必须提供替代选项），禁止以消费者不需要的物品购买为条件提供服务。违规者面临每次违规最高50,120美元的民事罚款（2024年调整金额）。
 
 **各州殡葬法：** 各州法律规范公墓许可和运营、安葬许可和死亡证明、火化授权和程序、家庭葬（大多数州允许但限制各异）以及绿色/自然葬选项。约30个州已颁布专门的绿色葬条款或确认了无防腐或非可降解棺材的自然葬合法性。
@@ -116,6 +127,11 @@ lastUpdated: "2026-03-11"
 ### 改革争论
 
 对公墓义务的批评日益来自消费者权利组织、世俗主义者和环保倡导者。德国消费者组织联合会（Verbraucherzentrale Bundesverband）呼吁放开限制，多个公民倡议团体（Bürgerinitiativen）主张保留骨灰盒在家中或自由撒放骨灰的权利。反对意见则强调公墓义务保护逝者尊严、确保环境标准并防止不当处置人体遗骸。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Weg_im_Friedwald_Reinhardswald_%282018%29.jpg/1280px-Weg_im_Friedwald_Reinhardswald_%282018%29.jpg" alt="赖因哈德森林树葬林中的小路" loading="lazy" />
+<figcaption>赖因哈德森林的树葬林（FriedWald）。在围绕德国严格“墓地强制”的改革辩论中，树葬是替代方式之一。<span class="credit">Rehabeam, <a href="https://commons.wikimedia.org/wiki/File:Weg_im_Friedwald_Reinhardswald_(2018).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 宪法层面
 

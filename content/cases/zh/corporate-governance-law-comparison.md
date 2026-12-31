@@ -4,7 +4,8 @@ name: "公司治理：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["公司法", "证券监管", "董事会管理"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Broad_Street_facade%2C_20231002_1720_1842.jpg/1280px-New_York_Stock_Exchange_Broad_Street_facade%2C_20231002_1720_1842.jpg"
+imageCredit: "Jakub Hałun, <a href=\"https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Broad_Street_facade,_20231002_1720_1842.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporate_governance"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 
 财阀体系——以交叉持股、家族控制和复杂的集团内交易为特征——一直是治理改革的主要目标：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="釜山的韩国交易所总部" loading="lazy" />
+<figcaption>针对财阀的治理改革主要适用于在总部位于釜山的韩国交易所上市的大型家族控制企业集团。<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **禁止循环持股：** 《反垄断和公平交易法》（독점규제 및 공정거래에 관한 법률）于2014年修订，禁止大型企业集团（공시대상 기업집단）关联方之间的新循环持股。
 
 **加强披露：** 财阀关联方须就集团内交易、所有权结构和控制家族成员的商业活动向公平贸易委员会（공정거래위원회）提交详细披露。
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-11"
 ### 特拉华州公司法
 
 约68%的财富500强公司和超过50%的所有上市公司在特拉华州注册。特拉华州普通公司法（DGCL）和特拉华州衡平法院的判例提供了主导性治理框架。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Leonard_L._Williams_Justice_Center.jpg/1280px-Leonard_L._Williams_Justice_Center.jpg" alt="特拉华州威尔明顿的Leonard L. Williams司法中心" loading="lazy" />
+<figcaption>其信义义务判例主导美国公司法的Delaware衡平法院设于威尔明顿的Leonard L. Williams司法中心。<span class="credit">Farragutful, <a href="https://commons.wikimedia.org/wiki/File:Leonard_L._Williams_Justice_Center.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **商业判断规则：** 衡平法院适用一项推定，即董事的商业决策是在知情基础上、善意地、并诚实相信该行为符合公司最大利益的情况下作出的（Aronson v. Lewis, 473 A.2d 805 (Del. 1984)）。只有当原告证明董事存在利益冲突、恶意行为或未获取充分信息时，该推定才被推翻。
 
@@ -96,6 +107,11 @@ lastUpdated: "2026-03-11"
 
 1976年《共同决定法》（MitbestG）要求员工超过2,000人的公司在监事会中实行对等代表（对等共同决定）：一半成员由股东选举，一半由员工选举。由股东代表选举的监事会主席在表决僵局时拥有决定票。员工人数在500至2,000人之间的公司根据《三分之一参与法》（DrittelbG）实行三分之一共同决定。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Wolfsburg%2C_Volkswagenwerk_--_2009_--_0822.jpg/1280px-Wolfsburg%2C_Volkswagenwerk_--_2009_--_0822.jpg" alt="德国沃尔夫斯堡大众汽车工厂的发电站" loading="lazy" />
+<figcaption>像沃尔夫斯堡大众汽车这样的大型企业须遵守1976年《共同决定法》（MitbestG）的对等共同决定制度，由雇员选举监事会（Aufsichtsrat）半数成员。<span class="credit">Dietmar Rabich, <a href="https://commons.wikimedia.org/wiki/File:Wolfsburg,_Volkswagenwerk_--_2009_--_0822.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 《德国公司治理准则》（DCGK）
 
 DCGK最近一次更新于2022年，根据AktG第161条以"遵守或解释"原则运作。上市公司须每年声明其遵守了哪些建议，并解释任何偏离。主要建议包括管理委员会主席和监事会主席的分离、审计委员会的组成和专业性、多样性目标以及高管薪酬透明度。
@@ -123,6 +139,11 @@ DCGK最近一次更新于2022年，根据AktG第161条以"遵守或解释"原则
 ### 《公司可持续发展尽职调查指令》（CSDDD）
 
 指令2024/1760（CSDDD）于2024年6月13日通过，要求大型欧盟和非欧盟公司识别、预防、减轻和说明其运营和价值链中的不利人权和环境影响。公司须制定与《巴黎协定》一致的气候转型计划。该指令规定当公司未能遵守尽职调查义务并造成损害时的民事责任。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="布鲁塞尔欧盟委员会总部贝尔莱蒙大楼" loading="lazy" />
+<figcaption>CSDDD由布鲁塞尔的欧盟委员会提出，并于2024年6月13日作为第2024/1760号指令通过。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 《欧盟分类法规》
 

@@ -4,7 +4,8 @@ name: "外国人不動産所有：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["不動産法", "国際法", "投資法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Seongsan%2C_Jeju_Island.jpg/1280px-Seongsan%2C_Jeju_Island.jpg"
+imageCredit: "Bernard Gagnon, <a href=\"https://commons.wikimedia.org/wiki/File:Seongsan,_Jeju_Island.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_ownership"
 lastUpdated: "2026-03-11"
@@ -90,6 +91,11 @@ lastUpdated: "2026-03-11"
 
 2023年5月8日に署名されたフロリダ州上院法案264は、伝統的に開放的であった米国のアプローチからの重大な転換を示している。同法は、中国、ロシア、イラン、北朝鮮、キューバ、ベネズエラ、シリアの市民（およびこれらの国に本拠を置くか、これらの国の者により支配されている団体）が、軍事施設、重要インフラ施設、その他の指定区域から10マイル以内の不動産を購入することを禁止している。中国国民はさらに、フロリダ州内のあらゆる場所での農地購入および特定地域での住宅用不動産購入も制限されている。同法は憲法上の平等保護条項に基づく法的異議申立てに直面しており、連邦訴訟が継続中である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Tallahassee_-_Florida_State_Capitol_-_20220627114720.jpg/1280px-Tallahassee_-_Florida_State_Capitol_-_20220627114720.jpg" alt="タラハシーのフロリダ州議会議事堂。2023年のSB 264は「懸念国」国民の土地購入を制限する" loading="lazy" />
+<figcaption>タラハシーのフロリダ州議会議事堂。2023年のSB 264は「懸念国」国民の土地購入を制限する<span class="credit">Riis2602, <a href="https://commons.wikimedia.org/wiki/File:Tallahassee_-_Florida_State_Capitol_-_20220627114720.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -117,6 +123,11 @@ COVID-19パンデミックは、特に住宅価格の高騰に直面する大都
 ### 資本の自由移動（TFEU第63条）
 
 TFEU第63条は、外国人不動産所有を規律する基本的なEU規定である：「本章の規定の枠内において、加盟国間および加盟国と第三国間の資本移動に対するすべての制限は禁止される。」
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 CJEUは一貫して、この規定が他の加盟国における不動産取得の権利を包含すると判示してきた：
 

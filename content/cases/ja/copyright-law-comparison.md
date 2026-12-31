@@ -4,7 +4,8 @@ name: "著作権法：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["知的財産", "文化法", "デジタル権利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Joseph_Ferdinand_Keppler_-_The_Pirate_Publisher_-_Puck_Magazine_-_Restoration_by_Adam_Cuerden.jpg/1280px-Joseph_Ferdinand_Keppler_-_The_Pirate_Publisher_-_Puck_Magazine_-_Restoration_by_Adam_Cuerden.jpg"
+imageCredit: "Original artist: Joseph Ferdinand Keppler (1838-1894) Restoration: Adam Cuerden, <a href=\"https://commons.wikimedia.org/wiki/File:Joseph_Ferdinand_Keppler_-_The_Pirate_Publisher_-_Puck_Magazine_-_Restoration_by_Adam_Cuerden.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Copyright"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の著作権制度は、K-POP、韓流ドラマ、映画、ゲーム、デジタルコンテンツ産業を通じた主要なコンテンツ生産国としての同国の台頭に牽引され、急速な発展を遂げてきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Korea_Copyright_Commission_Headquarters.jpg/1280px-Korea_Copyright_Commission_Headquarters.jpg" alt="晋州の韓国著作権委員会本部" loading="lazy" />
+<figcaption>晋州に本部を置く韓国著作権委員会は、著作権法に基づく著作権登録と紛争調停を担っている。<span class="credit">최진영 - 한국저작권위원회 (Korea Copyright Commission), <a href="https://commons.wikimedia.org/wiki/File:Korea_Copyright_Commission_Headquarters.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **著作権法（저작권법）：** 1957年に最初に制定され、複数回にわたる包括的改正（最近では2023年）を経た同法は、文学、芸術、音楽、演劇、建築、写真、映画、図形の著作物、およびコンピュータプログラム（2009年まで別個のコンピュータプログラム保護法で対象とされていた）を保護している。保護は固定された形態での著作物の創作をもって自動的に発生し、登録は不要である。
 
@@ -81,6 +87,11 @@ DMCAは2つの重要な枠組みを提供している：ノーティス・アン
 ### AIと著作権
 
 米国著作権局はAI関連の著作権問題に積極的に取り組んでいる。2023年3月、著作権局は著作権保護には人間の著作を要するとするガイダンスを発行し、人間の創造的制御の産物でないAI生成コンテンツの登録を拒否した。Thaler v. Perlmutter事件（D.D.C. 2023年）では、裁判所はこの立場を支持し、人間の著作が著作権登録の前提条件であると判断した。著作権局は2023年にAIと著作権に関する調査を開始し、AIトレーニング、AI生成出力、および著作権とAIシステムの相互作用に対処する複数部構成の報告書が予定されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Madison_Building_by_Carol_M._Highsmith.jpg" alt="ワシントンD.C.の議会図書館ジェームズ・マディソン記念館" loading="lazy" />
+<figcaption>議会図書館ジェームズ・マディソン記念館に置かれる米国著作権局は、2023年3月のガイダンスで著作権保護には人間による創作が必要であるとした。<span class="credit">Carol M. Highsmith, <a href="https://commons.wikimedia.org/wiki/File:Madison_Building_by_Carol_M._Highsmith.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## ドイツ
 
@@ -135,6 +146,11 @@ EUは一連の指令を通じて著作権法の漸進的な調和を追求して
 ### 欧州司法裁判所の著作権判例
 
 **Infopaq International A/S v. Danske Dagblades Forening (Case C-5/08, 2009)：** 裁判所は、EUの自律的な独創性の基準を確立した：著作物は、自由かつ創造的な選択を通じて著作者の個性を反映した「著作者自身の知的創作物」である場合に著作権で保護される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/68/Kraftwerk_live_in_Stockholm.jpg" alt="2004年、ストックホルムで演奏するクラフトワーク" loading="lazy" />
+<figcaption>演奏中のクラフトワーク。同バンドの「Metall auf Metall」をめぐるサンプリング紛争は、ごく短いサンプルに関する欧州連合司法裁判所のPelham v. Hütter判決（2019年）につながった。<span class="credit">Andréas Hagström, <a href="https://commons.wikimedia.org/wiki/File:Kraftwerk_live_in_Stockholm.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **GS Media BV v. Sanoma Media Netherlands (Case C-160/15, 2016)：** 裁判所は、他のウェブサイト上で自由に利用可能なコンテンツへのハイパーリンクの投稿は、リンクを投稿した者が当該著作物が著作権者の同意なく公表されたことを知っていたかまたは知るべきであった場合でない限り、「公衆への伝達」を構成しないとした。営利目的で投稿されたリンクについては、違法性の認識が推定される。
 

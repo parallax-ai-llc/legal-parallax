@@ -4,7 +4,8 @@ name: "先住民族の権利：グローバル・サウス法比較"
 date: "2026-03-17"
 nationality: "グローバル・サウス"
 occupation: ["法的分析", "比較法", "先住民族"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Acampamento_Terra_Livre_2019.jpg/1280px-Acampamento_Terra_Livre_2019.jpg"
+imageCredit: "Mídia Índia, <a href=\"https://commons.wikimedia.org/wiki/File:Acampamento_Terra_Livre_2019.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Indigenous_rights"
 lastUpdated: "2026-03-17"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-17"
 ### 実践における自治
 
 チベット（西蔵）、新疆ウイグル、内モンゴル（内蒙古）、広西チワン族、寧夏回族の5つの自治区は、名目上は実質的な自治権を行使している。実際には、中国共産党がいくつかのメカニズムを通じて支配を維持している：党書記（チベットと新疆では一貫して漢族）が政府主席よりも大きな権限を保持し、チベットにおける「愛国教育」キャンペーンは僧侶や尼僧にダライ・ラマの否認を要求し、新疆における「厳打」（yanli daji）キャンペーンはウイグル族の文化的・宗教的慣行を標的としている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Potala_Palace_in_Lhasa%2C_Tibet.jpg/1280px-Potala_Palace_in_Lhasa%2C_Tibet.jpg" alt="ラサのポタラ宮" loading="lazy" />
+<figcaption>中国の5つの省級民族自治区の一つ、チベット自治区の区都ラサのポタラ宮。<span class="credit">Jan Kranendonk, <a href="https://commons.wikimedia.org/wiki/File:Potala_Palace_in_Lhasa,_Tibet.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 2010年および2020年のチベット・新疆工作会議は、加速的経済発展と強化された政治統制を組み合わせた政策を正式なものとした。内モンゴルでは、2020年にモンゴル語で教育を行っていた学校にマンダリン中心の教育を義務付ける政策が稀な公衆の抗議を引き起こし、文化的自治と国家言語政策の間の緊張を浮き彫りにした。
 
@@ -103,6 +109,11 @@ PESAにもかかわらず、開発プロジェクトのための部族の立ち�
 
 1988年ブラジル憲法第231条および第232条は、グローバル・サウスのいかなる憲法においても最も強力な先住民族の土地に関する権利の条文上の保護を提供している。第231条は先住民族の「伝統的に占有する土地に対する原始的権利」を承認し、「連邦がこれを画定し、保護し、そのすべての財産の尊重を確保することが義務である」と規定している。第231条第1項は伝統的に占有される土地を「永続的に居住する土地、生産活動に使用する土地、その使用、慣習および伝統に従い、福利ならびに身体的および文化的再生産に必要な環境資源の保全に不可欠な土地」と定義している。第231条第2項はこれらの土地が「永続的な占有のために定められ、そこに存在する土壌、河川および湖沼の富に対する排他的用益権を有する」と規定している。第232条は先住民コミュニティにその権利の擁護のための訴訟当事者適格を付与している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Supremo_Tribunal_Federal_%281%29.jpg/1280px-Supremo_Tribunal_Federal_%281%29.jpg" alt="ブラジリアのブラジル連邦最高裁判所" loading="lazy" />
+<figcaption>2023年に先住民の土地請求に関するマルコ・テンポラル（marco temporal）論を退けたブラジル連邦最高裁判所。<span class="credit">Jorge Luiz Castro, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_(1).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 先住民族国立財団（FUNAI、旧FUNAI - Fundacao Nacional do Indio）は先住民族の領域の画定を担当している。2024年時点で、736の先住民族の領域が画定されたかまたは手続き中であり、ブラジルの領土の約13.8％（1億1,700万ヘクタール）を占め、主にアマゾンに集中している。
 
 Marco temporal（時間的枠組み）の主張――先住民族は1988年10月5日（憲法が公布された日）に物理的に占有していたかまたは積極的に争っていた土地に対してのみ権利を主張できるという議論――は、農業ビジネスの利益によって推進され、テメル政権下のAGU（Advocacia-Geral da Uniao）によってParecer 001/2017で支持された。最高連邦裁判所のRE 1.017.365における判決（Xokleng/Terra Indigena Ibirama-Laklano事件、2023年9月）は、9対2の投票でmarco temporalの主張を棄却し、憲法の「原始的権利」（direitos originarios）の承認は時間的制限に服しないと判示した。しかし、連邦議会はその後、時間的枠組みの要素を復活させる法律第14,701/2023号を制定し、ルーラ大統領はこれを部分的に拒否した。残る条項の合憲性は直ちに最高連邦裁判所に対して争われた。
@@ -124,6 +135,11 @@ Marco temporal（時間的枠組み）の主張――先住民族は1988年10月
 ### インドネシアのアダット権利
 
 インドネシアのアダット（慣習法）共同体の承認は、憲法第18B条(2)を通じて行われる：「国家は伝統的コミュニティおよびその伝統的慣習的権利を、それが存続し、社会の発展およびインドネシア共和国単一国家の原則に合致し、法律により規制される限りにおいて、承認し尊重する。」
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Tana_Toraja%2C_Kete_Kesu%2C_tongkonan_%286823113962%29.jpg/1280px-Tana_Toraja%2C_Kete_Kesu%2C_tongkonan_%286823113962%29.jpg" alt="タナ・トラジャ、ケテ・ケスのトンコナン家屋" loading="lazy" />
+<figcaption>インドネシアの慣習法（アダット）共同体の一つが暮らすスラウェシ島タナ・トラジャの伝統家屋トンコナン。<span class="credit">Arian Zwegers, <a href="https://commons.wikimedia.org/wiki/File:Tana_Toraja,_Kete_Kesu,_tongkonan_(6823113962).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 画期的な憲法裁判所決定第35/PUU-X/2012号（MK 35）は、森林法（1999年法律第41号）に基づくアダットの森林（hutan adat）を国有林として分類することを覆した。裁判所は「アダットの森林は国有林ではない」と判示し、慣習的森林は国家ではなくアダット共同体に帰属すると認定した。この決定は数百万ヘクタールに潜在的に影響するが、実施は遅れており、2026年初頭までに環境林業省の社会林業プログラムを通じて正式に承認されたアダットの森林は約13万ヘクタールにとどまっている。
 

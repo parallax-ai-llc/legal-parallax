@@ -4,7 +4,8 @@ name: "Genetic Privacy: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Privacy Law", "Bioethics", "Healthcare Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/DNA_sequencing.jpg/1280px-DNA_sequencing.jpg"
+imageCredit: "Linda Bartlett (Photographer), <a href=\"https://commons.wikimedia.org/wiki/File:DNA_sequencing.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Genetic_privacy"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ The National Biobank of Korea (국립중앙인체자원은행), operated by the 
 ### Legal Framework
 
 The United States provides genetic privacy protections through a combination of federal and state statutes, with significant gaps in coverage.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/H.R._493_-_Genetic_Information_Nondiscrimination_Act_%28GINA%29_%2827946508696%29.jpg/1280px-H.R._493_-_Genetic_Information_Nondiscrimination_Act_%28GINA%29_%2827946508696%29.jpg" alt="President George W. Bush signs the Genetic Information Nondiscrimination Act (GINA) in May 2008." loading="lazy" />
+<figcaption>President George W. Bush signs the Genetic Information Nondiscrimination Act (GINA) in May 2008.<span class="credit">National Human Genome Research Institute (NHGRI) from Bethesda, MD, USA, <a href="https://commons.wikimedia.org/wiki/File:H.R._493_-_Genetic_Information_Nondiscrimination_Act_(GINA)_(27946508696).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Genetic Information Nondiscrimination Act (GINA, 42 U.S.C. Section 2000ff, 2008):** GINA prohibits genetic discrimination in two domains:
 
@@ -120,6 +126,11 @@ Germany's physician-directed model (GenDG Section 7) effectively prohibits DTC g
 
 In S. and Marper v. United Kingdom (Applications Nos. 30562/04 and 30566/04, Grand Chamber Judgment of December 4, 2008), the European Court of Human Rights established landmark genetic privacy protections. The Court unanimously found that the United Kingdom's blanket and indiscriminate retention of DNA profiles, cellular samples, and fingerprints of persons arrested but not convicted violated Article 8 ECHR. Key findings:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights, which held in S. and Marper v. United Kingdom (2008) that indefinite retention of DNA profiles violates Article 8." loading="lazy" />
+<figcaption>The European Court of Human Rights, which held in S. and Marper v. United Kingdom (2008) that indefinite retention of DNA profiles violates Article 8.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - DNA profiles contain significant information about an individual and their ethnic origin, creating a legitimate Article 8 interest.
 - The blanket retention regime was disproportionate to its legitimate aim (prevention of crime) because it drew no distinction between convicted and unconvicted persons.
 - The stigmatizing effect of being treated as a suspect despite acquittal reinforced the disproportionality finding.
@@ -129,6 +140,11 @@ The judgment forced the United Kingdom to enact the Protection of Freedoms Act 2
 ### Oviedo Convention (1997)
 
 The Convention on Human Rights and Biomedicine (CETS No. 164) addresses genetic privacy in several provisions:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="The Palais de l'Europe in Strasbourg, seat of the Council of Europe, which adopted the Oviedo Convention in 1997." loading="lazy" />
+<figcaption>The Palais de l'Europe in Strasbourg, seat of the Council of Europe, which adopted the Oviedo Convention in 1997.<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 - **Article 11:** Prohibits discrimination against a person on grounds of their genetic heritage.
 - **Article 12:** Restricts predictive genetic testing to health purposes or health-related scientific research, subject to appropriate genetic counseling.

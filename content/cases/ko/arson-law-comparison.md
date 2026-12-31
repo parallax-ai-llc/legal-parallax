@@ -4,7 +4,8 @@ name: "방화: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "재산범죄", "공공안전"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Sungnyemun_restored.jpg/1280px-Sungnyemun_restored.jpg"
+imageCredit: "Mark Froelich, <a href=\"https://commons.wikimedia.org/wiki/File:Sungnyemun_restored.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arson"
 lastUpdated: "2026-03-11"
@@ -29,6 +30,11 @@ Arson -- the deliberate setting of fire to property -- is treated as one of the 
 ### 법적 체계
 
 Arson is governed by Chapter XIII of the Korean Criminal Act ("Crimes of Arson and Fire Caused by Negligence"), encompassing Articles 164 through 176. The severity of punishment is primarily determined by the type and occupancy status of the property set ablaze.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Namdaemun_2008_fire-01.jpg/1280px-Namdaemun_2008_fire-01.jpg" alt="2008년 2월 10일 방화로 목조 문루 대부분이 무너진 다음 날의 숭례문." loading="lazy" />
+<figcaption>2008년 2월 10일 방화로 목조 문루 대부분이 무너진 다음 날의 숭례문.<span class="credit">hojusaram, <a href="https://commons.wikimedia.org/wiki/File:Namdaemun_2008_fire-01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 | Article | Offence | Penalty |
 |---------|---------|---------|
@@ -111,6 +117,11 @@ Most states classify arson by degree, though specific definitions and penalties 
 
 German arson law is codified in Chapter Twenty-Eight of the Strafgesetzbuch (StGB), Sections 306 through 306f. The structure reflects a carefully graduated system moving from property offences to offences endangering life.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="카를스루에에 있는 독일 최고 민·형사 법원인 연방대법원(BGH)." loading="lazy" />
+<figcaption>카를스루에에 있는 독일 최고 민·형사 법원인 연방대법원(BGH).<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 #### Section 306 -- Arson (Brandstiftung)
 
 Whoever sets fire to or by setting fire destroys, in whole or in part, property belonging to another in the following categories shall face imprisonment from 1 to 10 years:
@@ -181,6 +192,11 @@ Imprisonment from 1 to 10 years for making a space vulnerable to fire through im
 ### European Convention on Human Rights
 
 The ECHR does not contain a specific provision criminalizing arson. Instead, the Court addresses arson through the lens of positive obligations derived from substantive Convention rights.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 법정." loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 #### Article 2 -- Right to Life
 

@@ -4,7 +4,8 @@ name: "Guardianship: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Family Law", "Elder Law", "Disability Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg/1280px-Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg"
+imageCredit: "Jakub Hałun, <a href=\"https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations,_New_York_City,_20231001_1103_1006.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legal_guardian"
 lastUpdated: "2026-03-11"
@@ -97,6 +98,11 @@ The UGCOPAA emphasizes:
 
 The conservatorship of Britney Spears (2008-2021) brought unprecedented public attention to guardianship reform:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Britney_Spears_2013.jpg/500px-Britney_Spears_2013.jpg" alt="Britney Spears in 2013; her 13-year conservatorship drew national attention to guardianship reform." loading="lazy" />
+<figcaption>Britney Spears in 2013; her 13-year conservatorship drew national attention to guardianship reform.<span class="credit">Glenn Francis, <a href="https://commons.wikimedia.org/wiki/File:Britney_Spears_2013.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - **Establishment:** In February 2008, a Los Angeles court established a conservatorship over Spears's person and estate.
 - **#FreeBritney Movement:** Beginning around 2019, public advocacy questioned the conservatorship's necessity and the conservator's decisions.
 - **Termination:** On November 12, 2021, Judge Brenda Penny terminated the conservatorship.
@@ -121,6 +127,11 @@ Germany pioneered modern guardianship reform with the Betreuungsgesetz of 1992, 
 ### 2023 Reform (Gesetz zur Reform des Betreuungsrechts)
 
 The comprehensive reform, effective January 1, 2023, restructured BGB Sections 1814-1881 and introduced fundamental changes:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bundestag_Plenarsaal_24.06.2023_1.jpg/1280px-Bundestag_Plenarsaal_24.06.2023_1.jpg" alt="The plenary chamber of the German Bundestag, which passed the reform of custodianship law that took effect in 2023." loading="lazy" />
+<figcaption>The plenary chamber of the German Bundestag, which passed the reform of custodianship law that took effect in 2023.<span class="credit">Chaddy, <a href="https://commons.wikimedia.org/wiki/File:Bundestag_Plenarsaal_24.06.2023_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Principle of Support Before Representation (Unterstützung vor Vertretung):**
 
@@ -168,6 +179,11 @@ The CRPD Committee's General Comment No. 1 (2014) interprets Article 12 as requi
 
 **Shtukaturov v. Russia (Application No. 44009/05, March 27, 2008):** The Court found violations of Articles 6 and 8 where a person was declared legally incapable without being heard, without notification, and without periodic review. The judgment established that deprivation of legal capacity constitutes a serious interference with private life requiring robust procedural safeguards.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Stanev v. Bulgaria (Application No. 36760/06, Grand Chamber, January 17, 2012):** The Court found violations of Articles 3, 5, and 6 in the placement of a person under partial guardianship in a social care institution without his consent and without access to a court to challenge the placement.
 
 **A.N. v. Lithuania (Application No. 17280/08, March 31, 2016):** The Court found a violation of Article 6 where the applicant's full legal incapacitation was based solely on a psychiatric diagnosis without an individualized assessment of capacity.
@@ -175,6 +191,11 @@ The CRPD Committee's General Comment No. 1 (2014) interprets Article 12 as requi
 ### Council of Europe Recommendation CM/Rec(2009)11
 
 This Recommendation establishes principles for continuing powers of attorney and advance directives, including:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="The Palais de l'Europe in Strasbourg, seat of the Council of Europe." loading="lazy" />
+<figcaption>The Palais de l'Europe in Strasbourg, seat of the Council of Europe.<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 - The primary importance of self-determination and autonomy
 - The principle that measures of protection should be proportionate and tailored

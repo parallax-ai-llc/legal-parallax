@@ -4,7 +4,8 @@ name: "동성혼: 관할권 간 법적 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["헌법", "가족법", "성소수자 권리"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Obergefell_v._Hodges_Decision_Announced_%E2%80%94_June_26%2C_2015_%2819183483666%29.jpg/1280px-Obergefell_v._Hodges_Decision_Announced_%E2%80%94_June_26%2C_2015_%2819183483666%29.jpg"
+imageCredit: "Matt Popovich from Washington, DC, United States, <a href=\"https://commons.wikimedia.org/wiki/File:Obergefell_v._Hodges_Decision_Announced_%E2%80%94_June_26,_2015_(19183483666).jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Same-sex_marriage"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 
 대한민국 민법은 혼인을 남녀 간의 결합으로 명시적으로 정의하지 않으나, 혼인 규정(제807-833조) 전반에 걸쳐 성별화된 용어(남편/아내)를 사용하며, 행정 관행은 일관되게 혼인을 이성 간에만 해당하는 것으로 해석해 왔다. 동성혼은 관할 구청에서 등록되지 않으며, 어떤 법원도 동성혼의 등록을 명령한 적이 없다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Seoul_Queer_Pride_Parade_2019%2C_Gwanghwamun_Plaza.jpg/1280px-Seoul_Queer_Pride_Parade_2019%2C_Gwanghwamun_Plaza.jpg" alt="2019년 광화문광장에서 열린 서울퀴어문화축제 퍼레이드." loading="lazy" />
+<figcaption>2019년 광화문광장에서 열린 서울퀴어문화축제 퍼레이드.<span class="credit">Gaberoonie, <a href="https://commons.wikimedia.org/wiki/File:Seoul_Queer_Pride_Parade_2019,_Gwanghwamun_Plaza.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 대법원 건강보험 판결 (2023)
 
 2023년 7월 20일, 대법원은 소성욱·김용민 사건에서 획기적 판결을 내려, 국민건강보험공단이 김용민의 파트너인 소성욱의 피부양자 배우자 건강보험 자격을 부당하게 취소하였다고 판시하였다. 법원은 이 커플의 관계가 건강보험 적용 목적상 "사실혼 관계"에 해당한다고 판단하여, 대한민국 최고법원이 동성 파트너십을 혼인에 유사한 법적 권리를 부여하는 것으로 인정한 최초의 사례가 되었다.
@@ -51,6 +57,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 **Obergefell v. Hodges, 576 U.S. 644 (2015):** 대법원은 5대 4로 수정헌법 제14조가 모든 주에 동성혼의 허가와 다른 주에서 합법적으로 행해진 동성혼의 인정을 요구한다고 판시하였다. 케네디 대법관의 다수의견은 네 가지 원칙에 근거하였다: 친밀한 선택에 대한 개인의 자율성, 헌신적 커플에 대한 혼인의 고유한 중요성, 자녀와 가족의 보호로서의 혼인, 국가의 사회적 질서의 핵심으로서의 혼인.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Jim_Obergefell.jpg" alt="Obergefell v. Hodges(2015) 사건의 대표 원고 짐 오버거펠." loading="lazy" />
+<figcaption>Obergefell v. Hodges(2015) 사건의 대표 원고 짐 오버거펠.<span class="credit">Elvert Barnes, <a href="https://commons.wikimedia.org/wiki/File:Jim_Obergefell.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **혼인존중법(Respect for Marriage Act, RFMA), Pub. L. 117-228 (2022):** 2022년 12월 13일 제정된 혼인존중법은 혼인방어법(Defense of Marriage Act, DOMA)을 폐지하고 연방정부와 모든 주에 혼인이 행해진 관할권에서 유효한 혼인을 인정할 것을 요구한다. 이 법은 또한 종교 단체 및 그 관련 기관이 자신의 종교적 신념에 반하는 혼인을 주례하거나 축하할 의무가 없으며, 이를 거부하더라도 면세 지위를 상실하지 않도록 규정한다.
 
@@ -75,6 +86,11 @@ Obergefell 이후 동성 커플은 이민, 과세, 사회보장 급여, 입양, 
 
 동성혼은 2017년 10월 1일 동성결혼법(Gesetz zur Einführung des Rechts auf Eheschließung für Personen gleichen Geschlechts)의 발효와 함께 독일에서 합법화되었다. 이 법은 민법전(Bürgerliches Gesetzbuch, BGB) 제1353조 제1항을 "혼인은 상이한 성 또는 동일한 성의 두 사람에 의해 종신적으로 체결된다"고 개정하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Erste_gleichgeschlechtliche_Eheschlie%C3%9Fung_am_1._Oktober_2017_31.jpg/1280px-Erste_gleichgeschlechtliche_Eheschlie%C3%9Fung_am_1._Oktober_2017_31.jpg" alt="'모두를 위한 결혼(Ehe für alle)' 법이 시행된 2017년 10월 1일 독일 최초의 동성 결혼식 중 하나." loading="lazy" />
+<figcaption>'모두를 위한 결혼(Ehe für alle)' 법이 시행된 2017년 10월 1일 독일 최초의 동성 결혼식 중 하나.<span class="credit">This image is a work by Wikipedia and Wikimedia Commons user C.Suthorn. When reusing,…, <a href="https://commons.wikimedia.org/wiki/File:Erste_gleichgeschlechtliche_Eheschlie%C3%9Fung_am_1._Oktober_2017_31.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 등록생활동반자(Eingetragene Lebenspartnerschaft) (2001-2017)
 
 혼인 평등 이전에, 2001년 제정된 생활동반자법(Lebenspartnerschaftsgesetz, LPartG)은 동성 커플에게 등록생활동반자를 제공하였다. 연방헌법재판소는 생활동반자의 권리를 점진적으로 확대하여 혼인과의 거의 완전한 동등성을 달성하였다:
@@ -98,6 +114,11 @@ Obergefell 이후 동성 커플은 이민, 과세, 사회보장 급여, 입양, 
 ### 유럽인권재판소 판례
 
 **Schalk and Kopf v. Austria (사건번호 30141/04, 2010):** 법원은 유럽인권협약 제12조가 국가에게 동성에게 혼인을 개방할 것을 요구하지 않는다고 판시하며, 제12조의 "남성과 여성"이라는 언급이 반드시 이성 커플만을 요구하는 것으로 해석될 필요는 없으나 동성혼 문제는 평가재량의 범위 내에 속한다고 지적하였다. 법원은 또한 안정적 관계에 있는 동성 커플이 제8조에 따른 "가족생활"의 개념에 포함된다고 최초로 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="프랑스 스트라스부르의 유럽인권재판소. 동성 커플의 법적 인정에 관한 Oliari and Others v. Italy(2015)를 판결했다." loading="lazy" />
+<figcaption>프랑스 스트라스부르의 유럽인권재판소. 동성 커플의 법적 인정에 관한 Oliari and Others v. Italy(2015)를 판결했다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Oliari and Others v. Italy (사건번호 18766/11, 2015):** 법원은 이탈리아가 동성 커플에 대한 어떠한 형태의 법적 인정도 제공하지 않은 것이 제8조를 위반한다고 판시하며, 동성 파트너십에 대한 법적 인정의 체계를 제공할 적극적 의무를 인정하였다. 이는 법원이 국가에게 동성 커플에 대한 법적 인정을 창설할 의무가 있다고 인정한 최초의 사례였다.
 

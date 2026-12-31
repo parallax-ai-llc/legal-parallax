@@ -4,7 +4,8 @@ name: "水力压裂：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["能源法", "环境法", "自然资源"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Marcellus_Shale_Gas_Drilling_Tower_1.jpg/1280px-Marcellus_Shale_Gas_Drilling_Tower_1.jpg"
+imageCredit: "Ruhrfisch, <a href=\"https://commons.wikimedia.org/wiki/File:Marcellus_Shale_Gas_Drilling_Tower_1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hydraulic_fracturing"
 lastUpdated: "2026-03-11"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-11"
 ### 浦项地震与诱发地震
 
 虽然与水力压裂本身无直接关系，但2017年浦项地震（5.4级）——韩国有记录以来第二强地震——是由一个使用了与水力压裂相似的高压流体注入技术的增强型地热系统（EGS）项目引起的。政府调查于2019年确认了因果关系，导致浦项EGS项目被暂停，并提高了公众对与地下流体注入相关的诱发地震风险的认识。该事件使公众对任何涉及高压地下流体注入的技术产生了重大怀疑。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Pohang_Heunghae_building-4.jpg/1280px-Pohang_Heunghae_building-4.jpg" alt="2017年地震中受损的浦项兴海邑建筑；政府调查组认定该地震与附近地热电站有关" loading="lazy" />
+<figcaption>2017年地震中受损的浦项兴海邑建筑；政府调查组认定该地震与附近地热电站有关<span class="credit">Sim1992, <a href="https://commons.wikimedia.org/wiki/File:Pohang_Heunghae_building-4.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 诱发地震的法律责任
 
@@ -119,6 +125,11 @@ lastUpdated: "2026-03-11"
 
 2014年1月，欧盟委员会就使用大量水力压裂勘探和生产碳氢化合物（如页岩气）发布了一项非约束性建议，确立了最低原则。主要原则包括：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧盟委员会总部所在的布鲁塞尔贝尔莱蒙大楼" loading="lazy" />
+<figcaption>欧盟委员会总部所在的布鲁塞尔贝尔莱蒙大楼<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 - 在授予勘探或生产许可前进行战略环境评估
 - 对每个项目进行环境影响评估
 - 在作业开始前对地下水、空气质量、地震和生物多样性进行基线监测
@@ -147,6 +158,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权公约环境权与水力压裂
 
 欧洲人权法院尚未审理直接涉及水力压裂的案件，但其环境权判例法提供了适用框架。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院大楼<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Tatar诉罗马尼亚案（申请号67021/01，2009年）：** 法院认定违反了第8条，罗马尼亚当局未能充分评估和减轻申请人住所附近使用氰化钠的金矿开采的环境风险。法院裁定当局有义务在授权可能有害的活动前评估环境风险，并向公众提供相关环境信息。
 

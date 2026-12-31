@@ -4,7 +4,8 @@ name: "互联网接入权：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "数字权利"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Internet_map_1024_-_transparent%2C_inverted.png"
+imageCredit: "The Opte Project, <a href=\"https://commons.wikimedia.org/wiki/File:Internet_map_1024_-_transparent,_inverted.png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.5\">CC BY 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_Internet_access"
 lastUpdated: "2026-03-16"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-16"
 
 - **宪法法院2012헌마191号决定（互联网实名制，2012年）：** 法院推翻了互联网实名验证制度（인터넷 실명제），该制度要求在大型平台发帖前进行身份验证，认为其对言论自由构成违宪限制。该决定确认匿名互联网接入受第21条保护。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="2012年宣布网络实名制违宪的韩国宪法法院。" loading="lazy" />
+<figcaption>2012年宣布网络实名制违宪的韩国宪法法院。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 - **宪法法院2018헌마730号决定（互联网接入限制，2020年）：** 法院审查了一起囚犯互联网接入被完全拒绝的案件。虽然在具体事实（安全考虑）下维持了限制，但法院承认互联网接入"与言论自由、知情权和受教育权等基本权利的行使密切相关"，暗示在监狱场景以外全面拒绝互联网接入可能违宪。
 
 - **首尔行政法院，数字鸿沟与老年人接入案（2023年）：** 法院认为，政府将某些社会福利的服务提供转为仅限数字渠道，而未对缺乏互联网接入或数字素养的老年公民提供充分便利措施，违反了《智能信息化基本法》第42条的数字鸿沟弥合义务。
@@ -85,6 +91,11 @@ lastUpdated: "2026-03-16"
 ### 重要案例
 
 - **Packingham v. North Carolina (582 U.S. 98, 2017年)：** 联邦最高法院推翻了北卡罗来纳州一项禁止已登记性犯罪者访问社交媒体的法律，称互联网为"现代公共广场"，并表示接入互联网在第一修正案下对"说话和聆听"是"重要的"。虽然未确立互联网接入权本身，但该决定承认了互联网在民主参与中的基础性作用。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="作出帕金汉诉北卡罗来纳州案（2017年）判决的美国联邦最高法院。" loading="lazy" />
+<figcaption>作出帕金汉诉北卡罗来纳州案（2017年）判决的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 - **Ohio Telecom Association v. FCC (第六巡回法院, 2025年)：** 第六巡回法院撤销了FCC 2024年恢复网络中立规则和宽带Title II分类的做法，认为根据West Virginia v. EPA (2022)确立的"重大问题原则"，FCC在没有国会明确授权的情况下无权重新分类宽带。该决定使宽带监管处于法律不确定状态。
 
@@ -118,6 +129,11 @@ lastUpdated: "2026-03-16"
 
 - **联邦宪法法院Hartz IV判决（1 BvL 1/09, 2010年）：** 宪法法院认为，《基本法》第1条第1款的人的尊严保障与第20条第1款的社会国家原则相结合，确立了随社会条件演变的有尊严的最低生存保障基本权利。虽然该案早于互联网接入权，但后续的学术评论和政府政策明确将这一原则扩展到互联网连接，将其作为现代生存的基本组成部分。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="位于卡尔斯鲁厄的联邦宪法法院。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的联邦宪法法院。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 - **联邦宪法法院"计算机基本权"判决（1 BvR 370/07, 2008年）：** 法院承认了一项新的"信息技术系统机密性和完整性保障"基本权利（Grundrecht auf Gewährleistung der Vertraulichkeit und Integrität informationstechnischer Systeme）。虽然侧重于国家监控，但该决定隐含地肯定了数字基础设施接入的宪法意义。
 
 - **联邦社会法院关于社会救助中互联网费用的判决（B 14 AS 6/18 R, 2020年）：** 联邦社会法院认为互联网接入费用属于SGB XII涵盖的标准福利需求的一部分，确认福利领取人享有涵盖互联网连接的法定援助权。
@@ -147,6 +163,11 @@ lastUpdated: "2026-03-16"
 ### 重要判例法
 
 - **Yıldırım v. Turkey (欧洲人权法院, 2012年, App. No. 3111/10)：** 认定土耳其根据针对单个页面的法院命令封锁全部Google Sites的访问违反第10条。法院表示"互联网现已成为个人行使言论自由和信息权利的主要手段之一"。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **Cengiz and Others v. Turkey (欧洲人权法院, 2015年, App. No. 48226/10)：** 认定土耳其全面封锁YouTube违反第10条。法院强调YouTube已成为"行使言论自由的重要平台"，全面封锁不成比例。
 

@@ -4,7 +4,8 @@ name: "特許法：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["知的財産", "技術法", "イノベーション政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Drawing_of_the_Incandescent_Light_Bulb_by_Thomas_Edison%2C_01-27-1880_%28Page_1_of_2%29_%285286032634%29.jpg/1280px-Drawing_of_the_Incandescent_Light_Bulb_by_Thomas_Edison%2C_01-27-1880_%28Page_1_of_2%29_%285286032634%29.jpg"
+imageCredit: "The U.S. National Archives, <a href=\"https://commons.wikimedia.org/wiki/File:Drawing_of_the_Incandescent_Light_Bulb_by_Thomas_Edison,_01-27-1880_(Page_1_of_2)_(5286032634).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Patent"
 lastUpdated: "2026-03-11"
@@ -62,11 +63,21 @@ KIPOは特許出願の実体審査を行い、審査請求から初回通知ま�
 
 米国の特許制度は、合衆国憲法第1条第8節第8項（「科学と有用技術の進歩を促進する」ため）により認められており、世界で最も広範かつ訴訟が多い特許の枠組みのひとつを提供している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Usptojamesmadisonbuildingsouthside.jpg/1280px-Usptojamesmadisonbuildingsouthside.jpg" alt="米国特許商標庁(USPTO)本部、バージニア州アレクサンドリアのジェームズ・マディソン・ビル。" loading="lazy" />
+<figcaption>米国特許商標庁(USPTO)本部、バージニア州アレクサンドリアのジェームズ・マディソン・ビル。<span class="credit">Coolcaesar, <a href="https://commons.wikimedia.org/wiki/File:Usptojamesmadisonbuildingsouthside.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **35 U.S.C. ―― 特許法：** 特許法は、特許適格要件、出願手続、特許権、および権利行使メカニズムを定めている。America Invents Act（AIA、Pub. L. 112-29、2011年9月16日署名）は1952年特許法以来最も重要な改正であり、先発明主義から先発明者先願主義への移行、当事者系レビュー（IPR）その他の行政的有効性異議申立てメカニズムの創設、およびインターフェレンス手続の廃止を行った。
 
 ### 特許適格（Section 101）
 
 最高裁のAlice Corp. v. CLS Bank International, 573 U.S. 208 (2014)判決は、Section 101に基づく特許適格の2段階テストを確立した。(1)特許クレームが特許不適格概念（抽象的アイデア、自然法則、又は自然現象）に向けられているか判断する。(2)そうであれば、クレームの要素が個別に又は順序付けられた組合せとして、クレームの性質を特許適格な応用に変換するか判断する。Alice判決はソフトウェア特許およびビジネスメソッド特許を大幅に制限し、継続的な不確実性と多大な訴訟を生じさせている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所庁舎。" loading="lazy" />
+<figcaption>ワシントンD.C.の合衆国最高裁判所庁舎。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 当事者系レビュー（IPR）
 
@@ -90,6 +101,11 @@ AIAは、当事者系レビュー手続を行うための特許審判・上訴�
 
 ドイツの特徴的な二分制度は、侵害訴訟と有効性審理を分離している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/2012-07-18-Bundespatentgericht-24.jpg/1280px-2012-07-18-Bundespatentgericht-24.jpg" alt="特許無効訴訟を担当するミュンヘンの連邦特許裁判所。" loading="lazy" />
+<figcaption>特許無効訴訟を担当するミュンヘンの連邦特許裁判所。<span class="credit">Tobias Klenze, <a href="https://commons.wikimedia.org/wiki/File:2012-07-18-Bundespatentgericht-24.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **侵害裁判所（Verletzungsgerichte）：** 民事裁判所――主としてマンハイム、デュッセルドルフ、ミュンヘンの地方裁判所（Landgerichte）――が特許侵害訴訟を審理する。これらの裁判所は特許を無効とすることはできないが、並行する有効性異議申立ての結果を待って侵害手続を中止することができる。マンハイムとデュッセルドルフの裁判所は特に専門性を蓄積しており、欧州の特許訴訟の不均衡に大きな割合を集めている。
 
 **連邦特許裁判所（Bundespatentgericht）：** ミュンヘンに所在する連邦特許裁判所は、特許有効性の異議申立て（Nichtigkeitsklagen）に対する排他的管轄権を有する。裁判所の技術的資格を有する裁判官（科学又は工学のバックグラウンドを持つ裁判官を含む）が有効性問題の徹底的な審理を行う。決定は連邦通常裁判所（Bundesgerichtshof）に上訴可能である。
@@ -111,6 +127,11 @@ UPCは、統一特許裁判所に関する協定に基づき2023年6月1日に�
 ### 欧州特許条約（EPC）
 
 欧州特許条約は、1973年10月5日に署名され、2000年に大幅に改正（EPC 2000）されたものであり、欧州特許機構および欧州特許庁（EPO）を設立した。EPCはEPOへの単一の出願を通じた集中的な特許審査・付与を規定しており、付与時に指定された締約国における国内特許の束を生じさせる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/20230410_European_Patent_Office_Munich.jpg/1280px-20230410_European_Patent_Office_Munich.jpg" alt="ミュンヘンの欧州特許庁(EPO)本部。" loading="lazy" />
+<figcaption>ミュンヘンの欧州特許庁(EPO)本部。<span class="credit">Flocci Nivis, <a href="https://commons.wikimedia.org/wiki/File:20230410_European_Patent_Office_Munich.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **特許適格（第52条-第57条）：** 第52条第1項は、新規であり、進歩性を含み、かつ産業上利用可能なあらゆる技術分野の発明に対し欧州特許が付与されると規定している。第52条第2項-第3項は、当該主題「それ自体」に関する限りにおいて、発見、科学理論、数学的方法、美的創作物、コンピュータプログラム、および情報の提示を特許適格から除外している。
 

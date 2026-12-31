@@ -4,7 +4,8 @@ name: "증인 회유: 국제 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사법", "재판 절차", "사법 건전성"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG"
+imageCredit: "Adrian Grycuk, <a href=\"https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en\">CC BY-SA 3.0 pl</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Witness_tampering"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ lastUpdated: "2026-03-11"
 
 **전직 정보기관장 계엄 사건(2025-2026):** 계엄 관여 혐의와 관련된 절차에서, 전직 정보기관 관계자들은 증인 협박과 증거인멸이 검토 대상 혐의에 포함된 구속심사에 직면하였다. 이 사건은 정치적으로 민감한 기소에서의 국가안보와 증인 보호의 교차점을 부각시켰다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동 대법원" loading="lazy" />
+<figcaption>형법상 위증·위증교사·증거인멸 사건의 최종심을 맡는 대법원.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 법적 체계
@@ -90,6 +96,11 @@ lastUpdated: "2026-03-11"
 
 **United States v. Tyler(제3순회 항소법원):** 피고인이 증인 회유 범죄를 저지를 당시 연방 수사가 진행 중이었음을 정부가 증명할 필요가 없다고 확인하여 section 1512의 예방적 기능을 더욱 강화하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="미국 연방대법원 청사" loading="lazy" />
+<figcaption>2005년 아서 앤더슨의 사법방해 유죄 판결을 만장일치로 파기한 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 증인보안프로그램(WITSEC)
 
 1970년 조직범죄통제법에 의해 설립되고 미국 연방보안관서비스가 관리하는 WITSEC은 보복 위협에 직면하는 증인에게 포괄적 보호를 제공한다. 프로그램은 신원 변경, 이주, 주거 지원, 의료 및 취업 지원을 포함한다. 최근 보고에 따르면, 설립 이래 19,000명 이상의 증인과 가족이 프로그램 하에서 보호되었다. WITSEC은 조직범죄 및 테러 기소에서 특히 중요하였다.
@@ -99,6 +110,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일법은 단일 전용 법률이 아닌 형법(StGB)의 여러 규정을 통해 증인 회유를 규율한다. 관련 규정은 제10장(허위 무선서 증언 및 위증)과 제21장(처벌의 방해)에 해당한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Karlsruhe_BGH_2.jpg/1280px-Karlsruhe_BGH_2.jpg" alt="카를스루에의 독일 연방대법원(BGH)" loading="lazy" />
+<figcaption>사법방해(Strafvereitelung)와 허위 증언 사건의 최고 형사 상고심인 카를스루에의 연방대법원(BGH).<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_BGH_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 제258조: 사법방해(Strafvereitelung)
 
@@ -157,6 +173,11 @@ StPO 제112조 제2항 제3호에 따라, 판사는 피고인의 행위가 피�
 **Schatschaschwili v. Germany(2015, 대재판부):** 법원은 Al-Khawaja 체계를 추가로 발전시켜, 법원은 (1) 증인의 불출석에 대한 정당한 사유가 있었는지; (2) 부재 증인의 증거가 유죄 판결의 유일한 또는 결정적 근거였는지; (3) 방어 측이 겪는 불이익을 보상하기에 충분한 상쇄적 요소가 있었는지를 평가해야 한다고 명확히 하였다.
 
 **Kaste and Mathisen v. Norway(2006):** 법원은 적절한 상쇄적 보호장치 없이 익명 증인 증언이 사용된 경우 제6조 위반을 인정하여, 증인 보호 조치가 방어권을 불균형적으로 침해해서는 안 된다는 점을 강화하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>Doorson, Al-Khawaja, Schatschaschwili 사건에서 익명 증인과 불출석 증인에 관한 기준을 세운 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU Directive 2012/29/EU: 피해자 권리 지침
 

@@ -4,7 +4,8 @@ name: "虐待老年人：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["家庭法", "刑法", "社会福利法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Alters-_und_Pflegeheim_Wangensbach_in_K%C3%BCsnacht_ZH.jpg"
+imageCredit: "Saxifraga mutata, <a href=\"https://commons.wikimedia.org/wiki/File:Alters-_und_Pflegeheim_Wangensbach_in_K%C3%BCsnacht_ZH.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elder_abuse"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ lastUpdated: "2026-03-11"
 
 《老年人司法法》建立了若干制度机制：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="美国国会所在地——华盛顿特区的国会大厦。" loading="lazy" />
+<figcaption>美国国会所在地——华盛顿特区的国会大厦。<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **老年人司法协调委员会：** 由卫生与公众服务部部长担任主席，该委员会协调各部门的联邦老年人司法活动，包括卫生与公众服务部、司法部、联邦贸易委员会和消费者金融保护局。
 
 **虐待、忽视和剥削老年人咨询委员会：** 就政策、研究和实践向老年人司法协调委员会提供建议。
@@ -116,6 +122,11 @@ StGB第225条（Misshandlung von Schutzbefohlenen）尤为重要，因为它专�
 
 **《养老院法》及各州后续法律：** 联邦《养老院法》（Heimgesetz）最初于1974年颁布，为住宅护理设施制定了最低标准并规定了州检查制度。在2006年联邦制改革后，护理院的监管权移交给了各联邦州，各州颁布了各自的后续法律（例如北莱茵-威斯特法伦州的《居住和参与法》Wohn- und Teilhabegesetz，巴伐利亚州的《护理和居住质量法》Pflege- und Wohnqualitätsgesetz）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/20190910105DR_Dresden-Mockritz_Pflegeheim_Olga_K%C3%B6rner.jpg/1280px-20190910105DR_Dresden-Mockritz_Pflegeheim_Olga_K%C3%B6rner.jpg" alt="德累斯顿的一家养老院；德国护理机构须接受州监管部门检查。" loading="lazy" />
+<figcaption>德累斯顿的一家养老院；德国护理机构须接受州监管部门检查。<span class="credit">Jörg Blobelt, <a href="https://commons.wikimedia.org/wiki/File:20190910105DR_Dresden-Mockritz_Pflegeheim_Olga_K%C3%B6rner.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **医疗服务机构（MD）：** 医疗服务机构（原为Medizinischer Dienst der Krankenversicherung, MDK）每年至少对所有护理院和居家护理服务进行一次质量检查。自2009年起，检查结果通过"护理质量透明度"（Pflege-TÜV）系统向公众公开，2019年进行了改革，纳入了更有意义的质量指标。
 
 ### 《护理强化法》（Pflegestärkungsgesetze）
@@ -135,6 +146,11 @@ StGB第225条（Misshandlung von Schutzbefohlenen）尤为重要，因为它专�
 ### 欧洲人权公约
 
 欧洲人权法院已发展出一套法理体系，确立了各国保护弱势成年人（包括老年人）免遭虐待的积极义务。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权大楼。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第3条——禁止酷刑和不人道或有辱人格的待遇：** 法院认为，第3条要求各国采取措施确保其管辖范围内的个人不遭受低于最低严重程度门槛的待遇，包括来自私人的待遇。
 

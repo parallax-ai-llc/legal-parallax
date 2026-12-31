@@ -4,7 +4,8 @@ name: "森林破壊規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["環境法", "森林保全", "土地利用規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/DeforestationinBrazil2.jpg"
+imageCredit: "NASA LANCE FIRMS, <a href=\"https://commons.wikimedia.org/wiki/File:DeforestationinBrazil2.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deforestation"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-11"
 
 現在、韓国の森林被覆率は国土の約63%（約630万ヘクタール）に達しており、これは劇的な回復であり、発展途上国のモデルとして世界的に研究されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Korean_red_pine_forest_in_Hadong.JPG/1280px-Korean_red_pine_forest_in_Hadong.JPG" alt="河東のアカマツ林。韓国は1960年代以降、はげ山を森林に再生させた" loading="lazy" />
+<figcaption>河東のアカマツ林。韓国は1960年代以降、はげ山を森林に再生させた<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korean_red_pine_forest_in_Hadong.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 森林転用規制
 
 山地管理法（산지관리법）は森林用地を他の用途に転用する場合に許可（산지전용허가）を義務付けている。許可制度は森林を以下のように分類している。
@@ -71,6 +77,11 @@ NMFAは米国森林局が管理する1億9,300万エーカーの国有林・草�
 - 持続的収穫管理と生物多様性への配慮を義務付け
 - 伐採区域の5年以内の再植林を義務付け
 - 森林計画への市民参加を確立
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Stott_Logging_-_Kisatchie_National_Forest_-_006_%2851718070198%29.jpg/1280px-Stott_Logging_-_Kisatchie_National_Forest_-_006_%2851718070198%29.jpg" alt="国有林管理法の下で管理されるルイジアナ州キサッチー国有林での伐採作業" loading="lazy" />
+<figcaption>国有林管理法の下で管理されるルイジアナ州キサッチー国有林での伐採作業<span class="credit">US Forest Service - Southern Region, <a href="https://commons.wikimedia.org/wiki/File:Stott_Logging_-_Kisatchie_National_Forest_-_006_(51718070198).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### レイシー法（2008年改正）
 
@@ -109,6 +120,11 @@ Fostering Overseas Rule of Law and Environmentally Sound Trade（FOREST）Actは
 
 **認証：** ドイツの森林の約75%がPEFC（森林認証プログラム）またはFSC（森林管理協議会）の基準に基づいて認証されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Lothar_Path_-_Black_Forest_National_Park_06.jpg/1280px-Lothar_Path_-_Black_Forest_National_Park_06.jpg" alt="ドイツ・シュヴァルツヴァルト国立公園「ロータール小道」の森林再生地" loading="lazy" />
+<figcaption>ドイツ・シュヴァルツヴァルト国立公園「ロータール小道」の森林再生地<span class="credit">H. Zell, <a href="https://commons.wikimedia.org/wiki/File:Lothar_Path_-_Black_Forest_National_Park_06.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### ドイツにおけるEUDRの実施
 
 ドイツは指定された管轄当局（連邦農業食料庁、Bundesanstalt für Landwirtschaft und Ernährung, BLE）および前身のEU木材規則の既存のデューデリジェンス基盤の適応を通じてEU森林破壊規則を実施している。関連する商品を市場に投入するドイツ企業は、以下を含むデューデリジェンスを実施しなければならない。
@@ -144,6 +160,11 @@ Fostering Overseas Rule of Law and Environmentally Sound Trade（FOREST）Actは
 - 2024年12月30日：大規模事業者への適用日（実施上の課題により2025年12月30日に延期）
 - 2025年6月30日：中小企業への適用（2026年6月30日に延期）
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d2/Oil_palm_plantation_in_Cigudeg-02.jpg" alt="西ジャワのアブラヤシ農園。パーム油はEU森林破壊防止規則（EUDR）の対象7品目の一つ" loading="lazy" />
+<figcaption>西ジャワのアブラヤシ農園。パーム油はEU森林破壊防止規則（EUDR）の対象7品目の一つ<span class="credit">Achmad Rabin Taim from Jakarta, Indonesia, <a href="https://commons.wikimedia.org/wiki/File:Oil_palm_plantation_in_Cigudeg-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### EU木材規則（EUTR, Regulation 995/2010）
 
 EUDRの前身であるEUTRは、違法に伐採された木材のEU市場への投入を禁止し、事業者にデューデリジェンスの実施を義務付けていた。EUTRはEUDRに置き換えられ、範囲が大幅に拡大され、要件が強化され、森林破壊フリーの基準が追加された。
@@ -175,6 +196,11 @@ Regulation (EU) 2018/841（土地利用・土地利用変化・林業に関す�
 ### 気候・森林の連関
 
 すべての法域がますます森林政策を気候の文脈で捉えている。EUのLULUCF規則は森林の炭素会計を法的に拘束力のあるものとしている。ドイツのWaldklimafonds は森林の気候適応に対処している。韓国はNDCにおいて森林を気候緩和ツールとして位置づけている。米国のIRA（インフレ削減法）には森林関連の気候規定が含まれているが、拘束力のある森林炭素要件はない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Amazon_rainforest_%28Satellite_picture%29.jpg/1280px-Amazon_rainforest_%28Satellite_picture%29.jpg" alt="アマゾン熱帯雨林の衛星画像" loading="lazy" />
+<figcaption>アマゾン熱帯雨林の衛星画像<span class="credit">Alexander Gerst, <a href="https://commons.wikimedia.org/wiki/File:Amazon_rainforest_(Satellite_picture).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 執行上の課題
 

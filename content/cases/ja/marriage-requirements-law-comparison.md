@@ -4,7 +4,8 @@ name: "婚姻要件：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["家族法", "民事登記", "憲法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marriage"
 lastUpdated: "2026-03-11"
@@ -50,6 +51,11 @@ lastUpdated: "2026-03-11"
 
 **戸主制度の廃止（2005年）：** 2005年2月3日の判決（2001헌가9-15）において、憲法裁判所は長男を家長として指定する戸主制度を男女平等に違反するとして違憲と宣言した。これは2007年の家族関係登録法（가족관계의 등록 등에 관한 법률）の制定につながり、父系の家族登記を個人中心の登記制度に置き換えた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="ソウルの韓国憲法裁判所" loading="lazy" />
+<figcaption>ソウルの韓国憲法裁判所<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **同姓同本婚姻禁止（1997年）：** 憲法裁判所は同姓同本の者の間の婚姻禁止を違憲と宣言し、現代社会において合理的な正当性を欠く婚姻の権利への不合理な制限であると認定した。
 
 ### 同性婚
@@ -67,6 +73,11 @@ lastUpdated: "2026-03-11"
 **Loving v. Virginia, 388 U.S. 1 (1967)：** 最高裁判所はバージニア州の異人種間婚姻禁止を違憲とし、婚姻の自由が修正第14条の適正手続条項および平等保護条項によって保護される基本的権利であると判示した。
 
 **Obergefell v. Hodges, 576 U.S. 644 (2015)：** 裁判所は、修正第14条がすべての州に同性婚の許可および承認を要求すると判示し、婚姻の権利は同性カップルに否定し得ない基本的自由であると認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Jim_Obergefell.jpg" alt="Obergefell v. Hodges(2015年)の筆頭原告ジム・オーバーゲフェル" loading="lazy" />
+<figcaption>Obergefell v. Hodges(2015年)の筆頭原告ジム・オーバーゲフェル<span class="credit">Elvert Barnes, <a href="https://commons.wikimedia.org/wiki/File:Jim_Obergefell.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **婚姻尊重法（2022年）：** 2022年12月13日に制定されたこの連邦法は、連邦政府に対し婚姻が行われた州で有効なあらゆる婚姻の承認を義務付け、性別、人種、民族または出身国に関係なく他州で行われた婚姻に対する完全な信義と信用の付与を各州に要求し、1996年の婚姻防衛法（DOMA）を廃止した。
 
@@ -112,6 +123,11 @@ lastUpdated: "2026-03-11"
 
 2017年6月30日、連邦議会は同性者の婚姻の権利の導入に関する法律（Gesetz zur Einführung des Rechts auf Eheschließung für Personen gleichen Geschlechts）を可決し、2017年10月1日に施行された。同法はBGB第1353条を「婚姻は異なるまたは同じ性別の2人によって終生のために締結される」と改正した。2001年の生活パートナーシップ法（Lebenspartnerschaftsgesetz）に基づく既存の登録パートナーシップ（Lebenspartnerschaften）は、申請により婚姻に転換可能となった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Deutscher_Bundestag_Plenarsaal_Seitenansicht.jpg/1280px-Deutscher_Bundestag_Plenarsaal_Seitenansicht.jpg" alt="2017年6月30日に同性婚法を可決した連邦議会の本会議場" loading="lazy" />
+<figcaption>2017年6月30日に同性婚法を可決した連邦議会の本会議場<span class="credit">Times, <a href="https://commons.wikimedia.org/wiki/File:Deutscher_Bundestag_Plenarsaal_Seitenansicht.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 形式的要件
 
 | 手順 | 要件 |
@@ -126,11 +142,21 @@ lastUpdated: "2026-03-11"
 
 連邦憲法裁判所は婚姻要件に関していくつかの重要な判決を下している。BVerfGE 105, 313（2002年）において、裁判所は生活パートナーシップ法を合憲とし、同性カップルへのパートナーシップ権の拡大が基本法第6条第1項に基づく婚姻の憲法上の保護に違反しないと判示した。2013年の判決（1 BvR 1164/07）において、裁判所は同性の生活パートナーを所得分割税制（Ehegattensplitting）から排除することが基本法第3条第1項の平等原則に違反すると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="カールスルーエの連邦憲法裁判所" loading="lazy" />
+<figcaption>カールスルーエの連邦憲法裁判所<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR・EU
 
 ### ECHR第12条――婚姻の権利
 
 欧州人権条約第12条は次のように規定する。「婚姻適齢の男女は、この権利の行使を規律する国内法に従い、婚姻しかつ家族を形成する権利を有する。」欧州人権裁判所は、婚姻の条件および制限に関して各国に広い評価の余地を認めるものとしてこの規定を解釈してきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Schalk and Kopf v. Austria（申立番号30141/04、2010年6月24日判決）：** 裁判所は、第12条が同性カップルに婚姻へのアクセスを付与する義務を各国に課すものではないと判示した。ただし、裁判所は婚姻の権利を異性間の婚姻に排他的に限定されたものとはもはや考えることができないと認め、欧州および国際的合意の発展を指摘した。裁判所はまた、第8条と関連する第14条の違反も認定しなかった。
 

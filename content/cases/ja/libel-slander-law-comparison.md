@@ -4,7 +4,8 @@ name: "名誉毀損：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["メディア法", "表現の自由", "不法行為法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Heed_Their_Rising_Voices.jpg"
+imageCredit: "Committee to Defend Martin Luther King and the Struggle for Freedom in the South, <a href=\"https://commons.wikimedia.org/wiki/File:Heed_Their_Rising_Voices.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Defamation"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ lastUpdated: "2026-03-11"
 
 米国は、名誉毀損訴訟において主に修正第1条を通じて最高裁判所が解釈した最も広範な表現保護を提供している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ニューヨーク・タイムズ対サリバン事件(1964年)で「現実の悪意」基準を採用した合衆国最高裁判所" loading="lazy" />
+<figcaption>ニューヨーク・タイムズ対サリバン事件(1964年)で「現実の悪意」基準を採用した合衆国最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **New York Times Co. v. Sullivan, 376 U.S. 254（1964年）：** 名誉毀損法を憲法化した基礎的判例である。アラバマ州モンゴメリーの市政委員であるL.B. Sullivanは、公民権運動のデモに関する軽微な事実の不正確さを含む広告をめぐりNew York Timesを提訴した。最高裁判所は、修正第1条は名誉毀損を理由に訴訟を提起する公務員に「現実の悪意」――被告が「虚偽であることを知りながら、または真偽を無謀に無視して」言明を公表したこと――の証明を要求すると判示した。
 
 **Curtis Publishing Co. v. Butts and Associated Press v. Walker, 388 U.S. 130（1967年）：** 現実の悪意の基準を、政府関係者ではないが公的論争において突出した地位を占める「公的人物」にも拡大した。
@@ -107,6 +113,11 @@ lastUpdated: "2026-03-11"
 
 連邦憲法裁判所（Bundesverfassungsgericht）は、基本法第1条第1項および第2条第1項から導かれる一般的人格権（Allgemeines Persönlichkeitsrecht）と基本法第5条第1項に基づく意見の自由（Meinungsfreiheit）のバランスに関する広範な判例法を発展させてきた：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="リュート判決(1958年)を下したカールスルーエの連邦憲法裁判所" loading="lazy" />
+<figcaption>リュート判決(1958年)を下したカールスルーエの連邦憲法裁判所。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **リュート判決（BVerfGE 7, 198（1958年））：** 基本権が私法を含む法のすべての領域に「放射効」（Ausstrahlungswirkung）を有することを確立した基礎的判例である。裁判所は、公的議論に関わる場合には表現の自由に特別な重みが与えられなければならないと判示した。
 
 **シュミット・シュピーゲル判決（BVerfGE 12, 113（1961年））：** 意見の表明（Werturteile）は事実の主張（Tatsachenbehauptungen）よりも大きな保護を受けること、および公的人物のその公的資格における批判はより広い保護を受けることを確立した。
@@ -122,6 +133,11 @@ lastUpdated: "2026-03-11"
 ### ECHR判例法
 
 欧州人権裁判所は名誉毀損事件において第10条（表現の自由）と第8条（私生活を尊重される権利）のバランスに関する広範な判例法を発展させてきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Lingens v. Austria（申立番号9815/82、1986年7月8日判決）：** 裁判所は、首相を名誉毀損したとしてジャーナリストを有罪としたオーストリアの判決が第10条に違反すると認定し、政治家は私人よりもより大きな批判を甘受しなければならないこと、および政治的論評に対する刑事制裁は厳格な正当化を要することを確立した。
 

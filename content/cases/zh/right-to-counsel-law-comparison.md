@@ -4,7 +4,8 @@ name: "获得律师辩护权：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑事诉讼", "宪法", "人权法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Gideon_petition_for_certiorari.jpg/1280px-Gideon_petition_for_certiorari.jpg"
+imageCredit: "Clarence Earl Gideon, <a href=\"https://commons.wikimedia.org/wiki/File:Gideon_petition_for_certiorari.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_counsel"
 lastUpdated: "2026-03-11"
@@ -93,6 +94,11 @@ lastUpdated: "2026-03-11"
 
 联邦最高法院在Gideon案中作出一致裁决，确认《第六修正案》规定的辩护权是一项基本权利，通过《第十四修正案》适用于各州。克拉伦斯·厄尔·吉迪恩在佛罗里达州被控重罪入室盗窃，但因佛罗里达州法律仅在死刑案件中提供免费辩护而被拒绝指定辩护律师。吉迪恩向最高法院提交的手写申诉书促成了美国刑事司法史上最具影响力的判决之一。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/Clarence_Earl_Gideon.jpg" alt="以手写请愿促成吉迪恩诉温赖特案（1963年）的克拉伦斯·厄尔·吉迪恩。" loading="lazy" />
+<figcaption>以手写请愿促成吉迪恩诉温赖特案（1963年）的克拉伦斯·厄尔·吉迪恩。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Clarence_Earl_Gideon.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 贫困者辩护制度
 
 美国采用三种主要模式为贫困被告提供辩护：
@@ -130,6 +136,11 @@ lastUpdated: "2026-03-11"
 | § 148 | 辩护人与被告之间不受限制的通讯权 |
 | § 148a | 恐怖主义案件中通讯权的限制 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="位于卡尔斯鲁厄的德国联邦最高法院（Bundesgerichtshof）。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院（Bundesgerichtshof）。<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 强制辩护（Notwendige Verteidigung, § 140）
 
 德国法律在以下情形下要求指定辩护人：
@@ -166,6 +177,11 @@ lastUpdated: "2026-03-11"
 ### Salduz v. Turkey [大审判庭]（案件编号36391/02, 2008年）
 
 大审判庭裁定，应自首次警察讯问起即提供会见律师的机会，除非存在限制该权利的紧迫理由。法院确立了获得律师辩护权不仅仅是一项抽象保障，而是一项具有实际性和有效性的要求。在未获得律师辩护的情况下取得的供述不得作为定罪依据。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="作出萨尔杜兹诉土耳其案判决的欧洲人权法院大审判庭。" loading="lazy" />
+<figcaption>作出萨尔杜兹诉土耳其案判决的欧洲人权法院大审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### Ibrahim and Others v. United Kingdom [大审判庭]（案件编号50541/08, 2016年）
 

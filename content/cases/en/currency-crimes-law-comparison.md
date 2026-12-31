@@ -4,7 +4,8 @@ name: "Currency Crimes: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Financial Crime", "Monetary Policy"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/The_Bureau_of_Engraving_and_Printing_%28BEP%29_in_Washington%2C_D.C.jpg/1280px-The_Bureau_of_Engraving_and_Printing_%28BEP%29_in_Washington%2C_D.C.jpg"
+imageCredit: "Harrison Keely, <a href=\"https://commons.wikimedia.org/wiki/File:The_Bureau_of_Engraving_and_Printing_(BEP)_in_Washington,_D.C.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Counterfeit_money"
 lastUpdated: "2026-03-11"
@@ -130,6 +131,11 @@ The Secret Service has expanded its mandate to address digital currency crimes:
 
 As a Eurozone member, Germany participates in the ECB's anti-counterfeiting framework:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg/1280px-European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg" alt="European Central Bank headquarters in Frankfurt" loading="lazy" />
+<figcaption>The European Central Bank in Frankfurt coordinates euro banknote production and security features, and runs the Counterfeit Analysis Centre.<span class="credit">Norbert Nagel, <a href="https://commons.wikimedia.org/wiki/File:European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **European Central Bank:** The ECB coordinates the production of Euro banknotes across Eurozone national central banks and maintains technical security features. The ECB's Counterfeit Analysis Centre (CAC) and Counterfeit Currency Database (CCDB) support law enforcement.
 
 **Bundesbank Role:** The Deutsche Bundesbank operates the National Analysis Centre (NAC) for Germany, analyzing recovered counterfeits and coordinating with the ECB and Europol.
@@ -140,6 +146,11 @@ According to the Bundesbank's annual counterfeiting report:
 - Approximately 55,000-60,000 counterfeit Euro banknotes are recovered in Germany annually
 - The most commonly counterfeited denominations are €20 and €50 notes
 - Total damage from counterfeiting in Germany: approximately €3-4 million annually
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Deutsche_Bundesbank_by_Matthew_Bisanz.jpg" alt="Deutsche Bundesbank headquarters in Frankfurt" loading="lazy" />
+<figcaption>The Deutsche Bundesbank operates Germany's National Analysis Centre and publishes the annual counterfeiting report.<span class="credit">MBisanz, <a href="https://commons.wikimedia.org/wiki/File:Deutsche_Bundesbank_by_Matthew_Bisanz.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## ECHR & EU
 
@@ -176,6 +187,11 @@ Europol operates the European Counterfeit Currency Programme:
 - Europol Analysis File "Currency" tracks counterfeiting trends
 - Joint Investigation Teams (JITs) coordinate cross-border investigations
 - Europol's European Financial and Economic Crime Centre (EFECC) supports member state investigations
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg" alt="Europol headquarters in The Hague" loading="lazy" />
+<figcaption>Europol in The Hague tracks counterfeiting trends and supports cross-border Joint Investigation Teams.<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_931.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

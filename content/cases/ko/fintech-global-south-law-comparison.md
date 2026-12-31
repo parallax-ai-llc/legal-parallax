@@ -4,7 +4,8 @@ name: "핀테크 규제: 글로벌 사우스 법적 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법적 분석", "비교법", "금융기술법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Edif%C3%ADcio_%22Sede%22_do_Banco_Central_do_Brasil_em_Bras%C3%ADlia.jpg/1280px-Edif%C3%ADcio_%22Sede%22_do_Banco_Central_do_Brasil_em_Bras%C3%ADlia.jpg"
+imageCredit: "Banco Central do Brasil, <a href=\"https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_%22Sede%22_do_Banco_Central_do_Brasil_em_Bras%C3%ADlia.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Financial_technology"
 lastUpdated: "2026-03-17"
@@ -90,6 +91,11 @@ lastUpdated: "2026-03-17"
 - **나이지리아 SEC -- 디지털 자산 규제 (2022):** 증권거래위원회(SEC)는 디지털 자산을 증권으로 분류하고 "디지털 자산 발행 플랫폼"(DAOP) 등록과 KYC/AML 조치 시행을 요구하는 디지털 자산 발행, 제공 플랫폼 및 수탁에 관한 규칙을 발행하였다.
 - **PSSD 체계 2020 (CBN 결제 시스템 비전 2025):** 모바일 머니 인가, 에이전트 뱅킹, 단계별 KYC를 통한 금융 포용을 목표로 한 CBN의 비전 문서이다. 공유에이전트네트워크확장기구(SANEF)는 160만 개 이상의 에이전트 접점을 배치하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Central_Bank_of_Nigeria_headquarters%2C_Abuja.jpg/1280px-Central_Bank_of_Nigeria_headquarters%2C_Abuja.jpg" alt="아부자의 나이지리아 중앙은행 본부" loading="lazy" />
+<figcaption>아부자의 나이지리아 중앙은행 본부<span class="credit">Aty Jorbes, <a href="https://commons.wikimedia.org/wiki/File:Central_Bank_of_Nigeria_headquarters,_Abuja.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 남아프리카
 
 #### 법적 체계
@@ -105,6 +111,11 @@ lastUpdated: "2026-03-17"
 ### 법적 체계
 
 라틴아메리카는 대규모 비은행 인구와 실험적 규제기관의 의지에 힘입어 세계에서 가장 혁신적인 핀테크 규제 체계를 일부 만들어 냈다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Brazilian_National_Congress.jpg/1280px-Brazilian_National_Congress.jpg" alt="브라질리아의 브라질 국회의사당" loading="lazy" />
+<figcaption>브라질리아의 브라질 국회의사당<span class="credit">Eurico Zimbres, <a href="https://commons.wikimedia.org/wiki/File:Brazilian_National_Congress.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
 
 - **브라질 -- PIX 즉시결제 시스템 (2020년 11월 16일 출시):** 브라질 중앙은행(BCB)이 개발하고 운영하는 PIX는 키(CPF/CNPJ, 전화번호, 이메일 또는 무작위 키)를 사용하여 즉시적, 24시간, 무료 개인 간 이체를 가능하게 한다. PIX는 2024년까지 월 40억 건 이상의 거래를 처리하였으며, 1억 5천만 명 이상의 개인과 1,400만 개의 기업이 사용하여 UPI에 이어 세계 2위의 실시간 결제 시스템이 되었다. PIX는 50만 개 이상의 고객 계좌를 보유한 모든 은행 및 결제기관에 의무적이다. BCB는 PIX 기능을 PIX Parcelado(할부 결제), PIX Saque/Troco(가맹점 현금 인출), PIX Automatico(반복 결제)로 확장하였다.
 - **브라질 -- 규제 샌드박스 (Resolucao BCB No. 29/2020):** BCB의 샌드박스는 적격 기관이 수정된 건전성 요건과 함께 임시 인가 하에 혁신적 금융 상품을 테스트할 수 있게 한다. 신용 업무, 결제 서비스, 보험을 대상으로 세 차례의 코호트가 실시되었다.

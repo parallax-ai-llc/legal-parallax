@@ -4,7 +4,8 @@ name: "탄핵: 초국가적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["선거법", "헌법", "형법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/The_Senate_as_a_Court_of_Impeachment_for_the_Trial_of_Andrew_Johnson.jpg/500px-The_Senate_as_a_Court_of_Impeachment_for_the_Trial_of_Andrew_Johnson.jpg"
+imageCredit: "Theodore Russel Davis, <a href=\"https://commons.wikimedia.org/wiki/File:The_Senate_as_a_Court_of_Impeachment_for_the_Trial_of_Andrew_Johnson.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Impeachment"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 탄핵 메커니즘은 입법부 자체가 아닌 헌법재판소에 재판 권한을 부여한다는 점에서 독특하다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="헌법재판소 건물" loading="lazy" />
+<figcaption>국회가 의결한 탄핵 사건을 심판하는 서울의 헌법재판소.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **헌법 제65조(탄핵):**
 
@@ -78,9 +84,19 @@ lastUpdated: "2026-03-11"
 - 박근혜는 이후 뇌물수수, 권한 남용 및 강요 혐의로 유죄 판결; 징역 20년 선고(후에 항소심에서 25년으로 가중; 2021년 12월 31일 사면)
 - 최순실 유죄 판결 및 징역 20년 선고(항소심에서 18년으로 감경)
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Korea_Candlelight_Protest_05.jpg/1280px-Korea_Candlelight_Protest_05.jpg" alt="2016년 서울 촛불집회" loading="lazy" />
+<figcaption>국회의 탄핵소추 의결에 앞서 2016년 말 박근혜 대통령 퇴진을 요구한 서울의 촛불집회.<span class="credit">Jirangmoon, <a href="https://commons.wikimedia.org/wiki/File:Korea_Candlelight_Protest_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 윤석열 대통령 탄핵 (2024년)
 
 윤석열 대통령은 2024년 12월 3일의 단기 계엄 선포에 이어 2024년 12월 14일 국회에서 탄핵소추되었다. 헌법재판소 심리는 2026년 초 현재 진행 중이며, 대통령 직무가 정지된 상태에서 국무총리가 대통령 권한대행을 수행하고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg" alt="서울 여의도 국회의사당" loading="lazy" />
+<figcaption>탄핵소추안이 발의되고 표결되는 여의도 국회의사당.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 미국
 
@@ -126,6 +142,11 @@ lastUpdated: "2026-03-11"
 - 공화당 상원의원 7명이 유죄 투표
 - 의의: 두 번 탄핵된 최초의 대통령; 전직 대통령이 심판을 받을 수 있는지에 대한 문제 제기(상원이 가능하다고 결정, 56대 44)
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Clinton_impeachment_trial_February_12%2C_1999_%2801%29.png/1280px-Clinton_impeachment_trial_February_12%2C_1999_%2801%29.png" alt="1999년 빌 클린턴 상원 탄핵심판" loading="lazy" />
+<figcaption>1999년 2월 빌 클린턴 대통령 탄핵심판에서 탄핵법원으로 개정한 미국 상원.<span class="credit">C-SPAN, <a href="https://commons.wikimedia.org/wiki/File:Clinton_impeachment_trial_February_12,_1999_(01).png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### "중대한 범죄 및 비행"
 
 "중대한 범죄 및 비행(high Crimes and Misdemeanors)"의 의미는 여전히 논쟁 중이다:
@@ -142,6 +163,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일의 대통령 탄핵 메커니즘(Praesidentenanklage)은 독일 대통령의 대체로 의전적인 역할을 반영하여 한 번도 사용된 적이 없다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Berlin_Schloss_Bellevue_%28S07_1695%29.jpg/1280px-Berlin_Schloss_Bellevue_%28S07_1695%29.jpg" alt="베를린 벨뷔 궁전" loading="lazy" />
+<figcaption>기본법 제61조의 대통령 탄핵(Präsidentenanklage) 대상인 독일 연방대통령의 관저, 베를린 벨뷔 궁전.<span class="credit">Michael.F.H.Barth, <a href="https://commons.wikimedia.org/wiki/File:Berlin_Schloss_Bellevue_(S07_1695).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **기본법 제61조:**
 

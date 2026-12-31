@@ -4,7 +4,8 @@ name: "基因工程：跨司法管辖区比较"
 date: "2025-02-25"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "比较法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/DNA_Overview.png/500px-DNA_Overview.png"
+imageCredit: "Michael Ströck (mstroeck), <a href=\"https://commons.wikimedia.org/wiki/File:DNA_Overview.png\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Regulation_of_genetic_engineering"
 lastUpdated: "2026-03-11"
@@ -19,6 +20,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的基因工程监管体系涉及多个部门和法规：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Dolly_the_Sheep_National_Museum_of_Scotland.jpg/1280px-Dolly_the_Sheep_National_Museum_of_Scotland.jpg" alt="1996年首例由成体细胞克隆的哺乳动物“多莉”羊，现藏于苏格兰国家博物馆。" loading="lazy" />
+<figcaption>1996年首例由成体细胞克隆的哺乳动物“多莉”羊，现藏于苏格兰国家博物馆。<span class="credit">Sgerbic, <a href="https://commons.wikimedia.org/wiki/File:Dolly_the_Sheep_National_Museum_of_Scotland.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 | 立法 | 范围 | 执法机关 |
 |------|------|----------|
@@ -46,6 +52,11 @@ lastUpdated: "2026-03-11"
 ### 重要案例
 
 **黄禹锡干细胞造假事件（2004-2006年）：**首尔大学教授黄禹锡在《科学》杂志上发表了两篇声称通过体细胞核移植创造人类胚胎干细胞的里程碑式论文。两篇论文均被发现系伪造。黄禹锡于2009年因挪用公款和违反生命伦理法被判处两年有期徒刑（缓刑）。该丑闻导致《生命伦理及安全相关法律》得到显著加强，并建立了更严格的研究监督机制。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Hwang_Woo-suk.jpg/960px-Hwang_Woo-suk.jpg" alt="2004年的黄禹锡，其干细胞研究造假被揭露之前。" loading="lazy" />
+<figcaption>2004年的黄禹锡，其干细胞研究造假被揭露之前。<span class="credit">MBC PD수첩, <a href="https://commons.wikimedia.org/wiki/File:Hwang_Woo-suk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **转基因水稻田间试验争议（2011-2014年）：**由农村振兴厅（RDA）开发的转基因水稻品种田间试验遭到环保团体和有机农户的强烈反对。这一争议促使韩国对转基因作物种植采取谨慎态度——截至2025年，韩国尚无商业化种植的转基因作物，但该国是世界上最大的转基因大豆、玉米和油菜籽进口国之一，用于食品和饲料。
 
@@ -80,6 +91,11 @@ lastUpdated: "2026-03-11"
 ### 重要案例
 
 **Diamond v. Chakrabarty, 447 U.S. 303 (1980)：**最高法院以5比4的多数裁定，能够分解原油的转基因细菌属于35 U.S.C. section 101下的可专利客体。首席大法官Burger撰写判决意见，指出国会意图将可专利客体包括"人类制造的阳光下的一切事物"。这一里程碑式判决为转基因生物体的专利化打开了大门，是商业生物技术产业的奠基之作。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="就生命体与基因专利作出Diamond诉Chakrabarty案（1980年）和Myriad Genetics案（2013年）判决的美国联邦最高法院。" loading="lazy" />
+<figcaption>就生命体与基因专利作出Diamond诉Chakrabarty案（1980年）和Myriad Genetics案（2013年）判决的美国联邦最高法院。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Association of Molecular Pathology v. Myriad Genetics, 569 U.S. 576 (2013)：**最高法院一致裁定，自然存在的DNA片段是自然产物，不因被分离而具有可专利性。然而，合成创造的互补DNA（cDNA）仍然具有可专利性。该判决为基因工程知识产权确立了重要边界。
 
@@ -131,6 +147,11 @@ GenTG关键条款：
 
 **BVerfG, 1 BvF 2/05（2010年11月24日）：**联邦宪法法院维持了GenTG的合宪性，包括共存条款（第16a-16d条）和严格责任制度（第32条、第36a-36c条）。申请人（萨克森-安哈尔特州）主张责任条款不成比例地限制了农业实践自由。法院认定相关条款因立法者保护有机和传统农业免受GMO污染的合法目标而具有正当性，且与预防原则一致。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="2010年裁定《基因技术法》合宪（1 BvF 2/05）的卡尔斯鲁厄联邦宪法法院。" loading="lazy" />
+<figcaption>2010年裁定《基因技术法》合宪（1 BvF 2/05）的卡尔斯鲁厄联邦宪法法院。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BVL暂停MON 810（2009年）：**联邦消费者保护和食品安全局（BVL）援引Directive 2001/18/EC下的保障条款，暂停了MON 810玉米在德国的种植，理由是新的科学证据表明其对某些蝴蝶种类和水生生物存在潜在环境风险。该决定得到了欧洲普通法院的支持。
 
 **未经授权释放GMO的起诉：**德国当局已对多起未经授权释放GMO的案件提起诉讼。处罚包括罚款，以及在涉及故意规避封闭要求的更严重案件中，依据GenTG第39条以刑事方式追诉，最高可判处三年有期徒刑。
@@ -174,6 +195,11 @@ GenTG关键条款：
 ### 关键判例法
 
 **CJEU, Case C-528/16, Confédération paysanne v. Premier ministre（2018年7月25日）：**确立了通过新型诱变技术（包括CRISPR-Cas9）获得的生物体属于Directive 2001/18/EC意义上的GMO的里程碑式裁决。法院认定附件I B中的诱变豁免仅适用于具有"长期安全记录"且已"在多个应用中常规使用"的技术。新的基因编辑技术不符合这些标准，因此须接受完整的GMO监管。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="2018年裁定基因编辑生物属于转基因生物（C-528/16案）的欧盟法院。" loading="lazy" />
+<figcaption>2018年裁定基因编辑生物属于转基因生物（C-528/16案）的欧盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **CJEU, Case C-442/09, Bablok v. Freistaat Bayern（2011年9月6日）：**法院认定含有来自转基因玉米MON 810花粉的蜂蜜构成Regulation (EC) No. 1829/2003意义上的"由GMO生产的"食品，因此在投放市场前必须获得授权。该判决对转基因作物田附近的养蜂人产生了重大影响，强化了严格共存措施的理由。
 
@@ -267,6 +293,11 @@ GenTG关键条款：
 ### 农业生物技术与全球贸易
 
 对GMO和基因编辑生物体的不同监管方式造成了重大的国际贸易摩擦：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Golden_Rice.jpg/1280px-Golden_Rice.jpg" alt="黄金大米（左）与普通白米。这种富含β-胡萝卜素的作物成为农业生物技术监管的试金石。" loading="lazy" />
+<figcaption>黄金大米（左）与普通白米。这种富含β-胡萝卜素的作物成为农业生物技术监管的试金石。<span class="credit">International Rice Research Institute (IRRI), <a href="https://commons.wikimedia.org/wiki/File:Golden_Rice.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 - 欧盟对基因编辑生物体的严格监管（源自Case C-528/16）使其与包括美国、加拿大、阿根廷、巴西和澳大利亚在内的主要农产品出口国产生分歧，这些国家对不含外源DNA的基因编辑生物体采取了更宽松的方式。
 - 韩国作为主要食品进口国，在区分进口商品中基因编辑产品与传统育种产品方面面临实际挑战，尤其是基因编辑生物体可能在分子水平上与自然变异体无法区分。

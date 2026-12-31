@@ -4,7 +4,8 @@ name: "Digitales Erbrecht: Rechtsvergleichende Analyse"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Erbrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg/1280px-Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg"
+imageCredit: "mikemacmarketing, <a href=\"https://commons.wikimedia.org/wiki/File:Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Digital_inheritance"
 lastUpdated: "2026-03-16"
@@ -91,6 +92,11 @@ Während RUFADAA einen einheitlichen Rahmen bietet, bestehen erhebliche Variatio
 
 - **Cardwell v. Borders (2024, Texas):** Ein texanisches Nachlassgericht wendete RUFADAA an, um eine Kryptowährungsbörse anzuweisen, dem Nachlassverwalter den vollständigen Transaktionsverlauf und die Zugangsdaten zur Verfügung zu stellen, und stellte fest, dass die Bestimmungen über den treuhänderischen Zugang von RUFADAA auch auf die Schnittstellen dezentraler Finanzwallets (DeFi) sowie auf zentralisierte Börsen anwendbar sind.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Yahoo_Headquarters.jpg" alt="Die Yahoo-Zentrale in Sunnyvale; in Ajemian v. Yahoo! (2016) entschied das höchste Gericht von Massachusetts, dass Bundesrecht die Herausgabe der E-Mails eines Verstorbenen an den Nachlass nicht verbietet" loading="lazy" />
+<figcaption>Die Yahoo-Zentrale in Sunnyvale; in Ajemian v. Yahoo! (2016) entschied das höchste Gericht von Massachusetts, dass Bundesrecht die Herausgabe der E-Mails eines Verstorbenen an den Nachlass nicht verbietet<span class="credit">photographer Coolcaesar, <a href="https://commons.wikimedia.org/wiki/File:Yahoo_Headquarters.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## Deutschland
 
 ### Rechtsrahmen
@@ -127,6 +133,11 @@ Der deutsche Ansatz zeichnet sich durch seine robuste Anwendung der Universalsuk
 
 - **OLG Frankfurt, Streit um Kryptowährungs-Erbschaft (2024):** Das Oberlandesgericht Frankfurt befasste sich mit einem Streit zwischen Miterben über eine Bitcoin-Wallet, bei der der Verstorbene den privaten Schlüssel nicht aufgezeichnet hatte. Das Gericht entschied, dass die Bitcoin Nachlassvermögen darstellten, das eine gleiche Aufteilung unter den Erben erfordert, und ordnete eine forensische digitale Untersuchung der Geräte des Erblassers an, um den privaten Schlüssel zu lokalisieren, und ordnete die Untersuchungskosten dem Nachlass zu.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Karlsruhe-Bundesgerichtshof-04-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-04-2018-gje.jpg" alt="Der Bundesgerichtshof, der 2018 entschied, dass ein Facebook-Konto wie Briefe und Tagebücher auf die Erben übergeht" loading="lazy" />
+<figcaption>Der Bundesgerichtshof, der 2018 entschied, dass ein Facebook-Konto wie Briefe und Tagebücher auf die Erben übergeht<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-04-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## EGMR / EU-Rahmen
 
 ### Konventionsartikel
@@ -156,6 +167,11 @@ Die EU hat keine spezifische Gesetzgebung zum digitalen Erbrecht erlassen, doch 
 - **Bărbulescu gegen Rumänien (Große Kammer, 2017, Beschwerde Nr. 61496/08):** Obwohl es sich nicht um einen Fall des digitalen Erbrechts handelt, beeinflusst die Analyse der Datenschutzerwartungen in der digitalen Kommunikation durch die Große Kammer das Gleichgewicht zwischen dem Erbenzugang und dem Datenschutz der Kommunikationspartner im Kontext des digitalen Erbrechts.
 
 - **Delfi AS gegen Estland (Große Kammer, 2015, Beschwerde Nr. 64569/09):** Die Analyse der Haftung des Vermittlers für nutzergenerierte Inhalte durch das Gericht hat Auswirkungen auf die Verpflichtungen der Plattformen, digitale Inhalte verstorbener Nutzer aufzubewahren oder Zugang zu ihnen zu gewähren.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Der Menschenrechtspalast des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Der Menschenrechtspalast des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

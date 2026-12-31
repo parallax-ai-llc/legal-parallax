@@ -4,7 +4,8 @@ name: "प्रतिकूल कब्जा: एक अंतर-न्य�
 date: "2026-03-11"
 nationality: "तुलनात्मक"
 occupation: ["संपत्ति कानून", "नागरिक कानून", "रियल एस्टेट कानून"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Belchen_Boundary_Stone.jpg/1280px-Belchen_Boundary_Stone.jpg"
+imageCredit: "Prosthetic Head, <a href=\"https://commons.wikimedia.org/wiki/File:Belchen_Boundary_Stone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adverse_possession"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### कानूनी ढांचा
 
 दक्षिण कोरिया का अर्जनात्मक काल-बाधा (취득시효) सिद्धांत नागरिक संहिता में संहिताबद्ध है, जो काल-बाधा के लिए सिविल कानून परंपरा के व्यवस्थित दृष्टिकोण को दर्शाता है।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="सियोल के सोचो-गु में स्थित कोरिया का सर्वोच्च न्यायालय।" loading="lazy" />
+<figcaption>सियोल के सोचो-गु में स्थित कोरिया का सर्वोच्च न्यायालय।<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **अनुच्छेद 245 (अचल संपत्ति की अर्जनात्मक काल-बाधा):**
 
@@ -85,6 +91,11 @@ lastUpdated: "2026-03-11"
 
 जर्मनी का प्रतिकूल कब्जे का दृष्टिकोण Grundbuch (भूमि रजिस्टर) प्रणाली द्वारा काफी आकार दिया गया है, जो संपत्ति स्वामित्व का एक अत्यधिक विश्वसनीय रिकॉर्ड प्रदान करता है।
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg/1280px-Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg" alt="टाउबरबिशॉफ़्सहाइम स्थानीय न्यायालय का भूमि रजिस्ट्री विभाग (ग्रुंडबुखआम्ट); जर्मनी का भूमि रजिस्टर कब्ज़े से अधिग्रहण को काफी हद तक हटा देता है।" loading="lazy" />
+<figcaption>टाउबरबिशॉफ़्सहाइम स्थानीय न्यायालय का भूमि रजिस्ट्री विभाग (ग्रुंडबुखआम्ट); जर्मनी का भूमि रजिस्टर कब्ज़े से अधिग्रहण को काफी हद तक हटा देता है।<span class="credit">Triplec85, <a href="https://commons.wikimedia.org/wiki/File:Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BGB धारा 900 -- सारणीबद्ध काल-बाधा (Tabularersitzung):** जो व्यक्ति वास्तव में स्वामी न होते हुए भूमि रजिस्टर में भूमि के स्वामी के रूप में पंजीकृत है, वह स्वामित्व प्राप्त करता है यदि पंजीकरण किए जाने के बाद 30 वर्ष बीत गए हैं और व्यक्ति इस अवधि के दौरान भूमि के स्वामित्व कब्जे (Eigenbesitz) में रहा है।
 
 **BGB धारा 937 -- चल संपत्ति की अर्जनात्मक काल-बाधा (Ersitzung):** जिस व्यक्ति के पास 10 वर्षों तक चल वस्तु स्वामित्व कब्जे में रही है, वह स्वामित्व प्राप्त करता है। यदि कब्जेदार अधिग्रहण के समय सद्भावपूर्ण नहीं है या बाद में सीखता है कि स्वामित्व उसका नहीं है तो अर्जनात्मक काल-बाधा बहिष्कृत है।
@@ -102,6 +113,11 @@ Grundbuch प्रणाली की विश्वसनीयता के 
 ### ECHR आनुपातिकता विश्लेषण
 
 **JA Pye (Oxford) Ltd v. United Kingdom (आवेदन सं. 44302/02, ग्रैंड चैंबर, 2007):** प्रतिकूल कब्जे पर सबसे महत्वपूर्ण ECHR निर्णय। ग्रैंड चैंबर ने, 10 से 7 मतों से, माना कि अंग्रेजी प्रतिकूल कब्जा शासन ने प्रोटोकॉल संख्या 1 के अनुच्छेद 1 का उल्लंघन नहीं किया। बहुमत ने तर्क दिया कि प्रतिकूल कब्जा संपत्ति से वंचित करने के बजाय "उपयोग का नियंत्रण" था।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="स्ट्रासबर्ग में यूरोपीय मानवाधिकार न्यायालय का न्यायकक्ष।" loading="lazy" />
+<figcaption>स्ट्रासबर्ग में यूरोपीय मानवाधिकार न्यायालय का न्यायकक्ष।<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU कानून
 

@@ -4,7 +4,8 @@ name: "뇌물 및 부패: 다국적 비교"
 date: "2025-02-14"
 nationality: "국제"
 occupation: ["법률 분석", "형법", "반부패"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Korea_Candlelight_Protest_04.jpg/1280px-Korea_Candlelight_Protest_04.jpg"
+imageCredit: "Jirangmoon, <a href=\"https://commons.wikimedia.org/wiki/File:Korea_Candlelight_Protest_04.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bribery"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ lastUpdated: "2026-03-11"
 
 **박근혜 대통령 부패 스캔들 (2016-2021):** 박근혜 대통령은 삼성을 포함한 주요 대기업으로부터 약 774억 원을 자신과 측근 최순실이 요구하고 수수하였다는 사실이 밝혀진 후 2016년 12월에 탄핵되고 2017년 3월에 파면되었다. 삼성 이재용 부회장은 기업 합병에 대한 정부의 지원을 대가로 최순실이 통제하는 조직에 뇌물을 지불한 혐의로 유죄 판결을 받았다. 박근혜는 뇌물, 직권남용, 강요 및 국가 기밀 누설 등의 혐의로 유죄 판결을 받아 처음에 24년 징역을 선고받았으며, 후에 대법원에 의해 20년으로 조정되었다. 그녀는 2021년 12월 문재인 대통령에 의해 사면되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="서울 재동의 헌법재판소 청사" loading="lazy" />
+<figcaption>헌법재판소는 2017년 3월 10일 재판관 전원일치로 박근혜 대통령 탄핵을 인용했다.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **이명박 부패 사건 (2018-2022):** 이명박 전 대통령은 2018년 3월 뇌물, 횡령 및 탈세 혐의로 체포되었다. 그는 삼성으로부터 약 540만 달러의 뇌물을 수수한 혐의 -- 이명박이 횡령 및 탈세로 유죄 판결을 받은 삼성 회장 이건희에게 대통령 사면을 부여한 대가로 금원을 지급받았다는 혐의를 포함 -- 로 유죄 판결을 받았다. 이명박은 또한 자동차 부품 회사 다스의 소유권을 친인척 명의로 위장하여 240억 원을 횡령한 것으로 밝혀졌다. 그는 처음에 15년 징역을 선고받았으며, 대법원은 2020년 10월 항소심에서 17년으로 증가시켰다. 그는 2022년 12월 윤석열 대통령에 의해 사면되었다.
 
 ## 미국
@@ -65,6 +71,11 @@ lastUpdated: "2026-03-11"
 - **Foreign Corrupt Practices Act(FCPA, 15 U.S.C. 제78dd-1조 이하):** 워터게이트 이후 SEC 조사에서 미국 기업들이 외국 공무원에게 수억 달러의 뇌물을 지불한 사실이 밝혀진 후 1977년에 제정되었다. FCPA는 두 가지 주요 규정을 포함한다: (1) 사업을 획득하거나 유지할 목적으로 외국 공무원에게 지급하는 것을 금지하는 반뇌물 규정, 그리고 (2) 상장 기업이 정확한 장부 및 기록과 적절한 내부 회계 통제를 유지하도록 요구하는 회계 규정.
 - **성실 용역 사기 (18 U.S.C. 제1346조):** 우편 및 전신 사기법에 따른 "사기의 계획이나 기도"를 성실 용역의 무형 권리를 타인으로부터 박탈하려는 계획을 포함하는 것으로 정의한다. 대법원의 Skilling v. United States (2010) 판결 이후, 이 법률은 뇌물이나 리베이트에 관련된 계획으로 제한되었다.
 - **Foreign Extortion Prevention Act(FEPA, 2023):** 미국과 연결된 실체로부터 뇌물을 요구하거나 수수하는 것을 외국 공무원에 대한 연방 범죄로 규정함으로써 외국 뇌물의 수요측을 범죄화한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Robert_F._Kennedy_Department_of_Justice_Building%2C_Washington%2C_D.C.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building%2C_Washington%2C_D.C.jpg" alt="워싱턴의 미국 법무부 청사" loading="lazy" />
+<figcaption>워싱턴의 미국 법무부. 증권거래위원회(SEC)와 함께 해외부패방지법(FCPA)을 집행한다.<span class="credit">Pelajanela, <a href="https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building,_Washington,_D.C.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 범죄의 구성요건
 
@@ -98,6 +109,11 @@ FCPA 반뇌물 규정의 위반에 대해 검찰은 다음을 입증해야 한�
 **Siemens AG FCPA 합의 (2008):** 독일 산업 대기업 Siemens AG는 전 세계 정부 관리에게 약 14억 달러의 뇌물을 지불한 수십 년에 걸친 패턴을 인정한 후 미국 및 유럽 당국에 합산 16억 달러의 벌금 및 환수금을 납부하였다. 이는 역사상 최대 규모의 FCPA 집행 사례 중 하나로 남아 있다.
 
 **Odebrecht/Petrobras 스캔들 (2016):** 브라질 건설회사 Odebrecht S.A.와 석유화학회사 Braskem S.A.는 유죄를 인정하고 미국, 브라질 및 스위스 당국에 합산 35억 달러의 벌금을 납부하기로 합의하였으며, 미국 법무부는 이를 역사상 최대 규모의 외국 뇌물 사건으로 설명하였다. 이 계획은 12개국의 정부 관리에게 약 7억 8,800만 달러의 뇌물을 지불하는 것을 포함하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Petrobras_Headquarters%2C_Rio_de_Janeiro.jpg/1280px-Petrobras_Headquarters%2C_Rio_de_Janeiro.jpg" alt="리우데자네이루의 페트로브라스 본사" loading="lazy" />
+<figcaption>리우데자네이루의 페트로브라스 본사. 오데브레시트-페트로브라스 뇌물 사건은 2016년 35억 달러의 사상 최대 FCPA 합의로 이어졌다.<span class="credit">Edmund Nigel Gall, <a href="https://commons.wikimedia.org/wiki/File:Petrobras_Headquarters,_Rio_de_Janeiro.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **McDonnell v. United States (2016):** 대법원은 연방 뇌물 목적상 "공무 행위"의 정의를 만장일치로 좁혀, 전 버지니아 주지사 Bob McDonnell의 유죄를 파기하였다. 법원은 회의를 주선하거나, 다른 공무원에게 전화하거나, 행사를 주최하는 것 자체로는 "공무 행위"에 해당하지 않으며, 특정 문제나 사안에 대한 정부 권력의 공식적 행사가 필요하다고 판시하였다.
 
@@ -136,7 +152,17 @@ FCPA 반뇌물 규정의 위반에 대해 검찰은 다음을 입증해야 한�
 
 **Siemens 부패 스캔들 (2006-2008):** Siemens 뇌물 스캔들은 독일에서 가장 중요한 반부패 사건으로 남아 있다. 수사에서 Siemens가 통신, 발전, 운송 및 의료 장비 분야에서 계약을 획득하기 위해 외국 공무원에게 뇌물을 지급하는 체계적이고 수십 년에 걸친 관행을 유지하였음이 밝혀졌다. 독일에서 Siemens는 뮌헨 검찰이 부과한 약 3억 9,500만 유로의 벌금 및 환수금을 납부하였다. 전 이사회 위원이자 후에 Siemens CEO가 된 Heinrich von Pierer를 포함한 여러 전 경영진이 기소되었으며, von Pierer는 회사와 500만 유로에 합의하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Siemens_AG_-_Corporate_Headquarters%2C_Munich_01.jpg/1280px-Siemens_AG_-_Corporate_Headquarters%2C_Munich_01.jpg" alt="뮌헨의 지멘스 본사" loading="lazy" />
+<figcaption>뮌헨의 지멘스 본사. 2006~2008년 뇌물 스캔들로 지멘스는 독일에서 약 3억 9500만 유로의 벌금과 이익 환수를 부담했다.<span class="credit">Álvaro de la Paz Franco, <a href="https://commons.wikimedia.org/wiki/File:Siemens_AG_-_Corporate_Headquarters,_Munich_01.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **Volkswagen 노동자평의회 뇌물 사건 (2008):** 전 Volkswagen 인사 담당이사 Peter Hartz는 VW 노동자평의회 의장에게 약 260만 유로의 부적절한 지급을 승인한 혐의로 유죄 판결을 받았으며, 여기에는 성매매 여성과의 여행 자금 지원 및 VW 급여 명단에 올린 노동자평의회 의장의 브라질 애인에 대한 과다 급여 지급이 포함되었다. Hartz는 2년 집행유예와 576,000유로의 벌금을 선고받았다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Wolfsburg%2C_Volkswagenwerk_--_2009_--_0822.jpg/1280px-Wolfsburg%2C_Volkswagenwerk_--_2009_--_0822.jpg" alt="볼프스부르크의 폭스바겐 공장" loading="lazy" />
+<figcaption>볼프스부르크의 폭스바겐 공장. 2008년 노사협의회 사건은 회사가 근로자 대표에게 부당한 금품을 제공한 사건이다.<span class="credit">Dietmar Rabich, <a href="https://commons.wikimedia.org/wiki/File:Wolfsburg,_Volkswagenwerk_--_2009_--_0822.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 유럽 체계
 

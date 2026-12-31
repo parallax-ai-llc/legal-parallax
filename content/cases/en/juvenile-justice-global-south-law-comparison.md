@@ -4,7 +4,8 @@ name: "Juvenile Justice Law: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Children's Rights"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/UN-Palais-WoodrowWilson_Geneva_15112020.jpg/1280px-UN-Palais-WoodrowWilson_Geneva_15112020.jpg"
+imageCredit: "RomanDeckert, <a href=\"https://commons.wikimedia.org/wiki/File:UN-Palais-WoodrowWilson_Geneva_15112020.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Juvenile_delinquency"
 lastUpdated: "2026-03-17"
@@ -62,6 +63,11 @@ The Juvenile Justice (Care and Protection of Children) Amendment Act 2021 transf
 
 The functioning of Juvenile Justice Boards (JJBs) varies significantly across India's 766 districts. The Supreme Court in Sampurna Behrua v. Union of India (2018) directed states to ensure JJBs are constituted in every district and function regularly. However, a 2023 National Commission for Protection of Child Rights (NCPCR) audit found that many JJBs lack adequate infrastructure, trained social workers, or psychological support services. The backlog of cases before JJBs -- with some pending for years -- undermines the Act's rehabilitative purpose.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Supreme_Court_of_India_02.jpg/1280px-Supreme_Court_of_India_02.jpg" alt="Supreme Court of India building in New Delhi" loading="lazy" />
+<figcaption>The Supreme Court of India, which has monitored the functioning of Juvenile Justice Boards through public interest litigation such as Sampurna Behrua v. Union of India.<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Child Labor and Juvenile Delinquency Nexus
 
 India's juvenile justice system operates in the context of widespread child labor and poverty. The Child Labour (Prohibition and Regulation) Amendment Act 2016 prohibited employment of children below 14 in all occupations (with exceptions for family enterprises and entertainment) and designated employment of adolescents (14-18) in hazardous occupations as a cognizable offense. The NCRB reported approximately 35,000 juveniles apprehended in 2022, with theft, hurt/grievous hurt, and burglary as the most common offenses. The relationship between poverty, child labor, street children, and juvenile offending remains a systemic challenge that the JJ Act's rehabilitation provisions have not adequately addressed.
@@ -87,6 +93,11 @@ South Africa's Child Justice Act 75 of 2008 (CJA), which entered into force on A
 The CJA's centerpiece is its diversion framework (Chapter 6). Section 41 requires a preliminary inquiry magistrate to consider diversion before proceeding to trial for Schedule 1 and 2 offenses. Diversion options (Section 53) include formal caution, community service, family group conference, victim-offender mediation, and placement in a residential program. Section 69 restricts imprisonment of children: children under 14 may not be sentenced to imprisonment; children aged 14-18 may be sentenced to imprisonment only as a measure of last resort and for the shortest appropriate period, not exceeding 25 years for Schedule 3 offenses (including murder, rape, robbery with aggravating circumstances). Minimum sentencing legislation (Criminal Law Amendment Act 105 of 1997) does not apply to children.
 
 The Secure Care facilities operated by the Department of Social Development and the Child and Youth Care Centres under the Children's Act 38 of 2005 provide institutional alternatives to imprisonment. However, the Department of Correctional Services reported that approximately 200 sentenced children remained in adult correctional facilities in 2023, contrary to the CJA's requirements, reflecting institutional capacity constraints.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Constitutional_Court_South_Africa.jpg" alt="Constitutional Court of South Africa in Johannesburg" loading="lazy" />
+<figcaption>The Constitutional Court of South Africa in Johannesburg. The Child Justice Act 75 of 2008 gives effect to the children’s rights in Section 28 of the Constitution, including detention only as a last resort.<span class="credit">Ashraf Hendricks, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## Latin America
 

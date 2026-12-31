@@ -4,7 +4,8 @@ name: "Schutz geografischer Angaben: Rechtsvergleichende Analyse"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Geistiges Eigentum"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Blick_von_Ch%C3%A2tillon-sur-Marne_%C3%BCber_die_Weinberge_der_Champagne_01.jpg/1280px-Blick_von_Ch%C3%A2tillon-sur-Marne_%C3%BCber_die_Weinberge_der_Champagne_01.jpg"
+imageCredit: "JensKunstfreund, <a href=\"https://commons.wikimedia.org/wiki/File:Blick_von_Ch%C3%A2tillon-sur-Marne_%C3%BCber_die_Weinberge_der_Champagne_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Geographical_indication"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ Südkorea hat ein zweigleisiges GA-Schutzsystem entwickelt, das landwirtschaftli
 ### Geschützte Produkte
 
 Bemerkenswerte koreanische GA umfassen:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Boseong_Green_Tea_Field.jpg/1280px-Boseong_Green_Tea_Field.jpg" alt="Teefelder in Boseong; der Boseong-Grüntee wurde 2002 Koreas erste eingetragene geografische Angabe." loading="lazy" />
+<figcaption>Teefelder in Boseong; der Boseong-Grüntee wurde 2002 Koreas erste eingetragene geografische Angabe.<span class="credit">Jakob Reichmann, <a href="https://commons.wikimedia.org/wiki/File:Boseong_Green_Tea_Field.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | Produkt | Region | Schutzart |
 |---------|--------|-----------|
@@ -121,6 +127,11 @@ Deutschland nimmt am umfassenden EU-Schutzrahmen für geografische Angaben teil 
 
 Das Bayerische Reinheitsgebot (1516) und das nationale Vorläufige Biergesetz stehen in Wechselwirkung mit dem GA-Schutz für deutsches Bier. Die g.g.A.-Registrierung für Bayerisches Bier erfordert die Einhaltung der Zutatenbeschränkungen des Reinheitsgebots (Wasser, Malz, Hopfen und Hefe) und schafft damit eine Synergie zwischen traditioneller Qualitätsregulierung und geografischem Herkunftsschutz. Die g.g.A.-Spezifikation verlangt außerdem, dass das Bier vollständig in Bayern gebraut wird.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Reinheitsgebot.jpg/330px-Reinheitsgebot.jpg" alt="Das bayerische Reinheitsgebot von 1516." loading="lazy" />
+<figcaption>Das bayerische Reinheitsgebot von 1516.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Reinheitsgebot.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## EMRK & EU
 
 ### EU-Rahmen zur GA-Verordnung
@@ -148,7 +159,17 @@ Der EuGH hat eine umfangreiche Rechtsprechung entwickelt, die den Umfang des GA-
 
 **Consorzio del Prosciutto di Parma gegen Asda Stores (Rechtssache C-108/01, 2003):** Der Gerichtshof entschied, dass eine g.U.-Bezeichnung verlangen kann, dass das Produkt in der Herstellungsregion geschnitten und verpackt wird, wenn dies in der Produktspezifikation festgelegt ist und durch die Notwendigkeit der Qualitätssicherung und der Rückverfolgbarkeit gerechtfertigt ist.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Prosciutto_di_Parma%2C_Italia.jpg/1280px-Prosciutto_di_Parma%2C_Italia.jpg" alt="Prosciutto di Parma, dessen g.U. das Schneiden und Verpacken in der Herkunftsregion verlangte (Rs. C-108/01)." loading="lazy" />
+<figcaption>Prosciutto di Parma, dessen g.U. das Schneiden und Verpacken in der Herkunftsregion verlangte (Rs. C-108/01).<span class="credit">Naturpuur, <a href="https://commons.wikimedia.org/wiki/File:Prosciutto_di_Parma,_Italia.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Feta -- Kommission gegen Deutschland und Dänemark (verbundene Rechtssachen C-465/02 und C-466/02, 2005):** In diesem wegweisenden Fall bestätigte der EuGH die Registrierung von "Feta" als g.U. für griechischen Käse und wies die Argumente Deutschlands und Dänemarks zurück, dass "Feta" eine Gattungsbezeichnung geworden sei. Der Gerichtshof stützte sich auf die Bewertung der Kommission auf Grundlage von Konsummustern, Kennzeichnungspraktiken und der Stärke der Verbindung zwischen "Feta" und der griechischen Herkunft.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Feta_Cheese.jpg/1280px-Feta_Cheese.jpg" alt="Feta, vom EuGH als geschützte Ursprungsbezeichnung Griechenlands bestätigt (Rs. C-465/02 und C-466/02)." loading="lazy" />
+<figcaption>Feta, vom EuGH als geschützte Ursprungsbezeichnung Griechenlands bestätigt (Rs. C-465/02 und C-466/02).<span class="credit">JJ Harrison, <a href="https://commons.wikimedia.org/wiki/File:Feta_Cheese.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
 
 **Scotch Whisky Association gegen Klotz (Rechtssache C-44/17 -- Queso Manchego, 2019):** Tatsächlich entschieden als Queso Manchego (Rechtssache C-614/17), in der der Gerichtshof entschied, dass eine Anspielung auf eine g.U. auch durch die Verwendung von Bildzeichen (Bildern) erfolgen kann, nicht nur durch verbale Bezüge, wenn die Bildsprache in der Vorstellung eines hinreichend verständigen europäischen Durchschnittsverbrauchers eine direkte Verbindung zu dem Produkt mit der g.U. auslösen kann.
 

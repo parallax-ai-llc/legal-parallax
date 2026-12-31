@@ -4,7 +4,8 @@ name: "아동 혼인: 국가 간 비교"
 date: "2025-02-25"
 nationality: "글로벌"
 occupation: ["법률 분석", "형법", "비교법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Wedding_band.jpg/1280px-Wedding_band.jpg"
+imageCredit: "Pictureperfect photography, <a href=\"https://commons.wikimedia.org/wiki/File:Wedding_band.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_marriage"
 lastUpdated: "2026-03-11"
@@ -57,6 +58,11 @@ lastUpdated: "2026-03-11"
 - **헌법재판소 97헌가12 결정(1997):** 헌법재판소는 당시의 사회적 여건에 비추어 평등 원칙을 위반하지 않는다고 판단하며 이전의 성별 차별적 혼인 연령 체계(18세/16세)를 합헌으로 판단하였다. 이 결정은 2007년 입법 개정으로 사실상 대체되었다.
 - **서울가정법원 2012브-XXXX(익명 처리):** 법원은 위조된 연령 서류를 사용하여 17세가 혼인한 사건에서 혼인을 취소하고, 연령 요건의 절대적 성격을 재확인하며 서류 위조에 대한 처벌을 부과하였다.
 - **국가인권위원회 아동 혼인 인정에 관한 권고(2019):** 국가인권위원회는 이민 목적의 외국 아동 혼인 불인정 정책을 채택할 것을 정부에 권고하여, 국제적 아동 혼인에 대한 보호를 강화하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="서울의 헌법재판소 청사" loading="lazy" />
+<figcaption>헌법재판소는 1997년 남녀 18/16세로 구분된 종전 혼인연령을 합헌으로 보았으나, 이 기준은 2007년 민법 개정으로 통일되었다.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 미국
 
@@ -113,6 +119,11 @@ Unchained at Last에 따르면 2000년부터 2018년 사이에 미국에서 약 
 
 독일의 아동 혼인법은 아동 혼인이 만연한 국가 출신 난민의 대량 유입을 계기로 2017년부터 극적인 변화를 겪었다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="연방의회가 있는 베를린 제국의회 의사당" loading="lazy" />
+<figcaption>연방의회는 2017년 예외 없이 혼인연령을 18세로 높이고, 16세 미만이 관련된 외국 혼인을 독일법상 무효로 했다.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **민법전(Bürgerliches Gesetzbuch, BGB):**
 
 - **§ 1303 -- 혼인 능력(Ehemündigkeit):** 2017년 개정 이후 혼인은 양 당사자가 18세에 달할 것을 요한다. 이전 규정(구 § 1303(2))은 상대방이 성년이고 법원이 미성년자의 성숙도가 충분하다고 판단하는 경우 가정법원 승인을 받아 16세에 혼인할 수 있도록 허용했다. 이 예외는 폐지되었다.
@@ -151,6 +162,11 @@ Unchained at Last에 따르면 2000년부터 2018년 사이에 미국에서 약 
 - **BGH, XII ZB 292/16(2018년 11월 14일):** 연방대법원은 BGB § 1303의 합헌성 문제를 연방헌법재판소에 이송하며, 해외에서 유효하게 체결된 혼인에 대한 2017년 법률의 소급 적용에 대한 우려를 표명하였다.
 - **OLG Bamberg, 2 UF 58/17(2016년 5월 12일):** 2017년 법률 이전에, 밤베르크 고등지방법원은 독일 국제사법에 따라 시리아 가족법을 적용하여 시리아 남성과 14세 사촌의 혼인을 인정하였다. 이 결정은 공분을 불러일으켰으며 2017년 입법의 직접적 계기가 되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="카를스루에의 연방헌법재판소 청사" loading="lazy" />
+<figcaption>연방헌법재판소는 1 BvL 7/18(2023)에서 무효의 효과에 관한 규정이 없다는 이유로 2017년 법률을 일부 위헌으로 판단했다.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU 체계
 
 ### 협약 조문
@@ -164,6 +180,11 @@ Unchained at Last에 따르면 2000년부터 2018년 사이에 미국에서 약 
 - **Z.H. and R.H. v. Switzerland(2015, 신청 번호 60119/12):** 이란에서 아내가 14세일 때 혼인한 아프간 부부가 스위스의 혼인 인정 거부에 이의를 제기하였다. 법원은 제8조나 제12조 모두 14세에 의해 체결된 혼인을 인정할 의무를 부과하지 않으며, "민감한 도덕적 선택"의 중요성과 아동 보호의 중요성을 강조하였다. 법원은 최소 혼인 연령 설정에 있어 국가에 넓은 판단 여지를 부여하였다.
 - **Muñoz Díaz v. Spain(2009, 신청 번호 49151/07):** 아동 혼인에 직접 관한 것은 아니지만, 법원은 로마 관습 혼인의 인정을 다루며 스페인이 사회보장 목적으로 로마 혼인을 인정하지 않은 것이 제14조와 제1의정서 제1조를 결합하여 위반한다고 판결하였다. 이 사건은 문화적 관행과 혼인 인정의 교차점을 보여준다.
 - **Khan v. United Kingdom(2018, 신청 번호 47486/06, 수리적격 결정):** 법원은 젊은 여성의 강제 혼인과 제4조(예속 금지) 및 제8조에 따른 강제 혼인 피해자 보호에 관한 영국의 의무를 검토하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 청사" loading="lazy" />
+<figcaption>스트라스부르 재판소는 Z.H. and R.H. v. Switzerland(2015)에서 아내가 14세일 때 성립한 혼인을 승인할 의무가 제8조·제12조로부터 도출되지 않는다고 판단했다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **유럽평의회 문서:**
 

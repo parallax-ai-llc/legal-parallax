@@ -4,7 +4,8 @@ name: "성역 관할권: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["이민법", "헌법", "연방주의"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Immigration_enforcement_prohibition_sign%2C_SAP_Center_Parking_Lot_A%2C_San_Jose%2C_California.jpg/1280px-Immigration_enforcement_prohibition_sign%2C_SAP_Center_Parking_Lot_A%2C_San_Jose%2C_California.jpg"
+imageCredit: "Mxn, <a href=\"https://commons.wikimedia.org/wiki/File:Immigration_enforcement_prohibition_sign,_SAP_Center_Parking_Lot_A,_San_Jose,_California.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sanctuary_city"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 단일국가 구조는 이민 집행에 있어 지방의 자율성을 인정하지 않는다. 모든 이민 권한은 출입국관리법(출입국관리법)에 따라 중앙정부에 귀속되며, 지방정부는 독립적인 이민 집행 권한이 없다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Korea_Immigration_Service_logo_at_the_Incheon_International_Airport.jpg/1280px-Korea_Immigration_Service_logo_at_the_Incheon_International_Airport.jpg" alt="인천국제공항의 출입국·외국인정책본부(출입국관리) 표지." loading="lazy" />
+<figcaption>인천국제공항의 출입국·외국인정책본부(출입국관리) 표지.<span class="credit">Vuong Tri Binh, <a href="https://commons.wikimedia.org/wiki/File:Korea_Immigration_Service_logo_at_the_Incheon_International_Airport.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **다문화가족지원법(다문화가족지원법, 2008년):** 성역 정책은 아니지만, 이 법률은 한국에서 가장 유사한 제도를 나타낸다. 결혼이나 귀화를 통해 한국 국적을 취득한 구성원이 최소 1명 있는 가족으로 정의되는 다문화가정(다문화가정)에 대해 지방자치단체가 지원 서비스를 제공하도록 의무화하고 있다:
 
@@ -64,6 +70,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 미국의 성역 관할권 운동은 헌법적 연방주의 원칙에 뿌리를 두고 있으며 광범위한 소송을 야기하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/U.S._Immigration_and_Customs_Enforcement_%28ICE%29_Enforcement_and_Removal_Operations%27_%28ERO%29_officers_in_West_Palm_Beach%2C_Florida_on_February_14%2C_2025_-_22.jpg/1280px-U.S._Immigration_and_Customs_Enforcement_%28ICE%29_Enforcement_and_Removal_Operations%27_%28ERO%29_officers_in_West_Palm_Beach%2C_Florida_on_February_14%2C_2025_-_22.jpg" alt="2025년 플로리다의 ICE 집행·추방국 요원들. 피난처 정책은 이러한 연방 집행에 대한 협조를 제한한다." loading="lazy" />
+<figcaption>2025년 플로리다의 ICE 집행·추방국 요원들. 피난처 정책은 이러한 연방 집행에 대한 협조를 제한한다.<span class="credit">usicegov, <a href="https://commons.wikimedia.org/wiki/File:U.S._Immigration_and_Customs_Enforcement_(ICE)_Enforcement_and_Removal_Operations%27_(ERO)_officers_in_West_Palm_Beach,_Florida_on_February_14,_2025_-_22.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **반강제 원칙:**
 
@@ -126,6 +137,11 @@ ICE 이민 구금 요청(양식 I-247A)은 ICE가 인수할 수 있도록 석방
 
 독일의 연방 구조는 기본법 제74조(1)(4)에 따라 이민 집행을 주(Länder)의 경합적 입법 사항으로 배정하며, 연방정부가 법적 체계를 설정하고 주가 지방 외국인관청(Ausländerbehörden)을 통해 이행한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Kirchenasyl_Deutschland_%2833947824668%29.jpg/1280px-Kirchenasyl_Deutschland_%2833947824668%29.jpg" alt="추방 위기의 이주민을 교회가 보호하는 독일의 교회 망명(Kirchenasyl) 관련 현수막." loading="lazy" />
+<figcaption>추방 위기의 이주민을 교회가 보호하는 독일의 교회 망명(Kirchenasyl) 관련 현수막.<span class="credit">dronepicr, <a href="https://commons.wikimedia.org/wiki/File:Kirchenasyl_Deutschland_(33947824668).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **Seebrücke(해교) 운동:** 2018년 지중해 난민 위기에 대응하여 시작된 Seebrücke 운동에 250개 이상의 독일 지방자치단체가 배분 할당량을 초과하여 추가 난민을 수용할 의사가 있는 "안전한 항구"(sichere Häfen)를 선언하였다:
 
 | 도시 | 선언 연도 | 주요 약속 |
@@ -163,6 +179,11 @@ ICE 이민 구금 요청(양식 I-247A)은 ICE가 인수할 수 있도록 석방
 ### EU 체계
 
 EU에는 미국의 성역 도시 현상에 직접적으로 상응하는 것이 없지만, EU 차원의 이민 정책과 회원국 이행 사이에 유사한 긴장이 존재한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="프랑스 스트라스부르의 유럽인권재판소. M.S.S. v. Belgium and Greece(2011) 판결은 EU 내 난민 이송 체계에 큰 영향을 미쳤다." loading="lazy" />
+<figcaption>프랑스 스트라스부르의 유럽인권재판소. M.S.S. v. Belgium and Greece(2011) 판결은 EU 내 난민 이송 체계에 큰 영향을 미쳤다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **이주 및 망명에 관한 신협약(2024년):**
 포괄적 개혁 패키지에 의무적 연대 메커니즘이 포함된다:

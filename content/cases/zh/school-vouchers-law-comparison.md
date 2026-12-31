@@ -4,7 +4,8 @@ name: "学校代金券：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["教育法", "宪法", "公共政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Central_High_School_%28Cleveland%29.jpg/1280px-Central_High_School_%28Cleveland%29.jpg"
+imageCredit: "Gesetzlich geshulzt in Detschland, <a href=\"https://commons.wikimedia.org/wiki/File:Central_High_School_(Cleveland).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/School_voucher"
 lastUpdated: "2026-03-11"
@@ -58,6 +59,11 @@ lastUpdated: "2026-03-11"
 
 美国发展了世界上最广泛和最具争议性的学校代金券框架，由一系列解释第一修正案宗教条款的最高法院判决所塑造。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="华盛顿特区的美国联邦最高法院大楼。在Zelman v. Simmons-Harris案(2002年)中维持克利夫兰教育券项目,并在Carson v. Makin案(2022年)中扩展了该原则。" loading="lazy" />
+<figcaption>华盛顿特区的美国联邦最高法院大楼。在Zelman v. Simmons-Harris案(2002年)中维持克利夫兰教育券项目,并在Carson v. Makin案(2022年)中扩展了该原则。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 关键最高法院判决
 
 **Zelman v. Simmons-Harris, 536 U.S. 639 (2002)：** 法院支持了克利夫兰的学校代金券计划，该计划允许家长在私立学校（包括宗教学校）使用公共资助的代金券。5比4的判决裁定该计划不违反政教分离条款，因为它对宗教保持中立，将援助直接提供给家长而非学校，并在宗教和世俗选项之间提供了真正的选择。
@@ -88,6 +94,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国对私立学校的公共资助根植于独特的宪法框架，创造了没有正式代金券机制的类代金券制度。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Waldorfschule_Kiel_-_Haupthaus.jpg/1280px-Waldorfschule_Kiel_-_Haupthaus.jpg" alt="基尔的一所华德福学校。私立替代学校(Ersatzschule)依据《基本法》第7条第4款获得大量公共资助。" loading="lazy" />
+<figcaption>基尔的一所华德福学校。私立替代学校(Ersatzschule)依据《基本法》第7条第4款获得大量公共资助。<span class="credit">Simmmox, <a href="https://commons.wikimedia.org/wiki/File:Waldorfschule_Kiel_-_Haupthaus.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **《基本法》第7条第4款——Privatschulfreiheit：**
 
@@ -132,6 +143,11 @@ lastUpdated: "2026-03-11"
 ### 第一议定书第2条——受教育权
 
 "任何人不得被剥夺受教育的权利。国家在行使与教育和教学有关的任何职能时，应尊重家长根据其宗教和哲学信念确保教育和教学的权利。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。Kjeldsen, Busk Madsen and Pedersen v. Denmark案(1976年)解释了《第一议定书》下父母在教育方面的权利。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。Kjeldsen, Busk Madsen and Pedersen v. Denmark案(1976年)解释了《第一议定书》下父母在教育方面的权利。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 关键欧洲人权法院判例
 

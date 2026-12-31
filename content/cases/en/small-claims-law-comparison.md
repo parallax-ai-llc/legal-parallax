@@ -4,7 +4,8 @@ name: "Small Claims Court: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Civil Procedure", "Access to Justice", "Consumer Protection"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg/1280px-Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg"
+imageCredit: "Joe Gratz, <a href=\"https://commons.wikimedia.org/wiki/File:Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Small_claims_court"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Small claims courts -- simplified judicial forums designed to resolve low-value 
 ### Legal Framework
 
 South Korea's small claims procedure is governed by the Small Claims Trial Act (소액사건심판법), enacted on February 24, 1973, and most recently amended in 2017 to increase the jurisdictional threshold.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho, Seoul. Claims up to KRW 30 million follow the simplified procedure of the Small Claims Adjudication Act in district and municipal courts." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho, Seoul. Claims up to KRW 30 million follow the simplified procedure of the Small Claims Adjudication Act in district and municipal courts.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Article 2 (Scope / 적용범위):** The Act applies to civil cases where the amount in dispute does not exceed the amount prescribed by the Supreme Court Regulations. The current threshold, set by Supreme Court Regulation, is 30 million KRW (approximately $22,500).
 
@@ -107,6 +113,11 @@ A persistent weakness of U.S. small claims courts is enforcement. Judgment credi
 
 Germany does not maintain separate small claims courts but processes low-value disputes through the regular Amtsgerichte (local courts) under simplified procedural rules.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Amtsgericht_V%C3%B6lklingen_01.jpg/1280px-Amtsgericht_V%C3%B6lklingen_01.jpg" alt="The Amtsgericht (local court) in Völklingen; claims up to €600 may be handled under the simplified procedure of § 495a ZPO." loading="lazy" />
+<figcaption>The Amtsgericht (local court) in Völklingen; claims up to €600 may be handled under the simplified procedure of § 495a ZPO.<span class="credit">Flocci Nivis, <a href="https://commons.wikimedia.org/wiki/File:Amtsgericht_V%C3%B6lklingen_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **GVG Section 23 (Amtsgericht Jurisdiction):** The Amtsgericht has jurisdiction over civil disputes where the amount in controversy does not exceed EUR 5,000. Cases are heard by a single judge (Einzelrichter).
 
 **ZPO Section 495a (Simplified Procedure / Vereinfachtes Verfahren):** For disputes where the amount in controversy does not exceed EUR 600, the court may determine the dispute through any procedure it deems appropriate, including written proceedings without oral hearing. The court retains discretion to schedule an oral hearing if requested by a party. This provision was introduced in 1991 to facilitate resolution of small disputes.
@@ -141,6 +152,11 @@ Enforcement of small claims judgments is handled through the standard civil enfo
 ### European Small Claims Procedure (ESCP)
 
 Regulation (EC) No. 861/2007, as amended by Regulation (EU) 2015/2421, establishes a uniform procedure for cross-border small claims within the EU.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="The Berlaymont building, seat of the European Commission, which proposed the European Small Claims Procedure (Regulation 861/2007)." loading="lazy" />
+<figcaption>The Berlaymont building, seat of the European Commission, which proposed the European Small Claims Procedure (Regulation 861/2007).<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Scope (Article 2):** The ESCP applies to cross-border civil and commercial matters where the value of the claim does not exceed EUR 5,000 (increased from EUR 2,000 by the 2015 amendment), excluding revenue, customs, or administrative matters and certain excluded areas (status of natural persons, matrimonial property, insolvency, social security, employment, tenancies of immovable property).
 

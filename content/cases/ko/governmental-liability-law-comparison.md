@@ -4,7 +4,8 @@ name: "정부 불법행위에 대한 국가배상 책임: 국가 간 비교 분�
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "공법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg"
+imageCredit: "Gerd Eichmann, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sovereign_immunity"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 한국의 정부 책임 체계는 법치주의와 국가 권력에 대한 개인의 권리 보호라는 헌법적 약속을 반영하며, 대륙법 전통과 한국 헌법 법리에 뿌리를 두고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="국가배상법에 따른 국가배상 소송의 최종심인 대법원." loading="lazy" />
+<figcaption>국가배상법에 따른 국가배상 소송의 최종심인 대법원.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **헌법적 근거:** 대한민국 헌법 제29조 제1항은 다음과 같이 규정한다: "공무원의 직무상 불법행위로 손해를 받은 국민은 법률이 정하는 바에 의하여 국가 또는 공공단체에 정당한 배상을 청구할 수 있다." 이 헌법적 보장이 국가배상법의 토대를 이룬다.
 
@@ -77,6 +83,11 @@ lastUpdated: "2026-03-16"
 
 미국의 정부 책임 체계는 절대적 주권면제에서 제한적 포기 체계로의 역사적 발전을 반영하며, 연방 및 주 책임 규칙의 복잡한 패치워크를 만들어낸다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="미국 의회 의사당. 의회는 1946년 연방불법행위청구법(FTCA)으로 많은 불법행위에 대해 연방 주권면책을 포기했다." loading="lazy" />
+<figcaption>미국 의회 의사당. 의회는 1946년 연방불법행위청구법(FTCA)으로 많은 불법행위에 대해 연방 주권면책을 포기했다.<span class="credit">Architect of the Capitol (derivative work: O.J.), <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **주권면제 원칙:** "주권은 잘못을 저지를 수 없다"는 원칙은 영국 보통법에서 계수되어 Cohens v. Virginia, 19 U.S. (6 Wheat.) 264 (1821)에서 연방법 원칙으로 확립되었다. 수정헌법 제11조는 주에 대한 주권면제를 확장하여, 자국 시민이나 타주 시민이 연방 법원에서 주를 상대로 소를 제기하는 것을 금지한다(Hans v. Louisiana, 134 U.S. 1 (1890)).
 
 **연방불법행위청구법 (FTCA, 28 U.S.C. Sections 1346(b), 2671-2680):** 1946년 제정된 FTCA는, 미국이 사인이었다면 행위 발생지의 법률에 따라 책임을 질 상황에서, 직무 범위 내에서 활동하는 정부 직원의 과실 또는 불법적 행위나 부작위로 발생한 불법행위 청구에 대해 연방 주권면제를 포기한다.
@@ -94,6 +105,11 @@ FTCA는 주권면제를 보존하는 중요한 면제를 포함한다:
 ### Section 1983 및 제한적 면책
 
 **42 U.S.C. Section 1983:** 1871년 민권법(쿠클럭스클랜법)의 일부로 제정된 Section 1983은 주법의 색채 하에 미국 헌법과 법률이 보장하는 권리를 박탈하는 자에 대한 소송원인을 제공한다. Section 1983은 주 및 지방 공무원에 대한 헌법적 불법행위 청구의 주요 수단이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Section 1983 소송에서 한정적 면책(qualified immunity) 법리를 발전시킨 미국 연방대법원." loading="lazy" />
+<figcaption>Section 1983 소송에서 한정적 면책(qualified immunity) 법리를 발전시킨 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **제한적 면책:** 연방대법원은 Section 1983에 따라 소를 제기당한 정부 공무원의 주요 항변으로 제한적 면책 법리를 발전시켰다. 이 법리에 따르면 공무원은 합리적인 사람이 알았을 "명확히 확립된" 법정 또는 헌법적 권리를 침해하지 않는 한 민사 손해배상 책임을 지지 않는다(Harlow v. Fitzgerald, 457 U.S. 800 (1982)). "명확히 확립된" 요건은 엄격하게 해석되어, 법원은 기존 판례에서 높은 수준의 사실적 구체성을 요구한다(Ashcroft v. al-Kidd, 563 U.S. 731 (2011)). 제한적 면책은 과도한 무력 행사 및 기타 중대한 비위를 보호한다는 이유로 학자, 옹호 단체 및 일부 법관으로부터 광범위하게 비판을 받아왔으나, 이 법리를 수정하거나 폐지하려는 입법 제안(George Floyd 경찰 치안 개혁법 등)은 제정되지 않았다.
 
@@ -155,6 +171,11 @@ BGH III ZR 245/98 판결(2001년)에서 법원은 수용유사침해를 적용�
 
 유럽인권협약 제41조는 다음과 같이 규정한다: "재판소가 협약 또는 그 의정서의 위반이 있음을 인정하고, 관련 체약국의 국내법이 부분적 배상만을 허용하는 경우, 재판소는 필요하다면 피해 당사자에게 정당한 만족을 부여한다."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 법정." loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **정당한 만족의 범위:** 유럽인권재판소는 (1) 금전적 손해(위반으로 직접 야기된 물질적 손실); (2) 비금전적 손해(정신적 고통, 고뇌, 좌절, 불편); (3) 비용 및 경비(국내 및 협약 절차에서 발생한 법률 비용과 기타 비용)를 인정할 수 있다. 법원은 엄격한 인과관계 원칙이 아닌 형평의 기초에 따라 인정액을 결정하는 데 있어 넓은 재량을 행사한다.
 
 **주요 판례:**
@@ -172,6 +193,11 @@ BGH III ZR 245/98 판결(2001년)에서 법원은 수용유사침해를 적용�
 ### EU법 -- Francovich 원칙 (EU법 위반에 대한 국가 책임)
 
 유럽연합사법재판소의 EU법 위반에 대한 회원국 책임 원칙의 발전은 정부 책임 법리에 대한 가장 중요한 기여 중 하나이다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Francovich 판결(1991)로 EU법 위반에 대한 국가책임을 확립한 유럽연합 사법재판소." loading="lazy" />
+<figcaption>Francovich 판결(1991)로 EU법 위반에 대한 국가책임을 확립한 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Francovich v. Italy (Joined Cases C-6/90 and C-9/90, 1991):** 법원은 국가의 EU 지침 전환 불이행으로 야기된 손해에 대해 회원국이 개인에게 배상할 책임이 있음을 확립하였다. 법원은 국가 책임이 "조약 체계에 내재"하며 EU법의 완전한 실효성을 보장하는 데 필요하다고 판시하였다.
 

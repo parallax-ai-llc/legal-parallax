@@ -4,7 +4,8 @@ name: "Gewohnheits- und traditionelles Recht: Rechtsvergleich des Globalen Süde
 date: "2026-03-17"
 nationality: "Globaler Süden"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Rechtspluralismus"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg"
+imageCredit: "Stefan Schäfer, Lich, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Customary_law"
 lastUpdated: "2026-03-17"
@@ -55,6 +56,11 @@ Außerhalb des Rahmens ethnischer Autonomie besteht die gewohnheitsrechtliche St
 ### Sechster Anhang: Autonome Stammesverwaltung
 
 Indiens am weitesten entwickelter gewohnheitsrechtlicher Rahmen funktioniert durch den Sechsten Anhang zur Verfassung, der für Stammesgebiete in den nordöstlichen Bundesstaaten Assam, Meghalaya, Mizoram und Tripura gilt. Der Sechste Anhang errichtet Autonomous District Councils und Regional Councils mit gesetzgeberischen, judikativen und exekutiven Befugnissen über Stammesgebiete:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Khasi_Autonomous_Council.jpg/1280px-Khasi_Autonomous_Council.jpg" alt="Gebäude des Khasi Hills Autonomous District Council in Meghalaya" loading="lazy" />
+<figcaption>Der Khasi Hills Autonomous District Council in Meghalaya ist einer der nach dem Sixth Schedule geschaffenen Räte mit gesetzgebenden, richterlichen und exekutiven Befugnissen in Stammesgebieten.<span class="credit">आशीष भटनागर, <a href="https://commons.wikimedia.org/wiki/File:Khasi_Autonomous_Council.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **Absatz 3:** Distrikt- und Regionalräte können Gesetze erlassen über: Zuweisung, Besetzung und Nutzung von Land; Verwaltung von Wäldern (mit Ausnahme von Reservierten Wäldern); Nutzung von Kanälen oder Wasserläufen für die Landwirtschaft; Regulierung der Praxis des jhum (Wanderfeldbau); Errichtung von Dorf- oder Stadtkomitees; Erbe von Eigentum; Ehe und Scheidung; soziale Bräuche.
 - **Absatz 4:** Verwaltung der Justiz durch Dorfräte oder Gerichte, die nach dem Sechsten Anhang konstituiert sind; diese Gerichte wenden Gewohnheitsrecht in Zivil- und Strafsachen an.
@@ -110,6 +116,11 @@ Nach jahrzehntelangen Debatten erließ Südafrika 2024 den Traditional Courts Ac
 
 Nigeria betreibt das komplexeste System des Rechtspluralismus im Globalen Süden, mit drei parallelen Rechtstraditionen:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/The_Customary_Court_building_at_Ile-Ife.jpg/1280px-The_Customary_Court_building_at_Ile-Ife.jpg" alt="Gebäude des Customary Court in Ile-Ife, Bundesstaat Osun, Nigeria" loading="lazy" />
+<figcaption>Customary Courts wie dieses in Ile-Ife wenden den gewohnheitsrechtlichen Strang des dreigliedrigen nigerianischen Rechtssystems neben englisch geprägtem und islamischem Recht an.<span class="credit">Abby's Lens, <a href="https://commons.wikimedia.org/wiki/File:The_Customary_Court_building_at_Ile-Ife.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 1. **Common Law/Englisches Recht:** Das übernommene englische Common Law, die Equity-Doktrinen und die Statuten allgemeiner Anwendung (in der durch die nigerianische Gesetzgebung geänderten Fassung) gelten durch die nach der Verfassung errichteten Aufzeichnungsgerichte. Die High Courts der Bundesstaaten üben allgemeine Zivil- und Strafgerichtsbarkeit aus.
 
 2. **Gewohnheitsrecht:** Jede ethnische Gemeinschaft pflegt ein eigenständiges Gewohnheitsrecht, das Ehe, Erbe, Landbesitz und Häuptlingswesen regelt. Customary Courts (in den südlichen Bundesstaaten) und Area Courts (in den nördlichen Bundesstaaten) wenden Gewohnheitsrecht an, mit Berufungen an den Customary Court of Appeal jedes Bundesstaates (Verfassung, Abschnitt 280). Gewohnheitsrecht unterliegt dem "Repugnanz-Test": Es darf nicht "gegen natürliche Gerechtigkeit, Equity und gutes Gewissen verstoßen" (ein Standard, der vom Supreme Court Ordinance of 1914 aus der Kolonialzeit übernommen wurde).
@@ -135,6 +146,11 @@ Der Begriff "ursprüngliche Rechte" (direitos originarios) stellt fest, dass ind
 
 In **Pet. 3.388 (Raposa Serra do Sol, 2009)** bestätigte der STF die kontinuierliche (zusammenhängende) Abgrenzung des indigenen Gebiets Raposa Serra do Sol in Roraima und ordnete die Entfernung nicht-indigener Reisbauern an. Die Entscheidung legte 19 Bedingungen (salvaguardas) für die Abgrenzung indigener Gebiete fest, einschließlich der Kontrolle der Bundesregierung über Umweltpolitik, mineralische Ausbeutung und strategische Verteidigung innerhalb indigener Gebiete. Kontrovers lehnte der STF in **RE 1.017.365 (2023)** die "marco temporal"-These (zeitlicher Rahmen) ab -- die indigene Landansprüche auf am 5. Oktober 1988 (dem Datum der Verkündung der Verfassung) bewohnte Gebiete beschränkt hätte --, mit der Begründung, dass indigene Landrechte unabhängig vom Datum der Besetzung bestehen. Der Kongress verabschiedete jedoch anschließend Lei Nr. 14.701/2023, die den marco temporal gesetzlich auferlegte und einen direkten Konflikt zwischen gesetzgeberischer und richterlicher Autorität schuf, der ungelöst bleibt.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Raposa_sol.JPG/1280px-Raposa_sol.JPG" alt="Landschaft des indigenen Territoriums Raposa Serra do Sol in Roraima, Brasilien" loading="lazy" />
+<figcaption>Im Verfahren Pet. 3.388 (2009) bestätigte das STF die zusammenhängende Demarkation des indigenen Territoriums Raposa Serra do Sol in Roraima.<span class="credit">Roosevelt Pinheiro, <a href="https://commons.wikimedia.org/wiki/File:Raposa_sol.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/br/deed.en">CC BY 3.0 br</a></span></figcaption>
+</figure>
+
 ### Kolumbien: Indigene Gerichtsbarkeit
 
 Die kolumbianische Verfassung von 1991 ist die fortschrittlichste in Lateinamerika in Bezug auf indigenen Rechtspluralismus:
@@ -159,6 +175,11 @@ Ecuadors Verfassung von 2008 erkennt ähnlich den plurinationalen Charakter des 
 ### Indonesien: Adat-Rechtstradition
 
 Indonesien hat eine der reichsten Traditionen der Gewohnheitsrechtswissenschaft der Welt, verwurzelt in der niederländischen Kolonialstudie des Adat-Rechts (adatrecht). Der Begriff "Adat" -- vom arabischen adah (Brauch) -- bezieht sich auf die vielfältigen gewohnheitsrechtlichen Systeme der Hunderte ethnischen Gruppen Indonesiens. Cornelis van Vollenhovens monumentales Werk "Het Adatrecht van Nederlandsch-Indie" (1918-1933) identifizierte 19 Adat-Rechtsgebiete (adatrechtskringen) im gesamten Archipel, jedes mit eigenen Regeln zu Landbesitz, Ehe, Erbe und Verwaltung.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Rumah_Gadang.jpg/1280px-Rumah_Gadang.jpg" alt="Traditionelles Rumah Gadang in Pandai Sikek, West-Sumatra" loading="lazy" />
+<figcaption>Ein Rumah Gadang in West-Sumatra, Heimat der matrilinearen Minangkabau, einer der vielen Gemeinschaften, deren Adat-Recht Indonesien anerkennt.<span class="credit">MichaelJLowe, <a href="https://commons.wikimedia.org/wiki/File:Rumah_Gadang.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
 
 Die Verfassung von 1945, in der 2000 geänderten Fassung, sieht in Artikel 18B(2) vor:
 

@@ -4,7 +4,8 @@ name: "Land Reform: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Agricultural Law", "Property Law", "Land Use"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/2011-08-18_06_Osterhausen_Bodenreformdenkmal_1945.jpg/1280px-2011-08-18_06_Osterhausen_Bodenreformdenkmal_1945.jpg"
+imageCredit: "Sipalius, <a href=\"https://commons.wikimedia.org/wiki/File:2011-08-18_06_Osterhausen_Bodenreformdenkmal_1945.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Land_reform"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ Land reform -- the redistribution or restructuring of agricultural land ownershi
 ### Legal Framework
 
 South Korea's land reform is among the most successful in global history, fundamentally transforming the agrarian social structure within a single decade. The Agricultural Land Reform Amendment Act (농지개혁법), enacted on June 21, 1949, and implemented beginning in March 1950, established the principle that only actual tillers of the soil could own agricultural land. The reform targeted the highly concentrated landlord system inherited from the Joseon Dynasty and reinforced during the Japanese colonial period (1910-1945), under which approximately 3 percent of landowners controlled roughly 64 percent of all arable land.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Rhee_Syng-man_1948.jpg" alt="Syngman Rhee, president when the Agricultural Land Reform Act was enacted in 1949" loading="lazy" />
+<figcaption>Syngman Rhee, president when the Agricultural Land Reform Act was enacted in 1949.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Rhee_Syng-man_1948.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 Under the 1949 Act, the government purchased all farmland holdings exceeding 3 jeongbo (approximately 3 hectares) at a price equivalent to 150 percent of average annual harvest value, payable in government bonds over five years, and redistributed the land to tenant farmers at the same price, payable in kind over five years. Approximately 330,000 hectares were redistributed to roughly 900,000 tenant households, reducing tenancy rates from approximately 49 percent to less than 7 percent by 1956.
 
@@ -60,6 +66,11 @@ The owner-cultivator principle has faced persistent challenges from urbanization
 
 The United States has addressed land reform through a patchwork of federal land distribution programs, anti-discrimination legislation, and agricultural support mechanisms rather than through a single comprehensive reform statute.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/1280px-Abraham_Lincoln_O-77_matte_collodion_print.jpg" alt="Abraham Lincoln, who signed the Homestead Act on 20 May 1862" loading="lazy" />
+<figcaption>Abraham Lincoln, who signed the Homestead Act on 20 May 1862.<span class="credit">Alexander Gardner, <a href="https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Homestead Act of 1862 (12 Stat. 392):** Signed by President Abraham Lincoln on May 20, 1862, the Act provided 160 acres of unappropriated public land to any citizen or intended citizen who was the head of a household or over 21 years of age, subject to five years of continuous residence and cultivation. Approximately 1.6 million homestead claims were filed, distributing roughly 270 million acres (10 percent of U.S. land area) before the Act's repeal in 1976 (1986 in Alaska). The Homestead Act explicitly excluded land already occupied by Native Americans, facilitating the dispossession of Indigenous peoples from ancestral territories.
 
 **Southern Homestead Act of 1866:** Extended homesteading rights to freed enslaved persons in five southern states, though its impact was severely limited by discriminatory enforcement and the absence of complementary economic support.
@@ -86,6 +97,11 @@ The Agricultural Foreign Investment Disclosure Act (AFIDA) of 1978 (7 U.S.C. Sec
 
 **Wickard v. Filburn, 317 U.S. 111 (1942):** The Supreme Court upheld federal regulation of wheat production for personal consumption under the Commerce Clause, establishing the constitutional basis for comprehensive federal agricultural regulation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The Supreme Court of the United States in Washington, D.C" loading="lazy" />
+<figcaption>The Supreme Court of the United States in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Pigford v. Glickman (Civil Action No. 97-1978, D.D.C. 1999):** The landmark class action settlement addressed decades of racial discrimination by the USDA against Black farmers in farm loan and benefit programs. The settlement provided approximately $1 billion in relief. A subsequent settlement, Pigford II (2010), provided an additional $1.25 billion.
 
 ## Germany
@@ -93,6 +109,11 @@ The Agricultural Foreign Investment Disclosure Act (AFIDA) of 1978 (7 U.S.C. Sec
 ### Legal Framework
 
 Germany's land reform history is uniquely shaped by division and reunification, encompassing radical expropriation, collectivization, and complex post-unification restitution processes.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Wolfshagen_Bodenreform_Denkmal.jpg/1280px-Wolfshagen_Bodenreform_Denkmal.jpg" alt="Memorial to the 1945 Soviet-zone land reform in Wolfshagen, Brandenburg" loading="lazy" />
+<figcaption>Memorial to the 1945 Soviet-zone land reform in Wolfshagen, Brandenburg.<span class="credit">Doris Antony, Berlin, <a href="https://commons.wikimedia.org/wiki/File:Wolfshagen_Bodenreform_Denkmal.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Soviet Zone Land Reform (1945-1948):** Following World War II, Soviet Military Administration Order No. 209 (September 1945) mandated the expropriation without compensation of all agricultural estates exceeding 100 hectares, all land owned by Nazi war criminals and active Nazi Party members, and all land owned by the state. Approximately 3.3 million hectares were redistributed to roughly 560,000 "new farmers" (Neubauern), landless agricultural workers, refugees, and small farmers.
 
@@ -121,6 +142,11 @@ The Bodenverwertungs- und -verwaltungs GmbH (BVVG), established in 1992 as a sub
 ### ECHR -- Protocol No. 1, Article 1
 
 The European Convention on Human Rights, through Article 1 of Protocol No. 1, establishes the right to peaceful enjoyment of possessions while permitting states to "enforce such laws as it deems necessary to control the use of property in accordance with the general interest." This provision has generated extensive jurisprudence on the permissible scope of land reform.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights" loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Jahn and Others v. Germany (Application Nos. 46720/99, 72203/01, and 72552/01, Grand Chamber, June 30, 2005):** The applicants were heirs of persons who had received land under the 1945 Soviet zone land reform and subsequently lost it through the 1990 Modrow Law (Gesetz über die Rechte der Eigentümer von Grundstücken aus der Bodenreform), which required the return of Bodenreform land to the state if the original recipients or their heirs were no longer farming. The Grand Chamber found no violation of Article 1 of Protocol No. 1, holding by 11 votes to 6 that the deprivation served a legitimate aim in the general interest -- namely, rectifying the consequences of the GDR's approach to land distribution during reunification -- and was proportionate given the unique historical context.
 

@@ -4,7 +4,8 @@ name: "Social Contract Theory: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Legal Philosophy"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Leviathan_frontispiece_cropped_British_Museum.jpg/1280px-Leviathan_frontispiece_cropped_British_Museum.jpg"
+imageCredit: "Abraham Bosse, <a href=\"https://commons.wikimedia.org/wiki/File:Leviathan_frontispiece_cropped_British_Museum.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Social_contract"
 lastUpdated: "2026-03-16"
@@ -30,6 +31,11 @@ The social contract -- the idea that political authority and legal obligation re
 
 The earliest articulations of social contract theory in Western thought come from the Greek Sophists of the fifth century BCE. Protagoras, as represented in Plato's dialogue bearing his name (*Protagoras*, 322a-323a), offered a mythological account in which Zeus grants humans a sense of justice (dike) and shame (aidos) so that they might form political communities and survive. While framed as myth, the account implies that political order is a human creation for mutual benefit rather than a natural given.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Politeia_beginning._Codex_Parisinus_graecus_1807.jpg/1280px-Politeia_beginning._Codex_Parisinus_graecus_1807.jpg" alt="The opening of Plato's Republic in a medieval manuscript (Codex Parisinus graecus 1807)." loading="lazy" />
+<figcaption>The opening of Plato's Republic in a medieval manuscript (Codex Parisinus graecus 1807).<span class="credit">Plato, <a href="https://commons.wikimedia.org/wiki/File:Politeia_beginning._Codex_Parisinus_graecus_1807.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 The most famous ancient statement of the social contract appears in Plato's *Republic* (II.358e-359b), where Glaucon presents (as a devil's advocate position) the theory that justice is a compact: "People say that doing injustice is naturally good, and suffering injustice bad, but that the badness of suffering it exceeds the goodness of doing it. Hence... they thought it profitable to make a compact with one another neither to do injustice nor to suffer it. And from there they began to make laws and covenants, and what the law commands they call lawful and just."
 
 Plato himself rejected this contractarian account, arguing in the *Republic* that justice is an objective virtue rooted in the nature of the soul, not a mere convention. Yet the contractarian position he articulated would echo through millennia of legal philosophy.
@@ -49,6 +55,11 @@ Cicero, while fundamentally a natural law thinker, incorporated contractarian el
 ### The Mandate of Heaven (天命)
 
 The Chinese concept of tianming (天命, Mandate of Heaven) functions as a quasi-contractual theory of political legitimacy. First articulated during the early Zhou Dynasty (c. 1046-256 BCE) to justify the Zhou overthrow of the Shang, the doctrine holds that Heaven (Tian 天) grants the mandate to rule to the virtuous and revokes it from the wicked. The *Book of Documents* (*Shujing* 書經) records the Duke of Zhou's justification for the conquest: the Shang kings had lost the mandate through moral failure, and Heaven transferred it to the virtuous Zhou rulers.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Half_Portraits_of_the_Great_Sage_and_Virtuous_Men_of_Old_-_Meng_Ke_%28%E5%AD%9F%E8%BB%BB%29.jpg" alt="Portrait of Mencius, who argued that rulers who lose the people's support forfeit the Mandate of Heaven." loading="lazy" />
+<figcaption>Portrait of Mencius, who argued that rulers who lose the people's support forfeit the Mandate of Heaven.<span class="credit">anonymous, <a href="https://commons.wikimedia.org/wiki/File:Half_Portraits_of_the_Great_Sage_and_Virtuous_Men_of_Old_-_Meng_Ke_(%E5%AD%9F%E8%BB%BB).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 While the Mandate of Heaven differs from Western social contract theory in that the "contract" is between Heaven and the ruler rather than between the people and the ruler, the doctrine has profoundly contractarian implications: rulership is conditional rather than absolute, and a ruler who governs unjustly may legitimately be overthrown.
 
@@ -72,6 +83,11 @@ Huang Zongxi (黃宗羲, 1610-1695), writing in the aftermath of the Ming Dynast
 
 The Islamic concept of bay'ah (بيعة, pledge of allegiance) represents a contractual theory of political authority with roots in the earliest period of Islam. The bay'ah originated in pre-Islamic Arabian tribal custom, where the chief (sayyid) received a pledge of loyalty from tribal members. The Prophet Muhammad received the bay'ah of the Ansar (Medinan supporters) at the two Pledges of Aqabah (621 and 622 CE), and the institution was formalized in the selection of the first four caliphs (al-Khulafa' al-Rashidun, 632-661 CE).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/03/Ibn_Khald%C5%ABn.jpg" alt="Ibn Khaldun, whose Muqaddimah analysed asabiyya and the foundations of political authority." loading="lazy" />
+<figcaption>Ibn Khaldun, whose Muqaddimah analysed asabiyya and the foundations of political authority.<span class="credit">unknown, probably Muhammad Atiyya Al-Ibrashi (1897 –1981)., <a href="https://commons.wikimedia.org/wiki/File:Ibn_Khald%C5%ABn.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 Abu Bakr's (r. 632-634) acceptance speech upon receiving the bay'ah as the first caliph contains a remarkable proto-contractual statement: "O people, I have been appointed over you, though I am not the best among you. If I do well, support me; if I do wrong, correct me... Obey me so long as I obey God and His Messenger. But if I disobey God and His Messenger, you owe me no obedience." This conditional pledge -- obedience contingent upon the ruler's fidelity to divine law -- closely parallels the Western contractarian principle that political obligation depends on the ruler fulfilling the terms of the social contract.
 
 ### Al-Mawardi and Political Obligation
@@ -93,6 +109,11 @@ Ibn Khaldun (1332-1406), in his *Muqaddimah* (Prolegomenon), offered a groundbre
 ### The Feudal Contract
 
 The feudal relationship, formalized in the ceremony of homage and investiture, constituted a bilateral contract between lord and vassal. The vassal owed military service, counsel, and financial aid; the lord owed protection and the grant of a fief. Crucially, this was understood as a reciprocal obligation: if the lord failed to fulfill his obligations, the vassal could legitimately renounce his allegiance (diffidatio). The *Constitutio de Feudis* (1037) and the *Libri Feudorum* (12th century) formalized these contractual principles.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/1280px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg" alt="Magna Carta (1215), British Library copy — an early written limit on royal power." loading="lazy" />
+<figcaption>Magna Carta (1215), British Library copy — an early written limit on royal power.<span class="credit">Original authors were the barons and King John of England. Uploaded by Earthsound., <a href="https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 The feudal contract was extended to the relationship between king and subjects. The English barons who forced King John to accept Magna Carta (1215) were invoking the feudal principle that a lord who violates his contractual obligations may be lawfully restrained. Clause 61 of the original 1215 charter established a committee of 25 barons authorized to "distrain and distress" the king if he failed to observe the charter's terms -- a formalized right of resistance grounded in contractual breach.
 
@@ -116,6 +137,11 @@ The conciliarist movement of the fourteenth and fifteenth centuries extended con
 
 Thomas Hobbes (1588-1679), in *Leviathan* (1651), produced the first comprehensive modern social contract theory. Hobbes's famous state of nature -- "the war of all against all" (bellum omnium contra omnes) -- is a thought experiment demonstrating that without a common authority, human life would be "solitary, poor, nasty, brutish, and short" (Chapter 13). To escape this condition, rational individuals agree to transfer their natural liberty to a sovereign, who alone retains unlimited power. The Hobbesian contract is irrevocable: once made, it cannot be undone, and the sovereign cannot violate it (since the sovereign is not a party to the contract).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/de/Locke_treatises_of_government_page.jpg" alt="Title page of John Locke's Two Treatises of Government (1690)." loading="lazy" />
+<figcaption>Title page of John Locke's Two Treatises of Government (1690).<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Locke_treatises_of_government_page.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Locke: Contract from Reason
 
 John Locke (1632-1704), in the *Second Treatise of Government* (1689), offered a fundamentally different social contract. Locke's state of nature is not a war of all against all but a condition of natural freedom governed by natural law. The social contract is entered into to protect pre-existing natural rights -- life, liberty, and property -- that the state of nature inadequately secures. Critically, Locke's contract creates a government of limited, delegated power: if the government violates the trust reposed in it, the people retain the right to dissolve it and institute a new government. This right of revolution (Chapter 19) was directly invoked in the American Declaration of Independence (1776).
@@ -123,6 +149,11 @@ John Locke (1632-1704), in the *Second Treatise of Government* (1689), offered a
 ### Rousseau: Contract from Virtue
 
 Jean-Jacques Rousseau (1712-1778), in *Du Contrat Social* (The Social Contract, 1762), offered the most radical Enlightenment contractarianism. Rousseau sought a form of political association in which "each, while uniting himself with all, nevertheless obeys only himself and remains as free as before" (I.6). His solution was the concept of the general will (volonté générale) -- the collective rational will of the political community, directed toward the common good. Sovereignty, for Rousseau, is inalienable, indivisible, and absolute: it belongs to the people as a whole and cannot be delegated to representatives. Rousseau's theory profoundly influenced the French Revolution and the tradition of radical democratic republicanism.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/db/Social_contract_rousseau_page.jpg" alt="Title page of Rousseau's Du contrat social (1762)." loading="lazy" />
+<figcaption>Title page of Rousseau's Du contrat social (1762).<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Social_contract_rousseau_page.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Kant: The Hypothetical Contract
 
@@ -133,6 +164,11 @@ Immanuel Kant (1724-1804), in *The Metaphysics of Morals* (1797) and *On the Com
 ### The Ancient Constitution
 
 English common law developed its own distinctive contractarian tradition through the doctrine of the "ancient constitution." Sir Edward Coke (1552-1634) and later common lawyers argued that the English constitution embodied immemorial customs and agreements between crown and people, predating even the Norman Conquest. Magna Carta (1215) was interpreted not as a novel concession but as a confirmation of ancient liberties -- a renewal of the original compact between the English people and their sovereign.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Edward_coke.jpg" alt="Sir Edward Coke, who invoked Magna Carta and the common law against royal prerogative." loading="lazy" />
+<figcaption>Sir Edward Coke, who invoked Magna Carta and the common law against royal prerogative.<span class="credit">attributed to Thomas Athow, after Unknown artist, after Cornelius Johnson, <a href="https://commons.wikimedia.org/wiki/File:Edward_coke.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### The Glorious Revolution
 

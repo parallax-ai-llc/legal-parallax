@@ -4,7 +4,8 @@ name: "الإجهاض: تحليل قانوني مقارن عبر الولايا�
 date: "2026-03-11"
 nationality: "مقارن"
 occupation: ["القانون الجنائي", "الحقوق الإنجابية", "القانون الدستوري"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Protests_in_front_of_SCOTUS_after_Dobbs_-_2022-06-24.jpg/1280px-Protests_in_front_of_SCOTUS_after_Dobbs_-_2022-06-24.jpg"
+imageCredit: "John Brighenti, <a href=\"https://commons.wikimedia.org/wiki/File:Protests_in_front_of_SCOTUS_after_Dobbs_-_2022-06-24.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abortion_law"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ lastUpdated: "2026-03-11"
 - **المادة 270 (الإجهاض بواسطة طبيب):** كان الطبيب أو القابلة أو الصيدلي أو أي مهني طبي مماثل يجري الإجهاض بموافقة المرأة يواجه السجن حتى سنتين. بالإضافة إلى ذلك، يمكن تعليق رخصة المهني الطبي حتى سبع سنوات.
 
 قدّم **قانون صحة الأم والطفل** (모자보건법, 1973) استثناءات ضيقة تسمح بالإجهاض في حالات: (1) مرض وراثي أو معدٍ لدى أحد الوالدين؛ (2) الاغتصاب أو سفاح القربى؛ (3) تهديد خطير لصحة الأم؛ (4) حمل لا يمكن تبريره قانونياً أو أخلاقياً. لكن عملياً، فُسّرت هذه الاستثناءات بشكل ضيق، وكانت عمليات الإجهاض غير القانونية منتشرة على نطاق واسع -- ما يُقدّر بـ 169,000 سنوياً وفقاً لبيانات حكومية (2011).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="المحكمة الدستورية الكورية في حي جونغنو بسيول." loading="lazy" />
+<figcaption>المحكمة الدستورية الكورية في حي جونغنو بسيول.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### قرار المحكمة الدستورية (2019)
 
@@ -73,6 +79,11 @@ lastUpdated: "2026-03-11"
 ### الإطار القانوني
 
 أُعيد هيكلة المشهد القانوني للإجهاض في الولايات المتحدة جذرياً في **24 يونيو 2022**، عندما أصدرت المحكمة العليا قرارها في قضية **Dobbs v. Jackson Women's Health Organization** (597 U.S. 215). وكتب القاضي Samuel Alito لصالح الأغلبية بنسبة 6-3 أن الدستور لا يمنح حقاً في الإجهاض، مُلغياً حكمي **Roe v. Wade** (410 U.S. 113, 1973) و**Planned Parenthood of Southeastern Pennsylvania v. Casey** (505 U.S. 833, 1992). أعاد القرار تنظيم الإجهاض بالكامل إلى العملية السياسية على مستوى الولايات.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Protest_against_Supreme_Court_overturning_Roe_v_Wade_%2852048893903%29.jpg/1280px-Protest_against_Supreme_Court_overturning_Roe_v_Wade_%2852048893903%29.jpg" alt="احتجاج دفاعًا عن حق الإجهاض في سانت بول بولاية مينيسوتا بعد إلغاء المحكمة العليا قضية رو ضد وايد عام 2022." loading="lazy" />
+<figcaption>احتجاج دفاعًا عن حق الإجهاض في سانت بول بولاية مينيسوتا بعد إلغاء المحكمة العليا قضية رو ضد وايد عام 2022.<span class="credit">Fibonacci Blue from Minnesota, USA, <a href="https://commons.wikimedia.org/wiki/File:Protest_against_Supreme_Court_overturning_Roe_v_Wade_(52048893903).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### إطار ما قبل Dobbs
 
@@ -120,6 +131,11 @@ lastUpdated: "2026-03-11"
 ### الإطار القانوني
 
 تحتفظ ألمانيا بواحدة من أكثر المقاربات التنظيمية تميزاً للإجهاض في العالم: الإجهاض رسمياً جريمة جنائية، لكنه يُعفى من العقاب بموجب شروط محددة. ينشأ هذا الإطار المتناقض -- الموصوف بأنه "غير قانوني لكن غير معاقب عليه" (rechtswidrig aber straffrei) -- من التفاعل بين قانون العقوبات الألماني (Strafgesetzbuch, StGB) وقانون نزاع الحمل (Schwangerschaftskonfliktgesetz, SchKG).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="مكتبة وقاعة المحكمة الدستورية الاتحادية الألمانية في كارلسروه." loading="lazy" />
+<figcaption>مكتبة وقاعة المحكمة الدستورية الاتحادية الألمانية في كارلسروه.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **المادة 218 StGB (الإجهاض):** تنص الفقرة 1 على أن من يُنهي حملاً يُعاقب بالسجن حتى ثلاث سنوات أو بغرامة. في الحالات الخطيرة بشكل خاص، ترتفع العقوبة إلى السجن حتى خمس سنوات. تواجه المرأة الحامل نفسها السجن حتى سنة أو غرامة.
 
@@ -174,6 +190,11 @@ lastUpdated: "2026-03-11"
 ### الاتفاقية الأوروبية لحقوق الإنسان
 
 تناولت المحكمة الأوروبية لحقوق الإنسان الإجهاض من خلال سلسلة من القضايا التاريخية لكنها امتنعت باستمرار عن الاعتراف بحق مستقل في الإجهاض بموجب الاتفاقية. يستند نهج المحكمة إلى مبدأ **هامش التقدير**، الذي يمنح الدول الأعضاء سلطة تقديرية واسعة في الموازنة بين حقوق المرأة الحامل ومصالح حماية الحياة المحتملة.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="مبنى حقوق الإنسان التابع للمحكمة الأوروبية لحقوق الإنسان في ستراسبورغ." loading="lazy" />
+<figcaption>مبنى حقوق الإنسان التابع للمحكمة الأوروبية لحقوق الإنسان في ستراسبورغ.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### قضايا المحكمة الأوروبية لحقوق الإنسان الرئيسية
 

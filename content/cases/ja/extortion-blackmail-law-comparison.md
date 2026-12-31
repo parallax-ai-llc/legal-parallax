@@ -4,7 +4,8 @@ name: "恐喝・脅迫：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "財産犯罪", "強要"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1280px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg"
+imageCredit: "ajay_suresh, <a href=\"https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Extortion"
 lastUpdated: "2026-03-11"
@@ -101,6 +102,11 @@ Hobbs法恐喝の構成要件：
 
 **Evans v. United States, 504 U.S. 255（1992年）：** 最高裁判所は、公務員がHobbs法に基づく「公的権限の外観の下」の恐喝について有罪となるためには積極的な誘引行為が要件ではないと判示した。受動的に賄賂を受領する公務員も恐喝で有罪となりうる。この判決はHobbs法の公職汚職ツールとしての適用範囲を大幅に拡大した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の米国連邦最高裁判所。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Sekhar v. United States, 570 U.S. 729（2013年）：** 裁判所は全員一致で、投資の推薦を強要しようとすることはHobbs法に基づく恐喝を構成しないと判示した。法律顧問の推薦はある者から別の者に移転しうる「取得可能な財産」ではないためである。Scalia判事が多数意見を執筆し、「財産の取得」の意味を制約するためにコモンロー伝統に依拠した。
 
 **Scheidler v. National Organization for Women, Inc., 537 U.S. 393（2003年）：** 裁判所は、Hobbs法は被告人が実際に財産を取得しまたは取得しようとしたことを要求し、他者の財産権を単に妨害しまたは剥奪するだけでは足りないと判示した。これにより抗議活動関連事件におけるHobbs法の適用が限定された。
@@ -141,6 +147,11 @@ Hobbs法恐喝の構成要件：
 
 BGHは商事紛争における正当な圧力と刑事恐喝との間の境界を扱ってきた。債権者が支払いがなければ債務者の行為を暴露すると脅迫する場合、裁判所はVerwerflichkeit審査を適用する：行為の暴露が主張される債務と合理的な関連を有する場合、脅迫は合法でありうる。しかし、脅迫が要求に対して不均衡であるか、または紛争の基礎と無関係な場合は、刑事恐喝を構成する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="連邦通常裁判所(BGH)が置かれるカールスルーエの大公世子宮殿。" loading="lazy" />
+<figcaption>連邦通常裁判所(BGH)が置かれるカールスルーエの大公世子宮殿。<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ドイツの裁判所はデジタル恐喝にも広範に対処しており、第253条StGBをランサムウェア攻撃およびオンラインのセクストーション（性的脅迫）に適用している。連邦情報技術安全局（Bundesamt für Sicherheit in der Informationstechnik, BSI）はサイバー恐喝事件の顕著な増加を報告しており、ユーロポールの欧州サイバー犯罪センター（EC3）の下での捜査協力の強化につながっている。
 
 ## ECHR・EU
@@ -148,6 +159,11 @@ BGHは商事紛争における正当な圧力と刑事恐喝との間の境界�
 ### ECHR枠組み
 
 欧州人権条約は恐喝または脅迫を直接犯罪化していないが、被害者の保護と被告人の公正な扱いの確保の両面において加盟国に義務を課す権利の枠組みを確立している：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれるストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれるストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第3条――拷問および非人道的取扱いの禁止：**
 国家は、非人道的または品位を傷つける取扱いの基準に達する強制的犯罪行為からの個人の保護について積極的義務を負う。恐喝が持続的な心理的圧力、暴力の脅迫、または脆弱性の利用を伴う場合、そのような行為の防止または捜査を怠った国家は第3条に基づく責任を負いうる。

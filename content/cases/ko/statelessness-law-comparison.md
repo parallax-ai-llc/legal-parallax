@@ -4,7 +4,8 @@ name: "무국적: 관할권 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["이민법", "인권법", "국제법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Reiseausweis_Staatenlose1.jpg"
+imageCredit: "German government, <a href=\"https://commons.wikimedia.org/wiki/File:Reiseausweis_Staatenlose1.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Statelessness"
 lastUpdated: "2026-03-11"
@@ -142,6 +143,11 @@ lastUpdated: "2026-03-11"
 - 최소 권리: 개인적 지위 (제12조), 동산 및 부동산 (제13조), 유급 고용 (제17-19조), 복지 (제20-24조), 신원 증명서 (제27조), 여행 서류 (제28조)
 - 2025년 기준 96개 당사국
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="프랑스 스트라스부르의 유럽인권재판소. Kurić and Others v. Slovenia(2012)는 독립 후 슬로베니아 주민등록에서 삭제된 &quot;지워진 사람들&quot;에 관한 사건이다." loading="lazy" />
+<figcaption>프랑스 스트라스부르의 유럽인권재판소. Kurić and Others v. Slovenia(2012)는 독립 후 슬로베니아 주민등록에서 삭제된 "지워진 사람들"에 관한 사건이다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **1961년 무국적 감소에 관한 협약:**
 - 영토 내 출생: 국가는 달리 무국적이 될 자국 영토 출생자에게 국적을 부여해야 함 (제1조)
 - 기아: 영토 내 출생의 추정 (제2조)
@@ -185,6 +191,11 @@ lastUpdated: "2026-03-11"
 
 가장 효과적인 방지 메커니즘은 무조건적 출생지주의(미국)로, 영토 내 출생한 모든 사람의 무국적을 출생 시 제거한다. 독일의 결합적 접근(헌법적 박탈 금지 + 달리 무국적이 될 아동을 위한 한정적 출생지주의)이 그 다음으로 포괄적이다. 한국의 제한적 규정은 상당한 격차를 남긴다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Kutupalong_Refugee_Camp_%28John_Owens-VOA%29.jpg/1280px-Kutupalong_Refugee_Camp_%28John_Owens-VOA%29.jpg" alt="미얀마 출신 무국적 로힝야족이 머무는 방글라데시 쿠투팔롱 난민촌." loading="lazy" />
+<figcaption>미얀마 출신 무국적 로힝야족이 머무는 방글라데시 쿠투팔롱 난민촌.<span class="credit">John Owens (VOA), <a href="https://commons.wikimedia.org/wiki/File:Kutupalong_Refugee_Camp_(John_Owens-VOA).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 판정 절차
 
 - **독일:** 2024년부터 공식 무국적 판정 절차 (네 관할권 중 가장 발전)
@@ -199,6 +210,11 @@ lastUpdated: "2026-03-11"
 - **미국:** 제한적; 무국적자를 위한 특정 이민 신분 없음
 - **한국:** 최소한의 보호; 일반 출입국관리법에 따라 취급
 - **EU/ECHR:** 협약 및 헌장 의무를 통한 초국가적 최소 권리 보장
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/UNHCR-geneveNov2013.jpg/1280px-UNHCR-geneveNov2013.jpg" alt="무국적 종식을 위한 #IBelong 캠페인을 이끄는 제네바의 유엔난민기구(UNHCR) 본부." loading="lazy" />
+<figcaption>무국적 종식을 위한 #IBelong 캠페인을 이끄는 제네바의 유엔난민기구(UNHCR) 본부.<span class="credit">Milliped, <a href="https://commons.wikimedia.org/wiki/File:UNHCR-geneveNov2013.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 근본 원인
 

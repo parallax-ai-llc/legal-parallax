@@ -4,7 +4,8 @@ name: "反腐敗法：グローバルサウス法比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "反腐敗"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Central_Commission_for_Discipline_Inspection_%2820230415142907%29.jpg/1280px-Central_Commission_for_Discipline_Inspection_%2820230415142907%29.jpg"
+imageCredit: "N509FZ, <a href=\"https://commons.wikimedia.org/wiki/File:Central_Commission_for_Discipline_Inspection_(20230415142907).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Political_corruption"
 lastUpdated: "2026-03-17"
@@ -86,6 +87,11 @@ lastUpdated: "2026-03-17"
 
 南アフリカの反腐敗の風景は「国家捕獲」現象――政治権力と結びついた私的利害による国家資源の体系的な転用および国家機関の毀損――により規定されている。国家捕獲の疑惑に関する司法調査委員会（Zondo Commission）は2018年1月の大統領宣言により設立され、当時の副首席裁判官Raymond Zondoが議長を務め、4年間にわたり証言を聴取し、Gupta一族によるEskom、Transnet、Denelを含む国営企業の捕獲を、元大統領Jacob Zumaおよび上級職員の共謀とともに記録した6部構成の報告書（2022年）を作成した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Zondo_Commission_2019.png/1280px-Zondo_Commission_2019.png" alt="2019年に国家乗っ取り調査委員会を主宰するRaymond Zondo副最高裁長官" loading="lazy" />
+<figcaption>当時の副最高裁長官Raymond Zondoは国家乗っ取り疑惑に関する司法調査委員会を率い、委員会は2022年に6部構成の報告書をまとめた。<span class="credit">eNCA (eNews Channel Africa), <a href="https://commons.wikimedia.org/wiki/File:Zondo_Commission_2019.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 Prevention and Combating of Corrupt Activities Act 12 of 2004（PRECCA）は公的部門および民間部門の両方における汚職を犯罪化し、最高刑として終身刑を定めている。第34条は、権限のある地位にある者に対し、R100,000を超える汚職をSAPSに報告する義務を課している。Directorate for Priority Crime Investigation（DPCI、「Hawks」）はScorpionsの解散に伴い2008年のSouth African Police Service Amendment Act 57に基づき設立され、重大な汚職を捜査する。憲法裁判所はGlenister v. President of the Republic of South Africa 2011 (3) SA 347 (CC)において、憲法は十分な構造的・運営的独立性を備えた独立した反腐敗機関を要求すると判示した。
 
 Public Protectorは憲法第182条に基づき設立され、Thuli Madonsela弁護士の下で注目を集めた。彼女の「State of Capture」報告書（2016年）がZondo Commissionの設置を促した。しかし、Madonselaの後任であるBusisiwe Mkhwebaneは2023年9月に不正行為および無能力を理由に国民議会により弾劾された。
@@ -95,6 +101,11 @@ Public Protectorは憲法第182条に基づき設立され、Thuli Madonsela弁�
 ### ブラジル：Lava Jatoとその遺産
 
 Lava Jato作戦（洗車作戦）は2014年3月にクリチバの第13連邦刑事裁判所でSergio Moro判事の下で開始され、ラテンアメリカ史上最大の反腐敗捜査となった。反組織犯罪法（Law 12.850/2013）が認めるcolaboração premiada（報奨付き協力）の司法取引合意を用いて、検察は170人以上の協力被告人から証言を確保し、Petrobras、建設コングロマリット（Odebrecht、現Novonesis；Andrade Gutierrez；Camargo Corrêa）、および複数の政党にまたがる数百人の政治家が関与する数十億ドル規模の贈賄スキームを明らかにした。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/PF_na_Odebrecht%2C_14%C2%AA_fase_da_Lava_Jato.jpg/1280px-PF_na_Odebrecht%2C_14%C2%AA_fase_da_Lava_Jato.jpg" alt="2015年のラバ・ジャット捜索でオデブレヒト本社に入る連邦警察" loading="lazy" />
+<figcaption>2015年6月、ラバ・ジャット作戦第14段階で連邦警察がオデブレヒト本社の捜索令状を執行している。<span class="credit">Tânia Rêgo, <a href="https://commons.wikimedia.org/wiki/File:PF_na_Odebrecht,_14%C2%AA_fase_da_Lava_Jato.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/br/deed.en">CC BY 3.0 br</a></span></figcaption>
+</figure>
 
 この作戦はLuiz Inácio Lula da Silva元大統領の有罪判決と収監をもたらした（2017年有罪、2018年4月〜2019年11月収監）が、STF（最高裁判所）はその後2021年3月に管轄権の理由で有罪判決を取り消し（HC 193.726）、The Intercept Brazilが2019年に公開した漏洩Telegramメッセージ（「Vaza Jato」リーク）に基づきMoro判事に偏見があったと宣言した（habeas corpus 164.493）。これらのメッセージは、Moro判事と主任検察官Deltan Dallagnolとの間の広範な調整を暴露し、弾劾主義的制度における機能の分離に違反していた。Moroはその後Bolsonaro大統領の下で法務大臣（2019年〜2020年）を務め、2022年にパラナ州から上院議員に選出された。
 
@@ -111,6 +122,11 @@ Lava Jato作戦（洗車作戦）は2014年3月にクリチバの第13連邦刑�
 ### インドネシア：KPKの興隆と衰退
 
 汚職撲滅委員会（KPK）はLaw No. 30 of 2002により設立され、盗聴、おとり捜査（operasi tangkap tangan、OTT）の実施、および警察や検察を介さない直接起訴の権限を備えた独立した強力な反腐敗委員会として設計された。KPKは最初の10年間で驚異的な100%の有罪率を達成し、大臣、知事、裁判官、国会議員、警察将官を起訴した。注目すべき事例には、元民主党党首Anas Urbaningrumの有罪判決（2014年）、元下院議長Setya Novantoの有罪判決（2018年）、およびCOVID-19社会扶助汚職での元社会問題大臣Juliari Batubaraの有罪判決（2021年）が含まれる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Komisi_Pemberantasan_Korupsi_-_panoramio.jpg/1280px-Komisi_Pemberantasan_Korupsi_-_panoramio.jpg" alt="ジャカルタの汚職撲滅委員会（KPK）の建物" loading="lazy" />
+<figcaption>2002年法律第30号で設立されたKPKは閣僚、州知事、裁判官を訴追し、最初の10年間でほぼ完全な有罪率を記録した。<span class="credit">musnahterinjak, <a href="https://commons.wikimedia.org/wiki/File:Komisi_Pemberantasan_Korupsi_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 しかし、Law No. 19 of 2019（KPK改正法）は、KPKの捜査官および検察官を公務員に転換し（政府の管理下に置く）、盗聴の承認権限を持つ監督委員会（Dewan Pengawas）を設置し（従来は内部承認のみ必要）、盗聴期間を制限し、KPKの独立した旅行禁止命令の権限を削除するなど、同機関を大幅に弱体化させた。憲法裁判所はDecision No. 70/PUU-XVII/2019において改正の合憲性を支持した。その後の「国民意識テスト」（tes wawasan kebangsaan）により、2021年に著名な捜査官を含む75人のKPK職員が解雇され、これは広く粛清と見なされた。
 

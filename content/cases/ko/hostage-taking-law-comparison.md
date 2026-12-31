@@ -4,7 +4,8 @@ name: "인질 납치: 국제 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "국제 안보", "대테러"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Iran_hostage_crisis_-_Iraninan_students_comes_up_U.S._embassy_in_Tehran.jpg/1280px-Iran_hostage_crisis_-_Iraninan_students_comes_up_U.S._embassy_in_Tehran.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Iran_hostage_crisis_-_Iraninan_students_comes_up_U.S._embassy_in_Tehran.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hostage"
 lastUpdated: "2026-03-11"
@@ -89,6 +90,11 @@ lastUpdated: "2026-03-11"
 
 미국은 인질 상황에 관해 공식적으로 무양보 정책을 유지하며, 이는 행정명령 12333에 명시되어 후속 행정부에 의해 재확인되었다. 대통령 정책 지시 PPD-30(2015)은 인질 구출을 위한 기관 간 체계를 수립하면서 이 정책을 공식화하였다. 이 정책은 테러 조직에 대한 몸값 지불을 금지하지만, 정부가 외교적 협상이나 포로 교환에 참여하는 것을 막지는 않는다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg/1280px-Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg" alt="인질 문제 대통령 특사실이 있는 미국 국무부 본부, 해리 S. 트루먼 빌딩." loading="lazy" />
+<figcaption>인질 문제 대통령 특사실이 있는 미국 국무부 본부, 해리 S. 트루먼 빌딩.<span class="credit">U.S. Department of State, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building,_Washington,_D.C.,_spring_2024_-_15.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 틀
@@ -114,6 +120,11 @@ lastUpdated: "2026-03-11"
 
 **뮌헨 올림픽 학살(1972):** 제239b조보다 앞서지만, 1972년 뮌헨 올림픽에서 팔레스타인 검은 9월단에 의한 이스라엘 올림픽 선수단원 11명의 인질 납치와 살해는 독일의 대테러법과 정책에 심대한 영향을 미쳤다. 퓌르스텐펠트브루크 공항에서의 구출 작전 실패는 독일의 정예 대테러부대 GSG 9의 창설로 직결되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/D-ABCE_B737-230C_Lufthansa_MAN_24OCT75_%286141698947%29.jpg/1280px-D-ABCE_B737-230C_Lufthansa_MAN_24OCT75_%286141698947%29.jpg" alt="1975년의 루프트한자 보잉 737 &quot;란츠후트&quot;. 1977년 10월 181편으로 납치되었다가 모가디슈에서 GSG 9에 의해 구출되었다." loading="lazy" />
+<figcaption>1975년의 루프트한자 보잉 737 &quot;란츠후트&quot;. 1977년 10월 181편으로 납치되었다가 모가디슈에서 GSG 9에 의해 구출되었다.<span class="credit">Ken Fielding, <a href="https://commons.wikimedia.org/wiki/File:D-ABCE_B737-230C_Lufthansa_MAN_24OCT75_(6141698947).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 테러 조직 관련 규정
 
 StGB 제129a조 및 제129b조(테러 조직의 결성)는 테러 조직의 가입 및 지원에 대한 추가 처벌을 규정한다. 테러 조직의 활동의 일환으로 자행된 인질 납치는 제239b조와 제129a조에 따른 병합 기소가 이루어져, 잠재적 형량이 크게 증가한다.
@@ -134,6 +145,11 @@ StGB 제129a조 및 제129b조(테러 조직의 결성)는 테러 조직의 가�
 
 **제8조(인도 또는 기소 의무):** 혐의자가 발견된 영토의 당사국은 인도하지 않는 경우 관할 당국에 기소를 위해 사건을 회부하여야 한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg/1280px-Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg" alt="1979년 인질억류방지협약이 채택된 뉴욕 유엔 총회 건물." loading="lazy" />
+<figcaption>1979년 인질억류방지협약이 채택된 뉴욕 유엔 총회 건물.<span class="credit">Jakub Hałun, <a href="https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations,_New_York_City,_20231001_1103_1006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 유럽인권재판소
 
 **Isayeva v. Russia (Application No. 57950/00, 2005):** 재판소는 체첸 분쟁 중 러시아 군사 작전과 관련하여 제2조 위반을 인정하였으며, 인질 구출 작전 중 국가의 무력 사용은 절대적으로 필요하고 비례적이어야 함을 확립하였다. 인질이 있는 지역에서 군사 무기의 무차별적 사용은 생명 보호에 대한 적극적 의무를 위반하였다.
@@ -141,6 +157,11 @@ StGB 제129a조 및 제129b조(테러 조직의 결성)는 테러 조직의 가�
 **Finogenov and Others v. Russia (Application No. 18299/03, 2011):** 2002년 모스크바 극장 인질 사태에 관한 것으로, 체첸 무장세력의 포위를 종결하기 위해 러시아 특수부대가 무력화 화학물질을 사용하여 약 130명의 인질이 사망하였다. 재판소는 제2조 위반을 인정하였는데, 가스 사용 결정(국가의 판단 여지 범위 내) 때문이 아니라 부적절한 의료 계획과 구출 후 불충분한 의료 지원 때문이었다.
 
 **Tagayeva and Others v. Russia (Application No. 26562/07, 2017):** 2004년 베슬란 학교 포위 사태에 관한 것으로, 재판소는 실체적 측면과 절차적 측면 모두에서 제2조 위반을 인정하였으며, 러시아 당국이 구출 작전에서 불균형적 무력(탱크와 열압력 로켓 포함)을 사용하였고 사건에 대한 적절한 조사를 수행하지 못했다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 대법정." loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 대법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU 대테러지침 2017/541
 

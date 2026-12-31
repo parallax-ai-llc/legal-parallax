@@ -4,7 +4,8 @@ name: "소급입법 금지: 관할권별 비교"
 date: "2026-03-16"
 nationality: "국제"
 occupation: ["법률 분석", "비교법", "헌법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Berlin_Wall_death_strip%2C_1977.jpg/1280px-Berlin_Wall_death_strip%2C_1977.jpg"
+imageCredit: "George Garrigues (GeorgeLouis), <a href=\"https://commons.wikimedia.org/wiki/File:Berlin_Wall_death_strip,_1977.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Ex_post_facto_law"
 lastUpdated: "2026-03-16"
@@ -51,6 +52,11 @@ lastUpdated: "2026-03-16"
 
 **헌법재판소 96헌가2 결정 (1998) (조세 소급입법):** 헌법재판소는 법률 제정 이전에 획득한 소득에 인상된 세율을 적용하는 소급적 조세 조항을 위헌으로 선언하였다. 헌법재판소는 이것이 진정소급입법에 해당하며 법적 안정성과 신뢰보호의 원칙을 위반한다고 판시하였다. 헌법재판소는 납세자가 기존의 세법에 근거하여 사무를 처리하므로 소급적 조세입법은 특히 엄격한 심사를 받는다고 확립하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="서울 재동의 헌법재판소." loading="lazy" />
+<figcaption>서울 재동의 헌법재판소.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **헌법재판소 2001헌바36 결정 (2004) (연금개혁):** 헌법재판소는 이미 연금 체계에 가입한 자의 장래 급여를 축소하는 연금개혁 입법을 진행 중인 법률관계에 영향을 미치는 부진정소급입법으로 성격 결정하여 합헌으로 판시하였다. 헌법재판소는 비례성 분석을 적용하여, 적절한 경과 규정이 포함되는 한 재정적 지속가능성에 대한 공익이 기대되는 연금 수준을 유지하려는 개인적 이익보다 크다고 판단하였다.
 
 **헌법재판소 2013헌바168 결정 (2015) (형사양형):** 헌법재판소는 강화된 형사양형 기준의 소급적용을 다루어, 제13조 제1항이 새로운 범죄의 창설뿐만 아니라 기존 범죄에 대한 형벌의 소급적 가중도 금지한다고 판시하였다. 이 금지는 절대적이며 어떠한 예외도 허용하지 않는다.
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-16"
 ### 소급효금지조항 판례
 
 **Stogner v. California, 539 U.S. 607 (2003):** 연방대법원은 5대 4로 아동 성학대에 대한 이미 시효가 완성된 형사 기소를 부활시키는 캘리포니아 법률이 소급효금지조항에 위반한다고 판시하였는데, 공소시효가 이미 만료된 사건에 이를 적용하는 것은 소급적 형사입법에 해당한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Smith v. Doe, 538 U.S. 84 (2003):** 연방대법원은 알래스카의 성범죄자 등록법이 본질적으로 처벌적이지 않으므로 법률 제정 이전에 유죄 판결을 받은 범죄자에게 소급적으로 적용하더라도 소급효금지조항에 위반하지 않는다고 판시하였다. 연방대법원은 규제적 조치와 처벌적 조치를 구별하기 위해 Kennedy v. Mendoza-Martinez (1963)의 다요소 심사를 적용하였다.
 
@@ -154,6 +165,11 @@ lastUpdated: "2026-03-16"
 
 **BVerfGE 95, 96 (1996) (국경수비대/Mauerschützen):** 연방헌법재판소는 베를린 장벽을 넘으려는 사람을 사살한 동독 국경수비대의 유죄 판결을 지지하여, 그 살해가 적절히 해석된 동독법 및 국제인권법상의 의무에 위반하며, 동독 정권이 실무적으로 그러한 사격을 장려하였더라도 마찬가지라고 판시하였다. 법원은 소급입법 금지가 그 자체로 위법한 국가 관행에 대한 신뢰에 기초하여 형성된 기대를 보호하지 않는다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/East_Berlin_Death_Strip_seen_from_Axel_Springer_Building_1984.jpg/1280px-East_Berlin_Death_Strip_seen_from_Axel_Springer_Building_1984.jpg" alt="1984년 베를린 장벽 경계 지대. 장벽 총격 사건은 통일 후 기소되었다." loading="lazy" />
+<figcaption>1984년 베를린 장벽 경계 지대. 장벽 총격 사건은 통일 후 기소되었다.<span class="credit">GeorgeLouis, <a href="https://commons.wikimedia.org/wiki/File:East_Berlin_Death_Strip_seen_from_Axel_Springer_Building_1984.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 유럽인권재판소 및 EU
 
 ### 유럽인권협약 제7조
@@ -167,6 +183,11 @@ lastUpdated: "2026-03-16"
 ### 유럽인권재판소 판례
 
 **S.W. v. United Kingdom 및 C.R. v. United Kingdom (Application Nos. 20166/92, 20190/92, 1995):** 재판소는 제7조가 결혼 내 강간 면책의 폐지를 포함하여 형법의 점진적 사법적 발전을 금지하지 않는다고 판시하였다. 재판소는 형법이 사법적 해석을 통해 점진적으로 명확화될 수 있음을 인정하되, 그 발전이 범죄의 본질과 일치하고 합리적으로 예견 가능해야 한다고 하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7c/Piece_of_Berlin_Wall_in_front_of_the_European_Court_of_Human_Rights%2C_Strasbourg.jpg" alt="슈트렐레츠·케슬러·크렌츠 대 독일 사건을 판결한 유럽인권재판소 앞의 베를린 장벽 조각." loading="lazy" />
+<figcaption>슈트렐레츠·케슬러·크렌츠 대 독일 사건을 판결한 유럽인권재판소 앞의 베를린 장벽 조각.<span class="credit">francois from Strasbourg, france, <a href="https://commons.wikimedia.org/wiki/File:Piece_of_Berlin_Wall_in_front_of_the_European_Court_of_Human_Rights,_Strasbourg.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Streletz, Kessler and Krenz v. Germany (Application Nos. 34044/96, 35532/97, 44801/98, 대재판부 2001):** 재판소는 국경 사격 체제에 관한 구 동독 관리들의 유죄 판결을 지지하여, 제7조 제2항을 적용하고 그 행위가 국제법 및 적절히 해석된 동독법에 따라 범죄에 해당한다고 판단하였다. 이 결정은 연방헌법재판소의 국경수비대 판례와 병행하였다.
 

@@ -4,7 +4,8 @@ name: "Maritime Salvage: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Maritime Law", "Admiralty Law", "International Trade"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Costa_Concordia_parbuckling_11.jpg/1280px-Costa_Concordia_parbuckling_11.jpg"
+imageCredit: "Rvongher, <a href=\"https://commons.wikimedia.org/wiki/File:Costa_Concordia_parbuckling_11.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Law_of_salvage"
 lastUpdated: "2026-03-11"
@@ -40,6 +41,11 @@ Article 882 of the Commercial Act establishes the right to a salvage award for s
 ### Korean Maritime Industry Context
 
 South Korea is one of the world's largest shipbuilding nations and a major maritime trading state, giving salvage law significant economic importance. Korean shipping companies, including HMM (formerly Hyundai Merchant Marine) and SM Line, operate extensive fleets. The Sewol ferry disaster of April 16, 2014, which killed 304 people (mostly high school students), while primarily a maritime safety and liability case, raised complex salvage and wreck removal questions during the subsequent hull recovery operation conducted by Shanghai Salvage Company in 2017.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Busan_Container_Terminal_2006.jpg/1280px-Busan_Container_Terminal_2006.jpg" alt="Container terminal in Busan, South Korea’s largest port" loading="lazy" />
+<figcaption>Container terminal in Busan, South Korea’s largest port<span class="credit">Niels Johannes, <a href="https://commons.wikimedia.org/wiki/File:Busan_Container_Terminal_2006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Salvage Award Factors
 
@@ -109,6 +115,11 @@ The Special Compensation P&I Clubs (SCOPIC) clause, developed by the Internation
 
 Hamburg, Germany's largest port and one of Europe's busiest, serves as a major center for maritime arbitration and dispute resolution. The German Maritime Arbitration Association (Deutscher Verein für internationales Seerecht) and Hamburg arbitration chambers handle significant volumes of salvage disputes. Many German salvage cases are also resolved through London arbitration under LOF contracts.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Containerschiff_im_Hamburger_Hafen_mit_Kr%C3%A4nen.jpg/1280px-Containerschiff_im_Hamburger_Hafen_mit_Kr%C3%A4nen.jpg" alt="Container ship in the Port of Hamburg" loading="lazy" />
+<figcaption>Container ship in the Port of Hamburg<span class="credit">Uli Köhler, <a href="https://commons.wikimedia.org/wiki/File:Containerschiff_im_Hamburger_Hafen_mit_Kr%C3%A4nen.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### Penalties
 
 | Violation | Penalty |
@@ -132,6 +143,11 @@ The International Convention on Salvage, adopted on April 28, 1989, at a diploma
 ### Nairobi International Convention on the Removal of Wrecks (2007)
 
 The Nairobi Convention, adopted on May 18, 2007, and entered into force on April 14, 2015, addresses the gap between salvage law (which focuses on saving property) and wreck removal (which focuses on eliminating navigational and environmental hazards). The Convention establishes state authority to locate, mark, and remove wrecks that pose hazards, and requires shipowners to maintain wreck removal insurance. The EU encouraged member state ratification.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Costa_Concordia_parbuckling_01.jpg/1280px-Costa_Concordia_parbuckling_01.jpg" alt="Parbuckling of the wrecked Costa Concordia off Giglio (2013), one of the largest wreck-removal operations ever" loading="lazy" />
+<figcaption>Parbuckling of the wrecked Costa Concordia off Giglio (2013), one of the largest wreck-removal operations ever<span class="credit">Rvongher, <a href="https://commons.wikimedia.org/wiki/File:Costa_Concordia_parbuckling_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### EU Environmental Liability
 

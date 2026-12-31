@@ -4,7 +4,8 @@ name: "葬儀規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["消費者保護", "公衆衛生法", "許認可法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/R.S._Lewis_%26_Sons_Funeral_Home%2C_Memphis%2C_Tennessee.jpg/1280px-R.S._Lewis_%26_Sons_Funeral_Home%2C_Memphis%2C_Tennessee.jpg"
+imageCredit: "Magnolia677, <a href=\"https://commons.wikimedia.org/wiki/File:R.S._Lewis_%26_Sons_Funeral_Home,_Memphis,_Tennessee.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Funeral"
 lastUpdated: "2026-03-11"
@@ -70,6 +71,11 @@ lastUpdated: "2026-03-11"
 
 米国は葬祭業を連邦消費者保護と州の職業許認可の組み合わせを通じて規制している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="ワシントンD.C.の連邦取引委員会(FTC)庁舎" loading="lazy" />
+<figcaption>ワシントンD.C.の連邦取引委員会(FTC)庁舎<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **FTC葬儀規則（16 C.F.R. Part 453）：** 1984年に採択され1994年に最終改正された葬儀規則は、葬祭サービスに関する主要な連邦消費者保護規制である。主な要件は以下の通りである。
 
 - **一般価格表（GPL）：** 葬祭提供者は、葬儀の手配に関する対面での話し合いの開始時に、消費者に書面による項目別価格表を交付しなければならない。GPLには、基本サービス料、防腐処理、その他の準備、通夜／弔問、葬儀式、追悼式、墓前式、遺体搬送、棺、外装埋葬容器、および直接火葬を含む各項目およびサービスの価格を記載しなければならない。
@@ -97,6 +103,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツは葬祭業を各州の葬儀法、連邦営業規制、および任意の業界基準の組み合わせを通じて規制している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sommerhausen_Friedhof_Grabsteine_760.jpg/1280px-Sommerhausen_Friedhof_Grabsteine_760.jpg" alt="バイエルン州ゾマーハウゼンの墓地の墓石。埋葬法は各州が定める" loading="lazy" />
+<figcaption>バイエルン州ゾマーハウゼンの墓地の墓石。埋葬法は各州が定める<span class="credit">GFreihalter, <a href="https://commons.wikimedia.org/wiki/File:Sommerhausen_Friedhof_Grabsteine_760.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **営業法（Gewerbeordnung, GewO）：** 葬祭サービス提供者はGewOに基づきその事業を届け出なければならない。届出手続は連邦レベルでは特定の職業資格を必要とせず、米国の免許モデルと比較して比較的低い参入障壁を生み出している。
 
@@ -131,6 +142,11 @@ Commission v. Austria (Case C-458/08, CJEU Judgment of February 22, 2011)にお�
 **Girard v. France (Application No. 22590/04, Judgment of June 30, 2011)：** 裁判所は、フランス当局による申立人の娘の葬儀手配の取り扱いに関する苦情を審理し、国の葬儀規制枠組みが第8条に基づく家族の権利を適切に保護しているかを検討した。
 
 **Solska and Rybicka v. Poland (Applications Nos. 30491/17 and 31083/17, Judgment of September 20, 2018)：** 裁判所は、ポーランド当局が2010年のスモレンスク航空事故の犠牲者の遺体を再埋葬のために遺族に返還することを拒否した件について第8条違反を認定し、長期にわたる遺体の保持が申立人の私生活および家族生活に対する権利を侵害すると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所(人権宮)" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所(人権宮)<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 競争法
 

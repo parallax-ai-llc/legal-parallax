@@ -4,7 +4,8 @@ name: "Cannibalism Laws: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Human Dignity Law", "Bioethics"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/The_Raft_of_the_Medusa_-_Louvre.jpg/1280px-The_Raft_of_the_Medusa_-_Louvre.jpg"
+imageCredit: "Théodore Géricault, <a href=\"https://commons.wikimedia.org/wiki/File:The_Raft_of_the_Medusa_-_Louvre.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cannibalism"
 lastUpdated: "2026-03-11"
@@ -77,6 +78,11 @@ In the absence of specific cannibalism statutes, U.S. jurisdictions rely on the 
 
 **R v. Dudley and Stephens (1884):** While a British case, this decision profoundly influenced American law on survival cannibalism. After their yacht sank, sailors Thomas Dudley and Edwin Stephens killed and ate cabin boy Richard Parker after 20 days adrift at sea. The Queen's Bench Division rejected the necessity defense, holding that taking an innocent life can never be justified by necessity. This principle was adopted by American courts and remains the prevailing view.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/50/RichardParkerTombstone.jpg" alt="Memorial stone for Richard Parker at Jesus Chapel, Peartree Green, Southampton" loading="lazy" />
+<figcaption>The memorial to cabin boy Richard Parker in Southampton, whose killing at sea led to R v. Dudley and Stephens (1884).<span class="credit">Hethurs ( talk ) 18:11, 22 May 2008 (UTC), <a href="https://commons.wikimedia.org/wiki/File:RichardParkerTombstone.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Jeffrey Dahmer (Wisconsin, 1992):** Perhaps the most notorious American cannibalism case, Jeffrey Dahmer murdered 17 men and boys between 1978 and 1991, consuming portions of several victims. Dahmer was prosecuted for murder rather than cannibalism, as Wisconsin has no specific cannibalism statute. He was convicted of 15 counts of murder and sentenced to fifteen consecutive life terms.
 
 **Albert Fish (New York, 1935):** Fish was convicted of murder and executed for kidnapping and killing 10-year-old Grace Budd, whose remains he partially consumed. His trial raised significant questions about the insanity defense in cases involving cannibalistic behavior.
@@ -95,6 +101,11 @@ Germany has no specific statute criminalizing cannibalism. The legal framework r
 
 The Armin Meiwes case is the most legally significant cannibalism case in modern European jurisprudence. In 2001, Meiwes posted an advertisement on the internet seeking a willing victim to be killed and consumed. Bernd Jürgen Brandes responded, and on March 9, 2001, traveled to Meiwes's home in Rotenburg, where Meiwes killed him with his consent and consumed portions of his body over the following months.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Landgericht_Kassel.jpg/1280px-Landgericht_Kassel.jpg" alt="Regional Court building in Kassel, Germany" loading="lazy" />
+<figcaption>The Landgericht Kassel first convicted Armin Meiwes of manslaughter in 2004 before the verdict was overturned on appeal.<span class="credit">Gerd Fahrenhorst, <a href="https://commons.wikimedia.org/wiki/File:Landgericht_Kassel.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **First Trial (LG Kassel, 2004):** The Landgericht Kassel convicted Meiwes of Totschlag (manslaughter, Section 212 StGB) rather than Mord (murder, Section 211 StGB), sentencing him to eight years and six months' imprisonment. The court reasoned that the victim's consent, while not a defense, negated the "base motives" (niedrige Beweggründe) element required for murder under Section 211.
 
 **BGH Appeal (BGH 2 StR 35/05, 2005):** The Bundesgerichtshof reversed the manslaughter conviction and remanded for retrial, holding that the lower court had erred in its analysis of the murder elements. The BGH held that killing for the purpose of sexual gratification (the court found that Meiwes was sexually motivated) constitutes killing "to satisfy sexual desire" (zur Befriedigung des Geschlechtstriebs), which is an enumerated murder element under Section 211.
@@ -109,6 +120,11 @@ The Armin Meiwes case is the most legally significant cannibalism case in modern
 | Sexual motivation | Killing to satisfy sexual desire constitutes Mord under Section 211 |
 | Cannibalism as motive | Not separately analyzed; subsumed under sexual motivation |
 | Section 216 (killing on request) | Court rejected application; victim's "request" to be killed does not reduce to Tötung auf Verlangen |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Federal Court of Justice building in Karlsruhe" loading="lazy" />
+<figcaption>The Bundesgerichtshof in Karlsruhe held in 2005 (2 StR 35/05) that Meiwes's killing satisfied the elements of murder under Section 211 StGB.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Killing on Request (Tötung auf Verlangen)
 
@@ -127,6 +143,11 @@ In addition to homicide charges, the desecration or abuse of a corpse -- includi
 ### European Court of Human Rights
 
 While no ECHR case has directly addressed cannibalism, the Court's jurisprudence establishes several principles relevant to the legal treatment of cannibalism:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Strasbourg Court's rulings in Pretty v. United Kingdom and Laskey, Jaggard and Brown v. United Kingdom limit the role of consent in cases of serious bodily harm.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Article 2 -- Right to Life:** The right to life under Article 2 imposes both negative obligations (states must not arbitrarily take life) and positive obligations (states must protect life). In Pretty v. United Kingdom (Application No. 2346/02, 2002), the Court held that Article 2 cannot be interpreted as conferring a right to die, and that states are not obligated to permit assisted suicide. By extension, consent to being killed for the purpose of cannibalism would not create a right under Article 2 that states must respect.
 

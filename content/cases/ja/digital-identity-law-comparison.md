@@ -4,7 +4,8 @@ name: "デジタルアイデンティティ規制：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "プライバシーとアイデンティティ"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Neuer_deutscher_Personalausweis_ab_1._November_2010%2C_Vorderseite_%28Muster%29.jpg"
+imageCredit: "Bundesministerium des Innern (Berlin), <a href=\"https://commons.wikimedia.org/wiki/File:Neuer_deutscher_Personalausweis_ab_1._November_2010,_Vorderseite_(Muster).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Digital_identity"
 lastUpdated: "2026-03-16"
@@ -58,6 +59,11 @@ lastUpdated: "2026-03-16"
 - **憲法裁判所RRN判決（2015年、2011헌마731）：** 憲法裁判所は、RRNシステムに対する適切な保護措置の確立を怠った政府の不作為が、情報自己決定権（정보자기결정권）という憲法上の権利を侵害すると判示し、国会に対し民間事業者によるRRN収集を制限する法律の制定を命じた。この画期的判決は2014年のPIPA改正につながり、韓国のデジタルアイデンティティ政策を根本的に変容させた。
 - **韓国警察庁顔認識捜査（2024年）：** 個人情報保護委員会は、韓国警察庁が公共イベントで顔認識識別システムを導入した件を調査し、同システムの生体データ処理がPIPA第23条に基づく十分な法的根拠を欠くと判断し、群衆監視のためのリアルタイム顔認識の停止を命じた。
 - **モバイル通信事業者身分確認データ漏洩（2023年）：** 個人情報保護委員会は、1,800万加入者の氏名、RRN、電話番号を含む身分確認記録が漏洩したデータ侵害について、LG U+に対して68億ウォン（約510万米ドル）の罰金を科した。これは当時の韓国データ保護史上最大の罰金であった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="2015年の住民登録番号制度に関する決定で個人情報自己決定権を根拠とした韓国憲法裁判所" loading="lazy" />
+<figcaption>2015年の住民登録番号制度に関する決定で個人情報自己決定権を根拠とした韓国憲法裁判所<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 米国
 
@@ -125,6 +131,11 @@ lastUpdated: "2026-03-16"
 - **BSI Smart-eIDセキュリティ評価（2024年）：** BSIはSmart-eIDソリューション（物理的カードを必要とせず、スマートフォンのセキュアエレメントにeID資格情報を保存する方式）のセキュリティ評価を実施し、eIDASに基づく「substantial（実質的）」保証レベルで認証するとともに、「high（高）」保証を達成するための条件を特定した。
 - **ハンブルクデータ保護機関ビデオ身分確認判決（2023年）：** ハンブルクデータ保護委員は、銀行および通信事業者が遠隔身分確認に使用するビデオ身分確認手続き（VideoIdent）がGDPRの透明性およびデータ最小化要件に準拠しなければならないと判示し、確認取引後の完全なビデオ録画の保持を禁止した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="国勢調査判決（1983年）で情報自己決定権を導いたドイツ連邦憲法裁判所" loading="lazy" />
+<figcaption>国勢調査判決（1983年）で情報自己決定権を導いたドイツ連邦憲法裁判所<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU枠組み
 
 ### 条約の条文
@@ -151,12 +162,22 @@ lastUpdated: "2026-03-16"
   - **第25条――設計によるデータ保護：** デジタルアイデンティティシステムが設計段階からデータ保護原則（最小化、目的制限、保存制限）を実施することを要求する。
   - **第35条――データ保護影響評価：** 識別目的での生体データの処理は義務的なDPIA要件を発動させる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Berlaymont_EU_Building-Brussels.jpg/1280px-Berlaymont_EU_Building-Brussels.jpg" alt="eIDAS 2.0に基づく欧州デジタルIDウォレットを提案したブリュッセルの欧州委員会" loading="lazy" />
+<figcaption>eIDAS 2.0に基づく欧州デジタルIDウォレットを提案したブリュッセルの欧州委員会<span class="credit">acediscovery, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_EU_Building-Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 主要判例および決定
 
 - **S. and Marper v. United Kingdom（欧州人権裁判所、大法廷、2008年）：** 一律的な生体データ保持が第8条ECHRに違反すると判示した画期的判決であり、国家アイデンティティデータベースの設計に直接的な影響を与える。
 - **CJEU, Joined Cases C-511/18, C-512/18 and C-520/18, La Quadrature du Net (2020)：** EU司法裁判所は、アイデンティティに紐づけられたメタデータの一般的かつ無差別的な保持がEU基本権を侵害すると判示し、デジタルアイデンティティ取引のログ記録に適用される原則を確立した。
 - **CJEU, Case C-205/21, Ministerstvo na vatreshnite raboti (2023)：** EU司法裁判所は、警察による生体識別データベースの使用条件について判示し、アクセスは真正かつ現在のまたは予見可能な重大な脅威の場合に限定され、比例的であり、司法上または独立した審査に服さなければならないとした。
 - **EDPBのEUDIウォレットに関する意見（2024年）：** 欧州データ保護会議はEUDIウォレットの実施法に関する意見を採択し、強力な非連結性（ウォレット取引の相関関係の防止）、各開示に対するユーザーの同意、およびウォレットプロバイダーによる集中的な取引ログ記録の禁止の必要性を強調した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

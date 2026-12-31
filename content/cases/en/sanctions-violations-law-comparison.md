@@ -4,7 +4,8 @@ name: "Sanctions Violations: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "International Trade", "Foreign Policy"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/United_States_Treasury_Building.JPG/1280px-United_States_Treasury_Building.JPG"
+imageCredit: "Rchuon24, <a href=\"https://commons.wikimedia.org/wiki/File:United_States_Treasury_Building.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/International_sanctions"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Sanctions violations — the breach of economic restrictions imposed by governme
 ### Legal Framework
 
 South Korea's sanctions regime is anchored by three principal statutes operating in tandem. The Foreign Trade Act (대외무역법) governs export and import controls on strategic items and dual-use goods, particularly those related to weapons of mass destruction and their delivery systems. The Foreign Exchange Transactions Act (외국환거래법) provides the legal basis for implementing financial sanctions, including asset freezes and restrictions on capital movements. The Act on Prohibition Against the Financing of Terrorism and Proliferation of Weapons of Mass Destruction (공중 등 협박목적 및 대량살상무기확산을 위한 자금조달행위의 금지에 관한 법률) addresses the financing dimensions of sanctions enforcement.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Korea_Coast_Guard_1005.jpg/1280px-Korea_Coast_Guard_1005.jpg" alt="A Korea Coast Guard patrol vessel; maritime interdiction is central to enforcing sanctions on North Korea." loading="lazy" />
+<figcaption>A Korea Coast Guard patrol vessel; maritime interdiction is central to enforcing sanctions on North Korea.<span class="credit">95016maphack, <a href="https://commons.wikimedia.org/wiki/File:Korea_Coast_Guard_1005.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 **Strategic Items and Export Controls:** Under the Foreign Trade Act, the export, import, transit, brokering, or transshipment of "strategic items" — goods, technologies, and software designated by presidential decree as having potential weapons-of-mass-destruction or conventional-weapons applications — requires prior authorization from the Minister of Trade, Industry and Energy. The Strategic Items Control System is operated through the Korea Strategic Trade Institute (KOSTI), which maintains the national strategic items list aligned with international control regimes including the Wassenaar Arrangement, the Nuclear Suppliers Group (NSG), the Australia Group, and the Missile Technology Control Regime (MTCR).
 
@@ -71,6 +77,11 @@ The Korean government has undertaken significant modernization of its sanctions 
 The United States possesses the most extensive and aggressively enforced sanctions regime in the world, leveraging the dominance of the US dollar in international finance and the centrality of US financial institutions to global commerce. The legal architecture rests on several interlocking statutes:
 
 **International Emergency Economic Powers Act (IEEPA), 50 U.S.C. §§ 1701–1706:** IEEPA is the primary statutory authority under which the President imposes economic sanctions in response to "unusual and extraordinary threats" to national security, foreign policy, or the economy originating wholly or substantially outside the United States. The President must declare a national emergency under the National Emergencies Act (50 U.S.C. §§ 1601–1651) before exercising IEEPA authorities. Once a national emergency is declared, IEEPA grants the President broad powers to regulate, prohibit, or block transactions involving property in which a foreign country or national has an interest.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg" alt="The Department of Justice headquarters in Washington, D.C., which prosecutes willful sanctions violations under IEEPA." loading="lazy" />
+<figcaption>The Department of Justice headquarters in Washington, D.C., which prosecutes willful sanctions violations under IEEPA.<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Trading with the Enemy Act (TWEA), 50 U.S.C. App. §§ 1–44:** Originally enacted in 1917, TWEA now applies principally to the comprehensive embargo on Cuba, which predates IEEPA.
 
@@ -164,6 +175,11 @@ The Federal Office for Economic Affairs and Export Control (Bundesamt für Wirts
 ### EU Legal Framework
 
 The European Union imposes sanctions (referred to as "restrictive measures" in EU terminology) through a two-step process. The Council of the European Union adopts Common Foreign and Security Policy (CFSP) decisions establishing the political framework, followed by Council Regulations that implement the measures with binding legal force across all member states. EU sanctions may implement UN Security Council resolutions or constitute autonomous EU measures.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights. In Nada v. Switzerland (2012) it reviewed a travel ban imposed to implement UN sanctions." loading="lazy" />
+<figcaption>Courtroom of the European Court of Human Rights. In Nada v. Switzerland (2012) it reviewed a travel ban imposed to implement UN sanctions.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Types of EU Restrictive Measures:**
 - Asset freezes and economic resource restrictions

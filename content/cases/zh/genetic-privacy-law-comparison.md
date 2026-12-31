@@ -4,7 +4,8 @@ name: "基因隐私：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["隐私法", "生命伦理", "医疗卫生法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/DNA_sequencing.jpg/1280px-DNA_sequencing.jpg"
+imageCredit: "Linda Bartlett (Photographer), <a href=\"https://commons.wikimedia.org/wiki/File:DNA_sequencing.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Genetic_privacy"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 美国通过联邦和州法律的组合提供基因隐私保护，但覆盖范围存在显著空白。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/H.R._493_-_Genetic_Information_Nondiscrimination_Act_%28GINA%29_%2827946508696%29.jpg/1280px-H.R._493_-_Genetic_Information_Nondiscrimination_Act_%28GINA%29_%2827946508696%29.jpg" alt="2008年5月，乔治·W·布什总统签署《遗传信息非歧视法》（GINA）。" loading="lazy" />
+<figcaption>2008年5月，乔治·W·布什总统签署《遗传信息非歧视法》（GINA）。<span class="credit">National Human Genome Research Institute (NHGRI) from Bethesda, MD, USA, <a href="https://commons.wikimedia.org/wiki/File:H.R._493_-_Genetic_Information_Nondiscrimination_Act_(GINA)_(27946508696).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **《基因信息非歧视法》（GINA, 42 U.S.C. Section 2000ff, 2008年）：**GINA在两个领域禁止基因歧视：
 
@@ -120,6 +126,11 @@ GDPR第4条第13款将基因数据定义为"与自然人的遗传或获得的遗
 
 在S. and Marper v. United Kingdom案（申请号30562/04和30566/04，大审判庭2008年12月4日判决）中，欧洲人权法院确立了里程碑式的基因隐私保护。法院一致认定，英国对被逮捕但未被定罪者的DNA档案、细胞样本和指纹进行全面且不加区分的保留违反了ECHR第8条。主要裁定：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="在S.和Marper诉英国案（2008年）中认定无限期保存DNA档案违反第8条的欧洲人权法院。" loading="lazy" />
+<figcaption>在S.和Marper诉英国案（2008年）中认定无限期保存DNA档案违反第8条的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - DNA档案包含关于个人及其民族来源的重要信息，构成第8条下的合法利益。
 - 全面保留制度与其合法目的（犯罪预防）不成比例，因为它未区分已定罪者和未定罪者。
 - 尽管被宣判无罪仍被作为嫌疑人对待的污名化效果加强了不成比例性的认定。
@@ -129,6 +140,11 @@ GDPR第4条第13款将基因数据定义为"与自然人的遗传或获得的遗
 ### 《奥维耶多公约》（1997年）
 
 《人权与生物医学公约》（CETS No. 164）在若干条款中涉及基因隐私：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="1997年通过《奥维多公约》的欧洲委员会总部——斯特拉斯堡欧洲宫。" loading="lazy" />
+<figcaption>1997年通过《奥维多公约》的欧洲委员会总部——斯特拉斯堡欧洲宫。<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 - **第11条：**禁止基于遗传特征对个人进行歧视。
 - **第12条：**将预测性基因检测限于健康目的或与健康相关的科学研究，须提供适当的基因咨询。

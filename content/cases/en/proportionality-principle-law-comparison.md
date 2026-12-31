@@ -4,7 +4,8 @@ name: "Proportionality Principle: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Constitutional Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Statua_Iustitiae.jpg"
+imageCredit: "Deval Kulshrestha, <a href=\"https://commons.wikimedia.org/wiki/File:Statua_Iustitiae.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Proportionality_(law)"
 lastUpdated: "2026-03-16"
@@ -50,6 +51,11 @@ The Constitutional Court has developed a four-step proportionality analysis clos
 
 **Constitutional Court Decision 89Hun-Ka95 (1990):** The Court's early application of proportionality struck down a National Security Act provision criminalizing praise or sympathy for anti-state organizations, holding that the provision was overbroad and failed the least restrictive means test.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="The Constitutional Court of Korea in Jae-dong, Seoul." loading="lazy" />
+<figcaption>The Constitutional Court of Korea in Jae-dong, Seoul.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **Constitutional Court Decision 2002Hun-Ma518 (2004):** The Court struck down the prohibition on door-to-door campaigning during elections, applying the four-step test and finding that a blanket prohibition failed the least restrictive means requirement when less restrictive alternatives (time/place/manner restrictions) could achieve the legislative purpose.
 
 **Constitutional Court Decision 2009Hun-Ma256 (2012) (Internet Real-Name System):** The Court struck down the mandatory internet real-name verification system, holding that while the purpose of reducing online defamation was legitimate, the comprehensive restriction on anonymous expression failed the proportionality test because less restrictive means existed and the chilling effect on free expression outweighed the modest benefits in reducing defamation.
@@ -65,6 +71,11 @@ Article 37(2)'s prohibition on violation of the "essential aspect" of rights fun
 ### The Tiered Scrutiny System
 
 Unlike the proportionality approach, the United States employs a categorical system of judicial review:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The United States Supreme Court Building in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Strict Scrutiny:** Applied when government action infringes a fundamental right (speech, religion, voting, interstate travel) or employs a suspect classification (race, national origin, alienage). The government must demonstrate that the measure serves a compelling governmental interest and is narrowly tailored to achieve that interest. Strict scrutiny is described as "strict in theory and fatal in fact," though the Court has occasionally upheld measures under this standard (Grutter v. Bollinger, 539 U.S. 306 (2003); Korematsu v. United States, 323 U.S. 214 (1944), now discredited).
 
@@ -110,6 +121,11 @@ The German proportionality principle (Verhältnismäßigkeitsgrundsatz) is not e
 
 **Apothekenurteil (BVerfGE 7, 377, 1958):** The foundational proportionality case. The Court struck down a Bavarian statute restricting the establishment of new pharmacies, holding that the restriction on occupational freedom (Article 12 GG) failed the proportionality test. The Court developed the Stufentheorie (three-step theory) for occupational freedom, distinguishing between regulations of how an occupation is practiced (lowest scrutiny), subjective admission requirements (intermediate), and objective admission requirements (highest scrutiny).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="The Federal Constitutional Court of Germany (Bundesverfassungsgericht) in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Constitutional Court of Germany (Bundesverfassungsgericht) in Karlsruhe.<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Lüth (BVerfGE 7, 198, 1958):** While primarily a free expression case establishing the objective order of values (objektive Wertordnung), Lüth employed proportionality reasoning in assessing whether a civil court's injunction against a boycott call disproportionately restricted freedom of expression.
 
 **Cannabis Decision (BVerfGE 90, 145, 1994):** The Court upheld the criminalization of cannabis possession but held that prosecution of minor possession for personal use would violate proportionality, requiring prosecutorial discretion (Einstellung) for small quantities. This decision illustrates proportionality's capacity to produce nuanced outcomes short of full invalidation.
@@ -135,6 +151,11 @@ The ECHR's qualified rights (Articles 8-11) follow a three-part test:
 2. **Legitimate Aim:** The interference must pursue one of the enumerated aims (e.g., national security, public safety, protection of health or morals, protection of rights of others).
 3. **Necessary in a Democratic Society:** The interference must correspond to a "pressing social need" and be proportionate to the legitimate aim pursued.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Margin of Appreciation
 
 The margin of appreciation doctrine, first articulated in Handyside v. United Kingdom (Application No. 5493/72, 1976), grants member states varying degrees of deference in determining whether an interference is "necessary in a democratic society":
@@ -155,6 +176,11 @@ The margin of appreciation doctrine, first articulated in Handyside v. United Ki
 ### EU Law Proportionality
 
 EU law applies proportionality in multiple contexts:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="The Court of Justice of the European Union in Luxembourg." loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg.<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Article 52(1) EU Charter:** "Any limitation on the exercise of the rights and freedoms recognised by this Charter must be provided for by law and respect the essence of those rights and freedoms. Subject to the principle of proportionality, limitations may be made only if they are necessary and genuinely meet objectives of general interest recognised by the Union or the need to protect the rights and freedoms of others."
 

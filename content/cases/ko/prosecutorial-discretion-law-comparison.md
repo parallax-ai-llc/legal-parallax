@@ -4,7 +4,8 @@ name: "검찰 재량권: 관할권 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["형사소송법", "헌법", "법조윤리"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg"
+imageCredit: "APK, <a href=\"https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prosecutorial_discretion"
 lastUpdated: "2026-03-11"
@@ -70,6 +71,11 @@ lastUpdated: "2026-03-11"
 
 **United States v. Armstrong, 517 U.S. 456 (1996):** 대법원은 검찰의 기소 결정에 대한 "광범위한 재량"을 재확인하며, 선택적 기소에 이의를 제기하는 피고인은 차별적 효과와 차별적 목적을 모두 입증해야 한다고 판시했다 -- 이는 법원이 충족이 거의 불가능하다고 판단한 기준이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Wayte v. United States, 470 U.S. 598 (1985):** 대법원은 기소 결정이 "사법 심사에 특히 부적합"하며, 헌법 위반의 증거가 없는 한 법원이 기소 결정의 이유를 심사해서는 안 된다고 판시했다.
 
 ### 유죄답변 합의
@@ -132,6 +138,11 @@ StPO 제152조 제2항: "법률에 달리 규정된 경우를 제외하고, [검
 - 새로운 사실이 드러나면 법원은 구속되지 않음
 - 피고인의 자백은 자발적이어야 함
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="카를스루에의 독일 연방헌법재판소." loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소.<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 BVerfGE 133, 168(2013)에서 연방헌법재판소는 제257c조의 합헌성을 인정하면서도 엄격한 조건을 부과하여, 실무에서 법적 요건으로부터의 광범위한 이탈(특히 기록 외 합의)이 위헌이라고 판시했다.
 
 ### 기소강제절차(Klageerzwingungsverfahren)
@@ -147,6 +158,11 @@ StPO 제172조 제2항에 따라, 피해자는 검찰의 불기소 결정에 대
 ### 적극적 의무 교리
 
 ECHR는 주로 중대 범죄에 대한 수사 및 기소의 적극적 의무를 통해 검찰 재량권을 다루어왔다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Osman v. United Kingdom, Application No. 23452/94, 1998년 10월 28일 판결:** 재판소는 제2조(생명권)가 가해자의 효과적 기소를 요구할 수 있다고 확립했으나, 모든 개별 사건에서 기소를 요구하지는 않는다.
 

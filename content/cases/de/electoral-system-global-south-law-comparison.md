@@ -4,7 +4,8 @@ name: "Wahlsysteme: Rechtsvergleich des Globalen Südens"
 date: "2026-03-17"
 nationality: "Globaler Süden"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Wahlrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Polling_Station_Indonesia_2019.jpg/1280px-Polling_Station_Indonesia_2019.jpg"
+imageCredit: "Davidelit, <a href=\"https://commons.wikimedia.org/wiki/File:Polling_Station_Indonesia_2019.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Electoral_system"
 lastUpdated: "2026-03-17"
@@ -30,6 +31,11 @@ Wahlsysteme im Globalen Süden operieren unter Bedingungen enormer demografische
 ### Das Wahlsystem der Volkskongresse
 
 Chinas Wahlsystem beruht auf dem Prinzip des demokratischen Zentralismus (民主集中制, minzhu jizhongzhi), wobei direkte Wahlen nur auf der Kreis-/Bezirksebene (县/区) und der Gemeindeebene (乡/镇) stattfinden, während alle höheren Volkskongresse indirekt vom Kongress der jeweils nächstniedrigeren Ebene gewählt werden.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Great_Hall_of_the_People_Beijing_China.jpg/1280px-Great_Hall_of_the_People_Beijing_China.jpg" alt="Die Große Halle des Volkes in Peking, Tagungsort des Nationalen Volkskongresses." loading="lazy" />
+<figcaption>Die Große Halle des Volkes in Peking, Tagungsort des Nationalen Volkskongresses.<span class="credit">Philip Nalangan, <a href="https://commons.wikimedia.org/wiki/File:Great_Hall_of_the_People_Beijing_China.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Wahlgesetz des NVK und der lokalen Volkskongresse (全国人民代表大会和地方各级人民代表大会选举法, erstmals 1953 erlassen, aktuelle Fassung 2020):**
 
@@ -98,6 +104,11 @@ Südafrika verwendet ein System der geschlossenen Listen-Verhältniswahl für di
 
 Brasilien war weltweit führend im elektronischen Wählen, indem es 1996 die urna eletronica (elektronische Wahlurne, ein DRE-System -- Direct Recording Electronic) für Kommunalwahlen einführte und sie für die Wahlen 2000 landesweit einsetzte.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Urna_eletr%C3%B4nica_brasileira_UE2020.jpg/1280px-Urna_eletr%C3%B4nica_brasileira_UE2020.jpg" alt="Eine brasilianische Wahlmaschine (urna eletrônica), Modell 2020." loading="lazy" />
+<figcaption>Eine brasilianische Wahlmaschine (urna eletrônica), Modell 2020.<span class="credit">TSE - Tribunal Superior Eleitoral, <a href="https://commons.wikimedia.org/wiki/File:Urna_eletr%C3%B4nica_brasileira_UE2020.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Die Urna Eletronica:** Entwickelt vom TSE in Partnerschaft mit brasilianischen Technologiefirmen, ist die urna ein eigenständiges elektronisches Gerät (nicht mit dem Internet verbunden) mit einer numerischen Tastatur. Die Wähler geben die Nummer des Kandidaten ein, sehen das Foto und die Partei des Kandidaten auf dem Bildschirm und bestätigen ihre Stimme. Bei Schließung der Wahllokale erstellt jede urna eine gedruckte Zusammenfassung (Boletim de Urna, BU) der Ergebnisse, die öffentlich ausgehängt und an das Auszählungssystem des TSE übermittelt wird.
 
 **Wahljustiz:** Brasiliens Wahljustiz ist ein verfassungsmäßig eigenständiger Zweig (Art. 118-121), der den TSE (7 Mitglieder, darunter 3 STF-Minister, 2 STJ-Minister und 2 vom Präsidenten ernannte Anwälte), 27 Tribunais Regionais Eleitorais (TREs, einer pro Bundesstaat), Wahlrichter und Wahljunten umfasst. Dieses integrierte System übt sowohl administrative (Organisation von Wahlen) als auch judizielle (Beilegung von Streitigkeiten) Funktionen aus.
@@ -109,6 +120,11 @@ Brasilien war weltweit führend im elektronischen Wählen, indem es 1996 die urn
 ### Mexiko: Das INE und institutionelle Unabhängigkeit
 
 Mexikos Instituto Nacional Electoral (INE, 2014 vom IFE umbenannt) ist ein autonomes verfassungsmäßiges Organ (Art. 41) mit einem Generalrat aus 11 Bürgerräten, die gestaffelte neunjährige Amtszeiten ausüben, gewählt von der Abgeordnetenkammer durch eine Zweidrittelmehrheit.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Sede_central_del_Instituto_Nacional_Electoral.jpg/1280px-Sede_central_del_Instituto_Nacional_Electoral.jpg" alt="Die Zentrale des mexikanischen Nationalen Wahlinstituts (INE) in Mexiko-Stadt." loading="lazy" />
+<figcaption>Die Zentrale des mexikanischen Nationalen Wahlinstituts (INE) in Mexiko-Stadt.<span class="credit">ProtoplasmaKid, <a href="https://commons.wikimedia.org/wiki/File:Sede_central_del_Instituto_Nacional_Electoral.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Gemischtes Wahlsystem:** Mexikos Abgeordnetenkammer (500 Mitglieder) verwendet ein gemischtes System: 300 Abgeordnete werden per FPTP in Einzelwahlkreisen gewählt und 200 per geschlossener Listen-VW in fünf regionalen Mehrpersonenwahlkreisen. Der Senat (128 Mitglieder) verwendet ein System, das Mehrheits-, erste Minderheits- und VW-Sitze kombiniert.
 
@@ -124,6 +140,11 @@ Kolumbiens Friedensabkommen von 2016 mit der FARC (Fuerzas Armadas Revolucionari
 
 An den indonesischen Wahlen 2024 nahmen etwa 204 Millionen wahlberechtigte Wähler teil, die gleichzeitig Stimmen für den Präsidenten, 580 Sitze des DPR (nationale Legislative), 136 Sitze des DPD (Regionaler Vertretungsrat) und Tausende von Provinz- und Bezirks-/Stadtparlamentssitzen abgaben, alles am selben Tag mit Papierstimmzetteln und manueller Auszählung.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/2019_Indonesian_legislative_ballot_-_size_comparison.jpg/1280px-2019_Indonesian_legislative_ballot_-_size_comparison.jpg" alt="Stimmzettel der indonesischen Gesamtwahlen 2019 im Größenvergleich." loading="lazy" />
+<figcaption>Stimmzettel der indonesischen Gesamtwahlen 2019 im Größenvergleich.<span class="credit">Komisi Pemilihan Umum, <a href="https://commons.wikimedia.org/wiki/File:2019_Indonesian_legislative_ballot_-_size_comparison.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Offene Listen-Verhältniswahl:** Im Anschluss an die Entscheidung des Verfassungsgerichts Nr. 22-24/PUU-VI/2008, die das geschlossene Listensystem als Verletzung der Wählersouveränität für nichtig erklärte, verwendet Indonesien die offene Listen-VW für den DPR. Die Wähler können entweder eine Partei oder einen bestimmten Kandidaten auf der Parteiliste wählen. Ein Kandidat, der Stimmen erhält, die 100 % des BPP (Bilangan Pembagi Pemilih, Sitzquote berechnet als gesamte gültige Stimmen geteilt durch verfügbare Sitze im Wahlkreis) entsprechen oder übersteigen, wird unabhängig von seiner Listenposition gewählt.
 
 **Präsidentschaftsschwelle:** Artikel 222 des Gesetzes Nr. 7/2017 über allgemeine Wahlen verlangt, dass Präsidentschaftskandidaten von politischen Parteien oder Koalitionen nominiert werden, die mindestens 20 % der DPR-Sitze oder 25 % der gültigen Stimmen bei der vorangegangenen Wahl halten. Das Verfassungsgericht bestätigte diese Schwelle in der Entscheidung Nr. 53/PUU-XV/2017 und befand, dass sie nicht das verfassungsmäßige Recht auf Beteiligung an der Regierung verletze.
@@ -133,6 +154,11 @@ An den indonesischen Wahlen 2024 nahmen etwa 204 Millionen wahlberechtigte Wähl
 ### Philippinen: Automatisierte Wahlen
 
 Die Philippinen vollzogen den Übergang zu automatisierten Wahlen durch RA 8436 (1997) und RA 9369 (2007). Das System verwendet die OMR-Technologie (Optical Mark Reader): Wähler schattieren Ovale auf Papierstimmzetteln, die in Vote Counting Machines (VCMs, früher PCOS -- Precinct Count Optical Scan -- Maschinen) eingespeist werden, die die Stimmen elektronisch lesen und auszählen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/COMELEC_Smartmatic_VCM_Demo_SM_Marikina_subo_%28Marcos_Highway%2C_Marikina%3B_04-22-2022%29.jpg/1280px-COMELEC_Smartmatic_VCM_Demo_SM_Marikina_subo_%28Marcos_Highway%2C_Marikina%3B_04-22-2022%29.jpg" alt="Vorführung einer Stimmenzählmaschine durch die COMELEC vor den philippinischen Wahlen 2022." loading="lazy" />
+<figcaption>Vorführung einer Stimmenzählmaschine durch die COMELEC vor den philippinischen Wahlen 2022.<span class="credit">Patrickroque01, <a href="https://commons.wikimedia.org/wiki/File:COMELEC_Smartmatic_VCM_Demo_SM_Marikina_subo_(Marcos_Highway,_Marikina;_04-22-2022).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **COMELEC:** Die Wahlkommission besteht aus einem Vorsitzenden und sechs Kommissaren, die vom Präsidenten aus einer vom JBC erstellten Liste ernannt werden und siebenjährige Amtszeiten ohne Wiederernennung ausüben. COMELEC hat verfassungsmäßige Befugnis, alle Wahlgesetze durchzusetzen und zu verwalten und Wahlfälle zu entscheiden (mit Ausnahme von Wettbewerben um den Präsidenten, Vizepräsidenten, die Senatoren und die Mitglieder des Repräsentantenhauses, die jeweils vom Presidential Electoral Tribunal, vom Senate Electoral Tribunal und vom House of Representatives Electoral Tribunal entschieden werden).
 

@@ -4,7 +4,8 @@ name: "相続税・贈与税：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["租税法", "相続法", "資産移転規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/IRS_Building.jpg/1280px-IRS_Building.jpg"
+imageCredit: "Reynolds, <a href=\"https://commons.wikimedia.org/wiki/File:IRS_Building.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Estate_tax_in_the_United_States"
 lastUpdated: "2026-03-11"
@@ -58,6 +59,11 @@ lastUpdated: "2026-03-11"
 ### サムスンの事業承継事例
 
 2020年10月25日のサムスングループ李健熙会長の死去に伴い、推定26兆ウォン超の遺産に対して史上最高額の相続税が課税された。後継者の李在鎔を含む李一族には約12兆ウォン（約100億ドル）の相続税が課税され、5年分割での納付が認められた。納税資金を確保するため、一族は相当数の美術コレクションを国立美術館に寄贈し、サムスン株を担保として差し入れた。この事件は、韓国の相続税率が過度に高く事業承継計画を阻害しているかどうかについての国民的議論を再燃させた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Lee_Kun-Hee.jpg" alt="2020年の死去により韓国史上最大の相続税をもたらしたサムスンの李健熙会長。" loading="lazy" />
+<figcaption>2020年の死去により韓国史上最大の相続税をもたらしたサムスンの李健熙会長。<span class="credit">Republic of Korea, <a href="https://commons.wikimedia.org/wiki/File:Lee_Kun-Hee.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 2024年改革提案
 
@@ -143,11 +149,21 @@ GST税は世代を飛ばす移転（例：祖父母から孫）に対して一�
 
 連邦憲法裁判所（BVerfG）は2014年12月17日の画期的判決（1 BvL 21/12）において、当時の事業資産免除が過度に広範であるとして部分的に違憲と判断し、これにより給与支払額および保有期間の要件を導入した現行制度への2016年改革がもたらされた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="カールスルーエのドイツ連邦憲法裁判所。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### EUの自由移動に対する制約
 
 EUは相続税・贈与税の調和を図っていないが、EU司法裁判所は資本の自由移動（TFEU第63条）を阻害する加盟国の相続税規定を制約する重要な判例法を発展させてきた：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Mattner（C-510/08、2010年）：** ドイツが居住者に40万ユーロの控除を認める一方、非居住者にはわずか2,000ユーロの贈与税控除しか認めない規定が、資本の自由移動に違反すると判示された。
 
@@ -160,6 +176,11 @@ EUは相続税・贈与税の調和を図っていないが、EU司法裁判所�
 ### ECHR判例法
 
 欧州人権裁判所は一般に、第1議定書第1条に基づき相続課税について国家に広い評価の余地を認めてきた：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれるストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれるストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Burden v. United Kingdom（Application No. 13378/05、大法廷、2008年）：** 2人の高齢姉妹が、英国が配偶者の相続税免除を同居する兄弟姉妹に適用することを拒否したことに異議を申し立てた。大法廷は15対2で、婚姻は根本的に異なる法的関係を構成するため、配偶者と兄弟姉妹の取扱いの差は正当であると判示した。
 

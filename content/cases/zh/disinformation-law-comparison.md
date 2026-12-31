@@ -4,7 +4,8 @@ name: "虚假信息监管：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["媒体法", "选举法", "数字治理"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/A_stack_of_newspapers_%28cropped%29.jpg"
+imageCredit: "Daniel R. Blume from Orange County, California, USA, <a href=\"https://commons.wikimedia.org/wiki/File:A_stack_of_newspapers_(cropped).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Disinformation"
 lastUpdated: "2026-03-11"
@@ -120,6 +121,11 @@ DSA（Regulation 2022/2065）主要通过其系统性风险框架处理虚假信
 
 **第36条（危机应对）：**在影响公共安全或公共健康的特殊情况下（例如疫情、武装冲突），欧盟委员会可以要求VLOPs采取紧急行动。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg" alt="欧盟委员会总部——布鲁塞尔贝尔莱蒙大厦" loading="lazy" />
+<figcaption>欧盟委员会总部——布鲁塞尔贝尔莱蒙大厦<span class="credit">EmDee, <a href="https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 《虚假信息行为准则》加强版（2022年）
 
 2022年加强版行为准则由44个签署方签署，包括主要平台和广告商，在DSA框架下建立了共同监管机制。主要承诺包括：
@@ -146,6 +152,11 @@ Regulation (EU) 2024/1689（AI法）第50条第4款要求生成深度伪造（�
 **Salov v. Ukraine (Application No. 65518/01, Judgment of September 6, 2005)：**法院认定乌克兰因个人在选举期间散布关于总统候选人的虚假信息而对其定罪违反了ECHR第10条。法院裁定，虽然各国可以限制虚假信息的传播以保护选举诚信，但刑事制裁必须成比例，且"虚假信息"的定义必须足够明确。
 
 **Magyar Kétfarkú Kutya Párt v. Hungary (Application No. 201/17, Grand Chamber Judgment of January 20, 2020)：**大审判庭认定匈牙利对一个运营允许公民拍照和分享废票的移动应用程序的政党进行处罚违反了ECHR第10条。判决强调了数字工具对政治参与的重要性以及选举期间限制措施应当狭窄的必要性。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 健康虚假信息
 
@@ -189,6 +200,11 @@ AI生成虚假信息的出现促使各管辖区产生了趋同的应对措施。
 ### 选举诚信
 
 所有管辖区都承认选举虚假信息是比一般虚假信息需要更强力监管的特别严重问题。韩国的《公职选举法》和欧盟的EDAP专门针对选举相关虚假信息。美国州层面的深度伪造法律主要聚焦于选举场景。德国在选举期间加强关注的同时适用一般性框架。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/2021_storming_of_the_United_States_Capitol_09.jpg/1280px-2021_storming_of_the_United_States_Capitol_09.jpg" alt="受“选举被窃取”虚假说法煽动的2021年1月6日美国国会大厦冲击事件" loading="lazy" />
+<figcaption>受“选举被窃取”虚假说法煽动的2021年1月6日美国国会大厦冲击事件<span class="credit">Tyler Merbler, <a href="https://commons.wikimedia.org/wiki/File:2021_storming_of_the_United_States_Capitol_09.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 时间线
 

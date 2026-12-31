@@ -4,7 +4,8 @@ name: "Staatenimmunität: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Internationales Recht", "Zivilverfahrensrecht", "Staatenimmunität"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Peace_Palace_The_Hague.jpg/1280px-Peace_Palace_The_Hague.jpg"
+imageCredit: "Iamthestig, <a href=\"https://commons.wikimedia.org/wiki/File:Peace_Palace_The_Hague.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_Sovereign_Immunities_Act"
 lastUpdated: "2026-03-11"
@@ -36,9 +37,19 @@ Südkorea verfügt über keinen umfassenden gesetzlichen Rahmen für Staatenimmu
 
 Das Urteil des Obersten Gerichtshofs vom 17. Dezember 1998 (대법원 1998. 12. 17. 선고 97다39216 판결) markierte Koreas formelle Annahme der restriktiven Theorie der Staatenimmunität. Das Gericht entschied, dass fremde Staaten Immunität von koreanischer Gerichtsbarkeit für Handlungen souveräner Natur (주권적 행위) genießen, aber nicht für Handlungen privater oder kommerzieller Natur (사법적/상업적 행위). Der Fall betraf einen Vertragsstreit mit einer ausländischen Regierungseinheit, und das Gericht wandte die Unterscheidung zwischen acta jure imperii und acta jure gestionis im Einklang mit internationalen Tendenzen an.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Der Oberste Gerichtshof Koreas in Seoul-Seocho" loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas in Seoul-Seocho<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Trostfrauenurteil (2021)
 
 Die Entscheidung des Zentralen Bezirksgerichts Seoul vom 8. Januar 2021, die die japanische Regierung verpflichtete, zwölf überlebenden ehemaligen Trostfrauen jeweils 100 Millionen KRW zu zahlen, war eine der umstrittensten Staatenimmunitätsentscheidungen in der jüngeren internationalen Rechtsgeschichte. Das Gericht entschied, dass Japan keine Staatenimmunität zustehe, da die fraglichen Handlungen -- systematische sexuelle Sklaverei -- Verletzungen von jus cogens (zwingenden Normen des Völkerrechts) darstellten, die nicht durch Staatenimmunität abgeschirmt werden könnten. Das Gericht berief sich auf die italienische Ferrini-Rechtsprechung als Präzedenzfall.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Japanese_Embassy_in_Seoul_and_watched_from_behind_a_bronze_statue_of_comfort_women.JPG/1280px-Japanese_Embassy_in_Seoul_and_watched_from_behind_a_bronze_statue_of_comfort_women.JPG" alt="Die Friedensstatue gegenüber der früheren japanischen Botschaft in Seoul (2012)" loading="lazy" />
+<figcaption>Die Friedensstatue gegenüber der früheren japanischen Botschaft in Seoul (2012)<span class="credit">Sakaori, <a href="https://commons.wikimedia.org/wiki/File:Japanese_Embassy_in_Seoul_and_watched_from_behind_a_bronze_statue_of_comfort_women.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 Dasselbe Gericht kam jedoch in einem späteren Fall (21. April 2021) zum gegenteiligen Ergebnis und entschied, dass die Staatenimmunität ähnliche Ansprüche anderer Trostfrauenklägerinnen ausschloss, wodurch eine interne jurisprudentielle Inkonsistenz entstand. Japan weigerte sich, am Verfahren teilzunehmen, und lehnte das Urteil vom Januar 2021 ab.
 
@@ -85,6 +96,11 @@ Der FSIA sieht mehrere aufgezählte Ausnahmen von der Staatenimmunität vor:
 | Bolivarian Republic of Venezuela v. Helmerich & Payne | 2017 | Enteignungsausnahme erfordert nicht triviales Vorbringen |
 | Rubin v. Islamic Republic of Iran | 2018 | Strenge Auslegung der Ausnahmen von der Pfändungsimmunität |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## Deutschland
 
 ### Rechtsrahmen
@@ -101,6 +117,11 @@ Der IGH entschied mit 12 zu 3 Stimmen, dass Italien die Staatenimmunität Deutsc
 
 Nach dem IGH-Urteil erklärte das italienische Verfassungsgericht (Corte Costituzionale, Urteil Nr. 238/2014) das italienische Gesetz zur Umsetzung des IGH-Urteils für verfassungswidrig und bekräftigte erneut die Gerichtsbarkeit der italienischen Gerichte über deutsche Weltkriegsansprüche. Dies erzeugte eine direkte Spannung zwischen IGH-Autorität und italienischem Verfassungsrecht. Deutschland hat keine weitere Durchsetzung des IGH-Urteils gesucht, und die Situation bleibt ungelöst.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Das Bundesverfassungsgericht in Karlsruhe" loading="lazy" />
+<figcaption>Das Bundesverfassungsgericht in Karlsruhe<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Innerstaatliche Anwendung
 
 | Grundsatz | Deutsche Anwendung |
@@ -116,6 +137,11 @@ Nach dem IGH-Urteil erklärte das italienische Verfassungsgericht (Corte Costitu
 ### EGMR-Rechtsprechung
 
 Der EGMR hat die Spannung zwischen Staatenimmunität und Artikel 6 Absatz 1 EMRK (Recht auf Zugang zu einem Gericht) in mehreren wegweisenden Entscheidungen behandelt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Al-Adsani gegen das Vereinigte Königreich (Beschwerde Nr. 35763/97, Urteil der Großen Kammer vom 21. November 2001):** Die Große Kammer entschied mit neun zu acht Stimmen, dass die Gewährung der Staatenimmunität durch das Vereinigte Königreich an Kuwait in einer Zivilklage wegen Folter keine Verletzung von Artikel 6 Absatz 1 darstellte. Das Gericht erkannte an, dass das Recht auf Zugang zu einem Gericht Beschränkungen unterliegen kann, einschließlich solcher, die durch Staatenimmunität auferlegt werden, sofern die Beschränkungen einem legitimen Ziel dienen und verhältnismäßig sind. Die knappe Mehrheit und die starken abweichenden Meinungen (die argumentierten, dass jus-cogens-Normen die Immunität außer Kraft setzen sollten) machten dies zu einer der meistdebattierten EMRK-Entscheidungen.
 

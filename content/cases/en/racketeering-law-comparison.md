@@ -4,7 +4,8 @@ name: "Racketeering: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "RICO", "Organized Crime"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg"
+imageCredit: "OSeveno, <a href=\"https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_931.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Racket_(crime)"
 lastUpdated: "2026-03-11"
@@ -97,6 +98,11 @@ Approximately 33 states and territories have enacted their own RICO or organized
 
 **United States v. Turkette, 452 U.S. 576 (1981):** The Supreme Court held that RICO's definition of "enterprise" encompasses both legitimate and illegitimate organizations. The government need not prove the enterprise had any lawful purpose -- a purely criminal association qualifies.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court, which has shaped the reach of RICO in civil and criminal cases." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which has shaped the reach of RICO in civil and criminal cases.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **H.J. Inc. v. Northwestern Bell Telephone Co., 492 U.S. 229 (1989):** The Court clarified the "pattern" requirement, holding that prosecutors must demonstrate the predicate acts are both related to each other and amount to, or pose a threat of, continued criminal activity. This dual requirement of "relatedness" and "continuity" prevents RICO from reaching isolated criminal acts.
 
 **Boyle v. United States, 556 U.S. 938 (2009):** The Court held that an "associated-in-fact" enterprise need not have a formal hierarchical structure. A group with a common purpose, relationships among members, and sufficient longevity to pursue that purpose qualifies as a RICO enterprise, even without bylaws, regular meetings, or defined roles.
@@ -154,6 +160,11 @@ Under S 129, it is **not necessary** to prove the defendant's personal participa
 
 **BGH, June 2, 2021 (3 StR 61/21 and 3 StR 21/21):** The Bundesgerichtshof (Federal Court of Justice) affirmed the existence of a criminal organization in the context of an illegal hawala banking network that transferred over 356 million euros from Germany to Turkey. The court held that operating an unlicensed financial transfer system with guaranteed anonymity constituted a criminal organization under S 129, even though individual transactions were carried out by different participants.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe.<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BGH decisions on organized drug trafficking:** German courts have applied S 129 in combination with the Narcotics Act (BtMG) to prosecute organized drug trafficking networks, imposing penalties of up to fifteen years when gang-related drug offenses (bandenmassiger Drogenhandel) under S 30a BtMG are established.
 
 ### Asset Forfeiture
@@ -189,6 +200,11 @@ Member states were required to transpose this directive by May 20, 2025.
 - **Europol:** Provides operational and analytical support for cross-border organized crime investigations. Its annual Serious and Organised Crime Threat Assessment (SOCTA) identifies priority crime areas.
 - **Eurojust:** Coordinates judicial cooperation in cross-border cases, facilitating joint investigation teams and mutual legal assistance.
 - **European Public Prosecutor's Office (EPPO):** Since June 2021, the EPPO has authority to investigate and prosecute crimes affecting the EU's financial interests, including fraud and money laundering with organized crime dimensions.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Eurojust-building-2017.jpg" alt="Eurojust headquarters in The Hague, which coordinates cross-border prosecutions." loading="lazy" />
+<figcaption>Eurojust headquarters in The Hague, which coordinates cross-border prosecutions.<span class="credit">Eurojust, <a href="https://commons.wikimedia.org/wiki/File:Eurojust-building-2017.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></span></figcaption>
+</figure>
 
 ### ECHR Constraints on Organized Crime Prosecution
 

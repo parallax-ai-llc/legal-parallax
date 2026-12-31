@@ -4,7 +4,8 @@ name: "Sistemas de Estabilidade Academica: Comparacao entre Jurisdicoes"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Analise Juridica", "Direito Comparado", "Direito do Ensino Superior"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Old_building_of_Heidelberg_University.JPG/1280px-Old_building_of_Heidelberg_University.JPG"
+imageCredit: "Avi1111 dr. avishai teicher, <a href=\"https://commons.wikimedia.org/wiki/File:Old_building_of_Heidelberg_University.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Academic_tenure"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ A estabilidade academica -- o sistema de concessao de emprego permanente ou quas
 O sistema de estabilidade academica coreano reflete a tradicao educacional hierarquica do pais e o papel central do Estado na governanca do ensino superior:
 
 **Higher Education Act (고등교육법):** Os Artigos 14-17 estabelecem as categorias de docentes universitarios: professor (교수), professor associado (부교수), professor assistente (조교수) e docente (강사). A Lei delega regulamentacoes detalhadas de nomeacao e estabilidade a decreto presidencial e regulamentos institucionais.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Seoul_National_University_Main_Gate_at_Night.jpg" alt="O portão principal da Universidade Nacional de Seul." loading="lazy" />
+<figcaption>O portão principal da Universidade Nacional de Seul.<span class="credit">Lawlite, <a href="https://commons.wikimedia.org/wiki/File:Seoul_National_University_Main_Gate_at_Night.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Educational Officials Act (교육공무원법):** Para professores de universidades nacionais e publicas, este estatuto estabelece o status de servidor publico com estabilidade garantida ate a idade de aposentadoria (atualmente 65 anos). O Artigo 47 estabelece que a idade de aposentadoria para professores e 65, criando um periodo de facto de estabilidade desde a nomeacao ate a aposentadoria compulsoria.
 
@@ -72,6 +78,11 @@ Por decadas, docentes nao efetivos (시간강사) em universidades coreanas trab
 ### Marco Juridico
 
 A estabilidade academica americana e primariamente um arranjo contratual e institucional, nao um direito estatutario, fundamentado no marco normativo da AAUP e implementado por meio de politicas institucionais e acordos coletivos de trabalho.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Harvard_Yard_im_Sommer.jpg/1280px-Harvard_Yard_im_Sommer.jpg" alt="O Harvard Yard da Universidade Harvard em Cambridge, Massachusetts." loading="lazy" />
+<figcaption>O Harvard Yard da Universidade Harvard em Cambridge, Massachusetts.<span class="credit">Marco Almbauer, <a href="https://commons.wikimedia.org/wiki/File:Harvard_Yard_im_Sommer.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Declaracao de Principios da AAUP de 1940
 
@@ -121,6 +132,11 @@ Decisoes de estabilidade geraram litigios significativos:
 ### Marco Juridico
 
 O sistema alemao de nomeacao academica fornece as protecoes de emprego mais fortes para professores efetivos entre todas as jurisdicoes examinadas, enraizado na garantia constitucional do Berufsbeamtentum.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Biblioteca e sala de audiências do Tribunal Constitucional Federal alemão em Karlsruhe." loading="lazy" />
+<figcaption>Biblioteca e sala de audiências do Tribunal Constitucional Federal alemão em Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### A Tradicao da Habilitation
 
@@ -174,6 +190,11 @@ O Tribunal Constitucional Federal vinculou explicitamente a estabilidade a liber
 ### Carta de Direitos Fundamentais da UE
 
 **Artigo 13:** "As artes e a pesquisa cientifica serao livres de restricao. A liberdade academica sera respeitada." Esta disposicao, embora nao mandate diretamente sistemas de estabilidade, estabelece uma expectativa de nivel constitucional de que os Estados membros mantenham marcos institucionais suficientes para proteger a liberdade academica, o que na pratica exige protecoes significativas de emprego para academicos.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="O Tribunal de Justiça da União Europeia no Luxemburgo." loading="lazy" />
+<figcaption>O Tribunal de Justiça da União Europeia no Luxemburgo.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Directive 1999/70/EC e Emprego Academico
 

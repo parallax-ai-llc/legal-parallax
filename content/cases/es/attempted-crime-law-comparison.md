@@ -4,7 +4,8 @@ name: "Tentativa de Delito (Delitos Incompletos): Un Analisis Juridico Comparado
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Criminal Law", "Inchoate Offenses", "Sentencing Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Statue_of_Lady_Justice%2C_Bangladesh.png"
+imageCredit: "AimanAbir18plus, <a href=\"https://commons.wikimedia.org/wiki/File:Statue_of_Lady_Justice%2C_Bangladesh.png\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Attempt_(crime)"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Attempted crime -- the act of taking substantial steps toward the commission of 
 ### Marco juridico
 
 South Korea's Criminal Act (형법, Act No. 293 of 1953, as amended) addresses attempted crime in Chapter 4, Articles 25 through 29. The Korean approach reflects a continental European tradition that carefully distinguishes between preparation (예비), attempt (미수), and completion (기수) of criminal offenses.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="La Corte Suprema de Corea en Seocho-gu, Seúl." loading="lazy" />
+<figcaption>La Corte Suprema de Corea en Seocho-gu, Seúl.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Article 25 (미수범 -- Attempted Crime):** Paragraph 1 provides that "when the execution of a crime has been commenced but not completed, or the intended result has not occurred, the offender shall be punished for attempted crime." Paragraph 2 states that "the punishment for an attempted crime may be mitigated compared to that for the completed crime." This establishes a discretionary -- not mandatory -- reduction in sentencing for attempt.
 
@@ -71,6 +77,11 @@ The Supreme Court of Korea (대법원) has adopted a mixed approach, as illustra
 ### Marco juridico
 
 The United States applies multiple doctrinal frameworks for attempt liability, varying significantly across federal and state jurisdictions. The evolution from common law tests to the Model Penal Code's "substantial step" approach represents one of the most significant developments in American criminal law theory.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="El edificio de la Corte Suprema de los Estados Unidos en Washington D. C." loading="lazy" />
+<figcaption>El edificio de la Corte Suprema de los Estados Unidos en Washington D. C.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Model Penal Code Section 5.01 (1962):** The American Law Institute's Model Penal Code, drafted principally by Professor Herbert Wechsler of Columbia Law School, introduced the "substantial step" test, which has been adopted by a majority of federal circuits and approximately two-thirds of state jurisdictions. Under Section 5.01(1)(c), a person is guilty of attempt if they purposely engage in conduct that constitutes a "substantial step in a course of conduct planned to culminate in commission of the crime." Section 5.01(2) provides a non-exhaustive list of acts that may constitute a substantial step, including lying in wait, enticing the victim, reconnoitering the contemplated scene, unlawful entry, and possession of materials to be employed in the crime.
 
@@ -115,6 +126,11 @@ American law distinguishes between "legal impossibility" (a valid defense) and "
 
 German criminal law treats attempt (Versuch) under Sections 22 through 24 of the Strafgesetzbuch (StGB). The German approach combines subjective and objective elements in a nuanced framework that has influenced criminal law across continental Europe.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="El Tribunal Federal de Justicia (BGH), máxima instancia civil y penal de Alemania, en Karlsruhe." loading="lazy" />
+<figcaption>El Tribunal Federal de Justicia (BGH), máxima instancia civil y penal de Alemania, en Karlsruhe.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Section 22 StGB -- Definition of Attempt (Begriffsbestimmung):** "An attempt to commit a criminal offense is made by a person who, according to his conception of the act, immediately commences the realization of the statutory definition of the offense" (Eine Straftat versucht, wer nach seiner Vorstellung von der Tat zur Verwirklichung des Tatbestandes unmittelbar ansetzt). This definition incorporates both a subjective element (the offender's conception of the act -- Vorstellung von der Tat) and an objective element (immediate commencement -- unmittelbares Ansetzen).
 
 **Section 23 StGB -- Punishability of Attempt (Strafbarkeit des Versuchs):**
@@ -158,6 +174,11 @@ The BGH distinguishes between the "unfinished attempt" (unbeendeter Versuch) and
 The ECHR does not directly regulate attempt liability but addresses it through several fundamental principles:
 
 **Article 7 -- No Punishment Without Law (Nulla Poena Sine Lege):** The principle of legality requires that criminal offenses, including attempt, be clearly defined by law. The European Court of Human Rights has emphasized that the definition of attempt must be sufficiently precise to enable individuals to foresee the consequences of their conduct.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="El Palacio de los Derechos Humanos del Tribunal Europeo de Derechos Humanos en Estrasburgo." loading="lazy" />
+<figcaption>El Palacio de los Derechos Humanos del Tribunal Europeo de Derechos Humanos en Estrasburgo.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Kafkaris v. Cyprus (Application No. 21906/04, Grand Chamber Judgment of February 12, 2008):** While not directly concerning attempt, this case established key principles regarding the foreseeability of criminal penalties, holding that Article 7 requires that the law clearly define both the offense and the applicable penalty, including the conditions for sentence reduction.
 

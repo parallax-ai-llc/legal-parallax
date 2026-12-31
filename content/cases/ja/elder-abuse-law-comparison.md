@@ -4,7 +4,8 @@ name: "高齢者虐待：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["家族法", "刑法", "社会福祉法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Alters-_und_Pflegeheim_Wangensbach_in_K%C3%BCsnacht_ZH.jpg"
+imageCredit: "Saxifraga mutata, <a href=\"https://commons.wikimedia.org/wiki/File:Alters-_und_Pflegeheim_Wangensbach_in_K%C3%BCsnacht_ZH.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elder_abuse"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ lastUpdated: "2026-03-11"
 
 EJAはいくつかの制度的メカニズムを設立した：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="米国議会が置かれるワシントンD.C.の連邦議会議事堂。" loading="lazy" />
+<figcaption>米国議会が置かれるワシントンD.C.の連邦議会議事堂。<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **高齢者司法調整評議会：** 保健福祉省長官が議長を務め、HHS、DOJ、FTC、CFPBを含む省庁横断的な連邦高齢者司法活動を調整する。
 
 **高齢者虐待・ネグレクト・搾取に関する諮問委員会：** 政策、研究、実務に関して高齢者司法調整評議会に勧告を行う。
@@ -116,6 +122,11 @@ StGB第225条（Misshandlung von Schutzbefohlenen、被保護者の虐待）は�
 
 **居住施設法と州後継法：** 1974年に制定された連邦居住施設法（Heimgesetz）は、居住型介護施設の最低基準を確立し、州の検査を規定した。2006年の連邦制改革に伴い、介護施設に対する規制権限は各州に移管され、各州が独自の後継法を制定した（例：ノルトライン＝ヴェストファーレン州のWohn- und Teilhabegesetz、バイエルン州のPflege- und Wohnqualitätsgesetz）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/20190910105DR_Dresden-Mockritz_Pflegeheim_Olga_K%C3%B6rner.jpg/1280px-20190910105DR_Dresden-Mockritz_Pflegeheim_Olga_K%C3%B6rner.jpg" alt="ドレスデンの介護施設。ドイツの介護施設は州の監督機関による検査を受ける。" loading="lazy" />
+<figcaption>ドレスデンの介護施設。ドイツの介護施設は州の監督機関による検査を受ける。<span class="credit">Jörg Blobelt, <a href="https://commons.wikimedia.org/wiki/File:20190910105DR_Dresden-Mockritz_Pflegeheim_Olga_K%C3%B6rner.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **医療サービス機関（Medizinischer Dienst, MD）：** MD（旧MDK――Medizinischer Dienst der Krankenversicherung）は、すべての介護施設および在宅介護サービスの品質検査を少なくとも年1回実施している。検査結果は2009年以降、Pflege-TÜV透明性制度を通じて一般に公開されており、2019年にはより意味のある品質指標を含むよう改革された。
 
 ### 介護強化法（Pflegestärkungsgesetze）
@@ -135,6 +146,11 @@ StGB第225条（Misshandlung von Schutzbefohlenen、被保護者の虐待）は�
 ### 欧州人権条約
 
 欧州人権裁判所は、高齢者を含む脆弱な成人を虐待から保護する国家の積極的義務を確立する判例法を発展させてきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれるストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれるストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第3条――拷問および非人道的または品位を傷つける取扱いの禁止：** 裁判所は、第3条が、私人の手によるものを含め、管轄内の個人が最低限の重大性基準を下回る取扱いを受けないことを確保するための措置を国に求めると判示してきた。
 

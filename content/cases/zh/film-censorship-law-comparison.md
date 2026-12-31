@@ -4,7 +4,8 @@ name: "电影分级与审查：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "媒体法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Hollywood_Sign.jpg/1280px-Hollywood_Sign.jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:Hollywood_Sign.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Film_censorship"
 lastUpdated: "2026-03-16"
@@ -41,6 +42,11 @@ lastUpdated: "2026-03-16"
 
 宪法法院在塑造韩国电影分级制度中发挥了决定性作用：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="位于首尔的韩国宪法法院大楼" loading="lazy" />
+<figcaption>位于首尔的韩国宪法法院大楼<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - **宪法法院裁定93 Hun-Ka 13（1996年10月4日）：** 这一里程碑式的裁决宣布强制事前审查（사전검열）制度构成违宪的事前限制。法院认定宪法第21条第2款（"不许可对言论和出版的审查"）对政府机构的事前审查构成绝对禁止。法院区分了不允许的事前审查（사전검열，表达前需经政府批准）和允许的分级（등급분류，对内容进行分类但不予禁止）。这一裁决导致公演伦理委员会（공연윤리위원회）被KMRB取代。
 - **宪法法院裁定2006 Hun-Ka 20 (2008)：** 维持了限制放映等级的合宪性，认定该类别不构成事前审查，因为电影并未被完全禁止而仅受放映限制。但法院强调分级必须通过公正程序进行并接受司法审查。
 - **宪法法院裁定2013 Hun-Ma 619 (2016)：** 就KMRB拒绝对一部批评政府的纪录片进行分级一事作出裁决，认定委员会在适用限制放映等级时的广泛裁量权必须以与表达自由相一致的方式行使。
@@ -50,6 +56,11 @@ lastUpdated: "2026-03-16"
 - **《莫比乌斯》分级争议（2013年）：** 导演金基德的影片因露骨的性内容最初被KMRB拒绝分级。首尔行政法院推翻了该决定，影片最终获得限制放映等级。该案凸显了艺术表达与分级制度之间的紧张关系。
 - **《采访》（2014年）：** KMRB对塞斯·罗根/詹姆斯·弗兰科主演的关于刺杀朝鲜领导人金正恩阴谋的争议喜剧的处理，引起了人们对韩国电影分级地缘政治维度的关注。
 - **《燃烧》（2018年）与国际电影节影片：** 韩国电影人抱怨分级制度对获得高等级的艺术片不利，限制了其国内发行，而这些影片在国际上却取得了成功。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Busan_Cinema_Center.jpg/1280px-Busan_Cinema_Center.jpg" alt="釜山国际电影节主会场釜山电影殿堂" loading="lazy" />
+<figcaption>釜山国际电影节主会场釜山电影殿堂<span class="credit">399scout, <a href="https://commons.wikimedia.org/wiki/File:Busan_Cinema_Center.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 美国
 
@@ -87,6 +98,11 @@ NC-17评级带来显著的商业后果：许多影院连锁不放映NC-17影片�
 
 德国的电影分级制度将行业自律与法定青少年保护义务相结合：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Schloss_Biebrich%2C_Wiesbaden%2C_150726%2C_ako.jpg/1280px-Schloss_Biebrich%2C_Wiesbaden%2C_150726%2C_ako.jpg" alt="1949年FSK开始运作的威斯巴登比布里希宫" loading="lazy" />
+<figcaption>1949年FSK开始运作的威斯巴登比布里希宫<span class="credit">Ansgar Koreng, <a href="https://commons.wikimedia.org/wiki/File:Schloss_Biebrich,_Wiesbaden,_150726,_ako.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 - **《基本法》第5条第1款：** 保障表达自由、新闻自由以及艺术和科学自由。第5条第1款第3句规定："Eine Zensur findet nicht statt"（"不实施审查"）。联邦宪法法院将此解释为禁止政府机构的事前审查（Vorzensur），但允许为保护青少年和个人荣誉而进行的发行后限制（第5条第2款）。
 - **《青少年保护法》（JuSchG）：** 确立保护未成年人免受有害媒体内容影响的法律框架。第11条禁止向未经最高州主管部门或国家认可的组织评定为适合其年龄组的电影向未成年人放映。第12条以相同方式限制视频录制品向未成年人的发行。第14条确立年龄分级类别：FSK 0（无年龄限制）、FSK 6、FSK 12、FSK 16、FSK 18。第15条禁止向未成年人发行被列入索引（Liste jugendgefährdender Medien）的媒体。
 - **FSK（Freiwillige Selbstkontrolle der Filmwirtschaft）：** 1949年在电影业最高组织（SPIO）的监督下成立。尽管其名称暗示自愿性，但FSK分级实际上是强制性的，因为《JuSchG》第11条要求向未成年人放映须有年龄分级。FSK的决定由包括行业代表和政府任命的评估员（各州最高青少年主管部门常任代表）在内的委员会作出。分级标准包括：暴力及其描绘方式、性内容、毒品和酒精使用、恐怖内容以及反社会行为。
@@ -107,6 +123,11 @@ BzKJ的列入索引程序（Indizierung）是德国媒体监管的独特特征�
 - **《现代启示录》索引争议（1983-2003年）：** 弗朗西斯·福特·科波拉的影片于1983年因暴力内容被BPjM列入索引。2003年经重新评估后取消索引，说明了索引制度标准的演变及其对社会规范变化的回应。
 - **电子游戏索引案例：** 德国的索引制度在电子游戏方面尤为活跃，《毁灭战士》《德军总部3D》《丧尸围城》等游戏被列入索引或被扣押。2021年《JuSchG》改革引入了更加细致的方法，要求考虑互动情境和适龄设计特征。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权公约/欧盟框架
 
 ### 公约条款
@@ -120,6 +141,11 @@ BzKJ的列入索引程序（Indizierung）是德国媒体监管的独特特征�
 - **Vereinigung Bildender Künstler v. Austria (欧洲人权法院, 2007, 申诉号68354/01)：** 法院认定奥地利法院命令移除奥托·穆尔以性姿态讽刺描绘公众人物的画作违反了第10条。法院认定艺术讽刺是受第10条保护的表达形式，该禁令不具有比例性。
 - **Akdas v. Turkey (欧洲人权法院, 2010, 申诉号41056/04)：** 法院认定土耳其法院因出版纪尧姆·阿波利奈尔的小说《一个年轻唐璜的冒险》而定罪出版商违反了第10条。法院认定因发行一部公认的欧洲文学作品而定罪出版商不具有比例性。
 - **Mouvement raelien suisse v. Switzerland (欧洲人权法院大审判庭, 2012, 申诉号16354/06)：** 虽然不是电影案件，但大审判庭处理了内容监管中的裁量余地，认定各国在道德保护方面享有较广泛的自由裁量权，但仍须证明比例性。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院大楼<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### AVMSD（视听媒体服务指令）
 

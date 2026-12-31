@@ -4,7 +4,8 @@ name: "체벌: 다국적 비교 분석"
 date: "2025-02-25"
 nationality: "글로벌"
 occupation: ["법률 분석", "형사법", "비교법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG"
+imageCredit: "Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporal_punishment"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-11"
 ### 주요 사건
 
 **학교 체벌에 대한 헌법재판소 결정(2006):** 헌법재판소는 교사가 학생을 타격한 맥락에서 학교 체벌의 합헌성을 다루었다. 재판소는 남용 가능성을 인정하면서도 모든 학교 체벌을 위헌으로 선언하는 데는 이르지 않았으며, 대신 명확한 지침과 비례성의 필요성을 강조했다. 이 결정은 2011년 입법적 금지에 앞서 나왔다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="서울 재동의 헌법재판소 청사" loading="lazy" />
+<figcaption>헌법재판소는 2006년 학교 체벌을 전면 위헌으로 선언하지 않고, 대신 명확한 한계 설정의 필요성을 강조했다.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **서울가정법원, 제915조 해석(2019):** 2021년 제915조 삭제 이전에 서울가정법원은 허용 가능한 "징계 행위"의 범위를 점점 좁혔으며, 고통을 유발하기 위한 모든 신체적 접촉은 정당한 훈육의 범위를 넘어선다고 판시했다. 이러한 판례 경향은 입법적 폐지의 근거를 축적하는 데 기여했다.
 
@@ -97,6 +103,11 @@ lastUpdated: "2026-03-11"
 
 **Ingraham v. Wright, 430 U.S. 651 (1977):** 14세 학생 제임스 잉그래엄은 플로리다주 데이드 카운티에서 너무 심하게 체벌을 받아 치료가 필요했고 며칠간 결석했다. 수정헌법 제8조가 학교 체벌에 적용되지 않는다는 대법원의 5대4 판결은 여전히 연방법상 유효한 선례이나, 미국소아과학회, 미국의학협회, 다수의 국제 인권 기구로부터 비판을 받아 왔다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>미국 연방대법원은 Ingraham v. Wright 판결(1977)에서 5대 4로 수정헌법 제8조가 공립학교 체벌에는 적용되지 않는다고 판시했다.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Jackson v. Bishop, 404 F.2d 571 (8th Cir. 1968):** 연방 제8 항소법원은 해리 블랙먼 판사(이후 대법관)의 의견으로 교도소에서의 체벌이 수정헌법 제8조를 위반한다고 판시했다. 이 사건은 학교가 아닌 교정 맥락에 적용되지만, 제도적 훈육과 부모의 훈육을 구분하는 중요한 선례를 확립했다.
 
 **Gonzalez v. Mailliard (N.D. Cal. 1971):** 연방 지방법원이 캘리포니아의 체벌 법률을 위헌적으로 모호하다고 무효화했으나, 절차적 이유로 파기되어 구속력 있는 선례를 확립하지 못했다.
@@ -108,6 +119,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일은 양육에서의 폭력 배척에 관한 법률(Gesetz zur Aechtung von Gewalt in der Erziehung)을 통해 2000년 11월 8일 발효된 세계에서 가장 포괄적인 체벌 금지 중 하나를 제정했다. 핵심 조항은 다음과 같다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="연방의회가 있는 베를린 제국의회 의사당" loading="lazy" />
+<figcaption>2000년 11월 8일 시행된 연방의회의 '양육에서의 폭력 추방법'은 민법 제1631조 제2항에 아동의 폭력 없는 양육을 받을 권리를 규정했다.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **BGB 제1631조 제2항(Buergerliches Gesetzbuch -- 민법):**
 
@@ -168,6 +184,11 @@ lastUpdated: "2026-03-11"
 ### 주요 판례법
 
 **Tyrer v. United Kingdom (1978), Application No. 5856/72:** 체벌에 관한 ECHR의 기초적 사건. 15세의 앤서니 타이러는 맨섬의 소년법원에서 자작나무 회초리 3대 형을 선고받았다. 법원은 6대1로 회초리형이 비공개적으로 경찰관에 의해 시행되었더라도 제3조에 반하는 "품위를 손상시키는 처벌"에 해당한다고 판시했다. 법원은 "협약은 현재의 여건에 비추어 해석되어야 하는 살아있는 문서"라고 유명하게 선언했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>유럽인권재판소는 Tyrer v. United Kingdom 판결(1978)에서 소년에 대한 사법적 태형이 협약 제3조에 반하는 굴욕적 처벌이라고 판시했다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Campbell and Cosans v. United Kingdom (1982), Application Nos. 7511/76 및 7743/76:** 두 명의 스코틀랜드 어머니가 공립학교에서의 체벌(가죽 끈 "tawse") 사용에 이의를 제기했다. 법원은 체벌에 대한 어머니들의 철학적 반대가 존중되어야 한다고 판시하여 제1의정서 제2조 위반을 인정했다. 그러나 아동이 실제로 타격을 받지 않았기 때문에 제3조 위반은 인정하지 않았다.
 

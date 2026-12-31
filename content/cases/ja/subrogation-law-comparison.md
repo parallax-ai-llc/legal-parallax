@@ -4,7 +4,8 @@ name: "代位権：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "保険法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Microcosm_of_London_Plate_022_-_Court_of_Chancery%2C_Lincoln%27s_Inn_Hall_edited.jpg"
+imageCredit: "Thomas Rowlandson (1756–1827) and Augustus Charles Pugin (1762–1832) (after) John…, <a href=\"https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_022_-_Court_of_Chancery,_Lincoln%27s_Inn_Hall_edited.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Subrogation"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 韓国の代位制度は民法（민법）および商法（상법）に根拠を有しており、大陸法の伝統を反映して、他者の義務の履行時に法律の作用により自動的に発生する法定権利として代位を扱っている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草洞の韓国大法院。商法第682条に基づく保険代位は大法院の判例で具体化されてきた。" loading="lazy" />
+<figcaption>ソウル瑞草洞の韓国大法院。商法第682条に基づく保険代位は大法院の判例で具体化されてきた。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **民法第481条――法定代位（변제자의 대위）：** 「債務者に代わって義務を履行した者は、その履行の限度で債権者の権利に代位する。」この規定は、他者の債務を弁済した者が法律の作用により債務者に対する債権者の権利を取得するという基本原則を確立している。代位権者は原債権者に代わる地位を取得し、主たる債権のみならず担保権（담보권）、優先権（우선권）および関連する保証を含む附随的権利も取得する。
 
@@ -60,6 +66,11 @@ lastUpdated: "2026-03-16"
 
 米国の代位法は、衡平法上の代位（衡平裁判所が創出）と約定代位（契約が創出）の二重構造で運用されており、50州間で大きな差異があり、さらに連邦法の専占が複雑さを加えている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="ワシントンD.C.の米国連邦最高裁判所。US Airways v. McCutchen(2013年)はエクイティ上の抗弁よりERISAプランの代位条項を優先させた。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。US Airways v. McCutchen(2013年)はエクイティ上の抗弁よりERISAプランの代位条項を優先させた。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **衡平法上の代位：** Restatement (Third) of Restitution and Unjust Enrichment (2011)第57条は以下のように規定する：「請求者が被告から第三者への義務について支払を行い、その支払が当該債務を免除または減額する効果を有する場合、請求者は、同一の財産に対する先取特権が当該義務を従前担保していた限度で、被告の財産に対する先取特権を取得する権利を有する。」衡平法上の代位は以下を要件とする：(1)代位権者が他者の義務を弁済したこと、(2)代位権者が自発的弁済者でないこと、(3)代位権者が当該債務の一次的責任者でないこと、(4)支払が義務を消滅させたこと、(5)不当利得を防止するために正義がその救済を要求すること。
 
 **「完全填補」法理：** 多くの州がコモンロー上の「完全填補」法理に従っており、これは被保険者が全損害について完全に填補されるまで保険者が代位権を行使できないとする法理である。この法理は一部の州で成文化され（例：Georgia Code Section 33-24-56.1）、他の州では否定されている。この法理は保険の回収が被保険者の全損害を補填するに不十分な場合がある人身傷害訴訟において特に重要である。
@@ -87,6 +98,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 ドイツの代位制度はBGBの債務法に根拠を有し、保険固有の代位についてはVVGにより補完されており、第三者による弁済時の債権者の権利移転に対する体系的な大陸法のアプローチを反映している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所(BGH)。保険契約法(VVG)第86条に基づく保険者への法定債権移転(cessio legis)を保険担当部が適用する。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所(BGH)。保険契約法(VVG)第86条に基づく保険者への法定債権移転(cessio legis)を保険担当部が適用する。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **BGB第268条――第三者の義務弁済権（Ablösungsrecht）：** 債務者の財産に権利を有し、債権者による強制執行の際にその権利が消滅するおそれのある第三者は、債権者の請求権を弁済することができる。弁済時に、請求権は法律の作用（gesetzlicher Forderungsübergang）により第三者に移転する。この規定は後順位の担保権者およびその他の利害関係者を保護する。
 

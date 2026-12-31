@@ -4,7 +4,8 @@ name: "海底ケーブル規制：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "海事法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/CS_Decisive_departing_Charleston.jpg/1280px-CS_Decisive_departing_Charleston.jpg"
+imageCredit: "Pburka, <a href=\"https://commons.wikimedia.org/wiki/File:CS_Decisive_departing_Charleston.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Submarine_communications_cable"
 lastUpdated: "2026-03-16"
@@ -13,6 +14,11 @@ lastUpdated: "2026-03-16"
 ## 概要
 
 海底通信ケーブルは大陸間データ通信量の約99％を伝送しており、その法的規制は国家安全保障、経済インフラ、および国際協力の重要事項となっている。海底ケーブルの規制枠組みは、国際海事法、電気通信規制、環境保護、国家安全保障審査、および妨害行為に対する刑法規定にまたがる。韓国は電気通信事業法（전기통신사업법）および公有水面管理及び埋立に関する法律（공유수면 관리 및 매립에 관한 법률）を通じて海底ケーブルを規制しており、放送通信委員会と海洋水産部が重複する管轄権を行使している。米国は1921年ケーブル陸揚許可法（47 U.S.C. § 34-39）に基づきFCCが管理するケーブル陸揚許可を要求し、国家安全保障上の懸念については対米外国投資委員会（CFIUS）の審査、および国務省の「チーム・テレコム」（現在は米国電気通信サービスセクターへの外国参加評価委員会）による外国所有権の評価が行われる。ドイツはTKG 2021、連邦鉱業法（Bundesberggesetz, BBergG）による海底活動、および連邦海事水路庁（BSH）による環境許可を通じてケーブルの陸揚および運用を規制している。国際法的枠組みは国連海洋法条約（UNCLOS、1982年）第79条、第112-115条、および海底ケーブル保護に関する国際条約（パリ、1884年）に基づき、国際ケーブル保護委員会（ICPC）の推奨実務により補完されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/Submarine_cable_cross-section.svg" alt="海底通信ケーブルの断面図。光ファイバーを囲む外装と絶縁層が示されている。" loading="lazy" />
+<figcaption>海底通信ケーブルの断面図。光ファイバーを囲む外装と絶縁層が示されている。<span class="credit">Mysid, <a href="https://commons.wikimedia.org/wiki/File:Submarine_cable_cross-section.svg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 比較表
 
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-16"
 
 ## 米国
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Verizon_Hillsboro_Cable_Landing_Station_-_Oregon.JPG/1280px-Verizon_Hillsboro_Cable_Landing_Station_-_Oregon.JPG" alt="米国オレゴン州ヒルズボロの太平洋横断ケーブル陸揚局。米国にケーブルを陸揚げするにはFCCの陸揚免許が必要である。" loading="lazy" />
+<figcaption>米国オレゴン州ヒルズボロの太平洋横断ケーブル陸揚局。米国にケーブルを陸揚げするにはFCCの陸揚免許が必要である。<span class="credit">M.O. Stevens, <a href="https://commons.wikimedia.org/wiki/File:Verizon_Hillsboro_Cable_Landing_Station_-_Oregon.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 連邦枠組み
 
 米国は、ケーブルが電気通信、国家安全保障、海事、および環境管轄権と交差することを反映した多機関枠組みを通じて海底ケーブルを規制している：
@@ -103,6 +114,11 @@ lastUpdated: "2026-03-16"
 
 ## ドイツ
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/23/BSH_Hamburg_015.jpg" alt="ハンブルクの連邦海事水路庁（BSH）本庁舎。ドイツ沖合海域のケーブル許認可を担う。" loading="lazy" />
+<figcaption>ハンブルクの連邦海事水路庁（BSH）本庁舎。ドイツ沖合海域のケーブル許認可を担う。<span class="credit">GeorgHH, <a href="https://commons.wikimedia.org/wiki/File:BSH_Hamburg_015.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 法的枠組み
 
 ドイツの海底ケーブル規制は、広範なケーブルインフラを有する北海およびバルト海の主要沿岸国としての地位を反映している：
@@ -136,6 +152,11 @@ lastUpdated: "2026-03-16"
 - **バルト海ケーブル損傷捜査（2023-2024年）：** 2023年10月、Balticconnectorガスパイプラインと海底電気通信ケーブル（C-Lion1、フィンランドとドイツを接続）がバルト海で同時に損傷を受けた。フィンランド、エストニア、ドイツ、および中国の当局間で調整された捜査は、中国船籍の船舶（Newnew Polar Bear）が錨を海底に引きずり、パイプラインとケーブルの双方を切断したと結論づけた。この事件は海底インフラの脆弱性を実証し、強化された国際的保護メカニズムの要求を促した。ドイツの連邦検察官（Generalbundesanwalt）はStGB第317条および第305aに基づく捜査を開始した。
 
 - **ノルドストリーム妨害行為捜査（2022-2025年）：** 主にガスパイプラインに関するものであるが、ノルドストリーム捜査は海底ケーブル保護に関連する法的先例を確立した。これには、大陸棚上のインフラへの損傷に対するドイツの刑事管轄権の範囲、海底設備に対するStGB妨害行為規定の適用、および海底インフラへの攻撃を捜査するための国際協力メカニズムが含まれる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/Nord_Stream_gas_leaks_2022.svg" alt="2022年9月にバルト海で起きたノルドストリーム・パイプライン爆破地点の地図。" loading="lazy" />
+<figcaption>2022年9月にバルト海で起きたノルドストリーム・パイプライン爆破地点の地図。<span class="credit">FactsWithoutBias1, <a href="https://commons.wikimedia.org/wiki/File:Nord_Stream_gas_leaks_2022.svg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **BSH対洋上風力開発者（ケーブル交差紛争、2024年）：** BSHは海底電気通信ケーブル事業者と、その送電ケーブル経路が既存の電気通信ケーブルと交差する洋上風力開発者との紛争を仲裁した。BSHは交差設計基準（最小垂直離隔1メートル、保護交差構造物）および交差設置の費用分担原則を確立した。
 

@@ -4,7 +4,8 @@ name: "배심제: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["형사소송", "헌법", "사법 행정"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/The_Jury_%281861%29.jpg/1280px-The_Jury_%281861%29.jpg"
+imageCredit: "John Morgan, <a href=\"https://commons.wikimedia.org/wiki/File:The_Jury_(1861).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jury_trial"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-11"
 
 헌법재판소는 2015년 결정에서 국민참여재판 제도의 합헌성을 확인하며, 배심 평결의 권고적 성격이 판사에 의한 재판을 받을 헌법적 권리를 침해하지 않는다고 판시하였다. 재판소는 이 제도가 전문적 재판을 대체하지 않으면서 사법적 투명성과 국민의 신뢰를 증진시킨다고 강조하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="서울의 헌법재판소 청사" loading="lazy" />
+<figcaption>헌법재판소. 배심원 평결에 권고적 효력만 부여하는 국민참여재판 제도를 합헌으로 판단했다.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 참여 통계
 
 2008년 시행 이래 점차 증가하는 사건에서 국민참여재판이 요청되었으나, 전체 형사 절차에서 차지하는 비율은 여전히 작다. 대법원은 2008년부터 2024년까지 약 2,500건의 국민참여재판이 실시되었으며, 유죄율은 일반 재판과 비슷하다고 보고하였다. 국민참여재판에서의 무죄율이 일반 재판보다 약간 높아, 이 제도가 검찰 기준에 미치는 영향에 대한 학문적 논쟁을 촉발하였다.
@@ -67,6 +73,11 @@ lastUpdated: "2026-03-11"
 **수정헌법 제6조(1791):** "모든 형사 소추에서 피고인은 범죄가 행해진 주 및 지구의 공정한 배심에 의한 신속하고 공개적인 재판을 받을 권리를 향유한다." 대법원은 Duncan v. Louisiana, 391 U.S. 145 (1968)에서 이 권리를 주에 대해 편입하며, 형사 사건에서의 배심 재판권이 "미국적 정의 체계에 근본적"이라고 판시하였다.
 
 **수정헌법 제7조(1791):** "보통법상의 소송에서, 다투어지는 가액이 20달러를 초과하는 경우, 배심 재판을 받을 권리는 보전된다." 이 권리는 주에 대해 편입되지 않았으며, 주 민사 배심 재판권은 주 헌법에서 유래한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Jury_box_in_the_courtroom_of_the_Van_Buren_County_Courthouse_in_Clinton%2C_Arkansas.jpg/1280px-Jury_box_in_the_courtroom_of_the_Van_Buren_County_Courthouse_in_Clinton%2C_Arkansas.jpg" alt="아칸소주 클린턴 카운티 법정의 빈 배심원석" loading="lazy" />
+<figcaption>아칸소주 클린턴의 밴뷰런 카운티 법원 배심원석. 수정헌법 제6조와 제7조가 형사사건과 다수의 민사사건에서 배심재판을 보장한다.<span class="credit">Brandonrush, <a href="https://commons.wikimedia.org/wiki/File:Jury_box_in_the_courtroom_of_the_Van_Buren_County_Courthouse_in_Clinton,_Arkansas.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></span></figcaption>
+</figure>
 
 ### 주요 대법원 판례
 
@@ -108,6 +119,11 @@ lastUpdated: "2026-03-11"
 | 중죄재판부(Schwurgericht) | 직업 판사 3인 + 참심원 2인 | 살인, 과실치사 및 기타 중대 범죄 |
 | 상사재판부(Handelskammer) | 직업 판사 1인 + 상사 참심원 2인 | 상사 분쟁 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Landgericht_-_Schwurgerichtssaal_-_Richtertisch_jh.jpg/1280px-Landgericht_-_Schwurgerichtssaal_-_Richtertisch_jh.jpg" alt="브레멘 법원 청사 배심법정(Schwurgerichtssaal)의 법대" loading="lazy" />
+<figcaption>브레멘 돔스하이데 법원 청사 배심법정의 법대. 1924년 이후 독일의 중죄법원(Schwurgericht)은 직업법관과 참심원(Schöffen)이 함께 구성한다.<span class="credit">Godewind, <a href="https://commons.wikimedia.org/wiki/File:Landgericht_-_Schwurgerichtssaal_-_Richtertisch_jh.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 참심원(Schöffen)
 
 참심원은 시(市) 의회가 작성한 명부에서 4년 임기로 선정된다. 후보자는 만 25세에서 69세 사이의 독일 시민이어야 한다. 개별 사건을 위해 선정되는 미국의 배심원과 달리, 참심원은 임기 동안 정기적인 개정에 참여한다. 이들은 유무죄와 양형 모두에 대해 직업 판사와 동등한 투표권을 가진다. 유죄 판결에는 전체 합의체(직업 판사와 참심원 포함)의 3분의 2 다수결이 필요하며, 이는 참심재판부(직업 판사 1인 + 참심원 2인)에서 양 참심원이 이론적으로 무죄에 관해 직업 판사를 다수결로 이길 수 있음을 의미한다.
@@ -135,6 +151,11 @@ ECHR하 배심 체계에 관한 획기적 사건은 Taxquet v. Belgium(사건번
 - 그러나 국가가 배심 체계를 채용하기로 선택한 경우, 그 절차는 제6조의 공정성 요건을 충족해야 한다.
 - 이유 없는 일반 평결이 자동적으로 제6조와 양립 불가능한 것은 아니나, 피고인이 유죄 판결의 근거를 이해할 수 있도록 충분한 절차적 안전장치가 존재해야 한다.
 - 그러한 안전장치에는 배심에 대한 정확한 질문 형식, 적절한 배심 지시, 항소심 심사의 이용 가능성이 포함될 수 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>유럽인권재판소 법정. Taxquet v. Belgium 사건(2010)에서 이유가 붙지 않은 배심 평결이 제6조를 충족하는지 심사했다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### Judge v. United Kingdom (2011)
 

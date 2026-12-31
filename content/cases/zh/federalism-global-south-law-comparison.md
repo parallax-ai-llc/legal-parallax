@@ -4,7 +4,8 @@ name: "联邦制与领土治理：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "联邦制"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Brazilian_National_Congress.jpg/1280px-Brazilian_National_Congress.jpg"
+imageCredit: "Eurico Zimbres, <a href=\"https://commons.wikimedia.org/wiki/File:Brazilian_National_Congress.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5\">CC BY-SA 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Federalism"
 lastUpdated: "2026-03-17"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-17"
 
 中国的领土治理体系在形式上是单一制的，但在制度安排上呈现出显著的多样性，学者将其称为"碎片化威权主义"（Kenneth Lieberthal和Michel Oksenberg）或"分权化威权主义"（Pierre Landry）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Great_Hall_of_the_People_Beijing_China.jpg/1280px-Great_Hall_of_the_People_Beijing_China.jpg" alt="全国人民代表大会开会的北京人民大会堂" loading="lazy" />
+<figcaption>全国人民代表大会开会的北京人民大会堂<span class="credit">Philip Nalangan, <a href="https://commons.wikimedia.org/wiki/File:Great_Hall_of_the_People_Beijing_China.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **分税制（分税制，fenshuizhi）：** 1994年的财政改革从根本上重构了中央与地方的财政关系，将税种划分为中央税（如关税、消费税）、地方税（如城镇土地使用税、耕地占用税）和共享税（如增值税，最初中央75%/地方25%，后经调整；企业所得税和个人所得税，2002年后中央60%/地方40%）。这一改革大幅提高了中央政府的财政收入份额（从1993年的约22%上升到2002年的55%以上），而支出责任仍主要由地方政府承担，造成了推动地方政府债务和土地财政依赖的"纵向财政不平衡"（纵向财政不平衡）。
 
 **《民族区域自治法》（民族区域自治法，REAL，1984年，2001年修订）：** 该法实施了宪法关于民族区域自治的规定（第4、112-122条）。主要条款包括：
@@ -52,6 +58,11 @@ lastUpdated: "2026-03-17"
 ### 宪法联邦制
 
 印度的联邦结构受到1935年《印度政府法》（引入省级自治）、加拿大宪法（强大的中央）以及制宪者对印巴分治和土邦整合背景下国家统一的关切的影响。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Sansad_Bhavan%2C_New_Delhi.jpg/1280px-Sansad_Bhavan%2C_New_Delhi.jpg" alt="新德里的印度旧议会大厦(Sansad Bhavan)" loading="lazy" />
+<figcaption>新德里的印度旧议会大厦(Sansad Bhavan)<span class="credit">Nikhilb239, <a href="https://commons.wikimedia.org/wiki/File:Sansad_Bhavan,_New_Delhi.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **《第七附表》：** 印度联邦制的核心是三个清单对立法权限的划分：
 - **联邦清单（清单一）：** 97项，包括国防、外交事务、银行、电信和所得税。
@@ -76,6 +87,11 @@ lastUpdated: "2026-03-17"
 
 尼日利亚根据1999年宪法建立的联邦制受到石油收入的主导地位及其约250个民族群体的政治动态的影响。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/National_Assembly_Building%2C_Abuja%2C_Nigeria.jpg/1280px-National_Assembly_Building%2C_Abuja%2C_Nigeria.jpg" alt="位于阿布贾的尼日利亚国民议会大厦" loading="lazy" />
+<figcaption>位于阿布贾的尼日利亚国民议会大厦<span class="credit">Kabusa16, <a href="https://commons.wikimedia.org/wiki/File:National_Assembly_Building,_Abuja,_Nigeria.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **税收分配（第162条）：** 联邦政府征收的所有税收（武装部队、警察、外交部人员和联邦首都地区居民的个人所得税除外）缴入联邦账户。税收分配和财政责任委员会建议三级政府（联邦、州、地方）之间的分配公式。截至2024年，分配比例约为联邦52.68%、州26.72%、地方20.60%，另有"产地返还"规定（第162条第2款：从任何自然资源中获得的收入不少于13%返还给资源产地所在州）。
 
 13%产地返还原则主要适用于尼日尔三角洲的产油州（里弗斯州、三角洲州、巴耶尔萨州、阿夸伊博姆州、埃多州、翁多州、伊莫州、阿比亚州、克罗斯河州），一直是诉讼的持续来源。在*Attorney-General of the Federation v. Attorney-General of Abia State* [2002] 6 NWLR (Pt 764) 542案中，最高法院处理了产地收入的地理定义问题（包括离岸资源），认定沿海州的南部边界延伸至低潮线而非更远，该判决随后被2004年《税收分配（废除产地返还原则适用中的二分法）法》修改。
@@ -85,6 +101,11 @@ lastUpdated: "2026-03-17"
 ### 南非：合作政府
 
 南非1996年宪法建立了一个具有强有力权力下放成分的单一制国家，组织为中央政府、九个省和278个市镇。第三章（合作政府）确立了合作治理和政府间关系的原则。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Union_Buildings_Pretoria_05.jpg/1280px-Union_Buildings_Pretoria_05.jpg" alt="南非中央政府所在地比勒陀利亚联合大厦" loading="lazy" />
+<figcaption>南非中央政府所在地比勒陀利亚联合大厦<span class="credit">Ruby D-Brown, <a href="https://commons.wikimedia.org/wiki/File:Union_Buildings_Pretoria_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **省级立法权限：** 《附表四》（中央和省级共同立法权限的职能领域，包括农业、教育、环境、卫生服务和住房）和《附表五》（省级专属立法权限的职能领域，包括屠宰场、急救服务和酒类许可证）界定了省级权力。然而，各省的财政自主权有限，约96%的收入来自中央转移支付（第214条项下的公平份额和专项拨款）。
 

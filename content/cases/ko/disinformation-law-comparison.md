@@ -4,7 +4,8 @@ name: "허위정보 규제: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["미디어법", "선거법", "디지털 거버넌스"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c1/A_stack_of_newspapers_%28cropped%29.jpg"
+imageCredit: "Daniel R. Blume from Orange County, California, USA, <a href=\"https://commons.wikimedia.org/wiki/File:A_stack_of_newspapers_(cropped).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Disinformation"
 lastUpdated: "2026-03-11"
@@ -120,6 +121,11 @@ DSA(Regulation 2022/2065)는 주로 체계적 위험 프레임워크를 통해 �
 
 **제36조 (위기대응):** 위원회는 공공 안전이나 공중보건에 영향을 미치는 비상 상황(예: 팬데믹, 무력 충돌) 시 VLOP에 긴급 조치를 요구할 수 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/1280px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg" alt="유럽연합 집행위원회 본부인 브뤼셀의 베를레몽 빌딩" loading="lazy" />
+<figcaption>유럽연합 집행위원회 본부인 브뤼셀의 베를레몽 빌딩<span class="credit">EmDee, <a href="https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 강화된 허위정보 실천 규범 (2022)
 
 주요 플랫폼과 광고주를 포함한 44개 서명자가 서명한 2022년 강화된 실천 규범은 DSA 하에서 공동규제 프레임워크를 형성한다. 주요 약속 사항은 다음과 같다:
@@ -146,6 +152,11 @@ Regulation (EU) 2024/1689 (AI법) 제50조 제4항은 딥페이크(합성 음성
 **Salov v. Ukraine (Application No. 65518/01, 2005년 9월 6일 판결):** 재판소는 선거 기간 중 대통령 후보에 관한 허위정보를 배포한 개인에 대한 우크라이나의 형사 유죄 판결이 제10조를 위반한다고 판단하였다. 재판소는 국가가 선거 무결성을 보호하기 위해 허위정보 유포를 제한할 수 있지만, 형사 제재는 비례적이어야 하며 "허위정보"의 정의가 충분히 명확해야 한다고 판시하였다.
 
 **Magyar Kétfarkú Kutya Párt v. Hungary (Application No. 201/17, 2020년 1월 20일 대재판부 판결):** 대재판부는 시민들이 무효표를 촬영하고 공유할 수 있는 모바일 애플리케이션을 운영한 정당에 대한 헝가리의 제재가 제10조를 위반한다고 판단하였다. 판결은 정치 참여를 위한 디지털 도구의 중요성과 선거 기간 중 제한의 협소성 필요성을 강조하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="스트라스부르 유럽인권재판소의 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 보건 허위정보
 
@@ -189,6 +200,11 @@ AI 생성 허위정보의 등장은 관할권 전반에 걸쳐 수렴적 대응�
 ### 선거 무결성
 
 모든 관할권은 선거 허위정보를 일반 허위정보보다 더 강력한 규제가 필요한 특히 심각한 문제로 인식한다. 한국의 공직선거법과 EU의 EDAP는 선거 관련 허위정보를 구체적으로 겨냥한다. 미국의 주 차원 딥페이크 법률은 주로 선거 맥락에 초점을 맞춘다. 독일은 선거 기간 중 강화된 관심을 기울이며 일반 프레임워크를 적용한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/2021_storming_of_the_United_States_Capitol_09.jpg/1280px-2021_storming_of_the_United_States_Capitol_09.jpg" alt="선거를 도둑맞았다는 허위 주장에 부추겨진 2021년 1월 6일 미국 국회의사당 습격" loading="lazy" />
+<figcaption>선거를 도둑맞았다는 허위 주장에 부추겨진 2021년 1월 6일 미국 국회의사당 습격<span class="credit">Tyler Merbler, <a href="https://commons.wikimedia.org/wiki/File:2021_storming_of_the_United_States_Capitol_09.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 연표
 

@@ -4,7 +4,8 @@ name: "Réglementation publicitaire : analyse juridique interjuridictionnelle"
 date: "2026-03-11"
 nationality: "Comparatif"
 occupation: ["Droit des médias", "Protection des consommateurs", "Droit commercial"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Litfa%C3%9Fs%C3%A4ule_Oberfeldstra%C3%9Fe_Berlin-Biesdorf_01.jpg"
+imageCredit: "Singlespeedfahrer, <a href=\"https://commons.wikimedia.org/wiki/File:Litfa%C3%9Fs%C3%A4ule_Oberfeldstra%C3%9Fe_Berlin-Biesdorf_01.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Advertising_regulation"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ La réglementation publicitaire -- les cadres juridiques régissant le contenu, 
 ### Cadre juridique
 
 **Loi sur l'étiquetage et la publicité loyaux (표시·광고의 공정화에 관한 법률) :** La principale loi de protection des consommateurs régissant la publicité, appliquée par la KFTC. La loi interdit la publicité fausse ou exagérée, la publicité trompeuse, la publicité comparative déloyale et la publicité dénigrant les concurrents. La KFTC peut émettre des ordonnances correctives, imposer des surtaxes (jusqu'à 2 % du chiffre d'affaires concerné) et transmettre les dossiers pour poursuites pénales.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="La Commission coréenne de la concurrence (KFTC) au complexe gouvernemental de Sejong." loading="lazy" />
+<figcaption>La Commission coréenne de la concurrence (KFTC) au complexe gouvernemental de Sejong.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Directives de la Commission coréenne du commerce équitable :**
 
@@ -68,6 +74,11 @@ La KCSC exerce son autorité sur le contenu publicitaire en ligne. La loi sur la
 ### Cadre juridique
 
 **FTC Act (15 U.S.C. Section 45) :** La Section 5 interdit les « actes ou pratiques déloyaux ou trompeurs dans ou affectant le commerce ». La FTC interprète la publicité comme trompeuse si elle contient une représentation ou omission matérielle susceptible d'induire en erreur un consommateur raisonnable.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="Le siège de la Federal Trade Commission (Apex Building) à Washington." loading="lazy" />
+<figcaption>Le siège de la Federal Trade Commission (Apex Building) à Washington.<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Doctrine de la parole commerciale :**
 
@@ -173,6 +184,11 @@ Le Règlement (UE) 2022/2065 (DSA) introduit de nouvelles exigences significativ
 ### Parole commerciale et CEDH
 
 **Markt Intern Verlag c. Allemagne (Requête n° 10572/83, Arrêt du 20 novembre 1989) :** La Cour a estimé que l'expression commerciale relève de la protection de l'article 10 mais que les États jouissent d'une marge d'appréciation plus large pour la réglementer comparée à l'expression politique ou artistique.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Le bâtiment Berlaymont à Bruxelles, siège de la Commission européenne." loading="lazy" />
+<figcaption>Le bâtiment Berlaymont à Bruxelles, siège de la Commission européenne.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Mouvement Raëlien Suisse c. Suisse (Requête n° 16354/06, Arrêt de la Grande Chambre du 13 juillet 2012) :** La Grande Chambre a confirmé le refus de la Suisse d'autoriser l'affichage publicitaire d'un mouvement religieux, réaffirmant la large marge d'appréciation pour les restrictions de la publicité commerciale.
 

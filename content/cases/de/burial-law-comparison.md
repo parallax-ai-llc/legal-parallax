@@ -4,7 +4,8 @@ name: "Bestattungs- und Einäscherungsrecht: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Gesundheitsrecht", "Religionsrecht", "Umweltrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Friedhof_ohlsdorf_november_2019_30.jpg/1280px-Friedhof_ohlsdorf_november_2019_30.jpg"
+imageCredit: "Dirtsc, <a href=\"https://commons.wikimedia.org/wiki/File:Friedhof_ohlsdorf_november_2019_30.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Burial"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Bestattungs- und Einäscherungsgesetze -- die rechtlichen Rahmenbedingungen für
 ### Rechtlicher Rahmen
 
 Südkorea hat eine der dramatischsten Veränderungen in den Dispositionspraktiken aller Nationen erlebt und wechselte innerhalb einer einzigen Generation von nahezu universeller Erdbestattung zur vorherrschenden Einäscherung.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Seoul_National_Cemetery_01_%2818290569278%29.jpg/1280px-Seoul_National_Cemetery_01_%2818290569278%29.jpg" alt="Nationalfriedhof Seoul in Dongjak-gu" loading="lazy" />
+<figcaption>Der Nationalfriedhof Seoul; Bestattung, Einäscherung und Naturbestattung regelt in Korea das Bestattungsgesetz, die Einäscherungsquote liegt über 90 Prozent.<span class="credit">Republic of Korea (Korea.net), <a href="https://commons.wikimedia.org/wiki/File:Seoul_National_Cemetery_01_(18290569278).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **Bestattungsdienstgesetz (장사 등에 관한 법률):** Dieses umfassende Gesetz, erlassen am 13. Januar 2000 und in Kraft getreten im Januar 2001, ersetzte das vorherige Bestattungs- und Gräbergesetz (매장 및 묘지 등에 관한 법률). Das Gesetz wurde durch die praktische Herausforderung der Landknappheit angetrieben: Bei einer Bevölkerung von etwa 52 Millionen, die eine bergige Halbinsel von 100.210 Quadratkilometern bewohnt, verbrauchten die traditionellen Bestattungspraktiken an Berghängen etwa 1 Prozent des nationalen Territoriums.
 
@@ -76,6 +82,11 @@ Die Transformation spiegelt einen dramatischen Wandel von konfuzianischen Bestat
 
 Die Vereinigten Staaten verwenden einen dezentralisierten Regulierungsansatz mit erheblicher staatlicher Variation und einer bundesstaatlichen Verbraucherschutzüberlagerung.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Spring_Time_at_Arlington_National_Cemetery%2C_Arlington%2C_Virginia_on_April_18%2C_2024_-_26.jpg/1280px-Spring_Time_at_Arlington_National_Cemetery%2C_Arlington%2C_Virginia_on_April_18%2C_2024_-_26.jpg" alt="Nationalfriedhof Arlington in Virginia" loading="lazy" />
+<figcaption>Der Nationalfriedhof Arlington; Bestattungs- und Friedhofsrecht ist in den USA überwiegend Sache der Bundesstaaten, für Nationalfriedhöfe gilt Bundesrecht.<span class="credit">Arlington National Cemetery, <a href="https://commons.wikimedia.org/wiki/File:Spring_Time_at_Arlington_National_Cemetery,_Arlington,_Virginia_on_April_18,_2024_-_26.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **FTC Funeral Rule (16 C.F.R. Part 453):** 1984 verabschiedet und 1994 geändert, verlangt die Funeral Rule von Bestattungsunternehmen, Verbrauchern eine Allgemeine Preisliste (GPL) zur Verfügung zu stellen, die alle Waren und Dienstleistungen aufschlüsselt, verbietet Falschdarstellungen, dass Einbalsamierung gesetzlich vorgeschrieben sei (was sie im Allgemeinen nicht ist), verbietet die Verpflichtung zum Kauf eines Sarges für die Einäscherung (Alternativen müssen angeboten werden) und verbietet die Konditionierung der Erbringung von Dienstleistungen vom Kauf von Gegenständen, die der Verbraucher nicht möchte. Verstöße werden mit zivilrechtlichen Strafen von bis zu 50.120 USD pro Verstoß (Anpassung 2024) geahndet.
 
 **Bundesstaatliche Bestattungsgesetze:** Bundesstaatliche Gesetze regeln die Friedhofslizenzierung und den -betrieb, Bestattungsgenehmigungen und Sterbeurkunden, Einäscherungsgenehmigung und -verfahren, Hausbestattung (in den meisten Staaten mit unterschiedlichen Beschränkungen erlaubt) sowie grüne/naturnahe Bestattungsoptionen. Etwa 30 Staaten haben spezifische Bestimmungen für grüne Bestattungen erlassen oder die Rechtmäßigkeit naturnaher Bestattungen ohne Einbalsamierung oder nicht biologisch abbaubare Särge bestätigt.
@@ -116,6 +127,11 @@ Die durchschnittlichen Bestattungskosten in Deutschland liegen zwischen 3.500 EU
 ### Reformdebatte
 
 Wachsende Kritik am Friedhofszwang ist von Verbraucherschutzorganisationen, Säkularisten und Umweltschützern aufgekommen. Der Verbraucherzentrale Bundesverband hat zur Liberalisierung aufgerufen, und mehrere Bürgerinitiativen setzen sich für das Recht ein, Urnen zu Hause aufzubewahren oder Asche frei zu verstreuen. Das Gegenargument betont, dass der Friedhofszwang die Würde der Toten schützt, Umweltstandards gewährleistet und unangemessene Entsorgung menschlicher Überreste verhindert.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Weg_im_Friedwald_Reinhardswald_%282018%29.jpg/1280px-Weg_im_Friedwald_Reinhardswald_%282018%29.jpg" alt="Weg im Friedwald Reinhardswald" loading="lazy" />
+<figcaption>Ein Weg im FriedWald Reinhardswald; Baumbestattungen sind eine der Alternativen, die die Reformdebatte um den Friedhofszwang eröffnet hat.<span class="credit">Rehabeam, <a href="https://commons.wikimedia.org/wiki/File:Weg_im_Friedwald_Reinhardswald_(2018).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Verfassungsrechtliche Dimensionen
 

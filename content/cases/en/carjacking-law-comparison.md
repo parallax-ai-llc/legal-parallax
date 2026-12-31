@@ -4,7 +4,8 @@ name: "Carjacking: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Violent Crime", "Property Crime"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Hijacking_Hotspot%2C_R511_in_Gauteng_%28South_Africa%29.jpg/1280px-Hijacking_Hotspot%2C_R511_in_Gauteng_%28South_Africa%29.jpg"
+imageCredit: "Olga Ernst, <a href=\"https://commons.wikimedia.org/wiki/File:Hijacking_Hotspot,_R511_in_Gauteng_(South_Africa).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carjacking"
 lastUpdated: "2026-03-11"
@@ -98,6 +99,11 @@ Many states have enacted standalone carjacking statutes with significant penalty
 **Holloway v. United States, 526 U.S. 1 (1999):**
 The United States Supreme Court addressed the intent element of 18 U.S.C. Section 2119 in a 7-2 decision. The Court held that "conditional intent" satisfies the statute's requirement of "intent to cause death or serious bodily harm." A defendant who intends to kill or seriously harm the driver only if the driver refuses to surrender the vehicle possesses sufficient intent for conviction. The Court reasoned that Congress intended to criminalize the typical carjacking carried out by means of a deliberate threat of violence, not merely the rare case of unconditional intent to harm regardless of the victim's response. Justice Stevens, writing for the majority, stated that the statute's intent element is satisfied when the government proves that at the moment the defendant demanded the car, he possessed the intent to seriously harm or kill the driver if necessary to steal the vehicle.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court building in Washington, D.C." loading="lazy" />
+<figcaption>In Holloway v. United States (1999) the Supreme Court held that conditional intent satisfies the federal carjacking statute, 18 U.S.C. Section 2119.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **United States v. Randolph, 93 F.3d 656 (9th Cir. 1996):**
 The Ninth Circuit upheld the constitutionality of Section 2119 under the Commerce Clause, finding that the interstate commerce nexus requirement was satisfied by the vehicle having been manufactured and shipped across state lines.
 
@@ -123,9 +129,19 @@ Germany possesses one of the oldest dedicated anti-carjacking provisions in the 
 
 Section 316a has a remarkable legislative history. Its predecessor, the "Gesetz gegen Raeuberischen Angriff auf Kraftfahrer" (Law Against Robbery Attacks on Motorists), was enacted on June 22, 1938. The statute was prompted by notorious robbery attacks carried out by the brothers Max and Walter Goetze, who used road traps and ambushes to rob motorists on German highways. The law was initially classified as a Verbrechen (serious crime) carrying a mandatory death penalty. After the fall of the Nazi regime, the provision was retained in the Federal Republic's criminal code but reformed to its current penalty structure.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Bundesarchiv_Bild_183-2005-0217-500%2C_Reichsautobahn_Berlin-M%C3%BCnchen.jpg" alt="Reichsautobahn between Berlin and Munich in the 1930s" loading="lazy" />
+<figcaption>The 1938 law against robbery attacks on motorists, the predecessor of Section 316a StGB, was enacted as the new Reichsautobahn network opened Germany to long-distance car travel.<span class="credit">Unknown author Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-2005-0217-500,_Reichsautobahn_Berlin-M%C3%BCnchen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### Key Elements
 
 **Exploitation of road traffic conditions (Ausnutzung der besonderen Verhaeltnisse des Strassenverkehrs):** The offense requires that the perpetrator exploit the specific vulnerabilities arising from road traffic -- such as the driver's limited ability to defend themselves while operating a vehicle, reduced visibility, or isolation on remote roads. The Bundesgerichtshof (BGH) has interpreted this element to require a functional connection between the attack and the traffic situation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Federal Court of Justice building in Karlsruhe" loading="lazy" />
+<figcaption>The Bundesgerichtshof in Karlsruhe has defined the elements of Section 316a StGB, including the exploitation of road traffic conditions.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Attack on freedom of decision (Angriff auf die Entschlussfreiheit):** The BGH has held that the attack need not involve physical violence; an assault on the driver's freedom of decision-making suffices. This includes threats, deception that causes the driver to stop, or creating road hazards.
 

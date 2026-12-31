@@ -4,7 +4,8 @@ name: "アファーマティブ・アクション：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["憲法", "平等法", "雇用法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Students_for_Fair_Admissions_Rally.jpg/1280px-Students_for_Fair_Admissions_Rally.jpg"
+imageCredit: "Whoisjohngalt, <a href=\"https://commons.wikimedia.org/wiki/File:Students_for_Fair_Admissions_Rally.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Affirmative_action"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 
 割当を満たさない雇用主は未充足ポストごとに課徴金（장애인고용부담금）を支払わなければならない。2024年時点で課徴金は未充足ポスト1件あたり月額約120万ウォンであった。韓国障害者雇用公団（한국장애인고용공단）がこの制度を管理している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="ソウル汝矣島の韓国国会議事堂。" loading="lazy" />
+<figcaption>ソウル汝矣島の韓国国会議事堂。<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### ジェンダー平等措置
 
 男女雇用平等と仕事・家庭の両立支援に関する法律（남녀고용평등과 일·가정 양립 지원에 관한 법률）は雇用におけるジェンダー平等を促進するための一時的優遇措置（잠정적 우대조치）を認可している。経歴断絶女性等の経済活動促進法（경력단절여성등의 경제활동 촉진법）は労働市場に復帰する女性のための支援プログラムを提供している。
@@ -64,6 +70,11 @@ lastUpdated: "2026-03-11"
 
 合衆国憲法修正第14条の平等保護条項は、人種に基づく政府の分類が厳格審査を満たすことを要求する：やむにやまれぬ政府利益に資するよう狭く仕立てられていなければならない。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="ワシントンD.C.の米国連邦最高裁判所庁舎。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所庁舎。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Students for Fair Admissions v. Harvard, 600 U.S. 181 (2023)
 
 最高裁判所の6対3の判決は、ハーバード大学およびノースカロライナ大学の人種を考慮した入学プログラムが平等保護条項に違反すると判示した。Roberts首席判事の多数意見は、プログラムが（1）人種を否定的要素として使用し、人種に基づいて出願者を不利にした、（2）人種的均衡として機能した、（3）使用された手段と追求された教育的多様性目標の間に有意義な関連がなかった、（4）論理的終点がなかったと判示した。同判決はGrutter v. Bollinger, 539 U.S. 306 (2003)で確立された枠組みを事実上覆し、米国の高等教育における人種を考慮した入学を終了させた。
@@ -81,6 +92,11 @@ Lyndon B. Johnson大統領の大統領令11246（1965年）は連邦契約者に
 ### 法的枠組み
 
 基本法第3条第2項は規定する：「男女は同権である。国は男女の同権の実現を促進し、現存する不利益の除去のための措置をとる。」1994年に第2文を追加する改正がなされたこの条項は、ジェンダーに基づくアファーマティブ・アクションの明示的な憲法上の根拠を提供している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="ドイツ連邦議会が置かれるベルリンの国会議事堂（ライヒスターク）。" loading="lazy" />
+<figcaption>ドイツ連邦議会が置かれるベルリンの国会議事堂（ライヒスターク）。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 企業統治におけるジェンダークオータ
 
@@ -101,6 +117,11 @@ Lyndon B. Johnson大統領の大統領令11246（1965年）は連邦契約者に
 ### EU法的枠組み
 
 TFEU第157条第4項は規定する：「実務上の男女の完全な平等を確保する観点から、均等待遇の原則は、加盟国が過少代表の性別が職業活動を追求することを容易にし、または職業キャリアにおける不利益を防止もしくは補償するための特定の利益を提供する措置を維持または採用することを妨げない。」
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### CJEUポジティブ・アクション判例
 

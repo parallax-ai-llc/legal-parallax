@@ -4,7 +4,8 @@ name: "Informationsfreiheit: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Medienrecht", "Verwaltungsrecht", "Transparenzrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/US_National_Archives_Building.jpg/1280px-US_National_Archives_Building.jpg"
+imageCredit: "David Samuel, <a href=\"https://commons.wikimedia.org/wiki/File:US_National_Archives_Building.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_information"
 lastUpdated: "2026-03-11"
@@ -98,6 +99,11 @@ Der FOIA Improvement Act von 2016 kodifizierte den "foreseeable harm"-Standard u
 
 **Milner v. Department of the Navy, 562 U.S. 562 (2011):** Das Gericht schränkte Ausnahme 2 auf Akten ein, die sich auf interne Personalregeln und -praktiken beziehen, und wies die weiter gefasste "High 2"-Auslegung zurück, die das Zurückhalten von Informationen erlaubt hatte, wenn die Offenlegung eine Umgehung des Gesetzes ermöglichen würde.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Das Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Office of Government Information Services (OGIS)
 
 OGIS, das durch den OPEN Government Act von 2007 innerhalb der National Archives and Records Administration eingerichtet wurde, dient als föderaler FOIA-Ombudsmann. OGIS überprüft die Einhaltung durch Behörden, vermittelt in Streitigkeiten zwischen Antragstellern und Behörden und empfiehlt politische Verbesserungen. Die Entscheidungen von OGIS sind jedoch beratend und nicht bindend.
@@ -163,9 +169,19 @@ Die föderale Struktur Deutschlands bedeutet, dass separate Informationsfreiheit
 
 **Társaság a Szabadságjogokért gegen Ungarn (Beschwerde Nr. 37374/05, Urteil vom 14. April 2009):** Der Gerichtshof stellte eine Verletzung von Artikel 10 fest, als Ungarn den Antrag einer NRO auf Zugang zu einer beim Verfassungsgericht eingereichten Verfassungsbeschwerde ablehnte, und entschied, dass der Staat ein Hindernis für die Beschaffung von Informationen zu einer Angelegenheit von öffentlichem Interesse geschaffen hatte.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### EU-Verordnung 1049/2001
 
 Die Verordnung (EG) Nr. 1049/2001 über den Zugang der Öffentlichkeit zu Dokumenten des Europäischen Parlaments, des Rates und der Kommission sieht vor:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission" loading="lazy" />
+<figcaption>Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - Jeder EU-Bürger oder Einwohner hat das Recht, auf Dokumente der EU-Organe zuzugreifen
 - Drei Kategorien von Ausnahmen: öffentliches Interesse (öffentliche Sicherheit, Verteidigung, internationale Beziehungen, Finanzpolitik, Gerichtsverfahren, Ermittlungen), Privatsphäre und geschäftliche Interessen sowie Schutz von Entscheidungsprozessen

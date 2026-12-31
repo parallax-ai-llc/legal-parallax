@@ -4,7 +4,8 @@ name: "Ausländischer Grundbesitz: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Sachenrecht", "Internationales Recht", "Investitionsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Seongsan%2C_Jeju_Island.jpg/1280px-Seongsan%2C_Jeju_Island.jpg"
+imageCredit: "Bernard Gagnon, <a href=\"https://commons.wikimedia.org/wiki/File:Seongsan,_Jeju_Island.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_ownership"
 lastUpdated: "2026-03-11"
@@ -90,6 +91,11 @@ Das Committee on Foreign Investment in the United States (CFIUS), das unter dem 
 
 Florida Senate Bill 264, unterzeichnet am 8. Mai 2023, stellt eine bedeutende Abkehr vom traditionell offenen US-Ansatz dar. Das Gesetz verbietet Staatsbürgern Chinas, Russlands, des Iran, Nordkoreas, Kubas, Venezuelas und Syriens (und Einrichtungen, die in diesen Ländern ihren Sitz haben oder von Personen aus diesen Ländern kontrolliert werden), Grundeigentum innerhalb von 10 Meilen von Militäreinrichtungen, kritischen Infrastruktureinrichtungen und anderen spezifizierten Gebieten zu erwerben. Chinesischen Staatsbürgern ist zusätzlich der Erwerb von Agrarland überall in Florida und von Wohnimmobilien in bestimmten Gebieten untersagt. Das Gesetz wurde aus verfassungsrechtlichen Gleichbehandlungsgründen vor Gericht angefochten, mit laufenden Bundesgerichtsverfahren.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Tallahassee_-_Florida_State_Capitol_-_20220627114720.jpg/1280px-Tallahassee_-_Florida_State_Capitol_-_20220627114720.jpg" alt="Das Kapitol von Florida in Tallahassee; SB 264 (2023) beschränkt Grundstückskäufe durch Staatsangehörige von „countries of concern“" loading="lazy" />
+<figcaption>Das Kapitol von Florida in Tallahassee; SB 264 (2023) beschränkt Grundstückskäufe durch Staatsangehörige von „countries of concern“<span class="credit">Riis2602, <a href="https://commons.wikimedia.org/wiki/File:Tallahassee_-_Florida_State_Capitol_-_20220627114720.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Deutschland
 
 ### Rechtsrahmen
@@ -117,6 +123,11 @@ Die COVID-19-Pandemie verschärfte die Debatten über ausländische Investitione
 ### Freier Kapitalverkehr (Artikel 63 AEUV)
 
 Artikel 63 AEUV ist die grundlegende EU-Bestimmung zur Regelung des ausländischen Grundbesitzes: „Im Rahmen der Bestimmungen dieses Kapitels sind alle Beschränkungen des Kapitalverkehrs zwischen den Mitgliedstaaten sowie zwischen den Mitgliedstaaten und dritten Ländern verboten."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Der Gerichtshof der Europäischen Union in Luxemburg" loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Der EuGH hat durchgehend entschieden, dass diese Bestimmung das Recht zum Erwerb von Grundeigentum in einem anderen Mitgliedstaat umfasst:
 

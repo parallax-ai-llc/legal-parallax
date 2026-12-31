@@ -4,7 +4,8 @@ name: "大量監視：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["プライバシー法", "国家安全保障", "憲法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg/1280px-National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg"
+imageCredit: "National Security Agency, <a href=\"https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mass_surveillance"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 
 **憲法裁判所決定2018Hun-Ma68（2022年）――メタデータ保持：** 裁判所は、十分な保護措置なしに通信事業者が長期間にわたり通信メタデータを義務的に保持することが、プライバシーの権利（第17条）および通信の秘密（第18条）を侵害すると判示した。裁判所は国会に対し、比例的な保持期間およびアクセス制限を確立するために2023年12月31日までに法律を改正するよう命じた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="ソウルの韓国憲法裁判所" loading="lazy" />
+<figcaption>ソウルの韓国憲法裁判所<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **憲法裁判所決定2016Hun-Ma263（2018年）――パケット検閲：** 裁判所は、NISのインターネット通信監視のためのディープパケットインスペクション（DPI）の慣行を取り上げ、個別の司法認可なしの通信内容の検閲が憲法第18条に違反すると判示した。裁判所はメタデータ（より緩やかな基準に服する）と通信内容（司法令状を要する）を区別した。
 
 **憲法裁判所決定2009Hun-Ga17（2010年）――国家安全保障監視：** 裁判所は通信秘密保護法に基づく国家安全保障関連の監視の基本的枠組みを合憲としたが、捜査終了後の監視対象者への通知および継続的監視の必要性の司法審査を含む強化された手続的保護措置を要求した。
@@ -77,6 +83,11 @@ lastUpdated: "2026-03-11"
 | アップストリーム収集 | 第702条 | インターネット基幹インフラからの収集 |
 | XKeyscore | 大統領令12333号／第702条 | 収集された通信データのNSA分析ツール |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Edward_Snowden-2.jpg" alt="2013年にPRISMなどの大量収集プログラムを暴露したエドワード・スノーデン" loading="lazy" />
+<figcaption>2013年にPRISMなどの大量収集プログラムを暴露したエドワード・スノーデン<span class="credit">Laura Poitras / Praxis Films, <a href="https://commons.wikimedia.org/wiki/File:Edward_Snowden-2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### RISA（情報改革・米国安全保障法、2024年）
 
 連邦議会はRISAを通じて第702条を2026年4月まで再認可し、2024年4月20日に署名された。主要規定：
@@ -100,6 +111,11 @@ lastUpdated: "2026-03-11"
 2020年5月19日、連邦憲法裁判所はBNDの外国監視活動に関する画期的な判決を下し、以下のように判示した：
 
 1. **基本権の域外適用：** 裁判所は初めて、基本法第10条（電気通信の秘密）がドイツ領土からドイツの情報機関により通信を傍受される在外外国人を保護すると判示した。これは、基本権保護の従来の領域的範囲を超える劇的な拡大を意味した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Bundesverfassungsgericht.jpg/1280px-Bundesverfassungsgericht.jpg" alt="カールスルーエの連邦憲法裁判所" loading="lazy" />
+<figcaption>カールスルーエの連邦憲法裁判所<span class="credit">Nicola Quarz, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 2. **不十分な保護措置：** 裁判所は、BND-Gesetzが外国間監視に対する適切な保護措置を欠いていることを認定した。これには、不十分なターゲティング基準、ジャーナリストの通信に対する不適切な保護、独立した監視の欠如、および外国パートナーとの情報共有に対する不十分な制限が含まれる。
 
@@ -125,6 +141,11 @@ lastUpdated: "2026-03-11"
 - 外国パートナーに資料を伝達する際の注意事項
 - 資料を削除しなければならない状況
 - 実効的な権限を有する独立機関による監視
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Aerial_of_GCHQ%2C_Cheltenham%2C_Gloucestershire%2C_England_24May2017_arp.jpg/1280px-Aerial_of_GCHQ%2C_Cheltenham%2C_Gloucestershire%2C_England_24May2017_arp.jpg" alt="Big Brother Watch v. United Kingdom事件で大量傍受制度が審査されたチェルトナムのGCHQ本部" loading="lazy" />
+<figcaption>Big Brother Watch v. United Kingdom事件で大量傍受制度が審査されたチェルトナムのGCHQ本部<span class="credit">Adrian Pingstone, <a href="https://commons.wikimedia.org/wiki/File:Aerial_of_GCHQ,_Cheltenham,_Gloucestershire,_England_24May2017_arp.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Centrum för rättvisa v. Sweden (Application No. 35252/08, 大法廷, 2021年5月25日)：** Big Brother Watchと同日に出された同判決において、裁判所はスウェーデンの大量傍受制度もまた第8条に違反すると認定した。裁判所は同一の「エンドツーエンドの保護措置」枠組みを適用したが、スウェーデンの制度は一部の点で英国より堅固であったものの、セレクターの独立した認可および情報共有プロセスの適切な監視が依然として不足していると認定した。
 

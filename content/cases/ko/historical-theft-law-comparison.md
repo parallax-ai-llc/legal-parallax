@@ -4,7 +4,8 @@ name: "절도 및 횡령법: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사"
 occupation: ["법률사", "비교법", "재산법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Microcosm_of_London_Plate_058_-_Old_Bailey_%28colour%29.jpg/1280px-Microcosm_of_London_Plate_058_-_Old_Bailey_%28colour%29.jpg"
+imageCredit: "Thomas Rowlandson and Augustus Charles Pugin, <a href=\"https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_058_-_Old_Bailey_(colour).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theft"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-16"
 **에쉬눈나 법률(약 기원전 1930년):** 제12조는 야간에 주거 내에서 행해진 절도에 은 60세켈의 벌금을 규정했고; 제13조는 주간에 주거 침입을 수반하는 절도에 사형을 규정했는데 -- 이는 야간 절도를 더 가혹하게 취급한 후대 유럽법과의 흥미로운 역전이다.
 
 **히타이트 법률(약 기원전 1650~1500년):** 히타이트의 접근은 바빌로니아보다 눈에 띄게 온건했다. 제57~70조는 배상적 형벌로 절도를 다루었다: 말을 절취하면 15마리의 말을 배상; 역우를 절취하면 15마리의 소를 배상; 양을 절취하면 15마리의 양을 배상. 배수는 다양했으나 통상 함무라비의 30배보다 훨씬 적었다. 제95조는 노예가 주거에서 절취한 경우 배상하도록 규정했고; 배상할 수 없으면 코와 귀를 잘랐다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="신전과 왕궁 재산의 절도를 처벌하는 조항으로 시작하는 함무라비 법전 비석." loading="lazy" />
+<figcaption>신전과 왕궁 재산의 절도를 처벌하는 조항으로 시작하는 함무라비 법전 비석.<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 이집트 절도법
 
@@ -155,6 +161,11 @@ lastUpdated: "2026-03-16"
 **앵글로색슨 잉글랜드:** 정복 이전의 잉글랜드법은 절도에 대해 점차 가혹한 형벌을 발전시켰다:
 - 이네의 법(약 694년)은 현행범으로 잡힌 도둑을 살해하거나 그의 인명 가치(wergild)로 몸값을 받는 것을 허용했다. 이네는 소의 가치 미만과 이상의 절도를 구분했다.
 - 에셀스탄의 법(약 924~939년)은 도둑에 대한 성역 부여를 금지하고, 도난물의 가치가 8펜스를 초과하면 현행범으로 잡힌 도둑을 사면하지 않도록 규정했으며, "12세 이상인 경우"라는 중요한 단서를 달았는데 -- 이는 아동의 형사 책임을 다루는 최초의 규정 중 하나이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Lex_Salica_Wandalgarius_03.jpg/1280px-Lex_Salica_Wandalgarius_03.jpg" alt="절도에 대한 배상액을 정한 살리카 법전의 한 면(반달가리우스 필사본, 793)." loading="lazy" />
+<figcaption>절도에 대한 배상액을 정한 살리카 법전의 한 면(반달가리우스 필사본, 793).<span class="credit">Abbey library of St. Gallen, <a href="https://commons.wikimedia.org/wiki/File:Lex_Salica_Wandalgarius_03.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 사형으로의 전환
 

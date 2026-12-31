@@ -4,7 +4,8 @@ name: "Nuisance Law: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Tort Law", "Property Law", "Environmental Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Smoke_rising_from_a_factory_chimney.jpg/1280px-Smoke_rising_from_a_factory_chimney.jpg"
+imageCredit: "Shixart1985, <a href=\"https://commons.wikimedia.org/wiki/File:Smoke_rising_from_a_factory_chimney.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nuisance"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ The Environmental Dispute Adjustment Act (환경분쟁 조정법), enacted in 19
 
 **Seoul-Busan Expressway Noise Case:** Courts ordered the Korea Expressway Corporation to install noise barriers and pay compensation to residents along the expressway whose homes were exposed to noise exceeding 65 dB(A) during daytime hours.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/T%27way_Air_HL8306_22.07.2018._Gimpo_International_Airport%2C_Seoul._A_Boeing_737-800.jpg/1280px-T%27way_Air_HL8306_22.07.2018._Gimpo_International_Airport%2C_Seoul._A_Boeing_737-800.jpg" alt="Aircraft at Gimpo International Airport" loading="lazy" />
+<figcaption>Gimpo International Airport in Seoul. In 2015 the Supreme Court held that aircraft noise above 75 WECPNL around the airport exceeded the tolerable limit.<span class="credit">Howard Pulling, <a href="https://commons.wikimedia.org/wiki/File:T%27way_Air_HL8306_22.07.2018._Gimpo_International_Airport,_Seoul._A_Boeing_737-800.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Legal Framework
@@ -71,6 +77,11 @@ American nuisance law encompasses two distinct doctrines -- private nuisance and
 Private nuisance requires proof of substantial and unreasonable interference with the plaintiff's use and enjoyment of land. The Restatement (Second) of Torts Section 822 provides that an invasion is unreasonable if (a) the gravity of the harm outweighs the utility of the actor's conduct, or (b) the harm caused by the conduct is serious and the financial burden of compensating for the harm would not make continuation of the conduct infeasible.
 
 **Boomer v. Atlantic Cement Co., 26 N.Y.2d 219 (1970):** The New York Court of Appeals allowed a cement factory to continue operations despite finding a nuisance, conditioning continued operation on payment of permanent damages to affected landowners. This decision introduced economic balancing into nuisance injunction analysis and became a foundational case in law-and-economics scholarship.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Exshaw_Cement_Plant.jpg/1280px-Exshaw_Cement_Plant.jpg" alt="Cement plant with smokestacks" loading="lazy" />
+<figcaption>A cement plant. Boomer v. Atlantic Cement Co. (1970) let a cement plant keep operating on payment of permanent damages to its neighbours.<span class="credit">The Cosmonaut, <a href="https://commons.wikimedia.org/wiki/File:Exshaw_Cement_Plant.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en">CC BY-SA 2.5 ca</a></span></figcaption>
+</figure>
 
 ### Public Nuisance
 
@@ -87,6 +98,11 @@ Public nuisance theory has been deployed in several waves of mass litigation:
 ### Coming to the Nuisance
 
 The "coming to the nuisance" defense -- arguing that the plaintiff voluntarily moved to a location near the existing nuisance source -- is recognized in some jurisdictions but is not an absolute defense. In Spur Industries, Inc. v. Del E. Webb Development Co., 108 Ariz. 178 (1972), the Arizona Supreme Court issued a novel "compensated injunction," ordering the feedlot to relocate but requiring the developer to indemnify the feedlot for reasonable relocation costs.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Sun_City%2C_Arizona_%28101300784%29.jpg/1280px-Sun_City%2C_Arizona_%28101300784%29.jpg" alt="Sun City, Arizona from the air" loading="lazy" />
+<figcaption>Sun City, Arizona. In Spur Industries v. Del E. Webb (1972) the developer who built toward a cattle feedlot had to pay for the feedlot's relocation.<span class="credit">Ken Lund from Reno, Nevada, USA, <a href="https://commons.wikimedia.org/wiki/File:Sun_City,_Arizona_(101300784).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## Germany
 
@@ -121,6 +137,11 @@ The TA Lärm (Technische Anleitung zum Schutz gegen Lärm), most recently update
 
 In one of the most significant climate liability cases globally, Peruvian farmer Saúl Luciano Lliuya filed suit against RWE AG in the Essen Regional Court in 2015, alleging that RWE's greenhouse gas emissions contributed to glacial melt threatening his home. The Hamm Higher Regional Court ruled in November 2017 that the claim was admissible in principle, ordering an evidentiary phase on the causal connection between RWE's emissions and the glacial threat. The case remains pending and could establish a precedent for nuisance-based climate liability under BGB Section 1004 (removal and injunction claims) in conjunction with Section 906.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Sa%C3%BAl_Luciano_Lliuya_en_Essen%2C_2016.jpg" alt="Saúl Luciano Lliuya in Essen, 2016" loading="lazy" />
+<figcaption>Peruvian farmer and mountain guide Saúl Luciano Lliuya in Essen in 2016, during his climate lawsuit against RWE.<span class="credit">Alexander Luna, <a href="https://commons.wikimedia.org/wiki/File:Sa%C3%BAl_Luciano_Lliuya_en_Essen,_2016.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Remedies
 
 The primary remedy for nuisance under German law is the injunction claim under BGB Section 1004 (Beseitigungs- und Unterlassungsanspruch), which allows the affected landowner to demand cessation and prevention of the interference. Compensation under Section 906(2) sentence 2 is available when the immission must be tolerated because it arises from customary local use.
@@ -136,6 +157,16 @@ The ECHR has developed groundbreaking environmental nuisance jurisprudence under
 **Fadeyeva v. Russia (Application No. 55723/00, Judgment of June 9, 2005):** The Court found Russia in violation of Article 8 for failing to resettle the applicant from the "sanitary security zone" around a steel plant in Cherepovets, despite pollution levels exceeding national health standards. The Court held that the state had a positive obligation to prevent industrial pollution from reaching levels that seriously endangered health and well-being.
 
 **Klimaseniorinnen v. Switzerland (Application No. 53600/20, Grand Chamber Judgment of April 9, 2024):** In a landmark climate decision, the Grand Chamber found Switzerland in violation of Article 8 for failing to adopt sufficient measures to combat climate change. The Court held that Article 8 encompasses a right for individuals to effective protection by state authorities from the serious adverse effects of climate change on their lives, health, well-being, and quality of life.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Lorca_Colegiata_de_San_Patricio_and_panorama_of_Lorca_from_Iglesia_de_Santa_Maria_1.jpg/1280px-Lorca_Colegiata_de_San_Patricio_and_panorama_of_Lorca_from_Iglesia_de_Santa_Maria_1.jpg" alt="View of Lorca, Spain" loading="lazy" />
+<figcaption>Lorca, Spain, where fumes from a waste-treatment plant led to López Ostra v. Spain (1994).<span class="credit">Ymblanter, <a href="https://commons.wikimedia.org/wiki/File:Lorca_Colegiata_de_San_Patricio_and_panorama_of_Lorca_from_Iglesia_de_Santa_Maria_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU Environmental Noise Directive
 

@@ -4,7 +4,8 @@ name: "Prosecutorial Discretion: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Procedure", "Constitutional Law", "Legal Ethics"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg"
+imageCredit: "APK, <a href=\"https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prosecutorial_discretion"
 lastUpdated: "2026-03-11"
@@ -70,6 +71,11 @@ The prosecution function is rooted in Article II of the Constitution (executive 
 
 **United States v. Armstrong, 517 U.S. 456 (1996):** The Supreme Court reaffirmed the "broad discretion" of prosecutors in charging decisions, holding that a defendant challenging selective prosecution must demonstrate both discriminatory effect and discriminatory purpose -- a standard that courts have found nearly impossible to meet.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The United States Supreme Court Building in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Wayte v. United States, 470 U.S. 598 (1985):** The Court held that the decision to prosecute is "particularly ill-suited to judicial review" and that courts should not scrutinize the reasons behind prosecution decisions unless there is evidence of constitutional violation.
 
 ### Plea Bargaining
@@ -132,6 +138,11 @@ Germany introduced a statutory framework for negotiated agreements in 2009, foll
 - The court is not bound if new facts emerge
 - The defendant's confession must be voluntary
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="The Federal Constitutional Court of Germany (Bundesverfassungsgericht) in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Constitutional Court of Germany (Bundesverfassungsgericht) in Karlsruhe.<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 In BVerfGE 133, 168 (2013), the Federal Constitutional Court upheld the constitutionality of Section 257c but imposed strict conditions, finding that the widespread deviation from statutory requirements in practice (particularly off-the-record agreements) was unconstitutional.
 
 ### Klageerzwingungsverfahren (Compelled Prosecution Procedure)
@@ -147,6 +158,11 @@ The German prosecutor (Staatsanwalt) serves as the "Herr des Ermittlungsverfahre
 ### Positive Obligations Doctrine
 
 The ECHR has addressed prosecutorial discretion primarily through the positive obligations to investigate and prosecute serious offenses:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Osman v. United Kingdom, Application No. 23452/94, Judgment of October 28, 1998:** The Court established that Article 2 (right to life) may require effective prosecution of perpetrators, though it does not require prosecution in every individual case.
 

@@ -4,7 +4,8 @@ name: "Grenzüberschreitende Urteile: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Internationales Recht", "Zivilprozessrecht", "Internationales Privatrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg"
+imageCredit: "FrDr, <a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Enforcement_of_foreign_judgments"
 lastUpdated: "2026-03-11"
@@ -49,6 +50,11 @@ Die Behandlung ausländischer Urteile über Strafschadensersatz war ein bedeuten
 
 Die Entscheidung des Obersten Gerichtshofs in 대법원 2015다207747 (29. Juni 2017) klärte das Erfordernis der Gegenseitigkeit und stellte fest, dass die Gegenseitigkeit anhand der allgemeinen Anerkennungsvoraussetzungen in der ausländischen Rechtsordnung beurteilt werden sollte und nicht durch Anforderung identischer Verfahrensmechanismen. Das Gericht verfolgte einen flexiblen Ansatz und prüfte, ob die Anforderungen der ausländischen Rechtsordnung nicht wesentlich belastender sind als die Koreas.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Gebäude des Obersten Gerichtshofs Koreas in Seoul" loading="lazy" />
+<figcaption>In der Entscheidung 2015Da207747 (2017) legte der Oberste Gerichtshof Koreas das Gegenseitigkeitserfordernis des Art. 217 Zivilprozessgesetz flexibel aus.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Zusammenfassung des Ansatzes
 
 | Voraussetzung | Koreanische Anwendung |
@@ -80,6 +86,11 @@ Anders als in Südkorea und Deutschland verlangt der UFCMJRA keine Gegenseitigke
 ### Hilton v. Guyot (1895)
 
 Die Entscheidung des Supreme Court in Hilton v. Guyot, 159 U.S. 113 (1895), begründete den Common-Law-Rahmen für die Anerkennung ausländischer Urteile, einschließlich eines Gegenseitigkeitserfordernisses. UFMJRA und UFCMJRA haben Hilton in Staaten, die sie übernommen haben, jedoch weitgehend ersetzt und das Gegenseitigkeitserfordernis beseitigt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Mit Hilton v. Guyot (1895) schuf der U.S. Supreme Court den Common-Law-Rahmen für die Anerkennung ausländischer Urteile einschließlich eines Gegenseitigkeitserfordernisses.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### US-Urteile im Ausland
 
@@ -115,6 +126,11 @@ Deutschland operiert in einem dualen Rahmen: § 328 der Zivilprozessordnung (ZPO
 
 Deutsche Gerichte haben durchgehend entschieden, dass US-Urteile über Strafschadensersatz mit dem deutschen ordre public unvereinbar sind, soweit sie den Ausgleichsschadensersatz übersteigen. Der Bundesgerichtshof (BGH) hat diesen Grundsatz in seiner Entscheidung vom 4. Juni 1992 (IX ZR 149/91) festgelegt und entschieden, dass der Strafanteil eines US-Schadensersatzurteils nach § 328 Abs. 1 Nr. 4 ZPO nicht anerkannt werden kann. Der BGH hat jedoch den Ausgleichsanteil solcher Urteile anerkannt. Neuere Entscheidungen haben diese Position nuanciert und anerkannt, dass ein Schadensersatzbestandteil mit Abschreckungsfunktion mit dem deutschen Recht vereinbar sein kann, insbesondere da das deutsche Recht selbst in bestimmten Bereichen Strafelemente integriert hat.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Bundesgerichtshof in Karlsruhe" loading="lazy" />
+<figcaption>Mit Urteil vom 4. Juni 1992 (IX ZR 149/91) versagte der Bundesgerichtshof dem Strafschadensersatzanteil eines US-Urteils wegen Verstoßes gegen den ordre public die Anerkennung.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Brüssel Ia (EU-Urteile)
 
 Innerhalb der EU hat die Verordnung (EU) Nr. 1215/2012 (Brüssel Ia) die Anerkennung und Vollstreckung von Urteilen grundlegend verändert. Mit Wirkung vom 10. Januar 2015 hat die Verordnung das Exequatur-Verfahren für Urteile aus anderen EU-Mitgliedstaaten abgeschafft. Ein in einem Mitgliedstaat erlassenes und dort vollstreckbares Urteil ist in anderen Mitgliedstaaten ohne eine Vollstreckbarerklärung vollstreckbar (Artikel 39). Die Gründe für die Verweigerung der Anerkennung sind begrenzt und dürfen keine Sachprüfung umfassen (Artikel 45-46).
@@ -149,6 +165,11 @@ Das Übereinkommen vom 2. Juli 2019 über die Anerkennung und Vollstreckung ausl
 ### EGMR-Rechtsprechung
 
 Der EGMR hat sich mit der grenzüberschreitenden Urteilsvollstreckung nach Artikel 6 Abs. 1 EMRK befasst.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>In Hornsby v. Greece (1997) entschied der Straßburger Gerichtshof, dass das Recht auf Zugang zu Gericht nach Art. 6 Abs. 1 auch die Vollstreckung von Urteilen umfasst.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Hornsby/Griechenland (Beschw.-Nr. 18357/91, Urteil vom 19. März 1997):** Der Gerichtshof entschied, dass das Recht auf Zugang zu einem Gericht nach Artikel 6 Abs. 1 das Recht auf Vollstreckung eines Urteils umfasst. Die Nichtvollstreckung eines endgültigen innerstaatlichen Urteils durch einen Staat stellt eine Verletzung von Artikel 6 dar.
 

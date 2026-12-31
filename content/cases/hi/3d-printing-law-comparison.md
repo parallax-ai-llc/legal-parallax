@@ -4,7 +4,8 @@ name: "3D प्रिंटिंग कानून: अंतर-न्या
 date: "2026-03-16"
 nationality: "वैश्विक"
 occupation: ["कानूनी विश्लेषण", "तुलनात्मक कानून", "प्रौद्योगिकी कानून"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Prusa_i3_3D_Printer_-_Reprap_-_Completed.jpg/1280px-Prusa_i3_3D_Printer_-_Reprap_-_Completed.jpg"
+imageCredit: "John Abella, <a href=\"https://commons.wikimedia.org/wiki/File:Prusa_i3_3D_Printer_-_Reprap_-_Completed.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/3D_printing"
 lastUpdated: "2026-03-16"
@@ -63,6 +64,11 @@ lastUpdated: "2026-03-16"
 
 संयुक्त राज्य अमेरिका में कोई समर्पित 3D प्रिंटिंग कानून नहीं है, यह प्रौद्योगिकी की बहुआयामी चुनौतियों पर मौजूदा कानूनी ढांचे लागू करता है।
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Liberator.3d.gun.vv.01.jpg/1280px-Liberator.3d.gun.vv.01.jpg" alt="लिबरेटर, 2013 में डिफेंस डिस्ट्रिब्यूटेड द्वारा डिज़ाइन की गई एकल-शॉट पिस्तौल, जो लगभग पूरी तरह प्लास्टिक से प्रिंट होती है।" loading="lazy" />
+<figcaption>लिबरेटर, 2013 में डिफेंस डिस्ट्रिब्यूटेड द्वारा डिज़ाइन की गई एकल-शॉट पिस्तौल, जो लगभग पूरी तरह प्लास्टिक से प्रिंट होती है।<span class="credit">Vvzvlad, <a href="https://commons.wikimedia.org/wiki/File:Liberator.3d.gun.vv.01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **बौद्धिक संपदा:**
 
 - **पेटेंट कानून (35 U.S.C.):** Section 271(a) के तहत प्रत्यक्ष उल्लंघन तब होता है जब कोई व्यक्ति बिना प्राधिकरण के पेटेंट आविष्कार का निर्माण, उपयोग या बिक्री करता है। पेटेंट आविष्कार को मूर्त रूप देने वाली 3D-प्रिंटेड वस्तु का निर्माण प्रत्यक्ष उल्लंघन है। अप्रत्यक्ष उल्लंघन के संबंध में अधिक जटिल प्रश्न उत्पन्न होते हैं: Section 271(b) (प्रेरण) और Section 271(c) (सहायक उल्लंघन) CAD फाइलों के वितरण तक पहुंच सकते हैं जो दूसरों को पेटेंट वस्तुओं को 3D-प्रिंट करने में सक्षम बनाते हैं। CAD फाइल के वितरक को प्रेरण के लिए उत्तरदायी ठहराया जा सकता है यदि वे विशेष रूप से पेटेंट उल्लंघन को प्रोत्साहित करने का इरादा रखते हैं, या सहायक उल्लंघन के लिए यदि CAD फाइल का कोई महत्वपूर्ण गैर-उल्लंघनकारी उपयोग नहीं है।
@@ -72,6 +78,11 @@ lastUpdated: "2026-03-16"
 ### 3D-प्रिंटेड आग्नेयास्त्र
 
 **Undetectable Firearms Act (18 U.S.C. Section 922(p)):** किसी भी ऐसे आग्नेयास्त्र के निर्माण, आयात, बिक्री, शिपमेंट, वितरण, कब्जे, हस्तांतरण या प्राप्ति पर प्रतिबंध लगाता है जो वॉक-थ्रू मेटल डिटेक्टरों द्वारा पता नहीं लगाया जा सकता या जो एक्स-रे मशीनों द्वारा जांचे जाने पर अन्य वस्तुओं से भिन्न छवि उत्पन्न नहीं करता। यह अधिनियम 1988 में अधिनियमित किया गया और समय-समय पर पुनः प्राधिकृत किया गया, 3D-प्रिंटेड आग्नेयास्त्रों (जिनमें से कई प्लास्टिक हैं) पर इसका अनुप्रयोग एक केंद्रीय चिंता है।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/3-D_Printing_at_FDA_%288215%29.jpg/1280px-3-D_Printing_at_FDA_%288215%29.jpg" alt="एफडीए की प्रयोगशाला में 3D-प्रिंटेड चिकित्सा उपकरण घटकों की जाँच करते शोधकर्ता।" loading="lazy" />
+<figcaption>एफडीए की प्रयोगशाला में 3D-प्रिंटेड चिकित्सा उपकरण घटकों की जाँच करते शोधकर्ता।<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:3-D_Printing_at_FDA_(8215).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Defense Distributed v. U.S. Department of State:** Cody Wilson द्वारा स्थापित Defense Distributed ने 3D-प्रिंटेबल आग्नेयास्त्र CAD फाइलें ऑनलाइन प्रकाशित करने की मांग की। अमेरिकी विदेश विभाग ने शुरू में ITAR के तहत प्रकाशन अवरुद्ध किया, यह तर्क देते हुए कि फाइलें रक्षा वस्तुएं थीं जिनके निर्यात के लिए लाइसेंस की आवश्यकता थी। 2018 में, विदेश विभाग ने मामला निपटा लिया, प्रभावी रूप से प्रकाशन की अनुमति दी, लेकिन कई राज्यों (वाशिंगटन के नेतृत्व में) ने वितरण को अवरुद्ध करने वाले निषेधाज्ञा प्राप्त किए। मामले ने प्रथम संशोधन, शस्त्र निर्यात नियंत्रण, और डिजिटल विनिर्माण प्रौद्योगिकी के प्रतिच्छेदन के बारे में मौलिक प्रश्न उठाए।
 
@@ -96,6 +107,11 @@ lastUpdated: "2026-03-16"
 ### कानूनी ढांचा
 
 जर्मनी EU विनियामक ढांचे के भीतर 3D प्रिंटिंग को विनियमित करता है, जबकि घरेलू कानून आग्नेयास्त्र और उत्पाद सुरक्षा में अतिरिक्त विशिष्टता प्रदान करता है।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/3-D_Printed_Prosthetic_Hand_%285229%29_%2818306292659%29.jpg/1280px-3-D_Printed_Prosthetic_Hand_%285229%29_%2818306292659%29.jpg" alt="3D-प्रिंटेड कृत्रिम हाथ — अनुकूलित चिकित्सा उपकरण एडिटिव मैन्युफैक्चरिंग का तेज़ी से बढ़ता उपयोग हैं।" loading="lazy" />
+<figcaption>3D-प्रिंटेड कृत्रिम हाथ — अनुकूलित चिकित्सा उपकरण एडिटिव मैन्युफैक्चरिंग का तेज़ी से बढ़ता उपयोग हैं।<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:3-D_Printed_Prosthetic_Hand_(5229)_(18306292659).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **बौद्धिक संपदा:**
 
@@ -138,6 +154,11 @@ lastUpdated: "2026-03-16"
 ### EU Machinery Regulation (Regulation (EU) 2023/1230)
 
 जनवरी 2027 से Machinery Directive 2006/42/EC को प्रतिस्थापित करते हुए, नया Machinery Regulation मशीनरी के रूप में 3D प्रिंटरों पर और 3D-प्रिंटेड उत्पादों पर लागू होता है जो मशीनरी या मशीनरी घटक हैं। विनियम अनुरूपता मूल्यांकन और CE चिह्नांकन की आवश्यकता है, एडिटिव मैन्युफैक्चरिंग प्रक्रियाओं पर विशेष ध्यान देते हुए जो मशीनरी भागों की संरचनात्मक अखंडता को प्रभावित कर सकती हैं।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="स्ट्रासबर्ग में यूरोपीय संसद का पूर्ण सत्र कक्ष।" loading="lazy" />
+<figcaption>स्ट्रासबर्ग में यूरोपीय संसद का पूर्ण सत्र कक्ष।<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### EU स्तर पर बौद्धिक संपदा
 

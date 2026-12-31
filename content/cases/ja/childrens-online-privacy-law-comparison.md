@@ -4,7 +4,8 @@ name: "児童のオンラインプライバシー：多法域間法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["テクノロジー法", "プライバシー法", "児童保護"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Federal_Trade_Commission_Building_3.jpg/1280px-Federal_Trade_Commission_Building_3.jpg"
+imageCredit: "Kurt Kaiser, <a href=\"https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_3.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Children%27s_Online_Privacy_Protection_Act"
 lastUpdated: "2026-03-11"
@@ -50,11 +51,21 @@ lastUpdated: "2026-03-11"
 
 韓国における青少年のデジタル保護への歴史的アプローチは、ゲーム規制によって大きく形成された。現在は廃止されている「シャットダウン法」（シンデレラ法、2011-2021年）は、16歳未満の未成年者が午前0時から午前6時までオンラインゲームにアクセスすることを禁止していた。その廃止は保護者の選択モデルへの移行を反映しており、ゲーム産業振興法は現在、保護者の同意に基づく「選択的保護制度」（선택적 보호제도）を規定している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/2020-03-08_10.25.33_PC_bang_in_South_Korea.jpg/1280px-2020-03-08_10.25.33_PC_bang_in_South_Korea.jpg" alt="韓国の PC バン（ネットカフェ）の店内" loading="lazy" />
+<figcaption>韓国の青少年オンライン保護政策は、16歳未満の深夜0時から午前6時までのオンラインゲーム利用を禁じたシャットダウン制（2011-2021年）などのゲーム規制に長く影響されてきた。<span class="credit">MatthieuRicard, <a href="https://commons.wikimedia.org/wiki/File:2020-03-08_10.25.33_PC_bang_in_South_Korea.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### 法的枠組み
 
 米国は、COPPAを通じて児童のオンラインプライバシー保護の先駆者となり、最近ではKOSAを通じて保護を拡大した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/1280px-US_Capitol_west_side.JPG" alt="ワシントンD.C.の合衆国議会議事堂西側正面" loading="lazy" />
+<figcaption>連邦議会は1998年、13歳未満の子どもの情報収集前に検証可能な保護者の同意を求める児童オンラインプライバシー保護法（COPPA）を制定した。<span class="credit">Martin Falbisoner, <a href="https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **児童オンラインプライバシー保護法（COPPA, 15 U.S.C. Sections 6501-6506, 1998年）:** COPPAは、13歳未満の児童を対象とした商業ウェブサイト及びオンラインサービスの運営者、又は13歳未満の児童から個人情報を収集していることを実際に知っている運営者に適用される。FTCはCOPPA規則（16 C.F.R. Part 312）を通じてCOPPAを執行している。
 
@@ -126,9 +137,19 @@ FTCは2024年にCOPPA規則を大幅に更新した：
 
 第8条は、情報社会サービスが児童に直接提供される場合、同意に基づく処理は、児童が16歳以上（又は加盟国が設定したそれより低い年齢、ただし13歳を下回ることはできない）である場合にのみ適法であると定めている。児童が適用年齢を下回る場合、処理は、親権者が同意を与えるか又は承認した場合にのみ適法である。管理者は、利用可能な技術を考慮した上で、保護者の同意を確認するための合理的な努力を行わなければならない。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="ストラスブールの欧州議会議場" loading="lazy" />
+<figcaption>GDPR 第8条はデジタル同意年齢を原則16歳とし、加盟国が13歳を下限として引き下げることを認めている。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### デジタルサービス法 ― 未成年者の保護
 
 **第28条（未成年者の保護）:** 未成年者がアクセスできるオンラインプラットフォームは、未成年者の高度なプライバシー、安全性、及びセキュリティを確保するための適切かつ相応の措置を講じなければならない。プラットフォームは、受信者が未成年者であることを合理的に確信している場合、未成年利用者の個人データを使用したプロファイリングに基づく広告を表示してはならない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧州委員会本部が置かれるブリュッセルのベルレモン・ビル" loading="lazy" />
+<figcaption>デジタルサービス法第28条により未成年者へのプロファイリングに基づく広告は禁止され、超大規模プラットフォームは欧州委員会が監督する。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **第34-35条（VLOP リスク評価）:** 超大規模オンラインプラットフォームは、児童の身体的・精神的幸福に対するリスクを含む、設計、機能、及び使用から生じるシステミックリスクを評価しなければならない。合理的で相応かつ効果的な軽減措置を実施しなければならない。
 
@@ -143,6 +164,11 @@ FTCは2024年にCOPPA規則を大幅に更新した：
 ### 欧州人権裁判所
 
 **K.U. v. Finland (Application No. 2872/02, Judgment of December 2, 2008):** 裁判所は、フィンランド法がインターネット出会い系サイトに12歳の少年に関する性的広告を投稿した人物の身元特定を許容しなかった事案で、第8条違反を認定した。この判決は、インターネット利用者の匿名性を制限することが必要な場合でも、国家はオンラインにおける児童に対する犯罪の加害者の身元特定のための効果的な仕組みを提供する積極的義務を第8条に基づいて負うことを確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの裁判所は K.U. v. Finland（2008年）で、第8条はオンラインで子どもを標的にした者を特定する実効的な法的手段を求めていると判断した。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Buturugă v. Romania (Application No. 56867/15, Judgment of February 11, 2020):** 裁判所は、未成年者に影響を与えるオンライン暴力を扱い、国内当局が児童を標的としたネットいじめを適切に捜査しなかった場合について第8条違反を認定した。この判決は、児童のデジタルプライバシー及びセキュリティを保護する国家の積極的義務を強化した。
 

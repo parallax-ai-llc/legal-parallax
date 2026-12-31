@@ -4,7 +4,8 @@ name: "Foreign Judgments: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Civil Procedure", "International Law", "Commercial Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg"
+imageCredit: "Gzen92, <a href=\"https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Enforcement_of_foreign_judgments"
 lastUpdated: "2026-03-11"
@@ -52,6 +53,11 @@ South Korea's foreign judgment recognition regime is governed by the Civil Proce
 
 **Supreme Court Decision 2016Da237624 (2019) -- Chinese Judgment Recognition:** The Court denied recognition of a Chinese court judgment on reciprocity grounds, finding that China's conditions for recognizing Korean judgments were materially more burdensome than Korea's conditions for recognizing Chinese judgments.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho-dong, Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-dong, Seoul<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Penalties for Non-Compliance
 
 There are no penalties for failing to voluntarily comply with a foreign judgment. The judgment creditor must pursue recognition and enforcement through the Korean courts. Once an enforcement judgment is obtained, standard civil execution procedures (property seizure, wage garnishment, etc.) apply.
@@ -61,6 +67,11 @@ There are no penalties for failing to voluntarily comply with a foreign judgment
 ### Legal Framework
 
 The United States has no federal statute governing the recognition of foreign-country judgments. Recognition is primarily a matter of state law.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The United States Supreme Court Building in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Uniform Foreign-Country Money Judgments Recognition Act (UFCMJRA, 2005):** Adopted by approximately 30 states and the District of Columbia, the UFCMJRA provides a systematic framework for recognizing foreign-country money judgments. Key provisions:
 
@@ -115,6 +126,11 @@ Within the EU, Germany applies the comprehensive framework of the Brussels I Rec
 
 German courts have consistently held that foreign punitive damages awards are partially contrary to German public policy (ordre public). In BGH Decision IX ZB 2/97 (2001), the Federal Court of Justice held that recognition of a U.S. punitive damages award is excluded to the extent that the damages exceed the actual harm suffered. However, compensatory elements embedded within a "punitive damages" label may be recognized. This approach mirrors the Korean Supreme Court's subsequent treatment.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Lugano Convention
 
 Germany (as an EU member state) is party to the Lugano Convention on Jurisdiction and the Recognition and Enforcement of Judgments in Civil and Commercial Matters (2007), which extends the Brussels regime to Switzerland, Norway, and Iceland.
@@ -150,6 +166,11 @@ The Convention, concluded on July 2, 2019, at the Twenty-Second Session of the H
 **Case C-559/14, Meroni v. Recoletos (2016):** The CJEU addressed the relationship between the Brussels I Recast and public policy, holding that the public policy exception must be interpreted strictly and applied only where recognition or enforcement would be manifestly incompatible with the legal order of the requested state, affecting a fundamental principle.
 
 **Case C-681/13, Diageo Brands v. Simiramida (2015):** The CJEU held that an error of law by the court of origin, even regarding EU law, does not in itself constitute a ground for refusing recognition under the public policy exception. The Court emphasized the principle of mutual trust between EU member states.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="The Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

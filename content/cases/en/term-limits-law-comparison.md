@@ -4,7 +4,8 @@ name: "Term Limits: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Election Law", "Constitutional Law", "Governance"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/FDR_in_1933.jpg/1280px-FDR_in_1933.jpg"
+imageCredit: "Elias Goldensky, <a href=\"https://commons.wikimedia.org/wiki/File:FDR_in_1933.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Term_limit"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ Term limits -- constitutional or statutory restrictions on the number of terms o
 ### Legal Framework
 
 South Korea's presidential term limit is among the strictest in the world: a single five-year term with absolutely no possibility of re-election.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Blue_House_Seoul_3.jpg/1280px-Blue_House_Seoul_3.jpg" alt="Cheong Wa Dae (Blue House), Seoul" loading="lazy" />
+<figcaption>Cheong Wa Dae, the former presidential office in Seoul. Since 1987 Korean presidents serve a single five-year term.<span class="credit">kallerna, <a href="https://commons.wikimedia.org/wiki/File:Blue_House_Seoul_3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 70 of the Constitution (헌법 제70조):** "The term of office of the President shall be five years, and the President shall not be reelected" (대통령의 임기는 5년으로 하며, 중임할 수 없다). This provision is reinforced by Article 128(2), which states that any constitutional amendment proposal to extend the presidential term or to allow re-election shall not be effective for the President in office at the time of the proposal.
 
@@ -59,6 +65,11 @@ The single-term presidency has generated persistent calls for reform:
 The Constitutional Court has addressed term limit issues in several decisions:
 
 **Decision 96Hun-Ma74 (1996):** The Court affirmed that the prohibition on presidential re-election in Article 70 is a core constitutional provision reflecting the fundamental democratic values of the 1987 constitution.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_(2015).jpg/1280px-Constitutional_Court_of_Korea_(2015).jpg" alt="Constitutional Court of Korea, Seoul" loading="lazy" />
+<figcaption>Constitutional Court of Korea, Seoul<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **Decision 2004Hun-Na1 (2004, Presidential Impeachment):** In the impeachment proceedings against President Roh Moo-hyun, the Court's analysis implicitly relied on the single-term structure as a factor in evaluating the severity of the alleged constitutional violations, noting that the single-term presidency concentrates power and responsibility in ways that demand heightened compliance with constitutional norms.
 
@@ -118,6 +129,11 @@ The absence of Chancellor term limits is balanced by the constructive vote of no
 ### Debate on Chancellor Term Limits
 
 Following Angela Merkel's sixteen-year tenure, proposals for Chancellor term limits gained renewed attention. The CDU/CSU briefly debated incorporating a voluntary two-term commitment into its party statutes. However, constitutional scholars including Hans-Peter Schneider and Christoph Möllers have argued that formal Chancellor term limits would require a constitutional amendment and could conflict with the Bundestag's sovereign right to elect and maintain its preferred government under the principles of parliamentary democracy protected by the eternity clause (Article 79(3) GG).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Angela_Merkel_2019_cropped.jpg/1280px-Angela_Merkel_2019_cropped.jpg" alt="Angela Merkel" loading="lazy" />
+<figcaption>Angela Merkel, whose sixteen years as Chancellor revived the debate on chancellor term limits.<span class="credit">Raimond Spekking, <a href="https://commons.wikimedia.org/wiki/File:Angela_Merkel_2019_cropped.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## ECHR / EU
 

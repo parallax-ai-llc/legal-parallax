@@ -4,7 +4,8 @@ name: "网络中立性：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["科技法", "电信法", "互联网治理"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Net_Neutrality_Vigil_%2815730700002%29.jpg/1280px-Net_Neutrality_Vigil_%2815730700002%29.jpg"
+imageCredit: "Tim Pierce from Berlin, MA, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Net_Neutrality_Vigil_(15730700002).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Net_neutrality"
 lastUpdated: "2026-03-11"
@@ -76,6 +77,11 @@ KCC于2011年12月发布了《网络中立性及互联网流量管理指导方�
 | 2017 | Restoring Internet Freedom Order | Title I（再次重新分类） | 废除网络中立性规则；保留透明性 |
 | 2024 | Safeguarding and Securing the Open Internet Order | Title II（重新分类） | 恢复禁止封锁、禁止限速、禁止付费优先 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/FCC_HQ.jpg/1280px-FCC_HQ.jpg" alt="华盛顿特区第12街445号的联邦通信委员会旧总部" loading="lazy" />
+<figcaption>通过2010年、2015年和2017年网络中立命令的联邦通信委员会（FCC）旧总部，位于华盛顿特区西南第12街445号。<span class="credit">Ser Amantio di Nicolao, <a href="https://commons.wikimedia.org/wiki/File:FCC_HQ.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 2024年恢复
 
 FCC于2024年4月25日通过了Safeguarding and Securing the Open Internet Order，将宽带重新分类为Title II服务并恢复了三项明线规则。该命令在第六巡回法院受到挑战（Broadband ISP Association v. FCC），法院于2024年8月发布了中止令。该案提出了重大问题原则（如West Virginia v. EPA所阐述）是否限制FCC分类宽带权限的问题。
@@ -104,6 +110,11 @@ BNetzA积极执行网络中立性规则：
 - 调查了Deutsche Telekom（StreamOn）和Vodafone（Vodafone Pass）的零费率做法，在CJEU裁决后导致这些服务停止
 - 通过定期透明性报告监控流量管理做法
 - 提供测量工具（Breitbandmessung），允许消费者验证其实际宽带速度是否与广告速度一致
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Bundesnetzagentur_Bonn.JPG/1280px-Bundesnetzagentur_Bonn.JPG" alt="波恩的联邦网络局总部" loading="lazy" />
+<figcaption>德国联邦网络局（Bundesnetzagentur）位于波恩的总部。<span class="credit">Leit, <a href="https://commons.wikimedia.org/wiki/File:Bundesnetzagentur_Bonn.JPG">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 零费率执法
 
@@ -141,6 +152,11 @@ EU Open Internet Regulation于2015年11月25日通过，在全部27个成员国�
 
 **Deutsche Telekom案（合并案件C-339/20和C-340/20，2022年）：** 确认零费率结合数据上限耗尽后对非零费率流量的限速违反了该条例。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="卢森堡欧洲联盟法院" loading="lazy" />
+<figcaption>位于卢森堡基希贝格高原的欧洲联盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 数字单一市场背景
 
 网络中立性监管在更广泛的欧盟数字单一市场战略中运行，与European Electronic Communications Code (Directive 2018/1972)、Digital Services Act、Digital Markets Act和Data Act并行。
@@ -152,6 +168,11 @@ EU Open Internet Regulation于2015年11月25日通过，在全部27个成员国�
 **Ahmet Yıldırım v. Turkey (Application No. 3111/10, 2012)：** 法院认定土耳其对Google Sites的全面封锁违反了第10条（言论自由），确立了互联网封锁措施必须具有针对性和适当性。
 
 **Cengiz and Others v. Turkey (Application No. 48226/10, 2015)：** 法院认定土耳其封锁YouTube违反了第10条，加强了互联网平台接入受言论自由保护的原则。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡欧洲人权法院人权大楼" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

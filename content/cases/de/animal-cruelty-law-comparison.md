@@ -4,7 +4,8 @@ name: "Tierquälerei: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Strafrecht", "Tierschutz", "Umweltrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Dog_in_animal_shelter_in_Washington%2C_Iowa.jpg/1280px-Dog_in_animal_shelter_in_Washington%2C_Iowa.jpg"
+imageCredit: "Nhandler, <a href=\"https://commons.wikimedia.org/wiki/File:Dog_in_animal_shelter_in_Washington%2C_Iowa.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.5\">CC BY 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cruelty_to_animals"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ Tierquälerei -- die vorsätzliche Zufügung von Leid, Schaden oder Tod an Tiere
 ### Rechtsrahmen
 
 Südkoreas Tierquälereigesetze beruhen auf dem **Animal Protection Act** (동물보호법, Gesetz Nr. 14651), das erstmals 1991 erlassen und mehrfach umfassend überarbeitet wurde, zuletzt im Jahr 2024. Das Gesetz etabliert den Grundsatz, dass Tiere vor Missbrauch, Vernachlässigung und unnötigem Leid geschützt werden sollen, und legt positive Sorgfaltspflichten für Tierhalter und -halterinnen fest.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="Das Gebäude der Nationalversammlung in Yeouido, Seoul." loading="lazy" />
+<figcaption>Das Gebäude der Nationalversammlung in Yeouido, Seoul.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Wichtige Rechtsinstrumente umfassen:
 
@@ -77,6 +83,11 @@ Die Vereinigten Staaten gehen Tierquälerei durch ein duales System aus Bundes- 
 
 Auf einzelstaatlicher Ebene haben alle 50 Bundesstaaten Anti-Quälerei-Statuten. Stand 2025 enthalten 46 Bundesstaaten Verbrechensbestimmungen für schwere Quälerei mit vorsätzlicher Folter, Verstümmelung oder Tötung.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="Das Kapitol in Washington, D.C., Sitz des US-Kongresses." loading="lazy" />
+<figcaption>Das Kapitol in Washington, D.C., Sitz des US-Kongresses.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Strafen
 
 | Statut / Rechtsordnung | Verstoßart | Maximale Freiheitsstrafe | Maximale Geldstrafe |
@@ -103,6 +114,11 @@ Der PACT Act enthält Ausnahmen für Verhalten im Zusammenhang mit üblichen und
 ### Rechtsrahmen
 
 Deutschland bietet einige der stärksten rechtlichen Schutzmaßnahmen für Tiere weltweit und kombiniert verfassungsrechtliches Mandat, umfassende gesetzliche Regulierung und strafrechtliche Sanktionen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="Der Plenarsaal des Deutschen Bundestages im Reichstagsgebäude." loading="lazy" />
+<figcaption>Der Plenarsaal des Deutschen Bundestages im Reichstagsgebäude.<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 - **Artikel 20a des Grundgesetzes:** 2002 geändert, um die Worte "und die Tiere" einzubeziehen, lautet diese verfassungsrechtliche Bestimmung: "Der Staat schützt auch in Verantwortung für die künftigen Generationen die natürlichen Lebensgrundlagen und die Tiere im Rahmen der verfassungsmäßigen Ordnung durch die Gesetzgebung und nach Maßgabe von Gesetz und Recht durch die vollziehende Gewalt und die Rechtsprechung." Deutschland war eines der ersten Länder weltweit, das Tierschutz in seiner Verfassung verankert hat.
 - **§ 90a BGB:** Erklärt, dass "Tiere keine Sachen" sind und durch besondere Gesetze geschützt werden. Wo keine spezifische Bestimmung besteht, gelten die für Sachen geltenden Vorschriften entsprechend.
@@ -136,6 +152,11 @@ Ein charakteristisches Merkmal des deutschen Rechts ist die strafrechtliche Vera
 ### EU-Rechtsrahmen
 
 Die Europäische Union hat seit den 1970er Jahren einen umfassenden Korpus an Tierschutzgesetzgebung entwickelt, der auf der Anerkennung beruht, dass Tiere fühlende Wesen sind.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Der Plenarsaal des Europäischen Parlaments in Straßburg." loading="lazy" />
+<figcaption>Der Plenarsaal des Europäischen Parlaments in Straßburg.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 #### Vertragsgrundlage
 

@@ -4,7 +4,8 @@ name: "Gig Economy Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Labor Law", "Platform Economy", "Social Protection"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Uber_drivers_on_strike_at_Montparnasse%2C_Paris_3_February_2016.jpg/1280px-Uber_drivers_on_strike_at_Montparnasse%2C_Paris_3_February_2016.jpg"
+imageCredit: "Guilhem Vellut from Paris, France, <a href=\"https://commons.wikimedia.org/wiki/File:Uber_drivers_on_strike_at_Montparnasse,_Paris_3_February_2016.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gig_worker"
 lastUpdated: "2026-03-11"
@@ -73,6 +74,11 @@ The classification of gig workers has been the most legally contested employment
 
 **Dynamex Operations West v. Superior Court (2018):** The California Supreme Court adopted the ABC test for determining employee status under the state wage orders: a worker is an employee unless the hiring entity proves (A) the worker is free from control and direction, (B) the worker performs work outside the usual course of the hiring entity's business, and (C) the worker is customarily engaged in an independently established trade or business.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/California_State_Capitol.jpg/1280px-California_State_Capitol.jpg" alt="The California State Capitol in Sacramento, where AB 5 was enacted in 2019." loading="lazy" />
+<figcaption>The California State Capitol in Sacramento, where AB 5 was enacted in 2019.<span class="credit">Ronbo76, Killiondude, <a href="https://commons.wikimedia.org/wiki/File:California_State_Capitol.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **AB 5 (2019):** Codified the ABC test as the default classification standard. The "B" prong proved particularly challenging for platform companies, as it is difficult to argue that a ride-hailing driver performs work "outside the usual course" of a ride-hailing company's business.
 
 **Proposition 22 (2020):** A ballot initiative, funded by $200 million from Uber, Lyft, DoorDash, and Instacart, exempted app-based transportation and delivery network companies from AB 5. Prop 22 created a hybrid "independent contractor with benefits" model, guaranteeing earnings of at least 120 percent of the local minimum wage for engaged time, healthcare subsidies for drivers averaging 15+ hours per week, and occupational accident insurance. A California Superior Court declared Prop 22 unconstitutional in August 2021, but the California Court of Appeal reversed in March 2023, upholding the measure's validity.
@@ -136,6 +142,11 @@ Adopted on December 14, 2024, after years of negotiation, the Platform Workers D
 
 The Commission adopted Guidelines on December 29, 2022, clarifying that EU competition law does not prevent collective bargaining by solo self-employed persons who are in a comparable situation to workers. This addresses the antitrust barrier that had prevented platform workers classified as self-employed from negotiating collectively.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="The plenary chamber of the European Parliament, which adopted the Platform Workers Directive in 2024." loading="lazy" />
+<figcaption>The plenary chamber of the European Parliament, which adopted the Platform Workers Directive in 2024.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### CJEU
 
 **Uber BV v. Aslam (UK Supreme Court, 2021):** While technically a UK case decided post-Brexit, the UK Supreme Court's unanimous decision that Uber drivers are "workers" entitled to minimum wage, paid holidays, and other protections has been influential across Europe.
@@ -145,6 +156,11 @@ The Commission adopted Guidelines on December 29, 2022, clarifying that EU compe
 ### European Social Charter
 
 The European Committee of Social Rights has addressed platform work through its interpretation of Article 1 (right to work) and Article 4 (right to fair remuneration), finding that states must ensure that platform workers have access to fair working conditions regardless of their classification status.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="The Court of Justice of the European Union in Luxembourg." loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

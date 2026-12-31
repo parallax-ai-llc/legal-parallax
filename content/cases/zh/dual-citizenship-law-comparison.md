@@ -4,7 +4,8 @@ name: "双重国籍：跨司法管辖区比较"
 date: "2025-02-25"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "比较法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Passports-assorted.jpg/1280px-Passports-assorted.jpg"
+imageCredit: "Normadic, Quistnix and others, <a href=\"https://commons.wikimedia.org/wiki/File:Passports-assorted.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Multiple_citizenship"
 lastUpdated: "2026-03-11"
@@ -28,6 +29,11 @@ lastUpdated: "2026-03-11"
 | 《国籍法》第12条 | 放弃韩国国籍 | 允许自愿放弃；不可撤销 |
 | 《国籍法》第13条 | 国籍选择期限 | 女性在22岁前，男性在年满18岁当年的3月31日前，可申请延期 |
 | 《兵役法》第70条 | 兵役期间禁止放弃国籍 | 男性从18岁起至兵役完成前不得放弃韩国国籍 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg" alt="通过2010年《国籍法》修订有限度地允许多重国籍的韩国国会" loading="lazy" />
+<figcaption>通过2010年《国籍法》修订有限度地允许多重国籍的韩国国会<span class="credit">Alain Seguin at Flickr , from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 主要原则
 
@@ -91,6 +97,11 @@ lastUpdated: "2026-03-11"
 
 **Kawakita v. United States, 343 U.S. 717 (1952)：** 河北友也是美日双重国籍公民，因在二战期间在日本实施的行为被判犯有叛国罪。法院裁定，其双重国籍并不减轻其作为美国公民的义务，双重国籍公民同时对两国负有效忠义务。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="在Afroyim诉Rusk案（1967年）中裁定不得因在外国投票剥夺公民身份的美国联邦最高法院" loading="lazy" />
+<figcaption>在Afroyim诉Rusk案（1967年）中裁定不得因在外国投票剥夺公民身份的美国联邦最高法院<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -137,6 +148,11 @@ lastUpdated: "2026-03-11"
 
 **2024年改革后的影响：** 在2024年6月改革生效后的头六个月内，德国报告入籍申请显著增加，特别是来自土耳其、叙利亚和其他此前因放弃要求而被阻止的国民。土耳其是德国最大移民社区的来源国，也允许双重国籍。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="国会大厦。德国联邦议院在2024年国籍法改革中全面允许双重国籍" loading="lazy" />
+<figcaption>国会大厦。德国联邦议院在2024年国籍法改革中全面允许双重国籍<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院/欧盟框架
 
 ### 公约条款
@@ -176,6 +192,11 @@ lastUpdated: "2026-03-11"
 **Kuric and Others v. Slovenia（2012年），申请号 26828/06：** 大审判庭审理了斯洛文尼亚"被注销"居民案——前南斯拉夫国民在斯洛文尼亚独立后被非法撤销永久居留身份。法院认定违反了第8条和第13条，以及与第8条相结合的第14条，确立了对居留和国籍地位的任意变更违反公约权利。
 
 **K2 v. United Kingdom（2017年），申请号 42387/13：** 法院审理了以国家安全为由剥夺一名英国-苏丹双重国籍者英国公民身份的案件。申请被宣布不可受理，但法院的分析确认剥夺公民身份涉及第8条，且须具有比例性。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 成员国义务
 
@@ -266,6 +287,11 @@ lastUpdated: "2026-03-11"
 - **美国：** 最高法院在Afroyim v. Rusk案中的裁定为美国公民免受非自愿无国籍提供了强有力的保护。
 - **德国：** StAG第17条明确规定，丧失德国国籍不得导致无国籍。
 - **欧盟：** 欧盟法院在Rottmann和Tjebbes案中的判决要求在国籍撤销可能导致丧失欧盟公民身份时进行比例性审查，提供了额外的保护层。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Reiseausweis_Staatenlose1.jpg" alt="依据1954年公约签发的德国无国籍人旅行证件" loading="lazy" />
+<figcaption>依据1954年公约签发的德国无国籍人旅行证件<span class="credit">German government, <a href="https://commons.wikimedia.org/wiki/File:Reiseausweis_Staatenlose1.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 外交保护困境
 

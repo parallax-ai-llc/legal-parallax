@@ -4,7 +4,8 @@ name: "긱 경제 규제: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["노동법", "플랫폼 경제", "사회적 보호"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Uber_drivers_on_strike_at_Montparnasse%2C_Paris_3_February_2016.jpg/1280px-Uber_drivers_on_strike_at_Montparnasse%2C_Paris_3_February_2016.jpg"
+imageCredit: "Guilhem Vellut from Paris, France, <a href=\"https://commons.wikimedia.org/wiki/File:Uber_drivers_on_strike_at_Montparnasse,_Paris_3_February_2016.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gig_worker"
 lastUpdated: "2026-03-11"
@@ -73,6 +74,11 @@ lastUpdated: "2026-03-11"
 
 **Dynamex Operations West v. Superior Court (2018):** 캘리포니아 대법원은 주 임금 규정상 근로자 지위 판단을 위한 ABC 테스트를 채택하였다: 고용 주체가 (A) 근로자가 통제와 지시에서 자유롭고, (B) 근로자가 고용 주체의 통상적 사업 범위 밖의 업무를 수행하며, (C) 근로자가 관습적으로 독립적으로 설립된 거래 또는 사업에 종사하고 있음을 증명하지 않는 한 근로자는 피고용인이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/California_State_Capitol.jpg/1280px-California_State_Capitol.jpg" alt="2019년 AB 5가 제정된 새크라멘토의 캘리포니아 주의회 의사당." loading="lazy" />
+<figcaption>2019년 AB 5가 제정된 새크라멘토의 캘리포니아 주의회 의사당.<span class="credit">Ronbo76, Killiondude, <a href="https://commons.wikimedia.org/wiki/File:California_State_Capitol.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **AB 5 (2019):** ABC 테스트를 기본 분류 기준으로 법제화하였다. "B" 요건이 플랫폼 기업에 특히 도전적이었는데, 차량 호출 운전자가 차량 호출 회사의 "통상적 사업 범위 밖"의 업무를 수행한다고 주장하기 어렵기 때문이다.
 
 **Proposition 22 (2020):** Uber, Lyft, DoorDash 및 Instacart가 2억 달러를 출연한 주민투표 법안으로, 앱 기반 운송 및 배달 네트워크 회사를 AB 5에서 면제하였다. Prop 22는 "혜택이 있는 독립계약자"라는 혼합 모델을 만들어, 종사시간 동안 지역 최저임금의 120퍼센트 이상의 수입, 주당 15시간 이상 근무하는 운전자에 대한 의료보험 보조금, 산재보험을 보장하였다. 캘리포니아 상급법원은 2021년 8월 Prop 22를 위헌으로 선언하였으나, 캘리포니아 항소법원은 2023년 3월 이를 파기하여 그 효력을 인정하였다.
@@ -136,6 +142,11 @@ lastUpdated: "2026-03-11"
 
 유럽위원회는 2022년 12월 29일 단독 자영업자가 근로자와 비교 가능한 상황에 있는 경우 유럽연합 경쟁법이 이들의 단체교섭을 막지 않음을 명확히 하는 가이드라인을 채택하였다. 이는 자영업자로 분류된 플랫폼 근로자의 집단 교섭을 방해했던 독점금지법의 장벽을 해소한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="2024년 플랫폼노동 지침을 채택한 유럽의회의 본회의장." loading="lazy" />
+<figcaption>2024년 플랫폼노동 지침을 채택한 유럽의회의 본회의장.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 유럽연합사법재판소
 
 **Uber BV v. Aslam (영국 대법원, 2021):** 기술적으로는 브렉시트 이후 결정된 영국 사건이나, Uber 운전자가 최저임금, 유급 휴가 및 기타 보호를 받을 자격이 있는 "근로자"라는 영국 대법원의 만장일치 결정은 유럽 전역에 영향을 미쳤다.
@@ -145,6 +156,11 @@ lastUpdated: "2026-03-11"
 ### 유럽사회헌장
 
 유럽사회권위원회는 제1조(노동의 권리)와 제4조(공정한 보수를 받을 권리)의 해석을 통해 플랫폼 노동을 다루어, 국가는 분류 지위와 관계없이 플랫폼 근로자가 공정한 근로조건에 접근할 수 있도록 보장해야 한다고 판단하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소." loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

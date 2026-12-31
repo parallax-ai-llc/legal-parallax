@@ -4,7 +4,8 @@ name: "違法集会：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "憲法", "公序"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Korea_Candlelight_Protest_05.jpg/1280px-Korea_Candlelight_Protest_05.jpg"
+imageCredit: "Jirangmoon, <a href=\"https://commons.wikimedia.org/wiki/File:Korea_Candlelight_Protest_05.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Unlawful_assembly"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-11"
 
 **2008헌가25（2009年）――夜間集会禁止：** 憲法裁判所は、旧集会法第10条に基づく午前0時から日の出までの屋外集会の一律禁止を違憲と宣言した。裁判所は、夜間集会が公序上の懸念を高める可能性があるとしても、一律禁止は不均衡であり、憲法第21条に基づく集会の権利を侵害すると判示した。裁判所は、2008年の米国産牛肉輸入反対のろうそく集会など、多くの重要な民主的抗議活動が必然的に夜間に及ぶことを指摘した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="ソウルの韓国憲法裁判所。2009年に夜間屋外集会の禁止規定を違憲と判断した。" loading="lazy" />
+<figcaption>ソウルの韓国憲法裁判所。2009年に夜間屋外集会の禁止規定を違憲と判断した。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **2003헌바457（2005年）――国会付近の緩衝地帯：** 憲法裁判所は、国会議事堂から100メートル以内での集会の禁止を支持し、この制限が外部の物理的圧力なく立法機能を遂行する能力を確保するという正当な目的に資すると認定した。ただし、裁判所はこの制限が立法機能を妨げる可能性のある集会にのみ適用されるよう狭く解釈されなければならないことを強調した。
 
 ### ろうそく集会と民主的抗議
@@ -70,6 +76,11 @@ lastUpdated: "2026-03-11"
 ### 憲法上の法理
 
 **DeJonge v. Oregon, 299 U.S. 353 (1937)：** 最高裁判所は、平和的集会の権利は言論の自由および出版の自由と同根であり、等しく基本的であると判示した。州は、不法行為にも及んだ組織が呼びかけた平和的集会への単なる参加を犯罪とすることはできない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="合衆国最高裁判所。修正第1条の判例で違法集会規制の憲法上の限界を示してきた。" loading="lazy" />
+<figcaption>合衆国最高裁判所。修正第1条の判例で違法集会規制の憲法上の限界を示してきた。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Brandenburg v. Ohio, 395 U.S. 444 (1969)：** 裁判所は、政府は武力の行使または法律違反の提唱を処罰することができないと判示した。ただし、そのような提唱が差し迫った無法な行動を扇動することに向けられており、かつそのような行動を扇動または生じさせる蓋然性がある場合を除く。この基準は、参加者の発言内容に基づいて集会を違法と宣言する政府の能力を実質的に制限している。
 
@@ -104,6 +115,11 @@ lastUpdated: "2026-03-11"
 
 連邦憲法裁判所のBrokdorf判決は、ドイツ法における集会権に関する基礎的判決である。この事件は、Brokdorf原子力発電所付近での反原発デモの禁止から生じた。裁判所は以下のように判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/37/Demonstration_gegen_den_Bau_des_Kernkraftwerks_Brokdorf_%28Kiel_68.534%29.jpg" alt="ブロクドルフ原子力発電所建設反対デモ。1981年のブロクドルフ集会禁止がブロクドルフ決定につながった。" loading="lazy" />
+<figcaption>ブロクドルフ原子力発電所建設反対デモ。1981年のブロクドルフ集会禁止がブロクドルフ決定につながった。<span class="credit">Magnussen, Friedrich (1914-1987), <a href="https://commons.wikimedia.org/wiki/File:Demonstration_gegen_den_Bau_des_Kernkraftwerks_Brokdorf_(Kiel_68.534).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 - デモを行う権利は単なる個人の権利ではなく、民主的参加に不可欠な集団的行使である。
 - 国家は平和的集会を単に容認するだけでなく、保護する義務を有する。
 - 集会の制限は単なる疑いではなく、具体的な危険の証拠に基づかなければならない。
@@ -127,6 +143,11 @@ lastUpdated: "2026-03-11"
 
 Bannmeilengesetzは連邦議会およびその他の憲法機関の周辺に制限区域を設定しており、この区域内での集会には特別の許可が必要とされる。連邦憲法裁判所はこれらの制限を狭く解釈しており、Bannmeile内でのいかなる禁止も、保護される機関の機能に対する具体的な脅威によって正当化されなければならないとしている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="ベルリンの帝国議会議事堂（連邦議会）。周囲に集会が制限される保護区域（befriedeter Bezirk）が設けられている。" loading="lazy" />
+<figcaption>ベルリンの帝国議会議事堂（連邦議会）。周囲に集会が制限される保護区域（befriedeter Bezirk）が設けられている。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 極右集会をめぐる論争
 
 ドイツ法は、特にホロコースト記念施設付近での極右集会について特有の課題に直面している。Wunsiedel判決（BVerfGE 124, 300, 2009年）は、集会権とナチス体制の賛美禁止との間の緊張を取り扱い、ナチス体制を賛美する集会に対する制限を支持した。刑法典（StGB）第130条第4項は、被害者の尊厳を侵害する態様でナチス体制を公に賛美して公の平穏を乱す行為を犯罪としている。
@@ -136,6 +157,11 @@ Bannmeilengesetzは連邦議会およびその他の憲法機関の周辺に制�
 ### 欧州人権裁判所
 
 ECHR第11条は平和的集会の自由の権利を保護している。裁判所は広範な判例法を発展させている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。集会の自由に関する条約11条を適用する。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。集会の自由に関する条約11条を適用する。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Kudrevičius and Others v. Lithuania [GC]（申立番号37553/05, 2015年）：** 大法廷は、農民による道路封鎖の抗議活動が第11条で保護されると判示した。封鎖が重大な混乱を引き起こしたにもかかわらずである。裁判所は抗議の主催者に対する有罪判決が不均衡であると認定し、集会の権利の行使にはある程度の混乱が内在することを強調した。
 

@@ -4,7 +4,8 @@ name: "Terrorism: Cross-Jurisdictional Comparison"
 date: "2024-04-15"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "National Security"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/National_September_11_Memorial,_World_Trade_Center,_Manhattan,_New_York.jpg/1280px-National_September_11_Memorial,_World_Trade_Center,_Manhattan,_New_York.jpg"
+imageCredit: "Christian David, <a href=\"https://commons.wikimedia.org/wiki/File:National_September_11_Memorial,_World_Trade_Center,_Manhattan,_New_York.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Terrorism"
 lastUpdated: "2026-03-11"
@@ -85,6 +86,11 @@ The PATRIOT Act contained sunset clauses for several key provisions. The legisla
 - **2011 PATRIOT Sunsets Extension Act:** Extended roving wiretaps, business records, and lone wolf provisions through June 1, 2015.
 - **2015 USA FREEDOM Act:** Enacted June 2, 2015, after the expiration of several PATRIOT Act provisions. The Freedom Act ended the NSA's bulk collection of domestic telephone metadata under Section 215, replacing it with a targeted query system. The Act also required the FISA Court to appoint amici curiae to provide independent legal analysis in significant cases and mandated greater transparency in reporting.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/Bush_signs_USA_PATRIOT_Improvement_and_Reauthorization_Act.jpg" alt="President George W. Bush signs the USA PATRIOT Improvement and Reauthorization Act, 2006" loading="lazy" />
+<figcaption>President George W. Bush signs the USA PATRIOT Improvement and Reauthorization Act at the White House on 9 March 2006.<span class="credit">White House photo by Kimberlee Hewitt, <a href="https://commons.wikimedia.org/wiki/File:Bush_signs_USA_PATRIOT_Improvement_and_Reauthorization_Act.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Material Support Statutes
 
 The material support provisions represent the federal government's primary prosecutorial tool against terrorism:
@@ -153,11 +159,21 @@ Germany's approach to counter-terrorism operates within the constraints of the G
 
 German courts have applied Sections 129a and 129b in numerous significant cases, including prosecutions of members and supporters of the Red Army Faction, Islamic State (ISIS) returnees, and members of far-right terrorist cells. The trial of the National Socialist Underground (NSU) — a neo-Nazi terrorist cell responsible for ten murders between 2000 and 2007 — exposed significant failures in the collaboration between intelligence services and police and led to reforms in the Verfassungsschutz.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Aerial_image_of_the_Stuttgart_prison_(view_from_the_east).jpg/1280px-Aerial_image_of_the_Stuttgart_prison_(view_from_the_east).jpg" alt="Stuttgart-Stammheim prison" loading="lazy" />
+<figcaption>Stuttgart-Stammheim prison, where the Red Army Faction leadership was tried in a purpose-built courthouse.<span class="credit">Carsten Steger, <a href="https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Stuttgart_prison_(view_from_the_east).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## European Framework
 
 ### Directive 2017/541 on Combating Terrorism
 
 The European Union's Directive (EU) 2017/541 of the European Parliament and of the Council of 15 March 2017 on combating terrorism represents the most comprehensive EU-level harmonization of counter-terrorism criminal law. It replaced Council Framework Decision 2002/475/JHA and incorporates obligations arising from UN Security Council Resolution 2178 (2014) on foreign terrorist fighters.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Berlaymont_building_(DSCF7542-DSCF7548).jpg/1280px-Berlaymont_building_(DSCF7542-DSCF7548).jpg" alt="Berlaymont building, headquarters of the European Commission, Brussels" loading="lazy" />
+<figcaption>Berlaymont building, headquarters of the European Commission, Brussels<span class="credit">Trougnouf (Benoit Brummer), <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Terrorist Aims
 

@@ -4,7 +4,8 @@ name: "Betrug: Rechtsvergleichende Analyse"
 date: "2025-01-20"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Strafrecht", "Wirtschaftsstrafrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a4/BernardMadoff.jpg"
+imageCredit: "U.S. Department of Justice, <a href=\"https://commons.wikimedia.org/wiki/File:BernardMadoff.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Fraud"
 lastUpdated: "2026-03-11"
@@ -43,6 +44,11 @@ Das Gesetz über die verschärfte Bestrafung bestimmter Wirtschaftsverbrechen (�
 **Daewoo-Gruppe-Bilanzbetrug (1999-2006):** Der Daewoo-Gründer Kim Woo-choong wurde wegen der Beschaffung illegaler Bankkredite, der Fälschung von Konten zur Verschleierung von Vermögenswerten in Höhe von etwa 43 Milliarden US-Dollar und der Unterschlagung von Geldern des Konglomerats verurteilt. Er wurde zu 10 Jahren Freiheitsstrafe verurteilt und zur Herausgabe von 22 Milliarden US-Dollar verpflichtet, was zum damaligen Zeitpunkt die größte Finanzbetrugsverfolgung in der koreanischen Geschichte darstellte.
 
 **Börsenkursmanipulationsschema (2023-2025):** Ein Seouler Gericht verurteilte 25 Personen im größten Börsenkursmanipulationsfall Südkoreas, der ein Schema im Wert von etwa 730 Milliarden Won (500 Millionen US-Dollar) unter Verwendung von Differenzkontrakten (CFDs) zur künstlichen Aufblähung von Aktienkursen betraf. Ra Deok-yeon, der Architekt des Schemas, wurde zu 25 Jahren Freiheitsstrafe wegen Marktmanipulation und Steuerbetrug verurteilt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/%EC%84%9C%EC%9A%B8%EC%97%AD_%EC%95%9E_%EB%8C%80%EC%9A%B0%EB%B9%8C%EB%94%A9_%EC%A0%84%EA%B2%BD.jpg/1280px-%EC%84%9C%EC%9A%B8%EC%97%AD_%EC%95%9E_%EB%8C%80%EC%9A%B0%EB%B9%8C%EB%94%A9_%EC%A0%84%EA%B2%BD.jpg" alt="Das frühere Daewoo-Gebäude gegenüber dem Bahnhof Seoul, Zentrale des Daewoo-Konzerns" loading="lazy" />
+<figcaption>Das frühere Daewoo-Gebäude gegenüber dem Bahnhof Seoul, Zentrale des Daewoo-Konzerns<span class="credit">대한민국 정부, <a href="https://commons.wikimedia.org/wiki/File:%EC%84%9C%EC%9A%B8%EC%97%AD_%EC%95%9E_%EB%8C%80%EC%9A%B0%EB%B9%8C%EB%94%A9_%EC%A0%84%EA%B2%BD.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## Vereinigte Staaten
 
@@ -85,6 +91,11 @@ Wichtig ist, dass das Opfer nicht tatsächlich betrogen werden oder einen Verlus
 
 **Ciminelli v. United States (2023):** Der Supreme Court lehnte einstimmig die "Right-to-Control"-Theorie des Betrugs ab und entschied, dass das Recht auf wertvolle wirtschaftliche Informationen, die für diskretionäre wirtschaftliche Entscheidungen benötigt werden, kein traditionelles Vermögensinteresse ist, das ausreicht, um eine Verurteilung wegen Post- oder Wire Fraud zu stützen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Enron_Complex.jpg/1280px-Enron_Complex.jpg" alt="Der frühere Enron-Firmensitz in Houston" loading="lazy" />
+<figcaption>Der frühere Enron-Firmensitz in Houston<span class="credit">Alex, <a href="https://commons.wikimedia.org/wiki/File:Enron_Complex.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ## Deutschland
 
 ### Rechtsrahmen
@@ -121,6 +132,11 @@ Besonders schwere Fälle nach § 263 Abs. 3 umfassen gewerbsmäßig begangenen B
 
 **Herstatt-Bank-Zusammenbruch (1974):** Der Zusammenbruch des Bankhauses Herstatt aufgrund unerlaubter Devisenspekulationen führte zu Strafverfahren wegen Betrugs und prägte die internationale Bankenregulierung grundlegend um, wobei er zur Gründung des Basler Ausschusses für Bankenaufsicht beitrug.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Koeln_ehem_Bankhaus_Herstatt_GS.JPG/1280px-Koeln_ehem_Bankhaus_Herstatt_GS.JPG" alt="Das ehemalige Gebäude des 1974 zusammengebrochenen Bankhauses Herstatt in Köln" loading="lazy" />
+<figcaption>Das ehemalige Gebäude des 1974 zusammengebrochenen Bankhauses Herstatt in Köln<span class="credit">Georg Schelbert, <a href="https://commons.wikimedia.org/wiki/File:Koeln_ehem_Bankhaus_Herstatt_GS.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## Europäischer Rahmen
 
 ### Die PIF-Richtlinie
@@ -150,6 +166,11 @@ Die Richtlinie verpflichtet die Mitgliedstaaten, wirksame, verhältnismäßige u
 **EUStA (Europäische Staatsanwaltschaft):** Seit Juni 2021 operativ, ist die EUStA eine unabhängige EU-Einrichtung mit der Befugnis, Straftaten gegen die finanziellen Interessen der EU zu untersuchen und zu verfolgen. Im Gegensatz zu OLAF verfügt die EUStA über vollständige Strafverfolgungsbefugnisse und kann nationale Strafverfolgungsbehörden anweisen, Durchsuchungen, Beschlagnahmen und Verhaftungen durchzuführen. Bis 2025 nehmen 22 EU-Mitgliedstaaten an der EUStA teil. Bemerkenswerte Nichtteilnehmer sind Ungarn, Polen, Schweden, Dänemark und Irland.
 
 **Zusammenarbeit zwischen OLAF und EUStA:** OLAF meldet jedes kriminelle Verhalten innerhalb der Zuständigkeit der EUStA an die europäischen Staatsanwälte. Die EUStA kann während strafrechtlicher Ermittlungen die Unterstützung von OLAF anfordern, und OLAF kann ergänzende Verwaltungsermittlungen neben strafrechtlichen Verfahren der EUStA durchführen, um sowohl finanzielle Rückforderungen als auch strafrechtliche Verantwortlichkeit sicherzustellen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/EPPO_Luxembourg_01.jpg/1280px-EPPO_Luxembourg_01.jpg" alt="Die Europäische Staatsanwaltschaft (EPPO) in Luxemburg" loading="lazy" />
+<figcaption>Die Europäische Staatsanwaltschaft (EPPO) in Luxemburg<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:EPPO_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

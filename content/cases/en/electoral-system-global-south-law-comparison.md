@@ -4,7 +4,8 @@ name: "Electoral Systems: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Election Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Polling_Station_Indonesia_2019.jpg/1280px-Polling_Station_Indonesia_2019.jpg"
+imageCredit: "Davidelit, <a href=\"https://commons.wikimedia.org/wiki/File:Polling_Station_Indonesia_2019.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Electoral_system"
 lastUpdated: "2026-03-17"
@@ -30,6 +31,11 @@ Electoral systems in the Global South operate under conditions of enormous demog
 ### The People's Congress Electoral System
 
 China's electoral system operates on the principle of democratic centralism (民主集中制, minzhu jizhongzhi), where direct elections occur only at the county/district (县/区) and township (乡/镇) levels, with all higher-level people's congresses elected indirectly by the congress at the next lower level.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Great_Hall_of_the_People_Beijing_China.jpg/1280px-Great_Hall_of_the_People_Beijing_China.jpg" alt="The Great Hall of the People in Beijing, where the National People's Congress meets." loading="lazy" />
+<figcaption>The Great Hall of the People in Beijing, where the National People's Congress meets.<span class="credit">Philip Nalangan, <a href="https://commons.wikimedia.org/wiki/File:Great_Hall_of_the_People_Beijing_China.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Electoral Law of the NPC and Local People's Congresses (全国人民代表大会和地方各级人民代表大会选举法, first enacted 1953, current version 2020):**
 
@@ -98,6 +104,11 @@ South Africa uses a closed-list proportional representation system for the Natio
 
 Brazil has been a global leader in electronic voting, introducing the urna eletronica (electronic ballot box, a DRE -- Direct Recording Electronic -- system) in 1996 for municipal elections and deploying it nationwide for the 2000 elections.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Urna_eletr%C3%B4nica_brasileira_UE2020.jpg/1280px-Urna_eletr%C3%B4nica_brasileira_UE2020.jpg" alt="A Brazilian electronic voting machine (urna eletrônica), 2020 model." loading="lazy" />
+<figcaption>A Brazilian electronic voting machine (urna eletrônica), 2020 model.<span class="credit">TSE - Tribunal Superior Eleitoral, <a href="https://commons.wikimedia.org/wiki/File:Urna_eletr%C3%B4nica_brasileira_UE2020.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **The Urna Eletronica:** Developed by the TSE in partnership with Brazilian technology firms, the urna is a standalone electronic device (not connected to the internet) with a numeric keypad. Voters enter the candidate's number, see the candidate's photo and party on screen, and confirm their vote. At the close of polls, each urna produces a printed summary (Boletim de Urna, BU) of results, which is publicly posted and transmitted to the TSE's totalization system.
 
 **Electoral Justice:** Brazil's electoral judiciary is a constitutionally distinct branch (Article 118-121) comprising the TSE (7 members, including 3 STF ministers, 2 STJ ministers, and 2 lawyers appointed by the President), 27 Tribunais Regionais Eleitorais (TREs, one per state), electoral judges, and electoral juntas. This integrated system exercises both administrative (organizing elections) and judicial (resolving disputes) functions.
@@ -109,6 +120,11 @@ Brazil has been a global leader in electronic voting, introducing the urna eletr
 ### Mexico: The INE and Institutional Independence
 
 Mexico's Instituto Nacional Electoral (INE, renamed from IFE in 2014) is an autonomous constitutional body (Article 41) with a General Council of 11 citizen councilors serving staggered nine-year terms, selected by the Chamber of Deputies through a two-thirds vote.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Sede_central_del_Instituto_Nacional_Electoral.jpg/1280px-Sede_central_del_Instituto_Nacional_Electoral.jpg" alt="Headquarters of Mexico's National Electoral Institute (INE) in Mexico City." loading="lazy" />
+<figcaption>Headquarters of Mexico's National Electoral Institute (INE) in Mexico City.<span class="credit">ProtoplasmaKid, <a href="https://commons.wikimedia.org/wiki/File:Sede_central_del_Instituto_Nacional_Electoral.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Mixed Electoral System:** Mexico's Chamber of Deputies (500 members) uses a mixed system: 300 deputies elected by FPTP in single-member districts and 200 elected by closed-list PR in five multi-member regional constituencies. The Senate (128 members) uses a system combining majority, first minority, and PR seats.
 
@@ -124,6 +140,11 @@ Colombia's 2016 peace agreement with the FARC (Fuerzas Armadas Revolucionarias d
 
 Indonesia's 2024 elections involved approximately 204 million eligible voters casting ballots simultaneously for the president, 580 DPR (national legislature) seats, 136 DPD (Regional Representative Council) seats, and thousands of provincial and district/city legislative seats, all on the same day using paper ballots and manual counting.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/2019_Indonesian_legislative_ballot_-_size_comparison.jpg/1280px-2019_Indonesian_legislative_ballot_-_size_comparison.jpg" alt="Ballot papers from Indonesia's 2019 simultaneous elections, shown for size comparison." loading="lazy" />
+<figcaption>Ballot papers from Indonesia's 2019 simultaneous elections, shown for size comparison.<span class="credit">Komisi Pemilihan Umum, <a href="https://commons.wikimedia.org/wiki/File:2019_Indonesian_legislative_ballot_-_size_comparison.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Open-List Proportional Representation:** Following the Constitutional Court's Decision No. 22-24/PUU-VI/2008, which struck down the closed-list system as violating voters' sovereignty, Indonesia uses open-list PR for the DPR. Voters can choose either a party or a specific candidate on the party list. A candidate who receives votes equal to or exceeding 100% of the BPP (Bilangan Pembagi Pemilih, seat quota calculated as total valid votes divided by available seats in the constituency) is elected regardless of list position.
 
 **Presidential Threshold:** Article 222 of Law No. 7/2017 on General Elections requires presidential candidates to be nominated by political parties or coalitions holding at least 20% of DPR seats or 25% of valid votes in the previous election. The Constitutional Court upheld this threshold in Decision No. 53/PUU-XV/2017, finding it did not violate the constitutional right to participate in government.
@@ -133,6 +154,11 @@ Indonesia's 2024 elections involved approximately 204 million eligible voters ca
 ### Philippines: Automated Elections
 
 The Philippines transitioned to automated elections through RA 8436 (1997) and RA 9369 (2007). The system uses Optical Mark Reader (OMR) technology: voters shade ovals on paper ballots, which are fed into Vote Counting Machines (VCMs, formerly PCOS -- Precinct Count Optical Scan -- machines) that read and tally votes electronically.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/COMELEC_Smartmatic_VCM_Demo_SM_Marikina_subo_%28Marcos_Highway%2C_Marikina%3B_04-22-2022%29.jpg/1280px-COMELEC_Smartmatic_VCM_Demo_SM_Marikina_subo_%28Marcos_Highway%2C_Marikina%3B_04-22-2022%29.jpg" alt="A COMELEC demonstration of a vote-counting machine before the 2022 Philippine elections." loading="lazy" />
+<figcaption>A COMELEC demonstration of a vote-counting machine before the 2022 Philippine elections.<span class="credit">Patrickroque01, <a href="https://commons.wikimedia.org/wiki/File:COMELEC_Smartmatic_VCM_Demo_SM_Marikina_subo_(Marcos_Highway,_Marikina;_04-22-2022).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **COMELEC:** The Commission on Elections comprises a Chairman and six Commissioners, appointed by the President from a list prepared by the JBC, serving seven-year terms without reappointment. COMELEC has constitutional authority to enforce and administer all laws relating to elections, decide election cases (except contests involving the President, Vice-President, Senators, and Members of the House, which are decided by the Presidential Electoral Tribunal, Senate Electoral Tribunal, and House of Representatives Electoral Tribunal, respectively).
 

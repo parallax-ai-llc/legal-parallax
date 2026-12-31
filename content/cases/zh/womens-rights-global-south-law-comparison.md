@@ -4,7 +4,8 @@ name: "妇女权利：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "性别平等"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Maria_da_Penha_em_novembro_de_2018_%28cropped_2%29.jpg"
+imageCredit: "Cesar Itiberê, <a href=\"https://commons.wikimedia.org/wiki/File:Maria_da_Penha_em_novembro_de_2018_(cropped_2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Women%27s_rights"
 lastUpdated: "2026-03-17"
@@ -67,11 +68,21 @@ lastUpdated: "2026-03-17"
 
 《2013年工作场所妇女性骚扰（预防、禁止和救济）法》（PoSH法）在Vishakha案后十六年颁布，建立了法定框架。主要规定包括：涵盖有组织和无组织部门的工作场所的广泛定义（第2(o)条）；要求10名或以上员工的工作场所设立内部投诉委员会（ICC）（第4条）；为无组织部门和针对雇主的投诉设立地方投诉委员会（第6条）；90天的提交截止日期（第9条）；以及对未设立ICC的雇主的处罚（第26条）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="新德里印度最高法院" loading="lazy" />
+<figcaption>印度最高法院，其维沙卡指南(1997年)在2013年法律出台前规范职场性骚扰。<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 2012年后的刑法改革
 
 2012年12月Jyoti Singh（被称为"Nirbhaya"）在新德里一辆公交车上被集体强奸和谋杀引发了全国抗议，并促成了Verma委员会报告（2013年1月），该报告建议进行全面的刑法改革。2013年《刑法（修正）法》扩大了强奸的定义（IPC第375条），引入了包括偷窥（第354C条）、跟踪（第354D条）和泼酸（第326A/326B条）在内的新罪行，提高了最低刑期，并对累犯以及导致死亡或永久性植物人状态的强奸引入了死刑。
 
 婚内强奸仍是一个未解决的问题。IPC第375条（现为BNS第63条）包含例外2："男人与其妻子的性交或性行为，如果妻子未满十八岁，不属于强奸。"卡纳塔克邦高等法院在Hrishikesh Sahoo诉卡纳塔克邦案（2022）和德里高等法院在RIT基金会诉印度联邦案（2022）作出分裂判决——一名法官认为该例外违宪，另一名维持其效力——该问题仍在最高法院待审。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Delhi_protests-India_Raped%2C_says_one_young_woman%27s_sign.jpg/1280px-Delhi_protests-India_Raped%2C_says_one_young_woman%27s_sign.jpg" alt="2012年12月德里轮奸案后举牌抗议的示威者" loading="lazy" />
+<figcaption>2012年12月德里轮奸案后的抗议活动，促成了《2013年刑法(修正)法》。<span class="credit">Nilroy (Nilanjana Roy), <a href="https://commons.wikimedia.org/wiki/File:Delhi_protests-India_Raped,_says_one_young_woman's_sign.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 非洲
 
@@ -106,6 +117,11 @@ lastUpdated: "2026-03-17"
 主要规定包括：将家庭和家庭暴力定义为包括身体、心理、性、财产和道德暴力（第7条）；设立专门的家庭暴力法庭（Juizados de Violencia Domestica e Familiar contra a Mulher）（第14条）；包括从家中迁出、不接触令和赡养令在内的紧急保护措施（medidas protetivas de urgencia）（第22-24条）；禁止对家庭暴力使用替代量刑措施（cestas basicas或罚款）（第17条）；以及在现行家庭暴力案件中强制逮捕（第20条）。
 
 联邦最高法院在ADC 19（2012）中维持了《玛丽亚·达·佩尼亚法》的合宪性，驳回了它通过为妇女提供特别保护违反性别平等的论点。在ADI 4424（2012）中，法院判决无论被害人是否希望进行，家庭暴力犯罪都应受公共刑事起诉（acao penal publica incondicionada），取消了之前要求被害人正式提出指控的规定。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/2013-10-30_7_anos_Lei_Maria_da_Penha%2C_05.jpg/1280px-2013-10-30_7_anos_Lei_Maria_da_Penha%2C_05.jpg" alt="《玛丽亚·达·佩尼亚法》实施七周年活动" loading="lazy" />
+<figcaption>2013年10月巴西纪念家庭暴力法《玛丽亚·达·佩尼亚法》实施七周年的活动。<span class="credit">Neusa Cadore, <a href="https://commons.wikimedia.org/wiki/File:2013-10-30_7_anos_Lei_Maria_da_Penha,_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 拉丁美洲各地的Feminicidio
 

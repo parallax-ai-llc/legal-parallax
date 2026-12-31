@@ -4,7 +4,8 @@ name: "Regulamentacao da Inteligencia Artificial: Comparacao entre Jurisdicoes"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Analise Juridica", "Direito Penal", "Direito Comparado"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg"
+imageCredit: "Diliff, <a href=\"https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Regulation_of_artificial_intelligence"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Artificial intelligence regulation has emerged as one of the most consequential 
 ### Marco Juridico
 
 South Korea's AI Basic Act (인공지능 기본법, Framework Act on the Development of Artificial Intelligence) was passed by the National Assembly on 26 December 2024 and promulgated on 21 January 2025. It takes effect on 29 January 2026 following a one-year transition period. The Act represents South Korea's effort to establish itself as the first country in Asia with comprehensive AI legislation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="O edifício da Assembleia Nacional em Yeouido, Seul." loading="lazy" />
+<figcaption>O edifício da Assembleia Nacional em Yeouido, Seul.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Key statutory provisions include:
 
@@ -61,6 +67,11 @@ As the AI Basic Act only takes effect in January 2026, formal enforcement action
 
 As of early 2026, the United States has no comprehensive federal AI statute. The regulatory landscape is shaped by:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="O Capitólio dos Estados Unidos, sede do Congresso, em Washington, D.C." loading="lazy" />
+<figcaption>O Capitólio dos Estados Unidos, sede do Congresso, em Washington, D.C.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 - **Executive Order 14110 (30 October 2023):** President Biden's "Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence" order directed federal agencies to develop AI safety standards, established reporting requirements for developers of powerful AI models, and tasked NIST with developing AI risk management guidelines. However, much of this order was rescinded by President Trump's Executive Order 14179 (20 January 2025), which emphasized removing barriers to AI innovation.
 - **NIST AI Risk Management Framework (AI RMF 1.0, January 2023):** A voluntary framework providing guidance for managing AI risks across the AI lifecycle, organized around the functions of Govern, Map, Measure, and Manage.
 - **FTC Act Section 5 (15 U.S.C. § 45):** The Federal Trade Commission has used its authority over unfair or deceptive trade practices to pursue AI-related enforcement, including actions against companies making false claims about AI capabilities or using AI in discriminatory ways.
@@ -87,6 +98,11 @@ State-level AI legislation has proliferated rapidly:
 ### Marco Juridico
 
 As an EU member state, Germany is directly subject to Regulation (EU) 2024/1689 (the AI Act). Germany's implementation is shaped by its existing robust regulatory infrastructure and its constitutional framework under the Basic Law (Grundgesetz).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="O edifício do Reichstag em Berlim, sede do Bundestag alemão." loading="lazy" />
+<figcaption>O edifício do Reichstag em Berlim, sede do Bundestag alemão.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 Key legal provisions applicable in Germany include:
 
@@ -130,6 +146,11 @@ The European Convention on Human Rights provides foundational human rights princ
 - **Glukhin v. Russia (2023, App. No. 11519/20):** The Court found a violation of Article 8 where Russian authorities used facial recognition technology to identify and prosecute a protester, marking the first ECtHR ruling directly addressing law enforcement use of AI facial recognition.
 
 The EU's AI Act (Regulation 2024/1689) represents the legislative culmination of these human rights principles, translating Convention-level protections into binding regulatory requirements with enforcement mechanisms. The Act explicitly references fundamental rights as enshrined in the EU Charter of Fundamental Rights, which mirrors and extends ECHR protections.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="O edifício Berlaymont em Bruxelas, sede da Comissão Europeia." loading="lazy" />
+<figcaption>O edifício Berlaymont em Bruxelas, sede da Comissão Europeia.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Member State Obligations
 

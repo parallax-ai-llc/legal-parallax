@@ -4,7 +4,8 @@ name: "Regulierung ausländischer Investitionen: Eine rechtsvergleichende Analys
 date: "2026-03-11"
 nationality: "Rechtsvergleichung"
 occupation: ["Gesellschaftsrecht", "Internationaler Handel", "Nationale Sicherheit"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/United_States_Treasury_building_2023.jpg/1280px-United_States_Treasury_building_2023.jpg"
+imageCredit: "Wisneyykarin, <a href=\"https://commons.wikimedia.org/wiki/File:United_States_Treasury_building_2023.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_direct_investment"
 lastUpdated: "2026-03-11"
@@ -45,6 +46,11 @@ Die FIPA-Novelle von 2020 verstärkte die nationale Sicherheitsüberprüfung fü
 ### Investitionsanreize
 
 FIPA bietet großzügige Anreize für als "ausländische Investitionen mit Anspruch auf Leistungen" (외국인투자 지원) ausgewiesene Investitionen:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Songdo_International_Business_District_08.JPG/1280px-Songdo_International_Business_District_08.JPG" alt="Das Songdo International Business District in der Freihandelszone Incheon, die ausländischen Investoren Anreize bietet" loading="lazy" />
+<figcaption>Das Songdo International Business District in der Freihandelszone Incheon, die ausländischen Investoren Anreize bietet<span class="credit">Piotrus, <a href="https://commons.wikimedia.org/wiki/File:Songdo_International_Business_District_08.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | Anreiz | Details |
 |--------|---------|
@@ -112,6 +118,11 @@ Das Außenwirtschaftsgesetz (AWG) § 55 ermächtigt das Bundesministerium für W
 
 **Elmos Semiconductor (2022):** Das BMWK untersagte die Übernahme der Waferfertigungsdivision von Elmos Semiconductor durch die schwedisch-chinesische Silex Microsystems -- die erste förmliche Untersagung unter dem verschärften Prüfregime.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/KUKA_Industrial_Robots_IR.jpg/1280px-KUKA_Industrial_Robots_IR.jpg" alt="KUKA-Industrieroboter; die Übernahme von KUKA durch Midea 2016 veranlasste Deutschland, die Investitionsprüfung zu verschärfen" loading="lazy" />
+<figcaption>KUKA-Industrieroboter; die Übernahme von KUKA durch Midea 2016 veranlasste Deutschland, die Investitionsprüfung zu verschärfen<span class="credit">Mixabest, <a href="https://commons.wikimedia.org/wiki/File:KUKA_Industrial_Robots_IR.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### EU-Koordinierung
 
 Deutschland beteiligt sich aktiv am Kooperationsmechanismus der FDI-Screening-Verordnung und übermittelt und empfängt Benachrichtigungen über ausländische Investitionen in anderen Mitgliedstaaten. Deutschlands Prüfentscheidungen werden zunehmend mit Stellungnahmen der Europäischen Kommission koordiniert.
@@ -121,6 +132,11 @@ Deutschland beteiligt sich aktiv am Kooperationsmechanismus der FDI-Screening-Ve
 ### FDI-Screening-Verordnung (2019/452)
 
 Die Verordnung 2019/452, anwendbar seit dem 11. Oktober 2020, begründet einen Kooperationsmechanismus für das ADI-Screening zwischen Mitgliedstaaten und der Kommission:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission" loading="lazy" />
+<figcaption>Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Kooperationsmechanismus:** Die Mitgliedstaaten müssen die Kommission und die anderen Mitgliedstaaten über ausländische Direktinvestitionen informieren, die einer Prüfung unterzogen werden. Andere Mitgliedstaaten können Stellungnahmen abgeben, und die Kommission kann unverbindliche Stellungnahmen abgeben. Die endgültige Prüfentscheidung verbleibt beim Mitgliedstaat, in dem die Investition erfolgt.
 

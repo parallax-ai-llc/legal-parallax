@@ -4,7 +4,8 @@ name: "Witness Protection: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Procedure", "Public Safety", "Organized Crime"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f2/Badge-silver.jpg"
+imageCredit: "USMS Publishing &amp; Multimedia Services, <a href=\"https://commons.wikimedia.org/wiki/File:Badge-silver.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Witness_protection"
 lastUpdated: "2026-03-11"
@@ -139,6 +140,11 @@ Each Land operates a witness protection unit (Zeugenschutzstelle) within its pol
 - Financial support and employment assistance
 - Psychological support
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/BKA-Wiesbaden-aeppelallee.JPG/1280px-BKA-Wiesbaden-aeppelallee.JPG" alt="Federal Criminal Police Office (BKA) in Wiesbaden" loading="lazy" />
+<figcaption>The Federal Criminal Police Office (BKA) in Wiesbaden. Witness protection in Germany is run by the BKA and by protection units in each Land’s police.<span class="credit">Wo st 01, <a href="https://commons.wikimedia.org/wiki/File:BKA-Wiesbaden-aeppelallee.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### Procedural Protections in StPO
 
 **Section 68(2) StPO:** Permits witnesses to provide a business address rather than their residential address when there is reason to fear danger to the witness or another person.
@@ -165,6 +171,11 @@ The ECHR has developed nuanced jurisprudence balancing the state's obligation to
 
 **Schatschaschwili v. Germany [GC], Application No. 9154/10, Judgment of December 15, 2015:** The Grand Chamber further refined the Al-Khawaja test, clarifying that even where testimony constitutes the sole or decisive evidence, the admission may not violate Article 6 if there are sufficient counterbalancing factors that ensure overall fairness.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights building in Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights, which balances the protection of witnesses against the defendant’s right to examine them under Article 6.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Council of Europe Recommendation CM/Rec(2005)9
 
 This recommendation on the protection of witnesses and collaborators of justice establishes comprehensive standards:
@@ -181,6 +192,11 @@ Article 18 requires member states to establish measures to protect victims from 
 ### Europol and Cross-Border Cooperation
 
 Europol facilitates cross-border witness protection cooperation through its Witness Protection Network, which enables coordination between national witness protection programs and the sharing of best practices. Cross-border protection is particularly important in organized crime cases where threats may emanate from multiple jurisdictions.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg" alt="Europol headquarters in The Hague" loading="lazy" />
+<figcaption>Europol in The Hague, whose Witness Protection Network coordinates national witness protection programmes across borders.<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_931.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

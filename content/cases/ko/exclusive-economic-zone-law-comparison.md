@@ -4,7 +4,8 @@ name: "배타적 경제수역: 다국적 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "해양법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Zonmar-en.svg/1280px-Zonmar-en.svg.png"
+imageCredit: "historicair, <a href=\"https://commons.wikimedia.org/wiki/File:Zonmar-en.svg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Exclusive_economic_zone"
 lastUpdated: "2026-03-16"
@@ -43,6 +44,11 @@ lastUpdated: "2026-03-16"
 ### 이어도/쑤옌자오 분쟁
 
 이어도(중국명: 쑤옌자오/苏岩礁, Socotra Rock으로도 알려짐)는 한국 최남단 섬인 마라도에서 남서쪽 약 149킬로미터, 가장 가까운 중국 해안에서 287킬로미터 떨어진 동중국해의 수중 암초이다. 한국은 2003년 이 지형 위에 이어도 해양과학기지를 건설하였다. 이어도는 수중에 잠겨 있어 UNCLOS 제121조 제3항 및 제60조에 따라 해양 수역을 생성하지 않으나, 한·중 양국의 EEZ 주장이 중첩되는 지역에 위치하여 경계획정 분쟁의 초점이 되고 있다. 중국은 한국의 시설 건설에 반복적으로 항의해왔다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Ieodo_Ocean_Research_Station_in_2021.jpg/1280px-Ieodo_Ocean_Research_Station_in_2021.jpg" alt="한국이 수중 암초 이어도에 건설한 이어도 해양과학기지." loading="lazy" />
+<figcaption>한국이 수중 암초 이어도에 건설한 이어도 해양과학기지.<span class="credit">해양과학기지_Korea Ocean Research Station, <a href="https://commons.wikimedia.org/wiki/File:Ieodo_Ocean_Research_Station_in_2021.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 불법 어업 단속
 
@@ -109,6 +115,11 @@ EU 회원국으로서 독일의 EEZ 어업 관리는 Regulation (EU) No 1380/201
 
 독일의 EEZ는 세계에서 가장 집약적인 해상풍력 에너지 개발 지역 중 하나가 되었다. Windenergie-auf-See-Gesetz(해상풍력에너지법, WindSeeG) 개정판이 규제 체계를 제공한다. 독일의 해상풍력 설치 용량은 2023년까지 8GW를 초과하였으며, WindSeeG 2023년 개정에 따라 2030년까지 30GW, 2045년까지 70GW를 목표로 한다. BSH의 Maritimer Raumordnungsplan(해양공간계획, 2021년 채택)은 EEZ 내에서 해상풍력, 해운, 파이프라인 통로, 자연보전을 위한 구역을 배분한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Alpha_Ventus_Windmills.JPG/1280px-Alpha_Ventus_Windmills.JPG" alt="독일 북해 EEZ 최초의 해상풍력단지 알파 벤투스." loading="lazy" />
+<figcaption>독일 북해 EEZ 최초의 해상풍력단지 알파 벤투스.<span class="credit">SteKrueBe, <a href="https://commons.wikimedia.org/wiki/File:Alpha_Ventus_Windmills.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### EEZ 내 환경보호
 
 독일은 EU 서식지지침(92/43/EEC)과 조류지침(2009/147/EC)에 따라 EEZ 내에 Natura 2000 보호구역을 지정하였으며, 북해(예: Dogger Bank, Sylt Outer Reef)와 발트해(예: Fehmarnbelt, Pomeranian Bay)에 여러 구역이 포함된다. 해양보호구역 지정은 어업 이익 및 해운 활동과의 갈등을 야기하고 있다.
@@ -128,6 +139,11 @@ EU 회원국으로서 독일의 EEZ 어업 관리는 Regulation (EU) No 1380/201
 ### 공동어업정책
 
 Regulation (EU) No 1380/2013에 의해 규율되는 공동어업정책(CFP)은 회원국 EEZ 내 어업 관리를 위한 EU의 주요 수단이다. CFP는 EU 수역에의 동등한 접근 원칙(0~12해리 수역에 대한 제한적 예외 포함), 최대지속가능생산량(MSY) 목표, 양륙 의무(투기 금지), 유럽해양수산양식기금(EMFAF)을 통한 구조적 자금 지원을 규정한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩." loading="lazy" />
+<figcaption>브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 2013년 CFP 개혁은 2020년까지 모든 관리 어종에 대해 MSY 수준에서 어업을 달성하겠다는 법적 구속력 있는 약속(특정 데이터 부족 어종은 연장), 2015년부터 2019년까지 단계적으로 도입된 양륙 의무, 자문위원회를 통한 관리의 지역화, 다년도 관리계획을 도입하였다. CJEU는 할당량 배분에 관한 Spain v. Council(Case C-36/98, 2001)과 어업활동의 환경평가에 관한 Associazione Italia Nostra Onlus(Case C-444/15, 2016)를 포함한 다수의 CFP 관련 사안을 다루었다.
 

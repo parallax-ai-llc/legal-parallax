@@ -4,7 +4,8 @@ name: "University Governance Structures: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Higher Education Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Seoul_National_University_Main_Gate_at_Night.jpg"
+imageCredit: "Lawlite, <a href=\"https://commons.wikimedia.org/wiki/File:Seoul_National_University_Main_Gate_at_Night.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/University_governance"
 lastUpdated: "2026-03-16"
@@ -112,6 +113,11 @@ American university governance reflects the dual principles of trusteeship (corp
 - Funding conditions tied to governance changes
 - Removal of DEI offices and staff
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Johnston_Gate%2C_Harvard%2C_Cambridge_MA.jpg/1280px-Johnston_Gate%2C_Harvard%2C_Cambridge_MA.jpg" alt="Johnston Gate at Harvard University, whose president resigned in 2024 amid governance controversy." loading="lazy" />
+<figcaption>Johnston Gate at Harvard University, whose president resigned in 2024 amid governance controversy.<span class="credit">John Phelan, <a href="https://commons.wikimedia.org/wiki/File:Johnston_Gate,_Harvard,_Cambridge_MA.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **Presidential Authority and Faculty Relations:** High-profile governance crises have highlighted tensions between board authority, presidential leadership, and faculty governance:
 - **University of North Carolina (2021):** The board's initial denial of tenure to journalist Nikole Hannah-Jones generated national controversy over political interference in academic appointment decisions.
 - **Harvard University (2024):** President Claudine Gay's resignation following congressional testimony on antisemitism raised questions about external political pressure on university leadership.
@@ -135,6 +141,11 @@ German university governance is uniquely shaped by the constitutional guarantee 
 - Article 5(3) GG guarantees not only individual academic freedom but also an institutional framework for its exercise.
 - In matters directly affecting research and teaching, the "group of university teachers" (Hochschullehrergruppe) must possess at least half the votes on the relevant decision-making body.
 - In matters of decisive significance for research or teaching (such as professorial appointments), professors must possess a majority.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_1.jpg/1280px-Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_1.jpg" alt="The Federal Constitutional Court in Karlsruhe, whose rulings define the limits of university governance under Article 5(3) of the Basic Law." loading="lazy" />
+<figcaption>The Federal Constitutional Court in Karlsruhe, whose rulings define the limits of university governance under Article 5(3) of the Basic Law.<span class="credit">Killarnee, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **BVerfGE 136, 338 (2014):** The Court struck down provisions of the Brandenburg Higher Education Act that granted the university president the power to veto faculty appointment decisions, holding that this violated the requirement of adequate faculty participation (hinreichende Teilhabe) in academic matters.
 
@@ -176,6 +187,11 @@ Signed in Bologna by 388 rectors and subsequently endorsed by over 900 universit
 - "Freedom in research and training is the fundamental principle of university life."
 - "A university must be intellectually and morally independent of all political authority and economic power."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Magna_Charta_Universitatum.jpg/1280px-Magna_Charta_Universitatum.jpg" alt="The Magna Charta Universitatum, signed by university rectors in Bologna in 1988." loading="lazy" />
+<figcaption>The Magna Charta Universitatum, signed by university rectors in Bologna in 1988.<span class="credit">Mattia Barci, <a href="https://commons.wikimedia.org/wiki/File:Magna_Charta_Universitatum.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 The Magna Charta 2020 (renewed version) added emphasis on sustainability, social responsibility, and civic engagement while reaffirming autonomy and academic freedom.
 
 ### Bologna Process and Governance
@@ -202,6 +218,11 @@ The CJEU Grand Chamber's landmark decision addressed Hungary's 2017 amendments t
 - Hungary imposed requirements that foreign-accredited universities operate a campus in their home country and enter into an international agreement between Hungary and the home state.
 - The Court held that these requirements violated GATS commitments, Directive 2006/123/EC, EU Charter Article 13 (academic freedom), and Article 14 (right to education).
 - The decision established that member states cannot impose disproportionate restrictions on university operations that undermine institutional autonomy and academic freedom.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/N%C3%A1dor_Street_9%2C_Central_European_University_Front.jpg" alt="The Central European University building on Nádor Street, Budapest; Hungary's 2017 higher-education amendment targeting CEU was struck down in Commission v. Hungary." loading="lazy" />
+<figcaption>The Central European University building on Nádor Street, Budapest; Hungary's 2017 higher-education amendment targeting CEU was struck down in Commission v. Hungary.<span class="credit">Ok2play, <a href="https://commons.wikimedia.org/wiki/File:N%C3%A1dor_Street_9,_Central_European_University_Front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### EU Rule of Law Mechanism and University Governance
 

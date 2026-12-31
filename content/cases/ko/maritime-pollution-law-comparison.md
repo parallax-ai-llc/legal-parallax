@@ -4,7 +4,8 @@ name: "해양오염: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["해사법", "환경법", "국제법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg/1280px-Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marine_pollution"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-11"
 
 2007년 12월 7일, 홍콩 등록 유조선 허베이스피리트호가 충청남도 태안 앞바다 약 5해리에서 정박 중 삼성중공업 소유의 크레인 바지에 충돌당하였다. 충돌로 3개의 화물 탱크가 파열되어 약 10,900톤의 원유가 황해로 유출되었다. 유출은 375킬로미터 이상의 해안선을 오염시키고 지역 어업 및 양식업을 황폐화시켜 한국 역사상 최악의 해양환경 재난이 되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/A_monument_of_2007_Samsung-Hebei_Spirit_oil_spill.JPG/1280px-A_monument_of_2007_Samsung-Hebei_Spirit_oil_spill.JPG" alt="2007년 태안 허베이 스피리트호 유류 유출 사고 기념비" loading="lazy" />
+<figcaption>2007년 태안 허베이 스피리트호 유류 유출 사고 기념비<span class="credit">Jjw, <a href="https://commons.wikimedia.org/wiki/File:A_monument_of_2007_Samsung-Hebei_Spirit_oil_spill.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 그 여파로 포괄적인 입법 개혁이 이루어졌다. 해양환경관리법이 대폭 강화되고, 대응 절차가 개편되었으며, IOPC 기금을 보충하는 국내 보상 체계가 수립되었다. 형사 절차에서는 허베이스피리트호의 선장과 바지를 담당한 삼성중공업 직원 모두 유죄 판결을 받았다. 대법원은 2015년 삼성중공업의 책임을 최종 확인하였다.
 
 ### 처벌
@@ -60,6 +66,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 미국은 세 가지 주요 법률을 중심으로 구조화된 세계에서 가장 포괄적인 일방적 해양오염 규제 체계를 유지한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Exxon_Valdez_Cleanup.jpg/1280px-Exxon_Valdez_Cleanup.jpg" alt="1990년 유류오염법 제정의 계기가 된 1989년 엑슨 발데즈호 유출 사고 방제 작업" loading="lazy" />
+<figcaption>1990년 유류오염법 제정의 계기가 된 1989년 엑슨 발데즈호 유출 사고 방제 작업<span class="credit">PH2 POCHE, <a href="https://commons.wikimedia.org/wiki/File:Exxon_Valdez_Cleanup.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **1990년 유류오염법 (OPA 90, 33 U.S.C. Section 2701 이하):** 1989년 3월 24일 엑슨 발데즈 유류유출에 직접 대응하여 1990년 8월 18일 제정된 OPA 90은 가항수역, 해안선, 배타적 경제수역에 대한 유류 배출에 대해 엄격책임 체계를 확립하였다. 주요 규정에는 유조선에 대한 이중선체 의무화, 유류유출 책임신탁기금의 설립(현재 수입 및 국내 생산 원유에 대한 배럴당 세금으로 약 33.18억 달러 규모), 선박 및 시설에 대한 의무적 유류유출 대응 계획, 중과실 또는 고의적 비행으로 인정된 당사자에 대한 책임 상한의 철폐가 포함된다.
 
@@ -138,6 +149,11 @@ lastUpdated: "2026-03-11"
 ### 유럽인권법원
 
 ECHR는 제8조(사생활 및 가정생활에 대한 존중 권리) 및 제2조(생명권)의 관점에서 해양오염을 다루었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소 법정<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Tatar v. Romania (Application No. 67021/01, 2009년 1월 27일 판결):** 주로 바이아 마레 시안화물 유출로 인한 담수 오염에 관한 것이나, 법원은 해양 및 수생 생태계에 영향을 미치는 것을 포함한 심각한 환경오염이 신청인에 대한 직접적 신체적 피해의 증명이 없더라도 제8조 권리에 대한 간섭을 구성할 수 있다고 확립하였다.
 

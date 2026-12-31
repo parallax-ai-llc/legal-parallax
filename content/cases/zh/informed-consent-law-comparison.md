@@ -4,7 +4,8 @@ name: "知情同意：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["医疗卫生法", "医学伦理", "患者权利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c3/Doctors%27_trial%2C_Nuremberg%2C_1946%E2%80%931947.jpg"
+imageCredit: "US Army photographers, <a href=\"https://commons.wikimedia.org/wiki/File:Doctors%27_trial,_Nuremberg,_1946%E2%80%931947.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Informed_consent"
 lastUpdated: "2026-03-11"
@@ -120,6 +121,11 @@ lastUpdated: "2026-03-11"
 
 《民法典》第630h(2)条将适当知情同意的举证责任置于治疗方（医生/医院）身上。如果医生无法证明已适当获得知情同意，则推定同意不存在，治疗构成身体伤害（Körperverletzung），无论该治疗是否有医学指征且操作是否正确。这一举证责任分配属于全球对患者最有利的之一。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="卡尔斯鲁厄的德国联邦最高法院" loading="lazy" />
+<figcaption>卡尔斯鲁厄的联邦最高法院（BGH），其医疗责任判例将充分告知的举证责任置于医生一方。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 假定同意（Hypothetische Einwilligung）
 
 联邦最高法院发展了假定同意（hypothetische Einwilligung）作为抗辩的学说。当知情同意存在缺陷时，医生可主张即使充分披露，患者也会同意。然而，患者只需证明存在"真实的决策冲突"（echter Entscheidungskonflikt）——可能拒绝的合理理由——即可推翻此抗辩，这是一个刻意设定的低门槛。
@@ -131,6 +137,11 @@ lastUpdated: "2026-03-11"
 《人权和生物医学公约》（《奥维耶多公约》）于1997年4月4日开放签署，确立知情同意为生物医学法的基本原则：
 
 **第5条——一般规则：** "卫生领域的干预仅在当事人就此给予自由和知情同意后方可进行。此人应事先获得关于干预目的和性质及其后果和风险的适当信息。当事人可随时自由撤回同意。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="斯特拉斯堡欧洲委员会总部（Palais de l'Europe）" loading="lazy" />
+<figcaption>欧洲委员会总部（Palais de l'Europe）；欧洲委员会于1997年通过了《奥维耶多人权与生物医学公约》。<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **第6条——无同意能力者的保护：** 为未成年人和无行为能力成年人提供保障，要求由法律规定的代理人、机构或当局授权，当事人应尽可能参与授权程序。
 
@@ -147,6 +158,11 @@ lastUpdated: "2026-03-11"
 **Y.F.诉土耳其案（申诉号24209/94，2003年7月22日判决）：** 法院裁定对被拘留者未经其同意进行的妇科检查违反了第8条。该判决确认未经同意的医疗干预构成对第8条所保护的身体完整性的干涉。
 
 **Csoma诉罗马尼亚案（申诉号8759/05，2013年1月15日判决）：** 法院裁定对孕妇未经充分知情同意实施侵入性手术违反了第8条。该判决强调孕妇在孕期医疗干预方面保有完整的知情同意权利。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="欧洲人权法院法庭" loading="lazy" />
+<figcaption>将未经知情同意的医疗行为视为对第8条私人生活之干预的欧洲人权法院。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

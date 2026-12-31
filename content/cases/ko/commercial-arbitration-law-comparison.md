@@ -4,7 +4,8 @@ name: "국제상사중재: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["계약법", "국제무역", "분쟁해결"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/2003-03-New-York-Headquarters-of-the-United-Nations.jpg/1280px-2003-03-New-York-Headquarters-of-the-United-Nations.jpg"
+imageCredit: "Gunnar Klack, <a href=\"https://commons.wikimedia.org/wiki/File:2003-03-New-York-Headquarters-of-the-United-Nations.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/International_arbitration"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-11"
 
 1966년에 설립된 대한상사중재원(대한상사중재원)은 한국의 주요 중재기관이다. 2012년 KCAB는 국제 중재를 위해 특별히 설계된 자체 규칙을 갖춘 별도 부문으로 KCAB International을 설립하였다. 2016년에 가장 최근 개정된 KCAB International 중재규칙은 간소화된 중재인 선정 절차, 긴급중재인 규정, 소액 분쟁을 위한 신속 절차를 규정한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/World_Trade_Center_Seoul.jpg/1280px-World_Trade_Center_Seoul.jpg" alt="서울 삼성동의 무역센터 단지" loading="lazy" />
+<figcaption>1966년 설립된 대한상사중재원은 서울 삼성동 무역센터 단지의 트레이드타워에 자리하고 있다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:World_Trade_Center_Seoul.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **사건 통계:** KCAB는 2024년에 약 580건의 중재 사건을 관리하였으며, 그 중 약 120건은 외국 당사자가 1명 이상 관여된 사건이었다. 가장 흔한 분야로는 건설, 조선, 국제무역, 기술 라이선스가 있다.
 
 ### 서울국제분쟁해결센터(SIDRC)
@@ -48,6 +54,11 @@ lastUpdated: "2026-03-11"
 ### 사법적 지원 및 심사
 
 한국 법원은 모델법 원칙에 부합하는 중재 친화적 판례를 발전시켜 왔다. 대법원(대법원)은 권한-권한 원칙(중재판정부가 자신의 관할권에 대해 판단할 수 있도록 하는 원칙)을 확인하고, 중재합의를 폭넓게 집행하며, 중재판정에 대한 사법심사를 중재법 제36조(모델법 제34조 및 뉴욕협약 제V조에 대응)에 명시된 사유로 제한하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원 청사" loading="lazy" />
+<figcaption>대법원은 모델법 원칙에 따라 중재판정부의 자기권한심사 원칙을 확인하고 중재합의를 대체로 존중해 왔다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 승인 및 집행
 
@@ -83,6 +94,11 @@ FAA Section 10에 따른 국내 중재판정 취소 사유는 극히 제한적�
 ### 중재 지지 연방 정책
 
 대법원은 Moses H. Cone Memorial Hospital v. Mercury Construction Corp., 460 U.S. 1 (1983)에서 확립된 중재를 지지하는 강력한 연방 정책을 일관되게 유지하여 왔으며, Mitsubishi Motors Corp. v. Soler Chrysler-Plymouth, Inc., 473 U.S. 614 (1985)(반독점 청구의 중재 가능성), Scherk v. Alberto-Culver Co., 417 U.S. 506 (1974)(국제 계약에서의 증권 청구의 중재 가능성), BG Group plc v. Republic of Argentina, 572 U.S. 25 (2014)(중재의 절차적 전제조건은 일반적으로 중재인이 판단할 사항) 등의 판결을 통해 확장하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="해 질 녘의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>미국 연방대법원은 Moses H. Cone 판결(1983)과 Mitsubishi Motors v. Soler 판결 이래 중재를 우선하는 강력한 연방 정책을 일관되게 지지해 왔다.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 독일
 
@@ -123,6 +139,11 @@ FAA Section 10에 따른 국내 중재판정 취소 사유는 극히 제한적�
 ### UNCITRAL 모델법
 
 1985년에 채택되어 2006년에 개정된 UNCITRAL 국제상사중재 모델법은 85개국 이상에서 채택되었으며 현대 국내 중재 입법의 모범으로 기능한다. 2006년 개정에서는 임시적 처분(제17조)을 다루어 중재판정부가 명하는 임시적 처분과 그 집행에 관한 포괄적 체계를 제공하였으며, 중재합의의 형식 요건을 완화하였다(제7조 옵션 I).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Vienna_International_Centre_20150829.jpg/1280px-Vienna_International_Centre_20150829.jpg" alt="빈 국제센터(유엔 빈 사무소 단지)" loading="lazy" />
+<figcaption>1985년 국제상사중재에 관한 모델법을 마련한 유엔국제상거래법위원회(UNCITRAL) 사무국은 빈 국제센터에 있다.<span class="credit">Suicasmo, <a href="https://commons.wikimedia.org/wiki/File:Vienna_International_Centre_20150829.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### ICC 국제중재법원
 

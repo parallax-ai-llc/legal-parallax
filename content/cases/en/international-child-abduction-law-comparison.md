@@ -4,7 +4,8 @@ name: "International Child Abduction: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Family Law", "International Law", "Children's Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Friedenspalast_Den_Haag.jpg/1280px-Friedenspalast_Den_Haag.jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:Friedenspalast_Den_Haag.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/International_child_abduction"
 lastUpdated: "2026-03-11"
@@ -90,9 +91,19 @@ The United States implemented the Hague Convention through ICARA, originally cod
 
 **Golan v. Saada, 596 U.S. 666 (2022):** The Court held that courts considering the Article 13(b) grave risk exception are not required to consider ameliorative measures (such as undertakings or protective orders in the requesting state) before denying return. This decision rejected the categorical rule applied by some circuits requiring consideration of ameliorative measures.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="United States Supreme Court Building" loading="lazy" />
+<figcaption>The U.S. Supreme Court, which has interpreted the Hague Convention in Abbott v. Abbott (2010), Chafin v. Chafin (2013) and Lozano v. Montoya Alvarez (2014).<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Goldman Act (2014)
 
 The Goldman Act, named after the case of Sean Goldman who was taken to Brazil by his mother, established enhanced mechanisms for addressing countries that demonstrate patterns of noncompliance with the Convention. The Act authorizes the Secretary of State to take actions including demarches, suspension of bilateral programs, and visa restrictions against countries that fail to resolve abduction cases.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg/1280px-Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg" alt="Harry S. Truman Building, U.S. Department of State" loading="lazy" />
+<figcaption>The State Department, the U.S. Central Authority under the Convention, which reports on non-compliant countries under the Goldman Act.<span class="credit">U.S. Department of State, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building,_Washington,_D.C.,_spring_2024_-_15.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Enforcement
 
@@ -163,6 +174,11 @@ The Convention on the Civil Aspects of International Child Abduction, concluded 
 **X v. Latvia (Application No. 27853/09, Grand Chamber, November 26, 2013):** The Grand Chamber sought to clarify the relationship between the Convention and Article 8, holding that the child's best interests must be considered but that this assessment takes place within the specific framework of the Convention. Courts must give genuine consideration to the Convention exceptions but need not conduct a full custody evaluation.
 
 **K.J. v. Poland (Application No. 30813/14, March 1, 2016):** The Court found a violation of Article 8 where Polish authorities failed to take adequate measures to enforce a Hague Convention return order, emphasizing states' positive obligation to facilitate return.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="Courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>The European Court of Human Rights, which reviews Hague return proceedings under Article 8, as in X v. Latvia (2013).<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### Brussels II ter Enhanced Procedures
 

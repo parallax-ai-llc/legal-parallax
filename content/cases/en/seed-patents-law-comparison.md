@@ -4,7 +4,8 @@ name: "Seed Patents and Plant Variety Protection: Cross-Jurisdictional Compariso
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Intellectual Property"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Multicolor_soybeans_in_Hale_Township.jpg/1280px-Multicolor_soybeans_in_Hale_Township.jpg"
+imageCredit: "Nyttend, <a href=\"https://commons.wikimedia.org/wiki/File:Multicolor_soybeans_in_Hale_Township.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Plant_breeders%27_rights"
 lastUpdated: "2026-03-16"
@@ -60,6 +61,11 @@ Under Article 32 of the Korean Patent Act (특허법), plant varieties per se ar
 
 The United States provides the world's most expansive intellectual property protection for plants, offering three overlapping forms of protection: plant patents, plant variety protection certificates, and utility patents.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/85/Pseudomonas_aeruginosa_01.jpg" alt="Pseudomonas bacteria; Diamond v. Chakrabarty (1980) allowed patents on a genetically engineered Pseudomonas strain." loading="lazy" />
+<figcaption>Pseudomonas bacteria; Diamond v. Chakrabarty (1980) allowed patents on a genetically engineered Pseudomonas strain.<span class="credit">CDC, <a href="https://commons.wikimedia.org/wiki/File:Pseudomonas_aeruginosa_01.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Plant Patent Act of 1930
 
 The Plant Patent Act (35 U.S.C. Sections 161-164) was the first legislation worldwide to grant patent protection for plants. It covers asexually reproduced plants (excluding tuber-propagated plants) that are distinct and new. Plant patents grant the right to exclude others from asexually reproducing the plant, selling it, or using it.
@@ -92,6 +98,11 @@ The consolidation of the seed industry has generated extensive litigation. Monsa
 
 Germany provides plant variety protection through the Sortenschutzgesetz (SortSchG) implementing the UPOV Convention, while patent protection is governed by the Patentgesetz (PatG) and the European Patent Convention (EPC). The interaction between these systems reflects broader European debates about the boundaries of patent protection for biological material.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Bundessortenamt%2C_Hannover.jpg/1280px-Bundessortenamt%2C_Hannover.jpg" alt="The Federal Plant Variety Office (Bundessortenamt) in Hanover, which grants plant variety rights in Germany." loading="lazy" />
+<figcaption>The Federal Plant Variety Office (Bundessortenamt) in Hanover, which grants plant variety rights in Germany.<span class="credit">Gerd Fahrenhorst, <a href="https://commons.wikimedia.org/wiki/File:Bundessortenamt,_Hannover.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Sortenschutzgesetz (SortSchG)
 
 The German Plant Variety Protection Act, administered by the Bundessortenamt (Federal Plant Variety Office), grants breeders exclusive rights over protected varieties meeting the DUS criteria plus novelty. Protection lasts 25 years (30 years for hops, potatoes, vines, and tree species).
@@ -119,6 +130,11 @@ The German Plant Variety Protection Act, administered by the Bundessortenamt (Fe
 ### UPOV Convention Framework
 
 The International Union for the Protection of New Varieties of Plants (UPOV) establishes the international standard for plant variety protection. The 1991 Act, to which 78 states and the EU are party, requires members to provide breeders with exclusive rights over protected varieties, subject to mandatory exceptions for private/non-commercial use and experimental use, and optional exceptions for farm saved seed.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0a/CPVO_%3Bqin_building.jpg" alt="The Community Plant Variety Office (CPVO) in Angers, which administers EU-wide plant variety rights." loading="lazy" />
+<figcaption>The Community Plant Variety Office (CPVO) in Angers, which administers EU-wide plant variety rights.<span class="credit">CPVO communication, <a href="https://commons.wikimedia.org/wiki/File:CPVO_;qin_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **UPOV 1978 vs. 1991 Act:** The 1978 Act provided a broader farmer's privilege (automatic right to save seed) and did not extend protection to harvested material. The 1991 Act narrowed the farmer's privilege to an optional exception, extended protection to harvested material and essentially derived varieties, and strengthened the breeder's rights.
 
@@ -159,6 +175,11 @@ The International Treaty on Plant Genetic Resources for Food and Agriculture (IT
 ### Patent vs. PVP Protection
 
 The most fundamental divergence among the examined jurisdictions concerns whether plants may receive patent protection in addition to or instead of plant variety protection. The United States uniquely permits utility patents on plant varieties, providing the strongest protection with no saved seed exemption and no breeder's exemption. The EU and its member states explicitly exclude plant varieties from patent protection, confining IP rights for plant varieties to the PVP system with its mandatory breeder's exemption and optional farmer's privilege. South Korea follows the European approach of excluding plant varieties from patents while permitting patents on biotechnological processes and transgenic constructs.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/PercySchmeiser2.jpg" alt="Canadian farmer Percy Schmeiser, defendant in Monsanto Canada v. Schmeiser (2004)." loading="lazy" />
+<figcaption>Canadian farmer Percy Schmeiser, defendant in Monsanto Canada v. Schmeiser (2004).<span class="credit">José Lozano, European Photograpy Consultant for Roofnet Consulting, <a href="https://commons.wikimedia.org/wiki/File:PercySchmeiser2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Farmer Seed Saving Rights
 

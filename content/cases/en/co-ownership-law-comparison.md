@@ -4,7 +4,8 @@ name: "Co-Ownership of Property: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Property Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg/1280px-Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg"
+imageCredit: "Triplec85, <a href=\"https://commons.wikimedia.org/wiki/File:Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Concurrent_estate"
 lastUpdated: "2026-03-16"
@@ -59,6 +60,11 @@ Article 268 guarantees each co-owner the right to demand partition at any time, 
 ### Supreme Court Jurisprudence
 
 **Exclusive Use by One Co-Owner:** The Supreme Court has held that where one co-owner exclusively uses the entire co-owned property beyond their share, the other co-owners may claim compensation equivalent to rent for the portion corresponding to their shares (Supreme Court Decision 2001Da17633). This right exists regardless of whether there is a formal use agreement.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea building in Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea has held that a co-owner who exclusively uses co-owned property beyond their share owes the others compensation equivalent to rent.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Pre-emption and Third-Party Sales:** Unlike some civil law systems, Korean law does not grant co-owners a statutory right of pre-emption (우선매수권) when another co-owner sells their share to a third party. However, in agricultural land, the Farmland Act may impose separate transfer restrictions.
 
@@ -137,6 +143,11 @@ The Gesamthand (joint hand or undivided hand) concept is distinctive to German l
 ### ECHR Proportionality Analysis
 
 The European Court of Human Rights has addressed co-ownership disputes under Article 1 of Protocol No. 1, recognizing that co-ownership interests constitute "possessions" entitled to Convention protection.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights treats co-ownership interests as possessions under Article 1 of Protocol No. 1 and reviews forced partition and sale for proportionality.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Forced Partition and Sale:** The Court has examined whether forced partition or sale of co-owned property constitutes a justified interference with the co-owner's property rights. In *Brosset-Triboulet and Others v. France* (Application No. 34078/02, 2010), the Grand Chamber considered the proportionality of demolition orders affecting property constructed on publicly owned coastal land, addressing the balance between individual property expectations and public interest in coastal preservation. The Court has recognized that states enjoy a wide margin of appreciation in establishing co-ownership management rules, provided that adequate procedural safeguards protect minority co-owners' interests.
 

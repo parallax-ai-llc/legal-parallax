@@ -4,7 +4,8 @@ name: "재산 공유: 국가 간 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "재산법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg/1280px-Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg"
+imageCredit: "Triplec85, <a href=\"https://commons.wikimedia.org/wiki/File:Amtsgericht_Tauberbischofsheim_%E2%80%93_Abteilung_Grundbuch_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Concurrent_estate"
 lastUpdated: "2026-03-16"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-16"
 ### 대법원 판례
 
 **일 공유자의 배타적 사용:** 대법원은 일 공유자가 자신의 지분을 초과하여 공유 재산 전체를 배타적으로 사용하는 경우, 다른 공유자는 자신의 지분에 상응하는 부분에 대하여 차임 상당의 보상을 청구할 수 있다고 판시하였다(대법원 2001Da17633 판결). 이 권리는 정식 사용 합의의 존부와 관계없이 존재한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울의 대법원 청사" loading="lazy" />
+<figcaption>대법원은 공유자 한 명이 지분을 넘어 공유물 전부를 독점적으로 사용하는 경우 다른 공유자에게 차임 상당액을 부당이득으로 반환해야 한다고 판시해 왔다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **우선매수권 및 제3자 매각:** 일부 대륙법 체계와 달리 한국법은 다른 공유자가 자신의 지분을 제3자에게 매각할 때 공유자에게 법정 우선매수권(優先買受權)을 부여하지 않는다. 그러나 농지의 경우 농지법이 별도의 양도 제한을 부과할 수 있다.
 
@@ -137,6 +143,11 @@ Gesamthand(합수 또는 불분할 수) 개념은 독일법에 고유한 것으�
 ### ECHR 비례성 분석
 
 유럽인권재판소는 제1의정서 제1조에 따라 공유 분쟁을 다루어 왔으며, 공유 이익이 협약 보호를 받는 "재산"에 해당함을 인정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>유럽인권재판소는 공유 지분을 제1의정서 제1조상의 재산으로 보고, 강제 분할 및 경매의 비례성을 심사한다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **강제 분할 및 매각:** 재판소는 공유 재산의 강제 분할 또는 매각이 공유자의 재산권에 대한 정당한 간섭에 해당하는지를 심리하였다. *Brosset-Triboulet and Others v. France* (Application No. 34078/02, 2010)에서 대재판부는 공유지인 해안 토지 위에 건축된 재산에 대한 철거 명령의 비례성을 검토하면서, 개인의 재산 기대와 해안 보전의 공익 간의 균형을 다루었다. 재판소는 국가가 공유 관리 규칙을 확립하는 데 넓은 판단 여지를 향유한다고 인정하면서도, 적절한 절차적 보호장치가 소수 공유자의 이익을 보호할 것을 요구하였다.
 

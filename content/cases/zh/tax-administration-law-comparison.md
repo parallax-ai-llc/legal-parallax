@@ -4,7 +4,8 @@ name: "税务管理：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "税法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/The_Internal_Revenue_Service_Building,_located_in_the_center_of_the_Federal_Triangle_complex_in_Washington,_D.C_LCCN2013634122.tif/lossy-page1-1280px-The_Internal_Revenue_Service_Building,_located_in_the_center_of_the_Federal_Triangle_complex_in_Washington,_D.C_LCCN2013634122.tif.jpg"
+imageCredit: "Carol M. Highsmith, <a href=\"https://commons.wikimedia.org/wiki/File:The_Internal_Revenue_Service_Building,_located_in_the_center_of_the_Federal_Triangle_complex_in_Washington,_D.C_LCCN2013634122.tif\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tax_administration"
 lastUpdated: "2026-03-16"
@@ -34,6 +35,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 韩国的税务管理在全面的法定框架下运作。《国税基本法》（국세기본법，第19931号法律）确立了评估、征收和争议解决的一般程序规则。《国税征收法》（국세징수법）规范强制征收程序。NTS于1966年设立，总部位于世宗市，通过7个区域办事处、133个地区办事处和专门单位（包括首尔区域税务办事处的大型纳税人单位）运作。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service(NTS).jpg/1280px-South_Korea_National_Tax_Service(NTS).jpg" alt="世宗市的韩国国税厅总部" loading="lazy" />
+<figcaption>世宗市的韩国国税厅总部<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 诉讼时效
 
@@ -137,6 +143,11 @@ IRS于2014年通过了《纳税人权利法案》（TBOR），编入IRC第7803(a
 
 在评估额外的所得税、遗产税或赠与税之前，IRS必须根据IRC第6212条发出法定不足额通知（90天信函）。纳税人有90天（如果寄到美国境外则为150天）根据IRC第6213条向美国税务法院提出请愿。税务法院是所得税争议唯一的预付款司法论坛，允许纳税人在不先支付税款的情况下质疑评估。其他付款后论坛包括美国地区法院和美国联邦索赔法院（28 U.S.C. § 1346(a)(1)下的退款诉讼）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/United_States_Tax_Court_Building_02.jpg/1280px-United_States_Tax_Court_Building_02.jpg" alt="华盛顿特区的美国税务法院大楼" loading="lazy" />
+<figcaption>美国税务法院,纳税人可在缴税前对欠税通知提出异议。<span class="credit">Carol Highsmith, <a href="https://commons.wikimedia.org/wiki/File:United_States_Tax_Court_Building_02.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 处罚
 
 | 违规 | 处罚 |
@@ -205,6 +216,11 @@ AO第347条下的Einspruch（异议）是司法审查的强制性先决条件。
 
 一审Finanzgericht（财政法院）对税务争议有专属管辖权。每个州有一个或多个Finanzgerichte（德国共15个）。Finanzgericht对事实和法律进行全面的重新审查。法律问题的上诉提交慕尼黑的Bundesfinanzhof（BFH），这是德国的最高税务法院。BFH还审理基于程序缺陷的修订上诉（Revision）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Bundesfinanzhof_M%C3%BCnchen_1.jpg/1280px-Bundesfinanzhof_M%C3%BCnchen_1.jpg" alt="慕尼黑的德国联邦财政法院" loading="lazy" />
+<figcaption>慕尼黑的联邦财政法院,德国税务案件的最高法院。<span class="credit">Ricardalovesmonuments, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_M%C3%BCnchen_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 处罚和刑事制裁
 
 | 违规 | 制裁 |
@@ -248,6 +264,11 @@ AO第347条下的Einspruch（异议）是司法审查的强制性先决条件。
 欧洲人权公约对纳税人保护在第6条（公平审判权）下的方法已经显著演变：
 
 **Ferrazzini v. Italy（申请第44759/98号，2001）：** 大法庭裁定，关于评估税额的税务争议不涉及"民事权利和义务"，因此不受第6条保护。这一里程碑式但有争议的决定意味着普通税务评估程序无需满足公约下的公平审判要求。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲人权法院大楼<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Jussila v. Finland（申请第73053/01号，2006）：** 大法庭通过裁定具有惩罚性质的税收附加费构成"刑事指控"，触发第6条保护，从而完善了Ferrazzini。分类取决于罪行的性质、潜在处罚的严重性以及国内法下的特征化（Engel标准）。超出补偿性功能的税务处罚通常被归类为刑事性质。
 

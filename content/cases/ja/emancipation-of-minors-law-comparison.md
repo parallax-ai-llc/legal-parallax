@@ -4,7 +4,8 @@ name: "未成年者の解放：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["家族法", "青少年法", "市民権"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg/1280px-B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg"
+imageCredit: "unknown graphic artist, <a href=\"https://commons.wikimedia.org/wiki/File:B%C3%BCrgerliches_Gesetzbuch_f%C3%BCr_das_Deutsche_Reich.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Emancipation_of_minors"
 lastUpdated: "2026-03-11"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-11"
 ### 憲法的側面
 
 憲法裁判所は、選挙権年齢（2017헌마1264）や教育権に関する決定を含む複数の決定において、未成年者の権利の範囲を検討している。解放を直接扱うものではないが、これらの決定は、未成年者の憲法上の人格性と自律的意思決定能力に対する認識の発展を反映している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="ソウル・斎洞の韓国憲法裁判所庁舎。" loading="lazy" />
+<figcaption>ソウル・斎洞の韓国憲法裁判所庁舎。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## 米国
 
@@ -174,6 +180,11 @@ lastUpdated: "2026-03-11"
 
 **Article 5（発達する能力）：** 締約国は、子どもが条約で認められた権利を行使するに際し、親が子どもの発達する能力に一致する方法で適切な指導と助言を行う責任、権利および義務を尊重する。この原則は、二項対立的な解放よりも段階的な自律性を支持するものである。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Stamp_of_Kazakhstan_-_25_years_of_signing_the_Convention_of_the_Rights_of_the_Child_%282019%29.png" alt="カザフスタンの国連子どもの権利条約署名25周年記念切手(2019年)。" loading="lazy" />
+<figcaption>カザフスタンの国連子どもの権利条約署名25周年記念切手(2019年)。<span class="credit">Kazakh Post, <a href="https://commons.wikimedia.org/wiki/File:Stamp_of_Kazakhstan_-_25_years_of_signing_the_Convention_of_the_Rights_of_the_Child_(2019).png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Article 12（意見表明権）：** 自己の見解を形成する能力のある子どもは、自身に影響する全ての事項について自由に意見を表明する権利を保障され、その意見は年齢と成熟度に応じて正当に考慮される。
 
 **Article 32（経済的搾取）：** 締約国は、経済的搾取から保護され、有害となる可能性のある労働を行うことから保護される子どもの権利を認め、雇用の最低年齢を設定する。
@@ -181,6 +192,11 @@ lastUpdated: "2026-03-11"
 ### ECHR Article 8
 
 ECHRは複数の文脈で未成年者の自律性を扱っている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれるストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれるストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Gillick v. West Norfolk and Wisbech Area Health Authority [1986] AC 112：** ECHR判例ではなく英国の判例であるが、Gillick適格性の原則（十分な理解力と知性を示す未成年者は親の同意なしに医療に同意できるとする原則）はECHR法理に影響を与え、欧州評議会加盟国間で広く認められている。
 

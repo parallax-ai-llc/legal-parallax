@@ -4,7 +4,8 @@ name: "Funeral Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Consumer Protection", "Public Health Law", "Licensing Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/R.S._Lewis_%26_Sons_Funeral_Home%2C_Memphis%2C_Tennessee.jpg/1280px-R.S._Lewis_%26_Sons_Funeral_Home%2C_Memphis%2C_Tennessee.jpg"
+imageCredit: "Magnolia677, <a href=\"https://commons.wikimedia.org/wiki/File:R.S._Lewis_%26_Sons_Funeral_Home,_Memphis,_Tennessee.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Funeral"
 lastUpdated: "2026-03-11"
@@ -70,6 +71,11 @@ The 2015 amendment introduced mandatory price disclosure requirements following 
 
 The United States regulates the funeral industry through a combination of federal consumer protection and state occupational licensing.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="The Federal Trade Commission building in Washington, D.C." loading="lazy" />
+<figcaption>The Federal Trade Commission building in Washington, D.C.<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **FTC Funeral Rule (16 C.F.R. Part 453):** Adopted in 1984 and last amended in 1994, the Funeral Rule is the primary federal consumer protection regulation for funeral services. Key requirements:
 
 - **General Price List (GPL):** Funeral providers must give consumers a written, itemized price list at the beginning of any in-person discussion of funeral arrangements. The GPL must list prices for each item and service, including basic services fee, embalming, other preparation, viewing/visitation, funeral ceremony, memorial service, graveside service, transfer of remains, caskets, outer burial containers, and direct cremation.
@@ -97,6 +103,11 @@ The U.S. funeral industry has experienced significant consolidation. Service Cor
 ### Legal Framework
 
 Germany regulates the funeral industry through a combination of Länder burial laws, federal trade regulation, and voluntary industry standards.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sommerhausen_Friedhof_Grabsteine_760.jpg/1280px-Sommerhausen_Friedhof_Grabsteine_760.jpg" alt="Gravestones in the cemetery of Sommerhausen, Bavaria; burial law is set by each Land" loading="lazy" />
+<figcaption>Gravestones in the cemetery of Sommerhausen, Bavaria; burial law is set by each Land<span class="credit">GFreihalter, <a href="https://commons.wikimedia.org/wiki/File:Sommerhausen_Friedhof_Grabsteine_760.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Gewerbeordnung (GewO) -- Trade Regulation Act:** Funeral service providers must register their business under the GewO. The registration process does not require specific professional qualifications at the federal level, creating a relatively low barrier to entry compared to the U.S. licensing model.
 
@@ -131,6 +142,11 @@ The Consumer Rights Directive applies to funeral service contracts including pre
 **Girard v. France (Application No. 22590/04, Judgment of June 30, 2011):** The Court addressed the applicant's complaint regarding the handling of her daughter's funeral arrangements by French authorities, considering whether the state's funeral regulatory framework adequately protected family rights under Article 8.
 
 **Solska and Rybicka v. Poland (Applications Nos. 30491/17 and 31083/17, Judgment of September 20, 2018):** The Court found violations of Article 8 where Polish authorities refused to return the remains of victims of the 2010 Smolensk air disaster to their families for reburial, holding that the extended retention interfered with the applicants' right to private and family life.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Competition Law
 

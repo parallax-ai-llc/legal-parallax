@@ -4,7 +4,8 @@ name: "管辖变更：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "管辖权法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Change_of_venue"
 lastUpdated: "2026-03-16"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 韩国管辖法主要编纂于《民事诉讼法》（민사소송법），并以《法院组织法》（법원조직법）处理事物管辖权，以大法院判例处理国际管辖权。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="首尔的韩国大法院大楼" loading="lazy" />
+<figcaption>除《民事诉讼法》外，大法院判例也规范韩国法院的国际管辖权。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 一般管辖规则
 
@@ -155,6 +161,11 @@ ZPO规定了大量特别管辖条款：
 
 德国法律不承认不方便法院原则。联邦最高法院（BGH）一贯裁定，当德国法院依据适用规则具有管辖权时，须行使该管辖权，不得以便利为由拒绝行使。这一立场在BGH Decision XII ZR 99/06 (2007)中得到确认，法院在该案中驳回了德国法院应将国际家庭法争议的管辖权让与另一国法院的论点。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="卡尔斯鲁厄的联邦最高法院大楼" loading="lazy" />
+<figcaption>联邦最高法院一贯认为，具有管辖权的德国法院必须行使管辖权，不得以便利为由拒绝。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 该立场的理论依据是，德国法律制度中的管辖权是法律问题而非裁量问题。管辖规则反映了立法机关确立的客观标准，司法拒绝行使管辖权将引入不可接受的法律不确定性。
 
 ### 国际管辖权
@@ -176,6 +187,11 @@ ZPO规定了大量特别管辖条款：
 ### EU Regulation 1215/2012（Brussels I Recast）
 
 Brussels I Recast是欧盟民事和商事案件管辖权和执行法律的基石。其管辖规定具有强制性，在所有欧盟成员国直接适用（丹麦除外，丹麦通过平行协议参与）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="卢森堡的欧盟法院" loading="lazy" />
+<figcaption>卢森堡的欧盟法院对《布鲁塞尔条例I（重订）》的强制性管辖规则作出具有约束力的解释。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第4条（一般管辖）：** 在成员国设有住所地的人须在该成员国法院被诉，不论其国籍。这编纂了"原告就被告"原则。
 

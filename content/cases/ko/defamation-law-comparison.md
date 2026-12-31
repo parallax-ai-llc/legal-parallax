@@ -4,7 +4,8 @@ name: "명예훼손: 관할권 간 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "민법", "언론의 자유"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Heed_Their_Rising_Voices.jpg"
+imageCredit: "Committee to Defend Martin Luther King and the Struggle for Freedom in the South, <a href=\"https://commons.wikimedia.org/wiki/File:Heed_Their_Rising_Voices.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Defamation"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ lastUpdated: "2026-03-11"
 
 **K-Pop 업계 명예훼손 사건:** 대한민국의 연예 산업은 형사적 명예훼손 고소의 주요 동인이 되었다. 연예인과 엔터테인먼트 회사들은 기소의 낮은 문턱을 활용하여 온라인 댓글 작성자에 대해 정기적으로 형사적 명예훼손 고소를 제기한다. 2017년부터 2023년 사이에 K-Pop 스타에 대한 온라인 논평과 관련하여 수천 건의 형사적 명예훼손 사건이 접수되어, 공론에 대한 위축효과에 우려가 제기되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="2021년 사실 적시 명예훼손죄를 합헌으로 결정한 헌법재판소" loading="lazy" />
+<figcaption>2021년 사실 적시 명예훼손죄를 합헌으로 결정한 헌법재판소<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 처벌 요약
 
 | 조항 | 사실 | 허위사실 |
@@ -113,6 +119,11 @@ lastUpdated: "2026-03-11"
 
 **Snyder v. Phelps, 562 U.S. 443 (2011):** 대법원은 공적 사안에 대한 발언이 설사 깊이 불쾌하더라도 적용 법률을 준수하여 공공장소에서 행해진 경우 수정헌법 제1조에 의해 보호된다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="뉴욕타임스 대 설리번(1964)에서 &quot;현실적 악의&quot; 기준을 세운 미국 연방대법원" loading="lazy" />
+<figcaption>뉴욕타임스 대 설리번(1964)에서 &quot;현실적 악의&quot; 기준을 세운 미국 연방대법원<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 구제수단 및 손해배상
 
 | 유형 | 설명 |
@@ -157,6 +168,11 @@ lastUpdated: "2026-03-11"
 **Caroline von Hannover v. Germany (ECHR, 2004 및 2012):** 유럽인권재판소는 독일 법원이 모나코 카롤리네 공주의 제8조 ECHR에 따른 사생활 보호권을 적절히 보호하지 못하였다고 판시하여, 파파라치 사진의 게재가 일반적 관심사에 관한 토론에 기여하지 않는다고 판단하였다. 이 결정은 독일로 하여금 프라이버시와 언론 자유 간 균형에 대한 접근법을 수정하도록 촉구하였다.
 
 **투홀스키 인용 사건 (BVerfG, 1995):** 연방헌법재판소는 "군인은 살인자이다"(쿠르트 투홀스키에게 귀속)라는 진술이 헌법적으로 보호되는 의견 표현이라고 판시하여 모욕에 대한 유죄판결을 파기하였다. 이 결정은 공적 관심사에 대한 도발적이고 과장된 진술이 강한 헌법적 보호를 누린다고 확인하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_1.jpg/1280px-Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_1.jpg" alt="표현의 자유와 인격적 명예를 형량하도록 한 뤼트 결정(1958)의 독일 연방헌법재판소" loading="lazy" />
+<figcaption>표현의 자유와 인격적 명예를 형량하도록 한 뤼트 결정(1958)의 독일 연방헌법재판소<span class="credit">Killarnee, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 처벌 요약
 
@@ -203,6 +219,11 @@ lastUpdated: "2026-03-11"
 
 **Delfi AS v. Estonia (2015):** 대재판부는 인터넷 뉴스 포털에 명예훼손적인 제3자 댓글에 대한 책임을 부과하는 것이 제10조를 위반하지 않는다고 판시하였는데, 댓글의 극단적 성격, 이용자 참여로부터 얻는 상업적 이익, 적절한 콘텐츠 조정 미시행을 고려한 것이다. 이 결정은 미국의 Section 230이 제공하는 광범위한 플랫폼 면책과 대비된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="스트라스부르 유럽인권재판소의 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### EU 디지털서비스법 (2024)
 
 2024년 2월 17일부터 완전 적용되는 디지털서비스법(Regulation (EU) 2022/2065)은 독일의 NetzDG와 같은 국가별 플랫폼 책임 체계를 대체하였다. 명예훼손과 관련된 주요 조항은 다음과 같다:
@@ -214,6 +235,11 @@ lastUpdated: "2026-03-11"
 - **초대형 온라인 플랫폼 (VLOP):** EU 내 월간 활성 이용자 4,500만 명 이상의 플랫폼은 체계적 위험 평가 및 독립 감사를 포함한 추가 의무에 직면한다.
 
 DSA는 실체적 명예훼손법을 조화시키지 않으며 -- 각 회원국은 자체 형사적 및 민사적 명예훼손 조항을 유지한다 -- EU 전체에 걸쳐 통일된 콘텐츠 조정 절차적 체계를 수립한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="유럽연합 집행위원회 본부인 브뤼셀의 베를레몽 빌딩" loading="lazy" />
+<figcaption>유럽연합 집행위원회 본부인 브뤼셀의 베를레몽 빌딩<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

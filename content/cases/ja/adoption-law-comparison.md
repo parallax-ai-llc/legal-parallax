@@ -4,7 +4,8 @@ name: "養子縁組：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["家族法", "児童の権利", "国際法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg/1280px-Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg"
+imageCredit: "TgsVenom, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_the_United_States_(Washington_D.C.).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adoption"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の養子縁組法は2つの制度の下で運用されている：民法（민법）第878条から第908条に基づく一般養子縁組（일반입양）は後見権の移転に近く、生物学的家族との関係を完全には断たないものであり、養子縁組特例法に基づく特別養子縁組（입양특례법에 의한 입양）は実親子関係と同等の完全な親子関係を創設する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="ソウル汝矣島の韓国国会議事堂。" loading="lazy" />
+<figcaption>ソウル汝矣島の韓国国会議事堂。<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 歴史的背景：国際養子縁組
 
@@ -117,6 +123,11 @@ Obergefell v. Hodges, 576 U.S. 644 (2015)以降、同性婚カップルはすべ
 
 ドイツの養子縁組法はBGB第1741条から第1772条、養子縁組仲介法（Adoptionsvermittlungsgesetz, AdVermiG）、および2021年の養子縁組援助法（Adoptionshilfegesetz）により統治されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="カールスルーエのドイツ連邦憲法裁判所の図書館と法廷。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所の図書館と法廷。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 養子縁組の種類
 
 **未成年の完全養子縁組（Minderjährigenadoption, Volladoption）：** BGB第1755条に基づき、完全養子縁組は児童と生物学的家族との間のすべての法的関係を断つ。児童は法的に養親の子となり、すべての権利（相続、扶養、姓）を伴う。これは未成年の養子縁組の標準形態である。
@@ -180,6 +191,11 @@ BGB第1748条は以下の場合に家庭裁判所が同意を代替すること�
 ### ECHR第8条判例
 
 **Strand Lobben v. Norway（申立番号37283/13、大法廷、2019年9月10日）：** 裁判所は、ノルウェーが生物学的母親の意思に反して児童の養子縁組を認可する際に、再統合の可能性を十分に考慮しなかったことが第8条違反であると認定した。大法廷は、国家当局が養子縁組に対するすべての実行可能な代替案を検討し、養子縁組が「特に重大な理由」により裏付けられることを証明しなければならないと強調した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所（人権宮）。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所（人権宮）。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Johansen v. Norway（申立番号17383/90、1996年8月7日）：** 裁判所は、親から監護権を奪い養子縁組を認可する措置は「十分に健全かつ重大な」理由により裏付けられ、「最終手段」とみなされなければならないことを確立した。
 

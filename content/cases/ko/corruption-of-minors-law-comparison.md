@@ -4,7 +4,8 @@ name: "미성년자 타락: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "청소년 보호", "아동 복지"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG"
+imageCredit: "Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corruption_of_minors"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ lastUpdated: "2026-03-11"
 ### 아동·청소년의 성보호에 관한 법률 (아동·청소년의 성보호에 관한 법률, APCYSO)
 
 이 법은 여러 주요 사건 이후 실질적으로 강화되었다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg" alt="서울 여의도의 국회의사당" loading="lazy" />
+<figcaption>서울의 국회는 사회적 파장이 큰 사건이 있을 때마다 아동·청소년의 성보호에 관한 법률을 거듭 강화해 왔다.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **조두순 사건 (2008):** 8세 소녀에 대한 조두순의 성폭행 사건으로, 주취 상태를 주장하여 12년에 불과한 형을 선고받아 전국적 공분을 일으켰고, 성범죄자에 대한 전자 발찌 모니터링 도입, 성범죄자 등록 요건 확대, 미성년자 대상 성범죄에 대한 주취 항변 폐지 등 중요한 입법 개혁을 이끌었다.
 
@@ -137,17 +143,32 @@ lastUpdated: "2026-03-11"
 
 아동에 대한 성폭력 대응에 관한 법률(Gesetz zur Bekämpfung sexualisierter Gewalt gegen Kinder, 2021)은 아동 성적 학대를 경죄(Vergehen)에서 중죄(Verbrechen)로 재분류하여 최소 형벌을 크게 강화했다. StGB 제176조는 이제 아동 성적 학대에 대해 최소 1년의 자유형을 규정하며, 사이버그루밍에 대한 StGB 제176b조는 3개월에서 5년의 형벌로 도입되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="연방의회가 있는 베를린 제국의회 의사당" loading="lazy" />
+<figcaption>연방의회는 2021년 아동 대상 성폭력 퇴치법으로 형법 제176조의 아동 성학대를 중죄(Verbrechen)로 격상했다.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### 유럽인권재판소
 
 **A v. United Kingdom (사건번호 25599/94, 1998):** 재판소는 영국법이 부모의 아동에 대한 "합리적 체벌"을 허용한 경우에 제3조 위반을 인정하며, 국가가 제3조 기준을 넘어서는 대우 또는 처벌에 대한 적절한 보호를 제공하지 못했다고 판시했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 재판소는 A v. United Kingdom(1998) 판결에서 '합리적 체벌' 항변이 아동을 제3조상 적절히 보호하지 못한다고 판단했다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **C.N. v. United Kingdom (사건번호 4239/08, 2012):** 재판소는 영국법이 미성년자의 가사 노예에 대한 적절한 형법 규정을 제공하지 못한 경우에 제4조(노예 및 강제 노동 금지) 위반을 인정했다.
 
 ### EU 지침 2011/93/EU
 
 아동 성적 학대 및 성적 착취 대응에 관한 지침은 EU 전역에 최소 기준을 확립한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="스트라스부르 유럽의회 본회의장" loading="lazy" />
+<figcaption>유럽의회와 이사회는 아동 성학대 및 성착취에 대한 EU 최소 기준을 정한 지침 2011/93/EU를 채택했다.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 - **제3조:** 최소 최대 형벌 5-10년의 성적 학대 범죄.
 - **제4조:** 최소 최대 형벌 5-10년의 성적 착취 범죄.

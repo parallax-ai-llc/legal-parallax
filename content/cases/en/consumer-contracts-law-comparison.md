@@ -4,7 +4,8 @@ name: "Consumer Contracts: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Contract Law", "Consumer Protection", "Commercial Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Kirchenallee_-_Verbraucherzentrale_Hamburg.jpg"
+imageCredit: "Oxfordian Kissuth, <a href=\"https://commons.wikimedia.org/wiki/File:Kirchenallee_-_Verbraucherzentrale_Hamburg.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Consumer_protection"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ The Act on Consumer Protection in Electronic Commerce (전자상거래 등에서
 
 A distinctive feature of South Korea's system is the KFTC's authority to proactively review and approve standard contract terms used in designated industries. Under Article 19-2 of the Act on Regulation of Terms and Conditions, the KFTC publishes model standard terms for sectors including telecommunications, insurance, real estate brokerage, and apartment management. Businesses in these sectors that deviate materially from the model terms face regulatory scrutiny and potential corrective orders.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Fair_Trade_Commission_%28South_Korea%29.jpg/1280px-Fair_Trade_Commission_%28South_Korea%29.jpg" alt="Korea Fair Trade Commission building" loading="lazy" />
+<figcaption>The Korea Fair Trade Commission can review and approve standard contract terms and order the correction of unfair clauses under the Act on the Regulation of Terms and Conditions.<span class="credit">user:altostratus, <a href="https://commons.wikimedia.org/wiki/File:Fair_Trade_Commission_(South_Korea).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Consumer Dispute Resolution
 
 The Korea Consumer Agency (한국소비자원) operates a Consumer Dispute Mediation Committee that provides a low-cost alternative to litigation. In 2024, the Agency received approximately 58,000 consumer complaints and resolved roughly 75 percent through mediation or conciliation. The Consumer Dispute Resolution Standards (소비자분쟁해결기준) published by the KFTC establish detailed guidelines for compensation in various consumer dispute categories.
@@ -84,6 +90,11 @@ The United States addresses consumer contracts through a layered system of feder
 ### Arbitration and Class Action Waivers
 
 A defining feature of U.S. consumer contract law is the widespread enforceability of mandatory pre-dispute arbitration clauses and class action waivers. Following the Supreme Court's decisions in AT&T Mobility LLC v. Concepcion, 563 U.S. 333 (2011) and Epic Systems Corp. v. Lewis, 584 U.S. 497 (2018), the Federal Arbitration Act (9 U.S.C. Sections 1-16) preempts state laws that would invalidate arbitration agreements. This framework has drawn substantial criticism from consumer advocates who argue that it effectively eliminates access to collective redress for small-value consumer claims.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court building in Washington, D.C." loading="lazy" />
+<figcaption>In AT&amp;T Mobility LLC v. Concepcion (2011) the U.S. Supreme Court held that the Federal Arbitration Act preempts state rules invalidating class action waivers in consumer contracts.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### State Consumer Protection
 
@@ -136,6 +147,11 @@ The European Union has developed the most comprehensive supranational framework 
 ### CJEU Landmark Decisions
 
 The Court of Justice of the European Union has played a transformative role in developing consumer contract law:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>Since Océano Grupo (2000) the Court of Justice has required national courts to examine the unfairness of consumer contract terms of their own motion.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Océano Grupo Editorial SA v. Roció Murciano Quintero (Joined Cases C-240/98 to C-244/98, 2000):** The Court held that a national court may determine of its own motion whether a contractual term is unfair, establishing the principle of ex officio judicial review that has become a cornerstone of EU consumer protection.
 

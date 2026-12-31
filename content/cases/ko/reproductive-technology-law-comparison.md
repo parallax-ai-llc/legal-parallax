@@ -4,7 +4,8 @@ name: "생식기술: 관할권간 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["의료법", "가족법", "생명윤리"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/93/InVitroFertilization.jpg"
+imageCredit: "US Government Owned Photo, <a href=\"https://commons.wikimedia.org/wiki/File:InVitroFertilization.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Assisted_reproductive_technology"
 lastUpdated: "2026-03-11"
@@ -116,6 +117,11 @@ SGB V 제27a조는 기혼 부부에 대해 여성이 25세에서 40세, 남성�
 ### 유럽인권재판소
 
 ECtHR은 제8조(사생활 및 가정생활을 존중받을 권리) 및 제14조(차별 금지)에 따라 ART에 관한 광범위한 판례를 발전시켰다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="유럽인권재판소 법정." loading="lazy" />
+<figcaption>유럽인권재판소 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Evans v. United Kingdom (Application No. 6339/05, 대재판부 판결 2007년 4월 10일):** 대재판부는 배아의 지속적 보관 및 사용에 양 배우자 제공자의 계속적 동의를 요구하는 영국의 요건이 제8조를 위반하지 않는다고 판시하며, 배아의 지위에 관한 민감한 윤리적 문제에 대해 국가에 넓은 재량 범위를 부여하였다. 전 파트너가 동결 배아의 사용에 대한 동의를 철회한 신청인은 IVF에 배아를 사용할 수 없었다.
 

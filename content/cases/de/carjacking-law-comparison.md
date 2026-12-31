@@ -4,7 +4,8 @@ name: "Carjacking: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafrecht", "Gewaltkriminalität", "Eigentumsdelikte"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Hijacking_Hotspot%2C_R511_in_Gauteng_%28South_Africa%29.jpg/1280px-Hijacking_Hotspot%2C_R511_in_Gauteng_%28South_Africa%29.jpg"
+imageCredit: "Olga Ernst, <a href=\"https://commons.wikimedia.org/wiki/File:Hijacking_Hotspot,_R511_in_Gauteng_(South_Africa).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Carjacking"
 lastUpdated: "2026-03-11"
@@ -98,6 +99,11 @@ Viele Bundesstaaten haben eigenständige Carjacking-Gesetze mit erheblichen Stra
 **Holloway v. United States, 526 U.S. 1 (1999):**
 Der Supreme Court der Vereinigten Staaten befasste sich in einer 7-2-Entscheidung mit dem Vorsatzelement von 18 U.S.C. § 2119. Das Gericht entschied, dass "bedingter Vorsatz" die Anforderung des Gesetzes an die "Absicht, den Tod oder schwere körperliche Schäden zu verursachen" erfüllt. Ein Angeklagter, der den Fahrer nur dann töten oder ernsthaft verletzen will, wenn der Fahrer sich weigert, das Fahrzeug abzugeben, besitzt ausreichenden Vorsatz für eine Verurteilung. Das Gericht argumentierte, dass der Kongress beabsichtigte, das typische Carjacking, das durch eine vorsätzliche Gewaltdrohung durchgeführt wird, zu kriminalisieren, nicht nur den seltenen Fall unbedingten Vorsatzes zur Schädigung unabhängig von der Reaktion des Opfers. Richter Stevens schrieb für die Mehrheit, dass das Vorsatzelement des Gesetzes erfüllt ist, wenn die Regierung beweist, dass der Angeklagte zum Zeitpunkt der Forderung nach dem Auto den Vorsatz hatte, den Fahrer ernsthaft zu verletzen oder zu töten, falls dies notwendig wäre, um das Fahrzeug zu stehlen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>In Holloway v. United States (1999) entschied der Supreme Court, dass bedingter Vorsatz für den Bundestatbestand des Carjacking nach 18 U.S.C. § 2119 genügt.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **United States v. Randolph, 93 F.3d 656 (9th Cir. 1996):**
 Der Ninth Circuit bestätigte die Verfassungsmäßigkeit von § 2119 nach der Commerce Clause und stellte fest, dass die Anforderung an den Bezug zum zwischenstaatlichen Handel dadurch erfüllt war, dass das Fahrzeug über Staatsgrenzen hinweg hergestellt und versandt worden war.
 
@@ -123,9 +129,19 @@ Deutschland besitzt eine der ältesten dedizierten Anti-Carjacking-Bestimmungen 
 
 § 316a hat eine bemerkenswerte Gesetzgebungsgeschichte. Sein Vorgänger, das "Gesetz gegen Räuberischen Angriff auf Kraftfahrer", wurde am 22. Juni 1938 erlassen. Das Gesetz wurde durch berüchtigte Raubangriffe der Brüder Max und Walter Goetze ausgelöst, die Straßenfallen und Hinterhalte nutzten, um Autofahrer auf deutschen Autobahnen zu berauben. Das Gesetz wurde zunächst als Verbrechen klassifiziert, das eine obligatorische Todesstrafe vorsah. Nach dem Sturz des NS-Regimes wurde die Bestimmung im Strafgesetzbuch der Bundesrepublik beibehalten, aber zu ihrer aktuellen Strafstruktur reformiert.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Bundesarchiv_Bild_183-2005-0217-500%2C_Reichsautobahn_Berlin-M%C3%BCnchen.jpg" alt="Reichsautobahn Berlin–München in den 1930er-Jahren" loading="lazy" />
+<figcaption>Das Gesetz gegen räuberischen Angriff auf Kraftfahrer von 1938, Vorläufer des § 316a StGB, entstand, als das neue Reichsautobahnnetz den Fernverkehr mit dem Auto erschloss.<span class="credit">Unknown author Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-2005-0217-500,_Reichsautobahn_Berlin-M%C3%BCnchen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### Schlüsselelemente
 
 **Ausnutzung der besonderen Verhältnisse des Straßenverkehrs:** Die Straftat erfordert, dass der Täter die spezifischen Verletzlichkeiten ausnutzt, die sich aus dem Straßenverkehr ergeben -- wie die begrenzte Fähigkeit des Fahrers, sich beim Bedienen eines Fahrzeugs zu verteidigen, eingeschränkte Sicht oder Isolation auf abgelegenen Straßen. Der Bundesgerichtshof (BGH) hat dieses Element so interpretiert, dass es einen funktionalen Zusammenhang zwischen dem Angriff und der Verkehrssituation erfordert.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Gebäude des Bundesgerichtshofs in Karlsruhe" loading="lazy" />
+<figcaption>Der Bundesgerichtshof in Karlsruhe hat die Merkmale des § 316a StGB, darunter das Ausnutzen der besonderen Verhältnisse des Straßenverkehrs, näher bestimmt.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Angriff auf die Entschlussfreiheit:** Der BGH hat entschieden, dass der Angriff keine körperliche Gewalt umfassen muss; ein Angriff auf die Entscheidungsfreiheit des Fahrers genügt. Dies umfasst Drohungen, Täuschungen, die den Fahrer zum Anhalten bringen, oder die Schaffung von Straßengefahren.
 

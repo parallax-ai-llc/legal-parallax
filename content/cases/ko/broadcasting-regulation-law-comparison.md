@@ -4,7 +4,8 @@ name: "방송 규제: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["미디어법", "통신법", "헌법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/KBS%EB%B3%B8%EA%B4%80_%EC%A0%84%EA%B2%BD.jpg/1280px-KBS%EB%B3%B8%EA%B4%80_%EC%A0%84%EA%B2%BD.jpg"
+imageCredit: "Narubaru7, <a href=\"https://commons.wikimedia.org/wiki/File:KBS%EB%B3%B8%EA%B4%80_%EC%A0%84%EA%B2%BD.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Broadcast_law"
 lastUpdated: "2026-03-11"
@@ -70,6 +71,11 @@ FCC는 인허가, 콘텐츠 규제 및 소유 규칙을 통해 방송에 대한 
 
 **인허가:** 방송 면허는 8년 기간으로 발급된다. 면허 갱신은 공익 심사의 대상이 된다. FCC는 신규 면허에 대해 주파수 경매를 실시한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/FCC_HQ.jpg/1280px-FCC_HQ.jpg" alt="미국 연방통신위원회(FCC) 본부" loading="lazy" />
+<figcaption>1934년 통신법에 따라 방송사 허가를 담당하는 연방통신위원회(FCC)의 본부.<span class="credit">Ser Amantio di Nicolao, <a href="https://commons.wikimedia.org/wiki/File:FCC_HQ.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **콘텐츠 규제:** FCC의 방송 콘텐츠 규제 권한은 대부분의 다른 민주주의 국가보다 협소하다:
 - **음란(18 U.S.C. Section 1464):** FCC는 오전 6시부터 오후 10시 사이에 방송된 "외설적, 저속한 또는 불경한 언어"에 대해 과태료를 부과할 수 있다. 연방대법원은 FCC v. Pacifica Foundation, 438 U.S. 726 (1978)에서 이 권한을 지지하였다.
 - **Children's Television Act (1990):** 방송사에게 아동의 교육적 및 정보적 필요를 충족시킬 것을 요구한다.
@@ -91,6 +97,11 @@ Public Broadcasting Act of 1967에 의해 설립된 공영방송공사(CPB)는 P
 ### 법적 체계
 
 독일의 방송 규제는 세계에서 가장 정교한 것 중 하나로, 여론 형성(offentliche Meinungsbildung)의 매체로서 방송에 부여된 헌법적 중요성을 반영한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/ZDF-Sendezentrum_20211105_Mainz_HOF07801.jpg/1280px-ZDF-Sendezentrum_20211105_Mainz_HOF07801.jpg" alt="마인츠의 ZDF 방송센터" loading="lazy" />
+<figcaption>마인츠의 ZDF 방송센터. 독일 공영방송은 방송분담금(Rundfunkbeitrag)으로 운영되며 주(州) 간 협약의 규율을 받는다.<span class="credit">PantheraLeo1359531, <a href="https://commons.wikimedia.org/wiki/File:ZDF-Sendezentrum_20211105_Mainz_HOF07801.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **연방헌법재판소 방송판결(Rundfunkurteile):** 연방헌법재판소는 방송법을 형성하는 일련의 획기적 판결을 내렸다:
 
@@ -143,6 +154,11 @@ Directive 2018/1808/EU(Directive 2010/13/EU 개정)는 시청각 미디어 서�
 ### ECHR 판례법
 
 **Informationsverein Lentia v. Austria (Application No. 13914/88, 1993년 11월 24일 판결):** 재판소는 오스트리아의 국영방송 독점이 제10조를 위반한다고 판시하였는바, 방송 주파수에 대한 기술적 제약이 절대적 국가 독점을 정당화하지 못한다는 것이었다. 다만, 재판소는 인허가 체계가 제10조 제1항 제3문에 의해 허용됨을 인정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권 건물.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Centro Europa 7 S.r.l. and Di Stefano v. Italy (Application No. 38433/09, 2012년 6월 7일 대재판부 판결):** 대재판부는 이탈리아가 10년 이상 허가받은 사업자에게 방송 주파수를 배분하지 않은 것이 제10조 및 제1의정서 제1조를 위반한다고 판시하였다. 이 판결은 효과적인 미디어 다원주의를 보장해야 할 국가의 적극적 의무를 강조하였다.
 

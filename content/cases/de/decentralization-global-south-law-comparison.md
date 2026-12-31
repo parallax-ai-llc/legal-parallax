@@ -4,7 +4,8 @@ name: "Dezentralisierung und lokale Verwaltung: Rechtsvergleich des Globalen Sü
 date: "2026-03-17"
 nationality: "Globaler Süden"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Kommunalrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Maravanthe_Gram_Panchayat_Office.jpg/1280px-Maravanthe_Gram_Panchayat_Office.jpg"
+imageCredit: "Rohan Pinto, <a href=\"https://commons.wikimedia.org/wiki/File:Maravanthe_Gram_Panchayat_Office.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Decentralization"
 lastUpdated: "2026-03-17"
@@ -144,6 +145,11 @@ Indonesiens Dorfverwaltung wurde durch das Dorfgesetz (Undang-Undang Desa, Geset
 
 **Desa Adat (Traditionelle Dörfer):** Artikel 96 des Dorfgesetzes erkennt das Recht von Gemeinschaften an, desa adat auf der Grundlage ursprünglicher Rechte (hak asal usul) zu etablieren, mit Befugnissen über Gewohnheitsnormen, gemeinschaftliches Landmanagement und Streitbeilegung nach Gewohnheitsrecht. Im Jahr 2024 war die Umsetzung der desa adat begrenzt, wobei nur Bali umfassend desa adat durch Provinzverordnung Nr. 4/2019 über Desa Adat anerkennt, die Balis etwa 1.493 desa adat neben den formalen administrativen desa dinas Rechtspersönlichkeit verleiht.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Balai_Desa_Pendarungan.jpg/1280px-Balai_Desa_Pendarungan.jpg" alt="Ein Dorfgemeindehaus (Balai Desa) in Indonesien; das Dorfgesetz von 2014 gibt jeder Desa ein eigenes Budget" loading="lazy" />
+<figcaption>Ein Dorfgemeindehaus (Balai Desa) in Indonesien; das Dorfgesetz von 2014 gibt jeder Desa ein eigenes Budget<span class="credit">Wafi immortality, <a href="https://commons.wikimedia.org/wiki/File:Balai_Desa_Pendarungan.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Philippinen: Der Local Government Code und die Barangay-Verwaltung
 
 Der Local Government Code (RA 7160, 1991) ist eines der umfassendsten Dezentralisierungsgesetze Asiens und überträgt Befugnisse auf vier Ebenen der Kommunalverwaltung: Provinzen, Städte, Gemeinden und barangays.
@@ -159,6 +165,11 @@ Der Local Government Code (RA 7160, 1991) ist eines der umfassendsten Dezentrali
 - **Mandanas v. Ochoa (G.R. No. 199802, 2018):** Der Oberste Gerichtshof entschied, dass die IRA-Basis alle nationalen Steuern umfassen sollte, nicht nur die Erhebungen des Bureau of Internal Revenue, was die IRA ab 2022 effektiv um etwa 200 Milliarden P jährlich erhöhte. Das Gericht entschied, dass der Verweis im Local Government Code auf "national internal revenue taxes" Zollabgaben und andere nationale Steuererhebungen umfasst.
 
 **Volksorganisationen und NGO-Beteiligung:** Sections 34-36 des Local Government Code verlangen von lokalen Verwaltungseinheiten, die Errichtung und den Betrieb von Volksorganisationen und NGOs zu fördern und ihre Vertretung in lokalen Sondergremien (lokale Entwicklungsräte, Schulräte, Gesundheitsräte, Frieden- und Ordnungsräte) vorzusehen. Mindestens ein Viertel der Mitglieder lokaler Entwicklungsräte muss aus NGOs und Volksorganisationen kommen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/West_Rembo_Barangay_Hall_in_Taguig_City.jpg/1280px-West_Rembo_Barangay_Hall_in_Taguig_City.jpg" alt="Ein Barangay-Amtsgebäude in Taguig City, Philippinen" loading="lazy" />
+<figcaption>Ein Barangay-Amtsgebäude in Taguig City, Philippinen<span class="credit">Typhoonseeker, <a href="https://commons.wikimedia.org/wiki/File:West_Rembo_Barangay_Hall_in_Taguig_City.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

@@ -4,7 +4,8 @@ name: "Franchise Law: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Contract Law", "Commercial Law", "Business Regulation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/7-Eleven_store_Ahyeon_shop_20180915_134614.jpg/1280px-7-Eleven_store_Ahyeon_shop_20180915_134614.jpg"
+imageCredit: "LERK, <a href=\"https://commons.wikimedia.org/wiki/File:7-Eleven_store_Ahyeon_shop_20180915_134614.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Franchising"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ South Korea is notable for its strong franchisee association movement. The Korea
 ### Legal Framework
 
 The United States employs a dual federal-state regulatory approach to franchise law.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="The Federal Trade Commission building in Washington, D.C." loading="lazy" />
+<figcaption>The Federal Trade Commission building in Washington, D.C.<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **FTC Franchise Rule (16 CFR Part 436):** The Federal Trade Commission's Franchise Rule, originally promulgated in 1978 and comprehensively revised effective July 1, 2007, requires franchisors to provide prospective franchisees with a Franchise Disclosure Document (FDD) containing 23 specified items of information at least 14 calendar days before the prospective franchisee signs a binding agreement or pays any consideration. The 23 items include the franchisor's business background, litigation history, bankruptcy history, initial and ongoing fees, franchisee obligations, territory, financial performance representations, and audited financial statements.
 
@@ -111,6 +117,11 @@ German courts have occasionally applied provisions of the HGB commercial agency 
 ### EU Competition Framework
 
 The European Union's primary impact on franchise law comes through its competition rules governing vertical agreements.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="The Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Vertical Block Exemption Regulation (EU) 2022/720:** This Regulation, which replaced Regulation (EU) 330/2010 and entered into force on June 1, 2022, provides a safe harbor for vertical agreements -- including franchise agreements -- where the market shares of both the franchisor and franchisee do not exceed 30 percent. The Regulation permits certain territorial and customer restrictions necessary for the operation of a franchise system, including obligations on the franchisee not to sell to certain categories of customers or outside an assigned territory, and obligations to use the franchisor's intellectual property only for the purposes of the franchise.
 

@@ -4,7 +4,8 @@ name: "フィンテック規制：グローバルサウス法的比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "金融テクノロジー法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Edif%C3%ADcio_%22Sede%22_do_Banco_Central_do_Brasil_em_Bras%C3%ADlia.jpg/1280px-Edif%C3%ADcio_%22Sede%22_do_Banco_Central_do_Brasil_em_Bras%C3%ADlia.jpg"
+imageCredit: "Banco Central do Brasil, <a href=\"https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_%22Sede%22_do_Banco_Central_do_Brasil_em_Bras%C3%ADlia.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Financial_technology"
 lastUpdated: "2026-03-17"
@@ -90,6 +91,11 @@ lastUpdated: "2026-03-17"
 - **SECナイジェリア――デジタル資産規制（2022年）：** 証券取引委員会はデジタル資産を有価証券に分類し、デジタル資産の発行、提供プラットフォーム、およびカストディに関する規則を発出し、取引所に「デジタル資産提供プラットフォーム」（DAOP）としての登録およびKYC/AML措置の実施を要求した。
 - **PSSD枠組み2020年（CBN Payment System Vision 2025）：** モバイルマネーライセンス、エージェントバンキング、および段階的KYCを通じた金融包摂を目標とするCBNのビジョン文書。共有エージェントネットワーク拡大施設（SANEF）は160万以上のエージェント拠点を配備した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Central_Bank_of_Nigeria_headquarters%2C_Abuja.jpg/1280px-Central_Bank_of_Nigeria_headquarters%2C_Abuja.jpg" alt="アブジャのナイジェリア中央銀行本店" loading="lazy" />
+<figcaption>アブジャのナイジェリア中央銀行本店<span class="credit">Aty Jorbes, <a href="https://commons.wikimedia.org/wiki/File:Central_Bank_of_Nigeria_headquarters,_Abuja.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 南アフリカ
 
 #### 法的枠組み
@@ -105,6 +111,11 @@ lastUpdated: "2026-03-17"
 ### 法的枠組み
 
 ラテンアメリカは、大規模な銀行口座未保有人口と規制当局の実験への意欲に後押しされ、世界で最も革新的なフィンテック規制枠組みのいくつかを生み出してきた：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Brazilian_National_Congress.jpg/1280px-Brazilian_National_Congress.jpg" alt="ブラジリアのブラジル国民会議議事堂" loading="lazy" />
+<figcaption>ブラジリアのブラジル国民会議議事堂<span class="credit">Eurico Zimbres, <a href="https://commons.wikimedia.org/wiki/File:Brazilian_National_Congress.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
 
 - **ブラジル――PIX即時決済システム（2020年11月16日開始）：** ブラジル中央銀行（BCB）が開発・運営するPIXは、キー（CPF/CNPJ、電話番号、メールアドレス、またはランダムキー）を使用した即時・24時間・年中無休・無料の個人間送金を可能にする。PIXは2024年までに月間40億件以上の取引に達し、1億5,000万人以上の個人と1,400万の企業が利用しており、UPIに次ぐ世界第2位のリアルタイム決済システムとなっている。PIXは50万以上の顧客口座を持つすべての銀行および決済機関に義務的である。BCBはPIX Parcelado（分割払い）、PIX Saque/Troco（加盟店での現金引出し）、PIX Automático（定期払い）にPIX機能を拡大した。
 - **ブラジル――規制サンドボックス（Resolução BCB No. 29/2020）：** BCBのサンドボックスは適格事業体に対し、修正された健全性要件の下で一時的認可により革新的金融商品のテストを許可する。信用業務、決済サービス、保険を対象とする3つのコホートが実施された。

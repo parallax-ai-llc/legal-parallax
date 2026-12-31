@@ -4,7 +4,8 @@ name: "ブロックチェーンとスマートコントラクト：法域横断�
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["テクノロジー法", "金融規制", "契約法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Physical_bitcoin_statistic_coin.JPG/1280px-Physical_bitcoin_statistic_coin.JPG"
+imageCredit: "AntanaCoins, <a href=\"https://commons.wikimedia.org/wiki/File:Physical_bitcoin_statistic_coin.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Smart_contract"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 
 韓国は2017年のICO（新規コイン発行）のほぼ全面禁止から、アジアで最も発展した仮想資産規制枠組みの一つへと進化してきた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Upbit_Entrence.jpg/1280px-Upbit_Entrence.jpg" alt="ソウルの暗号資産取引所アップビットの入口" loading="lazy" />
+<figcaption>韓国最大の暗号資産取引所アップビットの入口。取引所は特定金融取引情報法に基づく届出と2024年の仮想資産利用者保護法の遵守が求められる。<span class="credit">Altostratus, <a href="https://commons.wikimedia.org/wiki/File:Upbit_Entrence.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **仮想資産利用者保護法（가상자산 이용자 보호법）：** 2023年7月に国会で制定され2024年7月19日に施行された同法は、仮想資産取引に対する包括的な投資家保護を確立している：
 
 - **市場操作の禁止：** 同法は仮想資産の市場操作、インサイダー取引、および価格操作を含む不公正な取引慣行を禁止しており、証券法上の禁止を鏡映している。利得が50億ウォンを超える場合、違反者は無期懲役を含む刑事罰に直面する。
@@ -54,6 +60,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 米国のブロックチェーンおよび暗号資産に対する規制アプローチは、複数の機関の管轄権の重複と包括的枠組みの創設に向けた継続的な立法努力に特徴づけられている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="米国証券取引委員会（SEC）本部" loading="lazy" />
+<figcaption>ワシントンの証券取引委員会（SEC）本部。SECはHowey基準により多くのトークンを証券とみなしており、SEC v. Ripple Labsがその代表例である。<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **SECの管轄権 — 証券分類：** SECはHoweyテスト（SEC v. W.J. Howey Co., 328 U.S. 293, 1946）を適用して、デジタル資産が「投資契約」（したがって証券）に該当するか否かを判断する。同テストは、他者の努力から主として生じる利益の期待を伴う共同事業への金銭の投資が存在するか否かを問うものである。
 
@@ -83,6 +94,11 @@ lastUpdated: "2026-03-11"
 
 ドイツはEU枠組みの中で積極的なブロックチェーン友好的規制アプローチを採用してきた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Bafin_Frankfurt.jpg/1280px-Bafin_Frankfurt.jpg" alt="フランクフルトの連邦金融監督庁（BaFin）" loading="lazy" />
+<figcaption>フランクフルトの連邦金融監督庁（BaFin）。銀行法に基づき暗号資産カストディ業を認可し、MiCAにおけるドイツの所管当局である。<span class="credit">Asdrubal, <a href="https://commons.wikimedia.org/wiki/File:Bafin_Frankfurt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **電子証券法（Gesetz über elektronische Wertpapiere、eWpG、2021年）：** 2021年6月10日に制定されたeWpGは、無記名債券およびファンド持分を分散型台帳上で維持される暗号証券登録簿（Kryptowertpapierregister）に登録される電子証券（elektronische Wertpapiere）として発行することを許容している。これにより物理的な有価証券証書（Wertpapierurkunde）の要件が不要となり、完全にデジタルな証券発行が可能になった。eWpGはDLTベースの証券発行を許容した最初の主要な欧州立法であった。
 
 **BaFin暗号ライセンス：** ドイツは暗号関連活動に関する専用のライセンス制度を確立した最初のEU法域の一つである。信用制度法（Kreditwesengesetz、KWG）が2020年に改正され、暗号カストディ（Kryptoverwahrgeschäft）がBaFinの認可を要する規制された金融サービスとして組み入れられた。2025年までにBaFinは30件以上の暗号関連ライセンスを付与している。
@@ -104,6 +120,11 @@ lastUpdated: "2026-03-11"
 2023年6月9日に採択され2024年12月30日から全面適用されたMiCAは、暗号資産に関する世界初の包括的規制枠組みを創設している：
 
 **適用範囲：** MiCAは、金融商品として既に規制されていない暗号資産を対象とし、ユーティリティトークン、資産参照トークン（ART）、および電子マネートークン（EMT）を含む。NFT（暗号資産の定義を満たさない限り）、DeFiプロトコル（将来の規制で対処予定）、またはMiFID IIの金融商品に該当する暗号資産は対象外である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Hemicycle_of_the_European_Parliament%2C_Strasbourg_2023_002.jpg/1280px-Hemicycle_of_the_European_Parliament%2C_Strasbourg_2023_002.jpg" alt="ストラスブールの欧州議会本会議場" loading="lazy" />
+<figcaption>ストラスブールの欧州議会。2023年4月に暗号資産市場規則（MiCA）を採択した。<span class="credit">Sebastian Wallroth, <a href="https://commons.wikimedia.org/wiki/File:Hemicycle_of_the_European_Parliament,_Strasbourg_2023_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **暗号資産サービスプロバイダー（CASP）認可：** CASPは本国加盟国の所管当局から認可を取得しなければならない。認可要件には、ガバナンス体制、プルーデンシャル保護措置、カストディ義務、苦情処理手続き、および利益相反管理が含まれる。
 

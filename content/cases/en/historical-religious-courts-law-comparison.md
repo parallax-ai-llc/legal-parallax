@@ -4,7 +4,8 @@ name: "Religious Courts and Jurisdiction: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Religious Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Gratian.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Gratian.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Religious_court"
 lastUpdated: "2026-03-16"
@@ -101,6 +102,16 @@ The conflict between religious and secular jurisdiction in medieval Europe reach
 
 In England, the murder of Archbishop Thomas Becket (1170) following Henry II's attempt to subject criminous clerks to secular punishment (the Constitutions of Clarendon, 1164) dramatized the jurisdictional conflict. Clause 3 of the Constitutions of Clarendon provided that clerks accused of criminal offenses should be tried in the king's court, convicted by secular judges, and then handed over to the church for punishment -- a procedure that Becket rejected as subjecting a cleric to double jeopardy. The compromise that emerged after Becket's martyrdom preserved the privilegium fori in principle while allowing secular courts to exercise increasing practical authority over criminous clerks.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Martyrdom_of_Thomas_Becket_-_Psalter_%28c.1220%29%2C_f.32_-_BL_Harley_MS_5102_%28Cropped%29.jpg" alt="The martyrdom of Thomas Becket (1170), killed after resisting secular jurisdiction over clergy, in a psalter of c. 1220." loading="lazy" />
+<figcaption>The martyrdom of Thomas Becket (1170), killed after resisting secular jurisdiction over clergy, in a psalter of c. 1220.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Martyrdom_of_Thomas_Becket_-_Psalter_(c.1220),_f.32_-_BL_Harley_MS_5102_(Cropped).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Canossa.jpg/1280px-Canossa.jpg" alt="Ruins of Canossa Castle, where Emperor Henry IV submitted to Pope Gregory VII in 1077." loading="lazy" />
+<figcaption>Ruins of Canossa Castle, where Emperor Henry IV submitted to Pope Gregory VII in 1077.<span class="credit">Sebastian-Tinarelli, <a href="https://commons.wikimedia.org/wiki/File:Canossa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### The Praemunire Statutes
 
 The English Parliament's response to papal jurisdictional claims produced the Praemunire statutes (1353, 1365, 1393), which prohibited the prosecution of cases in papal courts that fell within the jurisdiction of the king's courts. The Statute of Praemunire (1393, 16 Ric. II c. 5) declared that anyone who brought suit in the papal curia in a matter pertaining to the king's jurisdiction was guilty of a criminal offense, with penalties including forfeiture of lands and goods and imprisonment. These statutes established the principle that the Crown, not the papacy, was the ultimate arbiter of jurisdictional boundaries -- a principle that Henry VIII would invoke in the English Reformation.
@@ -120,6 +131,11 @@ The English Reformation transformed the relationship between religious and secul
 The ecclesiastical courts survived the Reformation but with diminished jurisdiction. The Court of High Commission, established under the Act of Supremacy, exercised an expanded ecclesiastical jurisdiction that included enforcement of religious conformity, but its use of the ex officio oath (requiring the accused to answer questions under oath without knowing the charges) generated intense opposition. The abolition of the Court of High Commission by the Long Parliament (1641) marked a further retreat of ecclesiastical jurisdiction.
 
 By the eighteenth century, the jurisdiction of the English ecclesiastical courts had been reduced to its modern scope: marriage, probate (until transferred to secular courts by the Court of Probate Act 1857), certain aspects of church property, and clerical discipline. Blackstone, in the Commentaries (III.vii), described the ecclesiastical courts as "courts of a limited and special jurisdiction" whose competence was subject to the controlling authority of the common law courts through the writ of prohibition.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Henry_VIII_of_England%2C_by_Hans_Holbein_the_Younger.jpg/1280px-Henry_VIII_of_England%2C_by_Hans_Holbein_the_Younger.jpg" alt="Henry VIII, whose break with Rome placed the church courts under royal supremacy, after Hans Holbein the Younger." loading="lazy" />
+<figcaption>Henry VIII, whose break with Rome placed the church courts under royal supremacy, after Hans Holbein the Younger.<span class="credit">Hans Holbein the Younger, <a href="https://commons.wikimedia.org/wiki/File:Henry_VIII_of_England,_by_Hans_Holbein_the_Younger.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## Historical Significance and Modern Legacy
 

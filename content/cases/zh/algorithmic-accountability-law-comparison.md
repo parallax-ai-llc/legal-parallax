@@ -4,7 +4,8 @@ name: "算法问责制：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["科技法", "公民权利", "人工智能治理"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Code_on_computer_monitor_%28Unsplash%29.jpg/1280px-Code_on_computer_monitor_%28Unsplash%29.jpg"
+imageCredit: "Markus Spiske markusspiske, <a href=\"https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Algorithmic_accountability"
 lastUpdated: "2026-03-11"
@@ -52,6 +53,11 @@ lastUpdated: "2026-03-11"
 
 美国缺乏全面的联邦算法问责法，但通过现有的民权法律、特定行业法规以及新兴的州和地方立法来处理算法公平问题。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/New_York_City_Hall.jpg/1280px-New_York_City_Hall.jpg" alt="纽约市政厅；该市第144号地方法要求对自动化招聘决策工具进行偏见审计。" loading="lazy" />
+<figcaption>纽约市政厅；该市第144号地方法要求对自动化招聘决策工具进行偏见审计。<span class="credit">Momos, <a href="https://commons.wikimedia.org/wiki/File:New_York_City_Hall.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **适用于算法的现行联邦法律：**
 
 | 法律 | 适用于算法的方式 |
@@ -79,6 +85,11 @@ lastUpdated: "2026-03-11"
 德国的算法问责框架主要由欧盟《人工智能法》塑造，并辅以国内反歧视和数据保护法。
 
 **欧盟《人工智能法》实施：** 作为直接适用的欧盟法规，《人工智能法》不需要国内转化，但需要指定国家主管机构和市场监管机制。德国正在通过联邦网络局（Bundesnetzagentur）作为主要市场监管机构建立其AI监管基础设施，各行业监管机构（如金融服务领域的BaFin、医疗器械领域的联邦药品和医疗器械研究所）在各自领域保持监管权。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/68/Walter-Richters_Schiersteiner-Bilderbogen_SCHUFA.jpg" alt="位于威斯巴登的SCHUFA总部；2023年欧盟法院认定其自动信用评分可构成GDPR第22条所称的决定。" loading="lazy" />
+<figcaption>位于威斯巴登的SCHUFA总部；2023年欧盟法院认定其自动信用评分可构成GDPR第22条所称的决定。<span class="credit">Walter Richters, <a href="https://commons.wikimedia.org/wiki/File:Walter-Richters_Schiersteiner-Bilderbogen_SCHUFA.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **《一般平等待遇法》（AGG）：** AGG禁止在就业、教育、社会保障和商品服务供应中基于种族、民族、性别、宗教、残疾、年龄和性取向的歧视。法院已认定，即使不存在人类歧视意图，算法歧视也违反AGG，侧重于歧视性结果而非过程。
 
@@ -109,6 +120,11 @@ lastUpdated: "2026-03-11"
 - **最低风险：** 所有其他AI系统；鼓励自愿行为准则。
 
 **基本权利影响评估（第27条）：** 作为公共机构或提供公共服务的私营实体的高风险AI系统部署者须在部署前进行基本权利影响评估，评估对平等、非歧视、隐私和其他基本权利的风险。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="位于卢森堡的欧盟法院。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **上市后监测（第72条）：** 高风险AI系统提供者须建立上市后监测系统，持续评估合规性并识别部署后出现的风险。
 

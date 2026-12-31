@@ -4,7 +4,8 @@ name: "中絶：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "生殖に関する権利", "憲法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Protests_in_front_of_SCOTUS_after_Dobbs_-_2022-06-24.jpg/1280px-Protests_in_front_of_SCOTUS_after_Dobbs_-_2022-06-24.jpg"
+imageCredit: "John Brighenti, <a href=\"https://commons.wikimedia.org/wiki/File:Protests_in_front_of_SCOTUS_after_Dobbs_-_2022-06-24.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abortion_law"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ lastUpdated: "2026-03-11"
 - **第270条（業務上堕胎）：** 女性の同意を得て堕胎を行った医師、助産師、薬剤師、またはこれに類する医療専門家は、2年以下の懲役に処された。また、医療専門家の免許は最大7年間停止され得た。
 
 **母子保健法**（모자보건법、1973年）は、（1）両親いずれかの遺伝性疾患または伝染性疾患、（2）強姦または近親相姦、（3）母体の健康への重大な脅威、（4）法的または倫理的に不当な妊娠の場合に中絶を許可する狭い例外を規定していた。しかし、実際にはこれらの例外は狭く解釈され、違法な中絶が広く行われていた――政府データ（2011年）によると年間推定169,000件。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="ソウル鍾路区にある韓国憲法裁判所。" loading="lazy" />
+<figcaption>ソウル鍾路区にある韓国憲法裁判所。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 憲法裁判所の決定（2019年）
 
@@ -73,6 +79,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 米国における中絶の法的状況は、**2022年6月24日**に最高裁判所が**Dobbs v. Jackson Women's Health Organization** (597 U.S. 215)の判決を下した際に根本的に再構成された。6対3の多数意見を執筆したSamuel Alito判事は、憲法は中絶の権利を付与していないと判示し、**Roe v. Wade** (410 U.S. 113, 1973)と**Planned Parenthood of Southeastern Pennsylvania v. Casey** (505 U.S. 833, 1992)の双方を覆した。同判決は中絶規制を完全に州レベルの政治プロセスに委ねた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Protest_against_Supreme_Court_overturning_Roe_v_Wade_%2852048893903%29.jpg/1280px-Protest_against_Supreme_Court_overturning_Roe_v_Wade_%2852048893903%29.jpg" alt="2022年に連邦最高裁がロー対ウェイド判決を覆した後、ミネソタ州セントポールで行われた中絶権擁護デモ。" loading="lazy" />
+<figcaption>2022年に連邦最高裁がロー対ウェイド判決を覆した後、ミネソタ州セントポールで行われた中絶権擁護デモ。<span class="credit">Fibonacci Blue from Minnesota, USA, <a href="https://commons.wikimedia.org/wiki/File:Protest_against_Supreme_Court_overturning_Roe_v_Wade_(52048893903).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### Dobbs以前の枠組み
 
@@ -120,6 +131,11 @@ Dobbsが連邦憲法上の権利を排除したが、いくつかの連邦法令
 ### 法的枠組み
 
 ドイツは世界で最も独特な中絶規制アプローチのひとつを維持している：中絶は形式的に犯罪であるが、特定の条件下で不可罰とされている。この矛盾的枠組み――「違法であるが不可罰」（rechtswidrig aber straffrei）と表現される――は、ドイツ刑法典（Strafgesetzbuch, StGB）と妊娠葛藤法（Schwangerschaftskonfliktgesetz, SchKG）の相互作用から生じている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="カールスルーエのドイツ連邦憲法裁判所の図書館と法廷。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所の図書館と法廷。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **StGB第218条（堕胎）：** 第1項は、妊娠を終了させた者は3年以下の懲役または罰金に処すると規定している。特に重大な場合は5年以下の懲役となる。妊婦自身は1年以下の懲役または罰金に処される。
 
@@ -174,6 +190,11 @@ StGB第219条に基づくカウンセリング要件はドイツモデルの基�
 ### 欧州人権条約
 
 欧州人権裁判所（ECtHR）は一連の画期的な事件を通じて中絶を扱ってきたが、条約に基づく中絶の自律的権利の認定を一貫して控えている。裁判所のアプローチは**評価の余地**の法理に基づき、妊婦の権利と潜在的生命の保護との均衡において加盟国に広い裁量を認めている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所（人権宮）。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所（人権宮）。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 主要なECHR判例
 

@@ -4,7 +4,8 @@ name: "性犯罪者登记制度：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑事诉讼", "公共安全", "隐私法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Bonn_Bundesamt_f%C3%BCr_Justiz.jpg/1280px-Bonn_Bundesamt_f%C3%BCr_Justiz.jpg"
+imageCredit: "Leit, <a href=\"https://commons.wikimedia.org/wiki/File:Bonn_Bundesamt_f%C3%BCr_Justiz.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sex_offender_registry"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的性犯罪者登记制度自建立以来不断加强，推动力主要来自引发公众强烈要求追责和透明化的高知名度性暴力案件。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="位于首尔的韩国宪法法院。该院多次审查性犯罪者个人信息登记与公开制度的范围。" loading="lazy" />
+<figcaption>位于首尔的韩国宪法法院。该院多次审查性犯罪者个人信息登记与公开制度的范围。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 登记和通知制度
 
@@ -80,6 +86,11 @@ lastUpdated: "2026-03-11"
 
 美国在联邦、州和地方层面维持着世界上最全面和最广泛的性犯罪者登记制度。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="华盛顿特区的美国联邦最高法院大楼。Smith v. Doe案(2003年)认定阿拉斯加的登记制度就溯及既往问题而言属民事而非刑罚措施。" loading="lazy" />
+<figcaption>华盛顿特区的美国联邦最高法院大楼。Smith v. Doe案(2003年)认定阿拉斯加的登记制度就溯及既往问题而言属民事而非刑罚措施。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 联邦立法沿革
 
 **《雅各布·韦特林针对儿童犯罪及性暴力犯罪者登记法》（1994年）：**第一部联邦性犯罪者登记法，要求各州建立性犯罪者登记计划。该法以1989年在明尼苏达州被绑架的11岁男孩雅各布·韦特林命名。
@@ -121,6 +132,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国不设公开的性犯罪者登记制度，反映了一种根本不同的方法，即将康复和隐私置于公开通知之上。德国的框架依靠若干替代机制来管理性犯罪者在社区中的风险。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Bundesamt_f%C3%BCr_Justiz%2C_Adenauerallee_99_-_103%2C_001.jpg/1280px-Bundesamt_f%C3%BCr_Justiz%2C_Adenauerallee_99_-_103%2C_001.jpg" alt="管理联邦中央犯罪登记簿的波恩联邦司法局。德国没有公开的性犯罪者登记册。" loading="lazy" />
+<figcaption>管理联邦中央犯罪登记簿的波恩联邦司法局。德国没有公开的性犯罪者登记册。<span class="credit">Wolkenkratzer, <a href="https://commons.wikimedia.org/wiki/File:Bundesamt_f%C3%BCr_Justiz,_Adenauerallee_99_-_103,_001.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 扩展无犯罪记录证明（Erweitertes Führungszeugnis）——BZRG第30a条
 
@@ -166,6 +182,11 @@ Führungsaufsicht是法院在性犯罪者出狱时可施加的一种监管措施
 欧洲人权法院根据私生活权审查了性犯罪者登记要求：
 
 **Gardel v. France，申请号16428/05，2009年12月17日判决：**法院维持了法国性犯罪者登记制度（FIJAISV——Fichier judiciaire automatisé des auteurs d'infractions sexuelles ou violentes），认定其构成对第8条的相称干预。法院考虑了预防性犯罪的合法目的、所存储数据的有限性质、登记系统的受限访问权限以及30年后（未成年人为20年后）可以删除的可能性。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧洲人权法院的审判庭。Gardel v. France案(2009年)认定将其纳入非公开性犯罪者数据库不违反第8条。" loading="lazy" />
+<figcaption>欧洲人权法院的审判庭。Gardel v. France案(2009年)认定将其纳入非公开性犯罪者数据库不违反第8条。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Bouchacourt v. France，申请号5335/06，2009年12月17日判决：**Gardel案的伴随案件，同样认定在登记制度配有充分保障措施的情况下不构成违反。
 

@@ -4,7 +4,8 @@ name: "Summary Judgment: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Civil Procedure"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Norges_lover_rettssal.jpg/1280px-Norges_lover_rettssal.jpg"
+imageCredit: "Glennstangeland, <a href=\"https://commons.wikimedia.org/wiki/File:Norges_lover_rettssal.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Summary_judgment"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ Summary judgment -- the procedural mechanism by which a court may dispose of a c
 
 South Korea's Code of Civil Procedure (민사소송법) does not contain a procedural device directly analogous to the common law summary judgment motion. Instead, the Korean system provides several mechanisms that serve overlapping functions in disposing of claims without full trial proceedings.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho, Seoul. Korean civil procedure has no summary judgment; claims may instead be resolved by payment orders or judgments without pleading." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho, Seoul. Korean civil procedure has no summary judgment; claims may instead be resolved by payment orders or judgments without pleading.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Payment Order Procedure (독촉절차, Articles 462-473):** This procedure allows a creditor holding a claim for a specific sum of money or a specific quantity of fungible goods to apply to the court for a payment order (지급명령) without a full hearing. The court reviews the application on paper and, if the claim appears well-founded, issues the order. The debtor may file an opposition (이의신청) within two weeks under Article 470, which automatically converts the matter into ordinary litigation. If no opposition is filed, the payment order becomes enforceable. This mechanism closely parallels the German Mahnverfahren and the European Order for Payment Procedure.
 
 **Simplified Judgment (간이판결):** Under the small claims procedure (소액사건심판법) for claims not exceeding a specified monetary threshold (currently 30 million KRW), courts may employ simplified evidentiary procedures, accept written submissions in lieu of oral testimony, and render judgment without full trial proceedings. The Small Claims Act (소액사건심판법) of 1973 grants district courts broad discretion to streamline procedures.
@@ -54,6 +60,11 @@ The Constitutional Court of Korea (헌법재판소) has addressed the procedural
 ### Legal Framework
 
 Summary judgment in the United States is governed by Federal Rule of Civil Procedure 56 in federal courts and analogous state rules. Rule 56(a) provides: "The court shall grant summary judgment if the movant shows that there is no genuine dispute as to any material fact and the movant is entitled to judgment as a matter of law."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="The U.S. Supreme Court building in Washington, D.C. The 1986 trilogy — Celotex, Anderson v. Liberty Lobby and Matsushita — shaped modern summary judgment under Rule 56." loading="lazy" />
+<figcaption>The U.S. Supreme Court building in Washington, D.C. The 1986 trilogy — Celotex, Anderson v. Liberty Lobby and Matsushita — shaped modern summary judgment under Rule 56.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### The Celotex Trilogy (1986)
 
@@ -84,6 +95,11 @@ While most states have adopted rules substantially similar to Federal Rule 56, s
 ### Legal Framework
 
 The German Zivilprozessordnung (ZPO) does not include a mechanism directly equivalent to common law summary judgment. The German procedural tradition, which combines party presentation (Beibringungsgrundsatz) with active judicial case management, employs different tools to achieve early disposition of claims.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe. German law offers the documentary procedure (Urkundenprozess) rather than a general summary judgment." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe. German law offers the documentary procedure (Urkundenprozess) rather than a general summary judgment.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Versäumnisurteil (Default Judgment on Failure to Participate)
 

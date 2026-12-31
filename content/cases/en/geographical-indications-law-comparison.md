@@ -4,7 +4,8 @@ name: "Geographical Indications Protection: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Intellectual Property"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Blick_von_Ch%C3%A2tillon-sur-Marne_%C3%BCber_die_Weinberge_der_Champagne_01.jpg/1280px-Blick_von_Ch%C3%A2tillon-sur-Marne_%C3%BCber_die_Weinberge_der_Champagne_01.jpg"
+imageCredit: "JensKunstfreund, <a href=\"https://commons.wikimedia.org/wiki/File:Blick_von_Ch%C3%A2tillon-sur-Marne_%C3%BCber_die_Weinberge_der_Champagne_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Geographical_indication"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ South Korea has developed a dual-track GI protection system combining agricultur
 ### Protected Products
 
 Notable Korean GIs include:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Boseong_Green_Tea_Field.jpg/1280px-Boseong_Green_Tea_Field.jpg" alt="Tea fields in Boseong; Boseong green tea became Korea's first registered geographical indication in 2002." loading="lazy" />
+<figcaption>Tea fields in Boseong; Boseong green tea became Korea's first registered geographical indication in 2002.<span class="credit">Jakob Reichmann, <a href="https://commons.wikimedia.org/wiki/File:Boseong_Green_Tea_Field.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | Product | Region | Protection Type |
 |---------|--------|----------------|
@@ -121,6 +127,11 @@ Germany participates in the comprehensive EU geographical indication protection 
 
 The Bayerisches Reinheitsgebot (Bavarian Purity Law of 1516) and the national Vorläufiges Biergesetz (Provisional Beer Act) interact with GI protection for German beer. The Bayerisches Bier PGI registration requires compliance with the Reinheitsgebot's ingredient restrictions (water, malt, hops, and yeast), creating a synergy between traditional quality regulation and geographical indication protection. The PGI specification also requires that the beer be brewed entirely in Bavaria.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Reinheitsgebot.jpg/330px-Reinheitsgebot.jpg" alt="The 1516 Bavarian Reinheitsgebot (beer purity law)." loading="lazy" />
+<figcaption>The 1516 Bavarian Reinheitsgebot (beer purity law).<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Reinheitsgebot.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### EU GI Regulation Framework
@@ -148,7 +159,17 @@ The CJEU has developed extensive case law interpreting the scope of GI protectio
 
 **Consorzio del Prosciutto di Parma v. Asda Stores (Case C-108/01, 2003):** The Court held that a PDO designation may require that the product be sliced and packaged in the region of production if this is specified in the product specification and is justified by the need to preserve quality and ensure traceability.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Prosciutto_di_Parma%2C_Italia.jpg/1280px-Prosciutto_di_Parma%2C_Italia.jpg" alt="Prosciutto di Parma, whose PDO required slicing and packaging in the region of origin (Case C-108/01)." loading="lazy" />
+<figcaption>Prosciutto di Parma, whose PDO required slicing and packaging in the region of origin (Case C-108/01).<span class="credit">Naturpuur, <a href="https://commons.wikimedia.org/wiki/File:Prosciutto_di_Parma,_Italia.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Feta -- Commission v. Germany and Denmark (Joined Cases C-465/02 and C-466/02, 2005):** The landmark case in which the CJEU upheld the registration of "Feta" as a PDO for Greek cheese, rejecting Germany and Denmark's arguments that "feta" had become a generic term. The Court deferred to the Commission's assessment based on consumption patterns, labeling practices, and the strength of the association between "Feta" and Greek origin.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Feta_Cheese.jpg/1280px-Feta_Cheese.jpg" alt="Feta, upheld by the CJEU as a protected designation of origin for Greece (Cases C-465/02 and C-466/02)." loading="lazy" />
+<figcaption>Feta, upheld by the CJEU as a protected designation of origin for Greece (Cases C-465/02 and C-466/02).<span class="credit">JJ Harrison, <a href="https://commons.wikimedia.org/wiki/File:Feta_Cheese.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
 
 **Scotch Whisky Association v. Klotz (Case C-44/17 -- Queso Manchego, 2019):** Actually decided as Queso Manchego (Case C-614/17), where the Court held that evocation of a PDO may occur through the use of figurative signs (images), not only verbal references, if the imagery is capable of triggering in the mind of a reasonably circumspect European consumer a direct link with the product bearing the PDO.
 

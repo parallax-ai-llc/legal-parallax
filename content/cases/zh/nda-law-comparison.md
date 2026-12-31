@@ -4,7 +4,8 @@ name: "保密协议：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["合同法", "知识产权", "劳动法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Can_You_Hear_Me_Now%3F_-MeToo_%2839787332552%29.jpg/1280px-Can_You_Hear_Me_Now%3F_-MeToo_%2839787332552%29.jpg"
+imageCredit: "Alec Perkins from Hoboken, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Can_You_Hear_Me_Now%3F_-MeToo_(39787332552).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Non-disclosure_agreement"
 lastUpdated: "2026-03-11"
@@ -112,6 +113,11 @@ lastUpdated: "2026-03-11"
 
 **例外（第5条）：** 商业秘密保护不延伸至以下情形：行使《欧盟基本权利宪章》规定的言论自由和信息权；为保护一般公共利益而揭露不当行为、违规或违法活动；工人在合法履行职责过程中向其代表披露；以及欧盟或国家法律认可的任何其他正当利益。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="卢森堡欧洲联盟法院" loading="lazy" />
+<figcaption>位于卢森堡基希贝格高原的欧洲联盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 欧洲人权法院判例
 
 欧洲人权法院通过其第十条（言论自由）判例法审理了与保密协议相关的问题：
@@ -119,6 +125,11 @@ lastUpdated: "2026-03-11"
 **Heinisch诉德国案（申请号28274/08，2011年7月21日判决）：** 法院裁定，一名老年护理护士在内部投诉未果后向检察机关举报护理缺陷而被解雇，违反了其第十条下的言论自由权。法院确立了对雇主的保密义务须让位于披露严重不当行为的公共利益，前提是雇员出于善意且外部披露是相称的回应。
 
 **Guja诉摩尔多瓦案（申请号14277/04，大审判庭2008年2月12日判决）：** 大审判庭确立了评估公职雇员披露机密信息是否受第十条保护的六项标准：是否存在替代渠道；所披露信息的公共利益；信息的真实性；对当局的损害；披露者的善意；以及所施加处罚的严重程度。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡欧洲人权法院人权大楼" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧盟《举报人保护指令》（2019/1937）
 

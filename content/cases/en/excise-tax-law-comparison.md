@@ -4,7 +4,8 @@ name: "Excise Tax: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Tax Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Tax_stamps_on_smuggled_cigarettes.jpg/1280px-Tax_stamps_on_smuggled_cigarettes.jpg"
+imageCredit: "H.M. Revenue &amp; Customs, <a href=\"https://commons.wikimedia.org/wiki/File:Tax_stamps_on_smuggled_cigarettes.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Excise"
 lastUpdated: "2026-03-16"
@@ -51,6 +52,11 @@ The 2015 increase was the first major tobacco tax adjustment since 2004. Smoking
 ### Alcohol Taxation
 
 The Liquor Tax Act imposes ad valorem rates on the manufacturer's or importer's release price:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Soju.jpg/1280px-Soju.jpg" alt="Bottles of soju, Korea's most widely consumed liquor and a major liquor tax base." loading="lazy" />
+<figcaption>Bottles of soju, Korea's most widely consumed liquor and a major liquor tax base.<span class="credit">Graham Hills, <a href="https://commons.wikimedia.org/wiki/File:Soju.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 | Beverage Type | Tax Rate |
 |--------------|----------|
@@ -123,6 +129,11 @@ The United States has no federal sugar-sweetened beverage (SSB) tax. Local juris
 ### Landmark Cases
 
 **National Federation of Independent Business v. Sebelius, 567 U.S. 519 (2012):** The Supreme Court upheld the ACA individual mandate as a valid exercise of the taxing power, characterizing the shared responsibility payment as an excise tax, while rejecting Commerce Clause authority.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="The Supreme Court of the United States in Washington, D.C." loading="lazy" />
+<figcaption>The Supreme Court of the United States in Washington, D.C.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Department of Revenue of Montana v. Kurth Ranch, 511 U.S. 767 (1994):** The Court held that Montana's "dangerous drug tax" -- essentially an excise tax on illegal drugs imposed after criminal prosecution -- violated the Double Jeopardy Clause.
 
@@ -198,6 +209,11 @@ Germany has not enacted a sugar-sweetened beverage tax, despite advocacy from pu
 
 The EU has achieved significant harmonization of excise duties through several key directives:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission." loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission.<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **Council Directive (EU) 2020/262 (General Arrangements):** Establishes the common framework for excise duty on alcohol, tobacco, and energy products, including the system of duty suspension during movement between member states using the Excise Movement and Control System (EMCS).
 
 **Council Directive 2011/64/EU (Manufactured Tobacco):** Sets minimum rates and structure requirements for tobacco taxation. Minimum excise yield must be at least EUR 90 per 1,000 cigarettes, with total taxation (excise + VAT) representing at least 60 percent of the weighted average retail selling price.
@@ -213,6 +229,11 @@ Regulation (EU) 2023/956 established the Carbon Border Adjustment Mechanism, app
 ### ECHR Jurisprudence on Excise Taxation
 
 **Ferrazzini v. Italy (Application No. 44759/98, 2001):** The Grand Chamber held that tax disputes, including excise tax matters, do not concern "civil rights and obligations" under Article 6 ECHR, meaning the fair trial guarantees of Article 6 do not apply to substantive tax assessment disputes (though they apply to penalties constituting "criminal charges").
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Bulves AD v. Bulgaria (Application No. 3991/03, 2009):** While focused on VAT rather than excise, this case established that denying a taxpayer's input tax credit due to a supplier's failure to comply with tax obligations violates Protocol 1, Article 1. The principle has been applied analogously to excise duty refund situations.
 

@@ -4,7 +4,8 @@ name: "职场歧视：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["劳动法", "公民权利", "平等保护"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/National_Human_Rights_Commission_of_Korea.jpg/1280px-National_Human_Rights_Commission_of_Korea.jpg"
+imageCredit: "EllalineSeoul, <a href=\"https://commons.wikimedia.org/wiki/File:National_Human_Rights_Commission_of_Korea.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Employment_discrimination"
 lastUpdated: "2026-03-11"
@@ -73,6 +74,11 @@ lastUpdated: "2026-03-11"
 
 最高法院在Bostock诉Clayton County案，590 U.S. 644，6比3的判决认为，第VII章对"基于性别"歧视的禁令包括基于性取向和性别认同的歧视。Gorsuch大法官代表多数派推理认为，不可能在不基于性别歧视一个人的情况下因为他是同性恋或跨性别者而歧视该个人。该判决将联邦就业歧视保护扩展到估计710万LGBTQ+工人。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="美国最高法院大楼" loading="lazy" />
+<figcaption>在Bostock诉克莱顿县案(2020年)中裁定《民权法》第七章禁止基于性取向和性别认同的歧视的美国最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 分析框架
 
 法院根据所声称的歧视类型适用不同的分析框架：
@@ -88,6 +94,11 @@ lastUpdated: "2026-03-11"
 ### EEOC执行
 
 EEOC在2023财年收到约81,055件就业歧视指控，追回6.65亿美元的金钱救济。指控程序要求在提起诉讼前用尽行政程序，EEOC进行调查并尝试调解。EEOC可代表投诉人提起诉讼或发布"起诉权利"信，允许私人诉讼。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b2/Seal_of_the_United_States_Equal_Employment_Opportunity_Commission.svg" alt="美国平等就业机会委员会(EEOC)徽章" loading="lazy" />
+<figcaption>平等就业机会委员会(EEOC)徽章，该委员会在2023财年收到约8.1万件歧视指控。<span class="credit">U.S. Government, <a href="https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Equal_Employment_Opportunity_Commission.svg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 德国
 
@@ -149,11 +160,21 @@ AGG采用欧盟指令的共同举证责任：如果投诉人确立了引起歧�
 
 **Achbita诉G4S案（C-157/15，2017）和Bougnaoui诉Micropole案（C-188/15，2017）：** 这些伴随案件处理了禁止可见宗教标志的雇主政策。在Achbita中，法院判决，禁止所有可见宗教、政治和哲学标志的中性着装规定不构成直接歧视。在Bougnaoui中，法院判决，客户希望服务不由戴伊斯兰头巾的工人提供不构成真正的职业要求。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Court_of_Justice_of_the_European_Union_Luxembourg_05.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_05.jpg" alt="卢森堡欧盟法院" loading="lazy" />
+<figcaption>欧盟法院，其从P诉S案(1996年)到Achbita案(2017年)的一系列判决界定了欧盟反歧视法的适用范围。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 欧洲人权公约
 
 **第14条：** 禁止在享有公约权利方面的歧视。它不是独立的平等条款——必须与另一公约权利一起援引。第12议定书（2000）提供独立的歧视禁令，但仅由20个国家批准。
 
 **Eweida等人诉英国案（申诉号48420/10，2013年1月15日判决）：** 处理工作场所宗教歧视的四个联合案件。法院发现一名英国航空公司员工被禁止佩戴可见十字架违反了第9条（宗教自由），但发现一名受珠宝禁令约束的护士、一名拒绝主持同性民事伴侣关系的婚姻登记员或一名拒绝向同性伴侣提供服务的咨询师没有违反。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡欧洲人权法院大楼" loading="lazy" />
+<figcaption>在就业案件中适用第14条非歧视保障的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

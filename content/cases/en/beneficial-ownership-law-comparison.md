@@ -4,7 +4,8 @@ name: "Beneficial Ownership Transparency: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Corporate Law", "Anti-Money Laundering", "Financial Regulation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Mossack_Fonseca_sign.JPG/1280px-Mossack_Fonseca_sign.JPG"
+imageCredit: "Valenciano, <a href=\"https://commons.wikimedia.org/wiki/File:Mossack_Fonseca_sign.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Beneficial_ownership"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ South Korea does not maintain a centralized beneficial ownership register access
 ### Legal Framework
 
 The United States historically lacked a federal beneficial ownership disclosure requirement, with company formation handled at the state level without mandatory disclosure of natural person owners. This changed with the Corporate Transparency Act (CTA).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/United_States_Treasury_building_2023.jpg/1280px-United_States_Treasury_building_2023.jpg" alt="U.S. Treasury Building in Washington, D.C." loading="lazy" />
+<figcaption>The Treasury Building in Washington; FinCEN, the Treasury bureau that administers the Corporate Transparency Act, keeps the federal beneficial ownership database.<span class="credit">Wisneyykarin, <a href="https://commons.wikimedia.org/wiki/File:United_States_Treasury_building_2023.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Corporate Transparency Act (31 U.S.C. Sections 5336):** Enacted on January 1, 2021, as part of the National Defense Authorization Act for Fiscal Year 2021. The CTA requires "reporting companies" to report beneficial ownership information to the Financial Crimes Enforcement Network (FinCEN), a bureau of the U.S. Department of the Treasury.
 
@@ -133,6 +139,11 @@ The landmark judgment in Joined Cases C-37/20 and C-601/20 (November 22, 2022) i
 - The interference is not limited to what is strictly necessary. The provision grants access to an essentially unlimited number of persons without requiring any justification.
 - The objective of preventing money laundering and terrorist financing, while legitimate, does not justify such a broad restriction of fundamental rights.
 - The provision is therefore invalid.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg, which interprets EU law for all member states.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 2024 AML Package
 

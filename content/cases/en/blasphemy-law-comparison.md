@@ -4,7 +4,8 @@ name: "Blasphemy & Religious Offense: Cross-Jurisdictional Comparison"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Comparative Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a5/AbnerKneeland_NYHistoricalSociety.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "Unknown artist, <a href=\"https://commons.wikimedia.org/wiki/File:AbnerKneeland_NYHistoricalSociety.png\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Blasphemy_law"
 lastUpdated: "2026-03-11"
@@ -95,6 +96,11 @@ Several U.S. states retain blasphemy statutes in their criminal codes, though th
 
 **The People v. Ruggles, 8 Johns. 290 (N.Y. 1811):** One of the earliest American blasphemy prosecutions, in which the defendant was convicted for stating that "Jesus Christ was a bastard, and his mother must be a whore." Chief Justice James Kent upheld the conviction, reasoning that Christianity was part of the common law. This case is now universally regarded as superseded by modern First Amendment jurisprudence.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The United States Supreme Court Building in Washington, D.C., whose decisions set the constitutional limits discussed here.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Commonwealth v. Kneeland, 37 Mass. 206 (1838):** The Massachusetts Supreme Court upheld a blasphemy conviction of Abner Kneeland, a Universalist minister turned freethinker, for publishing a letter denying belief in God. This was one of the last successful blasphemy prosecutions in the United States and is widely cited as an example of how blasphemy laws were historically used to suppress religious dissent.
 
 **Burstyn v. Wilson (1952):** The landmark case effectively ended blasphemy prosecutions in the United States, establishing that religious censorship has no place in constitutional governance.
@@ -118,6 +124,11 @@ Several U.S. states retain blasphemy statutes in their criminal codes, though th
 ### Legal Framework
 
 Germany retains a blasphemy provision in its criminal code, Section 166 of the Strafgesetzbuch (StGB), titled "Beschimpfung von Bekenntnissen, Religionsgesellschaften und Weltanschauungsvereinigungen" (Defamation of Religions, Religious Societies, and Ideological Associations).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg" alt="Federal Constitutional Court of Germany in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe, which tests German statutes against the Basic Law.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Section 166 StGB:**
 
@@ -176,6 +187,11 @@ The tension between Articles 9 and 10 lies at the heart of the ECHR's blasphemy 
 ### Key Case Law
 
 **Otto-Preminger-Institut v. Austria, App. No. 13470/87 (1994):** The Court upheld Austria's seizure of a satirical film depicting God, Jesus, and the Virgin Mary in provocative scenarios. The Court held that states have an obligation to ensure the peaceful enjoyment of rights under Article 9, and that expressions gratuitously offensive to religious feelings could be restricted. This case established the "margin of appreciation" approach to blasphemy regulation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="Courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>The main courtroom of the European Court of Human Rights in Strasbourg, where the Convention case law cited here was decided.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Wingrove v. United Kingdom, App. No. 17419/90 (1996):** The Court upheld the UK's refusal to grant a classification certificate to a video portraying the ecstatic visions of St. Teresa of Avila in an explicitly sexual manner. The Court reaffirmed the wide margin of appreciation in matters liable to offend intimate personal convictions within the sphere of morals or religion.
 

@@ -4,7 +4,8 @@ name: "債権回収：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["消費者保護", "金融規制", "民事手続"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Consumer_Financial_Protection_Bureau_%2853844898134%29.jpg/1280px-Consumer_Financial_Protection_Bureau_%2853844898134%29.jpg"
+imageCredit: "ajay_suresh, <a href=\"https://commons.wikimedia.org/wiki/File:Consumer_Financial_Protection_Bureau_(53844898134).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Debt_collection"
 lastUpdated: "2026-03-11"
@@ -168,6 +169,11 @@ FDCPAは米国で最も多く訴訟の対象となる消費者法の一つであ
 
 ドイツにおける金銭判決の執行は主に裁判所執行吏（Gerichtsvollzieher）により行われる。裁判所執行吏は財産の差押え、賃金の差押え、および資産調査を行う権限を有する国家公務員である。差押え免除限度額（Pfändungsfreigrenzen）は毎年調整され、債務者の最低生計費を差押えから保護している（2024年時点で扶養家族のいない単身者の場合約月額1,409ユーロ）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Gerichtsvollzieher_Amtsgericht_Tirschenreuth.jpg/1280px-Gerichtsvollzieher_Amtsgericht_Tirschenreuth.jpg" alt="ティルシェンロイト区裁判所の執行官（Gerichtsvollzieher）の案内表示" loading="lazy" />
+<figcaption>ティルシェンロイト区裁判所の執行官（Gerichtsvollzieher）の案内表示<span class="credit">Richard Huber, <a href="https://commons.wikimedia.org/wiki/File:Gerichtsvollzieher_Amtsgericht_Tirschenreuth.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 残余債務の免除（Restschuldbefreiung）
 
 倒産法（Insolvenzordnung, InsO）は善行期間（Wohlverhaltensperiode）3年間（EU指令2019/1023を実施する2020年の改革により6年から短縮）の後の残余債務の免除（Restschuldbefreiung）を規定している。この改革は過重債務の消費者の状況を大幅に改善した。
@@ -201,6 +207,11 @@ UCPDは「攻撃的な商業慣行」（第8条〜第9条）の枠組みのも�
 **Zehentner v. Austria (Application No. 20082/02, 2009)：** 裁判所は、精神的無能力状態にある債務者のアパートが適切な保護措置なしに強制競売で売却された事案で第8条違反を認定した。同判例は強制的な債権回収措置が債務者の私生活および家族生活を尊重しなければならないことを確立した。
 
 **Rousk v. Sweden (Application No. 27183/04, 2013)：** 裁判所は、滞納税額が比較的少額であり、より侵害性の低い回収手段が利用可能であることに鑑み、税金滞納に対する債務者の自宅の売却が不均衡であったとして第8条違反を認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 欧州口座保全命令
 

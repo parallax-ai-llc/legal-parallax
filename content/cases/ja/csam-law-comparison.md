@@ -4,7 +4,8 @@ name: "児童性的搾取資料：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "児童保護", "デジタル犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Le_Palais_de_l%27Europe_%C3%A0_Strasbourg.jpg/1280px-Le_Palais_de_l%27Europe_%C3%A0_Strasbourg.jpg"
+imageCredit: "Le Commissaire, <a href=\"https://commons.wikimedia.org/wiki/File:Le_Palais_de_l'Europe_%C3%A0_Strasbourg.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_sexual_abuse_material"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ N番部屋チャットルームの最初の作成者である**ムン・ヒョ�
 
 2024年9月、韓国は「性暴力犯罪の処罰等に関する特例法」を改正し、ディープフェイクポルノグラフィーの拡散に対処した。改正によりディープフェイク性的コンテンツの作成または頒布に対する最高刑は懲役7年、そのような資料の所持または閲覧に対しては懲役3年以下または3,000万ウォン以下の罰金が科される。これらの規定は描写された個人が未成年者であるか否かにかかわらず適用されるが、被害者が児童・青少年の場合は罰則が加重される。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg" alt="ソウル・汝矣島の国会議事堂" loading="lazy" />
+<figcaption>国会は2024年9月に性暴力犯罪処罰特例法を改正し、ディープフェイク性的コンテンツの所持や視聴まで処罰対象とした。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### 法的枠組み
@@ -85,6 +91,11 @@ N番部屋チャットルームの最初の作成者である**ムン・ヒョ�
 ### 画期的判例
 
 **New York v. Ferber, 458 U.S. 747 (1982)：** 最高裁判所は全員一致で児童ポルノは合衆国憲法修正第1条の下で保護される言論ではないと判示し、わいせつとは異なる保護されない表現の新たなカテゴリーを確立した。裁判所はこの排除を正当化する5つの理由を特定した：児童搾取の防止における政府の切迫した利益、頒布と虐待の本質的関連性、頒布が製造に対して創出する経済的インセンティブ、そのような資料の無視し得る価値、およびこの分類の先行する修正第1条原則との整合性である。マンハッタンの書店主Paul Ferberは、性的行為に従事する少年を描写したフィルムを販売したとしてニューヨーク州刑法に基づき有罪判決を受けていた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>合衆国最高裁判所はNew York v. Ferber（1982年）で、児童性的虐待コンテンツは修正第1条で保護されないと全員一致で判断した。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Osborne v. Ohio, 495 U.S. 103 (1990)：** 裁判所はFerberを拡張し、児童ポルノの単なる所持の犯罪化の合憲性を支持した。国の児童被害者保護の利益が配布チェーンのすべてのレベルでの規制を正当化すると判示した。裁判所は所持の禁止が搾取的資料の「市場を枯渇させ」、虐待の永続的記録を流通から除去する役割を果たすと判示した。
 
@@ -118,6 +129,11 @@ N番部屋チャットルームの最初の作成者である**ムン・ヒョ�
 
 ドイツのCSAM法における最も重要な近年の動向は、2024年6月28日に施行された改正であり、第184b条に基づく所持および頒布犯罪を重罪（Verbrechen、最低刑1年以上の犯罪）から軽罪（Vergehen）に再分類した。これは2021年の改革の撤回であり、大きな社会的・政治的論争を生んだ。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="連邦議会が置かれるベルリンの帝国議会議事堂" loading="lazy" />
+<figcaption>2024年6月28日施行の連邦議会による改正で、刑法典第184b条の所持・頒布罪は重罪（Verbrechen）から再び軽罪（Vergehen）に戻された。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **2021年改革の背景：** 2021年6月、ドイツの立法府はすべての第184b条犯罪を重罪（Verbrechen）に格上げし、最低刑を懲役1年とした。犯罪の重大性を示すことを意図したこの改革は、意図しない結果をもたらした：検察官は軽微な、または境界的な事案（保護者が資料を警察に転送する場合や、同年代間で画像を共有する青少年など）を不起訴とする裁量権を失い、裁判官は初犯者に対する執行猶予を付すことができなくなり、有罪判決により自動的に連邦中央犯罪登録に登録され、公務員資格の喪失を含む深刻な付随的帰結が生じた。
 
 **憲法上の懸念：** 連邦憲法裁判所（Bundesverfassungsgericht）は2024年9月の決定（2 BvR 618/24）でこれらの問題を扱い、改正前のStGB第184b条第3項第3選択肢——最低刑1年で軽減事由（minder schwerer Fall）の規定がないもの——が比例原則（Verhältnismäßigkeitsgrundsatz）および過剰の禁止と両立しないと認定した。この合憲性判断は立法府の犯罪再分類の決定を正当化した。
@@ -127,6 +143,11 @@ N番部屋チャットルームの最初の作成者である**ムン・ヒョ�
 ### 執行
 
 ドイツ連邦刑事警察局（Bundeskriminalamt, BKA）はオンライン児童性的搾取に対する専門部門を運営している。BKAはEuropolの欧州サイバー犯罪センター（EC3）と協力し、国際的な作戦に参加している。ネットワーク執行法（Netzwerkdurchsetzungsgesetz, NetzDG）およびEUデジタルサービス法（DSA）は、ドイツで事業を行うプラットフォームに対しコンテンツモデレーションおよび報告義務を課している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/BKA-Wiesbaden-aeppelallee.JPG/1280px-BKA-Wiesbaden-aeppelallee.JPG" alt="ヴィースバーデンの連邦刑事庁（Bundeskriminalamt）の建物" loading="lazy" />
+<figcaption>ヴィースバーデンの連邦刑事庁（BKA）はオンライン児童性的搾取対策の専門部署を置き、ユーロポールの欧州サイバー犯罪センターと連携している。<span class="credit">Wo st 01 (There are 682 Pictures in my Category ) See also Toolserver, <a href="https://commons.wikimedia.org/wiki/File:BKA-Wiesbaden-aeppelallee.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 ## ECHRおよびEU枠組み
 
@@ -169,6 +190,11 @@ N番部屋チャットルームの最初の作成者である**ムン・ヒョ�
 ### ECHR判例法
 
 **K.U.対フィンランド事件（Application No. 2872/02、2008年）：** 欧州人権裁判所は、インターネット出会い系サイトに12歳の少年に関する性的な広告を掲載した者の身元特定を可能にする法的枠組みを提供しなかったフィンランドが、欧州人権条約第8条（私生活および家族生活の尊重を受ける権利）に違反したと判示した。裁判所は、国は性的搾取に対する効果的な刑法上の保護を確保する積極的義務を負うことを強調し、「申立人の実際的かつ効果的な保護には、加害者を特定し訴追するための効果的な措置が必要であった」と述べた。この判決は、インターネット利用者に対するプライバシー保護が、児童に対する性犯罪の捜査を妨げる場合に絶対的ではあり得ないことを確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの裁判所はK.U. v. Finland（2008年）で、国家はオンラインで子どもを標的にする者を特定できる法的枠組みを整えなければならないと判示した。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **M.C.対ブルガリア事件（Application No. 39272/98、2003年）：** 主として性的暴行の事件であったが、裁判所の推論——国は被害者が物理的に抵抗していない場合を含め、あらゆる非合意的な性的行為を処罰し効果的に訴追しなければならない——は、未成年者の保護における国の積極的義務を強化する原則として児童性的搾取のより広い文脈に適用されてきた。
 

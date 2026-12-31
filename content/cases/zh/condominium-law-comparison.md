@@ -4,7 +4,8 @@ name: "公寓/区分所有权法：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "房地产法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Wide_view_of_Nowon-gu_Apartment_buildings.jpg/1280px-Wide_view_of_Nowon-gu_Apartment_buildings.jpg"
+imageCredit: "Ox1997cow, <a href=\"https://commons.wikimedia.org/wiki/File:Wide_view_of_Nowon-gu_Apartment_buildings.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Condominium"
 lastUpdated: "2026-03-16"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-16"
 ### 区分所有权（구분소유）
 
 当建筑物在结构上被分割为可独立使用的单元时，产生区分所有权。每个区分所有者（구분소유자）持有：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Daechi_Dongbo_Centreville_Apartment_Complex_2.jpg/1280px-Daechi_Dongbo_Centreville_Apartment_Complex_2.jpg" alt="首尔大峙洞东部Centreville公寓小区" loading="lazy" />
+<figcaption>在韩国的公寓小区中，每位区分所有权人除对专有部分享有区分所有权外，还享有共用部分的共有份额和土地使用权。<span class="credit">kallerna, <a href="https://commons.wikimedia.org/wiki/File:Daechi_Dongbo_Centreville_Apartment_Complex_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **专有部分（전유부분）：** 对其个人单元的排他性所有和使用权利，由单元的结构边界（通常为墙壁、地板和天花板的内表面）界定。
 
@@ -105,6 +111,11 @@ lastUpdated: "2026-03-16"
 ### 储备金研究与资金
 
 在2021年6月佛罗里达州瑟夫赛德市Champlain Towers South倒塌事件（导致98人死亡）之后，许多州显著加强了储备金研究和结构检查要求。佛罗里达州颁布了SB 4-D（2022年），要求三层以上且建龄30年（海岸线三英里以内为25年）的建筑进行里程碑式结构检查，并禁止豁免结构储备金拨款。多个州已颁布或提出了类似立法。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Champlain_Towers_South_%28Surfside%2C_Miami%2C_FL%29.jpg" alt="2015年佛罗里达州瑟夫赛德的尚普兰南塔公寓" loading="lazy" />
+<figcaption>2015年的尚普兰南塔公寓；2021年6月该楼局部坍塌后，佛罗里达州等州强制要求阶段性结构检查和维修储备金。<span class="credit">Mapillary user &quot; Microsoft &quot;, <a href="https://commons.wikimedia.org/wiki/File:Champlain_Towers_South_(Surfside,_Miami,_FL).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 德国
 

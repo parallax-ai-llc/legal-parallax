@@ -4,7 +4,8 @@ name: "Entwaldungsregulierung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Umweltrecht", "Waldschutz", "Bodennutzungsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b1/DeforestationinBrazil2.jpg"
+imageCredit: "NASA LANCE FIRMS, <a href=\"https://commons.wikimedia.org/wiki/File:DeforestationinBrazil2.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deforestation"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ Südkoreas Wiederaufforstung stellt eine der bemerkenswertesten Geschichten öko
 
 Heute beträgt Südkoreas Waldbedeckung etwa 63 Prozent des nationalen Territoriums (rund 6,3 Millionen Hektar), eine dramatische Erholung, die weltweit als Modell für Entwicklungsländer untersucht wird.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Korean_red_pine_forest_in_Hadong.JPG/1280px-Korean_red_pine_forest_in_Hadong.JPG" alt="Ein Kiefernwald in Hadong; Südkorea forstete ab den 1960er-Jahren seine kahlen Berge wieder auf" loading="lazy" />
+<figcaption>Ein Kiefernwald in Hadong; Südkorea forstete ab den 1960er-Jahren seine kahlen Berge wieder auf<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korean_red_pine_forest_in_Hadong.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Regulierung der Waldumwandlung
 
 Das Mountainous Districts Management Act (산지관리법) verlangt eine Genehmigung (산지전용허가) für jede Umwandlung von Waldflächen in andere Nutzungen. Das Genehmigungssystem unterteilt Wälder in:
@@ -71,6 +77,11 @@ Der NFMA regelt die Verwaltung von 193 Millionen Acres nationaler Wälder und Gr
 - Schreibt nachhaltige Bewirtschaftung und Berücksichtigung der Biodiversität vor
 - Verlangt Wiederaufforstung geernteter Gebiete innerhalb von fünf Jahren
 - Etabliert öffentliche Beteiligung an der Forstplanung
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Stott_Logging_-_Kisatchie_National_Forest_-_006_%2851718070198%29.jpg/1280px-Stott_Logging_-_Kisatchie_National_Forest_-_006_%2851718070198%29.jpg" alt="Holzernte im Kisatchie National Forest in Louisiana, bewirtschaftet nach dem National Forest Management Act" loading="lazy" />
+<figcaption>Holzernte im Kisatchie National Forest in Louisiana, bewirtschaftet nach dem National Forest Management Act<span class="credit">US Forest Service - Southern Region, <a href="https://commons.wikimedia.org/wiki/File:Stott_Logging_-_Kisatchie_National_Forest_-_006_(51718070198).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Lacey Act (geändert 2008)
 
@@ -109,6 +120,11 @@ Die deutsche nationale Forstregulierung wird durch das Bundeswaldgesetz (BWaldG)
 
 **Zertifizierung:** Etwa 75 Prozent der deutschen Wälder sind nach PEFC- (Programme for the Endorsement of Forest Certification) oder FSC- (Forest Stewardship Council) Standards zertifiziert.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Lothar_Path_-_Black_Forest_National_Park_06.jpg/1280px-Lothar_Path_-_Black_Forest_National_Park_06.jpg" alt="Natürliche Wiederbewaldung am Lotharpfad im Nationalpark Schwarzwald" loading="lazy" />
+<figcaption>Natürliche Wiederbewaldung am Lotharpfad im Nationalpark Schwarzwald<span class="credit">H. Zell, <a href="https://commons.wikimedia.org/wiki/File:Lothar_Path_-_Black_Forest_National_Park_06.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### EUDR-Umsetzung in Deutschland
 
 Deutschland setzt die EU-Entwaldungsverordnung über die designierte zuständige Behörde (Bundesanstalt für Landwirtschaft und Ernährung, BLE) und die Anpassung der bestehenden Sorgfaltspflichteninfrastruktur aus der vorhergehenden EU-Holzverordnung um. Deutsche Unternehmen, die einschlägige Rohstoffe in Verkehr bringen, müssen Sorgfaltspflichten erfüllen, einschließlich:
@@ -144,6 +160,11 @@ Am 31. Mai 2023 angenommen, ist die EUDR die weltweit ehrgeizigste Lieferketten-
 - 30. Dezember 2024: Anwendungsdatum für große Marktteilnehmer (auf den 30. Dezember 2025 verschoben aufgrund von Umsetzungsherausforderungen)
 - 30. Juni 2025: Anwendung für KMU (auf den 30. Juni 2026 verschoben)
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d2/Oil_palm_plantation_in_Cigudeg-02.jpg" alt="Eine Ölpalmenplantage in Westjava; Palmöl ist einer der sieben Rohstoffe der EU-Entwaldungsverordnung" loading="lazy" />
+<figcaption>Eine Ölpalmenplantage in Westjava; Palmöl ist einer der sieben Rohstoffe der EU-Entwaldungsverordnung<span class="credit">Achmad Rabin Taim from Jakarta, Indonesia, <a href="https://commons.wikimedia.org/wiki/File:Oil_palm_plantation_in_Cigudeg-02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### EU-Holzverordnung (EUTR, Verordnung 995/2010)
 
 Die Vorgängerin der EUDR, die EUTR, verbot das Inverkehrbringen illegal geschlagenen Holzes auf dem EU-Markt und verpflichtete Marktteilnehmer zur Sorgfaltspflicht. Die EUTR wurde durch die EUDR ersetzt, die den Anwendungsbereich erheblich erweitert, die Anforderungen verschärft und das Kriterium der Entwaldungsfreiheit hinzugefügt hat.
@@ -175,6 +196,11 @@ Südkoreas regierungsgeführte Massenwiederaufforstungskampagne bietet ein einzi
 ### Klima-Wald-Nexus
 
 Alle Rechtsordnungen rahmen die Forstpolitik zunehmend in klimapolitischen Begriffen ein. Die LULUCF-Verordnung der EU macht die Waldkohlenstoffbilanzierung rechtlich verbindlich. Deutschlands Waldklimafonds adressiert die Klimaanpassung der Wälder. Südkorea positioniert Wälder in seinem NDC als Instrumente der Klimaminderung. Der US-IRA enthält waldbezogene Klimabestimmungen, aber keine verbindlichen Anforderungen an Waldkohlenstoff.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Amazon_rainforest_%28Satellite_picture%29.jpg/1280px-Amazon_rainforest_%28Satellite_picture%29.jpg" alt="Satellitenbild des Amazonas-Regenwalds" loading="lazy" />
+<figcaption>Satellitenbild des Amazonas-Regenwalds<span class="credit">Alexander Gerst, <a href="https://commons.wikimedia.org/wiki/File:Amazon_rainforest_(Satellite_picture).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### Vollzugsherausforderungen
 

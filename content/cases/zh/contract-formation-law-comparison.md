@@ -4,7 +4,8 @@ name: "合同成立：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["合同法", "商法", "民法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/1280px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg"
+imageCredit: "Blogtrepreneur, <a href=\"https://commons.wikimedia.org/wiki/File:Legal_Contract_%26_Signature_-_Warm_Tones.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Contract"
 lastUpdated: "2026-03-11"
@@ -133,6 +134,11 @@ BGB一般遵循形式自由原则（Formfreiheit）。但对重要交易适用�
 ### 《联合国国际货物销售合同公约》（CISG）
 
 CISG于1980年4月11日在维也纳通过，为国际货物销售合同提供了统一框架。本分析涉及的四个司法管辖区均为CISG缔约国（韩国于2005年加入）。CISG自动适用于不同缔约国当事人之间的货物销售合同（第1条第1款第a项）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Vienna_International_Centre_20150829.jpg/1280px-Vienna_International_Centre_20150829.jpg" alt="维也纳国际中心（联合国维也纳办事处）" loading="lazy" />
+<figcaption>《联合国国际货物销售合同公约》（CISG）于1980年4月11日在维也纳通过，本文比较的四个法域均为缔约方。<span class="credit">Suicasmo, <a href="https://commons.wikimedia.org/wiki/File:Vienna_International_Centre_20150829.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **CISG第二部分的合同成立：**
 - **要约（第14条）：** 向特定人发出的建议，如果内容十分确定（指明货物、明示或隐含地规定数量和价格或确定其方法）且表明要约人在获得承诺时受其约束的意图，即构成要约。

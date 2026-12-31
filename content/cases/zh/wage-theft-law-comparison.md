@@ -4,7 +4,8 @@ name: "工资盗窃：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["劳动法", "刑法", "工人保护"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_7.jpg/1280px-Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_7.jpg"
+imageCredit: "US Department of Labor, <a href=\"https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington,_D.C._-_7.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wage_theft"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国处理工资盗窃的方法独特之处在于依赖刑事制裁作为主要执法机制，反映了韩国经济中工资未付的历史严重性。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG/1280px-Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG" alt="韩国雇佣劳动部大楼" loading="lazy" />
+<figcaption>韩国雇佣劳动部大楼，其劳动监督官依据《劳动基准法》处理欠薪投诉。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Employment_&_Labor_(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 劳动基准法条款
 
@@ -156,6 +162,11 @@ AEntG通过要求向德国派遣工人的外国雇主遵守德国最低就业条
 ### 欧洲劳工管理局（ELA）
 
 由条例 (EU) 2019/1149设立并自2019年起运作，ELA促进国家劳动当局在跨境执法方面的合作，协调联合检查（2023年进行了58次联合检查），调解国家当局之间的争端，并支持打击未申报工作和工资欺诈。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Landererova_12_02.jpg/1280px-Landererova_12_02.jpg" alt="布拉迪斯拉发兰德雷罗瓦街12号大楼" loading="lazy" />
+<figcaption>布拉迪斯拉发兰德雷罗瓦街12号，欧洲劳工局(ELA)所在地，负责协调跨境劳动监察。<span class="credit">Wizzard, <a href="https://commons.wikimedia.org/wiki/File:Landererova_12_02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 破产保护指令（2008/94/EC）
 

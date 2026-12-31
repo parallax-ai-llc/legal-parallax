@@ -4,7 +4,8 @@ name: "Insider Trading: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Securities Law", "Financial Crime"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/No_Known_Restrictions_Trading_Floor%2C_New_York_Stock_Exchange_%28Highsmith_LOC%29_%286718386525%29.jpg/1280px-No_Known_Restrictions_Trading_Floor%2C_New_York_Stock_Exchange_%28Highsmith_LOC%29_%286718386525%29.jpg"
+imageCredit: "Carol M. Highsmith, <a href=\"https://commons.wikimedia.org/wiki/File:No_Known_Restrictions_Trading_Floor,_New_York_Stock_Exchange_(Highsmith_LOC)_(6718386525).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Insider_trading"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Insider trading -- the buying or selling of securities on the basis of material,
 ### Legal Framework
 
 South Korea's insider trading regime is governed by the Financial Investment Services and Capital Markets Act (FSCMA, also known as the Capital Markets Act), enacted in 2009 as a comprehensive overhaul of the country's securities regulation. Article 174 of the FSCMA prohibits certain insiders of a company whose shares are listed on the Korea Exchange -- including officers, employees, major shareholders (holding 10 percent or more), and persons exercising regulatory authority -- from trading in the company's securities while in possession of undisclosed material information. The prohibition extends to any person who receives such information directly from an insider (first-generation tippees).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="Korea Exchange headquarters in Busan" loading="lazy" />
+<figcaption>Korea Exchange headquarters in Busan; insider trading on KRX markets is prohibited by Article 174 of the Financial Investment Services and Capital Markets Act.<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 Material information is defined as information concerning the business or management of the issuer that has not been disclosed to the public and that would be likely to have a significant impact on the investment decisions of investors or the price of the securities.
 
@@ -71,6 +77,11 @@ An amendment promulgated on January 23, 2024 and effective July 24, 2024, requir
 ### Legal Framework
 
 The United States does not have a standalone federal statute that explicitly defines or prohibits insider trading. Instead, insider trading liability has been developed through judicial interpretation of the broad anti-fraud provisions of Section 10(b) of the Securities Exchange Act of 1934 and SEC Rule 10b-5, which prohibit any person from employing "any device, scheme, or artifice to defraud" or engaging in "any act, practice, or course of business which operates or would operate as a fraud or deceit upon any person" in connection with the purchase or sale of any security.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="SEC headquarters in Washington, D.C." loading="lazy" />
+<figcaption>Headquarters of the U.S. Securities and Exchange Commission, which brings civil insider trading actions under Section 10(b) and Rule 10b-5.<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 Additional statutory authority includes:
 
@@ -161,6 +172,11 @@ BaFin may impose administrative fines for negligent or less serious violations:
 
 The Federal Financial Supervisory Authority (Bundesanstalt fur Finanzdienstleistungsaufsicht, BaFin) is the primary enforcement authority. BaFin monitors securities markets, investigates suspected insider trading, and may refer cases to public prosecutors for criminal proceedings. Following the Wirecard scandal, the Financial Market Integrity Strengthening Act (FISG) of 2021 expanded BaFin's powers, granting it authority to conduct forensic audits of listed companies' financial statements.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Bafin_Frankfurt.jpg/1280px-Bafin_Frankfurt.jpg" alt="BaFin office in Frankfurt" loading="lazy" />
+<figcaption>BaFin's securities supervision office in Frankfurt, Germany's primary insider trading enforcement authority.<span class="credit">Asdrubal, <a href="https://commons.wikimedia.org/wiki/File:Bafin_Frankfurt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Landmark Cases
 
 **Porsche-Volkswagen Takeover (2008-2015):** In one of Germany's most prominent market manipulation and insider trading investigations, BaFin investigated former Porsche CEO Wendelin Wiedeking and CFO Holger Harter for their roles in the attempted takeover of Volkswagen. Porsche had secretly accumulated 43 percent of VW's shares and held undisclosed options on an additional 32 percent, triggering a short squeeze that briefly made Volkswagen the world's most valuable company by market capitalization. Wiedeking and Harter were acquitted of market manipulation charges in 2016 by the Stuttgart Regional Court, which found insufficient evidence that they had intended to manipulate the market.
@@ -194,6 +210,11 @@ Inside information must satisfy four cumulative criteria:
 ### The Spector Presumption
 
 In Spector Photo Group NV v. CBFA (Case C-45/08, 2009), the Court of Justice of the European Union established a rebuttable presumption that a person who possesses inside information and trades in the relevant financial instruments has "used" that information. The CJEU held that this presumption does not violate the presumption of innocence under Article 6(2) of the European Convention on Human Rights, because the defendant retains the right to rebut the presumption and rights of the defence are guaranteed. This objective approach -- possession plus transaction equals presumed use -- significantly lowered the evidentiary burden on regulators compared to the subjective intent requirement in the United States.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union, which created the rebuttable &quot;use&quot; presumption in Spector Photo Group (2009).<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### ECHR Jurisprudence
 

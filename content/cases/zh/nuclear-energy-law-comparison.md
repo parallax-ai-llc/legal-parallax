@@ -4,7 +4,8 @@ name: "核能：跨法域比较"
 date: "2025-02-25"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "比较法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Kori_Nuclear_Power_Plant_%288505820845%29.jpg/1280px-Kori_Nuclear_Power_Plant_%288505820845%29.jpg"
+imageCredit: "IAEA Imagebank, <a href=\"https://commons.wikimedia.org/wiki/File:Kori_Nuclear_Power_Plant_(8505820845).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nuclear_power"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-11"
 
 **月城1号机组提前关闭（2019年）：** 在延长运营许可到期之前永久关闭月城1号机组的决定引发了重大法律和政治争议，监查院随后得出结论认为KHNP低估了反应堆的经济可行性，导致持续的诉讼。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Wolsong_%2804790183%29.jpg/1280px-Wolsong_%2804790183%29.jpg" alt="庆州月城核电站" loading="lazy" />
+<figcaption>1号机组于2019年提前关闭的庆州月城核电站。<span class="credit">IAEA Imagebank, <a href="https://commons.wikimedia.org/wiki/File:Wolsong_(04790183).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 美国
 
 ### 联邦框架
@@ -76,6 +82,11 @@ lastUpdated: "2026-03-11"
 - **政府赔偿：** 如果第一层和第二层总额用尽，国会须考虑额外的救济措施。
 - **能源部承包商保障：** 国会将能源部承包商在美国境外发生核事故的责任保障从5亿美元提高到20亿美元。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/11555_Rockville_Pike_-_U.S._Nuclear_Regulatory_Commission_Building_-_Rockville.jpg/1280px-11555_Rockville_Pike_-_U.S._Nuclear_Regulatory_Commission_Building_-_Rockville.jpg" alt="罗克维尔的美国核管理委员会总部" loading="lazy" />
+<figcaption>位于马里兰州罗克维尔的美国核管理委员会（NRC）总部。<span class="credit">Tony Webster, <a href="https://commons.wikimedia.org/wiki/File:11555_Rockville_Pike_-_U.S._Nuclear_Regulatory_Commission_Building_-_Rockville.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 各州差异
 
 虽然NRC对辐射安全保持排他性联邦管辖权，但各州保留对财务资质、费率制定、电力需求确定以及辐射关切以外的环境事务的管辖权。加利福尼亚州的Warren-Alquist Act通过要求在联邦批准废物处置方案后才能批准新电厂，实际上对新核电建设实施了暂停。佛蒙特州试图通过州立法关闭Vermont Yankee核电站，但在*Entergy Nuclear Vermont Yankee, LLC v. Shumlin*（733 F.3d 393, 2d Cir. 2013）案中，法院认定基于辐射安全关切的州行为被联邦法律优先取代。
@@ -91,6 +102,11 @@ lastUpdated: "2026-03-11"
 **福岛相关美国监管响应：** 2011年福岛第一核电站事故后，NRC成立了近期工作组，发布了12项安全建议，导致发布了要求加强乏燃料池仪表、沸水堆Mark I和Mark II安全壳硬化排气系统，以及所有运行反应堆更新地震和洪水危害分析的命令。这些后福岛要求是自TMI改革以来美国核安全监管最重大的扩展。
 
 **NRC联合许可证（COL）程序：** 10 C.F.R. Part 52联合许可证程序旨在简化新反应堆建设，允许NRC发放单一许可证同时授权建设和运营，但须在燃料装载前完成检查、测试、分析和验收标准（ITAAC）验证。佐治亚州的Vogtle 3号和4号机组——一代以来美国首批新核反应堆——即在该程序下获得许可，3号机组于2023年7月投入商业运营，4号机组于2024年4月投入商业运营。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Three_Mile_Island_%28color%29.jpg/1280px-Three_Mile_Island_%28color%29.jpg" alt="三里岛核电站" loading="lazy" />
+<figcaption>1979年2号机组发生堆芯部分熔毁事故的宾夕法尼亚州三里岛核电站。<span class="credit">United States Department of Energy, <a href="https://commons.wikimedia.org/wiki/File:Three_Mile_Island_(color).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 德国
 
@@ -128,6 +144,11 @@ lastUpdated: "2026-03-11"
 **E.ON、RWE、EnBW和Vattenfall宪法申诉（2016年）：** 四大核运营商联合在联邦宪法法院质疑加速退出核电，主张取消先前授予的发电配额构成需要全额补偿的征收。法院的细致裁决承认运营商基于2010年延长运行期限具有合法期待，但维持了政府改变政策方向的权力，仅要求对专门归因于2010年修正案的搁浅投资进行有针对性的补偿。
 
 **Asse II矿山放射性废物回收：** 下萨克森州的Asse II盐矿在1967年至1978年间曾作为约126,000桶低中放放射性废物的储存库，由于盐水入侵威胁储存室完整性，数十年来一直是法律和环境争议的焦点。联邦核废物安全管理局（BASE）下令回收矿中所有废物，该过程预计需要数十年并耗资数十亿欧元，引发了运营商、联邦政府和下萨克森州之间复杂的历史责任分配问题。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Isar_Nuclear_Power_Plant_Panorama.jpg/1280px-Isar_Nuclear_Power_Plant_Panorama.jpg" alt="巴伐利亚州伊萨尔核电站" loading="lazy" />
+<figcaption>巴伐利亚州伊萨尔核电站。伊萨尔2号机组是2023年4月15日关闭的德国最后三座反应堆之一。<span class="credit">Captainmesh, <a href="https://commons.wikimedia.org/wiki/File:Isar_Nuclear_Power_Plant_Panorama.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 欧洲人权法院/欧盟框架
 
@@ -170,6 +191,11 @@ lastUpdated: "2026-03-11"
 
 **Convention on Supplementary Compensation（CSC, 1997年）：** CSC建立了由所有缔约方出资的额外赔偿层级，补充国家责任制度下可获得的金额。美国于2008年批准CSC，2015年生效后建立了全球补充基金，但参与仍然有限。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Vienna_International_Centre_%28UNO%29.jpg/1280px-Vienna_International_Centre_%28UNO%29.jpg" alt="国际原子能机构总部所在的维也纳国际中心" loading="lazy" />
+<figcaption>国际原子能机构（IAEA）总部所在的维也纳国际中心。<span class="credit">Erlingerl1, <a href="https://commons.wikimedia.org/wiki/File:Vienna_International_Centre_(UNO).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 比较分析
 
 | 方面 | 韩国 | 美国 | 德国 | 欧洲人权法院/欧盟 |
@@ -200,6 +226,11 @@ lastUpdated: "2026-03-11"
 **核动力船舶：** 对核动力民用商船日益增长的兴趣引发了跨越核法律和海事法的责任问题。INLEX已审查现有核责任公约是否充分应对移动核设施带来的独特风险，包括管辖法院的确定、适用法律以及船旗国与港口国的责任。
 
 **聚变能源监管：** 若干法域正在考虑如何监管聚变能源，因其不适合传统的以裂变为重点的核监管框架。美国已提议在州层面将聚变反应堆作为机器进行监管，而非在NRC管辖下。英国采取了类似方式，根据《工作场所健康与安全法》而非《核设施法》对聚变进行监管。欧盟正在审查Euratom Treaty的条款是否适用于聚变能源，或是否需要新的立法工具。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Fukushima_I_by_Digital_Globe.jpg/1280px-Fukushima_I_by_Digital_Globe.jpg" alt="2011年事故后的福岛第一核电站" loading="lazy" />
+<figcaption>2011年3月事故发生后不久的福岛第一核电站卫星图像。<span class="credit">Digital Globe, <a href="https://commons.wikimedia.org/wiki/File:Fukushima_I_by_Digital_Globe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 责任制度详细比较
 

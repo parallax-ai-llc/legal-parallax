@@ -4,7 +4,8 @@ name: "외국대리인 등록: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["선거법", "국가안보", "투명성 법률"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg/1280px-2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg"
+imageCredit: "Gunnar Klack, <a href=\"https://commons.wikimedia.org/wiki/File:2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_Agents_Registration_Act"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-11"
 
 2022년 대선을 겨냥한 외국의 영향력 공작이 노출된 이후, 포괄적 외국대리인등록법(외국대리인등록법)을 제안하는 여러 법안이 국회에 제출되었다. 찬성론자들은 외국 정부와 국영기업의 로비에 대한 투명성 필요성을 주장하며, 특히 미국과 중국 사이에 놓인 한국의 지정학적 위치를 강조한다. 반대론자들은 이러한 입법이 합법적인 학술 및 문화 교류를 억압하고, 재외동포 커뮤니티에 불균형적 영향을 미치며, 러시아의 외국대리인법이 가진 권위주의적 잠재성을 재현할 수 있다는 우려를 제기한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg" alt="서울 여의도의 국회의사당" loading="lazy" />
+<figcaption>서울 여의도의 국회의사당<span class="credit">Alain Seguin, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 법적 체계
@@ -99,6 +105,11 @@ FARA 집행은 역사적으로 최소한에 그쳤으며, 법무부는 형사 �
 
 독일의 외국대리인 활동 규제는 상당한 변혁을 겪었으며, 2024년 외국대리인투명성법으로 정점에 달하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="연방하원이 있는 베를린 제국의회 의사당" loading="lazy" />
+<figcaption>연방하원이 있는 베를린 제국의회 의사당<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **StGB 제99조 -- 외국 세력을 위한 대리인 활동(Geheimdienstliche Agententaetigkeit):** 독일 형법의 국가에 대한 범죄 장에 속하는 이 형사 규정은 독일연방공화국을 대상으로 외국 세력 또는 그 중개인을 위해 정보 활동에 종사하는 것을 처벌한다. 동 범죄에는 최대 5년 징역 또는 벌금이 부과된다. 제99조는 공개적 로비나 옹호보다는 은밀한 정보 수집에 초점을 맞추고 있다.
 
 **로비등록법(Lobbyregistergesetz, 2022):** 2022년 1월 1일 시행된 이 법률은 연방의회(Bundestag)와 연방정부에 영향을 미치려는 이익 대표자의 의무적 공개 등록부를 설립하였다. 외국대리인을 구체적으로 대상으로 하지는 않으나, 연방 기관을 대상으로 로비 활동을 수행하는 경우 외국 이익을 대리하여 활동하는 단체를 포착한다. 등록자는 고객, 관심 분야 및 재정 자원을 공개해야 한다.
@@ -124,6 +135,11 @@ FARA 집행은 역사적으로 최소한에 그쳤으며, 법무부는 형사 �
 ### Ecodefence v. Russia(대재판부, 2022)
 
 Ecodefence and Others v. Russia(사건번호 9988/13, 2022년 6월 14일 판결) 대재판부 판결은 러시아의 2012년 외국대리인 기능을 수행하는 비영리단체에 관한 법률(통상 "외국대리인법"으로 알려짐)을 다루었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 청사" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 청사<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **배경:** 러시아법은 외국 자금을 받고 광범위하게 정의된 "정치 활동"에 종사하는 비영리단체에게 "외국대리인"으로 등록할 것을 요구하였으며 -- 이 용어는 소련 시대의 강한 비하적 의미를 지니고 있었다. 외국대리인으로 지정된 단체는 강화된 보고 의무, 모든 발행 자료에 대한 의무적 표시, 정기적 감사의 대상이 되었다. 미준수 시 상당한 재정적 제재와 강제 해산의 가능성이 있었다.
 

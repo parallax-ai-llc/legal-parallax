@@ -4,7 +4,8 @@ name: "식량 주권: 다국적 비교"
 date: "2026-03-16"
 nationality: "국제"
 occupation: ["법률 분석", "비교법", "농업법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1c/Korea-Damyang-Rice_paddy_field-01.jpg"
+imageCredit: "yong chern lee from seoul, korea, <a href=\"https://commons.wikimedia.org/wiki/File:Korea-Damyang-Rice_paddy_field-01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Food_sovereignty"
 lastUpdated: "2026-03-16"
@@ -69,6 +70,11 @@ lastUpdated: "2026-03-16"
 
 약 5년마다 재승인되는 농업법(Farm Bill)은 연방 식량 및 농업 정책을 규율하는 포괄적 법률이다. 가장 최근의 승인인 2018년 농업개선법(P.L. 115-334)은 상품 프로그램, 보전, 무역, 영양 지원(SNAP), 작물 보험, 연구 및 농촌 개발을 다룬다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="미국 의회가 있는 국회의사당(캐피톨) 서쪽 전경" loading="lazy" />
+<figcaption>미국 의회가 있는 국회의사당(캐피톨) 서쪽 전경<span class="credit">Architect of the Capitol (derivative work: O.J.), <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **제1편 -- 상품:** 가격손실보상(PLC) 및 농업위험보장(ARC)은 적용 대상 상품(밀, 옥수수, 대두, 쌀, 땅콩 및 기타 작물) 생산자에게 경기순환적 지원을 제공한다. 이러한 보조금은 WTO 분쟁 해결에서 도전받아 왔으며, 특히 브라질이 미국 면화 보조금에 성공적으로 이의를 제기한 United States -- Subsidies on Upland Cotton (DS267)이 대표적이다.
 
 **무역 촉진:** 농업법 제3편은 시장접근프로그램(MAP)과 해외시장개발(FMD) 프로그램을 승인하여 수출 촉진 활동에 자금을 지원한다. 미국은 역사적으로 세계 최대 농산물 수출국이었으며, 종종 수입국의 식량 주권 주장을 희생시키면서 미국 농산물에 대한 외국 시장 개방을 위해 무역 협상을 활용해 왔다.
@@ -122,6 +128,11 @@ lastUpdated: "2026-03-16"
 ### 유럽연합 공동농업정책
 
 유럽연합 기능에 관한 조약(TFEU) 제38~44조에 의해 수립된 CAP는 생산 중심 정책에서 환경적 지속 가능성, 식품 품질 및 농촌 개발을 점점 더 다루는 정책으로 발전해 왔다. 2023~2027년 CAP 체계는 강화된 조건 부여(이전의 교차 준수), 환경 관행에 지불을 연계하는 생태계획, CAP 전략계획 요건을 도입한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="유럽연합 집행위원회 본부인 브뤼셀 베를레몽 빌딩" loading="lazy" />
+<figcaption>유럽연합 집행위원회 본부인 브뤼셀 베를레몽 빌딩<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 농장에서 식탁까지 전략
 

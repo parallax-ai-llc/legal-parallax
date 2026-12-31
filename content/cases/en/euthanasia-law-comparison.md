@@ -4,7 +4,8 @@ name: "Euthanasia & Assisted Suicide: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Medical Ethics", "Human Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Severance_Hospital.jpg/1280px-Severance_Hospital.jpg"
+imageCredit: "Integral, <a href=\"https://commons.wikimedia.org/wiki/File:Severance_Hospital.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en\">CC BY-SA 2.0 kr</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Euthanasia"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ Between February 2018 and April 2019, more than 45,000 patients exercised their 
 **Boramae Hospital Case (1997-2004):** In 1997, two physicians at Boramae Hospital in Seoul discharged a 58-year-old brain-damaged patient on a mechanical ventilator at the request of his wife, contrary to medical policy. The patient died shortly after discharge. In 1998, both physicians were convicted of aiding and abetting homicide, receiving suspended prison sentences. The Supreme Court upheld the convictions in June 2004 (Supreme Court 2004Do611). This case had a chilling effect on end-of-life medical decisions in South Korea, as physicians became reluctant to withdraw any life-sustaining treatment for fear of criminal prosecution.
 
 **Severance Hospital "Grandmother Kim" Case (2008-2009):** A 77-year-old woman identified as "Grandmother Kim" (김 할머니) fell into a persistent vegetative state after a lung biopsy at Severance Hospital. Her family sought removal of the ventilator. On May 21, 2009, the Supreme Court of Korea (Supreme Court 2009Da17417) ruled that withdrawal of life-sustaining treatment could be permitted when a terminally ill patient would have wished for such withdrawal, based on inference of the patient's presumed intent. The Court grounded its decision in the constitutional right to dignity and the right to pursue happiness (Articles 10 and 37 of the Constitution). This decision directly catalyzed the legislative process that produced the 2018 Well-Dying Act.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho-dong, Seoul." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-dong, Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Proposed Legislation
 
@@ -114,6 +120,11 @@ Approximately 40 states expressly criminalize assisted suicide. Penalties vary:
 
 **Cruzan v. Director, Missouri Department of Health, 497 U.S. 261 (1990):** The Supreme Court recognized for the first time that competent adults have a constitutionally protected liberty interest in refusing unwanted medical treatment, including life-sustaining treatment. However, the Court upheld Missouri's requirement for clear and convincing evidence of the patient's wishes.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="The Supreme Court of the United States in Washington, D.C." loading="lazy" />
+<figcaption>The Supreme Court of the United States in Washington, D.C.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Gonzales v. Oregon, 546 U.S. 243 (2006):** The Supreme Court held that the U.S. Attorney General could not use the Controlled Substances Act to prohibit physicians from prescribing drugs for assisted suicide under Oregon law, preserving state authority over medical practice.
 
 ## Germany
@@ -131,6 +142,11 @@ German law distinguishes sharply between three categories of end-of-life conduct
 ### The BVerfG Landmark Decision (February 26, 2020)
 
 In its judgment of February 26, 2020 (BVerfG, 2 BvR 2347/15), the Federal Constitutional Court (Bundesverfassungsgericht) unanimously declared Section 217 StGB unconstitutional and void. The Court held:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - The general right of personality (allgemeines Personlichkeitsrecht) under Article 2(1) in conjunction with Article 1(1) of the Basic Law (Grundgesetz) encompasses a **right to a self-determined death** (Recht auf selbstbestimmtes Sterben).
 - This right includes the freedom to take one's own life and to seek the voluntary assistance of third parties.
@@ -171,6 +187,11 @@ The European Convention on Human Rights does not explicitly address euthanasia o
 ### Landmark ECHR Cases
 
 **Pretty v. United Kingdom (Application No. 2346/02, 2002):** Diane Pretty suffered from motor neurone disease and sought assurance that her husband would not be prosecuted for assisting her suicide under Section 2(1) of the UK Suicide Act 1961. The Court held:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="The main courtroom of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The main courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 - Article 2 does not confer a right to die: "the right to life...cannot, without a distortion of language, be interpreted as conferring the diametrically opposite right, namely a right to die."
 - Article 8 was engaged, as the prohibition affected her ability to make choices about her own body and life. However, the interference was justified under Article 8(2) as necessary to protect the rights of vulnerable persons.

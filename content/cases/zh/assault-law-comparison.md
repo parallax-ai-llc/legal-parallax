@@ -4,7 +4,8 @@ name: "伤害与暴行：跨法域比较"
 date: "2024-06-20"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "比较法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG"
+imageCredit: "Adrian Grycuk, <a href=\"https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en\">CC BY-SA 3.0 pl</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Assault"
 lastUpdated: "2026-03-11"
@@ -19,6 +20,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国刑法（형법）将伤害相关犯罪分为两个不同类别：暴行罪（폭행의 죄）第260-262条和伤害罪（상해의 죄）第257-259条。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草区的韩国大法院。" loading="lazy" />
+<figcaption>位于首尔瑞草区的韩国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **第260条——暴行罪（简单暴行）：** 对他人实施暴行者，处2年以下有期徒刑、500万韩元以下罚金、拘留或科料。关键是，该犯罪不要求身体接触——向某人附近投掷物品、挥舞拳头进行攻击性接近或朝人吐口水均可构成韩国法律下的暴行。
 
@@ -52,6 +58,11 @@ lastUpdated: "2026-03-11"
 
 美国伤害和暴行法在联邦、州和地方各级运作，差异显著。普通法传统区分暴行（assault，即使他人合理担忧即将受到有害或令人反感的身体接触的故意行为）和殴打（battery，即故意造成有害或令人反感的身体接触）。然而，许多现代州法典已合并了这些犯罪。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国联邦最高法院大楼。" loading="lazy" />
+<figcaption>华盛顿特区的美国联邦最高法院大楼。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Model Penal Code (Section 211.1)：** American Law Institute的Model Penal Code将两项犯罪合并为"assault"，将简单暴行定义为有目的地、明知地或鲁莽地造成身体伤害，或过失地以致命武器造成身体伤害。简单暴行为轻罪（或如因相互搏斗则为轻微轻罪）。加重暴行——造成严重身体伤害或以致命武器造成身体伤害——为二级或三级重罪。
 
 **各州差异：**
@@ -80,6 +91,11 @@ lastUpdated: "2026-03-11"
 
 **第223条——简单身体伤害（Körperverletzung）：** 对他人实施身体攻击或损害其健康者，处5年以下监禁或罚金。未遂可罚。身体攻击（körperliche Misshandlung）定义为任何显著损害受害人身体健康或身体完整性的不当对待，且损害须超过微不足道的门槛。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国最高民事和刑事法院——联邦最高法院（BGH）。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国最高民事和刑事法院——联邦最高法院（BGH）。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **第224条——危险身体伤害（Gefährliche Körperverletzung）：** 以下方式造成身体伤害者，处6个月以上10年以下监禁：施用毒物或其他有害健康物质；使用武器或其他危险工具；以阴险攻击方式；与他人共同参与；以危及生命的方式。
 
 **第226条——严重身体伤害（Schwere Körperverletzung）：** 如伤害导致丧失视力、听力、言语或生殖能力，丧失重要肢体，永久严重毁容，或长期疾病、瘫痪或精神残疾的，处1年以上10年以下（故意造成的处3年以上）。
@@ -106,6 +122,11 @@ lastUpdated: "2026-03-11"
 ### ECHR第3条：绝对禁止
 
 ECHR第3条规定："任何人不得遭受酷刑或不人道或有辱人格的待遇或处罚。"该禁止是绝对的，不允许任何例外或克减，即使在战争或公共紧急状态时期（第15条第2款）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院人权大楼。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 欧洲人权法院发展了三级禁止待遇分类：
 

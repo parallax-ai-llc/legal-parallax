@@ -4,7 +4,8 @@ name: "非法窃听：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "隐私法", "电信法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/This_Phone_Is_Tapped.jpg/1280px-This_Phone_Is_Tapped.jpg"
+imageCredit: "david drexler, <a href=\"https://commons.wikimedia.org/wiki/File:This_Phone_Is_Tapped.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wiretapping"
 lastUpdated: "2026-03-11"
@@ -97,6 +98,11 @@ lastUpdated: "2026-03-11"
 - **第215条元数据项目：** 大规模收集国内电话元数据
 - **UPSTREAM：** 从光纤电缆截取互联网通信
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Edward_Snowden-2.jpg" alt="爱德华·斯诺登" loading="lazy" />
+<figcaption>2013年披露美国国家安全局（NSA）大规模监控项目的爱德华·斯诺登。<span class="credit">Laura Poitras / Praxis Films, <a href="https://commons.wikimedia.org/wiki/File:Edward_Snowden-2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **立法回应——《美国自由法》（2015年）：** 终止了大规模元数据收集，要求政府为获取电信元数据取得特定法院命令。为FISC诉讼程序建立了法庭之友程序。
 
 ### 单方同意
@@ -139,6 +145,11 @@ G10法规范情报机构的监控活动，落实《基本法》第10条第(2)款
 
 **BVerfG，2020年5月19日（1 BvR 2835/17——联邦情报局法）：** 法院裁定德国联邦情报局（BND）对外国公民电信的监控违反了《基本法》项下的基本权利，即使是在德国领土之外进行的也是如此。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG" alt="卡尔斯鲁厄的德国联邦宪法法院" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的联邦宪法法院（BVerfG），其判例确立了《基本法》第10条下通信监听的界限。<span class="credit">Guido Radig at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 处罚
 
 | 罪行 | 刑罚 |
@@ -156,6 +167,11 @@ G10法规范情报机构的监控活动，落实《基本法》第10条第(2)款
 欧洲人权法院发展了所有国际法院中最全面的监控判例法：
 
 **Klass等诉德国案（申请号5029/71，1978年9月6日判决）：** 第一个重大监控案件，法院裁定秘密监控措施仅在"严格必要"且有充分保障的情况下才与第8条兼容。法院承认允许监控的立法本身即可能构成对第8条权利的干预。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧洲人权法院法庭" loading="lazy" />
+<figcaption>审理第8条监控案件的斯特拉斯堡欧洲人权法院大法庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Malone诉联合王国案（申请号8691/79，1984年8月2日判决）：** 法院认定英国违反了第8条，因为英国法律缺乏规范通信截取的清晰法律框架。该判决促使英国颁布了1985年《通信截取法》。
 

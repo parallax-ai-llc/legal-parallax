@@ -4,7 +4,8 @@ name: "寄养与家庭外安置：跨法域比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "家庭法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Jugendamt_Dortmund.jpg/1280px-Jugendamt_Dortmund.jpg"
+imageCredit: "Lucas Kaufmann, <a href=\"https://commons.wikimedia.org/wiki/File:Jugendamt_Dortmund.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foster_care"
 lastUpdated: "2026-03-16"
@@ -77,6 +78,11 @@ lastUpdated: "2026-03-16"
 - **DeShaney v. Winnebago County, 489 U.S. 189 (1989)：** 最高法院裁定，正当程序条款不要求国家保护儿童免受私人暴力侵害，即使国家知悉危险存在。该判决确立了国家未能保护在父母监护下的儿童不构成违宪，但不排除州侵权责任。
 - **Santosky v. Kramer, 455 U.S. 745 (1982)：** 最高法院裁定，正当程序条款要求终止亲权须以"明确且有说服力的证据"为标准，而非较低的"优势证据"标准。这一提高的证明标准反映了父母对其子女照管和监护所享有的根本性自由利益。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="位于华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>位于华盛顿特区的美国最高法院大楼<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -106,6 +112,11 @@ lastUpdated: "2026-03-16"
 - **BVerfG, 1 BvR 1178/14（2019年）：** 法院裁定，将儿童从寄养照料中归还生物父母需要对儿童最佳利益进行全面评估，包括儿童的依恋关系以及打断已建立的纽带所带来的伤害风险。法院批评了在未进行个别化评估的情况下机械适用生物父母优先权（Elternrecht）的做法。
 - **BGH, XII ZB 407/20（2021年）：** 联邦最高法院澄清，寄养父母有权对涉及儿童福祉的家庭法院裁决提起上诉，加强了寄养家庭在监护诉讼中的程序地位。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权公约/欧盟框架
 
 ### 公约条款
@@ -124,6 +135,11 @@ lastUpdated: "2026-03-16"
 - **Johansen诉挪威案（欧洲人权法院，1996年，申请号17383/90）：** 认定违反了第8条，挪威剥夺了一位母亲的探视权和亲权，以实现收养目的。法院指出，此类措施应仅在"例外情况"下适用，且只能以"涉及儿童最佳利益的压倒性要求"为正当理由。
 - **Y.C.诉英国案（欧洲人权法院，2012年，申请号4547/10）：** 法院确认第8条要求审理照管命令的决策者进行公正的平衡评估，将家庭团聚作为首要目标予以考量，但承认儿童的最佳利益可能优先于父母的家庭生活权利。
 - **Abdi Ibrahim诉挪威案（欧洲人权法院大审判庭，2021年，申请号15379/16）：** 认定违反了第8条，一名索马里穆斯林儿童被安置于基督教寄养家庭并随后被收养，未充分考虑母亲的宗教和文化身份。法院强调安置决定中必须考虑文化和宗教背景。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院大楼<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 《联合国儿童权利公约》
 

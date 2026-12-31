@@ -4,7 +4,8 @@ name: "과실치사: 다국적 비교"
 date: "2025-01-15"
 nationality: "전 세계"
 occupation: ["법률 분석", "형법", "비교법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ferry_Sewol_1.jpg"
+imageCredit: "jinjoo2713, <a href=\"https://commons.wikimedia.org/wiki/File:Ferry_Sewol_1.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Manslaughter"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ lastUpdated: "2026-03-11"
 
 **Commonwealth v. Welansky (매사추세츠, 1944):** 보스턴의 코코넛 그로브 나이트클럽 소유주 바넷 웰란스키는 화재로 492명이 사망한 후 비자발적 과실치사로 유죄 판결을 받았다. 웰란스키는 비상구가 부적절하고 건축법규를 위반하고 있음을 알고 있었다. 매사추세츠 대법원은 무모하거나 방만한 행위의 기준을 "작위 또는 부작위를 통한 고의적 행위로서 -- 행위 의무가 있는 곳에서 -- 타인에게 상당한 피해가 발생할 높은 개연성을 수반하는 행위"로 정의하였다. 이 사건은 무모한 부작위에 기반한 비자발적 과실치사의 기초적 선례로 남아 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Cocoanut_Grove_Memorial.jpg/1280px-Cocoanut_Grove_Memorial.jpg" alt="Commonwealth v. Welansky 사건의 배경이 된 1942년 보스턴 코코넛 그로브 나이트클럽 화재 추모 표지" loading="lazy" />
+<figcaption>Commonwealth v. Welansky 사건의 배경이 된 1942년 보스턴 코코넛 그로브 나이트클럽 화재 추모 표지<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Cocoanut_Grove_Memorial.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
+
 **People v. Berry (캘리포니아, 1976):** 캘리포니아 대법원은 살인 유죄를 자발적 과실치사로 감경하며, 피해자에 의한 장기간의 도발(불륜의 구두 시인)이 전통적 "냉각 기간"이 경과한 후에도 격정 항변을 유지할 수 있다고 판시하였다. 법원은 "장기간의 도발적 행위가... 살해 시점에서 최종적 절정에 도달하였다"고 판단하여, 격정 교의의 시간적 범위를 확대하였다. 이 사건은 도발 항변의 논쟁적 확대로 인해 미국 로스쿨에서 널리 교육된다.
 
 **State v. Williams (워싱턴, 1971):** 원주민 부부가 17개월 된 자녀가 농양 치아에서 발전한 치명적 감염으로 사망한 후 비자발적 과실치사로 유죄 판결을 받았다. 복지 당국에 의해 자녀를 빼앗길까 두려워한 부모는 의료 조치를 받지 않았다. 법원은 보다 일반적인 중과실 또는 무모함 기준 대신 단순 과실 기준을 적용하여, 비자발적 과실치사에 적합한 주관적 요건 기준에 관한 지속적 논의를 야기하였다.
@@ -70,6 +76,11 @@ lastUpdated: "2026-03-11"
 **제212조 -- Totschlag(고살)**
 - 기본 형벌: 5년 이상 15년 이하 징역
 - 특히 중한 경우(besonders schwerer Fall): 종신형
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="카를스루에의 연방대법원(BGH)" loading="lazy" />
+<figcaption>카를스루에의 연방대법원(BGH)<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 **제213조 -- 경한 경우의 고살(Minder schwerer Fall des Totschlags)**
 - 형벌: 1년 이상 10년 이하 징역
@@ -98,6 +109,11 @@ lastUpdated: "2026-03-11"
 ### 제2조: 생명권과 국가의 의무
 
 유럽인권재판소는 과실치사를 자체적으로 정의하거나 기소하지 않으나, 유럽인권협약 제2조에 따른 판례는 과실에 의한 살해를 포함한 불법적 살해를 예방, 수사 및 처벌하는 방법에 관해 서명국에 구속력 있는 의무를 부과한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 제2조는 세 가지 범주의 의무를 부과한다:
 

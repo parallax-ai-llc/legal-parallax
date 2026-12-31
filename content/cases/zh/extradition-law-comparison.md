@@ -4,7 +4,8 @@ name: "引渡：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["国际法", "刑事诉讼", "条约法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/Julian_Assange_August_2014.jpg"
+imageCredit: "David G Silvers, <a href=\"https://commons.wikimedia.org/wiki/File:Julian_Assange_August_2014.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Extradition"
 lastUpdated: "2026-03-11"
@@ -112,6 +113,11 @@ lastUpdated: "2026-03-11"
 
 **BVerfGE 113, 273 (2005)——欧洲逮捕令案：** 联邦宪法法院裁定德国首部欧洲逮捕令实施法（Europäisches Haftbefehlsgesetz）违宪。法院认为该法未能为德国国民提供充分保护，尤其涉及《基本法》第16条第2款规定的不被引渡的权利。法院要求实施法必须包含以下强制性拒绝理由：犯罪全部或部分发生在德国领土上，以及被移交的德国国民不能在德国执行所判刑罚的情况。修订后的实施法于2006年颁布。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **BVerfG, 2 BvR 2735/14 (2015)——Solange III/宪法认同审查：** 法院确立了其将审查EAW移交令，以确保其不违反《基本法》的宪法认同（Verfassungsidentität），包括第1条第1款规定的人格尊严保障。这一判决确立了欧盟内部相互承认原则的终极宪法限制。
 
 ### IRG下的实体要件
@@ -134,6 +140,11 @@ lastUpdated: "2026-03-11"
 
 欧洲逮捕令（EAW），由2002年6月13日Council Framework Decision 2002/584/JHA确立，自2004年1月1日起实施，从根本上改变了欧盟内部的引渡制度：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="位于卢森堡的欧盟法院。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **相互承认原则：** EAW基于这样一项原则——司法裁判应在成员国之间直接获得承认和执行，无需传统的行政外交中介。
 
 **废除关键障碍：** EAW废除了政治犯罪例外，取消了国民例外（但成员国可以要求保证被移交的国民可在本国执行刑罚），并对32类列明的犯罪——在签发国可处3年以上有期徒刑的——废除了双重犯罪要求。
@@ -143,6 +154,11 @@ lastUpdated: "2026-03-11"
 ### ECHR引渡判例法
 
 **Soering v. United Kingdom, Application No. 14038/88, Judgment of July 7, 1989：** 这一里程碑式案件确立了引渡使当事人面临违反ECHR第3条（禁止酷刑和不人道或有辱人格的待遇）的真实风险时，引渡国须承担责任。法院裁定将延斯·索林引渡至弗吉尼亚以面对故意杀人指控将违反第3条，原因是"死囚现象"——在死囚牢房中长期的不确定性和恶劣条件。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的主审判庭。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的主审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Trabelsi v. Belgium, Application No. 140/10, Judgment of September 4, 2014：** 法院认定比利时在法院禁止引渡的临时措施下仍将申请人引渡至美国以面对恐怖主义指控，违反了第3条（不可减免的终身监禁风险）和第34条（未遵守临时措施）。
 

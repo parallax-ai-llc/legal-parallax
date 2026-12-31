@@ -4,7 +4,8 @@ name: "영업비밀: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["지적재산권", "상법", "노동법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Waymo_self-driving_car_front_view.gk.jpg/1280px-Waymo_self-driving_car_front_view.gk.jpg"
+imageCredit: "Grendelkhan, <a href=\"https://commons.wikimedia.org/wiki/File:Waymo_self-driving_car_front_view.gk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trade_secret"
 lastUpdated: "2026-03-11"
@@ -145,6 +146,11 @@ GeschGehG는 독일 고용주들이 근로자 비밀유지에 대한 접근을 �
 ### CJEU 영업비밀 판례법
 
 CJEU는 지침에 따른 영업비밀 판례법을 발전시키기 시작하였다. Roquette Frères SA(Case C-694/20, 2022) 사건에서 법원은 영업비밀 보호와 법원 기록에 대한 접근 사이의 관계를 다루며, 국내 법원이 법원 기록에 포함된 영업비밀의 공개 여부를 결정할 때 영업비밀 보호와 효과적 사법적 보호에 대한 권리 사이의 균형을 맞추어야 한다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 내부고발자지침과의 관계
 

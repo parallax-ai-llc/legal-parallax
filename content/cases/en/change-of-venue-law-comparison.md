@@ -4,7 +4,8 @@ name: "Change of Venue: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Jurisdictional Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Change_of_venue"
 lastUpdated: "2026-03-16"
@@ -30,6 +31,11 @@ Change of venue -- the transfer of legal proceedings from one court or jurisdict
 ### Legal Framework
 
 Korean venue law is primarily codified in the Code of Civil Procedure (민사소송법), supplemented by the Court Organization Act (법원조직법) for subject-matter jurisdiction and by Supreme Court precedent for international jurisdiction.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea building in Seoul" loading="lazy" />
+<figcaption>Alongside the Code of Civil Procedure, precedent of the Supreme Court of Korea governs international jurisdiction in Korean courts.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### General Venue Rules
 
@@ -155,6 +161,11 @@ When a court determines that it lacks territorial or subject-matter jurisdiction
 
 German law does not recognize the doctrine of forum non conveniens. The Bundesgerichtshof (BGH) has consistently held that when a German court has jurisdiction under applicable rules, it must exercise that jurisdiction and may not decline to do so on grounds of convenience. This position was confirmed in BGH Decision XII ZR 99/06 (2007), where the Court rejected the argument that German courts should decline jurisdiction over an international family law dispute in favor of courts in another country.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Federal Court of Justice building in Karlsruhe" loading="lazy" />
+<figcaption>The Bundesgerichtshof holds that a German court with jurisdiction must exercise it and may not decline on grounds of convenience.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 The theoretical justification for this position is that jurisdiction in the German system is a matter of law, not discretion. Venue rules reflect objective criteria established by the legislature, and judicial refusal to exercise jurisdiction would introduce unacceptable legal uncertainty.
 
 ### International Jurisdiction
@@ -176,6 +187,11 @@ The European Court of Human Rights has examined venue rules under the right to a
 ### EU Regulation 1215/2012 (Brussels I Recast)
 
 The Brussels I Recast is the cornerstone of EU jurisdiction and enforcement law in civil and commercial matters. Its venue provisions are mandatory and directly applicable in all EU member states (except Denmark, which participates through a parallel agreement).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice in Luxembourg gives binding interpretations of the Brussels I Recast's mandatory venue rules.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 4 (General Jurisdiction):** Persons domiciled in a member state must be sued in the courts of that member state, regardless of nationality. This codifies the actor sequitur forum rei principle.
 

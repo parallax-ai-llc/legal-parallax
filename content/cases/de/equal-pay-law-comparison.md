@@ -4,7 +4,8 @@ name: "Entgeltgleichheit: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Arbeitsrecht", "Geschlechtergleichstellung", "Antidiskriminierungsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Lilly_Ledbetter_speaks_about_the_Paycheck_Fairness_Act.jpg/1280px-Lilly_Ledbetter_speaks_about_the_Paycheck_Fairness_Act.jpg"
+imageCredit: "Julia Brownley, <a href=\"https://commons.wikimedia.org/wiki/File:Lilly_Ledbetter_speaks_about_the_Paycheck_Fairness_Act.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Equal_pay_for_equal_work"
 lastUpdated: "2026-03-11"
@@ -105,6 +106,11 @@ Seit 1997 wiederholt eingebracht, aber nie verabschiedet, würde der PFA den EPA
 
 Als Reaktion auf Ledbetter v. Goodyear Tire & Rubber Co., 550 U.S. 618 (2007), sieht dieses Gesetz vor, dass jeder diskriminierende Lohnscheck die Verjährungsfrist für die Einreichung eines Entgeltgleichheitsanspruchs neu setzt. Das Gesetz hob faktisch die restriktive Entscheidung des Supreme Court auf, wonach die Verjährungsfrist mit der ersten diskriminierenden Lohnfestsetzung begann.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Women_of_the_US_Senate_with_Lilly_Ledbetter.jpg/1280px-Women_of_the_US_Senate_with_Lilly_Ledbetter.jpg" alt="Lilly Ledbetter mit Senatorinnen des US-Senats." loading="lazy" />
+<figcaption>Lilly Ledbetter mit Senatorinnen des US-Senats.<span class="credit">United States Senate - The Office of Mazie Hirono, <a href="https://commons.wikimedia.org/wiki/File:Women_of_the_US_Senate_with_Lilly_Ledbetter.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## Deutschland
 
 ### Rechtlicher Rahmen
@@ -139,6 +145,11 @@ Die unbereinigte geschlechtsspezifische Entgeltlücke in Deutschland betrug 2023
 
 In einer wegweisenden Entscheidung aus dem Jahr 2023 (8 AZR 450/21) entschied das BAG, dass die Zahlung eines höheren Gehalts durch einen Arbeitgeber an einen männlichen Beschäftigten, der die gleiche Arbeit verrichtet wie eine weibliche Beschäftigte, eine Vermutung der Geschlechterdiskriminierung nach § 22 AGG begründet und die Beweislast auf den Arbeitgeber verlagert. Die Behauptung des Arbeitgebers, der männliche Beschäftigte habe ein höheres Gehalt verhandelt, stellte keine ausreichende nicht-diskriminierende Rechtfertigung dar.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/26/Bundesarbeitsgericht.jpg" alt="Das Bundesarbeitsgericht in Erfurt." loading="lazy" />
+<figcaption>Das Bundesarbeitsgericht in Erfurt.<span class="credit">TomKidd, <a href="https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## EGMR & EU
 
 ### EU-Entgelttransparenzrichtlinie 2023/970
@@ -165,6 +176,11 @@ Artikel 157 des Vertrags über die Arbeitsweise der Europäischen Union veranker
 
 **Defrenne gegen Sabena (Nr. 2) (Rs. 43/75, 1976):** Der Gerichtshof entschied, dass der Grundsatz der Entgeltgleichheit unmittelbare Wirkung hat und von Einzelpersonen gegenüber öffentlichen wie privaten Arbeitgebern geltend gemacht werden kann.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Der Gerichtshof der Europäischen Union in Luxemburg." loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Enderby gegen Frenchay Health Authority (Rs. C-127/92, 1993):** Der Gerichtshof stellte fest, dass, wenn Statistiken einen erheblichen Lohnunterschied zwischen zwei gleichwertigen Arbeitsplätzen aufzeigen, von denen einer überwiegend von Frauen und der andere von Männern ausgeübt wird, die Beweislast auf den Arbeitgeber übergeht, den Unterschied zu rechtfertigen.
 
 **K.B. gegen National Health Service Pensions Agency (Rs. C-117/01, 2004):** Der Gerichtshof entschied, dass der Ausschluss transsexueller Personen von Versorgungsleistungen eine Lohndiskriminierung im Sinne von Artikel 157 AEUV darstellt.
@@ -174,6 +190,11 @@ Artikel 157 des Vertrags über die Arbeitsweise der Europäischen Union veranker
 ### EGMR
 
 Der EGMR hat Lohndiskriminierung unter Artikel 14 in Verbindung mit Artikel 1 des Protokolls 1 behandelt. In Andrle gegen Tschechische Republik (Beschwerde Nr. 6268/08, 2011) entschied der Gerichtshof, dass unterschiedliche Rentenalter für Männer und Frauen Artikel 14 nicht verletzten, und erkannte an, dass Staaten positive Maßnahmen zum Ausgleich tatsächlicher Ungleichheiten zwischen Männern und Frauen ergreifen dürfen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte." loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude in Straßburg, Sitz des Europäischen Gerichtshofs für Menschenrechte.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

@@ -4,7 +4,8 @@ name: "罢工权：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["劳动法", "宪法", "劳资关系"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Munk%C3%A1csy_Sztr%C3%A1jk_1895.JPG/1280px-Munk%C3%A1csy_Sztr%C3%A1jk_1895.JPG"
+imageCredit: "Mihály Munkácsy, <a href=\"https://commons.wikimedia.org/wiki/File:Munk%C3%A1csy_Sztr%C3%A1jk_1895.JPG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Strike_action"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ lastUpdated: "2026-03-11"
 
 2022-2023年货运工人罢工（화물연대 파업）由货运团结工会领导，导致政府援引《货物运输事业法》下史上首次"开始工作命令"（업무개시명령），命令罢工者在吊销执照的威胁下返回工作岗位。这一行政干预被劳工组织批评为损害了宪法罢工权。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/2013-12-28_KCTU_General_Strike_Flags.jpg" alt="2013年12月首尔韩国民主劳总大罢工集会上的旗帜。" loading="lazy" />
+<figcaption>2013年12月首尔韩国民主劳总大罢工集会上的旗帜。<span class="credit">Salamander724, <a href="https://commons.wikimedia.org/wiki/File:2013-12-28_KCTU_General_Strike_Flags.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 美国
 
 ### 法律框架
@@ -93,9 +99,19 @@ NLRA第7条保障雇员"自行组织、组建、加入或协助工会组织、�
 
 联邦雇员根据5 U.S.C. Section 7311和Executive Order 10988被禁止罢工。罗纳德·里根总统于1981年8月5日解雇11,345名罢工的空中交通管制员（PATCO罢工）仍是最重要的执法行动。大多数州禁止公共雇员罢工，处罚从罚款到自动解雇不等。少数州（包括阿拉斯加、加利福尼亚、夏威夷、伊利诺伊、蒙大拿、俄亥俄、俄勒冈、宾夕法尼亚和佛蒙特）允许某些类别的公共雇员罢工，通常排除执法人员、消防员和必要服务工作人员。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Reagan_speaks_on_air_traffic_controllers_strike_1981.jpg" alt="1981年里根总统宣布解雇罢工的PATCO空管员。" loading="lazy" />
+<figcaption>1981年里根总统宣布解雇罢工的PATCO空管员。<span class="credit">White House Photo Office, <a href="https://commons.wikimedia.org/wiki/File:Reagan_speaks_on_air_traffic_controllers_strike_1981.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 冷静期
 
 1926年《铁路劳动法》（RLA）管辖铁路和航空，规定了广泛的罢工前程序，包括由国家调解委员会进行调解和30天冷静期。总统可任命总统紧急委员会调查并建议解决方案。根据Taft-Hartley法案第206条，总统可获得80天禁令以制止"危及国民健康或安全"的罢工。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/David_Dubinsky_gives_a_speech_against_the_Hartley-Taft_bill%2C_with_Luigi_Antonini_in_the_audience%2C_May_4%2C_1947._%285278798677%29.jpg/1280px-David_Dubinsky_gives_a_speech_against_the_Hartley-Taft_bill%2C_with_Luigi_Antonini_in_the_audience%2C_May_4%2C_1947._%285278798677%29.jpg" alt="1947年工会领袖戴维·杜宾斯基发表反对塔夫脱-哈特利法案的演讲。" loading="lazy" />
+<figcaption>1947年工会领袖戴维·杜宾斯基发表反对塔夫脱-哈特利法案的演讲。<span class="credit">Kheel Center, <a href="https://commons.wikimedia.org/wiki/File:David_Dubinsky_gives_a_speech_against_the_Hartley-Taft_bill,_with_Luigi_Antonini_in_the_audience,_May_4,_1947._(5278798677).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 德国
 
@@ -106,6 +122,11 @@ NLRA第7条保障雇员"自行组织、组建、加入或协助工会组织、�
 ### 司法发展的原则
 
 **集体协议关联原则（Tarifbezug）：**罢工仅可为追求可在集体协议（Tarifvertrag）中规定的目标而发动。政治罢工——旨在影响政府政策而非实现合同条款的罢工——是非法的。该原则在BAG的1955年石勒苏益格-荷尔斯泰因金属工人判决中确立。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Bundesarbeitsgericht_DSC_3338_b.jpg/1280px-Bundesarbeitsgericht_DSC_3338_b.jpg" alt="发展了德国罢工法的联邦劳动法院（Bundesarbeitsgericht）。" loading="lazy" />
+<figcaption>发展了德国罢工法的联邦劳动法院（Bundesarbeitsgericht）。<span class="credit">Alupus, <a href="https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht_DSC_3338_b.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **和平义务（Friedenspflicht）：**在有效集体协议期限内，双方受和平义务（Friedenspflicht）约束，禁止就协议涵盖事项进行罢工和停工。罢工仅可在协议到期后或就协议未涵盖的事项进行。
 
@@ -131,11 +152,21 @@ BAG承认雇主将停工作为防御性措施（Abwehraussperrung）的权利。
 
 2023-2024年德国的罢工浪潮包括德国火车司机工会（Gewerkschaft Deutscher Lokomotivführer，GDL）对德国铁路公司（Deutsche Bahn）史无前例的行动，涉及多轮持续长达五个连续日的罢工——测试了比例原则的边界。ver.di于2023年发起的公共交通罢工与气候运动"周五为未来"的抗议协调进行，引发了关于将工会和政治目标结合的"混合"罢工是否合法的问题。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Berlin%2C_Mitte%2C_Paula-Thiede-Ufer%2C_Verdi-Bundesverwaltung_01.jpg/1280px-Berlin%2C_Mitte%2C_Paula-Thiede-Ufer%2C_Verdi-Bundesverwaltung_01.jpg" alt="柏林的统一服务业工会（ver.di）总部。" loading="lazy" />
+<figcaption>柏林的统一服务业工会（ver.di）总部。<span class="credit">Jörg Zägel, <a href="https://commons.wikimedia.org/wiki/File:Berlin,_Mitte,_Paula-Thiede-Ufer,_Verdi-Bundesverwaltung_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR与欧盟
 
 ### ECHR第11条
 
 **Enerji Yapı-Yol Sen v. Turkey (Application No. 68959/01, Judgment of April 21, 2009)：**法院认定土耳其全面禁止公务员参加一日全国罢工违反了第11条。该判决确立罢工权是第11条结社自由的基本要素，但可受到"在民主社会中所必需"的限制。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Demir and Baykara v. Turkey (2008)：**虽主要涉及集体谈判权，大审判庭对第11条的扩展解释将国际劳动标准（包括国际劳工组织公约和《欧洲社会宪章》）纳入第11条义务的评估中。
 

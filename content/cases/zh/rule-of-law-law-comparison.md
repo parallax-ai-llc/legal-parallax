@@ -4,7 +4,8 @@ name: "法治（Rechtsstaat）：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "宪法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/A_mosaic_LAW_by_Frederick_Dielman%2C_1847-1935.JPG"
+imageCredit: "Frederick Dielman, <a href=\"https://commons.wikimedia.org/wiki/File:A_mosaic_LAW_by_Frederick_Dielman,_1847-1935.JPG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rule_of_law"
 lastUpdated: "2026-03-16"
@@ -61,6 +62,11 @@ lastUpdated: "2026-03-16"
 
 **卢武铉弹劾案（2004年）：** 国会因选举法违规弹劾卢武铉总统。宪法法院以全票一致裁决驳回弹劾（2004Hun-Na1），认为虽然总统违反了选举中立条款，但违规行为未达到免职所需的严重程度，确立了弹劾需要同时具备法律违规和足够严重性的原则。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="2017年裁定维持朴槿惠总统弹劾案的韩国宪法法院。" loading="lazy" />
+<figcaption>2017年裁定维持朴槿惠总统弹劾案的韩国宪法法院。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **朴槿惠弹劾案（2016-2017年）：** 宪法法院全票一致维持弹劾（2016Hun-Na1），认定朴槿惠总统允许未经选举的私人（崔顺实）干预国事、向崔顺实控制的基金会施压企业捐款并隐瞒这些行为，违反了宪法和法律。该裁决确认了宪法法院作为宪法秩序最终守护者的角色，展示了韩国民主中法治机制的有效运作。
 
 ### 检察独立
@@ -84,6 +90,11 @@ lastUpdated: "2026-03-16"
 ### 司法审查
 
 **Marbury v. Madison, 5 U.S. (1 Cranch) 137 (1803)：** 首席大法官马歇尔确立了司法审查权，裁定"阐明法律的含义显然是司法部门的职权和职责"。这一判决创造了法治对政治部门执行的制度机制。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/John_Marshall_by_Henry_Inman%2C_1832.jpg" alt="撰写马伯里诉麦迪逊案（1803年）判决的首席大法官约翰·马歇尔。" loading="lazy" />
+<figcaption>撰写马伯里诉麦迪逊案（1803年）判决的首席大法官约翰·马歇尔。<span class="credit">Henry Inman, <a href="https://commons.wikimedia.org/wiki/File:John_Marshall_by_Henry_Inman,_1832.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 司法独立
 
@@ -117,6 +128,11 @@ lastUpdated: "2026-03-16"
 ### 宪法框架
 
 **《基本法》第20条第3款：** "立法机关受宪法秩序的约束，行政和司法机关受法律和正义的约束（Die Gesetzgebung ist an die verfassungsmäßige Ordnung, die vollziehende Gewalt und die Rechtsprechung sind an Gesetz und Recht gebunden）。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="位于卡尔斯鲁厄的联邦宪法法院。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的联邦宪法法院。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **《基本法》第28条第1款：** "各州的宪法秩序必须符合本基本法所规定的共和、民主和社会法治国家的原则（Die verfassungsmäßige Ordnung in den Ländern muß den Grundsätzen des republikanischen, demokratischen und sozialen Rechtsstaates im Sinne dieses Grundgesetzes entsprechen）。"
 
@@ -170,6 +186,11 @@ lastUpdated: "2026-03-16"
 
 **序言：** "重申其对那些作为世界正义与和平之基础的基本自由的深切信仰，这些自由一方面通过有效的政治民主，另一方面通过对作为其依据的人权的共同理解和尊重而得到最好的维护；……作为具有共同的政治传统、理想、自由和法治遗产的欧洲国家政府，决心采取首要步骤集体执行《世界人权宣言》所载的某些权利。"
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **第6条（公正审判权）：** 在合理时间内获得依法设立的独立公正法庭进行公正公开审理的权利，构成了《欧洲人权公约》下法治的程序核心。
 
 **第13条（有效救济权）：** "凡本公约所规定的权利和自由受到侵犯的人，应在国内当局前获得有效的救济。"
@@ -183,6 +204,11 @@ lastUpdated: "2026-03-16"
 欧盟法院根据《欧盟条约》第19条第1款发展了一套稳健的司法独立学说：
 
 **Associacao Sindical dos Juizes Portugueses (ASJP) (C-64/16, 2018)：** 法院裁定《欧盟条约》第19条第1款——要求成员国"提供足够的救济以确保在欧盟法律涵盖领域的有效法律保护"——对成员国施加了保障司法独立的一般义务。这一里程碑式的裁决将第19条第1款从程序性条款转变为实质性的法治执行机制。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Sign_in_front_of_the_CJEU_complex_March_2023.png" alt="依《欧盟条约》第19条守护司法独立的欧盟法院。" loading="lazy" />
+<figcaption>依《欧盟条约》第19条守护司法独立的欧盟法院。<span class="credit">Luxofluxo, <a href="https://commons.wikimedia.org/wiki/File:Sign_in_front_of_the_CJEU_complex_March_2023.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Commission v. Poland（纪律庭）(C-791/19, 2021)：** 法院裁定波兰最高法院由执政的法律与公正党司法改革设立的纪律庭不符合《欧盟条约》第19条第1款和《欧盟基本权利宪章》第47条所要求的独立性和公正性。法院对不遵守裁决处以每日100万欧元的罚款。
 

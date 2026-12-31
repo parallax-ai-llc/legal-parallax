@@ -4,7 +4,8 @@ name: "Police Brutality & Excessive Force: A Cross-Jurisdictional Legal Analysis
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Civil Rights", "Constitutional Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/George_Perry_Floyd_Square_sign_May_25_2022.jpg/1280px-George_Perry_Floyd_Square_sign_May_25_2022.jpg"
+imageCredit: "Chad Davis, <a href=\"https://commons.wikimedia.org/wiki/File:George_Perry_Floyd_Square_sign_May_25_2022.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Police_brutality"
 lastUpdated: "2026-03-11"
@@ -121,6 +122,11 @@ Several states have enacted legislation limiting or eliminating qualified immuni
 | Pearson v. Callahan | 2009 | Courts may address qualified immunity in any order, need not decide whether constitutional violation occurred |
 | Kingsley v. Hendrickson | 2015 | Pretrial detainee excessive force claims require only objective unreasonableness, not subjective intent to harm |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court, which set the constitutional limits on police force in Tennessee v. Garner (1985) and Graham v. Connor (1989)." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which set the constitutional limits on police force in Tennessee v. Garner (1985) and Graham v. Connor (1989).<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Constitutional Foundation
@@ -216,6 +222,11 @@ Failure to meet these procedural requirements constitutes a separate and indepen
 | Rehbock v. Slovenia | 2000 | Excessive force during arrest (broken jaw) violated Article 3; burden shifts to government to provide plausible explanation when individual is injured in police custody |
 | Bouyid v. Belgium | 2015 | A single police slap to a detainee constitutes degrading treatment violating Article 3, regardless of limited physical impact |
 | Makaratzis v. Greece | 2004 | Unregulated police shooting during car chase violated Article 2; states must have adequate legal and administrative framework regulating use of lethal force |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU Charter of Fundamental Rights
 

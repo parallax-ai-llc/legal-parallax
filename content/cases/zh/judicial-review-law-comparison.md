@@ -4,7 +4,8 @@ name: "司法审查：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["宪法", "司法制度", "民主治理"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg"
+imageCredit: "Wei-Te Wong, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Judicial_review"
 lastUpdated: "2026-03-11"
@@ -73,9 +74,19 @@ lastUpdated: "2026-03-11"
 
 美国的司法审查并未在宪法中明文规定，而是由首席大法官约翰·马歇尔在Marbury v. Madison, 5 U.S. (1 Cranch) 137 (1803)案中确立为宪法原则。美国采用分散式司法审查制度：所有法院——联邦和州法院、初审和上诉法院——均可在审理的案件和争议范围内判断法律的合宪性，最高法院作为最终裁判者。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国联邦最高法院大楼" loading="lazy" />
+<figcaption>华盛顿特区的美国联邦最高法院。美国的司法审查为分散式，任何法院都可拒绝适用违宪法律。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Marbury v. Madison (1803)
 
 首席大法官马歇尔的意见确立了若干基础原则：宪法是最高法律；与宪法相抵触的立法行为无效；宣告法律为何物，断然是司法部门的职权和责任。该案起因于威廉·马伯里请求法院发出执行令强制国务卿詹姆斯·麦迪逊交付其法官委任状。马歇尔裁定，虽然马伯里有权获得委任状，但1789年《司法法》授予最高法院发出执行令的初审管辖权超越了宪法对法院初审管辖权的界定，从而通过宣告联邦法律的一部分无效确立了司法审查权。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/John_Marshall_by_Henry_Inman%2C_1832.jpg" alt="亨利·英曼所绘首席大法官约翰·马歇尔像（1832年）" loading="lazy" />
+<figcaption>撰写Marbury v. Madison案（1803年）判决的首席大法官约翰·马歇尔，亨利·英曼1832年绘。<span class="credit">Henry Inman, <a href="https://commons.wikimedia.org/wiki/File:John_Marshall_by_Henry_Inman,_1832.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 当事人资格与可裁判性
 
@@ -105,6 +116,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 联邦宪法法院（Bundesverfassungsgericht）于1951年根据《基本法》第93条和第94条设立。它分为两个审判庭，各有八名大法官，任期十二年不可连任。半数由联邦议院选举，半数由联邦参议院选举，均要求三分之二多数。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg" alt="卡尔斯鲁厄的德国联邦宪法法院" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院，自1951年起作为德国专门的宪法审判机关。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 程序
 
@@ -143,6 +159,11 @@ lastUpdated: "2026-03-11"
 - **活的文书原则：** 《公约》被解释为根据当今条件而活的文书（Tyrer v. United Kingdom, 1978）。
 - **示范判决程序：** 对于系统性或结构性问题，法院可发布示范判决，指出根本缺陷并要求采取一般性补救措施（Broniowski v. Poland, 2004）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院人权大厦" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 欧盟法院
 
 欧盟法院通过若干程序确保欧盟法律的统一解释和适用：
@@ -159,6 +180,11 @@ lastUpdated: "2026-03-11"
 - **直接效力：** 欧盟法创设个人可在国内法院行使的权利（Van Gend en Loos, Case 26/62, 1963）。
 - **优先性：** 欧盟法优先于与之冲突的国内法（Costa v. ENEL, Case 6/64, 1964）。
 - **国家责任：** 成员国可因违反欧盟法而承担损害赔偿责任（Francovich, Joined Cases C-6/90 and C-9/90, 1991）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="卢森堡的欧盟法院" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院（CJEU），负责审查欧盟法律文件的效力，并确立了欧盟法优先原则。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 法院之间的紧张关系
 

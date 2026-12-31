@@ -4,7 +4,8 @@ name: "競業禁止契約：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["労働法", "契約法", "競争法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Silicon_Valley%2C_facing_southward_towards_Downtown_San_Jose%2C_2014.jpg/1280px-Silicon_Valley%2C_facing_southward_towards_Downtown_San_Jose%2C_2014.jpg"
+imageCredit: "Coolcaesar, <a href=\"https://commons.wikimedia.org/wiki/File:Silicon_Valley,_facing_southward_towards_Downtown_San_Jose,_2014.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Non-compete_clause"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-11"
 | 補償 | 適切な補償（전직금지 보상）が提供されたか |
 | 公益 | 従業員の生計および市場競争への影響 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草洞の韓国大法院庁舎" loading="lazy" />
+<figcaption>ソウル瑞草洞にある韓国大法院（最高裁判所）の庁舎。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 補償要件
 
 韓国の従来の判例法は、強制執行可能性の条件として補償を一貫して求めていなかったが、2015年頃からの明確な司法上の傾向により、補償の有無が重要な要素となっている。裁判所は、適切な金銭的対価（전직금지 보상）のない競業禁止契約を、憲法第15条（헌법 제15조）により保護される従業員の職業選択の自由（직업선택의 자유）に対する不均衡な制限としてますます見なしている。一部の最近の下級審判決は補償の欠如を無効化の推定根拠として扱っている。
@@ -87,6 +93,11 @@ lastUpdated: "2026-03-11"
 
 2024年8月20日、Ryan LLC v. FTC (N.D. Tex.)における連邦地方裁判所は、FTCが実体的な競争規則を発行する権限を欠いており、同規則は恣意的かつ気まぐれであるとして、全国的に同規則を無効とした。第5巡回区控訴裁判所は2025年初頭にこの無効化を支持した。FTCは最高裁判所への審査請求を行うかどうか表明していない。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Federal_Trade_Commission_Building_3.jpg/1280px-Federal_Trade_Commission_Building_3.jpg" alt="ワシントンD.C.の連邦取引委員会ビル" loading="lazy" />
+<figcaption>ワシントンD.C.の連邦取引委員会（FTC）ビル。競業避止契約の大半を禁じたFTCの2024年規則は連邦裁判所で取り消された。<span class="credit">Kurt Kaiser, <a href="https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_3.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### ブルーペンシル法理
 
 米国の多数の州は「ブルーペンシル」法理を適用しており、裁判所が過度に広範な競業禁止を修正して執行可能にすること（期間、範囲、地理的範囲の修正）を認めている。少数の州（バージニア州やウィスコンシン州を含む）は「レッドペンシル」法理に従い、過度に広範な契約は全体として無効とされる。
@@ -106,6 +117,11 @@ lastUpdated: "2026-03-11"
 **最長期間（HGB第74a条第1項）：** 制限は雇用終了の日から2年を超えてはならない。
 
 **正当な利益（HGB第74a条第1項）：** 制限は使用者の正当な商業上の利益に資するものでなければならない。従業員の職業上の発展に対する不当な困難（unbillige Erschwerung des Fortkommens）を課す制限は無効とされ得る。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Bundesarbeitsgericht_DSC_3338_b.jpg/1280px-Bundesarbeitsgericht_DSC_3338_b.jpg" alt="エアフルトのドイツ連邦労働裁判所" loading="lazy" />
+<figcaption>従業員の競業避止に商法典第74条以下の補償規定を適用するエアフルトの連邦労働裁判所（Bundesarbeitsgericht）。<span class="credit">Alupus, <a href="https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht_DSC_3338_b.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 不履行の法的効果
 
@@ -141,6 +157,11 @@ EUは競業禁止契約を特に規律する指令または規則を採択して
 ### 労働者の自由移動
 
 他のEU加盟国での就業を制限する競業禁止契約はTFEU第45条（労働者の自由移動）と抵触する可能性がある。CJEUは雇用上の競業禁止の文脈でこの問題を直接扱っていないが、自由移動に対する制限は比例的であり正当な利益によって正当化されなければならないという一般原則が適用される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルク・キルヒベルク地区にある欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧州委員会の調査（2020年）
 

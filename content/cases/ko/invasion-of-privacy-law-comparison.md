@@ -4,7 +4,8 @@ name: "프라이버시 침해: 관할권 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["불법행위법", "프라이버시권", "개인정보 보호"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Louis_Brandeis_portrait%2C_1915.jpg/250px-Louis_Brandeis_portrait%2C_1915.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Louis_Brandeis_portrait,_1915.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Invasion_of_privacy"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-11"
 ### 헌법적 기반
 
 헌법 제17조는 "모든 국민은 사생활의 비밀과 자유를 침해받지 아니한다"고 규정한다. 제18조는 통신의 비밀을 보장한다. 헌법재판소는 이러한 조항을 확장적으로 해석하여 왔다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="헌법재판소" loading="lazy" />
+<figcaption>헌법 제10조와 제17조에서 개인정보자기결정권을 도출한 헌법재판소.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **지문 수집 결정(2005헌마513, 2005):** 헌법재판소는 "개인정보자기결정권"을 헌법적으로 보호되는 권리로 인정하면서, 주민등록증을 위한 의무적 지문 수집이 엄격한 비례성 심사를 요구한다고 판시하였다.
 
@@ -99,6 +105,11 @@ William Prosser의 1960년 체계화를 채택한 Restatement (Second) of Torts 
 
 **정보적 자기결정권(Recht auf informationelle Selbstbestimmung):** 인구조사 결정(Volkszählungsurteil, BVerfGE 65, 1, 1983년 12월 15일)에서 확립된 이 권리는 개인정보의 공개 및 사용을 결정할 개인의 권한을 보장한다. 연방헌법재판소는 인격의 자유로운 발현이 개인정보의 무제한적 수집, 저장, 사용 및 전달에 대한 보호를 요구한다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG" alt="카를스루에의 독일 연방헌법재판소" loading="lazy" />
+<figcaption>1983년 인구조사 판결에서 정보자기결정권을 확립한 연방헌법재판소.<span class="credit">Guido Radig at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **정보기술 시스템의 기밀성 및 무결성에 대한 권리(Grundrecht auf Gewährleistung der Vertraulichkeit und Integrität informationstechnischer Systeme):** 연방트로이목마 결정(BVerfGE 120, 274, 2008년 2월 27일)에서 확립된 이 "컴퓨터 기본권"은 개인 정보기술 시스템에 대한 국가의 침투로부터 보호한다.
 
 ### 불법행위 보호
@@ -128,6 +139,11 @@ ECHR 제8조는 사생활과 가정생활, 주거 및 통신에 대한 존중권
 2018년 5월 25일부터 적용되는 규정(EU) 2016/679는 EU 및 EEA 전역에 걸쳐 포괄적인 개인정보 보호 규칙을 수립한다. 주요 조항은 다음과 같다:
 
 **제5조 -- 원칙:** 적법성, 공정성, 투명성; 목적 제한; 데이터 최소화; 정확성; 저장 제한; 무결성 및 기밀성; 책임성.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>GDPR의 최종 해석 기관인 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **제17조 -- 삭제권:** CJEU의 Google Spain SL v. AEPD(C-131/12, 2014) 결정에 기반한 "잊힐 권리"로서, 법원은 검색엔진 운영자가 처리 목적에 비추어 부적절하거나 관련 없거나 과도한 결과를 삭제하여야 한다고 판시하였다.
 

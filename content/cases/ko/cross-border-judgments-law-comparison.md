@@ -4,7 +4,8 @@ name: "국경 간 판결: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["국제법", "민사소송법", "국제사법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg"
+imageCredit: "FrDr, <a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Enforcement_of_foreign_judgments"
 lastUpdated: "2026-03-11"
@@ -49,6 +50,11 @@ lastUpdated: "2026-03-11"
 
 대법원의 2015다207747 판결(2017년 6월 29일)은 상호보증 요건을 명확히 하여, 상호보증은 외국 관할권의 일반적 승인 조건에 의해 평가되어야 하며, 동일한 절차적 메커니즘을 요구하지 않는다고 판시하였다. 대법원은 외국 관할권의 요건이 한국의 요건보다 실질적으로 더 부담되지 않는지를 살피는 유연한 접근 방식을 채택하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울의 대법원 청사" loading="lazy" />
+<figcaption>대법원은 2015다207747 판결(2017)에서 민사소송법 제217조의 상호보증 요건에 대해 유연한 접근을 취했다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 접근 방식 요약
 
 | 요건 | 한국의 적용 |
@@ -80,6 +86,11 @@ UFCMJRA는 최종적이고, 확정적이며, 집행 가능한 외국 금전 판�
 ### Hilton v. Guyot(1895)
 
 대법원의 Hilton v. Guyot, 159 U.S. 113(1895) 판결은 상호보증 요건을 포함하는 외국 판결 승인의 보통법 체계를 확립하였다. 그러나 UFMJRA와 UFCMJRA는 이를 채택한 주에서 Hilton을 대체로 대체하여, 상호보증 요건을 폐지하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>미국 연방대법원은 Hilton v. Guyot(1895) 판결에서 상호주의 요건을 포함한 외국판결 승인의 보통법상 틀을 세웠다.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 해외에서의 미국 판결
 
@@ -115,6 +126,11 @@ ZPO 제328조 제1항은 비EU 외국 판결의 승인을 위한 다섯 가지 �
 
 독일 법원은 미국의 징벌적 손해배상 판결이 보상적 손해배상을 초과하는 범위에서 독일 공서양속(ordre public)에 반한다고 일관되게 판시하였다. 연방대법원(BGH)은 1992년 6월 4일 판결(IX ZR 149/91)에서 이 원칙을 확립하여, 미국 손해배상 판결의 징벌적 부분은 ZPO 제328조 제1항 제4호에 따라 승인될 수 없다고 판시하였다. 그러나 BGH는 그러한 판결의 보상적 부분은 승인하였다. 보다 최근의 판결은 이 입장을 정교화하여, 억제적 기능을 수행하는 손해배상의 일부 구성요소가 독일법과 양립할 수 있음을 인정하였으며, 특히 독일법 자체가 특정 영역에서 징벌적 요소를 도입한 바 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="카를스루에의 연방대법원(Bundesgerichtshof)" loading="lazy" />
+<figcaption>연방대법원(BGH)은 1992년 6월 4일 결정(IX ZR 149/91)에서 미국 손해배상 판결 중 징벌적 부분은 독일 공서에 반한다며 승인을 거부했다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 브뤼셀 I 개정(EU 판결)
 
 EU 내에서 규정(EU) No 1215/2012(브뤼셀 I 개정)는 판결 승인 및 집행을 근본적으로 변환하였다. 2015년 1월 10일 발효된 이 규정은 다른 EU 회원국 판결에 대한 집행선언(exequatur) 절차를 폐지하였다. 한 회원국에서 내려진 판결이 해당 국가에서 집행 가능한 경우 다른 회원국에서 집행선언을 요하지 않고 집행 가능하다(제39조). 승인 거부 사유는 제한적이며 본안 심사를 포함할 수 없다(제45~46조).
@@ -149,6 +165,11 @@ EU 내에서 규정(EU) No 1215/2012(브뤼셀 I 개정)는 판결 승인 및 �
 ### 유럽인권재판소 판례
 
 유럽인권재판소는 ECHR 제6조 제1항에 따라 국경 간 판결 집행을 다루었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 재판소는 Hornsby v. Greece(1997) 판결에서 제6조 제1항의 재판청구권에 판결의 집행이 포함된다고 판시했다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Hornsby v. Greece(Application No. 18357/91, 1997년 3월 19일 판결):** 재판소는 제6조 제1항에 따른 재판받을 권리가 판결의 집행에 대한 권리를 포함한다고 판시하였다. 국가가 확정된 국내 판결을 집행하지 않는 것은 제6조 위반을 구성한다.
 

@@ -4,7 +4,8 @@ name: "Regulación de Precios Algorítmicos: Comparación Interjurisdiccional"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Análisis Jurídico", "Derecho Comparado", "Derecho de la Competencia"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Store_Electronic_Systems_S-tag_Electronic_Shelf_Label.JPG/1280px-Store_Electronic_Systems_S-tag_Electronic_Shelf_Label.JPG"
+imageCredit: "Fdzevbez55, <a href=\"https://commons.wikimedia.org/wiki/File:Store_Electronic_Systems_S-tag_Electronic_Shelf_Label.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dynamic_pricing"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ La fijación algorítmica de precios -- el uso de sistemas automatizados para es
 
 Corea del Sur regula la fijación algorítmica de precios a través de marcos superpuestos de competencia, protección del consumidor y comercio electrónico:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="La Comisión de Comercio Justo de Corea en el Complejo Gubernamental de Sejong." loading="lazy" />
+<figcaption>La Comisión de Comercio Justo de Corea en el Complejo Gubernamental de Sejong.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - **Ley de Regulación de Monopolios y Comercio Justo (독점규제 및 공정거래에 관한 법률, Ley de Comercio Justo):** El Artículo 19 prohíbe las "prácticas concertadas injustas" (부당한 공동행위), incluyendo acuerdos para fijar, mantener o cambiar precios. La KFTC ha interpretado "acuerdo" ampliamente para abarcar la coordinación tácita facilitada por herramientas algorítmicas de fijación de precios. El Artículo 23 prohíbe las "prácticas comerciales injustas" incluyendo la fijación discriminatoria de precios sin justificación razonable y la explotación de posiciones negociadoras superiores a través de fijación de precios algorítmicamente optimizada.
 
 - **Ley de Regulación de Términos y Condiciones (약관의 규제에 관한 법률):** El Artículo 6 invalida los términos estándar injustos, que los tribunales han aplicado a términos opacos de fijación algorítmica de precios en contratos de plataformas en línea. Cuando los términos de una plataforma reservan el derecho de cambiar precios algorítmicamente sin criterios claros, los tribunales han considerado dichos términos irrazonablemente desventajosos para los consumidores.
@@ -51,6 +57,11 @@ Corea del Sur regula la fijación algorítmica de precios a través de marcos su
 
 Estados Unidos se basa en estatutos antimonopolio centenarios para abordar la fijación algorítmica de precios, complementados por la autoridad de protección del consumidor de la FTC:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg" alt="El edificio Robert F. Kennedy del Departamento de Justicia en Washington D. C., sede de su División Antimonopolio." loading="lazy" />
+<figcaption>El edificio Robert F. Kennedy del Departamento de Justicia en Washington D. C., sede de su División Antimonopolio.<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 - **Sherman Antitrust Act § 1 (15 U.S.C. § 1):** Prohíbe "todo contrato, combinación... o conspiración, en restricción del comercio." El DOJ ha adoptado la posición de que los acuerdos implementados a través de algoritmos de fijación de precios no son menos ilegales que los acuerdos implementados mediante apretones de manos. La cuestión legal central es si el paralelismo algorítmico -- donde empresas competidoras utilizan algoritmos de fijación de precios similares que convergen en precios supracompetitivos -- constituye un "acuerdo" o meramente paralelismo consciente lícito. La acción penal del DOJ de 2023 contra RealPage representa la primera acción federal importante de aplicación dirigida directamente a la teoría de colusión algorítmica.
 
 - **FTC Act § 5 (15 U.S.C. § 45):** La autoridad de la FTC sobre "actos o prácticas injustos o engañosos" alcanza las prácticas algorítmicas de fijación de precios que son engañosas (por ejemplo, señales falsas de escasez, temporizadores de cuenta regresiva falsos que impulsan precios de urgencia) o injustas (por ejemplo, fijación discriminatoria de precios que explota vulnerabilidades del consumidor).
@@ -67,6 +78,11 @@ Estados Unidos se basa en estatutos antimonopolio centenarios para abordar la fi
 
 Alemania ha desarrollado uno de los enfoques regulatorios más sofisticados para la fijación algorítmica de precios a través de su marco reforzado de derecho de la competencia y su activa agencia de aplicación:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Bundeskartellamt_in_Bonn_Haus_1.jpg/1280px-Bundeskartellamt_in_Bonn_Haus_1.jpg" alt="La Oficina Federal de Cárteles de Alemania (Bundeskartellamt) en Bonn." loading="lazy" />
+<figcaption>La Oficina Federal de Cárteles de Alemania (Bundeskartellamt) en Bonn.<span class="credit">Tefo, <a href="https://commons.wikimedia.org/wiki/File:Bundeskartellamt_in_Bonn_Haus_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 - **Ley contra las Restricciones de la Competencia (Gesetz gegen Wettbewerbsbeschränkungen, GWB):** La 10ª Enmienda (GWB Digitalization Act, vigente desde el 19 de enero de 2021) introdujo varias disposiciones directamente relevantes para la fijación algorítmica de precios, incluyendo el GWB § 19a, una disposición innovadora que faculta a la Bundeskartellamt para designar empresas de "importancia primordial para la competencia en todos los mercados" e imponer obligaciones de comportamiento específicas, incluyendo prohibiciones de autopreferencia en algoritmos de fijación de precios.
 
 - **Ordenanza de Indicación de Precios (Preisangabenverordnung, PAngV):** Requiere divulgación transparente de precios para bienes y servicios. Las enmiendas de 2022 requieren que cuando los precios hayan sido reducidos, el "precio más bajo en los últimos 30 días" debe mostrarse junto al precio reducido (implementando la Directiva Omnibus 2019/2161). Esto se dirige directamente a las prácticas algorítmicas de inflar precios antes de "descontarlos."
@@ -82,6 +98,11 @@ Alemania ha desarrollado uno de los enfoques regulatorios más sofisticados para
 ### Marco Legislativo de la UE
 
 - **TFUE Artículo 101 (Prácticas Concertadas):** La Comisión Europea ha señalado que la colusión algorítmica cae dentro de la prohibición del Artículo 101. La Comisaria Vestager declaró en 2017 que "las empresas no pueden escapar de la responsabilidad por colusión escondiéndose detrás de un programa informático."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="El edificio Berlaymont en Bruselas, sede de la Comisión Europea." loading="lazy" />
+<figcaption>El edificio Berlaymont en Bruselas, sede de la Comisión Europea.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - **Ley de Mercados Digitales (Reglamento (UE) 2022/1925):** El Artículo 6(1)(a) prohíbe a los gatekeepers designados usar datos no públicos de usuarios empresariales (incluyendo datos de precios) para competir contra dichos usuarios empresariales. El Artículo 5(3) prohíbe a los gatekeepers imponer obligaciones de paridad de precios a usuarios empresariales.
 

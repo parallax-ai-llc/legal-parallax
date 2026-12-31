@@ -4,7 +4,8 @@ name: "囚犯权利：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑事诉讼", "人权法", "矫正政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Eastern_state_penitentiary09.JPG/1280px-Eastern_state_penitentiary09.JPG"
+imageCredit: "Davidt8, <a href=\"https://commons.wikimedia.org/wiki/File:Eastern_state_penitentiary09.JPG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prisoners%27_rights"
 lastUpdated: "2026-03-11"
@@ -65,6 +66,11 @@ lastUpdated: "2026-03-11"
 - 就系统性问题向法务部提出建议
 - 发布关于拘留条件的报告
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/National_Human_Rights_Commission_of_Korea.jpg/1280px-National_Human_Rights_Commission_of_Korea.jpg" alt="负责调查羁押设施的韩国国家人权委员会。" loading="lazy" />
+<figcaption>负责调查羁押设施的韩国国家人权委员会。<span class="credit">EllalineSeoul, <a href="https://commons.wikimedia.org/wiki/File:National_Human_Rights_Commission_of_Korea.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 自2007年以来，国家人权委员会已调查超过15,000件收容者投诉，并就过度拥挤、医疗保健质量、使用约束器具、单独监禁以及保护弱势群体等问题发布了大量建议。
 
 ## 美国
@@ -76,6 +82,11 @@ lastUpdated: "2026-03-11"
 ### 第八修正案——拘留条件
 
 **Estelle v. Gamble, 429 U.S. 97 (1976)：** 最高法院裁定，对囚犯严重医疗需求的故意漠视构成残忍和异常惩罚，确立了监狱中的医疗保健权。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="位于华盛顿特区的美国联邦最高法院大楼。" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦最高法院大楼。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Farmer v. Brennan, 511 U.S. 825 (1994)：** 法院裁定，当监狱官员对收容者面临严重伤害的实质性风险故意漠视时，包括来自其他收容者暴力的风险，即违反了第八修正案。
 
@@ -114,6 +125,11 @@ PLRA对囚犯诉讼施加了重大障碍：
 ### 宪法基础
 
 **BVerfGE 33, 1 (1972)——囚犯权利判决：** 法院确立了这一基本原则：收容者保留除被监禁目的必然限制之外的所有基本权利。限制必须由法律（而非仅凭行政法规）施加，并必须满足比例原则。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院。<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **BVerfGE 40, 276 (1975)——法律保留：** 法院裁定，对囚犯基本权利的限制需要正式的法律依据（Gesetzesvorbehalt），而非仅凭内部监狱规章。这一判决促使1976年颁布了《联邦监狱法》（Strafvollzugsgesetz）。
 
@@ -155,6 +171,11 @@ PLRA对囚犯诉讼施加了重大障碍：
 ### 《欧洲人权公约》第3条——拘留条件
 
 欧洲人权法院第3条关于监狱条件的判例法属于其最丰富的领域之一：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Muršić v. Croatia [GC], Application No. 7334/13, 2016年10月20日判决：** 大审判庭确立了每名被拘留者最低3平方米地面面积的个人空间是第3条评估的相关标准。当个人空间低于3平方米时，产生违反的强烈推定，该推定只能通过证明空间减少是短期的、偶尔的和轻微的，且伴有牢房外充分的行动自由和适当的活动来推翻。
 

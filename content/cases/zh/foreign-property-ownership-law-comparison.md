@@ -4,7 +4,8 @@ name: "外国人财产所有权：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["财产法", "国际法", "投资法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Seongsan%2C_Jeju_Island.jpg/1280px-Seongsan%2C_Jeju_Island.jpg"
+imageCredit: "Bernard Gagnon, <a href=\"https://commons.wikimedia.org/wiki/File:Seongsan,_Jeju_Island.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_ownership"
 lastUpdated: "2026-03-11"
@@ -90,6 +91,11 @@ lastUpdated: "2026-03-11"
 
 2023年5月8日签署成法的佛罗里达州参议院法案264代表了对美国传统开放方式的重大偏离。该法禁止中国、俄罗斯、伊朗、朝鲜、古巴、委内瑞拉和叙利亚公民（以及在这些国家设立或由其人员控制的实体）在军事设施、关键基础设施设施和其他指定区域10英里范围内购买不动产。中国公民还被额外限制在佛罗里达州任何地方购买农业用地以及在特定区域购买住宅物业。该法因宪法平等保护问题面临法律挑战，联邦诉讼仍在进行中。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Tallahassee_-_Florida_State_Capitol_-_20220627114720.jpg/1280px-Tallahassee_-_Florida_State_Capitol_-_20220627114720.jpg" alt="塔拉哈西的佛罗里达州议会大厦；2023年SB 264限制&quot;受关注国家&quot;国民购买土地" loading="lazy" />
+<figcaption>塔拉哈西的佛罗里达州议会大厦；2023年SB 264限制&quot;受关注国家&quot;国民购买土地<span class="credit">Riis2602, <a href="https://commons.wikimedia.org/wiki/File:Tallahassee_-_Florida_State_Capitol_-_20220627114720.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -117,6 +123,11 @@ lastUpdated: "2026-03-11"
 ### 资本自由流动（TFEU第63条）
 
 TFEU第63条是管辖外国人财产所有权的欧盟基础条款："在本章规定的框架内，禁止成员国之间以及成员国与第三国之间的一切资本流动限制。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="位于卢森堡的欧盟法院" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 欧盟法院一贯认定该条款涵盖在另一成员国取得不动产的权利：
 

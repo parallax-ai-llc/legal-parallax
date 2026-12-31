@@ -4,7 +4,8 @@ name: "証人妨害：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "裁判手続", "司法の健全性"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG"
+imageCredit: "Adrian Grycuk, <a href=\"https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en\">CC BY-SA 3.0 pl</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Witness_tampering"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ lastUpdated: "2026-03-11"
 
 **元情報機関長官の戒厳令事件（2025年〜2026年）：** 戒厳令への関与の申立てに関連する手続において、元情報機関高官は、証人威嚇および証拠隠滅が考慮された罪状のひとつとなる逮捕審問に直面した。この事件は国家安全保障と政治的に機微な訴追における証人保護との交差を浮き彫りにした。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの韓国大法院" loading="lazy" />
+<figcaption>刑法上の偽証・偽証教唆・証拠隠滅事件の最終審を担う韓国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### 法的枠組み
@@ -90,6 +96,11 @@ lastUpdated: "2026-03-11"
 
 **United States v. Tyler（第3巡回区）：** 被告人が証人妨害犯罪を行った時点で連邦の捜査が進行中であったことの証明は政府に要求されないことを確認し、第1512条の予防的機能をさらに補強した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="米国連邦最高裁判所の庁舎" loading="lazy" />
+<figcaption>2005年にアーサー・アンダーセンの司法妨害の有罪判決を全員一致で破棄した米国連邦最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 証人保安プログラム（WITSEC）
 
 1970年組織犯罪統制法により設立され米国連邦保安官局により管理されるWITSECは、報復の脅威に直面する証人に対する包括的な保護を提供する。同プログラムには身元変更、転居、住居支援、医療、就業支援が含まれる。最近の報告によると、創設以来19,000人以上の証人および家族が同プログラムの下で保護されてきた。WITSECは組織犯罪およびテロリズムの訴追において特に重要な役割を果たしてきた。
@@ -99,6 +110,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツ法は単一の専用法令ではなく、刑法典（Strafgesetzbuch, StGB）の複数の規定を通じて証人妨害に対処している。関連規定は第10章（無宣誓の虚偽供述および偽証）および第21章（刑罰の妨害）に属する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Karlsruhe_BGH_2.jpg/1280px-Karlsruhe_BGH_2.jpg" alt="カールスルーエのドイツ連邦通常裁判所(BGH)" loading="lazy" />
+<figcaption>処罰妨害(Strafvereitelung)や虚偽証言事件の最上級刑事上告審であるカールスルーエの連邦通常裁判所(BGH)。<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_BGH_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 第258条：司法妨害（Strafvereitelung）
 
@@ -157,6 +173,11 @@ StPO第112条第2項第3号に基づき、被告人の行為が証拠改ざん�
 **Schatschaschwili v. Germany (2015、大法廷)：** 裁判所はAl-Khawaja枠組みをさらに発展させ、裁判所は以下を評価しなければならないと明確にした：(1) 証人が出廷しなかったことの正当な理由があったか、(2) 不在の証人の証拠が有罪判決の唯一のまたは決定的な根拠であったか、(3) 弁護側が被った不利益を補償するための十分な対抗的均衡要素があったか。
 
 **Kaste and Mathisen v. Norway (2006)：** 裁判所は十分な対抗的均衡の保障なしに匿名証人の証言が使用された場合の第6条違反を認定し、証人保護措置が弁護権を不均衡に侵害してはならないことを補強した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>Doorson事件、Al-Khawaja事件、Schatschaschwili事件で匿名証人と不出頭証人に関する基準を示した欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU指令2012/29/EU：被害者の権利指令
 

@@ -4,7 +4,8 @@ name: "特別支援教育：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["教育法", "障害者の権利", "児童福祉"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Reading_Braille.jpg/1280px-Reading_Braille.jpg"
+imageCredit: "Stefan Malmesjö, <a href=\"https://commons.wikimedia.org/wiki/File:Reading_Braille.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Special_education"
 lastUpdated: "2026-03-11"
@@ -72,6 +73,11 @@ lastUpdated: "2026-03-11"
 
 米国は、連邦法令のネットワークを通じて、世界で最も包括的かつ最も訴訟が提起されている特別支援教育の枠組みを提供している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="ワシントンD.C.の米国連邦最高裁判所。Board of Education v. Rowley(1982年)とEndrew F. v. Douglas County(2017年)はIDEAの「無償の適切な公教育」の基準を示した。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。Board of Education v. Rowley(1982年)とEndrew F. v. Douglas County(2017年)はIDEAの「無償の適切な公教育」の基準を示した。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **障害者教育法（IDEA、20 U.S.C. §§1400-1482）：** 1975年に全障害児教育法（P.L. 94-142）として制定されたIDEAは、出生から21歳までのすべての障害児に対する無償かつ適切な公教育（FAPE）を保障している。
 
 **リハビリテーション法第504条（29 U.S.C. §794）：** 学校を含む連邦資金受給プログラムにおける障害差別を禁止している。IDEAの対象とならない生徒は第504条計画に基づく配慮を受けることができる。
@@ -117,6 +123,11 @@ IDEA Part Bは、障害児教育の超過費用の40パーセントを賄うこ�
 ### 法的枠組み
 
 ドイツにおける特別支援教育は、主として基本法の教育権限を州に配分する規定（第70条）の下、州の権限事項である。16の州はそれぞれ独自の学校法で特別支援教育を規律しており、アプローチに大きなばらつきを生じさせている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Mansfeld-F%C3%B6rderschule_Fassade.jpg/1280px-Mansfeld-F%C3%B6rderschule_Fassade.jpg" alt="特別な支援を要する多くの生徒が今も分離教育を受けるドイツの特別支援学校(Förderschule)。" loading="lazy" />
+<figcaption>特別な支援を要する多くの生徒が今も分離教育を受けるドイツの特別支援学校(Förderschule)。<span class="credit">Nakonana, <a href="https://commons.wikimedia.org/wiki/File:Mansfeld-F%C3%B6rderschule_Fassade.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### CRPD以前の制度：支援学校（Förderschulen）
 

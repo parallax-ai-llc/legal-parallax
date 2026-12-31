@@ -4,7 +4,8 @@ name: "Höhere Gewalt: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Vertragsrecht", "Internationaler Handel", "Zivilrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Oroton_Store_Temporarily_Closed_sign_during_the_COVID-19_pandemic_in_Indooroopilly_Shopping_Centre%2C_Australia%2C_March_2020.jpg/1280px-Oroton_Store_Temporarily_Closed_sign_during_the_COVID-19_pandemic_in_Indooroopilly_Shopping_Centre%2C_Australia%2C_March_2020.jpg"
+imageCredit: "Kgbo, <a href=\"https://commons.wikimedia.org/wiki/File:Oroton_Store_Temporarily_Closed_sign_during_the_COVID-19_pandemic_in_Indooroopilly_Shopping_Centre,_Australia,_March_2020.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Force_majeure"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ Koreanische Gerichte haben eine restriktive Auslegung der höheren Gewalt entwic
 ### COVID-19-Rechtsprechung
 
 Die COVID-19-Pandemie stellte die südkoreanische Force-Majeure-Lehre auf eine harte Probe. Das Zentrale Bezirksgericht Seoul und andere untergeordnete Gerichte beurteilten zahlreiche Fälle im Zusammenhang mit gewerblichen Mietstreitigkeiten, Veranstaltungsabsagen und Nichterfüllung von Lieferverträgen. In mehreren bedeutenden Entscheidungen entschieden Gerichte, dass staatliche Anordnungen zur sozialen Distanzierung und zwangsweise Geschäftsschließungsanordnungen als höhere Gewalt oder analoge Gründe für Mietminderung nach Artikel 628 des Zivilgesetzbuchs (Mietminderung bei teilweiser Nutzungsunmöglichkeit) qualifizierten. Die Nationalversammlung erließ zudem vorübergehende Gesetze zur Mietminderungsmediation und zur Streitbeilegung zwischen Vermietern und Mietern während der Pandemiezeit.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Der Oberste Gerichtshof Koreas in Seoul-Seocho" loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas in Seoul-Seocho<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Geschäftspraxis
 
@@ -96,6 +102,11 @@ Deutschland bietet einen umfassenden gesetzlichen Rahmen für höhere Gewalt dur
 ### COVID-19-Anwendung
 
 Deutsche Gerichte haben § 313 BGB umfangreich auf pandemiebezogene Streitigkeiten angewandt. Der Bundesgerichtshof erließ am 12. Januar 2022 ein wegweisendes Urteil (XII ZR 8/21), in dem er feststellte, dass staatlich angeordnete Geschäftsschließungen während der COVID-19-Pandemie eine Störung der Geschäftsgrundlage für gewerbliche Mietverträge darstellten, was Mieter berechtigte, eine Mietanpassung nach § 313 BGB zu verlangen. Der Gerichtshof etablierte einen Rahmen, der eine einzelfallabhängige Beurteilung des Umfangs der Geschäftsstörung, der Inanspruchnahme staatlicher Finanzhilfen durch den Mieter und des tatsächlichen Umsatzverlustes, der auf die Schließungsanordnung zurückzuführen ist, erfordert.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Der Bundesgerichtshof in Karlsruhe" loading="lazy" />
+<figcaption>Der Bundesgerichtshof in Karlsruhe<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Höhere Gewalt in spezifischer Gesetzgebung
 

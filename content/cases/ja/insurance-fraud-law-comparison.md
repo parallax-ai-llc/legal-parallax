@@ -4,7 +4,8 @@ name: "保険詐欺：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "保険法", "金融犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Verkehrsunfall1.jpg/500px-Verkehrsunfall1.jpg"
+imageCredit: "Stefan Lampert, <a href=\"https://commons.wikimedia.org/wiki/File:Verkehrsunfall1.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Insurance_fraud"
 lastUpdated: "2026-03-11"
@@ -117,6 +118,11 @@ lastUpdated: "2026-03-11"
 
 米国司法省、FBI、および保健福祉省監察総監室が連邦保険詐欺法を共同で執行している。年次の医療詐欺・不正防止プログラムは数十億ドルを回収しており、2023会計年度だけで22億ドルを超えた。州レベルの法執行は、州司法長官と専門の保険詐欺局によって行われている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1280px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg" alt="FBI本部J・エドガー・フーヴァー・ビル" loading="lazy" />
+<figcaption>ワシントンD.C.のFBI本部。FBIは司法省、保健福祉省監察総監室（HHS-OIG）とともに連邦の保険・医療詐欺法を執行する。<span class="credit">ajay_suresh, <a href="https://commons.wikimedia.org/wiki/File:FBI_Headquarters_-_J._Edgar_Hoover_Building_(53840035941).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -208,6 +214,11 @@ ECHRは保険詐欺を直接扱っていないが、その規定は、欧州評�
 - **OLAF（欧州不正対策局）：** EU機関内の詐欺、汚職、重大な非違行為を調査し、EU予算に影響を及ぼす詐欺に関して各国当局と連携する。
 - **EPPO（欧州検察庁）：** 規則（EU）2017/1939により設立されたEPPOは、参加加盟国においてEUの財政的利益に対する犯罪（詐欺を含む）を捜査・訴追する権限を有する。
 - **EIOPA（欧州保険・企業年金監督局）：** 主に規制機関であり刑事執行機関ではないが、EIOPAは加盟国間の監督活動を調整し、保険セクターの健全性に関する警告、勧告、ガイドラインを発出することができる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg" alt="ハーグのユーロポール本部" loading="lazy" />
+<figcaption>詐欺を含む重大・組織犯罪に対するEUの法執行協力機関、ハーグのユーロポール本部。<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_931.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 詐欺訴追に関連するECHRの重要判例
 

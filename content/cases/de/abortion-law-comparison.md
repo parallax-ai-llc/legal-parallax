@@ -4,7 +4,8 @@ name: "Schwangerschaftsabbruch: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafrecht", "Reproduktive Rechte", "Verfassungsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Protests_in_front_of_SCOTUS_after_Dobbs_-_2022-06-24.jpg/1280px-Protests_in_front_of_SCOTUS_after_Dobbs_-_2022-06-24.jpg"
+imageCredit: "John Brighenti, <a href=\"https://commons.wikimedia.org/wiki/File:Protests_in_front_of_SCOTUS_after_Dobbs_-_2022-06-24.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abortion_law"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ Südkoreas Abtreibungsrecht durchlief zwischen 2019 und 2021 eine grundlegende T
 - **Artikel 270 (Schwangerschaftsabbruch durch Arzt):** Ein Arzt, eine Hebamme, ein Apotheker oder eine ähnliche medizinische Fachkraft, die einen Schwangerschaftsabbruch mit Einwilligung der Frau durchführte, wurde mit Freiheitsstrafe bis zu zwei Jahren bestraft. Zusätzlich konnte die Approbation der medizinischen Fachkraft für bis zu sieben Jahre ausgesetzt werden.
 
 Das **Mother and Child Health Act** (모자보건법, 1973) sah enge Ausnahmen vor, die einen Schwangerschaftsabbruch in folgenden Fällen erlaubten: (1) Erb- oder übertragbare Krankheit eines Elternteils; (2) Vergewaltigung oder Inzest; (3) ernsthafte Gefährdung der Gesundheit der Mutter; und (4) Schwangerschaft, die rechtlich oder ethisch nicht vertretbar wäre. In der Praxis wurden diese Ausnahmen jedoch eng ausgelegt, und illegale Schwangerschaftsabbrüche waren weit verbreitet -- schätzungsweise 169.000 jährlich laut Regierungsdaten (2011).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="Das Verfassungsgericht der Republik Korea in Jongno-gu, Seoul." loading="lazy" />
+<figcaption>Das Verfassungsgericht der Republik Korea in Jongno-gu, Seoul.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### Entscheidung des Verfassungsgerichts (2019)
 
@@ -73,6 +79,11 @@ Südkoreas Abtreibungsgeschichte ist mit seiner Bevölkerungskontrollpolitik ver
 ### Rechtsrahmen
 
 Die Rechtslandschaft des Schwangerschaftsabbruchs in den Vereinigten Staaten wurde am **24. Juni 2022** grundlegend umstrukturiert, als der Supreme Court seine Entscheidung in **Dobbs v. Jackson Women's Health Organization** (597 U.S. 215) erließ. Richter Samuel Alito schrieb für die 6:3-Mehrheit, dass die Verfassung kein Recht auf Abtreibung verleihe, und hob damit sowohl **Roe v. Wade** (410 U.S. 113, 1973) als auch **Planned Parenthood of Southeastern Pennsylvania v. Casey** (505 U.S. 833, 1992) auf. Die Entscheidung überließ die Abtreibungsregulierung vollständig dem politischen Prozess auf Landesebene.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Protest_against_Supreme_Court_overturning_Roe_v_Wade_%2852048893903%29.jpg/1280px-Protest_against_Supreme_Court_overturning_Roe_v_Wade_%2852048893903%29.jpg" alt="Protest für das Recht auf Abtreibung in St. Paul, Minnesota, nachdem der Supreme Court 2022 Roe v. Wade aufgehoben hatte." loading="lazy" />
+<figcaption>Protest für das Recht auf Abtreibung in St. Paul, Minnesota, nachdem der Supreme Court 2022 Roe v. Wade aufgehoben hatte.<span class="credit">Fibonacci Blue from Minnesota, USA, <a href="https://commons.wikimedia.org/wiki/File:Protest_against_Supreme_Court_overturning_Roe_v_Wade_(52048893903).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### Rahmen vor Dobbs
 
@@ -120,6 +131,11 @@ Obwohl Dobbs das verfassungsrechtliche Bundesrecht abschaffte, bleiben mehrere B
 ### Rechtsrahmen
 
 Deutschland unterhält einen der unverwechselbarsten regulatorischen Ansätze zum Schwangerschaftsabbruch weltweit: Der Schwangerschaftsabbruch ist formell eine Straftat, wird aber unter bestimmten Voraussetzungen straffrei gestellt. Dieser paradoxe Rahmen -- als "rechtswidrig aber straffrei" beschrieben -- ergibt sich aus dem Zusammenspiel des Strafgesetzbuches (StGB) und des Schwangerschaftskonfliktgesetzes (SchKG).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Bibliothek und Sitzungssaal des Bundesverfassungsgerichts in Karlsruhe." loading="lazy" />
+<figcaption>Bibliothek und Sitzungssaal des Bundesverfassungsgerichts in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **§ 218 StGB (Schwangerschaftsabbruch):** Absatz 1 bestimmt, dass wer eine Schwangerschaft abbricht, mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft wird. In besonders schweren Fällen erhöht sich die Strafe auf bis zu fünf Jahre Freiheitsstrafe. Die schwangere Frau selbst wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft.
 
@@ -174,6 +190,11 @@ Im November 2024 unterstützten **328 Bundestagsabgeordnete** einen fraktionsüb
 ### Europäische Menschenrechtskonvention
 
 Der Europäische Gerichtshof für Menschenrechte (EGMR) hat den Schwangerschaftsabbruch in einer Reihe wegweisender Entscheidungen behandelt, sich aber konsequent geweigert, ein autonomes Recht auf Abtreibung nach der Konvention anzuerkennen. Der Ansatz des Gerichtshofs beruht auf der Doktrin des **Ermessensspielraums** (margin of appreciation), die den Mitgliedstaaten einen weiten Spielraum bei der Abwägung der Rechte der schwangeren Frau gegen Interessen am Schutz potenziellen Lebens einräumt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg." loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Zentrale EGMR-Entscheidungen
 

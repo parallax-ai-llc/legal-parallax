@@ -4,7 +4,8 @@ name: "Cyberkriminalität: Rechtsvergleichende Analyse"
 date: "2025-03-01"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Strafrecht", "Technologierecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Telegram_app_icon_on_smartphone_screen_%28perspective_render%29_%2849896396508%29.jpg/1280px-Telegram_app_icon_on_smartphone_screen_%28perspective_render%29_%2849896396508%29.jpg"
+imageCredit: "Yuri Samoilov, <a href=\"https://commons.wikimedia.org/wiki/File:Telegram_app_icon_on_smartphone_screen_(perspective_render)_(49896396508).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cybercrime"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ Wesentliche Bestimmungen des Network Act umfassen:
 ### Deepfake- und KI-bezogene Kriminalität
 
 Südkorea hat eine aggressive Haltung gegenüber Deepfake-Kriminalität eingenommen. Im September 2024 änderte die Nationalversammlung das Act on Special Cases Concerning the Punishment of Sexual Crimes, um speziell KI-generierte Deepfake-Pornografie zu adressieren:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="Nationalversammlungsgebäude in Yeouido, Seoul" loading="lazy" />
+<figcaption>Im September 2024 änderte die Nationalversammlung das Sondergesetz über Sexualdelikte, um KI-generierte Deepfake-Pornografie zu erfassen.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **Erstellung oder Verbreitung** von Deepfake-Sexualinhalten: bis zu sieben Jahre Freiheitsstrafe.
 - **Besitz oder Anschauen** solcher Inhalte: bis zu drei Jahre Freiheitsstrafe oder Geldstrafe bis zu 30 Millionen Won (ca. 22.600 USD).
@@ -90,6 +96,11 @@ Den Vereinigten Staaten fehlt ein umfassendes föderales KI-Cyberkriminalitätsg
 
 **United States v. Van Buren (2021):** Der Supreme Court entschied in einer 6-3-Entscheidung, dass die Bestimmung "exceeds authorized access" des CFAA nur auf jene anwendbar ist, die auf Informationen in Bereichen eines Computers zugreifen, zu denen ihr Zugriff sich nicht erstreckt, nicht aber auf jene, die Informationen missbrauchen, auf die sie ansonsten zugreifen dürfen. Die Entscheidung verengte den Anwendungsbereich des CFAA und löste einen langjährigen Circuit-Split.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>Im Fall Van Buren (2021) schränkte der U.S. Supreme Court mit 6 zu 3 Stimmen die Exceeds-Authorized-Access-Klausel des CFAA ein.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Colonial Pipeline Ransomware-Angriff (2021):** Die DarkSide-Ransomware-Gruppe griff Colonial Pipeline an, die größte Treibstoffpipeline im Osten der Vereinigten Staaten, und erzwang einen sechstägigen Stillstand mit weitreichenden Treibstoffknappheiten. Colonial zahlte ein Lösegeld von 4,4 Millionen USD in Bitcoin; das DOJ erlangte anschließend etwa 2,3 Millionen USD der Zahlung zurück. Der Angriff beschleunigte die föderale Ransomware-Durchsetzung und Politikentwicklung.
 
 **United States v. Astamirov und Vasiliev (Lockbit, 2023--2024):** Bundesbehörden zerschlugen die LockBit-Ransomware-Operation, eine der weltweit aktivsten Ransomware-as-a-Service-Gruppen, und erhoben Anklage gegen mehrere Personen. Die Operation umfasste ein koordiniertes Vorgehen in den USA, Großbritannien und durch Europol und demonstrierte die Bedeutung internationaler Zusammenarbeit bei der Bekämpfung von Ransomware.
@@ -132,6 +143,11 @@ Im Jahr 2024 entwarf die Bundesregierung Gesetzgebung, um Sicherheitsforscher vo
 
 **Bundestags-Hack (2015):** Das deutsche Bundesparlament erlitt einen großen Cyberangriff, der der russischen Gruppe APT28 (Fancy Bear) zugeschrieben wird. Angreifer exfiltrierten etwa 16 Gigabyte Daten, darunter E-Mails von Mitgliedern des Parlaments. Deutschland erließ 2020 einen Haftbefehl gegen Dmitri Badin, einen GRU-Offizier, der jedoch nicht festgenommen wurde. Der Fall unterstrich die Herausforderung, staatlich unterstützte Cyberoperationen zuzurechnen und zu verfolgen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstagsgebäude in Berlin, Sitz des Bundestages" loading="lazy" />
+<figcaption>Beim Bundestags-Hack 2015, der der russischen Gruppe APT28 zugeschrieben wird, erbeuteten die Angreifer rund 16 Gigabyte parlamentarischer Daten.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Düsseldorfer Universitätsklinikum-Angriff (2020):** Ein Ransomware-Angriff auf das Universitätsklinikum Düsseldorf erzwang die Umleitung von Notfallpatienten, und eine Patientin starb, nachdem sie in ein Krankenhaus 30 Kilometer entfernt umgeleitet wurde. Deutsche Staatsanwälte ermittelten zunächst wegen fahrlässiger Tötung im Zusammenhang mit dem Cyberangriff, doch die Ermittlungen wurden später aufgrund von Schwierigkeiten beim Nachweis direkter Kausalität eingestellt. Der Fall war einer der ersten weltweit, der die Aussicht auf strafrechtliche Haftung für einen durch Ransomware verursachten Tod aufwarf.
 
 ## Europäischer Rahmen
@@ -139,6 +155,11 @@ Im Jahr 2024 entwarf die Bundesregierung Gesetzgebung, um Sicherheitsforscher vo
 ### Budapester Übereinkommen über Cyberkriminalität (2001)
 
 Das Übereinkommen über Cyberkriminalität, am 23. November 2001 in Budapest zur Unterzeichnung aufgelegt und am 1. Juli 2004 in Kraft getreten, ist der erste und am weitesten verbreitete internationale Vertrag zur Cyberkriminalität. Stand 2025 haben 81 Staaten es ratifiziert und zwei weitere ohne Ratifizierung unterzeichnet.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="Palais de l'Europe, Sitz des Europarats in Straßburg" loading="lazy" />
+<figcaption>Die am 23. November 2001 zur Unterzeichnung aufgelegte Budapest-Konvention des Europarats ist das am weitesten verbreitete Abkommen gegen Cyberkriminalität.<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **Materielle Bestimmungen:** Das Übereinkommen verpflichtet die Vertragsparteien, Folgendes zu kriminalisieren:
 

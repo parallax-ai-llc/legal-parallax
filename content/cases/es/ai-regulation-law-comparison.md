@@ -4,7 +4,8 @@ name: "Regulación de la Inteligencia Artificial: Comparación Interjurisdiccion
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Análisis Jurídico", "Derecho Penal", "Derecho Comparado"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg"
+imageCredit: "Diliff, <a href=\"https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Regulation_of_artificial_intelligence"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ La regulación de la inteligencia artificial ha emergido como una de las áreas 
 ### Marco Jurídico
 
 La AI Basic Act de Corea del Sur (인공지능 기본법, Ley Marco sobre el Desarrollo de la Inteligencia Artificial) fue aprobada por la Asamblea Nacional el 26 de diciembre de 2024 y promulgada el 21 de enero de 2025. Entra en vigor el 29 de enero de 2026 tras un período de transición de un año. La Ley representa el esfuerzo de Corea del Sur para establecerse como el primer país de Asia con legislación integral de IA.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="El edificio de la Asamblea Nacional en Yeouido, Seúl." loading="lazy" />
+<figcaption>El edificio de la Asamblea Nacional en Yeouido, Seúl.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Disposiciones estatutarias clave incluyen:
 
@@ -61,6 +67,11 @@ Como la AI Basic Act solo entra en vigor en enero de 2026, las acciones formales
 
 A principios de 2026, Estados Unidos no tiene una ley federal integral de IA. El panorama regulatorio está moldeado por:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="El Capitolio de los Estados Unidos, sede del Congreso, en Washington D. C." loading="lazy" />
+<figcaption>El Capitolio de los Estados Unidos, sede del Congreso, en Washington D. C.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 - **Executive Order 14110 (30 de octubre de 2023):** La orden del Presidente Biden "Desarrollo y Uso Seguro, Fiable y Confiable de la Inteligencia Artificial" dirigió a las agencias federales a desarrollar estándares de seguridad de IA, estableció requisitos de información para desarrolladores de modelos de IA potentes, y encomendó al NIST el desarrollo de directrices de gestión de riesgos de IA. Sin embargo, gran parte de esta orden fue rescindida por la Executive Order 14179 del Presidente Trump (20 de enero de 2025), que enfatizó la eliminación de barreras a la innovación en IA.
 - **NIST AI Risk Management Framework (AI RMF 1.0, enero 2023):** Un marco voluntario que proporciona orientación para gestionar riesgos de IA a lo largo del ciclo de vida de la IA, organizado en torno a las funciones de Gobernar, Mapear, Medir y Gestionar.
 - **FTC Act Section 5 (15 U.S.C. § 45):** La Federal Trade Commission ha utilizado su autoridad sobre prácticas comerciales desleales o engañosas para perseguir aplicaciones relacionadas con la IA, incluyendo acciones contra empresas que hacen declaraciones falsas sobre capacidades de IA o usan IA de maneras discriminatorias.
@@ -87,6 +98,11 @@ La legislación estatal de IA ha proliferado rápidamente:
 ### Marco Jurídico
 
 Como Estado miembro de la UE, Alemania está directamente sujeta al Reglamento (UE) 2024/1689 (la Ley de IA). La implementación de Alemania está configurada por su existente infraestructura regulatoria robusta y su marco constitucional bajo la Ley Fundamental (Grundgesetz).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="El edificio del Reichstag en Berlín, sede del Bundestag alemán." loading="lazy" />
+<figcaption>El edificio del Reichstag en Berlín, sede del Bundestag alemán.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 Disposiciones legales clave aplicables en Alemania incluyen:
 
@@ -130,6 +146,11 @@ El Convenio Europeo de Derechos Humanos proporciona principios fundamentales de 
 - **Glukhin v. Russia (2023, Demanda No. 11519/20):** El Tribunal encontró una violación del Artículo 8 cuando las autoridades rusas usaron tecnología de reconocimiento facial para identificar y enjuiciar a un manifestante, marcando la primera sentencia del TEDH que aborda directamente el uso policial del reconocimiento facial por IA.
 
 La Ley de IA de la UE (Reglamento 2024/1689) representa la culminación legislativa de estos principios de derechos humanos, traduciendo las protecciones a nivel del Convenio en requisitos regulatorios vinculantes con mecanismos de aplicación. La Ley hace referencia explícita a los derechos fundamentales consagrados en la Carta de Derechos Fundamentales de la UE, que refleja y extiende las protecciones del CEDH.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="El edificio Berlaymont en Bruselas, sede de la Comisión Europea." loading="lazy" />
+<figcaption>El edificio Berlaymont en Bruselas, sede de la Comisión Europea.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Obligaciones de los Estados Miembros
 

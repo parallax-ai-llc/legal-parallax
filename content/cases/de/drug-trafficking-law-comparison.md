@@ -4,7 +4,8 @@ name: "Drogenhandel: Rechtsvergleichende Analyse"
 date: "2024-12-01"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Strafrecht", "Drogenpolitik"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Coast_Guard_offloads_%2444.2_million_of_cocaine_interdicted_in_the_Caribbean_Sea_151026-G-KA744-001.jpg/1280px-Coast_Guard_offloads_%2444.2_million_of_cocaine_interdicted_in_the_Caribbean_Sea_151026-G-KA744-001.jpg"
+imageCredit: "Ricardo Castrodad, <a href=\"https://commons.wikimedia.org/wiki/File:Coast_Guard_offloads_$44.2_million_of_cocaine_interdicted_in_the_Caribbean_Sea_151026-G-KA744-001.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Illegal_drug_trade"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Südkoreas Drogenkontrollregime beruht auf dem Narcotics Control Act (마약류�
 | Drogenkonsum koreanischer Staatsangehöriger im Ausland | Art. 59 | Bis zu 5 Jahre Haft |
 | Besitz psychotroper Substanzen | Art. 60 | Bis zu 5 Jahre Haft |
 | Cannabisbesitz | Art. 61 | Bis zu 5 Jahre Haft |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD_%EC%84%B8%EA%B4%80%EA%B2%80%EC%83%89%EB%8C%80_01.jpg/1280px-%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD_%EC%84%B8%EA%B4%80%EA%B2%80%EC%83%89%EB%8C%80_01.jpg" alt="Zollkontrolle am Internationalen Flughafen Incheon" loading="lazy" />
+<figcaption>Zollkontrolle am Internationalen Flughafen Incheon<span class="credit">revi, <a href="https://commons.wikimedia.org/wiki/File:%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD_%EC%84%B8%EA%B4%80%EA%B2%80%EC%83%89%EB%8C%80_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/kr/deed.en">CC BY 2.0 kr</a></span></figcaption>
+</figure>
 
 ### Schlüsselprinzipien
 
@@ -82,6 +88,11 @@ Das bundesweite Drogenhandelsrecht in den Vereinigten Staaten wird hauptsächlic
 
 **Alleyne v. United States, 570 U.S. 99 (2013):** Das Gericht entschied, dass jeder Sachverhalt, der die obligatorische Mindeststrafe erhöht, einem Geschworenengericht vorgelegt und zweifelsfrei bewiesen werden muss, und wandte den Schutz des Sechsten Verfassungszusatzes auf obligatorische Mindeststrafen in Drogenfällen an.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="Der U.S. Supreme Court, der die Bundesstrafzumessungsrichtlinien in United States v. Booker (2005) für nur beratend erklärte" loading="lazy" />
+<figcaption>Der U.S. Supreme Court, der die Bundesstrafzumessungsrichtlinien in United States v. Booker (2005) für nur beratend erklärte<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Deutschland
 
 ### Rechtsrahmen
@@ -118,6 +129,11 @@ Das deutsche Drogenhandelsrecht wird hauptsächlich durch das Betäubungsmittelg
 
 Deutsche Gerichte verhängen routinemäßig Bewährungsstrafen für erstmalige Drogentäter, die wegen Grundhandels nach § 29 BtMG verurteilt wurden, insbesondere wenn die Mengen moderat sind und der Angeklagte Bereitschaft zur Behandlung zeigt. Für verschärften und bandenbezogenen Handel sind jedoch Strafen von 3-8 Jahren typisch, wobei die gesetzliche Höchststrafe von 15 Jahren den schwersten Fällen vorbehalten ist.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Bundeskriminalamt_-_panoramio.jpg/1280px-Bundeskriminalamt_-_panoramio.jpg" alt="Das Bundeskriminalamt, das die Bekämpfung des organisierten Drogenhandels in Deutschland anführt" loading="lazy" />
+<figcaption>Das Bundeskriminalamt, das die Bekämpfung des organisierten Drogenhandels in Deutschland anführt<span class="credit">Uli Herrmann, <a href="https://commons.wikimedia.org/wiki/File:Bundeskriminalamt_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## Europäischer Rahmen
 
 ### EU-Drogenstrategie 2021-2025
@@ -131,6 +147,11 @@ Die Europäische Union verabschiedete am 18. Dezember 2020 die EU-Drogenstrategi
 ### EU-Mindeststandards für Drogenhandel
 
 Der Rahmenbeschluss 2004/757/JI des Rates legte Mindestvorschriften zur Definition von Drogenhandelsdelikten und Strafen in den EU-Mitgliedstaaten fest. Der Beschluss verlangt, dass folgende Handlungen, wenn sie ohne Genehmigung begangen werden, strafbar sein müssen: Produktion, Herstellung, Extraktion, Zubereitung, Anbieten, Vertrieb, Verkauf, Lieferung, Vermittlung, Versand, Transit, Transport, Ein- und Ausfuhr von Drogen. Mindesthöchststrafen wurden auf 1-3 Jahre für grundlegende Delikte und 5-10 Jahre für verschärfte Delikte mit organisierter Kriminalität oder großen Mengen festgelegt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg" alt="Der Europol-Sitz in Den Haag, der grenzüberschreitende Ermittlungen gegen Drogenhandel in der EU koordiniert" loading="lazy" />
+<figcaption>Der Europol-Sitz in Den Haag, der grenzüberschreitende Ermittlungen gegen Drogenhandel in der EU koordiniert<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_931.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Nationale Variationen innerhalb der EU
 
@@ -149,6 +170,11 @@ Trotz des gemeinsamen Rahmens bleibt eine enorme Variation zwischen den EU-Mitgl
 ### Europäischer Gerichtshof für Menschenrechte
 
 Der EGMR hat sich mit Drogenhandel hauptsächlich durch Artikel 3 (Folterverbot) und Artikel 6 (Recht auf ein faires Verfahren) der Europäischen Menschenrechtskonvention befasst. In Fällen wie Jalloh gegen Deutschland (2006) entschied der Gerichtshof, dass das zwangsweise Verabreichen eines Brechmittels an einen mutmaßlichen Drogenhändler zur Bergung verschluckter Drogen eine unmenschliche und erniedrigende Behandlung nach Artikel 3 darstellte, und legte damit Grenzen für Durchsetzungsmethoden auch in Handelsfällen fest.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Der Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

@@ -4,7 +4,8 @@ name: "e스포츠 규제: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["엔터테인먼트법", "스포츠법", "디지털 경제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/2015_League_of_Legends_World_Championship_group_stage_%28124787029%29.jpg/1280px-2015_League_of_Legends_World_Championship_group_stage_%28124787029%29.jpg"
+imageCredit: "Bruce Liu, <a href=\"https://commons.wikimedia.org/wiki/File:2015_League_of_Legends_World_Championship_group_stage_(124787029).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Esports"
 lastUpdated: "2026-03-11"
@@ -50,6 +51,11 @@ e스포츠 규제 -- 전문 활동, 관람 오락 및 상업적 사업으로서�
 - 계약 기간 중 선수 스트리밍 및 콘텐츠 제작 권리
 - 이적료 투명성
 - 은퇴 후 지원 조항
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/2015_League_of_Legends_World_Championship_group_stage_%28124740485%29.jpg/1280px-2015_League_of_Legends_World_Championship_group_stage_%28124740485%29.jpg" alt="2015 리그 오브 레전드 월드 챔피언십 조별 리그의 프로 선수들." loading="lazy" />
+<figcaption>2015 리그 오브 레전드 월드 챔피언십 조별 리그의 프로 선수들.<span class="credit">Bruce Liu, <a href="https://commons.wikimedia.org/wiki/File:2015_League_of_Legends_World_Championship_group_stage_(124740485).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 셧다운제 및 연령 제한
 

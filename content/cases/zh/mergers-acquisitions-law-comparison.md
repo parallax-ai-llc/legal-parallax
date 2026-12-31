@@ -4,7 +4,8 @@ name: "并购：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["公司法", "证券监管", "竞争法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/NYSE127.jpg/1280px-NYSE127.jpg"
+imageCredit: "Ryan Lawler, <a href=\"https://commons.wikimedia.org/wiki/File:NYSE127.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mergers_and_acquisitions"
 lastUpdated: "2026-03-11"
@@ -50,6 +51,11 @@ lastUpdated: "2026-03-11"
 
 韩国公平交易委员会审查合并资产或营业额超过3000亿韩元且至少一方资产或营业额超过300亿韩元的合并案。KFTC适用合并是否会实质性限制竞争（경쟁을 실질적으로 제한하는 기업결합）的实质性测试。审查期限为30天（第一阶段），复杂案件可延长至90天（第二阶段）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="依据《公平交易法》审查企业合并的韩国公平交易委员会" loading="lazy" />
+<figcaption>依据《公平交易法》审查企业合并的韩国公平交易委员会<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 财阀特定限制
 
 KFTC指定的大型企业集团在并购方面面临强化审查。涉及财阀关联公司的集团内合并须遵守更高的信息披露要求和公平性审查，以保护少数股东免受旨在惠及控制家族的价值抽取交易的侵害。
@@ -63,6 +69,11 @@ KFTC指定的大型企业集团在并购方面面临强化审查。涉及财阀�
 ### 特拉华州并购中的受信义务
 
 **Revlon, Inc. v. MacAndrews & Forbes Holdings, Inc., 506 A.2d 173 (Del. 1986)：** 当董事会决定出售公司时，其受信义务从保护公司实体转变为为股东最大化出售价格。董事会成为"拍卖人"，有义务寻求最佳可获得价格。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/DelCourtChancery2022.jpg/1280px-DelCourtChancery2022.jpg" alt="审理并购受信义务案件的核心法院——威尔明顿的特拉华州衡平法院" loading="lazy" />
+<figcaption>审理并购受信义务案件的核心法院——威尔明顿的特拉华州衡平法院<span class="credit">Nolabob, <a href="https://commons.wikimedia.org/wiki/File:DelCourtChancery2022.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Weinberger v. UOP, Inc., 457 A.2d 701 (Del. 1983)：** 确立了评估利益冲突合并（控股股东的现金排挤合并）的完全公平标准，要求交易公平和价格公平。
 
@@ -98,6 +109,11 @@ WpÜG于2002年颁布，监管上市公司的公开收购要约：
 
 联邦卡特尔局审查合并全球营业额超过5亿欧元、一方在德国营业额超过5000万欧元且另一方在德国营业额超过1750万欧元的合并案。GWB第十次修正案（2021年）引入了4亿欧元的交易价值门槛，适用于涉及在德国有重大业务但营业额较低的高价值公司的收购（扼杀性收购）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Bundeskartellamt_Rheinseite%2C_Bonn.jpg/1280px-Bundeskartellamt_Rheinseite%2C_Bonn.jpg" alt="波恩的联邦卡特尔局" loading="lazy" />
+<figcaption>波恩的联邦卡特尔局<span class="credit">Atelier Ralf Majewska, <a href="https://commons.wikimedia.org/wiki/File:Bundeskartellamt_Rheinseite,_Bonn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 国家安全审查
 
 《对外贸易和支付法》（Außenwirtschaftsgesetz，AWG）第55条经2020年修订后，授权联邦经济事务部审查和禁止外国对敏感领域（国防、关键基础设施、媒体、医疗保健）德国公司的收购。敏感领域的审查门槛已降低至10%的表决权。
@@ -107,6 +123,11 @@ WpÜG于2002年颁布，监管上市公司的公开收购要约：
 ### 欧盟合并条例（139/2004）
 
 《欧盟合并条例》赋予欧盟委员会对具有共同体规模的集中行为的专属管辖权（合并全球营业额 > 50亿欧元且至少两方各自的欧盟营业额 > 2.5亿欧元，有例外）。委员会适用"对有效竞争的严重阻碍"（SIEC）测试，该测试于2004年取代了支配地位测试。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="布鲁塞尔的欧盟委员会总部(贝尔莱蒙大楼)" loading="lazy" />
+<figcaption>布鲁塞尔的欧盟委员会总部(贝尔莱蒙大楼)<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **重要决定：** 委员会否决了西门子/阿尔斯通铁路合并案（2019年）和Illumina/GRAIL收购案（2022年），并附条件批准了微软/动视暴雪收购案（2023年），采取了行为性救济措施。Illumina/GRAIL案确立了委员会可以通过成员国的第22条转介审查低于营业额门槛的合并案。
 

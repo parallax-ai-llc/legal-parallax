@@ -4,7 +4,8 @@ name: "児童虐待：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["刑法", "家族法", "児童保護"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG"
+imageCredit: "Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_abuse"
 lastUpdated: "2026-03-11"
@@ -28,6 +29,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の児童虐待法的枠組みは、刑法及び過去10年間に制定・改正された複数の専門法規を通じて運用されている：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg" alt="ソウル汝矣島の国会議事堂" loading="lazy" />
+<figcaption>国会は2014年の児童虐待犯罪の処罰等に関する特例法を皮切りに、児童虐待関連法を繰り返し強化してきた。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **刑法（형법）：** 児童虐待に対処する基本的刑事規定は以下のとおりである：
 
@@ -96,6 +102,11 @@ lastUpdated: "2026-03-11"
 
 **DeShaney v. Winnebago County Department of Social Services, 489 U.S. 189 (1989)：** 1979年生まれのジョシュア・デシェイニーは、ウィスコンシン州ニーナで父ランディ・デシェイニーにより繰り返し暴行を受けた。ウィネバゴ郡社会サービス局は1982年から複数回の虐待報告を受けた――1983年1月に複数の打撲で入院した際には一時的保護命令が発せられた――が、最終的にジョシュアを父の監護権に戻した。1984年3月、ランディはジョシュアを昏睡状態に陥るほど激しく殴打し、永久的な脳損傷を負わせ、重度の知的障害をもたらした。連邦最高裁判所は6対3で、修正第14条のデュープロセス条項は、国家が危険を認識していた場合であっても、民間の暴力から個人を保護する積極的義務を国家に課すものではないと判示した。レーンキスト首席裁判官は法廷意見において、ジョシュアへの害は民間の行為者により加えられたものであるため、国家の不作為は自由の剥奪に当たらないと結論付けた。ブラックマン裁判官の「かわいそうなジョシュア！」との反対意見は、憲法で最も引用される反対意見の一つとなった。[^4]
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>連邦最高裁判所は DeShaney v. Winnebago County（1989年）で、デュー・プロセス条項は私人による虐待から子どもを守る一般的義務を州に課していないと判示した。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Prince v. Massachusetts, 321 U.S. 158 (1944)：** 連邦最高裁判所は、9歳の被後見人に公道で宗教出版物を販売させたエホバの証人に対する修正第1条の異議申立てに対し、マサチューセッツ州の児童労働法を合憲と判示した。ラトレッジ裁判官は5対4の多数意見において、「家庭自体も公益のための規制の範囲外ではない」という基本原則を確立し、親の権利又は宗教的自由の主張に対しても、国家は児童の扱いを規制する広範な権限を有すると述べた。判決は「成人の同様の行為に対するよりも、児童の活動に対する国家の権限はより広い」と宣言した。[^5]
 
 **Maryland v. Craig, 497 U.S. 836 (1990)：** 連邦最高裁判所は、児童虐待被害者が一方向閉回路テレビを通じて証言することを認めるメリーランド州法の合憲性を支持し、この手続が被告の修正第6条の証人対面権を侵害しないと認定した。判決は、虐待者との対面による証言の心的外傷から児童証人を保護するという国家のやむにやまれぬ利益を認めた。[^6]
@@ -132,6 +143,11 @@ BGB第1631条第2項は、2000年11月の児童養育における暴力の禁止
 
 一連の社会的注目を集めた児童虐待事件を受けて、ドイツ連邦議会は2021年6月に児童に対する性暴力との闘いに関する法律（Gesetz zur Bekämpfung sexualisierter Gewalt gegen Kinder）を制定した。主な改正点は以下のとおりである：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="連邦議会が置かれるベルリンの帝国議会議事堂" loading="lazy" />
+<figcaption>連邦議会は2021年6月、児童に対する性暴力対策法を可決し、児童への性的虐待を重罪（Verbrechen）に格上げした。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 - 児童に対する性的虐待（StGB第176条）の軽罪（Vergehen）から重罪（Verbrechen）への再分類。最低刑を6ヶ月から1年の自由刑に引上げ。
 - 児童性的虐待素材の所持及び配布（StGB第184b条）の重罪への引上げ。1年の自由刑の義務的最低刑を伴う。
 - 刑事手続における児童被害者のための裁判所任命の訴訟後見人の義務化の導入。
@@ -166,6 +182,11 @@ BGB第1631条第2項は、2000年11月の児童養育における暴力の禁止
 ### ECtHRの画期的判例
 
 **A v. United Kingdom (1998), Application No. 25599/94：** 9歳の少年が継父から庭用の杖で繰り返し叩かれ、顕著な打撲を負った。継父は英国法の下で訴追されたが、「合理的な懲戒」を防御として成功裏に主張し無罪となった。ECtHRは全員一致で、英国が刑法を通じて児童に十分な保護を提供しなかったことにより第3条に違反したと認定した。裁判所は、第1条及び第3条が総合して、第3条の閾値に達する取扱いから児童のための効果的な刑法上の保護を提供する積極的義務を国家に課すこと、及び合理的な懲戒の防御はこの義務を充足するに不十分であることを確立した。[^12]
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの裁判所は A v. United Kingdom（1998年）と Z and Others v. United Kingdom（2001年）で、国家が子どもを虐待から守らなかったことを第3条違反と判断した。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Z and Others v. United Kingdom (2001), Application No. 29392/95：** 4人の子どもが、数年にわたり両親の手で重度かつ長期にわたる虐待及びネグレクトを受けた。地方自治体がこの状況を認識していたにもかかわらず――ソーシャルワーカーは子どもたちが部屋に閉じ込められ、飢えさせられ、ゴミ箱をあさっている惨憺たる状況を記録していた――4年以上にわたり効果的な措置がとられなかった。ECtHRは全員一致で英国が第3条に違反したと認定し、ネグレクト及び虐待は明らかに非人道的及び品位を傷つける取扱いの閾値に達しており、国家は当局が認識していた虐待を防止するための合理的措置をとることを怠ったとした。裁判所はまた、子どもたちに効果的な国内救済手段がなかったとして第13条違反も認定した。[^13]
 

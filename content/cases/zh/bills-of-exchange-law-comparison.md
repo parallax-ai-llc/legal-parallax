@@ -4,7 +4,8 @@ name: "汇票：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "票据法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Promissory_Note_1774.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "Broderick, Thomas, <a href=\"https://commons.wikimedia.org/wiki/File:Promissory_Note_1774.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bill_of_exchange"
 lastUpdated: "2026-03-16"
@@ -13,6 +14,11 @@ lastUpdated: "2026-03-16"
 ## 概述
 
 汇票和流通票据——一方（出票人）指示另一方（付款人）向第三方（收款人）或持票人支付特定金额的书面命令——自中世纪商人银行业务以来一直是商法的基础，其规制揭示了普通法和大陆法传统之间深层的结构性差异。韩国通过《票据法》（어음법，第1001号法律，1962年1月20日颁布）规范汇票和本票，该法直接以《日内瓦统一汇票和本票法》（1930年日内瓦公约）为蓝本，辅以《支票法》（수표법）规范支票以及《电子票据发行及流通相关法律》（전자어음의 발행 및 유통에 관한 법률，2004年）规范电子票据。美国通过《统一商法典》第3编（U.C.C. §§ 3-101至3-605）规范流通票据，该编于1990年修订并在全部五十个州采纳，连同第4编（银行存款和托收），代表了独立于日内瓦体系发展的英美普通法传统。德国的《汇票法》（Wechselgesetz，WG，最初于1933年6月21日颁布）直接实施日内瓦统一法，提供了影响韩国和日本票据法的欧陆法模式，而《支票法》（Scheckgesetz，ScheckG，1933年）则根据《日内瓦统一支票法》规范支票。欧盟尚未统一票据法，由成员国适用日内瓦统一法体系或普通法原则，但欧洲人权法院将流通票据产生的权利作为《第一议定书》第1条下的财产予以保护。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg/1280px-Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg" alt="日内瓦万国宫" loading="lazy" />
+<figcaption>为国际联盟建造的日内瓦万国宫。1930年和1931年关于汇票和支票的日内瓦公约在国联主持下缔结。<span class="credit">MediaSociety, <a href="https://commons.wikimedia.org/wiki/File:Palais_des_Nations,_United_Nations,_Geneva.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较表
 
@@ -178,6 +184,11 @@ U.C.C.第3编体系在若干关键方面不同于日内瓦统一法：
 - 提供无须担保的临时执行（vorläufige Vollstreckbarkeit）
 - 债务人可通过后续诉讼程序（Nachverfahren）提出其他抗辩
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="卡尔斯鲁厄的德国联邦最高法院" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院（BGH），是民事和刑事案件的最高审级。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **意义：** 汇票诉讼程序体现了流通票据服务于流通功能（Umlaufsfunktion）、需要快速可靠执行的原则。
 
 ### 汇票实践中的衰退
@@ -210,6 +221,11 @@ U.C.C.第3编体系在若干关键方面不同于日内瓦统一法：
 **流通票据项下的权利作为"财产"：**
 
 欧洲人权法院主要通过《第一议定书》第1条（财产保护）和第6(1)条（公正审判权）处理流通票据问题。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的主审判庭，本文引用的公约判例即在此作出。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Stran Greek Refineries and Stratis Andreadis v. Greece（申请编号13427/87，欧洲人权法院1994年12月9日判决）：** 虽然涉及仲裁裁决而非直接涉及流通票据，但法院确立了已确认的债权——包括流通票据产生的权利——构成《第一议定书》第1条意义上的"财产"。
 

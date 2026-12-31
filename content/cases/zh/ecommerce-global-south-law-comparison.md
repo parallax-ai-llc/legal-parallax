@@ -4,7 +4,8 @@ name: "电子商务监管：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "数字商务法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Alibaba_Center_in_Binjiang_Hangzhou2021.jpg/1280px-Alibaba_Center_in_Binjiang_Hangzhou2021.jpg"
+imageCredit: "Charlie fong, <a href=\"https://commons.wikimedia.org/wiki/File:Alibaba_Center_in_Binjiang_Hangzhou2021.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/E-commerce"
 lastUpdated: "2026-03-17"
@@ -68,6 +69,11 @@ lastUpdated: "2026-03-17"
 - **亚马逊/Future集团争议（2020-2022年）：** 亚马逊对Future Coupons（Future Retail的控股公司）的投资以及随后在新加坡国际仲裁中心（SIAC）的仲裁，以阻止Future集团向Reliance出售，涉及外商直接投资合规和平台-零售商关系的复杂问题。最高法院在Amazon.com NV Investment Holdings LLC v. Future Retail Limited（2021年）案中维持了SIAC紧急仲裁员裁定的可执行性。
 - **CCI诉Google（Android）（2022年）：** CCI对Google处以133.776亿印度卢比的罚款，原因是其与Android操作系统相关的反竞争行为，包括强制预装Google应用程序。虽然并非专门的电子商务案件，但该判决影响了Google Play商店在应用分发和应用内商务中的主导地位。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Flipkart_minutes%2C_Banashakari_3rd_stage%2C_Bengaluru_%282026%29.jpg/1280px-Flipkart_minutes%2C_Banashakari_3rd_stage%2C_Bengaluru_%282026%29.jpg" alt="印度班加罗尔的Flipkart Minutes即时零售门店。" loading="lazy" />
+<figcaption>印度班加罗尔的Flipkart Minutes即时零售门店。<span class="credit">Gpkp, <a href="https://commons.wikimedia.org/wiki/File:Flipkart_minutes,_Banashakari_3rd_stage,_Bengaluru_(2026).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 非洲（尼日利亚和南非）
 
 ### 尼日利亚
@@ -79,6 +85,11 @@ lastUpdated: "2026-03-17"
 - **2022年《尼日利亚初创企业法》：** 为包括电子商务公司在内的科技初创企业提供监管框架，设立了初创企业支持和参与门户、初创企业投资种子基金和监管沙盒条款。
 - **重大经济存在（SEP）令（2020年，2019年《财政法》第4条）：** 对通过数字平台（包括流媒体、下载、数据收集和中介）在尼日利亚具有"重大经济存在"的非居民企业的收入征收6%的税。SEP门槛设定为来自尼日利亚的年营业额2500万奈拉。
 - **电子商务市场：** Jumia Technologies（2019年首家在纽约证券交易所上市的非洲科技公司）和Konga是领先平台。尼日利亚的电子商务市场在2024年价值约80亿美元，其增长受到物流基础设施、支付系统限制和信任缺失的显著制约。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Jumia_Egypt_HQ.jpg/1280px-Jumia_Egypt_HQ.jpg" alt="泛非电商平台Jumia的埃及总部。" loading="lazy" />
+<figcaption>泛非电商平台Jumia的埃及总部。<span class="credit">Mohamed Ouda, <a href="https://commons.wikimedia.org/wiki/File:Jumia_Egypt_HQ.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 南非
 
@@ -111,6 +122,11 @@ lastUpdated: "2026-03-17"
 - **巴西——联邦最高法院WhatsApp封锁案（2015-2016年）：** 联邦最高法院审理了多起在全国范围内封锁WhatsApp的司法命令（影响超过1亿用户），裁定比例性限制了个别法官实施互联网封锁的权力，对电子商务平台执法具有影响。
 - **墨西哥——PROFECO诉Uber（2023年）：** PROFECO调查了Uber的定价做法和取消政策，因违反LFPC中有关透明定价和投诉处理的消费者保护条款而处以罚款。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Mercadolibre_edificio_saavedra.jpg/1280px-Mercadolibre_edificio_saavedra.jpg" alt="位于布宜诺斯艾利斯萨韦德拉区的美客多办公楼。" loading="lazy" />
+<figcaption>位于布宜诺斯艾利斯萨韦德拉区的美客多办公楼。<span class="credit">Fernando Martello, <a href="https://commons.wikimedia.org/wiki/File:Mercadolibre_edificio_saavedra.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 东南亚（印度尼西亚和菲律宾）
 
 ### 法律框架
@@ -137,6 +153,11 @@ lastUpdated: "2026-03-17"
 - **Shopee主导地位：** Shopee（新加坡Sea集团）主导印度尼西亚和菲律宾的电子商务，在两国市场份额约40%。监管关注集中于Shopee的定价做法、卖家补贴和数据处理。
 - **菲律宾——数字经济：** 菲律宾的电子商务在2024年达到约1.1万亿菲律宾比索（190亿美元），约占GDP的8%。《互联网交易法》预计将加速在线商户的正规化，其中许多目前通过社交媒体（Facebook Marketplace、Instagram）运营，未经DTI注册。
 - **印度尼西亚——电子商务市场：** 印度尼西亚的电子商务GMV在2024年超过620亿美元，是东南亚最大的。Tokopedia-TikTok Shop组合、Shopee、Bukalapak和Blibli竞争市场份额，监管关注集中于卖家保护、税务合规以及跨境低值商品对国内制造商的影响。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Shopee_Xpress_Delivery_04.jpg/1280px-Shopee_Xpress_Delivery_04.jpg" alt="东南亚的Shopee Xpress配送车辆。" loading="lazy" />
+<figcaption>东南亚的Shopee Xpress配送车辆。<span class="credit">FBenjr123, <a href="https://commons.wikimedia.org/wiki/File:Shopee_Xpress_Delivery_04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

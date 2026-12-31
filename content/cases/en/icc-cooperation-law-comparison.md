@@ -4,7 +4,8 @@ name: "ICC Cooperation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["International Law", "Criminal Law", "Human Rights Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/International_Criminal_Court_building_%282019%29_in_The_Hague_01.jpg/1280px-International_Criminal_Court_building_%282019%29_in_The_Hague_01.jpg"
+imageCredit: "OSeveno, <a href=\"https://commons.wikimedia.org/wiki/File:International_Criminal_Court_building_(2019)_in_The_Hague_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/International_Criminal_Court"
 lastUpdated: "2026-03-11"
@@ -43,6 +44,11 @@ Article 6(2) of the Korean Constitution provides that the status of aliens shall
 ### Korean ICC Engagement
 
 South Korea has played an active but low-profile role in ICC affairs. Korean nationals have served in significant ICC positions, including Judge Song Sang-Hyun (송상현), who served as President of the ICC from 2009 to 2015. South Korea contributes regular assessed contributions to the ICC budget and has participated in Assembly of States Parties proceedings.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Song_Sang-Hyun_-_Trento_2014_01.JPG/1280px-Song_Sang-Hyun_-_Trento_2014_01.JPG" alt="Judge Song Sang-Hyun" loading="lazy" />
+<figcaption>Song Sang-Hyun, the South Korean judge who served as President of the International Criminal Court from 2009 to 2015.<span class="credit">Niccolò Caranti, <a href="https://commons.wikimedia.org/wiki/File:Song_Sang-Hyun_-_Trento_2014_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Penalties for Non-Cooperation
 
@@ -131,9 +137,19 @@ The ECtHR has addressed potential conflicts between ICC cooperation obligations 
 
 The failure of multiple states parties to arrest Sudanese President Omar al-Bashir when he visited their territory, despite ICC arrest warrants issued in 2009 and 2010, highlighted the enforcement challenges of ICC cooperation. The ICC Appeals Chamber addressed South Africa's non-arrest of al-Bashir (Judgment of May 6, 2019) and Jordan's non-arrest (Judgment of May 6, 2019), finding both in non-compliance with their Rome Statute obligations. The Appeals Chamber held that sitting heads of state of non-party states do not enjoy immunity before the ICC when the situation has been referred by the UN Security Council.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Omar_al-Bashir%2C_12th_AU_Summit%2C_090202-N-0506A-137_cropped.jpg/1280px-Omar_al-Bashir%2C_12th_AU_Summit%2C_090202-N-0506A-137_cropped.jpg" alt="Omar al-Bashir at the 2009 African Union summit" loading="lazy" />
+<figcaption>Sudanese President Omar al-Bashir at the African Union summit in February 2009, weeks before the ICC issued its first arrest warrant against him.<span class="credit">U.S. Navy photo by Mass Communication Specialist 2nd Class Jesse B. Awalt, <a href="https://commons.wikimedia.org/wiki/File:Omar_al-Bashir,_12th_AU_Summit,_090202-N-0506A-137_cropped.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Assembly of States Parties
 
 The Assembly of States Parties (ASP) to the Rome Statute, which meets annually, addresses cooperation challenges through its working groups and resolutions. The ASP adopted a resolution on cooperation at its 21st session (December 2022) reaffirming states' obligations and establishing review mechanisms for non-compliance.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Assembly_of_States_Parties_to_the_Rome_statute_of_the_ICC.jpg/1280px-Assembly_of_States_Parties_to_the_Rome_statute_of_the_ICC.jpg" alt="Assembly of States Parties to the Rome Statute in session" loading="lazy" />
+<figcaption>A session of the Assembly of States Parties, the ICC's management oversight and legislative body.<span class="credit">Coalition for the ICC / Wim Van Cappellen, <a href="https://commons.wikimedia.org/wiki/File:Assembly_of_States_Parties_to_the_Rome_statute_of_the_ICC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

@@ -4,7 +4,8 @@ name: "企業合併・買収：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["会社法", "証券規制", "競争法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/NYSE127.jpg/1280px-NYSE127.jpg"
+imageCredit: "Ryan Lawler, <a href=\"https://commons.wikimedia.org/wiki/File:NYSE127.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mergers_and_acquisitions"
 lastUpdated: "2026-03-11"
@@ -50,6 +51,11 @@ lastUpdated: "2026-03-11"
 
 公正取引委員会は、結合資産または売上高が3,000億ウォンを超え、少なくとも一方当事者の資産または売上高が300億ウォンを超える合併を審査する。KFTCは、合併が競争を実質的に制限するか否か（경쟁을 실질적으로 제한하는 기업결합）の実体的テストを適用する。審査期間は30日間（フェーズI）であり、複雑な案件については90日間（フェーズII）に延長可能である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="公正取引法に基づき企業結合を審査する韓国公正取引委員会" loading="lazy" />
+<figcaption>公正取引法に基づき企業結合を審査する韓国公正取引委員会<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 財閥固有の制限
 
 KFTCが指定する大規模事業集団は、強化されたM&A審査に服する。財閥系列会社が関与する企業集団内合併は、支配家族の利益のために設計された価値搾取的取引から少数株主を保護するための強化された開示要件と公正性審査の対象となる。
@@ -63,6 +69,11 @@ KFTCが指定する大規模事業集団は、強化されたM&A審査に服す�
 ### デラウェア州の受託者義務とM&A
 
 **Revlon, Inc. v. MacAndrews & Forbes Holdings, Inc., 506 A.2d 173 (Del. 1986)：** 取締役会が会社の売却を決定した場合、その受託者義務は企業体の保存から株主のための売却価格の最大化へと移行する。取締役会は利用可能な最良価格を追求する義務を負う「競売人」となる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/DelCourtChancery2022.jpg/1280px-DelCourtChancery2022.jpg" alt="M&amp;Aの信認義務訴訟の中心であるウィルミントンのデラウェア州衡平法裁判所" loading="lazy" />
+<figcaption>M&amp;Aの信認義務訴訟の中心であるウィルミントンのデラウェア州衡平法裁判所<span class="credit">Nolabob, <a href="https://commons.wikimedia.org/wiki/File:DelCourtChancery2022.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Weinberger v. UOP, Inc., 457 A.2d 701 (Del. 1983)：** 利害関係のある合併（支配株主によるキャッシュアウト合併）を評価するための完全公正基準を確立し、公正な取引と公正な価格を要求する。
 
@@ -98,6 +109,11 @@ UmwGは4種類の構造的変更を規定している：合併（Verschmelzung�
 
 Bundeskartellamtは、結合世界売上高が5億ユーロを超え、一方当事者のドイツ国内売上高が5,000万ユーロを超え、他方当事者のドイツ国内売上高が1,750万ユーロを超える合併を審査する。GWBの第10次改正（2021年）は、ドイツでの重要な事業を有する当事者が関与する合併について4億ユーロの取引額閾値を導入し、売上高の低い高価値企業の買収（キラーアクイジション）に対処している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Bundeskartellamt_Rheinseite%2C_Bonn.jpg/1280px-Bundeskartellamt_Rheinseite%2C_Bonn.jpg" alt="ボンの連邦カルテル庁" loading="lazy" />
+<figcaption>ボンの連邦カルテル庁<span class="credit">Atelier Ralf Majewska, <a href="https://commons.wikimedia.org/wiki/File:Bundeskartellamt_Rheinseite,_Bonn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 国家安全保障スクリーニング
 
 対外経済法（Außenwirtschaftsgesetz, AWG）第55条は、2020年の改正により、連邦経済省に重要セクターにおけるドイツ企業の外国による買収を審査・禁止する権限を付与している。スクリーニング閾値は、機密セクター（防衛、重要インフラ、メディア、医療）の企業について議決権の10%に引き下げられた。
@@ -107,6 +123,11 @@ Bundeskartellamtは、結合世界売上高が5億ユーロを超え、一方当
 ### EU合併規則（139/2004）
 
 EU合併規則は欧州委員会にEU域内規模の集中（結合世界売上高50億ユーロ超、かつ少なくとも2当事者のEU域内売上高が各2億5,000万ユーロ超、例外あり）に対する排他的管轄権を付与している。欧州委員会は2004年に支配テストに代わった「有効な競争の重大な阻害」（SIEC）テストを適用する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="ブリュッセルの欧州委員会本部(ベルレモン・ビル)" loading="lazy" />
+<figcaption>ブリュッセルの欧州委員会本部(ベルレモン・ビル)<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **注目すべき決定：** 欧州委員会はSiemens/Alstom鉄道合併（2019年）およびIllumina/GRAIL買収（2022年）を禁止する一方、Microsoft/Activision Blizzard買収（2023年）を行動的救済措置を条件に条件付き承認した。Illumina/GRAIL事件は、欧州委員会が加盟国からの第22条付託を通じて売上高閾値を下回る合併を審査できることを確立した。
 

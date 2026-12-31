@@ -4,7 +4,8 @@ name: "외국인 부동산 소유: 관할권 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["부동산법", "국제법", "투자법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Seongsan%2C_Jeju_Island.jpg/1280px-Seongsan%2C_Jeju_Island.jpg"
+imageCredit: "Bernard Gagnon, <a href=\"https://commons.wikimedia.org/wiki/File:Seongsan,_Jeju_Island.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_ownership"
 lastUpdated: "2026-03-11"
@@ -90,6 +91,11 @@ lastUpdated: "2026-03-11"
 
 2023년 5월 8일 서명된 플로리다주 상원법안 264는 전통적으로 개방적이었던 미국의 접근방식에서 중대한 이탈을 대표한다. 이 법은 중국, 러시아, 이란, 북한, 쿠바, 베네수엘라, 시리아의 시민(및 해당 국가에 소재하거나 해당 국가 인사가 지배하는 법인)이 군사시설, 핵심 기반시설 및 기타 지정 지역으로부터 10마일 이내의 부동산을 구매하는 것을 금지한다. 중국 시민은 추가적으로 플로리다 내 모든 곳의 농지와 특정 지역의 주거용 부동산 구매가 제한된다. 이 법은 헌법상 평등 보호를 이유로 법적 도전에 직면해 있으며, 연방 소송이 진행 중이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Tallahassee_-_Florida_State_Capitol_-_20220627114720.jpg/1280px-Tallahassee_-_Florida_State_Capitol_-_20220627114720.jpg" alt="탤러해시의 플로리다 주의사당. 2023년 SB 264는 &quot;우려 국가&quot; 국민의 토지 매입을 제한한다" loading="lazy" />
+<figcaption>탤러해시의 플로리다 주의사당. 2023년 SB 264는 &quot;우려 국가&quot; 국민의 토지 매입을 제한한다<span class="credit">Riis2602, <a href="https://commons.wikimedia.org/wiki/File:Tallahassee_-_Florida_State_Capitol_-_20220627114720.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -117,6 +123,11 @@ EU 회원국으로서 독일은 회원국 간 및 회원국과 제3국 간의 �
 ### 자본 이동의 자유 (TFEU 제63조)
 
 TFEU 제63조는 외국인 부동산 소유를 규율하는 기본 EU 규정이다: "이 장에 규정된 조항의 범위 내에서, 회원국 간 및 회원국과 제3국 간의 자본 이동에 대한 모든 제한은 금지된다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 CJEU는 이 규정이 다른 회원국에서의 부동산 취득권을 포함한다고 일관되게 판시해 왔다:
 

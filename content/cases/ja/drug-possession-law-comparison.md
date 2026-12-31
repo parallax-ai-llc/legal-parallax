@@ -4,7 +4,8 @@ name: "薬物所持：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "薬物政策", "公衆衛生法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Cannabis_sativa_plant_%284%29.JPG/1280px-Cannabis_sativa_plant_%284%29.JPG"
+imageCredit: "Chmee2, <a href=\"https://commons.wikimedia.org/wiki/File:Cannabis_sativa_plant_(4).JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Drug_possession"
 lastUpdated: "2026-03-11"
@@ -99,6 +100,11 @@ lastUpdated: "2026-03-11"
 
 **United States v. Booker, 543 U.S. 220 (2005)：** 主に量刑の事案であるが、Bookerは連邦量刑ガイドラインを義務的から勧告的に変更し、薬物所持の量刑において裁判官により大きな裁量を与えた。この判決は個別の状況に基づくガイドライン範囲からの逸脱を認めることにより、特に薬物事案に影響を与えた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="Gonzales v. Raich（2005年）で連邦議会は自家栽培の医療用大麻も禁止できるとした合衆国最高裁判所" loading="lazy" />
+<figcaption>Gonzales v. Raich（2005年）で連邦議会は自家栽培の医療用大麻も禁止できるとした合衆国最高裁判所<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 量刑改革の動向
 
 米国量刑委員会は2025年12月に連邦量刑ガイドラインの2026年改正案を公表し、薬物犯罪の刑罰を再調整する複数年にわたる傾向を継続した。非暴力薬物所持犯罪者を監督付き治療プログラムに転換する薬物裁判所は全50州で運営されており、従来の収監と比較して再犯率の低下を示している。
@@ -166,6 +172,11 @@ BtMG第35条は薬物依存犯罪者が収監を薬物治療に代替する経�
 
 **BVerfG 2 BvL 8/22（2023年）：** 連邦憲法裁判所は大麻犯罪化の合憲性に関する裁判所付託を不適法として却下し、大麻法の立法過程が既に進行中であることを理由として1994年の大麻判決の再検討を拒否した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20200909091131.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20200909091131.jpg" alt="1994年の大麻決定で個人使用目的の少量所持は訴追しないよう求めたドイツ連邦憲法裁判所" loading="lazy" />
+<figcaption>1994年の大麻決定で個人使用目的の少量所持は訴追しないよう求めたドイツ連邦憲法裁判所<span class="credit">DrHackbert, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20200909091131.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### EU枠組み決定2004/757/JHA
@@ -201,6 +212,11 @@ BtMG第35条は薬物依存犯罪者が収監を薬物治療に代替する経�
 **第5条（自由の権利）：** 軽微な薬物所持犯罪に対する未決拘禁は第5条の比例性要件を遵守しなければならない。適切な司法審査なき単純所持に対する長期拘禁は自由の恣意的剥奪を構成しうる。
 
 **第14条（差別の禁止）：** 薬物所持法の差別的執行――特定の民族的、人種的、または社会的集団を不均衡な訴追の標的とすること――は他の条約上の権利と併せて第14条に抵触しうる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所「人権宮」" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所「人権宮」<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 加盟国のアプローチの多様性
 

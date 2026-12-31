@@ -4,7 +4,8 @@ name: "女性の権利：グローバルサウスの法的比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "ジェンダー平等"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Maria_da_Penha_em_novembro_de_2018_%28cropped_2%29.jpg"
+imageCredit: "Cesar Itiberê, <a href=\"https://commons.wikimedia.org/wiki/File:Maria_da_Penha_em_novembro_de_2018_(cropped_2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Women%27s_rights"
 lastUpdated: "2026-03-17"
@@ -67,11 +68,21 @@ lastUpdated: "2026-03-17"
 
 職場における女性のセクシュアル・ハラスメント（防止、禁止及び救済）法（2013年、PoSH法）はVishakha判決の16年後に制定され、法的枠組みを確立した。主な規定は以下の通りである。組織化・非組織化の両部門を対象とする広い職場の定義（第2条(o)）、10名以上の従業員を有する職場における内部苦情委員会（ICC）の設置義務（第4条）、非組織化部門および雇用者に対する苦情のための地域苦情委員会（第6条）、90日間の申立期限（第9条）、ICCを設置しない雇用者に対する罰則（第26条）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="ニューデリーのインド最高裁判所" loading="lazy" />
+<figcaption>2013年法の制定まで職場のセクシュアル・ハラスメントを規律したヴィシャカ指針(1997年)を示したインド最高裁判所。<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 2012年以降の刑法改正
 
 2012年12月にニューデリーのバスの中で起きたジョティ・シン（「ニルバヤ」として知られる）の集団強姦殺人事件は全国的な抗議を引き起こし、J.S.ヴァーマ委員会報告書（2013年1月）につながった。同報告書は包括的な刑法改正を勧告した。2013年刑法（改正）法は、レイプの定義を拡大し（IPC第375条）、盗撮（第354C条）、ストーキング（第354D条）、酸攻撃（第326A条/第326B条）を含む新たな犯罪を導入し、最低刑を引き上げ、累犯者およびレイプによる死亡または永久的植物状態の場合に死刑を導入した。
 
 婚姻内レイプは未解決の問題である。IPCの第375条（現在のBNS第63条）は例外2を含んでいる：「妻が18歳未満でない場合、夫による妻との性交または性的行為はレイプではない。」カルナータカ高等裁判所はHrishikesh Sahoo v. State of Karnataka（2022年）において、またデリー高等裁判所はRIT Foundation v. Union of India（2022年）において分裂判決を下し――一方の裁判官は例外を違憲と判示し、他方は支持した――本件は現在最高裁判所に係属中である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Delhi_protests-India_Raped%2C_says_one_young_woman%27s_sign.jpg/1280px-Delhi_protests-India_Raped%2C_says_one_young_woman%27s_sign.jpg" alt="2012年12月のデリー集団強姦事件後にプラカードを掲げるデモ参加者" loading="lazy" />
+<figcaption>2013年刑法改正法につながった2012年12月のデリー集団強姦事件後の抗議行動。<span class="credit">Nilroy (Nilanjana Roy), <a href="https://commons.wikimedia.org/wiki/File:Delhi_protests-India_Raped,_says_one_young_woman's_sign.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## アフリカ
 
@@ -106,6 +117,11 @@ Law No. 11,340/2006（マリア・ダ・ペーニャ法）は、マリア・ダ�
 主な規定は以下の通りである。身体的・心理的・性的・財産的・精神的暴力を包含する家庭内暴力の定義（第7条）、家庭内暴力専門裁判所（Juizados de Violencia Domestica e Familiar contra a Mulher）の設置（第14条）、自宅からの退去・接触禁止命令・扶養命令を含む緊急保護措置（medidas protetivas de urgencia）（第22条〜第24条）、家庭内暴力に対する代替刑事措置（食品バスケットや罰金）の禁止（第17条）、現行犯の家庭内暴力の場合の強制逮捕（第20条）。
 
 ブラジル最高連邦裁判所はADC 19（2012年）においてマリア・ダ・ペーニャ法の合憲性を支持し、女性に特別な保護を与えることでジェンダー平等に違反するという議論を退けた。ADI 4424（2012年）において、同裁判所は家庭内暴力犯罪は被害者の意思にかかわらず公的刑事訴追（acao penal publica incondicionada）の対象となるとし、被害者が正式に告訴することを求める従来の要件を撤廃した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/2013-10-30_7_anos_Lei_Maria_da_Penha%2C_05.jpg/1280px-2013-10-30_7_anos_Lei_Maria_da_Penha%2C_05.jpg" alt="マリア・ダ・ペーニャ法施行7周年の行事" loading="lazy" />
+<figcaption>家庭内暴力に関するマリア・ダ・ペーニャ法の施行7周年を記念した2013年10月のブラジルの行事。<span class="credit">Neusa Cadore, <a href="https://commons.wikimedia.org/wiki/File:2013-10-30_7_anos_Lei_Maria_da_Penha,_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 中南米全域のフェミシディオ
 

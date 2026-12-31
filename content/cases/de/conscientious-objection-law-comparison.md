@@ -4,7 +4,8 @@ name: "Kriegsdienstverweigerung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Wehrrecht", "Menschenrechte", "Verfassungsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/9/96/Wehrdienst_Zivildienst.jpg"
+imageCredit: "Stefan Reitzner ( de:User:Xy01 ), <a href=\"https://commons.wikimedia.org/wiki/File:Wehrdienst_Zivildienst.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Conscientious_objector"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ Zwischen den 1950er Jahren und 2018 wurden schätzungsweise 19.000 Kriegsdienstv
 ### Entscheidung des Verfassungsgerichts (2018)
 
 Am 28. Juni 2018 entschied das Verfassungsgericht in der Entscheidung 2011헌바379 등, dass das Fehlen einer Alternativdienstregelung verfassungswidrig sei. Das Gericht stellte fest, dass der Staat zwar ein legitimes Interesse an der Landesverteidigung habe, die vollständige Verweigerung jeder Alternative zum Militärdienst die durch Artikel 19 der Verfassung (양심의 자유) garantierte Gewissensfreiheit jedoch unverhältnismäßig beeinträchtige. Das Gericht verpflichtete die Nationalversammlung, bis zum 31. Dezember 2019 ein Alternativdienstgesetz zu erlassen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="Gebäude des Verfassungsgerichts der Republik Korea in Seoul" loading="lazy" />
+<figcaption>Am 28. Juni 2018 erklärte das koreanische Verfassungsgericht das Fehlen eines Ersatzdienstes für Kriegsdienstverweigerer für verfassungswidrig.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Zentrale Elemente der Entscheidung:
 - Das Gericht anerkannte ausdrücklich, dass eine auf aufrichtiger religiöser oder persönlicher Überzeugung beruhende Kriegsdienstverweigerung eine geschützte Ausübung der Gewissensfreiheit darstellt
@@ -76,6 +82,11 @@ Das Gesetz definiert "religiöse Erziehung und Überzeugung" als "den Glauben ei
 ### Erweiterung durch den Supreme Court
 
 **United States v. Seeger, 380 U.S. 163 (1965):** Der Supreme Court erweiterte einstimmig die gesetzliche Definition von "religiöser Erziehung und Überzeugung" und entschied, dass der Test darin bestehe, "ob eine gegebene aufrichtige und bedeutungsvolle Überzeugung einen Platz im Leben ihres Trägers einnimmt, der dem parallelisiert, den der orthodoxe Gottesglaube eines Befreiungsberechtigten einnimmt". Das Gericht gewährte Daniel Seeger, der "Skepsis oder Unglauben an die Existenz Gottes" äußerte, aber tiefe gewissensgründige Bedenken gegen den Krieg hatte, den KDV-Status.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Gebäude des US Supreme Court in der Abenddämmerung" loading="lazy" />
+<figcaption>Mit United States v. Seeger (1965) und Welsh v. United States (1970) dehnte der US Supreme Court den Verweigererstatus über traditionelle religiöse Überzeugungen hinaus aus.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Welsh v. United States, 398 U.S. 333 (1970):** Das Gericht erweiterte die KDV-Berechtigung weiter und entschied, dass tief empfundene moralische, ethische oder religiöse Überzeugungen, die im Leben des Registrierten wie Religion wirken, zur Befreiung berechtigen, selbst wenn der Registrierte seine Überzeugungen nicht als "religiös" bezeichnet. Die Mehrheitsmeinung beseitigte faktisch das Erfordernis, dass die Kriegsgegnerschaft aus einem Glauben an ein Höchstes Wesen abgeleitet sein müsse.
 
@@ -128,6 +139,11 @@ Am 24. März 2011 stimmte der Bundestag für die Aussetzung der Wehrpflicht mit 
 ### Europäischer Gerichtshof für Menschenrechte
 
 **Bayatyan gegen Armenien (Beschwerde-Nr. 23459/03, Urteil der Großen Kammer vom 7. Juli 2011):** In einer historischen Umkehr der früheren Rechtsprechung entschied die Große Kammer mit 16 zu 1 Stimmen, dass die Verurteilung und Inhaftierung eines Zeugen Jehovas durch Armenien wegen Verweigerung des Wehrdienstes in Abwesenheit eines echten zivilen Alternativdienstes gegen Artikel 9 der Konvention (Gedanken-, Gewissens- und Religionsfreiheit) verstoße. Das Gericht kippte seine frühere Position, die durch Entscheidungen wie Autio gegen Finnland (1991) exemplifiziert wurde, nach denen Artikel 9 kein Recht auf Kriegsdienstverweigerung garantiere.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Seit Bayatyan v. Armenia (2011) behandelt der Europäische Gerichtshof für Menschenrechte die Kriegsdienstverweigerung aus Gewissensgründen als durch Artikel 9 geschützt.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 Wesentliche Feststellungen:
 - Die Ablehnung des Wehrdienstes, wenn sie durch einen ernsten und unüberwindlichen Konflikt zwischen der Dienstpflicht und dem Gewissen oder tief gehegten Überzeugungen einer Person motiviert ist, stellt eine Überzeugung von ausreichender Schlüssigkeit, Ernsthaftigkeit, Kohäsion und Bedeutung dar, um die Garantien des Artikels 9 auszulösen

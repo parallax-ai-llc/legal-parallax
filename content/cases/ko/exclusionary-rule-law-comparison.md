@@ -4,7 +4,8 @@ name: "위법수집증거 배제법칙: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사소송법", "헌법", "증거법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Exclusionary_rule"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ lastUpdated: "2026-03-11"
 ### 대법원의 발전
 
 **대법원 2007도3061 판결(2007):** 제308조의2의 범위에 관한 선도적 판결이다. 법원은 이단계 체계를 확립하였다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원 청사." loading="lazy" />
+<figcaption>서울 서초동의 대법원 청사.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 1. **1차적 배제:** 적법절차를 직접 위반하여 수집한 증거는 배제된다.
 2. **파생 증거(독수의 과실):** 1차적으로 위법하게 수집된 증거로부터 파생된 증거도 배제될 수 있으나, 법원은 자동 배제가 아닌 제반사정 종합 분석을 적용한다. 고려 요소에는 헌법 위반의 정도, 위반과 파생 증거 사이의 근접성, 개재 사정의 존재, 검찰에 대한 증거의 중요성이 포함된다.
@@ -76,6 +82,11 @@ lastUpdated: "2026-03-11"
 | Silverthorne Lumber Co. v. United States | 1920 | 파생 증거("독수의 과실")도 배제 |
 | Mapp v. Ohio | 1961 | 수정헌법 제14조를 통해 주에 대해 배제법칙 편입 적용 |
 | Wong Sun v. United States | 1963 | 독수의 과실 법리 정교화 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Dollree_Mapp_with_A._L._Kearns_1957.jpg/1280px-Dollree_Mapp_with_A._L._Kearns_1957.jpg" alt="맵 대 오하이오 사건(1961)에 앞선 1957년, 변호사 A. L. 컨스와 함께한 돌리 맵." loading="lazy" />
+<figcaption>맵 대 오하이오 사건(1961)에 앞선 1957년, 변호사 A. L. 컨스와 함께한 돌리 맵.<span class="credit">Bob Williams, <a href="https://commons.wikimedia.org/wiki/File:Dollree_Mapp_with_A._L._Kearns_1957.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 배제법칙의 예외
 
@@ -134,6 +145,11 @@ Hudson v. Michigan, 547 U.S. 586(2006) 이후 법원은 배제법칙의 유일�
 
 **BGH 5 StR 174/14(2015):** 법원은 경찰이 상당한 이유 없이 영장 없이 차량을 수색하여 수집한 증거가 배제되어야 한다고 판시하였다. 법원은 형량 심사를 적용하여 수정헌법 제4조에 상당하는 기본법 제13조 위반의 중대성이 검찰의 증거 이용 이익을 초과한다고 판단하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg" alt="연방대법원(BGH)이 자리한 카를스루에의 대공세자궁." loading="lazy" />
+<figcaption>연방대법원(BGH)이 자리한 카를스루에의 대공세자궁.<span class="credit">Thomas Steg. The original uploader was TSteg at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_Erbgro%C3%9Fherzogliches_Palais.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **BGH 1 StR 701/16(2017):** 법원은 독일법에서의 독수의 과실(Fernwirkung) 법리를 다루었다. 독일법이 파생 증거를 자동적으로 배제하지는 않음을 인정하면서도, 1차 위반이 중대한 경우(여기서는 위법한 통신 감청), 직접적 결과로 수집된 파생 증거도 배제되어야 한다고 판시하였다.
 
 ### Kernbereich 법리
@@ -145,6 +161,11 @@ Hudson v. Michigan, 547 U.S. 586(2006) 이후 법원은 배제법칙의 유일�
 ### ECHR 제6조 -- 전체적 공정성
 
 법원은 포괄적 배제법칙의 채택을 일관되게 거부하고, 대신 부적절하게 수집된 증거의 채택이 전체 소송절차를 불공정하게 만드는지 여부를 평가한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권 빌딩." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권 빌딩.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Schenk v. Switzerland(Application No. 10862/84, 1988):** 법원은 제6조가 증거의 허용에 관한 규칙을 규정하지 않으며, 이는 일차적으로 국내법의 규율 사항이라고 판시하였다. 법원의 과제는 증거의 수집 방법을 포함하여 소송절차 전체가 공정했는지를 확인하는 것이다.
 

@@ -4,7 +4,8 @@ name: "Regulierung von Konfliktmineralien: Rechtsvergleichende Untersuchung"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsvergleichende Analyse", "Rechtsvergleichung", "Rohstoffrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Can10.jpg/1280px-Can10.jpg"
+imageCredit: "Dit33, <a href=\"https://commons.wikimedia.org/wiki/File:Can10.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Conflict_resource"
 lastUpdated: "2026-03-16"
@@ -36,6 +37,11 @@ Südkorea verfügt über keine spezielle Konfliktmineraliengesetzgebung, sondern
 ### Exposition durch globale Lieferketten
 
 Korea ist durch seine dominanten Elektronik- und Halbleiterindustrien einer der weltweit größten Verbraucher von 3TG-Mineralien. Wichtige koreanische Unternehmen mit erheblicher Lieferkettenexposition gegenüber Konfliktmineralien sind:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Tantal-P1100196c.jpg" alt="Verschiedene Tantal-Elektrolytkondensatoren" loading="lazy" />
+<figcaption>Tantalkondensatoren sind ein typisches 3TG-Bauteil in den Elektronik- und Halbleiterprodukten, die Koreas Exporte prägen.<span class="credit">Elcap, Jens Both, <a href="https://commons.wikimedia.org/wiki/File:Tantal-P1100196c.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | Unternehmen | Sektor | 3TG-Relevanz |
 |-------------|--------|--------------|
@@ -70,6 +76,11 @@ Die Vereinigten Staaten etablierten mit Section 1502 des Dodd-Frank Act das welt
 ### Dodd-Frank Section 1502 (15 U.S.C. § 78m(p))
 
 Section 1502 verpflichtet jedes SEC-berichtspflichtige Unternehmen (Emittent), das Produkte herstellt oder herstellen lässt, für die Konfliktmineralien "notwendig für die Funktionalität oder Produktion" sind:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg/1280px-Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg" alt="Glasfassade der Zentrale der US-Börsenaufsicht SEC in Washington, D.C." loading="lazy" />
+<figcaption>Emittenten berichten nach Section 1502 an die Securities and Exchange Commission, die die Vorschrift 2012 mit Rule 13p-1 und Form SD umsetzte.<span class="credit">David (Flickr user: dbking), <a href="https://commons.wikimedia.org/wiki/File:Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters,_Washington,_D.C.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 1. **Reasonable Country of Origin Inquiry (RCOI):** Durchführung einer angemessenen Untersuchung, um festzustellen, ob seine Konfliktmineralien aus der DRK oder einem angrenzenden Land stammen oder aus recycelten/Schrottquellen stammen
 2. **Sorgfaltspflicht:** Wenn die RCOI nicht belegt, dass Mineralien aus Recycling-/Schrottquellen stammen oder nicht aus erfassten Ländern stammen, Durchführung einer Sorgfaltsprüfung über Quelle und Lieferkette in Übereinstimmung mit einem national oder international anerkannten Sorgfaltspflichtrahmen (faktisch dem OECD-Leitfaden)
@@ -150,6 +161,11 @@ Der Überwachungsansatz der BGR umfasst:
 ### BGR Analytical Fingerprinting
 
 Deutschland hat einen einzigartigen Beitrag zur Rückverfolgbarkeit von Konfliktmineralien durch die BGR-Methode Analytical Fingerprint (AFP) geleistet, die geochemische und mineralogische Analysen verwendet, um die geografische Herkunft von Mineralproben zu bestimmen. Diese wissenschaftliche Methode bietet eine forensische Überprüfung der Mineralienherkunft und ergänzt die dokumentenbasierte Sorgfaltsprüfung.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Geozentrum_Hannover.jpg/1280px-Geozentrum_Hannover.jpg" alt="Geozentrum Hannover, Sitz der Bundesanstalt für Geowissenschaften und Rohstoffe" loading="lazy" />
+<figcaption>Die BGR mit Sitz im Geozentrum Hannover ist die zuständige deutsche Behörde nach der Verordnung 2017/821 und hat das Verfahren des analytischen Fingerabdrucks entwickelt.<span class="credit">Gerd Fahrenhorst, <a href="https://commons.wikimedia.org/wiki/File:Geozentrum_Hannover.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Integration mit dem LkSG
 
@@ -247,6 +263,11 @@ Die Beschränkung der aktuellen Konfliktmineralienvorschriften auf 3TG ist anges
 ### Technologie und Rückverfolgbarkeit
 
 Alle Jurisdiktionen ringen mit der technischen Herausforderung der Mineralrückverfolgbarkeit durch komplexe, mehrstufige Lieferketten. Blockchain-basierte Rückverfolgbarkeitssysteme, "bag-and-tag"-Programme an Minenstandorten, analytisches Fingerprinting (BGR-AFP-Methode) und konsolidierte Industriedatenbanken (RMAP der RMI) werden alle eingesetzt, aber keine einzelne Technologie bietet end-to-end-Rückverfolgbarkeit mit vollständiger Sicherheit.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/SRSG_visits_coltan_mine_in_Rubaya_%2813406579753%29.jpg" alt="Coltan-Mine Luwowo bei Rubaya, Nord-Kivu, 2014" loading="lazy" />
+<figcaption>Die Coltan-Mine Luwowo bei Rubaya in Nord-Kivu, einer der nach regionalen Zertifizierungsstandards validierten Standorte, bei einem UN-Besuch 2014.<span class="credit">MONUSCO Photos, <a href="https://commons.wikimedia.org/wiki/File:SRSG_visits_coltan_mine_in_Rubaya_(13406579753).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## Zeitleiste
 

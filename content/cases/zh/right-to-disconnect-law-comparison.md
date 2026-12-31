@@ -4,7 +4,8 @@ name: "断联权：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["劳动法", "数字权利", "工作与生活平衡"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/European_Parliament_hemicycle.jpg/1280px-European_Parliament_hemicycle.jpg"
+imageCredit: "European Parliament, <a href=\"https://commons.wikimedia.org/wiki/File:European_Parliament_hemicycle.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_disconnect"
 lastUpdated: "2026-03-11"
@@ -106,6 +107,11 @@ FLSA的豁免制度在断联保护方面造成了重大空白。行政、管理�
 | 德国电信 | 2015年 | 管理层指令禁止主管在工作时间之外联系员工（紧急情况除外） |
 | 汉高 | 2016年 | 数字排毒政策，限制下班后电子邮件预期 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Igm-verwaltung-ffm001.jpg/1280px-Igm-verwaltung-ffm001.jpg" alt="位于法兰克福的德国五金工会（IG Metall）总部。" loading="lazy" />
+<figcaption>位于法兰克福的德国五金工会（IG Metall）总部。<span class="credit">dontworry, <a href="https://commons.wikimedia.org/wiki/File:Igm-verwaltung-ffm001.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 企业委员会共决权
 
 依据《企业组织法》（Betriebsverfassungsgesetz, BetrVG）第87条第1款第2项和第6项，企业委员会（Betriebsräte）对每日工作时间的起止及能够监控员工绩效的技术设备的引入享有共决权。这些共决权为企业委员会谈判全面的数字断联政策提供了法律基础，包括限制下班后电子邮件系统和即时通讯平台。
@@ -124,6 +130,11 @@ FLSA的豁免制度在断联保护方面造成了重大空白。行政、管理�
 - 保护劳动者免因行使断联权而遭受报复
 - 要求雇主提供关于断联安排的书面信息
 - 监督和执行机制
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="2021年通过离线权决议的斯特拉斯堡欧洲议会。" loading="lazy" />
+<figcaption>2021年通过离线权决议的斯特拉斯堡欧洲议会。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 欧盟委员会确认收到该决议，但截至2026年初尚未提出正式指令，而是将重点放在更广泛的《平台工人指令》和《工时指令》修订上。
 

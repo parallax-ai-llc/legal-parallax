@@ -4,7 +4,8 @@ name: "维修权：跨司法管辖区比较"
 date: "2025-02-25"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "比较法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/IFixit_Pro_Tech_Toolkit_%2843563950540%29.png/1280px-IFixit_Pro_Tech_Toolkit_%2843563950540%29.png"
+imageCredit: "Gareth Halfacree from Bradford, UK, <a href=\"https://commons.wikimedia.org/wiki/File:IFixit_Pro_Tech_Toolkit_(43563950540).png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_repair"
 lastUpdated: "2026-03-11"
@@ -62,6 +63,11 @@ lastUpdated: "2026-03-11"
 ### 联邦框架
 
 美国缺乏全面的联邦维修权法律，但联邦机构和州立法机构通过竞争法、保修监管和专门的维修立法日益关注维修限制问题。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/DEF_CON_30_Right_to_Repair_-_Louis_Rossmann_and_Joe_Grand_24-2.png/1280px-DEF_CON_30_Right_to_Repair_-_Louis_Rossmann_and_Joe_Grand_24-2.png" alt="维修权倡导者路易斯·罗斯曼和乔·格兰德在DEF CON 30上。" loading="lazy" />
+<figcaption>维修权倡导者路易斯·罗斯曼和乔·格兰德在DEF CON 30上。<span class="credit">DEFCONConference, <a href="https://commons.wikimedia.org/wiki/File:DEF_CON_30_Right_to_Repair_-_Louis_Rossmann_and_Joe_Grand_24-2.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 | 联邦机构/法规 | 与维修的关系 |
 |-------------|------------|
@@ -163,6 +169,11 @@ ECHR并不直接涉及维修权。但若干公约权利提供了间接框架：
 - **第一议定书第1条（财产保护）：**和平享有财产的权利包括使用、维护和维修自身财产的能力。制造商限制使产品无法使用或无法维修的行为，在极端情况下可能涉及财产权关切。
 - **第8条（尊重私人生活的权利）：**要求消费者将设备交由制造商控制的维修流程并可能暴露个人数据的软件限制，可能引发隐私关切。
 - **第10条（表达自由）：**独立维修社区传播维修手册、教学内容和诊断信息受到表达自由保护。制造商使用版权法或商业秘密法压制此类信息引发表达自由关切。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/77/EU_smartphone_label.png" alt="包含可维修性评分的欧盟智能手机能效标签。" loading="lazy" />
+<figcaption>包含可维修性评分的欧盟智能手机能效标签。<span class="credit">European Union, <a href="https://commons.wikimedia.org/wiki/File:EU_smartphone_label.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 重要判例
 

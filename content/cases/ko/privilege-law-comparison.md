@@ -4,7 +4,8 @@ name: "법률 전문가 비밀유지특권: 관할권별 비교"
 date: "2026-03-16"
 nationality: "국제"
 occupation: ["법률 분석", "비교법", "법조 윤리"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg"
+imageCredit: "Wei-Te Wong, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legal_professional_privilege"
 lastUpdated: "2026-03-16"
@@ -58,6 +59,11 @@ lastUpdated: "2026-03-16"
 
 미국은 변호사-의뢰인 특권을 가장 오래되고 확립된 증거법적 특권으로 인정하며, 방대한 판례법과 학술 논의에 의해 뒷받침된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Upjohn Co. v. United States(1981)에서 사내 변호사와의 의사소통에 특권을 인정한 미국 연방대법원." loading="lazy" />
+<figcaption>Upjohn Co. v. United States(1981)에서 사내 변호사와의 의사소통에 특권을 인정한 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Federal Rule of Evidence 501:** "보통법 -- 미국 법원이 이성과 경험에 비추어 해석한 바에 따라 -- 은 다음 중 하나가 달리 규정하지 않는 한 특권 주장을 규율한다: 미국 헌법; 연방 법률; 또는 대법원이 규정한 규칙." 이 조항은 연방 특권법을 성문화가 아닌 사법적 발전에 맡기며, 많은 주는 증거법에서 특권을 성문화하였다.
 
 **Upjohn Co. v. United States, 449 U.S. 383 (1981):** 연방대법원은 기업 변호사-의뢰인 특권에 대한 제한적인 "통제 집단" 심사를 배척하고, 특권이 법률 자문을 확보하기 위한 목적으로 기업 상급자의 지시에 따라 기업 변호사에게 한 모든 직원의 통신에까지 미친다고 판시하였다. 법원은 이 특권이 변호사와 의뢰인 간의 완전하고 솔직한 통신을 장려하는 데 있어 더 광범위한 공익에 기여한다고 강조하였다.
@@ -100,6 +106,11 @@ lastUpdated: "2026-03-16"
 
 **BVerfG, 2003년 3월 12일 결정 (1 BvR 330/96, "법률사무소 수색"):** 연방헌법재판소는 변호사의 의뢰인에 대한 증거를 위한 법률사무소 수색이 직업 수행의 자유(기본법 제12조)와 법치주의(기본법 제20조)의 구성요소인 법적 조력을 받을 권리에 대한 중대한 침해를 구성한다고 판시하였다. 이러한 수색은 구체적이고 충분한 근거가 있는 혐의를 요구하며, 비례적이어야 하고, 특별한 절차적 보장을 갖추어 실시되어야 한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="카를스루에의 독일 연방헌법재판소." loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소.<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BVerfG, 2007년 2월 13일 결정 (1 BvR 421/05):** 변호사와 구금된 의뢰인 간의 통신 감시는 공정한 재판을 받을 권리와 효과적인 법적 조력을 받을 권리를 침해한다고 판시하였다. 재판소는 변호사-의뢰인 통신의 비밀이 단순한 개인적 권리가 아니라 법치주의의 구조적 전제조건임을 강조하였다.
 
 ### Syndikusrechtsanwalt(사내변호사)
@@ -120,6 +131,11 @@ lastUpdated: "2026-03-16"
 
 **Michaud v. France (Application No. 12323/11, Judgment of December 6, 2012):** 유럽인권재판소는 프랑스의 EU 자금세탁방지지침 이행이 제8조의 사생활 존중에 대한 권리와 양립하는지를 검토하였다. 재판소는 법률 전문가 비밀유지특권이 제6조에 따른 공정한 재판을 받을 권리와 제8조에 따른 통신 존중에 대한 권리의 필수적 요소라고 판시하였다. 재판소는 프랑스 체계가 의심거래 보고를 변호사회장을 통하도록 하여 특권의 본질을 보존하는 "필터"를 제공하였으므로 위반이 없다고 판단하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Campbell v. United Kingdom (Application No. 13590/88, Judgment of March 25, 1992):** 수형자와 그 변호사 간의 서신 감시가 제8조를 위반한다고 판시한 획기적 결정. 재판소는 변호사와의 비밀 통신이 제8조에 의해 보호되며, 간섭은 법적 근거, 정당한 목적 및 비례성을 요구한다고 확립하였다.
 
 **Kopp v. Switzerland (Application No. 23224/94, Judgment of March 25, 1998):** 재판소는 스위스 당국이 변호사로서의 자격에서의 통신과 기타 통신을 구별하는 적절한 법적 보장 없이 변호사와 의뢰인 간의 전화 통신을 감청한 경우 제8조 위반을 확인하였다.
@@ -129,6 +145,11 @@ lastUpdated: "2026-03-16"
 ### CJEU와 EU법
 
 **Akzo Nobel Chemicals Ltd v. Commission (Case C-550/07 P, Grand Chamber, September 14, 2010):** CJEU는 EU 경쟁 절차에서의 법률 전문가 비밀유지특권(LPP)이 EU 회원국 변호사회에 등록된 독립적 외부 변호사와의 통신에만 미친다고 판시하였다. 사내변호사가 변호사회에 등록되어 있는지 여부와 관계없이 사내변호사와의 통신은 특권으로 보호되지 않는다. 재판소는 사내변호사가 회사와의 고용관계로 인해 특권적 대화상대로 취급되기에 필요한 독립성이 결여되어 있다고 논증하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="Akzo Nobel(2010)에서 사내 변호사의 특권을 부정한 유럽연합 사법재판소." loading="lazy" />
+<figcaption>Akzo Nobel(2010)에서 사내 변호사의 특권을 부정한 유럽연합 사법재판소.<span class="credit">Cédric Puisney, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 이 결정은 사내변호사 특권이 다양한 정도로 인정되는 대부분의 회원국과 영미법 관할권의 법률과 EU법 사이에 상당한 괴리를 야기하였다. 이 결정은 기업변호사 단체, 변호사회 및 학계에 의해 광범위하게 비판되었다.
 

@@ -4,7 +4,8 @@ name: "Vertragsschluss: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Vertragsrecht", "Handelsrecht", "Zivilrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/1280px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg"
+imageCredit: "Blogtrepreneur, <a href=\"https://commons.wikimedia.org/wiki/File:Legal_Contract_%26_Signature_-_Warm_Tones.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Contract"
 lastUpdated: "2026-03-11"
@@ -133,6 +134,11 @@ Das BGB folgt grundsätzlich dem Prinzip der Formfreiheit. Für wichtige Geschä
 ### UN-Kaufrechtsübereinkommen (CISG)
 
 Das CISG, am 11. April 1980 in Wien angenommen, bietet einen einheitlichen Rahmen für internationale Kaufverträge. Alle vier in dieser Analyse untersuchten Rechtsordnungen sind CISG-Vertragsstaaten (Südkorea trat 2005 bei). Das CISG gilt automatisch für Warenkaufverträge zwischen Parteien mit Sitz in verschiedenen Vertragsstaaten (Artikel 1 Abs. 1 lit. a).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Vienna_International_Centre_20150829.jpg/1280px-Vienna_International_Centre_20150829.jpg" alt="Vienna International Centre, der UN-Komplex in Wien" loading="lazy" />
+<figcaption>Das UN-Kaufrecht (CISG) wurde am 11. April 1980 in Wien angenommen; alle vier hier verglichenen Rechtsordnungen sind Vertragsstaaten.<span class="credit">Suicasmo, <a href="https://commons.wikimedia.org/wiki/File:Vienna_International_Centre_20150829.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Vertragsschluss nach CISG Teil II:**
 - **Angebot (Artikel 14):** Ein an bestimmte Personen gerichteter Vorschlag ist ein Angebot, wenn er hinreichend bestimmt ist (Waren, Menge und Preis oder Bestimmungsmittel enthaltend) und den Bindungswillen des Anbietenden zum Ausdruck bringt.

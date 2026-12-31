@@ -4,7 +4,8 @@ name: "代理出産法：法域横断的比較"
 date: "2025-02-25"
 nationality: "国際"
 occupation: ["法的分析", "刑法", "比較法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Diagram_showing_human_embryo_grades_for_in_vitro_fertilisation_%28IVF%29.jpg/1280px-Diagram_showing_human_embryo_grades_for_in_vitro_fertilisation_%28IVF%29.jpg"
+imageCredit: "K. Hardy, <a href=\"https://commons.wikimedia.org/wiki/File:Diagram_showing_human_embryo_grades_for_in_vitro_fertilisation_(IVF).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Surrogacy_laws_by_country"
 lastUpdated: "2026-03-11"
@@ -126,6 +127,11 @@ AB 1217（2012年）により確立されたカリフォルニア州の代理出
 
 ドイツは欧州で最も制限的な代理出産制度のひとつを維持しており、分娩した母と子の尊厳は生殖能力の商品化を排除するとの原則に根ざしている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所(BGH)。2014年(XII ZB 463/13)、依頼親を法的な親とするカリフォルニア州の判決を承認した。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所(BGH)。2014年(XII ZB 463/13)、依頼親を法的な親とするカリフォルニア州の判決を承認した。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **胚保護法（Embryonenschutzgesetz、ESchG、1990年）：**
 
 - **第1条第1項第7号：** 出生後に子を恒久的に放棄する用意のある女性（「代理母」）に胚を移植することを刑事犯罪とする。刑罰：3年以下の禁固または罰金。
@@ -181,6 +187,11 @@ AB 1217（2012年）により確立されたカリフォルニア州の代理出
 - 依頼親と子の間に遺伝的つながりがある場合、国はその関係の法的承認のためのメカニズムを提供しなければならない
 
 **Labassee v. France, App. No. 65941/11 (2014年)：** Mennessonと同日に判決され、同一の推論――ミネソタ州での代理出産により確立された親子関係の承認をフランスが拒否したことは第8条に違反する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。Mennesson v. France(2014年)は国外の代理出産で生まれた子の法的親子関係の承認を求めた。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。Mennesson v. France(2014年)は国外の代理出産で生まれた子の法的親子関係の承認を求めた。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Paradiso and Campanelli v. Italy, App. No. 25358/12 (大法廷、2017年1月24日)：**
 

@@ -4,7 +4,8 @@ name: "义务教育：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["教育法", "宪法", "儿童权利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Taylor_One-Room_Schoolhouse%2C_Kankakee%2C_IL.jpg/1280px-Taylor_One-Room_Schoolhouse%2C_Kankakee%2C_IL.jpg"
+imageCredit: "Nick Number, <a href=\"https://commons.wikimedia.org/wiki/File:Taylor_One-Room_Schoolhouse,_Kankakee,_IL.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Compulsory_education"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-11"
 
 韩国的义务教育制度是现代历史上最具戏剧性的教育成功故事之一：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Seoul_Eunjin_elementary_school_2.jpg/1280px-Seoul_Eunjin_elementary_school_2.jpg" alt="首尔恩津小学的新教学楼" loading="lazy" />
+<figcaption>自1948年宪法起，韩国小学教育即为义务教育，此后义务教育延伸至初中阶段。<span class="credit">Wikiwater2020, <a href="https://commons.wikimedia.org/wiki/File:Seoul_Eunjin_elementary_school_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 | 年份 | 里程碑 |
 |------|-----------|
 | 1948 | 《宪法》确立受教育权；六年义务小学教育 |
@@ -91,6 +97,11 @@ lastUpdated: "2026-03-11"
 ### 最高法院判例
 
 **Pierce v. Society of Sisters, 268 U.S. 510 (1925)：** 最高法院推翻了俄勒冈州要求所有儿童必须就读公立学校的法律，裁定父母根据《第十四修正案》拥有指导子女教育的自由权益。该判决确立了各州可以要求接受教育但不能要求必须在公立学校接受教育。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>美国最高法院在Pierce v. Society of Sisters案（1925年）和Wisconsin v. Yoder案（1972年）中为各州强制入学法设定了宪法界限。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Wisconsin v. Yoder, 406 U.S. 205 (1972)：** 法院裁定，《宗教自由行使条款》要求威斯康星州免除阿米什家庭八年级以上（约14岁）的义务教育。法院认为，额外一至两年的正式学校教育不构成足以压倒阿米什社区数百年宗教实践的紧迫政府利益。
 
@@ -134,6 +145,11 @@ lastUpdated: "2026-03-11"
 
 德国是极少数实际上禁止家庭教育的欧洲国家之一（与瑞典并列）。该禁令基于多重理由：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Tharandt_Grundschule_22.jpg/1280px-Tharandt_Grundschule_22.jpg" alt="萨克森州塔兰特的小学校舍" loading="lazy" />
+<figcaption>德国法律要求在认可的学校实际到校就读（Schulbesuchspflicht），因此在家教育实际上被禁止。<span class="credit">J.-H. Janßen, <a href="https://commons.wikimedia.org/wiki/File:Tharandt_Grundschule_22.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 1. **社会融合（soziale Integration）：** 国家有正当利益确保儿童学会与来自不同背景的人交往并发展社会能力
 2. **民主公民素养：** 学校承担着为儿童参与民主社会做准备的功能
 3. **防止平行社会：** 义务出勤防止形成可能破坏社会凝聚力的封闭宗教或意识形态社区
@@ -167,6 +183,11 @@ Romeike家庭是来自巴登-符腾堡州的福音派基督徒，他们出于宗
 ### 欧洲人权法院——受教育权
 
 **《第一议定书》第2条：** "任何人均不得被拒绝受教育的权利。国家在行使其与教育和教学有关的任何职能时，应尊重父母确保此种教育和教学符合其自身宗教和哲学信念的权利。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>欧洲人权法院在Konrad v. Germany案（2006年）和Wunderlich v. Germany案（2019年）中认定德国的强制到校制度符合公约。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Konrad v. Germany（申诉号35504/03，2006年9月11日不予受理决定）：** 法院宣布德国父母寻求在家教育子女的申诉不予受理，认定德国的义务学校出勤要求不违反《第一议定书》第2条或《公约》第8条。法院接受了德国关于义务出勤服务于社会融合和防止平行社会这一正当目标的论点。
 

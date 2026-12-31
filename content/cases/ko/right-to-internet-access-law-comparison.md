@@ -4,7 +4,8 @@ name: "인터넷 접근권: 관할권 간 비교"
 date: "2026-03-16"
 nationality: "국제"
 occupation: ["법적 분석", "비교법", "디지털 권리"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3f/Internet_map_1024_-_transparent%2C_inverted.png"
+imageCredit: "The Opte Project, <a href=\"https://commons.wikimedia.org/wiki/File:Internet_map_1024_-_transparent,_inverted.png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.5\">CC BY 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_Internet_access"
 lastUpdated: "2026-03-16"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-16"
 
 - **헌법재판소, 2012헌마191 결정 (인터넷 실명제, 2012):** 재판소는 대형 플랫폼에 게시하기 전 신원 확인을 요구하던 인터넷 실명제를 표현의 자유에 대한 위헌적 제한으로 위헌 판결하였다. 이 결정은 익명 인터넷 접근이 제21조에 의해 보호됨을 확인하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="2012년 인터넷 실명제를 위헌으로 결정한 헌법재판소." loading="lazy" />
+<figcaption>2012년 인터넷 실명제를 위헌으로 결정한 헌법재판소.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 - **헌법재판소, 2018헌마730 결정 (인터넷 접근 제한, 2020):** 재판소는 수용자의 인터넷 접근이 완전히 거부된 사안을 심리하였다. 구체적 사실관계(보안 우려)에서는 제한을 인정하면서도, 재판소는 인터넷 접근이 "표현의 자유, 알 권리, 교육을 받을 권리를 포함한 기본권의 행사와 밀접하게 연결되어 있다"고 인정하여, 수용시설 외의 맥락에서 포괄적 인터넷 거부가 위헌일 수 있다는 신호를 보냈다.
 
 - **서울행정법원, 디지털 격차와 고령자 접근 (2023):** 법원은 고령 시민의 인터넷 접근이나 디지털 리터러시 부족에 대한 적절한 배려 없이 특정 사회복지 급여의 전달을 디지털 전용으로 전환한 정부의 조치가 지능정보화 기본법 제42조의 정보격차 해소 의무를 위반한다고 판시하였다.
@@ -85,6 +91,11 @@ lastUpdated: "2026-03-16"
 ### 주요 판례
 
 - **Packingham v. North Carolina (582 U.S. 98, 2017):** 연방대법원은 등록 성범죄자의 소셜 미디어 접근을 금지하는 노스캐롤라이나 법률을 위헌 판결하며, 인터넷을 "현대의 공론장"이라 하고 인터넷 접근이 수정헌법 제1조에 따른 "발언과 경청에 중요하다"고 판시하였다. 인터넷 접근에 대한 권리 그 자체를 확립하지는 않았으나, 이 결정은 인터넷이 민주적 참여에서 하는 근본적 역할을 인정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="패킹엄 대 노스캐롤라이나 사건(2017)을 판결한 미국 연방대법원." loading="lazy" />
+<figcaption>패킹엄 대 노스캐롤라이나 사건(2017)을 판결한 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 - **Ohio Telecom Association v. FCC (제6순회법원, 2025):** 제6순회법원은 FCC의 2024년 망 중립성 규칙과 광대역 Title II 분류 복원을 무효화하며, West Virginia v. EPA (2022)에서 확립된 "주요 문제 원칙"에 따라 명확한 의회 수권 없이 FCC가 광대역을 재분류할 권한이 없다고 판시하였다. 이 결정으로 광대역 규제는 법적 불확실성 상태에 놓여 있다.
 
@@ -118,6 +129,11 @@ BNetzA의 통신 규제기관과 광대역 권리 집행 기관으로서의 이�
 
 - **BVerfG, Hartz IV 결정 (1 BvL 1/09, 2010):** 헌법재판소는 기본법 제1조 제1항의 인간의 존엄 보장과 제20조 제1항의 사회국가 원칙의 결합이 사회적 조건에 따라 진화하는 존엄한 최소생존에 대한 기본권을 확립한다고 판시하였다. 이 사건은 인터넷 접근 권리에 선행하였으나, 후속 학술적 논평과 정부 정책은 이 원칙을 현대적 존재의 필수 구성요소로서의 인터넷 접속에 명시적으로 확장하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="카를스루에의 연방헌법재판소." loading="lazy" />
+<figcaption>카를스루에의 연방헌법재판소.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 - **BVerfG, 컴퓨터 기본권 (1 BvR 370/07, 2008):** 재판소는 "정보기술 시스템의 기밀성과 무결성에 대한 기본권"(Grundrecht auf Gewährleistung der Vertraulichkeit und Integrität informationstechnischer Systeme)이라는 새로운 기본권을 인정하였다. 국가 감시에 초점을 맞추었으나, 이 결정은 디지털 인프라 접근의 헌법적 중요성을 묵시적으로 확인하였다.
 
 - **BSG, 사회부조에서의 인터넷 비용 (B 14 AS 6/18 R, 2020):** 연방사회법원은 인터넷 접근 비용이 SGB XII가 보장하는 기준 급여 필요에 해당한다고 판시하여, 복지 수급자가 인터넷 접속 비용을 지원받을 법적 수급권이 있음을 확인하였다.
@@ -147,6 +163,11 @@ BNetzA의 통신 규제기관과 광대역 권리 집행 기관으로서의 이�
 ### 주요 판례법
 
 - **Yıldırım v. Turkey (ECtHR, 2012, App. No. 3111/10):** 터키가 단일 페이지를 겨냥한 법원 명령에 근거하여 Google Sites 전체에 대한 접근을 차단한 사건에서 제10조 위반을 인정하였다. 재판소는 "인터넷은 이제 개인이 표현의 자유와 정보의 권리를 행사하는 주요 수단 중 하나가 되었다"고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소." loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **Cengiz and Others v. Turkey (ECtHR, 2015, App. No. 48226/10):** 터키의 YouTube 일괄 차단에서 제10조 위반을 인정하였다. 재판소는 YouTube가 "표현의 자유를 행사하기 위한 중요한 플랫폼"이 되었으며 일괄 차단은 비례적이지 않다고 강조하였다.
 

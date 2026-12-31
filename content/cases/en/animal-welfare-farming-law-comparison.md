@@ -4,7 +4,8 @@ name: "Animal Welfare in Farming: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Agricultural Law", "Animal Welfare", "Food Production"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f6/Free_Range_Chickens_-_geograph.org.uk_-_395034.jpg"
+imageCredit: "Martin Addison, <a href=\"https://commons.wikimedia.org/wiki/File:Free_Range_Chickens_-_geograph.org.uk_-_395034.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Animal_welfare"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ South Korea has experienced devastating avian influenza outbreaks (most notably 
 
 **Absence of Federal Farm Animal Welfare Law:** The United States is unique among developed countries in having no comprehensive federal statute governing the welfare of farm animals during their lives on farms. The Animal Welfare Act (7 U.S.C. Section 2132(g)) explicitly excludes "farm animals, such as, but not limited to livestock or poultry, used or intended for use as food or fiber."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Gestation_crates_3.jpg" alt="Sow gestation crates in a U.S. pig farm; California’s Proposition 12 bans the sale of pork from such systems." loading="lazy" />
+<figcaption>Sow gestation crates in a U.S. pig farm; California’s Proposition 12 bans the sale of pork from such systems.<span class="credit">Humane Society of the United States, <a href="https://commons.wikimedia.org/wiki/File:Gestation_crates_3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **Humane Methods of Slaughter Act (HMSA, 7 U.S.C. Section 1901):** Requires that covered animals (cattle, calves, horses, mules, sheep, swine, goats) be rendered insensible to pain by a "single blow or gunshot or an electrical, chemical or other means that is rapid and effective" before shackling, hoisting, throwing, casting, or cutting. The HMSA exempts slaughter "in accordance with the ritual requirements of the Jewish faith or any other religious faith" from the stunning requirement. Critically, the HMSA does not cover poultry -- more than 9 billion chickens and turkeys slaughtered annually -- under its protections.
 
 **State Ballot Initiatives -- Proposition 12:**
@@ -92,6 +98,11 @@ California's Proposition 12 (Prevention of Cruelty to Farm Animals Act, 2018) es
 ### Legal Framework
 
 **Grundgesetz Article 20a (Constitutional Animal Welfare):** Since 2002, the German Basic Law has included animal welfare as a state objective: "The state shall protect the natural foundations of life and animals by legislation and, in accordance with law and justice, by executive and judicial action" (Der Staat schützt auch in Verantwortung für die künftigen Generationen die natürlichen Lebensgrundlagen und die Tiere). This constitutional provision elevates animal welfare to a value that must be balanced against other constitutional rights, including freedom of religion (Article 4) and freedom of occupation (Article 12).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Schweinehochhaus_in_Maasdorf.jpg/1280px-Schweinehochhaus_in_Maasdorf.jpg" alt="The multi-storey pig unit (Schweinehochhaus) in Maasdorf, Saxony-Anhalt, a symbol of the German debate over intensive livestock housing." loading="lazy" />
+<figcaption>The multi-storey pig unit (Schweinehochhaus) in Maasdorf, Saxony-Anhalt, a symbol of the German debate over intensive livestock housing.<span class="credit">Deutsches Tierschutzbüro, <a href="https://commons.wikimedia.org/wiki/File:Schweinehochhaus_in_Maasdorf.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Tierschutzgesetz (TierSchG):** Germany's Animal Welfare Act, originally enacted in 1972, establishes the fundamental principle that "no one may cause an animal pain, suffering, or harm without reasonable cause" (Section 1). For farm animals, the Act requires species-appropriate husbandry (artgerechte Haltung), adequate space and movement, appropriate feeding, and minimization of stress during transport and slaughter.
 
@@ -127,6 +138,11 @@ The Borchert Commission (Kompetenznetzwerk Nutztierhaltung), chaired by former A
 ### EU Treaty Basis
 
 **TFEU Article 13:** "In formulating and implementing the Union's agriculture, fisheries, transport, internal market, research and technological development and space policies, the Union and the Member States shall, since animals are sentient beings, pay full regard to the welfare requirements of animals." This provision, introduced by the Lisbon Treaty, creates a legal obligation to consider animal welfare across all relevant EU policy areas.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/Battery-farm.jpg" alt="Hens in conventional battery cages, which the EU banned from 2012 under Directive 1999/74/EC." loading="lazy" />
+<figcaption>Hens in conventional battery cages, which the EU banned from 2012 under Directive 1999/74/EC.<span class="credit">Maqi, <a href="https://commons.wikimedia.org/wiki/File:Battery-farm.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Current Legislative Framework
 

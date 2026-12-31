@@ -4,7 +4,8 @@ name: "Failure to Report Crime: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Legal Ethics", "Public Safety"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Misprision_of_felony"
 lastUpdated: "2026-03-11"
@@ -105,6 +106,11 @@ Germany's approach to failure to report crime is distinctive in its focus on fut
 
 Following revelations of widespread institutional child sexual abuse in Germany, the Gesetz zur Bekämpfung sexualisierter Gewalt gegen Kinder (Act to Combat Sexual Violence Against Children) of June 2021 expanded Section 138 to include child sexual abuse offenses (Section 176 StGB) among the enumerated offenses that must be reported. This was a significant expansion, as previously only the most serious sexual offenses triggered the reporting obligation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="The Reichstag building in Berlin, seat of the Bundestag" loading="lazy" />
+<figcaption>The Reichstag building in Berlin, seat of the Bundestag<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Section 139 -- Exemptions and Privileges
 
 Section 139 provides important limitations on the reporting obligation:
@@ -119,11 +125,21 @@ Section 139 provides important limitations on the reporting obligation:
 
 Germany does not criminalize the mere failure to report a past crime. Section 138 applies only where the crime has been planned or where its commission is ongoing and the result can still be averted. This reflects the German legal tradition's distinction between obligations of prevention (Gefahrenabwehr) and obligations to assist prosecution of past events.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### European Court of Human Rights
 
 The ECHR has addressed reporting obligations primarily through the positive obligations doctrine:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Z and Others v. United Kingdom (Application No. 29392/95, 2001):** The Court found a violation of Article 3 where British social services failed to protect children from severe abuse and neglect despite having knowledge of the situation. The Court established that states have positive obligations to take reasonable measures to prevent inhuman treatment of which they knew or ought to have known.
 
@@ -132,6 +148,11 @@ The ECHR has addressed reporting obligations primarily through the positive obli
 ### EU Whistleblower Protection Directive 2019/1937
 
 This Directive establishes EU-wide minimum standards for the protection of persons who report breaches of Union law. While focused on corporate and regulatory violations rather than traditional criminal offenses, the Directive reflects the EU's recognition that reporting obligations must be accompanied by protections against retaliation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="The plenary chamber of the European Parliament in Strasbourg" loading="lazy" />
+<figcaption>The plenary chamber of the European Parliament in Strasbourg<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### EU Anti-Money Laundering Directives
 

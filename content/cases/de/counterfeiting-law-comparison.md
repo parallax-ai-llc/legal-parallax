@@ -4,7 +4,8 @@ name: "Geldfälschung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafrecht", "Finanzkriminalität", "Währungsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg/1280px-Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg"
+imageCredit: "DXR, <a href=\"https://commons.wikimedia.org/wiki/File:Seat_of_the_European_Central_Bank_and_Frankfurt_Skyline_at_dawn_20150422_1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Counterfeit"
 lastUpdated: "2026-03-11"
@@ -98,6 +99,11 @@ Der Secret Service wurde 1865 speziell zur Bekämpfung der Geldfälschung gegrü
 
 **Fox v. State of Ohio, 46 U.S. 410 (1847):** Als einer der frühesten Fälle des Obersten Gerichtshofs zur Geldfälschung stellte Fox fest, dass sowohl Bundes- als auch Einzelstaaten Fälschungsstraftaten aus derselben Handlung verfolgen können, ohne gegen die Doppelbestrafungsklausel zu verstoßen. Der Angeklagte war von Gerichten in Ohio wegen Weitergabe eines gefälschten Silberdollars verurteilt worden. Der Oberste Gerichtshof entschied, dass die staatliche Strafverfolgung wegen des gegenüber dem einzelnen Opfer begangenen Betrugs sich von der Bundesstraftat gegen das nationale Währungssystem unterscheide, und begründete damit die Doktrin der doppelten Souveränität im Fälschungskontext.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>In Fox v. State of Ohio (1847) entschied der U.S. Supreme Court, dass sowohl der Bund als auch die Bundesstaaten fälschungsbezogenes Verhalten bestrafen dürfen.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Operation Smoking Dragon und Operation Royal Charm (2002-2005):** Diese beiden parallelen verdeckten Operationen von Bundesagenten in New Jersey und Kalifornien zielten auf Mitglieder chinesischer Triaden-Syndikate ab, die mit Superdollars handelten -- gefälschten 100-Dollar-Noten außergewöhnlicher Qualität, die vermutlich aus Nordkorea stammten. Die Operationen führten zur Festnahme von mindestens 87 Personen und zur Beschlagnahme von ca. 4,5 Millionen Dollar in Fälschungen. Die Fälle verdeutlichten die Überschneidung von Geldfälschung mit organisierter Kriminalität und nationalen Sicherheitsinteressen.
 
 **Anatasios Arnaouti (2005):** Obwohl in Manchester, England, verfolgt, war an diesem Fall der U.S. Secret Service maßgeblich beteiligt. Arnaouti leitete eine Fälschungsoperation, die über 18 Monate etwa 35 Millionen Dollar an gefälschten 100-US-Dollar-Noten und 2,5 Millionen GBP an gefälschten 10-Pfund-Noten herstellte. Er wurde zu acht Jahren Freiheitsstrafe verurteilt. Der Fall veranschaulichte die extraterritoriale Reichweite der US-Fälschungsverfolgung durch internationale Kooperationsabkommen.
@@ -142,6 +148,11 @@ In minder schweren Fällen des Absatzes 1 beträgt die Strafe Freiheitsstrafe vo
 
 Das Bundeskriminalamt (BKA) fungiert als Deutschlands zentrale Behörde für Ermittlungen zur Geldfälschung und koordiniert mit dem European Counterfeit Currency Centre von Europol. Die Deutsche Bundesbank betreibt das Nationale Analysezentrum zur Untersuchung und Klassifizierung gefälschter Euro-Banknoten, wie es die EU-Verordnung 1338/2001 vorschreibt.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Bka-wiesbaden-w1.jpg/1280px-Bka-wiesbaden-w1.jpg" alt="Luftbild des Bundeskriminalamts in Wiesbaden" loading="lazy" />
+<figcaption>Das Bundeskriminalamt in Wiesbaden ist Deutschlands Zentralstelle für Falschgeldermittlungen und arbeitet mit dem Europäischen Falschgeldzentrum bei Europol zusammen.<span class="credit">Wo st 01 (There are 682 Pictures in my Category ) See also Toolserver, <a href="https://commons.wikimedia.org/wiki/File:Bka-wiesbaden-w1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 In der ersten Hälfte des Jahres 2024 wurden in Deutschland etwa 38.600 gefälschte Euro-Banknoten mit einem Nennwert von etwa 2,4 Millionen Euro entdeckt -- ein Anstieg von 29 % gegenüber der zweiten Hälfte 2023, wenngleich weiterhin historisch niedrig im Verhältnis zum Volumen des echten Umlaufgeldes.
 
 ### Wegweisende Fälle
@@ -184,6 +195,11 @@ Obwohl die EMRK keine speziell die Geldfälschung betreffenden Bestimmungen enth
 ### Europol und institutionelle Durchsetzung
 
 Europol betreibt das European Counterfeit Currency Centre, das als zentrale EU-Drehscheibe für strategische und operative Analysen zur Euro-Fälschung dient. Im Jahr 2024 berichtete die Europäische Zentralbank, dass die Zahl gefälschter Euro-Banknoten historisch niedrig blieb, mit etwa 467.000 aus dem Umlauf genommenen Fälschungen EU-weit -- ein Wert, der einen vernachlässigbaren Bruchteil der etwa 30 Milliarden im Umlauf befindlichen echten Banknoten darstellt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/38/Europol_Headquarters%2C_The_Hague%2C_Netherlands_-_20100609.jpg" alt="Europol-Hauptsitz in Den Haag" loading="lazy" />
+<figcaption>Das Europäische Falschgeldzentrum bei Europol in Den Haag ist die EU-Drehscheibe für die Analyse von Euro-Fälschungen; 2024 wurden rund 467.000 falsche Euro-Banknoten aus dem Verkehr gezogen.<span class="credit">Pikachu., <a href="https://commons.wikimedia.org/wiki/File:Europol_Headquarters,_The_Hague,_Netherlands_-_20100609.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Wegweisende Fälle und Entwicklungen
 

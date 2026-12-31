@@ -4,7 +4,8 @@ name: "Bank Fraud: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Financial Crime", "Banking Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/U.S._Department_of_Justice_headquarters%2C_August_12%2C_2006.jpg/1280px-U.S._Department_of_Justice_headquarters%2C_August_12%2C_2006.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:U.S._Department_of_Justice_headquarters,_August_12,_2006.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bank_fraud"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ The Specific Economic Crimes Act also targets employees of financial institution
 
 **Woori Bank Embezzlement Case (2025):** The Supreme Court of Korea finalized criminal sentences in a case involving approximately 70 billion won in embezzlement from Woori Bank. The principal defendants were sentenced to 15 years and 12 years imprisonment respectively, both convicted under the Act on the Aggravated Punishment of Specific Economic Crimes.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/38/Woori_Bank-HQ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" alt="Woori Bank headquarters in Seoul" loading="lazy" />
+<figcaption>Woori Bank headquarters in Seoul; embezzlement by employees of Korean banks is prosecuted as aggravated breach of trust and embezzlement.<span class="credit">IRTC1015, <a href="https://commons.wikimedia.org/wiki/File:Woori_Bank-HQ.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Daewoo Group Bank Loan Fraud (1999-2006):** Daewoo founder Kim Woo-choong was convicted of securing billions of dollars in fraudulent bank loans by fabricating accounts and falsifying approximately $43 billion in assets. He was sentenced to 10 years imprisonment and ordered to forfeit $22 billion, making it the largest financial fraud prosecution in Korean history at the time.
 
 ### Procedural Features
@@ -105,6 +111,11 @@ In addition, courts may order restitution under the Mandatory Victims Restitutio
 ### Landmark Cases
 
 **Loughrin v. United States, 573 U.S. 351 (2014):** The Supreme Court unanimously held that a conviction under section 1344(2) does not require the government to prove that the defendant intended to defraud a financial institution. The defendant had stolen checks from mailboxes, altered them, and used them to make purchases at Target stores, then returned the items for cash. The Court ruled that the "by means of" language in subsection (2) limits the statute's reach to cases where the misrepresentation has some real connection to a federally insured bank, satisfying the federal interest requirement.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The United States Supreme Court Building in Washington, D.C., whose decisions set the constitutional limits discussed here.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Shaw v. United States, 580 U.S. 63 (2016):** The Supreme Court clarified that a scheme to defraud a bank's customer is inherently a scheme to defraud the bank under section 1344(1), because the bank has a property interest in its customers' deposits. The defendant had obtained a customer's bank account information and transferred funds to accounts he controlled. The Court held that the defendant need not have specifically intended to harm the bank, as the bank's property interest was sufficient.
 
@@ -156,6 +167,11 @@ Fines in Germany are calculated under the daily rate system (Tagessatzsystem): t
 
 **Wirecard Scandal (2020-present):** Germany's largest post-war financial fraud case involved Wirecard AG, a Munich-based payment processing company that fabricated EUR 1.9 billion in assets. CEO Markus Braun was arrested in June 2020 and faced trial beginning in December 2022 on charges including organized fraud, falsification of financial statements, market manipulation, and defrauding banks of approximately EUR 1.75 billion. Former COO Jan Marsalek fled to Belarus and remains on Europol's most wanted list with an Interpol Red Notice. The case exposed severe regulatory failures at the Federal Financial Supervisory Authority (BaFin) and prompted sweeping reforms to German financial oversight.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg/1280px-Wirecard_headquarters%2C_Aschheim_%2849556187461%29.jpg" alt="Former Wirecard headquarters in Aschheim near Munich" loading="lazy" />
+<figcaption>The former Wirecard headquarters in Aschheim; the 2020 collapse over 1.9 billion euros of missing cash became Germany’s largest post-war accounting fraud.<span class="credit">Leo Molatore, <a href="https://commons.wikimedia.org/wiki/File:Wirecard_headquarters,_Aschheim_(49556187461).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **Flowtex Scandal (1994-2000):** Flowtex Technologie, based in Ettlingen, defrauded German banks of approximately EUR 1.5 billion through a leasing scheme involving fictitious horizontal drilling machines. Company founder Manfred Schmider was convicted of fraud and sentenced to over 11 years imprisonment. The case was one of the largest bank fraud prosecutions in German history prior to Wirecard.
 
 ### Procedural Features
@@ -172,6 +188,11 @@ The European Union addresses bank fraud through a multi-layered framework of dir
 
 **Directive (EU) 2017/1371 -- PIF Directive (Protection of EU Financial Interests):**
 Adopted on 5 July 2017, this directive harmonizes definitions of criminal offenses affecting the EU's financial interests and establishes minimum penalties. It covers fraud (including cross-border VAT fraud involving total damage of at least EUR 10 million), corruption, money laundering, and misappropriation. Member States must provide for a maximum penalty of at least 4 years of imprisonment where the financial damage to the EU budget exceeds EUR 100,000.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="Courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>The main courtroom of the European Court of Human Rights in Strasbourg, where the Convention case law cited here was decided.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Directive (EU) 2019/713 -- Non-Cash Payments Fraud Directive:**
 Adopted on 17 April 2019, this directive criminalizes fraud and counterfeiting of non-cash means of payment, including bank cards, electronic transfers, and virtual currencies. It requires Member States to ensure that:

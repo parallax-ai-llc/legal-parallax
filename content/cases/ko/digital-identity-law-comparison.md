@@ -4,7 +4,8 @@ name: "디지털 신원 규제: 비교법적 분석"
 date: "2026-03-16"
 nationality: "국제비교"
 occupation: ["법적 분석", "비교법", "프라이버시 및 신원"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Neuer_deutscher_Personalausweis_ab_1._November_2010%2C_Vorderseite_%28Muster%29.jpg"
+imageCredit: "Bundesministerium des Innern (Berlin), <a href=\"https://commons.wikimedia.org/wiki/File:Neuer_deutscher_Personalausweis_ab_1._November_2010,_Vorderseite_(Muster).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Digital_identity"
 lastUpdated: "2026-03-16"
@@ -58,6 +59,11 @@ lastUpdated: "2026-03-16"
 - **헌법재판소 주민등록번호 결정(2015, 2011헌마731):** 헌법재판소는 정부가 주민등록번호 체계에 대한 적절한 보호장치를 수립하지 못한 것이 헌법적 정보자기결정권을 침해한다고 판시하여, 국회에 민간 주체의 주민등록번호 수집을 제한하는 법률을 제정하도록 명하였다. 이 획기적 결정은 2014년 개인정보보호법 개정으로 이어졌으며 한국의 디지털 신원 정책을 근본적으로 재형성하였다.
 - **경찰청 안면인식 조사(2024):** 개인정보보호위원회는 경찰청이 공공행사에서 안면인식 신원 확인 시스템을 배치한 것을 조사하여, 해당 시스템의 생체인식 데이터 처리가 개인정보보호법 제23조에 따른 충분한 법적 근거를 결여하고 있다고 판단하고 실시간 안면인식을 통한 군중 모니터링의 중단을 명하였다.
 - **통신사 본인확인 데이터 유출(2023):** 개인정보보호위원회는 이름, 주민등록번호, 전화번호를 포함한 1,800만 가입자의 본인확인 기록이 노출된 데이터 유출 사건에 대해 LGU+에 68억 원(약 510만 달러)의 과징금을 부과하였으며, 이는 당시 한국 역대 최대 개인정보보호 과징금이었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="2015년 주민등록번호 제도에 관한 결정에서 개인정보자기결정권을 근거로 삼은 헌법재판소" loading="lazy" />
+<figcaption>2015년 주민등록번호 제도에 관한 결정에서 개인정보자기결정권을 근거로 삼은 헌법재판소<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 미국
 
@@ -125,6 +131,11 @@ lastUpdated: "2026-03-16"
 - **BSI Smart-eID 보안 평가(2024):** BSI는 Smart-eID 솔루션(물리적 카드를 요구하지 않고 스마트폰의 보안 요소에 eID 자격증명을 저장하는 방식)에 대한 보안 평가를 실시하여, eIDAS에 따라 "상당" 보증수준으로 인증하고 "높음" 보증수준 달성을 위한 조건을 확인하였다.
 - **함부르크 데이터보호청 화상 본인확인 결정(2023):** 함부르크 데이터보호위원은 은행 및 통신사업자가 원격 신원 확인에 사용하는 화상 본인확인 절차(VideoIdent)가 GDPR의 투명성 및 데이터 최소화 요건을 준수하여야 한다고 판시하여, 확인 거래 이후 전체 영상 녹화의 보존을 금지하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="인구조사 판결(1983)에서 정보자기결정권을 도출한 독일 연방헌법재판소" loading="lazy" />
+<figcaption>인구조사 판결(1983)에서 정보자기결정권을 도출한 독일 연방헌법재판소<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU 체계
 
 ### 협약 조항
@@ -151,12 +162,22 @@ lastUpdated: "2026-03-16"
   - **제25조 -- 설계에 의한 데이터 보호:** 디지털 신원 시스템이 설계 단계부터 데이터 보호 원칙(최소화, 목적 제한, 저장 제한)을 구현하도록 요구한다.
   - **제35조 -- 데이터 보호 영향평가:** 식별 목적의 생체인식 데이터 처리는 의무적 데이터 보호 영향평가 요건을 촉발한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Berlaymont_EU_Building-Brussels.jpg/1280px-Berlaymont_EU_Building-Brussels.jpg" alt="eIDAS 2.0에 따른 유럽 디지털신원지갑을 제안한 브뤼셀의 유럽연합 집행위원회" loading="lazy" />
+<figcaption>eIDAS 2.0에 따른 유럽 디지털신원지갑을 제안한 브뤼셀의 유럽연합 집행위원회<span class="credit">acediscovery, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_EU_Building-Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 주요 판례 및 결정
 
 - **S. and Marper v. United Kingdom (유럽인권재판소, 대재판부, 2008):** 포괄적 생체인식 데이터 보존이 ECHR 제8조를 위반한다고 확립한 획기적 결정으로, 국가 신원 데이터베이스의 설계에 직접적인 함의를 지닌다.
 - **CJEU, 병합사건 C-511/18, C-512/18 및 C-520/18, La Quadrature du Net (2020):** CJEU는 신원과 연결된 메타데이터의 일반적이고 무차별적인 보존이 EU 기본권을 침해한다고 판시하여, 디지털 신원 거래 기록에 적용 가능한 원칙을 확립하였다.
 - **CJEU, Case C-205/21, Ministerstvo na vatreshnite raboti (2023):** CJEU는 경찰의 생체인식 식별 데이터베이스 사용 조건에 관해 판시하여, 접근이 진정하고 현존하거나 예측 가능한 중대한 위협의 경우로 제한되어야 하고, 비례적이어야 하며, 사법적 또는 독립적 검토의 대상이 되어야 한다고 요구하였다.
 - **EDPB EUDI 지갑 의견(2024):** 유럽데이터보호위원회는 EUDI 지갑 시행령에 관한 의견을 채택하여, 강력한 비연결성(지갑 거래의 상관관계 방지), 각 공개에 대한 사용자 동의, 지갑 제공자에 의한 중앙집중적 거래 기록의 금지 필요성을 강조하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="스트라스부르 유럽인권재판소의 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

@@ -4,7 +4,8 @@ name: "내부자 거래: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["형법", "증권법", "금융범죄"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/No_Known_Restrictions_Trading_Floor%2C_New_York_Stock_Exchange_%28Highsmith_LOC%29_%286718386525%29.jpg/1280px-No_Known_Restrictions_Trading_Floor%2C_New_York_Stock_Exchange_%28Highsmith_LOC%29_%286718386525%29.jpg"
+imageCredit: "Carol M. Highsmith, <a href=\"https://commons.wikimedia.org/wiki/File:No_Known_Restrictions_Trading_Floor,_New_York_Stock_Exchange_(Highsmith_LOC)_(6718386525).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Insider_trading"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 내부자 거래 규제 체계는 2009년 국가 증권 규제의 전면적 개편으로 제정된 자본시장과 금융투자업에 관한 법률(자본시장법)에 의해 규율된다. 자본시장법 제174조는 한국거래소에 상장된 회사의 일정한 내부자 -- 임원, 직원, 10퍼센트 이상 보유 대주주, 규제 권한을 행사하는 자 포함 -- 가 미공개 중요 정보를 보유한 상태에서 해당 회사의 증권을 거래하는 것을 금지한다. 이 금지는 내부자로부터 직접 정보를 수령한 자(1차 정보수령자)에게도 확대된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="부산의 한국거래소 본사" loading="lazy" />
+<figcaption>부산의 한국거래소 본사. 한국거래소 시장에서의 내부자거래는 자본시장법 제174조로 금지된다.<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 중요 정보란 발행인의 사업 또는 경영에 관한 정보로서 공중에 공개되지 아니하고 투자자의 투자 결정이나 증권 가격에 중대한 영향을 미칠 가능성이 있는 정보로 정의된다.
 
@@ -71,6 +77,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 미국은 내부자 거래를 명시적으로 정의하거나 금지하는 독립적인 연방 법률이 없다. 대신, 내부자 거래 책임은 1934년 증권거래법 제10조 (b)항 및 SEC 규칙 10b-5의 포괄적 사기금지 조항에 대한 판례 해석을 통해 발전하였으며, 이는 모든 자에게 증권의 매매와 관련하여 "사기를 위한 모든 수단, 계획 또는 기교"의 사용 또는 "사기 또는 기만으로 작용하거나 작용할 모든 행위, 관행 또는 거래 방식"의 사용을 금지한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="워싱턴 D.C.의 미국 증권거래위원회(SEC) 본부" loading="lazy" />
+<figcaption>증권거래법 제10조(b)와 Rule 10b-5에 근거해 내부자거래 민사 제재를 제기하는 미국 증권거래위원회(SEC) 본부.<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 추가적 법률적 근거에는 다음이 포함된다:
 
@@ -161,6 +172,11 @@ BaFin은 과실 또는 경미한 위반에 대해 과징금을 부과할 수 있
 
 연방금융감독청(Bundesanstalt für Finanzdienstleistungsaufsicht, BaFin)이 주요 집행 기관이다. BaFin은 증권시장을 감시하고, 내부자 거래 혐의를 조사하며, 형사 절차를 위해 검찰에 사건을 회부할 수 있다. Wirecard 스캔들 이후 2021년 금융시장건전성강화법(FISG)이 BaFin의 권한을 확대하여 상장기업의 재무제표에 대한 법정감사 수행 권한을 부여하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Bafin_Frankfurt.jpg/1280px-Bafin_Frankfurt.jpg" alt="프랑크푸르트의 독일 연방금융감독청(BaFin)" loading="lazy" />
+<figcaption>독일의 주된 내부자거래 집행 기관인 연방금융감독청(BaFin)의 프랑크푸르트 증권감독 청사.<span class="credit">Asdrubal, <a href="https://commons.wikimedia.org/wiki/File:Bafin_Frankfurt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 주요 사건
 
 **포르셰-폭스바겐 인수 (2008~2015):** 독일의 가장 저명한 시장조작 및 내부자 거래 조사에서, BaFin은 폭스바겐 인수 시도에서의 역할에 대해 전 포르셰 CEO Wendelin Wiedeking과 CFO Holger Härter를 조사하였다. 포르셰는 비밀리에 VW 주식의 43퍼센트를 축적하고 추가 32퍼센트에 대한 미공개 옵션을 보유하여 일시적으로 폭스바겐을 시가총액 기준 세계 최고 가치 기업으로 만드는 쇼트스퀴즈를 유발하였다. Wiedeking과 Härter는 2016년 슈투트가르트 지방법원에서 시장을 조작할 의도가 있었다는 증거가 불충분하다는 이유로 시장조작 혐의에 대해 무죄를 선고받았다.
@@ -194,6 +210,11 @@ EU의 시장남용 규제 체계는 2014년에 채택된 두 가지 주요 수�
 ### Spector 추정
 
 Spector Photo Group NV v. CBFA (Case C-45/08, 2009)에서, 유럽연합사법재판소(CJEU)는 내부정보를 보유하고 관련 금융상품을 거래한 자가 해당 정보를 "이용"한 것이라는 반증 가능한 추정을 확립하였다. CJEU는 피고인이 추정을 반증할 권리를 보유하고 방어권이 보장되므로 이 추정이 유럽인권협약 제6조 제2항에 따른 무죄추정을 위반하지 않는다고 판시하였다. 이 객관적 접근 -- 보유 + 거래 = 이용 추정 -- 은 미국의 주관적 고의 요건에 비하여 규제기관의 입증 부담을 현저히 낮추었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>Spector Photo Group(2009)에서 내부정보 &quot;이용&quot;에 관한 반증 가능한 추정을 정립한 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### ECHR 판례법
 

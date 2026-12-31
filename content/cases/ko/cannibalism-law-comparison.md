@@ -4,7 +4,8 @@ name: "식인 관련 법률: 비교법적 분석"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Human Dignity Law", "Bioethics"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/The_Raft_of_the_Medusa_-_Louvre.jpg/1280px-The_Raft_of_the_Medusa_-_Louvre.jpg"
+imageCredit: "Théodore Géricault, <a href=\"https://commons.wikimedia.org/wiki/File:The_Raft_of_the_Medusa_-_Louvre.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cannibalism"
 lastUpdated: "2026-03-11"
@@ -77,6 +78,11 @@ lastUpdated: "2026-03-11"
 
 **R v. Dudley and Stephens (1884):** 영국 판례이지만 생존을 위한 식인에 관한 미국법에 깊은 영향을 미쳤다. 요트가 침몰한 후 선원 Thomas Dudley와 Edwin Stephens는 해상에서 20일간 표류한 후 객실 소년 Richard Parker를 살해하고 먹었다. 왕립재판소(Queen's Bench Division)는 긴급피난 항변을 배척하며, 무고한 생명을 빼앗는 것은 결코 긴급피난으로 정당화될 수 없다고 판시했다. 이 원칙은 미국 법원에 의해 채택되어 지배적 견해로 남아 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/50/RichardParkerTombstone.jpg" alt="사우샘프턴 피어트리 그린 예수 예배당의 리처드 파커 추모비" loading="lazy" />
+<figcaption>해상에서 살해되어 R v. Dudley and Stephens(1884) 사건의 발단이 된 사환 리처드 파커의 사우샘프턴 추모비.<span class="credit">Hethurs ( talk ) 18:11, 22 May 2008 (UTC), <a href="https://commons.wikimedia.org/wiki/File:RichardParkerTombstone.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Jeffrey Dahmer (Wisconsin, 1992):** 아마도 가장 악명 높은 미국 식인 사건으로, Jeffrey Dahmer는 1978년부터 1991년 사이에 17명의 남성과 소년을 살해하고 여러 피해자의 일부를 섭취했다. Wisconsin에 구체적인 식인 법률이 없기 때문에 Dahmer는 식인이 아닌 살인으로 기소되었다. 그는 15건의 살인으로 유죄 판결을 받고 15회 연속 무기징역을 선고받았다.
 
 **Albert Fish (New York, 1935):** Fish는 10세 Grace Budd를 납치하고 살해하여 유해의 일부를 섭취한 혐의로 살인 유죄 판결을 받고 사형에 처해졌다. 그의 재판은 식인 행위를 수반하는 사건에서의 심신상실 항변에 관한 중요한 문제를 제기했다.
@@ -95,6 +101,11 @@ lastUpdated: "2026-03-11"
 
 Armin Meiwes 사건은 현대 유럽 법학에서 가장 법적으로 중요한 식인 사건이다. 2001년 Meiwes는 살해되고 섭취되는 것에 동의하는 자발적 피해자를 구하는 인터넷 광고를 게시했다. Bernd Jürgen Brandes가 응답하여 2001년 3월 9일 Rotenburg에 있는 Meiwes의 집을 방문했고, Meiwes는 그의 동의하에 그를 살해하고 이후 수개월에 걸쳐 시신의 일부를 섭취했다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Landgericht_Kassel.jpg/1280px-Landgericht_Kassel.jpg" alt="독일 카셀 지방법원 청사" loading="lazy" />
+<figcaption>카셀 지방법원은 2004년 Armin Meiwes에게 처음 고살죄를 선고했으나 이 판결은 상고심에서 파기되었다.<span class="credit">Gerd Fahrenhorst, <a href="https://commons.wikimedia.org/wiki/File:Landgericht_Kassel.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **1심 재판 (LG Kassel, 2004):** Kassel 지방법원은 Meiwes를 모살(Mord, 형법 제211조)이 아닌 고살(Totschlag, 형법 제212조)로 유죄 선고하여 8년 6개월의 징역을 선고했다. 법원은 피해자의 동의가 항변은 아니지만, 제211조의 모살에 필요한 "비열한 동기"(niedrige Beweggründe) 요소를 부정한다고 판단했다.
 
 **연방대법원 항소 (BGH 2 StR 35/05, 2005):** 연방대법원은 고살 유죄 판결을 파기하고 재심을 명령하며, 하급심이 모살 구성요건 분석에서 오류를 범했다고 판시했다. 연방대법원은 성적 만족을 위한 살인(법원은 Meiwes가 성적으로 동기 부여되었다고 인정)이 형법 제211조의 "성욕 충족을 위한"(zur Befriedigung des Geschlechtstriebs) 살인에 해당하며, 이는 모살의 열거된 구성요건이라고 판시했다.
@@ -109,6 +120,11 @@ Armin Meiwes 사건은 현대 유럽 법학에서 가장 법적으로 중요한 
 | 성적 동기 | 성욕 충족을 위한 살인은 제211조에 따른 모살에 해당 |
 | 식인 동기 | 별도 분석 없음; 성적 동기에 포섭 |
 | 제216조 (촉탁 살인) | 법원이 적용을 배척; 피해자의 살해 "요청"이 촉탁 살인(Tötung auf Verlangen)으로 감경되지 않음 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="카를스루에의 연방대법원 청사" loading="lazy" />
+<figcaption>카를스루에의 연방대법원은 2005년(2 StR 35/05) Meiwes의 살해가 형법 제211조의 모살 요건을 충족한다고 판단했다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 촉탁 살인 (Tötung auf Verlangen)
 
@@ -127,6 +143,11 @@ Armin Meiwes 사건은 현대 유럽 법학에서 가장 법적으로 중요한 
 ### 유럽인권재판소
 
 어떤 ECHR 사건도 식인을 직접 다루지 않았지만, 법원의 판례법은 식인의 법적 취급과 관련된 여러 원칙을 확립한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>Pretty v. United Kingdom과 Laskey, Jaggard and Brown v. United Kingdom에서 스트라스부르 재판소는 중대한 신체 침해에서 동의의 역할을 제한했다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **제2조 -- 생명권:** 제2조에 따른 생명권은 소극적 의무(국가는 자의적으로 생명을 빼앗아서는 안 됨)와 적극적 의무(국가는 생명을 보호해야 함)를 모두 부과한다. Pretty v. United Kingdom(사건번호 2346/02, 2002)에서 법원은 제2조가 죽을 권리를 부여하는 것으로 해석될 수 없으며, 국가가 조력자살을 허용할 의무가 없다고 판시했다. 이에 따라 식인 목적으로 살해되는 것에 대한 동의는 국가가 존중해야 할 제2조상의 권리를 창설하지 않을 것이다.
 

@@ -4,7 +4,8 @@ name: "言论自由：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "宪法权利"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Supreme_Court_of_India_front_view_05.jpg/1280px-Supreme_Court_of_India_front_view_05.jpg"
+imageCredit: "Pinakpani, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_front_view_05.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_speech_by_country"
 lastUpdated: "2026-03-17"
@@ -81,6 +82,11 @@ Shreya Singhal v. Union of India（AIR 2015 SC 1523）这一里程碑式裁决�
 
 南非共和国1996年宪法第16条第1款保障表达自由权，包括"新闻和其他媒体自由"、"接收或传播信息或观点的自由"、"艺术创作自由"以及"学术自由和科学研究自由"。第16条第2款明确划定例外范围：战争宣传、煽动即时暴力以及"基于种族、民族、性别或宗教的仇恨鼓吹，且构成煽动造成伤害"。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="约翰内斯堡宪法山上的南非宪法法院" loading="lazy" />
+<figcaption>约翰内斯堡宪法山上的南非宪法法院<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 宪法法院在Islamic Unity Convention v. Independent Broadcasting Authority（2002 (4) SA 294 (CC)）案中确立了仇恨言论规制必须进行限缩解释以避免产生寒蝉效应。在Laugh It Off Promotions CC v. SAB International（2006 (1) SA 144 (CC)）案中，法院裁定商标保护不能凌驾于作为言论自由行使的戏仿权之上。
 
 Qwelane v. South African Human Rights Commission（2021 (6) SA 579 (CC)）这一标志性案件涉及2000年《促进平等和防止不公平歧视法》（PEPUDA，即《平等法》）第10条。记者Jon Qwelane于2008年发表了一篇恐同专栏文章。宪法法院认定原第10条过于宽泛而违宪，但发布了一项"读入"裁定，禁止"可被合理解读为表明明确意图具有伤害性、煽动伤害、或助长或宣传仇恨"的言论。法院发展了四项检验标准，涵盖语境、发言者和受众身份、表达内容及其可能产生的影响。
@@ -102,6 +108,11 @@ Qwelane v. South African Human Rights Commission（2021 (6) SA 579 (CC)）这一
 ### 巴西宪法框架
 
 1988年巴西宪法（Constituicao Federal，CF）提供了广泛的言论保护。第5条第IV款保障"思想的自由表达，禁止匿名"；第5条第IX款确保"知识、艺术、科学和传播活动的自由表达，不受审查或许可限制"；第5条第XIV款保障"获取信息的权利"。第220条规定"思想表达、创作、表述和信息不得以任何形式、过程或载体受到任何限制"，仅受有关未成年人保护（第220条第3段）和广告监管（第220条第4段）的宪法规定约束。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Supremo_Tribunal_Federal_em_Bras%C3%ADlia.JPG/1280px-Supremo_Tribunal_Federal_em_Bras%C3%ADlia.JPG" alt="位于巴西利亚的巴西联邦最高法院(STF)" loading="lazy" />
+<figcaption>位于巴西利亚的巴西联邦最高法院(STF)<span class="credit">Joehawkins, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_em_Bras%C3%ADlia.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 联邦最高法院（STF）在ADPF 130（2009年）案中废止了1967年《新闻法》（Lei de Imprensa，第5,250/1967号法律）的全部内容，这是一部军政府时期的法律，法院裁定其与1988年宪法的言论自由承诺不相容。在ADI 4815（2015年）案中，联邦最高法院裁定出版传记无需事先获得传记对象的授权，认定此类要求构成违宪的事先审查形式。
 

@@ -4,7 +4,8 @@ name: "成年年齢：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["憲法", "市民権", "青少年法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Korean_ballots_box.jpg/1280px-Korean_ballots_box.jpg"
+imageCredit: "revi, <a href=\"https://commons.wikimedia.org/wiki/File:Korean_ballots_box.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/kr/deed.en\">CC BY 2.0 kr</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Age_of_majority"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-11"
 
 米国には単一の統一された成年年齢がない。合衆国憲法修正第26条（1971年7月1日批准）は18歳以上の市民から投票権を否定してはならないと規定し、政治的成年の憲法上の下限を創設している。しかし、各州は修正第10条の権限留保に基づき民事目的の成年年齢を定める権限を保持している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Notes_Related_to_Certification_of_the_26th_Amendment_to_the_U.S._Constitution_-_DPLA_-_14f12088e06a08180ab0a12ce01052c7_%28page_1%29.jpg/1280px-Notes_Related_to_Certification_of_the_26th_Amendment_to_the_U.S._Constitution_-_DPLA_-_14f12088e06a08180ab0a12ce01052c7_%28page_1%29.jpg" alt="米国の選挙権年齢を18歳に引き下げた憲法修正第26条（1971年）の認証に関する国立公文書館の記録。" loading="lazy" />
+<figcaption>米国の選挙権年齢を18歳に引き下げた憲法修正第26条（1971年）の認証に関する国立公文書館の記録。<span class="credit">Office of the President (U.S. National Archives), <a href="https://commons.wikimedia.org/wiki/File:Notes_Related_to_Certification_of_the_26th_Amendment_to_the_U.S._Constitution_-_DPLA_-_14f12088e06a08180ab0a12ce01052c7_(page_1).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **全国最低飲酒年齢法（1984年）：** 投票以外の年齢閾値に関する最も重要な連邦介入であり、州に最低飲酒年齢を21歳に引き上げることを義務付け、さもなければ連邦高速道路資金の削減に直面する。最高裁判所はSouth Dakota v. Dole, 483 U.S. 203 (1987)でこの法律を支持した。
 
 **タバコ21：** 2019年12月、連邦議会はタバコ製品の最低販売年齢を18歳から21歳に即時引上げた。
@@ -67,6 +73,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツの成年年齢（Volljährigkeit）はBGB第2条に基づき18歳に設定されている。1975年1月1日施行の成年年齢改正法（Gesetz zur Neuregelung des Volljährigkeitsalters）により21歳から引き下げられた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="国会議事堂（ライヒスターク）内のドイツ連邦議会本会議場。" loading="lazy" />
+<figcaption>国会議事堂（ライヒスターク）内のドイツ連邦議会本会議場。<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 段階的能力制度
 
@@ -93,6 +104,11 @@ lastUpdated: "2026-03-11"
 ### 国連児童の権利条約
 
 1989年11月20日に国連総会で採択されたUNCRCは、児童を「18歳未満のすべての人間。ただし、児童に適用される法律の下でより早く成年に達する場合を除く」（第1条）と定義している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU基本権憲章
 

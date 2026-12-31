@@ -4,7 +4,8 @@ name: "Abschiebung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Migrationsrecht", "Menschenrechte", "Verwaltungsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/A_United_States_Immigration_and_Customs_Enforcement_%28ICE%29_Enforcement_and_Removal_Operations_%28ERO%29_officer_patrols_a_removal_flight_%2850044711591%29.jpg/1280px-A_United_States_Immigration_and_Customs_Enforcement_%28ICE%29_Enforcement_and_Removal_Operations_%28ERO%29_officer_patrols_a_removal_flight_%2850044711591%29.jpg"
+imageCredit: "U.S. Immigration and Customs Enforcement from Washington, D.C., <a href=\"https://commons.wikimedia.org/wiki/File:A_United_States_Immigration_and_Customs_Enforcement_(ICE)_Enforcement_and_Removal_Operations_(ERO)_officer_patrols_a_removal_flight_(50044711591).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deportation"
 lastUpdated: "2026-03-11"
@@ -116,6 +117,11 @@ ICE inhaftiert täglich etwa 30.000-40.000 Personen in einem Netzwerk von Bundes
 - **Jennings v. Rodriguez, 583 U.S. 281 (2018):** Kein gesetzliches Recht auf periodische Kautionsanhörungen bei längerer Inhaftierung
 - **Johnson v. Arteaga-Martinez, 596 U.S. 573 (2022):** INA verlangt keine Kautionsanhörungen für Personen, die in withholding-only-Verfahren inhaftiert sind
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="Der U.S. Supreme Court, der in Zadvydas v. Davis (2001) für die Haft nach einer Abschiebungsanordnung eine Regelgrenze von sechs Monaten annahm" loading="lazy" />
+<figcaption>Der U.S. Supreme Court, der in Zadvydas v. Davis (2001) für die Haft nach einer Abschiebungsanordnung eine Regelgrenze von sechs Monaten annahm<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Deutschland
 
 ### Rechtsrahmen
@@ -197,6 +203,11 @@ Der Europäische Gerichtshof für Menschenrechte hat das umfassendste Rechtsprec
 
 **Maslov gegen Österreich (Beschwerde Nr. 1638/03, Große Kammer, 23. Juni 2008):** Der Gerichtshof entschied, dass die Abschiebung eines langansässigen Bewohners, der als Jugendlicher Straftaten begangen hatte, eine besonders starke Rechtfertigung erforderte. "Niedergelassene Migranten", die den größten Teil ihres Lebens im Aufnahmeland verbracht haben, genießen erhöhten Schutz.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Der Europäische Gerichtshof für Menschenrechte, der in Soering v. Vereinigtes Königreich (1989) entschied, dass eine Auslieferung Artikel 3 verletzen kann" loading="lazy" />
+<figcaption>Der Europäische Gerichtshof für Menschenrechte, der in Soering v. Vereinigtes Königreich (1989) entschied, dass eine Auslieferung Artikel 3 verletzen kann<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### EU-Rückführungsrichtlinie 2008/115/EG
 
 Die Rückführungsrichtlinie legt gemeinsame Standards für die Rückführung illegal aufhältiger Drittstaatsangehöriger fest:
@@ -216,6 +227,11 @@ Die Rückführungsrichtlinie legt gemeinsame Standards für die Rückführung il
 **Rechtssache C-61/11 PPU, El Dridi (2011):** Der Gerichtshof entschied, dass Mitgliedstaaten keine strafrechtlichen Sanktionen für illegalen Aufenthalt verhängen dürfen, die geeignet sind, die Erreichung der Ziele der Rückführungsrichtlinie zu gefährden. Die Kriminalisierung des illegalen Aufenthalts durch Freiheitsstrafe ist mit dem abgestuften Ansatz der Richtlinie unvereinbar.
 
 **Rechtssache C-357/09 PPU, Kadzoev (2009):** Der Gerichtshof entschied, dass die maximale Inhaftierungsdauer von 18 Monaten nach Artikel 15 nicht durch erneute Inhaftierung von Personen nach ihrer Freilassung umgangen werden kann. Sobald die Höchstdauer erreicht ist, muss die Person sofort freigelassen werden.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Der Gerichtshof der Europäischen Union in Luxemburg" loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

@@ -4,7 +4,8 @@ name: "Bestattungsregulierung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Verbraucherschutz", "Öffentliches Gesundheitsrecht", "Gewerberecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/R.S._Lewis_%26_Sons_Funeral_Home%2C_Memphis%2C_Tennessee.jpg/1280px-R.S._Lewis_%26_Sons_Funeral_Home%2C_Memphis%2C_Tennessee.jpg"
+imageCredit: "Magnolia677, <a href=\"https://commons.wikimedia.org/wiki/File:R.S._Lewis_%26_Sons_Funeral_Home,_Memphis,_Tennessee.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Funeral"
 lastUpdated: "2026-03-11"
@@ -70,6 +71,11 @@ Die Novelle von 2015 führte verpflichtende Preisangaben ein, nachdem Verbrauche
 
 Die Vereinigten Staaten regulieren das Bestattungsgewerbe durch eine Kombination aus bundesrechtlichem Verbraucherschutz und einzelstaatlicher Berufszulassung.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="Das Gebäude der Federal Trade Commission in Washington, D.C." loading="lazy" />
+<figcaption>Das Gebäude der Federal Trade Commission in Washington, D.C.<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **FTC Funeral Rule (16 C.F.R. Part 453):** Die 1984 erlassene und zuletzt 1994 novellierte Funeral Rule ist die zentrale bundesrechtliche Verbraucherschutzregelung für Bestattungsdienstleistungen. Wesentliche Anforderungen:
 
 - **General Price List (GPL):** Bestattungsanbieter müssen Verbrauchern zu Beginn jeder persönlichen Beratung über Bestattungsarrangements eine schriftliche, detaillierte Preisliste aushändigen. Die GPL muss Preise für jeden Posten und jede Leistung ausweisen, einschließlich Grundleistungsgebühr, Einbalsamierung, sonstige Vorbereitung, Aufbahrung/Visitation, Trauerfeier, Gedenkfeier, Grabfeier, Überführung, Särge, äußere Bestattungsbehälter und direkte Einäscherung.
@@ -97,6 +103,11 @@ Das US-Bestattungsgewerbe hat eine erhebliche Konsolidierung erlebt. Service Cor
 ### Rechtlicher Rahmen
 
 Deutschland reguliert das Bestattungsgewerbe durch eine Kombination aus Landes-Bestattungsgesetzen, bundesrechtlicher Gewerberegulierung und freiwilligen Branchenstandards.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Sommerhausen_Friedhof_Grabsteine_760.jpg/1280px-Sommerhausen_Friedhof_Grabsteine_760.jpg" alt="Grabsteine auf dem Friedhof von Sommerhausen (Bayern); das Bestattungsrecht regeln die Länder" loading="lazy" />
+<figcaption>Grabsteine auf dem Friedhof von Sommerhausen (Bayern); das Bestattungsrecht regeln die Länder<span class="credit">GFreihalter, <a href="https://commons.wikimedia.org/wiki/File:Sommerhausen_Friedhof_Grabsteine_760.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Gewerbeordnung (GewO):** Anbieter von Bestattungsdienstleistungen müssen ihr Gewerbe nach der GewO anmelden. Der Anmeldeprozess verlangt auf Bundesebene keine spezifischen beruflichen Qualifikationen, was im Vergleich zum US-Zulassungsmodell relativ niedrige Markteintrittshürden schafft.
 
@@ -131,6 +142,11 @@ Die Verbraucherrechterichtlinie gilt für Bestattungsdienstleistungsverträge ei
 **Girard gegen Frankreich (Beschwerde Nr. 22590/04, Urteil vom 30. Juni 2011):** Der Gerichtshof befasste sich mit der Beschwerde der Antragstellerin über die Behandlung der Bestattung ihrer Tochter durch französische Behörden und prüfte, ob der Bestattungsregulierungsrahmen des Staates die Familienrechte nach Artikel 8 angemessen schützte.
 
 **Solska und Rybicka gegen Polen (Beschwerden Nrn. 30491/17 und 31083/17, Urteil vom 20. September 2018):** Der Gerichtshof stellte eine Verletzung des Artikels 8 fest, weil die polnischen Behörden sich weigerten, die sterblichen Überreste der Opfer der Flugzeugkatastrophe von Smolensk 2010 zur Wiederbeisetzung an ihre Familien zurückzugeben, und befand, dass die längere Einbehaltung in das Recht auf Privat- und Familienleben der Beschwerdeführer eingriff.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Das Menschenrechtsgebäude des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Wettbewerbsrecht
 

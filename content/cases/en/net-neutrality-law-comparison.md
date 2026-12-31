@@ -4,7 +4,8 @@ name: "Net Neutrality: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Technology Law", "Telecommunications Law", "Internet Governance"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Net_Neutrality_Vigil_%2815730700002%29.jpg/1280px-Net_Neutrality_Vigil_%2815730700002%29.jpg"
+imageCredit: "Tim Pierce from Berlin, MA, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Net_Neutrality_Vigil_(15730700002).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Net_neutrality"
 lastUpdated: "2026-03-11"
@@ -76,6 +77,11 @@ U.S. net neutrality has experienced a decade of regulatory instability driven by
 | 2017 | Restoring Internet Freedom Order | Title I (reclassification back) | Eliminated net neutrality rules; transparency retained |
 | 2024 | Safeguarding and Securing the Open Internet Order | Title II (reclassification) | Restored no blocking, no throttling, no paid prioritization |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/FCC_HQ.jpg/1280px-FCC_HQ.jpg" alt="Former FCC headquarters at 445 12th Street SW, Washington, D.C." loading="lazy" />
+<figcaption>The Federal Communications Commission’s former headquarters at 445 12th Street SW in Washington, D.C., where the 2010, 2015 and 2017 net neutrality orders were adopted.<span class="credit">Ser Amantio di Nicolao, <a href="https://commons.wikimedia.org/wiki/File:FCC_HQ.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 2024 Restoration
 
 The FCC adopted the Safeguarding and Securing the Open Internet Order on April 25, 2024, reclassifying broadband as a Title II service and restoring the three bright-line rules. The order was challenged in the Sixth Circuit (Broadband ISP Association v. FCC), with the court issuing a stay in August 2024. The case raises the question of whether the major questions doctrine (as articulated in West Virginia v. EPA) limits the FCC's authority to classify broadband.
@@ -104,6 +110,11 @@ The BNetzA has actively enforced net neutrality rules:
 - Investigations of zero-rating practices by Deutsche Telekom (StreamOn) and Vodafone (Vodafone Pass), resulting in discontinuation of these services following CJEU rulings
 - Monitoring of traffic management practices through regular transparency reports
 - Measurement tools (Breitbandmessung) allowing consumers to verify whether their actual broadband speeds match advertised speeds
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Bundesnetzagentur_Bonn.JPG/1280px-Bundesnetzagentur_Bonn.JPG" alt="Bundesnetzagentur headquarters in Bonn" loading="lazy" />
+<figcaption>Headquarters of the Bundesnetzagentur, Germany's Federal Network Agency, in Bonn.<span class="credit">Leit, <a href="https://commons.wikimedia.org/wiki/File:Bundesnetzagentur_Bonn.JPG">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Zero-Rating Enforcement
 
@@ -141,6 +152,11 @@ The Body of European Regulators for Electronic Communications (BEREC) published 
 
 **Deutsche Telekom (Joined Cases C-339/20 and C-340/20, 2022):** Confirmed that zero-rating combined with throttling of non-zero-rated traffic after data cap depletion violates the Regulation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union on the Kirchberg plateau in Luxembourg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Digital Single Market Context
 
 Net neutrality regulation operates within the broader EU Digital Single Market strategy, alongside the European Electronic Communications Code (Directive 2018/1972), the Digital Services Act, the Digital Markets Act, and the Data Act.
@@ -152,6 +168,11 @@ While the ECHR has not directly addressed net neutrality, the Court has recogniz
 **Ahmet Yıldırım v. Turkey (Application No. 3111/10, 2012):** The Court found that Turkey's blanket blocking of Google Sites violated Article 10 (freedom of expression), establishing that internet blocking measures must be targeted and proportionate.
 
 **Cengiz and Others v. Turkey (Application No. 48226/10, 2015):** The Court found that Turkey's blocking of YouTube violated Article 10, reinforcing that access to internet platforms is protected under freedom of expression.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

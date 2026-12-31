@@ -4,7 +4,8 @@ name: "Animal Cruelty: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Animal Welfare", "Environmental Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Dog_in_animal_shelter_in_Washington%2C_Iowa.jpg/1280px-Dog_in_animal_shelter_in_Washington%2C_Iowa.jpg"
+imageCredit: "Nhandler, <a href=\"https://commons.wikimedia.org/wiki/File:Dog_in_animal_shelter_in_Washington%2C_Iowa.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.5\">CC BY 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cruelty_to_animals"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ Animal cruelty -- the intentional infliction of suffering, harm, or death upon a
 ### Legal Framework
 
 South Korea's animal cruelty laws are anchored by the **Animal Protection Act** (동물보호법, Act No. 14651), first enacted in 1991 and substantially revised multiple times, most recently in 2024. The Act establishes the principle that animals should be protected from abuse, neglect, and unnecessary suffering, and imposes affirmative duties of care on animal owners and keepers.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="The National Assembly Proceeding Hall in Yeouido, Seoul." loading="lazy" />
+<figcaption>The National Assembly Proceeding Hall in Yeouido, Seoul.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Key statutory instruments include:
 
@@ -77,6 +83,11 @@ The United States addresses animal cruelty through a dual system of federal and 
 
 At the state level, all 50 states have anti-cruelty statutes. As of 2025, 46 states include felony provisions for aggravated cruelty involving intentional torture, mutilation, or killing.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="The United States Capitol, seat of Congress, in Washington, D.C." loading="lazy" />
+<figcaption>The United States Capitol, seat of Congress, in Washington, D.C.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Penalties
 
 | Statute / Jurisdiction | Violation Type | Maximum Imprisonment | Maximum Fine |
@@ -103,6 +114,11 @@ The PACT Act contains exemptions for conduct related to customary and normal vet
 ### Legal Framework
 
 Germany provides among the strongest legal protections for animals in the world, combining constitutional mandate, comprehensive statutory regulation, and criminal penalties.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="The plenary chamber of the German Bundestag in the Reichstag building." loading="lazy" />
+<figcaption>The plenary chamber of the German Bundestag in the Reichstag building.<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 - **Article 20a of the Basic Law (Grundgesetz):** Amended in 2002 to include the words "and the animals" (und die Tiere), this constitutional provision reads: "Mindful also of its responsibility towards future generations, the state shall protect the natural foundations of life and the animals by legislation and, in accordance with law and justice, by executive and judicial action." Germany was one of the first countries in the world to enshrine animal welfare in its constitution.
 - **Section 90a of the Civil Code (BGB):** Declares that "animals are not things" (Tiere sind keine Sachen) and that they are protected by special statutes. Where no specific provision exists, the rules applicable to things apply correspondingly.
@@ -136,6 +152,11 @@ A distinctive feature of German law is criminal liability for **cruelty by omiss
 ### EU Legal Framework
 
 The European Union has developed a comprehensive body of animal welfare legislation since the 1970s, grounded in the recognition that animals are sentient beings.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="The plenary chamber of the European Parliament in Strasbourg." loading="lazy" />
+<figcaption>The plenary chamber of the European Parliament in Strasbourg.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 #### Treaty Basis
 

@@ -4,7 +4,8 @@ name: "惩罚性赔偿：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["侵权法", "民事救济", "企业责任"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Exxon_Valdez_Aerial.jpg/1280px-Exxon_Valdez_Aerial.jpg"
+imageCredit: "Exxon Valdez Oil Spill Trustee Council, <a href=\"https://commons.wikimedia.org/wiki/File:Exxon_Valdez_Aerial.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Punitive_damages"
 lastUpdated: "2026-03-11"
@@ -52,6 +53,11 @@ lastUpdated: "2026-03-11"
 
 韩国法院在适用惩罚性赔偿倍数时相对保守。大法院（대법원）强调，最高倍数代表上限而非推定裁决金额，法院应在确定适当倍数时考虑过错程度、被告的财务能力、损害的严重性以及被告在违法后的行为。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院大楼。" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院大楼。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 法律框架
@@ -61,6 +67,11 @@ lastUpdated: "2026-03-11"
 ### 宪法限制
 
 最高法院通过一系列里程碑式判决对惩罚性赔偿施加了正当程序约束：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="在BMW v. Gore案(1996年)和State Farm v. Campbell案(2003年)中以正当程序限制惩罚性赔偿的美国联邦最高法院。" loading="lazy" />
+<figcaption>在BMW v. Gore案(1996年)和State Farm v. Campbell案(2003年)中以正当程序限制惩罚性赔偿的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **BMW of North America, Inc. v. Gore, 517 U.S. 559 (1996)：** 法院确定了评估惩罚性赔偿裁决合宪性的三个"指导标准"：(1) 被告不当行为的可谴责程度，(2) 实际或潜在损害与惩罚性赔偿裁决之间的差距，(3) 惩罚性赔偿与类似案件中授权或施加的民事处罚之间的差异。
 
@@ -97,6 +108,11 @@ Clayton Act第4条（15 U.S.C. Section 15）规定，"任何因反垄断法所�
 
 联邦最高法院在其1992年6月4日的裁决（IX ZR 149/91）中确立了具有先例效力的判决，认定美国惩罚性赔偿判决因公共政策（ordre public）理由在德国不可执行，依据为《民事诉讼法》（ZPO）第328条第1款第4项。法院认为，惩罚性赔偿构成伪装为民事救济的刑事制裁，违反了德国民事法律与刑事法律分离的宪法原则（Trennungsprinzip）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="1992年拒绝在德国执行美国惩罚性赔偿判决的联邦最高法院。" loading="lazy" />
+<figcaption>1992年拒绝在德国执行美国惩罚性赔偿判决的联邦最高法院。<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### 精神损害赔偿（Schmerzensgeld）
 
 BGB第253条第2款允许在身体、健康、自由或性自决受到侵害的情况下赔偿非物质损害（Schmerzensgeld）。虽然德国法院随时间推移增加了Schmerzensgeld裁决金额，但这些裁决本质上仍为补偿性质。联邦最高法院承认Schmerzensgeld的双重功能——补偿和满足（Genugtuungsfunktion）——但满足功能在现代判例法中被日益弱化。
@@ -114,6 +130,11 @@ GDPR第82条规定，"任何因本条例违规行为而遭受物质或非物质�
 ### 欧洲人权法院
 
 ECHR根据第41条向受害方裁定"公正满足"，适用于国内法未提供充分赔偿的情况。虽然公正满足在形式上属于补偿性质，但若干大审判庭判决中包含的金额似乎具有惩罚或威慑功能。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Varnava and Others v. Turkey（申请号16064/90，大审判庭2009年9月18日判决）：** 在涉及土耳其未调查北塞浦路斯失踪人员命运的案件中，法院就非金钱损害向每位申请人裁定12,000欧元赔偿，在此情况下金额似乎反映了违法行为的严重性而非纯粹的补偿考量。
 

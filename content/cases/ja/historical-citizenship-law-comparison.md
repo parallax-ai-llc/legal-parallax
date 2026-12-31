@@ -4,7 +4,8 @@ name: "市民権と臣民の地位：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史"
 occupation: ["法制史", "比較法", "憲法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fe/Caracalla.jpg"
+imageCredit: "The Metropolitan Museum of Art, <a href=\"https://commons.wikimedia.org/wiki/File:Caracalla.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Citizenship"
 lastUpdated: "2026-03-16"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-16"
 
 カラカラのアントニヌス勅令（212年、P.Giessen 40に断片的に保存）は帝国のほぼすべての自由人にローマ市民権を拡大した。この勅令の動機はカッシウス・ディオ（78.9）が財政的動機（相続税にすべての市民を含めることによる課税基盤の拡大）に帰して以来議論されてきた。動機が何であれ、法的効果は革命的であった：史上初めて、三大陸にまたがる数千万人を包含する政体が共通の法的地位を共有した。私法への影響は深遠であった――適用法の問題（ローマのius civileと地方の慣習法の共存）は古典的法学者が取り組んだ複雑な法学的問題を生み出し、最終的にユスティニアヌスの法典化で解決された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Gie%C3%9Fen%2C_MS_Papyrus_Gissensis_40_Constitutio_Antoniniana_crop.jpg/1280px-Gie%C3%9Fen%2C_MS_Papyrus_Gissensis_40_Constitutio_Antoniniana_crop.jpg" alt="帝国内のほぼすべての自由人に市民権を与えたアントニヌス勅令（212年）の断片を伝えるギーセン・パピルス40。" loading="lazy" />
+<figcaption>帝国内のほぼすべての自由人に市民権を与えたアントニヌス勅令（212年）の断片を伝えるギーセン・パピルス40。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Gie%C3%9Fen,_MS_Papyrus_Gissensis_40_Constitutio_Antoniniana_crop.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 解放奴隷と包含の限界
 
 ローマ法における解放奴隷（libertini）の扱いは、市民権制度の包含性と限界の双方を例示している。ローマ市民によって適切な法的形式（vindicta、census、遺言）に従って解放された奴隷はローマ市民となったが、奴隷出自の汚名を帯びた。解放奴隷は官職に就くことも軍団で奉仕することもできず、元の主人（現在のpatronus）に対して継続的な義務（operae）を負った。しかし、その生来の自由人の子（ingenui）は法的不利益を一切被らず、一世代以内の完全な統合のメカニズムを創出した。ユニア・ノルバナ法（19年）は非公式に解放された奴隷のためにLatini Iunianiの中間的地位を創出し、ラテン権を受けたが遺言を作成することができなかった――その後の正式な解放または特別な付与によってのみ救済される不利益であった。
@@ -72,6 +78,11 @@ lastUpdated: "2026-03-16"
 中国の科挙制度（科舉、keju）は隋朝（605年）に初歩的な形で確立され、唐・宋朝の下で完全に発展し、独自の形態の機能的市民権を創出した。良民の地位のすべての登録された男性は理論上受験資格を有したが、成功は法的・社会的地位の変革的な変化をもたらした。進士（進士、「推挙された士人」）の学位の保持者は、徭役労働からの免除、体罰からの免責、官吏への任命資格、ヨーロッパの貴族に匹敵する社会的威信を獲得した。
 
 朝鮮王朝（1392年～1897年）におけるこの制度の適応は、科挙のメリトクラシーと世襲的地位の交差を例示している。両班（兩班、「二つの班」――文官と武官）は教育上の優位と法的制限を通じて科挙へのアクセスを独占する世襲的貴族階級を構成した。常民（常民、平民）、中人（中人、技術専門家）、賤民（賤民、奴隷、屠殺者、芸人を含む賤民）は法的階層の下降する位置を占めた。経国大典（經國大典、1485年）はこれらの身分区分とその法的帰結を、差別的刑罰、婚姻制限、官職へのアクセスを含めて法典化した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Xu_Yang_-_Examination_hall.jpg/1280px-Xu_Yang_-_Examination_hall.jpg" alt="18世紀の宮廷画家・徐揚の画巻に描かれた蘇州の科挙試験場（部分）。" loading="lazy" />
+<figcaption>18世紀の宮廷画家・徐揚の画巻に描かれた蘇州の科挙試験場（部分）。<span class="credit">Xu Yang, <a href="https://commons.wikimedia.org/wiki/File:Xu_Yang_-_Examination_hall.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## イスラーム法
 
@@ -110,6 +121,11 @@ lastUpdated: "2026-03-16"
 イングランド市民権法の基礎的判例はCalvin's Case（1608年、7 Co. Rep. 1a）であり、財務法院合同法廷は、スコットランド王ジェームズ6世がジェームズ1世としてイングランド王位に即位した後にスコットランドで生まれたロバート・カルヴィンがイングランド国王の生来の臣民であり、したがってイングランドで土地を所有する資格を有すると判示した。大法官エルズミアとサー・エドワード・クックは、持続的重要性を有するいくつかの原則を確立した。第一に、臣民の地位は国王の領域内での出生（出生地主義、ius soli）によって決定され、血統（血統主義、ius sanguinis）によってではない。第二に、忠誠義務は国王の自然人に対して負われ、政治体または王国に対してではない。第三に、臣民と君主の関係は「自然的」関係であり、自然法から生じ実定法からではない。
 
 この判例はまた外国人の法的地位を確立した。外国出生者（alienigenus）はイングランドで自由保有地を所有することができず、相続することができず、物的訴訟を裁判所に提起することができず、追加の課税に服した。友好的外国人（その君主がイングランドと平和関係にある者）は人的訴訟を提起し交易に従事することができたが、敵国の外国人はいかなる法的当事者適格も有しなかった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b6/Edward_Coke.jpg" alt="カルヴァン事件（1608年）の判例報告で、英国臣民の資格を国王への忠誠関係内での出生に基づかせたエドワード・クック卿。" loading="lazy" />
+<figcaption>カルヴァン事件（1608年）の判例報告で、英国臣民の資格を国王への忠誠関係内での出生に基づかせたエドワード・クック卿。<span class="credit">Gilbert Jackson, <a href="https://commons.wikimedia.org/wiki/File:Edward_Coke.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 帰化準許と帰化
 

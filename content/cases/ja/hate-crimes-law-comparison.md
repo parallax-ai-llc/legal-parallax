@@ -4,7 +4,8 @@ name: "ヘイトクライム：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "公民権", "差別法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg/1280px-Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg"
+imageCredit: "Nize Nicolai Schäfer, <a href=\"https://commons.wikimedia.org/wiki/File:Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hate_crime"
 lastUpdated: "2026-03-11"
@@ -127,6 +128,11 @@ lastUpdated: "2026-03-11"
 
 **United States v. Cannon (2011)：** Matthew Shepard Actに基づく最初の成功した訴追のひとつ。被告らは、ケンタッキー州で男性の性的指向を理由に暴行した罪で有罪となり、連邦刑務所での刑に処された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Wisconsin v. Mitchell（1993年）で偏見動機犯罪の刑の加重を合憲とした米国連邦最高裁判所。" loading="lazy" />
+<figcaption>Wisconsin v. Mitchell（1993年）で偏見動機犯罪の刑の加重を合憲とした米国連邦最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### ヘイトクライム統計
 
 FBIのヘイトクライム統計プログラムは、UCR制度の下で運営され、偏見動機に基づく犯罪事件について毎年報告している。報告制度は現在、偏見動機の6カテゴリー及び34の具体的な偏見類型を網羅している。一貫した過少報告は重大な方法論的懸念として残っている。司法統計局は、ヘイトクライムの実際の件数は報告された数値を大幅に上回ると推定している。これは、多くの被害者が法執行機関に通報しないこと、及び多くの法執行機関が報告プログラムに十分に参加していないことによる。
@@ -180,6 +186,11 @@ NetzDGは、2024年2月に完全施行され、ヘイトスピーチに関する
 
 **連邦憲法裁判所――BVerfG, 1 BvR 673/18 (2018)：** 連邦憲法裁判所は、ホロコースト否定に対する有罪判決に対する憲法異議を棄却し、第130条(3)は基本法第5条（表現の自由）に違反しないと確認した。裁判所は、ホロコースト否定は決定的に反証された事実の主張であり、その流布は本質的に被害者の尊厳を攻撃するものであるから、保護された表現には該当しないと判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2018年にホロコースト否定の処罰規定を合憲としたカールスルーエの連邦憲法裁判所。" loading="lazy" />
+<figcaption>2018年にホロコースト否定の処罰規定を合憲としたカールスルーエの連邦憲法裁判所。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 執行統計
 
 2024年、ドイツ当局は5,097件のVolksverhetzung事件を記録し、これはすべての政治的動機に基づく犯罪（politisch motivierte Kriminalität, PMK）の約10.84%を占めた。連邦刑事警察局（Bundeskriminalamt, BKA）は、大部分のVolksverhetzung犯罪を右翼過激主義に分類している。2010年代以降、オンラインヘイトスピーチの増加、2015年～2016年の移民危機、及び2023年10月7日のハマスによるイスラエル攻撃後の反ユダヤ主義事件の増加を受けて、執行は強化されている。
@@ -209,6 +220,11 @@ NetzDGは、2024年2月に完全施行され、ヘイトスピーチに関する
 **Lehideux and Isorni v. France, App. No. 24662/94 (1998)：** 大法廷は、「ホロコーストのような明白に確立された歴史的事実」の否定又は修正は第17条により第10条の保護から除外されるという原則を確立した。裁判所はこの事件を区別し、申立人の出版物はペタン元帥に好意的な見解を示していたものの、ホロコーストの事実を否定又は修正するものではなかったため、第10条違反を認定した。
 
 **Identoba and Others v. Georgia, App. No. 73235/12 (2015)：** 裁判所は、国際反ホモフォビアの日のデモにおいてLGBTQ+のデモ参加者を暴力的攻撃から保護しなかったことにより、ジョージアが第3条（拷問及び非人道的取扱いの禁止）、第8条（私生活を尊重される権利）及び第14条（差別の禁止）に違反したと判示した。この事件は、偏見動機に基づく暴力を調査・訴追する国家の積極的義務を確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の大法廷。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の大法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU枠組み決定2008/913/JHA
 
@@ -242,6 +258,11 @@ NetzDGは、2024年2月に完全施行され、ヘイトスピーチに関する
 ### デジタルサービス法（Regulation 2022/2065）
 
 EUデジタルサービス法は2024年2月17日に完全施行され、ヘイトスピーチに関する義務を含むオンラインプラットフォームによるコンテンツモデレーションの包括的枠組みを確立した。超大規模オンラインプラットフォーム（VLOP）及び超大規模オンライン検索エンジン（VLOSE）は、ヘイトスピーチ等の違法コンテンツの拡散に関するリスクを含むシステミックリスク評価を実施し、均衡のとれた緩和措置を講じなければならない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="2022年にデジタルサービス法が採択されたストラスブールの欧州議会本会議場。" loading="lazy" />
+<figcaption>2022年にデジタルサービス法が採択されたストラスブールの欧州議会本会議場。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

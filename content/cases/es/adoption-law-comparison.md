@@ -4,7 +4,8 @@ name: "Adopción: Análisis Jurídico Comparado Interjurisdiccional"
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Derecho de Familia", "Derechos de la Infancia", "Derecho Internacional"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg/1280px-Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg"
+imageCredit: "TgsVenom, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_the_United_States_(Washington_D.C.).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adoption"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ La adopción -- el proceso legal mediante el cual una persona asume los derechos
 ### Marco Jurídico
 
 La ley de adopción surcoreana opera bajo dos regímenes: la adopción general (일반입양) bajo los Artículos 878-908 del Código Civil (민법), que funciona más como una transferencia de tutela y no extingue completamente los vínculos con la familia biológica, y la adopción especial (입양특례법에 의한 입양) bajo la Special Adoption Act, que crea una relación paterno-filial plena equivalente a la parentalidad biológica.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="El edificio de la Asamblea Nacional en Yeouido, Seúl." loading="lazy" />
+<figcaption>El edificio de la Asamblea Nacional en Yeouido, Seúl.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Contexto Histórico: Adopción Internacional
 
@@ -117,6 +123,11 @@ Tras Obergefell v. Hodges, 576 U.S. 644 (2015), las parejas del mismo sexo casad
 
 La ley de adopción alemana está regida por las Sections 1741-1772 del BGB, la Ley de Mediación en Adopciones (Adoptionsvermittlungsgesetz, AdVermiG) y la Adoptionshilfegesetz de 2021.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Biblioteca y sala de audiencias del Tribunal Constitucional Federal alemán en Karlsruhe." loading="lazy" />
+<figcaption>Biblioteca y sala de audiencias del Tribunal Constitucional Federal alemán en Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Tipos de Adopción
 
 **Adopción Plena de Menores (Minderjährigenadoption, Volladoption):** Bajo la Section 1755 del BGB, la adopción plena extingue todas las relaciones jurídicas entre el menor y la familia biológica. El menor se convierte legalmente en hijo de los padres adoptivos con todos los derechos asociados (herencia, alimentos, nombre). Esta es la forma estándar para la adopción de menores.
@@ -167,6 +178,11 @@ El Convenio sobre la Protección de Menores y la Cooperación en Materia de Adop
 - **Reconocimiento Automático:** Las adopciones certificadas por la autoridad competente del Estado donde se realizó la adopción son reconocidas de pleno derecho en todos los Estados contratantes (Artículo 23).
 
 A partir de 2026, 104 Estados son partes del Convenio.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="El Palacio de los Derechos Humanos del Tribunal Europeo de Derechos Humanos en Estrasburgo." loading="lazy" />
+<figcaption>El Palacio de los Derechos Humanos del Tribunal Europeo de Derechos Humanos en Estrasburgo.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Convenio Europeo sobre Adopción de Menores (Revisado 2008)
 

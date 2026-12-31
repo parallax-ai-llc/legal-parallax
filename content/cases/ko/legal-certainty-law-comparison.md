@@ -4,7 +4,8 @@ name: "법적 안정성(Rechtssicherheit): 다국적 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "헌법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG"
+imageCredit: "Guido Radig at German Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legal_certainty"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-16"
 한국 헌법재판소는 법적 안정성 원칙을 주로 제1조(민주공화국), 제10조(인간의 존엄과 행복추구권), 헌법의 전반적 구조에서 위치시키는 법치국가원리에서 도출한다:
 
 **헌법재판소 결정 92헌가8 (1994년):** 헌법재판소는 법치국가원리(법치국가원리)가 단순한 형식적 합법성(법률에 의한 행정)뿐만 아니라 법적 안정성, 비례성, 기본권 보호를 포함하는 실질적 법치주의를 요구한다고 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="서울 재동의 헌법재판소 청사" loading="lazy" />
+<figcaption>서울 재동의 헌법재판소 청사.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 법적 안정성의 구성요소
 
@@ -71,6 +77,11 @@ lastUpdated: "2026-03-16"
 법률의 명확성을 확보하기 위한 미국의 주요 메커니즘은 적법절차조항에서 도출되는 모호성 원칙이다:
 
 **Connally v. General Construction Co., 269 U.S. 385 (1926):** "보통 지능을 가진 사람들이 반드시 그 의미를 추측하고 그 적용에 관하여 의견을 달리하여야 할 정도로 모호한 용어로 행위를 금지하거나 요구하는 법률은 적법절차의 첫 번째 본질적 요건을 위반한다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 건물" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 건물.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 모호성 원칙은 두 가지 구별되는 기능을 수행한다:
 1. **공정한 고지:** 법률은 어떤 행위가 금지되는지에 관하여 일반인에게 공정한 경고를 제공하여야 한다.
@@ -118,6 +129,11 @@ lastUpdated: "2026-03-16"
 
 **1. Bestimmtheitsgebot (법률의 확정성 요건):**
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Kernwasser_Wunderland_-_Schneller_Br%C3%BCter_Kalkar_%280746%29.jpg/1280px-Kernwasser_Wunderland_-_Schneller_Br%C3%BCter_Kalkar_%280746%29.jpg" alt="법률 명확성에 관한 칼카르 I 결정의 대상이 된, 가동되지 못한 칼카르 고속증식로" loading="lazy" />
+<figcaption>법률 명확성에 관한 칼카르 I 결정의 대상이 된, 가동되지 못한 칼카르 고속증식로.<span class="credit">Raimond Spekking, <a href="https://commons.wikimedia.org/wiki/File:Kernwasser_Wunderland_-_Schneller_Br%C3%BCter_Kalkar_(0746).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 이 구성요소는 법률이 시민이 자신의 의무를 이해할 수 있을 정도로 충분히 정밀할 것을 요구한다:
 
 **BVerfGE 49, 168 (Kalkar I, 1978):** 법원은 입법 위임의 구체성 요건(Wesentlichkeitstheorie, 본질성 이론)을 다루면서, 입법자가 기본권의 실현에 "본질적인" 모든 사항을 스스로 결정하여야 하며, 충분한 지침을 제공하지 않고 이러한 결정을 행정부에 위임하여서는 안 된다고 판시하였다.
@@ -164,6 +180,11 @@ ECHR은 유보적 권리(제8조~제11조)에 대한 개입이 "법률에 의해
 1. **접근가능성:** 법률이 적절히 접근 가능하여야 한다 -- 시민이 특정 사안에 적용되는 법적 규칙의 표시를 얻을 수 있어야 한다.
 2. **예측가능성:** 법률이 충분한 정밀성으로 규정되어 시민이 자신의 행위를 규율할 수 있어야 한다 -- 시민이 상황에 비추어 합리적인 정도로 특정 행위가 수반할 수 있는 결과를 예견할 수 있어야 한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁" loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Malone v. United Kingdom (사건번호 8691/79, 1984):** 법원은 영국 경찰에 의한 전화 감청이 "법률에 따른" 것이 아니라고 판시하였는데, 감청을 규율하는 법적 체계가 자의적 개입에 대한 적절한 보호장치를 결여하여 충분히 명확하고 접근 가능하지 않았기 때문이다.
 
 **Rotaru v. Romania (사건번호 28341/95, 대재판부 2000):** 법원은 루마니아 비밀정보기관의 데이터 수집이 제8조를 위반한다고 판단하였는데, 근거 법률이 수집, 저장, 사용될 수 있는 데이터의 범위에 관한 명확한 제한을 결여하여 예측가능성 요건을 충족하지 못하였기 때문이다.
@@ -181,6 +202,11 @@ ECtHR은 "법의 질" 요건을 점진적으로 강화하여 왔다:
 **일반원칙:** CJEU는 법적 안정성을 EU법의 일반원칙으로 인정하며, EU 입법이 그 적용에 있어 명확하고 정밀하며 예측 가능할 것을 요구한다:
 
 **Amministrazione delle Finanze v. Salumi (병합사건 66, 127 및 128/79, 1980):** 법원은 "법적 안정성 원칙이 공동체 법질서의 일부"이며 "일반적으로 법적 안정성 원칙은 공동체 조치가 그 공표 이전의 시점부터 효력을 발생하는 것을 배제한다"고 확인하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소.<span class="credit">Cédric Puisney from Brussels, Belgium, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Plantanol GmbH (C-201/08, 2009):** 법원은 법적 안정성 원칙이 "납세자에게 부과를 과하는 규칙이 납세자가 자신의 권리와 의무를 모호함 없이 알고 그에 따라 조치를 취할 수 있을 정도로 명확하고 정밀"할 것을 요구한다고 판시하였다.
 

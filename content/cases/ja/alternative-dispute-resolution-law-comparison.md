@@ -4,7 +4,8 @@ name: "裁判外紛争解決：各法域間の法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["民事訴訟法", "商事法", "司法アクセス"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/25/Peace_Palace_The_Hague_west_and_rear_fa%C3%A7ade.jpg"
+imageCredit: "Anonymous (photographer), <a href=\"https://commons.wikimedia.org/wiki/File:Peace_Palace_The_Hague_west_and_rear_fa%C3%A7ade.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alternative_dispute_resolution"
 lastUpdated: "2026-03-11"
@@ -63,6 +64,11 @@ lastUpdated: "2026-03-11"
 
 米国は連邦、州、および民間機関レベルで運用される世界最も拡大的なADRエコシステムを有している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="ワシントンD.C.の米国連邦最高裁判所庁舎。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所庁舎。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **連邦仲裁法（FAA、9 U.S.C. Section 1 et seq.、1925年）：** FAAは仲裁合意を支持する強い連邦政策を確立している。Section 2は仲裁合意が「有効であり、取消不能であり、執行可能でなければならない。ただし、契約の取消に関して法律上または衡平法上存在する事由に基づく場合を除く」と規定している。最高裁判所は数十年にわたりFAAを拡大的に解釈し、消費者、雇用、および制定法上の請求に適用してきた。
 
 **主要な最高裁仲裁判決：**
@@ -93,6 +99,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツのADR枠組みはUNCITRALモデル法に基づく仲裁、EU指令準拠の調停、および義務的和解の独自の伝統を組み合わせている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="カールスルーエにあるドイツの民事・刑事の最上級裁判所、連邦通常裁判所（BGH）。" loading="lazy" />
+<figcaption>カールスルーエにあるドイツの民事・刑事の最上級裁判所、連邦通常裁判所（BGH）。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **仲裁（ZPO第1025条～第1066条）：** ドイツは1998年にUNCITRAL国際商事仲裁モデル法を採用し、民事訴訟法典の第10編に組み込んだ。ドイツ仲裁機関（DIS）がドイツの主要な仲裁機関であり、DIS仲裁規則（最近の改正2018年）に基づき仲裁を管理している。DISは2023年に約150件を管理した。
 
@@ -133,6 +144,11 @@ lastUpdated: "2026-03-11"
 ### 消費者ADR指令2013/11/EU
 
 同指令はすべてのEU加盟国に経済活動のすべての分野をカバーする品質保証されたADR機関の設立を義務づけている。ADR機関は公平、透明、効果的、かつ公正でなければならない。事業者は利用可能なADR手続きについて消費者に通知しなければならない。オンライン紛争解決（ODR）規則(EU) No. 524/2013は越境消費者紛争を電子的に解決するためのEU全域のオンラインプラットフォームを確立したが、このプラットフォームは利用率の低さにより2025年に廃止された。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg/1280px-Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg" alt="ニューヨークの国連本部。1958年の外国仲裁判断に関するニューヨーク条約はここで採択された。" loading="lazy" />
+<figcaption>ニューヨークの国連本部。1958年の外国仲裁判断に関するニューヨーク条約はここで採択された。<span class="credit">Jakub Hałun, <a href="https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### ECHR第6条——公正な裁判の権利
 

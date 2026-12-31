@@ -4,7 +4,8 @@ name: "Vicarious Liability: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Tort Law", "Employment Law", "Corporate Liability"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/The_Earl_Warren_Building_and_Courthouse.jpg/1280px-The_Earl_Warren_Building_and_Courthouse.jpg"
+imageCredit: "Marincyclist, <a href=\"https://commons.wikimedia.org/wiki/File:The_Earl_Warren_Building_and_Courthouse.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vicarious_liability"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ Vicarious liability -- the doctrine by which one party is held legally responsib
 ### Legal Framework
 
 South Korea's vicarious liability regime is codified in Civil Act (민법) Article 756, which provides: "A person who employs another to execute a certain task shall be liable for damages inflicted upon a third party by the employee in the execution of such task" (타인을 사용하여 어느 사무에 종사하게 한 자는 피용자가 그 사무집행에 관하여 제3자에게 가한 손해를 배상할 책임이 있다). The employer may escape liability by proving due care in selection and supervision of the employee, or that the damage would have occurred despite such care.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea building in Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea, whose case law has made the employer's due-care defence under Civil Act Article 756 nearly impossible to establish.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Effective Strict Liability
 
@@ -77,6 +83,11 @@ Even where a worker is an independent contractor, vicarious liability may arise 
 
 Germany's vicarious liability framework is notably more restrictive than those of South Korea and the United States due to BGB Section 831's exculpation defense, which has led to extensive judicial gap-filling.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/BGH_-_Palais_1.JPG/1280px-BGH_-_Palais_1.JPG" alt="Federal Court of Justice of Germany in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Court of Justice in Karlsruhe, which developed organisational fault to close the gap left by BGB Section 831.<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_1.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### BGB Section 831 -- Presumed Fault
 
 Section 831(1) provides: "A person who appoints another person to perform a task is liable to make compensation for the damage which the other unlawfully inflicts on a third party when carrying out the task" (Wer einen anderen zu einer Verrichtung bestellt, ist zum Ersatz des Schadens verpflichtet, den der andere in Ausführung der Verrichtung einem Dritten widerrechtlich zufügt). However, the second sentence provides an exculpation defense: liability is excluded if the principal proves that they exercised due care in selecting and, if applicable, supervising the employee, or that the damage would have occurred even with due care.
@@ -109,6 +120,11 @@ German labor law limits employees' personal liability to employers through the d
 ### European Court of Human Rights
 
 The ECHR has developed extensive jurisprudence on state vicarious liability, holding states responsible for acts of their agents under the positive obligations doctrine.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights" loading="lazy" />
+<figcaption>The main courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **McCann and Others v. United Kingdom (Application No. 18984/91, Grand Chamber Judgment of September 27, 1995):** The Court held the United Kingdom responsible under Article 2 for the deaths of three IRA members killed by SAS soldiers in Gibraltar, establishing that the state bears vicarious liability for the use of lethal force by its security agents.
 

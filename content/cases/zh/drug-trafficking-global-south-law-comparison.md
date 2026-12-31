@@ -4,7 +4,8 @@ name: "毒品贩运法：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "毒品政策"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/41/First_Opium_War_Smuggling.jpg"
+imageCredit: "The International Anti-Opium Association, Peking &quot;The War Against Opium&quot;., <a href=\"https://commons.wikimedia.org/wiki/File:First_Opium_War_Smuggling.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Illegal_drug_trade"
 lastUpdated: "2026-03-17"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-17"
 ### 法律框架
 
 中国的毒品管制框架建立在《刑法》第三百四十七条至第三百五十七条和《中华人民共和国禁毒法》（2007年）之上。第三百四十七条对走私、贩卖、运输、制造毒品数量超过门槛者——1,000克鸦片、50克海洛因或甲基苯丙胺，或其他物质的等量数量——规定死刑、无期徒刑或十五年以上有期徒刑并处没收财产。《戒毒条例》（2011年）建立了社区和机构强制戒毒制度。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Model_of_Lin_Zexu_Destroying_Opium_at_Canton%2C_1839_%2842781660312%29.jpg/1280px-Model_of_Lin_Zexu_Destroying_Opium_at_Canton%2C_1839_%2842781660312%29.jpg" alt="再现1839年钦差大臣林则徐虎门销烟场景的博物馆模型" loading="lazy" />
+<figcaption>再现1839年钦差大臣林则徐虎门销烟场景的博物馆模型<span class="credit">Gary Todd, <a href="https://commons.wikimedia.org/wiki/File:Model_of_Lin_Zexu_Destroying_Opium_at_Canton,_1839_(42781660312).jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### 禁毒运动
 
@@ -109,6 +115,11 @@ Drugs and Drug Trafficking Act 140 of 1992，连同Prevention and Treatment of D
 
 墨西哥由Felipe Calderon总统于2006年12月发起的军事化毒品战争到2025年已造成超过350,000起凶杀案和100,000多起失踪。美洲人权法院在Alvarado Espinoza et al. v. Mexico (2018)中认定墨西哥对军事人员在毒品执法行动中实施的强迫失踪负有责任。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Fuerza_del_Estado_Michoac%C3%A1n.jpg" alt="墨西哥打击贩毒集团战争的主战场——米却肯州的州安全部队" loading="lazy" />
+<figcaption>墨西哥打击贩毒集团战争的主战场——米却肯州的州安全部队<span class="credit">Diego Fernández, <a href="https://commons.wikimedia.org/wiki/File:Fuerza_del_Estado_Michoac%C3%A1n.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 东南亚
 
 ### 印度尼西亚
@@ -126,6 +137,11 @@ Republic Act 9165 (Comprehensive Dangerous Drugs Act of 2002)是菲律宾的主�
 杜特尔特禁毒战争（2016-2022年）仍是菲律宾最具争议的执法行动。2017年第15号行政命令将Philippine Drug Enforcement Agency (PDEA)重组为唯一有权进行禁毒行动的机构，但Philippine National Police (PNP)在实践中继续开展行动。"Oplan Tokhang"（宿务语：敲门恳求）运动涉及警察拜访疑似吸毒者家庭，但演变为系统性法外杀戮，记录在2017年人权委员会（CHR）报告、Human Rights Watch的"License to Kill"报告（2017年）和Amnesty International的"If You Are Poor, You Are Killed"报告（2017年）中。
 
 国际刑事法院调查（ICC-01/21，2021年9月15日授权）审查2011年11月1日至2019年3月16日禁毒战争背景下实施的危害人类罪（谋杀）。马科斯政府最初配合国际刑事法院2023年1月恢复调查的请求，但随后撤回合作。在国内层面，司法部长Jesus Crispin Remulla主导了国内审查，前参议员Leila de Lima——2017年至2023年因被普遍认为出于政治动机的毒品指控而被拘留——被判所有指控无罪。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Philippines_Drug_War_Protest_2.jpg/1280px-Philippines_Drug_War_Protest_2.jpg" alt="抗议菲律宾禁毒运动中杀戮行为的示威" loading="lazy" />
+<figcaption>抗议菲律宾禁毒运动中杀戮行为的示威<span class="credit">VOCAL-NY (Voices Of Community Activists &amp; Leaders), <a href="https://commons.wikimedia.org/wiki/File:Philippines_Drug_War_Protest_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

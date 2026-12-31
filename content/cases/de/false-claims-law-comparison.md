@@ -4,7 +4,8 @@ name: "Falsche Forderungen und Regierungsbetrug: Rechtsvergleichende Analyse"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Recht des Regierungsbetrugs"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Abraham_Lincoln_O-74_by_A_Gardner%2C_1863.jpg/1280px-Abraham_Lincoln_O-74_by_A_Gardner%2C_1863.jpg"
+imageCredit: "Alexander Gardner, <a href=\"https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-74_by_A_Gardner,_1863.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/False_Claims_Act"
 lastUpdated: "2026-03-16"
@@ -73,6 +74,11 @@ Die Anti-Corruption and Civil Rights Commission (ACRC) spielt eine zentrale Roll
 
 **Betrugsfälle in der nationalen Krankenversicherung (laufend):** Der National Health Insurance Service (NHIS) verfolgt regelmäßig Gesundheitsdienstleister wegen Einreichung falscher Erstattungsforderungen, einschließlich der Abrechnung nicht erbrachter Leistungen, Upcoding und Phantompatienten. Der NHIS unterhält eine spezialisierte Betrugsermittlungseinheit.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Der Oberste Gerichtshof Koreas in Seoul-Seocho" loading="lazy" />
+<figcaption>Der Oberste Gerichtshof Koreas in Seoul-Seocho<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## Vereinigte Staaten
 
 ### False Claims Act (31 U.S.C. §§ 3729-3733)
@@ -101,6 +107,11 @@ Entscheidend ist, dass kein spezifischer Betrugsvorsatz erforderlich ist. Dieser
 ### Qui-Tam-Mechanismus (§ 3730)
 
 Die Qui-Tam-Bestimmung des FCA ist sein markantestes Merkmal und ermächtigt private Bürger (Relators), Zivilklagen im Namen der Vereinigten Staaten zu erheben:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg/1280px-2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg" alt="Das Gebäude des US-Justizministeriums in Washington, D.C." loading="lazy" />
+<figcaption>Das Gebäude des US-Justizministeriums in Washington, D.C.<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Robert-F-Kennedy-Department-of-Justice-Building-Washington.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Einreichungsverfahren (§ 3730(b)):**
 1. Der Relator reicht eine Klage unter Siegel beim Bundesgericht ein.
@@ -202,6 +213,11 @@ Wesentliche Merkmale:
 
 Der Bundesrechnungshof, die oberste Rechnungsprüfungsinstitution Deutschlands, prüft die Ausgaben und Einnahmen der Bundesregierung gemäß den Artikeln 114 und 117 des Grundgesetzes. Während der Bundesrechnungshof Betrug nicht direkt verfolgen kann, führen seine Prüfungsergebnisse häufig zu Verweisungen an Strafverfolgungsbehörden und gesetzgeberischen Reformen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Bonn_Bundesrechnungshof_2011.jpg/1280px-Bonn_Bundesrechnungshof_2011.jpg" alt="Der Bundesrechnungshof in Bonn" loading="lazy" />
+<figcaption>Der Bundesrechnungshof in Bonn<span class="credit">Qualle, <a href="https://commons.wikimedia.org/wiki/File:Bonn_Bundesrechnungshof_2011.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Wegweisende Verfahren
 
 **Toll Collect GmbH (2018):** Nach jahrelangen Rechtsstreitigkeiten einigte sich der Bund mit den Betreibern des deutschen Autobahnmautsystems auf 3,2 Milliarden EUR im Zusammenhang mit der verzögerten und mangelhaften Umsetzung des Mauterhebungssystems. Der Fall umfasste Vorwürfe vorsätzlicher Falschdarstellung der Projektreife.
@@ -241,6 +257,11 @@ OLAF hat keine Befugnis zur Strafverfolgung -- es übermittelt seine Ergebnisse 
 ### Europäische Staatsanwaltschaft (EUStA)
 
 Die EUStA, errichtet durch die Verordnung (EU) 2017/1939 des Rates im Wege der verstärkten Zusammenarbeit (derzeit 24 teilnehmende Mitgliedstaaten), stellt einen Paradigmenwechsel in der EU-Strafverfolgung dar:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/EPPO_Luxembourg_01.jpg/1280px-EPPO_Luxembourg_01.jpg" alt="Die Europäische Staatsanwaltschaft (EPPO) in Luxemburg" loading="lazy" />
+<figcaption>Die Europäische Staatsanwaltschaft (EPPO) in Luxemburg<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:EPPO_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **Zuständigkeit:** Ausschließliche Zuständigkeit für die Untersuchung und Verfolgung von Straftaten, die die finanziellen Interessen der EU betreffen (PIF-Straftaten), und untrennbar damit verbundener Straftaten.
 - **Struktur:** Eine zentrale Stelle in Luxemburg und Europäische Delegierte Staatsanwälte (EDStA) in jedem teilnehmenden Mitgliedstaat, die in den nationalen Justizsystemen tätig sind.

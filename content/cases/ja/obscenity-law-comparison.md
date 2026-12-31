@@ -4,7 +4,8 @@ name: "わいせつ法：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "表現の自由", "検閲法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Index_Librorum_Prohibitorum_1.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Index_Librorum_Prohibitorum_1.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Obscenity"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-11"
 **第243条――わいせつ物頒布（음란물 반포）：** 「わいせつな文書、図画、フィルムその他の物を頒布し、販売し、貸与し、または公然と陳列した者は、1年以下の懲役刑または500万ウォン以下の罰金に処する。」
 
 **第244条――わいせつ物製造（음란물 제조）：** 「頒布、販売、貸与または公然陳列の目的でわいせつな文書、図画、フィルムその他の物を製造し、所持し、輸入しまたは輸出した者は、前条の例による。」
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="ソウルの韓国憲法裁判所庁舎" loading="lazy" />
+<figcaption>2009年にわいせつ物頒布の処罰規定を合憲と判断したソウルの韓国憲法裁判所。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### わいせつの定義
 
@@ -74,6 +80,11 @@ lastUpdated: "2026-03-11"
 2. **著しい不快性：** 「作品が適用される州法で具体的に定義された性的行為を著しく不快な方法で描写または記述しているか」
 3. **重大な価値の欠如：** 「作品が全体として重大な文学的、芸術的、政治的または科学的価値を欠いているか」
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="夕暮れの米国連邦最高裁判所庁舎" loading="lazy" />
+<figcaption>Miller v. California(1973年)でわいせつ性の三要件テストを示した米国連邦最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 歴史的展開
 
 **Roth v. United States, 354 U.S. 476 (1957)：** 裁判所はわいせつが合衆国憲法修正第1条によって保護されないと初めて判示し、わいせつを「全く救済的社会的重要性を欠く」素材と定義した。
@@ -83,6 +94,11 @@ lastUpdated: "2026-03-11"
 **Miller v. California, 413 U.S. 15 (1973)：** 「全く欠く」基準を「重大な価値を欠く」に置き換え、わいせつ罪の訴追をより実行可能にした。「現代のコミュニティ基準」の概念を導入し、地域的な変動を許容した。
 
 **Ashcroft v. Free Speech Coalition, 535 U.S. 234 (2002)：** 裁判所は「仮想」児童ポルノ（コンピュータ生成画像）を犯罪化した児童ポルノグラフィー防止法（CPPA）の規定を違憲と判断し、実在の児童を保護するという政府の利益は憲法上保護された表現を犯罪化することを正当化しないと判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Anthony_Comstock.jpg/1280px-Anthony_Comstock.jpg" alt="アンソニー・コムストックの肖像写真" loading="lazy" />
+<figcaption>わいせつ物の郵送を禁じた1873年の連邦コムストック法制定を主導した反悪徳運動家アンソニー・コムストック。<span class="credit">Unknown photographer, <a href="https://commons.wikimedia.org/wiki/File:Anthony_Comstock.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 連邦わいせつ法
 
@@ -119,6 +135,11 @@ lastUpdated: "2026-03-11"
 
 **StGB第184c条――青少年ポルノグラフィー（Jugendpornographie）：** 14歳から17歳の者が関わる性的コンテンツに対処する。罰則は児童虐待素材より低いが依然として重大である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Beate_Uhse_Hamburger_Stra%C3%9Fe2.jpg/1280px-Beate_Uhse_Hamburger_Stra%C3%9Fe2.jpg" alt="ドイツのベアテ・ウーゼ成人向け店舗の外観" loading="lazy" />
+<figcaption>ドイツのベアテ・ウーゼ成人向け店舗。単純ポルノは成人への販売が認められるが、未成年者からは遠ざけなければならない。<span class="credit">GeorgHH, <a href="https://commons.wikimedia.org/wiki/File:Beate_Uhse_Hamburger_Stra%C3%9Fe2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### ポルノグラフィーの定義
 
 ドイツの裁判所は「性の支配性」テストを通じてポルノグラフィー的内容を定義している：
@@ -149,6 +170,11 @@ lastUpdated: "2026-03-11"
 **Müller and Others v. Switzerland（申立番号10737/84、1988年5月24日判決）：** 裁判所は性行為を描写する露骨な絵画の没収を支持し、第10条違反はないと判断した。裁判所は国家の評価の余地を強調しつつ、芸術的表現が強い保護を享受することに留意した。
 
 **Perrin v. United Kingdom（申立番号5446/03、2005年10月18日決定）：** 裁判所は自由にアクセス可能なウェブサイト上にわいせつ物を公開したことに対する有罪判決への苦情を受理不能と宣告し、ウェブサイト訪問者の年齢確認の要件が第10条の権利に対する比例的制限であると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7c/Piece_of_Berlin_Wall_in_front_of_the_European_Court_of_Human_Rights%2C_Strasbourg.jpg" alt="ストラスブールの欧州人権裁判所前に置かれたベルリンの壁の一部" loading="lazy" />
+<figcaption>Handyside v. United Kingdom(1976年)で、表現の自由は不快感や衝撃、動揺を与える思想にも及ぶと判示したストラスブールの欧州人権裁判所。<span class="credit">francois from Strasbourg, france, <a href="https://commons.wikimedia.org/wiki/File:Piece_of_Berlin_Wall_in_front_of_the_European_Court_of_Human_Rights,_Strasbourg.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### EU枠組み
 

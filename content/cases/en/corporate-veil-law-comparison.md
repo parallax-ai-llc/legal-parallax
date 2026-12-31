@@ -4,7 +4,8 @@ name: "Piercing the Corporate Veil: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Corporate Law", "Liability Law", "Creditor Protection"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Piercing_the_corporate_veil"
 lastUpdated: "2026-03-11"
@@ -95,6 +96,11 @@ German law applies veil piercing (Durchgriffshaftung) far more restrictively tha
 
 German courts and scholars recognize only narrow, defined categories of veil piercing:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="Federal Court of Justice (Bundesgerichtshof) in Karlsruhe" loading="lazy" />
+<figcaption>The Bundesgerichtshof in Karlsruhe defined the narrow categories of Durchgriffshaftung, including existence-destroying interference in Bremer Vulkan (2001) and Trihotel (2007).<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Vermögensvermischung (Asset Commingling):** When the shareholder's personal assets are so thoroughly commingled with corporate assets that separation is impossible, the separate identity of the corporation is disregarded. The BGH has held that commingling need not be intentional; inadequate bookkeeping that makes separation impossible suffices.
 
 **Existenzvernichtender Eingriff (Existence-Destroying Interference):** Reformulated by the BGH in the Trihotel decision (BGH, July 16, 2007, II ZR 3/04), this doctrine holds that a shareholder who deliberately withdraws assets from a company, thereby destroying its ability to satisfy creditors, is personally liable under BGB Section 826 (intentional damage contra bonos mores). The Trihotel decision shifted the doctrinal basis from veil piercing to direct tort liability, making it technically an internal liability claim by the corporation against its shareholder rather than a creditor's direct claim.
@@ -123,6 +129,11 @@ Germany's unique Konzernrecht provides an alternative to veil piercing for corpo
 
 The CJEU has developed a robust doctrine of parent company liability in competition law through the "single economic unit" concept:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>In Akzo Nobel v. Commission (2009) the Court of Justice in Luxembourg presumed that a parent exercises decisive influence over a wholly-owned subsidiary.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Akzo Nobel NV v. Commission (C-97/08 P, Grand Chamber Judgment of September 10, 2009):** The Court established a rebuttable presumption that a parent company exercises decisive influence over a wholly-owned subsidiary, making the parent jointly and severally liable for the subsidiary's competition law infringements. The parent can rebut this presumption only by demonstrating that the subsidiary acted autonomously in the market.
 
 **Eni SpA v. Commission (C-508/11 P, 2013):** The Court confirmed that the presumption applies even when the parent is a holding company with no direct involvement in the subsidiary's day-to-day operations or anticompetitive conduct.
@@ -132,6 +143,11 @@ The CJEU has developed a robust doctrine of parent company liability in competit
 ### ECHR Jurisprudence
 
 The ECHR has addressed the corporate veil in the context of access to justice and property rights:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>In Agrotexim v. Greece (1995) the Strasbourg Court treated the corporate veil as a barrier to shareholders claiming to be victims of measures against the company.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **CDI Holding Aktiengesellschaft and Others v. Slovakia (Application No. 37398/97, Judgment of October 18, 2001):** The Court recognized that in determining whether shareholders may bring claims in respect of company property, the corporate veil must normally be respected, but may be disregarded in exceptional circumstances where the company is merely a vehicle for the shareholder's rights.
 

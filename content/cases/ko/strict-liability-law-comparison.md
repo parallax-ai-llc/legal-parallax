@@ -4,7 +4,8 @@ name: "엄격책임: 관할권별 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["불법행위법", "제품 안전", "환경법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Mill_reservoir_at_Breightmet_Fold_-_geograph.org.uk_-_3040040.jpg/1280px-Mill_reservoir_at_Breightmet_Fold_-_geograph.org.uk_-_3040040.jpg"
+imageCredit: "Bill Boaden, <a href=\"https://commons.wikimedia.org/wiki/File:Mill_reservoir_at_Breightmet_Fold_-_geograph.org.uk_-_3040040.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Strict_liability"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 엄격책임 체계는 민법 제750조의 일반적 과실 기반 불법행위 체계 위에 층화된 여러 특별법을 통해 운영된다. 가장 중요한 엄격책임 법률은 2002년 제정되고 2017년 대폭 개정된 제조물 책임법이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원. 제조물 책임법(2002년 시행)은 과실 입증 없이 제조업자에게 책임을 부과한다." loading="lazy" />
+<figcaption>서울 서초동의 대법원. 제조물 책임법(2002년 시행)은 과실 입증 없이 제조업자에게 책임을 부과한다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 제조물 책임법 (제조물 책임법)
 
@@ -86,6 +92,11 @@ Price-Anderson 원자력산업면책법(42 U.S.C. Section 2210)은 단계적 재
 
 독일의 엄격책임(Gefährdungshaftung)은 사회적으로 용인되는 활동을 통해 특별한 위험원을 만드는 자가 과실 여부와 관계없이 그로 인한 비용을 부담해야 한다는 원칙에 기반한다. 엄격책임은 전적으로 법률에 의하며, BGB 자체는 일반적 엄격책임 조항을 포함하지 않고, 독일 법원은 사법적 발전을 통해 엄격책임을 창설하는 것을 일관되게 거부하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(BGH). 제조물책임법(Produkthaftungsgesetz)과 BGB 제833조의 위험책임(Gefährdungshaftung)이 판례로 발전해 왔다." loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH). 제조물책임법(Produkthaftungsgesetz)과 BGB 제833조의 위험책임(Gefährdungshaftung)이 판례로 발전해 왔다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 도로교통법 (StVG 제7조)
 
 도로교통법(Straßenverkehrsgesetz) 제7조는 차량 보유자(Halter)에게 차량 운행 중 발생한 손해에 대해 엄격책임을 부과한다. 보유자는 불가항력(höhere Gewalt)으로 인한 손해가 아닌 한 사망, 신체 상해 또는 재산 손해에 대해 책임을 진다. 책임은 사고당 인적 손해 500만 유로, 재산 손해 100만 유로로 상한이 설정된다.
@@ -111,6 +122,11 @@ BGB 제833조는 사치동물(Luxustiere)과 유용동물(Nutztiere)을 구분�
 ### 유럽인권재판소
 
 ECHR은 제2조(생명권)에 따른 적극적 의무 법리를 통해 엄격책임 원칙을 다루었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="1985년 제조물책임지침과 2024년 개정안을 제안한 유럽연합 집행위원회의 베를레몽 빌딩." loading="lazy" />
+<figcaption>1985년 제조물책임지침과 2024년 개정안을 제안한 유럽연합 집행위원회의 베를레몽 빌딩.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Öneryıldız v. Turkey (사건번호 48939/99, 대재판부 2004년 11월 30일 판결):** 법원은 제2조에 따른 국가의 적극적 의무가 산업 및 기타 위험한 활동에까지 확장되며, 활동이 국가 또는 민간 주체에 의해 운영되는지 여부와 관계없이 적절한 규제, 허가, 시행을 통해 생명에 대한 위협에 대한 효과적 억제를 요구한다고 판시하였다. 폭발하여 39명이 사망한 쓰레기 매립지를 규제하지 못한 것은 고의적 국가 행위의 증명 없이도 위반을 구성하였다.
 

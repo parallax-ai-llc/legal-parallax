@@ -4,7 +4,8 @@ name: "Foreign Direct Investment Regulation: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Investment Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Makati_Skyline_August_2020.jpg/1280px-Makati_Skyline_August_2020.jpg"
+imageCredit: "PHCuber, <a href=\"https://commons.wikimedia.org/wiki/File:Makati_Skyline_August_2020.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_direct_investment"
 lastUpdated: "2026-03-17"
@@ -83,6 +84,11 @@ Following its termination of 58 bilateral investment treaties beginning in 2016,
 
 Nigeria's foreign investment framework operates through the Nigerian Investment Promotion Commission (NIPC) Act 1995 (Cap N117, LFN 2004), the Companies and Allied Matters Act 2020 (CAMA 2020), and the Foreign Exchange (Monitoring and Miscellaneous Provisions) Act 1995. The NIPC Act established the Nigerian Investment Promotion Commission as a one-stop agency for investment registration and provides guarantees of unconditional repatriation of capital and returns in freely convertible currency (Section 24), protection against nationalization and expropriation except in the national interest with fair compensation (Section 25), and access to dispute resolution under ICSID, UNCITRAL, or any bilateral or multilateral agreement (Section 26).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Lagos_skyline_with_marina.jpg/1280px-Lagos_skyline_with_marina.jpg" alt="The Lagos skyline, Nigeria's commercial capital" loading="lazy" />
+<figcaption>The Lagos skyline, Nigeria's commercial capital<span class="credit">kopee15, <a href="https://commons.wikimedia.org/wiki/File:Lagos_skyline_with_marina.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 However, Section 17 of the NIPC Act and the Nigerian Oil and Gas Industry Content Development Act (NOGICD) 2010 impose local content requirements. The NOGICD mandates that Nigerian companies be given first consideration in oil and gas contracts, requires minimum Nigerian content levels (e.g., 80% for engineering design, 90% for fabrication and welding), and established the Nigerian Content Development and Monitoring Board (NCDMB).
 
 The Petroleum Industry Act 2021 (PIA) reformed the upstream, midstream, and downstream oil and gas sector, creating the Nigerian Upstream Petroleum Regulatory Commission (NUPRC) and requiring Host Community Development Trusts funded by 3% of operating expenditure. Foreign participation in upstream petroleum requires operating through a Nigerian-incorporated company.
@@ -131,6 +137,11 @@ Colombia's foreign investment regime, governed by Decree 2080 of 2000 (as amende
 ### Indonesia
 
 Indonesia's foreign investment regime was fundamentally restructured by the Omnibus Law on Job Creation (Undang-Undang Cipta Kerja, Law 11/2020, as revised by Government Regulation in Lieu of Law 2/2022 ratified by Law 6/2023). The traditional Daftar Negatif Investasi (DNI, Negative Investment List) was replaced by a Risk-Based Licensing system under Presidential Regulation 10/2021 (Peraturan Presiden tentang Bidang Usaha Penanaman Modal, amended by PR 49/2021), which classifies business sectors into Priority, Open, and Closed categories, with specific conditions for foreign ownership.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Jakarta_skyline_2.jpg" alt="The Jakarta skyline" loading="lazy" />
+<figcaption>The Jakarta skyline<span class="credit">Stenly Lam, <a href="https://commons.wikimedia.org/wiki/File:Jakarta_skyline_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 Key features include:
 

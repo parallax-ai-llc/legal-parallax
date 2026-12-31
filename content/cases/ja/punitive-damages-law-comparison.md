@@ -4,7 +4,8 @@ name: "懲罰的損害賠償：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["不法行為法", "民事救済", "企業責任"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Exxon_Valdez_Aerial.jpg/1280px-Exxon_Valdez_Aerial.jpg"
+imageCredit: "Exxon Valdez Oil Spill Trustee Council, <a href=\"https://commons.wikimedia.org/wiki/File:Exxon_Valdez_Aerial.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Punitive_damages"
 lastUpdated: "2026-03-11"
@@ -52,6 +53,11 @@ lastUpdated: "2026-03-11"
 
 韓国の裁判所は懲罰的損害賠償の倍率適用において比較的保守的な姿勢をとっている。大法院（대법원）は、最大倍率は上限を示すものであり推定的裁定ではなく、裁判所は適切な倍率を決定するにあたって被告の有責性の程度、被告の資力、損害の重大性、および被告の違反後の行為を考慮すべきであると強調している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル・瑞草洞にある韓国大法院の庁舎。" loading="lazy" />
+<figcaption>ソウル・瑞草洞にある韓国大法院の庁舎。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### 法的枠組み
@@ -61,6 +67,11 @@ lastUpdated: "2026-03-11"
 ### 憲法上の制限
 
 最高裁判所は一連の画期的判決を通じて、懲罰的損害賠償に対する適正手続上の制約を課してきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="BMW v. Gore(1996年)とState Farm v. Campbell(2003年)で適正手続により懲罰的損害賠償を制限した合衆国最高裁判所。" loading="lazy" />
+<figcaption>BMW v. Gore(1996年)とState Farm v. Campbell(2003年)で適正手続により懲罰的損害賠償を制限した合衆国最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **BMW of North America, Inc. v. Gore, 517 U.S. 559 (1996):** 裁判所は懲罰的損害賠償裁定の合憲性を評価するための3つの「指標」を特定した。すなわち、(1)被告の不正行為の非難可能性の程度、(2)実際のまたは潜在的な損害と懲罰的損害賠償裁定との間の格差、(3)懲罰的損害賠償と同種の事案で認容または課された民事制裁金との差異である。
 
@@ -97,6 +108,11 @@ lastUpdated: "2026-03-11"
 
 連邦通常裁判所（Bundesgerichtshof）は、1992年6月4日の判決（IX ZR 149/91）において先導的先例を確立し、民事訴訟法（Zivilprozessordnung, ZPO）第328条1項4号に基づく公序（ordre public）を理由として、アメリカの懲罰的損害賠償判決はドイツにおいて執行不能であると判示した。裁判所は、懲罰的損害賠償が民事上の救済を装った刑事制裁を構成し、民事法と刑事法の分離というドイツの憲法原則（Trennungsprinzip）に違反すると論じた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="1992年に米国の懲罰的損害賠償判決のドイツでの執行を拒否した連邦通常裁判所。" loading="lazy" />
+<figcaption>1992年に米国の懲罰的損害賠償判決のドイツでの執行を拒否した連邦通常裁判所。<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### 精神的苦痛に対する賠償（Schmerzensgeld）
 
 BGB第253条2項は、身体、健康、自由、または性的自己決定に対する侵害の場合の非財産的損害（Schmerzensgeld）の補償を認めている。ドイツの裁判所は時代とともにSchmerzensgeldの裁定額を増加させてきたが、これらの裁定は本質的に補償的なものである。連邦通常裁判所はSchmerzensgeldの二重機能――補償と満足（Genugtuungsfunktion）――を認識しているが、満足機能は現代の判例法においてますます軽視されている。
@@ -114,6 +130,11 @@ GDPRの第82条は、「本規則の違反の結果として財産的または�
 ### 欧州人権裁判所
 
 ECHRは、国内法が十分な賠償を提供しない場合に第41条に基づいて被害当事者に「公正な満足」を裁定する。公正な満足は形式的には補償的であるが、いくつかの大法廷判決は懲罰的または抑止的機能を果たすと思われる金額を含んでいた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧州人権裁判所が置かれたストラスブールの人権宮。" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれたストラスブールの人権宮。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Varnava and Others v. Turkey (Application No. 16064/90, Grand Chamber Judgment of September 18, 2009):** 北キプロスにおける行方不明者の消息調査に関するトルコの不作為に関する事件において、裁判所は申立人1人あたり12,000ユーロの非金銭的損害を裁定したが、その金額は純粋な補償的考慮ではなく違反の重大性を反映していると思われた。
 

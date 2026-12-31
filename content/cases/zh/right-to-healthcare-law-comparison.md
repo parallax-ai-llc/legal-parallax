@@ -4,7 +4,8 @@ name: "医疗保健权：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["宪法", "卫生法", "社会权利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Obama_signs_health_care-20100323.jpg"
+imageCredit: "Pete Souza, <a href=\"https://commons.wikimedia.org/wiki/File:Obama_signs_health_care-20100323.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_health"
 lastUpdated: "2026-03-11"
@@ -103,6 +104,11 @@ lastUpdated: "2026-03-11"
 
 **强制保险：** 自2009年起，所有居民必须拥有健康保险。年收入低于年度收入门槛（Versicherungspflichtgrenze，2024年为69,300欧元）的雇员强制加入GKV。收入超过此门槛的人可选择私人健康保险（PKV）。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/2016_Charite_Hospital.jpg" alt="柏林夏里特医院。" loading="lazy" />
+<figcaption>柏林夏里特医院。<span class="credit">INTERRAILS, <a href="https://commons.wikimedia.org/wiki/File:2016_Charite_Hospital.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **保险基金（Krankenkassen）：** 截至2024年，约96家Krankenkassen相互竞争会员。所有基金必须提供由联邦联合委员会（Gemeinsamer Bundesausschuss, G-BA）确定的标准化保障范围。会员可在各基金之间自由选择和转换。
 
 **缴费：** 总缴费率为工资总额的14.6%，由雇主和雇员各承担一半（各7.3%）。基金可收取补充缴费（Zusatzbeitrag），2024年平均约1.7%。
@@ -119,6 +125,11 @@ lastUpdated: "2026-03-11"
 
 **最低生存保障（BVerfGE 125, 175, 2010年）：** 虽然主要涉及福利金，但Hartz IV判决确立了国家必须保障包括医疗保健在内的最低生存水平（Existenzminimum），且该保障可由司法强制执行。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="位于卡尔斯鲁厄的联邦宪法法院。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的联邦宪法法院。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Nikolaus判决（BVerfGE 115, 25, 2005年）：** 法院认为，对于危及生命或通常致命的疾病，如果被保险人主张存在非完全不可能的治疗成功前景，则GKV不得拒绝承保，即使该治疗尚未纳入标准保障目录。
 
 ## 欧洲人权法院与欧盟
@@ -128,6 +139,11 @@ lastUpdated: "2026-03-11"
 《欧洲人权公约》不包含明确的医疗保健权，但法院已从第2条和第3条推导出医疗保健义务：
 
 **Lopes de Sousa Fernandes v. Portugal (Application No. 56080/13, 大审庭, 2017年)：** 大审庭阐明了第2条下医疗过失案件的框架，区分了个别医疗过失案件（需要系统性失败或拒绝治疗才能引发第2条）和涉及医院服务系统性或结构性功能失调的案件。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Paposhvili v. Belgium (Application No. 41738/10, 大审庭, 2016年)：** 大审庭降低了第3条对严重疾病患者驱逐保护的门槛，认为如果当事人因接收国缺乏适当治疗而面临健康严重、快速且不可逆转恶化导致剧烈痛苦或预期寿命显著缩短的真实风险，驱逐可能违反第3条。
 

@@ -4,7 +4,8 @@ name: "武器輸出規制：多法域間法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["軍事法", "国際貿易法", "外交政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/A_Polish_K9_howitzer_fires_an_artillery_round_during_a_live_fire_demonstration.jpg/1280px-A_Polish_K9_howitzer_fires_an_artillery_round_during_a_live_fire_demonstration.jpg"
+imageCredit: "Staff Sgt. Matthew Foster, <a href=\"https://commons.wikimedia.org/wiki/File:A_Polish_K9_howitzer_fires_an_artillery_round_during_a_live_fire_demonstration.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Arms_industry"
 lastUpdated: "2026-03-11"
@@ -44,11 +45,21 @@ lastUpdated: "2026-03-11"
 
 米国は世界で最も複雑かつ広範な武器輸出規制体制を維持しており、2つの並行するシステムで構成されている。AECAとITARが防衛物品・防衛サービスの輸出を規制し、EARがデュアルユース品目を規制する。議会はAECA第36条に基づき、指定閾値を超える武器売却について通知を受ける。議会は不承認の合同決議を通じて売却を阻止できるが、このメカニズムを通じて売却が阻止されたことはない。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="連邦議会が置かれるワシントンD.C.の合衆国議会議事堂。" loading="lazy" />
+<figcaption>連邦議会が置かれるワシントンD.C.の合衆国議会議事堂。<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
 
 ドイツの武器輸出規制制度は、軍事輸出に対する歴史的な敏感さと基本法第26条の平和への憲法的コミットメントを反映している。2022年2月のロシアによるウクライナ侵攻は、ドイツの武器輸出政策に根本的な転換（Zeitenwende）を引き起こした。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Leopard_2A6_Klietz_2018.jpg/1280px-Leopard_2A6_Klietz_2018.jpg" alt="ドイツのレオパルト2A6戦車。レオパルトの輸出は長くドイツの厳格な輸出原則の試金石だった。" loading="lazy" />
+<figcaption>ドイツのレオパルト2A6戦車。レオパルトの輸出は長くドイツの厳格な輸出原則の試金石だった。<span class="credit">Ministerie van Defensie, <a href="https://commons.wikimedia.org/wiki/File:Leopard_2A6_Klietz_2018.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 2022年以降の自由化
 
@@ -59,6 +70,11 @@ lastUpdated: "2026-03-11"
 ### EU共通見解2008/944/CFSP
 
 軍事技術・装備の輸出規制に関する共通規則を定めており、加盟国が輸出許可申請を評価する際に適用すべき8つの基準を確立している：(1)国際的義務の尊重、(2)最終仕向国における人権の尊重、(3)内部情勢、(4)地域の平和・安全・安定の維持、(5)加盟国と同盟国の国家安全保障、(6)購入国の国際社会に対する態度、(7)流用のリスク、(8)受取国の技術的・経済的能力との両立性。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Luxembourg_Ratifies_the_Arms_Trade_Treaty_2014.jpg/1280px-Luxembourg_Ratifies_the_Arms_Trade_Treaty_2014.jpg" alt="2014年、国連に武器貿易条約の批准書を寄託するルクセンブルク。" loading="lazy" />
+<figcaption>2014年、国連に武器貿易条約の批准書を寄託するルクセンブルク。<span class="credit">controlarms, <a href="https://commons.wikimedia.org/wiki/File:Luxembourg_Ratifies_the_Arms_Trade_Treaty_2014.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 武器貿易条約（ATT）
 

@@ -4,7 +4,8 @@ name: "诽谤法：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "民法", "言论自由"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Heed_Their_Rising_Voices.jpg"
+imageCredit: "Committee to Defend Martin Luther King and the Struggle for Freedom in the South, <a href=\"https://commons.wikimedia.org/wiki/File:Heed_Their_Rising_Voices.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Defamation"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ lastUpdated: "2026-03-11"
 
 **韩流产业诽谤案：** 韩国娱乐产业已成为刑事诽谤投诉的重要来源。明星和娱乐公司经常利用较低的起诉门槛对网络评论者提起刑事诽谤指控。2017年至2023年间，数千起与韩流明星网络评论相关的刑事诽谤案被提起，引发了对公共话语寒蝉效应的担忧。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="2021年裁定陈述真实事实的诽谤罪合宪的韩国宪法法院" loading="lazy" />
+<figcaption>2021年裁定陈述真实事实的诽谤罪合宪的韩国宪法法院<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 刑罚摘要
 
 | 条文 | 真实事实 | 虚假事实 |
@@ -113,6 +119,11 @@ lastUpdated: "2026-03-11"
 
 **Snyder v. Phelps, 562 U.S. 443 (2011)：** 法院裁定，在公共场所依照适用法律进行的关于公共关切事项的言论，即使极具冒犯性，也受第一修正案保护。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="在《纽约时报》诉沙利文案（1964年）中确立“实际恶意”标准的美国联邦最高法院" loading="lazy" />
+<figcaption>在《纽约时报》诉沙利文案（1964年）中确立“实际恶意”标准的美国联邦最高法院<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 救济与赔偿
 
 | 类别 | 说明 |
@@ -157,6 +168,11 @@ lastUpdated: "2026-03-11"
 **Caroline von Hannover v. Germany（ECHR, 2004和2012）：** 欧洲人权法院裁定德国法院未能充分保护摩纳哥卡洛琳公主在ECHR第8条下的私生活权利，认定发表偷拍照片无助于公共利益辩论。该判决促使德国修订了其平衡隐私权与新闻自由的方法。
 
 **Tucholsky引语案（BVerfG, 1995）：** 联邦宪法法院裁定"士兵是杀人犯"（引自Kurt Tucholsky）这一陈述属于受宪法保护的意见表达，撤销了侮辱罪定罪。该判决确认了关于公共关切事项的挑衅性和夸张性言论享有强有力的宪法保护。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_1.jpg/1280px-Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_1.jpg" alt="以吕特案判决（1958年）要求法院在言论自由与人格名誉之间进行权衡的德国联邦宪法法院" loading="lazy" />
+<figcaption>以吕特案判决（1958年）要求法院在言论自由与人格名誉之间进行权衡的德国联邦宪法法院<span class="credit">Killarnee, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 刑罚摘要
 
@@ -203,6 +219,11 @@ lastUpdated: "2026-03-11"
 
 **Delfi AS v. Estonia (2015)：** 大法庭裁定，追究互联网新闻门户网站对诽谤性第三方评论的责任不违反第10条，考虑到评论的极端性质、平台从用户参与中获得的商业利益以及平台未能实施充分的内容审核。该判决与美国Section 230提供的广泛平台豁免形成对比。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### 欧盟《数字服务法》（2024）
 
 《数字服务法》（Regulation (EU) 2022/2065）于2024年2月17日全面适用，取代了德国NetzDG等国家平台责任框架。与诽谤相关的关键条款包括：
@@ -214,6 +235,11 @@ lastUpdated: "2026-03-11"
 - **超大型在线平台（VLOPs）：** 在欧盟拥有超过4500万月活跃用户的平台面临额外义务，包括系统性风险评估和独立审计。
 
 DSA不统一实体诽谤法——每个成员国保留其本国的刑事和民事诽谤条款——但为欧盟全境的内容审核建立了统一的程序框架。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="欧盟委员会总部——布鲁塞尔贝尔莱蒙大厦" loading="lazy" />
+<figcaption>欧盟委员会总部——布鲁塞尔贝尔莱蒙大厦<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

@@ -4,7 +4,8 @@ name: "绑架与诱拐：跨司法管辖区比较"
 date: "2024-08-12"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "比较法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/7/71/Hunterdon_County_Courthouse.jpg"
+imageCredit: "Daniel Case, <a href=\"https://commons.wikimedia.org/wiki/File:Hunterdon_County_Courthouse.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Kidnapping"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 | 第291条 | 绑架后杀人 | 死刑/无期/10年以上有期徒刑 |
 
 第288-292条犯罪可并处最高5,000万韩元（约38,000美元）的罚金。根据第295条之二，将被害人主动释放至安全地点是法定减轻处罚情节，可减轻刑罚。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="首尔的韩国大法院大楼" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院。《刑法》第31章的绑架和诱拐案件最终由大法院审理。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 关键原则
 
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-11"
 
 **Gooch v. United States, 297 U.S. 124 (1936)：** 阿瑟·古奇在得克萨斯州绑架了两名警察并将其运送至俄克拉荷马州释放。最高法院维持了依《联邦绑架法》对其判处的死刑，使古奇成为美国历史上唯一一个因被害人幸存的联邦绑架罪而被执行死刑的人。该案确立了该法所述"身体伤害"不以被害人死亡为必要条件。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg/1280px-Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>美国最高法院。该院在Gooch v. United States（1936）案中维持了依据《联邦绑架法》作出的死刑判决。<span class="credit">TgsVenom, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_the_United_States_(Washington_D.C.).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Chatman v. State（佐治亚州，2019年）：** 佐治亚州上诉法院维持了一项定罪，区分了绑架与非法拘禁，裁定被害人的移动必须超出仅仅附随于基础犯罪的程度。"移送"要素——即被害人被移动了有意义的距离——在全国各州绑架案件起诉中仍然是一个关键法律问题。
 
 **杰西·杜加德案（2009年）：** 菲利普和南希·加里多于1991年在加利福尼亚州南太浩湖绑架了11岁的杰西·杜加德，将其囚禁18年。菲利普·加里多被判431年至无期徒刑；南希·加里多被判36年至无期徒刑。此案暴露了加利福尼亚州假释监督制度的灾难性失败，并导致了性犯罪者监控方面的全面改革。
@@ -120,6 +131,11 @@ lastUpdated: "2026-03-11"
 
 **没有独立的"绑架"罪名：** 与普通法系不同，德国没有一个单独标注为"绑架"的条文。相反，该行为根据情节和目的由第239条、第239a条和第239b条分别涵盖，并辅以第235条StGB（从父母监护下拐走未成年人罪——Entziehung Minderjahriger），最高可判5年有期徒刑。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="卡尔斯鲁厄的德国联邦最高法院（Bundesgerichtshof）" loading="lazy" />
+<figcaption>卡尔斯鲁厄的德国联邦最高法院（Bundesgerichtshof），刑事案件的最高审级法院，其判例塑造了《刑法典》第239条至第239b条的适用范围。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 重要案例
 
 **娜塔莎·坎普什案（奥地利，2006年）：** 虽然发生在奥地利而非德国，但此案对德国法律讨论产生了深远影响。沃尔夫冈·普里克洛皮尔于1998年绑架了10岁的坎普什，将其囚禁在隐蔽的地下室中超过8年。此案促使奥地利和德国的立法者审查对长期剥夺自由的量刑是否充分。
@@ -131,6 +147,11 @@ lastUpdated: "2026-03-11"
 ### 《欧洲人权公约》第5条：人身自由和安全权
 
 《欧洲人权公约》第5条提供了欧洲处理绑架和非法拘留的超国家框架。它保障"人人有权享有人身自由和安全"且"任何人不得被剥夺自由"，除非在穷尽列举的情形下并"依照法律规定的程序"。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>斯特拉斯堡的人权大厦（Human Rights Building），欧洲人权法院所在地，负责执行《欧洲人权公约》第5条规定的人身自由和安全权。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 允许的剥夺自由情形
 
@@ -156,6 +177,11 @@ lastUpdated: "2026-03-11"
 ### 里程碑案件
 
 **El-Masri v. the Former Yugoslav Republic of Macedonia, App. No. 39630/09 (2012)：** 大审判庭裁定，马其顿在未经指控的情况下将德国公民哈立德·马斯里拘留在斯科普里Merak酒店23天，随后将其移交给中央情报局特工转运至阿富汗秘密监狱——作为非常规引渡计划的一部分——违反了第3、5、8和13条。法院认定违反第5条是因为拘留完全在任何法律框架之外——马斯里从未被带见法官、从未被指控，其拘留不符合第5条第1款所承认的任何目的。该案确立了国家参与外国情报机构绑架行动构成对第5条的直接违反。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧洲人权法院审判庭" loading="lazy" />
+<figcaption>欧洲人权法院审判庭。大审判庭在此就El-Masri v. the Former Yugoslav Republic of Macedonia案作出判决。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Rantsev v. Cyprus and Russia, App. No. 25965/04 (2010)：** 在俄罗斯年轻女性奥克萨娜·兰采娃持"艺人签证"赴塞浦路斯在夜总会工作后死亡，法院裁定塞浦路斯在警方将她送回雇主公寓——尽管存在明显的贩运迹象——时未能保护她的自由而违反了第5条。法院还裁定第4条（禁止奴役和强迫劳动）涵盖人口贩运，对国家施加了识别、保护和调查贩运被害人的积极义务。此案将第5条义务扩展至私人行为者为劳动或性剥削目的有效绑架和禁闭被害人的情形。
 

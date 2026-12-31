@@ -4,7 +4,8 @@ name: "Sorgerecht: Rechtsvergleich des Globalen Südens"
 date: "2026-03-17"
 nationality: "Globaler Süden"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Familienrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supreme_People%27s_Court_in_Beijing.jpg/1280px-Supreme_People%27s_Court_in_Beijing.jpg"
+imageCredit: "Pauloleong2002, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_People's_Court_in_Beijing.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_custody"
 lastUpdated: "2026-03-17"
@@ -94,6 +95,11 @@ Der Oberste Gerichtshof hat konsequent entschieden, dass in allen Gemeinschaften
 
 Der Oberste Gerichtshof betonte in **Vasudha Sethi v. Kiran V. Bhaskar (2021)**, dass Sorgerechtsanordnungen sinnvollen Kontakt mit beiden Elternteilen erleichtern müssen, und bewegte sich auch ohne ausdrückliche Gesetzgebung in Richtung eines De-facto-Modells geteilter Elternschaft. Das Gericht in **Yashita Sahu v. State of Rajasthan (2020) 3 SCC 67** berief sich auf seine Befugnisse nach Artikel 142, um Sorgerechtsregelungen zu treffen, die die Beschränkungen bestehender Personalgesetze überwinden.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="Mittelflügel des Obersten Gerichtshofs von Indien in Neu-Delhi" loading="lazy" />
+<figcaption>In Vasudha Sethi v. Kiran V. Bhaskar (2021) betonte der Oberste Gerichtshof Indiens, dass Sorgerechtsentscheidungen einen echten Kontakt zu beiden Eltern ermöglichen müssen.<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 Die Debatte über ein einheitliches Zivilgesetzbuch hat direkte Auswirkungen auf das Sorgerecht: Das Uttarakhand UCC (2024) etabliert einheitliche Sorgerechtsbestimmungen unabhängig von der Religion, priorisiert das Wohl des Kindes und eliminiert auf Personalrecht basierende Vermutungen.
 
 ## Afrika
@@ -115,6 +121,11 @@ Allerdings wurde das CRA nur in 26 von 36 Bundesstaaten umgesetzt, und viele nö
 ### Südafrika: Children's Act 38 von 2005
 
 Das südafrikanische Children's Act reformierte das Sorgerecht grundlegend und ersetzte die Konzepte „Sorge" und „Umgang" durch „Betreuung" und „Kontakt" als Bestandteile von „elterlichen Verantwortlichkeiten und Rechten":
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="Verfassungsgericht Südafrikas auf dem Constitution Hill in Johannesburg" loading="lazy" />
+<figcaption>Der südafrikanische Children's Act setzt Abschnitt 28(2) der Verfassung um, wonach das Kindeswohl vorrangig ist; das Verfassungsgericht wacht darüber.<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Abschnitt 18 (Elterliche Verantwortlichkeiten und Rechte):** Umfasst die Verantwortung und das Recht, sich um das Kind zu kümmern, Kontakt zu halten, als Vormund zu handeln und zum Unterhalt des Kindes beizutragen.
 
@@ -140,6 +151,11 @@ Das südafrikanische Children's Act reformierte das Sorgerecht grundlegend und e
 
 Brasiliens Sorgerecht hat eine rasche Transformation durchlaufen:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Supremo_Tribunal_Federal_%281%29.jpg/1280px-Supremo_Tribunal_Federal_%281%29.jpg" alt="Gebäude des Obersten Bundesgerichts am Platz der drei Gewalten in Brasília" loading="lazy" />
+<figcaption>Seit der Reform des Zivilgesetzbuchs 2014 wenden brasilianische Gerichte das gemeinsame Sorgerecht (guarda compartilhada) als Regelfall an.<span class="credit">Jorge Luiz Castro, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_(1).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Geteilte Sorge (Guarda Compartilhada):** Lei No. 11.698/2008 führte geteilte Sorge als Option ein, aber Lei No. 13.058/2014 machte sie zur **Standardregel**, selbst wenn Eltern sich nicht einigen können. Artikel 1584, §2 des Zivilgesetzbuchs (in der geänderten Fassung) sieht vor: „Wenn zwischen Mutter und Vater keine Einigung über die Sorge des Kindes besteht und beide Elternteile in der Lage sind, die Familienmacht auszuüben, soll geteilte Sorge angewandt werden." Das Gericht kann eine „Basisstadt" (cidade-base) für den Wohnort des Kindes benennen und eine ausgewogene Zeit-Teilungsregelung etablieren.
 
 Das Gesetz erzeugte erhebliche Kontroversen:
@@ -163,6 +179,11 @@ Kolumbiens Kinder- und Jugendgesetzbuch (Ley 1098 de 2006) etabliert die „Vorr
 ### Indonesien: Hadhanah in den Religionsgerichten
 
 Für muslimische Indonesier wird das Sorgerecht (Hadhanah) durch die Compilation of Islamic Law (KHI) geregelt:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg/1280px-Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg" alt="Gebäude des Religionsgerichts (Pengadilan Agama) in Bogor, Indonesien" loading="lazy" />
+<figcaption>Sorgerechtsstreitigkeiten (Hadhanah) muslimischer Eltern entscheiden in Indonesien Religionsgerichte wie dieses in Bogor nach der Kompilation des islamischen Rechts (KHI).<span class="credit">Nur Cholis, <a href="https://commons.wikimedia.org/wiki/File:Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Artikel 105:** Im Falle einer Scheidung:
 - Ein Kind, das noch nicht Mumayyiz ist (das Alter von 12 Jahren noch nicht erreicht hat), unterliegt der Hadhanah der Mutter

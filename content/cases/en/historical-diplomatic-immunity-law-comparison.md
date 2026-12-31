@@ -4,7 +4,8 @@ name: "Diplomatic Immunity and Protection: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "International Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg/1280px-Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg"
+imageCredit: "Hans Holbein the Younger, <a href=\"https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Diplomatic_immunity"
 lastUpdated: "2026-03-16"
@@ -34,6 +35,11 @@ The inviolability of royal messengers (mar shipri, literally "son of the mission
 EA 7 (Burna-Buriash II of Babylon to Akhenaten) complains bitterly about the murder of Babylonian merchants (who functioned partly as diplomatic agents) in Canaan, a territory under Egyptian authority: "Canaan is your country and its kings are your servants. In your country I have been robbed. Bring them to account and make compensation for the money they robbed." The equation between the safety of merchants/envoys and the honor and obligations of the sovereign illustrates the principle that the host state bore responsibility for the safety of foreign representatives within its territory.
 
 The Hittite-Egyptian treaty (ca. 1259 BCE), concluded between Hattusili III and Ramesses II, included specific provisions for the protection of persons traveling between the two kingdoms, including messengers and diplomatic envoys. The treaty's extradition clauses addressed the return of fugitives, but with the proviso that returned persons should not be punished -- a remarkable early example of protections for persons crossing international boundaries.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Amarna_Akkadian_letter.png" alt="An Amarna letter in Akkadian cuneiform, part of the 14th-century BCE correspondence between Egypt and Near Eastern rulers." loading="lazy" />
+<figcaption>An Amarna letter in Akkadian cuneiform, part of the 14th-century BCE correspondence between Egypt and Near Eastern rulers.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Amarna_Akkadian_letter.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Egyptian Diplomatic Protocol
 
@@ -116,6 +122,11 @@ The foundational event in English diplomatic immunity law was the arrest of Andr
 The British government's response was the Act for Preserving the Privileges of Ambassadors and other Public Ministers of Foreign Princes and States (7 Ann. c. 12, 1708), one of the most significant statutes in the history of international law. The Act declared that "all writs, processes, and proceedings whatsoever" against ambassadors and their servants were "utterly null and void," and prescribed criminal penalties (fine and imprisonment) for any person who sued, arrested, or detained an ambassador or member of his retinue. The Act's preamble stated that such protections were "agreeable to the law of nations and the fundamental rules of all commerce and correspondence between nation and nation."
 
 Queen Anne sent an extraordinary embassy to Moscow to deliver a formal apology and a copy of the Act to Tsar Peter, demonstrating the seriousness with which the violation was treated. The Act was significant not merely as a piece of domestic legislation but as an expression of customary international law, and it served as the model for similar statutes in other common law jurisdictions, including the Diplomatic Relations Act 1964 in the United Kingdom and the Diplomatic Relations Act 1978 in the United States.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6c/Andrey_Artamonovich_Matveev.jpg" alt="Andrey Matveyev, the Russian ambassador whose 1708 arrest for debt in London led to the Diplomatic Privileges Act." loading="lazy" />
+<figcaption>Andrey Matveyev, the Russian ambassador whose 1708 arrest for debt in London led to the Diplomatic Privileges Act.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Andrey_Artamonovich_Matveev.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Judicial Development
 

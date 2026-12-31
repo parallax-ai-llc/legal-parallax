@@ -4,7 +4,8 @@ name: "建築基準と安全基準：法域横断比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "建設法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Einsturz_historisches_Archiv_K%C3%B6ln-1.jpg/1280px-Einsturz_historisches_Archiv_K%C3%B6ln-1.jpg"
+imageCredit: "Superbass, <a href=\"https://commons.wikimedia.org/wiki/File:Einsturz_historisches_Archiv_K%C3%B6ln-1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Building_code"
 lastUpdated: "2026-03-16"
@@ -83,6 +84,11 @@ lastUpdated: "2026-03-16"
 - **Ghost Ship倉庫火災（カリフォルニア州オークランド、2016年12月2日、36名死亡）：** コンサート中に違法に改装された倉庫で発生した火災により36名が死亡した。調査により、建物は許可なく住居およびイベント用途に転用されており、スプリンクラーシステムがなく、出口は2つしかないことが明らかになった。建物管理者（Derick Almena）に対して36件の過失致死罪で刑事告発がなされた（有罪判決）。
 - **Hotel New World崩壊（シンガポール、1986年）とその米国基準改革への影響：** 外国での事故であるが、ICCがIBCにおける累進的崩壊耐性の規定を強化する契機となった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Champlain_Towers_South_%28Surfside%2C_Miami%2C_FL%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" alt="崩壊前のフロリダ州サーフサイドのチャンプレイン・タワーズ・サウス" loading="lazy" />
+<figcaption>2021年6月に部分崩壊する前のフロリダ州サーフサイドのチャンプレイン・タワーズ・サウス。事故後、フロリダ州はコンドミニアムの定期構造点検を義務化した。<span class="credit">Microsoft (via Mapillary), <a href="https://commons.wikimedia.org/wiki/File:Champlain_Towers_South_(Surfside,_Miami,_FL).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -130,6 +136,11 @@ lastUpdated: "2026-03-16"
 - **Oneryildiz v. Turkey (ECtHR大法廷、2004年、App. No. 48939/99)：** スラム街に隣接する廃棄物処分場でのメタンガス爆発により住民39名が死亡した。裁判所は第2条（生命に対する権利）および議定書第1号第1条（財産権）の違反を認定し、国家は危険な活動について効果的な規制の枠組みを実施し、既存の建築および安全規制を執行しなければならないと確立した。
 - **Kolyadenko and Others v. Russia (ECtHR、2012年、App. No. 17423/05)：** ダムからの緊急放水による洪水で住宅が破壊された。裁判所は第2条の違反を認定し、インフラの維持管理および洪水危険区域のための適切な建築基準の実施に対する国家の義務を強調した。
 - **Grenfell Tower公聴会（英国、2017〜2024年）：** ECHR事件ではないが、Grenfell Tower火災に関する公的調査（第2段階報告書、2024年9月）は、英国の建築規制制度における体系的な欠陥を認定した。これには、クラッディング製造業者による火災安全試験結果の不正操作、高層建築物への可燃性クラッディングを許容した不十分な建築規制、建築管理機関の不備、および不十分な政府の監督が含まれる。同調査の知見は、CPR執行の強化および独立した試験制度の要求を含め、欧州全域の建築安全改革に影響を与えている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の大法廷。本稿で引用する条約判例はここで言い渡された。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

@@ -4,7 +4,8 @@ name: "データプライバシー違反：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["プライバシー法", "データ保護", "デジタル権利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg"
+imageCredit: "FrDr, <a href=\"https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_04.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Information_privacy"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ PIPAに基づく罰則枠組みは以下を含む：
 
 **KakaoPay及びApple（2025年）：** 2025年1月、PIPCはAlipayとのサービス関係を通じたユーザーの個人情報の越境処理について通知しなかったとして、KakaoPayに59億ウォン、Apple Distribution International Limitedに24億ウォンの行政制裁金を課した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Government_Complex_Seoul_Main_Building.jpg/1280px-Government_Complex_Seoul_Main_Building.jpg" alt="個人情報保護委員会が入る政府ソウル庁舎" loading="lazy" />
+<figcaption>個人情報保護委員会が入る政府ソウル庁舎<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Government_Complex_Seoul_Main_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### 法的枠組み
@@ -119,6 +125,11 @@ FTCが主要な連邦執行機関であり、不公正または欺瞞的慣行�
 **CPPA対Tractor Supply Company（2025年）：** CPPAの過去最大の執行措置であり、無効な「個人情報の販売を停止」メカニズム――オプトアウトリンクが消費者を第三者追跡技術を通じた個人情報の販売または共有を実際には停止しないウェブフォームに誘導していた――を含む違反について135万ドルの和解が成立した。
 
 **CPPA対Honda（2025年）：** CPPA委員会は、カリフォルニア州民にプライバシー権を行使するために本人確認を要求し、過剰な個人情報の提供を求めたとして、Hondaに対する決定を発出した。プライバシー権は不合理な負担なしにアクセス可能でなければならないことを確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="2019年にFacebookへ過去最高の50億ドルの制裁金を科した連邦取引委員会" loading="lazy" />
+<figcaption>2019年にFacebookへ過去最高の50億ドルの制裁金を科した連邦取引委員会<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## ドイツ
 
@@ -221,6 +232,11 @@ GDPRの施行（2018年5月）から2025年8月までに、ヨーロッパ全域
 **Big Brother Watch and Others v. United Kingdom（2021年）：** 大法廷は、2000年調査権限規制法第8条第4項に基づく英国の大量傍受制度が、選択段階における不十分な監視および秘密の報道資料の保護のための不十分な保障措置により第8条に違反すると判示した。同判決は大量監視プログラムの比例性を評価するための詳細な基準を確立した。
 
 **Craco v. Italy（2024年）：** ECtHRは全員一致で、申立人の機密医療データを開示する司法決定のオンライン公表について第8条違反を認定し、イタリアに対し3か月以内に公開データベースから判決を削除するか墨消し版に置き換えることを命じた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所「人権宮」" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所「人権宮」<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### CJEU主要判例
 

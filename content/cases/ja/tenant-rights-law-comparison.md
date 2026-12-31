@@ -4,7 +4,8 @@ name: "賃借人の権利：法域横断的比較"
 date: "2025-02-25"
 nationality: "グローバル"
 occupation: ["法的分析", "刑法", "比較法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/32/Jamsil_Apartment_Complex_Phase_5_(5460805782).jpg"
+imageCredit: "InSapphoWeTrust from Los Angeles, California, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Jamsil_Apartment_Complex_Phase_5_(5460805782).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Renting"
 lastUpdated: "2026-03-11"
@@ -103,6 +104,11 @@ lastUpdated: "2026-03-11"
 - **Lindsey v. Normet, 405 U.S. 56 (1972)：** 最高裁判所は連邦憲法上の住居権は存在しないと判示し、「適切な住居」の必要性はオレゴン州にその提供を義務付けるものではないとした。これは不十分な住宅に対する連邦憲法上の異議申立てを制限する基本判例として残っている。
 - **Block v. Hirsh, 256 U.S. 135 (1921)：** 最高裁判所は賃料規制の合憲性を警察権の正当な行使として支持し、賃料規制が当然に違憲の収用を構成するものではないという永続的な原則を確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所の建物" loading="lazy" />
+<figcaption>2021年にCDCの立ち退き猶予措置を無効とし、1921年のBlock v. Hirshで家賃規制を合憲とした合衆国最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -141,6 +147,11 @@ Mietspiegelは、自治体が賃貸人組合および賃借人組合と協力し
 - **BGH, VIII ZR 109/20（2022年1月12日）：** 連邦通常裁判所は、賃貸人がEigenbedarf（自己使用の必要性）による解約の具体的な根拠を開示しなければならず、口実に基づくEigenbedarfの主張は詐欺を構成し、賃借人に損害賠償および復帰の権利を与えると判示した。
 - **BGH, VIII ZR 277/16（2017年11月22日）：** 社会的困難の抗弁（§574）の範囲を扱い、高齢と長期の賃貸借期間がEigenbedarfのための賃貸人の正当な利益を覆すのに十分な困難を構成しうると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="カールスルーエのドイツ連邦憲法裁判所" loading="lazy" />
+<figcaption>2021年にベルリンの家賃上限法(ミーテンデッケル)を無効とした連邦憲法裁判所。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU の枠組み
 
 ### 条約の条文
@@ -156,6 +167,11 @@ Mietspiegelは、自治体が賃貸人組合および賃借人組合と協力し
 - **Gladysheva v. Russia（2011年、App. No. 7097/10）：** 裁判所は、物件の所有権の連鎖における以前の詐欺的取引を理由に、善意で購入したアパートから賃借人が立退かされたことについて、第8条および第1議定書第1条の違反を認定し、賃借人および占有者が国家に対して執行可能な財産権を有しうることを確立した。
 - **FH v. Sweden（2024年、App. No. 69311/17、受理可能性決定）：** 裁判所は、スウェーデンがホームレスの家族に適切な社会住宅を提供しなかったことが第8条に違反するかを検討し、住居に関する積極的義務に関する発展中の判例法に寄与した。
 - **Bitto and Others v. Slovakia（2014年、App. No. 30255/09）：** Hutten-Czapskaのパイロット判決の手法に従い、裁判所はスロバキアの賃料規制制度も人為的に低い規制賃料を維持することで賃貸人の財産権を侵害していると認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="ストラスブールの欧州人権裁判所の建物" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の建物<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 加盟国の義務
 

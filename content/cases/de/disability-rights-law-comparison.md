@@ -4,7 +4,8 @@ name: "Behindertenrechte: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Verfassungsrecht", "Menschenrechte", "Behindertenrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/President_George_H._W._Bush_signs_into_law_the_Americans_with_Disabilities_Act_of_1990.jpg/1280px-President_George_H._W._Bush_signs_into_law_the_Americans_with_Disabilities_Act_of_1990.jpg"
+imageCredit: "George H. W. Bush Presidential Library, <a href=\"https://commons.wikimedia.org/wiki/File:President_George_H._W._Bush_signs_into_law_the_Americans_with_Disabilities_Act_of_1990.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Disability_rights"
 lastUpdated: "2026-03-11"
@@ -78,6 +79,11 @@ Das Gesetz zur Förderung der Barrierefreiheit für Menschen mit Behinderungen, 
 
 **Tennessee v. Lane, 541 U.S. 509 (2004):** Bestätigte Titel II des ADA als gültige Ausübung der Durchsetzungsbefugnis des Kongresses nach Section 5 des 14. Zusatzartikels in einem Fall, der die Barrierefreiheit von Gerichtsgebäuden betraf.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="Der U.S. Supreme Court, der in Olmstead v. L.C. (1999) entschied, dass ungerechtfertigte Unterbringung in Einrichtungen eine Diskriminierung darstellt" loading="lazy" />
+<figcaption>Der U.S. Supreme Court, der in Olmstead v. L.C. (1999) entschied, dass ungerechtfertigte Unterbringung in Einrichtungen eine Diskriminierung darstellt<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Barrierefreiheit im Internet
 
 Titel III des ADA wurde vom DOJ und von Bundesgerichten dahingehend ausgelegt, dass er die Barrierefreiheit von Websites umfasst, obwohl keine formalen Vorschriften erlassen wurden. Zahlreiche Klagen wurden gegen Unternehmen mit unzugänglichen Websites eingereicht, und der Standard der Web Content Accessibility Guidelines (WCAG) 2.1 AA hat sich als De-facto-Standard für die ADA-Konformität im Web etabliert.
@@ -108,6 +114,11 @@ Der Sonderkündigungsschutz verlangt von Arbeitgebern, vor der Entlassung eines 
 
 Das BFSG setzt den European Accessibility Act der EU (Richtlinie 2019/882) in deutsches Recht um und legt Barrierefreiheitsanforderungen für Produkte (Computer, Smartphones, Geldautomaten, Ticketautomaten) und Dienstleistungen (E-Commerce, Bankwesen, Telekommunikation) des privaten Sektors fest, wobei die Anforderungen ab dem 28. Juni 2025 in Kraft treten.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Wheelchair_Accessible_-_geograph.org.uk_-_3030071.jpg/1280px-Wheelchair_Accessible_-_geograph.org.uk_-_3030071.jpg" alt="Ein stufenloser, rollstuhlgerechter Eingang" loading="lazy" />
+<figcaption>Ein stufenloser, rollstuhlgerechter Eingang<span class="credit">Ross Watson, <a href="https://commons.wikimedia.org/wiki/File:Wheelchair_Accessible_-_geograph.org.uk_-_3030071.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## EGMR & EU
 
 ### UN-Übereinkommen über die Rechte von Menschen mit Behinderungen (CRPD, 2006)
@@ -128,6 +139,11 @@ Die CRPD, angenommen von der UN-Generalversammlung am 13. Dezember 2006, ist der
 **Alajos Kiss gegen Ungarn (Beschwerde Nr. 38832/06, 2010):** Das Gericht entschied, dass Ungarns automatischer Entzug des Wahlrechts aller Personen unter Teilbetreuung Artikel 3 des Protokolls 1 (Recht auf freie Wahlen) verletzte und stellte fest, dass pauschale Einschränkungen des Wahlrechts aufgrund von Behinderung unverhältnismäßig sind.
 
 **Çam gegen Türkei (Beschwerde Nr. 51500/08, 2016):** Das Gericht entschied, dass die Weigerung der Türkei, einen blinden Schüler ohne Prüfung möglicher Anpassungen in eine Musikakademie aufzunehmen, Artikel 14 in Verbindung mit Artikel 2 des Protokolls 1 (Recht auf Bildung) verletzte, und erkannte an, dass das Unterlassen angemessener Vorkehrungen eine Diskriminierung darstellt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Der Menschenrechtspalast des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Der Menschenrechtspalast des Europäischen Gerichtshofs für Menschenrechte in Straßburg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU Accessibility Act (Richtlinie 2019/882)
 

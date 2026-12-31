@@ -4,7 +4,8 @@ name: "Grand Jury: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Procedure", "Constitutional Law", "Citizen Participation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_%28page_1%29.jpg/1280px-Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_%28page_1%29.jpg"
+imageCredit: "National Archives and Records Administration. Office of the Federal Register, <a href=\"https://commons.wikimedia.org/wiki/File:Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_(page_1).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Grand_jury"
 lastUpdated: "2026-03-11"
@@ -62,6 +63,11 @@ While not a grand jury, Korea's citizen participation trial system (established 
 
 Established in 2018, this committee of external civilian members reviews prosecutorial decisions in cases of significant public interest, providing a form of civilian oversight analogous to the grand jury's democratic legitimacy function. The committee may recommend reconsideration of non-prosecution decisions.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea, which oversees the citizen participation trial system introduced in 2008." loading="lazy" />
+<figcaption>The Supreme Court of Korea, which oversees the citizen participation trial system introduced in 2008.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Legal Framework
@@ -92,6 +98,11 @@ As a result:
 | Rules of evidence | Do not apply |
 | Defense counsel | Not permitted in grand jury room |
 | Secrecy | Strict (Fed. R. Crim. P. 6(e)) |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Daniel_Patrick_Moynihan_United_States_Courthouse_%2855314001073%29.jpg/1280px-Daniel_Patrick_Moynihan_United_States_Courthouse_%2855314001073%29.jpg" alt="The Daniel Patrick Moynihan U.S. Courthouse in Manhattan, where federal grand juries for the Southern District of New York sit." loading="lazy" />
+<figcaption>The Daniel Patrick Moynihan U.S. Courthouse in Manhattan, where federal grand juries for the Southern District of New York sit.<span class="credit">ajay_suresh, <a href="https://commons.wikimedia.org/wiki/File:Daniel_Patrick_Moynihan_United_States_Courthouse_(55314001073).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Powers and Functions
 
@@ -142,6 +153,11 @@ The compelled prosecution procedure allows victims to challenge prosecutorial no
 
 While not equivalent to grand jurors, Schöffen (lay judges) participate in the adjudication of criminal cases at the Amtsgericht (local court) level and at the Landgericht (regional court) level. Schöffen are citizens selected from community lists who sit alongside professional judges and have full voting rights on questions of guilt and sentencing.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Landgericht_Kassel.jpg/1280px-Landgericht_Kassel.jpg" alt="The Regional Court (Landgericht) in Kassel; German criminal chambers sit with professional judges and lay judges (Schöffen)." loading="lazy" />
+<figcaption>The Regional Court (Landgericht) in Kassel; German criminal chambers sit with professional judges and lay judges (Schöffen).<span class="credit">Gerd Fahrenhorst, <a href="https://commons.wikimedia.org/wiki/File:Landgericht_Kassel.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 | Feature | Schöffen System |
 |---------|----------------|
 | Court level | Amtsgericht (Schöffengericht); Landgericht (Große Strafkammer) |
@@ -160,6 +176,11 @@ Germany briefly experimented with jury trials (Schwurgericht) in the 19th centur
 ### ECHR -- Right to Information About Charges
 
 Article 6(3)(a) ECHR provides that everyone charged with a criminal offence has the right "to be informed promptly, in a language which he understands and in detail, of the nature and cause of the accusation against him." This provision governs the charging process but does not prescribe a particular mechanism (grand jury or otherwise).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Pelissier and Sassi v. France [GC], Application No. 25444/94, Judgment of March 25, 1999:** The Grand Chamber held that the right to be informed of the nature and cause of the accusation must be given a broad interpretation, including the legal characterization of the offense. Conviction on a charge substantially different from that of which the defendant was informed violates Article 6(3)(a).
 

@@ -4,7 +4,8 @@ name: "이주노동자 권리: 다국적 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["이민법", "노동법", "인권법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Migrant_Farm_Workers-California_Agriculture_in_the_United_States.jpg/1280px-Migrant_Farm_Workers-California_Agriculture_in_the_United_States.jpg"
+imageCredit: "USDAgov, <a href=\"https://commons.wikimedia.org/wiki/File:Migrant_Farm_Workers-California_Agriculture_in_the_United_States.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Migrant_worker"
 lastUpdated: "2026-03-11"
@@ -112,6 +113,11 @@ H-2A 임시 농업 근로자 프로그램은 계절 농업노동의 주요 합�
 | 산재보험 | 대부분의 주에서 의무 |
 | 계약 | 서면; 노동부 승인 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Mexican_Migrant_Workers_in_the_Imperial_Valley.jpg/1280px-Mexican_Migrant_Workers_in_the_Imperial_Valley.jpg" alt="캘리포니아 임페리얼밸리의 멕시코 출신 농업 노동자" loading="lazy" />
+<figcaption>캘리포니아 임페리얼밸리의 멕시코 출신 농업 노동자<span class="credit">Dorothea Lange, <a href="https://commons.wikimedia.org/wiki/File:Mexican_Migrant_Workers_in_the_Imperial_Valley.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### H-2B 비농업 근로자
 
 비농업 임시노동 대상 H-2B 프로그램(접객업, 조경, 수산가공)은 연간 66,000명으로 제한(추가 배정 가능)된다. 근로자는 H-2A 근로자와 유사한 고용주 종속 문제에 직면한다.
@@ -171,6 +177,11 @@ EU 계절근로자지침(2014/36/EU)은 독일법으로 전환되어 다음을 �
 유럽인권재판소는 이주노동자의 노동착취에 관한 중요한 판례를 발전시켰다:
 
 **Siliadin v. France (Application No. 73316/01, 2005년 7월 26일):** 재판소는 토고 출신 미성년자가 가사노역 조건에 처해진 사건에서 제4조 위반을 인정하였다. 재판소는 국가가 제4조에 따라 강제노동과 노역을 형사처벌하고 효과적으로 조사할 적극적 의무가 있다고 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소 법정<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Rantsev v. Cyprus and Russia (Application No. 25965/04, 2010년 1월 7일):** 재판소는 인신매매가 제4조의 적용 범위에 해당한다고 판시하였다. 국가는 다음의 적극적 의무를 부담한다: (1) 인신매매를 금지하고 처벌하는 법적·행정적 체계 수립; (2) 당국이 인신매매의 합리적 의심을 야기하는 상황을 인지하거나 인지하여야 할 경우 피해자 보호; (3) 잠재적 인신매매 조사.
 

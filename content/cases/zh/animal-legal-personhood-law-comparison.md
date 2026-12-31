@@ -4,7 +4,8 @@ name: "动物法律人格：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["动物法", "宪法", "环境法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Bronx_Zoo_Elephant_1400.jpg/1280px-Bronx_Zoo_Elephant_1400.jpg"
+imageCredit: "Anthony22 at en.wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Bronx_Zoo_Elephant_1400.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Animal_rights"
 lastUpdated: "2026-03-11"
@@ -62,6 +63,11 @@ lastUpdated: "2026-03-11"
 
 **《基本法》第20a条（Grundgesetz）：** 2002年修订："出于对后代的责任，国家应通过立法并依据法律和公正通过行政和司法行为保护自然生存基础和动物。"该规定创造了客观的国家义务（Staatszielbestimmung）而非动物可以执行的主观权利。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="国会大厦内的德国联邦议院全体会议厅。" loading="lazy" />
+<figcaption>国会大厦内的德国联邦议院全体会议厅。<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **BGB第90a条：** "动物不是物品（Tiere sind keine Sachen）。它们受特别法律保护。在无另行规定时，适用于物品的条款相应适用。"该规定具有象征意义但实际效果有限。
 
 **宪法权衡：** BVerfG在2002年宗教屠宰（Schachten）判决前认为动物福利缺乏可与宗教自由对抗的宪法价值。修正案后，第20a条GG现在提供了将动物福利与其他基本权利进行权衡的宪法基础。
@@ -75,6 +81,11 @@ lastUpdated: "2026-03-11"
 ### TFEU第13条
 
 TFEU第13条承认动物感知能力为欧盟初级法事项，但作为横贯性要求而非赋予动物权利。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="斯特拉斯堡欧洲议会全体会议厅。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲议会全体会议厅。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 欧盟动物福利立法
 

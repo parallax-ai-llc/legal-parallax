@@ -4,7 +4,8 @@ name: "수형자 권리: 관할권별 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사소송법", "인권법", "교정정책"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Eastern_state_penitentiary09.JPG/1280px-Eastern_state_penitentiary09.JPG"
+imageCredit: "Davidt8, <a href=\"https://commons.wikimedia.org/wiki/File:Eastern_state_penitentiary09.JPG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prisoners%27_rights"
 lastUpdated: "2026-03-11"
@@ -65,6 +66,11 @@ lastUpdated: "2026-03-11"
 - 법무부에 대한 제도적 문제 권고
 - 구금 환경에 관한 보고서 발간
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/National_Human_Rights_Commission_of_Korea.jpg/1280px-National_Human_Rights_Commission_of_Korea.jpg" alt="구금시설을 조사하는 국가인권위원회." loading="lazy" />
+<figcaption>구금시설을 조사하는 국가인권위원회.<span class="credit">EllalineSeoul, <a href="https://commons.wikimedia.org/wiki/File:National_Human_Rights_Commission_of_Korea.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 2007년 이후 국가인권위원회는 15,000건 이상의 수용자 진정을 조사하고 과밀수용, 의료 질, 계구 사용, 독거수용, 취약 인구 보호에 관한 다수의 권고를 발표하였다.
 
 ## 미국
@@ -76,6 +82,11 @@ lastUpdated: "2026-03-11"
 ### 수정헌법 제8조 -- 구금 조건
 
 **Estelle v. Gamble, 429 U.S. 97 (1976):** 연방대법원은 수형자의 심각한 의료적 필요에 대한 고의적 무관심이 잔인하고 이례적인 형벌을 구성한다고 판시하여 교도소 내 의료권을 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Farmer v. Brennan, 511 U.S. 825 (1994):** 법원은 교도소 관리자가 다른 수용자로부터의 폭력 위험을 포함하여 수용자에 대한 심각한 위해의 상당한 위험을 고의적으로 무시하는 경우 수정헌법 제8조를 위반한다고 판시하였다.
 
@@ -114,6 +125,11 @@ PLRA는 수형자 소송에 상당한 장벽을 부과하였다:
 ### 헌법적 기초
 
 **BVerfGE 33, 1 (1972) -- 수형자 권리 결정:** 재판소는 수용자가 구금 목적에 의해 필연적으로 제한되는 것을 제외한 모든 기본권을 유지한다는 기초적 원칙을 확립하였다. 제한은 법률(단순 행정 규정이 아닌)에 의해 부과되어야 하며 비례원칙을 충족해야 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="카를스루에의 독일 연방헌법재판소." loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소.<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **BVerfGE 40, 276 (1975) -- 법률유보:** 재판소는 수형자의 기본권에 대한 제한은 내부 교도소 규정이 아닌 공식적 법률적 근거(Gesetzesvorbehalt)를 요구한다고 판시하였다. 이 결정은 1976년 연방교도소법(Strafvollzugsgesetz) 제정의 계기가 되었다.
 
@@ -155,6 +171,11 @@ PLRA는 수형자 소송에 상당한 장벽을 부과하였다:
 ### ECHR 제3조 -- 구금 조건
 
 ECHR의 교도소 조건에 관한 제3조 판례법은 가장 광범위하다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Mursic v. Croatia [GC], Application No. 7334/13, Judgment of October 20, 2016:** 대재판부는 피구금자 1인당 바닥 면적 3제곱미터의 최소 개인 공간이 제3조 평가의 관련 기준임을 확립하였다. 개인 공간이 3제곱미터 미만인 경우 위반의 강한 추정이 발생하며, 이는 축소가 단기적이고 일시적이며 경미한 것이었고, 독거실 밖에서의 충분한 이동의 자유와 적절한 활동이 수반되었음을 입증해야만 반박될 수 있다.
 

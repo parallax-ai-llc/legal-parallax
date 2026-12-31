@@ -4,7 +4,8 @@ name: "受益所有权透明度：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["公司法", "反洗钱", "金融监管"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Mossack_Fonseca_sign.JPG/1280px-Mossack_Fonseca_sign.JPG"
+imageCredit: "Valenciano, <a href=\"https://commons.wikimedia.org/wiki/File:Mossack_Fonseca_sign.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Beneficial_ownership"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ KoFIU协调包括受益所有权要求在内的反洗钱义务的执法。未能
 ### 法律框架
 
 美国历史上缺乏联邦受益所有权披露要求，公司成立在州级层面处理，无需披露自然人所有者。《公司透明法》（CTA）改变了这一状况。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/United_States_Treasury_building_2023.jpg/1280px-United_States_Treasury_building_2023.jpg" alt="华盛顿特区的美国财政部大楼" loading="lazy" />
+<figcaption>华盛顿的美国财政部大楼。负责执行《公司透明度法》的财政部下属机构FinCEN管理联邦受益所有人数据库。<span class="credit">Wisneyykarin, <a href="https://commons.wikimedia.org/wiki/File:United_States_Treasury_building_2023.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **《公司透明法》（31 U.S.C. Sections 5336）：** 于2021年1月1日作为2021财年《国防授权法》的一部分颁布。CTA要求"报告公司"向美国财政部金融犯罪执法网络（FinCEN）报告受益所有权信息。
 
@@ -133,6 +139,11 @@ CTA补充了《银行保密法》（BSA）中金融机构进行客户尽职调�
 - 该干预不限于严格必要的范围。该条款授予基本上无限数量的人访问权，而无需任何理由。
 - 防止洗钱和恐怖主义融资的目标虽然合法，但不足以证明对基本权利如此广泛的限制正当。
 - 因此该条款无效。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="卢森堡的欧盟法院" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院，负责为所有成员国解释欧盟法。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 2024年反洗钱一揽子方案
 

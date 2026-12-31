@@ -4,7 +4,8 @@ name: "非正常死亡：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["民法", "侵权法", "人身伤害"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Korea_Seoul_20140507_12_%2813941922320%29.jpg/1280px-Korea_Seoul_20140507_12_%2813941922320%29.jpg"
+imageCredit: "Republic of Korea from Seoul, Republic of Korea, <a href=\"https://commons.wikimedia.org/wiki/File:Korea_Seoul_20140507_12_(13941922320).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wrongful_death_claim"
 lastUpdated: "2026-03-11"
@@ -69,6 +70,11 @@ SAPA以英国2007年《公司过失杀人和公司谋杀法》为蓝本，代表
 
 **三星半导体工人死亡案件（2007年至今）：** 自2007年开始，三星电子半导体工厂工人中一系列白血病和其他癌症死亡引发了长期诉讼。死亡工人的家属提起非正常死亡索赔，认为接触有毒化学品导致了他们的疾病。2018年，三星正式道歉并同意通过调解协议向受影响的工人和家属赔偿，每个案件的个人赔偿金额最高达1.5亿韩元。这些案件突显了在职业病非正常死亡索赔中证明因果关系的挑战。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Memorial_for_the_victims_of_the_sinking_of_the_MV_Sewol_13.JPG/1280px-Memorial_for_the_victims_of_the_sinking_of_the_MV_Sewol_13.JPG" alt="檀园高中附近的世越号遇难者纪念墙" loading="lazy" />
+<figcaption>安山檀园高中附近纪念2014年世越号沉船遇难者的墙。事故后针对国家和企业的大规模赔偿诉讼相继展开。<span class="credit">Piotrus, <a href="https://commons.wikimedia.org/wiki/File:Memorial_for_the_victims_of_the_sinking_of_the_MV_Sewol_13.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 法律框架
@@ -121,6 +127,11 @@ SAPA以英国2007年《公司过失杀人和公司谋杀法》为蓝本，代表
 
 **BMW of North America, Inc. v. Gore, 517 U.S. 559 (1996)：** 最高法院根据正当程序条款确立了惩罚性损害赔偿的宪法限制，认为过分过高的惩罚性损害赔偿违反第十四修正案。虽然不是严格意义上的非正常死亡案件，但该判决直接影响全国非正常死亡案件中的惩罚性损害赔偿裁决。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="美国最高法院大楼" loading="lazy" />
+<figcaption>在Moragne诉States Marine Lines案(1970年)中承认一般海事法上不法致死诉权的美国最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 诉讼时效
 
 非正常死亡的诉讼时效因州而异，通常从1年到6年不等：
@@ -171,6 +182,16 @@ SAPA以英国2007年《公司过失杀人和公司谋杀法》为蓝本，代表
 
 **Loveparade灾难诉讼（2010）：** 在2010年7月24日杜伊斯堡爱乐节上发生人群挤压导致21人死亡、500多人受伤后，丧亲家庭对活动组织者和杜伊斯堡市提起非正常死亡索赔。2017年开始的刑事审判在2020年因诉讼时效未作出判决而终止，使民事索赔成为主要的问责途径。该案突出了德国法律在大规模伤亡事件中公司刑事责任的局限性。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Loveparade_Gedenkst%C3%A4tte_%2827602951724%29.jpg/1280px-Loveparade_Gedenkst%C3%A4tte_%2827602951724%29.jpg" alt="杜伊斯堡“爱的大游行”纪念地" loading="lazy" />
+<figcaption>杜伊斯堡纪念2010年“爱的大游行”踩踏事故21名遇难者的纪念地。<span class="credit">RundschauDuisburg from Duisburg, Deutschland, <a href="https://commons.wikimedia.org/wiki/File:Loveparade_Gedenkst%C3%A4tte_(27602951724).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Gedenkst%C3%A4tte_in_Le_Vernet_f%C3%BCr_die_Absturz-Opfer_des_Germanwing-Fluges_4U_9525-9525_-_8322.jpg/1280px-Gedenkst%C3%A4tte_in_Le_Vernet_f%C3%BCr_die_Absturz-Opfer_des_Germanwing-Fluges_4U_9525-9525_-_8322.jpg" alt="勒韦尔内的德国之翼9525航班遇难者纪念碑" loading="lazy" />
+<figcaption>法国勒韦尔内纪念2015年德国之翼9525航班坠机150名遇难者的纪念碑，事故后遗属在德国法院提起了不法致死索赔诉讼。<span class="credit">Elke Wetzig, <a href="https://commons.wikimedia.org/wiki/File:Gedenkst%C3%A4tte_in_Le_Vernet_f%C3%BCr_die_Absturz-Opfer_des_Germanwing-Fluges_4U_9525-9525_-_8322.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院与欧盟
 
 ### 欧洲人权公约——第2条
@@ -209,6 +230,11 @@ SAPA以英国2007年《公司过失杀人和公司谋杀法》为蓝本，代表
 **Gongadze v. Ukraine (2005)：** 在记者Georgiy Gongadze被谋杀后，法院发现乌克兰从实质上（未能保护记者生命，尽管知道威胁）和程序上（进行了不充分和故意阻挠的调查）违反第2条。该案强调了涉及国家代理人共谋案件中的调查义务。
 
 **Öneryıldız v. Turkey (2004)：** 一个市政垃圾场的甲烷爆炸杀死了相邻棚户区的39名居民。大审判庭认为，保护生命的积极义务延伸至危险活动，无论是公共还是私人，并要求各国实施旨在为对生命权威胁提供有效威慑的立法和行政框架。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡欧洲人权法院大楼" loading="lazy" />
+<figcaption>欧洲人权法院，其从McCann案到Öneryıldız案的第2条判例确立了国家保护生命的义务。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧盟产品责任框架
 

@@ -4,7 +4,8 @@ name: "Rule of Law (Rechtsstaat): Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Constitutional Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e0/A_mosaic_LAW_by_Frederick_Dielman%2C_1847-1935.JPG"
+imageCredit: "Frederick Dielman, <a href=\"https://commons.wikimedia.org/wiki/File:A_mosaic_LAW_by_Frederick_Dielman,_1847-1935.JPG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rule_of_law"
 lastUpdated: "2026-03-16"
@@ -61,6 +62,11 @@ The impeachment mechanism has been the most dramatic test of Korea's rule of law
 
 **Roh Moo-hyun Impeachment (2004):** The National Assembly impeached President Roh for election law violations. The Constitutional Court rejected the impeachment in a unanimous decision (2004Hun-Na1), holding that while the President had violated election neutrality provisions, the violations did not rise to the level of gravity required for removal, establishing that impeachment requires both a legal violation and sufficient gravity.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="The Constitutional Court of Korea, which upheld President Park Geun-hye's impeachment in 2017." loading="lazy" />
+<figcaption>The Constitutional Court of Korea, which upheld President Park Geun-hye's impeachment in 2017.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **Park Geun-hye Impeachment (2016-2017):** The Constitutional Court unanimously upheld the impeachment (2016Hun-Na1), finding that President Park had violated the Constitution and laws by allowing an unelected private individual (Choi Soon-sil) to interfere in state affairs, pressuring businesses to contribute to foundations controlled by Choi, and concealing these actions. The decision affirmed the Constitutional Court's role as the ultimate guardian of the constitutional order and demonstrated the effective functioning of rule-of-law mechanisms in Korean democracy.
 
 ### Prosecutorial Independence
@@ -84,6 +90,11 @@ The United States Constitution does not use the term "rule of law" but embodies 
 ### Judicial Review
 
 **Marbury v. Madison, 5 U.S. (1 Cranch) 137 (1803):** Chief Justice Marshall established the power of judicial review, holding that "it is emphatically the province and duty of the judicial department to say what the law is." This decision created the institutional mechanism through which the rule of law is enforced against the political branches.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/John_Marshall_by_Henry_Inman%2C_1832.jpg" alt="Chief Justice John Marshall, author of Marbury v. Madison (1803)." loading="lazy" />
+<figcaption>Chief Justice John Marshall, author of Marbury v. Madison (1803).<span class="credit">Henry Inman, <a href="https://commons.wikimedia.org/wiki/File:John_Marshall_by_Henry_Inman,_1832.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Judicial Independence
 
@@ -117,6 +128,11 @@ The absence of a constitutional right to counsel in civil cases (unlike criminal
 ### Constitutional Framework
 
 **Article 20(3) Grundgesetz:** "The legislature shall be bound by the constitutional order, the executive and the judiciary by law and justice (Die Gesetzgebung ist an die verfassungsmäßige Ordnung, die vollziehende Gewalt und die Rechtsprechung sind an Gesetz und Recht gebunden)."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="The Federal Constitutional Court in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Constitutional Court in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Article 28(1) Grundgesetz:** "The constitutional order in the Länder must conform to the principles of a republican, democratic and social state governed by the rule of law, within the meaning of this Basic Law (Die verfassungsmäßige Ordnung in den Ländern muß den Grundsätzen des republikanischen, demokratischen und sozialen Rechtsstaates im Sinne dieses Grundgesetzes entsprechen)."
 
@@ -170,6 +186,11 @@ This provision makes the Rechtsstaatsprinzip (as part of Article 20) immune to c
 
 **Preamble:** "Reaffirming their profound belief in those fundamental freedoms which are the foundation of justice and peace in the world and are best maintained on the one hand by an effective political democracy and on the other by a common understanding of and respect for the Human Rights upon which they depend; ... being resolved, as the governments of European countries which are like-minded and have a common heritage of political traditions, ideals, freedom and the rule of law, to take the first steps for the collective enforcement of certain of the rights stated in the Universal Declaration."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Article 6 (Right to a Fair Trial):** The right to a fair and public hearing within a reasonable time by an independent and impartial tribunal established by law constitutes the procedural core of the rule of law under the ECHR.
 
 **Article 13 (Right to an Effective Remedy):** "Everyone whose rights and freedoms as set forth in this Convention are violated shall have an effective remedy before a national authority."
@@ -183,6 +204,11 @@ This provision makes the Rechtsstaatsprinzip (as part of Article 20) immune to c
 The CJEU has developed a robust doctrine of judicial independence under Article 19(1) TEU:
 
 **Associacao Sindical dos Juizes Portugueses (ASJP) (C-64/16, 2018):** The Court held that Article 19(1) TEU, requiring member states to "provide remedies sufficient to ensure effective legal protection in the fields covered by Union law," imposes a general obligation on member states to guarantee judicial independence. This landmark decision transformed Article 19(1) from a procedural provision into a substantive rule-of-law enforcement mechanism.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Sign_in_front_of_the_CJEU_complex_March_2023.png" alt="The Court of Justice of the European Union, guardian of judicial independence under Article 19 TEU." loading="lazy" />
+<figcaption>The Court of Justice of the European Union, guardian of judicial independence under Article 19 TEU.<span class="credit">Luxofluxo, <a href="https://commons.wikimedia.org/wiki/File:Sign_in_front_of_the_CJEU_complex_March_2023.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Commission v. Poland (Disciplinary Chamber) (C-791/19, 2021):** The Court held that Poland's Disciplinary Chamber of the Supreme Court, created by the ruling Law and Justice party's judicial reforms, did not meet the requirements of independence and impartiality required by Article 19(1) TEU and Article 47 of the EU Charter. The Court imposed daily penalty payments of EUR 1 million for non-compliance.
 

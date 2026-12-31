@@ -4,7 +4,8 @@ name: "Payday Loans Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Banking Law", "Consumer Protection", "Social Policy"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/CFPB_Consumer_Financial_Protection_Bureau_entrance_Washington_DC_2025-02-10_11-14-45.jpg/1280px-CFPB_Consumer_Financial_Protection_Bureau_entrance_Washington_DC_2025-02-10_11-14-45.jpg"
+imageCredit: "G. Edward Johnson, <a href=\"https://commons.wikimedia.org/wiki/File:CFPB_Consumer_Financial_Protection_Bureau_entrance_Washington_DC_2025-02-10_11-14-45.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Payday_loan"
 lastUpdated: "2026-03-11"
@@ -172,6 +173,11 @@ CCD II explicitly affirms member states' authority to impose interest rate caps.
 ### ECHR Jurisprudence
 
 **Vaskrsić v. Slovenia (Application No. 31371/12, ECtHR, April 25, 2017):** The Court found a violation of Article 1 of Protocol No. 1 where a disproportionate enforcement measure (sale of the applicant's home) was used to recover a small debt. The case established that states have a positive obligation to ensure proportionate debt enforcement procedures, relevant to aggressive payday loan collection practices.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Zolotas v. Greece (No. 2) (Application No. 66610/09, ECtHR, June 29, 2013):** The Court addressed the charging of interest on dormant bank accounts, finding a violation of Article 1 of Protocol No. 1. The judgment's principles regarding disproportionate financial charges are relevant to the cumulative cost of payday loan rollovers.
 

@@ -4,7 +4,8 @@ name: "추방: 관할권 간 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["이민법", "인권법", "행정법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/A_United_States_Immigration_and_Customs_Enforcement_%28ICE%29_Enforcement_and_Removal_Operations_%28ERO%29_officer_patrols_a_removal_flight_%2850044711591%29.jpg/1280px-A_United_States_Immigration_and_Customs_Enforcement_%28ICE%29_Enforcement_and_Removal_Operations_%28ERO%29_officer_patrols_a_removal_flight_%2850044711591%29.jpg"
+imageCredit: "U.S. Immigration and Customs Enforcement from Washington, D.C., <a href=\"https://commons.wikimedia.org/wiki/File:A_United_States_Immigration_and_Customs_Enforcement_(ICE)_Enforcement_and_Removal_Operations_(ERO)_officer_patrols_a_removal_flight_(50044711591).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deportation"
 lastUpdated: "2026-03-11"
@@ -116,6 +117,11 @@ ICE는 연방 시설, 민간 구금 센터, 카운티 교도소의 네트워크�
 - **Jennings v. Rodriguez, 583 U.S. 281 (2018):** 장기 구금 중 정기적 보석 심리에 대한 법률상 권리 없음
 - **Johnson v. Arteaga-Martinez, 596 U.S. 573 (2022):** INA는 퇴거보류 전용 절차에서 구금된 개인에 대한 보석 심리를 요구하지 않음
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="Zadvydas v. Davis(2001)에서 퇴거명령 후 구금에 원칙적 6개월 한도를 해석해 낸 미국 연방대법원" loading="lazy" />
+<figcaption>Zadvydas v. Davis(2001)에서 퇴거명령 후 구금에 원칙적 6개월 한도를 해석해 낸 미국 연방대법원<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -197,6 +203,11 @@ Duldung (체류법 § 60a)는 체류권을 부여하지 않으면서 추방을 �
 
 **Maslov v. Austria (Application No. 1638/03, 대재판부, 2008년 6월 23일):** 재판소는 미성년 시기에 범죄를 저지른 장기 거주자의 추방에는 특별히 강한 정당화가 필요하다고 판시하였다. 접수국에서 대부분의 생활을 한 "정착된 이민자"는 강화된 보호를 받는다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Soering v. United Kingdom(1989)에서 범죄인 인도가 제3조 위반이 될 수 있다고 판시한 유럽인권재판소" loading="lazy" />
+<figcaption>Soering v. United Kingdom(1989)에서 범죄인 인도가 제3조 위반이 될 수 있다고 판시한 유럽인권재판소<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### EU 귀환지침 2008/115/EC
 
 귀환지침은 불법 체류 제3국 국민의 귀환을 위한 공통 기준을 수립한다:
@@ -216,6 +227,11 @@ Duldung (체류법 § 60a)는 체류권을 부여하지 않으면서 추방을 �
 **Case C-61/11 PPU, El Dridi (2011):** 법원은 회원국이 귀환지침의 목적 달성을 방해할 수 있는 불법 체류에 대한 형사 처벌을 부과할 수 없다고 판시하였다. 수감을 통한 불법 체류의 범죄화는 지침의 단계적 접근방식과 양립할 수 없다.
 
 **Case C-357/09 PPU, Kadzoev (2009):** 법원은 제15조에 따른 18개월 최대 구금 기간이 석방 후 재구금에 의해 우회될 수 없다고 판시하였다. 최대 기간에 도달하면 해당자는 즉시 석방되어야 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

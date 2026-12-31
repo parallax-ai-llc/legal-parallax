@@ -4,7 +4,8 @@ name: "경쟁법 민사 손해배상: 국가 간 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "경쟁법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Eifel-Autobahn_mit_LKW_Kolonne_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._118630.jpg/1280px-Eifel-Autobahn_mit_LKW_Kolonne_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._118630.jpg"
+imageCredit: "Willy Pragher, <a href=\"https://commons.wikimedia.org/wiki/File:Eifel-Autobahn_mit_LKW_Kolonne_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._118630.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Private_antitrust_litigation"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-16"
 
 공정위의 인정사항 및 시정명령은 후속 민사 손해배상소송에서 강력한 증거로 작용한다. 제56조의2에 따라 카르텔 위반에 관한 공정위 확정 결정은 위반의 존재와 그로 인한 손해에 대해 반증 가능한 추정력을 갖는다. 다만 공정위 동의의결(동의의결)에는 이러한 추정적 효력이 없다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="정부세종청사의 공정거래위원회" loading="lazy" />
+<figcaption>공정거래법 제56조의2에 따라 카르텔에 관한 공정거래위원회의 확정 처분은 후속 손해배상소송에서 위반행위와 손해의 존재에 대한 추정력을 갖는다.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 주요 판례
 
 **대법원 2012다11775 판결(2014) -- 밀가루 카르텔 사건:** 법원은 원고 구매자가 카르텔 기간 중 실제 지불한 가격과 카르텔이 없었더라면 형성되었을 "부재 시" 가격의 차이에 기초하여 손해배상을 받을 수 있다고 판시하였다. 법원은 초과 부담금을 산정하는 유효한 방법으로 계량경제학적 회귀분석을 인정하였다.
@@ -72,6 +78,11 @@ lastUpdated: "2026-03-16"
 ### Illinois Brick과 직접구매자 원칙
 
 **Illinois Brick Co. v. Illinois, 431 U.S. 720 (1977):** 대법원은 연방 반독점법상 반독점 위반자로부터의 직접구매자만이 손해배상을 청구할 원고적격이 있다고 판시하였다. 간접구매자(초과 부담금을 전가한 중간자로부터 구매한 자)는 연방 청구에서 배제된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>미국 연방대법원은 Illinois Brick Co. v. Illinois 판결(1977)에서 연방 반독점법상 손해배상청구를 직접구매자로 한정했다.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **주 Illinois Brick 폐지 법률:** 이에 대응하여 37개 주와 District of Columbia가 주 반독점법 또는 소비자보호법에 따른 간접구매자 손해배상 청구를 허용하는 "Illinois Brick 폐지" 법률을 제정하였다. 이는 직접구매자가 연방법원에서, 간접구매자가 주법원에서 소를 제기하는 복잡한 이중 구조를 만들며, 때로 배상의 중복을 초래한다.
 
@@ -119,6 +130,11 @@ DOJ의 형사 반독점 기소 후에는 민사 "후속" 손해배상소송의 �
 
 **LKW-Kartell(트럭 카르텔) 소송:** 트럭 제조업체(Daimler, MAN, Volvo/Renault, DAF, Iveco)에 총 약 38억 유로의 과징금을 부과한 유럽집행위원회 결정 이후, 수천 건의 후속 손해배상 청구가 독일 법원에 제기되었다. 슈투트가르트 지방법원 등 법원은 손해 산정, 집행위원회 결정의 기속력, 전가 항변의 범위에 관한 중요한 판결을 내렸다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="브뤼셀의 유럽연합 집행위원회 본부 베를레몽 빌딩" loading="lazy" />
+<figcaption>유럽연합 집행위원회가 트럭 제조사들에 부과한 약 38억 유로의 과징금은 독일 법원에서 수천 건의 후속 손해배상소송을 촉발했다.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **BGH, KZR 19/20(철도 카르텔, 2022):** BGH는 카르텔 손해의 산정을 다루면서, 정확한 계산이 불가능한 경우 법원이 ZPO Section 287(법관의 추산)에 따라 손해를 추산해야 하며, "부재 시" 가격은 카르텔이 없었더라면 형성되었을 경쟁적 조건을 반영해야 한다고 판시하였다.
 
 **BGH, KZR 35/17(Schienenkartell II, 2020):** BGH는 GWB Section 33b에 따른 경쟁당국 결정의 기속력이 위반의 인정에 관련된 사실적 인정사항까지 확장되며, 단순히 법적 성격 규명에만 국한되지 않는다고 확인하였다.
@@ -126,6 +142,11 @@ DOJ의 형사 반독점 기소 후에는 민사 "후속" 손해배상소송의 �
 ### 손해 산정
 
 독일 법원은 손해 산정에 대한 정교한 접근방식을 발전시켰다. 연방카르텔청은 손해 산정에 관한 지침을 발표하였으며, 법원은 점점 더 경제 전문가 증거에 의존하고 있다. "부재 시"(Differenzmethode) 방법은 실제 가격을 가정적 경쟁 가격과 비교하며, 회귀분석, 기준 비교, 시뮬레이션 모델 등 계량경제학적 기법을 사용한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Bundeskartellamt_Rheinseite%2C_Bonn.jpg/1280px-Bundeskartellamt_Rheinseite%2C_Bonn.jpg" alt="본 라인강변의 독일 연방카르텔청 건물" loading="lazy" />
+<figcaption>본의 연방카르텔청은 카르텔 손해액 산정에 관한 지침을 발표했으며, 독일 법원은 이를 점점 더 많이 참고하고 있다.<span class="credit">Atelier Ralf Majewska, <a href="https://commons.wikimedia.org/wiki/File:Bundeskartellamt_Rheinseite,_Bonn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ## ECHR 및 EU
 

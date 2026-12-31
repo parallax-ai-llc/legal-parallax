@@ -4,7 +4,8 @@ name: "非法赌博经营：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "监管法", "消费者保护"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Slot_Machines_at_the_Rio_Casino_in_Las_Vegas_1.jpg/1280px-Slot_Machines_at_the_Rio_Casino_in_Las_Vegas_1.jpg"
+imageCredit: "Lchung9779, <a href=\"https://commons.wikimedia.org/wiki/File:Slot_Machines_at_the_Rio_Casino_in_Las_Vegas_1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Illegal_gambling"
 lastUpdated: "2026-03-11"
@@ -58,6 +59,11 @@ lastUpdated: "2026-03-11"
 
 江原乐园（강원랜드）于2000年开业，是韩国唯一允许韩国国民赌博的赌场。位于江原道旌善郡，依据《废矿地区开发支援特别法》（폐광지역 개발 지원에 관한 특별법）设立，以支持经济萧条的前煤矿地区。该赌场实施入场限制，包括每月最多15次入场和每次18万韩元的亏损限额，但执行力度被批评为不足。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Kangwon_Land_Resort_and_Magical_Box.jpg/1280px-Kangwon_Land_Resort_and_Magical_Box.jpg" alt="旌善江原乐园度假村" loading="lazy" />
+<figcaption>位于江原道旌善的江原乐园，是韩国唯一允许本国国民合法进入的赌场。<span class="credit">Laserland, <a href="https://commons.wikimedia.org/wiki/File:Kangwon_Land_Resort_and_Magical_Box.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 在线赌博执法
 
 韩国当局积极打击在线赌博经营。放送通信审议委员会（방송통신심의위원회）维护赌博网站黑名单，互联网服务提供商被要求封锁访问。国家警察厅网络犯罪部门对非法在线赌博团伙开展了大量行动，近年来每年逮捕人数超过1万。根据惯犯赌博经营条款，经营非法在线赌博网站的刑罚可达十年监禁。
@@ -84,9 +90,19 @@ lastUpdated: "2026-03-11"
 
 最高法院在Murphy诉NCAA案（584 U.S. 453, 2018年）中的判决推翻了1992年《职业与业余体育保护法》（PASPA），该法实际上禁止各州授权体育博彩。法院裁定PASPA通过禁止各州修改自身法律以允许体育博彩而违反了反强制原则。判决作出后，超过38个州和哥伦比亚特区已将某种形式的体育博彩合法化，创造了数十亿美元的税收收入。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="美国联邦最高法院大楼" loading="lazy" />
+<figcaption>在Murphy诉NCAA案（2018年）中推翻联邦对州授权体育博彩禁令的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 部落博彩
 
 1988年《印第安博彩监管法》（IGRA）（25 U.S.C. Section 2701）为美洲原住民土地上的部落博彩经营建立了框架。部落赌场在部落与州政府协商的契约下运营，已成为每年创收超过400亿美元的庞大产业。IGRA设立了三类博彩，其中第三类（赌场式）博彩需要部落与州的契约以及国家印第安博彩委员会的监督。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Foxwoods_Resort_Casino.jpg/500px-Foxwoods_Resort_Casino.jpg" alt="康涅狄格州福克斯伍兹度假赌场" loading="lazy" />
+<figcaption>由马山塔克特·佩科特部落依据《印第安博彩管理法》框架经营的福克斯伍兹度假赌场。<span class="credit">Stilfehler, <a href="https://commons.wikimedia.org/wiki/File:Foxwoods_Resort_Casino.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 电信法的重新解释
 
@@ -97,6 +113,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国的赌博监管随着《2021年赌博州际条约》（GlüStV 2021）于2021年7月1日生效而经历了根本性变革。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Spielbank_Baden-Baden_-_panoramio.jpg/1280px-Spielbank_Baden-Baden_-_panoramio.jpg" alt="巴登-巴登赌场（Spielbank）" loading="lazy" />
+<figcaption>位于巴登-巴登疗养院内的州许可赌场（Spielbank），是德国最著名的实体赌场之一。<span class="credit">Baden de, <a href="https://commons.wikimedia.org/wiki/File:Spielbank_Baden-Baden_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **StGB第284条（Unerlaubte Veranstaltung eines Glücksspiels）：** "未经行政许可而公开组织或维持赌博经营或为其提供设备者，处两年以下有期徒刑或罚金。"
 

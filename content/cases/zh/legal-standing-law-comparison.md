@@ -4,7 +4,8 @@ name: "诉讼资格：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["民事诉讼法", "宪法", "行政法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg"
+imageCredit: "Pauloleong2002, <a href=\"https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Standing_(law)"
 lastUpdated: "2026-03-11"
@@ -84,6 +85,11 @@ lastUpdated: "2026-03-11"
 | Spokeo v. Robins | 2016 | 仅有程序性违规而无具体损害不足以构成诉讼资格 |
 | TransUnion v. Ramirez | 2021 | 具体损害需有历史类比基础 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="位于华盛顿特区的美国联邦最高法院大楼" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦最高法院大楼。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 审慎性诉讼资格限制
 
 除第三条要求外，联邦法院还适用额外的审慎性诉讼资格限制：
@@ -111,6 +117,11 @@ lastUpdated: "2026-03-11"
 
 对于向联邦宪法法院（Bundesverfassungsgericht, BVerfG）提起的宪法诉愿，申诉人必须"selbst, gegenwärtig und unmittelbar betroffen"（自身、当前且直接受到影响）：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="受理个人宪法诉愿(Verfassungsbeschwerde)的卡尔斯鲁厄联邦宪法法院" loading="lazy" />
+<figcaption>受理个人宪法诉愿(Verfassungsbeschwerde)的卡尔斯鲁厄联邦宪法法院。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 - **自身受影响（selbst betroffen）：** 申诉人自身的基本权利必须受到影响
 - **当前受影响（gegenwärtig betroffen）：** 权利侵害必须是当前的
 - **直接受影响（unmittelbar betroffen）：** 该行为必须直接影响申诉人，无需执行性措施
@@ -129,6 +140,11 @@ lastUpdated: "2026-03-11"
 
 《欧洲人权公约》第34条规定："法院可以接受任何声称因缔约方之一的行为而成为违反公约所规定权利的受害人的个人、非政府组织或个人群体的申请。"
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **直接受害人：** 直接受到所称违反行为影响的人。
 
 **间接受害人：** 法院承认直接受害人的近亲属的间接受害人身份，特别是在涉及生命权（第2条）和禁止酷刑（第3条）的案件中。在 Centre for Legal Resources on Behalf of Valentin Câmpeanu v. Romania（申请号47848/08，大审判庭，2014年7月17日）案中，法院在例外情况下承认了一个非政府组织代表一名无已知家属的已故人士提起申诉的诉讼资格。
@@ -140,6 +156,11 @@ lastUpdated: "2026-03-11"
 ### 欧盟《欧盟运行条约》第263条第4款——质疑欧盟行为的诉讼资格
 
 **Plaumann检验标准（Case 25/62, Plaumann v. Commission, 1963）：** 欧洲法院确立了高度限制性的检验标准，个人只有在欧盟行为"因其特有的属性或因使其有别于所有其他人的情况"而对其产生影响时，才有资格质疑该行为。该检验标准因过度限制性而反复受到批评。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg/1280px-European_Court_of_Justice_%28ECJ%29_in_Luxembourg_with_flags_0017_%281674479483%29.jpg" alt="位于卢森堡的欧盟法院" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。<span class="credit">Cédric Puisney from Brussels, Belgium, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Justice_(ECJ)_in_Luxembourg_with_flags_0017_(1674479483).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **《里斯本条约》修正：** 经《里斯本条约》（2009年）修订的TFEU第263条第4款新增了对"直接关切申请人且不需要执行措施的规制性行为"提出质疑的诉讼资格，取消了此类行为的个别关切要求。在 Inuit Tapiriit Kanatami v. Parliament and Council（Case C-583/11 P, 2013）案中，欧洲法院将"规制性行为"定义为具有普遍适用性的非立法行为，限制了这一放宽的范围。
 

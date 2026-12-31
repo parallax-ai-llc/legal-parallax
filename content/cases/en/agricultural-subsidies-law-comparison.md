@@ -4,7 +4,8 @@ name: "Agricultural Subsidies: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Agricultural Law", "Trade Law", "Economic Policy"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Rice_Paddy_in_Ganghwa_Island_2.jpg/1280px-Rice_Paddy_in_Ganghwa_Island_2.jpg"
+imageCredit: "Nt, <a href=\"https://commons.wikimedia.org/wiki/File:Rice_Paddy_in_Ganghwa_Island_2.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Agricultural_subsidy"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ South Korea has been both a complainant and respondent in WTO agricultural dispu
 - **Agriculture Risk Coverage (ARC):** Revenue-based payments when county or individual revenue falls below a benchmark, providing shallow loss coverage above crop insurance deductibles
 
 **Federal Crop Insurance:** The Federal Crop Insurance Corporation (FCIC), managed by the USDA Risk Management Agency, administers a subsidized crop insurance program that covers over 300 million acres annually. The federal government subsidizes approximately 62% of crop insurance premiums, costing taxpayers approximately $10-12 billion annually.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Iowa_harvest_2009.jpg/1280px-Iowa_harvest_2009.jpg" alt="Corn harvest in Iowa; commodity programs and crop insurance under the Farm Bill support U.S. growers." loading="lazy" />
+<figcaption>Corn harvest in Iowa; commodity programs and crop insurance under the Farm Bill support U.S. growers.<span class="credit">Bill Whittaker, <a href="https://commons.wikimedia.org/wiki/File:Iowa_harvest_2009.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Conservation Programs:**
 - **Conservation Reserve Program (CRP):** Pays farmers annual rental payments to retire environmentally sensitive cropland for 10-15 years
@@ -144,7 +150,17 @@ The WTO Agreement on Agriculture classifies domestic support into three categori
 - Cotton subsidies (the "Cotton Four" African nations' demand)
 - Special products for developing countries (food security exemptions)
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission." loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 Negotiations have been effectively stalled since the 2008 ministerial collapse, though incremental progress has been achieved at subsequent ministerials (Bali 2013: agreement on public stockholding for food security; Nairobi 2015: elimination of export subsidies).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Cwr_lake_facade2.jpg" alt="The Centre William Rappard in Geneva, headquarters of the World Trade Organization." loading="lazy" />
+<figcaption>The Centre William Rappard in Geneva, headquarters of the World Trade Organization.<span class="credit">E. Murray, <a href="https://commons.wikimedia.org/wiki/File:Cwr_lake_facade2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### EU External Agricultural Trade
 

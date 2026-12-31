@@ -4,7 +4,8 @@ name: "食人行为法：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "人格尊严法", "生命伦理学"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/The_Raft_of_the_Medusa_-_Louvre.jpg/1280px-The_Raft_of_the_Medusa_-_Louvre.jpg"
+imageCredit: "Théodore Géricault, <a href=\"https://commons.wikimedia.org/wiki/File:The_Raft_of_the_Medusa_-_Louvre.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cannibalism"
 lastUpdated: "2026-03-11"
@@ -77,6 +78,11 @@ lastUpdated: "2026-03-11"
 
 **R v. Dudley and Stephens（1884）：**虽然这是一个英国案例，但该判决深刻影响了美国关于生存性食人行为的法律。在游艇沉没后，水手Thomas Dudley和Edwin Stephens在海上漂流20天后杀害并食用了见习水手Richard Parker。王座法庭驳回了紧急避险辩护，裁定夺取无辜者的生命永远不能以紧急避险来正当化。这一原则被美国法院采纳并至今仍为主流观点。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/50/RichardParkerTombstone.jpg" alt="南安普敦皮尔特里格林耶稣礼拜堂的理查德·帕克纪念碑" loading="lazy" />
+<figcaption>南安普敦的船舱侍童理查德·帕克纪念碑，他在海上遇害，引发了 R v. Dudley and Stephens（1884年）案。<span class="credit">Hethurs ( talk ) 18:11, 22 May 2008 (UTC), <a href="https://commons.wikimedia.org/wiki/File:RichardParkerTombstone.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Jeffrey Dahmer案（威斯康星州，1992）：**这可能是美国最臭名昭著的食人行为案件，Jeffrey Dahmer在1978年至1991年间谋杀了17名男性和男孩，并食用了多名受害者的部分遗体。Dahmer被以谋杀罪而非食人罪起诉，因为威斯康星州没有专门的食人行为法律。他被判15项谋杀罪罪名成立，被判处连续十五个无期徒刑。
 
 **Albert Fish案（纽约州，1935）：**Fish因绑架并杀害10岁的Grace Budd并部分食用其遗体而被判谋杀罪罪名成立并被执行死刑。他的审判引发了关于涉及食人行为案件中精神失常辩护的重大问题。
@@ -95,6 +101,11 @@ lastUpdated: "2026-03-11"
 
 Armin Meiwes案是现代欧洲法理学中最具法律意义的食人行为案件。2001年，Meiwes在互联网上发布广告，寻求自愿被杀害和食用的受害者。Bernd Jürgen Brandes回应了这一广告，并于2001年3月9日前往Meiwes在罗滕堡的家中，Meiwes在其同意下将其杀害，并在随后数月内食用了部分遗体。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Landgericht_Kassel.jpg/1280px-Landgericht_Kassel.jpg" alt="德国卡塞尔州法院大楼" loading="lazy" />
+<figcaption>卡塞尔州法院于2004年首次以故意杀人罪判处 Armin Meiwes，该判决后在上诉中被撤销。<span class="credit">Gerd Fahrenhorst, <a href="https://commons.wikimedia.org/wiki/File:Landgericht_Kassel.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **第一次审判（LG Kassel，2004）：**卡塞尔州法院以过失杀人罪（Totschlag，《刑法典》第212条）而非谋杀罪（Mord，《刑法典》第211条）判处Meiwes有罪，判处八年六个月有期徒刑。法院认为，受害者的同意虽然不构成辩护事由，但否定了《刑法典》第211条所要求的谋杀罪中"卑劣动机"（niedrige Beweggründe）要件。
 
 **联邦最高法院上诉（BGH 2 StR 35/05，2005）：**联邦最高法院撤销了过失杀人罪判决并发回重审，裁定下级法院在分析谋杀罪要件时存在错误。联邦最高法院认定，以性满足为目的的杀人（法院认定Meiwes出于性动机）构成"为满足性欲"（zur Befriedigung des Geschlechtstriebs）的杀人，这是《刑法典》第211条列明的谋杀罪要件之一。
@@ -109,6 +120,11 @@ Armin Meiwes案是现代欧洲法理学中最具法律意义的食人行为案�
 | 性动机 | 为满足性欲而杀人构成《刑法典》第211条下的谋杀罪 |
 | 食人行为作为动机 | 未单独分析；被纳入性动机的范畴 |
 | 第216条（受嘱托杀人） | 法院拒绝适用；受害者被杀害的"请求"不能降格为Tötung auf Verlangen |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="卡尔斯鲁厄的联邦最高法院大楼" loading="lazy" />
+<figcaption>卡尔斯鲁厄的联邦最高法院于2005年（2 StR 35/05）裁定，Meiwes 的杀人行为符合《刑法典》第211条谋杀罪的构成要件。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 受嘱托杀人（Tötung auf Verlangen）
 
@@ -127,6 +143,11 @@ Armin Meiwes案是现代欧洲法理学中最具法律意义的食人行为案�
 ### 欧洲人权法院
 
 虽然没有ECHR案件直接涉及食人行为，但法院的判例法确立了与食人行为法律处理相关的若干原则：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡法院在 Pretty v. United Kingdom 和 Laskey, Jaggard and Brown v. United Kingdom 案中限制了同意在严重身体伤害案件中的作用。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **第2条——生命权：**第2条下的生命权既施加消极义务（国家不得任意剥夺生命），也施加积极义务（国家必须保护生命）。在Pretty v. United Kingdom（Application No. 2346/02，2002）案中，法院裁定第2条不能被解释为赋予死亡的权利，国家没有义务允许协助自杀。以此类推，为食人目的而同意被杀害不会在第2条下创设国家必须尊重的权利。
 

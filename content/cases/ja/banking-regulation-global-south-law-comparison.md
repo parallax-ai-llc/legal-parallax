@@ -4,7 +4,8 @@ name: "銀行・金融規制：グローバルサウス法的比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "金融規制"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/People%27s_Bank_of_China_Headquarter%2C_Beijing.jpg/1280px-People%27s_Bank_of_China_Headquarter%2C_Beijing.jpg"
+imageCredit: "Max12Max, <a href=\"https://commons.wikimedia.org/wiki/File:People%27s_Bank_of_China_Headquarter,_Beijing.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Banking_regulation"
 lastUpdated: "2026-03-17"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-17"
 
 2016年4月にNPCIが開始したUPIは2025年12月に月間166億件・23.4兆ルピー（約2,800億米ドル）を処理し、取引量で世界最大のリアルタイム決済システムとなった。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Reserve_Bank_of_India%2C_Delhi_01.jpg/1280px-Reserve_Bank_of_India%2C_Delhi_01.jpg" alt="ニューデリーのインド準備銀行" loading="lazy" />
+<figcaption>インド準備銀行は銀行規制法とRBI法に基づき銀行とノンバンクを監督する。<span class="credit">Pinakpani, <a href="https://commons.wikimedia.org/wiki/File:Reserve_Bank_of_India,_Delhi_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### IL&FS危機とNBFC規制
 
 2018年9月のIL&FS崩壊（約9.1兆ルピーの債務）がNBFCセクターの包括的規制見直しを促した。RBIのScale-Based Regulation（2022年10月）が4層構造を導入した。
@@ -48,15 +54,30 @@ lastUpdated: "2026-03-17"
 
 BOFIA 2020がCBNの監督範囲をフィンテック企業にまで拡大。2024年の資本増強は国際銀行の最低資本要件を5,000億ナイラに引き上げた。eNairaは2021年10月にアフリカ初のCBDCとして開始されたが、採用は限定的。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Central_Bank_of_Nigeria_headquarters%2C_Abuja.jpg/1280px-Central_Bank_of_Nigeria_headquarters%2C_Abuja.jpg" alt="アブジャのナイジェリア中央銀行本店" loading="lazy" />
+<figcaption>アブジャのナイジェリア中央銀行。銀行免許を所管し、アフリカ初の中銀デジタル通貨eNairaを発行した。<span class="credit">Aty Jorbes, <a href="https://commons.wikimedia.org/wiki/File:Central_Bank_of_Nigeria_headquarters,_Abuja.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 南アフリカ
 
 2017年金融セクター規制法がツインピークス規制モデルを導入。TymeBank（2019年開始）は南アフリカ初の完全デジタル銀行として900万人超の顧客を獲得。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/South_African_Reserve_Bank_Building_in_Pretoria.jpg/1280px-South_African_Reserve_Bank_Building_in_Pretoria.jpg" alt="プレトリアの南アフリカ準備銀行" loading="lazy" />
+<figcaption>プレトリアの南アフリカ準備銀行。2017年のツインピークス改革で設けられた健全性監督機構が置かれる。<span class="credit">Raw stuff, <a href="https://commons.wikimedia.org/wiki/File:South_African_Reserve_Bank_Building_in_Pretoria.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## ラテンアメリカ
 
 ### ブラジル
 
 PIX（2020年11月開始）は2024年に420億件超の取引を処理。オープンファイナンスの枠組みは3,000万人超の同意顧客のデータを共有。Drex CBDCパイロットは16のコンソーシアムグループが参加。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_%2816607833736%29.jpg/1280px-Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_%2816607833736%29.jpg" alt="ブラジリアのブラジル中央銀行本店" loading="lazy" />
+<figcaption>ブラジリアのブラジル中央銀行。2020年に即時決済システムPixを導入した。<span class="credit">Senado Federal, <a href="https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_(16607833736).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 東南アジア
 

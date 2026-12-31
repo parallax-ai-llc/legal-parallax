@@ -4,7 +4,8 @@ name: "Bank- und Finanzregulierung: Rechtsvergleich des globalen Südens"
 date: "2026-03-17"
 nationality: "Globaler Süden"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Finanzregulierung"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/People%27s_Bank_of_China_Headquarter%2C_Beijing.jpg/1280px-People%27s_Bank_of_China_Headquarter%2C_Beijing.jpg"
+imageCredit: "Max12Max, <a href=\"https://commons.wikimedia.org/wiki/File:People%27s_Bank_of_China_Headquarter,_Beijing.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Banking_regulation"
 lastUpdated: "2026-03-17"
@@ -61,6 +62,11 @@ Die digitale Währung der PBOC, e-CNY (数字人民币), befindet sich seit Apri
 
 Indiens Bankenregulierungsrahmen ist im Reserve Bank of India Act, 1934 (in der geltenden Fassung) und im Banking Regulation Act, 1949 (in der geltenden Fassung) verankert. Die RBI fungiert gleichzeitig als Währungsbehörde, Bankenregulator, Zahlungssystemregulator (nach dem Payment and Settlement Systems Act, 2007) und Devisenregulator (nach FEMA, 1999). Diese Konzentration von Funktionen wird ergänzt durch die Securities and Exchange Board of India (SEBI) für Kapitalmärkte, die Insurance Regulatory and Development Authority (IRDAI) für Versicherungen und die Pension Fund Regulatory and Development Authority (PFRDA) für Renten.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Reserve_Bank_of_India%2C_Delhi_01.jpg/1280px-Reserve_Bank_of_India%2C_Delhi_01.jpg" alt="Büro der Reserve Bank of India in Neu-Delhi" loading="lazy" />
+<figcaption>Die Reserve Bank of India beaufsichtigt Banken und Nichtbanken nach dem Banking Regulation Act und dem RBI Act.<span class="credit">Pinakpani, <a href="https://commons.wikimedia.org/wiki/File:Reserve_Bank_of_India,_Delhi_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 Wichtige regulatorische Entwicklungen umfassen:
 
 - **Section 35A, Banking Regulation Act**: Verleiht der RBI die Befugnis, Anweisungen an Bankgesellschaften "im öffentlichen Interesse" oder "im Interesse der Einleger" zu erlassen -- eine umfassende Befugnis, die vom Supreme Court in Reserve Bank of India v. Peerless General Finance and Investment Co. Ltd. (1987) 1 SCC 424 bestätigt wurde.
@@ -91,6 +97,11 @@ Der Account Aggregator (AA)-Rahmen der RBI, umgesetzt durch die Master Direction
 
 Die Central Bank of Nigeria (CBN) übt umfassende regulatorische Befugnisse nach dem CBN Act 2007 und dem Banks and Other Financial Institutions Act (BOFIA) 2020 aus, der den aufgehobenen BOFIA 1991 ersetzte. BOFIA 2020 erweiterte die Aufsichtsperimeter der CBN auf Fintech-Unternehmen und führte verschärfte Strafen für regulatorische Verstöße ein (Section 60: Geldbußen bis zu 5 Mio. NGN pro Tag bei fortgesetzten Verstößen; Freiheitsstrafe bis zu 10 Jahren für Direktoren).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Central_Bank_of_Nigeria_headquarters%2C_Abuja.jpg/1280px-Central_Bank_of_Nigeria_headquarters%2C_Abuja.jpg" alt="Zentrale der Central Bank of Nigeria in Abuja" loading="lazy" />
+<figcaption>Die Central Bank of Nigeria in Abuja erteilt Banklizenzen und gab mit dem eNaira die erste digitale Zentralbankwährung Afrikas aus.<span class="credit">Aty Jorbes, <a href="https://commons.wikimedia.org/wiki/File:Central_Bank_of_Nigeria_headquarters,_Abuja.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 Nigerias Bankensektor umfasst 24 Deposit Money Banks (DMBs) nach der Konsolidierungsmaßnahme von 2005, die Banken durch eine Erhöhung der Mindestkapitalanforderung von 2 Mrd. NGN auf 25 Mrd. NGN von 89 auf 25 reduzierte. Die CBN klassifizierte Banken anschließend in internationale (50 Mrd. NGN Mindestkapital), nationale (25 Mrd. NGN) und regionale (10 Mrd. NGN) Stufen. Eine Rekapitalisierungsmaßnahme von 2024 erhöhte die Mindestkapitalanforderungen weiter auf 500 Mrd. NGN für internationale Banken, 200 Mrd. NGN für nationale Banken und 50 Mrd. NGN für regionale Banken, mit einer Compliance-Frist im März 2026.
 
 Wichtige regulatorische Innovationen umfassen:
@@ -102,6 +113,11 @@ Wichtige regulatorische Innovationen umfassen:
 ### Südafrika
 
 Die South African Reserve Bank (SARB) reguliert Banken nach dem SARB Act 90 von 1989 und dem Banks Act 94 von 1990, ergänzt durch den Financial Sector Regulation Act 9 von 2017 (FSRA), der das Twin-Peaks-Regulierungsmodell einführte. Die Prudential Authority (PA), innerhalb der SARB angesiedelt, ist für die Sicherheits- und Solidaritätsaufsicht zuständig, während die Financial Sector Conduct Authority (FSCA) das Marktverhalten überwacht.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/South_African_Reserve_Bank_Building_in_Pretoria.jpg/1280px-South_African_Reserve_Bank_Building_in_Pretoria.jpg" alt="Gebäude der South African Reserve Bank in Pretoria" loading="lazy" />
+<figcaption>Die South African Reserve Bank in Pretoria beherbergt die mit der Twin-Peaks-Reform 2017 geschaffene Prudential Authority.<span class="credit">Raw stuff, <a href="https://commons.wikimedia.org/wiki/File:South_African_Reserve_Bank_Building_in_Pretoria.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Südafrikas Bankensektor ist hochkonzentriert, wobei die "Big Five" (Standard Bank, FirstRand, Absa, Nedbank und Capitec) etwa 90% des Bankvermögens kontrollieren. Der Dedicated Banks Bill (2018, noch nicht erlassen) würde einen Rahmen für kostengünstigeres Retail-Banking schaffen, während Mutual Banks nach dem Mutual Banks Act 124 von 1993 operieren.
 
@@ -117,6 +133,11 @@ Brasiliens Zentralbank (BCB), errichtet durch das Gesetz 4.595/1964 und durch da
 - **Open Finance**: Brasiliens Open-Finance-Rahmen, einer der umfassendsten weltweit, operiert nach der Joint Resolution 1/2020 (CMN und BCB) mit vier Phasen, die das Teilen von Produktinformationen, Kundendaten, Zahlungsinitiierung und Versicherungs-/Investitions-/Rentendaten vorschreiben. Per 2025 teilen über 800 teilnehmende Institute Daten von über 30 Millionen einwilligenden Kunden über standardisierte APIs.
 - **Regulatory Sandbox**: Der Sandbox-Rahmen der BCB (Resolution 29/2020) hat mehrere Kohorten durchgeführt, die Innovationen einschließlich tokenisierter Vermögenswerte, fraktioneller Immobilieninvestitionen und dezentraler Finanzanwendungen testen.
 - **Digital Real (Drex)**: Das Wholesale-CBDC-Pilotprojekt der BCB, unter dem Namen Drex, nutzt Hyperledger-Besu-Technologie (Ethereum-basiert) für die Abwicklung tokenisierter Vermögenswerte. Das Pilotprojekt umfasst 16 Konsortialgruppen und konzentriert sich auf Anwendungsfälle einschließlich tokenisierter Staatsanleihen, Handelsfinanzierung und Interbankenabwicklung.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_%2816607833736%29.jpg/1280px-Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_%2816607833736%29.jpg" alt="Zentrale der Banco Central do Brasil in Brasília" loading="lazy" />
+<figcaption>Die brasilianische Zentralbank in Brasília führte 2020 das Sofortzahlungssystem Pix ein.<span class="credit">Senado Federal, <a href="https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_(16607833736).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### Mexiko
 

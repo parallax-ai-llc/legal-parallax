@@ -4,7 +4,8 @@ name: "国际刑事法院合作：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["国际法", "刑法", "人权法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/International_Criminal_Court_building_%282019%29_in_The_Hague_01.jpg/1280px-International_Criminal_Court_building_%282019%29_in_The_Hague_01.jpg"
+imageCredit: "OSeveno, <a href=\"https://commons.wikimedia.org/wiki/File:International_Criminal_Court_building_(2019)_in_The_Hague_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/International_Criminal_Court"
 lastUpdated: "2026-03-11"
@@ -43,6 +44,11 @@ ICC犯罪法第三章建立了合作框架。法务部长官（법무부장관�
 ### 韩国与ICC的合作
 
 韩国在ICC事务中发挥了积极但低调的作用。韩国公民曾在ICC重要职位上任职，包括宋相现法官（송상현），他于2009年至2015年担任ICC院长。韩国定期缴纳ICC预算摊款，并参与了缔约国大会的议事活动。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Song_Sang-Hyun_-_Trento_2014_01.JPG/1280px-Song_Sang-Hyun_-_Trento_2014_01.JPG" alt="宋相现法官" loading="lazy" />
+<figcaption>2009年至2015年担任国际刑事法院院长的韩国籍法官宋相现。<span class="credit">Niccolò Caranti, <a href="https://commons.wikimedia.org/wiki/File:Song_Sang-Hyun_-_Trento_2014_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 不合作的后果
 
@@ -131,9 +137,19 @@ VStGB全面的普遍管辖权条款（第1条：无联系要求）旨在确保�
 
 多个缔约国在苏丹总统奥马尔·巴希尔访问其领土时未予逮捕（尽管ICC于2009年和2010年发出了逮捕令），凸显了ICC合作的执行挑战。ICC上诉分庭审查了南非未逮捕巴希尔（2019年5月6日判决）和约旦未逮捕巴希尔（2019年5月6日判决）的案件，认定两者均违反了其《罗马规约》义务。上诉分庭裁定，当情势由联合国安理会移交时，非缔约国的现任国家元首在ICC面前不享有豁免权。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Omar_al-Bashir%2C_12th_AU_Summit%2C_090202-N-0506A-137_cropped.jpg/1280px-Omar_al-Bashir%2C_12th_AU_Summit%2C_090202-N-0506A-137_cropped.jpg" alt="2009年出席非洲联盟峰会的奥马尔·巴希尔" loading="lazy" />
+<figcaption>2009年2月出席非洲联盟峰会的苏丹总统奥马尔·巴希尔，数周后国际刑事法院对其发出第一份逮捕令。<span class="credit">U.S. Navy photo by Mass Communication Specialist 2nd Class Jesse B. Awalt, <a href="https://commons.wikimedia.org/wiki/File:Omar_al-Bashir,_12th_AU_Summit,_090202-N-0506A-137_cropped.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 缔约国大会
 
 《罗马规约》缔约国大会（ASP）每年举行会议，通过其工作组和决议处理合作挑战。ASP在其第21次会议（2022年12月）上通过了一项关于合作的决议，重申各国义务并建立不合作的审查机制。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Assembly_of_States_Parties_to_the_Rome_statute_of_the_ICC.jpg/1280px-Assembly_of_States_Parties_to_the_Rome_statute_of_the_ICC.jpg" alt="正在开会的《罗马规约》缔约国大会" loading="lazy" />
+<figcaption>国际刑事法院的管理监督和立法机构——缔约国大会的会议现场。<span class="credit">Coalition for the ICC / Wim Van Cappellen, <a href="https://commons.wikimedia.org/wiki/File:Assembly_of_States_Parties_to_the_Rome_statute_of_the_ICC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

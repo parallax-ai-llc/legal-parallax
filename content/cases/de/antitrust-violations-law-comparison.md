@@ -4,7 +4,8 @@ name: "Kartellrechtsverstöße: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Strafrecht", "Wettbewerbsrecht", "Wirtschaftsregulierung"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Standard_oil_octopus_loc_color.jpg/1280px-Standard_oil_octopus_loc_color.jpg"
+imageCredit: "Udo J. Keppler, <a href=\"https://commons.wikimedia.org/wiki/File:Standard_oil_octopus_loc_color.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Antitrust"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ Das Kartellrecht – die Gesamtheit der Regelungen zur Förderung des Marktwettb
 ### Rechtsrahmen
 
 Südkoreas Wettbewerbsregime wird durch das Monopolregulierungs- und Fair-Trade-Gesetz (MRFTA, auch bekannt als Fair Trade Act) geregelt, das erstmals 1980 erlassen und mehrfach umfassend geändert wurde, zuletzt durch wesentliche Änderungen, die in der zweiten Hälfte 2024 in Kraft traten. Das MRFTA legt vier Hauptkategorien von Verboten fest: (1) unlautere kollaborative Handlungen (Kartelle und wettbewerbswidrige Vereinbarungen), (2) Missbrauch einer marktbeherrschenden Stellung, (3) unlautere Geschäftspraktiken und (4) Fusionen und Übernahmen, die den Wettbewerb erheblich verringern.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="Die koreanische Fair Trade Commission im Regierungskomplex Sejong." loading="lazy" />
+<figcaption>Die koreanische Fair Trade Commission im Regierungskomplex Sejong.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Die Korea Fair Trade Commission (KFTC), eine zentrale Verwaltungsorganisation auf Ministerebene unter der Aufsicht des Premierministers, formuliert und verwaltet Wettbewerbspolitiken, untersucht potenzielle Verstöße und entscheidet über Kartellfälle. Die KFTC besitzt die ausschließliche Befugnis, Kartellfälle zur strafrechtlichen Verfolgung weiterzuleiten – Privatpersonen und der öffentliche Staatsanwalt können kartellrechtliche Strafverfahren ohne KFTC-Verweis nicht eigenständig einleiten.
 
@@ -76,6 +82,11 @@ Die KFTC hat ihre Durchsetzungsreichweite aktiv in digitale Märkte ausgeweitet.
 Die Vereinigten Staaten verfügen über das weltweit älteste und am weitesten entwickelte Kartellregime, das auf drei grundlegenden Bundesgesetzen aufbaut:
 
 **Sherman Antitrust Act (1890):** Der Eckpfeiler des amerikanischen Kartellrechts. § 1 (15 U.S.C. § 1) verbietet „[j]eden Vertrag, jede Verbindung in Form eines Trusts oder anderweitig oder Verschwörung zur Beschränkung von Handel oder Gewerbe". § 2 (15 U.S.C. § 2) macht es rechtswidrig, „zu monopolisieren oder zu versuchen zu monopolisieren oder sich mit einer anderen Person oder anderen Personen zu verbinden oder zu verschwören, um irgendeinen Teil des Handels oder Gewerbes zwischen den verschiedenen Bundesstaaten zu monopolisieren". Verstöße gegen den Sherman Act sind strafrechtliche Verbrechen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg" alt="Das Robert F. Kennedy Department of Justice Building in Washington, D.C., Sitz der Kartellabteilung des Justizministeriums." loading="lazy" />
+<figcaption>Das Robert F. Kennedy Department of Justice Building in Washington, D.C., Sitz der Kartellabteilung des Justizministeriums.<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Clayton Act (1914):** Behandelt spezifische wettbewerbswidrige Praktiken, die nicht eindeutig vom Sherman Act erfasst werden. § 3 verbietet ausschließliche Geschäftsbeziehungen und Kopplungsvereinbarungen. § 7 verbietet Fusionen und Übernahmen, „bei denen in einer Linie des Handels oder einer Tätigkeit, die den Handel in einem Teil des Landes beeinflusst, die Auswirkung einer solchen Akquisition den Wettbewerb erheblich verringern oder zur Schaffung eines Monopols neigen kann". Im Gegensatz zum Sherman Act sehen Verstöße gegen den Clayton Act nur zivilrechtliche Strafen vor.
 
@@ -121,6 +132,11 @@ Seit 1993 betreibt das DOJ ein Corporate-Leniency-(Amnestie)-Programm, nach dem 
 
 Deutschlands Wettbewerbsrechtsregime wird hauptsächlich durch das Gesetz gegen Wettbewerbsbeschränkungen (GWB) geregelt, das am 1. Januar 1958 in Kraft trat. Das GWB hat elf wesentliche Änderungen durchlaufen, wobei die 10. Novelle (2021) die Bestimmungen für digitale Märkte erheblich erweiterte und die 11. Novelle (2023) neue Sektorenuntersuchungsbefugnisse einführte.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Bundeskartellamt_in_Bonn_Haus_1.jpg/1280px-Bundeskartellamt_in_Bonn_Haus_1.jpg" alt="Das Bundeskartellamt in Bonn." loading="lazy" />
+<figcaption>Das Bundeskartellamt in Bonn.<span class="credit">Tefo, <a href="https://commons.wikimedia.org/wiki/File:Bundeskartellamt_in_Bonn_Haus_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 Das GWB ist eng am EU-Wettbewerbsrecht ausgerichtet und deckt vier Hauptbereiche ab:
 
 1. **Wettbewerbswidrige Vereinbarungen** (GWB §§ 1-3): Spiegelt Artikel 101 AEUV wider und verbietet Vereinbarungen zwischen Unternehmen, Beschlüsse von Unternehmensvereinigungen und abgestimmte Verhaltensweisen, die die Verhinderung, Beschränkung oder Verfälschung des Wettbewerbs zum Gegenstand oder zur Wirkung haben.
@@ -165,6 +181,11 @@ Deutschland war Vorreiter bei der Ausweitung des Wettbewerbsrechts auf die Adres
 Das Wettbewerbsrechtsregime der Europäischen Union ist im Vertrag über die Arbeitsweise der Europäischen Union (AEUV) verankert:
 
 **Artikel 101 AEUV** verbietet Vereinbarungen zwischen Unternehmen, Beschlüsse von Unternehmensvereinigungen und abgestimmte Verhaltensweisen, die den Handel zwischen Mitgliedstaaten beeinträchtigen können und die Verhinderung, Beschränkung oder Verfälschung des Wettbewerbs innerhalb des Binnenmarktes zum Gegenstand oder zur Wirkung haben. Artikel 101(2) erklärt solche Vereinbarungen automatisch für nichtig. Artikel 101(3) sieht eine Ausnahme für Vereinbarungen vor, die zur Verbesserung der Produktion, zur Förderung des technischen oder wirtschaftlichen Fortschritts oder zum Nutzen der Verbraucher beitragen, sofern die Beschränkungen unerlässlich sind und den Wettbewerb für einen wesentlichen Teil der betreffenden Produkte nicht ausschalten.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Margrethe_Vestager%2C_2019.jpg/1280px-Margrethe_Vestager%2C_2019.jpg" alt="Margrethe Vestager, EU-Wettbewerbskommissarin von 2014 bis 2024, die die Verfahren Google Shopping, Android und Apple führte." loading="lazy" />
+<figcaption>Margrethe Vestager, EU-Wettbewerbskommissarin von 2014 bis 2024, die die Verfahren Google Shopping, Android und Apple führte.<span class="credit">© European Union, <a href="https://commons.wikimedia.org/wiki/File:Margrethe_Vestager%2C_2019.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Artikel 102 AEUV** verbietet jeden Missbrauch einer marktbeherrschenden Stellung durch ein oder mehrere Unternehmen innerhalb des Binnenmarktes, soweit er den Handel zwischen Mitgliedstaaten beeinträchtigen kann. Beispiele für verbotenes Verhalten sind die Auferlegung unfairer Kauf- oder Verkaufspreise, die Begrenzung der Produktion, die Anwendung unterschiedlicher Bedingungen auf gleichwertige Transaktionen und die Kopplung.
 

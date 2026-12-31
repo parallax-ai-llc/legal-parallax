@@ -4,7 +4,8 @@ name: "Premises Liability: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Tort Law", "Property Law", "Personal Injury"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Wet_floor_sign_CANEX.jpg/1280px-Wet_floor_sign_CANEX.jpg"
+imageCredit: "Dvermeirre, <a href=\"https://commons.wikimedia.org/wiki/File:Wet_floor_sign_CANEX.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Premises_liability"
 lastUpdated: "2026-03-11"
@@ -34,6 +35,11 @@ South Korea's premises liability regime centers on Civil Act Article 758, a prov
 ### Civil Act Article 758 -- Structural Liability
 
 Article 758 provides: "The possessor of a structure shall be liable for damage caused to another by defects in the installation or maintenance of the structure" (공작물의 설치 또는 보존의 하자로 인하여 타인에게 손해를 가한 때에는 공작물점유자가 손해를 배상할 책임이 있다). If the possessor proves due care, liability shifts to the owner. The term "structure" (공작물) is interpreted broadly to include buildings, roads, bridges, escalators, elevators, swimming pools, and other constructed or improved facilities.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho-dong, Seoul." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-dong, Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 The Supreme Court of Korea has held that the "defect" (하자) standard under Article 758 is assessed objectively: whether the structure lacks the safety characteristics that would ordinarily be expected given its type, purpose, and the manner in which it is typically used (Supreme Court Decision 2005Da65678, 2008).
 
@@ -93,6 +99,11 @@ German premises liability operates through general negligence principles, partic
 
 The duty to secure sources of danger (Verkehrssicherungspflicht) is the primary basis for premises liability in German law. Any person who creates, maintains, or controls a source of danger -- including premises open to the public -- is obligated to take reasonable measures to protect those who may foreseeably encounter the danger. The duty is derived from BGB Section 823(1) and calibrated to the specific circumstances.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="The Federal Court of Justice in Karlsruhe, which developed the doctrine of Verkehrssicherungspflichten." loading="lazy" />
+<figcaption>The Federal Court of Justice in Karlsruhe, which developed the doctrine of Verkehrssicherungspflichten.<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 The Bundesgerichtshof has developed detailed principles for various premises types:
 
 | Premises Type | Duty |
@@ -120,6 +131,11 @@ German law recognizes that participants in inherently dangerous activities (spor
 ### European Court of Human Rights
 
 The ECHR has addressed premises-related liability through the positive obligations doctrine under Article 2 (right to life).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Öneryıldız v. Turkey (Application No. 48939/99, Grand Chamber Judgment of November 30, 2004):** Turkey was held liable under Article 2 for the deaths of 39 people in a methane explosion at a waste dump, establishing that states have a positive obligation to ensure that premises under their regulatory authority do not pose foreseeable risks to life.
 

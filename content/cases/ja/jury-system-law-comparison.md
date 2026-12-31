@@ -4,7 +4,8 @@ name: "陪審制度：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑事手続法", "憲法", "司法行政"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/The_Jury_%281861%29.jpg/1280px-The_Jury_%281861%29.jpg"
+imageCredit: "John Morgan, <a href=\"https://commons.wikimedia.org/wiki/File:The_Jury_(1861).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Jury_trial"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-11"
 
 韓国憲法裁判所は2015年の決定で国民参与裁判制度の合憲性を支持し、陪審評決の勧告的性質は裁判官による裁判を受ける憲法上の権利を侵害しないと判示した。裁判所は、この制度が専門的裁判を置換することなく、司法の透明性と公的信頼を高めるものであることを強調した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="ソウルの韓国憲法裁判所庁舎" loading="lazy" />
+<figcaption>韓国憲法裁判所。陪審評決に勧告的効力のみを認める国民参与裁判制度を合憲と判断した。<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 参与の統計
 
 2008年の施行以来、国民参与裁判は増加する件数で請求されてきたが、刑事手続全体に占める割合は依然として小さい。大法院は、2008年から2024年の間に約2,500件の国民参与裁判が実施され、有罪率は通常裁判と同程度であると報告した。国民参与裁判における無罪率は通常裁判よりわずかに高く、検察の立証基準に対する制度の影響について学術的議論を呼んでいる。
@@ -67,6 +73,11 @@ lastUpdated: "2026-03-11"
 **修正第6条（1791年）：** 「すべての刑事訴追において、被告人は、犯罪が行われた州および地区の公平な陪審による迅速かつ公開の裁判を受ける権利を享受する。」最高裁判所はDuncan v. Louisiana, 391 U.S. 145 (1968)においてこの権利を州に対して編入し、刑事事件における陪審裁判の権利が「アメリカの司法制度の根幹」であると判示した。
 
 **修正第7条（1791年）：** 「コモン・ロー上の訴訟において、訴訟物の価額が20ドルを超える場合、陪審裁判の権利は保持される。」この権利は州に対して編入されておらず、州の民事陪審裁判の権利は州憲法に由来する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Jury_box_in_the_courtroom_of_the_Van_Buren_County_Courthouse_in_Clinton%2C_Arkansas.jpg/1280px-Jury_box_in_the_courtroom_of_the_Van_Buren_County_Courthouse_in_Clinton%2C_Arkansas.jpg" alt="アーカンソー州クリントンの郡裁判所法廷の陪審員席" loading="lazy" />
+<figcaption>アーカンソー州クリントンのヴァンビューレン郡裁判所の陪審員席。修正第6条・第7条が刑事事件と多くの民事事件で陪審裁判を保障する。<span class="credit">Brandonrush, <a href="https://commons.wikimedia.org/wiki/File:Jury_box_in_the_courtroom_of_the_Van_Buren_County_Courthouse_in_Clinton,_Arkansas.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></span></figcaption>
+</figure>
 
 ### 主要な最高裁判例
 
@@ -108,6 +119,11 @@ lastUpdated: "2026-03-11"
 | 重罪裁判所（Schwurgericht） | 職業裁判官3名＋参審員2名 | 謀殺、故殺、およびその他の重大犯罪 |
 | 商事部（Handelskammer） | 職業裁判官1名＋商事参審員2名 | 商事紛争 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Landgericht_-_Schwurgerichtssaal_-_Richtertisch_jh.jpg/1280px-Landgericht_-_Schwurgerichtssaal_-_Richtertisch_jh.jpg" alt="ブレーメン裁判所庁舎の陪審法廷（Schwurgerichtssaal）の裁判官席" loading="lazy" />
+<figcaption>ブレーメン、ドムスハイデの裁判所庁舎にある陪審法廷の裁判官席。1924年以降、ドイツの重罪裁判所（Schwurgericht）は職業裁判官と参審員（Schöffen）の合議体である。<span class="credit">Godewind, <a href="https://commons.wikimedia.org/wiki/File:Landgericht_-_Schwurgerichtssaal_-_Richtertisch_jh.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 参審員（Schöffen）
 
 参審員は市町村議会が作成する名簿から4年任期で選任される。候補者は25歳から69歳のドイツ国民でなければならない。個別の事件ごとに選任される米国の陪審員とは異なり、参審員は任期中を通じて定期的な開廷に出席する。参審員は有罪および量刑の双方の問題について職業裁判官と同等の完全な投票権を有する。有罪判決には全法廷構成員（職業裁判官と参審員の双方を含む）の3分の2の多数が必要であり、これは参審裁判所（職業裁判官1名と参審員2名）において、2名の参審員が理論上、無罪について職業裁判官より多数を占めることが可能であることを意味する。
@@ -135,6 +151,11 @@ ECHR上の陪審制度に関する画期的判例はTaxquet v. Belgium（申立�
 - しかし、国家が陪審制度を採用することを選択した場合、手続は第6条の公正さの要件を充たさなければならない。
 - 理由の付されていない一般評決は第6条と自動的に両立しないわけではないが、被告人が有罪判決の根拠を理解できるよう十分な手続的保障が存在しなければならない。
 - そのような保障には、陪審に対する明確な質問、適切な陪審への説示、および上訴の利用可能性が含まれうる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>欧州人権裁判所の法廷。Taxquet v. Belgium事件（2010年）で、理由を付さない陪審評決が第6条を満たすかを審査した。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### Judge v. United Kingdom (2011)
 

@@ -4,7 +4,8 @@ name: "स्वायत्त हथियार: एक अंतर-न्�
 date: "2026-03-11"
 nationality: "तुलनात्मक"
 occupation: ["अंतर्राष्ट्रीय मानवीय कानून", "रक्षा कानून", "प्रौद्योगिकी विनियमन"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/MQ-9_Reaper_in_flight_%282007%29.jpg/1280px-MQ-9_Reaper_in_flight_%282007%29.jpg"
+imageCredit: "U.S. Air Force photo/Staff Sgt. Brian Ferguson, <a href=\"https://commons.wikimedia.org/wiki/File:MQ-9_Reaper_in_flight_(2007).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lethal_autonomous_weapon"
 lastUpdated: "2026-03-11"
@@ -84,6 +85,11 @@ The Congressional debate on autonomous weapons has intensified, with several leg
 
 Germany addresses autonomous weapons through its constitutional framework, arms control legislation, and active engagement in international negotiations.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/47/IAI_Heron_TP_GAF_92%2B52_at_Schleswig_AB_2025.JPG" alt="जर्मन वायुसेना का IAI हेरॉन TP; वर्षों की बहस के बाद बुंडेस्टाग ने 2022 में ही इन ड्रोनों को हथियारबंद करने की मंज़ूरी दी।" loading="lazy" />
+<figcaption>जर्मन वायुसेना का IAI हेरॉन TP; वर्षों की बहस के बाद बुंडेस्टाग ने 2022 में ही इन ड्रोनों को हथियारबंद करने की मंज़ूरी दी।<span class="credit">Boevaya mashina, <a href="https://commons.wikimedia.org/wiki/File:IAI_Heron_TP_GAF_92%2B52_at_Schleswig_AB_2025.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **Grundgesetz Article 25:** "The general rules of international law shall be an integral part of federal law." This provision incorporates customary international humanitarian law, including the principles of distinction, proportionality, and precaution, directly into German constitutional law, creating a constitutional basis for ensuring IHL compliance in weapons development and deployment.
 
 **Grundgesetz Article 26(2):** "Weapons designed for warfare may be manufactured, transported, or marketed only with the permission of the Federal Government." This constitutional provision requires government authorization for all weapons production, providing a legal basis for regulating autonomous weapons development.
@@ -129,11 +135,21 @@ The European Parliament has adopted multiple resolutions calling for internation
 
 Launched by the United States and the Netherlands at the Responsible AI in the Military Domain Summit (REAIM) in February 2023, the Political Declaration has been endorsed by over 50 states. The Declaration commits endorsing states to implementing practices including human oversight of AI in weapons systems, rigorous testing and evaluation, training requirements, and mechanisms to prevent unintended escalation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg/1280px-Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg" alt="जिनेवा में पैले दे नासियों, जहाँ UNECE का WP.29 मंच और CCW वार्ताएँ होती हैं।" loading="lazy" />
+<figcaption>जिनेवा में पैले दे नासियों, जहाँ UNECE का WP.29 मंच और CCW वार्ताएँ होती हैं।<span class="credit">MediaSociety, <a href="https://commons.wikimedia.org/wiki/File:Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Applicable IHL Principles
 
 The debate centers on whether autonomous weapons can comply with fundamental IHL principles:
 
 **Distinction (Additional Protocol I, Article 48):** Parties to a conflict must distinguish between civilians and combatants and direct attacks only against military objectives. Whether an AI system can reliably make distinction determinations in complex environments remains a central question.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Campaign_to_Stop_Killer_Robots.jpg/1280px-Campaign_to_Stop_Killer_Robots.jpg" alt="2013 में “किलर रोबोट्स रोको अभियान” की बैठक, जो स्वायत्त हथियारों पर संधि की माँग करने वाला गठबंधन है।" loading="lazy" />
+<figcaption>2013 में “किलर रोबोट्स रोको अभियान” की बैठक, जो स्वायत्त हथियारों पर संधि की माँग करने वाला गठबंधन है।<span class="credit">Campaign to Stop Killer Robots, <a href="https://commons.wikimedia.org/wiki/File:Campaign_to_Stop_Killer_Robots.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Proportionality (Additional Protocol I, Article 51(5)(b)):** Attacks expected to cause incidental civilian harm excessive in relation to the concrete and direct military advantage anticipated are prohibited. Proportionality assessments require contextual human judgment that autonomous systems may not be capable of replicating.
 

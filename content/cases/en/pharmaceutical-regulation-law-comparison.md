@@ -4,7 +4,8 @@ name: "Pharmaceutical Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Healthcare Law", "Drug Safety", "Public Health"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/FDA_Bldg_1_-_Exterior_With_Circle_%285161374950%29.jpg/1280px-FDA_Bldg_1_-_Exterior_With_Circle_%285161374950%29.jpg"
+imageCredit: "The U.S. Food and Drug Administration, <a href=\"https://commons.wikimedia.org/wiki/File:FDA_Bldg_1_-_Exterior_With_Circle_(5161374950).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Pharmaceutical_industry"
 lastUpdated: "2026-03-11"
@@ -110,6 +111,11 @@ German marketing authorizations may be obtained through:
 - **Mutual Recognition Procedure (MRP):** Extension of existing national authorization to other member states.
 - **National Procedure:** For products marketed only in Germany.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bonn-Bundesinstitut_f%C3%BCr_Arzneimittel_u._Medizinprodukte.jpg/1280px-Bonn-Bundesinstitut_f%C3%BCr_Arzneimittel_u._Medizinprodukte.jpg" alt="The Federal Institute for Drugs and Medical Devices (BfArM) in Bonn." loading="lazy" />
+<figcaption>The Federal Institute for Drugs and Medical Devices (BfArM) in Bonn.<span class="credit">Wolkenkratzer, <a href="https://commons.wikimedia.org/wiki/File:Bonn-Bundesinstitut_f%C3%BCr_Arzneimittel_u._Medizinprodukte.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### AMNOG and Early Benefit Assessment
 
 The Arzneimittelmarktneuordnungsgesetz (AMNOG, Pharmaceutical Market Restructuring Act, 2011) introduced Germany's distinctive drug pricing framework:
@@ -139,6 +145,11 @@ For drugs grouped with therapeutic equivalents, the GKV-SV sets reference prices
 
 **Regulation (EC) No 726/2004:** Establishes the EMA and the centralized marketing authorization procedure. The centralized procedure is mandatory for biotechnological products, orphan medicinal products, and drugs for HIV/AIDS, cancer, neurodegenerative disorders, and diabetes.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Vivaldigebouw_2019.10.24_%281%29.jpg/1280px-Vivaldigebouw_2019.10.24_%281%29.jpg" alt="The Amsterdam headquarters of the European Medicines Agency." loading="lazy" />
+<figcaption>The Amsterdam headquarters of the European Medicines Agency.<span class="credit">Ceescamel, <a href="https://commons.wikimedia.org/wiki/File:Vivaldigebouw_2019.10.24_(1).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Directive 2001/83/EC:** Establishes the EU code relating to medicinal products for human use, covering national and decentralized authorization procedures, labeling, pharmacovigilance, and advertising.
 
 ### 2023 Pharmaceutical Legislation Reform
@@ -157,6 +168,11 @@ EudraVigilance is the EU system for managing and analyzing information on suspec
 ### European Court of Human Rights
 
 **Hristozov and Others v. Bulgaria (2012):** The Court addressed access to unauthorized medicines for terminally ill patients, finding no violation of Articles 2 or 8 and recognizing states' wide margin of appreciation in pharmaceutical regulation.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Duarte Agostinho and Others v. Portugal and 32 Other States (2024):** While primarily a climate change case, the Grand Chamber's consideration of health impacts under Article 8 has broader implications for pharmaceutical regulation, particularly regarding environmental health effects of pharmaceutical manufacturing.
 

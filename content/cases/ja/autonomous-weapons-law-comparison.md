@@ -4,7 +4,8 @@ name: "自律型兵器：多法域間法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["国際人道法", "防衛法", "技術規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/MQ-9_Reaper_in_flight_%282007%29.jpg/1280px-MQ-9_Reaper_in_flight_%282007%29.jpg"
+imageCredit: "U.S. Air Force photo/Staff Sgt. Brian Ferguson, <a href=\"https://commons.wikimedia.org/wiki/File:MQ-9_Reaper_in_flight_(2007).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lethal_autonomous_weapon"
 lastUpdated: "2026-03-11"
@@ -41,6 +42,11 @@ Samsung SGR-A1歩哨ロボットは2010年からDMZ沿いに展開されてお�
 ### 法的枠組み
 
 基本法第25条は慣習国際人道法をドイツの憲法法に直接取り込んでおり、兵器開発・展開におけるIHL遵守を確保するための憲法上の根拠を創出している。基本法第26条第2項はすべての兵器生産に政府の許可を要求する。連邦議会留保（Parlamentsvorbehalt）に基づき、自律型兵器システムを含むドイツ軍の武力の展開には連邦議会の事前承認が必要である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/47/IAI_Heron_TP_GAF_92%2B52_at_Schleswig_AB_2025.JPG" alt="ドイツ空軍のIAIヘロンTP。連邦議会は長年の議論の末、2022年になってこの無人機の武装を承認した。" loading="lazy" />
+<figcaption>ドイツ空軍のIAIヘロンTP。連邦議会は長年の議論の末、2022年になってこの無人機の武装を承認した。<span class="credit">Boevaya mashina, <a href="https://commons.wikimedia.org/wiki/File:IAI_Heron_TP_GAF_92%2B52_at_Schleswig_AB_2025.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 ## 適用されるIHL原則
 

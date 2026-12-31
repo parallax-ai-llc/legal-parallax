@@ -4,7 +4,8 @@ name: "귀화: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["이민법", "헌법", "국적법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Immigrants_to_the_United_States_take_the_Oath_of_Allegiance.jpg/1280px-Immigrants_to_the_United_States_take_the_Oath_of_Allegiance.jpg"
+imageCredit: "NASA/Jim Grossmann, <a href=\"https://commons.wikimedia.org/wiki/File:Immigrants_to_the_United_States_take_the_Oath_of_Allegiance.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Naturalization"
 lastUpdated: "2026-03-11"
@@ -153,6 +154,11 @@ USCIS의 N-400(귀화 신청서) 처리 시간은 지방 사무소에 따라 5�
 
 **귀화시험(Einbürgerungstest):** 연방이민난민청(BAMF)에 의해 시행되며, 310개 문항 중에서 출제되는 33개 문항(일반 30개 + 주별 3개)으로 구성된다. 신청자는 최소 17개를 정답으로 맞혀야 한다. 주제에는 독일의 민주주의 제도, 법치, 평등, 종교의 자유, 역사적 사건이 포함된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/1948-07-01_German_naturalization_certificate_Willy-Brandt.jpg/1280px-1948-07-01_German_naturalization_certificate_Willy-Brandt.jpg" alt="1948년 7월 1일 빌리 브란트의 독일 국적 증서" loading="lazy" />
+<figcaption>1948년 7월 1일자 빌리 브란트의 독일 국적 증서. 훗날 총리가 된 브란트는 나치 정권에 국적을 박탈당했었다.<span class="credit">Sir James, <a href="https://commons.wikimedia.org/wiki/File:1948-07-01_German_naturalization_certificate_Willy-Brandt.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 2024년 개혁: 주요 변경사항
 
 2024년 개혁은 독일 국적법의 패러다임 전환을 나타냈다:
@@ -162,6 +168,11 @@ USCIS의 N-400(귀화 신청서) 처리 시간은 지방 사무소에 따라 5�
 **역사적 책임 조항:** 2024년 개혁은 신청자에게 "나치의 불의와 그 결과, 특히 유대인 생명의 보호에 대한 독일의 특별한 역사적 책임"에 대한 의지를 표명하도록 하는 요건을 추가하였다. 이 규정은 증가하는 반유대주의와 귀화 과정에 역사 의식을 내장하려는 열망에 의해 촉발되었다.
 
 **외국인 노동자(Gastarbeiter) 예외:** 1960-1970년대에 독일에 도착한 외국인 노동자 세대의 고령 구성원이 언어 시험에 어려움을 겪을 수 있음을 인정하여, 개혁은 공식 B1 인증서 없이 구두 독일어 능력을 입증할 수 있는 장기 거주자에 대한 간소화된 귀화를 제공한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="연방의회가 있는 베를린 제국의회 의사당" loading="lazy" />
+<figcaption>독일 연방의회(Bundestag)가 자리한 베를린 제국의회 의사당.<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 통계
 
@@ -194,6 +205,11 @@ USCIS의 N-400(귀화 신청서) 처리 시간은 지방 사무소에 따라 5�
 
 **Usmanov v. Russia (사건번호 43936/18, 유럽인권재판소, 2020년 12월 22일):** 법원은 러시아 당국이 신청인이 허위 정보를 제공했다는 이유로 적절한 절차적 보장이나 비례성 평가 없이 귀화를 무효화한 데서 제8조 위반을 인정.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 인권 건물" loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권 건물.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### CJEU와 EU 시민권
 
 CJEU는 EU 시민권에 영향을 미치는 회원국의 국적 결정이 EU법에 종속된다는 판례법을 발전시켰다:
@@ -203,6 +219,11 @@ CJEU는 EU 시민권에 영향을 미치는 회원국의 국적 결정이 EU법�
 **Tjebbes (사건 C-221/17, 2019):** 장기 해외 거주에 따른 자동적 국적 상실은 개별적 비례성 심사를 허용하여야 함.
 
 **JY v. Wiener Landesregierung (사건 C-118/20, 2022):** 신청인이 종전 국적을 포기한 후 귀화가 거부되어 사실상 무국적과 EU 시민권 전망의 상실을 초래하는 경우 비례성 심사에 종속되어야 함.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크 키르히베르크에 있는 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU 장기 거주자
 

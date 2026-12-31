@@ -4,7 +4,8 @@ name: "강도: 관할권 간 비교"
 date: "2024-09-10"
 nationality: "글로벌"
 occupation: ["법률 분석", "형법", "비교법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robbery"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-11"
 ### 주요 원칙
 
 **반항 억압:** 한국 법원은 강도에 사용된 폭력 또는 위협이 피해자의 반항을 억압하기에 충분해야 한다고 요구한다. 대법원 판결 2004Do2389에서 법원은 폭행의 정도가 가해자와 피해자 간의 신체적 격차, 시간, 장소 등 전체적인 상황을 고려하여 객관적으로 평가되어야 한다고 명시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원." loading="lazy" />
+<figcaption>서울 서초동의 대법원.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **준강도 법리:** 제335조는 절도 완료 후 훔친 재산을 보유하거나, 체포에 저항하거나, 증거를 인멸하기 위해 폭력 또는 위협을 사용하는 도둑에게 강도 책임을 확장한다. 대법원은 2003Do3906에서 사용된 폭력이 기본 강도에 필요한 것과 동일한 임계치에 도달해야 한다고 판시하였다 — 단순히 도주하기 위한 밀침은 불충분하다.
 
@@ -121,6 +127,11 @@ Hobbs Act(18 U.S.C. Section 1951)는 "어떤 방식이나 정도로든 상거래
 
 연방대법원(Bundesgerichtshof)은 BGH 4 StR 558/11에서 강도 중 가스 권총의 사용이 제250조 제2항 제1호에 해당하려면 무기가 단순히 소지된 것이 아니라 폭력의 수단으로 사용되어야 한다고 명시하였다. BGH 3 StR 324/17에서 법원은 위험한 도구가 피해자의 신체적 완전성에 객관적 위험을 야기하는 방식으로 사용되어야 한다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="카를스루에의 독일 연방대법원(Bundesgerichtshof)." loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(Bundesgerichtshof).<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 유럽 체계
 
 ### 강도 관련 유럽인권협약 조항
@@ -139,6 +150,11 @@ Hobbs Act(18 U.S.C. Section 1951)는 "어떤 방식이나 정도로든 상거래
 ### 주요 판례
 
 **Delta v. France (1990):** 신청인은 재판에서 심문되지 않은 두 증인의 진술만을 근거로 강도 유죄판결을 받았다. 법원은 제6조 제1항 및 제3항(d)의 위반을 인정하며, 유죄판결의 근거가 되는 증인의 증언에 대해 피고측이 충분한 기회를 가지고 이의를 제기하고 심문할 수 있어야 한다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="개프겐 대 독일 사건을 판결한 유럽인권재판소 대재판부 법정." loading="lazy" />
+<figcaption>개프겐 대 독일 사건을 판결한 유럽인권재판소 대재판부 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Gafgen v. Germany (2010):** 유괴 및 살인 사건 이후 경찰이 피해자의 위치를 밝히도록 용의자에게 고문을 위협하였다. 법원은 심문 중 고문 위협이 제3조를 위반하였다고 판시하였으나, 오염된 증거에 의존하지 않는 한 독립적 증거에 기반한 후속 유죄판결은 제6조를 위반하지 않았다고 판단하였다.
 

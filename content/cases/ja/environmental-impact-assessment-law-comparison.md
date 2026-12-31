@@ -4,7 +4,8 @@ name: "環境影響評価：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["環境法", "行政法", "都市計画法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Saemangeum_seawall.JPG/1280px-Saemangeum_seawall.JPG"
+imageCredit: "Kussy, <a href=\"https://commons.wikimedia.org/wiki/File:Saemangeum_seawall.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en\">CC BY-SA 2.1 jp</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Environmental_impact_assessment"
 lastUpdated: "2026-03-11"
@@ -88,6 +89,11 @@ lastUpdated: "2026-03-11"
 
 **Robertson v. Methow Valley Citizens Council, 490 U.S. 332 (1989)：** 連邦最高裁判所は、NEPAは手続法であり、機関に環境上より望ましい代替案の採用を義務付けるものではなく――環境への影響を意思決定過程で考慮することのみを義務付けると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の米国連邦最高裁判所。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Calvert Cliffs' Coordinating Committee v. AEC, 449 F.2d 1109 (D.C. Cir. 1971)：** NEPAが機関に対して単に書類を作成するだけでなく環境影響を考慮する実質的義務を課すことを確立した先例的判決。
 
 ## ドイツ
@@ -120,6 +126,11 @@ UVPGパート3はSEA指令を実施し、重大な環境影響を及ぼす可能
 
 EU EIA指令は基本的な枠組みを確立している：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="ブリュッセルの欧州委員会本部ベルレモン・ビル。" loading="lazy" />
+<figcaption>ブリュッセルの欧州委員会本部ベルレモン・ビル。<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **附属書I事業：** 製油所、300MW（熱出力）を超える発電所、高速道路、空港、化学施設および廃棄物処分施設を含む大規模事業には義務的EIAが求められる。
 
 **附属書II事業：** 加盟国は、附属書III（事業の特性、立地の環境脆弱性、潜在的影響の特性）の基準を考慮し、スクリーニングを通じてEIAの要否を判断しなければならない。
@@ -148,6 +159,11 @@ EUは2005年に同条約を批准しており、その規定はEIA指令およ�
 
 **Kraaijeveld (C-72/95, 1996)：** 裁判所は、加盟国は潜在的な環境影響にかかわらず事業の全類型をEIAから免除するほど高いスクリーニング閾値を設定してはならないと判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Wells (C-201/02, 2004)：** 必要なEIAの不実施は事業の開発許可の停止または取消しにつながり得ることを確立した。
 
 **Commission v. Ireland (C-215/06, 2008)：** アイルランドは風力発電所および泥炭採掘事業をEIAスクリーニングに付さなかった組織的な不履行について条約違反と認定された。
@@ -155,6 +171,11 @@ EUは2005年に同条約を批准しており、その規定はEIA指令およ�
 ### ECHRとEIA
 
 **Hatton and Others v. United Kingdom (Application No. 36022/97, Grand Chamber, 2003)：** ヒースロー空港の夜間飛行騒音に関する事件であるが、大法廷は第8条が国に意思決定における環境影響の考慮を求めることを判示し、EIA手続の価値を暗黙的に支持した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の大法廷。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の大法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Taşkın and Others v. Turkey (Application No. 46117/99, 2004)：** 裁判所は、EIA手続において重大なリスクが特定されていたにもかかわらずトルコ当局が金鉱山の操業を許可した事案で第8条違反を認定し、EIA手続の存在が正当な期待を生じさせることを確立した。
 

@@ -4,7 +4,8 @@ name: "Anti-Corruption Institutions: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Anti-Corruption Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Komisi_Pemberantasan_Korupsi_-_panoramio.jpg/1280px-Komisi_Pemberantasan_Korupsi_-_panoramio.jpg"
+imageCredit: "musnahterinjak, <a href=\"https://commons.wikimedia.org/wiki/File:Komisi_Pemberantasan_Korupsi_-_panoramio.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anti-corruption"
 lastUpdated: "2026-03-17"
@@ -30,6 +31,11 @@ Anti-corruption institutions in the Global South have developed distinctive mode
 ### The CCDI-NSC System
 
 China's anti-corruption architecture is the product of the merger of Party discipline inspection and state supervisory functions, creating a unified system under CPC leadership.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Central_Commission_for_Discipline_Inspection_%2820230415142907%29.jpg/1280px-Central_Commission_for_Discipline_Inspection_%2820230415142907%29.jpg" alt="The offices of the Central Commission for Discipline Inspection and National Supervisory Commission in Beijing." loading="lazy" />
+<figcaption>The offices of the Central Commission for Discipline Inspection and National Supervisory Commission in Beijing.<span class="credit">N509FZ, <a href="https://commons.wikimedia.org/wiki/File:Central_Commission_for_Discipline_Inspection_(20230415142907).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Central Commission for Discipline Inspection (CCDI, 中央纪律检查委员会):** The CCDI, established in the CPC Constitution, exercises supervisory authority over CPC members (approximately 99 million as of 2024). The CCDI Secretary is a member of the Politburo Standing Committee (currently Li Xi, since 2022), ensuring that anti-corruption policy is made at the highest level of political authority. The CCDI's local counterparts (Discipline Inspection Commissions at provincial, prefectural, and county levels) exercise shuanggui (双规, later replaced by liuzhi, 留置) -- the power to detain and interrogate Party members suspected of discipline violations, initially without formal legal authority and later formalized through the Supervision Law.
 
@@ -79,6 +85,11 @@ Nigeria has established two primary anti-corruption agencies:
 
 **Economic and Financial Crimes Commission (EFCC):** Established by the Economic and Financial Crimes Commission (Establishment) Act, 2004, the EFCC investigates and prosecutes economic and financial crimes including money laundering, advance fee fraud, and corruption. The EFCC Chairman is appointed by the President and confirmed by the Senate. The EFCC's conviction record includes former state governors (Diepreye Alamieyeseigha, Bayelsa Governor, convicted 2007; Joshua Dariye, Plateau Governor, convicted 2018; Jolly Nyame, Taraba Governor, convicted 2018), though critics point to selective prosecution targeting political opponents of the incumbent administration.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Zondo_Commission_2019.png/1280px-Zondo_Commission_2019.png" alt="Deputy Chief Justice Raymond Zondo chairing the Judicial Commission of Inquiry into State Capture in 2019." loading="lazy" />
+<figcaption>Deputy Chief Justice Raymond Zondo chairing the Judicial Commission of Inquiry into State Capture in 2019.<span class="credit">eNCA (eNews Channel Africa), <a href="https://commons.wikimedia.org/wiki/File:Zondo_Commission_2019.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Independent Corrupt Practices and Other Related Offences Commission (ICPC):** Established by the Corrupt Practices and Other Related Offences Act, 2000, the ICPC has a broader anti-corruption mandate including investigation, prosecution, prevention, and public education. The ICPC focuses on public sector corruption, including contract fraud, misappropriation of public funds, and abuse of office.
 
 **Constitutional Provisions:** Section 15(5) directs the state to abolish all corrupt practices and abuse of power, while the Fifth Schedule (Code of Conduct for Public Officers) and the Code of Conduct Bureau and Tribunal (Sections 153(1)(a) and Part I of the Fifth Schedule) require public officers to declare their assets, prohibit the maintenance of foreign accounts (except for diplomats), and restrict outside employment. The controversy over Chief Justice Onnoghen's alleged failure to declare assets under the Code of Conduct was the ostensible basis for his 2019 suspension.
@@ -98,6 +109,11 @@ South Africa's anti-corruption framework was tested by the phenomenon of "state 
 ### Brazil: The MPF and Lava Jato
 
 Brazil's anti-corruption system is anchored by the constitutional independence of the Ministerio Publico (Public Ministry), which Article 127 of the 1988 Constitution describes as "a permanent institution, essential to the jurisdictional function of the State, responsible for the defense of the legal order, the democratic regime, and indisponible social and individual interests."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Entrega_de_malotes_na_31%C2%AA_fase_da_Opera%C3%A7%C3%A3o_Lava_Jato.jpg/1280px-Entrega_de_malotes_na_31%C2%AA_fase_da_Opera%C3%A7%C3%A3o_Lava_Jato.jpg" alt="Federal Police deliver seized material during the 31st phase of Brazil’s Operation Car Wash (Lava Jato) in 2016." loading="lazy" />
+<figcaption>Federal Police deliver seized material during the 31st phase of Brazil’s Operation Car Wash (Lava Jato) in 2016.<span class="credit">Rovena Rosa/Agência Brasil, <a href="https://commons.wikimedia.org/wiki/File:Entrega_de_malotes_na_31%C2%AA_fase_da_Opera%C3%A7%C3%A3o_Lava_Jato.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/br/deed.en">CC BY 3.0 br</a></span></figcaption>
+</figure>
 
 **Lava Jato (Car Wash, 2014-2021):** The largest anti-corruption investigation in Brazilian history began as a money laundering investigation at a gas station car wash in Curitiba, Parana, and expanded to reveal a massive corruption scheme centered on the state oil company Petrobras, involving political parties, construction companies, and senior government officials across multiple administrations. Key features:
 

@@ -4,7 +4,8 @@ name: "官方语言法：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["宪法", "文化法", "行政法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Hunminjeongeum_Haerye_03.jpg/1280px-Hunminjeongeum_Haerye_03.jpg"
+imageCredit: "Government of Joseon, <a href=\"https://commons.wikimedia.org/wiki/File:Hunminjeongeum_Haerye_03.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Official_language"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ lastUpdated: "2026-03-11"
 
 **Lau v. Nichols, 414 U.S. 563 (1974)：** 最高法院裁定，旧金山学区未能向华裔学生提供英语教学违反了1964年《民权法》第六章，确立了基于语言的歧视可能构成国籍来源歧视的原则。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="位于华盛顿特区的美国联邦最高法院大楼" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦最高法院大楼。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Meyer v. Nebraska, 262 U.S. 390 (1923)：** 法院推翻了内布拉斯加州禁止向八年级以下儿童教授外语的法规，认为第十四修正案的自由条款保护学习和教授外语的权利。
 
 **Yniguez v. Arizonans for Official English, 520 U.S. 43 (1997)：** 最高法院以案件无实际争议为由撤销了第九巡回上诉法院推翻亚利桑那州英语官方语言修正案违反第一修正案的裁决。官方英语法是否违反第一修正案的实体性宪法问题仍未解决。
@@ -81,6 +87,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国通过法规而非《基本法》将德语指定为行政语言，同时为被承认的少数民族语言提供了显著保护。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b1/Bautzen_Ortsschild.jpg" alt="萨克森州包岑(Budyšin)的德语—索布语双语地名牌" loading="lazy" />
+<figcaption>萨克森州包岑(Budyšin)的德语—索布语双语地名牌。<span class="credit">Frank Weiner (Knarf-bz), <a href="https://commons.wikimedia.org/wiki/File:Bautzen_Ortsschild.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **《行政程序法》（VwVfG）第23(1)条：** "官方语言为德语"（Die Amtssprache ist Deutsch）。该条款适用于所有联邦行政程序。各联邦州行政程序法中有相应规定。
 
@@ -109,6 +120,11 @@ lastUpdated: "2026-03-11"
 
 **《欧盟运作条约》第342条：** 授权欧盟理事会确定欧盟机构语言使用规则。1958年第1号条例（经修正）确立了与成员国官方语言相对应的24种欧盟官方和工作语言。所有欧盟立法须以全部24种官方语言公布，公民有权以任何官方语言与欧盟机构通信并获得回复。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Interpreting_booth_European_Parliament_Brussels_06.jpg/1280px-Interpreting_booth_European_Parliament_Brussels_06.jpg" alt="欧洲议会的同传译员间,辩论会被同传为欧盟全部24种官方语言" loading="lazy" />
+<figcaption>欧洲议会的同传译员间,辩论会被同传为欧盟全部24种官方语言。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Interpreting_booth_European_Parliament_Brussels_06.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **欧盟多语主义政策：** 欧盟委员会《多语主义通讯》（COM(2008) 566）确立了"母语加二"原则，建议所有欧盟公民至少学习母语以外的两种语言。
 
 ### 《欧洲区域或少数民族语言宪章》（ECRML，1992年）
@@ -124,6 +140,11 @@ FCNM于1998年2月1日生效，包含语言权利条款。第10条保障在私�
 ### 欧洲人权法院
 
 **比利时语言案（申请号 1474/62等，1968年7月23日判决）：** 这一早期的欧洲人权法院标志性案例处理了比利时的教育语言问题。法院认为，第一号议定书第2条（受教育权）不要求各国以任何特定语言提供教育，但禁止基于语言理由歧视性地拒绝获取现有教育设施。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Catan and Others v. Moldova and Russia（申请号 43370/04、8252/05、18454/06，大审判庭2012年10月19日判决）：** 法院认定违反了第一号议定书第2条，因为摩尔多瓦德涅斯特河沿岸地区当局强迫拉丁文字罗马尼亚语学校改用西里尔文字，认为受教育权包括教学语言。
 

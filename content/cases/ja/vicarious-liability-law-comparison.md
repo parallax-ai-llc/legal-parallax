@@ -4,7 +4,8 @@ name: "使用者責任：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["不法行為法", "雇用法", "企業責任"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/The_Earl_Warren_Building_and_Courthouse.jpg/1280px-The_Earl_Warren_Building_and_Courthouse.jpg"
+imageCredit: "Marincyclist, <a href=\"https://commons.wikimedia.org/wiki/File:The_Earl_Warren_Building_and_Courthouse.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vicarious_liability"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の使用者責任制度は民法（민법）第756条に法典化されており、同条は次のように規定する：「他人を使用してある事務に従事させた者は、被用者がその事務執行に関して第三者に加えた損害を賠償する責任を負う」（타인을 사용하여 어느 사무에 종사하게 한 자는 피용자가 그 사무집행에 관하여 제3자에게 가한 손해를 배상할 책임이 있다）。使用者は、被用者の選任および監督において相当の注意を尽くしたこと、またはその注意を尽くしても損害が生じたであろうことを証明することにより、責任を免れることができる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの韓国大法院庁舎" loading="lazy" />
+<figcaption>判例により民法第756条の使用者免責の抗弁をほぼ認めてこなかった韓国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 事実上の厳格責任
 
@@ -77,6 +83,11 @@ lastUpdated: "2026-03-11"
 
 ドイツの使用者責任の枠組みは、BGB第831条の免責の抗弁により韓国および米国のものよりも著しく制限的であり、広範な判例法による補完がなされてきた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/BGH_-_Palais_1.JPG/1280px-BGH_-_Palais_1.JPG" alt="カールスルーエのドイツ連邦通常裁判所(BGH)" loading="lazy" />
+<figcaption>BGB第831条の欠缺を補うため組織過失の法理を発展させたカールスルーエの連邦通常裁判所。<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_1.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### BGB第831条――推定過失
 
 第831条第1項は次のように規定する：「他人を事務に任命した者は、その他の者が事務の遂行に際して第三者に違法に加えた損害を賠償する義務を負う」（Wer einen anderen zu einer Verrichtung bestellt, ist zum Ersatz des Schadens verpflichtet, den der andere in Ausführung der Verrichtung einem Dritten widerrechtlich zufügt）。ただし、第2文は免責の抗弁を規定しており、依頼者が被用者の選任および適宜の監督において相当の注意を尽くしたこと、または相当の注意を尽くしても損害が発生したであろうことを証明した場合、責任は免除される。
@@ -109,6 +120,11 @@ lastUpdated: "2026-03-11"
 ### 欧州人権裁判所
 
 ECHRは国の使用者責任に関する広範な判例法を発展させ、積極的義務の法理の下で、国がその機関の行為について責任を負うと判示してきた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の大法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **McCann and Others v. United Kingdom (Application No. 18984/91, Grand Chamber Judgment of September 27, 1995)：** 裁判所は、ジブラルタルでSAS隊員によって殺害された3名のIRAメンバーの死亡について第2条に基づき英国の責任を認め、国がその治安機関による致死力の行使について使用者責任を負うことを確立した。
 

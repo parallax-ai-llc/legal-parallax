@@ -4,7 +4,8 @@ name: "宗教服饰规制：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["宗教法", "人权", "反歧视"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg"
+imageCredit: "Asmodea Oaktree, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Religious_clothing"
 lastUpdated: "2026-03-11"
@@ -90,6 +91,11 @@ lastUpdated: "2026-03-11"
 | Groff v. DeJoy | 2023 | 提高了宗教便利的不当困难标准 |
 | Holt v. Hobbs | 2015 | RLUIPA要求监狱为穆斯林囚犯的短胡须提供便利 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="作出平等就业机会委员会诉Abercrombie &amp; Fitch案（2015年）判决的美国联邦最高法院。" loading="lazy" />
+<figcaption>作出平等就业机会委员会诉Abercrombie &amp; Fitch案（2015年）判决的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -101,6 +107,11 @@ lastUpdated: "2026-03-11"
 ### 第一次头巾裁决——BVerfGE 108, 282（2003年，Ludin案）
 
 费蕾什塔·卢丁，一名德裔阿富汗教师，因佩戴伊斯兰头巾而被拒绝进入巴登-符腾堡州公务员体系。联邦宪法法院以5比3裁定拒绝侵犯了她基本法第4条下的权利，因为限制缺乏法律依据。法院裁定限制公立学校教师的宗教服饰需要具体的立法基础（Gesetzesvorbehalt），不能仅凭行政命令施加。但法院未排除州议会制定此类限制的可能性。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Bundesarchiv_B_145_Bild-F083314-0010%2C_Karlsruhe%2C_Bundesverfassungsgericht%2C_II._Senat.jpg" alt="作出第一次头巾案裁判的联邦宪法法院第二庭。" loading="lazy" />
+<figcaption>作出第一次头巾案裁判的联邦宪法法院第二庭。<span class="credit">Bundesarchiv, B 145 Bild-F083314-0010 / Lothar Schaack, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F083314-0010,_Karlsruhe,_Bundesverfassungsgericht,_II._Senat.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 ### 各州头巾法
 
@@ -130,11 +141,21 @@ lastUpdated: "2026-03-11"
 
 **联邦劳动法院（BAG），2020年8月27日裁决（8 AZR 62/19）：** 在CJEU关于Achbita和WABE案（见下文）裁决之后，联邦劳动法院裁定私营雇主禁止佩戴醒目宗教符号的着装规范，如果雇主追求政治、哲学和宗教中立政策且该政策始终一贯适用，则可作为正当的职业要求获得辩护。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Bundesarbeitsgericht_DSC_3338_b.jpg/1280px-Bundesarbeitsgericht_DSC_3338_b.jpg" alt="位于埃尔福特的联邦劳动法院（Bundesarbeitsgericht）。" loading="lazy" />
+<figcaption>位于埃尔福特的联邦劳动法院（Bundesarbeitsgericht）。<span class="credit">Alupus, <a href="https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht_DSC_3338_b.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR / 欧盟
 
 ### ECHR判例法
 
 欧洲人权法院在多项案件中处理了宗教服饰问题，通常给予各国广泛的裁量余地。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="欧洲人权法院大审判庭。" loading="lazy" />
+<figcaption>欧洲人权法院大审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Dahlab v. Switzerland（申请号42393/98，可受理性裁定，2001年2月15日）：** 法院宣布一名被禁止在教学中佩戴伊斯兰头巾的瑞士小学教师的投诉不可受理。法院认为瑞士的限制追求保护他人权利和公共秩序的合法目的，指出教师佩戴头巾对幼童可能产生的"劝诱效果"。
 
@@ -151,6 +172,11 @@ lastUpdated: "2026-03-11"
 ### CJEU——工作场所宗教服饰
 
 **Case C-157/15, Achbita v. G4S（CJEU，大审判庭，2017年3月14日）：** CJEU裁定私营雇主禁止佩戴任何可见政治、哲学或宗教标识的内部规则不构成Directive 2000/78/EC下的直接歧视。但此类规则如果使特定宗教人士处于特别不利地位，则可能构成间接歧视，须以合法目的（追求中立）客观正当化并以适当手段实施。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Sign_in_front_of_the_CJEU_complex_March_2023.png" alt="位于卢森堡的欧盟法院。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。<span class="credit">Luxofluxo, <a href="https://commons.wikimedia.org/wiki/File:Sign_in_front_of_the_CJEU_complex_March_2023.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **合并案件C-804/18和C-341/19, IX v. WABE和MH Müller Handel（CJEU，大审判庭，2021年7月15日）：** CJEU完善了Achbita框架，裁定：（1）雇主禁止醒目大型标识的规定可能构成须经正当化的间接歧视；（2）雇主须证明参照客户期望或不利后果而确立的真正需要；（3）禁止醒目的大型政治、哲学或宗教信仰标识的禁令可获得正当化；但（4）保护宗教自由的国内宪法条款可在比例性分析中予以考虑。
 

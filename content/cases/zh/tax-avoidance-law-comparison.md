@@ -4,7 +4,8 @@ name: "避税：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["税法", "反避税监管", "财政政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/0/02/Ugland_House.jpg"
+imageCredit: "Legis, <a href=\"https://commons.wikimedia.org/wiki/File:Ugland_House.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tax_avoidance"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的反避税框架以《国税基本法》（국세기본법）第14条编纂的实质重于形式原则（실질과세 원칙）为中心。该规定指出，如果交易的名义形式与其经济实质不同，应根据实质而非形式征税。韩国最高法院将该规定解释为韩国的GAAR，将其用于重新定性为避税而构造的交易。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service(NTS).jpg/1280px-South_Korea_National_Tax_Service(NTS).jpg" alt="世宗市的韩国国税厅总部" loading="lazy" />
+<figcaption>世宗市的韩国国税厅总部<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 具体反避税措施
 
@@ -96,6 +102,11 @@ BFH在适用AO第42条时确立了几个关键原则：
 - 安排的"ungewöhnlich"（不寻常）性质是滥用的关键指标。
 - 合法的税务规划仍然允许；只有"不适当"的安排和产生"非预期"税收优惠的安排才被捕捉。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Bundesfinanzhof_M%C3%BCnchen_1.jpg/1280px-Bundesfinanzhof_M%C3%BCnchen_1.jpg" alt="慕尼黑的德国联邦财政法院" loading="lazy" />
+<figcaption>确立《税收通则》第42条适用原则的慕尼黑联邦财政法院。<span class="credit">Ricardalovesmonuments, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_M%C3%BCnchen_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 具体反避税规定
 
 **CFC规则（Hinzurechnungsbesteuerung）：** AStG第7-14条将低税司法管辖区受控外国公司的被动收入（有效税率低于25%）归属于德国股东。2022年AStG改革将CFC门槛从三分之一收入为低税被动收入降低到任何低税被动收入。
@@ -137,6 +148,11 @@ BFH在适用AO第42条时确立了几个关键原则：
 ### 欧洲法院权利滥用原则
 
 **Cadbury Schweppes（C-196/04, 2006）：** 法院认定，CFC立法只有在针对不反映经济现实的"完全人为安排"时才符合设立自由。真正的经济活动，即使是出于税收动机，也受到欧盟基本自由的保护。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="卢森堡的欧盟法院" loading="lazy" />
+<figcaption>审理吉百利史威士案和丹麦受益所有人案的欧盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **丹麦受益所有人案（合并案C-116/16和C-117/16, 2019）：** 法院认定，禁止权利滥用是欧盟法的一般原则，允许成员国在收款人是没有真正经济实质的导管实体的情况下拒绝《母子公司指令》和《利息和特许权使用费指令》下的预扣税豁免。
 

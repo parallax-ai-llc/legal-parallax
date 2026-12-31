@@ -4,7 +4,8 @@ name: "보험계약법: 관할권 간 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "보험법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/London_-_The_Lloyd%27s_building_%2832443440187%29.jpg/1280px-London_-_The_Lloyd%27s_building_%2832443440187%29.jpg"
+imageCredit: "Fred Romero from Paris, France, <a href=\"https://commons.wikimedia.org/wiki/File:London_-_The_Lloyd%27s_building_(32443440187).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Insurance_law"
 lastUpdated: "2026-03-16"
@@ -59,6 +60,11 @@ lastUpdated: "2026-03-16"
 **대법원 2015다243347 판결(2018):** 대법원은 보험사기 사건에서의 입증책임을 명확히 하면서, 보험자가 제659조에 따른 고의적 손해 유발의 최종 입증책임을 부담하지만, 피보험자의 시기, 정황 및 재정적 동기 등 정황 증거가 증거적 부담을 전환시키는 일응의 입증(prima facie)을 구성할 수 있다고 판시하였다.
 
 **대법원 2019다292530 판결(2021):** 대법원은 자동차보험에서의 대위권을 다루면서, 제682조에 따른 보험자의 대위권이 자동차손해배상 보장법에 따른 무보험 운전자에 대한 청구권을 포함한다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동 대법원" loading="lazy" />
+<figcaption>보험자의 약관 설명의무의 범위에 관한 판례를 형성해 온 대법원.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 소비자 보호
 
@@ -133,6 +139,11 @@ lastUpdated: "2026-03-16"
 ### 규제 체계(VAG 및 Solvency II)
 
 보험감독법(Versicherungsaufsichtsgesetz, VAG)은 Solvency II 지침(2009/138/EC)을 독일법에 이행한다. 연방금융감독청(Bundesanstalt für Finanzdienstleistungsaufsicht, BaFin)이 인가, 지속적 지급여력 감시, 지배구조 요건, 자체위험 및 지급여력 평가(ORSA)를 포함한 건전성 감독을 수행한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Frankfurt%2C_Bafin.JPG/1280px-Frankfurt%2C_Bafin.JPG" alt="프랑크푸르트의 독일 연방금융감독청(BaFin)" loading="lazy" />
+<figcaption>보험감독법(VAG)과 솔벤시 II에 따라 독일 보험회사를 건전성 감독하는 연방금융감독청(BaFin).<span class="credit">Karsten11, <a href="https://commons.wikimedia.org/wiki/File:Frankfurt,_Bafin.JPG">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Solvency II 3대 축:** 제1축(양적 요건: 지급여력자본요구액(SCR) 및 최소자본요구액(MCR)); 제2축(질적 요건: 지배구조, 위험관리, ORSA); 제3축(보고 및 공시 요건).
 

@@ -4,7 +4,8 @@ name: "공소시효: 관할권 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["형사소송", "민사소송", "헌법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/7/70/Wooden_hourglass_3.jpg"
+imageCredit: "User:S Sepp, <a href=\"https://commons.wikimedia.org/wiki/File:Wooden_hourglass_3.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Statute_of_limitations"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-11"
 
 중요한 추가 규칙으로, 기소 후 25년이 경과한 범죄는 공소시효가 완성된 것으로 간주된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="서울 여의도의 국회의사당. 국회는 2015년 사형에 해당하는 살인죄의 공소시효를 폐지했다." loading="lazy" />
+<figcaption>서울 여의도의 국회의사당. 국회는 2015년 사형에 해당하는 살인죄의 공소시효를 폐지했다.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 2015년 살인에 대한 폐지
 
 국회는 2015년 7월 24일 거의 만장일치로 살인에 대한 25년 공소시효를 폐지하는 개정안을 통과시켰다. 이는 2007년 12월 시효를 15년에서 25년으로 연장한 데 이은 것이다. 이 개정은 특히 1986년부터 1991년 사이에 최소 10명의 여성이 강간·살해된 화성 연쇄 살인 사건(화성 연쇄 살인 사건)과 관련하여 지속적인 국민적 요구에 의해 추동되었다. 마지막 범죄의 공소시효는 2006년 4월에 만료되었다.
@@ -77,6 +83,11 @@ lastUpdated: "2026-03-11"
 ### 연방 형사 공소시효
 
 일반 연방 공소시효는 비사형 범죄에 대해 18 U.S.C. § 3282에 따라 5년이다. 사형 범죄는 18 U.S.C. § 3281에 따라 시효가 없다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사. Stogner v. California(2003)는 공소시효가 이미 만료된 범죄의 기소를 되살리는 것을 금지했다." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사. Stogner v. California(2003)는 공소시효가 이미 만료된 범죄의 기소를 되살리는 것을 금지했다.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 | 범죄 유형 | 시효 기간 | 법적 근거 |
 |----------|----------|----------|
@@ -140,6 +151,11 @@ lastUpdated: "2026-03-11"
 
 이 폐지는 살인(Mord)에만 적용되며, 과실치사(Totschlag)나 기타 범죄에는 적용되지 않는다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Bundesarchiv_B_145_Bild-F091457-0002%2C_Bundestag%2C_Plenarsaal_w%C3%A4hrend_Sitzung.jpg" alt="본에서 회의 중인 연방의회. 1979년 살인죄 공소시효를 폐지해 나치 범죄를 계속 처벌할 수 있게 했다." loading="lazy" />
+<figcaption>본에서 회의 중인 연방의회. 1979년 살인죄 공소시효를 폐지해 나치 범죄를 계속 처벌할 수 있게 했다.<span class="credit">Munker, Georg, <a href="https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F091457-0002,_Bundestag,_Plenarsaal_w%C3%A4hrend_Sitzung.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 ### 절대적 시효 기간 (Absolute Verjährung)
 
 살인 이외의 범죄에 대해 § 78c(3) StGB는 표준 시효 기간의 2배에 해당하는 절대적 최대 시효 기간을 부과한다. 이 절대적 기간이 만료되면 중단 또는 정지에 관계없이 기소가 차단된다. 예를 들어, 5년 시효 기간이 있는 범죄는 10년의 절대적 상한을 가진다.
@@ -177,6 +193,11 @@ lastUpdated: "2026-03-11"
 유럽인권협약은 구체적인 시효 기간을 규정하지 않는다. 대신 유럽인권재판소는 국내 공소시효를 협약의 기본권 보장, 특히 다음에 비추어 평가한다:
 
 **제6조 제1항 -- 법원 접근권:** 재판소는 공소시효가 정당한 목적(법적 확실성, 피고인 보호, 증거 보존)을 가진다고 인정하지만 시효 기간이 법원 접근권의 본질 자체를 침해해서는 안 된다고 판시한다. 불비례적으로 짧거나 청구인이 합리적으로 소송 원인을 알 수 있기 전에 기산되기 시작하는 시효 기간은 제6조를 위반할 수 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="유럽인권재판소 법정. Stubbings v. UK(1996)는 제소기간 제한을 재판청구권의 정당한 제한으로 인정했다." loading="lazy" />
+<figcaption>유럽인권재판소 법정. Stubbings v. UK(1996)는 제소기간 제한을 재판청구권의 정당한 제한으로 인정했다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **제2조 -- 생명권 (절차적 의무):** 국가는 사망을 효과적으로 수사할 절차적 의무를 부담한다. 재판소는 수사가 부적절하였던 경우 국내 공소시효가 국가를 이 의무에서 면제할 수 없다고 판시하였다.
 

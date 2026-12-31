@@ -4,7 +4,8 @@ name: "Transferts de sportifs : Analyse juridique comparee"
 date: "2026-03-11"
 nationality: "Comparatif"
 occupation: ["Sports Law", "Labor Law", "Contract Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/FIFA-Headquarter.jpg/1280px-FIFA-Headquarter.jpg"
+imageCredit: "MCaviglia digimen.ch, <a href=\"https://commons.wikimedia.org/wiki/File:FIFA-Headquarter.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Transfer_(association_football)"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ Korean labor law, particularly the Labor Standards Act (근로기준법), applie
 
 The United States operates a fundamentally different athlete transfer system from the rest of the world, built on collective bargaining rather than governing body regulations.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1a/Curt_Flood_1957.png" alt="Curt Flood en 1957 ; sa contestation de la clause de réserve du baseball a abouti devant la Cour suprême avec Flood v. Kuhn (1972)." loading="lazy" />
+<figcaption>Curt Flood en 1957 ; sa contestation de la clause de réserve du baseball a abouti devant la Cour suprême avec Flood v. Kuhn (1972).<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Curt_Flood_1957.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Collective Bargaining Agreements (CBAs):** Player movement rules in all four major leagues are negotiated between the league (management) and the players' union (labor) through collective bargaining:
 
 | League | Key Movement Provisions |
@@ -90,6 +96,11 @@ Unlike international football's transfer fee system, U.S. sports use a "trade" s
 ### Cadre juridique
 
 German professional football operates within the FIFA/UEFA regulatory framework, substantially shaped by EU law following the Bosman ruling.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Signal_iduna_park_stadium_dortmund_2.jpg/1280px-Signal_iduna_park_stadium_dortmund_2.jpg" alt="Le Signal Iduna Park à Dortmund ; selon la règle du 50+1 de la Bundesliga, les associations de membres conservent la majorité des voix dans leurs clubs." loading="lazy" />
+<figcaption>Le Signal Iduna Park à Dortmund ; selon la règle du 50+1 de la Bundesliga, les associations de membres conservent la majorité des voix dans leurs clubs.<span class="credit">Arne Müseler / www.arne-mueseler.com, <a href="https://commons.wikimedia.org/wiki/File:Signal_iduna_park_stadium_dortmund_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 **DFB (Deutscher Fußball-Bund) Regulations:** The DFB's Spielordnung (playing regulations) and Lizenzierungsordnung (licensing regulations) implement FIFA and UEFA rules at the national level, governing player registration, transfer procedures, and eligibility requirements.
 
@@ -123,6 +134,11 @@ FIFA's RSTP establish the global framework for football transfers:
 - **Training compensation:** Articles 20-21 establish compensation for youth development
 - **International Transfer Certificate (ITC):** Required for all international transfers
 - **FIFA Football Tribunal:** Reformed dispute resolution body replacing the DRC and PSC
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="La Cour de justice de l’Union européenne à Luxembourg." loading="lazy" />
+<figcaption>La Cour de justice de l’Union européenne à Luxembourg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### CJEU Landmark Cases
 

@@ -4,7 +4,8 @@ name: "搜查与扣押：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑事诉讼", "宪法", "隐私法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/National_Archives_of_the_United_States_-_Bill_of_Rights.jpg/1280px-National_Archives_of_the_United_States_-_Bill_of_Rights.jpg"
+imageCredit: "Runner1928, <a href=\"https://commons.wikimedia.org/wiki/File:National_Archives_of_the_United_States_-_Bill_of_Rights.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Search_and_seizure"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 **宪法第12条第3款：** "逮捕、拘留、扣押或搜查时，须出示检察官申请、经正当程序由法官签发的令状。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Seoul_Central_District_Prosecutors%27_Office_2026.jpg/1280px-Seoul_Central_District_Prosecutors%27_Office_2026.jpg" alt="首尔中央地方检察厅。韩国的搜查扣押须持检察官申请的令状。" loading="lazy" />
+<figcaption>首尔中央地方检察厅。韩国的搜查扣押须持检察官申请的令状。<span class="credit">Endearing9721, <a href="https://commons.wikimedia.org/wiki/File:Seoul_Central_District_Prosecutors%27_Office_2026.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 **宪法第16条：** "所有国民的住所自由不受侵犯。对住所进行搜查或扣押时，须出示检察官申请、由法官签发的令状。"
 
@@ -71,6 +77,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 **第四修正案：** "人民的人身、住宅、文件和财物不受不合理搜查和扣押的权利不得侵犯；除依据合理理由，经宣誓或确认，并具体描述搜查地点及被扣押的人或物外，不得签发令状。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="华盛顿特区的美国联邦最高法院大楼。Katz案(1967年)、Riley案(2014年)和Carpenter案(2018年)将第四修正案的保护扩展到通话、手机和位置数据。" loading="lazy" />
+<figcaption>华盛顿特区的美国联邦最高法院大楼。Katz案(1967年)、Riley案(2014年)和Carpenter案(2018年)将第四修正案的保护扩展到通话、手机和位置数据。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 关键最高法院判决
 
@@ -113,6 +124,11 @@ lastUpdated: "2026-03-11"
 
 "（1）住宅不可侵犯。（2）搜查仅可由法官授权，或在情况紧迫时由法律规定的其他机关授权，且仅可按照法律规定的方式进行。"
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院。其关于在线搜查和数据留存的裁决为数字监控设定了界限。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院。其关于在线搜查和数据留存的裁决为数字监控设定了界限。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 《刑事诉讼法》搜查和扣押规定
 
 | 条款 | 内容 |
@@ -152,6 +168,11 @@ lastUpdated: "2026-03-11"
 ### 关键欧洲人权法院判决
 
 **Funke v. France（Application No. 10828/84，1993年）：** 法院认定违反了第8条，因为法国海关人员仅凭行政授权而非司法令状搜查了申请人的住所。法院强调，对私人场所的搜查需要有效的司法监督。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧洲人权法院的审判庭。Big Brother Watch v. UK案(2021年)依据第8条审查了大规模截听。" loading="lazy" />
+<figcaption>欧洲人权法院的审判庭。Big Brother Watch v. UK案(2021年)依据第8条审查了大规模截听。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Iliya Stefanov v. Bulgaria（Application No. 65755/01，2008年）：** 法院认定对律师事务所的搜查违反了第8条，因为该搜查未受到保护律师执业特权的充分司法监督和程序保障。
 

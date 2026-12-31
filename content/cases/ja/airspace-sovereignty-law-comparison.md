@@ -4,7 +4,8 @@ name: "領空主権：各法域間の比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "航空宇宙法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/JADIZ_and_CADIZ_and_KADIZ_in_East_China_Sea.jpg/1280px-JADIZ_and_CADIZ_and_KADIZ_in_East_China_Sea.jpg"
+imageCredit: "Maximilian Dörrbecker ( Chumwa ), <a href=\"https://commons.wikimedia.org/wiki/File:JADIZ_and_CADIZ_and_KADIZ_in_East_China_Sea.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Airspace"
 lastUpdated: "2026-03-16"
@@ -64,6 +65,11 @@ KADIZ（방공식별구역）は朝鮮戦争中の1951年に米太平洋空軍�
 
 米国は連邦航空法（49 U.S.C. Section 40103）に基づき自国の領空に対する主権を行使しており、同条項は「合衆国政府は合衆国の空域に対する排他的主権を有する」と規定している。FAAは世界最大かつ最も複雑な航空管制システムである国家空域システム（NAS）を管理し、毎日45,000便以上に対応している。軍の空域管理は国防総省および航空宇宙警戒・管制を担当する米加二国間組織である北米航空宇宙防衛司令部（NORAD）を通じて調整されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Mig-29s_intercepeted_by_F-15s_-_DF-ST-90-05759.jpg/1280px-Mig-29s_intercepeted_by_F-15s_-_DF-ST-90-05759.jpg" alt="1990年、ソ連のMiG-29に随伴する米空軍F-15。識別圏に進入した航空機には要撃が標準的な対応となる。" loading="lazy" />
+<figcaption>1990年、ソ連のMiG-29に随伴する米空軍F-15。識別圏に進入した航空機には要撃が標準的な対応となる。<span class="credit">Staff Sgt. Kevin L. Bishop, <a href="https://commons.wikimedia.org/wiki/File:Mig-29s_intercepeted_by_F-15s_-_DF-ST-90-05759.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 防空識別圏（ADIZ）
 
 米国は冷戦期の1950年に、米国領土に接近する潜在的な敵対航空機の早期警戒を提供するため、最初の近代的ADIZ制度を確立した。現在14 C.F.R. Part 99に法典化されている米国ADIZは、米国の領空に進入しようとするすべての航空機に対し、飛行計画の提出、位置の報告、および身元確認を義務づけている。9月11日のテロ攻撃後に設定されたワシントンD.C.特別飛行規則区域（SFRA）は、ロナルド・レーガン・ワシントン・ナショナル空港から30海里の範囲内において、強化された身元確認および許可要件を課している。
@@ -98,6 +104,11 @@ FAAは14 C.F.R. Part 107（小型無人航空機規則、2016年8月29日発効�
 ### 法的枠組み
 
 ドイツの領空主権はEU航空規制およびNATO統合防空の枠組みの中で行使されている。航空法（Luftverkehrsgesetz, LuftVG）が領空主権と管理の国内法的基盤を提供している。航空保安法（Luftsicherheitsgesetz, LuftSiG、2005年）は、不審な航空機に対する武力行使の論議を呼んだ権限を含む航空保安措置に対処している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="カールスルーエのドイツ連邦憲法裁判所の図書館と法廷。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所の図書館と法廷。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ドイツ空域における航空管制業務はDFS Deutsche Flugsicherung GmbHによって提供されている。これは1993年にドイツの管制の法人化の一環として設立された連邦所有の会社である。軍の航空管制は別個であるが、ラムシュタイン空軍基地のNATO航空司令部を通じて調整されている。
 
@@ -134,6 +145,11 @@ SESの枠組みは空域の柔軟な使用（FUA）の概念を組み込んで�
 ### EU単一欧州空域
 
 単一欧州空域（SES）イニシアティブは、主権国家間で空域管理を調和させる最も野心的な試みを代表している。SESの枠組みは四つの基本規則で構成されている：枠組み規則(EC) 549/2004、サービス提供規則(EC) 550/2004、空域規則(EC) 551/2004、および相互運用性規則(EC) 552/2004であり、SES II（Regulation (EC) 1070/2009）により改正されている。SES ATM Research（SESAR）プログラムは近代化された欧州航空管制の技術的基盤を開発している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所（人権宮）。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所（人権宮）。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 野心的な目標にもかかわらず、SESは加盟国の空域に対する主権の移譲への消極性によって妨げられてきた。欧州委員会は2013年にSES2+改革を提案し、2020年に修正提案を行い、Eurocontrolの役割の強化、EUレベルのパフォーマンス審査機関の設置、および越境空域管理のインセンティブを目指している。軍の空域主権は依然として敏感な問題であり、加盟国は軍用航空運用に対する完全な管制を維持している。
 

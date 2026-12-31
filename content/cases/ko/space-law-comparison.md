@@ -4,7 +4,8 @@ name: "우주법: 관할권별 비교"
 date: "2025-02-25"
 nationality: "국제"
 occupation: ["법률 분석", "형사법", "비교법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Signing_Outer_Space_Treaty.jpg"
+imageCredit: "ITU, <a href=\"https://commons.wikimedia.org/wiki/File:Signing_Outer_Space_Treaty.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Space_law"
 lastUpdated: "2026-03-11"
@@ -19,6 +20,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 우주법 체계는 자체 발사 능력을 개발하고 상업 우주 부문을 확대함에 따라 빠르게 발전했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/KSLV-II_replica.jpg" alt="한국항공우주연구원이 개발한 누리호(KSLV-II) 모형." loading="lazy" />
+<figcaption>한국항공우주연구원이 개발한 누리호(KSLV-II) 모형.<span class="credit">ImpMK, <a href="https://commons.wikimedia.org/wiki/File:KSLV-II_replica.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 | 법률 | 목적 | 주요 규정 |
 |------|------|-----------|
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-11"
 ### 연방 체계
 
 미국은 세계에서 가장 포괄적이고 오래된 상업우주 규제 체계를 보유하며, 다수의 연방기관이 관할권을 공유한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Artemis_accords_with_Germany.jpg/1280px-Artemis_accords_with_Germany.jpg" alt="2023년 미국 주도의 아르테미스 약정에 서명하는 독일." loading="lazy" />
+<figcaption>2023년 미국 주도의 아르테미스 약정에 서명하는 독일.<span class="credit">NASA, <a href="https://commons.wikimedia.org/wiki/File:Artemis_accords_with_Germany.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 | 법률 / 권한 | 인용 | 목적 |
 |-------------|------|------|
@@ -112,6 +123,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일은 현재 포괄적인 국내 우주법이 없으나 우주법(Weltraumgesetz, WRG)을 개발하는 과정에 있다. 우주 활동은 기존 법률과 국제적 의무의 조합을 통해 규제된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/DLR_01_Vorstandsgeb%C3%A4ude_CCBY4.0.jpg/1280px-DLR_01_Vorstandsgeb%C3%A4ude_CCBY4.0.jpg" alt="쾰른의 독일항공우주센터(DLR) 본부." loading="lazy" />
+<figcaption>쾰른의 독일항공우주센터(DLR) 본부.<span class="credit">Own work, <a href="https://commons.wikimedia.org/wiki/File:DLR_01_Vorstandsgeb%C3%A4ude_CCBY4.0.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 | 법적 근거 | 관련성 |
 |-----------|--------|
@@ -187,6 +203,11 @@ ECHR 판례 중 우주법을 직접 다룬 것은 없으나, 여러 결정이 �
 | **IRIS2** | 복원력, 상호연결, 보안 위성군 | 2023년 승인; 보안 연결 인프라 |
 
 **EU 회원국의 우주조약 의무:** 27개 EU 회원국 모두 우주조약의 당사국이다. 제6조는 각 국가가 비정부 단체의 우주 활동을 인가하고 지속적으로 감독할 것을 요구한다. 독일을 포함하여 WRG 제정 전인 여러 회원국에서 국내 우주 법률의 부재가 이행 공백으로 확인되었다. 포괄적 국내 우주법을 가진 국가로는 프랑스(우주운용법, 2008), 영국(우주산업법, 2018), 네덜란드(우주활동법, 2007)가 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/71/Ariane_6_on_pad.jpg" alt="발사대에 선 유럽우주국(ESA)의 아리안 6 로켓." loading="lazy" />
+<figcaption>발사대에 선 유럽우주국(ESA)의 아리안 6 로켓.<span class="credit">ESA, <a href="https://commons.wikimedia.org/wiki/File:Ariane_6_on_pad.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en">CC BY-SA 3.0 igo</a></span></figcaption>
+</figure>
 
 **유럽우주기구 (ESA):** EU 기관은 아니나 ESA는 재정기본파트너십협정(FFPA)에 따라 EU와 긴밀히 협력한다. 22개 ESA 회원국(모두 EU 회원국은 아님)은 지리적 환원 원칙에 따른 선택적 프로그램에 참여한다. ESA의 배상은 ESA 협약과 발사서비스 제공자 및 협력국과의 양자 협정에 의해 규율된다.
 

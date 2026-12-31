@@ -4,7 +4,8 @@ name: "경쟁법 및 반독점법: 글로벌 사우스 법률 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "반독점법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/SAMR_Madian_Office_%2820240112144945%29.jpg/1280px-SAMR_Madian_Office_%2820240112144945%29.jpg"
+imageCredit: "N509FZ, <a href=\"https://commons.wikimedia.org/wiki/File:SAMR_Madian_Office_(20240112144945).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Competition_law"
 lastUpdated: "2026-03-17"
@@ -41,6 +42,11 @@ lastUpdated: "2026-03-17"
 ### 기술 분야 집행
 
 2020-2022년 기간에는 중국의 플랫폼 경제 거대 기업을 대상으로 한 전례 없는 반독점 집행 캠페인이 전개되었다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Alibaba_group_Headquarters_%28cropped%29.jpg/1280px-Alibaba_group_Headquarters_%28cropped%29.jpg" alt="항저우의 알리바바 그룹 본사" loading="lazy" />
+<figcaption>2021년 국가시장감독관리총국(SAMR)은 입점업체에 '양자택일'을 강요한 알리바바에 사상 최대인 182억 2,800만 위안의 과징금을 부과했다.<span class="credit">Thomas LOMBARD, designed by HASSELL (architects) [ 1 ], <a href="https://commons.wikimedia.org/wiki/File:Alibaba_group_Headquarters_(cropped).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 - **알리바바 그룹(2021)**: SAMR은 알리바바의 플랫폼에서 독점적으로 판매하도록 판매자에게 강제하는 독점적 거래 계약("二选一," 이선일)을 통한 시장지배적 지위 남용에 대해 기록적인 182.28억 위안(2019년 국내 매출의 4%) 과징금을 부과하였다. 이 결정(국가시장감독관리총국 행정처벌 결정서 [2021] 제28호)에서는 알리바바가 중국 온라인 소매 플랫폼 시장에서 시장지배적 지위(시장점유율 60% 초과)를 보유하고 이를 계약적 제한, 검색 트래픽 강등, 경쟁 플랫폼(주로 JD.com과 Pinduoduo)에서도 판매하는 판매자에 대한 기술적 방해를 통해 남용하였다고 인정하였다.
 - **메이퇀(2022)**: SAMR은 온라인 음식배달 시장에서의 유사한 "이선일" 관행에 대해 메이퇀에 34.42억 위안(2020년 국내 매출의 3%) 과징금을 부과하였다(행정처벌 결정서 [2022] 제11호).
@@ -124,6 +130,11 @@ CCI는 글로벌 사우스 경쟁당국 중 디지털 시장에서 가장 활발
 ### 멕시코
 
 멕시코는 고유한 이중 기관 경쟁 시스템을 운영한다: 연방경제경쟁위원회(COFECE)가 일반적 경쟁 관할권을 행사하고, 연방통신기관(IFT)이 방송 및 통신 분야에서 독점적 경쟁 권한을 행사한다. 2013년 헌법 개혁(멕시코 헌법 제28조)에 의해 설립된 이 구조는 통신 분야에서의 América Móvil/Telmex(Carlos Slim)와 방송 분야에서의 Televisa의 시장 지배력을 해소하기 위해 특별히 설계되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Jornada_por_la_Competencia._Comisi%C3%B3n_Federal_de_Competencia_Econ%C3%B3mica_%28COFECE%29._%2821998901526%29.jpg/1280px-Jornada_por_la_Competencia._Comisi%C3%B3n_Federal_de_Competencia_Econ%C3%B3mica_%28COFECE%29._%2821998901526%29.jpg" alt="2015년 멕시코 연방경제경쟁위원회의 '경쟁의 날' 행사" loading="lazy" />
+<figcaption>멕시코에서 일반 경쟁 관할권을 가진 연방경제경쟁위원회(COFECE)의 2015년 '경쟁의 날(Jornada por la Competencia)' 행사.<span class="credit">Presidencia de la República Mexicana, <a href="https://commons.wikimedia.org/wiki/File:Jornada_por_la_Competencia._Comisi%C3%B3n_Federal_de_Competencia_Econ%C3%B3mica_(COFECE)._(21998901526).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 IFT는 2014년 Telmex/Telcel을 통신 시장의 70% 이상을 점유한 "우월적 경제 주체"(agente económico preponderante)로 지정하고, 상호접속 의무, 인프라 공유 요건, 광고 제한 등 비대칭 규제를 부과하였다. COFECE는 별도로 공급업체에 대한 Walmart Mexico의 구매력 남용을 조사하여, 2023년 1.588억 페소 과징금을 부과하였다.
 

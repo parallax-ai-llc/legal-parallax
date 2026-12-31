@@ -4,7 +4,8 @@ name: "Breach of Contract: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Contract Law", "Commercial Law", "Remedies"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Frankfurt_am_Main%2C_Gerechtigkeitsbrunnen_--_2015_--_6735.jpg/1280px-Frankfurt_am_Main%2C_Gerechtigkeitsbrunnen_--_2015_--_6735.jpg"
+imageCredit: "Dietmar Rabich, <a href=\"https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Gerechtigkeitsbrunnen_--_2015_--_6735.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Breach_of_contract"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ Korean law recognizes liquidated damages clauses (손해배상의 예정, Articl
 
 The Supreme Court clarified the relationship between specific performance and damages, holding that where partial performance has been rendered, the creditor may choose between claiming specific performance of the remaining obligation and terminating the contract for fundamental breach, but may not simultaneously claim both unless the partial performance is of no value to the creditor.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea building in Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho-gu, Seoul, the court of last resort in Korean civil and criminal cases.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Legal Framework
@@ -95,6 +101,11 @@ Punitive damages are generally not available for breach of contract (Restatement
 ### Legal Framework
 
 Germany's breach of contract law was comprehensively reformed by the Schuldrechtsmodernisierung (Modernization of the Law of Obligations), effective January 1, 2002. The reform replaced the prior fragmented approach with a unified concept of Pflichtverletzung (duty violation) under Section 280 BGB.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="Federal Court of Justice of Germany in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe, Germany's highest court in civil and criminal matters.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Section 280(1) BGB -- General Damages Claim:** "If the obligor breaches a duty arising from the obligation, the obligee may demand compensation for the damage caused thereby. This does not apply if the obligor is not responsible for the breach of duty." This provision establishes the unified basis for all damages claims arising from breach.
 
@@ -155,6 +166,11 @@ The PECL Chapter 9 and DCFR Book III provide harmonized remedial frameworks that
 ### Brussels I Regulation -- Enforcement
 
 The Brussels I Regulation (Recast) No 1215/2012 governs the recognition and enforcement of contractual judgments across EU member states. Article 36 provides that a judgment given in a member state shall be recognized in the other member states without any special procedure being required. Article 39 provides for enforcement without a declaration of enforceability, streamlining cross-border enforcement of contractual remedies.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg, which interprets EU law for all member states.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

@@ -4,7 +4,8 @@ name: "데이터베이스 권리 및 보호: 국가 간 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "정보기술법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/National_Telephone_Directory_from_October_1896.jpg/1280px-National_Telephone_Directory_from_October_1896.jpg"
+imageCredit: "Robert-brook, <a href=\"https://commons.wikimedia.org/wiki/File:National_Telephone_Directory_from_October_1896.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Database_right"
 lastUpdated: "2026-03-16"
@@ -77,6 +78,11 @@ lastUpdated: "2026-03-16"
 - **부정유용:** International News Service v. Associated Press, 248 U.S. 215 (1918)에서 비롯된 "속보" 부정유용 원칙은 원고가 시간에 민감한 정보를 생성하고, 피고가 원고의 투자에 무임승차하며, 그 무임승차가 정보 생산 유인을 위협하는 좁은 경우에 연방 선점을 면한다(NBA v. Motorola, 105 F.3d 841 (2d Cir. 1997))
 - **영업비밀법:** 영업비밀보호법(DTSA, 18 U.S.C. Section 1836)은 합리적 비밀유지 조치를 통해 영업비밀로 관리되는 데이터베이스를 보호한다
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/LinkedIn_Headquarters_Sunnyvale.jpg/1280px-LinkedIn_Headquarters_Sunnyvale.jpg" alt="캘리포니아주 서니베일의 링크드인 본사. 제9연방항소법원은 hiQ Labs v. LinkedIn에서 공개 프로필 스크래핑이 CFAA 위반이 아니라고 판단했다" loading="lazy" />
+<figcaption>캘리포니아주 서니베일의 링크드인 본사. 제9연방항소법원은 hiQ Labs v. LinkedIn에서 공개 프로필 스크래핑이 CFAA 위반이 아니라고 판단했다<span class="credit">LPS.1, <a href="https://commons.wikimedia.org/wiki/File:LinkedIn_Headquarters_Sunnyvale.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 실패한 입법 제안
 
 sui generis 데이터베이스 보호를 위한 복수의 의회 법안이 실패하였다:
@@ -113,6 +119,11 @@ sui generis 데이터베이스 입법 제정 실패는 데이터 접근 제한 �
 
 **BGH, Scraping von Webseiten (I ZR 3/22, 2024):** AI 시대의 데이터 관행을 다루는 중요한 판결에서 연방대법원은 데이터베이스 권리, UrhG 제44b조에 따른 텍스트 및 데이터 마이닝(TDM) 예외, 그리고 제87b조에 따른 sui generis 권리 간의 상호작용을 검토하였다. 법원은 TDM 예외가 텍스트 및 데이터 마이닝 목적의 데이터베이스 데이터 추출에 적용되지만, 추출된 데이터를 경쟁하는 데이터베이스 제품을 위해 체계적으로 재이용하는 것은 TDM 예외의 범위를 초과한다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Karlsruhe_BGH_2.jpg/1280px-Karlsruhe_BGH_2.jpg" alt="카를스루에의 독일 연방대법원(BGH)" loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH)<span class="credit">Photo: Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_BGH_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 부정경쟁법 보완
 
 **부정경쟁방지법(Gesetz gegen den unlauteren Wettbewerb, UWG):** sui generis 데이터베이스 권리를 넘어 독일 부정경쟁법은 추가적 보호를 제공한다. UWG 제4조 제3호는 모방이 상업적 출처에 관한 피할 수 있는 기만을 야기하거나 모방된 제품의 명성을 부당하게 이용 또는 훼손하는 경우 제품(데이터베이스 포함)의 모방을 금지한다. UWG 제3조의 불공정 상거래 행위에 대한 일반 조항도 타인의 데이터베이스에 대한 체계적 무임승차에 원용될 수 있다.
@@ -138,6 +149,11 @@ sui generis 데이터베이스 입법 제정 실패는 데이터 접근 제한 �
 **Ryanair Ltd v. PR Aviation BV (Case C-30/14, 2015):** CJEU는 데이터베이스 지침이 저작권이나 sui generis 권리로 보호되지 않는 데이터베이스에는 적용되지 않으므로, 그러한 보호되지 않는 데이터베이스의 사용에 대한 계약적 제한은 지침에 의해 배제되지 않으며 국내 계약법에 따라 집행 가능할 수 있다고 판시하였다. 이 판결은 지침 범위 밖의 데이터베이스를 계약적 메커니즘을 통해 보호할 길을 열었다.
 
 **CV-Online Latvia SIA v. Melons SIA (Case C-762/19, 2022):** CJEU는 온라인 데이터베이스 내 채용 공고에 대한 검색 엔진의 전용 메타검색이, 검색 엔진이 추출된 데이터를 저장하지 않더라도 검색 서비스가 데이터베이스 자체의 대체물을 제공하는 경우 지침의 의미 내에서 "재이용"에 해당할 수 있다고 명확히 하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg" alt="British Horseracing Board v. William Hill(2004)에서 데이터베이스 특별권(sui generis)의 범위를 정한 유럽연합 사법재판소" loading="lazy" />
+<figcaption>British Horseracing Board v. William Hill(2004)에서 데이터베이스 특별권(sui generis)의 범위를 정한 유럽연합 사법재판소<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 데이터법과 데이터베이스 권리
 

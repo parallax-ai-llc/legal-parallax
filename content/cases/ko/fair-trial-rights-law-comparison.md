@@ -4,7 +4,8 @@ name: "공정한 재판을 받을 권리: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["헌법", "형사절차", "인권"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Gideon_petition_for_certiorari.jpg/1280px-Gideon_petition_for_certiorari.jpg"
+imageCredit: "Clarence Earl Gideon, <a href=\"https://commons.wikimedia.org/wiki/File:Gideon_petition_for_certiorari.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_a_fair_trial"
 lastUpdated: "2026-03-11"
@@ -49,6 +50,11 @@ lastUpdated: "2026-03-11"
 
 헌법재판소는 공정한 재판에 관한 여러 획기적 결정을 내렸다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="서울의 헌법재판소 청사" loading="lazy" />
+<figcaption>서울의 헌법재판소 청사<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **국가보안법 관련 절차(2002헌바1):** 법원은 공정한 재판을 받을 권리가 국가보안법 사건의 피고인에게도 일반 형사절차의 피고인과 동일한 절차적 보호를 받을 것을 요구한다고 판시하였다.
 
 **증인심문권(2012헌바23):** 법원은 피고인의 검찰 증인에 대한 반대심문 능력을 제한하는 것이 공정한 재판을 받을 권리를 침해한다고 판시하여, 한국 형사절차에서 당사자주의 요소를 강화하였다.
@@ -58,6 +64,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 수정헌법 제5조는 다음과 같이 규정한다: "누구도 대배심의 고발 또는 기소에 의하지 아니하고는 사형에 해당하는 죄 또는 기타 파렴치한 범죄에 대한 심판을 받지 아니한다... 누구도 동일한 범죄에 대하여 생명이나 신체의 위험에 두 번 처해지지 아니한다; 누구도 형사사건에서 자기에게 불리한 증인이 되도록 강요되지 아니한다; 누구도 적법절차에 의하지 아니하고 생명, 자유 또는 재산을 박탈당하지 아니한다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 수정헌법 제6조는 다음과 같이 규정한다: "모든 형사소추에서 피고인은 범죄가 행해진 주 및 지구의 공정한 배심에 의한 신속하고 공개적인 재판을 받을 권리를 가진다... 자신에게 불리한 증인과 대면하며; 자신에게 유리한 증인의 출석을 위한 강제절차를 이용하고, 자신의 방어를 위한 변호인의 조력을 받을 권리를 가진다."
 
@@ -73,6 +84,11 @@ lastUpdated: "2026-03-11"
 | Strickland v. Washington | 1984 | 비효율적 변호인의 조력에 대한 2단계 심사 |
 | Batson v. Kentucky | 1986 | 인종에 기반한 기피권 행사 금지 |
 | Ramos v. Louisiana | 2020 | 주 형사사건에서 배심원 전원일치 평결 요구 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/Clarence_Earl_Gideon.jpg" alt="자필 상고허가 신청으로 기디언 대 웨인라이트 판결(1963)과 국선변호인 선임권을 이끌어낸 클래런스 얼 기디언" loading="lazy" />
+<figcaption>자필 상고허가 신청으로 기디언 대 웨인라이트 판결(1963)과 국선변호인 선임권을 이끌어낸 클래런스 얼 기디언<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Clarence_Earl_Gideon.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 유죄 협상
 
@@ -98,6 +114,11 @@ lastUpdated: "2026-03-11"
 
 독일은 법관이 진실 발견에 적극적 역할을 수행하는 직권주의 하에서 운영된다. 재판장(Vorsitzender Richter)이 형사소송법(StPO) 제238조에 따라 증인 및 증거에 대한 주요 심문을 수행한다. 검찰과 변호인은 보충적 질문을 할 수 있으나, 판사가 주된 사실인정자이다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(BGH)" loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH)<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 필수적 변호(Notwendige Verteidigung)
 
 StPO 제140조는 중대 사건에서 필수적 변호인을 규정하며, 고등주법원(Oberlandesgericht)에서의 범죄, 중죄(Verbrechen), 직업 금지가 초래될 수 있는 절차, 미결 구금, 정신장애가 있는 피고인 사건을 포함한다. 필수적 변호가 적용되고 피고인이 사선 변호인을 선임하지 않은 경우 법원이 국선변호인(Pflichtverteidiger)을 선임하여야 한다.
@@ -111,6 +132,11 @@ StPO 제140조는 중대 사건에서 필수적 변호인을 규정하며, 고�
 ### ECHR 제6조
 
 제6조는 공정한 재판의 권리에 대한 가장 포괄적인 국제적 성문화를 제공한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="유럽인권재판소 법정" loading="lazy" />
+<figcaption>유럽인권재판소 법정<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 "(1) 민사상 권리 및 의무의 결정 또는 형사상 혐의의 결정에 있어서, 모든 사람은 법률에 의하여 설치된 독립적이고 공정한 법원에 의하여 합리적 기간 내에 공정하고 공개적인 심리를 받을 권리를 가진다...
 

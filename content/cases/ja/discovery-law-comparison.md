@@ -4,7 +4,8 @@ name: "民事ディスカバリーおよび開示：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "民事訴訟法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/CICR-ICRC-PublicArchives_HQ-Geneva_RomanDeckert09062020.jpg/1280px-CICR-ICRC-PublicArchives_HQ-Geneva_RomanDeckert09062020.jpg"
+imageCredit: "RomanDeckert, <a href=\"https://commons.wikimedia.org/wiki/File:CICR-ICRC-PublicArchives_HQ-Geneva_RomanDeckert09062020.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Discovery_(law)"
 lastUpdated: "2026-03-16"
@@ -41,6 +42,11 @@ lastUpdated: "2026-03-16"
 - **第344条第2項（一般的提出義務）：** 2002年の改正で追加されたこの規定は、以下を除き文書の一般的提出義務を確立している：保持者またはその近親者の刑事責任に関する情報を含む文書、職業上の秘密（弁護士、医師等）、保持者自身の使用のためにのみ作成された内部文書、および公的秘密に該当する文書。
 
 **大法院2006Da22852判決（2007年）：** 裁判所は「専ら内部の」文書の例外を広く解釈し、通常の業務過程で作成された文書であって、紛争に関連し、保持者の内部意思決定過程のためだけに作成されたものでない文書は、強制的提出の対象となり得ると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル・瑞草区にある韓国大法院" loading="lazy" />
+<figcaption>ソウル・瑞草区にある韓国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 事実照会（사실조회）
 
@@ -98,6 +104,11 @@ lastUpdated: "2026-03-16"
 
 **Zubulake v. UBS Warburg LLC (S.D.N.Y. 2003-2004)：** Scheindlin判事による5つの判決のシリーズは、eディスカバリーの基礎的原則を確立した。訴訟が合理的に予想された時点で潜在的に関連する証拠を保全する義務、アクセス不能な電子データの復元費用の配分、および訴訟ホールド義務の範囲を含む。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg" alt="サーバールーム。今日の米国ディスカバリーの中心は電子的に保存された情報（ESI）である" loading="lazy" />
+<figcaption>サーバールーム。今日の米国ディスカバリーの中心は電子的に保存された情報（ESI）である<span class="credit">BalticServers.com, <a href="https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### ディスカバリーの濫用と比例性
 
 ディスカバリーの濫用は永続的な懸念事項であった。2015年の改正は、現代のディスカバリーのコスト増大への対応として比例性を強調した。主な改革は以下を含む。
@@ -132,6 +143,11 @@ lastUpdated: "2026-03-16"
 
 ドイツの裁判所は、「探索的証拠収集」――未知の証拠を発見するために広く設計された要求――に類似する申立てを一貫して拒否している。要求当事者は、求める文書を具体的に特定し、その関連性を明確に述べなければならない。BGHは2009年の判決（III ZR 163/08）において、ZPO第142条は当事者がまだ証明できない請求を裏付けることを可能にするための文書提出要求を認めるものではないと判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所（BGH）" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所（BGH）<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 第三者の証拠
 
 **ZPO第142条第1項**は第三者にも適用されるが、第三者は職業上の秘匿特権および自己負罪拒否特権を含む証人に適用される理由により提出を拒否することができる。第三者は過度の負担を主張することもできる。
@@ -164,6 +180,11 @@ lastUpdated: "2026-03-16"
 
 **Societe Nationale Industrielle Aerospatiale v. U.S. District Court, 482 U.S. 522 (1987)：** 米国最高裁判所は、ハーグ証拠条約は米国の裁判所における外国の訴訟当事者から証拠を取得するための唯一の手段を提供するものではないと判示した。裁判所は連邦民事訴訟規則を直接適用することができるが、条約は選択肢として考慮されるべきである。この判決は米国と欧州のアプローチの間に重大な緊張を生じさせた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Evidence_Convention.png/1280px-Evidence_Convention.png" alt="ハーグ証拠収集条約（1970年）の締約国" loading="lazy" />
+<figcaption>ハーグ証拠収集条約（1970年）の締約国<span class="credit">L.tak, <a href="https://commons.wikimedia.org/wiki/File:Evidence_Convention.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### EU証拠規則（Regulation (EU) 2020/1783）
 
 Regulation (EC) No. 1206/2001に代わる現行の証拠規則は、EU加盟国間の証拠収集のための効率化された手続きを確立している。
@@ -180,6 +201,11 @@ Regulation (EC) No. 1206/2001に代わる現行の証拠規則は、EU加盟国�
 **Niderost-Huber v. Switzerland, Application No. 18990/91, Judgment of February 18, 1997：** 裁判所は、第6条に基づく対審手続きの権利が、裁判所に提出され判決に影響を及ぼし得る全ての証拠および意見へのアクセスを当事者に要求すると判示した。
 
 **Regner v. Czech Republic [GC], Application No. 35289/11, Judgment of September 19, 2017：** 大法廷は国家安全保障上の理由による証拠開示の制限を扱い、非開示は正当化され得るが、当事者の利益を保護するための十分な手続的保障が存在しなければならないと判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU営業秘密保護指令
 

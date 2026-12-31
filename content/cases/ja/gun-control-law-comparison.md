@@ -4,7 +4,8 @@ name: "銃規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["憲法", "公共安全", "銃器規制"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Glock_17_%28transparent_background%29.jpg/1280px-Glock_17_%28transparent_background%29.jpg"
+imageCredit: "U.S. Bureau of Alcohol, Tobacco, Firearms and Explosives, <a href=\"https://commons.wikimedia.org/wiki/File:Glock_17_(transparent_background).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gun_control"
 lastUpdated: "2026-03-11"
@@ -62,6 +63,11 @@ lastUpdated: "2026-03-11"
 
 **District of Columbia v. Heller, 554 U.S. 570 (2008)：** 最高裁判所は5対4で、修正第2条は民兵への従事と関連しない個人の銃器所持の権利を保護すると判示し、コロンビア特別区の拳銃禁止および引き金ロック要件を無効とした。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Antonin_Scalia_Official_SCOTUS_Portrait_crop.jpg/1280px-Antonin_Scalia_Official_SCOTUS_Portrait_crop.jpg" alt="District of Columbia v. Heller（2008年）の多数意見を執筆したアントニン・スカリア判事。" loading="lazy" />
+<figcaption>District of Columbia v. Heller（2008年）の多数意見を執筆したアントニン・スカリア判事。<span class="credit">Steve Petteway, photographer, Supreme Court of the United States, <a href="https://commons.wikimedia.org/wiki/File:Antonin_Scalia_Official_SCOTUS_Portrait_crop.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **McDonald v. City of Chicago, 561 U.S. 742 (2010)：** 裁判所は、修正第14条を通じて修正第2条を州および地方政府に編入した。
 
 **New York State Rifle & Pistol Association v. Bruen, 597 U.S. 1 (2022)：** 裁判所は6対3で、修正第2条および修正第14条は自宅外での自衛のために拳銃を携帯する個人の権利を保護し、銃器規制は「この国の銃器規制の歴史的伝統と一致して」いなければならないと判示した。この判決は、手段目的審査枠組みをテキスト・歴史・伝統テストに置き換えた。
@@ -105,6 +111,11 @@ WaffG第4条は、銃器の取得、所持、携帯を希望する者に許可�
 
 **ヴィンネンデン銃撃事件（2009年3月11日）：** 17歳の少年がバーデン＝ヴュルテンベルク州ヴィンネンデンのアルベルトヴィレ実科学校で、不適切に保管されていた父親の合法的な所有拳銃を使用して15人を殺害した。2009年の改正は、銃器保管の抜き打ち検査、全国銃器登録簿、およびスポーツ射撃用の特定の大口径銃器の禁止を導入した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bundestag_Plenarsaal_24.06.2023_1.jpg/1280px-Bundestag_Plenarsaal_24.06.2023_1.jpg" alt="エアフルトとヴィネンデンの学校銃撃事件の後に武器法を強化したドイツ連邦議会の本会議場。" loading="lazy" />
+<figcaption>エアフルトとヴィネンデンの学校銃撃事件の後に武器法を強化したドイツ連邦議会の本会議場。<span class="credit">Chaddy, <a href="https://commons.wikimedia.org/wiki/File:Bundestag_Plenarsaal_24.06.2023_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **2020年改正：** ハレのシナゴーグ襲撃事件（2019年）およびハーナウ襲撃事件（2020年）を受けて、WaffGはさらに改正され、許可発行前の国内情報機関（Verfassungsschutz）への照会を含む身元調査が強化された。
 
 ## ECHR & EU
@@ -112,6 +123,11 @@ WaffG第4条は、銃器の取得、所持、携帯を希望する者に許可�
 ### EU銃器指令
 
 欧州銃器指令（Directive 91/477/EEC）は、1991年に当初制定され、Directive 2008/51/ECおよびDirective (EU) 2017/853により大幅に改正されており、EU域内における銃器の取得、所持、移転に関する最低限の調和された基準を確立している。同指令は銃器を4つのカテゴリーに分類している：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="EU銃器指令の共同立法者である欧州議会の本会議場。" loading="lazy" />
+<figcaption>EU銃器指令の共同立法者である欧州議会の本会議場。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | カテゴリー | 説明 | 規制手法 |
 |-----------|------|----------|
@@ -126,11 +142,21 @@ Directive 2017/853は、2015年11月のパリ同時多発テロを受けて制�
 
 欧州人権裁判所は、条約に基づく個人の武器携帯の権利を認めていない。しかし、裁判所は第2条（生命の権利）および第8条（私生活）の観点から銃器関連の問題を取り扱っている：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Kotilainen and Others v. Finland (Application No. 62439/12, 2020)：** 裁判所は、ヨケラ学校銃撃事件（2007年）およびカウハヨキ学校銃撃事件（2008年）後のフィンランドの銃器許可制度を審査し、第2条は、予見可能な生命への脅威を防止するための適切な銃器許可手続を確立し執行する積極的義務を国に課すと判示した。
 
 ### 武器貿易条約（ATT）
 
 武器貿易条約（ATT）は、2013年4月2日に国連総会で採択され、2014年12月24日に発効し、通常兵器の国境を越えた取引に関する国際基準を確立している。同条約は、締約国に対し、輸出された武器が重大な国際人道法違反に使用されるリスクを評価し、そのリスクが優越する場合には輸出許可を拒否することを求めている。2026年時点で、113カ国がATTの締約国である。米国は署名したが批准していない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg/1280px-Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg" alt="ニューヨークの国連本部。国連総会は2013年に武器貿易条約を採択した。" loading="lazy" />
+<figcaption>ニューヨークの国連本部。国連総会は2013年に武器貿易条約を採択した。<span class="credit">Jakub Hałun, <a href="https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations,_New_York_City,_20231001_1103_1006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

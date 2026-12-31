@@ -4,7 +4,8 @@ name: "알고리즘 가격 규제: 비교법적 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "경쟁법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Store_Electronic_Systems_S-tag_Electronic_Shelf_Label.JPG/1280px-Store_Electronic_Systems_S-tag_Electronic_Shelf_Label.JPG"
+imageCredit: "Fdzevbez55, <a href=\"https://commons.wikimedia.org/wiki/File:Store_Electronic_Systems_S-tag_Electronic_Shelf_Label.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dynamic_pricing"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-16"
 
 KFTC의 알고리즘 가격에 대한 접근방식은 여러 단계를 거쳐 발전하였다. 처음에 위원회는 동적 가격을 효율적인 가격 발견을 가능하게 하는 일반적으로 경쟁촉진적인 것으로 보았다. 그러나 쿠팡, 11번가, G마켓 등 플랫폼에서 경쟁 판매자 간 알고리즘 조정의 증거가 증가함에 따라 2022년부터 조사가 시작되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="정부세종청사에 있는 공정거래위원회." loading="lazy" />
+<figcaption>정부세종청사에 있는 공정거래위원회.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 대한민국 접근방식의 독특한 특징은 KFTC의 "플랫폼 촉진 알고리즘 담합"에 대한 초점으로, 마켓플레이스 플랫폼의 추천 가격 알고리즘이 경쟁 판매자 간 가격을 효과적으로 조정하는 경우이다. KFTC는 2023년 "플랫폼 경제에서의 경쟁 이슈에 관한 가이드라인"을 발표하여, 플랫폼이 추천하거나 의무화하는 가격 알고리즘이 제19조에 따른 촉진된 조정을 구성할 수 있는 위험을 구체적으로 다루었다.
 
 대한민국은 또한 대부분의 관할권보다 승차공유 부문에서 급등 가격을 더 적극적으로 규제한다. 여객자동차 운수사업법은 모빌리티 플랫폼의 요금 할증을 제한하여 최대 수요 시 급등 배수를 1.5배로 상한을 두며, 이 규정은 카카오 모빌리티의 동적 가격 관행에 대한 불만에 직접 대응하여 제정되었다.
@@ -62,6 +68,11 @@ KFTC의 알고리즘 가격에 대한 접근방식은 여러 단계를 거쳐 �
 ### 연방 체계
 
 미국은 FTC 소비자 보호 권한으로 보완된 100년 된 독점금지법에 의존하여 알고리즘 가격을 다룬다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg" alt="법무부 반독점국이 있는 워싱턴 D.C.의 로버트 F. 케네디 법무부 청사." loading="lazy" />
+<figcaption>법무부 반독점국이 있는 워싱턴 D.C.의 로버트 F. 케네디 법무부 청사.<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - **Sherman 독점금지법 § 1 (15 U.S.C. § 1):** "거래를 제한하는 모든 계약, 결합... 또는 공모"를 금지한다. DOJ는 가격 알고리즘을 통해 시행되는 합의가 악수를 통해 시행되는 합의보다 덜 불법적이지 않다는 입장을 취하였다. 핵심 법적 문제는 알고리즘 병행 -- 경쟁 기업이 초과경쟁 가격으로 수렴하는 유사한 가격 알고리즘을 사용하는 것 -- 이 "합의"인지 단순히 합법적인 의식적 병행인지이다. DOJ의 2023년 RealPage 기소는 알고리즘 담합 이론을 직접 대상으로 한 최초의 주요 연방 집행 조치를 나타낸다.
 
@@ -81,6 +92,11 @@ KFTC의 알고리즘 가격에 대한 접근방식은 여러 단계를 거쳐 �
 
 독일은 강화된 경쟁법 체계와 적극적인 집행기관을 통해 알고리즘 가격에 대한 가장 정교한 규제 접근방식 중 하나를 발전시켰다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Bundeskartellamt_in_Bonn_Haus_1.jpg/1280px-Bundeskartellamt_in_Bonn_Haus_1.jpg" alt="본에 있는 독일 연방카르텔청(Bundeskartellamt)." loading="lazy" />
+<figcaption>본에 있는 독일 연방카르텔청(Bundeskartellamt).<span class="credit">Tefo, <a href="https://commons.wikimedia.org/wiki/File:Bundeskartellamt_in_Bonn_Haus_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 - **경쟁제한방지법(GWB):** 제10차 개정(GWB 디지털화법, 2021년 1월 19일 시행)은 알고리즘 가격에 직접 관련된 여러 규정을 도입하였다:
   - **GWB § 19a:** "시장을 넘나드는 탁월한 중요성"을 가진 기업을 지정하고 가격 알고리즘의 자기우대 금지를 포함한 구체적 행동 의무를 부과할 수 있는 획기적 규정.
 
@@ -97,6 +113,11 @@ KFTC의 알고리즘 가격에 대한 접근방식은 여러 단계를 거쳐 �
 ### EU 입법 체계
 
 - **TFEU 제101조 (공동행위):** 유럽집행위원회는 알고리즘 담합이 제101조의 금지에 해당함을 시사하였다. Vestager 위원은 2017년 "기업은 컴퓨터 프로그램 뒤에 숨어 담합 책임을 회피할 수 없다"고 밝혔다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="브뤼셀에 있는 유럽연합 집행위원회 본부 베를레몽 빌딩." loading="lazy" />
+<figcaption>브뤼셀에 있는 유럽연합 집행위원회 본부 베를레몽 빌딩.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - **디지털시장법(Regulation (EU) 2022/1925):** 제6조 제1항 (a)호는 지정된 게이트키퍼가 사업 이용자의 비공개 데이터(가격 데이터 포함)를 사용하여 해당 사업 이용자와 경쟁하는 것을 금지한다. 제5조 제3항은 게이트키퍼가 사업 이용자에게 가격 동등 의무를 부과하는 것을 금지한다.
 

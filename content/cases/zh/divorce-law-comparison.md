@@ -4,7 +4,8 @@ name: "离婚：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["家庭法", "民法", "人身状态"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Divorce"
 lastUpdated: "2026-03-11"
@@ -88,6 +89,11 @@ lastUpdated: "2026-03-11"
 | 1980 | 大多数州已采用无过错选项 |
 | 1985 | 南达科他州成为最后一个采用无过错事由的州 |
 | 2010 | 纽约州采用无过错离婚（最后一个州） |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Portrait_of_President_Reagan_1981.jpg/1280px-Official_Portrait_of_President_Reagan_1981.jpg" alt="在担任加州州长期间签署《家庭法》、使加州成为首个无过错离婚州的罗纳德·里根" loading="lazy" />
+<figcaption>在担任加州州长期间签署《家庭法》、使加州成为首个无过错离婚州的罗纳德·里根<span class="credit">Michael Evans, <a href="https://commons.wikimedia.org/wiki/File:Official_Portrait_of_President_Reagan_1981.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 过错事由
 
@@ -174,6 +180,11 @@ Rome III Regulation自2012年6月21日生效，通过强化合作机制在参与
 **Airey v. Ireland (Application No. 6289/73, October 9, 1979)：**法院认定，在申请人因缺乏法律援助而无法获得司法分居程序时，违反了ECHR第6条，确立了各国须提供有效进入家事程序的途径。
 
 **Babiarz v. Poland (Application No. 1955/10, January 10, 2017)：**法院认定波兰拒绝准许"全责"配偶离婚不违反ECHR第8条或第12条，裁定各国在离婚监管方面享有广泛的裁量余地。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="在约翰斯顿诉爱尔兰案（1986年）中认定公约不保障离婚权的欧洲人权法院" loading="lazy" />
+<figcaption>在约翰斯顿诉爱尔兰案（1986年）中认定公约不保障离婚权的欧洲人权法院<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧盟基本权利
 

@@ -4,7 +4,8 @@ name: "交通肇事杀人：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "交通法", "杀人罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Kurf%C3%BCrstendamm.jpg/1280px-Kurf%C3%BCrstendamm.jpg"
+imageCredit: "Emmeff, <a href=\"https://commons.wikimedia.org/wiki/File:Kurf%C3%BCrstendamm.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vehicular_homicide"
 lastUpdated: "2026-03-11"
@@ -84,6 +85,11 @@ lastUpdated: "2026-03-11"
 
 具有里程碑意义的加州最高法院案件People v. Watson（1981）确立了杀人的酒驾司机可以被指控二级谋杀而非仅交通肇事过失杀人。1979年，Robert Watson高度醉酒，BAC远高于法定限值，在限速35英里的区域以约85英里/小时的速度行驶，闯红灯并与另一辆车相撞，造成两名乘客死亡。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Supreme_Court_of_California.jpg/1280px-Supreme_Court_of_California.jpg" alt="旧金山的加利福尼亚州最高法院大楼" loading="lazy" />
+<figcaption>加利福尼亚州最高法院,于1981年审结People v. Watson案。<span class="credit">Marincyclist, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_California.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 法院认为Watson的行为表现出"对人命的肆意漠视"，足以支持推定恶意的认定——被告知道其行为危及他人生命并以有意识漠视生命的方式行事。这将该罪行从交通肇事过失杀人提升为加州《刑法典》第187条下的二级谋杀。
 
 Watson案后，加州法院发展出"Watson告诫"——对所有被定酒驾罪的人发出的正式警告，告诉他们酒驾本质上对人命危险，未来酒驾致死可能导致谋杀指控。先前的Watson告诫的存在是被告主观意识到风险的有力证据，使后续的谋杀指控更容易证明。
@@ -145,6 +151,11 @@ Watson谋杀定罪需在州监狱服刑15年至无期，并作为加州三振出
 
 2016年2月1日，两名年轻人驾驶高性能汽车在柏林市中心的库尔菲斯滕大街上进行了一场即兴街头赛车，在限速50公里/小时的路段达到170公里/小时（106英里/小时）的速度，并多次闯红灯。其中一名司机与一辆合法进入交叉路口的吉普车相撞，当场杀死了69岁的司机。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="位于卡尔斯鲁厄的德国联邦最高法院(BGH)" loading="lazy" />
+<figcaption>卡尔斯鲁厄的联邦最高法院,审查了选帝侯大街飙车案的谋杀定罪。<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 柏林地方法院（Landgericht Berlin）根据《刑法典》第211条判定两名被告犯有谋杀罪（Mord）——这是德国交通案件中的历史性首次。以前的法院总是将即使是最严重的交通死亡视为过失杀人（第222条），并经常判处缓刑。法院认为被告以条件故意（bedingter Vorsatz / dolus eventualis）行事：他们认识到他们的飙车可能杀死某人的可能性并接受了这一结果。
 
 联邦最高法院（Bundesgerichtshof）最初推翻了定罪并下令重审，质疑条件故意是否得到充分确立。在重审中，柏林地方法院再次将主要司机判定为谋杀，第二名司机为谋杀未遂。该案从根本上改变了德国围绕致命交通事件的法律话语，确立了方向盘后的极端鲁莽可以构成谋杀而非仅是过失。
@@ -166,6 +177,11 @@ Watson谋杀定罪需在州监狱服刑15年至无期，并作为加州三振出
 1. **消极义务：** 国家必须避免非法剥夺生命。
 2. **积极实质性义务：** 国家必须采取适当步骤维护其管辖范围内人员的生命，包括制定和执行有效的道路安全法律。
 3. **积极程序性义务：** 当个人被杀害时，国家必须进行有效的官方调查，包括在道路交通事件中。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>斯特拉斯堡的欧洲人权法院,将第2条适用于道路死亡事件中的国家义务。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 重要欧洲人权法院案件
 

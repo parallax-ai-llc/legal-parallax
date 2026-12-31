@@ -4,7 +4,8 @@ name: "Property Tax: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Tax Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Teheran-ro_Yeongdong-daero_crossing_7.jpg/1280px-Teheran-ro_Yeongdong-daero_crossing_7.jpg"
+imageCredit: "kallerna, <a href=\"https://commons.wikimedia.org/wiki/File:Teheran-ro_Yeongdong-daero_crossing_7.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Property_tax"
 lastUpdated: "2026-03-16"
@@ -75,6 +76,11 @@ The Moon Jae-in administration dramatically increased CRET rates for multi-homeo
 
 The Constitutional Court of Korea (헌법재판소) in Decision 2006Hun-Ba112 (2008) upheld the constitutionality of the CRET, rejecting arguments that the tax violated property rights under Article 23 and the equality principle under Article 11 of the Constitution. The Court held that the tax served the legitimate purpose of stabilizing housing prices and correcting wealth concentration.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="The Constitutional Court of Korea, which ruled on the comprehensive real estate holding tax in 2008." loading="lazy" />
+<figcaption>The Constitutional Court of Korea, which ruled on the comprehensive real estate holding tax in 2008.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Legal Framework
@@ -114,6 +120,11 @@ Most states provide homestead exemptions reducing the taxable value of owner-occ
 
 **Allegheny Pittsburgh Coal Co. v. County Commission, 488 U.S. 336 (1989):** The Supreme Court held that a county assessor's practice of assessing recently purchased property at the acquisition price while failing to update assessments of comparable property violated the Equal Protection Clause.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The United States Supreme Court Building in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Nordlinger v. Hahn, 505 U.S. 1 (1992):** The Court upheld California's Proposition 13 acquisition-value system against an Equal Protection challenge, finding a rational basis in the state's interest in neighborhood stability and protecting homeowners from displacement by rising assessments.
 
 **Kelo v. City of New London, 545 U.S. 469 (2005):** While primarily a takings case, the decision highlighted the connection between property tax revenue and local government power, as the economic development plan at issue was partly motivated by expanding the tax base.
@@ -127,6 +138,11 @@ Germany's property tax (Grundsteuer) is governed by the Grundsteuergesetz (GrStG
 ### The Grundsteuer Reform
 
 The Bundesverfassungsgericht's decision of April 10, 2018 (1 BvL 11/14, et al.) declared the existing Grundsteuer unconstitutional because the underlying property valuations (Einheitswerte) were based on property values from January 1, 1964 (West Germany) and January 1, 1935 (East Germany). The Court found that the massive divergence between these outdated valuations and actual property values violated the principle of equality under Article 3(1) of the Grundgesetz, as properties of similar value could face vastly different tax burdens depending on when they were last valued.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="The Federal Constitutional Court, whose 2018 ruling struck down the old property-tax valuation and forced the Grundsteuer reform." loading="lazy" />
+<figcaption>The Federal Constitutional Court, whose 2018 ruling struck down the old property-tax valuation and forced the Grundsteuer reform.<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 The Court gave the legislature until December 31, 2019, to enact new legislation, with a transition period until December 31, 2024. The new law took full effect on January 1, 2025.
 
@@ -164,6 +180,11 @@ The federal and Länder governments pledged that the reform would be revenue-neu
 ### ECHR Property Tax Jurisprudence
 
 The ECHR has consistently held that property taxes constitute lawful interference with property rights:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Sporrong and Lönnroth v. Sweden (Application No. 7151/75, 1982):** While focused on expropriation, this landmark case established the framework for analyzing property rights interference, requiring that any interference serve a legitimate aim and maintain a "fair balance" between public interest and individual rights.
 

@@ -4,7 +4,8 @@ name: "대규모 감시: 관할권간 법적 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["프라이버시법", "국가안보", "헌법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg/1280px-National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg"
+imageCredit: "National Security Agency, <a href=\"https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mass_surveillance"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 
 **헌법재판소 결정 2018Hun-Ma68 (2022) -- 메타데이터 보존:** 재판소는 전기통신 사업자의 통신 메타데이터 의무적 장기 보존이 충분한 안전장치 없이 이루어지는 것이 프라이버시권(제17조) 및 통신의 비밀(제18조)을 침해한다고 판시하였다. 재판소는 국회에 비례적 보존 기간 및 접근 제한을 확립하도록 2023년 12월 31일까지 법률을 개정하도록 명하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="서울의 헌법재판소" loading="lazy" />
+<figcaption>서울의 헌법재판소<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **헌법재판소 결정 2016Hun-Ma263 (2018) -- 패킷 감청:** 재판소는 인터넷 통신 감시를 위한 국정원의 심층 패킷 검사(DPI) 관행을 다루며, 개별화된 사법적 허가 없는 통신 내용의 검사가 헌법 제18조를 침해한다고 판시하였다. 재판소는 메타데이터(낮은 기준 적용)와 내용(사법 영장 필요) 사이를 구분하였다.
 
 **헌법재판소 결정 2009Hun-Ga17 (2010) -- 국가안보 감시:** 재판소는 통신비밀보호법에 따른 국가안보 관련 감시의 기본 체계를 합헌으로 판시하였으나, 수사 종료 후 감시 대상자에 대한 통지 및 지속적 감시의 필요성에 대한 사법적 심사를 포함한 강화된 절차적 안전장치를 요구하였다.
@@ -77,6 +83,11 @@ lastUpdated: "2026-03-11"
 | 업스트림 수집 | Section 702 | 인터넷 백본 인프라로부터의 수집 |
 | XKeyscore | EO 12333 / Section 702 | 수집된 통신 데이터에 대한 NSA 분석 도구 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Edward_Snowden-2.jpg" alt="2013년 PRISM 등 대량 수집 프로그램을 폭로한 에드워드 스노든" loading="lazy" />
+<figcaption>2013년 PRISM 등 대량 수집 프로그램을 폭로한 에드워드 스노든<span class="credit">Laura Poitras / Praxis Films, <a href="https://commons.wikimedia.org/wiki/File:Edward_Snowden-2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### RISA (Reforming Intelligence and Securing America Act, 2024)
 
 의회는 2024년 4월 20일 서명된 RISA를 통해 Section 702를 2026년 4월까지 재승인하였다. 주요 조항:
@@ -100,6 +111,11 @@ lastUpdated: "2026-03-11"
 2020년 5월 19일, 연방헌법재판소는 BND의 해외 감시 활동에 관한 획기적 판결을 선고하며 다음과 같이 판시하였다:
 
 1. **기본권의 역외 적용:** 재판소는 최초로 기본법 제10조(전기통신 비밀)가 독일 영토에서 독일 정보기관에 의해 통신이 감청되는 해외 소재 외국인을 보호한다고 판시하였다. 이는 전통적 영토적 범위를 넘어서는 기본권 보호의 극적인 확대를 대표하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Bundesverfassungsgericht.jpg/1280px-Bundesverfassungsgericht.jpg" alt="카를스루에의 연방헌법재판소" loading="lazy" />
+<figcaption>카를스루에의 연방헌법재판소<span class="credit">Nicola Quarz, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 2. **불충분한 안전장치:** 재판소는 BND-Gesetz가 해외 간 감시에 대해 불충분한 대상 지정 기준, 언론 통신에 대한 부적절한 보호, 독립적 감독의 결여, 해외 파트너와의 정보 공유에 대한 불충분한 제한을 포함하여 적절한 안전장치가 결여되어 있다고 판시하였다.
 
@@ -125,6 +141,11 @@ lastUpdated: "2026-03-11"
 - 해외 파트너에게 자료를 전달할 때의 주의사항
 - 자료가 삭제되어야 하는 상황
 - 효과적 권한을 갖춘 독립 기관에 의한 감독
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Aerial_of_GCHQ%2C_Cheltenham%2C_Gloucestershire%2C_England_24May2017_arp.jpg/1280px-Aerial_of_GCHQ%2C_Cheltenham%2C_Gloucestershire%2C_England_24May2017_arp.jpg" alt="Big Brother Watch v. United Kingdom 사건에서 대량 감청 제도가 심사된 첼트넘의 영국 정보통신본부(GCHQ)" loading="lazy" />
+<figcaption>Big Brother Watch v. United Kingdom 사건에서 대량 감청 제도가 심사된 첼트넘의 영국 정보통신본부(GCHQ)<span class="credit">Adrian Pingstone, <a href="https://commons.wikimedia.org/wiki/File:Aerial_of_GCHQ,_Cheltenham,_Gloucestershire,_England_24May2017_arp.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Centrum för rättvisa v. Sweden (사건번호 35252/08, 대재판부, 2021년 5월 25일):** Big Brother Watch와 같은 날 선고된 이 판결에서 법원은 스웨덴의 대량 감청 체제도 제8조를 위반한다고 판시하였다. 법원은 동일한 "처음부터 끝까지의 안전장치" 체계를 적용하였으나, 스웨덴의 제도가 일부 면에서 영국보다 견고하면서도 선택자의 독립적 수권과 정보 공유 과정의 적절한 감독이 여전히 결여되어 있다고 판시하였다.
 

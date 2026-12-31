@@ -4,7 +4,8 @@ name: "身份盗窃：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "网络犯罪", "隐私法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Extra_stukje_op_beveiligde_pinautomaat_tegen_skimmen.jpg/1280px-Extra_stukje_op_beveiligde_pinautomaat_tegen_skimmen.jpg"
+imageCredit: "Brbbl, <a href=\"https://commons.wikimedia.org/wiki/File:Extra_stukje_op_beveiligde_pinautomaat_tegen_skimmen.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Identity_theft"
 lastUpdated: "2026-03-11"
@@ -75,6 +76,11 @@ PIPA于2011年首次颁布，并于2020年、2023年及最近2026年2月进行�
 
 这是主要的联邦身份盗窃法规，将伪造身份证件和窃取个人信息的制作、转让、持有和使用行为定为犯罪。该法规将"身份识别手段"广泛定义为包括姓名、社会保障号码、出生日期、驾驶证号码、银行账号、信用卡号码、生物特征数据、唯一电子身份号码和电信接入设备。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Social_Security_card_%2809-61%29.jpg/1280px-Social_Security_card_%2809-61%29.jpg" alt="美国社会安全卡" loading="lazy" />
+<figcaption>社会安全卡；社会安全号码属于联邦身份盗窃法所保护的&quot;身份识别手段&quot;。<span class="credit">N Giovannucci, <a href="https://commons.wikimedia.org/wiki/File:Social_Security_card_(09-61).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 根据section 1028的刑罚因情节不同而异：
 
 | 犯罪类别 | 最高刑罚 |
@@ -102,6 +108,11 @@ PIPA于2011年首次颁布，并于2020年、2023年及最近2026年2月进行�
 **《公平准确信用交易法》（FACTA，2003年）：** 在FCRA中增加了身份盗窃条款，包括要求金融机构制定身份盗窃预防计划（"红旗规则"）、在收据上截短信用卡号码，以及阻止因身份盗窃产生的信息出现在消费者报告中的程序。
 
 **FTC执法：** 联邦贸易委员会运营IdentityTheft.gov平台，供受害者报告事件并获得个性化恢复计划。FTC还对因数据安全措施不足而助长身份盗窃的公司提起执法诉讼。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Federal_Trade_Commission_Building_3.jpg/1280px-Federal_Trade_Commission_Building_3.jpg" alt="华盛顿特区的联邦贸易委员会（FTC）大楼" loading="lazy" />
+<figcaption>运营IdentityTheft.gov恢复计划并对企业数据安全义务违规执法的联邦贸易委员会（FTC）。<span class="credit">Kurt Kaiser, <a href="https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_3.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 #### 州法律
 
@@ -139,6 +150,11 @@ PIPA于2011年首次颁布，并于2020年、2023年及最近2026年2月进行�
 
 - **基本犯罪：** 五年以下有期徒刑或罚金。
 - **特别严重情节（第263条第(3)款）：** 六个月至十年有期徒刑。特别严重情节包括以营业方式实施、造成大额财产损失或利用信任地位。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Skimmer_card_reader.jpg/330px-Skimmer_card_reader.jpg" alt="银行卡侧录器" loading="lazy" />
+<figcaption>银行卡侧录器（复制品）；在德国，利用侧录实施的身份盗用按数据刺探罪（《刑法典》第202a条）和计算机诈骗罪（第263a条）追诉。<span class="credit">Intruder1319, <a href="https://commons.wikimedia.org/wiki/File:Skimmer_card_reader.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **第263a条——计算机欺诈（Computerbetrug）：**
 
@@ -228,6 +244,11 @@ GDPR自2018年5月25日起适用，为所有欧盟/欧洲经济区成员国提�
 **S. and Marper诉联合王国案（申请号30562/04和30566/04，2008年）：** 大审判庭裁定无限期保留未被定罪者的指纹、细胞样本和DNA档案违反了第8条。该判决强调个人数据（包括生物特征标识符）与身份有根本联系，必须加以保护免受滥用。
 
 **欧盟法院——Natsionalna agentsia za prihodite案（Case C-340/21，2023年）：** 欧盟法院明确，数据泄露后对个人数据可能被滥用的担忧本身即可构成GDPR第82条项下的非物质损害，即使尚未发生实际的身份盗窃。但仅凭泄露并不产生安全措施不充分的不可推翻推定。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Strasbourg-_European_Court_of_Human_Rights.jpg/1280px-Strasbourg-_European_Court_of_Human_Rights.jpg" alt="斯特拉斯堡的欧洲人权法院" loading="lazy" />
+<figcaption>在K.U.诉芬兰案（2008年）中裁定国家必须能够识别在网上冒用他人身份者的欧洲人权法院。<span class="credit">CherryX, <a href="https://commons.wikimedia.org/wiki/File:Strasbourg-_European_Court_of_Human_Rights.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

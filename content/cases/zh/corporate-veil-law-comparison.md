@@ -4,7 +4,8 @@ name: "刺破公司面纱：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["公司法", "责任法", "债权人保护"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Piercing_the_corporate_veil"
 lastUpdated: "2026-03-11"
@@ -95,6 +96,11 @@ Robert Thompson教授关于刺破公司面纱案件的里程碑实证研究（19
 
 德国法院和学者仅承认有限的、定义明确的刺破公司面纱类别：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="卡尔斯鲁厄的联邦最高法院（Bundesgerichtshof）" loading="lazy" />
+<figcaption>卡尔斯鲁厄的联邦最高法院（BGH）确立了揭开公司面纱责任（Durchgriffshaftung）的有限类型，包括Bremer Vulkan案（2001年）和Trihotel案（2007年）中的破坏存续干预。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Vermögensvermischung（资产混同）：** 当股东的个人资产与公司资产彻底混同以至于无法分离时，公司的独立身份即被无视。联邦最高法院裁定混同无需是故意的；使分离成为不可能的不充分记账即已足够。
 
 **Existenzvernichtender Eingriff（存在毁灭性干预）：** 经联邦最高法院在Trihotel判决（BGH, 2007年7月16日, II ZR 3/04）中重新阐释，该原则认为故意从公司提取资产从而摧毁公司偿付债权人能力的股东，根据BGB第826条（违背善良风俗的故意损害）承担个人责任。Trihotel判决将教义基础从刺破公司面纱转向直接侵权责任，使其在技术上成为公司对其股东的内部责任请求权，而非债权人的直接请求权。
@@ -123,6 +129,11 @@ Robert Thompson教授关于刺破公司面纱案件的里程碑实证研究（19
 
 欧盟法院通过"单一经济实体"概念在竞争法领域发展了强有力的母公司责任原则：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="卢森堡的欧盟法院" loading="lazy" />
+<figcaption>卢森堡的欧盟法院在Akzo Nobel v. Commission案（2009年）中推定母公司对其全资子公司具有决定性影响。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Akzo Nobel NV v. Commission (C-97/08 P，大审判庭2009年9月10日判决)：** 法院确立了一项可反驳的推定，即母公司对全资子公司行使决定性影响，使母公司对子公司的竞争法违规行为承担连带责任。母公司只能通过证明子公司在市场上独立行事来推翻该推定。
 
 **Eni SpA v. Commission (C-508/11 P, 2013)：** 法院确认该推定即使在母公司是控股公司且未直接参与子公司日常运营或反竞争行为的情况下也适用。
@@ -132,6 +143,11 @@ Robert Thompson教授关于刺破公司面纱案件的里程碑实证研究（19
 ### 欧洲人权法院判例法
 
 欧洲人权法院在诉诸司法和财产权的背景下处理了公司面纱问题：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡法院在Agrotexim v. Greece案（1995年）中将公司面纱视为股东主张自己是针对公司措施之受害者的障碍。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **CDI Holding Aktiengesellschaft and Others v. Slovakia（申请号37398/97，2001年10月18日判决）：** 法院承认在确定股东是否可以就公司财产提起诉请时，通常应尊重公司面纱，但在公司仅是股东权利载体的例外情况下可以无视。
 

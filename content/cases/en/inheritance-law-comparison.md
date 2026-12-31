@@ -4,7 +4,8 @@ name: "Inheritance: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Family Law", "Property Law", "Succession Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Testament_p.01_Victor_de_Marsac.jpg/1280px-Testament_p.01_Victor_de_Marsac.jpg"
+imageCredit: "GV3, <a href=\"https://commons.wikimedia.org/wiki/File:Testament_p.01_Victor_de_Marsac.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Inheritance"
 lastUpdated: "2026-03-11"
@@ -112,6 +113,11 @@ The UPC provides a model intestacy scheme:
 
 The federal estate tax applies to estates exceeding $13.61 million (2024 exemption, indexed for inflation) at a maximum rate of 40%. The Tax Cuts and Jobs Act of 2017 doubled the exemption from approximately $5.5 million, but this increase is scheduled to expire after December 31, 2025, reverting to approximately $7 million (adjusted for inflation). The unlimited marital deduction (26 U.S.C. Section 2056) allows tax-free transfers to the surviving spouse.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Internal_Revenue_Service_Building.jpg" alt="Internal Revenue Service Building in Washington, D.C." loading="lazy" />
+<figcaption>The Internal Revenue Service, which administers the federal estate tax.<span class="credit">Wallstreethotrod at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Internal_Revenue_Service_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Will Formalities
 
 Most states require a witnessed will (typically signed by the testator in the presence of at least two witnesses). The UPC permits holographic wills (Section 2-502) if the material portions are in the testator's handwriting. Electronic wills are increasingly recognized, with Nevada (2001), Indiana (2018), and several other states having enacted e-will statutes.
@@ -153,6 +159,11 @@ German intestacy follows the parentelic system (Parentelsystem):
 **Eligible claimants:** Descendants, parents (if no descendants), and the surviving spouse.
 
 **BVerfG Decision (BVerfGE 112, 332, April 19, 2005):** The Federal Constitutional Court held that the Pflichtteil is constitutionally mandated by Article 14(1) (property and inheritance) and Article 6(1) (protection of marriage and family) of the Grundgesetz. Complete disinheritance of children would violate the constitutional minimum participation in the deceased's estate that flows from the family relationship.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG" alt="Federal Constitutional Court in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Constitutional Court, which held in 2005 that the Pflichtteil is constitutionally mandated by Articles 14(1) and 6(1) of the Basic Law.<span class="credit">Guido Radig at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Will Forms
 
@@ -196,6 +207,11 @@ The EU Succession Regulation, effective August 17, 2015, establishes uniform con
 **Fabris v. France (Application No. 16574/08, Grand Chamber, February 7, 2013):** The Grand Chamber found a violation of Article 14 and Article 1 Protocol 1 where transitional legislation prevented a child born out of wedlock from benefiting from a new law equalizing inheritance rights.
 
 **Briani and Others v. Italy (Application No. 33817/18, November 14, 2023):** The Court addressed the right of heirs to challenge a will on grounds of undue influence under Article 1 Protocol 1.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights, Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights, which in Marckx v. Belgium (1979) required equal inheritance rights for children born out of wedlock.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### ECHR Article 1 Protocol 1
 

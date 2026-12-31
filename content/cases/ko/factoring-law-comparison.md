@@ -4,7 +4,8 @@ name: "팩토링 및 매출채권 금융: 비교법적 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법적 분석", "비교법", "상법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Onesimus_Ustonson_1772_invoice_and_receipt.jpg/1280px-Onesimus_Ustonson_1772_invoice_and_receipt.jpg"
+imageCredit: "Onesimus Ustonson, <a href=\"https://commons.wikimedia.org/wiki/File:Onesimus_Ustonson_1772_invoice_and_receipt.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Factoring_(finance)"
 lastUpdated: "2026-03-16"
@@ -110,6 +111,11 @@ lastUpdated: "2026-03-16"
 
 **BGB 제407조:** 채무자가 양도를 알지 못하고 양도인에게 변제하거나, 채무자와 양도인 간에 법률행위(상계 포함)가 이루어진 경우, 채무자는 양수인에 대해 보호된다. 이 조항은 통지의 실질적 중요성을 부여한다: 양도의 유효성에 법적으로 요구되지는 않으나, 통지는 채무자가 양도인에 대한 변제로 채무를 면하는 것을 방지한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(BGH)" loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH)<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 팩토링 계약법
 
 독일법은 "에히테스 팩토링"(상환청구 불가 팩토링, 팩토링 회사가 신용위험을 부담)과 "운에히테스 팩토링"(상환청구 가능 팩토링, 양도인이 신용위험을 유보)을 구분한다. 이 구분은 회계 처리, 도산법 분류, 규제 요건에 대해 중대한 결과를 가진다.
@@ -136,6 +142,11 @@ lastUpdated: "2026-03-16"
 
 1988년 5월 28일에 채택된 오타와 협약은 팩토링을 구체적으로 다루는 최초의 국제 문서이다. 1995년 5월 1일에 발효되었으며, 비교적 적은 수의 국가(프랑스, 이탈리아, 독일, 헝가리, 라트비아, 나이지리아 포함, 한국, 미국, 영국 미비준)가 비준하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Sede_UNIDROIT_Roma.jpeg/1280px-Sede_UNIDROIT_Roma.jpeg" alt="1988년 국제팩토링에 관한 오타와 협약을 성안한 UNIDROIT의 본부(로마 알도브란디니 저택)" loading="lazy" />
+<figcaption>1988년 국제팩토링에 관한 오타와 협약을 성안한 UNIDROIT의 본부(로마 알도브란디니 저택)<span class="credit">Carlo Dani, <a href="https://commons.wikimedia.org/wiki/File:Sede_UNIDROIT_Roma.jpeg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **제1조 -- 범위:** 협약은 팩토링 회사가 공급자에 대한 금융, 매출채권 관련 계정 유지, 매출채권 추심, 채무자 지급불이행에 대한 보호 중 최소 두 가지 기능을 수행하는 팩토링 계약에 적용된다.
 
 **제6조 -- 양도금지특약 배제:** 공급자로부터 팩토링 회사에 대한 매출채권 양도는 공급자와 채무자 간에 양도를 금지하는 합의가 있더라도 유효하다. 이 조항은 채택 당시 획기적이었으며 이후 국내법 발전에 영향을 미쳤다.
@@ -153,6 +164,11 @@ lastUpdated: "2026-03-16"
 ### EU 지급지연지침 2011/7/EU
 
 이 지침은 최대 지급기한(공공기관 30일, 기업 간 명시적 합의가 없는 한 60일)과 지급지연에 대한 자동 이자를 설정하여 상사거래에서의 지급지연에 대응한다. 지급 불확실성을 줄임으로써 이 지침은 매출채권을 더 예측 가능하고 가치 있게 만들어 간접적으로 팩토링을 지원한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="유럽연합 집행위원회 본부인 브뤼셀 베를레몽 빌딩" loading="lazy" />
+<figcaption>유럽연합 집행위원회 본부인 브뤼셀 베를레몽 빌딩<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### EU 자금세탁방지 체계
 

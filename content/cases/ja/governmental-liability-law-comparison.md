@@ -4,7 +4,8 @@ name: "政府の不法行為責任：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "公法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg"
+imageCredit: "Gerd Eichmann, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sovereign_immunity"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 韓国の政府責任制度は、法の支配への憲法上のコミットメントと国家権力に対する個人の権利保護を反映しており、大陸法の伝統と韓国の憲法判例の両方にそのルーツを有している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="国家賠償法に基づく国家賠償訴訟の最終審である韓国大法院。" loading="lazy" />
+<figcaption>国家賠償法に基づく国家賠償訴訟の最終審である韓国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **憲法上の根拠：** 大韓民国憲法（대한민국 헌법）第29条(1)は次のように規定している：「公務員の職務上の不法行為により損害を受けた国民は、法律の定めるところにより国家又は公共団体に対してその賠償を請求することができる。」この憲法上の保障が国家賠償法の基盤を形成している。
 
@@ -77,6 +83,11 @@ lastUpdated: "2026-03-16"
 
 米国の政府責任制度は、絶対的な主権免責から限定的な放棄の制度への歴史的発展を反映しており、連邦および州の責任規則の複雑なパッチワークを生み出している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="米国連邦議会議事堂。議会は1946年の連邦不法行為請求法（FTCA）で多くの不法行為について連邦の主権免責を放棄した。" loading="lazy" />
+<figcaption>米国連邦議会議事堂。議会は1946年の連邦不法行為請求法（FTCA）で多くの不法行為について連邦の主権免責を放棄した。<span class="credit">Architect of the Capitol (derivative work: O.J.), <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **主権免責の法理：** 「主権は不法を行い得ない」という法理は英国コモンローから継受され、Cohens v. Virginia, 19 U.S. (6 Wheat.) 264 (1821)において連邦法の原則として確立された。修正第11条は州に主権免責を拡張し、州自身の市民または他州の市民による連邦裁判所での州に対する訴訟を禁止している（Hans v. Louisiana, 134 U.S. 1 (1890)）。
 
 **連邦不法行為請求法（FTCA、28 U.S.C. Sections 1346(b), 2671-2680）：** 1946年に制定されたFTCAは、政府職員がその職務の範囲内で行動中に行った過失または不法行為から生じる不法行為請求について連邦の主権免責を放棄しており、米国が私人であれば行為が行われた場所の法に基づいて責任を負うであろう状況における請求を対象としている。
@@ -94,6 +105,11 @@ FTCAには主権免責を維持する重大な例外が含まれている：
 ### Section 1983と限定的免責
 
 **42 U.S.C. Section 1983：** 1871年の公民権法（Ku Klux Klan法）の一部として制定されたSection 1983は、州法の名の下に、合衆国憲法および法律によって保障された権利を他者から剥奪するいかなる者に対しても訴訟原因を規定している。Section 1983は州および地方公務員に対する憲法上の不法行為請求の主要な手段である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="Section 1983訴訟における限定的免責（qualified immunity）の法理を発展させた合衆国最高裁判所。" loading="lazy" />
+<figcaption>Section 1983訴訟における限定的免責（qualified immunity）の法理を発展させた合衆国最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **限定的免責（Qualified Immunity）：** 最高裁判所はSection 1983に基づいて訴えられた政府公務員の主要な防御手段として限定的免責の法理を発展させてきた。この法理の下、公務員は「合理的な人が知り得たであろう『明確に確立された』法定または憲法上の権利」を侵害しない限り、民事損害賠償の責任を負わない（Harlow v. Fitzgerald, 457 U.S. 800 (1982)）。「明確に確立された」要件は厳格に解釈されており、裁判所は既存の判例において高度の事実的特定性を要求している（Ashcroft v. al-Kidd, 563 U.S. 731 (2011)）。限定的免責は過度の武力行使やその他の重大な不法行為を保護するものとして学者、活動家、一部の裁判官から広く批判されているが、同法理を修正または廃止する立法提案（George Floyd Justice in Policing Actなど）は制定されていない。
 
@@ -155,6 +171,11 @@ Amtshaftungの請求は行政裁判所ではなく、通常の民事裁判所（
 
 欧州人権条約第41条は次のように規定している：「裁判所が条約またはその議定書の違反があったと認定し、かつ関係締約国の国内法が部分的な賠償のみを許す場合、裁判所は必要に応じて被害者に対し公正な満足を与える。」
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **公正な満足の範囲：** 欧州人権裁判所は以下を認容し得る：(1) 財産的損害（違反によって直接引き起こされた物質的損失）；(2) 非財産的損害（精神的苦痛、苦悩、挫折、不便）；(3) 費用および経費（国内手続きおよび条約手続きで発生した弁護士費用その他の費用）。裁判所は認容額の決定において広範な裁量を行使し、厳格な因果関係の原則ではなく衡平の基礎に基づいて判断している。
 
 **主要判例：**
@@ -172,6 +193,11 @@ Amtshaftungの請求は行政裁判所ではなく、通常の民事裁判所（
 ### EU法――Francovich原則（EU法違反に対する国家責任）
 
 CJEUによるEU法違反に対する加盟国責任の原則の発展は、政府責任の法理に対する最も重要な貢献のひとつを代表している：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Francovich判決（1991年）でEU法違反に対する国家責任を確立した欧州連合司法裁判所。" loading="lazy" />
+<figcaption>Francovich判決（1991年）でEU法違反に対する国家責任を確立した欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Francovich v. Italy (Joined Cases C-6/90 and C-9/90, 1991)：** 裁判所は、加盟国がEU指令の国内法化を怠ったことによって個人に生じた損害について、加盟国が補償する責任を負うことを確立した。裁判所は、国家責任は「条約の体系に内在する」ものであり、EU法の完全な実効性を確保するために必要であるとした。
 

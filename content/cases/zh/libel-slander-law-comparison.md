@@ -4,7 +4,8 @@ name: "诽谤与中伤：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["媒体法", "言论自由", "侵权法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Heed_Their_Rising_Voices.jpg"
+imageCredit: "Committee to Defend Martin Luther King and the Struggle for Freedom in the South, <a href=\"https://commons.wikimedia.org/wiki/File:Heed_Their_Rising_Voices.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Defamation"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ lastUpdated: "2026-03-11"
 
 美国在名誉侵害案件中为言论提供最广泛的保护，主要通过最高法院解释的第一修正案。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="在纽约时报诉沙利文案(1964年)中确立“实际恶意”标准的美国联邦最高法院" loading="lazy" />
+<figcaption>在纽约时报诉沙利文案(1964年)中确立“实际恶意”标准的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **New York Times Co. v. Sullivan, 376 U.S. 254 (1964)：** 这一奠基性案件将名誉侵害法宪法化。亚拉巴马州蒙哥马利市专员L.B. Sullivan因《纽约时报》刊登的一则包含轻微事实错误的民权抗议广告而起诉该报。最高法院裁定，第一修正案要求公职人员在名誉侵害诉讼中证明"实际恶意"——即被告"明知陈述虚假或对陈述是否虚假漠不关心"地发布了该陈述。
 
 **Curtis Publishing Co. v. Butts and Associated Press v. Walker, 388 U.S. 130 (1967)：** 将实际恶意标准扩展到并非政府官员但在公共争议中占有突出地位的"公众人物"。
@@ -107,6 +113,11 @@ lastUpdated: "2026-03-11"
 
 联邦宪法法院（Bundesverfassungsgericht）发展了广泛的判例法，在一般人格权（Allgemeines Persönlichkeitsrecht，源自《基本法》第1条第1款和第2条第1款）与言论自由（Meinungsfreiheit，《基本法》第5条第1款）之间进行权衡：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="作出吕特案判决(1958年)的卡尔斯鲁厄联邦宪法法院" loading="lazy" />
+<figcaption>作出吕特案判决(1958年)的卡尔斯鲁厄联邦宪法法院。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **吕特案（Lüth Decision, BVerfGE 7, 198 (1958))：** 这一奠基性案件确立了基本权利对所有法律领域（包括私法）具有"辐射效力"（Ausstrahlungswirkung）。法院裁定，在涉及公共辩论的案件中必须赋予言论自由特别权重。
 
 **施密德-明镜案（Schmid-Spiegel Decision, BVerfGE 12, 113 (1961))：** 确立了价值判断（Werturteile）比事实主张（Tatsachenbehauptungen）受到更大保护，且对公众人物公务行为的批评应获得更广泛保护。
@@ -122,6 +133,11 @@ lastUpdated: "2026-03-11"
 ### ECHR判例法
 
 欧洲人权法院在名誉侵害案件中发展了广泛的判例法，在第10条（言论自由）和第8条（尊重私人生活的权利）之间进行权衡。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Lingens v. Austria (Application No. 9815/82, Judgment of July 8, 1986)：** 法院认定奥地利以诽谤总理罪判处一名记者有罪违反了第10条，确立了政治家必须容忍比普通公民更大程度批评的原则，且对政治评论的刑事制裁需要严格的正当化理由。
 

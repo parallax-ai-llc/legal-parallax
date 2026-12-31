@@ -4,7 +4,8 @@ name: "Code of Hammurabi: A Historical Legal Comparison"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["Legal History", "Comparative Law", "Ancient Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG"
+imageCredit: "Mbzt, <a href=\"https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Code_of_Hammurabi"
 lastUpdated: "2026-03-16"
@@ -35,6 +36,11 @@ The Laws of Eshnunna (ca. 1930 BC), discovered at Tell Abu Harmal near Baghdad a
 
 The Code of Lipit-Ishtar (ca. 1934-1924 BC), king of Isin, survives on tablets excavated at Nippur. Its approximately 38 legible provisions cover property rental, orchard management, inheritance, and slavery. Like Ur-Nammu, Lipit-Ishtar favored monetary compensation over physical retaliation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/11/Ur_Nammu_code_Istanbul_cropped.jpg" alt="A tablet of the Code of Ur-Nammu (c. 2100 BCE), the oldest surviving law code, in the Istanbul Archaeology Museums." loading="lazy" />
+<figcaption>A tablet of the Code of Ur-Nammu (c. 2100 BCE), the oldest surviving law code, in the Istanbul Archaeology Museums.<span class="credit">Ur-Nammu, <a href="https://commons.wikimedia.org/wiki/File:Ur_Nammu_code_Istanbul_cropped.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### Structure and Content of Hammurabi's Code
 
 Hammurabi's code is organized thematically rather than by legal category in the modern sense. The 282 provisions (with Laws 13, 66-99 largely missing from the stele due to erasure or damage) may be grouped roughly as follows:
@@ -56,6 +62,11 @@ The lex talionis provisions are class-dependent. Law 196 states: "If a man destr
 
 The prologue presents Hammurabi as chosen by Anu and Enlil "to make justice prevail in the land, to destroy the wicked and the evil, that the strong might not oppress the weak." This invocation of divine mandate for justice is paralleled in Egyptian concepts of Ma'at (cosmic order and justice) and, much later, in the Chinese Mandate of Heaven (tianming). The epilogue curses any future ruler who alters the laws and invites the oppressed to read the stele for guidance -- an early articulation of the principle that law should be publicly accessible and knowable.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG/1280px-P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG" alt="The relief atop the Hammurabi stele shows the king before the sun god Shamash, the divine source of justice." loading="lazy" />
+<figcaption>The relief atop the Hammurabi stele shows the king before the sun god Shamash, the divine source of justice.<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050771_Louvre_code_Hammurabi_bas_relief_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ## Roman Law
 
 ### The Twelve Tables and Early Roman Legal Development
@@ -70,6 +81,11 @@ Unlike the Mesopotamian tradition, Roman law evolved primarily through jurists' 
 
 The Corpus Juris Civilis (529-534 AD), commissioned by Emperor Justinian and compiled under the direction of Tribonian, represented the most ambitious legal codification since Hammurabi. Its four components -- the Codex (imperial constitutions), the Digest or Pandects (50 books of juristic writings), the Institutes (a teaching manual), and the Novellae (new laws) -- systematized nearly a millennium of Roman legal development. The Digest alone preserved extracts from 39 jurists spanning several centuries, organized into 432 titles across 50 books. This monumental work would be "rediscovered" in Western Europe in the 11th century at Bologna, triggering the reception of Roman law that transformed European legal systems.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Meister_von_San_Vitale_in_Ravenna_003.jpg/1280px-Meister_von_San_Vitale_in_Ravenna_003.jpg" alt="Emperor Justinian I and his court, mosaic in the Basilica of San Vitale, Ravenna (c. 547)." loading="lazy" />
+<figcaption>Emperor Justinian I and his court, mosaic in the Basilica of San Vitale, Ravenna (c. 547).<span class="credit">Meister von San Vitale in Ravenna, <a href="https://commons.wikimedia.org/wiki/File:Meister_von_San_Vitale_in_Ravenna_003.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Parallels with Hammurabi
 
 Both codes addressed similar concerns: false accusation (Hammurabi Law 1-4; Twelve Tables VIII.23 on calumny), property boundaries (Hammurabi Law 59-66; Twelve Tables VII on land disputes), professional liability (Hammurabi Laws 215-223 on surgeons; Digest 9.2 on the lex Aquilia for wrongful damage), and family authority (Hammurabi's regulation of paternal power; the Roman patria potestas). However, Roman law's distinctive achievement was the development of abstract legal principles -- bona fides, aequitas, ius naturale -- that transcended casuistic formulation.
@@ -79,6 +95,11 @@ Both codes addressed similar concerns: false accusation (Hammurabi Law 1-4; Twel
 ### The Chinese Legalist Tradition
 
 The earliest Chinese legal codes emerged from the Legalist (fajia) school, particularly the reforms of Shang Yang in the state of Qin (ca. 350 BC) and the theoretical writings of Han Feizi (ca. 280-233 BC). The Book of Lord Shang (Shangjunshu) advocated a system of clear, publicly promulgated laws with severe and certain penalties, a philosophy that finds echoes in the deterrence rationale underlying Hammurabi's harsh penalties. The Qin Code, partially recovered from the Shuihudi bamboo strips (discovered 1975, dated to 217 BC), reveals a detailed administrative and penal system including corvee labor regulations, agricultural management, and graduated punishments.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Qin_Shi_Huang.jpg" alt="Qin Shi Huang, first emperor of China, whose state was built on Legalist law (later portrait)." loading="lazy" />
+<figcaption>Qin Shi Huang, first emperor of China, whose state was built on Legalist law (later portrait).<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Qin_Shi_Huang.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### The Tang Code and Its Legacy
 
@@ -114,9 +135,19 @@ The migration-era Germanic peoples produced a series of written legal codes betw
 
 The wergild (man-price) system -- a schedule of compensatory payments for killing or injuring persons of different social rank -- offers the most direct parallel to Hammurabi's graduated penalties. The Lex Salica, Title XLII, set the wergild of a free Frank at 200 solidi, while a Roman living under Frankish rule was valued at only 100 solidi. Killing a count or royal official attracted a wergild of 600 solidi (Title LIV). This status-based compensation mirrors Hammurabi's differential treatment of the awilum, mushkenum, and wardum with remarkable precision, despite emerging from a wholly independent cultural tradition nearly two millennia later.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Lex_Salica_Wandalgarius_03.jpg/1280px-Lex_Salica_Wandalgarius_03.jpg" alt="A page of the Lex Salica, the law of the Salian Franks, in the Wandalgarius manuscript (793)." loading="lazy" />
+<figcaption>A page of the Lex Salica, the law of the Salian Franks, in the Wandalgarius manuscript (793).<span class="credit">Abbey library of St. Gallen, <a href="https://commons.wikimedia.org/wiki/File:Lex_Salica_Wandalgarius_03.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Canon Law and the Papal Legal System
 
 The development of canon law through Gratian's Decretum (ca. 1140) and the subsequent collections (the Liber Extra of 1234, the Liber Sextus of 1298, and the Clementinae of 1317, collectively known as the Corpus Juris Canonici) created a parallel legal system governing marriage, legitimacy, wills, oaths, and ecclesiastical jurisdiction. Canon law's engagement with Roman law texts (the Corpus Juris Civilis was studied alongside the Decretum at Bologna from the 12th century) produced a sophisticated jurisprudence that synthesized Roman legal reasoning with Christian theology.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Gratian.jpg" alt="Gratian, compiler of the Decretum (c. 1140), in a 13th-century manuscript." loading="lazy" />
+<figcaption>Gratian, compiler of the Decretum (c. 1140), in a 13th-century manuscript.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Gratian.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Feudal Law and Land Tenure
 
@@ -131,6 +162,11 @@ English common law traces its origins to the Anglo-Saxon legal codes, beginning 
 ### The Norman Transformation and Royal Courts
 
 The Norman Conquest of 1066 transformed English law by centralizing judicial authority. Henry II's legal reforms (1154-1189) established the system of itinerant royal justices and standardized writs that created a uniform "common" law across England. The Assize of Clarendon (1166) and the Assize of Northampton (1176) established the grand jury system and regularized criminal procedure. Ranulf de Glanvill's Tractatus de Legibus et Consuetudinibus Regni Angliae (ca. 1187) was the first systematic treatment of English common law.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Domesday-book-1804x972.jpg/1280px-Domesday-book-1804x972.jpg" alt="The Domesday Book (1086), the great survey of landholding ordered by William the Conqueror." loading="lazy" />
+<figcaption>The Domesday Book (1086), the great survey of landholding ordered by William the Conqueror.<span class="credit">Andrews, William, <a href="https://commons.wikimedia.org/wiki/File:Domesday-book-1804x972.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Comparative Observations
 

@@ -4,7 +4,8 @@ name: "アルゴリズム価格設定規制：各法域間の比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "競争法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Store_Electronic_Systems_S-tag_Electronic_Shelf_Label.JPG/1280px-Store_Electronic_Systems_S-tag_Electronic_Shelf_Label.JPG"
+imageCredit: "Fdzevbez55, <a href=\"https://commons.wikimedia.org/wiki/File:Store_Electronic_Systems_S-tag_Electronic_Shelf_Label.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Dynamic_pricing"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-16"
 
 KFTCのアルゴリズム価格設定へのアプローチはいくつかの段階を経て進化してきた。当初、委員会はダイナミックプライシングを一般に競争促進的であり、効率的な価格発見を可能にすると見ていた。しかし、Coupang、11st（11번가）、Gmarketなどのプラットフォーム上での競合販売者間のアルゴリズム協調に関する証拠が増加したことにより、2022年から調査が開始された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="政府世宗庁舎にある韓国公正取引委員会。" loading="lazy" />
+<figcaption>政府世宗庁舎にある韓国公正取引委員会。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 韓国のアプローチの特徴的な要素は、KFTCが「プラットフォーム促進型アルゴリズム的共謀」——マーケットプレイスプラットフォームの推奨価格アルゴリズムが競合販売者間の価格を事実上調整する場合——に焦点を当てていることである。KFTCは2023年に「プラットフォーム経済における競争問題に関するガイドライン」を発表し、プラットフォームによって推奨または義務づけられた価格設定アルゴリズムが第19条に基づく促進的協調を構成しうるリスクに具体的に対処している。
 
 韓国はまた、配車サービス部門におけるサージプライシングをほとんどの法域よりも積極的に規制している。旅客自動車運送事業法（여객자동차 운수사업법）はモビリティプラットフォームの運賃割増を制限し、ピーク需要時の割増を1.5倍に制限している。この規定はKakao Mobilityのダイナミックプライシング慣行に対する苦情に直接対応して制定された。
@@ -62,6 +68,11 @@ KFTCのアルゴリズム価格設定へのアプローチはいくつかの段�
 ### 連邦の枠組み
 
 米国はアルゴリズム価格設定に対処するために100年来の独占禁止法に依拠しており、FTCの消費者保護権限で補完している：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Robert_F._Kennedy_Department_of_Justice_Building.jpg/1280px-Robert_F._Kennedy_Department_of_Justice_Building.jpg" alt="司法省反トラスト局が置かれるワシントンD.C.のロバート・F・ケネディ司法省ビル。" loading="lazy" />
+<figcaption>司法省反トラスト局が置かれるワシントンD.C.のロバート・F・ケネディ司法省ビル。<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - **Sherman独占禁止法 § 1 (15 U.S.C. § 1)：** 「取引を制限するあらゆる契約、結合、または共謀」を禁止している。DOJは価格設定アルゴリズムを通じて実施される合意は握手を通じて実施される合意と同様に違法であるとの立場をとっている。中核的な法的問題は、競合企業が類似の価格設定アルゴリズムを使用して超競争的価格に収斂するアルゴリズム的並行行動が「合意」に該当するか、それとも適法な意識的並行行動に過ぎないかということである。DOJの2023年のRealPage訴追はアルゴリズム的共謀理論を直接対象とする初の重要な連邦執行措置を代表している。
 
@@ -107,6 +118,11 @@ KFTCのアルゴリズム価格設定へのアプローチはいくつかの段�
 
 連邦カルテル庁はアルゴリズム的競争問題に関するグローバルな思想的リーダーとしての地位を確立している。同庁の2019年の研究「アルゴリズムと競争」（Algorithmen und Wettbewerb）は、アルゴリズム的共謀リスクの四つのカテゴリーを特定した：(1) 既存の人間の共謀の手段としてのアルゴリズム、(2) 共有アルゴリズムが競合他社を調整するハブ・アンド・スポーク型の取り決め、(3) アルゴリズムが明示的な設計なしに協調を学習する予測可能なエージェント状況、(4) 自己学習アルゴリズムが独自に協調的戦略を発展させる自律的機械共謀。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Bundeskartellamt_in_Bonn_Haus_1.jpg/1280px-Bundeskartellamt_in_Bonn_Haus_1.jpg" alt="ボンにあるドイツ連邦カルテル庁。" loading="lazy" />
+<figcaption>ボンにあるドイツ連邦カルテル庁。<span class="credit">Tefo, <a href="https://commons.wikimedia.org/wiki/File:Bundeskartellamt_in_Bonn_Haus_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 GWB § 19aの指定メカニズムは特に効果的であることが証明されている：連邦カルテル庁はMeta（2023年1月）、Amazon（2023年7月）、Apple（2023年4月）、Alphabet/Google（2023年12月）、Microsoft（2024年9月）を市場横断的に卓越した重要性を有する企業として指定し、これらの価格設定アルゴリズムおよび自己優遇慣行への標的を定めた介入を可能にしている。
 
 ### 注目すべき事件
@@ -122,6 +138,11 @@ GWB § 19aの指定メカニズムは特に効果的であることが証明さ�
 ### 条約条項
 
 - **議定書第1号第1条——財産の保護：** 搾取的または差別的な価格設定を通じて消費者余剰を事実上収奪するアルゴリズム価格設定慣行は、市場濫用を規制する国家の積極的義務を確立する財産権の保護に関わりうる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="欧州委員会本部が置かれるブリュッセルのベルレモン・ビル。" loading="lazy" />
+<figcaption>欧州委員会本部が置かれるブリュッセルのベルレモン・ビル。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - **第14条——差別の禁止：** 保護特性（人種、民族、国籍など、代理データを通じて検出可能なもの）に基づいて消費者に体系的に高い価格を課すパーソナライズドプライシングは、経済的権利と結合した場合に第14条に関わる。
 

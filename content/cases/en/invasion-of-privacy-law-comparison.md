@@ -4,7 +4,8 @@ name: "Invasion of Privacy: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Tort Law", "Privacy Rights", "Data Protection"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Louis_Brandeis_portrait%2C_1915.jpg/250px-Louis_Brandeis_portrait%2C_1915.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Louis_Brandeis_portrait,_1915.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Invasion_of_privacy"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ South Korea's privacy protection framework combines constitutional guarantees, c
 ### Constitutional Foundation
 
 Article 17 of the Constitution provides: "The privacy of no citizen shall be infringed" (모든 국민은 사생활의 비밀과 자유를 침해받지 아니한다). Article 18 guarantees the secrecy of correspondence. The Constitutional Court (헌법재판소) has interpreted these provisions expansively.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="Constitutional Court of Korea" loading="lazy" />
+<figcaption>The Constitutional Court of Korea, which recognizes the right to informational self-determination under Articles 10 and 17 of the Constitution.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **Fingerprint Collection Decision (2005HunMa513, 2005):** The Constitutional Court recognized the "right to informational self-determination" (개인정보자기결정권) as a constitutionally protected right, holding that mandatory fingerprint collection for national ID cards required strict proportionality review.
 
@@ -99,6 +105,11 @@ The Federal Constitutional Court (Bundesverfassungsgericht) derived the general 
 
 **Right to Informational Self-Determination (Recht auf informationelle Selbstbestimmung):** Established in the Census Decision (Volkszählungsurteil, BVerfGE 65, 1, December 15, 1983), this right guarantees the individual's authority to determine the disclosure and use of their personal data. The Federal Constitutional Court held that the free development of personality requires protection against unlimited collection, storage, use, and transmission of personal data.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG" alt="Federal Constitutional Court in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Constitutional Court, which established the right to informational self-determination in its 1983 Census Decision.<span class="credit">Guido Radig at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Right to Confidentiality and Integrity of IT Systems (Grundrecht auf Gewährleistung der Vertraulichkeit und Integrität informationstechnischer Systeme):** Established in the Federal Trojan Decision (BVerfGE 120, 274, February 27, 2008), this "computer basic right" protects against state infiltration of personal IT systems.
 
 ### Tort Protection
@@ -128,6 +139,11 @@ Article 8 of the ECHR guarantees the right to respect for private and family lif
 Regulation (EU) 2016/679, applicable since May 25, 2018, establishes comprehensive data protection rules across the EU and EEA. Key provisions include:
 
 **Article 5 -- Principles:** Lawfulness, fairness, transparency; purpose limitation; data minimisation; accuracy; storage limitation; integrity and confidentiality; accountability.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union, the final interpreter of the GDPR.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 17 -- Right to Erasure:** The "right to be forgotten," building on the CJEU's Google Spain SL v. AEPD (C-131/12, 2014) decision, which held that search engine operators must delist results that are inadequate, irrelevant, or excessive in relation to the purposes of processing.
 

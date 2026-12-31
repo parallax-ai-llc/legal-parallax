@@ -4,7 +4,8 @@ name: "仇恨犯罪：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "民权", "反歧视法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg/1280px-Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg"
+imageCredit: "Nize Nicolai Schäfer, <a href=\"https://commons.wikimedia.org/wiki/File:Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hate_crime"
 lastUpdated: "2026-03-11"
@@ -127,6 +128,11 @@ lastUpdated: "2026-03-11"
 
 **United States v. Cannon（2011年）：**《马修·谢帕德法》下首批成功起诉之一。被告因在肯塔基州因受害者的性取向而对其进行攻击而被定罪，被判处联邦监禁。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="在 Wisconsin v. Mitchell（1993年）案中维持仇恨动机犯罪加重量刑的美国联邦最高法院。" loading="lazy" />
+<figcaption>在 Wisconsin v. Mitchell（1993年）案中维持仇恨动机犯罪加重量刑的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 仇恨犯罪统计
 
 FBI仇恨犯罪统计项目在UCR系统下运作，每年报告偏见动机犯罪事件。报告系统现涵盖六类偏见动机和34种具体偏见类型。持续的漏报仍然是重大的方法论问题；司法统计局估计，仇恨犯罪的实际数量大大超过报告数字，因为许多受害者不向执法部门报告，且许多执法机构未充分参与报告项目。
@@ -180,6 +186,11 @@ NetzDG已部分被欧盟《数字服务法》（Regulation 2022/2065）取代，
 
 **联邦宪法法院——BVerfG, 1 BvR 673/18（2018年）：**联邦宪法法院驳回了对否认大屠杀定罪的宪法诉愿，确认第130条第3款不违反《基本法》第5条（言论自由）。法院裁定，否认大屠杀不是受保护的言论，因为它构成已被确定性证伪的事实主张，其传播本质上侵犯了受害者的尊严。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2018年维持否认大屠杀罪刑规定合宪的卡尔斯鲁厄联邦宪法法院。" loading="lazy" />
+<figcaption>2018年维持否认大屠杀罪刑规定合宪的卡尔斯鲁厄联邦宪法法院。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 执法统计
 
 2024年，德国当局记录了5,097起Volksverhetzung案件，约占所有政治动机犯罪（politisch motivierte Kriminalität, PMK）的10.84%。联邦刑事警察局（Bundeskriminalamt, BKA）将大多数Volksverhetzung犯罪归类为右翼极端主义。自2010年代以来执法力度加大，受网络仇恨言论增加、2015-2016年移民危机以及2023年10月7日哈马斯袭击以色列后反犹太主义事件增多的推动。
@@ -209,6 +220,11 @@ NetzDG已部分被欧盟《数字服务法》（Regulation 2022/2065）取代，
 **Lehideux and Isorni v. France，申诉号24662/94（1998年）：**大审判庭确立了否认或修正"明确确立的历史事实——如大屠杀"被第17条从第10条保护中排除的原则。法院将此案区分开来，认定违反了第10条，因为申请人的出版物虽然对贝当元帅持正面评价，但未否认或修正大屠杀事实。
 
 **Identoba and Others v. Georgia，申诉号73235/12（2015年）：**法院裁定格鲁吉亚在"国际反恐同日"期间未能保护LGBTQ+示威者免受暴力攻击，违反了第3条（禁止酷刑和不人道待遇）、第8条（尊重私人生活的权利）和第14条（非歧视）。该案确立了国家调查和起诉偏见动机暴力的积极义务。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 欧盟框架决定2008/913/JHA
 
@@ -242,6 +258,11 @@ NetzDG已部分被欧盟《数字服务法》（Regulation 2022/2065）取代，
 ### 数字服务法（Regulation 2022/2065）
 
 欧盟《数字服务法》于2024年2月17日全面生效，为在线平台的内容审核建立了全面框架，包括与仇恨言论相关的义务。超大型在线平台（VLOPs）和超大型在线搜索引擎（VLOSEs）须进行系统性风险评估，包括评估违法内容（如仇恨言论）传播的风险，并采取相称的缓解措施。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="2022年通过《数字服务法》的斯特拉斯堡欧洲议会全体会议厅。" loading="lazy" />
+<figcaption>2022年通过《数字服务法》的斯特拉斯堡欧洲议会全体会议厅。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

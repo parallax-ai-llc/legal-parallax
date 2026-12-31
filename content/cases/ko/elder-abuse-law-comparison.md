@@ -4,7 +4,8 @@ name: "노인 학대: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["가족법", "형법", "사회복지법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Alters-_und_Pflegeheim_Wangensbach_in_K%C3%BCsnacht_ZH.jpg"
+imageCredit: "Saxifraga mutata, <a href=\"https://commons.wikimedia.org/wiki/File:Alters-_und_Pflegeheim_Wangensbach_in_K%C3%BCsnacht_ZH.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Elder_abuse"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ lastUpdated: "2026-03-11"
 
 EJA는 여러 제도적 메커니즘을 구축하였다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="미국 의회가 자리한 워싱턴 D.C.의 국회의사당." loading="lazy" />
+<figcaption>미국 의회가 자리한 워싱턴 D.C.의 국회의사당.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **노인정의조정위원회:** 보건복지부 장관이 의장을 맡으며, HHS, DOJ, FTC, CFPB를 포함한 부처 간 연방 노인 정의 활동을 조율한다.
 
 **노인 학대·방임·착취 자문위원회:** 노인정의조정위원회에 정책, 연구, 실무에 관한 권고를 제공한다.
@@ -116,6 +122,11 @@ StGB 제225조(Misshandlung von Schutzbefohlenen)는 특히 관련성이 높으�
 
 **양로원법(Heimgesetz) 및 주 후속 법률:** 1974년에 최초 제정된 연방 양로원법은 주거 요양시설의 최소 기준을 확립하고 주 점검을 규정하였다. 2006년 연방주의 개혁에 따라 요양원에 대한 규제 권한이 주(Länder)로 이전되었으며, 각 주는 독자적인 후속 법률을 제정하였다(예: 노르트라인-베스트팔렌의 주거참여법(Wohn- und Teilhabegesetz), 바이에른의 요양주거품질법(Pflege- und Wohnqualitätsgesetz)).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/20190910105DR_Dresden-Mockritz_Pflegeheim_Olga_K%C3%B6rner.jpg/1280px-20190910105DR_Dresden-Mockritz_Pflegeheim_Olga_K%C3%B6rner.jpg" alt="드레스덴의 요양원. 독일의 요양시설은 주정부 감독기관의 점검을 받는다." loading="lazy" />
+<figcaption>드레스덴의 요양원. 독일의 요양시설은 주정부 감독기관의 점검을 받는다.<span class="credit">Jörg Blobelt, <a href="https://commons.wikimedia.org/wiki/File:20190910105DR_Dresden-Mockritz_Pflegeheim_Olga_K%C3%B6rner.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **의료서비스심사원(MD):** MD(이전 MDK -- 의료보험의료서비스심사원)는 모든 요양원과 재가요양 서비스에 대해 최소 연 1회 품질 점검을 수행한다. 점검 결과는 2009년부터 간병TÜV(Pflege-TÜV) 투명성 시스템을 통해 공개되었으며, 2019년 보다 의미 있는 품질 지표를 포함하도록 개혁되었다.
 
 ### 간병강화법(Pflegestärkungsgesetze)
@@ -135,6 +146,11 @@ StGB 제225조(Misshandlung von Schutzbefohlenen)는 특히 관련성이 높으�
 ### 유럽인권협약
 
 유럽인권재판소는 고령자를 포함한 취약 성인을 학대로부터 보호하기 위한 국가의 적극적 의무를 확립하는 판례를 발전시켰다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권 빌딩." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권 빌딩.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **제3조 -- 고문 및 비인도적 또는 굴욕적 처우의 금지:** 재판소는 제3조가 국가에게 관할권 내 개인이 사인에 의한 것을 포함하여 최소 심각성 기준 이하의 처우를 받지 않도록 보장하는 조치를 취할 것을 요구한다고 판시하였다.
 

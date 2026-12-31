@@ -4,7 +4,8 @@ name: "토지 보유 제도: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "Historical"
 occupation: ["법률사", "비교법", "농업법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg"
+imageCredit: "Limbourg brothers / Barthélemy d'Eyck, <a href=\"https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Land_tenure"
 lastUpdated: "2026-03-16"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-16"
 
 **사유지**: 농경지, 주택, 과수원의 사적 소유는 초기 왕조 시대부터 입증된다. 사유지는 매매 및 상속이 가능했지만, 매매 시 종종 가족의 동의가 필요했으며 정교한 증인 조항이 첨부된 문서로 기록되었다. 왕의 "백지 상태" 칙령(수메르어 amargi, 아카드어 andurarum, 히브리어 deror) 관행 -- 소비자 부채의 주기적 탕감과 채무 노예로 팔린 사람들의 복원 -- 은 소규모 토지 보유자를 영구적 박탈로부터 보호했다. 가장 유명한 것은 함무라비 왕조 이후 왕들이 선포한 misharum 칙령이다; Michael Hudson의 *...and forgive them their debts* (2018)는 이 관행이 고대 경제의 안정에 핵심적이었다고 주장한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Babylonian_Kassite_Kudurru_Boundary_Stone_Louvre_Museum.jpg/1280px-Babylonian_Kassite_Kudurru_Boundary_Stone_Louvre_Museum.jpg" alt="왕의 토지 수여를 기록한 카시트 왕조의 쿠두루(경계석), 루브르 박물관." loading="lazy" />
+<figcaption>왕의 토지 수여를 기록한 카시트 왕조의 쿠두루(경계석), 루브르 박물관.<span class="credit">Ywpark2003, <a href="https://commons.wikimedia.org/wiki/File:Babylonian_Kassite_Kudurru_Boundary_Stone_Louvre_Museum.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 이집트 토지 보유
 
 이집트의 토지 보유 제도는 나일 계곡에 대한 파라오의 주권 프레임워크 안에서 운영되었다. 고대 토지 보유에 관한 가장 중요한 문서 중 하나인 윌버 파피루스(기원전 약 1143년)는 중부 이집트 60마일 구간에 걸친 보유 현황을 기록하며, 기관적 및 사적 보유의 복잡한 모자이크를 보여준다. 신전 토지(특히 테베의 아몬 대신전 소유), 왕실 영지, 군사 보조 토지(khaato), 소규모 사유지가 공존했다. 파라오는 왕의 칙령으로 토지를 재분배할 수 있었고, 주기적인 나일강 범람은 재측량과 재배분을 필요로 했는데 -- 이것이 기하학(그리스어: "대지 측정")의 전설적 기원이다.
@@ -54,6 +60,11 @@ Alan K. Bowman의 *Egypt after the Pharaohs* (1986)는 프톨레마이오스 시
 로마의 영토 확장은 정복된 민족들로부터 몰수한 광대한 ager publicus(공유지)를 창출했다. 이 토지는 이론적으로 로마 시민에게 분배 가능했으나, 실제로는 노예 노동으로 대규모 장원(latifundia)을 세운 부유한 원로원 의원과 기사 계급이 점유했다. Licinian-Sextian 법안(기원전 367년)은 개인의 ager publicus 점유를 500유게라(약 120헥타르)로 제한했다고 전해지나, 집행은 미미했다.
 
 이에 따른 토지 소유의 집중은 소농이 밀려나면서 사회적 위기를 초래했다. 그라쿠스 형제의 토지 개혁이 이를 해결하려 시도했다: 티베리우스 그라쿠스의 Lex Agraria(기원전 133년)는 500유게라(아들 1인당 250유게라 추가, 최대 2명)를 초과하는 ager publicus를 무토지 시민에게 30유게라 단위로 재분배하는 토지위원회를 설립했다. 이 개혁은 격렬한 반대에 부딪혔고 티베리우스는 살해되었다; 그의 동생 가이우스가 개혁을 계속했으나(기원전 123-121년) 비슷한 운명을 맞았다. 기원전 111년의 Lex Agraria(부분적 비문 CIL I² 585로 보존)는 사실상 남은 ager publicus를 사유화하여 재분배 프로그램을 종결시켰다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Eugene_Guillaume_-_the_Gracchi.jpg/1280px-Eugene_Guillaume_-_the_Gracchi.jpg" alt="외젠 기욤의 조각 「그라쿠스 형제」. 티베리우스와 가이우스 그라쿠스는 공유지(ager publicus) 재분배를 시도했다." loading="lazy" />
+<figcaption>외젠 기욤의 조각 「그라쿠스 형제」. 티베리우스와 가이우스 그라쿠스는 공유지(ager publicus) 재분배를 시도했다.<span class="credit">Jean-Baptiste Claude Eugène Guillaume, <a href="https://commons.wikimedia.org/wiki/File:Eugene_Guillaume_-_the_Gracchi.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Latifundia
 
@@ -128,6 +139,11 @@ Halil Inalcik의 *The Ottoman Empire: The Classical Age, 1300-1600* (1973)과 �
 
 노르만 정복 후 20년 만에 편찬된 둠스데이 북(1086)은 영국 토지 보유의 특출한 스냅샷을 제공하며, 영국 내 거의 모든 영지의 보유자, 가치, 의무를 기록한다. 이것은 왕관으로부터 직접 보유하는 약 180명의 직속 봉신이 지배하는 경관을 보여주며, 광범위한 교회 보유(영국 평가 가치의 약 4분의 1)와 복잡한 하위 봉신의 모자이크를 드러낸다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Domesday-book-1804x972.jpg/1280px-Domesday-book-1804x972.jpg" alt="정복왕 윌리엄이 명한 토지 조사 기록인 둠즈데이 북(1086)." loading="lazy" />
+<figcaption>정복왕 윌리엄이 명한 토지 조사 기록인 둠즈데이 북(1086).<span class="credit">Andrews, William, <a href="https://commons.wikimedia.org/wiki/File:Domesday-book-1804x972.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 장원 제도
 
 장원은 지역 수준에서 농업 생산을 조직했다. 전형적인 장원 토지 구분은 다음과 같다:
@@ -149,6 +165,11 @@ Halil Inalcik의 *The Ottoman Empire: The Classical Age, 1300-1600* (1973)과 �
 **의회 인클로저 (18-19세기)**: 의회 개별 법률(1750-1850년 사이 4,000건 이상의 Enclosure Acts와 1801, 1836, 1845년의 일반 인클로저법)에 의해 실행되었다. 이는 개방 경작지의 경작 조, 공동 목초지, 황무지를 대형 지주에게 유리하게 컴팩트한 개별 소유 토지로 재분배했으며, 공유 권리를 상실한 소규모 보유자와 오두막 주민에게 불리하게 작용했다. 소멸된 공유 권리에 대한 보상은 명목적으로 제공되었으나 종종 부적절하거나 형식적이었다.
 
 인클로저 운동은 격렬한 역사학적 논쟁의 대상이 되어왔다. 고전적 비판적 관점(Hammond 부부의 *The Village Labourer*, 1911; E. P. Thompson의 *The Making of the English Working Class*, 1963)은 농촌 빈민의 이주와 빈곤화를 강조한다. 수정주의 학문(Robert C. Allen의 *Enclosure and the Yeoman*, 1992)은 인클로저의 효과가 더 다양했으며 농업 생산성 향상이 상당했다고 주장한다. J. M. Neeson의 *Commoners: Common Right, Enclosure and Social Change in England, 1700-1820* (1993)이 가장 균형 잡힌 현대적 서술을 제공한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Enclosure_Award_and_Map_of_Brockford_Green%2C_1847.jpg/1280px-Enclosure_Award_and_Map_of_Brockford_Green%2C_1847.jpg" alt="서퍽 브록퍼드 그린의 인클로저 판정서와 지도(1847)." loading="lazy" />
+<figcaption>서퍽 브록퍼드 그린의 인클로저 판정서와 지도(1847).<span class="credit">Ministry of Agriculture, Fisheries and Food (MAFF), <a href="https://commons.wikimedia.org/wiki/File:Enclosure_Award_and_Map_of_Brockford_Green,_1847.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 보통법의 기원
 

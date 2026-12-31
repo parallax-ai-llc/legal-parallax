@@ -4,7 +4,8 @@ name: "Anti-SLAPP-Gesetze: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Zivilprozessrecht", "Meinungsfreiheit", "Verfassungsrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Malta_-_Sliema_-_Tower_Road_-_monument_for_Daphne_Caruana_Galizia_20220516.jpg/1280px-Malta_-_Sliema_-_Tower_Road_-_monument_for_Daphne_Caruana_Galizia_20220516.jpg"
+imageCredit: "Otter, <a href=\"https://commons.wikimedia.org/wiki/File:Malta_-_Sliema_-_Tower_Road_-_monument_for_Daphne_Caruana_Galizia_20220516.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Strategic_lawsuit_against_public_participation"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Anti-SLAPP-Gesetze – Gesetze, die darauf abzielen, eine frühzeitige Abweisung
 ### Rechtsrahmen
 
 Südkorea verfügt über keine spezielle Anti-SLAPP-Gesetzgebung, was eine erhebliche Schutzlücke für die öffentliche Teilhabe schafft. Die Rechtslandschaft wird durch das Zusammenspiel von Verleumdungsrecht, verfassungsrechtlichen Schutzmaßnahmen für die freie Meinungsäußerung und allgemeinen zivilprozessualen Regeln definiert.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="Das Verfassungsgericht der Republik Korea in Jongno-gu, Seoul." loading="lazy" />
+<figcaption>Das Verfassungsgericht der Republik Korea in Jongno-gu, Seoul.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **Strafrechtliche Verleumdung (형법 Artikel 307-312):** Südkoreas strafrechtliche Verleumdungsbestimmungen werden häufig als der primäre strukturelle Förderer von SLAPP-artigem Verhalten identifiziert:
 
@@ -136,6 +142,11 @@ Das Bundesministerium der Justiz leitete 2025 eine öffentliche Konsultation zu 
 ### EMRK Artikel 10 und SLAPP-Klagen
 
 **Steel und Morris gegen das Vereinigte Königreich (Beschwerde Nr. 68416/01, 15. Februar 2005):** Der „McLibel"-Fall ist die grundlegende Anti-SLAPP-Entscheidung des EGMR. Zwei Umweltaktivisten verteilten Flugblätter, die die McDonald's Corporation kritisierten, die wegen Verleumdung klagte. Das Verfahren dauerte über 10 Jahre. Der Gerichtshof stellte eine Verletzung von Artikel 10 (Meinungsfreiheit) und Artikel 6 (faires Verfahren/Zugang zur Justiz aufgrund der Verweigerung der Prozesskostenhilfe) fest. Der Gerichtshof entschied, dass die unverhältnismäßige Natur des Verleumdungsverfahrens – das von einem multinationalen Konzern gegen zwei Personen mit bescheidenen Mitteln eingeleitet wurde – das Recht der Aktivisten auf freie Meinungsäußerung verletzte, da die Diskrepanz der Ressourcen zwischen den Parteien und die Länge des Verfahrens eine abschreckende Wirkung auf die öffentliche Teilhabe hatte.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Der Plenarsaal des Europäischen Parlaments in Straßburg." loading="lazy" />
+<figcaption>Der Plenarsaal des Europäischen Parlaments in Straßburg.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Margulev gegen Russland (Beschwerde Nr. 15449/09, 8. Oktober 2019):** Der Gerichtshof stellte eine Verletzung von Artikel 10 fest, wo ein russisches Gericht in einem von einem Beamten gegen einen Journalisten erhobenen Verleumdungsfall unverhältnismäßigen Schadensersatz zusprach, und entschied, dass die abschreckende Wirkung übermäßiger Schadensersatzzusprüche auf die Pressefreiheit gegen die Konvention verstößt.
 

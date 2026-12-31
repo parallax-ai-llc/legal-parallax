@@ -4,7 +4,8 @@ name: "Diplomatic Immunity: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["International Law", "Diplomatic Relations", "Sovereign Immunity"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/CD_diplomatic_license_plate_on_a_car.jpg/1280px-CD_diplomatic_license_plate_on_a_car.jpg"
+imageCredit: "Ivan Radic, <a href=\"https://commons.wikimedia.org/wiki/File:CD_diplomatic_license_plate_on_a_car.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Diplomatic_immunity"
 lastUpdated: "2026-03-11"
@@ -94,6 +95,11 @@ Germany ratified the VCDR on November 11, 1964, and implements diplomatic immuni
 
 **Libyan Embassy Siege Parallel:** Germany has dealt with incidents involving diplomatic premises, applying the VCDR principle of inviolability of mission premises under Article 22.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Kleiner_Tiergarten_von_oben.jpg" alt="The Kleiner Tiergarten park in Berlin-Moabit, scene of the 2019 Tiergarten murder" loading="lazy" />
+<figcaption>The Kleiner Tiergarten park in Berlin-Moabit, scene of the 2019 Tiergarten murder<span class="credit">Maria Krüger, <a href="https://commons.wikimedia.org/wiki/File:Kleiner_Tiergarten_von_oben.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
+
 ### Employment Disputes and ECHR
 
 German labor courts (Arbeitsgerichte) have grappled with the question of diplomatic immunity in employment disputes brought by local staff of foreign embassies. Following the ECtHR's decisions in Cudak v. Lithuania and Sabeh El Leil v. France, German courts have increasingly recognized that blanket immunity in employment matters may be inconsistent with Article 6 ECHR. The Bundesarbeitsgericht (Federal Labor Court) has applied a restrictive interpretation of immunity in employment cases involving non-diplomatic functions.
@@ -113,6 +119,11 @@ German labor courts (Arbeitsgerichte) have grappled with the question of diploma
 
 The VCDR (1961) and VCCR (1963) form the primary international legal framework for diplomatic immunity. Key VCDR provisions include: Article 22 (inviolability of mission premises), Article 29 (inviolability of the diplomatic agent's person), Article 31 (immunity from criminal, civil, and administrative jurisdiction), Article 32 (waiver of immunity by the sending state), and Article 41 (obligation of diplomats to respect the host state's laws).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Vienna_Convention_on_Diplomatic_Relations.png/1280px-Vienna_Convention_on_Diplomatic_Relations.png" alt="States parties to the Vienna Convention on Diplomatic Relations (1961)" loading="lazy" />
+<figcaption>States parties to the Vienna Convention on Diplomatic Relations (1961)<span class="credit">Alinor ( talk ), <a href="https://commons.wikimedia.org/wiki/File:Vienna_Convention_on_Diplomatic_Relations.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### European Court of Human Rights
 
 The ECtHR has developed significant jurisprudence on the relationship between diplomatic immunity and access to justice under Article 6 ECHR.
@@ -122,6 +133,11 @@ The ECtHR has developed significant jurisprudence on the relationship between di
 **Sabeh El Leil v. France (Application No. 34869/05, Grand Chamber Judgment of June 29, 2011):** The Grand Chamber found a violation of Article 6(1) where French courts denied jurisdiction to hear an employment claim by the former head accountant of the Kuwaiti Embassy in Paris. The Court reiterated that employment disputes involving locally recruited embassy staff performing non-diplomatic functions should generally not be barred by immunity.
 
 **Radunović and Others v. Montenegro (Applications Nos. 45197/13, ## 53000/13, and 73404/13, Judgment of October 25, 2016):** The Court confirmed the Cudak and Sabeh El Leil approach, finding a violation where Montenegrin courts dismissed employment claims of local embassy staff on immunity grounds.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="The courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The courtroom of the European Court of Human Rights in Strasbourg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU Privileges and Immunities
 

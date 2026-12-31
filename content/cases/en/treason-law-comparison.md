@@ -4,7 +4,8 @@ name: "Treason: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "National Security", "Constitutional Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Constitution_of_the_United_States,_page_3.jpg/1280px-Constitution_of_the_United_States,_page_3.jpg"
+imageCredit: "Constitutional Convention, <a href=\"https://commons.wikimedia.org/wiki/File:Constitution_of_the_United_States,_page_3.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Treason"
 lastUpdated: "2026-03-11"
@@ -72,6 +73,11 @@ Enacted on December 1, 1948, just three months after the founding of the Republi
 
 On December 3, 2024, President Yoon Suk Yeol declared emergency martial law in a late-night televised address, claiming the existence of "anti-state forces" sympathetic to North Korea within the opposition Democratic Party. The declaration triggered the deployment of military and police units to the National Assembly compound, with orders to prevent legislators from entering to vote on lifting martial law. Yoon simultaneously ordered the arrest of opposition leaders, including Democratic Party leader Lee Jae-myung and ruling party leader Han Dong-hoon.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="National Assembly Proceeding Hall, Seoul" loading="lazy" />
+<figcaption>The National Assembly in Seoul, which voted to lift the martial law declared on 3 December 2024.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 The martial law lasted approximately six hours before the National Assembly, in a dramatic session with legislators climbing walls and breaking through police cordons, convened a quorum and voted unanimously (190-0) to lift martial law. The Constitutional Court subsequently upheld the Assembly's decision, and impeachment proceedings began immediately.
 
 On February 19, 2026, the Seoul Central District Court convicted Yoon of insurrection under Article 87 of the Criminal Act and sentenced him to life imprisonment. The court found that Yoon's declaration of martial law was not motivated by a genuine national security threat but rather by an intention to paralyze the National Assembly and eliminate political opposition. Former Defense Minister Kim Yong-hyun received a 30-year sentence, and former Prime Minister Han Duck-soo was sentenced to 23 years — the first sitting prime minister convicted of insurrection in South Korean history.
@@ -120,6 +126,11 @@ The statutory codification provides:
 **Kawakita v. United States, 343 U.S. 717 (1952):** Tomoya Kawakita, a dual citizen of the United States and Japan, was convicted of treason for brutally mistreating American prisoners of war while serving as an interpreter at a mining camp in Japan during World War II. The Supreme Court affirmed, holding that a dual national owes allegiance to the United States and can commit treason even while in the territory of the other nation of citizenship. Kawakita was sentenced to death; President Eisenhower commuted the sentence to life imprisonment, and President Kennedy later ordered his release on condition of permanent deportation.
 
 **Iva Toguri D'Aquino ("Tokyo Rose"), 1949:** D'Aquino was convicted of treason for broadcasting propaganda on Radio Tokyo during World War II. She was sentenced to ten years imprisonment and a $10,000 fine. The conviction was later widely recognized as a miscarriage of justice; key prosecution witnesses recanted their testimony, and President Gerald Ford granted her a full pardon on January 19, 1977 — the first presidential pardon for treason in U.S. history.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1f/Iva_Toguri_D%27Aquino_mug_shot_Sugamo_Prison_JAPAN_March_7,_1946.jpg" alt="Iva Toguri" loading="lazy" />
+<figcaption>Iva Toguri D'Aquino (&quot;Tokyo Rose&quot;), convicted of treason in 1949 and pardoned by President Ford in 1977.<span class="credit">David Shapinsky from Washington, D.C., United States, <a href="https://commons.wikimedia.org/wiki/File:Iva_Toguri_D%27Aquino_mug_shot_Sugamo_Prison_JAPAN_March_7,_1946.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### Related Federal Offenses
 
@@ -183,6 +194,11 @@ State secrets are facts, objects, or knowledge accessible only to a limited grou
 
 Prosecution of treason offenses is the exclusive responsibility of the Federal Public Prosecutor (Generalbundesanwalt) at the Federal Court of Justice (Bundesgerichtshof) pursuant to Section 120 of the Courts Constitution Act (Gerichtsverfassungsgesetz, GVG). Investigations are conducted by the Federal Criminal Police Office (Bundeskriminalamt, BKA). First-instance jurisdiction lies with the Higher Regional Courts (Oberlandesgerichte) designated by the Federal Public Prosecutor.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="Federal Court of Justice (Bundesgerichtshof), Karlsruhe" loading="lazy" />
+<figcaption>The Federal Court of Justice in Karlsruhe; the Federal Prosecutor General brings high treason cases before the higher regional courts.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### The Reichsbürger Coup Plot (2022-ongoing)
 
 In December 2022, German federal police conducted one of the largest counter-terrorism raids in the country's history, arresting 25 individuals connected to the Reichsbürger movement — a far-right movement that denies the legitimacy of the modern German state and claims that the German Empire continues to exist under international law.
@@ -229,6 +245,11 @@ These protocols directly constrain the penalty available for treason. A Council 
 **Incal v. Turkey, Application No. 22678/93 (1998):**
 
 Ibrahim Incal, a member of the executive committee of the People's Labour Party (HEP), was convicted under Turkish national security legislation for preparing a leaflet criticizing government policy toward Kurds. The Grand Chamber held that Turkey violated Article 10 (freedom of expression), emphasizing that "interferences with the freedom of expression of a politician who is a member of an opposition party call for the closest scrutiny on the Court's part." The decision established that national security considerations cannot justify disproportionate restrictions on political speech.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="European Court of Human Rights building, Strasbourg" loading="lazy" />
+<figcaption>European Court of Human Rights building, Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Castells v. Spain, Application No. 11798/85 (1992):**
 

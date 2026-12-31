@@ -4,7 +4,8 @@ name: "亵渎神明与宗教冒犯：跨司法管辖区比较"
 date: "2025-02-25"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "比较法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a5/AbnerKneeland_NYHistoricalSociety.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "Unknown artist, <a href=\"https://commons.wikimedia.org/wiki/File:AbnerKneeland_NYHistoricalSociety.png\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Blasphemy_law"
 lastUpdated: "2026-03-11"
@@ -95,6 +96,11 @@ lastUpdated: "2026-03-11"
 
 **The People v. Ruggles, 8 Johns. 290 (N.Y. 1811)：** 最早的美国亵渎神明起诉案之一，被告因声称"耶稣基督是私生子，他的母亲一定是娼妓"而被定罪。首席法官James Kent维持了定罪，理由是基督教是普通法的一部分。该案现在被普遍认为已被现代第一修正案判例法所取代。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国联邦最高法院大楼" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦最高法院，本文讨论的宪法界限由其判决确立。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Commonwealth v. Kneeland, 37 Mass. 206 (1838)：** 马萨诸塞州最高法院维持了对Abner Kneeland的亵渎神明定罪，他是一位转为自由思想者的普世主义牧师，因发表否认上帝存在的信件而被起诉。这是美国最后几起成功的亵渎神明起诉之一，被广泛引用为亵渎神明法历史上被用于压制宗教异见的例证。
 
 **Burstyn v. Wilson (1952)：** 里程碑式案例有效终结了美国的亵渎神明起诉，确立了宗教审查在宪法治理中没有地位。
@@ -118,6 +124,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国在其刑法典中保留了亵渎神明条款，即《刑法典》（StGB）第166条，标题为"Beschimpfung von Bekenntnissen, Religionsgesellschaften und Weltanschauungsvereinigungen"（诽谤宗教信仰、宗教团体和世界观组织）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg" alt="卡尔斯鲁厄的德国联邦宪法法院" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院，负责依据《基本法》审查法律。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **StGB第166条：**
 
@@ -176,6 +187,11 @@ lastUpdated: "2026-03-11"
 ### 重要判例法
 
 **Otto-Preminger-Institut v. Austria, App. No. 13470/87 (1994)：** 法院支持奥地利没收一部以挑衅方式描绘上帝、耶稣和圣母玛利亚的讽刺影片。法院判定各国有义务确保第9条项下权利的和平享有，对宗教感情的无端冒犯性言论可予限制。该案确立了亵渎神明监管的"裁量余地"方法。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的主审判庭，本文引用的公约判例即在此作出。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Wingrove v. United Kingdom, App. No. 17419/90 (1996)：** 法院支持英国拒绝对一部以明确性行为方式描绘阿维拉的圣特雷莎异象的视频发放分级证书。法院重申在可能冒犯道德或宗教领域内切身个人信念的事务上存在宽泛的裁量余地。
 

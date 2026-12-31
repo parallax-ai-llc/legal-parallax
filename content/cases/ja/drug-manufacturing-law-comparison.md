@@ -4,7 +4,8 @@ name: "薬物製造：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "麻薬法", "公衆衛生"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/2_milligrams_of_fentanyl_on_pencil_tip._A_lethal_dose_for_most_people._US_Drug_Enforcement_Administration.jpg/1280px-2_milligrams_of_fentanyl_on_pencil_tip._A_lethal_dose_for_most_people._US_Drug_Enforcement_Administration.jpg"
+imageCredit: "United States Drug Enforcement Administration (DEA)., <a href=\"https://commons.wikimedia.org/wiki/File:2_milligrams_of_fentanyl_on_pencil_tip._A_lethal_dose_for_most_people._US_Drug_Enforcement_Administration.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Illegal_drug_trade"
 lastUpdated: "2026-03-11"
@@ -91,6 +92,11 @@ First Step Actは製造を含む薬物犯罪に対する連邦量刑を改革し
 
 不正製造フェンタニルおよびその類似体が米国における薬物過量摂取死亡の主因として台頭したことにより、FENTANYL Results Actおよびフェンタニル関連物質の暫定スケジュールI分類を含む立法対応が促進された。DEAはメキシコのカルテルを中国産前駆化学物質を使用した不正フェンタニルの主要製造者と特定している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Rainbow_Fentanyl_M30.jpg/1280px-Rainbow_Fentanyl_M30.jpg" alt="米麻薬取締局（DEA）が押収した、違法製造のフェンタニルを含む偽造「M30」錠剤" loading="lazy" />
+<figcaption>米麻薬取締局（DEA）が押収した、違法製造のフェンタニルを含む偽造「M30」錠剤<span class="credit">Drug Enforcement Administration (DEA), <a href="https://commons.wikimedia.org/wiki/File:Rainbow_Fentanyl_M30.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -123,6 +129,11 @@ First Step Actは製造を含む薬物犯罪に対する連邦量刑を改革し
 
 1994年の画期的な判決において、連邦憲法裁判所は大麻禁止の合憲性を支持したが、個人使用目的の少量の所持の訴追は比例原則に従って取り下げられなければならないことを確立した。この判決は直接的には製造に対処していないが、最終的に2024年の合法化を支える比例性の枠組みを確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG" alt="1994年の決定で大麻の刑事処罰を合憲としつつ少量所持には寛大な扱いを求めたドイツ連邦憲法裁判所" loading="lazy" />
+<figcaption>1994年の決定で大麻の刑事処罰を合憲としつつ少量所持には寛大な扱いを求めたドイツ連邦憲法裁判所<span class="credit">Guido Radig at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 刑罰に代わる治療（Therapie statt Strafe）
 
 BtMG第35条は、犯罪が犯罪者自身の薬物依存に関連して行われた場合に、治療を受ける薬物犯罪者について裁判所が拘禁刑の執行を延期または猶予することを認めている。この規定は被告人が個人消費目的で物質を製造した製造犯罪に適用される。
@@ -138,6 +149,11 @@ BtMG第35条は、犯罪が犯罪者自身の薬物依存に関連して行わ�
 **向精神物質に関する条約（1971年）：** アンフェタミン、バルビツール酸系薬物、幻覚剤を含む合成薬物に規制枠組みを拡大している。
 
 **不正取引の防止に関する条約（1988年）：** 薬物密売および製造を特に標的とし、規制薬物および前駆化学物質の製造の犯罪化を要求し、国際協力、犯罪人引渡し、資産没収の枠組みを確立している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Vienna_International_Centre_20150829.jpg/1280px-Vienna_International_Centre_20150829.jpg" alt="国連薬物・犯罪事務所（UNODC）と麻薬委員会が置かれるウィーン国際センター" loading="lazy" />
+<figcaption>国連薬物・犯罪事務所（UNODC）と麻薬委員会が置かれるウィーン国際センター<span class="credit">Suicasmo, <a href="https://commons.wikimedia.org/wiki/File:Vienna_International_Centre_20150829.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU枠組み決定2004/757/JHA
 

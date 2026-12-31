@@ -4,7 +4,8 @@ name: "Blockchain and Smart Contracts: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Technology Law", "Financial Regulation", "Contract Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Physical_bitcoin_statistic_coin.JPG/1280px-Physical_bitcoin_statistic_coin.JPG"
+imageCredit: "AntanaCoins, <a href=\"https://commons.wikimedia.org/wiki/File:Physical_bitcoin_statistic_coin.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Smart_contract"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Blockchain and smart contracts (블록체인/스마트계약) -- distributed led
 
 South Korea has evolved from a near-ban on initial coin offerings (ICOs) in 2017 to one of the more developed virtual asset regulatory frameworks in Asia.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Upbit_Entrence.jpg/1280px-Upbit_Entrence.jpg" alt="Entrance of the Upbit cryptocurrency exchange in Seoul" loading="lazy" />
+<figcaption>The entrance of Upbit, Korea’s largest virtual asset exchange; exchanges must register under the Special Financial Transactions Act and comply with the 2024 Virtual Asset User Protection Act.<span class="credit">Altostratus, <a href="https://commons.wikimedia.org/wiki/File:Upbit_Entrence.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Virtual Asset User Protection Act (가상자산 이용자 보호법):** Enacted by the National Assembly in July 2023 and effective July 19, 2024, this Act establishes comprehensive investor protection for virtual asset transactions:
 
 - **Market Manipulation Prohibition:** The Act prohibits unfair trading practices including market manipulation, insider trading, and price manipulation of virtual assets, mirroring securities law prohibitions. Violators face criminal penalties of up to life imprisonment for gains exceeding 5 billion KRW.
@@ -54,6 +60,11 @@ Korean law does not have specific smart contract legislation but recognizes smar
 ### Legal Framework
 
 The United States' regulatory approach to blockchain and crypto-assets is characterized by overlapping agency jurisdictions and ongoing legislative efforts to create a comprehensive framework.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="U.S. Securities and Exchange Commission headquarters" loading="lazy" />
+<figcaption>Headquarters of the Securities and Exchange Commission in Washington, which treats many tokens as securities under the Howey test, as litigated in SEC v. Ripple Labs.<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **SEC Jurisdiction -- Securities Classification:** The SEC applies the Howey test (SEC v. W.J. Howey Co., 328 U.S. 293, 1946) to determine whether a digital asset constitutes an "investment contract" (and thus a security). The test asks whether there is an investment of money in a common enterprise with an expectation of profits derived primarily from the efforts of others.
 
@@ -83,6 +94,11 @@ Federal stablecoin legislation has been a priority, with the Clarity for Payment
 
 Germany has adopted a proactive, blockchain-friendly regulatory approach within the EU framework.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Bafin_Frankfurt.jpg/1280px-Bafin_Frankfurt.jpg" alt="BaFin office building in Frankfurt am Main" loading="lazy" />
+<figcaption>BaFin in Frankfurt licenses crypto custodians under the Banking Act and is the German competent authority under MiCA.<span class="credit">Asdrubal, <a href="https://commons.wikimedia.org/wiki/File:Bafin_Frankfurt.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Gesetz über elektronische Wertpapiere (eWpG, Electronic Securities Act, 2021):** Enacted on June 10, 2021, the eWpG allows the issuance of bearer bonds and fund units as electronic securities (elektronische Wertpapiere) registered on a crypto securities register (Kryptowertpapierregister) maintained on a distributed ledger. This eliminates the requirement for a physical securities certificate (Wertpapierurkunde) and enables fully digital securities issuance. The eWpG was the first major European legislation permitting DLT-based securities issuance.
 
 **BaFin Crypto Licensing:** Germany was among the first EU jurisdictions to establish a dedicated licensing regime for crypto-related activities. The Kreditwesengesetz (KWG, Banking Act) was amended in 2020 to include crypto custody (Kryptoverwahrgeschäft) as a regulated financial service requiring BaFin authorization. By 2025, BaFin had granted over 30 crypto-related licenses.
@@ -104,6 +120,11 @@ With MiCA's full applicability from December 30, 2024, Germany transitioned its 
 MiCA, adopted on June 9, 2023, and fully applicable from December 30, 2024, creates the world's first comprehensive regulatory framework for crypto-assets:
 
 **Scope:** MiCA covers crypto-assets not already regulated as financial instruments, including utility tokens, asset-referenced tokens (ARTs), and electronic money tokens (EMTs). It does not cover NFTs (unless they meet the definition of crypto-assets), DeFi protocols (to be addressed in future regulation), or crypto-assets that qualify as financial instruments under MiFID II.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Hemicycle_of_the_European_Parliament%2C_Strasbourg_2023_002.jpg/1280px-Hemicycle_of_the_European_Parliament%2C_Strasbourg_2023_002.jpg" alt="Plenary chamber of the European Parliament in Strasbourg" loading="lazy" />
+<figcaption>The European Parliament in Strasbourg, which adopted the Markets in Crypto-Assets Regulation (MiCA) in April 2023.<span class="credit">Sebastian Wallroth, <a href="https://commons.wikimedia.org/wiki/File:Hemicycle_of_the_European_Parliament,_Strasbourg_2023_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Crypto-Asset Service Provider (CASP) Authorization:** CASPs must obtain authorization from their home member state's competent authority. Authorization requirements include governance arrangements, prudential safeguards, custody obligations, complaint handling procedures, and conflicts of interest management.
 

@@ -4,7 +4,8 @@ name: "藐视议会：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["宪法", "议会法", "立法程序"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/United_States_Capitol%2C_east_front_%282014%29.jpg/1280px-United_States_Capitol%2C_east_front_%282014%29.jpg"
+imageCredit: "Michael Scialdone, <a href=\"https://commons.wikimedia.org/wiki/File:United_States_Capitol,_east_front_(2014).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Contempt_of_Parliament"
 lastUpdated: "2026-03-11"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国国会依据宪法第61条拥有国政监察和调查权："国会可监察国政或调查特定国政事务，并可要求提交与此直接相关的文件、要求证人出席及提供证词或意见陈述。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg" alt="首尔汝矣岛的国会议事堂" loading="lazy" />
+<figcaption>韩国宪法第61条授权国会对国政进行监察和调查，并要求提交文件和证人出席。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 《国会证言及鉴定等相关法律》
 
@@ -69,6 +75,11 @@ lastUpdated: "2026-03-11"
 
 **Bannon v. United States（哥伦比亚特区巡回上诉法院, 2023年）：** 史蒂夫·班农因未能遵守众议院1月6日袭击事件调查特别委员会的传票，被判两项刑事藐视国会罪名成立。班农被判四个月监禁。哥伦比亚特区巡回上诉法院维持原判，驳回了班农关于行政特权和律师建议抗辩的主张。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Steve_Bannon_by_Gage_Skidmore.jpg/1280px-Steve_Bannon_by_Gage_Skidmore.jpg" alt="2017年在CPAC上演讲的史蒂夫·班农" loading="lazy" />
+<figcaption>史蒂夫·班农因拒不服从众议院1·6特别委员会的传票被判藐视国会罪，哥伦比亚特区巡回上诉法院维持了该判决。<span class="credit">Gage Skidmore, <a href="https://commons.wikimedia.org/wiki/File:Steve_Bannon_by_Gage_Skidmore.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **彼得·纳瓦罗（2023-2024年）：** 前白宫贸易顾问彼得·纳瓦罗同样因藐视1月6日委员会传票被判藐视国会罪，获刑四个月。
 
 **埃里克·霍尔德（2012年）：** 司法部长埃里克·霍尔德因拒绝提交与"快速与猛烈"跨境枪支行动相关的文件，被众议院认定为藐视。刑事藐视移送未被司法部追诉，民事执行诉讼则历经数年诉讼。
@@ -97,6 +108,11 @@ lastUpdated: "2026-03-11"
 
 《议会调查委员会法》确立了程序框架：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Paul-L%C3%B6be-Haus%2C_Westseite%2C_Frontalansicht%2C_Berlin-Mitte%2C_151223%2C_ako.jpg/1280px-Paul-L%C3%B6be-Haus%2C_Westseite%2C_Frontalansicht%2C_Berlin-Mitte%2C_151223%2C_ako.jpg" alt="柏林保罗·勒贝大楼西立面" loading="lazy" />
+<figcaption>受2001年《调查委员会法》（PUAG）规范的联邦议院调查委员会在国会大厦旁保罗·勒贝大楼的委员会会议室开会。<span class="credit">Ansgar Koreng, <a href="https://commons.wikimedia.org/wiki/File:Paul-L%C3%B6be-Haus,_Westseite,_Frontalansicht,_Berlin-Mitte,_151223,_ako.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 | 权力 | 法律依据 | 执行方式 |
 |-------|-------------|-------------|
 | 传唤证人 | PUAG第20条 | 法院强制执行 |
@@ -119,11 +135,21 @@ lastUpdated: "2026-03-11"
 
 联邦宪法法院就议会调查权确立了重要原则。在BVerfGE 67, 100（弗利克委员会判决，1984年）中，法院认定少数派设立调查委员会的权利是议会反对派权利的基本要素，多数派不得通过程序操纵阻碍调查。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="卡尔斯鲁厄的德国联邦宪法法院大楼" loading="lazy" />
+<figcaption>联邦宪法法院在弗利克委员会裁定（BVerfGE 67, 100, 1984年）中保护了议会少数派设立和推进调查委员会的权利。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院与欧盟
 
 ### 欧洲议会
 
 欧洲议会依据TFEU第226条拥有有限的调查权力，该条允许设立临时调查委员会"调查在实施联盟法律中被指控的违规或行政不当行为"。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="斯特拉斯堡欧洲议会全体会议厅" loading="lazy" />
+<figcaption>根据《欧盟运作条约》第226条，欧洲议会可设立临时调查委员会，但其调查权力仍然有限。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **《法治条件性条例》（Regulation (EU, Euratom) No 2020/2092）：** 虽然不直接是藐视机制，但该条例允许欧盟对损害法治的成员国扣留资金，包括妨碍立法监督的行为。
 

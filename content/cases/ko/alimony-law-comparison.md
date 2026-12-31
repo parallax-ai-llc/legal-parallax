@@ -4,7 +4,8 @@ name: "이혼 부양료: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["가족법", "민사법", "재산법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg/1280px-NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg"
+imageCredit: "Островский Александр, Киев, <a href=\"https://commons.wikimedia.org/wiki/File:NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Alimony"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ lastUpdated: "2026-03-11"
 대한민국은 서양식 부양료(지속적 배우자 부양) 체계가 없다. 대신 이혼의 재정적 결과는 두 가지 메커니즘을 통해 다루어진다:
 
 **위자료 (민법 제843조):** 유책 배우자는 혼인 파탄으로 인한 정서적 고통에 대한 보상으로 무책 배우자에게 위자료를 지급하도록 명령받을 수 있다. 금액은 유책의 정도, 혼인 기간, 이혼 상황, 양 당사자의 경제적 지위를 고려하여 결정된다. 일반적 위자료 금액은 2천만 원에서 1억 원 사이이나 크게 다양하다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초구에 있는 대법원." loading="lazy" />
+<figcaption>서울 서초구에 있는 대법원.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **재산분할 (민법 제839조의2):** 이혼 시 일방 당사자는 혼인 재산의 분할을 청구할 수 있다. 대법원은 재산분할이 두 가지 기능을 수행한다고 확립하였다:
 
@@ -93,6 +99,11 @@ lastUpdated: "2026-03-11"
 
 **플로리다:** 다수의 실패한 시도 끝에 2023년 부양료 개혁을 제정하여 영구 부양료를 장래적으로 폐지하고 기간 상한이 있는 공식 기반 접근방식을 확립하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="미국 의회가 있는 워싱턴 D.C.의 국회의사당." loading="lazy" />
+<figcaption>미국 의회가 있는 워싱턴 D.C.의 국회의사당.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 조세감면고용법 (2017)
 
 TCJA는 2018년 12월 31일 이후 확정된 이혼에 대한 부양료 경제학을 근본적으로 변경하였다:
@@ -108,6 +119,11 @@ TCJA는 2018년 12월 31일 이후 확정된 이혼에 대한 부양료 경제�
 ### 법적 체계
 
 이혼 후 배우자 부양(nachehelicher Unterhalt)은 BGB 제1569조-제1586b조에 의해 규율된다. 2008년 부양법개정법은 지속적 지원 추정에서 자기책임 추정으로 근본적으로 체계를 개혁하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="카를스루에에 있는 독일 최고 민·형사 법원인 연방대법원(BGH)." loading="lazy" />
+<figcaption>카를스루에에 있는 독일 최고 민·형사 법원인 연방대법원(BGH).<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 자기책임 원칙 (Eigenverantwortung)
 
@@ -150,6 +166,11 @@ EU 부양 규정은 아동 부양과 동일한 체계로 국경 간 배우자 �
 ### ECHR 판례
 
 **Burden v. United Kingdom (사건번호 13378/05, 대재판부, 2008년 4월 29일):** 주로 동거인에 대한 세금 혜택에 관한 것이었으나, 대재판부는 부양 의무를 포함한 혼인의 법적 결과가 차별적 처우를 정당화한다고 언급하면서 혼인 부부와 기타 관계를 구별하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르에 있는 유럽인권재판소 인권궁." loading="lazy" />
+<figcaption>스트라스부르에 있는 유럽인권재판소 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Airey v. Ireland (1979):** 가족 소송에 대한 효과적 법원 접근 요건은 배우자 부양 청구로 확장되며, 소송의 복잡성이 요구하는 경우 법률 구조를 필요로 한다.
 

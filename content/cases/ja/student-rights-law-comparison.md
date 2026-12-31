@@ -4,7 +4,8 @@ name: "学生の権利：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["教育法", "憲法", "青少年の権利"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Mary_and_John_Tinker_show_black_armbands.jpg/1280px-Mary_and_John_Tinker_show_black_armbands.jpg"
+imageCredit: "UPI, <a href=\"https://commons.wikimedia.org/wiki/File:Mary_and_John_Tinker_show_black_armbands.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Students%27_rights"
 lastUpdated: "2026-03-11"
@@ -73,6 +74,11 @@ lastUpdated: "2026-03-11"
 
 米国における学生の権利は、主に連邦最高裁判所が解釈する憲法規定に由来し、連邦法によって補完されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Bong_Hits_for_Jesus.jpg/1280px-Bong_Hits_for_Jesus.jpg" alt="Morse v. Frederick(2007年)で問題となった「Bong Hits 4 Jesus」の横断幕。" loading="lazy" />
+<figcaption>Morse v. Frederick(2007年)で問題となった「Bong Hits 4 Jesus」の横断幕。<span class="credit">Mlschafer at en.wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bong_Hits_for_Jesus.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 画期的な連邦最高裁判決
 
 **Tinker v. Des Moines Independent Community School District, 393 U.S. 503 (1969)：** 学生がベトナム戦争に抗議して黒い腕章を着用し停学処分を受けた。裁判所は、学生が学校で修正第1条の権利を保持していると判示し、その表現が「学校運営における適切な規律の要請に実質的かつ重大に妨害する」場合を除き保護されるとした。この事件は、学生が学校が尊重しなければならない権利を有する「人格」であるという基本原則を確立した。
@@ -108,6 +114,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツにおける学生の権利は、基本法（Grundgesetz）および16のラントの学校法（Schulgesetze）により規律されている。基本法第7条第1項は学校制度全体を国の監督（Schulaufsicht）の下に置いているが、この権限は学生の基本権により制限されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg" alt="カールスルーエのドイツ連邦憲法裁判所。学校の規律も生徒の基本権と議会留保の原則に服するとする。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所。学校の規律も生徒の基本権と議会留保の原則に服するとする。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 憲法上の保護
 
@@ -149,6 +160,11 @@ lastUpdated: "2026-03-11"
 ### 議定書第1号第2条――教育を受ける権利
 
 「何人も教育を受ける権利を否定されない。国は、教育および教授に関して引き受けるいかなる機能の行使においても、親がその宗教的および哲学的信条に従った教育および教授を確保する権利を尊重する。」
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧州人権裁判所の法廷。Campbell and Cosans v. UK(1982年)は学校の規律において親の信念の尊重を認めた。" loading="lazy" />
+<figcaption>欧州人権裁判所の法廷。Campbell and Cosans v. UK(1982年)は学校の規律において親の信念の尊重を認めた。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ECHRはこの規定を広く解釈してきた：
 

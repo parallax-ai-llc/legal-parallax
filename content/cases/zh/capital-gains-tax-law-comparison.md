@@ -4,7 +4,8 @@ name: "资本利得税：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["税法", "投资监管", "金融法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/New_York_Stock_Exchange_August_2017_02.jpg/1280px-New_York_Stock_Exchange_August_2017_02.jpg"
+imageCredit: "Arild Vågen, <a href=\"https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Capital_gains_tax"
 lastUpdated: "2026-03-11"
@@ -33,6 +34,11 @@ lastUpdated: "2026-03-11"
 
 韩国的资本利得税条款主要见于《所得税法》第五章（소득세법 제5장 양도소득세）。资本利得与综合所得（종합소득）分开征税，拥有独立的税率结构和扣除规则。该制度特别强调对房地产利得的征税，这反映了数十年来旨在遏制投机性房产交易的政策方向，尤其是在主要大都市区房价极端波动的市场环境下。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service%28NTS%29.jpg/1280px-South_Korea_National_Tax_Service%28NTS%29.jpg" alt="韩国世宗市的国税厅大楼" loading="lazy" />
+<figcaption>位于世宗市的国税厅依据《所得税法》第五章征管资本利得税（转让所得税）。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 房地产资本利得
 
 | 持有期限/分类 | 税率 |
@@ -42,6 +48,11 @@ lastUpdated: "2026-03-11"
 | 超过2年 | 基本累进税率（6-45%） |
 | 多套住房附加税（2套及以上） | 额外加征20%（指定区域） |
 | 多套住房附加税（3套及以上） | 额外加征30%（指定区域） |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg/1280px-Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg" alt="首尔江南区大峙洞的高层公寓小区" loading="lazy" />
+<figcaption>首尔江南地区的公寓长期以来是韩国针对多套住房持有者转让收益的资本利得税政策的主要对象。<span class="credit">kallerna, <a href="https://commons.wikimedia.org/wiki/File:Daechi_Dongbo_Centreville_Apartment_Complex_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 투기과열지구（投机过热区域）和조정대상지역（调整对象区域）的认定会触发较高税率。首尔和周边京畿道一直被认定为此类区域，但随着2022-2023年房地产市场降温，部分区域已被取消认定。
 
@@ -85,6 +96,11 @@ lastUpdated: "2026-03-11"
 
 **Cottage Savings Association v. Commissioner, 499 U.S. 554 (1991)：**最高法院裁定，交换经济上类似的抵押贷款组合构成资本利得目的的"实现"事件，因为所交换的财产在其法律权利方面"实质不同"，确立了实现的实质性标准。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>美国最高法院在 Cottage Savings Association v. Commissioner（1991年）案中确立了资本利得税意义上的“实现”标准。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Helvering v. Horst, 311 U.S. 112 (1940)：**在资本利得背景下确立了收入分配原则，防止纳税人通过将产生收入的财产权利转让给关联方来避免资本利得税。
 
 ## 德国
@@ -96,6 +112,11 @@ lastUpdated: "2026-03-11"
 ### 金融资产——Abgeltungsteuer
 
 自2009年1月1日起，私人投资组合中金融资产（股票、债券、投资基金份额、衍生品）的处置利得适用25%的Abgeltungsteuer（统一预扣税），加上税额5.5%的团结附加税（有效税率约26.375%），另加教会税（如适用）。这取代了此前的制度，在旧制度下持有超过一年的证券私人资本利得（即此前的投机期限Spekulationsfrist）完全免税。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Frankfurt_Stock_Exchange_%28Ank_Kumar%29_03.jpg/1280px-Frankfurt_Stock_Exchange_%28Ank_Kumar%29_03.jpg" alt="法兰克福证券交易所大楼" loading="lazy" />
+<figcaption>自2009年起，在法兰克福等交易所交易的股票的个人资本利得适用25%的最终预提税（Abgeltungsteuer）。<span class="credit">Ank Kumar, <a href="https://commons.wikimedia.org/wiki/File:Frankfurt_Stock_Exchange_(Ank_Kumar)_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 房地产——Spekulationsfrist
 
@@ -118,6 +139,11 @@ lastUpdated: "2026-03-11"
 ### 欧盟法院退出税判例法
 
 欧盟法院已形成一套重要的判例法，限制成员国对未实现资本利得征收退出税：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="卢森堡的欧盟法院" loading="lazy" />
+<figcaption>卢森堡的欧盟法院在 National Grid Indus（C-371/10，2011年）案中认定，对未实现收益立即征收退出税不符合比例原则。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **National Grid Indus案（C-371/10, 2011）：**法院裁定，荷兰在公司将注册地转移至英国时立即征收未实现利得税违反了设立自由。虽然在转移时评估税额是允许的，但立即征收是不成比例的。成员国必须提供延期缴纳的选择。
 

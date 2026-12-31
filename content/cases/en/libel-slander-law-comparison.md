@@ -4,7 +4,8 @@ name: "Libel and Slander: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Media Law", "Freedom of Expression", "Tort Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e3/Heed_Their_Rising_Voices.jpg"
+imageCredit: "Committee to Defend Martin Luther King and the Struggle for Freedom in the South, <a href=\"https://commons.wikimedia.org/wiki/File:Heed_Their_Rising_Voices.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Defamation"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ The Committee's Concluding Observations on South Korea (CCPR/C/KOR/CO/4, 2015) r
 
 The United States provides the broadest protection for expression in defamation cases, primarily through the First Amendment as interpreted by the Supreme Court.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court, which adopted the &quot;actual malice&quot; standard in New York Times Co. v. Sullivan (1964)" loading="lazy" />
+<figcaption>The U.S. Supreme Court, which adopted the &quot;actual malice&quot; standard in New York Times Co. v. Sullivan (1964).<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **New York Times Co. v. Sullivan, 376 U.S. 254 (1964):** The foundational case constitutionalized defamation law. L.B. Sullivan, a Montgomery, Alabama city commissioner, sued the New York Times over an advertisement containing minor factual inaccuracies about civil rights protests. The Supreme Court held that the First Amendment requires public officials suing for defamation to prove "actual malice" -- that the defendant published the statement "with knowledge that it was false or with reckless disregard of whether it was false or not."
 
 **Curtis Publishing Co. v. Butts and Associated Press v. Walker, 388 U.S. 130 (1967):** Extended the actual malice standard to "public figures" who are not government officials but have assumed prominence in public controversies.
@@ -109,6 +115,11 @@ The Federal Constitutional Court (Bundesverfassungsgericht) has developed extens
 
 **Lüth Decision (BVerfGE 7, 198 (1958)):** The foundational case establishing that fundamental rights have "radiating effect" (Ausstrahlungswirkung) on all areas of law, including private law. The Court held that freedom of expression must be given particular weight in cases involving public debate.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="The Federal Constitutional Court in Karlsruhe, author of the Lüth decision (1958)" loading="lazy" />
+<figcaption>The Federal Constitutional Court in Karlsruhe, author of the Lüth decision (1958).<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Schmid-Spiegel Decision (BVerfGE 12, 113 (1961)):** Established that statements of opinion (Werturteile) receive greater protection than assertions of fact (Tatsachenbehauptungen), and that criticism of public figures in their public capacity is entitled to broader protection.
 
 **Caroline von Hannover decisions (BVerfG, various):** The Court has engaged in repeated balancing of press freedom and personality rights in cases involving public figures, particularly the Princess Caroline of Monaco/Hannover cases that also reached the ECHR.
@@ -122,6 +133,11 @@ The Netzwerkdurchsetzungsgesetz (NetzDG, 2017) required social media platforms w
 ### ECHR Jurisprudence
 
 The ECtHR has developed extensive case law balancing Article 10 (freedom of expression) and Article 8 (right to respect for private life) in defamation cases.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="A courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>A courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Lingens v. Austria (Application No. 9815/82, Judgment of July 8, 1986):** The Court found that Austria's conviction of a journalist for defaming the Chancellor violated Article 10, establishing that politicians must tolerate a greater degree of criticism than private citizens and that criminal sanctions for political commentary require strict justification.
 

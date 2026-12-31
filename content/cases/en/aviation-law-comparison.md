@@ -4,7 +4,8 @@ name: "Aviation Law: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Transportation Law", "International Law", "Safety Regulation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/HL7487_Boeing_747_Korean_Air_%287364658600%29.jpg/1280px-HL7487_Boeing_747_Korean_Air_%287364658600%29.jpg"
+imageCredit: "aeroprints.com, <a href=\"https://commons.wikimedia.org/wiki/File:HL7487_Boeing_747_Korean_Air_(7364658600).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aviation_law"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ In 2020, Hanjin Group's Korean Air announced plans to acquire Asiana Airlines. T
 ### Legal Framework
 
 The Federal Aviation Act of 1958 (codified in 49 U.S.C. Subtitle VII) established the Federal Aviation Administration (FAA) and provides the comprehensive framework for aviation regulation. The Airline Deregulation Act of 1978 eliminated federal government control over fares, routes, and market entry, fundamentally transforming the domestic airline industry.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Grounded_Boeing_737_MAX_airplanes_at_Paine_Field%2C_2019_-_01.jpg/1280px-Grounded_Boeing_737_MAX_airplanes_at_Paine_Field%2C_2019_-_01.jpg" alt="Grounded Boeing 737 MAX aircraft at Paine Field, Washington, in 2019, after two fatal crashes led regulators worldwide to halt flights." loading="lazy" />
+<figcaption>Grounded Boeing 737 MAX aircraft at Paine Field, Washington, in 2019, after two fatal crashes led regulators worldwide to halt flights.<span class="credit">SounderBruce, <a href="https://commons.wikimedia.org/wiki/File:Grounded_Boeing_737_MAX_airplanes_at_Paine_Field%2C_2019_-_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **FAA:** The FAA is responsible for regulating all aspects of civil aviation safety, including aircraft certification (14 C.F.R. Parts 21-39), pilot certification and training (14 C.F.R. Part 61), air carrier operations (14 C.F.R. Part 121), and airspace management (14 C.F.R. Part 91).
 
@@ -121,6 +127,11 @@ The CJEU's decision in Sturgeon v. Condor (Joined Cases C-402/07 and C-432/07, 2
 ### EU Single Aviation Market
 
 The EU Single Aviation Market, completed through successive liberalization packages (1987, 1990, 1992), permits any EU airline to operate on any route within the EU, including domestic routes (cabotage). Regulation (EC) No 1008/2008 establishes common rules for the operation of air services in the Community.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission." loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### EU-US Open Skies Agreement
 

@@ -4,7 +4,8 @@ name: "姓名变更：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["民法", "家庭法", "身份法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Altes_Standesamt_Schwerin_Fassade_01.jpg"
+imageCredit: "Marlenska, <a href=\"https://commons.wikimedia.org/wiki/File:Altes_Standesamt_Schwerin_Fassade_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Name_change"
 lastUpdated: "2026-03-11"
@@ -154,6 +155,11 @@ SBGG取代了TSG，后者曾要求两份独立的专家意见以确认持续至�
 
 **A.P.、Garçon和Nicot诉法国案（申请号79885/12，2017年4月6日判决）：** 法院裁定，将绝育作为法律性别认定（及相关姓名变更）的条件违反了第八条，确立了国家不得以不可逆转的医疗程序作为法律性别转换前提的原则。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡欧洲人权法院人权大楼" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 欧盟第2016/1191号条例——公共文件
 
 《欧盟第2016/1191号条例》关于通过简化出示某些公共文件的要求来促进公民自由流动，自2019年2月16日起适用，取消了包括姓名变更证明在内的某些公共文件的公证认证或合法化要求。该条例还提供多语言标准表格，以促进跨境承认。
@@ -161,6 +167,11 @@ SBGG取代了TSG，后者曾要求两份独立的专家意见以确认持续至�
 ### 欧盟法院——Garcia Avello案（Case C-148/02, 2003）
 
 欧盟法院裁定，比利时拒绝允许具有比利时-西班牙双重国籍的儿童使用西班牙式双姓，违反了EC条约第18条（现为TFEU第21条）关于禁止基于国籍歧视的规定。该判决确立了欧盟公民有权要求承认其在另一欧盟成员国登记的姓名，为欧盟内部姓名的可携性提供了重要保护。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="卢森堡欧洲联盟法院" loading="lazy" />
+<figcaption>位于卢森堡基希贝格高原的欧洲联盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Grunkin-Paul案（Case C-353/06, 2008）
 

@@ -4,7 +4,8 @@ name: "弾劾：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["選挙法", "憲法", "刑法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/The_Senate_as_a_Court_of_Impeachment_for_the_Trial_of_Andrew_Johnson.jpg/500px-The_Senate_as_a_Court_of_Impeachment_for_the_Trial_of_Andrew_Johnson.jpg"
+imageCredit: "Theodore Russel Davis, <a href=\"https://commons.wikimedia.org/wiki/File:The_Senate_as_a_Court_of_Impeachment_for_the_Trial_of_Andrew_Johnson.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Impeachment"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国の弾劾メカニズムは、裁定権限を立法府自体ではなく憲法裁判所に付与する点で特徴的である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="韓国憲法裁判所の建物" loading="lazy" />
+<figcaption>国会が議決した弾劾事件を審判するソウルの憲法裁判所。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **憲法第65条（弾劾）：**
 
@@ -78,9 +84,19 @@ lastUpdated: "2026-03-11"
 - 朴槿恵は収賄罪、職権濫用罪、および強要罪で有罪判決；懲役20年（控訴審で25年に加重；2021年12月31日に恩赦）
 - 崔順実は有罪判決を受け懲役20年（控訴審で18年に減刑）
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Korea_Candlelight_Protest_05.jpg/1280px-Korea_Candlelight_Protest_05.jpg" alt="2016年ソウルのろうそく集会" loading="lazy" />
+<figcaption>国会の弾劾訴追議決に先立ち、2016年末に朴槿恵大統領の退陣を求めたソウルのろうそく集会。<span class="credit">Jirangmoon, <a href="https://commons.wikimedia.org/wiki/File:Korea_Candlelight_Protest_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 尹錫悦弾劾（2024年）
 
 尹錫悦大統領は、2024年12月3日の短時間の戒厳令宣布に続き、2024年12月14日に国会により弾劾された。2026年初頭現在、憲法裁判所の手続が進行中であり、大統領は職務停止中で首相が大統領権限代行を務めている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg" alt="ソウル汝矣島の国会議事堂" loading="lazy" />
+<figcaption>弾劾訴追案が発議され採決される汝矣島の国会議事堂。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-08.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 米国
 
@@ -126,6 +142,11 @@ lastUpdated: "2026-03-11"
 - 共和党上院議員7人が有罪に投票
 - 意義：史上初めて2度弾劾された大統領；退任した大統領が裁判を受けられるかという問題を提起（上院は56対44で可能と判断）
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Clinton_impeachment_trial_February_12%2C_1999_%2801%29.png/1280px-Clinton_impeachment_trial_February_12%2C_1999_%2801%29.png" alt="1999年のビル・クリントン上院弾劾裁判" loading="lazy" />
+<figcaption>1999年2月、ビル・クリントン大統領の弾劾裁判で弾劾裁判所として開廷した米国上院。<span class="credit">C-SPAN, <a href="https://commons.wikimedia.org/wiki/File:Clinton_impeachment_trial_February_12,_1999_(01).png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 「重大な犯罪および非行」
 
 「重大な犯罪および非行（high Crimes and Misdemeanors）」の意味は依然として議論されている：
@@ -142,6 +163,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 ドイツの大統領弾劾メカニズム（Präsidentenanklage）は一度も使用されたことがなく、これはドイツの大統領職の儀礼的性格を反映している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Berlin_Schloss_Bellevue_%28S07_1695%29.jpg/1280px-Berlin_Schloss_Bellevue_%28S07_1695%29.jpg" alt="ベルリンのベルビュー宮殿" loading="lazy" />
+<figcaption>基本法第61条の大統領訴追（Präsidentenanklage）の対象となるドイツ連邦大統領の公邸、ベルリンのベルビュー宮殿。<span class="credit">Michael.F.H.Barth, <a href="https://commons.wikimedia.org/wiki/File:Berlin_Schloss_Bellevue_(S07_1695).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **基本法第61条：**
 

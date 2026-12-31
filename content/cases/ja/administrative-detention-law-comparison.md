@@ -4,7 +4,8 @@ name: "行政拘禁：法域横断比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "入国管理法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg/1280px-Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg"
+imageCredit: "E bailey, <a href=\"https://commons.wikimedia.org/wiki/File:Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Administrative_detention"
 lastUpdated: "2026-03-16"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-16"
 大韓民国憲法第12条は身体の自由と安全を保障している：
 
 **第12条第1項：**「すべての国民は身体の自由を有する。何人も法律によらずして逮捕、拘禁、押収、捜索または審問を受けず。何人も法律による正当な手続によらずして処罰、保安処分または強制労役を受けない。」
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="ソウル鍾路区にある韓国憲法裁判所。" loading="lazy" />
+<figcaption>ソウル鍾路区にある韓国憲法裁判所。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **第12条第3項：**「逮捕、拘禁、押収または捜索については、検察官の請求により裁判官が適正な手続により発した令状を要する。」ただし、この令状要件は伝統的に刑事手続に適用され、入国管理拘禁には適用されないと解釈されてきた。この区別は憲法裁判所が2023年の画期的判決で扱った。
 
@@ -82,6 +88,11 @@ lastUpdated: "2026-03-16"
 
 合衆国憲法修正第5条は、「何人も法の適正な手続によらずして、生命、自由、または財産を奪われない」と規定する。適正手続条項は非市民を含む米国内のすべての「人」に適用される。しかし、非市民――特に国境にいる者や入国を求める者――に利用可能な適正手続の保護の範囲は、進行中の憲法上の議論の対象である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg/1280px-Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg" alt="2002年以来、裁判なしに被拘禁者を収容してきたグアンタナモ湾米海軍基地キャンプ・デルタの入口。" loading="lazy" />
+<figcaption>2002年以来、裁判なしに被拘禁者を収容してきたグアンタナモ湾米海軍基地キャンプ・デルタの入口。<span class="credit">Kathleen T. Rhem, <a href="https://commons.wikimedia.org/wiki/File:Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 入国管理拘禁の法的枠組み
 
 移民国籍法（INA）は異なる法的基準を持つ複数の拘禁カテゴリーを確立している：
@@ -127,6 +138,11 @@ lastUpdated: "2026-03-16"
 基本法（Grundgesetz）は恣意的拘禁に対する堅固な保護を提供している：
 
 **第2条第2項：**「すべての人は生命および身体的完全性の権利を有する。人の自由は不可侵である。」
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="カールスルーエのドイツ連邦憲法裁判所の図書館と法廷。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所の図書館と法廷。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **第104条（自由の剥奪）：**
 - (1)「人の自由は形式的法律に基づき、かつそこに定められた手続の遵守においてのみ制限し得る。」
@@ -184,6 +200,11 @@ lastUpdated: "2026-03-16"
 **第5条第1項：**「すべての者は身体の自由及び安全についての権利を有する。何人も次の場合に於いて法律で定める手続に従い行われる場合を除く外、その自由を奪われない。」許容される根拠の網羅的リストには以下が含まれる：
 - (c) 犯罪を犯した合理的嫌疑に基づき権限ある司法機関の前に出頭させるための合法的逮捕または拘禁、犯罪の防止、犯行後の逃亡のため。
 - (f) 不正入国を防止するための者の合法的逮捕または拘禁、強制送還または犯罪人引渡しの手続が進行中の者の合法的逮捕または拘禁。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **第5条第2項：** 拘禁の理由について速やかに通知を受ける権利。
 

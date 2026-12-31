@@ -4,7 +4,8 @@ name: "Hazardous Waste: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Environmental Law", "Waste Management", "Public Health"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Drums_with_toxic_waste_2776.jpg/1280px-Drums_with_toxic_waste_2776.jpg"
+imageCredit: "Mampato, <a href=\"https://commons.wikimedia.org/wiki/File:Drums_with_toxic_waste_2776.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hazardous_waste"
 lastUpdated: "2026-03-11"
@@ -66,6 +67,11 @@ RCRA Subtitle C establishes the hazardous waste management framework:
 
 **Manifest System:** The EPA's e-Manifest system (launched June 30, 2018) requires electronic tracking of hazardous waste shipments from generator to designated treatment, storage, or disposal facility (TSDF).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/ABOUT_3%2C000_DRUMS_CONTAINING_HAZARDOUS_INDUSTRIAL_WASTES_HAVE_BEEN_STORED_FOR_SIX_MONTHS_IN_THIS_SWAMPY_FIELD_NEAR..._-_NARA_-_552884.jpg/1280px-ABOUT_3%2C000_DRUMS_CONTAINING_HAZARDOUS_INDUSTRIAL_WASTES_HAVE_BEEN_STORED_FOR_SIX_MONTHS_IN_THIS_SWAMPY_FIELD_NEAR..._-_NARA_-_552884.jpg" alt="About 3,000 drums of hazardous industrial waste stored in a swampy field, photographed for the EPA in the 1970s, before RCRA tracking took hold." loading="lazy" />
+<figcaption>About 3,000 drums of hazardous industrial waste stored in a swampy field, photographed for the EPA in the 1970s, before RCRA tracking took hold.<span class="credit">John Messina, <a href="https://commons.wikimedia.org/wiki/File:ABOUT_3,000_DRUMS_CONTAINING_HAZARDOUS_INDUSTRIAL_WASTES_HAVE_BEEN_STORED_FOR_SIX_MONTHS_IN_THIS_SWAMPY_FIELD_NEAR..._-_NARA_-_552884.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### CERCLA/Superfund
 
 CERCLA imposes liability for cleanup of contaminated sites:
@@ -79,11 +85,21 @@ CERCLA imposes liability for cleanup of contaminated sites:
 
 Liability is strict (no fault required), joint and several (any single party can be held liable for entire cleanup cost), and retroactive (applies to disposal that occurred before CERCLA's enactment). The National Priorities List (NPL) identifies the most contaminated sites, with over 1,300 sites currently listed.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Hazardous_waste_investigation_-_Seltsams_-_Foxborough_-_1986-06-13_-_003.jpg/1280px-Hazardous_waste_investigation_-_Seltsams_-_Foxborough_-_1986-06-13_-_003.jpg" alt="Drums inspected during a 1986 Massachusetts hazardous waste site investigation, the kind of cleanup work CERCLA funds." loading="lazy" />
+<figcaption>Drums inspected during a 1986 Massachusetts hazardous waste site investigation, the kind of cleanup work CERCLA funds.<span class="credit">Massachusetts Dept. of Environmental Protection, <a href="https://commons.wikimedia.org/wiki/File:Hazardous_waste_investigation_-_Seltsams_-_Foxborough_-_1986-06-13_-_003.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### Landmark Cases
 
 **Burlington Northern & Santa Fe Railway Co. v. United States, 556 U.S. 599 (2009):** The Supreme Court held that CERCLA arranger liability requires proof of intent to dispose of hazardous substances, and that joint and several liability is not mandatory when there is a reasonable basis for apportioning harm.
 
 **United States v. Bestfoods, 524 U.S. 51 (1998):** The Court clarified the standard for parent corporation liability under CERCLA, holding that a parent can be directly liable as an "operator" only if it actually operated the polluting facility.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court Building, where United States v. Bestfoods (1998) defined parent-company liability under CERCLA." loading="lazy" />
+<figcaption>The U.S. Supreme Court Building, where United States v. Bestfoods (1998) defined parent-company liability under CERCLA.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## Germany
 
@@ -128,6 +144,11 @@ The WFD establishes the overarching framework for waste management in the EU:
 - **Self-sufficiency and proximity principles** (Articles 16): Waste should be disposed of in the nearest appropriate facility
 - **Hazardous waste mixing ban** (Article 18): Prohibition on mixing different categories of hazardous waste or mixing hazardous with non-hazardous waste
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Berlaymont.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission." loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission.<span class="credit">Stern, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Waste Shipment Regulation
 
 The revised Waste Shipment Regulation (EU) 2024/1157, adopted on April 24, 2024, significantly strengthens controls on transboundary waste movements:
@@ -148,6 +169,11 @@ The ELD establishes a framework for environmental liability based on the pollute
 **Öneryıldız v. Turkey (Application No. 48939/99, Grand Chamber, 2004):** Following a methane explosion at an unregulated municipal waste dump that killed 39 people, the Grand Chamber found violations of Article 2 (right to life) due to the state's failure to regulate hazardous waste disposal and protect nearby residents.
 
 **Di Sarno and Others v. Italy (Application No. 30765/08, 2012):** The Court found a violation of Article 8 arising from the Naples waste crisis, where the state's prolonged failure to ensure adequate waste management resulted in uncollected hazardous waste accumulating in public areas.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="The main courtroom of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The main courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

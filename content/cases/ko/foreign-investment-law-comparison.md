@@ -4,7 +4,8 @@ name: "외국인투자 규제: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["기업법", "국제통상", "국가안보"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/United_States_Treasury_building_2023.jpg/1280px-United_States_Treasury_building_2023.jpg"
+imageCredit: "Wisneyykarin, <a href=\"https://commons.wikimedia.org/wiki/File:United_States_Treasury_building_2023.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Foreign_direct_investment"
 lastUpdated: "2026-03-11"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-11"
 ### 투자 인센티브
 
 외국인투자 촉진법은 "외국인투자 지원" 대상으로 지정된 외국인투자에 대해 관대한 인센티브를 제공한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Songdo_International_Business_District_08.JPG/1280px-Songdo_International_Business_District_08.JPG" alt="외국인투자기업에 인센티브를 주는 인천경제자유구역의 송도국제업무지구" loading="lazy" />
+<figcaption>외국인투자기업에 인센티브를 주는 인천경제자유구역의 송도국제업무지구<span class="credit">Piotrus, <a href="https://commons.wikimedia.org/wiki/File:Songdo_International_Business_District_08.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | 인센티브 | 세부사항 |
 |----------|----------|
@@ -112,6 +118,11 @@ CHIPS법은 국내 반도체 제조 및 연구에 527억 달러의 보조금을 
 
 **Elmos Semiconductor(2022):** BMWK는 스웨덴-중국 합작기업 Silex Microsystems에 의한 Elmos Semiconductor 웨이퍼 제조 부문 인수를 금지하여, 강화된 심사 체제 하에서 최초의 공식 금지 사례가 되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/KUKA_Industrial_Robots_IR.jpg/1280px-KUKA_Industrial_Robots_IR.jpg" alt="KUKA 산업용 로봇. 2016년 메이디(Midea)의 KUKA 인수를 계기로 독일은 투자 심사를 강화했다" loading="lazy" />
+<figcaption>KUKA 산업용 로봇. 2016년 메이디(Midea)의 KUKA 인수를 계기로 독일은 투자 심사를 강화했다<span class="credit">Mixabest, <a href="https://commons.wikimedia.org/wiki/File:KUKA_Industrial_Robots_IR.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### EU 조율
 
 독일은 외국인직접투자 심사 규정 협력 메커니즘에 적극 참여하여, 다른 회원국의 외국인투자에 대한 통지를 제출하고 수신하고 있다. 독일의 심사 결정은 유럽위원회의 의견과 점점 더 조율되고 있다.
@@ -121,6 +132,11 @@ CHIPS법은 국내 반도체 제조 및 연구에 527억 달러의 보조금을 
 ### 외국인직접투자 심사 규정 (2019/452)
 
 규정 2019/452는 2020년 10월 11일부터 적용되며, 회원국과 위원회 간의 외국인직접투자 심사 협력 메커니즘을 수립한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="유럽연합 집행위원회 본부인 브뤼셀 베를레몽 빌딩" loading="lazy" />
+<figcaption>유럽연합 집행위원회 본부인 브뤼셀 베를레몽 빌딩<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **협력 메커니즘:** 회원국은 심사 중인 외국인직접투자에 대해 위원회와 다른 회원국에 통지하여야 한다. 다른 회원국은 의견을 제출할 수 있으며, 위원회는 비구속력 있는 의견을 발행할 수 있다. 최종 심사 결정은 투자가 이루어지는 회원국에 있다.
 

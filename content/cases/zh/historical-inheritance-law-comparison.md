@@ -4,7 +4,8 @@ name: "继承法：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "继承法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Wax_writing_tablet_with_part_of_a_Roman_will.jpg/1280px-Wax_writing_tablet_with_part_of_a_Roman_will.jpg"
+imageCredit: "Mx. Granger, <a href=\"https://commons.wikimedia.org/wiki/File:Wax_writing_tablet_with_part_of_a_Roman_will.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Inheritance"
 lastUpdated: "2026-03-16"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-16"
 **寡妇的保护**：寡妇不直接从丈夫遗产中继承，但保留其嫁妆（nudunnu）和聘礼（terhatu）。第171条规定，若丈夫未给妻子聘礼，她可从遗产中获得一个儿子的份额。她可终身居住在婚后住所（第172条），此权利类似于后世的寡妇产权。
 
 **女奴所生子女**：第170-171条涉及自由人与女奴所生子女的继承权。若父亲在世时已承认他们（"我的孩子们"），他们与嫡子平等分享。若未获承认，他们获得自由但无继承份额。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="规定儿子间继承份额与女儿嫁妆的《汉谟拉比法典》石碑。" loading="lazy" />
+<figcaption>规定儿子间继承份额与女儿嫁妆的《汉谟拉比法典》石碑。<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 收养与遗产规划
 
@@ -171,6 +177,11 @@ Noel Coulson的《穆斯林家庭中的继承》（*Succession in the Muslim Fam
 ### 《遗嘱法》（1540年）
 
 在1540年之前，英格兰普通法下自由保有土地不得以遗嘱处分（尽管由衡平法执行的用益权提供了变通方法）。亨利八世的《遗嘱法》（32 Hen. VIII, c. 1）允许处分以骑士役保有的土地的三分之二和以自由持有保有的全部土地，最终赋予了对不动产的遗嘱处分权。1660年的《保有权废除法》（Tenures Abolition Act）将骑士役保有转为自由普通持有，使所有土地均可遗嘱处分，完成了这一进程。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Henry_VIII_of_England%2C_by_Hans_Holbein_the_Younger.jpg/1280px-Henry_VIII_of_England%2C_by_Hans_Holbein_the_Younger.jpg" alt="在其治下颁布《遗嘱法》（1540年）、首次允许以遗嘱处分土地的亨利八世，仿小汉斯·荷尔拜因。" loading="lazy" />
+<figcaption>在其治下颁布《遗嘱法》（1540年）、首次允许以遗嘱处分土地的亨利八世，仿小汉斯·荷尔拜因。<span class="credit">Hans Holbein the Younger, <a href="https://commons.wikimedia.org/wiki/File:Henry_VIII_of_England,_by_Hans_Holbein_the_Younger.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 《分配法》（1670年）
 

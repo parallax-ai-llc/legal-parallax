@@ -4,7 +4,8 @@ name: "环境影响评价：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["环境法", "行政法", "规划法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Saemangeum_seawall.JPG/1280px-Saemangeum_seawall.JPG"
+imageCredit: "Kussy, <a href=\"https://commons.wikimedia.org/wiki/File:Saemangeum_seawall.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en\">CC BY-SA 2.1 jp</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Environmental_impact_assessment"
 lastUpdated: "2026-03-11"
@@ -88,6 +89,11 @@ NEPA于1970年1月1日签署成为法律，常被称为环境法的"大宪章"�
 
 **Robertson v. Methow Valley Citizens Council, 490 U.S. 332 (1989)：** 最高法院裁定NEPA是一部程序性法律，不要求机构采纳环境上更优的替代方案——它只要求在决策过程中考虑环境后果。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="位于华盛顿特区的美国联邦最高法院。" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦最高法院。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Calvert Cliffs' Coordinating Committee v. AEC, 449 F.2d 1109 (D.C. Cir. 1971)：** 确立NEPA对机构施加了考虑环境影响的实质性义务，而不仅仅是编制文件的开创性案例。
 
 ## 德国
@@ -120,6 +126,11 @@ UVPG第三部分实施了战略环境评价指令，要求对可能产生重大�
 
 欧盟环境影响评价指令建立了基本框架：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="位于布鲁塞尔的欧盟委员会总部贝尔莱蒙大厦。" loading="lazy" />
+<figcaption>位于布鲁塞尔的欧盟委员会总部贝尔莱蒙大厦。<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **附件一项目：** 大型项目必须进行强制性环境影响评价，包括炼油厂、300兆瓦以上热电站、高速公路、机场、化工设施和废物处置设施。
 
 **附件二项目：** 成员国必须通过筛选确定是否需要进行环境影响评价，并考虑附件三中的标准（项目特征、选址敏感性、潜在影响特征）。
@@ -148,6 +159,11 @@ UVPG第三部分实施了战略环境评价指令，要求对可能产生重大�
 
 **Kraaijeveld案（C-72/95, 1996）：** 法院裁定，成员国不得将筛选阈值设定得过高，以致整类项目无论其潜在环境影响如何都被豁免环境影响评价。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="位于卢森堡的欧盟法院。" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Wells案（C-201/02, 2004）：** 确立了未按要求进行环境影响评价可导致项目开发许可被中止或撤销的原则。
 
 **Commission v. Ireland案（C-215/06, 2008）：** 爱尔兰因系统性未对风电场和泥炭开采项目进行环境影响评价筛选而被认定违规。
@@ -155,6 +171,11 @@ UVPG第三部分实施了战略环境评价指令，要求对可能产生重大�
 ### 欧洲人权法院与环境影响评价
 
 **Hatton and Others v. United Kingdom案（申请号36022/97，大审判庭，2003年）：** 虽然涉及希思罗机场夜间航班噪音问题，大审判庭裁定第8条要求各国在决策中考虑环境影响，隐含地支持了环境影响评价程序的价值。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的主审判庭。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的主审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Taskin and Others v. Turkey案（申请号46117/99，2004年）：** 法院认定在环境影响评价程序已识别重大风险的情况下，土耳其当局仍授权金矿运营，违反了第8条，确立了环境影响评价程序产生合理期待的原则。
 

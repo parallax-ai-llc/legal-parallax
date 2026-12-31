@@ -4,7 +4,8 @@ name: "인신매매: 국제 비교 법률 분석"
 date: "2024-06-30"
 nationality: "국제"
 occupation: ["법률 분석", "형법", "인권"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Vienna_International_Centre_20150829.jpg/1280px-Vienna_International_Centre_20150829.jpg"
+imageCredit: "Suicasmo, <a href=\"https://commons.wikimedia.org/wiki/File:Vienna_International_Centre_20150829.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Human_trafficking"
 lastUpdated: "2026-03-11"
@@ -86,6 +87,11 @@ TVPA는 미국 국무부 내에 인신매매감시대응실을 설립하였으�
 
 미국은 TIP 보고서에서 자국의 인신매매 방지 노력을 평가하며 1등급을 유지해 왔으나, 자기 평가에서의 잠재적 이해충돌에 대한 비판에 직면해 왔다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg/1280px-Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg" alt="연례 인신매매 보고서(TIP Report)를 발간하는 미국 국무부 본부, 해리 S. 트루먼 빌딩." loading="lazy" />
+<figcaption>연례 인신매매 보고서(TIP Report)를 발간하는 미국 국무부 본부, 해리 S. 트루먼 빌딩.<span class="credit">U.S. Department of State, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building,_Washington,_D.C.,_spring_2024_-_15.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 틀
@@ -109,6 +115,11 @@ TVPA는 미국 국무부 내에 인신매매감시대응실을 설립하였으�
 | § 232b | 강제 노동 | 6개월 - 10년 |
 | § 233 | 노동력 착취 | 최대 3년 또는 벌금 |
 | § 233a | 자유 박탈을 수반한 착취 | 1년 - 10년 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="연방의회가 있는 베를린 제국의회 의사당." loading="lazy" />
+<figcaption>연방의회가 있는 베를린 제국의회 의사당.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 집행 및 과제
 
@@ -136,6 +147,11 @@ EU는 기존의 이사회 기본결정 2002/629/JHA를 대체하는 2011년 4월
 **불기소 원칙:** 제8조는 회원국이 인신매매 피해자가 강요에 의해 자행한 범죄 활동에 대해 관할 당국이 기소하거나 처벌을 부과하지 않도록 보장하는 조치를 취하도록 규정한다.
 
 **수사의 독립성:** 제9조는 인신매매 범죄의 수사 및 기소가 피해자의 신고나 고소에 의존하지 않으며, 피해자가 진술을 철회하더라도 형사 절차가 계속될 수 있도록 규정한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Berlaymont.jpg" alt="유럽연합 집행위원회 본부인 브뤼셀의 베를레몽 건물." loading="lazy" />
+<figcaption>유럽연합 집행위원회 본부인 브뤼셀의 베를레몽 건물.<span class="credit">Stern, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 개정: 지침 (EU) 2024/1712
 

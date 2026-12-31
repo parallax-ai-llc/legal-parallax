@@ -4,7 +4,8 @@ name: "数据库权利与保护：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "信息技术法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/National_Telephone_Directory_from_October_1896.jpg/1280px-National_Telephone_Directory_from_October_1896.jpg"
+imageCredit: "Robert-brook, <a href=\"https://commons.wikimedia.org/wiki/File:National_Telephone_Directory_from_October_1896.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Database_right"
 lastUpdated: "2026-03-16"
@@ -77,6 +78,11 @@ lastUpdated: "2026-03-16"
 - **侵权占用：** 源自International News Service v. Associated Press, 248 U.S. 215 (1918)的"热新闻"侵权占用理论在狭窄情况下免于联邦优先权，即原告生成时间敏感信息、被告搭原告投资的便车、且搭便车行为威胁到生产信息的激励时（NBA v. Motorola, 105 F.3d 841 (2d Cir. 1997)）
 - **商业秘密法：** 《保护商业秘密法》（DTSA, 18 U.S.C. Section 1836）通过合理保密措施保护作为商业秘密维护的数据库
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/LinkedIn_Headquarters_Sunnyvale.jpg/1280px-LinkedIn_Headquarters_Sunnyvale.jpg" alt="位于加州森尼韦尔的领英总部。第九巡回上诉法院在hiQ Labs诉领英案中认定抓取公开资料不违反CFAA" loading="lazy" />
+<figcaption>位于加州森尼韦尔的领英总部。第九巡回上诉法院在hiQ Labs诉领英案中认定抓取公开资料不违反CFAA<span class="credit">LPS.1, <a href="https://commons.wikimedia.org/wiki/File:LinkedIn_Headquarters_Sunnyvale.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 失败的立法提案
 
 多项建立数据库特殊权利保护的国会提案均告失败：
@@ -113,6 +119,11 @@ lastUpdated: "2026-03-16"
 
 **联邦最高法院，Scraping von Webseiten案（I ZR 3/22，2024年）：** 在一项涉及人工智能时代数据实践的重要裁决中，联邦最高法院审查了数据库权利、《著作权法》第44b条的文本和数据挖掘例外与第87b条特殊权利之间的交互。法院认定，文本和数据挖掘例外适用于为文本和数据挖掘目的从数据库中提取数据，但系统再利用提取的数据用于竞争性数据库产品超出了文本和数据挖掘例外的范围。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Karlsruhe_BGH_2.jpg/1280px-Karlsruhe_BGH_2.jpg" alt="位于卡尔斯鲁厄的德国联邦最高法院（BGH）" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院（BGH）<span class="credit">Photo: Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_BGH_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 不正当竞争补充
 
 **《反不正当竞争法》（Gesetz gegen den unlauteren Wettbewerb，UWG）：** 除数据库特殊权利外，德国不正当竞争法提供了额外保护。UWG第4条第3款禁止仿制产品（包括数据库），如果仿制导致对商业来源的可避免欺骗或不合理地利用或损害被仿制产品的声誉。UWG第3条关于不正当商业行为的一般条款也可被援引以对抗系统性搭他人数据库便车的行为。
@@ -138,6 +149,11 @@ lastUpdated: "2026-03-16"
 **Ryanair Ltd v. PR Aviation BV（Case C-30/14，2015年）：** 欧盟法院认定，数据库指令不适用于既不受版权保护也不受特殊权利保护的数据库，这意味着对此类未受保护数据库使用的合同限制不被指令排除，并可根据国内合同法执行。这一裁决为通过合同机制保护指令范围之外的数据库创建了途径。
 
 **CV-Online Latvia SIA v. Melons SIA（Case C-762/19，2022年）：** 欧盟法院澄清，搜索引擎对在线数据库中招聘广告的专门元搜索可构成指令意义上的"再利用"，即使搜索引擎不存储提取的数据，只要搜索服务提供了数据库本身的替代品。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg" alt="在英国赛马委员会诉William Hill案（2004年）中界定数据库特殊权利范围的欧盟法院" loading="lazy" />
+<figcaption>在英国赛马委员会诉William Hill案（2004年）中界定数据库特殊权利范围的欧盟法院<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 《数据法》与数据库权利
 

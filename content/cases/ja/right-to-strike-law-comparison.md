@@ -4,7 +4,8 @@ name: "ストライキ権：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["労働法", "憲法", "労使関係"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Munk%C3%A1csy_Sztr%C3%A1jk_1895.JPG/1280px-Munk%C3%A1csy_Sztr%C3%A1jk_1895.JPG"
+imageCredit: "Mihály Munkácsy, <a href=\"https://commons.wikimedia.org/wiki/File:Munk%C3%A1csy_Sztr%C3%A1jk_1895.JPG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Strike_action"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ lastUpdated: "2026-03-11"
 
 2022〜2023年のトラック運転手ストライキ（화물연대 파업）は貨物連帯労働組合が主導し、政府が貨物自動車運送事業法に基づく初めての「業務開始命令」（업무개시명령）を発動し、免許取消しの脅威の下でストライキ参加者に職場復帰を命じた。この行政介入は労働団体から憲法上のストライキ権を損なうものとして批判された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/2013-12-28_KCTU_General_Strike_Flags.jpg" alt="2013年12月、ソウルでの民主労総ゼネスト集会の旗。" loading="lazy" />
+<figcaption>2013年12月、ソウルでの民主労総ゼネスト集会の旗。<span class="credit">Salamander724, <a href="https://commons.wikimedia.org/wiki/File:2013-12-28_KCTU_General_Strike_Flags.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 米国
 
 ### 法的枠組み
@@ -93,9 +99,19 @@ NLRA第7条は被用者に対して「自己組織化の権利、労働組合の
 
 連邦被用者は5 U.S.C. Section 7311およびExecutive Order 10988に基づきストライキを禁止されている。ロナルド・レーガン大統領が1981年8月5日にストライキ中の航空管制官11,345人を解雇した事件（PATCOストライキ）は、最も重要な執行措置として現在もその影響を残している。ほとんどの州が公務員のストライキを禁止しており、罰則は罰金から自動的解雇まで幅がある。少数の州（アラスカ、カリフォルニア、ハワイ、イリノイ、モンタナ、オハイオ、オレゴン、ペンシルベニア、バーモントを含む）は一部のカテゴリーの公務員のストライキを許容しているが、通常、法執行機関、消防士、および必須サービス労働者は除外される。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Reagan_speaks_on_air_traffic_controllers_strike_1981.jpg" alt="1981年、ストライキ中のPATCO管制官の解雇を発表するレーガン大統領。" loading="lazy" />
+<figcaption>1981年、ストライキ中のPATCO管制官の解雇を発表するレーガン大統領。<span class="credit">White House Photo Office, <a href="https://commons.wikimedia.org/wiki/File:Reagan_speaks_on_air_traffic_controllers_strike_1981.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 冷却期間
 
 1926年の鉄道労働法（RLA）は鉄道および航空を管轄し、全国調停委員会による調停および30日間の冷却期間を含む広範なストライキ前手続を課している。大統領は調査および和解条件の勧告のために大統領非常事態委員会を任命することができる。タフト・ハートレー法第206条に基づき、大統領は「国民の健康または安全を脅かす」ストライキに対して80日間の差止命令を得ることができる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/David_Dubinsky_gives_a_speech_against_the_Hartley-Taft_bill%2C_with_Luigi_Antonini_in_the_audience%2C_May_4%2C_1947._%285278798677%29.jpg/1280px-David_Dubinsky_gives_a_speech_against_the_Hartley-Taft_bill%2C_with_Luigi_Antonini_in_the_audience%2C_May_4%2C_1947._%285278798677%29.jpg" alt="1947年、タフト＝ハートレー法案に反対演説する労組指導者デイヴィッド・ダビンスキー。" loading="lazy" />
+<figcaption>1947年、タフト＝ハートレー法案に反対演説する労組指導者デイヴィッド・ダビンスキー。<span class="credit">Kheel Center, <a href="https://commons.wikimedia.org/wiki/File:David_Dubinsky_gives_a_speech_against_the_Hartley-Taft_bill,_with_Luigi_Antonini_in_the_audience,_May_4,_1947._(5278798677).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## ドイツ
 
@@ -106,6 +122,11 @@ NLRA第7条は被用者に対して「自己組織化の権利、労働組合の
 ### 司法的に発展した原則
 
 **協約関連性（Tarifbezug）：** ストライキは労働協約（Tarifvertrag）において規制し得る目標を達成するためにのみ呼びかけることができる。政治的ストライキ――契約条件の達成ではなく政府の政策に影響を与えることを目的とするストライキ――は違法である。この原則は1955年のBAGシュレースヴィヒ＝ホルシュタイン金属労働者判決で確立された。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Bundesarbeitsgericht_DSC_3338_b.jpg/1280px-Bundesarbeitsgericht_DSC_3338_b.jpg" alt="ドイツの争議行為法を形成した連邦労働裁判所（Bundesarbeitsgericht）。" loading="lazy" />
+<figcaption>ドイツの争議行為法を形成した連邦労働裁判所（Bundesarbeitsgericht）。<span class="credit">Alupus, <a href="https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht_DSC_3338_b.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **平和義務（Friedenspflicht）：** 有効な労働協約の期間中、当事者双方は協約で規定された事項についてストライキおよびロックアウトを禁止する平和義務（Friedenspflicht）に拘束される。ストライキは協約が満了した後、または協約に規定されていない事項についてのみ行うことができる。
 
@@ -131,11 +152,21 @@ BAGは防御的措置（Abwehraussperrung）としてのロックアウト権を
 
 2023〜2024年のドイツにおけるストライキの波には、ドイツ機関士労働組合（Gewerkschaft Deutscher Lokomotivführer、GDL）によるドイツ鉄道（Deutsche Bahn）に対する前例のない行動が含まれ、最大5日間連続のストライキが複数回行われ、比例原則の限界が試された。ver.diによる2023年の公共交通ストライキは、気候変動運動のFridays for Futureの抗議行動と連携して行われ、労働組合の目的と政治的目的を組み合わせた「混合型」ストライキの許容性について疑問を提起した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Berlin%2C_Mitte%2C_Paula-Thiede-Ufer%2C_Verdi-Bundesverwaltung_01.jpg/1280px-Berlin%2C_Mitte%2C_Paula-Thiede-Ufer%2C_Verdi-Bundesverwaltung_01.jpg" alt="ベルリンのver.di本部。" loading="lazy" />
+<figcaption>ベルリンのver.di本部。<span class="credit">Jörg Zägel, <a href="https://commons.wikimedia.org/wiki/File:Berlin,_Mitte,_Paula-Thiede-Ufer,_Verdi-Bundesverwaltung_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR・EU
 
 ### ECHR第11条
 
 **Enerji Yapı-Yol Sen v. Turkey (Application No. 68959/01, Judgment of April 21, 2009)：** 裁判所は、トルコにおける公務員の1日限りの全国ストライキへの参加の包括的禁止が第11条に違反すると認定した。この判決は、ストライキ権が第11条に基づく結社の自由の不可欠な要素であることを確立したが、「民主的社会において必要な」制限に服し得ることも認めた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所。" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Demir and Baykara v. Turkey (2008)：** 主として団体交渉権に関するものであったが、大法廷の拡張的な第11条の解釈はILO条約および欧州社会憲章を含む国際労働基準を第11条の義務の評価に取り込んだ。
 

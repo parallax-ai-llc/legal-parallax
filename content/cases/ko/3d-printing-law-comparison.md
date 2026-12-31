@@ -4,7 +4,8 @@ name: "3D 프린팅법: 국가 간 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "기술법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Prusa_i3_3D_Printer_-_Reprap_-_Completed.jpg/1280px-Prusa_i3_3D_Printer_-_Reprap_-_Completed.jpg"
+imageCredit: "John Abella, <a href=\"https://commons.wikimedia.org/wiki/File:Prusa_i3_3D_Printer_-_Reprap_-_Completed.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/3D_printing"
 lastUpdated: "2026-03-16"
@@ -63,6 +64,11 @@ lastUpdated: "2026-03-16"
 
 미국은 전용 3D 프린팅 입법이 없으며, 이 기술의 다면적 과제에 기존 법적 체계를 적용한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Liberator.3d.gun.vv.01.jpg/1280px-Liberator.3d.gun.vv.01.jpg" alt="2013년 Defense Distributed가 설계한, 거의 전부 플라스틱으로 출력되는 단발 권총 리버레이터(Liberator)." loading="lazy" />
+<figcaption>2013년 Defense Distributed가 설계한, 거의 전부 플라스틱으로 출력되는 단발 권총 리버레이터(Liberator).<span class="credit">Vvzvlad, <a href="https://commons.wikimedia.org/wiki/File:Liberator.3d.gun.vv.01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **지적재산권:**
 
 - **특허법(35 U.S.C.):** Section 271(a)에 따른 직접 침해는 허가 없이 특허 발명을 제조, 사용 또는 판매할 때 발생한다. 특허 발명을 구현하는 3D 프린팅 물체의 제조는 직접 침해에 해당한다. 간접 침해에 관해서는 더 복잡한 문제가 발생한다: Section 271(b)(유인 침해)과 Section 271(c)(기여 침해)는 타인이 특허 물체를 3D 프린팅할 수 있게 하는 CAD 파일의 배포에까지 미칠 수 있다. CAD 파일의 배포자는 특허 침해를 구체적으로 장려할 의도가 있으면 유인 침해로, CAD 파일에 실질적인 비침해적 용도가 없으면 기여 침해로 책임을 질 수 있다.
@@ -72,6 +78,11 @@ lastUpdated: "2026-03-16"
 ### 3D 프린팅 총기
 
 **Undetectable Firearms Act(18 U.S.C. Section 922(p)):** 보행형 금속 탐지기로 탐지할 수 없거나 X선 장비로 스크리닝할 때 다른 물체와 구별되는 이미지를 생성하지 않는 총기의 제조, 수입, 판매, 운송, 인도, 소지, 양도 또는 수령을 금지한다. 이 법은 1988년에 제정되어 주기적으로 재승인되었으며, 많은 것이 플라스틱인 3D 프린팅 총기에 대한 적용이 핵심 쟁점이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/3-D_Printing_at_FDA_%288215%29.jpg/1280px-3-D_Printing_at_FDA_%288215%29.jpg" alt="실험실에서 3D 프린팅 의료기기 부품을 살펴보는 미국 식품의약국(FDA) 연구진." loading="lazy" />
+<figcaption>실험실에서 3D 프린팅 의료기기 부품을 살펴보는 미국 식품의약국(FDA) 연구진.<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:3-D_Printing_at_FDA_(8215).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Defense Distributed v. U.S. Department of State:** Cody Wilson이 설립한 Defense Distributed는 3D 프린팅 가능한 총기 CAD 파일을 온라인에 게시하고자 했다. 미국 국무부는 처음에 해당 파일이 수출에 허가가 필요한 방위 물자에 해당한다고 주장하며 ITAR에 따라 게시를 차단했다. 2018년 국무부는 사건을 합의하여 사실상 게시를 허용했으나, 워싱턴 주 등 여러 주가 배포를 차단하는 금지명령을 받았다. 이 사건은 수정헌법 제1조, 무기 수출 통제, 디지털 제조 기술의 교차점에서 근본적인 문제를 제기했다.
 
@@ -96,6 +107,11 @@ lastUpdated: "2026-03-16"
 ### 법적 체계
 
 독일은 EU 규제 체계 내에서 3D 프린팅을 규제하며, 국내법이 총기 및 제품 안전 분야에서 추가적인 구체성을 제공한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/3-D_Printed_Prosthetic_Hand_%285229%29_%2818306292659%29.jpg/1280px-3-D_Printed_Prosthetic_Hand_%285229%29_%2818306292659%29.jpg" alt="3D 프린팅 의수. 맞춤형 의료기기는 적층 제조가 가장 빠르게 쓰임새를 넓히는 분야다." loading="lazy" />
+<figcaption>3D 프린팅 의수. 맞춤형 의료기기는 적층 제조가 가장 빠르게 쓰임새를 넓히는 분야다.<span class="credit">The U.S. Food and Drug Administration, <a href="https://commons.wikimedia.org/wiki/File:3-D_Printed_Prosthetic_Hand_(5229)_(18306292659).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **지적재산권:**
 
@@ -138,6 +154,11 @@ lastUpdated: "2026-03-16"
 ### EU 기계 규정 (Regulation (EU) 2023/1230)
 
 2027년 1월부터 Machinery Directive 2006/42/EC를 대체하는 새로운 기계 규정은 기계로서의 3D 프린터 자체와 기계 또는 기계 부품을 구성하는 3D 프린팅 제품에 적용된다. 이 규정은 적합성 평가 및 CE 마킹을 요구하며, 기계 부품의 구조적 건전성에 영향을 미칠 수 있는 적층 제조 공정에 특별한 주의를 기울인다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="스트라스부르의 유럽의회 본회의장." loading="lazy" />
+<figcaption>스트라스부르의 유럽의회 본회의장.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### EU 수준의 지적재산권
 

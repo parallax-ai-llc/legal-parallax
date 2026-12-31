@@ -4,7 +4,8 @@ name: "離婚法：グローバルサウス法的比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "家族法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Supreme_Court_of_India_front_view_03.jpg/1280px-Supreme_Court_of_India_front_view_03.jpg"
+imageCredit: "Pinakpani, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_front_view_03.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Divorce_law_by_country"
 lastUpdated: "2026-03-17"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-17"
 - 裁判所はまず調停（调解）を試みなければならない。調停が不成功に終わり、夫婦関係が回復不能に破綻している場合（感情确已破裂）、裁判所は離婚を認めなければならない。
 - 破綻を構成する具体的事情には以下が含まれる：重婚または第三者との同居、ドメスティックバイオレンスまたは虐待、賭博または薬物中毒、および2年間の継続的別居。
 - **「初回棄却」問題：** 中国の裁判所は初回の離婚申立てを頻繁に棄却する。特に非申立配偶者が反対する場合にそうである。申立てが棄却された後、申立配偶者は再申立てまでに6か月間待たなければならない（2021年に追加された第1079条第5項は、裁判所が離婚申立てを棄却し当事者がさらに1年間別居した場合、再申立時に裁判所は離婚を認めなければならないと規定している――悪名高い「三度の申立て」離婚問題に対処するものである）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Marriage_Registration_Office_of_Beijing_Haidian_Civil_Affairs_Bureau_%2820260101152942%29.jpg/1280px-Marriage_Registration_Office_of_Beijing_Haidian_Civil_Affairs_Bureau_%2820260101152942%29.jpg" alt="協議離婚が登記される北京市海淀区民政局の婚姻登記所" loading="lazy" />
+<figcaption>協議離婚が登記される北京市海淀区民政局の婚姻登記所<span class="credit">N509FZ, <a href="https://commons.wikimedia.org/wiki/File:Marriage_Registration_Office_of_Beijing_Haidian_Civil_Affairs_Bureau_(20260101152942).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 財産分割
 
@@ -108,6 +114,11 @@ lastUpdated: "2026-03-17"
 
 **扶養：** 1998年扶養法（法律第99号）が扶養請求のメカニズムを規定し、離婚法第7条第2項は裁判所が財産共有制度外の婚姻からの離婚時に、各当事者の貢献および将来の必要を考慮して資産の再分配を命じることを認めている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Constitutional_Court_South_Africa.jpg" alt="Mayelane v Ngwenyama（2013年）で慣習婚を扱った南アフリカ憲法裁判所" loading="lazy" />
+<figcaption>Mayelane v Ngwenyama（2013年）で慣習婚を扱った南アフリカ憲法裁判所<span class="credit">Ashraf Hendricks, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## ラテンアメリカ
 
 ### ブラジル：無過失革命
@@ -146,6 +157,11 @@ lastUpdated: "2026-03-17"
 **非ムスリムの離婚（地方裁判所）：** 民法典（BW／Burgerlijk Wetboek）および1975年政令第9号により規定される。事由には不貞、悪意の遺棄、5年以上の懲役、重傷害、障害、および継続的な紛争が含まれる。
 
 **財産分割：** 婚姻中に取得した共同婚姻財産（harta bersama）は離婚時に均等に分割される（婚姻法第37条；KHI第97条）。婚前の財産（harta bawaan）は元の所有者に返還される。宗教裁判所がこれらの原則を適用するが、地方のアダット（慣習法）が財産の性質決定に影響を与える場合がある。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg/1280px-Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg" alt="インドネシアでムスリムの離婚事件を扱うボゴールの宗教裁判所（Pengadilan Agama）" loading="lazy" />
+<figcaption>インドネシアでムスリムの離婚事件を扱うボゴールの宗教裁判所（Pengadilan Agama）<span class="credit">Nur Cholis, <a href="https://commons.wikimedia.org/wiki/File:Pengadilan_Agama_Bogor_-_religious_court_-_panoramio.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### フィリピン：離婚なき生活
 

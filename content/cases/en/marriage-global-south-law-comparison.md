@@ -4,7 +4,8 @@ name: "Marriage Law: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Family Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg"
+imageCredit: "Stefan Schäfer, Lich, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marriage_law"
 lastUpdated: "2026-03-17"
@@ -59,6 +60,11 @@ China does not recognize common-law marriage. Relationships established before F
 
 India's marriage law is structured around religious personal law, a legacy of colonial administration that was constitutionally preserved. The Indian Constitution under Article 44 directs the state to endeavor to secure a Uniform Civil Code (UCC), but this Directive Principle remains unimplemented at the national level as of 2026 -- though Uttarakhand enacted the Uniform Civil Code, Uttarakhand, 2024 (Act No. 2 of 2024), becoming the first state to do so.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Supreme_Court_of_India_-_Central_Wing.jpg" alt="Supreme Court of India, New Delhi" loading="lazy" />
+<figcaption>Supreme Court of India, New Delhi<span class="credit">MohitSingh, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_-_Central_Wing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **Hindu Marriage Act, 1955 (HMA):** Governs marriages among Hindus, Buddhists, Jains, and Sikhs. Key provisions include:
 - Section 5: Conditions for valid Hindu marriage -- neither party may have a living spouse, both must be of sound mind, the groom must be 21 and the bride 18, and parties must not be within prohibited degrees of relationship or sapinda relationship.
 - Section 7: Ceremonies -- a Hindu marriage may be solemnized in accordance with the customary rites of either party; where the ceremony includes saptapadi (seven steps around the sacred fire), the marriage becomes complete upon the seventh step.
@@ -111,6 +117,11 @@ The **Recognition of Muslim Marriages Bill**, debated for over two decades, has 
 ### Brazil: Constitutional Family Law
 
 Brazil's 1988 Constitution transformed family law by broadening the concept of "family" beyond formal marriage. Article 226 recognizes three forms of family: marriage (§1-2), stable union (§3), and single-parent families (§4). This pluralistic approach distinguishes Brazilian law from formalist traditions.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Supremo_Tribunal_Federal.jpg/1280px-Supremo_Tribunal_Federal.jpg" alt="Supreme Federal Court (STF), Brasília" loading="lazy" />
+<figcaption>Supreme Federal Court (STF), Brasília<span class="credit">Everton137, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Marriage (Casamento):** Regulated by the Civil Code (Lei No. 10.406/2002, Articles 1511-1582). Key features:
 - Article 1514: Marriage is established through the free consent of the parties before a civil authority.

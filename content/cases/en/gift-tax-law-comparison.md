@@ -4,7 +4,8 @@ name: "Gift Tax: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Tax Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/United_States_Treasury_Building.JPG/1280px-United_States_Treasury_Building.JPG"
+imageCredit: "Rchuon24, <a href=\"https://commons.wikimedia.org/wiki/File:United_States_Treasury_Building.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gift_tax"
 lastUpdated: "2026-03-16"
@@ -99,6 +100,11 @@ Sections 2701-2704 impose special valuation rules for transfers between family m
 
 **Commissioner v. Duberstein, 363 U.S. 278 (1960):** Established the standard for distinguishing gifts from compensation, holding that the critical determination is the transferor's "detached and disinterested generosity" rather than the recipient's expectations.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="The U.S. Supreme Court, which defined a gift for tax purposes in Commissioner v. Duberstein (1960)." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which defined a gift for tax purposes in Commissioner v. Duberstein (1960).<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Dickman v. Commissioner, 465 U.S. 330 (1984):** The Supreme Court held that interest-free demand loans between family members constitute taxable gifts of the foregone interest, establishing the principle that economic benefits need not involve a transfer of property title.
 
 **Estate of Strangi v. Commissioner, 417 F.3d 468 (5th Cir. 2005):** Upheld the IRS's application of Section 2036(a) to disregard a family limited partnership formed shortly before death, finding that the decedent retained enjoyment of the transferred assets.
@@ -108,6 +114,11 @@ Sections 2701-2704 impose special valuation rules for transfers between family m
 ### Legal Framework
 
 Germany's gift tax is governed by the Erbschaftsteuer- und Schenkungsteuergesetz (ErbStG), most recently amended significantly by the Erbschaftsteuerreform 2016 following the Bundesverfassungsgericht's landmark decision of December 17, 2014 (1 BvL 21/12). Gift tax (Schenkungsteuer) and inheritance tax (Erbschaftsteuer) are treated as a single tax with identical rates and exemptions, the difference being merely the triggering event (inter vivos transfer versus transfer at death).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Bundesfinanzhof_M%C3%BCnchen_1.jpg/1280px-Bundesfinanzhof_M%C3%BCnchen_1.jpg" alt="The Federal Fiscal Court (Bundesfinanzhof) in Munich, Germany's highest court for tax matters." loading="lazy" />
+<figcaption>The Federal Fiscal Court (Bundesfinanzhof) in Munich, Germany's highest court for tax matters.<span class="credit">Ricardalovesmonuments, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_M%C3%BCnchen_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Tax Classes and Rates
 
@@ -159,6 +170,11 @@ Recommendation 2011/856/EU of December 15, 2011, addressed the problem of double
 
 The ECHR has addressed gift tax claims under Protocol 1, Article 1:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="The courtroom of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Jokela v. Finland (Application No. 28856/95, 2002):** While primarily an expropriation case, the Court confirmed that tax assessments based on property valuations must bear a reasonable relationship to actual market values, and arbitrary valuation methods may violate property rights.
 
 **Burden v. United Kingdom (Application No. 13378/05, 2008):** The Grand Chamber held that cohabiting sisters who would face inheritance tax on the death of either (unlike married couples or civil partners who are exempt) did not suffer discrimination under Article 14 read with Protocol 1, Article 1, because their relationship was qualitatively different from marriage. While this case concerned inheritance tax, the same principle applies to gift tax exemptions for spouses.
@@ -168,6 +184,11 @@ The ECHR has addressed gift tax claims under Protocol 1, Article 1:
 ### EU Free Movement and Gift Taxation
 
 The CJEU has scrutinized member state gift tax provisions that discriminate based on residence:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="The Court of Justice of the European Union, which applied free movement of capital to gift tax allowances in Mattner (C-510/08)." loading="lazy" />
+<figcaption>The Court of Justice of the European Union, which applied free movement of capital to gift tax allowances in Mattner (C-510/08).<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Mattner v. Finanzamt Velbert (C-510/08, 2010):** The Court held that Germany's provision granting a EUR 400,000 allowance for gifts from parents to children resident in Germany, but only EUR 2,000 for non-resident donees, violated the free movement of capital under Article 63 TFEU. This led Germany to amend Section 2(3) ErbStG to allow non-residents to elect unlimited tax liability and claim the full personal allowance.
 

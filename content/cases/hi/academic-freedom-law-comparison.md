@@ -4,7 +4,8 @@ name: "शैक्षणिक स्वतंत्रता: एक अंत
 date: "2026-03-11"
 nationality: "तुलनात्मक"
 occupation: ["शिक्षा कानून", "संवैधानिक कानून", "श्रम कानून"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Frontansicht_des_Hauptgeb%C3%A4udes_der_Humboldt-Universit%C3%A4t_in_Berlin.jpg/1280px-Frontansicht_des_Hauptgeb%C3%A4udes_der_Humboldt-Universit%C3%A4t_in_Berlin.jpg"
+imageCredit: "Christian Wolf ( www.c-w-design.de ), <a href=\"https://commons.wikimedia.org/wiki/File:Frontansicht_des_Hauptgeb%C3%A4udes_der_Humboldt-Universit%C3%A4t_in_Berlin.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Academic_freedom"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 दक्षिण कोरिया में शैक्षणिक स्वतंत्रता कई संवैधानिक प्रावधानों द्वारा संरक्षित है:
 
 **अनुच्छेद 22(1) संविधान:** "सभी नागरिक अध्ययन और कला की स्वतंत्रता का आनंद लेंगे (모든 국민은 학문과 예술의 자유를 가진다)।" कोरिया के संवैधानिक न्यायालय ने इस प्रावधान की व्याख्या शोध की स्वतंत्रता, शिक्षण की स्वतंत्रता, और शोध निष्कर्ष प्रकाशित करने की स्वतंत्रता को शामिल करने के रूप में की है।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Seoul_National_University_Main_Gate_at_Night.jpg" alt="सियोल नेशनल यूनिवर्सिटी का मुख्य द्वार।" loading="lazy" />
+<figcaption>सियोल नेशनल यूनिवर्सिटी का मुख्य द्वार।<span class="credit">Lawlite, <a href="https://commons.wikimedia.org/wiki/File:Seoul_National_University_Main_Gate_at_Night.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **अनुच्छेद 31(4) संविधान:** "उच्च शिक्षा संस्थानों की स्वायत्तता और शिक्षा की व्यावसायिकता अधिनियम द्वारा निर्धारित शर्तों के तहत गारंटीकृत होगी (대학의 자율성은 법률이 정하는 바에 의하여 보장된다)।" यह प्रावधान विश्वविद्यालय स्वायत्तता का संवैधानिक आधार स्थापित करता है।
 
@@ -61,6 +67,11 @@ Act on Improvement of the Status and Treatment of Non-Tenure-Track Lecturers at 
 ### कानूनी ढांचा
 
 संयुक्त राज्य अमेरिका में शैक्षणिक स्वतंत्रता का संविधान में स्पष्ट रूप से उल्लेख नहीं है बल्कि सर्वोच्च न्यायालय द्वारा प्रथम संशोधन से न्यायिक रूप से व्युत्पन्न किया गया है।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Harvard_Yard_im_Sommer.jpg/1280px-Harvard_Yard_im_Sommer.jpg" alt="कैम्ब्रिज, मैसाचुसेट्स में हार्वर्ड विश्वविद्यालय का हार्वर्ड यार्ड।" loading="lazy" />
+<figcaption>कैम्ब्रिज, मैसाचुसेट्स में हार्वर्ड विश्वविद्यालय का हार्वर्ड यार्ड।<span class="credit">Marco Almbauer, <a href="https://commons.wikimedia.org/wiki/File:Harvard_Yard_im_Sommer.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### प्रमुख सर्वोच्च न्यायालय निर्णय
 
@@ -92,6 +103,11 @@ American Association of University Professors का 1940 Statement of Principle
 ### कानूनी ढांचा
 
 जर्मनी परीक्षित न्यायक्षेत्रों में शैक्षणिक स्वतंत्रता के लिए सबसे मजबूत संवैधानिक सुरक्षा प्रदान करता है।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="कार्ल्सरूहे में जर्मनी के संघीय संवैधानिक न्यायालय का पुस्तकालय और न्यायकक्ष।" loading="lazy" />
+<figcaption>कार्ल्सरूहे में जर्मनी के संघीय संवैधानिक न्यायालय का पुस्तकालय और न्यायकक्ष।<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **अनुच्छेद 5(3) Grundgesetz:** "Kunst und Wissenschaft, Forschung und Lehre sind frei" (कला और विद्वता, शोध और शिक्षण स्वतंत्र होंगे)। अनुच्छेद 5(1) (अभिव्यक्ति) और 5(2) (प्रेस) के विपरीत, अनुच्छेद 5(3) में कोई व्यक्त सीमा खंड (Gesetzesvorbehalt) नहीं है। संघीय संवैधानिक न्यायालय ने माना है कि इसका अर्थ है कि शैक्षणिक स्वतंत्रता केवल समान या उच्चतर रैंक के अन्य संवैधानिक मूल्यों द्वारा सीमित की जा सकती है, सामान्य कानून द्वारा नहीं।
 
@@ -125,6 +141,11 @@ Wissenschaftszeitvertragsgesetz (WissZeitVG, शैक्षणिक निश�
 ### EU मौलिक अधिकार चार्टर
 
 **अनुच्छेद 13:** "कला और वैज्ञानिक शोध बाधाओं से मुक्त होंगे। शैक्षणिक स्वतंत्रता का सम्मान किया जाएगा।" यह चारों न्यायक्षेत्रों में एकमात्र प्रावधान है जो संवैधानिक या अर्ध-संवैधानिक पाठ में स्पष्ट रूप से "शैक्षणिक स्वतंत्रता" (akademische Freiheit) का नाम देता है (जर्मनी की Wissenschaftsfreiheit के माध्यम से निहित सुरक्षा के साथ)।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/N%C3%A1dor_Street_9%2C_Central_European_University_Front.jpg" alt="बुडापेस्ट की नादोर स्ट्रीट पर सेंट्रल यूरोपियन यूनिवर्सिटी; हंगरी के 2017 के उच्च शिक्षा कानून ने CEU को अपने अमेरिकी-मान्यता प्राप्त कार्यक्रम वियना ले जाने पर मजबूर किया।" loading="lazy" />
+<figcaption>बुडापेस्ट की नादोर स्ट्रीट पर सेंट्रल यूरोपियन यूनिवर्सिटी; हंगरी के 2017 के उच्च शिक्षा कानून ने CEU को अपने अमेरिकी-मान्यता प्राप्त कार्यक्रम वियना ले जाने पर मजबूर किया।<span class="credit">Ok2play, <a href="https://commons.wikimedia.org/wiki/File:N%C3%A1dor_Street_9%2C_Central_European_University_Front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### ECHR -- अनुच्छेद 10 (अभिव्यक्ति की स्वतंत्रता)
 

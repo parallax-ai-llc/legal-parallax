@@ -4,7 +4,8 @@ name: "故意破坏：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "财产犯罪", "公共秩序"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Berlin_2006_graffiti_railway.jpg/1280px-Berlin_2006_graffiti_railway.jpg"
+imageCredit: "Smiley.toerist, <a href=\"https://commons.wikimedia.org/wiki/File:Berlin_2006_graffiti_railway.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vandalism"
 lastUpdated: "2026-03-11"
@@ -51,6 +52,11 @@ lastUpdated: "2026-03-11"
 ### 重要案例
 
 **景福宫涂鸦事件（2023）：** 2023 年 12 月，一名 18 岁男子和一名 17 岁女子在迎秋门和景福宫——韩国主要的朝鲜王朝宫殿和国家最重要的国宝——周围墙壁上喷涂了约 30 米的涂鸦。第二天，另一名个人在宫墙上留下了额外的 4 米涂鸦标记。嫌疑人根据《文化遗产保护法》第 82-3 条接受调查，该条禁止在指定文化遗产上书写、绘画或雕刻。韩国遗产服务局提起民事诉讼，要求修复费用赔偿，最终达到约 1.5 亿韩元（约 11.5 万美元）。该案引发了全国对遗产地安全和文化财产故意破坏处罚是否充分的辩论。[^1]
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Namdaemun_2008_fire-01.jpg/1280px-Namdaemun_2008_fire-01.jpg" alt="2008年纵火案后的首尔崇礼门(南大门)" loading="lazy" />
+<figcaption>2008年遭纵火后的一号国宝崇礼门,纵火者此前曾因损坏昌庆宫被起诉。<span class="credit">hojusaram, <a href="https://commons.wikimedia.org/wiki/File:Namdaemun_2008_fire-01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **涂鸦与艺术辩论（2019）：** 韩国出现了一场重大的法律和文化争议，涉及涂鸦作为故意破坏与涂鸦作为艺术表达之间的界限。该案突出了《刑法》第 366 条与艺术自由的宪法保护之间的紧张关系，法院通常认为未经授权在他人财产上涂鸦构成刑事损害，无论艺术价值如何。[^2]
 
@@ -149,6 +155,11 @@ lastUpdated: "2026-03-11"
 3. 放置在公共收藏中或公开展示的艺术、科学或商业物品
 4. 服务于公共效用或美化公共道路、场所或设施的物品
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Graffiti-train-DSF.jpg/1280px-Graffiti-train-DSF.jpg" alt="柏林城铁列车上的涂鸦" loading="lazy" />
+<figcaption>柏林城铁车厢上的涂鸦;德国法院将在公共交通车辆上喷涂视为损坏公用物品。<span class="credit">Naomir, <a href="https://commons.wikimedia.org/wiki/File:Graffiti-train-DSF.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **(2)** 未经授权改变外观（与第 303(2) 条相同）也适用于第 304 条对象。
 
 #### 第 305 条 -- 毁坏建筑物（Zerstoerung von Bauwerken）
@@ -170,6 +181,11 @@ lastUpdated: "2026-03-11"
 ### 重要案例
 
 **BVerfG，涂鸦立法判决（2005-2006）：** 新颁布的第 303(2) 条的合宪性受到质疑，理由是它违反了《基本法》第 103(2) 条下的法律确定性原则 (Bestimmtheitsgrundsatz)。批评者认为"非微不足道"和"非临时"等术语过于含糊。该立法经受住了宪法审查，法院认为这些术语通过参考关于财产损害的既定判例得到了充分的界定。[^7]
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/BGH_-_Palais_1.JPG/1280px-BGH_-_Palais_1.JPG" alt="位于卡尔斯鲁厄的德国联邦最高法院(BGH)" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的联邦最高法院,德国刑事案件的最高审级法院。<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_1.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **KG Berlin，2014 年 4 月 28 日判决 ((4) 161 Ss 47/14)：** 柏林高等法院（KG Berlin）根据《刑法典》第 304 条处理了公共交通车辆上的涂鸦。法院认为，在公共交通车辆上喷漆涂鸦构成对服务公共效用对象的损害，因为清理要求可能需要将车辆从服务中移除，超出正常维护时间表，从而损害其公共功能。[^8]
 
@@ -224,6 +240,11 @@ lastUpdated: "2026-03-11"
 ### 重要案例
 
 **Oneryildiz v. Turkey, App. No. 48939/99（大法庭，2004）：** 虽然源于爆炸而非故意破坏，但这一大法庭判决确立了关于国家保护财产义务的基本原则。法院认为第一议定书第 1 条对各国施加积极义务，采取适当步骤保护财产，包括通过预防措施和监管框架。法院发现土耳其因未能保护申请人的住宅免受市政垃圾场可预见的甲烷爆炸而违反第一议定书第 1 条。该判决确立非法建筑可以构成公约保护的"财产"。[^10]
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的主审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Blecic v. Croatia, App. No. 59532/00（大法庭，2006）：** 大法庭处理了第一议定书第 1 条下"财产"的范围，确认该概念包括超越正式法律所有权的广泛财产利益。该判决重申各国必须为财产利益提供充分的保护，包括防止刑事干扰的保护。[^11]
 

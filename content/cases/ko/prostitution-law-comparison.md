@@ -4,7 +4,8 @@ name: "성매매: 관할권 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["형법", "성노동 정책", "인권"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg"
+imageCredit: "Wei-Te Wong, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prostitution"
 lastUpdated: "2026-03-11"
@@ -171,6 +172,11 @@ ECHR는 성매매에 대한 특정 규제 모델을 의무화하지 않는다. �
 #### M.A. and Others v. France(2024)
 
 성매매 규제에 관한 가장 중요한 ECHR 판결은 2024년 7월 25일에 결정된 **M.A. and Others v. France**(Application Nos. 63664/19 등)이다. 이 사건은 성적 서비스의 구매를 범죄화(초범 1,500유로 벌금, 재범 3,750유로)하면서 성매도를 비범죄화한 프랑스의 2016년 4월 13일자 법률 제2016-444호 -- 이른바 "노르딕 모델" 또는 "수요 근절" 접근 -- 에 이의를 제기했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 인권궁. 유럽인권재판소는 2024년 M.A. and Others v. France를 선고했다." loading="lazy" />
+<figcaption>스트라스부르의 인권궁. 유럽인권재판소는 2024년 M.A. and Others v. France를 선고했다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **신청인:** 프랑스에서 성노동에 종사한 다양한 국적의 남녀 261명. 신청인들은 2016년 법에 따른 고객의 범죄화가 협약 제2조(생명권), 제3조(비인도적 처우 금지), 제8조(사생활을 존중받을 권리)에 따른 자신들의 권리를 침해하며, 이 법이 자신들을 더 위험한 근무 조건으로 내몬다고 주장했다.
 

@@ -4,7 +4,8 @@ name: "Fintech Regulation: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Financial Technology Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Edif%C3%ADcio_%22Sede%22_do_Banco_Central_do_Brasil_em_Bras%C3%ADlia.jpg/1280px-Edif%C3%ADcio_%22Sede%22_do_Banco_Central_do_Brasil_em_Bras%C3%ADlia.jpg"
+imageCredit: "Banco Central do Brasil, <a href=\"https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_%22Sede%22_do_Banco_Central_do_Brasil_em_Bras%C3%ADlia.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Financial_technology"
 lastUpdated: "2026-03-17"
@@ -90,6 +91,11 @@ India's fintech governance is built on the principle of "same activity, same reg
 - **SEC Nigeria -- Digital Assets Regulation (2022):** The Securities and Exchange Commission classified digital assets as securities and issued the Rules on Issuance, Offering Platforms, and Custody of Digital Assets, requiring exchanges to register as "Digital Asset Offering Platforms" (DAOPs) and implement KYC/AML measures.
 - **PSSD Framework 2020 (CBN Payment System Vision 2025):** The CBN's vision document targeting financial inclusion through mobile money licensing, agent banking, and tiered KYC. The Shared Agent Network Expansion Facility (SANEF) has deployed over 1.6 million agent touchpoints.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Central_Bank_of_Nigeria_headquarters%2C_Abuja.jpg/1280px-Central_Bank_of_Nigeria_headquarters%2C_Abuja.jpg" alt="Headquarters of the Central Bank of Nigeria in Abuja" loading="lazy" />
+<figcaption>Headquarters of the Central Bank of Nigeria in Abuja<span class="credit">Aty Jorbes, <a href="https://commons.wikimedia.org/wiki/File:Central_Bank_of_Nigeria_headquarters,_Abuja.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### South Africa
 
 #### Legal Framework
@@ -105,6 +111,11 @@ India's fintech governance is built on the principle of "same activity, same reg
 ### Legal Framework
 
 Latin America has produced some of the world's most innovative fintech regulatory frameworks, driven by large unbanked populations and regulator willingness to experiment:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Brazilian_National_Congress.jpg/1280px-Brazilian_National_Congress.jpg" alt="The National Congress of Brazil in Brasília" loading="lazy" />
+<figcaption>The National Congress of Brazil in Brasília<span class="credit">Eurico Zimbres, <a href="https://commons.wikimedia.org/wiki/File:Brazilian_National_Congress.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
 
 - **Brazil -- PIX Instant Payment System (launched 16 November 2020):** Developed and operated by the Central Bank of Brazil (BCB), PIX enables instant, 24x7, free-of-charge person-to-person transfers using keys (CPF/CNPJ, phone number, email, or random key). PIX surpassed 4 billion monthly transactions by 2024, used by over 150 million individuals and 14 million businesses -- making it the world's second-most-used real-time payment system after UPI. PIX is mandatory for all banks and payment institutions with over 500,000 customer accounts. The BCB has extended PIX functionality to include PIX Parcelado (installment payments), PIX Saque/Troco (cash withdrawal at merchants), and PIX Automático (recurring payments).
 - **Brazil -- Regulatory Sandbox (Resolução BCB No. 29/2020):** The BCB's sandbox allows qualifying entities to test innovative financial products under temporary authorization with modified prudential requirements. Three cohorts have been conducted, covering credit operations, payment services, and insurance.

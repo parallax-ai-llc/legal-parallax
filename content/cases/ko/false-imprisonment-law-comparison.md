@@ -4,7 +4,8 @@ name: "불법감금: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사법", "시민권", "불법행위법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg"
+imageCredit: "Gzen92, <a href=\"https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/False_imprisonment"
 lastUpdated: "2026-03-11"
@@ -52,6 +53,11 @@ lastUpdated: "2026-03-11"
 - **체포:** 물리적 힘을 통해 사람의 신체를 직접적으로 구속하여 이동을 불가능하게 하는 행위
 - **감금:** 물리적 장벽, 위협 또는 기타 수단을 통해 특정 구역으로 사람의 이동의 자유를 제한하는 행위
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원 청사" loading="lazy" />
+<figcaption>서울 서초동의 대법원 청사<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **대법원 2007도1767 (2008):** 법원은 감금이 물리적 장벽을 요구하지 않으며 -- 사람이 장소를 떠나는 것을 효과적으로 방지하는 심리적 강압이나 위협이 감금을 구성한다고 판시하였다.
 
 ### 종교단체 감금 사건
@@ -90,6 +96,11 @@ lastUpdated: "2026-03-11"
 **Manuel v. City of Joliet, 580 U.S. 357 (2017):** 대법원은 상당한 사유 없는 공판 전 구금이 수정헌법 제4조를 위반하며 불법감금에 대한 Section 1983 청구를 지지할 수 있다고 판시하였다.
 
 **한정적 면책:** 법집행관을 포함한 정부 공무원은 Section 1983 청구에 대한 항변으로 한정적 면책을 주장할 수 있으며, "명확히 확립된" 헌법적 권리를 침해하지 않는 한 책임으로부터 보호된다 (Harlow v. Fitzgerald, 457 U.S. 800 (1982)).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 주별 형사 처벌
 
@@ -137,6 +148,11 @@ lastUpdated: "2026-03-11"
 - 제3항: 범죄 혐의로 구금된 자는 체포 다음날 말까지 법관 앞에 인치되어야 함
 - 제4항: 친척 또는 신뢰하는 자에게 지체 없이 통지되어야 함
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="카를스루에의 독일 연방헌법재판소" loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 주요 판례
 
 **BGH, 2017년 9월 5일 판결 (4 StR 116/17):** 법원은 사람을 방에 잠시라도 가두는 것이 기간에 관계없이 제239조에 따른 자유 박탈을 구성한다고 판시하였는데, 이는 이 범죄가 피해자의 잠재적 이동의 자유를 보호하기 때문이다.
@@ -155,6 +171,11 @@ lastUpdated: "2026-03-11"
 ### 유럽인권재판소
 
 ECHR 제5조는 불법감금에 대한 보호를 위한 가장 상세한 국제적 체계를 제공한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="유럽인권재판소 법정" loading="lazy" />
+<figcaption>유럽인권재판소 법정<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **제5조 제1항:** "모든 사람은 자유와 안전에 대한 권리를 가진다. 누구든지 다음의 경우에 그리고 법률이 정하는 절차에 따르지 아니하고는 자유를 박탈당하지 아니한다:" 이후 구금의 허용 사유를 여섯 가지로 완결적으로 열거한다 (적법한 체포, 법원 모독, 예방적 구금, 미성년자, 전염병/정신이상자/부랑자, 이민).
 

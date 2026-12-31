@@ -4,7 +4,8 @@ name: "ジャーナリストの取材源秘匿：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["メディア法", "表現の自由", "プライバシー法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Spiegel-Aff%C3%A4re_Demonstranten_vor_Untersuchungsgef%C3%A4ngnis.jpg/1280px-Spiegel-Aff%C3%A4re_Demonstranten_vor_Untersuchungsgef%C3%A4ngnis.jpg"
+imageCredit: "Fritz Peyer, <a href=\"https://commons.wikimedia.org/wiki/File:Spiegel-Aff%C3%A4re_Demonstranten_vor_Untersuchungsgef%C3%A4ngnis.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Protection_of_sources"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 韓国のジャーナリストの取材源保護は、明示的な制定法上の規定ではなく主として憲法解釈に依拠している。憲法第21条は言論・出版の自由を保障しており、大法院（대법원）はこの規定から限定的なジャーナリストの特権を導出している。
 
 **大法院決定 99Mo26（1999年）：** 大法院はジャーナリストが秘密の取材源の開示を拒否する限定的な権利を認め、強制開示には求められる情報の公益性、代替的情報源の利用可能性、および報道の自由に対する潜在的な萎縮効果の考慮を要するとした。ただし、裁判所は絶対的特権の確立には至らなかった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの韓国大法院庁舎" loading="lazy" />
+<figcaption>ソウルの韓国大法院。韓国には記者の取材源秘匿に関する一般的な法律上の特権がなく、判例と言論関係法に委ねられている。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 国家安全保障上の制約
 
@@ -65,6 +71,11 @@ lastUpdated: "2026-03-11"
 | 限定的制定法上の特権 | 大半の州 | やむにやまれぬ必要性を当事者が証明しない限り取材源は保護 |
 | 司法上の承認のみ | 一部の州 | 裁判所によりコモンロー上の限定的特権が認定 |
 | 保護なし | ワイオミング州（2026年時点） | シールド法も認定された特権もなし |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="米国連邦最高裁判所の建物" loading="lazy" />
+<figcaption>米国連邦最高裁判所。Branzburg v. Hayes事件（1972年）で、合衆国憲法修正第1条は記者を大陪審の召喚から免除しないと判示した。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### プライバシー保護法（1980年）
 
@@ -102,6 +113,11 @@ lastUpdated: "2026-03-11"
 
 社会的抗議は大規模なものであった――連邦共和国史上最大の報道の自由の危機であった。Straußは辞任を余儀なくされ、連邦憲法裁判所はその後、報道の自由保護を強化した。この事件はドイツにおける報道に対する政府権力の実際的限界を確立した転換点として広く認識されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/26/Augstein%2CRudolf_1985_Hamburg.jpg" alt="1985年のシュピーゲル発行人ルドルフ・アウクシュタイン" loading="lazy" />
+<figcaption>シュピーゲル誌の創刊者・発行人ルドルフ・アウクシュタイン。1962年のシュピーゲル事件で3か月以上拘束された。<span class="credit">GFHund, <a href="https://commons.wikimedia.org/wiki/File:Augstein,Rudolf_1985_Hamburg.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### Cicero判決（BVerfGE 117, 244 (2007)）
 
 連邦憲法裁判所の画期的判決は、Cicero誌にドイツ連邦刑事局（BKA）からの機密情報を掲載したジャーナリストBruno Schirraの事務所および自宅の捜索に関するものであった。裁判所は以下のように判示した：
@@ -110,6 +126,11 @@ lastUpdated: "2026-03-11"
 - 取材源の保護は自由な報道機関の機能に不可欠であり、したがって強力な憲法上の保護を享受する
 - ジャーナリスト資料を対象とする捜索は、ジャーナリスト個人が重大な犯罪の嫌疑を受けている場合にのみ許容され、単に漏洩された情報を受け取ったというだけでは許容されない
 - 情報漏洩の捜査はジャーナリストの取材源を保護する憲法上の権利に優越することを正当化しない
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="カールスルーエのドイツ連邦憲法裁判所" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所。キケロ決定（2007年）で、取材源の特定を目的とする編集部の捜索は報道の自由を侵害すると判断した。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 取材源保護違反に対する制裁
 
@@ -130,6 +151,11 @@ lastUpdated: "2026-03-11"
 **Tillack v. Belgium (Application No. 20477/05, 判決 2007年11月27日)：** 裁判所は、漏洩されたEU不正対策局（OLAF）文書の情報源を特定するためのベルギー当局によるジャーナリストの自宅および事務所の捜索が、刑事捜査の文脈で行われたとしても第10条に違反すると認定した。
 
 **Big Brother Watch v. United Kingdom (Application Nos. 58170/13, 62322/14, 24960/15, 大法廷判決 2021年5月25日)：** 大法廷は大量監視プログラムに言及し、英国の大量傍受制度が通信諜報の文脈においてジャーナリストの取材源の秘密性を保護するための十分な保障措置を欠いていたとして第10条に違反すると認定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>欧州人権裁判所の法廷。Goodwin v. United Kingdom事件（1996年）で取材源の保護を報道の自由の基本的条件と認めた。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 欧州評議会勧告
 

@@ -4,7 +4,8 @@ name: "Drug Decriminalization: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Public Health Law", "Drug Policy"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/EMCDDA_building_in_Lisbon_%281%29.JPG/1280px-EMCDDA_building_in_Lisbon_%281%29.JPG"
+imageCredit: "Carcharoth (Commons), <a href=\"https://commons.wikimedia.org/wiki/File:EMCDDA_building_in_Lisbon_(1).JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Decriminalization"
 lastUpdated: "2026-03-11"
@@ -72,6 +73,11 @@ The United States presents the most internally contradictory drug policy framewo
 
 The legal landscape for harm reduction has expanded significantly. As of 2025, 42 states have enacted naloxone access laws removing barriers to the distribution and administration of the opioid overdose reversal medication. Syringe service programs (needle exchanges) operate in 43 states. Supervised consumption sites (SCS) remain legally controversial: New York City opened the first sanctioned SCS in the United States (OnPoint NYC) in November 2021, operating under a prosecutorial non-enforcement agreement rather than explicit statutory authorization.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ec/Naloxone_kit.jpg" alt="A naloxone kit used to reverse opioid overdoses" loading="lazy" />
+<figcaption>A naloxone kit used to reverse opioid overdoses<span class="credit">MohammedLombardia, <a href="https://commons.wikimedia.org/wiki/File:Naloxone_kit.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -102,6 +108,11 @@ Germany's drug policy has evolved from a strictly prohibitive stance under the B
 
 Germany operates approximately 30 drug consumption rooms (Drogenkonsumräume) in cities including Frankfurt, Hamburg, Berlin, and Düsseldorf, authorized under Section 10a BtMG (introduced by amendment in 2000). These facilities provide supervised spaces for drug use, sterile equipment, overdose prevention, and referrals to treatment services. The Frankfurt model, dating to the early 1990s, is internationally recognized as a pioneering harm reduction approach.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/21/SCMR_Argos_Strasbourg_novembre_2016-4.jpg" alt="A supervised drug consumption room in Strasbourg" loading="lazy" />
+<figcaption>A supervised drug consumption room in Strasbourg<span class="credit">Photo Claude TRUONG-NGOC, <a href="https://commons.wikimedia.org/wiki/File:SCMR_Argos_Strasbourg_novembre_2016-4.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### EU Drug Policy Framework
@@ -124,6 +135,11 @@ The EMCDDA, established by Regulation (EEC) No 302/93 and recast as the EU Drugs
 
 **Pham v. Italy (Application No. 5765/04, Decision of June 17, 2007):** The Court reiterated that states have no obligation under the Convention to decriminalize drug possession, and that the choice between punitive and therapeutic approaches to drug policy falls within the state's margin of appreciation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="The courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The courtroom of the European Court of Human Rights in Strasbourg<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 ### Portugal Model
 
 While not within the four core jurisdictions, Portugal's decriminalization framework (Law 30/2000, effective July 1, 2001) warrants mention as the most influential model in European drug policy. Portugal decriminalized personal possession of all drugs (defined as amounts not exceeding a 10-day personal supply), replacing criminal penalties with administrative proceedings before Commissions for the Dissuasion of Drug Addiction (Comissões para a Dissuasão da Toxicodependência). The model has been associated with reductions in drug-related deaths, HIV infections among drug users, and incarceration rates, and has influenced reform discussions in Germany and other EU member states.
@@ -145,6 +161,11 @@ Germany and the EU framework lead in institutionalizing harm reduction through d
 ### Extraterritoriality
 
 South Korea's extraterritorial drug jurisdiction (Article 4) is unique among the four jurisdictions and reflects the intensity of Korea's anti-drug stance. Korean nationals traveling abroad face prosecution upon return if found to have consumed drugs, a provision actively enforced through airport drug testing.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/2018_Signalisation_fronti%C3%A8re_cannabis_04.jpg/1280px-2018_Signalisation_fronti%C3%A8re_cannabis_04.jpg" alt="A sign at the Canada-U.S. border warning that bringing cannabis across remains illegal despite domestic legalisation" loading="lazy" />
+<figcaption>A sign at the Canada-U.S. border warning that bringing cannabis across remains illegal despite domestic legalisation<span class="credit">Pierre5018, <a href="https://commons.wikimedia.org/wiki/File:2018_Signalisation_fronti%C3%A8re_cannabis_04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Timeline
 

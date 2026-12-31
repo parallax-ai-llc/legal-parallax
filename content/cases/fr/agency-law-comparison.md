@@ -4,7 +4,8 @@ name: "Droit du mandat et de la représentation : analyse juridique interjuridic
 date: "2026-03-11"
 nationality: "Comparatif"
 occupation: ["Droit des contrats", "Droit commercial", "Droit civil"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg/1280px-Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg"
+imageCredit: "Kucharek, <a href=\"https://commons.wikimedia.org/wiki/File:Palais-Bundesgerichtshof-Karlsruhe-Germany.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Law_of_agency"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Le droit du mandat et de la représentation régit la relation juridique dans la
 ### Cadre juridique
 
 Le droit de la représentation de la Corée du Sud est codifié à la fois dans le Code civil et le Code de commerce, suivant la tradition de droit civil de distinction entre la représentation civile générale et les formes spécifiques de représentation commerciale.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="La Cour suprême de Corée à Seocho-gu, Séoul." loading="lazy" />
+<figcaption>La Cour suprême de Corée à Seocho-gu, Séoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Code civil (민법) -- Représentation (대리) :** Les articles 114-136 établissent le cadre général des relations de représentation. L'article 114 prévoit qu'un acte juridique accompli par un agent dans les limites de son pouvoir au nom du mandant prend effet directement pour et contre le mandant. L'article 115 dispose que la validité de l'acte de l'agent n'est pas affectée par la capacité limitée de l'agent, reflétant le principe que c'est la sphère juridique du mandant qui est affectée. L'article 116 traite de la question de la connaissance ou de la conduite volontaire de l'agent, prévoyant que le mandant est affecté par la connaissance ou la négligence de l'agent dans l'accomplissement de l'acte autorisé.
 
@@ -128,6 +134,11 @@ La Section 181 du BGB interdit le contrat avec soi-même par les agents : un age
 ### Directive sur les agents commerciaux 86/653/CEE
 
 La directive du Conseil 86/653/CEE du 18 décembre 1986, relative à la coordination des législations des États membres concernant les agents commerciaux indépendants, est le principal instrument de l'UE en matière de droit de la représentation. La directive harmonise les droits et obligations des agents commerciaux et de leurs mandants à travers l'UE.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="La Cour de justice de l’Union européenne à Luxembourg." loading="lazy" />
+<figcaption>La Cour de justice de l’Union européenne à Luxembourg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Champ d'application (article 1) :** La directive s'applique aux intermédiaires indépendants qui ont une autorité permanente pour négocier ou conclure la vente ou l'achat de marchandises au nom de leurs mandants. Elle ne s'applique pas aux agents dont les activités ne sont pas rémunérées, aux agents commerciaux opérant sur les marchés de matières premières, ou aux agents de la Couronne.
 

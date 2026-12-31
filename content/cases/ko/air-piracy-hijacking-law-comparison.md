@@ -4,7 +4,8 @@ name: "항공기 납치 및 하이재킹: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "항공법", "국제안보"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/TSA_Security_Checkpoint_at_Airport.jpg/1280px-TSA_Security_Checkpoint_at_Airport.jpg"
+imageCredit: "Tony Webster, <a href=\"https://commons.wikimedia.org/wiki/File:TSA_Security_Checkpoint_at_Airport.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aircraft_hijacking"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 대한민국의 항공보안 법제는 냉전 시기 북한 공작원에 의한 항공기 납치 및 폭파 사건이라는 직접적 경험을 반영한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Korean_Airlines_YS-11A_Cargo_type_%E5%A4%A7%E9%9F%93%E8%88%AA%E7%A9%BA.jpg/1280px-Korean_Airlines_YS-11A_Cargo_type_%E5%A4%A7%E9%9F%93%E8%88%AA%E7%A9%BA.jpg" alt="1971년에 촬영된 대한항공 YS-11기. 1969년 12월 YS-11기가 북한으로 납치되었다." loading="lazy" />
+<figcaption>1971년에 촬영된 대한항공 YS-11기. 1969년 12월 YS-11기가 북한으로 납치되었다.<span class="credit">Japangyro, <a href="https://commons.wikimedia.org/wiki/File:Korean_Airlines_YS-11A_Cargo_type_%E5%A4%A7%E9%9F%93%E8%88%AA%E7%A9%BA.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **항공보안법:** 이 법은 항공보안의 주요 체계를 수립하며, 납치 및 관련 범죄를 범죄화한다.
 
@@ -98,6 +104,11 @@ lastUpdated: "2026-03-11"
 
 독일은 항공 및 해상 교통 모두에 대한 공격을 포괄하는 형법(StGB) 제316c조를 통해 항공기 납치를 다룬다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="카를스루에에 있는 독일 연방헌법재판소의 도서관과 법정." loading="lazy" />
+<figcaption>카를스루에에 있는 독일 연방헌법재판소의 도서관과 법정.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **StGB 제316c조 제1항:** 무력, 무력의 위협 또는 기타 중대한 해악, 또는 기만을 사용하여 민간 항공기 또는 민간 해운에 사용되는 차량을 탈취하거나 통제권을 행사한 자는 5년 이상의 징역에 처한다.
 
 ### 형벌 구조
@@ -130,6 +141,11 @@ lastUpdated: "2026-03-11"
 항공기 납치 방지를 위한 국제 법적 체계는 국제민간항공기구(ICAO) 후원 하에 채택된 일련의 협약에 기초한다:
 
 **도쿄 협약 (1963):** 항공기 내에서 저질러진 범죄 및 기타 행위에 관한 협약으로 등록국의 관할권을 확립하고 항공기 안전을 위협하는 자를 제지할 합리적 조치를 취할 수 있도록 기장에게 권한을 부여한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 법정." loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **헤이그 협약 (1970):** 항공기의 불법 납치 억제를 위한 협약(납치 협약)으로 당사국에 납치를 중형으로 처벌할 것을 요구하고 인도 아니면 기소(aut dedere aut judicare) 의무를 확립한다: 국가는 범죄 혐의자를 인도하거나 기소에 회부해야 한다.
 

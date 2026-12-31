@@ -4,7 +4,8 @@ name: "Freedom of Speech: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Constitutional Rights"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Supreme_Court_of_India_front_view_05.jpg/1280px-Supreme_Court_of_India_front_view_05.jpg"
+imageCredit: "Pinakpani, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_front_view_05.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_speech_by_country"
 lastUpdated: "2026-03-17"
@@ -81,6 +82,11 @@ India leads the world in internet shutdowns. The Software Freedom Law Centre doc
 
 Section 16(1) of the Constitution of the Republic of South Africa (1996) guarantees the right to freedom of expression, including "freedom of the press and other media," "freedom to receive or impart information or ideas," "freedom of artistic creativity," and "academic freedom and freedom of scientific research." Section 16(2) explicitly carves out exceptions: propaganda for war, incitement of imminent violence, and "advocacy of hatred that is based on race, ethnicity, gender or religion, and that constitutes incitement to cause harm."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="The Constitutional Court of South Africa on Constitution Hill, Johannesburg" loading="lazy" />
+<figcaption>The Constitutional Court of South Africa on Constitution Hill, Johannesburg<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 The Constitutional Court's decision in Islamic Unity Convention v. Independent Broadcasting Authority (2002 (4) SA 294 (CC)) established that hate speech regulation must be interpreted narrowly to avoid chilling legitimate expression. In Laugh It Off Promotions CC v. SAB International (2006 (1) SA 144 (CC)), the Court held that trademark protection could not override the right to parody as an exercise of free expression.
 
 The watershed case of Qwelane v. South African Human Rights Commission (2021 (6) SA 579 (CC)) addressed Section 10 of the Promotion of Equality and Prevention of Unfair Discrimination Act (PEPUDA), 2000 (the Equality Act). Jon Qwelane, a journalist, had published a homophobic column in 2008. The Constitutional Court found the original Section 10 overbroad and unconstitutional but issued a reading-in that prohibited speech that "could reasonably be construed to demonstrate a clear intention to be hurtful, to incite harm, or to promote or propagate hatred." The Court developed a four-part test incorporating context, the identity of the speaker and audience, the content of the expression, and its likely impact.
@@ -102,6 +108,11 @@ Article 9 of the African Charter on Human and Peoples' Rights (Banjul Charter, 1
 ### Brazilian Constitutional Framework
 
 The Brazilian Constitution of 1988 (Constituicao Federal, CF) provides extensive speech protections. Article 5(IV) guarantees "the free expression of thought, anonymity being forbidden"; Article 5(IX) ensures "the free expression of intellectual, artistic, scientific, and communications activity, independent of censorship or license"; Article 5(XIV) guarantees "access to information." Article 220 provides that "the expression of thought, creation, expression, and information, in any form, process, or vehicle, shall not suffer any restriction," subject only to constitutional provisions regarding minors' protection (Article 220, para. 3) and advertising regulation (Article 220, para. 4).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Supremo_Tribunal_Federal_em_Bras%C3%ADlia.JPG/1280px-Supremo_Tribunal_Federal_em_Bras%C3%ADlia.JPG" alt="The Supreme Federal Court (STF) of Brazil in Brasília" loading="lazy" />
+<figcaption>The Supreme Federal Court (STF) of Brazil in Brasília<span class="credit">Joehawkins, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_em_Bras%C3%ADlia.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 The Supremo Tribunal Federal (STF) in ADPF 130 (2009) struck down the entirety of the Press Law of 1967 (Lei de Imprensa, Law No. 5,250/1967), a military-era statute, holding it incompatible with the 1988 Constitution's commitment to free expression. In ADI 4815 (2015), the STF held that prior authorization from the biographical subject was not required for publication of biographies, finding such a requirement an unconstitutional form of prior censorship.
 

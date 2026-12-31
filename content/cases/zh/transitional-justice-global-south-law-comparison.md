@@ -4,7 +4,8 @@ name: "转型正义：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "转型正义"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bd/Desmond_Tutu_(47327456801)_(cropped_and_adjusted).jpg"
+imageCredit: "John Mathew Smith &amp; www.celebrity-photos.com from Laurel, <a href=\"https://commons.wikimedia.org/wiki/File:Desmond_Tutu_(47327456801)_(cropped_and_adjusted).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Transitional_justice"
 lastUpdated: "2026-03-17"
@@ -133,6 +134,11 @@ TRC的最终报告（1998年，特赦委员会卷宗于2003年完成）确定了
 菲律宾对马科斯独裁（1972年9月21日宣布戒严至1986年2月25日人民力量革命）的处理产生了重大但不完整的问责：
 
 **总统善治委员会（PCGG）：** 由科拉松·阿基诺总统通过第1号行政命令（1986年2月28日）设立，以追回马科斯家族及其亲信积累的估计50亿至100亿美元不义之财。PCGG已在反贪法庭（Sandiganbayan，反贪法庭）提起案件，并追回了约33亿美元，包括2003年没收6.58亿美元的马科斯瑞士银行存款。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/People_Power_Monument_Marker.jpg/1280px-People_Power_Monument_Marker.jpg" alt="奎松市人民力量纪念碑的历史标志" loading="lazy" />
+<figcaption>人民力量纪念碑上的国家历史委员会标志,该纪念碑纪念终结马科斯政权的1986年革命。<span class="credit">Markoolio97, <a href="https://commons.wikimedia.org/wiki/File:People_Power_Monument_Marker.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></span></figcaption>
+</figure>
 
 **第10368号共和国法案（2013年人权受害者赔偿与认可法）：** 该法设立了人权受害者索赔委员会（HRVCB），以接收和评估马科斯政权（1972年9月21日至1986年2月25日）期间人权侵害的索赔。该法借鉴了通过马科斯不义之财案件追回的100亿美元（100亿菲律宾比索）。HRVCB接受了75,749份申请并批准了11,103项索赔（截至委员会的最终报告）。赔偿分类为：
 - 杀害受害者：250,000菲律宾比索

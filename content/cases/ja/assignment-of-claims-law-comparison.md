@@ -4,7 +4,8 @@ name: "債権譲渡：多法域間比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "債権法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Promissory_Note_1774.jpg"
+imageCredit: "Broderick, Thomas, <a href=\"https://commons.wikimedia.org/wiki/File:Promissory_Note_1774.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Assignment_(law)"
 lastUpdated: "2026-03-16"
@@ -33,6 +34,11 @@ lastUpdated: "2026-03-16"
 
 **譲渡可能性（第449条第1項）：** 債権は原則として譲渡可能である。譲渡人は譲受人との合意により債権を移転できる。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草区にある韓国大法院。" loading="lazy" />
+<figcaption>ソウル瑞草区にある韓国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **譲渡禁止特約（第449条第2項）：** 当事者間で譲渡を制限又は禁止する合意をすることができる。そのような特約は有効であり、これに違反する譲渡を無効とする。ただし、譲受人が制限を知らず、かつ知り得なかった場合（善意無過失）は別である。
 
 ### 通知と第三者効
@@ -57,6 +63,11 @@ lastUpdated: "2026-03-16"
 
 **BGB § 398：** 債権は譲渡人と譲受人間の合意により移転できる。引渡し、登録、通知その他の方式は不要。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="カールスルーエにあるドイツの民事・刑事の最上級裁判所、連邦通常裁判所（BGH）。" loading="lazy" />
+<figcaption>カールスルーエにあるドイツの民事・刑事の最上級裁判所、連邦通常裁判所（BGH）。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BGB § 399：** 譲渡禁止特約は一般的に有効。ただし、HGB § 354aは商人間の金銭債権について譲渡禁止特約にかかわらず譲渡を有効とする（債務者は譲渡人に弁済することで免責される）。
 
 **Globalzession（包括譲渡）と延長された所有権留保の衝突：** BGHは一連の判決（1978年、1998年、2006年）を通じて、包括譲渡と延長された所有権留保が同一の債権を対象とする場合の優先関係を発展させてきた。
@@ -66,6 +77,11 @@ lastUpdated: "2026-03-16"
 ### Rome I規則第14条
 
 任意的な債権譲渡の準拠法を規定する。第14条第1項は譲渡人・譲受人間の関係を規律し、第14条第2項は譲渡債権の法が譲渡可能性、譲受人・債務者間の関係等を決定する。重大なギャップとして、第三者に対する効力の準拠法が未規定である。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### UNCITRAL条約（2001年）
 

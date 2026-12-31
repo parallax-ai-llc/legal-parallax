@@ -4,7 +4,8 @@ name: "倉庫証券：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "商事・商品法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Hamburg%2C_Speicherstadt%2C_Wasserschloss_--_2016_--_2971.jpg/1280px-Hamburg%2C_Speicherstadt%2C_Wasserschloss_--_2016_--_2971.jpg"
+imageCredit: "Dietmar Rabich, <a href=\"https://commons.wikimedia.org/wiki/File:Hamburg,_Speicherstadt,_Wasserschloss_--_2016_--_2971.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Warehouse_receipt"
 lastUpdated: "2026-03-16"
@@ -62,6 +63,11 @@ lastUpdated: "2026-03-16"
 | 輸入金融 | 保税倉庫に保管された輸入品；銀行が通関を待つ間の担保として倉庫証券を取得 |
 | 担保管理 | 倉庫証券ベースの金融を補完する第三者担保管理契約 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Hankkija_grain_storage_1960_%28JOKAMT2Pe98-2%29.tif/lossy-page1-1280px-Hankkija_grain_storage_1960_%28JOKAMT2Pe98-2%29.tif.jpg" alt="穀物貯蔵施設" loading="lazy" />
+<figcaption>穀物貯蔵施設。穀物などの保管商品に対して発行される倉荷証券により、寄託者は物を動かさずにそれを担保として資金を借り入れることができる。<span class="credit">Erkki Voutilainen, <a href="https://commons.wikimedia.org/wiki/File:Hankkija_grain_storage_1960_(JOKAMT2Pe98-2).tif">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 韓国の主要判例
 
 - **大法院判決 98Da26475 (2000)：** 流通性倉庫証券の回収なしに物品を引き渡した倉庫営業者は、正当な証券所持人に対し物品の価額について責任を負うと判示した。
@@ -112,6 +118,11 @@ lastUpdated: "2026-03-16"
 倉庫証券はUCC第9編（担保取引）と重要な形で相互作用する。流通性倉庫証券により表章される物品に対する担保権は、証券自体に対する担保権を完成させることにより完成できる（§ 9-312(c)）。担保権者が流通性証券の占有または支配を維持する場合、融資声明書の提出は不要である。これにより銀行は占有または支配を維持する限り、提出なしに倉庫証券を担保として取得できる。
 
 ## ドイツ
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Hamburg%2C_Speicherstadt%2C_Block_P_--_2016_--_3330-6.jpg/1280px-Hamburg%2C_Speicherstadt%2C_Block_P_--_2016_--_3330-6.jpg" alt="ハンブルク倉庫街の倉庫棟" loading="lazy" />
+<figcaption>ハンブルクの歴史的な港湾倉庫地区シュパイヒャーシュタットのP棟。商品の保管には商法典(HGB)第467～475h条の倉庫営業規定が適用される。<span class="credit">Dietmar Rabich, <a href="https://commons.wikimedia.org/wiki/File:Hamburg,_Speicherstadt,_Block_P_--_2016_--_3330-6.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 法的枠組み
 

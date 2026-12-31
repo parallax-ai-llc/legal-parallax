@@ -4,7 +4,8 @@ name: "少年司法法：グローバル・サウス法比較"
 date: "2026-03-17"
 nationality: "グローバル・サウス"
 occupation: ["法的分析", "比較法", "子どもの権利"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/UN-Palais-WoodrowWilson_Geneva_15112020.jpg/1280px-UN-Palais-WoodrowWilson_Geneva_15112020.jpg"
+imageCredit: "RomanDeckert, <a href=\"https://commons.wikimedia.org/wiki/File:UN-Palais-WoodrowWilson_Geneva_15112020.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Juvenile_delinquency"
 lastUpdated: "2026-03-17"
@@ -62,6 +63,11 @@ JJ Act 2015は各地区に少年司法委員会（第4条）を設置し、首�
 
 少年司法委員会（JJB）の機能はインドの766地区間で大きく異なる。最高裁判所はSampurna Behrua v. Union of India (2018)において、各州がすべての地区にJJBを設置し、定期的に機能させることを指示した。しかし、2023年の国家子どもの権利保護委員会（NCPCR）の監査では、多くのJJBが適切な基盤施設、訓練を受けた社会福祉士、または心理的支援サービスを欠いていることが判明した。JJBにおける事件の滞留――一部は数年間継続――は同法の更生目的を損なっている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Supreme_Court_of_India_02.jpg/1280px-Supreme_Court_of_India_02.jpg" alt="ニューデリーのインド最高裁判所" loading="lazy" />
+<figcaption>インド最高裁判所。Sampurna Behrua v. Union of India などの公益訴訟を通じて少年司法委員会の運営を監督してきた。<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 児童労働と少年非行の連関
 
 インドの少年司法制度は、広範な児童労働と貧困の文脈で運用されている。2016年児童労働（禁止および規制）改正法は14歳未満の子どもの全職種での雇用を禁止し（家族企業およびエンターテインメントの例外あり）、危険な職種における青少年（14-18歳）の雇用を認知可能な犯罪と指定した。NCRBは2022年に約35,000人の少年が拘束されたと報告し、窃盗、傷害/重傷害、および住居侵入が最も一般的な犯罪であった。貧困、児童労働、ストリートチルドレン、および少年犯罪の関係は、JJ Actの更生規定が十分に対処できていない構造的課題として残っている。
@@ -87,6 +93,11 @@ JJ Act 2015は各地区に少年司法委員会（第4条）を設置し、首�
 CJAの核心はダイバージョンの枠組み（第6章）である。第41条は、スケジュール1および2の犯罪について、予備審問の裁判官が裁判に進む前にダイバージョンを検討することを義務付けている。ダイバージョンの選択肢（第53条）には、正式な訓戒、社会奉仕、家族集団協議、被害者加害者調停、および居住プログラムへの配置が含まれる。第69条は子どもの拘禁を制限している：14歳未満の子どもは拘禁刑に処せられない。14-18歳の子どもは、最終手段としてのみ、最短の適切な期間に限り拘禁刑に処せられ、スケジュール3の犯罪（殺人、強姦、加重情状のある強盗を含む）について25年を超えない。最低刑に関する法律（1997年刑法改正法105号）は子どもには適用されない。
 
 社会開発省が運営するセキュア・ケア施設および2005年児童法38号に基づく児童・青少年ケアセンターが拘禁の代替としての施設的対応を提供している。しかし、矯正サービス省は2023年時点で約200名の刑を宣告された子どもがCJAの要件に反して成人矯正施設に収容されたままであると報告しており、施設的能力の制約を反映している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/Constitutional_Court_South_Africa.jpg" alt="ヨハネスブルグの南アフリカ憲法裁判所" loading="lazy" />
+<figcaption>ヨハネスブルグの南アフリカ憲法裁判所。2008年児童司法法（Child Justice Act 75 of 2008）は、拘禁を最後の手段とする憲法第28条の子どもの権利を具体化している。<span class="credit">Ashraf Hendricks, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## ラテンアメリカ
 

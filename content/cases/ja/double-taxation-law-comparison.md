@@ -4,7 +4,8 @@ name: "二重課税：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["租税法", "国際法", "条約法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_002.jpg/1280px-Ch%C3%A2teau_de_la_Muette%2C_Paris_20_March_2019_002.jpg"
+imageCredit: "MySociety, <a href=\"https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_20_March_2019_002.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Double_taxation"
 lastUpdated: "2026-03-11"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-11"
 | 恒久的施設の基準 | 一般にOECDモデルに準拠；一部の条約にサービスPEを含む |
 | 株式譲渡益 | 居住地国で課税；不動産保有会社の例外 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service%28NTS%29.jpg/1280px-South_Korea_National_Tax_Service%28NTS%29.jpg" alt="世宗市の韓国国税庁本庁" loading="lazy" />
+<figcaption>世宗市の韓国国税庁本庁<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 外国税額控除
 
 所得税法第57条（소득세법 제57조）および法人税法第57条（법인세법 제57조）に基づき、居住者たる納税者は支払った外国所得税について税額控除を請求することができ、外国源泉所得に帰属する韓国の税額を限度とする（国別限度方式または一括限度方式を納税者が選択）。超過控除額は5年間繰り越すことができる。
@@ -58,6 +64,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 米国の二重課税救済は、二国間租税条約（直近では2016年に更新された米国モデル租税条約に基づき交渉）、内国歳入法典Sections 901-909に基づく外国税額控除、およびSection 911に基づく外国勤労所得控除に由来する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Internal_Revenue_Service_Building.jpg" alt="ワシントンD.C.の内国歳入庁（IRS）庁舎" loading="lazy" />
+<figcaption>ワシントンD.C.の内国歳入庁（IRS）庁舎<span class="credit">Wallstreethotrod at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Internal_Revenue_Service_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 市民権に基づく課税と二重課税
 
@@ -109,6 +120,11 @@ lastUpdated: "2026-03-11"
 
 累進免除（Freistellung mit Progressionsvorbehalt）は、免除された外国所得がドイツの課税標準から除外されるが、残りのドイツ源泉所得に適用される税率の決定において考慮されることを意味する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesfinanzhof_Muenchen.jpg/1280px-Bundesfinanzhof_Muenchen.jpg" alt="ミュンヘンのドイツ連邦財政裁判所" loading="lazy" />
+<figcaption>ミュンヘンのドイツ連邦財政裁判所<span class="credit">Oliver Raupach, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_Muenchen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a></span></figcaption>
+</figure>
+
 ### 一方的救済（EStG第34c条）
 
 条約が存在しないまたは条約が二重課税を完全に排除しない場合、EStG第34c条は外国所得に帰属するドイツの税額を限度とする一方的外国税額控除を規定している。あるいは、納税者は外国税を事業経費として控除することを選択することができる。
@@ -144,6 +160,11 @@ CJEUは多数の事案で二重課税に取り組んできたが、両加盟国�
 **Block (C-67/08, 2009)：** 域内市場内であってもEU法は加盟国に相続の二重課税を排除することを要求しないことを確認した。
 
 **Damseaux (C-128/08, 2009)：** 条約上の義務がない限り、居住地国は外国源泉所得が源泉地でも課税されるという理由のみでEU法に基づき控除または免除を行う義務はないことを再確認した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### ECHRと二重課税
 

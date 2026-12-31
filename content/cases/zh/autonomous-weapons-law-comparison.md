@@ -4,7 +4,8 @@ name: "自主武器：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["国际人道法", "国防法", "技术监管"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/MQ-9_Reaper_in_flight_%282007%29.jpg/1280px-MQ-9_Reaper_in_flight_%282007%29.jpg"
+imageCredit: "U.S. Air Force photo/Staff Sgt. Brian Ferguson, <a href=\"https://commons.wikimedia.org/wiki/File:MQ-9_Reaper_in_flight_(2007).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lethal_autonomous_weapon"
 lastUpdated: "2026-03-11"
@@ -42,6 +43,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国通过其宪法框架、武器管制立法和积极参与国际谈判来处理自主武器问题。基本法第25条将国际法一般规则纳入联邦法律，为确保武器开发和部署中的IHL合规提供宪法基础。基本法第26条第2款要求所有武器生产须经联邦政府许可。Parlamentsvorbehalt（议会保留）要求部署武装德国军队须经联邦议院事先批准，这将适用于自主武器系统的部署。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/47/IAI_Heron_TP_GAF_92%2B52_at_Schleswig_AB_2025.JPG" alt="德国空军的IAI“苍鹭TP”；联邦议院经过多年争论，直到2022年才批准为其加装武器。" loading="lazy" />
+<figcaption>德国空军的IAI“苍鹭TP”；联邦议院经过多年争论，直到2022年才批准为其加装武器。<span class="credit">Boevaya mashina, <a href="https://commons.wikimedia.org/wiki/File:IAI_Heron_TP_GAF_92%2B52_at_Schleswig_AB_2025.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

@@ -4,7 +4,8 @@ name: "竞争与反垄断法：全球南方法律比较"
 date: "2026-03-17"
 nationality: "全球南方"
 occupation: ["法律分析", "比较法", "反垄断法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/SAMR_Madian_Office_%2820240112144945%29.jpg/1280px-SAMR_Madian_Office_%2820240112144945%29.jpg"
+imageCredit: "N509FZ, <a href=\"https://commons.wikimedia.org/wiki/File:SAMR_Madian_Office_(20240112144945).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Competition_law"
 lastUpdated: "2026-03-17"
@@ -41,6 +42,11 @@ lastUpdated: "2026-03-17"
 ### 科技行业执法
 
 2020-2022年期间，针对中国平台经济巨头展开了前所未有的反垄断执法运动：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Alibaba_group_Headquarters_%28cropped%29.jpg/1280px-Alibaba_group_Headquarters_%28cropped%29.jpg" alt="杭州阿里巴巴集团总部" loading="lazy" />
+<figcaption>2021年，国家市场监督管理总局因阿里巴巴强迫商家&quot;二选一&quot;对其处以创纪录的182.28亿元罚款。<span class="credit">Thomas LOMBARD, designed by HASSELL (architects) [ 1 ], <a href="https://commons.wikimedia.org/wiki/File:Alibaba_group_Headquarters_(cropped).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 - **阿里巴巴集团（2021年）**：SAMR对阿里巴巴处以创纪录的182.28亿元人民币罚款（2019年国内收入的4%），因其通过独家交易安排（"二选一"）滥用市场支配地位，迫使商家仅在阿里巴巴平台上交易。该决定（国家市场监督管理总局行政处罚决定书[2021]第28号）认定阿里巴巴在中国网络零售平台市场具有市场支配地位（市场份额超过60%），并通过合同限制、搜索流量降权和对同时在竞争平台（主要是京东和拼多多）销售的商家实施技术干预来滥用该地位。
 - **美团（2022年）**：SAMR对美团处以34.42亿元人民币罚款（2020年国内收入的3%），因其在在线外卖市场实施类似的"二选一"行为（行政处罚决定书[2022]第11号）。
@@ -124,6 +130,11 @@ CADE（Conselho Administrativo de Defesa Econômica，经济保护行政委员�
 ### 墨西哥
 
 墨西哥实行独特的双机构竞争体制：联邦经济竞争委员会（COFECE）享有一般竞争管辖权，而联邦电信研究所（IFT）在广播和电信领域行使独家竞争管辖权。该结构由2013年宪法改革（《墨西哥宪法》第28条）确立，专门针对América Móvil/Telmex（Carlos Slim）在电信领域和Televisa在广播领域的市场支配地位。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Jornada_por_la_Competencia._Comisi%C3%B3n_Federal_de_Competencia_Econ%C3%B3mica_%28COFECE%29._%2821998901526%29.jpg/1280px-Jornada_por_la_Competencia._Comisi%C3%B3n_Federal_de_Competencia_Econ%C3%B3mica_%28COFECE%29._%2821998901526%29.jpg" alt="2015年墨西哥联邦经济竞争委员会&quot;竞争日&quot;活动" loading="lazy" />
+<figcaption>在墨西哥享有一般竞争管辖权的联邦经济竞争委员会（COFECE）于2015年举办的&quot;竞争日&quot;（Jornada por la Competencia）活动。<span class="credit">Presidencia de la República Mexicana, <a href="https://commons.wikimedia.org/wiki/File:Jornada_por_la_Competencia._Comisi%C3%B3n_Federal_de_Competencia_Econ%C3%B3mica_(COFECE)._(21998901526).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 IFT于2014年认定Telmex/Telcel为电信市场"占主导地位的经济代理人"（agente económico preponderante），认定其占有超过70%的电信市场份额，并施加了非对称监管，包括互联互通义务、基础设施共享要求和广告限制。COFECE另行调查了沃尔玛墨西哥公司对供应商滥用购买力的行为，2023年处以1.588亿墨西哥比索的罚款。
 

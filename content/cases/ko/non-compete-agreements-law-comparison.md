@@ -4,7 +4,8 @@ name: "경쟁금지 약정: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["노동법", "계약법", "경쟁법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Silicon_Valley%2C_facing_southward_towards_Downtown_San_Jose%2C_2014.jpg/1280px-Silicon_Valley%2C_facing_southward_towards_Downtown_San_Jose%2C_2014.jpg"
+imageCredit: "Coolcaesar, <a href=\"https://commons.wikimedia.org/wiki/File:Silicon_Valley,_facing_southward_towards_Downtown_San_Jose,_2014.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Non-compete_clause"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-11"
 | 보상 | 적절한 보상(전직금지 보상)이 제공되었는지 여부 |
 | 공익 | 직원의 생계와 시장 경쟁에 미치는 영향 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원 청사" loading="lazy" />
+<figcaption>서울 서초동에 있는 대한민국 대법원 청사.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 보상 요건
 
 초기 한국 판례는 보상을 시행 가능성의 조건으로 일관되게 요구하지 않았으나, 대략 2015년 이후 보상의 유무가 중요한 요소가 되는 명확한 사법적 추세가 형성되었다. 법원은 점점 더 적절한 금전적 보상(전직금지 보상) 없는 경쟁금지 약정을 헌법 제15조에 의해 보호되는 직원의 직업선택의 자유에 대한 불균형적 제한으로 보고 있다. 일부 최근 하급심 판결은 보상 부재를 무효화의 추정적 근거로 취급했다.
@@ -87,6 +93,11 @@ lastUpdated: "2026-03-11"
 
 2024년 8월 20일, Ryan LLC v. FTC (N.D. Tex.) 연방 지방법원이 FTC에 실질적 경쟁 규칙을 발표할 권한이 없으며 이 규칙이 자의적이고 변덕스럽다고 판시하며 전국적으로 이 규칙을 무효화했다. 제5순회항소법원은 2025년 초 이 무효화를 확인했다. FTC는 대법원에 심사를 구할 것인지 밝히지 않았다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Federal_Trade_Commission_Building_3.jpg/1280px-Federal_Trade_Commission_Building_3.jpg" alt="워싱턴 D.C.의 연방거래위원회 건물" loading="lazy" />
+<figcaption>워싱턴 D.C.의 연방거래위원회(FTC) 건물. 경업금지 약정을 대부분 금지한 FTC의 2024년 규칙은 연방법원에서 무효화되었다.<span class="credit">Kurt Kaiser, <a href="https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_3.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 블루펜슬 원칙
 
 미국 다수의 주는 "블루펜슬" 원칙을 적용하여 법원이 과도하게 광범위한 경쟁금지를 시행 가능하도록 수정(기간, 범위 또는 지리적 영역의 조정)하는 것을 허용한다. Virginia와 Wisconsin을 포함한 소수의 주는 "레드펜슬" 원칙에 따라 과도한 약정은 전체가 무효이다.
@@ -106,6 +117,11 @@ lastUpdated: "2026-03-11"
 **최대 기간 (§ 74a(1) HGB):** 제한은 고용 종료일로부터 2년을 초과할 수 없다.
 
 **정당한 이익 (§ 74a(1) HGB):** 제한은 고용주의 정당한 상업적 이익에 기여해야 한다. 직원의 직업적 발전에 불합리한 어려움(unbillige Erschwerung des Fortkommens)을 주는 제한은 무효화될 수 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Bundesarbeitsgericht_DSC_3338_b.jpg/1280px-Bundesarbeitsgericht_DSC_3338_b.jpg" alt="에르푸르트의 독일 연방노동법원" loading="lazy" />
+<figcaption>근로자 경업금지에 상법 제74조 이하의 보상 규정을 적용하는 에르푸르트의 연방노동법원(Bundesarbeitsgericht).<span class="credit">Alupus, <a href="https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht_DSC_3338_b.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 미준수의 결과
 
@@ -141,6 +157,11 @@ EU는 경쟁금지 약정을 구체적으로 다루는 지침이나 규정을 �
 ### 근로자의 자유 이동
 
 다른 EU 회원국에서의 취업을 제한하는 경쟁금지 약정은 TFEU 제45조(근로자의 자유 이동)와 충돌할 수 있다. CJEU가 고용 경쟁금지 맥락에서 이 문제를 직접 다루지는 않았으나, 자유 이동에 대한 제한은 비례적이어야 하고 정당한 이익에 의해 정당화되어야 한다는 일반 원칙이 적용될 것이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크 키르히베르크에 있는 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 유럽집행위원회 연구 (2020)
 

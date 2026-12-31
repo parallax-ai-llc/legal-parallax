@@ -4,7 +4,8 @@ name: "藐视法庭：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "法庭程序", "司法权威"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg/1280px-Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg"
+imageCredit: "Joe Gratz, <a href=\"https://commons.wikimedia.org/wiki/File:Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Contempt_of_court"
 lastUpdated: "2026-03-11"
@@ -57,6 +58,11 @@ lastUpdated: "2026-03-11"
 
 **大法院2007JeongMo3号判决：** 大法院阐明了第61条项下审判长法庭警察权的范围，确认该权力是司法权威的固有属性，对诉讼的公正和有序进行至关重要，但必须在法定限度内行使。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔的韩国大法院大楼" loading="lazy" />
+<figcaption>韩国大法院在2007JeongMo3号决定中认为，审判长的法庭警察权是司法权固有的权能，但应审慎行使。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **宪法法院关于第61条的判决（2014年）：** 宪法法院审查了即决拘留权的合宪性，认为虽然未经正式刑事程序的拘留引发了无罪推定方面的关切，但该条款因维持法庭秩序的迫切需要而具有合宪性正当性，前提是保留包括立即上诉权在内的充分程序保障。
 
 ## 美国
@@ -89,6 +95,11 @@ lastUpdated: "2026-03-11"
 
 **International Union, United Mine Workers v. Bagwell, 512 U.S. 821 (1994)：** 弗吉尼亚州法院对联合矿工工会因在罢工期间违反禁令而处以超过6400万美元的名义上强制性罚款。最高法院认定这些非补偿性罚款本质上是刑事性质的，需要包括陪审团审判在内的刑事程序保护。该案确立了因违反复杂禁令而征收的大额非补偿性藐视罚款通常需要刑事程序。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="黄昏时分的美国最高法院大楼" loading="lazy" />
+<figcaption>美国最高法院在United Mine Workers v. Bagwell案（1994年）中认定，名义上为强制性的6400万美元罚款实属刑事性质，须经陪审团审理。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Bloom v. Illinois, 391 U.S. 194 (1968)：** 最高法院认定刑事藐视在每一个基本方面都是犯罪，严重的藐视指控（可能判处超过六个月监禁的）有权依据第六修正案获得陪审团审判。
 
 **Cooke v. United States, 267 U.S. 517 (1925)：** 法院认定即决审理不适用于间接藐视——即发生在法院非直接在场时的藐视行为。一名律师及其当事人因提交一封质疑法官公正性的信件而被监禁。法院发回重审，确立了间接藐视需要通知、听证和完整的刑事程序保护。
@@ -102,6 +113,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国不承认与英美传统相当的统一"藐视法庭"（Missachtung des Gerichts）学说。相反，德国法通过若干不同的法定机制处理法庭不当行为和不遵守法院命令的问题，每种机制都有各自的程序规则和处罚结构。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Berlin_Landgericht_courtroom.jpg/1280px-Berlin_Landgericht_courtroom.jpg" alt="柏林州法院的历史法庭" loading="lazy" />
+<figcaption>德国审判长并不享有一般性的藐视法庭权力，而是依据《法院组织法》第178条规定的秩序罚款和秩序拘留等法定措施维持法庭秩序。<span class="credit">PetrusSilesius, <a href="https://commons.wikimedia.org/wiki/File:Berlin_Landgericht_courtroom.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **《法院组织法》（GVG）第178条（法庭不当行为——Ungebuehr）：** 《法院组织法》（Gerichtsverfassungsgesetz）第178条提供了维持法庭秩序的主要机制。对于在庭审期间实施"不当行为"（Ungebuehr）的当事人、被告人、证人、鉴定人或无关人员，法院可处以最高1,000欧元的秩序罚款（Ordnungsgeld）或命令最长一周的秩序拘留（Ordnungshaft），并可立即执行。在处以秩序罚款时，法院必须同时确定如罚款无法收缴可替代多少天拘留。对无关人员的决定由审判长单独作出，对当事人和其他参与人的决定由合议庭作出。在实施制裁之前，必须听取相关人员的意见并给予其解释和道歉的机会。
 
@@ -154,6 +170,11 @@ lastUpdated: "2026-03-11"
 ### 里程碑案例
 
 **Sunday Times v. United Kingdom (No. 1), App. No. 6538/74 (1979)：** 《星期日泰晤士报》发表了关于沙利度胺灾难和解谈判的文章，并因"预先裁断"未决诉讼而被依据英国藐视法庭法发出禁令。欧洲人权法院认定，虽然该禁令"由法律规定"且追求维护司法权威的合法目的，但"在民主社会中并非必要"，因为公众对获取有关毋庸置疑的公共关切事项信息具有重大利益。该判决确立了限制新闻报道的藐视法律必须严格合理化和严格限缩。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>欧洲人权法院在Sunday Times v. United Kingdom案（1979年）中认定，依英国藐视法庭法禁止报道沙利度胺诉讼的禁令违反了公约第10条。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Kyprianou v. Cyprus, App. No. 73797/01 (大审判庭, 2005)：** 一名塞浦路斯律师因在交叉讯问中发表法院认为不尊重的言论而被判处五天监禁。大审判庭认定同时违反了第10条（言论自由）和第6条（公正审判）。法院认定，对律师言论感到个人受冒犯的同一法官无法公正地审理藐视指控，且监禁是不相称的制裁，将"不仅对涉案律师个人，而且对整个律师职业产生寒蝉效应"。
 

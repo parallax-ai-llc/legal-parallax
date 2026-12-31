@@ -4,7 +4,8 @@ name: "노동권: 글로벌 사우스 법적 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "노동법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Indonesia_omnibus_law_protests_Okt_2020_in_Padang.jpg/1280px-Indonesia_omnibus_law_protests_Okt_2020_in_Padang.jpg"
+imageCredit: "Rhmtdns, <a href=\"https://commons.wikimedia.org/wiki/File:Indonesia_omnibus_law_protests_Okt_2020_in_Padang.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Labour_law"
 lastUpdated: "2026-03-17"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-17"
 ### 노동조합: ACFTU 독점
 
 중화전국총공회(ACFTU, 中华全国总工会)는 공회법(工会法, 2001) 제10조에 따른 유일한 합법적 노동조합 조직이다: "회원 25명 이상의 기업, 사업단위, 기관에서의 노동조합 설립은 차상위 노동조합에 보고하여 승인을 받아야 한다." 독립 노조는 금지되어 있다. ACFTU는 약 280만 개 기초 노조에 걸쳐 약 3억 200만 회원을 보유하고 있다고 주장하여(2022년 자료), 회원 수 기준으로는 세계 최대의 노동 조직이나, 중국공산당에 대한 구조적 종속으로 인해 노동자 대표 역량은 제한적이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/All-China_Federation_of_Trade_Unions_Bldg_%2820170629205712%29.jpg/1280px-All-China_Federation_of_Trade_Unions_Bldg_%2820170629205712%29.jpg" alt="베이징의 중화전국총공회(ACFTU) 본부" loading="lazy" />
+<figcaption>베이징의 중화전국총공회(ACFTU) 본부.<span class="credit">N509FZ, <a href="https://commons.wikimedia.org/wiki/File:All-China_Federation_of_Trade_Unions_Bldg_(20170629205712).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 비공인 파업은 기술적으로 법적 회색지대에 있으며(중국법은 파업을 명시적으로 허용하지도 금지하지도 않음), 일정한 빈도로 발생한다 -- China Labour Bulletin 파업 지도는 2010년대 중반에 연간 1,000건 이상의 집단행동을 기록하였으며, 2015년부터 노동 NGO에 대한 탄압 강화 이후 감소하였다. 선전 자시크(Jasic) 노동자 지지그룹(2018)을 포함한 노동권 활동가들의 체포와 유죄 판결은 용인되는 노동 활동주의의 한계를 보여주었다.
 
@@ -114,6 +120,11 @@ Petroleum Industry Act (2021)은 석유 채굴의 영향을 받는 "주민 공�
 
 Consolidação das Leis do Trabalho (CLT)는 에스타두 노부 시기의 제툴리우 바르가스 하에서 1943년 5월 1일 Decree-Law No. 5,452로 제정되었으며, 브라질 노동법의 기초적 체계로 남아 있다. 이탈리아 코포라티스트 노동법을 모델로 한 CLT는 개인 고용권, 단일노조(unicidade sindical) 구조를 통한 단체교섭, 전문 노동법원(Justiça do Trabalho)으로 구성된 포괄적 체계를 수립하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/50/Getulio_Vargas_%281930%29.jpg" alt="1943년 노동법전(CLT)을 제정한 신국가(Estado Novo) 정부의 제툴리우 바르가스" loading="lazy" />
+<figcaption>1943년 노동법전(CLT)을 제정한 신국가(Estado Novo) 정부의 제툴리우 바르가스.<span class="credit">Governo do Brasil, <a href="https://commons.wikimedia.org/wiki/File:Getulio_Vargas_(1930).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 2017년 노동 개혁(Reforma Trabalhista, Law No. 13,467/2017)은 테메르 대통령 하에서 제정되어 CLT에 100건 이상의 개정을 도입하였으며, CLT 제정 이래 가장 중대한 브라질 노동법의 규제 완화를 대표한다. 주요 변경 사항은: 특정 분야에서 교섭 합의가 법률 조항보다 우선하는 것을 허용(제611-A조, "교섭의 입법 우선"); 핵심 활동의 외주화 합법화(개정된 Law No. 6,019/1974 제4-A조); "간헐적 근로" 계약 유형 신설(CLT 제443조 제3항); 의무적 노조 기여금(contribuição sindical, 이전에는 연간 1일 임금에 해당) 폐지; 노동 청구에 대한 무료 법률 구조(justiça gratuita) 접근 제한; 해지 시 합의(제484-A조)가 청구권의 완전한 면제를 구성하는 것의 수립 등을 포함한다.
 
 STF는 ADI 5794 (2018)(의무적 노조 회비 폐지)을 포함하여 개혁의 주요 조항을 지지하였으며, TST(상급노동법원)는 개혁된 조항을 해석하는 광범위한 판례법을 발전시켰다. 브라질 최대 노조 연맹인 중앙통합노동자연합(CUT)을 포함한 비판론자들은 개혁이 불안정성을 증가시키고, 실질 임금을 감소시키며, 단체교섭을 약화시켰다고 주장한다. PNAD Contínua(IBGE)의 자료에 따르면 비공식 고용은 2017년 40.8%에서 2019년 43.4%로 증가하였으며, 이후 팬데믹이 추세를 교란하였다.
@@ -131,6 +142,11 @@ USMCA 신속대응노동메커니즘은 미국이 개별 시설에서의 특정 
 ### 인도네시아의 옴니버스법 논란
 
 인도네시아의 고용창출법(UU Cipta Kerja, Law No. 11 of 2020) -- 통상 "옴니버스법"으로 불리는 -- 은 11개 규제 분야에 걸쳐 약 79개 기존 법률을 개정하였으며, 노동 조항이 가장 논쟁적이었다. 주요 노동 변경 사항은: 최대 퇴직금을 32개월분에서 19개월분으로 감소시킨 퇴직금 계산 수정(Manpower Law No. 13/2003 제156조 개정); 기간제 계약 기간 상한 폐지(이전에는 인력법에 따라 3년으로 제한); 최저임금 산정방식을 경제성장률 및 인플레이션 기반으로 변경("적정생활 필요" 조사 요소 제거); 이전에 제한되었던 활동에 대한 외주 확대를 포함한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Indonesia_omnibus_bill_protests_in_Jakarta_8_October_2020.jpg/1280px-Indonesia_omnibus_bill_protests_in_Jakarta_8_October_2020.jpg" alt="2020년 10월 8일 자카르타에서 열린 일자리창출법(옴니버스법) 반대 시위" loading="lazy" />
+<figcaption>2020년 10월 8일 자카르타에서 열린 일자리창출법(옴니버스법) 반대 시위.<span class="credit">Germartin1, <a href="https://commons.wikimedia.org/wiki/File:Indonesia_omnibus_bill_protests_in_Jakarta_8_October_2020.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 헌법재판소는 결정 No. 91/PUU-XVIII/2020 (2021년 11월 25일)에서 부적절한 공공 참여와 투명성을 포함한 입법 과정의 흠결로 인해 이 법을 "조건부 위헌"으로 선언하였다. 법원은 정부에 2년 이내에 이러한 흠결을 시정하지 않으면 법이 "영구 위헌"이 될 것이라고 명령하였다. 입법 과정을 따르지 않고, 조코위 대통령은 2022년 12월 30일 대통령 긴급 법률 대체 명령(Perppu) No. 2 of 2022를 발행하였으며, 이후 국회에서 Law No. 6 of 2023으로 비준되었다. 이 논란이 된 접근법은 헌법재판소에 이의 제기되었으며, 헌법재판소는 결정 No. 54/PUU-XXI/2023에서 Perppu/법률의 합헌성을 지지하였다.
 

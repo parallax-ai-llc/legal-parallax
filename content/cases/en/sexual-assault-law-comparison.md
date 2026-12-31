@@ -4,7 +4,8 @@ name: "Sexual Assault and Rape: Cross-Jurisdictional Comparison"
 date: "2025-01-10"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Comparative Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Nein_heisst_nein%21_%285192419552%29_%28cropped%29.jpg/1280px-Nein_heisst_nein%21_%285192419552%29_%28cropped%29.jpg"
+imageCredit: "Max Pfandl from Vienna, Austria, <a href=\"https://commons.wikimedia.org/wiki/File:Nein_heisst_nein!_(5192419552)_(cropped).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sexual_assault"
 lastUpdated: "2026-03-11"
@@ -19,6 +20,11 @@ Sexual assault and rape laws represent one of the most actively evolving areas o
 ### Legal Framework
 
 The Korean Criminal Act (hyeongbeop) addresses sexual violence offenses primarily through Articles 297 through 303, supplemented by the Act on Special Cases Concerning the Punishment of Sexual Crimes (seonpokbeop) and the Sexual Violence Prevention and Victims Protection Act.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="The National Assembly Building in Yeouido, Seoul. Korea revised its sexual-violence laws repeatedly after the #MeToo movement of 2018." loading="lazy" />
+<figcaption>The National Assembly Building in Yeouido, Seoul. Korea revised its sexual-violence laws repeatedly after the #MeToo movement of 2018.<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Article 297 — Rape (ganganjoë):** A person who, by means of violence or intimidation, has sexual intercourse with another person shall be punished by imprisonment with labor for a limited term of not less than 3 years. The Supreme Court of Korea has consistently interpreted this provision to require that the violence or intimidation must be of a degree sufficient to render the victim unable to resist — a standard that places an exceptionally high burden on the prosecution.
 
@@ -57,6 +63,11 @@ Korean courts have applied a "totality of circumstances" test to determine wheth
 
 U.S. sexual assault law operates across federal, state, and military jurisdictions with substantial variation. The historical common-law definition of rape — "carnal knowledge of a woman forcibly and against her will" — has been progressively reformed since the 1970s, though the pace and direction of reform differ dramatically by jurisdiction.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Women%27s_March_on_Washington_%2832593123745%29.jpg/1280px-Women%27s_March_on_Washington_%2832593123745%29.jpg" alt="The 2017 Women's March in Washington, D.C., part of a wave of activism that preceded #MeToo." loading="lazy" />
+<figcaption>The 2017 Women's March in Washington, D.C., part of a wave of activism that preceded #MeToo.<span class="credit">Mobilus In Mobili, <a href="https://commons.wikimedia.org/wiki/File:Women%27s_March_on_Washington_(32593123745).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **Federal Law:** Prior to 2022, federal law lacked a generic statute addressing non-consensual rape outside of specific contexts (federal property, Indian country, military). The VAWA Reauthorization Act of 2022 introduced 18 U.S.C. Section 2244A, criminalizing knowingly engaging in a sexual act with another person without that person's consent, including through coercion. This marked the first general federal sexual assault statute based on absence of consent.
 
 **Military Law (10 U.S.C. Section 920 — Article 120 UCMJ):** The Uniform Code of Military Justice provides a comprehensive definition: consent is a freely given agreement to the conduct at issue by a competent person. An expression of lack of consent through words or conduct means there is no consent; lack of verbal or physical resistance does not constitute consent; and submission resulting from the use of force, threat of force, or placing another person in fear does not constitute consent.
@@ -93,6 +104,11 @@ The American Law Institute (ALI) undertook a revision of the Model Penal Code's 
 ### Legal Framework Before 2016
 
 Prior to 2016, Section 177 of the Strafgesetzbuch (StGB) required that sexual assault or rape be accomplished through one of three coercive means: (1) use of force, (2) threat to life or limb, or (3) exploitation of a situation in which the victim is unprotected and at the mercy of the offender. This framework left significant gaps — situations where a victim said "no" but was not subjected to force or explicit threats were not covered, and so-called "shock" or "freeze" responses by victims could mean no crime was recognized.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="The Reichstag building in Berlin, seat of the Bundestag. In 2016 the Bundestag adopted the &quot;Nein heißt Nein&quot; (no means no) reform of § 177 StGB." loading="lazy" />
+<figcaption>The Reichstag building in Berlin, seat of the Bundestag. In 2016 the Bundestag adopted the "Nein heißt Nein" (no means no) reform of § 177 StGB.<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### The 2016 "Nein heißt Nein" Reform
 
@@ -131,6 +147,11 @@ Legal scholars have noted that while the reform represented a historic shift, pr
 ### M.C. v. Bulgaria (Application No. 39272/98, 2003)
 
 The landmark case of M.C. v. Bulgaria before the European Court of Human Rights (ECHR) established the foundational principle that states have a positive obligation to criminalize and effectively investigate all non-consensual sexual acts.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="The Palais de l'Europe in Strasbourg, seat of the Council of Europe, whose Istanbul Convention (2011) requires consent-based definitions of rape." loading="lazy" />
+<figcaption>The Palais de l'Europe in Strasbourg, seat of the Council of Europe, whose Istanbul Convention (2011) requires consent-based definitions of rape.<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **Facts:** The applicant, M.C., was 14 years old when she alleged that two men raped her on 31 July and 1 August 1995. The Bulgarian authorities investigated but discontinued the prosecution, concluding that there was insufficient evidence of force or resistance. The applicant argued that Bulgaria's requirement of proof of physical resistance violated her rights under the European Convention on Human Rights.
 

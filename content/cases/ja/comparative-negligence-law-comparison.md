@@ -4,7 +4,8 @@ name: "過失相殺：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["不法行為法", "民事訴訟法", "保険法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg"
+imageCredit: "Gerd Eichmann, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Comparative_negligence"
 lastUpdated: "2026-03-11"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-11"
 
 韓国の過失相殺の特徴的な点は、被告が積極的抗弁として提起しなくても、裁判所が職権で過失相殺を適用できることである。大法院は2007Da18883判決においてこの原則を確認し、過失相殺は公正かつ正当な損害賠償を決定するにあたり裁判所が考慮しなければならない法律問題であり、当事者がこの問題を提起したか否かを問わないと判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの韓国大法院庁舎" loading="lazy" />
+<figcaption>韓国大法院は2007Da18883判決で、裁判所は被害者の過失を職権で斟酌しなければならないことを確認した。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 拡張された過失相殺概念
 
 韓国の裁判所は、過失相殺の法理を原告の直接的な過失を超えて拡大してきた：
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-11"
 ### 歴史的発展
 
 Butterfield v. Forrester (1809)に由来するコモンロー上の伝統的な寄与過失の規則は、原告自身の過失が傷害に寄与した場合、たとえわずかであっても、原告の回復を完全に遮断した。この厳格な規則は20世紀に入って次第に放棄されていった。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/The_Earl_Warren_Building_and_Courthouse.jpg/1280px-The_Earl_Warren_Building_and_Courthouse.jpg" alt="カリフォルニア州最高裁判所が置かれるサンフランシスコのアール・ウォーレン・ビル入口" loading="lazy" />
+<figcaption>サンフランシスコのアール・ウォーレン・ビルに置かれるカリフォルニア州最高裁判所は、Li v. Yellow Cab Co. of California判決（1975年）で純粋比較過失を採用した。<span class="credit">Marincyclist, <a href="https://commons.wikimedia.org/wiki/File:The_Earl_Warren_Building_and_Courthouse.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Li v. Yellow Cab Co. of California, 13 Cal.3d 804 (1975)：** カリフォルニア州最高裁判所は、寄与過失を放棄して司法的に純粋過失相殺を採用した。Sullivan裁判官は次のように記した：「寄与過失規則のオール・オア・ナッシングのアプローチは、過失に比例して責任を配分しないという点、および公正な救済を提供しないという点の双方において不公平である。」
 

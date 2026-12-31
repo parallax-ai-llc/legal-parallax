@@ -4,7 +4,8 @@ name: "Habeas Corpus: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Human Rights Law", "Criminal Procedure"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/1280px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg"
+imageCredit: "Barons and King John of England, <a href=\"https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Habeas_corpus"
 lastUpdated: "2026-03-11"
@@ -41,9 +42,19 @@ Article 2 of the Habeas Corpus Act defines its scope broadly to encompass any pe
 
 A habeas corpus petition (인신보호 청구) may be filed by the detainee, a relative, a legal representative, or any person with a legitimate interest. The petition is filed with the district court (지방법원) having jurisdiction over the place of detention. Upon receipt, the court must promptly issue an order requiring the detaining authority to present the detainee before the court and to submit a written explanation of the grounds for detention. The court conducts a hearing within 72 hours and issues a decision. If the court finds the detention unlawful, it orders immediate release.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seoul, the final court for petitions under the Habeas Corpus Act." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seoul, the final court for petitions under the Habeas Corpus Act.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Constitutional Foundation
 
 The Habeas Corpus Act implements the constitutional guarantees of Article 12 of the Constitution (personal liberty), which provides that "no person shall be arrested, detained, seized, searched, or interrogated except as provided by Act" and that "no person shall be punished, placed under preventive restrictions, or subjected to involuntary labor except as provided by Act and through lawful procedures." The Constitutional Court in Decision 2008HeonMa222 (2012) confirmed that the right to challenge the lawfulness of detention is a core constitutional right under Article 12.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="The Constitutional Court of Korea in Seoul." loading="lazy" />
+<figcaption>The Constitutional Court of Korea in Seoul.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### Landmark Cases
 
@@ -56,6 +67,11 @@ The Habeas Corpus Act implements the constitutional guarantees of Article 12 of 
 ### Legal Framework
 
 The United States possesses the most elaborate habeas corpus framework of any jurisdiction, reflecting both the historical centrality of the writ in Anglo-American legal tradition and the unique challenges posed by American federalism. The Suspension Clause of Article I, Section 9 of the Constitution provides that "The Privilege of the Writ of Habeas Corpus shall not be suspended, unless when in Cases of Rebellion or Invasion the public Safety may require it."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The U.S. Supreme Court Building in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Statutory Framework
 
@@ -85,9 +101,19 @@ The Antiterrorism and Effective Death Penalty Act of 1996 (AEDPA) imposed the mo
 
 **Harrington v. Richter, 562 U.S. 86 (2011):** The Court clarified the AEDPA standard of review, holding that a state court decision is "unreasonable" only if "there is no possibility fairminded jurists could disagree" with the state court's conclusion.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg/1280px-Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg" alt="Entrance to Camp Delta at Guantanamo Bay, whose detainees won access to habeas corpus in Boumediene v. Bush (2008)." loading="lazy" />
+<figcaption>Entrance to Camp Delta at Guantanamo Bay, whose detainees won access to habeas corpus in Boumediene v. Bush (2008).<span class="credit">Kathleen T. Rhem, <a href="https://commons.wikimedia.org/wiki/File:Camp_Delta,_Guantanamo_Bay,_Cuba.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Historical Suspensions
 
 The writ has been suspended on limited occasions: by President Abraham Lincoln during the Civil War (later authorized by Congress in 1863), and effectively by the Military Commissions Act of 2006 for certain non-citizen enemy combatants (struck down in Boumediene).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/1280px-Abraham_Lincoln_O-77_matte_collodion_print.jpg" alt="Abraham Lincoln, who suspended the writ of habeas corpus during the Civil War (photograph, 1863)." loading="lazy" />
+<figcaption>Abraham Lincoln, who suspended the writ of habeas corpus during the Civil War (photograph, 1863).<span class="credit">Alexander Gardner, <a href="https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## Germany
 
@@ -104,6 +130,11 @@ Germany provides habeas corpus protection through constitutional provisions rath
 ### Verfassungsbeschwerde (Constitutional Complaint)
 
 The most powerful mechanism for challenging unlawful detention in Germany is the constitutional complaint (Verfassungsbeschwerde) to the Federal Constitutional Court (Bundesverfassungsgericht), available under Article 93(1)(4a) of the Basic Law and Sections 90-95 of the Federal Constitutional Court Act (Bundesverfassungsgerichtsgesetz). Any person who claims that their fundamental rights, including the right to personal liberty under Article 2(2) and Article 104, have been violated by public authority may file a constitutional complaint after exhausting ordinary legal remedies.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Ordinary Court Remedies
 
@@ -126,6 +157,11 @@ The Federal Constitutional Court has developed extensive case law on the right t
 ### ECHR Article 5(4)
 
 Article 5(4) of the European Convention on Human Rights provides: "Everyone who is deprived of his liberty by arrest or detention shall be entitled to take proceedings by which the lawfulness of his detention shall be decided speedily by a court and his release ordered if the detention is not lawful." This provision is the functional equivalent of habeas corpus in the Council of Europe system.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building in Strasbourg, seat of the European Court of Human Rights." loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Key ECHR Principles
 

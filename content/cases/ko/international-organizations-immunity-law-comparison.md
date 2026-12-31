@@ -4,7 +4,8 @@ name: "국제기구의 면제: 관할권 간 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "국제기구법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/United_Nations_Headquarters%2C_seen_from_an_NYC_Ferry_on_the_East_River.jpg/1280px-United_Nations_Headquarters%2C_seen_from_an_NYC_Ferry_on_the_East_River.jpg"
+imageCredit: "Jdforrester, <a href=\"https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters,_seen_from_an_NYC_Ferry_on_the_East_River.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Immunity_of_international_organizations"
 lastUpdated: "2026-03-16"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-16"
 
 유엔기후변화협약(UNFCCC) 하에 설립된 주요 다자 기후재정 메커니즘인 녹색기후기금은 인천 송도국제도시에 본부를 두고 있다. 대한민국과 녹색기후기금 간의 녹색기후기금 본부에 관한 협정(GCF 본부 협정, 2013)은 GCF에 관할 및 법적 절차로부터의 면제(제4조), 구내·기록물·통신의 불가침(제5조~제7조), 조세 면제를 포함한 재정적 특권(제8조), 공무 수행 중 법적 절차로부터의 면제를 포함한 GCF 직원의 특권과 면제(제10조)를 부여한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Songdo_International_Business_District_11.JPG/1280px-Songdo_International_Business_District_11.JPG" alt="인천 송도국제업무지구" loading="lazy" />
+<figcaption>2013년 본부협정에 따라 녹색기후기금(GCF) 본부가 자리한 인천 송도국제업무지구.<span class="credit">Piotrus, <a href="https://commons.wikimedia.org/wiki/File:Songdo_International_Business_District_11.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 GCF 본부 협정은 국제기구 본부 협정의 표준 모델을 따르되 현지 직원 고용, 사회보장, 직원 및 대표단에 관한 한국 출입국당국과의 조율에 관한 한국 법적 요건을 반영하는 구체적 조항을 포함한다.
 
 ### 글로벌녹색성장연구소(GGGI)
@@ -69,6 +75,11 @@ IOIA는 현재 유엔, 세계은행그룹(IBRD, IDA, IFC, MIGA), 국제통화기
 ### Jam v. International Finance Corporation (2019)
 
 대법원의 Jam v. International Finance Corporation, 586 U.S. 199 (2019) 결정은 미국에서의 국제기구 면제법을 근본적으로 재편하였다. 이 사건은 IFC(세계은행그룹 기관)가 자금을 지원한 인도 구자라트주의 석탄 화력발전소로 인한 환경적·사회적 피해를 주장하는 인도 어민과 농민의 청구에서 비롯되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/International_Finance_Corporation_headquarters.jpg/1280px-International_Finance_Corporation_headquarters.jpg" alt="워싱턴 D.C.의 국제금융공사(IFC) 본부" loading="lazy" />
+<figcaption>Jam v. IFC(2019) 사건의 피고인 국제금융공사 본부. 연방대법원은 국제기구가 제한적 면제만 누린다고 판단했다.<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:International_Finance_Corporation_headquarters.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 핵심 쟁점은 IOIA의 "외국 정부가 향유하는 것과 동일한 소송으로부터의 면제" 부여가 상업적 활동(제1605조(a)(2)), 불법행위(제1605조(a)(5)) 및 기타 범주에 대한 예외를 포함하는 외국주권면제법(FSIA, 28 U.S.C. Section 1602 et seq.)의 제한적 면제 제도를 편입하는지 여부였다. Roberts 대법원장이 작성한 7대 1 판결에서 법원은 IOIA의 외국 정부 면제에 대한 언급은 외국 정부가 현재 향유하는 면제에 대한 언급이지 IOIA가 제정된 1945년에 향유하던 절대적 면제에 대한 언급이 아니라고 판시하였다. 1976년 FSIA의 통과로 외국 정부 면제가 절대적에서 제한적으로 전환되었으므로, 국제기구도 이제 동일한 제한적 면제를 향유한다.
 
@@ -105,6 +116,11 @@ IOIA 제288d조는 지정된 국제기구의 임직원이 공무 수행 중 행�
 
 뮌헨에 본부를 두고 헤이그, 베를린, 빈에 지부를 둔 유럽특허청은 기구 면제 및 직원 권리에 관한 가장 논쟁적인 소송의 초점이 되어 왔다. EPO의 내부 거버넌스 및 인사 관리 관행은 징계 절차, 급여 조정, 노사 관계 정책에 대한 이의 제기를 포함한 다수의 분쟁을 야기하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/20230410_European_Patent_Office_Munich.jpg/1280px-20230410_European_Patent_Office_Munich.jpg" alt="뮌헨의 유럽특허청" loading="lazy" />
+<figcaption>독일 노동법원 관할로부터의 면제 문제가 연방헌법재판소에서 거듭 다투어진 뮌헨의 유럽특허청(EPO).<span class="credit">Flocci Nivis, <a href="https://commons.wikimedia.org/wiki/File:20230410_European_Patent_Office_Munich.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 EPO는 유럽특허협약(EPC)에 의해 규율되며 독일과의 본부 협정(특권면제의정서, 1977)에 따라 국내 관할로부터의 면제를 향유한다. 국제노동기구행정재판소(ILOAT)가 직원 분쟁을 위한 EPO의 외부 행정재판소로 기능한다. 독일 법원은 일반적으로 EPO의 면제를 지지하여 왔으나, 연방헌법재판소는 합리적 대안적 구제가 존재하지 않는 경우 면제가 절대적일 수 없다고 시사하였다.
 
 2020년 11월 13일 연방헌법재판소의 획기적 결정(2 BvR 1845/18 및 2 BvR 2100/18)에서, 법원은 EPO 직원의 노동 시위와 관련하여 EPO의 면제를 다루었다. 법원은 국제법에 따른 국제기구의 면제가 기본권이 관계되는 경우 독일 영토에서의 기구 활동으로부터 발생하는 청구에 대한 독일 법원의 관할 행사를 자동적으로 배제하지 않는다고 판시하였다. 법원은 기본법 제19조 제4항의 효과적 법적 보호에 대한 권리가 기구 내에 적절한 대안적 분쟁해결 메커니즘이 존재할 것을 요구한다고 강조하였다.
@@ -112,6 +128,11 @@ EPO는 유럽특허협약(EPC)에 의해 규율되며 독일과의 본부 협정
 ### 유럽중앙은행
 
 프랑크푸르트에 본부를 둔 ECB는 유럽연합 특권면제의정서(조약 의정서 제7호)에 따라 특권과 면제를 향유한다. EU 기관으로서 ECB의 면제는 다른 국제기구에 적용되는 일반적 국제법 체계가 아닌 EU법에 의해 규율된다. CJEU는 직원 분쟁(EU 공무원재판소, 현재 일반법원) 및 ECB 규제 결정에 대한 이의 제기를 포함하여 ECB와 관련된 분쟁에 대한 관할을 가진다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg/1280px-European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg" alt="프랑크푸르트의 유럽중앙은행" loading="lazy" />
+<figcaption>EU 특권·면제 의정서에 근거해 특권과 면제를 누리는 프랑크푸르트의 유럽중앙은행.<span class="credit">Norbert Nagel, <a href="https://commons.wikimedia.org/wiki/File:European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 재판 접근 요건
 
@@ -142,6 +163,11 @@ Waite and Kennedy 심사 -- 기구 면제의 제6조 제1항 양립 가능성을
 ### Stichting Mothers of Srebrenica v. Netherlands (2013)
 
 Stichting Mothers of Srebrenica v. Netherlands(사건번호 65542/12, 2013년 6월 11일 결정)에서, 법원은 스레브레니차 학살(1995년 7월) 피해자 유족이 제기한 사건에서 네덜란드의 유엔 면제 인정이 제6조 제1항을 위반하는지를 검토하였다. 신청인들은 유엔의 절대적 면제가 자신들의 청구에 대한 효과적 대안적 구제의 부재와 결합되어 재판 접근권과 양립 불가능하다고 주장하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Srebrenica_Potocari_Memorial_2.JPG/500px-Srebrenica_Potocari_Memorial_2.JPG" alt="스레브레니차-포토차리 추모관" loading="lazy" />
+<figcaption>스레브레니차-포토차리 추모관. 유럽인권재판소는 Mothers of Srebrenica v. Netherlands(2013)에서 1995년 학살과 관련한 소송에 대한 유엔의 면제를 인정했다.<span class="credit">Dans-eng, <a href="https://commons.wikimedia.org/wiki/File:Srebrenica_Potocari_Memorial_2.JPG">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 법원은 이 신청을 부적법으로 각하하면서, 유엔 면제의 인정이 기구의 적정한 기능 수행이라는 정당한 목적에 기여하며 대안적 구제가 없더라도 신청인들의 재판 접근권을 불균형적으로 제한하지 않는다고 판시하였다. 법원은 탁월한 보편적 국제기구로서의 유엔의 특수한 지위를 강조하며 "유엔에 대한 면제 부여가 정당한 목적에 기여하며 불균형적이지 않다"고 밝혔다. 이 결정은 유엔 병력에 의한 심각한 인권 침해 피해자들을 위한 법적 보호의 공백을 야기한다고 주장하는 학자들로부터 비판을 받아 왔다.
 

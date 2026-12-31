@@ -4,7 +4,8 @@ name: "Caste and Class Discrimination: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Human Rights Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Dr._B._R._Ambedkar.jpg/1280px-Dr._B._R._Ambedkar.jpg"
+imageCredit: "Snehrashmi, <a href=\"https://commons.wikimedia.org/wiki/File:Dr._B._R._Ambedkar.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Caste_system_in_India"
 lastUpdated: "2026-03-17"
@@ -72,6 +73,11 @@ India's Constitution contains the world's most detailed constitutional provision
 
 India's reservation (affirmative action) system reserves seats in public educational institutions, government employment, and legislative bodies for designated groups:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="Central wing of the Supreme Court of India in New Delhi" loading="lazy" />
+<figcaption>The Supreme Court of India set the 50 percent ceiling on reservations and excluded the creamy layer in Indra Sawhney v. Union of India (1992).<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 - **Scheduled Castes (SCs):** 15% reservation (corresponding to their approximately 16.6% population share in the 2011 Census)
 - **Scheduled Tribes (STs):** 7.5% reservation (approximately 8.6% of population)
 - **Other Backward Classes (OBCs):** 27% reservation in central government and institutions (implemented following the Mandal Commission Report, 1980, and upheld in Indra Sawhney v. Union of India (1992 Supp (3) SCC 217))
@@ -98,6 +104,11 @@ The Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act, 1989, 
 ### South Africa: From Racial Caste to Constitutional Equality
 
 South Africa's apartheid system (1948-1994) constituted a legislated racial caste system of extraordinary specificity, classifying the population into four racial groups (White, Coloured, Indian/Asian, Black/African) through the Population Registration Act 30 of 1950, and assigning differential rights through over 300 statutes and regulations governing residence (Group Areas Act 41 of 1950), education (Bantu Education Act 47 of 1953), labor (Industrial Conciliation Act, various iterations), mobility (Pass Laws, various), marriage (Prohibition of Mixed Marriages Act 55 of 1949), and sexual relations (Immorality Act 21 of 1950).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Apartheid.jpg" alt="Bilingual apartheid-era notice reserving an area for whites" loading="lazy" />
+<figcaption>Notices like this enforced the racial classification and segregation statutes of the apartheid system between 1948 and 1994.<span class="credit">Ullischnulli (Ulrich Stelzner) at de.wikipedia., <a href="https://commons.wikimedia.org/wiki/File:Apartheid.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 The 1996 Constitution established a transformative anti-discrimination framework:
 
@@ -137,6 +148,11 @@ The **Lei Cao (Lei No. 7.716/1989)** criminalized acts of racial prejudice (prec
 ### Affirmative Action
 
 The **Lei de Cotas (Lei No. 12.711/2012)** requires federal universities and federal technical institutions to reserve 50% of their admission slots for students who attended public secondary schools, with sub-quotas for self-declared Black (pretos), mixed-race (pardos), and indigenous students proportional to their share of the state population, and sub-quotas for low-income students (family per capita income up to 1.5 minimum wages). The STF unanimously upheld racial quotas in higher education in **ADPF 186 (2012)**, with Relator Justice Ricardo Lewandowski holding that affirmative action policies constitute legitimate instruments for achieving substantive equality.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Brasilia_Supreme_Federal_Court_of_Brazil_2009.jpg/1280px-Brasilia_Supreme_Federal_Court_of_Brazil_2009.jpg" alt="Supreme Federal Court building in Brasília" loading="lazy" />
+<figcaption>Brazil's Supreme Federal Court unanimously upheld racial quotas in higher education in ADPF 186 (2012).<span class="credit">Cayambe, <a href="https://commons.wikimedia.org/wiki/File:Brasilia_Supreme_Federal_Court_of_Brazil_2009.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 The **Statute of Racial Equality (Estatuto da Igualdade Racial, Lei No. 12.288/2010)** established a comprehensive framework for promoting racial equality, addressing health (creating the National Policy for the Integral Health of the Black Population), education (mandating Afro-Brazilian history and culture in school curricula per Lei No. 10.639/2003), culture, sport, leisure, media, and religious freedom (protecting Afro-Brazilian religious traditions). The statute also created the National System for the Promotion of Racial Equality (SINAPIR).
 

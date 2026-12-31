@@ -4,7 +4,8 @@ name: "工伤补偿：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["劳动法", "保险法", "社会保障"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Wisconsin_State_Capitol_Building_6.jpg/1280px-Wisconsin_State_Capitol_Building_6.jpg"
+imageCredit: "Wikideas1, <a href=\"https://commons.wikimedia.org/wiki/File:Wisconsin_State_Capitol_Building_6.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Workers%27_compensation"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-11"
 ### 管理
 
 根据该法设立的韩国劳动者补偿和福利服务机构（근로복지공단，COMWEL）管理保险制度的所有方面：保费征收、索赔裁决、通过其医院和康复中心网络提供医疗、职业康复和重返工作项目。该制度完全由雇主通过经验费率保费提供资金；雇员不缴费。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG/1280px-Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG" alt="韩国雇佣劳动部大楼" loading="lazy" />
+<figcaption>韩国雇佣劳动部，负责监督运营工伤保险的勤劳福祉公团(COMWEL)。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Employment_&_Labor_(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 福利结构
 
@@ -85,6 +91,11 @@ lastUpdated: "2026-03-11"
 | 《黑肺福利法》 | 患尘肺病的煤矿工人 | DOL OWCP |
 | 《能源雇员职业病补偿项目》 | 暴露于辐射/毒素的DOE工人 | DOL OWCP |
 | 《国防基地法》 | 海外军事基地承包商 | DOL OWCP |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_1.jpg/1280px-Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_1.jpg" alt="美国劳工部弗朗西丝·珀金斯大楼" loading="lazy" />
+<figcaption>美国劳工部，负责管理《联邦雇员补偿法》(FECA)等联邦补偿项目。<span class="credit">US Department of Labor, <a href="https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington,_D.C._-_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 当代问题
 
@@ -154,9 +165,19 @@ Berufskrankheiten-Verordnung（BKV）列出了认可的职业病（截至2021年
 
 国际劳工组织关于就业伤害福利的第121号公约（1964年）为工伤补偿制度确立最低标准。主要要求包括涵盖所有雇员（包括公共部门工人）、对工作场所事故和职业病的补偿、无限制的医疗、临时无能力期间至少60%的工资替代以及对永久残疾和死亡的定期支付（而不是一次性付款）。韩国于1992年批准了第121号公约；美国和德国均未批准，尽管两者都大大超过了其最低标准。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ILO_Geneva.JPG/1280px-ILO_Geneva.JPG" alt="日内瓦国际劳工组织总部" loading="lazy" />
+<figcaption>1964年通过第121号《工伤津贴公约》的日内瓦国际劳工组织。<span class="credit">BiiJii, <a href="https://commons.wikimedia.org/wiki/File:ILO_Geneva.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 欧洲人权法院
 
 欧洲人权法院通过第1议定书第1条（财产保护）和第6条（公平审判）的视角处理了与工伤补偿相关的问题。在Moskal诉波兰案（申诉号10373/05，2009年），法院判决社会保障福利（包括残疾福利）构成第1议定书第1条下的"财产"，且撤销福利必须满足比例性测试。法院还判决工伤补偿程序必须遵守第6条公平审判保障，包括合理期限和诉诸独立法庭。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧洲人权法院审判庭" loading="lazy" />
+<figcaption>欧洲人权法院审判庭，该法院通过第一议定书第1条(财产权)和第6条(公正审判)处理工伤补偿问题。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

@@ -4,7 +4,8 @@ name: "内部告発者への報復：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "労働法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG"
+imageCredit: "AgnosticPreachersKid, <a href=\"https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Whistleblower_protection"
 lastUpdated: "2026-03-16"
@@ -94,6 +95,11 @@ ACRC（국민권익위원회）は、内部告発者の通報の受理・調査�
 
 **大韓航空「ナッツリターン」事件の波紋（2015年）：** 注目を集めた「ナッツリターン」事件を受けて大韓航空の安全およびコーポレートガバナンス違反を通報した従業員は、公益通報者保護法に基づく保護を受け、航空安全分野における内部告発者保護の重要な先例を確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/HL7487_Boeing_747_Korean_Air_%287364658600%29.jpg/1280px-HL7487_Boeing_747_Korean_Air_%287364658600%29.jpg" alt="大韓航空のボーイング747" loading="lazy" />
+<figcaption>大韓航空のボーイング747。2014年の「ナッツ・リターン」事件後に安全・企業統治上の違反を通報した社員は公益通報者保護法の保護を受けた。<span class="credit">Aeroprints.com, <a href="https://commons.wikimedia.org/wiki/File:HL7487_Boeing_747_Korean_Air_(7364658600).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 米国
 
 ### 断片的な法的枠組み
@@ -143,6 +149,11 @@ ACRC（국민권익위원회）は、内部告発者の通報の受理・調査�
 **Lawson v. FMR LLC, 571 U.S. 429 (2014)：** 裁判所はSOX § 806が上場企業の従業員のみならず、その請負業者および下請業者の従業員も保護すると判示し、同法の適用範囲を大幅に拡大した。
 
 **Murray v. UBS Securities, LLC, 601 U.S. 23 (2024)：** 裁判所はSOXの内部告発者が報復意図を証明する必要はなく、保護対象活動が不利益な雇用措置の寄与要因であったことのみを証明すればよいと明確にした。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="米国連邦最高裁判所の庁舎" loading="lazy" />
+<figcaption>Garcetti対Ceballos事件、Lawson対FMR事件、Murray対UBS証券事件を判断した米国連邦最高裁判所。<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## ドイツ
 
@@ -252,6 +263,11 @@ HinSchG以前、ドイツの内部告発者は以下の断片的な保護に依�
 
 **立証責任の転換（第21条第5項）：** 「通報者が被った不利益に関する裁判所その他の機関における手続において、当該通報者が通報または公開通報を行い不利益を被ったことを立証した場合、当該不利益は通報または公開通報に対する報復としてなされたものと推定される。そのような場合、不利益措置を行った者が当該措置が正当に正当化された理由に基づくものであったことを証明しなければならない。」
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="ストラスブールの欧州議会本会議場" loading="lazy" />
+<figcaption>理事会とともに内部告発者保護指令(EU)2019/1937を採択したストラスブールの欧州議会。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### ECHR内部告発者保護
 
 欧州人権裁判所は第10条（表現の自由）を通じて内部告発者保護に関する重要な判例法を発展させてきた：
@@ -271,6 +287,11 @@ HinSchG以前、ドイツの内部告発者は以下の断片的な保護に依�
 **Halet v. Luxembourg, App. No. 21884/18 (2023)：** 大法廷は、ルクセンブルクの税務裁定慣行を暴露する文書（「ルクスリークス」事件）を漏洩したPricewaterhouseCoopers従業員の解雇における第10条違反を認定した。裁判所はGujaテストを精緻化し、通報された情報の公益性は雇用主への損害との衡量が必要であり、重大な公的議論の対象となる事項に関する場合は内部告発者に有利にバランスが傾くと判示した。
 
 **Medžlis Islamske Zajednice Brčko v. Bosnia and Herzegovina, App. No. 17224/11 (2017)：** 大法廷は、監督または規制手続の過程で公的機関に対して行った陳述は、事実が不正確であったとしても悪意で行われたのでなければ第10条の保護の範囲に含まれると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>第10条の表現の自由に基づき内部告発者を保護してきた欧州人権裁判所の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 国内法化の課題
 

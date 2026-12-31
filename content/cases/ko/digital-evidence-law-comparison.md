@@ -4,7 +4,8 @@ name: "디지털 증거: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사소송법", "디지털 포렌식", "프라이버시법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/f/fc/Google_Nexus_S_smartphone.jpg"
+imageCredit: "Beth Kanter, <a href=\"https://commons.wikimedia.org/wiki/File:Google_Nexus_S_smartphone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Digital_evidence"
 lastUpdated: "2026-03-11"
@@ -51,6 +52,11 @@ lastUpdated: "2026-03-11"
 
 **관련성 및 비례성:** 수색은 수사와 관련된 데이터로 제한되어야 하며, 이는 최소침해의 원칙과 일치한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초구 서초동의 대법원" loading="lazy" />
+<figcaption>서울 서초구 서초동의 대법원<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 디지털 포렌식 기준
 
 대검찰청은 2008년 설립된 국가디지털포렌식센터를 운영하며, 표준화된 포렌식 검사 서비스를 제공하고 증거 수집, 보존 및 분석 절차를 확립하는 디지털 포렌식 가이드라인을 개발하였다.
@@ -72,6 +78,11 @@ lastUpdated: "2026-03-11"
 **Carpenter v. United States, 585 U.S. 296 (2018):** 연방대법원은 과거 기지국 위치정보(CSLI)의 취득이 영장을 필요로 하는 수정헌법 제4조상의 수색에 해당한다고 판시하였다(5대 4). 이 결정은 수정헌법 제4조의 보호를 제3자가 보유한 디지털 기록에까지 확장하여, Smith v. Maryland (1979)에서 확립된 제3자 원칙을 제한하는 획기적인 것이었다.
 
 **United States v. Jones, 565 U.S. 400 (2012):** 연방대법원은 차량에 GPS 추적 장치를 설치하는 것이 수정헌법 제4조상의 "수색"에 해당한다고 판시하였다. 소토마요르 대법관의 보충의견은 디지털 시대를 위한 수정헌법 제4조 법리의 보다 광범위한 재검토를 시사하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="Riley v. California(2014)에서 휴대전화 수색에 영장이 필요하다고 판시한 미국 연방대법원" loading="lazy" />
+<figcaption>Riley v. California(2014)에서 휴대전화 수색에 영장이 필요하다고 판시한 미국 연방대법원<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 저장통신법(SCA) -- 18 U.S.C. Sections 2701-2712
 
@@ -111,6 +122,11 @@ lastUpdated: "2026-03-11"
 - 개인의 디지털 생활 전체에 대한 접근
 
 이 권리는 특히 중요한 법적 이익(생명, 자유, 또는 국가의 기초)에 대한 구체적 위험의 사실적 징후가 있는 경우에만 제한될 수 있으며, 접근은 판사의 허가를 받아야 한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20200909090945.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20200909090945.jpg" alt="2008년 정보기술 시스템의 기밀성·무결성 보장에 관한 기본권을 인정한 독일 연방헌법재판소" loading="lazy" />
+<figcaption>2008년 정보기술 시스템의 기밀성·무결성 보장에 관한 기본권을 인정한 독일 연방헌법재판소<span class="credit">DrHackbert, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20200909090945.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 형사소송법(StPO) 규정
 

@@ -4,7 +4,8 @@ name: "Intellectual Property Protection: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Intellectual Property Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/WIPO_Headquarters_in_Autumn.jpg/1280px-WIPO_Headquarters_in_Autumn.jpg"
+imageCredit: "Emmanuel Berrod, <a href=\"https://commons.wikimedia.org/wiki/File:WIPO_Headquarters_in_Autumn.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Intellectual_property"
 lastUpdated: "2026-03-17"
@@ -45,6 +46,11 @@ China's IP judicial infrastructure is the most developed in the Global South:
 - **Supreme People's Court IP Tribunal** (最高人民法院知识产权法庭, established January 1, 2019): A specialized tribunal within the SPC that exercises exclusive appellate jurisdiction over all patent and technical IP cases nationwide, creating a unified appellate standard. In its first five years (2019-2023), the Tribunal handled over 15,000 cases, establishing precedent on standard-essential patent (SEP) licensing, FRAND rates, anti-suit injunctions, and trade secret protection.
 - **Internet Courts**: The Hangzhou Internet Court (2017), Beijing Internet Court (2018), and Guangzhou Internet Court (2018) handle online IP disputes through fully digital proceedings, including blockchain-based evidence preservation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supreme_People%27s_Court_in_Beijing.jpg/1280px-Supreme_People%27s_Court_in_Beijing.jpg" alt="Supreme People's Court in Beijing" loading="lazy" />
+<figcaption>The Supreme People's Court in Beijing, whose IP Tribunal hears appeals in technical patent cases nationwide since 2019.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Supreme_People%27s_Court_in_Beijing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Trade Secret and Technology Transfer Issues
 
 Despite dramatic legislative and institutional progress, China continues to face international criticism regarding IP protection, particularly in trade secret misappropriation and technology transfer. The US Trade Representative's Special 301 Report has maintained China on its Priority Watch List. Key developments include:
@@ -66,6 +72,11 @@ India's IP regime is anchored in a set of statutes that incorporate TRIPS flexib
 - **Section 3(d) Interpretation -- Novartis AG v. Union of India, (2013) 6 SCC 1**: The Supreme Court upheld the rejection of Novartis's patent application for the beta-crystalline form of imatinib mesylate (Glivec/Gleevec), holding that "efficacy" in Section 3(d) means "therapeutic efficacy" for pharmaceutical substances, and that Novartis failed to demonstrate enhanced therapeutic efficacy of the beta-crystalline form over the known free base form. This landmark decision confirmed India's right to set a higher inventive step standard than TRIPS minimally requires and has been cited by patent offices and courts globally.
 - **Sections 82-94 (Compulsory Licensing)**: India's compulsory licensing framework permits grant on grounds including: the patented invention is not available to the public at a reasonably affordable price (Section 84(1)(b)); the patented invention is not worked in the territory of India (Section 84(1)(c)); and the reasonable requirements of the public are not satisfied (Section 84(1)(a)). The Controller General may also issue compulsory licenses for export to countries with insufficient manufacturing capacity (Section 92A, implementing the Doha Declaration paragraph 6 mechanism).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Supreme_Court_of_India_front_view_06.jpg/1280px-Supreme_Court_of_India_front_view_06.jpg" alt="Supreme Court of India" loading="lazy" />
+<figcaption>The Supreme Court of India, which upheld Section 3(d) of the Patents Act in Novartis AG v. Union of India (2013).<span class="credit">Pinakpani, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_front_view_06.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Natco v. Bayer Compulsory License
 
 The Controller of Patents' order granting Natco Pharma Ltd. a compulsory license for sorafenib tosylate (Nexavar, Bayer Corporation's cancer drug patent IN/215758) on March 9, 2012 remains the most significant compulsory license grant in the TRIPS era:
@@ -77,6 +88,11 @@ The Controller of Patents' order granting Natco Pharma Ltd. a compulsory license
 ### Traditional Knowledge Digital Library (TKDL)
 
 India's TKDL, established in 2001, is the world's most comprehensive traditional knowledge database, containing over 4.5 lakh formulations from Indian traditional medicine systems (Ayurveda, Yoga, Unani, Siddha, Sowa-Rigpa) translated into patent classification formats in five languages (English, French, German, Spanish, Japanese). The TKDL is accessed by patent offices in the US (USPTO), EU (EPO), UK (UKIPO), Australia (IP Australia), Japan (JPO), and Canada (CIPO) through bilateral agreements, enabling examiners to identify prior art from traditional knowledge and reject biopiracy patent applications. Successful challenges include the revocation of turmeric wound-healing patents (US Patent 5,401,504, revoked 1997) and neem-based fungicide patents (EPO, revoked 2005).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Turmeric_rhizome.jpg/1280px-Turmeric_rhizome.jpg" alt="Turmeric rhizomes" loading="lazy" />
+<figcaption>Turmeric rhizomes; the 1997 revocation of a U.S. patent on turmeric for wound healing, based on traditional knowledge, prompted India to create the TKDL.<span class="credit">Schlawensko, <a href="https://commons.wikimedia.org/wiki/File:Turmeric_rhizome.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Copyright and Digital Issues
 
@@ -164,6 +180,11 @@ The Supreme Court's decision in Zuneca Pharmaceutical v. Natrapharm, Inc. (2014,
 ### TRIPS Flexibilities and Development Policy
 
 The Global South's approach to TRIPS flexibilities defines a spectrum from maximalist use (India, with Section 3(d), compulsory licensing, and the TKDL) to minimalist assertion (China and Mexico, with TRIPS-plus commitments in bilateral agreements). Brazil occupies a middle position, having issued one compulsory license while maintaining the strategic threat of others. South Africa's non-examination patent system paradoxically creates both vulnerability (low-quality patents) and opportunity (no substantive examination barrier to generic entry since patents may be challenged in litigation). The Philippines and Indonesia utilize TRIPS flexibilities primarily through legislative frameworks that have not yet been extensively tested through actual compulsory license grants.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Cwr_main_entrance.jpg/500px-Cwr_main_entrance.jpg" alt="Centre William Rappard, WTO headquarters in Geneva" loading="lazy" />
+<figcaption>The Centre William Rappard in Geneva, headquarters of the World Trade Organization, which administers the TRIPS Agreement.<span class="credit">Lamerica at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Cwr_main_entrance.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### IP Courts and Enforcement Capacity
 

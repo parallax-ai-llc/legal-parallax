@@ -4,7 +4,8 @@ name: "수리권과 연안법: 국가 간 비교"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "환경법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Horseshoe_Bend_13_February_2023.jpg/1280px-Horseshoe_Bend_13_February_2023.jpg"
+imageCredit: "Charles Wang, <a href=\"https://commons.wikimedia.org/wiki/File:Horseshoe_Bend_13_February_2023.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Riparian_water_rights"
 lastUpdated: "2026-03-16"
@@ -72,6 +73,11 @@ lastUpdated: "2026-03-16"
 
 **교리:** 1849년 캘리포니아 금광 채굴지에서 기원한 선점유 교리는 전용의 시간적 우선과 유익한 이용에 기반하여 수리권을 부여한다. 근본 원칙 -- "시간상 우선이 권리상 우선"(first in time, first in right) -- 은 부족 시기에 선순위 전용자가 이용 장소의 수원에 대한 위치와 무관하게 후순위 전용자에 우선함을 의미한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Arizona_cap_canal.jpg" alt="콜로라도강 물을 나르는 센트럴 애리조나 프로젝트 수로." loading="lazy" />
+<figcaption>콜로라도강 물을 나르는 센트럴 애리조나 프로젝트 수로.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Arizona_cap_canal.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **요소:** 유효한 전용은 (1) 전용 의사; (2) 자연 수원으로부터의 실제 전용(다만 많은 주가 하천유지유량에 대해 이 요건을 완화하였음); (3) 유익한 이용에의 적용(가정, 농업, 산업, 도시, 광업, 점차적으로 오락 및 환경 이용 포함); (4) 대부분의 주에서 주의 법정 전용 절차의 준수(통상 주 기사 또는 수자원위원회에의 신청 제출)를 요한다.
 
 **유익한 이용:** 수리권의 척도로서, 전용의 양과 목적 양쪽을 정의한다. 유익한 이용에 적용되지 않는 물은 실효 또는 포기의 대상이 된다. "이용하거나 잃는다"의 교리는 보전을 억제한다는 비판을 받았으며, 여러 주가 보전 조치를 통해 절약된 물을 실효 주장으로부터 보호하는 법률을 제정하였다.
@@ -81,6 +87,11 @@ lastUpdated: "2026-03-16"
 ### 연방 수법
 
 **Winters 원칙(연방 유보 수리권):** *Winters v. United States*, 207 U.S. 564(1908)에 의거하여, 연방정부가 공유지로부터 토지를 유보할 때(인디언 보호구역, 국립공원, 군사 보호구역, 국유림 포함), 유보의 목적을 달성하기에 충분한 수량을 묵시적으로 유보한다. 유보 수리권은 일반적으로 유보일 이후에 확립된 모든 전용적 권리에 우선한다. 부족 유보 수리권은 서부 수법에서 가장 중요하고 논쟁적인 쟁점 중 하나로 남아 있으며, 주요 정량화 합의가 애리조나 수자원 합의법(2004), 크로우 부족 수리권 합의법(2010) 등의 의회 입법을 통해 이루어졌다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/HooverDamFrontWater.jpg" alt="콜로라도강의 후버댐." loading="lazy" />
+<figcaption>콜로라도강의 후버댐.<span class="credit">Bureau of Reclamation, <a href="https://commons.wikimedia.org/wiki/File:HooverDamFrontWater.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **청정수법(33 U.S.C. § 1251 et seq.):** 청정수법은 국가오염물질배출제거시스템(NPDES) 허가 프로그램을 통해 수질을 규제하나 수량을 직접 배분하지는 않는다. 그러나 수질 기준과 지정 용도의 유지를 위한 청정수법 요건은 폐기물 동화를 위한 최소 유량 요건을 확립함으로써 간접적으로 수자원 배분에 영향을 미친다.
 
@@ -129,6 +140,11 @@ lastUpdated: "2026-03-16"
 ### 홍수 보호
 
 2002년 엘베강 홍수와 2013년 중부유럽 홍수는 주요 입법 개혁을 촉발하였다. Hochwasserschutzgesetz II(2017)는 홍수위험지역(Überschwemmungsgebiete, WHG § 76) 지정, 범람원 내 건설 제한, 시 차원의 홍수위험관리계획 의무화, 홍수 저류지역을 위한 강제 재산 취득 권한 부여를 통해 홍수위험관리를 강화하였다. 기후변화 적응이 독일 수자원 정책의 핵심 요소가 되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Cologne_%28K%C3%B6ln%29_Rhine_River_view_b.jpg/1280px-Cologne_%28K%C3%B6ln%29_Rhine_River_view_b.jpg" alt="쾰른의 라인강." loading="lazy" />
+<figcaption>쾰른의 라인강.<span class="credit">Neuwieser; derivative work: Georgfotoart, <a href="https://commons.wikimedia.org/wiki/File:Cologne_(K%C3%B6ln)_Rhine_River_view_b.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## ECHR 및 EU
 

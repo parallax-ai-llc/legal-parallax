@@ -4,7 +4,8 @@ name: "기업 지배구조: 글로벌 사우스 법률 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "회사법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/3/31/Shanghai_Stock_Exchange_Building.jpg"
+imageCredit: "Baycrest, <a href=\"https://commons.wikimedia.org/wiki/File:Shanghai_Stock_Exchange_Building.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5\">CC BY-SA 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporate_governance"
 lastUpdated: "2026-03-17"
@@ -75,6 +76,11 @@ Companies Act, 2013(Companies Act, 1956을 대체)은 470개 조항과 29개 부
 
 인도 증권거래위원회(SEBI)의 LODR(Listing Obligations and Disclosure Requirements) Regulations, 2015는 상장회사에 추가적인 지배구조 요건을 부과한다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Phiroze_Jeejeebhoy_Towers_Bombay_Stock_Exchange.jpg" alt="뭄바이 봄베이증권거래소가 있는 피로즈 지지보이 타워" loading="lazy" />
+<figcaption>봄베이증권거래소 등 인도 거래소의 상장회사는 2015년 SEBI 상장의무·공시규정(LODR)을 준수해야 한다.<span class="credit">Appaiah, <a href="https://commons.wikimedia.org/wiki/File:Phiroze_Jeejeebhoy_Towers_Bombay_Stock_Exchange.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 - **Regulation 17**: 이사회 구성 요건으로, 시가총액 기준 상위 2,000개 상장회사에 최소 6인의 이사를 요구하며, 의장이 비상임이사인 경우 최소 절반이 사외이사, 의장이 상임이사 또는 발기인 이사인 경우 2/3가 사외이사여야 한다.
 - **Regulation 17A**: 최대 겸임 이사 수 -- 1인이 7개 이상의 상장회사에서 사외이사로 재직할 수 없으며, 어떤 상장회사에서 상근 이사로 재직 중인 경우 3개 상장회사로 제한된다.
 - **Regulation 18**: 최소 2/3의 사외이사로 구성된 감사위원회, 재무 소양이 있는 위원과 회계 또는 재무 관리 전문성을 갖춘 최소 1인의 위원을 포함해야 한다.
@@ -92,6 +98,11 @@ Companies Act, 2013(Companies Act, 1956을 대체)은 470개 조항과 29개 부
 ### 남아프리카공화국
 
 남아프리카공화국의 기업 지배구조 체계는 이중 체계로 운영된다: Companies Act 71 of 2008(개정 포함)이 법적 기반을 제공하고, King Report on Corporate Governance가 남아프리카공화국을 이해관계자 거버넌스의 글로벌 리더로 만든 연성법 원칙과 관행을 제공한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/35/JSE_Lted_HQ_%28Crop%29.png" alt="요하네스버그증권거래소가 있는 샌턴의 익스체인지 스퀘어" loading="lazy" />
+<figcaption>요하네스버그증권거래소(JSE) 상장규정은 상장회사에 '적용하고 설명하라' 방식으로 King IV 기업지배구조 보고서의 준수를 의무화한다.<span class="credit">DEMETERE, <a href="https://commons.wikimedia.org/wiki/File:JSE_Lted_HQ_(Crop).png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **King IV Report on Corporate Governance(2016)**:
 
@@ -121,6 +132,11 @@ CAMA 2020은 다음과 같이 나이지리아의 기업 지배구조를 현대�
 ### 브라질
 
 브라질의 기업 지배구조는 주식회사법(Lei das Sociedades por Ações, Law 6,404/1976, Law 10,303/2001 및 후속 개정에 의해 수정)과 CVM(Comissão de Valores Mobiliários) 규정에 의해 규율된다. 주식회사법의 주요 내용은 다음과 같다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/S%C3%A3o_Paulo_Stock_Exchange_Building.jpg" alt="상파울루 증권거래소 건물" loading="lazy" />
+<figcaption>현재의 B3인 상파울루 증권거래소는 2000년 1주 1의결권과 독립이사 요건을 갖춘 노부 메르카두(Novo Mercado) 상장 부문을 만들었다.<span class="credit">Rockmysock at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:S%C3%A3o_Paulo_Stock_Exchange_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 - **제116조**: 지배주주를 정의하고 회사의 이익과 사회적 기능에 부합하도록 지배권을 행사할 의무를 부과하며, 소수주주에 대한 손해배상 책임을 규정한다(제117조, 지배권 남용).
 - **제161-163조**: 감사위원회(Conselho Fiscal)를 주주 선출 기관(이사회와 별도)으로 설치하며, 경영활동 감독, 재무제표 검토, 불규칙사항 보고 권한을 가진다. 감사위원회는 의결권 있는 주식의 10% 이상을 보유한 주주가 요청할 경우 의무적으로 설치해야 한다.
@@ -157,6 +173,11 @@ OJK Regulation 73/POJK.04/2017은 인도네시아 기업 지배구조 원칙에 
 ### 필리핀
 
 Revised Corporation Code(Republic Act No. 11232, 2019)는 40년 된 Corporation Code(Batas Pambansa Blg. 68, 1980)를 대체하여 필리핀의 기업 지배구조를 현대화했다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Philippine_Stock_Exchange_Center_%28Tektite_Bldg.%29_-_Top_Shot_From_BSA_Twin_Towers_%28Ortigas_Center%2C_Pasig_City%3B_2015-05-26%29.jpg/1280px-Philippine_Stock_Exchange_Center_%28Tektite_Bldg.%29_-_Top_Shot_From_BSA_Twin_Towers_%28Ortigas_Center%2C_Pasig_City%3B_2015-05-26%29.jpg" alt="파시그시 오르티가스 센터의 필리핀 증권거래소 센터" loading="lazy" />
+<figcaption>2019년 개정 회사법은 필리핀 증권거래소 상장회사를 포함한 필리핀 회사의 지배구조 규정을 현대화했다.<span class="credit">Patrick Roque, <a href="https://commons.wikimedia.org/wiki/File:Philippine_Stock_Exchange_Center_(Tektite_Bldg.)_-_Top_Shot_From_BSA_Twin_Towers_(Ortigas_Center,_Pasig_City%3B_2015-05-26).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **Section 22**: 단독 주주가 법인을 설립할 수 있는 1인 회사(OPC)를 도입했다.
 - **Section 23**: 공익에 관련된 법인(상장회사, 은행, 보험회사, 기타 공개 보유 회사)에 최소 2인의 사외이사를 요구하며, 독립성은 SEC에 의해 정의된다.

@@ -4,7 +4,8 @@ name: "反SLAPP法：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["民事诉讼", "表达自由", "宪法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Malta_-_Sliema_-_Tower_Road_-_monument_for_Daphne_Caruana_Galizia_20220516.jpg/1280px-Malta_-_Sliema_-_Tower_Road_-_monument_for_Daphne_Caruana_Galizia_20220516.jpg"
+imageCredit: "Otter, <a href=\"https://commons.wikimedia.org/wiki/File:Malta_-_Sliema_-_Tower_Road_-_monument_for_Daphne_Caruana_Galizia_20220516.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Strategic_lawsuit_against_public_participation"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国缺乏专门的反SLAPP立法，在保护公众参与方面存在重大缺口。法律格局由诽谤法、宪法表达自由保护和一般民事诉讼规则之间的互动所界定。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="位于首尔钟路区的韩国宪法法院。" loading="lazy" />
+<figcaption>位于首尔钟路区的韩国宪法法院。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **刑事诽谤（형법第307-312条）：**韩国的刑事诽谤条款经常被认定为SLAPP行为的主要结构性促进因素：
 
@@ -136,6 +142,11 @@ lastUpdated: "2026-03-11"
 ### ECHR第10条与SLAPP诉讼
 
 **Steel and Morris v. United Kingdom (Application No. 68416/01, February 15, 2005)：**"麦当劳诽谤案"（McLibel案）是ECHR反SLAPP领域的基础性裁决。两名环保活动人士散发传单批评McDonald's Corporation，后者提起诽谤诉讼。诉讼程序持续超过10年。法院认定违反了第10条（表达自由）和第6条（公平审判/由于拒绝法律援助导致诉诸司法的权利受损）。法院裁定，诽谤诉讼的不成比例性质——跨国公司对两名经济条件一般的个人提起诉讼——侵犯了活动人士的自由表达权，因为双方资源的悬殊和诉讼程序的漫长对公众参与产生了寒蝉效应。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="斯特拉斯堡欧洲议会全体会议厅。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲议会全体会议厅。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Margulev v. Russia (Application No. 15449/09, October 8, 2019)：**法院认定违反第10条，因为俄罗斯法院在公职人员对记者提起的诽谤案中判给了不成比例的赔偿金，裁定过高的赔偿金判给对新闻自由产生的寒蝉效应违反了公约。
 

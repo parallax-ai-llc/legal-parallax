@@ -4,7 +4,8 @@ name: "Set-Off: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Obligations Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/9/94/Microcosm_of_London_Plate_022_-_Court_of_Chancery%2C_Lincoln%27s_Inn_Hall_edited.jpg"
+imageCredit: "Thomas Rowlandson (1756–1827) and Augustus Charles Pugin (1762–1832) (after) John…, <a href=\"https://commons.wikimedia.org/wiki/File:Microcosm_of_London_Plate_022_-_Court_of_Chancery,_Lincoln%27s_Inn_Hall_edited.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Set-off_(law)"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ Set-off -- the extinguishment of mutual debts by treating reciprocal obligations
 ### Legal Framework
 
 Korean set-off law (상계) is codified in Articles 492-499 of the Civil Code, reflecting the systematic approach inherited from the German BGB. Set-off is classified as a unilateral juridical act (단독행위) -- it requires only the declaration of one party and does not require the other party's consent.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho, Seoul. Set-off (상계) is governed by Articles 492 to 499 of the Civil Act." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho, Seoul. Set-off (상계) is governed by Articles 492 to 499 of the Civil Act.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Requirements for Set-Off (Article 492)
 
@@ -79,6 +85,11 @@ The Debtor Rehabilitation and Bankruptcy Act (채무자 회생 및 파산에 관
 ### Legal Framework
 
 American set-off law is more fragmented than its civil law counterparts, drawing from multiple sources including common law, equity, the Uniform Commercial Code, the Bankruptcy Code, and federal banking regulations. The terminology itself varies: "set-off" (or "setoff") generally refers to the mutual cancellation of debts between parties, while "recoupment" refers to the reduction of a plaintiff's claim by a defendant's claim arising from the same transaction.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="The U.S. Supreme Court building in Washington, D.C. Citizens Bank of Maryland v. Strumpf (1995) addressed a bank's administrative freeze to protect its set-off right in bankruptcy." loading="lazy" />
+<figcaption>The U.S. Supreme Court building in Washington, D.C. Citizens Bank of Maryland v. Strumpf (1995) addressed a bank's administrative freeze to protect its set-off right in bankruptcy.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Legal Set-Off
 
@@ -129,6 +140,11 @@ Federal Rule of Civil Procedure 13 governs counterclaims, which serve as the pro
 ### Legal Framework
 
 The German Aufrechnung (set-off) is codified in BGB §§ 387-396 and represents one of the most systematically developed set-off regimes in comparative law. Set-off is classified as a Gestaltungsrecht (formative right) -- a unilateral right to alter the legal relationship between the parties.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe. Set-off (Aufrechnung) under §§ 387-396 BGB operates by declaration and is developed in its case law." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe. Set-off (Aufrechnung) under §§ 387-396 BGB operates by declaration and is developed in its case law.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Requirements (BGB § 387)
 

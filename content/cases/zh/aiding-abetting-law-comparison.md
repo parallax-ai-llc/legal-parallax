@@ -4,7 +4,8 @@ name: "帮助犯与教唆犯：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "共犯理论", "从犯责任"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Statue_of_Lady_Justice%2C_Bangladesh.png"
+imageCredit: "AimanAbir18plus, <a href=\"https://commons.wikimedia.org/wiki/File:Statue_of_Lady_Justice%2C_Bangladesh.png\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0 1.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Aiding_and_abetting"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国《刑法》区分三种犯罪参与形式：共同正犯（공동정범，第30条）、教唆犯（교사범，第31条）和从犯/帮助犯（종범，第32条）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草区的韩国大法院。" loading="lazy" />
+<figcaption>位于首尔瑞草区的韩国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **第32条——从犯（종범）：** 第1款："帮助并教唆正犯者，以从犯论处。"第2款："从犯之刑罚应从正犯刑罚中减轻。"这种强制性减轻使韩国法与美国等同责任的做法形成区别。
 
@@ -65,6 +71,11 @@ lastUpdated: "2026-03-11"
 
 **18 U.S.C. Section 2——帮助犯与教唆犯：** "(a) 任何人实施针对美国的犯罪，或帮助、教唆、提供咨询、命令、引诱或促成犯罪的实施，应以正犯论处。(b) 任何人故意促使某一行为完成，而该行为若由其本人或他人直接实施将构成针对美国的犯罪，应以正犯论处。"
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国联邦最高法院大楼。" loading="lazy" />
+<figcaption>华盛顿特区的美国联邦最高法院大楼。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 该条款实际上废除了普通法中正犯与事前从犯的区分，使所有参与者承担同等责任。正如最高法院在Standefer v. United States, 447 U.S. 10 (1980)案中所述，Section 2"废除了正犯与从犯的区分，使其全部成为正犯。"
 
 **18 U.S.C. Section 3——事后从犯：** 知悉犯罪已被实施，而接纳、救助、安慰或帮助犯罪人以阻碍或防止其被逮捕、审判或处罚的人，面临不超过基础犯罪最高刑罚一半的处罚（若基础犯罪可处无期徒刑或死刑，则面临最高十五年监禁）。
@@ -97,6 +108,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国刑法提供了详细的参与等级体系，区分正犯（Taterschaft）和参与（Teilnahme），后者又细分为教唆（Anstiftung）和帮助（Beihilfe）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国最高民事和刑事法院——联邦最高法院（BGH）。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国最高民事和刑事法院——联邦最高法院（BGH）。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **《刑法典》第27条——帮助（Beihilfe）：** "(1) 故意帮助他人故意实施违法行为者，以帮助犯论处。(2) 帮助犯之刑罚应依照对正犯适用的法定刑框架确定，并依照第49条第1款减轻。"
 
@@ -141,6 +157,11 @@ lastUpdated: "2026-03-11"
 欧洲人权法院主要通过积极义务原则和公正审判保障来处理共犯问题：
 
 **第3条——积极义务：** 各国有积极义务制定有效的刑事法律规定，包括充分的共犯框架，以保护个人免受违反第3条的对待。法院在M.C. v. Bulgaria（申请号39272/98，2003年12月4日判决）等案件中的判例法要求各国确保所有参与严重犯罪的形式，包括帮助，都得到有效的刑事化和追诉。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院人权大楼。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第6条——共犯案件中的公正审判：** 法院处理了共犯起诉中产生的具体公正审判问题：
 

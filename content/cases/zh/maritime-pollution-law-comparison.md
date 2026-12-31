@@ -4,7 +4,8 @@ name: "海洋污染：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["海事法", "环境法", "国际法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg/1280px-Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Marine_pollution"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-11"
 
 2007年12月7日，在忠清南道泰安近海约5海里处，香港注册的油轮河北精神号在锚泊时被三星重工所属的起重驳船撞击。碰撞导致三个货油舱破裂，约10,900吨原油泄入黄海。泄漏污染了375公里以上的海岸线，摧毁了当地的渔业和水产养殖业，成为韩国历史上最严重的海洋环境灾难。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/A_monument_of_2007_Samsung-Hebei_Spirit_oil_spill.JPG/1280px-A_monument_of_2007_Samsung-Hebei_Spirit_oil_spill.JPG" alt="2007年泰安河北精神号溢油事故纪念碑" loading="lazy" />
+<figcaption>2007年泰安河北精神号溢油事故纪念碑<span class="credit">Jjw, <a href="https://commons.wikimedia.org/wiki/File:A_monument_of_2007_Samsung-Hebei_Spirit_oil_spill.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 事故后续引发了全面的立法改革。《海洋环境管理法》得到大幅加强，应急预案被彻底修订，建立了补充IOPC基金的国内赔偿制度。刑事诉讼导致河北精神号船长和造成驳船事故的三星重工员工均被定罪。韩国大法院（대법원）于2015年最终确认了三星重工的责任。
 
 ### 处罚
@@ -60,6 +66,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 美国维持世界上最全面的单边海洋污染制度，以三部主要法律为基础。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Exxon_Valdez_Cleanup.jpg/1280px-Exxon_Valdez_Cleanup.jpg" alt="促成1990年《油污法》的1989年埃克森·瓦尔迪兹号溢油事故清理作业" loading="lazy" />
+<figcaption>促成1990年《油污法》的1989年埃克森·瓦尔迪兹号溢油事故清理作业<span class="credit">PH2 POCHE, <a href="https://commons.wikimedia.org/wiki/File:Exxon_Valdez_Cleanup.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **1990年《石油污染法》（OPA 90，33 U.S.C. Section 2701 et seq.）：** 1990年8月18日颁布，直接回应1989年3月24日的埃克森·瓦尔迪兹号溢油事故，OPA 90建立了向通航水域、海岸线和专属经济区排放油类的严格责任制度。关键条款包括对油轮的强制双层船壳要求、设立石油泄漏责任信托基金（目前通过对进口和国产石油按桶征税筹资约33.18亿美元）、船舶和设施的强制溢油应急计划，以及对被认定存在重大过失或故意不当行为的当事方取消责任限额。
 
@@ -138,6 +149,11 @@ EMSA由第（EC）1406/2002号条例设立，向成员国提供海事安全和�
 ### 欧洲人权法院
 
 欧洲人权法院通过第8条（尊重私人和家庭生活的权利）和第2条（生命权）的视角处理海洋污染问题。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院审判庭<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Tătar诉罗马尼亚案（申请号67021/01，2009年1月27日判决）：** 虽然主要涉及巴亚马雷氰化物泄漏的淡水污染，法院确立了严重的环境污染，包括影响海洋和水生生态系统的污染，即使没有证明对申请人的直接身体伤害，也可能构成对第8条权利的干涉。
 

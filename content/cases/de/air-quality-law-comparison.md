@@ -4,7 +4,8 @@ name: "Luftqualitätsstandards: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Umweltrecht", "Öffentliche Gesundheit", "Atmosphärenregulierung"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Smog_nad_Los_Angeles.jpg/1280px-Smog_nad_Los_Angeles.jpg"
+imageCredit: "Mateusz Kudła, <a href=\"https://commons.wikimedia.org/wiki/File:Smog_nad_Los_Angeles.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Air_quality_law"
 lastUpdated: "2026-03-11"
@@ -66,6 +67,11 @@ Der grenzüberschreitende Transport von Schadstoffen aus China trägt erheblich 
 
 Der Clean Air Act, umfassend geändert 1970 und 1990, ist eines der erfolgreichsten Umweltgesetze der Geschichte und hat nach EPA-Schätzungen für 2020 jährlich über 230.000 vorzeitige Todesfälle verhindert.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/LOS_ANGELES_IN_HEAVY_SMOG_-_NARA_-_552394.jpg/1280px-LOS_ANGELES_IN_HEAVY_SMOG_-_NARA_-_552394.jpg" alt="Los Angeles in dichtem Smog, aufgenommen im Documerica-Projekt der 1970er-Jahre, als der Clean Air Act Gestalt annahm." loading="lazy" />
+<figcaption>Los Angeles in dichtem Smog, aufgenommen im Documerica-Projekt der 1970er-Jahre, als der Clean Air Act Gestalt annahm.<span class="credit">Gene Daniels (U.S. National Archives), <a href="https://commons.wikimedia.org/wiki/File:LOS_ANGELES_IN_HEAVY_SMOG_-_NARA_-_552394.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### National Ambient Air Quality Standards (NAAQS)
 
 Section 109 verpflichtet die EPA, primäre NAAQS (Schutz der öffentlichen Gesundheit mit angemessener Sicherheitsmarge) und sekundäre NAAQS (Schutz des öffentlichen Wohls einschließlich Sichtbarkeit, Ernte und Materialien) für Kriteriumsschadstoffe festzulegen:
@@ -101,6 +107,11 @@ Section 112 reguliert 187 gelistete gefährliche Luftschadstoffe (HAPs) durch te
 
 Die deutsche Luftqualitätsregulierung wird primär durch das Bundes-Immissionsschutzgesetz (BImSchG) geregelt. Das BImSchG setzt sowohl die EU-Richtlinie über Umgebungsluftqualität als auch die Industrieemissionsrichtlinie durch eine Reihe von Verordnungen um, am wichtigsten die 39. BImSchV (Verordnung über Luftqualitätsstandards und Emissionshöchstmengen) zur Festlegung von Umgebungsluftqualitätsstandards.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Bundesverwaltungsgericht_Leipzig_Eingang_2013.jpg/1280px-Bundesverwaltungsgericht_Leipzig_Eingang_2013.jpg" alt="Das Bundesverwaltungsgericht in Leipzig." loading="lazy" />
+<figcaption>Das Bundesverwaltungsgericht in Leipzig.<span class="credit">Tuxyso, <a href="https://commons.wikimedia.org/wiki/File:Bundesverwaltungsgericht_Leipzig_Eingang_2013.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Umgebungsluftqualitätsstandards (39. BImSchV)
 
 Die aktuellen Standards setzen die EU-Richtlinie 2008/50/EG um:
@@ -132,6 +143,11 @@ Das BImSchG verlangt Genehmigungen für in der 4. BImSchV gelistete Anlagen. Gen
 Die ursprüngliche Richtlinie legte Grenzwerte für PM10, PM2,5, NO2, SO2, CO, Blei, Benzol und Ozon fest. Die Nichteinhaltung von Grenzwerten war Gegenstand umfangreicher EuGH-Rechtsstreitigkeiten:
 
 **Kommission v. Italien (C-644/18, 2020):** Italien wurde wegen systematischer und anhaltender Überschreitung der PM10-Tagesgrenzwerte verurteilt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Mobile_air_quality_monitoring_station_in_Z%C3%BCrich.jpg/1280px-Mobile_air_quality_monitoring_station_in_Z%C3%BCrich.jpg" alt="Eine mobile Luftmessstation; die Luftqualitätsrichtlinien stützen sich auf Netze fester und mobiler Messpunkte." loading="lazy" />
+<figcaption>Eine mobile Luftmessstation; die Luftqualitätsrichtlinien stützen sich auf Netze fester und mobiler Messpunkte.<span class="credit">Balise42, <a href="https://commons.wikimedia.org/wiki/File:Mobile_air_quality_monitoring_station_in_Z%C3%BCrich.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Kommission v. Deutschland (C-635/18, 2021):** Deutschland wurde wegen systematischer Überschreitung der NO2-Jahresgrenzwerte in zahlreichen Luftqualitätszonen verurteilt.
 

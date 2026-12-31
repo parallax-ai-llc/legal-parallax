@@ -4,7 +4,8 @@ name: "프랜차이즈법: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["계약법", "상법", "사업 규제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/7-Eleven_store_Ahyeon_shop_20180915_134614.jpg/1280px-7-Eleven_store_Ahyeon_shop_20180915_134614.jpg"
+imageCredit: "LERK, <a href=\"https://commons.wikimedia.org/wiki/File:7-Eleven_store_Ahyeon_shop_20180915_134614.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Franchising"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 미국은 프랜차이즈법에 대해 연방-주 이중 규제 접근법을 채택하고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="워싱턴 D.C.의 미국 연방거래위원회(FTC) 청사" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방거래위원회(FTC) 청사<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **FTC 프랜차이즈 규칙(16 CFR Part 436):** 연방거래위원회의 프랜차이즈 규칙은 1978년에 최초 공포되고 2007년 7월 1일 발효로 포괄적으로 개정되었으며, 가맹본부가 예비 가맹점주에게 구속력 있는 계약 체결이나 대가 지급 최소 14일 전에 23개 항목의 정보가 포함된 프랜차이즈 공개문서(FDD)를 제공하도록 요구한다. 23개 항목에는 가맹본부의 사업 배경, 소송 이력, 파산 이력, 초기 및 계속 비용, 가맹점주 의무, 영업지역, 수익 예상, 감사된 재무제표가 포함된다.
 
@@ -111,6 +117,11 @@ FDD의 제19항은 가맹본부가 수익 예상(수익 주장)을 하는 것을
 ### EU 경쟁법 체계
 
 프랜차이즈법에 대한 유럽연합의 주요 영향은 수직적 합의를 규율하는 경쟁 규칙을 통해 이루어진다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크의 유럽연합 사법재판소<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **수직적 일괄면제규정(EU) 2022/720:** 이 규정은 규정(EU) 330/2010을 대체하여 2022년 6월 1일 발효되었으며, 가맹본부와 가맹점주 모두의 시장점유율이 30%를 초과하지 않는 수직적 합의 -- 프랜차이즈 계약 포함 -- 에 안전항을 제공한다. 이 규정은 가맹점주가 특정 범주의 고객에게 판매하거나 배정된 영업지역 밖에서 판매하지 않을 의무, 가맹본부의 지식재산을 프랜차이즈 목적으로만 사용할 의무 등 프랜차이즈 시스템 운영에 필요한 특정 영업지역 및 고객 제한을 허용한다.
 

@@ -4,7 +4,8 @@ name: "보석 및 구속 전 구금: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사소송법", "헌법", "인권법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Bail_Bonds_-_Manhattan_%2848129008206%29.jpg/1280px-Bail_Bonds_-_Manhattan_%2848129008206%29.jpg"
+imageCredit: "Ajay Suresh from New York, NY, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Bail_Bonds_-_Manhattan_(48129008206).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bail"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ Bail and pretrial detention represent one of the most consequential intersection
 ### 법적 체계
 
 South Korea's pretrial detention and bail system is governed by the Criminal Procedure Act (hyeongsasosongbeop, Act No. 341 of 1954, as amended), specifically Articles 69 through 107. The Korean Constitution, Article 12, guarantees personal liberty and requires that arrest, detention, or search be conducted only upon warrant issued by a judge, except in cases of flagrant offenses.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동 대법원 청사" loading="lazy" />
+<figcaption>서울 서초구의 대법원 청사. 한국 민사·형사 사건의 최종심 법원이다.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Pretrial Detention (gusoek):** A suspect may be detained during investigation upon issuance of an arrest warrant (chaepojangjangsang) under Article 200-2 or a detention warrant (gusokjangjangsang) under Article 73. The prosecutor must apply to a judge for the warrant, and the judge must conduct a warrant hearing (yeongjangsiljilsimsa) to determine whether detention is justified.
 
@@ -81,6 +87,11 @@ The United States bail system operates at both federal and state levels, creatin
 
 **Federal System — The Bail Reform Act of 1984 (18 U.S.C. Sections 3141-3156):** This Act replaced the Bail Reform Act of 1966 and fundamentally reshaped federal pretrial release by introducing preventive detention — the authority to deny bail entirely based on dangerousness. Under Section 3142, there is a general presumption that defendants "shall" be released pending trial unless the government demonstrates at a detention hearing that no condition or combination of conditions will reasonably assure the appearance of the person and the safety of the community.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Bail_Bonds.jpg/1280px-Bail_Bonds.jpg" alt="미국의 상업 보석보증 업체 간판" loading="lazy" />
+<figcaption>수수료를 받고 보석금을 대신 납부하는 상업 보석보증 업체는 미국 현금 보석 제도의 독특한 특징이다.<span class="credit">Daniel Schwen, <a href="https://commons.wikimedia.org/wiki/File:Bail_Bonds.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Section 3142(e) — Rebuttable Presumption of Detention:** For certain serious offenses, the Act creates a rebuttable presumption favoring detention. These include offenses carrying a maximum sentence of life imprisonment or death, serious drug offenses (with maximum sentence of 10 years or more), offenses involving firearms use, and cases involving minor victims of sexual offenses.
 
 **Detention Hearing Requirements (Section 3142(f)):** The government may request a detention hearing on grounds of flight risk or dangerousness. The defendant has the right to counsel at the hearing, to testify, to present witnesses, and to cross-examine government witnesses. The judicial officer must consider: the nature and circumstances of the offense, the weight of evidence, the defendant's history and characteristics, and the nature and seriousness of the danger posed by release.
@@ -101,6 +112,11 @@ State systems vary enormously, but generally fall into several models:
 ### Constitutional Jurisprudence
 
 **Stack v. Boyle, 342 U.S. 1 (1951):** The Supreme Court held that bail set higher than an amount reasonably calculated to ensure the defendant's appearance at trial is "excessive" under the Eighth Amendment. The Court stated: "The right to release before trial is conditioned upon the accused's giving adequate assurance that he will stand trial and submit to sentence if found guilty." In this case, bail of $50,000 for each defendant charged under the Smith Act was found excessive given the defendants' financial circumstances and lack of flight risk evidence.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원. 이 글에서 다루는 헌법적 한계가 이곳의 판결로 정해졌다.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **United States v. Salerno, 481 U.S. 739 (1987):** The most significant bail case in modern American jurisprudence. The Supreme Court upheld the Bail Reform Act of 1984's preventive detention provisions against Eighth Amendment and due process challenges. Chief Justice Rehnquist, writing for the majority, held that the Eighth Amendment does not guarantee an absolute right to bail — it merely prohibits excessive bail when bail is available. The Court found that Congress could deny bail entirely based on dangerousness, as "preventing danger to the community is a legitimate regulatory goal." Salerno effectively established that pretrial detention based on predicted future dangerousness is constitutionally permissible.
 
@@ -164,6 +180,11 @@ Before ordering detention, courts must consider less restrictive alternatives (m
 
 **BVerfG, 2 BvR 2299/09 (2009):** The Federal Constitutional Court held that prolonged pretrial detention of over one year violated the accused's fundamental right to liberty where the court had failed to conduct proceedings with sufficient expedition. The Court emphasized the state's duty of expedition (Beschleunigungsgrundsatz) in cases involving pretrial detention.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg" alt="카를스루에의 독일 연방헌법재판소" loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소. 법률이 기본법에 합치하는지를 심사한다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **BVerfG, 2 BvR 1190/20 (2020):** The Federal Constitutional Court ruled on the proportionality of pretrial detention during the COVID-19 pandemic, noting that delays in proceedings attributable to pandemic-related court closures could not automatically justify extended detention and that courts must make additional efforts to avoid disproportionate custody.
 
 **BGH StB 16/19 (2019):** The Federal Court of Justice addressed the standard of "strong suspicion" required under Section 112(1), clarifying that the evidentiary threshold must be reassessed throughout the detention period and cannot be sustained solely on the basis of the initial arrest warrant evidence.
@@ -202,6 +223,11 @@ The Court has consistently held that the severity of the charges and the prospec
 ### Landmark ECHR Cases
 
 **Wemhoff v. Germany, Application No. 2122/64 (1968):** The first case in which the Court examined the reasonableness of pretrial detention duration under Article 5(3). Wemhoff was detained for over three years during investigation and trial for fraud and breach of trust. The Court found no violation, holding that the complexity of the case and the risk of flight justified the detention period, but established the analytical framework for all subsequent cases — that courts must examine whether the grounds for detention remained "relevant and sufficient" throughout the period of custody.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권 건물.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Neumeister v. Austria, Application No. 1936/63 (1968):** The Court found its first violation of Article 5(3) in a pretrial detention case. Neumeister was detained for over two years on tax evasion charges. The Court held that Austrian courts had failed to adequately justify the continued detention, particularly given the availability of bail as an alternative. The Court established the principle that when assessing flight risk, authorities must consider whether bail or other guarantees could adequately mitigate the risk, rather than defaulting to continued custody.
 

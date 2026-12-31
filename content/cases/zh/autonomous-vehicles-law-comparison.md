@@ -4,7 +4,8 @@ name: "自动驾驶汽车：跨法域比较"
 date: "2025-02-25"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "比较法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Waymo_self-driving_car_front_view.gk.jpg/1280px-Waymo_self-driving_car_front_view.gk.jpg"
+imageCredit: "Grendelkhan, <a href=\"https://commons.wikimedia.org/wiki/File:Waymo_self-driving_car_front_view.gk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Autonomous_vehicle"
 lastUpdated: "2026-03-11"
@@ -19,6 +20,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的自动驾驶汽车监管制度建立在几部相互关联的法律之上。主要立法是2020年颁布并随后修订的《自动驾驶汽车商用化促进和支持法》（자율주행자동차 상용화 촉진 및 지원에 관한 법률），辅以《汽车管理法》（자동차관리법）、《道路交通法》（도로교통법）和《汽车事故损害赔偿保障法》（자동차손해배상 보장법）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/42dot_autonomous-DRT_Shuttle_%286%29.jpg/1280px-42dot_autonomous-DRT_Shuttle_%286%29.jpg" alt="42dot在首尔运营的自动驾驶需求响应式接驳车。" loading="lazy" />
+<figcaption>42dot在首尔运营的自动驾驶需求响应式接驳车。<span class="credit">Damian B Oh, <a href="https://commons.wikimedia.org/wiki/File:42dot_autonomous-DRT_Shuttle_(6).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 韩国AV责任方法的三项核心原则：
 
@@ -50,6 +56,11 @@ lastUpdated: "2026-03-11"
 
 德国在创建自动驾驶法定框架方面是先驱。关键立法包括：2017年和2021年修订的《道路交通法》（StVG）、2022年的Autonome-Fahrzeuge-Genehmigungs-und-Betriebsverordnung (AFGBV)和修订后的Pflichtversicherungsgesetz。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="德国联邦议院所在地——柏林国会大厦。" loading="lazy" />
+<figcaption>德国联邦议院所在地——柏林国会大厦。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 关键原则包括：
 
 1. **保有人严格责任（Halterhaftung）：** StVG第7条规定车辆保有人对自动驾驶模式期间车辆运行产生的所有损害承担严格责任。
@@ -62,6 +73,11 @@ lastUpdated: "2026-03-11"
 ### 监管工具
 
 欧盟已开发多层AV监管框架：Regulation (EU) 2019/2144（车辆通用安全法规）、AI Act (Regulation (EU) 2024/1689)将AV中使用的AI系统归类为"高风险"、修订后的Product Liability Directive (Directive (EU) 2024/2853)将严格产品责任扩展至软件、以及UNECE Regulation No. 157关于Automated Lane Keeping Systems。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Palais_des_nations.jpg/1280px-Palais_des_nations.jpg" alt="联合国欧洲经济委员会WP.29论坛和《特定常规武器公约》谈判的举办地——日内瓦万国宫。" loading="lazy" />
+<figcaption>联合国欧洲经济委员会WP.29论坛和《特定常规武器公约》谈判的举办地——日内瓦万国宫。<span class="credit">Yann Forget, <a href="https://commons.wikimedia.org/wiki/File:Palais_des_nations.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 比较分析
 

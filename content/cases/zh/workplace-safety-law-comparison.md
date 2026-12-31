@@ -4,7 +4,8 @@ name: "职场安全：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["劳动法", "职业健康", "工业监管"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Construction_worker_CT.jpg/1280px-Construction_worker_CT.jpg"
+imageCredit: "HelenOnline, <a href=\"https://commons.wikimedia.org/wiki/File:Construction_worker_CT.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Occupational_safety_and_health"
 lastUpdated: "2026-03-11"
@@ -63,11 +64,21 @@ lastUpdated: "2026-03-11"
 
 雇佣劳动部通过地区劳动办公室进行职场检查。2023年，检查员进行了超过35,000次检查，发出了约12,000份纠正令。《重大灾害处罚法》下的首次定罪发生在2023年11月，一家物流公司的CEO因工人死亡被判缓刑。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG/1280px-Ministry_of_Employment_%26_Labor_%28South_Korea%29.JPG" alt="韩国雇佣劳动部大楼" loading="lazy" />
+<figcaption>负责检查工作场所、执行《产业安全保健法》和《重大灾害处罚法》的韩国雇佣劳动部。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Ministry_of_Employment_&_Labor_(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 法律框架
 
 1970年《职业安全与健康法》（OSH法），由理查德·尼克松总统于1970年12月29日签署，创建了现代联邦职场安全框架。该法在劳工部内设立了OSHA，在现今的疾病控制与预防中心内设立了国家职业安全与健康研究所（NIOSH），并设立职业安全与健康审查委员会（OSHRC）作为独立的裁决机构。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Nixon_signing_Occupational_Safety_and_Health_Act_of_1970.png" alt="1970年尼克松总统签署《职业安全与健康法》" loading="lazy" />
+<figcaption>1970年12月29日，理查德·尼克松总统签署《职业安全与健康法》，据此在劳工部内设立了OSHA。<span class="credit">U.S. Department of Labor, <a href="https://commons.wikimedia.org/wiki/File:Nixon_signing_Occupational_Safety_and_Health_Act_of_1970.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 一般义务条款
 
@@ -103,6 +114,11 @@ OSH法第18条允许各州管理自己的职业安全计划，前提是它们"�
 ### 局限性和批评
 
 OSHA因人员配备不足而长期受到批评。约1,850名联邦检查员负责约800万个工作场所，据估计，按目前的人员配备水平，OSHA大约每165年才能检查每个工作场所一次。导致死亡的故意违规的刑事处罚最高仅为六个月监禁——属于轻罪——批评人士认为这不足以形成威慑。《保护美国工人法》本将提高刑事处罚至重罪级别，但该法案被多次提出却从未获通过。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Triangle_Shirtwaist_Factory_fire_building.jpg/1280px-Triangle_Shirtwaist_Factory_fire_building.jpg" alt="1911年三角内衣工厂火灾发生地——纽约布朗大楼" loading="lazy" />
+<figcaption>纽约布朗大楼，1911年三角内衣工厂火灾在此造成146名制衣工人死亡，成为美国工作场所安全监管的转折点。<span class="credit">Beyond My Ken, <a href="https://commons.wikimedia.org/wiki/File:Triangle_Shirtwaist_Factory_fire_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 德国
 
@@ -171,6 +187,11 @@ Berufsgenossenschaften（雇主责任保险协会）按行业组织，履行双�
 ### 欧洲人权法院
 
 欧洲人权法院主要通过第2条（生命权）的积极义务来处理职场安全问题。在Öneryıldız v. Turkey（申请号48939/99，2004年11月30日大审判庭判决）案中，法院认为，国家未能在导致爆炸并造成39名居民死亡的甲烷气体垃圾场执行安全规定，违反了第2条和第13条。该判决确立各国必须建立适当的立法和行政框架，以阻止对生命权的威胁，包括工业危害。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡欧洲人权法院大楼" loading="lazy" />
+<figcaption>欧洲人权法院，曾如在Öneryıldız诉土耳其案中那样，从第2条生命权中引申出工作场所安全义务。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

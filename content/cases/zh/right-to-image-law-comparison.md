@@ -4,7 +4,8 @@ name: "肖像权：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "隐私法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bratislava_Bronze_Paparazzo.jpg/1280px-Bratislava_Bronze_Paparazzo.jpg"
+imageCredit: "photo by Benmil222, <a href=\"https://commons.wikimedia.org/wiki/File:Bratislava_Bronze_Paparazzo.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Personality_rights"
 lastUpdated: "2026-03-16"
@@ -52,6 +53,11 @@ lastUpdated: "2026-03-16"
 - **首尔中央地方法院2019GaHap527399号判决（2020年）：** 判决化妆品公司未经授权使用名人肖像进行广告须赔偿3000万韩元，同时适用人格权理论和《不正当竞争防止法》。
 - **"Burning Sun"和隐藏摄像头案件（2019年）：** 对与"Burning Sun"夜店丑闻相关的非经同意私密图像传播者的刑事起诉导致《性暴力犯罪处罚特例法》第14条的执法力度加强，并引发了关于数字时代肖像权的公共辩论。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔的韩国大法院。" loading="lazy" />
+<figcaption>位于首尔的韩国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 宪法和普通法框架
@@ -76,6 +82,11 @@ lastUpdated: "2026-03-16"
 - **California Anti-Paparazzi Act (Cal. Civ. Code § 1708.8, 1998年，2005年和2009年修订)：** 对任何人通过侵入或使用视觉或听觉增强设备拍摄他人"个人或家庭活动"中的图像创设了诉因。初次违规可获三倍赔偿；返还由该图像获得的利润。
 - **California AB 2306（无人机反狗仔队法，2014年）：** 将§ 1708.8扩展至无人机拍摄的图像。
 - **Galella v. Onassis, 487 F.2d 986 (2d Cir. 1973)：** 基础性狗仔队案件。第二巡回法院维持了禁令，要求摄影师Ron Galella与Jacqueline Kennedy Onassis保持至少25英尺距离，与她的子女保持30英尺距离，认定其激进追踪行为构成侵扰隐居的侵权行为。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Paparazzi_La_Dolce_Vita.jpg" alt="“狗仔队”一词诞生时代罗马威尼托街上的摄影师。" loading="lazy" />
+<figcaption>“狗仔队”一词诞生时代罗马威尼托街上的摄影师。<span class="credit">Federico Fellini, <a href="https://commons.wikimedia.org/wiki/File:Paparazzi_La_Dolce_Vita.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 重要案例
 
@@ -112,6 +123,11 @@ lastUpdated: "2026-03-16"
 - **联邦最高法院VI ZR 7/17号判决（2018年4月10日）：** 涉及警察行动图像的发布，认为即使执法人员也享有肖像权，须与公众的知情利益进行平衡。
 - **联邦宪法法院1 BvR 1602/07号判决（2008年2月26日，"Esra"）：** 虽主要涉及文学自由案件，但宪法法院审理了人格权（包括肖像/面貌）与艺术自由的交叉问题，确立即使以真实人物为原型的虚构描写如可识别，也可能侵犯人格权。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="位于卡尔斯鲁厄的德国联邦最高法院（Bundesgerichtshof）。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院（Bundesgerichtshof）。<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院/欧盟框架
 
 ### 公约条款
@@ -126,6 +142,11 @@ lastUpdated: "2026-03-16"
 - **Von Hannover v. Germany (No. 1) (欧洲人权法院, 2004年, App. No. 59320/00)：** 摩纳哥卡罗琳公主对在各种私人场合（骑马、购物、用餐、滑雪）拍摄的狗仔队照片的发布提出质疑。法院认定违反第8条，认为德国未能充分保护她的私人生活受尊重的权利。法院确立，决定性因素是已发布的照片是否有助于公众利益相关的辩论，而不仅仅满足公众的好奇心。法院否定了德国法院对"绝对"和"相对"当代历史人物的区分，认为不足以保护第8条权利。
 - **Von Hannover v. Germany (No. 2) (欧洲人权法院大审庭, 2012年, App. No. 40660/08和60641/08)：** 大审庭细化了在肖像权案件中平衡第8条和第10条的标准，确立了六项考量因素：（1）对公众利益相关辩论的贡献；（2）当事人的知名度及报道主题；（3）当事人的此前行为（是否主动寻求公众关注）；（4）出版物的内容、形式和后果；（5）照片拍摄的情况（同意、偷拍、骚扰）；（6）所施加制裁的严重程度。适用这些标准，法院未认定违反，认为德国法院在涉及卡罗琳公主和恩斯特·奥古斯特亲王度假照片（附有关于雷尼尔亲王健康状况的文章发布）方面正确平衡了竞争性权利。
 - **Von Hannover v. Germany (No. 3) (欧洲人权法院, 2013年, App. No. 8772/10)：** 法院再次未认定违反，认为德国法院在允许发布卡罗琳公主度假照片方面正确适用了Von Hannover标准，因为照片附随了一篇讨论名人出租度假屋趋势的文章。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Princess_Caroline.jpg" alt="冯·汉诺威案申请人汉诺威王妃卡罗琳。" loading="lazy" />
+<figcaption>冯·汉诺威案申请人汉诺威王妃卡罗琳。<span class="credit">simone.brunozzi; derivative work: Surtsicna, <a href="https://commons.wikimedia.org/wiki/File:Princess_Caroline.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### GDPR与肖像权
 

@@ -4,7 +4,8 @@ name: "불가항력: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["계약법", "국제 무역", "민법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Oroton_Store_Temporarily_Closed_sign_during_the_COVID-19_pandemic_in_Indooroopilly_Shopping_Centre%2C_Australia%2C_March_2020.jpg/1280px-Oroton_Store_Temporarily_Closed_sign_during_the_COVID-19_pandemic_in_Indooroopilly_Shopping_Centre%2C_Australia%2C_March_2020.jpg"
+imageCredit: "Kgbo, <a href=\"https://commons.wikimedia.org/wiki/File:Oroton_Store_Temporarily_Closed_sign_during_the_COVID-19_pandemic_in_Indooroopilly_Shopping_Centre,_Australia,_March_2020.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Force_majeure"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 ### 코로나19 판례법
 
 코로나19 팬데믹은 한국의 불가항력 법리를 광범위하게 시험했다. 서울중앙지방법원 및 기타 하급 법원은 상업용 임대차 분쟁, 행사 취소 및 공급 계약 불이행과 관련된 다수의 사건을 평가했다. 여러 주요 결정에서 법원은 정부의 사회적 거리두기 명령 및 의무적 영업 폐쇄 지시가 민법 제628조(사용의 일부 불능에 대한 차임 감액)에 따른 불가항력 또는 이에 준하는 차임 감액 사유에 해당한다고 판시했다. 국회 또한 팬데믹 기간 동안 차임 감액 중재 및 임대인-임차인 분쟁 해결을 위한 한시적 법률을 제정했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="서울 서초동의 대법원 청사" loading="lazy" />
+<figcaption>서울 서초동의 대법원 청사<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 상업적 관행
 
@@ -96,6 +102,11 @@ lastUpdated: "2026-03-11"
 ### 코로나19 적용
 
 독일 법원은 팬데믹 관련 분쟁에 제313조 BGB를 광범위하게 적용했다. 연방대법원(Bundesgerichtshof)은 2022년 1월 12일 획기적 판결(XII ZR 8/21)에서, 코로나19 팬데믹 기간 동안의 정부 명령에 의한 영업 폐쇄가 상업용 임대차 계약의 거래기초의 교란에 해당하여, 임차인이 제313조 BGB에 따른 차임 조정을 청구할 수 있다고 판시했다. 법원은 영업 중단의 정도, 임차인의 정부 재정 지원 활용 여부, 폐쇄 명령에 기인하는 실제 수입 손실에 대한 사안별 평가를 요구하는 틀을 확립했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="카를스루에의 독일 연방대법원(BGH)" loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(BGH)<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 특별법상 불가항력(Höhere Gewalt)
 

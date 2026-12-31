@@ -4,7 +4,8 @@ name: "妨害法：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["侵权法", "财产法", "环境法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Smoke_rising_from_a_factory_chimney.jpg/1280px-Smoke_rising_from_a_factory_chimney.jpg"
+imageCredit: "Shixart1985, <a href=\"https://commons.wikimedia.org/wiki/File:Smoke_rising_from_a_factory_chimney.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nuisance"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ lastUpdated: "2026-03-11"
 
 **首尔-釜山高速公路噪音案：** 法院命令韩国高速公路公司安装隔音屏障，并向高速公路沿线白天暴露于超过65 dB(A)噪音的住户支付赔偿。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/T%27way_Air_HL8306_22.07.2018._Gimpo_International_Airport%2C_Seoul._A_Boeing_737-800.jpg/1280px-T%27way_Air_HL8306_22.07.2018._Gimpo_International_Airport%2C_Seoul._A_Boeing_737-800.jpg" alt="金浦国际机场的飞机" loading="lazy" />
+<figcaption>首尔金浦国际机场。韩国大法院于2015年认定，机场周边超过75 WECPNL的飞机噪声超出了忍受限度。<span class="credit">Howard Pulling, <a href="https://commons.wikimedia.org/wiki/File:T%27way_Air_HL8306_22.07.2018._Gimpo_International_Airport,_Seoul._A_Boeing_737-800.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 法律框架
@@ -71,6 +77,11 @@ lastUpdated: "2026-03-11"
 私人妨害要求证明对原告土地使用和享用的实质性和不合理干扰。Restatement (Second) of Torts第822条规定，如果（a）危害的严重性超过行为人行为的效用，或（b）行为造成的危害是严重的且赔偿该危害的经济负担不会使行为的继续变得不可行，则侵入为不合理。
 
 **Boomer v. Atlantic Cement Co., 26 N.Y.2d 219 (1970)：** 纽约上诉法院尽管认定存在妨害，但允许水泥厂继续运营，条件是向受影响的土地所有者支付永久性损害赔偿。该判决将经济平衡引入妨害禁令分析，成为法律经济学学术研究的基础性案例。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Exshaw_Cement_Plant.jpg/1280px-Exshaw_Cement_Plant.jpg" alt="带烟囱的水泥厂" loading="lazy" />
+<figcaption>水泥厂。在 Boomer v. Atlantic Cement Co.（1970年）一案中，法院允许水泥厂在向邻居支付永久性损害赔偿的条件下继续运营。<span class="credit">The Cosmonaut, <a href="https://commons.wikimedia.org/wiki/File:Exshaw_Cement_Plant.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en">CC BY-SA 2.5 ca</a></span></figcaption>
+</figure>
 
 ### 公共妨害
 
@@ -87,6 +98,11 @@ lastUpdated: "2026-03-11"
 ### 主动接近妨害源
 
 "主动接近妨害源"抗辩——主张原告自愿搬到现有妨害源附近——在部分法域获得承认，但不是绝对抗辩。在Spur Industries, Inc. v. Del E. Webb Development Co., 108 Ariz. 178 (1972)案中，亚利桑那州最高法院作出了新颖的"补偿性禁令"，命令饲养场搬迁，但要求开发商赔偿饲养场合理的搬迁费用。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Sun_City%2C_Arizona_%28101300784%29.jpg/1280px-Sun_City%2C_Arizona_%28101300784%29.jpg" alt="亚利桑那州太阳城鸟瞰" loading="lazy" />
+<figcaption>亚利桑那州太阳城。在 Spur Industries v. Del E. Webb（1972年）一案中，向养牛场方向扩张的开发商须承担养牛场的搬迁费用。<span class="credit">Ken Lund from Reno, Nevada, USA, <a href="https://commons.wikimedia.org/wiki/File:Sun_City,_Arizona_(101300784).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## 德国
 
@@ -121,6 +137,11 @@ TA Lärm（Technische Anleitung zum Schutz gegen Lärm）最近一次更新于20
 
 在全球最具重要性的气候责任案件之一中，秘鲁农民Saul Luciano Lliuya于2015年在埃森地区法院对RWE AG提起诉讼，主张RWE的温室气体排放导致冰川消融威胁其住所。哈姆高等地区法院于2017年11月裁定该索赔原则上可受理，命令进入RWE排放与冰川威胁之间因果关系的证据调查阶段。该案仍在审理中，可能根据BGB第1004条（排除和禁令请求权）结合第906条确立基于妨害的气候责任先例。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Sa%C3%BAl_Luciano_Lliuya_en_Essen%2C_2016.jpg" alt="2016年在埃森的萨乌尔·卢西亚诺·柳亚" loading="lazy" />
+<figcaption>2016年对RWE提起气候诉讼期间，在德国埃森的秘鲁农民兼高山向导萨乌尔·卢西亚诺·柳亚。<span class="credit">Alexander Luna, <a href="https://commons.wikimedia.org/wiki/File:Sa%C3%BAl_Luciano_Lliuya_en_Essen,_2016.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 救济措施
 
 德国法下妨害的主要救济措施是BGB第1004条（Beseitigungs- und Unterlassungsanspruch）下的禁令请求权，允许受影响的土地所有者要求停止和防止干扰。当排放因源于当地惯常使用而须被容忍时，可根据第906(2)条第2句获得补偿。
@@ -136,6 +157,16 @@ TA Lärm（Technische Anleitung zum Schutz gegen Lärm）最近一次更新于20
 **Fadeyeva v. Russia（Application No. 55723/00，2005年6月9日判决）：** 法院认定俄罗斯违反第8条，因其未能将申请人从切列波维茨钢铁厂周围的"卫生安全区"迁出，尽管污染水平超过了国家健康标准。法院认定国家有积极义务防止工业污染达到严重危害健康和福祉的水平。
 
 **Klimaseniorinnen v. Switzerland（Application No. 53600/20，大审判庭2024年4月9日判决）：** 在一项里程碑式的气候判决中，大审判庭认定瑞士违反第8条，因其未能采取充分措施应对气候变化。法院认定第8条包含个人获得国家当局有效保护以免受气候变化对其生活、健康、福祉和生活质量严重不利影响的权利。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡欧洲人权法院人权大楼" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Lorca_Colegiata_de_San_Patricio_and_panorama_of_Lorca_from_Iglesia_de_Santa_Maria_1.jpg/1280px-Lorca_Colegiata_de_San_Patricio_and_panorama_of_Lorca_from_Iglesia_de_Santa_Maria_1.jpg" alt="西班牙洛尔卡风貌" loading="lazy" />
+<figcaption>因废物处理厂排放烟雾异味而引发 López Ostra v. Spain（1994年）一案的西班牙洛尔卡。<span class="credit">Ymblanter, <a href="https://commons.wikimedia.org/wiki/File:Lorca_Colegiata_de_San_Patricio_and_panorama_of_Lorca_from_Iglesia_de_Santa_Maria_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧盟环境噪音指令
 

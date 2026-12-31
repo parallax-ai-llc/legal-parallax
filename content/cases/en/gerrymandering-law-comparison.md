@@ -4,7 +4,8 @@ name: "Gerrymandering: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Election Law", "Constitutional Law", "Democratic Theory"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/The_Gerry-Mander_Edit.png/1280px-The_Gerry-Mander_Edit.png"
+imageCredit: "Elkanah Tisdale (1771-1835), <a href=\"https://commons.wikimedia.org/wiki/File:The_Gerry-Mander_Edit.png\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gerrymandering"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ Established under Article 24 of the Public Official Election Act, the Committee 
 
 **Decision 95HunMa224 (1995):** The Court first addressed malapportionment, finding a violation of electoral equality where the population ratio between the largest and smallest constituencies exceeded 4:1.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="The Constitutional Court of Korea, which has progressively tightened the permitted population deviation between electoral districts." loading="lazy" />
+<figcaption>The Constitutional Court of Korea, which has progressively tightened the permitted population deviation between electoral districts.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **Decision 2001HunMa560 (2001):** The Court established a maximum permissible population deviation of 3:1 (later tightened), requiring redistricting to achieve greater equality.
 
 **Decision 2012HunMa192 (2014):** The landmark decision tightened the maximum permissible population deviation to 2:1 (each constituency must be within 33.3 percent of the national average constituency population). This decision required significant redistricting and eliminated several severely malapportioned rural constituencies.
@@ -74,6 +80,11 @@ South Korea's population concentration in the Seoul Capital Area (approximately 
 
 The United States has the most extensive and contested redistricting landscape of any democracy.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Elbridge-gerry-painting.jpg/960px-Elbridge-gerry-painting.jpg" alt="Elbridge Gerry, the Massachusetts governor whose 1812 redistricting gave &quot;gerrymandering&quot; its name." loading="lazy" />
+<figcaption>Elbridge Gerry, the Massachusetts governor whose 1812 redistricting gave &quot;gerrymandering&quot; its name.<span class="credit">James Bogle, <a href="https://commons.wikimedia.org/wiki/File:Elbridge-gerry-painting.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Constitutional Framework:**
 - Article I, Section 2: House members apportioned among states based on population (decennial census)
 - Article I, Section 4 (Elections Clause): "The Times, Places and Manner of holding Elections for Senators and Representatives, shall be prescribed in each State by the Legislature thereof; but the Congress may at any time by Law make or alter such Regulations"
@@ -82,6 +93,11 @@ The United States has the most extensive and contested redistricting landscape o
 ### Supreme Court Jurisprudence
 
 **Baker v. Carr, 369 U.S. 186 (1962):** Malapportionment claims are justiciable under the Equal Protection Clause, overruling the political question doctrine's previous application.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court, which held partisan gerrymandering claims non-justiciable in Rucho v. Common Cause (2019)." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which held partisan gerrymandering claims non-justiciable in Rucho v. Common Cause (2019).<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Reynolds v. Sims, 377 U.S. 533 (1964):** "One person, one vote" -- both chambers of a state legislature must be apportioned on the basis of population.
 
@@ -144,6 +160,11 @@ The proportional compensation mechanism of Germany's MMP system serves as an inh
 - Even if constituency boundaries are drawn to favor one party, total Bundestag seats are allocated proportionally
 - Overhang seats (Überhangmandate) -- where a party wins more constituency seats than its proportional share entitles -- are now fully compensated through additional leveling seats (Ausgleichsmandate) since the 2013 reform
 - The 2023 reform (effective for the 2025 election) eliminated overhang and leveling seats entirely, capping the Bundestag at 630 seats and eliminating constituency-based distortions through a "second vote coverage" requirement
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="The Reichstag building in Berlin, seat of the Bundestag, whose seats are allocated proportionally under mixed-member proportional representation." loading="lazy" />
+<figcaption>The Reichstag building in Berlin, seat of the Bundestag, whose seats are allocated proportionally under mixed-member proportional representation.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **BVerfGE 130, 212 (2012, Negative Voting Weight):** The Court struck down the then-existing electoral law for creating negative voting weight (negatives Stimmgewicht), where a party gaining more votes in one Land could paradoxically lose seats nationally. The Court required that the electoral system produce results consistent with proportional representation principles.
 

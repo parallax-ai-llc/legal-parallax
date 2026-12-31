@@ -4,7 +4,8 @@ name: "Income Tax: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Tax Law", "Fiscal Policy", "Revenue Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Form_1040%2C_1941.jpg/1280px-Form_1040%2C_1941.jpg"
+imageCredit: "U.S. Internal Revenue Service, <a href=\"https://commons.wikimedia.org/wiki/File:Form_1040,_1941.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Income_tax"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Income tax -- a direct tax levied on the earnings of individuals and, in some sy
 ### Legal Framework
 
 South Korea's income tax system is governed primarily by the Income Tax Act (소득세법, Act No. 14389), which has been amended numerous times since its original enactment in 1949. The Act classifies income into eight categories: global income (종합소득) encompassing interest, dividends, business, employment, pension, and other income; retirement income (퇴직소득); and capital gains income (양도소득). The Framework Act on National Taxes (국세기본법) provides general procedural and administrative rules applicable to all national taxes including income tax.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service%28NTS%29.jpg/1280px-South_Korea_National_Tax_Service%28NTS%29.jpg" alt="National Tax Service of Korea" loading="lazy" />
+<figcaption>The National Tax Service (국세청), which administers income tax under the Income Tax Act in South Korea.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Progressive Rate Structure
 
@@ -61,6 +67,11 @@ The 2023 tax reform increased the lowest bracket threshold from 12 million KRW t
 ### Legal Framework
 
 The United States federal income tax is authorized by the Sixteenth Amendment to the Constitution, ratified on February 3, 1913, which states: "The Congress shall have power to lay and collect taxes on incomes, from whatever source derived, without apportionment among the several States." The Internal Revenue Code of 1986 (26 U.S.C.), as continuously amended, provides the statutory basis, administered by the Internal Revenue Service (IRS) within the Department of the Treasury.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Internal_Revenue_Service_Building.jpg" alt="Internal Revenue Service Building in Washington, D.C." loading="lazy" />
+<figcaption>The Internal Revenue Service headquarters in Washington, D.C., which administers the federal income tax under the Internal Revenue Code.<span class="credit">Wallstreethotrod at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Internal_Revenue_Service_Building.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Federal Rate Structure (Tax Cuts and Jobs Act of 2017)
 
@@ -96,6 +107,11 @@ Forty-three states and the District of Columbia impose state income taxes. Nine 
 
 Germany levies income tax under the Einkommensteuergesetz (EStG), which applies to individuals (natürliche Personen) who are either resident (unbeschränkt steuerpflichtig) or have German-source income (beschränkt steuerpflichtig). The Act distinguishes seven categories of income (Einkunftsarten): income from agriculture and forestry (Land- und Forstwirtschaft), income from trade or business (Gewerbebetrieb), income from independent personal services (selbständige Arbeit), income from employment (nichtselbständige Arbeit), income from capital assets (Kapitalvermögen), income from rents and royalties (Vermietung und Verpachtung), and other income (sonstige Einkünfte).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Bundesfinanzhof_M%C3%BCnchen_2.jpg/1280px-Bundesfinanzhof_M%C3%BCnchen_2.jpg" alt="Bundesfinanzhof in Munich" loading="lazy" />
+<figcaption>The Bundesfinanzhof in Munich, Germany's highest court for tax matters.<span class="credit">Ricardalovesmonuments, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_M%C3%BCnchen_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Rate Structure
 
 Germany employs a unique progressive rate formula rather than discrete brackets. The rate begins at 14 percent (Eingangssteuersatz) for taxable income above the basic personal allowance (Grundfreibetrag) of EUR 11,604 (2024) and increases linearly through two zones to reach the top rate of 42 percent at approximately EUR 66,761. A surcharge rate of 45 percent (Reichensteuersatz or "rich tax") applies to taxable income exceeding EUR 277,826. The Solidaritätszuschlag (solidarity surcharge) of 5.5 percent of the income tax liability was effectively abolished for approximately 90 percent of taxpayers from January 1, 2021, but continues to apply to higher earners.
@@ -108,6 +124,11 @@ Germany allows married couples and registered life partners to elect joint taxat
 
 Employed individuals have income tax withheld at source through the Lohnsteuer system. Employees are assigned to one of six tax classes (Steuerklassen I-VI) based on marital status and other factors. The employer withholds Lohnsteuer based on published tables and remits it to the tax office (Finanzamt). The Lohnsteuer is not a separate tax but rather a prepayment of the annual income tax liability.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Bamberg_Finanzamt_9151752.jpg/1280px-Bamberg_Finanzamt_9151752.jpg" alt="Finanzamt (tax office) in Bamberg" loading="lazy" />
+<figcaption>A local Finanzamt in Bamberg; German tax offices assess income tax, while employers withhold Lohnsteuer at source.<span class="credit">Ermell, <a href="https://commons.wikimedia.org/wiki/File:Bamberg_Finanzamt_9151752.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### EU Framework for Direct Taxation
@@ -115,6 +136,11 @@ Employed individuals have income tax withheld at source through the Lohnsteuer s
 While direct taxation remains primarily within member state sovereignty under the principle of subsidiarity, the EU exerts significant influence through several mechanisms:
 
 **Free Movement Constraints:** The CJEU has developed extensive case law limiting member state income tax provisions that impede the four fundamental freedoms. In Schumacker (C-279/93, 1995), the Court held that Germany violated free movement of workers by denying a Belgian resident working in Germany the personal allowances available to German residents, where substantially all of the taxpayer's income was earned in Germany.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Court of Justice of the European Union in Luxembourg" loading="lazy" />
+<figcaption>The Court of Justice of the European Union, whose case law on the fundamental freedoms constrains member states' direct taxation.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Anti-Tax Avoidance Directive (ATAD I) -- Directive 2016/1164:** Adopted on July 12, 2016, ATAD I requires member states to implement five anti-avoidance measures: interest limitation rules, exit taxation, a general anti-abuse rule (GAAR), controlled foreign company (CFC) rules, and rules addressing hybrid mismatches.
 

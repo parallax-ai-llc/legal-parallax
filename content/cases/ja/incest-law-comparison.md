@@ -4,7 +4,8 @@ name: "近親相姦法：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "家族法", "性犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG"
+imageCredit: "Guido Radig at German Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legality_of_incest"
 lastUpdated: "2026-03-11"
@@ -49,6 +50,11 @@ lastUpdated: "2026-03-11"
 **族外婚と同姓同本禁婚制度：** 2005年まで、民法第809条(1)は同じ姓氏および本貫を共有する者の間の婚姻を禁止していた（동성동본 금혼、dongseonggonbon geumhon）。この規則は儒教的な父系親族の原則に由来していた。この禁止は西洋の近親相姦法よりも実効的に広範であり、多くの世代を隔てた者であっても共通の父系祖先を共有する遠い親族間の婚姻を妨げていた。
 
 **憲法裁判所決定 97헌가12（1997年）：** 裁判所は同姓同本婚の禁止が婚姻の権利および平等権に違反するとして違憲と判断した。この規定は2005年の改正により正式に廃止された。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/South_Korean_Constitutional_Court_building.jpg/500px-South_Korean_Constitutional_Court_building.jpg" alt="韓国憲法裁判所" loading="lazy" />
+<figcaption>1997年に同姓同本禁婚規定を違憲と判断した韓国憲法裁判所。<span class="credit">Wndeowjdqh, <a href="https://commons.wikimedia.org/wiki/File:South_Korean_Constitutional_Court_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 執行
 
@@ -149,6 +155,11 @@ lastUpdated: "2026-03-11"
 - この分野では欧州のコンセンサスが欠如していることを考慮すると、各国は広い裁量の余地を享受する――一部の加盟国が合意に基づく成人近親相姦を非犯罪化している（フランス、ベルギー、オランダ、スペイン、トルコ）一方、他の多くの加盟国は刑事的禁止を維持している
 - ドイツの立法府は家族構造の保護、遺伝的害の防止、および家族内の権力関係における搾取からの保護を考慮することが認められた
 - **結論：** 第8条の違反なし。合意に基づく成人近親相姦の犯罪化はドイツの裁量の余地の範囲内にある。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Strasbourg-_European_Court_of_Human_Rights.jpg/1280px-Strasbourg-_European_Court_of_Human_Rights.jpg" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>Stübing v. Germany（2012年）でドイツのきょうだい間近親相姦処罰は第8条違反ではないと判断した欧州人権裁判所。<span class="credit">CherryX, <a href="https://commons.wikimedia.org/wiki/File:Strasbourg-_European_Court_of_Human_Rights.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 欧州の状況
 

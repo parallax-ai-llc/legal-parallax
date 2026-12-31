@@ -4,7 +4,8 @@ name: "Wire Fraud: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Financial Crime", "Communications Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Bitcoin_on_Laptop_Keyboard.jpg/1280px-Bitcoin_on_Laptop_Keyboard.jpg"
+imageCredit: "Satheesh Sankaran, <a href=\"https://commons.wikimedia.org/wiki/File:Bitcoin_on_Laptop_Keyboard.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mail_and_wire_fraud"
 lastUpdated: "2026-03-11"
@@ -58,11 +59,21 @@ The prosecution service has adopted an aggressive enforcement posture:
 - In March 2025, the Supreme Court of Korea upheld a 23-year prison sentence against a voice phishing conspirator who used drugged beverages and extortion threats in a scheme targeting teenagers and their parents.
 - The Telecommunications Business Act (전기통신사업법) criminalizes the use of altered caller ID and spoofed phone numbers, which are key tools in voice phishing schemes.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Voice_Phishing_Caution_Sticker_20200215_141527.jpg/1280px-Voice_Phishing_Caution_Sticker_20200215_141527.jpg" alt="Voice phishing warning sticker by the Seoul police" loading="lazy" />
+<figcaption>A Seoul police sticker warning against voice phishing (보이스피싱), the telephone fraud that drives much of South Korea’s electronic fraud caseload.<span class="credit">H. Y. Shin 000, <a href="https://commons.wikimedia.org/wiki/File:Voice_Phishing_Caution_Sticker_20200215_141527.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### Landmark Cases
 
 **Supreme Court Decision on Voice Phishing Extortion (2025):** The Supreme Court upheld a 23-year sentence against Lee, a 28-year-old who conspired with a Chinese voice phishing gang. Lee convinced students to consume beverages laced with methamphetamine, then extorted their parents by threatening to report the drug use to police. The scheme targeted 13 teenagers and 6 parents. This decision signaled the judiciary's willingness to treat organized voice phishing as severely as violent crime.
 
 **Woori Bank Embezzlement Case (2025):** The Supreme Court finalized criminal sentences in a 70 billion won ($53 million) embezzlement case involving Woori Bank employees who exploited internal banking systems for unauthorized transfers -- a case prosecuted under both Article 347-2 (computer fraud) and the Act on Aggravated Punishment of Specific Economic Crimes.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea in Seoul" loading="lazy" />
+<figcaption>The Supreme Court of Korea, which in 2025 upheld a 23-year sentence in a voice phishing extortion case.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## United States
 
@@ -103,6 +114,11 @@ Notably, the scheme need not succeed, and the government need not prove actual f
 **Ciminelli v. United States, 598 U.S. 306 (2023):** The Supreme Court unanimously rejected the "right to control" theory of wire fraud, holding that section 1343 criminalizes only schemes to deprive people of traditional property interests, not intangible rights such as the right to control the use of one's assets.
 
 **Kousisis v. United States (2025):** The Supreme Court held that a defendant who intentionally lies to induce a victim into a transaction that will cost money or property violates the wire fraud statute, affirming the government's "fraudulent inducement" theory as consistent with the text of section 1343.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/George_Washington_Bridge_001.JPG/1280px-George_Washington_Bridge_001.JPG" alt="George Washington Bridge over the Hudson River" loading="lazy" />
+<figcaption>The George Washington Bridge, whose 2013 lane closures led to the “Bridgegate” prosecutions; the Supreme Court reversed the wire fraud convictions in Kelly v. United States (2020).<span class="credit">Gryffindor, <a href="https://commons.wikimedia.org/wiki/File:George_Washington_Bridge_001.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Wire Fraud as a Predicate Offense
 
@@ -159,6 +175,11 @@ German computer fraud law differs from U.S. wire fraud in several fundamental re
 **BGH Decision, 4 StR 194/16 (2016):** The Federal Court of Justice (Bundesgerichtshof) addressed the scope of "unauthorized use of data" under Section 263a, holding that the unauthorized use of payment card data in online transactions constitutes computer fraud even where no physical card is presented and no point-of-sale terminal is manipulated.
 
 **LG Duisburg, 33 KLs - 111 Js 32/16 (2017):** The Duisburg Regional Court applied Section 263a in a case involving manipulation of computer programs to generate unauthorized financial transactions, reinforcing the statute's applicability to sophisticated technical manipulation beyond simple data input fraud.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="Federal Court of Justice (Bundesgerichtshof) in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Court of Justice (BGH) in Karlsruhe, which has defined the “unauthorized use of data” element of computer fraud under Section 263a StGB.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Relationship to EU Law
 
@@ -218,6 +239,11 @@ Cross-border enforcement of wire-type fraud within the EU is facilitated by:
 - **Eurojust:** The EU Agency for Criminal Justice Cooperation coordinates joint investigations and prosecutions of cross-border fraud, including cases involving electronic communications.
 - **Europol's European Cybercrime Centre (EC3):** Provides operational support, strategic analysis, and coordination for member state investigations into cyber-enabled fraud.
 - **European Arrest Warrant (EAW):** Enables expedited extradition between EU member states for fraud offenses, eliminating the double criminality requirement for offenses carrying a maximum penalty of at least 3 years.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Europol_building%2C_The_Hague%2C_the_Netherlands_-_002.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_002.jpg" alt="Europol headquarters in The Hague" loading="lazy" />
+<figcaption>Europol headquarters in The Hague, home of the European Cybercrime Centre (EC3), which supports cross-border fraud investigations.<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

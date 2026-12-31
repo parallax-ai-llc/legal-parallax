@@ -4,7 +4,8 @@ name: "Hate Crimes: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Civil Rights", "Discrimination Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg/1280px-Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg"
+imageCredit: "Nize Nicolai Schäfer, <a href=\"https://commons.wikimedia.org/wiki/File:Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Hate_crime"
 lastUpdated: "2026-03-11"
@@ -127,6 +128,11 @@ Notable gaps: Wyoming, South Carolina, and Arkansas historically have lacked com
 
 **United States v. Cannon (2011):** One of the first successful prosecutions under the Matthew Shepard Act. Defendants were convicted for assaulting a man in Kentucky because of his sexual orientation, resulting in federal prison sentences.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court Building, where Wisconsin v. Mitchell (1993) upheld sentence enhancements for bias-motivated crimes." loading="lazy" />
+<figcaption>The U.S. Supreme Court Building, where Wisconsin v. Mitchell (1993) upheld sentence enhancements for bias-motivated crimes.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Hate Crime Statistics
 
 The FBI's Hate Crime Statistics program, operated under the UCR system, reports annually on bias-motivated criminal incidents. The reporting system now encompasses six categories of bias motivation and 34 specific types of bias. Consistent underreporting remains a significant methodological concern; the Bureau of Justice Statistics estimates that the actual number of hate crimes substantially exceeds reported figures, as many victims do not report to law enforcement and many law enforcement agencies do not participate fully in the reporting program.
@@ -180,6 +186,11 @@ The NetzDG has been partially superseded by the EU Digital Services Act (Regulat
 
 **Federal Constitutional Court — BVerfG, 1 BvR 673/18 (2018):** The Bundesverfassungsgericht dismissed a constitutional complaint against a conviction for Holocaust denial, affirming that § 130(3) does not violate Article 5 (freedom of expression) of the Basic Law. The Court held that Holocaust denial is not protected expression because it constitutes a factual assertion that has been conclusively disproven and whose propagation inherently assaults the dignity of victims.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="The Federal Constitutional Court in Karlsruhe, which in 2018 upheld the criminal ban on Holocaust denial." loading="lazy" />
+<figcaption>The Federal Constitutional Court in Karlsruhe, which in 2018 upheld the criminal ban on Holocaust denial.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Enforcement Statistics
 
 In 2024, German authorities documented 5,097 cases of Volksverhetzung, comprising approximately 10.84% of all politically motivated crimes (politisch motivierte Kriminalität, PMK). The Federal Criminal Police Office (Bundeskriminalamt, BKA) classifies most Volksverhetzung offenses under right-wing extremism. Enforcement has intensified since the 2010s, driven by rising online hate speech, the migration crisis of 2015–2016, and increasing antisemitic incidents following the October 7, 2023 Hamas attack on Israel.
@@ -209,6 +220,11 @@ The European Convention on Human Rights (ECHR) does not contain a standalone hat
 **Lehideux and Isorni v. France, App. No. 24662/94 (1998):** The Grand Chamber established the principle that denial or revision of "clearly established historical facts — such as the Holocaust" is removed from Article 10 protection by Article 17. The Court distinguished this case, finding a violation of Article 10 because the applicants' publication, while presenting a favorable view of Marshal Pétain, did not deny or revise Holocaust facts.
 
 **Identoba and Others v. Georgia, App. No. 73235/12 (2015):** The Court held that Georgia violated Articles 3 (prohibition of torture and inhuman treatment), 8 (right to respect for private life), and 14 (non-discrimination) by failing to protect LGBTQ+ demonstrators from violent attacks during the International Day Against Homophobia. This case established the positive obligation of states to investigate and prosecute bias-motivated violence.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="The main courtroom of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The main courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU Framework Decision 2008/913/JHA
 
@@ -242,6 +258,11 @@ The European Commission, as announced by President Ursula von der Leyen in her 2
 ### Digital Services Act (Regulation 2022/2065)
 
 The EU Digital Services Act, which took full effect on February 17, 2024, establishes a comprehensive framework for content moderation by online platforms, including obligations related to hate speech. Very Large Online Platforms (VLOPs) and Very Large Online Search Engines (VLOSEs) must conduct systemic risk assessments, including risks related to the dissemination of illegal content such as hate speech, and adopt proportionate mitigation measures.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="The European Parliament's hemicycle in Strasbourg, where the Digital Services Act was adopted in 2022." loading="lazy" />
+<figcaption>The European Parliament's hemicycle in Strasbourg, where the Digital Services Act was adopted in 2022.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

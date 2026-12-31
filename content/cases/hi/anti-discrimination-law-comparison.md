@@ -4,7 +4,8 @@ name: "भेदभाव-विरोधी कानून: एक अंत�
 date: "2026-03-11"
 nationality: "तुलनात्मक"
 occupation: ["संवैधानिक कानून", "मानवाधिकार", "रोजगार कानून"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg/1280px-Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg"
+imageCredit: "Cecil Stoughton, White House Press Office (WHPO), <a href=\"https://commons.wikimedia.org/wiki/File:Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anti-discrimination_law"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### कानूनी ढांचा
 
 संविधान की धारा 11 प्रावधान करती है: "(1) सभी नागरिक कानून के समक्ष समान होंगे, और लिंग, धर्म या सामाजिक स्थिति के आधार पर राजनीतिक, आर्थिक, सामाजिक या सांस्कृतिक जीवन में कोई भेदभाव नहीं होगा। (2) किसी भी विशेषाधिकार प्राप्त जाति को मान्यता नहीं दी जाएगी या किसी भी रूप में स्थापित नहीं किया जाएगा।"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/National_Human_Rights_Commission_of_Korea.jpg/1280px-National_Human_Rights_Commission_of_Korea.jpg" alt="सियोल में कोरिया के राष्ट्रीय मानवाधिकार आयोग का मुख्यालय।" loading="lazy" />
+<figcaption>सियोल में कोरिया के राष्ट्रीय मानवाधिकार आयोग का मुख्यालय।<span class="credit">EllalineSeoul, <a href="https://commons.wikimedia.org/wiki/File:National_Human_Rights_Commission_of_Korea.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0 1.0</a></span></figcaption>
+</figure>
 
 2001 में अधिनियमित राष्ट्रीय मानवाधिकार आयोग अधिनियम (국가인권위원회법) ने भेदभाव की शिकायतों की जांच के लिए राष्ट्रीय मानवाधिकार आयोग (NHRC, 국가인권위원회) को एक स्वतंत्र संस्था के रूप में स्थापित किया। धारा 2(3) भेदभावपूर्ण कृत्यों को उन कृत्यों के रूप में परिभाषित करती है जिनमें 19 आधारों पर प्रतिकूल व्यवहार शामिल है, जिसमें लिंग, धर्म, विकलांगता, आयु, सामाजिक स्थिति, मूल क्षेत्र, राष्ट्रीय मूल, जातीयता, शारीरिक स्थिति, वैवाहिक स्थिति, गर्भावस्था, पारिवारिक स्थिति, नस्ल, त्वचा का रंग, विचारधारा या राजनीतिक राय, आपराधिक रिकॉर्ड, यौन अभिविन्यास, शैक्षिक पृष्ठभूमि और चिकित्सा इतिहास शामिल हैं।
 
@@ -70,6 +76,11 @@ NHRC के पास बाध्यकारी प्रवर्तन श�
 
 **1964 के नागरिक अधिकार अधिनियम का Title VII (42 U.S.C. Section 2000e):** नस्ल, रंग, धर्म, लिंग और राष्ट्रीय मूल के आधार पर रोजगार भेदभाव को प्रतिबंधित करता है। सर्वोच्च न्यायालय ने Bostock v. Clayton County, 590 U.S. 644 (2020) में निर्णय दिया कि Title VII का लिंग भेदभाव निषेध यौन अभिविन्यास और ट्रांसजेंडर स्थिति के आधार पर भेदभाव को शामिल करता है।
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="वाशिंगटन डी.सी. में अमेरिकी सर्वोच्च न्यायालय का भवन।" loading="lazy" />
+<figcaption>वाशिंगटन डी.सी. में अमेरिकी सर्वोच्च न्यायालय का भवन।<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **1990 का विकलांग अमेरिकी अधिनियम (ADA, 42 U.S.C. Section 12101):** रोजगार (Title I), सार्वजनिक सेवाओं (Title II), और सार्वजनिक आवासों (Title III) में विकलांगता भेदभाव को प्रतिबंधित करता है। योग्य विकलांग व्यक्तियों के लिए उचित समायोजन की आवश्यकता होती है।
 
 **1967 का रोजगार में आयु भेदभाव अधिनियम (ADEA, 29 U.S.C. Section 621):** 40 वर्ष और उससे अधिक आयु के व्यक्तियों के विरुद्ध रोजगार भेदभाव को प्रतिबंधित करता है।
@@ -89,6 +100,11 @@ NHRC के पास बाध्यकारी प्रवर्तन श�
 ### कानूनी ढांचा
 
 मूल विधि की धारा 3 प्रावधान करती है: "(1) सभी व्यक्ति कानून के समक्ष समान होंगे। (2) पुरुषों और महिलाओं को समान अधिकार होंगे... (3) किसी भी व्यक्ति को लिंग, वंश, नस्ल, भाषा, मातृभूमि और मूल, विश्वास, या धार्मिक या राजनीतिक विचारों के कारण पक्षपात या प्रतिकूल नहीं किया जाएगा। किसी भी व्यक्ति को विकलांगता के कारण प्रतिकूल नहीं किया जाएगा।"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="बर्लिन में राइखस्टाग भवन, जर्मन बुंडेस्टाग का स्थान।" loading="lazy" />
+<figcaption>बर्लिन में राइखस्टाग भवन, जर्मन बुंडेस्टाग का स्थान।<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Allgemeines Gleichbehandlungsgesetz (AGG, 2006)
 
@@ -116,6 +132,11 @@ FADA, AGG की धारा 25 के तहत स्थापित, भे�
 ### ECHR अनुच्छेद 14 और प्रोटोकॉल 12
 
 अनुच्छेद 14 कन्वेंशन अधिकारों और स्वतंत्रताओं के उपभोग में भेदभाव को प्रतिबंधित करता है। 2000 में हस्ताक्षर के लिए खोला गया प्रोटोकॉल 12, कन्वेंशन अधिकारों तक सीमित न रहकर भेदभाव का एक स्वतंत्र निषेध प्रदान करता है। हालांकि, 2026 तक, केवल 20 राज्यों ने प्रोटोकॉल 12 की पुष्टि की है, जिससे इसका व्यावहारिक प्रभाव सीमित है।
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="लक्ज़मबर्ग में यूरोपीय संघ का न्यायालय।" loading="lazy" />
+<figcaption>लक्ज़मबर्ग में यूरोपीय संघ का न्यायालय।<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### यूरोपीय संघ समानता निर्देश
 

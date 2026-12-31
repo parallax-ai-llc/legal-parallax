@@ -4,7 +4,8 @@ name: "Video Game Regulation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Entertainment Law", "Consumer Protection", "Digital Regulation"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/2020-03-08_08.21.39_PC_bang_in_South_Korea.jpg/1280px-2020-03-08_08.21.39_PC_bang_in_South_Korea.jpg"
+imageCredit: "MatthieuRicard, <a href=\"https://commons.wikimedia.org/wiki/File:2020-03-08_08.21.39_PC_bang_in_South_Korea.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Video_game_regulation"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Video game regulation encompasses the legal frameworks governing the production,
 ### Legal Framework
 
 South Korea is the world's fourth-largest video game market by revenue, generating approximately $8 billion annually, with a deeply embedded gaming culture and extensive regulatory infrastructure.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/10/PC_bang_in_2001.jpg" alt="A Korean PC bang (internet café) in 2001" loading="lazy" />
+<figcaption>A PC bang in 2001. Internet cafés are licensed and regulated under the Game Industry Promotion Act.<span class="credit">Alex C, <a href="https://commons.wikimedia.org/wiki/File:PC_bang_in_2001.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **Game Industry Promotion Act (게임산업진흥에 관한 법률):** This statute governs all aspects of the video game industry in South Korea, including:
 - Mandatory pre-release rating by GRAC
@@ -66,6 +72,11 @@ South Korea requires real-name identity verification for online game accounts th
 
 **Brown v. Entertainment Merchants Association (564 U.S. 786, 2011):** The Supreme Court's landmark decision established that video games qualify as protected speech under the First Amendment, striking down California's AB 1179 (which restricted the sale of violent video games to minors). Justice Scalia's majority opinion held that video games communicate ideas through familiar literary devices and are entitled to the same protection as books, plays, and films. This decision effectively precludes federal or state content-based restrictions on video game sales.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="United States Supreme Court Building at dusk" loading="lazy" />
+<figcaption>The U.S. Supreme Court held in Brown v. Entertainment Merchants Association (2011) that video games are protected speech.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **ESRB Rating System:** The Entertainment Software Rating Board administers a voluntary rating system:
 
 | Rating | Description |
@@ -94,6 +105,11 @@ Major retailers (Walmart, Best Buy, Target) and platform holders (Sony, Microsof
 
 **Jugendschutzgesetz (JuSchG) and JMStV:** Germany's youth protection framework, comprehensively reformed in 2021, provides the primary regulatory framework for video games.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Gamescom_2009_-_Koelnmesse_S%C3%BCdeingang_%285473%29.jpg/1280px-Gamescom_2009_-_Koelnmesse_S%C3%BCdeingang_%285473%29.jpg" alt="South entrance of Koelnmesse during Gamescom 2009" loading="lazy" />
+<figcaption>Gamescom in Cologne, Germany's largest games fair, where titles carry USK age ratings under the Youth Protection Act.<span class="credit">Raimond Spekking, <a href="https://commons.wikimedia.org/wiki/File:Gamescom_2009_-_Koelnmesse_S%C3%BCdeingang_(5473).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **USK (Unterhaltungssoftware Selbstkontrolle):** The USK rates video games using legally binding age classifications (0, 6, 12, 16, 18). Since the 2003 JuSchG reform, retail distribution of games without USK ratings is prohibited. The USK assesses content including violence, fear, sexuality, discrimination, language, and drug references.
 
 **2021 JuSchG Reform -- Interaction Risks:** The reform introduced assessment of "interaction risks" (Interaktionsrisiken) in addition to traditional content-based risks:
@@ -118,6 +134,11 @@ The BzKJ (Bundeszentrale für Kinder- und Jugendmedienschutz) may require game p
 - Transparency in content moderation and recommendation algorithms
 - Risk assessment and mitigation for systemic risks, including risks to minors
 - Trusted flagger mechanisms for reporting illegal content
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Berlaymont_building.jpg/1280px-Berlaymont_building.jpg" alt="Berlaymont building, headquarters of the European Commission in Brussels" loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, seat of the European Commission.<span class="credit">tpholland, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **PEGI (Pan European Game Information):** PEGI provides voluntary age ratings across 38 European countries. PEGI ratings are advisory in most countries but have been given legal effect in some jurisdictions (UK, Portugal). PEGI also provides content descriptors indicating specific content types (violence, bad language, discrimination, drugs, gambling, sex, fear, in-game purchases).
 

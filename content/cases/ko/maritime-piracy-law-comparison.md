@@ -4,7 +4,8 @@ name: "해적행위: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["국제법", "형사법", "해사법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/27/Suspected_pirate_skiff_near_Somalia.jpg"
+imageCredit: "U.S. Navy (Exact photographer unknown/not stated), <a href=\"https://commons.wikimedia.org/wiki/File:Suspected_pirate_skiff_near_Somalia.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Piracy"
 lastUpdated: "2026-03-11"
@@ -80,6 +81,11 @@ MV 삼호주얼리호 납치에서 비롯된 기소는 한국 법률사에서 �
 
 **United States v. Smith, 18 U.S. 153 (1820):** 미국법상 해적행위의 정의에 관한 기초적 연방대법원 판결. 조셉 스토리 대법관은 다수의견에서 의회의 "국제법에 의해 정의된 해적행위"라는 표현이 충분히 명확하며 공해상에서의 강도가 해적행위에 해당한다고 판시하였다. 이 판결은 미국 해적행위법이 국제법적 정의를 수용한다는 원칙을 확립하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b3/Joseph_Story.jpg" alt="United States v. Smith(1820) 판결문을 쓴 조지프 스토리 대법관" loading="lazy" />
+<figcaption>United States v. Smith(1820) 판결문을 쓴 조지프 스토리 대법관<span class="credit">George Peter Alexander Healy, <a href="https://commons.wikimedia.org/wiki/File:Joseph_Story.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **United States v. Dire, 680 F.3d 446 (4th Cir. 2012):** 미국 판례법에서 가장 중요한 현대 해적행위 판결. 2010년 4월 1일, 로켓추진유탄과 AK-47 돌격소총으로 무장한 5명의 소말리아 국적자가 아덴만에서 작전 중이던 미국 해군 호위함 USS 니콜라스를 공격하였다. 피고인들은 18 U.S.C. § 1651에 따라 유죄 판결을 받고 종신형에 80년을 추가하여 선고받았다. 항소에서 제4순회항소법원은 핵심 문제를 다루었다: "국제법"상의 해적행위가 강도 행위를 요하는지, 아니면 UNCLOS 제101조에 있는 더 넓은 정의를 포괄하는지. 법원은 해적행위의 정의가 관습국제법과 함께 발전하며, UNCLOS 및 공해 협약에 반영된 현재의 국제적 합의에 따르면 해적행위는 단순한 강도뿐만 아니라 사적 목적으로 공해상에서 행해진 모든 불법적 폭력 또는 억류 행위를 포함한다고 판시하였다. 법원은 피고인들의 행위(강도를 행하지 않은 채 선박을 공격)가 해적행위에 해당하지 않는다는 이유로 해적행위 혐의를 기각한 *United States v. Said* 지방법원의 더 좁은 해석을 명시적으로 배척하였다.
 
 **United States v. Said 및 United States v. Hasan:** 버지니아 동부 연방지방법원의 이 관련 사건들은 1심 단계에서 해적행위에 대한 상충하는 해석을 제시하였다. *Said*에서 레이먼드 A. 잭슨 판사는 피고인들의 기각 신청을 인용하여, 1820년 *Smith* 판결의 정태적 해석에 기반하여 해적행위가 강도를 요한다고 판시하였다. *Hasan*에서 마크 S. 데이비스 판사는 반대의 결론에 도달하여, 국제법 정의가 시간에 따라 발전한다고 판단하였다. 제4순회항소법원의 *Dire* 판결은 발전적 정의에 유리하게 이 갈등을 해결하여 구속력 있는 선례를 확립하였다.
@@ -87,6 +93,11 @@ MV 삼호주얼리호 납치에서 비롯된 기소는 한국 법률사에서 �
 ### 관할권 및 작전 체계
 
 미국은 여러 근거를 통해 해적행위에 대한 관할을 행사한다: 관습국제법에 따른 보편적 관할(§ 1651에 법전화), 미국 국기 선박에 대한 기국 관할, 미국 국민이 피해자인 경우의 보호적 관할, 피의자가 미국 내에서 발견된 경우의 속지적 관할. 미국 해군 및 해안경비대는 아덴만 및 인도양 전역에서 작전하는 연합기동부대 151(Combined Task Force 151)의 일환으로 대해적작전을 수행한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/US_Navy_100221-N-7088A-113_Sailors_signal_a_Somali_skiff_with_suspected_pirates_to_raise_their_hands_before_boarding.jpg/1280px-US_Navy_100221-N-7088A-113_Sailors_signal_a_Somali_skiff_with_suspected_pirates_to_raise_their_hands_before_boarding.jpg" alt="미 해군 장병들이 승선 검색에 앞서 해적 혐의 소말리아 소형선에 손을 들라고 신호하고 있다(2010)" loading="lazy" />
+<figcaption>미 해군 장병들이 승선 검색에 앞서 해적 혐의 소말리아 소형선에 손을 들라고 신호하고 있다(2010)<span class="credit">U.S. Navy photo by Mass Communication Specialist 1st Class Elizabeth Allen, <a href="https://commons.wikimedia.org/wiki/File:US_Navy_100221-N-7088A-113_Sailors_signal_a_Somali_skiff_with_suspected_pirates_to_raise_their_hands_before_boarding.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 독일
 
@@ -135,6 +146,11 @@ MV 삼호주얼리호 납치에서 비롯된 기소는 한국 법률사에서 �
 ### 대해적작전에 대한 ECHR의 제약
 
 유럽인권협약은 ECHR 서명국에 의한 해적 용의자의 구금 및 기소에 상당한 절차적 제약을 가한다. 이 제약을 확립한 주요 사건들은 소말리아 연안에서의 프랑스 대해적작전에서 비롯되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소 법정<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Ali Samatar and Others v. France (Application No. 17110/10, 2014년 12월 4일 판결):** 이 획기적 ECHR 사건은 2008년 4월 4일 AK-47과 로켓 발사기로 무장한 소말리아 해적에 의한 프랑스 고급 요트 르 포낭의 납치에서 비롯되었다. 30명의 선원이 인질로 잡혔다. 몸값 지불과 인질 석방 후 프랑스 특수부대가 소말리아 영토에서 6명의 해적을 생포하였다. 생포된 자들은 프랑스로 이송되는 동안 약 48시간 동안 프랑스 해군 함정에 억류된 후 경찰 유치장에 수용되어 수사판사에게 인치되었다.
 

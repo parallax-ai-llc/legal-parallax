@@ -4,7 +4,8 @@ name: "배회 및 부랑: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "공공질서", "인권법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vagrancy"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ lastUpdated: "2026-03-11"
 
 **Papachristou v. City of Jacksonville, 405 U.S. 156 (1972):** Douglas 대법관이 집필한 만장일치 판결에서 법원은 "부랑자와 방랑자," "상습 주정뱅이," "합법적 목적 없이 이리저리 돌아다니거나 배회하는 자" 및 기타 모호하게 정의된 범주를 범죄화한 잭슨빌의 부랑 조례를 무효화하였다. 법원은 해당 조례가 "통상적 지능을 가진 사람에게 자신이 고려한 행위가 금지된다는 공정한 고지를 하지 못하며" "자의적이고 불규칙한 체포와 유죄판결을 조장한다"는 이유로 모호성으로 인해 무효라고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Grants_Pass%2C_Its_the_Climate.jpg/1280px-Grants_Pass%2C_Its_the_Climate.jpg" alt="연방대법원이 그랜츠패스시 대 존슨(2024) 사건에서 캠핑 금지 조례를 합헌으로 본 오리건주 그랜츠패스" loading="lazy" />
+<figcaption>연방대법원이 그랜츠패스시 대 존슨(2024) 사건에서 캠핑 금지 조례를 합헌으로 본 오리건주 그랜츠패스.<span class="credit">Nicolas from Paris, France, <a href="https://commons.wikimedia.org/wiki/File:Grants_Pass,_Its_the_Climate.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **City of Chicago v. Morales, 527 U.S. 41 (1999):** 법원은 "범죄적 거리 갱단 구성원"이 공공장소에서 배회하는 것을 금지한 시카고의 갱단 집합 조례를 무효화하였다. 다수의견은 해당 조례가 배회 발생 시점을 판단하기 위한 불충분한 지침을 제공하고 경찰에 과도한 재량을 부여하여 위헌적으로 모호하다고 판시하였다.
 
 **City of Grants Pass v. Johnson, 603 U.S. ___ (2024):** 6 대 3 판결에서 연방대법원은 충분한 쉼터가 이용 가능하지 않은 경우에도 노숙인에 대한 공공 야영 조례의 집행이 수정헌법 제8조에 따른 잔인하고 이례적인 형벌에 해당하지 않는다고 판시하였다. 이는 적절한 쉼터가 이용 가능하지 않을 때 야영금지 조례의 집행이 수정헌법 제8조를 위반한다고 판시한 제9순회항소법원의 Martin v. City of Boise, 920 F.3d 584 (9th Cir. 2019) 판결을 번복한 것이다. Grants Pass 판결은 공공장소에서의 노숙을 범죄화하는 지방정부의 권한을 크게 확대하였다.
@@ -88,6 +94,11 @@ Papachristou 및 Morales에도 불구하고, 많은 관할권이 특정 행위�
 
 **전국노숙법률센터(2023):** 도시들이 야영금지, 수면금지, 앉기금지 조례를 점점 더 채택하고 있으며, 집행이 유색인종과 정신질환자에게 불균형적으로 영향을 미치고 있다고 보고하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Northeast_Portland_homeless_camp_tents.jpg/1280px-Northeast_Portland_homeless_camp_tents.jpg" alt="오리건주 포틀랜드의 노숙인 텐트촌" loading="lazy" />
+<figcaption>오리건주 포틀랜드의 노숙인 텐트촌.<span class="credit">Graywalls, <a href="https://commons.wikimedia.org/wiki/File:Northeast_Portland_homeless_camp_tents.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Housing First 모델:** 휴스턴, 버지니아, 솔트레이크시티를 포함한 관할권들은 전제 조건 없이 영구 주거를 우선 제공하는 Housing First 접근방식을 채택하여, 비범죄화와 주거 서비스의 결합이 노숙과 관련 공공질서 문제를 모두 줄인다는 것을 보여주었다.
 
 ## 독일
@@ -107,6 +118,11 @@ Papachristou 및 Morales에도 불구하고, 많은 관할권이 특정 행위�
 ### 헌법적 체계
 
 **기본법 제1조 제1항 -- 인간의 존엄:** "인간의 존엄은 침해할 수 없다." 기본법 제20조 제1항(사회국가 원리)과 결합하여, 연방헌법재판소는 인간다운 최소한의 생존(menschenwürdiges Existenzminimum)에 대한 헌법적 권리를 도출하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2010년 하르츠 IV 판결에서 인간다운 최저생계 보장권을 도출한 카를스루에의 연방헌법재판소" loading="lazy" />
+<figcaption>2010년 하르츠 IV 판결에서 인간다운 최저생계 보장권을 도출한 카를스루에의 연방헌법재판소.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **연방헌법재판소, 2010년 2월 9일 판결(1 BvL 1/09 -- Hartz IV):** 재판소는 입법부가 인간의 존엄에 상응하는 최소한의 생활 수준을 보장할 헌법적 의무를 진다고 판시하였다. 이 사건은 부랑이 아닌 복지 급여를 다루었지만, 국가가 궁핍을 방지할 헌법적 의무를 진다는 원칙을 확립하였다.
 
@@ -133,6 +149,11 @@ Papachristou 및 Morales에도 불구하고, 많은 관할권이 특정 행위�
 ### 유럽인권재판소
 
 **제5조 제1항 (e)호 -- 부랑자의 구금:** 유럽인권협약은 합법적으로 구금될 수 있는 범주의 사람들 중 "부랑자"를 명시적으로 열거한다. 이 조항은 부랑법이 유럽 전역에서 일반적이었던 1950년 협약 기초 당시의 맥락을 반영한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁" loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **De Wilde, Ooms and Versyp v. Belgium (사건번호 2832/66, 2835/66, 2899/66, 1971년 6월 18일 판결):** 재판소는 벨기에 법에 따른 부랑자 구금을 다루었다. 제5조 제1항의 위반은 인정하지 않았으나, 신청인들이 법원에서 구금에 대해 효과적으로 다툴 수단이 없었기 때문에 제5조 제4항(구금 이의제기 권리) 위반을 인정하였다. 이 판결은 부랑자 구금에 대한 중요한 절차적 보호 장치를 확립하였다.
 

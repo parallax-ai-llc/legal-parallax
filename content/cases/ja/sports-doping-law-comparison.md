@@ -4,7 +4,8 @@ name: "スポーツドーピング：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["スポーツ法", "刑法", "公衆衛生"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Berlinger_Bereg_Kit_doping_sampling_bottles_by_Augustas_Didzgalvis.jpg/1280px-Berlinger_Bereg_Kit_doping_sampling_bottles_by_Augustas_Didzgalvis.jpg"
+imageCredit: "Augustas Didžgalvis, <a href=\"https://commons.wikimedia.org/wiki/File:Berlinger_Bereg_Kit_doping_sampling_bottles_by_Augustas_Didzgalvis.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Doping_in_sport"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ lastUpdated: "2026-03-11"
 - 結果管理および制裁
 - 教育および予防プログラム
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Park_Tae-hwan.jpg" alt="2015年に陽性反応で18か月の資格停止処分を受けた競泳選手朴泰桓(パク・テファン)。" loading="lazy" />
+<figcaption>2015年に陽性反応で18か月の資格停止処分を受けた競泳選手朴泰桓(パク・テファン)。<span class="credit">LGEPR, <a href="https://commons.wikimedia.org/wiki/File:Park_Tae-hwan.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 この法律は選手による自己ドーピングを犯罪化していない。ドーピング防止規則違反は、WADA規程に従いスポーツ連盟が科す行政処分――主として競技出場禁止――をもたらす。
 
 **KADA（한국도핑방지위원회）：** 2006年に設立されたKADAは韓国の国内ドーピング防止機関として機能し、年間約5,000〜6,000件のドーピング検査（競技中および競技外）を実施している。KADAはソウルの韓国科学技術研究院（KIST）内にWADA認定研究所を運営している。
@@ -56,6 +62,11 @@ KADAは韓国人選手の治療使用特例（TUE）手続きを管理してい�
 ### 法的枠組み
 
 **USADAとオリンピックスポーツ：** 2000年に設立された米国ドーピング防止機構は、Ted Stevens Olympic and Amateur Sports Act (36 U.S.C. Sections 220501-220529)に基づき米国オリンピック・パラリンピック委員会から委任された権限の下、米国におけるすべてのオリンピックおよびパラリンピックスポーツのドーピング防止プログラムを管理している。USADAは年間約8,000〜10,000件の検査を実施し、世界で最も積極的な競技外検査プログラムの一つを運営している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Lance_Armstrong%2C_Tour_de_France_2009_n2.jpg/1280px-Lance_Armstrong%2C_Tour_de_France_2009_n2.jpg" alt="2009年ツール・ド・フランスのランス・アームストロング。米国アンチ・ドーピング機関(USADA)は2012年に彼のタイトルを剥奪した。" loading="lazy" />
+<figcaption>2009年ツール・ド・フランスのランス・アームストロング。米国アンチ・ドーピング機関(USADA)は2012年に彼のタイトルを剥奪した。<span class="credit">Josh Hallett, <a href="https://commons.wikimedia.org/wiki/File:Lance_Armstrong,_Tour_de_France_2009_n2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **Rodchenkov Anti-Doping Act (21 U.S.C. Section 2401 et seq., 2020)：** ロシアのWADA認定ドーピング防止研究所の元所長であり、ロシアの国家主導ドーピングプログラムを暴露した内部告発者であるGrigory Rodchenkov博士にちなんで命名されたこの連邦刑事法令は：
 - 米国の選手、スポンサー、放送局が参加する「主要な国際スポーツ競技に関連した」禁止物質または方法の使用に関する計画への参加を犯罪化
@@ -85,6 +96,11 @@ KADAは韓国人選手の治療使用特例（TUE）手続きを管理してい�
 ### 法的枠組み
 
 **ドーピング防止法（Anti-Doping-Gesetz, AntiDopG, 2015）：** ドイツのドーピング防止法は世界で最も包括的なものの一つであり、エリート選手による自己ドーピングを独自に犯罪化している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Claudia_Pechstein_%2808-12-2007%29.jpg/1280px-Claudia_Pechstein_%2808-12-2007%29.jpg" alt="ドーピング処分を不服として連邦通常裁判所と連邦憲法裁判所まで争ったスピードスケート選手クラウディア・ペヒシュタイン。" loading="lazy" />
+<figcaption>ドーピング処分を不服として連邦通常裁判所と連邦憲法裁判所まで争ったスピードスケート選手クラウディア・ペヒシュタイン。<span class="credit">McSmit, <a href="https://commons.wikimedia.org/wiki/File:Claudia_Pechstein_(08-12-2007).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **主要規定：**
 
@@ -126,6 +142,11 @@ WADA規程（2021年1月1日施行の最新版）は、すべてのオリンピ�
 9. 共謀
 10. 禁止された交際
 11. 選手またはその他の者による通報を妨げる行為
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Court_of_Arbitration_for_Sport_-_Lausanne.jpg/1280px-Court_of_Arbitration_for_Sport_-_Lausanne.jpg" alt="ローザンヌのスポーツ仲裁裁判所(CAS)。Mutu and Pechstein v. Switzerland(2018年)はCASの手続に第6条を適用した。" loading="lazy" />
+<figcaption>ローザンヌのスポーツ仲裁裁判所(CAS)。Mutu and Pechstein v. Switzerland(2018年)はCASの手続に第6条を適用した。<span class="credit">Fanny Schertzer, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Arbitration_for_Sport_-_Lausanne.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 **標準制裁：** 存在・使用による初回違反：4年の出場停止（故意の場合）または2年（故意でない場合）。特定物質（低リスク）：譴責から2年の出場停止。売買・投与：4年から永久追放。
 

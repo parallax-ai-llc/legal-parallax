@@ -4,7 +4,8 @@ name: "Robbery: Cross-Jurisdictional Comparison"
 date: "2024-09-10"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Comparative Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Robbery"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ The Korean Criminal Act (형법) addresses robbery (강도죄) in Chapter XXXVII
 ### Key Principles
 
 **Suppression of resistance (반항 억압):** Korean courts require that the force or threat used in robbery must be sufficient to suppress the victim's resistance. In the Supreme Court decision 2004Do2389, the Court clarified that the degree of force must be assessed objectively, considering the totality of circumstances including the physical disparity between perpetrator and victim, time of day, and location.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seoul." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Quasi-robbery doctrine (준강도):** Article 335 extends robbery liability to a thief who uses violence or threats after completing the theft in order to retain stolen property, resist arrest, or destroy evidence. The Supreme Court in 2003Do3906 held that the force used must reach the same threshold as that required for basic robbery — mere pushing to escape is insufficient.
 
@@ -121,6 +127,11 @@ Similar to Korea's quasi-robbery doctrine, this provision applies to a thief cau
 
 The Bundesgerichtshof (Federal Court of Justice) in BGH 4 StR 558/11 clarified that the use of a gas pistol during robbery qualifies under Section 250(2) No. 1 only when the weapon is used as a means of force, not merely carried. In BGH 3 StR 324/17, the court held that the dangerous instrument must be employed in a manner that creates an objective danger to the victim's physical integrity.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe.<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## European Framework
 
 ### ECHR Provisions Relevant to Robbery
@@ -139,6 +150,11 @@ All persons charged with robbery are entitled to a fair and public hearing withi
 ### Landmark Cases
 
 **Delta v. France (1990):** The applicant was convicted of robbery based solely on statements from two witnesses who were never examined at trial. The Court found a violation of Article 6(1) and 6(3)(d), holding that the defense must have an adequate opportunity to challenge and question witnesses whose testimony forms the basis of a conviction.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="The Grand Chamber courtroom of the European Court of Human Rights, which decided Gäfgen v. Germany." loading="lazy" />
+<figcaption>The Grand Chamber courtroom of the European Court of Human Rights, which decided Gäfgen v. Germany.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Gafgen v. Germany (2010):** Following a kidnapping and murder, police threatened the suspect with torture to force disclosure of the victim's location. The Court held that the threat of torture during interrogation violated Article 3, though the subsequent conviction based on independent evidence did not violate Article 6, provided the tainted evidence was not relied upon.
 

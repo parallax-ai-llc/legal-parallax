@@ -4,7 +4,8 @@ name: "法律扶助：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["民事訴訟", "司法へのアクセス", "人権"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Clarence_Earl_Gideon.jpg"
+imageCredit: "Unknown author, <a href=\"https://commons.wikimedia.org/wiki/File:Clarence_Earl_Gideon.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legal_aid"
 lastUpdated: "2026-03-11"
@@ -69,6 +70,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 米国は、憲法上の権利（刑事のみ）、連邦資金、州プログラム、および民間慈善事業を組み合わせた複雑で断片的な法律扶助の状況を有している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Gideon_petition_for_certiorari.jpg/1280px-Gideon_petition_for_certiorari.jpg" alt="ギデオン対ウェインライト判決(1963年)につながったクラレンス・アール・ギデオンの手書きの上告受理申立書" loading="lazy" />
+<figcaption>ギデオン対ウェインライト判決(1963年)につながったクラレンス・アール・ギデオンの手書きの上告受理申立書。<span class="credit">Clarence Earl Gideon, <a href="https://commons.wikimedia.org/wiki/File:Gideon_petition_for_certiorari.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **修正第6条――刑事事件における弁護人の権利：** 「すべての刑事訴追において、被告人は……その弁護のために弁護人の援助を受ける権利を享有する。」Gideon v. Wainwright, 372 U.S. 335 (1963)において、最高裁判所は、修正第14条を通じて各州に適用される修正第6条が、弁護人を雇う余裕のない刑事被告人に弁護人を提供することを州裁判所に要求すると判示した。この権利はArgersinger v. Hamlin, 407 U.S. 25 (1972)において、実際に拘禁刑が科される軽罪事件にも拡大された。
 
@@ -154,6 +160,11 @@ StPO第140条に基づき、裁判所は以下の場合に弁護人（Pflichtver
 ### ECHR第6条第3項(c)――刑事法律扶助
 
 第6条第3項(c)は、刑事犯罪で起訴された全ての者が「自ら防御するか、または自らの選択する弁護人の援助を受ける権利、もしくは弁護人費用を支払う十分な資力がない場合において司法の利益がそれを要求するときは、無料でこれを受ける権利」を有すると規定している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Salduz v. Turkey (Application No. 36391/02, Grand Chamber, November 27, 2008)：** 大法廷は、第6条第3項(c)が警察による最初の取調べの時点から弁護人へのアクセスを要求すると判示し、法的援助を受ける権利が刑事手続の最も早い段階から発生することを確立した。
 

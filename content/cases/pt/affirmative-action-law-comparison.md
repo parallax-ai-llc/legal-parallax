@@ -4,7 +4,8 @@ name: "Acao Afirmativa: Uma Analise Juridica Comparada entre Jurisdicoes"
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Direito Constitucional", "Direito de Igualdade", "Direito do Trabalho"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Students_for_Fair_Admissions_Rally.jpg/1280px-Students_for_Fair_Admissions_Rally.jpg"
+imageCredit: "Whoisjohngalt, <a href=\"https://commons.wikimedia.org/wiki/File:Students_for_Fair_Admissions_Rally.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Affirmative_action"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ O Act on the Employment Promotion and Vocational Rehabilitation of Persons with 
 
 Empregadores que nao atingem a cota devem pagar uma contribuicao (장애인고용부담금) por cada posicao nao preenchida. A contribuicao era de aproximadamente 1,2 milhao de KRW por mes por posicao nao preenchida em 2024. A Korea Employment Agency for Persons with Disabilities (한국장애인고용공단) administra o sistema.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="O edifício da Assembleia Nacional em Yeouido, Seul." loading="lazy" />
+<figcaption>O edifício da Assembleia Nacional em Yeouido, Seul.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Medidas de Igualdade de Genero
 
 O Equal Employment Opportunity Act (남녀고용평등과 일·가정 양립 지원에 관한 법률) autoriza medidas preferenciais temporarias (잠정적 우대조치) para promover a igualdade de genero no emprego. O Act on the Promotion of the Economic Activities of Career-interrupted Women (경력단절여성등의 경제활동 촉진법) fornece programas de apoio para mulheres que retornam ao mercado de trabalho.
@@ -64,6 +70,11 @@ O Act on the Protection and Settlement Support of Residents Escaping from North 
 
 A Clausula de Protecao Igual da Decima Quarta Emenda exige que classificacoes governamentais baseadas em raca satisfacam escrutinio estrito: devem ser estritamente adaptadas para servir a um interesse governamental imperativo.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="O edifício da Suprema Corte dos Estados Unidos em Washington, D.C." loading="lazy" />
+<figcaption>O edifício da Suprema Corte dos Estados Unidos em Washington, D.C.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Students for Fair Admissions v. Harvard, 600 U.S. 181 (2023)
 
 A decisao de 6-3 da Suprema Corte sustentou que os programas de admissao conscientes de raca do Harvard College e da University of North Carolina violaram a Clausula de Protecao Igual. A opiniao majoritaria do Juiz Presidente Roberts sustentou que os programas: (1) usavam raca como fator negativo, penalizando candidatos com base na raca; (2) operavam como equilibrio racial; (3) careciam de conexao significativa entre os meios usados e os objetivos de diversidade educacional perseguidos; e (4) nao tinham ponto final logico. A decisao efetivamente encerrou admissoes conscientes de raca no ensino superior americano, revogando o marco estabelecido em Grutter v. Bollinger, 539 U.S. 306 (2003).
@@ -81,6 +92,11 @@ O Title VII do Civil Rights Act of 1964 permite planos voluntarios de acao afirm
 ### Marco Juridico
 
 O Artigo 3(2) da Lei Fundamental estabelece: "Homens e mulheres terao direitos iguais. O Estado promovera a implementacao efetiva da igualdade de direitos entre mulheres e homens e tomara medidas para eliminar desvantagens que agora existem." Esta disposicao, alterada em 1994 para adicionar a segunda sentenca, fornece uma base constitucional explicita para acao afirmativa baseada em genero.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="O edifício do Reichstag em Berlim, sede do Bundestag alemão." loading="lazy" />
+<figcaption>O edifício do Reichstag em Berlim, sede do Bundestag alemão.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Cotas de Genero na Governanca Corporativa
 
@@ -101,6 +117,11 @@ Diferente dos Estados Unidos (historicamente) e da Coreia do Sul (cotas regionai
 ### Marco Juridico da UE
 
 O Artigo 157(4) TFUE estabelece: "Com o objetivo de garantir plena igualdade na pratica entre homens e mulheres na vida profissional, o principio da igualdade de tratamento nao impedira nenhum Estado membro de manter ou adotar medidas prevendo vantagens especificas para facilitar o exercicio de uma atividade profissional pelo sexo sub-representado ou para prevenir ou compensar desvantagens nas carreiras profissionais."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="O Tribunal de Justiça da União Europeia no Luxemburgo." loading="lazy" />
+<figcaption>O Tribunal de Justiça da União Europeia no Luxemburgo.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Jurisprudencia de Acao Positiva do TJUE
 

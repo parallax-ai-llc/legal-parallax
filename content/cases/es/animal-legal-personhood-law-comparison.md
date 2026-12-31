@@ -4,7 +4,8 @@ name: "Personalidad Jurídica Animal: Análisis Jurídico Comparado"
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Derecho Animal", "Derecho Constitucional", "Derecho Ambiental"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Bronx_Zoo_Elephant_1400.jpg/1280px-Bronx_Zoo_Elephant_1400.jpg"
+imageCredit: "Anthony22 at en.wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Bronx_Zoo_Elephant_1400.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Animal_rights"
 lastUpdated: "2026-03-11"
@@ -48,6 +49,11 @@ La enmienda de 2023 de la Ley de Protección Animal introdujo el concepto de sin
 
 **Artículo 20a Grundgesetz:** Enmendado en 2002: "Consciente también de su responsabilidad hacia las generaciones futuras, el Estado protegerá las bases naturales de la vida y los animales mediante la legislación y, de conformidad con la ley y la justicia, mediante la acción ejecutiva y judicial." Esta disposición crea un deber objetivo del Estado (Staatszielbestimmung) más que un derecho subjetivo que los animales pudieran hacer valer.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="El salón de plenos del Bundestag alemán en el edificio del Reichstag." loading="lazy" />
+<figcaption>El salón de plenos del Bundestag alemán en el edificio del Reichstag.<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **BGB Sección 90a:** "Los animales no son cosas (Tiere sind keine Sachen). Están protegidos por legislación especial. Las disposiciones aplicables a las cosas se les aplican de manera correspondiente, salvo disposición en contrario."
 
 ### Debate Académico
@@ -59,6 +65,11 @@ La doctrina jurídica alemana ha estado a la vanguardia del debate sobre persona
 ### TFUE Artículo 13
 
 "Al formular y aplicar las políticas de la Unión en materia de agricultura, pesca, transporte, mercado interior, investigación y desarrollo tecnológico y espacio, la Unión y los Estados miembros tendrán plenamente en cuenta las exigencias en materia de bienestar de los animales como seres sensibles."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="El hemiciclo del Parlamento Europeo en Estrasburgo." loading="lazy" />
+<figcaption>El hemiciclo del Parlamento Europeo en Estrasburgo.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Propuesta de Reglamento de la UE sobre Bienestar Animal (2023)
 

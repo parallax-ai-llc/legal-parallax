@@ -4,7 +4,8 @@ name: "Urheberrecht: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Geistiges Eigentum", "Kulturrecht", "Digitale Rechte"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Joseph_Ferdinand_Keppler_-_The_Pirate_Publisher_-_Puck_Magazine_-_Restoration_by_Adam_Cuerden.jpg/1280px-Joseph_Ferdinand_Keppler_-_The_Pirate_Publisher_-_Puck_Magazine_-_Restoration_by_Adam_Cuerden.jpg"
+imageCredit: "Original artist: Joseph Ferdinand Keppler (1838-1894) Restoration: Adam Cuerden, <a href=\"https://commons.wikimedia.org/wiki/File:Joseph_Ferdinand_Keppler_-_The_Pirate_Publisher_-_Puck_Magazine_-_Restoration_by_Adam_Cuerden.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Copyright"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Das Urheberrecht schützt die ausschließlichen Rechte von Urhebern und Schöpfe
 ### Rechtsrahmen
 
 Südkoreas Urheberrechtssystem hat eine rasche Entwicklung durchlaufen, angetrieben durch die Entwicklung des Landes zu einer bedeutenden inhalteproduzierenden Nation durch K-Pop, K-Drama, Film, Gaming und digitale Inhaltsindustrien.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Korea_Copyright_Commission_Headquarters.jpg/1280px-Korea_Copyright_Commission_Headquarters.jpg" alt="Zentrale der Korea Copyright Commission in Jinju" loading="lazy" />
+<figcaption>Die Korea Copyright Commission mit Sitz in Jinju ist nach dem Urheberrechtsgesetz für die Registrierung von Werken und die Streitschlichtung zuständig.<span class="credit">최진영 - 한국저작권위원회 (Korea Copyright Commission), <a href="https://commons.wikimedia.org/wiki/File:Korea_Copyright_Commission_Headquarters.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Copyright Act (저작권법):** Das Gesetz, ursprünglich 1957 erlassen und mehrfach umfassend überarbeitet (zuletzt 2023), schützt literarische, künstlerische, musikalische, dramatische, architektonische, fotografische, kinematografische und grafische Werke sowie Computerprogramme (die zuvor bis 2009 von einem separaten Computer Program Protection Act erfasst waren). Der Schutz erfolgt automatisch mit der Schaffung eines Werks in einer fixierten Form, ohne dass eine Registrierung erforderlich ist.
 
@@ -81,6 +87,11 @@ Der DMCA bietet zwei wichtige Rahmen: Section 512 Safe Harbors für Online-Servi
 ### KI und Urheberrecht
 
 Das U.S. Copyright Office hat sich aktiv mit KI-bezogenen Urheberrechtsfragen befasst. Im März 2023 gab das Office Leitlinien heraus, in denen festgestellt wurde, dass der Urheberrechtsschutz menschliche Urheberschaft erfordert, und verweigerte die Registrierung von KI-generierten Inhalten, die nicht das Produkt menschlicher kreativer Kontrolle sind. Im Fall Thaler v. Perlmutter (D.D.C. 2023) bestätigte das Gericht diese Position und stellte fest, dass menschliche Urheberschaft eine Voraussetzung für die Urheberrechtsregistrierung ist. Das Copyright Office hat 2023 eine Studie zu KI und Urheberrecht ins Leben gerufen, mit einem mehrteiligen Bericht, der KI-Training, KI-generierte Outputs und die Wechselwirkung zwischen Urheberrecht und KI-Systemen behandeln soll.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Madison_Building_by_Carol_M._Highsmith.jpg" alt="James Madison Memorial Building der Library of Congress in Washington, D.C." loading="lazy" />
+<figcaption>Das im James Madison Memorial Building der Library of Congress ansässige US Copyright Office stellte in seinen Leitlinien vom März 2023 klar, dass Urheberrechtsschutz menschliche Urheberschaft voraussetzt.<span class="credit">Carol M. Highsmith, <a href="https://commons.wikimedia.org/wiki/File:Madison_Building_by_Carol_M._Highsmith.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## Deutschland
 
@@ -135,6 +146,11 @@ Die EU hat eine fortschreitende Harmonisierung des Urheberrechts durch eine Reih
 ### EuGH-Urheberrechtsrechtsprechung
 
 **Infopaq International A/S gegen Danske Dagblades Forening (Rechtssache C-5/08, 2009):** Der Gerichtshof legte den EU-autonomen Originalitätsstandard fest: Ein Werk ist urheberrechtlich geschützt, wenn es eine „eigene geistige Schöpfung des Urhebers" ist, die die Persönlichkeit des Urhebers durch freie und kreative Entscheidungen widerspiegelt.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/68/Kraftwerk_live_in_Stockholm.jpg" alt="Kraftwerk bei einem Konzert in Stockholm, 2004" loading="lazy" />
+<figcaption>Kraftwerk im Konzert; der Sampling-Streit um &quot;Metall auf Metall&quot; führte zum Urteil des EuGH in Pelham v. Hütter (2019) zu kürzesten Tonfetzen.<span class="credit">Andréas Hagström, <a href="https://commons.wikimedia.org/wiki/File:Kraftwerk_live_in_Stockholm.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **GS Media BV gegen Sanoma Media Netherlands (Rechtssache C-160/15, 2016):** Der Gerichtshof entschied, dass das Setzen eines Hyperlinks auf frei zugängliche Inhalte auf einer anderen Website keine „öffentliche Wiedergabe" darstellt, es sei denn, die Person, die den Link gesetzt hat, wusste oder hätte wissen müssen, dass das Werk ohne die Zustimmung des Urheberrechtsinhabers veröffentlicht wurde. Bei mit Gewinnabsicht gesetzten Links wird die Kenntnis der Rechtswidrigkeit vermutet.
 

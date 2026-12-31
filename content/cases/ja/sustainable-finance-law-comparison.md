@@ -4,7 +4,8 @@ name: "サステナブルファイナンス規制：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "金融規制"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Nordsee_One_Offshore_Windpark.jpg/1280px-Nordsee_One_Offshore_Windpark.jpg"
+imageCredit: "Capmat007, <a href=\"https://commons.wikimedia.org/wiki/File:Nordsee_One_Offshore_Windpark.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sustainable_finance"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 韓国のサステナブルファイナンス枠組みは、規制ガイドライン、K-Taxonomy、および金融監督へのサステナビリティ要素の統合の組み合わせに基づいて構築されている。このアプローチは、2050年カーボンニュートラルに対する政府のコミットメントと、この目標の達成には金融システムの変革が不可欠であるとの認識を反映している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="上場企業のサステナビリティ開示を管理するソウルの韓国取引所。" loading="lazy" />
+<figcaption>上場企業のサステナビリティ開示を管理するソウルの韓国取引所。<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 韓国グリーンタクソノミー（K-Taxonomy）
 
@@ -75,6 +81,11 @@ FSCは、ファンドマネージャーにESG統合方法論、ポートフォ�
 
 米国には包括的な連邦サステナブルファイナンス法がない。規制活動は複数の機関にわたって分断されており、この分野は政治的に分極化し、バイデン政権下で採択されたサステナブルファイナンス規定が撤回圧力に直面し、州レベルの反ESG法が特定の法域において独特の敵対的規制環境を生み出している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG" alt="ワシントンD.C.のSEC本部。SECは2024年に気候関連開示規則を採択した。" loading="lazy" />
+<figcaption>ワシントンD.C.のSEC本部。SECは2024年に気候関連開示規則を採択した。<span class="credit">AgnosticPreachersKid, <a href="https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### SEC ESGファンド監督
 
 SECは既存の規制権限を通じてESG投資商品に対処してきた。
@@ -114,6 +125,11 @@ SECは既存の規制権限を通じてESG投資商品に対処してきた。
 ### 法的枠組み
 
 ドイツは、ユーロ圏最大の経済圏かつ主要なグリーンボンド市場として、EUサステナブルファイナンス規制の全体を実施しつつ、国レベルの監督ガイダンスおよび市場インフラを追加している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg" alt="ドイツの金融機関のサステナビリティ・リスク管理とESG開示を監督する連邦金融監督庁(BaFin)。" loading="lazy" />
+<figcaption>ドイツの金融機関のサステナビリティ・リスク管理とESG開示を監督する連邦金融監督庁(BaFin)。<span class="credit">Thomas Wolf (Der Wolf im Wald), <a href="https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### BaFinサステナブルファイナンスガイダンス
 
@@ -164,6 +180,11 @@ EUサステナブルファイナンス規制の礎石であるタクソノミー
 6. 生物多様性および生態系の保護と回復
 
 活動が環境的に持続可能と認められるための要件は、(a) 1つ以上の目標に実質的に貢献すること、(b) 他の目標に著しい害を与えないこと、(c) 最低限の社会的セーフガードを遵守すること、(d) 委任法令の技術的スクリーニング基準を満たすことである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="EUタクソノミーとサステナブルファイナンス開示規則(SFDR)を設計した欧州委員会のベルレモン・ビル。" loading="lazy" />
+<figcaption>EUタクソノミーとサステナブルファイナンス開示規則(SFDR)を設計した欧州委員会のベルレモン・ビル。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **論争：** 特定の条件の下で原子力エネルギーおよび天然ガスを移行活動として含む補完的委任法令（2022/1214）は大きな論争を引き起こし、オーストリアおよびルクセンブルクがEU一般裁判所のCase T-628/22においてその包含に異議を申し立てた（2024年に棄却）。
 

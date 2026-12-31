@@ -4,7 +4,8 @@ name: "死亡权：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["宪法", "医学伦理", "人权"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/David_-_The_Death_of_Socrates.jpg/1280px-David_-_The_Death_of_Socrates.jpg"
+imageCredit: "Jacques-Louis David, <a href=\"https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_die"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-11"
 ### 金奶奶案（2009年）
 
 推动立法改革的催化事件是最高法院对"金奶奶"案（대법원 2009.5.21. 선고 2009다17417 전원합의체 판결）的判决。金某，76岁老人，于2008年11月在延世大学附属世福兰斯医院（세브란스병원）接受肺活检时出现并发症后被接上呼吸机。其家属要求撤除呼吸机，认为她此前曾表达过不愿依靠人工手段维持生命的意愿。最高法院裁定，当患者处于不可逆转的临终过程中，且能确定患者的推定意愿时，允许撤除维生治疗。呼吸机于2009年6月被撤除；金某于2010年1月去世。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="2009年认可撤除维生治疗的韩国大法院。" loading="lazy" />
+<figcaption>2009年认可撤除维生治疗的韩国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 善终法条款
 
@@ -88,6 +94,11 @@ lastUpdated: "2026-03-11"
 
 在Gonzales v. Oregon, 546 U.S. 243 (2006)中，联邦最高法院驳回了布什政府试图利用《管制物质法》禁止医生依据俄勒冈州《尊严死亡法》开具致死药物处方的企图。法院裁定联邦总检察长无权依据该法宣布医助自杀为非法行为，从而维护了各州颁布尊严死亡立法的能力。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="作出冈萨雷斯诉俄勒冈案（2006年）判决的美国联邦最高法院。" loading="lazy" />
+<figcaption>作出冈萨雷斯诉俄勒冈案（2006年）判决的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 德国
 
 ### 法律框架
@@ -101,6 +112,11 @@ StGB第216条规定，受被害人明确而认真的请求而将其杀害者，�
 ### 第217条的演变
 
 **制定（2015年）：** 联邦议院于2015年12月3日制定StGB第217条，将有组织的协助自杀服务（geschäftsmäßige Förderung der Selbsttötung）定为犯罪。该条文针对的是Sterbehilfe Deutschland和Dignitas等系统性提供自杀协助的组织。处罚为三年以下监禁或罚金。家庭成员和亲近关系人不受追诉。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2020年宣布《刑法典》第217条违宪的联邦宪法法院。" loading="lazy" />
+<figcaption>2020年宣布《刑法典》第217条违宪的联邦宪法法院。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **联邦宪法法院裁决（2020年2月26日，BVerfG 2 BvR 2347/15）：** 在一项具有里程碑意义的判决中，联邦宪法法院第二庭推翻了第217条，裁定其违宪，理由如下：
 
@@ -120,6 +136,11 @@ StGB第216条规定，受被害人明确而认真的请求而将其杀害者，�
 ### 欧洲人权法院
 
 欧洲人权法院主要依据第2条（生命权）和第8条（尊重私生活的权利）发展了关于死亡权的细致判例法。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Pretty v. United Kingdom（案件编号2346/02, 2002年4月29日）：** 黛安·普瑞提患有运动神经元病，寻求检察长保证如果其丈夫协助其自杀不会被追诉。法院裁定第2条不能被解释为赋予死亡权，但承认第8条涵盖了避免不体面和痛苦的生命终结的权利。然而，鉴于国家保护弱势群体的正当目的，英国全面禁止协助自杀的做法被认为是合乎比例的。
 

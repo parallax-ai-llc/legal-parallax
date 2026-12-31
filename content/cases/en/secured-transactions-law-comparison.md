@@ -4,7 +4,8 @@ name: "Secured Transactions: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Commercial and Financial Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Uniform_Commercial_Code.jpg/1280px-Uniform_Commercial_Code.jpg"
+imageCredit: "Coolcaesar at English Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Uniform_Commercial_Code.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Secured_transaction"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ Secured transactions law governs the creation, perfection, priority, and enforce
 ### Legal Framework
 
 South Korea's secured transactions law underwent a fundamental transformation with the enactment of the Act on Security over Movable Property, Claims, etc. (동산·채권 등의 담보에 관한 법률) in 2010, which came into force on June 11, 2012. This Act created a modern registration-based security interest system alongside the pre-existing Civil Code pledge and judicially developed yangdo dambo.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho, Seoul. Korean courts apply the Civil Act and the 2012 Act on Security over Movable Property and Claims." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho, Seoul. Korean courts apply the Civil Act and the 2012 Act on Security over Movable Property and Claims.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Civil Code Pledge (질권, Articles 329-355):** The traditional possessory pledge requires delivery of possession of the movable to the pledgee (Article 330). The pledgee has a right of priority satisfaction (우선변제권) from the pledged property. Because the pledge requires dispossession, it is impractical for business inventory and equipment financing, which led to the development of non-possessory security devices.
 
@@ -62,6 +68,11 @@ The 2010 Act also provides for registration-based security over claims (receivab
 ### Legal Framework
 
 UCC Article 9, as revised in 2001 (with subsequent amendments in 2010), provides the most comprehensive secured transactions framework among the studied jurisdictions. It applies a unitary concept of "security interest" (§ 1-201(b)(35)) to virtually all consensual liens on personal property, regardless of the form of the transaction.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Uniform_Commercial_Code_confidential_drafts.jpg/1280px-Uniform_Commercial_Code_confidential_drafts.jpg" alt="Confidential drafts of the Uniform Commercial Code, whose Article 9 governs U.S. secured transactions." loading="lazy" />
+<figcaption>Confidential drafts of the Uniform Commercial Code, whose Article 9 governs U.S. secured transactions.<span class="credit">Coolcaesar at en.wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Uniform_Commercial_Code_confidential_drafts.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Scope (§ 9-109):** Article 9 applies to any transaction, regardless of form, that creates a security interest in personal property or fixtures by contract, including sales of accounts, chattel paper, payment intangibles, and promissory notes, as well as agricultural liens, consignments, and certain lease transactions that are security interests in substance.
 
@@ -101,6 +112,11 @@ UCC Article 9, as revised in 2001 (with subsequent amendments in 2010), provides
 ### Legal Framework
 
 Germany lacks a unitary secured transactions law. Security interests in movable property are created through multiple legal devices, each with distinct rules for creation, perfection, and priority.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe. Its case law developed security transfer of ownership (Sicherungsübereignung), a non-possessory security not found in the BGB text." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe. Its case law developed security transfer of ownership (Sicherungsübereignung), a non-possessory security not found in the BGB text.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Pfandrecht (Possessory Pledge, BGB §§ 1204-1259):** The Pfandrecht is the only statutory security interest in movables. It requires: an agreement between pledgor and pledgee, delivery of the thing to the pledgee (§ 1205), and an existing secured claim (Akzessorietät -- accessory nature). Because the Pfandrecht requires dispossession, it is impractical for most commercial financing and has been largely supplanted in practice by the Sicherungsübereignung.
 

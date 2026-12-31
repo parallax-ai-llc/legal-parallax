@@ -4,7 +4,8 @@ name: "违约：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["合同法", "商法", "救济措施"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Frankfurt_am_Main%2C_Gerechtigkeitsbrunnen_--_2015_--_6735.jpg/1280px-Frankfurt_am_Main%2C_Gerechtigkeitsbrunnen_--_2015_--_6735.jpg"
+imageCredit: "Dietmar Rabich, <a href=\"https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Gerechtigkeitsbrunnen_--_2015_--_6735.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Breach_of_contract"
 lastUpdated: "2026-03-11"
@@ -55,6 +56,11 @@ lastUpdated: "2026-03-11"
 
 大法院阐明了实际履行与损害赔偿之间的关系，认定在部分履行已经作出的情况下，债权人可在请求剩余义务的实际履行与以根本违约为由解除合同之间进行选择，但不得同时主张两者，除非部分履行对债权人不具有任何价值。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="首尔的韩国大法院大楼" loading="lazy" />
+<figcaption>位于首尔瑞草区的韩国大法院（最高法院）大楼，是韩国民事和刑事案件的终审法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 法律框架
@@ -95,6 +101,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 德国的违约法经2002年1月1日生效的《债法现代化法》（Schuldrechtsmodernisierung）进行了全面改革。该改革以《德国民法典》第280条项下统一的义务违反（Pflichtverletzung）概念取代了此前分散的处理方式。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="卡尔斯鲁厄的德国联邦最高法院" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院（BGH），是民事和刑事案件的最高审级。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **《德国民法典》第280条第1款——一般损害赔偿请求权：** "债务人违反因债务关系产生的义务时，债权人可请求赔偿由此造成的损害。但债务人对义务违反不负责任的除外。"该条款为因违约产生的所有损害赔偿请求权奠定了统一基础。
 
@@ -155,6 +166,11 @@ lastUpdated: "2026-03-11"
 ### 布鲁塞尔I规则——执行
 
 《布鲁塞尔I规则（修订版）》第1215/2012号规定了欧盟成员国之间合同判决的承认与执行。第36条规定，在一成员国作出的判决无需任何特别程序即可在其他成员国获得承认。第39条规定无需宣告可执行性即可执行，简化了合同救济的跨境执行。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="卢森堡的欧盟法院" loading="lazy" />
+<figcaption>位于卢森堡的欧盟法院，负责为所有成员国解释欧盟法。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

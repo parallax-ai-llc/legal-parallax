@@ -4,7 +4,8 @@ name: "Privater Wettbewerbsschadenersatz: Rechtsvergleichender Überblick"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Wettbewerbsrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Eifel-Autobahn_mit_LKW_Kolonne_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._118630.jpg/1280px-Eifel-Autobahn_mit_LKW_Kolonne_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._118630.jpg"
+imageCredit: "Willy Pragher, <a href=\"https://commons.wikimedia.org/wiki/File:Eifel-Autobahn_mit_LKW_Kolonne_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._118630.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Private_antitrust_litigation"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ Der private Wettbewerbsschadenersatzrahmen Südkoreas hat seit 2019 eine erhebli
 
 Die Feststellungen und Korrekturanordnungen der KFTC dienen als starke Beweismittel in nachfolgenden privaten Schadenersatzklagen. Nach Artikel 56-2 schaffen endgültige KFTC-Entscheidungen über Kartellverstöße eine widerlegliche Vermutung für das Bestehen des Verstoßes und den verursachten Schaden. Allerdings tragen KFTC-Vergleichsanordnungen (동의의결) diese Vermutungswirkung nicht.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="Koreanische Fair Trade Commission im Regierungskomplex Sejong" loading="lazy" />
+<figcaption>Bestandskräftige Kartellentscheidungen der KFTC begründen nach Art. 56-2 MRFTA im Folgeprozess eine widerlegliche Vermutung für Verstoß und Schaden.<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Wesentliche Rechtsprechung
 
 **Entscheidung des Obersten Gerichtshofs 2012Da11775 (2014) -- Mehlkartellfall:** Das Gericht entschied, dass klagende Käufer Schadenersatz erlangen können auf der Grundlage der Differenz zwischen dem während der Kartellperiode tatsächlich gezahlten Preis und dem "but-for"-Preis, der ohne das Kartell vorgeherrscht hätte. Das Gericht akzeptierte ökonometrische Regressionsanalysen als gültige Methode zur Feststellung des Aufschlags.
@@ -72,6 +78,11 @@ Die Treble-Damages-Bestimmung ist zwingend -- Gerichte haben kein Ermessen, einf
 ### Illinois Brick und Direct-Purchaser-Regel
 
 **Illinois Brick Co. v. Illinois, 431 U.S. 720 (1977):** Der Supreme Court entschied, dass nur direkte Käufer vom Antitrust-Verletzer die Klagebefugnis haben, nach Bundes-Antitrust-Recht auf Schadenersatz zu klagen. Indirekte Käufer (diejenigen, die von Zwischenhändlern gekauft haben, die den Aufschlag weitergegeben haben) sind von Bundesansprüchen ausgeschlossen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Gebäude des US Supreme Court in Washington, D.C." loading="lazy" />
+<figcaption>In Illinois Brick Co. v. Illinois (1977) beschränkte der US Supreme Court kartellrechtliche Schadensersatzansprüche nach Bundesrecht auf unmittelbare Abnehmer.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **Einzelstaatliche Illinois-Brick-Aufhebungsgesetze:** Als Reaktion haben 37 Bundesstaaten und der District of Columbia "Illinois-Brick-Aufhebungsgesetze" erlassen, die Schadenersatzansprüche indirekter Käufer nach einzelstaatlichen Antitrust- oder Verbraucherschutzgesetzen erlauben. Dies schafft ein komplexes Zwei-Spuren-System, in dem direkte Käufer auf Bundesebene klagen, während indirekte Käufer in einzelstaatlichen Gerichten klagen, was manchmal zu überlappender Wiederherstellung führt.
 
@@ -119,6 +130,11 @@ Die 9. GWB-Novelle, in Kraft seit 9. Juni 2017, setzte die Richtlinie 2014/104/E
 
 **LKW-Kartell-Klagen:** Nach den Entscheidungen der Europäischen Kommission, in denen LKW-Hersteller (Daimler, MAN, Volvo/Renault, DAF, Iveco) mit insgesamt etwa 3,8 Milliarden EUR wegen Preisabsprachen belegt wurden, wurden Tausende von Folgeschadenersatzklagen vor deutschen Gerichten eingereicht. Das Landgericht Stuttgart und andere Gerichte haben wichtige Urteile zur Schadensquantifizierung, zur Bindungswirkung der Kommissionsentscheidungen und zum Umfang der Passing-on-Verteidigung erlassen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission" loading="lazy" />
+<figcaption>Die Geldbußen der Europäischen Kommission von rund 3,8 Mrd. Euro gegen Lkw-Hersteller lösten Tausende Follow-on-Schadensersatzklagen vor deutschen Gerichten aus.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **BGH, KZR 19/20 (Schienenkartell, 2022):** Der BGH befasste sich mit der Quantifizierung von Kartellschäden und entschied, dass Gerichte Schäden nach § 287 ZPO (richterliche Schätzung) schätzen sollten, wenn eine genaue Berechnung unmöglich ist, und dass der but-for-Preis die Wettbewerbsbedingungen widerspiegeln muss, die ohne das Kartell vorgeherrscht hätten.
 
 **BGH, KZR 35/17 (Schienenkartell II, 2020):** Der BGH bestätigte, dass die Bindungswirkung von NCA-Entscheidungen nach § 33b GWB sich auf Tatsachenfeststellungen erstreckt, die für die Feststellung des Verstoßes relevant sind, nicht nur auf die rechtliche Charakterisierung.
@@ -126,6 +142,11 @@ Die 9. GWB-Novelle, in Kraft seit 9. Juni 2017, setzte die Richtlinie 2014/104/E
 ### Schadensquantifizierung
 
 Deutsche Gerichte haben ausgefeilte Ansätze zur Schadensquantifizierung entwickelt. Das Bundeskartellamt hat Leitlinien zur Schadensquantifizierung veröffentlicht, und Gerichte verlassen sich zunehmend auf wirtschaftliche Sachverständigenbeweise. Die "but-for"-Methode (Differenzmethode) vergleicht tatsächliche Preise mit hypothetischen Wettbewerbspreisen unter Verwendung ökonometrischer Techniken einschließlich Regressionsanalyse, Benchmark-Vergleichen und Simulationsmodellen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Bundeskartellamt_Rheinseite%2C_Bonn.jpg/1280px-Bundeskartellamt_Rheinseite%2C_Bonn.jpg" alt="Bundeskartellamt an der Rheinseite in Bonn" loading="lazy" />
+<figcaption>Das Bundeskartellamt in Bonn hat Hinweise zur Quantifizierung von Kartellschäden veröffentlicht, auf die sich deutsche Gerichte zunehmend stützen.<span class="credit">Atelier Ralf Majewska, <a href="https://commons.wikimedia.org/wiki/File:Bundeskartellamt_Rheinseite,_Bonn.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ## EMRK & EU
 

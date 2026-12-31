@@ -4,7 +4,8 @@ name: "Wrongful Conviction Compensation: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Tort Law", "Criminal Justice", "Human Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Overview_of_the_Old_Seodaemun_Prison_%28%EA%B5%AC%EC%84%9C%EB%8C%80%EB%AC%B8%ED%98%95%EB%AC%B4%EC%86%8C%29.jpg/1280px-Overview_of_the_Old_Seodaemun_Prison_%28%EA%B5%AC%EC%84%9C%EB%8C%80%EB%AC%B8%ED%98%95%EB%AC%B4%EC%86%8C%29.jpg"
+imageCredit: "Noh Mun Duek, <a href=\"https://commons.wikimedia.org/wiki/File:Overview_of_the_Old_Seodaemun_Prison_(%EA%B5%AC%EC%84%9C%EB%8C%80%EB%AC%B8%ED%98%95%EB%AC%B4%EC%86%8C).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wrongful_conviction"
 lastUpdated: "2026-03-11"
@@ -52,6 +53,11 @@ South Korea's most significant wrongful conviction cases involve political dissi
 
 **Samcheong Education Camp (삼청교육대):** Following the 1980 military coup, an estimated 60,000 persons were forcibly interned in "purification camps" without trial. Survivors and families have received compensation through a combination of the State Compensation Act and special legislation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Inside_View_ofThe_Old_Seodaemun_Prison%2C_April_2023.jpg/1280px-Inside_View_ofThe_Old_Seodaemun_Prison%2C_April_2023.jpg" alt="Cell block inside the former Seodaemun Prison" loading="lazy" />
+<figcaption>Inside the former Seodaemun Prison in Seoul, where political prisoners were held under the authoritarian governments; many of their convictions have since been overturned on retrial.<span class="credit">Dudva, <a href="https://commons.wikimedia.org/wiki/File:Inside_View_ofThe_Old_Seodaemun_Prison,_April_2023.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### Truth and Reconciliation Commission
 
 The Truth and Reconciliation Commission (진실·화해를 위한 과거사정리위원회), established in 2005 and reconstituted in 2020, has investigated historical wrongful convictions and recommended compensation. The Commission's findings have supported numerous retrial applications and compensation claims.
@@ -90,11 +96,21 @@ Section 1983 provides a federal cause of action against state officials who, act
 
 The Innocence Project, founded in 1992 by Barry Scheck and Peter Neufeld at the Benjamin N. Cardozo School of Law, has been instrumental in securing exonerations through DNA testing. The National Registry of Exonerations has documented over 3,500 exonerations in the United States since 1989. Leading causes of wrongful conviction include mistaken eyewitness identification (contributing to approximately 69% of DNA exonerations), false confessions (29%), forensic science errors (24%), and jailhouse informant testimony.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1d/Actual_innocence_book_from_...innocence_project_%2848591893406%29.jpg" alt="Copy of the book Actual Innocence at an Innocence Project event" loading="lazy" />
+<figcaption>Actual Innocence, the book by Innocence Project founders Barry Scheck and Peter Neufeld, whose DNA-based work has helped exonerate hundreds of people.<span class="credit">John Mathew Smith &amp; www.celebrity-photos.com, <a href="https://commons.wikimedia.org/wiki/File:Actual_innocence_book_from_...innocence_project_(48591893406).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
 
 Germany provides comprehensive wrongful conviction compensation through the StrEG, grounded in the constitutional Rechtsstaatsprinzip.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="Federal Court of Justice (Bundesgerichtshof) in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Court of Justice (BGH) in Karlsruhe, Germany’s highest court of ordinary jurisdiction in criminal matters.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### StrEG (Gesetz über die Entschädigung für Strafverfolgungsmaßnahmen)
 
@@ -131,6 +147,11 @@ The Strafprozessordnung (StPO) Sections 359-373 govern the retrial procedure, wh
 Article 3 of Protocol No. 7 to the ECHR provides: "When a person has by a final decision been convicted of a criminal offence and when subsequently his conviction has been reversed, or he has been pardoned, on the ground that a new or newly discovered fact shows conclusively that there has been a miscarriage of justice, the person who has suffered punishment as a result of such conviction shall be compensated according to the law or the practice of the State concerned, unless it is proved that the non-disclosure of the unknown fact in time is wholly or partly attributable to him."
 
 **Allen v. United Kingdom (Application No. 25424/09, Grand Chamber Judgment of July 12, 2013):** The Grand Chamber addressed the relationship between the presumption of innocence (Article 6(2)) and compensation for wrongful conviction, holding that statements made by courts when refusing compensation must not cast doubt on the acquitted person's innocence. The reasoning in compensation proceedings must not suggest that the applicant was in fact guilty.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights building in Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights, which interpreted compensation for wrongful conviction under Article 3 of Protocol No. 7 in Allen v. United Kingdom (2013).<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### ECHR Article 5(5) -- Unlawful Detention
 

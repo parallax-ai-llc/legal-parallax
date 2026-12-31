@@ -4,7 +4,8 @@ name: "불법 도청: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "개인정보보호법", "전기통신법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/This_Phone_Is_Tapped.jpg/1280px-This_Phone_Is_Tapped.jpg"
+imageCredit: "david drexler, <a href=\"https://commons.wikimedia.org/wiki/File:This_Phone_Is_Tapped.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Wiretapping"
 lastUpdated: "2026-03-11"
@@ -97,6 +98,11 @@ lastUpdated: "2026-03-11"
 - **Section 215 메타데이터 프로그램:** 국내 전화 메타데이터의 대량 수집
 - **UPSTREAM:** 광섬유 케이블에서의 인터넷 통신 감청
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Edward_Snowden-2.jpg" alt="에드워드 스노든" loading="lazy" />
+<figcaption>2013년 폭로로 미국 국가안보국(NSA)의 대규모 감청 프로그램 실태를 드러낸 에드워드 스노든.<span class="credit">Laura Poitras / Praxis Films, <a href="https://commons.wikimedia.org/wiki/File:Edward_Snowden-2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **입법적 대응 -- USA FREEDOM Act (2015):** 정부가 전기통신 메타데이터를 위해 특정 법원 명령을 취득하도록 요구함으로써 대량 메타데이터 수집을 종료하였다. FISC 절차를 위한 법정조언인(amicus curiae) 절차를 도입하였다.
 
 ### 일방 동의
@@ -139,6 +145,11 @@ G10법은 기본법 제10조 제2항에 따른 헌법적 요건을 이행하면�
 
 **BVerfG, 2020년 5월 19일 (1 BvR 2835/17 -- BND법):** 법원은 독일 연방정보국(BND)의 외국인 전기통신 감시가, 독일 영토 밖에서 수행되었다 하더라도, 기본법상의 기본권을 침해한다고 판결하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bundesverfassungsgericht_-_Karlsruhe.JPG/1280px-Bundesverfassungsgericht_-_Karlsruhe.JPG" alt="카를스루에의 독일 연방헌법재판소" loading="lazy" />
+<figcaption>기본법 제10조에 따른 통신 감청의 한계를 판례로 정해 온 카를스루에의 연방헌법재판소(BVerfG).<span class="credit">Guido Radig at German Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_-_Karlsruhe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 처벌
 
 | 범죄 | 형벌 |
@@ -156,6 +167,11 @@ G10법은 기본법 제10조 제2항에 따른 헌법적 요건을 이행하면�
 유럽인권재판소는 국제법원 중 가장 포괄적인 감시 판례법을 발전시켜 왔다:
 
 **Klass and Others v. Germany (사건번호 5029/71, 1978년 9월 6일 판결):** 최초의 주요 감시 사건으로, 법원은 비밀 감시 조치가 제8조와 양립하려면 "엄격히 필요"하고 적절한 보호장치가 갖추어져야 한다고 판시하였다. 법원은 감시를 허용하는 법률의 존재 자체가 제8조 권리에 대한 간섭을 구성할 수 있음을 인정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="유럽인권재판소 법정" loading="lazy" />
+<figcaption>제8조 감청 사건을 심리하는 스트라스부르 유럽인권재판소의 대법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Malone v. United Kingdom (사건번호 8691/79, 1984년 8월 2일 판결):** 법원은 영국법에 통신 감청을 규율하는 명확한 법적 체계가 결여되어 있어 제8조 위반이라고 판시하였다. 이 판결은 영국이 1985년 통신감청법을 제정하도록 촉구하였다.
 

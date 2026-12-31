@@ -4,7 +4,8 @@ name: "Land Reform: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Property Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/MST02May2005_man_with_flag.jpg/1280px-MST02May2005_man_with_flag.jpg"
+imageCredit: "Valter Campanato/ABr, <a href=\"https://commons.wikimedia.org/wiki/File:MST02May2005_man_with_flag.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/br/deed.en\">CC BY 3.0 br</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Land_reform"
 lastUpdated: "2026-03-17"
@@ -142,6 +143,11 @@ The Presidential Technical Committee on Land Reform (2009) recommended comprehen
 - **Article 185:** The following are not subject to expropriation: small and medium rural properties (provided the owner has no other) and productive property.
 - **Article 186:** Social function is fulfilled when the rural property simultaneously meets: (1) rational and adequate use, (2) adequate use of natural resources and environmental preservation, (3) compliance with labor regulations, (4) exploitation that favors the well-being of owners and workers.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/MST_in_Brasilia_May05.jpeg/1280px-MST_in_Brasilia_May05.jpeg" alt="Landless Workers' Movement (MST) march in Brasília, May 2005" loading="lazy" />
+<figcaption>Landless Workers' Movement (MST) march in Brasília, May 2005.<span class="credit">Valter Campanato/ABr, <a href="https://commons.wikimedia.org/wiki/File:MST_in_Brasilia_May05.jpeg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/br/deed.en">CC BY 3.0 br</a></span></figcaption>
+</figure>
+
 **Land Statute (Estatuto da Terra, Lei No. 4.504/1964):** The foundational agrarian reform law, defining concepts of latifúndio (large unproductive estate), minifúndio (subdivision below economically viable size), and rural modules (módulos rurais). INCRA (National Institute of Colonization and Agrarian Reform) administers the program.
 
 **The MST (Movimento dos Trabalhadores Rurais Sem Terra):** Founded in 1984, the MST is arguably the largest social movement in Latin America. Its strategy centers on organized occupation (ocupação) of unproductive land to pressure expropriation. The MST has settled over 370,000 families on approximately 7.5 million hectares. The constitutional and legal status of occupations is contested:
@@ -152,6 +158,11 @@ The Presidential Technical Committee on Land Reform (2009) recommended comprehen
 ### Mexico: The Ejido System
 
 **Article 27 of the Constitution (1917):** Established the revolutionary principle that the nation has original ownership of all land and water, with the right to impose conditions on private property as dictated by the public interest. The ejido system granted communal land rights to peasant communities.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/99/Emiliano_Zapata4.jpg" alt="Emiliano Zapata, whose call for &quot;land and liberty&quot; shaped the ejido land reform of the 1917 Constitution" loading="lazy" />
+<figcaption>Emiliano Zapata, whose call for &quot;land and liberty&quot; shaped the ejido land reform of the 1917 Constitution.<span class="credit">Agustín Casasola, <a href="https://commons.wikimedia.org/wiki/File:Emiliano_Zapata4.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **1992 Reform (Ley Agraria):** Amended Article 27 to permit privatization of ejido land -- ejidatarios could vote to dissolve the ejido and receive individual titles. The reform, associated with NAFTA and neoliberal restructuring, was intended to modernize agriculture but has been criticized for accelerating land concentration and displacement of indigenous and peasant communities.
 
@@ -184,6 +195,11 @@ The Victims and Land Restitution Law (Ley 1448 de 2011) established a process fo
 ### Philippines: CARP
 
 **Republic Act No. 6657 (Comprehensive Agrarian Reform Law, 1988):** Enacted under President Corazon Aquino as a cornerstone of post-Marcos democratic reform.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Plowing_land_for_cane_planting_on_Hacienda_Luisita%2C_Central_Tarlac%2C_P.I.jpg/1280px-Plowing_land_for_cane_planting_on_Hacienda_Luisita%2C_Central_Tarlac%2C_P.I.jpg" alt="Ploughing cane fields on Hacienda Luisita in Tarlac, later a flashpoint of agrarian reform under CARP" loading="lazy" />
+<figcaption>Ploughing cane fields on Hacienda Luisita in Tarlac, later a flashpoint of agrarian reform under CARP.<span class="credit">USDA-ARS Sugarcane Field Station, <a href="https://commons.wikimedia.org/wiki/File:Plowing_land_for_cane_planting_on_Hacienda_Luisita,_Central_Tarlac,_P.I.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **Scope:** Covers all public and private agricultural lands regardless of tenurial arrangement and commodity produced. The law applies to: tenanted rice and corn lands, all other alienable and disposable public lands, all private agricultural lands (subject to retention limits), and other lands suitable for agriculture.
 

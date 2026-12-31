@@ -4,7 +4,8 @@ name: "표현의 자유: 관할권 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["헌법", "인권", "표현의 자유"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+imageCredit: "Joe Ravi, <a href=\"https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_speech"
 lastUpdated: "2026-03-11"
@@ -42,6 +43,11 @@ lastUpdated: "2026-03-11"
 ### 형사 명예훼손
 
 한국은 강력한 형사 명예훼손 제도를 유지하고 있다. 형법 제307조(형법 제307조)는 사실의 공개적 적시를 통한 명예훼손을 범죄화하며, 최대 2년의 징역 또는 500만 원 이하의 벌금을 부과한다. 특히 제307조(1)은 적시된 사실이 진실인 경우에도 명예훼손을 범죄화하여, 한국을 진실이 명예훼손의 절대적 항변이 되지 않는 소수의 민주주의 국가 중 하나로 만든다. 제309조는 출판물을 통한 명예훼손에 대해 최대 7년의 징역으로 가중 처벌한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="서울의 헌법재판소 청사" loading="lazy" />
+<figcaption>서울의 헌법재판소 청사<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 정보통신망 이용촉진 및 정보보호 등에 관한 법률(정보통신망 이용촉진 및 정보보호 등에 관한 법률), 일반적으로 정보통신망법으로 알려진 이 법률은 이전에 온라인 명예훼손에 대한 가중 형사 처벌을 부과하는 제70조를 포함했다. 헌법재판소는 2016년(2013헌바105)에 그 합헌성을 인정했지만 엄격한 해석의 필요성을 강조했다.
 
@@ -92,11 +98,21 @@ lastUpdated: "2026-03-11"
 
 2017년 10월에 제정된 네트워크집행법(Netzwerkdurchsetzungsgesetz, NetzDG)은 독일에서 200만 명 이상의 등록 사용자를 보유한 소셜 미디어 플랫폼에 신고 접수 후 24시간 이내에 "명백히 불법적인" 콘텐츠를 제거하고, 기타 불법 콘텐츠를 7일 이내에 제거하도록 요구한다. 미준수 시 최대 5,000만 유로의 벌금이 부과될 수 있다. NetzDG는 2024년 2월에 발효된 EU 디지털서비스법(규정 2022/2065)에 의해 부분적으로 대체되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="연방하원이 있는 베를린 제국의회 의사당" loading="lazy" />
+<figcaption>연방하원이 있는 베를린 제국의회 의사당<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR 및 EU
 
 ### ECHR 제10조
 
 유럽인권협약 제10조는 다음과 같이 규정한다: "(1) 모든 사람은 표현의 자유에 대한 권리를 가진다. 이 권리는 공공 기관의 간섭 없이 그리고 국경에 관계없이 의견을 가지고 정보와 아이디어를 받고 전달할 자유를 포함한다... (2) 이러한 자유의 행사는 의무와 책임을 수반하므로, 법률에 의해 규정되고 민주 사회에서 국가 안보, 영토 보전 또는 공공 안전의 이익을 위해, 무질서나 범죄의 방지를 위해, 건강이나 도덕의 보호를 위해, 타인의 명예나 권리의 보호를 위해, 비밀리에 수신된 정보의 공개 방지를 위해, 또는 사법부의 권위와 공정성 유지를 위해 필요한 형식, 조건, 제한 또는 처벌에 종속될 수 있다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 청사" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 청사<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 주요 ECHR 판례법
 
@@ -111,6 +127,11 @@ lastUpdated: "2026-03-11"
 ### EU 기본권헌장 및 디지털서비스법
 
 EU 기본권헌장 제11조는 ECHR 제10조를 반영한다. 2024년 2월부터 완전히 적용된 디지털서비스법(DSA, 규정 2022/2065)은 EU 전역의 온라인 플랫폼에 의한 콘텐츠 관리에 대한 포괄적 체계를 확립하여, 콘텐츠 관리 결정의 투명성을 요구하고, 사용자 구제 메커니즘을 제공하며, 초대형 온라인 플랫폼 및 검색 엔진에 강화된 의무를 부과한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="유럽연합 집행위원회 본부인 브뤼셀 베를레몽 빌딩" loading="lazy" />
+<figcaption>유럽연합 집행위원회 본부인 브뤼셀 베를레몽 빌딩<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

@@ -4,7 +4,8 @@ name: "人权宣言：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "法哲学"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg/1280px-Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg"
+imageCredit: "Jean-Jacques-François Le Barbier, <a href=\"https://commons.wikimedia.org/wiki/File:Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights"
 lastUpdated: "2026-03-16"
@@ -35,6 +36,11 @@ lastUpdated: "2026-03-16"
 
 西塞罗（公元前106年至公元前43年）表述了古代最具影响力的普遍人类尊严论述。在*De Legibus*（I.10.28-30）中，西塞罗主张所有人类不论国籍，都共享共同的理性本质，因而受同一自然法的约束："有一种单一的正义维系着人类社会，它由一种单一的法律确立——这法律就是正确的理性在命令和禁止方面的体现。"在*De Officiis*（III.6.27）中，西塞罗宣称"人与人之间没有种类上的差异"——这一普遍主义声明超越了罗马人通常在公民与非公民、自由人与奴隶之间所作的区分。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Bust_of_Cicero_%281st-cent._BC%29_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg/1280px-Bust_of_Cicero_%281st-cent._BC%29_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg" alt="罗马卡比托利欧博物馆的西塞罗半身像。" loading="lazy" />
+<figcaption>罗马卡比托利欧博物馆的西塞罗半身像。<span class="credit">José Luiz, <a href="https://commons.wikimedia.org/wiki/File:Bust_of_Cicero_(1st-cent._BC)_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 罗马法律概念
 
 罗马法发展了若干后来被援引以支持人权的概念：
@@ -56,6 +62,11 @@ lastUpdated: "2026-03-16"
 ### 张彭春与《世界人权宣言》
 
 中国哲学对现代人权框架的贡献体现在张彭春（1892年至1957年）身上，他是联合国人权委员会中国代表和UDHR的主要起草人之一。张彭春主张该宣言不仅应反映西方自然法和启蒙思想，还应融入儒家的仁和道德修养能力等概念。他在拓宽UDHR的哲学基础使其超越纯粹西方框架方面发挥了关键作用，坚持在第1条中将"良心"（良心）与理性并列："人人生而自由，在尊严和权利上一律平等。他们赋有理性和良心，并应以兄弟关系的精神相对待。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ec/%E5%BC%A0%E5%BD%AD%E6%98%A5.jpg" alt="《世界人权宣言》起草委员会副主席张彭春。" loading="lazy" />
+<figcaption>《世界人权宣言》起草委员会副主席张彭春。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:%E5%BC%A0%E5%BD%AD%E6%98%A5.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 亚洲价值观辩论
 
@@ -97,17 +108,32 @@ lastUpdated: "2026-03-16"
 
 西班牙征服美洲引发了欧洲关于人权普遍性的首次重大辩论。多明我会修士巴托洛梅·德·拉斯·卡萨斯（1484年至1566年）热情地主张美洲原住民享有与欧洲人相同的自然权利，西班牙的征服是不正义的。他的对手胡安·希内斯·德·塞普尔韦达（1494年至1573年）援引亚里士多德的天然奴隶理论，主张原住民是天然奴隶，从西班牙统治中受益。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Fray_Bartolom%C3%A9_de_las_Casas.jpg" alt="在巴利亚多利德辩论中为原住民人性辩护的巴托洛梅·德拉斯·卡萨斯。" loading="lazy" />
+<figcaption>在巴利亚多利德辩论中为原住民人性辩护的巴托洛梅·德拉斯·卡萨斯。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Fray_Bartolom%C3%A9_de_las_Casas.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 弗朗西斯科·德·维多利亚（约1483年至1546年）在萨拉曼卡大学的讲授中已在*De Indis*（1532年）中主张原住民依自然法是其土地的真正所有者，西班牙人无权基于宗教差异进行征服。维多利亚的论证——建立在托马斯主义自然法基础上——代表了将普遍正义原则应用于殖民统治的里程碑，常被援引为国际法和人权的奠基之作。
 
 ### 《大宪章》与中世纪自由
 
 英国《大宪章》（1215年），虽远非一份普遍人权文件（它保护的是男爵和自由人的特权，而非所有人的权利），但确立了后来成为人权传统基础的原则：未经同侪合法审判或国法规定，不得监禁、剥夺财产或毁灭任何自由人（第39章）；不得出卖、拒绝或延迟正义（第40章）。这些正当程序和平等获得司法保障的原则，最初具有阶级特定性，在此后几个世纪中被逐步普遍化。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/1280px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg" alt="大英图书馆藏1215年《大宪章》副本。" loading="lazy" />
+<figcaption>大英图书馆藏1215年《大宪章》副本。<span class="credit">Barons and King John of England, <a href="https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 近代早期与启蒙运动的发展
 
 ### 英国《权利法案》（1689年）
 
 英国《权利法案》在光荣革命后颁布，确立了直接影响后来宣言的关键公民和政治权利：不受国王对法律的干预；未经议会同意不得征税；向国王请愿的自由；免受残酷和不寻常惩罚；议会中的言论自由；以及携带武器的权利（限新教徒）。虽然范围有限（主要适用于议会和新教徒），但《权利法案》确立了权利是对政府权力的法律限制这一原则。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e3/English_Bill_of_Rights_of_1689.jpg" alt="1689年英国《权利法案》。" loading="lazy" />
+<figcaption>1689年英国《权利法案》。<span class="credit">Parliament of the United Kingdom, <a href="https://commons.wikimedia.org/wiki/File:English_Bill_of_Rights_of_1689.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 《弗吉尼亚权利宣言》（1776年）
 
@@ -118,6 +144,11 @@ lastUpdated: "2026-03-16"
 ### 《独立宣言》（1776年）
 
 托马斯·杰斐逊的《独立宣言》（1776年7月4日）以其最著名的形式阐述了洛克的自然权利哲学："我们认为这些真理是不言自明的，人人生而平等，造物主赋予他们某些不可剥夺的权利，其中包括生命、自由和追求幸福的权利。——为了保障这些权利，人类才在他们之间建立政府，而政府之正当权力，是经被治者的同意而产生的。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg/1280px-Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg" alt="约翰·特朗布尔描绘《独立宣言》呈递场景的画作。" loading="lazy" />
+<figcaption>约翰·特朗布尔描绘《独立宣言》呈递场景的画作。<span class="credit">John Trumbull, <a href="https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_(1819),_by_John_Trumbull.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 《独立宣言》的普遍主义措辞——"所有人"——与蓄奴现实及将女性和原住民排除在政治共同体之外的做法之间存在尖锐矛盾。普遍诉求与特殊排斥之间的这种张力将在此后两个世纪推动权利诉求的扩展。
 
@@ -135,6 +166,11 @@ lastUpdated: "2026-03-16"
 ### 海地革命与宣言（1804年）
 
 海地革命（1791年至1804年）——历史上唯一成功的奴隶革命——对启蒙运动排他性的普遍主义提出了最激进的挑战。圣多明各的被奴役人口受法国宣言原则的鼓舞但被排除在其利益之外，按字面意义理解了宣言的普遍主义修辞，为自由和独立进行了十三年的战争。海地《独立宣言》（1804年1月1日），由路易·费利克斯·布瓦龙-托内尔起草，宣布海地为世界上第一个由前奴隶建立的国家。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/32/G%C3%A9n%C3%A9ral_Toussaint_Louverture.jpg" alt="海地革命领袖杜桑·卢维杜尔。" loading="lazy" />
+<figcaption>海地革命领袖杜桑·卢维杜尔。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:G%C3%A9n%C3%A9ral_Toussaint_Louverture.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 1805年海地宪法宣布"所有公民统称为黑人"（第14条）——这是对定义殖民奴隶制的种族分类的激进颠覆——并永远废除奴隶制。海地革命表明，普遍权利的修辞一旦释放，就无法被限制在其欧洲制定者所预设的种族界限之内。
 
@@ -162,6 +198,11 @@ lastUpdated: "2026-03-16"
 ### 《世界人权宣言》（1948年）
 
 UDHR于1948年12月10日由联合国大会通过，代表了本文追溯的长期历史发展的顶点。由代表世界主要法律和哲学传统的委员会起草，UDHR首次宣布了属于"人类大家庭所有成员"的全面权利——不分种族、性别、语言、宗教或国籍。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Eleanor_Roosevelt_UDHR.jpg/1280px-Eleanor_Roosevelt_UDHR.jpg" alt="手持《世界人权宣言》的埃莉诺·罗斯福。" loading="lazy" />
+<figcaption>手持《世界人权宣言》的埃莉诺·罗斯福。<span class="credit">FDR Presidential Library &amp; Museum, <a href="https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt_UDHR.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 UDHR的30条既包括公民和政治权利（第1至21条：尊严、平等、生命、自由、安全、禁止奴隶制和酷刑、正当程序、隐私、迁徙自由、庇护、国籍、婚姻、财产、思想、表达、集会、参与政府），也包括经济、社会和文化权利（第22至27条：社会保障、工作、休息、适当生活水准、教育、参与文化生活、知识产权保护）。
 

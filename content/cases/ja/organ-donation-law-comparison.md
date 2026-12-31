@@ -4,7 +4,8 @@ name: "臓器提供：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["医療法", "医療倫理", "移植法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Kidney_donor_cards%2C_England%2C_1971-1981_Wellcome_L0060508.jpg/1280px-Kidney_donor_cards%2C_England%2C_1971-1981_Wellcome_L0060508.jpg"
+imageCredit: "Wellcome Collection, <a href=\"https://commons.wikimedia.org/wiki/File:Kidney_donor_cards,_England,_1971-1981_Wellcome_L0060508.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Organ_donation"
 lastUpdated: "2026-03-11"
@@ -101,6 +102,11 @@ NOTA第274e条は、「有価約因」に対するヒト臓器の移転を犯罪
 
 **Eurotransplant：** ドイツは、8か国（ドイツ、オーストリア、ベルギー、クロアチア、ハンガリー、ルクセンブルク、オランダ、スロベニア）に対応する多国間臓器配分組織であるEurotransplantに参加している。Eurotransplantは共有待機リストを管理し、医学的緊急性、適合性、待機時間に基づいて臓器を配分する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/03/IntlOrgan.png" alt="欧州の臓器交換機構の管轄地図" loading="lazy" />
+<figcaption>欧州の臓器交換機構の管轄地域:ユーロトランスプラント(青)、スカンジアトランスプラント(緑)、バルトトランスプラント(濃い赤)。<span class="credit">Gadren at English Wikipedia, <a href="https://commons.wikimedia.org/wiki/File:IntlOrgan.png">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 生体提供
 
 TPG第8条は、厳格な条件の下で生体臓器提供を許可する：
@@ -131,11 +137,21 @@ TPG第18条は臓器売買を最大5年の懲役で犯罪化している。2012�
 
 2015年3月25日に署名のために開放された本条約は、締約国に対し、有効な同意なしの臓器摘出、臓器売買、違法に摘出された臓器の準備または保存の犯罪化を要求する。臓器売買を独立した刑事犯罪として特に対象とした初の国際条約である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="ストラスブールの欧州評議会本部パレ・ド・ルーロップ" loading="lazy" />
+<figcaption>人体臓器取引防止条約を採択した欧州評議会の本部、ストラスブールのパレ・ド・ルーロップ。<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 欧州人権裁判所
 
 **Petrova v. Latvia（Application No. 4605/05、2014年6月24日判決）：** 裁判所は、ラトビアの推定同意制度の下で、申立人の死亡した息子から申立人の知識または同意なしに臓器が摘出された件について第8条違反を認定した。裁判所は、推定同意制度は条約と本質的に不適合ではないが、制度に関するアクセス可能な情報および個人が異議を登録するための効果的なメカニズムを含む適切なセーフガードが含まれていなければならないと判示した。
 
 **Elberte v. Latvia（Application No. 61243/08、2015年1月13日判決）：** 裁判所は、申立人の死亡した夫のインフォームド・コンセントなしに組織が摘出された件について第3条および第8条の違反を認定した。裁判所は、死亡者からの臓器または組織の摘出が近親者の権利に関わるものであり、明確でアクセス可能な手続きを備えた法的枠組みを必要とすることを強調した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>Petrova v. LatviaとElberte v. Latviaで、遺族が知らないままの臓器・組織摘出について判断した欧州人権裁判所の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 臓器配分倫理
 

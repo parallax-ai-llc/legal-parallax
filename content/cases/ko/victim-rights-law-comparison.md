@@ -4,7 +4,8 @@ name: "피해자 권리: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사소송법", "인권법", "피해자 옹호"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/a/ae/Statue_of_Justice.jpg"
+imageCredit: "Ibrahimmusa4, <a href=\"https://commons.wikimedia.org/wiki/File:Statue_of_Justice.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Victim%27s_rights"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 피해자 권리 체계는 세 가지 축에 기반한다: 헌법적 보호, 법률적 권리, 제도적 지원 서비스. 헌법 제27조 제5항은 "형사피해자는 법률이 정하는 바에 의하여 당해 사건의 재판절차에서 진술할 수 있다"고 규정하여, 피해자 참여를 단순한 법률적 특권이 아닌 헌법적 권리로 확립하고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="헌법재판소 청사" loading="lazy" />
+<figcaption>헌법재판소. 헌법 제27조 제5항은 형사피해자의 재판절차 진술권을 보장한다.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 범죄피해자 보호법
 
@@ -144,6 +150,11 @@ StPO 제403조부터 제406c조는 피해자가 별도의 민사 소송을 제�
 
 **알 권리 (제4-6조):** 피해자는 관할 당국과의 최초 접촉부터 자신의 권리, 이용 가능한 지원 서비스, 법률 자문에 접근하는 방법, 절차에 참여하는 방법에 관한 정보를 제공받아야 한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="스트라스부르 유럽의회 본회의장" loading="lazy" />
+<figcaption>2012년 이사회와 함께 피해자권리지침을 채택한 유럽의회.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **이해하고 이해받을 권리 (제3조):** 피해자와의 모든 의사소통은 장애, 연령 및 성숙도를 포함한 개인적 특성을 고려하여 간단하고 접근 가능한 언어로 이루어져야 한다.
 
 **의견 진술권 (제10조):** 피해자는 형사 절차에서 의견을 진술하고 증거를 제출할 권리가 있어야 하나, 절차적 규칙은 국내법에 의해 결정된다.
@@ -157,6 +168,11 @@ StPO 제403조부터 제406c조는 피해자가 별도의 민사 소송을 제�
 유럽인권재판소는 국가에 효과적 수사와 기소를 통해 피해자를 보호하도록 요구하는 광범위한 판례법을 발전시켜 왔다:
 
 **Osman v. United Kingdom, Application No. 23452/94, Judgment of October 28, 1998:** 재판소는 당국이 타인의 범죄 행위로 인한 실제적이고 즉각적인 위험을 알았거나 알 수 있었던 경우, 제2조가 국가에 생명이 위험에 처한 개인을 보호하기 위한 예방적 작전 조치를 취할 적극적 의무를 부과한다고 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="유럽인권재판소 법정" loading="lazy" />
+<figcaption>국가에 효과적인 수사와 기소를 통해 피해자를 보호할 의무를 부과하는 유럽인권재판소.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **M.C. v. Bulgaria, Application No. 39272/98, Judgment of December 4, 2003:** 재판소는 제3조가 국가에 모든 비합의적 성적 행위를 처벌하고 효과적으로 기소할 것을 요구하며, 성범죄의 수사와 기소가 피해자의 물리적 저항의 증명에 의존해서는 안 된다고 판시하였다.
 

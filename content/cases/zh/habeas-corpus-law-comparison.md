@@ -4,7 +4,8 @@ name: "人身保护令：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["宪法", "人权法", "刑事诉讼"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/1280px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg"
+imageCredit: "Barons and King John of England, <a href=\"https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Habeas_corpus"
 lastUpdated: "2026-03-11"
@@ -41,9 +42,19 @@ lastUpdated: "2026-03-11"
 
 人身保护申请（인신보호 청구）可由被拘留者、亲属、法定代理人或任何有合法利益的人提出。申请向对拘留地有管辖权的地方法院（지방법원）提出。法院收到申请后须立即发出命令，要求拘留机关将被拘留者带到法院并提交拘留理由的书面说明。法院在72小时内举行听证会并作出裁定。如法院认定拘留违法，则命令立即释放。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="依《人身保护法》提出救济请求的终审法院——位于首尔的韩国大法院。" loading="lazy" />
+<figcaption>依《人身保护法》提出救济请求的终审法院——位于首尔的韩国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 宪法基础
 
 《人身保护法》落实了宪法第12条（人身自由）的宪法保障，该条规定"除法律规定外，任何人不得被逮捕、拘留、扣押、搜查或讯问"以及"除法律规定并经合法程序外，任何人不得受到处罚、受到预防性限制或被强制劳动"。宪法法院在2008HeonMa222号裁定（2012年）中确认，质疑拘留合法性的权利是宪法第12条下的核心宪法权利。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="位于首尔的韩国宪法法院。" loading="lazy" />
+<figcaption>位于首尔的韩国宪法法院。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 里程碑案例
 
@@ -56,6 +67,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 美国拥有所有司法管辖区中最精细的人身保护令框架，反映了该令状在英美法律传统中的核心历史地位以及美国联邦制带来的独特挑战。宪法第一条第九款的中止条款规定："人身保护令的特权不得被中止，除非在叛乱或入侵的情况下公共安全有此需要。"
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="位于华盛顿特区的美国联邦最高法院大楼。" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦最高法院大楼。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 法定框架
 
@@ -85,9 +101,19 @@ lastUpdated: "2026-03-11"
 
 **Harrington v. Richter, 562 U.S. 86 (2011)：**法院阐明了AEDPA审查标准，裁定州法院裁定仅在"公正的法学家不可能存在分歧"时方为"不合理"。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg/1280px-Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg" alt="关塔那摩湾三角洲营地入口。Boumediene v. Bush（2008年）案确认这里的被拘留者享有人身保护令权利。" loading="lazy" />
+<figcaption>关塔那摩湾三角洲营地入口。Boumediene v. Bush（2008年）案确认这里的被拘留者享有人身保护令权利。<span class="credit">Kathleen T. Rhem, <a href="https://commons.wikimedia.org/wiki/File:Camp_Delta,_Guantanamo_Bay,_Cuba.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 历史上的中止
 
 该令状仅在有限场合被中止：亚伯拉罕·林肯总统在内战期间中止（后由国会于1863年授权），以及2006年《军事委员会法》实际上对某些非公民敌方战斗人员的中止（在Boumediene案中被推翻）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/1280px-Abraham_Lincoln_O-77_matte_collodion_print.jpg" alt="在南北战争期间中止人身保护令的亚伯拉罕·林肯（1863年摄）。" loading="lazy" />
+<figcaption>在南北战争期间中止人身保护令的亚伯拉罕·林肯（1863年摄）。<span class="credit">Alexander Gardner, <a href="https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 德国
 
@@ -104,6 +130,11 @@ lastUpdated: "2026-03-11"
 ### 宪法诉愿（Verfassungsbeschwerde）
 
 德国质疑非法拘留的最有力机制是根据《基本法》第93条第1款第4a项及《联邦宪法法院法》（Bundesverfassungsgerichtsgesetz）第90至95条向联邦宪法法院（Bundesverfassungsgericht）提起的宪法诉愿（Verfassungsbeschwerde）。任何主张其基本权利（包括第2条第2款和第104条下的人身自由权）受到公共权力侵犯的人，在穷尽普通法律救济后均可提起宪法诉愿。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院（Bundesverfassungsgericht）。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院（Bundesverfassungsgericht）。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 普通法院救济
 
@@ -126,6 +157,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权公约第5条第4款
 
 《欧洲人权公约》第5条第4款规定："任何因逮捕或拘留而被剥夺自由的人有权提起诉讼，由法院迅速裁定其拘留的合法性，并在拘留不合法时命令释放。"该条款是欧洲委员会体系中人身保护令的功能等价物。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧洲人权法院主要原则
 

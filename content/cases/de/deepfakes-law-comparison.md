@@ -4,7 +4,8 @@ name: "Deepfakes: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Technologierecht", "Digitale Rechte", "Inhaltsregulierung"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/DigiDoug_DeepFake_at_TED2019.jpg/1280px-DigiDoug_DeepFake_at_TED2019.jpg"
+imageCredit: "Steve Jurvetson, <a href=\"https://commons.wikimedia.org/wiki/File:DigiDoug_DeepFake_at_TED2019.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deepfake"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ Im August und September 2024 startete Südkorea eine beispiellose nationale Durc
 **Gesetzgeberische Reaktion:** Die Nationalversammlung (국회) verabschiedete im Eilverfahren Änderungen, um die Strafen für Deepfake-Verbrechen zu verschärfen, die Definition sexueller Ausbeutung explizit auf KI-generierte Inhalte auszuweiten und Plattformbetreibern und Internetanbietern verpflichtende Meldepflichten aufzuerlegen.
 
 **Plattformverantwortung:** Koreanische Behörden setzten Telegram unter Druck, mit den Ermittlungen zu kooperieren, und drohten mit Einschränkungen des Plattformbetriebs in Südkorea. Die koreanische Kommunikationsstandardkommission (방송통신심의위원회) ordnete die Sperrung von Deepfake-Verbreitungskanälen an.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Korean_National_Police_Agency_Building01.jpg/1280px-Korean_National_Police_Agency_Building01.jpg" alt="Der Sitz der koreanischen Nationalen Polizeibehörde in Seoul" loading="lazy" />
+<figcaption>Der Sitz der koreanischen Nationalen Polizeibehörde in Seoul<span class="credit">User:G43, <a href="https://commons.wikimedia.org/wiki/File:Korean_National_Police_Agency_Building01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### Vermächtnis des Nth-Room-Falls
 
@@ -125,6 +131,11 @@ Die KI-Verordnung adressiert Deepfakes vor allem durch Transparenzanforderungen:
 
 **Artikel 50(4):** Behandelt speziell Deepfakes und verlangt, dass Betreiber von KI-Systemen, die Bilder, Audio- oder Videoinhalte erzeugen oder manipulieren, die einen „Deepfake" darstellen, offenlegen, dass der Inhalt künstlich erzeugt oder manipuliert wurde. Eine Ausnahme besteht für Strafverfolgungszwecke, bei denen eine Offenlegung laufende Ermittlungen beeinträchtigen würde.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Hemicycle_of_the_European_Parliament%2C_Strasbourg_2023_002.jpg/1280px-Hemicycle_of_the_European_Parliament%2C_Strasbourg_2023_002.jpg" alt="Das Europäische Parlament, das 2024 den AI Act mit seiner Kennzeichnungspflicht für Deepfakes verabschiedete" loading="lazy" />
+<figcaption>Das Europäische Parlament, das 2024 den AI Act mit seiner Kennzeichnungspflicht für Deepfakes verabschiedete<span class="credit">Sebastian Wallroth, <a href="https://commons.wikimedia.org/wiki/File:Hemicycle_of_the_European_Parliament,_Strasbourg_2023_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### EU-Richtlinie 2024/1385 (Gewalt gegen Frauen)
 
 Die am 14. Mai 2024 angenommene Richtlinie 2024/1385 kriminalisiert ausdrücklich die nicht-einvernehmliche Erstellung und Weitergabe intimer Bilder, einschließlich KI-generierter oder manipulierter Inhalte. Die Mitgliedstaaten müssen sicherstellen, dass die Herstellung, Manipulation und Verbreitung intimer Bilder ohne Einwilligung eine mit Freiheitsstrafe von mindestens einem Jahr bedrohte Straftat ist. Die Richtlinie befasst sich ausdrücklich mit technologiegestütztem Missbrauch einschließlich Deepfake-Pornografie.
@@ -158,6 +169,11 @@ Die südkoreanische Durchsetzungsreaktion ragt durch ihren Umfang und ihre Dring
 ### Definitorische Herausforderungen
 
 Alle Rechtsordnungen kämpfen damit, Deepfakes technologisch präzise und doch zukunftssicher zu definieren. Südkoreas Ansatz, „fabriziertes Bildmaterial" (허위영상물) zu adressieren, ist breit, erfasst aber möglicherweise nicht alle Formen synthetischer Medien. Der US-Ansatz variiert je nach Bundesstaat. Der Verweis der KI-VO auf „synthetische" Inhalte, die von KI-Systemen erzeugt werden, ist technologieneutral, erfordert aber laufende Auslegung, da sich die KI-Fähigkeiten entwickeln.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/98/Pope_Francis_in_puffy_winter_jacket.jpg" alt="Ein KI-generiertes Bild von Papst Franziskus in weißer Daunenjacke, das 2023 viral ging und vielfach für echt gehalten wurde" loading="lazy" />
+<figcaption>Ein KI-generiertes Bild von Papst Franziskus in weißer Daunenjacke, das 2023 viral ging und vielfach für echt gehalten wurde<span class="credit">Midjourney, <a href="https://commons.wikimedia.org/wiki/File:Pope_Francis_in_puffy_winter_jacket.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Plattformverantwortung
 

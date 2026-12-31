@@ -4,7 +4,8 @@ name: "Criminal Threats: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Public Safety", "Threat Assessment"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG"
+imageCredit: "Photo by Mr. Kjetil Ree., <a href=\"https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Intimidation"
 lastUpdated: "2026-03-11"
@@ -49,6 +50,11 @@ The basic threat offense under Article 283(1) is classified as a crime requiring
 ### Judicial Interpretation
 
 The Supreme Court of Korea (대법원) has established several key principles in interpreting threat offenses. In Supreme Court Decision 2007Do606 (2007), the court held that a threat need not be explicitly verbal but can be communicated through conduct, gestures, or circumstances that convey an implicit promise of harm. The court has also clarified that the threat must be assessed from the perspective of a reasonable person in the victim's position, taking into account the relationship between the parties, the context in which the communication was made, and the specificity of the threatened harm.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea building in Seoul" loading="lazy" />
+<figcaption>In Decision 2007Do606 the Supreme Court of Korea held that a threat may be conveyed through conduct or circumstances, judged from a reasonable person's perspective.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Interaction with Other Statutes
 
@@ -100,6 +106,11 @@ The United States has developed sophisticated threat assessment frameworks, part
 
 Germany addresses criminal threats through Section 241 of the Strafgesetzbuch (Bedrohung), which underwent a significant expansion through the Act to Combat Right-Wing Extremism and Hate Crime (Gesetz zur Bekämpfung des Rechtsextremismus und der Hasskriminalität) of March 30, 2021.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstag building in Berlin, seat of the Bundestag" loading="lazy" />
+<figcaption>The Bundestag expanded Section 241 StGB through the Act to Combat Right-Wing Extremism and Hate Crime of March 30, 2021.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Pre-2021 Version:** Section 241 previously criminalized only threats to commit a Verbrechen (serious criminal offense carrying a minimum sentence of one year imprisonment). This limitation meant that threats of minor assaults, sexual harassment, or property damage were not covered unless they constituted threats of serious criminal offenses.
 
 **Post-2021 Version:** The reformed Section 241 significantly broadened the scope of criminal threats:
@@ -123,11 +134,21 @@ Criminal threats in German law interact with several related provisions. Section
 
 The Bundesverfassungsgericht (Federal Constitutional Court) has addressed the boundary between protected expression and criminal threats in several decisions. In its landmark Wunsiedel decision (BVerfGE 124, 300, 2009), the court held that the general framework for restricting expression under Article 5(2) of the Grundgesetz requires that restrictions serve a legitimate purpose, are suitable and necessary, and maintain proportionality. Applied to criminal threats, this means that ambiguous or hyperbolic statements in the context of political discourse receive heightened protection, while specific and credible threats directed at identified individuals fall outside constitutional protection.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe" loading="lazy" />
+<figcaption>In the Wunsiedel decision (BVerfGE 124, 300, 2009) the Bundesverfassungsgericht set the proportionality framework for restricting expression under Article 5(2) of the Basic Law.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### European Court of Human Rights
 
 The ECHR has developed substantial jurisprudence on criminal threats, primarily through the lens of Article 10 (freedom of expression) and Article 8 (right to respect for private life).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>In Perinçek v. Switzerland (2015) the Grand Chamber set out factors for deciding when speech is dangerous enough to justify criminal sanctions under Article 10.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Perinçek v. Switzerland [GC] (Application No. 27510/08, 2015):** While primarily concerning genocide denial, the Grand Chamber's analysis established a comprehensive framework for evaluating when speech creates sufficient danger to justify criminal sanction. The Court identified six factors: whether the statements were made against a tense political or social background, whether they could be regarded as a direct or indirect call for violence, whether the person making the statements held a position of influence, and whether the statements were disseminated widely.
 

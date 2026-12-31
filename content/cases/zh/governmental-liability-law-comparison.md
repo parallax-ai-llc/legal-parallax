@@ -4,7 +4,8 @@ name: "政府不法行为责任：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "公法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg"
+imageCredit: "Gerd Eichmann, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sovereign_immunity"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 韩国的政府责任制度反映了宪法对法治和保护个人权利免受国家权力侵害的承诺，其根源在于大陆法系传统和韩国宪法学说。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="韩国大法院，依《国家赔偿法》提起的国家赔偿诉讼的终审法院。" loading="lazy" />
+<figcaption>韩国大法院，依《国家赔偿法》提起的国家赔偿诉讼的终审法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **宪法基础：** 《大韩民国宪法》（대한민국 헌법）第29条第(1)款规定："因公务员在执行职务过程中的不法行为而遭受损害的人，可依法向国家或公共团体请求公正赔偿。"这一宪法保障构成了《国家赔偿法》的基础。
 
@@ -77,6 +83,11 @@ lastUpdated: "2026-03-16"
 
 美国的政府责任制度反映了从绝对主权豁免到有限放弃制度的历史发展过程，形成了联邦和州责任规则的复杂拼图。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="美国国会大厦。国会以1946年《联邦侵权索赔法》（FTCA）对多数侵权放弃了联邦主权豁免。" loading="lazy" />
+<figcaption>美国国会大厦。国会以1946年《联邦侵权索赔法》（FTCA）对多数侵权放弃了联邦主权豁免。<span class="credit">Architect of the Capitol (derivative work: O.J.), <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **主权豁免原则：** "主权不能为非"的原则继承自英国普通法，并在Cohens v. Virginia, 19 U.S. (6 Wheat.) 264 (1821)案中确立为联邦法律原则。第十一修正案将主权豁免延伸至各州，禁止本州公民或他州公民在联邦法院对州提起诉讼（Hans v. Louisiana, 134 U.S. 1 (1890)）。
 
 **联邦侵权索赔法（FTCA, 28 U.S.C. Sections 1346(b), 2671-2680）：** 该法于1946年颁布，放弃了联邦政府对因政府雇员在执行职务范围内的过失或不法作为或不作为而产生的侵权索赔的主权豁免，前提是在相同情况下，如果美国是私人，将根据行为发生地的法律承担责任。
@@ -94,6 +105,11 @@ FTCA包含重大例外条款，保留了主权豁免：
 ### 第1983条与有限豁免
 
 **42 U.S.C. Section 1983：** 作为1871年《民权法》（三K党法案）的一部分颁布，第1983条为任何在州法律授权下剥夺他人受宪法和联邦法律保护的权利的人提供了诉因。第1983条是针对州和地方官员提出宪法侵权索赔的主要途径。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="发展出第1983条诉讼中“有限豁免”原则的美国联邦最高法院。" loading="lazy" />
+<figcaption>发展出第1983条诉讼中“有限豁免”原则的美国联邦最高法院。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **有限豁免：** 最高法院发展了有限豁免原则，作为根据第1983条被诉的政府官员的主要抗辩。根据该原则，除非官员违反了"明确确立的"法定或宪法权利——且该权利是合理之人应当知晓的——否则官员不承担民事损害赔偿责任（Harlow v. Fitzgerald, 457 U.S. 800 (1982)）。"明确确立"的要求被从严解释，法院要求现有先例在事实上具有高度特定性（Ashcroft v. al-Kidd, 563 U.S. 731 (2011)）。有限豁免被学者、倡导者和部分法官广泛批评为纵容过度使用武力和其他严重不当行为，但修改或废除该原则的立法提案（如《乔治·弗洛伊德司法警务法案》）尚未获得通过。
 
@@ -155,6 +171,11 @@ FTCA要求索赔人在提起诉讼前向相关联邦机构提交行政索赔（2
 
 《欧洲人权公约》第41条规定："如法院认定存在违反公约或其议定书的情况，且有关缔约国的国内法仅允许部分救济，法院在必要时应给予受害方公正的赔偿。"
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **公正赔偿的范围：** 欧洲人权法院可判决：（1）财产损害赔偿（违约行为直接造成的物质损失）；（2）非财产损害赔偿（精神痛苦、苦恼、沮丧、不便）；（3）诉讼费用（在国内和公约诉讼程序中产生的律师费和其他费用）。法院在确定赔偿金额时行使广泛的裁量权，基于公平原则而非严格的因果关系原则。
 
 **重要判例：**
@@ -172,6 +193,11 @@ FTCA要求索赔人在提起诉讼前向相关联邦机构提交行政索赔（2
 ### 欧盟法——Francovich原则（违反欧盟法的国家责任）
 
 欧盟法院对成员国违反欧盟法责任原则的发展，是对政府责任理论的最重要贡献之一：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="在Francovich案（1991年）中确立成员国违反欧盟法之国家责任的欧盟法院。" loading="lazy" />
+<figcaption>在Francovich案（1991年）中确立成员国违反欧盟法之国家责任的欧盟法院。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Francovich v. Italy（Joined Cases C-6/90 and C-9/90, 1991）：** 法院确立了成员国因未能转化欧盟指令而对个人造成损害的赔偿责任。法院认定国家责任"是条约体系所固有的"，对于确保欧盟法的充分有效性是必要的。
 

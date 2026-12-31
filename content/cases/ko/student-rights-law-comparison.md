@@ -4,7 +4,8 @@ name: "학생 권리: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["교육법", "헌법", "청소년 권리"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Mary_and_John_Tinker_show_black_armbands.jpg/1280px-Mary_and_John_Tinker_show_black_armbands.jpg"
+imageCredit: "UPI, <a href=\"https://commons.wikimedia.org/wiki/File:Mary_and_John_Tinker_show_black_armbands.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Students%27_rights"
 lastUpdated: "2026-03-11"
@@ -73,6 +74,11 @@ lastUpdated: "2026-03-11"
 
 미국의 학생 권리는 주로 연방대법원이 해석한 헌법 조항에서 도출되며, 연방 법률로 보충된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Bong_Hits_for_Jesus.jpg/1280px-Bong_Hits_for_Jesus.jpg" alt="Morse v. Frederick(2007)에서 문제가 된 &quot;Bong Hits 4 Jesus&quot; 현수막." loading="lazy" />
+<figcaption>Morse v. Frederick(2007)에서 문제가 된 "Bong Hits 4 Jesus" 현수막.<span class="credit">Mlschafer at en.wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Bong_Hits_for_Jesus.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 주요 연방대법원 판결
 
 **Tinker v. Des Moines Independent Community School District, 393 U.S. 503 (1969):** 학생들이 베트남전 항의를 위해 검은 완장을 착용하고 정학 처분을 받았다. 대법원은 학생이 학교에서도 수정헌법 제1조의 권리를 보유하며, 표현이 "학교 운영에서 적절한 징계의 요건을 실질적으로 상당히 방해"하지 않는 한 보호된다고 판시하였다. 이 사건은 학생이 헌법상의 "사람"으로서 학교가 존중해야 할 권리를 가진다는 기본 원칙을 확립하였다.
@@ -108,6 +114,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일의 학생 권리는 기본법(Grundgesetz)과 16개 주의 학교법(Schulgesetze)에 의해 규율된다. 기본법 제7조 제1항은 전체 학교 제도를 국가 감독(Schulaufsicht) 하에 두지만, 이 권한은 학생의 기본권에 의해 제한된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg" alt="카를스루에의 독일 연방헌법재판소. 학교 규율도 학생의 기본권과 의회유보 원칙의 적용을 받는다고 본다." loading="lazy" />
+<figcaption>카를스루에의 독일 연방헌법재판소. 학교 규율도 학생의 기본권과 의회유보 원칙의 적용을 받는다고 본다.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 헌법적 보호
 
@@ -149,6 +160,11 @@ lastUpdated: "2026-03-11"
 ### 제1의정서 제2조 -- 교육받을 권리
 
 "어떠한 사람도 교육받을 권리를 박탈당하지 아니한다. 국가는 교육 및 교수에 관하여 수행하는 모든 기능의 행사에 있어서 부모가 자신의 종교적·철학적 신념에 따라 교육 및 교수가 이루어지도록 보장할 권리를 존중하여야 한다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="유럽인권재판소 법정. Campbell and Cosans v. UK(1982)는 학교 규율에서 부모의 신념을 존중해야 한다고 보았다." loading="lazy" />
+<figcaption>유럽인권재판소 법정. Campbell and Cosans v. UK(1982)는 학교 규율에서 부모의 신념을 존중해야 한다고 보았다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ECHR은 이 조항을 광범위하게 해석하여 왔다:
 

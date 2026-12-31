@@ -4,7 +4,8 @@ name: "軍事法と軍紀：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史的"
 occupation: ["法制史", "比較法", "軍事法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Trajan%27s_Column.jpg/1280px-Trajan%27s_Column.jpg"
+imageCredit: "Wknight94, <a href=\"https://commons.wikimedia.org/wiki/File:Trajan%27s_Column.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Military_justice"
 lastUpdated: "2026-03-16"
@@ -41,6 +42,11 @@ lastUpdated: "2026-03-16"
 
 ヒッタイトの属国条約は従属する支配者に対して軍事的義務を課し、命令に応じて軍隊を提供すること、および脱走兵を匿わないことを要求した。ハットゥシリ3世とラムセス2世の間の条約（紀元前1259年頃）は、現存する最古の国際条約の一つであるが、軍事的脱走兵を含む逃亡者の引渡しに関する規定を含み、青銅器時代においてすら軍事法の国際的側面があったことを示している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Ankara_Anatolian_Civilizations_Carchemish_orthostats_Long_Wall_Warriors_in_2011_03.jpg/1280px-Ankara_Anatolian_Civilizations_Carchemish_orthostats_Long_Wall_Warriors_in_2011_03.jpg" alt="カルケミシュ出土の新ヒッタイトのオルトスタットに刻まれた戦士たち（前900–700年）、アンカラのアナトリア文明博物館。" loading="lazy" />
+<figcaption>カルケミシュ出土の新ヒッタイトのオルトスタットに刻まれた戦士たち（前900–700年）、アンカラのアナトリア文明博物館。<span class="credit">Dosseman, <a href="https://commons.wikimedia.org/wiki/File:Ankara_Anatolian_Civilizations_Carchemish_orthostats_Long_Wall_Warriors_in_2011_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ローマ法
 
 ### 共和政期の軍紀
@@ -70,6 +76,11 @@ lastUpdated: "2026-03-16"
 唐律疏議（653年）は衛禁律の章に包括的な軍事規定を含んでいた。第63条は軍事召集への不応に対する刑罰を規定した。指定された期限内に報告しない場合は杖100回、敵が国境にいるときに報告しない場合は絞首刑に加重された。第64条は無断後退を取り上げた。敵と交戦中に命令なく後退した指揮官には死刑が科された。唐の軍防令は、陣営規律、衛兵任務、通信制度、および指揮系統についてさらに詳細を提供した。
 
 明代（1368-1644年）は、衛所制度を通じて独特の軍事法制度を発展させた。世襲の軍戸は民戸とは別に登記され、五軍都督府を通じて管理される軍事法に規律された。明の軍事法典は脱走（敵への脱走は死刑、無断離脱は杖100回および辺境勤務）、怯懦（戦闘を逃れた指揮官は死刑）、および不服従に対して厳格な刑罰を規定した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Bamboo_book_-_binding_-_UCR.jpg/1280px-Bamboo_book_-_binding_-_UCR.jpg" alt="竹簡で綴られた孫子『孫子兵法』。" loading="lazy" />
+<figcaption>竹簡で綴られた孫子『孫子兵法』。<span class="credit">vlasta2, bluefootedbooby on flickr.com, <a href="https://commons.wikimedia.org/wiki/File:Bamboo_book_-_binding_-_UCR.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 朝鮮および日本の軍事法
 

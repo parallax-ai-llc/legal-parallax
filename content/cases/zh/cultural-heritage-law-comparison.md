@@ -4,7 +4,8 @@ name: "文化遗产保护：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["娱乐法", "文化财产", "国际法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Benin_Bronzes%2C_Horniman_Museum.jpg/1280px-Benin_Bronzes%2C_Horniman_Museum.jpg"
+imageCredit: "Photograph by Mike Peel ( www.mikepeel.net )., <a href=\"https://commons.wikimedia.org/wiki/File:Benin_Bronzes,_Horniman_Museum.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Cultural_heritage"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 
 韩国的文化遗产保护体系反映了该国丰富的文化遗产以及日本殖民统治时期（1910-1945年）和朝鲜战争（1950-1953年）期间遭受的惨痛损失。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg/1280px-Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg" alt="首尔景福宫勤政殿" loading="lazy" />
+<figcaption>首尔景福宫一带依据1962年《文化财保护法》被指定为史迹。<span class="credit">Basile Morin, <a href="https://commons.wikimedia.org/wiki/File:Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **《文化财保护法》（문화재보호법，1962年）：** 这部综合性法律建立了有形和无形文化遗产的分类、指定、管理和保护制度。隶属于行政安全部的文化财厅（문화재청，CHA）是主要监管机构。
 
 **分类体系：**
@@ -50,6 +56,11 @@ lastUpdated: "2026-03-11"
 ### 归还努力
 
 韩国是追求归还殖民时期及此后被移走的文化财产方面最积极的国家之一。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Exterior_of_the_National_Museum_of_Korea_in_Seoul.jpg/1280px-Exterior_of_the_National_Museum_of_Korea_in_Seoul.jpg" alt="首尔国立中央博物馆外观" loading="lazy" />
+<figcaption>2011年以可续期借展方式从法国国家图书馆归还的297册外奎章阁图书现藏于国立中央博物馆。<span class="credit">Ethan Doyle White, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_the_National_Museum_of_Korea_in_Seoul.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **重要归还案例：**
 - **朝鲜王朝仪轨（조선왕조의궤，2011年）：** 在外交谈判和2010年恰逢日本吞并韩国百周年的双边协议之后，1,205册朝鲜王朝仪轨从日本归还。
@@ -132,6 +143,11 @@ NAGPRA 2024年修订规则于2024年1月12日生效，通过以下方式加强�
 ### 欧洲人权法院判例法
 
 **Beyeler v. Italy（大法庭，申请号33202/96，2000年）：** 法院认定意大利违反了第1议定书第1条，因为意大利对申请人购买的一幅梵高画作行使了优先购买权。法院裁定，虽然文化遗产保护是干预财产权的正当目的，但干预必须符合比例原则，而当局的行为（多年延迟行使优先购买权同时从画作升值中受益）是不成比例的。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>大审判庭在Beyeler v. Italy案（2000年）中认定，意大利迟迟才对一幅梵高画作行使优先购买权，构成对财产权的不相称干预。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Kozacioglu v. Turkey（大法庭，申请号2334/03，2009年）：** 法院认定土耳其违反了第1议定书第1条，因为对一座登录历史建筑的征收补偿未能反映该建筑的额外遗产价值。法院裁定补偿必须与财产的全部价值合理相关，包括其文化意义。
 

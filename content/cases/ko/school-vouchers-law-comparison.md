@@ -4,7 +4,8 @@ name: "학교 바우처: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["교육법", "헌법", "공공정책"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Central_High_School_%28Cleveland%29.jpg/1280px-Central_High_School_%28Cleveland%29.jpg"
+imageCredit: "Gesetzlich geshulzt in Detschland, <a href=\"https://commons.wikimedia.org/wiki/File:Central_High_School_(Cleveland).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/School_voucher"
 lastUpdated: "2026-03-11"
@@ -58,6 +59,11 @@ lastUpdated: "2026-03-11"
 
 미국은 수정헌법 제1조의 종교 조항을 해석하는 일련의 대법원 판결에 의해 형성된, 세계에서 가장 광범위하고 논쟁적인 학교 바우처 체계를 발전시켜 왔다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사. Zelman v. Simmons-Harris(2002)에서 클리블랜드 바우처 제도를 합헌으로 보았고, Carson v. Makin(2022)에서 그 원칙을 확장했다." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사. Zelman v. Simmons-Harris(2002)에서 클리블랜드 바우처 제도를 합헌으로 보았고, Carson v. Makin(2022)에서 그 원칙을 확장했다.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 주요 대법원 판결
 
 **Zelman v. Simmons-Harris, 536 U.S. 639 (2002):** 법원은 학부모가 종교계 학교를 포함한 사립학교에서 공적 재원 바우처를 사용할 수 있도록 허용한 클리블랜드의 학교 바우처 프로그램을 합헌으로 판시하였다. 5대 4 판결에서 법원은 해당 프로그램이 종교에 대해 중립적이고, 학교가 아닌 학부모에게 직접 지원을 제공하며, 종교적 및 비종교적 선택지 간의 진정한 선택을 제공하였으므로 국교금지조항을 위반하지 않는다고 판시하였다.
@@ -88,6 +94,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 사립학교에 대한 공적 재정 지원에 대한 독일의 접근 방식은 공식적인 바우처 메커니즘 없이 바우처와 유사한 체계를 구축하는 독특한 헌법적 체계에 기반하고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Waldorfschule_Kiel_-_Haupthaus.jpg/1280px-Waldorfschule_Kiel_-_Haupthaus.jpg" alt="킬의 발도르프 학교. 사립 대체학교(Ersatzschule)는 기본법 제7조 제4항에 따라 상당한 국고 지원을 받는다." loading="lazy" />
+<figcaption>킬의 발도르프 학교. 사립 대체학교(Ersatzschule)는 기본법 제7조 제4항에 따라 상당한 국고 지원을 받는다.<span class="credit">Simmmox, <a href="https://commons.wikimedia.org/wiki/File:Waldorfschule_Kiel_-_Haupthaus.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **기본법 제7조 제4항 -- Privatschulfreiheit:**
 
@@ -132,6 +143,11 @@ lastUpdated: "2026-03-11"
 ### 제1의정서 제2조 -- 교육권
 
 "누구도 교육권을 거부당하지 아니한다. 국가는 교육 및 교수와 관련하여 수행하는 기능의 행사에 있어 부모의 종교적 및 철학적 신념에 따른 교육과 교수를 보장받을 권리를 존중하여야 한다."
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="프랑스 스트라스부르의 유럽인권재판소. Kjeldsen, Busk Madsen and Pedersen v. Denmark(1976)는 제1의정서상 교육에 관한 부모의 권리를 해석했다." loading="lazy" />
+<figcaption>프랑스 스트라스부르의 유럽인권재판소. Kjeldsen, Busk Madsen and Pedersen v. Denmark(1976)는 제1의정서상 교육에 관한 부모의 권리를 해석했다.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 주요 유럽인권재판소 판례
 

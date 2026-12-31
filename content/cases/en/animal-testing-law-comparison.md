@@ -4,7 +4,8 @@ name: "Animal Testing: Cross-Jurisdictional Comparison"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Comparative Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Lab_mice_436262.jpg/1280px-Lab_mice_436262.jpg"
+imageCredit: "Understanding Animal Research, <a href=\"https://commons.wikimedia.org/wiki/File:Lab_mice_436262.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Animal_testing"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ South Korea's approach reflects a tension between its significant biomedical res
 The United States regulates animal testing through a multi-layered system of federal statutes, regulations, and institutional policies:
 
 **Animal Welfare Act (7 U.S.C. §§ 2131-2159, AWA, 1966, amended 1970, 1976, 1985, 2002, 2008):**
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/1280px-United_States_Capitol_-_west_front.jpg" alt="The United States Capitol, seat of Congress, in Washington, D.C." loading="lazy" />
+<figcaption>The United States Capitol, seat of Congress, in Washington, D.C.<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 The AWA is the primary federal statute governing the treatment of animals in research. Key provisions include:
 
@@ -149,6 +155,11 @@ The ECHR framework addresses animal testing through the intersection of several 
 - **BUAV v. United Kingdom (Commission, 1997, App. No. 35889/97):** The British Union for the Abolition of Vivisection challenged the UK's licensing of animal experiments. The Commission declared the application inadmissible, finding that the regulatory framework provided adequate procedural safeguards.
 
 **EU Directive 2010/63/EU on the Protection of Animals Used for Scientific Purposes:**
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="The Berlaymont building in Brussels, headquarters of the European Commission." loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, headquarters of the European Commission.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 - **Article 1(1) -- Objective:** Establishes "the full replacement of procedures on live animals for scientific and educational purposes as soon as it is scientifically possible."
 - **Article 4 -- Principle of Replacement, Reduction, and Refinement (Three Rs):** Member states must ensure that an animal procedure is not carried out where a scientifically satisfactory non-animal method is available.

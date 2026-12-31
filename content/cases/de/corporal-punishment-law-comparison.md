@@ -4,7 +4,8 @@ name: "Körperliche Züchtigung: Rechtsvergleichende Analyse"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Strafrecht", "Rechtsvergleichung"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG"
+imageCredit: "Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Corporal_punishment"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ Die Regulierung der körperlichen Züchtigung in Südkorea hat in den letzten zw
 ### Bemerkenswerte Fälle
 
 **Entscheidung des Verfassungsgerichts zur körperlichen Züchtigung in Schulen (2006):** Das Verfassungsgericht von Korea befasste sich mit der Verfassungsmäßigkeit der körperlichen Züchtigung in Schulen im Zusammenhang mit einem Lehrer, der einen Schüler schlug. Während das Gericht das Missbrauchspotenzial anerkannte, verzichtete es darauf, jede Form der körperlichen Züchtigung in Schulen für verfassungswidrig zu erklären, und betonte stattdessen die Notwendigkeit klarer Richtlinien und Verhältnismäßigkeit. Diese Entscheidung ging dem gesetzlichen Verbot von 2011 voraus.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="Gebäude des Verfassungsgerichts der Republik Korea in Seoul" loading="lazy" />
+<figcaption>2006 erklärte das koreanische Verfassungsgericht körperliche Strafen in Schulen nicht generell für verfassungswidrig, betonte aber die Notwendigkeit klarer Grenzen.<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Seoul Family Court, Auslegung von Art. 915 (2019):** Vor der Streichung von Artikel 915 im Jahr 2021 schränkte das Seoul Family Court den Anwendungsbereich der zulässigen „Disziplinarmaßnahmen" zunehmend ein und entschied, dass jeder körperliche Kontakt, der Schmerz verursachen sollte, die Grenzen legitimer Disziplin überschritt. Diese Rechtsprechungslinie trug dazu bei, die Argumente für die gesetzgeberische Abschaffung zu untermauern.
 
@@ -97,6 +103,11 @@ Körperliche Züchtigung durch Eltern ist in allen 50 Bundesstaaten unter der Co
 
 **Ingraham v. Wright, 430 U.S. 651 (1977):** James Ingraham, ein 14-jähriger Schüler in Dade County, Florida, wurde so schwer mit einem Paddel geschlagen, dass er medizinische Behandlung benötigte und mehrere Tage Schule verpasste. Die 5-4-Entscheidung des Supreme Court, dass der Achte Verfassungszusatz nicht für körperliche Züchtigung in Schulen gilt, bleibt der maßgebliche Bundespräzedenzfall, obwohl er von der American Academy of Pediatrics, der American Medical Association und zahlreichen internationalen Menschenrechtsgremien kritisiert wurde.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Gebäude des US Supreme Court in Washington, D.C." loading="lazy" />
+<figcaption>In Ingraham v. Wright (1977) entschied der US Supreme Court mit 5 zu 4 Stimmen, dass der achte Verfassungszusatz auf körperliche Züchtigung an öffentlichen Schulen nicht anwendbar ist.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Jackson v. Bishop, 404 F.2d 571 (8th Cir. 1968):** Das Bundesberufungsgericht für den Achten Bezirk entschied in einer Stellungnahme von Richter (später Justice) Harry Blackmun, dass körperliche Züchtigung in Gefängnissen gegen den Achten Verfassungszusatz verstößt. Während dieser Fall den strafrechtlichen Kontext und nicht Schulen betrifft, schuf er einen wichtigen Präzedenzfall, der institutionelle von elterlicher Disziplin unterscheidet.
 
 **Gonzalez v. Mailliard (N.D. Cal. 1971):** Ein Bundesbezirksgericht hob das kalifornische Gesetz zur körperlichen Züchtigung als verfassungswidrig vage auf, obwohl der Fall aus verfahrensrechtlichen Gründen aufgehoben wurde und keinen verbindlichen Präzedenzfall schuf.
@@ -108,6 +119,11 @@ Körperliche Züchtigung durch Eltern ist in allen 50 Bundesstaaten unter der Co
 ### Rechtsrahmen
 
 Deutschland erließ eines der umfassendsten Verbote körperlicher Züchtigung weltweit durch das Gesetz zur Ächtung von Gewalt in der Erziehung, das am 8. November 2000 in Kraft trat. Die zentrale Bestimmung lautet:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Reichstagsgebäude in Berlin, Sitz des Bundestages" loading="lazy" />
+<figcaption>Das vom Bundestag beschlossene Gesetz zur Ächtung von Gewalt in der Erziehung gab Kindern seit dem 8. November 2000 in § 1631 Abs. 2 BGB ein Recht auf gewaltfreie Erziehung.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **§ 1631 Absatz 2 BGB (Bürgerliches Gesetzbuch):**
 
@@ -166,6 +182,11 @@ Die Europäische Menschenrechtskonvention befasst sich mit körperlicher Züchti
 ### Wichtige Rechtsprechung
 
 **Tyrer gegen Vereinigtes Königreich (1978), Beschwerde Nr. 5856/72:** Der grundlegende Fall zur körperlichen Züchtigung nach der EMRK. Anthony Tyrer, 15 Jahre alt, wurde von einem Jugendgericht auf der Isle of Man zu drei Schlägen mit einer Birkenrute verurteilt. Der Gerichtshof entschied mit 6 zu 1 Stimmen, dass die Birkenrute eine „erniedrigende Strafe" entgegen Artikel 3 darstellte, obwohl sie privat und von einem Polizisten statt öffentlich verabreicht wurde. Der Gerichtshof erklärte berühmt, dass „die Konvention ein lebendes Instrument ist, das im Lichte gegenwärtiger Bedingungen ausgelegt werden muss".
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>In Tyrer v. United Kingdom (1978) befand der Europäische Gerichtshof für Menschenrechte die gerichtlich angeordnete Prügelstrafe gegen einen Jugendlichen als erniedrigende Strafe im Sinne von Artikel 3.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Campbell und Cosans gegen Vereinigtes Königreich (1982), Beschwerden Nr. 7511/76 und 7743/76:** Zwei schottische Mütter fochten die Verwendung körperlicher Züchtigung (der „Tawse" -- ein Lederriemen) in staatlichen Schulen an. Der Gerichtshof stellte einen Verstoß gegen Artikel 2 des Protokolls Nr. 1 fest und entschied, dass die philosophische Ablehnung der körperlichen Züchtigung durch die Mütter zu respektieren sei. Da jedoch keines der Kinder tatsächlich geschlagen worden war, stellte der Gerichtshof keinen Verstoß gegen Artikel 3 fest.
 

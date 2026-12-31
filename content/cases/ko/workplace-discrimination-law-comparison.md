@@ -4,7 +4,8 @@ name: "직장 내 차별: 다국가 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["노동법", "시민권", "평등 보호"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/National_Human_Rights_Commission_of_Korea.jpg/1280px-National_Human_Rights_Commission_of_Korea.jpg"
+imageCredit: "EllalineSeoul, <a href=\"https://commons.wikimedia.org/wiki/File:National_Human_Rights_Commission_of_Korea.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Employment_discrimination"
 lastUpdated: "2026-03-11"
@@ -73,6 +74,11 @@ lastUpdated: "2026-03-11"
 
 대법원의 6대 3 판결 Bostock v. Clayton County, 590 U.S. 644에서 Title VII의 "성별 때문에" 차별 금지가 성적지향과 성별 정체성에 근거한 차별을 포괄한다고 판시하였다. 다수 의견을 작성한 고서치 대법관은 성적지향이나 트랜스젠더 정체성을 이유로 한 차별이 성별에 근거한 차별 없이는 불가능하다고 논증하였다. 이 판결은 약 710만 명의 LGBTQ+ 근로자에게 연방 고용 차별 보호를 확대하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="미국 연방대법원 청사" loading="lazy" />
+<figcaption>Bostock v. Clayton County(2020)에서 민권법 제7편이 성적 지향·성별 정체성에 따른 차별을 금지한다고 판결한 미국 연방대법원.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 분석 체계
 
 법원은 주장되는 차별 유형에 따라 다른 분석 체계를 적용한다:
@@ -88,6 +94,11 @@ Title VII는 사용자 규모에 따라 전보적 및 징벌적 손해배상에 
 ### EEOC 시행
 
 EEOC는 2023 회계연도에 약 81,055건의 고용 차별 고발을 접수하여 $6억 6,500만의 금전적 구제를 확보하였다. 고발 절차는 소송 제기 전 행정적 소진을 요구하며, EEOC가 조사를 실시하고 조정을 시도한다. EEOC는 신청인을 대신하여 소송을 제기하거나 민간 소송을 허용하는 "소송 제기 권리" 통지를 발부할 수 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b2/Seal_of_the_United_States_Equal_Employment_Opportunity_Commission.svg" alt="미국 고용평등위원회(EEOC) 인장" loading="lazy" />
+<figcaption>2023 회계연도에 약 8만 1천 건의 차별 진정을 접수한 고용평등위원회(EEOC)의 인장.<span class="credit">U.S. Government, <a href="https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Equal_Employment_Opportunity_Commission.svg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 독일
 
@@ -149,11 +160,21 @@ AGG 제25조에 따라 설립된 연방차별금지기관은 차별 피해자에
 
 **Achbita v. G4S (Case C-157/15, 2017) 및 Bougnaoui v. Micropole (Case C-188/15, 2017):** 이 동반 사건은 눈에 보이는 종교적 상징을 금지하는 사용자 정책을 다루었다. Achbita에서 법원은 모든 종교적, 정치적, 철학적 상징의 착용을 금지하는 중립적 복장 규정이 직접 차별을 구성하지 않는다고 판시하였다. Bougnaoui에서 법원은 이슬람 히잡을 착용한 근로자의 서비스 제공을 원하지 않는 고객의 요청이 진정한 직업상 요건을 구성하지 않는다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Court_of_Justice_of_the_European_Union_Luxembourg_05.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_05.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>P v. S(1996)부터 Achbita(2017)에 이르는 판결로 EU 차별금지법의 적용 범위를 정해 온 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### ECHR
 
 **제14조:** 협약상 권리의 향유에서의 차별을 금지한다. 독립적 평등 조항이 아니라 다른 협약상 권리와 함께 원용되어야 한다. 의정서 제12호(2000)는 독립적 차별 금지를 제공하지만 20개국만이 비준하였다.
 
 **Eweida and Others v. United Kingdom (Application No. 48420/10, 2013년 1월 15일 판결):** 직장에서의 종교적 차별을 다룬 네 개의 병합 사건. 법원은 눈에 보이는 십자가 착용을 금지당한 브리티시에어웨이즈 직원에 대해서는 제9조(종교의 자유) 위반을 인정하였으나, 장신구 금지 대상인 간호사, 동성 시민 결합 집행을 거부한 혼인 등기관, 동성 커플에 대한 서비스 제공을 거부한 상담사에 대해서는 위반을 인정하지 않았다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 건물" loading="lazy" />
+<figcaption>고용 사건에서 제14조의 차별금지 보장을 적용하는 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

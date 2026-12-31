@@ -4,7 +4,8 @@ name: "不公正な商慣行：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["契約法", "消費者保護", "競争法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/The_Apex_Building%2C_headquarters_of_the_Federal_Trade_Commission%2C_on_Constitution_Avenue_and_7th_Streets_in_Washington%2C_D.C.jpg/1280px-The_Apex_Building%2C_headquarters_of_the_Federal_Trade_Commission%2C_on_Constitution_Avenue_and_7th_Streets_in_Washington%2C_D.C.jpg"
+imageCredit: "Harrison Keely, <a href=\"https://commons.wikimedia.org/wiki/File:The_Apex_Building,_headquarters_of_the_Federal_Trade_Commission,_on_Constitution_Avenue_and_7th_Streets_in_Washington,_D.C.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Unfair_business_practices"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ lastUpdated: "2026-03-11"
 ### KFTC執行
 
 公正取引委員会は、不公正な商慣行を職権またはの申告に基づいて調査し、不公正慣行の停止および是正措置の公表を求める是正命令を発し、違反に対し関連売上高の最大10％の課徴金（과징금）を課し、刑事訴追のための告発を行う権限を有する。2024年にKFTCは競争法および公正取引執行全体で約1兆2,000億ウォン（約9億ドル）の課徴金を課した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="政府世宗庁舎にある韓国公正取引委員会（KFTC）。" loading="lazy" />
+<figcaption>政府世宗庁舎にある韓国公正取引委員会（KFTC）。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 表示・広告の公正化に関する法律
 
@@ -134,6 +140,11 @@ UWG第3条第3項の附則（Anhang zu § 3 Abs. 3）は、事案ごとの評価
 ### CJEU判例法
 
 **Canal Digital Danmark A/S事件（Case C-611/14、2016年）：** 裁判所は同指令における「購入への勧誘」の定義および製品の特性と価格を提示する商業的通信において開示されなければならない情報を明確にした。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Court_of_Justice_of_the_European_Union_Luxembourg_05.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_05.jpg" alt="ルクセンブルクの欧州連合司法裁判所（CJEU）。不公正取引方法指令の解釈を判例で示してきた。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所（CJEU）。不公正取引方法指令の解釈を判例で示してきた。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Verband Sozialer Wettbewerb eV v. TofuTown.com GmbH事件（Case C-422/16、2017年）：** 主に食品表示に関する事件であるが、裁判所は製品の性質について消費者を誤認させる製品名称に不公正商慣行の原則を適用した。
 

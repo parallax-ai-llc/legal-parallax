@@ -4,7 +4,8 @@ name: "Nuclear Liability: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Energy Law", "Tort Law", "International Treaty Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Fukushima_I_by_Digital_Globe.jpg/1280px-Fukushima_I_by_Digital_Globe.jpg"
+imageCredit: "Digital Globe, <a href=\"https://commons.wikimedia.org/wiki/File:Fukushima_I_by_Digital_Globe.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nuclear_liability"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ South Korea operates 25 commercial nuclear reactors at four sites (Kori/Shin-Kor
 
 The early closure of the Wolsong-1 reactor in 2019, ostensibly for economic reasons, became a major political controversy when allegations surfaced that the economic assessment justifying closure had been manipulated. The Board of Audit and Inspection (감사원) found in 2020 that Korea Hydro & Nuclear Power had underestimated the reactor's remaining economic value. The case raised important questions about the intersection of nuclear liability (decommissioning liability allocation), energy policy, and regulatory integrity.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Wolsong_%2804790183%29.jpg/1280px-Wolsong_%2804790183%29.jpg" alt="Wolsong Nuclear Power Plant in Gyeongju" loading="lazy" />
+<figcaption>Wolsong Nuclear Power Plant in Gyeongju, whose Unit 1 was closed early in 2019.<span class="credit">IAEA Imagebank, <a href="https://commons.wikimedia.org/wiki/File:Wolsong_(04790183).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Nuclear Phase-In Policy
 
 Unlike Germany, South Korea under the Yoon administration has embraced nuclear energy as a pillar of the energy transition, planning to increase nuclear's share of electricity generation to approximately 32-34% by 2036 and pursuing nuclear reactor exports. This policy orientation increases the importance of the nuclear liability framework as new reactors are planned and existing ones receive life extensions.
@@ -84,6 +90,11 @@ If damages exceed the total two-tier amount, Congress is required to "thoroughly
 
 **Reauthorization History:** Price-Anderson has been reauthorized and amended five times since 1957 (1966, 1975, 1988, 2005, and 2021). The 2021 reauthorization, included in the Infrastructure Investment and Jobs Act (Pub. L. 117-58), extended the Act through 2045 and included provisions for advanced reactor technologies and small modular reactors (SMRs).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Three_Mile_Island_%28color%29.jpg/1280px-Three_Mile_Island_%28color%29.jpg" alt="Three Mile Island Nuclear Generating Station" loading="lazy" />
+<figcaption>Three Mile Island Nuclear Generating Station in Pennsylvania, where Unit 2 suffered a partial meltdown in 1979.<span class="credit">United States Department of Energy, <a href="https://commons.wikimedia.org/wiki/File:Three_Mile_Island_(color).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -112,6 +123,11 @@ Germany's decision to phase out nuclear power, originally enacted in 2002 (AtG a
 
 Germany's final three nuclear reactors -- Isar 2, Neckarwestheim 2, and Emsland -- shut down on April 15, 2023. The nuclear liability framework remains relevant for decades due to the long tail of decommissioning activities and nuclear waste storage.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Isar_Nuclear_Power_Plant_Panorama.jpg/1280px-Isar_Nuclear_Power_Plant_Panorama.jpg" alt="Isar Nuclear Power Plant in Bavaria" loading="lazy" />
+<figcaption>Isar Nuclear Power Plant in Bavaria. Isar 2 was among Germany's last three reactors, shut down on 15 April 2023.<span class="credit">Captainmesh, <a href="https://commons.wikimedia.org/wiki/File:Isar_Nuclear_Power_Plant_Panorama.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU
 
 ### International Nuclear Liability Conventions
@@ -132,6 +148,11 @@ The international nuclear liability regime is built on two parallel systems of c
 
 **2004 Paris Protocol (not yet in force as of 2026):** Would increase operator liability to SDR 700 million (approximately 860 million euros), expand the definition of nuclear damage to include environmental damage, preventive measures, and economic loss, and extend the personal injury prescription period to 30 years.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Chernobyl_New_Safe_Confinement_August_2016.jpg/1280px-Chernobyl_New_Safe_Confinement_August_2016.jpg" alt="New Safe Confinement over reactor 4 at Chernobyl" loading="lazy" />
+<figcaption>The New Safe Confinement arch, completed in 2016 over the ruined reactor 4 at Chernobyl.<span class="credit">Cls14, <a href="https://commons.wikimedia.org/wiki/File:Chernobyl_New_Safe_Confinement_August_2016.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Compensation Tiers
 
 The Brussels Supplementary Convention establishes a three-tier compensation system (under the 2004 amendments, not yet in force):
@@ -149,6 +170,11 @@ The Brussels Supplementary Convention establishes a three-tier compensation syst
 **Tatar v. Romania (Application No. 67021/01, 2009):** While not a nuclear case, the Court's finding that states must conduct adequate environmental and health impact assessments before authorizing potentially hazardous industrial activities has been applied analogically to nuclear licensing decisions.
 
 **L.C.B. v. United Kingdom (Application No. 23413/94, 1998):** The applicant, daughter of a serviceman present at Christmas Island nuclear tests, alleged that the UK violated Article 2 (right to life) by failing to warn her parents of the risk of her developing leukemia. While the Court found no violation on the facts, it confirmed that Article 2 can require states to take positive measures to protect individuals from known radiation risks.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building in Strasbourg, seat of the European Court of Human Rights.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU Nuclear Safety Directive
 

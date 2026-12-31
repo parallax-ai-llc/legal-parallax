@@ -4,7 +4,8 @@ name: "Digitale Signaturen: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Technologierecht", "Vertragsrecht", "Authentifizierung"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Berlaymont_building_%28DSCF7542-DSCF7548%29.jpg/1280px-Berlaymont_building_%28DSCF7542-DSCF7548%29.jpg"
+imageCredit: "Trougnouf (Benoit Brummer), <a href=\"https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Digital_signature"
 lastUpdated: "2026-03-11"
@@ -46,6 +47,11 @@ Das Electronic Signature Act wurde mit Wirkung vom 10. Dezember 2020 grundlegend
 **Technologieneutraler Rahmen:** Das reformierte Gesetz erkennt jede an ein elektronisches Dokument angehängte oder logisch damit verbundene elektronische Information als gültige elektronische Signatur an, unabhängig von der zugrunde liegenden Technologie. Dies ermöglicht es blockchainbasierten Signaturen, biometrischer Authentifizierung, mobilbasierten Signaturen und anderen aufkommenden Technologien, rechtliche Gültigkeit zu erlangen.
 
 **Anerkannte elektronische Signaturdienste:** Eine neue Kategorie von "anerkannten elektronischen Signaturdiensten" (인정 전자서명) wurde etabliert, in der Anbieter eine staatliche Bewertung ihrer betrieblichen und technischen Fähigkeiten durch die Korea Internet & Security Agency (KISA, 한국인터넷진흥원) durchlaufen, jedoch keinen Monopolstatus erhalten.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="Die Nationalversammlung, die mit der Reform des Gesetzes über elektronische Signaturen 2020 das Monopol des staatlich akkreditierten Zertifikats abschaffte" loading="lazy" />
+<figcaption>Die Nationalversammlung, die mit der Reform des Gesetzes über elektronische Signaturen 2020 das Monopol des staatlich akkreditierten Zertifikats abschaffte<span class="credit">Alain Seguin at Flickr , from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Aktuelle Landschaft
 
@@ -116,6 +122,11 @@ Das deutsche Recht verlangt häufig die Schriftform für rechtlich bedeutsame Do
 
 Der deutsche Personalausweis hat seit 2010 eine elektronische Identifikationsfunktion (eID-Funktion) integriert, die eine sichere Online-Authentifizierung für E-Government-Dienste und Anwendungen des privaten Sektors ermöglicht. Stand 2024 tragen über 70 Millionen deutsche Personalausweise die eID-Funktion, doch die Nutzungsraten für die Online-Authentifizierung bleiben vergleichsweise niedrig.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/45/Mustermann_Deutscher_Personalausweis_%282010%29_Vorderseite.jpg" alt="Muster des 2010 eingeführten Personalausweises, dessen Chip die Online-Ausweisfunktion (eID) unterstützt" loading="lazy" />
+<figcaption>Muster des 2010 eingeführten Personalausweises, dessen Chip die Online-Ausweisfunktion (eID) unterstützt<span class="credit">Bundesrepublik Deutschland, Bundesministerium des Innern., <a href="https://commons.wikimedia.org/wiki/File:Mustermann_Deutscher_Personalausweis_(2010)_Vorderseite.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## EGMR & EU
 
 ### EU-Richtlinie über elektronische Signaturen 1999/93/EG
@@ -131,6 +142,11 @@ Die Verordnung über elektronische Identifizierung und Vertrauensdienste (eIDAS)
 **Vertrauensdiensteanbieter:** eIDAS legt einen Regulierungsrahmen für qualifizierte Vertrauensdiensteanbieter (QTSPs) fest, die strenge technische und organisatorische Anforderungen erfüllen, regelmäßigen Konformitätsbewertungen unterzogen und von nationalen Aufsichtsbehörden überwacht werden müssen. Die EU-Vertrauensliste veröffentlicht alle QTSPs in den Mitgliedstaaten.
 
 **Elektronische Siegel:** eIDAS führt elektronische Siegel für juristische Personen ein, analog zu elektronischen Signaturen für natürliche Personen, die es Organisationen ermöglichen, die Herkunft und Integrität von Dokumenten sicherzustellen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="Der Plenarsaal des Europäischen Parlaments in Straßburg" loading="lazy" />
+<figcaption>Der Plenarsaal des Europäischen Parlaments in Straßburg<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### eIDAS 2.0 (Verordnung (EU) 2024/1183)
 

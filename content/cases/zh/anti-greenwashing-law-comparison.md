@@ -4,7 +4,8 @@ name: "反漂绿法规：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "消费者保护"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Greenwashing_%284157080569%29.jpg/1280px-Greenwashing_%284157080569%29.jpg"
+imageCredit: "Johan Eklund, <a href=\"https://commons.wikimedia.org/wiki/File:Greenwashing_(4157080569).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Greenwashing"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 韩国的反漂绿制度通过消费者保护、环境和金融监管法律的组合运作。《关于标示广告公正化的法律》（표시·광고의 공정화에 관한 법률）是主要工具，禁止所有行业的虚假或夸大广告、欺骗性广告和不正当比较广告。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG/1280px-Korea_Fair_Trade_Commission%28South_Korea%29.JPG" alt="位于世宗政府综合大楼的韩国公平交易委员会。" loading="lazy" />
+<figcaption>位于世宗政府综合大楼的韩国公平交易委员会。<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### KFTC执法
 
@@ -60,6 +66,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 美国通过一般消费者保护和广告法律而非专门的绿色声明立法来处理漂绿问题。Federal Trade Commission Act第5条（15 U.S.C. Section 45）广泛禁止"影响商业的不公平或欺骗性行为或做法"，为FTC对误导性环境声明的执法提供法律依据。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg/1280px-2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg" alt="华盛顿特区的美国联邦贸易委员会（FTC）总部（Apex大楼）。" loading="lazy" />
+<figcaption>华盛顿特区的美国联邦贸易委员会（FTC）总部（Apex大楼）。<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2014-04-04-Federal-Trade-Commission-Building-Washington-DC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### FTC Green Guides (16 C.F.R. Part 260)
 
@@ -98,6 +109,11 @@ Lanham Act第43(a)条为因虚假或误导性广告（包括环境声明）而�
 ### 法律框架
 
 德国的反漂绿执法主要通过《反不正当竞争法》（Gesetz gegen den unlauteren Wettbewerb, UWG）运作，该法禁止误导性商业行为（UWG第5条），并提供强有力的私人执法机制，允许竞争对手、行业协会和消费者组织寻求禁令和赔偿。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国最高民事和刑事法院——联邦最高法院（BGH）。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国最高民事和刑事法院——联邦最高法院（BGH）。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-06-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### UWG漂绿判例法
 
@@ -169,6 +185,11 @@ BaFin作为综合金融监管机构，对德国金融机构执行SFDR和欧盟�
 - 关于可持续性特征（第8条产品）或可持续投资目标（第9条产品）的合同前和定期报告
 - 实体层面的主要不利影响声明
 - 产品层面的分类法一致性披露
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="斯特拉斯堡欧洲议会全体会议厅。" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲议会全体会议厅。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 欧洲证券和市场管理局（ESMA）于2024年6月发布了关于漂绿的最终报告，发现金融价值链中普遍存在误导性的可持续发展声明，并建议加强执法协调。
 

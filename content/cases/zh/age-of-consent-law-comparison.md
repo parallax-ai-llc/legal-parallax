@@ -4,7 +4,8 @@ name: "性同意年龄：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["刑法", "家庭法", "人权法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG"
+imageCredit: "Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Age_of_consent"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的性同意年龄法在2020年经历了变革性改革，将门槛从13岁提高到16岁——这一变化是儿童保护倡导者、联合国儿童权利委员会和国际人权组织二十多年来的呼吁。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="首尔汝矣岛的韩国国会议事堂。" loading="lazy" />
+<figcaption>首尔汝矣岛的韩国国会议事堂。<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **《刑法》第305条（형법 제305조——의제강간·의제강제추행）：** 2020年之前，该条款将与13岁以下的人发生性行为入刑，无论是否同意。2020年9月的修正案将该年龄提高至16岁，意味着与16岁以下的人发生的任何性行为构成法定强奸（의제강간），可处3年以上监禁，对16岁以下的人的任何性猥亵构成法定强制猥亵（의제강제추행），可处最高10年监禁或最高5,000万韩元罚款。
 
@@ -94,6 +100,11 @@ lastUpdated: "2026-03-11"
 
 德国在西方民主国家中维持最低的性同意年龄之一（14岁），但这一基线伴随着对14-17岁人群的分级保护系统。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="德国联邦议院所在地——柏林国会大厦。" loading="lazy" />
+<figcaption>德国联邦议院所在地——柏林国会大厦。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **StGB第176条——儿童性侵犯（Sexueller Missbrauch von Kindern）：** 对14岁以下的人或在其面前实施的性行为可处1至15年监禁。根据2021年6月《打击针对儿童的性暴力法》（Gesetz zur Bekämpfung sexualisierter Gewalt gegen Kinder），所有对14岁以下儿童的性侵犯从轻罪（Vergehen）重新归类为重罪（Verbrechen），最低刑期为一年。
 
 **StGB第174条——对被托管人的性侵犯（Sexueller Missbrauch von Schutzbefohlenen）：** 对被委托给行为人进行抚养、教育、培训或照护的18岁以下人实施的性行为可处3个月至5年监禁。该条款将信任关系中的有效性同意年龄提高至18岁。
@@ -120,6 +131,11 @@ lastUpdated: "2026-03-11"
 ### 《兰萨罗特公约》（2007年）
 
 《欧洲委员会关于保护儿童免受性剥削和性侵犯的公约》（CETS No. 201）于2007年10月25日在西班牙兰萨罗特岛开放签署，是解决儿童性剥削的最全面国际条约。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院人权大楼。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院人权大楼。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第18条——性侵犯：** 缔约国必须将与根据相关国内法尚未达到性行为法定年龄的儿童进行性活动入刑。第18条第2款要求各国确定禁止与儿童发生性活动的年龄。第18条第3款重要地规定，入刑条款"无意规范未成年人之间的自愿性活动。"
 

@@ -4,7 +4,8 @@ name: "ロビイング規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["選挙法", "腐敗防止法", "行政法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/1500_block_of_K_Street.JPG/1280px-1500_block_of_K_Street.JPG"
+imageCredit: "AgnosticPreachersKid, <a href=\"https://commons.wikimedia.org/wiki/File:1500_block_of_K_Street.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lobbying"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 韓国には包括的なロビイング登録法が存在しない。規制のアプローチは、合法的なアドボカシーのための透明性枠組みの創設ではなく、腐敗的な交流の禁止に重点を置いている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="ソウル汝矣島の国会議事堂" loading="lazy" />
+<figcaption>ソウル汝矣島の国会議事堂。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **不正請託及び金品等の収受の禁止に関する法律（부정청탁 및 금품등 수수의 금지에 관한 법률、2015年）：**
 
@@ -94,6 +100,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 米国は世界で最も包括的なロビイング規制枠組みを有している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="合衆国議会議事堂。議会に働きかけるロビイストはロビイング開示法に基づき登録しなければならない" loading="lazy" />
+<figcaption>合衆国議会議事堂。議会に働きかけるロビイストはロビイング開示法に基づき登録しなければならない。<span class="credit">Architect of the Capitol, <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **1995年ロビイング開示法（LDA、2 U.S.C. §§ 1601-1614）：**
 
@@ -163,6 +174,11 @@ FARAは1938年に制定され（当初はナチスのプロパガンダに対抗
 
 ドイツは数十年の議論を経て、2021年に初の包括的なロビイング透明性法を採択した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bundestag_Plenarsaal_24.06.2023_1.jpg/1280px-Bundestag_Plenarsaal_24.06.2023_1.jpg" alt="ベルリンの国会議事堂にある連邦議会本会議場" loading="lazy" />
+<figcaption>ベルリンの国会議事堂にある連邦議会本会議場。<span class="credit">Chaddy, <a href="https://commons.wikimedia.org/wiki/File:Bundestag_Plenarsaal_24.06.2023_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Lobbyregistergesetz（ロビー登録法、2021年、2022年1月1日施行）：**
 
 | 条文 | 要件 |
@@ -210,6 +226,11 @@ FARAは1938年に制定され（当初はナチスのプロパガンダに対抗
 
 義務的透明性登録簿に関する機関間協定（2021年）は、欧州議会、理事会、および欧州委員会を対象とする共同登録簿を設立した：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="欧州委員会の本部であるブリュッセルのベルレモン・ビル" loading="lazy" />
+<figcaption>欧州委員会の本部であるブリュッセルのベルレモン・ビル。<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 **登録要件：**
 
 | 要素 | 要件 |
@@ -240,6 +261,11 @@ FARAは1938年に制定され（当初はナチスのプロパガンダに対抗
 - **第176条：** 欧州議会のアクレディテーションには透明性登録簿への登録が必要
 - **インターグループ：** 特定の利益に関する議員の非公式グループは支援を開示しなければならない
 - **クーリングオフ：** 元欧州議会議員は欧州議会への即座のロビイングに制限を受ける
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="ストラスブールの欧州議会本会議場" loading="lazy" />
+<figcaption>ストラスブールの欧州議会本会議場。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### ECHR判例
 

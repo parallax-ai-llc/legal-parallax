@@ -4,7 +4,8 @@ name: "미디어 등급 분류 제도: 국가 간 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["엔터테인먼트법", "소비자 보호", "표현의 자유"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Columbia_City_Cinema_main_hall.jpg/1280px-Columbia_City_Cinema_main_hall.jpg"
+imageCredit: "Joe Mabel, <a href=\"https://commons.wikimedia.org/wiki/File:Columbia_City_Cinema_main_hall.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Content_rating"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ lastUpdated: "2026-03-11"
 
 **2006헌바109 결정 (2008):** 헌법재판소는 영화 등급 분류 제도의 합헌성을 인정하며, 유통 전 분류 요건이 분류 기관의 독립성, 절차적 안전장치 포함, 등급 결정에 대한 사법 심사 가능성이 보장되는 한, 헌법 제21조 제2항이 금지하는 위헌적 검열(검열)에 해당하지 않는다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="서울의 헌법재판소" loading="lazy" />
+<figcaption>서울의 헌법재판소<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **2011헌가25 결정 (2015):** 헌법재판소는 구 청소년보호법에서 적절한 절차적 보호 없이 행정기관이 "청소년유해매체물"을 지정할 수 있도록 한 조항이 제21조를 위반하는 사전 억제에 해당한다고 판시하며 위헌 결정을 내렸다.
 
 ### 온라인 콘텐츠 규제
@@ -92,6 +98,11 @@ lastUpdated: "2026-03-11"
 
 독일은 정부 감독 하에 산업 자율 규제 기관이 등급 권한을 행사하고, 포괄적인 법률적 체계 내에서 운영되는 혼합 모델을 운영한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/FSK-Karte.jpg/1280px-FSK-Karte.jpg" alt="독일에서 영화 상영 전에 보여 주는 FSK 연령 등급 카드" loading="lazy" />
+<figcaption>독일에서 영화 상영 전에 보여 주는 FSK 연령 등급 카드<span class="credit">Gmhofmann, <a href="https://commons.wikimedia.org/wiki/File:FSK-Karte.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **청소년보호법 (Jugendschutzgesetz, JuSchG):** 2021년에 전면 개정된 이 연방 법률은 유해한 미디어 콘텐츠로부터 미성년자를 보호하기 위한 체계를 수립한다. JuSchG는 소매 유통용 영화 및 비디오 게임의 분류를 규율하고, 미성년자에게 유해하다고 판단되는 콘텐츠를 "목록에 등재"(청소년 유해 미디어 목록에 게재)할 권한을 가진 연방아동청소년미디어보호청(BzKJ, 구 BPjM)을 설립한다.
 
 **FSK (Freiwillige Selbstkontrolle der Filmwirtschaft):** 1949년에 설립된 FSK는 극장 및 홈비디오 유통용 영화를 분류한다. "자발적 자율 규제"라는 명칭에도 불구하고, JuSchG에 따라 상업적 유통을 위해서는 FSK 분류가 사실상 의무적이다. FSK 등급(0, 6, 12, 16, 18)은 관련 주(Laender) 당국에 의해 채택될 때 법적 구속력을 갖는다.
@@ -127,6 +138,11 @@ lastUpdated: "2026-03-11"
 ### 유럽인권재판소 판례
 
 **Handyside v. United Kingdom (Application No. 5493/72, 1976):** 재판소는 제10조 제2항이 미성년자 보호를 포함한 "도덕 보호"를 위한 표현의 자유 제한을 허용한다고 확립하였다. 재판소는 국가가 자국의 국내 상황에 기반하여 콘텐츠 제한의 필요성을 판단할 수 있는 "평가의 여지"를 인정하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소 법정<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Wingrove v. United Kingdom (Application No. 17419/90, 1996):** 재판소는 성 테레사의 황홀한 환상을 묘사한 단편 영화에 대한 영국영화등급위원회의 인증 거부를 인정하며, 해당 거부가 국가의 평가의 여지 내에서 도덕 보호를 위한 비례적 표현 제한에 해당한다고 판시하였다.
 

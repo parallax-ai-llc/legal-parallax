@@ -4,7 +4,8 @@ name: "GVO-Regulierung: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Rechtsvergleichend"
 occupation: ["Agrarrecht", "Umweltrecht", "Lebensmittelsicherheit"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Corn_field.jpg/1280px-Corn_field.jpg"
+imageCredit: "Hyena, <a href=\"https://commons.wikimedia.org/wiki/File:Corn_field.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Regulation_of_genetically_modified_organisms"
 lastUpdated: "2026-03-11"
@@ -78,6 +79,11 @@ Südkorea entwickelt seinen regulatorischen Ansatz für neue Züchtungstechniken
 
 Die Vereinigten Staaten weisen die weltweit höchsten GV-Pflanzenakzeptanzraten auf:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Multicolor_soybeans_in_Hale_Township.jpg/1280px-Multicolor_soybeans_in_Hale_Township.jpg" alt="Sojabohnen auf einem US-Feld; der Großteil der US-Sojaanbaufläche entfällt auf gentechnisch veränderte Sorten." loading="lazy" />
+<figcaption>Sojabohnen auf einem US-Feld; der Großteil der US-Sojaanbaufläche entfällt auf gentechnisch veränderte Sorten.<span class="credit">Nyttend, <a href="https://commons.wikimedia.org/wiki/File:Multicolor_soybeans_in_Hale_Township.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 | Pflanze | GV-Akzeptanzrate (2024) |
 |---------|------------------------|
 | Sojabohnen | 95 % |
@@ -115,6 +121,11 @@ Deutschland wendet eines der weltweit strengsten GVO-Regulierungsregime an und k
 
 Das EuGH-Urteil in der Rechtssache Confédération paysanne u. a. (C-528/16, 25. Juli 2018) entschied, dass Organismen, die durch Verfahren der gezielten Mutagenese (einschließlich CRISPR-Cas9-Genom-Editierung) gewonnen werden, „gentechnisch veränderte Organismen" im Sinne der Richtlinie 2001/18/EG darstellen und daher den vollen GVO-Zulassungs-, Kennzeichnungs- und Rückverfolgbarkeitsanforderungen unterliegen. Das Urteil wies das Argument zurück, dass die Genom-Editierung als konventionelle Mutagenese behandelt werden sollte (die von der Richtlinie ausgenommen ist). Die Entscheidung hatte tiefgreifende Auswirkungen auf die europäische Agrarbiotechnologie und unterwarf genomeditierte Pflanzen faktisch demselben langwierigen und kostspieligen Zulassungsverfahren wie transgene GVO.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Der Gerichtshof der Europäischen Union, dessen Urteil Confédération paysanne (2018) genomeditierte Pflanzen dem GVO-Recht unterstellte." loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union, dessen Urteil Confédération paysanne (2018) genomeditierte Pflanzen dem GVO-Recht unterstellte.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Öffentliche Meinung
 
 Die deutsche öffentliche Ablehnung von GVO gehört zu den stärksten in Europa. Eurobarometer-Umfragen zeigen durchgängig, dass über 70 % der deutschen Verbraucher Bedenken gegenüber GV-Lebensmitteln hegen. Die Anti-GVO-Bewegung in Deutschland speist sich aus einem breiteren Umweltbewusstsein, der ökologischen Landbautradition und Misstrauen gegenüber Agrarkonzernen.
@@ -130,6 +141,11 @@ Das EU-GVO-Zulassungsverfahren nach Verordnung (EG) Nr. 1829/2003 umfasst:
 4. Abstimmung im Ständigen Ausschuss für Pflanzen, Tiere, Lebensmittel und Futtermittel (qualifizierte Mehrheit)
 5. Bei fehlender qualifizierter Mehrheit: Verweisung an den Berufungsausschuss
 6. Bei weiterhin fehlender qualifizierter Mehrheit: Die Kommission kann die Zulassung erteilen
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission, die GVO nach Prüfung durch die EFSA zulässt." loading="lazy" />
+<figcaption>Das Berlaymont-Gebäude in Brüssel, Sitz der Europäischen Kommission, die GVO nach Prüfung durch die EFSA zulässt.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 In der Praxis konnten die Mitgliedstaaten bei den meisten GVO-Zulassungen weder dafür noch dagegen qualifizierte Mehrheiten bilden, sodass die Kommission trotz politischer Blockade die Zulassung auf Grundlage positiver wissenschaftlicher EFSA-Stellungnahmen letztlich erteilte. Diese verfahrensrechtliche Dynamik hat anhaltende Kritik aus GVO-befürwortenden wie -ablehnenden Lagern hervorgerufen.
 

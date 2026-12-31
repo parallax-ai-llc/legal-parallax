@@ -4,7 +4,8 @@ name: "営業秘密：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["知的財産", "商事法", "労働法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Waymo_self-driving_car_front_view.gk.jpg/1280px-Waymo_self-driving_car_front_view.gk.jpg"
+imageCredit: "Grendelkhan, <a href=\"https://commons.wikimedia.org/wiki/File:Waymo_self-driving_car_front_view.gk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trade_secret"
 lastUpdated: "2026-03-11"
@@ -145,6 +146,11 @@ GeschGehGはドイツの雇用主に従業員の秘密保持に対するアプ�
 ### CJEU営業秘密判例法
 
 CJEUは同指令に基づく営業秘密判例法の発展を開始している。Roquette Frères SA（Case C-694/20, 2022年）において、裁判所は営業秘密保護と裁判記録へのアクセスとの関係を取り扱い、国内裁判所は裁判記録に含まれる営業秘密の開示を決定する際に、営業秘密保護と実効的な司法保護を受ける権利を衡量しなければならないと判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 内部告発者保護指令との関係
 

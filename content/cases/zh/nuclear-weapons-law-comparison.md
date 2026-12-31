@@ -4,7 +4,8 @@ name: "核武器政策：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["军事法", "国际法", "裁军法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Trinity_Detonation_T%26B.jpg/1280px-Trinity_Detonation_T%26B.jpg"
+imageCredit: "United States Department of Energy, <a href=\"https://commons.wikimedia.org/wiki/File:Trinity_Detonation_T%26B.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nuclear_weapons_and_the_United_States"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 - 加强核规划和战略方面的信息共享
 - 韩国在紧急情况下为美国核行动提供常规支持
 - 重申美国延伸威慑承诺
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/President_Joe_Biden_and_President_of_the_Republic_of_Korea_Yoon_Suk_Yeol_hold_a_joint_press_conference_on_Wednesday%2C_April_26%2C_2023_in_the_Rose_Garden_at_the_White_House.jpg/1280px-thumbnail.jpg" alt="2023年4月26日联合记者会上的乔·拜登总统与尹锡悦总统" loading="lazy" />
+<figcaption>2023年4月26日，乔·拜登总统与尹锡悦总统在白宫玫瑰园联合记者会上宣布《华盛顿宣言》。<span class="credit">The White House, <a href="https://commons.wikimedia.org/wiki/File:President_Joe_Biden_and_President_of_the_Republic_of_Korea_Yoon_Suk_Yeol_hold_a_joint_press_conference_on_Wednesday,_April_26,_2023_in_the_Rose_Garden_at_the_White_House.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 国内核辩论
 
@@ -113,6 +119,11 @@ lastUpdated: "2026-03-11"
 
 **法律争议：** 批评者认为北约核共享违反了NPT第I条和第II条，这两条禁止核武器国家向无核武器国家转让核武器，反之亦然。北约和参与国主张核共享是NPT谈判时已存在的做法，且控制权的转移仅在战时发生，届时NPT将不再适用。这一解释仍受到不结盟国家和裁军倡导者的质疑。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/B%C3%BCchel_Fliegerhorst.jpg/1280px-B%C3%BCchel_Fliegerhorst.jpg" alt="莱茵兰-普法尔茨州比歇尔空军基地" loading="lazy" />
+<figcaption>根据北约核共享安排存放美国B61炸弹的莱茵兰-普法尔茨州比歇尔空军基地。<span class="credit">Stahlkocher, <a href="https://commons.wikimedia.org/wiki/File:B%C3%BCchel_Fliegerhorst.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 政策辩论
 
 自俄罗斯入侵乌克兰以来，德国的核政策辩论加剧：
@@ -134,11 +145,21 @@ lastUpdated: "2026-03-11"
 
 该分裂判决（在自卫例外问题上7-7票，由院长Bedjaoui投决定票）仍是国际司法就核武器问题作出的最重要和最具争议性的声明。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Peace_Palace_The_Hague.jpg/1280px-Peace_Palace_The_Hague.jpg" alt="国际法院所在地海牙和平宫" loading="lazy" />
+<figcaption>1996年就核武器问题发表咨询意见的国际法院（ICJ）所在地——海牙和平宫。<span class="credit">Iamthestig, <a href="https://commons.wikimedia.org/wiki/File:Peace_Palace_The_Hague.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 《禁止核武器条约》（TPNW）
 
 TPNW于2017年7月7日通过，2021年1月22日生效，是首个全面禁止核武器的多边条约。第1条禁止缔约国开发、试验、生产、制造、获取、拥有、储存、使用或威胁使用核武器。
 
 截至2026年，94个国家已批准TPNW。没有核武器国家、北约成员国（包括德国）或美国核保护伞下的盟国（包括韩国和日本）签署或批准该条约。核武装和核依赖国家的缺席限制了TPNW的实际裁军影响，但支持者认为它建立了一个将逐步去合法化核武器的规范框架。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/United_Nations_Headquarters%2C_seen_from_an_NYC_Ferry_on_the_East_River.jpg/1280px-United_Nations_Headquarters%2C_seen_from_an_NYC_Ferry_on_the_East_River.jpg" alt="纽约联合国总部" loading="lazy" />
+<figcaption>2017年通过《禁止核武器条约》（TPNW）的纽约联合国总部。<span class="credit">Jdforrester, <a href="https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters,_seen_from_an_NYC_Ferry_on_the_East_River.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 无核武器区
 
@@ -198,6 +219,11 @@ TPNW于2017年7月7日通过，2021年1月22日生效，是首个全面禁止核
 ### 裁军与威慑
 
 核武器法中的根本张力在于裁军义务（NPT第VI条、国际法院咨询意见）与持续依赖核威慑之间。TPNW代表了通过全面禁止来解决这一张力的最宏大尝试，但其效力因核武装国家及其盟国未参与而受到限制。国际法院无法就极端自卫情况下核武器使用的合法性作出最终裁决，继续为核武装国家用以证明其武库合理性提供法律模糊性。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Genbaku_Dome04-r.JPG/1280px-Genbaku_Dome04-r.JPG" alt="广岛和平纪念碑（原爆圆顶）" loading="lazy" />
+<figcaption>保留着1945年8月6日原子弹爆炸后原貌的广岛和平纪念碑（原爆圆顶）。<span class="credit">Oilstreet, <a href="https://commons.wikimedia.org/wiki/File:Genbaku_Dome04-r.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.5">CC BY 2.5</a></span></figcaption>
+</figure>
 
 ## 时间线
 

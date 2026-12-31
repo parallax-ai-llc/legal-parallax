@@ -4,7 +4,8 @@ name: "Nuclear Energy: Cross-Jurisdictional Comparison"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Legal Analysis", "Criminal Law", "Comparative Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Kori_Nuclear_Power_Plant_%288505820845%29.jpg/1280px-Kori_Nuclear_Power_Plant_%288505820845%29.jpg"
+imageCredit: "IAEA Imagebank, <a href=\"https://commons.wikimedia.org/wiki/File:Kori_Nuclear_Power_Plant_(8505820845).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Nuclear_power"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ The Nuclear Safety Act requires all nuclear installations to obtain construction
 
 **Wolsong Unit 1 Early Closure (2019):** The decision to permanently shut down Wolsong Unit 1 before the end of its extended operating license generated significant legal and political controversy, with the Board of Audit and Inspection later concluding that KHNP had undervalued the reactor's economic viability, leading to ongoing litigation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Wolsong_%2804790183%29.jpg/1280px-Wolsong_%2804790183%29.jpg" alt="Wolsong Nuclear Power Plant in Gyeongju" loading="lazy" />
+<figcaption>Wolsong Nuclear Power Plant in Gyeongju, whose Unit 1 was closed early in 2019.<span class="credit">IAEA Imagebank, <a href="https://commons.wikimedia.org/wiki/File:Wolsong_(04790183).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## United States
 
 ### Federal Framework
@@ -76,6 +82,11 @@ The United States regulatory framework for nuclear energy is anchored by the Ato
 - **Government Indemnity:** If the combined primary and secondary layers are exhausted, Congress must consider additional relief measures.
 - **DOE Contractor Coverage:** Congress increased liability coverage for DOE contractors for nuclear incidents occurring outside the United States to $2 billion from $500 million.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/11555_Rockville_Pike_-_U.S._Nuclear_Regulatory_Commission_Building_-_Rockville.jpg/1280px-11555_Rockville_Pike_-_U.S._Nuclear_Regulatory_Commission_Building_-_Rockville.jpg" alt="Headquarters of the U.S. Nuclear Regulatory Commission in Rockville" loading="lazy" />
+<figcaption>Headquarters of the U.S. Nuclear Regulatory Commission in Rockville, Maryland.<span class="credit">Tony Webster, <a href="https://commons.wikimedia.org/wiki/File:11555_Rockville_Pike_-_U.S._Nuclear_Regulatory_Commission_Building_-_Rockville.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### State Variations
 
 While the NRC maintains exclusive federal jurisdiction over radiological safety, states retain authority over financial qualifications, rate-setting, need for power determinations, and environmental matters beyond radiological concerns. California's Warren-Alquist Act effectively imposed a moratorium on new nuclear construction by requiring a federally approved waste disposal solution before new plants could be approved. Vermont attempted to shut down the Vermont Yankee Nuclear Power Station through state legislation, but in *Entergy Nuclear Vermont Yankee, LLC v. Shumlin* (733 F.3d 393, 2d Cir. 2013), the court found that state action motivated by radiological safety concerns was preempted by federal law.
@@ -91,6 +102,11 @@ While the NRC maintains exclusive federal jurisdiction over radiological safety,
 **Fukushima-Related U.S. Regulatory Response:** Following the 2011 Fukushima Daiichi disaster, the NRC established a Near-Term Task Force that issued 12 safety recommendations, leading to orders requiring enhanced spent fuel pool instrumentation, hardened containment venting systems for boiling water reactors with Mark I and Mark II containments, and updated seismic and flooding hazard analyses for all operating reactors. These post-Fukushima requirements represented the most significant expansion of U.S. nuclear safety regulation since the TMI reforms.
 
 **NRC Combined License (COL) Process:** The 10 C.F.R. Part 52 combined license process, developed to streamline new reactor construction, allows the NRC to issue a single license authorizing both construction and operation, subject to inspections, tests, analyses, and acceptance criteria (ITAAC) verification prior to fuel loading. Vogtle Units 3 and 4 in Georgia, the first new U.S. nuclear reactors in a generation, were licensed under this process, with Unit 3 entering commercial operation in July 2023 and Unit 4 in April 2024.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Three_Mile_Island_%28color%29.jpg/1280px-Three_Mile_Island_%28color%29.jpg" alt="Three Mile Island Nuclear Generating Station" loading="lazy" />
+<figcaption>Three Mile Island Nuclear Generating Station in Pennsylvania, where Unit 2 suffered a partial meltdown in 1979.<span class="credit">United States Department of Energy, <a href="https://commons.wikimedia.org/wiki/File:Three_Mile_Island_(color).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## Germany
 
@@ -128,6 +144,11 @@ Germany's nuclear regulatory framework is governed by the Atomgesetz (Atomic Ene
 **E.ON, RWE, EnBW, and Vattenfall Constitutional Complaints (2016):** The four major nuclear operators jointly challenged the accelerated phase-out before the Federal Constitutional Court, arguing that the cancellation of previously granted electricity production quotas constituted an expropriation requiring full compensation. The Court's nuanced ruling acknowledged that the operators had legitimate expectations based on the 2010 lifetime extensions but upheld the government's authority to reverse course, requiring only targeted compensation for stranded investments specifically attributable to the 2010 amendments.
 
 **Asse II Mine Radioactive Waste Retrieval:** The Asse II salt mine in Lower Saxony, used as a repository for approximately 126,000 barrels of low- and intermediate-level radioactive waste between 1967 and 1978, has been the subject of decades of legal and environmental controversy due to brine intrusion threatening the integrity of the storage chambers. The Federal Office for the Safety of Nuclear Waste Management (BASE) ordered the retrieval of all waste from the mine, a process expected to take decades and cost billions of euros, raising complex questions about historical liability allocation among operators, the federal government, and the state of Lower Saxony.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Isar_Nuclear_Power_Plant_Panorama.jpg/1280px-Isar_Nuclear_Power_Plant_Panorama.jpg" alt="Isar Nuclear Power Plant in Bavaria" loading="lazy" />
+<figcaption>Isar Nuclear Power Plant in Bavaria. Isar 2 was among Germany's last three reactors, shut down on 15 April 2023.<span class="credit">Captainmesh, <a href="https://commons.wikimedia.org/wiki/File:Isar_Nuclear_Power_Plant_Panorama.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## ECHR / EU Framework
 
@@ -170,6 +191,11 @@ The international nuclear liability and safety regime is built on several IAEA-a
 
 **Convention on Supplementary Compensation (CSC, 1997):** The CSC establishes an additional tier of compensation funded by contributions from all contracting parties, supplementing the amounts available under the national liability regime. The United States ratified the CSC in 2008, and its entry into force in 2015 created a global supplementary fund, though participation remains limited.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Vienna_International_Centre_%28UNO%29.jpg/1280px-Vienna_International_Centre_%28UNO%29.jpg" alt="Vienna International Centre, headquarters of the IAEA" loading="lazy" />
+<figcaption>The Vienna International Centre, headquarters of the International Atomic Energy Agency (IAEA).<span class="credit">Erlingerl1, <a href="https://commons.wikimedia.org/wiki/File:Vienna_International_Centre_(UNO).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## Comparative Analysis
 
 | Aspect | South Korea | United States | Germany | ECHR / EU |
@@ -200,6 +226,11 @@ The international nuclear liability and safety regime is built on several IAEA-a
 **Nuclear-Powered Maritime Vessels:** The growing interest in nuclear-powered civil merchant ships raises liability questions that span nuclear law and maritime law. INLEX has examined whether existing nuclear liability conventions adequately address the unique risks posed by mobile nuclear installations, including the determination of the competent court, applicable law, and the responsibility of flag states versus port states.
 
 **Fusion Energy Regulation:** Several jurisdictions are considering how to regulate fusion energy, which does not fit within traditional fission-focused nuclear regulatory frameworks. The United States has proposed regulating fusion reactors as machines at the state level rather than under NRC jurisdiction. The United Kingdom has adopted a similar approach, regulating fusion under the Health and Safety at Work Act rather than the Nuclear Installations Act. The EU is examining whether the Euratom Treaty's provisions apply to fusion energy or whether new legislative instruments are needed.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Fukushima_I_by_Digital_Globe.jpg/1280px-Fukushima_I_by_Digital_Globe.jpg" alt="Fukushima Daiichi Nuclear Power Plant after the 2011 accident" loading="lazy" />
+<figcaption>Satellite view of the Fukushima Daiichi Nuclear Power Plant shortly after the March 2011 accident.<span class="credit">Digital Globe, <a href="https://commons.wikimedia.org/wiki/File:Fukushima_I_by_Digital_Globe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Liability Regime Comparison Detail
 

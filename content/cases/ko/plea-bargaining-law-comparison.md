@@ -4,7 +4,8 @@ name: "유죄 협상: 국가 간 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사 절차", "법원 절차", "양형"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Statua_Iustitiae.jpg"
+imageCredit: "Deval Kulshrestha, <a href=\"https://commons.wikimedia.org/wiki/File:Statua_Iustitiae.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Plea_bargain"
 lastUpdated: "2026-03-11"
@@ -108,6 +109,11 @@ North Carolina v. Alford, 400 U.S. 25 (1970)에 따르면, 피고인은 답변�
 
 **Brady v. United States, 397 U.S. 742 (1970):** 대법원은 사형을 피하기 위해 한 유죄 답변의 유효성을 인정하며, 잠재적 처벌을 제한하려는 동기에 의한 답변이 자발적이고 지능적으로 이루어진 경우 헌법적으로 강압적이지 않다고 확립하였다. 대법원은 유죄 답변이 "본질적으로 부적절한 협박, 허위 진술, 또는 약속에 의해 유도된" 경우가 아닌 한 유지되어야 한다는 기준을 제시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사." loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Boykin v. Alabama, 395 U.S. 238 (1969):** 대법원은 유죄 답변이 피고인이 포기하는 헌법적 권리를 충분히 인식한 상태에서 이해하고 자발적으로 한 것임을 기록이 적극적으로 입증하는 경우에만 헌법적으로 유효하다고 판시하였다.
 
 **Santobello v. New York, 404 U.S. 257 (1971):** 대법원은 유죄 협상을 "사법 운영의 필수적 구성 요소"로 인정하고, 검찰이 답변 합의의 일부로 약속을 한 경우 그 약속은 이행되어야 한다고 판시하였다. 정부의 답변 합의 위반은 특정 이행 또는 답변 철회를 요구한다.
@@ -136,6 +142,11 @@ North Carolina v. Alford, 400 U.S. 25 (1970)에 따르면, 피고인은 답변�
 ### 2013년 3월 19일 연방헌법재판소 판결
 
 연방헌법재판소(Bundesverfassungsgericht, BVerfG)는 2013년 3월 19일 유죄 협상에 관한 획기적 판결(2 BvR 2628/10, 2 BvR 683/11, 2 BvR 691/11)을 내렸다. 재판소는 실증적 연구에서 법정 안전장치에 대한 광범위한 비준수가 나타났음에도 StPO 제257c조의 규정이 "현재로서는 아직 위헌이 아니다"라고 판단하였다. 주요 판시 사항은 다음과 같다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="2013년 3월 19일 엄격한 조건 아래 형사 합의(Verständigung)를 합헌으로 본 카를스루에의 연방헌법재판소." loading="lazy" />
+<figcaption>2013년 3월 19일 엄격한 조건 아래 형사 합의(Verständigung)를 합헌으로 본 카를스루에의 연방헌법재판소.<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 - **조건부 합헌:** 법률적 체계가 기본법(Grundgesetz), 구체적으로 책임 원칙(Schuldprinzip), 실체적 진실 규명 의무(Amtsermittlungsgrundsatz), 공정한 재판을 받을 권리와 양립 가능하다고 판단되었다.
 - **비공식적 합의 금지:** StPO 제257c조의 법적 체계 밖에서 이루어진 합의는 허용되지 않는다. 소위 "비공식적 거래"(informelle Absprachen)는 헌법적 요건에 위반된다.
@@ -168,6 +179,11 @@ ECHR은 피고인이 유죄 협상을 통해 제6조의 특정 보장을 포기�
 ### 획기적 ECHR 판례법
 
 **Natsvlishvili and Togonidze v. Georgia(신청 번호 9043/05, 2014년 4월 29일 판결):** 유럽인권재판소가 유죄 협상 제도를 상세히 분석한 최초의 사건이다. 재판소는 제6조 제1항, 제6조 제2항 또는 의정서 제7호 제2조의 위반을 인정하지 않았다. 주요 판단:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁." loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - 신청인의 유죄 협상 수락은 "의심할 여지없이 의식적이고 자발적인 결정"이었으며 강압이나 허위 약속의 결과가 아니었다.
 - 재판소는 유죄 협상에 의한 유죄 판결에 대한 항소 심사 범위가 통상 재판에 의한 유죄 판결보다 정당하게 더 제한적일 수 있다고 인정하였다.

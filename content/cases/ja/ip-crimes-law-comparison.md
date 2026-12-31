@@ -4,7 +4,8 @@ name: "知的財産犯罪：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "知的財産", "著作権法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/CBP_Officers_Seize_Counterfeit_Goods_%2848536232982%29.jpg/1280px-CBP_Officers_Seize_Counterfeit_Goods_%2848536232982%29.jpg"
+imageCredit: "CBP Photography, <a href=\"https://commons.wikimedia.org/wiki/File:CBP_Officers_Seize_Counterfeit_Goods_(48536232982).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Intellectual_property"
 lastUpdated: "2026-03-11"
@@ -129,6 +130,11 @@ lastUpdated: "2026-03-11"
 
 **United States v. Hanjuan Jin（2014年）：** モトローラの元ソフトウェアエンジニアは、中国軍および中国の国有通信会社に利益をもたらす目的で通信技術に関する営業秘密を窃取したとして、経済スパイ法に基づき4年の懲役を宣告された。この事件は営業秘密窃取と国家安全保障上の懸念の交差を浮き彫りにした。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/MegaUpload_FBI-Banner.jpg/500px-MegaUpload_FBI-Banner.jpg" alt="Megauploadサイトに表示されたFBIの押収告知" loading="lazy" />
+<figcaption>2012年の刑事著作権侵害と組織犯罪の起訴後にMegauploadのドメインに表示されたFBIの押収告知。<span class="credit">FBI Anti-Piracy, <a href="https://commons.wikimedia.org/wiki/File:MegaUpload_FBI-Banner.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -182,6 +188,11 @@ lastUpdated: "2026-03-11"
 ### EUの法的枠組み
 
 欧州連合の知的財産執行に対するアプローチは、補完性の原則と加盟国間で刑法を調和させることの政治的困難さの両方を反映し、主に民事的であり刑事的ではない。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/EUIPO%2C_Alicante_01.jpg/1280px-EUIPO%2C_Alicante_01.jpg" alt="アリカンテの欧州連合知的財産庁（EUIPO）" loading="lazy" />
+<figcaption>知的財産権侵害に関する欧州オブザーバトリーを擁するアリカンテの欧州連合知的財産庁本部。<span class="credit">Varondán, <a href="https://commons.wikimedia.org/wiki/File:EUIPO,_Alicante_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **指令2004/48/EC（IPRED――知的財産権執行指令）：**
 

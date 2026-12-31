@@ -4,7 +4,8 @@ name: "내부고발자 보복: 국제 비교법적 분석"
 date: "2026-03-16"
 nationality: "국제"
 occupation: ["법률 분석", "비교법", "고용법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG"
+imageCredit: "AgnosticPreachersKid, <a href=\"https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Whistleblower_protection"
 lastUpdated: "2026-03-16"
@@ -94,6 +95,11 @@ lastUpdated: "2026-03-16"
 
 **대한항공 "땅콩 회항" 후속 사건(2015):** 대한항공의 "땅콩 회항" 사건 이후 안전 및 기업 지배구조 위반을 신고한 직원들이 공익신고자 보호법에 따라 보호를 받아 항공 안전 맥락에서의 내부고발자 보호에 중요한 선례를 수립하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/HL7487_Boeing_747_Korean_Air_%287364658600%29.jpg/1280px-HL7487_Boeing_747_Korean_Air_%287364658600%29.jpg" alt="대한항공 보잉 747 여객기" loading="lazy" />
+<figcaption>대한항공 보잉 747. 2014년 ‘땅콩 회항’ 사건 이후 안전·지배구조 위반을 신고한 직원들은 공익신고자 보호법의 보호를 받았다.<span class="credit">Aeroprints.com, <a href="https://commons.wikimedia.org/wiki/File:HL7487_Boeing_747_Korean_Air_(7364658600).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 분절화된 법적 체계
@@ -143,6 +149,11 @@ lastUpdated: "2026-03-16"
 **Lawson v. FMR LLC, 571 U.S. 429(2014):** 법원은 SOX § 806이 상장기업 직원뿐만 아니라 그 계약자 및 하청업체 직원도 보호한다고 판시하여 법률의 적용 범위를 상당히 확대하였다.
 
 **Murray v. UBS Securities, LLC, 601 U.S. 23(2024):** 법원은 SOX 내부고발자가 보복 의도를 증명할 필요 없이, 보호 활동이 불이익 고용 조치의 기여 요인이었음만 증명하면 된다고 명확히 하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="미국 연방대법원 청사" loading="lazy" />
+<figcaption>Garcetti v. Ceballos, Lawson v. FMR, Murray v. UBS Securities 사건을 판결한 미국 연방대법원.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 독일
 
@@ -252,6 +263,11 @@ HinSchG 이전에 독일의 내부고발자는 단편적인 보호에 의존하�
 
 **입증책임 전환(제21조 제5항):** "법원 또는 기타 기관 앞에서의 절차에서 신고자가 신고 또는 공개적 폭로를 하였고 불이익을 당하였음을 확립하면, 해당 불이익이 신고 또는 공개적 폭로에 대한 보복으로 이루어진 것으로 추정된다. 이 경우 불이익 조치를 취한 자가 해당 조치가 정당한 근거에 기반했음을 증명해야 한다."
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="스트라스부르의 유럽의회 본회의장" loading="lazy" />
+<figcaption>이사회와 함께 공익신고자 보호지침(EU) 2019/1937을 채택한 스트라스부르의 유럽의회.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### ECHR 내부고발자 보호
 
 유럽인권재판소는 제10조(표현의 자유)를 통해 내부고발자 보호에 관한 중요한 판례법을 발전시켜 왔다:
@@ -271,6 +287,11 @@ HinSchG 이전에 독일의 내부고발자는 단편적인 보호에 의존하�
 **Halet v. Luxembourg, App. No. 21884/18(2023):** 대재판부는 룩셈부르크의 조세 판결 관행을 밝히는 문서를 유출한 PricewaterhouseCoopers 직원의 해고에서 제10조 위반을 인정하였다("LuxLeaks" 사건). 법원은 Guja 기준을 정교화하여 공개된 정보에 대한 공익이 사용자에 대한 손해와 비교 형량되어야 하며, 중대한 공공 논쟁과 관련된 사안에서는 균형이 내부고발자에게 유리하게 기울어진다고 판시하였다.
 
 **Medžlis Islamske Zajednice Brčko v. Bosnia and Herzegovina, App. No. 17224/11(2017):** 대재판부는 감독 또는 규제 절차 과정에서 공공기관에 대한 진술이 사실적으로 부정확한 것으로 판명되더라도, 악의로 이루어지지 않은 한 제10조 보호 범위에 해당한다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="유럽인권재판소 법정" loading="lazy" />
+<figcaption>제10조 표현의 자유를 근거로 공익신고자를 보호해 온 유럽인권재판소의 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 전환 과제
 

@@ -4,7 +4,8 @@ name: "마약 밀매법: 글로벌 사우스 법률 비교"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법학", "마약 정책"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/4/41/First_Opium_War_Smuggling.jpg"
+imageCredit: "The International Anti-Opium Association, Peking &quot;The War Against Opium&quot;., <a href=\"https://commons.wikimedia.org/wiki/File:First_Opium_War_Smuggling.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Illegal_drug_trade"
 lastUpdated: "2026-03-17"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-17"
 ### 법적 체계
 
 중국의 마약 통제 체계는 형법 제347조~제357조와 중화인민공화국 금독법(中华人民共和国禁毒法, 2007)에 기반한다. 제347조는 아편 1,000그램, 헤로인 또는 메스암페타민 50그램, 또는 이에 상응하는 양의 기타 물질을 초과하는 마약의 밀수, 밀매, 운송 또는 제조에 대해 사형, 무기징역, 또는 15년 이상의 유기징역 및 재산 몰수를 규정하고 있다. 계독조례(戒毒条例, 2011)는 지역사회 기반 및 시설 기반의 강제 마약 재활 체계를 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Model_of_Lin_Zexu_Destroying_Opium_at_Canton%2C_1839_%2842781660312%29.jpg/1280px-Model_of_Lin_Zexu_Destroying_Opium_at_Canton%2C_1839_%2842781660312%29.jpg" alt="1839년 흠차대신 임칙서가 후먼에서 몰수한 아편을 폐기하는 장면을 재현한 박물관 모형" loading="lazy" />
+<figcaption>1839년 흠차대신 임칙서가 후먼에서 몰수한 아편을 폐기하는 장면을 재현한 박물관 모형<span class="credit">Gary Todd, <a href="https://commons.wikimedia.org/wiki/File:Model_of_Lin_Zexu_Destroying_Opium_at_Canton,_1839_(42781660312).jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### 반마약 캠페인
 
@@ -109,6 +115,11 @@ lastUpdated: "2026-03-17"
 
 펠리페 칼데론 대통령이 2006년 12월에 시작한 멕시코의 군사화된 마약 전쟁은 2025년까지 35만 건 이상의 살인과 10만 건 이상의 실종을 발생시켰다. 미주인권재판소는 Alvarado Espinoza et al. v. Mexico(2018) 사건에서 마약 단속 작전에 투입된 군인에 의한 강제실종에 대해 멕시코의 책임을 인정하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Fuerza_del_Estado_Michoac%C3%A1n.jpg" alt="멕시코 마약 카르텔 전쟁의 중심지인 미초아칸주의 주 보안군" loading="lazy" />
+<figcaption>멕시코 마약 카르텔 전쟁의 중심지인 미초아칸주의 주 보안군<span class="credit">Diego Fernández, <a href="https://commons.wikimedia.org/wiki/File:Fuerza_del_Estado_Michoac%C3%A1n.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 동남아시아
 
 ### 인도네시아
@@ -126,6 +137,11 @@ lastUpdated: "2026-03-17"
 두테르테 마약 전쟁(2016~2022)은 필리핀에서 가장 논란이 된 법집행 작전으로 남아 있다. 2017년 행정명령 제15호는 필리핀마약단속청(PDEA)을 마약 단속 작전을 수행할 수 있는 유일한 기관으로 재편하였으나, 필리핀국가경찰(PNP)은 실제로 작전을 계속 수행하였다. "Oplan Tokhang"(세부아노어: 문을 두드리고 간청하다) 캠페인은 경찰이 마약 사용 의심자의 가정을 방문하는 것을 포함하였으나, 2017년 인권위원회(CHR) 보고서, Human Rights Watch의 "License to Kill" 보고서(2017), Amnesty International의 "If You Are Poor, You Are Killed" 보고서(2017)에 기록된 체계적인 초법적 살인으로 변질되었다.
 
 국제형사재판소(ICC) 조사(ICC-01/21, 2021년 9월 15일 승인)는 2011년 11월 1일부터 2019년 3월 16일까지 마약 전쟁의 맥락에서 자행된 인도에 반한 범죄(살인)를 조사하고 있다. 마르코스 정부는 2023년 1월 ICC의 조사 재개 요청에 처음에는 협력하였으나 이후 협력을 철회하였다. 국내적으로는 헤수스 크리스핀 레물라 법무장관 하에서 국내 검토가 시작되었으며, 정치적 동기에 의한 마약 혐의로 널리 알려진 2017년부터 2023년까지 구금되었던 전 상원의원 레일라 데 리마는 모든 혐의에서 무죄를 선고받았다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Philippines_Drug_War_Protest_2.jpg/1280px-Philippines_Drug_War_Protest_2.jpg" alt="필리핀 마약과의 전쟁 중 벌어진 살해에 항의하는 시위" loading="lazy" />
+<figcaption>필리핀 마약과의 전쟁 중 벌어진 살해에 항의하는 시위<span class="credit">VOCAL-NY (Voices Of Community Activists &amp; Leaders), <a href="https://commons.wikimedia.org/wiki/File:Philippines_Drug_War_Protest_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

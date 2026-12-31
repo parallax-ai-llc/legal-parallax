@@ -4,7 +4,8 @@ name: "Child Custody: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Family Law", "Children's Rights", "Civil Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg/1280px-Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg"
+imageCredit: "Jakub Hałun, <a href=\"https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations,_New_York_City,_20231001_1103_1006.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_custody"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ Child custody -- the legal determination of which parent or guardian has the rig
 ### Legal Framework
 
 Child custody in South Korea is governed primarily by Articles 837 (custody determination upon divorce), 909 (parental authority), and 912 (exercise of parental authority) of the Civil Act (민법).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="Supreme Court of Korea building in Seoul" loading="lazy" />
+<figcaption>Korean family courts decide custody under Articles 837, 909 and 912 of the Civil Act, with the Supreme Court of Korea as the final instance.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Article 837:** Upon divorce, the parents shall determine by agreement who shall have custody of any children. If no agreement is reached, or if agreement is impossible, the family court shall determine custody at the request of either parent. The court may modify custody arrangements at any time if circumstances require.
 
@@ -101,6 +107,11 @@ Parental relocation -- where the custodial parent seeks to move with the child t
 
 The Supreme Court has recognized parents' fundamental right to direct the care and upbringing of their children under the Fourteenth Amendment Due Process Clause (Troxel v. Granville, 530 U.S. 57 (2000)). This right limits state interference in parental decisions but does not dictate how custody should be allocated between two fit parents.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court building in Washington, D.C." loading="lazy" />
+<figcaption>In Troxel v. Granville (2000), the Supreme Court recognized parents' fundamental right under the Fourteenth Amendment to direct the care and upbringing of their children.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -110,6 +121,11 @@ German child custody law is governed by Sections 1626-1698b BGB and procedural p
 ### Joint Parental Custody (gemeinsames Sorgerecht)
 
 **Married Parents:** Joint custody continues automatically after divorce unless one parent applies for sole custody. The court may grant sole custody to one parent only if it serves the child's best interests (Section 1671 BGB). In practice, joint custody is maintained in approximately 95 percent of divorces.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Federal Constitutional Court building in Karlsruhe" loading="lazy" />
+<figcaption>In 2010 (1 BvR 420/09) the Federal Constitutional Court struck down the rule that unmarried fathers could obtain joint custody only with the mother's consent.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Unmarried Parents:** Before 2013, the mother of a child born outside marriage had sole custody, and the father could obtain joint custody only with the mother's consent. This was reformed following:
 
@@ -143,6 +159,11 @@ The UNCRC, ratified by all jurisdictions except the United States, establishes:
 ### ECHR Article 8 Jurisprudence
 
 The ECHR has developed extensive custody-related jurisprudence under Article 8:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Courtroom of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>In Neulinger and Shuruk v. Switzerland (2010), the Grand Chamber held that the child's best interests must be paramount in custody and return proceedings.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Neulinger and Shuruk v. Switzerland (Application No. 41615/07, Grand Chamber, July 6, 2010):** The Court held that in custody and return proceedings, the best interests of the child must be the paramount consideration, and that the domestic authorities must conduct an in-depth examination of the entire family situation.
 

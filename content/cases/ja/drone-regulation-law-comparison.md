@@ -4,7 +4,8 @@ name: "ドローン規制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["テクノロジー法", "航空法", "プライバシー法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/DJI_Phantom_4K_drone_in_action.jpg/1280px-DJI_Phantom_4K_drone_in_action.jpg"
+imageCredit: "Suyash Dwivedi, <a href=\"https://commons.wikimedia.org/wiki/File:DJI_Phantom_4K_drone_in_action.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Regulation_of_drones"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ lastUpdated: "2026-03-11"
 - **遠隔操縦者証明書：** 商業運用者はFAA認定試験センターで航空知識試験に合格し、遠隔操縦者証明書を取得する必要がある。証明書保持者は24か月ごとに知識更新試験に合格しなければならない。
 - **運用制限：** 目視内（VLOS）運用、最大高度400フィートAGL、日中運用（衝突防止灯があれば市民薄暮まで延長可）、最大対地速度100mph、人上空飛行禁止（免除または下位分類の遵守あり）。
 - **免除：** FAAはPart 107の制限を超える運用について免除を発行でき、夜間運用、人上空飛行、BVLOS飛行を含む。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Federal_Aviation_Administration_headquarters_and_sign.jpg/1280px-Federal_Aviation_Administration_headquarters_and_sign.jpg" alt="ワシントンD.C.の連邦航空局（FAA）本部" loading="lazy" />
+<figcaption>ワシントンD.C.の連邦航空局（FAA）本部<span class="credit">Runner1928, <a href="https://commons.wikimedia.org/wiki/File:Federal_Aviation_Administration_headquarters_and_sign.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### FAA再授権法2024年
 
@@ -132,6 +138,11 @@ EUは最も包括的な超国家的ドローン規制枠組みを確立してい
 ### EASA（欧州連合航空安全庁）
 
 EASAはEUドローン政策の中央規制当局として機能し、実施規則、ガイダンス資料、および許容可能な準拠手段を策定している。EASAは認証カテゴリーのドローンの型式認証を実施し、特定カテゴリーの運用に対する標準シナリオを承認している。同庁は2023年に「ドローン戦略2.0」を公表し、2030年までの定常的BVLOS運用および都市型航空モビリティへの道筋を示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/EASA_Headquarters_-_EASA_Direktion.jpg/1280px-EASA_Headquarters_-_EASA_Direktion.jpg" alt="ケルンの欧州連合航空安全機関（EASA）本部" loading="lazy" />
+<figcaption>ケルンの欧州連合航空安全機関（EASA）本部<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:EASA_Headquarters_-_EASA_Direktion.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 欧州人権裁判所
 

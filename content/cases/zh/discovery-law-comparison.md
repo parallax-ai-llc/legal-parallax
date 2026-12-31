@@ -4,7 +4,8 @@ name: "民事证据开示与披露：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "民事诉讼"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/CICR-ICRC-PublicArchives_HQ-Geneva_RomanDeckert09062020.jpg/1280px-CICR-ICRC-PublicArchives_HQ-Geneva_RomanDeckert09062020.jpg"
+imageCredit: "RomanDeckert, <a href=\"https://commons.wikimedia.org/wiki/File:CICR-ICRC-PublicArchives_HQ-Geneva_RomanDeckert09062020.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Discovery_(law)"
 lastUpdated: "2026-03-16"
@@ -41,6 +42,11 @@ lastUpdated: "2026-03-16"
 - **第344条第2款（一般提出义务）：**2002年改革中新增的该款确立了一般性文书提出义务，但以下文书除外：包含持有人或近亲属刑事责任相关信息的文书、职业秘密文书（律师、医师等）、专为持有人自身使用而制作的内部文书，以及涉及公务秘密的文书。
 
 **最高法院2006Da22852号判决（2007年）：**法院对"专为内部使用"的文书例外进行了广义解释，认定在正常业务过程中制作的、与争议相关且并非仅为持有人内部决策过程所制作的文书，可能须接受强制出示。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草区的韩国大法院" loading="lazy" />
+<figcaption>位于首尔瑞草区的韩国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 事实调查（사실조회）
 
@@ -98,6 +104,11 @@ lastUpdated: "2026-03-16"
 
 **Zubulake v. UBS Warburg LLC（S.D.N.Y. 2003-2004年）：**Scheindlin法官的五份系列判决确立了电子证据开示的基础原则，包括在合理预见诉讼时保全潜在相关证据的义务、恢复无法访问的电子数据的费用分担，以及诉讼保留义务的范围。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1280px-BalticServers_data_center.jpg" alt="服务器机房。如今电子存储信息（ESI）已成为美国证据开示的主体" loading="lazy" />
+<figcaption>服务器机房。如今电子存储信息（ESI）已成为美国证据开示的主体<span class="credit">BalticServers.com, <a href="https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 证据开示滥用与比例原则
 
 证据开示滥用一直是持续存在的问题。2015年修正案强调比例原则作为对现代证据开示成本不断攀升的回应。关键改革包括：
@@ -132,6 +143,11 @@ lastUpdated: "2026-03-16"
 
 德国法院一贯拒绝类似"撒网式调查"的请求——即为发现未知证据而提出的广泛请求。请求方必须具体确定所请求的文书并阐明其相关性。联邦最高法院在III ZR 163/08号判决（2009年）中认定，ZPO第142条不授权旨在使当事人能够证实其尚无法证明的主张的文书出示请求。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国联邦最高法院（BGH）" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院（BGH）<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 第三方证据
 
 **ZPO第142条第1款**同样适用于第三方，但第三方可以基于适用于证人的事由拒绝出示，包括职业特权和避免自证其罪。第三方还可以主张不合理的负担。
@@ -164,6 +180,11 @@ lastUpdated: "2026-03-16"
 
 **Societe Nationale Industrielle Aerospatiale v. U.S. District Court, 482 U.S. 522 (1987)：**美国最高法院认定，《海牙取证公约》并非在美国法院从外国诉讼当事人处获取证据的唯一途径。法院可以直接适用Federal Rules of Civil Procedure，但应将公约作为一种选择加以考虑。这一判决在美欧方法之间造成了重大紧张关系。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Evidence_Convention.png/1280px-Evidence_Convention.png" alt="《海牙取证公约》（1970年）缔约国分布图" loading="lazy" />
+<figcaption>《海牙取证公约》（1970年）缔约国分布图<span class="credit">L.tak, <a href="https://commons.wikimedia.org/wiki/File:Evidence_Convention.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 欧盟取证条例（Regulation (EU) 2020/1783）
 
 取代Regulation (EC) No. 1206/2001的现行取证条例建立了欧盟成员国之间简化的取证程序：
@@ -180,6 +201,11 @@ lastUpdated: "2026-03-16"
 **Niderost-Huber v. Switzerland, Application No. 18990/91, Judgment of February 18, 1997：**法院认定，ECHR第6条规定的对抗式诉讼权利要求当事人有机会接触提交给法院的、可能影响法院判决的所有证据和意见。
 
 **Regner v. Czech Republic [GC], Application No. 35289/11, Judgment of September 19, 2017：**大审判庭审理了因国家安全原因限制证据披露的问题，认定虽然不予披露可能具有正当性，但必须存在充分的程序保障以保护当事人的利益。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Courtroom_European_Court_of_Human_Rights_02.JPG/1280px-Courtroom_European_Court_of_Human_Rights_02.JPG" alt="斯特拉斯堡欧洲人权法院的审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_02.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### 欧盟商业秘密保护指令
 

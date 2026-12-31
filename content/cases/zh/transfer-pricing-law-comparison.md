@@ -4,7 +4,8 @@ name: "转让定价：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["税法", "国际贸易", "公司监管"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Ch%C3%A2teau_de_la_Muette,_Paris_19_March_2019_001.jpg/1280px-Ch%C3%A2teau_de_la_Muette,_Paris_19_March_2019_001.jpg"
+imageCredit: "MySociety, <a href=\"https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Muette,_Paris_19_March_2019_001.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Transfer_pricing"
 lastUpdated: "2026-03-11"
@@ -82,6 +83,11 @@ Treas. Reg. 1.482-7对合格成本分摊安排（QCSA）提供了详细规则，
 
 **Altera Corp. v. Commissioner, 941 F.3d 1200 (9th Cir. 2019)：** 第九巡回法院维持了财政部要求在成本分摊安排中分摊基于股票的薪酬成本的法规，推翻了税务法院对该法规的无效宣告。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/United_States_Tax_Court_Building_02.jpg/1280px-United_States_Tax_Court_Building_02.jpg" alt="华盛顿特区的美国税务法院大楼" loading="lazy" />
+<figcaption>Altera案和Medtronic案等最初审理的美国税务法院。<span class="credit">Carol Highsmith, <a href="https://commons.wikimedia.org/wiki/File:United_States_Tax_Court_Building_02.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Medtronic v. Commissioner, Tax Court Docket No. 6944-11（进行中）：** 一起里程碑案例，涉及向波多黎各子公司转让医疗设备技术的关联方特许权使用费定价，国税局提出超过14亿美元的调整。
 
 ## 德国
@@ -116,6 +122,11 @@ BFH在众多判决中处理了转让定价：
 
 **BFH I R 4/17 (2021)：** 澄清了职能转让的假设独立交易测试与OECD指南下的标准可比性分析之间的相互作用。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Bundesfinanzhof_M%C3%BCnchen_1.jpg/1280px-Bundesfinanzhof_M%C3%BCnchen_1.jpg" alt="慕尼黑的德国联邦财政法院" loading="lazy" />
+<figcaption>慕尼黑的德国联邦财政法院<span class="credit">Ricardalovesmonuments, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_M%C3%BCnchen_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权法院和欧盟
 
 ### OECD转让定价指南
@@ -132,6 +143,11 @@ OECD转让定价指南于1995年首次发布，最近于2022年1月更新，提�
 欧盟委员会已使用国家援助规则挑战偏离独立交易原则的成员国转让定价裁决：
 
 **Apple/Ireland：** 委员会认定爱尔兰的税务裁决允许Apple将几乎所有利润分配给一个没有员工或实体存在的"总部"，导致2014年的有效税率为0.005%。欧盟法院于2024年9月维持了该决定。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Berlaymont_building_(DSCF7542-DSCF7548).jpg/1280px-Berlaymont_building_(DSCF7542-DSCF7548).jpg" alt="布鲁塞尔的欧盟委员会总部贝尔莱蒙大楼" loading="lazy" />
+<figcaption>对苹果、菲亚特和亚马逊的税务裁定适用国家援助规则的欧盟委员会。<span class="credit">Trougnouf (Benoit Brummer), <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_(DSCF7542-DSCF7548).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Fiat/Luxembourg：** 普通法院维持了委员会的认定，即卢森堡对Fiat金融公司的转让定价裁决通过适用不当狭窄的股本基础来计算报酬，偏离了独立交易原则。
 

@@ -4,7 +4,8 @@ name: "선한 사마리아인 법: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["불법행위법", "응급법", "공중보건"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Vincent_van_Gogh_-_The_Good_Samaritan%2C_1890_-_Google_Art_Project.jpg/1280px-Vincent_van_Gogh_-_The_Good_Samaritan%2C_1890_-_Google_Art_Project.jpg"
+imageCredit: "After Eugène Delacroix / Vincent van Gogh, <a href=\"https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Good_Samaritan,_1890_-_Google_Art_Project.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Good_Samaritan_law"
 lastUpdated: "2026-03-11"
@@ -125,11 +126,21 @@ BGB 제680조는 사무관리에 따라 행동하는 응급 구조자에게 강�
 
 독일은 서유럽에서 가장 낮은 목격자 심폐소생술 비율 중 하나를 기록하고 있다(2024년 기준 약 40%, 스칸디나비아 국가의 70% 이상과 비교). 이에 따라 "Prüfen - Rufen - Drücken"(확인 - 호출 - 압박) 캠페인과 공공 접근 AED 네트워크 확대를 포함한 입법 및 교육 이니셔티브가 추진되었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/AED_Wroclaw_main_station_2013_P01.JPG/1280px-AED_Wroclaw_main_station_2013_P01.JPG" alt="기차역에 설치된 공공 자동심장충격기(AED)." loading="lazy" />
+<figcaption>기차역에 설치된 공공 자동심장충격기(AED).<span class="credit">Pnapora, <a href="https://commons.wikimedia.org/wiki/File:AED_Wroclaw_main_station_2013_P01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 유럽인권재판소 및 유럽연합
 
 ### 유럽인권재판소
 
 유럽인권재판소는 적극적 의무 체계를 통해 구조 의무를 다루었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="프랑스 스트라스부르의 유럽인권재판소." loading="lazy" />
+<figcaption>프랑스 스트라스부르의 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Osman v. United Kingdom (Application No. 23452/94, 1998년 10월 28일 판결):** 법원은 제2조가 당국이 생명에 대한 실질적이고 즉각적인 위험을 알았거나 알았어야 하는 경우 생명을 보호하기 위한 예방적 운영 조치를 취할 적극적 의무를 국가에 부과한다고 확립하였다.
 
@@ -154,6 +165,11 @@ BGB 제680조는 사무관리에 따라 행동하는 응급 구조자에게 강�
 ### 유럽소생위원회
 
 유럽소생위원회(ERC)는 모든 EU 회원국이 (1) 심폐소생술을 시행하는 일반인 구조자에 대한 법적 면책, (2) 학교에서의 응급처치 및 심폐소생술 의무 교육, (3) AED에 대한 공공 접근을 제공하는 법률을 채택할 것을 권고하는 지침을 발표하였다. ERC의 2021년 지침은 법적 결과에 대한 두려움이 많은 유럽 국가에서 목격자 심폐소생술의 중대한 장벽으로 남아 있으며 선한 사마리아인 법률이 더 높은 목격자 개입률과 관련이 있다고 언급하고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/CPR_training-04.jpg/1280px-CPR_training-04.jpg" alt="마네킹으로 하는 심폐소생술(CPR) 교육." loading="lazy" />
+<figcaption>마네킹으로 하는 심폐소생술(CPR) 교육.<span class="credit">Rama, <a href="https://commons.wikimedia.org/wiki/File:CPR_training-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en">CC BY-SA 2.0 fr</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

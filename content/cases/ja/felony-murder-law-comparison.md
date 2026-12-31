@@ -4,7 +4,8 @@ name: "重罪殺人法理：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "殺人法", "憲法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/c/c5/Central_Criminal_Court%2C_Old_Bailey_-_geograph.org.uk_-_2503473.jpg"
+imageCredit: "Stephen Richards, <a href=\"https://commons.wikimedia.org/wiki/File:Central_Criminal_Court,_Old_Bailey_-_geograph.org.uk_-_2503473.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Felony_murder_rule"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ lastUpdated: "2026-03-11"
 | 第301条の2（강간살인） | 強姦 | 故意の殺害 | 死刑または無期懲役 |
 | 第259条（상해치사） | 傷害 | 死亡 | 3年以上の懲役 |
 | 第277条（중체포·중감금치사） | 不法な逮捕・監禁（加重） | 死亡 | 3年以上の懲役 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草洞にある韓国大法院" loading="lazy" />
+<figcaption>ソウル瑞草洞にある韓国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 主観的要件
 
@@ -98,6 +104,11 @@ lastUpdated: "2026-03-11"
 
 米国史上最も重大な重罪殺人の改革はカリフォルニアで行われた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/California_State_Capitol%2C_June_2019.jpg/1280px-California_State_Capitol%2C_June_2019.jpg" alt="2018年に重罪謀殺ルールを限定したSB 1437が可決されたサクラメントのカリフォルニア州議会議事堂" loading="lazy" />
+<figcaption>2018年に重罪謀殺ルールを限定したSB 1437が可決されたサクラメントのカリフォルニア州議会議事堂<span class="credit">Frank Schulenburg, <a href="https://commons.wikimedia.org/wiki/File:California_State_Capitol,_June_2019.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **SB 1437（2018年）：**カリフォルニア刑法典第188条および第189条を改正し、重罪殺人の被告人に以下のいずれかを要求した。(1) 実際の殺害者であったこと、(2) 実際の殺害者ではなかったが殺意をもって行動し、実際の殺害者を幇助、教唆、助言、命令、誘引、勧誘、要請、または援助したこと、または(3) 基礎犯罪の「主要な参加者」であり「人の生命に対する無謀な無関心」をもって行動したこと。
 
 **SB 775（2021年）：**SB 1437の再量刑規定を、自然で蓋然的な結果の法理に基づく殺人未遂の有罪判決にも拡大した。
@@ -113,6 +124,11 @@ lastUpdated: "2026-03-11"
 | Enmund v. Florida, 458 U.S. 782 | 1982 | 殺意または主要な参加なき重罪殺人に対する死刑は違憲 |
 | Tison v. Arizona, 481 U.S. 137 | 1987 | 無謀な無関心を伴う主要な参加者に対する死刑は許容される |
 | People v. Banks, 61 Cal. 4th 788 | 2015 | 「主要な参加者」の多要素テスト |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所庁舎" loading="lazy" />
+<figcaption>ワシントンD.C.の合衆国最高裁判所庁舎<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## ドイツ
 
@@ -146,6 +162,11 @@ lastUpdated: "2026-03-11"
 
 **BVerfG、1972年3月14日決定（2 BvR 41/71）：**連邦憲法裁判所は、刑事罰は人間の尊厳の原則（基本法第1条）と法治国家原則（Rechtsstaatsprinzip、基本法第20条）から導かれる行為者の個人的責任に比例しなければならないと判示した。この憲法的枠組みは、死亡に関する有責な主観的状態の立証なしに殺人の責任を課すことを排除する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="カールスルーエのドイツ連邦憲法裁判所" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦憲法裁判所<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 学術的批判
 
 ドイツの法学者は重罪殺人法理に対して特に批判的であった。クラウス・ロクシン教授はこれを近代的な有責性の原則と両立しない「古代の厳格責任の遺物」と評した。ハンス＝ハインリヒ・イェシェック教授も同様に、この法理を刑罰が個人の責任に対応しなければならないという基本的要件に違反するものと特徴づけた。
@@ -155,6 +176,11 @@ lastUpdated: "2026-03-11"
 ### 欧州人権裁判所
 
 ECHRは重罪殺人法理について直接的に判断していないが、いくつかの条約上の原則がその両立可能性に直接関連する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所(人権宮)" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所(人権宮)<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **第7条――合法性の原則：**裁判所の第7条の判例法は、犯罪と刑罰が明確に定義され予見可能であることを要求する。重罪殺人法理が無関係の重罪から殺人の故意を推認することは、結果として生じる殺人の有罪判決が第7条の意味における「予見可能」であるかどうかについて疑問を提起する。
 

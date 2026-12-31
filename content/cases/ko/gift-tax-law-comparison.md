@@ -4,7 +4,8 @@ name: "증여세: 국가 간 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "세법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/United_States_Treasury_Building.JPG/1280px-United_States_Treasury_Building.JPG"
+imageCredit: "Rchuon24, <a href=\"https://commons.wikimedia.org/wiki/File:United_States_Treasury_Building.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Gift_tax"
 lastUpdated: "2026-03-16"
@@ -99,6 +100,11 @@ Sections 2701-2704는 법인 및 조합의 지분과 관련된 가족 간 이전
 
 **Commissioner v. Duberstein, 363 U.S. 278 (1960):** 증여와 보수를 구별하는 기준을 확립하여, 결정적 판단 기준은 수증자의 기대가 아닌 이전자의 "초연하고 이해관계 없는 관대함"이라고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Commissioner v. Duberstein(1960)에서 세법상 증여의 의미를 정의한 미국 연방대법원." loading="lazy" />
+<figcaption>Commissioner v. Duberstein(1960)에서 세법상 증여의 의미를 정의한 미국 연방대법원.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Dickman v. Commissioner, 465 U.S. 330 (1984):** 연방대법원은 가족 간 무이자 요구불대출이 포기된 이자에 해당하는 과세 대상 증여를 구성한다고 판시하여, 경제적 이익이 재산 소유권의 이전을 수반할 필요가 없다는 원칙을 확립하였다.
 
 **Estate of Strangi v. Commissioner, 417 F.3d 468 (5th Cir. 2005):** 사망 직전에 설립된 가족 유한 조합에 대한 국세청의 Section 2036(a) 적용을 지지하여, 피상속인이 이전된 자산에 대한 향유를 유보하였음을 인정하였다.
@@ -108,6 +114,11 @@ Sections 2701-2704는 법인 및 조합의 지분과 관련된 가족 간 이전
 ### 법적 체계
 
 독일의 증여세는 Erbschaftsteuer- und Schenkungsteuergesetz(ErbStG)에 따라 규율되며, 연방헌법재판소의 2014년 12월 17일 획기적 결정(1 BvL 21/12)에 따른 2016년 상속세 개혁으로 최근 대폭 개정되었다. 증여세(Schenkungsteuer)와 상속세(Erbschaftsteuer)는 동일한 세율과 면제를 가진 단일 세금으로 취급되며, 차이는 과세 원인(생전 이전 대 사망 시 이전)에 불과하다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Bundesfinanzhof_M%C3%BCnchen_1.jpg/1280px-Bundesfinanzhof_M%C3%BCnchen_1.jpg" alt="독일 조세 사건의 최고법원인 뮌헨의 연방재정법원(Bundesfinanzhof)." loading="lazy" />
+<figcaption>독일 조세 사건의 최고법원인 뮌헨의 연방재정법원(Bundesfinanzhof).<span class="credit">Ricardalovesmonuments, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_M%C3%BCnchen_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 세율 등급 및 세율
 
@@ -159,6 +170,11 @@ ErbStG 제7조 제1항은 과세 대상 증여를 타인의 비용으로 한 사
 
 유럽인권재판소는 의정서 제1호 제1조에 따라 증여세 관련 청구를 다루었다:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소의 법정." loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Jokela v. Finland (Application No. 28856/95, 2002):** 주로 수용 사건이었으나, 법원은 재산 평가에 기반한 세금 부과가 실제 시장가치와 합리적인 관계를 가져야 하며, 자의적인 평가 방법은 재산권을 침해할 수 있음을 확인하였다.
 
 **Burden v. United Kingdom (Application No. 13378/05, 2008):** 대재판부는 동거하는 자매가 상대방 사망 시 상속세에 직면하게 되는 것(면제되는 부부나 시민적 결합 파트너와 달리)이 의정서 제1호 제1조와 결합된 제14조상 차별에 해당하지 않는다고 판시하였는데, 이는 그들의 관계가 혼인과 질적으로 다르기 때문이다. 이 사건은 상속세에 관한 것이었으나, 동일한 원칙이 배우자에 대한 증여세 면제에 적용된다.
@@ -168,6 +184,11 @@ ErbStG 제7조 제1항은 과세 대상 증여를 타인의 비용으로 한 사
 ### 유럽연합 이동의 자유와 증여세
 
 유럽연합사법재판소는 거주지에 기반한 차별적 회원국 증여세 조항을 심사하였다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Mattner 사건(C-510/08)에서 증여세 공제에 자본 이동의 자유를 적용한 유럽연합 사법재판소." loading="lazy" />
+<figcaption>Mattner 사건(C-510/08)에서 증여세 공제에 자본 이동의 자유를 적용한 유럽연합 사법재판소.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Mattner v. Finanzamt Velbert (C-510/08, 2010):** 법원은 독일이 부모에서 자녀로의 증여에 대해 독일 거주자에게는 40만 유로의 공제를 부여하면서 비거주 수증자에게는 2,000유로만 부여한 조항이 TFEU 제63조의 자본 이동의 자유를 위반한다고 판시하였다. 이에 따라 독일은 ErbStG 제2조 제3항을 개정하여 비거주자가 무제한 납세의무를 선택하고 완전한 인적 공제를 청구할 수 있도록 하였다.
 

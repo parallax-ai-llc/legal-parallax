@@ -4,7 +4,8 @@ name: "国民投票：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["選挙法", "憲法", "直接民主主義"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Swiss_voting_material.jpg/1280px-Swiss_voting_material.jpg"
+imageCredit: "Sandstein, <a href=\"https://commons.wikimedia.org/wiki/File:Swiss_voting_material.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Referendum"
 lastUpdated: "2026-03-11"
@@ -92,6 +93,11 @@ lastUpdated: "2026-03-11"
 
 ドイツの基本法（Grundgesetz）は、ワイマール共和国およびナチス時代における人民投票の操作に対する憲法制定者の懸念を反映し、連邦レベルの直接民主主義について著しく制限的である。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg" alt="連邦議会が置かれる帝国議会議事堂。基本法は連邦領域の再編を除き連邦レベルの国民投票を定めていない。" loading="lazy" />
+<figcaption>連邦議会が置かれる帝国議会議事堂。基本法は連邦領域の再編を除き連邦レベルの国民投票を定めていない。<span class="credit">Jörg Braukmann, <a href="https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **基本法第29条――領土再編：** 唯一の連邦レベルの国民投票規定は連邦領土の再編に適用される。影響を受ける地域の市民が州の合併、分割、または再配分の提案に投票する。最も重要な適用例は1996年のベルリンとブランデンブルクの合併に関する国民投票であり、ベルリンの有権者による承認にもかかわらずブランデンブルクの有権者により否決された。
 
 **基本法第146条――基本法の置換：** この条項はドイツ国民が自由に採択した憲法が発効する日に基本法は効力を失うと規定している。これは暗黙的に国民投票を必要とするが、第146条は一度も援用されたことがなく、理論的な規定のままである。
@@ -169,6 +175,11 @@ ECHRはいくつかの重要な事件で国民投票の権利に取り組んで�
 ### 利用可能性と頻度
 
 各法域は直接民主主義に対して劇的に異なる態度を示している。ここでは検討していないがスイスは常に参照点となり、年平均4回の国民投票日に複数の案件を処理している。これに対し、韓国は1987年以来全国レベルの国民投票を実施しておらず、米国には連邦メカニズムがなく、ドイツは連邦レベルの国民投票を領土再編に限定している。地方レベルでは、米国の州およびドイツの州がこの欠缺を埋めており、カリフォルニア州だけで選挙サイクルごとに数十の住民投票案を処理している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Landsgemeinde_Glarus_2006.jpg/1280px-Landsgemeinde_Glarus_2006.jpg" alt="スイス直接民主制の伝統であるグラールス州の青空議会（ランツゲマインデ）。" loading="lazy" />
+<figcaption>スイス直接民主制の伝統であるグラールス州の青空議会（ランツゲマインデ）。<span class="credit">Adrian Sulc, <a href="https://commons.wikimedia.org/wiki/File:Landsgemeinde_Glarus_2006.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 発議権者
 

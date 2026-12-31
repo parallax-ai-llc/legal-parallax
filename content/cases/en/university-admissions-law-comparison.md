@@ -4,7 +4,8 @@ name: "University Admissions: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Education Law", "Anti-Discrimination Law", "Constitutional Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/SeoulNatlUnivMainGateAtNight.jpg"
+imageCredit: "Deuterium 001, <a href=\"https://commons.wikimedia.org/wiki/File:SeoulNatlUnivMainGateAtNight.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/University_and_college_admission"
 lastUpdated: "2026-03-11"
@@ -47,6 +48,11 @@ University admissions in South Korea are among the most high-stakes and heavily 
 
 The College Scholastic Ability Test (대학수학능력시험, commonly called Suneung) is administered once annually, typically in November, to approximately 500,000 students. The exam covers Korean Language, Mathematics, English, Korean History, Exploration Subjects (social studies/science), and a Second Foreign Language. The CSAT is notable for the extraordinary social mobilization surrounding it: police provide escorts for late students, airplane flights are rerouted during the English listening section, and the stock market opens later on test day.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/A_scantron_pen_and_a_mechanical_pencil_for_The_South_Korea_College_Scholastic_Ability_Test%2C_2018.jpg/1280px-A_scantron_pen_and_a_mechanical_pencil_for_The_South_Korea_College_Scholastic_Ability_Test%2C_2018.jpg" alt="The computer-readable signing pen and mechanical pencil issued to candidates for the 2018 College Scholastic Ability Test (수능)." loading="lazy" />
+<figcaption>The computer-readable signing pen and mechanical pencil issued to candidates for the 2018 College Scholastic Ability Test (수능).<span class="credit">고려, <a href="https://commons.wikimedia.org/wiki/File:A_scantron_pen_and_a_mechanical_pencil_for_The_South_Korea_College_Scholastic_Ability_Test,_2018.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### The Cho Kuk Scandal (2019)
 
 The Cho Kuk (조국) scandal represented the most significant crisis in Korean university admissions fairness. Cho Kuk, nominated as Minister of Justice by President Moon Jae-in, was investigated for allegedly manipulating his daughter's academic credentials to secure admission to Korea University medical school. Allegations included fabricated internship certificates, improper co-authorship on academic papers, and falsified extracurricular activities. The scandal triggered massive protests and fundamental reforms to the early admissions process.
@@ -74,6 +80,11 @@ University admissions law in the United States has been dominated by the constit
 
 **Regents of the University of California v. Bakke, 438 U.S. 265 (1978):** Justice Powell's controlling opinion held that racial quotas violate the Equal Protection Clause but that race may be considered as one factor in a holistic admissions process. Powell invoked academic freedom and the educational benefits of diversity as compelling interests.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court building in Washington, D.C., where Bakke, Grutter and SFFA were decided." loading="lazy" />
+<figcaption>The U.S. Supreme Court building in Washington, D.C., where Bakke, Grutter and SFFA were decided.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Grutter v. Bollinger, 543 U.S. 306 (2003):** The Court upheld the University of Michigan Law School's holistic race-conscious admissions program, holding that the educational benefits of student body diversity constitute a compelling state interest. Justice O'Connor's majority opinion expressed the expectation that race-conscious admissions would no longer be necessary 25 years hence.
 
 **Gratz v. Bollinger, 539 U.S. 244 (2003):** The Court struck down the University of Michigan's undergraduate admissions point system, which automatically awarded 20 points for minority race, as not narrowly tailored.
@@ -89,6 +100,11 @@ Following the 2023 decision, universities have adopted various race-neutral stra
 - "Personal experience" essays allowing applicants to discuss how race has affected their lives (permitted under SFFA)
 - Partnerships with community organizations in underrepresented communities
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Johnston_Gate_Harvard_Sep_2016.jpg/1280px-Johnston_Gate_Harvard_Sep_2016.jpg" alt="Johnston Gate in Harvard Yard; Harvard's admissions policy was the subject of SFFA v. Harvard (2023)." loading="lazy" />
+<figcaption>Johnston Gate in Harvard Yard; Harvard's admissions policy was the subject of SFFA v. Harvard (2023).<span class="credit">Asdfjrjjj, <a href="https://commons.wikimedia.org/wiki/File:Johnston_Gate_Harvard_Sep_2016.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Legacy and Donor Preferences
 
 Legacy admissions (preferential treatment for children of alumni) and donor preferences have come under increased scrutiny post-SFFA. A 2023 Department of Education investigation into Harvard's legacy admissions practices highlighted the tension between ending race-conscious admissions while maintaining preferences that disproportionately benefit affluent white applicants. Several states (Colorado, Virginia, Maryland) have enacted or considered legislation restricting legacy preferences at public universities. Johns Hopkins and Amherst College voluntarily eliminated legacy preferences, reporting no significant decline in alumni engagement.
@@ -102,6 +118,11 @@ German university admissions are governed by the constitutional right to freely 
 ### Numerus Clausus Decisions
 
 **BVerfGE 33, 303 (1972) -- Numerus Clausus I:** The foundational decision held that Article 12(1) GG guarantees a derivative right of access (derivatives Teilhaberecht) to existing university places. Where demand exceeds capacity, admission restrictions must be justified, proportionate, and based on rational selection criteria. The Court required that capacity be fully exhausted and that selection criteria be constitutionally adequate.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg" alt="The Federal Constitutional Court in Karlsruhe, which decided the Numerus Clausus cases of 1972 and 2017." loading="lazy" />
+<figcaption>The Federal Constitutional Court in Karlsruhe, which decided the Numerus Clausus cases of 1972 and 2017.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-14-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **BVerfGE 147, 253 (2017) -- Numerus Clausus II (Medical School Admissions):** The Court held that the admissions system for medical school was partially unconstitutional. Key holdings:
 - Exclusive reliance on the Abitur grade for a quota of places (Abiturbestenquote) was constitutional, but only if Abitur grades are sufficiently comparable across Länder.
@@ -123,6 +144,11 @@ Following the 2017 BVerfG decision, the Länder negotiated a new Staatsvertrag (
 ### Stiftung für Hochschulzulassung
 
 The Stiftung für Hochschulzulassung (Foundation for University Admissions, formerly ZVS) coordinates centralized admissions for capacity-restricted programs (currently medicine, dentistry, veterinary medicine, and pharmacy) through the Dialogorientiertes Serviceverfahren (DoSV) platform.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Geb%C3%A4ude_der_Stiftung_f%C3%BCr_Hochschulzulassung_in_Dortmund.jpg/1280px-Geb%C3%A4ude_der_Stiftung_f%C3%BCr_Hochschulzulassung_in_Dortmund.jpg" alt="Building of the Foundation for University Admissions (Stiftung für Hochschulzulassung) in Dortmund." loading="lazy" />
+<figcaption>Building of the Foundation for University Admissions (Stiftung für Hochschulzulassung) in Dortmund.<span class="credit">Hochschulstart, <a href="https://commons.wikimedia.org/wiki/File:Geb%C3%A4ude_der_Stiftung_f%C3%BCr_Hochschulzulassung_in_Dortmund.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Test for Medical Studies (TMS)
 
@@ -149,6 +175,11 @@ The CJEU has addressed restrictions on cross-border university admissions as pot
 ### Bologna Process
 
 The Bologna Process has significant implications for university admissions through its harmonization of degree structures (bachelor/master) and recognition of qualifications. The Lisbon Recognition Convention (1997) requires that qualifications from one signatory state be recognized in another unless "substantially different," facilitating cross-border mobility and admission.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Archiginnasio_di_Bologna.jpg/1280px-Archiginnasio_di_Bologna.jpg" alt="The Archiginnasio of the University of Bologna, the city that gave its name to the Bologna Process." loading="lazy" />
+<figcaption>The Archiginnasio of the University of Bologna, the city that gave its name to the Bologna Process.<span class="credit">Anita.malina, <a href="https://commons.wikimedia.org/wiki/File:Archiginnasio_di_Bologna.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### EU Anti-Discrimination Framework
 

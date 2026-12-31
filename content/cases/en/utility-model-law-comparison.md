@@ -4,7 +4,8 @@ name: "Utility Model Protection: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Intellectual Property"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Deutsches_Patent-_und_Markenamt_Muenchen-1.jpg/1280px-Deutsches_Patent-_und_Markenamt_Muenchen-1.jpg"
+imageCredit: "Rufus46, <a href=\"https://commons.wikimedia.org/wiki/File:Deutsches_Patent-_und_Markenamt_Muenchen-1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Utility_model"
 lastUpdated: "2026-03-16"
@@ -39,6 +40,11 @@ South Korea's utility model system has undergone significant reform, evolving fr
 
 **2006 Reform:** Prior to the 2006 amendment, South Korea operated a dual-track system with utility model registration without substantive examination and a separate technical evaluation (기술평가) procedure. The 2006 reform introduced mandatory substantive examination for utility model applications, aligning the procedural framework with the patent examination system while maintaining the lower inventive step threshold. This reform was motivated by concerns about the quality of registered utility models and the burden placed on third parties by unexamined rights.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Daejeon_Government_Complex_-_panoramio_-_dokaspar.jpg/1280px-Daejeon_Government_Complex_-_panoramio_-_dokaspar.jpg" alt="Government Complex Daejeon, home of the Korean Intellectual Property Office (KIPO)." loading="lazy" />
+<figcaption>Government Complex Daejeon, home of the Korean Intellectual Property Office (KIPO).<span class="credit">dokaspar, <a href="https://commons.wikimedia.org/wiki/File:Daejeon_Government_Complex_-_panoramio_-_dokaspar.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Filing and Examination Procedure:** Utility model applications are filed with KIPO and undergo formality examination followed by substantive examination for industrial applicability, novelty, and creative step. The examination process typically takes 12-18 months, significantly shorter than the patent examination timeline. Accelerated examination is available for utility models that are being commercialized, relate to green technology, or are the subject of an infringement dispute.
 
 ### Scope of Protection
@@ -70,6 +76,11 @@ Korean patent practitioners frequently employ a dual filing strategy, filing bot
 ### Legal Framework
 
 The United States is the most notable jurisdiction that does not provide utility model protection, relying exclusively on the full patent system for the protection of technical innovations.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Interior_of_the_US_Patent_and_Trademark_Madison_Building.jpg/1280px-Interior_of_the_US_Patent_and_Trademark_Madison_Building.jpg" alt="Inside the Madison Building of the U.S. Patent and Trademark Office in Alexandria, Virginia." loading="lazy" />
+<figcaption>Inside the Madison Building of the U.S. Patent and Trademark Office in Alexandria, Virginia.<span class="credit">Hamaxides, <a href="https://commons.wikimedia.org/wiki/File:Interior_of_the_US_Patent_and_Trademark_Madison_Building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Utility Patents (35 U.S.C.):** The U.S. patent system requires inventions to be novel (Section 102), non-obvious (Section 103), and useful (Section 101), with the non-obviousness standard representing a significantly higher threshold than the inventive step required for utility models in other jurisdictions. The standard was established by the Supreme Court in Graham v. John Deere Co., 383 U.S. 1 (1966), and refined in KSR International Co. v. Teleflex Inc., 550 U.S. 398 (2007), which expanded the range of prior art combinations that may render an invention obvious.
 
@@ -104,6 +115,11 @@ The lack of a utility model system has been criticized as placing U.S. small bus
 ### Legal Framework
 
 Germany's Gebrauchsmuster (utility model) system, established by the Gebrauchsmustergesetz of 1891 (current version: GebrMG as amended through 2021), is the oldest and most influential utility model system in the world, having served as the model for utility model legislation in numerous jurisdictions including South Korea, Japan, and China.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Aerial_image_of_the_German_Patent_and_Trademark_Office_%28Deutsches_Patent-_und_Markenamt_-_DPMA%29_in_central_Munich%2C_Germany.jpg/1280px-Aerial_image_of_the_German_Patent_and_Trademark_Office_%28Deutsches_Patent-_und_Markenamt_-_DPMA%29_in_central_Munich%2C_Germany.jpg" alt="Aerial view of the German Patent and Trademark Office (DPMA) in Munich, which registers utility models (Gebrauchsmuster)." loading="lazy" />
+<figcaption>Aerial view of the German Patent and Trademark Office (DPMA) in Munich, which registers utility models (Gebrauchsmuster).<span class="credit">Carsten Steger, <a href="https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_German_Patent_and_Trademark_Office_(Deutsches_Patent-_und_Markenamt_-_DPMA)_in_central_Munich,_Germany.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Gebrauchsmustergesetz (GebrMG):** The Act provides protection for technical inventions that are new, involve an inventive step (erfinderischer Schritt), and are commercially applicable (gewerblich anwendbar). The critical distinction from patent law is the lower inventive step threshold: while the Patentgesetz (PatG) requires an invention that is not obvious to a person skilled in the art (erfinderische Tätigkeit), the GebrMG requires only an inventive step that goes beyond mere professional skill (handwerkliches Können).
 
@@ -144,6 +160,11 @@ Utility model infringement proceedings are heard by the Landgerichte (Regional C
 ### Relationship with the Unified Patent Court
 
 The Unified Patent Court (UPC), which commenced operations on June 1, 2023, does not have jurisdiction over utility models. Utility models remain within the exclusive jurisdiction of national courts, creating a parallel enforcement system for rights holders who hold both European patents (or unitary patents) and German utility models covering similar subject matter.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Entrance_to_the_UPC_Local_Division_in_Munich.jpg/1280px-Entrance_to_the_UPC_Local_Division_in_Munich.jpg" alt="Entrance to the Munich Local Division of the Unified Patent Court." loading="lazy" />
+<figcaption>Entrance to the Munich Local Division of the Unified Patent Court.<span class="credit">Anton Porsche, <a href="https://commons.wikimedia.org/wiki/File:Entrance_to_the_UPC_Local_Division_in_Munich.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## ECHR & EU
 

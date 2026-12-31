@@ -4,7 +4,8 @@ name: "Freedom of Assembly: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Human Rights", "Public Order Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/View_of_Crowd_at_1963_March_on_Washington.jpg"
+imageCredit: "U.S. Information Agency, <a href=\"https://commons.wikimedia.org/wiki/File:View_of_Crowd_at_1963_March_on_Washington.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Freedom_of_assembly"
 lastUpdated: "2026-03-11"
@@ -39,6 +40,11 @@ The Assembly and Demonstration Act (집회 및 시위에 관한 법률), first e
 
 The Constitutional Court has played a critical role in defining the boundaries of assembly rights:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg/1280px-Court_building_of_Constitutional_Court_of_Korea.jpg" alt="The Constitutional Court of Korea in Seoul" loading="lazy" />
+<figcaption>The Constitutional Court of Korea in Seoul<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Nighttime Assembly Ban (2009헌가17, 2014):** The Court struck down Article 10 of the Assembly and Demonstration Act, which prohibited outdoor assemblies after sunset and before sunrise, finding it an excessive restriction on freedom of assembly that failed the proportionality test. The decision was prompted in part by the 2008 candlelight protests against U.S. beef imports, during which thousands of citizens were technically in violation of the nighttime ban.
 
 **Buffer Zones (2003헌가18, 2003):** The Court struck down the absolute prohibition on assemblies within 100 meters of foreign diplomatic missions, ruling that a blanket ban was disproportionate and that the restriction should be applied only when an assembly posed a concrete threat to diplomatic functions.
@@ -48,6 +54,11 @@ The Constitutional Court has played a critical role in defining the boundaries o
 ### Candlelight Revolution (촛불혁명, 2016-2017)
 
 The 2016-2017 candlelight protests represent the most significant exercise of assembly rights in South Korean history. Following revelations of influence-peddling by President Park Geun-hye's confidante Choi Soon-sil, millions of citizens participated in weekly Saturday demonstrations in central Seoul from October 2016 through March 2017. An estimated cumulative total of 17 million people participated in the largely peaceful protests, which culminated in the National Assembly's vote to impeach President Park on December 9, 2016, and the Constitutional Court's unanimous confirmation of the impeachment on March 10, 2017.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Korea_Candlelight_Protest_05.jpg/1280px-Korea_Candlelight_Protest_05.jpg" alt="Candlelight protest near Gwanghwamun, Seoul, on 31 December 2016" loading="lazy" />
+<figcaption>Candlelight protest near Gwanghwamun, Seoul, on 31 December 2016<span class="credit">Jirangmoon, <a href="https://commons.wikimedia.org/wiki/File:Korea_Candlelight_Protest_05.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Trade Union Assemblies
 
@@ -94,6 +105,11 @@ The Versammlungsgesetz (Assembly Act), enacted in 1953, establishes the federal 
 
 The Federal Constitutional Court's Brokdorf decision is the foundational ruling on assembly rights in Germany. Arising from protests against a nuclear power plant, the Court held that the right of assembly is essential to democratic self-governance and functions as a means by which individuals who lack institutional power can exercise collective political influence. The Court established several key principles:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Brokdorfdemo.jpg" alt="Demonstration against the Brokdorf nuclear power plant (1986); the 1985 Brokdorf decision concerned an earlier protest at the same site" loading="lazy" />
+<figcaption>Demonstration against the Brokdorf nuclear power plant (1986); the 1985 Brokdorf decision concerned an earlier protest at the same site<span class="credit">Leonce49 - Hans Weingartz, <a href="https://commons.wikimedia.org/wiki/File:Brokdorfdemo.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 - Assemblies are presumptively permitted; restrictions are the exception requiring justification
 - The state bears a duty to facilitate peaceful assembly, not merely tolerate it
 - The notification requirement serves cooperative purposes (enabling police to protect the assembly and maintain public order), not authorization purposes
@@ -124,6 +140,11 @@ Article 11 provides: "(1) Everyone has the right to freedom of peaceful assembly
 **Kudrevičius and Others v. Lithuania (Application No. 37553/05, Grand Chamber, 2015):** The Grand Chamber held that intentional disruption of traffic by farmers blocking roads during a protest went beyond the "normal" disruption inherent in peaceful assembly and could be subject to proportionate penalties, while reaffirming that some disruption of ordinary life must be tolerated.
 
 **Navalnyy and Yashin v. Russia (Application No. 76204/11, 2014):** The Court found that Russia's arrest and conviction of opposition activists for participating in an unauthorized assembly violated Article 11, emphasizing that dispersal of a peaceful assembly and criminal prosecution of participants must be justified by a pressing social need.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The Human Rights Building of the European Court of Human Rights in Strasbourg" loading="lazy" />
+<figcaption>The Human Rights Building of the European Court of Human Rights in Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### OSCE/ODIHR Guidelines
 

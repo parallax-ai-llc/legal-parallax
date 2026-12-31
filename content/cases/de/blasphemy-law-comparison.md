@@ -4,7 +4,8 @@ name: "Blasphemie & religiöse Beleidigung: Rechtsvergleichende Analyse"
 date: "2025-02-25"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Strafrecht", "Rechtsvergleichung"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/a/a5/AbnerKneeland_NYHistoricalSociety.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "Unknown artist, <a href=\"https://commons.wikimedia.org/wiki/File:AbnerKneeland_NYHistoricalSociety.png\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Blasphemy_law"
 lastUpdated: "2026-03-11"
@@ -95,6 +96,11 @@ Mehrere US-Bundesstaaten halten Blasphemiegesetze in ihren Strafgesetzen aufrech
 
 **The People v. Ruggles, 8 Johns. 290 (N.Y. 1811):** Eine der frühesten amerikanischen Blasphemieverfolgungen, in der der Angeklagte wegen der Aussage verurteilt wurde, "Jesus Christus war ein Bastard, und seine Mutter muss eine Hure gewesen sein". Chief Justice James Kent bestätigte die Verurteilung mit der Begründung, dass das Christentum Teil des Common Law sei. Dieser Fall gilt heute allgemein als durch die moderne Rechtsprechung zum Ersten Verfassungszusatz überholt.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Gebäude des US Supreme Court in Washington, D.C." loading="lazy" />
+<figcaption>Der US Supreme Court in Washington, D.C., dessen Entscheidungen die hier behandelten verfassungsrechtlichen Grenzen ziehen.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Commonwealth v. Kneeland, 37 Mass. 206 (1838):** Der Massachusetts Supreme Court bestätigte eine Blasphemieverurteilung von Abner Kneeland, einem universalistischen Geistlichen und späteren Freidenker, wegen der Veröffentlichung eines Briefes, in dem er den Glauben an Gott leugnete. Dies war eine der letzten erfolgreichen Blasphemieverfolgungen in den Vereinigten Staaten und wird häufig als Beispiel dafür angeführt, wie Blasphemiegesetze historisch zur Unterdrückung religiösen Dissenses verwendet wurden.
 
 **Burstyn v. Wilson (1952):** Die wegweisende Entscheidung beendete faktisch Blasphemieverfolgungen in den Vereinigten Staaten und etablierte, dass religiöse Zensur in der verfassungsmäßigen Regierungsführung keinen Platz hat.
@@ -118,6 +124,11 @@ Mehrere US-Bundesstaaten halten Blasphemiegesetze in ihren Strafgesetzen aufrech
 ### Rechtlicher Rahmen
 
 Deutschland hält an einer Blasphemiebestimmung in seinem Strafgesetzbuch fest, § 166 StGB mit der Überschrift "Beschimpfung von Bekenntnissen, Religionsgesellschaften und Weltanschauungsvereinigungen".
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg/1280px-Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg" alt="Bundesverfassungsgericht in Karlsruhe" loading="lazy" />
+<figcaption>Das Bundesverfassungsgericht in Karlsruhe prüft Gesetze am Maßstab des Grundgesetzes.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesverfassungsgericht-02-2021-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **§ 166 StGB:**
 
@@ -176,6 +187,11 @@ Die Spannung zwischen den Artikeln 9 und 10 liegt im Zentrum der Blasphemierecht
 ### Wesentliche Rechtsprechung
 
 **Otto-Preminger-Institut gegen Österreich, Beschwerde Nr. 13470/87 (1994):** Der Gerichtshof bestätigte die Beschlagnahme eines satirischen Films durch Österreich, der Gott, Jesus und die Jungfrau Maria in provokativen Szenarien darstellte. Der Gerichtshof entschied, dass Staaten verpflichtet sind, die friedliche Ausübung der Rechte nach Artikel 9 zu gewährleisten, und dass Äußerungen, die religiöse Gefühle gratuit beleidigen, eingeschränkt werden können. Dieser Fall etablierte den Ansatz des "Beurteilungsspielraums" bei der Blasphemieregulierung.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte" loading="lazy" />
+<figcaption>Der große Sitzungssaal des EGMR in Straßburg, in dem die hier zitierte Konventionsrechtsprechung ergangen ist.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Wingrove gegen Vereinigtes Königreich, Beschwerde Nr. 17419/90 (1996):** Der Gerichtshof bestätigte die Weigerung des VK, ein Klassifizierungszertifikat für ein Video zu erteilen, das die ekstatischen Visionen der Heiligen Teresa von Ávila in explizit sexueller Weise darstellte. Der Gerichtshof bekräftigte den weiten Beurteilungsspielraum in Angelegenheiten, die geeignet sind, intime persönliche Überzeugungen im Bereich der Moral oder Religion zu beleidigen.
 

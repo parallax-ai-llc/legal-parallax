@@ -4,7 +4,8 @@ name: "海上海盗行为：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["国际法", "刑法", "海事法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/27/Suspected_pirate_skiff_near_Somalia.jpg"
+imageCredit: "U.S. Navy (Exact photographer unknown/not stated), <a href=\"https://commons.wikimedia.org/wiki/File:Suspected_pirate_skiff_near_Somalia.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Piracy"
 lastUpdated: "2026-03-11"
@@ -80,6 +81,11 @@ lastUpdated: "2026-03-11"
 
 **United States v. Smith, 18 U.S. 153 (1820)：** 关于美国法下海盗行为定义的基础性最高法院判决。约瑟夫·斯托里大法官代表多数意见认定，国会关于"国际法所定义的海盗行为"的表述足够明确，且公海上的抢劫构成海盗行为。该判决确立了美国海盗法纳入国际法定义的原则。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b3/Joseph_Story.jpg" alt="撰写United States v. Smith案(1820年)判决意见的约瑟夫·斯托里大法官" loading="lazy" />
+<figcaption>撰写United States v. Smith案(1820年)判决意见的约瑟夫·斯托里大法官<span class="credit">George Peter Alexander Healy, <a href="https://commons.wikimedia.org/wiki/File:Joseph_Story.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **United States v. Dire, 680 F.3d 446 (4th Cir. 2012)：** 美国判例法中最重要的现代海盗案判决。2010年4月1日，五名持火箭推进榴弹发射器和AK-47突击步枪的索马里国民袭击了在亚丁湾执行任务的美国海军尼古拉斯号护卫舰。被告依据18 U.S.C. § 1651被定罪，被判处无期徒刑加80年。上诉中，第四巡回法院处理了一个关键问题："国际法"下的海盗行为是否需要抢劫行为，还是涵盖UNCLOS第101条中更广泛的定义。法院认定，海盗行为的定义随习惯国际法的发展而演进，根据当前的国际共识——如UNCLOS和《公海公约》所反映——海盗行为包括在公海上为私人目的实施的任何非法暴力或拘禁行为，而不仅限于抢劫。法院明确拒绝了*United States v. Said*案中地区法院采纳的较狭义解释，该解释曾以被告行为（攻击船舶但未实施抢劫）不构成海盗行为为由驳回了海盗指控。
 
 **United States v. Said和United States v. Hasan：** 这两个弗吉尼亚东区的关联案件在初审层面呈现了对海盗行为的相互矛盾的解释。在*Said*案中，杰克逊法官批准了被告的驳回动议，裁定海盗行为需要抢劫行为，其依据是对1820年*Smith*案的静态解读。在*Hasan*案中，戴维斯法官得出了相反的结论，认定国际法定义随时间而演进。第四巡回法院在*Dire*案中的判决支持了演进定义，确立了具有约束力的先例。
@@ -87,6 +93,11 @@ lastUpdated: "2026-03-11"
 ### 管辖权和行动框架
 
 美国通过多种基础对海盗行为行使管辖权：习惯国际法下的普遍管辖权（编入§ 1651）、对悬挂美国旗帜船舶的旗国管辖权、当美国国民为受害者时的保护性管辖权，以及当嫌疑人在美国境内被发现时的属地管辖权。美国海军和海岸警卫队作为第151联合特遣部队的一部分开展反海盗行动，在亚丁湾和更广泛的印度洋地区执行任务。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/US_Navy_100221-N-7088A-113_Sailors_signal_a_Somali_skiff_with_suspected_pirates_to_raise_their_hands_before_boarding.jpg/1280px-US_Navy_100221-N-7088A-113_Sailors_signal_a_Somali_skiff_with_suspected_pirates_to_raise_their_hands_before_boarding.jpg" alt="美国海军官兵在登船检查前示意涉嫌海盗的索马里小艇人员举起双手(2010年)" loading="lazy" />
+<figcaption>美国海军官兵在登船检查前示意涉嫌海盗的索马里小艇人员举起双手(2010年)<span class="credit">U.S. Navy photo by Mass Communication Specialist 1st Class Elizabeth Allen, <a href="https://commons.wikimedia.org/wiki/File:US_Navy_100221-N-7088A-113_Sailors_signal_a_Somali_skiff_with_suspected_pirates_to_raise_their_hands_before_boarding.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 德国
 
@@ -135,6 +146,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲人权公约对反海盗行动的限制
 
 《欧洲人权公约》对欧洲人权公约签约国拘留和起诉涉嫌海盗施加了重要的程序限制。确立这些限制的主要案例源于法国在索马里海岸的反海盗行动。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院审判庭<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Ali Samatar及其他人诉法国案（申请号17110/10，2014年12月4日判决）：** 这一具有里程碑意义的欧洲人权法院案件源于2008年4月4日索马里海盗持AK-47和火箭发射器劫持法国豪华游艇勒庞坦号。三十名船员被挟为人质。赎金支付、人质获释后，法国特种部队在索马里领土上俘获了六名海盗。被俘人员在运送至法国途中被羁押在法国军舰上约48小时，然后被置于警察羁押并提交给调查法官。
 

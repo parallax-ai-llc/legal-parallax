@@ -4,7 +4,8 @@ name: "Extradition: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["International Law", "Criminal Procedure", "Treaty Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/b/bf/Julian_Assange_August_2014.jpg"
+imageCredit: "David G Silvers, <a href=\"https://commons.wikimedia.org/wiki/File:Julian_Assange_August_2014.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Extradition"
 lastUpdated: "2026-03-11"
@@ -112,6 +113,11 @@ Article 16(2) of the Basic Law provides: "No German may be extradited to a forei
 
 **BVerfGE 113, 273 (2005) -- European Arrest Warrant Case:** The Federal Constitutional Court struck down Germany's first implementing law for the European Arrest Warrant (Europäisches Haftbefehlsgesetz) as unconstitutional. The Court held that the law failed to provide adequate protection for German nationals, particularly regarding the right not to be extradited under Article 16(2) GG. The Court required that the implementing law include mandatory grounds for refusal when the offense was committed wholly or partly on German territory and when the surrendered German national could not serve any sentence imposed in Germany. A revised implementing law was enacted in 2006.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe." loading="lazy" />
+<figcaption>The Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **BVerfG, 2 BvR 2735/14 (2015) -- Solange III / Identity Review:** The Court established that it would review EAW surrender orders to ensure that they do not violate the constitutional identity (Verfassungsidentität) of the Basic Law, including the guarantee of human dignity under Article 1(1). This decision established an ultimate constitutional limit on mutual recognition within the EU.
 
 ### Substantive Requirements under IRG
@@ -134,6 +140,11 @@ Extradition proceedings involve two stages: a judicial phase before the Oberland
 
 The European Arrest Warrant (EAW), established by Council Framework Decision 2002/584/JHA of June 13, 2002, and operational since January 1, 2004, fundamentally transformed extradition within the EU:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="The Court of Justice of the European Union in Luxembourg." loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Mutual Recognition Principle:** The EAW is based on the principle that judicial decisions should be recognized and executed directly between member states, without the traditional diplomatic intermediation of the executive branch.
 
 **Abolition of Key Barriers:** The EAW abolished the political offense exception, eliminated the nationality exception (though member states may require a guarantee that the surrendered national can serve any sentence in the home state), and removed dual criminality for 32 listed offense categories when punishable by at least three years' imprisonment in the issuing state.
@@ -143,6 +154,11 @@ The European Arrest Warrant (EAW), established by Council Framework Decision 200
 ### ECHR Jurisprudence on Extradition
 
 **Soering v. United Kingdom, Application No. 14038/88, Judgment of July 7, 1989:** The landmark case establishing that extradition to face a real risk of treatment contrary to Article 3 ECHR (prohibition of torture and inhuman or degrading treatment) engages the responsibility of the extraditing state. The Court held that extraditing Jens Soering to Virginia to face capital murder charges would violate Article 3 due to the "death row phenomenon" -- the prolonged period of uncertainty and harsh conditions on death row.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="The main courtroom of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The main courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Trabelsi v. Belgium, Application No. 140/10, Judgment of September 4, 2014:** The Court found that Belgium's extradition of the applicant to the United States to face terrorism charges, despite an interim measure by the Court prohibiting the extradition, violated Article 3 (risk of irreducible life sentence) and Article 34 (failure to comply with interim measures).
 

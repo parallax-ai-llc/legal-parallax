@@ -4,7 +4,8 @@ name: "三振法：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑事手続", "量刑法", "再犯防止政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Avenal_State_Prison,_Avenal,_California_(20961446413).jpg/1280px-Avenal_State_Prison,_Avenal,_California_(20961446413).jpg"
+imageCredit: "Ken Lund from Reno, Nevada, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Avenal_State_Prison,_Avenal,_California_(20961446413).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Three-strikes_law"
 lastUpdated: "2026-03-11"
@@ -83,6 +84,11 @@ lastUpdated: "2026-03-11"
 
 **Ewing v. California, 538 U.S. 11 (2003)：** 最高裁判所は修正第8条に基づく違憲主張に対してカリフォルニア州の三振法を支持した。ゲイリー・ユーイングは第三の打撃として3本のゴルフクラブ（約1,200ドル相当）の窃盗で25年以上の終身刑を受けた。オコナー判事の相対多数意見は、累犯者の量刑において州に広範な裁量を認める「狭い均衡性原則」を適用し、この刑罰は著しく不均衡ではないと判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="ワシントンD.C.の合衆国最高裁判所の建物" loading="lazy" />
+<figcaption>Ewing v. California(2003)でカリフォルニア州の三振法を合憲とした合衆国最高裁判所。<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Lockyer v. Andrade, 538 U.S. 63 (2003)：** 裁判所は、第三の打撃として150ドル相当のビデオテープの万引きに対する50年以上の終身刑（連続する2つの刑期）を支持し、この刑罰を禁止する明確に確立された連邦法がないとした。
 
 ### カリフォルニア州Proposition 36（2012年）——三振法改革法
@@ -126,9 +132,19 @@ lastUpdated: "2026-03-11"
 
 **M. v. Germany, Application No. 19359/04, 2009年12月17日判決：** ECHRは、保安拘禁の従来の10年上限を超える遡及的延長が第5条第1項（自由への権利）および第7条第1項（法律なくして刑罰なし）に違反すると認定した。裁判所は、実際には拘禁条件が通常の懲役と区別がつかなかったため、条約上の目的においてSicherungsverwahrungを「刑罰」に分類した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="ストラスブールの欧州人権裁判所の建物" loading="lazy" />
+<figcaption>M. v. Germany(2009)判決で保安監置の改革を促した欧州人権裁判所。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 この画期的な判決は包括的な改革をもたらした：
 
 **連邦憲法裁判所、BVerfG 2 BvR 2365/09（2011年）：** BVerfGは既存のSicherungsverwahrung規定を違憲と宣言し、2013年5月までの根本的改革を要求する暫定的体制を課した。裁判所は保安拘禁が懲役とは質的に異なることを求めた（Abstandsgebot——距離の要請）。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="カールスルーエのドイツ連邦憲法裁判所" loading="lazy" />
+<figcaption>2011年に保安監置規定を違憲とした連邦憲法裁判所。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **2013年改革法：** 改革された規定は以下を要求する：
 - 別施設または独自の条件を備えた別棟

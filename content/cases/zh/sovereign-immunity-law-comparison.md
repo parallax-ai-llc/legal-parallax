@@ -4,7 +4,8 @@ name: "主权豁免：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["宪法", "公法", "国家责任"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Friedenspalast_Den_Haag_%28100MP%29.jpg/1280px-Friedenspalast_Den_Haag_%28100MP%29.jpg"
+imageCredit: "Thomas Wolf, www.foto-tw.de, <a href=\"https://commons.wikimedia.org/wiki/File:Friedenspalast_Den_Haag_(100MP).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/deed.en\">CC BY-SA 3.0 de</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Sovereign_immunity"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的国家赔偿制度建立在《宪法》第29条的保障之上，该条既确立了赔偿权，又设定了公务员责任的框架。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔瑞草洞的韩国大法院。韩国法院适用限制豁免论和《国家赔偿法》。" loading="lazy" />
+<figcaption>位于首尔瑞草洞的韩国大法院。韩国法院适用限制豁免论和《国家赔偿法》。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### 宪法条款
 
@@ -80,6 +86,11 @@ lastUpdated: "2026-03-11"
 
 美国拥有所审查司法管辖区中最复杂的主权豁免制度，联邦和州层面存在多个相互重叠的原则。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/United_States_Capitol_west_front_edit2.jpg/1280px-United_States_Capitol_west_front_edit2.jpg" alt="美国国会大厦。国会通过1946年《联邦侵权索赔法》放弃了联邦政府对多数侵权行为的豁免。" loading="lazy" />
+<figcaption>美国国会大厦。国会通过1946年《联邦侵权索赔法》放弃了联邦政府对多数侵权行为的豁免。<span class="credit">United_States_Capitol_-_west_front.jpg: Architect of the Capitol derivative work: O.J., <a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 联邦政府——《联邦侵权索赔法》（FTCA）
 
 FTCA（28 U.S.C. Sections 1346(b), 2671-2680）放弃了联邦政府对侵权索赔的主权豁免，但受重大例外限制：
@@ -122,6 +133,11 @@ FTCA（28 U.S.C. Sections 1346(b), 2671-2680）放弃了联邦政府对侵权索
 
 德国实际上已就赔偿目的废除了主权豁免，通过《基本法》第34条和《民法典》第839条的结合，建立了世界上最全面的国家赔偿制度之一。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="位于卡尔斯鲁厄的德国联邦最高法院(BGH)。依《德国民法典》第839条和《基本法》第34条的国家赔偿责任(Amtshaftung)由民事法院审理。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦最高法院(BGH)。依《德国民法典》第839条和《基本法》第34条的国家赔偿责任(Amtshaftung)由民事法院审理。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 《基本法》第34条——国家赔偿替代
 
 第34条规定："任何人在行使受托的公职时违反对第三人的职务义务，责任原则上由其所属的国家或公共机构承担。在故意或重大过失的情况下，保留对个人官员的追偿权。"
@@ -163,6 +179,11 @@ FTCA（28 U.S.C. Sections 1346(b), 2671-2680）放弃了联邦政府对侵权索
 ### 欧洲人权法院——有效救济权（第13条）
 
 第13条规定："任何人在本公约所规定的权利和自由受到侵害时，有权在国家机关面前获得有效救济。"该条款通过要求国家为个人就公约违反获得救济提供可及和有效的机制来限制主权豁免。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧洲人权法院的审判庭。Al-Adsani v. UK案(2001年)即便针对酷刑索赔也维持了国家豁免。" loading="lazy" />
+<figcaption>欧洲人权法院的审判庭。Al-Adsani v. UK案(2001年)即便针对酷刑索赔也维持了国家豁免。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Kudła v. Poland [GC], Application No. 30210/96, Judgment of October 26, 2000：** 大审判庭裁定第13条要求的救济在实践和法律上都是有效的，使主管机关能够处理投诉的实质并给予适当的救济。
 

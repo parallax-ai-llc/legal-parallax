@@ -4,7 +4,8 @@ name: "양육비: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["가족법", "아동 권리", "복지법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg/1280px-NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg"
+imageCredit: "Островский Александр, Киев, <a href=\"https://commons.wikimedia.org/wiki/File:NRW,_D%C3%BCsseldorf_-_Oberlandesgericht.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_support"
 lastUpdated: "2026-03-11"
@@ -101,6 +102,11 @@ lastUpdated: "2026-03-11"
 
 Turner v. Rogers, 564 U.S. 431(2011)에서 대법원은 적법 절차 조항이 양육비 미지급에 대한 민사 법정모욕 절차에서 무자력 피고인에 대해 자동적으로 국선 변호인 선임을 요구하지 않는다고 판결하였다. 그러나 법원은 지급 능력이 핵심 쟁점이라는 통지, 재정 정보 보고 양식, 지급 능력에 대한 명시적 법원 판단을 포함한 대안적 절차적 보호장치를 요구하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>연방대법원은 Turner v. Rogers(2011)에서 양육비 미지급으로 민사 법정모독 절차에 처한 빈곤한 부모에게 국선 변호인이 당연히 보장되지는 않지만 대체적 절차 보장은 필요하다고 판시했다.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 징수 통계
 
 연방 양육비 프로그램은 2023 회계연도에 약 348억 달러를 징수하여 약 1,320만 명의 아동에게 혜택을 제공하였다. 그러나 총 체납액은 1,130억 달러를 초과하여 명령 금액과 징수 금액 사이의 오래된 격차를 반영한다. 비용 대비 효율 비율(지출 1달러당 징수액)은 2008년 약 $4.68에서 2023년 약 $5.72로 개선되었다.
@@ -154,6 +160,11 @@ Turner v. Rogers, 564 U.S. 431(2011)에서 대법원은 적법 절차 조항이 
 
 2009년 이사회 규칙(EC) No 4/2009(부양 의무에 관한 관할, 준거법, 결정의 승인 및 집행에 관한 규칙)는 EU 내 국경 간 부양 사건에 대한 포괄적 체계를 제공한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="룩셈부르크의 유럽연합 사법재판소" loading="lazy" />
+<figcaption>룩셈부르크의 사법재판소는 국경을 넘는 사건에서 부양규정의 관할 및 승인 규칙을 해석한다.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **관할:** 이 규칙은 피고의 상거소, 채권자의 상거소, 또는 신분 관련 절차(예: 이혼)에 대한 관할권이 있는 법원에 기초하여 관할을 설정한다(제3조).
 
 **준거법:** 2007년 헤이그 의정서에 구속되는 회원국의 경우, 채권자의 상거소지 법이 일반적으로 적용된다(의정서 제3조). 당사자는 특정 상황에서 준거법에 합의할 수도 있다.
@@ -172,6 +183,11 @@ Turner v. Rogers, 564 U.S. 431(2011)에서 대법원은 적법 절차 조항이 
 ### ECHR 판례법
 
 **Airey v. Ireland(1979):** 법원은 제6조가 양육비 청구를 포함한 가정법원 절차에 대한 효과적 접근을 요구하며, 필요한 경우 법률 구조를 포함한다고 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="스트라스부르 유럽인권재판소 법정" loading="lazy" />
+<figcaption>유럽인권재판소는 가족생활 존중권과 공정한 재판을 받을 권리에 비추어 양육비 집행을 심사한다.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Iosub Caras v. Romania(신청 번호 7198/04, 2006년 7월 27일):** 법원은 제8조에 따른 국가의 적극적 의무를 강조하여 양육비 명령의 효과적 집행을 보장해야 하며, 집행의 불합리한 지연이 신청인의 권리를 침해했다고 판결하였다.
 

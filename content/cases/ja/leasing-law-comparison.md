@@ -4,7 +4,8 @@ name: "リース法：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "商業金融法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg"
+imageCredit: "Seoul Institute, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Lease"
 lastUpdated: "2026-03-16"
@@ -201,6 +202,11 @@ lastUpdated: "2026-03-16"
 
 **リスク配分：** ドイツのファイナンスリースの特徴的要素は、投資リスクの全部または一部の賃貸人から賃借人への移転である。BGHは、ファイナンスリースにおいて以下が確立されていると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="ドイツのファイナンス・リース法理を形成した第8民事部があるカールスルーエの連邦通常裁判所(BGH)" loading="lazy" />
+<figcaption>ドイツのファイナンス・リース法理を形成した第8民事部があるカールスルーエの連邦通常裁判所(BGH)。<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 - 賃貸人の賃貸物件維持義務（Instandhaltungspflicht、§ 535 Abs. 1 S. 2 BGB）は通常排除される
 - 賃借人がリース資産の偶発的滅失または劣化のリスク（Sachgefahr）を負担する
 - 賃借人が保守、修繕、および保険の責任を負う
@@ -292,6 +298,11 @@ lastUpdated: "2026-03-16"
 ### ECHR判例法
 
 **第1議定書第1条（財産の保護）：** リース上の利益――賃貸人のリース資産に対する所有権的利益および賃借人の資産を使用し享受する契約上の権利の双方――は条約により保護される「所有物」に該当する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Hutten-Czapska v. Poland (Application No. 35014/97, ECtHR Grand Chamber Judgment of June 19, 2006)：** 大法廷は、ポーランドの賃料統制法が第1議定書第1条の体系的違反に該当すると認定した。裁判所は、各国が公共の利益のためにリース関係を規制するにあたり広い評価の余地を有するが、課された制約は一般的利益と賃貸人の財産権の保護との間に公正な均衡を維持しなければならないと判示した。
 

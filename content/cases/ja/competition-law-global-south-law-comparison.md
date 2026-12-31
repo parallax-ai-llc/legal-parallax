@@ -4,7 +4,8 @@ name: "競争法・独占禁止法：グローバルサウス法的比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "独占禁止法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/SAMR_Madian_Office_%2820240112144945%29.jpg/1280px-SAMR_Madian_Office_%2820240112144945%29.jpg"
+imageCredit: "N509FZ, <a href=\"https://commons.wikimedia.org/wiki/File:SAMR_Madian_Office_(20240112144945).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Competition_law"
 lastUpdated: "2026-03-17"
@@ -41,6 +42,11 @@ lastUpdated: "2026-03-17"
 ### テクノロジーセクターの執行
 
 2020年から2022年の期間は、中国のプラットフォーム経済の巨大企業を対象とした前例のない独占禁止法の執行キャンペーンが展開された：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Alibaba_group_Headquarters_%28cropped%29.jpg/1280px-Alibaba_group_Headquarters_%28cropped%29.jpg" alt="杭州のアリババグループ本社" loading="lazy" />
+<figcaption>2021年、国家市場監督管理総局（SAMR）は出店業者に「二者択一」を強いたアリババに過去最高の182億2,800万元の罰金を科した。<span class="credit">Thomas LOMBARD, designed by HASSELL (architects) [ 1 ], <a href="https://commons.wikimedia.org/wiki/File:Alibaba_group_Headquarters_(cropped).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 - **Alibabaグループ（2021年）**：SAMRは「二者択一」（二选一）排他的取引契約を通じた市場支配的地位の濫用に対し、過去最高のRMB 182.28億の制裁金（2019年国内売上高の4%）を科した。これは販売業者にAlibabaのプラットフォームでの排他的取引を強制するものであった。この決定（国家市場監督管理総局行政処罰決定書[2021]第28号）は、Alibabaが中国のオンライン小売プラットフォーム市場において支配的地位（市場シェア60%超）を有し、契約上の制限、検索トラフィックの降格、およびライバルプラットフォーム（主にJD.comおよびPinduoduo）でも販売する販売業者に対する技術的妨害を通じてそれを濫用していると認定した。
 - **Meituan（2022年）**：SAMRはオンラインフードデリバリー市場における同様の「二者択一」慣行に対し、MeituanにRMB 34.42億の制裁金（2020年国内売上高の3%）を科した（行政処罰決定書[2022]第11号）。
@@ -124,6 +130,11 @@ CADE（Conselho Administrativo de Defesa Econômica、経済防衛行政委員�
 ### メキシコ
 
 メキシコは独自の二重機関競争制度を運営している。連邦経済競争委員会（COFECE）が一般的な競争管轄権を有し、連邦通信機関（IFT）が放送および通信セクターにおける排他的な競争権限を行使する。2013年の憲法改正（メキシコ憲法第28条）により確立されたこの構造は、通信市場におけるAmérica Móvil/Telmex（カルロス・スリム）および放送におけるTelevisaの市場支配に特に対処するために設計されたものである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Jornada_por_la_Competencia._Comisi%C3%B3n_Federal_de_Competencia_Econ%C3%B3mica_%28COFECE%29._%2821998901526%29.jpg/1280px-Jornada_por_la_Competencia._Comisi%C3%B3n_Federal_de_Competencia_Econ%C3%B3mica_%28COFECE%29._%2821998901526%29.jpg" alt="2015年、メキシコ連邦経済競争委員会の「競争の日」行事" loading="lazy" />
+<figcaption>メキシコで一般的な競争法管轄権を持つ連邦経済競争委員会（COFECE）の2015年「競争の日（Jornada por la Competencia）」行事。<span class="credit">Presidencia de la República Mexicana, <a href="https://commons.wikimedia.org/wiki/File:Jornada_por_la_Competencia._Comisi%C3%B3n_Federal_de_Competencia_Econ%C3%B3mica_(COFECE)._(21998901526).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 IFTは2014年にTelmex/Telcelを「支配的経済主体」（agente económico preponderante）に指定し、通信市場の70%超のシェアを有すると認定し、相互接続義務、インフラ共有要件、および広告規制を含む非対称規制を課した。COFECEは別途、サプライヤーに対するWalmart Mexicoの購買力の濫用について調査し、2023年にMXN 1.588億の制裁金を科した。
 

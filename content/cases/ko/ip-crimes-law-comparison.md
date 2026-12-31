@@ -4,7 +4,8 @@ name: "지식재산 범죄: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["형법", "지식재산", "저작권법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/CBP_Officers_Seize_Counterfeit_Goods_%2848536232982%29.jpg/1280px-CBP_Officers_Seize_Counterfeit_Goods_%2848536232982%29.jpg"
+imageCredit: "CBP Photography, <a href=\"https://commons.wikimedia.org/wiki/File:CBP_Officers_Seize_Counterfeit_Goods_(48536232982).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Intellectual_property"
 lastUpdated: "2026-03-11"
@@ -129,6 +130,11 @@ lastUpdated: "2026-03-11"
 
 **United States v. Hanjuan Jin(2014):** 전 모토로라 소프트웨어 엔지니어가 중국 군 및 중국 국영 통신회사에 이익을 줄 의도로 통신 기술 관련 영업비밀을 절취한 혐의로 경제스파이법에 따라 4년 징역을 선고받았다. 이 사건은 영업비밀 절취와 국가안보 우려의 교차점을 부각시켰다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/MegaUpload_FBI-Banner.jpg/500px-MegaUpload_FBI-Banner.jpg" alt="Megaupload 웹사이트의 FBI 압수 공지" loading="lazy" />
+<figcaption>2012년 형사 저작권 침해와 조직범죄(RICO) 혐의 기소 이후 Megaupload 도메인에 게시된 FBI 압수 공지.<span class="credit">FBI Anti-Piracy, <a href="https://commons.wikimedia.org/wiki/File:MegaUpload_FBI-Banner.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -182,6 +188,11 @@ lastUpdated: "2026-03-11"
 ### EU 법적 체계
 
 유럽연합의 지식재산 집행 접근은 보충성 원칙과 회원국 간 형법 조화의 정치적 어려움을 반영하여 주로 민사적이며 형사적이지 않다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/EUIPO%2C_Alicante_01.jpg/1280px-EUIPO%2C_Alicante_01.jpg" alt="알리칸테의 유럽연합 지식재산청(EUIPO)" loading="lazy" />
+<figcaption>지식재산권 침해 유럽 관측소(European Observatory)가 있는 알리칸테의 유럽연합 지식재산청 본부.<span class="credit">Varondán, <a href="https://commons.wikimedia.org/wiki/File:EUIPO,_Alicante_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Directive 2004/48/EC(IPRED -- 지식재산권 집행 지침):**
 

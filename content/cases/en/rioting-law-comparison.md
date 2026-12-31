@@ -4,7 +4,8 @@ name: "Rioting: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Public Order", "Freedom of Assembly"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/The_Riot_Act_text.jpg/1280px-The_Riot_Act_text.jpg"
+imageCredit: "Jenson, <a href=\"https://commons.wikimedia.org/wiki/File:The_Riot_Act_text.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Riot"
 lastUpdated: "2026-03-11"
@@ -66,6 +67,11 @@ South Korea addresses rioting primarily through Chapter 8 of the Criminal Act (h
 - **Constitutional Court Decision 2008Hun-Ka25 (2009):** Struck down the blanket nighttime assembly ban, reinforcing that the freedom of assembly under Article 21 of the Constitution applies around the clock.
 - **Baek Nam-gi Water Cannon Case (2018):** Established police accountability for excessive force during protest policing and confirmed that unlawful police conduct during demonstrations can constitute a criminal offense.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Mass_protest_in_Cheonggye_Plaza_02.jpg/1280px-Mass_protest_in_Cheonggye_Plaza_02.jpg" alt="Candlelight protest at Cheonggye Plaza, Seoul." loading="lazy" />
+<figcaption>Candlelight protest at Cheonggye Plaza, Seoul.<span class="credit">Teddy Cross, <a href="https://commons.wikimedia.org/wiki/File:Mass_protest_in_Cheonggye_Plaza_02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ## United States
 
 ### Legal Framework
@@ -103,6 +109,11 @@ U.S. riot law operates at both the federal and state levels. The primary federal
 - **January 6, 2021 Capitol Breach:** While most defendants were charged under statutes other than the Anti-Riot Act (e.g., 18 U.S.C. Section 1512 obstruction, 18 U.S.C. Section 231 civil disorder, and 40 U.S.C. Section 5104 restricted building), the event generated the largest body of federal public disorder prosecutions in U.S. history, with over 1,200 defendants charged. Average sentences were approximately 48 days in jail, roughly 40 percent below federal sentencing guidelines.
 - **George Floyd Protest Prosecutions (2020):** Federal authorities charged over 300 people in connection with summer 2020 protests, with at least 10 defendants receiving prison terms of five years or more, primarily for arson and destruction of property during demonstrations.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/2021_storming_of_the_United_States_Capitol_DSC09254-2_%2850820534063%29_%28retouched%29.jpg/1280px-2021_storming_of_the_United_States_Capitol_DSC09254-2_%2850820534063%29_%28retouched%29.jpg" alt="The crowd at the U.S. Capitol on January 6, 2021." loading="lazy" />
+<figcaption>The crowd at the U.S. Capitol on January 6, 2021.<span class="credit">Tyler Merbler from USA, <a href="https://commons.wikimedia.org/wiki/File:2021_storming_of_the_United_States_Capitol_DSC09254-2_(50820534063)_(retouched).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -138,6 +149,11 @@ German riot law is codified in Sections 125 and 125a of the Strafgesetzbuch (StG
 - **Brokdorf Decision (BVerfGE 69, 315, 1985):** The Federal Constitutional Court established that the right to demonstrate is a fundamental pillar of democratic society and imposed a "friendliness toward assemblies" (Versammlungsfreundlichkeit) obligation on the state, requiring authorities to use cooperation and de-escalation before resorting to bans or dispersal.
 - **G20 Hamburg Summit Prosecutions (2017-2024):** The violent clashes during the July 2017 G20 summit in Hamburg generated approximately 3,580 criminal investigations. Notable convictions included a Dutch man sentenced to two and a half years imprisonment and a French citizen sentenced to three years for inciting arson, causing bodily harm, and assaulting police. Some proceedings were later dropped, and the extended prosecution timeline drew criticism regarding proportionality and the right to a speedy trial.
 - **ECHR Visor Case (2025):** The European Court of Human Rights ruled that Germany violated Article 11 of the Convention by convicting a protester for wearing a plastic visor at a demonstration, finding the measure disproportionate to any legitimate public order aim.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="The Federal Constitutional Court, which set out freedom of assembly in the Brokdorf decision (1985)." loading="lazy" />
+<figcaption>The Federal Constitutional Court, which set out freedom of assembly in the Brokdorf decision (1985).<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## ECHR & EU Framework
 
@@ -175,6 +191,11 @@ The European Convention on Human Rights does not contain a criminal prohibition 
 - **Giuliani and Gaggio v. Italy (2011):** Arising from the death of Carlo Giuliani during the 2001 G8 Genoa summit, the Grand Chamber found no violation of Article 2 (right to life) regarding the shooting itself given the context of extreme violence, but scrutinized the adequacy of the subsequent investigation.
 - **Yaroslav Belousov v. Russia (2016):** The Court found that Russia violated the rights of a protester arrested during the 2012 Bolotnaya Square demonstrations in Moscow, holding that the criminal prosecution and pre-trial detention were disproportionate and constituted an interference with freedom of assembly.
 - **ECHR v. Germany -- Visor Case (2025):** Found that convicting a protester solely for wearing a plastic visor at a demonstration violated Article 11, setting limits on Germany's Vermummungsverbot as applied to passive protective equipment.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Comparative Analysis
 

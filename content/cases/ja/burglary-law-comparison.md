@@ -4,7 +4,8 @@ name: "住居侵入窃盗：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["刑法", "財産犯罪", "侵入窃盗"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/George_Cruikshank_-_The_Burglary_-_B1998.14.134_-_Yale_Center_for_British_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+imageCredit: "George Cruikshank, <a href=\"https://commons.wikimedia.org/wiki/File:George_Cruikshank_-_The_Burglary_-_B1998.14.134_-_Yale_Center_for_British_Art.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Burglary"
 lastUpdated: "2026-03-11"
@@ -67,6 +68,11 @@ lastUpdated: "2026-03-11"
 
 韓国大法院は判決2009Do14376において、第319条の「住居」の範囲を扱い、その概念が囲繞地（위요지）および住居の一部として機能する付属領域にまで及ぶとした。判決2021Do15507では、施錠されていないドアからの侵入が住居侵入罪を構成するか否かを扱い、侵入が無許可であり居住者の推定的意思に反する場合、物理的障壁の不存在は犯罪の成立を否定しないと確認した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウルの韓国大法院庁舎" loading="lazy" />
+<figcaption>ソウル瑞草区の韓国大法院（最高裁判所）庁舎。民事・刑事事件の最終審である。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## アメリカ合衆国
 
 ### コモンロー上の起源と現代の発展
@@ -109,6 +115,11 @@ lastUpdated: "2026-03-11"
 ### 画期的判例
 
 **Taylor v. United States, 495 U.S. 575 (1990):** 連邦最高裁判所は、連邦量刑における住居侵入窃盗の「一般的」定義を確立した。すなわち、犯罪を犯す意図を持って、建物又はその他の建造物に不法に又は無許可で侵入し、又はそこに留まることである。裁判所は、前科の基礎事実を審査するのではなく、前科の構成要素をこの一般的定義と比較するカテゴリカル・アプローチを採用した。この判決は、前科としての住居侵入窃盗の有罪判決に関わる連邦量刑の基礎であり続けている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="ワシントンD.C.の米国連邦最高裁判所" loading="lazy" />
+<figcaption>ワシントンD.C.の米国連邦最高裁判所。本稿で扱う憲法上の限界はその判決で示されてきた。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **United States v. Taylor, 596 U.S. 845 (2022):** 連邦最高裁判所は、ホブス法強盗の未遂は18 U.S.C. Section 924(c)(3)(A)に基づく「暴力犯罪」に該当しないと判示し、連邦の強盗および住居侵入窃盗関連の訴追における銃器犯罪に対する法定連続刑の範囲を限定した。
 
@@ -156,6 +167,11 @@ lastUpdated: "2026-03-11"
 
 連邦通常裁判所（BGH）は第244条の解釈に関する広範な判例法を発展させてきた。BGH 2 StR 78/17において、裁判所は「よじ登って入ること」（Einsteigen）の範囲を扱い、通常のアクセスのために指定されていない開口部からの侵入が必要であるとした――窓からのよじ登りは該当するが、開いた正面玄関からの通行は該当しない。BGH 4 StR 300/18において、裁判所はドアをこじ開けるために使用されたドライバーが第244条第1項第3号に基づく「正規の開錠を目的としない道具」に該当すると明確化した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所（BGH）。民事・刑事事件の最上級審である。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### 欧州人権条約
@@ -193,6 +209,11 @@ lastUpdated: "2026-03-11"
 ### 関連するECHR判例法
 
 **Osman v. United Kingdom (1998):** 予見可能な犯罪的暴力から個人を保護する国家の積極的義務を確立し、住居侵入窃盗の防止及び捜査における組織的な不備に適用される枠組みを創設した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれるストラスブールの人権ビル。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Vinter v. United Kingdom (2013):** 大法廷は、いかなる見直しの見込みもない終身刑は第3条に違反すると判示し、加重住居侵入窃盗又は関連犯罪に終身刑を科す加盟国を制約した。
 

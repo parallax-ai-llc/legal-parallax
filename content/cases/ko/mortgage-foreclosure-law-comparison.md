@@ -4,7 +4,8 @@ name: "담보권 및 압류법: 다국적 비교 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법률 분석", "비교법", "은행 및 금융법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Foreclosure_sign.jpeg/1280px-Foreclosure_sign.jpeg"
+imageCredit: "Casey Serin, <a href=\"https://commons.wikimedia.org/wiki/File:Foreclosure_sign.jpeg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mortgage_law"
 lastUpdated: "2026-03-16"
@@ -136,6 +137,11 @@ Grundschuld의 추상적 성격은 역사적으로 차주에게 위험을 초래
 
 독일에서 부동산에 대한 압류는 1897년의 Gesetz uber die Zwangsversteigerung und die Zwangsverwaltung (ZVG, 강제경매 및 강제관리법)에 의해 규율되는 사법적 절차로만 진행된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="카를스루에의 연방대법원(BGH)" loading="lazy" />
+<figcaption>카를스루에의 연방대법원(BGH)<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **신청 및 법원 명령:** 채권자는 관할 Amtsgericht(구법원)에 강제경매 명령(Anordnung der Zwangsversteigerung) 신청을 한다. 법원은 채권자의 권리와 담보물권의 실행 가능성을 확인하고, Grundbuch에 등기되는 명령을 발한다.
 
 **감정:** 법원은 부동산의 시장가치(Verkehrswert)를 결정하기 위해 감정인을 선임한다. 감정은 최저입찰 요건의 기초가 되며 모든 당사자에게 통지된다.
@@ -157,6 +163,11 @@ Grundschuld의 추상적 성격은 역사적으로 차주에게 위험을 초래
 ### ECHR 비례성 체계
 
 유럽인권재판소는 담보권 실행과 기본권의 교차에 관한 중요한 판례법을 발전시켜 왔다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **제1의정서 제1조 (재산):** 압류는 정당한 목적에 봉사하고 비례적이어야 하는 재산의 박탈에 해당한다. 법원은 압류 절차가 적절한 절차적 보장을 제공하는지, 매각 대안이 검토되었는지, 매각가가 부동산 시장가치와 합리적 관계를 갖는지를 심사한다.
 

@@ -4,7 +4,8 @@ name: "ICC 협력: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["국제법", "형사법", "인권법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/International_Criminal_Court_building_%282019%29_in_The_Hague_01.jpg/1280px-International_Criminal_Court_building_%282019%29_in_The_Hague_01.jpg"
+imageCredit: "OSeveno, <a href=\"https://commons.wikimedia.org/wiki/File:International_Criminal_Court_building_(2019)_in_The_Hague_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/International_Criminal_Court"
 lastUpdated: "2026-03-11"
@@ -43,6 +44,11 @@ ICC 범죄법 제3장은 협력 체계를 확립한다. 법무부장관이 ICC �
 ### 한국의 ICC 관여
 
 한국은 ICC 업무에 적극적이나 저자세의 역할을 수행해 왔다. 한국 국민이 주요 ICC 직위에 재직하였는데, 송상현 판사가 2009년부터 2015년까지 ICC 소장을 역임하였다. 한국은 ICC 예산에 정기 분담금을 납부하고 당사국총회 절차에 참여하고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Song_Sang-Hyun_-_Trento_2014_01.JPG/1280px-Song_Sang-Hyun_-_Trento_2014_01.JPG" alt="송상현 재판관" loading="lazy" />
+<figcaption>2009년부터 2015년까지 국제형사재판소(ICC) 소장을 지낸 한국인 재판관 송상현.<span class="credit">Niccolò Caranti, <a href="https://commons.wikimedia.org/wiki/File:Song_Sang-Hyun_-_Trento_2014_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 비협력에 대한 제재
 
@@ -131,9 +137,19 @@ EU는 또한 제3국과의 협정에 ICC 협력 조항을 포함하여, 파트�
 
 여러 당사국이 2009년과 2010년에 발부된 ICC 체포영장에도 불구하고 수단 대통령 오마르 알바시르가 자국 영토를 방문했을 때 체포하지 않은 것은 ICC 협력의 집행 과제를 부각시켰다. ICC 항소심재판부는 남아프리카의 알바시르 미체포(2019년 5월 6일 판결)와 요르단의 미체포(2019년 5월 6일 판결)를 다루어, 양국 모두 로마규정 의무를 위반하였다고 판결하였다. 항소심재판부는 유엔 안전보장이사회가 사태를 회부한 경우, 비당사국의 현직 국가원수도 ICC 앞에서 면제를 향유하지 않는다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Omar_al-Bashir%2C_12th_AU_Summit%2C_090202-N-0506A-137_cropped.jpg/1280px-Omar_al-Bashir%2C_12th_AU_Summit%2C_090202-N-0506A-137_cropped.jpg" alt="2009년 아프리카연합 정상회의에 참석한 오마르 알바시르" loading="lazy" />
+<figcaption>ICC가 첫 체포영장을 발부하기 몇 주 전인 2009년 2월 아프리카연합 정상회의에 참석한 오마르 알바시르 수단 대통령.<span class="credit">U.S. Navy photo by Mass Communication Specialist 2nd Class Jesse B. Awalt, <a href="https://commons.wikimedia.org/wiki/File:Omar_al-Bashir,_12th_AU_Summit,_090202-N-0506A-137_cropped.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 당사국총회
 
 로마규정 당사국총회(ASP)는 연례적으로 회합하여 실무그룹과 결의를 통해 협력 과제를 다루고 있다. 당사국총회는 제21차 회기(2022년 12월)에서 국가의 의무를 재확인하고 비준수에 대한 검토 메커니즘을 확립하는 협력 결의를 채택하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Assembly_of_States_Parties_to_the_Rome_statute_of_the_ICC.jpg/1280px-Assembly_of_States_Parties_to_the_Rome_statute_of_the_ICC.jpg" alt="회의 중인 로마규정 당사국총회" loading="lazy" />
+<figcaption>ICC의 관리 감독 및 입법 기구인 당사국총회(ASP)의 회의 모습.<span class="credit">Coalition for the ICC / Wim Van Cappellen, <a href="https://commons.wikimedia.org/wiki/File:Assembly_of_States_Parties_to_the_Rome_statute_of_the_ICC.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ## 비교 분석
 

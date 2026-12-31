@@ -4,7 +4,8 @@ name: "司法拷問：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史"
 occupation: ["法制史", "比較法", "人権法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/83/Cesare_Beccaria.jpg"
+imageCredit: "Eliseo Sala, <a href=\"https://commons.wikimedia.org/wiki/File:Cesare_Beccaria.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Judicial_torture"
 lastUpdated: "2026-03-16"
@@ -192,6 +193,11 @@ lastUpdated: "2026-03-16"
 4. **脚締め（Beinschrauben／Spanische Stiefel、「スペインの長靴」）：** 脛に適用される金属または木製の万力。
 5. **水拷問：** 水の強制飲用、または額への水の滴下。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/De_Constitutio_criminalis_Carolina_%281533%29_001.jpg" alt="司法拷問を規律した神聖ローマ帝国刑事法典『カロリナ刑事法典』（1533年）の扉。" loading="lazy" />
+<figcaption>司法拷問を規律した神聖ローマ帝国刑事法典『カロリナ刑事法典』（1533年）の扉。<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:De_Constitutio_criminalis_Carolina_(1533)_001.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 啓蒙主義の廃止運動
 
 司法拷問の廃止はヨーロッパ啓蒙主義の代表的成果のひとつであった。
@@ -237,6 +243,11 @@ lastUpdated: "2026-03-16"
 - **人身保護令状法（Habeas Corpus Act、1679年）：** 人身保護令状を強化することにより、この法律は恣意的拘禁および強制的尋問に対する手続的保護を補強した。
 
 **ウィリアム・ブラックストン卿（Commentaries on the Laws of England、1765年～1769年）：** ブラックストンは「拷問台は国家の道具であって、法の道具ではない」と宣言した。彼はコモン・ローが司法拷問を認可したことはなく、大権の下での使用は濫用であり、自己負罪拒否特権（nemo tenetur seipsum accusare）がイングランドの自由の根本であると主張した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/White_Tower%2C_Tower_of_London.jpg" alt="イングランドで国王令状による拷問が主に行われたロンドン塔のホワイト・タワー。" loading="lazy" />
+<figcaption>イングランドで国王令状による拷問が主に行われたロンドン塔のホワイト・タワー。<span class="credit">kazuh from Tokyo, Japan, <a href="https://commons.wikimedia.org/wiki/File:White_Tower,_Tower_of_London.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 歴史的意義と現代への遺産
 

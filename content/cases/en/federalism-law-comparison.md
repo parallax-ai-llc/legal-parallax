@@ -4,7 +4,8 @@ name: "Federalism vs Unitary State: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Government Structure", "Decentralization"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Exterior_of_the_Independence_Hall%2C_Aug_2019.jpg/1280px-Exterior_of_the_Independence_Hall%2C_Aug_2019.jpg"
+imageCredit: "Mys 721tx, <a href=\"https://commons.wikimedia.org/wiki/File:Exterior_of_the_Independence_Hall,_Aug_2019.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Federalism"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ South Korea has a two-tier local government system:
 
 The Local Autonomy Act (지방자치법) was comprehensively revised effective January 13, 2022. Key reforms included expanding the scope of local legislative authority, strengthening the local council's oversight powers, and introducing a local autonomy ombudsman system. The Comprehensive Decentralization and Regional Balanced Development Act (지방자치분권 및 지역균형발전에 관한 특별법, 2022) established a framework for transferring central government functions to local governments and promoting balanced regional development.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Government_Complex_Sejong_20190611_Main_Entrance.jpg/1280px-Government_Complex_Sejong_20190611_Main_Entrance.jpg" alt="Government Complex Sejong, built to relocate central ministries out of Seoul" loading="lazy" />
+<figcaption>Government Complex Sejong, built to relocate central ministries out of Seoul<span class="credit">Youngjin, <a href="https://commons.wikimedia.org/wiki/File:Government_Complex_Sejong_20190611_Main_Entrance.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 Despite these reforms, South Korea's fiscal structure remains heavily centralized. Local governments depend on central government transfers for approximately 60 percent of their revenue, and the scope of local taxation authority remains limited. The National Tax Service (국세청) collects approximately 78 percent of total government tax revenue, with local taxes accounting for only approximately 22 percent.
 
 ## United States
@@ -88,6 +94,11 @@ The United States Constitution establishes a federal system through the allocati
 | United States v. Morrison | 2000 | VAWA civil remedy exceeds commerce power | Continued limits |
 | Gonzales v. Raich | 2005 | Federal regulation of homegrown marijuana valid under commerce power | Broad reading persists |
 | NFIB v. Sebelius | 2012 | Individual mandate exceeds commerce power (but valid as tax) | New limits on commerce power |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The United States Supreme Court Building in Washington, D.C.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Cooperative Federalism
 
@@ -125,6 +136,11 @@ The 2017 reform of fiscal equalization (effective 2020) consolidated the system,
 
 The Bundesrat is composed of members of Land governments, with each Land receiving three to six votes based on population. Unlike the U.S. Senate, Bundesrat members are not elected but serve as delegates of their Land governments. Each Land must cast its votes as a block. The Bundesrat's consent is required for legislation affecting Land interests (Zustimmungsgesetze), and it may object to other legislation (Einspruchsgesetze), though such objections can be overridden by the Bundestag.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/20220811_Bundesrat_building_01.jpg/1280px-20220811_Bundesrat_building_01.jpg" alt="The Bundesrat building in Berlin, where the Länder take part in federal legislation" loading="lazy" />
+<figcaption>The Bundesrat building in Berlin, where the Länder take part in federal legislation<span class="credit">Flocci Nivis, <a href="https://commons.wikimedia.org/wiki/File:20220811_Bundesrat_building_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR & EU
 
 ### EU Principles of Competence
@@ -148,6 +164,11 @@ Article 5 TEU establishes three principles governing the exercise of EU competen
 ### European Charter of Local Self-Government
 
 The Council of Europe's European Charter of Local Self-Government (CETS No. 122, 1985), ratified by all 46 Council of Europe member states, establishes minimum standards for local autonomy, including:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="The Palais de l'Europe in Strasbourg, seat of the Council of Europe" loading="lazy" />
+<figcaption>The Palais de l'Europe in Strasbourg, seat of the Council of Europe<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 - Article 2: The principle of local self-government shall be recognized in domestic legislation and, where practicable, in the constitution.
 - Article 3: Local self-government denotes the right and ability of local authorities to regulate and manage a substantial share of public affairs under their own responsibility and in the interests of the local population.

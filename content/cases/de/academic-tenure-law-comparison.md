@@ -4,7 +4,8 @@ name: "Akademische Tenure-Systeme: Rechtsvergleichende Analyse"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Hochschulrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Old_building_of_Heidelberg_University.JPG/1280px-Old_building_of_Heidelberg_University.JPG"
+imageCredit: "Avi1111 dr. avishai teicher, <a href=\"https://commons.wikimedia.org/wiki/File:Old_building_of_Heidelberg_University.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Academic_tenure"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ Akademischer Tenure -- das System der Gewährung einer dauerhaften oder nahezu d
 Das koreanische akademische Tenure-System spiegelt die hierarchische Bildungstradition des Landes und die zentrale Rolle des Staates in der Hochschulgovernance wider:
 
 **Higher Education Act (고등교육법):** Artikel 14-17 legen die Kategorien der Hochschullehrer fest: Professor (교수), außerordentlicher Professor (부교수), Assistenzprofessor (조교수) und Dozent (강사). Das Gesetz delegiert detaillierte Berufungs- und Tenure-Regelungen an Präsidialverordnungen und institutionelle Satzungen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Seoul_National_University_Main_Gate_at_Night.jpg" alt="Das Haupttor der Seoul National University." loading="lazy" />
+<figcaption>Das Haupttor der Seoul National University.<span class="credit">Lawlite, <a href="https://commons.wikimedia.org/wiki/File:Seoul_National_University_Main_Gate_at_Night.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Educational Officials Act (교육공무원법):** Für Professoren nationaler und öffentlicher Universitäten begründet dieses Gesetz den Beamtenstatus mit Tenure-Garantie bis zum Renteneintrittsalter (derzeit 65 Jahre). Artikel 47 bestimmt, dass das Renteneintrittsalter für Professoren 65 beträgt, wodurch ein de facto Tenure-Zeitraum von der Ernennung bis zur obligatorischen Pensionierung entsteht.
 
@@ -72,6 +78,11 @@ Jahrzehntelang arbeiteten nicht verbeamtete Dozenten (시간강사) an koreanisc
 ### Rechtsrahmen
 
 Amerikanischer akademischer Tenure ist in erster Linie eine vertragliche und institutionelle Vereinbarung und kein gesetzliches Recht, das im normativen Rahmen der AAUP verankert ist und durch institutionelle Regelungen und Tarifverträge umgesetzt wird.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Harvard_Yard_im_Sommer.jpg/1280px-Harvard_Yard_im_Sommer.jpg" alt="Der Harvard Yard der Harvard University in Cambridge, Massachusetts." loading="lazy" />
+<figcaption>Der Harvard Yard der Harvard University in Cambridge, Massachusetts.<span class="credit">Marco Almbauer, <a href="https://commons.wikimedia.org/wiki/File:Harvard_Yard_im_Sommer.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### AAUP 1940 Statement of Principles
 
@@ -121,6 +132,11 @@ Tenure-Entscheidungen haben erhebliche Rechtsstreitigkeiten ausgelöst:
 ### Rechtsrahmen
 
 Das deutsche System der akademischen Berufung bietet den stärksten Beschäftigungsschutz für verbeamtete Professoren unter allen untersuchten Rechtsordnungen, verwurzelt in der verfassungsrechtlichen Garantie des Berufsbeamtentums.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Bibliothek und Sitzungssaal des Bundesverfassungsgerichts in Karlsruhe." loading="lazy" />
+<figcaption>Bibliothek und Sitzungssaal des Bundesverfassungsgerichts in Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Die Habilitationstradition
 
@@ -174,6 +190,11 @@ Das Bundesverfassungsgericht hat den Zusammenhang zwischen Tenure und Wissenscha
 ### EU-Grundrechtecharta
 
 **Artikel 13:** "Kunst und wissenschaftliche Forschung sind frei. Die akademische Freiheit wird geachtet." Diese Bestimmung schreibt zwar nicht direkt Tenure-Systeme vor, begründet aber eine verfassungsrechtliche Erwartung, dass Mitgliedstaaten institutionelle Rahmen aufrechterhalten, die ausreichen, um die Wissenschaftsfreiheit zu schützen, was in der Praxis einen sinnvollen Beschäftigungsschutz für Wissenschaftler erfordert.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Der Gerichtshof der Europäischen Union in Luxemburg." loading="lazy" />
+<figcaption>Der Gerichtshof der Europäischen Union in Luxemburg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Richtlinie 1999/70/EG und akademische Beschäftigung
 

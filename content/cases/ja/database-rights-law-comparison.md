@@ -4,7 +4,8 @@ name: "データベース権と保護：法域横断的比較"
 date: "2026-03-16"
 nationality: "国際"
 occupation: ["法的分析", "比較法", "情報技術法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/National_Telephone_Directory_from_October_1896.jpg/1280px-National_Telephone_Directory_from_October_1896.jpg"
+imageCredit: "Robert-brook, <a href=\"https://commons.wikimedia.org/wiki/File:National_Telephone_Directory_from_October_1896.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Database_right"
 lastUpdated: "2026-03-16"
@@ -77,6 +78,11 @@ lastUpdated: "2026-03-16"
 - **不正流用：** International News Service v. Associated Press, 248 U.S. 215 (1918)に由来する「ホットニュース」不正流用法理は、原告が時間的に敏感な情報を生成し、被告が原告の投資にただ乗りし、そのただ乗りが情報を生み出す動機を脅かすという限定的な状況で連邦専占を免れる（NBA v. Motorola, 105 F.3d 841 (2d Cir. 1997)）
 - **営業秘密法：** 営業秘密防衛法（DTSA, 18 U.S.C. Section 1836）は合理的な秘密保持措置により営業秘密として維持されたデータベースを保護する
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/LinkedIn_Headquarters_Sunnyvale.jpg/1280px-LinkedIn_Headquarters_Sunnyvale.jpg" alt="カリフォルニア州サニーベールのLinkedIn本社。第9巡回区控訴裁判所はhiQ Labs v. LinkedInで公開プロフィールのスクレイピングはCFAA違反ではないとした" loading="lazy" />
+<figcaption>カリフォルニア州サニーベールのLinkedIn本社。第9巡回区控訴裁判所はhiQ Labs v. LinkedInで公開プロフィールのスクレイピングはCFAA違反ではないとした<span class="credit">LPS.1, <a href="https://commons.wikimedia.org/wiki/File:LinkedIn_Headquarters_Sunnyvale.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### 失敗した立法提案
 
 独自のデータベース保護を創設するための複数の議会提案が失敗している：
@@ -113,6 +119,11 @@ lastUpdated: "2026-03-16"
 
 **BGH, Scraping von Webseiten (I ZR 3/22, 2024)：** AI時代のデータ慣行を取り扱った重要な判決において、連邦通常裁判所はデータベース権、著作権法第44b条に基づくテキストおよびデータマイニング例外、および第87b条に基づく独自の権利の相互作用を検討した。裁判所は、TDM例外はテキストおよびデータマイニング目的のデータベースからのデータ抽出に適用されるが、競合するデータベース製品のための抽出データの体系的な再利用はTDM例外の範囲を超えると判示した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Karlsruhe_BGH_2.jpg/1280px-Karlsruhe_BGH_2.jpg" alt="カールスルーエのドイツ連邦通常裁判所（BGH）" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所（BGH）<span class="credit">Photo: Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_BGH_2.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 不正競争法による補完
 
 **不正競争防止法（Gesetz gegen den unlauteren Wettbewerb, UWG）：** データベースの独自の権利を超えて、ドイツの不正競争法は追加的な保護を提供する。UWG第4条第3号は、模倣が商業的出所に関する回避可能な欺瞞を引き起こすか、模倣された製品の名声を不当に利用または毀損する場合に、製品（データベースを含む）の模倣を禁止する。UWG第3条の不正な商業慣行に対する一般条項も、他者のデータベースへの体系的なただ乗りに対して援用され得る。
@@ -138,6 +149,11 @@ lastUpdated: "2026-03-16"
 **Ryanair Ltd v. PR Aviation BV (Case C-30/14, 2015)：** CJEUは、データベース指令は著作権または独自の権利のいずれによっても保護されないデータベースには適用されないと判示し、かかる無保護データベースの使用に対する契約上の制限は指令によって排除されず、国内契約法に基づき執行可能であり得ることを意味する。この判決は指令の範囲外にあるデータベースを契約メカニズムにより保護する道を開いた。
 
 **CV-Online Latvia SIA v. Melons SIA (Case C-762/19, 2022)：** CJEUは、オンラインデータベース中の求人広告に対する検索エンジンの専用メタ検索が、検索サービスがデータベース自体の代替物を提供する場合には、たとえ検索エンジンが抽出したデータを保存しなくても、指令の意味における「再利用」に該当し得ることを明確にした。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg" alt="British Horseracing Board v. William Hill（2004年）でデータベース独自の権利（sui generis）の範囲を示した欧州連合司法裁判所" loading="lazy" />
+<figcaption>British Horseracing Board v. William Hill（2004年）でデータベース独自の権利（sui generis）の範囲を示した欧州連合司法裁判所<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### データ法とデータベース権
 

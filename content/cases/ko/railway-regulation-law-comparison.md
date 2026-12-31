@@ -4,7 +4,8 @@ name: "철도규제: 다법역 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["교통법", "인프라 규제", "안전법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/KTX-Sancheon.jpg/1280px-KTX-Sancheon.jpg"
+imageCredit: "Minseong Kim, <a href=\"https://commons.wikimedia.org/wiki/File:KTX-Sancheon.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rail_transport"
 lastUpdated: "2026-03-11"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-11"
 
 2004년 4월 1일 운행을 개시한 KTX 고속철도 시스템은 서울과 부산을 약 2시간 15분에, 최대 305 km/h의 속도로 연결한다. 이 시스템은 프랑스 TGV 기반 기술(KTX-I)과 국내 개발 열차(KTX-산천, KTX-이음)를 사용한다. 제2의 고속철도 운영자인 SR 공사가 2016년부터 수서평택고속선에서 SRT(수서고속열차)를 운행하며, 한국 고속철도에 경쟁을 도입하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Korail_KTX-Cheongryong%2C_Guro_%2820241103a%29_%2854220770284%29.jpg/1280px-Korail_KTX-Cheongryong%2C_Guro_%2820241103a%29_%2854220770284%29.jpg" alt="코레일이 운행하는 KTX-청룡 고속열차." loading="lazy" />
+<figcaption>코레일이 운행하는 KTX-청룡 고속열차.<span class="credit">Takeshi Aida from Hong Kong, Hong Kong, <a href="https://commons.wikimedia.org/wiki/File:Korail_KTX-Cheongryong,_Guro_(20241103a)_(54220770284).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ### 안전 규제
 
 항공·철도사고조사위원회(항공·철도사고조사위원회, ARAIB)가 철도사고에 대한 독립적 조사를 수행한다. 철도안전법은 철도 운영자에 대한 의무적 안전관리체계, 정기 안전검사, 열차 운전면허 요건을 설정한다.
@@ -67,6 +73,11 @@ lastUpdated: "2026-03-11"
 
 1970년 여객철도서비스법(Rail Passenger Service Act, Public Law 91-518)에 의해 설립된 전미여객철도공사(Amtrak)는 미국의 거의 모든 도시 간 여객철도 서비스를 운영한다. Amtrak은 약 21,400 노선마일에 걸쳐 운행하는 정부 지원 법인이다. 1997년 Amtrak 개혁 및 책임법(Amtrak Reform and Accountability Act) 및 후속 재인가법이 그 구조와 재원을 규율한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/48/Acela_old_saybrook_ct_summer2011.jpg" alt="북동부 회랑을 달리는 암트랙 아셀라 열차." loading="lazy" />
+<figcaption>북동부 회랑을 달리는 암트랙 아셀라 열차.<span class="credit">Michael Kurras (Shreder 9100 at English Wikipedia), <a href="https://commons.wikimedia.org/wiki/File:Acela_old_saybrook_ct_summer2011.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 인프라투자및고용법(2021)
 
 인프라투자및고용법(IIJA, Public Law 117-58, 2021년 11월 15일)은 Amtrak 설립 이래 최대 규모인 660억 달러의 철도 투자를 제공하였다. 주요 프로그램으로는 도시간 여객철도를 위한 연방-주 파트너십(360억 달러), 통합철도인프라안전개선(CRISI) 프로그램, 동북회랑 자금 지원이 포함된다.
@@ -74,6 +85,11 @@ lastUpdated: "2026-03-11"
 ### 열차자동제어장치(PTC)
 
 25명이 사망한 캘리포니아 채즈워스 충돌사고 이후 2008년 철도안전개선법(Rail Safety Improvement Act, Public Law 110-432)에 의해 의무화된 PTC는 열차 간 충돌, 과속 탈선, 작업구간 무단 진입을 방지하기 위한 자동화 시스템이다. 여러 차례의 기한 연장 후 2020년 12월까지 의무 노선 전체에서 PTC 완전 구현이 달성되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/PTC%2C_Metrolink_891%2C_ARTIC%2C_night.jpg/1280px-PTC%2C_Metrolink_891%2C_ARTIC%2C_night.jpg" alt="열차 자동 방호 장치(PTC)를 갖춘 메트로링크 기관차." loading="lazy" />
+<figcaption>열차 자동 방호 장치(PTC)를 갖춘 메트로링크 기관차.<span class="credit">Xnatedawgx, <a href="https://commons.wikimedia.org/wiki/File:PTC,_Metrolink_891,_ARTIC,_night.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 주요 규제 구조
 
@@ -101,9 +117,19 @@ lastUpdated: "2026-03-11"
 
 DB AG는 DB Fernverkehr(장거리 여객), DB Regio(지역 여객), DB Cargo(화물), DB Netz(인프라)를 포함한 자회사를 보유하는 지주회사로 운영된다. DB Netz를 운송 운영에서 완전히 분리할지에 대한 구조적 분리 문제는 지속적인 정책 논쟁이었다. 2019년 발표된 독일연방시간표(Deutschlandtakt) 이니셔티브는 정기 간격 스케줄링에 의한 조율된 전국적 철도시간표 구축을 목표로 한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/ICE_3_Oberhaider-Wald-Tunnel.jpg/1280px-ICE_3_Oberhaider-Wald-Tunnel.jpg" alt="도이체 반의 ICE 3 고속열차." loading="lazy" />
+<figcaption>도이체 반의 ICE 3 고속열차.<span class="credit">Sebastian Terfloth, <a href="https://commons.wikimedia.org/wiki/File:ICE_3_Oberhaider-Wald-Tunnel.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 독일교통권(Deutschlandticket)
 
 2023년 5월 1일에 도입된 독일교통권(49유로 티켓, 이후 가격 조정)은 독일 전역의 모든 지역 및 근거리 대중교통에서 유효한 월간 정기권으로, 획기적인 정책 혁신이었다. 이 티켓은 2022년 여름의 임시 9유로 티켓을 대체하였으며, 유럽에서 가장 야심찬 대중교통 요금 실험 중 하나이다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/HVV_Deutschlandticket_230420_Front.jpg/1280px-HVV_Deutschlandticket_230420_Front.jpg" alt="도이칠란트티켓 칩 카드." loading="lazy" />
+<figcaption>도이칠란트티켓 칩 카드.<span class="credit">MissyWegner, <a href="https://commons.wikimedia.org/wiki/File:HVV_Deutschlandticket_230420_Front.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 안전 및 사고 조사
 

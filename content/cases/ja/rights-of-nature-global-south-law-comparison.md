@@ -4,7 +4,8 @@ name: "自然の権利：グローバルサウス法的比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "環境法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/b/b2/RioAtrato_al_atardecer.jpg"
+imageCredit: "Alex guillermo duarte rojas, <a href=\"https://commons.wikimedia.org/wiki/File:RioAtrato_al_atardecer.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Rights_of_nature"
 lastUpdated: "2026-03-17"
@@ -43,6 +44,11 @@ lastUpdated: "2026-03-17"
 - **第53条：** 長江本流および指定された支流・湖沼における10年間の禁漁措置。すべての天然魚類資源の採取を禁止（「10年間の禁漁モラトリアム」、2021年1月1日開始）。
 - **第87条-第94条：** 違法排出に対する最大500万人民元の罰金および重大な違反に対する刑事付託を含む法的責任規定。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/ThreeGorgesDam-China2009.jpg/1280px-ThreeGorgesDam-China2009.jpg" alt="長江の三峡ダム。" loading="lazy" />
+<figcaption>長江の三峡ダム。<span class="credit">Le Grand Portage; derivative work: Rehman, <a href="https://commons.wikimedia.org/wiki/File:ThreeGorgesDam-China2009.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 黄河保護法（黄河保护法）は2022年10月30日に採択され（2023年4月1日施行）、黄河流域について同様のモデルに従い、水資源の保全、堆砂管理、および生態修復を重視している。
 
 ### 民法典と環境責任
@@ -76,6 +82,11 @@ lastUpdated: "2026-03-17"
 ### ガンジス川とヤムナー川の人格
 
 **Mohd. Salim v. State of Uttarakhand（2017年、ウッタラーカンド高等裁判所、公益訴訟令状請願第126号/2014年）**において、ウッタラーカンド高等裁判所の二人法廷は、ガンジス川とヤムナー川、その支流、および関連する自然的特徴が「すべての対応する権利、義務、責任を伴う法的人格の地位を有する法的人格体・生命体」であると宣言した。裁判所はNAMAMI Gangeの局長、ウッタラーカンド州首席秘書官、およびウッタラーカンド州法務長官を河川の「親権代理人」（guardians）として任命した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Varanasiganga.jpg" alt="ヴァーラーナシーのガンジス川。" loading="lazy" />
+<figcaption>ヴァーラーナシーのガンジス川。<span class="credit">Babasteve, <a href="https://commons.wikimedia.org/wiki/File:Varanasiganga.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 裁判所はニュージーランドのTe Awa Tupua（ワンガヌイ川請求和解）法2017年（ワンガヌイ川に法的人格を付与）、およびエクアドルとコロンビアの法理を参照した。この判決はガンジス川のヒンドゥー教的宗教的意義および環境保護の憲法上の義務に基づいていた。
 
@@ -164,6 +175,11 @@ NEMAは自然に法的人格を付与していないが、その広範な原告�
 
 コロンビア憲法裁判所の**Sentencia T-622/2016（アトラート川）**における判決は、アトラート川とその流域を「保護、保全、維持、修復に対する権利の主体」（entidad sujeto de derechos a la proteccion, conservacion, mantenimiento y restauracion）と宣言した。裁判所はコロンビア政府と流域の民族共同体を共同後見人として任命した。同判決は、健全な環境への憲法上の権利（第79条）、民族共同体の生物文化的権利、および生態中心主義原則に基づいていた。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Atrato_river_Medio_Atrato_region.jpg/1280px-Atrato_river_Medio_Atrato_region.jpg" alt="2016年にコロンビア憲法裁判所が権利主体と認めたアトラト川。" loading="lazy" />
+<figcaption>2016年にコロンビア憲法裁判所が権利主体と認めたアトラト川。<span class="credit">Luukslegers, <a href="https://commons.wikimedia.org/wiki/File:Atrato_river_Medio_Atrato_region.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 その後のコロンビアの司法判決は自然の権利アプローチを拡大した：
 
 - **STC4360-2018（コロンビアのアマゾン、最高司法裁判所）：** 裁判所はコロンビアのアマゾンを「権利の主体」と宣言し、森林破壊をゼロに削減するための世代間協定の創設および気候変動対処のための行動計画の策定を政府に命じた。
@@ -186,6 +202,11 @@ NEMAは自然に法的人格を付与していないが、その広範な原告�
 ### Oposa v. Factoran
 
 フィリピンの基礎的な環境判例は**Oposa v. Factoran（G.R. No. 101083, 1993年）**であり、最高裁判所は未成年者が自らの世代および将来の世代を代表して、残存する原生林を脅かす伐採許可の差止めを求める訴訟を提起する原告適格を認めた。ダビデ裁判官の画期的な意見書はフィリピン法における世代間衡平の法理を確立し、均衡のとれた健全な生態への権利は環境を損なわない相関的義務を伴い、この権利はすべての将来世代に帰属すると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/57/Hilario_Davide.jpg" alt="オポサ対ファクトラン判決を執筆したイラリオ・ダビデ判事。" loading="lazy" />
+<figcaption>オポサ対ファクトラン判決を執筆したイラリオ・ダビデ判事。<span class="credit">Supreme Court of the Philippines, <a href="https://commons.wikimedia.org/wiki/File:Hilario_Davide.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### インドネシア：環境法とアダット林
 

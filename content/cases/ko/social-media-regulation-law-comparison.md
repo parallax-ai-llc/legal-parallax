@@ -4,7 +4,8 @@ name: "소셜 미디어 규제: 관할권 간 비교"
 date: "2025-02-25"
 nationality: "글로벌"
 occupation: ["법률 분석", "형사법", "비교법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg/1280px-Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg"
+imageCredit: "mikemacmarketing, <a href=\"https://commons.wikimedia.org/wiki/File:Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Social_media"
 lastUpdated: "2026-03-11"
@@ -19,6 +20,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 소셜 미디어 규제는 상호 연결된 여러 법률과 적극적인 행정 집행기관에 기반하고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Government_Complex_Sejong_20190611_Main_Entrance.jpg/1280px-Government_Complex_Sejong_20190611_Main_Entrance.jpg" alt="온라인 플랫폼 정책 관련 부처가 입주한 정부세종청사." loading="lazy" />
+<figcaption>온라인 플랫폼 정책 관련 부처가 입주한 정부세종청사.<span class="credit">*Youngjin, <a href="https://commons.wikimedia.org/wiki/File:Government_Complex_Sejong_20190611_Main_Entrance.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | 법률 / 기관 | 목적 |
 |----------------|---------|
@@ -80,6 +86,11 @@ lastUpdated: "2026-03-11"
 
 미국은 강력한 수정헌법 제1조의 보호와 중개자에 대한 법적 면책에 기반하여 플랫폼 규제에 대해 주로 허용적인 접근 방식을 유지하고 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/President_Trump_Signs_an_Executive_Order_on_Preventing_Online_Censorship_%2849948964852%29.jpg/1280px-President_Trump_Signs_an_Executive_Order_on_Preventing_Online_Censorship_%2849948964852%29.jpg" alt="통신품위법 제230조를 겨냥한 2020년 &quot;온라인 검열 방지&quot; 행정명령에 서명하는 트럼프 대통령." loading="lazy" />
+<figcaption>통신품위법 제230조를 겨냥한 2020년 "온라인 검열 방지" 행정명령에 서명하는 트럼프 대통령.<span class="credit">The White House from Washington, DC, <a href="https://commons.wikimedia.org/wiki/File:President_Trump_Signs_an_Executive_Order_on_Preventing_Online_Censorship_(49948964852).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 | 법률 / 조항 | 인용 | 목적 |
 |---------------------|----------|---------|
 | Communications Decency Act Section 230 | 47 U.S.C. section 230 | 이용자 생성 콘텐츠에 대한 광범위한 플랫폼 면책; 선의의 콘텐츠 관리에 대한 세이프하버 |
@@ -125,6 +136,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 독일의 플랫폼 규제 체계는 NetzDG, EU 디지털서비스법 의무, 국내 형사법 및 경쟁법으로 구성된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/51/2017-03-26_Heiko_Maas_by_Sandro_Halank.jpg" alt="2017년 네트워크집행법(NetzDG)을 도입한 하이코 마스 당시 연방법무장관." loading="lazy" />
+<figcaption>2017년 네트워크집행법(NetzDG)을 도입한 하이코 마스 당시 연방법무장관.<span class="credit">Sandro Halank, Wikimedia Commons, <a href="https://commons.wikimedia.org/wiki/File:2017-03-26_Heiko_Maas_by_Sandro_Halank.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 | 법원(法源) | 목적 |
 |-------------|---------|
@@ -202,6 +218,11 @@ lastUpdated: "2026-03-11"
 | **초대형 온라인 검색엔진(VLOSE)** | EU 내 월간 활성 이용자 4,500만 명 이상 | VLOP와 동일 |
 
 **위험 평가 및 완화 (VLOP/VLOSE):** DSA 제34조 및 제35조는 초대형 온라인 플랫폼과 검색엔진이 공적 담론, 선거 과정, 성별 기반 폭력, 미성년자 보호에 대한 위험 등 서비스에서 발생하는 체계적 위험에 대한 연례 평가를 수행하도록 요구한다. 이러한 평가에 기반하여 플랫폼은 합리적이고 비례적이며 효과적인 완화 조치를 이행해야 하며, 이는 제37조에 따른 독립적 연례 감사의 대상이 된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="초대형 온라인 플랫폼에 디지털서비스법(DSA)을 집행하는 유럽연합 집행위원회의 베를레몽 빌딩." loading="lazy" />
+<figcaption>초대형 온라인 플랫폼에 디지털서비스법(DSA)을 집행하는 유럽연합 집행위원회의 베를레몽 빌딩.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **신뢰할 수 있는 신고자 (제22조):** DSA는 불법 콘텐츠 탐지에 입증된 전문성을 가진 조직인 "신뢰할 수 있는 신고자" 제도를 수립하며, 이들의 신고는 플랫폼에 의해 우선적으로 처리되어야 한다. 국가 디지털서비스 조정관이 신뢰할 수 있는 신고자 지위를 부여하며, 플랫폼은 신뢰할 수 있는 신고자 신고의 처리에 대해 보고해야 한다.
 

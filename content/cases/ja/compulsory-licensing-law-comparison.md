@@ -4,7 +4,8 @@ name: "特許強制実施権：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "特許法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Remdesivir.jpg/1280px-Remdesivir.jpg"
+imageCredit: "Doc James, <a href=\"https://commons.wikimedia.org/wiki/File:Remdesivir.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Compulsory_license"
 lastUpdated: "2026-03-16"
@@ -91,6 +92,11 @@ Bayh-Dole法（1980年特許商標法改正法、Pub. L. 96-517）は、大学�
 
 COVID-19パンデミック期間中、米国政府は正式な強制実施権ではなく、主に国防生産法（DPA, 50 U.S.C. Section 4501 et seq.）に依拠した。DPAはワクチン製造の優先化、希少資材の配分、および製造能力の拡大のために発動された。Operation Warp Speed契約には、生成された知的財産に関する政府の権利が含まれ、政府の事前購入契約は、正式な強制実施権なしに迅速なワクチン開発を促進する事実上の市場保証を提供した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/COVID-19_vaccine_vial_%282024%29.jpg/1280px-COVID-19_vaccine_vial_%282024%29.jpg" alt="スパイクバックス（COVID-19ワクチン）のバイアル" loading="lazy" />
+<figcaption>米国政府は強制実施権を発動せず、国防生産法とオペレーション・ワープ・スピードの契約によってCOVID-19ワクチンの供給を確保した。<span class="credit">Whispyhistory, <a href="https://commons.wikimedia.org/wiki/File:COVID-19_vaccine_vial_(2024).jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -111,6 +117,11 @@ COVID-19パンデミック期間中、米国政府は正式な強制実施権で
 
 **基本法（Grundgesetz, GG）第14条：** 特許権は第14条第1項に基づき財産（Eigentum）として保護されるが、第14条第2項は財産に義務が伴うこと、およびその使用は同時に公益に資するべきであること（Sozialbindung des Eigentums）を規定している。強制実施権は第14条第1項第2文に基づく財産権の内容および限界の決定（Inhalts- und Schrankenbestimmung）を意味し、比例性の要件に服する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="カールスルーエの連邦憲法裁判所庁舎" loading="lazy" />
+<figcaption>連邦憲法裁判所は2020年5月11日のレムデシビル決定（1 BvR 776/20）で、緊急の救済は認めなかったものの、必須医薬品へのアクセスという公益を承認した。<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **連邦憲法裁判所、レムデシビル決定（1 BvR 776/20、2020年5月11日）：** COVID-19パンデミック初期に、PatG第24条に基づくレムデシビルの緊急強制実施権を求める憲法異議申立てが提起された。連邦憲法裁判所は緊急救済の付与を拒否したが、その決定は重要な指針を提供した。裁判所は、パンデミック期間中の必須医薬品へのアクセスにおける公益が強制実施権を正当化し得ることを認めつつ、既存の法的枠組み（PatG第24条およびIfSG第5条第2項を含む）が適切なメカニズムを提供していること、および申請者が既存の供給チャネルを通じたレムデシビルの入手不能性を証明していないことを指摘した。この決定は、公衆衛生緊急事態における強制実施権が基本法第14条第2項に基づき憲法上許容されることを確認した。
 
 ### 感染症予防法（IfSG）
@@ -120,6 +131,11 @@ COVID-19パンデミック期間中、米国政府は正式な強制実施権で
 ### ドイツの判例法
 
 **BGH, Raltegravir (X ZB 2/17, 2019)：** 連邦通常裁判所は、医薬品分野における強制実施権付与の基準を取り上げ、PatG第24条に基づく強制実施権は、申請者が公益が特許発明へのアクセスを必要としていることを証明し、申請者が自発的ライセンスの取得に向けた真摯かつ不成功の努力を行い、強制実施権の条件（報酬を含む）が比例的である場合に付与され得ると判示した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/2012-07-18-Bundespatentgericht-23.jpg/1280px-2012-07-18-Bundespatentgericht-23.jpg" alt="ミュンヘンの連邦特許裁判所庁舎" loading="lazy" />
+<figcaption>ミュンヘンの連邦特許裁判所は2017年、HIV治療薬ラルテグラビル（Isentress）について暫定的な強制実施権を付与し、連邦通常裁判所がこれを維持した。<span class="credit">Tobias Klenze Deutsch: Autorennennung bitte wie folgt: &quot;Wikipedia / Tobias Klenze&quot; (Link auf Benutzerseite ist optional). Die Lizenz muss..., <a href="https://commons.wikimedia.org/wiki/File:2012-07-18-Bundespatentgericht-23.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 **BPatG, Isentress/Raltegravir (3 LiQ 1/16, 2017)：** 連邦特許裁判所は、HIV治療薬ラルテグラビルのジェネリック版に対する仮強制実施権（einstweilige Verfügung）を付与し、当該医薬品へのアクセスにおける公益および申請者の事前のライセンス交渉の不成功がその付与を正当化すると判示した。この決定は、現代ドイツ特許法において実際に発行された最初の強制実施権の一つであった。
 
@@ -148,6 +164,11 @@ TRIPS協定（知的所有権の貿易関連の側面に関する協定、1994�
 ### TRIPS協定と公衆衛生に関するドーハ宣言（2001年）
 
 2001年11月14日のWTO閣僚会議で採択されたドーハ宣言は、以下を確認した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Centre_William-Rappard_1.jpg/1280px-Centre_William-Rappard_1.jpg" alt="ジュネーブのWTO本部ウィリアム・ラパール・センター" loading="lazy" />
+<figcaption>ジュネーブのウィリアム・ラパール・センターに本部を置く世界貿易機関は、2001年11月14日にTRIPS協定と公衆衛生に関するドーハ宣言を採択した。<span class="credit">Jérémy Toma, <a href="https://commons.wikimedia.org/wiki/File:Centre_William-Rappard_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - TRIPS協定は「加盟国が公衆衛生を保護するための措置を講じることを妨げるものではなく、またそうすべきではない」
 - 同協定は「WTO加盟国の公衆衛生を保護する権利、特にすべての人への医薬品アクセスを促進する権利を支持する方法で解釈・実施されるべきである」

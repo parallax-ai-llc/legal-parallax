@@ -4,7 +4,8 @@ name: "清浄な空気に対する権利：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "環境法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Seoul_with_lots_of_fine_dust.jpg/1280px-Seoul_with_lots_of_fine_dust.jpg"
+imageCredit: "Hyeonyoung Lee 21, <a href=\"https://commons.wikimedia.org/wiki/File:Seoul_with_lots_of_fine_dust.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_a_healthy_environment"
 lastUpdated: "2026-03-16"
@@ -45,6 +46,11 @@ lastUpdated: "2026-03-16"
 
 深刻な微細粉塵のエピソードに対する国民の怒りに応えて2019年に制定されたこの特別法は、国立微細粉塵情報センターを設立し、季節的な微細粉塵管理措置（12月〜3月）を義務づけ、車両運行及び建設活動の制限を含む緊急削減措置を認可し、微細粉塵管理総合計画を策定した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Pollution_in_South-Korea.jpg/1280px-Pollution_in_South-Korea.jpg" alt="微細粉塵がひどい日の韓国都市のもや。" loading="lazy" />
+<figcaption>微細粉塵がひどい日の韓国都市のもや。<span class="credit">ElisaRoxanna, <a href="https://commons.wikimedia.org/wiki/File:Pollution_in_South-Korea.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **主要な措置：** 高汚染時のソウル首都圏（수도권）における排出等級5車両の運行制限、学校及び公共施設における大気質監視の義務的設置、石炭火力発電所の季節的停止、及び全国排出量インベントリシステム。
 
 ### 首都圏大気質改善
@@ -65,6 +71,11 @@ lastUpdated: "2026-03-16"
 
 **全米大気環境基準（NAAQS）：** EPAは6つの基準汚染物質——PM2.5及びPM10、オゾン、NO2、SO2、CO、鉛——について、一次基準（十分な安全マージンを持つ公衆衛生の保護）及び二次基準（視程、作物、建造物を含む公衆福祉の保護）を設定する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/President_Richard_Nixon_Signing_the_Clean_Air_Act_of_1970_-_DPLA_-_ac3a845d229fd20c924ced98545a1f71.jpg/1280px-President_Richard_Nixon_Signing_the_Clean_Air_Act_of_1970_-_DPLA_-_ac3a845d229fd20c924ced98545a1f71.jpg" alt="1970年大気浄化法改正に署名するニクソン大統領。" loading="lazy" />
+<figcaption>1970年大気浄化法改正に署名するニクソン大統領。<span class="credit">White House Photo Office, <a href="https://commons.wikimedia.org/wiki/File:President_Richard_Nixon_Signing_the_Clean_Air_Act_of_1970_-_DPLA_-_ac3a845d229fd20c924ced98545a1f71.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **2024年PM2.5基準改定：** 2024年2月、EPAは年間PM2.5基準を12 μg/m³から9 μg/m³に強化し、10年以上で最も重要な基準強化を行い、WHO勧告に近づけた。
 
 **州実施計画（SIP）：** 各州はNAAQSを達成するための計画を策定・実施しなければならず、EPAは州の計画が不十分な場合に連邦実施計画（FIP）を課す権限を有する。
@@ -74,6 +85,11 @@ lastUpdated: "2026-03-16"
 ### 主要な訴訟
 
 **Massachusetts v. EPA, 549 U.S. 497 (2007)：** 連邦最高裁判所は、温室効果ガスが大気浄化法に基づく「大気汚染物質」であり、EPAにはこれを規制する権限と義務があると判示した。この画期的な判決は、各州が気候関連の大気汚染に対する連邦機関の不作為に異議を申し立てる原告適格を有することを確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/EPA_HQ_-_WJ_Clinton_Building_-_Main_entrance_-_2018a.jpg/1280px-EPA_HQ_-_WJ_Clinton_Building_-_Main_entrance_-_2018a.jpg" alt="ワシントンD.C.の米国環境保護庁（EPA）本部。" loading="lazy" />
+<figcaption>ワシントンD.C.の米国環境保護庁（EPA）本部。<span class="credit">Moreau1, <a href="https://commons.wikimedia.org/wiki/File:EPA_HQ_-_WJ_Clinton_Building_-_Main_entrance_-_2018a.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 **West Virginia v. EPA, 597 U.S. 697 (2022)：** 連邦最高裁判所は「重要問題の法理」を援用し、EPAが大気浄化法第111条(d)をクリーンパワープランの発電転換アプローチによる電力部門の排出削減に使用することはできないと判示した。この判決はEPAの既存の法的権限を通じた気候変動への対処能力を大幅に制約した。
 
@@ -115,6 +131,11 @@ lastUpdated: "2026-03-16"
 
 連邦憲法裁判所（Bundesverfassungsgericht）はこの画期的な気候訴訟において、ドイツの連邦気候保護法（Bundes-Klimaschutzgesetz, KSG）が部分的に違憲であると判示した。2030年以降の排出削減目標の具体化が不十分であり、過度な削減負担を将来世代に事実上先送りしているためである。裁判所は、基本法第20a条（自然の基盤を保護する国家の義務）と基本的権利との組み合わせが「時間的自由保障」（intertemporale Freiheitssicherung）を創出し、将来世代が自由に対する不均衡な制限に直面するほど急速に残りの炭素予算を消費することを国家に禁じていると認定した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="2021年にノイバウアー決定を下したカールスルーエの連邦憲法裁判所。" loading="lazy" />
+<figcaption>2021年にノイバウアー決定を下したカールスルーエの連邦憲法裁判所。<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **影響：** この判決はドイツ政府に数ヶ月以内にKSGを改正させ、気候中立目標を2050年から2045年に前倒しし、中間目標を強化させた。
 
 ### 大気質計画と都市モビリティ
@@ -140,6 +161,11 @@ lastUpdated: "2026-03-16"
 ### ECHR判例法
 
 **Fadeyeva v. Russia（申立番号55723/00、2005年6月9日判決）：** 裁判所は、深刻な汚染を排出する製鉄所の近くに住む住民を移転させなかった国家の不作為が第8条に違反すると判示した。裁判所は、環境汚染が直接的な身体的害なしでも、一定の重大性のレベルに達した場合に私生活及び家庭生活に対する干渉を構成し得ることを確立した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="欧州人権裁判所大法廷の法廷。" loading="lazy" />
+<figcaption>欧州人権裁判所大法廷の法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Tatar v. Romania（申立番号67021/01、2009年1月27日判決）：** 金鉱からのシアン化ナトリウムの流出事件を受け、裁判所は国家が環境被害から申立人を保護しなかったことが第8条に違反すると判示し、予防原則及び危険な活動を規制する国家の積極的義務を強調した。
 

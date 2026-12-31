@@ -4,7 +4,8 @@ name: "Trespassing: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Property Law", "Public Order"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/No_Trespassing_sign.jpg/1280px-No_Trespassing_sign.jpg"
+imageCredit: "Downtowngal, <a href=\"https://commons.wikimedia.org/wiki/File:No_Trespassing_sign.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Trespass"
 lastUpdated: "2026-03-11"
@@ -105,6 +106,11 @@ Trespass law in the United States operates at two distinct levels: state crimina
 
 **Florida v. Jardines, 569 U.S. 1 (2013):** The Supreme Court held 5-4 that police use of a trained drug-detection dog on the front porch of a private home constituted a "search" under the Fourth Amendment. Justice Scalia, writing for the majority, applied a property-based trespass test: the officers had physically intruded upon constitutionally protected property (the curtilage of the home) to gather evidence, and this physical intrusion, combined with the attempt to find incriminating evidence, constituted an unlawful search. This case reinforced that the Fourth Amendment's protections have deep roots in property law and the common law of trespass.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="United States Supreme Court Building, Washington, D.C." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which held in Florida v. Jardines (2013) that a drug-dog sniff at the front door is a search.<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Caniglia v. Strom, 593 U.S. ___ (2021):** The Court unanimously held that the "community caretaking" exception to the Fourth Amendment's warrant requirement does not extend to the home. Police officers had entered Edward Caniglia's home without a warrant during a welfare check and seized his firearms. The Court emphasized that the core of the Fourth Amendment is the right to retreat into one's home and be free from unreasonable governmental intrusion, rejecting an open-ended license for warrantless home entries under the guise of community caretaking.
 
 **State v. Shack, 58 N.J. 297 (1971):** The New Jersey Supreme Court held that a trespass conviction could not stand against a legal aid attorney and a health services worker who entered a farmer's property to assist migrant farm workers. The court ruled that property rights are not absolute and must yield to the superior interests of providing essential services to vulnerable persons residing on the property. This case established an important limit on trespass law where it conflicts with fundamental human needs.
@@ -142,6 +148,11 @@ Trespass in Germany is codified as Hausfriedensbruch ("breach of domestic peace"
 
 **Brokdorf Decision, BVerfGE 69, 315 (1985):** While not a trespass case in the narrow sense, this landmark decision on the right of assembly (Article 8 GG) established that demonstrations enjoy strong constitutional protection even when they involve entry onto or near contested sites. The Court held that authorities must adopt a "cooperation model" rather than reflexively applying criminal sanctions, influencing how trespass charges are evaluated in protest contexts.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/2020-12-29-Kernkraftwerk-Brokdorf-Schleswig-Holstein-1.jpg/1280px-2020-12-29-Kernkraftwerk-Brokdorf-Schleswig-Holstein-1.jpg" alt="Brokdorf nuclear power plant" loading="lazy" />
+<figcaption>The Brokdorf nuclear power plant, whose protests led to the Federal Constitutional Court's landmark 1985 decision on freedom of assembly.<span class="credit">Gunnar Klack, <a href="https://commons.wikimedia.org/wiki/File:2020-12-29-Kernkraftwerk-Brokdorf-Schleswig-Holstein-1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Hausrecht of commercial operators:** German courts have consistently upheld the right of commercial operators (supermarkets, shopping centers, sports stadiums) to issue Hausverbote (bans from premises). A person who enters premises after receiving a valid Hausverbot commits Hausfriedensbruch under Section 123. However, anti-discrimination law (Allgemeines Gleichbehandlungsgesetz, AGG) limits this power — a Hausverbot based on race, ethnicity, or other protected characteristics may be unlawful.
 
 ### Civil Remedies
@@ -174,6 +185,11 @@ The European Convention on Human Rights (ECHR) does not contain a specific tresp
 ### Landmark Cases
 
 **Yordanova and Others v. Bulgaria (Application No. 25446/06, 2012):** In this landmark judgment, the ECtHR unanimously ruled that Bulgaria's attempt to evict Roma families from homes unlawfully built on municipal land violated Article 8 of the Convention. Although the eviction order was lawful under domestic law and pursued legitimate aims (protecting public property and urban planning), the Court found it was not "necessary in a democratic society" because the decision-making process lacked adequate safeguards against disproportionate interference. The Court held that authorities must consider the occupants' vulnerability, the length of occupation, the availability of alternative housing, and the personal circumstances of those affected before ordering eviction. This case established that even unlawful occupants cannot be evicted without an individualized proportionality assessment.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="European Court of Human Rights building, Strasbourg" loading="lazy" />
+<figcaption>European Court of Human Rights building, Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **McCann v. United Kingdom (Application No. 19009/04, 2008):** The Court found a violation of Article 8 where a local authority obtained a possession order against a tenant without any possibility of independent review of the proportionality of the eviction. The ruling established that any person at risk of losing their home must have the ability to challenge the proportionality of the measure before an independent tribunal, regardless of whether their occupation has a basis in domestic law.
 

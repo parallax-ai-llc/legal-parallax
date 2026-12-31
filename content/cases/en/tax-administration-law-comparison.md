@@ -4,7 +4,8 @@ name: "Tax Administration: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Tax Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/The_Internal_Revenue_Service_Building,_located_in_the_center_of_the_Federal_Triangle_complex_in_Washington,_D.C_LCCN2013634122.tif/lossy-page1-1280px-The_Internal_Revenue_Service_Building,_located_in_the_center_of_the_Federal_Triangle_complex_in_Washington,_D.C_LCCN2013634122.tif.jpg"
+imageCredit: "Carol M. Highsmith, <a href=\"https://commons.wikimedia.org/wiki/File:The_Internal_Revenue_Service_Building,_located_in_the_center_of_the_Federal_Triangle_complex_in_Washington,_D.C_LCCN2013634122.tif\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Tax_administration"
 lastUpdated: "2026-03-16"
@@ -34,6 +35,11 @@ Tax administration and enforcement -- encompassing the institutional structures,
 ### Legal Framework
 
 South Korea's tax administration operates under a comprehensive statutory framework. The Framework Act on National Taxes (국세기본법, Act No. 19931) establishes general procedural rules for assessment, collection, and dispute resolution. The National Tax Collection Act (국세징수법) governs compulsory collection procedures. The NTS, established in 1966, is headquartered in Sejong City and operates through 7 regional offices, 133 district offices, and specialized units including the Seoul Regional Tax Office's large taxpayer unit.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/South_Korea_National_Tax_Service(NTS).jpg/1280px-South_Korea_National_Tax_Service(NTS).jpg" alt="National Tax Service headquarters, Sejong" loading="lazy" />
+<figcaption>National Tax Service headquarters, Sejong<span class="credit">Minseong Kim, <a href="https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Statute of Limitations
 
@@ -137,6 +143,11 @@ The Taxpayer Advocate Service (TAS), headed by the National Taxpayer Advocate, s
 
 Before assessing additional income, estate, or gift tax, the IRS must issue a statutory notice of deficiency (90-day letter) under IRC Section 6212. The taxpayer has 90 days (150 days if addressed outside the United States) to file a petition with the United States Tax Court under IRC Section 6213. The Tax Court is the only prepayment judicial forum for income tax disputes, allowing taxpayers to contest assessments without first paying the tax. Alternative post-payment forums include the U.S. District Courts and the U.S. Court of Federal Claims (refund suits under 28 U.S.C. § 1346(a)(1)).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/United_States_Tax_Court_Building_02.jpg/1280px-United_States_Tax_Court_Building_02.jpg" alt="United States Tax Court building, Washington, D.C." loading="lazy" />
+<figcaption>The United States Tax Court, where taxpayers can contest a notice of deficiency before paying.<span class="credit">Carol Highsmith, <a href="https://commons.wikimedia.org/wiki/File:United_States_Tax_Court_Building_02.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Penalties
 
 | Violation | Penalty |
@@ -205,6 +216,11 @@ The Einspruch (objection) under AO Section 347 is a mandatory prerequisite befor
 
 The Finanzgericht (fiscal court) of first instance has exclusive jurisdiction over tax disputes. Each Land has one or more Finanzgerichte (15 total across Germany). The Finanzgericht conducts a full de novo review of both facts and law. Appeals on questions of law go to the Bundesfinanzhof (BFH) in Munich, Germany's supreme tax court. The BFH also hears revision appeals (Revision) based on procedural defects.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Bundesfinanzhof_M%C3%BCnchen_1.jpg/1280px-Bundesfinanzhof_M%C3%BCnchen_1.jpg" alt="Federal Fiscal Court (Bundesfinanzhof), Munich" loading="lazy" />
+<figcaption>The Bundesfinanzhof in Munich, Germany's highest court for tax matters.<span class="credit">Ricardalovesmonuments, <a href="https://commons.wikimedia.org/wiki/File:Bundesfinanzhof_M%C3%BCnchen_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Penalties and Criminal Sanctions
 
 | Violation | Sanction |
@@ -248,6 +264,11 @@ The Directive on Administrative Cooperation (Directive 2011/16/EU, "DAC") and it
 The ECHR's approach to taxpayer protections under Article 6 (right to a fair trial) has evolved significantly:
 
 **Ferrazzini v. Italy (Application No. 44759/98, 2001):** The Grand Chamber held that tax disputes concerning the amount of tax assessed do not involve "civil rights and obligations" and therefore do not attract Article 6 protections. This landmark but controversial decision means that ordinary tax assessment procedures need not satisfy fair trial requirements under the Convention.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg" alt="European Court of Human Rights building, Strasbourg" loading="lazy" />
+<figcaption>European Court of Human Rights building, Strasbourg<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Jussila v. Finland (Application No. 73053/01, 2006):** The Grand Chamber refined Ferrazzini by holding that tax surcharges of a punitive nature constitute "criminal charges" triggering Article 6 protections. The classification depends on the nature of the offence, the severity of the potential penalty, and the characterization under domestic law (the Engel criteria). Tax penalties exceeding compensatory function are typically classified as criminal.
 

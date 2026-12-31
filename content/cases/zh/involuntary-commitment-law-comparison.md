@@ -4,7 +4,8 @@ name: "非自愿收治：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["医疗卫生法", "精神卫生法", "公民自由"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Utica_State_Hospital.jpg/500px-Utica_State_Hospital.jpg"
+imageCredit: "HRS, <a href=\"https://commons.wikimedia.org/wiki/File:Utica_State_Hospital.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Involuntary_commitment"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国的非自愿收治制度在2016年宪法法院判决和改革后的《精神卫生福利法》颁布之后发生了根本性转变。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/South_Korean_Constitutional_Court_building.jpg/500px-South_Korean_Constitutional_Court_building.jpg" alt="韩国宪法法院" loading="lazy" />
+<figcaption>2016年裁定仅凭家属同意和一名精神科医生诊断即可强制住院的条款违宪的韩国宪法法院。<span class="credit">Wndeowjdqh, <a href="https://commons.wikimedia.org/wiki/File:South_Korean_Constitutional_Court_building.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **宪法法院判决（2014헌가9，2016年9月29日）：** 宪法法院宣布旧《精神卫生法》中仅凭家属同意和收治机构内一名精神科医师的诊断即可实施非自愿住院的条款违宪。法院认定，这些条款因未提供防止不当剥夺自由的充分程序保障，违反了宪法规定的人身自由权（《宪法》第12条）和人格尊严权（第10条）。法院给予国会至2018年9月30日的立法改革期限。
 
@@ -121,6 +127,11 @@ lastUpdated: "2026-03-11"
 
 **联邦宪法法院，2018年7月24日判决（2 BvR 309/15和2 BvR 502/16）：** 法院裁定，对精神科患者实施五点固定（Fünf-Punkt-Fixierung）构成需要事先司法授权的剥夺自由（或在紧急情况下需无延迟地进行后续司法审查）。这一具有里程碑意义的判决将司法监督要求扩展到了此前被视为机构裁量范围内医疗决定的机械约束。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Karlsruhe_bundesverfassungsgericht.jpg/1280px-Karlsruhe_bundesverfassungsgericht.jpg" alt="卡尔斯鲁厄的德国联邦宪法法院" loading="lazy" />
+<figcaption>2018年裁定对精神病患者实施五点约束（Fünf-Punkt-Fixierung）须事先获得法官批准的联邦宪法法院。<span class="credit">Tobias Helfrich, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_bundesverfassungsgericht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 司法授权
 
 所有非自愿收治均须获得照护法院（Betreuungsgericht）的司法授权。在紧急情况下，允许在有限期间内（通常为24小时至次日结束）未经司法授权进行临时收治，此后必须获得司法确认。
@@ -136,6 +147,11 @@ lastUpdated: "2026-03-11"
 2. 精神障碍须达到需要强制收容的种类或程度。
 3. 持续收容的合法性取决于障碍的持续存在。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Courtroom_European_Court_of_Human_Rights_05.JPG/1280px-Courtroom_European_Court_of_Human_Rights_05.JPG" alt="欧洲人权法院法庭" loading="lazy" />
+<figcaption>将第5条第1款(e)项适用于精神失常者拘禁的欧洲人权法院。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_05.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
+
 **Stanev v. Bulgaria案（申请号36760/06，大审判庭2012年1月17日判决）：** 大审判庭审理了一名限制行为能力成年人被安置于社会护理机构的案件。法院认定违反了第3条、第5条和第13条，裁定该机构的条件构成有辱人格的待遇，且申请人在没有法律规定程序的情况下被剥夺了自由。
 
 **Ilnseher v. Germany案（申请号10211/12和27505/14，大审判庭2018年12月4日判决）：** 大审判庭认定对精神障碍罪犯追溯适用预防性拘留未违反第5条或第7条。法院确认预防性拘留必须伴有真正的治疗目的和适当的治疗。
@@ -149,6 +165,11 @@ lastUpdated: "2026-03-11"
 ### 联合国《残疾人权利公约》（CRPD）
 
 《残疾人权利公约》已由韩国（2008年）、欧盟（2010年）、德国（2009年）批准，美国已签署但未批准，该公约通过第14条（人身自由和安全）对非自愿收治提出挑战，CRPD委员会将其解释为禁止基于残疾——包括心理社会残疾——的自由剥夺。这一解释与《欧洲人权公约》第5(1)(e)条框架及国内收治法律之间存在张力，各司法管辖区以不同程度的调整作出回应。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg/1280px-Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg" alt="日内瓦万国宫" loading="lazy" />
+<figcaption>联合国残疾人权利委员会举行会议的日内瓦万国宫。<span class="credit">MediaSociety, <a href="https://commons.wikimedia.org/wiki/File:Palais_des_Nations,_United_Nations,_Geneva.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

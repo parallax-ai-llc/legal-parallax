@@ -4,7 +4,8 @@ name: "전쟁법: 다국적 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["국제법", "군사법", "인도법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/1864_Geneva_Convention.jpg/1280px-1864_Geneva_Convention.jpg"
+imageCredit: "ICRC, <a href=\"https://commons.wikimedia.org/wiki/File:1864_Geneva_Convention.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Law_of_war"
 lastUpdated: "2026-03-11"
@@ -36,6 +37,11 @@ lastUpdated: "2026-03-11"
 
 1953년 7월 27일 서명된 한국전쟁 정전협정은 유엔군 사령부(대한민국과 연합군 대표)와 조선인민군 및 중국인민지원군 간의 적극적인 적대행위를 중단시켰다. 정전협정은 평화조약이 아니므로 양국은 기술적으로 무력충돌 상태에 있다. 이러한 법적 지위는 IHL 적용에 함의를 가진다: 제네바 협약과 추가의정서는 이론적으로 남북관계에 계속 적용되며, 비무장지대(비무장지대, DMZ)는 정전협정 조건에 의해 규율된다. 1991년 남북기본합의서와 2018년 판문점 선언 등 후속 합의는 평화 체제 구축을 모색하였으나 공식 평화조약의 법적 성격을 갖추지 못하고 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b3/General_Clark_signs_the_Korean_Armistice_Agreement.jpg" alt="1953년 7월 27일 정전협정에 서명하는 마크 W. 클라크 유엔군 사령관" loading="lazy" />
+<figcaption>1953년 7월 27일 정전협정에 서명하는 마크 W. 클라크 유엔군 사령관.<span class="credit">U.S. Navy, <a href="https://commons.wikimedia.org/wiki/File:General_Clark_signs_the_Korean_Armistice_Agreement.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 베트남전쟁 책임
 
 한국은 1964년부터 1973년까지 약 32만 명의 병력을 베트남에 파병하였다. 한국군에 의한 민간인 학살 의혹, 특히 퐁니·퐁넛(1968년) 및 하미(1968년) 사건은 한국 법원에서 베트남 민간인의 청구 대상이 되었다. 2023년 2월 서울중앙지방법원은 베트남 민간인 원고에게 3천만 원을 배상하라는 판결을 내렸으며, 이는 베트남전쟁 수행에 대해 한국 정부를 상대로 한 최초의 성공적인 전쟁범죄 손해배상 청구이다.
@@ -66,6 +72,11 @@ lastUpdated: "2026-03-11"
 
 Hamdan v. Rumsfeld, 548 U.S. 557 (2006)에서 대법원은 관타나모만 수용자를 재판하기 위해 부시 행정부가 설립한 군사위원회가 UCMJ 또는 제네바 협약에 따라 적법하게 구성되지 않았다고 판결하였다. 결정적으로, 법원은 "비국제적 성격의" 무력충돌에서 최소한의 인도적 보호를 규정하는 제네바 협약 공통 제3조가 알카에다와의 분쟁에 적용된다고 판시하여, 대테러전쟁이 제네바 체계 전체의 범위 밖에 있다는 정부의 주장을 기각하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg/1280px-Camp_Delta%2C_Guantanamo_Bay%2C_Cuba.jpg" alt="Hamdan 사건에서 문제 된 군사위원회 재판을 받던 구금자들이 수용된 관타나모 델타 캠프" loading="lazy" />
+<figcaption>Hamdan 사건에서 문제 된 군사위원회 재판을 받던 구금자들이 수용된 관타나모 델타 캠프.<span class="credit">Kathleen T. Rhem, <a href="https://commons.wikimedia.org/wiki/File:Camp_Delta,_Guantanamo_Bay,_Cuba.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 주요 사건 및 책임추궁
 
 | 사건 | 대응 |
@@ -89,6 +100,11 @@ Hamdan v. Rumsfeld, 548 U.S. 557 (2006)에서 대법원은 관타나모만 수�
 
 2009년 9월 4일 ISAF 임무 중 독일 Georg Klein 대령이 명령한 아프가니스탄 쿤두즈 인근 공습은 탈레반 세력이 탈취한 두 대의 유조차를 표적으로 하였다. 이 공습으로 민간인을 포함하여 약 142명이 사망하였다. 이 사건은 광범위한 법적 절차를 발생시켰다: 연방검찰총장(Generalbundesanwalt)은 Klein이 IHL의 틀 내에서 행동하였다고 판단하여 기소를 거부하였고, 의회 조사위원회가 의사결정 과정을 조사하였으며, 독일 법원에 민사 청구가 제기되었다. 연방대법원(BGH)은 2016년(III ZR 140/15)에 공무원배상 체계가 적용되지만 사실관계상 IHL 의무 위반은 없다고 판결하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Wrecks_of_the_fuel_tankers_in_the_Kunduz_River_1.jpg/1280px-Wrecks_of_the_fuel_tankers_in_the_Kunduz_River_1.jpg" alt="2009년 9월 독일군 대령의 명령으로 이루어진 공습 후 쿤두즈강에 남은 유조차 잔해" loading="lazy" />
+<figcaption>2009년 9월 독일군 대령의 명령으로 이루어진 공습 후 쿤두즈강에 남은 유조차 잔해.<span class="credit">BRFBlake, <a href="https://commons.wikimedia.org/wiki/File:Wrecks_of_the_fuel_tankers_in_the_Kunduz_River_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 독일 군사 매뉴얼
 
 "무력충돌 시의 국제인도법 -- 편람"(Humanitäres Völkerrecht in bewaffneten Konflikten -- Handbuch, ZDv 15/2, 이후 A-2141/1로 개칭)은 독일의 IHL 군사 매뉴얼로 기능한다. 무력충돌에 배치된 연방군(Bundeswehr) 인원에 대한 구속력 있는 교전규칙 및 IHL 지침을 제공한다.
@@ -110,6 +126,11 @@ Hamdan v. Rumsfeld, 548 U.S. 557 (2006)에서 대법원은 관타나모만 수�
 
 ECtHR은 무력충돌 시 국제인도법과 유럽인권협약 간의 관계에 관한 중요한 판례법을 발전시켰다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="유럽인권재판소가 자리한 스트라스부르의 인권궁" loading="lazy" />
+<figcaption>유럽인권재판소가 자리한 스트라스부르의 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Bankovic and Others v. Belgium and Others (사건번호 52207/99, 대재판부 결정, 2001년 12월 12일):** 대재판부는 베오그라드의 세르비아라디오텔레비전 건물에 대한 NATO 폭격으로 인한 청구를 부적법하다고 선언하였으며, 국가가 해당 지역에 대한 실효적 지배를 행사하지 않는 한 ECHR이 역외 군사작전에 적용되지 않는다고 판시하였다. 이 결정은 역외 관할권에 대한 제한적 접근방식을 확립하였다.
 
 **Al-Skeini and Others v. United Kingdom (사건번호 55721/07, 대재판부 판결, 2011년 7월 7일):** 대재판부는 ECHR의 역외 적용을 확대하여, 영국이 남부 이라크의 군사점령 기간 동안 제2조(생명권) 의무에 구속된다고 판시하였다. 이 판결은 ECHR 제1조에 따른 국가 관할권이 개인에 대한 물리적 권력과 통제의 행사(인적 관할 모델) 또는 영토에 대한 실효적 지배로부터 발생할 수 있음을 확립하였다.
@@ -126,11 +147,21 @@ EU는 IHL 준수를 지지하는 지침과 공동입장을 채택하였다: 국�
 
 국제적십자위원회는 2005년 관습국제인도법에 관한 획기적인 연구를 발표하여 국제적 및 비국제적 무력충돌에 적용되는 161개 관습 IHL 규칙을 확인하였다. 이 연구는 국내 및 국제 법원 절차에서 영향력을 가져왔으나, 미국을 포함한 일부 국가들은 특정 결론에 이의를 제기하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Red_Cross_headquarters.JPG/1280px-Red_Cross_headquarters.JPG" alt="제네바의 국제적십자위원회(ICRC) 본부" loading="lazy" />
+<figcaption>제네바의 국제적십자위원회(ICRC) 본부.<span class="credit">Ypsilon from Finland, <a href="https://commons.wikimedia.org/wiki/File:Red_Cross_headquarters.JPG">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ## 비교 분석
 
 ### 조약 비준
 
 조약 비준에 있어 상당한 차이가 존재한다. 독일과 한국은 양 추가의정서를 모두 비준한 반면, 미국은 비준하지 않았으며, 대신 AP I 및 AP II의 많은 조항이 모든 국가를 구속하는 관습국제법을 반영한다는 입장에 의존하고 있다. 미국의 AP I 미비준은 주로 게릴라 전투원과 민족해방운동의 처우에 관한 이견에 기인한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Original_Geneva_Conventions.jpg/1280px-Original_Geneva_Conventions.jpg" alt="전시된 제네바협약 원본 문서" loading="lazy" />
+<figcaption>전시된 제네바협약 원본 문서.<span class="credit">Kevin Quinn, Ohio, US, <a href="https://commons.wikimedia.org/wiki/File:Original_Geneva_Conventions.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 기소 체계
 

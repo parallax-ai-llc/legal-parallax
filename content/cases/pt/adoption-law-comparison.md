@@ -4,7 +4,8 @@ name: "Adocao: Uma Analise Juridica Comparada entre Jurisdicoes"
 date: "2026-03-11"
 nationality: "Comparativo"
 occupation: ["Direito de Familia", "Direitos da Crianca", "Direito Internacional"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg/1280px-Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg"
+imageCredit: "TgsVenom, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_the_United_States_(Washington_D.C.).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adoption"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ A adocao -- o processo juridico pelo qual uma pessoa assume os direitos e respon
 ### Marco Juridico
 
 A legislacao sul-coreana de adocao opera sob dois regimes: adocao geral (일반입양) sob os Artigos 878-908 do Codigo Civil (민법), que funciona mais como uma transferencia de guarda e nao rompe totalmente os lacos com a familia biologica, e adocao especial (입양특례법에 의한 입양) sob o Special Adoption Act, que cria uma relacao plena de pai/mae e filho equivalente a parentalidade biologica.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="O edifício da Assembleia Nacional em Yeouido, Seul." loading="lazy" />
+<figcaption>O edifício da Assembleia Nacional em Yeouido, Seul.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Contexto Historico: Adocao Internacional
 
@@ -117,6 +123,11 @@ Apos Obergefell v. Hodges, 576 U.S. 644 (2015), casais do mesmo sexo casados tem
 
 O direito alemao de adocao e regido pelo BGB Sections 1741-1772, o Adoptionsvermittlungsgesetz (AdVermiG, Lei de Colocacao para Adocao) e o Adoptionshilfegesetz de 2021.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Biblioteca e sala de audiências do Tribunal Constitucional Federal alemão em Karlsruhe." loading="lazy" />
+<figcaption>Biblioteca e sala de audiências do Tribunal Constitucional Federal alemão em Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### Tipos de Adocao
 
 **Adocao Plena de Menores (Minderjährigenadoption, Volladoption):** Sob o BGB Section 1755, a adocao plena rompe todas as relacoes juridicas entre a crianca e a familia biologica. A crianca torna-se legalmente filha dos pais adotivos com todos os direitos decorrentes (heranca, manutencao, nome). Esta e a forma padrao para adocao de menores.
@@ -167,6 +178,11 @@ A Convencao sobre Protecao de Criancas e Cooperacao em Materia de Adocao Interna
 - **Reconhecimento Automatico:** Adocoes certificadas pela autoridade competente do Estado onde a adocao foi feita sao reconhecidas por operacao de lei em todos os Estados contratantes (Artigo 23).
 
 Em 2026, 104 Estados sao partes da Convencao.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="O Palácio dos Direitos Humanos do Tribunal Europeu dos Direitos Humanos em Estrasburgo." loading="lazy" />
+<figcaption>O Palácio dos Direitos Humanos do Tribunal Europeu dos Direitos Humanos em Estrasburgo.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Convencao Europeia sobre a Adocao de Criancas (Revisada 2008)
 

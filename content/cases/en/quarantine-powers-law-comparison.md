@@ -4,7 +4,8 @@ name: "Quarantine Powers: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Healthcare Law", "Public Health", "Constitutional Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Venezia_-_Isola_del_Lazzaretto_Vecchio.JPG/1280px-Venezia_-_Isola_del_Lazzaretto_Vecchio.JPG"
+imageCredit: "Godromil, <a href=\"https://commons.wikimedia.org/wiki/File:Venezia_-_Isola_del_Lazzaretto_Vecchio.JPG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Quarantine"
 lastUpdated: "2026-03-11"
@@ -40,6 +41,11 @@ Article 41 of the Act empowers the KDCA Director to order mandatory hospitalizat
 
 **Electronic Monitoring:** During the COVID-19 pandemic, South Korea implemented mandatory self-quarantine monitoring through mobile applications. Individuals subject to quarantine orders were required to install the "자가격리 안전보호" (Self-Quarantine Safety Protection) app, which used GPS tracking to verify compliance. In 2020, the government introduced electronic wristbands for quarantine violators, drawing comparisons to criminal monitoring technology.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Incheon_International_Airport_COVID-19_Quarantine_station_20200324_162549.jpg/1280px-Incheon_International_Airport_COVID-19_Quarantine_station_20200324_162549.jpg" alt="COVID-19 testing booths at the special quarantine station at Incheon International Airport, March 2020" loading="lazy" />
+<figcaption>The special quarantine station for COVID-19 testing at Incheon International Airport in March 2020.<span class="credit">*Youngjin This photo was taken with iPhone XS, <a href="https://commons.wikimedia.org/wiki/File:Incheon_International_Airport_COVID-19_Quarantine_station_20200324_162549.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### MERS Response and Lessons
 
 The 2015 Middle East Respiratory Syndrome (MERS) outbreak, which resulted in 186 confirmed cases and 38 deaths in South Korea, exposed critical weaknesses in the quarantine infrastructure and prompted the legislative reforms that proved instrumental during COVID-19. The MERS response was hampered by delayed disclosure of affected hospital names, inadequate contact tracing, and insufficient legal authority for movement restrictions. Post-MERS amendments in 2015 and 2016 expanded the government's powers to collect personal data for epidemiological investigation and required healthcare facilities to implement infection control measures.
@@ -67,6 +73,11 @@ The United States quarantine framework operates through a dual federal-state sys
 
 **State Police Powers:** The Tenth Amendment reserves to the states the primary responsibility for public health, including quarantine within state borders. Most states have enacted communicable disease control statutes, many influenced by the Model State Emergency Health Powers Act (MSEHPA), drafted by Professor Lawrence Gostin at Georgetown University's O'Neill Institute in cooperation with Johns Hopkins Center for Health Security and published in December 2001.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Quarantine_notice_and_city_ordinance_restricting_landings_of_steamboats_or_other_water_craft_at_or_near_Cape_Girardeau%2C_October_8%2C_1878.jpg/1280px-Quarantine_notice_and_city_ordinance_restricting_landings_of_steamboats_or_other_water_craft_at_or_near_Cape_Girardeau%2C_October_8%2C_1878.jpg" alt="1878 quarantine notice from Cape Girardeau, Missouri restricting steamboat landings" loading="lazy" />
+<figcaption>An 1878 quarantine notice and city ordinance in Cape Girardeau, Missouri, restricting steamboat landings during the yellow fever epidemic, an early example of state and local quarantine police powers.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Quarantine_notice_and_city_ordinance_restricting_landings_of_steamboats_or_other_water_craft_at_or_near_Cape_Girardeau,_October_8,_1878.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### COVID-19 Legal Controversies
 
 The COVID-19 pandemic generated extensive litigation over quarantine and movement restriction powers at both federal and state levels.
@@ -76,6 +87,11 @@ The COVID-19 pandemic generated extensive litigation over quarantine and movemen
 **Biden v. Missouri (2022):** The Supreme Court upheld CMS's authority to require COVID-19 vaccination for healthcare workers at Medicare and Medicaid-certified facilities, finding it a valid exercise of the Secretary's authority under the Social Security Act to impose conditions of participation.
 
 **State-Level Challenges:** Numerous state court decisions addressed the legality of gubernatorial emergency orders imposing lockdowns, curfews, and gathering restrictions. In Wisconsin Legislature v. Palm (2020), the Wisconsin Supreme Court struck down the state's "Safer at Home" order, holding that the state Health Secretary exceeded her statutory authority by issuing the order without following rulemaking procedures.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/CDC_Headquarters_PHIL_10693.tif/lossy-page1-1280px-CDC_Headquarters_PHIL_10693.tif.jpg" alt="CDC Roybal campus headquarters in Atlanta, Georgia" loading="lazy" />
+<figcaption>The Centers for Disease Control and Prevention headquarters in Atlanta. The Supreme Court vacated the CDC's nationwide eviction moratorium in 2021.<span class="credit">James Gathany, Centers for Disease Control and Prevention, <a href="https://commons.wikimedia.org/wiki/File:CDC_Headquarters_PHIL_10693.tif">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Penalties
 
@@ -101,6 +117,11 @@ Germany's quarantine authority is codified in the Infektionsschutzgesetz (Protec
 
 The Federal Constitutional Court (Bundesverfassungsgericht, BVerfG) issued a landmark ruling on November 30, 2021 (1 BvR 781/21 and others), upholding the constitutionality of the "Federal Emergency Brake" measures, including the nighttime curfew. The Court held that the curfew interfered with fundamental rights under Article 2(2) GG (freedom of the person), Article 6 GG (protection of marriage and family), and Article 8 GG (freedom of assembly) but was justified as a proportionate response to protect life and health under Article 2(2) sentence 1 GG. The Court emphasized the legislature's broad margin of appreciation in assessing uncertain scientific evidence during a pandemic.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg/1280px-Karlsruhe_-_Bundesverfassungsgericht%2C_Dienstsitz_Schlossbezirk_-_20190929144816.jpg" alt="Federal Constitutional Court (Bundesverfassungsgericht) in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Constitutional Court in Karlsruhe, which upheld the Federal Emergency Brake curfew measures on November 30, 2021.<span class="credit">Eisensafran, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_-_Bundesverfassungsgericht,_Dienstsitz_Schlossbezirk_-_20190929144816.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Corona-Warn-App
 
 Germany's digital contact tracing approach contrasted sharply with South Korea's. The Corona-Warn-App, developed by SAP and Deutsche Telekom and launched on June 16, 2020, used a decentralized, Bluetooth-based protocol (Exposure Notification framework developed by Apple and Google) that did not collect GPS location data or personal identifiers. This privacy-preserving design reflected both the GDPR framework and Germany's heightened sensitivity to surveillance, rooted in historical experiences with the Stasi and Nazi-era surveillance. The app was downloaded over 48 million times but was discontinued on June 1, 2023.
@@ -124,6 +145,11 @@ Article 5(1)(e) of the European Convention on Human Rights explicitly permits "t
 
 **Vavřička and Others v. Czech Republic (Application No. 47621/13, Grand Chamber Judgment of April 8, 2021):** While concerning mandatory childhood vaccination rather than quarantine, the Grand Chamber's decision affirmed states' wide margin of appreciation in public health matters, holding that compulsory vaccination policies could be "necessary in a democratic society" for the protection of health under Article 8(2).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights building in Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg, which has interpreted Article 5(1)(e) on the detention of persons to prevent the spread of infectious diseases.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### COVID-19 Related Applications
 
 The ECtHR received numerous applications challenging COVID-19 quarantine and lockdown measures. In Communauté genevoise d'action syndicale (CGAS) v. Switzerland (Application No. 21881/20, Grand Chamber Judgment of November 15, 2022), the Grand Chamber held, by eleven votes to six, that Article 11 (freedom of assembly and association) was applicable to the Swiss ban on public gatherings during the pandemic but found no violation, accepting the government's justification on public health grounds.
@@ -131,6 +157,11 @@ The ECtHR received numerous applications challenging COVID-19 quarantine and loc
 ### EU Digital COVID Certificate
 
 Regulation (EU) 2021/953 of June 14, 2021, established the EU Digital COVID Certificate (EUDCC) framework, providing a standardized, interoperable system for verifying vaccination, recovery, and testing status for cross-border travel within the EU. The regulation entered into force on July 1, 2021, and expired on June 30, 2023. During its operation, over 2.3 billion certificates were issued across the EU/EEA. The WHO subsequently adopted the EU DCC technical framework as the basis for the Global Digital Health Certification Network.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/EU_Digital_COVID_Certificate_-_P051292-978859.jpg/1280px-EU_Digital_COVID_Certificate_-_P051292-978859.jpg" alt="EU Digital COVID Certificate" loading="lazy" />
+<figcaption>The EU Digital COVID Certificate, established by Regulation (EU) 2021/953 for cross-border travel within the EU.<span class="credit">European Commission, <a href="https://commons.wikimedia.org/wiki/File:EU_Digital_COVID_Certificate_-_P051292-978859.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### EU Health Security Framework
 

@@ -4,7 +4,8 @@ name: "변호인의 조력을 받을 권리: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형사소송법", "헌법", "인권법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Gideon_petition_for_certiorari.jpg/1280px-Gideon_petition_for_certiorari.jpg"
+imageCredit: "Clarence Earl Gideon, <a href=\"https://commons.wikimedia.org/wiki/File:Gideon_petition_for_certiorari.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_counsel"
 lastUpdated: "2026-03-11"
@@ -93,6 +94,11 @@ lastUpdated: "2026-03-11"
 
 Gideon 사건에서 연방대법원의 전원일치 판결은 수정헌법 제6조의 변호인 조력 권리가 수정헌법 제14조를 통해 주에 적용되는 기본적 권리임을 확립하였다. Florida에서 중죄인 침입 혐의로 기소된 Clarence Earl Gideon은 Florida 법이 사형 사건에서만 무료 변호인을 제공하였기 때문에 국선 변호인 선임을 거부당하였다. Gideon의 수기 탄원서는 미국 형사사법 역사상 가장 중대한 판결 중 하나로 이어졌다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/Clarence_Earl_Gideon.jpg" alt="자필 청원으로 기디언 대 웨인라이트 판결(1963)을 이끌어 낸 클래런스 얼 기디언." loading="lazy" />
+<figcaption>자필 청원으로 기디언 대 웨인라이트 판결(1963)을 이끌어 낸 클래런스 얼 기디언.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Clarence_Earl_Gideon.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 빈곤 피고인 변호 체계
 
 미국은 빈곤 피고인에게 변호인을 제공하기 위한 세 가지 주요 모델을 사용한다:
@@ -130,6 +136,11 @@ Gideon의 보장에도 불구하고, 미국의 빈곤 피고인 변호는 체계
 | § 148 | 변호인과 피의자 간 제한 없는 의사소통 |
 | § 148a | 테러 사건에서의 의사소통 제한 |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="카를스루에의 독일 연방대법원(Bundesgerichtshof)." loading="lazy" />
+<figcaption>카를스루에의 독일 연방대법원(Bundesgerichtshof).<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 필요적 변호 (Notwendige Verteidigung, § 140)
 
 독일법은 특정 상황에서 변호인 선임을 요구한다:
@@ -166,6 +177,11 @@ Pflichtverteidiger(선임 변호인)는 법원이 지역 변호사 중에서 선
 ### Salduz v. Turkey [GC] (사건번호 36391/02, 2008)
 
 대재판부는 변호사에 대한 접근이 최초의 경찰 신문 시부터 제공되어야 하며, 이 권리를 제한할 강력한 사유가 없는 한 그러하다고 판시하였다. 법원은 변호사에 대한 접근권이 단순한 추상적 보장이 아닌 실질적이고 효과적인 요건임을 확립하였다. 변호인의 접근 없이 얻어진 진술은 유죄 판결의 근거로 사용될 수 없다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="살두즈 대 터키 사건을 판결한 유럽인권재판소 대재판부 법정." loading="lazy" />
+<figcaption>살두즈 대 터키 사건을 판결한 유럽인권재판소 대재판부 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### Ibrahim and Others v. United Kingdom [GC] (사건번호 50541/08, 2016)
 

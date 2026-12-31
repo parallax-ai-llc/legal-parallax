@@ -4,7 +4,8 @@ name: "憲法体制：グローバル・サウス法比較"
 date: "2026-03-17"
 nationality: "グローバル・サウス"
 occupation: ["法的分析", "比較法", "憲法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Supreme_Court_of_India_front_view_06.jpg/1280px-Supreme_Court_of_India_front_view_06.jpg"
+imageCredit: "Pinakpani, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_front_view_06.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Comparative_constitutional_law"
 lastUpdated: "2026-03-17"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-17"
 ### 憲法体制
 
 中国の憲法体制は、リベラル立憲主義とは根本的に異なるパラダイムの下で運用されており、蒋世功や強世功らの学者が「党国家立憲主義」（党国宪政）と称するものであり、CPCの指導的役割は単なる政治的慣行ではなく、2018年改正の第1条第2項に明記された憲法規範である：「中国の特色ある社会主義の最も本質的な特徴は、中国共産党の指導である。」
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Great_Hall_of_the_People_%2854135740967%29.jpg/1280px-Great_Hall_of_the_People_%2854135740967%29.jpg" alt="北京の人民大会堂" loading="lazy" />
+<figcaption>全国人民代表大会は人民大会堂で開かれ、憲法審査の権限は裁判所ではなくその常務委員会に属する。<span class="credit">xiquinhosilva, <a href="https://commons.wikimedia.org/wiki/File:Great_Hall_of_the_People_(54135740967).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **中華人民共和国憲法（中华人民共和国宪法、1982年）：** 1949年以来4番目の現行憲法は1982年12月4日に採択され、5回改正されている（1988年、1993年、1999年、2004年、2018年）。主要な構造的特徴には以下が含まれる：
 
@@ -66,6 +72,11 @@ lastUpdated: "2026-03-17"
 
 最高裁判所のKesavananda Bharati v. State of Kerala, AIR 1973 SC 1461（13人の裁判官による合議体、7対6の多数決）における判決は、第368条に基づく議会の改正権限が暗黙の制限に服すことを確立した：改正は憲法の「基本構造」を破壊することはできない。この法理は――憲法テキスト自体に根拠を持たないものであるが――Sudhir Krishnaswamyらの学者によって「ポストコロニアル法史上最も重要な憲法上の発展」と評されている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg" alt="ニューデリーのインド最高裁判所中央棟" loading="lazy" />
+<figcaption>インド最高裁は13人の裁判官によるKesavananda Bharati v. State of Kerala判決（1973年）で、憲法改正によって憲法の基本構造を破壊することはできないと判断した。<span class="credit">Subhashish Panigrahi, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 基本構造には以下が含まれる（後続の判例で精緻化されたもの）：憲法の最高法規性、共和・民主的政治形態、世俗的性格、権力分立、連邦的性格、国家の主権と統一性、個人の尊厳（Minerva Mills v. Union of India, AIR 1980 SC 1789）、国家の統一と一体性、違憲審査（L. Chandra Kumar v. Union of India, AIR 1997 SC 1125）、および法の支配。
 
 ### 公益訴訟（PIL）
@@ -81,6 +92,11 @@ lastUpdated: "2026-03-17"
 ### 南アフリカ：変革的立憲主義
 
 南アフリカ共和国憲法（1996年、法律第108号）は、Karl Klareが1998年の画期的論文で述べた「変革的立憲主義」を体現している――これは、国家の政治的・社会的制度および権力関係を民主的、参加的、平等主義的方向に変革することにコミットした憲法の制定、解釈、執行の長期的プロジェクトである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="ヨハネスブルグ、コンスティテューション・ヒルの南アフリカ憲法裁判所" loading="lazy" />
+<figcaption>旧刑務所跡地のコンスティテューション・ヒルに建つ南アフリカ憲法裁判所は、1996年憲法とその裁判で実現可能な社会経済的権利を執行している。<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **権利章典（第2章）：** 第7条〜第39条は広範な権利を列挙しており、裁判上執行可能な社会経済的権利を含むことが注目される：
 
@@ -104,6 +120,11 @@ lastUpdated: "2026-03-17"
 ### ブラジル：市民憲法
 
 1988年10月5日の連邦憲法（Constituicao Federal）は、市民社会から60,000件以上の修正提案が提出されるなど、広範な国民参加を伴う制憲議会の過程を経て公布された。制憲議会議長ウリセス・ギマランイスは、これを「市民憲法」（Constituicao Cidada）と呼んだ。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg/1280px-Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg" alt="ブラジリアの連邦最高裁判所の夜景" loading="lazy" />
+<figcaption>ブラジリアの連邦最高裁判所（Supremo Tribunal Federal）は、1988年の「市民憲法」の守護者である。<span class="credit">Falcão Alado, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_por_Henrique_Goldenstein_(01).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **主な特徴：**
 
@@ -141,6 +162,11 @@ lastUpdated: "2026-03-17"
 ### フィリピン：マルコス後の立憲主義
 
 1987年のフィリピン共和国憲法は、マルコス独裁を終わらせた1986年2月のピープル・パワー革命に続き、1987年2月2日の国民投票で承認された。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/EDSA_People_Power_historical_marker.jpg" alt="「EDSAピープルパワー」の歴史標識" loading="lazy" />
+<figcaption>マルコス独裁を終わらせ、1987年憲法につながった1986年2月のピープルパワー革命を記念する歴史標識。<span class="credit">Kej Andrés (Ryomaandres), <a href="https://commons.wikimedia.org/wiki/File:EDSA_People_Power_historical_marker.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **主な特徴：**
 

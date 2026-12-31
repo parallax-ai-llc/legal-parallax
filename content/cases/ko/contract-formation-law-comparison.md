@@ -4,7 +4,8 @@ name: "계약 성립: 관할권별 비교 법률 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["계약법", "상법", "민법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/1280px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg"
+imageCredit: "Blogtrepreneur, <a href=\"https://commons.wikimedia.org/wiki/File:Legal_Contract_%26_Signature_-_Warm_Tones.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Contract"
 lastUpdated: "2026-03-11"
@@ -133,6 +134,11 @@ BGB는 일반적으로 방식자유의 원칙(Formfreiheit)을 따른다. 그러
 ### 국제물품매매계약에 관한 유엔협약 (CISG)
 
 CISG는 1980년 4월 11일 비엔나에서 채택되었으며, 국제 매매계약을 위한 통일된 체계를 제공한다. 이 분석에서 검토한 네 관할권 모두 CISG 체약국이다(한국은 2005년에 가입). CISG는 다른 체약국에 있는 당사자 간의 물품 매매계약에 자동적으로 적용된다(제1조 제1항(a)).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Vienna_International_Centre_20150829.jpg/1280px-Vienna_International_Centre_20150829.jpg" alt="빈 국제센터(유엔 빈 사무소 단지)" loading="lazy" />
+<figcaption>국제물품매매계약에 관한 유엔협약(CISG)은 1980년 4월 11일 빈에서 채택되었으며, 여기서 비교하는 네 법역 모두 체약국이다.<span class="credit">Suicasmo, <a href="https://commons.wikimedia.org/wiki/File:Vienna_International_Centre_20150829.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **CISG 제2부에 따른 성립:**
 - **청약 (제14조):** 특정인에게 향한 제안으로서 물품, 수량 및 가격 또는 그 결정 방법을 지정하여 충분히 확정적이고, 청약자가 구속되겠다는 의사를 나타내는 경우 청약이 된다.

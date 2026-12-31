@@ -4,7 +4,8 @@ name: "안면인식 기술: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["기술법", "프라이버시법", "생체인식 규제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg/1280px-Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg"
+imageCredit: "C.Suthorn, <a href=\"https://commons.wikimedia.org/wiki/File:Face_Recognition_Field_Test_at_S%C3%BCdkreuz_12.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Facial_recognition_system"
 lastUpdated: "2026-03-11"
@@ -48,6 +49,11 @@ lastUpdated: "2026-03-11"
 
 한국은 인천국제공항 생체인식 탑승 시스템과 서울 지하철 실험적 비접촉 결제 시스템을 포함한 여러 시범 프로그램에서 안면인식을 도입하였다. 이러한 배치는 PIPA 요건에 따라 운영되며 정기적인 개인정보보호위원회 검토 대상이다. 스마트도시법은 기술 기반 도시 환경에서의 데이터 거버넌스에 대한 보충적 체계를 제공한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/20150209CCTV%EC%84%A4%EC%B9%98%EC%95%88%EB%82%B484.jpg/1280px-20150209CCTV%EC%84%A4%EC%B9%98%EC%95%88%EB%82%B484.jpg" alt="한국의 CCTV 설치 안내판. 개인정보 보호법은 영상정보처리기기 설치 시 안내판 게시를 요구한다" loading="lazy" />
+<figcaption>한국의 CCTV 설치 안내판. 개인정보 보호법은 영상정보처리기기 설치 시 안내판 게시를 요구한다<span class="credit">최광모, <a href="https://commons.wikimedia.org/wiki/File:20150209CCTV%EC%84%A4%EC%B9%98%EC%95%88%EB%82%B484.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 집행
 
 2024년, 개인정보보호위원회는 안면인식 관련 최초의 주요 집행 조치를 내려 고객 동의 또는 고지 없이 매장 내 안면인식을 배치한 유통업체에 12억 원의 과징금을 부과하였다. 위원회는 수집된 모든 안면 템플릿의 삭제와 위반 사실의 공표를 명령하였다.
@@ -74,6 +80,11 @@ lastUpdated: "2026-03-11"
 ### 자치단체 및 주 차원의 금지
 
 다수의 관할권이 안면인식에 대한 전면 금지 또는 유예를 시행하였다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/San_Francisco_City_Hall%2C_nighttime%2C_September_2016.jpg/1280px-San_Francisco_City_Hall%2C_nighttime%2C_September_2016.jpg" alt="샌프란시스코 시청. 샌프란시스코는 2019년 미국에서 처음으로 공공기관의 안면인식 사용을 금지한 도시 중 하나다" loading="lazy" />
+<figcaption>샌프란시스코 시청. 샌프란시스코는 2019년 미국에서 처음으로 공공기관의 안면인식 사용을 금지한 도시 중 하나다<span class="credit">Dllu, <a href="https://commons.wikimedia.org/wiki/File:San_Francisco_City_Hall,_nighttime,_September_2016.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **샌프란시스코** (2019): 정부의 안면인식 사용을 금지한 최초의 주요 도시(비밀감시금지조례).
 - **보스턴** (2020): 시 정부의 안면인식 사용 금지.
@@ -103,6 +114,11 @@ lastUpdated: "2026-03-11"
 
 2017-2018년 독일 연방경찰(Bundespolizei)이 베를린 쥐트크로이츠(Südkreuz) 기차역에서 실시한 안면인식 시범 사업은 상당한 공공의 관심과 법적 논쟁을 불러일으켰다. 이 시범 사업은 자원봉사자를 데이터베이스와 대조하여 실시간 식별하는 것을 테스트하였으며, 약 80%의 탐지율을 보고하였으나 시민자유 단체들은 오탐률을 허용할 수 없을 정도로 높다고 평가하였다. 베를린 데이터보호 및 정보자유 위원(Berliner Beauftragte für Datenschutz und Informationsfreiheit)은 시범 사업의 법적 근거와 확대 가능성에 대해 우려를 제기하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Ueberwachungskamera.G01.Bahnhof.Berlin.Suedkreuz.jpg/1280px-Ueberwachungskamera.G01.Bahnhof.Berlin.Suedkreuz.jpg" alt="연방경찰의 안면인식 시범사업(2017~2018)이 진행된 베를린 쥐트크로이츠역의 감시 카메라" loading="lazy" />
+<figcaption>연방경찰의 안면인식 시범사업(2017~2018)이 진행된 베를린 쥐트크로이츠역의 감시 카메라<span class="credit">Membeth, <a href="https://commons.wikimedia.org/wiki/File:Ueberwachungskamera.G01.Bahnhof.Berlin.Suedkreuz.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### AI법 이행
 
 2024년 EU AI법 채택 이후, 독일은 공개 접근 가능 공간에서의 실시간 원격 생체인식 식별에 대한 규정의 금지를 이행하고 있으며, 좁은 법 집행 예외는 특정 열거 범죄에 대한 사전 사법 허가를 요구한다.
@@ -112,6 +128,11 @@ lastUpdated: "2026-03-11"
 ### EU 인공지능법 (Regulation (EU) 2024/1689)
 
 2024년 6월 13일 채택된 AI법은 전 세계적으로 안면인식 기술에 대한 가장 포괄적인 법적 체계를 수립한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="스트라스부르의 유럽의회 본회의장" loading="lazy" />
+<figcaption>스트라스부르의 유럽의회 본회의장<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **금지 관행(제5조):** AI법은 법 집행 목적의 공개 접근 가능 공간에서의 실시간 원격 생체인식 식별 시스템을 세 가지 좁은 예외를 두고 금지한다: 유괴, 인신매매 또는 성적 착취의 특정 피해자에 대한 표적 수색; 생명에 대한 특정적이고 실질적이며 임박한 위협 또는 합리적으로 예견 가능한 테러 공격의 방지; 규정에 열거된 특정 중대 범죄를 저지른 것으로 의심되는 자의 식별. 각 예외는 사전 사법 허가(또는 긴급한 경우 24시간 이내 허가)를 요구한다.
 
@@ -132,6 +153,11 @@ GDPR 제9조는 유효한 법적 근거 없이 식별 목적의 생체인식 데
 **Gaughran v. United Kingdom (Application No. 45245/15, 2020년 2월 13일 판결):** 법원은 경찰이 중대성에 관계없이 기록 가능한 모든 범죄의 유죄판결자의 사진, 지문, DNA 프로필을 무기한 보관한 경우 제8조 위반을 인정하였다. 법원은 생체인식 데이터 보관이 비례적이어야 하며 검토 및 삭제 가능성을 포함한 의미 있는 안전장치에 따라야 한다고 강조하였다.
 
 **Glukhin v. Russia (Application No. 11519/20, 2023년 7월 4일 판결):** 안면인식 감시에 관한 중요한 사건에서, 법원은 정치적 시위자를 식별하고 이후 체포하기 위해 안면인식 기술을 사용한 러시아의 행위가 협약 제8조 및 제10조를 위반하였다고 판시하였다. 법원은 안면인식 기술 사용을 규율하는 적절한 법적 안전장치의 부재와 표현의 자유에 대한 위축 효과가 결합되어 감시가 비례적이지 않았다고 판시하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소 청사" loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소 청사<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 유럽평의회 이니셔티브
 

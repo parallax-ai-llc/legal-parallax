@@ -4,7 +4,8 @@ name: "입양: 국가 간 법률 분석"
 date: "2026-03-11"
 nationality: "비교"
 occupation: ["가족법", "아동 권리", "국제법"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg/1280px-Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg"
+imageCredit: "TgsVenom, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_the_United_States_(Washington_D.C.).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Adoption"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 ### 법적 체계
 
 한국의 입양법은 두 가지 체계로 운영된다: 민법 제878조~제908조에 따른 일반입양은 후견인 이전과 유사하게 기능하며 생물학적 가족과의 유대를 완전히 단절하지 않고, 입양특례법에 따른 특별입양은 생물학적 친자관계와 동등한 완전한 친자관계를 형성한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="서울 여의도의 국회의사당." loading="lazy" />
+<figcaption>서울 여의도의 국회의사당.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 역사적 맥락: 국제 입양
 
@@ -117,6 +123,11 @@ Obergefell v. Hodges, 576 U.S. 644(2015) 이후 동성 부부는 전 주에서 �
 
 독일 입양법은 BGB 제1741조~제1772조, 입양중개법(Adoptionsvermittlungsgesetz, AdVermiG), 2021년 입양지원법에 의해 규율된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="카를스루에에 있는 독일 연방헌법재판소의 도서관과 법정." loading="lazy" />
+<figcaption>카를스루에에 있는 독일 연방헌법재판소의 도서관과 법정.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### 입양 유형
 
 **미성년자의 완전입양(Minderjährigenadoption, Volladoption):** BGB 제1755조에 따라 완전입양은 아동과 생물학적 가족 간의 모든 법적 관계를 단절한다. 아동은 법적으로 상속권, 부양청구권, 성명을 포함한 모든 수반 권리를 가진 양부모의 자녀가 된다. 미성년자 입양의 표준 형태이다.
@@ -180,6 +191,11 @@ BGB 제1748조는 다음의 경우 가정법원이 동의를 대체할 수 있�
 ### ECHR Article 8 판례
 
 **Strand Lobben v. Norway(Application No. 37283/13, 대재판부, 2019년 9월 10일):** 법원은 노르웨이가 재결합 가능성을 충분히 고려하지 않고 생물학적 모의 의사에 반하여 아동의 입양을 승인한 것에서 Article 8의 위반을 인정했다. 대재판부는 국가 당국이 입양에 대한 모든 실행 가능한 대안을 고려했으며 입양이 "특히 유력한 사유"에 의해 뒷받침된다는 것을 입증해야 한다고 강조했다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르에 있는 유럽인권재판소 인권궁." loading="lazy" />
+<figcaption>스트라스부르에 있는 유럽인권재판소 인권궁.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Johansen v. Norway(Application No. 17383/90, 1996년 8월 7일):** 법원은 부모의 양육권을 박탈하고 입양을 승인하는 조치가 "충분히 건전하고 유력한" 사유에 의해 뒷받침되어야 하며 "최후의 수단"으로 간주되어야 한다고 확립했다.
 

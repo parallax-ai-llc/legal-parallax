@@ -4,7 +4,8 @@ name: "Majorité sexuelle : analyse juridique interjuridictionnelle"
 date: "2026-03-11"
 nationality: "Comparatif"
 occupation: ["Droit pénal", "Droit de la famille", "Droit des droits de l'homme"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG"
+imageCredit: "Council of Europe, <a href=\"https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l'Europe.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\">CC BY 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Age_of_consent"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ La majorité sexuelle -- l'âge minimum auquel une personne est légalement cons
 ### Cadre juridique
 
 Le droit de la majorité sexuelle de la Corée du Sud a connu une réforme transformatrice en 2020, relevant le seuil de 13 à 16 ans -- un changement demandé depuis plus de deux décennies par les défenseurs de la protection de l'enfance, le Comité des droits de l'enfant de l'ONU et les organisations internationales des droits de l'homme.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="Le bâtiment de l’Assemblée nationale à Yeouido, Séoul." loading="lazy" />
+<figcaption>Le bâtiment de l’Assemblée nationale à Yeouido, Séoul.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 305 du Code pénal (형법 제305조 -- 의제강간·의제강제추행) :** Avant 2020, cette disposition criminalisait les rapports sexuels ou les actes sexuels avec une personne de moins de 13 ans, indépendamment du consentement. L'amendement de septembre 2020 a relevé cet âge à 16, ce qui signifie que tout rapport sexuel avec une personne de moins de 16 ans constitue un viol statutaire (의제강간) passible d'un emprisonnement de 3 ans ou plus, et toute atteinte sexuelle sur une personne de moins de 16 ans constitue un attentat à la pudeur statutaire (의제강제추행) passible d'un emprisonnement pouvant aller jusqu'à 10 ans ou d'une amende pouvant aller jusqu'à 50 millions KRW.
 
@@ -94,6 +100,11 @@ Le Sex Offender Registration and Notification Act (SORNA), Titre I de l'Adam Wal
 
 L'Allemagne maintient l'une des majorités sexuelles les plus basses parmi les démocraties occidentales à 14 ans, bien que cette base soit accompagnée d'un système nuancé de protections graduées pour les personnes de 14 à 17 ans.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Le Reichstag à Berlin, siège du Bundestag allemand." loading="lazy" />
+<figcaption>Le Reichstag à Berlin, siège du Bundestag allemand.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Section 176 StGB -- Abus sexuel sur enfant (Sexueller Missbrauch von Kindern) :** Les actes sexuels avec ou devant une personne de moins de 14 ans sont passibles d'un emprisonnement de 1 à 15 ans. Suite à la loi de lutte contre les violences sexualisées contre les enfants de juin 2021 (Gesetz zur Bekämpfung sexualisierter Gewalt gegen Kinder), tous les abus sexuels sur enfants de moins de 14 ans ont été reclassifiés de Vergehen (délit) en Verbrechen (crime) avec une peine minimale obligatoire d'un an.
 
 **Section 174 StGB -- Abus sexuel sur personne confiée (Sexueller Missbrauch von Schutzbefohlenen) :** Les actes sexuels avec une personne de moins de 18 ans qui est confiée à l'auteur pour l'éducation, la formation ou les soins sont passibles d'un emprisonnement de 3 mois à 5 ans. Cette disposition étend effectivement la majorité sexuelle à 18 ans dans les relations impliquant une position de confiance.
@@ -120,6 +131,11 @@ Contrairement à la plupart des pays européens avec des majorités sexuelles de
 ### Convention de Lanzarote (2007)
 
 La Convention du Conseil de l'Europe sur la protection des enfants contre l'exploitation et les abus sexuels (STCE n° 201), ouverte à la signature le 25 octobre 2007 à Lanzarote, Espagne, est le traité international le plus complet traitant de l'exploitation sexuelle des enfants.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="Le Palais des droits de l’homme de la Cour européenne des droits de l’homme à Strasbourg." loading="lazy" />
+<figcaption>Le Palais des droits de l’homme de la Cour européenne des droits de l’homme à Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Article 18 -- Abus sexuel :** Les États parties doivent criminaliser le fait de se livrer à des activités sexuelles avec un enfant qui, selon le droit national pertinent, n'a pas atteint l'âge légal pour les activités sexuelles. L'article 18(2) exige des États qu'ils déterminent l'âge en dessous duquel il est interdit de se livrer à des activités sexuelles avec un enfant. L'article 18(3) dispose, de manière importante, que les dispositions de criminalisation « ne sont pas destinées à régir les activités sexuelles consenties entre mineurs ».
 

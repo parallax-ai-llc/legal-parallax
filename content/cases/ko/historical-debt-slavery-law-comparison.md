@@ -4,7 +4,8 @@ name: "채무 노예제와 노예법: 역사적 법률 비교"
 date: "2026-03-16"
 nationality: "역사"
 occupation: ["법률 역사", "비교법", "노동법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/5/5f/Marshalsea_prison%2C_London%2C_18th_century.jpg"
+imageCredit: "W. P., <a href=\"https://commons.wikimedia.org/wiki/File:Marshalsea_prison,_London,_18th_century.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Debt_bondage"
 lastUpdated: "2026-03-16"
@@ -47,6 +48,11 @@ lastUpdated: "2026-03-16"
 - **아마르기(수메르어, "어머니에게로의 귀환," 즉 자유):** "자유"를 의미하는 단어의 가장 이른 알려진 사용으로, 라가시의 우루카기나의 개혁 칙령(기원전 2350년경)에서 발견된다. 우루카기나는 채무와 관료적 착취에 억눌린 시민을 위해 "자유를 확립하였다"(아마르기)고 선언하였다.
 - **미샤룸 칙령(바빌로니아어, "정의/공평"):** 고바빌로니아 왕들은 주기적으로 소비자 채무(상업적 채무는 아닌)를 취소하고, 채무 노예를 해방하며, 담보로 제공된 재산을 원상 복구하는 미샤룸 칙령을 발포하였다. 암미사두까 칙령(기원전 1646년경)은 가장 잘 보존된 예로, 어떤 범주의 채무가 취소되고 어떤 범주가 취소되지 않는지를 상세히 명시한다. 레이몬드 웨스트브룩 등의 학자들은 이러한 칙령이 자의적 관대함의 행위가 아니라 토지와 노동의 채권자 수중 과도한 집중을 방지하여 국가의 세수 기반과 군사 인력을 보존하기 위해 고안된 체계적 법적 수단이었음을 입증하였다.
 - **성서적 유사점:** 50년마다 히브리 노예의 해방과 양도된 토지의 반환을 규정한 희년(레위기 25)과 7년마다 채무 면제를 규정한 안식년(신명기 15)은 이스라엘의 신학적·사회적 틀에 적응된 메소포타미아 미샤룸 전통의 반영으로 널리 이해되고 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG" alt="빚 때문에 팔려 간 사람을 3년 복역 뒤 풀어 주도록 한 함무라비 법전 비석." loading="lazy" />
+<figcaption>빚 때문에 팔려 간 사람을 3년 복역 뒤 풀어 주도록 한 함무라비 법전 비석.<span class="credit">Mbzt, <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### 이집트의 채무 노예제
 
@@ -204,6 +210,11 @@ lastUpdated: "2026-03-16"
 - **흑사병(1348-1351):** 역병에 의한 대규모 인구 감소는 노동력 부족을 야기하고 농민의 교섭력을 증대시켜 농노제 체계를 근본적으로 교란하였다. 역병 이전 수준으로 임금을 동결하려 시도한 노동자법(1351)은 대체로 시행 불가능하였다.
 - **농민 반란(1381):** 영국 농민 반란은 농노제의 폐지를 요구하였다. 반란은 진압되었으나, 농노제는 경제적 변화, 법적 마모, 면노의 결합에 의해 15~16세기에 걸쳐 점차 쇠퇴하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg" alt="루브르 성 아래에서 씨를 뿌리고 써레질하는 농민들. 『베리 공의 매우 호화로운 기도서』 10월 면(1412–1416년경)." loading="lazy" />
+<figcaption>루브르 성 아래에서 씨를 뿌리고 써레질하는 농민들. 『베리 공의 매우 호화로운 기도서』 10월 면(1412–1416년경).<span class="credit">Limbourg brothers / Barthélemy d'Eyck, <a href="https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 보통법의 기원
 
 ### 영국법에서의 농노제
@@ -266,6 +277,11 @@ lastUpdated: "2026-03-16"
 - **1861년:** 러시아 농노제 폐지(해방 개혁)
 - **1869년:** 채무자법이 영국에서 채무에 의한 감금을 폐지
 - **1894년:** 갑오개혁이 한국의 노비 제도를 공식 폐지
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Liberation_of_the_serfs%2C_1861%2C_Russia%2C_by_F._P._Tolstoy_-_National_Museum_of_Finland_-_DSC04129.JPG/1280px-Liberation_of_the_serfs%2C_1861%2C_Russia%2C_by_F._P._Tolstoy_-_National_Museum_of_Finland_-_DSC04129.JPG" alt="1861년 러시아 농노 해방을 기념한 표도르 톨스토이의 메달(핀란드 국립박물관)." loading="lazy" />
+<figcaption>1861년 러시아 농노 해방을 기념한 표도르 톨스토이의 메달(핀란드 국립박물관).<span class="credit">Fyodor Petrovich Tolstoy, <a href="https://commons.wikimedia.org/wiki/File:Liberation_of_the_serfs,_1861,_Russia,_by_F._P._Tolstoy_-_National_Museum_of_Finland_-_DSC04129.JPG">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ## 참고문헌
 

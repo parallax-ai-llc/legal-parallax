@@ -4,7 +4,8 @@ name: "担保取引：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "商事・金融法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Uniform_Commercial_Code.jpg/1280px-Uniform_Commercial_Code.jpg"
+imageCredit: "Coolcaesar at English Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Uniform_Commercial_Code.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Secured_transaction"
 lastUpdated: "2026-03-16"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 韓国の担保取引法は、2010年の動産・債権等の担保に関する法律（동산·채권 등의 담보에 관한 법률）の制定により根本的な変革を遂げ、同法は2012年6月11日に施行された。同法は既存の民法上の質権および判例で発展した譲渡担保と並行して、近代的な登記ベースの担保権制度を創設した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル瑞草洞の韓国大法院。裁判所は民法と2012年施行の「動産・債権等の担保に関する法律」を適用する。" loading="lazy" />
+<figcaption>ソウル瑞草洞の韓国大法院。裁判所は民法と2012年施行の「動産・債権等の担保に関する法律」を適用する。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **民法上の質権（질권、第329条から第355条）：** 伝統的な占有質権は動産の占有を質権者に引き渡すことを要求する（第330条）。質権者は質物から優先弁済を受ける権利（우선변제권）を有する。質権は占有の剥奪を要求するため、事業用棚卸資産や設備のファイナンスには不実用的であり、非占有担保手段の発展につながった。
 
@@ -62,6 +68,11 @@ lastUpdated: "2026-03-16"
 ### 法的枠組み
 
 UCC第9編は、2001年の改正（その後の2010年の修正を含む）により、調査対象の法域の中で最も包括的な担保取引の枠組みを提供している。同法は取引の形式を問わず、契約による個人財産上の事実上すべての合意に基づく担保権（lien）に「担保権（security interest）」（§ 1-201(b)(35)）という統一的概念を適用する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Uniform_Commercial_Code_confidential_drafts.jpg/1280px-Uniform_Commercial_Code_confidential_drafts.jpg" alt="米国の担保取引を規律する第9編を含む統一商事法典(UCC)の非公開草案。" loading="lazy" />
+<figcaption>米国の担保取引を規律する第9編を含む統一商事法典(UCC)の非公開草案。<span class="credit">Coolcaesar at en.wikipedia, <a href="https://commons.wikimedia.org/wiki/File:Uniform_Commercial_Code_confidential_drafts.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **適用範囲（§ 9-109）：** 第9編は、その形式を問わず、契約により個人財産または付合物に担保権を設定するあらゆる取引に適用される。これには口座、動産証券、支払無体財産、約束手形の売買、農業質権、委託販売、および実質的に担保権であるリース取引が含まれる。
 
@@ -101,6 +112,11 @@ UCC第9編は、2001年の改正（その後の2010年の修正を含む）に�
 ### 法的枠組み
 
 ドイツには統一的な担保取引法がない。動産の担保権は、設定、対抗要件の具備、および優先順位に関してそれぞれ異なる規則を有する複数の法的手段を通じて設定される。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="カールスルーエのドイツ連邦通常裁判所(BGH)。BGBの条文にない非占有担保である譲渡担保(Sicherungsübereignung)は同裁判所の判例で発展した。" loading="lazy" />
+<figcaption>カールスルーエのドイツ連邦通常裁判所(BGH)。BGBの条文にない非占有担保である譲渡担保(Sicherungsübereignung)は同裁判所の判例で発展した。<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Pfandrecht（占有質権、BGB第1204条から第1259条）：** Pfandrechtは動産に関する唯一の法定担保権である。質権設定者と質権者の間の合意、物の質権者への引渡し（第1205条）、および被担保債権の存在（Akzessorietät――付従性）を要求する。Pfandrechtは占有の剥奪を要求するため、大多数の商業的ファイナンスには不実用的であり、実務上はSicherungsübereignungにほぼ取って代わられている。
 

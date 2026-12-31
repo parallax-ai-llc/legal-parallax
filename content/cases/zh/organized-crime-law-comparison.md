@@ -4,7 +4,8 @@ name: "有组织犯罪：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "有组织犯罪", "RICO"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/5/57/Mafioso_Joseph_Valachi_%28cropped%29.jpg"
+imageCredit: "Warren K. Leffler, <a href=\"https://commons.wikimedia.org/wiki/File:Mafioso_Joseph_Valachi_(cropped).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Organized_crime"
 lastUpdated: "2026-03-11"
@@ -65,6 +66,11 @@ lastUpdated: "2026-03-11"
 
 韩国法院历来对有组织犯罪采取严格立场。最高法院司法研究和培训所强调了兼顾犯罪团伙所构成的组织性威胁和被告个人责任的比例量刑的必要性。宪法法院已驳回了基于比例原则（비례의 원칙）和无罪推定对《暴力行为法》加重刑罚条款的违宪挑战。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="首尔的韩国大法院大楼" loading="lazy" />
+<figcaption>首尔的韩国大法院。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## 美国
 
 ### 法律框架
@@ -87,6 +93,11 @@ RICO的定义结构是其运作的基础：
 | RICO违法（前提犯罪可判无期） | Section 1963(a) | 无期徒刑 |
 | 刑事没收 | Section 1963(a) | 强制没收全部RICO收益和利益 |
 | 密谋违反RICO | Section 1962(d) | 与RICO实体犯罪相同的刑罚 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b6/John_Gotti_FBI_booking_%28cropped%29_2.jpg" alt="FBI拍摄的约翰·高蒂登记照" loading="lazy" />
+<figcaption>1992年依RICO法被定罪并判处终身监禁的甘比诺家族首领约翰·高蒂。<span class="credit">FBI New York, <a href="https://commons.wikimedia.org/wiki/File:John_Gotti_FBI_booking_(cropped)_2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 民事RICO（18 U.S.C. Section 1964）
 
@@ -148,6 +159,11 @@ RICO的定义结构是其运作的基础：
 - **BGH，2023年6月1日（3 StR 414/22）：** 法院维持了对参与哈瓦拉银行网络的被告的定罪，该网络将总计超过3.56亿欧元的资产从德国转移至土耳其。法院确认该团体构成第129条第2款下的犯罪组织，符合具有主导性共同利益且设计为持续存在的有组织团体的要求。
 - **BGH，2023年6月28日（3 StR 4003/20）：** 法院裁定在纯在线通信情况下也可满足第129条的法律要求，显著扩展了该条款对数字时代犯罪网络的适用性——这些网络无需面对面会议或传统等级结构即可运作。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="卡尔斯鲁厄的德国联邦最高法院(BGH)大楼" loading="lazy" />
+<figcaption>卡尔斯鲁厄的联邦最高法院(Bundesgerichtshof)。<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 第129b条——外国犯罪和恐怖主义结社
 
 第129b条将第129条和第129a条下的刑事责任扩展至总部在德国境外的组织。根据第129b条的起诉须经联邦司法部授权，确保在将德国刑事管辖权扩展至外国实体之前设有政治-法律关卡。该条款已广泛用于涉及外国恐怖组织的起诉，包括涉及伊斯兰国和PKK的案件。
@@ -197,12 +213,22 @@ Europol于2025年3月18日发布的《2025年欧盟严重和有组织犯罪威�
 - 在线威胁——包括网络攻击、欺诈计划和儿童性剥削——已达到前所未有的规模。
 - 物理威胁在毒品贩运、偷运移民、武器贩运和废物犯罪方面持续存在。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg/1280px-Europol_building%2C_The_Hague%2C_the_Netherlands_-_931.jpg" alt="海牙的欧洲刑警组织总部" loading="lazy" />
+<figcaption>发布欧盟严重与有组织犯罪威胁评估(EU-SOCTA)的海牙欧洲刑警组织总部。<span class="credit">OSeveno, <a href="https://commons.wikimedia.org/wiki/File:Europol_building,_The_Hague,_the_Netherlands_-_931.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Europol和Eurojust
 
 欧盟打击有组织犯罪的运作框架依赖两个关键机构：
 
 - **Europol**（欧盟执法合作局）：提供情报分析，协调跨境行动，维护Europol信息系统。Europol不拥有独立的逮捕或侦查权力，但通过联合调查团队（JIT）和分析支持协助成员国执法。
 - **Eurojust**（欧盟刑事司法合作局）：促进成员国在跨境有组织犯罪案件中的司法合作，协助司法互助请求，协调平行起诉。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Eurojust-building-2017.jpg" alt="海牙的欧洲司法合作组织大楼" loading="lazy" />
+<figcaption>协调欧盟成员国跨境起诉的海牙欧洲司法合作组织(Eurojust)大楼。<span class="credit">Eurojust, <a href="https://commons.wikimedia.org/wiki/File:Eurojust-building-2017.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ### 欧洲人权法院判例法
 
@@ -215,6 +241,11 @@ Europol于2025年3月18日发布的《2025年欧盟严重和有组织犯罪威�
 **第11条——结社自由：** 虽然第11条保护结社自由权，但允许"依法规定且在民主社会中为预防混乱或犯罪所必需"的限制。法院已维持了对被认定为犯罪组织的协会的解散，前提是干预是相称的且受到司法审查。
 
 **第1议定书第1条——财产保护：** 资产没收措施必须符合比例原则。法院审查了有组织犯罪案件中的没收令是否在打击犯罪的公共利益与个人和平享有财产的权利之间取得了公正平衡。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG/1280px-European_Court_of_Human_Rights%2C_courtroom%2C_2014_%28cropped%29.JPG" alt="欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院的审判庭。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

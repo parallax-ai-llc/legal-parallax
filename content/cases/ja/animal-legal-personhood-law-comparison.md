@@ -4,7 +4,8 @@ name: "動物の法人格：各法域間の法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["動物法", "憲法", "環境法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Bronx_Zoo_Elephant_1400.jpg/1280px-Bronx_Zoo_Elephant_1400.jpg"
+imageCredit: "Anthony22 at en.wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Bronx_Zoo_Elephant_1400.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Animal_rights"
 lastUpdated: "2026-03-11"
@@ -61,6 +62,11 @@ lastUpdated: "2026-03-11"
 
 ドイツは四法域の中で動物保護において最も重要な法的前進を達成しており、憲法上の保護と動物は物ではないとの法定宣言を含む。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Reichstag_Plenarsaal_des_Bundestags.jpg/1280px-Reichstag_Plenarsaal_des_Bundestags.jpg" alt="国会議事堂（ライヒスターク）内のドイツ連邦議会本会議場。" loading="lazy" />
+<figcaption>国会議事堂（ライヒスターク）内のドイツ連邦議会本会議場。<span class="credit">Andreas Praefcke, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_Plenarsaal_des_Bundestags.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **基本法第20a条：** 2002年に改正。ドイツは動物保護を憲法に組み込んだ最初のEU諸国となった。この規定は主観的権利ではなく客観的国家目標（Staatszielbestimmung）を創出している。
 
 **BGB第90a条：** 1990年の動物保護改善法により挿入：「動物は物ではない。動物は特別法により保護される。特別の定めがない限り、物に関する規定が準用される。」象徴的意義を有するが実際的効果は限定的であり、特別法の不在においては動物は引き続き財産法規則に服する。
@@ -72,6 +78,11 @@ lastUpdated: "2026-03-11"
 ### TFEU第13条
 
 リスボン条約（2007年、2009年発効）により導入されたTFEU第13条は動物の感覚をEU一次法の問題として認識しているが、動物に権利を付与するのではなく横断的要件として機能する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="ストラスブールの欧州議会本会議場。" loading="lazy" />
+<figcaption>ストラスブールの欧州議会本会議場。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### EU動物福祉法制
 

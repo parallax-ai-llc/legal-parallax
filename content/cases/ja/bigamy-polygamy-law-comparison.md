@@ -4,7 +4,8 @@ name: "重婚及び一夫多妻制：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較法"
 occupation: ["刑法", "家族法", "信教の自由"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Group_of_polygamists_in_the_Utah_Penitentiary_LCCN2002709525.jpg/1280px-Group_of_polygamists_in_the_Utah_Penitentiary_LCCN2002709525.jpg"
+imageCredit: "Library of Congress, <a href=\"https://commons.wikimedia.org/wiki/File:Group_of_polygamists_in_the_Utah_Penitentiary_LCCN2002709525.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Bigamy"
 lastUpdated: "2026-03-11"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-11"
 
 **憲法裁判所決定2009헌바17（2015年2月26日）：** 画期的な7対2の決定において、憲法裁判所は第241条に基づく姦通（간통죄）の犯罪化を違憲と判断し、性的自己決定権及びプライバシーの権利を侵害するとした。裁判所は、特に男女平等及び社会的態度の変化を考慮すると、刑事罰は現代社会における婚姻上の貞節を保護するための不均衡な手段であると判断した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="ソウルの韓国憲法裁判所庁舎" loading="lazy" />
+<figcaption>ソウル鍾路区の韓国憲法裁判所。法律が憲法に適合するかを審査する。<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 **重婚への影響：** 裁判所の決定は重婚禁止を明確に維持し、一夫一婦制婚姻の制度を保護する国家の利益（刑事制裁を正当化する）と、婚姻内の性的貞節を強制する国家の利益（正当化しない）とを区別した。
 
 ### 歴史的文脈
@@ -63,6 +69,11 @@ lastUpdated: "2026-03-11"
 全50州が重婚を犯罪化しているが、罰則及び執行は大きく異なる：
 
 **Reynolds v. United States, 98 U.S. 145 (1878)：** 最高裁の基礎的な一夫多妻制判決は、末日聖徒イエス・キリスト教会の会員であったジョージ・レイノルズによる信教の自由条項の異議申立てに対し、1862年の連邦重婚禁止法（Morrill Act）を合憲と判示した。ウェイト首席裁判官の判決は「信仰と行為」の区別を確立した：「法律は行為の統治のために制定されるものであり、単なる宗教上の信仰及び意見に干渉することはできないが、行為には干渉しうる。」
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/38/George_Reynolds_%28LDS%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" alt="ジョージ・レイノルズの肖像" loading="lazy" />
+<figcaption>ブリガム・ヤングの秘書だったジョージ・レイノルズ。最高裁はReynolds v. United States（1878年）で信教の自由の抗弁を退け、重婚の有罪を維持した。<span class="credit">Young Men's Mutual Improvement Association, <a href="https://commons.wikimedia.org/wiki/File:George_Reynolds_(LDS).JPG">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 現代の動向
 
@@ -127,6 +138,11 @@ lastUpdated: "2026-03-11"
 ### 欧州人権裁判所
 
 **Article 12 -- 婚姻の権利：** 「婚姻適齢の男女は、この権利の行使を規律する国内法に従い、婚姻しかつ家庭を設ける権利を有する。」「国内法に従い」という文言は、婚姻の定義において各国に広い評価の余地を付与する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="ストラスブールの欧州人権裁判所" loading="lazy" />
+<figcaption>欧州人権裁判所が置かれるストラスブールの人権ビル。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Bibi v. United Kingdom（Application No. 19628/92、1992年6月29日欧州人権委員会決定）：** 欧州人権委員会は、一夫多妻制の禁止はArticle 12またはArticle 8に違反しないと判示した。婚姻の権利は、国内法が禁止している場合に一夫多妻婚を締結する権利を含まないからである。
 

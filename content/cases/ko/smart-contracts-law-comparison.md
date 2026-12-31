@@ -4,7 +4,8 @@ name: "스마트 계약의 법적 집행력: 비교법적 분석"
 date: "2026-03-16"
 nationality: "글로벌"
 occupation: ["법적 분석", "비교법", "계약법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Vitalik_Buterin_TechCrunch_London_2015_%283%C3%974_cropped%29.jpg/1280px-Vitalik_Buterin_TechCrunch_London_2015_%283%C3%974_cropped%29.jpg"
+imageCredit: "John Phillips, <a href=\"https://commons.wikimedia.org/wiki/File:Vitalik_Buterin_TechCrunch_London_2015_(3%C3%974_cropped).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Smart_contract"
 lastUpdated: "2026-03-16"
@@ -90,6 +91,11 @@ lastUpdated: "2026-03-16"
 - **CFTC v. Ooki DAO (N.D. Cal. 2022):** CFTC는 스마트 계약을 통해 불법 거래 플랫폼을 운영한 Ooki DAO에 대해 궐석판결을 받아, 탈중앙화된 거버넌스 구조와 관계없이 DeFi 프로토콜에 규제 의무가 적용된다는 것을 확립하였다.
 - **Commodity Futures Trading Commission v. Eisenberg (S.D.N.Y. 2023):** CFTC는 DeFi 스마트 계약(Mango Markets)의 악용을 통한 시장조작 혐의로 Avraham Eisenberg를 기소하여, 유리한 스마트 계약 실행을 유발하기 위해 가격 오라클 입력을 조작하는 행위가 Commodity Exchange Act에 따른 시장조작에 해당한다는 것을 확립하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Christoph_Jentzsch.jpg/1280px-Christoph_Jentzsch.jpg" alt="The DAO를 만든 크리스토프 옌치. SEC의 2017년 DAO 보고서는 그 토큰을 증권으로 보았다." loading="lazy" />
+<figcaption>The DAO를 만든 크리스토프 옌치. SEC의 2017년 DAO 보고서는 그 토큰을 증권으로 보았다.<span class="credit">Michael Foertsch, <a href="https://commons.wikimedia.org/wiki/File:Christoph_Jentzsch.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 독일
 
 ### 법적 체계
@@ -130,6 +136,11 @@ lastUpdated: "2026-03-16"
 - **베를린 고등법원(KG Berlin) -- DAO 거버넌스와 조합 (2024):** 베를린 항소법원은 독일 거주자가 참여하는 DAO가 BGB § 705에 따른 민법상 조합(Gesellschaft bürgerlichen Rechts, GbR)에 해당하며, 조합원이 DAO 채무에 대해 연대 책임을 진다고 판시하였다. 법원은 스마트 계약 기반 거버넌스가 조합 분류를 배제한다는 주장을 기각하였다.
 - **BaFin의 DeFi 프로토콜 지침 (2024):** BaFin은 특정 DeFi 스마트 계약을 KWG에 따른 허가가 필요한 금융서비스로 분류하는 행정지침을 발표하였으며, 대출 프로토콜(잠재적으로 은행업무에 해당, § 1(1) No. 2 KWG) 및 탈중앙화 거래소(잠재적으로 금융서비스에 해당, § 1(1a) KWG)에 초점을 맞추었다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg" alt="독일에서 암호자산 서비스를 감독하는 연방금융감독청(BaFin)." loading="lazy" />
+<figcaption>독일에서 암호자산 서비스를 감독하는 연방금융감독청(BaFin).<span class="credit">Thomas Wolf (Der Wolf im Wald), <a href="https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU 체계
 
 ### 협약 조항
@@ -162,6 +173,11 @@ lastUpdated: "2026-03-16"
 - **CJEU, 병합 사건 C-274/99 및 C-96/00, Connolly v. Commission (2001):** 스마트 계약 사건은 아니지만, 전자적 통신의 해석에 관한 CJEU의 원칙은 스마트 계약 해석에 관련되며, 당사자의 의사소통 의도가 전자적 통신의 문언(또는 코드)과 함께 고려되어야 한다는 것을 확립하였다.
 - **유럽법연구소(ELI) 스마트 계약 원칙 (2023):** 구속력은 없으나 ELI의 모범 규칙은 스마트 계약과 유럽 사법의 상호작용에 관한 영향력 있는 지침을 제공하며, 코드 상호작용을 통한 계약의 성립, 스마트 계약 조건의 해석, 코딩 오류에 대한 구제수단, 소비자보호 규칙의 적용 가능성을 다룬다.
 - **유럽위원회 금융혁신 규제장벽 전문가그룹(ROFIEG, 2019):** 스마트 계약이 기록보관, 공시 및 투자자 보호 요건을 포함하여 규제 금융서비스상의 계약 법적 요건을 충족할 수 있도록 EU법을 명확히 할 것을 권고하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="2023년 암호자산시장규정(MiCA)을 채택한 스트라스부르의 유럽의회 본회의장." loading="lazy" />
+<figcaption>2023년 암호자산시장규정(MiCA)을 채택한 스트라스부르의 유럽의회 본회의장.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 비교분석
 

@@ -4,7 +4,8 @@ name: "众筹监管：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较研究"
 occupation: ["银行法", "证券法", "金融监管"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/U.S._Securities_and_Exchange_Commission_headquarters.JPG/1280px-U.S._Securities_and_Exchange_Commission_headquarters.JPG"
+imageCredit: "AgnosticPreachersKid, <a href=\"https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Crowdfunding"
 lastUpdated: "2026-03-11"
@@ -111,6 +112,11 @@ lastUpdated: "2026-03-11"
 
 德国的众筹监管经历了从国家框架到欧盟统一制度的重大转变。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg" alt="波恩的联邦金融监管局（BaFin）大楼" loading="lazy" />
+<figcaption>自ECSPR过渡期于2023年11月10日结束以来，BaFin依据欧盟框架为德国众筹服务提供者颁发许可。<span class="credit">Thomas Wolf ( Der Wolf im Wald ), <a href="https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 **ECSPR之前的框架（2015-2023年）：** 2015年《小额投资者保护法》（Kleinanlegerschutzgesetz）修订了《资产投资法》（VermAnlG），创建了众筹特定框架。主要规定包括：
 - 发行不超过600万欧元的招股说明书豁免（VermAnlG § 2a）
 - 每次发行个人投资上限10,000欧元
@@ -144,6 +150,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲众筹服务提供商条例（ECSPR）
 
 2020年10月7日欧洲议会和欧盟理事会的条例（EU）2020/1503为欧盟各国的众筹服务提供商建立了统一框架：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="斯特拉斯堡欧洲议会全会厅" loading="lazy" />
+<figcaption>欧洲议会和理事会于2020年10月7日通过了ECSPR，即第(EU) 2020/1503号条例。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **范围：** ECSPR涵盖借贷型众筹（点对点借贷）和投资型众筹（股权和债务证券）。奖励型和捐赠型众筹不在其范围之内。
 

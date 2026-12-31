@@ -4,7 +4,8 @@ name: "프라이버시권: 글로벌 남반구 법적 비교"
 date: "2026-03-17"
 nationality: "글로벌 남반구"
 occupation: ["법적 분석", "비교법", "데이터 보호"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Surveillance_camera_at_Tiananmen_Square%2C_2009.jpg"
+imageCredit: "Andrey Belenko, <a href=\"https://commons.wikimedia.org/wiki/File:Surveillance_camera_at_Tiananmen_Square,_2009.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_privacy"
 lastUpdated: "2026-03-17"
@@ -57,11 +58,21 @@ lastUpdated: "2026-03-17"
 
 Justice K.S. Puttaswamy (Retd.) v. Union of India ((2017) 10 SCC 1)는 글로벌 남반구 판례법에서 가장 중대한 프라이버시 결정으로 평가된다. 대법원 9인 재판부는 만장일치로 프라이버시권이 주로 제21조(생명권과 인신의 자유) 및 제19조(언론과 표현의 자유)에 따른 헌법적으로 보호되는 기본권이라고 판시하였다. 이 결정은 인도 헌법이 프라이버시권을 보호하지 않는다고 판시한 M.P. Sharma v. Satish Chandra (1954)와 Kharak Singh v. State of UP (1963)를 번복하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Supreme_Court_of_India_-_Central_Wing.jpg" alt="푸타스와미 판결(2017)에서 프라이버시를 기본권으로 인정한 인도 대법원." loading="lazy" />
+<figcaption>푸타스와미 판결(2017)에서 프라이버시를 기본권으로 인정한 인도 대법원.<span class="credit">en:User:MohitSingh, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_-_Central_Wing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 D.Y. Chandrachud 대법관의 주도적 의견은 프라이버시를 세 영역으로 구분하였다: 친밀한 영역(가장 높은 보호를 요구하는 가장 내밀한 핵심), 사적 영역(가족, 혼인, 출산, 가정), 공적 영역(공공 공간에서의 프라이버시, 정보적 프라이버시). 재판소는 프라이버시에 대한 국가 침해가 세 부분 기준을 충족해야 한다고 확립하였다: 적법성(법률에 의한 규정), 정당한 목적(적절한 국가 목적), 비례성(적합하고 필요하며 균형적).
 
 ### Aadhaar: 세계 최대의 생체인식 시스템
 
 Aadhaar 시스템은 2016년 Aadhaar(보조금, 급여 및 서비스의 표적 전달) 법에 의해 설립된 인도 고유신원기관(UIDAI)이 관리하며, 13억 9천만 명 이상이 등록되어 세계 최대의 생체인식 신원 시스템이다. 각 주민은 생체인식 데이터(지문, 홍채 스캔, 안면 사진)와 인구통계 정보에 연결된 고유한 12자리 식별 번호를 받는다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/AADHAAR_SEVA_KENDRA.jpg/1280px-AADHAAR_SEVA_KENDRA.jpg" alt="아다르 등록 센터(Aadhaar Seva Kendra)." loading="lazy" />
+<figcaption>아다르 등록 센터(Aadhaar Seva Kendra).<span class="credit">Suyash.dwivedi, <a href="https://commons.wikimedia.org/wiki/File:AADHAAR_SEVA_KENDRA.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Justice K.S. Puttaswamy (Retd.) v. Union of India ((2019) 1 SCC 1) ("Aadhaar 판결")에서 5인 재판부는 4대 1의 다수로 Aadhaar 법의 합헌성을 인정하였다. 다수의견은 Aadhaar가 보조금 및 급여 배분에서의 누수를 방지하는 정당한 목적에 기여하며 아키텍처에 적절한 데이터 보호 보장이 포함되어 있다고 판단하였다. 그러나 재판소는 민간 주체의 Aadhaar 사용을 통한 신원 확인을 허용한 제57조와 사법적 감독 없이 국가 안보를 위한 신원 정보 공개를 허용한 제33조 제2항을 위헌으로 판결하였다. D.Y. Chandrachud 대법관의 반대의견은 Aadhaar 체계 전체가 비례성 원칙을 위반하고 "감시 국가"를 초래한다고 주장하였다.
 

@@ -4,7 +4,8 @@ name: "형평법: 역사적 비교 법률 분석"
 date: "2026-03-16"
 nationality: "역사적"
 occupation: ["법제사", "비교법", "법철학"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Westminster_Hall_interior.jpg/1280px-Westminster_Hall_interior.jpg"
+imageCredit: "Tristan Surtel, <a href=\"https://commons.wikimedia.org/wiki/File:Westminster_Hall_interior.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Equity_(law)"
 lastUpdated: "2026-03-16"
@@ -29,6 +30,11 @@ lastUpdated: "2026-03-16"
 ### 아리스토텔레스의 에피에이케이아
 
 *니코마코스 윤리학*(V.10, 1137a31-1138a3)에서의 아리스토텔레스의 형평(에피에이케이아, ἐπιείκεια) 논의는 이 주제에 관한 기초적 철학 문헌으로 남아 있다. 아리스토텔레스는 형평이 정의에 반하는 것이 아니라 정의의 한 형태 -- 실로 더 우월한 형태라고 주장하였다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Aristotle_Altemps_Inv8575.jpg/1280px-Aristotle_Altemps_Inv8575.jpg" alt="리시포스 원작을 모각한 아리스토텔레스 흉상의 로마 시대 사본(로마 알템프스 궁)." loading="lazy" />
+<figcaption>리시포스 원작을 모각한 아리스토텔레스 흉상의 로마 시대 사본(로마 알템프스 궁).<span class="credit">After Lysippos, <a href="https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 "문제를 야기하는 것은 형평이 정의로우면서도 법률적 정의가 아니라 법률적 정의의 교정이라는 점이다. 그 이유는 모든 법이 보편적이지만, 일부 사안에 대해서는 정확한 보편적 진술을 할 수 없기 때문이다... 따라서 법이 보편적으로 규정하고 그 보편적 진술에 포함되지 않는 사건이 발생하면, 입법자가 과도한 단순화로 인해 미비한 부분을 교정하는 것이 -- 입법자 자신이 현존했다면 말했을 것, 알았다면 법률에 넣었을 것을 말하는 것이 -- 올바르다."
 
@@ -55,6 +61,11 @@ lastUpdated: "2026-03-16"
 
 유스티니아누스 황제(재위 527~565)는 *Corpus Iuris Civilis*(533년)에서 시민법과 법무관법을 사실상 통합된 법체계로 합쳤다. *학설휘찬(Digest)*은 엄격한 법과 형평적 혁신을 모두 단일 편찬물에 보존하였으며, *법학제요(Institutes)*는 이를 통합된 체계로 제시하였다. 유스티니아누스는 자신의 법이 항상 가장 형평적인 방식(aequissima interpretatio)으로 해석되어야 한다고 선언하여, 아이퀴타스를 별도의 법리 체계가 아닌 법해석의 일반 원칙으로 확립하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg/1280px-Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg" alt="라벤나 산비탈레 성당 모자이크 속 유스티니아누스 1세 황제." loading="lazy" />
+<figcaption>라벤나 산비탈레 성당 모자이크 속 유스티니아누스 1세 황제.<span class="credit">Petar Milošević, <a href="https://commons.wikimedia.org/wiki/File:Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_(Ravenna).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## 동아시아 법사상
 
 ### 유교의 정(情)과 사법 재량
@@ -76,6 +87,11 @@ lastUpdated: "2026-03-16"
 ### 포공(包公) 전통
 
 전설적인 포공(包拯, 포증, 999~1062)은 민간 영웅으로 격상된 역사적 송나라 관리로, 형평적 정의에 대한 중국적 이상을 구현한다. "포공" 문학 전통은 권력자의 기만을 꿰뚫고 약자와 빈자에게 황실 친족을 상대로도 정의를 실현하는 청렴한 판관을 묘사한다. 이 전통은 형평에 대한 깊은 문화적 헌신 -- 공정한 재판이 단순한 규칙의 기계적 적용이 아니라 권력과 취약성의 현실에 대한 주의를 요구한다는 신념 -- 을 반영한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Portrait_of_Bao_Zheng_%28998-1061%29.jpg/1280px-Portrait_of_Bao_Zheng_%28998-1061%29.jpg" alt="송나라 관리 포청천(포증)의 전통 초상화." loading="lazy" />
+<figcaption>송나라 관리 포청천(포증)의 전통 초상화.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Bao_Zheng_(998-1061).jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
 
 ## 이슬람 법학
 
@@ -121,6 +137,11 @@ lastUpdated: "2026-03-16"
 
 법제사에서 형평의 가장 정교한 제도적 표현인 잉글랜드 대법관법원(Court of Chancery)은 14세기와 15세기에 등장하였다. 대법관은 초기에는 고위 성직자, 이후에는 저명한 법률가로서 "국왕의 양심의 수호자"로 행동하며, 보통법 법원에서 적절한 정의를 얻을 수 없는 신민의 청원을 수리하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/06/Thomas_Egerton%2C_1st_Viscount_Brackley.jpg" alt="옥스퍼드 백작 사건 당시 대법관이었던 엘즈미어 경 토머스 에저턴." loading="lazy" />
+<figcaption>옥스퍼드 백작 사건 당시 대법관이었던 엘즈미어 경 토머스 에저턴.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Thomas_Egerton,_1st_Viscount_Brackley.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 대법관의 관할권은 여러 범주에 걸쳐 성장하였다:
 
 - **용익권(Uses)과 신탁(Trusts)**: 대법관은 "용익권" -- 토지가 한 사람(수탁자, feoffee to uses)에게 다른 사람(수익자, cestui que use)의 이익을 위해 양도되는 현대 신탁의 전신 -- 을 집행하였다. 엄격한 법적 권원을 적용하는 보통법 법원은 수탁자만을 인정하였으나, 양심을 적용하는 대법관은 수탁자가 수익자를 위해 토지를 보유하도록 강제하였다.
@@ -131,6 +152,11 @@ lastUpdated: "2026-03-16"
 ### 옥스퍼드 백작 사건(Earl of Oxford's Case, 1615)
 
 법과 형평의 관계는 *옥스퍼드 백작 사건*(1615)에서 헌법적 위기에 도달하였으며, 대법관법원과 왕좌법원(King's Bench)이 직접 모순되는 명령을 발하였다. 엘즈미어 대법관은 코크(Coke) 수석재판관의 법원에서 획득한 판결의 집행을 금지하는 금지명령을 발하였다. 프랜시스 베이컨의 자문을 받은 제임스 1세는 대법관 편을 들어, 법과 형평이 충돌하면 형평이 우선한다는 원칙을 확립하였다. 이 원칙은 이후 1873~1875년 사법조직법에서 성문화되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Edward_coke.jpg" alt="1615년 형평법원에 맞선 왕좌법원장 에드워드 코크 경." loading="lazy" />
+<figcaption>1615년 형평법원에 맞선 왕좌법원장 에드워드 코크 경.<span class="credit">attributed to Thomas Athow, after Unknown artist, after Cornelius Johnson, <a href="https://commons.wikimedia.org/wiki/File:Edward_coke.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 체계화와 형평의 "경직화"
 

@@ -4,7 +4,8 @@ name: "Shareholder Rights: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Corporate Law", "Securities Regulation", "Investor Protection"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/New_York_Stock_Exchange_Broad_Street_facade%2C_20231002_1720_1842.jpg/1280px-New_York_Stock_Exchange_Broad_Street_facade%2C_20231002_1720_1842.jpg"
+imageCredit: "Jakub Hałun, <a href=\"https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Broad_Street_facade,_20231002_1720_1842.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Shareholder"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ Shareholder rights -- the bundle of legal entitlements held by equity owners in 
 
 South Korea has progressively strengthened minority shareholder rights, driven largely by the need to counterbalance chaebol controlling shareholder power.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/1280px-Korea_exchange.JPG" alt="The Korea Exchange in Seoul; shareholder rights in listed companies are governed by the Commercial Act and the Capital Markets Act." loading="lazy" />
+<figcaption>The Korea Exchange in Seoul; shareholder rights in listed companies are governed by the Commercial Act and the Capital Markets Act.<span class="credit">hyolee2, <a href="https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Derivative Suits (주주대표소송)
 
 The Commercial Code Article 403 permits shareholders holding 0.01% or more of outstanding shares for at least six months to bring derivative suits on behalf of the corporation against directors who have breached their duties. This threshold is among the lowest globally, reflecting Korea's policy priority of enabling minority shareholder enforcement.
@@ -57,6 +63,11 @@ Shareholders who oppose certain fundamental transactions -- including mergers (A
 ### Legal Framework
 
 American shareholder rights are governed by state corporate law and federal securities regulation, with Delaware law serving as the de facto national standard.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Leonard_L._Williams_Justice_Center.jpg/1280px-Leonard_L._Williams_Justice_Center.jpg" alt="The Leonard L. Williams Justice Center in Wilmington, home of the Delaware Court of Chancery, the leading U.S. corporate law court." loading="lazy" />
+<figcaption>The Leonard L. Williams Justice Center in Wilmington, home of the Delaware Court of Chancery, the leading U.S. corporate law court.<span class="credit">Farragutful, <a href="https://commons.wikimedia.org/wiki/File:Leonard_L._Williams_Justice_Center.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Derivative Litigation
 
@@ -84,6 +95,11 @@ The Securities Exchange Act Section 10(b) and SEC Rule 10b-5 provide a private r
 
 German shareholder rights reflect a balance between shareholder protection and the institutional stability of the two-tier board structure.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe. Its company-law senate decides shareholder challenges to resolutions of the general meeting under the AktG." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe. Its company-law senate decides shareholder challenges to resolutions of the general meeting under the AktG.<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Shareholder Meeting Rights
 
 German shareholders exercise their rights primarily at the annual general meeting (Hauptversammlung). The AktG grants extensive meeting rights:
@@ -109,6 +125,11 @@ Section 127a AktG provides an electronic shareholder forum where shareholders ca
 ### ECHR Protection of Shareholder Rights
 
 The ECHR has recognized shareholder rights as property rights protected under Article 1 of Protocol No. 1.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="The Berlaymont building in Brussels, seat of the European Commission, which proposed the Shareholder Rights Directives." loading="lazy" />
+<figcaption>The Berlaymont building in Brussels, seat of the European Commission, which proposed the Shareholder Rights Directives.<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Sovtransavto Holding v. Ukraine (Application No. 48553/99, Judgment of July 25, 2002):** The Court found a violation of Article 1, Protocol 1 where Ukrainian authorities interfered with the applicant's shareholding through irregular registration of share transfers. The decision established that shares constitute "possessions" within the meaning of the Convention.
 

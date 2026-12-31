@@ -4,7 +4,8 @@ name: "반부패 기관: 글로벌 사우스 비교법적 분석"
 date: "2026-03-17"
 nationality: "글로벌 사우스"
 occupation: ["법률 분석", "비교법", "반부패법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Komisi_Pemberantasan_Korupsi_-_panoramio.jpg/1280px-Komisi_Pemberantasan_Korupsi_-_panoramio.jpg"
+imageCredit: "musnahterinjak, <a href=\"https://commons.wikimedia.org/wiki/File:Komisi_Pemberantasan_Korupsi_-_panoramio.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Anti-corruption"
 lastUpdated: "2026-03-17"
@@ -30,6 +31,11 @@ lastUpdated: "2026-03-17"
 
 **중앙기율검사위원회(CCDI, 中央纪律检查委员会):** 당헌에 설립된 CCDI는 약 9,900만 명(2024년 기준)의 당원에 대한 감찰 권한을 행사한다. CCDI 서기는 정치국 상무위원(현재 이시(李希), 2022년 이후)으로, 반부패 정책이 최고 수준의 정치적 권위에서 수립됨을 보장한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Central_Commission_for_Discipline_Inspection_%2820230415142907%29.jpg/1280px-Central_Commission_for_Discipline_Inspection_%2820230415142907%29.jpg" alt="베이징의 중앙기율검사위원회·국가감찰위원회 청사." loading="lazy" />
+<figcaption>베이징의 중앙기율검사위원회·국가감찰위원회 청사.<span class="credit">N509FZ, <a href="https://commons.wikimedia.org/wiki/File:Central_Commission_for_Discipline_Inspection_(20230415142907).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **국가감찰위원회(NSC, 国家监察委员会):** 2018년 헌법 개정에 의해 국무원, 최고인민법원, 최고인민검찰원과 동등한 국가기관으로 설립되어, 당원뿐 아니라 공권력을 행사하는 모든 자(약 9천만 명)에 대한 감찰 권한을 행사한다.
 
 **감찰법(监察法, 2018):** 제22조에 따라 감찰위원회는 조사를 위해 피의자를 유치(留置, liuzhi)할 수 있으며, 초기 3개월에서 6개월로 연장 가능하다. 유치는 법외적 쌍규(双规) 제도를 대체하여 구금을 법적 체계 내로 편입하였으나, 변호인 접근과 구금 조건에 대한 우려가 지속된다.
@@ -54,6 +60,11 @@ lastUpdated: "2026-03-17"
 
 **Glenister 판례:** *Glenister v. President of the Republic of South Africa* (Glenister II), 2011 (3) SA 347 (CC)에서 헌법재판소는 헌법이 유엔반부패협약 및 AU 부패방지·퇴치 협약에 따른 국제적 의무와 함께 독립적 반부패 기관의 존재를 요구한다고 판시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Zondo_Commission_2019.png/1280px-Zondo_Commission_2019.png" alt="2019년 국가 포획(State Capture) 사법조사위원회를 주재하는 레이먼드 존도 부대법원장." loading="lazy" />
+<figcaption>2019년 국가 포획(State Capture) 사법조사위원회를 주재하는 레이먼드 존도 부대법원장.<span class="credit">eNCA (eNews Channel Africa), <a href="https://commons.wikimedia.org/wiki/File:Zondo_Commission_2019.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Zondo 위원회 (2018-2022):** Raymond Zondo 대법원 부원장(이후 대법원장)이 위원장을 맡아 430일간 300명 이상의 증인으로부터 증언을 청취하며 Eskom, Transnet, Denel, SARS 등에서의 국가 포획을 기록한 6부작 보고서를 제출하였다. 위원회의 권고에는 특정 개인(증언 거부로 법정모독죄로 유죄판결을 받은 전 대통령 Zuma 포함)의 형사 기소가 포함되었다.
 
 ## 라틴아메리카 (브라질)
@@ -61,6 +72,11 @@ lastUpdated: "2026-03-17"
 ### MPF와 Lava Jato
 
 **Lava Jato (세차장, 2014-2021):** 브라질 역사상 최대 반부패 수사로, 쿠리치바의 주유소 세차장에서의 자금세탁 수사로 시작하여 국영 석유회사 Petrobras를 중심으로 정당, 건설회사, 다수 행정부의 고위 관리가 관련된 대규모 부패 체계로 확대되었다. 270건 이상의 형사 사건, 170건 이상의 유죄판결, 사법거래를 통한 40억 헤알 이상의 회수를 달성하였다. 그러나 연방대법원(STF)은 이후 Moro 판사의 편향을 인정(HC 193.726, 2021)하여 룰라 전 대통령의 유죄판결을 취소하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Entrega_de_malotes_na_31%C2%AA_fase_da_Opera%C3%A7%C3%A3o_Lava_Jato.jpg/1280px-Entrega_de_malotes_na_31%C2%AA_fase_da_Opera%C3%A7%C3%A3o_Lava_Jato.jpg" alt="2016년 브라질 ‘세차 작전(라바 자투)’ 31단계에서 압수물을 옮기는 연방경찰." loading="lazy" />
+<figcaption>2016년 브라질 ‘세차 작전(라바 자투)’ 31단계에서 압수물을 옮기는 연방경찰.<span class="credit">Rovena Rosa/Agência Brasil, <a href="https://commons.wikimedia.org/wiki/File:Entrega_de_malotes_na_31%C2%AA_fase_da_Opera%C3%A7%C3%A3o_Lava_Jato.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/br/deed.en">CC BY 3.0 br</a></span></figcaption>
+</figure>
 
 **Law 12.846/2013 (반부패법/클린컴퍼니법):** 뇌물, 입찰 담합, 공공조달 사기를 포함하여 공공행정에 반하는 행위를 한 법인에 대해 엄격(객관적) 민사·행정 책임을 확립하며, 총매출의 0.1%~20% 벌금을 부과한다.
 

@@ -4,7 +4,8 @@ name: "兽交法律：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["刑法", "动物福利法", "性犯罪"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bundestag_Plenarsaal_24.06.2023_1.jpg/1280px-Bundestag_Plenarsaal_24.06.2023_1.jpg"
+imageCredit: "Chaddy, <a href=\"https://commons.wikimedia.org/wiki/File:Bundestag_Plenarsaal_24.06.2023_1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Legality_of_bestiality_by_country"
 lastUpdated: "2026-03-11"
@@ -37,6 +38,11 @@ lastUpdated: "2026-03-11"
 该法在2017年、2020年和2024年经历了重大修订：
 
 **第8条——禁止动物虐待（동물학대의 금지）：** 禁止对动物实施虐待行为，包括造成不必要的疼痛或痛苦。2024年修正案明确将动物性虐待添加至禁止的虐待行为列表中。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg/1280px-Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg" alt="首尔汝矣岛的国会议事堂" loading="lazy" />
+<figcaption>首尔汝矣岛的国会议事堂，韩国法律在此制定和修改。<span class="credit">Alain Seguin at Flickr, from Ottawa, Canada, <a href="https://commons.wikimedia.org/wiki/File:Korea-Seoul-Yeouido-National_Assembly_Building-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **2024年修正案要点：**
 - 动物性虐待（동물 성학대）被明确定义为动物虐待的一种形式
@@ -114,6 +120,11 @@ lastUpdated: "2026-03-11"
 
 **Lawrence v. Texas, 539 U.S. 558 (2003)：** 最高法院明确将其裁决限于成年人之间的自愿关系。动物无法表示同意，排除了隐私权分析的适用。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国联邦最高法院大楼" loading="lazy" />
+<figcaption>位于华盛顿特区的美国联邦最高法院，本文讨论的宪法界限由其判决确立。<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **第一修正案问题：** 最高法院在United States v. Stevens, 559 U.S. 460 (2010)中以过度宽泛为由推翻了原联邦动物压碾视频法规。国会随后于2010年制定了更窄的法规。
 
 ## 德国
@@ -155,6 +166,11 @@ lastUpdated: "2026-03-11"
 欧洲人权法院未直接处理兽交问题。然而，现有判例法中的若干原则具有相关性：
 
 **第8条——私生活：** 虽然第8条保护成年自愿者之间的私人性行为，但动物无法表示同意。法院在Dudgeon v. United Kingdom（1981年）和Lustig-Prean and Beckett v. United Kingdom（1999年）等关于同性恋行为非罪化案件中的分析不延伸至涉及动物的行为。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="斯特拉斯堡的欧洲人权法院大楼" loading="lazy" />
+<figcaption>位于斯特拉斯堡的人权大楼，欧洲人权法院所在地。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **裁量余地：** 鉴于欧洲各国对兽交禁令精确范围缺乏共识（多数但非全部成员国将其入罪），各国在确定适当法律框架方面享有裁量余地。
 

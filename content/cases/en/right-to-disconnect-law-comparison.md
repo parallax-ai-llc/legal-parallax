@@ -4,7 +4,8 @@ name: "Right to Disconnect: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Labor Law", "Digital Rights", "Work-Life Balance"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/European_Parliament_hemicycle.jpg/1280px-European_Parliament_hemicycle.jpg"
+imageCredit: "European Parliament, <a href=\"https://commons.wikimedia.org/wiki/File:European_Parliament_hemicycle.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_disconnect"
 lastUpdated: "2026-03-11"
@@ -106,6 +107,11 @@ Germany's system of Tarifverträge (collective agreements) and Betriebsvereinbar
 | Deutsche Telekom | 2015 | Management instruction prohibiting supervisors from contacting employees outside working hours except in emergencies |
 | Henkel | 2016 | Digital detox policy restricting after-hours email expectations |
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Igm-verwaltung-ffm001.jpg/1280px-Igm-verwaltung-ffm001.jpg" alt="IG Metall headquarters in Frankfurt." loading="lazy" />
+<figcaption>IG Metall headquarters in Frankfurt.<span class="credit">dontworry, <a href="https://commons.wikimedia.org/wiki/File:Igm-verwaltung-ffm001.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Works Council Co-Determination
 
 Under Section 87(1) No. 2 and No. 6 of the Betriebsverfassungsgesetz (Works Constitution Act, BetrVG), works councils (Betriebsräte) have co-determination rights regarding the beginning and end of daily working hours and the introduction of technical devices capable of monitoring employee performance. These co-determination rights provide a legal basis for works councils to negotiate comprehensive digital disconnect policies, including restrictions on after-hours email systems and messaging platforms.
@@ -124,6 +130,11 @@ On January 21, 2021, the European Parliament adopted a resolution with recommend
 - Protection against retaliation for exercising the right to disconnect
 - Requirements for employers to provide written information on disconnect arrangements
 - Monitoring and enforcement mechanisms
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="The European Parliament in Strasbourg, which adopted the 2021 resolution on the right to disconnect." loading="lazy" />
+<figcaption>The European Parliament in Strasbourg, which adopted the 2021 resolution on the right to disconnect.<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 The Commission acknowledged the resolution but has not yet proposed a formal directive as of early 2026, instead focusing on the broader Platform Workers Directive and revisions to the Working Time Directive.
 

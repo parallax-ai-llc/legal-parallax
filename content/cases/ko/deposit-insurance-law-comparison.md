@@ -4,7 +4,8 @@ name: "예금보험: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["은행법", "금융규제", "소비자보호"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/20/FDIC_Headquarters.jpg"
+imageCredit: "Federa Deposit Insurance Corporation, <a href=\"https://commons.wikimedia.org/wiki/File:FDIC_Headquarters.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deposit_insurance"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ lastUpdated: "2026-03-11"
 | 금융기관 검사 | 예금자보호법 제21조 |
 | 공적자금 회수 | 공적자금 회수에 관한 특별법 |
 | 도덕적 해이 방지 | 예금자보호법 제21조의2 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/KDIC_Building.JPG/1280px-KDIC_Building.JPG" alt="예금보험공사(KDIC) 본사" loading="lazy" />
+<figcaption>예금보험공사(KDIC) 본사<span class="credit">Kianpark, <a href="https://commons.wikimedia.org/wiki/File:KDIC_Building.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 정리 체계
 
@@ -118,6 +124,11 @@ Silicon Valley Bank(2023년 3월 10일), Signature Bank(2023년 3월 12일), Fir
 - SVB는 약 1,750억 달러의 예금을 보유하고 있었으며, 그 중 약 94퍼센트가 무보험 예금이었다
 - FDIC, 연방준비제도이사회 및 재무부는 무보험 예금자를 포함한 모든 예금자를 보호하기 위해 12 U.S.C. § 1823(c)(4)(G)에 따른 "시스템적 위험 예외"를 발동하였다
 - 이 조치는 FDIC 보호 한도 인상에 대한 의회 논의를 촉발하였으며, 제안 범위는 200만 달러(사업 계좌)부터 무제한 보호까지 다양하였다
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/3003_West_Tasman_Drive_entrance%2C_Santa_Clara%2C_California.jpg/1280px-3003_West_Tasman_Drive_entrance%2C_Santa_Clara%2C_California.jpg" alt="2023년 3월 파산으로 당국이 예금 전액 보호에 나서게 한 실리콘밸리은행의 옛 본사(캘리포니아주 샌타클래라)" loading="lazy" />
+<figcaption>2023년 3월 파산으로 당국이 예금 전액 보호에 나서게 한 실리콘밸리은행의 옛 본사(캘리포니아주 샌타클래라)<span class="credit">Minh Nguyen, <a href="https://commons.wikimedia.org/wiki/File:3003_West_Tasman_Drive_entrance,_Santa_Clara,_California.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 독일
 
@@ -182,6 +193,11 @@ Silicon Valley Bank(2023년 3월 10일), Signature Bank(2023년 3월 12일), Fir
 - 도덕적 해이: 구조적 부실자산 정리가 완료되기 전의 위험 분담
 - 재정 이전: 건전하지 않다고 인식되는 은행 시스템에 대한 간접적 보조
 - 주권: 국가별 예금보증제도는 국가의 재정적 선택을 반영
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/European_Central_Bank_-_new_building_under_construction_-_Frankfurt_-_Germany_-_08.jpg/1280px-European_Central_Bank_-_new_building_under_construction_-_Frankfurt_-_Germany_-_08.jpg" alt="프랑크푸르트의 유럽중앙은행. 유럽예금보험제도(EDIS)는 유럽중앙은행이 감독하는 은행동맹의 마지막 축이 된다" loading="lazy" />
+<figcaption>프랑크푸르트의 유럽중앙은행. 유럽예금보험제도(EDIS)는 유럽중앙은행이 감독하는 은행동맹의 마지막 축이 된다<span class="credit">Dontworry, <a href="https://commons.wikimedia.org/wiki/File:European_Central_Bank_-_new_building_under_construction_-_Frankfurt_-_Germany_-_08.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 유럽연합 사법재판소 판례
 

@@ -4,7 +4,8 @@ name: "禁止奴隶制与强迫劳动：跨法域法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["宪法", "人权法", "劳动法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/13th_Amendment_Pg1of1_AC.jpg/1280px-13th_Amendment_Pg1of1_AC.jpg"
+imageCredit: "Nationalbdgf Archives of the Unites States, <a href=\"https://commons.wikimedia.org/wiki/File:13th_Amendment_Pg1of1_AC.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Abolition_of_slavery"
 lastUpdated: "2026-03-11"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-11"
 ### 法律框架
 
 韩国禁止奴隶制与强迫劳动的规定根植于大韩民国宪法（대한민국 헌법）。第12条第1款保障人身自由，规定除依法律并经合法程序外，不得对公民施以身体限制或处罚。第15条保障职业自由。第32条第3款禁止剥削性劳动条件。这些宪法规定由刑事法律和专门法律加以补充。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Taepyeong_Salt_Field_-_2_in_2011.jpg/1280px-Taepyeong_Salt_Field_-_2_in_2011.jpg" alt="全罗南道新安郡的盐田。2014年盐田强迫劳动事件曝光后,引发了起诉和制度改革。" loading="lazy" />
+<figcaption>全罗南道新安郡的盐田。2014年盐田强迫劳动事件曝光后,引发了起诉和制度改革。<span class="credit">Government of the Republic of Korea, <a href="https://commons.wikimedia.org/wiki/File:Taepyeong_Salt_Field_-_2_in_2011.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 ### 刑法规定
 
@@ -68,6 +74,11 @@ lastUpdated: "2026-03-11"
 
 美国宪法第十三修正案于1865年12月6日批准，规定："在合众国境内或其管辖的任何地方，不得有奴隶制或非自愿劳役存在，但作为对依法定罪的犯罪的惩罚除外。"与其他宪法权利不同，第十三修正案适用于私人行为者和政府实体，不包含国家行为要件。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2b/First_Reading_of_the_Emancipation_Proclamation_of_President_Lincoln_by_Francis_Bicknell_Carpenter.png" alt="弗朗西斯·比克内尔·卡彭特描绘林肯首次宣读《解放奴隶宣言》场景的画作(1862年)。" loading="lazy" />
+<figcaption>弗朗西斯·比克内尔·卡彭特描绘林肯首次宣读《解放奴隶宣言》场景的画作(1862年)。<span class="credit">Francis Bicknell Carpenter, <a href="https://commons.wikimedia.org/wiki/File:First_Reading_of_the_Emancipation_Proclamation_of_President_Lincoln_by_Francis_Bicknell_Carpenter.png">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 关键宪法判例
 
 **Civil Rights Cases, 109 U.S. 3 (1883)：** 最高法院裁定第十三修正案直接禁止私人个体实施的奴隶制和非自愿劳役，确认国会有权依据修正案第2款制定规范私人行为的立法。
@@ -103,6 +114,11 @@ TVPA（22 U.S.C. Section 7101 et seq.）建立了全面的联邦反贩运框架�
 
 《基本法》第12条第2款规定："不得强迫任何人从事特定类型的工作，但在适用于所有人的传统强制性公共服务义务框架内除外。"第12条第3款进一步规定，强迫劳动仅得对经法院判决被剥夺自由者施加。这些规定与第1条（人的尊严）和第2条（人身自由）共同构成了全面的宪法性禁止奴隶制与强迫劳动的体系。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Dokumentationszentrum_NS-Zwangsarbeit_-_Baracken.jpg/1280px-Dokumentationszentrum_NS-Zwangsarbeit_-_Baracken.jpg" alt="柏林舍讷魏德原强迫劳动营营房,现为纳粹强迫劳动文献中心。" loading="lazy" />
+<figcaption>柏林舍讷魏德原强迫劳动营营房,现为纳粹强迫劳动文献中心。<span class="credit">Tim Rademacher, <a href="https://commons.wikimedia.org/wiki/File:Dokumentationszentrum_NS-Zwangsarbeit_-_Baracken.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 刑事规定（StGB第232-233a条）
 
 人口贩运的刑事规定经《改善打击人口贩运法》（Gesetz zur Verbesserung der Bekämpfung des Menschenhandels）全面改革，于2016年7月15日生效，实施EU Directive 2011/36/EU。
@@ -128,6 +144,11 @@ TVPA（22 U.S.C. Section 7101 et seq.）建立了全面的联邦反贩运框架�
 ### 《欧洲人权公约》第4条
 
 《欧洲人权公约》第4条禁止奴隶制、奴役以及强迫或强制劳动。这是第15条第2款规定的不可克减权利之一，意味着即使在战时或其他公共紧急状态下也不得中止。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。Siliadin v. France案(2005年)和Rantsev v. Cyprus and Russia案(2010年)使第4条扩展至奴役状态和人口贩运。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。Siliadin v. France案(2005年)和Rantsev v. Cyprus and Russia案(2010年)使第4条扩展至奴役状态和人口贩运。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Siliadin v. France (Application No. 73316/01, 2005年7月26日)：** 一名多哥国籍未成年人被带到法国，被迫多年充当无薪家政佣人。法院认定违反了第4条，裁定法国的刑事立法未能为申请人提供针对奴役的实际有效保护。这是法院首次认定违反第4条的案件。
 

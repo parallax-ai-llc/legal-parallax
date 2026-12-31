@@ -4,7 +4,8 @@ name: "精神卫生立法：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "卫生法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/AugustaME_RiverviewPsychiatricHospital.jpg/960px-AugustaME_RiverviewPsychiatricHospital.jpg"
+imageCredit: "Magicpiano, <a href=\"https://commons.wikimedia.org/wiki/File:AugustaME_RiverviewPsychiatricHospital.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Mental_health_law"
 lastUpdated: "2026-03-16"
@@ -76,6 +77,11 @@ lastUpdated: "2026-03-16"
 - **程序保障：** 获得律师的权利（通常由法院指定）、在司法官员面前听证的权利、提出证据和交叉询问证人的权利、清楚且令人信服的证据标准（依据Addington案）以及定期审查的权利。
 - **最小限制替代方案：** 大多数州要求在采取住院收治前考虑限制性较小的替代方案。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="在O’Connor v. Donaldson案(1975年)和Addington v. Texas案(1979年)中限制强制住院的美国最高法院" loading="lazy" />
+<figcaption>在O’Connor v. Donaldson案(1975年)和Addington v. Texas案(1979年)中限制强制住院的美国最高法院<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### 门诊民事收治（辅助门诊治疗）
 
 继纽约州1999年颁布Kendra法（N.Y. Mental Hygiene Law Section 9.60）后，47个州和哥伦比亚特区目前授权某种形式的门诊民事收治或辅助门诊治疗（AOT）。这些法律允许法院命令患有严重精神疾病的个人在社区中遵守治疗计划，通常适用于有不遵医嘱治疗和反复住院史的人。标准往往不如住院收治严格，侧重于病情恶化和治疗需要而非迫在眉睫的危险性。
@@ -104,6 +110,11 @@ lastUpdated: "2026-03-16"
 
 **BVerfG, 2 BvR 882/09（2011年6月23日）：** 法院裁定莱茵兰-普法尔茨州PsychKG授权非自愿治疗的条款违宪，因为未能提供充分的程序保障，包括对患者的事先通知、患者参与决策以及独立的司法授权。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="卡尔斯鲁厄的联邦宪法法院" loading="lazy" />
+<figcaption>卡尔斯鲁厄的联邦宪法法院<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **BVerfG, 2 BvR 633/11（2011年10月12日）：** 针对照管法下的非自愿治疗，法院确立了对被照管人进行强制医疗治疗仅在以下条件下才被允许：该人缺乏对具体治疗表示同意的能力、治疗对于避免严重健康危害是必要的、不存在限制性较小的替代方案、潜在收益明显超过风险、已进行并记录了获得自愿同意的认真尝试，以及已获得事先司法授权。
 
 ### PsychKG程序
@@ -129,6 +140,11 @@ BGB第1901a条承认具有法律约束力的预先医嘱（Patientenverfuegung�
 ### 《公约》第5(1)(e)条——拘留精神不健全者
 
 《欧洲人权公约》允许根据第5(1)(e)条合法拘留"精神不健全者"，但须遵守法院判例法中确立的程序保障。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>斯特拉斯堡欧洲人权法院审判庭<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Winterwerp v. the Netherlands（申请号6301/73，1979年10月24日判决）：** 欧洲人权法院的奠基性判决确立了合法拘留精神障碍者的三个最低条件：（1）须基于客观的医学专业意见可靠地证明个人确实患有精神障碍；（2）精神障碍须达到需要强制收容的种类或程度；（3）继续收容的合法性取决于障碍的持续存在。这些"Winterwerp标准"至今仍是控制标准。
 

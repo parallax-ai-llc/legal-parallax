@@ -4,7 +4,8 @@ name: "연방제 대 단일국가: 비교법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["헌법", "정부 구조", "분권화"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Exterior_of_the_Independence_Hall%2C_Aug_2019.jpg/1280px-Exterior_of_the_Independence_Hall%2C_Aug_2019.jpg"
+imageCredit: "Mys 721tx, <a href=\"https://commons.wikimedia.org/wiki/File:Exterior_of_the_Independence_Hall,_Aug_2019.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Federalism"
 lastUpdated: "2026-03-11"
@@ -60,6 +61,11 @@ lastUpdated: "2026-03-11"
 
 지방자치법은 2022년 1월 13일 시행으로 전면 개정되었다. 주요 개혁 사항은 지방 입법 권한의 범위 확대, 지방의회의 감시 권한 강화, 지방자치 옴부즈만 제도의 도입을 포함하였다. 지방자치분권 및 지역균형발전에 관한 특별법(2022)은 중앙정부 기능의 지방정부 이전과 균형적 지역 발전 촉진을 위한 틀을 수립하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Government_Complex_Sejong_20190611_Main_Entrance.jpg/1280px-Government_Complex_Sejong_20190611_Main_Entrance.jpg" alt="중앙행정기관을 서울 밖으로 이전하기 위해 조성된 정부세종청사" loading="lazy" />
+<figcaption>중앙행정기관을 서울 밖으로 이전하기 위해 조성된 정부세종청사<span class="credit">Youngjin, <a href="https://commons.wikimedia.org/wiki/File:Government_Complex_Sejong_20190611_Main_Entrance.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 이러한 개혁에도 불구하고, 대한민국의 재정 구조는 여전히 고도로 중앙집권적이다. 지방자치단체는 세입의 약 60%를 중앙정부 이전에 의존하며, 지방 과세 권한의 범위는 여전히 제한적이다. 국세청은 총 정부 조세 수입의 약 78%를 징수하며, 지방세는 약 22%에 불과하다.
 
 ## 미국
@@ -88,6 +94,11 @@ lastUpdated: "2026-03-11"
 | United States v. Morrison | 2000 | 여성폭력방지법 민사 구제가 통상 권한 초과 | 제한 지속 |
 | Gonzales v. Raich | 2005 | 자가재배 대마초의 연방 규제가 통상 권한에 따라 유효 | 광범위한 해석 지속 |
 | NFIB v. Sebelius | 2012 | 개인 의무가 통상 권한 초과 (그러나 조세로서 유효) | 통상 권한에 대한 새로운 제한 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="워싱턴 D.C.의 미국 연방대법원 청사" loading="lazy" />
+<figcaption>워싱턴 D.C.의 미국 연방대법원 청사<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 협력적 연방주의
 
@@ -125,6 +136,11 @@ lastUpdated: "2026-03-11"
 
 연방참의원(Bundesrat)은 란트 정부의 구성원으로 이루어지며, 각 란트는 인구에 따라 3표에서 6표를 받는다. 미국 상원과 달리, 연방참의원 의원은 선출되지 않고 란트 정부의 대표로서 봉사한다. 각 란트는 투표를 일괄적으로 행사해야 한다. 란트 이익에 영향을 미치는 입법(동의법률, Zustimmungsgesetze)에는 연방참의원의 동의가 요구되며, 기타 입법(이의법률, Einspruchsgesetze)에 대해서는 이의를 제기할 수 있으나 연방의회(Bundestag)가 이를 번복할 수 있다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/20220811_Bundesrat_building_01.jpg/1280px-20220811_Bundesrat_building_01.jpg" alt="주(州)가 연방 입법에 참여하는 베를린의 연방참사원 건물" loading="lazy" />
+<figcaption>주(州)가 연방 입법에 참여하는 베를린의 연방참사원 건물<span class="credit">Flocci Nivis, <a href="https://commons.wikimedia.org/wiki/File:20220811_Bundesrat_building_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## ECHR 및 EU
 
 ### EU 관할 원칙
@@ -148,6 +164,11 @@ EU조약 제5조는 EU 관할 행사를 규율하는 세 가지 원칙을 수립
 ### 유럽지방자치헌장
 
 유럽평의회의 유럽지방자치헌장(CETS No. 122, 1985)은 유럽평의회 46개 회원국 모두에 의해 비준되었으며, 다음을 포함한 지방 자치의 최소 기준을 수립한다:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Council_of_Europe_Palais_de_l%27Europe.JPG/1280px-Council_of_Europe_Palais_de_l%27Europe.JPG" alt="유럽평의회 본부인 스트라스부르 유럽궁" loading="lazy" />
+<figcaption>유럽평의회 본부인 스트라스부르 유럽궁<span class="credit">Council of Europe, <a href="https://commons.wikimedia.org/wiki/File:Council_of_Europe_Palais_de_l%27Europe.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 - 제2조: 지방자치의 원칙은 국내 법률 및 가능한 경우 헌법에서 인정되어야 한다.
 - 제3조: 지방자치는 지방당국이 자체 책임 하에 그리고 지역 주민의 이익을 위하여 공공 업무의 상당 부분을 규율하고 관리할 권리와 능력을 의미한다.

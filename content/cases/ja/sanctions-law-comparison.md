@@ -4,7 +4,8 @@ name: "制裁法：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["国際法", "通商法", "外交政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/UN_Security_Council_Nov_16_2023.jpg/1280px-UN_Security_Council_Nov_16_2023.jpg"
+imageCredit: "Wikiweeki, <a href=\"https://commons.wikimedia.org/wiki/File:UN_Security_Council_Nov_16_2023.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/International_sanctions"
 lastUpdated: "2026-03-11"
@@ -32,6 +33,11 @@ lastUpdated: "2026-03-11"
 
 韓国の制裁の枠組みは、朝鮮半島の分断および北朝鮮との休戦の継続的な法的状態により独自の形態を有する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/24/Kaesong_model_complex.jpg" alt="対北朝鮮制裁の強化の中で2016年に操業が停止された開城工業団地の模型。" loading="lazy" />
+<figcaption>対北朝鮮制裁の強化の中で2016年に操業が停止された開城工業団地の模型。<span class="credit">Kaesong_model_complex1.jpg: User:Mimura derivative work: Hic et nunc, <a href="https://commons.wikimedia.org/wiki/File:Kaesong_model_complex.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **大外貿易法（대외무역법）：** 本法は国連安全保障理事会の制裁を含む通商制裁の実施のための一般的枠組みを提供する。第53条は、国家安全保障、国際義務の履行、または国際平和の維持のために必要な場合、産業通商資源部長官に特定の国または団体との貿易の制限または禁止の権限を付与する。通商制限の違反には最長7年の懲役または制限された物品の価値の2倍以下の罰金が科される（第69条）。
 
 **南北交流協力に関する法律（남북교류협력에 관한 법률）：** 本法は南北朝鮮間のすべての経済的、文化的、人道的交流を規律する。第9条に基づき、北朝鮮との通商または協力に従事しようとする者は、統一部長官（통일부장관）の承認を得なければならない。北朝鮮の核実験およびミサイル発射を受けて、政府は南北間の経済活動を漸進的に制限し、2016年2月の開城工業団地（개성공단）の包括的操業停止に至った。
@@ -49,6 +55,11 @@ lastUpdated: "2026-03-11"
 ### 法的枠組み
 
 米国は世界で最も広範な制裁体制を運用しており、主要な法的権限は緊急権限法を通じて大統領に付与されている。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Treasury_Annex.JPG" alt="外国資産管理局(OFAC)が入るワシントンD.C.の財務省別館。" loading="lazy" />
+<figcaption>外国資産管理局(OFAC)が入るワシントンD.C.の財務省別館。<span class="credit">APK, <a href="https://commons.wikimedia.org/wiki/File:Treasury_Annex.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **国際緊急経済権限法（IEEPA, 50 U.S.C. Section 1701 et seq.）：** IEEPAは大統領に、国家非常事態を宣言した上で、外国の国家、団体、または個人との経済取引を規制または禁止する権限を付与する。IEEPAは大多数の米国制裁プログラムの法的根拠である。Dames & Moore v. Regan, 453 U.S. 654 (1981)において、最高裁判所はアルジェ合意に基づきイラン政府の資産に対する差押えを無効とし、イランに対する請求を停止する大統領の権限を支持した。
 
@@ -94,6 +105,11 @@ lastUpdated: "2026-03-11"
 ### EUの制裁枠組み
 
 **法的根拠：** EUの制限措置は二段階のプロセスを通じて採択される：(1) EU条約第29条に基づく理事会決定が政治的枠組みを確立し、(2) EU機能条約第215条に基づく理事会規則が措置に拘束力のある法的効力を付与する。欧州委員会が実施と遵守の監視を行う。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="ルクセンブルクの欧州連合司法裁判所。Kadi判決(2008年)は、国連制裁を実施するEUの措置も基本権を尊重しなければならないとした。" loading="lazy" />
+<figcaption>ルクセンブルクの欧州連合司法裁判所。Kadi判決(2008年)は、国連制裁を実施するEUの措置も基本権を尊重しなければならないとした。<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **ロシア制裁パッケージ（2022-2025年）：** EUはロシアに対して14回以上の制裁パッケージを採択しており、EU史上最も包括的な制裁体制を構成する：
 

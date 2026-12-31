@@ -4,7 +4,8 @@ name: "家庭内暴力：法域横断的比較"
 date: "2024-11-05"
 nationality: "グローバル"
 occupation: ["法的分析", "刑法", "比較法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG"
+imageCredit: "Adrian Grycuk, <a href=\"https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en\">CC BY-SA 3.0 pl</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Domestic_violence"
 lastUpdated: "2026-03-11"
@@ -42,6 +43,11 @@ lastUpdated: "2026-03-11"
 **保護処分（보호처분）：** 家庭裁判所の裁判官は、加害者の被害者または家族構成員への対面または通信手段による接近制限、親権の制限、社会奉仕活動への参加命令、保護観察への付置、保護施設への身柄委託、または医療・相談機関への付託を命じることができる。これらの処分は最大6ヶ月間であり、1回の6ヶ月延長が認められる。
 
 **被害者保護命令：** 裁判所は、加害者の共同住居からの退去、被害者の住居または職場から100メートル以内への接近禁止、通信手段を通じた接触の禁止、親権行使の制限を命じることができる。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Korean_National_Police_Agency_Building02.jpg/1280px-Korean_National_Police_Agency_Building02.jpg" alt="ソウルの韓国警察庁本庁" loading="lazy" />
+<figcaption>ソウルの韓国警察庁本庁<span class="credit">Gohsuke Takama, <a href="https://commons.wikimedia.org/wiki/File:Korean_National_Police_Agency_Building02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 批判と進行中の改革
 
@@ -81,6 +87,11 @@ lastUpdated: "2026-03-11"
 ### 画期的判例：United States v. Rahimi (2024)
 
 2024年、最高裁判所は8対1でUnited States v. Rahimiにおいて18 U.S.C. Section 922(g)(8)の合憲性を支持した。同条項は、家庭内暴力接近禁止命令の対象者の銃器所持を禁止するものである。裁判所は、この制限は国の銃器規制の歴史的伝統に合致するとし、他者の身体的安全に信頼し得る脅威を与える個人を武装解除する政府の権限を確認した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/1280px-Exterior_of_Supreme_Court_Building_20240601.jpg" alt="United States v. Rahimi（2024年）でDV保護命令対象者の銃所持禁止を合憲とした合衆国最高裁判所" loading="lazy" />
+<figcaption>United States v. Rahimi（2024年）でDV保護命令対象者の銃所持禁止を合憲とした合衆国最高裁判所<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 州レベルの差異
 
@@ -153,6 +164,11 @@ lastUpdated: "2026-03-11"
 **監視メカニズム――GREVIO：** 女性に対する暴力および家庭内暴力と闘うための行動に関する専門家グループ（GREVIO）は、独立した専門家機関であり、国別評価報告書を通じて実施状況を監視し、遵守の強化に向けた勧告を公表している。
 
 **批准の課題：** その包括的な枠組みにもかかわらず、イスタンブール条約は政治的抵抗に直面してきた。条約の最初の署名国の一つであったトルコは2021年7月1日に脱退した。2025年9月、ラトビアの国会（Saeima）は条約からの脱退プロセスの開始を議決した。ブルガリア、チェコ、ハンガリー、リトアニア、スロバキアは条約を批准していないEU加盟国のままである。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/1202_withdrawal_Istanbul_Convention_Turkey_Protest_Leipzig.jpg/1280px-1202_withdrawal_Istanbul_Convention_Turkey_Protest_Leipzig.jpg" alt="2021年のトルコのイスタンブール条約脱退に抗議するライプツィヒのデモ参加者" loading="lazy" />
+<figcaption>2021年のトルコのイスタンブール条約脱退に抗議するライプツィヒのデモ参加者<span class="credit">C.Suthorn, <a href="https://commons.wikimedia.org/wiki/File:1202_withdrawal_Istanbul_Convention_Turkey_Protest_Leipzig.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 家庭内暴力に関するECHR判例法
 

@@ -4,7 +4,8 @@ name: "Discrimination positive : analyse juridique interjuridictionnelle"
 date: "2026-03-11"
 nationality: "Comparatif"
 occupation: ["Droit constitutionnel", "Droit de l'égalité", "Droit du travail"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Students_for_Fair_Admissions_Rally.jpg/1280px-Students_for_Fair_Admissions_Rally.jpg"
+imageCredit: "Whoisjohngalt, <a href=\"https://commons.wikimedia.org/wiki/File:Students_for_Fair_Admissions_Rally.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Affirmative_action"
 lastUpdated: "2026-03-11"
@@ -44,6 +45,11 @@ La loi sur la promotion de l'emploi et la réadaptation professionnelle des pers
 
 Les employeurs qui ne respectent pas le quota doivent payer un prélèvement (장애인고용부담금) pour chaque poste non pourvu. Le prélèvement s'élevait à environ 1,2 million KRW par mois par poste non pourvu en 2024. L'Agence coréenne pour l'emploi des personnes handicapées (한국장애인고용공단) administre le système.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Republic_of_Korea_capitol.jpg/1280px-Republic_of_Korea_capitol.jpg" alt="Le bâtiment de l’Assemblée nationale à Yeouido, Séoul." loading="lazy" />
+<figcaption>Le bâtiment de l’Assemblée nationale à Yeouido, Séoul.<span class="credit">Cjb8293, <a href="https://commons.wikimedia.org/wiki/File:Republic_of_Korea_capitol.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Mesures d'égalité des genres
 
 La loi sur l'égalité des chances en matière d'emploi (남녀고용평등과 일·가정 양립 지원에 관한 법률) autorise les mesures préférentielles temporaires (잠정적 우대조치) pour promouvoir l'égalité des genres dans l'emploi. La loi sur la promotion des activités économiques des femmes dont la carrière a été interrompue (경력단절여성등의 경제활동 촉진법) fournit des programmes de soutien pour les femmes réintégrant le marché du travail.
@@ -64,6 +70,11 @@ La loi sur la protection et le soutien à l'installation des résidents ayant qu
 
 La clause d'égale protection du Quatorzième Amendement exige que les classifications gouvernementales fondées sur la race satisfassent au contrôle strict : elles doivent être étroitement adaptées pour servir un intérêt gouvernemental impérieux.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Building_of_the_United_States_Supreme_Court.jpg/1280px-Building_of_the_United_States_Supreme_Court.jpg" alt="Le bâtiment de la Cour suprême des États-Unis à Washington." loading="lazy" />
+<figcaption>Le bâtiment de la Cour suprême des États-Unis à Washington.<span class="credit">颐园居, <a href="https://commons.wikimedia.org/wiki/File:Building_of_the_United_States_Supreme_Court.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Students for Fair Admissions v. Harvard, 600 U.S. 181 (2023)
 
 La décision de la Cour suprême par 6 voix contre 3 a estimé que les programmes d'admissions tenant compte de la race de Harvard College et de l'University of North Carolina violaient la clause d'égale protection. L'opinion majoritaire du président Roberts a estimé que les programmes : (1) utilisaient la race comme facteur négatif, pénalisant les candidats en raison de leur race ; (2) fonctionnaient comme un équilibrage racial ; (3) manquaient d'un lien significatif entre les moyens utilisés et les objectifs de diversité éducative poursuivis ; et (4) n'avaient pas de point final logique. La décision a effectivement mis fin aux admissions tenant compte de la race dans l'enseignement supérieur américain, annulant le cadre établi dans Grutter v. Bollinger, 539 U.S. 306 (2003).
@@ -81,6 +92,11 @@ Le Title VII du Civil Rights Act de 1964 autorise les plans volontaires de discr
 ### Cadre juridique
 
 L'article 3(2) de la Loi fondamentale dispose : « Les hommes et les femmes sont égaux en droits. L'État promeut la réalisation effective de l'égalité des droits entre les femmes et les hommes et prend des mesures pour éliminer les désavantages existants. » Cette disposition, modifiée en 1994 pour ajouter la deuxième phrase, fournit une base constitutionnelle explicite pour la discrimination positive fondée sur le genre.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="Le Reichstag à Berlin, siège du Bundestag allemand." loading="lazy" />
+<figcaption>Le Reichstag à Berlin, siège du Bundestag allemand.<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Quotas de genre dans la gouvernance d'entreprise
 
@@ -101,6 +117,11 @@ Contrairement aux États-Unis (historiquement) et à la Corée du Sud (quotas r�
 ### Cadre juridique de l'UE
 
 L'article 157(4) TFUE dispose : « En vue d'assurer concrètement une pleine égalité entre hommes et femmes dans la vie professionnelle, le principe de l'égalité de traitement n'empêche pas un État membre de maintenir ou d'adopter des mesures prévoyant des avantages spécifiques destinés à faciliter l'exercice d'une activité professionnelle par le sexe sous-représenté ou à prévenir ou compenser des désavantages dans la carrière professionnelle. »
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="La Cour de justice de l’Union européenne à Luxembourg." loading="lazy" />
+<figcaption>La Cour de justice de l’Union européenne à Luxembourg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### Jurisprudence de la CJUE sur l'action positive
 

@@ -4,7 +4,8 @@ name: "Homicide Law: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Criminal Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Supreme_Court_of_India.jpg/1280px-Supreme_Court_of_India.jpg"
+imageCredit: "Subhashish Panigrahi, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Murder_(law)"
 lastUpdated: "2026-03-17"
@@ -85,6 +86,11 @@ The Administration of Criminal Justice Act 2015 (ACJA) modernized federal crimin
 
 South Africa abolished the death penalty in S v. Makwanyane 1995 (3) SA 391 (CC), the first major decision of the newly established Constitutional Court, which held capital punishment incompatible with Sections 9 (equality), 10 (human dignity), and 11 (life) of the 1996 Constitution. Murder carries a mandatory life sentence under the Criminal Law Amendment Act 105 of 1997 (minimum sentencing legislation) Schedule 6, Part I, for premeditated murder, murder of a law enforcement officer, or murder involving certain aggravating circumstances. "Substantial and compelling circumstances" permit deviation from the prescribed minimum (S v. Malgas 2001 (1) SACR 469 (SCA)).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="Constitutional Court of South Africa, Johannesburg" loading="lazy" />
+<figcaption>Constitutional Court of South Africa, Johannesburg<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 Self-defense in South African law requires proportionality, imminence, and necessity. In Ex parte Minister of Safety and Security: In re S v. Walters 2002 (4) SA 613 (CC), the Constitutional Court restricted the use of lethal force in effecting arrest. The Criminal Procedure Act 51 of 1977, Section 49 (as amended by Judicial Matters Second Amendment Act 122 of 1998), was further refined in Minister of Safety and Security v. Van Duivenboden 2002 (6) SA 431 (SCA).
 
 Vigilante justice and mob killings represent a persistent challenge. The South African Police Service (SAPS) annual crime statistics consistently report hundreds of mob justice incidents. Community Policing Forums established under the South African Police Service Act 68 of 1995 have had limited success in reducing vigilantism. Gender-based violence produces exceptionally high femicide rates -- the South African Medical Research Council estimates a femicide rate of 8.9 per 100,000 women, among the world's highest.
@@ -94,6 +100,11 @@ Vigilante justice and mob killings represent a persistent challenge. The South A
 ### Brazil
 
 Brazilian homicide law under Codigo Penal Article 121 distinguishes between homicidio simples (simple homicide, 6-20 years), homicidio qualificado (qualified homicide, 12-30 years), and homicidio privilegiado (privileged homicide, reduced sentence). The landmark Lei do Feminicidio (Law 13.104/2015) amended Article 121, Section 2, to add feminicidio as a qualifying circumstance -- defined as homicide against a woman on grounds of the female condition, including domestic/family violence or contempt/discrimination toward the condition of being a woman. This carries 12-30 years' imprisonment with a one-third increase if committed during pregnancy, against a minor under 14 or over 60, or in the presence of a descendant or ascendant.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Supremo_Tribunal_Federal.jpg/1280px-Supremo_Tribunal_Federal.jpg" alt="Supreme Federal Court (STF), Brasília" loading="lazy" />
+<figcaption>Supreme Federal Court (STF), Brasília<span class="credit">Everton137, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 Brazil's homicide rate -- approximately 23.6 per 100,000 in 2022 (IPEA Atlas da Violencia) -- and an estimated conviction rate of only 5-8% for intentional homicides reflect profound structural challenges. The lei de execucao penal (Law 7.210/1984, Penal Execution Law) governs sentencing implementation, while the Estatuto do Desarmamento (Disarmament Statute, Law 10.826/2003) regulates firearms. Police killings constitute a significant proportion of homicides: the Anuario Brasileiro de Seguranca Publica 2023 reported 6,429 deaths from police interventions in 2022, disproportionately affecting Black and mixed-race (pardo) males in favela communities. The Supreme Federal Tribunal (STF) in ADPF 635 (2020) imposed restrictions on police operations in Rio de Janeiro favelas during the COVID-19 pandemic.
 

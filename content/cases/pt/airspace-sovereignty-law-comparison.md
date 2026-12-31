@@ -4,7 +4,8 @@ name: "Soberania do Espaço Aéreo: Comparação Transjurisdicional"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Análise Jurídica", "Direito Comparado", "Direito Aéreo e Espacial"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/JADIZ_and_CADIZ_and_KADIZ_in_East_China_Sea.jpg/1280px-JADIZ_and_CADIZ_and_KADIZ_in_East_China_Sea.jpg"
+imageCredit: "Maximilian Dörrbecker ( Chumwa ), <a href=\"https://commons.wikimedia.org/wiki/File:JADIZ_and_CADIZ_and_KADIZ_in_East_China_Sea.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Airspace"
 lastUpdated: "2026-03-16"
@@ -64,6 +65,11 @@ A Lei de Segurança da Aviação, Capítulo 10, estabelece o arcabouço regulat�
 
 Os Estados Unidos exercem soberania sobre seu espaço aéreo nos termos do Federal Aviation Act (49 U.S.C. Section 40103), que estabelece que "o Governo dos Estados Unidos tem soberania exclusiva sobre o espaço aéreo dos Estados Unidos." A FAA administra o Sistema Nacional de Espaço Aéreo (NAS), o maior e mais complexo sistema de gestão de tráfego aéreo do mundo, atendendo mais de 45.000 voos diários. A gestão militar do espaço aéreo é coordenada por meio do Departamento de Defesa e do Comando de Defesa Aeroespacial da América do Norte (NORAD), uma organização binacional EUA-Canadá responsável pelo alerta e controle aeroespacial.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Mig-29s_intercepeted_by_F-15s_-_DF-ST-90-05759.jpg/1280px-Mig-29s_intercepeted_by_F-15s_-_DF-ST-90-05759.jpg" alt="Caças F-15 da Força Aérea dos EUA escoltam MiG-29 soviéticos em 1990 — a interceptação é a resposta padrão a aeronaves que entram em uma zona de identificação." loading="lazy" />
+<figcaption>Caças F-15 da Força Aérea dos EUA escoltam MiG-29 soviéticos em 1990 — a interceptação é a resposta padrão a aeronaves que entram em uma zona de identificação.<span class="credit">Staff Sgt. Kevin L. Bishop, <a href="https://commons.wikimedia.org/wiki/File:Mig-29s_intercepeted_by_F-15s_-_DF-ST-90-05759.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### Zona de Identificação de Defesa Aérea (ADIZ)
 
 Os Estados Unidos estabeleceram o primeiro sistema moderno de ADIZ em 1950, durante a Guerra Fria, para fornecer alerta antecipado de possíveis aeronaves hostis se aproximando do território dos EUA. Atualmente codificado em 14 C.F.R. Part 99, a ADIZ dos EUA exige que todas as aeronaves que pretendam entrar no espaço aéreo territorial dos EUA a partir da ADIZ apresentem um plano de voo, informem sua posição e se identifiquem. A Área de Regras Especiais de Voo (SFRA) de Washington, D.C., estabelecida após os ataques de 11 de setembro, impõe requisitos elevados de identificação e autorização dentro de um raio de 30 milhas náuticas do Aeroporto Nacional Ronald Reagan de Washington.
@@ -98,6 +104,11 @@ A autoridade contra drones nos Estados Unidos é juridicamente restrita. O Preve
 ### Arcabouço Jurídico
 
 A soberania do espaço aéreo da Alemanha é exercida dentro do arcabouço da regulação de aviação da UE e da defesa aérea integrada da OTAN. O Luftverkehrsgesetz (LuftVG, Lei de Aviação) fornece a base estatutária nacional para a soberania e gestão do espaço aéreo. O Luftsicherheitsgesetz (LuftSiG, Lei de Segurança Aeronáutica, 2005) trata das medidas de segurança aeronáutica, incluindo a controversa autoridade para uso de força contra aeronaves renegadas.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Biblioteca e sala de audiências do Tribunal Constitucional Federal alemão em Karlsruhe." loading="lazy" />
+<figcaption>Biblioteca e sala de audiências do Tribunal Constitucional Federal alemão em Karlsruhe.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 Os serviços de controle de tráfego aéreo no espaço aéreo alemão são prestados pela DFS Deutsche Flugsicherung GmbH, uma empresa de propriedade federal estabelecida em 1993 como parte da corporatização do controle de tráfego aéreo alemão. O controle de tráfego aéreo militar é separado, mas coordenado por meio do Comando Aéreo da OTAN na Base Aérea de Ramstein.
 
@@ -134,6 +145,11 @@ A Alemanha implementa o arcabouço regulatório de drones da UE estabelecido pel
 ### Céu Único Europeu da UE
 
 A iniciativa do Céu Único Europeu (SES) representa o esforço mais ambicioso para harmonizar a gestão do espaço aéreo entre Estados soberanos. O arcabouço do SES compreende quatro regulamentos básicos: o Regulamento-Quadro (CE) 549/2004, o Regulamento de Prestação de Serviços (CE) 550/2004, o Regulamento do Espaço Aéreo (CE) 551/2004 e o Regulamento de Interoperabilidade (CE) 552/2004, conforme alterados pelo SES II (Regulamento (CE) 1070/2009). O programa SES ATM Research (SESAR) desenvolve a infraestrutura tecnológica para a modernização da gestão de tráfego aéreo europeia.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="O Palácio dos Direitos Humanos do Tribunal Europeu dos Direitos Humanos em Estrasburgo." loading="lazy" />
+<figcaption>O Palácio dos Direitos Humanos do Tribunal Europeu dos Direitos Humanos em Estrasburgo.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l'homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 Apesar dos objetivos ambiciosos, o SES tem sido prejudicado pela relutância dos Estados-membros em ceder soberania sobre seu espaço aéreo. A Comissão Europeia propôs reformas SES2+ em 2013 e propostas revisadas em 2020, visando fortalecer o papel do Eurocontrol, estabelecer um órgão de revisão de desempenho ao nível da UE e incentivar a gestão transfronteiriça do espaço aéreo. A soberania militar do espaço aéreo permanece uma questão sensível, com os Estados-membros mantendo controle total sobre as operações de aviação militar.
 

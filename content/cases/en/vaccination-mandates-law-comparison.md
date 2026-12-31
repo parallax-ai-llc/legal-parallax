@@ -4,7 +4,8 @@ name: "Vaccination Mandates: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Healthcare Law", "Public Health", "Constitutional Law"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Melingue_Jenner_peint.jpg/1280px-Melingue_Jenner_peint.jpg"
+imageCredit: "Gaston Mélingue, <a href=\"https://commons.wikimedia.org/wiki/File:Melingue_Jenner_peint.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vaccination_policy"
 lastUpdated: "2026-03-11"
@@ -54,6 +55,11 @@ South Korea's COVID-19 response included one of the most rapid and comprehensive
 
 The United States has the longest and most extensively litigated history of vaccination mandates.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Smallpox_vaccine.jpg/1280px-Smallpox_vaccine.jpg" alt="Components of a smallpox vaccination kit" loading="lazy" />
+<figcaption>A smallpox vaccination kit. Jacobson v. Massachusetts (1905) upheld a compulsory smallpox vaccination ordinance.<span class="credit">James Gathany / CDC, <a href="https://commons.wikimedia.org/wiki/File:Smallpox_vaccine.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 **Jacobson v. Massachusetts (197 U.S. 11, 1905):** The Supreme Court upheld a Cambridge, Massachusetts ordinance requiring smallpox vaccination, rejecting individual liberty challenges. Justice Harlan wrote: "The liberty secured by the Constitution does not import an absolute right in each person to be, at all times and in all circumstances, wholly freed from restraint." The decision established that states may exercise police power to compel vaccination when the community's health is at risk.
 
 **Zurich v. King (260 U.S. 174, 1922):** The Court upheld a school vaccination requirement in San Antonio, Texas, citing Jacobson and affirming the state's authority to condition school attendance on vaccination.
@@ -73,6 +79,11 @@ All 50 states require vaccinations for school enrollment, but exemption policies
 ### COVID-19 Era Mandates
 
 **Biden v. Missouri (595 U.S. ___, 2022):** The Supreme Court (6-3) upheld CMS's interim final rule requiring COVID-19 vaccination for healthcare workers at facilities participating in Medicare and Medicaid, finding it within the Secretary's authority to impose conditions of participation to protect patient health and safety.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="United States Supreme Court Building in Washington, D.C." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which decided Biden v. Missouri and NFIB v. OSHA in January 2022.<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **NFIB v. OSHA (595 U.S. ___, 2022):** The Supreme Court (6-3) stayed OSHA's emergency temporary standard requiring employers with 100+ employees to ensure workers were vaccinated or tested weekly. The majority held that OSHA lacked authority to impose such a broad mandate, as COVID-19 was not an occupational hazard unique to the workplace.
 
@@ -101,9 +112,19 @@ Germany's vaccination mandate landscape reflects the country's strong tradition 
 - **Article 6(2) (Parental Rights):** While parents have the right to make health decisions for their children, this right is limited by the state's duty to protect children's welfare (Kindeswohl) and public health.
 - **Proportionality:** The mandate is proportionate because measles is a serious and highly contagious disease, vaccination is safe and effective, medical exemptions protect those who cannot be vaccinated, and the enforcement mechanism (fines, daycare exclusion) is moderate.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="Federal Constitutional Court of Germany in Karlsruhe" loading="lazy" />
+<figcaption>The Federal Constitutional Court in Karlsruhe upheld the Measles Protection Act in 2022.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### COVID-19 Vaccination Mandates
 
 **Facility-Based Mandate (einrichtungsbezogene Impfpflicht):** Enacted in December 2021, this mandate required healthcare and care facility workers to provide proof of COVID-19 vaccination, recovery, or medical contraindication by March 15, 2022. Non-compliant workers could be prohibited from entering their workplace. The mandate expired on December 31, 2022.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/2021-12-22_COVID-19-Impfzentrum_K%C3%B6nigshofen_01.jpg/1280px-2021-12-22_COVID-19-Impfzentrum_K%C3%B6nigshofen_01.jpg" alt="COVID-19 vaccination centre in Königshofen, Germany, December 2021" loading="lazy" />
+<figcaption>A district COVID-19 vaccination centre in Germany in December 2021, when the facility-based vaccination mandate was enacted.<span class="credit">Schorle, <a href="https://commons.wikimedia.org/wiki/File:2021-12-22_COVID-19-Impfzentrum_K%C3%B6nigshofen_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Failed General Mandate:** In April 2022, the Bundestag voted on multiple proposals for a general COVID-19 vaccination mandate for adults (initially proposed for persons over 60, with a later extension to all adults). All proposals were defeated, reflecting deep political divisions and public resistance to compulsory COVID-19 vaccination.
 
@@ -116,6 +137,11 @@ The IfSG provides the general framework for infectious disease prevention, inclu
 ### Vavřička and Others v. Czech Republic (Grand Chamber, 2021)
 
 **Applications Nos. 47621/13 and 5 others, Grand Chamber Judgment of April 8, 2021:** The most significant international human rights ruling on vaccination mandates. The Grand Chamber (16-1) held that the Czech Republic's mandatory childhood vaccination program did not violate Article 8 (respect for private life) of the Convention.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights building in Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg, whose Grand Chamber decided Vavřička in 2021.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Key Findings:**
 
@@ -133,6 +159,11 @@ The EU has no harmonized vaccination mandate framework. Vaccination policy is a 
 - **European Centre for Disease Prevention and Control (ECDC):** Provides surveillance data, risk assessments, and guidance on vaccination.
 - **Council Recommendation on Strengthening Cooperation against Vaccine-Preventable Diseases (2018):** Encourages member states to strengthen immunization programs, improve surveillance, and address vaccine hesitancy.
 - **EU Digital COVID Certificate (Regulation (EU) 2021/953):** Facilitated free movement during the pandemic by providing standardized proof of vaccination, test, or recovery, applicable from July 2021 to June 2023.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/EU_Digital_COVID_Certificate_-_P051282-46559.jpg/1280px-EU_Digital_COVID_Certificate_-_P051282-46559.jpg" alt="EU Digital COVID Certificate shown on a smartphone" loading="lazy" />
+<figcaption>The EU Digital COVID Certificate under Regulation (EU) 2021/953, a standardised proof of vaccination, testing or recovery.<span class="credit">European Commission, <a href="https://commons.wikimedia.org/wiki/File:EU_Digital_COVID_Certificate_-_P051282-46559.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### European Court of Human Rights -- Additional Jurisprudence
 

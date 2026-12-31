@@ -4,7 +4,8 @@ name: "Right to Die: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Constitutional Law", "Medical Ethics", "Human Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/David_-_The_Death_of_Socrates.jpg/1280px-David_-_The_Death_of_Socrates.jpg"
+imageCredit: "Jacques-Louis David, <a href=\"https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_to_die"
 lastUpdated: "2026-03-11"
@@ -35,6 +36,11 @@ South Korea's approach to end-of-life decisions is governed by the Act on Hospic
 ### The Grandmother Kim Case (2009)
 
 The catalyst for legislative reform was the Supreme Court's decision in the case commonly known as "Grandmother Kim" (대법원 2009.5.21. 선고 2009다17417 전원합의체 판결). Kim, a 76-year-old woman, was placed on a ventilator in November 2008 following a lung biopsy complication at Severance Hospital (세브란스병원). Her family requested removal of the ventilator, arguing that she had previously expressed a wish not to be kept alive by artificial means. The Supreme Court held that withdrawal of life-sustaining treatment is permissible when the patient is in an irreversible dying process and the patient's presumed will can be established. The ventilator was removed in June 2009; Kim survived until January 2010.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea, which recognised withdrawal of life support in 2009." loading="lazy" />
+<figcaption>The Supreme Court of Korea, which recognised withdrawal of life support in 2009.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### Well-Dying Act Provisions
 
@@ -88,6 +94,11 @@ The Patient Self-Determination Act (42 U.S.C. Section 1395cc(f)), enacted as par
 
 In Gonzales v. Oregon, 546 U.S. 243 (2006), the Supreme Court rejected the Bush administration's attempt to use the Controlled Substances Act to prohibit physicians from prescribing lethal medications under Oregon's Death with Dignity Act. The Court held that the Attorney General lacked authority to declare physician-assisted suicide illegitimate under the CSA, preserving the ability of states to enact death with dignity legislation.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg" alt="The U.S. Supreme Court, which decided Gonzales v. Oregon (2006)." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which decided Gonzales v. Oregon (2006).<span class="credit">Joe Ravi, <a href="https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework
@@ -101,6 +112,11 @@ Section 216 StGB provides that if a person is induced to kill by the express and
 ### The Section 217 Saga
 
 **Enactment (2015):** The Bundestag enacted Section 217 StGB on December 3, 2015, criminalizing organized assisted suicide services (geschäftsmäßige Förderung der Selbsttötung). The provision targeted organizations like Sterbehilfe Deutschland and Dignitas that provided systematic assistance with suicide. The penalty was imprisonment of up to three years or a fine. Family members and close associates were exempted from prosecution.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Bundesverfassungsgericht_Karlsruhe.jpg/1280px-Bundesverfassungsgericht_Karlsruhe.jpg" alt="The Federal Constitutional Court, which struck down § 217 StGB in 2020." loading="lazy" />
+<figcaption>The Federal Constitutional Court, which struck down § 217 StGB in 2020.<span class="credit">Asmodea Oaktree, <a href="https://commons.wikimedia.org/wiki/File:Bundesverfassungsgericht_Karlsruhe.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **Constitutional Court Decision (February 26, 2020, BVerfG 2 BvR 2347/15):** In a landmark judgment, the Second Senate of the Federal Constitutional Court struck down Section 217 as unconstitutional, holding that:
 
@@ -120,6 +136,11 @@ BGB Section 1901a, introduced by the Third Act Amending Guardianship Law (Dritte
 ### European Court of Human Rights
 
 The ECHR has developed a nuanced body of jurisprudence on the right to die, primarily under Article 2 (right to life) and Article 8 (right to respect for private life).
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="The European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>The European Court of Human Rights in Strasbourg.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Pretty v. United Kingdom (Application No. 2346/02, April 29, 2002):** Diane Pretty, suffering from motor neurone disease, sought an undertaking from the Director of Public Prosecutions that her husband would not be prosecuted if he assisted her suicide. The Court held that Article 2 could not be interpreted as conferring a right to die, but recognized that Article 8 encompasses the right to avoid an undignified and distressing end to life. However, the UK's blanket prohibition on assisted suicide was found to be proportionate, given the state's legitimate aim of protecting vulnerable persons.
 

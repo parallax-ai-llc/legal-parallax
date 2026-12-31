@@ -4,7 +4,8 @@ name: "好撒玛利亚人法：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["侵权法", "紧急救助法", "公共卫生"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Vincent_van_Gogh_-_The_Good_Samaritan%2C_1890_-_Google_Art_Project.jpg/1280px-Vincent_van_Gogh_-_The_Good_Samaritan%2C_1890_-_Google_Art_Project.jpg"
+imageCredit: "After Eugène Delacroix / Vincent van Gogh, <a href=\"https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Good_Samaritan,_1890_-_Google_Art_Project.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Good_Samaritan_law"
 lastUpdated: "2026-03-11"
@@ -125,11 +126,21 @@ lastUpdated: "2026-03-11"
 
 德国是西欧旁观者心肺复苏实施率最低的国家之一（截至2024年约为40%，而斯堪的纳维亚国家超过70%）。这促使政府采取了立法和教育举措，包括"检查-呼叫-按压"（Prüfen - Rufen - Drücken）运动以及扩大公共场所AED网络。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/AED_Wroclaw_main_station_2013_P01.JPG/1280px-AED_Wroclaw_main_station_2013_P01.JPG" alt="火车站内的公共自动体外除颤器（AED）。" loading="lazy" />
+<figcaption>火车站内的公共自动体外除颤器（AED）。<span class="credit">Pnapora, <a href="https://commons.wikimedia.org/wiki/File:AED_Wroclaw_main_station_2013_P01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## 欧洲人权公约与欧盟
 
 ### 欧洲人权法院
 
 欧洲人权法院通过积极义务框架处理了救助义务问题。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Osman v. United Kingdom（申诉号23452/94，1998年10月28日判决）：** 法院确立了第2条创设的积极义务，即当当局知道或应当知道存在对生命的真实且紧迫的威胁时，各国有义务采取预防性操作措施保护生命。
 
@@ -154,6 +165,11 @@ lastUpdated: "2026-03-11"
 ### 欧洲复苏委员会
 
 欧洲复苏委员会（ERC）发布了指南，建议所有欧盟成员国制定以下立法：（1）为实施心肺复苏的非专业施救者提供法律豁免，（2）在学校开展强制性急救和心肺复苏培训，（3）提供公共场所AED设备。ERC的2021年指南指出，对法律后果的恐惧仍然是许多欧洲国家旁观者实施心肺复苏的重大障碍，好撒玛利亚人立法与更高的旁观者干预率相关联。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/CPR_training-04.jpg/1280px-CPR_training-04.jpg" alt="使用人体模型进行的心肺复苏（CPR）培训。" loading="lazy" />
+<figcaption>使用人体模型进行的心肺复苏（CPR）培训。<span class="credit">Rama, <a href="https://commons.wikimedia.org/wiki/File:CPR_training-04.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en">CC BY-SA 2.0 fr</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

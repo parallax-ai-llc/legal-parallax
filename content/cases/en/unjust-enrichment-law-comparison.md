@@ -4,7 +4,8 @@ name: "Unjust Enrichment and Restitution: Cross-Jurisdictional Comparison"
 date: "2026-03-16"
 nationality: "Global"
 occupation: ["Legal Analysis", "Comparative Law", "Obligations Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/BGB_von_1896.jpg/1280px-BGB_von_1896.jpg"
+imageCredit: "Elleff Groom, <a href=\"https://commons.wikimedia.org/wiki/File:BGB_von_1896.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Unjust_enrichment"
 lastUpdated: "2026-03-16"
@@ -54,6 +55,11 @@ Paragraph 2: A bad-faith recipient (악의의 수익자) must return the benefit
 
 **Void Contracts and Mutual Restitution:** Where a contract is void (무효) or avoided (취소), the Supreme Court has held that both parties have unjust enrichment claims for the return of their respective performances. The Court has addressed the complex issue of whether the party who performed services (rather than delivering tangible property) may recover the objective value of those services or only the actual benefit received by the other party (Supreme Court Decision 2003Da24215).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="The Supreme Court of Korea in Seocho, Seoul." loading="lazy" />
+<figcaption>The Supreme Court of Korea in Seocho, Seoul.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **Unjust Enrichment and Real Property Registration:** A significant body of Korean unjust enrichment law concerns situations where real property is registered in the name of a person who is not the true owner. The Supreme Court has consistently held that the registered owner who is not the true owner holds the registered title as unjust enrichment, and the true owner may bring an unjust enrichment claim for transfer of registration (등기이전청구) alongside or in lieu of a real right (물권) claim.
 
 **Three-Party Situations (삼각관계):** Where enrichment involves three parties (e.g., A pays B on C's instruction, or A's property is transferred to B through C's wrongful act), the Supreme Court has developed rules for determining which party has the unjust enrichment claim against which other party, drawing on the German Dreipersonenverhältnis doctrine while adapting it to Korean circumstances.
@@ -89,6 +95,11 @@ American unjust enrichment law has undergone a remarkable renaissance in recent 
 ### Disgorgement of Wrongful Gains
 
 American law uniquely provides for disgorgement -- measuring restitution by the defendant's gain rather than the plaintiff's loss. In *Snepp v. United States*, 444 U.S. 507 (1980), the Supreme Court imposed a constructive trust on profits from a former CIA agent's book published in breach of his confidentiality agreement, measured by the agent's royalties rather than the government's losses. Disgorgement is available for conscious wrongdoing, breach of fiduciary duty, and certain intellectual property violations.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="The U.S. Supreme Court, which imposed a constructive trust on a former CIA agent's book profits in Snepp v. United States (1980)." loading="lazy" />
+<figcaption>The U.S. Supreme Court, which imposed a constructive trust on a former CIA agent's book profits in Snepp v. United States (1980).<span class="credit">Kjetil Ree, <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## Germany
 
@@ -126,6 +137,11 @@ This single provision establishes the two fundamental categories:
 
 The BGH has developed sophisticated rules for three-party enrichment situations, guided by the priority of the Leistungskondiktion and the principle that enrichment claims should follow the performance chains:
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe, whose case law shapes the treatment of three-party enrichment situations." loading="lazy" />
+<figcaption>The Federal Court of Justice (Bundesgerichtshof) in Karlsruhe, whose case law shapes the treatment of three-party enrichment situations.<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
+
 **Instruction Cases (Anweisungsfälle):** Where A instructs B to make a payment to C, the BGH treats this as involving two performances: A's performance to C (through B) in the "cover relationship" (Deckungsverhältnis), and A's performance to B in the "value relationship" (Valutaverhältnis). If the instruction is defective, C must return the enrichment to A (not to B); if the value relationship is defective, B must claim against A.
 
 **Double Deficiency Cases (Doppelmangel):** Where both the instruction and the underlying obligation are defective, the BGH generally maintains the principle that the Leistungskondiktion follows the performance chain, though exceptions apply where direct condiction (Durchgriffskondiktion) is necessary to avoid unjust results.
@@ -136,6 +152,11 @@ The BGH has developed sophisticated rules for three-party enrichment situations,
 
 The ECHR has addressed unjust enrichment principles primarily in the context of state conduct and property restitution.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Strasbourg-_European_Court_of_Human_Rights.jpg/1280px-Strasbourg-_European_Court_of_Human_Rights.jpg" alt="Courtroom of the European Court of Human Rights in Strasbourg." loading="lazy" />
+<figcaption>Courtroom of the European Court of Human Rights in Strasbourg.<span class="credit">CherryX, <a href="https://commons.wikimedia.org/wiki/File:Strasbourg-_European_Court_of_Human_Rights.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **State Enrichment and Property:** In *Stran Greek Refineries and Stratis Andreadis v. Greece* (Application No. 13427/87, 1994), the Court held that Greece's retroactive annulment of an arbitral award that would have required the state to pay compensation to the applicants constituted a violation of Article 1 of Protocol No. 1, effectively recognizing that the state's retention of benefits without paying contractually agreed compensation was disproportionate.
 
 **Property Restitution in Transitional States:** The Court has extensively addressed restitution of property confiscated under former communist regimes, holding that while states have a wide margin of appreciation in designing restitution schemes, they must ensure that the schemes operate proportionately and do not impose individual and excessive burdens. In *Broniowski v. Poland* (Application No. 31443/96, Grand Chamber, 2004), the Court identified a systemic violation arising from Poland's failure to implement the statutory right to compensatory property for persons displaced from territories beyond the Bug River.
@@ -143,6 +164,11 @@ The ECHR has addressed unjust enrichment principles primarily in the context of 
 ### EU Unjust Enrichment Framework
 
 **Rome II Regulation (EC) No. 864/2007, Article 10:** Establishes choice-of-law rules for non-contractual obligations arising out of unjust enrichment. Where the obligation arises in connection with a pre-existing relationship (such as a contract), the law governing that relationship applies. Otherwise, the applicable law is determined by: (1) the common habitual residence of the parties; or (2) the law of the country where the enrichment took place; subject to a manifestly closer connection escape clause.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg" alt="The Court of Justice of the European Union in Luxembourg." loading="lazy" />
+<figcaption>The Court of Justice of the European Union in Luxembourg.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_02.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Consumer Protection Restitution:** Following annulment of an unfair contract term under the Unfair Contract Terms Directive (93/13/EEC), the CJEU has held that consumers are entitled to restitution of amounts paid under the unfair term. In *Banco Español de Crédito* (Case C-618/10, 2012) and subsequent cases, the CJEU developed the principle that national courts must ensure effective restitution, including restoration of the legal and factual situation the consumer would have been in had the unfair term not existed.
 

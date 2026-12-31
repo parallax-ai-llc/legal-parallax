@@ -4,7 +4,8 @@ name: "Kindesunterhalt: Eine rechtsvergleichende Analyse"
 date: "2026-03-11"
 nationality: "Vergleichend"
 occupation: ["Familienrecht", "Kinderrechte", "Sozialrecht"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg/1280px-NRW%2C_D%C3%BCsseldorf_-_Oberlandesgericht.jpg"
+imageCredit: "Островский Александр, Киев, <a href=\"https://commons.wikimedia.org/wiki/File:NRW,_D%C3%BCsseldorf_-_Oberlandesgericht.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Child_support"
 lastUpdated: "2026-03-11"
@@ -101,6 +102,11 @@ Das föderale Kindesunterhaltssystem operiert unter Title IV-D des Social Securi
 
 In Turner v. Rogers, 564 U.S. 431 (2011), entschied der Supreme Court, dass die Due-Process-Klausel nicht automatisch die Bestellung eines Anwalts für mittellose Beklagte in zivilen Missachtungsverfahren wegen Nichtzahlung von Kindesunterhalt verlangt. Das Gericht verlangte jedoch alternative Verfahrenssicherungen, einschließlich eines Hinweises, dass die Zahlungsfähigkeit eine kritische Frage ist, eines Formulars zur Meldung finanzieller Informationen und einer ausdrücklichen gerichtlichen Feststellung der Zahlungsfähigkeit.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="Gebäude des Supreme Court der Vereinigten Staaten in Washington, D.C." loading="lazy" />
+<figcaption>In Turner v. Rogers (2011) entschied der Supreme Court, dass mittellose Eltern im Beugeverfahren wegen Unterhaltsrückständen nicht automatisch Anspruch auf einen Anwalt haben, aber alternative Verfahrensgarantien erhalten müssen.<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### Eintreibungsstatistiken
 
 Das föderale Kindesunterhaltsprogramm trieb im Geschäftsjahr 2023 etwa 34,8 Milliarden USD ein und versorgte etwa 13,2 Millionen Kinder. Allerdings überstiegen die Gesamtrückstände 113 Milliarden USD und spiegeln eine langjährige Lücke zwischen angeordneten und eingetriebenen Beträgen wider. Das Kosten-Wirksamkeits-Verhältnis (Eintreibung pro ausgegebenem Dollar) hat sich von etwa 4,68 USD im Jahr 2008 auf etwa 5,72 USD im Jahr 2023 verbessert.
@@ -154,6 +160,11 @@ Anders als in vielen Rechtsordnungen, in denen der Kindesunterhalt mit der Vollj
 
 Die Verordnung (EG) Nr. 4/2009 des Rates über die Zuständigkeit, das anwendbare Recht, die Anerkennung und Vollstreckung von Entscheidungen und die Zusammenarbeit in Unterhaltssachen schafft einen umfassenden Rahmen für grenzüberschreitende Unterhaltsfälle innerhalb der EU.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg/1280px-Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg" alt="Gerichtshof der Europäischen Union in Luxemburg" loading="lazy" />
+<figcaption>Der Gerichtshof in Luxemburg legt die Zuständigkeits- und Anerkennungsregeln der Unterhaltsverordnung in grenzüberschreitenden Fällen aus.<span class="credit">FrDr, <a href="https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 **Zuständigkeit:** Die Verordnung begründet die Zuständigkeit aufgrund des gewöhnlichen Aufenthalts des Beklagten, des gewöhnlichen Aufenthalts des Gläubigers oder des für Statussachen (z. B. Scheidung) zuständigen Gerichts (Artikel 3).
 
 **Anwendbares Recht:** Für Mitgliedstaaten, die durch das Haager Protokoll von 2007 gebunden sind, gilt grundsätzlich das Recht des gewöhnlichen Aufenthalts des Gläubigers (Artikel 3 des Protokolls). Die Parteien können unter bestimmten Umständen auch das anwendbare Recht vereinbaren.
@@ -172,6 +183,11 @@ Das Haager Übereinkommen über die internationale Geltendmachung der Unterhalts
 ### EGMR-Rechtsprechung
 
 **Airey gegen Irland (1979):** Der Gerichtshof stellte fest, dass Artikel 6 effektiven Zugang zu familiengerichtlichen Verfahren erfordert, einschließlich Rechtshilfe, wo nötig, was Kindesunterhaltsklagen umfasst.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="Sitzungssaal des Europäischen Gerichtshofs für Menschenrechte in Straßburg" loading="lazy" />
+<figcaption>Der Europäische Gerichtshof für Menschenrechte prüft die Durchsetzung von Kindesunterhalt am Maßstab des Rechts auf Familienleben und auf ein faires Verfahren.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Iosub Caras gegen Rumänien (Beschwerde Nr. 7198/04, 27. Juli 2006):** Der Gerichtshof betonte die positive Verpflichtung der Staaten nach Artikel 8, sicherzustellen, dass Kindesunterhaltsanordnungen wirksam vollstreckt werden, und stellte fest, dass eine unangemessene Verzögerung der Vollstreckung die Rechte des Beschwerdeführers verletzte.
 

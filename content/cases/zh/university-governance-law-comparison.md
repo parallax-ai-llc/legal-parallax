@@ -4,7 +4,8 @@ name: "大学治理结构：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "高等教育法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/8/8f/Seoul_National_University_Main_Gate_at_Night.jpg"
+imageCredit: "Lawlite, <a href=\"https://commons.wikimedia.org/wiki/File:Seoul_National_University_Main_Gate_at_Night.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/University_governance"
 lastUpdated: "2026-03-16"
@@ -112,6 +113,11 @@ lastUpdated: "2026-03-16"
 - 与治理变化挂钩的资助条件
 - 取消 DEI 办公室和工作人员
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Johnston_Gate%2C_Harvard%2C_Cambridge_MA.jpg/1280px-Johnston_Gate%2C_Harvard%2C_Cambridge_MA.jpg" alt="哈佛大学的约翰斯顿门；2024年该校校长在治理争议中辞职。" loading="lazy" />
+<figcaption>哈佛大学的约翰斯顿门；2024年该校校长在治理争议中辞职。<span class="credit">John Phelan, <a href="https://commons.wikimedia.org/wiki/File:Johnston_Gate,_Harvard,_Cambridge_MA.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 **校长权威和教师关系：** 高调的治理危机突出了董事会权威、校长领导和教师治理之间的紧张关系：
 - **北卡罗来纳大学（2021）：** 董事会最初拒绝授予记者 Nikole Hannah-Jones 终身职位，引发了关于学术任命决定中政治干预的全国性争议。
 - **哈佛大学（2024）：** Claudine Gay 校长在国会就反犹太主义作证后辞职，引发了关于外部政治压力对大学领导层的质疑。
@@ -135,6 +141,11 @@ lastUpdated: "2026-03-16"
 - 《基本法》第 5 条第 3 款不仅保障个人学术自由，还保障其行使的制度框架。
 - 在直接影响研究和教学的事项中，"大学教师群体"（Hochschullehrergruppe）必须在相关决策机构中拥有至少一半的投票权。
 - 在对研究或教学具有决定性意义的事项（如教授任命）中，教授必须占多数。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_1.jpg/1280px-Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_1.jpg" alt="位于卡尔斯鲁厄的德国联邦宪法法院，其判例界定了《基本法》第5条第3款下大学治理的边界。" loading="lazy" />
+<figcaption>位于卡尔斯鲁厄的德国联邦宪法法院，其判例界定了《基本法》第5条第3款下大学治理的边界。<span class="credit">Killarnee, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_at_night_%E2%80%93_Bundesverfassungsgericht_Karlsruhe_-_1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **BVerfGE 136, 338 (2014)：** 法院推翻了勃兰登堡《高等教育法》中授予大学校长否决教师任命决定权力的条款，认为这违反了在学术事项中充分教师参与（hinreichende Teilhabe）的要求。
 
@@ -176,6 +187,11 @@ lastUpdated: "2026-03-16"
 - "研究和培训的自由是大学生活的基本原则。"
 - "大学必须在思想上和道德上独立于一切政治权威和经济权力。"
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Magna_Charta_Universitatum.jpg/1280px-Magna_Charta_Universitatum.jpg" alt="1988年各大学校长在博洛尼亚签署的《大学大宪章》（Magna Charta Universitatum）。" loading="lazy" />
+<figcaption>1988年各大学校长在博洛尼亚签署的《大学大宪章》（Magna Charta Universitatum）。<span class="credit">Mattia Barci, <a href="https://commons.wikimedia.org/wiki/File:Magna_Charta_Universitatum.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 《大学宪章 2020》（更新版本）在重申自治和学术自由的同时，增加了对可持续性、社会责任和公民参与的强调。
 
 ### 博洛尼亚进程与治理
@@ -202,6 +218,11 @@ lastUpdated: "2026-03-16"
 - 匈牙利对外国认证大学施加了在其本国经营校区并在匈牙利和本国之间签订国际协议的要求。
 - 法院认为，这些要求违反了 GATS 承诺、指令 2006/123/EC、《欧盟基本权利宪章》第 13 条（学术自由）和第 14 条（受教育权）。
 - 该判决确立了成员国不能对破坏机构自主性和学术自由的大学运营施加不成比例的限制。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/82/N%C3%A1dor_Street_9%2C_Central_European_University_Front.jpg" alt="布达佩斯纳多尔街的中欧大学（CEU）大楼；匈牙利2017年针对CEU的高等教育法修正案在委员会诉匈牙利案中被认定违反欧盟法。" loading="lazy" />
+<figcaption>布达佩斯纳多尔街的中欧大学（CEU）大楼；匈牙利2017年针对CEU的高等教育法修正案在委员会诉匈牙利案中被认定违反欧盟法。<span class="credit">Ok2play, <a href="https://commons.wikimedia.org/wiki/File:N%C3%A1dor_Street_9,_Central_European_University_Front.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 欧盟法治机制与大学治理
 

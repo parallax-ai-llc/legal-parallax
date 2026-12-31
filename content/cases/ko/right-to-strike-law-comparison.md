@@ -4,7 +4,8 @@ name: "파업권: 관할권별 비교 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["노동법", "헌법", "노사관계"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Munk%C3%A1csy_Sztr%C3%A1jk_1895.JPG/1280px-Munk%C3%A1csy_Sztr%C3%A1jk_1895.JPG"
+imageCredit: "Mihály Munkácsy, <a href=\"https://commons.wikimedia.org/wiki/File:Munk%C3%A1csy_Sztr%C3%A1jk_1895.JPG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Strike_action"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ lastUpdated: "2026-03-11"
 
 2022-2023년 화물연대 파업(화물연대 파업)은 화물연대 노동조합이 주도하였으며, 정부가 화물자동차 운수사업법에 따라 최초의 "업무개시명령"(업무개시명령)을 발동하여 면허 취소 위협하에 파업 참가자에게 업무 복귀를 지시하는 결과를 초래하였다. 이 행정적 개입은 노동단체로부터 헌법적 파업권을 훼손한다는 비판을 받았다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/2013-12-28_KCTU_General_Strike_Flags.jpg" alt="2013년 12월 서울 민주노총 총파업 집회의 깃발." loading="lazy" />
+<figcaption>2013년 12월 서울 민주노총 총파업 집회의 깃발.<span class="credit">Salamander724, <a href="https://commons.wikimedia.org/wiki/File:2013-12-28_KCTU_General_Strike_Flags.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## 미국
 
 ### 법적 체계
@@ -93,9 +99,19 @@ NLRA 제7조는 노동자에게 "자주적 단결, 노동조합의 결성·가�
 
 연방 공무원은 5 U.S.C. Section 7311 및 Executive Order 10988에 따라 파업이 금지되어 있다. 1981년 8월 5일 로널드 레이건 대통령이 파업 중인 11,345명의 항공교통관제사(PATCO 파업)를 해고한 것은 여전히 가장 중요한 집행 조치로 남아 있다. 대부분의 주가 공무원 파업을 금지하며, 벌금에서 자동 해고에 이르는 처벌을 규정한다. 소수의 주(알래스카, 캘리포니아, 하와이, 일리노이, 몬태나, 오하이오, 오레곤, 펜실베이니아, 버몬트 포함)는 일부 범주의 공무원에게 파업을 허용하나, 일반적으로 경찰, 소방관, 필수서비스 종사자는 제외한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Reagan_speaks_on_air_traffic_controllers_strike_1981.jpg" alt="1981년 파업 중인 PATCO 관제사 해고를 발표하는 레이건 대통령." loading="lazy" />
+<figcaption>1981년 파업 중인 PATCO 관제사 해고를 발표하는 레이건 대통령.<span class="credit">White House Photo Office, <a href="https://commons.wikimedia.org/wiki/File:Reagan_speaks_on_air_traffic_controllers_strike_1981.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 냉각 기간
 
 1926년 철도노동법(RLA)은 철도와 항공을 규율하며, 국가조정위원회에 의한 조정과 30일 냉각 기간을 포함한 광범위한 파업 전 절차를 부과한다. 대통령은 대통령 비상위원회를 임명하여 조사하고 해결 조건을 권고할 수 있다. 태프트-하틀리법 제206조에 따라, 대통령은 "국가의 보건 또는 안전을 위태롭게 하는" 파업에 대해 80일의 금지명령을 받을 수 있다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/David_Dubinsky_gives_a_speech_against_the_Hartley-Taft_bill%2C_with_Luigi_Antonini_in_the_audience%2C_May_4%2C_1947._%285278798677%29.jpg/1280px-David_Dubinsky_gives_a_speech_against_the_Hartley-Taft_bill%2C_with_Luigi_Antonini_in_the_audience%2C_May_4%2C_1947._%285278798677%29.jpg" alt="1947년 태프트-하틀리 법안 반대 연설을 하는 노조 지도자 데이비드 더빈스키." loading="lazy" />
+<figcaption>1947년 태프트-하틀리 법안 반대 연설을 하는 노조 지도자 데이비드 더빈스키.<span class="credit">Kheel Center, <a href="https://commons.wikimedia.org/wiki/File:David_Dubinsky_gives_a_speech_against_the_Hartley-Taft_bill,_with_Luigi_Antonini_in_the_audience,_May_4,_1947._(5278798677).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ## 독일
 
@@ -106,6 +122,11 @@ NLRA 제7조는 노동자에게 "자주적 단결, 노동조합의 결성·가�
 ### 사법적으로 발전된 원칙
 
 **단체협약 관련성(Tarifbezug):** 파업은 단체협약(Tarifvertrag)에서 규율될 수 있는 목적을 달성하기 위해서만 선언될 수 있다. 정치적 파업 -- 계약적 조건의 달성이 아닌 정부 정책에 영향을 미치기 위한 파업 -- 은 불법이다. 이 원칙은 BAG의 1955년 슐레스비히-홀슈타인 금속노동자 판결에서 확립되었다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Bundesarbeitsgericht_DSC_3338_b.jpg/1280px-Bundesarbeitsgericht_DSC_3338_b.jpg" alt="독일 쟁의행위법을 발전시킨 연방노동법원(Bundesarbeitsgericht)." loading="lazy" />
+<figcaption>독일 쟁의행위법을 발전시킨 연방노동법원(Bundesarbeitsgericht).<span class="credit">Alupus, <a href="https://commons.wikimedia.org/wiki/File:Bundesarbeitsgericht_DSC_3338_b.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **평화의무(Friedenspflicht):** 유효한 단체협약 기간 중, 양 당사자는 협약에 의해 다루어진 사항에 관한 파업과 직장폐쇄를 금지하는 평화의무(Friedenspflicht)에 구속된다. 파업은 협약이 만료되거나 협약에 의해 다루어지지 않은 사항에 관해서만 발생할 수 있다.
 
@@ -131,11 +152,21 @@ BAG는 방어적 수단(Abwehraussperrung)으로서 사용자의 직장폐쇄권
 
 2023-2024년 독일의 파업 물결에는 독일기관사노조(GDL)의 도이체반에 대한 전례 없는 행동이 포함되었으며, 최대 5일 연속의 파업이 여러 차례 이루어져 비례성의 한계를 시험하였다. 통합서비스노조(ver.di)의 2023년 대중교통 파업은 기후운동 Fridays for Future 시위와 연대하여 진행되어, 노동조합적 목적과 정치적 목적을 결합한 "혼합" 파업의 허용성에 관한 의문을 제기하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Berlin%2C_Mitte%2C_Paula-Thiede-Ufer%2C_Verdi-Bundesverwaltung_01.jpg/1280px-Berlin%2C_Mitte%2C_Paula-Thiede-Ufer%2C_Verdi-Bundesverwaltung_01.jpg" alt="베를린의 베르디(ver.di) 본부." loading="lazy" />
+<figcaption>베를린의 베르디(ver.di) 본부.<span class="credit">Jörg Zägel, <a href="https://commons.wikimedia.org/wiki/File:Berlin,_Mitte,_Paula-Thiede-Ufer,_Verdi-Bundesverwaltung_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR 및 EU
 
 ### ECHR 제11조
 
 **Enerji Yapı-Yol Sen v. Turkey (Application No. 68959/01, 2009년 4월 21일 판결):** 법원은 공무원의 1일 전국 파업 참여에 대한 터키의 전면적 금지가 제11조를 위반한다고 판시하였다. 이 판결은 파업권이 제11조에 따른 결사의 자유의 본질적 요소이나, "민주사회에서 필요한" 제한의 대상이 될 수 있음을 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="스트라스부르의 유럽인권재판소." loading="lazy" />
+<figcaption>스트라스부르의 유럽인권재판소.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Demir and Baykara v. Turkey (2008):** 주로 단체교섭권에 관한 것이지만, 대재판부의 확장적인 제11조 해석은 ILO 협약과 유럽사회헌장을 포함한 국제노동기준을 제11조 의무 평가에 편입시켰다.
 

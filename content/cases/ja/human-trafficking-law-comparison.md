@@ -4,7 +4,8 @@ name: "人身売買：法域横断的比較"
 date: "2024-06-30"
 nationality: "国際"
 occupation: ["法的分析", "刑法", "人権"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Vienna_International_Centre_20150829.jpg/1280px-Vienna_International_Centre_20150829.jpg"
+imageCredit: "Suicasmo, <a href=\"https://commons.wikimedia.org/wiki/File:Vienna_International_Centre_20150829.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Human_trafficking"
 lastUpdated: "2026-03-11"
@@ -86,6 +87,11 @@ TVPAは米国国務省内に人身売買監視・対策局を設立し、同局�
 
 米国はTIP報告書において自国の人身売買対策の取組みも評価しており、Tier 1の位置づけを維持しているが、自己評価における利益相反の可能性について批判を受けている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg/1280px-Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_15.jpg" alt="年次人身取引報告書（TIP Report）を発表する米国務省本部、ハリー・S・トルーマン・ビル。" loading="lazy" />
+<figcaption>年次人身取引報告書（TIP Report）を発表する米国務省本部、ハリー・S・トルーマン・ビル。<span class="credit">U.S. Department of State, <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building,_Washington,_D.C.,_spring_2024_-_15.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -109,6 +115,11 @@ TVPAは米国国務省内に人身売買監視・対策局を設立し、同局�
 | § 232b | 強制労働 | 6月～10年 |
 | § 233 | 労働搾取 | 3年以下または罰金 |
 | § 233a | 自由剥奪を伴う搾取 | 1年～10年 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1280px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg" alt="連邦議会が置かれるベルリンの帝国議会議事堂。" loading="lazy" />
+<figcaption>連邦議会が置かれるベルリンの帝国議会議事堂。<span class="credit">Jürgen Matern, <a href="https://commons.wikimedia.org/wiki/File:Reichstag_building_Berlin_view_from_west_before_sunset.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 執行と課題
 
@@ -136,6 +147,11 @@ EUは、2011年4月5日の欧州議会及び理事会の指令2011/36/EU「人�
 **不起訴原則：** 第8条は、加盟国が人身売買被害者をその強要によって行わせられた犯罪活動への関与について起訴または処罰しないよう確保するための措置を講じることを定めている。
 
 **捜査の独立性：** 第9条は、人身売買犯罪の捜査及び起訴は被害者の報告または告発に依存しないものとし、被害者が供述を撤回した場合でも刑事手続を継続することができると規定している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Berlaymont.jpg" alt="欧州委員会本部が入るブリュッセルのベルレモン・ビル。" loading="lazy" />
+<figcaption>欧州委員会本部が入るブリュッセルのベルレモン・ビル。<span class="credit">Stern, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### 改正：指令(EU) 2024/1712
 

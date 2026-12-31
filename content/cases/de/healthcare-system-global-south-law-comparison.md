@@ -4,7 +4,8 @@ name: "Gesundheitssysteme: Rechtsvergleich des Globalen Südens"
 date: "2026-03-17"
 nationality: "Globaler Süden"
 occupation: ["Rechtsanalyse", "Rechtsvergleichung", "Gesundheitsrecht"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg"
+imageCredit: "Stefan Schäfer, Lich, <a href=\"https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Universal_health_care"
 lastUpdated: "2026-03-17"
@@ -45,6 +46,11 @@ Chinas BMI-System hat sich durch drei separate Programme entwickelt, die schritt
 
 2016 erließ der Staatsrat die „Stellungnahmen zur Integration der Grundlegenden Krankenversicherungssysteme für städtische und ländliche Einwohner" (Guofa [2016] Nr. 3), die die Fusion von NRCMS und URBMI zur Grundlegenden Krankenversicherung für städtische und ländliche Einwohner (URRBMI) vorsahen. Diese Konsolidierung, die bis 2019 weitgehend abgeschlossen war, beseitigte die Stadt-Land-Disparität bei der Deckung und standardisierte die Leistungen. Der Pro-Kopf-Regierungszuschuss für URRBMI erreichte 2023 640 RMB.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/OPD_Hall%2CXianyue_Hospital.jpg/1280px-OPD_Hall%2CXianyue_Hospital.jpg" alt="Die Ambulanzhalle des Xianyue-Krankenhauses in Xiamen, China." loading="lazy" />
+<figcaption>Die Ambulanzhalle des Xianyue-Krankenhauses in Xiamen, China.<span class="credit">HualinXMN, <a href="https://commons.wikimedia.org/wiki/File:OPD_Hall,Xianyue_Hospital.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Die Nationale Gesundheitssicherungsbehörde (NHSA)
 
 Die Verwaltungsreform des Staatsrates von 2018 schuf die Nationale Gesundheitssicherungsbehörde (guojia yiliao baozhang ju), eine Behörde auf Vizeministerebene, die direkt dem Staatsrat unterstellt ist. Die NHSA bündelte Funktionen, die zuvor auf das Ministerium für Humanressourcen und Sozialversicherung, die Nationale Gesundheitskommission, die Nationale Entwicklungs- und Reformkommission und das Zivilministerium verteilt waren. Die NHSA verwaltet BMI-Fonds, verhandelt Arzneimittelpreise (mit dramatischen Reduzierungen durch zentrale Mengenbeschaffung), verwaltet die Nationale Erstattungs-Arzneimittelliste (NRDL) und überwacht das Programm der Medizinischen Unterstützung für einkommensschwache Bevölkerungsgruppen.
@@ -70,6 +76,11 @@ Der Oberste Gerichtshof Indiens hat jedoch das Recht auf Gesundheit schrittweise
 - **Consumer Education and Research Centre v. Union of India (1995 AIR SC 922):** Das Gericht entschied, dass das Recht auf Gesundheit und medizinische Versorgung ein Grundrecht nach Artikel 21 in Verbindung mit den Artikeln 39(e), 41 und 43 der DPSP ist.
 
 - **Mohd. Ahmed (Minor) v. Union of India (2014 (3) SCALE 651):** Bekräftigte die Verpflichtung des Staates, allen Bürgern, insbesondere Kindern, Gesundheitseinrichtungen bereitzustellen.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/AIIMS_central_lawn.jpg" alt="Das All India Institute of Medical Sciences (AIIMS) in Neu-Delhi, Indiens wichtigstes öffentliches Krankenhaus." loading="lazy" />
+<figcaption>Das All India Institute of Medical Sciences (AIIMS) in Neu-Delhi, Indiens wichtigstes öffentliches Krankenhaus.<span class="credit">Dr.saptarshi, <a href="https://commons.wikimedia.org/wiki/File:AIIMS_central_lawn.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB-PMJAY)
 
@@ -107,6 +118,11 @@ Das Verfassungsgericht hat dieser Bestimmung durch mehrere wegweisende Urteile W
 
 - **Madala Mapasa Mankayi v. AngloGold Ashanti Ltd (2011 (3) SA 237 (CC)):** Das Gericht ließ Silikose-Klagen von Bergarbeitern gegen ihren Arbeitgeber zu und öffnete damit die Tür für massive Sammelklagen (die Tshiamiso-Trust-Vereinbarung von 2018 über etwa 5 Mrd. ZAR für betroffene Goldminenarbeiter).
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Constitutional_Court%2C_Constitution_Hill%2C_Johannesburg10.jpg" alt="Im Verfassungsgericht Südafrikas, das den Staat in Treatment Action Campaign (2002) zur Bereitstellung von HIV-Medikamenten verpflichtete." loading="lazy" />
+<figcaption>Im Verfassungsgericht Südafrikas, das den Staat in Treatment Action Campaign (2002) zur Bereitstellung von HIV-Medikamenten verpflichtete.<span class="credit">Olaniyan Olushola, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court,_Constitution_Hill,_Johannesburg10.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Südafrikas National Health Insurance Act (2024)
 
 Präsident Cyril Ramaphosa unterzeichnete am 15. Mai 2024 den National Health Insurance Act (Gesetz Nr. 20 von 2024) und schuf damit den rechtlichen Rahmen für ein einheitliches Einzahler- und Einkäufer-System für universelle Gesundheitsversorgung. Zentrale Bestimmungen umfassen:
@@ -137,6 +153,11 @@ Die brasilianische Verfassung von 1988, die während des demokratischen Übergan
 
 Die Artikel 197-200 etablieren das Einheitliche Gesundheitssystem (Sistema Único de Saúde, SUS), das um drei Prinzipien organisiert ist: Universalität (universalidade), Umfassendheit (integralidade) und Gleichheit (equidade). Das Organische Gesundheitsgesetz (Lei Nr. 8.080 vom 19. September 1990) und das Gesetz über soziale Partizipation (Lei Nr. 8.142 vom 28. Dezember 1990) operationalisieren den verfassungsrechtlichen Rahmen und etablieren dezentrale Verwaltung auf drei Ebenen (Bund, Staat, Gemeinde), soziale Partizipation durch Gesundheitsräte (conselhos de saúde) und Finanzierung über den Sozialversicherungshaushalt.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Hospital_das_Cl%C3%ADnicas_%2828728717957%29.jpg/1280px-Hospital_das_Cl%C3%ADnicas_%2828728717957%29.jpg" alt="Das Hospital das Clínicas in São Paulo, ein großes öffentliches Lehrkrankenhaus im SUS-Netz." loading="lazy" />
+<figcaption>Das Hospital das Clínicas in São Paulo, ein großes öffentliches Lehrkrankenhaus im SUS-Netz.<span class="credit">Governo do Estado de São Paulo, <a href="https://commons.wikimedia.org/wiki/File:Hospital_das_Cl%C3%ADnicas_(28728717957).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### Judicialização der Gesundheitsversorgung (Judicialização da Saúde)
 
 Brasilien hat die weltweit umfangreichste Judicialização der Gesundheitsrechte erlebt. Brasilianische Gerichte erhalten jährlich Hunderttausende gesundheitsbezogener Klagen, wobei einzelne Kläger gerichtliche Anordnungen (tutela antecipada) beantragen, die den Staat zwingen, bestimmte Medikamente, Behandlungen oder Verfahren bereitzustellen, die nicht in den SUS-Protokollen enthalten sind. Das Bundesoberste Gericht (Supremo Tribunal Federal, STF) hat dieses Phänomen in mehreren wegweisenden Entscheidungen behandelt:
@@ -163,6 +184,11 @@ Die verfassungsrechtliche Grundlage liegt in Artikel 28H(1) der Verfassung von 1
 
 JKN operiert durch drei Teilnehmerkategorien: (1) Penerima Bantuan Iuran (PBI) -- Prämienhilfeempfänger, deren Beiträge von der Regierung gezahlt werden (und Stand 2024 etwa 96,8 Millionen arme und fast arme Personen abdecken); (2) Pekerja Penerima Upah (PPU) -- angestellte Arbeiter, deren Prämien zwischen Arbeitgeber und Arbeitnehmer geteilt werden; und (3) Pekerja Bukan Penerima Upah (PBPU) -- unabhängige Arbeiter, die ihre eigenen Prämien zahlen.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Bpjs_kesehatan_office_soreang.jpg/1280px-Bpjs_kesehatan_office_soreang.jpg" alt="Ein Büro von BPJS Kesehatan in Soreang, Westjava; die Behörde verwaltet Indonesiens JKN-System." loading="lazy" />
+<figcaption>Ein Büro von BPJS Kesehatan in Soreang, Westjava; die Behörde verwaltet Indonesiens JKN-System.<span class="credit">Ilham jayakesuma, <a href="https://commons.wikimedia.org/wiki/File:Bpjs_kesehatan_office_soreang.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### Prüfung durch das indonesische Verfassungsgericht
 
 Das indonesische Verfassungsgericht (Mahkamah Konstitusi, MK) hat eine wichtige Rolle bei der Gestaltung der JKN-Politik gespielt. In der Entscheidung Nr. 7/PUU-XVIII/2020 überprüfte das MK die Verfassungsmäßigkeit der Präsidialverordnung Nr. 75 von 2019, die die JKN-Prämien für die meisten Teilnehmerkategorien um 100 % erhöht hatte. Während das MK die Befugnis der Regierung zur Anpassung der Prämien aufrechterhielt, entschied es, dass der Prämienerhöhungsprozess den Grundsätzen der Transparenz, Partizipation und Rechenschaftspflicht entsprechen muss, und hob die Prämienerhöhung für PBI-Teilnehmer auf, da sie die Armen unverhältnismäßig belastete.
@@ -185,6 +211,11 @@ Der Universal Health Care Act der Philippinen (Republic Act No. 11223, unterzeic
 PhilHealth (Philippine Health Insurance Corporation), gegründet gemäß Republic Act No. 7875 (National Health Insurance Act von 1995), dient als Durchführungsagentur. Das UHC-Gesetz erhöhte den Prämiensatz von 2,75 % auf einen Zielwert von 5 % des Monatseinkommens bis 2025 (Abschnitt 10), wobei Prämienzuschüsse für bedürftige Mitglieder durch Sündensteuern auf Tabak und Alkohol finanziert werden (Republic Act No. 10351, Sin Tax Reform Law von 2012, und RA 11346, Änderung von 2019).
 
 Der Oberste Gerichtshof der Philippinen hat Gesundheitsrechte durch mehrere Mechanismen behandelt, darunter den Writ of Amparo (A.M. No. 07-9-12-SC, 2007) bei Bedrohungen von Leben und Sicherheit sowie den Writ of Kalikasan (A.M. No. 09-6-8-SC, 2010) für Umweltgesundheit. In Pharmaceutical and Health Care Association of the Philippines v. Duque (2007, G.R. No. 173034) hielt der Oberste Gerichtshof die Gültigkeit der Exekutivverordnung Nr. 51 zur Umsetzung des Internationalen Kodex für die Vermarktung von Muttermilchersatzprodukten aufrecht und bestätigte die Befugnis des Staates, gesundheitsbezogene Handelspraktiken zu regulieren.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/PhilHealth_branch_at_Parkmall_%282026-01-05%29.jpg/1280px-PhilHealth_branch_at_Parkmall_%282026-01-05%29.jpg" alt="Eine PhilHealth-Geschäftsstelle in Mandaue City, Cebu." loading="lazy" />
+<figcaption>Eine PhilHealth-Geschäftsstelle in Mandaue City, Cebu.<span class="credit">Wide Awake!, <a href="https://commons.wikimedia.org/wiki/File:PhilHealth_branch_at_Parkmall_(2026-01-05).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## Vergleichende Analyse
 

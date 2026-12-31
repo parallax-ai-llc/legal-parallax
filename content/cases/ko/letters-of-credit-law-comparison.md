@@ -4,7 +4,8 @@ name: "신용장: 관할권 비교"
 date: "2026-03-16"
 nationality: "국제"
 occupation: ["법률 분석", "비교법", "무역금융법"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Busan_Container_Terminal_2006.jpg/1280px-Busan_Container_Terminal_2006.jpg"
+imageCredit: "Niels Johannes, <a href=\"https://commons.wikimedia.org/wiki/File:Busan_Container_Terminal_2006.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Letter_of_credit"
 lastUpdated: "2026-03-16"
@@ -40,6 +41,11 @@ lastUpdated: "2026-03-16"
 
 한국 법원은 독립성의 원칙을 확고히 지지하며, 신용장상 은행의 의무가 기초 매매계약과 독립적임을 인정한다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="신용장 채무의 독립성을 거듭 확인해 온 대법원" loading="lazy" />
+<figcaption>신용장 채무의 독립성을 거듭 확인해 온 대법원.<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **대법원 2003다60828 판결(2003):** 법원은 신용장에 따른 확인은행의 지급 의무가 기초 매매계약에 관한 개설의뢰인과 수익자 간의 분쟁과 독립적이며, 은행은 상업 당사자 간에 제기되는 항변과 관계없이 적합한 제시를 이행해야 한다고 판시했다.
 
 **대법원 99다67602 판결(2000):** 법원은 개설은행이 기초 거래에서 발생하는 항변에 기초하여 지급을 거절할 수 없다고 재확인하여, 독립성 원칙이 한국 신용장법의 근본적 특징임을 확립했다.
@@ -59,6 +65,11 @@ lastUpdated: "2026-03-16"
 ### 엄격 일치 기준
 
 **대법원 2001다67600 판결(2002):** 법원은 엄격 일치 원칙을 채택하여, 은행이 서류가 외관상 적합한 제시를 구성하는지 여부를 합리적 주의로 심사해야 한다고 판시했다. 진정한 모호성을 야기하지 않는 서류 기재의 사소한 불일치는 지급 거절을 정당화하지 못할 수 있지만, 기준은 "기능적 동등성" 접근법보다 실질적으로 엄격하게 유지된다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Bill_of_lading%2C_steamer_Benton%2C_St._Louis%2C_July_28%2C_1890.jpg/1280px-Bill_of_lading%2C_steamer_Benton%2C_St._Louis%2C_July_28%2C_1890.jpg" alt="19세기 선하증권. 은행은 이런 선적서류를 신용장 조건과 엄격하게 대조한다" loading="lazy" />
+<figcaption>19세기 선하증권. 은행은 이런 선적서류를 신용장 조건과 엄격하게 대조한다.<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:Bill_of_lading,_steamer_Benton,_St._Louis,_July_28,_1890.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 최근 동향
 
@@ -130,6 +141,11 @@ lastUpdated: "2026-03-16"
 ### 독립성 원칙(Abstraktionsprinzip)
 
 독일의 추상성 원칙(Abstraktionsprinzip)은 신용장 의무의 독립성에 대한 강력한 법리적 기초를 제공한다. BGH는 확인 신용장에 따른 은행의 지급 의무가 기초 상거래와 분리(losgelöst)된다고 일관되게 판시해 왔다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="화환신용장 사건을 다루는 제11민사부가 있는 카를스루에의 독일 연방대법원(BGH)" loading="lazy" />
+<figcaption>화환신용장 사건을 다루는 제11민사부가 있는 카를스루에의 독일 연방대법원(BGH).<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 **BGH, 1998년 11월 10일(XI ZR 370/97):** 법원은 적합한 서류에 대한 확인은행의 지급 의무가 기초 매매계약과 독립적이며, 매수인과 매도인 간의 분쟁에 의해 영향받을 수 없다고 판시했다.
 

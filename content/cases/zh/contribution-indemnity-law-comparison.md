@@ -4,7 +4,8 @@ name: "分摊与补偿：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "侵权法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg"
+imageCredit: "Gerd Eichmann, <a href=\"https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Contribution_(law)"
 lastUpdated: "2026-03-16"
@@ -31,6 +32,11 @@ lastUpdated: "2026-03-16"
 ### 法律框架
 
 韩国的分摊与补偿方法以《民法典》关于共同侵权责任和连带债务的规定为基础，司法发展填补了法定框架的空白。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="位于首尔的韩国大法院大楼" loading="lazy" />
+<figcaption>韩国的追偿法理以《民法》共同侵权责任规定为基础，并由大法院判例填补成文法空白。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **《民法典》第760条——共同侵权行为（공동불법행위）：** 第760条第1款规定："数人共同实施侵权行为的，应对由此造成的损害承担连带赔偿责任。"第760条第2款将连带责任扩展至教唆者和帮助者。第760条第3款规定，在数个并发侵权行为人中无法确定实际加害人时，推定连带责任。
 
@@ -80,6 +86,11 @@ lastUpdated: "2026-03-16"
 
 **McDermott, Inc. v. AmClyde, 511 U.S. 202 (1994)：** 最高法院认定，在涉及和解与未和解侵权行为人的海事案件中，和解抵扣的按比例份额方法最能服务于公平利益，未和解被告仅对其比例份额的判决负责。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/1280px-US_Supreme_Court.JPG" alt="华盛顿特区的美国最高法院大楼" loading="lazy" />
+<figcaption>美国最高法院在McDermott, Inc. v. AmClyde案（1994年）中就海事案件的和解抵扣采纳了按比例分担方法。<span class="credit">Photo by Mr. Kjetil Ree., <a href="https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Knabe v. National Supply Division, 592 F.2d 841 (5th Cir. 1979)：** 在产品责任中适用比较分摊原则，认定分摊份额应基于相对过失而非均等分配。
 
 **Weyerhaeuser Co. v. Commercial Union Insurance Co., 142 Wash. 2d 654 (2000)：** 典型地展示了合同补偿解释的现代方法，要求明确无误的语言才能转移被补偿方自身过失的责任。
@@ -87,6 +98,11 @@ lastUpdated: "2026-03-16"
 ### 联邦法定分摊
 
 若干联邦法规创设了特定的分摊制度：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Wade_%28ABM%29_Superfund_Site.jpg/1280px-Wade_%28ABM%29_Superfund_Site.jpg" alt="宾夕法尼亚州切斯特的韦德（ABM）超级基金场地" loading="lazy" />
+<figcaption>CERCLA第113(f)条赋予对超级基金场地（如宾夕法尼亚州切斯特的这一场地）负有清理责任的各方按公平因素分摊的分担请求权。<span class="credit">Dwkaminski, <a href="https://commons.wikimedia.org/wiki/File:Wade_(ABM)_Superfund_Site.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 - **CERCLA第113(f)(1)条（42 U.S.C. Section 9613(f)(1)）：** 为对环境污染清理费用负有责任的当事人之间提供分摊权，基于公平因素进行分配。
 - **《证券交易法》第11(f)条（15 U.S.C. Section 77k(f)）：** 为依据第11条对证券注册说明书中重大错误陈述负有责任的人之间提供分摊。

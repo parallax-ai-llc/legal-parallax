@@ -12,6 +12,8 @@ export interface CaseMeta {
   nationality?: string;
   occupation?: string[];
   image?: string;
+  /** Author, source and license of `image`, as HTML. */
+  imageCredit?: string;
   socialLinks?: {
     wikipedia?: string;
     twitter?: string;
@@ -95,6 +97,7 @@ export function getAllCases(locale: string = "en"): CaseMeta[] {
           nationality: data.nationality,
           occupation: data.occupation,
           image: data.image,
+          imageCredit: data.imageCredit,
           socialLinks: data.socialLinks,
           lastUpdated: data.lastUpdated,
           fallback,
@@ -174,6 +177,7 @@ export async function getCase(id: string, locale: string = "en"): Promise<Case |
       nationality: data.nationality,
       occupation: data.occupation,
       image: data.image,
+      imageCredit: data.imageCredit,
       socialLinks: data.socialLinks,
       lastUpdated: data.lastUpdated,
       fallback,

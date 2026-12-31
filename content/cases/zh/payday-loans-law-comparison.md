@@ -4,7 +4,8 @@ name: "发薪日贷款监管：跨司法管辖区法律分析"
 date: "2026-03-11"
 nationality: "比较法"
 occupation: ["银行法", "消费者保护", "社会政策"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/CFPB_Consumer_Financial_Protection_Bureau_entrance_Washington_DC_2025-02-10_11-14-45.jpg/1280px-CFPB_Consumer_Financial_Protection_Bureau_entrance_Washington_DC_2025-02-10_11-14-45.jpg"
+imageCredit: "G. Edward Johnson, <a href=\"https://commons.wikimedia.org/wiki/File:CFPB_Consumer_Financial_Protection_Bureau_entrance_Washington_DC_2025-02-10_11-14-45.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Payday_loan"
 lastUpdated: "2026-03-11"
@@ -172,6 +173,11 @@ CCD II明确肯定了成员国施加利率上限的权力。截至2025年，各�
 ### ECHR判例法
 
 **Vaskrsić v. Slovenia（Application No. 31371/12, ECtHR, 2017年4月25日）：** 法院认定在使用不成比例的执行措施（出售申请人住房）追偿小额债务时，违反了第一议定书第1条。该案确立了各国有积极义务确保债务执行程序的比例性，与发薪日贷款的激进催收做法相关。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="欧洲人权法院所在地——斯特拉斯堡人权宫。" loading="lazy" />
+<figcaption>欧洲人权法院所在地——斯特拉斯堡人权宫。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Zolotas v. Greece (No. 2)（Application No. 66610/09, ECtHR, 2013年6月29日）：** 法院审理了对闲置银行账户收取利息的问题，认定违反了第一议定书第1条。该判决关于不成比例金融收费的原则与发薪日贷款展期的累积成本相关。
 

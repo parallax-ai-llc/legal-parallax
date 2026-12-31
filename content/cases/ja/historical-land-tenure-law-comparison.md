@@ -4,7 +4,8 @@ name: "土地保有制度：歴史的法比較"
 date: "2026-03-16"
 nationality: "歴史的"
 occupation: ["法制史", "比較法", "農業法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg"
+imageCredit: "Limbourg brothers / Barthélemy d'Eyck, <a href=\"https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_octobre.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Land_tenure"
 lastUpdated: "2026-03-16"
@@ -39,6 +40,11 @@ lastUpdated: "2026-03-16"
 
 **私有地**：農地、住宅、および果樹園の私的所有は初期王朝時代から証明されている。私有地は売買および相続が可能であったが、売買にはしばしば家族の同意が必要とされ、精巧な証人条項とともに文書化された。王の「白紙還元」勅令（シュメール語アマルギ、アッカド語アンドゥラールム、ヘブライ語デロル）の慣行――消費者債務の定期的取消しおよび債務拘束に売られた者の解放――は、小土地保有者を恒久的な土地喪失から保護した。最も有名なのはミーシャルム勅令であり、ハンムラビ王朝以降の王によって宣言された。マイケル・ハドソンの*...and forgive them their debts*（2018年）は、この慣行が古代経済の安定にとって中心的であったと主張している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Babylonian_Kassite_Kudurru_Boundary_Stone_Louvre_Museum.jpg/1280px-Babylonian_Kassite_Kudurru_Boundary_Stone_Louvre_Museum.jpg" alt="王による土地授与を記録したカッシート朝のクドゥル（境界石）、ルーヴル美術館。" loading="lazy" />
+<figcaption>王による土地授与を記録したカッシート朝のクドゥル（境界石）、ルーヴル美術館。<span class="credit">Ywpark2003, <a href="https://commons.wikimedia.org/wiki/File:Babylonian_Kassite_Kudurru_Boundary_Stone_Louvre_Museum.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ### エジプトの土地保有
 
 エジプトの土地保有はナイル渓谷に対するファラオの主権の枠組みの中で運営された。ウィルバー・パピルス（紀元前1143年頃）は古代の土地保有に関する最も重要な文書の一つであり、中エジプトの約60マイルに沿った保有を記録し、制度的および私的保有の複雑なモザイクを明らかにしている。神殿領（特にテーベのアメン大神殿の領地）、王室領、軍事付与地（カアト）、および私的小保有が共存していた。ファラオは王の勅令を通じて土地を再分配することができ、定期的なナイル川の洪水は再測量と再配分を必要とした。これは幾何学（ギリシャ語：「大地の測量」）の伝説的起源である。
@@ -54,6 +60,11 @@ lastUpdated: "2026-03-16"
 ローマの領土拡大は、征服された人々から没収された広大なager publicus（公有地）を生み出した。この土地は理論上ローマ市民への分配が可能であったが、実際には富裕な元老院議員および騎士身分の者が占有し、奴隷労働による大土地所有（ラティフンディア）を確立した。リキニウス・セクスティウス法案（紀元前367年）はager publicusの個人占有を500ユゲラ（約300エーカー）に制限したと伝えられるが、その執行は最小限であった。
 
 結果として生じた土地所有の集中は、小農が追放されるという社会的危機を生んだ。グラックス兄弟の土地改革はこれに対処しようとした。ティベリウス・グラックスのLex Agraria（紀元前133年）は、500ユゲラを超えるager publicus（息子1人につき250ユゲラを追加、最大息子2人分）を土地なき市民に30ユゲラの区画で再分配するための土地委員会を設立した。改革は暴力的に反対され、ティベリウスは殺害された。弟ガイウスが改革を継続した（紀元前123-121年）が、同様の運命に遭った。紀元前111年のLex Agraria（部分的碑文として現存、CIL I² 585）は残存するager publicusを事実上私有化し、再分配計画を終了させた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Eugene_Guillaume_-_the_Gracchi.jpg/1280px-Eugene_Guillaume_-_the_Gracchi.jpg" alt="ウジェーヌ・ギヨームの彫刻「グラックス兄弟」。ティベリウスとガイウスは公有地（ager publicus）の再分配を図った。" loading="lazy" />
+<figcaption>ウジェーヌ・ギヨームの彫刻「グラックス兄弟」。ティベリウスとガイウスは公有地（ager publicus）の再分配を図った。<span class="credit">Jean-Baptiste Claude Eugène Guillaume, <a href="https://commons.wikimedia.org/wiki/File:Eugene_Guillaume_-_the_Gracchi.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### ラティフンディア
 
@@ -128,6 +139,11 @@ lastUpdated: "2026-03-16"
 
 ドゥームズデイ・ブック（1086年）は、ノルマン征服から20年後に編纂され、イングランドの土地保有の驚異的なスナップショットを提供し、イングランドのほぼすべての所領の保有者、価値、および義務を記録している。それは国王から直接保有する約180人の直臣によって支配される景観、広範な教会の保有（イングランドの評価額の約4分の1）、および複雑なサブテナンシーのモザイクを明らかにしている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Domesday-book-1804x972.jpg/1280px-Domesday-book-1804x972.jpg" alt="ウィリアム征服王が命じた土地調査台帳ドゥームズデイ・ブック（1086年）。" loading="lazy" />
+<figcaption>ウィリアム征服王が命じた土地調査台帳ドゥームズデイ・ブック（1086年）。<span class="credit">Andrews, William, <a href="https://commons.wikimedia.org/wiki/File:Domesday-book-1804x972.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 荘園制
 
 荘園は地方レベルで農業生産を組織した。典型的な荘園の土地区分は以下を含む。
@@ -149,6 +165,11 @@ lastUpdated: "2026-03-16"
 **議会による囲い込み（18世紀-19世紀）**：議会の私法（1750年から1850年の間に4,000以上の囲い込み法、さらに1801年、1836年、および1845年の一般囲い込み法）によって達成された。これらは開放耕地の耕作帯、共有牧草地、および荒地を、コンパクトな個別所有の保有地に再分配したが、通常は大地主に有利に働き、共有権を失った小保有者やコテジャーの犠牲の上に成り立っていた。消滅した共有権に対する補償は名目上は提供されたが、しばしば不十分または名目的なものであった。
 
 囲い込み運動は激しい歴史学的論争の対象となってきた。古典的な批判的見解（ハモンド夫妻の*The Village Labourer*、1911年；E・P・トンプソンの*The Making of the English Working Class*、1963年）は農村の貧困層の追放と窮乏化を強調する。修正主義的学問（ロバート・C・アレンの*Enclosure and the Yeoman*、1992年）は囲い込みの影響がより多様であり、農業生産性の向上が重要であったと主張する。J・M・ニーソンの*Commoners: Common Right, Enclosure and Social Change in England, 1700-1820*（1993年）が最も均衡のとれた現代的取り扱いを提供する。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Enclosure_Award_and_Map_of_Brockford_Green%2C_1847.jpg/1280px-Enclosure_Award_and_Map_of_Brockford_Green%2C_1847.jpg" alt="サフォーク州ブロックフォード・グリーンの囲い込み裁定書と地図（1847年）。" loading="lazy" />
+<figcaption>サフォーク州ブロックフォード・グリーンの囲い込み裁定書と地図（1847年）。<span class="credit">Ministry of Agriculture, Fisheries and Food (MAFF), <a href="https://commons.wikimedia.org/wiki/File:Enclosure_Award_and_Map_of_Brockford_Green,_1847.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## コモンローの起源
 

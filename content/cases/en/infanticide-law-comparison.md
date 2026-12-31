@@ -4,7 +4,8 @@ name: "Infanticide: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Criminal Law", "Homicide Law", "Women's Rights"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Baby_hatch.jpg/1280px-Baby_hatch.jpg"
+imageCredit: "Tiia Monto, <a href=\"https://commons.wikimedia.org/wiki/File:Baby_hatch.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Infanticide"
 lastUpdated: "2026-03-11"
@@ -99,6 +100,11 @@ The case of Andrea Yates became the defining American case on infanticide and po
 
 All 50 states have enacted "safe haven" or "baby surrender" laws allowing parents to legally surrender newborns at designated locations (hospitals, fire stations, police stations) without criminal prosecution, provided the infant is unharmed. These laws aim to prevent infanticide by providing an alternative to abandonment.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Safe_Surrender_Site_San_Francisco_Fire_Station14.jpg/1280px-Safe_Surrender_Site_San_Francisco_Fire_Station14.jpg" alt="Safe Surrender Site sign at a San Francisco fire station" loading="lazy" />
+<figcaption>A &quot;Safe Surrender Site&quot; sign at a San Francisco fire station; all 50 states allow newborns to be surrendered at designated locations without prosecution.<span class="credit">Alexander Klink, <a href="https://commons.wikimedia.org/wiki/File:Safe_Surrender_Site_San_Francisco_Fire_Station14.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ## Germany
 
 ### Legal Framework -- Historical and Current
@@ -138,6 +144,11 @@ Germany has developed alternative mechanisms to prevent infanticide:
 
 **Babyklappe (Baby Hatch):** First established in Hamburg in 2000, baby hatches allow mothers to anonymously surrender newborns in a safe, warm, monitored container. Approximately 100 baby hatches operate across Germany.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Route_to_baby_hatch.jpg/1280px-Route_to_baby_hatch.jpg" alt="Sign pointing to the baby hatch at Klinikum Augsburg" loading="lazy" />
+<figcaption>Signage to the Babyklappe at Klinikum Augsburg; about 100 baby hatches operate in Germany alongside confidential birth under the 2014 Act.<span class="credit">Tiia Monto, <a href="https://commons.wikimedia.org/wiki/File:Route_to_baby_hatch.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **Confidential Birth (Vertrauliche Geburt):** The Act on the Expansion of Assistance for Pregnant Women and the Regulation of Confidential Birth (Gesetz zum Ausbau der Hilfen für Schwangere und zur Regelung der vertraulichen Geburt, 2014) allows women to give birth under medical supervision while keeping their identity confidential. The child's right to know their origins is preserved through sealed records accessible at age 16.
 
 ## ECHR & EU
@@ -149,6 +160,11 @@ Germany has developed alternative mechanisms to prevent infanticide:
 **Kontrová v. Slovakia (Application No. 7510/04, Judgment of May 31, 2007):** While addressing domestic violence rather than infanticide directly, the Court established that state authorities' failure to protect children known to be at risk of violence from family members violates Article 2. This principle extends to situations where authorities are aware of risk factors for infanticide.
 
 **Article 3 -- Prohibition of Torture and Inhuman Treatment:** Relevant in cases where infants survive attempted infanticide and suffer lasting injuries.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="European Court of Human Rights, Strasbourg" loading="lazy" />
+<figcaption>The European Court of Human Rights, whose Article 2 case law requires effective criminal-law protection of life, including that of newborns.<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### European Comparative Landscape
 

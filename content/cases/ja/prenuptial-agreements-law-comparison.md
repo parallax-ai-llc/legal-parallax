@@ -4,7 +4,8 @@ name: "婚前契約：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["家族法", "契約法", "財産法"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Weddingring.JPG/1280px-Weddingring.JPG"
+imageCredit: "CLW at English Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Weddingring.JPG\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Prenuptial_agreement"
 lastUpdated: "2026-03-11"
@@ -68,6 +69,11 @@ lastUpdated: "2026-03-11"
 ### 司法的取扱い
 
 婚前契約の希少性のため、韓国の判例法は限られている。大法院は、第839条の2に基づく財産分割請求権は婚姻関係から生じる独立した権利であり、事前の合意によって放棄することはできないとする広範な原則を示している（대법원 2000므837、2002年）。これは資産保護を求める富裕層にとって婚前契約の有用性を大きく制限している。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_%282020%29.jpg/1280px-Supreme_Court_of_Korea_%282020%29.jpg" alt="ソウル・瑞草洞にある韓国大法院の庁舎。" loading="lazy" />
+<figcaption>ソウル・瑞草洞にある韓国大法院の庁舎。<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ## 米国
 
@@ -143,6 +149,11 @@ UPMAAはUPAAを更新し、婚後契約にも適用範囲を拡大した。主�
 ### 核心領域（Kernbereich）原則
 
 連邦通常裁判所は、BGH XII ZR 265/99（2004年3月11日）から始まる一連の判決を通じてKernbereich原則を発展させた。同原則は以下を確立する：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg/1280px-Bundesgerichtshof%2C_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg" alt="2004年に夫婦財産契約の核心領域(Kernbereich)理論を示したカールスルーエの連邦通常裁判所。" loading="lazy" />
+<figcaption>2004年に夫婦財産契約の核心領域(Kernbereich)理論を示したカールスルーエの連邦通常裁判所。<span class="credit">Sitacuisses, <a href="https://commons.wikimedia.org/wiki/File:Bundesgerichtshof,_Erbgro%C3%9Fherzogliches_Palais_Karlsruhe_2014-03-12_IMGP6688.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 de</a></span></figcaption>
+</figure>
 
 **三層の保護序列：**
 

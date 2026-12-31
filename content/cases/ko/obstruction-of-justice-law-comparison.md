@@ -4,7 +4,8 @@ name: "사법 방해: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["형법", "사법 절차", "법원 소송 절차"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Watergate_complex.jpg/1280px-Watergate_complex.jpg"
+imageCredit: "U.S. District Court for the District of Columbia, <a href=\"https://commons.wikimedia.org/wiki/File:Watergate_complex.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Obstruction_of_justice"
 lastUpdated: "2026-03-11"
@@ -85,6 +86,11 @@ lastUpdated: "2026-03-11"
 
 **국가정보원(NIS) 증거 인멸 사건(2017):** 전직 국정원장들은 2012년 대통령 선거 기간 중 불법 민간인 감시 및 정치 개입과 관련된 문서 및 디지털 기록의 조직적 파기를 지시한 혐의로 제155조에 따라 기소되었다. 이 사건은 사법 감시를 회피하려 한 고위 정보 관리들에 대한 증거인멸 조항의 적용을 부각시켰다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg/1280px-Constitutional_Court_of_Korea_%282015%29.jpg" alt="서울의 헌법재판소 청사" loading="lazy" />
+<figcaption>2017년 3월 박근혜 대통령 탄핵을 인용한 헌법재판소.<span class="credit">Wei-Te Wong, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Korea_(2015).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
+
 ## 미국
 
 ### 법률 체계
@@ -102,6 +108,11 @@ lastUpdated: "2026-03-11"
 - **18 U.S.C. section 1519 -- 연방 수사에서의 기록 파기, 변경 또는 위조:** 2002년 Sarbanes-Oxley Act의 일부로 제정된 이 조항은 연방 수사 또는 절차를 방해, 영향 또는 저해할 의도로 기록, 문서 또는 유체물을 고의로 파기하거나 은닉하는 행위를 광범위하게 처벌하며, 해당 절차가 당시 계류 중이었는지 여부를 불문한다.
 
 - **18 U.S.C. section 1001 -- 허위 진술:** 엄밀히 제73장 밖에 있지만, 이 조항은 연방 요원에게 또는 연방 절차에서 고의로 중대한 허위 진술을 하는 행위를 처벌한다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Enron_Complex.jpg/1280px-Enron_Complex.jpg" alt="휴스턴의 옛 엔론 본사 건물" loading="lazy" />
+<figcaption>휴스턴의 옛 엔론 본사. 엔론·아서 앤더슨 사태를 계기로 의회는 2002년 사베인스-옥슬리법에 18 U.S.C. 제1519조를 신설했다.<span class="credit">Alex, <a href="https://commons.wikimedia.org/wiki/File:Enron_Complex.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 ### 범죄 구성요건
 
@@ -147,6 +158,11 @@ lastUpdated: "2026-03-11"
 **United States v. Stewart (2004):** 마사 스튜어트는 ImClone Systems 주식 매각과 관련하여 공모, 사법 방해 및 연방 수사관에 대한 허위 진술 혐의로 유죄 판결을 받았다. 내부자거래 자체로는 기소되지 않았다. 스튜어트는 5개월 징역과 5개월 가택구금을 선고받아, 수사 방해가 수사 대상 행위보다 더 심각한 결과를 초래할 수 있다는 원칙을 입증하였다.
 
 **Fischer v. United States, 603 U.S. ___ (2024):** 대법원은 18 U.S.C. section 1512(c)(2)의 적용 범위를 축소하여, 동 조항의 적용은 피고인의 행위가 증거나 기록과 일정한 관련성을 가져야 하며, 공식 절차를 방해하는 모든 행위에 대한 포괄 조항으로 기능할 수 없다고 판시하였다. 이 결정은 2021년 1월 6일 국회의사당 침입 참가자들의 기소에 중대한 영향을 미쳤다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Martha_Stewart_David_Shankbone_2010.jpg/1280px-Martha_Stewart_David_Shankbone_2010.jpg" alt="2010년의 마사 스튜어트" loading="lazy" />
+<figcaption>2004년 사법방해와 연방 수사관에 대한 허위 진술로 유죄 판결을 받은 마사 스튜어트.<span class="credit">David Shankbone, <a href="https://commons.wikimedia.org/wiki/File:Martha_Stewart_David_Shankbone_2010.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ## 독일
 
@@ -197,6 +213,11 @@ lastUpdated: "2026-03-11"
 
 **폭스바겐 배출가스 스캔들 -- 증거 인멸 절차(2015-진행 중):** "디젤게이트" 배출가스 사기와 관련하여 독일 검찰은 폭스바겐 직원들이 계류 중인 수사와 관련된 문서 및 통신 기록을 파기하거나 은닉한 혐의를 수사하였다. 다수의 직원이 임박한 규제 수사를 인지한 후 휴대전화와 서버에서 데이터를 삭제한 혐의로 형벌 방해 관련 혐의에 직면하여, 현대 규제 환경에서 기업의 사법 방해에 대한 제258조의 적용을 예시하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/BGH_-_Palais_2.JPG/1280px-BGH_-_Palais_2.JPG" alt="카를스루에의 연방대법원(BGH) 청사" loading="lazy" />
+<figcaption>독일 형사사건의 최고법원인 카를스루에의 연방대법원(Bundesgerichtshof).<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_2.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ## ECHR 및 EU
 
 ### 법률 체계
@@ -239,6 +260,11 @@ EU는 역사적으로 부문별 수단을 통해 사법 방해를 다루어 왔�
 **Kress v. France (2001):** 재판소는 사법 절차에서의 공정성의 외관을 다루었으며, 투표권이 없더라도 Conseil d'Etat의 심의에 정부위원이 참여하는 것이 제6조를 위반한다고 판결하여, 공정한 절차에 대한 구조적 장애에 반하는 기준을 확립하였다.
 
 **Navalnyy v. Russia (2018):** 대재판부는 야당 지도자 알렉세이 나발니의 반복적인 체포, 구금 및 기소가 정치적 동기에 의한 것이며, 협약이 정한 목적 이외의 목적으로 권리를 제한한 것이라고 판결하여(제18조와 제5조의 결합), 정치적 목적을 위한 사법 체계의 도구화가 여러 협약 조항을 동시에 위반하는 체계적 방해의 형태를 구성한다고 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="유럽인권재판소 법정" loading="lazy" />
+<figcaption>스트라스부르 유럽인권재판소의 법정.<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 ### EU 지침 이행
 

@@ -4,7 +4,8 @@ name: "大宪章：历史法律比较"
 date: "2026-03-16"
 nationality: "历史"
 occupation: ["法律史", "比较法", "宪法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/1280px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg"
+imageCredit: "King John of England and the barons, <a href=\"https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Magna_Carta"
 lastUpdated: "2026-03-16"
@@ -29,6 +30,11 @@ lastUpdated: "2026-03-16"
 ### 王室正义及其局限
 
 美索不达米亚法律传统为大宪章提供了具有启发性的对比，因为它展示了一种主权权力仅受主权者自身理解约束而非外部法律机制约束的体系。汉穆拉比在序言中宣称其目的是"使正义在国土上盛行"，但这种对正义的承诺是王室特权，而非臣民可执行的权利。米沙鲁姆法令——定期颁布的取消某些债务和释放债务奴隶的皇家法令——代表的是王室恩惠之举，而非对民众要求的回应。阿米-萨杜卡法令（约公元前1646年）就是一例：它是自上而下的仁慈之举，而非在胁迫下做出的让步。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Milkau_Oberer_Teil_der_Stele_mit_dem_Text_von_Hammurapis_Gesetzescode_369-2.jpg" alt="刻有《汉谟拉比法典》的石碑上部(卢浮宫)" loading="lazy" />
+<figcaption>刻有《汉谟拉比法典》的石碑上部(卢浮宫)<span class="credit">Luestling, <a href="https://commons.wikimedia.org/wiki/File:Milkau_Oberer_Teil_der_Stele_mit_dem_Text_von_Hammurapis_Gesetzescode_369-2.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 埃及法老意识形态同样将主权者置于法律约束之上。法老是玛阿特（正义与宇宙秩序）的化身；他施行正义但不受其约束。《美利卡拉的教诲》（约公元前2050年）劝告法老"行正义以长存于世"，但这是道德劝诫而非法律义务。统治者可以被与自己臣民订立的书面协议所约束的概念——大宪章的核心创新——在古代近东政治思想中找不到对应物。
 
@@ -55,6 +61,11 @@ lastUpdated: "2026-03-16"
 ### 韦斯巴芗授权法
 
 Lex de Imperio Vespasiani（公元69年）——现存的青铜板记录了元老院和人民正式授予韦斯巴芗皇权——表明即使在帝制时期，罗马宪法思想仍保留着帝权源于人民委托授予而非固有王权的虚构。这一原则——即主权权威源于共同体并以信托形式持有——恰恰是大宪章及其后继文件所依据的宪法理论。14世纪法学家巴托鲁斯·德·萨索费拉托明确将Lex de imperio与当代宪法理论联系起来，论证罗马人民即使在将权力委托给皇帝之后仍保留最终主权。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Lex_De_Imperio_Vespasiani_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg/1280px-Lex_De_Imperio_Vespasiani_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg" alt="《韦斯巴芗统治权法》(Lex de imperio Vespasiani)青铜铭板,罗马卡比托利欧博物馆" loading="lazy" />
+<figcaption>《韦斯巴芗统治权法》(Lex de imperio Vespasiani)青铜铭板,罗马卡比托利欧博物馆<span class="credit">José Luiz, <a href="https://commons.wikimedia.org/wiki/File:Lex_De_Imperio_Vespasiani_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 东亚法律
 
@@ -96,6 +107,11 @@ Lex de Imperio Vespasiani（公元69年）——现存的青铜板记录了元�
 
 匈牙利金玺诏书（Aranybulla）由安德鲁二世国王于1222年颁布——仅在大宪章之后七年——是最接近的欧洲大陆对应物。与大宪章一样，它是不满的贵族从国王那里争取来的；与大宪章一样，它涉及征税、司法程序和国王对臣民的义务。金玺诏书第31条授予贵族明确的武装抵抗权（ius resistendi）以对抗违反其条款的国王——这一条款比大宪章第61条更为激进，并正式有效直至1687年被废除。两份文件之间的平行关系表明的不是直接影响，而是一种共同的欧洲封建文化为类似的政治问题产生了类似的宪法解决方案。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/II._Andr%C3%A1s_aranybull%C3%A1ja.jpg/500px-II._Andr%C3%A1s_aranybull%C3%A1ja.jpg" alt="匈牙利国王安德烈二世颁布的《金玺诏书》(1222年)" loading="lazy" />
+<figcaption>匈牙利国王安德烈二世颁布的《金玺诏书》(1222年)<span class="credit">Unknown author, <a href="https://commons.wikimedia.org/wiki/File:II._Andr%C3%A1s_aranybull%C3%A1ja.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 阿拉贡联盟特权（1287年）
 
 1287年从阿方索三世国王那里争取来的阿拉贡联盟特权在约束王权方面甚至超越了大宪章。它授权阿拉贡贵族在现任国王侵犯其自由时选举新国王，并设立了阿拉贡大法官（Justicia de Aragon）作为独立的司法官员裁决王室与贵族之间的纠纷。著名的（虽然可能是杜撰的）阿拉贡加冕誓词——"我们，与你一样尊贵的人，向你——并不比我们更优越的人——宣誓，接受你为我们的国王，只要你遵守我们的一切自由和法律；否则，不然"——捕捉了封建宪政主义的精神，正是这种精神产生了大宪章及其大陆对应物。
@@ -110,13 +126,28 @@ Lex de Imperio Vespasiani（公元69年）——现存的青铜板记录了元�
 
 大宪章从封建协议转变为宪法标志主要是爱德华·柯克（1552-1634年）的功劳。在其《法学总论》第二卷（1642年遗著出版）中，柯克将第39条的"本国法律"（per legem terrae）重新解释为等同于"正当程序"（due process of law），并将宪章解读为对诺曼征服之前即已存在的古老自由的确认。虽然柯克的历史主张大多是虚构的——他所援引的"古老宪政"是一种回溯性建构——但他的解释产生了巨大影响。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Magna_Carta_Monument%2C_Runnymede%2C_Surrey_-_June_2021_-_01.jpg/1280px-Magna_Carta_Monument%2C_Runnymede%2C_Surrey_-_June_2021_-_01.jpg" alt="1215年大宪章盖印地萨里郡兰尼米德的大宪章纪念碑" loading="lazy" />
+<figcaption>1215年大宪章盖印地萨里郡兰尼米德的大宪章纪念碑<span class="credit">Mark, <a href="https://commons.wikimedia.org/wiki/File:Magna_Carta_Monument,_Runnymede,_Surrey_-_June_2021_-_01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 人身保护令
 
 柯克将其追溯至大宪章的人身保护令（habeas corpus）在14和15世纪发展为一种独立的法律救济。1679年《人身保护令法》将程序正式化，要求狱卒将囚犯带到法院面前并出示合法拘留理由。该令状被输出到美洲殖民地，在那里被写入美国宪法（第一条第九款第二项）作为仅在叛乱或入侵情况下可暂停的权利。从大宪章通过普通法到现代宪法实践的令状谱系展示了该文件非凡的生成力。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Sir_Edward_Coke.jpg/500px-Sir_Edward_Coke.jpg" alt="将大宪章重新诠释为自由根本保障的爱德华·柯克爵士" loading="lazy" />
+<figcaption>将大宪章重新诠释为自由根本保障的爱德华·柯克爵士<span class="credit">John Payne, <a href="https://commons.wikimedia.org/wiki/File:Sir_Edward_Coke.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
+
 ### 跨大西洋影响
 
 大宪章对美国宪政主义的影响主要通过柯克的《法学总论》、约翰·洛克的《政府论》（1689年）和威廉·布莱克斯通的《英格兰法律评论》（1765-1769年）传播。第五修正案的正当程序条款（"未经正当法律程序，不得剥夺任何人的生命、自由或财产"）直接呼应了第39条。第十四修正案（1868年）将这一保障扩展至对抗州政府的行为，创建了现代实质性正当程序判例法的宪法框架。从这个意义上说，大宪章的影响远远超越了其最初的封建背景，为其13世纪作者无法想象的原则提供了文本基础。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_%28page_1%29.jpg/1280px-Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_%28page_1%29.jpg" alt="美国《权利法案》(1789年)" loading="lazy" />
+<figcaption>美国《权利法案》(1789年)<span class="credit">U.S. National Archives and Records Administration, <a href="https://commons.wikimedia.org/wiki/File:Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_(page_1).jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ## 历史意义与现代遗产
 

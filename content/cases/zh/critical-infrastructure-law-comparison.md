@@ -4,7 +4,8 @@ name: "关键基础设施保护：跨司法管辖区比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "网络安全法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Colonial_Pipeline_Marker.jpg/1280px-Colonial_Pipeline_Marker.jpg"
+imageCredit: "Elliott R. Plack, <a href=\"https://commons.wikimedia.org/wiki/File:Colonial_Pipeline_Marker.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Critical_infrastructure_protection"
 lastUpdated: "2026-03-16"
@@ -130,6 +131,11 @@ lastUpdated: "2026-03-16"
 
 德国拥有欧洲最发达的关键基础设施保护制度之一，以逐步加强的《BSI法》为核心：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Bonn%2C_Bundesamt_f%C3%BCr_Sicherheit_in_der_Informationstechnik.jpg/1280px-Bonn%2C_Bundesamt_f%C3%BCr_Sicherheit_in_der_Informationstechnik.jpg" alt="波恩戈德斯贝格大道上的联邦信息安全局（BSI）大楼" loading="lazy" />
+<figcaption>位于波恩的联邦信息安全局（BSI）依据《BSI法》和《IT安全法2.0》监管关键基础设施（KRITIS）运营者。<span class="credit">Wolkenkratzer, <a href="https://commons.wikimedia.org/wiki/File:Bonn,_Bundesamt_f%C3%BCr_Sicherheit_in_der_Informationstechnik.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **《BSI法》（BSI-Gesetz, BSIG）：** 确立联邦信息安全局（Bundesamt für Sicherheit in der Informationstechnik——BSI）为中央网络安全主管机关。经《IT安全法2.0》（2021年）修订的《BSI法》界定了关键基础设施运营商的义务和BSI的监管权力。
 
 **《IT安全法1.0》（IT-Sicherheitsgesetz，2015年）：** 德国首部综合性网络安全法规，要求关键基础设施运营商（KRITIS-Betreiber）实施适当的组织和技术措施以保护其IT系统，并向BSI报告重大IT安全事件。
@@ -195,6 +201,11 @@ BSI-KritisV在以下部门定义了具有特定数值阈值的关键基础设施
 
 NIS2指令于2022年12月14日通过，要求2024年10月17日前转化，是欧盟历史上最具雄心的网络安全立法。主要条款包括：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="布鲁塞尔欧盟委员会总部贝尔莱蒙大楼" loading="lazy" />
+<figcaption>2022年12月14日通过的NIS2指令要求成员国在2024年10月17日前完成国内法转化。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **扩大的范围：** 与原始NIS指令相比，NIS2大幅拓宽了受监管实体的范围：
 
 - **基本实体（附件I——11个部门）：** 能源（电力、石油、天然气、氢能、区域供热）；交通（航空、铁路、水运、公路）；银行业；金融市场基础设施；卫生；饮用水；废水；数字基础设施；ICT服务管理（B2B）；公共行政；航天。
@@ -241,6 +252,11 @@ NIS2指令于2022年12月14日通过，要求2024年10月17日前转化，是欧
 ### 欧洲人权法院层面
 
 虽然欧洲人权法院不直接规制网络安全，但已承认相关义务：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="斯特拉斯堡欧洲人权法院审判庭" loading="lazy" />
+<figcaption>大审判庭在Bărbulescu v. Romania案（2017年）中探讨了国家依第8条保护数字通信的积极义务。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **第8条（私人生活权）：** 各国有积极义务保护个人的个人数据和数字通信免受干扰，包括确保处理个人数据的系统具有充分的网络安全。在Bărbulescu诉罗马尼亚案（申诉号61496/08，2017年）中，大审判庭强调了保障电子通信保密性的重要性。
 

@@ -4,7 +4,8 @@ name: "盗窃和larceny：跨司法管辖区比较"
 date: "2024-05-15"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "比较法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Pickpocket_warning_sign,_train_station,_Turin,_Italy_(17783621312)_(fixed).jpg/1280px-Pickpocket_warning_sign,_train_station,_Turin,_Italy_(17783621312)_(fixed).jpg"
+imageCredit: "Cory Doctorow from Beautiful Downtown Burbank, USA, <a href=\"https://commons.wikimedia.org/wiki/File:Pickpocket_warning_sign,_train_station,_Turin,_Italy_(17783621312)_(fixed).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Theft"
 lastUpdated: "2026-03-11"
@@ -43,6 +44,11 @@ lastUpdated: "2026-03-11"
 ### 著名案例
 
 **最高法院判决2017Do16249：** 法院澄清了盗窃和欺诈之间的界限，认为当某人通过欺骗获得物品的实际占有但所有人保留拟制占有时，夺取该物品构成盗窃而非欺诈。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Supreme_Court_of_Korea_(2020).jpg/1280px-Supreme_Court_of_Korea_(2020).jpg" alt="首尔的韩国大法院" loading="lazy" />
+<figcaption>首尔的韩国大法院<span class="credit">Seoul Institute, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 **宪法法院判决2020Hun-Ba3 (2024)：** 法院推翻了第344条中的全面家庭盗窃豁免，认为它通过不论情况一概禁止起诉，侵犯了受害者的财产权和平等保护权。
 
@@ -128,6 +134,11 @@ lastUpdated: "2026-03-11"
 ### 著名案例
 
 **BGH 1 StR 525/18 (2019)：** 联邦最高法院（Bundesgerichtshof）澄清，如果犯罪人意识到该刀的存在并能轻易接触，那么例行携带且与盗窃无关的折叠刀仍使该罪行符合第244条下武装盗窃的条件。这一严格解释受到刑事辩护律师的批评，认为不成比例。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg/1280px-Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg" alt="卡尔斯鲁厄的德国联邦最高法院" loading="lazy" />
+<figcaption>卡尔斯鲁厄的德国联邦最高法院<span class="credit">Gerd Eichmann, <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe-Bundesgerichtshof-02-2018-gje.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **BVerfG 2 BvR 1895/19 (2020)：** 联邦宪法法院维持了第244条第(4)款下住宅入室1年的提高最低刑期，认为鉴于入室对受害者的严重心理影响，这是相称的。
 

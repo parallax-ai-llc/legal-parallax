@@ -4,7 +4,8 @@ name: "ESG披露监管：跨法域比较"
 date: "2026-03-16"
 nationality: "全球"
 occupation: ["法律分析", "比较法", "公司治理"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg/1280px-Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters%2C_Washington%2C_D.C.jpg"
+imageCredit: "David (Flickr user: dbking), <a href=\"https://commons.wikimedia.org/wiki/File:Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters,_Washington,_D.C.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Environmental,_social,_and_corporate_governance"
 lastUpdated: "2026-03-16"
@@ -131,6 +132,11 @@ SEC规则立即面临来自行业团体（认为SEC超越了法定授权）和�
 
 CSRD（Directive 2022/2464）于2022年12月14日通过，从根本上改革了欧盟可持续发展报告。它替代并扩展了NFRD，将强制报告范围从NFRD下约11,700家公司扩大到约50,000家公司。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/1280px-Berlaymont_building_2015.jpg" alt="位于布鲁塞尔的欧盟委员会总部贝尔莱蒙大厦。" loading="lazy" />
+<figcaption>位于布鲁塞尔的欧盟委员会总部贝尔莱蒙大厦。<span class="credit">Andersen Pecorone, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
+
 ### 分阶段适用
 
 | 阶段 | 生效日期 | 覆盖公司 |
@@ -175,6 +181,11 @@ Regulation (EU) 2020/852建立了环境可持续经济活动的分类体系，�
 ### 欧洲人权法院维度
 
 欧洲人权法院尚未直接处理ESG披露问题，但其在第8条（私人和家庭生活权）和第10条（言论自由权，包括获取信息的权利）下关于环境信息权的判例支持获取企业环境数据。在Guerra v. Italy案（1998年）中，法院裁定各国有向受影响社区提供环境信息的积极义务，确立了可延伸到企业可持续发展披露的原则。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/KlimaSeniorinnen_vor_dem_dem_Europ%C3%A4ischen_Gerichtshof_f%C3%BCr_Menschenrechte.jpg" alt="2024年就气候义务作出判决的欧洲人权法院前的瑞士“气候长者”成员。" loading="lazy" />
+<figcaption>2024年就气候义务作出判决的欧洲人权法院前的瑞士“气候长者”成员。<span class="credit">Womenforwiki (wfw), <a href="https://commons.wikimedia.org/wiki/File:KlimaSeniorinnen_vor_dem_dem_Europ%C3%A4ischen_Gerichtshof_f%C3%BCr_Menschenrechte.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比较分析
 

@@ -4,7 +4,8 @@ name: "重要インフラ保護：法域横断的比較"
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "サイバーセキュリティ法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Colonial_Pipeline_Marker.jpg/1280px-Colonial_Pipeline_Marker.jpg"
+imageCredit: "Elliott R. Plack, <a href=\"https://commons.wikimedia.org/wiki/File:Colonial_Pipeline_Marker.jpg\">Wikimedia Commons</a>, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\">CC0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Critical_infrastructure_protection"
 lastUpdated: "2026-03-16"
@@ -130,6 +131,11 @@ EUの統一的なNIS2アプローチとは異なり、米国は主にセクタ�
 
 ドイツは欧州で最も発展した重要インフラ保護制度の一つを有しており、BSI法を基盤として段階的に強化されてきた：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Bonn%2C_Bundesamt_f%C3%BCr_Sicherheit_in_der_Informationstechnik.jpg/1280px-Bonn%2C_Bundesamt_f%C3%BCr_Sicherheit_in_der_Informationstechnik.jpg" alt="ボンのゴーデスベルガー通りにある連邦情報セキュリティ庁（BSI）の建物" loading="lazy" />
+<figcaption>ボンの連邦情報セキュリティ庁（BSI）は、BSI法およびITセキュリティ法2.0に基づき重要インフラ（KRITIS）事業者を監督している。<span class="credit">Wolkenkratzer, <a href="https://commons.wikimedia.org/wiki/File:Bonn,_Bundesamt_f%C3%BCr_Sicherheit_in_der_Informationstechnik.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 **BSI法（BSI-Gesetz, BSIG）：** 連邦情報セキュリティ庁（Bundesamt für Sicherheit in der Informationstechnik――BSI）を中央サイバーセキュリティ機関として設立する。ITセキュリティ法2.0（2021年）により改正されたBSI法は、重要インフラ事業者の義務とBSIの監督権限を定義している。
 
 **ITセキュリティ法1.0（IT-Sicherheitsgesetz、2015年）：** ドイツ初の包括的なサイバーセキュリティ法であり、重要インフラ事業者（KRITIS-Betreiber）に対しITシステムの保護のための適切な組織的・技術的対策の実施と、重大なITセキュリティインシデントのBSIへの報告を義務付けた。
@@ -195,6 +201,11 @@ ITセキュリティ法2.0はBSIの執行手段を大幅に強化した：
 
 2022年12月14日に採択され、2024年10月17日までの国内法化を要求するNIS2指令は、EU史上最も野心的なサイバーセキュリティ法である。主な規定は以下を含む：
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/1280px-Berlaymont_building_Brussels.jpg" alt="ブリュッセルの欧州委員会本部ベルレモン・ビル" loading="lazy" />
+<figcaption>2022年12月14日に採択されたNIS2指令は、加盟国に2024年10月17日までの国内法化を求めた。<span class="credit">KenSwe72, <a href="https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 **拡大された対象範囲：** NIS2は旧NIS指令と比較して規制対象事業体の範囲を劇的に拡大している：
 
 - **重要事業体（附属書I――11セクター）：** エネルギー（電力、石油、ガス、水素、地域暖房）；交通（航空、鉄道、水上、道路）；銀行；金融市場インフラ；医療；飲料水；下水；デジタルインフラ；ICTサービス管理（B2B）；行政；宇宙。
@@ -241,6 +252,11 @@ EUサイバーセキュリティ機関（ENISA）はNIS2のもとで中心的な
 ### ECHRの側面
 
 ECHRはサイバーセキュリティを直接規制していないが、欧州人権裁判所は関連する義務を認めている：
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="ストラスブールの欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>大法廷はBărbulescu v. Romania（2017年）で、デジタル通信を保護する第8条上の国家の積極的義務を扱った。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **第8条（私生活に対する権利）：** 各国は個人の個人データおよびデジタル通信を干渉から保護する積極的義務を有しており、個人データを処理するシステムの適切なサイバーセキュリティの確保を含む。Bărbulescu対ルーマニア事件（申立番号61496/08、2017年）において、大法廷は電子通信の秘密性の保護の重要性を強調した。
 

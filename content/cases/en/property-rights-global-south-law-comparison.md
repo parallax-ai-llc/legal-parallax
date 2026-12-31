@@ -4,7 +4,8 @@ name: "Property Ownership Rights: Global South Legal Comparison"
 date: "2026-03-17"
 nationality: "Global South"
 occupation: ["Legal Analysis", "Comparative Law", "Property Law"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Rocinha_rio_de_janeiro_panorama_2010.jpg/1280px-Rocinha_rio_de_janeiro_panorama_2010.jpg"
+imageCredit: "chensiyuan, <a href=\"https://commons.wikimedia.org/wiki/File:Rocinha_rio_de_janeiro_panorama_2010.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Property_law"
 lastUpdated: "2026-03-17"
@@ -98,6 +99,11 @@ The Limitation Act 1963 provides for adverse possession: 12 years for private la
 ### Nigeria: Rights of Occupancy Under the Land Use Act
 
 The Land Use Act transformed all previous forms of land tenure -- freehold, leasehold, customary ownership -- into rights of occupancy:
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/5th_Avenue_Road%2C_Egbeda%2C_Lagos.jpg/1280px-5th_Avenue_Road%2C_Egbeda%2C_Lagos.jpg" alt="A street in Egbeda, Lagos; Nigerian land is held under statutory rights of occupancy." loading="lazy" />
+<figcaption>A street in Egbeda, Lagos; Nigerian land is held under statutory rights of occupancy.<span class="credit">Fachab, <a href="https://commons.wikimedia.org/wiki/File:5th_Avenue_Road,_Egbeda,_Lagos.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 **Statutory Right of Occupancy (Urban Land):** Granted by the Governor for urban land. The holder acquires a right akin to leasehold but: (a) the right is alienable only with the Governor's consent (section 22), (b) the Governor may revoke it for public interest or breach of conditions (section 28), and (c) compensation upon revocation covers only improvements, not the land itself.
 

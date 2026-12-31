@@ -4,7 +4,8 @@ name: "Deposit Insurance: A Cross-Jurisdictional Legal Analysis"
 date: "2026-03-11"
 nationality: "Comparative"
 occupation: ["Banking Law", "Financial Regulation", "Consumer Protection"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/2/20/FDIC_Headquarters.jpg"
+imageCredit: "Federa Deposit Insurance Corporation, <a href=\"https://commons.wikimedia.org/wiki/File:FDIC_Headquarters.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deposit_insurance"
 lastUpdated: "2026-03-11"
@@ -56,6 +57,11 @@ KDIC performs several roles beyond deposit payouts:
 | Financial institution examination | Depositor Protection Act Article 21 |
 | Recovery of public funds | Special Act on Public Fund Recovery |
 | Moral hazard prevention | Depositor Protection Act Articles 21-2 |
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/KDIC_Building.JPG/1280px-KDIC_Building.JPG" alt="Headquarters of the Korea Deposit Insurance Corporation (KDIC)" loading="lazy" />
+<figcaption>Headquarters of the Korea Deposit Insurance Corporation (KDIC)<span class="credit">Kianpark, <a href="https://commons.wikimedia.org/wiki/File:KDIC_Building.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### Resolution Framework
 
@@ -118,6 +124,11 @@ The failures of Silicon Valley Bank (March 10, 2023), Signature Bank (March 12, 
 - SVB had approximately $175 billion in deposits, of which approximately 94 percent were uninsured
 - The FDIC, Federal Reserve, and Treasury invoked the "systemic risk exception" under 12 U.S.C. § 1823(c)(4)(G) to protect all depositors, including uninsured depositors
 - This action prompted congressional debate about raising the FDIC coverage limit, with proposals ranging from $2 million (for business accounts) to unlimited coverage
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/3003_West_Tasman_Drive_entrance%2C_Santa_Clara%2C_California.jpg/1280px-3003_West_Tasman_Drive_entrance%2C_Santa_Clara%2C_California.jpg" alt="Former headquarters of Silicon Valley Bank in Santa Clara, California, whose collapse in March 2023 led regulators to protect all deposits" loading="lazy" />
+<figcaption>Former headquarters of Silicon Valley Bank in Santa Clara, California, whose collapse in March 2023 led regulators to protect all deposits<span class="credit">Minh Nguyen, <a href="https://commons.wikimedia.org/wiki/File:3003_West_Tasman_Drive_entrance,_Santa_Clara,_California.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## Germany
 
@@ -182,6 +193,11 @@ The proposed third pillar of the Banking Union, EDIS has been under discussion s
 - Moral hazard: risk-sharing before legacy asset clean-up is complete
 - Fiscal transfers: indirect subsidization of banking systems perceived as less sound
 - Sovereignty: national deposit guarantee schemes reflect national fiscal choices
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/European_Central_Bank_-_new_building_under_construction_-_Frankfurt_-_Germany_-_08.jpg/1280px-European_Central_Bank_-_new_building_under_construction_-_Frankfurt_-_Germany_-_08.jpg" alt="The European Central Bank in Frankfurt; a European Deposit Insurance Scheme would complete the banking union it supervises" loading="lazy" />
+<figcaption>The European Central Bank in Frankfurt; a European Deposit Insurance Scheme would complete the banking union it supervises<span class="credit">Dontworry, <a href="https://commons.wikimedia.org/wiki/File:European_Central_Bank_-_new_building_under_construction_-_Frankfurt_-_Germany_-_08.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ### CJEU Jurisprudence
 

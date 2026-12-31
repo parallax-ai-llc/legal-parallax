@@ -4,7 +4,8 @@ name: "딥페이크: 관할권 간 법적 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["기술법", "디지털 권리", "콘텐츠 규제"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/DigiDoug_DeepFake_at_TED2019.jpg/1280px-DigiDoug_DeepFake_at_TED2019.jpg"
+imageCredit: "Steve Jurvetson, <a href=\"https://commons.wikimedia.org/wiki/File:DigiDoug_DeepFake_at_TED2019.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Deepfake"
 lastUpdated: "2026-03-11"
@@ -53,6 +54,11 @@ lastUpdated: "2026-03-11"
 **입법 대응:** 국회(국회)는 딥페이크 범죄에 대한 형량 강화, 성착취의 정의를 AI 생성 콘텐츠를 명시적으로 포함하도록 확대, 플랫폼 사업자와 인터넷 서비스 제공자에 대한 의무적 신고 의무 부과를 위한 개정안을 신속 처리하였다.
 
 **플랫폼 책임:** 한국 당국은 텔레그램에 수사 협조를 압박하고 한국 내 플랫폼 운영 제한을 경고하였다. 방송통신심의위원회(방송통신심의위원회)는 딥페이크 유통 채널의 차단을 명령하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Korean_National_Police_Agency_Building01.jpg/1280px-Korean_National_Police_Agency_Building01.jpg" alt="서울의 경찰청 본청" loading="lazy" />
+<figcaption>서울의 경찰청 본청<span class="credit">User:G43, <a href="https://commons.wikimedia.org/wiki/File:Korean_National_Police_Agency_Building01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ### n번방 사건의 유산
 
@@ -125,6 +131,11 @@ AI법은 주로 투명성 요건을 통해 딥페이크를 다룬다:
 
 **제50조 제4항:** 딥페이크를 구체적으로 다루며, "딥페이크"를 구성하는 영상, 오디오 또는 비디오 콘텐츠를 생성하거나 조작하는 AI 시스템의 배치자가 해당 콘텐츠가 인위적으로 생성되거나 조작되었음을 공개하도록 요구한다. 공개가 진행 중인 수사를 해칠 수 있는 법집행 목적의 경우 예외가 인정된다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Hemicycle_of_the_European_Parliament%2C_Strasbourg_2023_002.jpg/1280px-Hemicycle_of_the_European_Parliament%2C_Strasbourg_2023_002.jpg" alt="2024년 딥페이크 표시 의무를 담은 인공지능법(AI Act)을 채택한 유럽의회" loading="lazy" />
+<figcaption>2024년 딥페이크 표시 의무를 담은 인공지능법(AI Act)을 채택한 유럽의회<span class="credit">Sebastian Wallroth, <a href="https://commons.wikimedia.org/wiki/File:Hemicycle_of_the_European_Parliament,_Strasbourg_2023_002.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></span></figcaption>
+</figure>
+
 ### EU 지침 2024/1385 (여성에 대한 폭력)
 
 2024년 5월 14일에 채택된 지침 2024/1385는 AI 생성 또는 조작된 콘텐츠를 포함하여 비동의 성적 영상의 제작 및 공유를 명시적으로 범죄화한다. 회원국은 동의 없는 성적 영상의 제작, 조작 및 유포가 최소 1년의 징역으로 처벌되는 형사범죄임을 보장해야 한다. 이 지침은 딥페이크 포르노를 포함한 기술 매개 학대를 구체적으로 다룬다.
@@ -158,6 +169,11 @@ ECHR의 영상권 및 프라이버시에 관한 판례법은 딥페이크 관련
 ### 정의의 과제
 
 모든 관할권이 딥페이크를 기술적으로 정밀하면서도 미래에 대비한 용어로 정의하는 데 어려움을 겪고 있다. 대한민국의 "허위영상물"(허위영상물) 대상 접근법은 광범위하지만 모든 합성 매체 형태를 포착하지 못할 수 있다. 미국의 접근법은 주마다 다르다. AI법의 AI 시스템에 의해 생성된 "합성" 콘텐츠 언급은 기술 중립적이지만 AI 역량이 진화함에 따라 지속적인 해석이 필요하다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/98/Pope_Francis_in_puffy_winter_jacket.jpg" alt="2023년 실제 사진으로 널리 오인되며 퍼진, 흰색 패딩 차림의 프란치스코 교황 AI 생성 이미지" loading="lazy" />
+<figcaption>2023년 실제 사진으로 널리 오인되며 퍼진, 흰색 패딩 차림의 프란치스코 교황 AI 생성 이미지<span class="credit">Midjourney, <a href="https://commons.wikimedia.org/wiki/File:Pope_Francis_in_puffy_winter_jacket.jpg">Wikimedia Commons</a>, Public domain</span></figcaption>
+</figure>
 
 ### 플랫폼 책임
 

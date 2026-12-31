@@ -4,7 +4,8 @@ name: "司法の独立：グローバルサウス法比較"
 date: "2026-03-17"
 nationality: "グローバルサウス"
 occupation: ["法的分析", "比較法", "司法制度"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg"
+imageCredit: "Subhashish Panigrahi, <a href=\"https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Judicial_independence"
 lastUpdated: "2026-03-17"
@@ -38,6 +39,11 @@ lastUpdated: "2026-03-17"
 **第18期中央委員会第四回全体会議および第五回全体会議の改革プログラムに基づく司法改革：** 第18期CPC中央委員会の第四回全体会議（2014年）は「法治を全面的に推進する若干の重大問題に関する決定」（中共中央关于全面推进依法治国若干重大问题的决定）を採択し、SPCの巡回法廷、行政区画をまたぐ裁判所、裁判官定員制度、および司法予算と人事を地方政府から切り離す措置を含む改革を導入した。これらの改革は根本的な党・国家・司法の関係を変更することなく、裁判における地方保護主義（地方保护主义）を削減することを目的としている。
 
 **国家監察委員会（国家监察委员会、NSC）：** 2018年の憲法改正により設立され監察法（监察法、2018年）により具体化されたNSCは、裁判官を含む公権力を行使するすべての者に対する監察権限を行使する。NSCは監察部、国家汚職予防局、および検察院の職務犯罪捜査機能を統合し、CPC紀律検査委員会の指導の下で運営される包括的な反汚職監督機構を創設した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supreme_People%27s_Court_in_Beijing.jpg/1280px-Supreme_People%27s_Court_in_Beijing.jpg" alt="北京の最高人民法院庁舎" loading="lazy" />
+<figcaption>北京の最高人民法院。中国の人民法院体系の頂点に位置する。<span class="credit">Pauloleong2002, <a href="https://commons.wikimedia.org/wiki/File:Supreme_People's_Court_in_Beijing.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 司法解釈権
 
@@ -85,6 +91,11 @@ JSCの面接プロセスは公開されており、特に司法の人種的・�
 - **S v. Makwanyane, 1995 (3) SA 391 (CC)：** 裁判所はChaskalson裁判所長官により第11条（生命権）および第12条（人間の尊厳の権利）を適用して死刑を廃止し、各判事がウブントゥ（アフリカの共同体哲学）を憲法的価値として探求する個別の補足意見を書いた。
 - **Glenister v. President of the Republic of South Africa, 2011 (3) SA 347 (CC)：** 裁判所は憲法が十分な構造的および運営上の独立性を有する反汚職機関を要求するとし、国連腐敗防止条約に基づく国際的義務を援用した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/1280px-Constitutional_Court_of_South_Africa.jpg" alt="ヨハネスブルグ、コンスティテューション・ヒルの南アフリカ憲法裁判所" loading="lazy" />
+<figcaption>ヨハネスブルグのコンスティテューション・ヒルにある南アフリカ憲法裁判所。旧刑務所の跡地に建てられた。<span class="credit">Stefan Schäfer, Lich, <a href="https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_South_Africa.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 ### ナイジェリア：圧力下の司法の独立
 
 1999年憲法の下で運営されるナイジェリアの司法は、資金面での行政優位、任命プロセスの遅延、および汚職の疑惑を含む構造的課題に直面している。
@@ -109,6 +120,11 @@ JSCの面接プロセスは公開されており、特に司法の人種的・�
 
 **単独決定（Decisoes Monocraticas）：** STFの実務の特徴的かつ論争的な要素は、全法廷での審議前に立法または政府行為を停止し得る単独の仮処分を含む、個々の判事による決定の広範な使用である。批判者はこの慣行が合議制と予測可能性を損なうと主張している。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg/1280px-Supremo_Tribunal_Federal_por_Henrique_Goldenstein_%2801%29.jpg" alt="ブラジリアのブラジル連邦最高裁判所（STF）" loading="lazy" />
+<figcaption>ブラジリアの三権広場に建つブラジル連邦最高裁判所（Supremo Tribunal Federal）。<span class="credit">Falcão Alado, <a href="https://commons.wikimedia.org/wiki/File:Supremo_Tribunal_Federal_por_Henrique_Goldenstein_(01).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### コロンビア：憲法裁判所
 
 1991年憲法により設立された憲法裁判所は、大統領、最高司法裁判所、および国務院がそれぞれ提出するテルナ（三名の候補者名簿）から上院が選出する、8年の非再任期を務める9名の裁判官で構成される。
@@ -117,9 +133,19 @@ JSCの面接プロセスは公開されており、特に司法の人種的・�
 
 **トゥテラ革命：** 憲法裁判所はすべての裁判所からの選択されたトゥテラ（権利保護訴訟）決定を審査し（2022年だけで約270万件のトゥテラ訴訟が提起された）、個別事件を用いて憲法上の法理を発展させている。Sentencia SU-559 de 1997において裁判所は「違憲的事態」（estado de cosas inconstitucional、ECI）法理を確立し、組織的な権利侵害に対する構造的救済を可能にした。この法理はその後、国内避難民（T-025 de 2004）、刑務所制度（T-153 de 1998）、および保健制度（T-760 de 2008）に適用された。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Palacio_de_Justicia_de_Colombia%2C_Bogot%C3%A1.jpg/1280px-Palacio_de_Justicia_de_Colombia%2C_Bogot%C3%A1.jpg" alt="ボゴタのボリバル広場に面した司法宮殿" loading="lazy" />
+<figcaption>ボゴタの司法宮殿（Palacio de Justicia）。憲法裁判所を含むコロンビアの最高裁判所群が置かれている。<span class="credit">Bernard Gagnon, <a href="https://commons.wikimedia.org/wiki/File:Palacio_de_Justicia_de_Colombia,_Bogot%C3%A1.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### メキシコ：SCJNと2021年改革
 
 最高裁判所（SCJN）は1994年の憲法改革により大幅な変革を経験し、判事を26名から11名に削減し、抽象的審査（違憲訴訟および憲法的争議）を導入し、司法の独立を強化した。判事の任期は15年である。Lopez Obrador大統領の下での2024年の論争的な司法改革は連邦裁判官の公選を提案し、民主的説明責任と司法の独立の関係について国内外で重大な議論を引き起こした。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/Suprema_Corte_de_Justicia_de_la_Naci%C3%B3n_-_M%C3%A9xico.jpg" alt="メキシコシティのメキシコ連邦最高裁判所" loading="lazy" />
+<figcaption>メキシコシティのメキシコ連邦最高裁判所（Suprema Corte de Justicia de la Nación）。<span class="credit">Fernando Braulio Del Prado Monroy, <a href="https://commons.wikimedia.org/wiki/File:Suprema_Corte_de_Justicia_de_la_Naci%C3%B3n_-_M%C3%A9xico.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></span></figcaption>
+</figure>
 
 ## 東南アジア（インドネシアおよびフィリピン）
 
@@ -130,6 +156,11 @@ JSCの面接プロセスは公開されており、特に司法の人種的・�
 **制度的独立と危機：** MKの初期、Jimly Asshiddiqie長官（2003年〜2008年）の下で強固な独立性の評価が確立された。しかし、2013年10月にAkil Mochtar長官が選挙紛争事件における贈収賄容疑で汚職撲滅委員会（KPK）により逮捕されたことは制度の信頼性を大きく損なった。この事件は緊急政府規則（Perpu No. 1/2013、後に法律No. 4/2014として批准）の制定につながり、MK候補者を審査する司法倫理諮問委員会が設置された。
 
 **司法積極主義：** MKは条件付合憲判決（putusan konstitusional bersyarat）――法律が特定の方法で解釈または適用される場合にのみ合憲と宣言するもの――および条件付違憲判決（putusan inkonstitusional bersyarat）――一定の条件が充たされない限り法律を違憲と宣言するもの――を含む革新的な救済手法を発展させてきた。判決No. 46/PUU-VIII/2010において、MKは婚外子と生物学的父親の民事関係を認めない限りにおいて婚姻法（法律No. 1/1974）の規定を条件付違憲と宣言し、子の権利を拡大した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Mahkamah_Konstitusi.jpg" alt="ジャカルタのインドネシア憲法裁判所" loading="lazy" />
+<figcaption>ジャカルタのインドネシア憲法裁判所（Mahkamah Konstitusi）。<span class="credit">Dimas Ardian, <a href="https://commons.wikimedia.org/wiki/File:Mahkamah_Konstitusi.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></figcaption>
+</figure>
 
 ### フィリピン：最高裁判所
 
@@ -142,6 +173,11 @@ JSCの面接プロセスは公開されており、特に司法の人種的・�
 - **Lagman v. Medialdea (G.R. No. 231658, 2017)：** 裁判所はDuterte大統領のミンダナオ戒厳令宣言を審査し、宣言の十分な事実的根拠を認定しつつ裁判所の審査権を主張した。
 
 **独立性への挑戦：** 2012年のRenato Corona最高裁判所長官の弾劾・罷免――フィリピン史上初の成功した弾劾――は、一部には司法に対する議会の説明責任の主張として、他方ではHacienda Luisita Inc. v. Presidential Agrarian Reform Council (G.R. No. 171101, 2011)においてCojuangco-Aquino家の砂糖農園の分配を命じた裁判所の決定に対する政治的報復として見られた。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Supreme_Court_-_close-up_%28Padre_Faura%2C_Ermita%2C_Manila%29%282018-04-26%29.jpg/1280px-Supreme_Court_-_close-up_%28Padre_Faura%2C_Ermita%2C_Manila%29%282018-04-26%29.jpg" alt="マニラ、パドレ・ファウラ通りのフィリピン最高裁判所" loading="lazy" />
+<figcaption>マニラのパドレ・ファウラ通りにあるフィリピン最高裁判所。<span class="credit">Patrickroque01, <a href="https://commons.wikimedia.org/wiki/File:Supreme_Court_-_close-up_(Padre_Faura,_Ermita,_Manila)(2018-04-26).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 

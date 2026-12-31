@@ -4,7 +4,8 @@ name: "难民与庇护法：跨司法管辖区比较"
 date: "2025-02-25"
 nationality: "全球"
 occupation: ["法律分析", "刑法", "比较法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/An_Aerial_View_of_the_Za%27atri_Refugee_Camp.jpg/1280px-An_Aerial_View_of_the_Za%27atri_Refugee_Camp.jpg"
+imageCredit: "U.S. Department of State, <a href=\"https://commons.wikimedia.org/wiki/File:An_Aerial_View_of_the_Za%27atri_Refugee_Camp.jpg\">Wikimedia Commons</a>, Public domain"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Right_of_asylum"
 lastUpdated: "2026-03-11"
@@ -101,6 +102,11 @@ lastUpdated: "2026-03-11"
 
 德国的庇护框架结合了宪法法、成文法和欧盟法。《基本法》（Grundgesetz, GG）第16a条第1款宣布："受政治迫害者享有庇护权。"这一宪法保障使德国成为全球少数将庇护权纳入基本权利的国家之一。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Aerial_Nuremberg_Suedkaserne.jpg" alt="德国联邦移民与难民局（BAMF）所在的纽伦堡前南兵营。" loading="lazy" />
+<figcaption>德国联邦移民与难民局（BAMF）所在的纽伦堡前南兵营。<span class="credit">Nico Hofmann, <a href="https://commons.wikimedia.org/wiki/File:Aerial_Nuremberg_Suedkaserne.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
+
 | 法律渊源 | 条款 | 内容 |
 |----------|------|------|
 | 基本法第16a条 | 宪法 | 受政治迫害者的庇护权 |
@@ -148,6 +154,11 @@ ECHR不包含明确的庇护权，但欧洲人权法院通过解释现有公约�
 - **第13条（有效救济权）：** 庇护寻求者须有权获得具有自动中止效力的有效救济，以挑战引发第3条可争辩主张的遣返决定。
 - **第5条（自由和安全权）：** 规范庇护寻求者的拘留，要求拘留合法、必要、相称，并可获得司法审查。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg/1280px-Cour_europ%C3%A9enne_des_droits_de_l%27homme_%28Strasbourg%29_%282%29.jpg" alt="位于斯特拉斯堡的欧洲人权法院。" loading="lazy" />
+<figcaption>位于斯特拉斯堡的欧洲人权法院。<span class="credit">Gzen92, <a href="https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ### 重要判例法
 
 ***Soering v. United Kingdom*（申请号14038/88，1989年）：** 确立ECHR第3条禁止将人遣返至有充分理由相信其将面临酷刑或不人道或有辱人格的待遇的真实风险的国家的基础性案例。虽非庇护案件，Soering案确立了第3条的域外适用，奠定了难民保护的基础。
@@ -175,6 +186,11 @@ ECHR不包含明确的庇护权，但欧洲人权法院通过解释现有公约�
 2024年5月由欧洲议会和理事会通过的《移民和庇护新契约》是自CEAS建立以来欧盟庇护制度最全面的改革：
 
 **筛查条例：** 对所有以非正常方式抵达欧盟外部边境的第三国国民引入强制性筛查，包括身份核查、健康和安全检查以及在Eurodac数据库中录入指纹，须在拘留后七日内完成。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/European_Parliament_hemicycle.jpg/1280px-European_Parliament_hemicycle.jpg" alt="2024年通过《移民与庇护公约》的欧洲议会。" loading="lazy" />
+<figcaption>2024年通过《移民与庇护公约》的欧洲议会。<span class="credit">European Parliament, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_hemicycle.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></span></figcaption>
+</figure>
 
 **庇护和移民管理条例：** 以改革后的责任分担制度取代Dublin III Regulation。新规则维持首次非正常入境成员国通常负有责任的原则，但引入强制性团结机制，所有成员国须通过重新安置庇护寻求者、财政贡献或业务支持来参与负担分担。
 

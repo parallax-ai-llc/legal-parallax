@@ -4,7 +4,8 @@ name: "오픈소스 라이선스: 다국적 법률 비교 분석"
 date: "2026-03-11"
 nationality: "비교법"
 occupation: ["기술법", "지적재산권", "소프트웨어 라이선스"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Stallman_GPLv3_launch_MIT_060116.jpg/1280px-Stallman_GPLv3_launch_MIT_060116.jpg"
+imageCredit: "Photographer: Pingswept, <a href=\"https://commons.wikimedia.org/wiki/File:Stallman_GPLv3_launch_MIT_060116.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5\">CC BY-SA 2.5</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Open-source_license"
 lastUpdated: "2026-03-11"
@@ -91,6 +92,11 @@ lastUpdated: "2026-03-11"
 
 **McHardy v. 다수 피고:** 리눅스 커널 기여자인 Patrick McHardy는 GPL을 준수하지 않고 리눅스를 사용하는 회사들에 대해 다수의 집행 소송을 제기하여, 공격적 집행 전략에 대한 논란과 함께 상당한 판례법을 산출하였다. 법원은 당사자적격(협력 저작물의 개별 기여자가 GPL을 집행할 수 있는지 여부) 문제를 다루었으며, 함부르크 지방법원(LG Hamburg)은 일반적으로 기여자의 당사자적격을 인정하였다.
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Harald_Welte_27C3.jpg/1280px-Harald_Welte_27C3.jpg" alt="콘퍼런스에서 발표하는 하랄트 벨테" loading="lazy" />
+<figcaption>Welte v. Sitecom(뮌헨, 2004)에서 세계 최초로 GNU GPL의 법원 집행을 이끌어 낸 gpl-violations.org 설립자 하랄트 벨테.<span class="credit">Alexander Klink, <a href="https://commons.wikimedia.org/wiki/File:Harald_Welte_27C3.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 ### 카피레프트와 독일 계약법
 
 독일 법원은 카피레프트 의무(파생 저작물을 동일한 라이선스로 배포해야 하는 요건)가 저작권 라이선스 부여의 조건으로서 집행 가능하다고 일관되게 판시하였다. 라이선스 위반 시 이용권의 자동 종료(Verfall der Nutzungsrechte)는 효과적인 집행 메커니즘을 제공하며, 종료 후의 계속 사용은 금지명령, 손해배상 및 정보 공개를 포함한 모든 구제수단이 수반되는 저작권 침해에 해당한다.
@@ -108,6 +114,11 @@ EU 사이버복원력법(Regulation (EU) 2024/2847)은 2024년 10월에 채택�
 ### SAS Institute v. World Programming Ltd(CJEU, Case C-406/10, 2012)
 
 CJEU는 컴퓨터 프로그램의 기능이나 그것이 사용하는 프로그래밍 언어 또는 데이터 파일 형식은 저작권으로 보호될 수 없다고 판시하였다. 이 결정은 EU 전역의 소프트웨어 저작권 보호 범위를 명확히 하여, 오픈소스 라이선스가 아이디어, 인터페이스 또는 기능의 사용을 제한할 수 없으며 -- 소프트웨어 코드 자체의 표현만을 제한할 수 있음을 확립하였다.
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Sign_in_front_of_the_CJEU_complex_March_2023.png" alt="룩셈부르크 유럽연합 사법재판소 앞의 표지판" loading="lazy" />
+<figcaption>SAS Institute v. World Programming에서 프로그램의 기능은 저작권으로 보호되지 않는다고 판단한 룩셈부르크의 유럽연합 사법재판소.<span class="credit">Luxofluxo, <a href="https://commons.wikimedia.org/wiki/File:Sign_in_front_of_the_CJEU_complex_March_2023.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
 
 ### 유럽연합 공중 사용 허가서(EUPL)
 

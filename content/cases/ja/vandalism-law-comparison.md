@@ -4,7 +4,8 @@ name: "器物損壊：法域横断的法的分析"
 date: "2026-03-11"
 nationality: "比較"
 occupation: ["刑法", "財産犯罪", "公共秩序"]
-image: "/images/legal-comparison.jpg"
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Berlin_2006_graffiti_railway.jpg/1280px-Berlin_2006_graffiti_railway.jpg"
+imageCredit: "Smiley.toerist, <a href=\"https://commons.wikimedia.org/wiki/File:Berlin_2006_graffiti_railway.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Vandalism"
 lastUpdated: "2026-03-11"
@@ -51,6 +52,11 @@ lastUpdated: "2026-03-11"
 ### 主要判例
 
 **景福宮グラフィティ事件（2023年）：**2023年12月、18歳の男性と17歳の女性が景福宮の迎秋門および周囲の壁に約30メートルにわたってスプレーでグラフィティを描いた。景福宮は韓国最大の朝鮮王朝の宮殿であり最も重要な国宝である。翌日、別の個人が宮殿の壁に4メートルの追加グラフィティを残した。容疑者は指定文化財への文字の記入、落書き、または刻み込みを禁止する文化財保護法第82条の3に基づき捜査された。韓国文化財庁は修復費用の賠償を求める民事訴訟を提起し、最終的に約1億5,000万ウォン（約115,000米ドル）に達した。この事件は文化遺産施設の警備と文化財の器物損壊に対する刑罰の妥当性について全国的な議論を引き起こした。[^1]
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Namdaemun_2008_fire-01.jpg/1280px-Namdaemun_2008_fire-01.jpg" alt="2008年の放火後のソウル・崇礼門(南大門)" loading="lazy" />
+<figcaption>昌慶宮を損壊した前歴のある人物による2008年の放火後の国宝第1号・崇礼門。<span class="credit">hojusaram, <a href="https://commons.wikimedia.org/wiki/File:Namdaemun_2008_fire-01.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></span></figcaption>
+</figure>
 
 **グラフィティと芸術の議論（2019年）：**犯罪としてのグラフィティと芸術的表現としてのグラフィティの境界をめぐる重要な法的・文化的論争が韓国で起こった。この事件は刑法第366条と芸術の自由に関する憲法上の保護との間の緊張関係を浮き彫りにし、裁判所は一般的に、他人の財産への無断のグラフィティの適用は芸術的意図にかかわらず器物損壊を構成すると判示した。[^2]
 
@@ -144,6 +150,11 @@ lastUpdated: "2026-03-11"
 
 以下のカテゴリーの財物を違法に損壊または破壊した者は、3年以下の自由刑または罰金に処する。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Graffiti-train-DSF.jpg/1280px-Graffiti-train-DSF.jpg" alt="ベルリンSバーン車両の落書き" loading="lazy" />
+<figcaption>ベルリンSバーン車両の落書き。ドイツの裁判所は公共交通車両への落書きを公共物損壊として扱う。<span class="credit">Naomir, <a href="https://commons.wikimedia.org/wiki/File:Graffiti-train-DSF.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></span></figcaption>
+</figure>
+
 1. 国内の宗教団体の礼拝の対象物または宗教儀式に供される物品
 2. 墓石、公共記念碑、または天然記念物
 3. 公的コレクションに収蔵されまたは公に展示されている芸術、科学、または商業の対象物
@@ -170,6 +181,11 @@ lastUpdated: "2026-03-11"
 ### 主要判例
 
 **BVerfG、グラフィティ立法決定（2005-2006年）：**新たに制定された第303条第2項の合憲性が、基本法（Grundgesetz）第103条第2項に基づく法的確実性の原則（Bestimmtheitsgrundsatz）に違反するとの理由で異議が申し立てられた。批判者は「単に軽微でない」および「単に一時的でない」という用語は許容されないほど不明確であると主張した。この立法は合憲審査を経て維持され、裁判所はこれらの用語は財物損壊に関する確立された判例法を参照することにより十分に定義されていると判示した。[^7]
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/BGH_-_Palais_1.JPG/1280px-BGH_-_Palais_1.JPG" alt="カールスルーエのドイツ連邦通常裁判所(BGH)" loading="lazy" />
+<figcaption>ドイツの刑事事件の最上級審であるカールスルーエの連邦通常裁判所。<span class="credit">ComQuat, <a href="https://commons.wikimedia.org/wiki/File:BGH_-_Palais_1.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 **KG Berlin、2014年4月28日決定（(4) 161 Ss 47/14）：**ベルリン高等裁判所（Kammergericht）はStGB第304条に基づく公共交通車両へのグラフィティを扱った。裁判所は、公共交通車両へのスプレーペイントは公共の用途に供される対象物の損壊を構成すると判示した。清掃の必要性により通常の整備スケジュールを超えて車両が運行から除外され得るため、その公共機能が損なわれるからである。[^8]
 
@@ -224,6 +240,11 @@ ECHRは器物損壊を犯罪化する特定の規定を含んでいない。裁�
 ### 主要判例
 
 **Öneryıldız v. Turkey, App. No. 48939/99（大法廷、2004年）：**意図的な器物損壊ではなく爆発から生じたものであるが、この大法廷判決は財産を保護する国家の義務に関する基礎的原則を確立した。裁判所は議定書第1号第1条が予防措置および規制的枠組みを含め、財産を保護するための適切な措置を講じる積極的義務を国家に課すと判示した。裁判所はトルコが市営廃棄物処理場における予見可能なメタンガス爆発から申立人の住居を保護しなかったことにより議定書第1号第1条に違反したと認定した。同判決は違法建造物も条約により保護される「所有物」を構成し得ることを確立した。[^10]
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Courtroom_European_Court_of_Human_Rights_01.JPG/1280px-Courtroom_European_Court_of_Human_Rights_01.JPG" alt="欧州人権裁判所の法廷" loading="lazy" />
+<figcaption>ストラスブールの欧州人権裁判所の大法廷。<span class="credit">Adrian Grycuk, <a href="https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en">CC BY-SA 3.0 pl</a></span></figcaption>
+</figure>
 
 **Blečić v. Croatia, App. No. 59532/00（大法廷、2006年）：**大法廷は議定書第1号第1条に基づく「所有物」の範囲を扱い、この概念が正式な法的所有権を超えた広範な財産上の利益を包含することを確認した。同判決は国家が犯罪的侵害からの保護を含め、財産上の利益に対する適切な保護を提供しなければならないことを補強した。[^11]
 

@@ -4,7 +4,8 @@ name: "スマートコントラクトの法的執行可能性：法域横断的�
 date: "2026-03-16"
 nationality: "グローバル"
 occupation: ["法的分析", "比較法", "契約法"]
-image: ""
+image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Vitalik_Buterin_TechCrunch_London_2015_%283%C3%974_cropped%29.jpg/1280px-Vitalik_Buterin_TechCrunch_London_2015_%283%C3%974_cropped%29.jpg"
+imageCredit: "John Phillips, <a href=\"https://commons.wikimedia.org/wiki/File:Vitalik_Buterin_TechCrunch_London_2015_(3%C3%974_cropped).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>"
 socialLinks:
   wikipedia: "https://en.wikipedia.org/wiki/Smart_contract"
 lastUpdated: "2026-03-16"
@@ -90,6 +91,11 @@ lastUpdated: "2026-03-16"
 - **CFTC v. Ooki DAO（N.D. Cal. 2022）：** CFTCはスマートコントラクトを通じて違法な取引プラットフォームを運営したOoki DAOに対して欠席判決を得て、規制上の義務はその分散型ガバナンス構造にかかわらずDeFiプロトコルに適用されることを確立した。
 - **Commodity Futures Trading Commission v. Eisenberg（S.D.N.Y. 2023）：** CFTCはDeFiスマートコントラクト（Mango Markets）の悪用を通じた市場操縦でAvraham Eisenbergを起訴し、有利なスマートコントラクト実行をトリガーするための価格オラクル入力の操縦が商品取引所法に基づく市場操縦を構成することを確立した。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Christoph_Jentzsch.jpg/1280px-Christoph_Jentzsch.jpg" alt="The DAOを開発したクリストフ・イェンチ。SECの2017年DAO報告書はそのトークンを証券とみなした。" loading="lazy" />
+<figcaption>The DAOを開発したクリストフ・イェンチ。SECの2017年DAO報告書はそのトークンを証券とみなした。<span class="credit">Michael Foertsch, <a href="https://commons.wikimedia.org/wiki/File:Christoph_Jentzsch.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
 ## ドイツ
 
 ### 法的枠組み
@@ -130,6 +136,11 @@ lastUpdated: "2026-03-16"
 - **ベルリン控訴裁判所（KG Berlin）――民法上の組合としてのDAOガバナンス（2024年）：** ベルリン控訴裁判所は、ドイツ居住の参加者を有するDAOがBGB第705条に基づく民法上の組合（Gesellschaft bürgerlichen Rechts, GbR）を構成し、組合員はDAOの債務について連帯して責任を負うと判示した。裁判所はスマートコントラクトベースのガバナンスが組合としての分類を排除するとの主張を否定した。
 - **BaFinのDeFiプロトコルに関するガイダンス（2024年）：** BaFinは特定のDeFiスマートコントラクトを信用制度法（KWG）に基づく許認可要件の対象となる金融サービスに分類する行政ガイダンスを公表し、貸付プロトコル（銀行業務を構成する可能性、KWG第1条第1項第2号）および分散型取引所（金融サービスを構成する可能性、KWG第1条第1a項）に焦点を当てている。
 
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg/1280px-Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg" alt="ドイツで暗号資産サービスを監督する連邦金融監督庁(BaFin)。" loading="lazy" />
+<figcaption>ドイツで暗号資産サービスを監督する連邦金融監督庁(BaFin)。<span class="credit">Thomas Wolf (Der Wolf im Wald), <a href="https://commons.wikimedia.org/wiki/File:Bundesanstalt_f%C3%BCr_Finanzdienstleistungsaufsicht.jpg">Wikimedia Commons</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></span></figcaption>
+</figure>
+
 ## ECHR / EU枠組み
 
 ### 条約の条文
@@ -162,6 +173,11 @@ lastUpdated: "2026-03-16"
 - **CJEU、併合事件 C-274/99および C-96/00、Connolly v. Commission（2001年）：** スマートコントラクト事件ではないが、CJEUの電子通信の解釈に関する原則はスマートコントラクトの解釈に関連しており、電子通信のリテラルなテキスト（またはコード）と並んで当事者の伝達意図が考慮されなければならないことを確立している。
 - **欧州法研究所（ELI）スマートコントラクト原則（2023年）：** 拘束力はないが、ELIのモデル規則はスマートコントラクトと欧州私法の相互作用に関する影響力のあるガイダンスを提供しており、コードの相互作用による契約の成立、スマートコントラクト条項の解釈、コーディングエラーに対する救済、および消費者保護規則の適用可能性を扱っている。
 - **規制上の金融イノベーションに対する障害に関する欧州委員会専門家グループ（ROFIEG、2019年）：** EU法が、記録保持、情報開示、および投資家保護の要件を含む規制された金融サービスにおける契約の法的要件をスマートコントラクトが満たし得ることを明確にするよう勧告した。
+
+<figure class="legal-figure">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg/1280px-European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg" alt="2023年に暗号資産市場規則(MiCA)を採択したストラスブールの欧州議会本会議場。" loading="lazy" />
+<figcaption>2023年に暗号資産市場規則(MiCA)を採択したストラスブールの欧州議会本会議場。<span class="credit">Diliff, <a href="https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></span></figcaption>
+</figure>
 
 ## 比較分析
 
